@@ -99,3 +99,72 @@ Repetir «Los 5 … QUE IGNORASTE» cambiando UNA variable (el sujeto: personaje
 - Lecciones de producción: la fuente «Stride» (PoTk3y9244M, Messmer sin HUD) lleva una marca tenue «KINGDOMKEY JT» abajo a la derecha
   (recorte_por .075); «Dan Allen Gaming» lleva logo arriba a la derecha; el tráiler oficial va con franjas (recorte .125). Revisar
   ESQUINAS a tamaño real de un clip por fuente (las hojas de 240 px no lo ven). Los subtítulos del juego en inglés (diálogos) se aceptan.
+
+## DIAGNÓSTICO de la caída (26-nov-2026, Studio «Cobertura» desde la publicación + Analytics)
+| video | impresiones | CTR | vistas | % vistas de suscritos |
+|---|---:|---:|---:|---:|
+| Malenia | 81,9 K | 6,0 % | 15,3 K | 4,8 % |
+| Sinluz (tú) | 71,6 K | 7,1 % | 16,3 K | 9,7 % |
+| Morgott | 58,6 K | 5,3 % | 10,5 K | 7,3 % |
+| Mohg | 34,5 K | 5,4 % | 6,3 K | 15,1 % |
+| Godrick | 33,5 K | 4,7 % | 5,5 K | 19,0 % |
+| Godfrey (6 d) | 32,5 K | 5,5 % | 6,4 K | 18,5 % |
+| Rykard (3 d) | 28,2 K | **3,9 %** | 3,9 K | **28,5 %** |
+| Messmer (2 h 42 min) | 1,8 K | 9,2 % | 470 | — |
+- La variable que explica las vistas es el CTR de la miniatura en «Funciones de exploración» (≈ 80 % del tráfico): con CTR ≥ 6 % YouTube
+  lleva el video a 70-80 K impresiones; con < 5 % se frena en ~30 K. El % visto NO cayó (49-51 %, 12-13 min de media) y la voz del Profeta
+  no es la causa (Sinluz, con el Profeta, es el 2.º mejor).
+- La gente nueva dejó de hacer clic: de cada 100 vistas, las de suscritos pasaron de 3-5 (Miquella/Malenia) a 28 (Rykard). Causas:
+  (1) 12 videos en 38 días con el MISMO título y la MISMA plantilla de miniatura (pergamino + «ATROCIDADES DE X / ELDEN RING»): en
+  Inicio parecen el video que ya vieron; (2) sujetos de segunda fila (Godrick, Godfrey, Rykard; búsquedas del canal: malenia, miquella,
+  ranni); (3) Rykard: personaje oscuro sobre fondo oscuro, se lee mal en pequeño.
+- Notificaciones push = 0 en TODOS los videos (no explica la diferencia).
+- Messmer: juzgar a las 48 h (sáb 28-nov 12:00 CDMX): ≥ 4 500 vistas = normal (Godfrey 4 683, Morgott 4 465); < 3 300 = como Rykard
+  → entonces «Probar y comparar» en Studio con 2 miniaturas nuevas.
+
+## PLANTILLA NUEVA de empaque (26-nov-2026, aprobada por el usuario: «sí, dale») — desde el siguiente video
+**Miniatura (Flow, Nano Banana 2.1, x4; ejemplo: `videos/er_messmer_atrocidades/prompt_miniatura.md` § Variantes A/B):**
+1. **Adiós al pergamino y a las palabras «ATROCIDADES DE X»**: repetían el título (rompe la regla 7 de `docs/publicacion.md`)
+   y hacían que los 13 videos se vieran iguales en Inicio.
+2. **Escena del juego** (ingredientes in-game de Fandom: el personaje + el objeto o la víctima de UN puesto), la CARA visible.
+3. **2-3 palabras del gancho de UN puesto, DENTRO DE LOS RECUADROS DE LA SERIE** (el usuario, 29-nov-2026, al parar Maliketh:
+   «el texto de las otras miniaturas es de otra fuente y otro estilo, con los cuadros de texto… es lo que quiero que se mantenga»):
+   recuadro AMARILLO #FFE21E con borde negro fino y letra NEGRA condensada gruesa en 2 líneas + debajo la cajita NEGRA con borde
+   blanco «ELDEN RING». NUNCA letras sueltas con contorno (Messmer B y Maliketh v1 salieron así: error). En Flow, pasar como
+   ingrediente final una miniatura vieja (`er_malenia_atrocidades/salida/miniatura.jpg`) y pedir «EXACTLY the same text boxes, font
+   and typography as image N (copy only its text boxes, NOT its parchment background and NOT its character)»; ejemplo
+   `videos/er_maliketh_atrocidades/miniatura/prompt_A2.txt`. Palabras que completen el título sin repetirlo: «LA LLEVASTE TÚ»,
+   «ELLA LO TRAICIONÓ». Preferir el ángulo «tú» (Sinluz 7,1 % de CTR, el mejor).
+4. **Color dominante distinto al del video anterior** (alternar cálido fuego / frío azul / verde-dorado / blanco-gris), nunca oscuro
+   sobre oscuro (Rykard).
+5. **Siempre 2 variantes** (gancho «tú» + gancho imagen) y, al pasar por Studio a activar anuncios, **«Probar y comparar» con las 3
+   desde el estreno** (la actual de la serie como control). Apuntar aquí la ganadora de cada video.
+**Título (`revisar_titulo` OK, 40-55 car.):** el nombre del personaje y el 5 en los primeros 40 caracteres; rotar la forma, la
+«QUE IGNORASTE» como máximo 1 de cada 3 videos:
+- «Las 5 peores atrocidades de X QUE IGNORASTE» (la de siempre)
+- «5 crímenes de X que hiciste TÚ sin saberlo» (ángulo tú)
+- «5 atrocidades de X que el juego te ESCONDIÓ» / «X: las 5 atrocidades que NADIE leyó»
+**Tema:** primero los de más demanda y los ángulos nuevos (estilo Sinluz): Márika con la fórmula (su video viejo ×24,6), «los
+Dedos», Maliketh, Rennala, Bayle. Los de segunda fila (como Rykard) solo con un ángulo «tú» fuerte.
+**Medir:** CTR e impresiones en Studio (Cobertura) a las 48 h y a los 7 días, contra la tabla del DIAGNÓSTICO.
+
+## FÓRMULA VIGENTE — investigación del 27-nov-2026 (R45)
+**Lo nuestro (`yt metricas runa_caida 90`, 27-nov; 1 380 subs):** 80 % del tráfico es «Funciones de exploración» (SUBSCRIBER/inicio
+106,6 K de 138,4 K vistas), búsqueda solo 1,7 K. Búsquedas que nos encuentran: **malenia, miquella, ranni** (los 3 = semidioses de
+primera fila). % visto estable 46-51 % en los largos de 20-28 min (12-13 min de media). Público: hombres 25-34 (52 %) y 35-44 (27 %),
+MX 31 %, ES 15 %. Messmer a 27 h: 2 364 vistas (CTR 9,2 % a las 2 h 42 min): ritmo entre Godfrey y Rykard; se juzga a las 48 h.
+| lo que gana | lo que falla |
+|---|---|
+| semidiós de primera fila (Miquella ×3,6, Malenia ×3,0, Ranni ×2,7, Radahn ×2,7) | segunda fila (Godrick, Rykard: CTR < 5 %) |
+| ángulo «tú» (Sinluz ×2,8, CTR 7,1 %) | misma miniatura/título 12 veces seguidas |
+| 20-28 min con la fórmula de 5 puestos | personaje oscuro sobre fondo oscuro |
+**Fuera (`ideas`, 24-nov, 3 días):** Maliketh ×8,07 (EldenBR, corto «O fardo de Maliketh», 850 K vistas,
+https://youtu.be/QQGxX7t9Mtc) · Godfrey ×2,58 (EldenBR, corto) · «Todos los Dioses Exteriores» ×2,67 en un canal ES de 160 subs
+(https://youtu.be/aYg5ecnHA-U, 79 min) · «He ROTO la CÁMARA… VI COSAS que NO DEBERÍA» ×2,82 (Stelazios, 102 K, secretos de verdad).
+**Pedidos en comentarios (≤ 10 días, 27-nov):** Zampaheces (@barialfx ♥5, @Amand4Caro ♥4 ya citada, @gabrielbelmont.08 ♥3 +Gideon,
+@Arian26-d5y) · Parches (@iantoniooo ♥9) · Maliketh (@bautivenier9997, @diegocuesta9289, @AylanWar12) · Bayle (@H-aragon ♥3,
+@eddyson93 ×2) · Rellana/Rennala (@d....424, @kaisermagnum842, @keibercastellano1515) · Sellen, Conde Ymir, Torrent.
+**Fórmula del cruce:** 5 puestos de 20-25 min + Profeta + sujeto con señal fuera Y pedido dentro + empaque NUEVO (plantilla del
+26-nov: escena del juego con la cara, 2-3 palabras de UN puesto, color distinto a Messmer —que fue cálido— y título rotado).
+**Evitar:** sujetos de segunda fila sin ángulo «tú»; repetir «QUE IGNORASTE» dos veces seguidas (Messmer ya lo llevó).
+**Hipótesis siguiente:** con el empaque nuevo, un semidiós con señal fuera (Maliketh) recupera CTR ≥ 6 % y ≥ 50 K impresiones.

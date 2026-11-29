@@ -2,8 +2,9 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: runa_caida · hueco dom 29-nov-2026 12:00 CDMX (2026-11-29T18:00:00Z = Messmer 26-nov 18:00Z + ciclo 3 d; runa_caida.json)
 - estilo: secuencia_yt (gameplay por beat + pegatinas + MG `nucleo/mg_er.py` + mapas tema `er`, OST oficial, SIN Overgear) → doc: docs/estilo_secuencia_yt.md § «Runa Caída»
-- etapa: SUBIDO y PROGRAMADO 27-nov → https://youtu.be/bwpSvLHDhlE (sale dom 29-nov 12:00 CDMX) · MONETIZADO (anuncios + MID-ROLL) · pantalla final · A/B de miniatura armado
-- siguiente: dom 29-nov tras el estreno: comprobar en Studio que el A/B («No cumple los requisitos: no es público» mientras sea privado) arrancó; si no, volver a montarlo · medir ≈ 2-dic y apuntar la miniatura ganadora en canales/formula/runa_caida.md
+- etapa: SUBIDO 27-nov y REPROGRAMADO 29-nov → https://youtu.be/bwpSvLHDhlE (sale dom 29-nov 14:00 CDMX = 20:00Z) · MONETIZADO (anuncios + MID-ROLL) · pantalla final · A/B de miniatura armado
+- ✅ 29-nov: el usuario lo pasó a privado sin fecha porque el texto de las miniaturas salió en letras sueltas, sin los recuadros de la serie. Rehechas en Flow (miniatura/prompt_A2.txt, prompt_B2.txt; ingrediente 3 = miniatura de Malenia como referencia de tipografía; bajadas por CDP a miniatura/flow2/): A = g05 → salida/miniatura.jpg, B = g03 → salida/miniatura_B.jpg (viejas: *_v1.jpg). A/B viejo borrado → `yt aplicar` (miniatura A) → A/B nuevo A vs B guardado en Studio → `yt publicar … --programar 2026-11-29T20:00:00Z`.
+- siguiente: dom 29-nov tras el estreno de las 14:00: comprobar en Studio que el A/B («No cumple los requisitos: no es público» mientras sea privado) arrancó; si no, volver a montarlo · medir ≈ 2-dic y apuntar la miniatura ganadora en canales/formula/runa_caida.md
 
 ## Sesiones (UNA SESIÓN DIRECTO AL MASTER, regla 5-nov)
 - alias: «Maliketh», «las atrocidades de Maliketh», «er_maliketh»
@@ -48,6 +49,8 @@
 - Studio tras subir 1,6 GB: el mid-roll y la pantalla final no se pueden poner hasta que termina la versión SD (~20 min); esperar en segundo plano y volver.
 - «Importar de un vídeo» (pantalla final) busca en el canal ACTIVO de Studio: cambiar de cuenta a Runa Caída antes.
 - El A/B de miniatura no corre con el video privado/programado: se arma antes, pero hay que comprobarlo tras el estreno.
+- Con un experimento A/B guardado, `thumbnails/set` (yt aplicar) da HTTP 403: borrar el experimento en Studio (Miniatura → ⋮ → Experimentos A/B → Continuar), aplicar por API y volver a armarlo.
+- Miniatura de Runa = SIEMPRE con los recuadros de la serie (amarillo + «ELDEN RING»); la v1 salió en letras sueltas y el usuario la paró.
 
 ## Falta
 - [ ] dom 29-nov: A/B arrancado · medir ≈ 2-dic

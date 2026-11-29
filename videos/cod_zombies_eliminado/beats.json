@@ -1,0 +1,826 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.413,
+  "tipo": "video",
+  "texto": "Expediente ciento cuarenta y uno. Asunto: lo que borraron de los Zombies. Esto es Verrückt. Pero mira el arma:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.413,
+  "t1": 18.152,
+  "tipo": "video",
+  "texto": "es la Jet Gun, de Black Ops 2. Verrückt rehecho en el motor de Black Ops 2, terminado. Y nunca lo jugaste, porque lo cancelaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.152,
+  "t1": 25.322,
+  "tipo": "video",
+  "texto": "No es lo único. Una motosierra que nunca llegó a la caja. Una Torre Eiffel encima de la base de la Luna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.322,
+  "t1": 34.77,
+  "tipo": "video",
+  "texto": "Un modo de zombis entero, escondido en un disco. Todo esto está en los archivos de los juegos, en versiones de desarrollo filtradas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.77,
+  "t1": 40.896,
+  "tipo": "video",
+  "texto": "o en boca de los propios desarrolladores. Nada de lo que viene lo viste jugando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 40.896,
+  "t1": 50.252,
+  "tipo": "video",
+  "texto": "Veinte cosas eliminadas de los Zombies de Call of Duty. Empezamos por una máquina que nadie llegó a usar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.252,
+  "t1": 59.95,
+  "tipo": "video",
+  "texto": "Número veinte. La Amm-O-Matic. Iba a ser una máquina más de World at War, para Shi No Numa y Der Riese. Y no te daba una bebida:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.95,
+  "t1": 69.378,
+  "tipo": "video",
+  "texto": "te rellenaba la munición. Un Max Ammo, pero de pago. Nunca se instaló. En los archivos quedó su textura, con el lema Fresh Lead:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.378,
+  "t1": 76.756,
+  "tipo": "video",
+  "texto": "plomo fresco. Años después le preguntaron por ella a un director de Zombies, y ni él sabía que existía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.756,
+  "t1": 87.93,
+  "tipo": "video",
+  "texto": "Y quedó algo mejor. Nikolai grabó su reacción a una máquina que jamás vio. Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.93,
+  "t1": 95.237,
+  "tipo": "video",
+  "texto": "En el diecinueve, el jingle original de Juggernog. En los archivos de Verrückt hay una primera versión de la canción,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.237,
+  "t1": 103.264,
+  "tipo": "video",
+  "texto": "con otra melodía y otra letra. Y la letra parecía un anuncio de autoayuda: la vida es dura, a veces cruel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.264,
+  "t1": 108.181,
+  "tipo": "video",
+  "texto": "¿Qué hacer? Endurécete. Nunca sonó en ninguna máquina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 108.181,
+  "t1": 120.411,
+  "tipo": "video",
+  "texto": "Hasta hoy. Número dieciocho. La Sabertooth:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.411,
+  "t1": 129.738,
+  "tipo": "video",
+  "texto": "una motosierra para los Zombies de Black Ops 1. Su cargador marcaba novecientos noventa y nueve, y la reserva, novecientos noventa y nueve mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.738,
+  "t1": 138.807,
+  "tipo": "video",
+  "texto": "Munición infinita, en la práctica. Tenía hasta nombre para su versión del Pack-a-Punch: la Sabertooth tres sesenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.807,
+  "t1": 145.407,
+  "tipo": "video",
+  "texto": "Pero nunca salió de la caja. En los archivos quedaron el modelo, sin textura, y sus animaciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.407,
+  "t1": 152.93,
+  "tipo": "video",
+  "texto": "Hoy solo la empuñas con mods. Una motosierra, en un juego de zombis. Y la tiraron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 152.93,
+  "t1": 163.404,
+  "tipo": "video",
+  "texto": "En el diecisiete, la Fire Sale. Pero explicada por Samantha. En Kino der Toten, la Fire Sale reparte cajas misteriosas por todo el mapa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.404,
+  "t1": 172.288,
+  "tipo": "video",
+  "texto": "a diez puntos. Y suena una musiquita. En los archivos hay otra versión: Samantha anunciándola como en unos grandes almacenes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.288,
+  "t1": 176.898,
+  "tipo": "video",
+  "texto": "con risa y despedida incluidas. Escucha cómo iba a",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 176.898,
+  "t1": 192.93,
+  "tipo": "video",
+  "texto": "sonar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 192.93,
+  "t1": 197.247,
+  "tipo": "video",
+  "texto": "Número dieciséis. Los jefes de zombis de Blackout.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.247,
+  "t1": 204.524,
+  "tipo": "video",
+  "texto": "El Battle Royale de Black Ops 4 tenía zombis en algunas zonas del mapa. Pero el plan era más grande.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 204.524,
+  "t1": 214.521,
+  "tipo": "video",
+  "texto": "En los archivos están el Avogadro, el ente eléctrico de TranZit, y Brutus, el guardia de Alcatraz. Y el autobús de TranZit iba a recorrer el mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.521,
+  "t1": 222.93,
+  "tipo": "video",
+  "texto": "Cargado con herramientas, ahí está el Avogadro, flotando sobre Blackout. Nunca lo soltaron para los jugadores.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.93,
+  "t1": 232.751,
+  "tipo": "video",
+  "texto": "Antes del quince, dos comentarios del expediente anterior, de la misma semana. Yeison escribió: gran video, me gusta tu manera de editar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.751,
+  "t1": 240.201,
+  "tipo": "video",
+  "texto": "Y elcatpan lo resumió en tres palabras: que todo esto es slop de inteligencia artificial.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.201,
+  "t1": 250.43,
+  "tipo": "video",
+  "texto": "Tres palabras, cero datos. Gracias, Yeison. Y elcatpan: aquí van otros quince datos, para que practiques contando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 250.43,
+  "t1": 257.498,
+  "tipo": "video",
+  "texto": "En el quince, el cohete de Revelations. Revelations cerró la historia del Éter en Black Ops 3.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.498,
+  "t1": 266.668,
+  "tipo": "video",
+  "texto": "Y en su código hay cuatro órdenes que nunca se usan: abrir el panel del cohete, reparar el cohete, guardar la Llave de Invocación,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.668,
+  "t1": 276.423,
+  "tipo": "video",
+  "texto": "y meter la llave en el cohete. Un paso entero del Easter egg, borrado. Y nadie sabe de qué mapa iba a salir ese cohete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 276.423,
+  "t1": 282.776,
+  "tipo": "video",
+  "texto": "Lo único seguro es que la llave iba a viajar. Y se quedó en tierra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 282.776,
+  "t1": 291.383,
+  "tipo": "video",
+  "texto": "Número catorce. Perros infernales en Five. El mapa del Pentágono, con Kennedy, Nixon, Castro y McNamara,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.383,
+  "t1": 300.311,
+  "tipo": "video",
+  "texto": "nunca tuvo rondas de perros. Pero los cuatro tienen frases grabadas matándolos. Nixon habla de su propio perro, Checkers.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.311,
+  "t1": 308.208,
+  "tipo": "video",
+  "texto": "Y otras frases apuntan a que también iba a estar la Wunderwaffe. Y Kennedy deja muy claro lo que opina de los perros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 308.208,
+  "t1": 317.752,
+  "tipo": "video",
+  "texto": "Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.752,
+  "t1": 327.14,
+  "tipo": "video",
+  "texto": "En el trece, dos anunciadores que nunca hablaron. En Revelations, el doctor Monty y el Hombre Sombra grabaron las voces de los potenciadores:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.14,
+  "t1": 333.738,
+  "tipo": "video",
+  "texto": "munición máxima, muerte instantánea, liquidación. Los dos villanos del final de la saga,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 333.738,
+  "t1": 340.256,
+  "tipo": "video",
+  "texto": "cada uno con su propio Insta-Kill. Pero en el juego se quedó la voz demoníaca de siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 340.256,
+  "t1": 351.06,
+  "tipo": "video",
+  "texto": "Así sonaban. Número doce. El Ingeniero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 351.06,
+  "t1": 360.77,
+  "tipo": "video",
+  "texto": "Un zombi enorme, con una llave inglesa, pensado como jefe de un mapa de Black Ops 1. El jefe de Call of the Dead acabó siendo George Romero,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 360.77,
+  "t1": 367.8,
+  "tipo": "video",
+  "texto": "con su lámpara de rodaje. Y el Ingeniero se quedó en los archivos, con su modelo y sus sonidos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 367.8,
+  "t1": 377.93,
+  "tipo": "video",
+  "texto": "Hoy solo lo ves en Dead Ops Arcade, el minijuego, a partir de la ronda veintidós. Un jefe de verdad, degradado a maquinita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 377.93,
+  "t1": 385.789,
+  "tipo": "video",
+  "texto": "En el once, el choque que no fue. Black Ops 7. En Ashes of the Damned, Tessie, el autobús,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.789,
+  "t1": 392.262,
+  "tipo": "video",
+  "texto": "iba a estrellarse contra la pirámide. Lo contó Kevin Drew, de Treyarch, en un directo de preguntas:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 392.262,
+  "t1": 405.426,
+  "tipo": "video",
+  "texto": "lo quitaron porque llevaba la memoria del juego al límite, y porque había que rehacer la cabaña de Lakewood. Tessie sobrevivió al apocalipsis. Por falta de memoria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 405.426,
+  "t1": 412.856,
+  "tipo": "video",
+  "texto": "Un respiro antes del diez. Blacknoir dice que están chidos los videos. Geo, que es el video perfecto para comer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 412.856,
+  "t1": 421.793,
+  "tipo": "video",
+  "texto": "Y SLBr, que por esto paga el internet. SLBr, a partir de hoy esto cuenta como servicio esencial.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.793,
+  "t1": 429.053,
+  "tipo": "video",
+  "texto": "Y Eduardo aclaró una del expediente anterior: que eso solo pasaba en World at War, que si te movías caías más rápido,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.053,
+  "t1": 436.31,
+  "tipo": "video",
+  "texto": "y que los que lo recordaban son veteranos. Anotado, veterano. Número diez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 436.31,
+  "t1": 447.123,
+  "tipo": "video",
+  "texto": "Un modo entero, escondido en un disco. Cuando Black Ops 1 llegó a PlayStation 4, apareció en sus archivos un modo de zombis que nadie conocía:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 447.123,
+  "t1": 455.175,
+  "tipo": "video",
+  "texto": "un modo de defensa de torres. Cámara desde arriba, el cementerio lleno de zombis, y tú colocando torretas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.175,
+  "t1": 464.217,
+  "tipo": "video",
+  "texto": "Tiene hasta su menú de selección de torretas, terminado. Rayos, torretas, oleadas: otro juego, dentro de Black Ops.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 464.217,
+  "t1": 472.93,
+  "tipo": "video",
+  "texto": "Salió a la luz en julio de este año. Dieciséis años escondido en el disco, y nadie lo había visto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.93,
+  "t1": 481.089,
+  "tipo": "video",
+  "texto": "En el nueve, el TranZit original. Sin lava. En el making of oficial de Black Ops 2 se ve el pueblo de Town,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.089,
+  "t1": 488.708,
+  "tipo": "video",
+  "texto": "de noche, y no hay ni una gota de lava. El primer TranZit tenía menos niebla, un mapa más grande,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 488.708,
+  "t1": 497.527,
+  "tipo": "video",
+  "texto": "una ruta con casas, y una central eléctrica que parecía una fábrica. Tuvieron que condensarlo. El resultado ya lo conoces:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 497.527,
+  "t1": 507.232,
+  "tipo": "video",
+  "texto": "niebla, lava, y caminar quemándote los pies. Número ocho. El Alcatraz que no te dejaron ver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.232,
+  "t1": 514.952,
+  "tipo": "video",
+  "texto": "Mob of the Dead iba a ser mucho más grande: una fuga en balsa, una zona de agua con tiburones que espantabas con un arpón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 514.952,
+  "t1": 525.104,
+  "tipo": "video",
+  "texto": "vagonetas de mina, y una góndola hasta el tejado. En la versión alfa hay una sala con una silla eléctrica, y túneles de mina que nunca salieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.104,
+  "t1": 534.316,
+  "tipo": "video",
+  "texto": "Y en los bocetos, armas que no conociste: una Tesla enorme, una escopeta de cadena, y un cebo con cabeza de zombi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.316,
+  "t1": 540.316,
+  "tipo": "video",
+  "texto": "Una parte sí volvió: New Industries y la casa de máquinas reaparecieron cinco años después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 540.316,
+  "t1": 549.283,
+  "tipo": "video",
+  "texto": "en Blood of the Dead. Los tiburones, no. En el siete, el modo Zombies que Activision vetó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.283,
+  "t1": 556.603,
+  "tipo": "video",
+  "texto": "Infinity Ward hizo un prototipo de zombis para Modern Warfare dos mil diecinueve, con cientos de zombis a la vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 556.603,
+  "t1": 566.706,
+  "tipo": "video",
+  "texto": "En el arte conceptual hay soldados paseando zombis con correa, como si fueran perros. Ganó Spec Ops. Y uno de sus desarrolladores lo contó sin filtro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 566.706,
+  "t1": 574.733,
+  "tipo": "video",
+  "texto": "les dijeron que los zombis no pertenecen a Modern Warfare. Cuatro años después, Modern Warfare 3 salió con zombis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 574.733,
+  "t1": 582.689,
+  "tipo": "video",
+  "texto": "Nadie le avisó al que puso la regla. Número seis. Las habitaciones cerradas de Black Ops 4.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 582.689,
+  "t1": 592.648,
+  "tipo": "video",
+  "texto": "Casi todos los mapas de Zombies de Black Ops 4 tienen una sala escondida a la que no se puede entrar. En el código se llaman salas de la narrativa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 592.648,
+  "t1": 600.008,
+  "tipo": "video",
+  "texto": "Abierta con mods, la de Voyage of Despair tiene un pasillo, una puerta, y un libro lleno de símbolos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 600.008,
+  "t1": 609.383,
+  "tipo": "video",
+  "texto": "Y los bots del juego tienen rutas por dentro. La de Blood of the Dead sí la puedes pisar. Pero en el Alcatraz de Blackout, no en Zombies.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 609.383,
+  "t1": 617.93,
+  "tipo": "video",
+  "texto": "La última apareció en Alpha Omega. Todo apunta a un Easter egg gigante que nunca se terminó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 617.93,
+  "t1": 625.812,
+  "tipo": "video",
+  "texto": "En el cinco, el mapa de Caos que nunca salió. La historia de Caos, en Black Ops 4, terminó en Ancient Evil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 625.812,
+  "t1": 633.006,
+  "tipo": "video",
+  "texto": "Pero en las listas de partidas del juego hay un mapa más, con el nombre interno zeta eme blue.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 633.006,
+  "t1": 642.548,
+  "tipo": "video",
+  "texto": "En el código quedó hasta una sala del trono con cascada. Y el arma que iba a llevar, el Ojo de Apofis, acabó en Blackout y en el multijugador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 642.548,
+  "t1": 651.427,
+  "tipo": "video",
+  "texto": "El mapa nunca salió. El arma sí. Sin mapa. Número cuatro. Operation Requiem.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 651.427,
+  "t1": 662.524,
+  "tipo": "video",
+  "texto": "Así se llamaba por dentro la primera versión de Outbreak, en Cold War: un solo mapa gigante en los montes Urales, cuyas zonas cambiaban después de cada extracción.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.524,
+  "t1": 669.621,
+  "tipo": "video",
+  "texto": "En una versión de desarrollo se ve el menú con su nombre, y una Der Wunderfizz puesta en pleno mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 669.621,
+  "t1": 676.911,
+  "tipo": "video",
+  "texto": "Al final lo partieron en cinco: Golova, Ruka, Duga, Sanatorium y Alpine. Un mapa vivo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 676.911,
+  "t1": 685.55,
+  "tipo": "video",
+  "texto": "cortado en trozos. Antes del podio, una corrección. Syphon dice que la Blundergat morada sí existe,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 685.55,
+  "t1": 695.7,
+  "tipo": "video",
+  "texto": "pero solo en un mapa custom que rehízo Alcatraz, con cuatro Blundergat elementales. Entonces existe. Como mi Ferrari: en un mod.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 695.7,
+  "t1": 705.43,
+  "tipo": "video",
+  "texto": "Y viene al caso, porque el podio va justo de eso: cosas que sí existieron, y nunca llegaron a tu disco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.43,
+  "t1": 711.677,
+  "tipo": "video",
+  "texto": "Número tres. París. El cuarto pack de mapas de World at War iba a ser París:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 711.677,
+  "t1": 719.685,
+  "tipo": "video",
+  "texto": "la Torre Eiffel, con un teletransportador debajo, y bajo eso, las catacumbas. Se canceló para terminar Black Ops 1.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 719.685,
+  "t1": 728.915,
+  "tipo": "video",
+  "texto": "Y la idea de una tierra de nadie con teletransporte acabó en otro mapa: Moon. Las otras dos ideas del pack, una costa y un teatro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.915,
+  "t1": 736.548,
+  "tipo": "video",
+  "texto": "se convirtieron en dos mapas de Black Ops 1: el de la costa helada, y el del teatro. En Der Riese quedó la pista:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 736.548,
+  "t1": 743.128,
+  "tipo": "video",
+  "texto": "en un tablón, la foto de un zombi con la Torre Eiffel al fondo. Y el director de Zombies lo contó",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 743.128,
+  "t1": 756.7,
+  "tipo": "video",
+  "texto": "así. En el dos, el Origins original.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 756.7,
+  "t1": 763.07,
+  "tipo": "video",
+  "texto": "Antes de la excavación y los robots gigantes, Origins era un pueblo francés: un cementerio,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.07,
+  "t1": 770.47,
+  "tipo": "video",
+  "texto": "una iglesia con el generador dentro, y cámaras subterráneas inundadas que se cruzaban con un traje de Panzer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 770.47,
+  "t1": 780.992,
+  "tipo": "video",
+  "texto": "Se saltaba al zepelín con un teletransportador. Y la intro era otra, como un guion animado. En la versión de desarrollo todavía recorres las casas del pueblo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 780.992,
+  "t1": 789.26,
+  "tipo": "video",
+  "texto": "bajo la tormenta. Un pueblo entero, borrado para poner robots. Y el número uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 789.26,
+  "t1": 796.218,
+  "tipo": "video",
+  "texto": "El quinto pack de mapas de Black Ops 2. Nueve mapas clásicos rehechos en el motor de Black Ops 2:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 796.218,
+  "t1": 806.598,
+  "tipo": "video",
+  "texto": "los cuatro de World at War y los cinco de Black Ops 1, desde el primer búnker hasta la Luna. Se canceló. Durante años fue un mito de foro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 806.598,
+  "t1": 815.43,
+  "tipo": "video",
+  "texto": "Hasta que en diciembre de dos mil veinticuatro se filtró la versión del diez de julio de dos mil trece, y se pudo jugar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 815.43,
+  "t1": 822.84,
+  "tipo": "video",
+  "texto": "Ahí está Verrückt, con la Jet Gun. El primer búnker, con la Ballista en la pared. Shi No Numa, con su pantano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 822.84,
+  "t1": 831.52,
+  "tipo": "video",
+  "texto": "La caja de Der Riese. Five, con un arma dibujada con tiza en la pared. Y Moon, con el HUD de Black Ops 2.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 831.52,
+  "t1": 842.974,
+  "tipo": "video",
+  "texto": "La idea volvió en Black Ops 3, y la vendieron como Zombies Chronicles. Pero ya estaba hecha. En un disco, desde dos mil trece.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 842.974,
+  "t1": 848.794,
+  "tipo": "video",
+  "texto": "Expediente cerrado. Veinte cosas que existieron, y que nunca llegaste a jugar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 848.794,
+  "t1": 857.404,
+  "tipo": "video",
+  "texto": "Y una pregunta para la comunidad. Uriel recuerda haber jugado en un ciber, en dos mil quince, un mapa de Black Ops 2 parecido a Origins:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 857.404,
+  "t1": 866.854,
+  "tipo": "video",
+  "texto": "una torre, nevando, empezando con una Kar98, y los gigantes asomando por las ventanas. En Xbox 360.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 866.854,
+  "t1": 874.354,
+  "tipo": "video",
+  "texto": "Nada de esta lista encaja. ¿Alguien lo reconoce? Escríbelo. Los mejores comentarios salen en el siguiente expediente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 874.354,
+  "t1": 883.75,
+  "tipo": "video",
+  "texto": "Y si te gustó, en el canal tienes los veinte efectos Mandela de los Zombies. Suscríbete. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

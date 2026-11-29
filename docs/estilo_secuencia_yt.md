@@ -250,6 +250,8 @@ Velocidad medida: 4 clips en 37 s con `-j 4` (≈ 100 clips de un video de 15 mi
   puede devolver OTRA zona («Desolace Meisio» → Feralas, «Un'Goro Crater Meisio» → Crestagrana): leer el TÍTULO en la salida de `bajar`
   antes del mosaico. Planos de ambiente casi fijos (Meisio parado) se salvan con `CAMARA = {"scene-NNN": dict(a=(1,0,0), b=(1.15,0,-.1))}`
   en efectos.py (acercamiento lento) en vez de rehacer.
+  OJO (29-nov, cod_zombies_eliminado): `CAMARA` solo se aplica a FOTOS (`Imagen`, secuencia.py:755); en un beat de CLIP de video
+  no hace nada. Para quitar números/marcas de un clip: `SECUENCIA["recorte_por"]` (acepta tupla izq, arriba, der, abajo).
 
 ## Filtros automáticos (`_apto`, `_juzgar`)
 - Duración del video 90 s – 240 min; fuera títulos con reaction/podcast/tier list/news/shorts; `evitar_canales`.

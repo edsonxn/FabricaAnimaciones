@@ -32,6 +32,11 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       depende | retcon | vuelve | desconocido | retirado | preso)
   servicio(nombre, foto, filas)       (24-nov-2026) HOJA DE SERVICIO: retrato + una fila por juego (juego, año, estado, nota) con
                                       píldora de color; la última fila (el destino final) en ámbar
+  borrado(nombre, foto, juego, motivo, estado)  (29-nov-2026, cod_zombies_eliminado) ARCHIVO RECUPERADO: imagen real con
+                                      fallo de senal, nombre/juego escritos; marca 0 = SELLO (eliminado | cancelado | vetado |
+                                      recortado | sin_usar | cambiado | rescatado | custom; rojo -> imagen a B/N), marca 1 = motivo
+  carpeta(ruta, archivos, resalta)    (29-nov-2026) EXPLORADOR DE ARCHIVOS del juego: filas (nombre, tamano, etiqueta) con icono
+                                      de extension, una por marca; las resaltadas en ambar con etiqueta roja; `nota` al final
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -323,7 +328,7 @@ def radio(indicativo, texto="", origen="RADIO / CANAL TÁCTICO", w=900):
     """Transmisión de radio: indicativo grande en verde de visión nocturna, onda que vibra mientras «habla», texto debajo."""
     h = 220 if texto else 170
     fo = fuente("mb", 22)
-    fi = ajustar(indicativo.upper(), "b", 68, w - 120, peso="Bold Condensed")
+    fi = ajustar(indicativo.upper(), "b", 68, w - 420, peso="Bold Condensed")   # 29-nov-2026: deja sitio a la onda (antes la pisaba)
     ft = ajustar(texto, "b", 32, w - 120, peso="Light Condensed") if texto else None
     rng = np.random.default_rng(len(indicativo))
     fases = rng.uniform(0, 6.28, 64)
@@ -1269,5 +1274,145 @@ def servicio(nombre, foto, filas, titulo="HOJA DE SERVICIO", w=1240):
                                     outline=col + (int(240 * a),), width=3)
                 _txt(d, (px, y), rot, fE, col, "mm", 255 * a, track=1)
             y += filah
+        return _salida(im, dt, dur)
+    return fn
+
+
+
+# ------------------------------------------------------------------ 29-nov-2026 (cod_zombies_eliminado): borrado y carpeta
+_BORR = {"eliminado": (ROJO, "ELIMINADO"), "cancelado": (ROJO, "CANCELADO"), "vetado": (ROJO, "VETADO"),
+         "recortado": (AMBAR, "RECORTADO"), "sin_usar": (AMBAR, "SIN USAR"), "cambiado": (AMBAR, "SE CAMBIÓ"),
+         "rescatado": (VERDE, "VOLVIÓ"), "custom": (VERDE, "SOLO EN MODS")}
+
+
+def _parte(texto, f, ancho, maxl=3):
+    out, cur = [], ""
+    for p in texto.split():
+        if cur and _ancho(cur + " " + p, f) > ancho:
+            out.append(cur)
+            cur = p
+        else:
+            cur = (cur + " " + p).strip()
+    if cur:
+        out.append(cur)
+    return out[:maxl]
+
+
+def borrado(nombre, foto, juego, motivo=None, estado="eliminado", cabecera="ARCHIVO RECUPERADO / EXPEDIENTE 141", w=980):
+    """ARCHIVO RECUPERADO: la imagen REAL entra con fallo de señal (franjas desplazadas que se asientan), el nombre y el
+    juego se escriben, y en la marca 0 (o al 55 % del tiempo) cae el SELLO del estado (eliminado | cancelado | vetado |
+    recortado | sin_usar | cambiado | rescatado | custom); con sello rojo la imagen pasa a B/N. `motivo` sale con la marca 1
+    (o 0,5 s después del sello). Cierra cada puesto de una lista de cosas eliminadas."""
+    col, rot = _BORR[estado]
+    lado = 300
+    h = lado + 110
+    img = _retrato(foto, lado)
+    img_bn = _retrato(foto, lado, bn=True)
+    ancho_t = w - lado - 110
+    ft = fuente("mb", 22)
+    fN = ajustar(nombre.upper(), "b", 58, ancho_t, peso="Bold Condensed")
+    fJ = ajustar(juego.upper(), "mb", 24, ancho_t, minimo=14)
+    fM = fuente("b", 32, "SemiLight Condensed")
+    fS = fuente("b", 64, "Bold Condensed")
+    lin = _parte(motivo, fM, ancho_t) if motivo else []
+
+    def fn(dt, dur, marcas):
+        im, M = _cristal(w, h, alfa=.82)
+        d = ImageDraw.Draw(im)
+        _escuadras(d, M, M, M + w, M + h, 220 * _eo(dt / .3))
+        _txt(d, (M + 30, M + 34), cabecera[:int(max(0, (dt - .05) * 70))], ft, AMBAR, "lm", 255, track=2)
+        mk = list(marcas or [])
+        if not mk:
+            mk = [dur * .55]
+        if len(mk) < 2:
+            mk.append(mk[0] + .5)
+        t_s, t_m = mk[0], mk[1]
+        sellado = dt >= t_s
+        base = img_bn if (sellado and col == ROJO) else img
+        x0, y0 = M + 30, M + 70
+        g = 1 - _eo((dt - .1) / .55)                        # fallo de señal que se asienta
+        if g > 0:
+            capa = Image.new("RGBA", base.size, (0, 0, 0, 0))
+            for k in range(0, lado, 12):
+                off = int(g * 60 * math.sin(k * 1.7 + dt * 40))
+                capa.alpha_composite(base.crop((0, k, lado, min(lado, k + 12))), (max(0, min(lado - 1, off)), k))
+        else:
+            capa = base
+        a = _eo((dt - .05) / .25)
+        if a > 0:
+            c2 = capa.copy()
+            c2.putalpha(c2.getchannel("A").point(lambda v: int(v * a)))
+            im.alpha_composite(c2, (int(x0), int(y0)))
+            d.rectangle((x0 - 2, y0 - 2, x0 + lado + 1, y0 + lado + 1), outline=(col if sellado else BLANCO) + (int(200 * a),), width=3)
+        tx = x0 + lado + 40
+        _txt(d, (tx, y0 + 36), nombre.upper()[:int(max(0, (dt - .25) * 45))], fN, BLANCO, "lm", 255)
+        _txt(d, (tx, y0 + 94), juego.upper()[:int(max(0, (dt - .45) * 50))], fJ, GRIS, "lm", 240, track=1)
+        if dt >= t_m:
+            n_vis = int((dt - t_m) * 60)
+            for i, s in enumerate(lin):
+                _txt(d, (tx, y0 + 156 + i * 42), s[:max(0, n_vis - i * 25)], fM, HUESO, "lm", 240)
+        if sellado:
+            v = dt - t_s
+            s = 1.6 - .6 * _eo(v / .18)
+            f = fuente("b", int(64 * s), "Bold Condensed")
+            tw = _ancho(rot, fS) + 60
+            sx, sy = x0 + lado / 2, y0 + lado - 50
+            al = 255 * _eo(v / .12)
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            dc.rectangle((sx - tw / 2, sy - 40, sx + tw / 2, sy + 40), outline=col + (int(al),), width=6, fill=(0, 0, 0, int(al * .55)))
+            _txt(dc, (sx, sy), rot, f, col, "mm", al, track=3)
+            capa = capa.rotate(-7, center=(sx, sy), resample=Image.BICUBIC)
+            im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def carpeta(ruta, archivos, resalta=(), nota=None, w=1120, cols=("NOMBRE", "TAMAÑO", "ESTADO")):
+    """EXPLORADOR DE ARCHIVOS del juego (lo que encontraron los mineros de datos): la `ruta` se escribe arriba y cada
+    archivo (nombre, tamaño, etiqueta) entra como fila con su icono de extensión, una por marca (o repartidas en el 60 %).
+    Las filas en `resalta` se iluminan en ámbar con la etiqueta en rojo (SIN USAR, BORRADO…). `nota` abajo con la marca extra.
+    `cols` = cabeceras de las tres columnas (la segunda puede ser el mapa o el juego: nunca inventar tamaños)."""
+    n = len(archivos)
+    fh = 58
+    h = 120 + n * fh + (64 if nota else 26)
+    ft = fuente("mb", 24)
+    fe = fuente("mb", 16)
+    fq = fuente("mb", 22)
+    fno = fuente("b", 32, "Bold Condensed")
+    fa = [ajustar(a[0], "m", 28, w - 480, minimo=16) for a in archivos]
+
+    def fn(dt, dur, marcas):
+        im, M = _cristal(w, h, alfa=.88)
+        d = ImageDraw.Draw(im)
+        _escuadras(d, M, M, M + w, M + h, 220 * _eo(dt / .3))
+        _txt(d, (M + 30, M + 40), "> " + ruta[:int(max(0, (dt - .05) * 60))], ft, AMBAR, "lm", 255, track=1)
+        d.line((M + 26, M + 70, M + w - 26, M + 70), fill=GRIS + (110,), width=1)
+        _txt(d, (M + 110, M + 92), cols[0], fe, GRIS, "lm", 200, track=2)
+        _txt(d, (M + w - 340, M + 92), cols[1], fe, GRIS, "lm", 200, track=2)
+        _txt(d, (M + w - 200, M + 92), cols[2], fe, GRIS, "lm", 200, track=2)
+        k = n + (1 if nota else 0)
+        ts = list(marcas) if marcas else [dur * .6 * (i + 1) / k for i in range(k)]
+        while len(ts) < k:
+            ts.append(ts[-1] + .6 if ts else .3)
+        for i, (nom, tam, eti) in enumerate(archivos):
+            u = _eo((dt - ts[i]) / .25)
+            if u <= 0:
+                continue
+            y = M + 136 + i * fh
+            hi = i in resalta
+            if hi:
+                d.rectangle((M + 20, y - 25, M + w - 20, y + 25), fill=AMBAR + (int(40 * u),), outline=AMBAR + (int(190 * u),), width=2)
+            ext = nom.rsplit(".", 1)[-1].upper()[:4] if "." in nom else "DIR"
+            d.rectangle((M + 34, y - 20, M + 88, y + 20), outline=(AMBAR if hi else GRIS) + (int(230 * u),), width=2)
+            _txt(d, (M + 61, y), ext, fe, AMBAR if hi else BLANCO, "mm", 255 * u)
+            _txt(d, (M + 110, y), nom[:int(max(0, (dt - ts[i]) * 70))], fa[i], BLANCO if hi else HUESO, "lm", 255 * u)
+            _txt(d, (M + w - 340, y), tam, fq, GRIS, "lm", 220 * u)
+            if eti:
+                _txt(d, (M + w - 200, y), eti.upper(), fq, ROJO if hi else VERDE, "lm", 255 * u, track=1)
+        if nota:
+            u = _eo((dt - ts[n]) / .35)
+            if u > 0:
+                _txt(d, (M + w / 2, M + h - 36), nota.upper(), fno, ROJO, "mm", 255 * u, track=2)
         return _salida(im, dt, dur)
     return fn

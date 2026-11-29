@@ -65,6 +65,8 @@ def _blender(args):
         bpy.data.objects.remove(o, do_unlink=True)
 
     opaco = estilo in ("arcilla", "comic", "plano")
+    producto = args.get("producto", "botella")      # "botella" (PET) o "lata" (aluminio; 29-nov-2026, mpm_monster)
+    lata = producto == "lata"
 
     # ---------------------------------------------------------------- materiales por estilo
     def nodos(m):
@@ -268,6 +270,19 @@ def _blender(args):
         P["molde"] = P["acero"]
         mundo, mundo_f = (0, 0, .004), 1.0
 
+    if lata:   # lata negra impresa con franja verde, tapa de aluminio, bebida verde-amarilla (genérica: sin logos)
+        if estilo == "realista":
+            P["botella"] = principled("lata", (.03, .03, .035), metal=.85, rugoso=.28, capa=.4)
+            P["etiqueta"] = principled("franja", (.20, .85, .05), metal=.5, rugoso=.3, emis=(.2, .9, .05), emis_f=.25)
+            P["tapa"] = principled("alu", (.85, .86, .88), metal=1, rugoso=.25)
+            P["liquido"] = principled("energetica", (.55, .62, .08), rugoso=.05, capa=.6)
+        elif estilo == "arcilla":
+            P["botella"] = principled("lata_arc", (.16, .16, .18), rugoso=1.0)
+            P["etiqueta"] = principled("franja_arc", (.42, .78, .30), rugoso=1.0)
+            P["tapa"] = principled("alu_arc", (.80, .80, .80), rugoso=1.0)
+            P["liquido"] = principled("energ_arc", (.80, .82, .36), rugoso=1.0)
+    P["alu"] = P["tapa"] if lata else P["acero"]
+
     # ---------------------------------------------------------------- geometría
     def malla(nombre, verts, caras, mat, suave=True):
         me = bpy.data.meshes.new(nombre)
@@ -279,8 +294,8 @@ def _blender(args):
         me.materials.append(mat)
         return me
 
-    def torno(nombre, perfil, mat, seg=40):
-        """Sólido de revolución: perfil = [(r, z)] de abajo arriba."""
+    def torno(nombre, perfil, mat, seg=40, abajo=True, arriba=True):
+        """Sólido de revolución: perfil = [(r, z)] de abajo arriba. abajo/arriba=False deja la boca abierta (lata sin tapa)."""
         verts, caras = [], []
         for r, z in perfil:
             for k in range(seg):
@@ -294,8 +309,10 @@ def _blender(args):
         verts.append((0, 0, perfil[0][1])); c0 = len(verts) - 1
         verts.append((0, 0, perfil[-1][1])); c1 = len(verts) - 1
         for k in range(seg):
-            caras.append((c0, (k + 1) % seg, k))
-            caras.append((c1, (n - 1) * seg + k, (n - 1) * seg + (k + 1) % seg))
+            if abajo:
+                caras.append((c0, (k + 1) % seg, k))
+            if arriba:
+                caras.append((c1, (n - 1) * seg + k, (n - 1) * seg + (k + 1) % seg))
         return malla(nombre, verts, caras, mat)
 
     def obj(nombre, me, loc=(0, 0, 0), padre=None):
@@ -335,7 +352,9 @@ def _blender(args):
     for (x0, y0, x1, y1) in [(-3.0, -3.2, 3.2, -3.08), (-3.0, 3.08, 3.2, 3.2), (3.08, -3.2, 3.2, 3.2)]:
         caja("linea", x0, y0, .002, x1, y1, .006, P["acento"])
 
-    if toma != "soplado":
+    if toma == "embutido":
+        _embutido(bpy, sc, P, obj, torno, caja, cil, nfr, fps)
+    elif toma != "soplado":
         # bandas (entrada y = -R, salida y = +R) con patas y guías
         for yb in (-R, R):
             caja("banda", -26, yb - .17, Z0 - .08, 0, yb + .17, Z0, P["banda"])
@@ -371,24 +390,38 @@ def _blender(args):
         xt = -2.4
         caja("tapadora_col", xt - .2, R + .45, 0, xt + .2, R + .8, 2.1, P["acero_osc"])
         caja("tapadora_brazo", xt - .18, R - .15, 1.85, xt + .18, R + .8, 2.05, P["acero_osc"])
-        cabeza = cil("tapadora_cab", .1, 1.36, 1.85, P["valvula"], loc=(xt, R, 0), seg=20)
+        cabeza = cil("tapadora_cab", .1, Z0 + (.56 if not lata else .40), 1.85, P["valvula"], loc=(xt, R, 0), seg=20)
         obj("tolva_tapas", torno("tolva_tapas", [(.12, 2.1), (.32, 2.45), (.32, 2.6)], P["acento"], 24), (xt, R + .62, 0))
         # etiquetadora
         xe = -4.6
         caja("etiq_base", xe - .45, R - 1.15, 0, xe + .45, R - .35, Z0 + .05, P["acero_osc"])
-        tambor = cil("etiq_tambor", .28, Z0 + .05, Z0 + .55, P["etiqueta"], loc=(xe, R - .7, 0), seg=40)
-        rollo = cil("etiq_rollo", .22, Z0 + .05, Z0 + .45, P["etiqueta"], loc=(xe - .3, R - .95, 0), seg=32)
+        if not lata:
+            tambor = cil("etiq_tambor", .28, Z0 + .05, Z0 + .55, P["etiqueta"], loc=(xe, R - .7, 0), seg=40)
+            rollo = cil("etiq_rollo", .22, Z0 + .05, Z0 + .45, P["etiqueta"], loc=(xe - .3, R - .95, 0), seg=32)
+        else:   # lata: ya viene impresa → codificador láser (cabezal amarillo) en vez de etiquetadora
+            tambor = caja("laser_cab", xe - .12, R - .5, Z0 + .05, xe + .12, R - .22, Z0 + .3, P["acento"])
+            rollo = None
 
         # botellas
-        perfil = [(.0, 0), (.085, 0), (.1, .02), (.1, .11), (.088, .16), (.1, .21), (.1, .30), (.085, .34), (.045, .42),
-                  (.032, .45), (.032, .5)]
-        me_bot = torno("botella", perfil, P["botella"], 32)
-        k_liq = .9 if not opaco else 1.012
-        perfil_l = [(r * k_liq, z) for r, z in perfil if z <= .42]
-        perfil_l = [(0, .008)] + [(r, max(z, .008)) for r, z in perfil_l[1:]]
-        me_liq = torno("liquido", perfil_l, P["liquido"], 32)
-        me_tapa = torno("tapa", [(.0, .495), (.038, .495), (.038, .53), (.03, .535)], P["tapa"], 24)
-        me_etq = torno("etiqueta", [(.104, 0), (.104, .09)], P["etiqueta"], 32)
+        if not lata:
+            perfil = [(.0, 0), (.085, 0), (.1, .02), (.1, .11), (.088, .16), (.1, .21), (.1, .30), (.085, .34), (.045, .42),
+                      (.032, .45), (.032, .5)]
+            me_bot = torno("botella", perfil, P["botella"], 32)
+            k_liq = .9 if not opaco else 1.012
+            perfil_l = [(r * k_liq, z) for r, z in perfil if z <= .42]
+            perfil_l = [(0, .008)] + [(r, max(z, .008)) for r, z in perfil_l[1:]]
+            me_liq = torno("liquido", perfil_l, P["liquido"], 32)
+            me_tapa = torno("tapa", [(.0, .495), (.038, .495), (.038, .53), (.03, .535)], P["tapa"], 24)
+            me_etq = torno("etiqueta", [(.104, 0), (.104, .09)], P["etiqueta"], 32)
+            Z_ETQ = .205
+        else:   # lata de 473 ml (66 × 168 mm, ×2): abierta arriba; la bebida sube por dentro; la tapa baja y se engargola
+            perfil = [(.0, 0), (.046, 0), (.06, .01), (.066, .03), (.066, .30), (.06, .322), (.055, .336)]
+            me_bot = torno("lata", perfil, P["botella"], 40, arriba=False)
+            me_liq = torno("liquido", [(0, .01), (.058, .01), (.063, .03), (.063, .30), (.057, .318)], P["liquido"], 40)
+            me_tapa = torno("tapa", [(.0, .332), (.054, .332), (.058, .342), (.052, .345), (.0, .343)], P["tapa"], 40)
+            me_etq = torno("etiqueta", [(.0672, 0), (.0672, .11)], P["etiqueta"], 40, abajo=False, arriba=False)
+            Z_ETQ = .12
+        SUBE = (.5 - .336) if lata else 0.0     # en la llenadora la mesa sube la lata hasta la válvula (como en las reales)
 
         pivotes = []
         for k in range(-60, 36):
@@ -398,7 +431,7 @@ def _blender(args):
             obj(f"bot{k}", me_bot, padre=piv)
             liq = obj(f"liq{k}", me_liq, padre=piv)
             tapa = obj(f"tapa{k}", me_tapa, padre=piv)
-            etq = obj(f"etq{k}", me_etq, (0, 0, .205), piv)
+            etq = obj(f"etq{k}", me_etq, (0, 0, Z_ETQ), piv)
             pivotes.append((s0, piv, liq, tapa, etq))
 
         # ---------------------------------------------------------------- animación (clave por cuadro)
@@ -411,15 +444,19 @@ def _blender(args):
             gira.keyframe_insert("rotation_euler", frame=f)
             cabeza.rotation_euler = (0, 0, t * 9)
             cabeza.keyframe_insert("rotation_euler", frame=f)
-            tambor.rotation_euler = (0, 0, -t * 3)
-            tambor.keyframe_insert("rotation_euler", frame=f)
-            rollo.rotation_euler = (0, 0, t * 2)
-            rollo.keyframe_insert("rotation_euler", frame=f)
+            if rollo is not None:
+                tambor.rotation_euler = (0, 0, -t * 3)
+                tambor.keyframe_insert("rotation_euler", frame=f)
+                rollo.rotation_euler = (0, 0, t * 2)
+                rollo.keyframe_insert("rotation_euler", frame=f)
             for s0, piv, liq, tapa, etq in pivotes:
                 s = s0 + V * t
                 x, y = ruta(s)
                 vis = -22 < x < 6
-                piv.location = (x, y, Z0) if vis else (x, y, -5)
+                zl = Z0
+                if SUBE:   # sube al entrar al carrusel y baja al salir
+                    zl += SUBE * _suave((s - LIN + .6) / .6) * (1 - _suave((s - LIN - ARCO) / .6))
+                piv.location = (x, y, zl) if vis else (x, y, -5)
                 piv.rotation_euler = (0, 0, s * 1.3)
                 piv.keyframe_insert("location", frame=f)
                 piv.keyframe_insert("rotation_euler", frame=f)
@@ -431,7 +468,7 @@ def _blender(args):
                 tapa.location = (0, 0, .16 * (1 - _suave(kt)))
                 tapa.keyframe_insert("scale", frame=f)
                 tapa.keyframe_insert("location", frame=f)
-                ke = _suave((s - S_ETIQ + .35) / .35)
+                ke = 1.0 if lata else _suave((s - S_ETIQ + .35) / .35)
                 etq.scale = (1, 1, ke) if ke > 0 else (.001, .001, .001)
                 etq.keyframe_insert("scale", frame=f)
 
@@ -443,7 +480,7 @@ def _blender(args):
                     for kp in fc.keyframe_points:
                         kp.interpolation = "LINEAR"
 
-    else:
+    elif toma == "soplado":
         _soplado(bpy, sc, P, obj, torno, caja, cil, nfr, fps)
 
     # ---------------------------------------------------------------- cámara orbital
@@ -458,6 +495,7 @@ def _blender(args):
         "tapadora": ((xt_, R, 1.3), 3.2, 2.6, 2.0, 1.6, -125, -60, 35),
         "etiquetadora": ((xe_, R - .25, 1.1), 3.6, 2.9, 2.1, 1.6, -115, -55, 35),
         "soplado": ((0, 0, 1.42), 3.5, 2.8, 1.95, 1.55, -130, -50, 40),
+        "embutido": ((0, 0, 1.22), 2.5, 2.1, 1.75, 1.45, -130, -60, 40),
     }
     tgt, r0, r1, z0, z1, th0, th1, lente = TOMAS[toma]
     objetivo.location = tgt
@@ -669,6 +707,68 @@ def _soplado(bpy, sc, P, obj, torno, caja, cil, nfr, fps):
         pre.keyframe_insert("rotation_euler", frame=f)
 
 
+def _embutido(bpy, sc, P, obj, torno, caja, cil, nfr, fps):
+    """Fábrica de latas (29-nov-2026, mpm_monster): el disco de aluminio se vuelve COPA (prensa de copas) y el punzón la empuja
+    por los anillos de planchado hasta ser una lata alta y delgada; luego la impresión. Anillos translúcidos = vista en corte."""
+    Z = 0.9
+    E = 2.0
+    caja("mesa_emb", -.9, -.6, 0, .9, .6, Z - .02, P["acero_osc"])
+    seg = 48
+    # perfiles con el MISMO número de puntos (claves de forma): disco → copa → lata
+    disco = [(.0, 0), (.04, 0), (.08, 0), (.11, 0), (.13, 0), (.14, .002), (.141, .004), (.141, .006)]
+    copa = [(.0, 0), (.04, 0), (.07, 0), (.085, .008), (.09, .02), (.09, .06), (.09, .085), (.09, .09)]
+    lata = [(.0, 0), (.04, 0), (.055, 0), (.062, .012), (.066, .03), (.066, .2), (.066, .33), (.066, .34)]
+    me = torno("pieza", [(r * E, z * E) for r, z in disco], P["alu"], seg, arriba=False)
+    pieza = obj("pieza", me, (0, 0, Z))
+    pieza.shape_key_add(name="base")
+    for nombre, perfil in (("copa", copa), ("lata", lata)):
+        k = pieza.shape_key_add(name=nombre, from_mix=False)
+        pts = []
+        for r, z in perfil:
+            for j in range(seg):
+                a = 2 * math.pi * j / seg
+                pts.append((r * E * math.cos(a), r * E * math.sin(a), z * E))
+        pts.append((0, 0, perfil[0][1] * E))
+        pts.append((0, 0, perfil[-1][1] * E))
+        for v, c in zip(pieza.data.shape_keys.key_blocks[nombre].data, pts):
+            v.co = c
+    # impresión: franja que aparece al final (la lata sale decorada)
+    franja = obj("franja", torno("franja", [(.0675 * E, .12 * E), (.0675 * E, .23 * E)], P["etiqueta"], seg, False, False), (0, 0, Z))
+    cuerpo = obj("pintura", torno("pintura", [(.0672 * E, .03 * E), (.0672 * E, .33 * E)], P["botella"], seg, False, False), (0, 0, Z))
+    # anillos de planchado (translúcidos) y punzón
+    m = P.get("molde") or P["acero"]
+    anillos = []
+    for i, (r, z) in enumerate(((.15, .02), (.11, .1), (.085, .2), (.072, .3))):
+        o = obj(f"anillo{i}", torno(f"anillo{i}", [(r * E, 0), (r * E + .05, 0), (r * E + .05, .035), (r * E, .035)], m, 40), (0, 0, Z + z * E))
+        anillos.append(o)
+    punzon = cil("punzon", .062 * E, 0, 1.3, P["acero_osc"], loc=(0, 0, Z + .75), seg=32)
+    sc.render.fps = fps
+    sc.frame_start, sc.frame_end = 1, nfr
+    T = nfr / fps
+
+    def tramo(t, a, b):
+        return _suave((t - a) / max(1e-6, b - a))
+    for f in range(1, nfr + 1):
+        t = (f - 1) / fps * (12.0 / max(T, 1e-6))          # guion de 12 s aunque el clip dure otra cosa
+        kb = pieza.data.shape_keys.key_blocks
+        kb["lata"].value = tramo(t, 4.2, 7.4)
+        kb["copa"].value = tramo(t, 1.2, 3.0) * (1 - kb["lata"].value)   # las claves se SUMAN: copa → lata sin encoger
+        kb["copa"].keyframe_insert("value", frame=f)
+        kb["lata"].keyframe_insert("value", frame=f)
+        baja = tramo(t, .8, 3.0) * (1 - tramo(t, 3.2, 4.0)) * .55 + tramo(t, 4.2, 7.4) * (1 - tramo(t, 8.0, 9.2))
+        punzon.location = (0, 0, Z + .75 - .62 * baja)
+        punzon.keyframe_insert("location", frame=f)
+        for o in anillos:                       # los anillos se apartan al final para lucir la lata
+            o.location = (0, 1.4 * tramo(t, 8.6, 9.8), o.location.z)
+            o.keyframe_insert("location", frame=f)
+        pint = tramo(t, 9.8, 11.0)
+        for o in (franja, cuerpo):
+            o.scale = (1, 1, pint) if pint > 0 else (.001, .001, .001)
+            o.keyframe_insert("scale", frame=f)
+        pieza.rotation_euler = (0, 0, t * .6)
+        pieza.keyframe_insert("rotation_euler", frame=f)
+
+
 def _args(lista):
     out, i = {}, 0
     while i < len(lista):
@@ -719,7 +819,7 @@ def comparar(carpeta, seg=6, muestras=32, estilos=ESTILOS, ancho=1920, alto=1080
     return final
 
 
-def tomas(salida, estilo, lista, muestras=24, ancho=1920, alto=1080):
+def tomas(salida, estilo, lista, muestras=24, ancho=1920, alto=1080, producto="botella"):
     """Renderiza las tomas de un video en un estilo: lista = [(toma, segundos)] → <salida>/<toma>.mp4 (retoma si se corta)."""
     import subprocess
     import time
@@ -733,7 +833,7 @@ def tomas(salida, estilo, lista, muestras=24, ancho=1920, alto=1080):
         if falta:
             subprocess.run([BLENDER, "-b", "--factory-startup", "--python", aqui, "--", "--estilo", estilo, "--toma", toma,
                             "--salida", d, "--seg", str(seg), "--muestras", str(muestras), "--ancho", str(ancho), "--alto", str(alto),
-                            "--desde", str(max(1, falta - 1))], check=True,
+                            "--desde", str(max(1, falta - 1)), "--producto", producto], check=True,
                            stdout=open(os.path.join(salida, f"_{toma}.log"), "w"), stderr=subprocess.STDOUT)
         subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-framerate", "30", "-i", os.path.join(d, "f_%04d.png"),
                         "-vf", "scale=1920:1080:flags=lanczos", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p",
@@ -748,7 +848,8 @@ if __name__ == "__main__":
         a = _args(sys.argv[1:])
         if a.get("tomas"):
             lista = [(x.split(":")[0], float(x.split(":")[1])) for x in a["lista"].split(",")]
-            tomas(a["tomas"], a["estilo"], lista, int(a.get("muestras", 24)), int(a.get("ancho", 1920)), int(a.get("alto", 1080)))
+            tomas(a["tomas"], a["estilo"], lista, int(a.get("muestras", 24)), int(a.get("ancho", 1920)), int(a.get("alto", 1080)),
+                  a.get("producto", "botella"))
         elif a.get("comparar"):
             comparar(a["comparar"], float(a.get("seg", 6)), int(a.get("muestras", 32)),
                      a["estilos"].split(",") if a.get("estilos") else ESTILOS, int(a.get("ancho", 1920)), int(a.get("alto", 1080)))

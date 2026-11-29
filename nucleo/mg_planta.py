@@ -297,6 +297,123 @@ def _icono(d, tipo, cx, cy, s, col, a, t):
         d.polygon([(cx - s * .06, cy - s * .45), (cx - s * .17, cy - s * .18), (cx - s * .12, cy + s * .05),
                    (cx - s * .17, cy + s * .42), (cx + s * .17, cy + s * .42), (cx + s * .12, cy + s * .05),
                    (cx + s * .17, cy - s * .18), (cx + s * .06, cy - s * .45)], outline=c, width=lw)
+    # --- latas (mpm_monster, 29-nov-2026) ---
+    elif tipo == "bobina":         # rollo de lámina que se desenrolla
+        r = s * .3
+        d.ellipse((cx - s * .3 - r, cy - r, cx - s * .3 + r, cy + r), outline=c, width=lw)
+        for k in (1, 2):
+            rr = r * k / 3
+            d.ellipse((cx - s * .3 - rr, cy - rr, cx - s * .3 + rr, cy + rr), outline=c, width=max(1, lw - 2))
+        d.line((cx - s * .3, cy + r, cx + s * .45, cy + r), fill=c, width=lw)
+        xx = cx - s * .2 + ((t * 40) % (s * .6))
+        d.line((xx, cy + r - 8, xx, cy + r + 8), fill=c, width=2)
+    elif tipo == "prensa":         # prensa de copas: el pistón baja sobre la lámina y sale un vasito
+        yy = cy - s * .42 + s * .18 * abs(math.sin(t * 4))
+        d.rectangle((cx - s * .14, yy, cx + s * .14, yy + s * .14), fill=c)
+        d.line((cx, cy - s * .55, cx, yy), fill=c, width=lw)
+        d.line((cx - s * .45, cy, cx + s * .45, cy), fill=c, width=lw)
+        d.arc((cx - s * .16, cy + s * .06, cx + s * .16, cy + s * .36), 0, 180, fill=c, width=lw)
+        d.line((cx - s * .16, cy + s * .21, cx - s * .16, cy + s * .1), fill=c, width=lw)
+        d.line((cx + s * .16, cy + s * .21, cx + s * .16, cy + s * .1), fill=c, width=lw)
+    elif tipo == "estirado":       # copa que crece hacia arriba a través de anillos
+        alto = s * (.2 + .5 * abs(math.sin(t * 2)))
+        d.rounded_rectangle((cx - s * .12, cy + s * .4 - alto, cx + s * .12, cy + s * .4), 5, outline=c, width=lw)
+        for k in range(3):
+            yy = cy + s * (.3 - k * .2)
+            ww = s * (.2 - k * .02)
+            d.line((cx - ww - s * .12, yy, cx - ww, yy), fill=c, width=lw)
+            d.line((cx + ww, yy, cx + ww + s * .12, yy), fill=c, width=lw)
+    elif tipo == "impresion":      # tambor de tinta que gira junto a la lata
+        r = s * .18
+        ang = t * 4
+        d.ellipse((cx - s * .32 - r, cy - r, cx - s * .32 + r, cy + r), outline=c, width=lw)
+        d.line((cx - s * .32, cy, cx - s * .32 + r * math.cos(ang), cy + r * math.sin(ang)), fill=c, width=lw)
+        d.rounded_rectangle((cx + s * .02, cy - s * .38, cx + s * .3, cy + s * .38), 6, outline=c, width=lw)
+        hh = s * .7 * ((t * .6) % 1)
+        d.rectangle((cx + s * .02, cy + s * .38 - hh, cx + s * .3, cy + s * .38), fill=c)
+    elif tipo == "cuello":         # la boca de la lata se angosta
+        k = .5 + .5 * math.sin(t * 3)
+        top = s * (.14 - .05 * k)
+        d.polygon([(cx - top, cy - s * .44), (cx - s * .16, cy - s * .26), (cx - s * .16, cy + s * .42), (cx + s * .16, cy + s * .42),
+                   (cx + s * .16, cy - s * .26), (cx + top, cy - s * .44)], outline=c, width=lw)
+        for sg in (-1, 1):
+            d.line((cx + sg * s * .42, cy - s * .32, cx + sg * s * .24, cy - s * .32), fill=c, width=lw)
+    elif tipo == "matraz":         # sabor: matraz con burbujas
+        d.polygon([(cx - s * .08, cy - s * .44), (cx + s * .08, cy - s * .44), (cx + s * .08, cy - s * .14), (cx + s * .34, cy + s * .38),
+                   (cx - s * .34, cy + s * .38), (cx - s * .08, cy - s * .14)], outline=c, width=lw)
+        d.line((cx - s * .22, cy + s * .14, cx + s * .22, cy + s * .14), fill=c, width=max(1, lw - 1))
+        for k in range(3):
+            by = cy + s * .3 - ((t * 35 + k * 11) % (s * .22))
+            bx = cx - s * .1 + k * s * .1
+            d.ellipse((bx - 4, by - 4, bx + 4, by + 4), outline=c, width=2)
+    elif tipo == "laser":          # cabezal que marca un código en la lata
+        d.rectangle((cx - s * .42, cy - s * .38, cx - s * .14, cy - s * .2), outline=c, width=lw)
+        d.rounded_rectangle((cx + s * .02, cy - s * .38, cx + s * .3, cy + s * .38), 6, outline=c, width=lw)
+        yy = cy - s * .1 + ((t * 30) % (s * .36))
+        d.line((cx - s * .14, cy - s * .29, cx + s * .02, yy), fill=NARANJA + (a,), width=3)
+        for k in range(3):
+            d.line((cx + s * .07, cy - s * .1 + k * s * .1, cx + s * .25, cy - s * .1 + k * s * .1), fill=c, width=2)
+    elif tipo == "lata":
+        d.polygon([(cx - s * .12, cy - s * .44), (cx - s * .17, cy - s * .36), (cx - s * .17, cy + s * .38), (cx - s * .12, cy + s * .44),
+                   (cx + s * .12, cy + s * .44), (cx + s * .17, cy + s * .38), (cx + s * .17, cy - s * .36), (cx + s * .12, cy - s * .44)],
+                  outline=c, width=lw)
+    # --- íconos de «pasos» (mpm_monster, 29-nov-2026: menos texto, más visual) ---
+    elif tipo == "corazon":        # corazón que late
+        k = 1 + .08 * max(0.0, math.sin(t * 7)) ** 6
+        r = s * .17 * k
+        d.ellipse((cx - 2 * r, cy - s * .2 - r, cx, cy - s * .2 + r), fill=c)
+        d.ellipse((cx, cy - s * .2 - r, cx + 2 * r, cy - s * .2 + r), fill=c)
+        d.polygon([(cx - 2 * r + 1, cy - s * .14), (cx + 2 * r - 1, cy - s * .14), (cx, cy + s * .38 * k)], fill=c)
+    elif tipo == "ecg":            # electrocardiograma que corre
+        pts = []
+        for i in range(121):
+            u = i / 120
+            x = cx - s * .45 + s * .9 * u
+            ph = (u * 1.5 - t * .8) % 1
+            y = cy
+            if .40 < ph < .45:
+                y -= s * .38 * (1 - abs(ph - .425) / .025)
+            elif .45 <= ph < .48:
+                y += s * .14 * (1 - abs(ph - .465) / .015)
+            pts.append((x, y))
+        d.line(pts, fill=c, width=lw)
+    elif tipo == "moneda":         # moneda con $ que gira
+        k = .4 + .6 * abs(math.cos(t * 1.2))
+        rx = s * .34 * k
+        d.ellipse((cx - rx, cy - s * .34, cx + rx, cy + s * .34), outline=c, width=lw)
+        if k > .35:
+            f = fuente("b", int(s * .42), "Bold")
+            _txt(d, (cx, cy), "$", f, col, "mm", a)
+    elif tipo == "polvo":          # montoncito de polvo blanco con cuchara
+        d.polygon([(cx - s * .38, cy + s * .3), (cx, cy - s * .08), (cx + s * .38, cy + s * .3)], fill=c)
+        for k in range(4):
+            by = cy - s * .12 - ((t * 25 + k * 9) % (s * .3))
+            bx = cx - s * .15 + k * s * .1
+            d.ellipse((bx - 3, by - 3, bx + 3, by + 3), fill=c)
+    elif tipo == "hoja":           # hoja vegetal (guaraná, ginseng)
+        pts = []
+        for i in range(25):
+            u = i / 24
+            pts.append((cx - s * .3 + s * .6 * u, cy + s * .3 - s * .6 * u - s * .22 * math.sin(math.pi * u)))
+        for i in range(25):
+            u = 1 - i / 24
+            pts.append((cx - s * .3 + s * .6 * u, cy + s * .3 - s * .6 * u + s * .22 * math.sin(math.pi * u)))
+        d.polygon(pts, outline=c, width=lw)
+        d.line((cx - s * .4, cy + s * .4, cx + s * .22, cy - s * .22), fill=c, width=max(1, lw - 1))
+    elif tipo == "nino":           # silueta de niño
+        d.ellipse((cx - s * .1, cy - s * .42, cx + s * .1, cy - s * .22), fill=c)
+        d.rounded_rectangle((cx - s * .13, cy - s * .18, cx + s * .13, cy + s * .14), 6, fill=c)
+        d.line((cx - s * .07, cy + s * .14, cx - s * .07, cy + s * .4), fill=c, width=lw + 2)
+        d.line((cx + s * .07, cy + s * .14, cx + s * .07, cy + s * .4), fill=c, width=lw + 2)
+    elif tipo == "copa":           # copa de alcohol
+        d.polygon([(cx - s * .24, cy - s * .4), (cx + s * .24, cy - s * .4), (cx, cy - s * .02)], outline=c, width=lw)
+        d.line((cx, cy - s * .02, cx, cy + s * .32), fill=c, width=lw)
+        d.line((cx - s * .18, cy + s * .34, cx + s * .18, cy + s * .34), fill=c, width=lw)
+    elif tipo == "presion":        # manómetro con aguja que sube
+        d.arc((cx - s * .36, cy - s * .3, cx + s * .36, cy + s * .42), 180, 360, fill=c, width=lw)
+        ang = math.pi * (1 - .15 - .7 * (.5 + .5 * math.sin(t * 1.6)))
+        d.line((cx, cy + s * .06, cx + s * .3 * math.cos(ang), cy + s * .06 - s * .3 * math.sin(ang)), fill=c, width=lw)
+        d.ellipse((cx - 5, cy + s * .06 - 5, cx + 5, cy + s * .06 + 5), fill=c)
     else:                          # máquina genérica
         d.rectangle((cx - s * .38, cy - s * .3, cx + s * .38, cy + s * .3), outline=c, width=lw)
         d.line((cx - s * .38, cy, cx + s * .38, cy), fill=c, width=lw)
@@ -414,7 +531,11 @@ def plano(estaciones, activa=None, titulo="LÍNEA DE PRODUCCIÓN", sub=None, w=1
             else:
                 px, py = xs[0], ys[0]
             py += 95 - 22
-            if pieza == "botella":
+            if pieza == "lata":
+                py -= 6
+                d.rounded_rectangle((px - 13, py - 28, px + 13, py + 28), 5, fill=(20, 20, 24, 255), outline=BLANCO + (255,), width=2)
+                d.rectangle((px - 12, py - 6, px + 12, py + 8), fill=(110, 230, 40, 255))
+            elif pieza == "botella":
                 py -= 8
                 d.polygon([(px - 5, py - 30), (px - 13, py - 12), (px - 10, py), (px - 13, py + 28), (px + 13, py + 28),
                            (px + 10, py), (px + 13, py - 12), (px + 5, py - 30)], fill=NARANJA + (255,), outline=BLANCO + (255,))
@@ -451,6 +572,11 @@ def cifra(valor, prefijo="", unidad="", titulo="", decimales=0, desde=0, color=A
     """Cifra ENORME amarilla con contorno grueso que rueda hasta `valor`; `texto` fija la cadena final (p. ej. «1,100 MILLONES»)
     y entonces rueda solo la parte numérica de `valor`. Sin panel: va directo sobre el clip (con sombra)."""
     ft = fuente("b", 46, "SemiBold Condensed")
+    if titulo:                                  # el título se mide CON el espaciado (track=2) y se achica si no cabe (29-nov-2026)
+        tam = 46
+        while tam > 26 and _D.textlength(titulo.upper(), font=ft) + 2 * len(titulo) + 60 > w - 20:
+            tam -= 2
+            ft = fuente("b", tam, "SemiBold Condensed")
 
     def fn(dt, dur, marcas):
         im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -469,7 +595,7 @@ def cifra(valor, prefijo="", unidad="", titulo="", decimales=0, desde=0, color=A
         _txt(d, (w / 2, h * .58), s, f, color, "mm", 255, stroke=12, stroke_color=ACERO)
         if titulo:
             ka = _eo((dt - .25) / .3)
-            tw = d.textlength(titulo.upper(), font=ft) + 60
+            tw = d.textlength(titulo.upper(), font=ft) + 2 * len(titulo) + 60
             d.rectangle((w / 2 - tw / 2, 12, w / 2 + tw / 2, 78), fill=NARANJA + (int(240 * ka),))
             _txt(d, (w / 2, 45), titulo.upper(), ft, ACERO, "mm", 255 * ka, track=2)
         if abs(sc - 1) > .01:
@@ -512,9 +638,53 @@ def cuenta(filas, resultado, titulo="LA CUENTA", w=900):
     return fn
 
 
+# ------------------------------------------------------------------ pasos con íconos animados (reemplaza a cuenta)
+def pasos(items, titulo=None, s=120, w_item=190):
+    """MENOS TEXTO (usuario 25-nov-2026): fila COMPACTA de íconos animados, uno por marca de la voz, con rótulo de 1-2
+    palabras. items = [("bobina", "Bobina"), ("corazon", "Presión", "x")] — tercer valor «x» = tachado (NO / prohibido).
+    Va contra un borde (y≈.85), nunca al centro."""
+    n = len(items)
+    w = w_item * n + 40
+    h = s + 96 + (44 if titulo else 0)
+    fr = fuente("b", 30, "SemiBold Condensed")
+    ft = fuente("b", 26, "Bold Condensed")
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, M=24, alfa=.58)
+        d = ImageDraw.Draw(im)
+        y0 = M + (44 if titulo else 0)
+        if titulo:
+            _txt(d, (M + 26, M + 30), titulo.upper(), ft, NARANJA, "lm", 255, track=2)
+        for i, it in enumerate(items):
+            t0 = marcas[i] if i < len(marcas) else .25 + i * .55
+            k = _eo((dt - t0) / .3)
+            if k <= 0:
+                continue
+            cx = M + 20 + w_item * (i + .5)
+            cy = y0 + 18 + s / 2
+            activo = i == max([j for j in range(n) if (marcas[j] if j < len(marcas) else .25 + j * .55) <= dt] or [0])
+            col = AMARILLO if activo else BLANCO
+            _icono(d, it[0], cx, cy + 14 * (1 - _reb((dt - t0) / .4)), s * (.8 + .2 * k), col, int(255 * k), dt - t0)
+            if len(it) > 2 and it[2] == "x":
+                kx = _eo((dt - t0 - .35) / .25)
+                if kx > 0:
+                    r = s * .46
+                    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=ROJO + (int(255 * kx),), width=7)
+                    d.line((cx - r * .7, cy + r * .7, cx + r * .7, cy - r * .7), fill=ROJO + (int(255 * kx),), width=7)
+            _txt(d, (cx, y0 + s + 52), it[1], fr, col, "mm", 255 * k, stroke=3)
+            if i < n - 1:
+                t1 = marcas[i + 1] if i + 1 < len(marcas) else .25 + (i + 1) * .55
+                kf = _eo((dt - t1 + .25) / .3)
+                if kf > 0:
+                    xa = cx + w_item * .36
+                    d.line((xa, cy, xa + w_item * .28 * kf, cy), fill=NARANJA + (255,), width=4)
+        return _entrada(im, dt, dur, desde="izq")
+    return fn
+
+
 # ------------------------------------------------------------------ cinta con palabra clave
 def etiqueta(texto, sub=None, giro=-3.0):
-    f = fuente("b", 110, "Bold Condensed")
+    f = fuente("b", 96, "Bold Condensed")      # 96 y centro en y=108: el acento de la mayúscula ya no cae en la franja (29-nov-2026)
     fs = fuente("b", 34, "SemiBold Condensed")
     tw = _D.textlength(texto.upper(), font=f) + 120
     W, H = int(tw + 80), 260 if sub else 210
@@ -527,7 +697,7 @@ def etiqueta(texto, sub=None, giro=-3.0):
         d.rectangle((40, 30, x1, 170), fill=AMARILLO + (255,))
         _franjas(d, 40, 30, x1, 46, 255, paso=12)
         _franjas(d, 40, 154, x1, 170, 255, paso=12)
-        _txt(d, (40 + tw / 2, 102), texto.upper(), f, ACERO, "mm", 255 * _eo((dt - .15) / .2), track=3)
+        _txt(d, (40 + tw / 2, 108), texto.upper(), f, ACERO, "mm", 255 * _eo((dt - .15) / .2), track=3)
         if sub:
             _txt(d, (40 + tw / 2, 212), sub, fs, BLANCO, "mm", 255 * _eo((dt - .3) / .3), stroke=4)
         im = im.rotate(giro, Image.BICUBIC, expand=False)

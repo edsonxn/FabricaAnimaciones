@@ -46,6 +46,17 @@
    "programado": "2026-11-26T21:00:00Z",
    "formato": "cómo se fabrica + negocio (~14:53), secuencia YT con contador de esquina, plano de línea y escenas 3D (arcilla + realista), voz Brian C",
    "nota": "2.º video del canal. Programado jue 26-nov-2026 15:00 CDMX (ciclo 4 d tras Takis). Miniatura Flow «9,553 MILLONES»; alternativa A/B «FÓRMULA SECRETA» (mini_v3/v4). No monetizado. Reprogramado el 25-nov de 18:37 a 15:00 CDMX (nuevo horario del canal)."
+  },
+  {
+   "video": "mpm_monster",
+   "id": "bAycg9yA0n4",
+   "titulo": "Así se FABRICA Monster y lo que hay DENTRO de la lata",
+   "subido": "2026-11-29",
+   "subido_hora": "2026-11-29T23:44:17Z",
+   "visibilidad": "private",
+   "programado": "2026-11-30T21:05:00Z",
+   "formato": "cómo se fabrica + negocio (~16:34), secuencia YT con contador de latas de esquina, plano de línea (11 estaciones) y escenas 3D de lata (embutido, carrusel, válvulas, tapadora), voz Brian C",
+   "nota": "3.er video del canal. Programado lun 30-nov-2026 15:05 CDMX (ciclo 4 d; 15:00 chocaba por 6 s con la regla de 96 h). Cambio de variable tras Coca-Cola: gancho de CURIOSIDAD («lo que hay DENTRO») en título y miniatura, la cifra va dentro. Miniatura Flow «¿QUÉ HAY DENTRO?» (sin A/B: Flow rechazó la B). No monetizado."
   }
  ],
  "ideas": {
@@ -59,9 +70,24 @@
    "como se hace por dentro",
    "proceso de fabricacion",
    "fabrica de takis",
-   "como se hace la coca cola"
+   "como se hace la coca cola",
+   "como se fabrican los",
+   "asi se hace por dentro",
+   "fabrica de mexico como se hace",
+   "como se hacen las galletas",
+   "como se fabrica marca"
   ],
-  "competidores": [],
+  "competidores": [
+   "@JPaniaguaDocs",
+   "UCsqwX-eav80-wih2Frj514Q",
+   "UCYPSNF4KA4-dsCCNH4y9R6A",
+   "UChzfa5_olzPUVpp01rYw0hQ",
+   "UCDE_e0TYObvE9NVCFF1A1dA",
+   "UCuWPgnnrQPZDue_VLoh7cew",
+   "UC74zsfRbqI97aZ-C5cv06LA",
+   "UCnFnwcC3Ejmc4dOgm_m-Eww",
+   "UC68BNmxrUA9yqESBPqtjw4A"
+  ],
   "dias": 60,
   "min_vistas": 1000,
   "filtro": [

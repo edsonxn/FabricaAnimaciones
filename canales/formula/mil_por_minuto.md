@@ -67,6 +67,36 @@
 - **Protegido en `nucleo/filtro_canal.py`** como Tamriel/Radio Yermo (prefijo de videos `mpm_`). Sin promo cruzada hasta que tenga ≥ 2 públicos.
 - **Frecuencia y hora:** ciclo 4 días, **15:00 CDMX** desde el 25-nov-2026 (antes 18:37; el usuario pidió más temprano). TV 77 %, MX 100 %, sugeridos 90 %: salir 3-4 h antes del pico de TV de la noche. Revisar con «Horas de actividad» de Studio cuando haya datos.
 
+## FÓRMULA VIGENTE — investigación del 29-nov-2026 (R45)
+**Lo nuestro (yt metricas 90 d, 29-nov):** 2 subs, 532 vistas.
+| video | vistas | % visto | impresiones | nota |
+|---|---:|---:|---:|---|
+| Takis «un negocio de 1,100 millones» (14:12) | 554 | 46 | 8,1 mil (CTR 3,2 %) | sugeridos 66 %, TV 77 %, 27 % se va antes del 10 % |
+| Coca-Cola «9,553 millones al año» (14:53) | 7 | 2,3 | **36 en 3 días** (CTR 5,6 %) | sin avisos ni reclamos (Studio «—»): YouTube casi no lo probó |
+Público: MX, hombres 25-34, TV 58 %. Búsquedas: sin datos. Retención Takis: 71 % al 10 %, 46 % a la mitad, 26 % al final.
+
+**Fuera (ideas --actualizar 29-nov, 60 días, 9 competidores fijos en `canales/mil_por_minuto.json`):**
+- TEMA con señal en ≥ 2 canales: **Monster Energy** — AI Factory (1 360 subs) ×1647 «Así fabrican MONSTER ENERGY: el INGREDIENTE que preocupa a los cardiólogos» https://youtu.be/pafzEOZK0hY · Fábricas del Mundo ×317 (5 M) https://youtu.be/b6gPSI0DSaY · JPaniagua ×5,5 (alta).
+- FORMATO repetido en canales chicos: **«¿Usas/Comes X, pero sabes cómo se fabrica?» con producto de casa** — Vicks VapoRub ×2729 (Mundo de la Comida, 5,9 mil subs, 2,2 M) https://youtu.be/H9jpoy83CkM · NIVEA ×1129 (Lo que Comes, 3,6 M) https://youtu.be/UgVhKM1o5D4 · Mortadela ×253 · Coca-Cola ×186 (Lo que Comes, 588 mil).
+- Iconos mexicanos: La Costeña ×167 (2,6 M), billetes de $200 ×83 y ×61 (Proceso México, 5,5 mil subs).
+- Duración de los ganadores: 10-23 min (los de canales chicos 19-22).
+- Ganchos de los ganadores: CURIOSIDAD/peligro («el INGREDIENTE que preocupa», «lo que HAY DENTRO te asusta»), no la cifra en dinero.
+
+**Cruce → fórmula:** marca que todos tienen en casa + gancho de curiosidad o peligro en título Y miniatura (lo de dentro, el ingrediente, el secreto del negocio) + proceso con nuestra firma (3D, plano, contador) + mitos con datos; 16-18 min. La cifra de dinero se queda DENTRO del video, no en la miniatura (Coca-Cola: cifra → 36 impresiones; Takis: cifra → CTR 3,2 %).
+**Evitar:** miniatura con solo una cifra; temas sin señal fuera; título copiado del competidor.
+
+**3 temas (29-nov):**
+1. **Monster Energy** — fuera ×1647 + ×317 (2 canales) · nuestro: Takis (marca de antojo, hombres 25-34). Variable: gancho de curiosidad + ángulo de negocio propio (verificar). ← ELEGIDO
+2. **Vicks VapoRub** — fuera ×2729 (canal chico) · nuestro: público MX/TV. Variable: producto de casa no comestible.
+3. **La Costeña** — fuera ×167 · nuestro: marca mexicana como Takis. Variable: icono nacional.
+**Hipótesis:** el gancho de curiosidad sube el CTR > 5 % y YouTube vuelve a probar el canal. Medir a 48 h y 7 días contra Takis.
+
+**Lecciones de producción (mpm_monster, 29-nov-2026):**
+- `metraje.md` de un agente NO basta: 59 de 133 tramos fijados a mano estaban mal (otro año en pantalla, reportero a cámara, cifra que contradice, logos de Telefe, una menor en primer plano por una búsqueda abierta). Tras `bajar`: hojas `medios` revisadas por subagente + reemplazos buscados por 2 subagentes con hojas cada 2 s (`bajar N --url URL --desde S`). Las búsquedas abiertas (`["texto", ...]`) solo para b-roll neutro.
+- Fuentes buenas para bebidas: B-roll 4K de producto (`_ylfSRbJX4o`, `lGlYH_kbzcM`), camiones Coca-Cola México (`XQD8XdCAFRI`), llenadora/engargoladora (`CrN37Wrnsrs`), Ball por dentro (`ucOBq_no96o`).
+- Flow: el proyecto nuevo arranca en 1:1 → poner 16:9 ANTES del primer prompt. Un prompt de «río de latas de marca» falló 4 de 4: sin A/B, no insistir.
+- Mitos con número (666) → pantalla propia que lo demuestre (letras, suma), no el clip del presentador.
+
 ## Primeros temas (los 3 con referencia ×; elegir con `fab.py ideas mil_por_minuto` cuando haya datos)
 1. **Takis** (mexicano, Barcel/Bimbo; ref. JPaniagua ×6,8) · 2. **Coca-Cola en México** (FEMSA) · 3. **Bimbo / Gansito** · reserva:
    Sabritas, Maruchan con NUESTRA receta (no copiar su guion), Lego, Crayola, chicles, tortillas industriales (Maseca).

@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 6.984,
+  "tipo": "video",
+  "texto": "Una lata negra. Tres garras verdes. Y ese sonido cuando la abres. En 2025,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-002",
+  "t0": 6.984,
+  "t1": 13.944,
+  "tipo": "video",
+  "texto": "esta marca vendió el equivalente a más de once mil quinientos millones de latas grandes.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-003",
+  "t0": 13.944,
+  "t1": 22.478,
+  "tipo": "video",
+  "texto": "Unas trescientas sesenta y cinco por segundo. Y aquí viene lo raro: Monster no llena la mayoría de sus propias latas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-004",
+  "t0": 22.478,
+  "t1": 31.036,
+  "tipo": "video",
+  "texto": "Lo que sí hace, y no suelta, es el sabor. El resto lo hacen otros. Muchos de ellos, en fábricas de Coca-Cola.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-005",
+  "t0": 31.036,
+  "t1": 37.516,
+  "tipo": "video",
+  "texto": "Para que llegue a tu mano hay un rollo de aluminio de varias toneladas, una prensa que convierte un disco plano",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-006",
+  "t0": 37.516,
+  "t1": 46.61,
+  "tipo": "video",
+  "texto": "en una lata en un abrir y cerrar de ojos, un carrusel que llena miles por minuto, y un polvo blanco que se fabrica en plantas químicas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-007",
+  "t0": 46.61,
+  "t1": 52.78,
+  "tipo": "video",
+  "texto": "Y hay un ingrediente del que hablan los cardiólogos. Ya llegaremos a eso, con datos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-008",
+  "t0": 52.78,
+  "t1": 59.735,
+  "tipo": "video",
+  "texto": "Así que hoy abrimos la lata. ¿Cómo se fabrica realmente un Monster? ¿Y qué hay dentro?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-009",
+  "t0": 59.735,
+  "t1": 67.005,
+  "tipo": "video",
+  "texto": "Mira la esquina de tu pantalla: ese contador va sumando las latas que vende Monster en el mundo desde que empezó este video.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-010",
+  "t0": 67.005,
+  "t1": 75.562,
+  "tipo": "video",
+  "texto": "Al final te digo cuántas juntó. Esta historia no empieza con una bebida energética. Empieza con jugo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-011",
+  "t0": 75.562,
+  "t1": 84.273,
+  "tipo": "video",
+  "texto": "En 1935, en el sur de California, Hubert Hansen y sus tres hijos vendían jugos frescos de fruta y verdura.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-012",
+  "t0": 84.273,
+  "t1": 89.033,
+  "tipo": "video",
+  "texto": "Con los años la familia pasó a los refrescos naturales y a los jugos de manzana.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-013",
+  "t0": 89.033,
+  "t1": 95.817,
+  "tipo": "video",
+  "texto": "Pero el negocio se tropezó: en 1988, la empresa de los Hansen quebró.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-014",
+  "t0": 95.817,
+  "t1": 105.237,
+  "tipo": "video",
+  "texto": "Y en 1992 entran los dos personajes de esta historia: uno se llama Rodney Sacks y el otro, su socio de toda la vida,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-015",
+  "t0": 105.237,
+  "t1": 113.637,
+  "tipo": "video",
+  "texto": "se llama Hilton Schlosberg. Compraron el negocio de refrescos y jugos de Hansen's por unos catorce millones de dólares.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-016",
+  "t0": 113.637,
+  "t1": 120.669,
+  "tipo": "video",
+  "texto": "Durante diez años vendieron jugos y refrescos naturales. Bien, pero sin nada especial.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-017",
+  "t0": 120.669,
+  "t1": 127.589,
+  "tipo": "video",
+  "texto": "Hasta 2002. Ese año lanzaron Monster Energy, una bebida nueva en una lata negra y grande,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-018",
+  "t0": 127.589,
+  "t1": 134.752,
+  "tipo": "video",
+  "texto": "con una M que parecía arañada. Ese logo lo hizo un estudio de diseño de California, McLean Design.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-019",
+  "t0": 134.752,
+  "t1": 140.525,
+  "tipo": "video",
+  "texto": "La idea era una M que se viera como las garras de un monstruo rasgando la lata.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-020",
+  "t0": 140.525,
+  "t1": 149.316,
+  "tipo": "video",
+  "texto": "En 2003, la empresa vendía unos cincuenta millones de dólares en bebidas. En 2011, mil setecientos millones.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-021",
+  "t0": 149.316,
+  "t1": 158.575,
+  "tipo": "video",
+  "texto": "Tanto creció la lata negra que en 2012 la compañía dejó de llamarse Hansen Natural. Desde entonces se llama Monster Beverage.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-022",
+  "t0": 158.575,
+  "t1": 163.332,
+  "tipo": "video",
+  "texto": "Y aquí viene el dato que hace llorar a cualquiera que no compró a tiempo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-023",
+  "t0": 163.332,
+  "t1": 171.752,
+  "tipo": "video",
+  "texto": "Mil dólares en acciones de esta empresa en 1994 valían unos dos millones de dólares treinta años después.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-024",
+  "t0": 171.752,
+  "t1": 179.43,
+  "tipo": "video",
+  "texto": "Fue una de las acciones con mejor rendimiento de todo el mercado de Estados Unidos. Antes de entrar a la fábrica:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-025",
+  "t0": 179.43,
+  "t1": 187.191,
+  "tipo": "video",
+  "texto": "en Mil por Minuto desarmamos, pieza por pieza, cómo se fabrican las marcas que compras todos los días.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-026",
+  "t0": 187.191,
+  "t1": 194.631,
+  "tipo": "video",
+  "texto": "Si te gusta saber qué hay detrás de las cosas, suscríbete. Es gratis, y la mayoría de quienes ven estos videos todavía",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-027",
+  "t0": 194.631,
+  "t1": 202.685,
+  "tipo": "video",
+  "texto": "no lo está. Ahora sí. Y empezamos por lo primero que tocas: la lata.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-028",
+  "t0": 202.685,
+  "t1": 212.08,
+  "tipo": "video",
+  "texto": "Estación uno: la bobina. La lata llega a la fábrica como un rollo de lámina de aluminio que puede pesar casi siete toneladas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-029",
+  "t0": 212.08,
+  "t1": 218.22,
+  "tipo": "video",
+  "texto": "Estación dos: la copa. Una prensa corta discos redondos de esa lámina y,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-030",
+  "t0": 218.22,
+  "t1": 224.369,
+  "tipo": "video",
+  "texto": "en el mismo golpe, los dobla en forma de vasito chato. Salen cientos por minuto.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-031",
+  "t0": 224.369,
+  "t1": 231.514,
+  "tipo": "video",
+  "texto": "Todavía no parece una lata. Parece una taza pequeña de metal. Estación tres: el estirado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-032",
+  "t0": 231.514,
+  "t1": 238.909,
+  "tipo": "video",
+  "texto": "Y esta es la parte que casi nadie se imagina. Un punzón empuja la copa a través de varios anillos,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-033",
+  "t0": 238.909,
+  "t1": 246.405,
+  "tipo": "video",
+  "texto": "cada uno un poco más estrecho que el anterior. La pared se adelgaza, el metal no tiene a dónde ir,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-034",
+  "t0": 246.405,
+  "t1": 254.324,
+  "tipo": "video",
+  "texto": "y la lata se estira hacia arriba. Sin soldadura. Sin costura. De una sola pieza.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-035",
+  "t0": 254.324,
+  "t1": 261.158,
+  "tipo": "video",
+  "texto": "En el mismo golpe se forma el domo del fondo, esa curva hacia adentro que aguanta la presión del gas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-036",
+  "t0": 261.158,
+  "t1": 270.94,
+  "tipo": "video",
+  "texto": "Una sola de estas máquinas hace entre trescientas veinte y cuatrocientas latas por minuto. Y una planta tiene varias, una al lado de la otra.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-037",
+  "t0": 270.94,
+  "t1": 277.48,
+  "tipo": "video",
+  "texto": "Estación cuatro: la pintura. Se recorta el borde, la lata se lava en varias etapas,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-038",
+  "t0": 277.48,
+  "t1": 284.3,
+  "tipo": "video",
+  "texto": "y una impresora le pone los colores, varios a la vez, en un instante. Por dentro también se pinta:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-039",
+  "t0": 284.3,
+  "t1": 291.515,
+  "tipo": "video",
+  "texto": "lleva un barniz para que la bebida nunca toque el metal. Luego, todo se hornea. Estación cinco:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-040",
+  "t0": 291.515,
+  "t1": 298.425,
+  "tipo": "video",
+  "texto": "el cuello. La boca de la lata se va cerrando poco a poco hasta quedar más angosta que el cuerpo,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-041",
+  "t0": 298.425,
+  "t1": 305.417,
+  "tipo": "video",
+  "texto": "y se le forma una pestaña en el borde. Esa pestaña es importante. Va a ser la que abrace la tapa.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-042",
+  "t0": 305.417,
+  "t1": 314.512,
+  "tipo": "video",
+  "texto": "Y antes de salir, cada lata se prueba, una por una, para ver que no tenga fugas. Hoy una lata pesa unos trece gramos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-043",
+  "t0": 314.512,
+  "t1": 320.692,
+  "tipo": "video",
+  "texto": "En 1970 pesaba un sesenta por ciento más. Y una sola empresa, Ball,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-044",
+  "t0": 320.692,
+  "t1": 329.68,
+  "tipo": "video",
+  "texto": "hace unos cien millones de latas al día. Vamos con una pregunta, y la respuesta te la doy al final.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-045",
+  "t0": 329.68,
+  "t1": 337.26,
+  "tipo": "video",
+  "texto": "¿Qué tiene más cafeína? ¿A, una lata grande de Monster? ¿B, un café de filtro grande de cafetería?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-046",
+  "t0": 337.26,
+  "t1": 342.93,
+  "tipo": "video",
+  "texto": "¿O C, tienen lo mismo? Déjalo en los comentarios.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-047",
+  "t0": 342.93,
+  "t1": 352.451,
+  "tipo": "video",
+  "texto": "Ya tenemos la lata. Ahora, lo que va adentro. Estación seis: el sabor. Y aquí está el corazón del negocio.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-048",
+  "t0": 352.451,
+  "t1": 359.211,
+  "tipo": "video",
+  "texto": "Monster tiene su propia empresa de sabores. Los sabores principales se hacen en California y en Irlanda.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-049",
+  "t0": 359.211,
+  "t1": 365.361,
+  "tipo": "video",
+  "texto": "Y la planta de Irlanda tiene su historia: está en Athy, y antes era una planta de Coca-Cola.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-050",
+  "t0": 365.361,
+  "t1": 375.473,
+  "tipo": "video",
+  "texto": "Coca-Cola la cerró en 2018, y Monster se mudó ahí al año siguiente. Desde ahí sale el sabor para Europa, Medio Oriente y África.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-051",
+  "t0": 375.473,
+  "t1": 380.5,
+  "tipo": "video",
+  "texto": "Es lo único que Monster no le confía a nadie. Estación siete:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-052",
+  "t0": 380.5,
+  "t1": 390.888,
+  "tipo": "video",
+  "texto": "la mezcla. En la planta envasadora, el concentrado se mezcla con agua tratada, azúcar y los demás ingredientes, en una proporción exacta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-053",
+  "t0": 390.888,
+  "t1": 398.288,
+  "tipo": "video",
+  "texto": "Estación ocho: el gas. La bebida se carbonata, y por eso cuando abres la lata suena.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-054",
+  "t0": 398.288,
+  "t1": 405.288,
+  "tipo": "video",
+  "texto": "Estación nueve: el llenado. Y esta es la máquina más impresionante de toda la planta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-055",
+  "t0": 405.288,
+  "t1": 410.028,
+  "tipo": "video",
+  "texto": "Las latas vacías entran boca arriba a un carrusel que gira sin parar.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-056",
+  "t0": 410.028,
+  "t1": 416.516,
+  "tipo": "video",
+  "texto": "Cada lata queda pegada a su propia válvula, y la válvula la llena mientras la rueda da la vuelta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-057",
+  "t0": 416.516,
+  "t1": 427.151,
+  "tipo": "video",
+  "texto": "Las llenadoras más rápidas de latas llegan a más de dos mil doscientas latas por minuto. Más de treinta y seis por segundo, en una sola máquina.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-058",
+  "t0": 427.151,
+  "t1": 433.451,
+  "tipo": "video",
+  "texto": "Estación diez: el engargolado. Apenas sale del carrusel, le cae la tapa encima,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-059",
+  "t0": 433.451,
+  "t1": 440.272,
+  "tipo": "video",
+  "texto": "y unos rodillos enrollan la pestaña de la lata con el borde de la tapa. Se llama doble engargolado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-060",
+  "t0": 440.272,
+  "t1": 449.232,
+  "tipo": "video",
+  "texto": "No lleva pegamento ni soldadura: el metal queda doblado sobre sí mismo, y cierra tan bien que aguanta el gas por meses.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-061",
+  "t0": 449.232,
+  "t1": 455.272,
+  "tipo": "video",
+  "texto": "Estación once: el código y la salida. Un láser le marca el lote y la fecha,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-062",
+  "t0": 455.272,
+  "t1": 463.673,
+  "tipo": "video",
+  "texto": "las latas se agrupan en paquetes, los paquetes en tarimas, y las tarimas suben a los camiones. ¿Y quién hace todo eso?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-063",
+  "t0": 463.673,
+  "t1": 472.193,
+  "tipo": "video",
+  "texto": "En la mayoría de los casos, no es Monster. Son embotelladores de la red de Coca-Cola y empresas que envasan para otras marcas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-064",
+  "t0": 472.193,
+  "t1": 478.333,
+  "tipo": "video",
+  "texto": "Monster tiene pocas plantas propias. La más famosa es una que antes fue de su peor rival.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-065",
+  "t0": 478.333,
+  "t1": 485.787,
+  "tipo": "video",
+  "texto": "Pero esa historia te la cuento en un momento. Ahora sí: ¿qué hay dentro de la lata?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-066",
+  "t0": 485.787,
+  "t1": 496.099,
+  "tipo": "video",
+  "texto": "La lata clásica de Estados Unidos, de cuatrocientos setenta y tres mililitros, trae ciento sesenta miligramos de cafeína y cincuenta y cuatro gramos de azúcar.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-067",
+  "t0": 496.099,
+  "t1": 500.629,
+  "tipo": "video",
+  "texto": "Y no, esa cafeína no viene de granos de café molidos en la fábrica.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-068",
+  "t0": 500.629,
+  "t1": 506.799,
+  "tipo": "video",
+  "texto": "La cafeína que se le agrega a las bebidas suele ser un polvo blanco hecho en plantas químicas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-069",
+  "t0": 506.799,
+  "t1": 515.664,
+  "tipo": "video",
+  "texto": "Algunas de las más grandes del mundo están en China. Luego viene lo que la marca llama su mezcla energética: taurina, ginseng,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-070",
+  "t0": 515.664,
+  "t1": 522.973,
+  "tipo": "video",
+  "texto": "L-carnitina, guaraná, inositol y vitaminas del grupo B. La taurina es la que tiene peor fama.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-071",
+  "t0": 522.973,
+  "t1": 530.707,
+  "tipo": "video",
+  "texto": "Y la que tiene más mentiras alrededor. A esa volvemos en los mitos. En México hay una regla para todo esto.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-072",
+  "t0": 530.707,
+  "t1": 539.941,
+  "tipo": "video",
+  "texto": "Una norma de 2012 dice que estas bebidas no pueden pasar de treinta y tres miligramos de cafeína por cada cien mililitros.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-073",
+  "t0": 539.941,
+  "t1": 546.091,
+  "tipo": "video",
+  "texto": "Y aquí está lo curioso: la fórmula de Estados Unidos trae treinta y tres punto ocho.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-074",
+  "t0": 546.091,
+  "t1": 553.645,
+  "tipo": "video",
+  "texto": "Se pasaría del tope mexicano por un pelito. La misma norma obliga a poner cuántas latas al día como máximo,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-075",
+  "t0": 553.645,
+  "t1": 561.847,
+  "tipo": "video",
+  "texto": "y una advertencia: no se recomienda para niños menores de doce años, embarazadas, ni mezclada con alcohol.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-076",
+  "t0": 561.847,
+  "t1": 567.747,
+  "tipo": "video",
+  "texto": "Y desde 2020, el etiquetado mexicano le suma otra leyenda: contiene cafeína,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-077",
+  "t0": 567.747,
+  "t1": 574.263,
+  "tipo": "video",
+  "texto": "evitar en niños. Ahora, el tema que prometí: el corazón.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-078",
+  "t0": 574.263,
+  "t1": 582.663,
+  "tipo": "video",
+  "texto": "En 2019, un estudio puso a jóvenes sanos a tomar casi un litro de bebida energética en una hora. Su presión subió,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-079",
+  "t0": 582.663,
+  "t1": 591.466,
+  "tipo": "video",
+  "texto": "y el ritmo del corazón cambió un poco en el electrocardiograma. Otro estudio comparó la bebida contra la misma cantidad de cafeína sola.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-080",
+  "t0": 591.466,
+  "t1": 597.686,
+  "tipo": "video",
+  "texto": "Con la bebida, el efecto fue mayor. O sea, tal vez no es solo la cafeína.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-081",
+  "t0": 597.686,
+  "t1": 605.595,
+  "tipo": "video",
+  "texto": "Pero todavía nadie ha probado cuál ingrediente es el culpable. En 2024, la Clínica Mayo revisó a ciento cuarenta y",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-082",
+  "t0": 605.595,
+  "t1": 613.357,
+  "tipo": "video",
+  "texto": "cuatro personas que sobrevivieron a un paro cardiaco. Siete habían tomado bebidas energéticas poco antes.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-083",
+  "t0": 613.357,
+  "t1": 619.017,
+  "tipo": "video",
+  "texto": "Eso no prueba que la bebida lo causara. Pero sí muestra quién corre más riesgo:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-084",
+  "t0": 619.017,
+  "t1": 626.699,
+  "tipo": "video",
+  "texto": "alrededor de una de cada doscientas personas tiene un problema del corazón de nacimiento, y la mayoría no lo sabe.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-085",
+  "t0": 626.699,
+  "t1": 633.279,
+  "tipo": "video",
+  "texto": "El caso más conocido fue el de Anais Fournier, una joven de catorce años en Maryland.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-086",
+  "t0": 633.279,
+  "t1": 643.086,
+  "tipo": "video",
+  "texto": "Murió en 2011, después de tomar dos latas grandes en un día. Su familia demandó a Monster, y la empresa negó que la bebida fuera la causa.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-087",
+  "t0": 643.086,
+  "t1": 650.046,
+  "tipo": "video",
+  "texto": "Desde entonces, el tema llegó al Senado de Estados Unidos. Y en México, en septiembre de 2025,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-088",
+  "t0": 650.046,
+  "t1": 657.387,
+  "tipo": "video",
+  "texto": "los diputados aprobaron por unanimidad prohibir la venta de estas bebidas a menores de dieciocho años.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-089",
+  "t0": 657.387,
+  "t1": 663.287,
+  "tipo": "video",
+  "texto": "El dato, sin exagerar: en dosis altas sube la presión y altera el ritmo del corazón.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-090",
+  "t0": 663.287,
+  "t1": 672.027,
+  "tipo": "video",
+  "texto": "El riesgo real está en quien tiene un problema cardiaco oculto, y en mezclarla con alcohol. Una lata no mata a cualquiera.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-091",
+  "t0": 672.027,
+  "t1": 679.51,
+  "tipo": "video",
+  "texto": "Pero tampoco es agua. Ahora, el negocio. Porque fabricar una lata es una cosa.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-092",
+  "t0": 679.51,
+  "t1": 689.216,
+  "tipo": "video",
+  "texto": "Ponerla en cada refrigerador del planeta es otra. En 2014, Coca-Cola y Monster anunciaron un trato que cambió las dos empresas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-093",
+  "t0": 689.216,
+  "t1": 695.082,
+  "tipo": "video",
+  "texto": "Se cerró en 2015. Coca-Cola pagó unos dos mil ciento cincuenta millones",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-094",
+  "t0": 695.082,
+  "t1": 701.765,
+  "tipo": "video",
+  "texto": "de dólares por casi el diecisiete por ciento de Monster. Y luego intercambiaron marcas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-095",
+  "t0": 701.765,
+  "t1": 711.791,
+  "tipo": "video",
+  "texto": "Coca-Cola le dio a Monster sus propias bebidas energéticas, como NOS y Burn. Y Monster le dio a Coca-Cola todo lo que no era energético.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-096",
+  "t0": 711.791,
+  "t1": 719.309,
+  "tipo": "video",
+  "texto": "Incluida la marca con la que empezó todo: Hansen's. Los jugos de la familia Hansen hoy son de Coca-Cola.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-097",
+  "t0": 719.309,
+  "t1": 727.232,
+  "tipo": "video",
+  "texto": "Hoy Coca-Cola es dueña de alrededor del veintiuno por ciento de Monster. Más o menos una de cada cinco acciones.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-098",
+  "t0": 727.232,
+  "t1": 732.352,
+  "tipo": "video",
+  "texto": "Y lo más valioso del trato no fue el dinero. Fue la red: los camiones,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-099",
+  "t0": 732.352,
+  "t1": 740.175,
+  "tipo": "video",
+  "texto": "las bodegas y los refrigeradores de los embotelladores de Coca-Cola en todo el mundo. En México, desde 2016,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-100",
+  "t0": 740.175,
+  "t1": 749.777,
+  "tipo": "video",
+  "texto": "a Monster la reparten Arca Continental y Coca-Cola FEMSA. Por eso la ves junto a los refrescos, en la misma tienda y en el mismo refrigerador.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-101",
+  "t0": 749.777,
+  "t1": 755.537,
+  "tipo": "video",
+  "texto": "En 2025, Monster vendió ocho mil doscientos noventa y cuatro millones de dólares,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-102",
+  "t0": 755.537,
+  "t1": 763.703,
+  "tipo": "video",
+  "texto": "y ganó mil novecientos millones. Hoy la empresa vale cerca de ochenta y siete mil millones de dólares.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-103",
+  "t0": 763.703,
+  "t1": 768.793,
+  "tipo": "video",
+  "texto": "Por cada lata grande que se vende, a Monster le llegan unos setenta centavos de dólar.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-104",
+  "t0": 768.793,
+  "t1": 777.18,
+  "tipo": "video",
+  "texto": "Y lo que más le duele no es el azúcar ni la cafeína: es el precio del aluminio. El otro gran gasto es el ruido.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-105",
+  "t0": 777.18,
+  "t1": 784.43,
+  "tipo": "video",
+  "texto": "Monster tiene compromisos por unos quinientos setenta millones de dólares en patrocinios y marketing: la UFC,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-106",
+  "t0": 784.43,
+  "t1": 792.276,
+  "tipo": "video",
+  "texto": "MotoGP, el motocross, los deportes extremos. Y los videojuegos: en solo tres meses de 2025,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-107",
+  "t0": 792.276,
+  "t1": 800.281,
+  "tipo": "video",
+  "texto": "salieron seiscientos cincuenta millones de latas con la marca de Call of Duty. Y ahora sí, la historia que te debía.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-108",
+  "t0": 800.281,
+  "t1": 808.203,
+  "tipo": "video",
+  "texto": "Hace unos años, una marca llamada Bang le estaba quitando clientes a Monster con una supuesta creatina en la lata.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-109",
+  "t0": 808.203,
+  "t1": 815.083,
+  "tipo": "video",
+  "texto": "Monster la demandó por publicidad engañosa. En 2022, un jurado ordenó a Bang pagarle unos doscientos",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-110",
+  "t0": 815.083,
+  "t1": 821.526,
+  "tipo": "video",
+  "texto": "noventa y tres millones de dólares. Bang quebró. Y en 2023,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-111",
+  "t0": 821.526,
+  "t1": 828.812,
+  "tipo": "video",
+  "texto": "Monster compró lo que quedaba de ella por trescientos sesenta y dos millones. Incluida su planta de Phoenix.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-112",
+  "t0": 828.812,
+  "t1": 838.212,
+  "tipo": "video",
+  "texto": "Así que una de las pocas fábricas propias de Monster es la fábrica de su rival. Con una marca así, también llegaron los mitos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-113",
+  "t0": 838.212,
+  "t1": 844.913,
+  "tipo": "video",
+  "texto": "Vamos a separarlos con datos. Primero: ¿el logo dice seis, seis, seis en hebreo?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-114",
+  "t0": 844.913,
+  "t1": 854.653,
+  "tipo": "video",
+  "texto": "No. El rumor dice que cada garra es una letra hebrea que vale seis. Pero tres letras juntas no forman ese número en hebreo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-115",
+  "t0": 854.653,
+  "t1": 858.473,
+  "tipo": "video",
+  "texto": "El rumor se hizo viral en 2014 por un video en internet.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-116",
+  "t0": 858.473,
+  "t1": 867.096,
+  "tipo": "video",
+  "texto": "El logo, en realidad, es una M de garras. Segundo: ¿la taurina sale de toros? Tampoco.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-117",
+  "t0": 867.096,
+  "t1": 876.266,
+  "tipo": "video",
+  "texto": "La taurina de las bebidas se fabrica en laboratorio. Se llama así porque, en 1827, se descubrió en la bilis de un buey.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-118",
+  "t0": 876.266,
+  "t1": 884.119,
+  "tipo": "video",
+  "texto": "Toro, en latín, es taurus. Tercero: ¿Monster le gana a todos con la palabra Monster?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-119",
+  "t0": 884.119,
+  "t1": 891.239,
+  "tipo": "video",
+  "texto": "Casi. En 2009 le exigió a una cervecería pequeña de Vermont cambiar el nombre de su cerveza:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-120",
+  "t0": 891.239,
+  "t1": 898.796,
+  "tipo": "video",
+  "texto": "Vermonster. La gente se puso del lado de la cervecería, hubo boicot en redes, y al final llegaron a un acuerdo:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-121",
+  "t0": 898.796,
+  "t1": 904.707,
+  "tipo": "video",
+  "texto": "la cerveza siguió llamándose Vermonster. Hagamos el mapa completo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-122",
+  "t0": 904.707,
+  "t1": 911.557,
+  "tipo": "video",
+  "texto": "En California, en Corona: las oficinas de Monster. Y en el mismo estado, su empresa de sabores.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-123",
+  "t0": 911.557,
+  "t1": 919.706,
+  "tipo": "video",
+  "texto": "En Irlanda, en Athy: la antigua planta de Coca-Cola que hoy hace el sabor para Europa, Medio Oriente y África.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-124",
+  "t0": 919.706,
+  "t1": 927.6,
+  "tipo": "video",
+  "texto": "En Arizona, en Phoenix: la planta que era de Bang. Y de ahí, el sabor viaja a las envasadoras de cada país.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-125",
+  "t0": 927.6,
+  "t1": 934.269,
+  "tipo": "video",
+  "texto": "En México sale en los camiones de los embotelladores de Coca-Cola, rumbo al refrigerador de la tienda de la esquina.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-126",
+  "t0": 934.269,
+  "t1": 942.874,
+  "tipo": "video",
+  "texto": "Una marca vendida en más de ciento treinta países, que guarda el sabor y deja que otros hagan casi todo lo demás.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-127",
+  "t0": 942.874,
+  "t1": 949.086,
+  "tipo": "video",
+  "texto": "Así que la próxima vez que abras una lata negra, piensa en todo lo que pasó para llegar ahí.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-128",
+  "t0": 949.086,
+  "t1": 956.426,
+  "tipo": "video",
+  "texto": "Un rollo de aluminio. Un disco que se estiró hasta ser lata. Un sabor que salió de Irlanda o de California.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-129",
+  "t0": 956.426,
+  "t1": 964.808,
+  "tipo": "video",
+  "texto": "Un carrusel que no se detiene. Y una tapa que se cerró sin una gota de soldadura. La respuesta de la trivia:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-130",
+  "t0": 964.808,
+  "t1": 971.918,
+  "tipo": "video",
+  "texto": "la B. Un café de filtro grande de cafetería trae alrededor de trescientos diez miligramos de cafeína.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-131",
+  "t0": 971.918,
+  "t1": 981.793,
+  "tipo": "video",
+  "texto": "Casi el doble que la lata. Y el contador de la esquina: mientras veías este video, Monster vendió en el mundo más de trescientas mil latas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-132",
+  "t0": 981.793,
+  "t1": 985.973,
+  "tipo": "video",
+  "texto": "Si quieres que entremos a la fábrica de otra marca, dime cuál en los comentarios.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-133",
+  "t0": 985.973,
+  "t1": 994.375,
+  "tipo": "video",
+  "texto": "Y suscríbete a Mil por Minuto: aquí desarmamos lo que compras todos los días.",
+  "clip_s": 7
+ }
+]

@@ -88,6 +88,9 @@ Videos de muestra: `demo_mg_docu.mp4` (01-08), `demo2_mg_mapas.mp4` (09-16), `de
 4. Revisar en `FAB_FX_FINAL=1 fab.py <v> fx hoja` (regla de oro 8).
 5. Sobre escenas 3D no va nada (fórmula de Mil por Minuto, 25-nov). Estas animaciones van en su propio plano.
 
+6. **Mezclar con clips reales de YouTube** (R48, 30-nov): la animación va entre clips, no en su lugar; no más de ~20 s seguidos
+   de MG. Reciclar poco: si una prueba ya salió en uno de los 2 videos anteriores del canal, cambiarle dato, acomodo o color.
+
 ## Banco de ideas (para cumplir R48 en los próximos videos)
 - Mapa de calor sobre el plano de una máquina: dónde se calienta, dónde se gasta.
 - Explosión de piezas de un producto (despiece) que se vuelve a armar.

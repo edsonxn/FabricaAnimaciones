@@ -632,6 +632,16 @@ Primera aplicación: `videos/campana_dc_superdaniel/`.
   3. Anotarlas en el `ESTADO.md` del video, sección **«## Animaciones nuevas»** (nombre, función, en qué segundo sale), y añadirlas
      al catálogo del doc del estilo, para reciclarlas en videos siguientes.
   4. Revisarlas en su cuadro final (`FAB_FX_FINAL=1 fab.py <v> fx hoja`, regla de oro 8) como cualquier otro efecto.
+- **Ampliación (el usuario, 30-nov-2026, tras ver la prueba de las 10 ideas):** «no hay que reciclar tanto las animaciones, sino
+  siempre estar proponiendo nuevas animaciones, tanto con el estilo [del canal] y de los demás canales» y «mezclarlo con videos
+  de YouTube… que no sea siempre animación».
+  - **Reciclar poco:** una animación del kit puede volver, pero con otro dato, otro acomodo o una variante de color; NUNCA la
+    misma escena idéntica que salió en los 2 videos anteriores del canal. Las ≥ 3 nuevas se cuentan aparte.
+  - **Se vale cruzar estilos:** una idea nacida en un canal (p. ej. la carrera de barras de Mil por Minuto) se adapta a otro
+    canal con SU paleta y su acabado (madera y oro de Warcraft, Profeta de Runa…).
+  - **Mezcla con clips reales:** en los canales SECUENCIA YT la base siguen siendo los clips reales de YouTube del tema; la
+    animación entra donde hay un dato, un proceso, un mapa o una comparación que el clip no muestra. Nada de videos de pura
+    animación: no más de ~20 s seguidos de MG sin un clip real, y lo que la voz nombra se ve en clip siempre que exista (R34).
 - Suma a la REGLA DE ORO de `tes_secretos_40` (punto 4, «MG nuevos repartidos desde el gancho»): ahora con número mínimo y con
   la obligación de dejarlas en el kit.
 - Origen: kits de prueba `canales/arte/mil_por_minuto/prueba_docu/` (demo 1: gráficas y conectores; demo 2: mapas; demo 3: las

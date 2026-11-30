@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: cronicas_warcraft · **vie 4-dic-2026 09:00 CDMX (2026-12-04T15:00:00Z)** · Overgear campaña 3, integración 3: **http://overgear.s.gy/CRONICAS/8**, código CRONICAS10
 - estilo: secuencia_yt (gameplay por beat + pegatinas + MG + KIT DE 4 ESTILOS + Overgear con fondo de marca) → doc: docs/estilo_secuencia_yt.md · copiar de `videos/wow_oro_30_50/` (lo más nuevo: bloque Overgear, kit, fichas en "post")
-- etapa: ✅ SUBIDO https://youtu.be/aXOdk80YkMc (privado, se publica vie 4-dic 09:00 CDMX) · MASTER 27:34 con pantalla final · monetización activada + cuestionario ✅ · mid-roll ⏳ tras la versión SD
-- siguiente: si `canales/monetizacion_pendiente.json` aún lo lista → Studio aXOdk80YkMc/monetization: casilla MID-ROLL + Guardar → `fab.py yt monetizado aXOdk80YkMc` · el 4-dic: revisar métricas de las primeras 24 h
+- etapa: ✅ SUBIDO https://youtu.be/aXOdk80YkMc (privado, se publica vie 4-dic 09:00 CDMX) · MASTER 27:34 con pantalla final · monetización activada + cuestionario ✅ · mid-roll ✅ marcado («Comprobando»; yt monetizado hecho)
+- siguiente: nada; sale solo el vie 4-dic 09:00. El 5-dic: métricas de las primeras 24 h → `canales/formula/cronicas_warcraft.md`.
 
 ## Sesiones (UNA sesión directo al MASTER, regla 5-nov)
 - 30-nov: nace al adelantar «15 FARMEOS de ORO» al mar 1-dic con el /6 (orden del usuario); el /8 del 4-dic necesita video nuevo y el usuario pidió producirlo. Tema elegido por Claude con datos (el usuario: «puedes ponerte a producirlo»).

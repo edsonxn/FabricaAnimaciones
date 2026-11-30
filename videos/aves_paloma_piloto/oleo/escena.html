@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>aves conscientes · código</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{ "imports": { "three": "/nucleo/tactica3d/vendor/three.module.min.js" } }</script>
+</head><body>
+<script type="module">
+import { iniciar } from './comun.js';
+const e = new URLSearchParams(location.search).get('e') || 'a_toon';
+import('./' + e + '.js').then(m => iniciar(m)).catch(err => { console.error(err); window.ERROR = String(err && err.stack || err); });
+</script></body></html>

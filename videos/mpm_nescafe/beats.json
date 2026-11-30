@@ -1,0 +1,810 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 6.6,
+  "tipo": "video",
+  "texto": "Este fin de semana, Nestlé México tuvo que salir a desmentir un comunicado que nunca escribió.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-002",
+  "t0": 6.6,
+  "t1": 15.64,
+  "tipo": "video",
+  "texto": "El papel decía que, por la presión de los cafetaleros de Chiapas, Nestlé iba a comprar en Honduras todo el café de sus fábricas en México.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-003",
+  "t0": 15.64,
+  "t1": 20.759,
+  "tipo": "video",
+  "texto": "Era falso. Pero el pleito que lo hizo creíble es muy real.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-004",
+  "t0": 20.759,
+  "t1": 27.184,
+  "tipo": "video",
+  "texto": "En Chiapas, los productores dicen que Nestlé les paga cuarenta y tres pesos por kilo de café.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-005",
+  "t0": 27.184,
+  "t1": 35.381,
+  "tipo": "video",
+  "texto": "Y en el súper, el kilo de Nescafé puede costar más de quinientos sesenta pesos. Así que hoy vamos a seguir ese grano.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-006",
+  "t0": 35.381,
+  "t1": 42.371,
+  "tipo": "video",
+  "texto": "Del cafetal a la fábrica, y de la fábrica al frasco. Y vamos a hacer la cuenta, con datos:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-007",
+  "t0": 42.371,
+  "t1": 46.897,
+  "tipo": "video",
+  "texto": "a dónde se va la diferencia. Mira la esquina de tu pantalla:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-008",
+  "t0": 46.897,
+  "t1": 57.802,
+  "tipo": "video",
+  "texto": "Nestlé dice que en el mundo se toman más de cinco mil quinientas tazas de Nescafé por segundo. Ese contador las va sumando desde que empezó este video.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-009",
+  "t0": 57.802,
+  "t1": 63.002,
+  "tipo": "video",
+  "texto": "Empecemos por la noticia. El lunes veintitrés de noviembre, cientos de cafeticultores",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-010",
+  "t0": 63.002,
+  "t1": 70.478,
+  "tipo": "video",
+  "texto": "de unos veinte municipios marcharon en Tapachula, en el Soconusco, la región de Chiapas que hace frontera con Guatemala.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-011",
+  "t0": 70.478,
+  "t1": 76.988,
+  "tipo": "video",
+  "texto": "Ahí se cultiva sobre todo café robusta: la variedad fuerte y amarga que se usa para el café soluble.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-012",
+  "t0": 76.988,
+  "t1": 84.701,
+  "tipo": "video",
+  "texto": "Y su comprador más grande es Nestlé. Denuncian que el precio les bajó de sesenta pesos por kilo a cuarenta y tres.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-013",
+  "t0": 84.701,
+  "t1": 92.524,
+  "tipo": "video",
+  "texto": "Y que producir ese kilo les cuesta alrededor de cuarenta y cinco. Es decir: dicen que venden con pérdida.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-014",
+  "t0": 92.524,
+  "t1": 99.867,
+  "tipo": "video",
+  "texto": "Piden entre cincuenta y cinco y sesenta pesos. Y hablan de unas ciento sesenta y cinco mil familias en juego.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-015",
+  "t0": 99.867,
+  "t1": 105.487,
+  "tipo": "video",
+  "texto": "Y Chiapas no es cualquier estado cafetalero: es el primer productor de café del país.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-016",
+  "t0": 105.487,
+  "t1": 112.518,
+  "tipo": "video",
+  "texto": "Más de un tercio de todo el café de México sale de ahí. El veinticinco de noviembre, Nestlé respondió.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-017",
+  "t0": 112.518,
+  "t1": 118.798,
+  "tipo": "video",
+  "texto": "Dijo que en la cosecha que viene le dará prioridad al café mexicano, que comprará más que el año pasado,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-018",
+  "t0": 118.798,
+  "t1": 126.521,
+  "tipo": "video",
+  "texto": "y que pagará por encima de los precios de las bolsas de Londres y Nueva York. Lo que no dijo fue cuánto.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-019",
+  "t0": 126.521,
+  "t1": 133.714,
+  "tipo": "video",
+  "texto": "Esa misma semana, la presidenta Claudia Sheinbaum dijo que los productores tienen razón en pedir un pago justo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-020",
+  "t0": 133.714,
+  "t1": 140.974,
+  "tipo": "video",
+  "texto": "El viernes veintisiete hubo una mesa en Tapachula con la Secretaría de Agricultura. Duró más de seis horas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-021",
+  "t0": 140.974,
+  "t1": 146.657,
+  "tipo": "video",
+  "texto": "Y terminó sin precio. Solo acordaron hacer un padrón único de cafeticultores.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-022",
+  "t0": 146.657,
+  "t1": 155.713,
+  "tipo": "video",
+  "texto": "La siguiente reunión es este miércoles. Y en medio de todo eso, empezó a circular en redes el famoso comunicado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-023",
+  "t0": 155.713,
+  "t1": 162.243,
+  "tipo": "video",
+  "texto": "Tenía el logo de Nestlé, la forma de un boletín de prensa, y una frase que encendió a todos:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-024",
+  "t0": 162.243,
+  "t1": 168.212,
+  "tipo": "video",
+  "texto": "un acuerdo para traer de Honduras el cien por ciento del café de sus plantas en México.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-025",
+  "t0": 168.212,
+  "t1": 176.99,
+  "tipo": "video",
+  "texto": "Nestlé lo desmintió en sus redes: dijo que es falso, y que el diálogo con los productores mexicanos y con las autoridades sigue.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-026",
+  "t0": 176.99,
+  "t1": 181.63,
+  "tipo": "video",
+  "texto": "Pero el rumor tocó un nervio. Porque la pregunta de fondo es justa:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-027",
+  "t0": 181.63,
+  "t1": 189.097,
+  "tipo": "video",
+  "texto": "¿cuánto vale el grano, y cuánto vale el frasco? Para responderla, primero hay que entender cómo se hace un",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-028",
+  "t0": 189.097,
+  "t1": 194.41,
+  "tipo": "video",
+  "texto": "café que se disuelve en agua. Antes de entrar a la fábrica:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-029",
+  "t0": 194.41,
+  "t1": 202.415,
+  "tipo": "video",
+  "texto": "en Mil por Minuto desarmamos cómo se fabrican las marcas que compras todos los días, y el negocio que hay detrás.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-030",
+  "t0": 202.415,
+  "t1": 210.115,
+  "tipo": "video",
+  "texto": "Si te gusta saber qué hay detrás de las cosas, suscríbete. Es gratis, y la mayoría de quienes ven estos videos todavía no",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-031",
+  "t0": 210.115,
+  "t1": 216.86,
+  "tipo": "video",
+  "texto": "lo está. Esta historia empieza con un problema: café de sobra.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-032",
+  "t0": 216.86,
+  "t1": 222.569,
+  "tipo": "video",
+  "texto": "En los años treinta, Brasil tenía tanto café que no sabía qué hacer con él.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-033",
+  "t0": 222.569,
+  "t1": 230.852,
+  "tipo": "video",
+  "texto": "Le pidió ayuda a Nestlé, en Suiza: algo que conservara el café sin que se echara a perder. El encargado fue un químico,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-034",
+  "t0": 230.852,
+  "t1": 238.645,
+  "tipo": "video",
+  "texto": "Max Morgenthaler. Su equipo tardó años, y en 1937 dio con la fórmula.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-035",
+  "t0": 238.645,
+  "t1": 245.305,
+  "tipo": "video",
+  "texto": "El primero de abril de 1938, salió a la venta en Suiza. El nombre juntaba dos palabras:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-036",
+  "t0": 245.305,
+  "t1": 252.217,
+  "tipo": "video",
+  "texto": "Nestlé y café. Al año siguiente ya se fabricaba en Inglaterra, Francia y Estados Unidos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-037",
+  "t0": 252.217,
+  "t1": 259.78,
+  "tipo": "video",
+  "texto": "Y en la Segunda Guerra Mundial viajó en las raciones de los soldados estadounidenses, que lo regaron por medio mundo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-038",
+  "t0": 259.78,
+  "t1": 266.3,
+  "tipo": "video",
+  "texto": "En México, el Nescafé se fabrica en Toluca, en el Estado de México. Y en 2022 Nestlé",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-039",
+  "t0": 266.3,
+  "t1": 274.359,
+  "tipo": "video",
+  "texto": "abrió una segunda planta, en Veracruz. Ahora sí. Así se fabrica un frasco de Nescafé.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-040",
+  "t0": 274.359,
+  "t1": 280.919,
+  "tipo": "video",
+  "texto": "Estación uno: el grano verde. En el cafetal se cosecha una fruta roja, la cereza.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-041",
+  "t0": 280.919,
+  "t1": 288.279,
+  "tipo": "video",
+  "texto": "Se le quita la pulpa y la cáscara, se seca, y lo que queda es el grano verde, el café oro.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-042",
+  "t0": 288.279,
+  "t1": 293.767,
+  "tipo": "video",
+  "texto": "Así llega a la fábrica, en costales. Estación dos: la limpieza.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-043",
+  "t0": 293.767,
+  "t1": 300.885,
+  "tipo": "video",
+  "texto": "Se le quitan piedras, ramitas y polvo, y se revisa que el grano venga sano. Estación tres:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-044",
+  "t0": 300.885,
+  "t1": 306.715,
+  "tipo": "video",
+  "texto": "el tostado. Aquí nace todo: el color, el sabor y el aroma.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-045",
+  "t0": 306.715,
+  "t1": 314.718,
+  "tipo": "video",
+  "texto": "En grandes tambores que giran, el grano verde se vuelve café oscuro. Algunas mezclas se tuestan en dos lotes distintos,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-046",
+  "t0": 314.718,
+  "t1": 322.695,
+  "tipo": "video",
+  "texto": "que luego se juntan, para lograr el sabor de la marca. Estación cuatro: la molienda. Se muele grueso.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-047",
+  "t0": 322.695,
+  "t1": 328.399,
+  "tipo": "video",
+  "texto": "Nada que ver con el polvo fino del frasco. Estación cinco: la extracción.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-048",
+  "t0": 328.399,
+  "t1": 336.087,
+  "tipo": "video",
+  "texto": "Y esta es la parte que casi nadie se imagina. El café molido entra a una fila de columnas enormes,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-049",
+  "t0": 336.087,
+  "t1": 344.884,
+  "tipo": "video",
+  "texto": "como cafeteras gigantes. Por ellas pasa agua muy caliente, a presión, que sale de una columna y entra en la siguiente.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-050",
+  "t0": 344.884,
+  "t1": 352.642,
+  "tipo": "video",
+  "texto": "En el fondo, es lo mismo que haces en tu cocina. Solo que a escala industrial, y sacándole al grano todo lo que se pueda.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-051",
+  "t0": 352.642,
+  "t1": 356.942,
+  "tipo": "video",
+  "texto": "En el camino se atrapan los aromas, que son lo primero que se pierde.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-052",
+  "t0": 356.942,
+  "t1": 364.81,
+  "tipo": "video",
+  "texto": "Se guardan aparte, y se le devuelven al café justo antes de envasarlo. Estación seis: el concentrado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-053",
+  "t0": 364.81,
+  "t1": 371.149,
+  "tipo": "video",
+  "texto": "Al café líquido se le quita buena parte del agua, hasta que queda espeso. Estación siete:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-054",
+  "t0": 371.149,
+  "t1": 377.684,
+  "tipo": "video",
+  "texto": "el secado. Y aquí hay dos caminos. El primero, el del Nescafé Clásico:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-055",
+  "t0": 377.684,
+  "t1": 385.664,
+  "tipo": "video",
+  "texto": "el concentrado se rocía desde lo alto de una torre llena de aire caliente. Cada gotita se seca antes de llegar al fondo,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-056",
+  "t0": 385.664,
+  "t1": 391.626,
+  "tipo": "video",
+  "texto": "y lo que cae es polvo. Ese polvo se humedece un poco y se junta en granitos,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-057",
+  "t0": 391.626,
+  "t1": 399.834,
+  "tipo": "video",
+  "texto": "para que se disuelva mejor y no haga terrones. El segundo camino es el de las versiones más caras: el liofilizado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-058",
+  "t0": 399.834,
+  "t1": 407.053,
+  "tipo": "video",
+  "texto": "El café se congela, se rompe en pedacitos, y al vacío el hielo se evapora sin derretirse.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-059",
+  "t0": 407.053,
+  "t1": 413.733,
+  "tipo": "video",
+  "texto": "Estación ocho: el envasado. El polvo recupera sus aromas, entra al frasco o al sobre,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-060",
+  "t0": 413.733,
+  "t1": 421.127,
+  "tipo": "video",
+  "texto": "y el frasco se sella. Y lo que sobra, el café ya usado, no se tira: se quema como combustible.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-061",
+  "t0": 421.127,
+  "t1": 427.902,
+  "tipo": "video",
+  "texto": "En Toluca, ese bagazo de café da más de la mitad de la energía de la planta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-062",
+  "t0": 427.902,
+  "t1": 434.451,
+  "tipo": "video",
+  "texto": "Una pregunta, y la respuesta te la doy al final. ¿Qué país produce más café robusta en el mundo,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-063",
+  "t0": 434.451,
+  "t1": 440.801,
+  "tipo": "video",
+  "texto": "el que se usa para el soluble? ¿A, Brasil? ¿B, México? ¿O C,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-064",
+  "t0": 440.801,
+  "t1": 449.66,
+  "tipo": "video",
+  "texto": "Vietnam? Déjalo en los comentarios. La planta de Veracruz costó trescientos cuarenta millones de dólares.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-065",
+  "t0": 449.66,
+  "t1": 455.989,
+  "tipo": "video",
+  "texto": "Se inauguró en julio de 2022, en Santa Rita, en el municipio de Veracruz.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-066",
+  "t0": 455.989,
+  "t1": 462.065,
+  "tipo": "video",
+  "texto": "Con ella, México se volvió el país donde Nestlé produce más café en todo el mundo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-067",
+  "t0": 462.065,
+  "t1": 469.405,
+  "tipo": "video",
+  "texto": "Y en Toluca, en 2013, Nestlé invirtió mil seiscientos millones de pesos, y la presentó como la fábrica",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-068",
+  "t0": 469.405,
+  "t1": 476.334,
+  "tipo": "video",
+  "texto": "de café soluble más grande del mundo. Dos plantas gigantes, que necesitan muchísimo grano.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-069",
+  "t0": 476.334,
+  "t1": 482.797,
+  "tipo": "video",
+  "texto": "Y mucho de ese grano sale de Chiapas. Ahora sí: la cuenta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-070",
+  "t0": 482.797,
+  "t1": 490.117,
+  "tipo": "video",
+  "texto": "Los productores dicen recibir cuarenta y tres pesos por kilo. En el súper, hoy, un frasco de doscientos veinticinco",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-071",
+  "t0": 490.117,
+  "t1": 497.857,
+  "tipo": "video",
+  "texto": "gramos de Nescafé Clásico cuesta ciento cincuenta y nueve pesos. Eso es más de setecientos pesos el kilo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-072",
+  "t0": 497.857,
+  "t1": 502.358,
+  "tipo": "video",
+  "texto": "El frasco de cuatrocientos gramos sale en unos quinientos sesenta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-073",
+  "t0": 502.358,
+  "t1": 509.558,
+  "tipo": "video",
+  "texto": "Parece que alguien se queda con más de diez veces lo que paga. Pero esa comparación hace trampa.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-074",
+  "t0": 509.558,
+  "t1": 518.538,
+  "tipo": "video",
+  "texto": "Porque un kilo de grano no hace un kilo de Nescafé. Para un kilo de café soluble hacen falta unos dos kilos seiscientos gramos de café verde.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-075",
+  "t0": 518.538,
+  "t1": 524.317,
+  "tipo": "video",
+  "texto": "Y para cada kilo de café verde, unos cinco kilos de cereza recién cortada.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-076",
+  "t0": 524.317,
+  "t1": 531.329,
+  "tipo": "video",
+  "texto": "O sea: detrás de cada kilo de Nescafé hay unos trece kilos de fruta que alguien cortó a mano.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-077",
+  "t0": 531.329,
+  "t1": 537.599,
+  "tipo": "video",
+  "texto": "Ahora, el precio del grano. El robusta tiene precio mundial: se cotiza en la bolsa de Londres.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-078",
+  "t0": 537.599,
+  "t1": 546.186,
+  "tipo": "video",
+  "texto": "El viernes veintisiete cerró en unos dos mil novecientos dólares la tonelada. Unos cincuenta y siete pesos el kilo de café verde.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-079",
+  "t0": 546.186,
+  "t1": 552.262,
+  "tipo": "video",
+  "texto": "A ese precio, el grano que lleva un kilo de Nescafé cuesta unos ciento cincuenta pesos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-080",
+  "t0": 552.262,
+  "t1": 560.242,
+  "tipo": "video",
+  "texto": "Ciento cincuenta de grano, contra quinientos sesenta o setecientos en el anaquel. La diferencia ya no es de diez veces.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-081",
+  "t0": 560.242,
+  "t1": 567.254,
+  "tipo": "video",
+  "texto": "Pero sigue siendo grande. Y en esa diferencia va todo lo demás: el tostado, la extracción,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-082",
+  "t0": 567.254,
+  "t1": 575.33,
+  "tipo": "video",
+  "texto": "la torre de secado, el frasco, la tapa, el camión, la tienda, los impuestos. Y la ganancia.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-083",
+  "t0": 575.33,
+  "t1": 582.71,
+  "tipo": "video",
+  "texto": "Nestlé no publica cuánto se queda de cada frasco. Lo que sí se sabe es que el precio del grano es lo que más se mueve:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-084",
+  "t0": 582.71,
+  "t1": 587.75,
+  "tipo": "video",
+  "texto": "a principios de noviembre, el robusta estaba arriba de tres mil doscientos dólares.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-085",
+  "t0": 587.75,
+  "t1": 596.754,
+  "tipo": "video",
+  "texto": "En tres semanas bajó a menos de tres mil. Y cuando el precio mundial baja, quien lo siente primero es quien cortó la cereza.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-086",
+  "t0": 596.754,
+  "t1": 601.874,
+  "tipo": "video",
+  "texto": "Por eso el pleito no es por el precio del frasco. Es por el precio del kilo en Chiapas:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-087",
+  "t0": 601.874,
+  "t1": 610.409,
+  "tipo": "video",
+  "texto": "los productores dicen que con cuarenta y tres pesos no les alcanza ni para cubrir lo que les cuesta producirlo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-088",
+  "t0": 610.409,
+  "t1": 616.282,
+  "tipo": "video",
+  "texto": "Hagamos el mapa completo. En Chiapas, en el Soconusco: los cafetales de robusta,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-089",
+  "t0": 616.282,
+  "t1": 622.056,
+  "tipo": "video",
+  "texto": "junto a la frontera con Guatemala. En Veracruz, en Santa Rita: la planta nueva,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-090",
+  "t0": 622.056,
+  "t1": 629.071,
+  "tipo": "video",
+  "texto": "la que convirtió a México en el mayor productor de café de Nestlé. En el Estado de México, en Toluca:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-091",
+  "t0": 629.071,
+  "t1": 637.144,
+  "tipo": "video",
+  "texto": "la planta de soluble que Nestlé llamó la más grande del mundo. Y en Honduras: el país del comunicado falso.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-092",
+  "t0": 637.144,
+  "t1": 643.913,
+  "tipo": "video",
+  "texto": "Un acuerdo que nunca existió. De esas fábricas, el frasco sale a las tiendas de todo el país.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-093",
+  "t0": 643.913,
+  "t1": 652.945,
+  "tipo": "video",
+  "texto": "Y Toluca también exporta: a Estados Unidos, Centroamérica, el Caribe, Medio Oriente y Japón.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-094",
+  "t0": 652.945,
+  "t1": 658.765,
+  "tipo": "video",
+  "texto": "Así que la próxima vez que abras un frasco, piensa en todo lo que pasó para llegar ahí.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-095",
+  "t0": 658.765,
+  "t1": 665.465,
+  "tipo": "video",
+  "texto": "Una cereza roja cortada en Chiapas. Un grano verde en un costal. Un tambor de tostado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-096",
+  "t0": 665.465,
+  "t1": 671.255,
+  "tipo": "video",
+  "texto": "Columnas de agua caliente. Una torre donde cada gota se vuelve polvo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-097",
+  "t0": 671.255,
+  "t1": 677.961,
+  "tipo": "video",
+  "texto": "Y un precio que este miércoles se vuelve a discutir. La respuesta de la trivia: la C.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-098",
+  "t0": 677.961,
+  "t1": 687.333,
+  "tipo": "video",
+  "texto": "Vietnam produce cerca del cuarenta por ciento de todo el robusta del mundo. Brasil gana en café en general, pero en robusta manda Vietnam.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-099",
+  "t0": 687.333,
+  "t1": 694.913,
+  "tipo": "video",
+  "texto": "Y el contador de la esquina: mientras veías este video, en el mundo se tomaron más de tres millones de tazas de Nescafé.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-100",
+  "t0": 694.913,
+  "t1": 701.193,
+  "tipo": "video",
+  "texto": "Si quieres que entremos a la fábrica de otra marca, dime cuál en los comentarios. Y suscríbete a Mil por Minuto:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-101",
+  "t0": 701.193,
+  "t1": 707.5,
+  "tipo": "video",
+  "texto": "aquí desarmamos lo que compras todos los días.",
+  "clip_s": 7
+ }
+]

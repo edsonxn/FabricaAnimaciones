@@ -414,6 +414,61 @@ def _icono(d, tipo, cx, cy, s, col, a, t):
         ang = math.pi * (1 - .15 - .7 * (.5 + .5 * math.sin(t * 1.6)))
         d.line((cx, cy + s * .06, cx + s * .3 * math.cos(ang), cy + s * .06 - s * .3 * math.sin(ang)), fill=c, width=lw)
         d.ellipse((cx - 5, cy + s * .06 - 5, cx + 5, cy + s * .06 + 5), fill=c)
+    # --- café soluble (mpm_nescafe, 30-nov-2026) ---
+    elif tipo == "grano":          # grano de café con su surco, que se mece
+        ang = math.sin(t * 2) * .25
+        rx, ry = s * .22, s * .32
+        pts = [(cx + rx * math.cos(u) * math.cos(ang) - ry * math.sin(u) * math.sin(ang),
+                cy + rx * math.cos(u) * math.sin(ang) + ry * math.sin(u) * math.cos(ang)) for u in np.linspace(0, 2 * math.pi, 40)]
+        d.polygon(pts, outline=c, width=lw)
+        surco = [(cx + s * .05 * math.sin(v * 3) * math.cos(ang) - v * ry * .85 * math.sin(ang),
+                  cy + s * .05 * math.sin(v * 3) * math.sin(ang) + v * ry * .85 * math.cos(ang)) for v in np.linspace(-1, 1, 16)]
+        d.line(surco, fill=c, width=max(1, lw - 1))
+    elif tipo == "tostador":       # tambor horizontal con flama debajo
+        d.rounded_rectangle((cx - s * .36, cy - s * .26, cx + s * .36, cy + s * .14), 16, outline=c, width=lw)
+        ang = t * 3
+        for k in range(3):
+            xx = cx - s * .24 + ((ang * 12 + k * s * .24) % (s * .48))
+            d.ellipse((xx - 5, cy - s * .08 - 5, xx + 5, cy - s * .08 + 5), fill=c)
+        for k in range(3):
+            fx_ = cx - s * .18 + k * s * .18
+            h = s * (.12 + .05 * math.sin(t * 9 + k * 2))
+            d.polygon([(fx_ - s * .06, cy + s * .4), (fx_, cy + s * .4 - h - s * .1), (fx_ + s * .06, cy + s * .4)], outline=c, width=max(1, lw - 1))
+    elif tipo == "columna":        # columnas de extracción: agua caliente que baja por el café molido
+        for k in (-1, 1):
+            x0 = cx + k * s * .17
+            d.rounded_rectangle((x0 - s * .12, cy - s * .44, x0 + s * .12, cy + s * .4), 10, outline=c, width=lw)
+            nivel = cy - s * .3 + ((t * 30 + (k + 1) * 20) % (s * .6))
+            d.line((x0 - s * .08, nivel, x0 + s * .08, nivel), fill=c, width=max(1, lw - 1))
+        d.line((cx - s * .17, cy - s * .52, cx + s * .17, cy - s * .52), fill=c, width=lw)
+    elif tipo == "evaporador":     # concentrado: vapor que sale arriba
+        d.rounded_rectangle((cx - s * .28, cy - s * .2, cx + s * .28, cy + s * .4), 18, outline=c, width=lw)
+        for k in range(3):
+            x0 = cx - s * .14 + k * s * .14
+            ph = (t * 1.2 + k * .33) % 1
+            y0 = cy - s * .24 - ph * s * .3
+            d.arc((x0 - s * .06, y0 - s * .06, x0 + s * .06, y0 + s * .06), 90, 270, fill=col + (int(a * (1 - ph)),), width=max(1, lw - 1))
+    elif tipo == "aspersion":      # torre de secado por aspersión: cono que rocía, polvo que cae
+        d.polygon([(cx - s * .26, cy - s * .44), (cx + s * .26, cy - s * .44), (cx + s * .26, cy + s * .1), (cx, cy + s * .44),
+                   (cx - s * .26, cy + s * .1)], outline=c, width=lw)
+        for k in range(8):
+            ph = (t * .9 + k / 8) % 1
+            xx = cx + (k - 3.5) * s * .05 * ph * 1.6
+            yy = cy - s * .36 + ph * s * .6
+            d.ellipse((xx - 2.5, yy - 2.5, xx + 2.5, yy + 2.5), fill=col + (int(a * (1 - ph * .5)),))
+    elif tipo == "frio":           # liofilizado: copo de nieve que gira
+        ang = t * 1.2
+        for k in range(6):
+            a2 = ang + k * math.pi / 3
+            x1, y1 = cx + s * .34 * math.cos(a2), cy + s * .34 * math.sin(a2)
+            d.line((cx, cy, x1, y1), fill=c, width=lw)
+            for q in (-1, 1):
+                xm, ym = cx + s * .2 * math.cos(a2), cy + s * .2 * math.sin(a2)
+                d.line((xm, ym, xm + s * .1 * math.cos(a2 + q * .7), ym + s * .1 * math.sin(a2 + q * .7)), fill=c, width=max(1, lw - 1))
+    elif tipo == "frasco":         # frasco con tapa y etiqueta
+        d.rounded_rectangle((cx - s * .22, cy - s * .26, cx + s * .22, cy + s * .42), 12, outline=c, width=lw)
+        d.rectangle((cx - s * .17, cy - s * .4, cx + s * .17, cy - s * .27), outline=c, width=lw)
+        d.rectangle((cx - s * .22, cy - s * .02, cx + s * .22, cy + s * .2), outline=c, width=max(1, lw - 1))
     else:                          # máquina genérica
         d.rectangle((cx - s * .38, cy - s * .3, cx + s * .38, cy + s * .3), outline=c, width=lw)
         d.line((cx - s * .38, cy, cx + s * .38, cy), fill=c, width=lw)
@@ -535,6 +590,13 @@ def plano(estaciones, activa=None, titulo="LÍNEA DE PRODUCCIÓN", sub=None, w=1
                 py -= 6
                 d.rounded_rectangle((px - 13, py - 28, px + 13, py + 28), 5, fill=(20, 20, 24, 255), outline=BLANCO + (255,), width=2)
                 d.rectangle((px - 12, py - 6, px + 12, py + 8), fill=(110, 230, 40, 255))
+            elif pieza == "frasco":      # mpm_nescafe: frasco de café soluble (tapa roja, etiqueta)
+                py -= 6
+                d.rounded_rectangle((px - 14, py - 20, px + 14, py + 28), 5, fill=(58, 34, 20, 255), outline=BLANCO + (255,), width=2)
+                d.rectangle((px - 12, py - 30, px + 12, py - 20), fill=(200, 30, 36, 255), outline=BLANCO + (255,))
+                d.rectangle((px - 13, py - 6, px + 13, py + 12), fill=HUESO + (255,) if "HUESO" in globals() else (214, 210, 196, 255))
+            elif pieza == "grano":       # costal de grano verde
+                d.rounded_rectangle((px - 16, py - 20, px + 16, py + 22), 9, fill=(150, 120, 80, 255), outline=BLANCO + (255,), width=2)
             elif pieza == "botella":
                 py -= 8
                 d.polygon([(px - 5, py - 30), (px - 13, py - 12), (px - 10, py), (px - 13, py + 28), (px + 13, py + 28),
@@ -736,8 +798,9 @@ def trivia(pregunta, opciones, correcta=None, cabecera="TRIVIA · RESPUESTA AL F
 
 
 # ------------------------------------------------------------------ sellos de advertencia (NOM-051)
-def sellos(textos, w=None):
-    """Octágonos negros con borde blanco tipo etiquetado frontal de México («EXCESO / SODIO»); uno por marca."""
+def sellos(textos, w=None, pie="SECRETARÍA DE SALUD"):
+    """Octágonos negros con borde blanco tipo etiquetado frontal de México («EXCESO / SODIO»); uno por marca.
+    pie = la firma chica de abajo («» = sin firma; p. ej. sellos de FALSO que no son de Salud, mpm_nescafe 30-nov)."""
     n = len(textos)
     lado = 250
     W = w or (lado + 30) * n + 40
@@ -765,7 +828,8 @@ def sellos(textos, w=None):
                 _txt(d, (cx, cy - 26), partes[0], f1, BLANCO, "mm")
                 if len(partes) > 1:
                     _txt(d, (cx, cy + 22), partes[1], ajustar(partes[1], "b", 34, lado * .7), BLANCO, "mm")
-                _txt(d, (cx, cy + 66), "SECRETARÍA DE SALUD", ajustar("SECRETARÍA DE SALUD", "b", 15, lado * .6), BLANCO, "mm", 220)
+                if pie:
+                    _txt(d, (cx, cy + 66), pie, ajustar(pie, "b", 15, lado * .6), BLANCO, "mm", 220)
         return _bgra(im, min(1.0, max(0.0, (dur - dt) / .3)))
     return fn
 

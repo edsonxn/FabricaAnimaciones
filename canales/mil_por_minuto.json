@@ -1,140 +1,151 @@
 {
- "canal_id": "UCszgmM9dLbLQBl0kfLIM-Ag",
- "nombre": "Mil por Minuto",
- "handle": "@MilPorMinutoMX",
- "estilo": "Cómo se fabrican las marcas conocidas + el NEGOCIO detrás (alta 19-nov-2026, bajo la cuenta de Google de Edsonxn; referencia JPaniagua Docs, Maruchan ×19,7). Motor SECUENCIA YT (clip real por beat: videos oficiales de planta y anuncios de la marca, tours, noticias, con yt-dlp), regla de oro de tes_secretos_40. Firma propia: CONTADOR de producción en una esquina, PLANO animado de la línea estación por estación (kit nucleo/mg_planta.py, pendiente del 1.er video), cifras gigantes de dinero y volumen, mapa real con ruta planta → tiendas (tema 'planta' de mg_mapa), pegatinas de productos y fundadores, Flow marcado RECREACIÓN para el interior de máquinas. Estructura 15-18 min: gancho con la cifra → origen → proceso en 8-12 estaciones → suscripción (~4:30) → trivia (~9:00) → escala → mitos con datos → logística/mapa → el negocio → cierre circular. Música Lyria (no es canal de juegos), SFX de máquinas. Ver canales/formula/mil_por_minuto.md",
- "horario": {
-  "zona": "America/Mexico_City",
-  "hora_local": "15:00",
-  "utc": "21:00",
-  "ciclo_dias": 4,
-  "separacion_min_horas": 96,
-  "nota": "15:00 CDMX = 21:00 UTC (25-nov-2026, el usuario pidió adelantarlo). Sin gráfica de horas en Studio («No hay suficientes datos»): decisión por criterio con datos indirectos: 77 % de las vistas en TELEVISIÓN, 100 % México, 90 % por videos sugeridos; la TV se ve de tarde-noche, así que sale ~3-4 h antes de ese pico para que YouTube lo pruebe antes. Revisar cuando Studio muestre «Horas de actividad de tus usuarios».",
-  "historial": [
-   {
-    "fecha": "2026-11-19",
-    "ciclo_dias": 4,
-    "hora_local": "18:37",
-    "motivo": "alta del canal, sin datos propios"
-   },
-   {
-    "fecha": "2026-11-25",
-    "ciclo_dias": 4,
+  "canal_id": "UCszgmM9dLbLQBl0kfLIM-Ag",
+  "nombre": "Mil por Minuto",
+  "handle": "@MilPorMinutoMX",
+  "estilo": "Cómo se fabrican las marcas conocidas + el NEGOCIO detrás (alta 19-nov-2026, bajo la cuenta de Google de Edsonxn; referencia JPaniagua Docs, Maruchan ×19,7). Motor SECUENCIA YT (clip real por beat: videos oficiales de planta y anuncios de la marca, tours, noticias, con yt-dlp), regla de oro de tes_secretos_40. Firma propia: CONTADOR de producción en una esquina, PLANO animado de la línea estación por estación (kit nucleo/mg_planta.py, pendiente del 1.er video), cifras gigantes de dinero y volumen, mapa real con ruta planta → tiendas (tema 'planta' de mg_mapa), pegatinas de productos y fundadores, Flow marcado RECREACIÓN para el interior de máquinas. Estructura 15-18 min: gancho con la cifra → origen → proceso en 8-12 estaciones → suscripción (~4:30) → trivia (~9:00) → escala → mitos con datos → logística/mapa → el negocio → cierre circular. Música Lyria (no es canal de juegos), SFX de máquinas. Ver canales/formula/mil_por_minuto.md",
+  "horario": {
+    "zona": "America/Mexico_City",
     "hora_local": "15:00",
-    "motivo": "el usuario pidió más temprano; TV 77 %, MX 100 %, sugeridos 90 %; publicar 3-4 h antes del pico de TV de la noche"
-   }
-  ]
- },
- "publicados": [
-  {
-   "video": "mpm_takis",
-   "id": "KwjDkJf79ME",
-   "titulo": "Así se FABRICAN los Takis: un negocio de 1,100 millones",
-   "subido": "2026-11-20",
-   "visibilidad": "public",
-   "programado": null,
-   "formato": "cómo se fabrica + negocio (~14:12), secuencia YT con contador $ de esquina y plano de línea, voz Brian C",
-   "nota": "1.er video del canal. PÚBLICO desde dom 22-nov-2026 ~13:45 CDMX. Salió con la miniatura 1 (río, sin texto) y «Cómo se HACEN los Takis dentro de la fábrica»; el 22-nov ~18:25 el usuario eligió la 2: miniatura $1,100 MILLONES + este título. La 1 queda de alternativa para prueba A/B.",
-   "publicado": "2026-11-22T19:37:17Z"
+    "utc": "21:00",
+    "ciclo_dias": 4,
+    "separacion_min_horas": 96,
+    "nota": "15:00 CDMX = 21:00 UTC (25-nov-2026, el usuario pidió adelantarlo). Sin gráfica de horas en Studio («No hay suficientes datos»): decisión por criterio con datos indirectos: 77 % de las vistas en TELEVISIÓN, 100 % México, 90 % por videos sugeridos; la TV se ve de tarde-noche, así que sale ~3-4 h antes de ese pico para que YouTube lo pruebe antes. Revisar cuando Studio muestre «Horas de actividad de tus usuarios».",
+    "historial": [
+      {
+        "fecha": "2026-11-19",
+        "ciclo_dias": 4,
+        "hora_local": "18:37",
+        "motivo": "alta del canal, sin datos propios"
+      },
+      {
+        "fecha": "2026-11-25",
+        "ciclo_dias": 4,
+        "hora_local": "15:00",
+        "motivo": "el usuario pidió más temprano; TV 77 %, MX 100 %, sugeridos 90 %; publicar 3-4 h antes del pico de TV de la noche"
+      }
+    ]
   },
-  {
-   "video": "mpm_cocacola",
-   "id": "BYNSPBgnG_k",
-   "titulo": "Así se FABRICA la Coca-Cola: 9,553 millones al año",
-   "subido": "2026-11-25",
-   "visibilidad": "private",
-   "programado": "2026-11-26T21:00:00Z",
-   "formato": "cómo se fabrica + negocio (~14:53), secuencia YT con contador de esquina, plano de línea y escenas 3D (arcilla + realista), voz Brian C",
-   "nota": "2.º video del canal. Programado jue 26-nov-2026 15:00 CDMX (ciclo 4 d tras Takis). Miniatura Flow «9,553 MILLONES»; alternativa A/B «FÓRMULA SECRETA» (mini_v3/v4). No monetizado. Reprogramado el 25-nov de 18:37 a 15:00 CDMX (nuevo horario del canal)."
+  "publicados": [
+    {
+      "video": "mpm_takis",
+      "id": "KwjDkJf79ME",
+      "titulo": "Así se FABRICAN los Takis: un negocio de 1,100 millones",
+      "subido": "2026-11-20",
+      "visibilidad": "public",
+      "programado": null,
+      "formato": "cómo se fabrica + negocio (~14:12), secuencia YT con contador $ de esquina y plano de línea, voz Brian C",
+      "nota": "1.er video del canal. PÚBLICO desde dom 22-nov-2026 ~13:45 CDMX. Salió con la miniatura 1 (río, sin texto) y «Cómo se HACEN los Takis dentro de la fábrica»; el 22-nov ~18:25 el usuario eligió la 2: miniatura $1,100 MILLONES + este título. La 1 queda de alternativa para prueba A/B.",
+      "publicado": "2026-11-22T19:37:17Z"
+    },
+    {
+      "video": "mpm_cocacola",
+      "id": "BYNSPBgnG_k",
+      "titulo": "Así se FABRICA la Coca-Cola: 9,553 millones al año",
+      "subido": "2026-11-25",
+      "visibilidad": "private",
+      "programado": "2026-11-26T21:00:00Z",
+      "formato": "cómo se fabrica + negocio (~14:53), secuencia YT con contador de esquina, plano de línea y escenas 3D (arcilla + realista), voz Brian C",
+      "nota": "2.º video del canal. Programado jue 26-nov-2026 15:00 CDMX (ciclo 4 d tras Takis). Miniatura Flow «9,553 MILLONES»; alternativa A/B «FÓRMULA SECRETA» (mini_v3/v4). No monetizado. Reprogramado el 25-nov de 18:37 a 15:00 CDMX (nuevo horario del canal)."
+    },
+    {
+      "video": "mpm_monster",
+      "id": "bAycg9yA0n4",
+      "titulo": "Así se FABRICA Monster y lo que hay DENTRO de la lata",
+      "subido": "2026-11-29",
+      "subido_hora": "2026-11-29T23:44:17Z",
+      "visibilidad": "private",
+      "programado": "2026-12-05T21:00:00Z",
+      "formato": "cómo se fabrica + negocio (~16:34), secuencia YT con contador de latas de esquina, plano de línea (11 estaciones) y escenas 3D de lata (embutido, carrusel, válvulas, tapadora), voz Brian C",
+      "nota": "3.er video del canal. Programado lun 30-nov-2026 15:05 CDMX (ciclo 4 d; 15:00 chocaba por 6 s con la regla de 96 h). Cambio de variable tras Coca-Cola: gancho de CURIOSIDAD («lo que hay DENTRO») en título y miniatura, la cifra va dentro. Miniatura Flow «¿QUÉ HAY DENTRO?» (sin A/B: Flow rechazó la B). No monetizado. REPROGRAMADO el 30-nov 12:50 al vie 5-dic 15:00 CDMX: el hueco de hoy pasa a mpm_nescafe (noticia caliente: Nestlé vs cafeticultores de Chiapas; el usuario pidió sacarlo hoy)."
+    },
+    {
+      "video": "mpm_nescafe",
+      "id": "FHz5qcEXdWY",
+      "titulo": "Así se FABRICA el Nescafé y el PLEITO con Chiapas",
+      "subido": "2026-11-30",
+      "subido_hora": "2026-11-30T23:10:32Z",
+      "visibilidad": "private",
+      "programado": "2026-12-01T03:00:00Z",
+      "formato": "cómo se fabrica + negocio (~11:47), secuencia YT con contador de tazas de esquina, plano de línea (8 estaciones), ticket del súper, balanza y embudo (animaciones nuevas 35-37), mapa sur de México, voz Brian C",
+      "nota": "4.º video del canal y PRIMER EXPERIMENTO de noticia viral caliente (pedido del usuario el 30-nov): gancho = desmentido de Nestlé del comunicado falso de Honduras + pleito con cafeticultores de Chiapas. Producido y subido el mismo día. Miniatura Flow con LOGO de Nestlé (pedido del usuario). Programado lun 30-nov 21:00 CDMX; Monster pasó al vie 5-dic 15:00 CDMX para cederle el hueco. No monetizado. Medir ≈ 7-dic y 28-dic contra Monster/Coca-Cola/Takis para decidir si el formato «noticia caliente» se vuelve regla."
+    }
+  ],
+  "ideas": {
+    "idioma": "es",
+    "region": "MX",
+    "busquedas": [
+      "como se fabrica",
+      "asi se fabrican",
+      "como se hacen",
+      "dentro de la fabrica",
+      "como se hace por dentro",
+      "proceso de fabricacion",
+      "fabrica de takis",
+      "como se hace la coca cola",
+      "como se fabrican los",
+      "asi se hace por dentro",
+      "fabrica de mexico como se hace",
+      "como se hacen las galletas",
+      "como se fabrica marca"
+    ],
+    "competidores": [
+      "@JPaniaguaDocs",
+      "UCsqwX-eav80-wih2Frj514Q",
+      "UCYPSNF4KA4-dsCCNH4y9R6A",
+      "UChzfa5_olzPUVpp01rYw0hQ",
+      "UCDE_e0TYObvE9NVCFF1A1dA",
+      "UCuWPgnnrQPZDue_VLoh7cew",
+      "UC74zsfRbqI97aZ-C5cv06LA",
+      "UCnFnwcC3Ejmc4dOgm_m-Eww",
+      "UC68BNmxrUA9yqESBPqtjw4A"
+    ],
+    "dias": 60,
+    "min_vistas": 1000,
+    "filtro": [
+      "fabrica",
+      "fábrica",
+      "fabrican",
+      "se hace",
+      "se hacen",
+      "planta",
+      "producción",
+      "produccion",
+      "negocio",
+      "por dentro"
+    ]
   },
-  {
-   "video": "mpm_monster",
-   "id": "bAycg9yA0n4",
-   "titulo": "Así se FABRICA Monster y lo que hay DENTRO de la lata",
-   "subido": "2026-11-29",
-   "subido_hora": "2026-11-29T23:44:17Z",
-   "visibilidad": "private",
-   "programado": "2026-11-30T21:05:00Z",
-   "formato": "cómo se fabrica + negocio (~16:34), secuencia YT con contador de latas de esquina, plano de línea (11 estaciones) y escenas 3D de lata (embutido, carrusel, válvulas, tapadora), voz Brian C",
-   "nota": "3.er video del canal. Programado lun 30-nov-2026 15:05 CDMX (ciclo 4 d; 15:00 chocaba por 6 s con la regla de 96 h). Cambio de variable tras Coca-Cola: gancho de CURIOSIDAD («lo que hay DENTRO») en título y miniatura, la cifra va dentro. Miniatura Flow «¿QUÉ HAY DENTRO?» (sin A/B: Flow rechazó la B). No monetizado."
+  "estado": "20-nov-2026: API conectada, banner subido, idioma es-419. 1.er video mpm_takis subido PRIVADO SIN FECHA (espera verificación). PENDIENTE: verificar el canal (teléfono nuevo o verificación con video/ID en Studio) para la miniatura personalizada.",
+  "descripcion": "¿Cómo se fabrican las marcas que compras todos los días? En Mil por Minuto entramos a la planta: Takis, Coca-Cola, Bimbo, Maruchan, Sabritas, Lego y más, explicados en español paso a paso, de la materia prima al anaquel. Planos animados de cada línea de producción, mapas de las plantas y las rutas, cifras reales y el NEGOCIO detrás de cada producto: cuánto vende, cuánto fabrica por minuto y por qué es tan barato (o tan caro). Nuevo video cada semana. Suscríbete y no vuelvas a ver el súper igual.",
+  "palabras_clave": [
+    "cómo se fabrica",
+    "cómo se hace",
+    "así se fabrica",
+    "dentro de la fábrica",
+    "fábricas",
+    "línea de producción",
+    "proceso de fabricación",
+    "Takis",
+    "Coca-Cola",
+    "Bimbo",
+    "Maruchan",
+    "Sabritas",
+    "marcas",
+    "negocios",
+    "documental"
+  ],
+  "idioma": "es-419",
+  "pais": "MX",
+  "banner": "canales/arte/mil_por_minuto/BANNER_2560x1440.jpg",
+  "banner_subido": true,
+  "logo": "canales/arte/mil_por_minuto/LOGO_800.jpg",
+  "enlaces": [],
+  "voz": {
+    "motor": "elevenlabs",
+    "voice_id": "Czw3Dn181ypdrCOnPfif",
+    "nombre": "Brian C («Clean, professional, warm», Latinoamérica)",
+    "modelo": "eleven_v4_turbo",
+    "filtro": null,
+    "elegida": "2026-11-19, Claude (finalista del casting de Radio Yermo; ningún otro canal la usa)",
+    "muestras": "videos/_muestras_voz_fallout/04_brian.mp3"
   }
- ],
- "ideas": {
-  "idioma": "es",
-  "region": "MX",
-  "busquedas": [
-   "como se fabrica",
-   "asi se fabrican",
-   "como se hacen",
-   "dentro de la fabrica",
-   "como se hace por dentro",
-   "proceso de fabricacion",
-   "fabrica de takis",
-   "como se hace la coca cola",
-   "como se fabrican los",
-   "asi se hace por dentro",
-   "fabrica de mexico como se hace",
-   "como se hacen las galletas",
-   "como se fabrica marca"
-  ],
-  "competidores": [
-   "@JPaniaguaDocs",
-   "UCsqwX-eav80-wih2Frj514Q",
-   "UCYPSNF4KA4-dsCCNH4y9R6A",
-   "UChzfa5_olzPUVpp01rYw0hQ",
-   "UCDE_e0TYObvE9NVCFF1A1dA",
-   "UCuWPgnnrQPZDue_VLoh7cew",
-   "UC74zsfRbqI97aZ-C5cv06LA",
-   "UCnFnwcC3Ejmc4dOgm_m-Eww",
-   "UC68BNmxrUA9yqESBPqtjw4A"
-  ],
-  "dias": 60,
-  "min_vistas": 1000,
-  "filtro": [
-   "fabrica",
-   "fábrica",
-   "fabrican",
-   "se hace",
-   "se hacen",
-   "planta",
-   "producción",
-   "produccion",
-   "negocio",
-   "por dentro"
-  ]
- },
- "estado": "20-nov-2026: API conectada, banner subido, idioma es-419. 1.er video mpm_takis subido PRIVADO SIN FECHA (espera verificación). PENDIENTE: verificar el canal (teléfono nuevo o verificación con video/ID en Studio) para la miniatura personalizada.",
- "descripcion": "¿Cómo se fabrican las marcas que compras todos los días? En Mil por Minuto entramos a la planta: Takis, Coca-Cola, Bimbo, Maruchan, Sabritas, Lego y más, explicados en español paso a paso, de la materia prima al anaquel. Planos animados de cada línea de producción, mapas de las plantas y las rutas, cifras reales y el NEGOCIO detrás de cada producto: cuánto vende, cuánto fabrica por minuto y por qué es tan barato (o tan caro). Nuevo video cada semana. Suscríbete y no vuelvas a ver el súper igual.",
- "palabras_clave": [
-  "cómo se fabrica",
-  "cómo se hace",
-  "así se fabrica",
-  "dentro de la fábrica",
-  "fábricas",
-  "línea de producción",
-  "proceso de fabricación",
-  "Takis",
-  "Coca-Cola",
-  "Bimbo",
-  "Maruchan",
-  "Sabritas",
-  "marcas",
-  "negocios",
-  "documental"
- ],
- "idioma": "es-419",
- "pais": "MX",
- "banner": "canales/arte/mil_por_minuto/BANNER_2560x1440.jpg",
- "banner_subido": true,
- "logo": "canales/arte/mil_por_minuto/LOGO_800.jpg",
- "enlaces": [],
- "voz": {
-  "motor": "elevenlabs",
-  "voice_id": "Czw3Dn181ypdrCOnPfif",
-  "nombre": "Brian C («Clean, professional, warm», Latinoamérica)",
-  "modelo": "eleven_v4_turbo",
-  "filtro": null,
-  "elegida": "2026-11-19, Claude (finalista del casting de Radio Yermo; ningún otro canal la usa)",
-  "muestras": "videos/_muestras_voz_fallout/04_brian.mp3"
- }
 }

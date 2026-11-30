@@ -724,3 +724,129 @@ def contador_piezas(L, x, y, n, etiqueta="PIEZAS", col=NARANJA, a=255):
     L.rect(x - w, y, x, y + 104, 14, fill=AZUL_PANEL, borde=CIAN, w=1.5, a=225 * a / 255, ab=90 * a / 255)
     L.texto(x - w + 26, y + 28, etiqueta, 18, CIAN, "lm", a, "SemiBold", track=3)
     L.texto(x - 24, y + 70, s, 52, col, "rm", a)
+
+
+# ------------------------------------------------------------------ adaptador al motor SECUENCIA (mpm_nescafe, 30-nov-2026)
+def fx(esc, logo=True):
+    """Convierte una escena del kit en un FX del motor secuencia: esc(L, t, marcas) -> dict(zoom, cx, cy, fuente_txt, encima)
+    (o None). Devuelve fn(dt, dur, marcas) -> BGRA a cuadro entero, para `tipo="pantalla"` en efectos.py."""
+    def fn(dt, dur, marcas):
+        L = Lienzo()
+        r = esc(L, dt, marcas) or {}
+        b = componer(L, dt, logo=logo, **r)
+        rgb = np.frombuffer(b, np.uint8).reshape(H, W, 3)
+        return np.dstack([rgb[..., ::-1], np.full((H, W), 255, np.uint8)])
+    return fn
+
+
+# ------------------------------------------------------------------ R48 · animaciones nuevas de mpm_nescafe (30-nov-2026)
+def ticket(L, t, renglones, total, cx=960, y0=150, ancho=820, t0=.2, paso=.45, titulo="SUPERMERCADO", pie=None):
+    """35 · TICKET de compra que se imprime renglón por renglón (sale de una ranura, con borde dentado) y al final el TOTAL
+    golpea con una pastilla amarilla. renglones = [(texto, importe)]; total = (texto, importe)."""
+    n = len(renglones) + 3
+    alto_tot = 120 + n * 78 + 70
+    u = eo(seg(t, t0, t0 + paso * (n + 1)))
+    vis = alto_tot * u                                  # cuánto papel ha salido
+    x0, x1 = cx - ancho / 2, cx + ancho / 2
+    # ranura de la impresora
+    L.rect(x0 - 40, y0 - 34, x1 + 40, y0 + 6, 12, fill=ACERO, borde=GRIS, w=1.5)
+    L.rect(x0 - 10, y0 - 8, x1 + 10, y0 + 2, 3, fill=(2, 4, 8))
+    if vis < 4:
+        return
+    y1 = y0 + vis
+    L.rect(x0, y0, x1, y1, 0, fill=(244, 240, 228))
+    dz = 14                                             # borde dentado
+    pts = [(x0, y1)]
+    k = 0
+    xx = x0
+    while xx < x1:
+        pts += [(xx + dz / 2, y1 + (dz * .7 if k % 2 == 0 else 0))]
+        xx += dz / 2
+        k += 1
+    pts += [(x1, y1)]
+    L.poli(pts + [(x1, y1 - 2), (x0, y1 - 2)], (244, 240, 228))
+    tinta = (40, 38, 36)
+
+    def renglon(i, izq, der, tam=42, col=tinta, peso="SemiBold"):
+        yy = y0 + 70 + i * 78
+        if yy + 20 < y1:
+            L.texto(x0 + 40, yy, izq, tam, col, "lm", 255, peso)
+            if der:
+                L.texto(x1 - 40, yy, der, tam, col, "rm", 255, peso)
+    renglon(0, titulo, None, 46, tinta, "Bold")
+    L.discontinua([(x0 + 30, y0 + 126), (x1 - 30, y0 + 126)], tinta, 2, 200) if vis > 110 else None
+    for i, (a_, b_) in enumerate(renglones):
+        renglon(i + 1.2, a_, b_)
+    yt = y0 + 70 + (len(renglones) + 1.6) * 78
+    if yt < y1:
+        L.discontinua([(x0 + 30, yt - 40), (x1 - 30, yt - 40)], tinta, 2, 200)
+        L.texto(x0 + 40, yt, total[0], 50, tinta, "lm", 255, "Bold")
+        tg = t0 + paso * (n + 1)
+        g = back(seg(t, tg, tg + .45))
+        if g > 0:
+            L.pastilla(x1 - 40, yt, total[1], 54, esc=g, ancla="r")
+    if pie and t > t0 + paso * (n + 1.5):
+        a = 255 * eo(seg(t, t0 + paso * (n + 1.5), t0 + paso * (n + 2.2)))
+        L.texto(cx, y1 + 60, pie, 30, HUESO, "mm", a, "SemiBold")
+
+
+def balanza(L, t, izq, der, cx=960, cy=560, t0=.2, inclina=None, titulo=None):
+    """36 · BALANZA de platillos que se inclina hacia el lado que pesa más. izq/der = dict(valor="$43", texto="1 kg de
+    grano", peso=43, icono=ruta|None). Los platillos bajan con rebote; `inclina` fuerza el ángulo final (grados)."""
+    u = back(seg(t, t0, t0 + .6))
+    L.rect(cx - 16, cy - 230, cx + 16, cy + 250, 6, fill=ACERO, borde=GRIS, w=1.5, a=255 * u)   # poste
+    L.rect(cx - 170, cy + 236, cx + 170, cy + 268, 10, fill=ACERO, borde=GRIS, w=1.5, a=255 * u)  # base
+    L.circulo(cx, cy - 232, 22, fill=NARANJA, a=255 * u, g=True)
+    pi_, pd_ = float(izq.get("peso", 1)), float(der.get("peso", 1))
+    ang_fin = inclina if inclina is not None else max(-16, min(16, (pd_ - pi_) / max(pi_, pd_) * 16))
+    v = seg(t, t0 + .9, t0 + 2.2)
+    osc = math.exp(-4 * v) * math.cos(v * 14) if v > 0 else 1
+    ang = math.radians(ang_fin * (1 - osc) if v > 0 else 0)
+    brazo = 420
+    px = [cx - brazo * math.cos(ang), cx + brazo * math.cos(ang)]
+    py = [cy - 232 - brazo * math.sin(ang), cy - 232 + brazo * math.sin(ang)]
+    L.linea([(px[0], py[0]), (px[1], py[1])], HUESO, 10, 255 * u)
+    for k, lado in enumerate((izq, der)):
+        x, y = px[k], py[k]
+        L.linea([(x, y), (x - 120, y + 200)], GRIS, 3, 255 * u)
+        L.linea([(x, y), (x + 120, y + 200)], GRIS, 3, 255 * u)
+        L.rect(x - 160, y + 196, x + 160, y + 214, 9, fill=HUESO, a=255 * u)
+        w_ = eo(seg(t, t0 + .5 + k * .25, t0 + 1.1 + k * .25))
+        if lado.get("icono") and w_ > 0:
+            L.pegar(lado["icono"], x, y + 120, h=150, a=w_)
+        if w_ > 0:
+            L.pastilla(x, y + 270, lado["valor"], 54, esc=back(w_), fondo=AMARILLO if k else NARANJA, tinta=ACERO)
+            L.texto(x, y + 340, lado["texto"], 30, BLANCO, "mm", 255 * w_, "SemiBold")
+    if titulo:
+        palabras(L, cx, 110, titulo, 56, t, t0)
+
+
+def embudo(L, t, etapas, cx=960, y0=210, ancho0=1180, ancho1=260, alto=640, t0=.2, paso=.7, titulo=None, unidad="kg"):
+    """37 · EMBUDO DE MERMA: cada franja es una etapa (nombre, cantidad) que se angosta en proporción a lo que queda;
+    las cantidades cuentan hacia abajo y cae «polvo» por la boca. etapas = [("Cereza", 10.0), ("Pergamino", 2.4), …]."""
+    n = len(etapas)
+    h = alto / n
+    vmax = max(v for _, v in etapas)
+    for i, (nom, val) in enumerate(etapas):
+        u = eo(seg(t, t0 + i * paso, t0 + i * paso + .55))
+        if u <= 0:
+            continue
+        wa = ancho1 + (ancho0 - ancho1) * (etapas[i][1] / vmax) ** .55
+        wb = ancho1 + (ancho0 - ancho1) * (etapas[min(i + 1, n - 1)][1] / vmax) ** .55 if i < n - 1 else ancho1 * .8
+        ya, yb = y0 + i * h, y0 + (i + 1) * h - 10
+        col = mezcla((150, 92, 52), (70, 40, 22), i / max(1, n - 1))
+        L.poli([(cx - wa / 2 * u, ya), (cx + wa / 2 * u, ya), (cx + wb / 2 * u, yb), (cx - wb / 2 * u, yb)], col, 255)
+        L.linea([(cx - wa / 2 * u, ya), (cx + wa / 2 * u, ya)], AMARILLO if i == n - 1 else HUESO, 2, 200)
+        cuenta = val * eo(seg(t, t0 + i * paso + .1, t0 + i * paso + .7))
+        txt = (f"{cuenta:.1f}" if val < 100 else f"{cuenta:,.0f}").replace(".0", "") + f" {unidad}"
+        L.texto(cx, (ya + yb) / 2, txt, 46, AMARILLO if i == n - 1 else BLANCO, "mm", 255 * u, "Bold", g=i == n - 1)
+        L.texto(cx - wa / 2 * u - 30, (ya + yb) / 2, nom.upper(), 30, HUESO, "rm", 255 * u, "SemiBold", track=2)
+    tb = t0 + n * paso
+    if t > tb:                                          # polvo que cae por la boca
+        for k in range(18):
+            ph = ((t - tb) * .8 + k / 18) % 1
+            x = cx + math.sin(k * 7.3) * ancho1 * .25
+            y = y0 + alto + ph * 160
+            L.circulo(x, y, 4, fill=(120, 72, 40), a=255 * (1 - ph))
+    if titulo:
+        palabras(L, cx, 130, titulo, 52, t, t0)

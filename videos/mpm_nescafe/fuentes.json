@@ -1,0 +1,889 @@
+{
+ "_busquedas": {},
+ "scene-001": {
+  "video": "KRuau2tOrmY",
+  "desde": 0.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-003": {
+  "video": "xgh3kB9r_ug",
+  "desde": 126.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-002": {
+  "video": "AKUruGcYuGA",
+  "desde": 39.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-006": {
+  "video": "LyVevuJG6sA",
+  "desde": 191.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-008": {
+  "video": "1fw6a89NcSI",
+  "desde": 0.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-011": {
+  "video": "LyVevuJG6sA",
+  "desde": 29.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-009": {
+  "video": "xgh3kB9r_ug",
+  "desde": 140.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-015": {
+  "video": "ie-prxXbIFY",
+  "desde": 0.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-017": {
+  "video": "skficNV4xrw",
+  "desde": 39.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-014": {
+  "video": "xgh3kB9r_ug",
+  "desde": 160.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-019": {
+  "video": "SYj2nVdEGfA",
+  "desde": 33.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-026": {
+  "video": "LyVevuJG6sA",
+  "desde": 200.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-029": {
+  "video": "4G5LcVUcWAg",
+  "desde": 200.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-027": {
+  "video": "AKUruGcYuGA",
+  "desde": 5.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-032": {
+  "video": "ie-prxXbIFY",
+  "desde": 150.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-030": {
+  "video": "4G5LcVUcWAg",
+  "desde": 75.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-038": {
+  "video": "CODP6l6Rw6c",
+  "desde": 2.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-039": {
+  "video": "fM05YUb5y-0",
+  "desde": 0.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-043": {
+  "video": "4G5LcVUcWAg",
+  "desde": 20.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-042": {
+  "video": "skficNV4xrw",
+  "desde": 60.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-044": {
+  "video": "4G5LcVUcWAg",
+  "desde": 40.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-045": {
+  "video": "4G5LcVUcWAg",
+  "desde": 48.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-046": {
+  "video": "4G5LcVUcWAg",
+  "desde": 60.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-047": {
+  "video": "4G5LcVUcWAg",
+  "desde": 68.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-048": {
+  "video": "4G5LcVUcWAg",
+  "desde": 75.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-051": {
+  "video": "Xn7mQmqvwiY",
+  "desde": 37.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-050": {
+  "video": "4G5LcVUcWAg",
+  "desde": 90.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-049": {
+  "video": "4G5LcVUcWAg",
+  "desde": 83.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-052": {
+  "video": "4G5LcVUcWAg",
+  "desde": 95.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-054": {
+  "video": "4G5LcVUcWAg",
+  "desde": 115.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-055": {
+  "video": "4G5LcVUcWAg",
+  "desde": 125.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-058": {
+  "video": "4G5LcVUcWAg",
+  "desde": 130.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-059": {
+  "video": "4G5LcVUcWAg",
+  "desde": 210.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-060": {
+  "video": "4G5LcVUcWAg",
+  "desde": 225.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-063": {
+  "video": "19MEPDMmLNY",
+  "desde": 30.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-062": {
+  "video": "19MEPDMmLNY",
+  "desde": 14.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-067": {
+  "video": "CODP6l6Rw6c",
+  "desde": 84.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-068": {
+  "video": "CODP6l6Rw6c",
+  "desde": 50.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-065": {
+  "video": "fM05YUb5y-0",
+  "desde": 86.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-066": {
+  "video": "fM05YUb5y-0",
+  "desde": 50.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-073": {
+  "video": "ydgfXw2Drr0",
+  "desde": 44.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-075": {
+  "video": "LyVevuJG6sA",
+  "desde": 205.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-074": {
+  "video": "4G5LcVUcWAg",
+  "desde": 30.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-079": {
+  "video": "ydgfXw2Drr0",
+  "desde": 111.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-080": {
+  "video": "4G5LcVUcWAg",
+  "desde": 220.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-081": {
+  "video": "4G5LcVUcWAg",
+  "desde": 44.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-083": {
+  "video": "Xn7mQmqvwiY",
+  "desde": 105.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-085": {
+  "video": "LyVevuJG6sA",
+  "desde": 195.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-087": {
+  "video": "xgh3kB9r_ug",
+  "desde": 230.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-089": {
+  "video": "LyVevuJG6sA",
+  "desde": 50.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-091": {
+  "video": "Xn7mQmqvwiY",
+  "desde": 3.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-094": {
+  "video": "KRuau2tOrmY",
+  "desde": 10.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-096": {
+  "video": "4G5LcVUcWAg",
+  "desde": 80.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-099": {
+  "video": "1fw6a89NcSI",
+  "desde": 8.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "_rechazados": {
+  "scene-004": [
+   "oHJYfUFfneY"
+  ],
+  "scene-007": [
+   "AKUruGcYuGA"
+  ],
+  "scene-010": [
+   "oHJYfUFfneY"
+  ],
+  "scene-012": [
+   "VfCMVWizIbM",
+   "VfCMVWizIbM"
+  ],
+  "scene-013": [
+   "oHJYfUFfneY",
+   "AKUruGcYuGA"
+  ],
+  "scene-016": [
+   "Xn7mQmqvwiY"
+  ],
+  "scene-018": [
+   "19MEPDMmLNY",
+   "piEU2gZaL5Q"
+  ],
+  "scene-020": [
+   "J02AXzcdg6Q",
+   "TjMUT431ino"
+  ],
+  "scene-021": [
+   "LyVevuJG6sA",
+   "VfCMVWizIbM"
+  ],
+  "scene-022": [
+   "AKUruGcYuGA"
+  ],
+  "scene-023": [
+   "Xn7mQmqvwiY"
+  ],
+  "scene-024": [
+   "19MEPDMmLNY",
+   "19MEPDMmLNY"
+  ],
+  "scene-025": [
+   "BsV74b4ddFk",
+   "BsV74b4ddFk"
+  ],
+  "scene-028": [
+   "piEU2gZaL5Q",
+   "AKUruGcYuGA",
+   "piEU2gZaL5Q"
+  ],
+  "scene-031": [
+   "ie-prxXbIFY",
+   "ie-prxXbIFY"
+  ],
+  "scene-033": [
+   "_3_BwtiV1xM",
+   "ie-prxXbIFY"
+  ],
+  "scene-034": [
+   "_3_BwtiV1xM"
+  ],
+  "scene-035": [
+   "_3_BwtiV1xM"
+  ],
+  "scene-036": [
+   "_3_BwtiV1xM"
+  ],
+  "scene-037": [
+   "_3_BwtiV1xM"
+  ],
+  "scene-040": [
+   "piEU2gZaL5Q"
+  ],
+  "scene-041": [
+   "piEU2gZaL5Q",
+   "LyVevuJG6sA"
+  ],
+  "scene-053": [
+   "4G5LcVUcWAg",
+   "4G5LcVUcWAg"
+  ],
+  "scene-056": [
+   "Xn7mQmqvwiY",
+   "4G5LcVUcWAg"
+  ],
+  "scene-057": [
+   "UuvYtkUHmOg",
+   "XalLlIaLnVU"
+  ],
+  "scene-061": [
+   "Xn7mQmqvwiY"
+  ],
+  "scene-064": [
+   "fM05YUb5y-0",
+   "fM05YUb5y-0",
+   "fM05YUb5y-0"
+  ],
+  "scene-069": [
+   "LyVevuJG6sA",
+   "LyVevuJG6sA"
+  ],
+  "scene-070": [
+   "oHJYfUFfneY",
+   "LyVevuJG6sA"
+  ],
+  "scene-071": [
+   "KRuau2tOrmY",
+   "Xn7mQmqvwiY"
+  ],
+  "scene-072": [
+   "1fw6a89NcSI",
+   "Xn7mQmqvwiY",
+   "Xn7mQmqvwiY"
+  ],
+  "scene-076": [
+   "LyVevuJG6sA",
+   "TjMUT431ino"
+  ],
+  "scene-077": [
+   "19MEPDMmLNY",
+   "_j5U-PZQdgI",
+   "ydgfXw2Drr0"
+  ],
+  "scene-078": [
+   "19MEPDMmLNY",
+   "_j5U-PZQdgI",
+   "19MEPDMmLNY"
+  ],
+  "scene-082": [
+   "BsV74b4ddFk"
+  ],
+  "scene-084": [
+   "ydgfXw2Drr0",
+   "_j5U-PZQdgI"
+  ],
+  "scene-086": [
+   "VfCMVWizIbM",
+   "47sD06lHBT4"
+  ],
+  "scene-088": [
+   "LyVevuJG6sA"
+  ],
+  "scene-090": [
+   "fM05YUb5y-0"
+  ],
+  "scene-092": [
+   "19MEPDMmLNY"
+  ],
+  "scene-093": [
+   "BsV74b4ddFk",
+   "19MEPDMmLNY"
+  ],
+  "scene-095": [
+   "ie-prxXbIFY",
+   "ie-prxXbIFY"
+  ],
+  "scene-097": [
+   "piEU2gZaL5Q"
+  ],
+  "scene-098": [
+   "piEU2gZaL5Q",
+   "piEU2gZaL5Q"
+  ],
+  "scene-100": [
+   "4G5LcVUcWAg",
+   "XalLlIaLnVU",
+   "Xn7mQmqvwiY"
+  ],
+  "scene-101": [
+   "4G5LcVUcWAg",
+   "Xn7mQmqvwiY",
+   "Xn7mQmqvwiY"
+  ],
+  "scene-005": [
+   "AKUruGcYuGA"
+  ]
+ },
+ "scene-004": {
+  "video": "LyVevuJG6sA",
+  "desde": 500.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-007": {
+  "video": "AKUruGcYuGA",
+  "desde": 18.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-010": {
+  "video": "xgh3kB9r_ug",
+  "desde": 200.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-016": {
+  "video": "TjMUT431ino",
+  "desde": 112.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-022": {
+  "video": "propio",
+  "desde": 0.0,
+  "titulo": "Comunicado falso (captura del post de Nestlé México, 29-nov-2026)",
+  "canal": "Mil por Minuto",
+  "q": ""
+ },
+ "scene-023": {
+  "video": "propio",
+  "desde": 0.0,
+  "titulo": "Comunicado falso (captura del post de Nestlé México, 29-nov-2026)",
+  "canal": "Mil por Minuto",
+  "q": ""
+ },
+ "scene-034": {
+  "video": "_3_BwtiV1xM",
+  "desde": 9.0,
+  "titulo": "The Evolution of Nescafé (1938-2026) · recorte",
+  "canal": "BlackHeartData",
+  "q": ""
+ },
+ "scene-035": {
+  "video": "_3_BwtiV1xM",
+  "desde": 12.0,
+  "titulo": "The Evolution of Nescafé (1938-2026) · recorte",
+  "canal": "BlackHeartData",
+  "q": ""
+ },
+ "scene-040": {
+  "video": "AKUruGcYuGA",
+  "desde": 88.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-036": {
+  "video": "_3_BwtiV1xM",
+  "desde": 15.0,
+  "titulo": "The Evolution of Nescafé (1938-2026) · recorte",
+  "canal": "BlackHeartData",
+  "q": ""
+ },
+ "scene-037": {
+  "video": "_3_BwtiV1xM",
+  "desde": 25.0,
+  "titulo": "The Evolution of Nescafé (1938-2026) · recorte",
+  "canal": "BlackHeartData",
+  "q": ""
+ },
+ "scene-061": {
+  "video": "skficNV4xrw",
+  "desde": 28.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-082": {
+  "video": "Xn7mQmqvwiY",
+  "desde": 175.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-090": {
+  "video": "fM05YUb5y-0",
+  "desde": 140.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-088": {
+  "video": "ie-prxXbIFY",
+  "desde": 10.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-092": {
+  "video": "Xn7mQmqvwiY",
+  "desde": 190.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-097": {
+  "video": "xgh3kB9r_ug",
+  "desde": 250.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-018": {
+  "video": "piEU2gZaL5Q",
+  "desde": 125.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-012": {
+  "video": "xgh3kB9r_ug",
+  "desde": 170.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-020": {
+  "video": "xgh3kB9r_ug",
+  "desde": 186.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-013": {
+  "video": "AKUruGcYuGA",
+  "desde": 100.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-021": {
+  "video": "47sD06lHBT4",
+  "desde": 134.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-024": {
+  "video": "19MEPDMmLNY",
+  "desde": 168.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-025": {
+  "video": "BsV74b4ddFk",
+  "desde": 8.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-053": {
+  "video": "4G5LcVUcWAg",
+  "desde": 165.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-041": {
+  "video": "LyVevuJG6sA",
+  "desde": 442.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-031": {
+  "video": "ie-prxXbIFY",
+  "desde": 124.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-033": {
+  "video": "ie-prxXbIFY",
+  "desde": 310.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-056": {
+  "video": "piEU2gZaL5Q",
+  "desde": 314.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-057": {
+  "video": "piEU2gZaL5Q",
+  "desde": 321.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-069": {
+  "video": "LyVevuJG6sA",
+  "desde": 350.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-071": {
+  "video": "piEU2gZaL5Q",
+  "desde": 32.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-070": {
+  "video": "LyVevuJG6sA",
+  "desde": 470.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-084": {
+  "video": "LyVevuJG6sA",
+  "desde": 379.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-076": {
+  "video": "LyVevuJG6sA",
+  "desde": 220.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-086": {
+  "video": "xgh3kB9r_ug",
+  "desde": 172.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-098": {
+  "video": "piEU2gZaL5Q",
+  "desde": 112.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-093": {
+  "video": "19MEPDMmLNY",
+  "desde": 108.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-095": {
+  "video": "LyVevuJG6sA",
+  "desde": 376.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-072": {
+  "video": "Xn7mQmqvwiY",
+  "desde": 198.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-064": {
+  "video": "fM05YUb5y-0",
+  "desde": 9.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-077": {
+  "video": "piEU2gZaL5Q",
+  "desde": 125.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-100": {
+  "video": "Xn7mQmqvwiY",
+  "desde": 163.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-028": {
+  "video": "piEU2gZaL5Q",
+  "desde": 44.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-101": {
+  "video": "piEU2gZaL5Q",
+  "desde": 32.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-078": {
+  "video": "ydgfXw2Drr0",
+  "desde": 117.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ },
+ "scene-005": {
+  "video": "ie-prxXbIFY",
+  "desde": 0.0,
+  "titulo": "(fijado a mano)",
+  "canal": "",
+  "q": ""
+ }
+}

@@ -77,6 +77,13 @@ frame = D.componer(L, t, zoom=1.03, cx=.5, cy=.5, fuente_txt="…", encima=capa_
 | 33 | Línea: autos (robots que sueldan → pintura → ruedas) | `demo4.py` · `esc_autos` |
 | 34 | Línea: papel higiénico (rollo madre → gofrado → tronco → sierra → paquete) | `demo4.py` · `esc_papel` |
 
+| 35 | Ticket de compra que se imprime renglón por renglón, total con pastilla | `mg_docu.py` · `ticket` (mpm_nescafe) |
+| 36 | Balanza de platillos que se inclina entre dos cifras | `mg_docu.py` · `balanza` (mpm_nescafe) |
+| 37 | Embudo de merma (cada franja = etapa, cifra que baja, polvo que cae) | `mg_docu.py` · `embudo` (mpm_nescafe) |
+
+Adaptador al motor secuencia (30-nov-2026): `D.fx(esc)` con `esc(L, t, marcas)` → `fn(dt, dur, marcas)` BGRA a cuadro entero,
+para `dict(tipo="pantalla", fn=D.fx(...), de=…, a=…)` en `efectos.py`.
+
 Videos de muestra: `demo_mg_docu.mp4` (01-08), `demo2_mg_mapas.mp4` (09-16), `demo3_mg_ideas.mp4` (17-26),
 `demo4_mg_lineas.mp4` (27-34).
 

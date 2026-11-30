@@ -612,3 +612,28 @@ estructura cámara+sujeto+acción+contexto+estilo con bloques `[0-3s]`, diálogo
 plano, «Guardar cuadro» → Fotogramas para cortar a otro plano (idea del usuario), primer+último cuadro para transformaciones, y
 las mismas imágenes de cara/vestuario en cada clip (un cuadro limpio del propio clip 1 sirve de referencia de vestuario).
 Primera aplicación: `videos/campana_dc_superdaniel/`.
+
+### R48 · ≥ 3 ANIMACIONES NUEVAS EN CADA VIDEO (REGLA DE ORO, 30-nov-2026, TODOS los canales)
+
+- **El usuario (30-nov-2026), tras ver los kits de prueba de Mil por Minuto:** «no te limites a solamente ese kit… cuando se
+  requiera presentar algún dato o alguna información, siguiendo la línea del kit que ya se tiene, proponer una nueva animación…
+  Siempre debes de estar proponiendo mínimo 2 o 3 propuestas nuevas de animación en cada video nuevo. Y esas propuestas nuevas
+  las puedes más adelante repetir o reciclar en futuros videos. Esta regla aplica también para los demás canales… Warcraft,
+  Runa Caída, Call of Duty, todos… adaptado a los colores y estilos del canal».
+- **Qué pide:** en CADA video nuevo de CUALQUIER canal, **mínimo 3 animaciones NUEVAS** (formas de presentar un dato, una
+  comparación, un proceso, un lugar, una cita…) que no existan aún en el kit del canal. Mismo acabado del kit (sombras, brillo,
+  entradas con rebote, cámara) y la paleta/estilo del canal (madera y oro de Warcraft, Profeta de Runa, Tamriel, CoD…).
+  El kit es el PISO, no el techo: nada de armar un video solo con piezas ya vistas.
+- **Cómo se aplica:**
+  1. Al planear los efectos (antes de `fx`), mirar el catálogo del kit del canal y elegir ≥ 3 momentos del guion donde una
+     animación nueva cuente mejor el dato que las que ya hay. Ideas de arranque en `docs/estilo_mg_docu.md` § «Banco de ideas».
+  2. Programarlas como función reutilizable en el kit del canal (p. ej. `nucleo/mg_docu.py`, `mg_planta.py`, `mg_wow_estilos.py`,
+     `mg_tes.py`…), no como código suelto del video.
+  3. Anotarlas en el `ESTADO.md` del video, sección **«## Animaciones nuevas»** (nombre, función, en qué segundo sale), y añadirlas
+     al catálogo del doc del estilo, para reciclarlas en videos siguientes.
+  4. Revisarlas en su cuadro final (`FAB_FX_FINAL=1 fab.py <v> fx hoja`, regla de oro 8) como cualquier otro efecto.
+- Suma a la REGLA DE ORO de `tes_secretos_40` (punto 4, «MG nuevos repartidos desde el gancho»): ahora con número mínimo y con
+  la obligación de dejarlas en el kit.
+- Origen: kits de prueba `canales/arte/mil_por_minuto/prueba_docu/` (demo 1: gráficas y conectores; demo 2: mapas; demo 3: las
+  10 ideas de dinamismo; demo 4: líneas de producción 2D), motor `nucleo/mg_docu.py`.
+

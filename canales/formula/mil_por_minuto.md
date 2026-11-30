@@ -54,6 +54,7 @@
      `nucleo/mg_planta.py`, PENDIENTE del 1.er video (con fotos reales de las máquinas como referencia; nada de memoria).
   3. **Cifras gigantes** de dinero y volumen (MG), **mapa real con ruta** de plantas → frontera → tiendas (`mg_mapa`, tema `planta` a crear),
      pegatinas de productos y fundadores, recreación Flow marcada «RECREACIÓN» de lo que no tenga video (interior de una máquina).
+  4. **MG «documental de negocios» (30-nov-2026)** = `nucleo/mg_docu.py`, acabado tipo CNBC con nuestros colores: 34 animaciones probadas (gráficas, mapas, globo, relieve con ruta, carrera de barras, VS, cortina, línea de tiempo, bolsa, líneas de producción 2D…), catálogo en `docs/estilo_mg_docu.md`. **R48: ≥ 3 animaciones NUEVAS por video**, que se suman al kit.
 - **Estructura fija (15-18 min):** gancho con la cifra → origen de la marca → proceso en 8-12 estaciones → suscripción (~4:30) → trivia
   (~9:00) → escala y números → mitos con datos → logística/mapa → el negocio → cierre circular + trivia + suscripción.
 - **Títulos** (regla de títulos): «Así se FABRICAN las Maruchan por dentro», «Cómo se hacen los TAKIS y el negocio de 1.100 millones».

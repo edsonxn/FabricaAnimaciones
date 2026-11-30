@@ -59,8 +59,50 @@ lo decía ElMillor (60 mil). El análisis pausa por pausa sirve para PROBAR la t
 - Lo propio del canal (VOD + telestrador + 3D) se usa para dar la TESIS que los canales de noticias no dan.
 - Cambiar UNA variable por video y anotar aquí el resultado.
 
+## FÓRMULA VIGENTE — revisión del 30-nov-2026 (yt-dlp; sigue sin API: sin CTR ni retención)
+Caída de los 5 últimos: 22,7 mil (fichajes 17-nov) → 11 mil (T1, 19-nov) → 7,9 mil → 1,35 mil (Doran, 24-nov) → 933 (Josedeodo, 26-nov, 4 días).
+Likes/vistas 0,8-1,6 % (Eco Nooni 1,3-2,7 %): quien entra no lo odia; **el problema es que no entra** (tema, momento y empaque).
+
+**Por qué no hay vistas**
+1. **Se acabó la Worlds (final 15-nov) y el canal vive de partidos.** Lo que dio vistas en oct-nov fue el «TODO lo que pasó» del evento;
+   en la pretemporada (hasta mediados de enero) no hay partidos que analizar y el formato estrella queda sin demanda.
+2. **Llegamos tarde a temas ya exprimidos.** Josedeodo: Eco Nooni (2,5 mil subs, MÁS CHICO que nosotros) le sacó 4 videos entre el 11-oct y
+   el 10-nov (638 mil, 209 mil, 183 mil, 48 mil); el nuestro salió el 26-nov. Doran: el 4.º video seguido del tema.
+3. **El producto es el análisis, no la historia.** «Revisé sus 7 partidas» promete tarea; los que ganan prometen un juicio sobre una
+   PERSONA: «la MALDICIÓN de CHOVY» 76 mil, «¿DORAN fue el CULPABLE…?» 24 mil (Eco Nooni); «Todas las veces que… a Chovy» 127 mil (CocaRebuild).
+   Nuestro canal ya lo sabía: los 7 videos de personajes hispanos (ElMillor, Nissaxter, Barbakhan, Werlyb, Xokas…) promedian ~13 mil sin
+   depender del calendario; los 5 de UN partido o día (CFO-KC ×2, T1-KOI, IG-LYON, Día 1) promedian ~1 mil.
+4. **Demasiados videos de lo mismo**: 17 largos del 27-oct al 26-nov en un canal de 1,57 mil subs; el algoritmo aprendió con
+   los de 113-840 vistas que el canal «no engancha» y ahora prueba los nuevos con poca gente.
+5. **«Voz de IA» y nicks mal dichos** siguen en comentarios (resta confianza en un nicho de fans muy celosos).
+
+**Qué se busca esta semana en español** (búsqueda «esta semana», 30-nov): «¡FUNARON A BLG!» embeejay 24,6 mil · «Zeus de regreso a T1 y el
+mercado LOCO de la LCK 2027» Mais Esports 28,7 mil · fichajes CBLOL/LPL eSports TVZAN 26-27 mil · roster de LYON 2027 TOAD AMARILLO 13 mil ·
+polémica de Riot con los mods de skins (comprobar la noticia antes de usarla).
+
+**Fórmula desde hoy**
+- Producto = **personaje o polémica de la escena (prioridad hispana/latina)** con título-juicio: NOMBRE en mayúsculas + palabra con carga
+  (culpable, maldición, fraude, traición, condenó). El VOD + telestrador + 3D se queda como PRUEBA dentro (1-2 jugadas), no como el video.
+- **Pretemporada (dic → mediados de ene)**: 2 videos por semana: 1 personaje/historia atemporal + 1 «polémica o mercado de la semana»
+  (solo si la noticia tiene < 48 h; si no, va dentro del resumen).
+- **Con liga (LCK Cup/LTA/LEC, desde enero)**: UN resumen semanal fuerte, nunca un partido suelto salvo T1 o final.
+- Antes de cada tema: buscar en YouTube si ya hay ≥ 2 videos en español de > 20 mil del mismo ángulo; si los hay, ángulo nuevo o no se hace.
+- Miniatura: UNA cara grande con emoción + 2-3 palabras; romper el molde rojo/blanco de 3 caras.
+- Pendiente para medir de verdad: conectar el canal a la API (`canales/<alias>.json` + token) para CTR y retención.
+
+**REGLA DE ORO R49 (30-nov): noticia como gancho = ≤ 3 días; si no, polémica o personaje.** Perkz (5-nov) se descartó por viejo.
+
+**Temas frescos propuestos (30-nov-2026, todo de los últimos 7 días; casi nada en español)**
+1. CHOVY se quedó SOLO: HLE fichó OFICIAL a Canyon (24-nov) y Kiin (26-nov, «HLE OFFICIAL #2» 507 mil) tras perder la final; Chovy
+   subió «2027 Gen.G» (27-nov, 135 mil). En español: nada. Chovy ya probó tirón (Eco Nooni 76 mil, CocaRebuild 127 mil).
+2. BLG en 15 DÍAS: campeón (14-nov) → camión «DORAN OUT» hecho con IA en su stream (Rival 185 mil EN, 26-nov; embeejay 24,6 mil ES)
+   → Viper a Kiwoom DRX (Kookmin Ilbo, SIN confirmar; OBGG lo daba en BLG hasta 2027) → Diable (insiders chinos, 30-nov).
+3. KOI sin españoles: Supa y Myrwn fuera, Carzzy y BrokenBlade dentro (Sheep, por fuentes); Melzhet «le dije a KOI que me echaran»
+   (Al Lío 71 mil, 24-nov; TOAD 40 mil). Demanda probada en español, pero ya lo tocan los podcasts.
+
 ## Videos con esta fórmula (anotar vistas a 48 h y 7 días)
 | Fecha | Video | Variable | 48 h | 7 d |
 |---|---|---|---|---|
 | (borrado 25-nov) | ¿Culpa de JOSEDEODO? Revisé sus 7 partidas (rbKmPGQ9x4M) — se rehace sin cortes | veta latina + tesis con datos | | |
-| jue 26-nov 18:00 | ¿Culpa de JOSEDEODO? Revisé sus 7 partidas (OAqFkuVfQx8, v2 12:42) | veta latina + tesis con datos + jugadas SIN cortes (plan 3D, órbita, flechas parabólicas, rutas) | | |
+| jue 26-nov 18:00 | ¿Culpa de JOSEDEODO? Revisé sus 7 partidas (OAqFkuVfQx8, v2 12:42) | veta latina + tesis con datos + jugadas SIN cortes (plan 3D, órbita, flechas parabólicas, rutas) | | 933 a 4 d (10 likes, 2 coment.) ✗ |
+| lun 30-nov 18:00 | CHOVY se quedó SOLO: 8 Mundiales y cero títulos (Hj8hPMxTjEw, 8:32) | personaje + noticia de 4-6 días (R49) · documental polémico mg_docu_lol + VOD · juicio «tú decides» · A/B título+miniatura | | |

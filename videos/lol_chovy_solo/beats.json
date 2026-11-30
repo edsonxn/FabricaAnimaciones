@@ -1,0 +1,482 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.91,
+  "tipo": "video",
+  "texto": "Sábado catorce de noviembre, Nueva York. Después de ocho Mundiales, Chovy por fin juega una final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.91,
+  "t1": 18.867,
+  "tipo": "video",
+  "texto": "Y la pierde.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.867,
+  "t1": 25.427,
+  "tipo": "video",
+  "texto": "Dos días después, Gen.G deja ir a su top y a su jungla, Kiin y Canyon. Y la semana pasada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.427,
+  "t1": 31.799,
+  "tipo": "video",
+  "texto": "los dos aparecieron con camiseta nueva: la de Hanwha Life. Así que hoy hacemos un juicio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 31.799,
+  "t1": 42.283,
+  "tipo": "video",
+  "texto": "¿Chovy es el mejor mid del mundo que no ha ganado un Mundial… o es el problema? En este video: los ocho Mundiales y quién lo eliminó en cada uno,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.283,
+  "t1": 49.092,
+  "tipo": "video",
+  "texto": "la final pausa por pausa, lo que dijo él, y el equipo con el que se quedó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 49.092,
+  "t1": 60.513,
+  "tipo": "video",
+  "texto": "En el video de Doran, Whholf escribió que Friovy le pague a T1 para que aspire al campeonato. Whholf, aquí lo tienes: hoy el acusado es Friovy.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.513,
+  "t1": 67.903,
+  "tipo": "video",
+  "texto": "La acusación es sencilla. Chovy lo ha ganado casi todo. Seis ligas de Corea. Dos MSI seguidos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.903,
+  "t1": 77.309,
+  "tipo": "video",
+  "texto": "La Copa del Mundo de los esports. Y una medalla de oro en los Juegos Asiáticos. Cinco veces lo eligieron el jugador más valioso de la temporada en Corea.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.309,
+  "t1": 85.277,
+  "tipo": "video",
+  "texto": "Pero en el único torneo que de verdad cuenta, el Mundial, tiene cero. Y no es mala suerte de un año.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.277,
+  "t1": 94.898,
+  "tipo": "video",
+  "texto": "Son ocho Mundiales seguidos, con cuatro equipos distintos. 2019, con Griffin: lo elimina Invictus Gaming en cuartos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.898,
+  "t1": 104.202,
+  "tipo": "video",
+  "texto": "2020, con DRX: DAMWON, tres a cero. Y apunta ese nombre, porque el jungla de DAMWON era Canyon.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.202,
+  "t1": 110.062,
+  "tipo": "video",
+  "texto": "2021, con Hanwha Life: T1, tres a cero. 2022,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 110.062,
+  "t1": 118.812,
+  "tipo": "video",
+  "texto": "ya en Gen.G: DRX en semifinales, que acabó campeón. 2023: Bilibili, en cuartos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 118.812,
+  "t1": 127.112,
+  "tipo": "video",
+  "texto": "2024: otra vez T1, en semifinales. 2025: KT, también en semifinales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.112,
+  "t1": 135.678,
+  "tipo": "video",
+  "texto": "Ocho intentos, y siempre alguien en el camino. Antes de seguir, gracias a los que siguen el canal en cada video.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 135.678,
+  "t1": 145.724,
+  "tipo": "video",
+  "texto": "A Paco Moreno, que se llevó el comentario más votado del video de Doran: le hicieron casita, así de simple. A MarcheToys, que lo dijo igual de claro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.724,
+  "t1": 153.454,
+  "tipo": "video",
+  "texto": "le tocó a Doran porque era el más fácil para pegarle. A Noizylol, por defenderlo en las respuestas. Y a MarmoLimitSky,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.454,
+  "t1": 164.476,
+  "tipo": "video",
+  "texto": "por el aporte de cómo jugaba Doran en Corea. Hoy cambiamos de acusado. Y a este no se le puede llamar el blanco fácil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.476,
+  "t1": 170.016,
+  "tipo": "video",
+  "texto": "Porque 2026 parecía distinto. Gen.G llega como primer sembrado de Corea,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.016,
+  "t1": 178.637,
+  "tipo": "video",
+  "texto": "y en la fase suiza va invicto: tres victorias, una de ellas contra Hanwha Life. En cuartos, tres a cero a LYON.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 178.637,
+  "t1": 188.981,
+  "tipo": "video",
+  "texto": "Y en semifinales, tres a cero a Invictus Gaming. El mismo equipo que lo eliminó en su primer Mundial. Esa serie trae su partida número cien en Mundiales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 188.981,
+  "t1": 196.191,
+  "tipo": "video",
+  "texto": "Antes de la final, Chovy lo dijo así: mirando atrás, no hubo un solo Mundial en el que jugara solo para disfrutar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.191,
+  "t1": 204.846,
+  "tipo": "video",
+  "texto": "Esta vez quería disfrutarlo, y ganar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 204.846,
+  "t1": 213.546,
+  "tipo": "video",
+  "texto": "La final, contra Bilibili. Primera partida: Chovy juega Syndra, una pelea enorme decide el juego, y Gen.G gana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 213.546,
+  "t1": 221.048,
+  "tipo": "video",
+  "texto": "Uno a cero. Segunda partida: cincuenta y tres minutos, la más larga del torneo. Chovy con Orianna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 221.048,
+  "t1": 231.745,
+  "tipo": "video",
+  "texto": "Canyon le roba el dragón ancestral a Bilibili… y aun así, Gen.G pierde. Tercera: Chovy con Annie, y Bilibili gana veinte asesinatos a ocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.745,
+  "t1": 239.551,
+  "tipo": "video",
+  "texto": "Dos a uno. Y la cuarta. Chovy con Akali. Minuto veintiséis: Bilibili gana la pelea del Barón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 239.551,
+  "t1": 247.408,
+  "tipo": "video",
+  "texto": "tres por uno, y ya no suelta la partida. Bilibili es campeón del mundo. Y para llegar ahí, eliminó a los cuatro",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 247.408,
+  "t1": 256.388,
+  "tipo": "video",
+  "texto": "equipos coreanos del torneo. El jugador más valioso de la final fue Knight, el mid de Bilibili.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 256.388,
+  "t1": 265.889,
+  "tipo": "video",
+  "texto": "Su rival directo: Chovy. En las cuatro partidas, Knight hizo trece asesinatos, murió seis veces y dio cuarenta y una asistencias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 265.889,
+  "t1": 272.006,
+  "tipo": "video",
+  "texto": "Chovy: diecisiete asesinatos, diecisiete muertes y dieciocho asistencias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 272.006,
+  "t1": 279.706,
+  "tipo": "video",
+  "texto": "Y en un directo, Knight contó esto: después de un minuto de línea contra Chovy, les dijo a sus compañeros que ganarían fácil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 279.706,
+  "t1": 291.19,
+  "tipo": "video",
+  "texto": "Gracias a trevolchang, que nos lo recordó en los comentarios. Y en el lado de Bilibili estaba Viper. Su tirador. El que fue compañero de Chovy en Griffin.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.19,
+  "t1": 297.97,
+  "tipo": "video",
+  "texto": "Pausa para los comentarios que no nos quieren tanto. Luffy Kun festejó que por fin botaran a Doran de T1.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 297.97,
+  "t1": 305.493,
+  "tipo": "video",
+  "texto": "Luffy, con esa lógica, Gen.G tendría que haber botado a Chovy. Y mira: soltó a tres… y a él se lo quedó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 305.493,
+  "t1": 315.313,
+  "tipo": "video",
+  "texto": "Techno dice que los comentarios que leemos son de bots. Techno, si fueran bots, por lo menos estarían de acuerdo con nosotros. Y la mitad nos regaña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 315.313,
+  "t1": 325.083,
+  "tipo": "video",
+  "texto": "Y Shaksword escribió que sí fue culpa de Doran… y en la misma frase culpa al tirador, al jungla y al draft. Shaksword, eso ya no es un culpable.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 325.083,
+  "t1": 332.868,
+  "tipo": "video",
+  "texto": "Es la plantilla completa. Ahora, la defensa. Después de la final, Chovy no culpó a nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 332.868,
+  "t1": 340.4,
+  "tipo": "video",
+  "texto": "Dijo que quedar subcampeón decepciona, pero que su confianza en que pueden hacerlo mejor no ha cambiado. Y dio una pista:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 340.4,
+  "t1": 350.952,
+  "tipo": "video",
+  "texto": "en la selección de campeones, no pudieron ejecutar lo que habían decidido. Su propio entrenador lo confirmó: debieron elegir mejor en el lado de arriba del mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 350.952,
+  "t1": 358.728,
+  "tipo": "video",
+  "texto": "Ruler, su tirador, fue más lejos: dijo que lo sentía por sus compañeros, por no guiarlos en la dirección correcta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 358.728,
+  "t1": 366.438,
+  "tipo": "video",
+  "texto": "Y en su directo, días después, Chovy dijo que ganar es más cuestión de suerte. Pero añadió algo que casi nadie compartió:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 366.438,
+  "t1": 374.128,
+  "tipo": "video",
+  "texto": "que el equipo juegue mal no puede ser excusa para que él juegue mal. Y entonces, el golpe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 374.128,
+  "t1": 383.348,
+  "tipo": "video",
+  "texto": "El dieciséis de noviembre, Gen.G anuncia que los contratos de Kiin y Canyon terminaron. Tres años juntos: un MSI tras otro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 383.348,
+  "t1": 392.142,
+  "tipo": "video",
+  "texto": "una racha de veintisiete victorias seguidas, y la final. El veinticuatro, Hanwha Life presenta a Canyon. El veintiséis,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 392.142,
+  "t1": 399.771,
+  "tipo": "video",
+  "texto": "a Kiin. Y el veintiocho, al soporte Career, campeón de la Copa del Mundo de los esports con Dplus KIA.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 399.771,
+  "t1": 409.615,
+  "tipo": "video",
+  "texto": "Canyon. El mismo jungla que eliminó a Chovy en 2020. Ahora vuelve a estar del otro lado. Y en Hanwha Life se encuentran a Zeka y a Gumayusi,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 409.615,
+  "t1": 418.322,
+  "tipo": "video",
+  "texto": "dos veces campeón del mundo con T1. Ese equipo ya no persigue a Gen.G: se llevó a dos de sus titulares.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 418.322,
+  "t1": 425.842,
+  "tipo": "video",
+  "texto": "¿Y Gen.G? Ese mismo veinticuatro de noviembre, presentó a sus reemplazos. En el top, Siwoo, de Dplus KIA.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 425.842,
+  "t1": 434.732,
+  "tipo": "video",
+  "texto": "En la jungla, Sharvel, de DN SOOPers. Y en el soporte, Cloud, de la academia de T1, que debutará en la liga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 434.732,
+  "t1": 443.212,
+  "tipo": "video",
+  "texto": "De la plantilla que llegó a la final, solo quedan dos: Ruler y Chovy. Y Chovy subió un video a su canal con un título de dos palabras:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 443.212,
+  "t1": 451.183,
+  "tipo": "video",
+  "texto": "2027 Gen.G. Se queda. Y su contrato termina justo en 2027. Su último año,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 451.183,
+  "t1": 460.065,
+  "tipo": "video",
+  "texto": "con tres compañeros nuevos. Entonces, el veredicto. A favor de Chovy: llegó a su primera final,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 460.065,
+  "t1": 468.919,
+  "tipo": "video",
+  "texto": "ganó la primera partida, y venció al equipo que lo había eliminado en 2019. En contra: en la final murió diecisiete veces,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 468.919,
+  "t1": 477.992,
+  "tipo": "video",
+  "texto": "y el mid rival se llevó el premio al más valioso. Nuestra conclusión: Chovy no está maldito. Este año, con uno a cero,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 477.992,
+  "t1": 487.293,
+  "tipo": "video",
+  "texto": "estuvo a dos victorias del título. Pero la defensa termina aquí: en 2027 ya no tiene a Kiin ni a Canyon para repartir la culpa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 487.293,
+  "t1": 496.636,
+  "tipo": "video",
+  "texto": "Si gana el Mundial con este equipo nuevo, nadie volverá a decirle Friovy. Si no, la acusación se queda para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 496.636,
+  "t1": 502.076,
+  "tipo": "video",
+  "texto": "Y ahora te toca a ti, que eres el jurado: ¿Chovy es culpable, o está maldito?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 502.076,
+  "t1": 511.7308,
+  "tipo": "video",
+  "texto": "Déjalo en los comentarios, que todos se leen. Y si te gustó este juicio, suscríbete, para que no te pierdas el siguiente.",
+  "clip_s": 8
+ }
+]

@@ -393,6 +393,11 @@ python fab.py <v> fx montaje        tramos con MG/videos pre-renderizados a 960 
   `yt-dlp --flat-playlist "ytsearch5:WoW Forever Gilneas"`: salió limpio en Gilneas, Grim Batol y Cavernas del Tiempo. Si el
   video tiene webcam fija, usa otro creador (Kaghoegaming la tenía en los 3 tramos).
 - **Clip 4:3 con barras laterales** (Warcraft I, pillarbox): `recorte_por` 0.13 lo llena. Lo cazó la hoja del MASTER, no la de medios.
+- **Subtítulos del juego (30-nov-2026, `fo_yermo_capital`)**: `CAMARA` de efectos.py solo mueve imágenes fijas y NO recorta clips (el
+  1.er MASTER salió con todos los subtítulos). Usa `recorte_por` = `(0, 0, 0, 1 − (y_min − 10)/H)` con el `y_min` del texto en
+  `previews/texto_clips_cajas.json`, **con 10 px de margen**: sin él asoma el nombre de quien habla en FO4 (y≈400 de 540). En el mismo
+  beat, suma arriba la franja negra de origen (0.085) y a un lado los avisos de misión de FO3 (075: izq. 0.3). Comprueba en el MASTER
+  con una hoja de 3 cuadros por beat recortado; con `segmentos/` vacío, `video --rehacer` rehace el video entero (~20 min).
 - **`img=` local en APOYOS**: ahora se incrusta como data URI (`nucleo/apoyos.py`); antes `file://` salía en blanco. Usa
   ruta absoluta con `/` (en `r"C:\...\videos"` el `\v` no se escapa si se edita con sed).
 - `bajar` se cayó una vez con `WinError 32` (clip abierto por el Montaje del panel): repetir `bajar` completa lo que falte.

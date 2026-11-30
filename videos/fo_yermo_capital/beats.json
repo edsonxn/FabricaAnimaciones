@@ -1,0 +1,954 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 6.719,
+  "tipo": "video",
+  "texto": "Buenos días, Yermo. Aquí Radio Yermo, transmitiendo desde lo que queda de Washington.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 6.719,
+  "t1": 15.403,
+  "tipo": "video",
+  "texto": "En julio, Bethesda confirmó que está rehaciendo Fallout tres. Vamos a volver al Yermo Capital con gráficos nuevos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 15.403,
+  "t1": 27.673,
+  "tipo": "video",
+  "texto": "Pero hay una pregunta que el juego nunca contesta: ¿qué pasó después? Cuando sales de la Ciudadela, con el agua limpia corriendo, ¿qué fue de toda esa gente?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 27.673,
+  "t1": 35.513,
+  "tipo": "video",
+  "texto": "La respuesta está escondida en terminales de Fallout cuatro, en diálogos que casi nadie escucha, y en la serie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 35.513,
+  "t1": 42.379,
+  "tipo": "video",
+  "texto": "Y no es un final feliz. El jefe de la Hermandad se muere y nadie anota la fecha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.379,
+  "t1": 51.819,
+  "tipo": "video",
+  "texto": "Un niño de diez años que acaba mandando sobre toda la Hermandad. Una científica que se pasa al enemigo. Y un villano supermutante",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.819,
+  "t1": 61.99,
+  "tipo": "video",
+  "texto": "que nadie ha visto nunca. Primero, las fechas. Fallout tres pasa en el año dos mil doscientos setenta y siete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.99,
+  "t1": 68.709,
+  "tipo": "video",
+  "texto": "Broken Steel, dos semanas después. Fallout cuatro, en dos mil doscientos ochenta y siete:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.709,
+  "t1": 77.857,
+  "tipo": "video",
+  "texto": "diez años más tarde. Y la serie, en dos mil doscientos noventa y seis. Diecinueve años de historia del Yermo Capital,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.857,
+  "t1": 85.987,
+  "tipo": "video",
+  "texto": "contados a pedazos. Vamos a juntarlos. Capítulo uno. Los Lyons.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.987,
+  "t1": 96.791,
+  "tipo": "video",
+  "texto": "Al final de Fallout tres, el Elder Owyn Lyons gana la guerra contra el Enclave, y su hija, la centinela Sarah Lyons, sobrevive al purificador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 96.791,
+  "t1": 104.271,
+  "tipo": "video",
+  "texto": "Diez años después, en el Prydwen, hay una terminal del procurador Quinlan con la historia oficial de la Hermandad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.271,
+  "t1": 110.651,
+  "tipo": "video",
+  "texto": "Ahí está todo, en tres líneas. Primero murió el Elder Owyn Lyons.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 110.651,
+  "t1": 119.931,
+  "tipo": "video",
+  "texto": "Sarah lo sucedió como Elder, y cayó en batalla poco después. Y la Hermandad pasó años con un líder ineficaz tras otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.931,
+  "t1": 130.091,
+  "tipo": "video",
+  "texto": "No dice el año, ni dónde murió Sarah, ni contra quién. Y fíjate en lo que falta: esa crónica oficial empieza con el Enclave ya derrotado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 130.091,
+  "t1": 138.795,
+  "tipo": "video",
+  "texto": "El héroe del Refugio ciento uno ni siquiera aparece. Salvaste la capital, encendiste el agua, mataste al presidente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.795,
+  "t1": 146.349,
+  "tipo": "video",
+  "texto": "Y en el libro de historia, no sales. Capítulo dos. Arthur Maxson.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.349,
+  "t1": 154.309,
+  "tipo": "video",
+  "texto": "En Fallout tres es un escudero de diez años, tímido, que vive en la Ciudadela. Te cuenta, muy orgulloso,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.309,
+  "t1": 161.447,
+  "tipo": "video",
+  "texto": "que una vez salió de patrulla con Sarah Lyons y le disparó. Pero poquito. Fue solo un rozón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 161.447,
+  "t1": 169.506,
+  "tipo": "video",
+  "texto": "Y en una terminal de la Ciudadela, su diario cuenta que Sarah le enseñó a matar a la gente apuñalándola en los riñones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 169.506,
+  "t1": 183.645,
+  "tipo": "video",
+  "texto": "Funcionó. A los doce años mató a dos saqueadores y salvó a la escolta que debía cuidarlo a él. A los trece mató solo a una garra mortal, y de ahí le quedó la cicatriz de la cara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 183.645,
+  "t1": 190.025,
+  "tipo": "video",
+  "texto": "A los quince mató a Shepherd, un líder supermutante. A los dieciséis hizo las paces",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 190.025,
+  "t1": 198.365,
+  "tipo": "video",
+  "texto": "con los Proscritos, los devolvió a la Hermandad, y lo nombraron Elder. En Fallout cuatro lo traducen como Maestre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 198.365,
+  "t1": 209.064,
+  "tipo": "video",
+  "texto": "El más joven de toda la historia de la orden. Y la misma terminal dice que en la Costa Oeste tuvieron que acabar con cultos que lo adoraban como a un dios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 209.064,
+  "t1": 215.782,
+  "tipo": "video",
+  "texto": "A él le ofendía. El niño que le disparó a su maestra terminó con su propia religión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.782,
+  "t1": 224.423,
+  "tipo": "video",
+  "texto": "La Hermandad sí sabe reconocer el talento. Capítulo tres. La Ciudadela y el Prydwen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 224.423,
+  "t1": 234.404,
+  "tipo": "video",
+  "texto": "En Broken Steel puedes disparar el satélite del Enclave contra la Ciudadela. Pero en Fallout cuatro sigue en pie: sigue siendo el cuartel general.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 234.404,
+  "t1": 240.784,
+  "tipo": "video",
+  "texto": "Danse dice que la comisaría de Cambridge no impone tanto como la Ciudadela, allá en el Yermo Capital.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.784,
+  "t1": 250.677,
+  "tipo": "video",
+  "texto": "Y las cartas de los caídos se mandan de vuelta a la Ciudadela. El Prydwen salió de la Base Aérea Adams. La ingeniera Kells cuenta que,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 250.677,
+  "t1": 261.206,
+  "tipo": "video",
+  "texto": "tras derrotar al Enclave, quedó una cantidad enorme de chatarra. Pasaron dos años solo juntando piezas, y el resto del tiempo armándolo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 261.206,
+  "t1": 267.826,
+  "tipo": "video",
+  "texto": "El primer dirigible construido después de la Gran Guerra. Cuarenta mil toneladas que la procuradora Ingram",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.826,
+  "t1": 275.431,
+  "tipo": "video",
+  "texto": "mantiene en el aire desde hace cinco años. Y en combate, Danse grita que recuerden la Ciudadela.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.431,
+  "t1": 284.882,
+  "tipo": "video",
+  "texto": "Ningún juego explica qué pasó ahí para que se convirtiera en grito de guerra. El Enclave quería gobernar América desde el aire. Lo logró.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 284.882,
+  "t1": 292.244,
+  "tipo": "video",
+  "texto": "Con el logo equivocado. Capítulo cuatro. El agua del Proyecto Pureza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.244,
+  "t1": 301.644,
+  "tipo": "video",
+  "texto": "Al final de Fallout tres el purificador se enciende, y en Broken Steel la Hermandad reparte el agua gratis, por orden de Lyons.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.644,
+  "t1": 311.114,
+  "tipo": "video",
+  "texto": "La guía oficial describe al escriba Bigsley al borde de un colapso nervioso, con una fila de gente en su puerta. Y al resto de la Hermandad,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 311.114,
+  "t1": 319.138,
+  "tipo": "video",
+  "texto": "harta de hacer de repartidora. Diez años después, en la Commonwealth, Deacon dice que extraña el Yermo Capital,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.138,
+  "t1": 328.253,
+  "tipo": "video",
+  "texto": "porque allá sí te puedes tomar el agua. Y resume la región así: exporta agua purificada, tecnología decente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.253,
+  "t1": 338.781,
+  "tipo": "video",
+  "texto": "y una secta suicida que adora la radiación. Eso confirma que el agua quedó limpia, y que nadie le echó el virus modificado del Enclave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 338.781,
+  "t1": 347.836,
+  "tipo": "video",
+  "texto": "La única prueba de que el agua del Yermo es potable la da Deacon. El que se cambia de cara y de historia cada semana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 347.836,
+  "t1": 354.329,
+  "tipo": "video",
+  "texto": "Capítulo cinco. La doctora Madison Li. Ella dirigía el laboratorio de Rivet City,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 354.329,
+  "t1": 361.463,
+  "tipo": "video",
+  "texto": "ayudó con Liberty Prime y con el purificador. Y en Broken Steel, de repente, ya no está.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.463,
+  "t1": 369.39,
+  "tipo": "video",
+  "texto": "La encuentras en Fallout cuatro, en el Instituto. Es la jefa de Sistemas Avanzados. No confiaba en la Hermandad,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 369.39,
+  "t1": 380.187,
+  "tipo": "video",
+  "texto": "no le gustaba que tomaran el purificador por la fuerza, y temía que la vieran como un riesgo de seguridad. Así que se fue antes de que tú despertaras del coma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 380.187,
+  "t1": 388.797,
+  "tipo": "video",
+  "texto": "Lo mejor: el Instituto ya la conocía. En dos mil doscientos setenta y siete, el doctor Zimmer, el que buscaba a su androide,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 388.797,
+  "t1": 395.643,
+  "tipo": "video",
+  "texto": "se instaló en el laboratorio de Li en Rivet City. Y ella se negó a hablar con él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.643,
+  "t1": 407.083,
+  "tipo": "video",
+  "texto": "Le cerró la puerta al Instituto. Y diez años después, el Instituto le dio una oficina. Capítulo seis. Rivet City y el androide.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 407.083,
+  "t1": 415.103,
+  "tipo": "video",
+  "texto": "En Fallout tres, Harkness, el jefe de seguridad de Rivet City, resulta ser un androide escapado del Instituto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 415.103,
+  "t1": 423.912,
+  "tipo": "video",
+  "texto": "Tú decides si lo entregas o lo proteges. En Fallout cuatro, el Instituto existe, y Zimmer sigue fuera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 423.912,
+  "t1": 431.243,
+  "tipo": "video",
+  "texto": "Justin Ayo dirige su oficina de forma interina, porque Zimmer anda recuperando unidades de alto perfil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 431.243,
+  "t1": 439.523,
+  "tipo": "video",
+  "texto": "Una terminal del Ferrocarril dice que vieron a un cazador de sintéticos rumbo al sur, y que Watts se ofreció a seguirlos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.523,
+  "t1": 448.747,
+  "tipo": "video",
+  "texto": "Victoria Watts, la de Rivet City, era agente del Ferrocarril. Y en los archivos de Fallout cuatro existe un tipo de voz para Zimmer,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.747,
+  "t1": 458.082,
+  "tipo": "video",
+  "texto": "sin una sola línea grabada. Iba a volver, y lo quitaron. Danse también dice que creció en Rivet City,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 458.082,
+  "t1": 467.869,
+  "tipo": "video",
+  "texto": "con un puesto de chatarra. Y luego resulta que Danse es un sintético. Así que hasta sus recuerdos del Yermo pueden ser de fábrica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 467.869,
+  "t1": 475.313,
+  "tipo": "video",
+  "texto": "Capítulo siete. Los supermutantes. Sacaste el kit G.E.C.K. del Refugio ochenta y siete,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 475.313,
+  "t1": 481.675,
+  "tipo": "video",
+  "texto": "de donde salían todos los mutantes de la capital. Pero los mutantes se quedaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.675,
+  "t1": 493.094,
+  "tipo": "video",
+  "texto": "Shepherd intentó reunir a los que quedaban, hasta que Maxson lo mató. Shepherd solo existe en esa terminal: un villano que no aparece en ningún juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 493.094,
+  "t1": 501.894,
+  "tipo": "video",
+  "texto": "Después hubo una gran ofensiva supermutante contra la base principal de la Hermandad. Una mininuke partió el risco donde estaba Ingram.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 501.894,
+  "t1": 508.158,
+  "tipo": "video",
+  "texto": "Cayó treinta metros dentro de una servoarmadura, y perdió las dos piernas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.158,
+  "t1": 517.218,
+  "tipo": "video",
+  "texto": "Danse perdió a su mejor amigo, Cutler. Desapareció en una patrulla, y Danse lo encontró convertido en supermutante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 517.218,
+  "t1": 526.53,
+  "tipo": "video",
+  "texto": "Tuvo que rematarlo él mismo. El Refugio ochenta y siete se cerró. El problema, no. Capítulo ocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 526.53,
+  "t1": 534.557,
+  "tipo": "video",
+  "texto": "El Enclave. En Broken Steel la Hermandad arrasa la Base Aérea Adams. En el Yermo Capital,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.557,
+  "t1": 545.172,
+  "tipo": "video",
+  "texto": "el Enclave no vuelve a aparecer. Pero en un contenido oficial del Club de Creación de Fallout cuatro, aparece un grupo de remanentes del Enclave en la Commonwealth,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 545.172,
+  "t1": 553.659,
+  "tipo": "video",
+  "texto": "buscando una servoarmadura robada. Su terminal dice que perdieron contacto con las fuerzas principales del Enclave en el Este.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 553.659,
+  "t1": 560.879,
+  "tipo": "video",
+  "texto": "Es decir: en dos mil doscientos ochenta y siete todavía habría un Enclave principal en la costa este.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 560.879,
+  "t1": 572.091,
+  "tipo": "video",
+  "texto": "Nadie dice dónde. Y en New Vegas, el robot ED-E viene de Adams. Cruzó más de tres mil kilómetros hasta el Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 572.091,
+  "t1": 578.771,
+  "tipo": "video",
+  "texto": "Les quitaste la base, los vertibirds y el presidente. Y el Enclave sigue ahí, como la radiación:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 578.771,
+  "t1": 587.605,
+  "tipo": "video",
+  "texto": "no se va, solo se esconde. Capítulo nueve. Megatón y los Hijos de Átomo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 587.605,
+  "t1": 596.806,
+  "tipo": "video",
+  "texto": "En Fallout tres, Megatón sigue en pie, o la vuelas con la bomba. Ningún juego posterior dice cuál de las dos pasó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 596.806,
+  "t1": 605.306,
+  "tipo": "video",
+  "texto": "Lo que sí salió de ahí fue la secta. En Far Harbor, los Hijos de Átomo de la isla llegaron desde Megatón a evangelizar,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 605.306,
+  "t1": 612.601,
+  "tipo": "video",
+  "texto": "por orden de Cromwell, al que llaman su gran profeta. Y en el Cráter de Átomo, en el Mar Brillante,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 612.601,
+  "t1": 620.812,
+  "tipo": "video",
+  "texto": "el Último Hijo de Átomo dice que sirvió a Cromwell en Megatón. Detrás del museo de brujería, en Fallout cuatro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 620.812,
+  "t1": 629.822,
+  "tipo": "video",
+  "texto": "hay una nota escondida en una roca hueca. Alguien firmado como E se disculpa con un tal S por no verlo en Megatón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 629.822,
+  "t1": 640.091,
+  "tipo": "video",
+  "texto": "y dice que la historia se repite. Es la única vez que Fallout cuatro nombra Megatón. Y nadie sabe qué historia se repite.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 640.091,
+  "t1": 647.93,
+  "tipo": "video",
+  "texto": "Una ciudad construida alrededor de una bomba, y lo más peligroso que exportó fue la iglesia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 647.93,
+  "t1": 655.449,
+  "tipo": "video",
+  "texto": "Capítulo diez. El pueblo de los niños, Little Lamplight, y su alcalde, MacCready.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.449,
+  "t1": 663.95,
+  "tipo": "video",
+  "texto": "En Fallout tres, MacCready es el alcalde de un pueblo donde solo viven niños, y te recibe de malas en cuanto llegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 663.95,
+  "t1": 673.98,
+  "tipo": "video",
+  "texto": "En Fallout cuatro lo contratas en Goodneighbor. Creció. Se fue de Little Lamplight a los dieciséis, y dejó el Yermo porque, con la Hermandad mandando,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 673.98,
+  "t1": 682.169,
+  "tipo": "video",
+  "texto": "los mercenarios se quedaron sin trabajo. En la Commonwealth trabajó con los Artilleros y los dejó. Conoció a Lucy,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 682.169,
+  "t1": 689.687,
+  "tipo": "video",
+  "texto": "que murió por un ataque de necrófagos en una estación de metro. Y su hijo, Duncan, está enfermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.687,
+  "t1": 701.129,
+  "tipo": "video",
+  "texto": "Y en la iglesia Trinity, frente a la utilería de teatro, recuerda que en Little Lamplight intentaron montar una obra de Píramo y Tisbe. Y que no salió nada bien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 701.129,
+  "t1": 710.43,
+  "tipo": "video",
+  "texto": "Era el alcalde más malhablado del Yermo. Ahora es papá, y sigue igual de malhablado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 710.43,
+  "t1": 716.744,
+  "tipo": "video",
+  "texto": "Capítulo once. Moira Brown. En Megatón te usaba de conejillo de indias",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 716.744,
+  "t1": 726.987,
+  "tipo": "video",
+  "texto": "para escribir la Guía de supervivencia del Yermo. Su libro tiene varios finales. New Vegas y Fallout cuatro dejan claro cuál fue el bueno:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 726.987,
+  "t1": 732.851,
+  "tipo": "video",
+  "texto": "el libro se publicó, y llegó lejos. En cuatro años ya estaba en el Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.851,
+  "t1": 742.005,
+  "tipo": "video",
+  "texto": "Y en la Commonwealth de dos mil doscientos ochenta y siete hay revistas de la guía con números de defensa, de caza y de cultivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 742.005,
+  "t1": 752.922,
+  "tipo": "video",
+  "texto": "Por culpa de un libro, la dueña de la tienda de Megatón casi te mata. Y ese libro llegó más lejos que cualquier ejército del Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 752.922,
+  "t1": 760.543,
+  "tipo": "video",
+  "texto": "Capítulo doce. Three Dog y Galaxy News Radio. Three Dog seguía al aire al final de Fallout tres,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 760.543,
+  "t1": 768.16,
+  "tipo": "video",
+  "texto": "hablando de pelear la buena lucha. En Fallout cuatro, Travis, el locutor de la radio de Diamond City,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 768.16,
+  "t1": 775.636,
+  "tipo": "video",
+  "texto": "dice que un viejo amigo le enseñó que siempre hay que pelear la buena lucha. Es la frase de Three Dog.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 775.636,
+  "t1": 787.912,
+  "tipo": "video",
+  "texto": "Y en un contenido oficial del Club de Creación, la historia se pone fea. En dos mil doscientos ochenta y siete Three Dog ha desaparecido, y la emisora está apagada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 787.912,
+  "t1": 793.972,
+  "tipo": "video",
+  "texto": "Cuando el grueso de la Hermandad se va en el Prydwen, contratan a la Compañía Talon para tomar la emisora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 793.972,
+  "t1": 801.789,
+  "tipo": "video",
+  "texto": "Es la única misión de Fallout cuatro que te lleva de vuelta a Washington. Desapareció el mejor locutor del Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 801.789,
+  "t1": 811.111,
+  "tipo": "video",
+  "texto": "Pero tranquilo, que la radio quedó en buenas manos: en las nuestras. Antes de los dos últimos, un parte de radio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 811.111,
+  "t1": 821.277,
+  "tipo": "video",
+  "texto": "De cada cien personas que escuchan esta emisora, tres están suscritas. Las otras noventa y siete escuchan, se llevan las chapas y se van.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 821.277,
+  "t1": 827.903,
+  "tipo": "video",
+  "texto": "Si llegaste hasta aquí, suscribirte es lo único gratis que queda en el Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 827.903,
+  "t1": 837.306,
+  "tipo": "video",
+  "texto": "Capítulo trece. El del Refugio ciento uno. ¿Y tú? El protagonista de Fallout tres sobrevive al coma en Broken Steel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 837.306,
+  "t1": 848.369,
+  "tipo": "video",
+  "texto": "Y a partir de ahí, nada. En Fallout cuatro nadie lo nombra. En la serie, tampoco. Y la historia oficial de la Hermandad se lo salta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 848.369,
+  "t1": 855.609,
+  "tipo": "video",
+  "texto": "Lo único que confirman los juegos son sus decisiones: el agua quedó limpia, la Ciudadela quedó en pie,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 855.609,
+  "t1": 862.53,
+  "tipo": "video",
+  "texto": "y el libro de Moira se publicó. Del héroe no queda nada. Bueno, algo sí:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 862.53,
+  "t1": 870.691,
+  "tipo": "video",
+  "texto": "en Fallout cuatro hay una ventaja que se llama Lone Wanderer. Y hasta una marca de motos con ese nombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 870.691,
+  "t1": 881.626,
+  "tipo": "video",
+  "texto": "Salvaste a toda la capital, y lo único que quedó de ti en Boston es una moto. Capítulo catorce. Liberty Prime.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 881.626,
+  "t1": 888.206,
+  "tipo": "video",
+  "texto": "En Fallout tres marcha sobre el Jefferson Memorial. En Broken Steel lo destruye un ataque orbital,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 888.206,
+  "t1": 900.827,
+  "tipo": "video",
+  "texto": "y el escriba Rothchild dice que eso los atrasa años. Tardaron diez. En Fallout cuatro, la procuradora Ingram lo reconstruye sin planos en el aeropuerto de Boston.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 900.827,
+  "t1": 908.085,
+  "tipo": "video",
+  "texto": "Ahora se llama Liberty Prime Mark dos, y su misión sigue siendo liberar Anchorage, en Alaska.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 908.085,
+  "t1": 914.925,
+  "tipo": "video",
+  "texto": "Y en la segunda temporada de la serie, los Caballeros de San Fernando consiguen los planos de un Liberty Prime Alfa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 914.925,
+  "t1": 922.446,
+  "tipo": "video",
+  "texto": "Casi idéntico. Doscientos años después de la guerra, el robot sigue queriendo liberar Alaska.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 922.446,
+  "t1": 933.513,
+  "tipo": "video",
+  "texto": "Alguien debería decirle que ya no queda nadie a quién liberar. Y el epílogo. Dos mil doscientos noventa y seis, en la serie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 933.513,
+  "t1": 941.033,
+  "tipo": "video",
+  "texto": "En Fallout tres, Rothchild decía que la Hermandad apenas podía cuidarse sola. Diecinueve años después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 941.033,
+  "t1": 949.267,
+  "tipo": "video",
+  "texto": "la Hermandad está partida en docenas de capítulos rivales. Y el que manda sobre todos ya no es el de la Costa Oeste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 949.267,
+  "t1": 958.64,
+  "tipo": "video",
+  "texto": "Es el capítulo de la Commonwealth. El que salió de la Ciudadela de Washington. Sus órdenes llegan en dirigibles de la clase Prydwen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 958.64,
+  "t1": 968.981,
+  "tipo": "video",
+  "texto": "Ya no es un dirigible: es una flota. Y su enviado se apellida Harkness, como el androide de Rivet City, aunque no es el mismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 968.981,
+  "t1": 976.241,
+  "tipo": "video",
+  "texto": "Y en la serie, la Elder de Yosemite dice que espera que el Elder Maxson los recuerde mejor en el futuro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 976.241,
+  "t1": 983.204,
+  "tipo": "video",
+  "texto": "Diecinueve años después, hay un Elder Maxson al frente. La serie no dice el nombre de pila.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 983.204,
+  "t1": 991.954,
+  "tipo": "video",
+  "texto": "Así que esa es la respuesta. Del Yermo Capital salió agua, una secta y un niño que acabó mandando en todo el continente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 991.954,
+  "t1": 1001.771,
+  "tipo": "video",
+  "texto": "Y del héroe, una moto. Ahora dime en los comentarios qué quieres ver en el remaster de Fallout tres. Todos los comentarios se leen,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 1001.771,
+  "t1": 1009.471,
+  "tipo": "video",
+  "texto": "y los mejores salen en la próxima transmisión. Y si te gusta Skyrim, el canal hermano es Crónicas de Tamriel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1009.471,
+  "t1": 1019.55,
+  "tipo": "video",
+  "texto": "Misma receta, otro fin del mundo. Esto fue Radio Yermo. Suscríbete, bebe agua del Potomac mientras siga limpia, y recuerda:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1019.55,
+  "t1": 1027.5,
+  "tipo": "video",
+  "texto": "en el Yermo, los héroes se olvidan, pero las emisoras siguen sonando.",
+  "clip_s": 8
+ }
+]

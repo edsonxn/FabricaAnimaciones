@@ -7,9 +7,9 @@
     "zona": "America/Mexico_City",
     "hora_local": "12:00",
     "utc": "18:00",
-    "ciclo_dias": 3,
+    "ciclo_dias": 7,
     "separacion_min_horas": 72,
-    "nota": "12:00 CDMX = 18:00 UTC desde el 25-nov-2026 (antes 09:15). Sigue a Crónicas de Tamriel (orden del usuario del 17-nov-2026): Tamriel pasó a 12:00 el 25-nov-2026 con su gráfica de horas de Studio (pico 15-18 CDMX). Radio Yermo aún sin gráfica propia. Nota anterior: Desde el 2.º video, los MISMOS tiempos que Crónicas de Tamriel (el usuario, 17-nov-2026): cada 3 días a las 09:15 CDMX. AJUSTABLE por Claude con datos.",
+    "nota": "Desde el 29-nov-2026: cada 7 días (Claude (R05, aprobado por el usuario 29-nov-2026): 23 vistas en 28 d con 6 videos; se espacia para dar GPU a Expediente 141, Tamriel y Runa hasta que despegue). Volver a acercar el ciclo cuando un video pase de ~500 vistas a 7 días. 12:00 CDMX = 18:00 UTC desde el 25-nov-2026 (antes 09:15). Sigue a Crónicas de Tamriel (orden del usuario del 17-nov-2026): Tamriel pasó a 12:00 el 25-nov-2026 con su gráfica de horas de Studio (pico 15-18 CDMX). Radio Yermo aún sin gráfica propia. Nota anterior: Desde el 2.º video, los MISMOS tiempos que Crónicas de Tamriel (el usuario, 17-nov-2026): cada 3 días a las 09:15 CDMX. AJUSTABLE por Claude con datos.",
     "historial": [
       {
         "fecha": "2026-11-17",
@@ -29,6 +29,12 @@
         "ciclo_dias": 3,
         "hora_local": "12:00",
         "motivo": "Sigue a Crónicas de Tamriel (orden del usuario del 17-nov-2026): Tamriel pasó a 12:00 el 25-nov-2026 con su gráfica de horas de Studio (pico 15-18 CDMX). Radio Yermo aún sin gráfica propia."
+      },
+      {
+        "fecha": "2026-11-29",
+        "ciclo_dias": 7,
+        "hora_local": "12:00",
+        "motivo": "Claude (R05, aprobado por el usuario 29-nov-2026): 23 vistas en 28 d con 6 videos; se espacia para dar GPU a Expediente 141, Tamriel y Runa hasta que despegue"
       }
     ]
   },
@@ -106,6 +112,16 @@
       "short": true,
       "formato": "Short vertical recortado del largo (fo_nunca_f4 #5 cura del Refugio 81 (517,05-562,35 s), 45,3 s); videos/fo_shorts/hacer.py",
       "nota": "Short de arranque (26-nov, OK del usuario): Radio Yermo sin impresiones (63 en 28 d). PENDIENTE en Studio cuando sea público: «Vídeo relacionado» = z_YrsxSbIFg."
+    },
+    {
+      "video": "fo_yermo_capital",
+      "id": "utVlOVSpMcE",
+      "titulo": "Fallout 3: qué pasó con el Yermo Capital DESPUÉS",
+      "subido": "2026-11-30",
+      "visibilidad": "private",
+      "programado": "2026-12-02T18:00:00Z",
+      "formato": "«qué pasó después» por capítulos (~17:08), destino de cada facción/lugar de FO3 según Broken Steel/FO4/la serie; voz Profeta con radio modo B; kit mg_fo + 3 MG nuevas (anios, antes_despues, holocinta); OST FO3/FO4",
+      "nota": "4.º largo. Fórmula vigente 30-nov (R45): referencia ghoul explains ×9,2, en español no existe; gancho el remaster de FO3 (como dato). Ciclo 7 d a las 12:00 CDMX."
     }
   ],
   "ideas": {

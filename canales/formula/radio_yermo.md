@@ -44,3 +44,35 @@
 - «15 ENEMIGOS ocultos de Fallout que casi nadie vio» (15:23, f2zKynItV6U, mié 25-nov 09:16): referencia Wastelander «Hidden Fallout NV/3/4 Enemies» ×7,3/×6,5/×3,4; vuelve a ~15 min y cambia el tema a «ocultos/secretos» en tres juegos.
 - MAPAS: las coords salen del mapa interactivo de la wiki (`Map:FO3 World Map`, `Map:FNV World Map`, `Map:Fo4 Commonwealth`, y de DLC `Map:FO3PL…`, `Map:FNVOWB…`, `Map:FNVLR…` con su imagen base): misma textura que `mapas/<juego>.png` → sin template matching. Script: `videos/fo_enemigos_ocultos/mapas/_wiki/busca.py`. Nuka-World y la Isla: la imagen base de la wiki no está como archivo → sin mapa.
 - A vigilar: % visto y vistas/día frente a los dos primeros; si «ocultos» rinde más que «NUNCA», repetir con FO76 o con la serie.
+
+## FÓRMULA VIGENTE — investigación del 30-nov-2026 (RGC §R45: lo nuestro × el mundo abierto)
+Fuentes: `yt metricas radio_yermo 90` (`canales/metricas/radio_yermo_2026-11-30.json`) + `ideas radio_yermo --actualizar` del mismo día
+(`canales/metricas/ideas/radio_yermo.md`) + búsqueda de noticias de Fallout (30-nov).
+
+**Lo nuestro (12 subs, 120 vistas en la ventana):** el problema es que NO nos descubren, no la retención.
+| video | vistas | % visto | lectura |
+|---|---:|---:|---|
+| 15 cosas que NUNCA debes hacer en FO4 (14 min) | 20 | **54** | la mejor retención: el eje NUNCA también funciona aquí |
+| 25 refugios más MALVADOS (39 min) | 15 | 38 | lore largo retiene menos (igual que en Tamriel: lore 37-42 %) |
+| 15 ENEMIGOS ocultos (15 min) | 19 | 33 | < 7 días |
+| Short «el refugio de puros GARY» | **107** | — | un Short supera a los tres largos juntos |
+- **Tráfico:** Shorts 87 de 120 (73 %); búsqueda 13; enlaces externos 9; páginas de canal 4 → la promo desde Tamriel casi no trae gente. MX = 93 vistas.
+
+**El mundo abierto (60 d, × sobre la mediana de cada canal):**
+- **Largos «qué pasó DESPUÉS» (≥ 3 videos, un canal mediano):** ghoul explains (58,6 k) «What Happened To The Capital Wasteland After Fallout 3?»
+  ×9,2 (240 k, 38 min, https://youtu.be/OPckNn1j2rE), «…the Ocean» ×9,0, «Why Fallout's World NEVER Returned To Normal» ×6,6. Wastelander «Hidden
+  … Enemies» sigue ×3-×6,8.
+- **Shorts emotivos de historias secundarias de FO4:** browlder (5,3 k) ×60 (1,9 M), ×24, ×12. **«Lo que NUNCA debiste tener»:** MyKidIsBroken ×10 (2,2 M).
+  **Mecánicas curiosas:** SparkMark ×6-×14. **En español:** Artasgo (792 subs) «iceberg de los refugios» ×6,7; Croni (antes «Crónicas del Yermo», 58 k) solo Shorts ×3-×4.
+- **Noticias ≤ 3 días (R49):** ninguna con peso (juego de gatos 19-20 nov, parche FO76 1-dic, temporada 3 de la serie sin fecha, remasters FO3/NV y FO5
+  anunciados en julio = solo como dato/gancho).
+
+**Fórmula (30-nov):**
+1. **Shorts = el motor:** 3-4 por semana (historias tristes de terminales/holocintas, «iceberg» recortado de nuestros largos, mecánicas curiosas, objetos que no debías tener).
+2. **Un largo cada 7 días a las 12:00**, 14-20 min, en capítulos tipo lista (el lore puro de 39 min retiene 38 %); temas del momento (remasters, serie) como GANCHO de algo que no caduca.
+3. **Noticia real (tráiler T3, fecha de un remaster) → video rápido fuera de ciclo.**
+4. Títulos buscables en español (el juego en el título).
+
+**Próximo largo (elegido por el usuario, 30-nov):** `fo_yermo_capital` «Qué pasó con el Yermo Capital DESPUÉS de Fallout 3» (provisional), ~18 min en
+capítulos (cada facción/lugar = un capítulo con su destino según FO3 + Broken Steel + FO4 + serie), gancho = el remaster de FO3. Referencia: ghoul explains ×9,2.
+Hueco: mié 2-dic 12:00 CDMX (ciclo 7 d desde el 25-nov). Reservas: «15 cosas que NUNCA debes hacer en New Vegas» y «Las armas que NUNCA debiste tener en Fallout».

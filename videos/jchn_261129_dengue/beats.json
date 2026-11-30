@@ -1,0 +1,135 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 3.21,
+  "tipo": "imagen",
+  "texto": "Juchipila concentra casi todo el dengue"
+ },
+ {
+  "id": "scene-002",
+  "t0": 3.21,
+  "t1": 7.239,
+  "tipo": "imagen",
+  "texto": "de Zacatecas. Al veintisiete de noviembre,"
+ },
+ {
+  "id": "scene-003",
+  "t0": 7.239,
+  "t1": 10.182,
+  "tipo": "imagen",
+  "texto": "el estado suma veintisiete casos."
+ },
+ {
+  "id": "scene-004",
+  "t0": 10.182,
+  "t1": 14.14,
+  "tipo": "imagen",
+  "texto": "Veintitrés se contagiaron aquí, y cuatro llegaron de fuera."
+ },
+ {
+  "id": "scene-005",
+  "t0": 14.14,
+  "t1": 17.34,
+  "tipo": "imagen",
+  "texto": "De esos veintitrés, diecinueve son de Juchipila."
+ },
+ {
+  "id": "scene-006",
+  "t0": 17.34,
+  "t1": 20.109,
+  "tipo": "imagen",
+  "texto": "A mediados de mes eran diecisiete."
+ },
+ {
+  "id": "scene-007",
+  "t0": 20.109,
+  "t1": 24.43,
+  "tipo": "imagen",
+  "texto": "Hay dos más en Apozol, y dos en Fresnillo."
+ },
+ {
+  "id": "scene-008",
+  "t0": 24.43,
+  "t1": 28.31,
+  "tipo": "imagen",
+  "texto": "La buena noticia: todos recibieron atención, y ninguno ha"
+ },
+ {
+  "id": "scene-009",
+  "t0": 28.31,
+  "t1": 32.675,
+  "tipo": "imagen",
+  "texto": "necesitado hospital. El dengue no se pasa de persona a persona."
+ },
+ {
+  "id": "scene-010",
+  "t0": 32.675,
+  "t1": 36.0,
+  "tipo": "imagen",
+  "texto": "Lo transmite el mosco Aedes aegypti,"
+ },
+ {
+  "id": "scene-011",
+  "t0": 36.0,
+  "t1": 39.0,
+  "tipo": "imagen",
+  "texto": "que pone sus huevos en agua quieta: una cubeta,"
+ },
+ {
+  "id": "scene-012",
+  "t0": 39.0,
+  "t1": 43.545,
+  "tipo": "imagen",
+  "texto": "una llanta, el plato de la maceta, el bebedero del perro."
+ },
+ {
+  "id": "scene-013",
+  "t0": 43.545,
+  "t1": 46.405,
+  "tipo": "imagen",
+  "texto": "Por eso: lava, tapa, voltea,"
+ },
+ {
+  "id": "scene-014",
+  "t0": 46.405,
+  "t1": 49.64,
+  "tipo": "imagen",
+  "texto": "y tira. Si tiene fiebre alta, con dolor de"
+ },
+ {
+  "id": "scene-015",
+  "t0": 49.64,
+  "t1": 52.941,
+  "tipo": "imagen",
+  "texto": "huesos o detrás de los ojos, vaya al centro de salud,"
+ },
+ {
+  "id": "scene-016",
+  "t0": 52.941,
+  "t1": 56.475,
+  "tipo": "imagen",
+  "texto": "y no se automedique."
+ },
+ {
+  "id": "scene-017",
+  "t0": 56.475,
+  "t1": 59.875,
+  "tipo": "imagen",
+  "texto": "Las brigadas siguen trabajando en las zonas con casos."
+ },
+ {
+  "id": "scene-018",
+  "t0": 59.875,
+  "t1": 63.075,
+  "tipo": "imagen",
+  "texto": "¿Usted ya revisó su patio esta semana? Cuéntenos en"
+ },
+ {
+  "id": "scene-019",
+  "t0": 63.075,
+  "t1": 67.3333,
+  "tipo": "imagen",
+  "texto": "los comentarios."
+ }
+]

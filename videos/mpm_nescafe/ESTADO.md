@@ -1,8 +1,8 @@
 # mpm_nescafe — «Así se fabrica el Nescafé» + el pleito de Nestlé con los cafeticultores de Chiapas (Mil por Minuto, 4.º video) — ESTADO
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. -->
-- canal: mil_por_minuto · SALE HOY lun 30-nov-2026 (noche CDMX; el usuario: «la noticia está caliente») · Monster pasó al vie 5-dic 15:00 CDMX
+- canal: mil_por_minuto · PÚBLICO lun 30-nov-2026 ~17:15 CDMX (el usuario: «la noticia está caliente») · Monster pasó al vie 5-dic 15:00 CDMX
 - estilo: SECUENCIA YT (16:9) + `nucleo/mg_docu.py` + `nucleo/mg_planta.py` → `canales/formula/mil_por_minuto.md` · modelo `videos/mpm_monster/`
-- etapa: ✔ SUBIDO y PROGRAMADO lun 30-nov 21:00 CDMX → https://youtu.be/FHz5qcEXdWY (MASTER 11:47, 620 MB)
+- etapa: ✔ PÚBLICO desde el lun 30-nov ~17:15 CDMX (adelantado de 21:00 con el OK del usuario) → https://youtu.be/FHz5qcEXdWY (MASTER 11:47, 620 MB)
 - siguiente: medir ≈ 7-dic contra Monster/Coca-Cola/Takis → ¿«noticia caliente» se vuelve regla? (memoria experimento-noticia-viral-caliente)
 
 ## Sesiones
@@ -35,7 +35,7 @@
   `mg_docu` adaptador `fx(esc)` + R48 nuevas: 35 `ticket`, 36 `balanza`, 37 `embudo` (catalogadas en docs/estilo_mg_docu.md)
 - ✔ mapa base `mapas/sur_mx.jpg` (`_mapa_base.py`) + `mapas/lugares.json` (OSM) → `mapas/xy.json`
 - ✔ pegatinas (Commons, `pegatinas/creditos.md`); Morgenthaler sin foto libre → no lleva pegatina
-- ✔ subido FHz5qcEXdWY (privado → público 2026-12-01T03:00Z), miniatura + .srt; `publicados` + BITACORA + panel (/api/v2/obra) ✔
+- ✔ subido FHz5qcEXdWY (público 2026-11-30T23:12:39Z; adelantado de 21:00 CDMX), miniatura + .srt; `publicados` + BITACORA + panel (/api/v2/obra) ✔
 
 ## Animaciones nuevas (R48)
 - 35 `ticket` (súper: 225 g $159 / 400 g $225 → $562 a $707 el kilo) · 36 `balanza` (×2: «tramposa» y «con el grano») · 37 `embudo` (13 kg → 2.6 kg → 1 kg)

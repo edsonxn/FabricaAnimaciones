@@ -301,10 +301,22 @@
    "id": "CbnudYROkzs",
    "titulo": "15 FARMEOS de ORO del 30 al 50 en WoW Forever",
    "visibilidad": "private",
-   "programado": "2026-12-04T15:00:00Z",
+   "programado": "2026-12-01T15:00:00Z",
    "formato": "lista cuenta regresiva 15 puestos · 25:22 · FARMEOS de oro de mundo abierto del 30 al 50 (una variable sobre «30 trucos de ORO»: trucos → lugares) · secuencia_yt + Applio Remy + kit de 4 estilos con los cambios del 25-nov (mapas originales con ícono, madera, caras, tooltips Wowhead) + FICHA DEL FARMEO por puesto + 11 MG nuevos (nucleo/mg_oro.py) + 7 recreaciones Flow + 10 comentarios (2 burlas, 1 queja justa) · OST de WoW por zona · Overgear /CRONICAS/8 tras el #14 (4:32)",
    "prueba": "tema: farmeos por lugar y nivel para el tramo 30-50 (donde está la audiencia); empaque nuevo sin el orco (miniatura «40 ORO POR HORA» con el destripador negro)",
-   "nota": "26-nov-2026: subido y programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt, promoción pagada. Overgear campaña 3, integración 3 (http://overgear.s.gy/CRONICAS/8, CRONICAS10). Monetización activada («Comprobando») + mid-roll + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»)."
+   "nota": "30-nov-2026: ADELANTADO al mar 1-dic 09:00 CDMX por orden del usuario (el canal quedaba 5 días parado y el oro es el tema más fuerte) con el enlace http://overgear.s.gy/CRONICAS/6 (repesca de wow_errores_60, 7 508 vistas a 5 días; punto 1.8 del contrato: mismo enlace suma vistas). El /8 del vie 4-dic lo lleva un video NUEVO. Descripción con enlace a KBjKYFGR05k. 26-nov-2026: subido y programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt, promoción pagada. Overgear campaña 3, integración 3 (http://overgear.s.gy/CRONICAS/8, CRONICAS10). Monetización activada («Comprobando») + mid-roll + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»)."
+  },
+  {
+   "video": "wow_ajustes_macros",
+   "id": "aXOdk80YkMc",
+   "titulo": "30 AJUSTES y MACROS que DEBES poner en WoW Forever",
+   "visibilidad": "private",
+   "programado": "2026-12-04T15:00:00Z",
+   "subido": "2026-11-30T16:25:00-06:00",
+   "formato": "lista cuenta regresiva 30 puestos · 27:14 · AJUSTES del propio juego + MACROS (una variable sobre «20 ADD-ONS»: add-ons → ajustes y macros) · secuencia_yt + Applio Remy + kit de 4 estilos + FICHA DEL AJUSTE/MACRO por puesto (texto copiable) + 6 MG nuevos (nucleo/mg_macros.py) + 3 recreaciones Flow + voz de error del juego en español (p30) + comentarios · OST de WoW",
+   "patrocinio": "Overgear campaña 3, integración 3: http://overgear.s.gy/CRONICAS/8, código CRONICAS10, promoción pagada; promo tras el #29 (3:20)",
+   "prueba": "tema: ajustes y macros (interfaz = categoría más fuerte en español, ×6,8); empaque nuevo sin el orco",
+   "nota": "30-nov-2026: producido en una sesión (orden del usuario: «puedes ponerte a producirlo») y subido privado, programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt y todas las macros en la descripción. Anuncios ACTIVADOS + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»); mid-roll tras la versión SD."
   },
   {
    "video": "wow_ruta_profesiones",

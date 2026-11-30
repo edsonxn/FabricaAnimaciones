@@ -1,0 +1,293 @@
+{
+ "_nota": "Ficha de cada puesto (pausa 'post' 6,5 s). tipo AJUSTE = ruta del menú (› entre pasos); tipo MACRO = texto EXACTO, una línea por renglón, monoespaciado y legible (cliente en español). Fuente de cada dato: videos/_investigacion_wow_ajustes_macros.md (C=candidato). 'buscar' = palabra para el buscador de Opciones cuando el nombre es-MX no está confirmado.",
+ "p30": {
+  "tipo": "AJUSTE",
+  "titulo": "Sonidos de error: APAGADOS",
+  "lineas": [
+   "Opciones › Audio › Diálogo",
+   "☐ Sonidos de error"
+  ],
+  "fuente": "C01"
+ },
+ "p29": {
+  "tipo": "MACRO",
+  "titulo": "Varita que no se apaga",
+  "lineas": [
+   "#showtooltip",
+   "/cast !Disparar"
+  ],
+  "extra": "Cazador: /cast !Disparo automático",
+  "fuente": "C02"
+ },
+ "p28": {
+  "tipo": "AJUSTE",
+  "titulo": "Vida y maná en números",
+  "lineas": [
+   "Opciones › Interfaz › Texto de estado › Ambos",
+   "Opciones › Barras de acción › ☑ Mostrar números para tiempos de reutilización"
+  ],
+  "fuente": "C03"
+ },
+ "p27": {
+  "tipo": "MACRO",
+  "titulo": "Pociones por prioridad",
+  "lineas": [
+   "#showtooltip",
+   "/use Poción de sanación superior",
+   "/use Poción de sanación"
+  ],
+  "fuente": "C04"
+ },
+ "p26": {
+  "tipo": "AJUSTE",
+  "titulo": "Alt sobre la ranura",
+  "lineas": [
+   "Personaje (C) › mantén Alt sobre una ranura",
+   "Alt + clic = equipar"
+  ],
+  "fuente": "C05"
+ },
+ "p25": {
+  "tipo": "AJUSTE",
+  "titulo": "Señal con una tecla",
+  "lineas": [
+   "Atajos de teclado › Marcas",
+   "Mantén pulsado: En camino · Atacar · Ayuda · Advertencia"
+  ],
+  "fuente": "R03"
+ },
+ "p24": {
+  "tipo": "AJUSTE",
+  "titulo": "48 botones sin estirar la mano",
+  "lineas": [
+   "Opciones › Barras de acción › ☑ 2 ☑ 3 ☑ 4 ☑ 5",
+   "1 2 3 4 Q E R F Z X C V × (sola · Mayús · Ctrl · Alt) = 48",
+   "Montura: Mayús + Espacio"
+  ],
+  "fuente": "C07"
+ },
+ "p23": {
+  "tipo": "MACRO",
+  "titulo": "Venda para ti",
+  "lineas": [
+   "/use [@player] Venda de seda"
+  ],
+  "fuente": "C06"
+ },
+ "p22": {
+  "tipo": "AJUSTE",
+  "titulo": "Cámara libre",
+  "lineas": [
+   "Opciones › Controles › Estilo de seguimiento de cámara",
+   "› Nunca ajustar la cámara"
+  ],
+  "fuente": "C09"
+ },
+ "p21": {
+  "tipo": "MACRO",
+  "titulo": "Mascota en un botón",
+  "lineas": [
+   "/cast [mod:shift] Revivir mascota; [nopet] Llamar a mascota; Aliviar mascota"
+  ],
+  "fuente": "C10"
+ },
+ "p20": {
+  "tipo": "AJUSTE",
+  "titulo": "Placas que avisan",
+  "lineas": [
+   "Opciones › Placas de nombre",
+   "☑ Aviso de amenaza · Apilar · ☑ Color de clase"
+  ],
+  "buscar": "placas",
+  "fuente": "C11"
+ },
+ "p19": {
+  "tipo": "MACRO",
+  "titulo": "Secuencia del mago",
+  "lineas": [
+   "/stopcasting",
+   "/castsequence reset=6/target Nova de Escarcha, Descarga de Escarcha"
+  ],
+  "fuente": "C12 (Descarga de Escarcha en vez de Lanza de hielo: nombre comprobado)"
+ },
+ "p18": {
+  "tipo": "AJUSTE",
+  "titulo": "El maná del sanador",
+  "lineas": [
+   "Esc › Modo de edición › Marcos de grupo › estilo de banda",
+   "Opciones › Marcos de banda › ☑ Barras de poder ☑ Colores de clase"
+  ],
+  "buscar": "barras de poder",
+  "fuente": "C13"
+ },
+ "p17": {
+  "tipo": "MACRO",
+  "titulo": "Se busca objetivo solo",
+  "lineas": [
+   "/cleartarget [dead][help]",
+   "/targetenemy [noexists]",
+   "/cast [harm] Descarga de Escarcha"
+  ],
+  "fuente": "C14"
+ },
+ "p16": {
+  "tipo": "AJUSTE",
+  "titulo": "Objetivo del objetivo",
+  "lineas": [
+   "Opciones › Combate › ☑ Objetivo del objetivo"
+  ],
+  "buscar": "objetivo",
+  "fuente": "C15"
+ },
+ "p15": {
+  "tipo": "MACRO",
+  "titulo": "Actitud + habilidad",
+  "lineas": [
+   "/startattack",
+   "/cast [stance:1] Abrumar; Actitud de batalla"
+  ],
+  "extra": "Pánico: /cast Actitud defensiva · /stopcasting · /equipslot 16 TU ARMA · /equipslot 17 TU ESCUDO",
+  "fuente": "C16"
+ },
+ "p14": {
+  "tipo": "AJUSTE",
+  "titulo": "Ya vienen en el juego",
+  "lineas": [
+   "Opciones › Opciones avanzadas",
+   "☑ Temporizador de golpes  ☑ Medidor de daño",
+   "Modo de edición › pequeño · solo en combate"
+  ],
+  "buscar": "temporizador / medidor",
+  "fuente": "C17"
+ },
+ "p13": {
+  "tipo": "MACRO",
+  "titulo": "Botón de emergencia",
+  "lineas": [
+   "#showtooltip",
+   "/stopcasting",
+   "/cast Miedo"
+  ],
+  "fuente": "C18"
+ },
+ "p12": {
+  "tipo": "AJUSTE",
+  "titulo": "Gestor de reutilizaciones",
+  "lineas": [
+   "Opciones › Opciones avanzadas › Gestor de reutilizaciones",
+   "Modo de edición › colócalo junto a tu personaje"
+  ],
+  "buscar": "reutilizaciones",
+  "fuente": "C19"
+ },
+ "p11": {
+  "tipo": "MACRO",
+  "titulo": "Canalización que no se corta",
+  "lineas": [
+   "/cast [nochanneling:Tortura mental] Tortura mental"
+  ],
+  "fuente": "C20"
+ },
+ "p10": {
+  "tipo": "AJUSTE",
+  "titulo": "Modelos y campo de visión",
+  "lineas": [
+   "Opciones › Gráficos › Modelos de personaje (2004 / actualizados)",
+   "Opciones › Gráficos › Campo de visión › al máximo"
+  ],
+  "buscar": "modelos / campo de visión",
+  "fuente": "C21"
+ },
+ "p09": {
+  "tipo": "MACRO",
+  "titulo": "Bengala en el ratón",
+  "lineas": [
+   "/cast [@cursor] Bengala"
+  ],
+  "fuente": "C22"
+ },
+ "p08": {
+  "tipo": "AJUSTE",
+  "titulo": "Más cámara",
+  "lineas": [
+   "Opciones › Controles › Distancia máxima de la cámara › al tope",
+   "/console cameraDistanceMaxZoomFactor 2.6"
+  ],
+  "fuente": "C23"
+ },
+ "p07": {
+  "tipo": "MACRO",
+  "titulo": "Busca al bicho por nombre",
+  "lineas": [
+   "/cleartarget",
+   "/tar NOMBRE DEL BICHO",
+   "/cleartarget [dead]",
+   "/tm [exists,nodead] !8",
+   "/ping [@target,exists,nodead] Ping",
+   "/startattack"
+  ],
+  "fuente": "C24"
+ },
+ "p06": {
+  "tipo": "AJUSTE",
+  "titulo": "Tecla de interacción",
+  "lineas": [
+   "Opciones › Controles › ☑ Tecla de interacción",
+   "Atajos de teclado › asigna una tecla (5, ` o botón del ratón)",
+   "☑ Despojar automáticamente"
+  ],
+  "buscar": "interacción",
+  "fuente": "C25"
+ },
+ "p05": {
+  "tipo": "MACRO",
+  "titulo": "Pega y cura (sacerdote)",
+  "lineas": [
+   "#showtooltip",
+   "/cast [@mouseover,help,nodead] Sanación relámpago",
+   "/cast [@target,help] Sanación relámpago",
+   "/cast [@target,harm] Punición"
+  ],
+  "extra": "Druida: Rejuvenecimiento + Fuego lunar",
+  "fuente": "C26"
+ },
+ "p04": {
+  "tipo": "AJUSTE",
+  "titulo": "Idioma preferido + Buscar grupo",
+  "lineas": [
+   "Opciones › Idioma y social › Idioma preferido › Español",
+   "Buscar grupo: publica tu papel y la mazmorra, o susurra a un grupo"
+  ],
+  "buscar": "idioma",
+  "fuente": "C27"
+ },
+ "p03": {
+  "tipo": "MACRO",
+  "titulo": "Pégale a lo del tanque",
+  "lineas": [
+   "/assist [@focus,exists,nodead]"
+  ],
+  "fuente": "C28"
+ },
+ "p02": {
+  "tipo": "AJUSTE",
+  "titulo": "Ratón, foco y autolanzamiento",
+  "lineas": [
+   "Opciones › Combate",
+   "☑ Lanzamiento sobre el ratón · ☑ Tecla de lanzamiento al foco · ☑ Autolanzamiento"
+  ],
+  "buscar": "ratón / foco",
+  "fuente": "C29"
+ },
+ "p01": {
+  "tipo": "MACRO",
+  "titulo": "EL FOCO",
+  "lineas": [
+   "/focus",
+   "—",
+   "#showtooltip",
+   "/cast [@focus,harm,nodead][] Polimorfia"
+  ],
+  "fuente": "C30"
+ }
+}

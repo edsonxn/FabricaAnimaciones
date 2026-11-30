@@ -293,3 +293,22 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
   paños del 225 al 280 y «llave de tuerca arcoluz»).
 - **Texto legible**: nada de letra negra chica sobre amarillo.
 
+## Calendario reacomodado (el usuario, 30-nov-2026) — que el canal no pase 5 días sin video
+- **Datos al 30-nov:** /6 `wow_errores_60` 7 508 vistas a 5 días (bajo la meta de 10 mil) · /7 `wow_ruta_profesiones` 5 132 en ~1 día · lo mejor de
+  Forever sigue siendo ORO (38 055) y la RUTA (35 426); búsqueda «wow forever» 3 682 en 30 días.
+- **Decisión:** «15 FARMEOS de ORO» sale el **mar 1-dic 09:00 con el enlace /6** (repesca; solo cambió la descripción: la voz dice el código
+  y no hay enlace en imagen). Martes y no miércoles: a 3 días del 4-dic, no a 2 (lección RUTA → errores 60). El **vie 4-dic /8 = video NUEVO**.
+- Los 5 videos viejos que salen «públicos» con 3-8 vistas (pistas, clases ocultas, layering, 10 cambios, murlocs) son **solo para miembros**
+  a propósito (el usuario, 30-nov): no tocarlos.
+
+
+## FÓRMULA VIGENTE (30-nov-2026) — video del vie 4-dic (/8): «30 AJUSTES y MACROS que DEBES poner en WoW Forever» (`wow_ajustes_macros`)
+- **Lo nuestro (métricas 30 d, hoy):** lo ÚTIL para quien ya juega manda: ORO 38 055 · RUTA 35 426 · errores 30-60 28 119 · errores 19 109 ·
+  experiencia 17 086 · secretos 13 089 · errores al 60 7 508 (empaque repetido) · add-ons 3 520 (flojo: paréntesis y 9 resubidas). % visto 39-46 %.
+  Tráfico: suscriptores 154 mil, búsqueda 60 mil («wow forever» 3 682), sugeridos 31 mil.
+- **Fuera (español, 25-nov):** interfaz/add-ons ×6,8 (la categoría más fuerte); ajustes en cortos ×117-138 (SrHype, Mike Mickey);
+  Kunen BINDEOS ×5,5 y macros dentro de guías de clase ×6,8-10,8; DonPipeloTV interfaz ×8,6; xenulias configuración 93 mil.
+- **Decisión (Claude, con OK del usuario para producir):** AJUSTES del juego + MACROS (sin add-ons). Una variable sobre «20 ADD-ONS»:
+  el tema. Le sirve a todos los niveles, no compite con ORO (1-dic) y el coaching encaja («un coach revisa tus barras y tu rotación»).
+  Alternativas descartadas: guía de clase (reservada para el 16-dic, reworks) · montura al 40 (se pisa con ORO).
+- **A vigilar a los 7 días (11-dic):** si supera la mediana ×2 con CTR ≥ 7 %, «ajustes/configuración» entra en la rotación (macros por clase como serie).

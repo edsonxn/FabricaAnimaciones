@@ -1,0 +1,1033 @@
+{
+ "_nota": "FASE 1 del subagente A (30-nov-2026): fuentes de YouTube MIRADAS y VETADAS por escena del guion → _candidatos.json",
+ "sin_buen_candidato": {
+  "p09": "Bengala: ningún clip limpio de la Bengala del cazador en Forever (búsquedas 'flare' devuelven Classic/SoD). → Flow (cazador lanza Bengala, círculo de luz en el suelo) o pantallazo del círculo de suelo + ficha.",
+  "p26": "Alt sobre la ranura: solo Kunen (cámara, rótulo y reloj encima). → recorte fuerte del panel o captura/Flow del panel del personaje con la columna de guantes al lado.",
+  "p04": "Idioma preferido: solo Bellular 803-811 (8 s antes de su logo) y Kunen con rótulo; Buscar grupo sí hay limpio.",
+  "p11": "Tortura mental: sombras en mazmorra solo con cámara (DannyGaminGnC, Toleduck) — recortar; ninguno limpio y en primer plano.",
+  "p13": "Miedo del brujo en primer plano: solo NorgannonHH (explicado) y Xaryu (enemigo); brujo limpio sin el Miedo a la vista."
+ },
+ "reciclar_evitar": {
+  "GMal7M01l84": [
+   300
+  ],
+  "UZ7tLg_H-6c": [
+   300,
+   600,
+   1500
+  ],
+  "CSv7bEPMW0U": [
+   300
+  ],
+  "sdAXLJUlags": "muy usado en errores_60/ruta_forever",
+  "dlGeYLM0RI8": "muy usado en 4 videos"
+ },
+ "idioma": "Cliente en español: DonPipeloTV (es-MX), NorgannonHH, Twinz3n, xenulias, SemperWoW, Phobyac, Kunen (es-ES). Lo demás en inglés con el menú legible.",
+ "intro": [
+  {
+   "url": "https://www.youtube.com/watch?v=4cr64M6vhis",
+   "desde": 0.0,
+   "que_se_ve": "enano guerrero pega en la nieve y suena el error de recurso (clip de 10 s, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=exAWw1pc9uA",
+   "desde": 380.0,
+   "que_se_ve": "mazmorra Ciudad de Dalaran desde el sanador: pelea con marcos de grupo y barras de maná (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ikc0w2K6x98",
+   "desde": 621.0,
+   "que_se_ve": "tanque jala un grupo en Dalaran, números de daño (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wT5_HHreR-s",
+   "desde": 140.0,
+   "que_se_ve": "Xaryu: la oveja de la X se está acabando y la vuelve a poner (marco de foco arriba-izq)",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "reglas": [
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 548.0,
+   "que_se_ve": "Opciones con el BUSCADOR arriba a la derecha y «camera» escrito, resultados filtrados (zoom, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 541.0,
+   "que_se_ve": "Menú del juego (Esc) con el botón «Macros» (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o-0L2pwrZXg",
+   "desde": 17.0,
+   "que_se_ve": "ventana de macros grande: nombre, ícono, texto de la macro y botón Guardar (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8dP_JQsc7F8",
+   "desde": 668.0,
+   "que_se_ve": "Twinz3n (cliente en español): menú de Opciones abierto mientras explica macros y bindeos",
+   "recorte": [
+    0.22,
+    0,
+    0,
+    0.22
+   ]
+  }
+ ],
+ "p30": [
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 262.0,
+   "que_se_ve": "DonPipeloTV, cliente es-MX: Opciones › Audio abierto (Sonidos de error)",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 795.0,
+   "que_se_ve": "Bellular: Audio con «Error Speech» resaltado",
+   "recorte": [
+    0.13,
+    0,
+    0,
+    0.13
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4vVYWQksJIM",
+   "desde": 263.0,
+   "que_se_ve": "buscador de Opciones con «error speech» escrito y la casilla (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HK7wA6t3Y9M",
+   "desde": 226.0,
+   "que_se_ve": "buscador de Opciones con «error», resultados de audio (limpio, oscuro)"
+  }
+ ],
+ "p29": [
+  {
+   "url": "https://www.youtube.com/watch?v=4OgI99NbzQU",
+   "desde": 200.0,
+   "que_se_ve": "cazador con Disparo automático en combate, barra del temporizador (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vVC5Uj_HErA",
+   "desde": 40.0,
+   "que_se_ve": "cazador de noche con macros de disparo en la barra (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yEed_40hISE",
+   "desde": 395.0,
+   "que_se_ve": "NorgannonHH (español): macro #showtooltip Disparar / /cast !Disparar en la ventana",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7IrwKGe1aW8",
+   "desde": 20.0,
+   "que_se_ve": "Zikorik: libro de hechizos, saca la varita y la pone en la barra",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p28": [
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 236.0,
+   "que_se_ve": "DPT es-MX: Interfaz › Texto de estado con el desplegable abierto",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 156.0,
+   "que_se_ve": "Bellular: Interface › Status Text desplegable Numeric/Percentage/Both"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 138.0,
+   "que_se_ve": "zoom a «Show Numbers for Cooldowns» marcada en Barras de acción (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 330.0,
+   "que_se_ve": "DPT es-MX: Barras de acción › mostrar números para tiempos de reutilización",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p27": [
+  {
+   "url": "https://www.youtube.com/watch?v=yEed_40hISE",
+   "desde": 340.0,
+   "que_se_ve": "NorgannonHH: macro de pociones (sanación / superior) en la ventana de macros",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Qp524ZkqGEQ",
+   "desde": 718.0,
+   "que_se_ve": "sacerdote en el Templo Sumergido usa una poción en plena pelea (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iQz1-lwn3LU",
+   "desde": 236.0,
+   "que_se_ve": "sacerdote en Profundidades de Roca Negra busca la poción de maná (limpio)"
+  }
+ ],
+ "p26": [
+  {
+   "url": "https://www.youtube.com/watch?v=0gYPk_wFPzk",
+   "desde": 594.0,
+   "que_se_ve": "Kunen (es-ES): panel del personaje, Alt sobre la ranura de guantes y los que trae en las bolsas — cámara abajo-izq, rótulo «ALT sobre una pieza» y reloj arriba: solo con recorte fuerte",
+   "recorte": [
+    0.0,
+    0.14,
+    0.45,
+    0.31
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 597.0,
+   "que_se_ve": "(apoyo) panel de personaje/ventana lateral abierta junto al mundo (Bellular)",
+   "recorte": [
+    0.13,
+    0,
+    0,
+    0.13
+   ]
+  }
+ ],
+ "p25": [
+  {
+   "url": "https://www.youtube.com/watch?v=xr_fq5GVL64",
+   "desde": 36.0,
+   "que_se_ve": "rueda de pings sobre la nieve: En camino / Atacar / Ayuda / Advertencia (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dKBOQq0_3xc",
+   "desde": 90.0,
+   "que_se_ve": "pings y marcadores de mundo sobre el suelo (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JGQGlzldnqc",
+   "desde": 48.0,
+   "que_se_ve": "SemperWoW (español): rueda de pings en Los Baldíos con grupo",
+   "recorte": [
+    0,
+    0,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 395.0,
+   "que_se_ve": "DPT es-MX: sistema de marcas / rueda de gestos en el camino",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p24": [
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 125.0,
+   "que_se_ve": "zoom al menú Barras de acción: Action Bar 2…8 con sus casillas (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=tgBfA2lEPtk",
+   "desde": 22.0,
+   "que_se_ve": "Opciones › Barras de acción y luego Modo de edición con las barras nuevas (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cVJ46Q4fmlw",
+   "desde": 20.0,
+   "que_se_ve": "Opciones › Barras de acción marcando 2, 3, 4… (cámara chica abajo-izq)",
+   "recorte": [
+    0.11,
+    0,
+    0,
+    0.11
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 300.0,
+   "que_se_ve": "DPT es-MX: barras de acción en español",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p23": [
+  {
+   "url": "https://www.youtube.com/watch?v=se_v8UVue5U",
+   "desde": 150.0,
+   "que_se_ve": "Cynara: guerrero en combate se pone la venda; macro abierta a la izquierda (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=10aS7-ogFbw",
+   "desde": 1595.0,
+   "que_se_ve": "pícaro: Gubia y se venda en medio de la pelea (Zikorik, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=EAzfsdolhl8",
+   "desde": 420.0,
+   "que_se_ve": "primeros auxilios: cazador con mascota curándose en la costa",
+   "recorte": [
+    0,
+    0,
+    0.0,
+    0.2
+   ]
+  }
+ ],
+ "p22": [
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 182.0,
+   "que_se_ve": "DPT es-MX: Controles › Estilo de seguimiento de cámara › Nunca ajustar",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 105.0,
+   "que_se_ve": "Bellular: «Camera Following Style» con el texto de ayuda de cada opción",
+   "recorte": [
+    0.13,
+    0,
+    0,
+    0.13
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HK7wA6t3Y9M",
+   "desde": 296.0,
+   "que_se_ve": "Opciones › Cámara, desplegable de seguimiento (limpio, oscuro)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0gYPk_wFPzk",
+   "desde": 160.0,
+   "que_se_ve": "Kunen: Options › Controls › Camera Following Style › Never Adjust (rótulo arriba)",
+   "recorte": [
+    0.25,
+    0.12,
+    0,
+    0.13
+   ]
+  }
+ ],
+ "p21": [
+  {
+   "url": "https://www.youtube.com/watch?v=vVC5Uj_HErA",
+   "desde": 330.0,
+   "que_se_ve": "ventana de macros del cazador: curar / revivir / llamar mascota en una (limpio, bosque de noche)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=UnjFIH7g8eA",
+   "desde": 100.0,
+   "que_se_ve": "cazador con su mascota en la nieve, peleando (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0F-A0iYEfMg",
+   "desde": 3511.0,
+   "que_se_ve": "cazador de bestias con su mascota en la pradera (limpio)"
+  }
+ ],
+ "p20": [
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 612.0,
+   "que_se_ve": "DPT es-MX: Placas de nombre › Apilar placas",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 666.0,
+   "que_se_ve": "DPT es-MX: Placas de nombre › aviso de amenaza y color de clase",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 334.0,
+   "que_se_ve": "zoom: Aggro Display › Flash, Nameplate Class Color (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 700.0,
+   "que_se_ve": "Bellular: menú Nameplates con el desplegable de color",
+   "recorte": [
+    0.13,
+    0,
+    0,
+    0.13
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D0a3Dv0rRjo",
+   "desde": 22.0,
+   "que_se_ve": "medidor de amenaza integrado sobre la placa del bicho en Los Baldíos (limpio entre rótulos)"
+  }
+ ],
+ "p19": [
+  {
+   "url": "https://www.youtube.com/watch?v=8dP_JQsc7F8",
+   "desde": 450.0,
+   "que_se_ve": "Twinz3n (español): escribe /castsequence en la macro y la prueba",
+   "recorte": [
+    0.22,
+    0,
+    0,
+    0.22
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OdgmkcWTLzc",
+   "desde": 490.0,
+   "que_se_ve": "mago lanza Nova de Escarcha en la granja (cámara abajo-der)",
+   "recorte": [
+    0,
+    0,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wT5_HHreR-s",
+   "desde": 535.0,
+   "que_se_ve": "Xaryu: Nova de Escarcha y Cono de frío en pelea",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p18": [
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 55.0,
+   "que_se_ve": "zoom: Party Frames › «Use Raid Style Party Frames» (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 66.0,
+   "que_se_ve": "zoom: Raid frames › Display Power Bars / Class Colors (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 225.0,
+   "que_se_ve": "Bellular: Modo de edición con los marcos de grupo estilo banda"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=exAWw1pc9uA",
+   "desde": 1030.0,
+   "que_se_ve": "gameplay: marcos de grupo estilo banda con las barras de maná, en Dalaran (limpio)"
+  }
+ ],
+ "p17": [
+  {
+   "url": "https://www.youtube.com/watch?v=BHJRxcZ1L6s",
+   "desde": 60.0,
+   "que_se_ve": "macro de seleccionar al enemigo y pegar: ventana a la izquierda, combate (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o-0L2pwrZXg",
+   "desde": 30.0,
+   "que_se_ve": "selecciona el bicho más cercano y empieza a pegar (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VuUKBulAdNA",
+   "desde": 270.0,
+   "que_se_ve": "macro /targetenemy explicada en español, campamento de bichos",
+   "recorte": [
+    0.16,
+    0,
+    0,
+    0.16
+   ]
+  }
+ ],
+ "p16": [
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 364.0,
+   "que_se_ve": "Bellular: Combat › «Target of Target» marcada",
+   "recorte": [
+    0.13,
+    0,
+    0,
+    0.13
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 88.0,
+   "que_se_ve": "Opciones › Combate con la casilla de Objetivo del objetivo (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=xUK7MjlLgMk",
+   "desde": 99.0,
+   "que_se_ve": "Opciones › Combate › Target of Target (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ikc0w2K6x98",
+   "desde": 640.0,
+   "que_se_ve": "tanque en Dalaran: marco del objetivo y su objetivo durante la pelea (limpio)"
+  }
+ ],
+ "p15": [
+  {
+   "url": "https://www.youtube.com/watch?v=se_v8UVue5U",
+   "desde": 96.0,
+   "que_se_ve": "Cynara: macro que te pone en Actitud defensiva con arma y escudo, en combate (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n1Rb_8Y7XLE",
+   "desde": 35.0,
+   "que_se_ve": "macro que cambia a Actitud de batalla y pega (Fairbanks; avatar abajo-izq)",
+   "recorte": [
+    0.11,
+    0,
+    0,
+    0.11
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1kFSo7PcciQ",
+   "desde": 366.0,
+   "que_se_ve": "Phobyac (español): guerrero peleando con sus macros de actitud",
+   "recorte": [
+    0.14,
+    0,
+    0,
+    0.14
+   ]
+  }
+ ],
+ "p14": [
+  {
+   "url": "https://www.youtube.com/watch?v=0joMKJiOYfc",
+   "desde": 5.0,
+   "que_se_ve": "Opciones avanzadas › activar el temporizador de golpes y colocarlo en Modo de edición (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=carXAtO3pVI",
+   "desde": 5.0,
+   "que_se_ve": "Opciones avanzadas › activar el medidor de daño, luego Modo de edición (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 380.0,
+   "que_se_ve": "zoom: ventana del medidor de daño con su menú Damage Done / DPS / Healing (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 640.0,
+   "que_se_ve": "Bellular: barra del temporizador de golpes en combate"
+  }
+ ],
+ "p13": [
+  {
+   "url": "https://www.youtube.com/watch?v=yEed_40hISE",
+   "desde": 58.0,
+   "que_se_ve": "NorgannonHH: /stopcasting + Miedo en la tecla F, explicado en español",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dbPoGOcNTQg",
+   "desde": 5371.0,
+   "que_se_ve": "brujo peleando con su abisario en Los Baldíos (logo abajo-izq)",
+   "recorte": [
+    0.23,
+    0,
+    0,
+    0.23
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wT5_HHreR-s",
+   "desde": 617.0,
+   "que_se_ve": "Xaryu: un brujo enemigo lanza Miedo en la escolta",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p12": [
+  {
+   "url": "https://www.youtube.com/watch?v=js-5FrAx1g0",
+   "desde": 225.0,
+   "que_se_ve": "zoom al gestor de reutilizaciones con Inmolar y los DoTs del brujo contando (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=irtAokEkNu0",
+   "desde": 6.0,
+   "que_se_ve": "Opciones avanzadas › activar el gestor; luego los íconos junto al personaje (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 597.0,
+   "que_se_ve": "Bellular: Cooldown Settings (elegir qué habilidades se muestran)",
+   "recorte": [
+    0.13,
+    0,
+    0,
+    0.13
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 460.0,
+   "que_se_ve": "DPT es-MX: administrador de habilidades en el camino",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p11": [
+  {
+   "url": "https://www.youtube.com/watch?v=HebWxv-o1Vw",
+   "desde": 290.0,
+   "que_se_ve": "sacerdote de las sombras en la Catedral Escarlata, canalizando sobre el bicho",
+   "recorte": [
+    0.21,
+    0,
+    0,
+    0.21
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NpFWInbwbnU",
+   "desde": 961.0,
+   "que_se_ve": "sacerdote de las sombras nivel 40 en mazmorra, números de daño (cámara chica)",
+   "recorte": [
+    0.18,
+    0,
+    0,
+    0.18
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yEed_40hISE",
+   "desde": 420.0,
+   "que_se_ve": "NorgannonHH: macro [nochanneling] para no cortar la canalización",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=pACDyOEWAJk",
+   "desde": 81.0,
+   "que_se_ve": "sacerdote de las sombras subiendo en Los Baldíos (limpio)"
+  }
+ ],
+ "p10": [
+  {
+   "url": "https://www.youtube.com/watch?v=Wo4bqFE5s2A",
+   "desde": 54.0,
+   "que_se_ve": "lado a lado: el mismo gnomo con el modelo de 2004 y el actualizado (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AjdE8b3oX78",
+   "desde": 19.0,
+   "que_se_ve": "selección de personaje alternando STANDARD / HIGH DEF (rótulo del creador)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hLvKcw_ZTMA",
+   "desde": 245.0,
+   "que_se_ve": "xenulias (español): Gráficos › Modelos de personaje",
+   "recorte": [
+    0.2,
+    0,
+    0,
+    0.2
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HK7wA6t3Y9M",
+   "desde": 330.0,
+   "que_se_ve": "campo de visión al máximo en Opciones (limpio, oscuro)"
+  }
+ ],
+ "p09": [
+  {
+   "url": "https://www.youtube.com/watch?v=10aS7-ogFbw",
+   "desde": 1880.0,
+   "que_se_ve": "SOLO LA MECÁNICA: macro /cast [@cursor] Distracción del pícaro (no es Bengala) — ventana de macros"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0F-A0iYEfMg",
+   "desde": 5129.0,
+   "que_se_ve": "(apoyo) cazador en la pradera, sin Bengala a la vista (limpio)"
+  }
+ ],
+ "p08": [
+  {
+   "url": "https://www.youtube.com/watch?v=hLvKcw_ZTMA",
+   "desde": 946.0,
+   "que_se_ve": "xenulias (español): comandos de consola y la cámara se aleja (desde 962 limpio)",
+   "recorte": [
+    0.2,
+    0,
+    0,
+    0.2
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 121.0,
+   "que_se_ve": "Bellular: Max Camera Distance y la cámara lejos en el bosque"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HK7wA6t3Y9M",
+   "desde": 274.0,
+   "que_se_ve": "Opciones › Cámara › Distancia máxima (limpio)"
+  }
+ ],
+ "p07": [
+  {
+   "url": "https://www.youtube.com/watch?v=o-0L2pwrZXg",
+   "desde": 17.0,
+   "que_se_ve": "ZybakTV: la macro /tar + calavera + ping escrita, y el bicho marcado al pulsarla (48 s, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o-0L2pwrZXg",
+   "desde": 33.0,
+   "que_se_ve": "el bicho con la calavera y el ping encima tras pulsar la macro (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yEed_40hISE",
+   "desde": 265.0,
+   "que_se_ve": "NorgannonHH: macro que busca al bicho, lo marca y lo pinguea",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "p06": [
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 42.0,
+   "que_se_ve": "Bellular: tecla de interacción, el personaje habla/recoge sin clic"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nP7ZKNTAorQ",
+   "desde": 106.0,
+   "que_se_ve": "DPT es-MX: Opciones › Despojar automáticamente",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=N_VGGie-7VA",
+   "desde": 10.0,
+   "que_se_ve": "activa Despojar automáticamente en Controles y saquea en la nieve (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6oACYUixhVQ",
+   "desde": 36.0,
+   "que_se_ve": "tecla de interacción para objetos de misión (cámara abajo-izq)",
+   "recorte": [
+    0.26,
+    0,
+    0,
+    0.26
+   ]
+  }
+ ],
+ "p05": [
+  {
+   "url": "https://www.youtube.com/watch?v=iQz1-lwn3LU",
+   "desde": 300.0,
+   "que_se_ve": "sacerdote cura con Sanación relámpago y escudo en Roca Negra (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Qp524ZkqGEQ",
+   "desde": 350.0,
+   "que_se_ve": "sacerdote disciplina cura y pega en el Templo Sumergido (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0IpbxY9cV9A",
+   "desde": 456.0,
+   "que_se_ve": "sacerdote cura y castiga en la Excavación de los Humedales (limpio)"
+  }
+ ],
+ "p04": [
+  {
+   "url": "https://www.youtube.com/watch?v=D9jottfrJVE",
+   "desde": 200.0,
+   "que_se_ve": "ventana «Buscar grupo» con la lista de mazmorras (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=t13nQA8UDzs",
+   "desde": 65.0,
+   "que_se_ve": "Buscar grupo abierto en la ciudad, grupos publicados (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 803.0,
+   "que_se_ve": "Bellular: Languages and Social › Preferred Online Language (≤ 8 s: a los 812 sale su logo)",
+   "recorte": [
+    0.13,
+    0,
+    0,
+    0.13
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0gYPk_wFPzk",
+   "desde": 20.0,
+   "que_se_ve": "Kunen: menú, rótulo «Pon el juego en español» (cámara + rótulo: recorte fuerte)",
+   "recorte": [
+    0.25,
+    0.14,
+    0,
+    0.13
+   ]
+  }
+ ],
+ "p03": [
+  {
+   "url": "https://www.youtube.com/watch?v=yEed_40hISE",
+   "desde": 225.0,
+   "que_se_ve": "NorgannonHH: pone al tanque de foco y /assist a su objetivo",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ikc0w2K6x98",
+   "desde": 621.0,
+   "que_se_ve": "vista del tanque en Dalaran con el grupo pegando a su objetivo (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3ZCuNEbPdUY",
+   "desde": 1336.0,
+   "que_se_ve": "grupo en el Castillo de Colmillo Oscuro pegándole al mismo bicho (limpio)"
+  }
+ ],
+ "p02": [
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 420.0,
+   "que_se_ve": "Bellular: menú Combat (mouseover / autolanzamiento) sobre la ciudad"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D7LQdqi8JEU",
+   "desde": 470.0,
+   "que_se_ve": "Bellular: «Focus Cast Key» con su desplegable"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ZXl5zHUQalk",
+   "desde": 24.0,
+   "que_se_ve": "Opciones › Combate (lanzamiento sobre el ratón, autolanzamiento) (limpio)"
+  }
+ ],
+ "p01": [
+  {
+   "url": "https://www.youtube.com/watch?v=wT5_HHreR-s",
+   "desde": 118.0,
+   "que_se_ve": "Xaryu: oveja a la X por el foco mientras pega a la calavera; marco de foco arriba",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wT5_HHreR-s",
+   "desde": 62.0,
+   "que_se_ve": "Xaryu: clic derecho › Poner foco y la macro /focus",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yEed_40hISE",
+   "desde": 226.0,
+   "que_se_ve": "NorgannonHH: marco de foco junto al de objetivo",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wT5_HHreR-s",
+   "desde": 297.0,
+   "que_se_ve": "Xaryu: escolta con foco puesto en el sacerdote enemigo (evitar el ícono ▶ del 310)",
+   "recorte": [
+    0.25,
+    0,
+    0,
+    0.25
+   ]
+  }
+ ],
+ "overgear": [],
+ "burla0": [
+  {
+   "url": "https://www.youtube.com/watch?v=jwfy0H72Fv0",
+   "desde": 4159.0,
+   "que_se_ve": "Loopy Longplays: cazador elfo de la noche en Teldrassil, paseo (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wc47Kzmj-p0",
+   "desde": 10005.0,
+   "que_se_ve": "pícaro humano por el camino de Elwynn (limpio)"
+  }
+ ],
+ "gracias1": [
+  {
+   "url": "https://www.youtube.com/watch?v=0F-A0iYEfMg",
+   "desde": 5937.0,
+   "que_se_ve": "pradera con ciudad al fondo, cazador montado (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8QIsTMwj1hs",
+   "desde": 1300.0,
+   "que_se_ve": "brujo trol en Durotar entre otros jugadores (limpio)"
+  }
+ ],
+ "burla1": [
+  {
+   "url": "https://www.youtube.com/watch?v=Ka5ryVOt9yc",
+   "desde": 715.0,
+   "que_se_ve": "grupo en las Ruinas de Lordaeron (limpio, oscuro)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sjqfqxelxaY",
+   "desde": 20533.0,
+   "que_se_ve": "pícaro trol en el bosque (limpio)"
+  }
+ ],
+ "gracias2": [
+  {
+   "url": "https://www.youtube.com/watch?v=jwfy0H72Fv0",
+   "desde": 22761.0,
+   "que_se_ve": "cazador en la ciudad (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GiWYM0uZpSg",
+   "desde": 3915.0,
+   "que_se_ve": "cazador por la pradera (limpio)"
+  }
+ ],
+ "burla2": [
+  {
+   "url": "https://www.youtube.com/watch?v=hLvKcw_ZTMA",
+   "desde": 962.0,
+   "que_se_ve": "cámara muy alejada en la selva: ves todo alrededor (limpio desde aquí)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dbPoGOcNTQg",
+   "desde": 9960.0,
+   "que_se_ve": "brujo en un pueblo de la Horda (logo abajo-izq)",
+   "recorte": [
+    0.23,
+    0,
+    0,
+    0.23
+   ]
+  }
+ ],
+ "cierre": [
+  {
+   "url": "https://www.youtube.com/watch?v=3ZCuNEbPdUY",
+   "desde": 1977.0,
+   "que_se_ve": "grupo cerrando el Castillo de Colmillo Oscuro (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=exAWw1pc9uA",
+   "desde": 1679.0,
+   "que_se_ve": "grupo en Dalaran tras la pelea (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GMal7M01l84",
+   "desde": 2191.0,
+   "que_se_ve": "Monasterio Escarlata, grupo peleando (limpio; NO el tramo 300 usado en ruta_forever)"
+  }
+ ]
+}

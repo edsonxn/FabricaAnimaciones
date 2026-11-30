@@ -1,0 +1,374 @@
+{
+ "ico_brujo": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_warlock.jpg",
+  "identidad": "ícono de clase BRUJO",
+  "icono": "classicon_warlock",
+  "escena": "p29 p12 p02 p01",
+  "pegatina": "320x320"
+ },
+ "ico_calavera": {
+  "tipo": "marca",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:UI-RaidTargetingIcons.png",
+  "url": "https://warcraft.wiki.gg/images/UI-RaidTargetingIcons.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:UI-RaidTargetingIcons.png",
+  "identidad": "marca de banda CALAVERA (Target marker 8): celda inferior derecha de la hoja oficial UI-RaidTargetingIcons (fila de abajo: luna, cuadrado, cruz, calavera); la macro la pone con «/tm … !8»",
+  "usado_en": [
+   "Instance grouping guide",
+   "Target marker"
+  ],
+  "subido": "Curse1 2023-10-05T13:44:14Z",
+  "escena": "p07 p01",
+  "original": "256x128",
+  "recorte": [
+   192,
+   64,
+   256,
+   128
+  ],
+  "pegatina": "315x320",
+  "autor": "Blizzard Entertainment (arte del juego / logo oficial)"
+ },
+ "ico_cazador": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_hunter.jpg",
+  "identidad": "ícono de clase CAZADOR",
+  "icono": "classicon_hunter",
+  "escena": "p29 p21 p14 p09 p01",
+  "pegatina": "320x320"
+ },
+ "ico_chaman": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_shaman.jpg",
+  "identidad": "ícono de clase CHAMÁN",
+  "icono": "classicon_shaman",
+  "escena": "p05",
+  "pegatina": "320x320"
+ },
+ "ico_druida": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_druid.jpg",
+  "identidad": "ícono de clase DRUIDA",
+  "icono": "classicon_druid",
+  "escena": "p05",
+  "pegatina": "320x320"
+ },
+ "ico_guerrero": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_warrior.jpg",
+  "identidad": "ícono de clase GUERRERO",
+  "icono": "classicon_warrior",
+  "escena": "p28 p23 p15 p14",
+  "pegatina": "320x320"
+ },
+ "ico_mago": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_mage.jpg",
+  "identidad": "ícono de clase MAGO",
+  "icono": "classicon_mage",
+  "escena": "p29 p19 p17 p13",
+  "pegatina": "320x320"
+ },
+ "ico_paladin": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_paladin.jpg",
+  "identidad": "ícono de clase PALADÍN",
+  "icono": "classicon_paladin",
+  "escena": "p05",
+  "pegatina": "320x320"
+ },
+ "ico_picaro": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_rogue.jpg",
+  "identidad": "ícono de clase PÍCARO",
+  "icono": "classicon_rogue",
+  "escena": "p23",
+  "pegatina": "320x320"
+ },
+ "ico_sacerdote": {
+  "tipo": "clase",
+  "fuente": "Wowhead (ícono oficial de clase por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/classicon_priest.jpg",
+  "identidad": "ícono de clase SACERDOTE",
+  "icono": "classicon_priest",
+  "escena": "p29 p11 p05",
+  "pegatina": "320x320"
+ },
+ "logo_wow_forever": {
+  "tipo": "logo",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:WoW Forever Logo.png",
+  "url": "https://warcraft.wiki.gg/images/WoW_Forever_Logo.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:WoW_Forever_Logo.png",
+  "identidad": "logo oficial «World of Warcraft Forever» (archivo WoW Forever Logo.png, subido el 12-sep-2026 y usado en las páginas de Forever de la wiki)",
+  "usado_en": [
+   "Elixir of Spirit",
+   "Deathstalker Agent",
+   "Warcraft Wiki",
+   "Nimble Buckler",
+   "Soul of Tanaris",
+   "Rank 14",
+   "Sulhasa",
+   "Geosculptor Yip",
+   "Obsidian Bauble",
+   "Plainsrunning",
+   "Holy Strike",
+   "Logo"
+  ],
+  "subido": "Surafbrov 2026-09-12T20:43:46Z",
+  "escena": "intro cierre",
+  "original": "4550x3850",
+  "recorte": null,
+  "pegatina": "900x733",
+  "autor": "Blizzard Entertainment (arte del juego / logo oficial)"
+ },
+ "o_abrumar": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_meleedamage.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=7384",
+  "identidad": "spell 7384: Overpower / es-MX «Abrumar» — Abrumar",
+  "icono": "ability_meleedamage",
+  "escena": "p15",
+  "pegatina": "320x320"
+ },
+ "o_actitud_batalla": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_warrior_offensivestance.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=2457",
+  "identidad": "spell 2457: Battle Stance / es-MX «Actitud de batalla» — Actitud de batalla",
+  "icono": "ability_warrior_offensivestance",
+  "escena": "p15",
+  "pegatina": "320x320"
+ },
+ "o_actitud_defensiva": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_warrior_defensivestance.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=71",
+  "identidad": "spell 71: Defensive Stance / es-MX «Actitud defensiva» — Actitud defensiva",
+  "icono": "ability_warrior_defensivestance",
+  "escena": "p15",
+  "pegatina": "320x320"
+ },
+ "o_aliviar_mascota": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_hunter_mendpet.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=136",
+  "identidad": "spell 136: Mend Pet / es-MX «Aliviar mascota» — Aliviar mascota",
+  "icono": "ability_hunter_mendpet",
+  "escena": "p21",
+  "pegatina": "320x320"
+ },
+ "o_bengala": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_fire_flare.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=1543",
+  "identidad": "spell 1543: Flare / es-MX «Bengala» — Bengala",
+  "icono": "spell_fire_flare",
+  "escena": "p09",
+  "pegatina": "320x320"
+ },
+ "o_contrahechizo": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_frost_iceshock.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=2139",
+  "identidad": "spell 2139: Counterspell / es-MX «Contrahechizo» — Contrahechizo",
+  "icono": "spell_frost_iceshock",
+  "escena": "p13",
+  "pegatina": "320x320"
+ },
+ "o_descarga_escarcha": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_frost_frostbolt02.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=116",
+  "identidad": "spell 116: Frostbolt / es-MX «Descarga de Escarcha» — Descarga de Escarcha",
+  "icono": "spell_frost_frostbolt02",
+  "escena": "p19 p17",
+  "pegatina": "320x320"
+ },
+ "o_descarga_sombras": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_shadow_shadowbolt.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=686",
+  "identidad": "spell 686: Shadow Bolt / es-MX «Descarga de las Sombras» — Descarga de las Sombras (la voz: «estás a media Descarga de las Sombras»)",
+  "icono": "spell_shadow_shadowbolt",
+  "escena": "p13",
+  "pegatina": "320x320"
+ },
+ "o_disparar": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_shootwand.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=5019",
+  "identidad": "spell 5019: Shoot / es-MX «Disparar» — Disparar",
+  "icono": "ability_shootwand",
+  "escena": "p29",
+  "pegatina": "320x320"
+ },
+ "o_disparo_automatico": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_whirlwind.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=75",
+  "identidad": "spell 75: Auto Shot / es-MX «Disparo automático» — Disparo automático",
+  "icono": "ability_whirlwind",
+  "escena": "p29",
+  "pegatina": "320x320"
+ },
+ "o_fuego_lunar": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_nature_starfall.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=8921",
+  "identidad": "spell 8921: Moonfire / es-MX «Fuego lunar» — Fuego lunar",
+  "icono": "spell_nature_starfall",
+  "escena": "p05",
+  "pegatina": "320x320"
+ },
+ "o_llamar_mascota": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_hunter_beastcall.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=883",
+  "identidad": "spell 883: Call Pet / es-MX «Llamar a mascota» — Llamar a mascota",
+  "icono": "ability_hunter_beastcall",
+  "escena": "p21",
+  "pegatina": "320x320"
+ },
+ "o_miedo": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_shadow_possession.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=5782",
+  "identidad": "spell 5782: Fear / es-MX «Miedo» — Miedo",
+  "icono": "spell_shadow_possession",
+  "escena": "p13 p01",
+  "pegatina": "320x320"
+ },
+ "o_nova_escarcha": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_frost_frostnova.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=122",
+  "identidad": "spell 122: Frost Nova / es-MX «Nova de Escarcha» — Nova de Escarcha",
+  "icono": "spell_frost_frostnova",
+  "escena": "p19 p13",
+  "pegatina": "320x320"
+ },
+ "o_pocion_sanacion": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_51.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=929",
+  "identidad": "item 929: Healing Potion / es-MX «Poción de sanación» — Poción de sanación",
+  "icono": "inv_potion_51",
+  "escena": "p27",
+  "pegatina": "320x320"
+ },
+ "o_pocion_sanacion_superior": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_52.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=1710",
+  "identidad": "item 1710: Greater Healing Potion / es-MX «Poción de sanación superior» — Poción de sanación superior",
+  "icono": "inv_potion_52",
+  "escena": "p27",
+  "pegatina": "320x320"
+ },
+ "o_polimorfia": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_nature_polymorph.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=118",
+  "identidad": "spell 118: Polymorph / es-MX «Polimorfia» — Polimorfia (la «oveja»)",
+  "icono": "spell_nature_polymorph",
+  "escena": "p01 intro",
+  "pegatina": "320x320"
+ },
+ "o_punicion": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_holy_holysmite.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=585",
+  "identidad": "spell 585: Smite / es-MX «Punición» — Punición",
+  "icono": "spell_holy_holysmite",
+  "escena": "p05",
+  "pegatina": "320x320"
+ },
+ "o_rejuvenecimiento": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_nature_rejuvenation.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=774",
+  "identidad": "spell 774: Rejuvenation / es-MX «Rejuvenecimiento» — Rejuvenecimiento",
+  "icono": "spell_nature_rejuvenation",
+  "escena": "p05",
+  "pegatina": "320x320"
+ },
+ "o_revivir_mascota": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/ability_hunter_beastsoothe.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=982",
+  "identidad": "spell 982: Revive Pet / es-MX «Revivir mascota» — Revivir mascota",
+  "icono": "ability_hunter_beastsoothe",
+  "escena": "p21",
+  "pegatina": "320x320"
+ },
+ "o_sanacion_relampago": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_holy_flashheal.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=2061",
+  "identidad": "spell 2061: Flash Heal / es-MX «Sanación relámpago» — Sanación relámpago",
+  "icono": "spell_holy_flashheal",
+  "escena": "p05",
+  "pegatina": "320x320"
+ },
+ "o_tortura_mental": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_shadow_siphonmana.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=15407",
+  "identidad": "spell 15407: Mind Flay / es-MX «Tortura mental» — Tortura mental",
+  "icono": "spell_shadow_siphonmana",
+  "escena": "p11",
+  "pegatina": "320x320"
+ },
+ "o_trampa_congelante": {
+  "tipo": "hechizo",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/spell_frost_chainsofice.jpg",
+  "tooltip": "https://www.wowhead.com/forever/spell=1499",
+  "identidad": "spell 1499: Freezing Trap / es-MX «Trampa congelante» — Trampa congelante",
+  "icono": "spell_frost_chainsofice",
+  "escena": "p01",
+  "pegatina": "320x320"
+ },
+ "o_venda_seda": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bandage_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=6450",
+  "identidad": "item 6450: Silk Bandage / es-MX «Venda de seda» — Venda de seda",
+  "icono": "inv_misc_bandage_01",
+  "escena": "p23",
+  "pegatina": "320x320"
+ }
+}

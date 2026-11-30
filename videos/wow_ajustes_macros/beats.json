@@ -1,0 +1,1522 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 10.371,
+  "tipo": "video",
+  "texto": "Pulsas tu mejor hechizo en una mazmorra de World of Warcraft Forever y tu personaje te contesta: no tengo suficiente maná. Lo pulsas otra vez, y otra vez lo mismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 10.371,
+  "t1": 17.816,
+  "tipo": "video",
+  "texto": "Mientras tanto, tu sanador se quedó sin maná y nadie lo vio, porque el juego esconde ese dato detrás de un ajuste que viene apagado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.816,
+  "t1": 25.717,
+  "tipo": "video",
+  "texto": "Y el bicho que te tocaba controlar rompió su oveja, porque no tenías dónde ver cuánto le quedaba. Nada de eso se arregla subiendo de nivel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.717,
+  "t1": 36.135,
+  "tipo": "video",
+  "texto": "Se arregla en el menú de opciones y en el editor de macros, y casi todo viene apagado de fábrica. Hoy van treinta ajustes y macros que debes poner en World of Warcraft Forever.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 36.135,
+  "t1": 42.361,
+  "tipo": "video",
+  "texto": "Sin instalar ningún add-on: todo viene dentro del juego. Del que menos cambia tu partida al que más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.361,
+  "t1": 50.43,
+  "tipo": "video",
+  "texto": "Y el número uno, te adelanto, es algo que el World of Warcraft original de dos mil cuatro ni siquiera tenía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.43,
+  "t1": 58.612,
+  "tipo": "video",
+  "texto": "Antes, una pregunta que nos dejó un espectador, Iván: cuál es el chat global para buscar mazmorras, porque el chat se siente vacío.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 58.612,
+  "t1": 66.596,
+  "tipo": "video",
+  "texto": "Iván, tu respuesta está en el número cuatro, y no es la que esperas. Primero, tres cosas para que todo esto te sirva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 66.596,
+  "t1": 76.256,
+  "tipo": "video",
+  "texto": "Primera: el menú de opciones tiene un buscador arriba a la derecha. Los nombres cambian un poco según tu idioma, así que si no encuentras algo, escríbelo ahí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.256,
+  "t1": 85.67,
+  "tipo": "video",
+  "texto": "Segunda: las macros se hacen en el menú, en la parte de Macros. Le das un nombre, eliges un ícono, pegas el texto y la arrastras a tu barra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.67,
+  "t1": 94.086,
+  "tipo": "video",
+  "texto": "Y si tu juego está en español, la macro lleva los nombres de los hechizos en español. Si los escribes en inglés, el botón no hace nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.086,
+  "t1": 102.129,
+  "tipo": "video",
+  "texto": "Tercera: todas estas macros son de las que Blizzard permite. Un pulsado, una acción. Nada juega por ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.129,
+  "t1": 112.93,
+  "tipo": "video",
+  "texto": "Y al final de cada puesto vas a tener su ficha: dónde está el ajuste, o el texto de la macro, listo para copiar. Todas las macros van también en la descripción.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.93,
+  "t1": 121.177,
+  "tipo": "video",
+  "texto": "Número treinta: apagar la voz que te repite no tengo suficiente maná. Cada vez que pulsas un botón sin maná, sin ira o fuera de alcance,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.177,
+  "t1": 128.039,
+  "tipo": "video",
+  "texto": "tu personaje lo dice en voz alta. En una mazmorra lo oyes cientos de veces. Un jugador lo resume así:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.039,
+  "t1": 139.172,
+  "tipo": "video",
+  "texto": "si ahora no te molesta, al nivel sesenta te va a molestar mucho más. Se apaga en Opciones, Audio, en la parte de Diálogo: le quitas la palomita a Sonidos de error.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 139.172,
+  "t1": 145.602,
+  "tipo": "video",
+  "texto": "El aviso sigue saliendo en letras rojas arriba de la pantalla. Solo se calla la voz. Cinco segundos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.602,
+  "t1": 155.43,
+  "tipo": "video",
+  "texto": "y tus oídos te lo agradecen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 155.43,
+  "t1": 163.992,
+  "tipo": "video",
+  "texto": "Número veintinueve, para sacerdotes, magos, brujos y cazadores: la varita y el disparo automático que ya no se apagan solos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.992,
+  "t1": 172.559,
+  "tipo": "video",
+  "texto": "El botón de Disparar funciona como un interruptor. Si lo pulsas dos veces, la varita se apaga, y te quedas parado mirando al bicho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.559,
+  "t1": 178.683,
+  "tipo": "video",
+  "texto": "Pasa mucho cuando spameas el botón en una mazmorra, o cuando juegas con algo de ping desde Latinoamérica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 178.683,
+  "t1": 189.991,
+  "tipo": "video",
+  "texto": "La macro lleva un signo de exclamación pegado a Disparar. Ese signo hace que el botón solo encienda la varita, y que nunca la apague. Para el cazador es lo mismo, con Disparo automático.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.991,
+  "t1": 200.388,
+  "tipo": "video",
+  "texto": "Las dos las tienes en la ficha para copiarlas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 200.388,
+  "t1": 206.388,
+  "tipo": "video",
+  "texto": "Y antes del número veintiocho, algo que ningún ajuste arregla solo: saber usar todo esto con tu personaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 206.388,
+  "t1": 214.69,
+  "tipo": "video",
+  "texto": "Para eso existe el patrocinador de hoy. Este video lo patrocina Overgear, con su coaching para World of Warcraft Forever.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.69,
+  "t1": 221.521,
+  "tipo": "video",
+  "texto": "Son sesiones individuales por horas, por voz o por texto. Y juegas tú con tu personaje todo el tiempo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 221.521,
+  "t1": 230.121,
+  "tipo": "video",
+  "texto": "Un coach mira tus talentos, tu rotación y tus propios errores, con la versión del juego que está activa hoy. Porque las guías no siempre van al día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 230.121,
+  "t1": 239.572,
+  "tipo": "video",
+  "texto": "Una rama de talentos escrita antes del último ajuste ya puede estar desfasada. Y si todavía vas camino del sesenta, también te ayudan con eso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 239.572,
+  "t1": 248.195,
+  "tipo": "video",
+  "texto": "Y para las bandas del nueve de diciembre: resistencia al fuego para la Guarida de Onyxia, consumibles, y qué equipo previo a la banda vale la pena buscar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.195,
+  "t1": 258.445,
+  "tipo": "video",
+  "texto": "En un video de ajustes y macros, esto cuenta doble: de nada sirve una barra perfecta si no sabes en qué orden pulsarla. Si reservas dos horas o más, ahorras un cinco por ciento,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.445,
+  "t1": 268.01,
+  "tipo": "video",
+  "texto": "con reembolso en cada pedido. Y lo que aprendes se queda contigo para el siguiente ajuste. El enlace está en la descripción, y hay un código para ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 268.01,
+  "t1": 275.43,
+  "tipo": "video",
+  "texto": "Usa el código CRONICAS10 y te llevas un diez por ciento de descuento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.43,
+  "t1": 282.963,
+  "tipo": "video",
+  "texto": "Número veintiocho: ver tu vida y tu maná en números, y los segundos que le faltan a cada botón. En World of Warcraft Forever,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 282.963,
+  "t1": 292.61,
+  "tipo": "video",
+  "texto": "el texto de la vida y del maná viene oculto. Solo ves la barra, y una barra llena engaña. Un jugador lo explica así: la barra dice que estás a tope,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.61,
+  "t1": 300.46,
+  "tipo": "video",
+  "texto": "pero si tu vida total es poca, dos golpes te tumban. Con el número lo ves venir. Se pone en Opciones, Interfaz,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.46,
+  "t1": 308.63,
+  "tipo": "video",
+  "texto": "Texto de estado, y eliges Ambos: el número y el porcentaje a la vez. Y la barra del enemigo también te enseña su porcentaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 308.63,
+  "t1": 319.755,
+  "tipo": "video",
+  "texto": "Si eres guerrero, sabes justo cuándo empieza a servir Ejecutar. Y en Opciones, Barras de acción, la última casilla: mostrar números para los tiempos de reutilización.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.755,
+  "t1": 330.277,
+  "tipo": "video",
+  "texto": "Cada botón te cuenta los segundos que le faltan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 330.277,
+  "t1": 335.877,
+  "tipo": "video",
+  "texto": "Y aquí va un comentario. En el video de la ruta del uno al sesenta, un espectador, Ricardo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.877,
+  "t1": 343.46,
+  "tipo": "video",
+  "texto": "nos escribió que es nuevo y que no le entendió al video. Y que si fuera más pausado y con imágenes, sería perfecto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 343.46,
+  "t1": 352.07,
+  "tipo": "video",
+  "texto": "Ricardo, hoy va más pausado: cada puesto termina con una ficha quieta en pantalla, con la ruta del menú o la macro. Y si así tampoco se entiende,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.07,
+  "t1": 362.316,
+  "tipo": "video",
+  "texto": "la culpa ya es del menú de opciones. Número veintisiete, para todas las clases: tus pociones de vida en un solo botón, de la mejor a la peor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 362.316,
+  "t1": 369.667,
+  "tipo": "video",
+  "texto": "Del treinta al cuarenta y cinco cambias de poción varias veces, y cada vez hay que buscar la nueva en la bolsa y arrastrarla a la barra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 369.667,
+  "t1": 379.108,
+  "tipo": "video",
+  "texto": "En esta macro escribes una línea por poción, con la mejor arriba. El botón usa la mejor que tengas, y cuando se acaba, pasa sola a la siguiente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.108,
+  "t1": 385.242,
+  "tipo": "video",
+  "texto": "Por ejemplo: Poción de sanación superior en la primera línea, y Poción de sanación en la segunda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.242,
+  "t1": 392.142,
+  "tipo": "video",
+  "texto": "Las pociones comparten el mismo tiempo de espera, así que cada pulsado gasta solo una. No hay forma de tomarte dos de",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 392.142,
+  "t1": 403.61,
+  "tipo": "video",
+  "texto": "golpe. Número veintiséis, y este casi nadie lo conoce.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.61,
+  "t1": 411.647,
+  "tipo": "video",
+  "texto": "Abres tu personaje y dejas pulsada la tecla Alt con el ratón encima de una ranura. Por ejemplo, encima de los guantes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 411.647,
+  "t1": 419.878,
+  "tipo": "video",
+  "texto": "Si en tus bolsas traes otros guantes, aparecen ahí mismo, al lado de la ranura. Y con Alt y clic, te los pones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 419.878,
+  "t1": 428.5,
+  "tipo": "video",
+  "texto": "Sin abrir cinco bolsas llenas de verdes buscando uno. Del treinta al cuarenta y cinco, las bolsas se llenan de piezas de las misiones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 428.5,
+  "t1": 440.405,
+  "tipo": "video",
+  "texto": "Así sabes en un segundo si traes algo mejor que lo que llevas puesto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 440.405,
+  "t1": 446.115,
+  "tipo": "video",
+  "texto": "Número veinticinco: la señal con una tecla, para avisarle a tu grupo sin escribir nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.115,
+  "t1": 456.022,
+  "tipo": "video",
+  "texto": "En World of Warcraft Forever puedes señalar un punto o un bicho, y todo tu grupo ve la señal. Se le asigna una tecla en Atajos de teclado, en la parte de marcas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.022,
+  "t1": 463.45,
+  "tipo": "video",
+  "texto": "Y si dejas pulsada la tecla, sale una rueda con cuatro avisos: en camino, atacar, ayuda y advertencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 463.45,
+  "t1": 469.95,
+  "tipo": "video",
+  "texto": "En mazmorras con desconocidos que no escriben, esto vale oro: señalas al bicho que va primero, y todos saben a cuál",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 469.95,
+  "t1": 481.75,
+  "tipo": "video",
+  "texto": "pegarle. Y gracias a quienes nos escriben. Un espectador, Daniel,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.75,
+  "t1": 489.465,
+  "tipo": "video",
+  "texto": "nos dijo que los videos están llenos de información valiosa, que el sarcasmo le termina gustando, y que se nota la dedicación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 489.465,
+  "t1": 498.965,
+  "tipo": "video",
+  "texto": "Y pidió salir en el siguiente video. Daniel, aquí estás. Y otro, Jesús, nos cuenta que casi no juega, pero que nos ve al llegar del trabajo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 498.965,
+  "t1": 507.884,
+  "tipo": "video",
+  "texto": "mientras cocina. Jesús, gracias por dejarnos entrar a tu cocina. Todos los comentarios se leen, y si este video te está sirviendo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.884,
+  "t1": 518.364,
+  "tipo": "video",
+  "texto": "suscríbete, que los mejores vienen al final. Número veinticuatro: las barras de acción, y cuarenta y ocho botones sin estirar la mano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 518.364,
+  "t1": 524.064,
+  "tipo": "video",
+  "texto": "En Opciones, Barras de acción, enciendes las barras dos, tres, cuatro y cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.064,
+  "t1": 533.17,
+  "tipo": "video",
+  "texto": "Ya tienes sitio para todo. Luego eliges doce teclas cómodas alrededor de tu mano: del uno al cuatro, la Q, la E, la R, la F,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.17,
+  "t1": 541.705,
+  "tipo": "video",
+  "texto": "la Z, la X, la C y la V. Cada una con Mayúsculas, con Control y con Alt. Doce teclas por cuatro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.705,
+  "t1": 550.422,
+  "tipo": "video",
+  "texto": "son cuarenta y ocho botones. Y un consejo de un jugador que lleva más de quince años en esto: la montura, en Mayúsculas y Espacio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.422,
+  "t1": 556.602,
+  "tipo": "video",
+  "texto": "Ojo, que World of Warcraft Forever salió con un cambio en las teclas: la A y la D ya no giran a tu personaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 556.602,
+  "t1": 568.721,
+  "tipo": "video",
+  "texto": "Ahora lo mueven de lado. Número veintitrés, sobre todo para guerreros y pícaros:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 568.721,
+  "t1": 577.995,
+  "tipo": "video",
+  "texto": "vendarte a ti mismo sin soltar al enemigo. Si usas la venda con un compañero seleccionado, la venda se va para él. Y tú te quedas sangrando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 577.995,
+  "t1": 583.421,
+  "tipo": "video",
+  "texto": "Esta macro le dice al juego que la venda es siempre para ti, tengas a quien tengas seleccionado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 583.421,
+  "t1": 590.141,
+  "tipo": "video",
+  "texto": "Del treinta al cuarenta y cinco, la que toca es la Venda de seda. Cuando cambies de venda, solo cambias el nombre en",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 590.141,
+  "t1": 602.556,
+  "tipo": "video",
+  "texto": "la macro. Número veintidós: la cámara que deja de regresarse sola detrás de ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.556,
+  "t1": 610.783,
+  "tipo": "video",
+  "texto": "Por defecto, la cámara siempre vuelve a la espalda de tu personaje. Si corres y quieres ver quién te persigue, el juego te la regresa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.783,
+  "t1": 619.661,
+  "tipo": "video",
+  "texto": "Se cambia en Opciones, Controles, Estilo de seguimiento de cámara: nunca ajustar la cámara. Así puedes correr hacia un lado mirando hacia otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.661,
+  "t1": 625.061,
+  "tipo": "video",
+  "texto": "Un jugador dice que es obligatorio, y otro, que la cámara automática se ve y se siente",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 625.061,
+  "t1": 638.114,
+  "tipo": "video",
+  "texto": "horrible. Número veintiuno, para cazadores: tu mascota, en un solo botón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 638.114,
+  "t1": 645.015,
+  "tipo": "video",
+  "texto": "Curar a tu mascota, llamarla y revivirla son tres hechizos y tres botones. Con esta macro son uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.015,
+  "t1": 654.255,
+  "tipo": "video",
+  "texto": "Si tu mascota está contigo, el botón la cura con Aliviar mascota. Y si no está, la llama. Y si lo pulsas con Mayúsculas, la revive.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 654.255,
+  "t1": 665.43,
+  "tipo": "video",
+  "texto": "Los nombres van en español, tal como los ves en la ficha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 665.43,
+  "t1": 670.445,
+  "tipo": "video",
+  "texto": "Número veinte: las placas de nombre que te avisan cuando un bicho te está pegando a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 670.445,
+  "t1": 678.468,
+  "tipo": "video",
+  "texto": "En World of Warcraft Forever, las placas de nombre tienen su propia sección en Opciones. Y el aviso de amenaza viene apagado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 678.468,
+  "t1": 688.833,
+  "tipo": "video",
+  "texto": "Lo enciendes, y la barra del bicho cambia de color cuando va por ti. Si no eres el tanque, que nunca esté en rojo. Si eres el tanque, que siempre lo esté.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 688.833,
+  "t1": 694.773,
+  "tipo": "video",
+  "texto": "Y de paso, elige Apilar, para que en un grupo grande las placas no se encimen, y activa el color de",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 694.773,
+  "t1": 702.93,
+  "tipo": "video",
+  "texto": "clase.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 702.93,
+  "t1": 713.303,
+  "tipo": "video",
+  "texto": "Y otro comentario. Un espectador, Luisito, nos preguntó si los comentarios se los pasamos a ChatGPT para que los responda, porque solo nos faltan los emoticonos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 713.303,
+  "t1": 721.003,
+  "tipo": "video",
+  "texto": "Tienes razón, Luisito, nos faltan los emoticonos. Te debemos una carita sonriente, y una macro para ponerla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.003,
+  "t1": 731.363,
+  "tipo": "video",
+  "texto": "Esa todavía no la encontramos. Número diecinueve, para magos: dos hechizos con la misma tecla, uno detrás del otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 731.363,
+  "t1": 740.173,
+  "tipo": "video",
+  "texto": "Es la macro de secuencia. Primer pulsado: Nova de Escarcha, y el bicho se queda congelado. Segundo pulsado, con la misma tecla:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 740.173,
+  "t1": 749.393,
+  "tipo": "video",
+  "texto": "Descarga de Escarcha. La secuencia solo avanza cuando tú pulsas y el hechizo sale. Si te lo interrumpen, se queda en el mismo paso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 749.393,
+  "t1": 758.005,
+  "tipo": "video",
+  "texto": "Y si pasan seis segundos, o cambias de objetivo, vuelve sola al principio. Sirve para cualquier clase que haga siempre lo mismo en el mismo orden:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.005,
+  "t1": 767.93,
+  "tipo": "video",
+  "texto": "primero esto, y luego aquello.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 767.93,
+  "t1": 773.11,
+  "tipo": "video",
+  "texto": "Número dieciocho, y este es de los escondidos: ver el maná de tu sanador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 773.11,
+  "t1": 781.71,
+  "tipo": "video",
+  "texto": "Si eres tanque, tienes que saber si tu sanador tiene maná antes de jalar el siguiente grupo. Y World of Warcraft Forever esconde ese dato.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 781.71,
+  "t1": 789.45,
+  "tipo": "video",
+  "texto": "En los marcos de grupo normales, la opción de mostrar las barras de poder no hace nada. Solo funciona con el estilo de banda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 789.45,
+  "t1": 798.806,
+  "tipo": "video",
+  "texto": "Así que entras al Modo de edición, pones los marcos de grupo con estilo de banda, y luego, en Opciones, enciendes las barras de poder y los colores de clase.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 798.806,
+  "t1": 804.686,
+  "tipo": "video",
+  "texto": "Desde ese momento, el maná del sanador está a la vista de todos, y nadie jala un grupo con el sanador",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 804.686,
+  "t1": 818.207,
+  "tipo": "video",
+  "texto": "en cero. Número diecisiete: el hechizo que se busca objetivo solo, y que nunca le pega a tu amigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 818.207,
+  "t1": 826.749,
+  "tipo": "video",
+  "texto": "Al limpiar un campamento, matas a un bicho y te quedas seleccionando un cadáver. O tienes seleccionado a un compañero, y el hechizo no sale.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 826.749,
+  "t1": 833.399,
+  "tipo": "video",
+  "texto": "Esta macro suelta a tu objetivo si está muerto o si es un aliado, agarra al enemigo más cercano, y lanza el hechizo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 833.399,
+  "t1": 842.655,
+  "tipo": "video",
+  "texto": "Todo con un solo pulsado tuyo. El ejemplo de la ficha es de mago, con Descarga de Escarcha, pero sirve con el hechizo principal de cualquier clase.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 842.655,
+  "t1": 847.715,
+  "tipo": "video",
+  "texto": "Solo un aviso: no la pongas en tus botones de curar, porque te cambiaría al aliado por un",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 847.715,
+  "t1": 859.525,
+  "tipo": "video",
+  "texto": "enemigo. Número dieciséis: saber a quién le está pegando el bicho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 859.525,
+  "t1": 866.602,
+  "tipo": "video",
+  "texto": "Junto al marco de tu objetivo puede salir otro más pequeño: el objetivo de tu objetivo. Y viene apagado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 866.602,
+  "t1": 875.737,
+  "tipo": "video",
+  "texto": "Se enciende en Opciones, en la parte de Combate. Y en una mazmorra sabes al instante si el bicho dejó al tanque y va por ti, o por el sanador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 875.737,
+  "t1": 881.497,
+  "tipo": "video",
+  "texto": "Un jugador dice que es vital para cualquier contenido, y que debería venir encendido. No le falta",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 881.497,
+  "t1": 893.918,
+  "tipo": "video",
+  "texto": "razón. Y gracias también a Jonathan, que va en el doscientos cinco de herrería,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 893.918,
+  "t1": 903.958,
+  "tipo": "video",
+  "texto": "con minería, al nivel cuarenta, y nos cuenta que le sirvió saber dónde farmear el mitril. Y a Adam, que descubrió mucha información nueva para subir cualquier profesión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 903.958,
+  "t1": 910.689,
+  "tipo": "video",
+  "texto": "Y a Felipe, que volvió al juego después de quince años, y solo puede jugar dos o tres horas a la semana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 910.689,
+  "t1": 919.99,
+  "tipo": "video",
+  "texto": "Felipe, este video es para ti: los ajustes se ponen una sola vez, y esas tres horas rinden más. Número quince, para guerreros:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 919.99,
+  "t1": 930.069,
+  "tipo": "video",
+  "texto": "la actitud y la habilidad en un solo botón. Abrumar solo se puede usar en Actitud de batalla. Si estás en otra actitud, la pulsas y no pasa nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.069,
+  "t1": 939.418,
+  "tipo": "video",
+  "texto": "Con esta macro, si no estás en la actitud correcta, el primer pulsado te cambia, y el segundo lanza Abrumar. Y empiezas a atacar sin otra tecla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 939.418,
+  "t1": 947.604,
+  "tipo": "video",
+  "texto": "La segunda macro de la ficha es la del pánico: te pone en Actitud defensiva, con el arma de una mano y el escudo, en medio del combate.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 947.604,
+  "t1": 952.224,
+  "tipo": "video",
+  "texto": "Solo tienes que escribir el nombre exacto de tu arma y de tu escudo, tal como salen en",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 952.224,
+  "t1": 963.19,
+  "tipo": "video",
+  "texto": "el juego. Número catorce: dos cosas que antes eran add-ons,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 963.19,
+  "t1": 969.825,
+  "tipo": "video",
+  "texto": "y que World of Warcraft Forever ya trae dentro. El temporizador de golpes y el medidor de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 969.825,
+  "t1": 980.175,
+  "tipo": "video",
+  "texto": "El temporizador es una barra que te dice cuándo cae tu próximo golpe automático. Al guerrero le dice cuándo llega la ira, y al cazador, cuándo moverse sin cortar el disparo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 980.175,
+  "t1": 988.031,
+  "tipo": "video",
+  "texto": "El medidor te dice cuánto daño o cuánta sanación haces tú, y cada uno de tu grupo. Los dos están en las opciones avanzadas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 988.031,
+  "t1": 996.782,
+  "tipo": "video",
+  "texto": "Si no los encuentras, escribe su nombre en el buscador. Y luego, en el Modo de edición, los haces pequeños y los dejas solo para el",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 996.782,
+  "t1": 1005.298,
+  "tipo": "video",
+  "texto": "combate.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1005.298,
+  "t1": 1013.781,
+  "tipo": "video",
+  "texto": "Número trece: el botón de emergencia que corta lo que estés lanzando. Estás a media Descarga de las Sombras, y un bicho se te pega.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1013.781,
+  "t1": 1023.14,
+  "tipo": "video",
+  "texto": "Necesitas el Miedo ya, y el hechizo que estás lanzando no te deja. Con esta macro, la primera línea corta lo que estés lanzando, y la segunda lanza el Miedo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1023.14,
+  "t1": 1031.859,
+  "tipo": "video",
+  "texto": "Un solo botón, y sin moverte. El mago la usa con Nova de Escarcha o con Contrahechizo. Y cualquier clase que lance hechizos tiene uno",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1031.859,
+  "t1": 1040.43,
+  "tipo": "video",
+  "texto": "de emergencia para ponerle.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1040.43,
+  "t1": 1051.414,
+  "tipo": "video",
+  "texto": "Y el último comentario. En el video de la ruta, un espectador nos escribió que en la práctica esas rutas no se pueden hacer en un reino JcJ, por culpa de los camperos de la Horda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1051.414,
+  "t1": 1058.073,
+  "tipo": "video",
+  "texto": "Tienes razón, la ruta no traía a los camperos incluidos. Para eso está el número ocho, que viene enseguida:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1058.073,
+  "t1": 1067.886,
+  "tipo": "video",
+  "texto": "alejar la cámara, y ver al campero antes de que él te vea a ti. Número doce: tus habilidades importantes, en medio de la pantalla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1067.886,
+  "t1": 1077.029,
+  "tipo": "video",
+  "texto": "Es el gestor de reutilizaciones. Pone junto a tu personaje los tiempos de espera de las habilidades que tú elijas, y también lo que le queda a cada efecto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1077.029,
+  "t1": 1083.852,
+  "tipo": "video",
+  "texto": "El brujo, por ejemplo, ve cuánto les queda a sus hechizos de daño en el tiempo, sin mirar la barra del bicho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1083.852,
+  "t1": 1093.181,
+  "tipo": "video",
+  "texto": "Se enciende en las opciones avanzadas, y se coloca con el Modo de edición. Y Blizzard lo sigue puliendo: lo ajustó en cuatro correcciones de noviembre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1093.181,
+  "t1": 1097.141,
+  "tipo": "video",
+  "texto": "Así no te pasa lo que cuenta un jugador: me morí, y tenía la burbuja",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1097.141,
+  "t1": 1109.59,
+  "tipo": "video",
+  "texto": "lista. Número once, para sacerdotes, y para cualquier hechizo canalizado:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1109.59,
+  "t1": 1119.877,
+  "tipo": "video",
+  "texto": "la Tortura mental que no se corta a sí misma. Si spameas el botón mientras canalizas, el juego reinicia la canalización, y pierdes el daño que te faltaba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1119.877,
+  "t1": 1125.529,
+  "tipo": "video",
+  "texto": "Esta macro le dice al juego: si ya estoy canalizando Tortura mental, no hagas nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1125.529,
+  "t1": 1133.589,
+  "tipo": "video",
+  "texto": "Así puedes pulsar todo lo que quieras. Solo se corta si te mueves o si lanzas otra cosa. Y sirve igual para cualquier canalización,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1133.589,
+  "t1": 1142.93,
+  "tipo": "video",
+  "texto": "cambiando el nombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1142.93,
+  "t1": 1152.968,
+  "tipo": "video",
+  "texto": "Número diez: una decisión que creías que era para siempre. Al empezar World of Warcraft Forever, el juego te pregunta si quieres los modelos de personaje originales de dos mil",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1152.968,
+  "t1": 1160.199,
+  "tipo": "video",
+  "texto": "cuatro, o los actualizados. Y esa elección no es para siempre. Se cambia cuando quieras, en Opciones,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1160.199,
+  "t1": 1169.39,
+  "tipo": "video",
+  "texto": "Gráficos, Modelos de personaje. Y ahí mismo está el campo de visión. Si lo subes al máximo, ves más de lo que hay a tu alrededor sin",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1169.39,
+  "t1": 1177.93,
+  "tipo": "video",
+  "texto": "mover la cámara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1177.93,
+  "t1": 1186.579,
+  "tipo": "video",
+  "texto": "Número nueve, para cazadores: la Bengala que cae justo donde está tu ratón. Normalmente, la Bengala te pone un círculo en el suelo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1186.579,
+  "t1": 1196.854,
+  "tipo": "video",
+  "texto": "y tienes que hacer clic para soltarla. Con esta macro de una sola línea, cae al instante donde apuntas con el ratón. Sin círculo y sin clic de más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1196.854,
+  "t1": 1201.674,
+  "tipo": "video",
+  "texto": "Cuando necesitas la Bengala, la necesitas ya. Y ese medio segundo de menos",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1201.674,
+  "t1": 1211.538,
+  "tipo": "video",
+  "texto": "cuenta. Número ocho:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1211.538,
+  "t1": 1223.048,
+  "tipo": "video",
+  "texto": "alejar la cámara más de lo que te deja el menú. En Opciones, Controles, la distancia máxima de la cámara tiene un tope. Pero hay un comando de consola que la aleja todavía más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1223.048,
+  "t1": 1230.534,
+  "tipo": "video",
+  "texto": "Lo escribes en el chat, tal como lo ves en la ficha, con el número dos punto seis. Y la cámara se va hacia atrás.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1230.534,
+  "t1": 1237.064,
+  "tipo": "video",
+  "texto": "Así ves a la patrulla antes de que ella te vea a ti. Porque en World of Warcraft Forever, si te rodean los bichos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1237.064,
+  "t1": 1246.658,
+  "tipo": "video",
+  "texto": "te matan. Número siete:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1246.658,
+  "t1": 1257.554,
+  "tipo": "video",
+  "texto": "encontrar a un bicho por su nombre, aunque lo tengas a la espalda. En el megaservidor, los bichos de misión están rodeados de jugadores, y tabulando seleccionas a todos menos al tuyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1257.554,
+  "t1": 1263.444,
+  "tipo": "video",
+  "texto": "Esta macro lleva escrito el nombre del bicho. Al pulsarla, lo selecciona aunque no lo estés mirando,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1263.444,
+  "t1": 1271.571,
+  "tipo": "video",
+  "texto": "le pone la calavera, y lo señala con una marca. Y sirve igual para un raro: si anda cerca, lo encuentras con un botón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-149",
+  "t0": 1271.571,
+  "t1": 1277.411,
+  "tipo": "video",
+  "texto": "Ojo, no hace nada sola. No rastrea ni avisa de nada. Solo trabaja cuando tú la",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-150",
+  "t0": 1277.411,
+  "t1": 1288.29,
+  "tipo": "video",
+  "texto": "pulsas. Número seis: una sola tecla para todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-151",
+  "t0": 1288.29,
+  "t1": 1297.658,
+  "tipo": "video",
+  "texto": "Hablar, saquear, minar, y recoger objetos de misión. Es la tecla de interacción. Se enciende en Opciones, Controles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-152",
+  "t0": 1297.658,
+  "t1": 1306.906,
+  "tipo": "video",
+  "texto": "y se le asigna una tecla en Atajos de teclado. El cinco, por ejemplo, o un botón del ratón. Con ella hablas con el personaje más cercano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-153",
+  "t0": 1306.906,
+  "t1": 1315.726,
+  "tipo": "video",
+  "texto": "abres el buzón, o sacas la hierba o la veta, sin apuntar con el ratón. Y en el megaservidor, donde todos pelean por el mismo objeto de misión,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-154",
+  "t0": 1315.726,
+  "t1": 1320.812,
+  "tipo": "video",
+  "texto": "si la pulsas mientras corres hacia él, puede que lo agarres antes que otro jugador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-155",
+  "t0": 1320.812,
+  "t1": 1332.893,
+  "tipo": "video",
+  "texto": "Ponle al lado el despojar automáticamente, y ya no haces ni un clic de más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-156",
+  "t0": 1332.893,
+  "t1": 1340.088,
+  "tipo": "video",
+  "texto": "Número cinco, para sacerdotes, druidas, paladines y chamanes: pegar y curar con el mismo botón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-157",
+  "t0": 1340.088,
+  "t1": 1347.623,
+  "tipo": "video",
+  "texto": "Con un enemigo seleccionado, el botón le pega. Con un aliado seleccionado, o contigo, el botón cura.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-158",
+  "t0": 1347.623,
+  "t1": 1358.208,
+  "tipo": "video",
+  "texto": "Y si pones el ratón encima de la barra de vida de un compañero, lo cura a él, sin soltar al enemigo que tienes seleccionado. Para el sacerdote: Sanación relámpago y Punición.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-159",
+  "t0": 1358.208,
+  "t1": 1367.502,
+  "tipo": "video",
+  "texto": "Para el druida: Rejuvenecimiento y Fuego lunar. Un jugador lo resume en dos palabras: cine absoluto. Un botón, tres cosas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-160",
+  "t0": 1367.502,
+  "t1": 1372.462,
+  "tipo": "video",
+  "texto": "Y en una mazmorra donde también te toca pegar, es la diferencia entre ayudar y quedarte",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-161",
+  "t0": 1372.462,
+  "t1": 1385.402,
+  "tipo": "video",
+  "texto": "mirando. Número cuatro, y aquí está la respuesta para Iván: el chat que se siente vacío.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-162",
+  "t0": 1385.402,
+  "t1": 1391.762,
+  "tipo": "video",
+  "texto": "En World of Warcraft Forever, el chat general va por capa. Si tu capa está vacía, tu chat también.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-163",
+  "t0": 1391.762,
+  "t1": 1402.11,
+  "tipo": "video",
+  "texto": "Y muchos jugadores cuentan que el de buscar grupo y el de comercio, igual. Blizzard no ha anunciado un canal global. Lo que sí existe es la herramienta de Buscar grupo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-164",
+  "t0": 1402.11,
+  "t1": 1413.39,
+  "tipo": "video",
+  "texto": "que Blizzard corrigió el veinte de noviembre. No te mete en una cola automática. Publicas tu papel y la mazmorra, o miras los grupos que ya están publicados, y susurras para entrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-165",
+  "t0": 1413.39,
+  "t1": 1418.78,
+  "tipo": "video",
+  "texto": "Y el ajuste escondido: en Opciones, Idioma y social, está el Idioma preferido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-166",
+  "t0": 1418.78,
+  "t1": 1426.605,
+  "tipo": "video",
+  "texto": "Ese ajuste guía a qué capa te mandan. Un jugador lo tenía en francés sin saberlo, y el juego lo juntaba con franceses.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-167",
+  "t0": 1426.605,
+  "t1": 1435.264,
+  "tipo": "video",
+  "texto": "Creía que había poca gente. Lo que había eran pocos hispanos en su capa. Ponlo en español, y tu capa y su chat van a tener más gente que habla como",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-168",
+  "t0": 1435.264,
+  "t1": 1442.93,
+  "tipo": "video",
+  "texto": "tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-169",
+  "t0": 1442.93,
+  "t1": 1455.234,
+  "tipo": "video",
+  "texto": "Número tres, para todos los que hacen daño en una mazmorra: pegarle siempre a lo que le pega el tanque. Primero pones al tanque de foco. Cómo se pone el foco, te lo cuento en el número uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-170",
+  "t0": 1455.234,
+  "t1": 1462.994,
+  "tipo": "video",
+  "texto": "Y luego, esta macro de una línea: ayudar al foco. Al pulsarla, seleccionas el bicho que tiene el tanque.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-171",
+  "t0": 1462.994,
+  "t1": 1467.334,
+  "tipo": "video",
+  "texto": "Así nunca le pegas al bicho equivocado, ni rompes el control de otro jugador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-172",
+  "t0": 1467.334,
+  "t1": 1478.702,
+  "tipo": "video",
+  "texto": "Y sirve igual en los campos de batalla. Número dos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-173",
+  "t0": 1478.702,
+  "t1": 1487.911,
+  "tipo": "video",
+  "texto": "todo lo de las macros de ratón, pero sin escribir ni una sola macro. En Opciones, Combate, hay tres ajustes nuevos para quien viene del juego original:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-174",
+  "t0": 1487.911,
+  "t1": 1498.869,
+  "tipo": "video",
+  "texto": "lanzamiento sobre el ratón, tecla de lanzamiento al foco, y autolanzamiento. Con el primero, cualquier botón de tu barra cae sobre el compañero o el bicho que tengas bajo el ratón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-175",
+  "t0": 1498.869,
+  "t1": 1505.293,
+  "tipo": "video",
+  "texto": "Un jugador lo llama una bendición: el brujo les pone sus maldiciones a varios bichos sin cambiar de objetivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-176",
+  "t0": 1505.293,
+  "t1": 1515.231,
+  "tipo": "video",
+  "texto": "Con la tecla de foco, por ejemplo Mayúsculas, cualquier hechizo va a tu foco. Pero ojo: si esa combinación ya tiene otra cosa asignada, gana la otra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-177",
+  "t0": 1515.231,
+  "t1": 1520.011,
+  "tipo": "video",
+  "texto": "Y si no encuentras los nombres, escribe ratón, o foco, en el buscador de",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-178",
+  "t0": 1520.011,
+  "t1": 1529.13,
+  "tipo": "video",
+  "texto": "opciones. Y el número uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-179",
+  "t0": 1529.13,
+  "t1": 1537.741,
+  "tipo": "video",
+  "texto": "Algo que el World of Warcraft original no tenía, y que World of Warcraft Forever sí trae: el foco. El foco es un segundo objetivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-180",
+  "t0": 1537.741,
+  "t1": 1547.064,
+  "tipo": "video",
+  "texto": "Tienes seleccionada la calavera para pegarle, y además vigilas a otro bicho en su propio marco. Se pone con una macro de una sola palabra, que ves en la ficha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-181",
+  "t0": 1547.064,
+  "t1": 1556.137,
+  "tipo": "video",
+  "texto": "Con un bicho seleccionado, lo pone de foco. Sin nada seleccionado, lo quita. Y la segunda macro: Polimorfia al foco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-182",
+  "t0": 1556.137,
+  "t1": 1562.601,
+  "tipo": "video",
+  "texto": "Le pones la oveja al bicho del foco sin soltar la calavera, y ves su barra, y cuánto le queda a tu oveja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-183",
+  "t0": 1562.601,
+  "t1": 1573.064,
+  "tipo": "video",
+  "texto": "Lo mismo sirve para el Miedo del brujo, la Trampa congelante del cazador, o la interrupción de cualquier clase. Un jugador que lleva años en esto dice que el foco no existía en el juego original,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-184",
+  "t0": 1573.064,
+  "t1": 1582.207,
+  "tipo": "video",
+  "texto": "y que traerlo a World of Warcraft Forever fue una gran decisión. Y el nueve de diciembre abren las bandas. Si en un jefe te toca controlar a un bicho,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-185",
+  "t0": 1582.207,
+  "t1": 1593.002,
+  "tipo": "video",
+  "texto": "lo pones de foco, y sabes antes de que se rompa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-186",
+  "t0": 1593.002,
+  "t1": 1601.051,
+  "tipo": "video",
+  "texto": "Y esos son los treinta ajustes y macros que debes poner en World of Warcraft Forever, de la voz que no te deja en paz al foco que el juego original no tenía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-187",
+  "t0": 1601.051,
+  "t1": 1606.531,
+  "tipo": "video",
+  "texto": "Todas las macros están en la descripción, listas para copiar. Y si eres como José María,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-188",
+  "t0": 1606.531,
+  "t1": 1616.952,
+  "tipo": "video",
+  "texto": "que pone nuestras guías en otro monitor mientras juega, este es para dejarlo abierto. Cuéntame en los comentarios cuál de los treinta no conocías, y cuál es tu macro secreta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-189",
+  "t0": 1616.952,
+  "t1": 1626.831,
+  "tipo": "video",
+  "texto": "Si este video te ahorra veinte clics por mazmorra, suscríbete y compártelo con tu hermandad. Y si tu tanque nunca ve el maná del sanador, ya sabes a quién mandárselo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-190",
+  "t0": 1626.831,
+  "t1": 1633.75,
+  "tipo": "video",
+  "texto": "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
+  "clip_s": 8
+ }
+]

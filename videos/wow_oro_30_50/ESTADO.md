@@ -1,9 +1,9 @@
 # 15 FARMEOS de ORO del 30 al 50 en WoW Forever — ESTADO
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
-- canal: cronicas_warcraft · **vie 4-dic-2026 09:00 CDMX (2026-12-04T15:00:00Z)** · Overgear campaña 3, integración 3: **http://overgear.s.gy/CRONICAS/8**, código CRONICAS10
+- canal: cronicas_warcraft · **mar 1-dic-2026 09:00 CDMX (2026-12-01T15:00:00Z)** — ADELANTADO el 30-nov (era vie 4-dic) · Overgear campaña 3, enlace **http://overgear.s.gy/CRONICAS/6** (repesca de wow_errores_60; el /8 lo lleva el video nuevo del 4-dic), código CRONICAS10
 - estilo: secuencia_yt (gameplay por beat + pegatinas + MG + mapas con ruta + KIT DE 4 ESTILOS + Overgear con fondo de marca) → doc: docs/estilo_secuencia_yt.md · copiar de `videos/wow_ruta_profesiones/` (bloque Overgear, kit, listas) y `videos/wow_oro_forever/` (tema)
-- etapa: ✅ SUBIDO Y PROGRAMADO 26-nov → **https://youtu.be/CbnudYROkzs** (privado, sale vie 4-dic 09:00 CDMX), MASTER 25:22 + .srt + miniatura Flow «40 ORO POR HORA», promoción pagada, monetización ✅ («Comprobando» + mid-roll + cuestionario Adecuado; `yt monetizado` hecho)
-- siguiente: nada; sale solo el 4-dic. A los 7 días (11-dic): medir (vistas, CTR, retención) y anotar en `canales/formula/cronicas_warcraft.md`; la integración /8 cuenta para la meta de ≥ 10 mil vistas. Miniatura B (`salida/miniatura_b.jpg`) lista para una prueba A/B si el CTR arranca bajo.
+- etapa: ✅ SUBIDO Y PROGRAMADO 26-nov → **https://youtu.be/CbnudYROkzs** (privado, sale mar 1-dic 09:00 CDMX; adelantado el 30-nov por orden del usuario, descripción con /6 + enlace a KBjKYFGR05k), MASTER 25:22 + .srt + miniatura Flow «40 ORO POR HORA», promoción pagada, monetización ✅ («Comprobando» + mid-roll + cuestionario Adecuado; `yt monetizado` hecho)
+- siguiente: nada; sale solo el 1-dic. A los 7 días (8-dic): medir (vistas, CTR, retención) y anotar en `canales/formula/cronicas_warcraft.md`; sus vistas suman a la integración /6 para la meta de ≥ 10 mil vistas. Miniatura B (`salida/miniatura_b.jpg`) lista para una prueba A/B si el CTR arranca bajo.
 
 ## Sesiones (UNA sesión directo al MASTER, regla 5-nov)
 - 25-nov noche: tema decidido con datos (sesión de diagnóstico de wow_errores_60) → `nuevo --yt` → investigación → guion → voz → visuales → render → subida. Para retomar: «continúa el video wow_oro_30_50»

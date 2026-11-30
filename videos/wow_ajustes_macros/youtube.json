@@ -1,0 +1,28 @@
+{
+ "titulo": "30 AJUSTES y MACROS que DEBES poner en WoW Forever",
+ "titulos_alternativos": [
+  "WoW Forever: 30 AJUSTES y MACROS que cambian el juego",
+  "ACTIVA estos 30 AJUSTES y MACROS en WoW Forever"
+ ],
+ "descripcion": "Los 30 AJUSTES del propio juego y MACROS que deberías poner en World of Warcraft Forever, del menos importante al que más cambia tu forma de jugar: dónde está cada opción en el menú (cliente en español) y el texto exacto de cada macro para copiarla. Sin add-ons: todo viene en el juego.\n\nVIDEO PATROCINADO POR OVERGEAR\n🔥 Código CRONICAS10: 10 % de descuento\n👉 http://overgear.s.gy/CRONICAS/8\n🎓 Coaching de WoW Forever: sesiones individuales por horas, por voz o por texto, y juegas tú con tu personaje todo el tiempo. Un coach revisa tus talentos, tu rotación y tus errores con la versión del juego que está activa hoy, te ayuda a llegar al 60 y a preparar las bandas del 9 de diciembre (resistencia al fuego para Onyxia, consumibles y equipo previo). Reservando 2 horas o más ahorras un 5 % y tienes reembolso en cada pedido.\n\n¿Ya vas camino del 60? Los 25 ERRORES al llegar al nivel 60 en WoW Forever: https://youtu.be/KBjKYFGR05k\n\nCAPÍTULOS\n0:00 Lo que el juego trae apagado\n0:50 Cómo está ordenada la lista\n1:52 30. Sonidos de error: APAGADOS\n2:35 29. Varita que no se apaga\n3:20 Patrocinador: Overgear\n4:35 28. Vida y maná en números\n5:30 «Más pausado y con imágenes»\n5:55 27. Pociones por prioridad\n6:40 26. Alt sobre la ranura\n7:20 25. Señal con una tecla\n7:58 Gracias por los comentarios\n8:32 24. 48 botones sin estirar la mano\n9:25 23. Venda para ti\n9:58 22. Cámara libre\n10:32 21. Mascota en un botón\n11:05 20. Placas que avisan\n11:42 «¿Los comentarios se los pasas a ChatGPT?»\n12:05 19. Secuencia del mago\n12:48 18. El maná del sanador\n13:32 17. Se busca objetivo solo\n14:15 16. Objetivo del objetivo\n14:50 Más gracias por los comentarios\n15:18 15. Actitud + habilidad\n16:00 14. Ya vienen en el juego\n16:45 13. Botón de emergencia\n17:20 ¿Y los camperos de la Horda?\n17:42 12. Gestor de reutilizaciones\n18:25 11. Canalización que no se corta\n19:02 10. Modelos y campo de visión\n19:38 9. Bengala en el ratón\n20:10 8. Más cámara\n20:45 7. Busca al bicho por nombre\n21:25 6. Tecla de interacción\n22:12 5. Pega y cura (sacerdote)\n23:00 4. Idioma preferido + Buscar grupo\n24:02 3. Pégale a lo del tanque\n24:38 2. Ratón, foco y autolanzamiento\n25:28 1. EL FOCO\n26:32 Cierre\n\nLAS MACROS DEL VIDEO (cópialas tal cual; cambia el nombre del hechizo u objeto si tu clase usa otro)\n\n29. Varita que no se apaga\n#showtooltip\n/cast !Disparar\n(Cazador: /cast !Disparo automático)\n\n27. Pociones por prioridad\n#showtooltip\n/use Poción de sanación superior\n/use Poción de sanación\n\n23. Venda para ti\n/use [@player] Venda de seda\n\n21. Mascota en un botón\n/cast [mod:shift] Revivir mascota; [nopet] Llamar a mascota; Aliviar mascota\n\n19. Secuencia del mago\n/stopcasting\n/castsequence reset=6/target Nova de Escarcha, Descarga de Escarcha\n\n17. Se busca objetivo solo\n/cleartarget [dead][help]\n/targetenemy [noexists]\n/cast [harm] Descarga de Escarcha\n\n15. Actitud + habilidad (guerrero)\n/startattack\n/cast [stance:1] Abrumar; Actitud de batalla\n(Pánico: /cast Actitud defensiva · /stopcasting · /equipslot 16 TU ARMA · /equipslot 17 TU ESCUDO)\n\n13. Botón de emergencia\n#showtooltip\n/stopcasting\n/cast Miedo\n\n11. Canalización que no se corta\n/cast [nochanneling:Tortura mental] Tortura mental\n\n9. Bengala en el ratón\n/cast [@cursor] Bengala\n\n8. Más cámara\n/console cameraDistanceMaxZoomFactor 2.6\n\n7. Busca al bicho por nombre\n/cleartarget\n/tar NOMBRE DEL BICHO\n/cleartarget [dead]\n/tm [exists,nodead] !8\n/ping [@target,exists,nodead] Ping\n/startattack\n\n5. Pega y cura (sacerdote)\n#showtooltip\n/cast [@mouseover,help,nodead] Sanación relámpago\n/cast [@target,help] Sanación relámpago\n/cast [@target,harm] Punición\n\n3. Pégale a lo del tanque\n/assist [@focus,exists,nodead]\n\n1. EL FOCO\n/focus\n#showtooltip\n/cast [@focus,harm,nodead][] Polimorfia\n\nSi un nombre de opción no aparece igual en tu cliente, escribe la palabra clave en el buscador de Opciones: los menús cambian con los parches.\n\nFUENTES: Blizzard (opciones del cliente y notas de WoW Forever), Wowhead Forever (hechizos y objetos), y guías de jugadores en YouTube y en los foros de Blizzard.\nMúsica: banda sonora original de World of Warcraft (Blizzard Entertainment).\n\n¿Qué ajuste o macro te faltó? Déjalo en los comentarios: todos se leen, y muchos acaban en el siguiente video.\n#WoWForever #WorldofWarcraft #CronicasDeWarcraft",
+ "etiquetas": [
+  "wow forever",
+  "world of warcraft forever",
+  "wow forever macros",
+  "macros wow forever",
+  "wow forever ajustes",
+  "wow forever configuracion",
+  "mejor configuracion wow",
+  "wow forever interfaz",
+  "macros wow en español",
+  "wow forever guia",
+  "wow en español",
+  "cronicas de warcraft"
+ ],
+ "promocion_pagada": true,
+ "categoria": 20,
+ "idioma": "es",
+ "idioma_audio": "es",
+ "miniatura": "salida/miniatura.jpg",
+ "subtitulos": "salida/wow_ajustes_macros.srt"
+}

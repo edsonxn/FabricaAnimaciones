@@ -45,6 +45,7 @@ Rehacer: `python codigo/render.py <1|2|3>` (~1-3 min) · cuadros: `python codigo
 9. Podador con escalera y pértiga quitando solo las ramas marcadas.
 
 ## Lecciones
+- Rótulos (1-dic, pedido de Edson: «se ven alargados»): `malla` usaba `ch/cw/ASP` → letras 3.2× más altas; correcto `ch/cw*ASP`. Ahora letra **Luckiest Guy** (`codigo/fuentes/`) con relieve de plastilina, brillo y grano (`letraArcilla`), lienzo a la medida del texto y tamaño constante `PXS = 0.95`.
 - La música se comía «la poda» (Whisper: «pora»): en tramos con música fuerte, ducking de 9 dB y base más baja; comprobar con Whisper medium por frase.
 - `camC` debe llamar `updateMatrixWorld` antes de proyectar rótulos con `pant()`.
 - Moving average con `np.convolve` de 12 k muestras = minutos; usar suma acumulada.

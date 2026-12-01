@@ -8,6 +8,8 @@ try {
   window.VALLE = await fetch('./valle.json').then(r => r.json());
   window.TIEMPOS = await fetch('./tiempos.json').then(r => r.json());
   await document.fonts.load('900 120px "Arial Black"');
+  const lg = new FontFace('Luckiest Guy', 'url(./fuentes/LuckiestGuy-Regular.ttf)'); await lg.load(); document.fonts.add(lg);
+  await document.fonts.load('120px "Segoe UI Symbol"');
   const { iniciar } = await import('./comun.js');
   const mod = new URLSearchParams(location.search).get('m') || 'poda';
   const m = await import('./' + mod + '.js');

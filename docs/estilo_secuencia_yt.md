@@ -100,7 +100,7 @@ de ~28 a 11, el primer MG salió en 3:42 y no hubo otro hasta 13:12. Todo pedido
 | MG | Desde el gancho y repartidos, sin huecos de minutos; nuevos para ESTE guion | Kit `mg_wow`/`mg_tes`/`mg_er`/`mg_gaming`; más si el guion lo permite |
 | Mapas con ruta | ≥ mitad de los puestos en listas de misiones; siempre que se hable de dónde | § MAPAS REALES CON RUTA |
 | Pegatinas | Cada nombre real; ≥ 1 de cada 3 en estilo no estándar | Abajo |
-| Comentarios | ≥ 4 agradecimientos + 1-2 críticas con burla disfrazada | § COMENTARIOS, puntos 2b y 2c |
+| Comentarios | ≥ 4 agradecimientos (con anécdota/remate, sin anunciar la pausa, nunca tras Overgear; §R50) + 2-3 críticas con burla disfrazada | § COMENTARIOS, puntos 2b y 2c |
 | Sonido del juego | OST oficial, `ambiente_por`, SFX del mismo juego | § Sonido original |
 | Lo que la voz dice que SUENA se OYE | Cada «escucha…», música, voz o grito nombrado: su tramo audible con la voz callada | § Sonido original, «Si la voz nombra un sonido» |
 | Campaña de suscripción (Runa, Tamriel) | 6-10 s hacia el 70-80 % | § CAMPAÑA DE SUSCRIPCIÓN |
@@ -1388,6 +1388,12 @@ Que el público se sienta tomado en cuenta. Tres momentos:
    video tiene muchos buenos, juntar VARIOS en una sola escena (3-5 tarjetas escalonadas) y la voz agradece a todos. La voz
    recuerda que **todos los comentarios se leen y se toman en cuenta para seguir mejorando**. Elegir por ♥ y por lo concreto
    del elogio (no «buen video» a secas); no repetir el mismo comentario en dos videos del canal.
+   **AJUSTE CON DATOS (30-nov-2026, RGC §R50; `docs/analisis_comentarios_retencion.md`):** medido en la retención, los bloques de
+   gracias genéricos pierden ×1.33 más gente que su alrededor y uno pegado a Overgear ×5; las críticas con burla retienen mejor
+   (×0.65). Por eso: (a) cada agradecimiento lleva anécdota, remate o respuesta personal, y mejor como tarjeta dentro del punto que
+   elogia que en bloque aparte; (b) NUNCA anunciar la pausa («Antes de seguir, gracias…», «otra tanda de comentarios…»): directo
+   al comentario; (c) «todos se leen y se toman en cuenta» UNA vez por video, en el cierre (ya no en cada bloque); (d) bloque
+   ≤ 25 s que cierra con gancho al siguiente punto; (e) **ya no «tras el patrocinio»**: nunca pegado a Overgear.
 2c. **Comentarios que CRITICAN: contestar a su nivel, con burla disfrazada (el usuario, 30-oct-2026; los 4 canales):** además de
    los de agradecimiento, «uno que otro» crítico: ~~1 por video, 2 como mucho~~ → **REGLA DEL 11-NOV-2026 (el usuario): MÍNIMO 2-3 críticas por video en todos los canales de juegos (Warcraft, Tamriel, Runa, CoD, Gaming), con sarcasmo y contraburla inteligente («hay que papearlos»): cita textual, una concesión falsa («tienes toda la razón…») y un remate que le da la vuelta con un dato o una comparación absurda; repartidas por el video (una cerca del inicio, otra a la mitad, otra hacia el final).** La meta es que
    quien lo vea se ría y **se sienta de nuestro equipo**.

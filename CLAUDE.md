@@ -49,6 +49,7 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 - **Siguiente video con datos (8/11-oct):** `fab.py ideas <alias>` + `docs/que_funciona.md` → 3 temas con referencia. → RGC §R11
 - **Cierre de video (12-oct):** hallazgos a `docs/manual_*`/`estilo_*`, lecciones en `ESTADO.md`, DOI con Crossref. → RGC §R12
 - **Comentarios (27-oct; 28-oct; 3/5/11-nov):** leer NUEVOS antes de cada video; ≥ 4 agradecimientos; MÍNIMO 2-3 críticas con contraburla (del comentario, no de la persona); solo ≤ 10 días; ninguno dos veces; nunca inventar. → RGC §R18 · `docs/estilo_secuencia_yt.md` § «COMENTARIOS»
+- **Comentarios y retención (30-nov; medido en 94 tramos):** no recortar la cantidad: críticas con burla retienen MEJOR (×0.65), «gracias» genéricos pierden (×1.33); cada agradecimiento con anécdota/remate, mejor como tarjeta dentro del punto, sin anunciar la pausa («antes de seguir…»), ≤ 25 s con gancho al siguiente punto, nunca tras Overgear; «todos se leen» solo en el cierre; medir con `nucleo/ret_comentarios.py`. → RGC §R50 · `docs/analisis_comentarios_retencion.md`
 - **Promo entre canales propios (18-nov):** siempre AL FINAL + pantalla final + descripción, destino con ≥ 2 videos públicos, públicos que se cruzan. → RGC §R06
 - **Campaña de suscripción Runa/Tamriel (30-oct).** → RGC §R29
 - **Nunca varios videos del mismo canal el mismo día (7-oct):** `horario` de `canales/<alias>.json`; frecuencia y hora las decide Claude con datos (13-oct). → RGC §R24 · `docs/publicacion.md` § «Frecuencia y hora»

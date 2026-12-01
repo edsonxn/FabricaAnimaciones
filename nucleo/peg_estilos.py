@@ -439,14 +439,24 @@ def abanico(fotos, tam=320, apertura=13, tema="tes"):
         H = int(tam * 1.32)
         c = Image.new("RGBA", (tam, H), t["papel"] + (255,))
         im = Image.open(ruta).convert("RGBA")
-        fondo = Image.new("RGBA", im.size, (20, 18, 16, 255))
-        fondo.alpha_composite(im)
-        c.paste(ImageOps.fit(fondo.convert("RGB"), (tam - 24, H - 74), Image.LANCZOS, centering=(.5, .3)), (12, 12))
+        if (np.array(im)[..., 3] < 10).mean() > .12:   # 30-nov-2026: objeto con fondo transparente (daga, arco): ENTERO y sobre tono medio
+            im = im.crop(im.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox())
+            im = ImageOps.contain(im, (tam - 44, H - 94), Image.LANCZOS)
+            fondo = Image.new("RGBA", (tam - 24, H - 74), (92, 84, 70, 255))
+            fondo.alpha_composite(im, ((fondo.width - im.width) // 2, (fondo.height - im.height) // 2))
+            c.paste(fondo.convert("RGB"), (12, 12))
+        else:
+            fondo = Image.new("RGBA", im.size, (20, 18, 16, 255))
+            fondo.alpha_composite(im)
+            c.paste(ImageOps.fit(fondo.convert("RGB"), (tam - 24, H - 74), Image.LANCZOS, centering=(.5, .3)), (12, 12))
         d = ImageDraw.Draw(c)
         d.rectangle((0, 0, tam - 1, H - 1), outline=t["tinta"] + (255,), width=3)
-        T._texto(d, (tam / 2, H - 32), etiqueta.upper(), T.fuente("Bold Condensed", 32), t["tinta"], "mm", track=1)
+        tf = 32                                         # 30-nov-2026: la etiqueta cabe en la carta (la siguiente la tapaba)
+        while tf > 18 and T._ancho_track(d, etiqueta.upper(), T.fuente("Bold Condensed", tf), 1) > tam - 28:
+            tf -= 1
+        T._texto(d, (tam / 2, H - 32), etiqueta.upper(), T.fuente("Bold Condensed", tf), t["tinta"], "mm", track=1)
         cartas.append(c)
-    W = int(tam * (1 + .86 * (n - 1)) + 220)
+    W = int(tam * (1 + 1.0 * (n - 1)) + 220)          # 30-nov-2026: .86 → 1.0, la carta siguiente tapaba la etiqueta
     Hc = int(tam * 1.32 + 190)
 
     def fn(dt, dur, marcas):
@@ -458,7 +468,7 @@ def abanico(fotos, tam=320, apertura=13, tema="tes"):
                 continue
             ang = -(k - (n - 1) / 2) * apertura * s + 1.2 * math.sin(dt * 1.4 + k)
             r = c.rotate(ang, resample=Image.BICUBIC, expand=True)
-            x = W / 2 + (k - (n - 1) / 2) * tam * .84 * s - r.width / 2
+            x = W / 2 + (k - (n - 1) / 2) * tam * .98 * s - r.width / 2
             y = 70 + abs(k - (n - 1) / 2) * 26 + (1 - s) * 420
             sombra = Image.new("RGBA", (W, Hc), (0, 0, 0, 0))
             sombra.paste((0, 0, 0, 120), (int(x) + 7, int(y) + 10), r.getchannel("A"))

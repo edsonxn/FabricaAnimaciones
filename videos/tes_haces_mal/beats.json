@@ -1,0 +1,1146 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 6.831,
+  "tipo": "video",
+  "texto": "Llevas años durmiendo cada noche en Skyrim. Y casi nunca te ha servido de nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 6.831,
+  "t1": 16.256,
+  "tipo": "video",
+  "texto": "Llevas años lanzando hechizos con las dos manos, bebiéndote tres pociones iguales, y dándole tus mejores flechas a Lydia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.256,
+  "t1": 27.654,
+  "tipo": "video",
+  "texto": "Hoy, las veinte cosas que llevas años haciendo mal en Skyrim. Sin mods y sin trucos: solo lo que el juego hace de verdad, y cómo hacerlo bien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 27.654,
+  "t1": 35.43,
+  "tipo": "video",
+  "texto": "Y quédate hasta el número uno, porque es un error que te recomendé yo. En este mismo canal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 35.43,
+  "t1": 43.398,
+  "tipo": "video",
+  "texto": "Número veinte. Dejar al mercader sin una moneda. Le vendes todo el botín de la cripta a la misma tienda,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.398,
+  "t1": 51.122,
+  "tipo": "video",
+  "texto": "hasta que el tendero se queda sin oro. Y ahí lo dejas, regalando el resto. Lo que casi nadie sabe:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.122,
+  "t1": 59.55,
+  "tipo": "video",
+  "texto": "el oro de cada mercader vuelve solo. Cada cuarenta y ocho horas de juego, la caja se llena otra vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.55,
+  "t1": 68.83,
+  "tipo": "video",
+  "texto": "Y con setenta de Elocuencia está la ventaja Inversor: le das quinientas monedas a un tendero, y desde ese día tiene quinientas más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.83,
+  "t1": 77.239,
+  "tipo": "video",
+  "texto": "Para siempre. Con cien, Maestro comerciante: mil monedas más en casi todas las tiendas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.239,
+  "t1": 85.94,
+  "tipo": "video",
+  "texto": "Cómo hacerlo bien: reparte la venta entre varias tiendas, y vuelve a los dos días. Belethor no está en quiebra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.94,
+  "t1": 92.81,
+  "tipo": "video",
+  "texto": "Solo está esperando a que vuelvas pasado mañana. Y esto va para Julia, que escribió:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 92.81,
+  "t1": 105.43,
+  "tipo": "video",
+  "texto": "«Skyrim se completa al noventa y nueve por ciento. Punto». Tiene razón. El uno por ciento que falta son las diecinueve cosas que vienen ahora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 105.43,
+  "t1": 110.493,
+  "tipo": "video",
+  "texto": "Número diecinueve. Huir de espaldas. Un oso te persigue.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 110.493,
+  "t1": 121.632,
+  "tipo": "video",
+  "texto": "Y tú retrocedes sin dejar de mirarlo, para disparar, o para ver venir el golpe. Correr hacia atrás es casi la mitad de lento que correr hacia delante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.632,
+  "t1": 129.36,
+  "tipo": "video",
+  "texto": "Y hacia atrás no se puede esprintar. Con el arco tensado es peor: vas a paso de tortuga,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.36,
+  "t1": 136.515,
+  "tipo": "video",
+  "texto": "a menos que tengas Montaraz, la ventaja de Arquería de nivel sesenta. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.515,
+  "t1": 147.93,
+  "tipo": "video",
+  "texto": "date la vuelta, esprinta, y gírate a disparar cuando tengas distancia. El oso no tiene ventajas. Pero corre de frente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.93,
+  "t1": 153.631,
+  "tipo": "video",
+  "texto": "Número dieciocho. Subir la dificultad para ganar más experiencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.631,
+  "t1": 164.809,
+  "tipo": "video",
+  "texto": "La experiencia de combate no depende de la dificultad. Un golpe con tu espada da lo mismo en Novato que en Legendario: lo que marca el daño base del arma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.809,
+  "t1": 173.25,
+  "tipo": "video",
+  "texto": "Lo único que cambia es el daño. En Legendario, tus golpes hacen la cuarta parte, y los suyos, el triple.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 173.25,
+  "t1": 178.735,
+  "tipo": "video",
+  "texto": "Y hay una trampa: Destrucción sube más lento por encima de Adepto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 178.735,
+  "t1": 187.799,
+  "tipo": "video",
+  "texto": "O sea, el mago que pone Legendario para subir más rápido, sube más lento. Y además se muere. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 187.799,
+  "t1": 196.604,
+  "tipo": "video",
+  "texto": "elige la dificultad con la que te diviertas. La experiencia no te la va a regalar ninguna. Número diecisiete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.604,
+  "t1": 205.081,
+  "tipo": "video",
+  "texto": "Dejar las habilidades en cien. Cuando una habilidad llega a cien, el juego te deja hacerla legendaria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 205.081,
+  "t1": 215.888,
+  "tipo": "video",
+  "texto": "Y mucha gente no lo hace, por miedo a perderla. Al hacerla legendaria vuelve a quince. Pero te devuelve todos los puntos que gastaste en sus ventajas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.888,
+  "t1": 223.524,
+  "tipo": "video",
+  "texto": "y puedes volver a subirla. Sin eso, el nivel máximo es el ochenta y uno. Con eso, no hay techo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.524,
+  "t1": 230.941,
+  "tipo": "video",
+  "texto": "a nivel doscientos cincuenta y dos tienes puntos para todas las ventajas del juego. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 230.941,
+  "t1": 241.627,
+  "tipo": "video",
+  "texto": "haz legendaria la que ya no usas, y pon esos puntos donde te falten. Herrería a cien después de forjarte la armadura de dragón es el ejemplo perfecto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.627,
+  "t1": 248.095,
+  "tipo": "video",
+  "texto": "Ya no la necesitas. Recicla. Antes de seguir, gracias a los que comentan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.095,
+  "t1": 256.175,
+  "tipo": "video",
+  "texto": "Esta semana llegaron muchos jugadores nuevos. Baruch de Spinoza es nuevo en el juego, y dice que no sabía ninguna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 256.175,
+  "t1": 267.005,
+  "tipo": "video",
+  "texto": "Zack acaba de llegar a Skyrim, y dice que estos videos le han ayudado muchísimo. Y Dante Meira va a ir con cuidado en su próxima partida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.005,
+  "t1": 275.273,
+  "tipo": "video",
+  "texto": "Baruch, con ese nombre, la filosofía ya la traes. Lo que te falta es dormir bien. Que es justo el siguiente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.273,
+  "t1": 283.675,
+  "tipo": "video",
+  "texto": "Número dieciséis. Dormir en cualquier saco. Cuando duermes, el juego te da una bonificación de experiencia a",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.675,
+  "t1": 290.368,
+  "tipo": "video",
+  "texto": "todas las habilidades durante ocho horas de juego. Pero depende de dónde duermas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 290.368,
+  "t1": 301.64,
+  "tipo": "video",
+  "texto": "En un saco de una cueva, o en una cama ajena: Descansado, un cinco por ciento. Si duermes en tu propia casa, o en una cama alquilada en la posada:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.64,
+  "t1": 309.095,
+  "tipo": "video",
+  "texto": "Bien descansado, un diez por ciento. Y si estás casado y duermes en la casa donde está tu pareja:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.095,
+  "t1": 317.856,
+  "tipo": "video",
+  "texto": "un quince por ciento. Y esperar sentado en una silla te cura igual, pero no te da nada. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.856,
+  "t1": 324.839,
+  "tipo": "video",
+  "texto": "antes de una sesión de subir habilidades, una cama en la posada. Y si puedes, cásate.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 324.839,
+  "t1": 335.777,
+  "tipo": "video",
+  "texto": "El amor en Skyrim existe. Y se mide en experiencia. Número quince. Encantar con gemas grandes para subir Encantamiento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.777,
+  "t1": 345.246,
+  "tipo": "video",
+  "texto": "Cada vez que encantas algo, ganas la misma experiencia. Da igual el objeto, el encantamiento, o el tamaño del alma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.246,
+  "t1": 353.756,
+  "tipo": "video",
+  "texto": "Una daga de hierro con una gema insignificante sube lo mismo que una armadura daédrica con una gran gema de alma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 353.756,
+  "t1": 360.2,
+  "tipo": "video",
+  "texto": "Y encima, esa daga encantada se vende por más de lo que te costó. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 360.2,
+  "t1": 369.569,
+  "tipo": "video",
+  "texto": "para subir, dagas de hierro y gemas pequeñas. Las grandes, para el equipo final, cuando la habilidad ya esté alta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 369.569,
+  "t1": 377.93,
+  "tipo": "video",
+  "texto": "Gastar una gran gema de alma para subir lo mismo que con una pequeña es como pagar la posada con un diamante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 377.93,
+  "t1": 385.472,
+  "tipo": "video",
+  "texto": "Número catorce. Soltar la flecha antes de tiempo. Disparas a medio tensar para ir más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.472,
+  "t1": 395.776,
+  "tipo": "video",
+  "texto": "Y le quitas a la flecha hasta dos tercios del daño. Y apuntar a la cabeza no sirve de nada: en Skyrim no hay daño extra por tiro a la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.776,
+  "t1": 404.321,
+  "tipo": "video",
+  "texto": "Solo fallas más. La flecha, además, sube un poco a media distancia: hay que apuntar algo más abajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.321,
+  "t1": 414.657,
+  "tipo": "video",
+  "texto": "Y muy lejos, cae. Cómo hacerlo bien: tensa hasta el final, apunta al pecho, y recoge las flechas del cadáver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 414.657,
+  "t1": 422.93,
+  "tipo": "video",
+  "texto": "El tiro a la cabeza es para las películas. En Skyrim, el pecho paga lo mismo y es más grande.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.93,
+  "t1": 429.871,
+  "tipo": "video",
+  "texto": "Por cierto, Esteban Moreno escribió: «Pura IA en este video. Qué pena».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.871,
+  "t1": 437.93,
+  "tipo": "video",
+  "texto": "Pena da soltar la flecha a medio tensar, Esteban. Aquí, por lo menos, se tensa hasta el final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 437.93,
+  "t1": 447.445,
+  "tipo": "video",
+  "texto": "Número trece. Gastar puntos en Experimentador. Para saber qué hace un ingrediente, te lo comes, y te muestra su primer efecto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 447.445,
+  "t1": 453.839,
+  "tipo": "video",
+  "texto": "Para ver los demás, mucha gente compra Experimentador, la ventaja de Alquimia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 453.839,
+  "t1": 461.807,
+  "tipo": "video",
+  "texto": "Pero entre ella y las ventajas que pide antes, se te van seis puntos. Y no cambia nada de tus pociones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 461.807,
+  "t1": 472.689,
+  "tipo": "video",
+  "texto": "Todos los efectos de un ingrediente existen aunque no los conozcas. Si mezclas dos que comparten uno, sale la poción, y lo descubres igual.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.689,
+  "t1": 478.667,
+  "tipo": "video",
+  "texto": "Y el juego te marca en gris las combinaciones que ya probaste. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 478.667,
+  "t1": 489.506,
+  "tipo": "video",
+  "texto": "mezcla de dos en dos, y guarda esos seis puntos para algo que sí mate. Número doce. Beberte dos pociones iguales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 489.506,
+  "t1": 498.484,
+  "tipo": "video",
+  "texto": "Llega el jefe, y te bebes tres pociones de resistir fuego, para ir sobrado. Los efectos de las pociones no se suman entre sí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 498.484,
+  "t1": 507.493,
+  "tipo": "video",
+  "texto": "Solo cuenta la más fuerte. Las otras dos te las bebiste para nada. Lo que sí se suma es la poción con los encantamientos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.493,
+  "t1": 512.858,
+  "tipo": "video",
+  "texto": "un anillo de resistir fuego y una poción, sí van juntos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 512.858,
+  "t1": 526.704,
+  "tipo": "video",
+  "texto": "Y las pociones de reforzar Restauración mejoran tus hechizos de curación. No tus pociones de curación. Cómo hacerlo bien: una poción por efecto, y el resto de la ayuda, en el equipo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 526.704,
+  "t1": 532.93,
+  "tipo": "video",
+  "texto": "Tres pociones de fuego. Una funciona. Las otras dos son agua cara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 532.93,
+  "t1": 542.147,
+  "tipo": "video",
+  "texto": "Número once. Mejorar sin la ventaja del material. Subes Herrería a cien, vas a la piedra de afilar con tu espada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.147,
+  "t1": 550.589,
+  "tipo": "video",
+  "texto": "y no pasa de Perfecto. Y no entiendes por qué. Sin la ventaja de ese material, a cien te quedas en Perfecto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.589,
+  "t1": 555.016,
+  "tipo": "video",
+  "texto": "Con la ventaja, llegas a Legendario desde noventa y uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 555.016,
+  "t1": 567.459,
+  "tipo": "video",
+  "texto": "Y si el arma ya está encantada, no puedes mejorarla sin Herrería arcana, la ventaja de nivel sesenta. Cómo hacerlo bien: mejora el material del que tengas la ventaja,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.459,
+  "t1": 574.476,
+  "tipo": "video",
+  "texto": "mejora antes de encantar, y bébete una poción de reforzar herrería antes de tocar la piedra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 574.476,
+  "t1": 582.777,
+  "tipo": "video",
+  "texto": "Cien de Herrería, y la espada todavía te pide un papel. Como un trabajo que pide experiencia para el primer empleo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 582.777,
+  "t1": 591.977,
+  "tipo": "video",
+  "texto": "Y gracias también a Jack Marston, que le tiene cariño a este juego desde dos mil once: fue el primero que jugó en su Xbox trescientos sesenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 591.977,
+  "t1": 601.447,
+  "tipo": "video",
+  "texto": "Un regalo de cumpleaños. Jack, si juegas desde dos mil once, este video es para ti. Son quince años haciéndolo mal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 601.447,
+  "t1": 610.274,
+  "tipo": "video",
+  "texto": "Y gracias también al guerrero de los comentarios, A Warrior, que nos pidió que sigamos con nuestro trabajo. Aquí seguimos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.274,
+  "t1": 618.493,
+  "tipo": "video",
+  "texto": "Número diez. Apilar resistencia a la magia sin control. Anillo, collar, escudo y poción,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 618.493,
+  "t1": 627.398,
+  "tipo": "video",
+  "texto": "todo de resistir magia, hasta pasarte del cien. La resistencia a la magia tiene un tope: ochenta y cinco por ciento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 627.398,
+  "t1": 635.894,
+  "tipo": "video",
+  "texto": "Lo que pongas encima, se pierde. Pero hay un detalle: la resistencia al fuego se aplica después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 635.894,
+  "t1": 644.849,
+  "tipo": "video",
+  "texto": "Una bola de fuego de cien, con ochenta y cinco de magia, se queda en quince. Y con ochenta y cinco de fuego encima, en dos y cuarto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 644.849,
+  "t1": 650.644,
+  "tipo": "video",
+  "texto": "Eso es casi un noventa y ocho por ciento menos de daño. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 650.644,
+  "t1": 662.93,
+  "tipo": "video",
+  "texto": "no pases de ochenta y cinco en ninguna, y reparte entre la mágica y la del elemento de tu enemigo. El dragón de fuego escupe. Y tú, como si lloviera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.93,
+  "t1": 669.316,
+  "tipo": "video",
+  "texto": "Número nueve. Malgastar las gemas de alma. Llevas una gran gema vacía,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 669.316,
+  "t1": 678.262,
+  "tipo": "video",
+  "texto": "le lanzas Trampa de alma a un conejo, y lo matas. El alma entra siempre en la gema vacía más pequeña donde quepa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 678.262,
+  "t1": 688.051,
+  "tipo": "video",
+  "texto": "Si solo llevas grandes, el alma del conejo se queda con una gran gema entera. Y vale lo mismo que una insignificante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 688.051,
+  "t1": 696.777,
+  "tipo": "video",
+  "texto": "La Estrella de Azura, igual: es una gran gema que se puede reutilizar, y se gasta igual con un alma pequeña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 696.777,
+  "t1": 705.423,
+  "tipo": "video",
+  "texto": "Cómo hacerlo bien: lleva gemas pequeñas vacías para los bichos pequeños, y guarda las grandes para los grandes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.423,
+  "t1": 712.841,
+  "tipo": "video",
+  "texto": "Un conejo en una gran gema. Como un señor solo en un autobús de cincuenta plazas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 712.841,
+  "t1": 721.162,
+  "tipo": "video",
+  "texto": "Número ocho. Lanzar con las dos manos. Pones la misma bola de fuego en las dos manos, y disparas a la vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.162,
+  "t1": 731.592,
+  "tipo": "video",
+  "texto": "Para hacer más daño, o para subir más rápido. Sin la ventaja de lanzamiento doble de esa escuela, es lo mismo que lanzar dos veces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 731.592,
+  "t1": 737.812,
+  "tipo": "video",
+  "texto": "Con la ventaja, haces dos veces y pico el efecto, pero gastas casi el triple de magia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 737.812,
+  "t1": 748.974,
+  "tipo": "video",
+  "texto": "Un diez por ciento más de daño, por un cuarenta por ciento más de coste. Y la experiencia: un lanzamiento doble da lo mismo que uno con una sola mano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 748.974,
+  "t1": 755.281,
+  "tipo": "video",
+  "texto": "Lo único bueno es el aturdimiento de Impacto, la ventaja de Destrucción de nivel cuarenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 755.281,
+  "t1": 765.386,
+  "tipo": "video",
+  "texto": "Cómo hacerlo bien: para subir, una mano y después la otra. El doble, solo cuando necesites tumbar a alguien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 765.386,
+  "t1": 772.148,
+  "tipo": "video",
+  "texto": "Y Petrusco dice que el video es muy gracioso, pero que la voz de IA es tristísima.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 772.148,
+  "t1": 782.75,
+  "tipo": "video",
+  "texto": "Gracias por lo de gracioso. Tristísimo es gastar casi el triple de magia por un diez por ciento más de daño. Y encima, sin subir más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 782.75,
+  "t1": 792.014,
+  "tipo": "video",
+  "texto": "Número siete. Ir sobrecargado. Te pasaste del peso, no puedes viajar rápido, y caminas media hora hasta Carrera Blanca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.014,
+  "t1": 799.299,
+  "tipo": "video",
+  "texto": "A paso de procesión. Montado a caballo, puedes viajar rápido aunque vayas sobrecargado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 799.299,
+  "t1": 806.319,
+  "tipo": "video",
+  "texto": "Y beberte una poción de reforzar aguante para cargar más no sirve: la carga sale de tu aguante base.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 806.319,
+  "t1": 815.358,
+  "tipo": "video",
+  "texto": "La que sí sirve es la Poción de fuerza. Y La piedra del corcel, al noroeste de Soledad: cien de carga más,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 815.358,
+  "t1": 827.114,
+  "tipo": "video",
+  "texto": "y la armadura que llevas puesta no pesa nada. Cómo hacerlo bien: caballo, Poción de fuerza, o la piedra del corcel si vas con armadura pesada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 827.114,
+  "t1": 832.843,
+  "tipo": "video",
+  "texto": "Y no. Esas cuarenta espadas de hierro no te van a hacer rico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 832.843,
+  "t1": 841.41,
+  "tipo": "video",
+  "texto": "Número seis. El ataque furtivo con un martillo. Te agachas detrás del bandido, con tu martillo de guerra a dos manos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 841.41,
+  "t1": 849.228,
+  "tipo": "video",
+  "texto": "esperando el golpe del siglo. Un arma a dos manos multiplica el ataque furtivo por dos. Siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 849.228,
+  "t1": 860.742,
+  "tipo": "video",
+  "texto": "No hay ninguna ventaja que lo suba. Es lo mismo que un puñetazo. Una espada de una mano hace el triple, y seis veces con Puñalada por la espalda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 860.742,
+  "t1": 866.048,
+  "tipo": "video",
+  "texto": "El arco, el doble, y el triple con Puntería mortífera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 866.048,
+  "t1": 877.092,
+  "tipo": "video",
+  "texto": "Y el veneno y el encantamiento no se multiplican: solo el daño del arma. Además, cualquier arma que no sea una daga hace ruido al atacar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 877.092,
+  "t1": 886.27,
+  "tipo": "video",
+  "texto": "Cómo hacerlo bien: para entrar sin que te vean, arma de una mano o arco. El martillo, para cuando ya te vieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 886.27,
+  "t1": 892.93,
+  "tipo": "video",
+  "texto": "Agacharse con un martillo de guerra no es sigilo. Es una amenaza con aviso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 892.93,
+  "t1": 902.048,
+  "tipo": "video",
+  "texto": "Número cinco. Leer los libros de habilidad en cuanto los encuentras. Cada libro de habilidad te sube un nivel en esa habilidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 902.048,
+  "t1": 909.759,
+  "tipo": "video",
+  "texto": "Uno. Sin importar si la tienes a quince o a noventa. Pero subir de quince a dieciséis cuesta muy poco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 909.759,
+  "t1": 918.754,
+  "tipo": "video",
+  "texto": "De noventa a noventa y uno, unas treinta y tres veces más. Leído al principio, el libro te regala casi nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 918.754,
+  "t1": 927.492,
+  "tipo": "video",
+  "texto": "Leído al final, te ahorra horas. Y no puedes guardarlo sin leer: al cogerlo del mundo, se lee solo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 927.492,
+  "t1": 935.694,
+  "tipo": "video",
+  "texto": "El truco es que lo recoja tu seguidor. Cómo hacerlo bien: pídele a tu seguidor que coja los libros,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 935.694,
+  "t1": 944.11,
+  "tipo": "video",
+  "texto": "y léelos cuando la habilidad esté alta. Mejor aún, bien descansado. Número cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 944.11,
+  "t1": 954.19,
+  "tipo": "video",
+  "texto": "Ponerte una diadema. Te quitas el casco porque la diadema encantada se ve mejor. O mezclas una pieza ligera con tres pesadas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 954.19,
+  "t1": 962.39,
+  "tipo": "video",
+  "texto": "Bien pertrechado, en armadura pesada, y A medida, en ligera, te dan un veinticinco por ciento más de armadura.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 962.39,
+  "t1": 969.55,
+  "tipo": "video",
+  "texto": "Pero solo con cabeza, pecho, manos y pies del mismo tipo. Y Conjunto, a nivel setenta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 969.55,
+  "t1": 980.321,
+  "tipo": "video",
+  "texto": "otro veinticinco por ciento si las cuatro piezas son del mismo material. Una diadema no es armadura. Sin casco, pierdes las dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 980.321,
+  "t1": 987.801,
+  "tipo": "video",
+  "texto": "Cómo hacerlo bien: cuatro piezas del mismo tipo y del mismo material. Y el encantamiento de la diadema,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 987.801,
+  "t1": 995.21,
+  "tipo": "video",
+  "texto": "ponlo en el casco. La diadema te queda preciosa. Al dragón también le va a gustar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 995.21,
+  "t1": 1006.085,
+  "tipo": "video",
+  "texto": "Un momento. De cada cien personas que ven este canal, solo trece están suscritas. Somos casi siete mil trescientos, y vamos camino de diez mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1006.085,
+  "t1": 1012.93,
+  "tipo": "video",
+  "texto": "Si este video te salvó una partida, suscribirte es gratis. Y no se puede hacer mal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1012.93,
+  "t1": 1024.651,
+  "tipo": "video",
+  "texto": "Número tres. No usar el golpe con escudo. Solo bloqueas, o solo pegas. Y te comes el ataque poderoso del draugr una y otra vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1024.651,
+  "t1": 1029.271,
+  "tipo": "video",
+  "texto": "Con el bloqueo pulsado, si atacas, das un golpe con el escudo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1029.271,
+  "t1": 1039.317,
+  "tipo": "video",
+  "texto": "Aturde, e interrumpe los ataques poderosos. Y en los dragones, los ataques poderosos son los gritos. Si está en el suelo y toma aire,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1039.317,
+  "t1": 1048.491,
+  "tipo": "video",
+  "texto": "el golpe con escudo le corta el grito. Funciona también con un arma a dos manos, sin escudo. Y con una antorcha en la mano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1048.491,
+  "t1": 1058.406,
+  "tipo": "video",
+  "texto": "el golpe prende fuego. Cómo hacerlo bien: espera a que el enemigo cargue el golpe, y golpéale tú primero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1058.406,
+  "t1": 1065.43,
+  "tipo": "video",
+  "texto": "Cortarle el grito a un dragón con un escudo de madera. Eso es Skyrim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1065.43,
+  "t1": 1072.629,
+  "tipo": "video",
+  "texto": "Número dos. Darle tu mejor equipo al seguidor. Le das a Lydia doscientas flechas de ébano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1072.629,
+  "t1": 1080.152,
+  "tipo": "video",
+  "texto": "tu espada mejorada a Legendario, y un anillo de reforzar a una mano. Y crees que lo usa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1080.152,
+  "t1": 1090.642,
+  "tipo": "video",
+  "texto": "Todo seguidor lleva un arco de caza escondido, con flechas de hierro que no ves. Y si le das una sola flecha, la dispara para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1090.642,
+  "t1": 1100.975,
+  "tipo": "video",
+  "texto": "Es un fallo del juego que nunca se arregló sin parches de la comunidad. Elige él lo que se pone, y muchas veces escoge la versión sin mejorar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1100.975,
+  "t1": 1107.917,
+  "tipo": "video",
+  "texto": "Y los encantamientos de reforzar habilidad no le sirven de nada. Cómo hacerlo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1107.917,
+  "t1": 1117.5,
+  "tipo": "video",
+  "texto": "dale una flecha buena y quédate las otras ciento noventa y nueve. Y en vez de reforzar habilidad, dale armadura y resistencias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1117.5,
+  "t1": 1125.93,
+  "tipo": "video",
+  "texto": "Lydia no necesita doscientas flechas. Necesita una. Y que no te pongas delante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1125.93,
+  "t1": 1133.122,
+  "tipo": "video",
+  "texto": "Y el número uno. La piedra del amante. Tiene fama de ser la mejor piedra guardiana:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1133.122,
+  "t1": 1142.113,
+  "tipo": "video",
+  "texto": "todas tus habilidades suben un quince por ciento más rápido. Pero mientras la tienes activa, dormir deja de darte bonificación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1142.113,
+  "t1": 1151.615,
+  "tipo": "video",
+  "texto": "Ni Descansado, ni Bien descansado. Nada. Haz la cuenta. La piedra del ladrón da un veinte por ciento a las habilidades de sigilo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1151.615,
+  "t1": 1159.436,
+  "tipo": "video",
+  "texto": "Con Bien descansado encima, treinta. Y un diez en todo lo demás. Y si estás casado y duermes en casa:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1159.436,
+  "t1": 1169.681,
+  "tipo": "video",
+  "texto": "treinta y cinco por ciento en lo tuyo, y quince en todo lo demás. Lo mismo que la del amante, y más del doble en lo que de verdad usas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1169.681,
+  "t1": 1175.905,
+  "tipo": "video",
+  "texto": "La del amante solo compensa a los hombres lobo, que ya no reciben nada por dormir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1175.905,
+  "t1": 1184.807,
+  "tipo": "video",
+  "texto": "Cómo hacerlo bien: la piedra guardiana de tu estilo, el guerrero, el mago o el ladrón, y una cama propia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1184.807,
+  "t1": 1195.432,
+  "tipo": "video",
+  "texto": "Y sí. En el video de las builds rotas, yo te mandé a la piedra del amante. Llevamos años haciéndolo mal. Tú y yo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1195.432,
+  "t1": 1202.247,
+  "tipo": "video",
+  "texto": "Este es el top. De un tendero sin oro, a una piedra que te roba el descanso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1202.247,
+  "t1": 1211.086,
+  "tipo": "video",
+  "texto": "Ahora te toca a ti. ¿Cuántas hacías mal? ¿Y cuál te dolió más? Déjalo en los comentarios: los leo todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1211.086,
+  "t1": 1219.706,
+  "tipo": "video",
+  "texto": "Y suscríbete, que vamos camino de diez mil. Y si prefieres un mundo donde todos lo hicieron mal, empezando por las bombas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1219.706,
+  "t1": 1228.125,
+  "tipo": "video",
+  "texto": "Radio Yermo, nuestro canal hermano, es todo Fallout. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "belethor": {
+  "url": "https://images.uesp.net/thumb/8/87/SR-npc-Belethor.jpg/800px-SR-npc-Belethor.jpg"
+ },
+ "comerciante_cauce": "Riverwood Trader",
+ "inversor": "Investor",
+ "oso": "Bear (Skyrim)",
+ "montaraz": "Ranger (Perk)",
+ "draugr": "Draugr (Skyrim)",
+ "armadura_dragon": "Dragonplate Armor (Skyrim)",
+ "yegua_abanderada": "The Bannered Mare",
+ "hogar_brisa": "Breezehome",
+ "saco": "Bedroll",
+ "gigante_dormido": "Sleeping Giant Inn",
+ "encantador": "Arcane Enchanter (Skyrim)",
+ "gema_insignificante": "Petty Soul Gem (Skyrim)",
+ "gran_gema": "Grand Soul Gem (Skyrim)",
+ "gema_negra": "Black Soul Gem (Skyrim)",
+ "estrella_azura": "Azura's Star (Skyrim)",
+ "daga_hierro": "Iron Dagger (Skyrim)",
+ "armadura_daedrica": "Daedric Armor (Skyrim)",
+ "conejo": "Hare (Skyrim)",
+ "arco_caza": "Hunting Bow (Skyrim)",
+ "flecha_ebano": "Ebony Arrow (Skyrim)",
+ "farengar": "Farengar Secret-Fire",
+ "caldero_arcadia": "Arcadia's Cauldron",
+ "arcadia": "Arcadia",
+ "laboratorio_alquimia": {
+  "url": "https://images.uesp.net/thumb/7/7a/SR-activity-Alchemy_Lab.jpg/800px-SR-activity-Alchemy_Lab.jpg"
+ },
+ "pocion_fuego": "Potion of Resist Fire (Skyrim)",
+ "anillo": "Gold Ring (Skyrim)",
+ "piedra_afilar": "Grindstone",
+ "adrianne": "Adrianne Avenicci",
+ "doncella_guerrera": "Warmaiden's",
+ "dragon": "Dragon (Skyrim)",
+ "trampa_alma": "Soul Trap (Skyrim)",
+ "pocion_fuerza": "Potions of Strength (Skyrim)",
+ "piedra_corcel": {
+  "url": "https://images.uesp.net/thumb/0/0e/SR-place-The_Steed_Stone.jpg/800px-SR-place-The_Steed_Stone.jpg"
+ },
+ "caballo": "Horse (Skyrim)",
+ "arvak": "Arvak",
+ "martillo": "Steel Warhammer (Skyrim)",
+ "bandido": {
+  "url": "https://images.uesp.net/thumb/a/ac/SR-npc-Bandit_27.jpg/800px-SR-npc-Bandit_27.jpg"
+ },
+ "libro_habilidad": "Skill Books (Skyrim)",
+ "diadema": "Circlets",
+ "casco_acero": "Steel Helmet (Skyrim)",
+ "escudo": "Shields (Skyrim)",
+ "antorcha": "Torch (Skyrim)",
+ "lydia": {
+  "url": "https://images.uesp.net/thumb/6/68/SR-npc-Lydia.jpg/800px-SR-npc-Lydia.jpg"
+ },
+ "piedra_amante": {
+  "url": "https://images.uesp.net/thumb/9/9a/SR-place-Lover_Stone.jpg/800px-SR-place-Lover_Stone.jpg"
+ },
+ "piedras_guardianas": "The Guardian Stones",
+ "piedra_ladron": "The Thief Stone (Skyrim)",
+ "piedra_guerrero": "The Warrior Stone (Skyrim)",
+ "piedra_mago": "The Mage Stone (Skyrim)",
+ "hombre_lobo": "Werewolf (Skyrim)"
+}

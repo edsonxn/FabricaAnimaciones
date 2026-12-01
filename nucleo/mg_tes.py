@@ -59,6 +59,17 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   red(titulo, personas, nexos, pasos)          RELACIONES E INTENCIONES: medallones con «QUIERE: …», nexos animados por tipo
                                                (alianza, odio, traición con daga, manipula con hilo de títere, lealtad,
                                                matrimonio), iconos, cámara que se acerca al foco, «rompe» y «cambia»
+  tes_armaduras_poderosas (18-nov-2026): tope(...) · conjunto(...)
+  tes_pierdes_siempre (26-nov-2026):
+  perdido(titulo, ruta, nombre, causa, evitar, sello, remate)   ficha «LO QUE PIERDES»: qué, cómo; en la marca 2 el retrato
+                                               se apaga, candado rojo en la esquina y sello PERDIDO PARA SIEMPRE; marca 3 = cómo evitarlo
+  bifurcacion(titulo, raiz, [(ruta, nombre, [cosas]), …], elige, sello, remate)   decisión con dos ramas: la elegida en oro,
+                                               la otra gris, tachada y con sello PERDIDO
+  tes_haces_mal (30-nov-2026):
+  mal_bien(titulo, (ruta, mal), (ruta, bien), dato, remate)   LO QUE HACES (aspa + sello MAL) / HAZLO ASÍ (oro + palomita)
+  multiplicador(titulo, base, [(etiqueta, mult, i)], unidad)  el número que se dispara ×N en cada marca y tiembla al llegar
+  carrera(titulo, [(etiqueta, bonus_pct, color)], meta)       barras de experiencia que corren a la vez; la más rápida, PRIMERO
+  carga(titulo, maximo, [(nombre, peso, i)], sin_peso)        la mochila: contador de peso, SOBRECARGADO; lo que no pesa en oro
 """
 import math
 import os
@@ -137,7 +148,7 @@ def _humo(w, h, titulo=None):
         M = 60
         im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
         m = Image.new("L", im.size, 0)
-        ImageDraw.Draw(m).rounded_rectangle((M + 10, M + 10, M + w - 10, M + h - 10), 40, fill=205)
+        ImageDraw.Draw(m).rounded_rectangle((M + 10, M + 10, M + w - 10, M + h - 10), 40, fill=232)  # 30-nov-2026: 205 dejaba pasar el HUD del juego
         m = m.filter(ImageFilter.GaussianBlur(26))
         negro = Image.new("RGBA", im.size, (6, 6, 8, 255))
         negro.putalpha(m)
@@ -176,7 +187,7 @@ def mision(arriba, titulo, ancho=1500, color_titulo=HUESO):
         M = 40
         im = Image.new("RGBA", (ancho + 2 * M, h + 2 * M), (0, 0, 0, 0))
         sh = Image.new("L", im.size, 0)
-        ImageDraw.Draw(sh).rounded_rectangle((M + ancho * .18, M + 20, M + ancho * .82, M + h - 10), 60, fill=150)
+        ImageDraw.Draw(sh).rounded_rectangle((M + ancho * .12, M + 14, M + ancho * .88, M + h - 4), 60, fill=215)  # 30-nov-2026: 150 dejaba leer el texto del clip
         sombra = Image.new("RGBA", im.size, (0, 0, 0, 255))
         sombra.putalpha(sh.filter(ImageFilter.GaussianBlur(30)))
         im.alpha_composite(sombra)
@@ -487,7 +498,7 @@ def _retrato(ruta, w, h, gris=0.0):
             im = im.crop(im.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox())
             esc = min((w - 24) / im.width, (h - 24) / im.height)
             im = im.resize((max(2, int(im.width * esc)), max(2, int(im.height * esc))), Image.LANCZOS)
-            fondo = Image.new("RGBA", (w, h), (30, 28, 26, 255))
+            fondo = Image.new("RGBA", (w, h), (86, 78, 66, 255))  # 30-nov-2026: sobre (30,28,26) el objeto oscuro y en gris desaparecía
             fondo.alpha_composite(im, ((w - im.width) // 2, (h - im.height) // 2))
             im = fondo
         else:
@@ -3588,5 +3599,328 @@ def conjunto(titulo, piezas, bonus=None, ancho=1500):
         if bonus and dt >= mk[bonus[1]]:
             s = _pop(dt - mk[bonus[1]], .35)
             _texto(d, (M + cx, M + h - 46), bonus[0].upper(), fuente("Bold Condensed", max(8, int(46 * s))), ORO, "mm", track=3)
+        return _salida(im, dt)
+    return fn
+
+
+# ------------------------------------------------------------------ tes_pierdes_siempre (26-nov-2026)
+def _candado(d, cx, cy, s, u, color=SANGRE):
+    """Candado que cae y se cierra (u 0..1): el arco baja en la segunda mitad."""
+    if u <= 0:
+        return
+    k = 1 + 1.2 * (1 - _eo(u / .5))
+    s = s * k
+    a = int(255 * min(1.0, u / .2))
+    bw, bh = 1.0 * s, .78 * s
+    cierre = _eo((u - .5) / .3)
+    ay = cy - bh * .5 - .42 * s * (1 - cierre) * .6
+    d.arc([cx - .34 * s, ay - .46 * s, cx + .34 * s, ay + .30 * s], 180, 360, fill=color + (a,), width=max(3, int(.11 * s)))
+    d.line([(cx - .34 * s, ay - .08 * s), (cx - .34 * s, cy - bh * .5)], fill=color + (a,), width=max(3, int(.11 * s)))
+    d.line([(cx + .34 * s, ay - .08 * s), (cx + .34 * s, cy - bh * .5 + (1 - cierre) * -.25 * s)], fill=color + (a,),
+           width=max(3, int(.11 * s)))
+    d.rounded_rectangle([cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2], int(.12 * s), fill=color + (a,))
+    d.ellipse([cx - .09 * s, cy - .14 * s, cx + .09 * s, cy + .04 * s], fill=(20, 8, 8, a))
+    d.rectangle([cx - .035 * s, cy, cx + .035 * s, cy + .2 * s], fill=(20, 8, 8, a))
+
+
+def perdido(titulo, ruta, nombre, causa, evitar=None, sello="PERDIDO PARA SIEMPRE", remate=None, ancho=1500):
+    """LO QUE PIERDES PARA SIEMPRE: retrato real a la izquierda; a la derecha, en una marca cada una, «QUÉ PIERDES» (nombre),
+    «CÓMO SE PIERDE» (causa) y, en la marca 2, el retrato se apaga a gris, cae un candado rojo y el sello `sello`.
+    evitar = texto en oro «CÓMO EVITARLO» en la marca 3 (opcional). remate = (texto, i_marca)."""
+    h = 640 + (70 if evitar else 0) + (80 if remate else 0)
+    RW, RH = 420, 470
+    fm, fb = fuente("SemiBold Condensed", 30), fuente("Bold Condensed", 50)
+    fc = fuente("SemiBold Condensed", 40)
+    tx0 = 70 + RW + 70
+    tw = ancho - tx0 - 70
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        ms = [m for m in marcas if m is not None] or [0.0]
+        mk = ms + [ms[-1]] * 6
+        x, y = M + 70, M + 130
+        g = _eo((dt - mk[2]) / .8) if dt >= mk[2] else 0.0
+        if ruta and os.path.exists(ruta):
+            _pega(im, _retrato(ruta, RW, RH, gris=g), x, y, _eo(dt / .4))
+        _marco(d, x, y, RW, RH, SANGRE if g > .5 else HUESO, 255 * _eo(dt / .4))
+        yy = y + 10
+        for i, (eti, txt, f, col) in enumerate((("QUÉ PIERDES", nombre, fb, HUESO), ("CÓMO SE PIERDE", causa, fc, HUESO))):
+            if dt < mk[i]:
+                continue
+            al = 255 * _eo((dt - mk[i]) / .35)
+            _texto(d, (M + tx0, yy), eti, fm, ORO, "la", al, track=4)
+            yy += 44
+            for ln in _partir(d, txt, f, tw):
+                _texto(d, (M + tx0, yy), ln, f, col, "la", al)
+                yy += int(f.size * 1.18)
+            yy += 30
+        if dt >= mk[2]:
+            u = (dt - mk[2]) / .9
+            _candado(d, x + RW - 70, y + RH - 72, 104, min(1.0, u))      # en la esquina: la cara se sigue viendo (R44)
+            _sello(im, M + tx0 + tw / 2, max(yy + 70, y + RH - 40), sello, min(1.0, (dt - mk[2] - .35) / .8), tam=56)
+        if evitar and dt >= mk[3]:
+            al = 255 * _eo((dt - mk[3]) / .35)
+            _texto(d, (M + ancho / 2, M + 130 + RH + 60), "CÓMO EVITARLO · " + evitar.upper(), fuente("SemiBold Condensed", 36),
+                   ORO, "mm", al, track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def bifurcacion(titulo, raiz, ramas, elige=0, sello="PERDIDO", remate=None, ancho=1700):
+    """Dos caminos que salen de una decisión: arriba `raiz` (texto); abajo dos ramas [(ruta|None, nombre, [lo que da, …])].
+    Marca 0: crecen las dos ramas y sus casillas; marca 1: la rama `elige` se enciende en oro y la otra se apaga a gris, se
+    tacha y recibe el sello `sello`; remate = (texto, i_marca)."""
+    h = 780 + (80 if remate else 0)
+    W, RH = 560, 280
+    fr = fuente("Bold Condensed", 46)
+    fn_, fi = fuente("Bold Condensed", 40), fuente("SemiBold Condensed", 32)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        ms = [m for m in marcas if m is not None] or [0.0]
+        mk = ms + [ms[-1]] * 4
+        cx = M + ancho / 2
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (cx, M + 150), raiz.upper(), fr, HUESO, "mm", a0, track=3)
+        d.ellipse([cx - 9, M + 196, cx + 9, M + 214], fill=HUESO + (int(a0),))
+        dec = dt >= mk[1]
+        ud = _eo((dt - mk[1]) / .6) if dec else 0.0
+        for j, (ruta, nom, cosas) in enumerate(ramas[:2]):
+            u = _eo((dt - mk[0]) / .8)
+            bx = M + (ancho / 4 if j == 0 else 3 * ancho / 4)
+            by = M + 300
+            elegida = j == elige
+            col = ORO if (dec and elegida) else (GRIS if dec else HUESO)
+            al = 255 * (1 - .45 * ud) if (dec and not elegida) else 255
+            pts = _bez((cx, M + 214), (bx, M + 214), (bx, by), 40)
+            n = max(2, int(len(pts) * u))
+            d.line(pts[:n], fill=col + (int(al),), width=6 if (dec and elegida) else 4)
+            if u < .98:
+                continue
+            x0 = bx - W / 2
+            ir = 0
+            if ruta and os.path.exists(ruta):
+                r = _retrato(ruta, 190, 230, gris=ud if (dec and not elegida) else 0.0)
+                _pega(im, r, x0, by + 10, _eo((dt - mk[0] - .8) / .3))
+                _marco(d, x0, by + 10, 190, 230, col, al)
+                ir = 220
+            _texto(d, (x0 + ir, by + 30), nom.upper(), fn_, col, "la", al, track=2)
+            yy = by + 90
+            for c in cosas:
+                for ln in _partir(d, "· " + c, fi, W - ir):
+                    _texto(d, (x0 + ir, yy), ln, fi, HUESO if not (dec and not elegida) else GRIS, "la", al)
+                    yy += 40
+            if dec and not elegida:
+                _tacha(d, x0 - 10, by, W + 20, RH, min(1.0, (dt - mk[1]) / .5))
+                _sello(im, bx, by + RH + 70, sello, min(1.0, (dt - mk[1] - .3) / .8), tam=50)
+            if dec and elegida:
+                _texto(d, (bx, by + RH + 70), "TU ELECCIÓN", fuente("Bold Condensed", 40), ORO, "mm", 255 * ud, track=4)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+# ------------------------------------------------------------------ tes_haces_mal (30-nov-2026)
+def _palomita(d, x, y, s, u, color=ORO, ancho=12):
+    """Palomita (check) que se dibuja en dos trazos (u 0..1)."""
+    if u <= 0:
+        return
+    p0, p1, p2 = (x, y + .55 * s), (x + .35 * s, y + .9 * s), (x + s, y + .1 * s)
+    u1 = min(1.0, u / .4)
+    d.line([p0, (p0[0] + (p1[0] - p0[0]) * u1, p0[1] + (p1[1] - p0[1]) * u1)], fill=color + (255,), width=ancho)
+    if u > .4:
+        u2 = min(1.0, (u - .4) / .6)
+        d.line([p1, (p1[0] + (p2[0] - p1[0]) * u2, p1[1] + (p2[1] - p1[1]) * u2)], fill=color + (255,), width=ancho)
+
+
+def mal_bien(titulo, mal, bien, dato=None, remate=None, ancho=1700):
+    """LO QUE HACES / HAZLO ASÍ: dos columnas. mal = (ruta|None, texto), bien = (ruta|None, texto).
+    Marca 0: columna izquierda «LO QUE HACES» (retrato + texto) · marca 1: aspa roja encima y sello «MAL» ·
+    marca 2: columna derecha «HAZLO ASÍ» en oro con palomita · marca 3: `dato` (la cifra del guion) abajo en oro.
+    remate = (texto, i_marca)."""
+    h = 660 + (70 if dato else 0) + (80 if remate else 0)
+    W = (ancho - 3 * 70) / 2
+    RW, RH = 260, 300
+    fe, ft = fuente("SemiBold Condensed", 34), fuente("Bold Condensed", 54)
+
+    def col(im, d, x0, y0, ruta, txt, eti, color, al, gris=0.0):
+        _texto(d, (x0, y0), eti, fe, color, "la", al, track=4)
+        yy = y0 + 54
+        tx = x0
+        if ruta and os.path.exists(ruta):
+            _pega(im, _retrato(ruta, RW, RH, gris=gris), x0, yy, al / 255)
+            _marco(d, x0, yy, RW, RH, color, al)
+            tx = x0 + RW + 30
+        ty = yy + 10
+        for ln in _partir(d, txt, ft, W - (tx - x0)):
+            _texto(d, (tx, ty), ln, ft, HUESO, "la", al)
+            ty += 64
+        return yy, max(ty, yy + RH)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        ms = [m for m in marcas if m is not None] or [0.0]
+        mk = ms + [ms[-1]] * 6
+        x0, y0 = M + 70, M + 130
+        a0 = 255 * _eo(dt / .4)
+        g = _eo((dt - mk[1]) / .6) if dt >= mk[1] else 0.0
+        yy, yb = col(im, d, x0, y0, mal[0], mal[1], "LO QUE HACES", SANGRE if g > .5 else HUESO, a0, gris=g)
+        if dt >= mk[1]:
+            # 30-nov-2026: el aspa tacha el RETRATO; el texto queda delante y se lee (antes el aspa lo tapaba)
+            if mal[0] and os.path.exists(mal[0]):
+                _tacha(d, x0 - 10, yy - 10, RW + 20, RH + 20, min(1.0, (dt - mk[1]) / .5))
+            else:
+                _tacha(d, x0 - 10, yy - 10, W + 20, yb - yy + 20, min(1.0, (dt - mk[1]) / .5))
+                ty = yy + 10
+                for ln in _partir(d, mal[1], ft, W):
+                    _texto(d, (x0, ty), ln, ft, HUESO, "la", a0)
+                    ty += 64
+            _sello(im, x0 + W / 2, yb + 50, "MAL", min(1.0, (dt - mk[1] - .3) / .8), tam=64)
+        x1 = M + 70 + W + 70
+        sep_a = 255 * _eo((dt - mk[2]) / .4) if dt >= mk[2] else 0
+        if sep_a:
+            d.line([(x1 - 35, y0), (x1 - 35, y0 + RH + 80)], fill=HUESO + (int(sep_a * .5),), width=2)
+            yy2, yb2 = col(im, d, x1, y0, bien[0], bien[1], "HAZLO ASÍ", ORO, sep_a)
+            _palomita(d, x1 + W - 110, yb2 + 10, 80, min(1.0, (dt - mk[2] - .3) / .6))
+        if dato and dt >= mk[3]:
+            al = 255 * _eo((dt - mk[3]) / .35)
+            _texto(d, (M + ancho / 2, M + h - (130 if remate else 52)), dato.upper(), fuente("Bold Condensed", 46), ORO, "mm", al,
+                   track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def multiplicador(titulo, base, filas, unidad="DE DAÑO", remate=None, ancho=1500):
+    """El número que se dispara: `base` (p. ej. el daño de tu daga) grande a la derecha; filas = [(etiqueta, mult, i_marca)]:
+    en cada marca entra la fila «etiqueta ×mult» a la izquierda, el número cuenta hasta base×mult y tiembla al llegar.
+    El multiplicador más alto que ya entró manda (en oro). remate = (texto, i_marca)."""
+    h = max(560, 200 + 92 * len(filas) + (90 if remate else 0))
+    fe, fx = fuente("SemiBold Condensed", 38), fuente("Bold Condensed", 46)
+    fg = fuente("Bold Condensed", 170)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        ms = [m for m in marcas if m is not None] or [0.0]
+        mk = ms + [ms[-1]] * (len(filas) + 4)
+        a0 = 255 * _eo(dt / .4)
+        x0, y = M + 70, M + 140
+        actual, desde, t_ult = 1, 1, None
+        dentro = [m for e, m, j in filas if dt >= mk[j]]
+        top = max(dentro) if dentro else None
+        for k, (eti, mult, i) in enumerate(filas):
+            if dt < mk[i]:
+                continue
+            al = 255 * _eo((dt - mk[i]) / .3)
+            col = ORO if mult == top else HUESO
+            _texto(d, (x0, y + 92 * k), eti.upper(), fe, col, "la", al, track=2)
+            _texto(d, (x0 + ancho * .52 - 70, y + 92 * k - 4), "×" + _num(mult), fx, col, "ra", al)
+            if mult >= actual:
+                desde, actual, t_ult = actual, mult, mk[i]
+        u = _eo((dt - t_ult) / .9) if t_ult is not None else 1.0
+        v = base * (desde + (actual - desde) * u)
+        sh = 0
+        if t_ult is not None and 0.9 < dt - t_ult < 1.25:
+            sh = int(10 * math.sin((dt - t_ult) * 80) * (1.25 - (dt - t_ult)) / .35)
+        cx, cy = M + ancho * .78 + sh, M + h / 2 - 10
+        _texto(d, (cx, cy), _num(v), fg, SANGRE if actual >= 3 else HUESO, "mm", a0)
+        _texto(d, (cx - sh, cy + 110), unidad.upper(), fe, GRIS, "mm", a0, track=4)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def carrera(titulo, filas, meta="SUBES DE NIVEL", remate=None, ancho=1660):
+    """Carrera de barras de experiencia: filas = [(etiqueta, bonus_pct, color|None)]. Entre las marcas 0 y 1 todas se llenan a
+    la vez, cada una a velocidad 1 + bonus/100; la más rápida llega a la meta justo en la marca 1 y se lleva «PRIMERO»; las
+    demás se quedan donde van, con su «+bonus %». remate = (texto, i_marca)."""
+    h = 200 + 120 * len(filas) + (90 if remate else 0)
+    fe, fb = fuente("SemiBold Condensed", 36), fuente("Bold Condensed", 40)
+    top = max(1 + b / 100 for e, b, c in filas)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        ms = [m for m in marcas if m is not None] or [0.0]
+        mk = ms + [ms[-1]] * 4
+        a0 = 255 * _eo(dt / .4)
+        L = 470
+        x0, x1 = M + 70 + L, M + ancho - 230
+        y = M + 150
+        T = max(.5, mk[1] - mk[0])
+        u = max(0.0, min(1.0, (dt - mk[0]) / T)) if dt >= mk[0] else 0.0
+        _texto(d, (x1, y - 40), meta, fuente("SemiBold Condensed", 28), ORO, "mm", a0, track=3)
+        d.line([(x1, y - 20), (x1, y + 120 * len(filas) - 40)], fill=ORO + (int(a0 * .7),), width=3)
+        for k, (eti, b, c) in enumerate(filas):
+            yy = y + 120 * k
+            vel = (1 + b / 100) / top
+            p = min(1.0, u * vel)
+            col = c or HUESO
+            gan = abs(vel - 1) < 1e-6
+            _texto(d, (M + 70, yy + 24), eti.upper(), fe, ORO if (gan and u >= 1) else HUESO, "lm", a0, track=1)
+            d.rounded_rectangle([x0, yy, x1, yy + 48], 10, outline=HUESO + (int(a0 * .45),), width=2)
+            if p > 0:
+                d.rounded_rectangle([x0 + 4, yy + 4, x0 + 4 + (x1 - x0 - 8) * p, yy + 44], 8, fill=col + (int(a0),))
+            if dt >= mk[0]:
+                _texto(d, (x1 + 30, yy + 24), ("+" + _num(b) + " %") if b else "BASE", fb, ORO if gan else GRIS, "lm", a0)
+            if gan and u >= 1:
+                s = _pop(dt - mk[1], .35)
+                _texto(d, (x1 + 150, yy - 18), "PRIMERO", fuente("Bold Condensed", max(8, int(30 * s))), ORO, "mm", track=3)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def carga(titulo, maximo, objetos, sin_peso=(), remate=None, ancho=1500):
+    """Tu mochila: objetos = [(nombre, peso, i_marca)] entran a la lista y suben el contador «x / maximo» con su barra; al
+    pasar del máximo la barra se pone roja y cae el sello «SOBRECARGADO». sin_peso = [(nombre, i_marca)]: entran en oro con
+    «0 · NO PESA» y la barra NO se mueve. remate = (texto, i_marca)."""
+    n = len(objetos) + len(sin_peso)
+    h = max(560, 230 + 64 * n + (90 if remate else 0))
+    fe, fp = fuente("SemiBold Condensed", 36), fuente("Bold Condensed", 38)
+    fg = fuente("Bold Condensed", 96)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        ms = [m for m in marcas if m is not None] or [0.0]
+        mk = ms + [ms[-1]] * (n + 4)
+        a0 = 255 * _eo(dt / .4)
+        x0, y = M + 70, M + 140
+        filas_ = [(o, p, i, False) for o, p, i in objetos] + [(o, 0, i, True) for o, i in sin_peso]
+        filas_.sort(key=lambda r: r[2])
+        total, k, t_sobre = 0.0, 0, None
+        for nom, p, i, libre in filas_:
+            if dt < mk[i]:
+                continue
+            al = 255 * _eo((dt - mk[i]) / .3)
+            u = _eo((dt - mk[i]) / .6)
+            prev = total
+            total += p * u
+            if p and prev + p > maximo >= prev and t_sobre is None:
+                t_sobre = mk[i] + .4
+            col = ORO if libre else HUESO
+            _texto(d, (x0, y + 64 * k), nom.upper(), fe, col, "la", al, track=1)
+            _texto(d, (x0 + ancho * .5 - 70, y + 64 * k), _num(p) if not libre else "0 · NO PESA", fp, col, "ra", al)
+            k += 1
+        sobre = total > maximo
+        cx = M + ancho * .76
+        col = SANGRE if sobre else HUESO
+        _texto(d, (cx, M + 190), "CARGA", fe, GRIS, "mm", a0, track=4)
+        _texto(d, (cx, M + 280), f"{_num(total)} / {_num(maximo)}", fg, col, "mm", a0)
+        bw = ancho * .36
+        bx = cx - bw / 2
+        d.rounded_rectangle([bx, M + 350, bx + bw, M + 386], 8, outline=HUESO + (int(a0 * .5),), width=2)
+        p = min(1.0, total / maximo) if maximo else 0
+        if p > 0:
+            d.rounded_rectangle([bx + 3, M + 353, bx + 3 + (bw - 6) * p, M + 383], 6, fill=col + (int(a0),))
+        if sobre and t_sobre is not None:
+            _sello(im, cx, M + 470, "SOBRECARGADO", min(1.0, (dt - t_sobre) / .8), tam=50)
+        _remate(d, M, ancho, h, remate, dt, mk)
         return _salida(im, dt)
     return fn

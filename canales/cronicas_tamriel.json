@@ -217,6 +217,15 @@
       "fecha": null,
       "visibilidad": "private",
       "formato": "top 20 errores de siempre (20:47, SECUENCIA YT, solo el Profeta); MAL vs BIEN con datos UESP; MG nuevos mal_bien, multiplicador, carrera y carga; grito del dragón cortado con escudo con audio real; 5 agradecimientos + 3 críticas; promo Radio Yermo al final"
+    },
+    {
+      "titulo": "SKYRIM con IA: los NPC me contestan en 1,5 segundos",
+      "id": "rwSbYRNrpJ0",
+      "programado": "2026-12-04T18:11:00Z",
+      "video": "tes_ia_tiempo_real",
+      "fecha": null,
+      "visibilidad": "private",
+      "formato": "prueba técnica propia de IA voz a voz en Skyrim (18:58, SECUENCIA YT + gameplay propio de OBS sin cortes, Profeta); 6 MG nuevos (relevos, nota, cronómetro, latencias, tira_tiempos, créditos); latencia medida en la onda (listo ~3 s vs rápido 1,55 s); 6 agradecimientos; anuncio del 2.º canal de gameplays con IA; Radio Yermo en descripción y pantalla final"
     }
   ],
   "ideas": {

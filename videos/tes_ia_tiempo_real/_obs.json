@@ -1,0 +1,576 @@
+{
+ "scene-002": {
+  "escena": "frio:frio",
+  "grabacion": "OBS",
+  "desde": 142.75,
+  "dur": 23.61,
+  "tipo": "POST"
+ },
+ "scene-003": {
+  "escena": "intro",
+  "grabacion": "OBS",
+  "desde": 17.0,
+  "dur": 3.76,
+  "tipo": "relleno"
+ },
+ "scene-004": {
+  "escena": "intro",
+  "grabacion": "OBS",
+  "desde": 21.26,
+  "dur": 4.67,
+  "tipo": "relleno"
+ },
+ "scene-005": {
+  "escena": "intro",
+  "grabacion": "OBS",
+  "desde": 26.43,
+  "dur": 6.65,
+  "tipo": "relleno"
+ },
+ "scene-006": {
+  "escena": "intro",
+  "grabacion": "OBS",
+  "desde": 89.36,
+  "dur": 8.56,
+  "tipo": "relleno"
+ },
+ "scene-007": {
+  "escena": "intro",
+  "grabacion": "OBS",
+  "desde": 98.43,
+  "dur": 8.8,
+  "tipo": "relleno"
+ },
+ "scene-008": {
+  "escena": "intro",
+  "grabacion": "OBS",
+  "desde": 196.65,
+  "dur": 9.6,
+  "tipo": "relleno"
+ },
+ "scene-009": {
+  "escena": "intro",
+  "grabacion": "OBS",
+  "desde": 259.4,
+  "dur": 8.14,
+  "tipo": "relleno"
+ },
+ "scene-025": {
+  "escena": "como:tienda",
+  "grabacion": "OBS",
+  "desde": 40.49,
+  "dur": 18.44,
+  "tipo": "POST"
+ },
+ "scene-026": {
+  "escena": "tienda",
+  "grabacion": "OBS",
+  "desde": 300.99,
+  "dur": 3.64,
+  "tipo": "relleno"
+ },
+ "scene-027": {
+  "escena": "tienda",
+  "grabacion": "OBS",
+  "desde": 305.13,
+  "dur": 5.8,
+  "tipo": "relleno"
+ },
+ "scene-028": {
+  "escena": "tienda:queso",
+  "grabacion": "OBS",
+  "desde": 55.71,
+  "dur": 33.15,
+  "tipo": "POST"
+ },
+ "scene-037": {
+  "escena": "grupo:frodnar",
+  "grabacion": "OBS",
+  "desde": 112.33,
+  "dur": 22.49,
+  "tipo": "POST"
+ },
+ "scene-038": {
+  "escena": "grupo2",
+  "grabacion": "OBS3",
+  "desde": 3.0,
+  "dur": 3.5,
+  "tipo": "relleno"
+ },
+ "scene-039": {
+  "escena": "grupo2",
+  "grabacion": "OBS3",
+  "desde": 7.0,
+  "dur": 5.01,
+  "tipo": "relleno"
+ },
+ "scene-040": {
+  "escena": "grupo2",
+  "grabacion": "OBS3",
+  "desde": 12.51,
+  "dur": 3.52,
+  "tipo": "relleno"
+ },
+ "scene-041": {
+  "escena": "grupo2:camilla",
+  "grabacion": "OBS",
+  "desde": 165.93,
+  "dur": 30.22,
+  "tipo": "POST"
+ },
+ "scene-042": {
+  "escena": "cr1",
+  "grabacion": "OBS3",
+  "desde": 16.53,
+  "dur": 4.1,
+  "tipo": "relleno"
+ },
+ "scene-043": {
+  "escena": "cr1",
+  "grabacion": "OBS3",
+  "desde": 21.13,
+  "dur": 3.44,
+  "tipo": "relleno"
+ },
+ "scene-044": {
+  "escena": "cr1",
+  "grabacion": "OBS3",
+  "desde": 25.07,
+  "dur": 3.72,
+  "tipo": "relleno"
+ },
+ "scene-045": {
+  "escena": "cr1",
+  "grabacion": "OBS3",
+  "desde": 29.29,
+  "dur": 4.44,
+  "tipo": "relleno"
+ },
+ "scene-046": {
+  "escena": "velocidad",
+  "grabacion": "OBS3",
+  "desde": 34.23,
+  "dur": 7.04,
+  "tipo": "relleno"
+ },
+ "scene-047": {
+  "escena": "velocidad",
+  "grabacion": "OBS3",
+  "desde": 41.77,
+  "dur": 3.98,
+  "tipo": "relleno"
+ },
+ "scene-048": {
+  "escena": "velocidad:velocidad",
+  "grabacion": "OBS",
+  "desde": 237.87,
+  "dur": 21.03,
+  "tipo": "POST"
+ },
+ "scene-049": {
+  "escena": "medida",
+  "grabacion": "OBS3",
+  "desde": 46.25,
+  "dur": 4.44,
+  "tipo": "relleno"
+ },
+ "scene-050": {
+  "escena": "medida",
+  "grabacion": "OBS3",
+  "desde": 76.76,
+  "dur": 5.52,
+  "tipo": "relleno"
+ },
+ "scene-051": {
+  "escena": "medida",
+  "grabacion": "OBS3",
+  "desde": 82.78,
+  "dur": 7.34,
+  "tipo": "relleno"
+ },
+ "scene-052": {
+  "escena": "medida",
+  "grabacion": "OBS3",
+  "desde": 90.62,
+  "dur": 9.04,
+  "tipo": "relleno"
+ },
+ "scene-053": {
+  "escena": "medida",
+  "grabacion": "OBS3",
+  "desde": 100.16,
+  "dur": 10.0,
+  "tipo": "relleno"
+ },
+ "scene-054": {
+  "escena": "medida",
+  "grabacion": "OBS3",
+  "desde": 150.05,
+  "dur": 4.46,
+  "tipo": "relleno"
+ },
+ "scene-055": {
+  "escena": "medida:corte",
+  "grabacion": "OBS",
+  "desde": 268.79,
+  "dur": 31.7,
+  "tipo": "POST"
+ },
+ "scene-056": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 155.01,
+  "dur": 3.5,
+  "tipo": "relleno"
+ },
+ "scene-057": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 159.01,
+  "dur": 3.49,
+  "tipo": "relleno"
+ },
+ "scene-058": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 205.53,
+  "dur": 3.88,
+  "tipo": "relleno"
+ },
+ "scene-059": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 209.91,
+  "dur": 5.1,
+  "tipo": "relleno"
+ },
+ "scene-060": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 215.51,
+  "dur": 6.25,
+  "tipo": "relleno"
+ },
+ "scene-061": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 222.26,
+  "dur": 9.43,
+  "tipo": "relleno"
+ },
+ "scene-062": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 232.19,
+  "dur": 9.01,
+  "tipo": "relleno"
+ },
+ "scene-063": {
+  "escena": "costo",
+  "grabacion": "OBS3",
+  "desde": 241.7,
+  "dur": 5.08,
+  "tipo": "relleno"
+ },
+ "scene-064": {
+  "escena": "costo:saldo",
+  "grabacion": "OBS",
+  "desde": 213.87,
+  "dur": 21.76,
+  "tipo": "POST"
+ },
+ "scene-065": {
+  "escena": "saldo",
+  "grabacion": "OBS3",
+  "desde": 247.28,
+  "dur": 4.38,
+  "tipo": "relleno"
+ },
+ "scene-066": {
+  "escena": "saldo:final",
+  "grabacion": "OBS",
+  "desde": 312.13,
+  "dur": 20.62,
+  "tipo": "POST"
+ },
+ "scene-067": {
+  "escena": "cr2",
+  "grabacion": "OBS3",
+  "desde": 252.17,
+  "dur": 3.49,
+  "tipo": "relleno"
+ },
+ "scene-068": {
+  "escena": "cr2",
+  "grabacion": "OBS3",
+  "desde": 256.16,
+  "dur": 4.12,
+  "tipo": "relleno"
+ },
+ "scene-069": {
+  "escena": "cr2",
+  "grabacion": "OBS3",
+  "desde": 260.78,
+  "dur": 3.55,
+  "tipo": "relleno"
+ },
+ "scene-070": {
+  "escena": "cr2",
+  "grabacion": "OBS3",
+  "desde": 264.83,
+  "dur": 6.32,
+  "tipo": "relleno"
+ },
+ "scene-071": {
+  "escena": "recarga",
+  "grabacion": "OBS2",
+  "desde": 11.0,
+  "dur": 7.67,
+  "tipo": "relleno"
+ },
+ "scene-072": {
+  "escena": "recarga",
+  "grabacion": "OBS2",
+  "desde": 33.0,
+  "dur": 8.02,
+  "tipo": "relleno"
+ },
+ "scene-073": {
+  "escena": "recarga:lento",
+  "grabacion": "OBS2",
+  "desde": 56.63,
+  "dur": 24.15,
+  "tipo": "POST"
+ },
+ "scene-074": {
+  "escena": "cambio",
+  "grabacion": "OBS2",
+  "desde": 41.52,
+  "dur": 3.48,
+  "tipo": "relleno"
+ },
+ "scene-075": {
+  "escena": "cambio",
+  "grabacion": "OBS2",
+  "desde": 45.5,
+  "dur": 3.78,
+  "tipo": "relleno"
+ },
+ "scene-076": {
+  "escena": "cambio",
+  "grabacion": "OBS2",
+  "desde": 49.77,
+  "dur": 4.44,
+  "tipo": "relleno"
+ },
+ "scene-077": {
+  "escena": "cambio",
+  "grabacion": "OBS2",
+  "desde": 81.27,
+  "dur": 7.39,
+  "tipo": "relleno"
+ },
+ "scene-078": {
+  "escena": "cambio",
+  "grabacion": "OBS2",
+  "desde": 89.16,
+  "dur": 8.71,
+  "tipo": "relleno"
+ },
+ "scene-079": {
+  "escena": "cambio:alvor",
+  "grabacion": "OBS3",
+  "desde": 53.87,
+  "dur": 22.39,
+  "tipo": "POST"
+ },
+ "scene-080": {
+  "escena": "rapido1",
+  "grabacion": "OBS3",
+  "desde": 271.65,
+  "dur": 4.12,
+  "tipo": "relleno"
+ },
+ "scene-081": {
+  "escena": "rapido1",
+  "grabacion": "OBS3",
+  "desde": 276.27,
+  "dur": 3.57,
+  "tipo": "relleno"
+ },
+ "scene-082": {
+  "escena": "rapido1:zanahoria",
+  "grabacion": "OBS3",
+  "desde": 114.74,
+  "dur": 34.81,
+  "tipo": "POST"
+ },
+ "scene-083": {
+  "escena": "rapido2",
+  "grabacion": "OBS3",
+  "desde": 313.69,
+  "dur": 4.04,
+  "tipo": "relleno"
+ },
+ "scene-084": {
+  "escena": "rapido2",
+  "grabacion": "OBS3",
+  "desde": 318.23,
+  "dur": 3.46,
+  "tipo": "relleno"
+ },
+ "scene-085": {
+  "escena": "rapido2",
+  "grabacion": "OBS3",
+  "desde": 322.19,
+  "dur": 3.72,
+  "tipo": "relleno"
+ },
+ "scene-086": {
+  "escena": "rapido2",
+  "grabacion": "OBS3",
+  "desde": 326.41,
+  "dur": 3.55,
+  "tipo": "relleno"
+ },
+ "scene-087": {
+  "escena": "rapido2",
+  "grabacion": "OBS3",
+  "desde": 330.46,
+  "dur": 4.93,
+  "tipo": "relleno"
+ },
+ "scene-088": {
+  "escena": "rapido2:faendal",
+  "grabacion": "OBS3",
+  "desde": 167.23,
+  "dur": 37.8,
+  "tipo": "POST"
+ },
+ "scene-089": {
+  "escena": "rapido3",
+  "grabacion": "OBS3",
+  "desde": 335.89,
+  "dur": 3.56,
+  "tipo": "relleno"
+ },
+ "scene-090": {
+  "escena": "rapido3",
+  "grabacion": "OBS3",
+  "desde": 339.95,
+  "dur": 4.1,
+  "tipo": "relleno"
+ },
+ "scene-091": {
+  "escena": "rapido3",
+  "grabacion": "OBS3",
+  "desde": 344.55,
+  "dur": 3.57,
+  "tipo": "relleno"
+ },
+ "scene-092": {
+  "escena": "rapido3:trabajo",
+  "grabacion": "OBS3",
+  "desde": 281.92,
+  "dur": 31.27,
+  "tipo": "POST"
+ },
+ "scene-093": {
+  "escena": "rapido4",
+  "grabacion": "OBS3",
+  "desde": 348.62,
+  "dur": 3.67,
+  "tipo": "relleno"
+ },
+ "scene-094": {
+  "escena": "rapido4",
+  "grabacion": "OBS3",
+  "desde": 352.79,
+  "dur": 3.96,
+  "tipo": "relleno"
+ },
+ "scene-095": {
+  "escena": "rapido4:millonario",
+  "grabacion": "OBS3",
+  "desde": 397.06,
+  "dur": 49.87,
+  "tipo": "POST"
+ },
+ "scene-096": {
+  "escena": "rapido5",
+  "grabacion": "OBS3",
+  "desde": 357.25,
+  "dur": 3.76,
+  "tipo": "relleno"
+ },
+ "scene-097": {
+  "escena": "rapido5",
+  "grabacion": "OBS3",
+  "desde": 361.51,
+  "dur": 3.87,
+  "tipo": "relleno"
+ },
+ "scene-098": {
+  "escena": "rapido5:pollo",
+  "grabacion": "OBS3",
+  "desde": 446.84,
+  "dur": 34.7,
+  "tipo": "POST"
+ },
+ "scene-099": {
+  "escena": "compartir",
+  "grabacion": "OBS3",
+  "desde": 482.05,
+  "dur": 3.6,
+  "tipo": "relleno"
+ },
+ "scene-100": {
+  "escena": "compartir",
+  "grabacion": "OBS3",
+  "desde": 486.14,
+  "dur": 3.96,
+  "tipo": "relleno"
+ },
+ "scene-101": {
+  "escena": "compartir",
+  "grabacion": "OBS3",
+  "desde": 490.6,
+  "dur": 3.58,
+  "tipo": "relleno"
+ },
+ "scene-102": {
+  "escena": "compartir",
+  "grabacion": "OBS3",
+  "desde": 494.68,
+  "dur": 3.86,
+  "tipo": "relleno"
+ },
+ "scene-103": {
+  "escena": "compartir",
+  "grabacion": "OBS3",
+  "desde": 499.04,
+  "dur": 4.07,
+  "tipo": "relleno"
+ },
+ "scene-104": {
+  "escena": "compartir",
+  "grabacion": "OBS3",
+  "desde": 503.61,
+  "dur": 3.48,
+  "tipo": "relleno"
+ },
+ "scene-105": {
+  "escena": "compartir",
+  "grabacion": "OBS3",
+  "desde": 507.59,
+  "dur": 3.55,
+  "tipo": "relleno"
+ },
+ "scene-035": {
+  "escena": "grupo",
+  "grabacion": "OBS",
+  "desde": 33.2,
+  "dur": 11.7,
+  "tipo": "a mano: 33.2-40.2 + 134.9-139.6"
+ }
+}

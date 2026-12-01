@@ -601,6 +601,22 @@ python fab.py <v> fx montaje        tramos con MG/videos pre-renderizados a 960 
 - **Rehechos de clips: unos 55 de 172 (≈ 1 de cada 3) en seis vueltas;** lo que más sale mal en Morrowind/Daggerfall son menús, diálogos, inventarios y
   libros abiertos (el longplay sin cortes los tiene a cada rato): mirar los dos cuadros de la hoja y probar otro `--desde` del mismo video.
 
+### Lecciones de `tes_ia_tiempo_real` (1-dic-2026, ~18:39, «SKYRIM con IA», PRIMER video con GAMEPLAY PROPIO grabado con OBS)
+- **Gameplay propio de varias tomas:** `_obs.py` recorta las grabaciones de OBS a `medios/scene-NNN.mp4` y anota cada corte en `_obs.json`
+  (archivo, desde, hasta); un clip de YouTube malo se puede rehacer A MANO con la propia grabación (scene-035 = dos tramos de OBS unidos).
+  Las pláticas largas van TAL CUAL (lo pidió el usuario): la densidad del chequeo baja (mg −57 %, mapas −100 %) y se acepta.
+- **El audio del gameplay es una PISTA, no ambiente:** `PISTAS` con `g_<bloque>` y `voz=True`, anclada a `(última frase de la escena + "|fin", .15)`
+  (en `efectos.py`: dict `POST` bloque→frase y `en_post(bloque, desde)`); la mezcla la nivela a −14/−17 LUFS. El chequeo «sonido nombrado» marca
+  «Escucha…» como sin audio porque mira el clip de la escena, no la PISTA: se confirma con Whisper sobre la mezcla FINAL (regla de oro 10).
+- **`mezcla` exige `audio/fx.wav`:** correr `fab.py <v> fx` SIN `--seco` antes; y los SFX del juego que nombre `PISTAS` se copian a `sfx/` del video
+  (de `videos/tes_haces_mal/sfx/`), si no `fx` se cae.
+- **`desde` más allá del final del video de YouTube = archivo de 261 bytes** sin error: mirar el tamaño de `medios/` tras `bajar`.
+- **Caras en `pv` (pegatina variada):** la lupa tapaba la cara de Lucan y el vitral tapaba a Frodnar; las caras van por defecto en marco polaroid y
+  estancia flota; un edificio (la posada) con `rel()` quedó como emblema irreconocible → `pv`.
+- **Rótulo encima de una entrevista con webcam (Todd Howard):** abajo, donde tapa además el logo del programa, nunca sobre el recuadro de la cámara.
+- **Miniatura en Flow por Chrome** cuando el navegador integrado queda bloqueado por una ventana de inicio de sesión ajena: la extensión no devuelve URLs
+  firmadas → `fetch` dentro de la página → blob → `<a download>` → Descargas (ver `videos/tes_ia_tiempo_real/prompt_miniatura.md`).
+
 ## CATÁLOGO DE ANIMACIONES DE PEGATINAS (el usuario, 5-nov-2026, TODOS los canales con `efectos.py`)
 «Hay que aumentar el catálogo de animaciones de cómo se presentan las pegatinas e imágenes, tienen que ser muchas más formas para que
 no se sientan repetidas.» Kit: **`nucleo/peg_anim.py`**. Cada pegatina = **MARCO** (cómo va vestida) + **ENTRADA** (cómo aparece) +

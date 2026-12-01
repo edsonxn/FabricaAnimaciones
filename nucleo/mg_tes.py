@@ -70,6 +70,15 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   multiplicador(titulo, base, [(etiqueta, mult, i)], unidad)  el número que se dispara ×N en cada marca y tiembla al llegar
   carrera(titulo, [(etiqueta, bonus_pct, color)], meta)       barras de experiencia que corren a la vez; la más rápida, PRIMERO
   carga(titulo, maximo, [(nombre, peso, i)], sin_peso)        la mochila: contador de peso, SOBRECARGADO; lo que no pesa en oro
+  tes_ia_tiempo_real (1-dic-2026, gameplay propio con IA en tiempo real):
+  relevos(titulo, [(etiqueta, sub)], directo=(etiqueta, sub), remate)   carrera de relevos (cada estación espera a la anterior);
+                                               `directo` = una sola línea con onda continua debajo (la «llamada»)
+  nota(titulo, [(campo, valor)], pie)          nota a máquina con cursor: lo que el juego le manda a la IA / la página de un PNJ
+  cronometro(titulo, t_ini, t_fin, sello, sub)  cronómetro que arranca en t_ini y se congela en t_fin (s desde `en`) + sello
+  latencias(titulo, [(etiqueta, s)], mediana, remate)   barras de tiempos ordenadas, la peor en rojo, línea de mediana
+  tira_tiempos(titulo, [(etiqueta, sub, [s], color)], tope, remate)   cada fila un grupo: los puntos caen y se apilan, rombo
+                                               en la mediana; fila k en la marca k (modo listo vs modo rápido)
+  creditos(titulo, total, por_min, sello, remate)   saldo que se vacía mientras el reloj de plática sube; sello SALDO AGOTADO
 """
 import math
 import os
@@ -3922,5 +3931,249 @@ def carga(titulo, maximo, objetos, sin_peso=(), remate=None, ancho=1500):
         if sobre and t_sobre is not None:
             _sello(im, cx, M + 470, "SOBRECARGADO", min(1.0, (dt - t_sobre) / .8), tam=50)
         _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+# ================================================================== tes_ia_tiempo_real (1-dic-2026): IA conversacional en Skyrim
+def _mk(marcas, i, defecto):
+    return marcas[i] if i < len(marcas) else defecto
+
+
+def relevos(titulo, pasos, directo=None, remate=None, ancho=1700):
+    """CARRERA DE RELEVOS contra LLAMADA. pasos = [(etiqueta, sub)]: en la marca k se enciende la estación k y el testigo viaja
+    desde la anterior (cada corredor espera al de antes). directo = (etiqueta, sub): en la marca len(pasos) aparece debajo una sola
+    línea con una onda que fluye sin parar de punta a punta (escucha, piensa y habla en un solo lugar). remate = (texto, i)."""
+    n = len(pasos)
+    h = 520 + (40 if remate else 0)
+    fe, fs, fg = fuente("SemiBold Condensed", 38), fuente("Condensed", 28), fuente("Bold Condensed", 44)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 170, M + ancho - 170
+        xs = [x0 + (x1 - x0) * k / max(1, n - 1) for k in range(n)]
+        y = M + 190
+        R = 46
+        for k in range(n - 1):                                   # pista entre estaciones
+            d.line([(xs[k] + R + 8, y), (xs[k + 1] - R - 8, y)], fill=GRIS + (110,), width=3)
+        for k, (et, sub) in enumerate(pasos):
+            t = _mk(marcas, k, 9e9)
+            on = dt >= t
+            a = 255 if on else 90
+            col = ORO if on else GRIS
+            if on and k > 0:                                     # el testigo llega desde la estación anterior
+                u = _eo((dt - t) / .7)
+                if u < 1:
+                    bx = xs[k - 1] + (xs[k] - xs[k - 1]) * u
+                    d.ellipse((bx - 11, y - 11, bx + 11, y + 11), fill=ORO + (255,))
+            s = 1 + .12 * max(0.0, 1 - (dt - t) / .4) if on else 1
+            r = R * s
+            d.ellipse((xs[k] - r, y - r, xs[k] + r, y + r), outline=col + (a,), width=4, fill=(10, 10, 12, 230))
+            _texto(d, (xs[k], y), str(k + 1), fg, col, "mm", a)
+            _texto(d, (xs[k], y + R + 34), et.upper(), fe, HUESO if on else GRIS, "mm", a, track=2)
+            _texto(d, (xs[k], y + R + 70), sub, fs, GRIS, "mm", a * .9)
+        if directo:
+            t = _mk(marcas, n, 9e9)
+            if dt >= t:
+                a = 255 * _eo((dt - t) / .5)
+                yy = M + 440
+                u = _eo((dt - t) / .9)
+                xa, xb = x0 - 40, x0 - 40 + (x1 - x0 + 80) * u
+                pts = [(x, yy + 14 * math.sin((x - xa) / 38 - (dt - t) * 9)) for x in np.arange(xa, xb, 6)]
+                if len(pts) > 1:
+                    d.line(pts, fill=ORO + (int(a),), width=5)
+                _texto(d, (M + ancho / 2, yy - 52), directo[0].upper(), fe, ORO, "mm", a, track=3)
+                _texto(d, (M + ancho / 2, yy + 50), directo[1], fs, HUESO, "mm", a)
+        _remate(d, M, ancho, h, remate, dt, marcas + [9e9] * 8)
+        return _salida(im, dt)
+    return fn
+
+
+def cronometro(titulo, t_ini, t_fin, sello="RESPONDE", sub=None, ancho=820):
+    """Cronómetro sobre una grabación: en 0,00 hasta t_ini (s desde que entra el MG; el jugador termina de hablar), corre hasta
+    t_fin (el NPC empieza a hablar) y se congela en oro con el sello. La cifra es t_fin - t_ini exacta (medida en la onda)."""
+    h = 300 + (40 if sub else 0)
+    fg, fu, fs = fuente("Bold Condensed", 150), fuente("SemiBold Condensed", 56), fuente("Condensed", 30)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        v = min(max(0.0, dt - t_ini), t_fin - t_ini)
+        corre = t_ini <= dt < t_fin
+        hecho = dt >= t_fin
+        cx, cy = M + ancho / 2 - 40, M + 190
+        col = ORO if hecho else (BLANCO if corre else GRIS)
+        _texto(d, (cx, cy), f"{v:.2f}".replace(".", ","), fg, col, "mm")
+        _texto(d, (cx + d.textlength(f"{v:.2f}", font=fg) / 2 + 18, cy + 30), "s", fu, col, "lm")
+        if corre and int(dt * 4) % 2 == 0:                       # punto rojo de «grabando»
+            d.ellipse((M + 70, cy - 14, M + 98, cy + 14), fill=SANGRE + (255,))
+        if not hecho and dt < t_ini:
+            _texto(d, (M + ancho / 2, M + h - 46), "ESPERANDO A QUE TERMINES DE HABLAR", fs, GRIS, "mm", track=2)
+        if hecho:
+            _sello(im, M + ancho - 135, cy + 62, sello, min(1.0, (dt - t_fin) / .6), tam=34)
+            if sub:
+                _texto(d, (M + ancho / 2, M + h - 46), sub.upper(), fs, HUESO, "mm", 255 * _eo((dt - t_fin) / .4), track=2)
+        return _salida(im, dt)
+    return fn
+
+
+def latencias(titulo, filas, mediana, remate=None, unidad=" s", ancho=1500):
+    """BITÁCORA DE TIEMPOS: filas = [(etiqueta, segundos)] (se ordenan de menor a mayor); desde la marca 0 cada barra crece una
+    tras otra; la más rápida en oro y la más lenta en rojo; en la marca 1 cae la línea punteada de la MEDIANA; remate = (texto, i)."""
+    fil = sorted(filas, key=lambda f: f[1])
+    n = len(fil)
+    AF = 56
+    h = 140 + n * AF + 70 + (60 if remate else 0)
+    mx = max(v for _, v in fil) * 1.08
+    fe, fv, fm = fuente("Condensed", 32), fuente("Bold Condensed", 38), fuente("SemiBold Condensed", 32)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        xl, xr = M + 420, M + ancho - 150
+        t0 = _mk(marcas, 0, .4)
+        for k, (et, v) in enumerate(fil):
+            tk = t0 + k * .16
+            if dt < tk:
+                continue
+            y = M + 130 + k * AF
+            a = 255 * _eo((dt - tk) / .3)
+            u = _eo((dt - tk) / .6)
+            col = ORO if k == 0 else (SANGRE if k == n - 1 else HUESO)
+            _texto(d, (xl - 24, y + AF / 2 - 4), et.upper(), fe, HUESO if col == HUESO else col, "rm", a, track=1)
+            w = (xr - xl) * v / mx * u
+            d.rounded_rectangle([xl, y + 10, xl + max(4, w), y + AF - 16], 6, fill=col + (int(a * .85),))
+            _texto(d, (xl + w + 14, y + AF / 2 - 4), f"{v * u:.2f}".replace(".", ",") + unidad, fv, col, "lm", a)
+        tm = _mk(marcas, 1, 9e9)
+        if dt >= tm:
+            a = 255 * _eo((dt - tm) / .4)
+            xm = xl + (xr - xl) * mediana / mx
+            y0, y1 = M + 116, M + 130 + n * AF + 4
+            yy = y0
+            while yy < y1:
+                d.line([(xm, yy), (xm, min(y1, yy + 12))], fill=BLANCO + (int(a),), width=3)
+                yy += 22
+            _texto(d, (xm, y1 + 30), "MEDIANA " + f"{mediana:.1f}".replace(".", ",") + unidad, fm, BLANCO, "mm", a, track=2)
+        _remate(d, M, ancho, h, remate, dt, marcas + [9e9] * 8)
+        return _salida(im, dt)
+    return fn
+
+
+def tira_tiempos(titulo, grupos, tope=6.0, remate=None, unidad=" s", ancho=1600):
+    """TIRA DE TIEMPOS POR MODO (tes_ia_tiempo_real, 1-dic-2026): una regla de 0 a `tope` segundos y, desde la marca k, la fila del
+    grupo k: grupos = [(etiqueta, sub, [segundos…], color)]; cada respuesta cae como una gota en su segundo (las repetidas se apilan),
+    y al final de la fila se clava un rombo en la MEDIANA con su cifra. Sirve para comparar modos/modelos sin una barra por turno."""
+    import statistics
+    n = len(grupos)
+    AF = 150
+    h = 150 + n * AF + 80 + (60 if remate else 0)
+    fe, fs, fv, fr = fuente("Bold Condensed", 40), fuente("Condensed", 28), fuente("Bold Condensed", 44), fuente("Condensed", 26)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        xl, xr = M + 330, M + ancho - 90
+        X = lambda s: xl + (xr - xl) * min(s, tope) / tope  # noqa: E731
+        yr = M + 120 + n * AF + 10
+        d.line([(xl, yr), (xr, yr)], fill=HUESO + (150,), width=2)
+        for s in range(int(tope) + 1):
+            d.line([(X(s), yr), (X(s), yr + 12)], fill=HUESO + (150,), width=2)
+            _texto(d, (X(s), yr + 34), f"{s}{unidad}", fr, HUESO, "mm", 170)
+        for k, (et, sub, vals, col) in enumerate(grupos):
+            tk = _mk(marcas, k, .4 + 2.2 * k)
+            if dt < tk:
+                continue
+            y = M + 120 + k * AF + AF / 2
+            a = 255 * _eo((dt - tk) / .35)
+            _texto(d, (xl - 30, y - 18), et.upper(), fe, col, "rm", a, track=2)
+            if sub:
+                _texto(d, (xl - 30, y + 22), sub, fs, HUESO, "rm", a * .8)
+            d.line([(xl, y + 30), (xr, y + 30)], fill=col + (int(a * .35),), width=2)
+            pila = {}
+            orden = sorted(vals)
+            for j, v in enumerate(orden):
+                tj = tk + .25 + j * min(.09, 1.4 / max(1, len(orden)))
+                if dt < tj:
+                    continue
+                cx = round(X(v) / 14) * 14
+                lvl = pila.get(cx, 0)
+                pila[cx] = lvl + 1
+                cae = _eo((dt - tj) / .25)
+                cy = (y + 18 - lvl * 22) - (1 - cae) * 60
+                d.ellipse([cx - 10, cy - 10, cx + 10, cy + 10], fill=col + (int(220 * cae),), outline=(10, 10, 10, int(160 * cae)), width=2)
+            tm = tk + .25 + len(orden) * min(.09, 1.4 / max(1, len(orden))) + .2
+            if dt >= tm:
+                med = statistics.median(vals)
+                am = 255 * _eo((dt - tm) / .35)
+                xm = X(med)
+                yd = y - 22 - max(pila.values() or [1]) * 22          # el rombo, por encima de la pila más alta
+                d.polygon([(xm, yd - 28), (xm + 14, yd - 14), (xm, yd), (xm - 14, yd - 14)], fill=BLANCO + (int(am),))
+                _texto(d, (xm + 26, yd - 16), f"{med:.2f}".rstrip("0").rstrip(",.").replace(".", ",") + unidad, fv, BLANCO, "lm", am)
+        _remate(d, M, ancho, h, remate, dt, marcas + [9e9] * 8)
+        return _salida(im, dt)
+    return fn
+
+
+def creditos(titulo, total, por_min, sello="SALDO AGOTADO", remate=None, ancho=1400):
+    """SALDO que se vacía: barra llena con `total` créditos en la marca 0; entre las marcas 0 y 1 baja a 0 mientras el reloj de
+    plática sube (total / por_min minutos, en h y min); en la marca 2 el sello rojo. Cifras = las del guion."""
+    h = 440 + (50 if remate else 0)
+    fg, fe, fs = fuente("Bold Condensed", 96), fuente("SemiBold Condensed", 36), fuente("Condensed", 30)
+    minutos = total / por_min
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        t0, t1 = _mk(marcas, 0, .4), _mk(marcas, 1, 4.0)
+        u = 0.0 if dt < t0 else min(1.0, (dt - t0) / max(.3, t1 - t0))
+        resto = total * (1 - u)
+        mins = minutos * u
+        bx, bw, by = M + 90, ancho - 180, M + 290
+        d.rounded_rectangle([bx, by, bx + bw, by + 50], 10, outline=HUESO + (140,), width=2)
+        if resto > 0:
+            col = SANGRE if u > .85 else ORO
+            d.rounded_rectangle([bx + 4, by + 4, bx + 4 + (bw - 8) * (1 - u), by + 46], 8, fill=col + (235,))
+        _texto(d, (bx, by - 110), _num(resto), fg, ORO if u < .85 else SANGRE, "lm")
+        _texto(d, (bx, by - 30), "CRÉDITOS DE VOZ", fe, GRIS, "lm", track=3)
+        hh, mm = int(mins // 60), int(round(mins % 60))
+        if mm == 60:
+            hh, mm = hh + 1, 0
+        _texto(d, (bx + bw, by - 110), f"{hh} h {mm:02d} min", fg, BLANCO, "rm")
+        _texto(d, (bx + bw, by - 30), f"DE PLÁTICA · {_num(por_min)} POR MINUTO", fe, GRIS, "rm", track=3)
+        t2 = _mk(marcas, 2, 9e9)
+        if dt >= t2:
+            _sello(im, M + ancho / 2, by + 110, sello, min(1.0, (dt - t2) / .7), tam=54)
+        _remate(d, M, ancho, h, remate, dt, marcas + [9e9] * 8)
+        return _salida(im, dt)
+    return fn
+
+
+def nota(titulo, lineas, pie=None, ancho=1500):
+    """LA NOTA QUE EL JUEGO LE MANDA A LA IA: lineas = [(campo, valor)] reales; desde la marca k se escribe la línea k a máquina
+    (cursor parpadeante), el campo en gris y el valor en hueso. pie = texto chico abajo (de dónde sale la nota)."""
+    AF = 62
+    h = 130 + len(lineas) * AF + (70 if pie else 30)
+    fc, fv, fp = fuente("SemiBold Condensed", 34), fuente("Condensed", 36), fuente("Condensed", 26)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        x = M + 80
+        for k, (campo, valor) in enumerate(lineas):
+            t = _mk(marcas, k, .4 + k * 1.0)
+            if dt < t:
+                break
+            y = M + 140 + k * AF
+            _texto(d, (x, y), campo.upper() + ":", fc, GRIS, "lm", track=2)
+            cw = _ancho_track(d, campo.upper() + ":", fc, 2) + 22
+            nch = int((dt - t) * 34)
+            s = valor[:nch]
+            _texto(d, (x + cw, y), s, fv, HUESO, "lm")
+            if nch < len(valor) or (k == len(lineas) - 1 and int(dt * 2.5) % 2 == 0):
+                cx = x + cw + d.textlength(s, font=fv) + 6
+                d.rectangle([cx, y - 18, cx + 14, y + 18], fill=ORO + (220,))
+        if pie:
+            _texto(d, (M + ancho / 2, M + h - 40), pie, fp, GRIS, "mm", track=1)
         return _salida(im, dt)
     return fn

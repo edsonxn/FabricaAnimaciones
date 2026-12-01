@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 4.09,
+  "tipo": "video",
+  "texto": "Nadie escribió lo que vas a oír. Ningún actor lo",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 4.09,
+  "t1": 27.704,
+  "tipo": "video",
+  "texto": "grabó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 27.704,
+  "t1": 31.464,
+  "tipo": "video",
+  "texto": "Una niña de Cauce Boscoso acaba de diagnosticarle a Embry",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 31.464,
+  "t1": 36.134,
+  "tipo": "video",
+  "texto": "una dependencia. Con su propia voz. Sin menú de diálogo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 36.134,
+  "t1": 42.787,
+  "tipo": "video",
+  "texto": "Y Embry se defendió solo. Esto es una prueba técnica que hizo el dueño de este canal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.787,
+  "t1": 51.351,
+  "tipo": "video",
+  "texto": "Todavía no tiene nombre. Le hablas al micrófono, y los habitantes de Skyrim te contestan. Con su voz, con su carácter,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.351,
+  "t1": 60.147,
+  "tipo": "video",
+  "texto": "y sabiendo quién más está en el cuarto. Hoy vas a ver cómo funciona, cuánto tarda de verdad en contestar, con cronómetro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.147,
+  "t1": 69.752,
+  "tipo": "video",
+  "texto": "cómo bajamos ese tiempo a la mitad, cuánto cuesta cada minuto de plática, y hacia dónde va la inteligencia artificial en The Elder Scrolls.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.752,
+  "t1": 77.891,
+  "tipo": "video",
+  "texto": "Y quédate hasta el final, porque a media grabación alguien se quedó sin dinero. Y por una vez, no fue Embry.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.891,
+  "t1": 87.491,
+  "tipo": "video",
+  "texto": "Este canal ya había estado aquí. Hace dos años, nuestros dos videos más vistos fueron tutoriales para jugar Skyrim con inteligencia artificial.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.491,
+  "t1": 92.786,
+  "tipo": "video",
+  "texto": "Cincuenta y cinco mil vistas el primero. Cuarenta y ocho mil el segundo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 92.786,
+  "t1": 103.378,
+  "tipo": "video",
+  "texto": "El truco de entonces se llamaba Mantella: un mod que convierte a cualquier habitante de Skyrim en alguien con quien platicar. Antes, en dos mil veintitrés,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.378,
+  "t1": 113.053,
+  "tipo": "video",
+  "texto": "ya existía Herika, una seguidora que hablaba con ChatGPT. Y después llegaron otros, como CHIM y SkyrimNet.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.053,
+  "t1": 121.529,
+  "tipo": "video",
+  "texto": "Pero casi todos funcionan como una carrera de relevos. Primero, un programa escucha tu voz y la convierte en texto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.529,
+  "t1": 131.544,
+  "tipo": "video",
+  "texto": "Luego, una inteligencia artificial lee ese texto y escribe la respuesta. Y al final, otro programa convierte esa respuesta en voz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 131.544,
+  "t1": 138.3,
+  "tipo": "video",
+  "texto": "Cada corredor espera al anterior. Y tú, mientras, te quedas mirando a un nórdico callado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.3,
+  "t1": 147.995,
+  "tipo": "video",
+  "texto": "Fernando nos escribió que no hagamos caso a los que se quejan de las voces de IA, porque él todavía se acuerda de la época dorada de Loquendo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.995,
+  "t1": 152.807,
+  "tipo": "video",
+  "texto": "Fernando, Loquendo leía. Esto contesta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 152.807,
+  "t1": 165.153,
+  "tipo": "video",
+  "texto": "La prueba de hoy cambia la carrera de relevos por una llamada telefónica. El juego se conecta a un servicio de agentes de voz, del mismo tipo que los asistentes que contestan el teléfono.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 165.153,
+  "t1": 170.343,
+  "tipo": "video",
+  "texto": "Escucha, piensa y habla en un solo lugar, y en tiempo real.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.343,
+  "t1": 180.879,
+  "tipo": "video",
+  "texto": "Y empieza a hablar mientras todavía está pensando el final de la frase. Cada vez que hablas, el juego le manda una nota: dónde estás, qué hora es,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.879,
+  "t1": 189.106,
+  "tipo": "video",
+  "texto": "cuánta salud tienes, quién está cerca y a cuántos metros. Y los personajes pueden actuar. Seis órdenes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.106,
+  "t1": 197.606,
+  "tipo": "video",
+  "texto": "como unirse a tu grupo, esperar o abrir su inventario. Y treinta y cinco gestos: reír, bailar, beber,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.606,
+  "t1": 204.395,
+  "tipo": "video",
+  "texto": "rascarse la cabeza. Entro a la tienda de los Valerius, en Cauce Boscoso. Y saludo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 204.395,
+  "t1": 222.837,
+  "tipo": "video",
+  "texto": "Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 222.837,
+  "t1": 226.477,
+  "tipo": "video",
+  "texto": "Contestaron dos. Embry, que me sigue a todas partes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 226.477,
+  "t1": 232.277,
+  "tipo": "video",
+  "texto": "y Camilla, la de la tienda. Cada uno con su voz, y sin pisarse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.277,
+  "t1": 265.43,
+  "tipo": "video",
+  "texto": "Ahora le pido algo de verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 265.43,
+  "t1": 269.35,
+  "tipo": "video",
+  "texto": "Camilla abrió el mostrador. Nadie apretó un botón:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 269.35,
+  "t1": 272.81,
+  "tipo": "video",
+  "texto": "la inteligencia artificial decidió que eso era lo",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 272.81,
+  "t1": 276.6,
+  "tipo": "video",
+  "texto": "que tocaba, y se lo ordenó al juego. Y Embry",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 276.6,
+  "t1": 280.346,
+  "tipo": "video",
+  "texto": "aprovechó para aclarar que el queso no se toma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 280.346,
+  "t1": 285.825,
+  "tipo": "video",
+  "texto": "Pappa nos escribió que saludó en el video anterior, y nadie le contestó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 285.825,
+  "t1": 291.365,
+  "tipo": "video",
+  "texto": "Pappa, hoy te contestamos. Y si pasas por Cauce Boscoso, Embry también.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.365,
+  "t1": 303.04,
+  "tipo": "video",
+  "texto": "Pero te va a pedir un trago. Lo difícil no es que hable un personaje. Es que hablen cinco, y cada uno sepa quién es.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 303.04,
+  "t1": 307.94,
+  "tipo": "video",
+  "texto": "Frodnar es un niño. Y en este pueblo, los niños también tienen",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 307.94,
+  "t1": 330.43,
+  "tipo": "video",
+  "texto": "opiniones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 330.43,
+  "t1": 333.93,
+  "tipo": "video",
+  "texto": "Embry es un adulto. Y acaba de pelearse con un",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 333.93,
+  "t1": 338.94,
+  "tipo": "video",
+  "texto": "niño. Y no está claro quién ganó. Luego vino el malentendido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 338.94,
+  "t1": 342.46,
+  "tipo": "video",
+  "texto": "Camilla me saludó con la mano. Yo vi otra",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.46,
+  "t1": 372.68,
+  "tipo": "video",
+  "texto": "cosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 372.68,
+  "t1": 376.78,
+  "tipo": "video",
+  "texto": "Jan Droyt nos escribió que el video estaba muy bien, pero",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 376.78,
+  "t1": 380.22,
+  "tipo": "video",
+  "texto": "que las voces lo matan. Lo siento, Jan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 380.22,
+  "t1": 383.94,
+  "tipo": "video",
+  "texto": "Hoy narra solo el Profeta. Pero en esa tienda",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 383.94,
+  "t1": 388.38,
+  "tipo": "video",
+  "texto": "hablaron cinco, y ninguno pidió permiso. Ahora,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 388.38,
+  "t1": 395.42,
+  "tipo": "video",
+  "texto": "lo que de verdad importa. El tiempo. Le pedí a Lucan una prueba de velocidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.42,
+  "t1": 399.4,
+  "tipo": "video",
+  "texto": "Yo cuento hasta tres. Él contesta. Y el cronómetro",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 399.4,
+  "t1": 420.43,
+  "tipo": "video",
+  "texto": "corre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 420.43,
+  "t1": 424.869,
+  "tipo": "video",
+  "texto": "Uno coma tres segundos. Medimos todas las respuestas",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 424.869,
+  "t1": 430.389,
+  "tipo": "video",
+  "texto": "de la grabación, sin cortar nada. La más rápida, uno coma tres segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.389,
+  "t1": 437.727,
+  "tipo": "video",
+  "texto": "La más lenta, cuatro. Y la mitad, en tres segundos o menos. No es instantáneo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 437.727,
+  "t1": 446.769,
+  "tipo": "video",
+  "texto": "Es la pausa de alguien que piensa antes de contestar. La más lenta fue el primer saludo, a todo el grupo a la vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.769,
+  "t1": 456.77,
+  "tipo": "video",
+  "texto": "Y las más rápidas llegaron al final, con la plática ya andando. Pero hay algo que un cronómetro no muestra: lo puedes interrumpir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.77,
+  "t1": 461.229,
+  "tipo": "video",
+  "texto": "Como a una persona. Escucha cómo le corto la frase a",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 461.229,
+  "t1": 492.93,
+  "tipo": "video",
+  "texto": "Dorthe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 492.93,
+  "t1": 496.43,
+  "tipo": "video",
+  "texto": "Dorthe se quedó a media palabra. Y no se ofendió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 496.43,
+  "t1": 499.919,
+  "tipo": "video",
+  "texto": "Todavía. Ahora, la parte que",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 499.919,
+  "t1": 503.797,
+  "tipo": "video",
+  "texto": "nadie cuenta. Esto no es gratis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 503.797,
+  "t1": 508.897,
+  "tipo": "video",
+  "texto": "Cada minuto de plática gasta créditos de voz. En sesenta y un minutos de pruebas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.897,
+  "t1": 515.147,
+  "tipo": "video",
+  "texto": "se fueron veintisiete mil cuatrocientos. Unos cuatrocientos cincuenta por minuto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.147,
+  "t1": 524.58,
+  "tipo": "video",
+  "texto": "Un plan de ciento treinta y un mil créditos al mes alcanza para casi cinco horas de plática. Y eso si no lo usas para nada más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.58,
+  "t1": 533.591,
+  "tipo": "video",
+  "texto": "Con los mods de antes podías usar voces que corren gratis en tu propia computadora. Más baratas. Pero mucho más lentas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.591,
+  "t1": 538.671,
+  "tipo": "video",
+  "texto": "Y en esta grabación, el saldo se terminó. Primero hubo una falsa",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 538.671,
+  "t1": 560.43,
+  "tipo": "video",
+  "texto": "alarma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 560.43,
+  "t1": 564.813,
+  "tipo": "video",
+  "texto": "Embry no sabe qué es el saldo. Nunca ha tenido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 564.813,
+  "t1": 585.43,
+  "tipo": "video",
+  "texto": "Unos minutos después, ya no fue falsa alarma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 585.43,
+  "t1": 588.92,
+  "tipo": "video",
+  "texto": "Andrés nos escribió que Skyrim es un juego basura,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 588.92,
+  "t1": 593.043,
+  "tipo": "video",
+  "texto": "que se le buguea en la última parte. Andrés,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 593.043,
+  "t1": 596.593,
+  "tipo": "video",
+  "texto": "esto no fue un bug. Se acabó el dinero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 596.593,
+  "t1": 602.915,
+  "tipo": "video",
+  "texto": "Como a Embry, todas las noches, en la posada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.915,
+  "t1": 610.583,
+  "tipo": "video",
+  "texto": "Así que recargamos. Diez dólares. Y salimos de la tienda. Porque esto no depende de un cuarto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.583,
+  "t1": 618.601,
+  "tipo": "video",
+  "texto": "Funciona en la calle, en el bosque, en cualquier rincón de Skyrim. Pero afuera, algo cambió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 618.601,
+  "t1": 642.749,
+  "tipo": "video",
+  "texto": "Escucha cuánto tarda Gerdur en contestar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 642.749,
+  "t1": 646.229,
+  "tipo": "video",
+  "texto": "Casi seis segundos. Así no se platica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 646.229,
+  "t1": 650.006,
+  "tipo": "video",
+  "texto": "Así se espera el autobús. El cerebro de los personajes",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 650.006,
+  "t1": 654.446,
+  "tipo": "video",
+  "texto": "era un modelo grande, de los que razonan antes de hablar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 654.446,
+  "t1": 661.832,
+  "tipo": "video",
+  "texto": "Más ingenioso, pero más lento. Así que el dueño del canal lo cambió por uno más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 661.832,
+  "t1": 670.539,
+  "tipo": "video",
+  "texto": "Razona menos. Pero contesta en la mitad del tiempo. Y para que lo juzgues tú, de aquí en adelante, cada plática va completa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 670.539,
+  "t1": 692.93,
+  "tipo": "video",
+  "texto": "Sin cortes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 692.93,
+  "t1": 697.05,
+  "tipo": "video",
+  "texto": "Los nombres de Skyrim no son fáciles. Y aquí, cada",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 697.05,
+  "t1": 700.62,
+  "tipo": "video",
+  "texto": "personaje lleva la cuenta de cada error.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 700.62,
+  "t1": 735.43,
+  "tipo": "video",
+  "texto": "Así que el jefe dejó de usar nombres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 735.43,
+  "t1": 739.47,
+  "tipo": "video",
+  "texto": "Medimos veinte respuestas de esta plática, sin cortes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 739.47,
+  "t1": 742.93,
+  "tipo": "video",
+  "texto": "La más rápida, un segundo. La más lenta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 742.93,
+  "t1": 746.65,
+  "tipo": "video",
+  "texto": "menos de dos segundos y medio. Y la mitad, en",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 746.65,
+  "t1": 750.197,
+  "tipo": "video",
+  "texto": "uno y medio o menos. Ya no se siente como",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 750.197,
+  "t1": 755.127,
+  "tipo": "video",
+  "texto": "una llamada con retraso. Se siente como una plática.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 755.127,
+  "t1": 792.93,
+  "tipo": "video",
+  "texto": "Aunque no todos quieren platicar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 792.93,
+  "t1": 796.49,
+  "tipo": "video",
+  "texto": "Faendal nunca contestó. Puede ser un fallo de esta",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 796.49,
+  "t1": 800.59,
+  "tipo": "video",
+  "texto": "primera versión. O puede ser un elfo ofendido. Todavía",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 800.59,
+  "t1": 804.157,
+  "tipo": "video",
+  "texto": "no lo sabemos. Y hay algo que un cronómetro no",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 804.157,
+  "t1": 835.43,
+  "tipo": "video",
+  "texto": "mide: se hablan entre ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 835.43,
+  "t1": 839.1,
+  "tipo": "video",
+  "texto": "Nadie escribió ese chiste. Se lo inventaron ahí mismo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 839.1,
+  "t1": 843.06,
+  "tipo": "video",
+  "texto": "entre ellos. Y luego, el jefe propuso",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 843.06,
+  "t1": 892.93,
+  "tipo": "video",
+  "texto": "ir a la posada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 892.93,
+  "t1": 896.69,
+  "tipo": "video",
+  "texto": "Casi cincuenta segundos de plática, y ni una pausa",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 896.69,
+  "t1": 900.556,
+  "tipo": "video",
+  "texto": "incómoda. Salvo la de la cartera del jefe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 900.556,
+  "t1": 935.261,
+  "tipo": "video",
+  "texto": "Y para terminar, una pregunta seria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 935.261,
+  "t1": 938.857,
+  "tipo": "video",
+  "texto": "¿Y tú lo vas a poder probar? Sí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 938.857,
+  "t1": 942.817,
+  "tipo": "video",
+  "texto": "El dueño del canal la sigue desarrollando, y la va a compartir. Y",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 942.817,
+  "t1": 946.397,
+  "tipo": "video",
+  "texto": "no necesitas una computadora poderosa, ni una buena tarjeta",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 946.397,
+  "t1": 950.257,
+  "tipo": "video",
+  "texto": "de video: todo pasa en la nube. Si te corre Skyrim",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 950.257,
+  "t1": 954.327,
+  "tipo": "video",
+  "texto": "y tienes internet, te corre esto. Eso sí: usa",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 954.327,
+  "t1": 957.807,
+  "tipo": "video",
+  "texto": "un servicio de pago, y no es barato. Lo",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 957.807,
+  "t1": 961.362,
+  "tipo": "video",
+  "texto": "que pagas es la velocidad. Y vas a poder elegir",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 961.362,
+  "t1": 965.422,
+  "tipo": "video",
+  "texto": "entre dos modos. Uno rápido, como el de la calle. Y",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 965.422,
+  "t1": 969.165,
+  "tipo": "video",
+  "texto": "otro más inteligente, pero más lento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 969.165,
+  "t1": 973.065,
+  "tipo": "video",
+  "texto": "Esta es la primera versión. Salió en una tarde. Y",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 973.065,
+  "t1": 976.685,
+  "tipo": "video",
+  "texto": "se nota: a veces un personaje no contesta, a",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 976.685,
+  "t1": 981.014,
+  "tipo": "video",
+  "texto": "veces repite una frase, y a veces se queda sin saldo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 981.014,
+  "t1": 984.874,
+  "tipo": "video",
+  "texto": "Pero va a mejorar mucho. Lo siguiente: darles",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 984.874,
+  "t1": 988.714,
+  "tipo": "video",
+  "texto": "órdenes con tu voz. Ve y golpea a ese hombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 988.714,
+  "t1": 992.209,
+  "tipo": "video",
+  "texto": "Siéntate allá. O, ataquen al pollo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 992.209,
+  "t1": 996.009,
+  "tipo": "video",
+  "texto": "Y tú decides por dónde empieza. ¿Qué habitante de Skyrim",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 996.009,
+  "t1": 1000.43,
+  "tipo": "video",
+  "texto": "quieres que hable primero? Déjalo en los comentarios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 1000.43,
+  "t1": 1003.874,
+  "tipo": "video",
+  "texto": "Y esto no es solo cosa de mods. En enero",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 1003.874,
+  "t1": 1008.294,
+  "tipo": "video",
+  "texto": "del año pasado, Nvidia presentó compañeros con inteligencia artificial para",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1008.294,
+  "t1": 1016.524,
+  "tipo": "video",
+  "texto": "PUBG y para inZOI, que te escuchan y actúan por su cuenta. Ubisoft enseñó un experimento, Teammates:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1016.524,
+  "t1": 1022.037,
+  "tipo": "video",
+  "texto": "un juego de disparos donde a tus compañeros les das órdenes con tu voz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1022.037,
+  "t1": 1034.361,
+  "tipo": "video",
+  "texto": "Y Todd Howard, el jefe de The Elder Scrolls, dijo este año que Bethesda está siendo increíblemente cautelosa con la inteligencia artificial, y que no la usa para generar nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1034.361,
+  "t1": 1040.881,
+  "tipo": "video",
+  "texto": "Así que si quieres platicar con un nórdico borracho en tiempo real, no esperes a The Elder Scrolls Seis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1040.881,
+  "t1": 1050.832,
+  "tipo": "video",
+  "texto": "Ya lo hace un mod. En un juego de dos mil once. Xelian nos escribió que la IA hay que usarla como herramienta, no como creadora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1050.832,
+  "t1": 1057.962,
+  "tipo": "video",
+  "texto": "Y aquí, es justo lo que pasa. La personalidad de Embry está escrita en una página:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1057.962,
+  "t1": 1066.979,
+  "tipo": "video",
+  "texto": "borracho, gorrón, valiente solo cuando ya tomó. La IA no inventa quién es. Solo le presta la voz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1066.979,
+  "t1": 1075.69,
+  "tipo": "video",
+  "texto": "Y Brian nos escribió que Skyrim está lleno de historias que merecen más que tops. Pues hoy no hubo ningún top.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1075.69,
+  "t1": 1082.999,
+  "tipo": "video",
+  "texto": "Hubo una tienda en Cauce Boscoso, cinco vecinos de Skyrim, y un queso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1082.999,
+  "t1": 1091.925,
+  "tipo": "video",
+  "texto": "Todos los comentarios se leen. Incluso los que escribiría Embry, pidiendo una moneda. Si esto te voló la cabeza, suscríbete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1091.925,
+  "t1": 1100.285,
+  "tipo": "video",
+  "texto": "Nos faltan menos de tres mil para los diez mil. Y un aviso rápido. Muy pronto, el dueño del canal va a abrir un segundo canal,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1100.285,
+  "t1": 1110.46,
+  "tipo": "video",
+  "texto": "solo de gameplays jugando con inteligencia artificial, como los que antes hacía aquí. Cuando esté listo, lo anunciamos. Embry ya pidió ser el primer invitado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1110.46,
+  "t1": 1118.75,
+  "tipo": "video",
+  "texto": "Con una condición: que no falte el hidromiel. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

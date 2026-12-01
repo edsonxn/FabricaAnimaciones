@@ -1,0 +1,25 @@
+{
+ "embry": "Embry",
+ "camilla": "Camilla Valerius",
+ "lucan": "Lucan Valerius",
+ "frodnar": "Frodnar",
+ "dorthe": "Dorthe",
+ "orgnar": "Orgnar",
+ "tienda_riverwood": "Riverwood Trader",
+ "gigante_dormido": "Sleeping Giant Inn",
+ "queso": {
+  "archivo": "Cheese_Wheel.png"
+ },
+ "hidromiel": {
+  "archivo": "Honningbrew_mead.png"
+ },
+ "septim": {
+  "archivo": "Gold10.png"
+ },
+ "gerdur": "Gerdur",
+ "alvor": "Alvor",
+ "faendal": "Faendal",
+ "gallina": {
+  "archivo": "Chicken_Skyrim.png"
+ }
+}

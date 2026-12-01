@@ -3,7 +3,7 @@
 - canal: ninguno · perfil PERSONAL de Facebook de Edson (lo sube él) · ~90 s vertical · no va a YouTube
 - estilo: 3D por código (three.js) = valle REAL de Juchipila en arcilla (datos de campana_dc_agua) + calle con la majagua; acabado a elegir entre 3 pruebas (`codigo/estilos.js`)
 - etapa: ✔ MASTER (1-dic) `salida/jch_poda_arboles_MASTER.mp4` 1080x1920 99.7 s −14.5 LUFS · copia ligera `salida/jch_poda_arboles_facebook.mp4` (24.7 MB) · post en `salida/post_facebook.md` · Whisper medium sobre el MASTER 98.5 %
-- siguiente: que Edson lo revise y lo suba él a su perfil · ⚠ música PROVISIONAL de la biblioteca (`apozol__lyria_tramo2` desde 44 s) porque Lyria dio 402 (sin saldo); con saldo: `lyria_tramos.py` con `LYRIA` de `guion.py` → `armar` → `python codigo/mezcla.py` → remux (sin re-render)
+- siguiente: ✔ PUBLICADO 1-dic ~11:05 en su perfil → https://www.facebook.com/reel/1486083277044251/ (texto y 1.er comentario con 11 fuentes: `salida/post_facebook.md`; video subido = `salida/jch_poda_arboles_fb.mp4` 5 Mbps). Pendiente opcional: música Lyria definitiva si recarga saldo (402); el video dice «eso también aplica al gobierno» tras la multa → matiz art. 62 aclarado en el post
 
 ## Decisiones (Edson, 1-dic-2026)
 - Tema: la poda drástica (desmoche) que el ayuntamiento hace cada año; crítica con datos. Investigación y fuentes: `investigacion.md`.
@@ -53,4 +53,4 @@ Rehacer: `python codigo/render.py <1|2|3>` (~1-3 min) · cuadros: `python codigo
 ## Sesiones
 | # | Tramo | Estado |
 |---|---|---|
-| 1 | investigación, fotos, 3 pruebas de estilo, guion, voz, escenas 3D, SFX (20 ElevenLabs cuenta 3, 529 créditos), mezcla, MASTER | ✔ 1-dic |
+| 1 | investigación, fotos, 3 pruebas de estilo, guion, voz, escenas 3D, SFX (20 ElevenLabs cuenta 3, 529 créditos), mezcla, MASTER, rótulos rehechos, fuentes verificadas, publicado en Facebook | ✔ 1-dic |

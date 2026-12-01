@@ -72,3 +72,15 @@ Tiene razón **casi siempre**. Dejar el árbol «pelón» (quitarle todas las ra
 - Calor 2-5 °C (síntesis Cámara de Diputados): https://comunicacion.diputados.gob.mx/sintesis/LINKSIN/18623_N_HER_PP.8_HASTA5GRADOSMAS_CALOR_12NACIONAL.pdf
 - Majagua (Hibiscus tiliaceus): https://www.ctahr.hawaii.edu/oc/freepubs/pdf/HRN-5.pdf · https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954 · https://landscapeplants.aub.edu.lb/Plants/PlantProfile/9c62b654-aac8-454a-bd63-1860479e7950 · https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2955 (Tricolor)
 - Árboles y calor: https://www.nmas.com.mx/medio-ambiente/arboles-reducen-calor-bajan-temperatura-cientificos-explican-que-especies-mitigan/
+
+## Bibliografía verificada (1-dic-2026, todas abren; subagente)
+| Afirmación del reel | Fuentes | Nota |
+|---|---|---|
+| No cicatriza, compartimenta; corte grueso → hongos | Vitoria-Gasteiz; SEDEMA 2023; Purdue FNR-506-S (2015); Shigo y Marx, USDA FS AIB 405 (1977) | Shigo: solo ficha/resumen leídos |
+| Rebrota débil, más alto, más peligroso | SEDEMA 2023 («peligro mayor»); Arbor Day; Clemson HGIC 1024S | |
+| Sin hojas no hay alimento; ~10 años | Clemson («tienden a enfermarse y morir a los diez años»); Arbor Day; ISA 2011 | Solo Clemson da los 10 años, y como tendencia → en el post: «muchos» |
+| Majagua aguanta la poda | Elevitch y Thomson 2006 («tolerates heavy pruning») | NParks y CTAHR HRN-5 NO lo respaldan: quitados |
+| 2-5 °C | Síntesis Diputados 18-jun-2023 (UMSNH-CICY-Conacyt; 403 a bots, abre en navegador); EPA 2008 cap. 2 | |
+| Ley | Decreto 302, P.O. núm. 78, 30-sep-2023, vigente 1-oct-2023; reforma 21-ene-2026 solo art. 10 | art. 6 fr. XVI; arts. 24 y 31; art. 61 fr. I y III; art. 63 fr. I; art. 3 «pública o privada»; **art. 62: servidores públicos → Ley General de Responsabilidades Administrativas (la multa en UMA es para particulares)**; arts. 20-21 riesgo; arts. 48-49 denuncia ante SAMA |
+- ag.ok.gov = el mismo folleto de Arbor Day reimpreso (no citar dos veces).
+- ⚠ El reel dice «Eso también aplica al gobierno» justo tras la multa: la LEY sí aplica al gobierno (art. 3), pero al servidor público se le sanciona por responsabilidades (art. 62). El post lo aclara.

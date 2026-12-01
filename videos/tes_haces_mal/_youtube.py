@@ -23,6 +23,7 @@ for e in t["escenas"]:
 F = list(dict.fromkeys(u.rstrip(").,;»*`") for u in re.findall(  # sin plantillas tipo <Página>: YouTube rechaza < y >
 r"https://\S+", open(os.path.join(AQUI, "investigacion.md"), encoding="utf-8").read())))
 F = [u for u in F if "<" not in u and ">" not in u]
+F = list(dict.fromkeys(u + ")" if u.count("(") > u.count(")") else u for u in F))   # Elocuencia_(Skyrim) perdía su «)» con el rstrip
 cred =" · ".join(dict.fromkeys(v["canal"] for k, v in json.load(open(os.path.join(AQUI, "fuentes.json"), encoding="utf-8")).items()
                                if k.startswith("scene-") and isinstance(v, dict) and v.get("canal")))
 N = "\n"

@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: cronicas_tamriel · meta: **mar 1-dic-2026 12:10 CDMX (2026-12-01T18:10:00Z)** (pierdes_siempre 28-nov 18:09Z + 72 h) · ~16-18 min (Claude, fórmula 26/30-nov)
 - estilo: secuencia_yt (gameplay Skyrim por beat + MG `nucleo/mg_tes.py` + pegatinas `pv()` + presentaciones + mapas tema `tes`) · voz **SOLO el Profeta** (ElevenLabs cuenta 4) · OST oficial de Skyrim sin canto → doc: docs/estilo_secuencia_yt.md § Tamriel + § REGLA DE ORO
-- etapa: SUBIDO 30-nov 23:05: BcOGJagOm4M (privado, programado mar 1-dic 12:10 CDMX = 2026-12-01T18:10Z) · monetización ACTIVADA + cuestionario («Adecuado para anuncios») · MASTER 20:47 (`verificar` OK, CER 0,17 %) · citas (regla 10) OK
-- siguiente: Studio tras procesar la SD → casilla MID-ROLL + pantalla final (2 videos + suscribirse + canal Radio Yermo) → `fab.py yt monetizado BcOGJagOm4M` → ESTADO cerrado
+- etapa: CERRADO 1-dic 00:20: SUBIDO BcOGJagOm4M (programado mar 1-dic 12:10 CDMX = 2026-12-01T18:10Z); monetización Activada + MID-ROLL + cuestionario («Adecuado para anuncios»), `yt monetizado` hecho; pantalla final (2 videos + suscribirse + canal Radio Yermo «Fallout, con la misma receta»)
+- siguiente: nada; tras publicar, mirar métricas a las 48 h (R45) para la fórmula de Tamriel
 
 ## Sesiones (una sesión, directo a MASTER, regla 5-nov · «continúa el video tes_haces_mal» retoma aquí)
 - 30-nov: sesión única («buenos días» → Tamriel urgente). Retomar: «continúa el video tes_haces_mal».
@@ -12,7 +12,7 @@
 - leer al empezar: docs/estilo_secuencia_yt.md § REGLA DE ORO, § Crónicas de Tamriel; receta paso a paso = `videos/tes_pierdes_siempre/ESTADO.md` y `videos/tes_armaduras_poderosas/ESTADO.md`; scripts de apoyo copiados de tes_pierdes_siempre
 | # | Tramo | Estado | Nota |
 |---|---|---|---|
-| 1 | TODO: investigación + guion + voz + beats + clips + pegatinas + MG + mapas + OST + mezcla + render + miniatura + subida | ✅ 30-nov | subido BcOGJagOm4M; falta mid-roll + pantalla final (SD) |
+| 1 | TODO: investigación + guion + voz + beats + clips + pegatinas + MG + mapas + OST + mezcla + render + miniatura + subida | ✅ 1-dic | subido BcOGJagOm4M, monetizado, pantalla final |
 
 ## Decisiones del episodio (30-nov-2026)
 - Tema elegido por el usuario entre 3 (R45; `canales/formula/cronicas_tamriel.md` § Actualización 30-nov): «llevas AÑOS haciendo MAL». Ref. nuestra: PIERDES para siempre 11 212 en 2 días (×4,5), 20 cosas NUNCA 53 % visto; fuera: SmackerUnknown «You've Been Moving WRONG» ×3,6, «Wasting Perk Points». Comentarios nuevos = muchos jugadores NUEVOS.
@@ -32,6 +32,8 @@
 
 - 30-nov 22:50 ✅: render (3.er intento, 22:23-22:50) OK: tramos 415/415/398,1 s, MASTER 1247,5 s, `verificar` CER 0,17 %. Regla 10 (`_citas.py` → previews/citas_audio.mp3): grito −18,2 dB (música −27), dragón en la pausa −21,7 dB sin voz encima, golpes del 102 −16,5 dB. Subida: YouTube rechazó la descripción por «<Página>» (plantilla de URL de investigacion.md) → `_youtube.py` filtra URLs con < >. Subido BcOGJagOm4M; Studio: Activada + cuestionario (Violencia 1.ª, Desagradable 1.ª, resto Nada) guardados; mid-roll no aparece hasta la SD.
 
+- 1-dic 00:20 ✅: Studio tras la SD: mid-roll ya marcado (por defecto del canal) y guardado; pantalla final con plantilla «2 vídeos» (subidos a lo alto) + suscribirse y canal Radio Yermo debajo (el mensaje del canal se confirma con Tab o no cuenta). Descripción reaplicada (`yt aplicar`): los enlaces de Fandom «…_(Skyrim)» perdían su «)».
+
 ## Lecciones (30-nov)
 - Esperar render = sin otros renders (`fab.py * video` Y `python -m secuencia video`) Y ≥ 10 GB de memoria VIRTUAL libre (FreeVirtualMemory): con 10 GB de RAM física libre igual faltó memoria comprometible. `_tras_render.sh` no debe correr si un tramo salió corto (dio un aviso de «listo» falso).
 - `bajar --url --desde` puede devolver 1-2 s aunque la fuente sea larga (F6gf4ra107k: 204 s, bajó 1,77 s): medir la duración de cada clip rehecho a mano, no solo mirar 2 cuadros de la hoja; si falla, bajar el video entero y cortar con ffmpeg.
@@ -49,7 +51,7 @@
 - `mal_bien` (MAL tachado vs BIEN con palomita + dato + remate) · `multiplicador` (base ×N por etiqueta, barras que se estiran) · `carrera` (barras de % que corren a una meta) · `carga` (mochila que se llena hasta el tope; lo que no pesa aparte)
 
 ## Falta
-- [x] investigación → … → subir 1-dic 18:10Z · [ ] mid-roll + pantalla final (tras SD) → `yt monetizado` · [x] registrar · [ ] commit
+- [x] investigación → … → subir 1-dic 18:10Z · [x] mid-roll + pantalla final → `yt monetizado` · [x] registrar · [x] commit
 - (lista original) investigación → guion → voz → seleccionar → idioma_voz → tiempo → beats → busquedas → bajar → hojas → efectos vivos → pegatinas → mapas → efectos.py → OST → ambiente/fx/mezcla → chequeo → promesas → bordes → fx hoja → render → final → verificar → miniatura Flow → youtube.json → subir 1-dic 18:10Z → monetización Studio → registrar → commit
 
 ## Cómo retomar (comandos)

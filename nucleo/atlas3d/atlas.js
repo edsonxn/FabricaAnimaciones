@@ -164,11 +164,19 @@ async function capaMapa(c) {
     f.rotation.x = -Math.PI / 2; f.position.y = -.05; f.receiveShadow = true; scene.add(f);
   }
   let ultima = -1;
+  const falda = scene.children[scene.children.length - 1] !== malla ? scene.children[scene.children.length - 1] : null;
   actualizables.push(t => {
-    escRelieve = claves(c.relieve, t, 0);
-    if (Math.abs(escRelieve - ultima) > 1e-4) {
-      for (let i = 0; i < pos.count; i++) pos.setY(i, alturaUV(uvs[i][0], uvs[i][1]) * escRelieve);
-      pos.needsUpdate = true; geo.computeVertexNormals(); ultima = escRelieve;
+    // con capa «mundo» el suelo (alt y escRelieve) es del mundo real: el papel solo se ve plano y se desvanece
+    if (!E._mundo) {
+      escRelieve = claves(c.relieve, t, 0);
+      if (Math.abs(escRelieve - ultima) > 1e-4) {
+        for (let i = 0; i < pos.count; i++) pos.setY(i, alturaUV(uvs[i][0], uvs[i][1]) * escRelieve);
+        pos.needsUpdate = true; geo.computeVertexNormals(); ultima = escRelieve;
+      }
+    }
+    if (c.op !== undefined) {
+      const op = claves(c.op, t, 1); malla.visible = op > .001; if (falda) falda.visible = op > .001;
+      mat.transparent = op < .999; mat.opacity = op; mat.depthWrite = op > .5;
     }
     const u = mat.userData.u;
     u.uGris.value = claves(c.gris, t); u.uOscuro.value = claves(c.oscuro, t); u.uTinteK.value = claves(c.tinteK, t);
@@ -417,6 +425,92 @@ async function capaModelo(c) {
     obj.traverse(o => { if (o.isMesh) { const ms = Array.isArray(o.material) ? o.material : [o.material];
       ms.forEach(m => { if (op < .999 || m.userData.opOrig !== undefined) { if (m.userData.opOrig === undefined) m.userData.opOrig = m.opacity;
         m.transparent = true; m.opacity = m.userData.opOrig * op; } }); } });
+  });
+}
+
+// ------------------------------------------------------------------ MUNDO: el mapa REAL del juego (casillas de wow.export)
+// GLB armado por mundo_glb.py (terreno horneado + WMO + M2 en su sitio). Se escala a MAPA de ancho y se centra; u,v
+// recorren su planta como en un mapa normal. La altura (para P(), modelos y cámara) sale de lanzar rayos al terreno.
+// c: gltf, giro (grados, para poner el norte arriba), exag (exagera la altura), op (claves de opacidad), luzK
+async function capaMundo(c) {
+  E._mundo = true;
+  const g = await new GLTFLoader().loadAsync(c.gltf);
+  const obj = g.scene, raiz = new THREE.Group(); raiz.add(obj); scene.add(raiz);
+  obj.rotation.y = (c.giro || 0) * Math.PI / 180;
+  obj.updateMatrixWorld(true);
+  const terreno = [], mats = [], resto = [];
+  obj.traverse(o => {
+    if (!o.isMesh) return;
+    o.castShadow = true; o.receiveShadow = true; o.frustumCulled = false;
+    const ms = Array.isArray(o.material) ? o.material : [o.material];
+    ms.forEach(m => { if (m.map) { m.map.colorSpace = THREE.SRGBColorSpace; m.map.anisotropy = 8; } m.side = THREE.DoubleSide; mats.push(m); });
+    const es = /^tex_\d+/i.test(ms[0].name || '') || /^adt_\d+_\d+/i.test(o.name);   // el importador cuelga TODO del nodo adt: no subir por los padres
+    (es ? terreno : resto).push(o);
+  });
+  // la caja sale SOLO del terreno: cuevas y WMO que se salen de la casilla (o van bajo tierra) no deben encoger el mapa
+  const cajaDe = lista => { const b = new THREE.Box3(); lista.forEach(o => {     // solo la malla, sin sus hijos (los modelos cuelgan del adt)
+    if (!o.geometry) { b.expandByObject(o); return; }
+    o.updateWorldMatrix(true, false); if (!o.geometry.boundingBox) o.geometry.computeBoundingBox();
+    b.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld)); }); return b; };
+  let caja = cajaDe(terreno.length ? terreno : [obj]);
+  // marco: [x0, x1, z0, z1] en coordenadas del GLB = el rectángulo que cubre el mapa de papel de la zona (WorldMapArea),
+  // así u,v del mundo real y del mapa de papel coinciden (los modelos y la cámara sirven para los dos)
+  const mx = c.marco || [caja.min.x, caja.max.x, caja.min.z, caja.max.z];
+  const esc = MAPA / Math.abs(mx[1] - mx[0]);
+  if (!E._texturaMapa) D = Math.abs(mx[3] - mx[2]) * esc;
+  const escZ = c.marco ? D / Math.abs(mx[3] - mx[2]) : esc;
+  const sx = mx[1] < mx[0] ? -1 : 1, sz = mx[3] < mx[2] ? -1 : 1;           // marco invertido = espejo de ese eje
+  obj.scale.set(esc * sx, esc * (c.exag || 1), escZ * sz);
+  obj.updateMatrixWorld(true);
+  caja = cajaDe(terreno.length ? terreno : [obj]);
+  obj.position.set(-((mx[0] + mx[1]) / 2) * esc * sx, -caja.min.y, -((mx[2] + mx[3]) / 2) * escZ * sz);
+  obj.updateMatrixWorld(true);
+  caja = cajaDe(terreno.length ? terreno : [obj]);
+  if (sx * sz < 0) mats.forEach(m => { m.side = THREE.DoubleSide; });
+  // lo que cae fuera de la planta del terreno (o muy bajo tierra) se esconde
+  let fuera = 0;
+  resto.forEach(o => { const b = cajaDe([o]), cc = b.getCenter(new THREE.Vector3());
+    if (cc.x < caja.min.x || cc.x > caja.max.x || cc.z < caja.min.z || cc.z > caja.max.z || b.max.y < caja.min.y + .02 * (caja.max.y - caja.min.y)) { o.visible = false; fuera++; } });
+  // rejilla de alturas con los vértices del terreno (rayos contra 70 mil triángulos sin BVH tardaban > 5 min):
+  // cada vértice cae en su celda (se queda la altura máxima) y los huecos se rellenan con los vecinos
+  AW = 512; AH = Math.max(2, Math.round(AW * D / MAPA)); alt = new Float32Array(AW * AH).fill(NaN);
+  const v = new THREE.Vector3(); let hmax = 0;
+  (terreno.length ? terreno : [obj]).forEach(raizT => raizT.traverse(o => {
+    if (!o.isMesh || (terreno.length && !terreno.includes(o))) return;
+    const pos = o.geometry.attributes.position;
+    for (let i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(o.matrixWorld);
+      const x = Math.round((v.x / MAPA + .5) * (AW - 1)), y = Math.round((v.z / D + .5) * (AH - 1));
+      if (x < 0 || y < 0 || x >= AW || y >= AH) continue;
+      const k = y * AW + x; if (!(alt[k] >= v.y)) alt[k] = v.y; hmax = Math.max(hmax, v.y);
+    }
+  }));
+  for (let pasada = 0, faltan = 1; faltan && pasada < 64; pasada++) {
+    faltan = 0; const sig = alt.slice();
+    for (let y = 0; y < AH; y++) for (let x = 0; x < AW; x++) {
+      const k = y * AW + x; if (!isNaN(alt[k])) continue;
+      let s = 0, n = 0;
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+        const xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= AW || yy >= AH) continue;
+        const h = alt[yy * AW + xx]; if (!isNaN(h)) { s += h; n++; }
+      }
+      if (n) sig[k] = s / n; else faltan++;
+    }
+    alt.set(sig);
+  }
+  for (let i = 0; i < alt.length; i++) if (isNaN(alt[i])) alt[i] = 0;
+  for (let i = 0; i < alt.length; i++) alt[i] /= (hmax || 1);
+  escRelieve = hmax;
+  const escY = obj.scale.y, baseY = obj.position.y;
+  if (c.relieve !== undefined) actualizables.push(t => {        // el mundo crece desde plano (paso del mapa de papel al mundo)
+    const k = Math.max(claves(c.relieve, t, 1), .002);
+    obj.scale.y = escY * k; obj.position.y = baseY * k; escRelieve = hmax * k;
+  });
+  console.log(`[mundo] ${terreno.length} mallas de terreno, ${fuera} fuera, ${mats.length} materiales, D=${D.toFixed(1)}, altura máx ${hmax.toFixed(2)}`);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1); raiz.visible = op > .001;
+    mats.forEach(m => { if (m.userData.opOrig === undefined) { m.userData.opOrig = m.opacity; m.userData.trOrig = m.transparent; }
+      m.transparent = op < .999 || m.userData.trOrig; m.opacity = m.userData.opOrig * op; });
   });
 }
 
@@ -761,7 +855,8 @@ function camaraEn(t) {
   const k = E.camara;
   if (E.curva !== false && k.length > 2) {
     const ts = k.map(q => q.t), C = (f, def) => curvaMono(ts, k.map(q => q[f] ?? def), t);
-    const ys = k.map(q => q.y ?? sueloSuave(q));
+    // `sobre`: mirar a esa altura sobre el suelo EXACTO del punto (un personaje en una cima: el promedio lo deja bajo)
+    const ys = k.map(q => q.y ?? (q.sobre !== undefined ? suelo(q.u, q.v) + q.sobre : sueloSuave(q)));
     const u = C('u'), v = C('v'), dist = C('dist'), incl = C('incl'), giro = C('giro', 0), fov = C('fov', 35), ty = curvaMono(ts, ys, t);
     const objetivo = new THREE.Vector3((u - .5) * MAPA, ty, (v - .5) * D);
     const ri = incl * Math.PI / 180, rg = giro * Math.PI / 180;
@@ -841,6 +936,7 @@ window.anclas = () => ultimasAnclas;
       else if (c.tipo === 'ruta') capaRuta(c);
       else if (c.tipo === 'niebla') capaNiebla(c);
       else if (c.tipo === 'modelo') await capaModelo(c);
+      else if (c.tipo === 'mundo') await capaMundo(c);
       else if (c.tipo === 'vela') capaVela(c);
       else if (c.tipo === 'escritorio') capaEscritorio(c);
       else if (c.tipo === 'corte') capaCorte(c);

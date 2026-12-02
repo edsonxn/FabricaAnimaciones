@@ -23,6 +23,7 @@ Réplica del lenguaje visual de «Azeroth Mapped Out» (referencias: `youtu.be/I
 | `nucleo/atlas3d/mosaico.py` | MOSAICO de mapas de zona en su sitio real (UiMapAssignment de wago.tools): `<config.json>` → `mosaico.jpg` + `.json` con `rect_uv` de cada zona y `poligonos` (contorno GrabCut donde la zona manda) para las losas. Así al acercarse se ve el mapa de LA zona, no la pintura del continente |
 | `nucleo/atlas3d/adelgazar.py` | `<in.glb> <out.glb> [anims…]`: deja ~20 animaciones de un personaje de wow.export (100 MB → 18-22 MB); sin esto el navegador se queda sin memoria |
 | `nucleo/mg_atlas.py` | Capa 2D en PIL, todo `f(img, t, …)` |
+| `nucleo/atlas3d/mundo_glb.py` | MAPA REAL del juego: Blender sin ventana + complemento de wow.export arman las casillas OBJ de la pestaña Maps (terreno horneado + WMO + M2 + agua) en UN GLB con texturas WEBP. `blender -b -P nucleo/atlas3d/mundo_glb.py -- <maps/azeroth> <salida.glb> 35_48 36_48 …` (12 casillas de Crestagrana = 132 MB) |
 
 ## Escena (JSON de una toma)
 Claves de la escena: `de`, `a` (segundos), `sol`, `noche`, `camara` (lista de claves `{t, u, v, dist, incl, giro[, y, fov]}`; sin `y` mira al terreno promediado), `anclas`, `capas`, `ancho`, `alto`.
@@ -42,6 +43,8 @@ Capas (`tipo`):
   - `aro`, `mancha: false`, `t1` (para cambiar de animación: dos capas del mismo modelo con `t0`/`t1`), `vel`;
   - edificios (WMO): `ancho` = lado mayor de la planta, centrado en su planta; `entra="crece"` (rebote, `durEntra`); `hunde`; `tono` (color para el WMO que sale sin texturas, p. ej. big_keep);
   - `brillo`, `fantasma`, `silueta` existen pero **no se usan con personajes** (el usuario: «se ven transparentes / morados / con filtro amarillo»).
+- `mundo` (2-dic v4): el mundo REAL del GLB de `mundo_glb.py`. `gltf`, `marco` [x0, x1, z0, z1] = el rectángulo del mapa de papel de la zona en coordenadas del juego (WorldMapArea: Crestagrana `[-1570.83, -3741.67, -8575, -10022.92]` → [Y izq, Y der, X arriba, X abajo]), así u,v del mundo y del papel COINCIDEN y sirven los mismos modelos y cámaras; `relieve` (claves 0-1: crece desde plano, para el paso papel → mundo), `op`, `exag`. La altura del suelo sale de los vértices del terreno (rejilla 512); carga en ~7 s. El papel (`mapa` sin `altura`, con `op`) se desvanece encima mientras el mundo crece.
+- Cámara `sobre`: mira a esa altura sobre el suelo EXACTO del punto (un personaje en una cima: el promedio de `sueloSuave` lo deja bajo y la cima tapa la toma).
 - `region`: zona teñida pegada al relieve, `opMax`, `elev`.
 - `bandera`: `emblema` montana/leon/ojo, `color`.
 - `escritorio` (mesa, libro, tintero), `vela`.
@@ -96,6 +99,7 @@ Fuentes: Cinzel (OFL, en `nucleo/datos/fuentes_atlas/`), FRIZQT y MORPHEUS del j
 - Con relieve, una losa plana se entierra: usar `region`.
 - v3 (opinión del usuario sobre la v2): casas enterradas en la ladera → `aplanar` en la capa de mapa ([[u, v, radio]]: explanada a la altura media del disco, fundida hasta 1.6·radio), una por edificio; el fuerte va DONDE LO DIBUJA EL MAPA DEL JUEGO (Petravista arriba del cerro), aunque haya que aplanar la cima; los orcos caminaban de lado → `camina` resta 90°; dragones en el aire con `Fly`, nunca `Stand`.
 - Dos rótulos o sellos juntos: separarlos ≥ 300 px; los rótulos cerca del rastreador van con `lado="izq"`.
+- v4 (pedido del usuario: «exportar el mapa completo… fusionarlo con el kit»): Crestagrana REAL en las tomas B y F. Lo que costó: el complemento cuelga TODOS los modelos del nodo `adt_*` (la caja del terreno sale de su geometría sola, sin hijos); rayos contra 70 mil triángulos sin BVH tardaban > 5 min (→ vértices a rejilla); sin `marco` el mundo sale girado 180° respecto al papel; las crestas reales tapan a lo que camina: cámara alta (incl ≥ 65) que los siga, o claros reales (cenital con rejilla u,v: `render/_W/grid*.jpg`); con el mundo real sobran casas, fuerte, torre, árboles y faroles hechos a mano.
 
 ## Pendiente para el estilo propio
 - SFX reales del juego (pestaña de audio de wow.export).
@@ -103,4 +107,4 @@ Fuentes: Cinzel (OFL, en `nucleo/datos/fuentes_atlas/`), FRIZQT y MORPHEUS del j
 - Más emblemas de bandera.
 - Retratos con iluminación de estudio.
 - **Dioramas con modelos del juego (pedido del usuario, 2-dic):** de vez en cuando, y solo cuando el guion lo pida, montar una escena con modelos del juego como si fuera una cinemática. Referencia: «Riverglades» de Azeroth Mapped Out (`youtu.be/7flHDUYyEo4`), min 14:17: fogata de noche con lluvia, varios PNJ sentados, ruinas de piedra sobre terreno real y un personaje de espaldas en primer plano. Se mueve poco: fuego, chispas, lluvia y PNJ en pose. Piezas que faltan en el motor: capa de partículas de fuego y chispas, lluvia, luz puntual que parpadea y la fogata M2 del juego.
-- **Mapa 3D completo con cámara libre (pedido del usuario, 2-dic):** sí se puede. wow.export 0.2.21 tiene la pestaña Maps, que exporta las casillas ADT con terreno texturizado (minimapa o horneado de 4K a 16K), WMO, juegos de muebles de los WMO, M2, follaje y objetos del juego. Salen un OBJ por casilla más `ModelPlacementInformation.csv` con la posición de cada modelo (doc: `E:\Herramientas\wow.export\src\help_docs\KB007_EXPORT_MAPS.md`). Falta un cargador en `atlas.js` (OBJ + CSV), probado primero con 2×2 casillas de Villa del Lago. Azeroth Mapped Out usó WebWowViewerCpp para volar por Ventormenta.
+- **Mapa 3D completo con cámara libre:** HECHO en la v4 (capa `mundo` + `mundo_glb.py`). Falta: textura del terreno más nítida (exportar en «High 8K» si hay disco), agua animada, luces de los faroles reales de noche, y otras zonas (cada una con su `marco` de WorldMapArea).

@@ -31,7 +31,7 @@ def abrir(p, url, w, h):
     b = p.chromium.launch(channel="msedge", args=["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist",
                                                    "--disable-gpu-vsync", "--disable-frame-rate-limit"])
     pg = b.new_page(viewport={"width": w, "height": h})
-    pg.on("console", lambda m: m.type in ("error", "warning") and print("[navegador]", m.type, m.text[:300]))
+    pg.on("console", lambda m: (m.type in ("error", "warning") or m.text.startswith("[mundo]")) and print("[navegador]", m.type, m.text[:300]))
     pg.on("pageerror", lambda e: print("[navegador] error:", e))
     pg.goto(url)
     pg.wait_for_function("window.LISTO === true || window.ERROR", timeout=300000)

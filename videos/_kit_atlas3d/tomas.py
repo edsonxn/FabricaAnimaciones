@@ -68,6 +68,12 @@ CASAS = [("redridge_townhall/redridge_townhall", .245, .405, 3.4, 20), ("redridg
          ("redridge_human_farm/redridge_human_farm", .31, .445, 2.2, -30)]
 KEEP_UV = (0.672, 0.548)               # el Fuerte de Petravista va ARRIBA del cerro, donde lo dibuja el mapa del juego
 GATH_UV = (0.682, 0.592)               # Gath delante del portón, en la misma explanada
+MUNDO = True                           # v4: Crestagrana REAL (wow.export) en la toma B; False = el mapa de papel con relieve
+SOLOMON_UV = (.255, .468)
+if MUNDO:                              # claros reales (render/_W/grid*.jpg): frente al portón, alrededor de la torre, ayuntamiento
+    GATH_UV = (0.683, 0.613)
+    GNOLLS = [(0.775, 0.418, "Ready1H"), (0.797, 0.416, "Stand"), (0.806, 0.509, "Attack1H"), (0.784, 0.513, "Stand")]
+    SOLOMON_UV = (.287, .463)
 # explanadas: cima del cerro del fuerte + una por casa de Villa del Lago (si no, la ladera las entierra)
 CREST["aplanar"] = [[0.674, 0.562, 3.6]] + [[u, v, round(an * .62, 2)] for _, u, v, an, _ in CASAS]
 
@@ -113,13 +119,13 @@ def casas(t0=None, paso=.15):
 
 def marcha(n, t0, t1, ruta, desfase=.5, lado=.012, **kw):
     """n orcos (grunt con su textura) que bajan por la ruta en fila de a dos, escalonados; terminan en sitios distintos."""
-    out = []
+    out, alto = [], kw.pop("alto", 1.6)
     for i in range(n):
         a = t0 + (i // 2) * desfase + (i % 2) * .2
         dl = (i % 2 - .5) * lado + (i // 2) * .004
         r = [[u + dl, v - (i // 2) * .012 * (j / (len(ruta) - 1))] for j, (u, v) in enumerate(ruta)]
         k = [[a + (t1 - t0) * j / (len(ruta) - 1), u, v] for j, (u, v) in enumerate(r)]
-        out.append(dict(tipo="modelo", gltf=GRUNT, u=r[0][0], v=r[0][1], anim="Walk", camina=k, t0=a, alto=1.6, giro=200, **kw))
+        out.append(dict(tipo="modelo", gltf=GRUNT, u=r[0][0], v=r[0][1], anim="Walk", camina=k, t0=a, alto=alto, giro=200, **kw))
     return out
 
 
@@ -149,7 +155,7 @@ capasB = [dict(CREST, relieve=[[8.9, 0], [9.2, 0], [11.6, 6.5], [37.4, 6.5], [38
           dict(tipo="luces", ruta=FAROLES, t0=13.0, dur=2.6, tam=.9)]
 capasB += casas(t0=11.2)
 capasB += [polvo(11.2, 1.3, area=[0.20, 0.39, 0.32, 0.47], n=60, trozos=18, tam=1.2, vel=.8, sube=.9, vida=1.6, semilla=5),
-           dict(tipo="modelo", gltf=SOLOMON, u=.255, v=.468, alto=1.2, anim="EmoteTalk", giro=-95, t0=11.9, entra="sube", ancla="solomon"),
+           dict(tipo="modelo", gltf=SOLOMON, u=SOLOMON_UV[0], v=SOLOMON_UV[1], alto=1.2, anim="EmoteTalk", giro=-95, t0=11.9, entra="sube", ancla="solomon"),
            # Petravista y la Torre de Ilgalar ya están (los orcos se quedan con el fuerte; el brujo vive en la torre)
            dict(tipo="modelo", gltf=KEEP, u=KEEP_UV[0], v=KEEP_UV[1], ancho=4.6, giro=-20, mancha=False, hunde=.2, tono="#9a8c78"),
            dict(tipo="modelo", gltf=TORRE_M, u=TORRE[0], v=TORRE[1], ancho=2.6, giro=30, mancha=False, hunde=.15),
@@ -160,15 +166,15 @@ capasB += [polvo(11.2, 1.3, area=[0.20, 0.39, 0.32, 0.47], n=60, trozos=18, tam=
            dict(tipo="bandera", u=.652, v=.545, alto=2.6, t0=23.9, emblema="montana", giro=30, dy=[[23.9, -2.8], [24.6, 0]]),
            dict(tipo="bandera", u=.695, v=.575, alto=2.2, t0=24.3, emblema="montana", giro=10, dy=[[24.3, -2.4], [25.0, 0]]),
            polvo(23.9, .8, u=KEEP_UV[0], v=KEEP_UV[1], radio=.03, n=30, trozos=10, tam=1.0, vel=.8, sube=.8, semilla=8)]
-capasB += marcha(6, 20.0, 24.4, RUTA_ORCOS)
-capasB += [dict(tipo="modelo", gltf=GATH, u=GATH_UV[0], v=GATH_UV[1], alto=1.75, anim="EmoteRoar", giro=-66, t0=26.6, entra="sube", aro="#e0402a",
+capasB += marcha(6, 20.0, 24.4, RUTA_ORCOS, **({"alto": 2.1, "lado": .016} if MUNDO else {}))
+capasB += [dict(tipo="modelo", gltf=GATH, u=GATH_UV[0], v=GATH_UV[1], alto=1.75, anim="EmoteRoar", giro=-78 if MUNDO else -66, t0=26.6, entra="sube", aro="#e0402a",
                 ancla="gath"),
            polvo(26.6, .5, u=GATH_UV[0], v=GATH_UV[1], radio=.008, n=26, trozos=0, tam=.8, vel=.7, sube=.6, semilla=12),
            dict(tipo="region", poligono=PIELSOMBRA, color="#8a4cff", borde="#d8b8ff", op=[[32.4, 0], [33.2, 1], [34.9, 1], [35.5, 0]], elev=[[32.4, 0], [33.4, .08]],
                 ancla="pielsombra", opMax=.15)]
 for i, (u, v, an) in enumerate(GNOLLS):
     t0 = 31.5 + i * .3
-    capasB += [dict(tipo="modelo", gltf=GNOLL, u=u, v=v, alto=1.15, anim=an, giro=-60 + (i - 1.5) * 25, t0=t0, entra="sube", ancla=f"gnoll{i}"),
+    capasB += [dict(tipo="modelo", gltf=GNOLL, u=u, v=v, alto=1.45 if MUNDO else 1.15, anim=an, giro=-60 + (i - 1.5) * 25, t0=t0, entra="sube", ancla=f"gnoll{i}"),
                polvo(t0, .4, u=u, v=v, radio=.006, n=16, trozos=0, tam=.6, vel=.6, sube=.5, semilla=30 + i),
                dict(tipo="ruta", ruta=[[TORRE[0], TORRE[1] + .02], [u, v]], t0=37.1 + i * .2, dur=.6, color="#b98cff", borde="#2a0d4a",
                     ancho=.14, guion=.4, hueco=.3, punta=False, dy=1.0)]
@@ -188,6 +194,32 @@ camB = [dict(t=8.9, **CENITAL_B),
         dict(t=35.4, u=.795, v=.497, y=4.9, dist=12.5, incl=26, giro=40),
         dict(t=37.4, u=.79, v=.49, y=4.2, dist=15, incl=30, giro=46),
         dict(t=38.9, **CENITAL_B), dict(t=39.0, **CENITAL_B)]
+# --- MUNDO REAL (2-dic, v4): Crestagrana exportada de wow.export (12 casillas, nucleo/atlas3d/mundo_glb.py) con sus
+# edificios, árboles y agua. El marco = WorldMapArea de la zona, así el mundo cae EXACTO sobre el mapa de papel: las mismas
+# u,v sirven para los dos. Sobran las casas, el fuerte, la torre, los árboles y los faroles hechos a mano.
+MARCO_CREST = [-1570.83, -3741.67, -8575, -10022.92]
+MUNDO_CREST = dict(tipo="mundo", gltf=WX + "/mundo/crestagrana.glb", marco=MARCO_CREST)
+if MUNDO:
+    def _sobra(c):
+        return c.get("tipo") in ("arboles", "luces", "mapa") or (c.get("tipo") == "modelo" and c.get("gltf", "").startswith(EDIF))
+    capasB = [dict(tipo="mapa", textura=CREST["textura"], segs=100, relieve=0, op=[[9.6, 1], [10.8, 0], [37.8, 0], [38.7, 1]]),
+              dict(MUNDO_CREST, relieve=[[8.9, .002], [9.3, .002], [11.8, 1], [37.4, 1], [38.9, .002]],
+                   op=[[9.3, 0], [10.4, 1], [38.0, 1], [38.8, 0]])] + [c for c in capasB if not _sobra(c)]
+    # sin `y`: la cámara mira al suelo real (sueloSuave); más inclinada para ver entre los árboles y las montañas
+    camB = [dict(t=8.9, **CENITAL_B),
+            dict(t=10.4, u=.42, v=.48, dist=50, incl=62, giro=-10),
+            dict(t=12.0, u=.288, v=.458, dist=9, incl=30, giro=-18),
+            dict(t=16.8, u=.287, v=.463, dist=7, incl=26, giro=-30), dict(t=17.5, u=.287, v=.463, dist=7.5, incl=28, giro=-28),
+            dict(t=18.8, u=.62, v=.09, dist=19, incl=70, giro=-4),         # sigue a los orcos desde arriba: las crestas
+            dict(t=21.6, u=.645, v=.14, dist=16, incl=70, giro=4),          # reales los tapan si la cámara va baja
+            dict(t=23.0, u=.672, v=.33, dist=18, incl=62, giro=10),
+            dict(t=24.0, u=.68, v=.56, dist=20, incl=40, giro=16),
+            dict(t=26.4, u=.683, v=.613, sobre=.9, dist=9, incl=34, giro=12),
+            dict(t=30.0, u=.683, v=.613, sobre=.9, dist=8, incl=30, giro=26),
+            dict(t=31.8, u=.79, v=.465, dist=16, incl=55, giro=30),
+            dict(t=35.4, u=.797, v=.495, dist=10, incl=40, giro=40),
+            dict(t=37.4, u=.79, v=.47, dist=15, incl=45, giro=46),
+            dict(t=38.9, **CENITAL_B), dict(t=39.0, **CENITAL_B)]
 toma("B", "B_crestagrana", capasB, camB, sol=[-50, 60, 20], noche=[[8.9, 0], [14.0, 0], [18.0, .3], [38.0, .3], [38.9, 0]],
      anclas=dict(lago=[0.262, 0.40, 3.2], estepas=[0.66, 0.05, 2]))
 
@@ -273,8 +305,11 @@ capasF = [dict(CREST, relieve=6.5),
           dict(tipo="modelo", gltf=TORRE_M, u=TORRE[0], v=TORRE[1], ancho=2.6, giro=30, mancha=False, hunde=.15),
           dict(tipo="bandera", u=.672, v=.512, alto=2.6, emblema="montana", giro=30)]
 capasF += casas()
-for i, (u, v) in enumerate([(0.56, 0.26), (0.585, 0.245), (0.61, 0.235), (0.575, 0.215), (0.60, 0.27)]):
-    capasF += [dict(tipo="modelo", gltf=GRUNT if i else GATH, u=u, v=v, alto=2.1, anim="Ready1H" if i else "EmoteRoar", giro=-10 + i * 7,
+ORCOS_F = [(0.56, 0.26), (0.585, 0.245), (0.61, 0.235), (0.575, 0.215), (0.60, 0.27)]
+if MUNDO:
+    ORCOS_F = [(0.668, 0.47), (0.655, 0.462), (0.681, 0.462), (0.66, 0.48), (0.676, 0.481)]
+for i, (u, v) in enumerate(ORCOS_F):
+    capasF += [dict(tipo="modelo", gltf=GRUNT if i else GATH, u=u, v=v, alto=2.1, anim="Ready1H" if i else "EmoteRoar", giro=(85 if MUNDO else -10) + i * 7,
                     t0=68.5 + i * .12, entra="sube", **({"ancla": "orcos"} if i == 0 else {})),
                polvo(68.5 + i * .12, .4, u=u, v=v, radio=.006, n=12, trozos=0, tam=.8, vel=.6, sube=.5, semilla=70 + i)]
 for i, (u, v) in enumerate([(0.13, 0.695), (0.165, 0.705), (0.20, 0.70)]):
@@ -294,5 +329,11 @@ camF = [dict(t=68.3, u=.585, v=.245, y=4.8, dist=11, incl=30, giro=8),
         dict(t=73.4, u=.30, v=.42, dist=34, incl=40, giro=-10),
         dict(t=75.2, u=.27, v=.44, dist=22, incl=33, giro=-16),
         dict(t=80.5, u=.258, v=.445, dist=14, incl=27, giro=-32)]
+if MUNDO:                              # el mismo mundo real de noche; la cámara mira a la altura de los personajes (sobre=)
+    capasF = [dict(MUNDO_CREST)] + [c for c in capasF if not _sobra(c)]
+    camF = [{**{k: v for k, v in c.items() if k != "y"}, **({"sobre": 8.0 if c["y"] > 10 else 1.0} if "y" in c else {})} for c in camF]
+    for c in camF:                     # los orcos en el claro al norte del fuerte (en el papel estaban entre crestas)
+        if abs(c["u"] - .585) < .001: c.update(u=.668, v=.47, giro=c["giro"] + 168, incl=c["incl"] + 6)   # desde el norte: el fuerte detrás
+        if c["t"] == 80.5: c.update(u=.282, v=.452)
 toma("F", "F_final", capasF, camF, sol=[-50, 60, 20], noche=.55, anclas=dict(lago=[0.26, 0.445, 4.4]))
 print("tomas escritas; empalme A-B: cenital mosaico dist", D_EMPALME, "= Crestagrana dist", CENITAL_B["dist"])

@@ -18,191 +18,14 @@
  "a": 12.2,
  "capas": [
   {
-   "tipo": "mapa",
-   "textura": "/videos/_kit_atlas3d/mapas/crestagrana_4k.jpg",
-   "altura": "/videos/_kit_atlas3d/mapas/crestagrana_alt.png",
-   "segs": 520,
-   "aplanar": [
-    [
-     0.674,
-     0.562,
-     3.6
-    ],
-    [
-     0.245,
-     0.405,
-     2.11
-    ],
-    [
-     0.268,
-     0.44,
-     1.86
-    ],
-    [
-     0.292,
-     0.418,
-     1.49
-    ],
-    [
-     0.226,
-     0.432,
-     1.36
-    ],
-    [
-     0.21,
-     0.455,
-     1.24
-    ],
-    [
-     0.24,
-     0.458,
-     1.24
-    ],
-    [
-     0.31,
-     0.445,
-     1.36
-    ]
-   ],
-   "relieve": 6.5
-  },
-  {
-   "tipo": "arboles",
-   "poligono": [
-    [
-     0.12,
-     0.3
-    ],
-    [
-     0.4,
-     0.29
-    ],
-    [
-     0.43,
-     0.4
-    ],
-    [
-     0.37,
-     0.43
-    ],
-    [
-     0.16,
-     0.44
-    ]
-   ],
-   "n": 110,
-   "semilla": 4,
-   "color": "#b4642a",
-   "tam": 0.42,
-   "huecos": [
-    [
-     [
-      0.19,
-      0.36
-     ],
-     [
-      0.35,
-      0.36
-     ],
-     [
-      0.35,
-      0.47
-     ],
-     [
-      0.19,
-      0.47
-     ]
-    ]
+   "tipo": "mundo",
+   "gltf": "/videos/_kit_atlas3d/wx/mundo/crestagrana.glb",
+   "marco": [
+    -1570.83,
+    -3741.67,
+    -8575,
+    -10022.92
    ]
-  },
-  {
-   "tipo": "arboles",
-   "poligono": [
-    [
-     0.04,
-     0.6
-    ],
-    [
-     0.3,
-     0.6
-    ],
-    [
-     0.42,
-     0.66
-    ],
-    [
-     0.4,
-     0.78
-    ],
-    [
-     0.06,
-     0.8
-    ]
-   ],
-   "n": 150,
-   "semilla": 9,
-   "color": "#a8582a",
-   "tam": 0.42,
-   "huecos": [
-    [
-     [
-      0.0,
-      0.665
-     ],
-     [
-      0.35,
-      0.665
-     ],
-     [
-      0.35,
-      0.735
-     ],
-     [
-      0.0,
-      0.735
-     ]
-    ]
-   ]
-  },
-  {
-   "tipo": "luces",
-   "ruta": [
-    [
-     0.02,
-     0.67
-    ],
-    [
-     0.09,
-     0.69
-    ],
-    [
-     0.15,
-     0.7
-    ],
-    [
-     0.23,
-     0.71
-    ],
-    [
-     0.29,
-     0.64
-    ],
-    [
-     0.325,
-     0.55
-    ],
-    [
-     0.33,
-     0.5
-    ],
-    [
-     0.3,
-     0.47
-    ]
-   ],
-   "t0": 0.0,
-   "dur": 0.1,
-   "tam": 0.9
   },
   {
    "tipo": "region",
@@ -271,27 +94,6 @@
    "ancla": "pielsombra"
   },
   {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/big_keep/big_keep.glb",
-   "u": 0.672,
-   "v": 0.548,
-   "ancho": 4.6,
-   "giro": -20,
-   "mancha": false,
-   "hunde": 0.2,
-   "tono": "#9a8c78"
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_magetower/redridge_magetower.glb",
-   "u": 0.795,
-   "v": 0.478,
-   "ancho": 2.6,
-   "giro": 30,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
    "tipo": "bandera",
    "u": 0.672,
    "v": 0.512,
@@ -301,82 +103,12 @@
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_townhall/redridge_townhall.glb",
-   "u": 0.245,
-   "v": 0.405,
-   "ancho": 3.4,
-   "giro": 20,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_inn/redridge_inn.glb",
-   "u": 0.268,
-   "v": 0.44,
-   "ancho": 3.0,
-   "giro": -15,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/chapel/redridgechapel.glb",
-   "u": 0.292,
-   "v": 0.418,
-   "ancho": 2.4,
-   "giro": 10,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_blacksmith/redridge_blacksmith.glb",
-   "u": 0.226,
-   "v": 0.432,
-   "ancho": 2.2,
-   "giro": 30,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_humantwostory/redridge_humantwostory.glb",
-   "u": 0.21,
-   "v": 0.455,
-   "ancho": 2.0,
-   "giro": 0,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_stable/redridge_stable.glb",
-   "u": 0.24,
-   "v": 0.458,
-   "ancho": 2.0,
-   "giro": 40,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_human_farm/redridge_human_farm.glb",
-   "u": 0.31,
-   "v": 0.445,
-   "ancho": 2.2,
-   "giro": -30,
-   "mancha": false,
-   "hunde": 0.15
-  },
-  {
-   "tipo": "modelo",
    "gltf": "/videos/_kit_atlas3d/wx/npc_ok/gath.glb",
-   "u": 0.56,
-   "v": 0.26,
+   "u": 0.668,
+   "v": 0.47,
    "alto": 2.1,
    "anim": "EmoteRoar",
-   "giro": -10,
+   "giro": 85,
    "t0": 0.2,
    "entra": "sube",
    "ancla": "orcos"
@@ -385,8 +117,8 @@
    "tipo": "polvo",
    "t0": 0.2,
    "dur": 0.4,
-   "u": 0.56,
-   "v": 0.26,
+   "u": 0.668,
+   "v": 0.47,
    "radio": 0.006,
    "n": 12,
    "trozos": 0,
@@ -398,11 +130,11 @@
   {
    "tipo": "modelo",
    "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
-   "u": 0.585,
-   "v": 0.245,
+   "u": 0.655,
+   "v": 0.462,
    "alto": 2.1,
    "anim": "Ready1H",
-   "giro": -3,
+   "giro": 92,
    "t0": 0.32,
    "entra": "sube"
   },
@@ -410,8 +142,8 @@
    "tipo": "polvo",
    "t0": 0.32,
    "dur": 0.4,
-   "u": 0.585,
-   "v": 0.245,
+   "u": 0.655,
+   "v": 0.462,
    "radio": 0.006,
    "n": 12,
    "trozos": 0,
@@ -423,11 +155,11 @@
   {
    "tipo": "modelo",
    "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
-   "u": 0.61,
-   "v": 0.235,
+   "u": 0.681,
+   "v": 0.462,
    "alto": 2.1,
    "anim": "Ready1H",
-   "giro": 4,
+   "giro": 99,
    "t0": 0.44,
    "entra": "sube"
   },
@@ -435,8 +167,8 @@
    "tipo": "polvo",
    "t0": 0.44,
    "dur": 0.4,
-   "u": 0.61,
-   "v": 0.235,
+   "u": 0.681,
+   "v": 0.462,
    "radio": 0.006,
    "n": 12,
    "trozos": 0,
@@ -448,11 +180,11 @@
   {
    "tipo": "modelo",
    "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
-   "u": 0.575,
-   "v": 0.215,
+   "u": 0.66,
+   "v": 0.48,
    "alto": 2.1,
    "anim": "Ready1H",
-   "giro": 11,
+   "giro": 106,
    "t0": 0.56,
    "entra": "sube"
   },
@@ -460,8 +192,8 @@
    "tipo": "polvo",
    "t0": 0.56,
    "dur": 0.4,
-   "u": 0.575,
-   "v": 0.215,
+   "u": 0.66,
+   "v": 0.48,
    "radio": 0.006,
    "n": 12,
    "trozos": 0,
@@ -473,11 +205,11 @@
   {
    "tipo": "modelo",
    "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
-   "u": 0.6,
-   "v": 0.27,
+   "u": 0.676,
+   "v": 0.481,
    "alto": 2.1,
    "anim": "Ready1H",
-   "giro": 18,
+   "giro": 113,
    "t0": 0.68,
    "entra": "sube"
   },
@@ -485,8 +217,8 @@
    "tipo": "polvo",
    "t0": 0.68,
    "dur": 0.4,
-   "u": 0.6,
-   "v": 0.27,
+   "u": 0.676,
+   "v": 0.481,
    "radio": 0.006,
    "n": 12,
    "trozos": 0,
@@ -630,21 +362,21 @@
  "camara": [
   {
    "t": 0.0,
-   "u": 0.585,
-   "v": 0.245,
-   "y": 4.8,
+   "u": 0.668,
+   "v": 0.47,
    "dist": 11,
-   "incl": 30,
-   "giro": 8
+   "incl": 36,
+   "giro": 176,
+   "sobre": 1.0
   },
   {
    "t": 1.2,
-   "u": 0.585,
-   "v": 0.247,
-   "y": 4.8,
+   "u": 0.668,
+   "v": 0.47,
    "dist": 10,
-   "incl": 28,
-   "giro": 16
+   "incl": 34,
+   "giro": 184,
+   "sobre": 1.0
   },
   {
    "t": 1.5,
@@ -658,37 +390,37 @@
    "t": 2.0,
    "u": 0.167,
    "v": 0.7,
-   "y": 5.0,
    "dist": 10,
    "incl": 28,
-   "giro": -14
+   "giro": -14,
+   "sobre": 1.0
   },
   {
    "t": 2.7,
    "u": 0.167,
    "v": 0.7,
-   "y": 5.0,
    "dist": 9.5,
    "incl": 27,
-   "giro": -6
+   "giro": -6,
+   "sobre": 1.0
   },
   {
    "t": 3.5,
    "u": 0.3,
    "v": 0.385,
-   "y": 12.5,
    "dist": 19,
    "incl": 34,
-   "giro": -20
+   "giro": -20,
+   "sobre": 8.0
   },
   {
    "t": 4.6,
    "u": 0.3,
    "v": 0.385,
-   "y": 12.0,
    "dist": 18,
    "incl": 32,
-   "giro": -8
+   "giro": -8,
+   "sobre": 8.0
   },
   {
    "t": 5.1,
@@ -708,8 +440,8 @@
   },
   {
    "t": 12.2,
-   "u": 0.258,
-   "v": 0.445,
+   "u": 0.282,
+   "v": 0.452,
    "dist": 14,
    "incl": 27,
    "giro": -32

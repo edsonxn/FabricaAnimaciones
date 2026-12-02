@@ -38,7 +38,7 @@ Capas (`tipo`):
 - `arboles`, `luces` (faroles por un camino), `ruta` (`t0`, `dur`, `dy`), `niebla`.
 - `modelo`:
   - `gltf`, `u/v` o `xyz` + `suelo`, `alto`, `anim`, `giro`, `t0`;
-  - `entra="sube"`, `camina` (por la ruta), `vuela [amp, vel]` + `fase`;
+  - `entra="sube"`, `camina` (por la ruta; el modelo mira hacia donde avanza porque los de wow.export miran a +X → `frente` = −90 por defecto), `vuela [amp, vel]` + `fase`;
   - `aro`, `mancha: false`, `t1` (para cambiar de animación: dos capas del mismo modelo con `t0`/`t1`), `vel`;
   - edificios (WMO): `ancho` = lado mayor de la planta, centrado en su planta; `entra="crece"` (rebote, `durEntra`); `hunde`; `tono` (color para el WMO que sale sin texturas, p. ej. big_keep);
   - `brillo`, `fantasma`, `silueta` existen pero **no se usan con personajes** (el usuario: «se ven transparentes / morados / con filtro amarillo»).
@@ -94,6 +94,7 @@ Fuentes: Cinzel (OFL, en `nucleo/datos/fuentes_atlas/`), FRIZQT y MORPHEUS del j
 - El dato del mapa se comprueba en el mapa del juego antes de la voz: «por el sur» y «gnolls al oeste» estaban mal.
 - Las losas van con contornos reales (`zona`), nunca a ojo.
 - Con relieve, una losa plana se entierra: usar `region`.
+- v3 (opinión del usuario sobre la v2): casas enterradas en la ladera → `aplanar` en la capa de mapa ([[u, v, radio]]: explanada a la altura media del disco, fundida hasta 1.6·radio), una por edificio; el fuerte va DONDE LO DIBUJA EL MAPA DEL JUEGO (Petravista arriba del cerro), aunque haya que aplanar la cima; los orcos caminaban de lado → `camina` resta 90°; dragones en el aire con `Fly`, nunca `Stand`.
 - Dos rótulos o sellos juntos: separarlos ≥ 300 px; los rótulos cerca del rastreador van con `lado="izq"`.
 
 ## Pendiente para el estilo propio

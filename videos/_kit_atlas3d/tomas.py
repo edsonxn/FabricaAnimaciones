@@ -52,7 +52,7 @@ LAGO_M, CENTINELA_M, OSCURA_M = en("crestagrana", .26, .43), en("poniente", .55,
 
 # --- Crestagrana (uv del mapa de la zona)
 FAROLES = [[0.02, 0.67], [0.09, 0.69], [0.15, 0.70], [0.23, 0.71], [0.29, 0.64], [0.325, 0.55], [0.33, 0.50], [0.30, 0.47]]
-RUTA_ORCOS = [[0.62, 0.0], [0.645, 0.12], [0.67, 0.26], [0.70, 0.38], [0.695, 0.50]]
+RUTA_ORCOS = [[0.62, 0.0], [0.645, 0.12], [0.67, 0.26], [0.69, 0.38], [0.672, 0.505]]
 PETRAVISTA = [[0.62, 0.48], [0.70, 0.44], [0.75, 0.52], [0.74, 0.62], [0.66, 0.64], [0.61, 0.57]]
 PIELSOMBRA = [[0.74, 0.40], [0.85, 0.37], [0.91, 0.47], [0.87, 0.58], [0.77, 0.58], [0.72, 0.48]]
 GNOLLS = [(0.770, 0.452, "Ready1H"), (0.822, 0.452, "Stand"), (0.818, 0.530, "Attack1H"), (0.772, 0.528, "Stand")]
@@ -66,7 +66,10 @@ CASAS = [("redridge_townhall/redridge_townhall", .245, .405, 3.4, 20), ("redridg
          ("chapel/redridgechapel", .292, .418, 2.4, 10), ("redridge_blacksmith/redridge_blacksmith", .226, .432, 2.2, 30),
          ("redridge_humantwostory/redridge_humantwostory", .21, .455, 2.0, 0), ("redridge_stable/redridge_stable", .24, .458, 2.0, 40),
          ("redridge_human_farm/redridge_human_farm", .31, .445, 2.2, -30)]
-KEEP_UV = (0.715, 0.515)               # explanada plana al este del cerro (alturas: crestagrana_alt.png)
+KEEP_UV = (0.672, 0.548)               # el Fuerte de Petravista va ARRIBA del cerro, donde lo dibuja el mapa del juego
+GATH_UV = (0.682, 0.592)               # Gath delante del portón, en la misma explanada
+# explanadas: cima del cerro del fuerte + una por casa de Villa del Lago (si no, la ladera las entierra)
+CREST["aplanar"] = [[0.674, 0.562, 3.6]] + [[u, v, round(an * .62, 2)] for _, u, v, an, _ in CASAS]
 
 
 def toma(letra, nombre, capas, camara, **E):
@@ -150,17 +153,17 @@ capasB += [polvo(11.2, 1.3, area=[0.20, 0.39, 0.32, 0.47], n=60, trozos=18, tam=
            # Petravista y la Torre de Ilgalar ya están (los orcos se quedan con el fuerte; el brujo vive en la torre)
            dict(tipo="modelo", gltf=KEEP, u=KEEP_UV[0], v=KEEP_UV[1], ancho=4.6, giro=-20, mancha=False, hunde=.2, tono="#9a8c78"),
            dict(tipo="modelo", gltf=TORRE_M, u=TORRE[0], v=TORRE[1], ancho=2.6, giro=30, mancha=False, hunde=.15),
-           dict(tipo="flecha", de=[0.62, 0.02], a=[0.685, 0.47], t0=19.9, dur=1.6, ancho=1.3, dy=1.6, arco=2.4, color="#c62a1e",
+           dict(tipo="flecha", de=[0.62, 0.02], a=[0.67, 0.50], t0=19.9, dur=1.6, ancho=1.3, dy=1.6, arco=2.4, color="#c62a1e",
                 borde="#3b0b06", brillo="#ff8a6a", op=[[25.0, 1], [26.0, 0]]),
            dict(tipo="region", poligono=PETRAVISTA, color="#c3271c", borde="#ff8a5c", op=[[23.4, 0], [24.2, 1], [25.6, 1], [26.3, 0]], elev=[[23.4, 0], [24.4, .08]],
                 opMax=.2, ancla="petravista"),
-           dict(tipo="bandera", u=.700, v=.500, alto=2.6, t0=23.9, emblema="montana", giro=30, dy=[[23.9, -2.8], [24.6, 0]]),
-           dict(tipo="bandera", u=.737, v=.538, alto=2.2, t0=24.3, emblema="montana", giro=10, dy=[[24.3, -2.4], [25.0, 0]]),
-           polvo(23.9, .8, u=.715, v=.515, radio=.03, n=30, trozos=10, tam=1.0, vel=.8, sube=.8, semilla=8)]
+           dict(tipo="bandera", u=.652, v=.545, alto=2.6, t0=23.9, emblema="montana", giro=30, dy=[[23.9, -2.8], [24.6, 0]]),
+           dict(tipo="bandera", u=.695, v=.575, alto=2.2, t0=24.3, emblema="montana", giro=10, dy=[[24.3, -2.4], [25.0, 0]]),
+           polvo(23.9, .8, u=KEEP_UV[0], v=KEEP_UV[1], radio=.03, n=30, trozos=10, tam=1.0, vel=.8, sube=.8, semilla=8)]
 capasB += marcha(6, 20.0, 24.4, RUTA_ORCOS)
-capasB += [dict(tipo="modelo", gltf=GATH, u=.722, v=.548, alto=1.75, anim="EmoteRoar", giro=-66, t0=26.6, entra="sube", aro="#e0402a",
+capasB += [dict(tipo="modelo", gltf=GATH, u=GATH_UV[0], v=GATH_UV[1], alto=1.75, anim="EmoteRoar", giro=-66, t0=26.6, entra="sube", aro="#e0402a",
                 ancla="gath"),
-           polvo(26.6, .5, u=.722, v=.548, radio=.008, n=26, trozos=0, tam=.8, vel=.7, sube=.6, semilla=12),
+           polvo(26.6, .5, u=GATH_UV[0], v=GATH_UV[1], radio=.008, n=26, trozos=0, tam=.8, vel=.7, sube=.6, semilla=12),
            dict(tipo="region", poligono=PIELSOMBRA, color="#8a4cff", borde="#d8b8ff", op=[[32.4, 0], [33.2, 1], [34.9, 1], [35.5, 0]], elev=[[32.4, 0], [33.4, .08]],
                 ancla="pielsombra", opMax=.15)]
 for i, (u, v, an) in enumerate(GNOLLS):
@@ -178,9 +181,9 @@ camB = [dict(t=8.9, **CENITAL_B),
         dict(t=16.8, u=.256, v=.452, y=4.7, dist=9.5, incl=27, giro=-38),
         dict(t=18.8, u=.56, v=.26, dist=46, incl=50, giro=-4),
         dict(t=21.5, u=.645, v=.32, dist=38, incl=46, giro=8),
-        dict(t=24.0, u=.715, v=.52, y=2.2, dist=20, incl=36, giro=16),
-        dict(t=26.4, u=.721, v=.545, y=2.3, dist=9, incl=40, giro=22),
-        dict(t=30.0, u=.721, v=.546, y=2.3, dist=8, incl=36, giro=36),
+        dict(t=24.0, u=.672, v=.555, y=6.0, dist=20, incl=36, giro=16),
+        dict(t=26.4, u=.680, v=.585, y=6.2, dist=9.5, incl=38, giro=22),
+        dict(t=30.0, u=.680, v=.586, y=6.2, dist=8.5, incl=34, giro=36),
         dict(t=31.8, u=.785, v=.49, dist=19, incl=36, giro=30),
         dict(t=35.4, u=.795, v=.497, y=4.9, dist=12.5, incl=26, giro=40),
         dict(t=37.4, u=.79, v=.49, y=4.2, dist=15, incl=30, giro=46),
@@ -223,13 +226,13 @@ capasD = [dict(tipo="corte", montana=MONTANA, camaras=[BAJA, ALTA], profundo=14,
           dict(tipo="luz", color="#a060ff", xyz=[0, 37, -4], dist=70, intensidad=[[51.4, 0], [54.4, 0], [56.4, 80], [59.0, 100]],
                halo="rgba(190,140,255,1)", haloTam=28, haloMax=140),
           dict(tipo="luz", color="#ffb060", xyz=[-10, 12, 2], dist=60, intensidad=170),
-          dict(tipo="luz", color="#ffe2c0", xyz=[0, 40, 6], dist=40, intensidad=[[51.4, 0], [54.4, 0], [55.4, 130]])]
+          dict(tipo="luz", color="#e6e0ff", xyz=[0, 40, 6], dist=40, intensidad=[[51.4, 0], [54.4, 0], [55.4, 75]])]
 for i, x in enumerate([-31, -22, -13, -4, 5]):
     capasD.append(dict(tipo="modelo", gltf=GRUNT if i != 2 else GATH, xyz=[x, 4, -7], suelo=4, alto=8.5,
-                       anim=["Ready1H", "Stand", "EmoteRoar", "Stand", "Ready1H"][i], giro=0 if i < 3 else 180, mancha=False,
+                       anim=["Ready1H", "Stand", "EmoteRoar", "Stand", "Ready1H"][i], giro=-62 if i < 3 else -118, mancha=False,
                        t0=51.4 + i * .12, entra="sube"))
 for i, (x, y, z) in enumerate([(-7, 33.5, -7), (5, 34.8, -6.5), (-1, 37.2, -9.5)]):
-    capasD.append(dict(tipo="modelo", gltf=DRAGON, xyz=[x, y, z], suelo=30, alto=4.4, anim="Stand", giro=[60, -50, 10][i] - 90,
+    capasD.append(dict(tipo="modelo", gltf=DRAGON, xyz=[x, y, z], suelo=30, alto=4.4, anim="Fly", giro=[60, -50, 10][i] - 90,
                        t0=54.4 + i * .3, entra="escala", vuela=[.55, 2.0], fase=i * 1.7, ancla=f"dragon{i}"))
 camD = [dict(t=51.4, u=.47, v=.5, y=24, dist=118, incl=6, giro=0),
         dict(t=54.2, u=.43, v=.5, y=11, dist=40, incl=3, giro=-4),

@@ -121,7 +121,7 @@ def capa2d(img, g, A):
              linea=40)
     M.cita(img, g - w(8, "Dragones", -.25), "¿Dragones? ¡No es posible!", "Alto señor Bolvar Fordragon",
            dur=w(8, "Lo", n=2) - w(8, "Dragones") + .1)
-    M.sello(img, g - w(8, "era", -.12), (W // 2, H // 2 - 40), "LO ERA", dur=68.2 - w(8, "era"), color=(170, 26, 20), giro=-8, tam=1.6)
+    M.sello(img, g - w(8, "era", -.12), (W // 2, H // 2 - 40), "LO ERA", dur=68.2 - w(8, "era"), color=(170, 26, 20), giro=-8, tam=2.3)
     # ---- F · final
     M.rotulo(img, g - w(9, "Orcos", -.2), A("orcos"), "ORCOS", "en las montañas", dur=1.5, color=ROJO, lado="arriba", linea=40)
     M.rotulo(img, g - w(9, "gnolls", -.2), A("gnolls"), "GNOLLS", "en los caminos", dur=1.4, color=MORADO, lado="arriba", linea=40)

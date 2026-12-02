@@ -251,7 +251,7 @@
   },
   {
    "tipo": "luz",
-   "color": "#ffe2c0",
+   "color": "#e6e0ff",
    "xyz": [
     0,
     40,
@@ -269,7 +269,7 @@
     ],
     [
      4.0,
-     130
+     75
     ]
    ]
   },
@@ -284,7 +284,7 @@
    "suelo": 4,
    "alto": 8.5,
    "anim": "Ready1H",
-   "giro": 0,
+   "giro": -62,
    "mancha": false,
    "t0": 0.0,
    "entra": "sube"
@@ -300,7 +300,7 @@
    "suelo": 4,
    "alto": 8.5,
    "anim": "Stand",
-   "giro": 0,
+   "giro": -62,
    "mancha": false,
    "t0": 0.12,
    "entra": "sube"
@@ -316,7 +316,7 @@
    "suelo": 4,
    "alto": 8.5,
    "anim": "EmoteRoar",
-   "giro": 0,
+   "giro": -62,
    "mancha": false,
    "t0": 0.24,
    "entra": "sube"
@@ -332,7 +332,7 @@
    "suelo": 4,
    "alto": 8.5,
    "anim": "Stand",
-   "giro": 180,
+   "giro": -118,
    "mancha": false,
    "t0": 0.36,
    "entra": "sube"
@@ -348,7 +348,7 @@
    "suelo": 4,
    "alto": 8.5,
    "anim": "Ready1H",
-   "giro": 180,
+   "giro": -118,
    "mancha": false,
    "t0": 0.48,
    "entra": "sube"
@@ -363,7 +363,7 @@
    ],
    "suelo": 30,
    "alto": 4.4,
-   "anim": "Stand",
+   "anim": "Fly",
    "giro": -30,
    "t0": 3.0,
    "entra": "escala",
@@ -384,7 +384,7 @@
    ],
    "suelo": 30,
    "alto": 4.4,
-   "anim": "Stand",
+   "anim": "Fly",
    "giro": -140,
    "t0": 3.3,
    "entra": "escala",
@@ -405,7 +405,7 @@
    ],
    "suelo": 30,
    "alto": 4.4,
-   "anim": "Stand",
+   "anim": "Fly",
    "giro": -80,
    "t0": 3.6,
    "entra": "escala",

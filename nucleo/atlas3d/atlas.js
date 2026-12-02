@@ -50,6 +50,26 @@ function alturaUV(u, v) {
   const fx = x - x0, fy = y - y0;
   return (alt[y0 * AW + x0] * (1 - fx) + alt[y0 * AW + x1] * fx) * (1 - fy) + (alt[y1 * AW + x0] * (1 - fx) + alt[y1 * AW + x1] * fx) * fy;
 }
+// APLANAR: explanadas bajo edificios para que no queden enterrados en la ladera. [[u, v, radio (unidades), altura 0-1 opcional]]
+// Dentro del radio la altura es la media del disco (o la dada); de radio a 1.6·radio se funde suave con el terreno.
+function aplanarAlt(lista) {
+  const kx = (AW - 1) / MAPA, ky = (AH - 1) / D;
+  for (const [u, v, r, h0] of lista) {
+    const cx = u * (AW - 1), cy = v * (AH - 1), R = r * 1.6;
+    const x0 = Math.max(0, Math.floor(cx - R * kx)), x1 = Math.min(AW - 1, Math.ceil(cx + R * kx));
+    const y0 = Math.max(0, Math.floor(cy - R * ky)), y1 = Math.min(AH - 1, Math.ceil(cy + R * ky));
+    const dist = (x, y) => Math.hypot((x - cx) / kx, (y - cy) / ky);
+    let h = h0;
+    if (h === undefined || h === null) { let s = 0, n = 0;
+      for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if (dist(x, y) <= r) { s += alt[y * AW + x]; n++; }
+      h = n ? s / n : alturaUV(u, v); }
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
+      const d = dist(x, y); if (d >= R) continue;
+      const w = d <= r ? 1 : 1 - suave((d - r) / (R - r));
+      alt[y * AW + x] = alt[y * AW + x] * (1 - w) + h * w;
+    }
+  }
+}
 const suelo = (u, v) => alturaUV(u, v) * escRelieve;
 const P = (u, v, dy = 0) => new THREE.Vector3((u - .5) * MAPA, suelo(u, v) + dy, (v - .5) * D);
 function dentro(pol, u, v) {
@@ -127,6 +147,7 @@ async function capaMapa(c) {
     const px = g.getImageData(0, 0, AW, AH).data;
     alt = new Float32Array(AW * AH);
     for (let i = 0; i < AW * AH; i++) alt[i] = px[i * 4] / 255;
+    if (c.aplanar) aplanarAlt(c.aplanar);
   }
   let foco = null;
   if (c.foco) { foco = await new THREE.TextureLoader().loadAsync(c.foco); }
@@ -375,8 +396,9 @@ async function capaModelo(c) {
       while (i < k.length - 2 && t > k[i + 1][0]) i++;
       const s = clamp((t - k[i][0]) / Math.max(k[i + 1][0] - k[i][0], 1e-6));
       u = k[i][1] + (k[i + 1][1] - k[i][1]) * s; v = k[i][2] + (k[i + 1][2] - k[i][2]) * s;
-      if (t > k[0][0] && t < k[k.length - 1][0]) raiz.rotation.y = Math.atan2((k[i + 1][1] - k[i][1]) * MAPA, (k[i + 1][2] - k[i][2]) * D);
-      else raiz.rotation.y = (c.giro || 0) * Math.PI / 180;
+      // los modelos de wow.export miran a +X: el rumbo del tramo (que apunta +Z) va menos 90° (`frente` lo cambia).
+      // Antes y después de caminar se queda con el rumbo del primer/último tramo (no gira de golpe al detenerse).
+      raiz.rotation.y = Math.atan2((k[i + 1][1] - k[i][1]) * MAPA, (k[i + 1][2] - k[i][2]) * D) + (c.frente ?? -90) * Math.PI / 180;
     } else raiz.rotation.y = (c.giro || 0) * Math.PI / 180;
     const ent = c.entra === 'sube' ? suave5((t - t0) / .7) : c.entra === 'cae' ? suave5((t - t0) / .5) : 1;
     const base = c.xyz ? new THREE.Vector3(...c.xyz) : P(u, v, claves(c.dy, t, 0));

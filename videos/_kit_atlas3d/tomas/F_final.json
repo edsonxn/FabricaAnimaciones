@@ -1,0 +1,422 @@
+{
+ "de": 0,
+ "a": 14,
+ "sol": [
+  -50,
+  60,
+  20
+ ],
+ "noche": 0.72,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/crestagrana_4k.jpg",
+   "altura": "/videos/_kit_atlas3d/mapas/crestagrana_alt.png",
+   "segs": 520,
+   "relieve": 6.5
+  },
+  {
+   "tipo": "arboles",
+   "poligono": [
+    [
+     0.12,
+     0.3
+    ],
+    [
+     0.4,
+     0.29
+    ],
+    [
+     0.43,
+     0.4
+    ],
+    [
+     0.37,
+     0.43
+    ],
+    [
+     0.16,
+     0.44
+    ]
+   ],
+   "n": 110,
+   "semilla": 4,
+   "color": "#b4642a",
+   "tam": 0.42,
+   "huecos": [
+    [
+     [
+      0.19,
+      0.36
+     ],
+     [
+      0.35,
+      0.36
+     ],
+     [
+      0.35,
+      0.47
+     ],
+     [
+      0.19,
+      0.47
+     ]
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "poligono": [
+    [
+     0.04,
+     0.6
+    ],
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.42,
+     0.66
+    ],
+    [
+     0.4,
+     0.78
+    ],
+    [
+     0.06,
+     0.8
+    ]
+   ],
+   "n": 150,
+   "semilla": 9,
+   "color": "#a8582a",
+   "tam": 0.42,
+   "huecos": [
+    [
+     [
+      0.0,
+      0.665
+     ],
+     [
+      0.35,
+      0.665
+     ],
+     [
+      0.35,
+      0.735
+     ],
+     [
+      0.0,
+      0.735
+     ]
+    ]
+   ]
+  },
+  {
+   "tipo": "luces",
+   "ruta": [
+    [
+     0.02,
+     0.67
+    ],
+    [
+     0.09,
+     0.69
+    ],
+    [
+     0.15,
+     0.7
+    ],
+    [
+     0.23,
+     0.71
+    ],
+    [
+     0.29,
+     0.64
+    ],
+    [
+     0.325,
+     0.55
+    ],
+    [
+     0.33,
+     0.5
+    ],
+    [
+     0.3,
+     0.47
+    ]
+   ],
+   "t0": 0,
+   "dur": 0.1,
+   "tam": 0.9
+  },
+  {
+   "tipo": "region",
+   "poligono": [
+    [
+     0.62,
+     0.48
+    ],
+    [
+     0.7,
+     0.44
+    ],
+    [
+     0.75,
+     0.52
+    ],
+    [
+     0.74,
+     0.62
+    ],
+    [
+     0.66,
+     0.64
+    ],
+    [
+     0.61,
+     0.57
+    ]
+   ],
+   "color": "#c3271c",
+   "borde": "#ff8a5c",
+   "ancla": "petravista"
+  },
+  {
+   "tipo": "region",
+   "poligono": [
+    [
+     0.74,
+     0.4
+    ],
+    [
+     0.85,
+     0.37
+    ],
+    [
+     0.91,
+     0.47
+    ],
+    [
+     0.87,
+     0.58
+    ],
+    [
+     0.77,
+     0.58
+    ],
+    [
+     0.72,
+     0.48
+    ]
+   ],
+   "color": "#8a4cff",
+   "borde": "#d8b8ff",
+   "opMax": 0.4,
+   "ancla": "pielsombra"
+  },
+  {
+   "tipo": "bandera",
+   "u": 0.668,
+   "v": 0.528,
+   "alto": 3.4,
+   "t0": -1,
+   "emblema": "montana",
+   "giro": 30
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "u": 0.56,
+   "v": 0.26,
+   "alto": 1.9,
+   "anim": "Ready1H",
+   "giro": 200,
+   "silueta": "#22100c",
+   "t0": 0.6,
+   "entra": "sube",
+   "ancla": "orcos"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "u": 0.6,
+   "v": 0.24,
+   "alto": 1.9,
+   "anim": "Ready1H",
+   "giro": 207,
+   "silueta": "#22100c",
+   "t0": 0.75,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "u": 0.64,
+   "v": 0.22,
+   "alto": 1.9,
+   "anim": "Ready1H",
+   "giro": 214,
+   "silueta": "#22100c",
+   "t0": 0.8999999999999999,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "u": 0.58,
+   "v": 0.2,
+   "alto": 1.9,
+   "anim": "Ready1H",
+   "giro": 221,
+   "silueta": "#22100c",
+   "t0": 1.0499999999999998,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "u": 0.62,
+   "v": 0.3,
+   "alto": 1.9,
+   "anim": "Ready1H",
+   "giro": 228,
+   "silueta": "#22100c",
+   "t0": 1.2,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_redridgegnollwhelpskin.glb",
+   "u": 0.14,
+   "v": 0.695,
+   "alto": 2.0,
+   "anim": "Stand",
+   "giro": 90,
+   "t0": 1.6,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_redridgegnollwhelpskin.glb",
+   "u": 0.18,
+   "v": 0.71,
+   "alto": 2.0,
+   "anim": "Attack1H",
+   "giro": 110,
+   "t0": 1.8,
+   "entra": "sube",
+   "ancla": "gnolls"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_redridgegnollwhelpskin.glb",
+   "u": 0.22,
+   "v": 0.7,
+   "alto": 2.0,
+   "anim": "Stand",
+   "giro": 130,
+   "t0": 2.0,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
+   "u": 0.3,
+   "v": 0.4,
+   "dy": 9,
+   "alto": 3.2,
+   "anim": "Stand",
+   "giro": 200,
+   "t0": 2.8,
+   "entra": "escala",
+   "vuela": [
+    0.7,
+    1.8
+   ],
+   "fase": 0,
+   "mancha": false,
+   "brillo": "#7a3cff",
+   "brilloK": 0.3,
+   "ancla": "dragones"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
+   "u": 0.36,
+   "v": 0.36,
+   "dy": 10,
+   "alto": 3.2,
+   "anim": "Stand",
+   "giro": 240,
+   "t0": 3.0999999999999996,
+   "entra": "escala",
+   "vuela": [
+    0.7,
+    1.8
+   ],
+   "fase": 1,
+   "mancha": false,
+   "brillo": "#7a3cff",
+   "brilloK": 0.3
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
+   "u": 0.25,
+   "v": 0.37,
+   "dy": 11,
+   "alto": 3.2,
+   "anim": "Stand",
+   "giro": 280,
+   "t0": 3.4,
+   "entra": "escala",
+   "vuela": [
+    0.7,
+    1.8
+   ],
+   "fase": 2,
+   "mancha": false,
+   "brillo": "#7a3cff",
+   "brilloK": 0.3
+  }
+ ],
+ "anclas": {
+  "lago": [
+   0.27,
+   0.44,
+   1.2
+  ]
+ },
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.4,
+   "v": 0.5,
+   "dist": 50,
+   "incl": 44,
+   "giro": 28
+  },
+  {
+   "t": 7,
+   "u": 0.42,
+   "v": 0.5,
+   "dist": 66,
+   "incl": 50,
+   "giro": 12
+  },
+  {
+   "t": 14,
+   "u": 0.44,
+   "v": 0.48,
+   "dist": 72,
+   "incl": 56,
+   "giro": 0
+  }
+ ],
+ "ancho": 1920,
+ "alto": 1080
+}

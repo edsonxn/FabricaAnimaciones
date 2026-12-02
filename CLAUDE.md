@@ -83,7 +83,7 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 | Mil por Minuto (`mil_por_minuto`) §C20 | Cómo se fabrican las marcas + el negocio, SECUENCIA YT + plano de la línea y contador, voz Brian C (19-nov) | `tes_secretos_40/` | `formula/mil_por_minuto.md` |
 | **Campaña Daniel Cervantes** (proyecto, NO canal; `campana_dc_*`) §C21 | Demos verticales 90 s de propuestas para Juchipila: maqueta de arcilla 3D del valle real + datos con fuente; voz CLONADA de Daniel en 1.ª persona (cuenta 4, v4 sobria); sin seguridad ni nóminas; nada se publica sin OK; entrega por Rayo (27-nov) | `campana_dc_agua/` | `campana_daniel_cervantes.md` |
 
-(Docs en `docs/`, ejemplos en `videos/`, fórmulas en `canales/formula/`.) **Reels «Que pasa en Juchipila»** = secuencia vertical `jch_<tema>`, no van a YouTube. → RGC §R38
+(Docs en `docs/`, ejemplos en `videos/`, fórmulas en `canales/formula/`.) **Kit ATLAS 3D (2-dic):** el mapa 2D del juego se vuelve maqueta 3D (losas, árboles, banderas, modelos de wow.export animados, corte lateral, interfaz del juego anclada); réplica de «Azeroth Mapped Out», base para estilo propio → `nucleo/atlas3d/` + `nucleo/mg_atlas.py`, ejemplo `videos/_kit_atlas3d/`, doc `estilo_atlas3d.md`. **Reels «Que pasa en Juchipila»** = secuencia vertical `jch_<tema>`, no van a YouTube. → RGC §R38
 **Video sin canal: preguntar antes** (AskUserQuestion): secuencia con efectos tipo Flow o animación por código; catálogo de otros estilos (noir color, rayos X, terror CRT, anuncio de app, grabado de peste, línea neón, anime vivo, pegatina Flow, línea 3D, análisis táctico…); toda lámina con profundidad, nunca «página web» (14-oct). → RGC §R39 · arranque rápido por código → RGC §R40
 
 ## Comandos esenciales (lista completa en RGC §R42)

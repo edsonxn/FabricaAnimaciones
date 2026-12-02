@@ -1,0 +1,1 @@
+{"ancho": 600, "alto": 800, "de": 0, "a": 2, "sol": [30, 60, 60], "luz": 1.15, "capas": [{"tipo": "modelo", "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb", "u": 0.5, "v": 0.5, "alto": 4, "anim": "Ready1H", "giro": 200, "mancha": false}], "camara": [{"t": 0, "u": 0.5, "v": 0.5, "y": 2.08, "dist": 12.4, "incl": 6, "giro": 0, "fov": 30}]}

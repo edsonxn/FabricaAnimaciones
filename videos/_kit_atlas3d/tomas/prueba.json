@@ -1,0 +1,98 @@
+{
+ "ancho": 1280,
+ "alto": 720,
+ "de": 0,
+ "a": 8,
+ "noche": [
+  [
+   0,
+   0
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   6,
+   0.85
+  ]
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/crestagrana.jpg",
+   "altura": "/videos/_kit_atlas3d/mapas/crestagrana_alt.png",
+   "relieve": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3.5,
+     7
+    ]
+   ],
+   "segs": 420
+  },
+  {
+   "tipo": "luces",
+   "ruta": [
+    [
+     0.15,
+     0.45
+    ],
+    [
+     0.25,
+     0.5
+    ],
+    [
+     0.35,
+     0.45
+    ],
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.65,
+     0.5
+    ]
+   ],
+   "t0": 5,
+   "dur": 2
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.45,
+   "v": 0.5,
+   "dist": 95,
+   "incl": 88,
+   "giro": 0,
+   "fov": 35
+  },
+  {
+   "t": 4,
+   "u": 0.45,
+   "v": 0.52,
+   "dist": 70,
+   "incl": 40,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 8,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 60,
+   "incl": 32,
+   "giro": -25,
+   "fov": 35
+  }
+ ]
+}

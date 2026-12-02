@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: runa_caida · hueco mié 2-dic-2026 12:00 CDMX (2026-12-02T18:00:00Z = hora del canal; Maliketh 29-nov 20:00Z + 66 h mín. OK)
 - estilo: secuencia_yt (gameplay por beat + pegatinas + MG `nucleo/mg_er.py` + mapas tema `er`, OST oficial, SIN Overgear) → doc: docs/estilo_secuencia_yt.md § «Runa Caída»
-- etapa: render por tramos (faltan 750-1250, murió por memoria el 2-dic) → final → subir
-- siguiente: tras el estreno de hoy 14:00, comprobar en Studio que el A/B arrancó (con el video privado no corre) · medir ≈ 5-dic y apuntar la miniatura ganadora en canales/formula/runa_caida.md · lecciones de memoria a docs (abajo)
+- etapa: SUBIDO 2-dic 12:29 y PROGRAMADO hoy 14:00 CDMX (2026-12-02T20:00Z) → https://youtu.be/oNzuknz0QTg · MONETIZADO (anuncios + cuestionario + MID-ROLL) · pantalla final · A/B «Solo miniatura» A vs B GUARDADO
+- siguiente: ✅ PÚBLICO 2-dic 14:00 y A/B «Experimento en curso» comprobado a las 14:06 (≈ 14 días) · medir ≈ 5-dic y apuntar la miniatura ganadora en canales/formula/runa_caida.md · lecciones de memoria a docs (abajo)
 
 ## Sesiones (UNA SESIÓN DIRECTO AL MASTER, regla 5-nov)
 - alias: «Márika», «la renovación de Márika», «er_marika»

@@ -238,6 +238,19 @@
   sigue corriendo, «Detener y fijar» la que gane antes de cambiar el título. (3) La palanca grande no es la miniatura vieja: es un video NUEVO
   de Onyxia o Hyjal que salga el 7 u 8-dic (le llega la página de inicio de los suscriptores) y mande a este con la pantalla final y un
   comentario fijado. (4) Medir búsquedas «onyxia», «bandas» y «60» del 5 al 12-dic.
+- **Resultado de la A/B (leído el 2-dic-2026; prueba TERMINADA, corrió del 25-nov 20:52 al 29-nov 8:46):** ganó la **3 = título
+  original + miniatura Onyxia con 39,0 %** del tiempo de visualización (ya visible para todos) · 2 = «BANDAS de WoW Forever: 25
+  ERRORES que te dejan fuera» + Onyxia 32,6 % · 1 = original + orco 28,5 %. Studio desde la publicación (2-dic 10:01): 38,6 mil
+  impresiones · **CTR 5,6 %** (5,9 % a 11,6 h; no remontó) · 7,9 mil vistas (API 7 944) · 12:36 de media · exploración 75,0 %,
+  sugeridos 15,1 %, búsqueda 4,4 % (era 2,5 %). Búsquedas (API 25-nov→1-dic): «wow forever» 36 y luego sueltas de 1-2; de las
+  buscadas solo «bandas wow forever» 1 y «raids wow forever» 1; **nada de «onyxia», «60» ni «hyjal»**. Vistas por día: 3 563 ·
+  2 039 · 871 · 485 · 501. Censo 60.tools al 2-dic: **192 977 de 2 485 537 = 7,8 % en 60** (era 4,6 %) y el 60 ya es el nivel
+  con más personajes. **Qué se aprende:** fue la **MINIATURA**, no el título: con el mismo título, Onyxia le ganó al orco por
+  10,5 puntos (39,0 vs 28,5) → la serie del orco tachado está gastada. El título de «BANDAS» PERDIÓ contra el original con la
+  misma miniatura (32,6 vs 39,0): a 4-8 días del estreno, el nombre de la banda todavía no jalaba (nadie lo busca). Regla: al
+  reempacar, cambiar primero la miniatura y meter la palabra nueva SIN tirar el núcleo del título que ya funciona («25 ERRORES
+  … nivel 60»). **Overgear /6:** el enlace /CRONICAS/6 también va en CbnudYROkzs («15 FARMEOS de ORO», 1-dic, 13 287 vistas al
+  2-dic) → /6 suma ~21 200 y ya pasó la meta de 10 000; no hace falta otra repesca.
 
 ## Propuesta del 25-nov-2026 — integraciones Overgear que faltan (vie 4-dic /8 · mié 9-dic /9 · mié 16-dic /10)
 - **Datos:** audiencia en el tramo 30-45 (censo 4,6 % en 60; comentarios 18-48). Lo propio que gana: guía útil para quien

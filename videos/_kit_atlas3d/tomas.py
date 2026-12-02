@@ -1,14 +1,17 @@
 # -*- coding: utf-8 -*-
-"""Tomas 3D de la prueba del kit ATLAS 3D: «¿Por qué Villa del Lago vive bajo asedio?» (Montañas Crestagrana).
+"""Tomas 3D de la prueba del kit ATLAS 3D, v2 (2-dic-2026): «¿Por qué Villa del Lago vive bajo asedio?».
 
-Escribe tomas/<nombre>.json para nucleo/atlas3d/render.py. Tiempos LOCALES de cada toma; el montaje (montaje.py) sabe dónde
-cae cada toma en el video. Línea de tiempo global (voz en voz/frases.json, arranques en montaje.INICIOS):
-  A continente_intro  0.0 – 10.6   escritorio → continente → losas → zambullida
-  B crestagrana      10.6 – 41.3   relieve, anochece, faroles, orcos desde las Estepas, Petravista, Gath'Ilzogg, gnolls, Morganth
-  C cartas           41.3 – 56.0   rutas a Poniente y Villa Oscura (sellos NEGADA en 2D)
-  D corte            56.0 – 66.0   la montaña Roca Negra vista en corte: orcos abajo, Vuelo Negro arriba (luz morada)
-  C' bolvar          66.0 – 75.0   (misma escena que C, otro tramo) Ventormenta
-  F final            75.0 – 89.0   Crestagrana de noche con todas las amenazas a la vez
+Voz del canal (Remy Eleven, voz/frases.json); arranques de cada frase en montaje.INICIOS. Aquí todo se escribe en SEGUNDOS
+GLOBALES del video y `toma()` lo pasa a tiempo local de cada toma. Línea de tiempo:
+  A intro       0.0 –  8.9  escritorio → MOSAICO de mapas de zona → suben Elwynn y Crestagrana (polvo) → cenital sobre Crestagrana
+  B crestagrana 8.9 – 39.0  (empalme exacto con A) el relieve crece con polvo; Villa del Lago con sus edificios reales; Solomon;
+                            orcos desde las Estepas; Petravista; Gath'Ilzogg; gnolls Pielsombra; Morganth en la Torre de Ilgalar;
+                            al final vuelve a cenital y el relieve se aplana (empalme con C)
+  C cartas     39.0 – 51.4  mosaico: suben Poniente y el Ocaso, flechas 3D con las cartas, los dos dicen que no y se hunden
+  D corte      51.4 – 59.0  la montaña Roca Negra en corte: orcos abajo, Vuelo Negro arriba
+  E bolvar     59.0 – 68.3  Elwynn con la Ventormenta del juego; Bolvar y su estandarte; un dragón cruza: «Lo era»
+  F final      68.3 – 80.5  Crestagrana de noche con todo a la vez
+Sin fantasmas, siluetas ni brillos: todos los modelos con sus texturas del juego (wow.export, WoW Forever 1.60).
 """
 import json
 import os
@@ -16,140 +19,200 @@ import os
 AQUI = os.path.dirname(os.path.abspath(__file__))
 R = "/videos/_kit_atlas3d"
 WX = R + "/wx"
-ORCO = WX + "/character/orc/male/orcmale_hd.glb"
-HUMANO = WX + "/character/human/male/humanmale_hd.glb"
-GNOLL = WX + "/creature/gnoll/gnoll_redridgegnollwhelpskin.glb"
+NPC = WX + "/npc_ok/"
+GRUNT, GATH, SOLOMON, MORGANTH, BOLVAR = (NPC + n + ".glb" for n in ("grunt", "gath", "solomon", "morganth", "bolvar"))
+GNOLL = WX + "/creature/gnoll/gnoll_shadowhidegnollwhelpskin.glb"
 DRAGON = WX + "/creature/dragonwhelp/dragonwhelpskinblack.glb"
+EDIF = WX + "/world/wmo/azeroth/buildings/"
+KEEP, TORRE_M, STORMWIND = EDIF + "big_keep/big_keep.glb", EDIF + "redridge_magetower/redridge_magetower.glb", EDIF + "stormwind/stormwind.glb"
 CREST = dict(tipo="mapa", textura=R + "/mapas/crestagrana_4k.jpg", altura=R + "/mapas/crestagrana_alt.png", segs=520)
-REINOS = dict(tipo="mapa", textura=R + "/mapas/reinos_este_4k.jpg", altura=R + "/mapas/reinos_este_alt.png", segs=480)
+MOS = dict(tipo="mapa", textura=R + "/mapas/mosaico_8k.jpg", segs=160, relieve=0)
+ELW_MAPA = dict(tipo="mapa", textura=R + "/mapas/zonas4k/elwynn.jpg", segs=160, relieve=0)
 W, H = 1920, 1080
+CORTES = {"A": (0.0, 8.9), "B": (8.9, 39.0), "C": (39.0, 51.4), "D": (51.4, 59.0), "E": (59.0, 68.3), "F": (68.3, 80.5)}
 
-# --- Crestagrana (coordenadas u, v del mapa de la zona)
+# --- mosaico: rectángulo de cada zona y sus contornos (nucleo/atlas3d/mosaico.py)
+MO = json.load(open(os.path.join(AQUI, "mapas", "mosaico_8k.json")))
+RECT, POL = MO["rect_uv"], MO["poligonos"]
+
+
+def en(zona, lu, lv):
+    """punto (lu, lv) del mapa de la zona → uv del mosaico."""
+    u0, v0, u1, v1 = RECT[zona]
+    return [round(u0 + lu * (u1 - u0), 4), round(v0 + lv * (v1 - v0), 4)]
+
+
+ESC_CREST = 1 / (RECT["crestagrana"][2] - RECT["crestagrana"][0])        # 1 unidad del mosaico = ESC unidades de Crestagrana
+CEN_CREST = en("crestagrana", .5, .5)
+D_EMPALME = 20.0                                                          # distancia de la cenital del empalme (mosaico)
+TOPE_CREST = 3.6                                                          # altura de la cara de la losa de Crestagrana
+CENITAL_A = dict(u=CEN_CREST[0], v=CEN_CREST[1], y=TOPE_CREST, dist=D_EMPALME, incl=89, giro=0, fov=35)
+CENITAL_B = dict(u=.5, v=.5, y=0, dist=round(D_EMPALME * ESC_CREST, 2), incl=89, giro=0, fov=35)
+LAGO_M, CENTINELA_M, OSCURA_M = en("crestagrana", .26, .43), en("poniente", .55, .50), en("ocaso", .75, .45)
+
+# --- Crestagrana (uv del mapa de la zona)
 FAROLES = [[0.02, 0.67], [0.09, 0.69], [0.15, 0.70], [0.23, 0.71], [0.29, 0.64], [0.325, 0.55], [0.33, 0.50], [0.30, 0.47]]
 RUTA_ORCOS = [[0.62, 0.0], [0.645, 0.12], [0.67, 0.26], [0.70, 0.38], [0.695, 0.50]]
 PETRAVISTA = [[0.62, 0.48], [0.70, 0.44], [0.75, 0.52], [0.74, 0.62], [0.66, 0.64], [0.61, 0.57]]
 PIELSOMBRA = [[0.74, 0.40], [0.85, 0.37], [0.91, 0.47], [0.87, 0.58], [0.77, 0.58], [0.72, 0.48]]
-GNOLLS_TORRE = [(0.765, 0.445, 0, "Ready1H"), (0.835, 0.445, 200, "Stand"), (0.83, 0.545, 230, "Attack1H"), (0.765, 0.535, 150, "Stand")]
+GNOLLS = [(0.770, 0.452, "Ready1H"), (0.822, 0.452, "Stand"), (0.818, 0.530, "Attack1H"), (0.772, 0.528, "Stand")]
 TORRE = (0.795, 0.478)
 ARB_N = [[0.12, 0.30], [0.40, 0.29], [0.43, 0.40], [0.37, 0.43], [0.16, 0.44]]
 ARB_S = [[0.04, 0.60], [0.30, 0.60], [0.42, 0.66], [0.40, 0.78], [0.06, 0.80]]
-PUEBLO = [[0.19, 0.36], [0.35, 0.36], [0.35, 0.47], [0.19, 0.47]]      # casas y letrero de Villa del Lago
+PUEBLO = [[0.19, 0.36], [0.35, 0.36], [0.35, 0.47], [0.19, 0.47]]
 CAMINO_S = [[0.0, 0.665], [0.35, 0.665], [0.35, 0.735], [0.0, 0.735]]
-# --- Reinos del Este (coordenadas del mapa del continente)
-ZONAS = json.load(open(os.path.join(AQUI, "mapas", "zonas_reinos.json")))   # contornos reales (preparar.py zona)
-ELWYNN, CRESTAGRANA_C, PONIENTE, OCASO, ESTEPAS = (ZONAS[k] for k in ("elwynn", "crestagrana", "poniente", "ocaso", "estepas"))
+# Villa del Lago con los edificios del juego (prueba render/prueba/a3d_prueba_lago_03.50.jpg)
+CASAS = [("redridge_townhall/redridge_townhall", .245, .405, 3.4, 20), ("redridge_inn/redridge_inn", .268, .44, 3.0, -15),
+         ("chapel/redridgechapel", .292, .418, 2.4, 10), ("redridge_blacksmith/redridge_blacksmith", .226, .432, 2.2, 30),
+         ("redridge_humantwostory/redridge_humantwostory", .21, .455, 2.0, 0), ("redridge_stable/redridge_stable", .24, .458, 2.0, 40),
+         ("redridge_human_farm/redridge_human_farm", .31, .445, 2.2, -30)]
+KEEP_UV = (0.715, 0.515)               # explanada plana al este del cerro (alturas: crestagrana_alt.png)
 
 
-def en_zona(pol, lu, lv):
-    """punto (lu, lv) del mapa de la zona → coordenadas del continente, por la caja de la zona."""
-    us, vs = [p[0] for p in pol], [p[1] for p in pol]
-    return (round(min(us) + lu * (max(us) - min(us)), 4), round(min(vs) + lv * (max(vs) - min(vs)), 4))
+def toma(letra, nombre, capas, camara, **E):
+    """escribe tomas/<nombre>.json pasando a tiempo LOCAL todo lo que lleva tiempo (t0, t1, claves [[t, x]], camina, cámara)."""
+    g0, g1 = CORTES[letra]
 
-
-LAGO_C = en_zona(CRESTAGRANA_C, 0.27, 0.40)
-CENTINELA = en_zona(PONIENTE, 0.55, 0.50)
-VILLA_OSCURA = en_zona(OCASO, 0.75, 0.45)
-VENTORMENTA = en_zona(ELWYNN, 0.22, 0.25)
-
-
-def toma(nombre, **E):
-    E.setdefault("ancho", W); E.setdefault("alto", H)
+    def loc(c):
+        c = dict(c)
+        for k in ("t0", "t1", "t"):
+            if k in c and isinstance(c[k], (int, float)):
+                c[k] = round(c[k] - g0, 3)
+        for k in ("relieve", "elev", "sale", "op", "gris", "tinteK", "dy", "intensidad", "zoom", "oscuro"):
+            if isinstance(c.get(k), list) and c[k] and isinstance(c[k][0], list):
+                c[k] = [[round(a - g0, 3), b] for a, b in c[k]]
+        if c.get("camina"):
+            c["camina"] = [[round(a - g0, 3), u, v] for a, u, v in c["camina"]]
+        if c.get("crecer"):
+            c["crecer"] = [round(x - g0, 3) for x in c["crecer"]]
+        return c
+    for k in ("noche",):
+        if isinstance(E.get(k), list):
+            E[k] = [[round(a - g0, 3), b] for a, b in E[k]]
+    E.update(ancho=W, alto=H, de=0, a=round(g1 - g0, 3), capas=[loc(c) for c in capas], camara=[loc(c) for c in camara])
     os.makedirs(os.path.join(AQUI, "tomas"), exist_ok=True)
     json.dump(E, open(os.path.join(AQUI, "tomas", nombre + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
-def marcha(n, t0, t1, ruta, desfase=0.9, **kw):
-    """n siluetas que caminan por la ruta, escalonadas."""
+def polvo(t0, dur=.9, **kw):
+    return dict(tipo="polvo", t0=t0, dur=dur, **kw)
+
+
+def casas(t0=None, paso=.15):
     out = []
-    for i in range(n):
-        a = t0 + i * desfase
-        k = [[a + (t1 - t0) * j / (len(ruta) - 1), u, v] for j, (u, v) in enumerate(ruta)]
-        out.append(dict(tipo="modelo", gltf=ORCO, u=ruta[0][0], v=ruta[0][1], anim="Walk", camina=k, t0=a, alto=1.7,
-                        silueta="#22100c", **kw))
+    for i, (ruta, u, v, an, gi) in enumerate(CASAS):
+        c = dict(tipo="modelo", gltf=EDIF + ruta + ".glb", u=u, v=v, ancho=an, giro=gi, mancha=False, hunde=.15)
+        if t0 is not None:
+            c.update(t0=t0 + i * paso, entra="crece", durEntra=.55)
+        out.append(c)
     return out
 
 
-# ============================================================ A · escritorio → continente
-toma("A_intro", de=0, a=10.6, fondo="#120d08", sol=[-60, 90, 40],
-     noche=[[0, .45], [4, .45], [6, 0]],
-     capas=[dict(tipo="escritorio"),
-            dict(REINOS, relieve=[[0, 0], [4.8, 0], [6.5, 1.6]], falda=False, gris=[[4.8, 0], [6.4, .78]]),
-            dict(tipo="vela", u=1.09, v=0.86, escala=3.2, intensidad=[[0, 260], [5, 260], [6.5, 60]]),
-            dict(tipo="losa", poligono=ELWYNN, tinte="#4f8fe0", tinteK=.32, grosor=1.0, elev=[[5.2, 0], [6.4, 1.8]],
-                 sale=[[5.0, 0], [5.6, 1]], op=[[5.0, 0], [5.3, 1]], ancla="elwynn"),
-            dict(tipo="losa", poligono=CRESTAGRANA_C, tinte="#f0b040", tinteK=.38, grosor=1.0, elev=[[5.8, 0], [7.0, 2.6]],
-                 sale=[[5.6, 0], [6.2, 1]], op=[[5.6, 0], [5.9, 1]], ancla="crestagrana")],
-     camara=[dict(t=0, u=.55, v=.64, dist=175, incl=30, giro=-28, fov=35),
-             dict(t=4.6, u=.50, v=.69, dist=62, incl=60, giro=-6),
-             dict(t=8.0, u=.52, v=.705, dist=40, incl=62, giro=0),
-             dict(t=10.6, u=.552, v=.71, dist=9, incl=89, giro=0)])
+def marcha(n, t0, t1, ruta, desfase=.5, lado=.012, **kw):
+    """n orcos (grunt con su textura) que bajan por la ruta en fila de a dos, escalonados; terminan en sitios distintos."""
+    out = []
+    for i in range(n):
+        a = t0 + (i // 2) * desfase + (i % 2) * .2
+        dl = (i % 2 - .5) * lado + (i // 2) * .004
+        r = [[u + dl, v - (i // 2) * .012 * (j / (len(ruta) - 1))] for j, (u, v) in enumerate(ruta)]
+        k = [[a + (t1 - t0) * j / (len(ruta) - 1), u, v] for j, (u, v) in enumerate(r)]
+        out.append(dict(tipo="modelo", gltf=GRUNT, u=r[0][0], v=r[0][1], anim="Walk", camina=k, t0=a, alto=1.6, giro=200, **kw))
+    return out
 
-# ============================================================ B · Crestagrana (30.7 s)
-capasB = [dict(CREST, relieve=[[0, 0], [.4, 0], [3.2, 6.5]]),
-          dict(tipo="arboles", poligono=ARB_N, n=110, semilla=4, crecer=[1.6, 4.2], color="#b4642a", tam=.42, huecos=[PUEBLO]),
-          dict(tipo="arboles", poligono=ARB_S, n=150, semilla=9, crecer=[2.0, 4.6], color="#a8582a", tam=.42, huecos=[CAMINO_S]),
-          dict(tipo="luces", ruta=FAROLES, t0=5.2, dur=2.6, tam=.9),
-          dict(tipo="region", poligono=PETRAVISTA, color="#c3271c", borde="#ff8a5c", op=[[14.6, 0], [15.4, 1]], elev=[[14.6, 0], [15.6, .4]],
-               ancla="petravista"),
-          dict(tipo="ruta", ruta=RUTA_ORCOS, t0=10.0, dur=4.4, color="#c62a1e", borde="#3b0b06", ancho=.42, dy=.3)]
-capasB += marcha(6, 10.4, 16.6, RUTA_ORCOS, desfase=.75)
-capasB += [dict(tipo="bandera", u=.668, v=.528, alto=3.4, t0=15.3, emblema="montana", giro=30, ancla="bandera_rn"),
-           dict(tipo="bandera", u=.728, v=.585, alto=2.6, t0=15.8, emblema="montana", giro=10),
-           dict(tipo="modelo", gltf=ORCO, u=.70, v=.565, alto=3.4, anim="Stand", giro=200, t0=17.7, entra="sube", aro="#e0402a",
+
+# ============================================================ A · escritorio → mosaico → losas → cenital sobre Crestagrana
+capasA = [dict(tipo="escritorio"),
+          dict(MOS, gris=[[2.4, 0], [3.3, .5]], falda=False),
+          dict(tipo="vela", u=1.09, v=0.86, escala=3.2, intensidad=[[0, 260], [3.0, 260], [5.0, 60]]),
+          dict(tipo="losa", poligono=POL["elwynn"], tinteK=.03, grosor=1.0, elev=[[2.6, 0], [3.5, 1.6]], sale=[[2.5, 0], [3.0, 1]],
+               op=[[2.5, 0], [2.7, 1]], ancla="elwynn"),
+          dict(tipo="losa", poligono=POL["crestagrana"], tinteK=.03, grosor=1.0, elev=[[4.0, 0], [4.9, 2.6]], sale=[[3.9, 0], [4.4, 1]],
+               op=[[3.9, 0], [4.1, 1]], ancla="crestagrana"),
+          polvo(2.6, .9, poligono=POL["elwynn"], n=70, trozos=26, tam=2.4, vel=2.2, sube=1.6, semilla=3),
+          polvo(4.0, .9, poligono=POL["crestagrana"], n=70, trozos=30, tam=2.2, vel=2.0, sube=1.8, semilla=7, colorTierra="#5a2e1a")]
+camA = [dict(t=0, u=.52, v=.6, dist=150, incl=30, giro=-26),
+        dict(t=2.4, u=.47, v=.52, dist=88, incl=52, giro=-10),
+        dict(t=4.4, u=.58, v=.48, dist=62, incl=58, giro=-4),
+        dict(t=6.6, u=CEN_CREST[0] - .02, v=CEN_CREST[1] + .01, y=TOPE_CREST, dist=34, incl=74, giro=-1),
+        dict(t=8.2, **CENITAL_A), dict(t=8.9, **CENITAL_A)]
+toma("A", "A_intro", capasA, camA, fondo="#120d08", sol=[-60, 90, 40], noche=[[0, .45], [2.0, .45], [3.6, 0]])
+
+# ============================================================ B · Crestagrana
+capasB = [dict(CREST, relieve=[[8.9, 0], [9.2, 0], [11.6, 6.5], [37.4, 6.5], [38.9, 0]]),
+          polvo(9.2, 2.2, area=[0.04, 0.04, 0.96, 0.96], n=150, trozos=50, tam=3.2, vel=1.4, sube=2.4, vida=2.2, semilla=21,
+                colorTierra="#5a2e1a"),
+          dict(tipo="arboles", poligono=ARB_N, n=110, semilla=4, crecer=[10.6, 12.6], color="#b4642a", tam=.42, huecos=[PUEBLO]),
+          dict(tipo="arboles", poligono=ARB_S, n=150, semilla=9, crecer=[10.9, 12.9], color="#a8582a", tam=.42, huecos=[CAMINO_S]),
+          dict(tipo="luces", ruta=FAROLES, t0=13.0, dur=2.6, tam=.9)]
+capasB += casas(t0=11.2)
+capasB += [polvo(11.2, 1.3, area=[0.20, 0.39, 0.32, 0.47], n=60, trozos=18, tam=1.2, vel=.8, sube=.9, vida=1.6, semilla=5),
+           dict(tipo="modelo", gltf=SOLOMON, u=.255, v=.468, alto=1.2, anim="EmoteTalk", giro=-95, t0=11.9, entra="sube", ancla="solomon"),
+           # Petravista y la Torre de Ilgalar ya están (los orcos se quedan con el fuerte; el brujo vive en la torre)
+           dict(tipo="modelo", gltf=KEEP, u=KEEP_UV[0], v=KEEP_UV[1], ancho=4.6, giro=-20, mancha=False, hunde=.2, tono="#9a8c78"),
+           dict(tipo="modelo", gltf=TORRE_M, u=TORRE[0], v=TORRE[1], ancho=2.6, giro=30, mancha=False, hunde=.15),
+           dict(tipo="flecha", de=[0.62, 0.02], a=[0.685, 0.47], t0=19.9, dur=1.6, ancho=1.3, dy=1.6, arco=2.4, color="#c62a1e",
+                borde="#3b0b06", brillo="#ff8a6a", op=[[25.0, 1], [26.0, 0]]),
+           dict(tipo="region", poligono=PETRAVISTA, color="#c3271c", borde="#ff8a5c", op=[[23.4, 0], [24.2, 1], [25.6, 1], [26.3, 0]], elev=[[23.4, 0], [24.4, .08]],
+                opMax=.2, ancla="petravista"),
+           dict(tipo="bandera", u=.700, v=.500, alto=2.6, t0=23.9, emblema="montana", giro=30, dy=[[23.9, -2.8], [24.6, 0]]),
+           dict(tipo="bandera", u=.737, v=.538, alto=2.2, t0=24.3, emblema="montana", giro=10, dy=[[24.3, -2.4], [25.0, 0]]),
+           polvo(23.9, .8, u=.715, v=.515, radio=.03, n=30, trozos=10, tam=1.0, vel=.8, sube=.8, semilla=8)]
+capasB += marcha(6, 20.0, 24.4, RUTA_ORCOS)
+capasB += [dict(tipo="modelo", gltf=GATH, u=.722, v=.548, alto=1.75, anim="EmoteRoar", giro=-66, t0=26.6, entra="sube", aro="#e0402a",
                 ancla="gath"),
-           dict(tipo="region", poligono=PIELSOMBRA, color="#8a4cff", borde="#d8b8ff", op=[[23.4, 0], [24.2, 1]], elev=[[23.4, 0], [24.4, .4]],
-                ancla="pielsombra", opMax=.4)]
-for i, (u, v, g, an) in enumerate(GNOLLS_TORRE):
-    capasB.append(dict(tipo="modelo", gltf=GNOLL, u=u, v=v, alto=2.0, anim=an, giro=g, t0=21.5 + i * .35, entra="sube",
-                       brillo="#6a2fc0", brilloK=.3, ancla=f"gnoll{i}"))
-    capasB.append(dict(tipo="ruta", ruta=[list(TORRE), [u, v]], t0=27.5 + i * .25, dur=.7, color="#b98cff", borde="#2a0d4a",
-                       ancho=.2, guion=.5, hueco=.35, punta=False, dy=1.2))
-capasB.append(dict(tipo="modelo", gltf=HUMANO, u=TORRE[0], v=TORRE[1], dy=.6, alto=2.4, anim="ReadySpellOmni", giro=210,
-                   t0=26.7, entra="escala", fantasma="#a06cff", aro="#b98cff", ancla="morganth"))
-toma("B_crestagrana", de=0, a=30.7, sol=[-50, 60, 20], noche=[[0, 0], [3.6, 0], [7.5, .55], [30.7, .55]],
-     capas=capasB, anclas=dict(lago=[0.27, 0.44, 1.2], estepas=[0.68, 0.06, 2]),
-     camara=[dict(t=0, u=.5, v=.5, dist=95, incl=89, giro=0),
-             dict(t=3.0, u=.48, v=.5, dist=88, incl=72, giro=0),
-             dict(t=6.2, u=.30, v=.48, dist=40, incl=42, giro=-12),
-             dict(t=9.4, u=.31, v=.47, dist=33, incl=37, giro=-4),
-             dict(t=12.6, u=.64, v=.34, dist=58, incl=52, giro=8),
-             dict(t=16.0, u=.68, v=.50, dist=30, incl=40, giro=16),
-             dict(t=18.8, u=.695, v=.55, dist=15, incl=28, giro=22),
-             dict(t=21.4, u=.75, v=.50, dist=28, incl=42, giro=30),
-             dict(t=25.4, u=.79, v=.49, dist=21, incl=34, giro=42),
-             dict(t=30.7, u=.785, v=.49, dist=26, incl=40, giro=52)])
+           polvo(26.6, .5, u=.722, v=.548, radio=.008, n=26, trozos=0, tam=.8, vel=.7, sube=.6, semilla=12),
+           dict(tipo="region", poligono=PIELSOMBRA, color="#8a4cff", borde="#d8b8ff", op=[[32.4, 0], [33.2, 1], [34.9, 1], [35.5, 0]], elev=[[32.4, 0], [33.4, .08]],
+                ancla="pielsombra", opMax=.15)]
+for i, (u, v, an) in enumerate(GNOLLS):
+    t0 = 31.5 + i * .3
+    capasB += [dict(tipo="modelo", gltf=GNOLL, u=u, v=v, alto=1.15, anim=an, giro=-60 + (i - 1.5) * 25, t0=t0, entra="sube", ancla=f"gnoll{i}"),
+               polvo(t0, .4, u=u, v=v, radio=.006, n=16, trozos=0, tam=.6, vel=.6, sube=.5, semilla=30 + i),
+               dict(tipo="ruta", ruta=[[TORRE[0], TORRE[1] + .02], [u, v]], t0=37.1 + i * .2, dur=.6, color="#b98cff", borde="#2a0d4a",
+                    ancho=.14, guion=.4, hueco=.3, punta=False, dy=1.0)]
+capasB += [dict(tipo="modelo", gltf=MORGANTH, u=TORRE[0], v=TORRE[1] + .024, alto=1.25, anim="ChannelCastDirected", giro=-50, t0=35.6,
+                entra="sube", aro="#b98cff", ancla="morganth"),
+           polvo(35.6, .5, u=TORRE[0], v=TORRE[1] + .024, radio=.007, n=24, trozos=0, tam=.9, vel=.6, sube=.9, color="#8f78b8", semilla=41)]
+camB = [dict(t=8.9, **CENITAL_B),
+        dict(t=10.4, u=.42, v=.48, dist=50, incl=62, giro=-10),
+        dict(t=12.0, u=.258, v=.445, y=4.6, dist=12.5, incl=32, giro=-18),
+        dict(t=16.8, u=.256, v=.452, y=4.7, dist=9.5, incl=27, giro=-38),
+        dict(t=18.8, u=.56, v=.26, dist=46, incl=50, giro=-4),
+        dict(t=21.5, u=.645, v=.32, dist=38, incl=46, giro=8),
+        dict(t=24.0, u=.715, v=.52, y=2.2, dist=20, incl=36, giro=16),
+        dict(t=26.4, u=.721, v=.545, y=2.3, dist=9, incl=40, giro=22),
+        dict(t=30.0, u=.721, v=.546, y=2.3, dist=8, incl=36, giro=36),
+        dict(t=31.8, u=.785, v=.49, dist=19, incl=36, giro=30),
+        dict(t=35.4, u=.795, v=.497, y=4.9, dist=12.5, incl=26, giro=40),
+        dict(t=37.4, u=.79, v=.49, y=4.2, dist=15, incl=30, giro=46),
+        dict(t=38.9, **CENITAL_B), dict(t=39.0, **CENITAL_B)]
+toma("B", "B_crestagrana", capasB, camB, sol=[-50, 60, 20], noche=[[8.9, 0], [14.0, 0], [18.0, .3], [38.0, .3], [38.9, 0]],
+     anclas=dict(lago=[0.262, 0.40, 3.2], estepas=[0.66, 0.05, 2]))
 
-# ============================================================ C · cartas a Poniente y Villa Oscura · y Bolvar (33.7 s, dos tramos)
-capasC = [dict(REINOS, relieve=1.6, gris=.72),
-          dict(tipo="losa", poligono=CRESTAGRANA_C, tinte="#f0b040", tinteK=.38, grosor=1.0, elev=2.4, ancla="crestagrana"),
-          dict(tipo="losa", poligono=PONIENTE, tinte="#4a8cf0", tinteK=.55, grosor=1.0, elev=[[0, 0], [1.2, 1.8]], sale=[[0, 0], [.6, 1]],
-               ancla="poniente"),
-          dict(tipo="losa", poligono=OCASO, tinte="#7a5cf0", tinteK=.55, grosor=1.0, elev=[[.4, 0], [1.6, 1.8]], sale=[[.4, 0], [1.0, 1]],
-               ancla="ocaso"),
-          dict(tipo="ruta", ruta=[list(LAGO_C), [0.48, 0.722], [0.452, 0.745], list(CENTINELA)], t0=3.0, dur=2.4, color="#3b82e6",
-               borde="#0b2552", ancho=.34, dy=3.4, op=[[9.6, 1], [10.4, .35]]),
-          dict(tipo="ruta", ruta=[list(LAGO_C), [0.51, 0.745], list(VILLA_OSCURA)], t0=5.4, dur=1.6, color="#3b82e6", borde="#0b2552",
-               ancho=.34, dy=3.4, op=[[9.6, 1], [10.4, .35]]),
-          # tramo Bolvar (24.7 – 33.7)
-          dict(tipo="losa", poligono=ELWYNN, tinte="#4f8fe0", tinteK=.32, grosor=1.0, elev=[[24.8, 0], [26, 1.8]], sale=[[24.8, 0], [25.4, 1]],
-               op=[[24.7, 0], [24.9, 1]], ancla="elwynn"),
-          dict(tipo="ruta", ruta=[list(LAGO_C), [0.48, 0.70], list(VENTORMENTA)], t0=25.2, dur=1.8, color="#e0b040", borde="#4a3008",
-               ancho=.34, dy=3.4),
-          dict(tipo="bandera", u=VENTORMENTA[0] - .008, v=VENTORMENTA[1] - .006, alto=3.2, t0=26.0, color="#1f3f8f", emblema="leon"),
-          dict(tipo="modelo", gltf=HUMANO, u=VENTORMENTA[0] + .006, v=VENTORMENTA[1] + .004, dy=2.9, alto=4.2, anim="EmoteTalk", giro=160,
-               t0=26.6, entra="escala", fantasma="#ffd36a", aro="#ffd36a", ancla="bolvar")]
-camC = [dict(t=0, u=.49, v=.725, dist=52, incl=56, giro=-10),
-        dict(t=7, u=.475, v=.735, dist=42, incl=52, giro=-4),
-        dict(t=14.7, u=.47, v=.74, dist=46, incl=55, giro=2),
-        dict(t=24.7, u=.47, v=.74, dist=46, incl=55, giro=2),
-        dict(t=27.2, u=VENTORMENTA[0] + .02, v=VENTORMENTA[1] + .01, y=4, dist=30, incl=36, giro=-10),
-        dict(t=33.7, u=VENTORMENTA[0] + .006, v=VENTORMENTA[1] + .004, y=5, dist=17, incl=22, giro=-18)]
-anC = dict(lago=[LAGO_C[0], LAGO_C[1], 3.6], centinela=[CENTINELA[0], CENTINELA[1], 3.4], oscura=[VILLA_OSCURA[0], VILLA_OSCURA[1], 3.4],
-           ventormenta=[VENTORMENTA[0], VENTORMENTA[1], 1.0])
-toma("C_cartas", de=0, a=14.7, sol=[-40, 80, 30], capas=capasC, camara=camC, anclas=anC)
-toma("E_bolvar", de=24.7, a=33.7, sol=[-40, 80, 30], capas=capasC, camara=camC, anclas=anC)
+# ============================================================ C · las cartas: Poniente y el Ocaso
+capasC = [dict(MOS, gris=.5),
+          dict(tipo="losa", poligono=POL["crestagrana"], tinteK=.03, grosor=1.0, elev=2.6, ancla="crestagrana"),
+          dict(tipo="losa", poligono=POL["poniente"], tinteK=.03, grosor=1.0, elev=[[42.5, 0], [43.3, 1.8], [47.9, 1.8], [48.8, .2]],
+               sale=[[42.4, 0], [42.9, 1]], gris=[[47.9, 0], [48.8, .55]], ancla="poniente"),
+          dict(tipo="losa", poligono=POL["ocaso"], tinteK=.03, grosor=1.0, elev=[[44.0, 0], [44.8, 1.8], [48.1, 1.8], [49.0, .2]],
+               sale=[[43.9, 0], [44.4, 1]], gris=[[48.1, 0], [49.0, .55]], ancla="ocaso"),
+          polvo(42.5, .8, poligono=POL["poniente"], n=60, trozos=22, tam=2.2, vel=1.8, sube=1.5, semilla=51),
+          polvo(44.0, .8, poligono=POL["ocaso"], n=60, trozos=22, tam=2.2, vel=1.8, sube=1.5, semilla=52),
+          polvo(47.9, 1.0, poligono=POL["poniente"], n=40, trozos=0, tam=2.0, vel=1.2, sube=.8, semilla=53, op=.6),
+          polvo(48.1, 1.0, poligono=POL["ocaso"], n=40, trozos=0, tam=2.0, vel=1.2, sube=.8, semilla=54, op=.6),
+          dict(tipo="flecha", de=LAGO_M, a=CENTINELA_M, t0=42.2, dur=1.3, ancho=1.5, dy=4.2, arco=3.2, curva=.12,
+               op=[[46.9, 1], [47.8, .25]]),
+          dict(tipo="flecha", de=LAGO_M, a=OSCURA_M, t0=43.8, dur=1.1, ancho=1.5, dy=4.2, arco=2.6, curva=-.15,
+               op=[[47.1, 1], [48.0, .25]])]
+camC = [dict(t=39.0, **CENITAL_A),
+        dict(t=40.6, u=.66, v=.56, y=2.2, dist=44, incl=68, giro=-6),
+        dict(t=42.4, u=.54, v=.61, dist=62, incl=57, giro=-8),
+        dict(t=45.2, u=.51, v=.635, dist=66, incl=54, giro=-3),
+        dict(t=51.4, u=.52, v=.635, dist=72, incl=58, giro=5)]
+toma("C", "C_cartas", capasC, camC, sol=[-40, 80, 30],
+     anclas=dict(lago=[LAGO_M[0], LAGO_M[1], TOPE_CREST + .4], centinela=[CENTINELA_M[0], CENTINELA_M[1], 3.2],
+                 oscura=[OSCURA_M[0], OSCURA_M[1], 3.2]))
 
-# ============================================================ D · corte esquemático de la montaña Roca Negra (10 s)
+# ============================================================ D · corte de la montaña Roca Negra
 MONTANA = [[-80, -6], [80, -6], [80, 0], [58, 9], [44, 21], [32, 36], [20, 47], [10, 60], [2, 52], [-8, 57], [-22, 42], [-34, 31],
            [-48, 19], [-62, 9], [-80, 0]]
 BAJA = [[-40, 4], [24, 4], [28, 8], [26, 16], [10, 18.5], [-20, 17.5], [-38, 13]]
@@ -157,45 +220,76 @@ ALTA = [[-16, 30], [16, 30], [19, 36], [10, 43.5], [-6, 44], [-16, 38]]
 capasD = [dict(tipo="corte", montana=MONTANA, camaras=[BAJA, ALTA], profundo=14, cara="#6e5236",
                vigas=[[-30, 4, 10], [-12, 4, 11], [6, 4, 11], [-8, 30, 9], [8, 30, 9]],
                faroles=[[-34, 10], [-20, 12], [-3, 12.5], [14, 12], [-11, 37], [12, 37]]),
-          dict(tipo="luz", color="#a060ff", xyz=[0, 37, -4], dist=70, intensidad=[[0, 0], [3.4, 0], [5.6, 260], [10, 320]],
-               halo="rgba(190,140,255,1)", haloTam=34, haloMax=300)]
+          dict(tipo="luz", color="#a060ff", xyz=[0, 37, -4], dist=70, intensidad=[[51.4, 0], [54.4, 0], [56.4, 80], [59.0, 100]],
+               halo="rgba(190,140,255,1)", haloTam=28, haloMax=140),
+          dict(tipo="luz", color="#ffb060", xyz=[-10, 12, 2], dist=60, intensidad=170),
+          dict(tipo="luz", color="#ffe2c0", xyz=[0, 40, 6], dist=40, intensidad=[[51.4, 0], [54.4, 0], [55.4, 130]])]
 for i, x in enumerate([-31, -22, -13, -4, 5]):
-    capasD.append(dict(tipo="modelo", gltf=ORCO, xyz=[x, 4, -7], suelo=4, alto=6.2, anim="Stand" if i % 2 else "Ready1H",
-                       giro=90 if i < 3 else -90, silueta="#140806", mancha=False))
-for i, (x, y, z) in enumerate([(-7, 33.5, -7), (5, 34.8, -6.5), (-1, 36.8, -9.5)]):
-    capasD.append(dict(tipo="modelo", gltf=DRAGON, xyz=[x, y, z], suelo=30, alto=4.2, anim="Stand", giro=[60, -50, 10][i],
-                       t0=3.6 + i * .3, entra="escala", vuela=[.55, 2.0], fase=i * 1.7, brillo="#7a3cff", brilloK=.35,
-                       ancla=f"dragon{i}"))
-toma("D_corte", de=0, a=10, fondo="#0d0a08", sol=[30, 60, 90], luz=.8, noche=.25, capas=capasD,
-     anclasXYZ=dict(orcos=[-13, 15, -7], dragones=[-1, 44, -7], cima=[10, 61, 0]),
-     camara=[dict(t=0, u=.47, v=.5, y=24, dist=118, incl=6, giro=0),
-             dict(t=3.2, u=.43, v=.5, y=12, dist=58, incl=3, giro=0),
-             dict(t=6.4, u=.5, v=.5, y=34, dist=46, incl=2, giro=0),
-             dict(t=10, u=.5, v=.5, y=30, dist=56, incl=3, giro=0)])
+    capasD.append(dict(tipo="modelo", gltf=GRUNT if i != 2 else GATH, xyz=[x, 4, -7], suelo=4, alto=8.5,
+                       anim=["Ready1H", "Stand", "EmoteRoar", "Stand", "Ready1H"][i], giro=0 if i < 3 else 180, mancha=False,
+                       t0=51.4 + i * .12, entra="sube"))
+for i, (x, y, z) in enumerate([(-7, 33.5, -7), (5, 34.8, -6.5), (-1, 37.2, -9.5)]):
+    capasD.append(dict(tipo="modelo", gltf=DRAGON, xyz=[x, y, z], suelo=30, alto=4.4, anim="Stand", giro=[60, -50, 10][i] - 90,
+                       t0=54.4 + i * .3, entra="escala", vuela=[.55, 2.0], fase=i * 1.7, ancla=f"dragon{i}"))
+camD = [dict(t=51.4, u=.47, v=.5, y=24, dist=118, incl=6, giro=0),
+        dict(t=54.2, u=.43, v=.5, y=11, dist=40, incl=3, giro=-4),
+        dict(t=56.6, u=.5, v=.5, y=36, dist=34, incl=2, giro=3),
+        dict(t=59.0, u=.5, v=.5, y=30, dist=54, incl=3, giro=0)]
+toma("D", "D_corte", capasD, camD, fondo="#0d0a08", sol=[30, 60, 90], luz=.9, noche=.2,
+     anclasXYZ=dict(orcos=[-13, 15, -7], dragones=[-1, 44, -7], cima=[10, 61, 0]))
 
-# ============================================================ F · final: Crestagrana de noche con todo a la vez (14 s)
+# ============================================================ E · Bolvar en Ventormenta (mapa de Elwynn)
+SW = (0.20, 0.30)
+BOL = (0.300, 0.420)
+capasE = [dict(ELW_MAPA),
+          dict(tipo="modelo", gltf=STORMWIND, u=SW[0], v=SW[1], ancho=26, giro=0, mancha=False, t0=59.0),
+          dict(tipo="bandera", u=BOL[0] - .012, v=BOL[1] - .01, alto=3.6, t0=60.4, color="#1f3f8f", emblema="leon", giro=20,
+               dy=[[60.4, -3.8], [61.3, 0]]),
+          polvo(60.4, .5, u=BOL[0] - .012, v=BOL[1] - .01, radio=.006, n=18, trozos=0, tam=.8, vel=.6, sube=.6, semilla=61),
+          dict(tipo="modelo", gltf=BOLVAR, u=BOL[0], v=BOL[1], alto=2.2, anim="EmoteTalk", giro=-125, t0=59.0, t1=64.9, ancla="bolvar"),
+          dict(tipo="modelo", gltf=BOLVAR, u=BOL[0], v=BOL[1], alto=2.2, anim="EmoteNo", giro=-125, t0=64.9, t1=66.6),
+          dict(tipo="modelo", gltf=BOLVAR, u=BOL[0], v=BOL[1], alto=2.2, anim="Stand", giro=-125, t0=66.6),
+          # el que «no es posible»: un dragón negro cruza sobre la ciudad
+          dict(tipo="modelo", gltf=DRAGON, u=.05, v=.18, dy=7, alto=3.0, anim="Fly", t0=66.2, vel=1.2,
+               camina=[[66.2, .02, .16], [68.3, .44, .58]], mancha=1.6)]
+camE = [dict(t=59.0, u=.30, v=.40, dist=58, incl=50, giro=-22),
+        dict(t=61.2, u=.27, v=.37, dist=30, incl=38, giro=-12),
+        dict(t=63.6, u=BOL[0], v=BOL[1], y=1.8, dist=8.5, incl=16, giro=-32),
+        dict(t=66.4, u=BOL[0], v=BOL[1], y=1.9, dist=10, incl=20, giro=-46),
+        dict(t=68.3, u=.27, v=.37, dist=26, incl=34, giro=-40)]
+toma("E", "E_bolvar", capasE, camE, sol=[-40, 80, 30], anclas=dict(ventormenta=[SW[0], SW[1] - .04, 9]))
+
+# ============================================================ F · final: todo a la vez, de noche
 capasF = [dict(CREST, relieve=6.5),
           dict(tipo="arboles", poligono=ARB_N, n=110, semilla=4, color="#b4642a", tam=.42, huecos=[PUEBLO]),
           dict(tipo="arboles", poligono=ARB_S, n=150, semilla=9, color="#a8582a", tam=.42, huecos=[CAMINO_S]),
-          dict(tipo="luces", ruta=FAROLES, t0=0, dur=.1, tam=.9),
-          dict(tipo="region", poligono=PETRAVISTA, color="#c3271c", borde="#ff8a5c", ancla="petravista"),
-          dict(tipo="region", poligono=PIELSOMBRA, color="#8a4cff", borde="#d8b8ff", opMax=.4, ancla="pielsombra"),
-          dict(tipo="bandera", u=.668, v=.528, alto=3.4, t0=-1, emblema="montana", giro=30)]
-for i, (u, v) in enumerate([(0.56, 0.26), (0.60, 0.24), (0.64, 0.22), (0.58, 0.20), (0.62, 0.30)]):
-    capasF.append(dict(tipo="modelo", gltf=ORCO, u=u, v=v, alto=1.9, anim="Ready1H", giro=200 + i * 7, silueta="#22100c", t0=.6 + i * .15,
-                       entra="sube", ancla="orcos" if i == 0 else None))
-for i, (u, v) in enumerate([(0.14, 0.695), (0.18, 0.71), (0.22, 0.70)]):
-    capasF.append(dict(tipo="modelo", gltf=GNOLL, u=u, v=v, alto=2.0, anim="Stand" if i != 1 else "Attack1H", giro=90 + i * 20,
-                       t0=1.6 + i * .2, entra="sube", ancla="gnolls" if i == 1 else None))
+          dict(tipo="luces", ruta=FAROLES, t0=68.3, dur=.1, tam=.9),
+          dict(tipo="region", poligono=PETRAVISTA, color="#c3271c", borde="#ff8a5c", opMax=.2, ancla="petravista"),
+          dict(tipo="region", poligono=PIELSOMBRA, color="#8a4cff", borde="#d8b8ff", opMax=.15, ancla="pielsombra"),
+          dict(tipo="modelo", gltf=KEEP, u=KEEP_UV[0], v=KEEP_UV[1], ancho=4.6, giro=-20, mancha=False, hunde=.2, tono="#9a8c78"),
+          dict(tipo="modelo", gltf=TORRE_M, u=TORRE[0], v=TORRE[1], ancho=2.6, giro=30, mancha=False, hunde=.15),
+          dict(tipo="bandera", u=.672, v=.512, alto=2.6, emblema="montana", giro=30)]
+capasF += casas()
+for i, (u, v) in enumerate([(0.56, 0.26), (0.585, 0.245), (0.61, 0.235), (0.575, 0.215), (0.60, 0.27)]):
+    capasF += [dict(tipo="modelo", gltf=GRUNT if i else GATH, u=u, v=v, alto=2.1, anim="Ready1H" if i else "EmoteRoar", giro=-10 + i * 7,
+                    t0=68.5 + i * .12, entra="sube", **({"ancla": "orcos"} if i == 0 else {})),
+               polvo(68.5 + i * .12, .4, u=u, v=v, radio=.006, n=12, trozos=0, tam=.8, vel=.6, sube=.5, semilla=70 + i)]
+for i, (u, v) in enumerate([(0.13, 0.695), (0.165, 0.705), (0.20, 0.70)]):
+    capasF += [dict(tipo="modelo", gltf=GNOLL, u=u, v=v, alto=1.7, anim="Stand" if i != 1 else "Attack1H", giro=-30 + i * 20,
+                    t0=69.9 + i * .15, entra="sube", **({"ancla": "gnolls"} if i == 1 else {})),
+               polvo(69.9 + i * .15, .4, u=u, v=v, radio=.006, n=12, trozos=0, tam=.8, vel=.6, sube=.5, semilla=80 + i)]
 for i, (u, v) in enumerate([(0.30, 0.40), (0.36, 0.36), (0.25, 0.37)]):
-    capasF.append(dict(tipo="modelo", gltf=DRAGON, u=u, v=v, dy=9 + i, alto=3.2, anim="Stand", giro=200 + i * 40, t0=2.8 + i * .3,
-                       entra="escala", vuela=[.7, 1.8], fase=i, mancha=False, brillo="#7a3cff", brilloK=.3,
-                       ancla="dragones" if i == 0 else None))
-for c in capasF:
-    if c.get("ancla") is None:
-        c.pop("ancla", None)
-toma("F_final", de=0, a=14, sol=[-50, 60, 20], noche=.72, capas=capasF, anclas=dict(lago=[0.27, 0.44, 1.2]),
-     camara=[dict(t=0, u=.40, v=.50, dist=50, incl=44, giro=28),
-             dict(t=7, u=.42, v=.50, dist=66, incl=50, giro=12),
-             dict(t=14, u=.44, v=.48, dist=72, incl=56, giro=0)])
-print("tomas escritas")
+    capasF.append(dict(tipo="modelo", gltf=DRAGON, u=u, v=v, dy=8 + i, alto=3.8, anim="Fly", giro=150 + i * 40, t0=71.3 + i * .25,
+                       entra="escala", vuela=[.7, 1.8], fase=i, mancha=False, **({"ancla": "dragones"} if i == 0 else {})))
+camF = [dict(t=68.3, u=.585, v=.245, y=4.8, dist=11, incl=30, giro=8),
+        dict(t=69.5, u=.585, v=.247, y=4.8, dist=10, incl=28, giro=16),
+        dict(t=69.8, u=.38, v=.48, dist=36, incl=40, giro=0),
+        dict(t=70.3, u=.167, v=.70, y=5.0, dist=10, incl=28, giro=-14),
+        dict(t=71.0, u=.167, v=.70, y=5.0, dist=9.5, incl=27, giro=-6),
+        dict(t=71.8, u=.30, v=.385, y=12.5, dist=19, incl=34, giro=-20),
+        dict(t=72.9, u=.30, v=.385, y=12.0, dist=18, incl=32, giro=-8),
+        dict(t=73.4, u=.30, v=.42, dist=34, incl=40, giro=-10),
+        dict(t=75.2, u=.27, v=.44, dist=22, incl=33, giro=-16),
+        dict(t=80.5, u=.258, v=.445, dist=14, incl=27, giro=-32)]
+toma("F", "F_final", capasF, camF, sol=[-50, 60, 20], noche=.55, anclas=dict(lago=[0.26, 0.445, 4.4]))
+print("tomas escritas; empalme A-B: cenital mosaico dist", D_EMPALME, "= Crestagrana dist", CENITAL_B["dist"])

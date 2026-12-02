@@ -16,6 +16,7 @@ const MAPA = 100;
 const clamp = (x, a = 0, b = 1) => Math.min(Math.max(x, a), b);
 const suave = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 const suave5 = x => { x = clamp(x); return x * x * x * (x * (x * 6 - 15) + 10); };
+const rebote = x => { x = clamp(x); return x >= 1 ? 1 : 1 - Math.cos(x * Math.PI * 1.5) * Math.exp(-x * 4.5) * (1 - x); };   // 0 → pasa de 1 → asienta
 
 let E, W, H, renderer, scene, camera, sol, cielo, ambiente;
 let D = 66.7;                       // profundidad del mapa en unidades (100 de ancho)
@@ -318,12 +319,20 @@ async function capaModelo(c) {
   const obj = SkeletonUtils.clone(g.scene);
   // tamaño: altura del modelo normalizada a `alto` unidades (si se pide)
   const caja = new THREE.Box3().setFromObject(obj), alto0 = caja.max.y - caja.min.y || 1;
-  const esc = c.alto ? c.alto / alto0 : (c.escala || 1);
+  // edificios (WMO): `ancho` = lado mayor de la planta en unidades del mapa, y se centran en su planta
+  const ancho0 = Math.max(caja.max.x - caja.min.x, caja.max.z - caja.min.z) || 1;
+  const esc = c.ancho ? c.ancho / ancho0 : c.alto ? c.alto / alto0 : (c.escala || 1);
   obj.traverse(o => {
     if (o.isMesh) {
       o.castShadow = true; o.frustumCulled = false;
+      // cada copia con SU material (SkeletonUtils.clone los comparte: un brillo u opacidad se contagiaba a todos)
+      o.material = Array.isArray(o.material) ? o.material.map(m => m.clone()) : o.material.clone();
       const ms = Array.isArray(o.material) ? o.material : [o.material];
-      ms.forEach(m => { if (m.map) m.map.colorSpace = THREE.SRGBColorSpace; m.alphaTest = m.alphaTest || (m.transparent ? 0 : .5); });
+      // el alfa de las texturas de piel de WoW NO es transparencia (es máscara de brillo): se respeta el modo del glTF
+      ms.forEach(m => { if (m.map) m.map.colorSpace = THREE.SRGBColorSpace; m.side = THREE.FrontSide;
+        if (c.opaco) { m.alphaTest = 0; m.transparent = false; }
+        // WMO que sale sin texturas (big_keep): `tono` le da color de piedra en vez del gris plano
+        if (c.tono && !m.map) m.color = new THREE.Color(c.tono); });
       if (c.fantasma) o.material = new THREE.MeshLambertMaterial({ color: typeof c.fantasma === 'string' ? c.fantasma : '#8fd3ff',
         emissive: typeof c.fantasma === 'string' ? c.fantasma : '#2a7fd0', emissiveIntensity: typeof c.fantasma === 'string' ? .55 : .9,
         transparent: true, opacity: .62, depthWrite: false, map: ms[0].map || null, alphaTest: .3 });
@@ -331,7 +340,9 @@ async function capaModelo(c) {
       if (c.brillo) ms.forEach(m => { if (m.emissive) { m.emissive = new THREE.Color(c.brillo); m.emissiveIntensity = c.brilloK || .35; } });
     }
   });
-  const raiz = new THREE.Group(); raiz.add(obj); obj.scale.setScalar(esc); obj.position.y = -caja.min.y * esc;
+  const raiz = new THREE.Group(); raiz.add(obj); obj.scale.setScalar(esc); obj.position.y = -caja.min.y * esc + (c.hunde ? -c.hunde : 0);
+  if (c.ancho || c.centrar) { obj.position.x = -(caja.min.x + caja.max.x) / 2 * esc; obj.position.z = -(caja.min.z + caja.max.z) / 2 * esc; }
+  const altoFinal = c.ancho ? alto0 * esc : (c.alto || alto0 * esc);
   scene.add(raiz);
   const mixer = new THREE.AnimationMixer(obj);
   let clip = null;
@@ -352,7 +363,7 @@ async function capaModelo(c) {
       new THREE.MeshBasicMaterial({ color: c.aro, transparent: true, depthWrite: false, side: THREE.DoubleSide }));
     scene.add(aro);
   }
-  if (c.ancla) anclasDef[c.ancla] = () => raiz.position.clone().add(new THREE.Vector3(0, (c.alto || alto0 * esc) * 1.08, 0));
+  if (c.ancla) anclasDef[c.ancla] = () => raiz.position.clone().add(new THREE.Vector3(0, altoFinal * 1.08 * claves(c.zoom, ultimoT, 1), 0));
   const t0 = c.t0 ?? -1e9, t1 = c.t1 ?? 1e9;
   actualizables.push(t => {
     const vis = t >= t0 && t <= t1;
@@ -368,16 +379,16 @@ async function capaModelo(c) {
       else raiz.rotation.y = (c.giro || 0) * Math.PI / 180;
     } else raiz.rotation.y = (c.giro || 0) * Math.PI / 180;
     const ent = c.entra === 'sube' ? suave5((t - t0) / .7) : c.entra === 'cae' ? suave5((t - t0) / .5) : 1;
-    const base = c.xyz ? new THREE.Vector3(...c.xyz) : P(u, v, c.dy || 0);
+    const base = c.xyz ? new THREE.Vector3(...c.xyz) : P(u, v, claves(c.dy, t, 0));
     if (c.vuela) base.y += Math.sin((t - t0) * (c.vuela[1] || 2.2) + (c.fase || 0)) * c.vuela[0];
     raiz.position.copy(base);
-    if (c.entra === 'sube') { raiz.position.y -= (1 - ent) * (c.alto || 2) * 1.1; }
+    if (c.entra === 'sube') { raiz.position.y -= (1 - ent) * altoFinal * 1.1; }
     if (c.entra === 'cae') { raiz.position.y += (1 - ent) * 6; }
-    const esE = c.entra === 'escala' ? suave5((t - t0) / .45) : 1;
+    const esE = c.entra === 'escala' ? suave5((t - t0) / .45) : c.entra === 'crece' ? rebote((t - t0) / (c.durEntra || .6)) : 1;
     raiz.scale.setScalar(Math.max(esE, 1e-3) * claves(c.zoom, t, 1));
-    mancha.position.copy(c.xyz ? new THREE.Vector3(c.xyz[0], c.suelo ?? c.xyz[1], c.xyz[2]) : P(u, v, .06));
+    mancha.position.copy(c.xyz ? new THREE.Vector3(c.xyz[0], c.suelo ?? c.xyz[1], c.xyz[2]) : P(u, v, claves(c.dy, t, 0) + .06));
     mancha.position.y += c.xyz ? .05 : 0; mancha.visible = vis && c.mancha !== false;
-    mancha.scale.setScalar((c.alto || 2) * .9 * ent * (c.vuela ? .7 : 1));
+    mancha.scale.setScalar((c.mancha > 0 ? c.mancha : c.ancho ? c.ancho * 1.3 : altoFinal * .9) * ent * (c.vuela ? .7 : 1));
     if (aro) { aro.position.copy(mancha.position); aro.position.y += .03; aro.scale.setScalar((c.alto || 2) * .8 * ent); }
     if (clip) mixer.setTime(((t - t0) * (c.vel || 1)) % Math.max(clip.duration, .01));
     const op = claves(c.op, t, 1);
@@ -583,7 +594,7 @@ function capaBandera(c) {
   actualizables.push(t => {
     const vis = t >= t0 && t <= t1; g.visible = vis; if (!vis) return;
     const k = suave5((t - t0) / .8);
-    g.position.copy(P(c.u, c.v, 0)); g.position.y -= (1 - k) * alto * 1.05;
+    g.position.copy(P(c.u, c.v, claves(c.dy, t, 0))); g.position.y -= (1 - k) * alto * 1.05;
     g.rotation.y = (c.giro || 0) * Math.PI / 180;
     for (let i = 0; i < p.count; i++) {
       const [x, y] = x0[i], s = (x + ancho / 2) / ancho;
@@ -593,9 +604,149 @@ function capaBandera(c) {
   });
 }
 
+// ------------------------------------------------------------------ POLVO y TIERRA: cuando una losa o el relieve SALE del mapa
+// Bocanadas de polvo (sprites suaves que se abren y se desvanecen) y terrones que saltan y caen con gravedad.
+// Se emiten a lo largo del borde de un polígono (losa que sube), dentro de un área (relieve que crece) o en anillo
+// alrededor de un punto (algo que aterriza). Todo determinista: depende solo de t.
+function capaPolvo(c) {
+  const r = rnd(c.semilla || 11), n = c.n || 46, t0 = c.t0 || 0, dur = c.dur ?? .8;
+  const pol = c.poligono, cen = pol ? centroide(pol) : [c.u, c.v];
+  const puntoBorde = () => {                       // punto al azar sobre el perímetro del polígono
+    const i = Math.floor(r() * pol.length), a = pol[i], b = pol[(i + 1) % pol.length], s = r();
+    return [a[0] + (b[0] - a[0]) * s, a[1] + (b[1] - a[1]) * s];
+  };
+  const puntoArea = () => { let u, v, k = 0; do { u = c.area[0] + r() * (c.area[2] - c.area[0]); v = c.area[1] + r() * (c.area[3] - c.area[1]); k++; }
+    while (c.areaPol && !dentro(c.areaPol, u, v) && k < 80); return [u, v]; };
+  const puntoAnillo = () => { const a = r() * 6.283, rr = (c.radio || .02) * (.7 + r() * .5); return [cen[0] + Math.cos(a) * rr, cen[1] + Math.sin(a) * rr * MAPA / D]; };
+  const lugar = pol ? puntoBorde : c.area ? puntoArea : puntoAnillo;
+  const tex = texturaNube(c.semilla || 5), col = new THREE.Color(c.color || '#d9c7a3');
+  const bocanadas = [];
+  for (let i = 0; i < n; i++) {
+    const [u, v] = lugar(), ts = t0 + r() * dur;
+    const dir = new THREE.Vector3((u - cen[0]) * MAPA, 0, (v - cen[1]) * D); if (dir.lengthSq() < 1e-6) dir.set(r() - .5, 0, r() - .5);
+    dir.normalize();
+    const m = new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, depthWrite: false, opacity: 0 });
+    const sp = new THREE.Sprite(m); sp.renderOrder = 9; scene.add(sp);
+    bocanadas.push({ sp, u, v, ts, dir, vel: (c.vel || 1.6) * (.5 + r()), sube: (c.sube || 1.1) * (.6 + r() * .8),
+                     tam: (c.tam || 2.2) * (.6 + r() * .8), vida: (c.vida || 1.8) * (.7 + r() * .6), giro: r() * 6.28 });
+  }
+  const trozos = [];
+  const mt = new THREE.MeshLambertMaterial({ color: c.colorTierra || '#4a3520' });
+  for (let i = 0; i < (c.trozos || 0); i++) {
+    const [u, v] = lugar(), ts = t0 + r() * dur * .8;
+    const g = new THREE.DodecahedronGeometry((c.tamTrozo || .16) * (.5 + r()), 0);
+    const me = new THREE.Mesh(g, mt); me.castShadow = true; scene.add(me);
+    const dir = new THREE.Vector3((u - cen[0]) * MAPA, 0, (v - cen[1]) * D).normalize();
+    trozos.push({ me, u, v, ts, dir, vh: 1.5 + r() * 2.2, vy: 3 + r() * 3.5, rx: r() * 9, rz: r() * 9 });
+  }
+  actualizables.push(t => {
+    const dy = claves(c.dy, t, 0);
+    for (const b of bocanadas) {
+      const e = t - b.ts, k = e / b.vida;
+      b.sp.visible = e >= 0 && k < 1; if (!b.sp.visible) continue;
+      const ab = 1 - Math.exp(-e * 2.2);
+      const p = P(b.u, b.v, dy + .25).addScaledVector(b.dir, b.vel * ab); p.y += b.sube * ab;
+      b.sp.position.copy(p);
+      const s = b.tam * (.45 + 1.1 * ab); b.sp.scale.set(s, s * .8, 1);
+      b.sp.material.rotation = b.giro + e * .4;
+      b.sp.material.opacity = (c.op || .85) * Math.min(1, e / .12) * (1 - k) ** 1.6;
+    }
+    for (const q of trozos) {
+      const e = t - q.ts, vis = e >= 0 && e < 1.4; q.me.visible = vis; if (!vis) continue;
+      const p = P(q.u, q.v, dy + .1).addScaledVector(q.dir, q.vh * e);
+      const suelo0 = P(q.u, q.v, 0).y;
+      p.y += q.vy * e - 9.8 * e * e;
+      q.me.position.copy(p); if (p.y < suelo0) q.me.position.y = suelo0;
+      q.me.rotation.set(q.rx * e, 0, q.rz * e);
+    }
+  });
+}
+
+// ------------------------------------------------------------------ FLECHA 3D: cinta gruesa con punta que se dibuja sobre el mapa
+// Como la flecha azul de «Azeroth Mapped Out»: plana, ancha, con borde oscuro, en arco suave de A a B, crece de t0 a t0+dur.
+function capaFlecha(c) {
+  const [a, b] = [c.de, c.a], N = 64;
+  const nx = -(b[1] - a[1]) * D, nz = (b[0] - a[0]) * MAPA, nl = Math.hypot(nx, nz) || 1;
+  const bend = c.curva ?? .18, L0 = Math.hypot((b[0] - a[0]) * MAPA, (b[1] - a[1]) * D);
+  const ctrl = [(a[0] + b[0]) / 2 + nx / nl * bend * L0 / MAPA, (a[1] + b[1]) / 2 + nz / nl * bend * L0 / D];
+  const bez = s => [(1 - s) ** 2 * a[0] + 2 * (1 - s) * s * ctrl[0] + s * s * b[0], (1 - s) ** 2 * a[1] + 2 * (1 - s) * s * ctrl[1] + s * s * b[1]];
+  const ancho = c.ancho || 1.4, cab = c.cabeza || .16, alto = c.dy ?? 1.0, arco = c.arco ?? 1.2;
+  const pt = (s, t) => { const [u, v] = bez(s); return P(u, v, claves(alto, t, 1) + arco * Math.sin(Math.PI * s)); };
+  function hacer(color, extra, orden, y0) {
+    const geo = new THREE.BufferGeometry();
+    const pos = new Float32Array((N + 4) * 2 * 3 * 3 * 2);
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide, transparent: true, depthWrite: orden > 7 }));
+    m.renderOrder = orden; m.frustumCulled = false; scene.add(m);
+    return { geo, pos, m, extra, y0 };
+  }
+  const borde = hacer(c.borde || '#0b1020', .32, 7, -.06), cara = hacer(c.color || '#3f74d8', 0, 8, 0);
+  const brillo = hacer(c.brillo || '#7fb0ff', -ancho * .55, 8.5, .02);
+  actualizables.push(t => {
+    const f = suave(((t - (c.t0 || 0)) / (c.dur || 1.2))), op = claves(c.op, t, 1);
+    for (const q of [borde, cara, brillo]) q.m.visible = f > .01 && op > .01;
+    if (f <= .01 || op <= .01) return;
+    for (const q of [borde, cara, brillo]) {
+      const w = ancho + q.extra, sh = Math.max(0, f - cab), tris = [];
+      const lado = (s) => { const p = pt(s, t), p2 = pt(Math.min(1, s + .01), t), p1 = pt(Math.max(0, s - .01), t);
+        const tg = p2.clone().sub(p1); tg.y = 0; tg.normalize(); return { p, n: new THREE.Vector3(-tg.z, 0, tg.x), tg }; };
+      let prev = null;
+      for (let i = 0; i <= N; i++) {
+        const s = sh * i / N, { p, n } = lado(s);
+        const L = p.clone().addScaledVector(n, w / 2), R = p.clone().addScaledVector(n, -w / 2);
+        if (prev) tris.push(prev.L, prev.R, R, prev.L, R, L);
+        prev = { L, R };
+      }
+      const { p: ph, n: nh, tg } = lado(sh), tip = pt(f, t);
+      const ext = q.extra > 0 ? q.extra * 1.6 : 0;
+      tris.push(ph.clone().addScaledVector(nh, w * 1.15 + ext), ph.clone().addScaledVector(nh, -(w * 1.15 + ext)), tip.clone().addScaledVector(tg, ext));
+      q.pos.fill(0);
+      tris.forEach((v, i) => { q.pos[i * 3] = v.x; q.pos[i * 3 + 1] = v.y + q.y0; q.pos[i * 3 + 2] = v.z; });
+      q.geo.setDrawRange(0, tris.length); q.geo.attributes.position.needsUpdate = true;
+      q.m.material.opacity = op * (q === brillo ? .35 : 1);
+    }
+  });
+}
+
 // ------------------------------------------------------------------ cámara
+// altura del objetivo: el terreno promediado en un disco grande alrededor de la clave (no el punto exacto) e interpolado
+// entre claves: la cámara ya no sube y baja con cada montaña que cruza (temblaba al ir a Villa del Lago)
+function sueloSuave(k) {
+  if (!alt || !escRelieve) return 0;
+  const r = Math.max(.02, (k.dist || 40) * .006);
+  let s = 0, n = 0;
+  for (let i = -3; i <= 3; i++) for (let j = -3; j <= 3; j++) { s += suelo(clamp(k.u + i * r / 3), clamp(k.v + j * r / 3 * MAPA / D)); n++; }
+  return s / n;
+}
+// curva monótona (Fritsch-Carlson) por parámetro: la cámara pasa por cada clave SIN frenar en ella (antes se detenía en
+// cada clave: movimiento a tirones), sin pasarse de largo y frenando solo al principio y al final de la toma
+function curvaMono(ts, ys, t) {
+  const n = ts.length;
+  if (n === 1 || t <= ts[0]) return ys[0];
+  if (t >= ts[n - 1]) return ys[n - 1];
+  const d = [], m = new Array(n).fill(0);
+  for (let i = 0; i < n - 1; i++) d.push((ys[i + 1] - ys[i]) / Math.max(ts[i + 1] - ts[i], 1e-6));
+  for (let i = 1; i < n - 1; i++) {
+    if (d[i - 1] * d[i] <= 0) continue;
+    const h0 = ts[i] - ts[i - 1], h1 = ts[i + 1] - ts[i], w1 = 2 * h1 + h0, w2 = h1 + 2 * h0;
+    m[i] = (w1 + w2) / (w1 / d[i - 1] + w2 / d[i]);
+  }
+  let i = 0; while (i < n - 2 && t > ts[i + 1]) i++;
+  const h = ts[i + 1] - ts[i], s = (t - ts[i]) / h, s2 = s * s, s3 = s2 * s;
+  return (2 * s3 - 3 * s2 + 1) * ys[i] + (s3 - 2 * s2 + s) * h * m[i] + (-2 * s3 + 3 * s2) * ys[i + 1] + (s3 - s2) * h * m[i + 1];
+}
 function camaraEn(t) {
   const k = E.camara;
+  if (E.curva !== false && k.length > 2) {
+    const ts = k.map(q => q.t), C = (f, def) => curvaMono(ts, k.map(q => q[f] ?? def), t);
+    const ys = k.map(q => q.y ?? sueloSuave(q));
+    const u = C('u'), v = C('v'), dist = C('dist'), incl = C('incl'), giro = C('giro', 0), fov = C('fov', 35), ty = curvaMono(ts, ys, t);
+    const objetivo = new THREE.Vector3((u - .5) * MAPA, ty, (v - .5) * D);
+    const ri = incl * Math.PI / 180, rg = giro * Math.PI / 180;
+    camera.position.set(objetivo.x + dist * Math.cos(ri) * Math.sin(rg), objetivo.y + dist * Math.sin(ri), objetivo.z + dist * Math.cos(ri) * Math.cos(rg));
+    camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(objetivo);
+    return;
+  }
   let i = 0;
   while (i < k.length - 2 && t > k[i + 1].t) i++;
   const a = k[i], b = k[Math.min(i + 1, k.length - 1)];
@@ -604,7 +755,7 @@ function camaraEn(t) {
   const u = L(a.u, b.u), v = L(a.v, b.v), dist = L(a.dist, b.dist), incl = L(a.incl, b.incl), giro = L(a.giro || 0, b.giro || 0);
   const fov = L(a.fov || 35, b.fov || 35);
   // sin `y` explícita la cámara mira al TERRENO (con relieve alto, mirar a y=0 la deja apuntando bajo el suelo)
-  const ty = (a.y === undefined && b.y === undefined) ? suelo(u, v) : L(a.y || 0, b.y || 0);
+  const ty = (a.y === undefined && b.y === undefined) ? L(sueloSuave(a), sueloSuave(b)) : L(a.y ?? sueloSuave(a), b.y ?? sueloSuave(b));
   const objetivo = new THREE.Vector3((u - .5) * MAPA, ty, (v - .5) * D);
   const ri = incl * Math.PI / 180, rg = giro * Math.PI / 180;
   camera.position.set(objetivo.x + dist * Math.cos(ri) * Math.sin(rg), objetivo.y + dist * Math.sin(ri), objetivo.z + dist * Math.cos(ri) * Math.cos(rg));
@@ -674,6 +825,8 @@ window.anclas = () => ultimasAnclas;
       else if (c.tipo === 'luz') capaLuz(c);
       else if (c.tipo === 'region') capaRegion(c);
       else if (c.tipo === 'bandera') capaBandera(c);
+      else if (c.tipo === 'polvo') capaPolvo(c);
+      else if (c.tipo === 'flecha') capaFlecha(c);
     }
     for (const [id, [u, v, dy]] of Object.entries(E.anclas || {})) anclasDef[id] = () => P(u, v, dy || 0);
     for (const [id, xyz] of Object.entries(E.anclasXYZ || {})) anclasDef[id] = () => new THREE.Vector3(...xyz);

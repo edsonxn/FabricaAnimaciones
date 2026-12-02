@@ -1,14 +1,33 @@
 {
- "de": 0,
- "a": 10,
  "fondo": "#0d0a08",
  "sol": [
   30,
   60,
   90
  ],
- "luz": 0.8,
- "noche": 0.25,
+ "luz": 0.9,
+ "noche": 0.2,
+ "anclasXYZ": {
+  "orcos": [
+   -13,
+   15,
+   -7
+  ],
+  "dragones": [
+   -1,
+   44,
+   -7
+  ],
+  "cima": [
+   10,
+   61,
+   0
+  ]
+ },
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 7.6,
  "capas": [
   {
    "tipo": "corte",
@@ -199,100 +218,140 @@
    "dist": 70,
    "intensidad": [
     [
-     0,
+     0.0,
      0
     ],
     [
-     3.4,
+     3.0,
      0
     ],
     [
-     5.6,
-     260
+     5.0,
+     80
     ],
     [
-     10,
-     320
+     7.6,
+     100
     ]
    ],
    "halo": "rgba(190,140,255,1)",
-   "haloTam": 34,
-   "haloMax": 300
+   "haloTam": 28,
+   "haloMax": 140
+  },
+  {
+   "tipo": "luz",
+   "color": "#ffb060",
+   "xyz": [
+    -10,
+    12,
+    2
+   ],
+   "dist": 60,
+   "intensidad": 170
+  },
+  {
+   "tipo": "luz",
+   "color": "#ffe2c0",
+   "xyz": [
+    0,
+    40,
+    6
+   ],
+   "dist": 40,
+   "intensidad": [
+    [
+     0.0,
+     0
+    ],
+    [
+     3.0,
+     0
+    ],
+    [
+     4.0,
+     130
+    ]
+   ]
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
    "xyz": [
     -31,
     4,
     -7
    ],
    "suelo": 4,
-   "alto": 6.2,
+   "alto": 8.5,
    "anim": "Ready1H",
-   "giro": 90,
-   "silueta": "#140806",
-   "mancha": false
+   "giro": 0,
+   "mancha": false,
+   "t0": 0.0,
+   "entra": "sube"
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
    "xyz": [
     -22,
     4,
     -7
    ],
    "suelo": 4,
-   "alto": 6.2,
+   "alto": 8.5,
    "anim": "Stand",
-   "giro": 90,
-   "silueta": "#140806",
-   "mancha": false
+   "giro": 0,
+   "mancha": false,
+   "t0": 0.12,
+   "entra": "sube"
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/gath.glb",
    "xyz": [
     -13,
     4,
     -7
    ],
    "suelo": 4,
-   "alto": 6.2,
-   "anim": "Ready1H",
-   "giro": 90,
-   "silueta": "#140806",
-   "mancha": false
+   "alto": 8.5,
+   "anim": "EmoteRoar",
+   "giro": 0,
+   "mancha": false,
+   "t0": 0.24,
+   "entra": "sube"
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
    "xyz": [
     -4,
     4,
     -7
    ],
    "suelo": 4,
-   "alto": 6.2,
+   "alto": 8.5,
    "anim": "Stand",
-   "giro": -90,
-   "silueta": "#140806",
-   "mancha": false
+   "giro": 180,
+   "mancha": false,
+   "t0": 0.36,
+   "entra": "sube"
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
    "xyz": [
     5,
     4,
     -7
    ],
    "suelo": 4,
-   "alto": 6.2,
+   "alto": 8.5,
    "anim": "Ready1H",
-   "giro": -90,
-   "silueta": "#140806",
-   "mancha": false
+   "giro": 180,
+   "mancha": false,
+   "t0": 0.48,
+   "entra": "sube"
   },
   {
    "tipo": "modelo",
@@ -303,18 +362,16 @@
     -7
    ],
    "suelo": 30,
-   "alto": 4.2,
+   "alto": 4.4,
    "anim": "Stand",
-   "giro": 60,
-   "t0": 3.6,
+   "giro": -30,
+   "t0": 3.0,
    "entra": "escala",
    "vuela": [
     0.55,
     2.0
    ],
    "fase": 0.0,
-   "brillo": "#7a3cff",
-   "brilloK": 0.35,
    "ancla": "dragon0"
   },
   {
@@ -326,18 +383,16 @@
     -6.5
    ],
    "suelo": 30,
-   "alto": 4.2,
+   "alto": 4.4,
    "anim": "Stand",
-   "giro": -50,
-   "t0": 3.9,
+   "giro": -140,
+   "t0": 3.3,
    "entra": "escala",
    "vuela": [
     0.55,
     2.0
    ],
    "fase": 1.7,
-   "brillo": "#7a3cff",
-   "brilloK": 0.35,
    "ancla": "dragon1"
   },
   {
@@ -345,45 +400,26 @@
    "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
    "xyz": [
     -1,
-    36.8,
+    37.2,
     -9.5
    ],
    "suelo": 30,
-   "alto": 4.2,
+   "alto": 4.4,
    "anim": "Stand",
-   "giro": 10,
-   "t0": 4.2,
+   "giro": -80,
+   "t0": 3.6,
    "entra": "escala",
    "vuela": [
     0.55,
     2.0
    ],
    "fase": 3.4,
-   "brillo": "#7a3cff",
-   "brilloK": 0.35,
    "ancla": "dragon2"
   }
  ],
- "anclasXYZ": {
-  "orcos": [
-   -13,
-   15,
-   -7
-  ],
-  "dragones": [
-   -1,
-   44,
-   -7
-  ],
-  "cima": [
-   10,
-   61,
-   0
-  ]
- },
  "camara": [
   {
-   "t": 0,
+   "t": 0.0,
    "u": 0.47,
    "v": 0.5,
    "y": 24,
@@ -392,33 +428,31 @@
    "giro": 0
   },
   {
-   "t": 3.2,
+   "t": 2.8,
    "u": 0.43,
    "v": 0.5,
-   "y": 12,
-   "dist": 58,
+   "y": 11,
+   "dist": 40,
    "incl": 3,
-   "giro": 0
+   "giro": -4
   },
   {
-   "t": 6.4,
+   "t": 5.2,
    "u": 0.5,
    "v": 0.5,
-   "y": 34,
-   "dist": 46,
+   "y": 36,
+   "dist": 34,
    "incl": 2,
-   "giro": 0
+   "giro": 3
   },
   {
-   "t": 10,
+   "t": 7.6,
    "u": 0.5,
    "v": 0.5,
    "y": 30,
-   "dist": 56,
+   "dist": 54,
    "incl": 3,
    "giro": 0
   }
- ],
- "ancho": 1920,
- "alto": 1080
+ ]
 }

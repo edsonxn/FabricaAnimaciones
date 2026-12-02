@@ -78,7 +78,14 @@ def pegar(img, capa, x, y, alfa=1.0, escala=1.0, centro=False):
     if alfa < 1:
         a = capa.getchannel("A").point(lambda v: int(v * alfa))
         capa = capa.copy(); capa.putalpha(a)
-    img.alpha_composite(capa, (int(x), int(y)))
+    x, y = int(x), int(y)
+    if -x >= capa.width or -y >= capa.height:
+        return
+    if x < 0 or y < 0:                                   # se sale por arriba o la izquierda: recortar
+        capa = capa.crop((max(0, -x), max(0, -y), capa.width, capa.height)); x, y = max(0, x), max(0, y)
+    if capa.width < 1 or capa.height < 1 or x >= img.width or y >= img.height:
+        return
+    img.alpha_composite(capa, (x, y))
 
 
 def sombra(capa, r=10, op=.55, dx=0, dy=6):
@@ -153,7 +160,7 @@ def placa(w, h, borde=ORO, fondo=CAFE, op=232, radio=6, grosor=2):
 
 
 # ------------------------------------------------------------------ piezas fijas de la pantalla
-def insignia(img, t, texto="CLÁSICO · WOW: FOREVER", dur=1e9):
+def insignia(img, t, texto="HOY · WOW: FOREVER", dur=1e9):
     """arriba-izquierda: «• HOY WOW: FOREVER» → píldora café con punto rojo que late."""
     a = env(t, dur, .5, .4)
     if a <= 0:
@@ -524,6 +531,351 @@ def tablero(img, t, titulo, cartas, dur=6.0):
         pegar(img, s, cx, cy + (1 - k) * 60, a * clamp((t - te) / .2), .85 + .15 * k, centro=True)
         if sel and t >= ts:
             sello(img, t - ts, (cx, cy - 40), sel, dur=99, tam=.72, giro=-16)
+
+
+# ------------------------------------------------------------------ interfaz del juego, segunda tanda (2-dic-2026, v2 de la prueba)
+def _palabras(f, texto, ancho):
+    """reparte el texto en renglones: [(palabra, x, renglón)], para escribir y resaltar palabra por palabra."""
+    out, x, r, esp = [], 0, 0, texto_ancho(f, "a a") - texto_ancho(f, "aa")
+    for p in texto.split():
+        w = texto_ancho(f, p)
+        if x and x + w > ancho:
+            x, r = 0, r + 1
+        out.append((p, x, r)); x += w + esp
+    return out, r + 1
+
+
+def _resaltados(pals, frases):
+    """[(índices de palabras, t0)] de cada frase a resaltar (comparación sin signos ni mayúsculas)."""
+    import re
+    lim = lambda s: re.sub(r"[^\wáéíóúñü]", "", s.lower())
+    seq = [lim(p) for p, _, _ in pals]
+    res = []
+    for fr, t0 in frases:
+        obj = [lim(x) for x in fr.split() if lim(x)]
+        for i in range(len(seq) - len(obj) + 1):
+            if seq[i:i + len(obj)] == obj:
+                res.append((list(range(i, i + len(obj))), t0)); break
+    return res
+
+
+def _retrato_circulo(ret, d, anillo=ORO, fondo=(30, 22, 16)):
+    """retrato recortado en círculo con doble anillo dorado y remaches (medallón del PNJ); recorte desde ARRIBA (§R44)."""
+    m = 10
+    out = Image.new("RGBA", (d + 2 * m, d + 2 * m), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(out)
+    dr.ellipse((m - 7, m - 7, m + d + 7, m + d + 7), fill=(24, 14, 8, 255))
+    cara = Image.new("RGBA", (d, d), fondo + (255,))
+    if ret is not None:
+        r = ret.convert("RGBA")
+        esc = d / min(r.width, r.height)
+        r = r.resize((max(1, int(r.width * esc)), max(1, int(r.height * esc))), Image.LANCZOS)
+        cara.alpha_composite(r, ((d - r.width) // 2, 0))
+    mk = Image.new("L", (d, d), 0); ImageDraw.Draw(mk).ellipse((0, 0, d - 1, d - 1), fill=255)
+    out.paste(cara, (m, m), mk)
+    dr.ellipse((m - 4, m - 4, m + d + 4, m + d + 4), outline=anillo + (255,), width=5)
+    dr.ellipse((m + 3, m + 3, m + d - 3, m + d - 3), outline=(anillo[0] // 2, anillo[1] // 2, anillo[2] // 3, 220), width=2)
+    for ang in (45, 135, 225, 315):
+        cx = m + d / 2 + math.cos(math.radians(ang)) * (d / 2 + 1); cy = m + d / 2 + math.sin(math.radians(ang)) * (d / 2 + 1)
+        dr.ellipse((cx - 5, cy - 5, cx + 5, cy + 5), fill=ORO_C + (255,), outline=CAFE_O + (255,))
+    return out
+
+
+def _boton(ancho, texto, pulsado=0.0, color=(128, 20, 14)):
+    """botón rojo del juego (Aceptar / Rechazar); pulsado 0..1 lo hunde y lo enciende."""
+    f = fuente("friz", 20)
+    b = Image.new("RGBA", (ancho, 46), (0, 0, 0, 0)); d = ImageDraw.Draw(b)
+    h = int(3 * pulsado)
+    col = tuple(int(c + (min(255, c * 1.5) - c) * pulsado) for c in color)
+    d.rounded_rectangle((0, h, ancho - 1, 42 + h), radius=6, fill=col + (255,), outline=(240, 196, 80, 255), width=2)
+    d.rectangle((6, 4 + h, ancho - 7, 14 + h), fill=(255, 255, 255, int(30 + 60 * pulsado)))
+    d.text(((ancho - texto_ancho(f, texto)) / 2, 9 + h), texto, font=f, fill=(255, 214, 90, 255))
+    return b
+
+
+def mision(img, t, titulo, texto, retrato=None, dur=8.0, x=1180, y=140, ancho=620, sub="", resaltar=(), boton=None,
+           objetivo=""):
+    """MARCO DE MISIÓN del juego: medallón del PNJ en la esquina, título MORPHEUS, texto FRIZ que se escribe palabra por
+    palabra, marcador amarillo que barre las frases clave en su momento (resaltar=[(frase, t)]), «Objetivos» y botones
+    Aceptar / Rechazar; boton=("Aceptar"|"Rechazar", t) lo pulsa."""
+    a = env(t, dur, .35, .35)
+    if a <= 0:
+        return
+    fN, fT, fS = fuente("morpheus", 42), fuente("friz", 24), fuente("friz", 19)
+    pals, nren = _palabras(fT, texto, ancho - 84)
+    alto_obj = 84 if objetivo else 0
+    h = 140 + nren * 34 + alto_obj + 20
+    p = pergamino(ancho, h, 5)
+    d = ImageDraw.Draw(p)
+    d.text((150, 30), titulo, font=fN, fill=TINTA + (255,))
+    if sub:
+        d.text((152, 80), sub, font=fS, fill=(118, 74, 34, 255))
+    d.line((40, 116, ancho - 40, 116), fill=(120, 80, 40, 190), width=2)
+    vis = len(pals) * clamp((t - .35) / max(.8, len(pals) * .06))
+    marc = Image.new("RGBA", p.size, (0, 0, 0, 0)); dm = ImageDraw.Draw(marc)
+    for idx, t0 in _resaltados(pals, resaltar):
+        hasta = clamp((t - t0) / (.1 * len(idx) + .2)) * len(idx)
+        for j, i in enumerate(idx):
+            parte = clamp(hasta - j)
+            if parte <= 0:
+                break
+            w_, x_, r_ = texto_ancho(fT, pals[i][0]), pals[i][1], pals[i][2]
+            x0, y0 = 42 + x_ - 4, 130 + r_ * 34 + 1
+            dm.rounded_rectangle((x0, y0, x0 + (w_ + 12) * parte, y0 + 30), radius=4, fill=(255, 212, 50, 150))
+    p.alpha_composite(marc)
+    for i, (w_, x_, r_) in enumerate(pals):
+        if i >= vis:
+            break
+        d.text((42 + x_, 130 + r_ * 34), w_, font=fT, fill=(30, 18, 8, 255))
+    if objetivo:
+        yy = 138 + nren * 34
+        d.text((42, yy + 4), "Objetivos", font=fuente("morpheus", 30), fill=TINTA + (255,))
+        d.text((44, yy + 44), objetivo, font=fS, fill=(40, 26, 12, 255))
+    marco = Image.new("RGBA", (ancho + 16, h + 16 + 62), (0, 0, 0, 0))
+    dmar = ImageDraw.Draw(marco)
+    dmar.rounded_rectangle((0, 0, ancho + 15, h + 15), radius=10, fill=(52, 34, 18, 255), outline=ORO + (255,), width=3)
+    marco.alpha_composite(p, (8, 8))
+    dmar.rounded_rectangle((0, h + 4, ancho + 15, h + 16 + 60), radius=6, fill=(34, 22, 12, 255), outline=ORO + (255,), width=2)
+    for i, b in enumerate(["Aceptar", "Rechazar"]):
+        pul = suave((t - boton[1]) / .15) if boton and boton[0] == b and t >= boton[1] else 0
+        bx = 26 if i == 0 else ancho - 26 - 170
+        marco.alpha_composite(_boton(170, b, pul), (bx, h + 18))
+    lienzo = Image.new("RGBA", (marco.width + 40, marco.height + 40), (0, 0, 0, 0))
+    lienzo.alpha_composite(marco, (40, 40))
+    lienzo.alpha_composite(_retrato_circulo(retrato, 124), (0, 0))
+    s, m = sombra(lienzo, 12, .6)
+    k = rebote(t / .4)
+    pegar(img, s, x - 40 - m, y - 40 - m + (1 - k) * 50, a)
+
+
+def carta(img, t, icono, nombre, texto, x=1160, y=560, dur=6.0, resaltar=(), tipo="Objeto de misión",
+          inicia="Esto inicia una misión", calidad=(255, 255, 255)):
+    """CARTA como objeto del juego: ranura con el ícono + tooltip azul noche: nombre, «Objeto de misión», «Esto inicia
+    una misión» en amarillo y el texto entre comillas con las frases clave que se encienden (resaltar=[(frase, t)])."""
+    a = env(t, dur, .3, .35)
+    if a <= 0:
+        return
+    fN, fL, fQ = fuente("friz", 27), fuente("friz", 21), fuente("friz", 22)
+    ancho = 500
+    pals, nren = _palabras(fQ, "«" + texto + "»", ancho - 40)
+    alto = 124 + nren * 30 + 16
+    tip = Image.new("RGBA", (ancho, alto), (0, 0, 0, 0))
+    d = ImageDraw.Draw(tip)
+    d.rounded_rectangle((0, 0, ancho - 1, alto - 1), radius=7, fill=(8, 10, 28, 240), outline=(176, 176, 188, 255), width=2)
+    d.text((18, 12), nombre, font=fN, fill=calidad + (255,))
+    d.text((18, 50), tipo, font=fL, fill=(255, 255, 255, 255))
+    d.text((18, 80), inicia, font=fL, fill=AMARILLO + (255,))
+    brillo = {}
+    for idx, t0 in _resaltados(pals, resaltar):
+        for j, i in enumerate(idx):
+            brillo[i] = clamp((t - t0 - j * .08) / .25)
+    for i, (w_, x_, r_) in enumerate(pals):
+        k = brillo.get(i, 0)
+        if k > 0:
+            d.rounded_rectangle((18 + x_ - 3, 117 + r_ * 30, 18 + x_ + texto_ancho(fQ, w_) + 3, 117 + r_ * 30 + 28), radius=3,
+                                fill=(255, 190, 40, int(80 * k)))
+        col = (255, int(209 + 46 * k), int(230 * k))
+        d.text((18 + x_, 118 + r_ * 30), w_, font=fQ, fill=col + (255,))
+    ranura = Image.new("RGBA", (96, 96), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(ranura)
+    dr.rounded_rectangle((0, 0, 95, 95), radius=8, fill=(20, 16, 12, 255), outline=(120, 110, 90, 255), width=3)
+    if icono is not None:
+        ranura.alpha_composite(icono.convert("RGBA").resize((80, 80), Image.LANCZOS), (8, 8))
+    k = rebote(t / .35)
+    s, m = sombra(ranura, 6, .6)
+    pegar(img, s, x + 48, y + 48, a, .7 + .3 * k, centro=True)
+    kk = suave((t - .22) / .3)
+    if kk > 0:
+        s2, m2 = sombra(tip, 8, .6)
+        pegar(img, s2, x + 112 - m2, y - 10 - m2 + (1 - kk) * 14, a * kk)
+
+
+def vuela(img, t, a_xy, b_xy, icono, dur=1.4, curva=-.3, tam=86):
+    """un ícono (la carta) vuela de A a B en arco con estela de chispas y al llegar da un golpecito y se va."""
+    if a_xy is None or b_xy is None or t < 0 or t > dur + .5:
+        return
+    (x0, y0), (x1, y1) = a_xy, b_xy
+    mx, my = (x0 + x1) / 2 - (y1 - y0) * curva, (y0 + y1) / 2 + (x1 - x0) * curva
+    bez = lambda u: ((1 - u) ** 2 * x0 + 2 * (1 - u) * u * mx + u * u * x1, (1 - u) ** 2 * y0 + 2 * (1 - u) * u * my + u * u * y1)
+    u = suave(t / dur)
+    capa = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
+    for i in range(16):
+        uu = u - i * .022
+        if uu <= 0:
+            break
+        px, py = bez(uu)
+        r = 10 * (1 - i / 16)
+        d.ellipse((px - r, py - r, px + r, py + r), fill=(255, 220, 120, int(170 * (1 - i / 16))))
+    img.alpha_composite(capa.filter(ImageFilter.GaussianBlur(2.5)))
+    px, py = bez(u)
+    golpe = 1 + .25 * math.sin(clamp((t - dur) / .3) * math.pi) if t > dur else 1
+    marco = Image.new("RGBA", (tam + 10, tam + 10), (0, 0, 0, 0))
+    ImageDraw.Draw(marco).rounded_rectangle((0, 0, tam + 9, tam + 9), radius=8, fill=(20, 16, 12, 255), outline=ORO + (255,), width=3)
+    marco.alpha_composite(icono.convert("RGBA").resize((tam, tam), Image.LANCZOS), (5, 5))
+    marco = marco.rotate(math.sin(t * 7) * 10 * (1 - u), expand=True, resample=Image.BICUBIC)
+    al = 1 - clamp((t - dur - .25) / .25)
+    s, m = sombra(marco, 6, .6)
+    pegar(img, s, px, py, al, golpe * (.8 + .2 * math.sin(u * math.pi)), centro=True)
+
+
+def medallon(img, t, xy, retrato, nombre, sub="", dur=4.0, lado="arriba", color=ORO, linea=60, d=124):
+    """MEDALLÓN de PNJ anclado al 3D: retrato redondo (se ve la CARA) con anillo y placa de nombre debajo."""
+    a = env(t, dur, .3, .3)
+    if a <= 0 or xy is None:
+        return
+    med = _retrato_circulo(retrato, d, anillo=color)
+    fN, fS = fuente("morpheus", 34), fuente("friz", 19)
+    pw = max(texto_ancho(fN, nombre), texto_ancho(fS, sub) if sub else 0) + 44
+    ph = 76 if sub else 52
+    pl = placa(pw, ph, borde=color, op=236)
+    dp = ImageDraw.Draw(pl)
+    dp.text(((pw - texto_ancho(fN, nombre)) / 2, 4), nombre, font=fN, fill=(252, 236, 200, 255))
+    if sub:
+        dp.text(((pw - texto_ancho(fS, sub)) / 2, 46), sub, font=fS, fill=(214, 196, 160, 255))
+    W_ = max(med.width, pw)
+    pieza = Image.new("RGBA", (W_, med.height + ph - 14), (0, 0, 0, 0))
+    pieza.alpha_composite(pl, ((W_ - pw) // 2, med.height - 14))
+    pieza.alpha_composite(med, ((W_ - med.width) // 2, 0))
+    x, y = xy
+    largo = linea * suave(t / .3)
+    capa = Image.new("RGBA", img.size, (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
+    y0 = y - largo if lado == "arriba" else y + largo
+    dc.line((x, y, x, y0), fill=color + (int(230 * a),), width=2)
+    dc.ellipse((x - 6, y - 6, x + 6, y + 6), fill=color + (int(255 * a),), outline=CAFE_O + (int(255 * a),), width=2)
+    img.alpha_composite(capa)
+    k = rebote(t / .4)
+    s, m = sombra(pieza, 8, .6)
+    cy = y0 - pieza.height / 2 if lado == "arriba" else y0 + pieza.height / 2
+    pegar(img, s, x, cy, a, .55 + .45 * k, centro=True)
+
+
+def tarjeta_capitulo(img, t, numero, titulo, sub="", dur=4.0, x=48, y=None):
+    """TARJETA DE CAPÍTULO de pergamino abajo-izquierda: «CAPÍTULO I» en lacre, título MORPHEUS y sello de cera;
+    se desenrolla de arriba abajo y queda apenas ladeada."""
+    a = env(t, dur, .45, .45)
+    if a <= 0:
+        return
+    f1, f2, f3 = fuente("cinzel", 22, "Black"), fuente("morpheus", 58), fuente("friz", 21)
+    w = max(texto_ancho(f2, titulo), texto_ancho(f3, sub) if sub else 0) + 120
+    h = 170 if sub else 138
+    p = pergamino(w, h, 9)
+    d = ImageDraw.Draw(p)
+    lab = f"CAPÍTULO {numero}"
+    d.text((76, 18), lab, font=f1, fill=LACRE + (255,))
+    d.line((76, 50, 76 + texto_ancho(f1, lab), 50), fill=LACRE + (170,), width=2)
+    d.text((74, 54), titulo, font=f2, fill=TINTA + (255,))
+    if sub:
+        d.text((78, 126), sub, font=f3, fill=(100, 64, 30, 255))
+    cx, cy = 38, 42
+    for kk in range(12):
+        ang = kk / 12 * 6.283
+        d.ellipse((cx + math.cos(ang) * 17 - 7, cy + math.sin(ang) * 17 - 7, cx + math.cos(ang) * 17 + 7, cy + math.sin(ang) * 17 + 7),
+                  fill=LACRE + (255,))
+    d.ellipse((cx - 19, cy - 19, cx + 19, cy + 19), fill=LACRE + (255,))
+    d.ellipse((cx - 13, cy - 13, cx + 13, cy + 13), outline=(110, 16, 12, 255), width=2)
+    fr = fuente("cinzel", 16, "Black")
+    d.text((cx - texto_ancho(fr, str(numero)) / 2, cy - 11), str(numero), font=fr, fill=(255, 225, 200, 255))
+    k = suave(t / .5)
+    p = p.crop((0, 0, w, max(2, int(h * k))))
+    p = p.rotate(-1.4, expand=True, resample=Image.BICUBIC)
+    s, m = sombra(p, 9, .55)
+    y = H - h - 70 if y is None else y
+    pegar(img, s, x - m, y - m + (1 - k) * 24, a)
+
+
+ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"]
+
+
+def rastreador_capitulos(img, t, nombres, activo, t_cambio=0.0, dur=1e9, x=None, y=34):
+    """RASTREADOR DE CAPÍTULOS con guiones (arriba-derecha): una raya por capítulo; la activa se alarga en oro con su
+    nombre debajo, las hechas en oro apagado, las que faltan en gris. t_cambio = cuándo pasó al capítulo «activo»."""
+    a = env(t, dur, .4, .4)
+    if a <= 0:
+        return
+    n = len(nombres)
+    corto, largo, sep = 34, 120, 12
+    f = fuente("cinzel", 19, "Bold")
+    k = suave((t - t_cambio) / .5) if t_cambio else 1.0
+    anchos = []
+    for i in range(n):
+        if i + 1 == activo:
+            anchos.append(corto + (largo - corto) * k)
+        elif i + 2 == activo and t_cambio:
+            anchos.append(corto + (largo - corto) * (1 - k))
+        else:
+            anchos.append(corto)
+    total = sum(anchos) + sep * (n - 1)
+    if x is None:                                   # que quepa el nombre más largo debajo de su raya
+        x = W - 44 - max(corto * (n - 1) + largo + sep * (n - 1),
+                         max(sum([corto] * i) + sep * i + texto_ancho(f, f"{ROMANOS[i]} · {nombres[i]}") for i in range(n)))
+    capa = Image.new("RGBA", (int(corto * (n - 1) + largo + sep * n) + 260, 70), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    xx = 20
+    for i in range(n):
+        col = (170, 136, 66, 255) if i + 1 < activo else ORO_C + (255,) if i + 1 == activo else (130, 124, 116, 200)
+        d.rounded_rectangle((xx + 2, 14, xx + anchos[i] + 2, 22), radius=4, fill=(0, 0, 0, 120))
+        d.rounded_rectangle((xx, 12, xx + anchos[i], 20), radius=4, fill=col)
+        if i + 1 == activo:
+            s = f"{ROMANOS[i]} · {nombres[i]}"
+            d.text((xx + 2, 32), s, font=f, fill=(0, 0, 0, int(200 * k)))
+            d.text((xx, 30), s, font=f, fill=ORO_C + (int(255 * k),))
+        xx += anchos[i] + sep
+    pegar(img, capa, x - 20, y, a)
+
+
+def rotulo_zona(img, t, xy, titulo, etiqueta, dur=4.0, color=ORO, color_etiqueta=(168, 28, 22), t_etiqueta=.5,
+                lado="arriba", linea=70):
+    """RÓTULO DE ZONA con etiqueta roja («NO AYUDARÁ») que se estampa medio segundo después."""
+    rotulo(img, t, xy, titulo, "", dur=dur, lado=lado, color=color, linea=linea)
+    a = env(t - t_etiqueta, dur - t_etiqueta, .15, .3)
+    if a <= 0 or xy is None:
+        return
+    f = fuente("cinzel", 21, "Black")
+    tw, th = texto_ancho(f, etiqueta) + 34, 38
+    p = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    dp = ImageDraw.Draw(p)
+    dp.rounded_rectangle((0, 0, tw - 1, th - 1), radius=5, fill=color_etiqueta + (245,), outline=(255, 200, 160, 255), width=2)
+    dp.text((17, 5), etiqueta, font=f, fill=(255, 240, 225, 255))
+    p = p.rotate(-3, expand=True, resample=Image.BICUBIC)
+    x, y = xy
+    yy = y - linea + 16 if lado == "arriba" else y + linea + 70
+    k = clamp((t - t_etiqueta) / .16)
+    s, m = sombra(p, 5, .6)
+    pegar(img, s, x, yy, a, 1.8 - .8 * k ** 2, centro=True)
+
+
+def cartel_busca(img, t, xy, retrato, nombre, recompensa="", dur=5.0, ancho=300):
+    """cartel de «SE BUSCA» clavado junto a un punto: entra columpiándose desde el clavo y se queda quieto; retrato sepia."""
+    a = env(t, dur, .3, .4)
+    if a <= 0 or xy is None:
+        return
+    fT, fN, fR = fuente("morpheus", 56), fuente("cinzel", 26, "Black"), fuente("friz", 19)
+    h = int(ancho * 1.42)
+    p = pergamino(ancho, h, 13, oscuro=.05)
+    d = ImageDraw.Draw(p)
+    d.text(((ancho - texto_ancho(fT, "SE BUSCA")) / 2, 22), "SE BUSCA", font=fT, fill=(70, 22, 10, 255))
+    rx0, ry0, rx1, ry1 = 34, 94, ancho - 34, 94 + int((ancho - 68) * .9)
+    d.rectangle((rx0, ry0, rx1, ry1), fill=(40, 30, 24, 255), outline=(90, 60, 30, 255), width=3)
+    if retrato is not None:
+        r = retrato.convert("RGBA")
+        esc = (rx1 - rx0 - 8) / r.width
+        r = r.resize((int(r.width * esc), int(r.height * esc)), Image.LANCZOS).crop((0, 0, rx1 - rx0 - 8, ry1 - ry0 - 8))
+        g = np.asarray(r.convert("L")).astype(np.float32)[..., None] * np.array([1.0, .86, .66])
+        sep = Image.fromarray(g.clip(0, 255).astype(np.uint8)).convert("RGBA")
+        sep.putalpha(r.getchannel("A"))
+        fondo = Image.new("RGBA", sep.size, (52, 40, 30, 255)); fondo.alpha_composite(sep)
+        p.alpha_composite(fondo, (rx0 + 4, ry0 + 4))
+    for i, l in enumerate(partir(fN, nombre.upper(), ancho - 40)):
+        d.text(((ancho - texto_ancho(fN, l)) / 2, ry1 + 12 + i * 30), l, font=fN, fill=(40, 22, 8, 255))
+    if recompensa:
+        d.text(((ancho - texto_ancho(fR, recompensa)) / 2, h - 46), recompensa, font=fR, fill=(110, 40, 18, 255))
+    d.ellipse((ancho / 2 - 9, 4, ancho / 2 + 9, 22), fill=(120, 110, 100, 255), outline=(40, 30, 20, 255), width=2)
+    ang = 14 * math.exp(-t * 2.6) * math.cos(t * 9)
+    p = p.rotate(ang, expand=True, resample=Image.BICUBIC, center=(ancho / 2, 12))
+    s, m = sombra(p, 9, .6)
+    x, y = xy
+    k = suave(t / .3)
+    pegar(img, s, x - s.width / 2, y - s.height - 20 - (1 - k) * 60, a)
 
 
 # ------------------------------------------------------------------ acabado de cámara

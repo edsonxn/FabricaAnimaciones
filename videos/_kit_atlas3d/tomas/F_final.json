@@ -1,12 +1,21 @@
 {
- "de": 0,
- "a": 14,
  "sol": [
   -50,
   60,
   20
  ],
- "noche": 0.72,
+ "noche": 0.55,
+ "anclas": {
+  "lago": [
+   0.26,
+   0.445,
+   4.4
+  ]
+ },
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 12.2,
  "capas": [
   {
    "tipo": "mapa",
@@ -149,7 +158,7 @@
      0.47
     ]
    ],
-   "t0": 0,
+   "t0": 0.0,
    "dur": 0.1,
    "tam": 0.9
   },
@@ -183,6 +192,7 @@
    ],
    "color": "#c3271c",
    "borde": "#ff8a5c",
+   "opMax": 0.2,
    "ancla": "petravista"
   },
   {
@@ -215,123 +225,320 @@
    ],
    "color": "#8a4cff",
    "borde": "#d8b8ff",
-   "opMax": 0.4,
+   "opMax": 0.15,
    "ancla": "pielsombra"
   },
   {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/big_keep/big_keep.glb",
+   "u": 0.715,
+   "v": 0.515,
+   "ancho": 4.6,
+   "giro": -20,
+   "mancha": false,
+   "hunde": 0.2,
+   "tono": "#9a8c78"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_magetower/redridge_magetower.glb",
+   "u": 0.795,
+   "v": 0.478,
+   "ancho": 2.6,
+   "giro": 30,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
    "tipo": "bandera",
-   "u": 0.668,
-   "v": 0.528,
-   "alto": 3.4,
-   "t0": -1,
+   "u": 0.672,
+   "v": 0.512,
+   "alto": 2.6,
    "emblema": "montana",
    "giro": 30
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_townhall/redridge_townhall.glb",
+   "u": 0.245,
+   "v": 0.405,
+   "ancho": 3.4,
+   "giro": 20,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_inn/redridge_inn.glb",
+   "u": 0.268,
+   "v": 0.44,
+   "ancho": 3.0,
+   "giro": -15,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/chapel/redridgechapel.glb",
+   "u": 0.292,
+   "v": 0.418,
+   "ancho": 2.4,
+   "giro": 10,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_blacksmith/redridge_blacksmith.glb",
+   "u": 0.226,
+   "v": 0.432,
+   "ancho": 2.2,
+   "giro": 30,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_humantwostory/redridge_humantwostory.glb",
+   "u": 0.21,
+   "v": 0.455,
+   "ancho": 2.0,
+   "giro": 0,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_stable/redridge_stable.glb",
+   "u": 0.24,
+   "v": 0.458,
+   "ancho": 2.0,
+   "giro": 40,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_human_farm/redridge_human_farm.glb",
+   "u": 0.31,
+   "v": 0.445,
+   "ancho": 2.2,
+   "giro": -30,
+   "mancha": false,
+   "hunde": 0.15
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/gath.glb",
    "u": 0.56,
    "v": 0.26,
-   "alto": 1.9,
-   "anim": "Ready1H",
-   "giro": 200,
-   "silueta": "#22100c",
-   "t0": 0.6,
+   "alto": 2.1,
+   "anim": "EmoteRoar",
+   "giro": -10,
+   "t0": 0.2,
    "entra": "sube",
    "ancla": "orcos"
   },
   {
+   "tipo": "polvo",
+   "t0": 0.2,
+   "dur": 0.4,
+   "u": 0.56,
+   "v": 0.26,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 70
+  },
+  {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
+   "u": 0.585,
+   "v": 0.245,
+   "alto": 2.1,
+   "anim": "Ready1H",
+   "giro": -3,
+   "t0": 0.32,
+   "entra": "sube"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.32,
+   "dur": 0.4,
+   "u": 0.585,
+   "v": 0.245,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 71
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
+   "u": 0.61,
+   "v": 0.235,
+   "alto": 2.1,
+   "anim": "Ready1H",
+   "giro": 4,
+   "t0": 0.44,
+   "entra": "sube"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.44,
+   "dur": 0.4,
+   "u": 0.61,
+   "v": 0.235,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 72
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
+   "u": 0.575,
+   "v": 0.215,
+   "alto": 2.1,
+   "anim": "Ready1H",
+   "giro": 11,
+   "t0": 0.56,
+   "entra": "sube"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.56,
+   "dur": 0.4,
+   "u": 0.575,
+   "v": 0.215,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 73
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/grunt.glb",
    "u": 0.6,
-   "v": 0.24,
-   "alto": 1.9,
+   "v": 0.27,
+   "alto": 2.1,
    "anim": "Ready1H",
-   "giro": 207,
-   "silueta": "#22100c",
-   "t0": 0.75,
+   "giro": 18,
+   "t0": 0.68,
    "entra": "sube"
   },
   {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
-   "u": 0.64,
-   "v": 0.22,
-   "alto": 1.9,
-   "anim": "Ready1H",
-   "giro": 214,
-   "silueta": "#22100c",
-   "t0": 0.8999999999999999,
-   "entra": "sube"
+   "tipo": "polvo",
+   "t0": 0.68,
+   "dur": 0.4,
+   "u": 0.6,
+   "v": 0.27,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 74
   },
   {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
-   "u": 0.58,
-   "v": 0.2,
-   "alto": 1.9,
-   "anim": "Ready1H",
-   "giro": 221,
-   "silueta": "#22100c",
-   "t0": 1.0499999999999998,
-   "entra": "sube"
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/character/orc/male/orcmale_hd.glb",
-   "u": 0.62,
-   "v": 0.3,
-   "alto": 1.9,
-   "anim": "Ready1H",
-   "giro": 228,
-   "silueta": "#22100c",
-   "t0": 1.2,
-   "entra": "sube"
-  },
-  {
-   "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_redridgegnollwhelpskin.glb",
-   "u": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_shadowhidegnollwhelpskin.glb",
+   "u": 0.13,
    "v": 0.695,
-   "alto": 2.0,
+   "alto": 1.7,
    "anim": "Stand",
-   "giro": 90,
+   "giro": -30,
    "t0": 1.6,
    "entra": "sube"
   },
   {
+   "tipo": "polvo",
+   "t0": 1.6,
+   "dur": 0.4,
+   "u": 0.13,
+   "v": 0.695,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 80
+  },
+  {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_redridgegnollwhelpskin.glb",
-   "u": 0.18,
-   "v": 0.71,
-   "alto": 2.0,
+   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_shadowhidegnollwhelpskin.glb",
+   "u": 0.165,
+   "v": 0.705,
+   "alto": 1.7,
    "anim": "Attack1H",
-   "giro": 110,
-   "t0": 1.8,
+   "giro": -10,
+   "t0": 1.75,
    "entra": "sube",
    "ancla": "gnolls"
   },
   {
+   "tipo": "polvo",
+   "t0": 1.75,
+   "dur": 0.4,
+   "u": 0.165,
+   "v": 0.705,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 81
+  },
+  {
    "tipo": "modelo",
-   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_redridgegnollwhelpskin.glb",
-   "u": 0.22,
+   "gltf": "/videos/_kit_atlas3d/wx/creature/gnoll/gnoll_shadowhidegnollwhelpskin.glb",
+   "u": 0.2,
    "v": 0.7,
-   "alto": 2.0,
+   "alto": 1.7,
    "anim": "Stand",
-   "giro": 130,
-   "t0": 2.0,
+   "giro": 10,
+   "t0": 1.9,
    "entra": "sube"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.9,
+   "dur": 0.4,
+   "u": 0.2,
+   "v": 0.7,
+   "radio": 0.006,
+   "n": 12,
+   "trozos": 0,
+   "tam": 0.8,
+   "vel": 0.6,
+   "sube": 0.5,
+   "semilla": 82
   },
   {
    "tipo": "modelo",
    "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
    "u": 0.3,
    "v": 0.4,
-   "dy": 9,
-   "alto": 3.2,
-   "anim": "Stand",
-   "giro": 200,
-   "t0": 2.8,
+   "dy": 8,
+   "alto": 3.8,
+   "anim": "Fly",
+   "giro": 150,
+   "t0": 3.0,
    "entra": "escala",
    "vuela": [
     0.7,
@@ -339,8 +546,6 @@
    ],
    "fase": 0,
    "mancha": false,
-   "brillo": "#7a3cff",
-   "brilloK": 0.3,
    "ancla": "dragones"
   },
   {
@@ -348,75 +553,124 @@
    "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
    "u": 0.36,
    "v": 0.36,
-   "dy": 10,
-   "alto": 3.2,
-   "anim": "Stand",
-   "giro": 240,
-   "t0": 3.0999999999999996,
+   "dy": 9,
+   "alto": 3.8,
+   "anim": "Fly",
+   "giro": 190,
+   "t0": 3.25,
    "entra": "escala",
    "vuela": [
     0.7,
     1.8
    ],
    "fase": 1,
-   "mancha": false,
-   "brillo": "#7a3cff",
-   "brilloK": 0.3
+   "mancha": false
   },
   {
    "tipo": "modelo",
    "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
    "u": 0.25,
    "v": 0.37,
-   "dy": 11,
-   "alto": 3.2,
-   "anim": "Stand",
-   "giro": 280,
-   "t0": 3.4,
+   "dy": 10,
+   "alto": 3.8,
+   "anim": "Fly",
+   "giro": 230,
+   "t0": 3.5,
    "entra": "escala",
    "vuela": [
     0.7,
     1.8
    ],
    "fase": 2,
-   "mancha": false,
-   "brillo": "#7a3cff",
-   "brilloK": 0.3
+   "mancha": false
   }
  ],
- "anclas": {
-  "lago": [
-   0.27,
-   0.44,
-   1.2
-  ]
- },
  "camara": [
   {
-   "t": 0,
-   "u": 0.4,
-   "v": 0.5,
-   "dist": 50,
-   "incl": 44,
-   "giro": 28
+   "t": 0.0,
+   "u": 0.585,
+   "v": 0.245,
+   "y": 4.8,
+   "dist": 11,
+   "incl": 30,
+   "giro": 8
   },
   {
-   "t": 7,
-   "u": 0.42,
-   "v": 0.5,
-   "dist": 66,
-   "incl": 50,
-   "giro": 12
+   "t": 1.2,
+   "u": 0.585,
+   "v": 0.247,
+   "y": 4.8,
+   "dist": 10,
+   "incl": 28,
+   "giro": 16
   },
   {
-   "t": 14,
-   "u": 0.44,
+   "t": 1.5,
+   "u": 0.38,
    "v": 0.48,
-   "dist": 72,
-   "incl": 56,
+   "dist": 36,
+   "incl": 40,
    "giro": 0
+  },
+  {
+   "t": 2.0,
+   "u": 0.167,
+   "v": 0.7,
+   "y": 5.0,
+   "dist": 10,
+   "incl": 28,
+   "giro": -14
+  },
+  {
+   "t": 2.7,
+   "u": 0.167,
+   "v": 0.7,
+   "y": 5.0,
+   "dist": 9.5,
+   "incl": 27,
+   "giro": -6
+  },
+  {
+   "t": 3.5,
+   "u": 0.3,
+   "v": 0.385,
+   "y": 12.5,
+   "dist": 19,
+   "incl": 34,
+   "giro": -20
+  },
+  {
+   "t": 4.6,
+   "u": 0.3,
+   "v": 0.385,
+   "y": 12.0,
+   "dist": 18,
+   "incl": 32,
+   "giro": -8
+  },
+  {
+   "t": 5.1,
+   "u": 0.3,
+   "v": 0.42,
+   "dist": 34,
+   "incl": 40,
+   "giro": -10
+  },
+  {
+   "t": 6.9,
+   "u": 0.27,
+   "v": 0.44,
+   "dist": 22,
+   "incl": 33,
+   "giro": -16
+  },
+  {
+   "t": 12.2,
+   "u": 0.258,
+   "v": 0.445,
+   "dist": 14,
+   "incl": 27,
+   "giro": -32
   }
- ],
- "ancho": 1920,
- "alto": 1080
+ ]
 }

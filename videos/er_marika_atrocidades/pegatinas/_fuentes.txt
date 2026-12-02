@@ -1,0 +1,53 @@
+marika	copia de videos/er_rykard_atrocidades/pegatinas/marika.png
+miquella	copia de videos/er_rykard_atrocidades/pegatinas/miquella.png
+messmer	copia de videos/er_rykard_atrocidades/pegatinas/messmer.png
+radagon	copia de videos/er_rykard_atrocidades/pegatinas/radagon.png
+godfrey	copia de videos/er_rykard_atrocidades/pegatinas/godfrey.png
+rykard	copia de videos/er_rykard_atrocidades/pegatinas/rykard.png
+ranni	copia de videos/er_rykard_atrocidades/pegatinas/ranni.png
+radahn	copia de videos/er_rykard_atrocidades/pegatinas/radahn.png
+malenia	copia de videos/er_rykard_atrocidades/pegatinas/malenia.png
+mohg	copia de videos/er_rykard_atrocidades/pegatinas/mohg.png
+morgott	copia de videos/er_rykard_atrocidades/pegatinas/morgott.png
+godrick	copia de videos/er_rykard_atrocidades/pegatinas/godrick.png
+melina	copia de videos/er_rykard_atrocidades/pegatinas/melina.png
+rennala	copia de videos/er_rykard_atrocidades/pegatinas/rennala.png
+maliketh	copia de videos/er_rykard_atrocidades/pegatinas/maliketh.png
+bayle	copia de videos/er_rykard_atrocidades/pegatinas/bayle.png
+parches	copia de videos/er_rykard_atrocidades/pegatinas/parches.png
+zampaheces	copia de videos/er_rykard_atrocidades/pegatinas/zampaheces.png
+gideon	copia de videos/er_rykard_atrocidades/pegatinas/gideon.png
+marika_reina	https://static.wikia.nocookie.net/eldenring/images/5/5b/Marika_the_Eternal_cutscene_art.webp/revision/latest?cb=20250801005909
+hewg	https://static.wikia.nocookie.net/eldenring/images/4/48/ER_NPC_Closeup_Hewg.png/revision/latest?cb=20230710220234
+roderika	https://static.wikia.nocookie.net/eldenring/images/9/9c/ER_NPC_Closeup_Roderika.png/revision/latest?cb=20230710220418
+iris_gracia	https://static.wikia.nocookie.net/eldenring/images/1/18/ER_Icon_Key_Item_Iris_of_Grace.png/revision/latest?cb=20240804192509
+iris_ocultacion	https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_Icon_Key_Item_Iris_of_Occultation.png/revision/latest?cb=20240804192510
+runa_marika	https://static.wikia.nocookie.net/eldenring/images/3/31/ER_Icon_Tool_Marika%27s_Rune.png/revision/latest?cb=20240624172039
+marca_cicatrizada	https://static.wikia.nocookie.net/eldenring/images/d/db/ER_Icon_Talisman_Marika%27s_Scarseal.png/revision/latest?cb=20220404060706
+marca_ulcerada	https://static.wikia.nocookie.net/eldenring/images/5/5f/ER_Icon_Talisman_Marika%27s_Soreseal.png/revision/latest?cb=20220404060708
+bendicion_marika	https://static.wikia.nocookie.net/eldenring/images/4/40/ER_Icon_Consumable_Blessing_of_Marika.png/revision/latest?cb=20240825222050
+trenza_dorada	https://static.wikia.nocookie.net/eldenring/images/4/4b/ER_Icon_Talisman_Golden_Braid.png/revision/latest?cb=20240624172031
+centinela	https://static.wikia.nocookie.net/eldenring/images/c/cf/ER_Tree_Sentinel_w_Greatshield.jpg/revision/latest?cb=20230316224132
+queelign	https://static.wikia.nocookie.net/eldenring/images/1/1d/ER_Character_Fire_Knight_Queelign_Profile.png/revision/latest?cb=20240824002721
+d_cazador	https://static.wikia.nocookie.net/eldenring/images/1/16/ER_NPC_Closeup_Darian.png/revision/latest?cb=20230710220132
+letania	https://static.wikia.nocookie.net/eldenring/images/d/d5/ER_Icon_Spell_Litany_of_Proper_Death.png/revision/latest?cb=20220410221737
+hoja_orden	https://static.wikia.nocookie.net/eldenring/images/d/d7/ER_Icon_Spell_Order%27s_Blade.png/revision/latest?cb=20220410221234
+rogier	https://static.wikia.nocookie.net/eldenring/images/a/af/ER_NPC_Closeup_Rogier.png/revision/latest?cb=20230712224511
+fia	https://static.wikia.nocookie.net/eldenring/images/6/64/ER_NPC_Fia_%28Roundtable_Hold%29_%281.1%29.png/revision/latest?cb=20230510180420
+corhyn	https://static.wikia.nocookie.net/eldenring/images/3/3d/ER_NPC_Closeup_Corhyn.png/revision/latest?cb=20230710220120
+godwyn	https://static.wikia.nocookie.net/eldenring/images/8/89/Elden_ring_godwyn.png/revision/latest?cb=20220204213400
+raiz_muerte	https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_Icon_Key_Item_deathroot.png/revision/latest?cb=20220411010548
+cornamentado	https://static.wikia.nocookie.net/eldenring/images/2/2f/Hornsent_Reliquary.png/revision/latest?cb=20240728210923
+ansbach	https://static.wikia.nocookie.net/eldenring/images/7/78/ER_NPC_Ansbach.png/revision/latest?cb=20240701161039
+asesina_cuchillo	https://static.wikia.nocookie.net/eldenring/images/3/36/ER_Black_Knife_Assassin_Leyndell.jpeg/revision/latest?cb=20230320185427
+sitio_gracia	https://static.wikia.nocookie.net/eldenring/images/2/2d/ER_site_of_grace_promo.jpg/revision/latest?cb=20220310045801
+runa_noche	https://static.wikia.nocookie.net/eldenring/images/3/31/ERN_Icon_Key_Item_Primordial_Nightlord%27s_Rune.png/revision/latest?cb=20250629183729
+midra	https://static.wikia.nocookie.net/eldenring/images/9/9c/Shadow_of_the_Erdtree_promotional_screenshot_11.jpg/revision/latest?cb=20240221190128
+quiste_principe	https://static.wikia.nocookie.net/eldenring/images/d/d0/ER_Icon_Talisman_Prince_of_Death%27s_Cyst.png/revision/latest?cb=20220406042120
+velo_imitador	https://static.wikia.nocookie.net/eldenring/images/a/af/ER_Icon_Tool_Mimic%27s_Veil.png/revision/latest?cb=20220411011134
+marika_cara	recorte (160,40,540,420) de marika.png (1-dic-2026): cabeza y brazos desde arriba; el arte del juego no enseña más cara (pelo caído)
+fia_cara	recorte (250,10,550,310) de fia.png (1-dic-2026): cabeza con velo y torso, desde arriba
+queelign_cara	recorte (0,0,445,445) de queelign.png (1-dic-2026): desde arriba, cabeza visible
+maliketh_cara	copiado de videos/er_maliketh_atrocidades/pegatinas (ver allí su fuente)
+mohg_cara	copiado de videos/er_maliketh_atrocidades/pegatinas (ver allí su fuente)
+radagon_cara	copiado de videos/er_maliketh_atrocidades/pegatinas (ver allí su fuente)

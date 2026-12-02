@@ -1,0 +1,31 @@
+Capturas 1920x1080 (un cuadro con yt-dlp -g + ffmpeg -ss; sin bajar el video), 1-dic-2026.
+archivo	video id	canal	segundo	qué se ve
+01_hewg_forja.jpg	XdYkyHQy4yI	Stratek (Hewg Dialogue Compilation)	147	Hewg rezando en su yunque, Mesa Redonda; subtítulo del juego «Your divinity, have mercy, and grant me forgiveness»
+02_hewg_oracion.jpg	IOUg9QJjUF0	Project ACE (Hewg's Prayer)	10	Hewg de pie rezando; subtítulo «The road is yet long. A god is not easily felled.»
+03_roderika.jpg	fBR5XJMPnXM	Stratek (Roderika Dialogue Compilation)	525	Roderika en la Mesa Redonda; subtítulo «A fearsome curse, put on him by Queen Marika.»
+04_trenza_dorada_objeto.jpg	5y0cWcOk41U	Ape Knight Gaming (Golden Braid Location)	5	Menú de talismanes con la Trenza dorada (Golden Braid) en inglés
+05_aldea_chaman_titulo.jpg	5y0cWcOk41U	Ape Knight Gaming	45	Entrada a la Aldea del Chamán con el rótulo «Shaman Village»
+06_aldea_chaman_flores.jpg	5y0cWcOk41U	Ape Knight Gaming	55	Campo de flores de la aldea natal de Márika (sin HUD)
+07_gesto_oh_madre.jpg	LGb65GUV3uA	Ape Knight Gaming (O Mother Gesture)	41	Se recibe el gesto «O Mother» (necesario para abrir la aldea)
+08_centinelas_hinterland.jpg	-7P1VNhon6E	SourceSpy91 (SotE 100 % sin comentarios)	57890	Centinela agreste (Tree Sentinel) del Interior (Hinterland) a caballo; capítulo «Tree Sentinels (Boss Fight)» 57751
+09_queelign.jpg	3wQCfgdGfec	Stratek (Queelign Dialogue Compilation)	60	Celda de Queelign (Fortaleza sombría) — plano pobre, usar solo de relleno
+10_cornamentado.jpg	INoq5UMCr-o	Stratek (Hornsent Dialogue Compilation)	18	El Cornamentado; subtítulo «The Erdtree is my peoples' enemy—By Marika long betray'd, set aflame.»
+11_ansbach_puerta.jpg	6208qZmD8M4	Stratek (Ansbach Dialogue Compilation)	185	Ansbach; subtítulo «The gateway was once the birthplace of a god.»
+12_d_cazador.jpg	q-YL48Rr7L0	Stratek (D Dialogue Compilation)	275	D sentado en la Mesa Redonda; subtítulo «Their mere existence sullies the guidance of gold. Tainting its truth.»
+13_fia.jpg	ocOp0QdSeos	Stratek (Fia Dialogue Compilation)	510	Fia; subtítulo «Stay the persecution of Those Who Live in Death.»
+14_rogier.jpg	EbTt4y1bEVc	Stratek (Rogier Dialogue Compilation)	495	Rogier; subtítulo «These souls have committed no offence. They have every right to life…»
+15_enir_ilim_escalinata.jpg	-7P1VNhon6E	SourceSpy91	83750	Escalinata de Enir-Ilim (torre de los Cornamentados, camino a la Puerta de la Divinidad), sin HUD
+16_noche_trailer_godwyn.jpg	K_03kFqWfqs	BANDAI NAMCO Europe (Story Trailer oficial)	49	Godwyn muerto (plano limpio, sin subtítulo)
+17_eco_dectus.jpg	LDHuwbF40qA	Lore Turtle (Spoken Echoes, audio del juego)	72	Melina recitando el eco de Márika en el Gran Ascensor de Dectus; subtítulo «Become one with the Order. Or divest thyself of it.»
+18_ansbach_thiollier_enir_ilim.jpg	-7P1VNhon6E	SourceSpy91	84112	Ansbach y Thiollier tras Leda, cima de Enir-Ilim (NO es la Puerta; la Puerta está entre 84112 y 84199 = antes de Radahn, sin capturar)
+19_noche_niebla_trailer.jpg	K_03kFqWfqs	BANDAI NAMCO Europe	31	Bosque con niebla de la Noche (limpio)
+Nota: los canales Stratek / Ape Knight Gaming / Project ACE / Lore Turtle se comprobaron solo por subtítulos/cuadros; escuchar antes de usar que no haya voz encima.
+puerta_divinidad	https://static.wikia.nocookie.net/eldenring/images/d/d5/Gate_of_Divinity_Shadow_of_the_Erdtree.png/revision/latest?cb=20240708034516
+enir_ilim	https://static.wikia.nocookie.net/eldenring/images/e/e0/ER_location_Enir-Ilim.png/revision/latest?cb=20240809011830
+aldea_chaman	https://static.wikia.nocookie.net/eldenring/images/4/41/ER_Location_Shaman_Village.png/revision/latest?cb=20240701161653
+fortaleza_sombria	https://static.wikia.nocookie.net/eldenring/images/0/03/ER_Shadow_Keep_%28square%29.png/revision/latest?cb=20240805030219
+ascensor_dectus	https://static.wikia.nocookie.net/eldenring/images/6/6c/Lift_3.png/revision/latest?cb=20230408013828
+dormitorio_reina	https://static.wikia.nocookie.net/eldenring/images/0/08/ER_Leyndell%2C_Royal_Capital.png/revision/latest?cb=20230718144034
+capilla_espera	https://static.wikia.nocookie.net/eldenring/images/1/14/Eldenringchapelofantic.jpg/revision/latest?cb=20220513205938
+reino_sombras	https://static.wikia.nocookie.net/eldenring/images/f/fb/Shadow_of_the_Erdtree_promotional_screenshot_1.jpg/revision/latest?cb=20240221190054
+arbol_aureo	https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Object_Erdtree.png/revision/latest?cb=20250131044337

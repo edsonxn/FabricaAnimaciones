@@ -1,0 +1,1354 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.373,
+  "tipo": "video",
+  "texto": "En la Mesa Redonda hay un viejo encadenado a un yunque. Te arregla las armas y te las mejora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.373,
+  "t1": 16.093,
+  "tipo": "video",
+  "texto": "Pero si te quedas cerca un rato, lo oyes hablar solo mientras golpea el metal. Y lo que dice no es de un herrero cualquiera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.093,
+  "t1": 30.43,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 30.43,
+  "t1": 34.73,
+  "tipo": "video",
+  "texto": "Tiene que matar a un dios. A un maldito dios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.73,
+  "t1": 42.896,
+  "tipo": "video",
+  "texto": "¿A cuál? Eso lo vas a saber en el número uno. Y te adelanto que la respuesta no te va a gustar nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.896,
+  "t1": 50.866,
+  "tipo": "video",
+  "texto": "Esta es la Reina Márika la Eterna. La diosa de las Tierras Intermedias, la que fundó la Orden Dorada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.866,
+  "t1": 61.376,
+  "tipo": "video",
+  "texto": "la que hoy está rota y clavada dentro del Árbol Áureo. Hace unos meses, este canal hizo un video corto con sus cinco peores atrocidades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.376,
+  "t1": 68.716,
+  "tipo": "video",
+  "texto": "El exilio de Godfrey. La guerra contra los gigantes de fuego. Sus hijos escondidos en las cloacas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.716,
+  "t1": 78.289,
+  "tipo": "video",
+  "texto": "Los cornamentados. El Círculo de Elden hecho pedazos. Desde entonces, cada una de esas cinco la hemos contado entera,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 78.289,
+  "t1": 84.839,
+  "tipo": "video",
+  "texto": "en el video de cada uno de sus hijos. Así que hoy no se repite ni una.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 84.839,
+  "t1": 95.219,
+  "tipo": "video",
+  "texto": "Hoy van las que el juego escondió. Una luz que mentía. Una orden de exterminio dicha con su propia voz. Una puerta hecha de cadáveres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.219,
+  "t1": 103.129,
+  "tipo": "video",
+  "texto": "Un mechón de pelo con una confesión. Y un herrero que reza. Mandraque nos lo recordó ayer mismo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.129,
+  "t1": 111.43,
+  "tipo": "video",
+  "texto": "creo que tienes pendiente atrocidades de Márika. Pendiente saldado, Mandraque.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 111.43,
+  "t1": 120.43,
+  "tipo": "video",
+  "texto": "Y Charlie, en el video de Messmer, nos dejó su reseña completa. Ahí la tienes: Elden Ring, versión basura de inteligencia artificial.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.43,
+  "t1": 129.262,
+  "tipo": "video",
+  "texto": "Y Ring, escrito con dos enes. Charlie, la voz es de inteligencia artificial, eso nunca lo hemos escondido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.262,
+  "t1": 136.194,
+  "tipo": "video",
+  "texto": "Pero Elden Ring se escribe con una sola ene. Hasta la máquina lo sabe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.194,
+  "t1": 145.79,
+  "tipo": "video",
+  "texto": "Y ahora sí. Empezamos por la luz que llevas viendo desde el primer minuto del juego. Número cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.79,
+  "t1": 156.294,
+  "tipo": "video",
+  "texto": "La Gracia era un engaño. Desde que sales de la Capilla de la Espera, te guía una luz dorada. Los sitios de gracia donde descansas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 156.294,
+  "t1": 166.114,
+  "tipo": "video",
+  "texto": "Los rayos que te señalan el camino. Todo el juego te dice que esa luz es buena, que es la bendición de la reina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 166.114,
+  "t1": 172.514,
+  "tipo": "video",
+  "texto": "Ya lo dice su nombre: la Gracia de Márika. Ella la dio, y ella te la quitó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.514,
+  "t1": 180.499,
+  "tipo": "video",
+  "texto": "Los Sinluz son eso: gente a la que la Gracia abandonó. En la expansión, en el Reino de las Sombras,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.499,
+  "t1": 189.019,
+  "tipo": "video",
+  "texto": "hay un objeto que casi nadie lee, porque es de una misión y se entrega enseguida. Se llama Iris de la Gracia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.019,
+  "t1": 198.847,
+  "tipo": "video",
+  "texto": "Y su descripción dice esto. En el Reino de las Sombras, este artificio fue empleado por los sacerdotes del Árbol Áureo para calmar,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 198.847,
+  "t1": 207.122,
+  "tipo": "video",
+  "texto": "de forma muy efectiva, los temores de su rebaño. Su rebaño. Así llama el juego a la gente:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.122,
+  "t1": 216.69,
+  "tipo": "video",
+  "texto": "rebaño. Y la Gracia era el artificio para tenerlo tranquilo. Pero hay un segundo iris, hermano del primero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 216.69,
+  "t1": 222.73,
+  "tipo": "video",
+  "texto": "El Iris de la Ocultación. Mismos sacerdotes, mismo artificio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.73,
+  "t1": 233.809,
+  "tipo": "video",
+  "texto": "Y esta vez, la descripción dice que se usaba para intensificar los temores de su rebaño. Uno calma el miedo. El otro lo aviva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 233.809,
+  "t1": 241.893,
+  "tipo": "video",
+  "texto": "Los mismos sacerdotes, con los dos ojos, según les conviniera. Y en japonés es todavía más duro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.893,
+  "t1": 249.883,
+  "tipo": "video",
+  "texto": "Las dos descripciones terminan con la misma frase, que en la versión española desapareció: era un engaño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.883,
+  "t1": 261.041,
+  "tipo": "video",
+  "texto": "Y por eso era eficaz. En el video de Messmer viste a Queelign recibir ese iris. Lo que no te contamos es lo que pone en la letra pequeña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 261.041,
+  "t1": 266.501,
+  "tipo": "video",
+  "texto": "Y la Gracia viene de una sola persona. La Runa de Márika lo dice:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.501,
+  "t1": 274.461,
+  "tipo": "video",
+  "texto": "restos dorados de la Gracia concedida personalmente por la reina Márika a los héroes que se unieron a la cruzada por ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 274.461,
+  "t1": 285.218,
+  "tipo": "video",
+  "texto": "El brillo de la Gracia de la reina Márika ciega hasta a los más hábiles. Ciega. Lo pone la propia runa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 285.218,
+  "t1": 294.458,
+  "tipo": "video",
+  "texto": "Y a los que ella elegía de verdad, los marcaba. La Marca cicatrizada de Márika es un ojo grabado con una Runa de Elden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 294.458,
+  "t1": 302.874,
+  "tipo": "video",
+  "texto": "Se dice que es el sello de la Reina Márika, y que representa el deber de por vida de los elegidos por los dioses.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 302.874,
+  "t1": 310.104,
+  "tipo": "video",
+  "texto": "Su hermana mayor, la Marca ulcerada, termina la frase: la pesada carga carcome al portador,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 310.104,
+  "t1": 317.439,
+  "tipo": "video",
+  "texto": "como una maldición de la que no es posible librarse. Así que esto es lo que te ofrecía la reina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.439,
+  "t1": 327.676,
+  "tipo": "video",
+  "texto": "Una luz que calma o que asusta, según convenga. Y a sus favoritos les dejaba un ojo grabado que ya no se quita nunca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.676,
+  "t1": 336.43,
+  "tipo": "video",
+  "texto": "Si la Gracia era el palo y la zanahoria, ahora toca ver qué pasaba con los que no querían ni lo uno ni lo otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 336.43,
+  "t1": 342.36,
+  "tipo": "video",
+  "texto": "Número cuatro: la orden de matarlos a todos, hasta el último.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.36,
+  "t1": 353.381,
+  "tipo": "video",
+  "texto": "Para subir a la meseta de Altus hay un ascensor gigante, el Gran Ascensor de Dectus. Casi todo el mundo lo activa y sube sin mirar atrás.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 353.381,
+  "t1": 361.631,
+  "tipo": "video",
+  "texto": "Pero si descansas en la gracia que hay al lado y esperas, aparece Melina. Y te recita, palabra por palabra,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.631,
+  "t1": 365.401,
+  "tipo": "video",
+  "texto": "unas palabras que dejó grabadas la propia Márika.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 365.401,
+  "t1": 387.43,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 387.43,
+  "t1": 391.07,
+  "tipo": "video",
+  "texto": "Y lo que dice es esto: el Árbol Áureo lo",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 391.07,
+  "t1": 397.47,
+  "tipo": "video",
+  "texto": "gobierna todo. La elección es tuya. Únete a la Orden, o despójate de ella,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 397.47,
+  "t1": 405.567,
+  "tipo": "video",
+  "texto": "y arrástrate por los márgenes como un advenedizo sin poder. Únete o arrástrate. Ese era el trato.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 405.567,
+  "t1": 416.399,
+  "tipo": "video",
+  "texto": "Y el clérigo Corhyn, en la Mesa Redonda, te explica en qué consiste la Orden: se funda en el principio de que Márika es el único dios verdadero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 416.399,
+  "t1": 422.949,
+  "tipo": "video",
+  "texto": "Ahora mira lo que la Orden hacía con los que no encajaban. En el video de Maliketh conociste a D,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.949,
+  "t1": 430.007,
+  "tipo": "video",
+  "texto": "el cazador de quienes viven en la muerte. Hoy toca lo que dice cuando le hablas varias veces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.007,
+  "t1": 438.497,
+  "tipo": "video",
+  "texto": "Dice que esos muertos que caminan quedan fuera de los principios de la Orden Dorada. Que su mera existencia mancha la guía del oro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.497,
+  "t1": 448.527,
+  "tipo": "video",
+  "texto": "Y que por eso hay que exterminar a esas alimañas. Hasta el último. Alimañas. Y el juego te da el arma para hacerlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.527,
+  "t1": 457.567,
+  "tipo": "video",
+  "texto": "La Letanía de una muerte digna, un encantamiento de los fundamentalistas de la Orden Dorada. Su descripción acaba así:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.567,
+  "t1": 466.237,
+  "tipo": "video",
+  "texto": "la función de estos cazadores es erradicar la causa profanada. Todo por la perfección de la Orden Dorada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 466.237,
+  "t1": 474.327,
+  "tipo": "video",
+  "texto": "Todo por la perfección. Así habla un exterminio cuando tiene buena caligrafía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 474.327,
+  "t1": 483.687,
+  "tipo": "video",
+  "texto": "Y ahora la parte que casi nadie conecta. ¿De dónde salen quienes viven en la muerte? De una raíz que brota bajo el Árbol Áureo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 483.687,
+  "t1": 492.117,
+  "tipo": "video",
+  "texto": "la raíz mortuoria. Y esa raíz crece del cadáver de Godwyn, el Dorado. El primer semidiós en morir,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.117,
+  "t1": 497.722,
+  "tipo": "video",
+  "texto": "la Noche de los Cuchillos Negros. Godwyn era hijo de Márika.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 497.722,
+  "t1": 508.57,
+  "tipo": "video",
+  "texto": "La Orden de su madre manda exterminar a los que nacen del cuerpo de su hijo. Por cierto, John lleva nueve días escribiendo: esperando a Godwyn,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.57,
+  "t1": 515.926,
+  "tipo": "video",
+  "texto": "que el Príncipe de la Muerte sea vengado. Aquí lo tienes, John. Muerto, pero lo tienes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.926,
+  "t1": 526.506,
+  "tipo": "video",
+  "texto": "Y Kaelisaac, desde México, nos dijo que lo de la Noche de los Puñales Negros se escuchaba raro. Tiene su explicación: en España el juego la llama así,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 526.506,
+  "t1": 535.226,
+  "tipo": "video",
+  "texto": "Puñales. Pero a las asesinas de esa misma noche las llama de los Cuchillos Negros. Así que, a partir de hoy,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 535.226,
+  "t1": 543.453,
+  "tipo": "video",
+  "texto": "Cuchillos. Ni el propio juego se ponía de acuerdo. Y Alexander nos cuenta que, ahora que conoce sus historias,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 543.453,
+  "t1": 549.864,
+  "tipo": "video",
+  "texto": "ve a cada enemigo con otros ojos, y matarlos le resulta más placentero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.864,
+  "t1": 560.29,
+  "tipo": "video",
+  "texto": "Alexander, la Orden Dorada pensaba exactamente igual. Pero no todos en la Mesa Redonda pensaban como el cazador. Rogier,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 560.29,
+  "t1": 568.89,
+  "tipo": "video",
+  "texto": "el hechicero, te lo dice sin rodeos: esas almas no han cometido ningún delito. Tienen todo el derecho a vivir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 568.89,
+  "t1": 576.826,
+  "tipo": "video",
+  "texto": "Solo tuvieron la mala suerte de tocar un fallo de la Orden. Un fallo de la Orden. No un crimen suyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 576.826,
+  "t1": 587.519,
+  "tipo": "video",
+  "texto": "Un fallo del sistema de Márika, y los que pagaban eran ellos. Y Fia, la Consorte de los Finados, te pide lo mismo con otras palabras:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 587.519,
+  "t1": 596.374,
+  "tipo": "video",
+  "texto": "que detengas la persecución de quienes viven en la muerte. Y a los de la Orden los llama brutos dogmáticos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 596.374,
+  "t1": 602.304,
+  "tipo": "video",
+  "texto": "La reina que te ofrecía la Gracia también firmaba las listas de los que había que borrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.304,
+  "t1": 611.998,
+  "tipo": "video",
+  "texto": "Y para eso no hacía falta ser un monstruo. Bastaba con no encajar. Y ahora vamos a ver de dónde sacó ella su divinidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 611.998,
+  "t1": 619.357,
+  "tipo": "video",
+  "texto": "Porque para eso también hizo falta una pila de cuerpos. Número tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.357,
+  "t1": 628.983,
+  "tipo": "video",
+  "texto": "Un dios que conocemos demasiado bien. En el Reino de las Sombras hay una torre gigantesca, la de los cornamentados,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 628.983,
+  "t1": 638.273,
+  "tipo": "video",
+  "texto": "los que el juego llama Hornsent. En lo alto está Enir-Ilim, su ciudad sagrada. Y al final de la escalinata,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 638.273,
+  "t1": 646.809,
+  "tipo": "video",
+  "texto": "una puerta enorme: la Puerta de la Divinidad. Desde lejos parece de piedra. De cerca, no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 646.809,
+  "t1": 656.131,
+  "tipo": "video",
+  "texto": "Las columnas están hechas de cadáveres, innumerables cuerpos prensados y fundidos unos con otros hasta formar el marco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 656.131,
+  "t1": 662.171,
+  "tipo": "video",
+  "texto": "Ahí es donde Miquella intenta convertirse en dios, eso ya lo contamos en el video de Radahn.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.171,
+  "t1": 670.371,
+  "tipo": "video",
+  "texto": "Lo que no contamos es lo que dice Ansbach, el viejo caballero de Mohg, cuando te habla de esa puerta en confianza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 670.371,
+  "t1": 687.418,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 687.418,
+  "t1": 693.258,
+  "tipo": "video",
+  "texto": "Y lo que dice es esto: la torre de las sombras guarda una puerta divina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 693.258,
+  "t1": 698.878,
+  "tipo": "video",
+  "texto": "Era un secreto bien guardado. Esa puerta fue una vez la cuna de un dios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 698.878,
+  "t1": 708.27,
+  "tipo": "video",
+  "texto": "De un dios que conocemos demasiado bien. Un dios que conocemos demasiado bien. Ansbach no dice el nombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 708.27,
+  "t1": 715.93,
+  "tipo": "video",
+  "texto": "Ojo con esto, porque el juego no lo confirma. Pero en todo Elden Ring hay muy pocos dioses que conozcamos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 715.93,
+  "t1": 724.343,
+  "tipo": "video",
+  "texto": "Y solo una nació en ese reino. Márika era de ahí. En la expansión se descubre que nació en una aldea",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 724.343,
+  "t1": 730.403,
+  "tipo": "video",
+  "texto": "de chamanas del Reino de las Sombras, una aldea que los cornamentados maltrataban.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 730.403,
+  "t1": 741.043,
+  "tipo": "video",
+  "texto": "Y lo que hizo después ya lo contamos en el video de Messmer: mandó a su hijo a quemar a los cornamentados. Pero hay alguien que lo resume en una sola línea.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 741.043,
+  "t1": 753.43,
+  "tipo": "video",
+  "texto": "El Cornamentado, el que te acompaña en la expansión. Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 753.43,
+  "t1": 758.38,
+  "tipo": "video",
+  "texto": "Y lo que dice es esto: el Árbol Áureo es el enemigo de mi pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.38,
+  "t1": 767.924,
+  "tipo": "video",
+  "texto": "Traicionados por Márika durante mucho tiempo, y luego entregados a las llamas. Traicionados. No vencidos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 767.924,
+  "t1": 776.744,
+  "tipo": "video",
+  "texto": "traicionados. Primero la traición, luego el fuego. Y al final de su historia, cuando su odio se cumple,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 776.744,
+  "t1": 784.738,
+  "tipo": "video",
+  "texto": "le habla a ella directamente: tu señor ha caído. Y tú eres la siguiente, Márika.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 784.738,
+  "t1": 792.978,
+  "tipo": "video",
+  "texto": "Así que esta es la pregunta que el juego deja en el aire: ¿subió Márika a esa puerta de cadáveres para hacerse diosa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.978,
+  "t1": 802.245,
+  "tipo": "video",
+  "texto": "y luego quemó a los que la habían construido? Por cierto, Razael nos escribió en el video de Messmer: me causa intriga,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 802.245,
+  "t1": 810.266,
+  "tipo": "video",
+  "texto": "pero el de Malenia estaba lleno de falacias, sesgos y errores de lore, y me puedo esperar lo mismo de este.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 810.266,
+  "t1": 819.106,
+  "tipo": "video",
+  "texto": "Razael, en este video, cada cita sale de una descripción o de un diálogo del juego, y lo que no está confirmado lo decimos como pregunta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 819.106,
+  "t1": 826.597,
+  "tipo": "video",
+  "texto": "Si encuentras una falacia, trae el objeto. Nosotros ya llevamos tres. Y un dato antes del número dos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 826.597,
+  "t1": 835.797,
+  "tipo": "video",
+  "texto": "hoy somos mil cuatrocientos sesenta en el canal, y el siguiente objetivo son dos mil. Para llegar no hace falta ninguna puerta de cadáveres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 835.797,
+  "t1": 845.077,
+  "tipo": "video",
+  "texto": "Basta con el botón de suscribirse. Número dos. La confesión que nadie oyó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 845.077,
+  "t1": 853.94,
+  "tipo": "video",
+  "texto": "Volvamos a la aldea donde nació. Se llama la Aldea del Chamán, y casi nadie la ha visto, porque está escondida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 853.94,
+  "t1": 863.26,
+  "tipo": "video",
+  "texto": "Detrás de la Fortaleza sombría, junto a una de sus gracias, hay una estatua de Márika. Si haces delante de ella el gesto de Oh,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 863.26,
+  "t1": 869.576,
+  "tipo": "video",
+  "texto": "madre, se abre el camino. Si no, nunca sabes que existe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 869.576,
+  "t1": 880.572,
+  "tipo": "video",
+  "texto": "Y en la entrada te esperan dos Centinelas agrestes, los caballeros dorados que guardan los caminos del Árbol. Cada uno lleva una Bendición de Márika.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 880.572,
+  "t1": 887.852,
+  "tipo": "video",
+  "texto": "Ese objeto lo conocimos en el video de Messmer, y su descripción dice: creada por Márika para Messmer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 887.852,
+  "t1": 896.5,
+  "tipo": "video",
+  "texto": "Fue la única que preparó. La única. Entonces, ¿qué hacen dos guardianes de su aldea natal con ella?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 896.5,
+  "t1": 903.43,
+  "tipo": "video",
+  "texto": "El juego no lo explica. Y no es lo más raro de este sitio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 903.43,
+  "t1": 913.763,
+  "tipo": "video",
+  "texto": "Dentro, entre campos de flores, hay un tronco enorme. Y dentro del tronco, un talismán pequeño: la Trenza dorada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 913.763,
+  "t1": 922.753,
+  "tipo": "video",
+  "texto": "Su descripción dice esto. Una trenza de cabello dorado cortada. La ofrenda de la reina Márika a la Matriarca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 922.753,
+  "t1": 931.775,
+  "tipo": "video",
+  "texto": "La Matriarca es la anciana del pueblo; en japonés, la Gran Madre. Y termina así. ¿Cuál fue su plegaria?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 931.775,
+  "t1": 940.219,
+  "tipo": "video",
+  "texto": "¿Su deseo, su confesión? No queda nadie para responder, y Márika nunca regresó a casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 940.219,
+  "t1": 948.659,
+  "tipo": "video",
+  "texto": "Una confesión. En japonés la palabra es la de la confesión religiosa, la del pecador ante el sacerdote.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 948.659,
+  "t1": 958.731,
+  "tipo": "video",
+  "texto": "La diosa de la Orden Dorada volvió una vez a su pueblo, dejó un mechón de pelo, confesó algo, y no volvió jamás.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 958.731,
+  "t1": 967.251,
+  "tipo": "video",
+  "texto": "En el video de Melina vimos que también bañó su aldea en oro, a sabiendas de que allí ya no quedaba nadie a quien sanar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 967.251,
+  "t1": 973.222,
+  "tipo": "video",
+  "texto": "Primero el oro, para nadie. Luego la confesión, ante nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 973.222,
+  "t1": 982.382,
+  "tipo": "video",
+  "texto": "Frikis nos cuenta que se ha pasado el juego y la expansión más de diez veces, y que aun así sigue descubriendo cosas en estos videos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 982.382,
+  "t1": 991.83,
+  "tipo": "video",
+  "texto": "Frikis, una pregunta: en esas diez partidas, ¿cuántas veces le hiciste el gesto a la estatua? ¿Y qué confesó?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 991.83,
+  "t1": 1000.81,
+  "tipo": "video",
+  "texto": "Ojo, que esto el juego no lo dice. Pero en Nightreign, el juego hermano, hay una runa que habla de una tribu que vio lo que no debía ver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 1000.81,
+  "t1": 1010.164,
+  "tipo": "video",
+  "texto": "Y lo que vieron fue, palabra por palabra, el pecado del Árbol Áureo. Por esa intrusión, fueron castigados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1010.164,
+  "t1": 1016.974,
+  "tipo": "video",
+  "texto": "El pecado del Árbol Áureo. No nombra a Márika. Pero el Árbol Áureo es su Orden,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1016.974,
+  "t1": 1026.894,
+  "tipo": "video",
+  "texto": "y el que lo vio, lo pagó. Así que hay un pecado que no se podía ver. Y una diosa que fue a confesar algo en secreto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1026.894,
+  "t1": 1036.252,
+  "tipo": "video",
+  "texto": "a la aldea de la que salió, y que escondió el camino detrás de un gesto. Lo que sea que confesó, se lo llevó la Matriarca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1036.252,
+  "t1": 1044.43,
+  "tipo": "video",
+  "texto": "Y ahora vamos con alguien que no pudo esconder nada, porque lo tienen encadenado a la vista de todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1044.43,
+  "t1": 1050.401,
+  "tipo": "video",
+  "texto": "Número uno. El herrero que reza. Antes de empezar, una corrección.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1050.401,
+  "t1": 1059.653,
+  "tipo": "video",
+  "texto": "Calu nos escribió que Márika maldijo a Maliketh con el hambre eterna, y que lo engañó para dejarlo atrapado en Farum Azula.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1059.653,
+  "t1": 1067.423,
+  "tipo": "video",
+  "texto": "Calu, eso no lo dice ningún texto del juego. Lo único escrito es que ella lo traicionó, y eso ya lo contamos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1067.423,
+  "t1": 1076.544,
+  "tipo": "video",
+  "texto": "Pero si buscas a alguien a quien Márika sí maldijo, con su nombre en la frase, está aquí al lado. En la Mesa Redonda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1076.544,
+  "t1": 1085.584,
+  "tipo": "video",
+  "texto": "Es el Maestro herrero Hewg, el viejo del yunque del principio. Él mismo te lo dice si le preguntas: es un prisionero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1085.584,
+  "t1": 1095.02,
+  "tipo": "video",
+  "texto": "Esas son sus cadenas. Atrapado en la Mesa Redonda, sin poder morir, forjando armas para necios como tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1095.02,
+  "t1": 1103.511,
+  "tipo": "video",
+  "texto": "Y cuando le preguntas por qué sigue, contesta que forjar le ayuda a olvidar. A olvidar el terror que le da ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1103.511,
+  "t1": 1110.471,
+  "tipo": "video",
+  "texto": "Ella. No dice el nombre. Pero si te acercas a su espalda sin que te vea, lo oyes rezar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1110.471,
+  "t1": 1131.43,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1131.43,
+  "t1": 1135.41,
+  "tipo": "video",
+  "texto": "Y lo que dice es esto: su divinidad, tened",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1135.41,
+  "t1": 1139.87,
+  "tipo": "video",
+  "texto": "piedad y concededme el perdón. El camino aún es largo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1139.87,
+  "t1": 1146.91,
+  "tipo": "video",
+  "texto": "Un dios no cae fácilmente. Pero un día, sin falta, tendréis vuestro deseo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1146.91,
+  "t1": 1157.621,
+  "tipo": "video",
+  "texto": "Así que, por favor, perdonadme, reina Márika. Le pide perdón a Márika. Por no haber matado todavía a un dios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1157.621,
+  "t1": 1165.921,
+  "tipo": "video",
+  "texto": "Y si le pillas rezando, se enfada: esas palabras no eran para ti, sus plegarias son suyas y de nadie más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1165.921,
+  "t1": 1171.498,
+  "tipo": "video",
+  "texto": "Nadie tenía que saberlo. Pero la frase que lo explica todo llega al final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1171.498,
+  "t1": 1177.358,
+  "tipo": "video",
+  "texto": "Cuando le llevas un arma y la sube al máximo, Hewg por fin la da por buena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1177.358,
+  "t1": 1194.264,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1194.264,
+  "t1": 1198.804,
+  "tipo": "video",
+  "texto": "Y lo que dice es esto: ahora empúñala, y mátalos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1198.804,
+  "t1": 1204.748,
+  "tipo": "video",
+  "texto": "A los semidioses. Y a su dios. La propia reina Márika lo desea.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1204.748,
+  "t1": 1215.561,
+  "tipo": "video",
+  "texto": "Márika encadenó a un herrero que no puede morir, para que fabricara, sin descanso, las armas que iban a matar a sus hijos. Y a ella misma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1215.561,
+  "t1": 1224.121,
+  "tipo": "video",
+  "texto": "Y no lo decimos nosotros. Roderika, la chica que trabaja a su lado, lo sabe. Dice que a Hewg le hicieron un encargo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1224.121,
+  "t1": 1232.781,
+  "tipo": "video",
+  "texto": "forjar un arma capaz de matar a un dios. Y que ella no puede verlo como otra cosa que una maldición. Una maldición terrible,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1232.781,
+  "t1": 1241.605,
+  "tipo": "video",
+  "texto": "que le puso la reina Márika. Y al final, cuando todo se rompe, Roderika te pide una sola cosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1241.605,
+  "t1": 1254.43,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1254.43,
+  "t1": 1260.03,
+  "tipo": "video",
+  "texto": "Y lo que dice es esto: así que mátala, con las armas que él forjó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1260.03,
+  "t1": 1267.657,
+  "tipo": "video",
+  "texto": "Mata al dios. A Márika, que nos maldijo a todos. Ahí está el dios del principio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1267.657,
+  "t1": 1274.568,
+  "tipo": "video",
+  "texto": "El maldito dios que Hewg tiene que matar es Márika. Y fue Márika la que se lo mandó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-149",
+  "t0": 1274.568,
+  "t1": 1284.608,
+  "tipo": "video",
+  "texto": "César nos cuenta que trabaja en un barco, encerrado veinticuatro horas, cinco meses seguidos, y que estos videos lo han mantenido cuerdo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-150",
+  "t0": 1284.608,
+  "t1": 1293.2,
+  "tipo": "video",
+  "texto": "César, Hewg lleva encerrado en esa mesa desde antes de que tú nacieras. Y nadie le puso ni un video.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-151",
+  "t0": 1293.2,
+  "t1": 1302.8,
+  "tipo": "video",
+  "texto": "Cuando Hewg muere, al final del juego, sus últimas palabras no son para ti. Dice que uses su obra maestra para matar a un dios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-152",
+  "t0": 1302.8,
+  "t1": 1309.874,
+  "tipo": "video",
+  "texto": "Y que cumplas su promesa. Su promesa a la reina Márika. Hasta el último aliento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-153",
+  "t0": 1309.874,
+  "t1": 1320.242,
+  "tipo": "video",
+  "texto": "El prisionero murió cumpliendo la voluntad de la diosa que lo encadenó. Y la voluntad de la diosa era morir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-154",
+  "t0": 1320.242,
+  "t1": 1326.532,
+  "tipo": "video",
+  "texto": "Esa es la lista. Una luz que calmaba o asustaba al rebaño, según conviniera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-155",
+  "t0": 1326.532,
+  "t1": 1336.712,
+  "tipo": "video",
+  "texto": "Una orden de exterminio dicha con su propia voz. Una puerta de cadáveres en la torre de un pueblo traicionado. Una confesión que nadie oyó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-156",
+  "t0": 1336.712,
+  "t1": 1343.879,
+  "tipo": "video",
+  "texto": "Y un herrero encadenado para fabricar la muerte de su propia reina. Y queda una última cosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-157",
+  "t0": 1343.879,
+  "t1": 1353.039,
+  "tipo": "video",
+  "texto": "En Leyndell, ya convertida en ceniza, en el dormitorio de la reina, hay otro eco de Márika. Casi nadie se para a leerlo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-158",
+  "t0": 1353.039,
+  "t1": 1363.287,
+  "tipo": "video",
+  "texto": "porque llegas ahí con prisa, justo antes del final. Habla con Radagon, su otra mitad. Le llama perro leal de la Orden Dorada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-159",
+  "t0": 1363.287,
+  "t1": 1371.427,
+  "tipo": "video",
+  "texto": "Le dice que todavía no se ha convertido en ella. Que todavía no es un dios. Y termina así:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-160",
+  "t0": 1371.427,
+  "t1": 1379.967,
+  "tipo": "video",
+  "texto": "rompámonos los dos, mi otro yo. Rompámonos los dos. La diosa que encadenó a un herrero para que la matara",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-161",
+  "t0": 1379.967,
+  "t1": 1388.526,
+  "tipo": "video",
+  "texto": "también se quería romper a sí misma. Puede que eso fuera lo que confesó. Y dos comentarios para despedir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-162",
+  "t0": 1388.526,
+  "t1": 1396.586,
+  "tipo": "video",
+  "texto": "Desde la sección de abajo nos escribió Aldahir: ya me suscribí, gracias a ti he aprendido el lore del juego mientras lo juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-163",
+  "t0": 1396.586,
+  "t1": 1405.79,
+  "tipo": "video",
+  "texto": "Y Leere dice que el contenido es de primera clase, que es sublime. Gracias a los dos. Y a todos: cada comentario se lee,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-164",
+  "t0": 1405.79,
+  "t1": 1413.86,
+  "tipo": "video",
+  "texto": "uno por uno, y con ellos se decide lo que viene. Ahora mismo, los que más piden son el Zampaheces y Midra,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-165",
+  "t0": 1413.86,
+  "t1": 1422.442,
+  "tipo": "video",
+  "texto": "el Señor de la Llama Frenética. Dinos cuál va primero. En el canal tienes las atrocidades de Radagon, Miquella, Malenia,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-166",
+  "t0": 1422.442,
+  "t1": 1432.182,
+  "tipo": "video",
+  "texto": "Ranni, Melina, Radahn, Morgott, Mohg, Godrick, Godfrey, Rykard, Messmer, Maliketh, y las tuyas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-167",
+  "t0": 1432.182,
+  "t1": 1439.766,
+  "tipo": "video",
+  "texto": "Suscríbete, que vamos por los dos mil. Y si te gustan estas historias de dioses con las manos sucias, Crónicas de Tamriel,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-168",
+  "t0": 1439.766,
+  "t1": 1447.866,
+  "tipo": "video",
+  "texto": "nuestro canal hermano, cuenta los secretos de Skyrim. Te lo dejo aquí al final. Y la próxima vez que Hewg te mejore un arma,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-169",
+  "t0": 1447.866,
+  "t1": 1457.25,
+  "tipo": "video",
+  "texto": "fíjate en lo que dice al devolvértela. No la está forjando para ti.",
+  "clip_s": 8
+ }
+]

@@ -1,0 +1,955 @@
+{
+ "scene-001": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 6,
+  "_frase": "intro_0"
+ },
+ "scene-002": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 20,
+  "_frase": "intro_1",
+  "_mano": true,
+  "_motivo": "HT: el plano de Stratek pasa al beat de la cita"
+ },
+ "scene-003": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 186.3,
+  "_frase": "intro_1",
+  "_mano": true,
+  "_motivo": "cita s_dios_maldito sincronizada (HS 187.28)"
+ },
+ "scene-004": {
+  "url": "https://youtu.be/_CafqPRdFvY",
+  "desde": 35.6,
+  "_frase": "introb_0",
+  "_mano": true,
+  "_motivo": "HC: no repetir el plano de la cita"
+ },
+ "scene-005": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 214,
+  "_frase": "introb_0"
+ },
+ "scene-006": {
+  "url": "https://youtu.be/l9OgRfXFHBU",
+  "desde": 16,
+  "_frase": "introb_1"
+ },
+ "scene-007": {
+  "url": "https://youtu.be/LDHuwbF40qA",
+  "desde": 288,
+  "_frase": "introb_2",
+  "_mano": true,
+  "_motivo": "negro 4.5 s; Márika crucificada (LT)"
+ },
+ "scene-008": {
+  "url": "https://youtu.be/-q7O-BrN5Jg",
+  "desde": 244,
+  "_frase": "introb_2"
+ },
+ "scene-009": {
+  "url": "https://youtu.be/6uT8wGtB3yQ",
+  "desde": 90.2,
+  "_frase": "introb_2",
+  "_mano": true,
+  "_motivo": "negro 3.6-5.1; cornamentados en llamas (TR)"
+ },
+ "scene-010": {
+  "url": "https://youtu.be/W4K4iaLfcug",
+  "desde": 136,
+  "_frase": "introb_3"
+ },
+ "scene-011": {
+  "url": "https://youtu.be/EzJCz_wEoDU",
+  "desde": 35,
+  "_frase": "introb_4"
+ },
+ "scene-012": {
+  "url": "https://youtu.be/q-YL48Rr7L0",
+  "desde": 160,
+  "_frase": "introb_4"
+ },
+ "scene-013": {
+  "url": "https://youtu.be/LDHuwbF40qA",
+  "desde": 36,
+  "_frase": "introb_5"
+ },
+ "scene-014": {
+  "url": "https://youtu.be/6uT8wGtB3yQ",
+  "desde": 69,
+  "_frase": "introc_0"
+ },
+ "scene-015": {
+  "url": "https://youtu.be/7BnZhJg91RQ",
+  "desde": 149.6,
+  "_frase": "introc_1",
+  "_mano": true,
+  "_motivo": "pantalla de título negra entera"
+ },
+ "scene-016": {
+  "url": "https://youtu.be/K_03kFqWfqs",
+  "desde": 206,
+  "_frase": "introc_1"
+ },
+ "scene-017": {
+  "url": "https://youtu.be/Y2h_zzMnqdo",
+  "desde": 36,
+  "_frase": "introc_2"
+ },
+ "scene-018": {
+  "url": "https://youtu.be/QeJ6ANf5ejM",
+  "desde": 221,
+  "_frase": "p5_1",
+  "_mano": true,
+  "_motivo": "blanco al final (CH 233+)"
+ },
+ "scene-019": {
+  "url": "https://youtu.be/Y2h_zzMnqdo",
+  "desde": 6,
+  "_frase": "p5_1"
+ },
+ "scene-020": {
+  "url": "https://youtu.be/7BnZhJg91RQ",
+  "desde": 216,
+  "_frase": "p5_2"
+ },
+ "scene-021": {
+  "url": "https://youtu.be/Y2h_zzMnqdo",
+  "desde": 58,
+  "_frase": "p5_2"
+ },
+ "scene-022": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 81112,
+  "_frase": "p5_3"
+ },
+ "scene-023": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 62362,
+  "_frase": "p5_4",
+  "_mano": true,
+  "_motivo": "negro 7.2+ y solape con 075"
+ },
+ "scene-024": {
+  "url": "https://youtu.be/K_03kFqWfqs",
+  "desde": 74.6,
+  "_frase": "p5_4",
+  "_mano": true,
+  "_motivo": "negros (SQ oscuro)"
+ },
+ "scene-025": {
+  "url": "https://youtu.be/QeJ6ANf5ejM",
+  "desde": 285.6,
+  "_frase": "p5_5",
+  "_mano": true,
+  "_motivo": "negro 5.1-6.0; la luz de la Gracia (CH)"
+ },
+ "scene-026": {
+  "url": "https://youtu.be/22KtginHZr4",
+  "desde": 252,
+  "_frase": "p5b_0"
+ },
+ "scene-027": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 62413,
+  "_frase": "p5b_0"
+ },
+ "scene-028": {
+  "url": "https://youtu.be/3wQCfgdGfec",
+  "desde": 8,
+  "_frase": "p5b_1"
+ },
+ "scene-029": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 81085,
+  "_frase": "p5b_2"
+ },
+ "scene-030": {
+  "url": "https://youtu.be/3wQCfgdGfec",
+  "desde": 60,
+  "_frase": "p5b_3"
+ },
+ "scene-031": {
+  "url": "https://youtu.be/K_03kFqWfqs",
+  "desde": 104,
+  "_frase": "p5b_4"
+ },
+ "scene-032": {
+  "url": "https://youtu.be/hBhUUbpOAxg",
+  "desde": 8,
+  "_frase": "p5b_4"
+ },
+ "scene-033": {
+  "url": "https://youtu.be/K_03kFqWfqs",
+  "desde": 122.8,
+  "_frase": "p5b_4",
+  "_mano": true,
+  "_motivo": "negro 0-3.9"
+ },
+ "scene-034": {
+  "url": "https://youtu.be/r0d3NdsLw3c",
+  "desde": 16,
+  "_frase": "p5c_0"
+ },
+ "scene-035": {
+  "url": "https://youtu.be/K_03kFqWfqs",
+  "desde": 58,
+  "_frase": "p5c_0",
+  "_mano": true,
+  "_motivo": "negro 6.0+"
+ },
+ "scene-036": {
+  "url": "https://youtu.be/aU0hofRWcNk",
+  "desde": 44,
+  "_frase": "p5c_1",
+  "_mano": true,
+  "_motivo": "aviso «Stonesword Key was lost» + marca de agua SO"
+ },
+ "scene-037": {
+  "url": "https://youtu.be/hBhUUbpOAxg",
+  "desde": 48,
+  "_frase": "p5c_1"
+ },
+ "scene-038": {
+  "url": "https://youtu.be/aU0hofRWcNk",
+  "desde": 30,
+  "_frase": "p5c_2"
+ },
+ "scene-039": {
+  "url": "https://youtu.be/AeID0Nvn9Tc",
+  "desde": 465,
+  "_frase": "p5c_3"
+ },
+ "scene-040": {
+  "url": "https://youtu.be/q-YL48Rr7L0",
+  "desde": 90,
+  "_frase": "p4_0"
+ },
+ "scene-041": {
+  "url": "https://youtu.be/KDHLsqf1HPY",
+  "desde": 393,
+  "_frase": "p4_1"
+ },
+ "scene-042": {
+  "url": "https://youtu.be/d2FRpV9KrkY",
+  "desde": 556.6,
+  "_frase": "p4_2",
+  "_mano": true,
+  "_motivo": "ME antes del eco (el eco pasa al 044)"
+ },
+ "scene-043": {
+  "url": "https://youtu.be/KDHLsqf1HPY",
+  "desde": 404.6,
+  "_frase": "p4_2",
+  "_mano": true,
+  "_motivo": "solape con la cita 044 (LT)"
+ },
+ "scene-044": {
+  "url": "https://youtu.be/d2FRpV9KrkY",
+  "desde": 567.0,
+  "_frase": "p4_2",
+  "_mano": true,
+  "_motivo": "cita s_dectus: eco en ME 570-588 (recortado a 21 s: menú 588.5) · OJO: tras bajar, recortar el archivo a 21,0 s (ffmpeg -t 21) o asoma el menú; vel 0,95"
+ },
+ "scene-045": {
+  "url": "https://youtu.be/LDHuwbF40qA",
+  "desde": 64.2,
+  "_frase": "p4b_0",
+  "_mano": true,
+  "_motivo": "LT sin el rótulo «II. DEMIGODS»"
+ },
+ "scene-046": {
+  "url": "https://youtu.be/KDHLsqf1HPY",
+  "desde": 409.6,
+  "_frase": "p4b_0",
+  "_mano": true,
+  "_motivo": "negros + solape LT"
+ },
+ "scene-047": {
+  "url": "https://youtu.be/KDHLsqf1HPY",
+  "desde": 416,
+  "_frase": "p4b_0",
+  "_mano": true,
+  "_motivo": "MENÚ de pausa (ME 590)"
+ },
+ "scene-048": {
+  "url": "https://youtu.be/vTb5IJhL-w0",
+  "desde": 24,
+  "_frase": "p4b_1"
+ },
+ "scene-049": {
+  "url": "https://youtu.be/q-YL48Rr7L0",
+  "desde": 180,
+  "_frase": "p4b_2"
+ },
+ "scene-050": {
+  "url": "https://youtu.be/Huip3TdEOdU",
+  "desde": 2108,
+  "_frase": "p4b_2"
+ },
+ "scene-051": {
+  "url": "https://youtu.be/q-YL48Rr7L0",
+  "desde": 270,
+  "_frase": "p4b_3"
+ },
+ "scene-052": {
+  "url": "https://youtu.be/q-YL48Rr7L0",
+  "desde": 150,
+  "_frase": "p4b_3"
+ },
+ "scene-053": {
+  "url": "https://youtu.be/_us9nyKAWOc",
+  "desde": 56,
+  "_frase": "p4b_4"
+ },
+ "scene-054": {
+  "url": "https://youtu.be/_us9nyKAWOc",
+  "desde": 72,
+  "_frase": "p4b_4"
+ },
+ "scene-055": {
+  "url": "https://youtu.be/q-YL48Rr7L0",
+  "desde": 320,
+  "_frase": "p4b_5"
+ },
+ "scene-056": {
+  "url": "https://youtu.be/vhmkUYSyMfE",
+  "desde": 35.6,
+  "_frase": "p4c_0",
+  "_mano": true,
+  "_motivo": "negro 6.0+"
+ },
+ "scene-057": {
+  "url": "https://youtu.be/KNOGSI89eQo",
+  "desde": 1350,
+  "_frase": "p4c_0"
+ },
+ "scene-058": {
+  "url": "https://youtu.be/eN6004CgiCI",
+  "desde": 10.0,
+  "_frase": "p4c_0",
+  "_mano": true,
+  "_motivo": "cuadro de diálogo (FG 35); camino hacia Fia"
+ },
+ "scene-059": {
+  "url": "https://youtu.be/eN6004CgiCI",
+  "desde": 16.0,
+  "_frase": "p4c_1",
+  "_mano": true,
+  "_motivo": "negro 0-4.5 (TRN); Fia ante Godwyn"
+ },
+ "scene-060": {
+  "url": "https://youtu.be/vhmkUYSyMfE",
+  "desde": 148,
+  "_frase": "p4c_2",
+  "_mano": true,
+  "_motivo": "negro en GW 144-146"
+ },
+ "scene-061": {
+  "url": "https://youtu.be/AeID0Nvn9Tc",
+  "desde": 52.0,
+  "_frase": "p4c_3",
+  "_mano": true,
+  "_motivo": "aviso «Stonesword Key was lost with use» (BKC 47-51)"
+ },
+ "scene-062": {
+  "url": "https://youtu.be/AeID0Nvn9Tc",
+  "desde": 105,
+  "_frase": "p4c_3"
+ },
+ "scene-063": {
+  "url": "https://youtu.be/AeID0Nvn9Tc",
+  "desde": 195,
+  "_frase": "p4c_3"
+ },
+ "scene-064": {
+  "url": "https://youtu.be/rTz4PyJYphw",
+  "desde": 650,
+  "_frase": "p4c_4"
+ },
+ "scene-065": {
+  "url": "https://youtu.be/Huip3TdEOdU",
+  "desde": 2300,
+  "_frase": "p4d_0",
+  "_mano": true,
+  "_motivo": "4 planos fijos de Rogier seguidos"
+ },
+ "scene-066": {
+  "url": "https://youtu.be/EbTt4y1bEVc",
+  "desde": 491.6,
+  "_frase": "p4d_0",
+  "_mano": true,
+  "_motivo": "Rogier dice la frase (RS 493-501; menú 502)"
+ },
+ "scene-067": {
+  "url": "https://youtu.be/EbTt4y1bEVc",
+  "desde": 420,
+  "_frase": "p4d_0"
+ },
+ "scene-068": {
+  "url": "https://youtu.be/ocOp0QdSeos",
+  "desde": 400,
+  "_frase": "p4d_1",
+  "_mano": true,
+  "_motivo": "menú de diálogo + 4.º Rogier; Fia (lo que dice la voz)"
+ },
+ "scene-069": {
+  "url": "https://youtu.be/ocOp0QdSeos",
+  "desde": 20,
+  "_frase": "p4d_2"
+ },
+ "scene-070": {
+  "url": "https://youtu.be/QeJ6ANf5ejM",
+  "desde": 135,
+  "_frase": "p4d_3",
+  "_mano": true,
+  "_motivo": "mismo plano que 006 (Márika crucificada)"
+ },
+ "scene-071": {
+  "url": "https://youtu.be/QeJ6ANf5ejM",
+  "desde": 120,
+  "_frase": "p4d_3"
+ },
+ "scene-072": {
+  "url": "https://youtu.be/EzJCz_wEoDU",
+  "desde": 123,
+  "_frase": "p4d_4",
+  "_mano": true,
+  "_motivo": "visor de modelos 3D (fondo azul) en GT 93+"
+ },
+ "scene-073": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 81135,
+  "_frase": "p3_1"
+ },
+ "scene-074": {
+  "url": "https://youtu.be/8fnoPxleS9I",
+  "desde": 40,
+  "_frase": "p3_1"
+ },
+ "scene-075": {
+  "url": "https://youtu.be/el-j-bNGl1M",
+  "desde": 14.6,
+  "_frase": "p3_1",
+  "_mano": true,
+  "_motivo": "negro 3.0+ y solape con 023"
+ },
+ "scene-076": {
+  "url": "https://youtu.be/EzJCz_wEoDU",
+  "desde": 45,
+  "_frase": "p3_2"
+ },
+ "scene-077": {
+  "url": "https://youtu.be/el-j-bNGl1M",
+  "desde": 29.6,
+  "_frase": "p3_3",
+  "_mano": true,
+  "_motivo": "solape con la cita 079"
+ },
+ "scene-078": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 84130,
+  "_frase": "p3_3"
+ },
+ "scene-079": {
+  "url": "https://youtu.be/6208qZmD8M4",
+  "desde": 173.6,
+  "_frase": "p3_3",
+  "_mano": true,
+  "_motivo": "cita s_ansbach sincronizada (AN 174.6)"
+ },
+ "scene-080": {
+  "url": "https://youtu.be/8fnoPxleS9I",
+  "desde": 52,
+  "_frase": "p3b_0"
+ },
+ "scene-081": {
+  "url": "https://youtu.be/el-j-bNGl1M",
+  "desde": 99.6,
+  "_frase": "p3b_0",
+  "_mano": true,
+  "_motivo": "solape con la cita 079"
+ },
+ "scene-082": {
+  "url": "https://youtu.be/el-j-bNGl1M",
+  "desde": 110,
+  "_frase": "p3b_1"
+ },
+ "scene-083": {
+  "url": "https://youtu.be/6208qZmD8M4",
+  "desde": 200,
+  "_frase": "p3b_1"
+ },
+ "scene-084": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 40,
+  "_frase": "p3b_2"
+ },
+ "scene-085": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 296,
+  "_frase": "p3b_2"
+ },
+ "scene-086": {
+  "url": "https://youtu.be/6uT8wGtB3yQ",
+  "desde": 54,
+  "_frase": "p3b_3",
+  "_mano": true,
+  "_motivo": "Messmer quema a los cornamentados (lo que dice la voz) + solape con 087"
+ },
+ "scene-087": {
+  "url": "https://youtu.be/INoq5UMCr-o",
+  "desde": 9.0,
+  "_frase": "p3b_3",
+  "_mano": true,
+  "_motivo": "cita s_cornamentado sincronizada (HO 13.78)"
+ },
+ "scene-088": {
+  "url": "https://youtu.be/INoq5UMCr-o",
+  "desde": 104,
+  "_frase": "p3c_0"
+ },
+ "scene-089": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 81065,
+  "_frase": "p3c_0"
+ },
+ "scene-090": {
+  "url": "https://youtu.be/INoq5UMCr-o",
+  "desde": 370,
+  "_frase": "p3c_1"
+ },
+ "scene-091": {
+  "url": "https://youtu.be/Sfo5u4vWJ-4",
+  "desde": 50,
+  "_frase": "p3c_1"
+ },
+ "scene-092": {
+  "url": "https://youtu.be/8fnoPxleS9I",
+  "desde": 20,
+  "_frase": "p3c_2"
+ },
+ "scene-093": {
+  "url": "https://youtu.be/kS5bYCb3ZRg",
+  "desde": 135,
+  "_frase": "p3c_3"
+ },
+ "scene-094": {
+  "url": "https://youtu.be/kS5bYCb3ZRg",
+  "desde": 150,
+  "_frase": "p3c_3"
+ },
+ "scene-095": {
+  "url": "https://youtu.be/Huip3TdEOdU",
+  "desde": 2480,
+  "_frase": "p3c_4"
+ },
+ "scene-096": {
+  "url": "https://youtu.be/Huip3TdEOdU",
+  "desde": 2500,
+  "_frase": "p3c_4"
+ },
+ "scene-097": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 83680,
+  "_frase": "p3c_5"
+ },
+ "scene-098": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57695,
+  "_frase": "p2_0"
+ },
+ "scene-099": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 24,
+  "_frase": "p2_1"
+ },
+ "scene-100": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57640,
+  "_frase": "p2_2"
+ },
+ "scene-101": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57670,
+  "_frase": "p2_2"
+ },
+ "scene-102": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57767,
+  "_frase": "p2_3"
+ },
+ "scene-103": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57875,
+  "_frase": "p2_4",
+  "_mano": true,
+  "_motivo": "noche azul casi negra; Centinela"
+ },
+ "scene-104": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57791,
+  "_frase": "p2_5"
+ },
+ "scene-105": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57899,
+  "_frase": "p2_5"
+ },
+ "scene-106": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 58038,
+  "_frase": "p2b_0"
+ },
+ "scene-107": {
+  "url": "https://youtu.be/iKCoZEBuqPI",
+  "desde": 52.6,
+  "_frase": "p2b_1",
+  "_mano": true,
+  "_motivo": "la Trenza dentro del tronco (sin el aviso de 64+)"
+ },
+ "scene-108": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 92,
+  "_frase": "p2b_1"
+ },
+ "scene-109": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 104,
+  "_frase": "p2b_2"
+ },
+ "scene-110": {
+  "url": "https://youtu.be/iKCoZEBuqPI",
+  "desde": 24,
+  "_frase": "p2b_3"
+ },
+ "scene-111": {
+  "url": "https://youtu.be/iKCoZEBuqPI",
+  "desde": 33,
+  "_frase": "p2b_3"
+ },
+ "scene-112": {
+  "url": "https://youtu.be/d2FRpV9KrkY",
+  "desde": 1072,
+  "_frase": "p2b_4"
+ },
+ "scene-113": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 199.6,
+  "_frase": "p2b_4",
+  "_mano": true,
+  "_motivo": "2.º plano fijo de Melina seguido"
+ },
+ "scene-114": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 58283,
+  "_frase": "p2b_5"
+ },
+ "scene-115": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 58331,
+  "_frase": "p2b_5"
+ },
+ "scene-116": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 320,
+  "_frase": "p2c_0"
+ },
+ "scene-117": {
+  "url": "https://youtu.be/QeJ6ANf5ejM",
+  "desde": 254,
+  "_frase": "p2c_0",
+  "_mano": true,
+  "_motivo": "negro 6.9+; los castigados (CH)"
+ },
+ "scene-118": {
+  "url": "https://youtu.be/rTz4PyJYphw",
+  "desde": 550,
+  "_frase": "p2c_1",
+  "_mano": true,
+  "_motivo": "repetía el árbol rojo del 089; el Árbol Áureo ardiendo"
+ },
+ "scene-119": {
+  "url": "https://youtu.be/c_KJF5Z9B9w",
+  "desde": 140,
+  "_frase": "p2c_2"
+ },
+ "scene-120": {
+  "url": "https://youtu.be/-7P1VNhon6E",
+  "desde": 57680,
+  "_frase": "p2c_2"
+ },
+ "scene-121": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 226,
+  "_frase": "p2c_3",
+  "_mano": true,
+  "_motivo": "rótulo del autor + la voz habla de Hewg"
+ },
+ "scene-122": {
+  "url": "https://youtu.be/Huip3TdEOdU",
+  "desde": 2216,
+  "_frase": "p1_0"
+ },
+ "scene-123": {
+  "url": "https://youtu.be/QSF8X-0GiuU",
+  "desde": 112,
+  "_frase": "p1_1"
+ },
+ "scene-124": {
+  "url": "https://youtu.be/QSF8X-0GiuU",
+  "desde": 140,
+  "_frase": "p1_2"
+ },
+ "scene-125": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 137.4,
+  "_frase": "p1_2",
+  "_mano": true,
+  "_motivo": "solape con 134 (HL); sin el aviso de equipo de HT 136-137"
+ },
+ "scene-126": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 20,
+  "_frase": "p1_3"
+ },
+ "scene-127": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 40,
+  "_frase": "p1_3"
+ },
+ "scene-128": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 62,
+  "_frase": "p1_4"
+ },
+ "scene-129": {
+  "url": "https://youtu.be/_CafqPRdFvY",
+  "desde": 15.6,
+  "_frase": "p1_5",
+  "_mano": true,
+  "_motivo": "solape con la cita 130"
+ },
+ "scene-130": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 141.9,
+  "_frase": "p1_5",
+  "_mano": true,
+  "_motivo": "cita s_plegaria sincronizada (HS 143.0)"
+ },
+ "scene-131": {
+  "url": "https://youtu.be/_CafqPRdFvY",
+  "desde": 24.0,
+  "_frase": "p1b_0",
+  "_mano": true,
+  "_motivo": "solape con la cita 130"
+ },
+ "scene-132": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 150,
+  "_frase": "p1b_0"
+ },
+ "scene-133": {
+  "url": "https://youtu.be/QhvFUsB9CIM",
+  "desde": 56,
+  "_frase": "p1b_0"
+ },
+ "scene-134": {
+  "url": "https://youtu.be/QhvFUsB9CIM",
+  "desde": 14,
+  "_frase": "p1b_1"
+ },
+ "scene-135": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 172,
+  "_frase": "p1b_2"
+ },
+ "scene-136": {
+  "url": "https://youtu.be/QhvFUsB9CIM",
+  "desde": 40.0,
+  "_frase": "p1b_3",
+  "_mano": true,
+  "_motivo": "4 planos de Alice seguidos"
+ },
+ "scene-137": {
+  "url": "https://youtu.be/78P3LeIpzUM",
+  "desde": 13,
+  "_frase": "p1b_3"
+ },
+ "scene-138": {
+  "url": "https://youtu.be/0exgahfq0iE",
+  "desde": 798.6,
+  "_frase": "p1b_3",
+  "_mano": true,
+  "_motivo": "cita s_ella_lo_desea sincronizada (HN 799.66)"
+ },
+ "scene-139": {
+  "url": "https://youtu.be/78P3LeIpzUM",
+  "desde": 22,
+  "_frase": "p1c_0"
+ },
+ "scene-140": {
+  "url": "https://youtu.be/78P3LeIpzUM",
+  "desde": 31,
+  "_frase": "p1c_0"
+ },
+ "scene-141": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 30,
+  "_frase": "p1c_1"
+ },
+ "scene-142": {
+  "url": "https://youtu.be/fBR5XJMPnXM",
+  "desde": 516,
+  "_frase": "p1c_2"
+ },
+ "scene-143": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 100,
+  "_frase": "p1c_2"
+ },
+ "scene-144": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 178,
+  "_frase": "p1c_3",
+  "_mano": true,
+  "_motivo": "solape con la cita 145"
+ },
+ "scene-145": {
+  "url": "https://youtu.be/fBR5XJMPnXM",
+  "desde": 575.5,
+  "_frase": "p1c_3",
+  "_mano": true,
+  "_motivo": "cita s_roderika sincronizada (RK 576.7)"
+ },
+ "scene-146": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 188.4,
+  "_frase": "p1d_0",
+  "_mano": true,
+  "_motivo": "solape con la cita 145"
+ },
+ "scene-147": {
+  "url": "https://youtu.be/yr70M7htIyI",
+  "desde": 195,
+  "_frase": "p1d_0"
+ },
+ "scene-148": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 250,
+  "_frase": "p1d_1"
+ },
+ "scene-149": {
+  "url": "https://youtu.be/QhvFUsB9CIM",
+  "desde": 66,
+  "_frase": "p1d_2"
+ },
+ "scene-150": {
+  "url": "https://youtu.be/Huip3TdEOdU",
+  "desde": 2228,
+  "_frase": "p1d_2"
+ },
+ "scene-151": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 334,
+  "_frase": "p1d_3"
+ },
+ "scene-152": {
+  "url": "https://youtu.be/0exgahfq0iE",
+  "desde": 740,
+  "_frase": "p1d_3"
+ },
+ "scene-153": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 344,
+  "_frase": "p1d_4"
+ },
+ "scene-154": {
+  "url": "https://youtu.be/rTz4PyJYphw",
+  "desde": 572,
+  "_frase": "cierre_0"
+ },
+ "scene-155": {
+  "url": "https://youtu.be/q-YL48Rr7L0",
+  "desde": 340,
+  "_frase": "cierre_0"
+ },
+ "scene-156": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 235.6,
+  "_frase": "cierre_0",
+  "_mano": true,
+  "_motivo": "Godfrey ≠ «un herrero encadenado»"
+ },
+ "scene-157": {
+  "url": "https://youtu.be/rTz4PyJYphw",
+  "desde": 400,
+  "_frase": "cierre_1"
+ },
+ "scene-158": {
+  "url": "https://youtu.be/l9OgRfXFHBU",
+  "desde": 70,
+  "_frase": "cierre_2"
+ },
+ "scene-159": {
+  "url": "https://youtu.be/znTaPxOF9tM",
+  "desde": 130,
+  "_frase": "cierre_2",
+  "_mano": true,
+  "_motivo": "mismo plano que 158"
+ },
+ "scene-160": {
+  "url": "https://youtu.be/znTaPxOF9tM",
+  "desde": 46,
+  "_frase": "cierre_3"
+ },
+ "scene-161": {
+  "url": "https://youtu.be/kEhB6LuFQMM",
+  "desde": 30,
+  "_frase": "cierre_3",
+  "_mano": true,
+  "_motivo": "negro 2.4-4.2; dormitorio de Márika (CW)"
+ },
+ "scene-162": {
+  "url": "https://youtu.be/L4zVRGHc1yQ",
+  "desde": 162,
+  "_frase": "cierreb_0"
+ },
+ "scene-163": {
+  "url": "https://youtu.be/L4zVRGHc1yQ",
+  "desde": 186,
+  "_frase": "cierreb_0"
+ },
+ "scene-164": {
+  "url": "https://youtu.be/jTMOQgJiwuc",
+  "desde": 96,
+  "_frase": "cierreb_1"
+ },
+ "scene-165": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 20,
+  "_frase": "cierreb_1"
+ },
+ "scene-166": {
+  "url": "https://youtu.be/7BnZhJg91RQ",
+  "desde": 111,
+  "_frase": "cierreb_2",
+  "_mano": true,
+  "_motivo": "negro al final"
+ },
+ "scene-167": {
+  "url": "https://youtu.be/KDHLsqf1HPY",
+  "desde": 600,
+  "_frase": "cierreb_3"
+ },
+ "scene-168": {
+  "url": "https://youtu.be/KDHLsqf1HPY",
+  "desde": 660,
+  "_frase": "cierreb_3"
+ },
+ "scene-169": {
+  "url": "https://youtu.be/XdYkyHQy4yI",
+  "desde": 40,
+  "_frase": "cierreb_4"
+ }
+}

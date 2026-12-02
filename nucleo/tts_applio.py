@@ -2,7 +2,8 @@
 """Voz con Applio (Edge TTS + conversión RVC), la voz de Crónicas de Warcraft. Lo llama tts_gen.py cuando guion.py trae
 VOZ["motor"] = "applio".
 
-guion.py:  VOZ = dict(motor="applio", tts_voice="fr-FR-RemyMultilingualNeural", rvc="RemyOriginal",
+2-dic-2026: Microsoft retiró fr-FR-RemyMultilingualNeural (lee el español en francés) → base es-MX-JorgeNeural (docs/voz.md).
+guion.py:  VOZ = dict(motor="applio", tts_voice="es-MX-JorgeNeural", rvc="RemyOriginal",
                       pitch=0, rate=0, idioma="es", referencia="<wav de muestra para la similitud de tts_select>")
 Mismos parámetros que usaba el sistema viejo (C:\\googleimagenes\\applio-client.js): index_rate 0.75, protect 0.5,
 f0 rmvpe, sin índice, contentvec. Edge TTS necesita internet; RVC corre en la GPU (no a la vez que un render ni Chatterbox).
@@ -86,7 +87,7 @@ def generar(frases, seeds, solo, out, voz=None):
     pth = ruta_pth(v.get("rvc", "RemyOriginal"))
     if not os.path.exists(pth):
         raise SystemExit(f"Applio: no existe el modelo RVC {pth}")
-    job = dict(tts_voice=v.get("tts_voice", "fr-FR-RemyMultilingualNeural"), rate=int(v.get("rate", 0)),
+    job = dict(tts_voice=v.get("tts_voice", "es-MX-JorgeNeural"), rate=int(v.get("rate", 0)),
                pitch=int(v.get("pitch", 0)), index_rate=v.get("index_rate", 0.75), protect=v.get("protect", 0.5),
                pth=pth, trabajos=trabajos)
     print(f"Applio: {len(trabajos)} frases con {os.path.basename(pth)} sobre {job['tts_voice']}", flush=True)

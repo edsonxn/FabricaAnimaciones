@@ -189,6 +189,17 @@ def tts(texto, seed, prev="", sig="", voice_id=None):
     raise SystemExit(f"ElevenLabs {r.status_code} (cuenta {cuentas()[_activa][0]}): {r.text[:300]}")
 
 
+def _tono(src, dst, semitonos):
+    """Baja/sube el tono `semitonos` sin cambiar la duración (ffmpeg rubberband, calidad alta, formantes desplazados = voz más grave
+    de verdad, no solo «más lenta»). Mismo sample rate y mono, como las tomas normales."""
+    import subprocess
+    sr = sf.info(src).samplerate
+    r = 2 ** (semitonos / 12)
+    subprocess.run([os.path.join(r"C:\ffmpeg\bin", "ffmpeg.exe"), "-y", "-loglevel", "error", "-i", src,
+                    "-af", f"rubberband=pitch={r:.6f}:pitchq=quality:formant=shifted", "-ar", str(sr), "-ac", "1", dst],
+                   check=True)
+
+
 def generar(frases, seeds, solo, out):
     todas = list(seeds)
     seeds = seeds[:config.VOZ.get("tomas", 1)]
@@ -203,6 +214,23 @@ def generar(frases, seeds, solo, out):
             path = f"{out}/{key}_s{seed}.wav"
             if not os.path.exists(path):
                 pend.append((n, key, texto, seed, path))
+    # VOZ["semitonos"] = -2 (2-dic-2026, el usuario con Remy Eleven: «bájale un poco el pitch para que suene más grave»):
+    # ElevenLabs no tiene pitch; la toma CRUDA se guarda en <out>/_crudo/ y la de cands/ sale con rubberband (formantes incluidos).
+    # Cambiar el valor y volver a correr `voz` rehace el tono desde el crudo SIN gastar créditos (borra antes los .wav de cands/).
+    st = float(config.VOZ.get("semitonos") or 0)
+    crudo_dir = os.path.join(out, "_crudo")
+    if st:
+        os.makedirs(crudo_dir, exist_ok=True)
+    sigue = []
+    for p in pend:
+        crudo = os.path.join(crudo_dir, os.path.basename(p[4]))
+        if st and os.path.exists(crudo):
+            _tono(crudo, p[4], st)
+        else:
+            sigue.append(p)
+    if len(sigue) < len(pend):
+        print(f"ElevenLabs: {len(pend) - len(sigue)} tomas rehechas desde _crudo/ con {st:+g} semitonos (sin créditos)")
+    pend = sigue
     if not pend:
         print("ElevenLabs: nada pendiente")
         return
@@ -234,7 +262,12 @@ def generar(frases, seeds, solo, out):
                 texto = sin_etiquetas(config.FRASES_TTS.get(key, texto), voz_de(key))   # con las etiquetas [..] que config quitó del guion
             mp3, costo = tts(texto, seed, prev, sig, voice_id=voz_de(key))
             y, sr = librosa.load(io.BytesIO(mp3), sr=None, mono=True)
-            sf.write(path, y, sr)
+            if st:
+                crudo = os.path.join(crudo_dir, os.path.basename(path))
+                sf.write(crudo, y, sr)
+                _tono(crudo, path, st)
+            else:
+                sf.write(path, y, sr)
             gasto += costo
             cta = cuentas()[_activa_clon if voz_de(key) in clones.values() else _activa][0]
             log.append(dict(key=key, seed=seed, chars=len(texto), costo=costo, cuenta=cta, modelo=mod,

@@ -76,7 +76,8 @@ usuario prefiere el original de ElevenLabs para los dos canales. Elegida entre 8
   `VOZ_APPLIO` y `FONETICA_APPLIO` de guion.py (ya en la plantilla), sin corchetes; las demás, ElevenLabs. Reglas de Applio en
   esas frases: < ~200 caracteres, nunca de 1-3 palabras, nombres ingleses en `FONETICA_APPLIO`. La mezcla del video usa la
   cadena de ElevenLabs para todo: oír que la voz vieja no quede más fuerte o más opaca que Johnny.
-- **Remy Eleven** = clon instantáneo de la voz Applio en ElevenLabs (cuenta 3 `sm2N86ydG2QhV8LIVa9b`, cuenta 2
+- **Remy Eleven** = clon instantáneo de la voz Applio en ElevenLabs (cuenta 3 `sm2N86ydG2QhV8LIVa9b`, cuenta 4 `85fXV7fDzTkc42RZ8wJT`
+  desde el 2-dic, cuenta 2
   `Syrb04Gbt8V9UQZNUAmw`; la 1 es «payg», `paid_plan_required`), con corchetes; `VOZ["por_cuenta"]` en `tts_eleven` (sus frases
   llevan su propio puntero de cuenta: Johnny sigue en la 1). En la plantilla: `VOZ_POR_FRASE = {...: VOZ_REMY_ELEVEN}`.
 - **Primer video de Warcraft con Johnny = video del cambio de voz, con TRES voces** (el usuario, 2-nov-2026):
@@ -147,7 +148,22 @@ se quedó con la A). El loudness final sigue a -14 LUFS.
 ## REGLA: voz Applio (Crónicas de Warcraft) = FONÉTICA para el inglés (el usuario, 13-oct-2026)
 - **`idioma_voz` NO basta (el usuario, 12-nov-2026: «Ochenta suscriptores, Yorsh.» y «Quita la interfaz, si quieres» sonaron en inglés y pasaron):** nombres de quien comenta al inicio o al final de la oración (Yorsh, Fetixe, Arnold…) y las oraciones de 2-4 palabras seguidas arrastran a Applio al inglés. Tras `seleccionar`, Whisper con idioma AUTOMÁTICO por ventanas de 3 s (paso 1,5 s) sobre TODAS las tomas: `videos/wow_forever_experiencia/_check_nombres.py`; toda ventana con p(es) < 0,8 se oye y se reescribe (nombre en medio de la oración: «Un compañero, Yorsh, nos sigue…»).
 - **Nunca una oración de 1-2 palabras suelta (el usuario, 12-nov-2026, `wow_forever_experiencia`: «la palabra gratis la dice mal, en inglés»):** Applio (Edge multilingüe) lee en inglés las oraciones cortas sueltas aunque sean españolas («Gratis.», «Literalmente.», «Vívelo.», «Muere bien.», «Saluda.»), y `idioma_voz` no siempre lo caza. Se unen con coma o «y» a la oración vecina («siéntate y saluda», «gratis, gratis de verdad, y no cuesta…»). Antes de `voz`, busca en el guion toda oración de ≤ 2 palabras que no sea «Número N.» y reescríbela.
-Applio = Edge TTS `fr-FR-RemyMultilingualNeural` + RVC. La voz base es **multilingüe**: una palabra en inglés la hace cambiar de
+- **2-dic-2026: Microsoft RETIRÓ `fr-FR-RemyMultilingualNeural` de Edge** (ya no sale en `edge_tts.list_voices()`; si se pide,
+  lee el español con fonética FRANCESA y `seleccionar` rechaza las 161 frases con p(es) ≈ 0). Las multilingües que no son en-US
+  (de-DE Florian, it-IT Giuseppe) también leen ya en su idioma. Probadas con RVC RemyOriginal (similitud ECAPA con la Remy
+  publicada): **`es-MX-JorgeNeural` 0,87 (elegida, `wow_bandas_9dic`)** · es-ES Álvaro 0,866 · en-US Andrew multilingüe 0,865 ·
+  en-US Brian 0,77. Muestra: `videos/wow_bandas_9dic/previews/voz_base_muestras.mp4`. Lo de abajo sobre «multilingüe» vale
+  para la base vieja; con Jorge (monolingüe español) las palabras inglesas se leen a la española: la FONETICA sigue igual.
+  **DECISIÓN DEL USUARIO (2-dic-2026): Crónicas de Warcraft = REMY ELEVEN** (clon de la voz Applio en ElevenLabs, cuenta 3
+  `sm2N86ydG2QhV8LIVa9b`, cuenta 2 `Syrb04Gbt8V9UQZNUAmw`), tono ORIGINAL (probó -2 semitonos y no), «al menos es más real y tiene
+  pronunciación perfecta». Oyó Jorge+Remy / Remy Eleven / Johnny (`previews/voz_eleven_muestras.mp4`). Actualizar edge-tts NO
+  la regresa (7.4.2 probada: el servidor contesta «Remy» con la voz de Henri). Guion: `VOZ = dict(motor="elevenlabs",
+  voice_id=VOZ_REMY_ELEVEN, por_cuenta={2: …, 3: …}, modelo="eleven_v4_turbo", …)`, `FONETICA = {}`, corchetes sobrios, sin
+  `VOZ_POR_FRASE`; ejemplo `videos/wow_bandas_9dic/guion.py`. Costo ≈ 0,2 créditos/carácter (25 min ≈ 4 100): el clon solo vive
+  en las cuentas 2 (pago fallido), 3 y **4 (`85fXV7fDzTkc42RZ8wJT`, clonado el 2-dic con la MISMA muestra del de la 3, por orden del usuario;
+  `canales/voces_prueba/warcraft_eleven/_clonar_cuenta4.py`; similitud ECAPA 0,731 frente a 0,721 del de la 3)**: `por_cuenta` lleva las tres. `VOZ["semitonos"]` existe en
+  `tts_eleven` (crudo en `cands/_crudo/`, rubberband) por si algún día se pide otro tono.
+Applio = Edge TTS `fr-FR-RemyMultilingualNeural` (hasta el 2-dic-2026) + RVC. La voz base es **multilingüe**: una palabra en inglés la hace cambiar de
 idioma («Overgear» leído como se escribe) y una frase suelta muy corta sale con acento de otro idioma («Oficialmente.» →
 portugués, «Guarda ese dato.» → italiano). Al revés que ElevenLabs, aquí SÍ hay fonética:
 - `FONETICA = {"Overgear": "Óverguir", "Forever": "Foréver", ...}` en guion.py: `config.py` la aplica solo al texto del TTS

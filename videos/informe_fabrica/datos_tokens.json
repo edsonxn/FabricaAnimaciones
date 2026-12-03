@@ -1,0 +1,86 @@
+{
+ "jefe": {
+  "pasos": 291,
+  "in": 652,
+  "cr": 56106156,
+  "out": 172340,
+  "cc": 759836,
+  "cc5": 0,
+  "cc1h": 759836,
+  "tools": 284,
+  "costo_usd": 20.75,
+  "procesados": 57038984
+ },
+ "investigacion": {
+  "pasos": 46,
+  "in": 98,
+  "cr": 8506683,
+  "out": 55865,
+  "cc": 243320,
+  "cc5": 243320,
+  "cc1h": 0,
+  "tools": 57,
+  "costo_usd": 4.04,
+  "procesados": 8805966
+ },
+ "efectos": {
+  "pasos": 151,
+  "in": 312,
+  "cr": 25900649,
+  "out": 156321,
+  "cc": 758403,
+  "cc5": 758403,
+  "cc1h": 0,
+  "tools": 214,
+  "costo_usd": 12.1,
+  "procesados": 26815685
+ },
+ "clips": {
+  "pasos": 260,
+  "in": 552,
+  "cr": 48951162,
+  "out": 190462,
+  "cc": 1394933,
+  "cc5": 1394933,
+  "cc1h": 0,
+  "tools": 305,
+  "costo_usd": 20.58,
+  "procesados": 50537109
+ },
+ "pegatinas": {
+  "pasos": 32,
+  "in": 64,
+  "cr": 4075353,
+  "out": 21380,
+  "cc": 118437,
+  "cc5": 118437,
+  "cc1h": 0,
+  "tools": 34,
+  "costo_usd": 1.84,
+  "procesados": 4215234
+ },
+ "animaciones": {
+  "pasos": 37,
+  "in": 74,
+  "cr": 6552672,
+  "out": 76795,
+  "cc": 196932,
+  "cc5": 196932,
+  "cc1h": 0,
+  "tools": 48,
+  "costo_usd": 3.83,
+  "procesados": 6826473
+ },
+ "TOTAL": {
+  "pasos": 817,
+  "in": 1752,
+  "cr": 150092675,
+  "out": 673163,
+  "cc": 3471861,
+  "cc5": 2712025,
+  "cc1h": 759836,
+  "tools": 942,
+  "costo_usd": 63.13,
+  "procesados": 154239451
+ }
+}

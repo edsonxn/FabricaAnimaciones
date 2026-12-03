@@ -1,0 +1,223 @@
+# -*- coding: utf-8 -*-
+"""Mapa de PAPEL ORIGINAL del continente para las tomas generales del Atlas 3D (regla del usuario, 2-dic-2026):
+la base es la pintura vieja del continente (pergamino amarillo del juego) y SOLO las zonas de las que habla la voz suben
+en losa con su mapa de zona original (el recorte de teselas de Wowhead de ../../mapas/<rect>.jpg, en las mismas u,v).
+
+  python atlas/papel/papel.py            → papel/_ajuste.json, papel/<rect>_papel.jpg, papel/zonas.json
+1. AJUSTE: cada pintura (kalimdor_original.jpg = Forever enus 1022x668; reinos_este_original.jpg = eses 1024x683) se alinea
+   con el LIENZO de Wowhead (coordenadas de _pins.json) por correlación de máscaras de tierra contra mapas/mundo_ruta.jpg.
+2. PAPEL: para cada rect de mapas/_rects.json se arma la pintura en esas mismas u,v desde las versiones ×4 (Real-ESRGAN),
+   con los rótulos de mar borrados (inpaint); entre continentes, fundido en mar abierto.
+3. ZONAS: contorno de cada zona = relleno hasta las líneas de frontera de la pintura ORIGINAL (semilla = un pin de la zona),
+   en coordenadas del lienzo → `tomas.py` lo pasa a u,v de cada rect.
+"""
+import json
+import os
+
+import cv2
+import numpy as np
+from PIL import Image
+
+AQ = os.path.dirname(os.path.abspath(__file__))
+V = os.path.dirname(os.path.dirname(AQ))
+RECTS = json.load(open(os.path.join(V, "mapas", "_rects.json"), encoding="utf-8"))
+PINS = {k: v for k, v in json.load(open(os.path.join(V, "_pins.json"), encoding="utf-8")).items() if not k.startswith("_")}
+PINS.update({"vigias": [20287, 10028], "thaurissan": [39460, 21528], "chronalis": [20873, 24258], "somnus": [41161, 24526],
+             "axtroz": [41005, 18197]})          # los mismos que añade tomas.py
+PINT = {"kalimdor": ("kalimdor_original.jpg", "kalimdor_4k.jpg", (330, 40, 760, 640)),
+        "reinos_este": ("reinos_este_original.jpg", "reinos_este_4k.jpg", (300, 20, 680, 420))}
+# rótulos del MAR (px de la pintura original) que se borran; los de continente se quedan («Kalimdor», «Reinos del Este»)
+ROTULOS = {"kalimdor": [(205, 125, 355, 222), (745, 345, 875, 440)],
+           "reinos_este": [(210, 285, 352, 350), (690, 248, 830, 302)]}
+# rótulos de CONTINENTE (sobre la tierra; de cerca son letras gigantes): se borran solo los trazos oscuros de las letras
+LETRAS = {"kalimdor": [(362, 322, 652, 360)], "reinos_este": [(376, 372, 590, 446)]}
+MAR_LIMPIO = {"kalimdor": (770, 90, 950, 280), "reinos_este": (790, 340, 970, 520)}   # px de la pintura original
+MR = RECTS["mundo_ruta"]["rect"]          # mundo_ruta.jpg = lienzo [[12000, 8500], [42500, 25656]] a 3812 px
+
+
+def mascara_lienzo(F):
+    m = np.asarray(Image.open(os.path.join(V, "mapas", "mundo_ruta.jpg")).convert("RGB"))
+    m = cv2.resize(m, (m.shape[1] // F, m.shape[0] // F), interpolation=cv2.INTER_AREA).astype(int)
+    R, G, B = m[..., 0], m[..., 1], m[..., 2]
+    return (~((B > R + 15) & (B >= G - 5))).astype(np.float32) * 2 - 1
+
+
+def mascara_pintura(f):
+    a = np.asarray(Image.open(os.path.join(AQ, f)).convert("RGB")).astype(int)
+    return ((np.maximum(a[..., 0], a[..., 1]) - a[..., 2]) > 75).astype(np.float32) * 2 - 1
+
+
+def ajustar():
+    """lienzo X = ax·px + bx, Y = ax·py + by (px de la pintura original)."""
+    out = {}
+    esc_lz = (MR[1][0] - MR[0][0]) / 3812
+    for F, pasos in ((4, np.arange(.6, 1.8, .02)), (2, None)):
+        L = mascara_lienzo(F); PAD = 1200 // F
+        Lp = cv2.copyMakeBorder(L, PAD, PAD, PAD, PAD, cv2.BORDER_CONSTANT, value=-1)
+        for n, (orig, _, caja) in PINT.items():
+            x0, y0, x1, y1 = caja
+            T = mascara_pintura(orig)[y0:y1, x0:x1]
+            ss = pasos if pasos is not None else np.arange(out[n]["s4"] * 2 - .04, out[n]["s4"] * 2 + .041, .005)
+            best = None
+            for s in ss:
+                t = cv2.resize(T, (int(round(T.shape[1] * s)), int(round(T.shape[0] * s))), interpolation=cv2.INTER_AREA)
+                if t.shape[0] >= Lp.shape[0] or t.shape[1] >= Lp.shape[1]:
+                    continue
+                r = cv2.matchTemplate(Lp, t, cv2.TM_CCOEFF_NORMED)
+                _, v, _, loc = cv2.minMaxLoc(r)
+                if best is None or v > best[0]:
+                    best = (v, s, loc, t.shape)
+            v, s, (lx, ly), sh = best
+            sx, sy = sh[1] / T.shape[1], sh[0] / T.shape[0]          # escala real tras el redondeo
+            k = esc_lz * F
+            d = out.setdefault(n, {})
+            d.update(score=round(float(v), 4), ax=k * sx, ay=k * sy, bx=MR[0][0] + k * (lx - PAD - sx * x0),
+                     by=MR[0][1] + k * (ly - PAD - sy * y0))
+            if F == 4:
+                d["s4"] = float(s)
+            print(f"ajuste F={F} {n}: score {v:.3f} escala {s:.3f}")
+    json.dump(out, open(os.path.join(AQ, "_ajuste.json"), "w"), indent=1)
+    return out
+
+
+def limpias(aj):
+    """pinturas ×4 con los rótulos del mar borrados."""
+    out = {}
+    for n, (orig, k4, _) in PINT.items():
+        im = cv2.imread(os.path.join(AQ, k4))
+        h0, w0 = cv2.imread(os.path.join(AQ, orig)).shape[:2]
+        fx, fy = im.shape[1] / w0, im.shape[0] / h0
+        m = np.zeros(im.shape[:2], np.uint8)
+        for x0, y0, x1, y1 in ROTULOS[n]:
+            m[int(y0 * fy):int(y1 * fy), int(x0 * fx):int(x1 * fx)] = 255
+        peq0 = cv2.resize(im, (w0, h0), interpolation=cv2.INTER_AREA)
+        Lq = cv2.cvtColor(peq0, cv2.COLOR_BGR2LAB)[..., 0].astype(np.float32) / 255
+        oscuro = (Lq < cv2.GaussianBlur(Lq, (0, 0), 5) - .025).astype(np.uint8)
+        mq = np.zeros((h0, w0), np.uint8)
+        for x0, y0, x1, y1 in LETRAS[n]:
+            mq[y0:y1, x0:x1] = oscuro[y0:y1, x0:x1]
+        mq = cv2.dilate(mq, np.ones((3, 3), np.uint8), iterations=3) * 255
+        m = np.maximum(m, cv2.resize(mq, (im.shape[1], im.shape[0]), interpolation=cv2.INTER_NEAREST))
+        # el inpaint de áreas grandes deja manchas lisas: se hace a 1/4 y se suma el grano del pergamino de alrededor
+        peq = cv2.resize(im, (w0, h0), interpolation=cv2.INTER_AREA)
+        mp = cv2.resize(m, (w0, h0), interpolation=cv2.INTER_NEAREST)
+        rel = cv2.inpaint(peq, mp, 9, cv2.INPAINT_TELEA)
+        grande = cv2.resize(rel, (im.shape[1], im.shape[0]), interpolation=cv2.INTER_CUBIC)
+        # grano del pergamino: un parche de mar LIMPIO (sin rótulos) repetido en espejo (antes un np.roll de la imagen
+        # entera: copiaba «THE VEILED SEA» encima de «KALIMDOR»)
+        x0, y0, x1, y1 = [int(round(q * f)) for q, f in zip(MAR_LIMPIO[n], (fx, fy, fx, fy))]
+        par = im[y0:y1, x0:x1].astype(np.float32)
+        par = par - cv2.GaussianBlur(par, (0, 0), 6)
+        par = np.concatenate([par, par[:, ::-1]], 1); par = np.concatenate([par, par[::-1]], 0)
+        ruido = np.tile(par, (im.shape[0] // par.shape[0] + 1, im.shape[1] // par.shape[1] + 1, 1))[:im.shape[0], :im.shape[1]]
+        grande = np.clip(grande.astype(np.float32) + ruido * .8, 0, 255).astype(np.uint8)
+        mb = cv2.GaussianBlur(m, (0, 0), 6 * fx).astype(np.float32)[..., None] / 255
+        out[n] = (im * (1 - mb) + grande * mb).astype(np.uint8), fx, fy, (w0, h0)
+    return out
+
+
+def papel(nombre, ancho, aj, pin):
+    (X0, Y0), (X1, Y1) = RECTS[nombre]["rect"]
+    H = round(ancho * (Y1 - Y0) / (X1 - X0))
+    xs = X0 + (np.arange(ancho) + .5) / ancho * (X1 - X0)
+    ys = Y0 + (np.arange(H) + .5) / H * (Y1 - Y0)
+    XX, YY = np.meshgrid(xs.astype(np.float32), ys.astype(np.float32))
+    acum = np.zeros((H, ancho, 3), np.float32); peso = np.zeros((H, ancho), np.float32)
+    # costura entre continentes: a mitad del mar entre el borde este de Kalimdor y el oeste de los Reinos del Este
+    costura = 30200
+    for n, (im, fx, fy, (w0, h0)) in pin.items():
+        a = aj[n]
+        px = (XX - a["bx"]) / a["ax"]; py = (YY - a["by"]) / a["ay"]
+        mx = cv2.remap(im, (px * fx).astype(np.float32), (py * fy).astype(np.float32), cv2.INTER_LINEAR,
+                       borderMode=cv2.BORDER_REFLECT)
+        # dentro del marco de la pintura (sin el borde dorado roto: 4 % por lado)
+        dentro = np.clip(np.minimum.reduce([px / w0 - .04, .96 - px / w0, py / h0 - .05, .95 - py / h0]) / .02, 0, 1)
+        lado = np.clip((costura - XX) / 2600 + .5, 0, 1) if n == "kalimdor" else np.clip((XX - costura) / 2600 + .5, 0, 1)
+        w = dentro * lado + 1e-4
+        acum += mx.astype(np.float32) * w[..., None]; peso += w
+    out = (acum / peso[..., None]).clip(0, 255).astype(np.uint8)
+    cv2.imwrite(os.path.join(AQ, f"{nombre}_papel.jpg"), out, [cv2.IMWRITE_JPEG_QUALITY, 92])
+    print(f"{nombre}_papel.jpg {ancho}x{H}")
+
+
+def base(nombre, detalle=.55, sepia=.22):
+    """textura BASE de la toma: el papel del continente (su color) + el detalle fino del mapa de zonas de Wowhead en la tierra
+    (luminancia relativa), para que de cerca no sea un borrón; el mar es la pintura tal cual."""
+    P = cv2.imread(os.path.join(AQ, f"{nombre}_papel.jpg")).astype(np.float32)
+    h, w = P.shape[:2]
+    Ms = cv2.resize(cv2.imread(os.path.join(V, "mapas", f"{nombre}.jpg")), (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32)
+    Bc, Gc, Rc = Ms[..., 0], Ms[..., 1], Ms[..., 2]
+    tierra = (~((Bc > Rc + 15) & (Bc >= Gc - 5))).astype(np.float32)
+    tierra = cv2.GaussianBlur(cv2.morphologyEx(tierra, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)), (0, 0), 2)[..., None]
+    Lm = cv2.cvtColor(Ms.astype(np.uint8), cv2.COLOR_BGR2GRAY).astype(np.float32) + 8
+    ratio = np.clip(Lm / cv2.GaussianBlur(Lm, (0, 0), 14), .5, 1.6) ** detalle
+    Pc = cv2.GaussianBlur(P, (0, 0), 12)
+    gris = Lm[..., None] / 255 * np.array([150, 205, 230], np.float32)          # sepia (BGR) del mapa de zonas
+    tierra_c = Pc * ratio[..., None] * (1 - sepia) + gris * sepia * (Pc.mean() / gris.mean())
+    out = P * (1 - tierra) + tierra_c * tierra
+    cv2.imwrite(os.path.join(AQ, f"{nombre}_base.jpg"), out.clip(0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 92])
+    print(f"{nombre}_base.jpg")
+
+
+# zonas: semilla = pin (o [X, Y] del lienzo) dentro de la zona; la pintura donde se busca
+ZONAS = {
+    "kalimdor": {"hyjal": "entrada_bandas_hyjal", "cuna_invierno": "vigias", "azshara": "bastion_faucenegra",
+                 "durotar": "eitrigg_thrall", "desolace": ("rexxar", 0, 32), "marjal": "brasaliza", "tanaris": "chronalis"},
+    "reinos_este": {"elwynn": "bolvar", "crestagrana": "villa_lago", "estepas": "vigilia_morgan", "peste_oeste": "myranda",
+                    "pantano_penas": "somnus", "humedales": "axtroz", "inhospitas": "kargath", "garganta": "prof_roca_negra"},
+}
+
+
+def zonas(aj):
+    out = {}
+    for n, tabla in ZONAS.items():
+        orig = PINT[n][0]
+        im = cv2.imread(os.path.join(AQ, orig))
+        h, w = im.shape[:2]
+        L = cv2.cvtColor(im, cv2.COLOR_BGR2LAB)[..., 0].astype(np.float32) / 255
+        local = cv2.GaussianBlur(L, (0, 0), 4)
+        borde = ((L < local - .05) | (L < .25)).astype(np.uint8)
+        borde = cv2.dilate(borde, np.ones((3, 3), np.uint8), iterations=1)       # cierra los huecos de la línea de frontera
+        for x0, y0, x1, y1 in LETRAS[n]:          # las letras del continente tapan la frontera: se cierra por su eje
+            borde[(y0 + y1) // 2 - 1:(y0 + y1) // 2 + 1, x0:x1] = 1
+        a = aj[n]
+        for z, sem in tabla.items():
+            dpx, dpy = 0, 0
+            if isinstance(sem, tuple):            # (pin, dx, dy en px de la pintura)
+                sem, dpx, dpy = sem
+            X, Y = PINS[sem][:2]
+            sx, sy = (X - a["bx"]) / a["ax"] + dpx, (Y - a["by"]) / a["ay"] + dpy
+            libre = (1 - borde).astype(np.uint8) * 255
+            # la semilla puede caer en un icono o rótulo oscuro: se busca el píxel libre más cercano
+            ys, xs = np.nonzero(libre[max(0, int(sy) - 12):int(sy) + 13, max(0, int(sx) - 12):int(sx) + 13])
+            if not len(xs):
+                print("  sin semilla libre:", z); continue
+            j = np.argmin((xs - 12) ** 2 + (ys - 12) ** 2)
+            p = (int(max(0, int(sx) - 12) + xs[j]), int(max(0, int(sy) - 12) + ys[j]))
+            m = np.zeros((h + 2, w + 2), np.uint8)
+            cv2.floodFill(libre, m, p, 128)
+            zm = (libre == 128).astype(np.uint8)
+            zm = cv2.dilate(zm, np.ones((3, 3), np.uint8), iterations=2)
+            zm = cv2.morphologyEx(zm, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8))
+            # contorno SUAVE: la máscara de la pintura (1022 px) da escalones de un píxel que en la losa se ven como
+            # dientes de sierra → se sube ×4, se difumina y se umbraliza antes de sacar el contorno
+            K = 4
+            zg = cv2.GaussianBlur(cv2.resize(zm.astype(np.float32), (w * K, h * K), interpolation=cv2.INTER_LINEAR), (0, 0), 1.6 * K)
+            cs, _ = cv2.findContours((zg > .5).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+            c = max(cs, key=cv2.contourArea)
+            area = cv2.contourArea(c) / (w * h * K * K)
+            c = cv2.approxPolyDP(c, .9 * K, True)[:, 0, :].astype(np.float32) / K
+            out[z] = dict(pintura=n, area=round(area, 5),
+                          lienzo=[[round(float(a["ax"] * x + a["bx"]), 1), round(float(a["ay"] * y + a["by"]), 1)] for x, y in c])
+            print(f"  zona {z:14s} {n}: {len(c)} puntos, área {area * 100:.2f} % de la pintura")
+    json.dump(out, open(os.path.join(AQ, "zonas.json"), "w", encoding="utf-8"), indent=0)
+    return out
+
+
+if __name__ == "__main__":
+    aj = json.load(open(os.path.join(AQ, "_ajuste.json"))) if os.path.exists(os.path.join(AQ, "_ajuste.json")) else ajustar()
+    pin = limpias(aj)
+    for nombre, ancho in (("norte_kalimdor", 4096), ("reinos_sur", 4096), ("mundo_ruta", 4096)):
+        papel(nombre, ancho, aj, pin)
+        base(nombre)
+    zonas(aj)

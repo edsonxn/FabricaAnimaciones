@@ -1,0 +1,102 @@
+export const meta = {
+  name: 'disenar-tomas-3d',
+  description: 'Kit Atlas 3D: un director por toma dirige la escena frase por frase (estilo Azeroth Mapped Out) y escribe su código; un crítico busca composiciones repetidas; se ajusta lo que rompe reglas',
+  whenToUse: 'Al llegar a las tomas 3D de mapa de un video (cualquier canal con mapas de juego); args = {video, tomas:[{id, idea?, actual?}], voz?, previos?, revisor?}',
+  phases: [
+    { title: 'Diseño', detail: 'un director por toma: voz → escena + código para atlas/tomas.py' },
+    { title: 'Revisión', detail: '(opcional, args.revisor) API del kit, palabras, coordenadas' },
+    { title: 'Crítica', detail: 'composiciones repetidas y frases sin imagen' },
+    { title: 'Ajuste', detail: 'aplicar las notas «cambiar» del crítico' },
+  ],
+}
+
+// Uso: Workflow({scriptPath: 'C:/FabricaAnimaciones/.claude/workflows/disenar-tomas-3d.js', args: {
+//   video: 'wow_bandas_9dic',
+//   tomas: [{id: 'K1', actual: 'K1_kalimdor', idea: 'opcional: idea inicial, el director la mejora o la tira'}, ...],
+//   voz: 'opcional: ruta a un .txt con lo que dice la voz en cada toma (segundos)',
+//   previos: ['videos/_kit_atlas3d'],   // videos cuyas composiciones NO se repiten
+//   revisor: false                       // true = un revisor por toma (más caro; la integración ya corre chequeo.py y --cuadros)
+// }})
+// Después (hilo principal, NO aquí): pegar el código en videos/<v>/atlas/tomas.py, `PYTHONUTF8=1 python tomas.py`,
+// `python nucleo/atlas3d/chequeo.py videos/<v>/atlas/tomas --previos ...`, `render.py ... --cuadros` a 640 px, render una a una.
+const A = args || {}
+if (!A.video || !Array.isArray(A.tomas) || !A.tomas.length) throw new Error('Faltan args: {video, tomas:[{id, idea?, actual?}]}')
+const R = 'C:/FabricaAnimaciones'
+const V = `${R}/videos/${A.video}`
+const PREVIOS = (A.previos && A.previos.length ? A.previos : ['videos/_kit_atlas3d']).map(p => `${R}/${p.replace(/^\/+/, '')}`)
+const SCR = `${V}/atlas/_dirigir`   // carpeta de trabajo de los directores (scripts, recortes, polígonos)
+
+const CONTEXTO = `
+LEE PRIMERO (en este orden; son la receta de la calidad que quiere el usuario): ${R}/docs/estilo_atlas3d.md (entrada única del kit: REGLAS DEL USUARIO, MÉTODO DE DIRECCIÓN, DOS MODOS, LISTA DE CONTROL, EJEMPLO TRABAJADO), ${R}/docs/atlas3d_gramatica.md (cómo muestra la referencia cada tipo de frase y variaciones para no repetir), ${R}/docs/atlas3d_capas.md (cada capa y sus parámetros reales), ${R}/docs/atlas3d_flujo.md (mapas originales, preparar.py, helpers de tomas.py, cv2 para contornos reales). Ante cualquier duda manda el código: ${R}/nucleo/atlas3d/atlas.js. Reglas globales: RGC §R51 (kit = base, Claude DIRIGE, nunca reciclar la forma de una escena), §R44 (cara en tarjetas; mapa original con ícono en cada punto), §R34 (todo lo nombrado se ve), §R04-9 (nada de memoria: todo dato visual de su fuente).
+VIDEO: ${V} (guion.py, ESTADO.md, atlas/tomas.py con sus helpers y las tomas ya hechas, atlas/papel/, mapas/, efectos.py). ${A.voz ? `Lo que dice la voz en cada toma: ${A.voz}.` : 'Lo que dice la voz en tu tramo: sácalo de los tiempos por palabra del video (mira cómo lo hace atlas/tomas.py con F/E/W y de qué json lee).'} Usa SOLO palabras que existan en esa frase cuando amarres algo a W(frase, palabra).
+NO REPETIR composiciones de: las demás tomas de este video y ${PREVIOS.join(', ')}.
+
+AHORRO DE CONTEXTO: imágenes siempre reducidas (recorte + máx. 640 px); archivos grandes por partes (grep, sed -n). Tu carpeta de trabajo: ${SCR}/<tu_toma>/ (créala; si ya existe, revisa lo que dejó una corrida anterior y reutiliza lo que compruebes).
+PROHIBIDO: editar archivos del proyecto (solo tu carpeta de trabajo), correr tomas.py, render.py o cualquier cosa con GPU/navegador, matar procesos python, hacer commits. Responde en español.`
+
+const DISENO = {
+  type: 'object',
+  properties: {
+    tomas_nuevas: { type: 'array', items: { type: 'object', properties: { nombre: { type: 'string' }, t0: { type: 'number' }, t1: { type: 'number' }, modo: { type: 'string' } }, required: ['nombre', 't0', 't1', 'modo'] } },
+    direccion: { type: 'array', items: { type: 'object', properties: { segundo: { type: 'number' }, frase: { type: 'string' }, que_se_ve: { type: 'string' } }, required: ['segundo', 'frase', 'que_se_ve'] } },
+    improvisaciones: { type: 'array', items: { type: 'string' } },
+    codigo_tomas: { type: 'string', description: 'Sección COMPLETA de Python para atlas/tomas.py (de su cabecera # ===== hasta su(s) toma(...)), lista para pegar' },
+    codigo_js_nuevo: { type: 'string', description: 'Capas nuevas para atlas.js (function capaXxx(c){...} + línea de registro). Vacío si no hace falta' },
+    preparacion: { type: 'string', description: 'Comandos previos (preparar.py diorama ..., descargar mapa de mazmorra, mundo_glb ...). Vacío si nada' },
+    efectos_cambios: { type: 'string', description: 'Qué cambiar en efectos.py (_LUGARES, tramos) por nombres/tramos nuevos' },
+    borrar: { type: 'array', items: { type: 'string' } },
+    riesgos: { type: 'string' },
+  },
+  required: ['tomas_nuevas', 'direccion', 'improvisaciones', 'codigo_tomas', 'codigo_js_nuevo', 'preparacion', 'efectos_cambios', 'borrar', 'riesgos'],
+}
+const REVISADO = {
+  type: 'object',
+  properties: {
+    ok: { type: 'boolean' }, problemas: { type: 'array', items: { type: 'string' } },
+    codigo_tomas: { type: 'string' }, codigo_js_nuevo: { type: 'string' }, preparacion: { type: 'string' }, efectos_cambios: { type: 'string' },
+  },
+  required: ['ok', 'problemas', 'codigo_tomas', 'codigo_js_nuevo', 'preparacion', 'efectos_cambios'],
+}
+
+const dirigir = t => agent(`Eres el DIRECTOR de la toma ${t.id} del video ${A.video}${t.actual ? ` (hoy existe como ${t.actual})` : ''}. Diseña la escena 3D frase por frase según lo que dice la voz y escribe su código, siguiendo el MÉTODO DE DIRECCIÓN de docs/estilo_atlas3d.md: qué debe VER el espectador en cada frase → modo (papel original con letras / diorama del mapa pintado / mundo real de wow.export) → forma REAL desde su fuente (mapa original, contorno con cv2, coordenadas medidas en el mapa) → ≥ 1 improvisación ★ propia nacida de la frase → cámara inclinada y cercana con desenfoque → algo nuevo cada 2-4 s → anclas para la capa 2D.
+${CONTEXTO}
+${t.idea ? `IDEA INICIAL (tú diriges: mejórala, cámbiala o tírala): ${t.idea}` : ''}
+Usa SOLO capas y parámetros que existan en atlas.js; si tu improvisación pide una capa nueva, escríbela completa en codigo_js_nuevo con el patrón de las existentes. Devuelve también preparación, cambios en efectos.py y archivos viejos a borrar.`,
+  { label: `dirigir:${t.id}`, phase: 'Diseño', schema: DISENO })
+
+const revisar = (d, t) => !d ? null : !A.revisor ? d : agent(`Eres REVISOR del código de la toma ${t.id} de ${A.video}. Abre los archivos reales y comprueba: cada capa/parámetro existe en atlas.js (o en el JS nuevo, que debe ser válido); helpers de tomas.py con su firma real; cada W/F usa claves y palabras que EXISTEN (compruébalo con python); tiempos dentro del tramo; u,v de lo nombrado donde está en su mapa (recorta a 640 px y mira); rutas de archivos existen; reglas (nada de corte lateral genérico, letras del papel intactas, mapa original, ≥ 1 improvisación, todo lo nombrado se ve); nombres no definidos. Devuelve el código corregido completo.
+${CONTEXTO}
+DISEÑO: ${JSON.stringify(d)}`, { label: `revisar:${t.id}`, phase: 'Revisión', schema: REVISADO })
+
+const hechos = await pipeline(A.tomas, dirigir, revisar)
+const paquete = A.tomas.map((t, i) => ({ id: t.id, v: hechos[i] })).filter(x => x.v)
+const faltan = A.tomas.filter((t, i) => !hechos[i]).map(t => t.id)
+if (faltan.length) log(`Sin diseño: ${faltan.join(', ')} (repetir solo esas)`)
+if (!paquete.length) return { final: [], faltan }
+
+phase('Crítica')
+const CRITICA = { type: 'object', properties: {
+  notas: { type: 'array', items: { type: 'object', properties: { toma: { type: 'string' }, gravedad: { type: 'string', enum: ['cambiar', 'sugerencia'] }, nota: { type: 'string' } }, required: ['toma', 'gravedad', 'nota'] } },
+  resumen: { type: 'string' } }, required: ['notas', 'resumen'] }
+const critica = await agent(`Eres el CRÍTICO de dirección de ${A.video}. Con el código de todas las tomas rediseñadas busca: (1) composiciones, encuadres, recorridos de cámara o improvisaciones que se REPITEN entre tomas, con las tomas ya existentes de ${V}/atlas/tomas.py o con ${PREVIOS.join(', ')}; (2) frases de la voz cuyo sujeto no se ve en ese segundo; (3) 3D grande donde no hace falta o papel plano donde la frase pedía 3D; (4) huecos de más de 4 s sin nada nuevo; (5) lo que contradiga docs/estilo_atlas3d.md o docs/atlas3d_gramatica.md. «cambiar» solo si rompe una regla del usuario; lo demás «sugerencia». No edites archivos.
+${CONTEXTO}
+TOMAS: ${JSON.stringify(paquete.map(x => ({ id: x.id, codigo: x.v.codigo_tomas, js: x.v.codigo_js_nuevo })))}`,
+  { label: 'critico', phase: 'Crítica', schema: CRITICA })
+
+const porToma = {}
+for (const n of (critica?.notas || []).filter(n => n.gravedad === 'cambiar')) (porToma[n.toma] ||= []).push(n.nota)
+const aAjustar = paquete.filter(x => porToma[x.id])
+log(`Crítico: ${aAjustar.length} toma(s) a ajustar${aAjustar.length ? ': ' + aAjustar.map(x => x.id).join(', ') : ''}`)
+
+phase('Ajuste')
+const ajustes = await parallel(aAjustar.map(x => () => agent(`Ajusta la toma ${x.id} de ${A.video} según las notas del crítico sin romper lo que ya funciona; vuelve a comprobar que todo lo que uses exista (capas, parámetros, palabras de W, rutas). Devuelve el código completo.
+${CONTEXTO}
+NOTAS: ${porToma[x.id].join(' | ')}
+CÓDIGO ACTUAL: ${JSON.stringify(x.v)}`, { label: `ajustar:${x.id}`, phase: 'Ajuste', schema: REVISADO })))
+
+const final = paquete.map(x => {
+  const j = aAjustar.findIndex(a => a.id === x.id)
+  const aj = j >= 0 ? ajustes[j] : null
+  return { id: x.id, ...x.v, ...(aj || {}), ajustado: !!aj }
+})
+return { final, critica, faltan }

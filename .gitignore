@@ -109,6 +109,18 @@ amaya_estudio/
 nucleo/amaya/android/*.apk
 nucleo/amaya/android/build/
 
+# Campaña Daniel Cervantes (27-nov-2026): la nota de voz original es una conversación PRIVADA; nada de audio, render ni PDFs
+videos/*/voz_clon/
+videos/campana_dc_*/render/
+videos/campana_dc_*/fuente/
+videos/campana_dc_*/datos/
+videos/campana_dc_*/salida/
+
+# el Profeta (asistente de voz): caché de voz, gasto y conversaciones
+nucleo/datos/asistente/
+
 # Kit Atlas 3D (2-dic-2026): exportes de wow.export (modelos y fuentes del juego, NUNCA al repo) y anclas regenerables
 videos/*/wx/
 videos/_kit_atlas3d/render/
+nucleo/asistente/inicio_windows.log
+videos/*/atlas/_dirigir/

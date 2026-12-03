@@ -647,6 +647,27 @@ Primera aplicación: `videos/campana_dc_superdaniel/`.
 - Origen: kits de prueba `canales/arte/mil_por_minuto/prueba_docu/` (demo 1: gráficas y conectores; demo 2: mapas; demo 3: las
   10 ideas de dinamismo; demo 4: líneas de producción 2D), motor `nucleo/mg_docu.py`.
 
+
+### R49 · NOTICIAS FRESCAS: máximo 3 días; si no hay, polémica o personaje (REGLA DE ORO, 30-nov-2026, canales con noticias)
+
+- **El usuario (30-nov-2026), cuando Claude propuso para Crónicas de ligoleyen el despido de Perkz (5-nov, 25 días antes):**
+  «no dar noticias tan viejas… ya es de hace un mes, obviamente no iba a tener vistas… Si vas a dar una noticia, que sea algo de
+  pocos días. Yo diría que máximo 3. Y si no hay noticias buenas, pues propones un tema que genere polémica».
+- **Prueba con datos (canal de LoL, nov-2026):** «¿Dónde cayó Doran?» salió 5 días después de la noticia → 1,35 mil; New Dawn
+  7 días tarde → 70 vistas y a privado; el 1.er resumen de fichajes, al día → 22,7 mil.
+- **Qué pide:** si el GANCHO de un video es una noticia (fichaje, anuncio, parche, lanzamiento, escándalo, filtración), el hecho
+  tiene **≤ 3 días** el día que se PROPONE el tema, y se publica lo antes posible (mismo día o al siguiente).
+  - Cada tema propuesto lleva la **fecha del hecho** y su edad en días («Kiin a HLE: 26-nov, hace 4 días»).
+  - Noticia de 4+ días: NO va como gancho. Solo entra como dato dentro de un video de personaje, polémica o análisis.
+  - **Si no hay noticia buena de ≤ 3 días** → proponer un tema de **polémica o personaje** que no dependa de la fecha (para LoL:
+    el estilo ElMillor 60 mil, «la maldición de Chovy» 76 mil), y comprobar que no esté exprimido en español (R45).
+- **A qué canales aplica (solo si aplica):** los que viven de la actualidad: Crónicas de ligoleyen, Crónicas de Warcraft
+  (parches, anuncios de Blizzard), Expediente 141 (anuncios de CoD), Radio Yermo / Tamriel / Runa / Crónicas del gaming cuando
+  el gancho sea un anuncio, T Menos Cero (lanzamientos), LogIA, Edsonxn, Noticias de Juchipila y los reels de Juchipila.
+  **No aplica** a lore, historia, ciencia, fábricas ni listas atemporales (Bitácora, Cronopapel, Kuriox, Mil por Minuto, Gaia…).
+- **Cómo se comprueba:** en la investigación R45, buscar en YouTube con el filtro «esta semana» o «hoy» (`sp=EgIIAw%253D%253D` /
+  `sp=EgIIAg%253D%253D` con yt-dlp) y en medios del tema (Sheep, Dexerto, Wowhead…) con la fecha a la vista.
+
 ### R50 · Comentarios en pantalla: SÍ, pero con algo dentro; sin anunciar la pausa (30-nov-2026, canales que leen comentarios)
 
 - **Origen:** el usuario (30-nov-2026) pidió analizar si mostrar tantos comentarios baja la retención, sobre todo en Warcraft, y
@@ -672,3 +693,31 @@ Primera aplicación: `videos/campana_dc_superdaniel/`.
 - **Cómo se comprueba:** en el guion antes de `voz` (buscar «antes de seguir», «otra tanda», «todos se leen»); tras 7-10 días de
   publicado, `python nucleo/ret_comentarios.py <alias>` mide cada tramo del canal contra su alrededor; si un tipo de tramo pasa de
   ×1.5 en la mediana, se ajusta esta regla.
+
+### R51 · Kit ATLAS 3D: el kit es la BASE, Claude DIRIGE cada escena (REGLA DE ORO, 2-dic-2026, todo video con el kit)
+
+Palabras del usuario: «debes seguir la referencia del kit, pero no limitarte a solo esas animaciones; debes proponer siempre nuevas animaciones según lo pida el guion… el kit o estilo es la base, pero Claude toma la dirección y propone nuevas y mejores formas de presentar cada escena». Sobre el corte de montaña repetido en 6 tomas de `wow_bandas_9dic`: «me las has reciclado mucho… hablas de Illidan dentro de una montaña y no era así». Aclaración: «no reciclar la escena; modelos, PNJ y esas cosas sí». Sobre el estandarte improvisado en la referencia: «ese tipo de improvisaciones las necesito de ti».
+- **Por toma:** ¿qué tiene que VER el espectador en esta frase? Diseñar para ESE lugar u objeto (su forma real: mapa del juego, wow.export, wiki) e improvisar ≥ 1 elemento propio según la voz.
+- **Nunca se recicla** la forma de una escena 3D (escenario, corte, maqueta, composición) dentro del video ni entre videos. Los modelos del juego sí se reutilizan.
+- **3D solo cuando hace falta** (~5 % del video en la referencia), en dos modos:
+  - el **diorama** del mapa original, que sube y vuelve al papel con su textura original (capa `diorama`);
+  - el **mundo real** de wow.export, donde importa la forma verdadera (capa `mundo`).
+- La base de toda vista son los mapas ORIGINALES del juego, con su texto, con cámara inclinada, cercana y con profundidad de campo (`desenfoque`).
+- Detalle: `docs/estilo_atlas3d.md` § «REGLA DE ORO» y § «DOS MODOS DE 3D»; análisis de la referencia en `docs/referencia_azeroth_mapped_out.md`.
+
+### R52 · FLUJOS MULTIAGENTE AUTOMÁTICOS POR PASO (autorización permanente del usuario, 2-dic-2026, TODOS los canales)
+
+- **El usuario (2-dic-2026), tras probar ultracode en `wow_bandas_9dic`:** preguntó si Claude podía «cambiar entre ultracode activado y desactivado según los pasos en que vaya para yo no tener que activarlo manualmente» y, tras la propuesta, «ok arma eso para que así funcione en futuros videos de cualquier canal». **Esta línea ES su autorización permanente y por escrito** para que Claude lance, SIN preguntar, los flujos guardados de `.claude/workflows/` en su paso; el resto del video va en UN solo hilo.
+- **Por qué no ultracode todo el video:** 12 agentes de Opus (esfuerzo alto) agotaron la ventana de 5 h de la cuenta en una sola tanda (2-dic, 21:57) sin terminar; y la producción es una fila (voz → render → mezcla → MASTER → subida) frenada por la GPU y por la revisión del usuario, que no se acelera con más agentes. Ultracode es un interruptor de la sesión que solo el usuario enciende; con esta regla no hace falta.
+- **Qué flujo, en qué paso** (args en la cabecera de cada script; guía: `docs/flujos_multiagente.md`):
+  | Paso | Flujo | Cuándo |
+  |---|---|---|
+  | Investigación (§R45) | `investigar-video` `{alias, hoy, tema?}` | al decir «hagamos un video» o antes de proponer tema, antes de `nuevo` |
+  | Tomas 3D de mapa (§R51) | `disenar-tomas-3d` `{video, tomas, voz?, previos?}` | al llegar a las tomas del Kit Atlas 3D |
+  | ≥ 3 animaciones nuevas (§R48) | `animaciones-nuevas` `{video, alias, n?}` | al planear los efectos, antes de `fx` |
+  | Antes del render (§R04, §R32-35, §R44, §R46) | `revisar-antes-de-render` `{video}` | con `efectos.py` listo, antes de `video`/`final` |
+  | MASTER (§R04-10, §R17, §R08) | `revisar-master` `{video}` | tras `final` + `verificar`, antes de `yt subir` |
+- **Cómo se usa:** `Workflow({scriptPath: 'C:/FabricaAnimaciones/.claude/workflows/<flujo>.js', args: {...}})` (por ruta: el nombre solo se registra al abrir sesión y puede no aparecer), en segundo plano; mientras corre, el hilo principal hace lo que no choca (render de otra cosa, checkpoint). Los flujos NO usan la GPU salvo `revisar-master` (Whisper, solo sin render corriendo), NO editan guion/efectos (devuelven código o hallazgos y el hilo principal los aplica) y NO hacen commits.
+- **Límites:** máximo UN flujo grande a la vez además del hilo; si la ventana de 5 h pasa de 80 % (§R01), no se lanza ninguno nuevo: checkpoint y se sigue en un solo hilo. Si un flujo se corta por límite de uso, se relanza con `resumeFromRunId` (los agentes que terminaron no se repiten) y los directores reutilizan su carpeta de trabajo.
+- **Fuera de esos pasos:** un solo hilo con Opus 5.5, esfuerzo alto para guion/dirección, normal para lo mecánico (subir, registrar, mezcla). Si el usuario escribe «ultracode», manda lo suyo.
+- **Mejora continua:** al cerrar cada video, anotar en `docs/flujos_multiagente.md` § «Bitácora» qué flujo corrió, cuánto tardó, qué encontró y qué cambiar en su script.

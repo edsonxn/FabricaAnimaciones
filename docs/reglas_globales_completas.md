@@ -723,6 +723,7 @@ Palabras del usuario: «debes seguir la referencia del kit, pero no limitarte a 
 - Detalle: `docs/estilo_atlas3d.md` § 1 «REGLAS DEL USUARIO» (U1-U12, con estas reglas como U2-U4), § «REGLA DE ORO» y § «DOS MODOS DE 3D»; análisis de la referencia en `docs/referencia_azeroth_mapped_out.md`.
 
 - **Plano lejano o medio = mapa de la TECLA M, no el terreno real (regla del usuario, 3-dic-2026).** «Para tomas así de alejadas es mejor usar el mapa de la zona, el mapa 2D plasmado en 3D… el que ve cuando aprieta la tecla M… El 3D solo… cuando nos vamos a meter ya dentro del mapa de muy cerca». Losas y zonas lejanas/medias = mapa ORIGINAL de zona con sus letras, plano o relieve suave del dibujo; nunca minimapa/terreno de wow.export, `*_3d_alt` ni relieve real fuerte. Detalle: `docs/estilo_atlas3d.md` U14.
+- **Fondo = mapa M del CONTINENTE tal cual; foco = mapa M de la zona (regla del usuario, 3-dic-2026, U15).** «Esos mapas del fondo… no los uses, son malos, no es el original. Quiero el original del juego cuando aprietas M y ves el mapa general de Kalimdor; para fondo usa ese y luego para foco ya el de la zona… el de texturas más planas». El fondo de continente/región es el pergamino plano del mapa M del continente con todas sus letras en el idioma del canal, sin teselas, relieve ni sepia mezclados; encima, la losa de la zona con su mapa M. Detalle y fuentes: `docs/estilo_atlas3d.md` U15.
 
 ### R52 · FLUJOS MULTIAGENTE AUTOMÁTICOS POR PASO (autorización permanente del usuario, 2-dic-2026, TODOS los canales)
 

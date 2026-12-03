@@ -128,11 +128,11 @@ function materialMapa(tex, op = {}) {
   const m = new THREE.MeshLambertMaterial({ map: tex, transparent: !!op.transparente });
   m.userData.u = { uGris: { value: 0 }, uOscuro: { value: 0 }, uTinte: { value: new THREE.Color(op.tinte || '#ffffff') },
                    uTinteK: { value: 0 }, uFoco: { value: op.foco || null }, uFocoK: { value: 0 }, uSat: { value: 1 },
-                   uQuema: { value: 0 }, uDim: { value: new THREE.Vector2(MAPA, D) }, uOrla: { value: 0 } };
+                   uQuema: { value: 0 }, uDim: { value: new THREE.Vector2(MAPA, D) }, uOrla: { value: 0 }, uOrlaR: { value: 0 } };
   m.onBeforeCompile = sh => {
     Object.assign(sh.uniforms, m.userData.u);
     sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
-      uniform float uGris, uOscuro, uTinteK, uFocoK, uSat, uQuema, uOrla; uniform vec3 uTinte; uniform sampler2D uFoco; uniform vec2 uDim;
+      uniform float uGris, uOscuro, uTinteK, uFocoK, uSat, uQuema, uOrla, uOrlaR; uniform vec3 uTinte; uniform sampler2D uFoco; uniform vec2 uDim;
       float hq(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
       float rq(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
         return mix(mix(hq(i), hq(i + vec2(1, 0)), f.x), mix(hq(i + vec2(0, 1)), hq(i + vec2(1, 1)), f.x), f.y); }`)
@@ -140,18 +140,19 @@ function materialMapa(tex, op = {}) {
       {
         float l = dot(diffuseColor.rgb, vec3(.299, .587, .114));
         float fuera = 1.0;
-        ${op.foco ? 'fuera = 1.0 - texture2D(uFoco, vMapUv).r * uFocoK;' : ''}
+        vec2 uvR = vMapUv * (1. + 2. * uOrlaR) - uOrlaR;   // u,v del mapa (con orlaReal la textura trae la orla dentro)
+        ${op.foco ? 'fuera = 1.0 - texture2D(uFoco, uvR).r * uFocoK;' : ''}
         diffuseColor.rgb = mix(vec3(l), diffuseColor.rgb, uSat);
         diffuseColor.rgb = mix(diffuseColor.rgb, vec3(l) * vec3(.93, .9, .85), uGris * fuera);
         diffuseColor.rgb = mix(diffuseColor.rgb, uTinte * (.35 + l * 1.25), uTinteK);
         diffuseColor.rgb *= 1.0 - uOscuro * fuera;
         if (uOrla > 0.0) {                  // la orla (fuera del mapa): gris, más oscura cuanto más lejos
-          vec2 q = max(-vMapUv, vMapUv - 1.); float dO = max(max(q.x, q.y), 0.);
+          vec2 q = max(-uvR, uvR - 1.); float dO = max(max(q.x, q.y), 0.);
           diffuseColor.rgb = mix(diffuseColor.rgb, vec3(dot(diffuseColor.rgb, vec3(.3, .59, .11))) * vec3(.9, .86, .8), smoothstep(0., .05, dO) * .55);
           diffuseColor.rgb *= 1. - .7 * smoothstep(0., uOrla, dO);
         }
         if (uQuema > 0.0) {                 // papel viejo: borde raído y quemado (en unidades del mundo, con ruido)
-          vec2 w = vMapUv * uDim;
+          vec2 w = uvR * uDim;
           float d = min(min(w.x, uDim.x - w.x), min(w.y, uDim.y - w.y));
           float n = rq(w * .55) * .65 + rq(w * 2.1) * .35;
           float e = d - n * 1.9 * uQuema;
@@ -187,7 +188,9 @@ async function capaMapa(c) {
   let foco = null;
   if (c.foco) { foco = await new THREE.TextureLoader().loadAsync(c.foco); }
   // `orla` (fracción, p. ej. .3): el mapa sigue más allá de su borde con su propia textura en espejo, oscurecida y con el
-  // relieve del borde que baja poco a poco: si la cámara se asoma al borde ve «más tierra en penumbra», no el vacío café
+  // relieve del borde que baja poco a poco: si la cámara se asoma al borde ve «más tierra en penumbra», no el vacío café.
+  // `orlaReal: true` (3-dic): la textura YA TRAE la orla (cubre el rect ampliado `orla` por lado, misma proporción): fuera del
+  // borde se ve la continuación de verdad del mapa, no el espejo (con el mapa M del continente el espejo dejaba letras al revés)
   const O = c.orla || 0, SX = Math.round((c.segs || 400) * (1 + 2 * O)), SZ = Math.round((c.segs || 400) * D / MAPA * (1 + 2 * O));
   const geo = new THREE.PlaneGeometry(MAPA * (1 + 2 * O), D * (1 + 2 * O), SX, SZ); geo.rotateX(-Math.PI / 2);
   const pos = geo.attributes.position, uvs = [], caida = new Float32Array(pos.count);
@@ -195,12 +198,16 @@ async function capaMapa(c) {
     const u = pos.getX(i) / MAPA + .5, v = pos.getZ(i) / D + .5; uvs.push([u, v]);
     const fuera = Math.max(-u, u - 1, -v, v - 1, 0); caida[i] = O ? 1 - .55 * suave(fuera / O) : 1;
   }
-  if (O) {
+  if (O && c.orlaReal) {
+    const uv = geo.attributes.uv, k = 1 + 2 * O;
+    for (let i = 0; i < pos.count; i++) uv.setXY(i, (uvs[i][0] + O) / k, 1 - (uvs[i][1] + O) / k);
+    tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping; tex.needsUpdate = true;
+  } else if (O) {
     const uv = geo.attributes.uv; for (let i = 0; i < pos.count; i++) uv.setXY(i, uvs[i][0], 1 - uvs[i][1]);
     tex.wrapS = tex.wrapT = THREE.MirroredRepeatWrapping; tex.needsUpdate = true;
   }
   const mat = materialMapa(tex, { foco, tinte: c.tinte });
-  mat.userData.u.uOrla.value = O;
+  mat.userData.u.uOrla.value = O; mat.userData.u.uOrlaR.value = c.orlaReal ? O : 0;
   // papel sobre la mesa (lo activa la capa «escritorio» con E._papel): ondas suaves, un doblez en cruz y bordes/esquinas
   // levantados; siempre ≥ 0 para no hundirse en la mesa. `quema` (0-1) = borde raído y quemado (por defecto 1 con escritorio)
   const ond = new Float32Array(pos.count);

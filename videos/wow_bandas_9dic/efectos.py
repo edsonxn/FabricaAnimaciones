@@ -201,9 +201,36 @@ def _fundido(i):
     return entra, sale
 
 
-TOMAS = [dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", n + ".mp4"), de=t0, a=t1, entra=_fundido(i)[0],
-              sale=_fundido(i)[1], nombre=f"toma 3D {n} {_LUGARES.get(n, '')}".strip())
-         for i, (n, (t0, t1)) in enumerate(_ORD)]
+# U13 (3-dic): VENTANAS de clip real dentro de las tomas. Cada toma se parte donde la voz cuenta un suceso o nombra a alguien:
+# en [a, b] la toma se aparta (fundido .3 s) y se ve el clip real del beat de abajo (medios/scene-NNN.mp4, puestos y
+# comprobados por _ventanas_clips.py → atlas/_dirigir/ventanas/ventanas_clips.json); después la toma sigue donde iba
+# (desde = b − t0). Las 24 del plan (A y B): ninguna animación seguida pasa de ~21 s. V2c tapa el corte K2b → K3 (9:02,4).
+_VJ = os.path.join(_D, "atlas", "_dirigir", "ventanas")
+_PLAN = _json.load(open(os.path.join(_VJ, "ventanas.json"), encoding="utf-8"))["plan"]
+_OK = {v["id"] for v in _json.load(open(os.path.join(_VJ, "ventanas_clips.json"), encoding="utf-8"))["ventanas"]
+       if v.get("estado") == "ok"}
+VENTANAS = sorted((v["a"], v["b"], v["id"]) for v in _PLAN if v["id"] in _OK or v.get("clip") == "VERIFICADO")
+_FV = .3                                                    # fundido toma ↔ clip en cada ventana
+
+
+def _piezas(i):
+    """la toma i partida por las ventanas: [(p0, p1, entra, sale)] con desde = p0 − t0."""
+    n, (t0, t1) = _ORD[i]
+    e0, s0 = _fundido(i)
+    cortes = [(a, b) for a, b, _ in VENTANAS if a < t1 and b > t0]
+    out, p0 = [], t0
+    for a, b in cortes:
+        if a > p0 + .05:
+            out.append([p0, a])
+        p0 = max(p0, b)
+    if t1 > p0 + .05:
+        out.append([p0, t1])
+    return [(p0, p1, e0 if abs(p0 - t0) < 1e-6 else _FV, s0 if abs(p1 - t1) < 1e-6 else _FV) for p0, p1 in out]
+
+
+TOMAS = [dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", n + ".mp4"), de=p0, a=p1, desde=round(p0 - t0, 3),
+              entra=ea, sale=sa, nombre=f"toma 3D {n}{'' if k == 0 else f' (sigue {k})'} {_LUGARES.get(n, '')}".strip())
+         for i, (n, (t0, t1)) in enumerate(_ORD) for k, (p0, p1, ea, sa) in enumerate(_piezas(i))]
 
 # ---------------------------------------------------------------- animaciones NUEVAS de este guion (nucleo/mg_wow.py)
 _FRAG = [(F("o_fragmento_aullahelada"), "Aullahelada"), (F("o_fragmento_hiladora"), "Hiladora de pavor"),
@@ -424,15 +451,15 @@ FX = [
     mapa("inhospitas", [(5.8, 47.6, "Kargath: Dientegore", "Sangre y truenos", "dientegore")],
          ("Te la da el Señor", -.2), ("Luego, La orden del Señor", -.5), ["el Señor de la guerra Dientegore"],
          "TIERRAS INHÓSPITAS", "Kargath"),
-    pt(("caer Omokk, Voone y", -.2), "omokk", "Omokk", dur=3.6, x=.57, y=.22),
-    pt(("Voone y Vermiothalak", -.2), "voone", "Voone", dur=3.2, x=.72, y=.22),
-    pt(("y Vermiothalak", -.1), "vermiothalak", "Vermiothalak", dur=3.0, x=.87, y=.22),
+    pt(("caer Omokk, Voone y", -.2), "omokk", "Omokk", dur=2.95, x=.57, y=.22),
+    pt(("Voone y Vermiothalak", -.2), "voone", "Voone", dur=2.55, x=.72, y=.22),
+    pt(("y Vermiothalak", -.1), "vermiothalak", "Vermiothalak", dur=1.7, x=.87, y=.22),
     pt(("La sabiduría de Eitrigg", -.2), "eitrigg", "Eitrigg", dur=3.4),
     pt(("a ver a Thrall, en", -.2), "thrall", "Thrall", dur=3.4, y=.46),
     pt(("Jefe de Guerra Rend Puño", -.2), "rend", "Rend Puño Negro", dur=3.6),
     pt(("buscar a Rexxar, que camina", -.2), "rexxar", "Rexxar", dur=4.0),
     pt(("a Myranda la Fada, en", -.2), "myranda", "Myranda la Fada", dur=3.8),
-    pt(("veinte ojos de dragauro negro", -.2), "o_ojo_dragauro", "Ojo de dragauro negro", dur=3.6, y=.46),
+    pt(("veinte ojos de dragauro negro", -.2), "o_ojo_dragauro", "Ojo de dragauro negro", dur=2.5, y=.46),
     # =========================================================== O_HORDAB (1195-1275): K8 hasta 1208,5 · K9 cráneos 1208,2-1273,3
     pt(("el Amuleto de Subversión Dracónica", -.2), "o_amuleto_subversion", "Amuleto de Subversión Dracónica", dur=4.0),
     pt(("a ver a Brasaliza, un", -.2), "brasaliza", "Brasaliza", dur=3.8, y=.46),
@@ -442,7 +469,7 @@ FX = [
     pt(("Y Axtroz, del Vuelo Rojo", -.2), "o_craneo_axtroz", "Cráneo de Axtroz", dur=4.4, y=.46),
     pt(("La sangre de dragón Negro", -.2), "o_sangre_campeon", "Sangre de dragón negro campeón", dur=4.0),
     pt(("mismo Drakkisath, al fondo", -.2), "drakkisath", "General Drakkisath", dur=3.4, y=.46),
-    pt(("el amuleto apagado se enciende", -.3), "o_amuleto_pirodraco", "Amuleto Pirodraco", dur=3.6, y=.46),
+    pt(("el amuleto apagado se enciende", -.3), "o_amuleto_pirodraco", "Amuleto Pirodraco", dur=2.75, y=.46),
     # =========================================================== BURLA2 (1275-1317,5)
     com(("Cristian nos preguntó si es", -.3), "UgwAETJSs8gCyV3omTJ4AaABAg", dur=5.0),
 ] + filav(("Myranda la Fada, Brasaliza y", -.2), [("myranda", "Myranda la Fada", None),

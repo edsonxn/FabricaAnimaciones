@@ -474,17 +474,17 @@
    "zonas": {
     "hyjal": {
      "mapa": "hyjal",
-     "px": 1567824,
-     "en_su_mapa": 0.781
+     "px": 1576885,
+     "en_su_mapa": 0.79
     },
     "cuna_invierno": {
      "mapa": "cuna_invierno",
-     "px": 1775775,
-     "en_su_mapa": 0.989
+     "px": 1827995,
+     "en_su_mapa": 0.991
     },
     "azshara": {
      "mapa": "azshara",
-     "px": 581254,
+     "px": 596777,
      "en_su_mapa": 1.0
     }
    }
@@ -537,38 +537,38 @@
    "zonas": {
     "hyjal": {
      "mapa": "hyjal",
-     "px": 100969,
-     "en_su_mapa": 0.763
+     "px": 101306,
+     "en_su_mapa": 0.773
     },
     "cuna_invierno": {
      "mapa": "cuna_invierno",
-     "px": 129476,
-     "en_su_mapa": 0.994
+     "px": 141446,
+     "en_su_mapa": 0.995
     },
     "azshara": {
      "mapa": "azshara",
-     "px": 59626,
-     "en_su_mapa": 1.0
+     "px": 72266,
+     "en_su_mapa": 0.993
     },
     "durotar": {
      "mapa": "durotar",
-     "px": 23568,
-     "en_su_mapa": 0.628
+     "px": 25777,
+     "en_su_mapa": 0.64
     },
     "desolace": {
      "mapa": "desolace",
-     "px": 87274,
-     "en_su_mapa": 0.971
+     "px": 88888,
+     "en_su_mapa": 0.957
     },
     "marjal": {
      "mapa": "marjal",
-     "px": 34957,
+     "px": 46736,
      "en_su_mapa": 1.0
     },
     "tanaris": {
      "mapa": "tanaris",
-     "px": 119114,
-     "en_su_mapa": 0.99
+     "px": 117370,
+     "en_su_mapa": 0.995
     },
     "elwynn": {
      "mapa": "elwynn",

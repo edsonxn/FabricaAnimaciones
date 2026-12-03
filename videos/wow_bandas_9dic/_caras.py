@@ -18,6 +18,7 @@ CAJA = {   # fracciones (x0, y0, x1, y1) de la pegatina, medidas a ojo en una re
     "aruspice": (0.42, 0.2, 0.85, 0.78), "somnus": (0.28, 0.22, 0.78, 0.7), "chronalis": (0.22, 0.3, 0.72, 0.88),
     "axtroz": (0.0, 0.08, 0.48, 0.56), "nozdormu": (0.28, 0.0, 0.78, 0.48), "alamuerte": (0.0, 0.0, 1.0, 0.45),
     "alamuerte_arte": (0.18, 0.0, 0.82, 1.0), "illidan": (0.3, 0.03, 0.7, 0.45),
+    "drakkisath": (0.30, 0.40, 0.88, 0.70),   # 3-dic: la de antes enseñaba el paño de la espalda (K9)
 }
 
 

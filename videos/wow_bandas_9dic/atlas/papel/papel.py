@@ -4,7 +4,8 @@ la base es la pintura vieja del continente (pergamino amarillo del juego) y SOLO
 en losa con su mapa de zona original (el recorte de teselas de Wowhead de ../../mapas/<rect>.jpg, en las mismas u,v).
 
   python atlas/papel/papel.py            → papel/_ajuste.json, papel/<rect>_papel.jpg, papel/zonas.json
-1. AJUSTE: cada pintura (kalimdor_original.jpg = Forever enus 1022x668; reinos_este_original.jpg = eses 1024x683) se alinea
+1. AJUSTE: cada pintura (kalimdor_original.jpg = Forever con rótulos en ESPAÑOL 1024x683, de kalimdor_es.py;
+   reinos_este_original.jpg = Forever eses 1024x683, zamimg classicplus/maps/eses/original/-3) se alinea
    con el LIENZO de Wowhead (coordenadas de _pins.json) por correlación de máscaras de tierra contra mapas/mundo_ruta.jpg.
 2. PAPEL: para cada rect de mapas/_rects.json se arma la pintura en esas mismas u,v desde las versiones ×4 (Real-ESRGAN),
    con los rótulos de mar borrados (inpaint); entre continentes, fundido en mar abierto.
@@ -13,6 +14,8 @@ en losa con su mapa de zona original (el recorte de teselas de Wowhead de ../../
 """
 import json
 import os
+import shutil
+import sys
 
 import cv2
 import numpy as np
@@ -27,14 +30,20 @@ PINS.update({"vigias": [20287, 10028], "thaurissan": [39460, 21528], "chronalis"
 PINT = {"kalimdor": ("kalimdor_original.jpg", "kalimdor_4k.jpg", (330, 40, 760, 640)),
         "reinos_este": ("reinos_este_original.jpg", "reinos_este_4k.jpg", (300, 20, 680, 420))}
 # rótulos del MAR (px de la pintura original) que se borran; los de continente se quedan («Kalimdor», «Reinos del Este»)
-ROTULOS = {"kalimdor": [(205, 125, 355, 222), (745, 345, 875, 440)],
-           "reinos_este": [(210, 285, 352, 350), (690, 248, 830, 302)]}
+# 3-dic (el usuario: «el mapa original, el bonito, el de texturas planas»): las pinturas ya traen los rótulos en ESPAÑOL
+# («Mar de la Bruma», «Mare Magnum», «Mar Adusto»), así que NO se borra ninguno, como en la referencia. Antes (inglés):
+# {"kalimdor": [(205, 125, 355, 222), (745, 345, 875, 440)], "reinos_este": [(210, 285, 352, 350), (690, 248, 830, 302)]}
+# Única excepción: el «Mare Magnum» del OESTE de los Reinos del Este es el mismo mar que el «Mare Magnum» del este de Kalimdor;
+# al juntar las dos pinturas (mundo_ruta) salían los dos encimados en medio del mar → se queda solo el de Kalimdor (el mapa
+# del mundo del juego también lo pone una sola vez). Ese rótulo no cae en ningún otro rect.
+ROTULOS = {"kalimdor": [], "reinos_este": [(210, 285, 352, 350)]}
 # rótulos de CONTINENTE (sobre la tierra; de cerca son letras gigantes): se borran solo los trazos oscuros de las letras
 # 2-dic (el usuario, con un cuadro de la referencia: «mira, el mapa es el del juego original»): las letras gigantes del
 # continente SE QUEDAN, como en «Azeroth Mapped Out». BORRAR_LETRAS = True vuelve a quitarlas.
 BORRAR_LETRAS = False
-LETRAS = {"kalimdor": [(362, 322, 652, 360)], "reinos_este": [(376, 372, 590, 446)]}
+LETRAS = {"kalimdor": [(362, 329, 652, 368)], "reinos_este": [(376, 372, 590, 446)]}   # kalimdor: px de la de 1024x683
 MAR_LIMPIO = {"kalimdor": (770, 90, 950, 280), "reinos_este": (790, 340, 970, 520)}   # px de la pintura original
+ORLA = .35                                 # = orla de PAPEL() en tomas.py
 MR = RECTS["mundo_ruta"]["rect"]          # mundo_ruta.jpg = lienzo [[12000, 8500], [42500, 25656]] a 3812 px
 
 
@@ -119,47 +128,55 @@ def limpias(aj):
     return out
 
 
-def papel(nombre, ancho, aj, pin):
+def _refleja(p, lo, hi):
+    """lleva p a [lo, hi] reflejando en los bordes (como un espejo del interior): fuera del marco de la pintura."""
+    L = hi - lo
+    t = np.mod(p - lo, 2 * L)
+    return lo + np.where(t < L, t, 2 * L - t)
+
+
+def papel(nombre, ancho, aj, pin, orla=0.0):
+    """pintura del continente en las u,v del rect. orla > 0 (3-dic): el rect AMPLIADO esa fracción por lado →
+    <rect>_base_orla.jpg para PAPEL(orlaReal=True): fuera del borde de la toma sigue el mapa M de verdad, no el espejo."""
     (X0, Y0), (X1, Y1) = RECTS[nombre]["rect"]
+    W_, H_ = X1 - X0, Y1 - Y0
+    X0, X1, Y0, Y1 = X0 - orla * W_, X1 + orla * W_, Y0 - orla * H_, Y1 + orla * H_
+    ancho = round(ancho * (1 + 2 * orla))
     H = round(ancho * (Y1 - Y0) / (X1 - X0))
     xs = X0 + (np.arange(ancho) + .5) / ancho * (X1 - X0)
     ys = Y0 + (np.arange(H) + .5) / H * (Y1 - Y0)
     XX, YY = np.meshgrid(xs.astype(np.float32), ys.astype(np.float32))
     acum = np.zeros((H, ancho, 3), np.float32); peso = np.zeros((H, ancho), np.float32)
     # costura entre continentes: a mitad del mar entre el borde este de Kalimdor y el oeste de los Reinos del Este
-    costura = 30200
+    costura = 32000            # 3-dic: antes 30200; corrida al este para que el «Mare Magnum» de Kalimdor quede entero
     for n, (im, fx, fy, (w0, h0)) in pin.items():
         a = aj[n]
         px = (XX - a["bx"]) / a["ax"]; py = (YY - a["by"]) / a["ay"]
+        if orla:       # fuera del marco (borde quemado, esquinas doradas): espejo del INTERIOR de la pintura
+            px = _refleja(px, .04 * w0, .96 * w0); py = _refleja(py, .05 * h0, .95 * h0)
         mx = cv2.remap(im, (px * fx).astype(np.float32), (py * fy).astype(np.float32), cv2.INTER_LINEAR,
                        borderMode=cv2.BORDER_REFLECT)
         # dentro del marco de la pintura (sin el borde dorado roto: 4 % por lado)
         dentro = np.clip(np.minimum.reduce([px / w0 - .04, .96 - px / w0, py / h0 - .05, .95 - py / h0]) / .02, 0, 1)
+        if orla:
+            dentro = np.ones_like(dentro)
         lado = np.clip((costura - XX) / 2600 + .5, 0, 1) if n == "kalimdor" else np.clip((XX - costura) / 2600 + .5, 0, 1)
         w = dentro * lado + 1e-4
         acum += mx.astype(np.float32) * w[..., None]; peso += w
     out = (acum / peso[..., None]).clip(0, 255).astype(np.uint8)
-    cv2.imwrite(os.path.join(AQ, f"{nombre}_papel.jpg"), out, [cv2.IMWRITE_JPEG_QUALITY, 92])
-    print(f"{nombre}_papel.jpg {ancho}x{H}")
+    f = f"{nombre}_base_orla.jpg" if orla else f"{nombre}_papel.jpg"
+    cv2.imwrite(os.path.join(AQ, f), out, [cv2.IMWRITE_JPEG_QUALITY, 92])
+    print(f"{f} {ancho}x{H}" + (f" (rect ampliado {orla:.2f} por lado)" if orla else ""))
 
 
-def base(nombre, detalle=.55, sepia=.22):
-    """textura BASE de la toma: el papel del continente (su color) + el detalle fino del mapa de zonas de Wowhead en la tierra
-    (luminancia relativa), para que de cerca no sea un borrón; el mar es la pintura tal cual."""
-    P = cv2.imread(os.path.join(AQ, f"{nombre}_papel.jpg")).astype(np.float32)
-    h, w = P.shape[:2]
-    Ms = cv2.resize(cv2.imread(os.path.join(V, "mapas", f"{nombre}.jpg")), (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32)
-    Bc, Gc, Rc = Ms[..., 0], Ms[..., 1], Ms[..., 2]
-    tierra = (~((Bc > Rc + 15) & (Bc >= Gc - 5))).astype(np.float32)
-    tierra = cv2.GaussianBlur(cv2.morphologyEx(tierra, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)), (0, 0), 2)[..., None]
-    Lm = cv2.cvtColor(Ms.astype(np.uint8), cv2.COLOR_BGR2GRAY).astype(np.float32) + 8
-    ratio = np.clip(Lm / cv2.GaussianBlur(Lm, (0, 0), 14), .5, 1.6) ** detalle
-    Pc = cv2.GaussianBlur(P, (0, 0), 12)
-    gris = Lm[..., None] / 255 * np.array([150, 205, 230], np.float32)          # sepia (BGR) del mapa de zonas
-    tierra_c = Pc * ratio[..., None] * (1 - sepia) + gris * sepia * (Pc.mean() / gris.mean())
-    out = P * (1 - tierra) + tierra_c * tierra
-    cv2.imwrite(os.path.join(AQ, f"{nombre}_base.jpg"), out.clip(0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 92])
-    print(f"{nombre}_base.jpg")
+def base(nombre):
+    """textura BASE de la toma = el MAPA M DEL CONTINENTE tal cual (pergamino plano del juego con sus letras), sin mezclarle el
+    relieve de las teselas de Wowhead. 3-dic, el usuario sobre un cuadro de K1: «esos mapas del fondo no los uses, son malos,
+    no es el original; quiero el original del juego cuando aprietas M… el de texturas más planas y no esas feas». Antes
+    (2-dic) era el papel difuminado × el detalle de las teselas + sepia: se veía como terreno con textura, no como el mapa M.
+    El enfoque lo pone la LOSA de la zona (su mapa M de zona, losas.py) y el desenfoque de la cámara, como en la referencia."""
+    shutil.copy2(os.path.join(AQ, f"{nombre}_papel.jpg"), os.path.join(AQ, f"{nombre}_base.jpg"))
+    print(f"{nombre}_base.jpg = {nombre}_papel.jpg (mapa M del continente, sin relieve)")
 
 
 # zonas: semilla = pin (o [X, Y] del lienzo) dentro de la zona; la pintura donde se busca
@@ -218,9 +235,11 @@ def zonas(aj):
 
 
 if __name__ == "__main__":
-    aj = json.load(open(os.path.join(AQ, "_ajuste.json"))) if os.path.exists(os.path.join(AQ, "_ajuste.json")) else ajustar()
+    hay = os.path.exists(os.path.join(AQ, "_ajuste.json"))
+    aj = json.load(open(os.path.join(AQ, "_ajuste.json"))) if hay and "--ajustar" not in sys.argv else ajustar()
     pin = limpias(aj)
     for nombre, ancho in (("norte_kalimdor", 4096), ("reinos_sur", 4096), ("mundo_ruta", 4096)):
         papel(nombre, ancho, aj, pin)
         base(nombre)
+        papel(nombre, ancho, aj, pin, orla=ORLA)          # textura de PAPEL() en tomas.py (orlaReal)
     zonas(aj)

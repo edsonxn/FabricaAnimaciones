@@ -132,6 +132,36 @@ def tarjc(en, slug, titulo, sub=None, dur=4.4, x=.76, y=.50, tam=480):
     return E.tarjeta_e(en, Fc(slug), titulo, sub, dur=dur, x=x, y=y, tam=tam)
 
 
+def rotA(en, titulo, sub="", dur=3.0, x=.5, y=.84):
+    """Rótulo SOBRE una toma Atlas (estilo_atlas3d.md: dentro de la toma, acabado mg_atlas: placa casi negra con filo dorado,
+    Cinzel + FRIZQT; nunca oro ni madera encima del mapa). Revisión antes del render, 3-dic."""
+    import cv2 as _cv2
+    import numpy as _np
+    import mg_atlas as _MA
+    from PIL import ImageDraw as _ID
+    f1, f2 = _MA.fuente("cinzel", 40, "Black"), _MA.fuente("friz", 27)
+    titulo = titulo.upper()
+    tw = int(max(_MA.texto_ancho(f1, titulo), _MA.texto_ancho(f2, sub) if sub else 0) + 64)
+    th = 100 if sub else 66
+    pl = _MA.placa(tw, th, op=232)
+    d = _ID.Draw(pl)
+    d.text(((tw - _MA.texto_ancho(f1, titulo)) / 2, 10), titulo, font=f1, fill=(252, 240, 214, 255))
+    if sub:
+        d.text(((tw - _MA.texto_ancho(f2, sub)) / 2, 60), sub, font=f2, fill=(222, 204, 170, 255))
+    sm = _MA.sombra(pl, 7, .55)[0]
+    arr = _cv2.cvtColor(_np.array(sm), _cv2.COLOR_RGBA2BGRA)
+    return dict(tipo="mg", fn=lambda dt, du, m: arr, en=en, dur=dur, x=x, y=y, sale=.3, nombre="rótulo atlas " + titulo, ver=1.0)
+
+
+def chico(fn, k):
+    """MG reducido a k (el panel de fases tapaba el 85 % del cuadro justo cuando la mecánica se veía en el clip)."""
+    import cv2 as _cv2
+
+    def g(dt, dur, marcas):
+        return _cv2.resize(fn(dt, dur, marcas), None, fx=k, fy=k, interpolation=_cv2.INTER_AREA)
+    return g
+
+
 def rot(en, texto, sello=None, dur=4.0):
     """Rótulo inferior del kit (rota estilos): borde izquierdo a 150 px y y=.85. NUNCA en los 4,6 s de un relevo."""
     return E.rotulo_e(en, texto, sello=sello, dur=dur, izq=150, y=.85)
@@ -288,9 +318,10 @@ FX = [
     pv(("Primera banda: las Cavernas", -.2), "cavernas_tumulo_1", "Cavernas del Túmulo", dur=4.6, x=.75, y=.48, tam=620),
     rot(("Diez jugadores y ocho jefes", -.1), "10 jugadores · 8 jefes", sello="1", dur=3.6),
     # =========================================================== T_LORE (107,5-157,5): K2 prisión de Hyjal 107,9-122,9
-    pt(("estuvo encerrado Illidan Tempestira", -.2), "illidan", "Illidan Tempestira", dur=4.0),
-    pt(("Malfurion encerró a su propio", -.2), "malfurion", "Malfurion", dur=4.0, y=.50),
-    rot(("después de la Guerra de", -.1), "Hace 10 000 años: la Guerra de los Ancestros", dur=3.6),
+    # #18 (revisión 3-dic): sin clip de WoW del Illidan preso → su cara más grande (360 px) arriba a la derecha
+    pv(("estuvo encerrado Illidan Tempestira", -.2), "illidan", "Illidan Tempestira", dur=4.0, x=.84, y=.26, tam=340),
+    pv(("Malfurion encerró a su propio", -.2), "malfurion", "Malfurion", dur=4.0, x=.84, y=.66, tam=320),
+    rotA(("después de la Guerra de", -.1), "Hace 10 000 años", "la Guerra de los Ancestros", dur=3.6),
     tarjc(("Y lo dejó al cuidado", -.2), "maiev", "Maiev Cantosombrío", "y sus carceleras", dur=4.8),
     rot(("la banda está inspirada en", -.2), "Warcraft III: Hermanos de sangre", sello="III", dur=4.6),
     pant("cavernas_tumulo_2", ("Por eso el corazón de", -.2), ("Y los guardianes de esa", -.1), zoom=(1.0, 1.09), pan=(0, 0, .02, -.02),
@@ -306,8 +337,8 @@ FX = [
     pv(("más cerca de la Guarida", -.3), "nefarian", "Guarida Alanegra", dur=4.2, x=.78, y=.44, tam=380),
     rot(("un poco más dura que", -.2), "Más dura que el Núcleo de Magma", sello="!", dur=4.4),
     # =========================================================== T_PUERTA (282,5-340): animaciones NUEVAS gema y reputación
-    pant("cavernas_tumulo_4", ("Cerca de la entrada hay", -.2), ("Primero tienes que vencer a", -.3), zoom=(1.0, 1.10),
-         nombre="cavernas_tumulo_4 la parte más profunda de la prisión"),
+    pant("cavernas_tumulo_3", ("Cerca de la entrada hay", -.2), ("Primero tienes que vencer a", -.3), zoom=(1.0, 1.10),
+         nombre="cavernas_tumulo_3 la puerta que no se abre sola"),
     mg(GEMA, ("Primero tienes que vencer a", -.2), ("a su campamento en Cuna", -.3),
        ["Aullahelada, la Hiladora", "la Hiladora de pavor, Zarpanudo", "Zarpanudo, el Pozo de lamento#2", "el Pozo de lamento y Amethrax",
         "y Amethrax. Si los", "Los cinco fragmentos se juntan", "Y esa gema se lleva"],
@@ -322,8 +353,8 @@ FX = [
     mg(REP_B, ("Y cuánta reputación pide el", -.2), ("A cambio, los Vigías venden", -.3),
        [("Y cuánta reputación pide el", 0), ("Y cuánta reputación pide el", .3), "Una pieza de la misión", "pero eso no garantiza"],
        "reputación Honorable broche", y=.46),
-    E.ficha_e("CUATRO LÍNEAS DE ANILLOS", ["ability_dualwield", "spell_fire_firebolt02", "spell_holy_flashheal",
-                                          "ability_warrior_defensivestance"],
+    E.ficha_e("CUATRO LÍNEAS DE ANILLOS", ["o_sello_ferocidad", "o_sello_luminosidad", "o_sello_resolucion",   # los 4 sellos
+                                          "o_sello_vigilancia"],                                            # reales (rol por stats)
               ("A cambio, los Vigías venden", -.2), ("O sea: lo más probable", -.2),
               ["para cuerpo a cuerpo y", "para lanzadores", "para sanadores y", "y para tanques"],
               etiquetas=["Melé", "Lanzadores", "Sanadores", "Tanques"], x=.58, y=.50),
@@ -354,9 +385,9 @@ FX = [
     # =========================================================== H_DONDE (525-580): K2b 533,5-542,4 · K3 542,4-569,7
     pv(("Segunda banda: la Cima", -.2), "cima_hyjal_1", "Cima Hyjal", dur=5.4, x=.75, y=.48, tam=620),
     rot(("Veinte jugadores, y trece jefes", -.1), "20 jugadores · 13 jefes", sello="2", dur=3.4),
-    rot(("en la cumbre del Monte", -.1), "Cumbre del Monte Hyjal", dur=1.7),
-    rot(("junto a Nordrassil", -.1), "Nordrassil, el Árbol del Mundo", dur=3.0),
-    tarjc(("prisión de la que te", -.25), "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=2.3, x=.80, y=.40,
+    rotA(("en la cumbre del Monte", -.1), "Cumbre del Monte Hyjal", dur=1.7),
+    rotA(("junto a Nordrassil", -.1), "Nordrassil", "el Árbol del Mundo", dur=3.0),
+    tarjc(541.65, "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=1.75, x=.80, y=.40,
           tam=380),
     pt(("mucho más salvaje que la", -.2), "cima_hyjal_2", "Más salvaje que en Cataclysm", dur=2.9, x=.84, y=.26, tam=300),
     pant("cima_hyjal_1", ("Dentro, el camino no es", -.2), ("Y esa cumbre tiene historia", -.3), zoom=(1.12, 1.0), pan=(.02, 0, -.02, 0),
@@ -367,13 +398,14 @@ FX = [
                                                ("escudo_alianza", "Humanos", ("humanos y orcos", -.1)),
                                                ("thrall", "Orcos", ("y orcos, juntos contra", -.1))], y=.62, tam=260, dur=3.8,
           xs=(.12, .27, .42)) + [
+    rot(("Ahí se libró la Batalla", -.1), "Warcraft III: la Batalla del Monte Hyjal", dur=4.0),
     tarjc(("Archimonde cayó a los pies", -.2), "archimonde", "Archimonde", "cayó en la cumbre del Hyjal", dur=5.0),
     rot(("Y Nordrassil se sacrificó", -.1), "Nordrassil se sacrificó", sello="!", dur=3.8),
     rot(("Y ojo: esta no es", -.2), "No es la banda de Burning Crusade", sello="✕", dur=4.4),
     E.peg_e(("Archimonde ya está muerto", -.2), Fc("archimonde"), "Ya está muerto", dur=3.6, x=.80, y=.44, tam=340),
     # =========================================================== H_JEFES (630-677,5)
-    pv(("Los trece jefes. Bandalar", -.2), "logro_salvaje", "Los 13 jefes", dur=10.0, x=.72, y=.58, tam=560),
-    E.peg_e(("Y cierran Gharalis el Abisal", -.2), "logro_salvaje", "Cierran la lista", dur=6.6, x=.72, y=.50, tam=620),
+    pv(("Los trece jefes. Bandalar", -.2), "logro_salvaje", "Los 13 jefes", dur=18.3, x=.72, y=.58, tam=560),
+    E.peg_e(("Y cierran Gharalis el Abisal", -.2), "logro_salvaje", "Cierran la lista", dur=6.6, x=.72, y=.58, tam=560),
     rot(("los archivos del juego ya", -.2), "Pistas sin confirmar", sello="?", dur=4.4),
     tar(("Sylvestris Cantocaso tendría la vida", -.2), "Sylvestris Cantocaso", "spell_shadow_lifedrain02",
         ["Vida compartida con otro ser", dict(t="Lo que le quitas a uno, se lo quitas a los dos", c=V), dict(t="Sin confirmar", c=RJ)],
@@ -391,13 +423,14 @@ FX = [
 ] + tarj(("Hay hasta un objeto de", -.2), "o_amuleto_rey_salvaje", "Amuleto del Rey Salvaje", "oso, ciervo y águila", dur=8.0) + [
     rot(("encuentros, conjuntos nuevos, y una", -.3), "Encuentros, conjuntos y un legendario", sello="!", dur=4.4),
     # =========================================================== H_REYB (772,5-797,5)
-    tar(("Ese legendario ya tiene nombre", -.2), "Taldramir, el Bosque Susurrante", "inv_staff_06",
+    pv(("Ese legendario ya tiene nombre", 1.4), "taldramir_oficial", "Taldramir · imagen oficial", dur=7.2, x=.29, y=.50, tam=600),
+    tar(("Ese legendario ya tiene nombre", -.2), "Taldramir, el Bosque Susurrante", "taldramir_cabeza",
         ["Bastón a dos manos", dict(t="Misión: primavera de 2027", c=RJ), "De qué jefe sale: nadie lo sabe"], calidad="naranja",
         dur=11.0),
     rot(("el nueve de diciembre no", -.2), "El 9 de diciembre NO sale", sello="✕", dur=4.0),
     # =========================================================== O_GUARIDA (797,5-855): K4 Marjal 805,8-823,1
     tarjc(("Y la tercera es la", -.2), "onyxia", "Guarida de Onyxia", "40 jugadores", dur=6.6, y=.42),
-    rot(("en el Marjal Revolcafango", -.4), "Marjal Revolcafango · Kalimdor", dur=3.0),
+    rotA(("en el Marjal Revolcafango", -.4), "Marjal Revolcafango", "Kalimdor", dur=3.0),
     pt(("al sur de Theramore", -.2), "escudo_alianza", "Theramore, de la Alianza", dur=3.2),
     pt(("es la hermana menor de", -.2), "nefarian", "Nefarian, su hermano", dur=3.6),
     pt(("Una dragona del Vuelo Negro", -.2), "vuelo_negro", "Vuelo Negro", dur=3.4, y=.72),       # y .72: no tapa la flecha que sale
@@ -420,13 +453,13 @@ FX = [
     pt(("con John Andrajoso, que vive", -.2), "john_andrajoso", "John Andrajoso", dur=3.6, y=.66),
     # =========================================================== O_ALIANZA2 (967,5-1045): K6a 967,9-984,5 · K6a2 987,7-997,5 · K7a 1030,2-1040,3 · K7b 1039,7-1044,3
     pt(("El mariscal Windsor", -.2), "windsor", "Mariscal Windsor", dur=3.8),
-    pt(("el Señor Gólem Argelmach", -.2), "argelmach", "Señor Gólem Argelmach", dur=2.05),
+    pv(("el Señor Gólem Argelmach", -.2), "argelmach", "Señor Gólem Argelmach", dur=2.05, x=.84, y=.40, tam=360),
     pv(("el general Forjainquina", -.2), "forjainquina", "General Forjainquina", dur=2.2, x=.84, y=.40, tam=360),
-    tarjc(("La fuga de la prisión", -.2), "windsor", "Mariscal Windsor", "La fuga de la prisión", dur=6.2),
+    tarjc(997.5, "windsor", "Mariscal Windsor", "La fuga de la prisión", dur=4.1),
     mapa("ventormenta", [(70.4, 85.6, "Escudero Rowe", "las puertas de la ciudad", "rowe"),
                          (77.6, 18.6, "Castillo de Ventormenta", "La gran farsa", "bolvar")],
-         ("En Tienes una cita en", -.2), ("Al llegar, Lady Prestor se", -.2),
-         ["el Escudero Rowe te espera", "escoltas a Windsor hasta el"], "VENTORMENTA", "de la puerta al castillo"),
+         ("En Tienes una cita en", -.2), ("Y en La gran farsa", -.1),
+         ["el Escudero Rowe te espera", ("las puertas de la ciudad", .2)], "VENTORMENTA", "de la puerta al castillo"),
     pv(("se revela como Onyxia delante", -.2), "onyxia", "Lady Prestor era Onyxia", dur=4.6, x=.75, y=.48, tam=600),
     rot(("Spoiler de veinte años", -.1), "A Windsor no le va muy bien", sello="✕", dur=3.6),
     rot(("Un detalle que ahorra dolores", -.2), "Basta con tocar a los enemigos", sello="!", dur=4.6),
@@ -456,7 +489,8 @@ FX = [
     pt(("y Vermiothalak", -.1), "vermiothalak", "Vermiothalak", dur=1.7, x=.87, y=.22),
     pt(("La sabiduría de Eitrigg", -.2), "eitrigg", "Eitrigg", dur=3.4),
     pt(("a ver a Thrall, en", -.2), "thrall", "Thrall", dur=3.4, y=.46),
-    pt(("Jefe de Guerra Rend Puño", -.2), "rend", "Rend Puño Negro", dur=3.6),
+    # #18: el clip de Rend (O9Gkb73SCuE) se descartó (oscuro, en alemán) → su cara grande mientras la flecha cae en su cráneo
+    pv(("Jefe de Guerra Rend Puño", -.2), "rend", "Rend Puño Negro", dur=3.6, x=.84, y=.36, tam=380),
     pt(("buscar a Rexxar, que camina", -.2), "rexxar", "Rexxar", dur=4.0),
     pt(("a Myranda la Fada, en", -.2), "myranda", "Myranda la Fada", dur=3.8),
     pt(("veinte ojos de dragauro negro", -.2), "o_ojo_dragauro", "Ojo de dragauro negro", dur=2.5, y=.46),
@@ -480,18 +514,18 @@ FX = [
     com(("Jordi dice que las respuestas", -.3), "Ugz3bUg5MzpaJ3yf9AB4AaABAg", dur=6.4),
     # =========================================================== O_FASES (1330-1450): K10 1330,4-1348,1 · fases NUEVO ×3
     # 2-dic: el aliento se VE primero en la toma 3D de la guarida (hasta «y su barrido»); la ficha entra después
-    mg(FASE_1, ("y su barrido de cola", -.7), ("Ojo con la cola: un", -.2),
+    mg(chico(FASE_1, .6), ("y su barrido de cola", -.7), ("Ojo con la cola: un", -.2),
        [("y su barrido de cola", -.6), ("y su barrido de cola", -.4), "y su barrido de cola", "Y no se le puede"],
-       "fases Onyxia fase 1 aliento de llamas barrido de cola", y=.48),
+       "fases Onyxia fase 1 aliento de llamas barrido de cola", y=.19),
     rot(("Ojo con la cola: un", -.1), "La cola te manda a la cueva de las crías", sello="!", dur=4.6),
-    mg(FASE_2, ("En la segunda, del sesenta", -.2), ("Es el único cambio que", -.2),
+    mg(chico(FASE_2, .6), ("En la segunda, del sesenta", -.2), ("Es el único cambio que", -.2),
        [("En la segunda, del sesenta", 0), "y lanza bolas de fuego", "Y la más temida: el", "Es el único cambio que"],
-       "fases Onyxia fase 2 en el aire bolas de fuego aliento profundo", y=.48),
+       "fases Onyxia fase 2 en el aire bolas de fuego aliento profundo", y=.19),
     rot(("lo arreglaron para que Onyxia", -.2), "El aliento profundo ya no falla", sello="!", dur=4.6),
     rot(("Y de las cuevas de", -.2), "Las crías: una oleada grande y más", sello="!", dur=4.6),
-    mg(FASE_3, ("En la tercera, del cuarenta", -.2), ("Por eso, para Onyxia, la", -.2),
+    mg(chico(FASE_3, .6), ("En la tercera, del cuarenta", -.2), ("Por eso, para Onyxia, la", -.2),
        [("En la tercera, del cuarenta", 0), "y se suma el rugido", "el suelo de la cueva escupe"],
-       "fases Onyxia fase 3 rugido lava", y=.48),
+       "fases Onyxia fase 3 rugido lava", y=.19),
 ] + tarj(("Por eso, para Onyxia, la", -.1), "o_pocion_fuego_superior", "Protección contra el fuego", "cada punto ayuda", dur=6.4) + [
     # =========================================================== PREP (1465-1522,5)
     E.ficha_e("CUATRO COSAS", ["o_pocion_sanacion_sublime", "spell_holy_wordfortitude", "inv_misc_pocketwatch_01", "inv_misc_bag_10"],
@@ -546,6 +580,9 @@ FX = [
 
 import fx_voces  # noqa: E402  (placas de relevo + papeletas de la votación)
 FX += fx_voces.fx()
+# lo que la voz manda VER: «avisa con un temblor de pantalla» (revisión antes del render, 3-dic)
+FX += [dict(tipo="temblor", en=("El rugido asusta a toda", .1), amp=16, dur=.7),
+       dict(tipo="temblor", en=("un temblor de pantalla", -.05), amp=26, dur=1.1)]
 FX = [d for x in FX for d in (x if isinstance(x, list) else [x])]
 _TAR = [d for d in FX if "tarjeta" in d and "tipo" not in d]      # las fichas de interfaz (tar) van a APOYOS
 FX = [d for d in FX if not ("tarjeta" in d and "tipo" not in d)]
@@ -555,7 +592,7 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="NADIE LAS HA JUGADO", en="y nadie las ha jugado", dur=2.8, tam=110, color="rojo", y=.16),
     dict(texto="NO SE COMPRA", en="un amuleto que no se compra", dur=2.6, tam=120, color="rojo", y=.16),
     dict(texto="PRISIÓN DE VORD'ANAAR", en="la Prisión de Vord'anaar", dur=3.0, tam=100, color="amarillo", y=.16),
-    dict(texto="ACENTO FRANCÉS", en="ahora esa voz lee el", dur=2.6, tam=120, color="rojo", y=.16),
+    dict(texto="ASÍ SUENA HOY", en="ahora esa voz lee el", dur=2.9, tam=120, color="rojo", y=.16),
     dict(texto="PISTA, NO HECHO", en="así que tómalo como pista", dur=2.6, tam=110, color="amarillo", y=.16),
     dict(texto="SORPRESA", en="se va a llevar una sorpresa", dur=2.4, tam=150, color="rojo", y=.16),
     dict(texto="NO SE ABRE SOLA", en="Y no se abre sola", dur=2.6, tam=120, color="rojo", y=.16),
@@ -597,6 +634,9 @@ SFX = {
     "ony_lava": ("Lava erupting from cracks in a rocky cave floor, bubbling hiss and fiery bursts", 3),
 }
 PISTAS = [
+    # §R17 (lo que la voz describe se OYE): la base de Microsoft retirada lee la misma frase con fonética francesa
+    # (edge-tts fr-FR-RemyMultilingualNeural, 3-dic; Whisper: fr 0,81). voz/final/voces_1.wav calla desde «ahora».
+    dict(sfx="voz_francesa", en=("ahora esa voz lee", -.02), vol=1.0, voz=True),
     dict(sfx="ony_huevos", en="hay huevos que se abren", vol=.45),
     dict(sfx="ony_aliento", en=("Lo anuncia, y cruza la", .3), vol=.5),
     dict(sfx="ony_rugido", en="El rugido asusta a toda", vol=.55),
@@ -606,9 +646,11 @@ PISTAS = [
 APOYOS = [
     tar("Una rama de talentos escrita", "Rama de talentos de una guía", "inv_misc_book_09",
         ["Escrita antes del último ajuste", dict(t="Puede estar desfasada", c=RJ), dict(t="El coach mira la versión de hoy", c=V)], dur=5.6),
-    tar(("en los archivos del juego hay", -.2), "Umbrinoth", "inv_misc_questionmark",
+    tar(("en los archivos del juego hay", -.2), "Umbrinoth", "o_colmillo_izq_umbrinoth",
         ["Aparece en los archivos del juego", dict(t="No está en la lista de los ocho", c=RJ), "Un demonio: colmillos de Sombrallama",
          dict(t="Rumor sin confirmar", c=RJ)], calidad="morado", dur=10.0),
     tar(("De las Cavernas, el juego", -.2), "Estadística: Cavernas del Túmulo", "inv_misc_bone_humanskull_01",
         ["Muertes de Sonya Santoscuro", dict(t="La única jefa con contador", c=V)], dur=6.0),
+    # el hechizo DATAMINEADO de verdad (Wowhead Forever 1309321, «Colmillo izquierdo de Umbrinoth»): la prueba del rumor
+    dict(en=("con dos colmillos que hacen", -.1), wowhead="forever/spell/1309321", dur=4.6, x=.30, y=.44, size=.28),
 ] + _TAR + _TIPS

@@ -36,6 +36,7 @@ def que_se_ve(t0, t1):
             if d["tipo"] == "imagen":
                 n = "tooltip/ficha de interfaz"
             out.append(n)
+    out += ["temblor de pantalla" for d in capa.fx if d["tipo"] == "temblor" and d["de"] < t1 and d["a"] > t0]
     out += [f"rótulo «{r['texto']}»" for r in capa.rot if r["de"] < t1 and r["a"] > t0]
     return out
 
@@ -63,7 +64,7 @@ EXPL = [
     ("h_jefes_0", "los trece jefes", "lista oficial de los 13 (logro de Wowhead)", "logro_salvaje"),
     ("burla1_0", "alguien resumió el canal: ia slop", "tarjeta del comentario", "com_"),
     ("h_rey_3", "el Amuleto del Rey Salvaje", "tarjeta + tooltip real", "rey_salvaje"),
-    ("h_reyb_0", "Taldramir, un bastón a dos manos", "ficha de interfaz (sin imagen oficial)", "ficha de interfaz"),
+    ("h_reyb_0", "Taldramir, un bastón a dos manos", "imagen oficial de Taldramir (3-dic)", "taldramir"),
     ("o_guarida_1", "en el Marjal Revolcafango, al sur de Theramore", "toma 3D K4 (Marjal)", "marjal"),
     ("o_guarida_3", "el Amuleto Pirodraco en sus bolsas", "tarjeta + tooltip real", "pirodraco"),
     ("o_alianza1_0", "Estepas Ardientes, Helendis Rivacuerno", "toma 3D K5 + Helendis", "helendis"),
@@ -71,12 +72,13 @@ EXPL = [
     ("o_alianza2b_2", "dieciséis misiones", "MG sellos: 16 misiones de la Alianza", "sellos"),
     ("o_horda_0", "la única novedad: Sangre y truenos", "MG sellos: 15 misiones, la 1.ª NUEVA", "sellos"),
     ("o_horda_1", "Dientegore, en Kargath", "mapa de las Tierras Inhóspitas", "inhóspitas"),
-    ("o_hordab_2", "Arúspice… Somnus", "toma 3D K9 + cráneos", "cráneo"),
-    ("o_hordab_3", "Chronalis… Axtroz", "toma 3D K9 + cráneos", "cráneo"),
+    ("o_hordab_2", "Arúspice… Somnus", "toma 3D K9 + cráneos + clip del Arúspice (V4g3)", "cráneo"),
+    ("o_hordab_3", "Chronalis… Axtroz", "toma 3D K9 + cráneos + clip de Chronalis (V4h2) + Axtroz rojo", "cráneo"),
     ("o_fases_2", "aliento de llamas y barrido de cola", "MG fases: fase 1", "fase 1"),
     ("o_fases_5", "en la segunda… se va al aire", "MG fases: fase 2", "fase 2"),
-    ("o_fases_10", "el audio de «muchas crías, encárguense»", "rótulo + EL AUDIO (falta el clip)", "crías"),
-    ("o_fases_11", "en la tercera… se suma el rugido", "MG fases: fase 3", "fase 3"),
+    ("o_fases_10", "el audio de «muchas crías, encárguense»", "rótulo + EL AUDIO (scene-166, cita real)", "crías"),
+    ("o_fasesb_0", "en la tercera… baja otra vez", "MG fases: fase 3", "fase 3"),
+    ("o_fasesb_1", "avisa con un temblor de pantalla", "temblor de pantalla", "temblor"),
     ("prep2_2", "Asia el diez; América la tarde del nueve", "calendario", "calendario"),
     ("gracias2_2", "Zona Interditada y Jornada Casual", "tarjetas de los dos comentarios", "com_"),
     ("cierre_1", "Lord Solux", "tarjeta del comentario", "com_"),

@@ -2041,17 +2041,48 @@
  },
  "scene-118": {
   "video": "CoFATv1dcrM",
-  "desde": 372.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "desde": 4.8,
+  "titulo": "Onyxia is Revealed in Stormwind | WoW Vanilla Epic Quest-chain",
+  "canal": "Echoes of Warcraft",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana La gran farsa)",
+  "ventana": "La gran farsa",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+    "desde": 4.8,
+    "de_s": 5.2,
+    "a_s": 9.933,
+    "recorte": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+    "desde": 372.837,
+    "de_s": 373.237,
+    "a_s": 377.704,
+    "recorte": null
+   }
+  ]
  },
  "scene-121": {
-  "video": "yxJOquelkFE",
-  "desde": 61.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "OhoaxtO_ayg",
+  "desde": 58.0,
+  "titulo": "Find Haleh - The Matron Protectorate Location [World of Warcraft; revisado a mano]",
+  "canal": "Zelgraz",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana VK7a)",
+  "ventana": "VK7a",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=OhoaxtO_ayg",
+    "desde": 58.0,
+    "de_s": 58.4,
+    "a_s": 61.0,
+    "recorte": [
+     0.31,
+     0.18,
+     0.4
+    ]
+   }
+  ]
  },
  "scene-123": {
   "video": "TIuUjzYIdOM",
@@ -2194,13 +2225,24 @@
   ]
  },
  "scene-143": {
-  "video": "VQsnCCUFuWQ",
-  "desde": 15.79,
-  "titulo": "Somnus - The Test of Skulls - The Skull of Somnus [World of Warcraft; revisado a mano]",
-  "canal": "Zelgraz",
-  "q": "(hecho a mano: _ventanas_clips.py, ventana V4h)",
-  "ventana": "V4h",
+  "video": "yxJOquelkFE",
+  "desde": 76.52,
+  "titulo": "WoW Classic/The Test of Skulls, Scryer/ Onyxia attunement quest",
+  "canal": "BloodyFox Gaming",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana V4g3+V4h)",
+  "ventana": "V4g3+V4h",
   "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=yxJOquelkFE",
+    "desde": 76.52,
+    "de_s": 76.92,
+    "a_s": 79.82,
+    "recorte": [
+     0.25,
+     0.115,
+     0.48
+    ]
+   },
    {
     "url": "https://www.youtube.com/watch?v=VQsnCCUFuWQ",
     "desde": 15.79,
@@ -2215,11 +2257,25 @@
   ]
  },
  "scene-144": {
-  "video": "WWUxcpmAexg",
-  "desde": 6100.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "BiZhwICOcOc",
+  "desde": 26.29,
+  "titulo": "The Test of Skulls, Chronalis : WoW Forever",
+  "canal": "Thanu Lore & Quests",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana V4h2)",
+  "ventana": "V4h2",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=BiZhwICOcOc",
+    "desde": 26.29,
+    "de_s": 26.69,
+    "a_s": 29.39,
+    "recorte": [
+     0.08,
+     0.04,
+     0.78
+    ]
+   }
+  ]
  },
  "scene-146": {
   "video": "6DesVGRMsKQ",
@@ -2674,10 +2730,27 @@
  },
  "scene-082": {
   "video": "SiSLScfbQmQ",
-  "desde": 83.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "desde": 82.5,
+  "titulo": "Forever’s First Raids | World of Warcraft: Forever",
+  "canal": "World of Warcraft",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana Rey Salvaje)",
+  "ventana": "Rey Salvaje",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=84Nyu57rqCc",
+    "desde": 89.9,
+    "de_s": 90.3,
+    "a_s": 93.767,
+    "recorte": null
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+    "desde": 82.5,
+    "de_s": 82.9,
+    "a_s": 88.633,
+    "recorte": null
+   }
+  ]
  },
  "scene-083": {
   "video": "84Nyu57rqCc",
@@ -2844,11 +2917,43 @@
   "q": ""
  },
  "scene-117": {
-  "video": "CoFATv1dcrM",
-  "desde": 0.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "CbRnU8TeQBM",
+  "desde": 208.6,
+  "titulo": "BRD Jailbreak (Classic WoW)",
+  "canal": "Skarrin",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana Fuga de Windsor)",
+  "ventana": "Fuga de Windsor",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=CbRnU8TeQBM",
+    "desde": 208.6,
+    "de_s": 209.0,
+    "a_s": 210.3,
+    "recorte": [
+     0.31,
+     0.07,
+     0.52
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CbRnU8TeQBM",
+    "desde": 473.5,
+    "de_s": 473.9,
+    "a_s": 477.4,
+    "recorte": [
+     0.31,
+     0.07,
+     0.52
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+    "desde": 3.8,
+    "de_s": 4.2,
+    "a_s": 5.2,
+    "recorte": null
+   }
+  ]
  },
  "scene-113": {
   "video": "WWUxcpmAexg",
@@ -2872,11 +2977,25 @@
   "q": ""
  },
  "scene-124": {
-  "video": "WWUxcpmAexg",
-  "desde": 5680.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "6DesVGRMsKQ",
+  "desde": 103.5,
+  "titulo": "WoW Classic/General Drakkisath UBRS last boss/Blood of the Black Dragon Champion/Onyxia Attunement",
+  "canal": "BloodyFox Gaming",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana VK6b)",
+  "ventana": "VK6b",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=6DesVGRMsKQ",
+    "desde": 103.5,
+    "de_s": 103.9,
+    "a_s": 106.467,
+    "recorte": [
+     0.3,
+     0.05,
+     0.46
+    ]
+   }
+  ]
  },
  "scene-129": {
   "video": "Pwu2f8XxpFw",
@@ -2929,11 +3048,11 @@
  },
  "scene-137": {
   "video": "JEgZNLpsJtc",
-  "desde": 52.06,
+  "desde": 12.46,
   "titulo": "WoW Classic/Myranda the Hag/ The Testament of Rexxar",
   "canal": "BloodyFox Gaming",
-  "q": "(hecho a mano: _ventanas_clips.py, ventana V4d (fundido)+V4e)",
-  "ventana": "V4d (fundido)+V4e",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana V4d (fundido)+V4d2+V4e)",
+  "ventana": "V4d (fundido)+V4d2+V4e",
   "piezas": [
    {
     "url": "https://www.youtube.com/watch?v=6IrngEdmb2s",
@@ -2944,6 +3063,17 @@
      0.1,
      0.0,
      0.72
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JEgZNLpsJtc",
+    "desde": 12.46,
+    "de_s": 12.86,
+    "a_s": 16.827,
+    "recorte": [
+     0.245,
+     0.12,
+     0.52
     ]
    },
    {
@@ -3416,6 +3546,48 @@
   "scene-147": {
    "video": "WWUxcpmAexg",
    "desde": 6190.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-082": {
+   "video": "SiSLScfbQmQ",
+   "desde": 83.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-117": {
+   "video": "CoFATv1dcrM",
+   "desde": 0.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-118": {
+   "video": "CoFATv1dcrM",
+   "desde": 372.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-121": {
+   "video": "yxJOquelkFE",
+   "desde": 61.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-124": {
+   "video": "WWUxcpmAexg",
+   "desde": 5680.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-144": {
+   "video": "WWUxcpmAexg",
+   "desde": 6100.0,
    "titulo": "(fijado a mano)",
    "canal": "",
    "q": ""

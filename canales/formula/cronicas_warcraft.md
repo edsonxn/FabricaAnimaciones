@@ -347,5 +347,6 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
   Atlas». Ese mismo día el usuario rechazó el corte lateral de montaña repetido en 6 tomas («hablas de Illidan dentro de una montaña y no era así») y quedó
   PROHIBIDO como plantilla (`estilo_atlas3d.md` §6, U7: un `corte` solo si el lugar es así DE VERDAD, una vez por video y con `"motivo"` en la capa). La base de
   toda vista es el mapa original del juego con sus letras; el 3D, solo cuando la frase lo pide. La Guarida de Onyxia ya se rehízo sobre su mapa original (K10).
+- **Comentarios (2-dic, ≤ 10 días):** la queja repetida es la VOZ IA (4 de los 10 usados, todos con 0 ♥: «ia slop», «Que asco de IA», «el BOT del audio», «pereza la voz de IA») → se atiende con la votación de las 3 voces que narran por turnos y una burla a esas críticas; ningún comentario con ♥ pide tema.
 - **Evitar:** el orco tachado y «ERRORES» como palabra principal; tier lists; «Classic»; Heroico/Mítico; cifras de vendedores de oro en pantalla.
 - **A vigilar (16-dic):** búsquedas «onyxia», «bandas», «hyjal» del 9 al 16-dic y el CTR con el kit Atlas 3D frente a la mediana de los últimos 5.

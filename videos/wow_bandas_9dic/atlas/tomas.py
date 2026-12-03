@@ -1815,25 +1815,31 @@ for i, (p, gi, an) in enumerate((([.471, .235], -80, "EmoteRoar"), ([.501, .235]
                       entra="sube", mancha=False))
 cam = [dict(t=g0, u=.30, v=.36, y=0, dist=50, incl=58, giro=-12),
        dict(t=tOrd, u=.23, v=.38, y=.8, dist=38, incl=52, giro=-18),
-       dict(t=tPar, u=.56, v=.11, y=0, dist=40, incl=52, giro=-6),
-       dict(t=tBaja + .6, u=.66, v=.085, y=0, dist=32, incl=50, giro=-2),
+       # 3-dic (revisión antes del render): con v .085-.11 e incl 50 la cámara veía el VACÍO negro detrás del borde de arriba
+       # (27 % del cuadro); más cenital y un poco más adentro: el rótulo INFERIOR queda arriba del cuadro y el papel lo llena
+       # 3-dic tarde (render medido: 8-12 % de falda negra arriba): más cerca y v un poco más abajo; borde de arriba fuera
+       dict(t=tPar, u=.56, v=.20, y=0, dist=32, incl=62, giro=0),
+       dict(t=tBaja + .6, u=.64, v=.16, y=0, dist=25, incl=64, giro=-2),
        dict(t=tCae, u=.46, v=.52, y=.5, dist=44, incl=54, giro=-4),
        dict(t=tVe, u=.47, v=.60, y=1.5, dist=42, incl=52, giro=4),
        dict(t=tDoc, u=.49, v=.60, y=1.8, dist=38, incl=54, giro=8),
        dict(t=tCua, u=.48, v=.615, y=2.0, dist=34, incl=58, giro=4),
        dict(t=tPac, u=.48, v=.60, y=2.0, dist=32, incl=60, giro=-2),
        dict(t=tSab, u=.40, v=.52, y=1.0, dist=44, incl=56, giro=-8),
-       dict(t=tLle, u=.14, v=.42, y=0, dist=46, incl=50, giro=28),        # desde el este: la flecha se ALEJA hacia el oeste
-       dict(t=tCap, u=.10, v=.41, y=.5, dist=40, incl=52, giro=20),
-       dict(t=tY, u=.40, v=.22, y=0, dist=52, incl=60, giro=0),
-       dict(t=tPor + .4, u=.30, v=.26, y=0, dist=58, incl=58, giro=-6),
-       dict(t=tCab, u=.48, v=.25, y=.5, dist=40, incl=54, giro=-2),
-       dict(t=tRend, u=.49, v=.23, y=1.6, dist=30, incl=50, giro=6),
-       dict(t=tAlta, u=.49, v=.225, y=2.2, dist=31, incl=52, giro=14),
+       # desde el este: la flecha se ALEJA hacia el oeste y sale del CUADRO (3-dic: con u .10-.14 salía del papel al vacío negro)
+       dict(t=tLle, u=.30, v=.42, y=0, dist=42, incl=54, giro=28),
+       dict(t=tCap, u=.28, v=.41, y=.5, dist=38, incl=56, giro=20),
+       # 3-dic tarde: del piso de arriba al Estadio la cámara veía 7-14 % de vacío tras el borde norte (el Estadio está
+       # a v .14-.32, pegado al rótulo): más cerca, más cenital y el giro corto; el borde norte queda fuera del cuadro
+       dict(t=tY, u=.40, v=.29, y=0, dist=46, incl=62, giro=0),
+       dict(t=tPor + .4, u=.30, v=.34, y=0, dist=56, incl=68, giro=0),
+       dict(t=tCab, u=.48, v=.25, y=.5, dist=34, incl=57, giro=1),
+       dict(t=tRend, u=.49, v=.23, y=1.6, dist=24, incl=51, giro=0),
+       dict(t=tAlta, u=.49, v=.235, y=2.2, dist=24, incl=58, giro=6),
        # «la parte alta»: la cámara sube con el Estadio y lo rodea para tender en diagonal esta sala larga y estrecha
        # (de frente ocupaba el 16-20 % del ancho; así, ~40 %)
-       dict(t=tAlta + 1.0, u=.488, v=.228, y=3.4, dist=27, incl=54, giro=30),
-       dict(t=g1, u=.488, v=.228, y=3.6, dist=28, incl=56, giro=36)]
+       dict(t=tAlta + 1.0, u=.488, v=.235, y=3.4, dist=20, incl=62, giro=18),
+       dict(t=g1, u=.488, v=.24, y=3.6, dist=20, incl=63, giro=22)]
 toma("K6c_cumbre_horda", g0, g1, capas, cam, sol=[-40, 70, 30], desenfoque=8, focoRango=.2,
      estrella=["«La orden del Señor de la Guerra» → la orden llega como el pendón de la Horda: cae del cielo y se clava como una "
                "lanza en el margen del pergamino (el asta cimbrea, el paño da un latigazo) y en «la capital de la Horda» su "
@@ -2217,8 +2223,9 @@ for i, k in enumerate(ORDEN):
 for k in ORDEN:
     p, col, td = CAMP[k], COLV[k], MUERE[k]
     anim, gi = POSE[k]
-    capas += [dict(tipo="vuelo", vuelo=k, gltf=DRAGON, u=p[0], v=p[1], alto=3.2, anim=anim, giro=gi, t0=T_CAMP[k], t1=td, entra="escala"),
-              dict(tipo="vuelo", vuelo=k, gltf=DRAGON, u=p[0], v=p[1], alto=3.2, anim="Death", vel=1.5, giro=gi, t0=td, t1=td + 2.9),
+    TONO = {"matiz": -.025, "sat": 1.4} if k == "rojo" else {}   # 3-dic: con el rojo del kit (-.06) Axtroz salía FUCSIA; probado a mano
+    capas += [dict(tipo="vuelo", vuelo=k, gltf=DRAGON, u=p[0], v=p[1], alto=3.2, anim=anim, giro=gi, t0=T_CAMP[k], t1=td, entra="escala", **TONO),
+              dict(tipo="vuelo", vuelo=k, gltf=DRAGON, u=p[0], v=p[1], alto=3.2, anim="Death", vel=1.5, giro=gi, t0=td, t1=td + 2.9, **TONO),
               dict(tipo="nova", u=p[0], v=p[1], radio=2.4, t0=td, t1=td + .9, cada=3, color=col, dy=.4, intensidad=30),
               polvo(td + 2.8, .5, u=p[0], v=p[1], radio=.01, n=26, trozos=0, tam=1.1, vel=.6, sube=.5, semilla=70 + ORDEN.index(k))]
 # Arúspice: runas arcanas (el Vuelo Azul = magia) en «Azul», en Mazthoril

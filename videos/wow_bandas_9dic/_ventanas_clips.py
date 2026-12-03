@@ -28,10 +28,30 @@ C_EM, C_SC, C_SM = (0.20, 0.02, 0.60), (0.30, 0.00, 0.62), (0.08, 0.00, 0.66)
 C_SC0 = (0.00, 0.03, 0.60)                               # ventana de misión de Emberstrife, sin el reloj de arriba ni el chat
 C_AX, C_DR = (0.15, 0.00, 0.66), (0.12, 0.00, 0.70)
 C_DK, C_SO, C_KG = (0.04, 0.02, 0.90), (0.02, 0.04, 0.88), (0.02, 0.02, 0.90)
+# 3-dic tarde (revisión antes del render, ayudantes Horda y Alianza: propuestas_3dic/*/propuesta.json, hojas miradas)
+BZ, TR, JB, COF, OH = "BiZhwICOcOc", "SiSLScfbQmQ", "CbRnU8TeQBM", "CoFATv1dcrM", "OhoaxtO_ayg"
+C_MYA, C_BZ, C_SC2 = (0.245, 0.12, 0.52), (0.08, 0.04, 0.78), (0.25, 0.115, 0.48)   # Myranda llegada · Chronalis · Arúspice
+C_JB = (0.31, 0.07, 0.52, "eq=gamma=1.2")                    # BRD Jailbreak: celda y Windsor, sin interfaz
+C_OH = (0.31, 0.18, 0.40, "hue=h=-20:s=0.75")                # Cuna del Invierno 2019: Haleh y la runa, menos morado
+C_DR2 = (0.30, 0.05, 0.46)                                   # Drakkisath (otro tramo de BloodyFox, fuera de V4j)
 
 # beat: (ventanas, pieza principal para créditos, piezas)
 PLAN = {
     "scene-008": ("V1a", QZ, [("hold", 3.30), ("src", QZ, 28.85, None, None)]),
+    # --- 3-dic tarde, ayudante Alianza (hallazgos #4/#17, #6/#15/#16 y #18) ---
+    # «…es El Rey Salvaje»: Nordrassil y luego el plano del Rey Salvaje del tráiler (sin el negro ni Prestor)
+    "scene-082": ("Rey Salvaje", TR, [("src", HY, 90.3, 3.4667, None), ("src", TR, 82.9, None, None)]),
+    # «La fuga de la prisión… libera a sus amigos»: la celda y Windsor en las Profundidades; bajo el mapa, lo viejo; al
+    # cerrar el mapa («Y en La gran farsa») las calles de Ventormenta
+    "scene-117": ("Fuga de Windsor", JB, [("src", JB, 209.0, 1.30, C_JB), ("src", JB, 473.9, 4.8, C_JB), ("old", 8.7333),
+                                          ("src", COF, 4.2, None, None)]),
+    # «La gran farsa… hasta el castillo… se revela como Onyxia»: calles y el salón del trono (el dragón llega tras «se revela»)
+    "scene-118": ("La gran farsa", COF, [("src", COF, 5.2, 4.7333, None), ("src", COF, 373.237, None, None)]),
+    # VK7a (B): Haleh con su «?», la runa y el letrero «Mazthoril»
+    "scene-121": ("VK7a", OH, [("src", OH, 58.4, 2.60, C_OH), ("old", None)]),
+    # VK6b (B2, el ★ estandarte queda libre): Drakkisath en su sala
+    "scene-124": ("VK6b", DR, [("old", 8.70), ("src", DR, 103.9, 11.25, C_DR2), ("old", None)]),
+
     "scene-011": ("V1b", RZ, [("src", RZ, 943.68, None, C_BM)]),
     "scene-063": ("V2c", HY, [("src", HY, 95.30, None, None)]),
     "scene-064": ("V2c", HY, [("src", HY, 95.30 + 275 / FPS, None, None)]),
@@ -46,15 +66,19 @@ PLAN = {
     "scene-133": ("V4a", DOC, [("src", DOC, 180.42, 3.6, C_DOC), ("hold", None)]),
     "scene-134": ("V4b", GD, [("src", GD, 25.11, None, C_GD)]),
     "scene-136": ("V4c+V4d", GD, [("src", GD, 40.09, 5.1, C_GD), ("hold", 6.8), ("src", RX, 0.2, None, C_RX)]),
-    "scene-137": ("V4d (fundido)+V4e", MY, [("src", RX, 0.2 + (310 / FPS - 6.8), 0.45, C_RX), ("hold", 9.8),
-                                            ("src", MY, 52.46, None, C_MY1)]),
+    # V4d2 (3-dic tarde): la llegada hasta Myranda con su placa, entre el fundido de V4d y la ventana de misión de V4e
+    "scene-137": ("V4d (fundido)+V4d2+V4e", MY, [("src", RX, 0.2 + (310 / FPS - 6.8), 0.45, C_RX), ("hold", 1.3),
+                                                 ("src", MY, 12.86, 5.25, C_MYA), ("hold", 9.8), ("src", MY, 52.46, None, C_MY1)]),
     # «Y ahora llega la prueba de los cráneos»: la ventana de misión «The Test of Skulls, Scryer» con Emberstrife
     "scene-138": ("V4e", SC, [("src", SC, 8.0, 2.8, C_SC0), ("hold", None)]),
     "scene-139": ("V4f", MY, [("hold", 4.9), ("src", MY, 64.1 - (242 / FPS - 4.9), None, C_MY2)]),
     "scene-140": ("V4f (fundido)", None, [("src", MY, 64.1 - 1 / FPS, 1 / FPS, C_MY2), ("hold", 0.6), ("old", None)]),
     "scene-141": ("V4g (fundido)", None, [("old", 6.1), ("src", EM, 83.33 - (201 / FPS - 6.1), None, C_EM)]),
     "scene-142": ("V4g+V4g2", SC, [("src", EM, 83.33, 2.95, C_EM), ("src", SC, 82.0 - (3.25 - 2.95), None, C_SC)]),
-    "scene-143": ("V4h", SM, [("hold", 4.0), ("src", SM, 16.19, None, C_SM)]),
+    # V4g3 (3-dic tarde): el Arúspice contra el grupo en Mazthoril («del Vuelo Azul, en Mazthoril»), luego V4h igual
+    "scene-143": ("V4g3+V4h", SC, [("hold", 0.3), ("src", SC, 76.92, 3.2, C_SC2), ("hold", 4.0), ("src", SM, 16.19, None, C_SM)]),
+    # V4h2: Chronalis, el dragón de bronce, entra volando y se posa (la fuente no pasa de 29,40: a 29,42 se pone verde)
+    "scene-144": ("V4h2", BZ, [("src", BZ, 26.69, 2.70, C_BZ), ("hold", None)]),
     "scene-145": ("V4i", AX, [("src", AX, 14.13, None, C_AX)]),
     "scene-146": ("V4j", DR, [("src", DR, 83.49, None, C_DR)]),
     "scene-147": ("V4j+V4k", KG, [("src", DR, 83.49 + 241 / FPS, 2.0, C_DR), ("hold", 4.8), ("src", KG, 9.69, 9.5, C_KG),
@@ -82,7 +106,8 @@ def meta(vid):
         _META = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {}
     if vid not in _META:
         r = subprocess.run(["yt-dlp", "--print", "%(title)s\t%(channel)s\t%(duration)s", "--no-warnings",
-                            f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, encoding="utf-8")
+                            f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", env=dict(os.environ, PYTHONIOENCODING="utf-8"))
         t, c, d = (r.stdout.strip().split("\t") + ["", "", "0"])[:3]
         _META[vid] = dict(titulo=t, canal=c, dur=float(d or 0))
         json.dump(_META, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

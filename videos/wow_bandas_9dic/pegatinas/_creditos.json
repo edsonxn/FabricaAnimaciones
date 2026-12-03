@@ -1,0 +1,1202 @@
+{
+ "alamuerte": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb live)",
+  "url": "https://wow.zamimg.com/modelviewer/live/webthumbs/npc/187/39355.webp",
+  "identidad": "Deathwing / Alamuerte (npc 56173, La locura de Alamuerte, Alma de Dragón): modelo del juego (retail); la forma humanoide (npc 46471) no se reconoce; displayId 39355 (página del PNJ en Wowhead)",
+  "escena": "o_prestor",
+  "pegatina": "268x590",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "alamuerte_arte": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Deathwing face.jpg",
+  "url": "https://warcraft.wiki.gg/images/Deathwing_face.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Deathwing_face.jpg",
+  "identidad": "Alamuerte / Deathwing: ARTE OFICIAL de Blizzard (Bernie Kang, cierre del anuncio de Cataclysm en la BlizzCon 2009; página Deathwing)",
+  "usado_en": [
+   "Deathwing",
+   "Bernie Kang"
+  ],
+  "subido": "Mrforesttroll 2023-10-05T10:07:50Z",
+  "escena": "o_prestor",
+  "original": "2618x1600",
+  "recorte": null,
+  "pegatina": "900x550",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "archimonde": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb live)",
+  "url": "https://wow.zamimg.com/modelviewer/live/webthumbs/npc/203/20939.webp",
+  "identidad": "Archimonde (npc 17968, Cima Hyjal de Burning Crusade): modelo del juego (retail); displayId 20939 (página del PNJ en Wowhead)",
+  "escena": "h_lore",
+  "pegatina": "408x600",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "argelmach": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/55/8759.webp",
+  "identidad": "Señor gólem Argelmach (npc 8983), Profundidades de Roca Negra; displayId 8759 (página del PNJ en Wowhead)",
+  "escena": "o_alianza2",
+  "pegatina": "410x528",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "aruspice": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Scryer.jpg",
+  "url": "https://warcraft.wiki.gg/images/Scryer.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Scryer.jpg",
+  "identidad": "Arúspice / Scryer, draco azul de Mazthoril: captura del juego (imagen principal de la página Scryer)",
+  "usado_en": [],
+  "subido": "Curse1 2023-10-05T18:41:08Z",
+  "escena": "o_horda",
+  "original": "600x342",
+  "recorte": null,
+  "pegatina": "600x342",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "axtroz": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Axtroz2.jpg",
+  "url": "https://warcraft.wiki.gg/images/Axtroz2.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Axtroz2.jpg",
+  "identidad": "Axtroz, draco rojo de Grim Batol: captura del juego (imagen principal de la página Axtroz)",
+  "usado_en": [
+   "Axtroz"
+  ],
+  "subido": "Curse1 2023-10-05T11:38:53Z",
+  "escena": "o_horda",
+  "original": "719x574",
+  "recorte": [
+   0.0,
+   0.05,
+   0.75,
+   0.95
+  ],
+  "pegatina": "539x516",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "bolvar": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/190/5566.webp",
+  "identidad": "Alto señor Bolvar Fordragón (npc 1748), Castillo de Ventormenta en Forever; displayId 5566 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_prestor o_alianza1",
+  "pegatina": "312x586",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "brasaliza": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Emberstrife.jpg",
+  "url": "https://warcraft.wiki.gg/images/Emberstrife.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Emberstrife.jpg",
+  "identidad": "Brasaliza / Emberstrife, dragón negro en su cubil del Marjal: captura del juego (imagen principal de la página Emberstrife)",
+  "usado_en": [
+   "Emberstrife"
+  ],
+  "subido": "Coobra 2023-10-05T13:15:55Z",
+  "escena": "o_horda burla2",
+  "original": "519x573",
+  "recorte": null,
+  "pegatina": "519x573",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "cavernas_tumulo_1": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Raid BarrowDeeps 077.jpg",
+  "url": "https://warcraft.wiki.gg/images/Raid_BarrowDeeps_077.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Raid_BarrowDeeps_077.jpg",
+  "identidad": "«Raid BarrowDeeps» (galería oficial de Forever) = Cavernas del Túmulo",
+  "usado_en": [
+   "World of Warcraft: Forever"
+  ],
+  "subido": "Surafbrov 2026-09-12T20:41:04Z",
+  "escena": "t_donde t_lore",
+  "original": "3840x2160",
+  "recorte": null,
+  "pegatina": "900x506",
+  "autor": "Blizzard, capturas oficiales de Forever (galería de prensa de WoW Forever, warcraft.wiki.gg 12-sep-2026)"
+ },
+ "cavernas_tumulo_2": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Raid BarrowDeeps 079.jpg",
+  "url": "https://warcraft.wiki.gg/images/Raid_BarrowDeeps_079.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Raid_BarrowDeeps_079.jpg",
+  "identidad": "«Raid BarrowDeeps» (galería oficial de Forever) = Cavernas del Túmulo",
+  "usado_en": [
+   "World of Warcraft: Forever"
+  ],
+  "subido": "Surafbrov 2026-09-12T20:41:05Z",
+  "escena": "t_jefes",
+  "original": "3840x2160",
+  "recorte": null,
+  "pegatina": "900x506",
+  "autor": "Blizzard, capturas oficiales de Forever (galería de prensa de WoW Forever, warcraft.wiki.gg 12-sep-2026)"
+ },
+ "cavernas_tumulo_3": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Raid BarrowDeeps 082.jpg",
+  "url": "https://warcraft.wiki.gg/images/Raid_BarrowDeeps_082.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Raid_BarrowDeeps_082.jpg",
+  "identidad": "«Raid BarrowDeeps» (galería oficial de Forever) = Cavernas del Túmulo",
+  "usado_en": [
+   "World of Warcraft: Forever"
+  ],
+  "subido": "Surafbrov 2026-09-12T20:40:59Z",
+  "escena": "t_puerta",
+  "original": "3840x2160",
+  "recorte": null,
+  "pegatina": "900x506",
+  "autor": "Blizzard, capturas oficiales de Forever (galería de prensa de WoW Forever, warcraft.wiki.gg 12-sep-2026)"
+ },
+ "cavernas_tumulo_4": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Raid BarrowDeeps 083.jpg",
+  "url": "https://warcraft.wiki.gg/images/Raid_BarrowDeeps_083.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Raid_BarrowDeeps_083.jpg",
+  "identidad": "«Raid BarrowDeeps» (galería oficial de Forever) = Cavernas del Túmulo",
+  "usado_en": [],
+  "subido": "Surafbrov 2026-09-12T20:41:00Z",
+  "escena": "t_puerta",
+  "original": "3840x2160",
+  "recorte": null,
+  "pegatina": "900x506",
+  "autor": "Blizzard, capturas oficiales de Forever (galería de prensa de WoW Forever, warcraft.wiki.gg 12-sep-2026)"
+ },
+ "cavernas_tumulo_5": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Raid BarrowDeeps 104.jpg",
+  "url": "https://warcraft.wiki.gg/images/Raid_BarrowDeeps_104.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Raid_BarrowDeeps_104.jpg",
+  "identidad": "«Raid BarrowDeeps» (galería oficial de Forever) = Cavernas del Túmulo",
+  "usado_en": [],
+  "subido": "Surafbrov 2026-09-12T20:41:01Z",
+  "escena": "t_lore",
+  "original": "3840x2160",
+  "recorte": null,
+  "pegatina": "900x506",
+  "autor": "Blizzard, capturas oficiales de Forever (galería de prensa de WoW Forever, warcraft.wiki.gg 12-sep-2026)"
+ },
+ "chronalis": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Chronalis.jpg",
+  "url": "https://warcraft.wiki.gg/images/Chronalis.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Chronalis.jpg",
+  "identidad": "Chronalis, draco bronce ante las Cavernas del Tiempo: captura del juego (imagen principal de la página Chronalis; la única que existe, también en Wowhead; VISTO DESDE ARRIBA, cara pequeña)",
+  "usado_en": [
+   "Chronalis"
+  ],
+  "subido": "Curse1 2023-10-05T14:14:59Z",
+  "escena": "o_horda",
+  "original": "1040x440",
+  "recorte": [
+   0.25,
+   0.0,
+   0.8,
+   1.0
+  ],
+  "pegatina": "572x440",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "cima_hyjal_1": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Raid Hyjal 085.jpg",
+  "url": "https://warcraft.wiki.gg/images/Raid_Hyjal_085.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Raid_Hyjal_085.jpg",
+  "identidad": "«Raid Hyjal» (galería oficial de Forever) = Cima Hyjal",
+  "usado_en": [],
+  "subido": "Surafbrov 2026-09-12T20:41:02Z",
+  "escena": "h_donde h_jefes",
+  "original": "3840x2160",
+  "recorte": null,
+  "pegatina": "900x506",
+  "autor": "Blizzard, capturas oficiales de Forever (galería de prensa de WoW Forever, warcraft.wiki.gg 12-sep-2026)"
+ },
+ "cima_hyjal_2": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Raid Hyjal 086.jpg",
+  "url": "https://warcraft.wiki.gg/images/Raid_Hyjal_086.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Raid_Hyjal_086.jpg",
+  "identidad": "«Raid Hyjal» (galería oficial de Forever) = Cima Hyjal",
+  "usado_en": [],
+  "subido": "Surafbrov 2026-09-12T20:40:57Z",
+  "escena": "h_rey",
+  "original": "3840x2160",
+  "recorte": null,
+  "pegatina": "900x506",
+  "autor": "Blizzard, capturas oficiales de Forever (galería de prensa de WoW Forever, warcraft.wiki.gg 12-sep-2026)"
+ },
+ "dientegore": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/139/8331.webp",
+  "identidad": "Señor de la guerra Dientegore / Warlord Goretooth (npc 9077), Kargath, Tierras Inhóspitas; displayId 8331 (página del PNJ en Wowhead)",
+  "escena": "o_horda",
+  "pegatina": "458x588",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "drakkisath": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/131/10115.webp",
+  "identidad": "General Drakkisath (npc 10363), Cumbre de Roca Negra superior; displayId 10115 (página del PNJ en Wowhead)",
+  "escena": "o_alianza2 o_horda",
+  "pegatina": "340x442",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead",
+  "cara_3dic": "Wowhead visor 3D classicplus displayId 10115"
+ },
+ "eitrigg": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/83/1619.webp",
+  "identidad": "Eitrigg (npc 3144), Orgrimmar; displayId 1619 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_horda",
+  "pegatina": "458x576",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "escudo_alianza": {
+  "tipo": "emblema",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:AllianceLogo.png",
+  "url": "https://warcraft.wiki.gg/images/AllianceLogo.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:AllianceLogo.png",
+  "identidad": "escudo oficial de la Alianza (AllianceLogo.png; páginas Alliance, Stormwind (kingdom))",
+  "usado_en": [
+   "House of Wrynn",
+   "Organization",
+   "Stormwind (kingdom)",
+   "Alliance",
+   "Icon",
+   "User:Bru'tokus/Alliance"
+  ],
+  "subido": "Surafbrov 2023-10-05T10:29:09Z",
+  "escena": "o_guarida o_alianza1",
+  "original": "1920x2415",
+  "recorte": null,
+  "pegatina": "716x900",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "escudo_horda": {
+  "tipo": "emblema",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:HordeLogo.png",
+  "url": "https://warcraft.wiki.gg/images/HordeLogo.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:HordeLogo.png",
+  "identidad": "escudo oficial de la Horda (HordeLogo.png)",
+  "usado_en": [
+   "Organization",
+   "Horde",
+   "Icon"
+  ],
+  "subido": "Surafbrov 2023-10-05T08:30:21Z",
+  "escena": "o_guarida o_horda",
+  "original": "1992x2523",
+  "recorte": null,
+  "pegatina": "711x900",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "estandarte_vuelo_azul": {
+  "tipo": "emblema",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Blue dragonflight banner.png",
+  "url": "https://warcraft.wiki.gg/images/Blue_dragonflight_banner.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Blue_dragonflight_banner.png",
+  "identidad": "estandarte del Vuelo Azul (objeto del juego, Dragonflight)",
+  "usado_en": [
+   "User:Ximothy/AU/Class Orders",
+   "Blue dragonflight",
+   "Banner"
+  ],
+  "subido": "Terradon 2026-03-04T01:36:46Z",
+  "escena": "o_horda",
+  "original": "764x1359",
+  "recorte": null,
+  "pegatina": "506x900",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "estandarte_vuelo_bronce": {
+  "tipo": "emblema",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Bronze dragonflight banner.png",
+  "url": "https://warcraft.wiki.gg/images/Bronze_dragonflight_banner.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Bronze_dragonflight_banner.png",
+  "identidad": "estandarte del Vuelo Bronce (objeto del juego, Dragonflight)",
+  "usado_en": [
+   "Bronze dragonflight",
+   "Banner"
+  ],
+  "subido": "Terradon 2026-03-04T01:37:08Z",
+  "escena": "o_horda",
+  "original": "773x1375",
+  "recorte": null,
+  "pegatina": "506x900",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "estandarte_vuelo_negro": {
+  "tipo": "emblema",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Black dragonflight banner.png",
+  "url": "https://warcraft.wiki.gg/images/Black_dragonflight_banner.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Black_dragonflight_banner.png",
+  "identidad": "estandarte del Vuelo Negro (objeto del juego, Dragonflight; página Black dragonflight, sección Banner)",
+  "usado_en": [
+   "Black dragonflight",
+   "Banner"
+  ],
+  "subido": "Terradon 2026-03-04T01:37:57Z",
+  "escena": "o_guarida",
+  "original": "784x1394",
+  "recorte": null,
+  "pegatina": "506x900",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "estandarte_vuelo_rojo": {
+  "tipo": "emblema",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Red dragonflight banner.jpg",
+  "url": "https://warcraft.wiki.gg/images/Red_dragonflight_banner.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Red_dragonflight_banner.jpg",
+  "identidad": "estandarte del Vuelo Rojo (objeto del juego, Dragonflight)",
+  "usado_en": [],
+  "subido": "Terradon 2026-03-04T01:36:01Z",
+  "escena": "o_horda",
+  "original": "763x1357",
+  "recorte": null,
+  "pegatina": "506x900",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "estandarte_vuelo_verde": {
+  "tipo": "emblema",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Green dragonflight banner.png",
+  "url": "https://warcraft.wiki.gg/images/Green_dragonflight_banner.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Green_dragonflight_banner.png",
+  "identidad": "estandarte del Vuelo Verde (objeto del juego, Dragonflight)",
+  "usado_en": [
+   "Green dragonflight",
+   "Banner"
+  ],
+  "subido": "Terradon 2026-03-04T01:37:33Z",
+  "escena": "o_horda",
+  "original": "788x1401",
+  "recorte": null,
+  "pegatina": "506x900",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "forjainquina": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/52/8756.webp",
+  "identidad": "General Forjainquina / General Angerforge (npc 9033), Profundidades de Roca Negra; displayId 8756 (página del PNJ en Wowhead)",
+  "escena": "o_alianza2",
+  "pegatina": "410x530",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "guarida_onyxia_carga": {
+  "tipo": "lugar",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Onyxia's Lair loading screen.jpg",
+  "url": "https://warcraft.wiki.gg/images/Onyxia%27s_Lair_loading_screen.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Onyxia%27s_Lair_loading_screen.jpg",
+  "identidad": "pantalla de carga de la Guarida de Onyxia (Classic)",
+  "usado_en": [
+   "Onyxia's Lair",
+   "Loading screen",
+   "Onyxia's Lair (Classic)",
+   "User:MaxWilder/Tank Notes",
+   "World of Warcraft endgame and patch storylines",
+   "Onyxia's Lair (Season of Discovery)"
+  ],
+  "subido": "Surafbrov 2023-10-05T10:29:14Z",
+  "escena": "o_guarida o_fases",
+  "original": "800x600",
+  "recorte": "carga_classic",
+  "pegatina": "776x345",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "haleh": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/215/10199.webp",
+  "identidad": "Haleh (npc 10929), Mazthoril, Cuna del Invierno; displayId 10199 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_alianza2",
+  "pegatina": "226x560",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "helendis": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/246/8694.webp",
+  "identidad": "Helendis Rivacuerno / Helendis Riverhorn (npc 9562), Vigilia de Morgan; displayId 8694 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_alianza1",
+  "pegatina": "284x572",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "illidan": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb live)",
+  "url": "https://wow.zamimg.com/modelviewer/live/webthumbs/npc/143/21135.webp",
+  "identidad": "Illidan Stormrage (npc 22917, jefe del Templo Oscuro): modelo del juego (retail); displayId 21135 (página del PNJ en Wowhead)",
+  "escena": "t_lore intro",
+  "pegatina": "540x502",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "john_andrajoso": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/248/8696.webp",
+  "identidad": "John Andrajoso / Ragged John (npc 9563), Estepas Ardientes; displayId 8696 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_alianza1",
+  "pegatina": "404x526",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "lady_prestor": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/65/8769.webp",
+  "identidad": "Lady Katrana Prestor (npc 1749), forma humana, Castillo de Ventormenta en Forever; displayId 8769 (página del PNJ en Wowhead)",
+  "escena": "o_prestor o_alianza1 o_alianza2",
+  "pegatina": "228x578",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "logo_wow_forever": {
+  "tipo": "logo",
+  "fuente": "warcraft.wiki.gg (File:WoW Forever Logo.png)",
+  "identidad": "logo oficial «World of Warcraft Forever» (WoW Forever Logo.png de warcraft.wiki.gg; copiado de wow_ajustes_macros)",
+  "escena": "intro cierre",
+  "pegatina": "900x733"
+ },
+ "logro_profundo": {
+  "tipo": "logro",
+  "fuente": "Wowhead Forever (tooltip es-MX del logro, pintado con el CSS de apoyos)",
+  "tooltip": "https://nether.wowhead.com/forever/tooltip/achievement/62035?locale=11",
+  "identidad": "achievement 62035: «Conquistador de lo profundo» — logro «Conquistador de lo profundo» (los 8 jefes de las Cavernas del Túmulo); jefes: Aullahelada, Khalith, la Hiladora de pavor, Amethrax, Ravus y Darlissa, Anciano Zarpanudo, Pozo de lamento, Del'lynar Xilocanto, Sonya Santoscuro",
+  "escena": "t_jefes t_puerta",
+  "pegatina": "1372x832",
+  "jefes": [
+   "Aullahelada",
+   "Khalith, la Hiladora de pavor",
+   "Amethrax",
+   "Ravus y Darlissa",
+   "Anciano Zarpanudo",
+   "Pozo de lamento",
+   "Del'lynar Xilocanto",
+   "Sonya Santoscuro"
+  ]
+ },
+ "logro_salvaje": {
+  "tipo": "logro",
+  "fuente": "Wowhead Forever (tooltip es-MX del logro, pintado con el CSS de apoyos)",
+  "tooltip": "https://nether.wowhead.com/forever/tooltip/achievement/62034?locale=11",
+  "identidad": "achievement 62034: «Conquistador de lo salvaje» — logro «Conquistador de lo salvaje» (los 13 jefes de la Cima Hyjal); jefes: Bandalar, Batallón Perdido en el Tiempo, Antiguo acechador penumbroso, Kathris, la Atormentada, Ancestro Minderel, Consejo de Espinas, El Rey Salvaje, Anciano de la descomposición, Sylvestris Cantocaso, Gharalis, el Abisal, Anara Viento Gélido, Rastreador Ventoleve, Nythus, el Atasueños",
+  "escena": "h_jefes",
+  "pegatina": "1372x942",
+  "jefes": [
+   "Bandalar",
+   "Batallón Perdido en el Tiempo",
+   "Antiguo acechador penumbroso",
+   "Kathris, la Atormentada",
+   "Ancestro Minderel",
+   "Consejo de Espinas",
+   "El Rey Salvaje",
+   "Anciano de la descomposición",
+   "Sylvestris Cantocaso",
+   "Gharalis, el Abisal",
+   "Anara Viento Gélido",
+   "Rastreador Ventoleve",
+   "Nythus, el Atasueños"
+  ]
+ },
+ "maiev": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb live)",
+  "url": "https://wow.zamimg.com/modelviewer/live/webthumbs/npc/101/21349.webp",
+  "identidad": "Maiev Shadowsong / Maiev Cantosombrío (npc 23197, Templo Oscuro): modelo del juego (retail); displayId 21349 (página del PNJ en Wowhead)",
+  "escena": "t_lore",
+  "pegatina": "424x582",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "malfurion": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/39/15399.webp",
+  "identidad": "Malfurion Stormrage (npc 15362 de Forever/Classic, el del Templo Sumergido); displayId 15399 (página del PNJ en Wowhead)",
+  "escena": "t_lore",
+  "pegatina": "328x600",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "maxwell": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/237/8685.webp",
+  "identidad": "Mariscal Maxwell (npc 9560), Vigilia de Morgan; displayId 8685 (página del PNJ en Wowhead)",
+  "escena": "o_alianza1",
+  "pegatina": "316x586",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "myranda": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/24/11800.webp",
+  "identidad": "Myranda la Fada / Myranda the Hag (npc 11872), Tierras de la Peste del Oeste; displayId 11800 (página del PNJ en Wowhead)",
+  "escena": "o_horda burla2",
+  "pegatina": "310x496",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "nazgrim": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb live)",
+  "url": "https://wow.zamimg.com/modelviewer/live/webthumbs/npc/99/48995.webp",
+  "identidad": "General Nazgrim (npc 71515, Asedio de Orgrimmar): modelo del juego (retail); displayId 48995 (página del PNJ en Wowhead)",
+  "escena": "gracias1",
+  "pegatina": "472x600",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "nefarian": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Nefarian (tactics).jpg",
+  "url": "https://warcraft.wiki.gg/images/Nefarian_%28tactics%29.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Nefarian_%28tactics%29.jpg",
+  "identidad": "Nefarian (forma de dragón) en su sala de la Guarida Alanegra: captura del juego (página Nefarian, licencia Boss)",
+  "usado_en": [
+   "Nefarian (tactics)",
+   "Black dragon",
+   "Nefarian",
+   "Nefarian (Season of Discovery)"
+  ],
+  "subido": "DeludedTroll 2023-10-05T19:14:43Z",
+  "escena": "o_guarida",
+  "original": "1105x857",
+  "recorte": [
+   0.0,
+   0.0,
+   0.97,
+   0.95
+  ],
+  "pegatina": "900x683",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "nelanna": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/147/144275.webp",
+  "identidad": "Nelanna Keeneye (npc 266861), intendente de Los Vigías, Cuna del Invierno (PNJ nuevo de Forever); displayId 144275 (página del PNJ en Wowhead)",
+  "escena": "t_puerta",
+  "pegatina": "224x584",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "nozdormu": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Nozdormu Dragonblight.jpg",
+  "url": "https://warcraft.wiki.gg/images/Nozdormu_Dragonblight.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Nozdormu_Dragonblight.jpg",
+  "identidad": "Nozdormu (forma de dragón bronce) en Cementerio de Dragones: captura del juego (página Nozdormu)",
+  "usado_en": [
+   "Nozdormu"
+  ],
+  "subido": "Curse1 2023-10-05T16:43:02Z",
+  "escena": "o_horda",
+  "original": "1440x900",
+  "recorte": [
+   0.05,
+   0.05,
+   0.75,
+   1.0
+  ],
+  "pegatina": "900x763",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "o_amuleto_pirodraco": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_talisman_11.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16309",
+  "identidad": "item 16309: Drakefire Amulet / es-MX «Amuleto Pirodraco» — Amuleto Pirodraco",
+  "icono": "inv_jewelry_talisman_11",
+  "escena": "intro o_guarida o_alianza2 o_horda gracias2",
+  "pegatina": "320x320"
+ },
+ "o_amuleto_pirodraco_apagado": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_talisman_11.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16888",
+  "identidad": "item 16888: Dull Drakefire Amulet / es-MX «Amuleto Pirodraco apagado» — Amuleto Pirodraco apagado",
+  "icono": "inv_jewelry_talisman_11",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_amuleto_rey_salvaje": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/druid_stagstatue01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=268967",
+  "identidad": "item 268967: Token of the Wild King / es-MX «Amuleto del Rey Salvaje» — Amuleto del Rey Salvaje",
+  "icono": "druid_stagstatue01",
+  "escena": "h_rey",
+  "pegatina": "320x320"
+ },
+ "o_amuleto_subversion": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_armorkit_14.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16787",
+  "identidad": "item 16787: Amulet of Draconic Subversion / es-MX «Amuleto de Subversión Dracónica» — Amuleto de Subversión Dracónica",
+  "icono": "inv_misc_armorkit_14",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_broche_celadores": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/item_icecrownnecklaced.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277136",
+  "identidad": "item 277136: Brooch of the Wardens / es-MX «Broche de los Celadores» — Broche de los Celadores",
+  "icono": "item_icecrownnecklaced",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_craneo_aruspice": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16869",
+  "identidad": "item 16869: The Skull of Scryer / es-MX «El cráneo de arúspice» — El cráneo de arúspice",
+  "icono": "inv_misc_head_dragon_01",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_craneo_axtroz": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16872",
+  "identidad": "item 16872: The Skull of Axtroz / es-MX «El cráneo de Axtroz» — El cráneo de Axtroz",
+  "icono": "inv_misc_head_dragon_01",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_craneo_chronalis": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16871",
+  "identidad": "item 16871: The Skull of Chronalis / es-MX «El cráneo de Chronalis» — El cráneo de Chronalis",
+  "icono": "inv_misc_head_dragon_01",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_craneo_somnus": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16870",
+  "identidad": "item 16870: The Skull of Somnus / es-MX «El cráneo de Somnus» — El cráneo de Somnus",
+  "icono": "inv_misc_head_dragon_01",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_estatuilla_buho": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelcrafting_azureowl.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=275985",
+  "identidad": "item 275985: Unsullied Owl Statuette / es-MX «Estatuilla de búho inmaculada» — Estatuilla de búho inmaculada",
+  "icono": "inv_jewelcrafting_azureowl",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_filigrana": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_desecrated_platebelt.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277153",
+  "identidad": "item 277153: Intricate Filigree / es-MX «Filigrana intrincada» — Filigrana intrincada",
+  "icono": "inv_misc_desecrated_platebelt",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_fragmento_afligido": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelcrafting_gem_42.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277178",
+  "identidad": "item 277178: Corrupted Sorrowful Shard / es-MX «Fragmento afligido corrupto» — Fragmento afligido corrupto",
+  "icono": "inv_jewelcrafting_gem_42",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_fragmento_amethrax": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/jewelcrafting_cut-standart-gem_color1.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277179",
+  "identidad": "item 277179: Corrupted Amethrax Shard / es-MX «Fragmento de Amethrax corrupto» — Fragmento de Amethrax corrupto",
+  "icono": "jewelcrafting_cut-standart-gem_color1",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_fragmento_aullahelada": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelcrafting_gem_10.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277172",
+  "identidad": "item 277172: Corrupted Chillhowl Shard / es-MX «Fragmento de Aullahelada corrupto» — Fragmento de Aullahelada corrupto",
+  "icono": "inv_jewelcrafting_gem_10",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_fragmento_hiladora": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_x4_rare_cut_blue.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277174",
+  "identidad": "item 277174: Corrupted Dreadspinner Shard / es-MX «Fragmento de hiladora de pavor corrupto» — Fragmento de hiladora de pavor corrupto",
+  "icono": "inv_misc_gem_x4_rare_cut_blue",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_fragmento_ojo_dragon": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16662",
+  "identidad": "item 16662: Fragment of the Dragon's Eye / es-MX «Fragmento del Ojo del Dragón» — Fragmento del Ojo del Dragón",
+  "icono": "inv_misc_gem_01",
+  "escena": "o_alianza2",
+  "pegatina": "320x320"
+ },
+ "o_fragmento_zarpanudo": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_uncutgemsuperior6.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277175",
+  "identidad": "item 277175: Corrupted Tangleclaw Shard / es-MX «Fragmento de Zarpanudo corrupto» — Fragmento de Zarpanudo corrupto",
+  "icono": "inv_misc_uncutgemsuperior6",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_gema_corrupta": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_saphirerough_03.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277154",
+  "identidad": "item 277154: Corrupted Gemstone / es-MX «Gema corrupta» — Gema corrupta",
+  "icono": "inv_misc_gem_saphirerough_03",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_joya_nelanna": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_sapphire_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=277519",
+  "identidad": "item 277519: Nelanna's Enchanted Jewel / es-MX «Joya encantada de Nelanna» — Joya encantada de Nelanna",
+  "icono": "inv_misc_gem_sapphire_01",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_logro_profundo": {
+  "tipo": "logro",
+  "fuente": "Wowhead Forever (ícono del logro)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/achievement_dungeon_vaultofthewardens.jpg",
+  "icono": "achievement_dungeon_vaultofthewardens",
+  "identidad": "ícono del logro 62035 «Conquistador de lo profundo»",
+  "escena": "t_jefes t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_logro_salvaje": {
+  "tipo": "logro",
+  "fuente": "Wowhead Forever (ícono del logro)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/achievement_zone_mount-hyjal.jpg",
+  "icono": "achievement_zone_mount-hyjal",
+  "identidad": "ícono del logro 62034 «Conquistador de lo salvaje»",
+  "escena": "h_jefes",
+  "pegatina": "320x320"
+ },
+ "o_ojo_dragauro": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_eye_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16786",
+  "identidad": "item 16786: Black Dragonspawn Eye / es-MX «Ojo de dragauro negro» — Ojo de dragauro negro",
+  "icono": "inv_misc_eye_01",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_pocion_fuego_superior": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_24.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=13457",
+  "identidad": "item 13457: Greater Fire Protection Potion / es-MX «Poción de Protección contra el Fuego superior» — Poción de Protección contra el Fuego superior",
+  "icono": "inv_potion_24",
+  "escena": "overgear o_fases gracias2",
+  "pegatina": "320x320"
+ },
+ "o_pocion_sanacion_sublime": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_54.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=13446",
+  "identidad": "item 13446: Major Healing Potion / es-MX «Poción de sanación sublime» — Poción de sanación sublime",
+  "icono": "inv_potion_54",
+  "escena": "prep",
+  "pegatina": "320x320"
+ },
+ "o_queso_alterac": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_37.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=8932",
+  "identidad": "item 8932: Alterac Swiss / es-MX «Queso curado de Alterac» — Queso curado de Alterac (comida de vendedor de más alto nivel)",
+  "icono": "inv_misc_food_37",
+  "escena": "prep",
+  "pegatina": "320x320"
+ },
+ "o_rocio_gloria": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_01.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=8766",
+  "identidad": "item 8766: Morning Glory Dew / es-MX «Rocío de gloria matinal» — Rocío de gloria matinal (bebida de vendedor de más alto nivel)",
+  "icono": "inv_potion_01",
+  "escena": "prep",
+  "pegatina": "320x320"
+ },
+ "o_sangre_campeon": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_27.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=16663",
+  "identidad": "item 16663: Blood of the Black Dragon Champion / es-MX «Sangre de dragón Negro Campeón» — Sangre de dragón Negro Campeón",
+  "icono": "inv_potion_27",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "o_sello_ascension": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Classic (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_01.jpg",
+  "tooltip": "https://www.wowhead.com/classic/item=12344",
+  "identidad": "item 12344: Seal of Ascension / es-MX «Sello de ascensión» — Sello de ascensión",
+  "icono": "inv_jewelry_ring_01",
+  "escena": "o_alianza2",
+  "pegatina": "320x320"
+ },
+ "o_sello_ferocidad": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_25.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=275968",
+  "identidad": "item 275968: Initiate's Signet of Ferocity / es-MX «Sello de ferocidad de iniciado» — Sello de ferocidad de iniciado",
+  "icono": "inv_jewelry_ring_25",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_sello_ferocidad_celador": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_25.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=275981",
+  "identidad": "item 275981: Warden's Signet of Ferocity / es-MX «Sello de ferocidad de celador» — Sello de ferocidad de celador",
+  "icono": "inv_jewelry_ring_25",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_sello_luminosidad": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_09.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=275969",
+  "identidad": "item 275969: Initiate's Signet of Brilliance / es-MX «Sello de luminosidad de iniciado» — Sello de luminosidad de iniciado",
+  "icono": "inv_jewelry_ring_09",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_sello_resolucion": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_11.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=275970",
+  "identidad": "item 275970: Initiate's Signet of Resolve / es-MX «Sello de resolución de iniciado» — Sello de resolución de iniciado",
+  "icono": "inv_jewelry_ring_11",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_sello_vigilancia": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_10.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=275971",
+  "identidad": "item 275971: Initiate's Signet of Vigilance / es-MX «Sello de vigilancia de iniciado» — Sello de vigilancia de iniciado",
+  "icono": "inv_jewelry_ring_10",
+  "escena": "t_puerta",
+  "pegatina": "320x320"
+ },
+ "o_venda_runica": {
+  "tipo": "objeto",
+  "fuente": "Wowhead Forever (ícono)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bandage_12.jpg",
+  "tooltip": "https://www.wowhead.com/forever/item=14530",
+  "identidad": "item 14530: Heavy Runecloth Bandage / es-MX «Venda de paño rúnico gruesa» — Venda de paño rúnico gruesa",
+  "icono": "inv_misc_bandage_12",
+  "escena": "prep",
+  "pegatina": "320x320"
+ },
+ "omokk": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/45/11565.webp",
+  "identidad": "Alto señor Omokk (npc 9196), Cumbre de Roca Negra inferior; displayId 11565 (página del PNJ en Wowhead)",
+  "escena": "o_horda",
+  "pegatina": "508x600",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "onyxia": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Onyxia2.png",
+  "url": "https://warcraft.wiki.gg/images/Onyxia2.png",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Onyxia2.png",
+  "identidad": "Onyxia (forma de dragona): render del modelo del juego (Category:WoW Model Viewer PNG images; página Onyxia)",
+  "usado_en": [
+   "Onyxia"
+  ],
+  "subido": "Curse1 2023-10-05T14:59:39Z",
+  "escena": "intro o_guarida o_fases",
+  "original": "403x291",
+  "recorte": null,
+  "pegatina": "403x291",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "rend": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/50/9778.webp",
+  "identidad": "Jefe de Guerra Rend Puño Negro (npc 10429), Cumbre de Roca Negra superior; displayId 9778 (página del PNJ en Wowhead)",
+  "escena": "o_horda",
+  "pegatina": "458x574",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "rexxar": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/140/11660.webp",
+  "identidad": "Rexxar (npc 10182), camino de Desolace; displayId 11660 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_horda",
+  "pegatina": "458x574",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "rowe": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/98/17250.webp",
+  "identidad": "Escudero Rowe / Squire Rowe (npc 17804), puertas de Ventormenta; displayId 17250 (página del PNJ en Wowhead)",
+  "escena": "o_alianza2",
+  "pegatina": "314x588",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "solomon": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/217/1753.webp",
+  "identidad": "Magistrado Solomon (npc 344), Villa del Lago, Crestagrana; displayId 1753 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_alianza1",
+  "pegatina": "296x582",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "somnus": {
+  "tipo": "personaje",
+  "fuente": "warcraft.wiki.gg",
+  "archivo": "File:Somnus.jpg",
+  "url": "https://warcraft.wiki.gg/images/Somnus.jpg",
+  "pagina_archivo": "https://warcraft.wiki.gg/wiki/File:Somnus.jpg",
+  "identidad": "Somnus, draco verde del Pantano de las Penas: captura del juego (imagen principal de la página Somnus)",
+  "usado_en": [],
+  "subido": "Curse1 2023-10-05T11:39:37Z",
+  "escena": "o_horda",
+  "original": "867x524",
+  "recorte": [
+   0.3,
+   0.0,
+   0.95,
+   1.0
+  ],
+  "pegatina": "564x524",
+  "autor": "Blizzard Entertainment (logo / arte del juego)"
+ },
+ "thera": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/117/145525.webp",
+  "identidad": "Thera Duskwhisper (npc 268606), Los Vigías, Cuna del Invierno (PNJ nuevo de Forever; recibe la Gema corrupta); displayId 145525 (página del PNJ en Wowhead)",
+  "escena": "t_puerta",
+  "pegatina": "334x600",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "thrall": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/175/4527.webp",
+  "identidad": "Thrall (npc 4949), Orgrimmar; displayId 4527 (pin del mapa mundial de Wowhead Forever)",
+  "escena": "o_horda",
+  "pegatina": "426x556",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "vermiothalak": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/7/8711.webp",
+  "identidad": "Señor supremo Vermiothalak / Overlord Wyrmthalak (npc 9568), Cumbre de Roca Negra inferior; displayId 8711 (página del PNJ en Wowhead)",
+  "escena": "o_horda burla2",
+  "pegatina": "324x512",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "voone": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/5/9733.webp",
+  "identidad": "Maestro de guerra Voone (npc 9237), Cumbre de Roca Negra inferior; displayId 9733 (página del PNJ en Wowhead)",
+  "escena": "o_horda",
+  "pegatina": "342x600",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "vuelo_azul": {
+  "tipo": "emblema",
+  "fuente": "Wowhead (ícono del juego por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_blue.jpg",
+  "identidad": "ícono del juego «cabeza de dragón AZUL»: Vuelo Azul (Arúspice)",
+  "icono": "inv_misc_head_dragon_blue",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "vuelo_bronce": {
+  "tipo": "emblema",
+  "fuente": "Wowhead (ícono del juego por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_bronze.jpg",
+  "identidad": "ícono del juego «cabeza de dragón BRONCE»: Vuelo Bronce (Chronalis)",
+  "icono": "inv_misc_head_dragon_bronze",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "vuelo_negro": {
+  "tipo": "emblema",
+  "fuente": "Wowhead (ícono del juego por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_black.jpg",
+  "identidad": "ícono del juego «cabeza de dragón NEGRO» (el de Cabeza de Onyxia): Vuelo Negro",
+  "icono": "inv_misc_head_dragon_black",
+  "escena": "o_guarida o_horda",
+  "pegatina": "320x320"
+ },
+ "vuelo_rojo": {
+  "tipo": "emblema",
+  "fuente": "Wowhead (ícono del juego por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_red.jpg",
+  "identidad": "ícono del juego «cabeza de dragón ROJO»: Vuelo Rojo (Axtroz)",
+  "icono": "inv_misc_head_dragon_red",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "vuelo_verde": {
+  "tipo": "emblema",
+  "fuente": "Wowhead (ícono del juego por nombre)",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_dragon_green.jpg",
+  "identidad": "ícono del juego «cabeza de dragón VERDE»: Vuelo Verde (Somnus)",
+  "icono": "inv_misc_head_dragon_green",
+  "escena": "o_horda",
+  "pegatina": "320x320"
+ },
+ "windsor": {
+  "tipo": "personaje",
+  "fuente": "Wowhead (modelo 3D, webthumb classicplus)",
+  "url": "https://wow.zamimg.com/modelviewer/classicplus/webthumbs/npc/92/9052.webp",
+  "identidad": "Mariscal Reginald Windsor (npc 9682, preso en Profundidades de Roca Negra; mismo modelo que el de la escolta, npc 12580); displayId 9052 (página del PNJ en Wowhead)",
+  "escena": "o_alianza1 o_alianza2",
+  "pegatina": "314x598",
+  "autor": "Blizzard Entertainment (modelo del juego), vía Wowhead"
+ },
+ "taldramir_oficial": {
+  "archivo": "taldramir_oficial.jpg",
+  "tipo": "objeto",
+  "tam": "968x806",
+  "url": "https://wow.zamimg.com/uploads/blog/images/56014-taldramir-the-whispering-wood-revealed-as-wow-forever-legendary.jpg",
+  "fuente": "Wowhead, noticia 383747 (imagen del anuncio = la del tuit oficial de @Warcraft del 4-nov-2026)",
+  "pagina": "https://www.wowhead.com/news/383747",
+  "identidad": "Taldramir, el Bosque Susurrante (Taldramir, the Whispering Wood), bastón a dos manos legendario de WoW Forever: la pieza física hecha con Wētā Workshop. Dos fotos: arriba la cabeza del bastón de cerca, abajo el bastón entero en su soporte.",
+  "retoque": "original 1080x1440 recortado a (56,334)-(1024,1140): fuera el logo WoW Forever, el rótulo «NEW LEGENDARY WEAPON» y el marco dorado; el tooltip de pantalla «Taldramir, the Whispering Wood / Soulbound / Two-Hand Staff» (94,387)-(367,455) se tapó con el fondo oscuro interpolado. Queda el cartelito FÍSICO del soporte (con el mismo tooltip, ilegible a tamaño de video).",
+  "autor": "Blizzard Entertainment con Wētā Workshop (pieza física del bastón, reveal del 4-nov-2026 en twitch.tv/warcraft)"
+ },
+ "taldramir_cabeza": {
+  "archivo": "taldramir_cabeza.png",
+  "tipo": "objeto",
+  "tam": "764x525",
+  "url": "https://wow.zamimg.com/uploads/blog/images/56014-taldramir-the-whispering-wood-revealed-as-wow-forever-legendary.jpg",
+  "fuente": "la misma imagen del anuncio (foto de arriba, cabeza de cerca) · fondo quitado con rembg birefnet-general (local)",
+  "identidad": "Taldramir: cabeza del bastón (espiral azul brillante, raíces con puntas turquesa, rama con hojas, runas en el aro)",
+  "retoque": "cortada antes de la horquilla del soporte; el asta se desvanece hacia la derecha (últimos 50 px)",
+  "uso": "ícono de la tarjeta «Taldramir» en lugar de inv_staff_06",
+  "autor": "Blizzard Entertainment con Wētā Workshop (pieza física del bastón, reveal del 4-nov-2026 en twitch.tv/warcraft)"
+ },
+ "taldramir_baston": {
+  "archivo": "taldramir_baston.png",
+  "tipo": "objeto",
+  "tam": "1036x262",
+  "url": "https://wow.zamimg.com/uploads/blog/images/56014-taldramir-the-whispering-wood-revealed-as-wow-forever-legendary.jpg",
+  "fuente": "la misma imagen del anuncio (foto de abajo, bastón entero) · fondo quitado con rembg birefnet-general (local, solo segmentación)",
+  "identidad": "Taldramir, el Bosque Susurrante, bastón entero en horizontal (cabeza en espiral a la izquierda, cristal azul a la derecha)",
+  "retoque": "quitados el soporte de exhibición (base de madera, poste del cartel y 2 horquillas): donde las horquillas y el poste cruzan por delante del asta (x 417-433, 499-519, 595-613 de la foto) se rellenó interpolando las columnas vecinas (veta horizontal; se nota un poco de cerca); quitadas las líneas del marco dorado y la sombra del suelo",
+  "nota": "Es la pieza física (impresión 3D de Wētā), NO un modelo o ícono del juego: el objeto todavía no tiene ícono ni id en Wowhead (warcraft.wiki.gg: icon e itemid vacíos). Para ícono cuadrado usar taldramir_cabeza.png.",
+  "autor": "Blizzard Entertainment con Wētā Workshop (pieza física del bastón, reveal del 4-nov-2026 en twitch.tv/warcraft)"
+ },
+ "o_colmillo_izq_umbrinoth": {
+  "archivo": "o_colmillo_izq_umbrinoth.png",
+  "tipo": "hechizo",
+  "tam": "320x320",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horn_05.jpg",
+  "icono": "inv_misc_horn_05",
+  "id": 1309321,
+  "nombre_es": "Colmillo izquierdo de Umbrinoth",
+  "nombre_en": "Left Tusk of Umbrinoth",
+  "tooltip": "https://nether.wowhead.com/forever/mx/tooltip/spell/1309321",
+  "tooltip_es": "Alcance de 100 m · Instante · Requiere nivel 60 · Inflige 368 al 416 p. de daño de Pirosombra.",
+  "tooltip_en": "100 yd range · Instant · Requires level 60 · Deals 368 to 416 Shadowflame damage.",
+  "escuela": "Shadowflame (schools 36 = fuego + sombras)",
+  "fuente": "Wowhead Forever, búsqueda «Umbrinoth» (www.wowhead.com/forever/search?q=Umbrinoth) + tooltip nether",
+  "tooltip_png": "tooltip_colmillo_izq_umbrinoth.png",
+  "autor": "Blizzard Entertainment"
+ },
+ "o_colmillo_der_umbrinoth": {
+  "archivo": "o_colmillo_der_umbrinoth.png",
+  "tipo": "hechizo",
+  "tam": "320x320",
+  "url": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horn_03.jpg",
+  "icono": "inv_misc_horn_03",
+  "id": 1309323,
+  "nombre_es": "Colmillo derecho de Umbrinoth",
+  "nombre_en": "Right Tusk of Umbrinoth",
+  "tooltip": "https://nether.wowhead.com/forever/mx/tooltip/spell/1309323",
+  "tooltip_es": "Alcance de 100 m · Instante · Requiere nivel 60 · Inflige 343 al 441 p. de daño de Pirosombra.",
+  "tooltip_en": "100 yd range · Instant · Requires level 60 · Deals 343 to 441 Shadowflame damage.",
+  "escuela": "Shadowflame (schools 36)",
+  "fuente": "Wowhead Forever, búsqueda «Umbrinoth» + tooltip nether",
+  "tooltip_png": "tooltip_colmillo_der_umbrinoth.png",
+  "autor": "Blizzard Entertainment"
+ }
+}

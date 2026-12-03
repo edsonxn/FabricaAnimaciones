@@ -40,40 +40,47 @@ def que_se_ve(t0, t1):
     return out
 
 
-# PROMESAS EXPLÍCITAS (wow_ajustes_macros, 30-nov): frase donde la voz MANDA ver algo -> qué debe enseñarlo -> palabra que
-# tiene que aparecer en lo que la capa enseña durante la frase (o «clip» si depende del gameplay que baja el otro agente).
+# PROMESAS EXPLÍCITAS (wow_bandas_9dic, 2-dic): frase donde la voz MANDA ver algo -> qué debe enseñarlo -> palabra que tiene
+# que aparecer en lo que la capa enseña durante la frase (o «clip» si depende del gameplay que baja el otro agente).
 EXPL = [
-    ("intro_3", "el menú de opciones y el editor de macros", "opciones + editor de macros lado a lado", "opciones|ajuste"),
-    ("reglas_0", "la pregunta de Iván", "tarjeta del comentario de Iván", "com_"),
-    ("reglas_2", "el buscador arriba a la derecha", "opciones con el buscador que teclea", "opciones|buscador"),
-    ("reglas_6", "al final de cada puesto, su ficha", "ficha de muestra", "ficha"),
-    ("p30_3", "Opciones > Audio > Diálogo > Sonidos de error", "opciones con la casilla que se desmarca", "opciones|ajuste"),
-    ("p30_4", "letras rojas arriba de la pantalla", "rótulo rojo arriba + clip con el error", "rótulo"),
-    ("p29_3", "el signo de exclamación pegado a Disparar", "editor de macros «/cast !Disparar»", "macro"),
-    ("p29_4", "las dos en la ficha", "ficha p29", "ficha"),
-    ("overgear_10", "el código CRONICAS10", "creativo de Overgear con CRONICAS10 grande", "og codigo|overgear"),
-    ("p28_5", "Opciones > Barras de acción > última casilla", "opciones", "opciones|ajuste"),
-    ("burla0_2", "una ficha quieta en pantalla", "fichas de muestra quietas (Ricardo, en la frase anterior)", "ficha quieta"),
-    ("p26_0", "Alt con el ratón encima de los guantes", "pegatina guantes + clip de la ranura", "clip"),
-    ("p25_2", "la rueda con cuatro avisos", "rueda del kit", "rueda"),
-    ("p24_1", "encender las barras dos a cinco", "barras_accion", "barras"),
-    ("p24_3", "doce teclas por cuatro = 48 botones", "teclado con los bindeos", "teclado"),
-    ("p21_3", "los nombres tal como en la ficha", "editor de macros curar/llamar/revivir", "macro"),
-    ("p18_3", "Modo de edición, marcos de banda", "opciones + clip del Modo de edición", "opciones|ajuste"),
-    ("p16_1", "el objetivo de tu objetivo", "ficha del marco + clip del marco real", "clip"),
-    ("p14_1", "el temporizador es una barra", "tiempos «TEMPORIZADOR» + clip", "temporizador"),
-    ("p12_1", "el gestor de reutilizaciones", "pegatina/ficha + clip del gestor", "clip"),
-    ("p10_1", "modelos originales o actualizados", "etiquetas + clip de los modelos", "clip"),
-    ("p09_1", "el círculo en el suelo de la Bengala", "tooltip Bengala + clip del círculo", "clip"),
-    ("p08_2", "lo escribes en el chat, con el 2.6", "chat que teclea «/console cameraDistanceMaxZoomFactor 2.6»", "chat|comando"),
-    ("p07_2", "selecciona, pone la calavera", "editor de macros + calavera", "macro"),
-    ("p04_0", "la respuesta para Iván: el chat vacío", "tarjeta de Iván + capas", "com_"),
-    ("p04_4", "Opciones > Idioma y social > Idioma preferido", "opciones", "opciones|ajuste"),
-    ("p02_1", "los tres ajustes de Combate", "opciones con las tres casillas", "opciones|ajuste"),
-    ("p01_2", "la macro de una palabra, en la ficha", "editor «/focus»", "macro"),
-    ("p01_3", "Polimorfia al foco", "editor de macros de la Polimorfia", "macro"),
-    ("p01_6", "el nueve de diciembre abren las bandas", "calendario «ABREN LAS BANDAS»", "diciembre|calendario"),
-    ("cierre_1", "José María", "tarjeta del comentario de José María", "com_"),
+    ("intro_4", "te llevo a las tres, en el mapa", "mapa del mundo con las dos entradas", "mapa"),
+    ("t_donde_1", "debajo del Monte Hyjal… tres entradas", "toma 3D K1 (Kalimdor)", "toma 3d k1"),
+    ("t_donde_3", "desde Bastión Faucenegra… en el norte de Azshara", "toma 3D K1", "toma 3d k1"),
+    ("t_lore_0", "ahí abajo estuvo encerrado Illidan", "toma 3D K2 (corte del túmulo) + Illidan", "illidan"),
+    ("t_lore_3", "la Prisión de Vord'anaar", "pantalla de las Cavernas con el rótulo", "vord"),
+    ("t_lore_4", "se llaman los Vigías", "tarjeta de los Vigías (Nelanna)", "vigías"),
+    ("t_jefes_0", "los ocho jefes, con su nombre", "lista oficial de los 8 (logro de Wowhead)", "logro_profundo"),
+    ("t_puerta_2", "los cinco fragmentos, uno por jefe", "MG gema: cinco fragmentos con su nombre", "gema"),
+    ("t_puerta_3", "su campamento en Cuna del Invierno", "MG gema → los Vigías + mapa de Cuna del Invierno", "cuna del invierno"),
+    ("t_puerta_4", "se forja el Broche de los Celadores", "MG reputación: el broche se forja", "broche"),
+    ("t_puerta_5", "una estatuilla de búho", "MG reputación: la estatuilla sube la barra", "estatuilla"),
+    ("t_puertab_0", "una pieza pide Honorable", "MG reputación: ¿HONORABLE?", "honorable"),
+    ("t_puertab_1", "cuatro líneas de anillos, una por rol", "ficha de 4 roles + anillo real", "anillos"),
+    ("overgear_2", "sesiones individuales por horas", "captura de la página de coaching", "og_coaching"),
+    ("overgear_10", "el código CRONICAS10", "creativo de Overgear con CRONICAS10", "og codigo"),
+    ("h_donde_1", "en la cumbre, junto a Nordrassil", "toma 3D K2b (corte de la cima)", "toma 3d k2b"),
+    ("h_donde_2", "dos maestros de vuelo: Bluebell y Fayran Elthas", "toma 3D K3 (Monte Hyjal)", "bluebell"),
+    ("h_jefes_0", "los trece jefes", "lista oficial de los 13 (logro de Wowhead)", "logro_salvaje"),
+    ("burla1_0", "alguien resumió el canal: ia slop", "tarjeta del comentario", "com_"),
+    ("h_rey_3", "el Amuleto del Rey Salvaje", "tarjeta + tooltip real", "rey_salvaje"),
+    ("h_reyb_0", "Taldramir, un bastón a dos manos", "ficha de interfaz (sin imagen oficial)", "ficha de interfaz"),
+    ("o_guarida_1", "en el Marjal Revolcafango, al sur de Theramore", "toma 3D K4 (Marjal)", "marjal"),
+    ("o_guarida_3", "el Amuleto Pirodraco en sus bolsas", "tarjeta + tooltip real", "pirodraco"),
+    ("o_alianza1_0", "Estepas Ardientes, Helendis Rivacuerno", "toma 3D K5 + Helendis", "helendis"),
+    ("o_alianza2_4", "Rowe en las puertas… hasta el castillo", "mapa de Ventormenta con la ruta", "ventormenta"),
+    ("o_alianza2b_2", "dieciséis misiones", "MG sellos: 16 misiones de la Alianza", "sellos"),
+    ("o_horda_0", "la única novedad: Sangre y truenos", "MG sellos: 15 misiones, la 1.ª NUEVA", "sellos"),
+    ("o_horda_1", "Dientegore, en Kargath", "mapa de las Tierras Inhóspitas", "inhóspitas"),
+    ("o_hordab_2", "Arúspice… Somnus", "toma 3D K9 + cráneos", "cráneo"),
+    ("o_hordab_3", "Chronalis… Axtroz", "toma 3D K9 + cráneos", "cráneo"),
+    ("o_fases_2", "aliento de llamas y barrido de cola", "MG fases: fase 1", "fase 1"),
+    ("o_fases_5", "en la segunda… se va al aire", "MG fases: fase 2", "fase 2"),
+    ("o_fases_10", "el audio de «muchas crías, encárguense»", "rótulo + EL AUDIO (falta el clip)", "crías"),
+    ("o_fases_11", "en la tercera… se suma el rugido", "MG fases: fase 3", "fase 3"),
+    ("prep2_2", "Asia el diez; América la tarde del nueve", "calendario", "calendario"),
+    ("gracias2_2", "Zona Interditada y Jornada Casual", "tarjetas de los dos comentarios", "com_"),
+    ("cierre_1", "Lord Solux", "tarjeta del comentario", "com_"),
+    ("cierre_4", "la votación de la voz", "papeleta", "papeleta"),
 ]
 
 
@@ -88,13 +95,13 @@ def explicitas():
         ok = "clip (otro agente)" if clave == "clip" else ("sí" if any(c in txt for c in clave.lower().split("|")) else "FALTA")
         filas.append(f"| {i + 1} | {k}: {voz} | {mmss(t0)} | {capa.beat_en(t0 + .3)['id']} | {debe} | "
                      f"{' · '.join(ve) or 'solo el clip'} | {ok} |\n")
-    filas.append("\nAdemás: FICHA de cada puesto (p30…p01) en su pausa final («ficha del ajuste N» en la tabla de abajo).\n\n")
+    filas.append("\n")
     return "".join(filas)
 
 
 def md():
     with open("promesas.md", "w", encoding="utf-8") as f:
-        f.write("# Promesas visuales — wow_ajustes_macros\n\n" + explicitas() + "## Frase por frase\n\nUna fila por frase de la voz: qué se ve mientras la dice (clip del beat + capa "
+        f.write("# Promesas visuales — wow_bandas_9dic\n\n" + explicitas() + "## Frase por frase\n\nUna fila por frase de la voz: qué se ve mientras la dice (clip del beat + capa "
                 "de efectos). Cuadros: `previews/promesas_NN.jpg` (a +2 s de cada frase). Lo que la voz nombra y no está en la capa "
                 "lo enseña el clip del beat (subagente A, `fuentes.json`).\n\n| # | frase | s | beat | lo que se ve |\n|---|---|---|---|---|\n")
         for i, (k, t0, t1, tx) in enumerate(FRASES):
@@ -106,6 +113,17 @@ def md():
 
 def main():
     md()
+    def legible(r):   # toma a medio escribir (render en curso) = «moov atom not found»: se salta como si faltara
+        if not os.path.exists(r):
+            return False
+        c = cv2.VideoCapture(r)
+        ok = c.isOpened() and c.read()[0]
+        c.release()
+        return ok
+    faltan = [d for d in capa.fx if d["tipo"] == "video" and not legible(d["ruta"])]
+    if faltan:   # tomas 3D aún sin render: el cuadro sale con el clip de debajo (la tabla sí las cuenta)
+        print("sin render todavía:", ", ".join(os.path.basename(d["ruta"]) for d in faltan))
+        capa.fx = [d for d in capa.fx if d not in faltan]
     minis, mw, mh = [], 480, 270
     for i, (k, t0, t1, tx) in enumerate(FRASES):
         t = t0 + min(2.0, (t1 - t0) / 2)

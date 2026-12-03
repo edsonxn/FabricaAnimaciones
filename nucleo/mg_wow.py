@@ -2677,3 +2677,482 @@ def enlaces(titulo, items, nota=None, ancho=1240):
             _texto(d, (M + ancho / 2, M + h - 44), nota, fuente("sans", 32), (220, 215, 200), "mm", 255 * _eo((dt - mn) / .4))
         return _salida(im, dt)
     return fn
+
+
+# ------------------------------------------------------------------ 2-dic-2026, `wow_bandas_9dic` (las 3 bandas de WoW Forever)
+# R48 (≥ 3 animaciones nuevas por video): relevo/votacion (arriba) + gema, reputacion, fases y sellos, pensadas para ESE guion.
+_srcc = {}
+VIOLETA = (170, 80, 235)
+
+
+def _src(src, tam):
+    """Imagen cuadrada de `tam` px: ruta (pegatina o cara; recorte DESDE ARRIBA si es alta, ahí está la cara) o nombre de
+    ícono de Wowhead («ico:» opcional)."""
+    k = (str(src), tam)
+    if k not in _srcc:
+        if src and os.path.exists(str(src)):
+            im = Image.open(src).convert("RGBA")
+            q = min(im.size)
+            x0 = (im.width - q) // 2
+            y0 = 0 if im.height > im.width else (im.height - q) // 2
+            im = im.crop((x0, y0, x0 + q, y0 + q)).resize((tam, tam), Image.LANCZOS)
+            f = Image.new("RGBA", (tam, tam), (8, 10, 26, 255))
+            f.alpha_composite(im)
+            im = f
+        else:
+            im = icono(str(src).replace("ico:", ""), tam).copy()
+        _srcc[k] = im
+    return _srcc[k]
+
+
+def _halo(im, cx, cy, r, color, alfa):
+    """Brillo difuso (capa aparte: ImageDraw no mezcla el alfa y abriría un agujero al clip)."""
+    if alfa <= 0.01 or r < 2:
+        return
+    capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(capa).ellipse((cx - r, cy - r, cx + r, cy + r), fill=tuple(color) + (int(255 * min(1, alfa)),))
+    im.alpha_composite(capa.filter(ImageFilter.GaussianBlur(max(2, r * .35))))
+
+
+def _ranura(im, cx, cy, t, src, u, color=ORO, apagado=False):
+    """Casilla de inventario centrada con la imagen de `src` (u = s desde que entró; None = vacía con «?»)."""
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((cx - t / 2, cy - t / 2, cx + t / 2, cy + t / 2), 9, fill=(4, 6, 18, 235), outline=(95, 82, 45, 255), width=2)
+    if u is None or u <= 0:
+        _texto(d, (cx, cy), "?", fuente("serif", int(t * .5)), GRIS, "mm")
+        return
+    s = _pop(u, .3)
+    ic = _src(src, int(t - 10))
+    if apagado:
+        g = ic.convert("L").convert("RGBA")
+        ic = Image.blend(ic, g, .8)
+    _pegar(im, ic, cx, cy, s)
+    ImageDraw.Draw(im).rounded_rectangle((cx - t / 2, cy - t / 2, cx + t / 2, cy + t / 2), 9, outline=tuple(color) + (255,), width=3)
+
+
+def gema(titulo, fragmentos, gema_, destino=None, ancho=1500):
+    """Piezas que se FUNDEN en una (wow_bandas_9dic, t_puerta: los 5 fragmentos corruptos → la gema corrupta → los Vigías).
+    fragmentos = [(ícono|ruta, nombre), ...]; gema_ = (ícono|ruta, nombre); destino = (ícono|ruta, texto, sub) o None.
+    Al entrar: una ranura vacía con «?» por fragmento, en arco sobre un altar de runas.
+    marca k (k < n): el fragmento k cae en su ranura con su nombre y un hilo violeta baja al altar ·
+    marca n: los fragmentos vuelan en espiral al centro, destello y nace la gema, que late en violeta con su nombre ·
+    marca n+1 (si hay destino): la gema se desliza a la derecha hasta el medallón del destino (flecha + texto)."""
+    n, h, T = len(fragmentos), 560, 104
+    cx = 26 + (ancho * .40 if destino else ancho / 2)
+    cy, rx, ry = 26 + 410, min(470, ancho * .31), 230
+    angs = [math.pi + .24 + k * (math.pi - .48) / max(1, n - 1) for k in range(n)]
+    slots = [(cx + rx * math.cos(a), cy + ry * math.sin(a)) for a in angs]
+
+    def fn(dt, dur, marcas):
+        t = [marcas[i] if i < len(marcas) else (.5 + i * .6 if i < n else 1e9) for i in range(n + 2)]
+        im, M = _base(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        gx, gy = cx, cy - 40
+        # altar: círculo de runas que gira despacio
+        rr = 70
+        for k in range(12):
+            a = k * math.pi / 6 + dt * .4
+            x, y = gx + rr * math.cos(a), gy + 22 + rr * .38 * math.sin(a)
+            d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=ORO + (150,))
+        d.ellipse((gx - rr, gy + 22 - rr * .38, gx + rr, gy + 22 + rr * .38), outline=ORO + (120,), width=2)
+        tf = t[n]
+        fusion = dt >= tf
+        uf = (dt - tf) / .9 if fusion else 0
+        # hilos violetas de cada fragmento colocado al altar (hasta la fusión)
+        if not fusion or uf < .3:
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            cd = ImageDraw.Draw(capa)
+            for k, (sx, sy) in enumerate(slots):
+                if dt >= t[k] + .25:
+                    a = int(170 * _eo((dt - t[k] - .25) / .4) * (1 - min(1, uf / .3)))
+                    cd.line([(sx, sy + T / 2), (gx, gy)], fill=VIOLETA + (a,), width=4)
+            im.alpha_composite(capa.filter(ImageFilter.GaussianBlur(2)))
+            d = ImageDraw.Draw(im)
+        for k, ((src, nom), (sx, sy)) in enumerate(zip(fragmentos, slots)):
+            if not fusion:
+                lleno = dt >= t[k]
+                _ranura(im, sx, sy, T, src, (dt - t[k]) if lleno else None, VIOLETA)
+                d = ImageDraw.Draw(im)
+                if lleno:
+                    _texto(d, (sx, sy + T / 2 + 26), nom, fuente("sans", 24), BLANCO, "mm", 255 * _eo((dt - t[k]) / .35))
+                    if dt - t[k] < .5:
+                        _halo(im, sx, sy, T * .8, VIOLETA, .6 * (1 - (dt - t[k]) / .5))
+                        d = ImageDraw.Draw(im)
+            elif uf < 1:                                # vuelo en espiral al centro
+                q = _eo(uf)
+                a0 = math.atan2(sy - gy, sx - gx) + q * math.pi * 1.2
+                r0 = math.hypot(sx - gx, sy - gy) * (1 - q)
+                x, y = gx + r0 * math.cos(a0), gy + r0 * math.sin(a0)
+                _pegar(im, _src(src, T - 10), x, y, 1 - .6 * q, 1 - .5 * q)
+        d = ImageDraw.Draw(im)
+        if fusion:
+            fl = max(0.0, 1 - abs(uf - 1) / .35)
+            if fl > 0:
+                _halo(im, gx, gy, 190, (230, 190, 255), .9 * fl)
+            ug = dt - tf - .85
+            if ug > 0:
+                td = t[n + 1]
+                mov = _eo((dt - td) / .8) if destino and dt >= td else 0.0
+                dx_ = (26 + ancho - 230) - 330 - gx
+                x, y = gx + dx_ * mov, gy
+                lat = .5 + .5 * math.sin(dt * 5)
+                _halo(im, x, y, 120 - 30 * mov, VIOLETA, .55 + .25 * lat)
+                g = _src(gema_[0], 150)
+                _pegar(im, g, x, y, _pop(ug, .4) * (1 - .25 * mov))
+                d = ImageDraw.Draw(im)
+                d.rounded_rectangle((x - 75 * (1 - .25 * mov), y - 75 * (1 - .25 * mov), x + 75 * (1 - .25 * mov), y + 75 * (1 - .25 * mov)),
+                                    10, outline=VIOLETA + (255,), width=4)
+                _texto(d, (x, y + 108), gema_[1].upper(), fuente("serif", 36), (215, 170, 255), "mm", 255 * _eo(ug / .4))
+        if destino and dt >= t[n + 1]:
+            u = dt - t[n + 1]
+            px, py = 26 + ancho - 230, gy
+            ax0, ax1 = px - 330 + 75, px - 110
+            q = _eo((u - .7) / .4) if u > .7 else 0.0
+            if ax1 > ax0 and q > 0:
+                d.line([(ax0, py), (ax0 + (ax1 - ax0) * q, py)], fill=ORO_T + (255,), width=6)
+                if q > .9:
+                    d.polygon([(ax1 + 26, py), (ax1 - 4, py - 18), (ax1 - 4, py + 18)], fill=ORO_T + (255,))
+            src, txt, sub = (list(destino) + [None, None])[:3]
+            if src and os.path.exists(str(src)):
+                _pegar(im, _medallon(src, 82), px, py, _pop(u - .3))
+            else:
+                _ranura(im, px, py, 150, src, u - .3)
+            d = ImageDraw.Draw(im)
+            a = 255 * _eo((u - .5) / .4)
+            _texto(d, (px, py + 118), txt.upper(), fuente("serif", 34), ORO_T, "mm", a)
+            if sub:
+                _texto(d, (px, py + 156), sub, fuente("sans", 24), BLANCO, "mm", a)
+        return _salida(im, dt)
+    return fn
+
+
+_REP_COLOR = dict(NEUTRAL=(220, 190, 30), AMISTOSO=(70, 175, 55), HONORABLE=(40, 190, 85), VENERADO=(30, 185, 150),
+                  EXALTADO=(40, 205, 215))
+
+
+def reputacion(titulo, faccion, premio=None, sube=None, niveles=("NEUTRAL", "AMISTOSO", "HONORABLE", "VENERADO", "EXALTADO"),
+               meta=2, lleno=0.0, hasta=None, pregunta="¿CUÁNTA?", nota_meta=None, sello=None,
+               pasos=("barra", "premio", "sube", "meta", "sello"), ancho=1500):
+    """Barra de REPUTACIÓN del juego que abre una puerta (wow_bandas_9dic, t_puerta: los Vigías y el Broche de los Celadores).
+    faccion = (ícono|ruta, nombre); premio = (ícono|ruta, nombre, sub) a la derecha; sube = (ícono|ruta, rótulo) = lo que la sube.
+    La barra va partida en `niveles` con el color de cada rango del juego; `lleno` = dónde empieza (0..1 del total).
+    Las marcas disparan los PASOS en el orden de `pasos` (los que no estén, no salen):
+      barra  · la placa de la facción y la barra (se llena hasta `lleno`)
+      premio · el premio se FORJA a la derecha: chispas doradas, casilla que se enciende, nombre y sub
+      sube   · el objeto que sube la reputación cae sobre la barra con «+» que flotan; la barra crece hasta `hasta`
+               (por defecto, justo antes del rango `meta`) y se queda latiendo
+      meta   · el rango `meta` se enciende en oro con una bandera y la burbuja `pregunta` (y `nota_meta` debajo)
+      sello  · `sello` rojo (texto corto) que cae sobre la barra.
+    Solo dibuja lo que la voz dice: nunca cifras de reputación que nadie publicó."""
+    h = 520
+    nv = len(niveles)
+    bx0, bx1 = 26 + 60, 26 + ancho - (440 if premio else 60)
+    by, bh = 26 + 230, 46
+    hasta = (meta / nv - .03) if hasta is None else hasta
+
+    def fn(dt, dur, marcas):
+        t = {p: (marcas[i] if i < len(marcas) else 1e9) for i, p in enumerate(pasos)}
+        t.setdefault("barra", 0.0)
+        im, M = _base(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        if dt < t["barra"]:
+            return _salida(im, dt)
+        u0 = dt - t["barra"]
+        a0 = 255 * _eo(u0 / .35)
+        # facción
+        _ranura(im, M + 92, M + 118, 76, faccion[0], u0)
+        d = ImageDraw.Draw(im)
+        _texto(d, (M + 146, M + 106), faccion[1].upper(), fuente("serif", 40), ORO_T, "lm", a0)
+        _texto(d, (M + 146, M + 142), "REPUTACIÓN", fuente("sans", 22), GRIS, "lm", a0)
+        # relleno
+        q = lleno * _eo(u0 / .6)
+        if dt >= t.get("sube", 1e9):
+            us = dt - t["sube"] - .5
+            if us > 0:
+                q = lleno + (hasta - lleno) * _eo(us / 3.0)
+        w = bx1 - bx0
+        d.rounded_rectangle((bx0 - 4, by - 4, bx1 + 4, by + bh + 4), 8, fill=(0, 0, 0, 255), outline=ORO + (int(a0),), width=3)
+        d.rectangle((bx0, by, bx1, by + bh), fill=(22, 16, 10, 255))
+        seg = w / nv
+        for k, nom in enumerate(niveles):
+            x0 = bx0 + k * seg
+            f = max(0.0, min(1.0, (q * w - k * seg) / seg))
+            col = _REP_COLOR.get(nom.upper(), (60, 180, 60))
+            if f * seg >= 2:
+                d.rectangle((x0, by, x0 + f * seg, by + bh), fill=col + (255,))
+                d.rectangle((x0, by + 4, x0 + f * seg, by + bh * .36), fill=tuple(min(255, c + 60) for c in col) + (255,))
+            if k:
+                d.line([(x0, by), (x0, by + bh)], fill=(0, 0, 0, 255), width=3)
+            on_meta = k == meta and dt >= t.get("meta", 1e9)
+            c = ORO_T if on_meta else (BLANCO if q * w > x0 - bx0 + 1 else GRIS)
+            _texto(d, (x0 + seg / 2, by + bh + 30), nom.upper(), fuente("sans", 23 if not on_meta else 26), c, "mm", a0)
+        if dt >= t.get("sube", 1e9) and q < hasta + .001 and dt - t["sube"] > .5:     # punta de la barra latiendo
+            xq = bx0 + q * w
+            _halo(im, xq, by + bh / 2, 34, (255, 250, 200), .35 + .25 * math.sin(dt * 7))
+            d = ImageDraw.Draw(im)
+        # lo que la sube
+        if sube and dt >= t.get("sube", 1e9):
+            us = dt - t["sube"]
+            sx, sy = bx0 + 60, by + bh + 120
+            caida = 1 - _eo(us / .45)
+            _ranura(im, sx, sy + 60 * caida, 92, sube[0], us, (90, 160, 255))
+            d = ImageDraw.Draw(im)
+            _texto(d, (sx + 62, sy + 60 * caida), sube[1], fuente("sans", 28), BLANCO, "lm", 255 * _eo(us / .4))
+            for k in range(8):                           # «+» que flotan de la estatuilla a la barra
+                s0 = .5 + k * .45
+                uu = (us - s0) / .9
+                if 0 <= uu <= 1 and us < 4.4:
+                    px = sx + 20 + k * 9 + (bx0 + q * w - sx - 20) * _eo(uu) * .7
+                    py = sy - 30 + (by + bh + 6 - sy + 30) * _eo(uu)
+                    _texto(d, (px, py), "+", fuente("negra", 34), VERDE, "mm", 255 * (1 - uu))
+        # la meta
+        if dt >= t.get("meta", 1e9):
+            um = dt - t["meta"]
+            mx = bx0 + meta * seg
+            ab = _eo(um / .35)
+            d.line([(mx, by - 6), (mx, by - 74)], fill=ORO_T + (int(255 * ab),), width=4)
+            d.polygon([(mx, by - 74), (mx + 46, by - 62), (mx, by - 50)], fill=ROJO + (int(255 * ab),))
+            if pregunta:
+                bxx = mx + 64
+                tw = d.textlength(pregunta, font=fuente("serif", 34))
+                d.rounded_rectangle((bxx, by - 98, bxx + tw + 36, by - 44), 14, fill=(10, 14, 38, int(235 * ab)),
+                                    outline=ORO_T + (int(255 * ab),), width=3)
+                _texto(d, (bxx + 18 + tw / 2, by - 71), pregunta, fuente("serif", 34), ORO_T, "mm", 255 * ab)
+            if nota_meta:
+                _texto(d, (bx0 + (bx1 - bx0) * .62, by + bh + 120), nota_meta, fuente("sans", 28), BLANCO, "mm", 255 * _eo((um - .3) / .4))
+        # el premio
+        if premio and dt >= t.get("premio", 1e9):
+            up = dt - t["premio"]
+            px, py = 26 + ancho - 220, by + bh / 2 - 26
+            if up < 1.0:
+                for k in range(16):                     # chispas de forja
+                    a = k * 2 * math.pi / 16 + k
+                    r = 30 + 150 * _eo(up / 1.0)
+                    x, y = px + r * math.cos(a), py + r * math.sin(a) * .8
+                    rr = 5 * (1 - up)
+                    d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=ORO_T + (int(255 * (1 - up)),))
+                _halo(im, px, py, 120, (255, 220, 120), .8 * (1 - up))
+            else:
+                _halo(im, px, py, 96, (255, 215, 90), .22 + .12 * math.sin(dt * 3))
+            _ranura(im, px, py, 132, premio[0], up - .15)
+            d = ImageDraw.Draw(im)
+            a = 255 * _eo((up - .35) / .4)
+            nom = premio[1].upper().split()
+            lin = [" ".join(nom)] if len(premio[1]) <= 16 else [" ".join(nom[:(len(nom) + 1) // 2]), " ".join(nom[(len(nom) + 1) // 2:])]
+            for j, l in enumerate(lin):
+                _texto(d, (px, py + 96 + 36 * j), l, fuente("serif", 30), ORO_T, "mm", a)
+            if len(premio) > 2 and premio[2]:
+                _texto(d, (px, py + 100 + 36 * len(lin)), premio[2], fuente("sans", 23), BLANCO, "mm", a)
+        if sello and dt >= t.get("sello", 1e9):
+            _sello(im, sello, bx0 + (bx1 - bx0) * .5, by + bh / 2, dt - t["sello"], ROJO, 40, ang=-5)
+        return _salida(im, dt)
+    return fn
+
+
+def fases(retrato, nombre, fases_, activa, vida0=None, sello=None, ancho=1640):
+    """FASES de un jefe sobre su barra de vida (wow_bandas_9dic, o_fases: Onyxia 100→65 suelo · 65→40 aire · 40→0 suelo+rugido).
+    fases_ = [dict(hasta=65, nombre="FASE 1", sub="EN EL SUELO", ico=ícono|ruta, habs=["Aliento de llamas", ...], aire=False), ...]
+    activa = índice de la fase que cuenta la voz; vida0 = % de vida al entrar (por defecto, el inicio de esa fase).
+    Arriba: retrato en medallón, nombre y la barra de vida con una muesca en cada `hasta` (65 %, 40 %) y el % que corre.
+    Abajo: una carta por fase (las pasadas con ✔ y apagadas; las que faltan, grises; la activa con borde de oro que late).
+    marca 0: la barra cae de `vida0` al inicio de la fase activa: al cruzar la muesca, destello y la carta se enciende
+             (en fases con `aire=True` el retrato se eleva y flota) ·
+    marcas 1..k: las habilidades de la fase activa se encienden una a una (punto rojo + texto) ·
+    marca k+1 (si hay `sello`): sello rojo sobre la carta activa."""
+    h, R = 560, 74
+    ini = [100] + [f["hasta"] for f in fases_[:-1]]
+    v_ini = ini[activa] if vida0 is None else vida0
+    n = len(fases_)
+    cw = (ancho - 120 - (n - 1) * 24) / n
+
+    def fn(dt, dur, marcas):
+        nh = len(fases_[activa].get("habs", []))
+        t = [marcas[i] if i < len(marcas) else (.3 if i == 0 else 1e9) for i in range(nh + 2)]
+        im, M = _base(ancho, h, None)
+        d = ImageDraw.Draw(im)
+        # vida: cae de v_ini al inicio de la activa en la marca 0; luego baja despacio dentro de su tramo
+        v = v_ini
+        cruce = None
+        if dt >= t[0]:
+            u = dt - t[0]
+            v = v_ini + (ini[activa] - v_ini) * _eo(u / .9)
+            if v_ini != ini[activa]:
+                cruce = u - .9
+            hasta = fases_[activa]["hasta"]
+            if u > .9:
+                v = ini[activa] - (ini[activa] - hasta) * .5 * _eo((u - .9) / max(4.0, dur - t[0] - 1.5))
+        aire = fases_[activa].get("aire") and dt >= t[0] + .6
+        ry = -16 - 10 * math.sin(dt * 2.2) if aire else 0
+        mx, my = M + 60 + R, M + 40 + R + ry
+        _pegar(im, _medallon(retrato, R), mx, my, _pop(dt, .4))
+        d = ImageDraw.Draw(im)
+        bx0, bx1, by, bh = M + 60 + 2 * R + 40, M + ancho - 60, M + 92, 44
+        _texto(d, (bx0, M + 54), nombre.upper(), fuente("serif", 44), ROJO, "lm")
+        _texto(d, (bx1, M + 54), f"{int(round(v))} %", fuente("serif", 46), BLANCO, "rm")
+        _barra_vida(d, bx0, by, bx1 - bx0, bh, v / 100, (200, 40, 30))
+        for f in fases_[:-1]:                            # muescas
+            x = bx0 + (bx1 - bx0) * f["hasta"] / 100
+            d.line([(x, by - 12), (x, by + bh + 12)], fill=ORO_T + (255,), width=4)
+            _texto(d, (x, by + bh + 32), f"{f['hasta']} %", fuente("sans", 24), ORO_T, "mm")
+        if cruce is not None and -.25 < cruce < .6:
+            x = bx0 + (bx1 - bx0) * ini[activa] / 100
+            _halo(im, x, by + bh / 2, 90, (255, 230, 140), 1 - abs(cruce - .1) / .6)
+            d = ImageDraw.Draw(im)
+        # cartas
+        cy0 = M + 200
+        for k, f in enumerate(fases_):
+            x0 = M + 60 + k * (cw + 24)
+            on = k == activa and dt >= t[0] + .5
+            pasada = k < activa
+            col = ORO_T if on else (GRIS if not pasada else (150, 150, 150))
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(capa).rounded_rectangle((x0, cy0, x0 + cw, M + h - 34), 14, fill=(6, 10, 30, 200 if on else 150))
+            im.alpha_composite(capa)
+            d = ImageDraw.Draw(im)
+            lat = .5 + .5 * math.sin(dt * 4) if on else 0
+            d.rounded_rectangle((x0, cy0, x0 + cw, M + h - 34), 14, outline=(ORO_T if on else (70, 64, 44)) + (255,),
+                                width=4 if on else 2)
+            if on:
+                _halo(im, x0 + cw / 2, cy0, 40, (255, 220, 120), .15 + .15 * lat)
+                d = ImageDraw.Draw(im)
+            if f.get("ico"):
+                _ranura(im, x0 + 58, cy0 + 60, 76, f["ico"], 1.0 if (on or pasada) else None, ORO if on else (95, 82, 45),
+                        apagado=not on)
+                d = ImageDraw.Draw(im)
+            _texto(d, (x0 + 112, cy0 + 42), f["nombre"], fuente("serif", 34), col, "lm")
+            _texto(d, (x0 + 112, cy0 + 80), f["sub"], fuente("sans", 23), BLANCO if on else GRIS, "lm")
+            rango = f"{ini[k]} - {f['hasta']} %" if f["hasta"] > 0 else f"{ini[k]} - 0 %"
+            _texto(d, (x0 + cw - 18, cy0 + 42), rango, fuente("sans", 21), col, "rm")
+            if pasada:
+                d.line([(x0 + cw - 60, cy0 + 84), (x0 + cw - 46, cy0 + 98), (x0 + cw - 22, cy0 + 70)], fill=VERDE + (255,), width=6)
+            if k == activa:
+                for j, hab in enumerate(f.get("habs", [])):
+                    tj = t[1 + j]
+                    if dt < tj:
+                        continue
+                    uj = dt - tj
+                    yj = cy0 + 146 + j * 54
+                    a = 255 * _eo(uj / .3)
+                    dxj = 30 * (1 - _eo(uj / .35))
+                    d.ellipse((x0 + 26 + dxj, yj - 8, x0 + 42 + dxj, yj + 8), fill=ROJO + (int(a),))
+                    _texto(d, (x0 + 56 + dxj, yj), hab, fuente("sans", 31), BLANCO, "lm", a)
+        if sello:
+            ts = t[nh + 1]
+            if dt >= ts:
+                x0 = M + 60 + activa * (cw + 24)
+                _sello(im, sello, x0 + cw / 2, M + h - 76, dt - ts, ROJO, 30, ang=-5)
+        return _salida(im, dt)
+    return fn
+
+
+def _lacre(r, color, semilla=0):
+    """Sello de lacre: círculo de borde ondulado con relieve (cacheado)."""
+    k = ("lacre", r, color, semilla)
+    if k not in _srcc:
+        S = 2 * r + 12
+        im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        c = S / 2
+        pts = []
+        for i in range(40):
+            a = i * 2 * math.pi / 40
+            rr = r * (1 + .07 * math.sin(i * 2.3 + semilla) + .05 * math.cos(i * 5.1 + semilla))
+            pts.append((c + rr * math.cos(a), c + rr * math.sin(a)))
+        d.polygon(pts, fill=tuple(color) + (255,))
+        d.ellipse((c - r * .66, c - r * .66, c + r * .66, c + r * .66), outline=tuple(max(0, v - 50) for v in color) + (255,), width=3)
+        d.ellipse((c - r * .5, c - r * .72, c + r * .1, c - r * .3), fill=tuple(min(255, v + 70) for v in color) + (120,))
+        _srcc[k] = im
+    return _srcc[k]
+
+
+def sellos(titulo, n, hitos=None, nueva=None, remate=None, lacre=(150, 22, 26), ancho=1640):
+    """Una CADENA DE MISIONES como pergamino de sellos (wow_bandas_9dic: 16 misiones de la Alianza / 15 de la Horda para el
+    Amuleto Pirodraco). El pergamino se desenrolla entre dos rodillos; los n sellos de lacre numerados van en dos filas
+    serpenteantes unidas por una ruta de tinta que se dibuja con cada sello.
+    marca 0: se desenrolla · marca 1: se estampan los sellos uno tras otro (≈ 2,6 s en total) con el contador «k / n» arriba ·
+    marca 2: salen los `hitos` = {i: (ícono|ruta, etiqueta)} junto a su sello (y la cinta «NUEVA» del sello `nueva`, que es de
+    ORO) · marca 3: `remate` = sello rojo grande al pie (p. ej. «16 MISIONES»)."""
+    h = 560
+    hitos = hitos or {}
+    n1 = (n + 1) // 2
+    x0s, x1s = 26 + 70, 26 + ancho - 70
+    pad = 110
+    paso = (x1s - x0s - 2 * pad) / max(1, n1 - 1)
+    ys = (26 + 210, 26 + 340)
+
+    def pos(i):
+        if i < n1:
+            return x0s + pad + i * paso, ys[0]
+        j = i - n1
+        return x1s - pad - j * paso - (paso / 2 if n % 2 else 0), ys[1]
+
+    def fn(dt, dur, marcas):
+        t = [marcas[i] if i < len(marcas) else (.2 if i == 0 else 1e9) for i in range(4)]
+        im, M = _base(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        if dt < t[0]:
+            return _salida(im, dt)
+        u = _eo((dt - t[0]) / .8)
+        cx = (x0s + x1s) / 2
+        a_, b_ = cx - (cx - x0s) * u, cx + (x1s - cx) * u
+        py0, py1 = M + 96, M + h - 30
+        d.rectangle((a_, py0, b_, py1), fill=(226, 205, 160, 255))
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))          # bordes tostados del papel
+        cd = ImageDraw.Draw(capa)
+        cd.rectangle((a_, py0, b_, py1), outline=(120, 80, 30, 150), width=18)
+        im.alpha_composite(capa.filter(ImageFilter.GaussianBlur(10)))
+        d = ImageDraw.Draw(im)
+        for x in (a_, b_):                               # rodillos de madera
+            d.rounded_rectangle((x - 16, py0 - 18, x + 16, py1 + 18), 12, fill=(78, 46, 22, 255), outline=ORO + (255,), width=2)
+            d.ellipse((x - 10, py0 - 30, x + 10, py0 - 10), fill=ORO + (255,))
+            d.ellipse((x - 10, py1 + 10, x + 10, py1 + 30), fill=ORO + (255,))
+        if u < .98:
+            return _salida(im, dt)
+        k_ok = 0
+        if dt >= t[1]:
+            k_ok = min(n, int((dt - t[1]) / (2.6 / n)) + 1)
+        # ruta de tinta punteada entre los sellos estampados
+        for i in range(max(0, k_ok - 1)):
+            (xa, ya), (xb, yb) = pos(i), pos(i + 1)
+            L = math.hypot(xb - xa, yb - ya)
+            for s in range(0, int(L), 18):
+                q = s / L
+                d.ellipse((xa + (xb - xa) * q - 3, ya + (yb - ya) * q - 3, xa + (xb - xa) * q + 3, ya + (yb - ya) * q + 3),
+                          fill=(70, 45, 20, 220))
+        for i in range(k_ok):
+            x, y = pos(i)
+            ui = dt - t[1] - i * (2.6 / n)
+            col = (205, 160, 40) if nueva == i else lacre
+            s = 1.5 - .5 * _pop(ui, .25)
+            _pegar(im, _lacre(32, col, i), x, y, s, _eo(ui / .12))
+            d = ImageDraw.Draw(im)
+            _texto(d, (x, y + 1), str(i + 1), fuente("serif", 26), (255, 240, 220), "mm", 255 * _eo(ui / .2))
+        if dt >= t[1]:
+            _texto(d, (M + ancho - 60, M + 46), f"{k_ok} / {n}", fuente("serif", 38), ORO_T, "rm")
+        if dt >= t[2]:
+            for j, (i, (src, et)) in enumerate(sorted(hitos.items())):
+                uh = dt - t[2] - j * .35
+                if uh <= 0 or i >= k_ok:
+                    continue
+                x, y = pos(i)
+                arriba = y == ys[0]
+                iy = y - 92 if arriba else y + 80
+                _ranura(im, x, iy, 76, src, uh, (120, 70, 20))
+                d = ImageDraw.Draw(im)
+                der = x > 26 + ancho * .62
+                if arriba:                               # fila de arriba: etiqueta al lado (hacia dentro)
+                    _texto(d, (x - 50 if der else x + 50, iy), et, fuente("sans", 27), (60, 34, 12), "rm" if der else "lm",
+                           255 * _eo(uh / .35))
+                else:                                    # fila de abajo: debajo del ícono (hitos vecinos no se pisan)
+                    _texto(d, (x, iy + 54), et, fuente("sans", 23), (60, 34, 12), "mm", 255 * _eo(uh / .35))
+            if nueva is not None and nueva < k_ok:
+                x, y = pos(nueva)
+                un = dt - t[2]
+                a = int(255 * _eo(un / .3))
+                d.rounded_rectangle((x - 54, y + 38, x + 54, y + 70), 8, fill=(30, 150, 50, a), outline=(255, 255, 255, a), width=2)
+                _texto(d, (x, y + 54), "NUEVA", fuente("negra", 22), BLANCO, "mm", a)
+                _halo(im, x, y, 60, (255, 220, 100), .35 + .2 * math.sin(dt * 5))
+        if remate and dt >= t[3]:
+            _sello(im, remate, M + ancho / 2, M + h - 70, dt - t[3], ROJO, 40, ang=-4)
+        return _salida(im, dt)
+    return fn

@@ -280,7 +280,7 @@ ESCENAS = [
         'Las fases de Onyxia piden calma. Por eso se las doy al nuevo: así aprende a tenerle miedo a algo.',
         '[deadpan] Muy amable, Profeta. Entremos a la guarida.',
     ]},
-    {"id": 'o_fases', "post": 1.5, "frases": [
+    {"id": 'o_fases', "post": 3.6, "frases": [   # pausa: se oye el audio original «Many whelps! Handle it!» (regla de oro 10)
         'Ya con el amuleto, la guarida. En el túnel de entrada hay huevos que se abren si te acercas, y antes de Onyxia, cuatro guardas onyxianos con nova de fuego.',
         'Y Onyxia tiene tres fases. En la primera, del cien al sesenta y cinco por ciento de vida, pelea en el suelo.',
         'Su aliento de llamas quema todo lo que tenga enfrente, y su barrido de cola derriba todo lo que tenga detrás. Si no eres el tanque, ni delante ni detrás.',
@@ -292,6 +292,8 @@ ESCENAS = [
         'Es el único cambio que sus creadores han confirmado: lo arreglaron para que Onyxia lo use de forma fiable. Ya no hay suerte que te salve.',
         'Y de las cuevas de los lados salen sus crías: una oleada grande al empezar la fase, y grupos más pequeños después.',
         'Es la fase de uno de los audios más famosos de la historia del juego: el líder de banda gritando muchas crías, encárguense.',
+    ]},
+    {"id": 'o_fasesb', "pre": 0.3, "post": 1.5, "frases": [
         'En la tercera, del cuarenta por ciento al final, baja otra vez. Vuelven las habilidades del suelo, y se suma el rugido.',
         'El rugido asusta a toda la banda cada pocos segundos, y avisa con un temblor de pantalla. Y mientras todos corren, el suelo de la cueva escupe lava por las grietas.',
         'Por eso, para Onyxia, la resistencia al fuego importa. Contra su aliento y sus bolas de fuego, cada punto ayuda.',
@@ -362,7 +364,7 @@ LYRIA = dict(
         (['gracias1', 'o_horda'], 'Baldíos'),
         (['relevo_8', 'o_hordab'], 'Tanaris'),
         (['burla2', 'relevo_9', 'o_fases'], 'Garganta de Fuego'),
-        (['relevo_10', 'prep', 'gracias2'], 'Mil Agujas'),
+        (['o_fasesb', 'relevo_10', 'prep', 'gracias2'], 'Mil Agujas'),
         (['prep2', 'relevo_11', 'prep2b'], 'Tuercespina'),
         (['cierre'], 'Legends of Azeroth'),
     ],
@@ -383,7 +385,7 @@ _POR_ESCENA = {   # 4 partes por voz, por turnos (el usuario, 2-dic-2026); relev
     'o_alianza1b': 'Remy Eleven', 'o_alianza2': 'Remy Eleven',
     'o_alianza2b': 'Remy Applio', 'gracias1': 'Remy Applio', 'o_horda': 'Remy Applio',
     'o_hordab': 'el Profeta', 'burla2': 'el Profeta',
-    'o_fases': 'Remy Eleven',
+    'o_fases': 'Remy Eleven', 'o_fasesb': 'Remy Eleven',
     'prep': 'Remy Applio', 'gracias2': 'Remy Applio', 'prep2': 'Remy Applio',
     'prep2b': 'el Profeta', 'cierre': 'el Profeta',
 }

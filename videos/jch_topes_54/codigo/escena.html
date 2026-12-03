@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>topes de la 54 · Juchipila</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{ "imports": { "three": "/nucleo/tactica3d/vendor/three.module.min.js" } }</script>
+</head><body>
+<script type="module">
+try {
+  window.VALLE = await fetch('./valle.json').then(r => r.json());
+  window.TIEMPOS = await fetch('./tiempos.json').then(r => r.json()).catch(() => null);
+  await document.fonts.load('900 120px "Arial Black"');
+  const lg = new FontFace('Luckiest Guy', 'url(./fuentes/LuckiestGuy-Regular.ttf)'); await lg.load(); document.fonts.add(lg);
+  await document.fonts.load('120px "Segoe UI Symbol"');
+  const { iniciar } = await import('./comun.js');
+  const mod = new URLSearchParams(location.search).get('m') || 'reel';
+  const m = await import('./' + mod + '.js');
+  iniciar(m);
+} catch (err) { console.error(err); window.ERROR = String(err && err.stack || err); }
+</script></body></html>

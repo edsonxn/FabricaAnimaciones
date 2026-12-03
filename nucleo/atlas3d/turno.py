@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Turno de GPU compartido entre sesiones (regla de coordinación, 2-dic-2026): espera a que no corra ningún render del
-kit (atlas3d/render.py), `fab.py … video/final/voz/todo`, montaje de un video (videos/<v>/montaje.py), reescalar ni
+kit (atlas3d/render.py), `fab.py … video/final/voz/todo/seleccionar` (y tts_select, 3-dic), montaje de un video (videos/<v>/montaje.py), reescalar ni
 whisper de OTRA sesión, y entonces corre los comandos dados, uno tras otro. Nunca mata nada: solo espera.
 
   python nucleo/atlas3d/turno.py --yo <video> "<comando 1>" ["<comando 2>" ...]
@@ -13,7 +13,7 @@ import subprocess
 import sys
 import time
 
-PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|todo)\b|reescalar\.py|_voz\.py|[\\/]voz\.py"
+PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|todo|seleccionar)\b|tts_select|reescalar\.py|_voz\.py|[\\/]voz\.py"
                     r"|whisper|videos[\\/][^\\/\s\"]+[\\/]montaje\.py|videos[\\/][^\\/\s\"]+[\\/]codigo[\\/]render\.py", re.I)
 
 

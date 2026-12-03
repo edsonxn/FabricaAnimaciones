@@ -76,3 +76,39 @@ Fuentes: `yt metricas radio_yermo 90` (`canales/metricas/radio_yermo_2026-11-30.
 **Próximo largo (elegido por el usuario, 30-nov):** `fo_yermo_capital` «Qué pasó con el Yermo Capital DESPUÉS de Fallout 3» (provisional), ~18 min en
 capítulos (cada facción/lugar = un capítulo con su destino según FO3 + Broken Steel + FO4 + serie), gancho = el remaster de FO3. Referencia: ghoul explains ×9,2.
 Hueco: mié 2-dic 12:00 CDMX (ciclo 7 d desde el 25-nov). Reservas: «15 cosas que NUNCA debes hacer en New Vegas» y «Las armas que NUNCA debiste tener en Fallout».
+
+## FÓRMULA VIGENTE — 2-dic-2026 (noche): el canal EXPLOTÓ y el usuario aprobó el Kit Atlas 3D Pip-Boy
+Fuentes: `yt metricas radio_yermo 90` del 2-dic 23:50 (`canales/metricas/radio_yermo_2026-12-02.json`) + `ideas` del 30-nov (< 7 días) + la
+demo `videos/_atlas_yermo/` («me encantó… todo lo demás está perfecto»; solo pidió bajar los SFX que tapaban al narrador en 1:14).
+
+**Lo nuestro (276 subs, 10 490 vistas totales; antes del 30-nov eran 12 subs):**
+| video | vistas | % visto | lectura |
+|---|---:|---:|---|
+| 15 ENEMIGOS ocultos de Fallout (15 min) | **6 419** | **62,8** | el mejor: «ocultos» × tres juegos, cada enemigo con su lugar |
+| Fallout 3: qué pasó con el Yermo Capital DESPUÉS (~18 min) | 3 746 | — (salió hoy 12:00) | tema GEOGRÁFICO / del mapa: 3 746 en ~12 h, el más rápido del canal |
+| Las 15 cosas que NUNCA debes hacer en FO4 (14 min) | 3 257 | 62,4 | el eje NUNCA sigue vivo |
+| Los 25 refugios más MALVADOS (39 min) | 779 | 63,7 | el largo de 39 min crece poco aunque retiene |
+| Short «la osa de circo OLVIDADA» | 866 | — | historia triste de FO3 |
+- **Retención de los largos 62-64 %** (muy alta; en Tamriel el lore da 37-42 %). Público: MX 57 %, AR, CL, ES, PE; hombres 25-34 (54 %); 75 % móvil.
+- Analytics va 2-3 días atrasado (la ventana aún dice Shorts 866 de 1 282): los largos los está empujando YouTube (inicio/sugeridos), no la búsqueda.
+
+**Fuera (ideas 30-nov):** ghoul explains «What Happened To The Capital Wasteland After FO3?» ×9,2 (ya lo hicimos: 3 746 en ~12 h), «…the Ocean» ×9,0,
+«Why Fallout's World NEVER Returned To Normal» ×6,6; Wastelander «Hidden Fallout NEW VEGAS Enemies» ×6,8 (su mejor de la serie), «…FO3» ×6,0, «…FO4» ×3,2.
+
+**Fórmula (2-dic):**
+1. **Largos de 14-20 min, cada 3 días a las 12:00** (ciclo del 2-dic): «DESPUÉS / qué pasó con» (geografía) y «ocultos / secretos» (lista con lugar en el mapa).
+2. **Estilo nuevo aprobado: Kit Atlas 3D Pip-Boy + CLIPS REALES del juego (yt-dlp)** (pedido del usuario, 2-dic): el mapa original teñido
+   de fósforo, losas con glow, papel → diorama → papel, interfaz del Pip-Boy anclada; y escenas reales del juego **intercaladas** (corte a
+   pantalla completa cuando la voz cuenta un suceso) o **integradas sobre el mapa** (el clip pegado en perspectiva sobre la losa o en una
+   pantalla del Pip-Boy anclada al lugar), según convenga a cada escena. Receta y trampas: `docs/estilo_atlas3d.md` §9.
+3. **SFX SIEMPRE debajo del Locutor** (el usuario, 2-dic): se agachan ~9 dB mientras habla y sin graves; las explosiones van cortas y bajas.
+4. Shorts siguen siendo el motor de descubrimiento (historias tristes, objetos que no debías tener); títulos buscables con el juego al inicio.
+
+**Próximo largo — 3 temas (el usuario elige):**
+1. **«Fallout New Vegas: qué pasó con el Mojave DESPUÉS»** — la secuela directa del más rápido del canal (Yermo Capital DESPUÉS) y del ×9,2 de
+   ghoul explains; New Vegas es el más querido; el mapa del Mojave + la Presa Hoover = el kit en su terreno; gancho: el remaster anunciado (solo dato).
+2. **«15 ENEMIGOS ocultos de New Vegas»** — nuestro mejor formato (6 419, 62,8 %) en el juego donde a Wastelander le rindió más (×6,8);
+   cada enemigo con su lugar en el mapa del Mojave y su clip real.
+3. **«Qué pasó con el OCÉANO en Fallout»** — ghoul explains ×9,0 (235 mil); geografía pura (costas, Point Lookout, Far Harbor, la serie):
+   cambia más variables (todos los juegos) y es más arriesgado.
+Hueco: sáb 5-dic 12:00 CDMX (3 días después del 2-dic).

@@ -672,10 +672,10 @@ def audio(destino):
     pon("got_joffrey__impacto", w(6, "grua") + .9, .5)                        # lo posan
     for k, tp in enumerate(PRIME["pasos"]):                                    # pasos del robot
         if tp < w(7, "monumento") + .3:
-            pon("euphoria_robots__paso", tp, .22 + .08 * (k % 2), vel=.7)
-    for tb in PRIME["bombas"]:
-        pon("tequisquiapan__whoosh_2", tb - .45, .3)
-        pon("cod_mandela3__cod_nuke", tb, .6, dur=2.2)
+            pon("euphoria_robots__paso", tp, .12 + .04 * (k % 2), vel=.7)
+    for k, tb in enumerate(PRIME["bombas"]):                                   # las bombas caen SOBRE la voz (1:14):
+        pon("tequisquiapan__whoosh_2", tb - .45, .16)                          # bajas, cortas y con graves recortados
+        pon("cod_mandela3__cod_nuke", tb, .24 - .03 * k, dur=1.3)
     pon("fo_nunca_f4__mision_completada", w(8, "encendio"), .45)
     pon("robotaller_mes1__brillo", w(8, "purificador"), .4)
     pon("duo30_lienzo__agua", w(8, "limpia") - .1, .4)
@@ -695,8 +695,18 @@ def audio(destino):
     pon("fo_refugios_25__ruido_blanco", TOTAL - .75, .2, dur=.7)
     for tg in GLITCH:
         pon("secreto_ia__estatica", tg - .2, .25, dur=.5)
+    # SFX debajo del Locutor (revisión del usuario, 2-dic: en 1:14 las bombas tapaban la voz): se agachan 9 dB mientras
+    # habla y se recortan los graves que chocan con su voz
+    from scipy.signal import butter, sosfiltfilt
+    sfx = sfx * (1 - .65 * np.clip(envv / (envv.max() * .08 + 1e-6), 0, 1))
+    hp = butter(2, 140, "highpass", fs=SR, output="sos")
+    sfx = sosfiltfilt(hp, sfx, axis=1).astype(np.float32)
     mezcla = voz + mus + sfx
-    mezcla /= max(1.0, np.abs(mezcla).max() / .97)
+    k = max(1.0, np.abs(mezcla).max() / .97)
+    if os.environ.get("FAB_PISTAS"):                                     # pistas sueltas para medir voz vs. resto
+        for nom, x in (("voz", voz), ("mus", mus), ("sfx", sfx)):
+            sf.write(destino.replace(".wav", f"_{nom}.wav"), (x / k).T, SR)
+    mezcla /= k
     sf.write(destino, mezcla.T, SR)
 
 

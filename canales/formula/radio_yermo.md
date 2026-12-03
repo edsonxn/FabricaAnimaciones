@@ -112,3 +112,9 @@ demo `videos/_atlas_yermo/` («me encantó… todo lo demás está perfecto»; s
 3. **«Qué pasó con el OCÉANO en Fallout»** — ghoul explains ×9,0 (235 mil); geografía pura (costas, Point Lookout, Far Harbor, la serie):
    cambia más variables (todos los juegos) y es más arriesgado.
 Hueco: sáb 5-dic 12:00 CDMX (3 días después del 2-dic).
+
+**Próximo largo (ELEGIDO por el usuario, 2-dic noche; se produce el 3-dic):** el tema 1, **«Fallout New Vegas: qué pasó con el Mojave DESPUÉS»**
+(alias propuesto `fo_mojave_despues`), ~18 min en capítulos (cada facción o lugar con su destino), con el estilo aprobado: Kit Atlas 3D Pip-Boy
+sobre el mapa ORIGINAL del Mojave + clips reales de New Vegas con yt-dlp (intercalados o sobre el mapa, según la escena) + SFX debajo del Locutor.
+Base de código: `videos/_atlas_yermo/` (`mapas/pipboy.py`, `atlas/tomas.py`, `montaje.py`). Hueco: sáb 5-dic 12:00 CDMX. Antes de producir:
+`yt comentarios` del canal (agradecimientos y críticas, R18/R46) y repartir el montaje en partes paralelas (el de la demo tardó ~15 min por 2:15).

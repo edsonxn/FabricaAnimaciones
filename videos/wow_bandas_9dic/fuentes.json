@@ -2349,24 +2349,66 @@
  },
  "scene-161": {
   "video": "IMRKnrIj8b8",
-  "desde": 103.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "desde": 104.3,
+  "titulo": "Onyxia fight, WoW Classic",
+  "canal": "GamersName",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana bolas)",
+  "ventana": "bolas",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+    "desde": 104.3,
+    "de_s": 104.7,
+    "a_s": 112.2,
+    "recorte": [
+     0.1,
+     0.08,
+     0.6
+    ]
+   }
+  ]
  },
  "scene-164": {
-  "video": "1Eb3E24FQ3c",
-  "desde": 1820.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "IMRKnrIj8b8",
+  "desde": 76.78,
+  "titulo": "Onyxia fight, WoW Classic",
+  "canal": "GamersName",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana crías)",
+  "ventana": "crías",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+    "desde": 76.78,
+    "de_s": 77.18,
+    "a_s": 84.513,
+    "recorte": [
+     0.1,
+     0.08,
+     0.6
+    ]
+   }
+  ]
  },
  "scene-168": {
-  "video": "cULw3cMPvPs",
-  "desde": 416.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "IMRKnrIj8b8",
+  "desde": 116.99,
+  "titulo": "Onyxia fight, WoW Classic",
+  "canal": "GamersName",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana lava)",
+  "ventana": "lava",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+    "desde": 116.99,
+    "de_s": 117.39,
+    "a_s": 120.423,
+    "recorte": [
+     0.1,
+     0.08,
+     0.6
+    ]
+   }
+  ]
  },
  "scene-170": {
   "video": "cULw3cMPvPs",
@@ -3242,18 +3284,46 @@
   "q": ""
  },
  "scene-158": {
-  "video": "1Eb3E24FQ3c",
-  "desde": 1900.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "IMRKnrIj8b8",
+  "desde": 49.6,
+  "titulo": "Onyxia fight, WoW Classic",
+  "canal": "GamersName",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana cola)",
+  "ventana": "cola",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+    "desde": 49.6,
+    "de_s": 50.0,
+    "a_s": 58.9,
+    "recorte": [
+     0.1,
+     0.08,
+     0.6
+    ]
+   }
+  ]
  },
  "scene-156": {
-  "video": "WWUxcpmAexg",
-  "desde": 6220.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "cULw3cMPvPs",
+  "desde": 115.18,
+  "titulo": "Onyxia - No Commentary [World of Warcraft; revisado a mano]",
+  "canal": "Hindenburg",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana VK10b)",
+  "ventana": "VK10b",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+    "desde": 115.18,
+    "de_s": 115.58,
+    "a_s": 118.247,
+    "recorte": [
+     0.04,
+     0.04,
+     0.69
+    ]
+   }
+  ]
  },
  "scene-153": {
   "video": "cULw3cMPvPs",
@@ -3270,32 +3340,110 @@
   "q": ""
  },
  "scene-163": {
-  "video": "1Eb3E24FQ3c",
-  "desde": 2000.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "imBnelnSG9s",
+  "desde": 4.833,
+  "titulo": "Onyxia Deep Breath [World of Warcraft; revisado a mano]",
+  "canal": "Frosty",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana aliento profundo)",
+  "ventana": "aliento profundo",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=imBnelnSG9s",
+    "desde": 4.833,
+    "de_s": 5.233,
+    "a_s": 7.2,
+    "recorte": [
+     0.26,
+     0.05,
+     0.48
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Buf7l3NdQUU",
+    "desde": 12.18,
+    "de_s": 12.58,
+    "a_s": 19.747,
+    "recorte": [
+     0.22,
+     0.11,
+     0.55
+    ]
+   }
+  ]
  },
  "scene-162": {
-  "video": "SiSLScfbQmQ",
-  "desde": 112.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "imBnelnSG9s",
+  "desde": 0.2,
+  "titulo": "Onyxia Deep Breath [World of Warcraft; revisado a mano]",
+  "canal": "Frosty",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana aliento profundo)",
+  "ventana": "aliento profundo",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=imBnelnSG9s",
+    "desde": 0.2,
+    "de_s": 0.6,
+    "a_s": 5.233,
+    "recorte": [
+     0.26,
+     0.05,
+     0.48
+    ]
+   }
+  ]
  },
  "scene-165": {
-  "video": "1Eb3E24FQ3c",
-  "desde": 1501.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "IMRKnrIj8b8",
+  "desde": 88.0,
+  "titulo": "Onyxia fight, WoW Classic",
+  "canal": "GamersName",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana crías)",
+  "ventana": "crías",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+    "desde": 88.0,
+    "de_s": 88.4,
+    "a_s": 96.3,
+    "recorte": [
+     0.1,
+     0.08,
+     0.6
+    ]
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+    "desde": 99.05,
+    "de_s": 99.45,
+    "a_s": 100.883,
+    "recorte": [
+     0.1,
+     0.08,
+     0.6
+    ]
+   }
+  ]
  },
  "scene-167": {
-  "video": "cULw3cMPvPs",
-  "desde": 618.0,
-  "titulo": "(fijado a mano)",
-  "canal": "",
-  "q": ""
+  "video": "IMRKnrIj8b8",
+  "desde": 112.285,
+  "titulo": "Onyxia fight, WoW Classic",
+  "canal": "GamersName",
+  "q": "(hecho a mano: _ventanas_clips.py, ventana rugido)",
+  "ventana": "rugido",
+  "piezas": [
+   {
+    "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+    "desde": 112.285,
+    "de_s": 112.685,
+    "a_s": 117.385,
+    "recorte": [
+     0.1,
+     0.08,
+     0.6
+    ]
+   }
+  ]
  },
  "scene-169": {
   "video": "bYU-3Dv2nm4",
@@ -3588,6 +3736,69 @@
   "scene-144": {
    "video": "WWUxcpmAexg",
    "desde": 6100.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-156": {
+   "video": "WWUxcpmAexg",
+   "desde": 6220.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-158": {
+   "video": "1Eb3E24FQ3c",
+   "desde": 1900.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-161": {
+   "video": "IMRKnrIj8b8",
+   "desde": 103.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-162": {
+   "video": "SiSLScfbQmQ",
+   "desde": 112.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-163": {
+   "video": "1Eb3E24FQ3c",
+   "desde": 2000.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-164": {
+   "video": "1Eb3E24FQ3c",
+   "desde": 1820.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-165": {
+   "video": "1Eb3E24FQ3c",
+   "desde": 1501.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-167": {
+   "video": "cULw3cMPvPs",
+   "desde": 618.0,
+   "titulo": "(fijado a mano)",
+   "canal": "",
+   "q": ""
+  },
+  "scene-168": {
+   "video": "cULw3cMPvPs",
+   "desde": 416.0,
    "titulo": "(fijado a mano)",
    "canal": "",
    "q": ""

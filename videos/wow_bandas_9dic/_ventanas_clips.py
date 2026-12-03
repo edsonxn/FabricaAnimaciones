@@ -34,6 +34,10 @@ C_MYA, C_BZ, C_SC2 = (0.245, 0.12, 0.52), (0.08, 0.04, 0.78), (0.25, 0.115, 0.48
 C_JB = (0.31, 0.07, 0.52, "eq=gamma=1.2")                    # BRD Jailbreak: celda y Windsor, sin interfaz
 C_OH = (0.31, 0.18, 0.40, "hue=h=-20:s=0.75")                # Cuna del Invierno 2019: Haleh y la runa, menos morado
 C_DR2 = (0.30, 0.05, 0.46)                                   # Drakkisath (otro tramo de BloodyFox, fuera de V4j)
+# ayudante Onyxia (propuestas_3dic/onyxia/propuesta.json): crías, guardas, cola, bolas, aliento profundo, rugido, lava
+IMR, CUL, IMBN, BUF = "IMRKnrIj8b8", "cULw3cMPvPs", "imBnelnSG9s", "Buf7l3NdQUU"
+C_IMR, C_CULW = (0.10, 0.08, 0.60), (0.04, 0.04, 0.69)
+C_IMBN, C_BUF = (0.26, 0.05, 0.48), (0.22, 0.11, 0.55)        # imBn: no pasar de 7,2 (el video es un bucle)
 
 # beat: (ventanas, pieza principal para créditos, piezas)
 PLAN = {
@@ -80,6 +84,17 @@ PLAN = {
     # V4h2: Chronalis, el dragón de bronce, entra volando y se posa (la fuente no pasa de 29,40: a 29,42 se pone verde)
     "scene-144": ("V4h2", BZ, [("src", BZ, 26.69, 2.70, C_BZ), ("hold", None)]),
     "scene-145": ("V4i", AX, [("src", AX, 14.13, None, C_AX)]),
+    # --- 3-dic tarde, ayudante Onyxia (hallazgos #5, #14) ---
+    # VK10b: los guardas onyxianos reales en el túnel («guardas… con nova de fuego»; la nova la cuenta el mapa)
+    "scene-156": ("VK10b", CUL, [("old", 4.75), ("src", CUL, 115.58, 7.4, C_CULW), ("old", None)]),
+    "scene-158": ("cola", IMR, [("src", IMR, 50.0, None, C_IMR)]),                 # Onyxia de perfil con la banda al costado
+    "scene-161": ("bolas", IMR, [("src", IMR, 104.7, None, C_IMR)]),               # fase 2: bolas de fuego desde el aire
+    "scene-162": ("aliento profundo", IMBN, [("old", 6.745), ("src", IMBN, 0.6, None, C_IMBN)]),   # «cruza la sala»
+    "scene-163": ("aliento profundo", IMBN, [("src", IMBN, 5.233, 1.978, C_IMBN), ("src", BUF, 12.58, None, C_BUF)]),
+    "scene-164": ("crías", IMR, [("src", IMR, 77.18, None, C_IMR)]),               # «salen sus crías»
+    "scene-165": ("crías", IMR, [("src", IMR, 88.4, 7.9, C_IMR), ("src", IMR, 99.45, None, C_IMR)]),
+    "scene-167": ("rugido", IMR, [("old", 4.075), ("src", IMR, 112.685, None, C_IMR)]),   # aviso «Bellowing Roar!» en 1433,9
+    "scene-168": ("lava", IMR, [("old", 5.169), ("src", IMR, 117.39, None, C_IMR)]),      # la lava sale de las grietas
     "scene-146": ("V4j", DR, [("src", DR, 83.49, None, C_DR)]),
     "scene-147": ("V4j+V4k", KG, [("src", DR, 83.49 + 241 / FPS, 2.0, C_DR), ("hold", 4.8), ("src", KG, 9.69, 9.5, C_KG),
                                  ("hold", None)]),

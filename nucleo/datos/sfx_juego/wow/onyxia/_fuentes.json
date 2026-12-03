@@ -1,0 +1,11 @@
+{
+ "nota": "Sonidos ORIGINALES de WoW Classic (archivos del juego servidos por Wowhead, wow.zamimg.com/sound-ids/classic/enus/…), 3-dic-2026",
+ "DragonAggro.ogg": "Onyxia (npc=10184) · también suena en Bellowing Roar (spell=18431)",
+ "Fear.ogg": "Bellowing Roar (spell=18431): sonido del miedo",
+ "DragonPreAggro.ogg": "Onyxia (npc=10184)",
+ "HugeWingFlap3.ogg": "Onyxia (npc=10184): aleteo",
+ "mDragonWhelpAggroB.ogg": "Cría de Onyxia (npc=11262): aggro",
+ "mDragonWhelpStandFidgetA.ogg": "Cría de Onyxia (npc=11262): fidget",
+ "ony_rugido.wav": "DragonAggro + Fear superpuestos = el Bellowing Roar del juego",
+ "ony_huevos.wav": "dos crías que despiertan: AggroB + FidgetA (a 0,35 s), con un pelín de eco de cueva"
+}

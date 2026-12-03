@@ -442,7 +442,7 @@ FX = [
     tarjc(("Lady Katrana Prestor, que tiene", -.3), "lady_prestor", "Lady Katrana Prestor", "consejera de Ventormenta", dur=6.4),
     pv(("tiene al regente Bolvar convencido", -.2), "bolvar", "El regente Bolvar", dur=4.0, x=.17, y=.62, tam=340),
     pv(("es Onyxia disfrazada", -.2), "onyxia", "Onyxia disfrazada", dur=4.6, x=.75, y=.58, tam=520),
-    pv(("La hija de Alamuerte", -.2), "alamuerte", "Alamuerte, su padre", dur=3.8, x=.17, y=.62, tam=340),
+    pv(("La hija de Alamuerte", -.2), "alamuerte_arte", "Alamuerte, su padre", dur=3.8, x=.17, y=.62, tam=340),
     rot(("Y toda la cadena de", -.2), "La cadena: quitarle el disfraz", sello="!", dur=4.2),
     # =========================================================== O_ALIANZA1 (885-967,5): K5 Alianza este 885,4-966,7 (relevo_6 919-924)
     pt(("con Helendis Rivacuerno y su", -.2), "helendis", "Helendis Rivacuerno", dur=3.8),
@@ -627,6 +627,7 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="SUSCRÍBETE", en="suscríbete y compártelo con tu", dur=3.0, tam=150, color="amarillo", y=.16),
 ]
 # R17 (si la voz nombra un sonido, se oye): ElevenLabs (SFX_ELEVEN), cortos y bajos, solo lo que la voz describe de la pelea.
+# 3-dic: los 4 ony_*.mp3 de sfx/ ya NO son de ElevenLabs: rugido y crías = sonidos ORIGINALES de WoW Classic (nucleo/datos/sfx_juego/wow/onyxia/_fuentes.json); aliento y lava = candidatos revisados. Los prompts quedan solo de respaldo (sfx_eleven no pisa lo que existe).
 SFX = {
     "ony_huevos": ("Dragon eggs cracking open in a dark cave, wet shell cracks, small hatchling screeches", 3),
     "ony_aliento": ("Massive dragon fire breath sweeping across a hall, roaring flame whoosh", 3),
@@ -638,9 +639,9 @@ PISTAS = [
     # (edge-tts fr-FR-RemyMultilingualNeural, 3-dic; Whisper: fr 0,81). voz/final/voces_1.wav calla desde «ahora».
     dict(sfx="voz_francesa", en=("ahora esa voz lee", -.02), vol=1.0, voz=True),
     dict(sfx="ony_huevos", en="hay huevos que se abren", vol=.45),
-    dict(sfx="ony_aliento", en=("Lo anuncia, y cruza la", .3), vol=.5),
+    dict(sfx="ony_aliento", en=("Lo anuncia, y cruza la", 1.31), vol=.5),
     dict(sfx="ony_rugido", en="El rugido asusta a toda", vol=.55),
-    dict(sfx="ony_lava", en="el suelo de la cueva escupe", vol=.45),
+    dict(sfx="ony_lava", en=("el suelo de la cueva escupe", .76), vol=.45),
 ]
 
 APOYOS = [

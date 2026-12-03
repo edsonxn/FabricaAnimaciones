@@ -63,6 +63,17 @@
 > **U11 · Los detalles dan la diferencia (2-dic).** `polvo` cada vez que algo sale de la tierra: «esos efectos sencillos son los que dan la diferencia». La mesa lleva sombras y utilería real del juego, nada de «ni sombras ni nada, modelos muy básicos».
 >
 > **U12 · Voz del canal.** Crónicas de Warcraft = Remy Eleven (2-dic): el clon de Remy en ElevenLabs, porque Applio con Edge francés dice el español con acento.
+>
+> **U13 · CLIPS REALES del juego en todo video con el kit, en CUALQUIER canal (3-dic-2026; se dio primero para Radio Yermo el 2-dic).**
+> Palabras del usuario, tras ver la demo de Skyrim: «también debes incluir videos reales del juego cuando se requiere, así como le di la instrucción al canal de yermo; también lo mismo aplica cuando queramos hacer video con este kit para cualquier otro canal».
+> → Un video con el kit = tomas Atlas + escenas reales del juego (yt-dlp, del mismo juego, §R34/§R35). Dos formas, según la escena:
+> - **intercaladas:** corte a pantalla completa cuando la voz cuenta un suceso, muestra a un personaje en acción o un lugar por dentro;
+> - **integradas sobre el mapa:** el clip pegado en perspectiva sobre la losa, o en una pantalla de la interfaz del juego anclada al lugar.
+>
+> Pauta: mapa (dónde) → clip (la prueba) → mapa (consecuencia), y como mucho ~20 s de animación seguida sin clip (U1). Las demos `_atlas_tamriel` y `_atlas_yermo` NO llevan clips porque eran pruebas del kit: no son el modelo de un video del canal.
+
+> **U14 · Plano lejano o medio = el MAPA DE LA TECLA M, nunca el terreno real (3-dic-2026).** Tras ver K1 de `wow_bandas_9dic` con Hyjal y Azshara en textura de terreno real con relieve: «estás usando el mapa real del juego, con relieve… para tomas así de alejadas es mejor usar el mapa de la zona, el mapa 2D plasmado en 3D, como lo hace el canal de referencia… el que ve cuando aprieta la tecla M en el juego… El 3D solo utilízalo cuando sea realmente necesario, cuando nos vamos a meter ya dentro del mapa de muy cerca».
+> → Losas y zonas en plano lejano/medio llevan el mapa ORIGINAL de zona (el de la tecla M, con sus letras; `mapas/<zona>_4k.jpg`), plano o con relieve muy suave del propio dibujo, y su glow. PROHIBIDO en esos planos: textura de minimapa/terreno de wow.export, `*_3d_alt`, ADT o relieve real fuerte («se ve medio raro, se ve feo»; «ese mapa no ubica a nadie»). El terreno real (mundo de wow.export) o el diorama, solo cuando la cámara entra MUY cerca a un lugar (2-14 s, U1) y siempre de vuelta al mapa M.
 
 ### 1.5 Fusión con el kit de Warcraft («fusiónalo con nuestro kit actual», 2-dic)
 El «kit actual» del usuario es el de Crónicas de Warcraft: `mg_wow`, los 4 estilos de `nucleo/mg_wow_estilos.py` (original, pergamino, oro y madera; el holograma pasó a madera el 25-nov) y `E.mapa_e`, el mapa 2D ORIGINAL a todo color que rota original → oro → madera → variante 1 → variante 2, con ícono en cada punto (`docs/estilo_secuencia_yt.md` § «CAMBIOS DEL USUARIO AL KIT (25-nov-2026)»). El Atlas no lo sustituye: se reparten el trabajo. Reparto decidido el 2-dic por dirección; si el usuario lo corrige, manda lo suyo.

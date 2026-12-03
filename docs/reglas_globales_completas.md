@@ -703,6 +703,10 @@ Palabras del usuario: «debes seguir la referencia del kit, pero no limitarte a 
   - el **diorama** del mapa original, que sube y vuelve al papel con su textura original (capa `diorama`);
   - el **mundo real** de wow.export, donde importa la forma verdadera (capa `mundo`).
 - La base de toda vista son los mapas ORIGINALES del juego, con su texto, con cámara inclinada, cercana y con profundidad de campo (`desenfoque`).
+- **Clips REALES del juego en todo video con el kit, en CUALQUIER canal (3-dic-2026; primero para Radio Yermo el 2-dic).** Palabras del usuario: «también debes incluir videos reales del juego cuando se requiere, así como le di la instrucción al canal de yermo; también lo mismo aplica cuando queramos hacer video con este kit para cualquier otro canal».
+  - Escenas del mismo juego con yt-dlp, de dos formas: intercaladas a pantalla completa cuando la voz cuenta un suceso, o integradas sobre el mapa (en la losa o en la interfaz anclada).
+  - Como mucho ~20 s de animación sin clip.
+  - Detalle en `estilo_atlas3d.md` U13.
 - **Glow alrededor de la zona con foco (regla del usuario, 2-dic-2026).** Para qué, en sus palabras (anotadas en `capaLosa` de `nucleo/atlas3d/atlas.js`): «que el espectador sepa a qué zona ver». Resaltar es LEVANTAR y BRILLAR la zona de la que habla la voz (`losa` con `brillo`, encendido por defecto; `brillo: false` no se usa en la zona con foco), nunca oscurecer el resto. **Máximo 3 losas arriba a la vez**: al pasar a otra zona, la anterior se hunde. El glow crece con `elev` (con `elev` 0 no hay halo). `nucleo/atlas3d/chequeo.py` (punto 7) avisa de losas sin glow y de más de 3 arriba.
 - **El fondo es el mapa ORIGINAL del juego, con sus LETRAS GIGANTES; el detalle y el 3D solo en la zona que se resalta (regla del usuario, 2-dic-2026).** Al ver Kalimdor con todas las zonas en relieve y cada una de un color: «se ve feo… hay que manejar el mapa ORIGINAL de Kalimdor, el que es como amarillo, de mapa viejo. Y solo cuando hablemos de las zonas importantes pasas al mapa 3D: el mapa de zona con su textura original SOBRE el mapa original». Con un cuadro de la referencia: «mira, el mapa es el del juego original».
   - La vista general es el papel del continente PLANO y algo apagado (`mapa` con `relieve` 0, `gris` .25-.3). **Las letras gigantes del continente NO se borran**, aunque salgan cortadas (la referencia muestra «…RN KINGDOMS»); en el `papel.py` de cada video, `BORRAR_LETRAS = False`.
@@ -717,6 +721,8 @@ Palabras del usuario: «debes seguir la referencia del kit, pero no limitarte a 
   - Las tomas del Atlas entran en `efectos.py` como FX `video` a cuadro entero, al principio de `FX`. Encima solo van pegatinas PEQUEÑAS (`pt()`, arriba a la derecha) o la capa 2D anclada de `nucleo/mg_atlas.py` (`anclas.json` del render); nunca mapas ni pantallas que tapen la toma.
   - Las ≥ 3 animaciones nuevas del video (§R48) pueden ir en `mg_wow` (en `wow_bandas_9dic`: `gema`, `reputacion`, `fases`, `sellos`) o como capa nueva del Atlas. Ejemplo de la fusión: cabecera de `videos/wow_bandas_9dic/efectos.py`.
 - Detalle: `docs/estilo_atlas3d.md` § 1 «REGLAS DEL USUARIO» (U1-U12, con estas reglas como U2-U4), § «REGLA DE ORO» y § «DOS MODOS DE 3D»; análisis de la referencia en `docs/referencia_azeroth_mapped_out.md`.
+
+- **Plano lejano o medio = mapa de la TECLA M, no el terreno real (regla del usuario, 3-dic-2026).** «Para tomas así de alejadas es mejor usar el mapa de la zona, el mapa 2D plasmado en 3D… el que ve cuando aprieta la tecla M… El 3D solo… cuando nos vamos a meter ya dentro del mapa de muy cerca». Losas y zonas lejanas/medias = mapa ORIGINAL de zona con sus letras, plano o relieve suave del dibujo; nunca minimapa/terreno de wow.export, `*_3d_alt` ni relieve real fuerte. Detalle: `docs/estilo_atlas3d.md` U14.
 
 ### R52 · FLUJOS MULTIAGENTE AUTOMÁTICOS POR PASO (autorización permanente del usuario, 2-dic-2026, TODOS los canales)
 

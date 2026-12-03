@@ -7,9 +7,9 @@
     "zona": "America/Mexico_City",
     "hora_local": "12:00",
     "utc": "18:00",
-    "ciclo_dias": 7,
+    "ciclo_dias": 3,
     "separacion_min_horas": 72,
-    "nota": "Desde el 29-nov-2026: cada 7 días (Claude (R05, aprobado por el usuario 29-nov-2026): 23 vistas en 28 d con 6 videos; se espacia para dar GPU a Expediente 141, Tamriel y Runa hasta que despegue). Volver a acercar el ciclo cuando un video pase de ~500 vistas a 7 días. 12:00 CDMX = 18:00 UTC desde el 25-nov-2026 (antes 09:15). Sigue a Crónicas de Tamriel (orden del usuario del 17-nov-2026): Tamriel pasó a 12:00 el 25-nov-2026 con su gráfica de horas de Studio (pico 15-18 CDMX). Radio Yermo aún sin gráfica propia. Nota anterior: Desde el 2.º video, los MISMOS tiempos que Crónicas de Tamriel (el usuario, 17-nov-2026): cada 3 días a las 09:15 CDMX. AJUSTABLE por Claude con datos.",
+    "nota": "Desde el 2-dic-2026: cada 3 días a las 12:00 CDMX, como Tamriel (el usuario (2-dic-2026): «bajar a Radio Yermo a 3 días como todos, acaba de explotar en vistas». Datos (yt metricas 28 d, 2-dic): 263 suscriptores; 15 ENEMIGOS ocultos 6 298 vistas (62,8 % visto), Yermo Capital DESPUÉS 3 551, 15 cosas que NUNCA 3 168 (62,4 %); 1 282 vistas y +24 suscriptores en la ventana (antes: 23 vistas en 28 d). Se cumplió el umbral del 29-nov (> ~500 vistas a 7 días).) Desde el 29-nov-2026: cada 7 días (Claude (R05, aprobado por el usuario 29-nov-2026): 23 vistas en 28 d con 6 videos; se espacia para dar GPU a Expediente 141, Tamriel y Runa hasta que despegue). Volver a acercar el ciclo cuando un video pase de ~500 vistas a 7 días. 12:00 CDMX = 18:00 UTC desde el 25-nov-2026 (antes 09:15). Sigue a Crónicas de Tamriel (orden del usuario del 17-nov-2026): Tamriel pasó a 12:00 el 25-nov-2026 con su gráfica de horas de Studio (pico 15-18 CDMX). Radio Yermo aún sin gráfica propia. Nota anterior: Desde el 2.º video, los MISMOS tiempos que Crónicas de Tamriel (el usuario, 17-nov-2026): cada 3 días a las 09:15 CDMX. AJUSTABLE por Claude con datos.",
     "historial": [
       {
         "fecha": "2026-11-17",
@@ -35,6 +35,13 @@
         "ciclo_dias": 7,
         "hora_local": "12:00",
         "motivo": "Claude (R05, aprobado por el usuario 29-nov-2026): 23 vistas en 28 d con 6 videos; se espacia para dar GPU a Expediente 141, Tamriel y Runa hasta que despegue"
+      },
+      {
+        "fecha": "2026-12-02",
+        "ciclo_dias": 3,
+        "hora_local": "12:00",
+        "separacion_min_horas": 72,
+        "motivo": "el usuario (2-dic-2026): «bajar a Radio Yermo a 3 días como todos, acaba de explotar en vistas». Datos (yt metricas 28 d, 2-dic): 263 suscriptores; 15 ENEMIGOS ocultos 6 298 vistas (62,8 % visto), Yermo Capital DESPUÉS 3 551, 15 cosas que NUNCA 3 168 (62,4 %); 1 282 vistas y +24 suscriptores en la ventana (antes: 23 vistas en 28 d). Se cumplió el umbral del 29-nov (> ~500 vistas a 7 días)."
       }
     ]
   },

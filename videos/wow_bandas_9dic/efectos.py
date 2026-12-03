@@ -162,6 +162,8 @@ FX = [
     # dict(tipo="destello", en="palabras de la voz"),
     # dict(tipo="latido", de="desde estas palabras", a="hasta estas|fin"),
 ]
+import fx_voces  # noqa: E402  (placas de relevo de las 3 voces + papeletas de la votación; esquina abajo-izq. en relevos)
+FX += fx_voces.fx()
 ROTULOS = [
     # dict(texto="DOS PALABRAS", en="palabras de la voz", tam=150, color="amarillo", y=.2),
 ]

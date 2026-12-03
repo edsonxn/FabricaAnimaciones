@@ -30,9 +30,10 @@ VOZ = dict(motor="elevenlabs", voice_id=VOZ_REMY_ELEVEN, modelo="eleven_v4_turbo
            referencia=r"C:\chatterbox_voices\RemyOriginal_applio.wav")
 # Grafía que lee Applio (grafías del canal: C:\googleimagenes\FONETICA_CHECKLIST.md); de la más larga a la más corta
 FONETICA_APPLIO = {
-    "World of Warcraft Forever": "uórld of uárcraft Foréver", "World of Warcraft": "uórld of uárcraft", "Forever": "Foréver",
+    "Lady Prestor": "Léidi Préstor",
+    "World of Warcraft Forever": "Wórld of Wárcraft Foréver", "World of Warcraft": "Wórld of Wárcraft", "Forever": "Foréver",
     "Blizzard": "Blízard", "Overgear": "Óverguir", "CRONICAS10": "Crónicas diez", "Azeroth": "Azeróth", "Onyxia": "Oníxia",
-    "Warcraft tres": "uárcraft tres", "Illidan": "Ilidán", "Hyjal": "Jáyal", "Nordrassil": "Nordrásil", "Malfurion": "Malfúrion",
+    "Warcraft tres": "Wárcraft tres", "Illidan": "Ilidán", "Hyjal": "Jáyal", "Nordrassil": "Nordrásil", "Malfurion": "Malfúrion",
     "Drakkisath": "Drákisaz", "Rexxar": "Réksar", "Vermiothalak": "Vermiótalak", "Omokk": "Ómok", "Voone": "Vún", "Eitrigg": "Éitrig",
     "Archimonde": "Árchimond", "Mazthoril": "Mázzoril", "Khalith": "Kálit", "Amethrax": "Amétrax", "Darlissa": "Darlísa",
     "Del'lynar": "Del línar", "Kathris": "Kátris", "Gharalis": "Garális", "Nythus": "Nítus", "Nelanna": "Nelána",
@@ -41,10 +42,13 @@ FONETICA_APPLIO = {
     "Solux": "Sólux", "Haleh": "Jálej", "Umbrinoth": "Umbrínoz", "Taldramir": "Taldramír", "Chronalis": "Cronális",
     "Axtroz": "Áxtroz", "Nozdormu": "Nozdórmu", "Sylvestris": "Silvéstris", "Kargath": "Kárgaz", "Nefarian": "Nefárian",
     "Thrall": "Tral", "Vord'anaar": "Vordanár", "Thaurissan": "Táurisan", "Cataclysm": "Cataclísm", "Naxxramas": "Naxrámas",
-    "Burning Crusade": "Bérning Cruséid", "Grim Batol": "Grim Batól", "Orgrimmar": "Órgrimar", "Stutz": "Stuts", "slop": "eslop", "Remy": "Rémi",
+    "Burning Crusade": "Bérning Cruséid", "Grim Batol": "Grim Batól", "Orgrimmar": "Órgrimar", "Stutz": "Stuts", "slop": "eslop", "Remy": "Rémi", "Microsoft": "Máicrosoft",
 }
 FONETICA = {}   # ElevenLabs: escritura normal (FONETICA_APPLIO queda solo de respaldo)
-CER_MAX_POR_FRASE = {}
+CER_MAX_POR_FRASE = {   # falsas alarmas de Whisper (nombres, cifras), revisadas a mano el 2-dic
+    'h_jefes_4': 0.032, 'h_rey_4': 0.039, 'gracias1_0': 0.03, 'gracias2_0': 0.033,
+    't_donde_1': 0.03, 't_donde_2': 0.043, 't_donde_3': 0.035, 't_lore_2': 0.052, 't_jefes_0': 0.07, 't_jefes_1': 0.066, 't_puerta_4': 0.05, 't_puertab_4': 0.034, 't_puertab_5': 0.038, 'h_donde_0': 0.036, 'h_donde_1': 0.038, 'h_donde_2': 0.043, 'h_lore_0': 0.028, 'h_lore_1': 0.051, 'h_jefes_0': 0.045, 'h_jefes_1': 0.046, 'h_jefes_2': 0.048, 'h_jefes_5': 0.059, 'o_alianza2_2': 0.034, 'o_alianza2_7': 0.038, 'o_alianza2b_0': 0.039, 'o_horda_1': 0.065, 'o_horda_2': 0.092, 'o_horda_4': 0.051, 'o_horda_6': 0.026, 'o_hordab_2': 0.029, 'o_hordab_3': 0.034, 'o_hordab_5': 0.033, 'burla2_0': 0.027, 'burla2_1': 0.031, 'burla2_3': 0.024, 'relevo_9_0': 0.023, 'o_fases_1': 0.034, 'prep_1': 0.062, 'cierre_0': 0.041,
+}
 TAIL_MAX_POR_FRASE = {}
 
 SECUENCIA = dict(
@@ -91,23 +95,33 @@ ESCENAS = [
         'Así que hay tres opciones, y tú decides cuál se queda. La primera soy yo: Remy, el mismo de siempre, pero hecho de nuevo en ElevenLabs.',
         'Y yo soy la segunda opción: Remy en el programa de siempre, pero sobre una voz mexicana. Me parezco más a la de antes, aunque no soy igual.',
         'Y la tercera soy yo, el Profeta. Más grave, más profundo, y sin ninguna prisa. Elegir no es difícil.',
-        'Vota en los comentarios: uno, dos o tres. La que tenga más votos narra el siguiente video. Y ahora sí, los jefes.',
+        'Y para que compares, hoy las tres narramos este video por turnos. Vota en los comentarios: uno, dos o tres. La que gane narra el siguiente.',
+    ]},
+    {"id": 'relevo_1', "frases": [
+        'Y para que puedas comparar, el veterano abre con los jefes. Todo tuyo, Remy de siempre.',
+        'Gracias, Remy nuevo. Yo llevo años diciendo nombres de jefes en este canal, así que esto es como volver a casa.',
     ]},
     {"id": 't_jefes', "frases": [
-        'Los ocho jefes, con el nombre que trae el juego en español. Aullahelada, Khalith la Hiladora de pavor, Amethrax, y Ravus y Darlissa, que van en pareja.',
+        'Los ocho jefes, con el nombre que usa el juego en español. Aullahelada, Khalith la Hiladora de pavor, Amethrax, y Ravus y Darlissa, que van en pareja.',
         "Luego, el Anciano Zarpanudo, el Pozo de lamento, Del'lynar Xilocanto, y Sonya Santoscuro.",
         'Y hay una pista de quién cierra la banda. De las Cavernas, el juego solo lleva la cuenta de muertes de una jefa: Sonya Santoscuro.',
         'Esa estadística suele guardarse para el jefe final. Blizzard no lo ha confirmado, así que tómalo como pista, no como hecho.',
         'De sus peleas no se sabe nada más. Nadie ha visto estas bandas por dentro todavía.',
         'Lo que sí dijeron sus creadores es la dificultad: un poco más dura que el Núcleo de Magma, más cerca de la Guarida Alanegra. Y el que llegue confiado, se va a llevar una sorpresa.',
     ]},
-    {"id": 't_puerta', "post": 1.5, "frases": [
+    {"id": 't_puerta', "frases": [
         'Y aquí está el truco de esta banda. Cerca de la entrada hay una puerta enorme que lleva a la parte más profunda de la prisión. Y no se abre sola.',
         'Primero tienes que vencer a cinco jefes. Y en los datos del juego hay exactamente cinco fragmentos corruptos, cada uno con el nombre de un jefe.',
         'Aullahelada, la Hiladora de pavor, Zarpanudo, el Pozo de lamento y Amethrax. Si los fragmentos dicen la verdad, esos son los cinco de antes de la puerta.',
         'Los cinco fragmentos se juntan en una gema corrupta. Y esa gema se lleva a los Vigías, a su campamento en Cuna del Invierno.',
         "Con eso, y con suficiente reputación con los Vigías, se forja el Broche de los Celadores: la llave de la Prisión de Vord'anaar.",
-        'El problema es la reputación. Hoy solo se conoce una forma de subirla: una estatuilla de búho, de piedra y con dos zafiros por ojos, que se encuentra dentro de las mismas Cavernas.',
+        'El problema es la reputación. Hoy solo se conoce una forma de subirla: una estatuilla de búho, de piedra y con dos ojos de zafiro, que se encuentra dentro de las mismas Cavernas.',
+    ]},
+    {"id": 'relevo_2', "frases": [
+        'Y ahora llega la parte de la puerta, que es la más enredada de esta banda. Profeta, ¿sigues tú?',
+        'Me animo a todo. Hablas como si una puerta pudiera detenerme. Sigamos.',
+    ]},
+    {"id": 't_puertab', "post": 1.5, "frases": [
         'Y cuánta reputación pide el broche, Blizzard todavía no lo ha dicho. Una pieza de la misión pide Honorable, pero eso no garantiza que el broche pida lo mismo.',
         'A cambio, los Vigías venden cuatro líneas de anillos, una por rol: para cuerpo a cuerpo y cazadores, para lanzadores, para sanadores y para tanques.',
         '[sighs] O sea: lo más probable es que la primera semana muchos grupos se queden frente a esa puerta. La reputación no se salta, se sube.',
@@ -130,6 +144,10 @@ ESCENAS = [
         'Usa el código CRONICAS10 y te llevas un diez por ciento de descuento.',
     ]},
     # ---------------- 2. CIMA HYJAL (20) ----------------
+    {"id": 'relevo_3', "frases": [
+        'La cima del Hyjal es una montaña, y las montañas me quedan bien. Pero se la dejo al nuevo. Que aprenda.',
+        '[amused] Gracias por la confianza, Profeta. Y tranquilo, que aprendo rápido.',
+    ]},
     {"id": 'h_donde', "post": 2.0, "frases": [
         'Segunda banda: la Cima Hyjal. Veinte jugadores, y trece jefes. Es la que más jefes tiene de las tres.',
         'Está arriba, en la cumbre del Monte Hyjal, junto a Nordrassil, el Árbol del Mundo. Justo encima de la prisión de la que te acabo de hablar.',
@@ -144,9 +162,13 @@ ESCENAS = [
         'Con ese sacrificio, los elfos de la noche perdieron su inmortalidad. Acuérdate de esa palabra, porque vuelve en un minuto.',
         'Y ojo: esta no es la banda de Burning Crusade, la de viajar al pasado para pelear contra Archimonde. En Forever, Archimonde ya está muerto. Esta cumbre cuenta otra historia.',
     ]},
+    {"id": 'relevo_4', "frases": [
+        'Y ahora vienen trece nombres seguidos. Veterano, esto es lo tuyo.',
+        'Trece nombres, y sin acento francés. Esta vez Microsoft no me va a arruinar el momento.',
+    ]},
     {"id": 'h_jefes', "frases": [
         'Los trece jefes. Bandalar, el Batallón Perdido en el Tiempo, el Antiguo acechador penumbroso, Kathris la Atormentada, y el Ancestro Minderel.',
-        'Luego, el Consejo de Espinas, El Rey Salvaje, el Anciano de la descomposición, y Sylvestris Cantocaso.',
+        'Después, el Consejo de Espinas, El Rey Salvaje, el Anciano de la descomposición, y Sylvestris Cantocaso.',
         'Y cierran Gharalis el Abisal, Anara Viento Gélido, el Rastreador Ventoleve, y Nythus el Atasueños.',
         'Y de esos trece, los archivos del juego ya dejan ver un par de pistas, todavía sin confirmar.',
         'Sylvestris Cantocaso tendría la vida compartida con otro ser. Si es así, lo que le quitas a uno se lo quitas a los dos.',
@@ -163,8 +185,14 @@ ESCENAS = [
         'Hay hasta un objeto de misión con su nombre: el Amuleto del Rey Salvaje. Y su descripción bromea con que el collar parece un oso, un ciervo y un águila a la vez.',
         '[chuckles] Un cieraguiloso, lo llama el propio juego. Blizzard también tiene sentido del humor.',
         'Ahora, el legendario. Blizzard dijo que estas dos bandas nuevas preparan el terreno para encuentros, conjuntos nuevos, y una recompensa legendaria.',
+    ]},
+    {"id": 'relevo_5', "frases": [
+        'Un legendario merece una voz a su altura. Profeta, adelante, que tú sí suenas a bastón de dos manos.',
+        'Lo tomo como un cumplido. Ese legendario, entonces.',
+    ]},
+    {"id": 'h_reyb', "frases": [
         'Ese legendario ya tiene nombre: Taldramir, el Bosque Susurrante, un bastón a dos manos. Pero su misión está anunciada para la primavera de dos mil veintisiete.',
-        '[sighs] O sea: el nueve de diciembre no sale. Y nadie sabe todavía de qué jefe sale, ni qué hace. El que te diga lo contrario, lo está adivinando.',
+        '[sighs] O sea: el nueve de diciembre no sale. Y todavía nadie sabe de qué jefe sale, ni lo que hace. El que te diga lo contrario, lo está adivinando.',
     ]},
     # ---------------- 3. GUARIDA DE ONYXIA (40) ----------------
     {"id": 'o_guarida', "post": 2.0, "frases": [
@@ -183,12 +211,18 @@ ESCENAS = [
     {"id": 'o_alianza1', "frases": [
         'Alianza. Todo empieza en las Estepas Ardientes, en la Vigilia de Morgan, con Helendis Rivacuerno y su misión: La amenaza de los dragonantes.',
         'Te pide limpiar la zona: quince estirpes negras, diez dragauros negros, cuatro vermintes negros y un draco negro. El Vuelo Negro está demasiado cerca.',
+    ]},
+    {"id": 'relevo_6', "frases": [
+        'La Alianza camina mucho para esta cadena. Que la camine el nuevo. Yo no camino.',
+        '[sighs] Claro, Profeta. Tú solo apareces. Bueno, seguimos con la Alianza.',
+    ]},
+    {"id": 'o_alianza1b', "frases": [
         'Luego viene lo raro: seis misiones de Los verdaderos maestros, que te mandan de ida y vuelta entre el Magistrado Solomon, en Villa del Lago, y Bolvar, en Ventormenta.',
         'Solomon pide ayuda para Crestagrana, que vive bajo asedio. Y en Ventormenta nadie le hace caso. Adivina quién está al lado de Bolvar cuando dice que no.',
         'Exacto: Lady Prestor. En una de las seis tienes que hablar con ella. Y te despacha con toda la calma del mundo.',
         'Al final de las seis, el Mariscal Maxwell te manda con John Andrajoso, que vive en una cueva al norte de las Ruinas de Thaurissan. Él sabe qué pasó con Windsor.',
     ]},
-    {"id": 'o_alianza2', "post": 2.0, "frases": [
+    {"id": 'o_alianza2', "frases": [
         'Después, El mariscal Windsor. Hay que entrar a las Profundidades de Roca Negra y averiguar qué le pasó. Lo encuentras preso, en una celda.',
         'Esperanza perdida, Una nota arrugada y Una brizna de esperanza: en esas tres juntas lo que Windsor necesita.',
         'La nota cae de los enemigos de Roca Negra. Y la información perdida la tienen dos jefes de la mazmorra: el Señor Gólem Argelmach y el general Forjainquina.',
@@ -198,23 +232,35 @@ ESCENAS = [
         'Un detalle que ahorra dolores: ahí puedes dejar que los guardias de la ciudad peleen, y basta con tocar a los enemigos para que te cuente.',
         'Con eso, El Ojo del Dragón: Haleh, en Cuna del Invierno, al fondo de la cueva de Mazthoril. Una runa al final de la cueva te lleva hasta ella.',
         'Sí, para cerrar la cadena de la Alianza hay que cruzar a Kalimdor.',
+    ]},
+    {"id": 'relevo_7', "frases": [
+        'El final de la cadena de la Alianza se lo dejo al veterano. Él estuvo en este canal antes que yo.',
+        'Y sigo aquí. Me retiraron la voz base, pero no las ganas. Vamos con el final de la cadena.',
+    ]},
+    {"id": 'o_alianza2b', "post": 2.0, "frases": [
         'Y la última, el Amuleto Pirodraco: necesitas la sangre del General Drakkisath, al fondo de la parte alta de Cumbre de Roca Negra.',
         'Para abrir esa parte, alguien del grupo necesita el Sello de ascensión. Con que lo tenga uno, basta.',
         'Dieciséis misiones, de las Estepas Ardientes a Cuna del Invierno, con dos mazmorras de por medio.',
     ]},
     {"id": 'gracias1', "frases": [
         'Rubén nos escribió que le gusta que aquí nada se toma personal, y que esa actitud el General Nazgrim la llamaría honorable.',
-        'Rubén, si Nazgrim lo aprueba, ya tenemos más honor que Lady Prestor en toda la cadena.',
+        'Rubén, si a Nazgrim le parece bien, ya tenemos más honor que Lady Prestor en toda la cadena.',
         'Y Héctor ya compró la doble especialización y la montura, va en el nivel cincuenta, y sigue ahorrando para el sesenta. Héctor, guarda algo para las reparaciones: Onyxia también cobra.',
     ]},
-    {"id": 'o_horda', "post": 2.0, "frases": [
+    {"id": 'o_horda', "frases": [
         'Horda. Y aquí World of Warcraft Forever trae la única novedad de las dos cadenas: una misión nueva al principio, Sangre y truenos.',
         'Te la da el Señor de la guerra Dientegore, en Kargath, en las Tierras Inhóspitas. Con ella entras a la Fuerza Expedicionaria de Kargath.',
         'Luego, La orden del Señor de la Guerra: en la parte baja de Cumbre de Roca Negra tienen que caer Omokk, Voone y Vermiothalak.',
         'Y hay que recuperar unos documentos importantes de Roca Negra, que aparecen en uno de cuatro lugares al azar. Paciencia.',
-        'Después, La sabiduría de Eitrigg, que te lleva con Thrall a Orgrimmar. Y Por la Horda, que te pide la cabeza del Jefe de Guerra Rend Puño Negro, en la parte alta de la Cumbre.',
+        'Después, La sabiduría de Eitrigg, que te lleva a ver a Thrall, en la capital de la Horda. Y Por la Horda, que te pide la cabeza del Jefe de Guerra Rend Puño Negro, en la parte alta de la Cumbre.',
         'Lo que trae el viento es el relato de Thrall. Y El Campeón de la Horda te manda a buscar a Rexxar, que camina por Desolace, entre Sierra Espolón y Feralas.',
         'Con El testimonio de Rexxar vas a ver a Myranda la Fada, en las Tierras de la Peste del Oeste. Y en Ilusiones oculares te pide veinte ojos de dragauro negro.',
+    ]},
+    {"id": 'relevo_8', "frases": [
+        'Y ahora llega la prueba de los cráneos, con cuatro dragones. Profeta, esos son de tu tamaño.',
+        'Los dragones me escuchan con respeto. Sus cráneos, todavía más.',
+    ]},
+    {"id": 'o_hordab', "post": 2.0, "frases": [
         'Con esos ojos, Myranda te prepara un disfraz: el Amuleto de Subversión Dracónica. Y disfrazado vas al Marjal Revolcafango, a ver a Brasaliza, un dragón negro.',
         '[amused] Y aquí viene la mejor parte de la cadena. Para convencer a un dragón negro de que la Horda es digna, tienes que cazar a un campeón de cada uno de los otros vuelos.',
         'La prueba de los cráneos son cuatro misiones. Arúspice, del Vuelo Azul, en Mazthoril. Somnus, del Vuelo Verde, en el Pantano de las Penas.',
@@ -225,10 +271,14 @@ ESCENAS = [
     ]},
     {"id": 'burla2', "frases": [
         'Cristian nos preguntó si es tan difícil grabar un audio con voz propia.',
-        '[amused] Difícil no es. Difícil es decir Myranda la Fada, Brasaliza y Vermiothalak en la misma frase sin trabarse. Y aquí estamos.',
+        '[amused] Difícil no es. Difícil es decir Myranda la Fada, Brasaliza y Vermiothalak en la misma frase sin trabarse. Y lo logramos.',
         'Y Vill, desde Suiza, dice que su única crítica es el bot del audio, pero que son de las mejores guías que ha visto.',
         '[deadpan] Vill, el bot leyó tu comentario. Y una sola crítica en todo el video, la cuenta como victoria.',
         '[amused] Jordi dice que las respuestas a los críticos son lo mejor. Jordi, estas tres fueron para ti. Y ahora, adentro de la guarida.',
+    ]},
+    {"id": 'relevo_9', "frases": [
+        'Las fases de Onyxia piden calma. Por eso se las doy al nuevo: así aprende a tenerle miedo a algo.',
+        '[deadpan] Muy amable, Profeta. Entremos a la guarida.',
     ]},
     {"id": 'o_fases', "post": 1.5, "frases": [
         'Ya con el amuleto, la guarida. En el túnel de entrada hay huevos que se abren si te acercas, y antes de Onyxia, cuatro guardas onyxianos con nova de fuego.',
@@ -247,6 +297,10 @@ ESCENAS = [
         'Por eso, para Onyxia, la resistencia al fuego importa. Contra su aliento y sus bolas de fuego, cada punto ayuda.',
     ]},
     # ---------------- 4. CÓMO PREPARARTE ----------------
+    {"id": 'relevo_10', "frases": [
+        'Y para prepararte, nadie mejor que el que ya vivió todo esto en el canal. Veterano, tuyo.',
+        'Prepararse es lo mío. Yo me preparé para todo, menos para que Microsoft me cambiara el acento.',
+    ]},
     {"id": 'prep', "frases": [
         'Y ahora, cómo llegar preparado al nueve de diciembre. Cuatro cosas.',
         'Primera, los consumibles. Desde el arreglo del primero de diciembre, la comida, las vendas y las pociones curan un veinticinco por ciento más.',
@@ -258,13 +312,19 @@ ESCENAS = [
     ]},
     {"id": 'gracias2', "frases": [
         'Y si esta va a ser tu primera banda, no eres la única persona. Lily empezó en World of Warcraft con Forever, y ve nuestros videos con su esposo, que lleva años jugando.',
-        'Lily, este nueve de diciembre te toca enseñarle algo a él: que el Amuleto Pirodraco no se salta.',
+        'Lily, el nueve de diciembre te toca enseñarle algo a él: que el Amuleto Pirodraco no se salta.',
         'Y desde Brasil, Zona Interditada y Jornada Casual nos escribieron en portugués que ya se suscribieron. Obrigado a los dos. La resistencia al fuego se dice casi igual en portugués.',
     ]},
     {"id": 'prep2', "frases": [
         'Tercera, el reinicio. Por ahora, Blizzard tiene planeado un reinicio semanal. O sea: una oportunidad por semana en cada banda, con el mismo personaje.',
         'Y la hora de apertura todavía no está publicada. Lo que sí se sabe es que las bandas abren a la vez en todo el mundo.',
         'En Asia, Blizzard ya anuncia el diez de diciembre. Así que en América, lo más probable es que abran la tarde o la noche del nueve.',
+    ]},
+    {"id": 'relevo_11', "frases": [
+        'Y el último punto es el botín. Profeta, cuéntales tú, que a mí me da tristeza no poder prometer nada.',
+        'Yo no hago promesas, yo hago anuncios. Y esto es lo que se sabe del botín.',
+    ]},
+    {"id": 'prep2b', "frases": [
         'Y cuarta, el botín. Blizzard decidió que las estadísticas de los objetos nuevos se vean solo cuando alguien los encuentra.',
         'Cada jefe tiene una probabilidad baja de soltar un objeto codiciado. Y la idea es que sea la comunidad la que descubra qué es lo mejor.',
         'Así que hoy nadie te puede decir qué sueltan estos jefes. El que te lo prometa, se lo está inventando.',
@@ -292,15 +352,18 @@ LYRIA = dict(
     escenas={},
     tramos=[   # OST de WoW (musica_wow.py; solo temas ya bajados en audio/wow): se ajusta con la timeline de `tiempo`; cada tramo <= 175 s
         (['intro', 't_donde'], 'Legends of Azeroth'),
-        (['t_lore', 'voces', 't_jefes', 't_puerta'], 'Feralas'),
+        (['t_lore', 'voces', 'relevo_1', 't_jefes'], 'Feralas'),
+        (['t_puerta', 'relevo_2', 't_puertab'], 'Humedales'),
         (['overgear'], 'Posada'),
-        (['h_donde', 'h_lore', 'h_jefes'], 'Tierras del Interior'),
-        (['burla1', 'h_rey'], 'Bosque del Ocaso'),
-        (['o_guarida', 'o_prestor', 'o_alianza1'], 'Trabalomas'),
-        (['o_alianza2'], 'Estepas Ardientes'),
+        (['relevo_3', 'h_donde', 'h_lore', 'relevo_4', 'h_jefes'], 'Tierras del Interior'),
+        (['burla1', 'h_rey', 'relevo_5', 'h_reyb'], 'Bosque del Ocaso'),
+        (['o_guarida', 'o_prestor', 'o_alianza1', 'relevo_6', 'o_alianza1b'], 'Trabalomas'),
+        (['o_alianza2', 'relevo_7', 'o_alianza2b'], 'Estepas Ardientes'),
         (['gracias1', 'o_horda'], 'Baldíos'),
-        (['burla2', 'o_fases'], 'Garganta de Fuego'),
-        (['prep', 'gracias2', 'prep2'], 'Mil Agujas'),
+        (['relevo_8', 'o_hordab'], 'Tanaris'),
+        (['burla2', 'relevo_9', 'o_fases'], 'Garganta de Fuego'),
+        (['relevo_10', 'prep', 'gracias2'], 'Mil Agujas'),
+        (['prep2', 'relevo_11', 'prep2b'], 'Tuercespina'),
         (['cierre'], 'Legends of Azeroth'),
     ],
     reemplazos={"overgear": dict(archivo=r"medios\_overgear\musica_promo.mp3", desde=0.3, db=0, cruce=1.5)},
@@ -310,6 +373,21 @@ LYRIA = dict(
 PROFETA = "HNSF1CTQmub252yhXROX"   # «el Profeta» (God - Deep, Powerful), plano como en Tamriel/Runa
 VOCES = {"Remy Eleven": VOZ_REMY_ELEVEN, "Remy Applio": "applio", "el Profeta": PROFETA}
 LEMAS = {"Remy Eleven": "Opción 1 · ElevenLabs", "Remy Applio": "Opción 2 · voz base mexicana", "el Profeta": "Opción 3"}
-_POR_FRASE = {"voces_3": "Remy Applio", "voces_4": "el Profeta", "cierre_5": "Remy Applio", "cierre_6": "el Profeta"}
-NARRA = {f"{_e['id']}_{_i}": _POR_FRASE.get(f"{_e['id']}_{_i}", "Remy Eleven") for _e in ESCENAS for _i in range(len(_e["frases"]))}
+_POR_ESCENA = {   # 4 partes por voz, por turnos (el usuario, 2-dic-2026); relevos y votación aparte
+    'intro': 'Remy Eleven', 't_donde': 'Remy Eleven', 't_lore': 'Remy Eleven',
+    't_jefes': 'Remy Applio', 't_puerta': 'Remy Applio',
+    't_puertab': 'el Profeta', 'overgear': 'el Profeta',
+    'h_donde': 'Remy Eleven', 'h_lore': 'Remy Eleven',
+    'h_jefes': 'Remy Applio', 'burla1': 'Remy Applio', 'h_rey': 'Remy Applio',
+    'h_reyb': 'el Profeta', 'o_guarida': 'el Profeta', 'o_prestor': 'el Profeta', 'o_alianza1': 'el Profeta',
+    'o_alianza1b': 'Remy Eleven', 'o_alianza2': 'Remy Eleven',
+    'o_alianza2b': 'Remy Applio', 'gracias1': 'Remy Applio', 'o_horda': 'Remy Applio',
+    'o_hordab': 'el Profeta', 'burla2': 'el Profeta',
+    'o_fases': 'Remy Eleven',
+    'prep': 'Remy Applio', 'gracias2': 'Remy Applio', 'prep2': 'Remy Applio',
+    'prep2b': 'el Profeta', 'cierre': 'el Profeta',
+}
+_POR_FRASE = {"voces_3": "Remy Applio", "voces_4": "el Profeta", "cierre_4": "Remy Eleven", "cierre_5": "Remy Applio", "cierre_6": "el Profeta", "relevo_1_0": "Remy Eleven", "relevo_1_1": "Remy Applio", "relevo_2_0": "Remy Applio", "relevo_2_1": "el Profeta", "relevo_3_0": "el Profeta", "relevo_3_1": "Remy Eleven", "relevo_4_0": "Remy Eleven", "relevo_4_1": "Remy Applio", "relevo_5_0": "Remy Applio", "relevo_5_1": "el Profeta", "relevo_6_0": "el Profeta", "relevo_6_1": "Remy Eleven", "relevo_7_0": "Remy Eleven", "relevo_7_1": "Remy Applio", "relevo_8_0": "Remy Applio", "relevo_8_1": "el Profeta", "relevo_9_0": "el Profeta", "relevo_9_1": "Remy Eleven", "relevo_10_0": "Remy Eleven", "relevo_10_1": "Remy Applio", "relevo_11_0": "Remy Applio", "relevo_11_1": "el Profeta"}
+NARRA = {f"{_e['id']}_{_i}": _POR_FRASE.get(f"{_e['id']}_{_i}", _POR_ESCENA.get(_e['id'], "Remy Eleven"))
+         for _e in ESCENAS for _i in range(len(_e["frases"]))}
 VOZ_POR_FRASE = {k: VOCES[v] for k, v in NARRA.items() if v != "Remy Eleven"}

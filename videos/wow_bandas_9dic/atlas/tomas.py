@@ -235,12 +235,12 @@ toma("K4_marjal", g0, g1, capas, cam, sol=[-40, 70, 30], noche=.15,
 RS = "reinos_sur"
 VM, VL, SW, RT = UV(RS, "vigilia_morgan"), UV(RS, "villa_lago"), UV(RS, "bolvar"), UV(RS, "thaurissan")
 SOL, BOLV = UV(RS, "solomon"), UV(RS, "bolvar")
-g0, g1 = F("o_alianza1_0") - .2, E("o_alianza1_5") + .4
+g0, g1 = F("o_alianza1_0") - .2, E("o_alianza1b_3") + .4
 t0v = W("o_alianza1_0", "Vigilia")
 tLim = W("o_alianza1_1", "limpiar")
-tSo, tBo = W("o_alianza1_2", "Solomon"), W("o_alianza1_2", "Bolvar")
-tNo, tPre = W("o_alianza1_3", "nadie"), W("o_alianza1_4", "Prestor")
-tMax = W("o_alianza1_5", "Maxwell")
+tSo, tBo = W("o_alianza1b_0", "Solomon"), W("o_alianza1b_0", "Bolvar")
+tNo, tPre = W("o_alianza1b_1", "nadie"), W("o_alianza1b_2", "Prestor")
+tMax = W("o_alianza1b_3", "Maxwell")
 capas = [MAPA(RS, relieve=[[g0, 1.5], [g0 + 1.8, 6.5]])]
 capas += bandera(t0v, VM, AZUL, "leon", ancla="vigilia")
 capas += crias(tLim, [VM[0] + .03, VM[1] - .05], n=4, alto=1.8, dy=3.5, semilla=1)
@@ -316,8 +316,8 @@ cam = [dict(t=g0, u=.5, v=.5, y=16, dist=150, incl=5, giro=0),
 toma("K6a_rn_windsor", g0, g1, capas, cam, fondo="#0d0a08", sol=[30, 60, 90], luz=.9, noche=.2, anclasXYZ=ANC_RN)
 
 # K6b · Drakkisath en la Cumbre superior
-g0, g1 = F("o_alianza2_9") - .2, E("o_alianza2_10") + .4
-tDr, tSe = W("o_alianza2_9", "Drakkisath"), W("o_alianza2_10", "Sello")
+g0, g1 = F("o_alianza2b_0") - .2, E("o_alianza2b_1") + .4
+tDr, tSe = W("o_alianza2b_0", "Drakkisath"), W("o_alianza2b_1", "Sello")
 capas = corte_rn([("#a060ff", [0, 37, -4], tDr, "rgba(190,140,255,1)"), ("#ffd27a", [16, 31, -2], tSe, "rgba(255,220,140,1)")])
 capas += crias_corte(tDr + .2, [(-7, 34, -7), (5, 35, -6.5), (-1, 38, -9.5)])
 cam = [dict(t=g0, u=.5, v=.5, y=6, dist=140, incl=4, giro=0),
@@ -357,9 +357,9 @@ cam = [dict(t=g0, u=M["bolvar"][0], v=M["bolvar"][1], dist=40, incl=50, giro=0),
 toma("K7_cruce", g0, g1, capas, cam, sol=[-40, 80, 30], anclas=dict(ventormenta=[*M["bolvar"], 3.0], haleh=[*M["haleh"], 3.0]))
 
 # ======================================================================= K8 · la Horda por el mundo (Orgrimmar → Desolace → Peste → Marjal)
-g0, g1 = F("o_horda_5") - .2, E("o_horda_7") + .4
+g0, g1 = F("o_horda_5") - .2, E("o_hordab_0") + .4
 tRx, tMy = W("o_horda_5", "Rexxar"), W("o_horda_6", "Myranda")
-tBr = W("o_horda_7", "Brasaliza")
+tBr = W("o_hordab_0", "Brasaliza")
 capas = [MAPA(MR, relieve=[[g0, 2], [g0 + 1.4, 5]])]
 capas += bandera(g0 + .2, M["eitrigg_thrall"], ROJO, "montana", ancla="orgrimmar")
 capas += [flecha(M["eitrigg_thrall"], M["rexxar"], tRx - .6, ROJO, dur=1.4, arco=4)]
@@ -379,10 +379,10 @@ toma("K8_horda_mundo", g0, g1, capas, cam, sol=[-40, 80, 30],
                  brasaliza=[*M["brasaliza"], 6.0]))
 
 # ======================================================================= K9 · la prueba de los cráneos: 4 vuelos (+ resumen)
-g0, g1 = F("o_horda_8") - .2, E("o_horda_13") + .4
-tAz, tVe = W("o_horda_9", "Aruspice"), W("o_horda_9", "Somnus")
-tBz, tRo = W("o_horda_10", "Chronalis"), W("o_horda_10", "Axtroz")
-tDk, tQu = W("o_horda_12", "Drakkisath"), W("o_horda_13", "Quince")
+g0, g1 = F("o_hordab_1") - .2, E("o_hordab_6") + .4
+tAz, tVe = W("o_hordab_2", "Aruspice"), W("o_hordab_2", "Somnus")
+tBz, tRo = W("o_hordab_3", "Chronalis"), W("o_hordab_3", "Axtroz")
+tDk, tQu = W("o_hordab_5", "Drakkisath"), W("o_hordab_6", "Quince")
 B = M["brasaliza"]
 capas = [MAPA(MR, relieve=5),
          dict(tipo="modelo", gltf=DRAGON, u=B[0], v=B[1], dy=2.5, alto=6, anim="Fly", giro=200, vuela=[.5, 1.4], ancla="brasaliza")]
@@ -401,7 +401,7 @@ cam = [dict(t=g0, u=B[0], v=B[1], dist=30, incl=40, giro=10),
        dict(t=tVe + .4, u=.62, v=.62, dist=110, incl=64, giro=4),
        dict(t=tBz + .4, u=.4, v=.75, dist=96, incl=62, giro=-4),
        dict(t=tRo + .6, u=.7, v=.5, dist=104, incl=64, giro=4),
-       dict(t=W("o_horda_11", "orden"), u=.5, v=.5, dist=124, incl=70, giro=0),
+       dict(t=W("o_hordab_4", "orden"), u=.5, v=.5, dist=124, incl=70, giro=0),
        dict(t=tDk, u=.62, v=.62, dist=96, incl=62, giro=6),
        dict(t=tQu, u=.5, v=.5, dist=126, incl=68, giro=0),
        dict(t=g1, u=.5, v=.5, dist=132, incl=72, giro=-3)]

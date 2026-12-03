@@ -2364,6 +2364,81 @@ def narrador(nombre, lema, n=None, de=None, ico=None, ancho=620):
     return fn
 
 
+def relevo(sale, entra, lema, ico_sale=None, ico_entra=None, ancho=880):
+    """Relevo de voces (wow_bandas_9dic, 2-dic-2026: tres voces narran por turnos e interactúan al cambiar): la voz que SALE
+    (retrato a la izquierda) se apaga y encoge bajo «PASA LA PALABRA»; una chispa dorada viaja en arco dejando estela hasta el
+    retrato de la voz que ENTRA, que estalla con un anillo de luz; luego «NARRA», su nombre en oro cerrando el espaciado y su lema.
+    Distinta de `narrador` (placa fija de una sola voz)."""
+    h = 200
+    r = 58
+
+    def _retrato(ico, t, gris=0.0):
+        ic = icono(ico, 2 * r).copy() if ico else Image.new("RGBA", (2 * r, 2 * r), (40, 40, 60, 255))
+        if gris > 0:
+            g = ic.convert("L").convert("RGBA")
+            ic = Image.blend(ic, g, min(1, gris))
+        mk = Image.new("L", ic.size, 0)
+        ImageDraw.Draw(mk).ellipse((0, 0, 2 * r - 1, 2 * r - 1), fill=255)
+        ic.putalpha(mk)
+        return ic.resize((max(2, t), max(2, t)), Image.BILINEAR)
+
+    def fn(dt, dur, marcas):
+        im, M = _base(ancho, h, None)
+        d = ImageDraw.Draw(im)
+        cy = M + h / 2 + 8
+        x1, x2 = M + 30 + r, M + 260 + r
+        # --- la voz que sale
+        u = _eo(dt / .9)
+        t1 = int(2 * r * (1 - .22 * u))
+        im.alpha_composite(_retrato(ico_sale, t1, gris=u * .85), (int(x1 - t1 / 2), int(cy - t1 / 2)))
+        d.ellipse((x1 - t1 / 2 - 3, cy - t1 / 2 - 3, x1 + t1 / 2 + 3, cy + t1 / 2 + 3), outline=GRIS + (int(255 - 120 * u),), width=3)
+        _texto(d, (x1, M + 22), "PASA LA PALABRA", fuente("sans", 17), GRIS, "mm", 255 * (1 - .5 * _eo((dt - 1.4) / .6)))
+        _texto(d, (x1, M + h - 14), sale.upper(), fuente("sans", 18), (200, 195, 180), "mm", 255 * (1 - .6 * u))
+        # --- chispa en arco con estela (.30 → 1.05 s)
+        def arco(q):
+            ax, ay = x1 + r * .7, cy
+            bx, by = x2 - r * .9, cy
+            cx_, cy_ = (ax + bx) / 2, cy - 78
+            return ((1 - q) ** 2 * ax + 2 * (1 - q) * q * cx_ + q * q * bx, (1 - q) ** 2 * ay + 2 * (1 - q) * q * cy_ + q * q * by)
+        q = (dt - .30) / .75
+        if 0 < q < 1.35:
+            for k in range(14):
+                qq = min(1.0, q) - k * .035
+                if qq <= 0:
+                    continue
+                vida = 1 - k / 14
+                if q > 1:
+                    vida *= max(0, 1 - (q - 1) / .35)
+                px, py = arco(qq)
+                rr = 2 + 7 * vida
+                d.ellipse((px - rr, py - rr, px + rr, py + rr), fill=ORO_T + (int(230 * vida),))
+            if q < 1:
+                px, py = arco(q)
+                d.ellipse((px - 12, py - 12, px + 12, py + 12), fill=(255, 245, 200, 255))
+        # --- la voz que entra (pop a 1.0 s + anillo que se expande)
+        de = dt - 1.0
+        if de > 0:
+            s = _pop(de, .4)
+            t2 = int(2 * r * s)
+            if t2 > 4:
+                im.alpha_composite(_retrato(ico_entra, t2), (int(x2 - t2 / 2), int(cy - t2 / 2)))
+            d.ellipse((x2 - r - 4, cy - r - 4, x2 + r + 4, cy + r + 4), outline=ORO + (int(255 * min(1, de / .2)),), width=5)
+            if de < .7:
+                ra = r + 6 + 70 * _eo(de / .7)
+                d.ellipse((x2 - ra, cy - ra, x2 + ra, cy + ra), outline=ORO_T + (int(220 * (1 - de / .7)),), width=4)
+            x0 = x2 + r + 34
+            _texto(d, (x0, M + 54), "NARRA", fuente("sans", 24), GRIS, "lm", 255 * _eo(de / .4))
+            f = fuente("serif", 54)
+            tr = 22 * (1 - _eo(de / .8))
+            x = x0
+            for ch in entra.upper():
+                _texto(d, (x, M + 108), ch, f, ORO_T, "lm", 255 * _eo(de / .5))
+                x += d.textlength(ch, font=f) + tr
+            _texto(d, (x0, M + 158), lema, fuente("sans", 26), (220, 215, 200), "lm", 255 * _eo((de - .4) / .5))
+        return _salida(im, dt)
+    return fn
+
+
 def votacion(titulo, nombres, remate=None, icos=None, ancho=1240):
     """Papeleta de la votación con marco de WoW: los nombres en dos columnas con su casilla (o icono); la marca k enciende el
     nombre k (dorado, palomita con rebote) cuando esa voz pide el voto, en cualquier orden; los ya marcados quedan en blanco.

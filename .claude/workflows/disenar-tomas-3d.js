@@ -31,6 +31,18 @@ LEE PRIMERO (en este orden; son la receta de la calidad que quiere el usuario): 
 VIDEO: ${V} (guion.py, ESTADO.md, atlas/tomas.py con sus helpers y las tomas ya hechas, atlas/papel/, mapas/, efectos.py). ${A.voz ? `Lo que dice la voz en cada toma: ${A.voz}.` : 'Lo que dice la voz en tu tramo: sácalo de los tiempos por palabra del video (mira cómo lo hace atlas/tomas.py con F/E/W y de qué json lee).'} Usa SOLO palabras que existan en esa frase cuando amarres algo a W(frase, palabra).
 NO REPETIR composiciones de: las demás tomas de este video y ${PREVIOS.join(', ')}.
 
+TRAMPAS QUE YA PASARON (wow_bandas_9dic, 2-dic; el revisor las encontró, no las repitas):
+- ★ OBLIGATORIO: cada toma declara toma(..., estrella="«palabra de la voz» → objeto/acción → principio n.º") (o lista de textos) y la capa improvisada lleva "estrella": True; sin eso chequeo.py da ERROR. Los 8 principios están en docs/estilo_atlas3d.md (sección del ★).
+- TIEMPOS: escribe todo en segundos GLOBALES con W()/F(); toma() los pasa a locales (t0, t1, t, abre y las listas de claves). Ninguna clave fuera de [t0, t1] de su toma.
+- JS NUEVO: antes de nombrar una capa, \`grep -n "function capa" ${R}/nucleo/atlas3d/atlas.js\`; si el nombre ya existe (u otra toma del mismo lote podría usarlo), ponle un nombre propio de la toma (capaEstandarteK6b…). Solo AGREGAR funciones y su línea de registro; nunca reescribir capas existentes. Sin async si las demás no lo son.
+- ORDEN DE CAPAS: losas y diorama primero, luego modelos, rutas y banderas, y al final fichas/tarjetas (si no, la losa tapa la ficha).
+- NO MENTIR EN PANTALLA: cada cosa va donde de verdad está en el mapa ORIGINAL (mídelo en el mapa, no lo supongas); si la voz dice que algo está en otra zona, no lo dibujes donde cae bonito.
+- LETRAS DEL PAPEL: una losa no parte un rótulo original del mapa (mídelo con cv2 sobre el recorte); si lo corta, mueve o recorta el contorno.
+- SOMBRAS: un modelo en vuelo lleva su sombra con dy alto y aterriza bajándolo; nunca la mancha pegada al piso mientras vuela.
+- DIORAMA: hereda el gris/tinte del papel en ese tramo (si el papel está gris, el diorama también).
+- U1/§R48: no más de ~20 s seguidos de 3D sin que la capa 2D o un clip respiren; huecos > 6 s sin nada nuevo = ERROR.
+- ANTES DE ENTREGAR: guarda tu toma(...) como JSON de prueba en tu carpeta y córrelo con \`python ${R}/nucleo/atlas3d/chequeo.py <tu.json> --previos ${PREVIOS[0]}\` si puedes armarlo sin tocar el proyecto; si no, repasa a mano su lista (★, huecos, ≤ 3 losas arriba, desenfoque, sin «corte»).
+
 AHORRO DE CONTEXTO: imágenes siempre reducidas (recorte + máx. 640 px); archivos grandes por partes (grep, sed -n). Tu carpeta de trabajo: ${SCR}/<tu_toma>/ (créala; si ya existe, revisa lo que dejó una corrida anterior y reutiliza lo que compruebes).
 PROHIBIDO: editar archivos del proyecto (solo tu carpeta de trabajo), correr tomas.py, render.py o cualquier cosa con GPU/navegador, matar procesos python, hacer commits. Responde en español.`
 

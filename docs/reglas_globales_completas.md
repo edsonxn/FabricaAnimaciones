@@ -703,7 +703,20 @@ Palabras del usuario: «debes seguir la referencia del kit, pero no limitarte a 
   - el **diorama** del mapa original, que sube y vuelve al papel con su textura original (capa `diorama`);
   - el **mundo real** de wow.export, donde importa la forma verdadera (capa `mundo`).
 - La base de toda vista son los mapas ORIGINALES del juego, con su texto, con cámara inclinada, cercana y con profundidad de campo (`desenfoque`).
-- Detalle: `docs/estilo_atlas3d.md` § «REGLA DE ORO» y § «DOS MODOS DE 3D»; análisis de la referencia en `docs/referencia_azeroth_mapped_out.md`.
+- **Glow alrededor de la zona con foco (regla del usuario, 2-dic-2026).** Para qué, en sus palabras (anotadas en `capaLosa` de `nucleo/atlas3d/atlas.js`): «que el espectador sepa a qué zona ver». Resaltar es LEVANTAR y BRILLAR la zona de la que habla la voz (`losa` con `brillo`, encendido por defecto; `brillo: false` no se usa en la zona con foco), nunca oscurecer el resto. **Máximo 3 losas arriba a la vez**: al pasar a otra zona, la anterior se hunde. El glow crece con `elev` (con `elev` 0 no hay halo). `nucleo/atlas3d/chequeo.py` (punto 7) avisa de losas sin glow y de más de 3 arriba.
+- **El fondo es el mapa ORIGINAL del juego, con sus LETRAS GIGANTES; el detalle y el 3D solo en la zona que se resalta (regla del usuario, 2-dic-2026).** Al ver Kalimdor con todas las zonas en relieve y cada una de un color: «se ve feo… hay que manejar el mapa ORIGINAL de Kalimdor, el que es como amarillo, de mapa viejo. Y solo cuando hablemos de las zonas importantes pasas al mapa 3D: el mapa de zona con su textura original SOBRE el mapa original». Con un cuadro de la referencia: «mira, el mapa es el del juego original».
+  - La vista general es el papel del continente PLANO y algo apagado (`mapa` con `relieve` 0, `gris` .25-.3). **Las letras gigantes del continente NO se borran**, aunque salgan cortadas (la referencia muestra «…RN KINGDOMS»); en el `papel.py` de cada video, `BORRAR_LETRAS = False`.
+  - Nada teñido (sepia, holograma) ni `gris`/`oscuro` > .5 (§R44). Prohibido subir el mapa ENTERO en relieve o colorear las zonas a mano: solo sube la zona que nombra la voz, con SU mapa de zona original como textura. `chequeo.py` avisa del mapa entero en relieve y del mapa tapado.
+- **2D → 3D → 2D, sin corte: al alejarse, vuelve al mapa 2D ORIGINAL con su textura original (regla del usuario, 2-dic-2026).**
+  - Diorama: `relieve` 0 → 1 → 0. Con relieve 0 es idéntico al mapa (misma textura, mismas u,v): los árboles se encogen y la pintura vuelve al papel.
+  - Mundo real: el papel (`mapa`) baja `op` 1 → 0 y la recupera al final mientras el mundo baja; por eso un `mundo` lleva SIEMPRE una capa `mapa` debajo.
+  - Ninguna toma termina en 3D; las losas se hunden (`elev`, `sale`, `op` → 0). `chequeo.py` (punto 3) avisa si una toma termina en 3D o si un `mundo` no tiene `mapa` debajo.
+- **El kit Atlas se FUSIONA con el kit de Warcraft vigente, no lo sustituye (el usuario, 2-dic-2026: «fusiónalo con nuestro kit actual»).**
+  - El video sigue siendo SECUENCIA YT con clips reales: como mucho ~20 s seguidos de animación sin un clip real (§R48), y lo que la voz nombra se ve en clip siempre que exista (§R34).
+  - El resto de la animación sale del kit de Warcraft: `nucleo/mg_wow.py` + `nucleo/mg_wow_estilos.py` (original, pergamino, oro y piedra, madera; mapas con `mapa_e`, el original sin teñir y con ícono en cada punto, §R44), tooltips de Wowhead, comentarios (§R18, §R50) y Overgear.
+  - Las tomas del Atlas entran en `efectos.py` como FX `video` a cuadro entero, al principio de `FX`. Encima solo van pegatinas PEQUEÑAS (`pt()`, arriba a la derecha) o la capa 2D anclada de `nucleo/mg_atlas.py` (`anclas.json` del render); nunca mapas ni pantallas que tapen la toma.
+  - Las ≥ 3 animaciones nuevas del video (§R48) pueden ir en `mg_wow` (en `wow_bandas_9dic`: `gema`, `reputacion`, `fases`, `sellos`) o como capa nueva del Atlas. Ejemplo de la fusión: cabecera de `videos/wow_bandas_9dic/efectos.py`.
+- Detalle: `docs/estilo_atlas3d.md` § 1 «REGLAS DEL USUARIO» (U1-U12, con estas reglas como U2-U4), § «REGLA DE ORO» y § «DOS MODOS DE 3D»; análisis de la referencia en `docs/referencia_azeroth_mapped_out.md`.
 
 ### R52 · FLUJOS MULTIAGENTE AUTOMÁTICOS POR PASO (autorización permanente del usuario, 2-dic-2026, TODOS los canales)
 

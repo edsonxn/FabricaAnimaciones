@@ -325,3 +325,27 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
   el tema. Le sirve a todos los niveles, no compite con ORO (1-dic) y el coaching encaja («un coach revisa tus barras y tu rotación»).
   Alternativas descartadas: guía de clase (reservada para el 16-dic, reworks) · montura al 40 (se pisa con ORO).
 - **A vigilar a los 7 días (11-dic):** si supera la mediana ×2 con CTR ≥ 7 %, «ajustes/configuración» entra en la rotación (macros por clase como serie).
+
+## FÓRMULA VIGENTE (2-dic-2026) — integración Overgear del mié 9-dic (/9, día en que abren las bandas) + 1.ª prueba del KIT ATLAS 3D
+- **Lo nuestro (métricas 90 d, hoy):** manda lo ÚTIL para quien ya juega: ORO 39 462 · RUTA 1→60 37 765 · errores 30-60 28 763 · experiencia 17 423 ·
+  FARMEOS de ORO 15 198 en ~1 día (1-dic) · secretos 13 412 · profesiones 8 065 · errores al 60 7 978. % visto 36-42 %. Búsqueda «wow forever» 4 385.
+  A/B de errores 60: la miniatura de ONYXIA ganó al orco por 10,5 puntos. Censo 60.tools 2-dic: 7,8 % en 60 y el 60 ya es el nivel con más personajes.
+- **Fuera (≤ 3 días, investigación del 2-dic):** Blizzard «Forever's First Raids» 338 mil en 1 día · Uncas «25 Things EVERYONE Needs to Know» 293 mil/3 d ·
+  Bellular «Forever's Future Just Got Real» 771 mil/22 h · hotfix del 1-dic (+20 % de daño del mundo, Aguante 15 de vida): Esfand 165 mil, RageGaming 153 mil,
+  hilos de «revert» > 200 mensajes · español: Kadrath oro 112 mil/3 d, Jabo «cambio de dirección» 57 mil/1 d, Muchamiel hotfix 33 mil/8 h.
+- **Hechos con fuente (news.blizzard «Raid Overview»):** el 9-dic abren Barrow Deeps (10 jugadores, 8 jefes), Cumbre Hyjal (20, 13; jefa final «The Wild King»)
+  y Guarida de Onyxia (40, sintonización con el Amuleto de Fuego Dracónico); reinicio semanal. Barrow Deeps: fragmentos del Broche de los Guardianes que
+  se reforja con reputación de The Watchers (Vice, 2-dic). Los «reworks en 5 semanas» NO son de Blizzard (lo dijo un jugador en el hilo del 6-nov).
+- **Cruce:** tema con señal fuera (bandas: oficial + Uncas + Bellular) que encaja con lo nuestro (guía útil + Onyxia en miniatura ya probada) y con la fecha
+  pactada. El hotfix es la noticia más caliente, pero el 9-dic tendrá 8 días → solo entra como dato dentro del video (R49).
+- **Recomendado para el 9-dic:** las 3 bandas sobre el mapa ORIGINAL (papel del continente con sus letras + losa con glow de la zona que nombra la voz) y cada
+  mazmorra sobre SU mapa de la Guía de mazmorras (si el juego no tiene mapa de ese interior, su forma real de su fuente: mapa de zona o wow.export, nunca una
+  plantilla), dirigida frase por frase (`docs/estilo_atlas3d.md` § «REGLA DE ORO», §3.1 y §5 `K10_guarida`; 3D grande solo donde hace falta, RGC §R51);
+  dónde está cada una, cómo se llega y la sintonización de Onyxia como RUTA por el mundo (formato RUTA, el que mejor nos funciona); **nada de corte lateral**.
+  Overgear entre el 1.er y el 2.º punto (coaching = prepararte para tu primera banda; sin BiS, sin prometer botín, tamaños fijos 10/20/40).
+- **Nota (2-dic-2026, corrección de esta misma fórmula):** la primera versión pedía «las 3 BANDAS con su MAPA 3D … + el corte de la montaña/guarida del kit
+  Atlas». Ese mismo día el usuario rechazó el corte lateral de montaña repetido en 6 tomas («hablas de Illidan dentro de una montaña y no era así») y quedó
+  PROHIBIDO como plantilla (`estilo_atlas3d.md` §6, U7: un `corte` solo si el lugar es así DE VERDAD, una vez por video y con `"motivo"` en la capa). La base de
+  toda vista es el mapa original del juego con sus letras; el 3D, solo cuando la frase lo pide. La Guarida de Onyxia ya se rehízo sobre su mapa original (K10).
+- **Evitar:** el orco tachado y «ERRORES» como palabra principal; tier lists; «Classic»; Heroico/Mítico; cifras de vendedores de oro en pantalla.
+- **A vigilar (16-dic):** búsquedas «onyxia», «bandas», «hyjal» del 9 al 16-dic y el CTR con el kit Atlas 3D frente a la mediana de los últimos 5.

@@ -1,137 +1,806 @@
-# Kit ATLAS 3D: el mapa del juego se vuelve maqueta (2-dic-2026)
+# Kit ATLAS 3D: ENTRADA ÚNICA (estilo «Azeroth Mapped Out»), revisado el 2-dic-2026
 
-Réplica del lenguaje visual de «Azeroth Mapped Out» (referencias: `youtu.be/IA0yLY5hcW4` y `youtu.be/p1TG7lQpB7s`; el corte lateral del min. 7:40). Es la **base para rediseñar con estilo propio**. Primer canal destino: Crónicas de Warcraft. Prueba: `videos/_kit_atlas3d/` → `salida/kit_atlas3d_MASTER.mp4` (v2 del 2-dic: 80 s, voz del canal, modelos reales del juego).
+**0. Qué es.** El mapa ORIGINAL del juego, visto inclinado, de cerca y con profundidad de campo. Sobre él, la zona de la que habla la voz se levanta con glow, los modelos del juego viven como minis, y solo cuando el guion lo pide la zona sube a 3D y vuelve al mismo mapa. Es el calco de «Azeroth Mapped Out» (`https://youtu.be/7flHDUYyEo4`, «The Riverglades Explained»; análisis en `docs/referencia_azeroth_mapped_out.md`), **dirigido toma por toma por Claude**.
+- **Motor:** `nucleo/atlas3d/` (3D, three.js) + `nucleo/mg_atlas.py` (capa 2D encima).
+- **Canales:** primer destino, Crónicas de Warcraft. El método sirve para cualquier canal con mapas de juego; el material (§7.5) hoy es de WoW.
+- **Ejemplos:** `videos/_kit_atlas3d/` (prueba del kit, MASTER v2 de 80 s: escritorio, mosaico, relieve de Crestagrana, mundo real) y `videos/wow_bandas_9dic/atlas/` (primer video con el estilo nuevo; la toma **K10_guarida** es el ejemplo del MÉTODO, no una composición para copiar, §5).
+- **Ojo con los ejemplos de `_kit_atlas3d`:** son ANTERIORES a las reglas del 2-dic. `chequeo.py` les daba 12 ERROR y 13 AVISO, y con el chequeo de la noche del 2-dic (★ declarado obligatorio, huecos de más de 6 s = ERROR) 21 ERROR y 14 AVISO: ninguna toma lleva `desenfoque` ni ★, `A_intro` termina cenital (incl 89 durante 2,7 s), `B_crestagrana` pasa 27,6 s en mundo 3D, `E_bolvar` baja a incl 16, `D_corte` es la capa prohibida y `G_orco`/`G_orco2` piden un GLB que ya no existe. **De ellos se copia el ASPECTO, nunca los parámetros** (tiempos, cámaras, falta de desenfoque). Cada cita de abajo lo recuerda.
+- **Historia:** el kit nació copiando `youtu.be/IA0yLY5hcW4` y `youtu.be/p1TG7lQpB7s` (de ahí sale el corte lateral del min 7:40, hoy prohibido como plantilla). Desde el 2-dic manda `7flHDUYyEo4`.
 
-## REGLA (usuario, 2-dic-2026): vista general = mapa de papel original; 3D solo la zona de la que se habla
-Palabras del usuario al ver la vista general de Kalimdor con TODAS las zonas en relieve y cada una con su color: «se ve feo… hay que manejar el mapa ORIGINAL de Kalimdor, el que es como amarillo, de mapa viejo. Y solo cuando hablemos de las zonas importantes pasas al mapa 3D: el mapa de zona con su textura original SOBRE el mapa original». Referencia que aprobó: toma A de `videos/_kit_atlas3d/` (`render/arreglos_2dic/falla4_mesa.jpg`, cuadros 03.40 y 05.00).
-- **Base de toda toma general (continente o mundo):** el mapa de PAPEL ORIGINAL del continente (pergamino amarillo del juego), PLANO (`relieve: 0`) y algo apagado (`gris` .25-.3). Nunca todas las zonas levantadas y coloreadas a la vez, nunca el recorte de teselas de zonas como base.
-- **Solo sube la zona de la que habla la voz:** `losa` con su polígono, el mapa de zona ORIGINAL como `textura` (en las mismas u,v que la base), `tinteK .03`, canto oscuro; sube en la palabra, se hunde (`elev`→0, `sale`→0, `op`→0) cuando la voz pasa a otra. **Máximo 3 arriba a la vez.**
-- **Lo que va encima sube con ella:** banderas, modelos, rutas, anclas y puntas de flecha usan `suelo()`, que ya cuenta las losas levantadas (`pisa: false` en una losa para que no cuente). Un pin que cae en la frontera se mete en su zona (`adentro()` en `tomas.py`).
-- **Close-up de una zona** (relieve, ciudades, modelos): toma aparte con el mapa de zona y su `altura` (como la toma B de Crestagrana), no en la vista general.
-- **Cómo se hace (copiar `videos/wow_bandas_9dic/atlas/papel/papel.py` + `PAPEL()`/`ZONA()`/`POLZ()`/`adentro()` de `atlas/tomas.py`):**
-  1. Pintura del continente de Wowhead (`classicplus/maps/<idioma>/original/<id>.jpg`, mejor en español) → `reescalar.py` ×4.
-  2. `papel.py` la alinea con el lienzo del mapa mundial de Wowhead (correlación de máscaras de tierra), borra rótulos de mar y letras del continente (de cerca son gigantes), y arma `<rect>_papel.jpg` en el MISMO rect que el recorte de teselas (así sirven los mismos pines y u,v); entre continentes funde en mar abierto. `<rect>_base.jpg` = el color del papel + el detalle fino del mapa de zonas en la tierra (si no, de cerca es un borrón).
-  3. Contorno de cada zona = relleno hasta las líneas de frontera de la pintura original (semilla = un pin de la zona; letras del continente cerradas por su eje), suavizado ×4 → `zonas.json` en coordenadas del lienzo.
-  4. En `tomas.py`: `PAPEL(rect)` de base y `ZONA(rect, zona, [(t_sube, t_baja), …], puntos=[…])` por cada zona nombrada (avisa si una bandera queda fuera de su losa). En el mapa del mundo, losa más baja (`elev 1.3, grosor .8`).
+**Este archivo manda.** Se lee entero antes de diseñar una toma. Orden de lectura: reglas del usuario (§1, con la fusión con el kit de Warcraft en §1.5) → método por toma (§2) → modos y recetas (§3; diorama paso a paso en §3.3.1) → listas de control del video y de cada toma (§4.0-§4.2) → prohibido (§6). El detalle está en los sub-docs (§7.1); si uno choca con este archivo, gana este.
 
-**Qué hace:**
-- El mapa 2D ORIGINAL del juego levanta su relieve.
-- Las zonas se recortan y suben como losas con canto y sombra.
-- Los árboles crecen y anochece; los caminos se encienden farol por farol.
-- Rutas punteadas se dibujan sobre el terreno; las regiones se tiñen con un borde que late.
-- Hay banderas que suben y ondean.
-- Los modelos 3D DEL JUEGO (wow.export) se ven animados encima: caminan, vuelan, aparecen como fantasma o como silueta.
-- Corte lateral esquemático con luz morada.
-- La capa 2D (interfaz del juego: rastreador, diálogo, tooltip, sellos, conectores, tablero de cartas) va anclada a los puntos 3D.
+---
 
-## Piezas
+## 1. REGLAS DEL USUARIO
+
+> ### LEER ANTES DE TOCAR UNA TOMA. Si una toma rompe UNA de estas reglas, no se renderiza.
+>
+> **U1 · Calcar la referencia; el 3D solo cuando hace falta (2-dic-2026).**
+> «Úsalos como lo usan aquí [https://youtu.be/7flHDUYyEo4]. El 3D no debe ser siempre, solo cuando sea necesario… fusiónalo con nuestro kit actual. Documenta el kit bien. Necesitamos calcar ese estilo.»
+> → El 90 % del tiempo **de las tomas Atlas** es el MAPA ORIGINAL inclinado, con losas, minis, rutas y rótulos (el «2D» de la referencia). **En el video entero el mapa es ≈ 60 %**: en la referencia, 61 % mapa, 14 % archivo, 10 % cinemáticas, 8 % arte y tarjetas, 5 % 3D y 2 % mesa y placas (`referencia_azeroth_mapped_out.md` §3). En SECUENCIA YT el mapa va intercalado con clips reales: como mucho ~20 s seguidos de animación sin clip (§R48). **No es permiso para un video 90 % mapa.** El **3D grande** (diorama o mundo real) ocupa ≈ 5 % del video (tope 8 %: `chequeo.py` avisa pasado el 6 % y da ERROR pasado el 8 %), en tramos de 2 a 14 s, y siempre vuelve al 2D. Solo entra si la voz (a) presenta un lugar NUEVO o dice cómo es, (b) narra un suceso físico o (c) remata algo que hay que VER. **Nunca sirve para ubicar.**
+>
+> **U2 · El fondo es el mapa ORIGINAL del juego, con sus letras gigantes (2-dic-2026).**
+> Al ver la vista general de Kalimdor con todas las zonas en relieve y cada una de un color: «se ve feo… hay que manejar el mapa ORIGINAL de Kalimdor, el que es como amarillo, de mapa viejo. Y solo cuando hablemos de las zonas importantes pasas al mapa 3D: el mapa de zona con su textura original SOBRE el mapa original». Con un cuadro de la referencia: «mira, el mapa es el del juego original».
+> → La vista general es el papel del continente, PLANO y algo apagado. **Las letras gigantes del continente NO se borran**, aunque salgan cortadas. El detalle y el 3D aparecen solo en la zona que se resalta.
+> → **Qué aprobó de la toma A de `videos/_kit_atlas3d/`** («ahí sí se ve bien»): Elwynn y Crestagrana suben como losa con SU mapa de zona a color, con sus nombres, sobre el resto apagado. El cuadro que lo enseña es `videos/_kit_atlas3d/render/rev/a3d_A_intro_04.70.jpg` (está a 1080p: abrirlo reducido a ≤ 640 px). **Lo que NO se copia de esa toma:** la base (`mosaico_8k.jpg` es un mosaico de mapas de zona, no el papel del continente con sus letras), la falta de `desenfoque`, el final cenital (incl 89 durante 2,7 s = ERROR) y el `gris` .5 del resto (hoy .25-.3).
+> → **Desvío conocido (2-dic):** `ZONA()` de `wow_bandas_9dic` pone en la cara de la losa el recorte de TESELAS (`mapas/<rect>.jpg`), y las teselas no tienen rótulos: al subir, la zona PIERDE sus nombres propios. En la referencia el mapa de zona los conserva («SUNNYGLADE», 103 s). El arreglo («losa con su mapa de zona con letras») está en §3.2. Mientras no exista, cada nombre propio de la zona levantada que la voz use se repone con un rótulo 2D anclado, y la lista de control lo revisa (§4.2).
+>
+> **U3 · Glow alrededor de la zona con foco (2-dic-2026).**
+> Para qué, en sus palabras (anotadas en `capaLosa` de `atlas.js`): «que el espectador sepa a qué zona ver».
+> → Resaltar es LEVANTAR y BRILLAR, no oscurecer el resto: `losa` con `brillo`. **Máximo 3 losas arriba a la vez.**
+>
+> **U4 · 2D → 3D → 2D: al alejarse vuelve al mapa 2D ORIGINAL con su textura original (2-dic-2026).**
+> → Nunca hay corte. El diorama baja `relieve` a 0 y queda idéntico al mapa; en el mundo real, el papel recupera `op` 1.
+>
+> **U5 · Dos modos de 3D (2-dic-2026):** el **diorama** recreado del mapa pintado (como Riverglades) y el **mundo REAL** de wow.export (como el zoom a Villa del Lago del primer video del kit). Pedido de la v4: «exportar el mapa completo… fusionarlo con el kit». Nada más vale como 3D grande (§3). **El relieve del mapa entero (`mapa` con `altura` y `relieve` ≥ 3) ya no es un modo, ni siquiera en un close-up: se usa el diorama de esa zona (§3.2).** Pidió además, de vez en cuando y solo si el guion lo pide, un diorama con modelos del juego como cinemática (la fogata de Riverglades; pendiente en el motor, §8.12).
+>
+> ### REGLA DE ORO
+> **U6 · Claude DIRIGE e improvisa cada escena (2-dic-2026; RGC §R51).**
+> «Debes de proponer siempre nuevas animaciones según el guion lo pida… el kit o estilo es la base pero Claude toma dirección… ese tipo de improvisaciones [la bandera de Farholde Keep] las necesito de ti: improvisar cada escena y que tú dirijas y decidas qué quedaría mejor y cómo.» Antes lo dijo así: «debes seguir la referencia del kit pero no limitarte a solo esas animaciones… el kit o estilo es la base pero Claude toma dirección y propone nuevas y mejores formas de presentar cada escena».
+> → **Al menos 1 elemento propio (★) por toma, sacado de la frase**, y al menos 3 animaciones nuevas por video (§R48). El kit es el piso, no el techo: si falta la pieza, se programa (`atlas3d_capas.md` §9).
+> → El ejemplo que mandó (Farholde Keep, ref. 30-38 s): la subzona se tiñe, sube y brilla; una tarjeta con foto se une al lugar con una línea punteada; a un lado cuelga un ESTANDARTE de tela, porque la voz hablaba de estandartes.
+>
+> **U7 · Nunca reciclar la FORMA de una escena 3D (2-dic-2026).**
+> Al ver el mismo corte lateral de montaña en 6 tomas: «me las has reciclado mucho, solo toma el estilo, no recicles escenarios, eso no encaja en el guion porque hablas de Illidan dentro de una montaña y no era así». Aclaración: «no reciclar la escena; modelos, PNJ y esas cosas sí, obvio, pero la forma de las escenas 3D no».
+> → El escenario, el corte, la maqueta, la composición, el encuadre y el recorrido de cámara **no se repiten NUNCA**: ni dentro del video ni en ningún video anterior. No es «en los 2 últimos videos»: pasados dos videos tampoco se recicla. Los modelos del juego (PNJ, criaturas, utilería) SÍ se repiten. El estilo (materiales, luz, tipografía, paleta) se conserva. Un lugar real toma su forma de SU fuente, nunca de una plantilla.
+> → **Qué se repite y qué no** (la referencia repite losa + tarjeta-foto + rótulo entre 25 y 40 veces; eso es su idioma, no una forma):
+>
+> | SE REPITE (el idioma del estilo) | NO SE REPITE (la forma de cada escena) |
+> |---|---|
+> | Losa con glow, rótulo nombre + dato, tarjeta-foto con línea punteada, ruta y flecha por bando, medallón con cara, minis del juego con su placa, etiquetas de época y fuente, `polvo` | El escenario 3D (qué lugar y cómo está armado), la `caja` y el recorte del diorama, un `corte`, la composición del ★ |
+> | La GRAMÁTICA de la transición: sube lento, se queda ~3 s, baja rápido (≈ 1,2 s) y vuelve al mapa ORIGINAL; una órbita que desacelera | La dirección y la amplitud concretas de la órbita (alternar izquierda y derecha, entre 25 y 40°), el punto de llegada y el encuadre final |
+> | Los modelos del juego (PNJ, criaturas, utilería, WMO) | Su pose, su sitio y su papel en la escena |
+> | Materiales, luz, tipografía y paleta | El recorrido de cámara entero de otra toma (las mismas claves con otros u,v) |
+>
+> → `chequeo.py` da ERROR «misma FORMA» cuando dos tomas comparten tipo de 3D grande con ≥ 70 % de tipos de capa en común y ≥ 70 % de parecido de cámara, o cuando repiten escenario con ≥ 70 % de cámara. Dos dioramas con la misma gramática pasan si cambian lo de la columna derecha: otra dirección y amplitud de órbita, otro punto de llegada y otro ★ (otro tipo de capa). Si aun así sale el ERROR, la escena se parece de verdad: se cambia el encuadre final o el ★, nunca la gramática.
+>
+> **U8 · Caras y mapas (25-nov-2026; RGC §R44).** En una tarjeta de personaje **se le ve la CARA** (retrato recortado desde arriba, nunca el pecho). Los mapas de juego son **el ORIGINAL, con un ícono en cada punto** que se nombra. El motor no tiene capa de ícono: el marcador por defecto, de dónde sale y cuándo usar bandera o mini están en §7.4 («Ícono en cada punto»).
+>
+> **U9 · Lo que la voz nombra se ve en ese momento, y se ve FUNCIONANDO (10/19-nov; RGC §R34).** Si dice «nova de fuego», se ve la nova; si dice «huevos que se abren», se abren.
+>
+> **U10 · Personajes con su textura real (2-dic, sobre la v1).** Nada de `fantasma`, `silueta` ni `brillo` en personajes: «se ven transparentes / morados / con filtro amarillo».
+>
+> **U11 · Los detalles dan la diferencia (2-dic).** `polvo` cada vez que algo sale de la tierra: «esos efectos sencillos son los que dan la diferencia». La mesa lleva sombras y utilería real del juego, nada de «ni sombras ni nada, modelos muy básicos».
+>
+> **U12 · Voz del canal.** Crónicas de Warcraft = Remy Eleven (2-dic): el clon de Remy en ElevenLabs, porque Applio con Edge francés dice el español con acento.
+
+### 1.5 Fusión con el kit de Warcraft («fusiónalo con nuestro kit actual», 2-dic)
+El «kit actual» del usuario es el de Crónicas de Warcraft: `mg_wow`, los 4 estilos de `nucleo/mg_wow_estilos.py` (original, pergamino, oro y madera; el holograma pasó a madera el 25-nov) y `E.mapa_e`, el mapa 2D ORIGINAL a todo color que rota original → oro → madera → variante 1 → variante 2, con ícono en cada punto (`docs/estilo_secuencia_yt.md` § «CAMBIOS DEL USUARIO AL KIT (25-nov-2026)»). El Atlas no lo sustituye: se reparten el trabajo. Reparto decidido el 2-dic por dirección; si el usuario lo corrige, manda lo suyo.
+
+| Pieza | Cuándo | Cómo |
+|---|---|---|
+| **Toma Atlas** (FX `video` a cuadro entero, §7.5) | La voz UBICA o RESALTA zonas, recorre una ruta o presenta un lugar, y eso es el centro de la frase: ≥ 2 lugares, una ruta, o un lugar que importa al relato | Papel + losas + capa 2D anclada de `mg_atlas`; 3D grande solo con U1 |
+| **`E.mapa_e`** (FX `pantalla`, 3-6 s) | Inserto rápido de UN punto dentro de un clip: dónde está un PNJ, dónde se consigue un objeto, dónde está la puerta | Mapa de zona original con su rotación de estilos; el 5.º campo del punto es el ícono (`ico:<Wowhead>`, cara o pegatina) |
+| **Placas de `mg_wow` y `mg_wow_estilos`** (fichas, tarjetas de jefe, rótulos de puesto, tooltips de Wowhead) | Sobre clips o arte, FUERA del mapa | El oro y la madera van solo aquí; nunca encima de una toma Atlas a cuadro entero |
+| **Rótulos y tarjetas DENTRO de la toma Atlas** | Siempre | Acabado de `mg_atlas`: caja casi negra con filo dorado y Cinzel; FRIZQT para los nombres del juego (placa verde, cuando exista, §7.4). Nada de oro ni madera encima del mapa: lleva UN solo idioma |
+
+- Un mismo lugar no sale como toma Atlas y como `mapa_e` en el mismo minuto.
+- Los íconos son los mismos en las dos piezas (U8, §7.4): `ico:<ícono de Wowhead>`, `caras/<slug>.png` o la pegatina del lugar.
+- **Ejemplo de las dos piezas en un video:** `videos/wow_bandas_9dic/efectos.py`. Las tomas K1-K10 son Atlas (`TOMAS`, primero en `FX`). Los insertos «Campamento de Los Vigías / Nelanna y Thera», «Escudero Rowe» o «Kargath: Dientegore» van con su helper `mapa()`, que llama a `E.mapa_e`. Las fichas, tarjetas y rótulos de `mg_wow_estilos` (`ficha_e`, `tarjeta_e`, `rotulo_e`, `peg_e`) van sobre clips. Le falta lo de §7.4: la capa 2D anclada de sus tomas Atlas.
+
+---
+
+## 2. MÉTODO DE DIRECCIÓN (por toma, frase por frase)
+
+La toma se escribe sobre las PALABRAS de la voz (`timeline.json`) y se dirige frase por frase. Para varias tomas a la vez está el skill `disenar-tomas-3d` (`.claude/workflows/disenar-tomas-3d.js`): un director por toma, un revisor y un crítico que busca composiciones repetidas. Sigue este método.
+
+| # | Paso | Qué se decide | Detalle |
+|---|---|---|---|
+| 1 | **Frase de la voz** | Subrayar el sustantivo concreto y el verbo, y clasificar la frase: ubicación, conteo, tamaño, personaje, ruta, época, dilema, lugar dentro de un lugar, cambio, batalla, humor, corrección o prueba | `atlas3d_gramatica.md` §1 (receta y 2-4 variaciones por tipo) |
+| 2 | **Qué debe VER el espectador** | Una sola cosa por segundo: un lugar, una ruta, una cantidad, un suceso (U9) | — |
+| 3 | **Modo** | Papel (lo normal), diorama, mundo real o mapa del interior. Árbol en §3.1 | §3 |
+| 4 | **Forma real desde su fuente** | Mapa del juego (zona, continente, mazmorra), wow.export o wiki. Contorno con `papel.py zonas()`, `preparar.py zona` o cv2. **Nunca a ojo, nunca una elipse, nunca un corte genérico** | `atlas3d_flujo.md` §2, §3 y §5.4 |
+| 5 | **Improvisación ★** | UN elemento propio por toma, el que mejor cuente ESA frase, y por qué lo pide la voz. Si no existe en el kit, se programa | Principios abajo · `atlas3d_gramatica.md` §6 · `atlas3d_capas.md` §9 |
+| 6 | **Cámara y profundidad de campo** | Inclinada (`incl` 45-70 = 20-45° desde la vertical), cerca, con deriva lenta, y `desenfoque` SIEMPRE (6-9; 8-10 en rasante). La zona protagonista ocupa del 50 al 70 % del ancho | §3 y `atlas3d_gramatica.md` §3 |
+| 7 | **Ritmo** | Algo nuevo cada 2-4 s, cada cosa sobre SU palabra (`W(frase, "palabra")`), limpieza de 0,5-1 s entre ideas y cámara casi quieta mientras se lee | `atlas3d_gramatica.md` §4 |
+| 8 | **Anclas para la capa 2D** | Un ancla `[u, v, dy]` por cada rótulo, medallón o tarjeta-foto que irá encima (nombre + dato, nunca solo el nombre) | `atlas3d_flujo.md` §7.2-7.3 |
+| 9 | **Registrar** | En el `ESTADO.md` del video, § **«Formas 3D»**, una fila por toma: `toma · modo · escenario · encuadre/cámara · ★` (plantilla y ejemplo en §4.1). Lo construido nuevo va a § «Animaciones nuevas» (§R48) y a este archivo | §4.1 · `atlas3d_gramatica.md` §6.2 |
+
+**Las preguntas que Claude se hace en cada toma:**
+1. ¿Qué tiene que VER el espectador en esta frase, en este segundo?
+2. ¿Esto pide 3D grande? Solo si es un lugar nuevo, un suceso físico o un remate visual. Si la frase solo dice DÓNDE, va papel + losa.
+3. Si pide 3D, ¿diorama (zona contada en general) o mundo real (importa la forma verdadera)?
+4. ¿De dónde sale la forma real del lugar? ¿Ya está bajado ese mapa? ¿Lo miré (a 640 px)?
+5. ¿Cuál es mi ★ para esta frase? ¿Sale de un sustantivo, de un verbo o de una relación?
+6. ¿Esta forma (escenario, corte, encuadre, recorrido de cámara) ya salió en este video o en CUALQUIER video anterior del canal? Si salió, se cambia (§ «Formas 3D» de sus `ESTADO.md` y `chequeo.py --canal <alias>`, §4.1).
+7. ¿Cada cosa cae en su palabra? ¿Hay algún hueco de más de 4 s sin nada nuevo?
+8. ¿La zona con foco tiene glow? ¿Hay como mucho 3 losas arriba?
+9. ¿Se ven las letras del mapa original? ¿Cada punto nombrado tiene su ícono? ¿Cada medallón enseña la cara?
+10. ¿La toma termina en el mapa 2D ORIGINAL?
+
+**Los 8 principios para inventar el ★** (salen de las ≈ 22 técnicas que la referencia usa UNA sola vez):
+1. **El sustantivo concreto se vuelve objeto:** estandarte, cabeza en caja, ojo, barco. Si existe en el juego, se usa el modelo o el ícono REAL.
+2. **El verbo le pasa al mapa:** quemar, inundar, partir, cercar, helar, sembrar, cortar el camino.
+3. **La relación abstracta se vuelve objeto de mesa:** balanza, tablón, lista, estatua, moneda.
+4. **La interfaz del juego es la prueba o el remate:** misión, tooltip, libro, placa verde.
+5. **Lo nuevo nace de lo viejo, en su sitio:** sin corte, con transformación.
+6. **El estado cambia en su sitio:** placas que se reescriben, la estatua gris.
+7. **Adelantarse al error del espectador:** tachón y corrección.
+8. **La escala sale del cuadro cuando la historia sale del lugar:** alejarse, arco, regla.
+
+**Chuleta: tipo de frase → receta base** (las variaciones están en `atlas3d_gramatica.md` §1):
+
+| La voz dice… | Receta base |
+|---|---|
+| «está en / al sur de / entre» | Zona en losa con glow y rótulos de los vecinos con su dirección escrita («al oeste»). La referencia no usa brújula |
+| «tiene tres… / más de 150…» | Numerales o íconos que entran uno por palabra, o un contador |
+| «tan grande como» | Silueta de una zona conocida encima, o regla |
+| «X, el líder de…» | Medallón con cara + mini del juego + placa; un jefe, con su ataque FUNCIONANDO |
+| «marchó a / huyó por» | Flecha del color del bando que se dibuja en 1-2 s, o minis que caminan |
+| «en la Primera Guerra / años después» | Etiqueta de época + placa de capítulo + el mapa de esa época |
+| «¿hicieron bien?» | Siempre ★: un artefacto inventado (balanza, tablón, casillas) |
+| «dentro de la zona, el castillo…» | Sublosa con glow + tarjeta-foto + línea punteada + ★ (Farholde) |
+| «antes era… ahora…», «la quemaron» | Cortinilla, o el verbo le pasa al mapa |
+| «atacaron / sitiaron» | Rutas enfrentadas + minis + cerco; el clímax en 3D, una vez |
+| remate | La interfaz del juego seca, o un 3D corto del remate |
+| «no, no es…» / «según el libro» / «nadie sabe» | Tachón · ventana de misión o cita con su fuente · tarjeta «?» |
+
+---
+
+## 3. DOS MODOS DE 3D y la transición 2D → 3D → 2D
+
+**Qué cuenta como 3D grande:** un diorama con `relieve` > .5, el mundo real, un mapa entero en relieve ≥ 3, una losa con `elev` > 4 o un `corte` (los mismos criterios que `chequeo.py`). El mapa entero en relieve y el `corte` se siguen midiendo, pero ya no son recursos permitidos (U5, §3.2 y §6). El papel con losas bajas, minis y flechas NO cuenta: es el «2D» de la referencia y puede estar mucho rato en pantalla. El chequeo avisa pasado el 6 % del video y da ERROR pasado el 8 %, o con un tramo de más de 14 s. En canales SECUENCIA YT manda además §R48: como mucho ~20 s seguidos de animación sin un clip real.
+
+### 3.1 Árbol de decisión
+1. **¿La frase solo dice DÓNDE?** → papel + losa con glow (§3.2). Nada de 3D.
+2. **¿Presenta un lugar NUEVO, cuenta un suceso físico o remata algo que hay que VER?** → 3D grande de 2 a 14 s. Si no, papel.
+3. **¿Importa la forma VERDADERA** (una ciudad, un pueblo, la entrada de una mazmorra, un puente o una fortaleza reales)? → **mundo real** (§3.4). Hay que planearlo: ≈ 11 min y ≈ 115 MB por 12 casillas.
+4. **¿Se cuenta la zona EN GENERAL** (valles, bosques, montañas), o es una zona sin terreno exportable? → **diorama** (§3.3; receta completa desde el papel en §3.3.1, y vuelta al mapa de zona en §3.3.2).
+5. **¿Es un INTERIOR** (mazmorra, banda, cueva con mapa en la guía del juego)? → **el mapa original del interior**, inclinado y con `desenfoque`, contado con UNA de las variaciones de §3.5 elegida por la frase (K10 es solo una de ellas). Nunca el `corte` genérico.
+6. **¿Es una escena con personajes** (fogata, reunión, duelo)? → primero un clip real (§R34). Si no hay clip: diorama con modelos en pose (pendiente en el motor, §8.12).
+
+### 3.2 El papel (el 90 % del tiempo)
+- **Vista general (continente o mundo):** `PAPEL(rect)` = `atlas/papel/<rect>_base.jpg`, PLANO (`relieve: 0`), `gris` .25-.3, `orla .35`. **Nunca** todas las zonas levantadas y coloreadas a la vez, **nunca** el recorte de teselas de zonas como base: las teselas no tienen rótulos.
+- **Solo sube la zona que nombra la voz:** `ZONA(rect, zona, [(t_sube, t_baja), …], puntos=[…])` = losa con su contorno real, `tinteK .03`, canto oscuro, glow y `polvo` en el borde. Sube en la palabra y se hunde (`elev` → 0, `sale` → 0, `op` → 0) cuando la voz pasa a otra. Máximo 3 arriba (ERROR en el chequeo). En el mapa del mundo, losa más baja (`elev 1.3, grosor .8`).
+- **La textura de la losa (desvío conocido, U2):** lo que el usuario pidió es «el mapa de zona con su textura original SOBRE el mapa original», con sus nombres. Hoy `ZONA()` usa `mapas/<rect>.jpg`, el recorte de TESELAS del mapa mundial (mismas u,v que el papel, pero SIN rótulos), así que la zona sube sin sus nombres. **Arreglo previsto** (no construido; va a `papel.py` o a `preparar.py`): registrar el mapa de zona de zamimg (`maps/eses/original/<id>.jpg` ×4, con sus letras) sobre el recorte de teselas del rect, con `cv2` y escala y desplazamiento buscados por correlación (score ≥ .7, como `papel.py` con la pintura del continente). Pegarlo con su máscara de zona (`mascara_zona()` de `mosaico.py`) en una copia de `<rect>_base.jpg` → `<rect>_zonas.jpg`, y usarlo como `textura` de la losa y del diorama (§3.3.2). Es lo que tenía la toma A del kit, cuya base era el mosaico de mapas de zona. Mientras no exista, los nombres se reponen con rótulos 2D (§4.2).
+- **Lo que va encima sube con ella:** banderas, modelos, rutas, anclas y puntas de flecha usan `suelo()`, que cuenta las losas levantadas (`pisa: false` = la losa no cuenta). Un pin que cae en la frontera se mete en su zona con `adentro()`. `ZONA` avisa si un punto queda fuera.
+- **Close-up de una zona (decidido el 2-dic):** el relieve del mapa (`altura` + `relieve` en una capa `mapa`) **queda PROHIBIDO como recurso**, también en una toma aparte. Era la antigua «toma aparte con el mapa de zona y su `altura`»: K3_hyjal y K4_marjal lo usaron y el chequeo las marca. Lo sustituyen los dos modos del usuario (U5): para enseñar cómo es la zona en general, el **diorama** de esa zona (§3.3, que sube desde el papel y vuelve); para su forma verdadera (ciudad, pueblo, fortaleza), el **mundo real** (§3.4). Una toma de close-up se hace sobre el mapa de zona PLANO (`relieve 0`), con losas, minis y rótulos. La toma B del kit ya no es relieve: es mundo real (`MUNDO = True`).
+- **Escalas sin corte:** continente → región → zona con zoom continuo y fundido de textura. Las flechas y rótulos se quedan quietos encima (ref. 333-336 s). Cómo se hace en un video SECUENCIA YT (`efectos.py`), de mejor a peor:
+  1. **Dentro de UNA toma** (lo normal): la cámara se acerca sobre el MISMO rect del papel. Si además cambia la textura (papel → mapa de zona o mosaico, en las mismas u,v), dos capas `mapa` fundidas con `op` (`atlas3d_capas.md` §5.1). Su límite es la nitidez: `<rect>_base.jpg` mide 4096 px de ancho, así que vale hasta una zona que ocupe ≈ 1/4 del rect. Más cerca, toma aparte.
+  2. **Entre dos tomas** (empalme): las dos cámaras encuadran lo mismo durante el fundido. La regla del kit (§8.8): `u, v` de la zona dentro del rect, y `dist` dividida por el ancho u de la zona. Sirve con cualquier `incl` si los dos mapas están planos, así que **no hace falta el cenital**: con incl > 80 más de 2 s el chequeo da ERROR, y en el kit era incl 89. Empalme a incl ≤ 80, o cenital ≤ 1,5 s. En `efectos.py` el fundido sale del solape de las tomas: la nueva empieza 0,6 s antes de que acabe la anterior (su `g0` = `g1` de la anterior − .6), con `entra=.6` en la nueva y `sale=0` en la anterior. Con dos tomas seguidas sin solape y `entra`/`sale` de .4 en las dos, en el corte se asoma lo que haya debajo (clip o fondo), porque `_env` de `secuencia_fx.py` funde cada una por su lado.
+  3. El «empalme» de 0,6 s y la «zambullida» (zoom-blur de 0,45 s) con esos nombres solo existen en `videos/_kit_atlas3d/montaje.py`, que es la demo. En SECUENCIA YT la zambullida no tiene equivalente y no hace falta.
+- **Cómo se hace el papel** (copiar `videos/wow_bandas_9dic/atlas/papel/papel.py` + `PAPEL()`/`ZONA()`/`POLZ()`/`adentro()` de su `atlas/tomas.py`; detalle en `atlas3d_flujo.md` §3):
+  1. La pintura del continente de Wowhead (`classicplus/maps/<idioma>/original/<id>.jpg`, mejor en español; -3 Reinos del Este, -6 Kalimdor solo en enus, -1 el mundo) → `reescalar.py` ×4.
+  2. `papel.py` la alinea con el lienzo del mapa mundial de Wowhead (correlación de máscaras de tierra, score ≥ .7) y arma `<rect>_papel.jpg` en el MISMO rect que el recorte de teselas, para que sirvan los mismos pines y u,v. Entre continentes funde en mar abierto. **Borra solo los rótulos del MAR; las letras del continente SE QUEDAN** (`BORRAR_LETRAS = False`). `<rect>_base.jpg` = el color del papel más el detalle fino del mapa de zonas en la tierra; sin eso, de cerca es un borrón.
+  3. Contorno de cada zona = relleno hasta las líneas de frontera de la pintura original (semilla = un pin de la zona; las letras del continente se cierran por su eje), suavizado ×4 → `zonas.json` en coordenadas del lienzo. Se revisa con `_ver.py`.
+
+### 3.3 Modo 1: DIORAMA del mapa pintado (Riverglades)
+**Cuándo:** una zona contada en general (sus valles, montañas y bosques), o una zona nueva sin terreno en el juego. En la referencia, los ríos y la costa coinciden 1:1 con el mapa pintado, el color del mapa se proyecta desde arriba, las paredes del borde son de estratos y el mar de papel **nunca sube**.
+
+**Preparar:**
+```
+python nucleo/atlas3d/preparar.py diorama <mapa_original.jpg> u0,v0,u1,v1 <carpeta/base> [--lado 1024] [--montes 1] [--agua .6] [--detalle .35]
+```
+- Deja `_rec.jpg`, `_mont.png`, `_alt.png`, `_pin.png` y `_agua.png`. Los valores entre corchetes son los del código; `--lado 2048` desde el `_4k` da una pintura más nítida.
+- **Revisar `_mont.png`:** en blanco tiene que quedar SOLO la montaña dibujada.
+- **La `caja` del comando** tiene que ser la MISMA que la de la capa `diorama`, y sobre el MISMO mapa que la capa `mapa` de la toma. Así, con relieve 0, el diorama es idéntico al mapa. Con el PAPEL de fondo (lo normal desde el 2-dic) la caja sale del contorno de la zona: receta completa en §3.3.1.
+- **Lo que ya existe es una PRUEBA TÉCNICA, no un ejemplo para copiar:** `videos/wow_bandas_9dic/atlas/diorama/prueba_hyjal.json` → `prueba_hyjal.mp4` demuestra que el diorama sube y baja. **No copiar sus tiempos ni su cámara**, porque rompe la regla. Medido el 2-dic con `chequeo.py … --todas` (las tomas «prueba*» se saltan si no): 4 ERROR (sin ★; `incl` 88 = cenital 2,5 s al principio y 2,6 s al final; 10,6 s sin nada nuevo que entre) y 2 AVISO (`desenfoque` 0 al principio y al final). Además, la caja cubre casi todo el mapa, el relieve baja en 2,0 s (la regla es 1,2-1,5) y no lleva `pinturaK`. El JSON de `atlas3d_flujo.md` §5.5 A tampoco es copiable tal cual: le faltan las claves de t = 1,2 y t = 12 que tiene la prueba. Para un diorama de verdad, la receta de §3.3.1.
+
+**La transición, con tiempos** (medida en la ref. 18-31 s). `t0` = la palabra que presenta lo nuevo («apareció»), `tV` = la palabra del contenido («valle»), `t1` = el fin de la frase del lugar. **Sube lento, baja rápido.**
+
+| Fase | Ref. (s) | Dura | Cámara | Capas |
+|---|---|---|---|---|
+| 0. Papel | 18-20 | — | Inclinada (`incl` 48-55; zona 60-70), deriva lenta | Mapa ORIGINAL con sus letras e íconos; `desenfoque` 5-8 |
+| 1. Limpieza | 20,25-20,5 | 0,3 s | Casi quieta | Rótulos 2D, losas y flechas fuera, juntos. La `insignia` cambia en `t0` (0,25 s) |
+| 2. Sube el bloque | 21-22,5 | ≈ 1,5 s, easeOut | Arranca una órbita de 25-40° que desacelera y `dist` × .7; la `incl` baja hacia 34-40 (no menos de 34: la pared tapa el valle) cuando el `relieve` pasa de .5, no antes | `relieve: [[t0, 0], [t0+.5, .35], [t0+1.5, .55], …]`; `zocalo .9` y `estratos 1.6` dan el bloque con paredes; `desenfoque` → 9; `polvo` con `area` |
+| 3. Bloque → diorama | 22,5-26 | ≈ 3 s | Sigue la órbita | `relieve` → 1 en `tV + .5`. Al pasar .55 brotan los árboles; la textura se funde con la PINTURA (`pinturaK` la separa de la subida). El agua se mueve |
+| 4. Diorama | 26-28,8 | ≈ 3 s | Empuje lentísimo (`dist` −5 a −10 %) | Rótulo de zona serif dorado flotando (2D anclado) y UN elemento del juego donde lo pide la voz (edificio, criatura, estandarte). Meterlo cuando `relieve` ya vale 1 (§8.4) |
+| 5. Vuelta | 28,8-30 | **≈ 1,2 s** | Sube a casi cenital (`incl` 68-72) y deshace el giro | `relieve: [[t1+.3, 1], [t1+1.0, 0]]`: los árboles se encogen y la pintura vuelve al mapa ORIGINAL; `desenfoque` → 5; rótulo fuera en `t1 + 1.0` |
+| 6. Papel otra vez | 30-31,6 | — | Deriva | Marcadores (I, II, III o pines) desde `t1 + .6`. Primer resaltado ≈ 0,8 s después (sublosa + tarjeta-foto + línea, como Farholde) |
+
+- **Lo que no se negocia (la gramática):** una órbita de 25-40° que desacelera, el papel plano alrededor, la vuelta rápida hacia arriba y el final en el mapa ORIGINAL. **Lo que cambia en cada diorama (U7):** el sentido del giro, su amplitud dentro de ese rango, el punto de llegada, el encuadre final y el elemento ★. Dos dioramas con la misma cámara son la misma escena aunque cambie la zona.
+- **Orden de cámara y relieve:** la `incl` se queda en 45 o más hasta que el `relieve` del diorama (o del mundo, §3.4) pasa de .5, y vuelve a 45 o más ANTES de que el relieve baje de .5. Con el mapa todavía plano, una cámara baja enseña un papel de canto: el chequeo solo deja bajar de `incl` 45 cuando ya hay 3D grande (diorama con `relieve` > .5) y avisa «cámara rasante sin 3D grande» si se baja antes durante 1 s o más.
+- **Falta en el motor:** la referencia sube el bloque semitransparente (21,1-22,5 s). El `op` del diorama solo esconde, no funde (comprobado en `capaDiorama`). Por eso `op: [[t0, .4], …]`, que propone `atlas3d_gramatica.md` §2.2, no hace nada. Hasta que exista, el arranque se suaviza con `pinturaK` más lento que el `relieve`.
+- Parámetros completos: `atlas3d_capas.md` §5.4. Recetas en JSON: `atlas3d_flujo.md` §5.5 A.
+
+#### 3.3.1 Receta: PAPEL → ZONA → DIORAMA → PAPEL en UNA toma
+**Receta SIN render de prueba (2-dic: ese día no se podía usar la GPU).** Antes de usarla en un video, renderiza `--cuadros` en t0, t0+1,5, tV+0,5, t1+0,6 y t1+1,2 y mira la hoja (§4.1). Es el paso que faltaba entre la regla (papel de fondo, zona en losa con glow, 3D solo cuando hace falta) y el diorama. Todo pasa dentro de UNA toma (escala 1 de §3.2): papel, losa y diorama comparten rect y u,v, así que no hay corte.
+
+**1. Caja y preparación** (una vez por zona; ayudantes de `videos/wow_bandas_9dic/atlas/tomas.py`):
+```python
+rect, z = "norte_kalimdor", "hyjal"
+POL = POLZ(rect, z)                                   # contorno de la zona (zonas.json) en u,v del rect
+us, vs = [p[0] for p in POL], [p[1] for p in POL]
+CAJA = [round(max(0, min(us) - .01), 4), round(max(0, min(vs) - .01), 4),
+        round(min(1, max(us) + .01), 4), round(min(1, max(vs) + .01), 4)]
+print(",".join(map(str, CAJA)))                       # Hyjal en norte_kalimdor → 0.052,0.343,0.494,1
+```
+```
+python nucleo/atlas3d/preparar.py diorama videos/<v>/mapas/<rect>.jpg <CAJA> videos/<v>/atlas/diorama/<z> --lado 2048
+```
+- La pintura sale del recorte de teselas del MISMO rect (`mapas/<rect>.jpg`, o su `_4k` si existe): es el mapa de zona, el mismo que lleva la cara de la losa. `papel.py` deja papel, teselas y `_base` en el mismo rect, así que una caja sirve para los tres.
+- Revisar `_mont.png` (arriba).
+- **Si el contorno se sale del rect** (Hyjal llega a v 1,04 en `norte_kalimdor`), la caja se recorta en 1 y el bloque sale con una pared recta en ese borde. Dos salidas: que la cámara no mire ese lado, o armar con `papel.py` un rect que contenga la zona entera.
+
+**2. La toma** (cada tiempo sobre SU palabra; `t0` = la palabra que presenta lo nuevo, `tV` = la del contenido, `t1` = el fin de la frase):
+```python
+FONDO = PAPEL(rect)["textura"]                 # la MISMA imagen que el papel de la toma: con relieve 0, diorama = papel
+G = PAPEL(rect).get("gris", 0)
+t0, tV, t1 = W("H3", "apareci"), W("H3", "valle"), E("H3")      # frase de ejemplo
+g0, g1 = t0 - 3.0, t1 + 3.0                    # g0 ≤ t0 − 2,5: la losa sube 0,8 s, se ve ≥ 0,5 s y se hunde en 1,2 s
+L = lambda t: round(t - g0, 3)                 # toma() no pasa pinturaK ni el desenfoque a tiempo local (§4.1)
+cu, cv, D = .28, .66, 62                       # centro de la parte visible; dist con la zona al 50-70 % del ancho
+s, G0 = 1, -6                                  # sentido y arranque del giro: cambian de un diorama a otro (U7)
+capas = [PAPEL(rect, gris=[[g0, G], [t0 - .6, 0], [t1 + 1.3, 0], [t1 + 2.1, G]]),   # el diorama no hereda gris: sin
+                                                                                        # gris 0 se ve la costura
+         *ZONA(rect, z, [(g0 + .5, t0 - 1.2)]),   # foco con glow; se hunde y se va (op 0) justo en t0: limpieza
+         dict(tipo="diorama", caja=CAJA, poligono=POL, textura=FONDO,
+              altura=f"{R}/atlas/diorama/{z}_alt.png", pintura=f"{R}/atlas/diorama/{z}_pin.png",
+              alto=7, zocalo=.9, estratos=1.6, arboles=dict(n=600, tam=.42, coniferas=.8),
+              relieve=[[t0, 0], [t0 + .5, .35], [t0 + 1.5, .55], [tV + .5, 1], [t1 + .3, 1], [t1 + 1.0, 0]],
+              pinturaK=[[L(t0), 0], [L(t0 + 1.5), .2], [L(tV + .5), 1], [L(t1 + .3), 1], [L(t1 + .9), 0]],
+              op=[[t0 - .45, 0], [t0 - .4, 1], [t1 + 1.1, 1], [t1 + 1.15, 0]]),
+         polvo(t0, 1.4, area=CAJA, areaPol=POL, n=90, trozos=30, tam=2.4, vel=2.0, sube=2.0, semilla=7),
+         # ★ de la fase 4: lo que pide la voz (el diorama NO es el ★); si es una capa 3D, lleva "estrella": "…"
+         # fase 6: marcadores desde t1 + .6 y el primer resaltado ≈ 0,8 s después (si no, hueco al final)
+         ]
+cam = [dict(t=g0,       u=cu, v=cv, dist=D,       incl=56, giro=G0),
+       dict(t=t0,       u=cu, v=cv, dist=D * .97, incl=54, giro=G0 + s * 2),     # deriva lenta en el papel
+       dict(t=t0 + 1.5, u=cu, v=cv, dist=D * .8,  incl=44, giro=G0 + s * 24),    # incl < 45 cuando relieve > .5
+       dict(t=tV + .5,  u=cu, v=cv, dist=D * .7,  incl=37, giro=G0 + s * 33),    # la órbita desacelera
+       dict(t=t1 + .3,  u=cu, v=cv, dist=D * .66, incl=36, giro=G0 + s * 36),    # empuje lentísimo
+       dict(t=t1 + 1.0, u=cu, v=cv, dist=D * .85, incl=68, giro=G0 + s * 14),    # vuelta rápida, deshace el giro
+       dict(t=g1,       u=cu, v=cv, dist=D,       incl=58, giro=G0 + s * 10)]
+toma("H3_valle", g0, g1, capas, cam, sol=[-40, 70, 30],
+     desenfoque=[[0, 6], [L(t0 + 1.5), 9], [L(t1 + .3), 9], [L(t1 + 1.0), 5], [L(g1), 6]],
+     estrella="«<palabra>» → <objeto o acción> → principio n.º")
+```
+- **Por qué la losa se va ANTES de t0:** si el bloque sube a través de una losa que todavía está arriba, se cruzan dos texturas (teselas en la losa, papel en el bloque). Así la secuencia es la de la referencia: foco → limpieza (0,3-1,2 s) → sube el bloque.
+- **Las cuentas que salen:** 3D grande (relieve > .5) de ≈ t0+1,25 a ≈ t1+0,65; con t1 − t0 ≈ 5 s son ≈ 4,4 s, dentro de los 14 s por tramo. La `incl` baja de 45 solo con relieve > .5 y vuelve a pasar de 45 hacia t1+0,5, con el relieve todavía en ≈ .8. La única clave donde se invierte el giro es t1+0,3 (Fritsch-Carlson frena ahí: es la meseta).
+- **Qué mirar en `--cuadros`:** que el bloque salga limpio del papel en t0+0,5 (si se nota el cambio de textura, el `pinturaK` va más lento todavía), que no haya anillo en el contorno (gris 0) y que en t1+1,2 el cuadro sea idéntico al de t0−0,5 sin la losa.
+- **Los números de cámara son de ejemplo:** cada diorama real cambia sentido, amplitud, punto de llegada y encuadre final (U7). El chequeo compara contra el video, el canal y `_kit_atlas3d/tomas`, no contra este archivo.
+
+#### 3.3.2 Variante: vuelve al MAPA DE ZONA (depende de `<rect>_zonas.jpg`)
+Cuando la historia sigue en la zona después del diorama, el bloque no baja al papel sino al mapa de zona, y la zona se queda arriba en losa con glow. Necesita `<rect>_zonas.jpg` (el papel con el mapa de zona de zamimg pegado en su contorno, §3.2), que **todavía no existe**: hasta entonces, la receta de §3.3.1.
+- Diorama y losa usan la MISMA `textura`, `<rect>_zonas.jpg`. Con relieve 0 el diorama queda idéntico a la cara de la losa, así que la losa puede desaparecer encima de él sin que se note.
+- El `_pin.png` sale de `preparar.py diorama` sobre esa misma imagen: `python nucleo/atlas3d/preparar.py diorama videos/<v>/atlas/papel/<rect>_zonas.jpg <CAJA> videos/<v>/atlas/diorama/<z>`.
+- Cuando el relieve llega a 0, un segundo tramo de `ZONA` sube la losa y el diorama se esconde debajo (`op` → 0). Al final la losa se hunde y la toma termina en el papel (U4).
+
+En tiempo local, con t0 = 4, tV = 6,5, t1 = 9 y una toma de 13 s (`ZONA(rect, z, [(.6, 2.8), (10.0, 11.6)])` con `textura` cambiada; `ZONA` añade solo el polvo de cada subida):
+```json
+{"de": 0, "a": 13, "sol": [-40, 70, 30], "desenfoque": [[0, 6], [5.5, 9], [9.3, 9], [10, 5], [13, 6]],
+ "estrella": "«<palabra>» → <objeto o acción> → principio n.º",
+ "capas": [
+  {"tipo": "mapa", "textura": "/videos/<v>/atlas/papel/<rect>_base.jpg", "segs": 64, "relieve": 0, "orla": 0.35,
+   "falda": "#0d0b08", "gris": [[0, 0.28], [2.2, 0.28], [2.9, 0], [10.8, 0], [11.6, 0.28]]},
+  {"tipo": "losa", "poligono": "<POLZ(rect, z)>", "textura": "/videos/<v>/atlas/papel/<rect>_zonas.jpg",
+   "tinteK": 0.03, "grosor": 1.2,
+   "elev": [[0.6, 0], [1.4, 2], [2.8, 2], [3.5, 0], [10, 0], [10.8, 2], [11.6, 2], [12.3, 0]],
+   "sale": [[0.5, 0], [0.95, 1], [3.3, 1], [3.9, 0], [9.9, 0], [10.35, 1], [12.1, 1], [12.7, 0]],
+   "op":   [[0.5, 0], [0.6, 1], [3.8, 1], [4.0, 0], [9.9, 0], [10, 1], [12.6, 1], [12.8, 0]]},
+  {"tipo": "diorama", "caja": "<CAJA>", "poligono": "<POLZ(rect, z)>",
+   "textura": "/videos/<v>/atlas/papel/<rect>_zonas.jpg",
+   "altura": "/videos/<v>/atlas/diorama/<z>_alt.png", "pintura": "/videos/<v>/atlas/diorama/<z>_pin.png",
+   "alto": 7, "zocalo": 0.9, "estratos": 1.6, "arboles": {"n": 600, "tam": 0.42, "coniferas": 0.8},
+   "relieve":  [[4, 0], [4.5, 0.35], [5.5, 0.55], [7, 1], [9.3, 1], [10, 0]],
+   "pinturaK": [[4, 0], [5.5, 0.2], [7, 1], [9.3, 1], [9.9, 0]],
+   "op": [[2.9, 0], [2.95, 1], [10.6, 1], [10.65, 0]]},
+  {"tipo": "polvo", "t0": 4, "dur": 1.4, "area": "<CAJA>", "areaPol": "<POLZ(rect, z)>", "n": 90, "trozos": 30,
+   "tam": 2.4, "vel": 2.0, "sube": 2.0, "semilla": 7}],
+ "camara": [
+  {"t": 0,   "u": 0.28, "v": 0.66, "dist": 62, "incl": 56, "giro": 8},
+  {"t": 4,   "u": 0.28, "v": 0.66, "dist": 60, "incl": 54, "giro": 6},
+  {"t": 5.5, "u": 0.28, "v": 0.66, "dist": 50, "incl": 44, "giro": -16},
+  {"t": 7,   "u": 0.28, "v": 0.66, "dist": 43, "incl": 37, "giro": -25},
+  {"t": 9.3, "u": 0.28, "v": 0.66, "dist": 41, "incl": 36, "giro": -28},
+  {"t": 10,  "u": 0.28, "v": 0.66, "dist": 53, "incl": 68, "giro": -6},
+  {"t": 13,  "u": 0.28, "v": 0.66, "dist": 62, "incl": 58, "giro": -2}]}
+```
+- Los `"<…>"` se sustituyen por las listas reales (el JSON lo escribe `toma()`, no se teclea a mano). Falta el ★ de la fase 4 y lo de la fase 6.
+- El diorama aparece en 2,95 debajo de la losa todavía alzada y la losa desaparece en 3,8-4,0 ya a ras (elev 0 en 3,5): ese relevo es el que hay que mirar en `--cuadros`, igual que la subida de la segunda losa en 10,0-10,8. Aquí el giro va en el otro sentido que en §3.3.1, a propósito.
+- La textura de la PAPEL (`_base.jpg` y `gris` .28) es la que usa hoy `PAPEL()`; si cambia, aquí se usa la que use `PAPEL()`.
+
+### 3.4 Modo 2: MUNDO REAL de wow.export (el zoom a Villa del Lago)
+**Cuándo:** importa la forma verdadera: una ciudad, un pueblo, una fortaleza en la costa, la entrada de una mazmorra, unas ruinas. Dura de 2 a 6 s y vuelve al papel. Nunca es el fondo de una vista general.
+
+**Cómo** (copiar SOLO el MECANISMO de la toma B de `videos/_kit_atlas3d/tomas.py`, `MUNDO = True`; preparar con `mundo_glb.py`, `atlas3d_flujo.md` §2.9). **De B no se copian los tiempos ni la cámara:** pasa 27,6 s seguidos en el mundo (el tope es 14 s por tramo), no lleva `desenfoque`, baja a `incl` 26 (el mínimo con 3D grande es 30), abre cenital y tiene un hueco de 8 s (chequeo del 2-dic: 3 ERROR y 3 AVISO, más el ★ que falta). Lo copiable es el relevo `mapa` `op` ↔ `mundo` `relieve`/`op`, el `marco` y que todo use las mismas u,v:
+- `mapa` del papel de la zona **sin `altura`**, con `op` 1 → 0 en ≈ 1,2 s, y de vuelta 0 → 1 al final.
+- `mundo` con `marco` = WorldMapArea de la zona (Crestagrana `[-1570.83, -3741.67, -8575, -10022.92]`), `relieve` .002 → 1 en ≈ 2,5 s y `op` 0 → 1. Al volver, al revés en ≈ 1,2 s.
+- Con `marco`, **las u,v del mundo son las del papel**: sirven los mismos pines, modelos y cámaras. Sin `marco` sale girado 180°.
+- **Duración y profundidad:** el mundo arriba (relieve > .5) de 2 a 6 s por lo normal y nunca más de 14 s por tramo; `desenfoque` 6-9 todo el rato (8-10 en el plano bajo).
+- **Cámara:** la `incl` baja de 45 solo cuando el `relieve` del mundo ya pasó de .5, y vuelve a 45 o más antes de que baje de .5 (igual que el diorama, §3.3). Para enseñar CÓMO es el lugar, plano bajo (`incl` 30-35; de 25 a 30 el chequeo avisa y por debajo de 25 da ERROR) con paneo leve, como la ref. 196-200 s. Para seguir a alguien, `incl` ≥ 65 (las crestas reales tapan). Con un personaje en una cima, `sobre .9`.
+- Con el mundo real sobran las casas, el fuerte, los árboles y los faroles hechos a mano.
+
+### 3.5 Interiores: el MAPA ORIGINAL del lugar (no es 3D grande)
+Una mazmorra, banda o cueva con mapa en la guía del juego se cuenta sobre ESE mapa: zamimg `maps/eses/original/<id>-<piso>.jpg` ×4 (`atlas3d_flujo.md` §2.5).
+- Va inclinado (`incl` 50-58), con `desenfoque` 8 y la ruta interna dibujada.
+- La sala sube en losa con su contorno REAL (cv2) y glow.
+- Las amenazas se ven funcionando.
+- K10 (§5) es el ejemplo del MÉTODO (mapa real + una imagen por frase), no una composición para copiar: reemplazó al corte genérico de montaña. Si el siguiente interior repite su recorrido (portal → túnel → guardias → sala, con la cámara bajando por la ruta), es la misma escena con otro mapa (U7).
+- **Otras formas de contar un interior** (cada una sale de lo que dice la voz; ninguna es plantilla):
+  1. **Piso por piso:** cada piso del mapa de la guía (`<id>-1`, `<id>-2`…) en el mismo encuadre; al pasar de piso, un fundido entre los dos mapas (`op` de dos capas `mapa`, como las escalas de §3.2) y la ruta sigue por la escalera. Para «abajo está…» o «en el último nivel…».
+  2. **La ruta del jugador con la cámara detrás:** la ruta punteada se dibuja y la cámara la sigue de cerca, más baja y con el `desenfoque` alto; las salas se iluminan al paso. Para «tienes que cruzar…» o «el camino pasa por…».
+  3. **La sala vista desde la entrada:** la cámara se queda en la puerta mirando hacia dentro y las amenazas aparecen una por una, cada una en su palabra (minis, íconos o el ataque funcionando). Para «al entrar te esperan…».
+  4. **Pisos comparados lado a lado:** dos o tres pisos en losas separadas sobre el escritorio, con la misma escala y una línea punteada que une la escalera de uno con la del otro. Para «es más grande que…» o «la versión vieja tenía…» (con la etiqueta de época).
+
+---
+
+## 4. LISTA DE CONTROL
+
+### 4.0 El VIDEO entero (antes de diseñar las tomas)
+Cada toma puede pasar el chequeo y el video seguir sin parecerse a la referencia. Esto se mira sobre el guion completo (`referencia_azeroth_mapped_out.md` §4, §5 y §7):
+- [ ] **Mesa del cartógrafo al abrir y al cerrar** (capa `escritorio`, regla 20), con una composición distinta en cada una. Al cerrar, lacre rojo en el lugar y la lista de preguntas abiertas.
+- [ ] **Etiquetas fijas (regla 9):** ÉPOCA arriba a la izquierda (punto naranja = pasado, cian = hoy; hoy existe `mg_atlas.insignia`, de un solo color) y FUENTE debajo (título · detalle); abajo a la izquierda, la procedencia del dato (lore nuevo, lore viejo, novela). La de FUENTE y la de procedencia todavía no están en `mg_atlas` (§7.4).
+- [ ] **Capítulos (regla 17):** placa abajo a la izquierda (`mg_atlas.tarjeta_capitulo`) y rosario de sellos I-X arriba a la derecha que se va llenando (`mg_atlas.capitulos`).
+- [ ] **Leyenda de colores** abajo a la derecha cuando hay 3 o más bandos en losas. **Citas** abajo al centro con su fuente (`mg_atlas.cita`; solo NPC, libros y Blizzard). **Tarjeta de archivo que crece** a pantalla completa cuando la prueba es un clip o un juego viejo.
+- [ ] **Cadencia de cada capítulo:** mapa (dónde) → prueba (clip, archivo o interfaz del juego) → mapa (consecuencia) → artefacto (el dilema) → mapa. En SECUENCIA YT la prueba es el clip real (§R48).
+- [ ] **3-4 artefactos de dilema** (balanza, tablón con fichas, lista que se marca, letras resaltadas), ninguno repetido del video anterior del canal (regla 13). Si son código nuevo, cuentan para las ≥ 3 animaciones nuevas de §R48.
+- [ ] **Cuotas por minuto de toma Atlas** (la referencia mete unas 40 losas, 25 tarjetas-foto y 15 rutas en ≈ 14 min de mapa): ~3 losas, ~2 tarjetas-foto, ~1 ruta y ≥ 1 ★. En el video entero, ≈ 1 artefacto propio por minuto (22 técnicas que salen una sola vez en 23 min).
+- [ ] **REQUISITO 2D:** el plan de la capa 2D (rótulos anclados «nombre + dato», tarjetas-foto con línea punteada, medallones con cara, íconos) está escrito toma por toma ANTES de renderizar. Sin capa 2D la toma Atlas es un mapa mudo, y hoy en `wow_bandas_9dic` no está integrada (§7.4).
+- [ ] **Revisión con lentes:** con `efectos.py` listo, el skill `revisar-antes-de-render` (tiene una lente de tomas 3D).
+
+### 4.1 Antes de renderizar (cada toma)
+- [ ] **Material mirado:** cada mapa bajado se miró a ≤ 640 px (los 4K, reducidos o recortados) y tiene su línea en `mapas/_fuentes.txt`. El dato del mapa (dónde está cada cosa) se comprobó en el mapa del juego antes de grabar la voz.
+- [ ] **§ «Formas 3D»** del `ESTADO.md` lleno, una fila por toma, y comparado con las tomas del video y con TODOS los videos anteriores del canal que usaron el kit (U7). Si ninguno lo usó, se escribe «sin previos con el kit». Plantilla, con filas de ejemplo de lo que ya existe:
+  ```
+  ## Formas 3D
+  | toma | modo | escenario | encuadre / cámara | ★ |
+  |---|---|---|---|---|
+  | K10_guarida | interior (mapa de la guía) | Guarida de Onyxia, zamimg 2159-1 ×4, plano | portal → túnel → guardas → sala; incl 50-58, dist 34-46, giro −14 → 12 → −10 | sombra de la dragona cruzando la sala |
+  | A_intro (kit) | escritorio + papel + losas | mosaico de mapas de zona sobre la mesa, Elwynn y Crestagrana en losa | empuje de dist 150 a 20 hacia el este (u .52 → .75), de incl 30 a cenital 89 (ya no vale: §0) | sin ★ (el escritorio es del kit) |
+  | B_crestagrana (kit) | mundo real | Crestagrana de wow.export con `marco` | de cenital a plano bajo (incl 26) en Villa del Lago, recorrido por 4 puntos subiendo y bajando, vuelta a cenital (ya no vale: §3.4) | sin ★ |
+  ```
+  La columna «encuadre / cámara» es la que se compara: sentido y amplitud del giro, punto de llegada y encuadre final (tabla de U7).
+- [ ] **Generar:** `PYTHONUTF8=1 python videos/<v>/atlas/tomas.py`, sin `AVISO` de `ZONA` (puntos fuera de su losa).
+- [ ] **`toma()` pasa a tiempo local TODO:** `t0`, `t1`, `t`, `abre`, `camina`, `crecer`, las claves de `relieve`, `elev`, `sale`, `op`, `gris`, `oscuro`, `tinteK`, `sat`, `focoK`, `brilloK`, `pinturaK`, `quema`, `dy`, `zoom`, `intensidad`, `papel`, `vineta`, `faroles_k`, y el `desenfoque` y la `noche` de la escena (`atlas3d_capas.md` §8). El `toma()` de `wow_bandas_9dic` todavía no pasa `abre`, `sat`, `focoK`, `brilloK`, `pinturaK`, `quema`, `papel`, `vineta`, `faroles_k` ni el `desenfoque` de la escena: completarlo al copiarlo.
+- [ ] **Chequeo automático** (solo lee los JSON y `atlas.js`; no usa GPU):
+  ```
+  python nucleo/atlas3d/chequeo.py videos/<v>/atlas/tomas --canal <alias>
+  ```
+  `--canal` suma como previos las `atlas/tomas` de todos los videos del canal (línea `- canal: <alias>` de su `ESTADO.md`) y `videos/_kit_atlas3d/tomas`. `--previos <carpeta>` añade otras a mano.
+  **0 ERROR** (código de salida 0). Desde el 2-dic también son ERROR: más de 3 losas arriba a la vez, huecos de más de 6 s y la toma sin ★ declarado (`toma(…, estrella="«palabra» → objeto o acción → principio n.º")`, y `"estrella"` también en la capa si el ★ es 3D). Lo que la capa 2D mete encima solo cuenta para los huecos si está en `atlas/tomas/_eventos2d.json`. Cada AVISO se lee y se arregla o se justifica. Revisa: profundidad de campo, ángulo de cámara, huecos de más de 4 s, presupuesto de 3D grande, `corte` y formas repetidas, archivos que no existen, parámetros que la capa no lee (typos), losas sin glow o más de 3 arriba, tomas sin ★ propio, tiempos fuera de la toma, claves de cámara incompletas y mapa original tapado. Con un `.json` suelto revisa solo esa toma.
+- [ ] **Cuadros de prueba en las palabras clave**, no a intervalos ciegos (local = global − g0):
+  `python nucleo/atlas3d/render.py <toma.json> <carpeta> --cuadros <t…>` deja un JPEG de 1920x1080 por tiempo. **Esos no se abren:** se arma con ellos la hoja de 2 columnas de 320x180 (≤ 640 px de ancho; código en `atlas3d_flujo.md` §8, punto 2) y se MIRA la hoja.
+- [ ] **Plan 2D de la toma:** al menos un rótulo anclado «nombre + dato» por toma, y una tarjeta-foto con línea punteada por cada lugar que se resalta. Se comprueba en `FAB_FX_FINAL=1 python fab.py <v> fx hoja`, con la capa 2D encima.
+- [ ] **Prueba del vacío** en vistas generales y cerca de los bordes: copia de la toma con `fondo` y `falda` magenta, guardada DENTRO del proyecto. Un cuadro con más de 0,3 % de píxeles magenta enseña el vacío.
+- [ ] **Un render a la vez:** comprobar que no corre otro render, ni Whisper, ni Chatterbox, ni `reescalar.py`. Nunca matar procesos de otra sesión. Al terminar, `python fab.py avisar "…"`, sin vigilar el render.
+
+### 4.2 Después del render (hoja de cuadros a ≤ 640 px)
+- [ ] **Glow:** solo la zona de la que habla la voz está arriba (≤ 3), con su halo; las demás, hundidas y sin línea negra de bisel.
+- [ ] **Letras del papel:** se ven las letras gigantes y la textura del mapa original. Ninguna zona coloreada a mano; nada teñido. La zona levantada conserva sus nombres originales: hoy, mientras la losa use teselas sin rótulos, se reponen con rótulos 2D anclados (§3.2).
+- [ ] **Caras:** cada medallón o tarjeta de personaje enseña la cara.
+- [ ] **Íconos:** cada lugar nombrado tiene su marcador, dentro de su losa y en su sitio real.
+- [ ] **Modelos:** con su textura (nada transparente ni morado), del color correcto (el dragón negro no sale rojo), de frente o hacia donde avanzan, con la armadura puesta, y los dragones en `Fly`.
+- [ ] **Terreno:** casas no enterradas, ciudades no derretidas, sin grumos; flechas con arco limpio que no cruzan la cámara.
+- [ ] **Cámara:** nunca se ve el vacío café ni el cielo tras el borde; no tiembla; el foco del `desenfoque` cae en lo que importa.
+- [ ] **Tiempos:** cada efecto cae en SU palabra y ningún evento queda fuera de la toma.
+- [ ] **Nada repetido:** la forma de la toma no repite otra del video ni de ningún video anterior del canal (U7), y tiene su ★.
+- [ ] **Vuelta:** la toma termina en el mapa 2D ORIGINAL.
+- [ ] Al rehacer una toma, hoja **antes|después** en `render/_revision_<fecha>/<toma>_antes_despues.jpg`.
+
+### 4.3 Ya dentro del video
+- `python fab.py <v> fx --seco` (cada FX con su segundo) · `FAB_FX_FINAL=1 python fab.py <v> fx hoja` (cada animación en su cuadro final, R04-8) · `python videos/<v>/_promesas.py` · `python fab.py <v> chequeo`.
+- **Ojo:** el chequeo de narración (`nucleo/chequeo_yt.py`, `clase()`) no ve lo que enseñan las tomas `video`. Lo dicho durante una toma 3D sale como «falta» aunque se vea: revisarlo con `_promesas.py` y a mano.
+- En el MASTER, cada cita que la voz manda escuchar se oye (R04-10). Antes del render del MASTER está el skill `revisar-antes-de-render`, que tiene una lente de tomas 3D.
+
+---
+
+## 5. EJEMPLO DEL MÉTODO: `K10_guarida` (`videos/wow_bandas_9dic/atlas/tomas.py`, al final)
+
+**Qué se copia y qué no.** Se copia el MÉTODO: el mapa real del lugar como base, una imagen por frase sobre su palabra, cada amenaza funcionando y el ★ sacado del guion. **No se copia la composición** (portal → túnel → guardas → sala con la cámara siguiendo la ruta, la sala en losa roja, la sombra que cruza): repetirla en otro interior es reciclar la forma (U7; otras formas en §3.5). Y todavía tiene fallas abiertas (al final de esta sección): `abre` en segundos globales, un hueco largo, sin ★ declarado y la capa 2D sin integrar.
+
+**Antes:** la Guarida de Onyxia salía con el corte lateral genérico de montaña, el mismo de otras 5 tomas. El usuario lo rechazó (U7).
+**Ahora:** la base es SU mapa, el de la Guía de mazmorras (zamimg `2159-1` ×4), inclinado, con el título «GUARIDA» pintado a la vista. Cada frase recibe su imagen. Dura 20,4 s (global 22:10,3-22:30,7). **No usa nada de 3D grande y lo cuenta todo.**
+
+| Local (s) | La voz | Lo que se ve | Código (resumido) | Por qué |
+|---|---|---|---|---|
+| 0-1,5 | «Ya con el **amuleto**, la guarida.» | El mapa original de la mazmorra; en el portal se enciende un sello de runas rojo que gira | `mapa` `2159-1_4k.jpg`, `relieve 0`, `gris .05` · `sello` en `PORTAL`, `t0=tAm-.2`, `dur 1`, `gira 6`, `haz 7`, `#ff5a2a` | El amuleto es la llave: el ★ es el acceso que se abre. La forma sale de su fuente, no de una plantilla |
+| 3,5-8 | «En el túnel de entrada hay **huevos** que se abren si te acercas» | Una ruta punteada baja por el túnel REAL del mapa; las nidadas se abren a su paso y salen 3 crías volando | `ruta` `TUNEL` (13 puntos sobre el pasillo dibujado), `t0=tHu-.6` · `huevos` `NIDOS`, `abre=tHu+.9`, `cada .35` · `crias(tHu+1.1+i*.7, …)` | El verbo le pasa al mapa: la ruta ES el que se acerca (principio 2) |
+| 7,7-11,8 | «y antes de Onyxia, cuatro **guardas** onyxianos con nova de fuego» | Cuatro novas en el pasillo de la sala, escalonadas 0,3 s, que se repiten cada 1,5 s | `nova` ×4 en `GUARDAS`, `t0=tGu+.1+i*.3`, `t1=tOn+.6`, `cada 1.5`, `radio 3.4` | Lo nombrado se ve FUNCIONANDO (U9), no escrito |
+| 10,9-12 | «Y Onyxia tiene **tres** fases.» | La sala sube con su contorno real, la textura del mismo mapa, glow rojo y polvo; el resto del mapa se apaga un poco; la sombra de la dragona cruza la sala por encima | `losa` `SALA_POL` (cv2, 28 vértices), `textura 2159-1_4k`, `tinteK .03`, `elev 0→1.6`, `sale 0→1`, `brillo #ff4a2a`, `brilloAncho 2.6` · `polvo` en `SALA_POL` · `mapa.gris .05→.22` · `modelo` dragón `soloSombra`, `camina` | Resaltar = levantar con glow (U3). No hay modelo de Onyxia en `wx/`: su sombra cuenta su presencia sin enseñar un modelo equivocado (★) |
+| 12-17,7 | «En la primera, del cien al sesenta y cinco por ciento de vida, pelea en el suelo.» | **Nada nuevo: hueco de 5,9 s** (con el chequeo de la noche del 2-dic, 6,5 s de 11,2 a 17,7 = ERROR) | — | **Falta un ★.** Propuesta: barra de vida de Onyxia anclada a `sala` que baja de 100 a 65 % en «sesenta y cinco», o su medallón con la cara en «Onyxia» |
+| 17,7-20,4 | «Su **aliento** de llamas quema todo lo que tenga enfrente» | El aliento barre la sala desde donde está ella | `aliento` `de=ONY`, `a=[.675, .52]`, `t0=tAl-.1`, `dur 2.6`, `barrido 28`, `ancho 26` | El ataque se ve funcionando, sobre su palabra |
+
+```python
+MAZ = f"{R}/mapas/mazmorras"
+g0, g1 = F("o_fases_0") - .2, W("o_fases_2", "barrido") - .5          # ventana amarrada a la voz
+tAm = W("o_fases_0", "amuleto") if any(...) else g0 + .6               # palabra que quizá no está (Whisper)
+tHu, tGu, tOn, tAl = W("o_fases_0", "huevos"), W("o_fases_0", "guardas"), W("o_fases_1", "tres"), W("o_fases_2", "aliento")
+SALA_POL = [[.6758, .2025], ...]                                       # contorno REAL de la sala (cv2), no ELIPSE()
+capas = [dict(tipo="mapa", textura=f"{MAZ}/2159-1_4k.jpg", segs=64, relieve=0, orla=.3, gris=[[g0, .05], [tOn, .22]]),
+         dict(tipo="sello", u=PORTAL[0], v=PORTAL[1], radio=2.6, color="#ff5a2a", t0=tAm - .2, dur=1.0, gira=6, haz=7),
+         dict(tipo="ruta", ruta=TUNEL, t0=tHu - .6, dur=tGu - tHu + .8, color="#ffe1a0", ...),
+         dict(tipo="huevos", puntos=NIDOS, tam=.75, abre=tHu + .9, cada=.35, semilla=4)]   # ¡`abre` no pasa a local!
+# + una cría por cada 2 nidos (crias(), escalonadas .7 s) y una "nova" por guarda (t0 escalonado .3 s, cada=1.5)
+capas += [dict(tipo="losa", poligono=SALA_POL, textura=f"{MAZ}/2159-1_4k.jpg", tinteK=.03, grosor=1.0,
+               elev=[[tOn - .2, 0], [tOn + .7, 1.6]], sale=[[tOn - .3, 0], [tOn + .2, 1]], brillo="#ff4a2a", brilloAncho=2.6),
+          polvo(tOn - .2, .9, poligono=SALA_POL, ...),
+          dict(tipo="modelo", gltf=DRAGON, ..., soloSombra=True, camina=[...]),
+          dict(tipo="aliento", de=ONY, a=[.675, .52], t0=tAl - .1, dur=2.6, barrido=28, ancho=26, dy=1.8)]
+cam = [...]   # 7 claves: portal → túnel → guardas → sala; incl 50-58, dist 34-46, giro -14 → 12 → -10
+toma("K10_guarida", g0, g1, capas, cam, sol=[-40, 70, 30], desenfoque=8, focoRango=.2,
+     anclas=dict(portal=[*PORTAL, 2.0], tunel=[.44, .46, 1.0], guardas=[.676, .68, 1.0], sala=[*SALA, 3.0]))
+```
+
+**Cámara:** 7 claves, una por idea de la voz, que siguen el recorrido del jugador (portal → túnel → guardas → sala). `incl` 50-58 (32-40° desde la vertical), `desenfoque 8` y `focoRango .2`. **No es una deriva sin paradas:** la curva (Fritsch-Carlson) frena a 0 cada canal en la clave donde se invierte o se repite, y aquí hay varias: el `giro` y la `v` se invierten en 7,74; la `incl` en 6,28 y 11,17; la `dist` se repite de 0 a 4,08 y se invierte en 6,28, 7,74 y 11,17; la `u` se repite al final (17,79 → 20,37). Esas paradas caen en ideas nuevas de la voz (guardas, Onyxia), así que funcionan como pausas para leer. Para una deriva continua de verdad, cada canal tiene que ser monótono (siempre sube o siempre baja) entre la primera y la última clave. Las 4 anclas quedan listas para la capa 2D: «GUARDAS ONYXIANOS / nova de fuego» y el medallón de Onyxia (patrón en `atlas3d_flujo.md` §7.2; todavía sin integrar).
+
+**Lo que todavía falla (chequeo del 2-dic; comprobado otra vez esa noche: 3 ERROR):**
+1. **ERROR:** `huevos.abre = 1335.33` se quedó en segundos globales en una toma de 20,4 s: **los huevos nunca se abren.** Arreglo: que `toma()` pase `abre` (y los demás campos de §4.1) a local, y volver a renderizar.
+2. **AVISO**, y ERROR con el chequeo de la noche del 2-dic: el hueco de 11,2 a 17,7 s, que se llena con el ★ propuesto en la tabla.
+3. **ERROR (nuevo):** la toma no declara su ★ (`estrella=` en `toma()`, §4.1). El ★ de hoy (la sombra de la dragona) se escribiría, por ejemplo: «Onyxia» → su sombra cruza la sala sin enseñar un modelo equivocado → principio 1.
+4. **La capa 2D no está integrada:** las 4 anclas están listas pero no hay rótulo «GUARDAS ONYXIANOS / nova de fuego» ni medallón encima (§7.4).
+5. Los cuadros de prueba de `render/_K10/` (21:34) son de la versión anterior, con elipse: alrededor de la sala se nota la línea negra del bisel de la losa hundida. De ahí salen dos lecciones: el contorno real con cv2 y la losa que se oculta sola con `sale` ≈ 0 (§8.5).
+
+---
+
+## 6. PROHIBIDO
+
+| Prohibido | Por qué | En su lugar |
+|---|---|---|
+| **Corte lateral genérico** (capa `corte` como plantilla; `corte_hyjal()`, `corte_rn()`, `orcos()`, `crias_corte()`) | U7: «hablas de Illidan dentro de una montaña y no era así» | El mapa original del lugar (§3.5) o su forma real. Un `corte` solo si el lugar es así DE VERDAD, una vez por video y con `"motivo"` en la capa |
+| **Borrar o tapar las letras del mapa**; teñirlo, ponerle sepia u holograma; `gris`/`oscuro` > .5 | U2 y §R44 | El papel original con sus letras; resaltar con losa y glow |
+| **3D todo el tiempo**, o usarlo para UBICAR | U1 | Papel + losa; 3D grande ≈ 5 %, de 2 a 14 s, siempre de vuelta al 2D |
+| **Vista general con todas las zonas en relieve o cada una de su color**; subir el mapa entero en relieve en una vista general (K3 y K4) | U2: «se ve feo» | `PAPEL()` plano + solo la zona nombrada en `ZONA()` |
+| **Relieve del mapa entero en un primer plano de zona** (`altura` + `relieve` ≥ 3 en la capa `mapa`, aunque la cámara esté cerca; decidido el 2-dic) | U5: el 3D sale de la zona, no del mapa entero; el chequeo lo cuenta como 3D grande | Diorama de la zona (§3.3, receta §3.3.1) o mundo real (§3.4) |
+| **Plantillas repetidas:** la misma caja de diorama con el mismo encuadre, el mismo escritorio, la misma secuencia de cámara, el mismo contorno en varias tomas | U7 | Una forma por toma, registrada en «Formas 3D» y comprobada con `chequeo.py --canal <alias>` |
+| **Mapas inventados** (elipses, rectángulos, contornos a ojo) cuando existe el original | U7, U8 | Mapa del juego + contorno con `zonas.json`, `preparar.py zona` o cv2 |
+| **Losas con tinte fuerte** (`tinteK` por defecto = .5 lava el mapa) | v2: no se veía el mapa | `tinteK .03`; el color de facción (.3-.5 con `tinte`) solo para territorios |
+| **Fantasma, silueta o brillo en personajes** | U10 | El modelo con su textura |
+| **Tarjeta de personaje sin cara** | U8 | Retrato recortado desde arriba |
+| **Corte seco entre escalas de mapa** o del 3D al papel | U4 | Dentro de una toma, dos capas `mapa` con `op`; entre tomas, empalme con solape de 0,6 s en `efectos.py` (`entra=.6` / `sale=0`, §3.2) y la cámara en movimiento; del 3D, aplanado |
+| **Regiones teñidas vistas de cerca**; `opMax` > .2 | De cerca son una sábana de color | `opMax` ≤ .2 y apagarlas antes de acercarse |
+| **Más de 3 losas arriba**; losa que sube sin glow (`brillo: false`) | U3 | Hundir la anterior al pasar a otra |
+| Rutas `C:\…` en el JSON; `Math.random` o relojes en una capa; varios renders a la vez; matar procesos de otra sesión | El motor es determinista y lo sirve `servidor.py` | URL `/videos/...`; `rnd(semilla)`; un render a la vez |
+
+---
+
+## 7. MAPA DE DOCUMENTOS Y PIEZAS DEL KIT
+
+### 7.1 Qué abrir y para qué
+| Documento | Ábrelo cuando… |
+|---|---|
+| **`docs/estilo_atlas3d.md`** (este) | Siempre, primero: reglas, método, modos, lista de control, ejemplo, prohibido y lecciones |
+| `docs/atlas3d_gramatica.md` | Vas a dirigir una frase: receta por tipo de frase con variaciones (§1), la transición medida (§2), cámara (§3), ritmo (§4), acabado y paleta (§5), catálogo de ★ y método (§6), antipatrones (§7), piezas que faltan (§8) |
+| `docs/atlas3d_capas.md` | Vas a escribir capas: cada uno de los 23 tipos con sus parámetros y valores por defecto comprobados contra `atlas.js`, `claves()`/`P()`/`suelo()`, cámara, qué capa para qué frase (§6), recetas de los dos modos (§7), tiempos locales (§8), cómo programar una capa nueva (§9) |
+| `docs/atlas3d_flujo.md` | Vas a producir: material original (mapas, mazmorras, wow.export, mundo real), `papel.py`, `preparar.py`, `tomas.py` y sus helpers, contorno con cv2, `render.py`, integración en `efectos.py` (FX `video`, capa 2D anclada, tarjeta-foto), revisión, trampas y la propuesta de helpers para el kit (§10) |
+| `docs/referencia_azeroth_mapped_out.md` | Quieres ver cómo lo hace la referencia: tabla escena por escena (0-1380 s), la transición cuadro a cuadro, cuándo usa 3D, sus 41 técnicas y sus 20 reglas de dirección |
+| `nucleo/atlas3d/chequeo.py` | Antes de cada render (§4.1). Los umbrales son constantes al principio del archivo |
+| RGC §R51 · §R44 · §R34 · §R48 | Las reglas globales de las que salen U6-U9 |
+| `.claude/workflows/disenar-tomas-3d.js` (skill `disenar-tomas-3d`) | Dirigir varias tomas a la vez con director, revisor y crítico |
+
+### 7.2 Archivos del kit
 | Pieza | Qué es |
 |---|---|
 | `nucleo/atlas3d/atlas.js` + `atlas.html` | Motor three.js r160. `?escena=<json>` → `window.cuadro(t)` dibuja el instante t (determinista) y `window.anclas()` da `{id: [x, y, visible]}` en píxeles |
-| `nucleo/atlas3d/render.py` | Edge sin ventana (Playwright, ANGLE d3d11), ~15 cuadros/s a 1080p. `<toma.json> <salida.mp4>` → video + `.anclas.json` · `--cuadros t…` JPEG sueltos · `--png` (con `--cuadros`: PNG con alfa) · `--url` para verla en vivo |
-| `nucleo/atlas3d/servidor.py` | Sirve `C:\FabricaAnimaciones` al navegador (rutas `/videos/...`, `/nucleo/...`) |
-| `nucleo/atlas3d/preparar.py` | `alturas <mapa> <salida>` (relieve desde el color del mapa) · `zona <mapa> u,v [--umbral --eps]` → polígono de la zona (relleno hasta las líneas oscuras de frontera) · `foco` |
-| `nucleo/atlas3d/reescalar.py` | Real-ESRGAN x4plus por mosaicos 256 en GPU (RRDBNet escrita ahí: basicsr no importa), mezcla 80/20 con Lanczos. Pesos en `E:\FabricaAnimaciones\modelos_ia\realesrgan\` |
-| `nucleo/atlas3d/mosaico.py` | MOSAICO de mapas de zona en su sitio real (UiMapAssignment de wago.tools): `<config.json>` → `mosaico.jpg` + `.json` con `rect_uv` de cada zona y `poligonos` (contorno GrabCut donde la zona manda) para las losas. Así al acercarse se ve el mapa de LA zona, no la pintura del continente |
-| `nucleo/atlas3d/adelgazar.py` | `<in.glb> <out.glb> [anims…]`: deja ~20 animaciones de un personaje de wow.export (100 MB → 18-22 MB); sin esto el navegador se queda sin memoria |
-| `nucleo/mg_atlas.py` | Capa 2D en PIL, todo `f(img, t, …)` |
-| `nucleo/atlas3d/mundo_glb.py` | MAPA REAL del juego: Blender sin ventana + complemento de wow.export arman las casillas OBJ de la pestaña Maps (terreno horneado + WMO + M2 + agua) en UN GLB con texturas WEBP. `blender -b -P nucleo/atlas3d/mundo_glb.py -- <maps/azeroth> <salida.glb> 35_48 36_48 …` (12 casillas de Crestagrana ≈ 115 MB; ~11 min). Quita los grupos INTERIORES de cada WMO y sus doodads (`--con-interiores` los deja); el modo de mezcla del juego viaja en el nombre del material (`_B<n>`). `-- --doodads <carpeta> <m1.obj> …` = un GLB por modelo suelto (utilería del escritorio: `videos/_kit_atlas3d/wx/utileria/`) |
+| `nucleo/atlas3d/render.py` | Edge sin ventana (Playwright, ANGLE d3d11), 15-23 cuadros/s a 1080p. El tamaño sale de `ancho`/`alto` de la toma (1920x1080 si no están). Usos:<br>`<toma.json> <salida.mp4> [--fps 30]` → mp4 (H.264 CRF 15) + `<salida>.anclas.json`<br>`<toma.json> <carpeta> --cuadros t1 t2 …` → `a3d_<toma>_<t:05.2f>.jpg` de 1920x1080, uno por tiempo (para la hoja de §4.1, no para abrirlos)<br>`… --cuadros t1 t2 … --png` → los mismos en PNG con alfa<br>`<toma.json> <salida.mp4> --png` (sin `--cuadros`) → `<base>_color.mp4` + `<base>_alfa.mp4` (CRF 14) + `<base>.anclas.json`, para componer encima de otra cosa<br>`<toma.json> --url` (sin carpeta) → imprime la dirección para verla en vivo y espera Enter: necesita una terminal interactiva |
+| `nucleo/atlas3d/chequeo.py` | Chequeo de calidad de los JSON antes del render (§4.1) |
+| `nucleo/atlas3d/servidor.py` | Sirve `C:\FabricaAnimaciones` al navegador (`/videos/...`, `/nucleo/...`) y hace de puente a wow.zamimg.com en `/zam/...` |
+| `nucleo/atlas3d/preparar.py` | `alturas` (relieve desde el color) · `zona <mapa> u,v` (polígono hasta las líneas de frontera) · `diorama` (§3.3) · `foco` (máscara; usarla poco) |
+| `nucleo/atlas3d/reescalar.py` | Real-ESRGAN x4plus por mosaicos de 256 en GPU (la red RRDBNet está escrita ahí porque basicsr no importa), mezcla 80/20 con Lanczos. Pesos en `E:\FabricaAnimaciones\modelos_ia\realesrgan\` |
+| `nucleo/atlas3d/mosaico.py` | Mosaico de mapas de zona en su sitio real (UiMapAssignment de wago.tools): `<config.json>` → `mosaico.jpg` + `.json` con `rect_uv` y `poligonos` (GrabCut). Al acercarse se ve el mapa de LA zona |
+| `nucleo/atlas3d/adelgazar.py` | `<in.glb> <out.glb> [anims…]`: deja ~20 animaciones (100 MB → 5-22 MB). Sin esto el navegador se queda sin memoria |
+| `nucleo/atlas3d/mundo_glb.py` | Mundo REAL: Blender sin ventana + el complemento de wow.export arman las casillas OBJ (terreno + WMO + M2 + agua) en UN GLB. `"C:/Program Files/Blender Foundation/Blender 4.2/blender.exe" -b -P nucleo/atlas3d/mundo_glb.py -- <carpeta maps/azeroth> <salida.glb> 35_48 36_48 … [--con-interiores]` (12 casillas de Crestagrana ≈ 115 MB, ~11 min). El complemento de wow.export se carga de la ruta fija `E:\Herramientas\wow.exportddon` (E: conectado). Quita interiores de WMO (`--con-interiores` los deja). Utilería suelta: `… -P nucleo/atlas3d/mundo_glb.py -- --doodads <carpeta_salida> <modelo1.obj> …` (`--doodads` va justo después de `--`; un GLB por modelo) |
+| `nucleo/mg_atlas.py` | Capa 2D en PIL, todo `f(img, t, …)` (§7.4) |
 
-## Escena (JSON de una toma)
-Claves de la escena: `de`, `a` (segundos), `sol`, `noche`, `camara` (lista de claves `{t, u, v, dist, incl, giro[, y, fov]}`; sin `y` mira al terreno promediado), `anclas`, `capas`, `ancho`, `alto`.
-- **Cámara suave (2-dic v2):** las claves se unen con una curva monótona por parámetro (Fritsch-Carlson): pasa por cada clave SIN frenar y sin pasarse; solo frena al principio y al final de la toma. `"curva": false` vuelve al modo viejo (frena en cada clave).
-- Coordenadas `u`, `v` = fracción del mapa (0,0 arriba a la izquierda).
-- Cualquier valor animable acepta `[[t, v], …]`.
+### 7.3 Escena: los tipos de capa (detalle completo en `atlas3d_capas.md` §3-§5)
+Claves de la escena: `de`, `a`, `sol`, `noche`, `luz`, `fondo`, `desenfoque` (claves; px a 1080p), `focoRango`, `curva`, `camara` (claves `{t, u, v, dist, incl, giro[, y, fov, sobre, lineal]}`; `lineal: true` en una clave hace recto el tramo que llega a ella, y solo funciona con `"curva": false` o con 1-2 claves, porque con más claves manda la curva de Fritsch-Carlson, §8.2), `anclas`, `anclasXYZ`, `capas`, `ancho`, `alto`. `u, v` = fracción del mapa (0, 0 arriba a la izquierda); el mapa mide 100 unidades de ancho; cualquier valor animable acepta `[[t, v], …]`.
 
-Capas (`tipo`):
-- `mapa`: `textura`, `altura`, `relieve`, `gris`, `segs`. Opciones del 2-dic (revisión de wow_bandas_9dic): `suavizar` (px de desenfoque del PNG de altura antes de leerlo: quita grumos y burbujas; 3-6 según el mapa), `aplanar` [[u, v, radio(unidades)[, h]]] (explanadas bajo ciudades y asentamientos), `orla` (fracción, p. ej. .35: el terreno sigue más allá del borde con el mapa en espejo, desaturado y oscurecido, y baja hacia afuera → la cámara nunca ve el vacío), `falda` (color del faldón).
-- `losa`: polígono (de `mosaico.py` o `preparar.py zona`) + `elev`, `sale`, `op`, `gris`; la cara usa la textura del `mapa` → con `tinteK: .03` se ve el MAPA ORIGINAL de la zona (el tinte fuerte de la v1 la tapaba). `textura` propia (mismas u,v que el mapa base) = el mapa de zona sobre el papel del continente (REGLA de arriba). Desde el 2-dic una losa levantada es SUELO: lo que está encima sube con ella (`pisa: false` = no cuenta).
-- `polvo`: bocanadas + terrones cuando algo sale de la tierra: `poligono` (borde de una losa), `area` [u0,v0,u1,v1] (relieve que crece) o `u, v, radio` (anillo: alguien que aterriza o brota); `n`, `trozos` (0 en anillos chicos: los terrones grandes tapan la cámara), `tam`, `vel`, `sube`, `vida`, `color`, `colorTierra`.
-- `flecha`: cinta 3D gruesa con punta que se dibuja en arco (`de`, `a`, `t0`, `dur`, `ancho`, `dy`, `arco`, `curva`, `color`, `borde`, `brillo`, `op`). v2 (2-dic, acabado premium, todo opcional): `oro` (filete, #f2c862), `grosor` (canto, .2·ancho), `largoPunta` (2·ancho, punta de lanza heráldica), `cola` (desvanecido), `destello` (false = sin brillo que recorre), `cada` (s entre destellos, 3.2), `sombra` (false = sin sombra proyectada). Arco limpio (2-dic, por defecto): la altura es la recta entre el suelo de los dos extremos + `dy` + un arco que libra el relieve con `holgura` (.6); ya no copia cada bache. `sigue: true` = pegada al suelo como antes.
-- `arboles`, `luces` (faroles por un camino), `ruta` (`t0`, `dur`, `dy`), `niebla`.
-- `modelo`:
-  - `gltf`, `u/v` o `xyz` + `suelo`, `alto`, `anim`, `giro`, `t0`;
-  - `entra="sube"`, `camina` (por la ruta; el modelo mira hacia donde avanza porque los de wow.export miran a +X → `frente` = −90 por defecto), `vuela [amp, vel]` + `fase`;
-  - `aro`, `mancha: false`, `t1` (para cambiar de animación: dos capas del mismo modelo con `t0`/`t1`), `vel`;
-  - edificios (WMO): `ancho` = lado mayor de la planta, centrado en su planta; `entra="crece"` (rebote, `durEntra`); `hunde`; `tono` (color para el WMO que sale sin texturas, p. ej. big_keep);
-  - `adjuntos` (personajes de wow.export: hombreras/arma/escudo/casco salen SIN piel en el origen y se quedaban tirados a los pies → se cuelgan solos de su hueso): `false` = esconderlos, `'tal cual'` = no tocarlos, `{hombroL: [x,y,z], hombroR, mano, manoI, cabeza}` = punto propio en el reposo;
-  - `brillo`, `fantasma`, `silueta` existen pero **no se usan con personajes** (el usuario: «se ven transparentes / morados / con filtro amarillo»).
-- `mundo` (2-dic v4): el mundo REAL del GLB de `mundo_glb.py`. `gltf`, `marco` [x0, x1, z0, z1] = el rectángulo del mapa de papel de la zona en coordenadas del juego (WorldMapArea: Crestagrana `[-1570.83, -3741.67, -8575, -10022.92]` → [Y izq, Y der, X arriba, X abajo]), así u,v del mundo y del papel COINCIDEN y sirven los mismos modelos y cámaras; `relieve` (claves 0-1: crece desde plano, para el paso papel → mundo), `op`, `exag`. La altura del suelo sale de los vértices del terreno (rejilla 512); carga en ~7 s. El papel (`mapa` sin `altura`, con `op`) se desvanece encima mientras el mundo crece.
-- Cámara `sobre`: mira a esa altura sobre el suelo EXACTO del punto (un personaje en una cima: el promedio de `sueloSuave` lo deja bajo y la cima tapa la toma).
-- `region`: zona teñida pegada al relieve, `opMax`, `elev`.
-- `bandera`: `emblema` montana/leon/ojo, `color`.
-- `escritorio` (v2, 2-dic): mesa de madera con normal/rugosidad, `utileria` = lista de `{gltf | tipo: libro|vela|tintero|pluma|copa|botella, u, v, giro, alto | escala, respaldo, sombra}` (sin ella va la de serie: dos pilas de tomos, copa y botella DEL JUEGO + tintero y pluma procedurales), sombra de contacto bajo el mapa y bajo cada pieza, el mapa como papel (`papel` claves 0-1: ondulado y esquinas levantadas; por defecto se aplana antes de la primera losa; `quema` en la capa `mapa` = borde raído y quemado), `vineta` (.55), `polvo` (false = sin motas). Va al final aunque esté primero en `capas`.
-- `vela` (v2): `bigcandle` del juego con su llama + halo + PointLight que titila y proyecta sombras; `gltf`, `alto` (5.2·`escala`), `u, v | xyz`, `intensidad`, `op`.
-- `corte`: montaña extruida con cámaras huecas.
-- `luz`: luz puntual animada con halo.
+| Capa | Qué hace |
+|---|---|
+| `mapa` | El mapa ORIGINAL (papel, zona o mazmorra); relieve opcional en UNIDADES; `suavizar`, `aplanar`, `orla`, `gris`, `foco`. Va primera |
+| `losa` | Zona recortada que sube con canto, sombra y GLOW (`brillo`, `brilloAncho`, `brilloK`); es suelo |
+| `region` | Zona teñida pegada al relieve, con borde que late (cerco, territorio sobre relieve) |
+| `diorama` | Modo 1: la zona sube del papel como maqueta pintada y vuelve |
+| `mundo` | Modo 2: el mundo real de wow.export alineado al papel con `marco` |
+| `escritorio` + `vela` | Mesa del cartógrafo con utilería del juego, papel ondulado y quemado, vela con luz y sombras (abrir y cerrar; otra composición en cada video) |
+| `flecha` | Cinta heráldica 3D en arco limpio, con filete de oro, punta de lanza, destello y sombra |
+| `ruta` | Línea punteada que se dibuja (cabeza siempre roja: `punta: false` si no encaja) |
+| `luces`, `bandera`, `polvo`, `niebla`, `arboles` | Faroles uno a uno · estandarte que sube y ondea · bocanadas y terrones · bruma · bosque procedural |
+| `modelo` | Modelo del juego (PNJ, criatura, WMO): `entra`, `camina`, `vuela`, `adjuntos` (`hombroL`, `hombroR`, `manoR`, `manoL`, `cabeza`), `soloSombra`, `tono` |
+| `sello`, `pozo`, `arbol_mundo`, `aliento`, `huevos`, `nova` | Piezas nacidas de un guion el 2-dic (K10 y otras). Son ejemplos de ★: se reutilizan como pieza, nunca con la misma composición |
+| `huellas`, `mirada`, `ventisca` | Piezas del 2-dic para `videos/_atlas_tamriel`: pisadas de bota a paso constante por una `ruta` («siete mil pasos», con contador 2D) · rayo fino de un punto alto a otro con destello («desde su cumbre se ve…») · remolino de copos que en `abre` se aparta (pasar `abre` a local). Parámetros en su cabecera de `atlas.js` y en `atlas3d_capas.md` §5.19; adaptación completa en §10. Mismo trato: pieza reutilizable, composición nueva |
+| `luz` | Luz puntual de color con halo |
+| `corte` | Montaña genérica vista de lado. **PROHIBIDA como plantilla** (§6) |
 
-## Capa 2D (`mg_atlas.py`)
-- Elementos fijos:
-  - `insignia` (arriba a la izquierda) y `capitulos(n, activo, t_cambio)` (sellos de cera I-II-III);
-  - `banner` de capítulo.
-- Anclados a un punto del 3D: `rotulo(xy, titulo, sub, lado=arriba|abajo|izq, color)`.
-- Interfaz del juego, segunda tanda (v2):
-  - `mision(titulo, texto, retrato, resaltar=[(frase, t)], boton=("Aceptar", t), objetivo)`: marco de misión con medallón, texto que se escribe, marcador amarillo que barre la frase clave y botón que se pulsa;
-  - `carta(icono, nombre, texto, resaltar)`: objeto de misión (ranura + tooltip azul noche) · `vuela(a_xy, b_xy, icono)`: el ícono vuela en arco con estela;
-  - `medallon(xy, retrato, nombre, sub, color)`: retrato redondo con anillo y placa de nombre, anclado al 3D (se ve la CARA);
-  - `tarjeta_capitulo(numero, titulo, sub)`: pergamino abajo-izquierda con sello · `rastreador_capitulos(nombres, activo, t_cambio)`: guiones arriba-derecha;
-  - `rotulo_zona(xy, titulo, etiqueta)`: rótulo + etiqueta roja/morada que se estampa («NO AYUDARÁ», «TOMADO») · `cartel_busca(xy, retrato, nombre, recompensa)`;
-- Interfaz del juego (v1):
-  - `dialogo` (NPC);
-  - `rastreador(objetivos=[(txt, t_entra, t_hecho)])`;
-  - `tooltip`.
-- Marcas y explicación: `sello` (NEGADA, LO ERA…), `esquematico`, `conector`, `cita`.
-- `tablero(cartas=[(retrato, nombre, sub, t_entra, sello, t_sello)])`.
-- Acabado: `tiltshift` + `gradacion`.
+### 7.4 Capa 2D (`mg_atlas.py`)
+- **Fijas:** `insignia` (época arriba a la izquierda), `capitulos(n, activo, t_cambio)` (sellos de cera I-II-III), `banner`, `tarjeta_capitulo(numero, titulo, sub)`, `rastreador_capitulos(nombres, activo, t_cambio)`.
+- **Ancladas a un punto 3D:**
+  - `rotulo(xy, titulo, sub, lado=arriba|abajo|izq, color)`: siempre nombre + dato.
+  - `rotulo_zona(xy, titulo, etiqueta)`: etiqueta que se estampa («NO AYUDARÁ», «TOMADO»).
+  - `medallon(xy, retrato, nombre, sub, color)`: se ve la CARA.
+  - `cartel_busca(xy, retrato, nombre, recompensa)`, `conector(a_xy, b_xy, texto)`, `vuela(a_xy, b_xy, icono)` (el ícono vuela en arco con estela).
+- **Interfaz del juego:**
+  - `mision(titulo, texto, retrato, resaltar=[(frase, t)], boton=("Aceptar", t), objetivo)`: el texto se escribe, un marcador barre la frase clave y el botón se pulsa.
+  - `carta(icono, nombre, texto, resaltar)`, `dialogo`, `rastreador(objetivos=[(txt, t_entra, t_hecho)])`, `tooltip`.
+- **Marcas:** `sello` (NEGADA, LO ERA…), `esquematico`, `cita`, `tablero(cartas=[(retrato, nombre, sub, t_entra, sello, t_sello)])`.
+- **Acabado:** `tiltshift` + `gradacion`.
+- **Fuentes:** Cinzel (OFL, en `nucleo/datos/fuentes_atlas/`); FRIZQT y MORPHEUS del juego, que se leen de `E:\FabricaAnimaciones\wowexport\fonts` y **no se versionan**.
+- **Faltan** (`atlas3d_gramatica.md` §8): `tarjeta_foto` (boceto probado en `atlas3d_flujo.md` §7.3), la placa de nombre verde, el punto de época naranja o cian con la línea de FUENTE, el subtítulo del `rotulo` en oro, `regla`, `tachon`, `silueta`, `contador`, la leyenda de colores y `fx_anclas` en `nucleo`.
+- **REQUISITO antes del siguiente video con el kit (2-dic-2026):** subir a `nucleo/mg_atlas.py` `fx_anclas` (el `capa_anclas()` de `atlas3d_flujo.md` §7.2), `tarjeta_foto` (§7.3 de ese doc), la placa de nombre verde y la etiqueta de época + FUENTE. Sin ellas la toma Atlas sale como un mapa mudo, que es lo que le pasa hoy a `wow_bandas_9dic`. Cada una cuenta como animación nueva para §R48 del video en que se construya. Mientras no existan, se copian a mano al `efectos.py` del video.
+- **Ícono en cada punto del mapa (U8, R44):** no existe una capa de ícono en el 3D, así que por defecto el ícono es 2D anclado:
+  - Se arma con `mg_wow._mini_icono("ico:<nombre de Wowhead>", lado)` (cuadrado, con fondo) y se pega con `MA.pegar(img, ico, *P(id), centro=True)` en la posición del ancla, dentro de una pieza de `capa_anclas()`. Hasta que exista `mg_atlas.icono()`, así.
+  - **De dónde sale cada ícono:** los íconos del juego en zamimg, con `mg_wow.icono(nombre, tam)`, que los baja una vez a `nucleo/datos/iconos_wow/` (ya hay 255: `achievement_zone_elwynnforest`, `achievement_zone_durotar`, `achievement_boss_onyxia`…); para un personaje, su cara de `caras/` (recorte desde arriba, R44); para una cosa, su pegatina de `pegatinas/`. `_mini_icono("ficha:<ruta>")` recorta una foto desde arriba.
+  - **Qué marcador va en cada caso:** `bandera` solo para estandartes o para decir quién controla el lugar; la mini del juego (`modelo`) cuando alguien o algo ESTÁ ahí y se mueve; el ícono para todo lo demás. Los íconos pintados en el mapa original cuentan si se ven en el cuadro.
 
-Fuentes: Cinzel (OFL, en `nucleo/datos/fuentes_atlas/`), FRIZQT y MORPHEUS del juego, que se leen de `E:\FabricaAnimaciones\wowexport\fonts` y **no se versionan**.
+### 7.5 Flujo de producción en 7 pasos (detalle en `atlas3d_flujo.md`)
+1. **Voz:** con la VOZ DEL CANAL (Crónicas de Warcraft: `MOTOR="remy_eleven"`, `eleven_v4_turbo`) → `timeline.json` con las palabras de Whisper. Cada efecto cae en su palabra con `W(frase, "palabra")`.
+2. **Material ORIGINAL:**
+   - mapas de zona y de mazmorra de zamimg, pinturas del continente y recortes de teselas del mapa mundial de Wowhead (todo en UN lienzo, con `_pins.json`);
+   - `reescalar.py` ×4 en todo mapa al que la cámara se acerca; `mosaico.py` para la escala de región;
+   - modelos de wow.export (build Forever, GLB con animaciones, en `videos/_kit_atlas3d/wx/`, compartido y sin versionar), pasados por `adelgazar.py`;
+   - mundo real con `mundo_glb.py`.
+3. **Papel:** `atlas/papel/papel.py` → `<rect>_base.jpg` + `zonas.json`, con las letras intactas.
+4. **Preparar:** `preparar.py alturas | zona | diorama | foco`.
+5. **Tomas:** `atlas/tomas.py`, con todo en segundos GLOBALES amarrados a la voz → `tomas/<toma>.json` + `_lista.json` (`toma()` pasa a local). Después `chequeo.py` y `--cuadros`.
+6. **Render:** `render.py`, una toma a la vez (`atlas/_render_todas.sh` las pone en fila).
+7. **Integrar:**
+   - En SECUENCIA YT: la toma a cuadro entero como FX `video` (primero en `FX`, con `_LUGARES` en el `nombre`) + capa 2D anclada (`capa_anclas`). El paso sin corte entre dos tomas seguidas es el solape de 0,6 s con `entra=.6` / `sale=0` de §3.2 (escala 2).
+   - En una demo: `videos/_kit_atlas3d/montaje.py` (`TRAMOS`, «empalme» = fundido de 0,6 s cuando las cámaras coinciden, «zambullida» = zoom-blur de 0,45 s; nuestra, 1-2 por video como mucho). **Esos dos nombres solo existen en la demo:** en `efectos.py` no hay función «empalme» ni «zambullida».
+   - Audio: voz + OST oficial con *ducking* + SFX de la biblioteca.
+- **Retratos:** el mismo modelo en una toma sin mapa, de frente (`giro` de cámara 90 con el modelo en 0), `--cuadros t --png`, recorte desde arriba → `retratos/`. El frente de los modelos es +X: para mirar a una cámara con `giro` g, el modelo va en g − 90 (± 30 para 3/4).
 
-## Flujo (copiar `videos/_kit_atlas3d/`)
-1. **Voz:** `voz.py` genera frases sueltas con la VOZ DEL CANAL (Crónicas de Warcraft = Remy; `MOTOR="remy_eleven"`: el clon de Remy en ElevenLabs, cuentas 2-3, `eleven_v4_turbo`; Applio con Edge francés sale con acento: «A l'est», «Dragon») y `voz/frases.json` con duración y palabras de Whisper. Con eso los efectos caen en la palabra exacta: `w(i, "palabra")`.
-2. **Mapas:**
-   - mapas de ZONA de wow.export → `reescalar.py --lado 4096` → `mosaico.py` (8192 px) = el «mapa grande»; el relieve de cada zona = su mapa 4K + `preparar.py alturas`;
-   - **empalme mosaico → zona sin corte:** cenital sobre el centro del rectángulo de la zona a distancia d (y = cara de la losa) = cenital de la toma de la zona en (.5, .5) a distancia d / ancho_uv de la zona; fundido de 0,6 s (`tomas.py`: `CENITAL_A`/`CENITAL_B`). Al volver, el relieve se aplana y la cámara sube a la misma cenital;
-   - `preparar.py alturas`;
-   - `preparar.py zona` por cada losa → `mapas/zonas_*.json`.
-3. **Modelos:**
-   - exportar con wow.export (build Forever) a GLB con animaciones, en `wx/` (no se versiona); personajes con equipo desde la pestaña Characters (cada exportación PISA `character/<raza>/male/<raza>male_hd.glb`: renombrar al momento a `wx/npc/`), luego `adelgazar.py` → `wx/npc_ok/`;
-   - edificios: `world/wmo/azeroth/buildings/…` (Villa del Lago = redridge_*; Ventormenta entera = `stormwind/stormwind.glb`, 170 MB, carga bien);
-   - retratos: el mismo modelo en una toma sin mapa con `--cuadros t --png`, cámara de frente (`giro` de cámara 90 con el modelo en 0) y recorte desde arriba → `retratos/`;
-   - **el frente de los modelos es +X**: para que mire a una cámara con `giro` g, el modelo va en `giro` g − 90 (± 30 para 3/4);
-   - en una tarjeta de personaje se ve la CARA (§R44).
-4. **Tomas:** `tomas.py` escribe `tomas/*.json`; `render_todo.sh` las renderiza; revisar con `--cuadros`.
-5. **Montaje:**
-   - `montaje.py`: `TRAMOS` reparte las tomas en la voz con su transición («empalme» = fundido directo de 0,6 s cuando las cámaras coinciden; «zambullida» = zoom-blur de 0,45 s), `capa2d(img, g, A)` pone la 2D con las anclas; `tomas.py` escribe todo en segundos GLOBALES y `toma()` lo pasa a local;
-   - audio: voz + OST oficial con *ducking* + SFX de la biblioteca;
-   - `--cuadros t…` para revisar; sin argumentos sale el MASTER.
+---
 
-## Lecciones de la prueba
-- v2 (opinión del usuario sobre la v1): personajes transparentes/morados/amarillos = fantasma/brillo → modelos reales con su textura; losas teñidas = no se veía el mapa → `tinteK .03`; cambio de mapa brusco al entrar a la zona → mosaico + empalme; cámara que temblaba con las montañas → objetivo promediado + curva monótona; bandera enterrada → `dy` que la saca de la tierra; «esos efectos sencillos son los que dan la diferencia» → `polvo` en todo lo que sale de la tierra; cada amenaza con SU pieza de interfaz, nunca la misma dos veces seguidas.
-- Regiones teñidas: `opMax` ≤ .2 y que se apaguen antes de un acercamiento (de cerca son una sábana de color y sus bordes cruzan la cámara).
-- El dato del mapa se comprueba en el mapa del juego antes de la voz: «por el sur» y «gnolls al oeste» estaban mal.
-- Las losas van con contornos reales (`zona`), nunca a ojo.
-- Con relieve, una losa plana se entierra: usar `region`.
-- v3 (opinión del usuario sobre la v2): casas enterradas en la ladera → `aplanar` en la capa de mapa ([[u, v, radio]]: explanada a la altura media del disco, fundida hasta 1.6·radio), una por edificio; el fuerte va DONDE LO DIBUJA EL MAPA DEL JUEGO (Petravista arriba del cerro), aunque haya que aplanar la cima; los orcos caminaban de lado → `camina` resta 90°; dragones en el aire con `Fly`, nunca `Stand`.
-- Dos rótulos o sellos juntos: separarlos ≥ 300 px; los rótulos cerca del rastreador van con `lado="izq"`.
-- v4 (pedido del usuario: «exportar el mapa completo… fusionarlo con el kit»): Crestagrana REAL en las tomas B y F. Lo que costó: el complemento cuelga TODOS los modelos del nodo `adt_*` (la caja del terreno sale de su geometría sola, sin hijos); rayos contra 70 mil triángulos sin BVH tardaban > 5 min (→ vértices a rejilla); sin `marco` el mundo sale girado 180° respecto al papel; las crestas reales tapan a lo que camina: cámara alta (incl ≥ 65) que los siga, o claros reales (cenital con rejilla u,v: `render/_W/grid*.jpg`); con el mundo real sobran casas, fuerte, torre, árboles y faroles hechos a mano.
-- Arreglos 2-dic (hojas antes|después en `videos/_kit_atlas3d/render/arreglos_2dic/falla*.jpg`):
-  - Armadura a los pies (Bolvar, orcos): wow.export 0.2.21 exporta hombreras/arma como mallas SIN piel colgadas de la raíz (no escribe el hueso de anclaje) → `colgarAdjuntos` las cuelga de ShoulderL/R, HandR/L y Head por nombre; el punto es estimado (los datos de anclaje del M2 no están en la caché CASC): si una pieza queda mal, `adjuntos: {…}` en la capa.
-  - Interior de los edificios (columna negra, casa sin techo): el exportador glTF de Blender 4.2 ya NO saca MASK de `blend_method="CLIP"` → todo salía BLEND y three.js lo dibuja sin escribir profundidad (los muros dejaban ver lo de detrás). `mundo_glb.py` pone un nodo Math ROUND al alfa (= MASK) solo en los modos 1-2, opaco en el 0 (su alfa es máscara de brillo: con recorte abría agujeros), FrontSide salvo follaje/rejas recortadas y el agua; sin DoubleSide por el espejo del marco (three.js invierte las caras solo si el determinante es negativo); además quita los grupos interiores (buscando el nombre de grupo MÁS LARGO: «towerexterior020» es de «towerexterior02», no de «towerexterior»; con el prefijo corto la torre de magos desaparecía).
-  - Flechas planas: `capaFlecha` v2 = degradado, bisel, filete de oro, canto con volumen, sombra real, punta de lanza heráldica y un destello que la recorre (aclarar en HSL, no hacia el blanco en lineal: salía pálida).
-  - Mesa simple (el usuario: «ni sombras ni nada, modelos muy básicos»): utilería real del juego (doodads M2 → `mundo_glb.py --doodads`), la vela del juego con luz que proyecta sombras, sombras de contacto, madera con relieve, papel ondulado con borde quemado, viñeta y polvo. wow.export no tenía tintero ni pluma exportados: son procedurales; para cambiarlos exportar el M2 (Models → OBJ) y pasarlo a GLB con `--doodads`.
+## 8. LECCIONES Y TRAMPAS (cada una costó una vuelta)
 
-- Revisión de wow_bandas_9dic (2-dic; hojas antes|después en `videos/wow_bandas_9dic/atlas/render/_revision_2dic/`):
-  - Relieve con grumos/burbujas y ciudades «derretidas» (Ventormenta): el PNG de altura trae ruido de alta frecuencia → `suavizar` en el mapa + `aplanar` en CADA ciudad o asentamiento que se nombra (radio ~2.5; ciudades grandes 6-9). Llamar `explanada()` antes del MAPA.
-  - Flechas que suben y bajan con cada bache: el arco ya no sigue al suelo (ver `flecha`).
-  - Vacío café al salir del mapa (vistas generales e incl < 45 cerca del borde): `orla` .35 en todos los mapas + cámaras generales más cerca (dist ≤ 90) y más cenitales (incl 60-74); comprobar con un render rápido con fondo y falda magenta (cuadros con magenta > 0.3 %) antes del render final.
-  - Banderas de 2.6 se perdían en vistas generales → alto 4.5-6, y las anclas de rótulo suben con ellas (dy 5.3-6.8).
-  - Vista general con todas las zonas en relieve y cada una de su color → el usuario: «se ve feo». Desde entonces: papel original del continente + solo la zona nombrada en losa (REGLA al principio). Las pinturas de Wowhead y las teselas del mapa mundial NO comparten coordenadas: se alinean por máscaras de tierra (score ≥ .7 y comprobar con la superposición). Ojo al tomar «grano» de la propia pintura para tapar un rótulo: un `np.roll` de la imagen entera copió «THE VEILED SEA» encima de «KALIMDOR»; usar un parche de mar limpio.
-  - Corte lateral (`capaCorte`): los huecos (`camaras`) NO se pueden tocar, superponer ni salir del contorno de `montana`: la triangulación del ExtrudeGeometry se rompe (tapa una galería, deja celdas sin hueco). Un túnel → sala → nido va como UN solo polígono, no tres.
+### 8.1 Estado medido de `wow_bandas_9dic` (chequeo del 2-dic; los JSON pueden haber cambiado después)
+- **32 ERROR y 56 AVISO en 13 tomas.** Con el chequeo de la noche del 2-dic (★ declarado obligatorio, huecos > 6 s = ERROR, más de 3 losas = ERROR): **55 ERROR y 34 AVISO**; con `--canal cronicas_warcraft`, 57 y 36 (los 2 ERROR de más: K6b y K6c repiten la forma de `D_corte` del kit). De los 55: 13 tomas sin ★, 12 sin `desenfoque`, 5 `corte`, 4 formas repetidas, 18 huecos de más de 6 s (el peor, 34,5 s), 2 tramos de 3D grande de más de 14 s y el `abre` de K10. Ningún caso de más de 3 losas arriba.
+- K10: `abre` en tiempo global (§5).
+- 12 de 13 tomas sin `desenfoque` (solo K10 lo tiene).
+- 5 tomas con `corte`: K2, K2b, K6a, K6b, K6c. K6a, K6b y K6c usan el mismo contorno de montaña; K6a repite la forma de K2, y K6b y K6c la de `D_corte` del kit. Son el antiejemplo y se están rediseñando.
+- K3_hyjal y K4_marjal suben el mapa ENTERO en relieve (7 y 5) durante 20,0 y 16,5 s, y terminan en 3D. Además, K4 repite la forma de K3.
+- 3D grande: 132,6 s = 7,6 % de un video de 28:57,5. El objetivo es ~5 %.
+- Brasaliza sale ROJA en K8 y K9 (`dragonskin1black`; `render/_revision_2dic/K8_antes_despues.jpg`).
 
-## Pendiente para el estilo propio
-- SFX reales del juego (pestaña de audio de wow.export).
-- Paleta y tipografía propias.
-- Más emblemas de bandera.
-- Retratos con iluminación de estudio.
-- **Dioramas con modelos del juego (pedido del usuario, 2-dic):** de vez en cuando, y solo cuando el guion lo pida, montar una escena con modelos del juego como si fuera una cinemática. Referencia: «Riverglades» de Azeroth Mapped Out (`youtu.be/7flHDUYyEo4`), min 14:17: fogata de noche con lluvia, varios PNJ sentados, ruinas de piedra sobre terreno real y un personaje de espaldas en primer plano. Se mueve poco: fuego, chispas, lluvia y PNJ en pose. Piezas que faltan en el motor: capa de partículas de fuego y chispas, lluvia, luz puntual que parpadea y la fogata M2 del juego.
-- **Mapa 3D completo con cámara libre:** HECHO en la v4 (capa `mundo` + `mundo_glb.py`). Falta: textura del terreno más nítida (exportar en «High 8K» si hay disco), agua animada, luces de los faroles reales de noche, y otras zonas (cada una con su `marco` de WorldMapArea).
+### 8.2 Motor, JSON y tiempos
+- **Un `tipo` mal escrito se ignora EN SILENCIO**: la capa no sale y no da error. `chequeo.py` detecta los parámetros que la capa no lee.
+- **`toma()` tiene que pasar a local TODOS los tiempos** (§4.1). El fallo real: los huevos de K10 nunca se abren.
+- **`claves()` frena en CADA clave** (smoothstep por tramo): para un movimiento continuo, pocas claves. Dos claves con la misma `t` = salto.
+- **La cámara usa otra curva** (Fritsch-Carlson, `curvaMono` de `atlas.js`) cuando hay más de 2 claves y la escena no dice `"curva": false`. Cada canal (`u`, `v`, `dist`, `incl`, `giro`, `fov`) pasa por sus claves sin pasarse de largo, y **frena a velocidad 0 en la primera y la última clave y en cada clave donde ese canal se invierte (sube y luego baja) o se repite**. En las demás claves pasa sin frenar. Para una deriva continua, cada canal tiene que ser monótono; una inversión a propósito es una parada (sirve para leer, como en K10, §5). Con `"curva": false` o con 1-2 claves: smoothstep por tramo (frena en cada clave), o recto si la clave de llegada lleva `"lineal": true`. Cada clave necesita `u`, `v`, `dist` e `incl`: si falta una, NaN y el cuadro sale negro.
+- **Sin relieve, `sueloSuave` vale 0** y la cámara mira al papel aunque la losa esté arriba: usar `y` o `sobre`.
+- **Las anclas no tienen prueba de oclusión:** un ancla detrás de un cerro sale «visible» y el rótulo se pinta encima. Mirarlo en el cuadro. Para ponerlo, comprobar también `0 ≤ x < 1920` y `0 ≤ y < 1080`.
+- **Valores que no funcionan:** `luz` 0 en la escena (usar .05); `alto` 0 en `niebla`; el `op` de `polvo` es un NÚMERO (con una lista da NaN); el `op` de `niebla` vale .6 por defecto; el `op` del `diorama` solo esconde.
+- **Campos que el código menciona y no existen:** `luzK` en `mundo` y `luz` en la utilería del `escritorio` (para una vela encendida, la capa `vela`).
+- **Rutas del JSON:** URL `/videos/...`, nunca `C:\`. La toma JSON vive DENTRO de `C:\FabricaAnimaciones` (`render.py` arma la URL con `relpath`).
+- **`PYTHONUTF8=1`** para `tomas.py` y `render.py`: sin eso, la consola cp1252 revienta con «→» y «·», sobre todo si la salida va a un `.log`. En PowerShell: `$env:PYTHONUTF8 = '1'`.
+- **`W()` compara por prefijo:** `W(k, "Lo")` también agarra «Lord». Usar palabras largas o `n=`. Si Whisper quizá la escribió distinto, el patrón de `tAm` en K10. El `w()` del kit (`montaje.py`) busca primero la palabra exacta y cuenta `n` desde 1.
+- **`explanada()` va ANTES del primer `MAPA()` de ese mapa.** `MAPA()` no copia la lista: guarda una referencia a `EXPLANADAS[mapa]`, y solo si en ese momento ya tenía algo. La lista se lee cuando `toma()` escribe el JSON. Así que lo que `explanada()` añade después de `MAPA()` sí entra si se llamó antes de ese `toma()` y la lista no estaba vacía; si estaba vacía, esa toma se queda sin `aplanar`. Para no depender de eso, todas las `explanada()` de un mapa van antes del primer `MAPA()`.
+
+### 8.3 Mapas, papel y material
+- **El dato del mapa se comprueba en el mapa del juego antes de la voz:** en la prueba del kit, «por el sur» y «gnolls al oeste» estaban mal.
+- **Las pinturas de Wowhead y las teselas NO comparten coordenadas:** se alinean por máscaras de tierra (score ≥ .7) y se comprueba la superposición. El ajuste queda en caché (`_ajuste.json`): si cambia la pintura, se borra.
+- **Para tapar un rótulo del mar, un parche de mar limpio.** Un `np.roll` de la imagen entera copió «THE VEILED SEA» encima de «KALIMDOR».
+- **Las teselas no tienen rótulos:** por eso no son la base de las vistas generales.
+- **Ids que engañan:** el Hyjal de zamimg (616) es un borrador (se usa `File:WorldMap-Hyjal-forever.jpg` de warcraft.wiki.gg); los ids positivos 3 y 4 son ZONAS, no continentes; Kalimdor (-6) no existe en eses.
+- **Capitales:** el rect del lienzo no es el marco del mapa de la ciudad; ahí solo vale el tooltip del PNJ.
+- **Mazmorras:** el orden de los pisos no siempre es el del recorrido. Mirar cada piso en una hoja antes de usarlo.
+- **Mapas 4K a 640 px para mirarlos:** reducir o recortar antes de abrirlos (hojas de 2 × 320x180). Cada mapa bajado se mira: hay ids que engañan.
+- **Contornos reales con cv2** cuando el lugar tiene un color propio (receta en `atlas3d_flujo.md` §5.4, que reproduce `SALA_POL`: rango HSV, cierre, apertura, componente de la semilla, `findContours`, `approxPolyDP` de 2-4 px). Si el lugar tiene borde oscuro, `preparar.py zona`. Siempre se dibuja el contorno encima del mapa y se mira antes de pegarlo.
+- **Las losas van con contornos reales**, nunca a ojo.
+
+### 8.4 Relieve y diorama
+- **Altura del diorama por distancia al valle:** `_alt.png` sube con la distancia al valle, más las crestas del trazo y una ondulación suave, con el agua hundida. Así las paredes salen de las orillas. La altura sacada solo del color (`alturas`) deja la nieve y los montes verdes PLANOS y hace burbujas: se corrige por video (`videos/wow_bandas_9dic/_relieve.py`: domo de Nordrassil, nieve de Cuna del Invierno, Marjal ×.55, PNG de 16 bits).
+- **Un alfa 0 en el PNG borra el color en el navegador:** por eso `_pin.png` es opaca a propósito y el agua va aparte, en `_agua.png` (la capa la lee sola si se llama igual que `_pin`).
+- **Desfase durante la subida:** la malla sube con `suave(relieve)` y `suelo()` con `relieve` lineal. A medio camino, lo de encima flota o se hunde hasta ~10 % del alto. Coinciden en 0 y en 1: meter los modelos y banderas cuando el relieve ya vale 1.
+- **Costura del diorama:** no hereda `gris`, `oscuro`, `sat` ni `quema` del mapa. Con el mapa base apagado, la zona del diorama se ve más viva aunque esté en 0. En la toma del diorama: mapa sin `gris`, o asumirlo como foco.
+- **Grumos, burbujas y ciudades «derretidas»** (Ventormenta): `suavizar` 3-6 en el mapa + `aplanar` en CADA ciudad o asentamiento que se nombra (radio ~2.5; ciudades grandes 6-9).
+- **Casas enterradas en la ladera (v3):** `aplanar` [[u, v, radio]], una explanada por edificio (a la altura media del disco, fundida hasta 1,6·radio). El fuerte va DONDE LO DIBUJA EL MAPA DEL JUEGO (Petravista arriba del cerro), aunque haya que aplanar la cima.
+- **El `relieve` del `mapa` va en UNIDADES** (Crestagrana: 6,5). El de `diorama` y `mundo` va de 0 a 1.
+
+### 8.5 Losas, regiones, flechas y rutas
+- **Bisel de losa hundida = línea negra:** con `sale` 0 la cara todavía queda .12·grosor sobre el papel, y el bisel asomaba como una línea negra alrededor de la zona. Ahora la losa se oculta sola con `sale` ≤ .002 u `op` ≤ .01. Al hundirla, bajar también `op` a 0: mientras `op` > .01 sigue contando como suelo.
+- **El glow es ∝ `elev`:** con `elev` 0 no hay glow. El halo se dibuja a y = 0,9 fija: está hecho para papel plano y en un mapa con relieve queda enterrado o flotando.
+- **`tinteK` de la losa vale .5 por defecto** y lava el mapa: poner siempre `.03` (salvo territorios de facción).
+- **Con relieve, una losa plana se entierra:** usar `region` o una toma aparte.
+- **Regiones:** `opMax` ≤ .2 y apagarlas antes de un acercamiento (de cerca son una sábana de color y sus bordes cruzan la cámara).
+- **Flechas que subían y bajaban con cada bache:** el arco ya no sigue al suelo (recta entre los dos suelos + `dy` + un arco que libra el relieve con `holgura`; `sigue: true` = el modo viejo).
+- **Flechas planas (2-dic):** `capaFlecha` v2 = degradado, bisel, filete de oro, canto con volumen, sombra real, punta de lanza y destello. Al aclarar, en HSL; hacia el blanco en lineal salía pálida.
+- **La cabeza luminosa de `ruta` siempre es ROJA**: en rutas azules o doradas, `punta: false`.
+- **`polvo`:** en el borde de cada losa que sube (`ZONA` ya lo pone), en el área de un relieve que crece y en un anillo donde alguien brota o aterriza. En anillos chicos, `trozos: 0`: los terrones grandes tapan la cámara.
+- **Bandera enterrada (v2):** `dy` que la saca de la tierra. Banderas de 2,6 se pierden en vistas generales: alto 4,5-6, con el ancla del rótulo en `dy` 5,3-6,8.
+- **`corte` (si algún día se justifica):** los huecos (`camaras`) no se pueden tocar, superponer ni salir del contorno, porque la triangulación se rompe. Un túnel → sala → nido va como UN solo polígono.
+
+### 8.6 Modelos y wow.export
+- **Personajes transparentes, morados o amarillos (v1):** eran `fantasma`/`brillo`. Se usan los modelos reales con su textura.
+- **El frente es +X:** los orcos caminaban de lado y `camina` ahora resta 90° (`frente` −90). Los dragones van en el aire con `Fly`, nunca `Stand`.
+- **Armadura a los pies (Bolvar, orcos):** wow.export 0.2.21 exporta hombreras y armas como mallas SIN piel colgadas de la raíz. `colgarAdjuntos` las cuelga de ShoulderL/R, HandR/L y Head. El punto es estimado: si una pieza queda mal, `adjuntos: {hombroL, hombroR, manoR, manoL, cabeza}` en la capa (no `mano`/`manoI`, que no existen).
+- **Modelos que engañan:** `dragonskin1black` sale ROJO (para negro, `dragonwhelp/dragonwhelpskinblack.glb` u otro que sí salga negro); `big_keep` sale sin textura (`tono`); los ojos de los humanos HD salen blancos.
+- **Alfa de las texturas:** en WoW es máscara de brillo, no transparencia. Si salen agujeros, `opaco: true`.
+- **wow.export (app):** `request_access` solo con la ruta completa `E:\Herramientas\wow.export\wow.export.exe`. Ctrl/Shift no multiselecciona. En Characters cada exportación PISA `character/<raza>/male/<raza>male_hd.glb`: renombrarlo al momento a `wx/npc/` y luego `adelgazar.py` → `wx/npc_ok/`.
+- **Edificios:** `world/wmo/azeroth/buildings/…` (Villa del Lago = redridge_*; Ventormenta entera = `stormwind/stormwind.glb`, 170 MB, carga bien). `ancho` = lado mayor de la planta; `entra="crece"`; `hunde`.
+- **Mesa simple** (el usuario: «ni sombras ni nada, modelos muy básicos»): utilería real del juego (doodads M2 → `mundo_glb.py --doodads`, en `videos/_kit_atlas3d/wx/utileria/`), la vela del juego con luz que proyecta sombras, sombras de contacto, madera con relieve, papel ondulado con borde quemado, viñeta y polvo. No había tintero ni pluma exportados: son procedurales. Para cambiarlos, exportar el M2 (Models → OBJ) y pasarlo por `--doodads`. El `escritorio` necesita la capa `mapa` con `falda: false`; la `vela` sin escritorio queda enterrada (usar `xyz`).
+
+### 8.7 Mundo real
+- **v4** («exportar el mapa completo… fusionarlo con el kit»): Crestagrana REAL en las tomas B y F del kit.
+  - El complemento de wow.export cuelga TODOS los modelos del nodo `adt_*`: la caja del terreno sale de su geometría sola, sin hijos.
+  - Lanzar rayos contra 70 mil triángulos sin BVH tardaba más de 5 min: la altura sale de los vértices puestos en una rejilla de 512.
+- **Sin `marco` sale girado 180°** respecto al papel.
+- **Las crestas reales tapan a lo que camina:** cámara alta (`incl` ≥ 65) que lo siga, o claros reales (cenital con rejilla u,v: `videos/_kit_atlas3d/render/_W/grid*.jpg`).
+- **Interior de los edificios** (columna negra, casa sin techo): el exportador glTF de Blender 4.2 ya no saca MASK de `blend_method="CLIP"`. Todo salía BLEND y three.js lo dibujaba sin escribir profundidad.
+  - `mundo_glb.py` pone un nodo Math ROUND al alfa (= MASK) en los modos 1-2 y deja opaco el 0 (su alfa es máscara de brillo).
+  - Usa FrontSide, salvo follaje, rejas recortadas y agua. Nada de DoubleSide, por el espejo del marco.
+  - Quita los grupos interiores emparejando por el nombre de grupo MÁS LARGO («towerexterior020» es de «towerexterior02»; con el prefijo corto, la torre de magos desaparecía).
+- Carga en ~7 s; el modo de mezcla del juego viaja en el nombre del material (`_B<n>`). Sobran las casas, árboles y faroles hechos a mano.
+
+### 8.8 Cámara y vistas generales
+- **Cámara que temblaba con las montañas (v2):** objetivo promediado (`sueloSuave`) + curva monótona.
+- **Vacío café al salir del mapa:** `orla .35` en todos los mapas, cámaras generales más cerca (`dist` ≤ 90) y más cenitales (`incl` 60-70; hasta 74 si la prueba magenta lo exige, y el chequeo avisa por encima de 70). Antes del render final, prueba magenta.
+- **Cerca del borde, `incl` ≥ 44:** con 24-34 se veía el cielo.
+- **Rangos del chequeo:** `incl` 45-70 normal; hasta 30 solo con 3D grande; por debajo de 25 = ERROR (casi horizontal); más de 80 durante ≥ 2 s = ERROR (plano cenital, «página web»). Toma sin `desenfoque` = ERROR; con menos de 4 px, AVISO.
+- **Cambio de mapa brusco al entrar a la zona (v2):** mosaico + empalme. Cenital sobre el centro del rect de la zona a distancia d (y = la cara de la losa) = cenital de la toma de la zona en (.5, .5) a distancia d / ancho_uv. Fundido de 0,6 s. Al volver, el relieve se aplana y la cámara sube a la misma cenital. **Revisión del 2-dic:** la regla del empalme sirve con cualquier `incl` mientras los dos mapas estén planos, así que no hace falta el cenital: empalme con `incl` ≤ 80, o cenital ≤ 1,5 s (con más de 80 durante 2 s el chequeo da ERROR). Cómo se hace en `efectos.py`: §3.2, escala 2.
+
+### 8.9 Composición 2D
+- **Dos rótulos o sellos juntos:** separados ≥ 300 px. Los rótulos cerca del rastreador van con `lado="izq"`.
+- **Cada amenaza o idea con SU pieza de interfaz**, nunca la misma dos veces seguidas (v2).
+- **Encima de una toma a cuadro entero** solo van piezas chicas o la capa 2D anclada; nunca mapas ni pantallas que la tapen.
+- **Toda foto va anclada:** tarjeta con marco, un poco girada, con su pie y una línea punteada al punto.
+- **Etiquetas de época y fuente** arriba a la izquierda (punto naranja = pasado, cian = hoy); de dónde sale el dato, abajo a la izquierda. Lo inseguro se dice en pantalla («esquema», tachón, «broma, no lore»).
+
+### 8.10 Máquina
+- **Un render a la vez.** `reescalar.py` y Whisper también usan GPU.
+- **Whisper con `mkl_malloc`** = memoria comprometida llena: cerrar wow.export y usar `int8_float16`.
+- **`render.py --url`** espera un Enter: solo sirve en una terminal del usuario.
+- **No se versionan:** `wx/`, `render/`, las fuentes del juego y los GLB. **Sí se versionan** (son código): `tomas.py` y `papel.py`.
+- **Tiempos medidos el 2-dic:** K10, 611 cuadros en 27 s; las 13 tomas de `wow_bandas_9dic` (404 s de 3D), ~12 min.
+
+### 8.11 Propuestas para el kit (no hechas)
+Hoy cada video copia las líneas 1-210 de su `tomas.py` y su `papel.py`. Lo que debe subir a `nucleo/atlas3d/` está en `atlas3d_flujo.md` §10:
+- `toma()` con paso a local automático y aviso de tiempos fuera;
+- `Voz(timeline)` con `F`/`E`/`W` unificados;
+- `PAPEL`/`ZONA` con el tope de 3 losas;
+- `preparar.py contorno`, `papel.py` y `teselas.py` con config por video;
+- `mg_atlas.fx_anclas` y `tarjeta_foto` (desde el 2-dic ya no es propuesta: es REQUISITO antes del siguiente video con el kit, §7.4);
+- `render.py --todas` y `--magenta`;
+- `chequeo_yt.clase()` que vea las tomas 3D.
+
+**No suben** `corte_hyjal`, `corte_rn`, `orcos`, `crias_corte` ni `ELIPSE`: son plantillas de escena, prohibidas por U7.
+
+### 8.12 Pendiente para el estilo propio
+- **SFX reales del juego** (pestaña de audio de wow.export).
+- **Paleta y tipografía propias** (hoy, las de la referencia: `atlas3d_gramatica.md` §5).
+- **Más emblemas de bandera:** hoy `leon` es un círculo dorado. Para una facción real, el estandarte del juego como `modelo`.
+- **Retratos con iluminación de estudio.**
+- **Dioramas con modelos del juego** (pedido del usuario, 2-dic): de vez en cuando, y solo cuando el guion lo pida, una escena con modelos del juego como cinemática. Referencia: Riverglades, min 14:17: fogata de noche con lluvia, PNJ sentados, ruinas de piedra sobre terreno real y un personaje de espaldas en primer plano. Se mueve poco: fuego, chispas, lluvia y PNJ en pose. Faltan en el motor las partículas de fuego y chispas, la lluvia, la luz que parpadea y la fogata M2.
+- **Mapa 3D completo con cámara libre:** HECHO en la v4 (capa `mundo` + `mundo_glb.py`). Falta textura del terreno más nítida («High 8K» si hay disco), agua animada, luces de los faroles reales de noche y otras zonas (cada una con su `marco` de WorldMapArea).
+- **Piezas de la referencia que el motor no tiene** (cada una cuenta como animación nueva al construirla, §R48): conos de montaña de tinta, losa que se quema (y que se inunda, se hiela o se corrompe), estatuas de mármol (material `marmol`), cortinilla antes/después, regla de distancia, fundido de opacidad del diorama, cintas de papel y sellos de tinta en 3D, y las piezas 2D de §7.4.
+- **[medir]** cuando haya herramientas de video (NexLev se renueva el 7-dic, o el método del navegador integrado): entrada y vaivén del estandarte de Farholde (≈ 32-38 s), si el glow de la sublosa late, la salida de las tarjetas-foto y la inclinación exacta del diorama a los 26-28 s.
+
+## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
+Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:
+- papel el 90 % del tiempo;
+- losa con glow y DOF;
+- papel → diorama → papel;
+- ★ por toma.
+
+Lo que cambia es la PIEL del canal y de dónde salen el papel y el diorama. Archivos:
+- `mapas/pipboy.py`, `atlas/tomas.py`, `montaje.py`;
+- formas 3D y animaciones nuevas en su `ESTADO.md`.
+
+### 9.1 Lo que funcionó
+- **Papel = mapa ORIGINAL del juego teñido de fósforo.** Se parte del mapa local de FO3 (Yermo Capital, gris, 1634²), se lleva a 4K con ESRGAN y se pasa por la rampa negro → `FONDO` (6,28,10) → `VERDE` (40,255,70) de `mg_fo`. Así es la pestaña MAPA del Pip-Boy sin repintar nada: sigue siendo el original (U1).
+- **`orla: 0` y `falda` verde-negra (#020a04).** Con un mapa gris, la orla espejo sale gris-blanca y rompe la pantalla. El mapa flota sobre la pantalla apagada del Pip-Boy.
+- **Colores de facción DENTRO del fósforo.** Todo lo demás es verde; una losa cian sobre el verde se lee al instante.
+
+  | Color | Hex | Uso |
+  |---|---|---|
+  | CIAN | #58d6ff | agua limpia |
+  | ácido | #9dff3a | radiación |
+  | ACERO | #9fd0ff | Hermandad |
+  | ROJO | #c0302a | Enclave |
+  | NARANJA | #ffb347 | bombas |
+  | ÁMBAR | #ffc04a | chapas / venta |
+
+- **Diorama = maqueta de terminal.** Manzanas de ciudad extruidas desde las calles del mismo mapa, agua oscura #0b3a16 y la columna de luz del purificador (`sello` + `nova`). Sube del papel y vuelve al papel en la misma toma (`diorama_pureza`).
+- **Interfaz del juego anclada, en el montaje:**
+  - marco fijo del Pip-Boy: pestañas EST · INV · DATOS · MAPA · RADIO, con la elegida en escuadra;
+  - zona y año abajo; el año rueda de 2277 a 2287;
+  - banda oscura degradada detrás (sobre el mapa claro no se leía);
+  - marcadores del mapa del Pip-Boy (escuadras que se cierran, rombo, línea y rótulo con caja) anclados a las `anclas` del render;
+  - piezas de `mg_fo`: radio, terminal, ficha, aviso, botín, años, contador y pegatina.
+- **Acabado CRT en el montaje, no en el 3D:**
+  - brillo de fósforo (bloom de brillos) y viñeta;
+  - barrido cada 3 filas y parpadeo leve;
+  - encendido y apagado de pantalla;
+  - interferencia en 2 cortes.
+- **Sonido:**
+  - OST oficial de FO3 en tres tramos: Wandering the Wastes → Behemoth en Liberty Prime → Main Title al cierre;
+  - SFX del Pip-Boy: pestaña, terminal, ubicación descubierta, Geiger, V.A.T.S., misión completada;
+  - SFX que pide la voz: grúa y cadena, pasos del robot, bomba nuclear, agua, sello.
+
+### 9.2 Trampas (cada una costó una vuelta)
+- **`preparar.py` no hace el diorama de mapas grises:** busca colores de pintura. Se usa un script propio con el MISMO contrato de archivos (`dio/dc_alt|pin|agua|rec` y `formas.json`).
+  - Manzanas = huecos entre líneas de calle (apertura con líneas + cierre).
+  - La cuenca se traza a mano sobre un recorte 4K con rejilla: el umbral automático daba 28×49 px.
+- **El mapa de FO3 no trae letras.** Los nombres son marcadores 2D anclados; no se inventan letras sobre el papel.
+- **Las líneas rectas brillantes del mapa son costuras de teselas** (rejilla de ~96 px), no calles ni puentes. Si el puente no se ve en el mapa, la ruta va como ESQUEMA.
+- **Sin wow.export.** Fallout no tiene «mundo real», así que el 3D grande es solo el diorama del mapa (modo 1). Las figuras (Liberty Prime, la mininuke) son pegatinas 2D ancladas a puntos de la ruta (`r0…r20`).
+- **Fandom responde 402 a la página.** Hay que usar la API (`fallout.fandom.com/api.php`, `prop=pageimages`) con UA de navegador. Las imágenes de `static.wikia` bajan bien.
+- **La cabeza de la ruta era roja fija en `capaRuta`.** Nueva opción ADITIVA `puntaColor` / `puntaColor2`; el valor por defecto no cambia.
+- **Un marcador anclado a un punto que la cámara deja atrás se sale de cuadro.** Hay que anclarlo a un punto que siga en cuadro todo el tramo: RÍO POTOMAC va al charco del cauce, no al nacimiento. Revisar `vis` en el `.anclas.json`.
+- **Bahnschrift no trae ▲ ni ▶:** se dibujan como polígono.
+- **Los avisos del HUD no traen caja** (`mg_fo.aviso`). Sobre el mapa claro necesitan una sombra verde oscura difusa detrás.
+
+### 9.3 Improvisaciones (★) nacidas de la frase (ninguna es plantilla)
+- «visto desde arriba» → cenital + mira de VISTA CENITAL con brújula.
+- «cauce seco» → polvo a lo largo del cauce.
+- «colgado de una grúa» → Liberty Prime baja colgado de un cable con gancho sobre la Ciudadela.
+- «aplastando al Enclave» → huellas de polvo cada 0,45 s y la barra de vida del Enclave que cae con cada bomba.
+- «como quien tira piedras» → la mininuke vuela en arco desde Prime y revienta en nova naranja con destello.
+- «reverdecieron» → arbustos que crecen en la orilla.
+- «gratis… vendiéndola» → flechas cian y sello GRATIS; luego flechas ámbar encima y sello SE VENDE.
+- «diez años después, en Boston» → flecha que sale del mapa al NE y el año del marco rueda.
+- «bebe de la cuenca, no del río» → marcadores finales BEBE DE AQUÍ / DE AQUÍ NO.
+
+### 9.4 Para el siguiente juego con mapa sin color
+- Teñir el original con la paleta de la interfaz del canal.
+- `orla: 0`.
+- Diorama con `pipboy.py` como modelo (mismo contrato de archivos).
+- Marcadores anclados en lugar de letras.
+- El acabado de pantalla del juego, en el montaje.
+
+Tiempo medido: las 7 tomas (135 s de 3D) se renderizaron en ~4,5 min.
+
+## 10. ADAPTACIÓN A OTRO JUEGO: SKYRIM (PERGAMINO NÓRDICO) — demo `videos/_atlas_tamriel/` (2-dic-2026)
+Demo de 1:56 para Crónicas de Tamriel, NO subida: «La Garganta del Mundo». Voz del Profeta (8 de 10).
+
+La receta del kit no cambia:
+- papel casi todo el tiempo;
+- losa con glow y DOF;
+- papel → diorama → papel en la toma E;
+- ★ por toma.
+
+Archivos:
+- `atlas/tomas.py` (las 7 tomas y su ★ en la cabecera);
+- `atlas/preparar_sepia.py`;
+- `montaje.py`;
+- `mapas/_coords.json` y `mapas/_fuentes.txt`.
+
+### 10.1 Lo que funcionó
+- **Papel = el mapa de papel ORIGINAL del juego.**
+  - Fuente: UESP `File:SR-map-Skyrim.jpg` (2048×1536, el de la caja de coleccionista), llevado a 8K con `reescalar.py`.
+  - Ya es sepia: no se tiñe, y sus letras en inglés (Whiterun, Throat of the World) se quedan (U1).
+  - Los nombres en español van como rótulos 2D anclados.
+- **Coordenadas: `gamemap.uesp.net` con una afín LOCAL.**
+  - Se calibra con 4 íconos dibujados cerca de la zona (`_coords.json` → `_local`).
+  - El mapa de papel es artístico, no una proyección: la afín global de todo el mapa erraba 1-2 % justo en el macizo.
+  - Hay que revisar `_coords_check.jpg` antes de diseñar.
+- **Diorama de un mapa de TINTA.**
+  - `preparar.py diorama` busca pintura de color y en el papel sepia marcó 80 % de montaña.
+  - `preparar_sepia.py` deja el MISMO contrato de archivos (`_rec|_alt|_pin|_agua|_mont` y `_pol.json`):
+    - montaña = densidad de tinta (black-hat → cierre y apertura), así ríos y caminos sueltos no cuentan;
+    - domo en la cumbre de UESP;
+    - pintura del canal: valles verde pino, laderas sepia y nieve hueso.
+  - En `diorama`: `alto` 6 y `exagera` 1.0 (con menos sale un cono).
+- **Sin mundo real.** Skyrim no tiene wow.export, así que el 3D grande es solo el diorama (modo 1). Las figuras (Barbas Grises, Paarthurnax, Alduin, el troll) van como medallones o fotos 2D con su CARA (R44).
+- **Piel del canal en el 2D:**
+  - `mg_tes` (Bahnschrift Condensed, `separador`, `_humo`, `_sello`) más las utilidades de `mg_atlas`;
+  - paleta: papel sepia, tinta, HUESO, azul HIELO solo para la Voz y rojo sangre en tachones y sellos;
+  - créditos del mapa en la insignia («Mapa original y datos: UESP»).
+- **Sonido:**
+  - OST oficial: Distant Horizons para el viaje, y Peace of Akatosh desde que sube el diorama;
+  - SFX de lo que nombra la voz: pasos, retumbo de los Barbas Grises, ventisca, grito y sello.
+- **Tres capas nuevas en `atlas.js`, ADITIVAS:**
+  - `huellas`: pisadas a paso constante, para que un contador 2D vaya con ellas;
+  - `mirada`: rayo de la cumbre a lo que «se ve» desde ella;
+  - `ventisca`: remolino que se abre en `abre`.
+
+  Detalle en `atlas3d_capas.md` §5.19.
+
+### 10.2 Trampas (cada una costó una vuelta)
+- **`luces` reparte faroles por TODA la polilínea cada `paso`.** Con varios pueblos en una `ruta` y `paso` chico sale una raya de luz entre ellos. Un farol por sitio = una capa `luces` por punto, con una ruta de dos puntos casi iguales (helper `faroles()` en `tomas.py`).
+- **`luz` va en `xyz`, no en u, v.**
+- **El GLOW de la losa con cámara rasante** (incl ≲ 30°) pinta puntos negros en el filete de la cara. En vistas rasantes: `brillo: false` y `canto` claro (#c9b48a).
+- **Una vista rasante enseña el vacío al fondo:** fov 26-28 e incl ≥ 27.
+- **Sobre el papel claro una ventisca blanca no se ve:** copos `tam` .42, `n` 1800, y el `mapa` con `oscuro` .42 mientras dura.
+- **`nova` + `niebla` juntas = destello blanco** que borra el cuadro: una de las dos.
+- **Un medallón anclado a un punto alto del 3D se sale del cuadro** cuando la cámara se acerca. Medallón en posición fija de pantalla con línea punteada a su punto (`med(pos=…)` en `montaje.py`).
+- **Una regla 2D anclada encima de la losa mide aire:** anclas `pie` (en el papel) y `tope` (en la cara).
+- **`abre` (y todo campo de tiempo nuevo) hay que pasarlo a local en `toma()`.**
+
+### 10.3 Improvisaciones (★) nacidas de la frase
+- «nacieron los hombres» → faroles que se encienden en los pueblos.
+- «desde su cumbre se ven…» → rayos de MIRADA a Soledad y Ventalia, con destello donde tocan.
+- «siete mil pasos… terminas en Carrera Blanca» → HUELLAS hasta la plaza, con contador de pasos, y el macizo se hunde en «ninguna cima».
+- «tiembla la tierra» → onda del Thu'um y DOVAHKIIN en azul hielo temblando con el cuadro.
+- «una ventisca que solo se abre con la Voz» → la VENTISCA se aparta con CIELO DESPEJADO.
+- «los antiguos nórdicos… herida en el tiempo» → tres estandartes y el sello azul con haz.
+- «setecientos sesenta y seis metros» → vista rasante, el macizo sube poquito, regla 2D y sello CERRO DE 700 M.
+
+### 10.4 Para el siguiente juego con mapa de tinta
+- El papel original tal cual, con sus letras.
+- Afín LOCAL por zona.
+- Diorama con `preparar_sepia.py` como modelo.
+- Figuras como medallones 2D con cara.
+- Comprobar la cámara rasante sin `brillo`.
+
+Tiempo medido: las 7 tomas (116 s de 3D) se renderizaron en ~6 min (~12 cuadros/s).

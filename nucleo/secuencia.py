@@ -771,6 +771,16 @@ def _progreso(datos, **cambios):
 
 def video(args):
     import cv2
+    # 3-dic-2026: en paralelo (nucleo/video_paralelo.py) cada tramo usa pocos hilos, como render.py (1 hilo por proceso):
+    # sin esto, 4 tramos × (OpenCV + numba + x264 con todos los núcleos) pasaban el 39 % del tiempo en el núcleo del sistema
+    hilos = os.environ.get("FAB_HILOS")
+    if hilos:
+        cv2.setNumThreads(int(hilos))
+        try:
+            import numba
+            numba.set_num_threads(int(hilos))
+        except Exception:
+            pass
     c = cfg()
     bs = cargar_beats()
     borrador = "--borrador" in args
@@ -794,7 +804,8 @@ def video(args):
     escala = ["-vf", f"scale={int(args[args.index('--ancho') + 1])}:-2"] if "--ancho" in args else []
     preset = args[args.index("--preset") + 1] if "--preset" in args else os.environ.get("FAB_PRESET", "medium")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
-                           "-r", str(FPS), "-i", "-"] + escala + ["-c:v", "libx264", "-preset", preset,
+                           "-r", str(FPS), "-i", "-"] + escala + ["-c:v", "libx264", "-preset", preset]
+                          + (["-threads", os.environ["FAB_X264_HILOS"]] if os.environ.get("FAB_X264_HILOS") else []) + [
                            "-crf", "18" if not escala else "23", "-pix_fmt", "yuv420p", "-movflags", "+faststart", salida],
                           stdin=subprocess.PIPE)
     import secuencia_fx

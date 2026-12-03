@@ -73,8 +73,10 @@ def _icono(icono):
         return None
     if re.match(r"^https?://", icono):
         return icono
-    if os.path.exists(icono):
-        return "file:///" + os.path.abspath(icono).replace("\\", "/")
+    if os.path.exists(icono):   # 3-dic: incrustado (set_content no carga file://: salía un cuadro negro)
+        import base64
+        ext = os.path.splitext(icono)[1].lstrip(".").lower().replace("jpg", "jpeg") or "png"
+        return f"data:image/{ext};base64," + base64.b64encode(open(icono, "rb").read()).decode()
     return f"https://wow.zamimg.com/images/wow/icons/large/{icono.lower()}.jpg"
 
 

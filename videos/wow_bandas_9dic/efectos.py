@@ -176,8 +176,8 @@ _ICONO = {k: v["icono"] for k, v in _json.load(open(os.path.join(_PEG, "_credito
 
 def tar(en, titulo, icono, lineas, calidad="amarillo", dur=5.0, x=.72, size=.46):
     """Ficha de interfaz (tooltip del juego) a la derecha. icono = nombre de Wowhead o slug de pegatina. Va a APOYOS."""
-    if os.path.exists(F(icono)):
-        icono = _ICONO.get(icono, icono)
+    if os.path.exists(F(icono)):   # 3-dic: pegatina sin ícono de Wowhead → su PNG (antes salía un cuadro negro: zamimg 404)
+        icono = _ICONO.get(icono) or os.path.abspath(F(icono))
     return dict(en=en, dur=dur, x=x, size=size, tarjeta=dict(titulo=titulo, calidad=calidad, icono=icono, lineas=lineas))
 
 
@@ -387,8 +387,10 @@ FX = [
     rot(("Veinte jugadores, y trece jefes", -.1), "20 jugadores · 13 jefes", sello="2", dur=3.4),
     rotA(("en la cumbre del Monte", -.1), "Cumbre del Monte Hyjal", dur=1.7),
     rotA(("junto a Nordrassil", -.1), "Nordrassil", "el Árbol del Mundo", dur=3.0),
-    tarjc(541.65, "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=1.75, x=.80, y=.40,
+    tarjc(540.1, "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=3.3, x=.80, y=.40,
           tam=380),
+    # 3-dic (promesa #17): la voz nombra a los dos maestros de vuelo sobre K3; sus nombres en rótulo Atlas (sin re-render de K3)
+    rotA(("Bluebell, al sur de la", -.1), "Bluebell y Fayran Elthas", "maestros de vuelo del Monte Hyjal", dur=4.2),
     pt(("mucho más salvaje que la", -.2), "cima_hyjal_2", "Más salvaje que en Cataclysm", dur=2.9, x=.84, y=.26, tam=300),
     pant("cima_hyjal_1", ("Dentro, el camino no es", -.2), ("Y esa cumbre tiene historia", -.3), zoom=(1.12, 1.0), pan=(.02, 0, -.02, 0),
          nombre="cima_hyjal_1 superficie de la montaña"),
@@ -613,9 +615,9 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="ONYXIA TAMBIÉN COBRA", en="Onyxia también cobra", dur=2.6, tam=110, color="amarillo", y=.16),
     dict(texto="Y LO LOGRAMOS", en="Y lo logramos", dur=2.4, tam=130, color="amarillo", y=.16),
     dict(texto="VICTORIA", en="la cuenta como victoria", dur=2.4, tam=160, color="amarillo", y=.16),
-    dict(texto="NI DELANTE NI DETRÁS", en="ni delante ni detrás", dur=2.4, tam=110, color="rojo", y=.12),
+    dict(texto="NI DELANTE NI DETRÁS", en="ni delante ni detrás", dur=2.4, tam=110, color="rojo", y=.78),
     dict(texto="BANDA ENTERA MUERTA", en="la banda entera muerta", dur=2.4, tam=110, color="amarillo", y=.16),
-    dict(texto="EL QUE ESTÉ EN EL CAMINO, MUERE", en="El que esté en el camino", dur=2.6, tam=80, color="amarillo", y=.12),
+    dict(texto="EL QUE ESTÉ EN EL CAMINO, MUERE", en="El que esté en el camino", dur=2.6, tam=80, color="amarillo", y=.78),
     dict(texto="MUCHAS CRÍAS, ENCÁRGUENSE", en="muchas crías, encárguense", dur=3.0, tam=100, color="rojo", y=.16),
     dict(texto="+25 %", en="curan un veinticinco por ciento", dur=2.6, tam=160, color="amarillo", y=.16),
     dict(texto="+20 % EXTERIORES", en="pegan un veinte por ciento", dur=2.6, tam=120, color="rojo", y=.16),

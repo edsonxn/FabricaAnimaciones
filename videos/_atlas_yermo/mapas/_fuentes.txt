@@ -1,0 +1,12 @@
+yc_original.png  = «Fo3 worldmap.png» de Nukapedia (fallout.fandom.com, imagen base del mapa interactivo «Map:FO3 World Map»):
+                   la textura del mapa del mundo de Fallout 3 que el Pip-Boy 3000 muestra (en el juego se ve teñida del
+                   color del Pip-Boy, verde por defecto). 1634 × 1634 px, gris. Copiada de videos/fo_yermo_capital/mapas/.
+yc_4k.jpg        = la misma, reescalada ×4 con nucleo/atlas3d/reescalar.py (Real-ESRGAN x4plus) → 6144 px.
+yc_pip.jpg       = yc_4k teñida con la rampa de fósforo verde del Pip-Boy (mapas/pipboy.py). Sin letras: el mapa del
+                   Pip-Boy de FO3 no rotula, solo marca con íconos (por eso cada lugar nombrado lleva su marcador).
+Coordenadas      = marcadores del mapa interactivo de la wiki (Map:FO3 World Map, posición en px de la imagen de 1634 px),
+                   ya normalizadas en videos/fo_yermo_capital/mapas/_coords.json (30-nov-2026).
+img/mirelurk.png  = Nukapedia «Mirelurk (Fallout 3)», imagen de la página (Mirelurk.png)
+img/james.png     = Nukapedia «James (Fallout 3)» (Fo3_James.jpeg)
+img/catherine.png = Nukapedia «Catherine (Fallout 3)» (FO3CatherineInGameHeadshot.jpg)
+pegatinas de videos/fo_yermo_capital/pegatinas (c14_prime, c4_bigsley, c4_deacon, c1_owyn, c9_cromwell, c4_acuapura, c8_enclave, c3_ciudadela): fuentes en su _fuentes.txt

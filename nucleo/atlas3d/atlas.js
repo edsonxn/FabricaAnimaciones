@@ -348,7 +348,8 @@ function capaRuta(c) {                     // línea punteada sobre el terreno q
   }
   let cabeza = null;
   if (c.punta !== false) {
-    cabeza = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,90,70,1)', 'rgba(255,40,20,0)'),
+    // `puntaColor`/`puntaColor2` (2-dic, _atlas_yermo): color de la cabeza luminosa; sin ellos, la roja de siempre
+    cabeza = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial(c.puntaColor || 'rgba(255,90,70,1)', c.puntaColor2 || 'rgba(255,40,20,0)'),
       blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
     scene.add(cabeza);
   }

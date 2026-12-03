@@ -728,7 +728,7 @@ Lo que cambia es la PIEL del canal y de dónde salen el papel y el diorama. Arch
 - Marcadores anclados en lugar de letras.
 - El acabado de pantalla del juego, en el montaje.
 
-Tiempo medido: las 7 tomas (135 s de 3D) se renderizaron en ~4,5 min.
+Tiempos medidos: las 7 tomas (135 s de 3D) en ~4,5 min; el montaje (interfaz 2D + acabado CRT + mezcla) en ~15 min, solo CPU.
 
 ## 10. ADAPTACIÓN A OTRO JUEGO: SKYRIM (PERGAMINO NÓRDICO) — demo `videos/_atlas_tamriel/` (2-dic-2026)
 Demo de 1:56 para Crónicas de Tamriel, NO subida: «La Garganta del Mundo». Voz del Profeta (8 de 10).

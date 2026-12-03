@@ -14,7 +14,7 @@ import sys
 import time
 
 PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|todo)\b|reescalar\.py|_voz\.py|[\\/]voz\.py"
-                    r"|whisper|videos[\\/][^\\/\s\"]+[\\/]montaje\.py", re.I)
+                    r"|whisper|videos[\\/][^\\/\s\"]+[\\/]montaje\.py|videos[\\/][^\\/\s\"]+[\\/]codigo[\\/]render\.py", re.I)
 
 
 def ocupado(yo):

@@ -58,7 +58,7 @@ SECUENCIA = dict(
     transicion="slideleft",
     fundido=0.35,
     ambiente=0.0,
-    ambiente_por={},
+    ambiente_por={"scene-166": 1.0},   # cita ORIGINAL «Many whelps! Now, handle it!» (l7GoGIwLvhg, solo 1421,25-1424,85 s; _cita_whelps.py)
     recorte_por={},   # se mide con las hojas de clips (previews/_rec), como en wow_ajustes_macros
     yt=dict(sufijo="World of Warcraft", min_s=90, max_min=240, alto=1080, evitar_canales=[]),
 )

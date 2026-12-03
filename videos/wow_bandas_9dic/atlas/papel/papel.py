@@ -30,6 +30,9 @@ PINT = {"kalimdor": ("kalimdor_original.jpg", "kalimdor_4k.jpg", (330, 40, 760, 
 ROTULOS = {"kalimdor": [(205, 125, 355, 222), (745, 345, 875, 440)],
            "reinos_este": [(210, 285, 352, 350), (690, 248, 830, 302)]}
 # rótulos de CONTINENTE (sobre la tierra; de cerca son letras gigantes): se borran solo los trazos oscuros de las letras
+# 2-dic (el usuario, con un cuadro de la referencia: «mira, el mapa es el del juego original»): las letras gigantes del
+# continente SE QUEDAN, como en «Azeroth Mapped Out». BORRAR_LETRAS = True vuelve a quitarlas.
+BORRAR_LETRAS = False
 LETRAS = {"kalimdor": [(362, 322, 652, 360)], "reinos_este": [(376, 372, 590, 446)]}
 MAR_LIMPIO = {"kalimdor": (770, 90, 950, 280), "reinos_este": (790, 340, 970, 520)}   # px de la pintura original
 MR = RECTS["mundo_ruta"]["rect"]          # mundo_ruta.jpg = lienzo [[12000, 8500], [42500, 25656]] a 3812 px
@@ -94,7 +97,7 @@ def limpias(aj):
         Lq = cv2.cvtColor(peq0, cv2.COLOR_BGR2LAB)[..., 0].astype(np.float32) / 255
         oscuro = (Lq < cv2.GaussianBlur(Lq, (0, 0), 5) - .025).astype(np.uint8)
         mq = np.zeros((h0, w0), np.uint8)
-        for x0, y0, x1, y1 in LETRAS[n]:
+        for x0, y0, x1, y1 in (LETRAS[n] if BORRAR_LETRAS else []):
             mq[y0:y1, x0:x1] = oscuro[y0:y1, x0:x1]
         mq = cv2.dilate(mq, np.ones((3, 3), np.uint8), iterations=3) * 255
         m = np.maximum(m, cv2.resize(mq, (im.shape[1], im.shape[0]), interpolation=cv2.INTER_NEAREST))

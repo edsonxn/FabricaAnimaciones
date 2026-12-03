@@ -1,0 +1,621 @@
+{
+ "_nota": "rect de cada mapa M de zona en el LIENZO del mapa mundial de Wowhead Forever (el mapa M de 1024x683 cubre el rect entero: lienzo X = x0 + u·(x1 − x0)); pines_tooltip = coordenada del tooltip del PNJ contra su pin pasado por el rect (error en % del ancho de la zona); costa_desplazamiento_pct = du, dv del mapa M contra las costas de las teselas 3D. Lo usa atlas/papel/losas.py → <rect>_losas.jpg.",
+ "zonas": {
+  "hyjal": {
+   "area": 616,
+   "mapa": "mapas/hyjal.jpg",
+   "mapa_hd": "mapas/hyjal_4k.jpg",
+   "rect": [
+    [
+     17270,
+     10332
+    ],
+    [
+     20604,
+     12554
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "pines_tooltip": [
+    {
+     "pin": "bluebell",
+     "tooltip": [
+      55.0,
+      82.8
+     ],
+     "pin_en_mapa": [
+      55.0,
+      82.8
+     ],
+     "error_pct_ancho": 0.0
+    },
+    {
+     "pin": "fayran",
+     "tooltip": [
+      68.6,
+      44.0
+     ],
+     "pin_en_mapa": [
+      68.6,
+      44.0
+     ],
+     "error_pct_ancho": 0.0
+    }
+   ],
+   "pines_sobre_dibujo": [
+    {
+     "pin": "cumbre_eternidad",
+     "dibujo": "rótulo SUMMIT OF ETERNITY (el pin es el del rótulo de subzona)",
+     "error_aprox_pct": 2.5
+    }
+   ]
+  },
+  "cuna_invierno": {
+   "area": 618,
+   "mapa": "mapas/cuna_invierno.jpg",
+   "mapa_hd": "mapas/cuna_invierno_4k.jpg",
+   "rect": [
+    [
+     16688,
+     8192
+    ],
+    [
+     23504,
+     12736
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "costa_desplazamiento_pct": [
+    0.33,
+    -0.25
+   ],
+   "pines_sobre_dibujo": [
+    {
+     "pin": "vista_eterna",
+     "dibujo": "pueblo de VISTA ETERNA",
+     "error_aprox_pct": 1.4
+    }
+   ]
+  },
+  "azshara": {
+   "area": 16,
+   "mapa": "mapas/azshara.jpg",
+   "mapa_hd": "mapas/azshara_4k.jpg",
+   "rect": [
+    [
+     19530,
+     11256
+    ],
+    [
+     24398,
+     14502
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "costa_desplazamiento_pct": [
+    -0.33,
+    0.0
+   ]
+  },
+  "durotar": {
+   "area": 14,
+   "mapa": "mapas/durotar.jpg",
+   "mapa_hd": "mapas/durotar.jpg",
+   "rect": [
+    [
+     18268,
+     14648
+    ],
+    [
+     23344,
+     18032
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)"
+  },
+  "desolace": {
+   "area": 405,
+   "mapa": "mapas/desolace.jpg",
+   "mapa_hd": "mapas/desolace.jpg",
+   "rect": [
+    [
+     12320,
+     15950
+    ],
+    [
+     16636,
+     18828
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "costa_desplazamiento_pct": [
+    0.83,
+    -1.25
+   ]
+  },
+  "marjal": {
+   "area": 15,
+   "mapa": "mapas/marjal.jpg",
+   "mapa_hd": "mapas/marjal_4k.jpg",
+   "rect": [
+    [
+     17320,
+     18336
+    ],
+    [
+     22360,
+     21696
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "pines_tooltip": [
+    {
+     "pin": "brasaliza",
+     "tooltip": [
+      56.8,
+      87.4
+     ],
+     "pin_en_mapa": [
+      56.6,
+      87.6
+     ],
+     "error_pct_ancho": 0.24
+    }
+   ],
+   "costa_desplazamiento_pct": [
+    0.0,
+    -0.25
+   ],
+   "pines_sobre_dibujo": [
+    {
+     "pin": "theramore",
+     "dibujo": "ISLA THERAMORE",
+     "error_aprox_pct": 0.5
+    },
+    {
+     "pin": "guarida_onyxia",
+     "dibujo": "CIÉNAGA DE LOS DRAGONES",
+     "error_aprox_pct": 0.5
+    }
+   ]
+  },
+  "tanaris": {
+   "area": 440,
+   "mapa": "mapas/tanaris.jpg",
+   "mapa_hd": "mapas/tanaris.jpg",
+   "rect": [
+    [
+     16594,
+     22024
+    ],
+    [
+     23218,
+     26440
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "costa_desplazamiento_pct": [
+    0.83,
+    -2.25
+   ],
+   "pines_sobre_dibujo": [
+    {
+     "pin": "chronalis",
+     "dibujo": "CAVERNAS DEL TIEMPO",
+     "error_aprox_pct": 0.5
+    }
+   ]
+  },
+  "elwynn": {
+   "area": 12,
+   "mapa": "mapas/elwynn.jpg",
+   "mapa_hd": "mapas/elwynn_4k.jpg",
+   "rect": [
+    [
+     35902,
+     21958
+    ],
+    [
+     39234,
+     24180
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)"
+  },
+  "crestagrana": {
+   "area": 44,
+   "mapa": "mapas/crestagrana.jpg",
+   "mapa_hd": "mapas/crestagrana_4k.jpg",
+   "rect": [
+    [
+     38990,
+     22568
+    ],
+    [
+     41074,
+     23958
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "pines_tooltip": [
+    {
+     "pin": "solomon",
+     "tooltip": [
+      30.0,
+      44.2
+     ],
+     "pin_en_mapa": [
+      30.0,
+      44.2
+     ],
+     "error_pct_ancho": 0.0
+    }
+   ],
+   "pines_sobre_dibujo": [
+    {
+     "pin": "villa_lago",
+     "dibujo": "rótulo y casas de VILLA DEL LAGO",
+     "error_aprox_pct": 0.7
+    }
+   ]
+  },
+  "estepas": {
+   "area": 46,
+   "mapa": "mapas/estepas.jpg",
+   "mapa_hd": "mapas/estepas_4k.jpg",
+   "rect": [
+    [
+     37632,
+     21086
+    ],
+    [
+     40444,
+     22960
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "pines_tooltip": [
+    {
+     "pin": "helendis",
+     "tooltip": [
+      85.6,
+      69.0
+     ],
+     "pin_en_mapa": [
+      85.6,
+      69.0
+     ],
+     "error_pct_ancho": 0.0
+    },
+    {
+     "pin": "maxwell",
+     "tooltip": [
+      84.6,
+      68.8
+     ],
+     "pin_en_mapa": [
+      84.6,
+      68.8
+     ],
+     "error_pct_ancho": 0.0
+    }
+   ]
+  },
+  "peste_oeste": {
+   "area": 28,
+   "mapa": "mapas/peste_oeste.jpg",
+   "mapa_hd": "mapas/peste_oeste.jpg",
+   "rect": [
+    [
+     36976,
+     11104
+    ],
+    [
+     41104,
+     13856
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "pines_tooltip": [
+    {
+     "pin": "myranda",
+     "tooltip": [
+      50.8,
+      77.8
+     ],
+     "pin_en_mapa": [
+      50.8,
+      77.8
+     ],
+     "error_pct_ancho": 0.0
+    }
+   ],
+   "costa_desplazamiento_pct": [
+    -0.17,
+    0.75
+   ]
+  },
+  "pantano_penas": {
+   "area": 8,
+   "mapa": "mapas/pantano_penas.jpg",
+   "mapa_hd": "mapas/pantano_penas.jpg",
+   "rect": [
+    [
+     39510,
+     23572
+    ],
+    [
+     41712,
+     25040
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)"
+  },
+  "humedales": {
+   "area": 11,
+   "mapa": "mapas/humedales.jpg",
+   "mapa_hd": "mapas/humedales.jpg",
+   "rect": [
+    [
+     37750,
+     16398
+    ],
+    [
+     41720,
+     19044
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "costa_desplazamiento_pct": [
+    0.33,
+    -0.25
+   ],
+   "pines_sobre_dibujo": [
+    {
+     "pin": "axtroz",
+     "dibujo": "GRIM BATOL",
+     "error_aprox_pct": 0.5
+    }
+   ]
+  },
+  "inhospitas": {
+   "area": 3,
+   "mapa": "mapas/inhospitas.jpg",
+   "mapa_hd": "mapas/inhospitas.jpg",
+   "rect": [
+    [
+     39372,
+     19990
+    ],
+    [
+     41760,
+     21582
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)",
+   "pines_tooltip": [
+    {
+     "pin": "dientegore",
+     "tooltip": [
+      5.8,
+      47.6
+     ],
+     "pin_en_mapa": [
+      5.8,
+      47.4
+     ],
+     "error_pct_ancho": 0.13
+    }
+   ],
+   "pines_sobre_dibujo": [
+    {
+     "pin": "kargath",
+     "dibujo": "KARGATH",
+     "error_aprox_pct": 2.0
+    }
+   ]
+  },
+  "garganta": {
+   "area": 51,
+   "mapa": "mapas/garganta_fuego.jpg",
+   "mapa_hd": "mapas/garganta_fuego.jpg",
+   "rect": [
+    [
+     37686,
+     20192
+    ],
+    [
+     39828,
+     21620
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)"
+  },
+  "alterac": {
+   "area": 36,
+   "mapa": "mapas/alterac.jpg",
+   "mapa_hd": "mapas/alterac.jpg",
+   "rect": [
+    [
+     36624,
+     12896
+    ],
+    [
+     39312,
+     14688
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)"
+  },
+  "loch_modan": {
+   "area": 38,
+   "mapa": "mapas/loch_modan.jpg",
+   "mapa_hd": "mapas/loch_modan.jpg",
+   "rect": [
+    [
+     39290,
+     18644
+    ],
+    [
+     41938,
+     20410
+    ]
+   ],
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)"
+  }
+ },
+ "losas": {
+  "norte_kalimdor": {
+   "archivo": "atlas/papel/norte_kalimdor_losas.jpg",
+   "tam": [
+    3750,
+    2109
+   ],
+   "zonas": {
+    "hyjal": {
+     "mapa": "hyjal",
+     "px": 1567824,
+     "en_su_mapa": 0.781
+    },
+    "cuna_invierno": {
+     "mapa": "cuna_invierno",
+     "px": 1775775,
+     "en_su_mapa": 0.989
+    },
+    "azshara": {
+     "mapa": "azshara",
+     "px": 581254,
+     "en_su_mapa": 1.0
+    }
+   }
+  },
+  "reinos_sur": {
+   "archivo": "atlas/papel/reinos_sur_losas.jpg",
+   "tam": [
+    3200,
+    1800
+   ],
+   "zonas": {
+    "elwynn": {
+     "mapa": "elwynn",
+     "px": 807488,
+     "en_su_mapa": 0.998
+    },
+    "crestagrana": {
+     "mapa": "crestagrana",
+     "px": 596961,
+     "en_su_mapa": 0.724
+    },
+    "estepas": {
+     "mapa": "estepas",
+     "px": 742038,
+     "en_su_mapa": 0.944
+    },
+    "humedales": {
+     "mapa": null,
+     "px": 28476,
+     "en_su_mapa": 0.0
+    },
+    "inhospitas": {
+     "mapa": "inhospitas",
+     "px": 646530,
+     "en_su_mapa": 0.843
+    },
+    "garganta": {
+     "mapa": "garganta",
+     "px": 271759,
+     "en_su_mapa": 0.969
+    }
+   }
+  },
+  "mundo_ruta": {
+   "archivo": "atlas/papel/mundo_ruta_losas.jpg",
+   "tam": [
+    3812,
+    2144
+   ],
+   "zonas": {
+    "hyjal": {
+     "mapa": "hyjal",
+     "px": 100969,
+     "en_su_mapa": 0.763
+    },
+    "cuna_invierno": {
+     "mapa": "cuna_invierno",
+     "px": 129476,
+     "en_su_mapa": 0.994
+    },
+    "azshara": {
+     "mapa": "azshara",
+     "px": 59626,
+     "en_su_mapa": 1.0
+    },
+    "durotar": {
+     "mapa": "durotar",
+     "px": 23568,
+     "en_su_mapa": 0.628
+    },
+    "desolace": {
+     "mapa": "desolace",
+     "px": 87274,
+     "en_su_mapa": 0.971
+    },
+    "marjal": {
+     "mapa": "marjal",
+     "px": 34957,
+     "en_su_mapa": 1.0
+    },
+    "tanaris": {
+     "mapa": "tanaris",
+     "px": 119114,
+     "en_su_mapa": 0.99
+    },
+    "elwynn": {
+     "mapa": "elwynn",
+     "px": 63068,
+     "en_su_mapa": 0.999
+    },
+    "crestagrana": {
+     "mapa": "crestagrana",
+     "px": 50583,
+     "en_su_mapa": 0.734
+    },
+    "estepas": {
+     "mapa": "estepas",
+     "px": 46719,
+     "en_su_mapa": 0.946
+    },
+    "peste_oeste": {
+     "mapa": "peste_oeste",
+     "px": 31504,
+     "en_su_mapa": 0.474
+    },
+    "pantano_penas": {
+     "mapa": "pantano_penas",
+     "px": 23462,
+     "en_su_mapa": 1.0
+    },
+    "humedales": {
+     "mapa": "humedales",
+     "px": 102686,
+     "en_su_mapa": 0.812
+    },
+    "inhospitas": {
+     "mapa": "inhospitas",
+     "px": 40684,
+     "en_su_mapa": 0.863
+    },
+    "garganta": {
+     "mapa": "garganta",
+     "px": 17191,
+     "en_su_mapa": 0.978
+    },
+    "k8_peste": {
+     "mapa": "peste_oeste",
+     "px": 82085,
+     "en_su_mapa": 0.995
+    }
+   }
+  }
+ }
+}

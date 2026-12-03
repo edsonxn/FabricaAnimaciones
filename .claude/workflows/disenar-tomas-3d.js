@@ -78,7 +78,7 @@ Usa SOLO capas y parámetros que existan en atlas.js; si tu improvisación pide 
 
 const revisar = (d, t) => !d ? null : !A.revisor ? d : agent(`Eres REVISOR del código de la toma ${t.id} de ${A.video}. Abre los archivos reales y comprueba: cada capa/parámetro existe en atlas.js (o en el JS nuevo, que debe ser válido); helpers de tomas.py con su firma real; cada W/F usa claves y palabras que EXISTEN (compruébalo con python); tiempos dentro del tramo; u,v de lo nombrado donde está en su mapa (recorta a 640 px y mira); rutas de archivos existen; reglas (nada de corte lateral genérico, letras del papel intactas, mapa original, ≥ 1 improvisación, todo lo nombrado se ve); nombres no definidos. Devuelve el código corregido completo.
 ${CONTEXTO}
-DISEÑO: ${JSON.stringify(d)}`, { label: `revisar:${t.id}`, phase: 'Revisión', schema: REVISADO })
+DISEÑO: ${JSON.stringify(d)}`, { label: `revisar:${t.id}`, phase: 'Revisión', schema: REVISADO }).then(r => r ? { ...d, ...r } : d)   // conserva tomas_nuevas/direccion del director
 
 const hechos = await pipeline(A.tomas, dirigir, revisar)
 const paquete = A.tomas.map((t, i) => ({ id: t.id, v: hechos[i] })).filter(x => x.v)

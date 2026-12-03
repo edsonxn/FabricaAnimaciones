@@ -40,4 +40,9 @@ Scripts en `.claude/workflows/` (cada uno trae en su cabecera los `args` y qué 
 ## Bitácora (anotar al cerrar cada video: flujo, duración, qué encontró, qué cambiar en su script)
 
 - 2-dic-2026 · `wow_bandas_9dic` · primera corrida del diseño de tomas (antecesor de `disenar-tomas-3d`, `wf_c131fefc-58a`):
-  cortada por el límite de 5 h; relanzada con reutilización de carpetas de trabajo e imágenes a ≤ 640 px. Resultado: (pendiente).
+  cortada por el límite de 5 h; relanzada con reutilización de carpetas de trabajo e imágenes a ≤ 640 px. Resultado (3-dic 00:23): 36 agentes, 8,2 M de tokens, 2 h 16 min; 12 tomas con código (`videos/wow_bandas_9dic/atlas/_dirigir/resultado/`). El revisor
+  arregló en todas: ★ faltante, huecos > 6 s, choques de nombre en atlas.js (con capas de OTRA sesión: `capaHuellas` de Tamriel),
+  claves fuera de la toma, letras del papel partidas, sombras flotando, diorama sin el gris del papel. El crítico pidió cambiar 11 de 12
+  (reciclaje de escenas del video anterior y entre tomas; nombres de capa repetidos entre tomas). Cambios al script: las trampas
+  van ahora en `disenar-tomas-3d.js` (CONTEXTO) y el `revisar` devuelve solo código: guardar también `direccion`/`tomas_nuevas`
+  del director (se pierden en `final`; salen del journal).

@@ -37,6 +37,25 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       recortado | sin_usar | cambiado | rescatado | custom; rojo -> imagen a B/N), marca 1 = motivo
   carpeta(ruta, archivos, resalta)    (29-nov-2026) EXPLORADOR DE ARCHIVOS del juego: filas (nombre, tamano, etiqueta) con icono
                                       de extension, una por marca; las resaltadas en ambar con etiqueta roja; `nota` al final
+  --- 3-dic-2026, cod_villanos_zombies (R48; cuadros de prueba en videos/cod_villanos_zombies/previews/anim_nueva_*.jpg):
+  misteriosa(tiradas, thundergun, oso) LA CAJA MISTERIOSA REPARTE FINALES (panel de esquina): la Caja cae y abre, haz blanco
+                                      frío, ruleta de 4 siluetas y la tarjeta de cada villano cae en su marca; efectos eter |
+                                      chip | traga | bufanda; el osito se ríe y la Caja se va
+  bobina(atrapados, quien, dueno, modo) BOBINA DE CINE Y FRASCO DE ALMAS: los retratos entran como fotogramas en la tira y el
+                                      frasco se llena; sello «ATRAPADOS N»; modo="banda" = tira horizontal baja (y≈.80)
+  remitente(carta, firma, firma_real, autor, foto, de, para, …) CARTA EN BOLSA DE PRUEBAS: la firma de quien «escribe» se
+                                      tacha y se revela el AUTOR REAL (retrato), línea al retrato verdadero, noches que pasan
+                                      (`horas`) y remate; pastilla RECREACIÓN siempre visible
+  rastreo(cuerpos, salvas, testigo, cuenta) PANEL DE TRAYECTORIAS: salvas de cohetes entre dos cuerpos (Luna ⇄ Tierra) con
+                                      su juego/portada y caras; la 2.ª salva es el REFLEJO invertido; testigo con piloto
+                                      «● AL AIRE» y cuenta atrás congelada; rebobinado VHS; acaba en minimapa sobre el clip
+  operador(nombre, foto, restos_cuadro, resto, …) DE RESTOS A OPERADOR: escuadras ámbar sobre lo que queda (sombrero, gafas)
+                                      en el cuadro real, sello gris de ARCHIVO, fundición hacia abajo con gotas, tarjeta del
+                                      cameo, menú de OPERADORES con la tile NUEVA, barra de vida de jefe y línea de desbloqueo
+  sensor(titulo, sujetos, pasos, modo, inicio) SENSOR DE LATIDOS CON PORTAL: abanico de fósforo con barrido, portal ámbar y
+                                      franja «al otro lado»; camafeos con cara; interruptor del PROYECTOR; pasos aparece/entra/
+                                      sale/queda/objeto/cruza/aviso/apaga/cara/rotulo/destella; modos vivo | registro |
+                                      emergencia; el ÚNICO con apagón CRT + clic + «SEÑAL PERDIDA» (velo .65 a cuadro entero)
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -328,7 +347,8 @@ def radio(indicativo, texto="", origen="RADIO / CANAL TÁCTICO", w=900):
     """Transmisión de radio: indicativo grande en verde de visión nocturna, onda que vibra mientras «habla», texto debajo."""
     h = 220 if texto else 170
     fo = fuente("mb", 22)
-    fi = ajustar(indicativo.upper(), "b", 68, w - 420, peso="Bold Condensed")   # 29-nov-2026: deja sitio a la onda (antes la pisaba)
+    fi = ajustar(indicativo.upper(), "b", 68, w - 420 - 3 * len(indicativo), peso="Bold Condensed")   # deja sitio a la onda
+    # (29-nov-2026; 3-dic: descuenta también el track=2 de cada letra, que `ajustar` no mide y hacía tocar la onda)
     ft = ajustar(texto, "b", 32, w - 120, peso="Light Condensed") if texto else None
     rng = np.random.default_rng(len(indicativo))
     fases = rng.uniform(0, 6.28, 64)
@@ -636,7 +656,7 @@ def marcador(nombre, metros=40, sub=None):
     y baja, nombre encima y la distancia que BAJA hasta llegar («12 m» → «0 m»). Ponerlo con x/y sobre el objeto."""
     fn_ = ajustar(nombre.upper(), "b", 40, 520, peso="Bold Condensed")
     fd = fuente("mb", 28)
-    fs = ajustar(sub, "b", 26, 520, peso="Light Condensed") if sub else None
+    fs = ajustar(sub, "b", 34, 560, peso="SemiBold Condensed") if sub else None   # 3-dic: antes 26 Light (no se leía)
     W, H = 600, 330
 
     def fn(dt, dur, marcas):
@@ -654,7 +674,8 @@ def marcador(nombre, metros=40, sub=None):
         m = max(0, int(round(metros * (1 - _eo(dt / max(.5, dur * .75))))))
         _txt(d, (cx, cy + 58), f"{m} m", fd, AMBAR, "mm", a)
         if fs:
-            _txt(d, (cx, cy + 96), sub, fs, HUESO, "mm", a * .9)
+            _txt(d, (cx + 2, cy + 102), sub, fs, OSCURO, "mm", a * .85)              # sombra: el clip se mueve debajo
+            _txt(d, (cx, cy + 100), sub, fs, HUESO, "mm", a)
         return _bgra(im, 1.0)
     return fn
 
@@ -1415,4 +1436,2440 @@ def carpeta(ruta, archivos, resalta=(), nota=None, w=1120, cols=("NOMBRE", "TAMA
             if u > 0:
                 _txt(d, (M + w / 2, M + h - 36), nota.upper(), fno, ROJO, "mm", 255 * u, track=2)
         return _salida(im, dt, dur)
+    return fn
+
+
+# ================================================================== 3-dic-2026 (cod_villanos_zombies): MG nuevos (R48)
+# Ayudas comunes de las seis piezas de este bloque (misteriosa, bobina, remitente, rastreo, operador, sensor).
+FRIO = (226, 238, 255)          # haz de la Caja Misteriosa: SIEMPRE blanco frío (el cono cálido es del proyector)
+SEPIA = (222, 196, 150)
+
+
+def _llena(marcas, n, t0=.5, paso=.8):
+    """Completa la lista de marcas hasta n (si faltan, una cada `paso` s desde la última o desde `t0`)."""
+    mk = [float(m) for m in (marcas or [])]
+    while len(mk) < n:
+        mk.append((mk[-1] + paso) if mk else t0)
+    return mk
+
+
+def _desde(dt, t):
+    """Segundos desde la marca t (negativo si aún no llega)."""
+    return dt - t
+
+
+def _gamma(im, g=.7, ganancia=1.0):
+    """Aclara un retrato oscuro (g < 1 sube las sombras) sin quemar las luces."""
+    a = np.asarray(im.convert("RGBA")).astype(np.float32)
+    a[..., :3] = np.clip(255 * ((a[..., :3] / 255) ** g) * ganancia, 0, 255)
+    return Image.fromarray(a.astype(np.uint8), "RGBA")
+
+
+def _tono(im, modo="bn", k=1.0):
+    """«bn» blanco y negro · «sepia» película vieja · «nv» fósforo verde de visión nocturna. k = cuánto."""
+    im = im.convert("RGBA")
+    g = np.asarray(im.convert("L")).astype(np.float32) / 255
+    a = np.asarray(im).astype(np.float32)
+    if modo == "bn":
+        t = np.stack([g * 255] * 3, -1)
+    elif modo == "sepia":
+        t = np.stack([g * SEPIA[0] * 1.08, g * SEPIA[1] * 1.0, g * SEPIA[2] * .86], -1) + 10
+    else:
+        t = np.stack([g * 90, g * 255, g * 120], -1)
+    a[..., :3] = a[..., :3] * (1 - k) + np.clip(t, 0, 255) * k
+    return Image.fromarray(a.astype(np.uint8), "RGBA")
+
+
+def _alfa(im, k):
+    """Copia con la opacidad multiplicada por k."""
+    if k >= .999:
+        return im
+    im = im.copy()
+    im.putalpha(im.getchannel("A").point(lambda v: int(v * max(0.0, k))))
+    return im
+
+
+def _cuadrada(ruta, lado, arriba=.0, gamma=None, caja=None):
+    """Retrato cuadrado para una casilla: como `_retrato` (cara visible, recorte por arriba) y, si se pide, aclarado.
+    `arriba` = fracción del alto que se salta antes de recortar (p. ej. para dejar fuera una gorra con insignia).
+    `caja` = (x0, y0, x1, y1) en fracciones de la imagen: recorte previo (p. ej. bajar el cuadro para que entre la bufanda)."""
+    im = Image.open(ruta).convert("RGBA")
+    if caja:
+        w, h = im.size
+        im = im.crop((int(caja[0] * w), int(caja[1] * h), int(caja[2] * w), int(caja[3] * h)))
+    if arriba:
+        w, h = im.size
+        im = im.crop((0, int(h * arriba), w, h))
+    w, h = im.size
+    if h > w * 1.05:
+        im = im.crop((0, 0, w, int(w * 1.05)))
+    elif w > h * 1.05:
+        c = (w - h) // 2
+        im = im.crop((c, 0, c + h, h))
+    fondo = Image.new("RGBA", im.size, OSCURO + (255,))
+    fondo.alpha_composite(im)
+    fondo = fondo.resize((lado, max(1, int(lado * fondo.height / fondo.width))), Image.LANCZOS).crop((0, 0, lado, lado))
+    return _gamma(fondo, gamma) if gamma else fondo
+
+
+def _bezier(p0, p1, p2, p3, n=40):
+    out = []
+    for i in range(n + 1):
+        t = i / n
+        a, b, c, e = (1 - t) ** 3, 3 * t * (1 - t) ** 2, 3 * t * t * (1 - t), t ** 3
+        out.append((a * p0[0] + b * p1[0] + c * p2[0] + e * p3[0], a * p0[1] + b * p1[1] + c * p2[1] + e * p3[1]))
+    return out
+
+
+def _brillo(im, radio=8, k=1.0):
+    """Halo suave del propio dibujo (para siluetas que brillan)."""
+    h = im.filter(ImageFilter.GaussianBlur(radio))
+    out = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    out.alpha_composite(_alfa(h, k))
+    out.alpha_composite(im)
+    return out
+
+
+def _pizza(lado, trazo=None, k=1.0, ancho=4):
+    """Porción de pizza dibujada (no hay foto que la enseñe): a color, o solo el TRAZO de un color (fósforo del sensor)
+    que se dibuja hasta la fracción k."""
+    im = Image.new("RGBA", (lado, lado), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    L = lado
+    punta, iz, de = (L * .5, L * .94), (L * .08, L * .22), (L * .92, L * .22)
+    arco = [(L * .5 + L * .46 * math.cos(math.radians(a)), L * .26 - L * .12 * math.sin(math.radians(a)))
+            for a in range(180, -1, -10)]
+    pep = [(L * .38, L * .36, L * .07), (L * .6, L * .34, L * .065), (L * .5, L * .55, L * .06), (L * .44, L * .73, L * .045)]
+    if trazo is None:
+        d.polygon([iz] + arco + [de, punta], fill=(246, 196, 84, 255))
+        d.line(arco, fill=(196, 128, 58, 255), width=int(L * .09), joint="curve")
+        for x, y, r in pep:
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(186, 52, 40, 255))
+            d.ellipse((x - r * .45, y - r * .55, x - r * .05, y - r * .15), fill=(220, 100, 80, 255))
+        return im
+    camino = [punta, iz] + arco + [de, punta]
+    tot = sum(math.dist(camino[i], camino[i + 1]) for i in range(len(camino) - 1))
+    queda = tot * max(0.0, min(1.0, k))
+    for i in range(len(camino) - 1):
+        a, b = camino[i], camino[i + 1]
+        s = math.dist(a, b)
+        if queda <= 0:
+            break
+        f = min(1.0, queda / s)
+        d.line([a, (a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f)], fill=trazo + (255,), width=ancho)
+        queda -= s
+    if k >= .7:
+        for x, y, r in pep:
+            d.ellipse((x - r, y - r, x + r, y + r), outline=trazo + (int(255 * min(1, (k - .7) / .3)),), width=max(2, ancho - 1))
+    return im
+
+
+# ------------------------------------------------------------------ C.misteriosa: la Caja Misteriosa reparte finales
+def _arma(tipo, w, h, thundergun=None):
+    """Silueta BLANCA (sin nombre) de lo que sale en la ruleta de la Caja: raygun | thundergun | wunderwaffe | mono."""
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    c = FRIO + (255,)
+    if tipo == "thundergun" and thundergun:
+        try:
+            src = Image.open(thundergun).convert("L")
+            src.thumbnail((w, h))
+            a = src.point(lambda v: 0 if v < 34 else min(255, (v - 34) * 6))
+            sil = Image.new("RGBA", src.size, c)
+            sil.putalpha(a.filter(ImageFilter.MedianFilter(3)))
+            im.alpha_composite(sil, ((w - src.width) // 2, (h - src.height) // 2))
+            return im
+        except Exception:
+            tipo = "raygun"
+    if tipo == "raygun":
+        d.rounded_rectangle((w * .14, h * .30, w * .70, h * .56), radius=int(h * .12), fill=c)
+        d.ellipse((w * .64, h * .22, w * .86, h * .64), fill=c)
+        d.rectangle((w * .84, h * .38, w * .96, h * .48), fill=c)
+        d.polygon([(w * .30, h * .54), (w * .46, h * .54), (w * .40, h * .94), (w * .26, h * .94)], fill=c)
+        for k in range(3):
+            x = w * (.22 + k * .13)
+            d.polygon([(x, h * .30), (x + w * .07, h * .30), (x + w * .035, h * .14)], fill=c)
+    elif tipo == "wunderwaffe":
+        d.polygon([(w * .02, h * .52), (w * .24, h * .44), (w * .24, h * .66), (w * .06, h * .78)], fill=c)
+        d.rectangle((w * .22, h * .46, w * .96, h * .58), fill=c)
+        d.polygon([(w * .34, h * .58), (w * .44, h * .58), (w * .40, h * .86), (w * .31, h * .86)], fill=c)
+        for k in range(3):
+            x = w * (.46 + k * .14)
+            d.ellipse((x - h * .11, h * .18, x + h * .11, h * .44), fill=c)
+            d.rectangle((x - h * .04, h * .40, x + h * .04, h * .48), fill=c)
+    else:                                                   # mono con platillos
+        cx = w * .5
+        d.ellipse((cx - h * .16, h * .10, cx + h * .16, h * .40), fill=c)
+        d.ellipse((cx - h * .25, h * .16, cx - h * .12, h * .30), fill=c)
+        d.ellipse((cx + h * .12, h * .16, cx + h * .25, h * .30), fill=c)
+        d.polygon([(cx - h * .07, h * .02), (cx + h * .07, h * .02), (cx + h * .09, h * .12), (cx - h * .09, h * .12)], fill=c)
+        d.ellipse((cx - h * .20, h * .38, cx + h * .20, h * .86), fill=c)
+        for s in (-1, 1):
+            d.line([(cx + s * h * .16, h * .50), (cx + s * h * .42, h * .44)], fill=c, width=int(h * .07))
+            d.ellipse((cx + s * h * .42 - h * .14, h * .26, cx + s * h * .42 + h * .14, h * .62), outline=c, width=int(h * .05))
+    return im
+
+
+def _oso(lado):
+    """El osito de peluche de la Caja (cuando se va): silueta hueso con sombra."""
+    im = Image.new("RGBA", (lado, lado), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    L = lado
+    piel, osc = (196, 150, 96, 255), (120, 84, 50, 255)
+    for (x, y, r) in ((.30, .14, .10), (.70, .14, .10)):
+        d.ellipse((L * (x - r), L * (y - r), L * (x + r), L * (y + r)), fill=piel, outline=osc, width=3)
+    d.ellipse((L * .18, L * .48, L * .82, L * .98), fill=piel, outline=osc, width=3)
+    for (x, y, r) in ((.16, .62, .11), (.84, .62, .11), (.28, .90, .12), (.72, .90, .12)):
+        d.ellipse((L * (x - r), L * (y - r), L * (x + r), L * (y + r)), fill=piel, outline=osc, width=3)
+    d.ellipse((L * .22, L * .08, L * .78, L * .56), fill=piel, outline=osc, width=3)
+    d.ellipse((L * .38, L * .30, L * .62, L * .48), fill=(226, 196, 150, 255))
+    d.ellipse((L * .46, L * .31, L * .54, L * .37), fill=(30, 20, 14, 255))
+    for x in (.38, .62):
+        d.ellipse((L * (x - .035), L * .22, L * (x + .035), L * .29), fill=(20, 14, 10, 255))
+    d.ellipse((L * .36, L * .62, L * .64, L * .84), fill=(226, 196, 150, 255))
+    return im
+
+
+def _caja_misteriosa(bw):
+    """La Caja Misteriosa de frente: tablones de madera, esquinas de metal y las «?» que brillan en blanco frío.
+    Devuelve (cuerpo, tapa_cerrada, tapa_abierta)."""
+    bh = int(bw * .40)
+    cuerpo = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(cuerpo)
+    tonos = [(104, 68, 40), (122, 82, 48), (96, 62, 36)]
+    for i in range(3):
+        y0, y1 = i * bh / 3, (i + 1) * bh / 3
+        d.rectangle((0, y0, bw, y1 - 3), fill=tonos[i] + (255,))
+        d.line([(0, y1 - 2), (bw, y1 - 2)], fill=(40, 24, 14, 255), width=3)
+        for k in range(5):
+            x = (k * 53 + i * 31) % bw
+            d.line([(x, y0 + 6), (x + 30, y0 + 9)], fill=(84, 54, 30, 160), width=1)
+    for x in (0, bw - 18):
+        d.rectangle((x, 0, x + 18, bh), fill=(70, 72, 74, 255))
+        for y in (10, bh - 14):
+            d.ellipse((x + 5, y, x + 12, y + 7), fill=(150, 156, 160, 255))
+    f = fuente("i", int(bh * .62))
+    glifos = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    dg = ImageDraw.Draw(glifos)
+    for x in (.28, .72):
+        dg.text((bw * x, bh * .52), "?", font=f, fill=FRIO + (255,), anchor="mm")
+    cuerpo.alpha_composite(_brillo(glifos, 7, 1.4))
+    tap = Image.new("RGBA", (bw + 16, 30), (0, 0, 0, 0))
+    dt_ = ImageDraw.Draw(tap)
+    dt_.polygon([(14, 0), (bw + 2, 0), (bw + 16, 30), (0, 30)], fill=(128, 86, 52, 255), outline=(50, 30, 18, 255))
+    dt_.line([(8, 15), (bw + 8, 15)], fill=(70, 44, 26, 255), width=2)
+    abierta = Image.new("RGBA", (bw - 12, 64), (0, 0, 0, 0))
+    da = ImageDraw.Draw(abierta)
+    da.polygon([(10, 0), (bw - 22, 0), (bw - 12, 64), (0, 64)], fill=(70, 46, 28, 255), outline=(40, 24, 14, 255))
+    for y in (21, 42):
+        da.line([(4, y), (bw - 16, y)], fill=(48, 30, 18, 255), width=2)
+    return cuerpo, tap, abierta
+
+
+def misteriosa(tiradas, titulo="CAJA MISTERIOSA", w=900, h=460, thundergun=None, oso=True):
+    """LA CAJA MISTERIOSA REPARTE FINALES (gancho de `cod_villanos_zombies`, 3-dic-2026). Panel translúcido de esquina:
+    la Caja cae y abre la tapa (marca 0); su haz BLANCO FRÍO sube y, en cada tirada, la ruleta enseña 4 siluetas sin
+    nombre (Ray Gun, Thundergun, Wunderwaffe, Mono) hasta que la tarjeta del villano CAE en la ranura justo en su marca;
+    el rótulo se escribe a la derecha y la tarjeta anterior pasa a la fila de «repartidos». Cada tirada:
+      dict(foto=ruta | "pizza", cab="MOTIVO", rotulo="UNA PIZZA", efecto=None | "eter" | "chip" | "traga" | "bufanda",
+           rotulo2="…" (tras el efecto), chip=(ruta, "VIALES DE UN HÉROE MUERTO") para «chip», caja=(x0,y0,x1,y1) recorte
+           relativo de la foto (la CARA, R44), gamma=…, bufanda_y=.64 (desde qué altura se busca lo rojo))
+    efectos: «eter» el haz se desvanece (sin clic) y la viñeta del Éter oscurece la tarjeta · «chip» entra una ficha
+    pequeña con la cara en gris · «traga» un tentáculo sale de la Caja y se traga la tarjeta · «bufanda» la tarjeta se
+    deshace en polvo que SUBE hacia el haz y solo queda lo rojo (la bufanda, por tono). `oso`: marca final = el osito y
+    la Caja se va: la risa/sacudida dura 0,6 s (poner la marca del oso ≥ 0,6 s antes de que acabe el tramo; en este video,
+    risa terminada antes de 22,5 s). Marcas: [abre] + por tirada [cae] (+ [efecto]) + ([oso]). `thundergun` = imagen para
+    su silueta."""
+    tir = [dict(t) for t in tiradas]
+    R = 168
+    for t in tir:
+        if t.get("foto") == "pizza":
+            base = Image.new("RGBA", (R, R), OSCURO + (255,))
+            base.alpha_composite(_pizza(int(R * .86)), (int(R * .07), int(R * .07)))
+            t["img"] = base
+        else:
+            t["img"] = _cuadrada(t["foto"], R, gamma=t.get("gamma"), caja=t.get("caja"))
+        if t.get("chip"):
+            t["chip_img"] = _tono(_cuadrada(t["chip"][0], 84), "bn")
+        if t.get("efecto") == "bufanda":                     # máscara de la bufanda por TONO (granate, bajo la barbilla)
+            a = np.asarray(t["img"]).astype(np.int32)
+            r, g, b = a[..., 0], a[..., 1], a[..., 2]
+            yy = np.arange(R)[:, None] * np.ones((1, R))
+            m = (r > g * 1.3) & (b > g * .8) & (r > 35) & (yy > R * t.get("bufanda_y", .64))   # b > g: fuera el fuego naranja
+            mi = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
+            mk = np.asarray(mi.filter(ImageFilter.MedianFilter(3))) > 128
+            roja = a.copy()
+            roja[..., 0] = np.clip(a[..., 0] * 1.6 + 40, 0, 255)
+            roja[..., 1] = np.clip(a[..., 1] * 1.1 + 6, 0, 255)
+            roja[..., 2] = np.clip(a[..., 2] * 1.0 + 8, 0, 255)
+            roja[..., 3] = np.where(mk, 255, 0)
+            t["bufanda_img"] = _brillo(Image.fromarray(roja.astype(np.uint8), "RGBA"), 5, 1.1)
+            rng = np.random.default_rng(7)
+            parts = []
+            for y in range(0, R, 4):
+                for x in range(0, R, 4):
+                    if mk[y:y + 4, x:x + 4].mean() > .5:
+                        continue
+                    col = tuple(int(v) for v in a[y:y + 4, x:x + 4, :3].reshape(-1, 3).mean(0))
+                    parts.append((x, y, col, rng.uniform(45, 115), rng.uniform(-20, 20),
+                                  (1 - y / R) * .25 + rng.uniform(0, .35)))
+            t["polvo"] = parts
+    bw = 250
+    cuerpo, tapa_c, tapa_a = _caja_misteriosa(bw)
+    bh = cuerpo.height
+    armas = [_brillo(_arma(k, 170, 96, thundergun), 6, 1.2) for k in ("raygun", "thundergun", "wunderwaffe", "mono")]
+    oso_img = _oso(130)
+    haz_h = h - 80
+    haz = Image.new("RGBA", (bw + 120, haz_h), (0, 0, 0, 0))
+    dh = ImageDraw.Draw(haz)
+    for i in range(haz_h):
+        k = 1 - i / haz_h                                     # i = 0 arriba (transparente) … abajo (fuerte)
+        a = int(150 * k ** 1.6)
+        half = (bw * .36) + (bw * .14) * (1 - k)
+        cx = (bw + 120) / 2
+        dh.line([(cx - half, i), (cx + half, i)], fill=FRIO + (a,))
+    haz = haz.filter(ImageFilter.GaussianBlur(10))
+    nucleo_ = Image.new("RGBA", haz.size, (0, 0, 0, 0))
+    ImageDraw.Draw(nucleo_).rectangle(((bw + 120) / 2 - 18, 0, (bw + 120) / 2 + 18, haz_h), fill=(255, 255, 255, 60))
+    haz.alpha_composite(nucleo_.filter(ImageFilter.GaussianBlur(14)))
+    fcab = fuente("mb", 24)
+    fcont = fuente("mb", 20)
+    fT = fuente("mb", 24)
+    fr = [ajustar(t.get("rotulo", "").upper(), "b", 64, w - 450, peso="Bold Condensed") for t in tir]
+    fr2 = [ajustar((t.get("rotulo2") or "").upper(), "b", 40, w - 450, peso="SemiBold Condensed") for t in tir]
+    fchip = [ajustar(t["chip"][1].upper(), "b", 30, w - 560, peso="SemiBold Condensed") if t.get("chip") else None for t in tir]
+    n_m = 1 + sum(2 if t.get("efecto") else 1 for t in tir) + (1 if oso else 0)
+    BX, BY = 190, h - 34                                       # centro-abajo de la Caja (coordenadas del panel)
+    CY = 168                                                   # centro de la tarjeta en el haz
+    fila_x0, fila_y, mini, gap = 410, h - 66, 74, 14
+
+    def _tarjeta(img, borde=BLANCO, a=1.0):
+        c = Image.new("RGBA", (R + 8, R + 8), (0, 0, 0, 0))
+        c.alpha_composite(img, (4, 4))
+        ImageDraw.Draw(c).rectangle((1, 1, R + 6, R + 6), outline=borde + (int(235 * a),), width=4)
+        return _alfa(c, a)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n_m, .4, 1.2)
+        # reparte las marcas: ev[i] = (t_cae, t_efecto | None)
+        ev, j = [], 1
+        for t in tir:
+            if t.get("efecto"):
+                ev.append((mk[j], mk[j + 1]))
+                j += 2
+            else:
+                ev.append((mk[j], None))
+                j += 1
+        t_oso = mk[j] if oso else None
+        im, M = _cristal(w, h, alfa=.58)
+        d = ImageDraw.Draw(im)
+        _escuadras(d, M, M, M + w, M + h, 220 * _eo(dt / .3))
+        _txt(d, (M + 30, M + 32), titulo[:int(max(0, dt * 50))], fcab, AMBAR, "lm", 255, track=3)
+        actual = max([i for i, (tc, _) in enumerate(ev) if dt >= tc - .95] or [-1])
+        if actual >= 0:
+            _txt(d, (M + w - 30, M + 32), f"TIRADA {min(actual + 1, len(tir))}/{len(tir)}", fcont, GRIS, "rm", 220, track=2)
+        # ---- la Caja cae y abre (marca 0) y, con el oso, se sacude y se va
+        u0 = dt - mk[0]
+        caida = (1 - _reb(u0 / .35)) * -160 if u0 < .35 else 0
+        sube = 0.0
+        sac = 0.0
+        if t_oso is not None and dt >= t_oso:
+            v = dt - t_oso
+            sac = 5 * math.sin(v * 40) * max(0.0, 1 - v / .6) if v < .6 else 0      # risa corta: acaba antes de la marca +0,6
+            sube = -90 * _eo((v - .6) / .4) if v > .6 else 0
+        a_caja = _eo((u0 + .1) / .2) * (1 - _eo((dt - t_oso - .65) / .35) if t_oso is not None and dt > t_oso + .65 else 1)
+        bx0 = M + BX - bw / 2 + sac
+        by0 = M + BY - bh + caida + sube
+        abre = _eo((u0 - .12) / .3)
+        # ---- el haz (se desvanece con el efecto «eter» de la tirada en curso; vuelve con la siguiente tirada)
+        a_haz = abre * a_caja
+        if actual >= 0 and tir[actual].get("efecto") == "eter" and ev[actual][1] is not None and dt >= ev[actual][1]:
+            nxt = ev[actual + 1][0] - .95 if actual + 1 < len(ev) else 1e9
+            if dt < nxt:
+                a_haz *= 1 - _eo((dt - ev[actual][1]) / .8)
+        if a_haz > .01:
+            hz = _alfa(haz, a_haz * (.85 + .15 * math.sin(dt * 9)))
+            im.alpha_composite(hz, (int(M + BX - haz.width / 2 + sac), int(by0 - haz_h + 14)))
+        # ---- fila de repartidos (las tiradas ya superadas)
+        for i, (tc, te) in enumerate(ev):
+            sx = M + fila_x0 + i * (mini + gap)
+            d.rectangle((sx, M + fila_y - mini / 2, sx + mini, M + fila_y + mini / 2), outline=GRIS + (int(90 * _eo(dt / .4)),), width=1)
+        for i, (tc, te) in enumerate(ev):
+            sig = ev[i + 1][0] - .95 if i + 1 < len(ev) else (t_oso - .35 if t_oso is not None else 1e9)
+            if dt < sig:
+                continue
+            v = _eo((dt - sig) / .45)
+            t = tir[i]
+            efe, te_ = t.get("efecto"), te
+            if efe == "traga":
+                sx = M + fila_x0 + i * (mini + gap)
+                for k in range(0, mini, 10):
+                    d.line([(sx + k, M + fila_y - mini / 2), (sx + min(mini, k + 5), M + fila_y - mini / 2)], fill=ROJO + (int(200 * v),), width=2)
+                    d.line([(sx + k, M + fila_y + mini / 2), (sx + min(mini, k + 5), M + fila_y + mini / 2)], fill=ROJO + (int(200 * v),), width=2)
+                _txt(d, (sx + mini / 2, M + fila_y), "—", fcont, ROJO, "mm", 220 * v)
+                continue
+            img = t.get("bufanda_img") if efe == "bufanda" else t["img"]
+            if efe == "bufanda":
+                base = Image.new("RGBA", (R, R), OSCURO + (255,))
+                base.alpha_composite(img)
+                img = base
+            if efe == "eter":
+                img = Image.blend(img, Image.new("RGBA", img.size, (12, 6, 20, 255)), .5)
+            sz = int(R + (mini - R) * v)
+            x0 = (M + BX - R / 2) + ((M + fila_x0 + i * (mini + gap)) - (M + BX - R / 2)) * v
+            y0 = (M + CY - R / 2) + ((M + fila_y - mini / 2) - (M + CY - R / 2)) * v
+            p = img.resize((sz, sz), Image.LANCZOS)
+            im.alpha_composite(p, (int(x0), int(y0)))
+            d.rectangle((x0, y0, x0 + sz, y0 + sz), outline=HUESO + (200,), width=2)
+        # ---- la tirada en curso: ruleta → tarjeta → efecto
+        if actual >= 0 and actual < len(tir):
+            t = tir[actual]
+            tc, te = ev[actual]
+            sig = ev[actual + 1][0] - .95 if actual + 1 < len(ev) else (t_oso - .35 if t_oso is not None else 1e9)
+            vivo = dt < sig
+            if dt < tc and vivo:                                 # ruleta: 4 siluetas sin nombre, 0,2 s cada una
+                k = int((dt - (tc - .95)) / .2) % 4
+                a = armas[(k + actual) % 4]
+                im.alpha_composite(_alfa(a, .95 * abre), (int(M + BX - a.width / 2 + sac), int(M + CY - a.height / 2 + 8 * math.sin(dt * 20))))
+            elif vivo:
+                u = dt - tc
+                s = _reb(u / .32)
+                img = t["img"]
+                cx, cy, esc, a_t = M + BX + sac, M + CY, s, 1.0
+                if t.get("efecto") == "traga" and te is not None and dt >= te:
+                    v = dt - te
+                    tir_k = _eo((v - .35) / .55)                     # la tarjeta baja hacia la Caja
+                    cx += (M + BX - cx) * tir_k
+                    cy += ((by0 + 10) - cy) * tir_k
+                    esc *= 1 - .7 * tir_k
+                    a_t = 1 - _eo((v - .7) / .2)
+                if t.get("efecto") == "bufanda" and te is not None and dt >= te:
+                    img = None                                      # se dibuja aparte (polvo + bufanda)
+                if img is not None and a_t > 0:
+                    if t.get("efecto") == "eter" and te is not None and dt >= te:
+                        kk = _eo((dt - te) / .8)
+                        img = Image.blend(img, Image.new("RGBA", img.size, (12, 6, 22, 255)), .5 * kk)
+                    c = _tarjeta(img, AMBAR if u < .25 else BLANCO, a_t)
+                    sz = max(4, int(c.width * esc))
+                    c = c.resize((sz, sz), Image.LANCZOS)
+                    im.alpha_composite(c, (int(cx - sz / 2), int(cy - sz / 2)))
+                if t.get("efecto") == "eter" and te is not None and dt >= te:      # viñeta del Éter que se cierra
+                    kk = _eo((dt - te) / 1.0)
+                    V = R + 150
+                    yy, xx = np.mgrid[0:V, 0:V]
+                    rr = np.hypot(xx - V / 2, yy - V / 2) / (R * .72)        # 1 = esquina de la tarjeta
+                    r0 = 1.0 - .62 * kk
+                    al = np.clip((rr - r0) / .3, 0, 1) * np.clip((1.45 - rr) / .4, 0, 1) * 215 * kk   # se cierra y se apaga fuera
+                    vg = np.zeros((V, V, 4), np.uint8)
+                    vg[..., 0], vg[..., 1], vg[..., 2] = 14, 6, 26
+                    vg[..., 3] = al.astype(np.uint8)
+                    vim = Image.fromarray(vg, "RGBA").filter(ImageFilter.GaussianBlur(10))
+                    im.alpha_composite(vim, (int(M + BX - V / 2), int(M + CY - V / 2)))
+                if t.get("efecto") == "traga" and te is not None and dt >= te:     # tentáculo sencillo con ventosas
+                    v = dt - te
+                    crece = _eo(v / .35)
+                    tipx, tipy = cx - 70 * (1 - _eo((v - .35) / .3)), cy + 20
+                    p0 = (M + BX - 50 + sac, by0 + 6)
+                    pts = _bezier(p0, (p0[0] - 150, p0[1] - 60), (tipx - 150, tipy + 90), (tipx, tipy), 46)
+                    nvis = max(2, int(len(pts) * crece))
+                    a_tt = 1 - _eo((v - 1.0) / .3)
+                    for q in range(nvis):
+                        rq = 17 - 12 * q / len(pts)
+                        x_, y_ = pts[q]
+                        d.ellipse((x_ - rq, y_ - rq, x_ + rq, y_ + rq), fill=(62, 70, 52, int(255 * a_tt)))
+                    for q in range(3, nvis, 5):
+                        rq = 5 - 3 * q / len(pts)
+                        x_, y_ = pts[q]
+                        d.ellipse((x_ - rq, y_ - rq - 6, x_ + rq, y_ + rq - 6), fill=HUESO + (int(255 * a_tt),))
+                if t.get("efecto") == "bufanda" and te is not None and dt >= te:   # polvo que SUBE hacia el haz
+                    v = dt - te
+                    x0, y0 = int(cx - R / 2), int(cy - R / 2)
+                    for (px, py, col, vy, vx, dl) in t["polvo"]:
+                        if v < dl:
+                            d.rectangle((x0 + px, y0 + py, x0 + px + 3, y0 + py + 3), fill=col + (255,))
+                            continue
+                        q = v - dl
+                        al = 1 - q / .9
+                        if al <= 0:
+                            continue
+                        X, Y = x0 + px + vx * q, y0 + py - vy * q - 30 * q * q
+                        al *= min(1.0, max(0.0, (Y - (M + 58)) / 40))       # se apaga antes de tocar la cabecera
+                        if al > 0:
+                            d.rectangle((X, Y, X + 3, Y + 3), fill=tuple(min(255, int(c_ + 90 * q)) for c_ in col) + (int(255 * al),))
+                    im.alpha_composite(t["bufanda_img"], (x0, y0))
+                    d.rectangle((x0, y0, x0 + R, y0 + R), outline=HUESO + (int(160 * (1 - _eo(v / .6))),), width=3)
+                # ---- rótulos de la derecha
+                x = M + 410
+                a_txt = _eo(u / .25)
+                if t.get("cab"):
+                    _txt(d, (x, M + 112), t["cab"].upper()[:int(max(0, u * 60))], fuente("b", 36, "Bold Condensed"), AMBAR, "lm",
+                         255 * a_txt, track=3)                    # 3-dic: el nombre se lee en celular (antes 24 px)
+                rot = t.get("rotulo", "").upper()
+                _txt(d, (x, M + 166), rot[:int(max(0, (u - .1) * 40))], fr[actual], BLANCO, "lm", 255, track=1)
+                if te is not None and dt >= te and t.get("rotulo2"):
+                    v = dt - te
+                    _txt(d, (x, M + 224), t["rotulo2"].upper()[:int(max(0, v * 45))], fr2[actual],
+                         ROJO if t.get("efecto") in ("traga", "eter") else AMBAR, "lm", 255, track=1)
+                if t.get("efecto") == "chip" and te is not None and dt >= te:
+                    v = _eo((dt - te) / .35)
+                    cx_ = x + 60 * (1 - v)
+                    ch = t["chip_img"]
+                    im.alpha_composite(_alfa(ch, v), (int(cx_), int(M + 258)))
+                    d.rectangle((cx_, M + 258, cx_ + 84, M + 342), outline=GRIS + (int(230 * v),), width=2)
+                    _txt(d, (cx_ + 104, M + 300), t["chip"][1].upper(), fchip[actual], HUESO, "lm", 255 * v, track=1)
+        # ---- el osito: la Caja se va
+        if t_oso is not None and dt >= t_oso - .35:
+            if dt < t_oso:
+                k = int((dt - (t_oso - .35)) / .12) % 4
+                a = armas[k]
+                im.alpha_composite(_alfa(a, .9 * a_caja), (int(M + BX - a.width / 2 + sac), int(M + CY - a.height / 2)))
+            else:
+                v = dt - t_oso
+                s = _reb(v / .3)
+                o = oso_img.resize((max(4, int(130 * s)), max(4, int(130 * s))), Image.LANCZOS)
+                im.alpha_composite(_alfa(o, a_caja), (int(M + BX - o.width / 2 + sac), int(M + CY - o.height / 2 + sube)))
+        # ---- la Caja (encima del haz y de la tarjeta que se traga)
+        if a_caja > .01:
+            im.alpha_composite(_alfa(cuerpo, a_caja), (int(bx0), int(by0)))
+            if abre < 1:
+                tc_ = _alfa(tapa_c, a_caja * (1 - abre))
+                im.alpha_composite(tc_, (int(bx0 - 8), int(by0 - 30 + 8 * abre)))
+            if abre > 0:
+                ta = tapa_a.resize((tapa_a.width, max(2, int(tapa_a.height * abre))), Image.BICUBIC)
+                im.alpha_composite(_alfa(ta, a_caja * abre), (int(bx0 + 6), int(by0 - ta.height)))
+        return _salida(im, dt, dur)
+    return fn
+
+
+# ------------------------------------------------------------------ ayudas compartidas (estampa, agujeros, tirones)
+def _estampa(im, texto, cx, cy, v, col=ROJO, tam=64, giro=-6, sub=None, tam_sub=.3):
+    """Sello que cae y se estampa (movimiento de `sello`: escala 1,6 → 1, giro y microsacudida). v = s desde la marca."""
+    if v < 0:
+        return
+    s = 1.6 - .6 * _eo(v / .18)
+    sac = 3 * math.sin(v * 70) * max(0.0, 1 - v / .25) if v < .25 else 0
+    f = fuente("b", max(8, int(tam * s)), "Bold Condensed")
+    tw = _ancho(texto, f) + tam * .9
+    th = tam * s * 1.25
+    al = 255 * _eo(v / .12)
+    capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    dc = ImageDraw.Draw(capa)
+    dc.rectangle((cx - tw / 2, cy - th / 2, cx + tw / 2, cy + th / 2), outline=col + (int(al),), width=max(3, int(6 * s)),
+                 fill=(0, 0, 0, int(al * .55)))
+    _txt(dc, (cx + sac, cy - (th * .12 if sub else 0)), texto, f, col, "mm", al, track=3)
+    if sub:
+        _txt(dc, (cx, cy + th * .32), sub, fuente("mb", max(8, int(tam * tam_sub * s))), col, "mm", al, track=2)
+    im.alpha_composite(capa.rotate(-giro, center=(cx, cy), resample=Image.BICUBIC))
+
+
+def _agujeros(im, formas):
+    """Perfora el panel (alfa 0) para que se vea el clip de debajo: formas = [("rect"|"elipse", caja, alfa_que_queda)]."""
+    if not formas:
+        return im
+    m = Image.new("L", im.size, 255)
+    dm = ImageDraw.Draw(m)
+    for tipo, caja, queda in formas:
+        (dm.rectangle if tipo == "rect" else dm.ellipse)(caja, fill=int(255 * queda))
+    im.putalpha(Image.fromarray((np.asarray(im.getchannel("A"), np.float32) * np.asarray(m, np.float32) / 255).astype(np.uint8)))
+    return im
+
+
+def _tirones(dt, t0, n, paso=.3, tiron=.14):
+    """Avance INTERMITENTE de proyector: n tirones de un fotograma (cada uno dura `tiron` con rebote) cada `paso` s."""
+    if dt < t0:
+        return 0.0
+    u = dt - t0
+    k = int(u / paso)
+    if k >= n:
+        return float(n)
+    return k + _reb((u - k * paso) / tiron)
+
+
+def _grano(lado, semilla, k=26):
+    """Grano de película + una raya vertical tenue (capa RGBA para encima de un fotograma)."""
+    rng = np.random.default_rng(semilla)
+    g = rng.normal(0, k, (lado, lado)).clip(-60, 60)
+    a = np.zeros((lado, lado, 4), np.uint8)
+    a[..., :3] = np.where(g[..., None] > 0, 255, 0)
+    a[..., 3] = np.abs(g).astype(np.uint8)
+    x = int(rng.uniform(.15, .85) * lado)
+    a[:, x:x + 1, :3] = 230
+    a[:, x:x + 1, 3] = 70
+    return Image.fromarray(a, "RGBA")
+
+
+# ------------------------------------------------------------------ C.bobina: dentro de la película = atrapado
+def bobina(atrapados, quien=None, dueno=None, titulo="BOBINA 17 / EXPEDIENTE 141", frasco="FRASCO DE ALMAS · CINE ORIGINAL",
+           saldo=("SALIÓ", "ATRAPADOS"), modo="grande", escala_banda=.62):
+    """LA BOBINA DE 35 mm DE LOS ATRAPADOS (p17 de `cod_villanos_zombies`, 3-dic-2026). Quién quedó DENTRO de la película
+    (en la tira, en SEPIA) y quién salió (en «la sala», a COLOR). Una tira de celuloide cruza el panel con perforaciones de
+    verdad (huecos por los que se ve el clip); la VENTANILLA del proyector (escuadras ámbar, lámpara que parpadea) lanza su
+    haz cálido hacia arriba. El estado sale SOLO de las marcas, así varias llamadas con las MISMAS anclas (grande → banda →
+    grande) quedan continuas; `modo="banda"` = el mismo dibujo a `escala_banda` para el tercio inferior sobre un clip.
+      atrapados = [(nombre, ruta_cara)]  ·  quien = (nombre, ruta) a color en la sala  ·  dueno = (nombre, ruta) fotograma ROJO
+    Marcas: 0 entran los atrapados (tirones de proyector, cada uno se enciende al pasar por la ventanilla) · 1 el fotograma del
+    dueño entra en ROJO, haz rojo 1 s, «ALMA: VENDIDA» · 2 `quien` es succionado por el haz y EMPALMADO en la tira · 3 se QUEMA
+    el fotograma del dueño · 4 dos tijeretazos: `quien` salta FUERA, recupera el color, escuadras VERDES «FUERA» (queda el hueco)
+    · 5 «DENTRO» en rojo sobre los atrapados y las perforaciones parpadean en rojo · 6 la tira se ENROLLA en el carrete (sin ◄◄)
+    y a +1,25 s aterriza el FRASCO con sus caras · 7 saldo verde «SALIÓ n» · 8 la cola de la tira se suelta y aletea en el
+    carrete («FIN DE BOBINA») y el frasco brilla · 9 (o 8 + 0,9 s) sello rojo «ATRAPADOS n». Sin clic ni apagón: el único
+    apagón del video es el de `sensor`."""
+    W0, H0 = 1560, 600
+    LF, SP = 150, 190                                   # lado de la cara del fotograma · paso entre fotogramas
+    SY0, SY1 = 318, 568                                 # la tira (coordenadas del panel)
+    GX = 1060                                           # centro de la ventanilla
+    n = len(atrapados)
+    sep = []
+    for i, (nom, ruta) in enumerate(atrapados):
+        c = _cuadrada(ruta, LF)
+        s = _tono(c, "sepia")
+        s.alpha_composite(_grano(LF, 11 + i))
+        sep.append((nom, c, s))
+    q_col = _cuadrada(quien[1], LF) if quien else None
+    q_sep = None
+    if quien:
+        q_sep = _tono(q_col, "sepia")
+        q_sep.alpha_composite(_grano(LF, 5))
+    d_img = None
+    if dueno:
+        dc = _cuadrada(dueno[1], LF)
+        g = np.asarray(dc.convert("L")).astype(np.float32) / 255
+        a = np.zeros((LF, LF, 4), np.uint8)
+        a[..., 0] = np.clip(40 + g * 230, 0, 255)
+        a[..., 1] = np.clip(g * 60, 0, 255)
+        a[..., 2] = np.clip(g * 50, 0, 255)
+        a[..., 3] = 255
+        d_img = Image.fromarray(a, "RGBA")
+        d_img.alpha_composite(_grano(LF, 3))
+    # contenido de la tira por índice: L = guía, A = atrapado i, D = dueño, E = vacío para `quien`
+    cont = ["L"] * 3 + [("A", i) for i in range(n)] + (["D"] if dueno else []) + (["E"] if quien else []) + ["L"] * 6
+    iA0 = 3
+    iD = iA0 + n if dueno else None
+    iE = iA0 + n + (1 if dueno else 0) if quien else None
+    off0 = -1.0                                         # antes de la marca 0 solo se ven guías: los atrapados entran por la derecha
+    n_tir = int(iA0 + n - 1 - off0)                     # tirones hasta que el último atrapado queda en la ventanilla
+    _kb = modo == "banda"                               # 3-dic: en banda todo se encoge a `escala_banda`: letra mayor
+    fcab = fuente("mb", 34 if _kb else 24)
+    fmini = fuente("mb", 18)
+    fnom = fuente("b", 46 if _kb else 26, "Bold Condensed")
+    fden = fuente("mb", 32) if _kb else fmini
+    hden = 42 if _kb else 26
+    fq = ajustar(quien[0].upper() if quien else "", "b", 26, 230, peso="Bold Condensed")
+    fsal = fuente("b", 92, "Bold Condensed")
+    fband = ajustar(frasco.upper(), "mb", 18, 270)
+    WX, WY = 330, 96                                    # tarjeta de `quien` en la sala
+    FX, FY = 760, 316                                   # centro del frasco
+    RX, RY, RR = 1330, 430, 112                         # carrete
+
+    def _foto(dt, mk, j):
+        """Imagen del fotograma j (o None)."""
+        t = cont[j] if 0 <= j < len(cont) else "L"
+        if t == "L":
+            return None, "L"
+        if t == "D":
+            return (d_img, "D") if dt >= mk[1] else (None, "L")
+        if t == "E":
+            return (q_sep if dt >= mk[2] + .9 else None), "E"
+        return sep[t[1]][2], "A"
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 10, .6, 1.4)
+        if len(marcas or []) < 10:
+            mk[9] = mk[8] + .9
+        im, M = _cristal(W0, H0, alfa=.74)
+        d = ImageDraw.Draw(im)
+        _escuadras(d, M, M, M + W0, M + H0, 220 * _eo(dt / .3))
+        agu = []
+        _txt(d, (M + 30, M + 34), titulo[:int(max(0, dt * 50))], fcab, AMBAR, "lm", 255, track=3)
+        _txt(d, (M + W0 - 30, M + 34), "VENTANILLA · 24 FPS", fmini, GRIS, "rm", 200, track=2)
+        # ---- desplazamiento de la tira (fotogramas avanzados)
+        off = off0 + _tirones(dt, mk[0], n_tir, .3) + (_tirones(dt, mk[1], 1) if dueno else 0) + \
+            (_tirones(dt, mk[2], 1) if quien else 0)
+        enrolla = _eo((dt - mk[6]) / 1.1) if dt >= mk[6] else 0.0          # la tira se va al carrete
+        en_ventana = int(round(off))
+        # ---- haz del proyector (color según el momento) y lámpara
+        lampara = .9 + .1 * math.sin(dt * 2 * math.pi * 24 / 4)
+        col_haz = AMBAR
+        if dueno and mk[1] <= dt < mk[1] + 1.0:
+            col_haz = ROJO
+        if quien and mk[2] <= dt < mk[2] + 1.0:
+            col_haz = BLANCO
+        haz = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dh = ImageDraw.Draw(haz)
+        top = M + 58
+        for i in range(0, SY0 - 58, 3):
+            y = M + SY0 - i
+            k = i / (SY0 - 58)
+            half = 80 + 150 * k
+            dh.line([(M + GX - half, y), (M + GX + half, y)], fill=col_haz + (int(52 * (1 - k) ** .7 * lampara * (1 - .6 * enrolla)),),
+                    width=3)
+        im.alpha_composite(haz.filter(ImageFilter.GaussianBlur(6)))
+        rng = np.random.default_rng(int(dt * 8))                                   # motas que suben por el haz
+        for _ in range(14):
+            yy = top + rng.uniform(0, SY0 - 70)
+            xx = M + GX + rng.uniform(-1, 1) * (80 + 150 * (1 - (yy - top) / (SY0 - 58)))
+            d.ellipse((xx - 1.5, yy - 1.5, xx + 1.5, yy + 1.5), fill=HUESO + (90,))
+        # ---- la sala: tarjeta de `quien` (a color) y su estado
+        if quien:
+            a_q = _eo((dt - .2) / .3)
+            fuera = dt >= mk[4]
+            dentro = mk[2] <= dt < mk[4] + .7
+            if not dentro or dt < mk[2] + .3:
+                img = q_col
+                x0, y0 = M + WX, M + WY
+                if a_q > 0:
+                    im.alpha_composite(_alfa(img, a_q), (x0, y0))
+                    _escuadras(d, x0 - 10, y0 - 10, x0 + LF + 10, y0 + LF + 10, 230 * a_q, L=22,
+                               color=VERDE if fuera else BLANCO, ancho=3)
+                    _txt(d, (x0 + LF / 2, y0 + LF + 30), quien[0].upper(), fq, BLANCO, "mm", 255 * a_q, track=1)
+                    _txt(d, (x0 + LF / 2, y0 + LF + 58), "FUERA" if fuera else "DIRECTOR", fmini,
+                         VERDE if fuera else GRIS, "mm", 230 * a_q, track=3)
+                if dueno and mk[1] + .3 <= dt and not fuera:                         # etiqueta roja colgada
+                    v = _eo((dt - mk[1] - .3) / .3)
+                    tx, ty = x0 + LF + 8, y0 + 18 + 8 * math.sin((dt - mk[1]) * 5) * max(0, 1 - (dt - mk[1]) / 2)
+                    d.line([(x0 + LF - 6, y0 + 8), (tx + 10, ty)], fill=ROJO + (int(220 * v),), width=2)
+                    d.rectangle((tx, ty, tx + 150, ty + 30), fill=ROJO + (int(215 * v),))
+                    _txt(d, (tx + 75, ty + 15), "ALMA: VENDIDA", fmini, BLANCO, "mm", 255 * v, track=1)
+        # ---- la tira (se dibuja en su capa; las perforaciones se perforan al final)
+        a_tira = 1 - enrolla
+        if a_tira > .01:
+            tira = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dt_ = ImageDraw.Draw(tira)
+            dx_enr = enrolla * 700
+            dt_.rectangle((M + 4, M + SY0, M + W0 - 4, M + SY1), fill=(22, 17, 12, 238))
+            px0 = (-(off * SP) % 38)
+            alarma = (mk[5] <= dt < mk[5] + .9) and int((dt - mk[5]) / .22) % 2 == 0
+            for x in np.arange(M + 10 + px0, M + W0 - 20, 38):
+                for (ya, yb) in ((SY0 + 9, SY0 + 25), (SY1 - 25, SY1 - 9)):
+                    if alarma:
+                        dt_.rounded_rectangle((x - 1, M + ya - 1, x + 15, M + yb + 1), radius=4, outline=ROJO + (255,), width=2)
+                    agu.append(("rect", (x, M + ya, x + 14, M + yb), 0.0))
+            for j in range(len(cont)):
+                cx = M + GX + (j - off) * SP + dx_enr
+                if cx < M - 60 or cx > M + W0 + 60:
+                    continue
+                x0, y0 = cx - 84, M + SY0 + 32
+                dt_.rectangle((x0, y0, x0 + 168, M + SY1 - 32), fill=(8, 6, 4, 255))
+                img, tipo = _foto(dt, mk, j)
+                en_vent = j == en_ventana and enrolla == 0
+                luz = 1.0 if en_vent else .78
+                if tipo == "D" and dt >= mk[3]:                                     # quemado
+                    v = dt - mk[3]
+                    r = 115 * _eo(v / .8)
+                    cxy = (cx, y0 + 90)
+                    if img is not None:
+                        tira.alpha_composite(img, (int(x0 + 9), int(y0 + 4)))
+                    for (rr_, c_) in ((r + 14, (120, 30, 20)), (r + 7, ROJO), (r + 3, AMBAR), (r, BLANCO)):
+                        dt_.ellipse((cxy[0] - rr_, cxy[1] - rr_ * .9, cxy[0] + rr_, cxy[1] + rr_ * .9),
+                                    fill=c_ + (int(255 * (1 if v < 1.2 else .7)),))
+                    agu.append(("elipse", (cxy[0] - r, cxy[1] - r * .9, cxy[0] + r, cxy[1] + r * .9), 0.0))
+                    continue
+                if tipo == "E" and dt >= mk[4] + .15:                                # hueco limpio: `quien` se fue
+                    agu.append(("rect", (x0 + 2, M + SY0 + 30, x0 + 166, M + SY1 - 30), 0.0))
+                    dt_.line([(x0 + 1, M + SY0 + 26), (x0 + 1, M + SY1 - 26)], fill=BLANCO + (200,), width=2)
+                    dt_.line([(x0 + 167, M + SY0 + 26), (x0 + 167, M + SY1 - 26)], fill=BLANCO + (200,), width=2)
+                    continue
+                if img is not None:
+                    p = img if luz >= 1 else Image.blend(img, Image.new("RGBA", img.size, (0, 0, 0, 255)), 1 - luz)
+                    tira.alpha_composite(p, (int(x0 + 9), int(y0 + 4)))
+                    nom = None
+                    if tipo == "A":
+                        nom = sep[cont[j][1]][0].upper()
+                    elif tipo == "D":
+                        nom = dueno[0].upper()
+                    elif tipo == "E":
+                        nom = quien[0].upper()
+                    if nom and j <= off + .5:
+                        _txt(dt_, (cx, M + SY1 - 52), nom, fnom, ROJO if tipo == "D" else HUESO, "mm", 255)
+                    if tipo == "E":                                                    # cinta de empalme
+                        cint = Image.new("RGBA", (150, 30), AMBAR + (225,))
+                        _txt(ImageDraw.Draw(cint), (75, 15), "EMPALME", fmini, OSCURO, "mm", 255, track=2)
+                        cint = cint.rotate(-8, expand=True, resample=Image.BICUBIC)
+                        tira.alpha_composite(cint, (int(cx - cint.width / 2), int(y0 - 6)))
+                    if tipo == "A" and dt >= mk[5]:                                    # DENTRO
+                        v = _eo((dt - mk[5]) / .3)
+                        dt_.rectangle((x0 + 9, y0 + 4, x0 + 9 + LF, y0 + 4 + LF), outline=ROJO + (int(255 * v),), width=4)
+                        dt_.rectangle((x0 + 9, y0 + 4, x0 + 9 + LF, y0 + 4 + hden), fill=ROJO + (int(225 * v),))
+                        _txt(dt_, (cx, y0 + 4 + hden / 2), "DENTRO"[:int(max(0, (dt - mk[5]) * 30))], fden, BLANCO, "mm", 255 * v,
+                             track=3)
+                else:                                                                  # cola de guía: círculo y cruz
+                    gy = y0 + 4 + LF / 2
+                    dt_.ellipse((cx - 52, gy - 52, cx + 52, gy + 52), outline=(70, 60, 46, 200), width=3)
+                    dt_.line([(cx - 70, gy), (cx + 70, gy)], fill=(70, 60, 46, 170), width=2)
+                    dt_.line([(cx, gy - 70), (cx, gy + 70)], fill=(70, 60, 46, 170), width=2)
+                if en_vent and img is not None:
+                    dt_.rectangle((x0 + 9, y0 + 4, x0 + 9 + LF, y0 + 4 + LF), outline=AMBAR + (int(120 * lampara),), width=2)
+            im.alpha_composite(_alfa(tira, a_tira))
+            if dt >= mk[6]:                                                            # las perforaciones se van con la tira
+                agu = [a_ for a_ in agu if a_[0] != "rect" or a_tira > .5]
+        # ---- `quien` succionado por el haz (marca 2) y saltando fuera (marca 4)
+        if quien and mk[2] + .3 <= dt < mk[2] + .9:
+            u = _eo((dt - mk[2] - .3) / .6)
+            x = (M + WX + LF / 2) + ((M + GX) - (M + WX + LF / 2)) * u
+            y = (M + WY + LF / 2) + ((M + SY0 + 36 + LF / 2) - (M + WY + LF / 2)) * u
+            img = Image.blend(q_col, q_sep, u)
+            img = img.resize((LF, int(LF * (1 + .5 * math.sin(u * math.pi)))), Image.BICUBIC).rotate(-14 * math.sin(u * math.pi),
+                                                                                                    expand=True, resample=Image.BICUBIC)
+            im.alpha_composite(img, (int(x - img.width / 2), int(y - img.height / 2)))
+        if quien and mk[4] <= dt < mk[4] + .7:
+            v = dt - mk[4]
+            if v < .25:                                                                # tijeretazos
+                for sx in (-84, 84):
+                    x = M + GX + sx
+                    d.line([(x - 22, M + SY0 + 20), (x + 22, M + SY1 - 20)], fill=BLANCO + (int(255 * (1 - v / .25)),), width=5)
+            u = _reb((v - .1) / .6) if v > .1 else 0
+            x = (M + GX) + ((M + WX + LF / 2) - (M + GX)) * u
+            y = (M + SY0 + 36 + LF / 2) + ((M + WY + LF / 2) - (M + SY0 + 36 + LF / 2)) * u
+            img = Image.blend(q_sep, q_col, _eo((v - .1) / .4))
+            im.alpha_composite(img, (int(x - LF / 2), int(y - LF / 2)))
+        # ---- la ventanilla (escuadras ámbar y lámpara)
+        if enrolla < 1:
+            a_v = 255 * (1 - enrolla) * _eo((dt - .1) / .3)
+            _escuadras(d, M + GX - 96, M + SY0 + 20, M + GX + 96, M + SY1 - 20, a_v * lampara, L=26, color=AMBAR, ancho=4)
+        # ---- el carrete (marca 6) con la cola que aletea (marca 8)
+        if dt >= mk[6]:
+            v = dt - mk[6]
+            a_r = _eo(v / .35)
+            giro = v * (900 if v < 1.1 else 300)
+            rad = RR * (.55 + .45 * enrolla)
+            d.ellipse((M + RX - RR, M + RY - RR, M + RX + RR, M + RY + RR), outline=GRIS + (int(200 * a_r),), width=4,
+                      fill=(16, 18, 20, int(200 * a_r)))
+            d.ellipse((M + RX - rad, M + RY - rad, M + RX + rad, M + RY + rad), fill=(46, 36, 26, int(235 * a_r)))
+            for k in range(3):
+                ang = math.radians(giro + k * 120)
+                d.ellipse((M + RX + math.cos(ang) * RR * .5 - 18, M + RY + math.sin(ang) * RR * .5 - 18,
+                           M + RX + math.cos(ang) * RR * .5 + 18, M + RY + math.sin(ang) * RR * .5 + 18), fill=(10, 10, 12, int(255 * a_r)))
+            d.ellipse((M + RX - 12, M + RY - 12, M + RX + 12, M + RY + 12), fill=GRIS + (int(255 * a_r),))
+            if enrolla < 1:                                                            # la tira entra al carrete
+                d.line([(M + GX + 100, M + (SY0 + SY1) / 2), (M + RX, M + RY - rad)], fill=(40, 30, 22, int(230 * (1 - enrolla))), width=34)
+            if dt >= mk[8]:                                                            # la cola suelta aletea
+                w_ = dt - mk[8]
+                base = (M + RX + rad * .2, M + RY - rad + 4)
+                pts = []
+                for q in range(9):
+                    s_ = q / 8
+                    pts.append((base[0] + 70 * s_, base[1] - 10 * s_ + 26 * s_ * math.sin(w_ * 22 - q * .9)))
+                d.line(pts, fill=(60, 46, 32, 240), width=26, joint="curve")
+                _txt(d, (M + RX, M + RY + RR + 26), "FIN DE BOBINA"[:int(w_ * 30)], fuente("mb", 26), GRIS, "mm", 230, track=3)
+        # ---- el frasco de almas (cae a +1,25 s de la marca 6)
+        if dt >= mk[6] + .5:
+            v = dt - mk[6] - .5
+            caida = (1 - _reb(v / .75)) * -420 if v < .75 else 0
+            fx, fy = M + FX, M + FY + caida
+            fw, fh = 330, 300
+            brilla = .55 + .45 * (_eo((dt - mk[8]) / .4) if dt >= mk[8] else 0) * (.85 + .15 * math.sin(dt * 7))
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            dc.rounded_rectangle((fx - fw / 2, fy - fh / 2, fx + fw / 2, fy + fh / 2), radius=46, fill=(220, 230, 235, 26))
+            aura = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(aura).ellipse((fx - fw * .42, fy - fh * .36, fx + fw * .42, fy + fh * .4), fill=HUESO + (int(110 * brilla),))
+            capa.alpha_composite(aura.filter(ImageFilter.GaussianBlur(28)))
+            for i, (nom, c, s) in enumerate(sep):                                     # las caras: 2 x 2, flotando
+                ang = dt * 1.3 + i * math.pi / 2
+                ox = (-1 if i % 2 == 0 else 1) * 62 + 6 * math.cos(ang)
+                oy = (-1 if i < 2 else 1) * 62 + 6 * math.sin(ang) + 8
+                fc = s.resize((96, 96), Image.LANCZOS)
+                fc = _alfa(_brillo(fc, 6, .5), .92)
+                capa.alpha_composite(fc, (int(fx + ox - 48), int(fy + oy - 48)))
+            dc.rounded_rectangle((fx - fw / 2, fy - fh / 2, fx + fw / 2, fy + fh / 2), radius=46, outline=BLANCO + (170,), width=4)
+            dc.line([(fx - fw / 2 + 26, fy - fh / 2 + 40), (fx - fw / 2 + 26, fy + fh / 2 - 60)], fill=(255, 255, 255, 120), width=6)
+            dc.line([(fx + fw / 2 - 30, fy - fh / 2 + 60), (fx + fw / 2 - 30, fy - fh / 2 + 120)], fill=(255, 255, 255, 90), width=4)
+            dc.rounded_rectangle((fx - fw / 2 + 18, fy - fh / 2 - 26, fx + fw / 2 - 18, fy - fh / 2 + 4), radius=8,
+                                 fill=(70, 72, 74, 245), outline=(30, 30, 32, 255), width=2)
+            dc.rectangle((fx - 150, fy + fh / 2 - 46, fx + 150, fy + fh / 2 - 14), fill=(16, 12, 10, 225))
+            _txt(dc, (fx, fy + fh / 2 - 30), frasco.upper()[:int(max(0, (v - .7) * 40))], fband, AMBAR, "mm", 255, track=1)
+            im.alpha_composite(_alfa(capa, _eo(v / .15)))
+        # ---- saldo verde (marca 7) y sello rojo (marca 9)
+        if quien and dt >= mk[7]:
+            v = dt - mk[7]
+            s = _reb(v / .35)
+            f = fuente("b", max(8, int(92 * s)), "Bold Condensed")
+            _txt(d, (M + WX + LF / 2, M + WY + LF + 132), f"{saldo[0]} 1", f, VERDE, "mm", 255 * _eo(v / .15), track=2)
+        if dt >= mk[9]:
+            _estampa(im, f"{saldo[1]} {n}", M + FX, M + FY + 196, dt - mk[9], ROJO, 58)
+        im = _agujeros(im, agu)
+        if modo == "banda":
+            im = im.resize((int(im.width * escala_banda), int(im.height * escala_banda)), Image.LANCZOS)
+        return _salida(im, dt, dur)
+    return fn
+
+
+# ------------------------------------------------------------------ C.remitente: la carta de dos manos
+_FMANO = {"lucida": "C:/Windows/Fonts/LHANDW.TTF", "kunstler": "C:/Windows/Fonts/KUNSTLER.TTF",
+          "mistral": "C:/Windows/Fonts/MISTRAL.TTF", "segoe": "C:/Windows/Fonts/segoesc.ttf", "ink": "C:/Windows/Fonts/Inkfree.ttf"}
+
+
+def _fmano(nombre, tam):
+    """Letra manuscrita (si falta la fuente, Segoe Script o Ink Free)."""
+    k = ("mano", nombre, int(tam))
+    if k not in _fc:
+        for r in (_FMANO.get(nombre), _FMANO["segoe"], _FMANO["ink"]):
+            try:
+                _fc[k] = ImageFont.truetype(r, int(tam))
+                break
+            except Exception:
+                continue
+    return _fc[k]
+
+
+def _mano_ajusta(s, nombre, tam, ancho):
+    while tam > 14 and _D.textlength(s, font=_fmano(nombre, tam)) > ancho:
+        tam -= 1
+    return _fmano(nombre, tam)
+
+
+def _bolsa(w, h, cinta="EXPEDIENTE 141 · PRUEBA"):
+    """Bolsa de pruebas de plástico TERMOSELLADO: cuerpo transparente con reflejos, el sello estriado arriba, la cinta roja
+    y el recuadro blanco para escribir. Devuelve (fondo, brillo) para poner la carta en medio."""
+    fondo = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(fondo)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=14, fill=(214, 224, 232, 38), outline=(235, 242, 248, 150), width=3)
+    d.rectangle((0, 0, w - 1, 46), fill=(226, 232, 238, 120))                           # sello termosellado estriado
+    for x in range(4, w - 4, 7):
+        d.line([(x, 6), (x, 40)], fill=(255, 255, 255, 95), width=2)
+    d.line([(0, 48), (w, 48)], fill=(255, 255, 255, 170), width=2)
+    d.rectangle((0, 56, w - 1, 92), fill=ROJO + (235,))                                  # cinta de pruebas
+    f = fuente("b", 24, "Bold Condensed")
+    _txt(d, (w / 2, 74), (cinta + "   ·   " + cinta).upper(), f, BLANCO, "mm", 255, track=2)
+    brillo = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    db = ImageDraw.Draw(brillo)
+    db.polygon([(w * .08, h), (w * .30, h), (w * .78, 100), (w * .58, 100)], fill=(255, 255, 255, 34))   # reflejo diagonal
+    db.polygon([(w * .62, h), (w * .68, h), (w * .98, h * .45), (w * .94, h * .42)], fill=(255, 255, 255, 26))
+    for y in (h * .38, h * .71):                                                         # arrugas del plástico
+        db.line([(8, y), (w * .3, y + 14), (w * .55, y - 6), (w - 8, y + 10)], fill=(255, 255, 255, 40), width=2)
+    return fondo, brillo.filter(ImageFilter.GaussianBlur(2))
+
+
+def remitente(carta, firma, firma_real, autor, foto, de, para, nota_de=None, prueba="PRUEBA", foto_caja=None, horas=None,
+              remate=None, flecha_para=None, dock=(.50, .19, .46), recreacion="RECREACIÓN", velo_abajo=None, w=1920,
+              h=1080):
+    """LA CARTA DE DOS MANOS (p14 de `cod_villanos_zombies`, 3-dic-2026; Von List escribía las cartas de «Sasha»). Lienzo
+    transparente de w×h (va con x=.5, y=.5): una carta dentro de una BOLSA DE PRUEBAS de plástico termosellado (sello
+    estriado, cinta roja, reflejos) y debajo una ficha de cristal con DE / PARA (por encima de y≈870: deja libres los
+    subtítulos del clip). La carta lleva SIEMPRE la pastilla «RECREACIÓN» (R36).
+      carta = renglones (2-3 cortos) · firma = firma falsa (Kunstler Script) · firma_real = la verdadera (Mistral)
+      autor + foto = cara del autor real (`foto_caja` = recorte previo en fracciones, p. ej. sin la insignia del cuello)
+      horas + remate = segundo acto (ciclos de día y noche = horas/24 y la palabra final); None = termina en el acto 1
+      flecha_para = (x, y) del retrato del destinatario EN EL CLIP (fracciones; solo si su identidad está comprobada, R32)
+      dock = (x, y, escala) de reposo durante la cita (pequeño, arriba: no tapa subtítulos ni retratos del intel)
+      velo_abajo = y (fracción) desde donde un velo oscuro tapa los subtítulos en inglés del clip (3-dic-2026), o None
+    Marcas: 0 cae la bolsa + ficha · 1 nota roja junto al remitente · 2 la carta se escribe sola (plumín ámbar) y asoman 2
+    sobres · 3 PARA late (+ línea al retrato) · 4 un VISOR NOCTURNO (lente circular con aro, retícula y grano) recorre los
+    renglones a mano y bajo él la carta está escrita con OTRA letra · 5 el visor se abre (iris): toda la carta con la mano
+    real; DE tachado → autor en ámbar; su cara se engancha con un clip, «AUTOR REAL» · 6 reposo pequeño (dock) · 7 ★ la
+    carta se ARRUGA en la bolsa · 8 vuelve al centro · 9 BALAZO en la firma real (destello, sacudida, agujero que deja ver el
+    clip, briznas) · 10 ciclos de día y noche con luz de ventana (la noche baja a ~.5, nunca a negro), ENCERRADO 00 → n H ·
+    11 remate rojo («3 DÍAS» / «CON EL CADÁVER»)."""
+    BW, BH = 560, 620
+    LW, LH = 480, 480
+    LX, LY = (BW - LW) // 2, 108                                       # la carta dentro de la bolsa
+    LAY = 820                                                           # lado de la capa bolsa + foto
+    BX, BY = (LAY - BW) // 2, 70                                        # la bolsa dentro de la capa
+    bolsa_f, bolsa_b = _bolsa(BW, BH)
+    papel = Image.new("RGBA", (LW, LH), (236, 226, 204, 255))
+    dp = ImageDraw.Draw(papel)
+    for y in range(132, LH - 40, 72):
+        dp.line([(24, y), (LW - 24, y)], fill=(170, 160, 140, 110), width=1)
+    dp.rectangle((0, 0, LW - 1, LH - 1), outline=(190, 178, 150, 255), width=2)
+
+    def _texto_carta(mano, firma_, tinta, tam_firma):
+        capa = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+        dc = ImageDraw.Draw(capa)
+        cajas = []
+        for i, ln in enumerate(carta):
+            f = _mano_ajusta(ln, mano, 52, LW - 56)
+            y = 124 + i * 72
+            dc.text((28, y), ln, font=f, fill=tinta + (255,), anchor="ls")
+            cajas.append((28, y - 52, 28 + dc.textlength(ln, font=f), y + 12))
+        ff = _mano_ajusta(firma_, "kunstler" if mano == "lucida" else "mistral", tam_firma, LW - 70)
+        yf = LH - 96
+        xf = LW - 34 - dc.textlength(firma_, font=ff)
+        dc.text((xf, yf), firma_, font=ff, fill=tinta + (255,), anchor="ls")
+        cajas.append((xf, yf - tam_firma * .8, LW - 34, yf + tam_firma * .3))
+        return capa, cajas, (xf + (LW - 34 - xf) / 2, yf - tam_firma * .25)
+
+    tA, cajasA, firmaA = _texto_carta("lucida", firma, (40, 44, 90), 124)
+    tB, cajasB, firmaB = _texto_carta("mistral", firma_real, (30, 30, 34), 92)
+    corazon = Image.new("RGBA", (46, 42), (0, 0, 0, 0))
+    ImageDraw.Draw(corazon).polygon([(23, 40), (2, 16), (9, 3), (23, 12), (37, 3), (44, 16)], fill=(150, 40, 50, 230))
+    nv_fondo = Image.new("RGBA", (LW, LH), (12, 40, 20, 255))
+    for y in range(0, LH, 3):
+        ImageDraw.Draw(nv_fondo).line([(0, y), (LW, y)], fill=(0, 0, 0, 60))
+    tB_nv = Image.new("RGBA", (LW, LH), (170, 255, 180, 0))
+    tB_nv.putalpha(tB.getchannel("A"))
+    tB_nv = _brillo(tB_nv, 4, 1.0)
+    pastilla = Image.new("RGBA", (190, 40), (0, 0, 0, 0))                    # RECREACIÓN, siempre a la vista
+    dpa = ImageDraw.Draw(pastilla)
+    dpa.rounded_rectangle((0, 0, 189, 39), radius=8, fill=(20, 22, 24, 215))
+    _txt(dpa, (95, 21), recreacion, ajustar(recreacion, "b", 26, 170, peso="Bold Condensed"), HUESO, "mm", 255, track=2)
+    lado_f = 220
+    cara = _cuadrada(foto, lado_f, caja=foto_caja)
+    fcab = fuente("mb", 26)
+    fdat = fuente("b", 42, "SemiBold Condensed")
+    fdat_b = fuente("b", 42, "Bold Condensed")
+    fre = fuente("b", 128, "Bold Condensed")
+    fre2 = fuente("mb", 34)
+    FW, FH = 640, 196
+    FXc, FYc = w / 2, 752
+    rng = np.random.default_rng(14)
+    briznas = [(rng.uniform(0, 2 * math.pi), rng.uniform(160, 380), rng.uniform(4, 9)) for _ in range(16)]
+    ciclos = max(1, int(round((horas or 0) / 24)))
+    pliegues = [[(0, LH * .30), (LW * .4, LH * .36), (LW, LH * .26)], [(LW * .62, 0), (LW * .55, LH * .5), (LW * .7, LH)],
+                [(0, LH * .72), (LW * .5, LH * .66), (LW, LH * .78)]]
+
+    def _carta(dt, mk):
+        """La carta en su estado (sin bolsa)."""
+        c = papel.copy()
+        u = (dt - mk[2]) if dt >= mk[2] else -1
+        if dt < mk[5] + .45:                                                 # la mano falsa se escribe (marca 2)
+            vis = Image.new("L", (LW, LH), 0)
+            dv = ImageDraw.Draw(vis)
+            pluma = None
+            t_acc = 0.0
+            for i, bx in enumerate(cajasA):
+                larga = .5
+                f_ = max(0.0, min(1.0, (u - t_acc) / larga)) if u >= 0 else 0
+                if f_ > 0:
+                    dv.rectangle((0, bx[1] - 24, bx[0] + (bx[2] - bx[0]) * f_ + 4, bx[3] + 26), fill=255)
+                    if f_ < 1:
+                        pluma = (bx[0] + (bx[2] - bx[0]) * f_, (bx[1] + bx[3]) / 2)
+                t_acc += larga
+            capa = tA.copy()
+            capa.putalpha(Image.fromarray((np.asarray(tA.getchannel("A"), np.float32) * np.asarray(vis, np.float32) / 255).astype(np.uint8)))
+            c.alpha_composite(capa)
+            if u >= t_acc:
+                c.alpha_composite(corazon, (int(LW - 62), int(LH - 84)))
+            if pluma is not None:
+                dc = ImageDraw.Draw(c)
+                dc.ellipse((pluma[0] - 11, pluma[1] - 11, pluma[0] + 11, pluma[1] + 11), fill=AMBAR + (110,))
+                dc.line([(pluma[0], pluma[1]), (pluma[0] + 40, pluma[1] - 62)], fill=(60, 50, 40, 255), width=6)
+                dc.ellipse((pluma[0] - 4, pluma[1] - 4, pluma[0] + 4, pluma[1] + 4), fill=AMBAR + (255,))
+        else:
+            c.alpha_composite(tB)
+        if mk[4] <= dt < mk[6] + 1.0:                                        # el visor nocturno (4) y el iris (5)
+            nv = nv_fondo.copy()
+            nv.alpha_composite(tB_nv)
+            g = Image.effect_noise((LW, LH), 40).point(lambda v: max(0, v - 128) * 2)
+            gr = Image.new("RGBA", (LW, LH), (180, 255, 190, 0))
+            gr.putalpha(g.point(lambda v: v // 3))
+            nv.alpha_composite(gr)
+            v = dt - mk[4]
+            r0 = 132
+            if dt < mk[5]:
+                camino = [(110, 80), (330, 92), (120, 150), (360, 160), (260, 290), (firmaB[0], firmaB[1])]
+                k = min(1.0, v / max(.2, (mk[5] - mk[4]) * .85)) * (len(camino) - 1)
+                i_ = min(int(k), len(camino) - 2)
+                fr = k - i_
+                cx = camino[i_][0] + (camino[i_ + 1][0] - camino[i_][0]) * _eo(fr) + 5 * math.sin(dt * 13)
+                cy = camino[i_][1] + (camino[i_ + 1][1] - camino[i_][1]) * _eo(fr) + 4 * math.cos(dt * 11)
+                r = r0 * _eo(v / .15)
+            else:
+                cx, cy = firmaB[0], firmaB[1]
+                r = r0 + 560 * _eo((dt - mk[5]) / .45)
+            a_nv = 1.0 if dt < mk[6] + .2 else 1 - _eo((dt - mk[6] - .2) / .8)
+            m = Image.new("L", (LW, LH), 0)
+            ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=int(255 * a_nv))
+            nv.putalpha(m)
+            c.alpha_composite(nv)
+            if dt < mk[5] + .45:                                              # aro y retícula de la lente
+                dc = ImageDraw.Draw(c)
+                dc.ellipse((cx - r - 7, cy - r - 7, cx + r + 7, cy + r + 7), outline=(18, 22, 20, 255), width=14)
+                dc.ellipse((cx - r, cy - r, cx + r, cy + r), outline=VERDE + (200,), width=2)
+                for a_ in range(0, 360, 90):
+                    ca, sa = math.cos(math.radians(a_)), math.sin(math.radians(a_))
+                    dc.line([(cx + ca * r * .55, cy + sa * r * .55), (cx + ca * r * .9, cy + sa * r * .9)], fill=VERDE + (170,), width=2)
+        if dt >= mk[7]:                                                      # ★ la arruga (7): pliegues que se quedan
+            v = _eo((dt - mk[7]) / .35)
+            dc = ImageDraw.Draw(c)
+            for pl in pliegues:
+                dc.line(pl, fill=(255, 255, 255, int(150 * v)), width=7)
+                dc.line([(x + 6, y + 6) for x, y in pl], fill=(60, 50, 40, int(170 * v)), width=7)
+        c.alpha_composite(pastilla, (14, LH - 54))
+        return c
+
+    velo = None
+    if velo_abajo is not None:                                            # degradado de 60 px y luego opaco (255: a 252 aún se leía)
+        y0v = int(h * velo_abajo)
+        al = np.zeros((h, w), np.float32)
+        al[y0v:] = 255
+        al[max(0, y0v - 60):y0v] = np.linspace(0, 255, min(60, y0v))[:, None]
+        velo = np.dstack([np.full((h, w), c, np.float32) for c in (8, 9, 10)] + [al]).astype(np.uint8)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 12, .3, .9)
+        im = Image.fromarray(velo, "RGBA") if velo is not None else Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        agu = []
+        pose_c, pose_d = (w / 2, 368, 1.0), (dock[0] * w, dock[1] * h, dock[2])
+        if dt < mk[6]:
+            pose = pose_c
+        elif dt < mk[8] - .35:
+            k = _eo((dt - mk[6]) / .5)
+            pose = tuple(pose_c[i] + (pose_d[i] - pose_c[i]) * k for i in range(3))
+        else:
+            k = _eo((dt - mk[8] + .35) / .45)
+            pose = tuple(pose_d[i] + (pose_c[i] - pose_d[i]) * k for i in range(3))
+        noche, ventana = 1.0, None                                            # día y noche (marca 10)
+        if horas and dt >= mk[10]:
+            T = max(.6, (mk[11] - mk[10]) / ciclos)
+            v = dt - mk[10]
+            ci = min(ciclos - 1, int(v / T))
+            fr = (v - ci * T) / T
+            if v >= ciclos * T:
+                noche = .5
+            else:
+                noche = .5 + .5 * math.sin(math.pi * fr)
+                ventana = fr
+        u0 = dt - mk[0]
+        if u0 > -.05:
+            capa = Image.new("RGBA", (LAY, LAY), (0, 0, 0, 0))
+            car = _carta(dt, mk)
+            if mk[7] <= dt < mk[7] + .45:                                    # la arruga: aprieta y suelta
+                s_ = 1 - .08 * math.sin(math.pi * (dt - mk[7]) / .45)
+                car = car.resize((int(LW * s_), int(LH * (2 - s_))), Image.BICUBIC).resize((LW, LH), Image.BICUBIC)
+            b = bolsa_f.copy()
+            if dt >= mk[2]:                                                  # dos sobres más detrás
+                v = _eo((dt - mk[2]) / .4)
+                for ox, oy, g_ in ((-40, -14, -6), (34, -26, 5)):
+                    sob = Image.new("RGBA", (LW - 40, LH - 140), (226, 214, 188, int(255 * v)))
+                    ImageDraw.Draw(sob).line([(0, 0), ((LW - 40) / 2, (LH - 140) * .45), (LW - 40, 0)], fill=(170, 156, 130, int(255 * v)), width=3)
+                    sob = sob.rotate(g_, expand=True, resample=Image.BICUBIC)
+                    b.alpha_composite(sob, (int(LX + 20 + ox), int(LY + 90 + oy)))
+            b.alpha_composite(car, (LX, LY))
+            b.alpha_composite(bolsa_b)
+            if mk[7] <= dt < mk[7] + .7:                                     # latido verde de la arruga
+                gl = Image.new("RGBA", b.size, (0, 0, 0, 0))
+                ImageDraw.Draw(gl).rounded_rectangle((LX - 10, LY - 10, LX + LW + 10, LY + LH + 10), radius=10,
+                                                     outline=VERDE + (int(200 * (1 - (dt - mk[7]) / .7)),), width=8)
+                b.alpha_composite(gl.filter(ImageFilter.GaussianBlur(6)))
+            if ventana is not None:                                          # luz de ventana (la noche, abajo)
+                if True:
+                    k_ = math.sin(math.pi * ventana)
+                    luz = Image.new("RGBA", b.size, (0, 0, 0, 0))
+                    dl = ImageDraw.Draw(luz)
+                    ox = -BW + ventana * (BW * 2.4)
+                    dl.polygon([(ox, 120), (ox + 280, 60), (ox + 450, BH), (ox + 170, BH + 40)], fill=(255, 220, 150, int(80 * k_)))
+                    mx, my = ox + 225, (BH + 60) / 2
+                    dl.line([(mx - 20, 90), (mx + 60, BH)], fill=(0, 0, 0, int(90 * k_)), width=16)
+                    dl.line([(ox + 30, my), (ox + 400, my - 40)], fill=(0, 0, 0, int(90 * k_)), width=16)
+                    luz = luz.filter(ImageFilter.GaussianBlur(8))
+                    luz.putalpha(Image.fromarray((np.asarray(luz.getchannel("A"), np.float32) * (np.asarray(b.getchannel("A")) > 0)).astype(np.uint8)))
+                    b.alpha_composite(luz)
+            caida = (1 - _reb(u0 / .4)) * -280 if u0 < .4 else 0
+            capa.alpha_composite(_alfa(b, _eo((u0 + .05) / .2)), (BX, int(BY + caida)))
+            if 0 <= u0 < .9:                                                 # brillo que cruza el plástico al caer
+                bx_ = BX - 120 + (BW + 240) * (u0 / .9)
+                br = Image.new("RGBA", (LAY, LAY), (0, 0, 0, 0))
+                ImageDraw.Draw(br).polygon([(bx_, BY), (bx_ + 70, BY), (bx_ - 90, BY + BH), (bx_ - 160, BY + BH)], fill=(255, 255, 255, 60))
+                capa.alpha_composite(br.filter(ImageFilter.GaussianBlur(10)))
+            if dt >= mk[5]:                                                  # la cara del autor real, con un clip (5)
+                v = dt - mk[5]
+                s_ = _reb(v / .35)
+                ft = Image.new("RGBA", (lado_f + 16, lado_f + 62), (240, 238, 230, 255))
+                ft.alpha_composite(cara, (8, 8))
+                _txt(ImageDraw.Draw(ft), ((lado_f + 16) / 2, lado_f + 36), autor.upper(),
+                     ajustar(autor.upper(), "b", 34, lado_f, peso="Bold Condensed"), OSCURO, "mm", 255)
+                ft = ft.resize((max(4, int(ft.width * s_)), max(4, int(ft.height * s_))), Image.BICUBIC).rotate(7, expand=True, resample=Image.BICUBIC)
+                fx_, fy_ = BX + BW - 150, BY + 30
+                capa.alpha_composite(ft, (int(fx_), int(fy_)))
+                dcap = ImageDraw.Draw(capa)
+                dcap.rounded_rectangle((fx_ + 60, fy_ - 24, fx_ + 88, fy_ + 52), radius=12, outline=(170, 176, 182, 255), width=5)
+                if v > .25:
+                    va = _eo((v - .25) / .25)
+                    fa = fuente("b", 30, "Bold Condensed")
+                    dcap.rectangle((fx_ + 14, fy_ + ft.height - 4, fx_ + 214, fy_ + ft.height + 40), fill=ROJO + (int(235 * va),))
+                    _txt(dcap, (fx_ + 114, fy_ + ft.height + 18), "AUTOR REAL", fa, BLANCO, "mm", 255 * va, track=3)
+            hx, hy = BX + LX + firmaB[0], BY + LY + firmaB[1]
+            if dt >= mk[9]:                                                  # balazo en la firma real (9)
+                v = dt - mk[9]
+                dcap = ImageDraw.Draw(capa)
+                for (r_, c_) in ((34, (40, 26, 16)), (25, (90, 50, 24)), (19, (20, 12, 8))):
+                    dcap.ellipse((hx - r_, hy - r_, hx + r_, hy + r_), fill=c_ + (255,))
+                for k in range(9):
+                    a_ = k * 40 + 13
+                    L_ = 30 + (k * 7) % 18
+                    dcap.line([(hx, hy), (hx + math.cos(math.radians(a_)) * L_, hy + math.sin(math.radians(a_)) * L_)],
+                              fill=(30, 20, 12, 255), width=3)
+                for (a_, vel, tam_) in briznas:
+                    if v < .8:
+                        px_ = hx + math.cos(a_) * vel * v
+                        py_ = hy + math.sin(a_) * vel * v + 320 * v * v
+                        dcap.rectangle((px_, py_, px_ + tam_, py_ + tam_ * .6), fill=(236, 226, 204, int(255 * (1 - v / .8))))
+            if noche < 1:                                                    # la noche oscurece bolsa y foto
+                arr = np.asarray(capa).astype(np.float32)
+                arr[..., :3] *= noche
+                capa = Image.fromarray(arr.clip(0, 255).astype(np.uint8), "RGBA")
+            sac = (10 * math.sin((dt - mk[9]) * 60) * math.exp(-(dt - mk[9]) * 7)) if dt >= mk[9] else 0
+            cx, cy, sc = pose
+            L2 = int(LAY * sc)
+            cap2 = capa.resize((L2, L2), Image.LANCZOS) if sc < .999 else capa
+            ox, oy = int(cx - L2 / 2 + sac), int(cy - L2 / 2)
+            im.alpha_composite(cap2, (ox, oy))
+            if dt >= mk[9]:
+                agu.append(("elipse", (ox + (hx - 17) * sc, oy + (hy - 17) * sc, ox + (hx + 17) * sc, oy + (hy + 17) * sc), 0.0))
+        a_f = _eo((dt - mk[0] - .25) / .3)                                   # la ficha (se va en el reposo)
+        if mk[6] <= dt < mk[8]:
+            a_f *= 1 - _eo((dt - mk[6]) / .3)
+        elif dt >= mk[8]:
+            a_f = _eo((dt - mk[8]) / .3)
+        if horas and remate and dt >= mk[11]:
+            a_f *= 1 - _eo((dt - mk[11]) / .25)
+        if a_f > .01:
+            fi, M = _cristal(FW, FH, M=20, alfa=.82)
+            df = ImageDraw.Draw(fi)
+            _escuadras(df, M, M, M + FW, M + FH, 220, L=26)
+            x0 = M + 24
+            vis = max(0.0, (dt - mk[0] - .3) * 60)
+            _txt(df, (x0, M + 30), prueba.upper()[:int(vis)], fcab, AMBAR, "lm", 255, track=2)
+            yD, yP, yE = M + 78, M + 124, M + 170
+            _txt(df, (x0, yD), "DE:", fcab, GRIS, "lm", 230)
+            _txt(df, (x0 + 96, yD), de.upper()[:int(max(0, vis - 10))], fdat_b, BLANCO, "lm", 255, track=1)
+            wde = _ancho(de.upper(), fdat_b) + len(de)
+            if nota_de and dt >= mk[1]:
+                a_n = 1 - _eo((dt - mk[5]) / .25) if dt >= mk[5] else 1
+                _txt(df, (x0 + 120 + wde, yD), nota_de.upper()[:int((dt - mk[1]) * 40)], fdat, ROJO, "lm", 255 * a_n, track=1)
+            if dt >= mk[5]:
+                v = _eo((dt - mk[5]) / .25)
+                df.line([(x0 + 90, yD + 2), (x0 + 90 + (wde + 12) * v, yD - 2)], fill=ROJO + (255,), width=5)
+                _txt(df, (x0 + 120 + wde, yD), autor.upper()[:int(max(0, dt - mk[5] - .2) * 36)], fdat_b, AMBAR, "lm", 255, track=1)
+            _txt(df, (x0, yP), "PARA:", fcab, GRIS, "lm", 230)
+            late = AMBAR if (mk[3] <= dt < mk[3] + 1.2 and int((dt - mk[3]) / .2) % 2 == 0) else BLANCO
+            _txt(df, (x0 + 96, yP), para.upper()[:int(max(0, vis - 16))], fdat_b, late, "lm", 255, track=1)
+            if horas and dt >= mk[8]:
+                hh = 0
+                if dt >= mk[10]:
+                    T = max(.6, (mk[11] - mk[10]) / ciclos)
+                    hh = min(horas, 24 * (int((dt - mk[10]) / T) + 1))
+                _txt(df, (x0, yE), "ENCERRADO", fcab, GRIS, "lm", 230)
+                _txt(df, (x0 + 176, yE), f"{hh:02d} H", fdat_b, ROJO if hh else BLANCO, "lm", 255, track=2)
+                for k in range(ciclos):
+                    on = dt >= mk[10] and hh >= 24 * (k + 1)
+                    _txt(df, (x0 + 300 + k * 100, yE), f"DÍA {k + 1}", fcab, AMBAR if on else (80, 84, 86), "lm", 255)
+            fi = _alfa(fi, a_f)
+            im.alpha_composite(fi, (int(FXc - fi.width / 2), int(FYc - fi.height / 2)))
+            if flecha_para and mk[3] <= dt < mk[6]:                          # línea al retrato del destinatario
+                v = _eo((dt - mk[3]) / .4)
+                p0 = (FXc + FW / 2 + 6, FYc - FH / 2 + 124)
+                p1 = (flecha_para[0] * w, flecha_para[1] * h)
+                d = ImageDraw.Draw(im)
+                n_ = 12
+                for k in range(n_):
+                    if k % 2 or k / n_ > v:
+                        continue
+                    a0, a1 = k / n_, (k + 1) / n_
+                    d.line([(p0[0] + (p1[0] - p0[0]) * a0, p0[1] + (p1[1] - p0[1]) * a0),
+                            (p0[0] + (p1[0] - p0[0]) * a1, p0[1] + (p1[1] - p0[1]) * a1)], fill=AMBAR + (int(235 * a_f),), width=4)
+                if v >= 1:
+                    d.ellipse((p1[0] - 14, p1[1] - 14, p1[0] + 14, p1[1] + 14), outline=AMBAR + (int(235 * a_f),), width=4)
+        if horas and remate and dt >= mk[11]:                               # remate (11): despliegue horizontal
+            v = dt - mk[11]
+            rw, rh = 640, 196
+            re, M = _cristal(rw, rh, M=20, alfa=.86)
+            dr = ImageDraw.Draw(re)
+            _escuadras(dr, M, M, M + rw, M + rh, 230, L=26, color=ROJO)
+            _txt(dr, (M + rw / 2, M + 78), remate[0].upper(), fre, ROJO, "mm", 255, track=4)
+            _txt(dr, (M + rw / 2, M + 162), remate[1].upper()[:int(max(0, (v - .2) * 40))], fre2, HUESO, "mm", 255, track=3)
+            k = _eo(v / .28)
+            ww = max(2, int(re.width * (.08 + .92 * k)))
+            re = re.resize((ww, re.height), Image.BICUBIC)
+            im.alpha_composite(re, (int(FXc - ww / 2), int(FYc - re.height / 2)))
+        if mk[9] <= dt < mk[9] + .08:                                       # destello del disparo (2 cuadros)
+            im.alpha_composite(Image.new("RGBA", (w, h), (255, 255, 255, 150)))
+        im = _agujeros(im, agu)
+        return _bgra(im, min(_eo(dt / .15), (dur - dt) / .35))
+    return fn
+
+
+# ------------------------------------------------------------------ C.rastreo: rastreo balístico en espejo
+def _alambre(d, cx, cy, r, giro, col, alfa=255, ancho=3):
+    """Esfera de ALAMBRE (visión nocturna): contorno, 5 meridianos que giran con `giro` y 3 paralelos."""
+    a = int(alfa)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=col + (a,), width=ancho)
+    for i in range(5):
+        rx = abs(math.cos(giro + i * math.pi / 5)) * r
+        if rx > 2:
+            d.ellipse((cx - rx, cy - r, cx + rx, cy + r), outline=col + (int(a * .55),), width=max(1, ancho - 1))
+    for f in (-.5, 0, .5):
+        y = cy + f * r
+        rx = r * math.sqrt(1 - f * f)
+        d.ellipse((cx - rx, y - r * .09, cx + rx, y + r * .09), outline=col + (int(a * .55),), width=max(1, ancho - 1))
+
+
+def _curva(p0, p3, lado, bomba):
+    """Bézier de p0 a p3 arqueada hacia `lado` (±1) con flecha `bomba` (px)."""
+    dx, dy = p3[0] - p0[0], p3[1] - p0[1]
+    D = math.hypot(dx, dy) or 1
+    nx, ny = -dy / D * lado, dx / D * lado
+    c1 = (p0[0] + dx * .25 + nx * bomba, p0[1] + dy * .25 + ny * bomba)
+    c2 = (p0[0] + dx * .75 + nx * bomba, p0[1] + dy * .75 + ny * bomba)
+    return _bezier(p0, c1, c2, p3, 60)
+
+
+def _tramo(pts, u0, u1):
+    """Sub-polilínea entre las fracciones u0 y u1 de la curva."""
+    n = len(pts) - 1
+    a, b = max(0, int(u0 * n)), min(n, int(math.ceil(u1 * n)))
+    return pts[a:b + 1]
+
+
+def _punto(pts, u):
+    n = len(pts) - 1
+    k = max(0.0, min(1.0, u)) * n
+    i = min(int(k), n - 1)
+    f = k - i
+    p = (pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f)
+    ang = math.atan2(pts[i + 1][1] - pts[i][1], pts[i + 1][0] - pts[i][0])
+    return p, ang
+
+
+def _discontinua(d, pts, col, alfa, ancho=3, paso=2):
+    for i in range(0, len(pts) - 1, paso * 2):
+        seg = pts[i:i + paso + 1]
+        if len(seg) > 1:
+            d.line(seg, fill=col + (int(alfa),), width=ancho)
+
+
+def _cabeza(d, p, ang, col, r=8, alfa=255):
+    """Cabeza caliente de una traza: punto con halo + chevrón orientado por la tangente."""
+    a = int(alfa)
+    d.ellipse((p[0] - r * 2.2, p[1] - r * 2.2, p[0] + r * 2.2, p[1] + r * 2.2), fill=col + (int(a * .22),))
+    d.ellipse((p[0] - r, p[1] - r, p[0] + r, p[1] + r), fill=(255, 255, 255, a))
+    ca, sa = math.cos(ang), math.sin(ang)
+    q = [(p[0] + ca * r * 3.2, p[1] + sa * r * 3.2), (p[0] + ca * r * 1.4 - sa * r * 1.7, p[1] + sa * r * 1.4 + ca * r * 1.7),
+         (p[0] + ca * r * 1.4 + sa * r * 1.7, p[1] + sa * r * 1.4 - ca * r * 1.7)]
+    d.polygon(q, fill=col + (a,))
+
+
+def _vhs(im, dt, k=1.0):
+    """Rebobinado VHS: franjas de filas desplazadas ±6 px y separación R/B. Solo para C.rastreo."""
+    a = np.asarray(im).copy()
+    rng = np.random.default_rng(int(dt * 30) + 7)
+    h = a.shape[0]
+    y = 0
+    while y < h:
+        alto = int(rng.integers(6, 26))
+        if rng.random() < .55:
+            a[y:y + alto] = np.roll(a[y:y + alto], int(rng.integers(-6, 7) * k), axis=1)
+        y += alto
+    s = max(1, int(4 * k))
+    a[..., 0] = np.roll(a[..., 0], s, axis=1)
+    a[..., 2] = np.roll(a[..., 2], -s, axis=1)
+    return Image.fromarray(a, "RGBA")
+
+
+def rastreo(cuerpos, salvas, testigo=None, cuenta=30, eje="VECTOR INVERTIDO", ventanas=((7, 8), (12, None)),
+            minimapa=(40, 40, 300), titulo="RASTREO BALÍSTICO / EXPEDIENTE 141", w=1920, h=1080):
+    """RASTREO BALÍSTICO EN ESPEJO (p10 de `cod_villanos_zombies`, 3-dic-2026: Moon al revés en Der Eisendrache). Lienzo
+    transparente de w×h (va con x=.5, y=.5). Panel de cristal 1320×720 con dos cuerpos de ALAMBRE verde (visión nocturna)
+    y las trazas de una salva de cohetes que va de uno a otro; la 2.ª salva hace el MISMO camino reflejado, al revés.
+      cuerpos = {"a": dict(pos=(x, y) en fracciones del panel, r, nombre="LUNA", pin="LUGAR", pin_en=<marca>, foto=None|ruta)}
+                (2 cuerpos; el rótulo pasa de `nombre` a `pin` en la marca `pin_en`; `foto` = miniatura clavada en la marca 4)
+      salvas = [dict(de, a, n, lado=±1, juego="BLACK OPS · MOON", portada=ruta, cara=(ruta, "NOMBRE", "sub")|None,
+                     equipo=[rutas]|None, rotulo_equipo="PRIMIS", arriba=[fracción por foto del equipo])] (2 salvas)
+      testigo = dict(foto, nombre, lugar, en=<cuerpo>, cita=(renglones), gamma=.72, brillo=1.15): la tarjeta del que está
+                DENTRO del blanco, con piloto «● AL AIRE» y cuenta T-`cuenta`; al impacto la cara pasa a B/N con estática y
+                el piloto SIGUE encendido (la cuenta se congela en 00:00)
+      ventanas = pares de marcas (i, j): entre i y j el panel se encoge al MINIMAPA (x, y, alto) y deja ver el clip real;
+                 j=None = hasta el final (termina en minimapa). La tarjeta del testigo se queda a su lado.
+    Marcas (14): 0 chip de la cara (quién dispara) · 1 despega la salva 1 · 2 impacta (cráteres, «IMPACTO ×n») · 3 REBOBINADO
+    VHS (las cabezas desandan; quedan fantasmas grises) + etiqueta del 2.º juego · 4 pin del lugar 2 · 5 equipo · 6 ESPEJO:
+    el eje se enciende, las trazas se reflejan, doble chevrón gira 180° («VECTOR INVERTIDO») · 7 despega la salva 2 (traza
+    gruesa) · 8 testigo · 9 enlace de radio (paquetes que BAJAN, contra los cohetes) + cita + T-30 · 10 corre la cuenta ·
+    11 impacto: el cuerpo se parte en 6 fragmentos, X gris, cara B/N, cuenta 00:00 · 12 minimapa final · 13 el piloto da un
+    último latido y se queda encendido."""
+    PW, PH = 1320, 720
+    nombres = list(cuerpos)
+    C_ = {k: dict(dict(r=100), **cuerpos[k], c=(cuerpos[k]["pos"][0] * PW, cuerpos[k]["pos"][1] * PH)) for k in nombres}
+    s1, s2 = salvas[0], salvas[1]
+
+    def _caminos(s, reflejo=False):
+        A, B = C_[s["de"]], C_[s["a"]]
+        dx, dy = B["c"][0] - A["c"][0], B["c"][1] - A["c"][1]
+        D = math.hypot(dx, dy)
+        ux, uy = dx / D, dy / D
+        n = s.get("n", 1)
+        out = []
+        for i in range(n):
+            o = (i - (n - 1) / 2) * .22
+            p0 = (A["c"][0] + (ux * math.cos(o) - uy * math.sin(o)) * A["r"], A["c"][1] + (uy * math.cos(o) + ux * math.sin(o)) * A["r"])
+            p3 = (B["c"][0] - (ux * math.cos(-o) - uy * math.sin(-o)) * B["r"], B["c"][1] - (uy * math.cos(-o) + ux * math.sin(-o)) * B["r"])
+            out.append(_curva(p0, p3, s.get("lado", 1), D * (.40 + i * .09)))
+        return out
+
+    cam1 = _caminos(s1)
+    refl = []                                                                     # reflejo de cada traza de la salva 1
+    A1, B1 = C_[s1["de"]]["c"], C_[s1["a"]]["c"]
+    ax, ay = B1[0] - A1[0], B1[1] - A1[1]
+    La = math.hypot(ax, ay)
+    ex, ey = ax / La, ay / La
+
+    def _refleja(p):
+        vx, vy = p[0] - A1[0], p[1] - A1[1]
+        t = vx * ex + vy * ey
+        px, py = A1[0] + ex * t, A1[1] + ey * t
+        return (2 * px - p[0], 2 * py - p[1])
+    for c in cam1:
+        refl.append([_refleja(p) for p in c])
+    n2 = max(1, min(len(refl), s2.get("n", 1)))                                    # la salva 2 = el reflejo, AL REVÉS
+    i0 = (len(refl) - n2) // 2
+    cam2 = [list(reversed(rc)) for rc in refl[i0:i0 + n2]]
+    fh = fuente("mb", 26)
+    fchip = fuente("b", 40, "Bold Condensed")
+    fsub = fuente("mb", 22)
+    fjuego = fuente("b", 40, "Bold Condensed")
+    fimp = fuente("b", 56, "Bold Condensed")
+    fpin = fuente("b", 30, "Bold Condensed")
+    portadas = [Image.open(s["portada"]).convert("RGBA").resize((76, 104), Image.LANCZOS) if s.get("portada") else None for s in salvas]
+    cara1 = _cuadrada(s1["cara"][0], 128) if s1.get("cara") else None
+    equipo = [_cuadrada(r, 96, arriba=(s2.get("arriba") or [0] * 9)[i]) for i, r in enumerate(s2.get("equipo") or [])]
+    pins = {}
+    for k in nombres:
+        if C_[k].get("foto"):
+            f = Image.open(C_[k]["foto"]).convert("RGBA")
+            f.thumbnail((300, 150), Image.LANCZOS)
+            pins[k] = f
+    T = testigo or {}
+    if testigo:
+        cara_t = _cuadrada(T["foto"], 240, gamma=T.get("gamma", .72))
+        if T.get("brillo", 1) != 1:
+            cara_t = _gamma(cara_t, 1.0, T["brillo"])
+        cara_bn = _tono(cara_t, "bn", 1.0)
+    vent = [(i, j) for i, j in ventanas]
+    rng0 = np.random.default_rng(3)
+    estatica = [(int(rng0.integers(0, 240)), int(rng0.integers(3, 9))) for _ in range(9)]
+
+    def _panel(dt, mk, mini=0.0):
+        """El panel entero (PW×PH, sin despliegue). `mini` = cuánto va hacia el minimapa (apaga los rótulos)."""
+        tx = 1 - mini
+        im, M = _cristal(PW, PH, M=0, alfa=.58)
+        d = ImageDraw.Draw(im)
+        for y in range(0, PH, 4):
+            d.line([(0, y), (PW, y)], fill=(0, 0, 0, 28))
+        _escuadras(d, 6, 6, PW - 6, PH - 6, 230, L=34, color=VERDE)
+        _txt(d, (30, 36), titulo.upper()[:int(dt * 50)], fh, AMBAR, "lm", 255 * tx, track=2)
+        _txt(d, (PW - 30, 36), "SIN ESCALA", fh, GRIS, "rm", 230 * tx, track=2)
+        capa = Image.new("RGBA", (PW, PH), (0, 0, 0, 0))
+        dc = ImageDraw.Draw(capa)
+        # -- eje / espejo
+        if dt >= mk[6]:
+            v = _eo((dt - mk[6]) / .4)
+            dc.line([A1, (A1[0] + ax * v, A1[1] + ay * v)], fill=AMBAR + (230,), width=4)
+        else:
+            _discontinua(dc, [(A1[0] + ax * t / 40, A1[1] + ay * t / 40) for t in range(41)], GRIS, 120, 2, 1)
+        # -- cuerpos (el blanco de la salva 2 se parte en la marca 11)
+        for j, k in enumerate(nombres):
+            c, r = C_[k]["c"], C_[k]["r"]
+            e = _reb((dt - .25 - j * .12) / .45)
+            if e <= 0:
+                continue
+            roto = dt >= mk[11] and k == s2["a"]
+            if not roto:
+                _alambre(dc, c[0], c[1], r * e, dt * .5 + j, VERDE, 235, 3)
+            else:
+                v = dt - mk[11]
+                sub = Image.new("RGBA", (int(r * 2 + 20), int(r * 2 + 20)), (0, 0, 0, 0))
+                _alambre(ImageDraw.Draw(sub), r + 10, r + 10, r, mk[11] * .5 + j, VERDE, 235, 3)
+                for q in range(6):
+                    a0, a1 = q * 60 + 15, (q + 1) * 60 + 15
+                    m = Image.new("L", sub.size, 0)
+                    ImageDraw.Draw(m).pieslice((0, 0, sub.width, sub.height), a0, a1, fill=255)
+                    fr = Image.new("RGBA", sub.size, (0, 0, 0, 0))
+                    fr.paste(sub, (0, 0), m)
+                    dmf = ImageDraw.Draw(fr)
+                    for a_ in (a0, a1):
+                        dmf.line([(r + 10, r + 10), (r + 10 + math.cos(math.radians(a_)) * r, r + 10 + math.sin(math.radians(a_)) * r)],
+                                 fill=(ROJO if q % 2 else AMBAR) + (230,), width=3)
+                    fr = fr.rotate(-(q - 2.5) * 6 * min(v, 2), resample=Image.BICUBIC)
+                    am = math.radians((a0 + a1) / 2)
+                    dd = 46 * _eo(min(1.0, v / 1.2)) + 8 * v
+                    capa.alpha_composite(fr, (int(c[0] - r - 10 + math.cos(am) * dd), int(c[1] - r - 10 + math.sin(am) * dd)))
+            rot = C_[k].get("nombre", "")
+            pe = C_[k].get("pin_en")
+            if C_[k].get("pin") and (pe is None or dt >= mk[pe]):
+                rot = C_[k]["pin"]
+            if rot:
+                _txt(dc, (c[0], c[1] + r + 32), rot.upper(), fpin, VERDE, "mm", 235 * min(1, e) * tx, track=2)
+        # -- salva 1: trazas, impacto, rebobinado y fantasmas
+        reb = mk[3] <= dt < mk[3] + 1.1
+        for i, cam in enumerate(cam1):
+            t0 = mk[1] + i * .18
+            if dt < t0:
+                continue
+            if dt < mk[2]:
+                u = _eo((dt - t0) / max(.3, mk[2] - t0))
+            elif dt < mk[3]:
+                u = 1.0
+            elif reb:
+                u = 1 - _eo((dt - mk[3]) / 1.0)
+            else:
+                u = -1
+            if u >= 0:
+                tr = _tramo(cam, max(0, u - .4), u)
+                for q in range(len(tr) - 1):
+                    if q % 2 == 0:
+                        dc.line([tr[q], tr[q + 1]], fill=BLANCO + (int(220 * (q + 1) / len(tr)),), width=4)
+                if u < 1:
+                    p, ang = _punto(cam, u)
+                    if reb:
+                        ang += math.pi
+                    _cabeza(dc, p, ang, HUESO, 8)
+            if dt >= mk[3] + .9:                                                   # fantasma gris
+                v = _eo((dt - mk[3] - .9) / .3)
+                _discontinua(dc, cam, GRIS, 170 * v, 3, 1)
+                if i == len(cam1) - 1:
+                    p, _ = _punto(cam, .5)
+                    _txt(dc, (p[0] - 30, p[1] - 26), s1.get("fantasma", "BO1"), fsub, GRIS, "mm", 230 * v, track=2)
+        if mk[2] <= dt < mk[3] + 1.0:                                              # impacto 1: cráteres
+            v = dt - mk[2]
+            ka = 1 - _eo((dt - mk[3]) / 1.0) if dt >= mk[3] else 1
+            for cam in cam1:
+                p = cam[-1]
+                if v < .6:
+                    rr = 70 * _eo(v / .6)
+                    dc.ellipse((p[0] - rr, p[1] - rr, p[0] + rr, p[1] + rr), outline=ROJO + (int(255 * (1 - v / .6)),), width=4)
+                if v < .2:
+                    dc.ellipse((p[0] - 26, p[1] - 26, p[0] + 26, p[1] + 26), fill=(255, 255, 255, int(255 * (1 - v / .2))))
+                dc.ellipse((p[0] - 11, p[1] - 11, p[0] + 11, p[1] + 11), fill=ROJO + (int(240 * ka),))
+            if v < 1.6 and dt < mk[3]:
+                s_ = _reb(v / .3)
+                fi = fuente("b", max(8, int(56 * s_)), "Bold Condensed")
+                p = cam1[len(cam1) // 2][-1]
+                _txt(dc, (p[0] - 40, p[1] + 90), f"IMPACTO ×{len(cam1)}", fi, ROJO, "mm", 255 * min(1, (1.6 - v) / .3), track=3)
+        # -- espejo: reflejos punteados, barrido y doble chevrón
+        if dt >= mk[6]:
+            v = dt - mk[6]
+            for q, rc in enumerate(refl):
+                k_ = _eo((v - .15) / .45)
+                if k_ > 0:
+                    _discontinua(dc, _tramo(rc, 0, k_), AMBAR, 210, 3, 1)
+            if v < .6:                                                             # barrido de luz perpendicular al eje
+                nx, ny = -ey, ex
+                off = (-260 + 520 * _eo(v / .6))
+                mx, my = A1[0] + ax / 2 + nx * off, A1[1] + ay / 2 + ny * off
+                L_ = La * .7
+                bar = Image.new("RGBA", (PW, PH), (0, 0, 0, 0))
+                ImageDraw.Draw(bar).line([(mx - ex * L_, my - ey * L_), (mx + ex * L_, my + ey * L_)], fill=(255, 236, 170, 110), width=26)
+                capa.alpha_composite(bar.filter(ImageFilter.GaussianBlur(10)))
+            mx, my = A1[0] + ax / 2, A1[1] + ay / 2
+            base = math.atan2(ay, ax)                                              # empieza apuntando como la salva 1 y gira 180°
+            giro = base + math.pi * min(1.08, _reb((v - .2) / .45)) if v > .2 else base
+            e_ = _reb(v / .3)
+            for j in (0, 1):
+                off = (j - .5) * 30 * e_
+                cx_, cy_ = mx + math.cos(giro) * off, my + math.sin(giro) * off
+                ca, sa = math.cos(giro), math.sin(giro)
+                L2 = 30 * e_
+                dc.line([(cx_ - ca * L2 - sa * L2, cy_ - sa * L2 + ca * L2), (cx_, cy_),
+                         (cx_ - ca * L2 + sa * L2, cy_ - sa * L2 - ca * L2)], fill=AMBAR + (255,), width=7, joint="curve")
+            if v > .35 and dt < mk[8] + .3:
+                ae = _eo((v - .35) / .25) * (1 - _eo((dt - mk[8]) / .3) if dt >= mk[8] else 1)
+                _txt(dc, (mx + 10, my + 66), eje, fuente("b", 40, "Bold Condensed"), AMBAR, "mm", 255 * ae * tx, track=3)
+        # -- salva 2 (traza gruesa ámbar)
+        if dt >= mk[7]:
+            for i, cam in enumerate(cam2):
+                u = max(0.0, (dt - mk[7] - i * .18) / max(.5, mk[11] - mk[7] - i * .18)) ** 1.25 if dt < mk[11] else 1.0
+                if u <= 0:
+                    continue
+                tr = _tramo(cam, 0, u)
+                if len(tr) > 1:
+                    dc.line(tr, fill=AMBAR + (200,), width=8, joint="curve")
+                if u < 1:
+                    p, ang = _punto(cam, u)
+                    _cabeza(dc, p, ang, AMBAR, 12)
+        # -- impacto 2
+        if dt >= mk[11]:
+            v = dt - mk[11]
+            for cam in cam2:
+                p = cam[-1]
+                if v < .8:
+                    rr = 130 * _eo(v / .8)
+                    dc.ellipse((p[0] - rr, p[1] - rr, p[0] + rr, p[1] + rr), outline=ROJO + (int(255 * (1 - v / .8)),), width=6)
+                if v < .25:
+                    dc.ellipse((p[0] - 60, p[1] - 60, p[0] + 60, p[1] + 60), fill=(255, 255, 255, int(255 * (1 - v / .25))))
+        # -- radio: punto en el lugar del testigo + enlace con paquetes que bajan
+        if testigo and dt >= mk[8]:
+            k = T.get("en", s2["a"])
+            c, r = C_[k]["c"], C_[k]["r"]
+            rp = (c[0] + r * .25, c[1] - r * .2)
+            if dt < mk[11]:
+                for q in range(2):
+                    ph = ((dt - mk[8]) * 1.2 + q * .5) % 1
+                    rr = 8 + 34 * ph
+                    dc.ellipse((rp[0] - rr, rp[1] - rr, rp[0] + rr, rp[1] + rr), outline=VERDE + (int(220 * (1 - ph)),), width=3)
+                dc.ellipse((rp[0] - 8, rp[1] - 8, rp[0] + 8, rp[1] + 8), fill=VERDE + (255,))
+            else:
+                dc.line([(rp[0] - 12, rp[1] - 12), (rp[0] + 12, rp[1] + 12)], fill=GRIS + (255,), width=5)
+                dc.line([(rp[0] - 12, rp[1] + 12), (rp[0] + 12, rp[1] - 12)], fill=GRIS + (255,), width=5)
+            if dt >= mk[9]:
+                dest = C_[s2["de"]]["c"]
+                q0 = (dest[0] + C_[s2["de"]]["r"] * .1, dest[1] - C_[s2["de"]]["r"] * .3)
+                linea = [(rp[0] + (q0[0] - rp[0]) * t / 40, rp[1] + (q0[1] - rp[1]) * t / 40) for t in range(41)]
+                kv = _eo((dt - mk[9]) / .4)
+                _discontinua(dc, linea[:max(2, int(41 * kv))], VERDE, 170, 2, 1)
+                fin_emision = mk[11]
+                for q in range(40):
+                    te = mk[9] + .2 + q * .32                                     # cada paquete sale de la Luna y BAJA
+                    if te > fin_emision or dt < te:
+                        continue
+                    u = (dt - te) / 1.5
+                    if u > 1:
+                        continue
+                    p = (rp[0] + (q0[0] - rp[0]) * u, rp[1] + (q0[1] - rp[1]) * u)
+                    dc.rectangle((p[0] - 6, p[1] - 6, p[0] + 6, p[1] + 6), fill=VERDE + (240,))
+        # -- etiqueta de juego (abajo-izq.)
+        idx = 1 if dt >= mk[3] + .3 else 0
+        s_ = salvas[idx]
+        tj = mk[3] + .3 if idx else .4
+        vis = int(max(0, dt - tj) * 40)
+        if portadas[idx] is not None and dt >= tj:
+            capa.alpha_composite(_alfa(portadas[idx], _eo((dt - tj) / .2) * tx), (30, PH - 134))
+        _txt(dc, (122, PH - 82), s_.get("juego", "").upper()[:vis], fjuego, AMBAR, "lm", 255 * tx, track=1)
+        # -- chip de la cara de la salva 1 (marca 0)
+        if cara1 is not None and mk[0] <= dt < mk[0] + 2.6:
+            v = dt - mk[0]
+            e = _reb(v / .35) if v < 2.3 else 1 - _eo((v - 2.3) / .3)
+            B = C_[s1["de"]]
+            x0, y0 = B["c"][0] + B["r"] + 40, B["c"][1] - 64
+            ch = Image.new("RGBA", (380, 150), (0, 0, 0, 0))
+            dch = ImageDraw.Draw(ch)
+            dch.rounded_rectangle((0, 0, 379, 149), radius=10, fill=(8, 11, 12, 200), outline=VERDE + (200,), width=2)
+            ch.alpha_composite(cara1, (11, 11))
+            _txt(dch, (156, 52), s1["cara"][1].upper(), fchip, BLANCO, "lm", 255, track=1)
+            _txt(dch, (156, 100), s1["cara"][2].upper() if len(s1["cara"]) > 2 else "", fsub, VERDE, "lm", 255, track=2)
+            ch = ch.resize((max(2, int(ch.width * e)), max(2, int(ch.height * e))), Image.BICUBIC)
+            dc.line([(B["c"][0] + B["r"], B["c"][1]), (x0, y0 + 75)], fill=VERDE + (int(200 * min(1, e)),), width=2)
+            capa.alpha_composite(ch, (int(x0), int(y0 + 75 - ch.height / 2)))
+        # -- pin del lugar de la salva 2 (marca 4) y equipo (marca 5)
+        k2 = s2["de"]
+        if k2 in pins and mk[4] <= dt < mk[4] + 2.8:
+            v = dt - mk[4]
+            e = _reb(v / .35) if v < 2.5 else 1 - _eo((v - 2.5) / .3)
+            f = pins[k2]
+            c, r = C_[k2]["c"], C_[k2]["r"]
+            px_, py_ = c[0] + r + 70, c[1] + 40
+            ph = Image.new("RGBA", (f.width + 12, f.height + 12), VERDE + (220,))
+            ph.alpha_composite(f, (6, 6))
+            ImageDraw.Draw(ph).line([(ph.width / 2, 14), (ph.width / 2, ph.height - 14)], fill=VERDE + (120,), width=1)
+            ImageDraw.Draw(ph).line([(14, ph.height / 2), (ph.width - 14, ph.height / 2)], fill=VERDE + (120,), width=1)
+            ph = ph.resize((max(2, int(ph.width * e)), max(2, int(ph.height * e))), Image.BICUBIC)
+            dc.line([(c[0] + r * .7, c[1] + r * .2), (px_, py_ + ph.height / 2)], fill=VERDE + (int(200 * min(1, e)),), width=2)
+            capa.alpha_composite(ph, (int(px_), int(py_)))
+        if equipo and mk[5] <= dt < mk[5] + 2.8:
+            v = dt - mk[5]
+            x0, y0 = 40, 92
+            for i, fc in enumerate(equipo):
+                e = _reb((v - i * .1) / .3) if v < 2.5 else 1 - _eo((v - 2.5) / .3)
+                if e <= 0:
+                    continue
+                f2 = Image.new("RGBA", (104, 104), VERDE + (220,))
+                f2.alpha_composite(fc, (4, 4))
+                f2 = f2.resize((max(2, int(104 * e)), max(2, int(104 * e))), Image.BICUBIC)
+                capa.alpha_composite(f2, (int(x0 + i * 116 + 52 - f2.width / 2), int(y0 + 52 - f2.height / 2)))
+            _txt(dc, (x0, y0 + 136), s2.get("rotulo_equipo", "EQUIPO"), fchip, VERDE, "lm", 255 * min(1, max(0, (2.8 - v) / .3)), track=4)
+        im.alpha_composite(capa)
+        if reb:                                                                    # rebobinado VHS (solo aquí)
+            im = _vhs(im, dt, 1 - .5 * _eo((dt - mk[3]) / 1.1))
+        return im
+
+    def _tarjeta(dt, mk):
+        """La tarjeta del testigo (fuera del panel: se queda al ir al minimapa)."""
+        TW, TH = 330, 560
+        tj = Image.new("RGBA", (TW, TH), (0, 0, 0, 0))
+        d = ImageDraw.Draw(tj)
+        d.rounded_rectangle((0, 0, TW - 1, TH - 1), radius=12, fill=(8, 11, 12, 215), outline=VERDE + (210,), width=2)
+        muerto = dt >= mk[11]
+        foto = cara_bn if muerto else cara_t
+        tj.alpha_composite(foto, (45, 20))
+        if muerto:                                                                 # estática que se queda
+            v = dt - mk[11]
+            for (y, al) in estatica:
+                yy = (y + int(v * 90)) % 240
+                d.rectangle((45, 20 + yy, 285, 20 + yy + al), fill=(220, 220, 220, int(70 + 80 * max(0, 1 - v / .8))))
+        _txt(d, (TW / 2, 290), T["nombre"].upper(), fuente("b", 46, "Bold Condensed"), BLANCO, "mm", 255, track=2)
+        _txt(d, (TW / 2, 328), T["lugar"].upper(), fuente("mb", 20), VERDE, "mm", 235, track=1)
+        # piloto AL AIRE: parpadea mientras transmite; al morir se queda encendido
+        on = muerto or int((dt - mk[8]) / .45) % 2 == 0
+        pulso = 0
+        if dt >= mk[13]:
+            v = dt - mk[13]
+            pulso = max(0.0, 1 - v / .8)
+        px_, py_ = 45, 360
+        d.rounded_rectangle((px_, py_, px_ + 240, py_ + 52), radius=10, fill=(ROJO if on else (70, 26, 24)) + (255,))
+        if on:
+            halo = Image.new("RGBA", (TW, TH), (0, 0, 0, 0))
+            ImageDraw.Draw(halo).rounded_rectangle((px_ - 6, py_ - 6, px_ + 246, py_ + 58), radius=14, fill=ROJO + (int(120 + 120 * pulso),))
+            tj.alpha_composite(halo.filter(ImageFilter.GaussianBlur(10 + 10 * pulso)))
+            d.rounded_rectangle((px_, py_, px_ + 240, py_ + 52), radius=10, fill=ROJO + (255,))
+        d.ellipse((px_ + 20, py_ + 16, px_ + 40, py_ + 36), fill=(BLANCO if on else (120, 60, 56)) + (255,))
+        _txt(d, (px_ + 140, py_ + 27), "AL AIRE", fuente("b", 36, "Bold Condensed"), BLANCO if on else (150, 90, 86), "mm", 255, track=3)
+        if dt >= mk[9]:                                                            # cita + cuenta
+            cita = T.get("cita") or ()
+            fcita = fuente("mb", 22)
+            vis = int((dt - mk[9]) * 36)
+            yy = 438
+            for ln in cita:
+                _txt(d, (TW / 2, yy), ln[:max(0, vis)], fcita, GRIS if muerto else AMBAR, "mm", 255, track=1)
+                vis -= len(ln)
+                yy += 30
+            if dt < mk[10]:
+                n = cuenta
+            elif dt < mk[11]:
+                n = max(0, int(math.ceil(cuenta * (1 - (dt - mk[10]) / max(.2, mk[11] - mk[10])))))
+            else:
+                n = 0
+            col = ROJO if n < 10 else BLANCO
+            _txt(d, (TW / 2, TH - 38), f"T-00:{n:02d}", fuente("mb", 48), col, "mm", 255, track=2)
+        return tj
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 14, .5, .9)
+        out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        k = 0.0                                                                    # 0 panel entero · 1 minimapa
+        for i, j in vent:
+            ti = mk[i]
+            tf = mk[j] if j is not None else 1e9
+            if ti <= dt < tf:
+                k = max(k, _eo((dt - ti) / .35) * (1 - _eo((dt - tf + .3) / .3) if j is not None else 1))
+        pan = _panel(dt, mk, k)
+        mx, my, mh = minimapa
+        cw = PW - (PW - 900) * k                                                   # recorte: 1320 → 900 de ancho
+        cx0 = PW / 2 - 40 * k
+        crop = pan.crop((int(cx0 - cw / 2), 0, int(cx0 + cw / 2), PH))
+        s = 1 - (1 - mh / PH) * k
+        tw, th = max(2, int(crop.width * s)), max(2, int(PH * s))
+        crop = crop.resize((tw, th), Image.LANCZOS)
+        if k > .5:                                                                  # marco de minimapa (brújula N)
+            dm = ImageDraw.Draw(crop)
+            a_ = int(255 * _eo((k - .5) / .5))
+            dm.rectangle((0, 0, tw - 1, th - 1), outline=VERDE + (a_,), width=3)
+            dm.polygon([(tw / 2 - 12, 4), (tw / 2 + 12, 4), (tw / 2, 22)], fill=VERDE + (a_,))
+            _txt(dm, (tw / 2, 36), "N", fuente("b", 26, "Bold Condensed"), VERDE, "mm", a_)
+        # sacudida de los impactos
+        sac = 0
+        for m_ in (mk[2], mk[11]):
+            if dt >= m_:
+                sac += 6 * math.sin((dt - m_) * 55) * math.exp(-(dt - m_) * 6)
+        ccx = w / 2 + (mx + tw / 2 - w / 2) * k if k else w / 2
+        ccy = h / 2 + (my + th / 2 - h / 2) * k if k else h / 2
+        # despliegue horizontal de entrada (como `_salida`)
+        if dt < .3:
+            e = _eo(dt / .3)
+            crop = crop.resize((max(2, int(tw * (.05 + .95 * e))), th), Image.BICUBIC)
+        out.alpha_composite(crop, (int(ccx - crop.width / 2 + sac), int(ccy - th / 2)))
+        if testigo and dt >= mk[8]:
+            tj = _tarjeta(dt, mk)
+            e = _reb((dt - mk[8]) / .35)
+            sc = e * (1 - .15 * k)                                              # 3-dic: la tarjeta se lee en el minimapa
+            tj2 = tj.resize((max(2, int(tj.width * sc)), max(2, int(tj.height * sc))), Image.BICUBIC)
+            fx_ = (w / 2 + PW / 2 - 360) * (1 - k) + (mx + 900 * mh / PH + 24) * k
+            fy_ = (h / 2 - PH / 2 + 80) * (1 - k) + my * k
+            out.alpha_composite(tj2, (int(fx_ + sac), int(fy_)))
+            if k < .5:                                                              # línea del punto de radio a la tarjeta
+                kk = T.get("en", s2["a"])
+                c, r = C_[kk]["c"], C_[kk]["r"]
+                rp = (w / 2 - PW / 2 + c[0] + r * .25, h / 2 - PH / 2 + c[1] - r * .2)
+                ImageDraw.Draw(out).line([rp, (fx_, fy_ + 140)], fill=VERDE + (int(200 * (1 - 2 * k)),), width=2)
+        fin = (dur - dt) / .35
+        return _bgra(out, min(_eo(dt / .12), fin))
+    return fn
+
+
+# ------------------------------------------------------------------ C.operador: de objetivo a operador
+def _persp(im, quad, size):
+    """Proyecta `im` sobre el cuadrilátero `quad` = [(x,y) sup-izq, sup-der, inf-der, inf-izq] de un lienzo `size`."""
+    w, h = im.size
+    src = [(0, 0), (w, 0), (w, h), (0, h)]
+    A, B = [], []
+    for (x, y), (u, v) in zip(quad, src):
+        A.append([x, y, 1, 0, 0, 0, -u * x, -u * y])
+        A.append([0, 0, 0, x, y, 1, -v * x, -v * y])
+        B += [u, v]
+    c = np.linalg.solve(np.array(A, float), np.array(B, float))
+    return im.transform(size, Image.PERSPECTIVE, tuple(c), Image.BICUBIC)
+
+
+def _funde(im, v, semilla=5, filo=True):
+    """FUNDICIÓN hacia ABAJO: cada columna de 6 px baja a su ritmo (ruido suave) y deja ver lo de detrás; el borde de
+    arriba de lo que queda brilla incandescente (ámbar → rojo). v = 0..1 (1 = ya no queda nada)."""
+    a = np.asarray(im).astype(np.float32)
+    h, w = a.shape[:2]
+    rng = np.random.default_rng(semilla)
+    n = w // 6 + 2
+    r = np.convolve(rng.uniform(.55, 1.45, n), np.ones(5) / 5, mode="same")
+    vel = np.repeat(r, 6)[:w]
+    off = np.clip((v * 1.25 * vel) ** 1.6, 0, 1.2) * h                   # px que ha bajado cada columna
+    ys = np.arange(h)[:, None] - off[None, :]
+    ok = ys >= 0
+    yi = np.clip(ys, 0, h - 1).astype(int)
+    xi = np.broadcast_to(np.arange(w)[None, :], (h, w))
+    out = a[yi, xi]
+    out[~ok] = 0
+    if filo:
+        d = (np.arange(h)[:, None] - off[None, :])
+        k = np.clip(1 - d / 10, 0, 1) * ok * (off[None, :] > 1)
+        col = np.array([246, 150, 40], np.float32) * (1 - np.clip(d / 10, 0, 1))[..., None] + np.array(ROJO, np.float32) * np.clip(d / 10, 0, 1)[..., None]
+        out[..., :3] = out[..., :3] * (1 - k[..., None]) + col * k[..., None]
+    return Image.fromarray(out.clip(0, 255).astype(np.uint8), "RGBA"), off
+
+
+def _candado(d, cx, cy, s, col, alfa=255):
+    a = int(alfa)
+    d.arc((cx - s * .35, cy - s * .62, cx + s * .35, cy + s * .08), 180, 360, fill=col + (a,), width=max(2, int(s * .11)))
+    d.rounded_rectangle((cx - s * .5, cy - s * .2, cx + s * .5, cy + s * .55), radius=int(s * .1), fill=col + (a,))
+    d.ellipse((cx - s * .08, cy + s * .05, cx + s * .08, cy + s * .21), fill=OSCURO + (a,))
+
+
+def operador(nombre, foto, restos_cuadro, resto, ventana=(.352, .667, .302, .333), archivo="ARCHIVO · MODERN WARFARE III",
+             sello=("DOS AÑOS ANTES", "ARCHIVO · MWIII"), cameo="CAMEO · MWIII", cameo_caja=(.60, .18, .98, .98),
+             cabecera="OBJETIVO DE ALTO VALOR · REX INFERNUS", menu="OPERADORES · ZOMBIES",
+             jugable="EL ALCAIDE · OPERADOR JUGABLE · BLACK OPS 7", desbloqueo=(), bloqueados=3, w=1920, h=1080):
+    """DE OBJETIVO A OPERADOR (p05 de `cod_villanos_zombies`, 3-dic-2026: el Alcaide). Lienzo w×h (va con x=.5, y=.5). UNA
+    sola tarjeta que nunca sale de cuadro y pasa por tres estados: OBJETIVO enemigo (escuadras rojas, barra de vida de jefe)
+    → DESHECHO (se FUNDE hacia abajo y por su ventana se ven los restos reales) → OPERADOR elegible (marco verde en el menú).
+      foto = retrato con la CARA (recorte apaisado del ancho entero) · restos_cuadro = cuadro REAL a 1920×1080 del clip que va
+      después (lo que queda); se ve por la ventana sin reescalar, así el empuje le pasa el relevo al clip sin corte
+      resto = [(rótulo, (x, y), (ancho, alto))] en fracciones del cuadro: lo que se FIJA con escuadras ámbar
+      ventana = (cx, cy, ancho, alto) en fracciones del cuadro (encima de los restos)
+      archivo/sello/cameo = el estado ARCHIVO (sello gris; si no hay clip del cameo, su cara en B/N con la etiqueta `cameo`
+      fijada; `cameo_caja` = dónde está la cara dentro de la ventana) · desbloqueo = renglones (de la wiki)
+    Marcas (13): 0 la barra de jefe se vacía en 3 golpes · 1 el marco se pone al rojo · 2 FUNDICIÓN + «ESTADO: DESHECHO» ·
+    3 fija resto[0] · 4 fija resto[1] · 5 EMPUJE a través de la ventana (0,35 s; luego la capa no dibuja: va el clip real) ·
+    6 CONTRA-EMPUJE en estado ARCHIVO · 7 sello gris · 8 fija la cara del cameo · 9 la ventana se vuelve a fundir ·
+    10 VOLTEO 180° → tile de operador VERDE · 11 retroceso a la fila del menú (+ candados, «NUEVO») · 12 la selección se
+    desliza a su tile + `jugable` y `desbloqueo`."""
+    WX, WY = int((ventana[0] - ventana[2] / 2) * w), int((ventana[1] - ventana[3] / 2) * h)
+    WW, WH = int(ventana[2] * w), int(ventana[3] * h)
+    CX0, CY0 = WX - 30, WY - 100                                         # la tarjeta en el lienzo
+    CW, CH = WW + 60, WH + 190
+    wcx, wcy = WX + WW / 2, WY + WH / 2
+    src = Image.open(foto).convert("RGBA")
+    sw, sh = src.size
+    ch_ = int(sw * WH / WW)
+    y0 = max(0, min(sh - ch_, int(sh * .065)))
+    retrato = src.crop((0, y0, sw, y0 + ch_)).resize((WW, WH), Image.LANCZOS)
+    arch = _tono(retrato, "bn", 1.0)
+    arch = _gamma(arch, .9, .92)
+    for y in range(0, WH, 3):
+        ImageDraw.Draw(arch).line([(0, y), (WW, y)], fill=(0, 0, 0, 50))
+    arch.alpha_composite(_grano(max(WW, WH), 11, 18).crop((0, 0, WW, WH)))
+    tile_cara = _cuadrada(foto, 400, arriba=.04)
+    restos = Image.open(restos_cuadro).convert("RGBA").resize((w, h), Image.LANCZOS)
+    fcab = fuente("mb", 26)
+    fnom = fuente("b", 50, "Bold Condensed")
+    fest = fuente("mb", 28)
+    frot = fuente("mb", 26)
+    rng = np.random.default_rng(8)
+    gotas = [(rng.uniform(.05, .95), rng.uniform(.0, .55), rng.uniform(5, 11)) for _ in range(14)]
+    trozos = [(k, j, rng.uniform(-80, 80), rng.uniform(-260, -120)) for k in range(3) for j in range(3)]
+    SEG = 12
+
+    def _tarjeta(dt, mk, modo):
+        """modo: 'obj' | 'arch' — el frente (sin el contenido de la ventana)."""
+        im, M = _cristal(CW, CH, M=0, alfa=.80)
+        d = ImageDraw.Draw(im)
+        col = ROJO if modo == "obj" else GRIS
+        _escuadras(d, 6, 6, CW - 6, CH - 6, 240, L=36, color=col, ancho=4)
+        cab = cabecera if modo == "obj" else archivo
+        _txt(d, (30, 34), cab.upper()[:int(max(0, dt - (0 if modo == "obj" else mk[6])) * 50)], fcab, col, "lm", 255, track=2)
+        _txt(d, (30, 74), nombre.upper(), fnom, BLANCO, "lm", 255, track=2)
+        if modo == "obj":
+            if dt >= mk[2] + .2:
+                est = "ESTADO: DESHECHO"[:int((dt - mk[2] - .2) * 30)]
+                _txt(d, (CW - 30, 74), est, fest, ROJO, "rm", 255, track=2)
+            else:
+                _txt(d, (CW - 30, 74), "ESTADO: ACTIVO", fest, GRIS, "rm", 230, track=2)
+        else:
+            _txt(d, (CW - 30, 74), "ESTADO: CAMEO", fest, GRIS, "rm", 230, track=2)
+        # -- barra de vida de jefe (segmentada)
+        bx0, by0, bx1, by1 = 30, CH - 68, CW - 30, CH - 36
+        d.rectangle((bx0 - 3, by0 - 3, bx1 + 3, by1 + 3), fill=(0, 0, 0, 200), outline=(200, 200, 196, 200), width=2)
+        if modo == "obj":
+            golpes = [mk[0], mk[0] + .22, mk[0] + .44]
+            fr = 1.0
+            for g_, f_ in zip(golpes, (.62, .28, 0.0)):
+                if dt >= g_:
+                    fr = f_
+            xf = bx0 + (bx1 - bx0) * fr
+            if fr > 0:
+                d.rectangle((bx0, by0, xf, by1), fill=ROJO + (255,))
+                d.rectangle((bx0, by0, xf, by0 + 8), fill=(255, 120, 100, 255))
+            for s in range(1, SEG):
+                xs = bx0 + (bx1 - bx0) * s / SEG
+                d.line([(xs, by0), (xs, by1)], fill=(0, 0, 0, 230), width=3)
+            for g_ in golpes:
+                if g_ <= dt < g_ + .1:
+                    d.rectangle((bx0, by0 - 2, bx1, by1 + 2), outline=(255, 255, 255, 255), width=4)
+        return im
+
+    def _ventana_tarjeta(im_card):
+        """Abre el hueco de la ventana en la tarjeta."""
+        return _agujeros(im_card, [("rect", (30, 100, 30 + WW, 100 + WH), 0.0)])
+
+    def _fijado(d, cx, cy, bw, bh, v, rot, col=AMBAR):
+        if v < 0:
+            return
+        e = _reb(v / .35)
+        m = (1 - min(1.0, e)) * 60 + 6
+        x0, y0, x1, y1 = cx - bw / 2 - m, cy - bh / 2 - m, cx + bw / 2 + m, cy + bh / 2 + m
+        _escuadras(d, x0, y0, x1, y1, 255 * min(1, v / .15), L=28, color=col, ancho=5)
+        if v > .2:
+            a = 255 * _eo((v - .2) / .2)
+            tw = _ancho(rot, frot) + 26
+            d.rectangle((x0, y0 - 44, x0 + tw, y0 - 8), fill=(8, 11, 12, int(a * .85)))
+            _txt(d, (x0 + 13, y0 - 26), rot, frot, col, "lm", a, track=2)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 13, .6, 1.0)
+        out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        if mk[5] + .35 <= dt < mk[6]:                                         # va el clip real (el pisotón)
+            return _bgra(out, 0)
+        # ---------------- estado 3: volteo + menú de operadores
+        if dt >= mk[10]:
+            v = dt - mk[10]
+            out.alpha_composite(Image.new("RGBA", (w, h), (4, 6, 8, 125)))               # velo suave bajo el menú
+            th = math.pi * _eo(min(1.0, v / .8))
+            frente = th < math.pi / 2
+            if frente:
+                cara = _tarjeta(dt, mk, "arch")
+                cara = _ventana_tarjeta(cara)
+                dc = ImageDraw.Draw(cara)
+                dc.rectangle((30, 100, 30 + WW, 100 + WH), fill=(8, 11, 12, 235))
+            else:
+                cara, _ = _cristal(CW, CH, M=0, alfa=.86)
+                dc = ImageDraw.Draw(cara)
+                _escuadras(dc, 6, 6, CW - 6, CH - 6, 255, L=36, color=VERDE, ancho=4)
+                _txt(dc, (CW / 2, 40), menu.upper(), fcab, BLANCO, "mm", 255, track=3)
+                tc = tile_cara.resize((330, 330), Image.LANCZOS)
+                dc.rectangle((CW / 2 - 171, 74, CW / 2 + 171, 416), outline=VERDE + (255,), width=6)
+                cara.alpha_composite(tc, (int(CW / 2 - 165), 80))
+                _txt(dc, (CW / 2, 470), nombre.upper(), fuente("b", 64, "Bold Condensed"), BLANCO, "mm", 255, track=3)
+                dc.rectangle((CW / 2 - 120, 512, CW / 2 + 120, 516), fill=VERDE + (255,))
+            # pose: en su sitio, o retrocede a la fila del menú (marca 11)
+            k = _eo((dt - mk[11]) / .45) if dt >= mk[11] else 0.0
+            esc = 1 - .56 * k
+            filax = w / 2 - (bloqueados + 1) * CW * .44 / 2 - bloqueados * 15 + CW * .44 / 2
+            cxp = (CX0 + CW / 2) * (1 - k) + filax * k
+            cyp = (CY0 + CH / 2) * (1 - k) + 440 * k
+            # bloqueados + selección + textos (detrás de la tile principal)
+            d = ImageDraw.Draw(out)
+            if k > 0:
+                for i in range(bloqueados):
+                    e = _reb((dt - mk[11] - .12 - i * .08) / .35)
+                    if e <= 0:
+                        continue
+                    tx = filax + (i + 1) * (CW * .44 + 30)
+                    tw_, th_ = CW * .44 * min(1, e), CH * .44 * min(1, e)
+                    d.rounded_rectangle((tx - tw_ / 2, 440 - th_ / 2, tx + tw_ / 2, 440 + th_ / 2), radius=8, fill=(14, 18, 20, 225),
+                                        outline=(70, 76, 78, 255), width=3)
+                    _candado(d, tx, 440, 70 * min(1, e), (110, 116, 118))
+            # la tile (con perspectiva durante el volteo)
+            cw2, ch2 = int(CW * esc), int(CH * esc)
+            c2 = cara.resize((cw2, ch2), Image.LANCZOS) if esc < .999 else cara
+            sx = abs(math.cos(th))
+            if v < .8:
+                p = .14 * math.sin(th) * (1 if frente else -1)
+                hw = cw2 / 2 * max(.02, sx)
+                quad = [(cxp - hw, cyp - ch2 / 2 * (1 - p)), (cxp + hw, cyp - ch2 / 2 * (1 + p)),
+                        (cxp + hw, cyp + ch2 / 2 * (1 + p)), (cxp - hw, cyp + ch2 / 2 * (1 - p))]
+                capa = _persp(c2, quad, (w, h))
+                out.alpha_composite(capa)
+                if abs(th - math.pi / 2) < .5:                                  # brillo especular a los 90°
+                    a = 1 - abs(th - math.pi / 2) / .5
+                    out.alpha_composite(Image.new("RGBA", (w, h), (0, 0, 0, 0)))
+                    ImageDraw.Draw(out).rectangle((cxp - hw - 4, cyp - ch2 / 2 * 1.14, cxp + hw + 4, cyp + ch2 / 2 * 1.14),
+                                                  fill=(255, 255, 255, int(140 * a)))
+            else:
+                out.alpha_composite(c2, (int(cxp - cw2 / 2), int(cyp - ch2 / 2)))
+            if dt >= mk[11] + .3:                                               # «NUEVO»
+                e = _reb((dt - mk[11] - .3) / .3)
+                nx, ny = cxp + cw2 / 2 - 18, cyp - ch2 / 2 + 18
+                r = 16 * min(1.2, e)
+                halo = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+                ImageDraw.Draw(halo).ellipse((nx - r * 2, ny - r * 2, nx + r * 2, ny + r * 2), fill=AMBAR + (120,))
+                out.alpha_composite(halo.filter(ImageFilter.GaussianBlur(8)))
+                d = ImageDraw.Draw(out)
+                d.ellipse((nx - r, ny - r, nx + r, ny + r), fill=AMBAR + (255,))
+                _txt(d, (nx + r, ny - 44), "NUEVO", fuente("b", 34, "Bold Condensed"), AMBAR, "rm", 255 * min(1, e), track=3)
+            if dt >= mk[12]:                                                    # la selección se desliza a su tile
+                v2 = dt - mk[12]
+                k2 = _eo(v2 / .35)
+                x_desde = filax + bloqueados * (CW * .44 + 30)
+                sxc = x_desde + (cxp - x_desde) * k2
+                lat = 1 + .04 * math.sin(v2 * 9) if v2 > .35 else 1
+                bw_, bh_ = cw2 / 2 * lat + 12, ch2 / 2 * lat + 12
+                d = ImageDraw.Draw(out)
+                d.rectangle((sxc - bw_, cyp - bh_, sxc + bw_, cyp + bh_), outline=AMBAR + (255,), width=6)
+                if v2 > .2:
+                    a = 255 * _eo((v2 - .2) / .2)
+                    _txt(d, (w / 2, 640), jugable.upper()[:int((v2 - .2) * 110)], fuente("b", 52, "Bold Condensed"), BLANCO, "mm", a, track=2)
+                    for i, ln in enumerate(desbloqueo):
+                        _txt(d, (w / 2, 704 + i * 40), ln.upper()[:int(max(0, v2 - .35) * 110)], fuente("mb", 28), AMBAR, "mm", a, track=2)
+            return _bgra(out, min(_eo(dt / .2), (dur - dt) / .35))
+        # ---------------- estados 1 y 2: objetivo → deshecho / archivo
+        modo = "arch" if dt >= mk[6] else "obj"
+        S = 1.0
+        if mk[5] <= dt < mk[5] + .35:
+            S = 1 + 7 * _eo((dt - mk[5]) / .35) ** 2
+        elif mk[6] <= dt < mk[6] + .4:
+            S = 1 + 7 * (1 - _eo((dt - mk[6]) / .4))
+        # velo (iris al fundirse)
+        a_v = .45
+        if modo == "obj" and dt >= mk[2]:
+            a_v = .45 + .35 * _eo((dt - mk[2]) / .6)
+        if mk[5] <= dt < mk[5] + .35:
+            a_v *= 1 - _eo((dt - mk[5]) / .35)
+        # contenido de la ventana (coordenadas del lienzo; el rect crece con S alrededor del centro de la ventana)
+        vx0, vy0 = wcx - WW / 2 * S, wcy - WH / 2 * S
+        vx1, vy1 = wcx + WW / 2 * S, wcy + WH / 2 * S
+        cont = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        if modo == "obj":
+            if dt >= mk[2]:
+                cont.alpha_composite(restos)
+            if dt < mk[2] + 2.2:
+                vf = _eo((dt - mk[2]) / 2.0) if dt >= mk[2] else 0.0
+                rt, off = _funde(retrato, vf) if vf > 0 else (retrato, None)
+                cont.alpha_composite(rt, (WX, WY))
+                if off is not None:                                             # gotas incandescentes
+                    dg = ImageDraw.Draw(cont)
+                    for (gx, gt, gr) in gotas:
+                        t_ = (dt - mk[2]) - gt
+                        if t_ <= 0:
+                            continue
+                        xi = int(gx * (WW - 1))
+                        yb = WY + min(WH, off[xi] + 4) + 900 * t_ * t_
+                        if yb > WY + WH + 40:
+                            continue
+                        xx = WX + xi
+                        dg.ellipse((xx - gr, yb - gr * 1.5, xx + gr, yb + gr * 1.5), fill=ROJO + (200,))
+                        dg.ellipse((xx - gr * .5, yb - gr * .8, xx + gr * .5, yb + gr * .8), fill=(255, 210, 110, 255))
+        else:
+            vf = _eo((dt - mk[9]) / 1.2) if dt >= mk[9] else 0.0
+            fondo_v = Image.new("RGBA", (WW, WH), (8, 11, 12, 235))
+            cont.alpha_composite(fondo_v, (WX, WY))
+            if vf < 1:
+                rt = _funde(arch, vf, semilla=9)[0] if vf > 0 else arch
+                cont.alpha_composite(rt, (WX, WY))
+        m = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(m).rectangle((vx0, vy0, vx1, vy1), fill=255)
+        cont.putalpha(Image.fromarray((np.asarray(cont.getchannel("A"), np.float32) * np.asarray(m, np.float32) / 255).astype(np.uint8)))
+        # velo fuera de la tarjeta
+        velo = Image.new("RGBA", (w, h), (4, 6, 8, int(255 * a_v)))
+        tar = _ventana_tarjeta(_tarjeta(dt, mk, modo))
+        # el marco al rojo (marca 1 → 2): halo que sube por el borde de la ventana
+        if modo == "obj" and mk[1] <= dt < mk[2] + 1.4:
+            v = dt - mk[1]
+            kk = _eo(v / max(.3, mk[2] - mk[1]))
+            fade = 1 - _eo((dt - mk[2] - .6) / .8) if dt > mk[2] + .6 else 1
+            hl = Image.new("RGBA", tar.size, (0, 0, 0, 0))
+            dh = ImageDraw.Draw(hl)
+            ytop = 100 + WH * (1 - kk)
+            colh = tuple(int(AMBAR[i] + (ROJO[i] - AMBAR[i]) * kk) for i in range(3))
+            for wl, al in ((18, 90), (6, 255)):
+                dh.line([(30, 100 + WH), (30, ytop)], fill=colh + (int(al * fade),), width=wl)
+                dh.line([(30 + WW, 100 + WH), (30 + WW, ytop)], fill=colh + (int(al * fade),), width=wl)
+                dh.line([(30, 100 + WH), (30 + WW, 100 + WH)], fill=colh + (int(al * fade),), width=wl)
+                if kk > .98:
+                    dh.line([(30, 100), (30 + WW, 100)], fill=colh + (int(al * fade),), width=wl)
+            tar.alpha_composite(hl.filter(ImageFilter.GaussianBlur(4)))
+            tar.alpha_composite(hl)
+        # trozos de la barra que caen
+        if modo == "obj" and dt >= mk[0]:
+            dtar = ImageDraw.Draw(tar)
+            cortes = (1.0, .62, .28, 0.0)
+            for (kz, j, vx_, vy_) in trozos:
+                t_ = dt - (mk[0] + kz * .22)
+                if t_ <= 0 or t_ > 1.0:
+                    continue
+                a0, a1 = cortes[kz + 1], cortes[kz]
+                xa = 30 + (CW - 60) * (a0 + (a1 - a0) * j / 3)
+                xb = 30 + (CW - 60) * (a0 + (a1 - a0) * (j + 1) / 3)
+                px_ = xa + vx_ * t_
+                py_ = CH - 68 + vy_ * t_ + 1400 * t_ * t_
+                dtar.rectangle((px_, py_, px_ + (xb - xa) - 4, py_ + 30), fill=ROJO + (int(255 * (1 - t_)),))
+        # composición con el empuje
+        if S > 1.001:
+            tw_, th_ = int(CW * S), int(CH * S)
+            tar = tar.resize((tw_, th_), Image.BILINEAR).filter(ImageFilter.BoxBlur(min(6, (S - 1) * 1.5)))
+            tx, ty = wcx - (wcx - CX0) * S, wcy - (wcy - CY0) * S
+            mv = Image.new("L", (w, h), 255)
+            ImageDraw.Draw(mv).rectangle((tx, ty, tx + tw_, ty + th_), fill=0)
+            velo.putalpha(Image.fromarray((np.asarray(velo.getchannel("A"), np.float32) * np.asarray(mv, np.float32) / 255).astype(np.uint8)))
+            out.alpha_composite(velo)
+            out.alpha_composite(cont)
+            capa = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            capa.paste(tar, (int(tx), int(ty)))
+            out.alpha_composite(capa)
+        else:
+            mv = Image.new("L", (w, h), 255)
+            ImageDraw.Draw(mv).rectangle((CX0, CY0, CX0 + CW, CY0 + CH), fill=0)
+            velo.putalpha(Image.fromarray((np.asarray(velo.getchannel("A"), np.float32) * np.asarray(mv, np.float32) / 255).astype(np.uint8)))
+            out.alpha_composite(velo)
+            out.alpha_composite(cont)
+            out.alpha_composite(tar, (CX0, CY0))
+        d = ImageDraw.Draw(out)
+        if modo == "obj":                                                       # fijados sobre los restos reales
+            for i, (rot, (rx, ry), (rw, rh)) in enumerate(resto[:2]):
+                if dt >= mk[3 + i] and S < 1.3:
+                    _fijado(d, rx * w, ry * h, rw * w, rh * h, dt - mk[3 + i], rot)
+        else:
+            if mk[7] <= dt < mk[8] + .3:                                       # sello gris del archivo (se va al fijar)
+                sl = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+                _estampa(sl, sello[0], wcx, WY + 92, dt - mk[7], col=(196, 200, 202), tam=64, giro=-5, sub=sello[1], tam_sub=.48)
+                out.alpha_composite(_alfa(sl, 1 - _eo((dt - mk[8] + .05) / .3) if dt > mk[8] - .05 else 1))
+            if mk[8] <= dt < mk[9]:
+                cx_ = WX + (cameo_caja[0] + cameo_caja[2]) / 2 * WW
+                cy_ = WY + (cameo_caja[1] + cameo_caja[3]) / 2 * WH
+                _fijado(ImageDraw.Draw(out), cx_, cy_, (cameo_caja[2] - cameo_caja[0]) * WW - 20, (cameo_caja[3] - cameo_caja[1]) * WH - 20,
+                        dt - mk[8], cameo)
+        return _bgra(out, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+# ------------------------------------------------------------------ C.sensor: sensor de latidos con portal
+def _pildora(d, x, y, texto, col, f, alfa=255, ancla="lm", marca=None):
+    """Píldora redondeada (relleno tenue, borde y texto del color). marca = 'ok' dibuja una palomita a la izquierda."""
+    a = int(alfa)
+    tw = _ancho(texto, f) + 28 + (26 if marca else 0)
+    th = f.size + 16
+    x0 = x if ancla[0] == "l" else (x - tw / 2 if ancla[0] == "m" else x - tw)
+    y0 = y - th / 2
+    d.rounded_rectangle((x0, y0, x0 + tw, y0 + th), radius=th / 2, fill=col + (int(a * .28),), outline=col + (int(a * .86),), width=2)
+    tx = x0 + 14
+    if marca == "ok":
+        d.line([(tx, y), (tx + 7, y + 7), (tx + 19, y - 7)], fill=col + (a,), width=4)
+        tx += 26
+    _txt(d, (tx, y), texto, f, col, "lm", a, track=1)
+    return tw
+
+
+def sensor(titulo, sujetos, pasos, sub=None, zona="ÉTER OSCURO", interruptor="PROYECTOR", inicio=(), modo="vivo",
+           pos=(.62, .50), pw=1240, ph=680, apagon=1.3, w=1920, h=1080):
+    """SENSOR DE LATIDOS CON PORTAL (p02 de `cod_villanos_zombies`, 3-dic-2026: Peck se pierde en el Éter). Lienzo w×h a
+    cuadro entero (va con x=.5, y=.5); el panel de pw×ph va en `pos`. Abanico de fósforo VERDE de Modern Warfare con un
+    barrido que refresca las señales cada 1,1 s; a media distancia, el PORTAL (anillo ámbar) y, más allá, la franja
+    `zona`: lo que cruza se sigue viendo TENUE al otro lado. Cada sujeto es una señal con el camafeo de su CARA (R44) y su
+    nombre. Interruptor `interruptor` (ON verde / OFF rojo) arriba a la derecha.
+      sujetos = [(NOMBRE, ruta_cara|None)] (máx. 2: el 1.º a la izquierda, el 2.º a la derecha)
+      inicio  = pasos ya cumplidos (sin animar): para partir el MISMO sensor en varias apariciones
+      modo    = "vivo" | "registro" (prueba anterior: cabecera «REGISTRO · sub» y fósforo atenuado) |
+                "emergencia" (fósforo ROJO, portal cerrado con «?», interruptor en OFF; se enciende abriendo la línea CRT)
+    Pasos (una marca cada uno; «rotulo» usa 2):
+      ("aparece", N) · ("entra", N1, N2…) cruzan el portal · ("sale", N, "REGRESÓ") palomita verde ·
+      ("queda", N, "SIN RETORNO…") pastilla ámbar que parpadea · ("objeto", "pizza", ETIQ) pizza en trazo del fósforo
+      (`_pizza(trazo=VERDE)`) · ("cruza", "pizza", ETIQ2) la pizza entra al otro lado · ("fila", "TEXTO con *resalte*") ·
+      ("aviso",) halo ámbar en el interruptor · ("apaga",) CLIC: interruptor a OFF con rebote, sacudida de 3 px, el portal se
+      cierra en un destello, la señal de quien quedó dentro pasa a «?» + SEÑAL PERDIDA y, a +`apagon` s, APAGÓN CRT del
+      panel (parpadeo, se aplasta a una línea, la línea a un punto) con VELO .65 a cuadro entero hasta el final (el clip
+      se adivina; no se dibuja nada más encima) · ("perdido", N) ya perdido (para `inicio`) · ("cara", N, sub) ficha de
+      la cara grande · ("rotulo", "DESTINO OFICIAL:", "DESCONOCIDO") · ("destella", "ÚLTIMO REGISTRO: *…*") el
+      interruptor destella en rojo y se escribe la línea.
+    Es la ÚNICA pieza del kit con apagón + clic + «SEÑAL PERDIDA» (no repetirlos en el mismo video)."""
+    FOS = ROJO if modo == "emergencia" else VERDE
+    atenua = .55 if modo == "registro" else 1.0
+    LC, LG = 124, 210                                                   # camafeo / cara grande
+    caras = {n: (_cuadrada(r, LC) if r else None) for n, r in sujetos}
+    caras_g = {n: (_cuadrada(r, LG) if r else None) for n, r in sujetos}
+    OX, OY = pw * .40, ph - 62                                          # vértice del abanico (laboratorio)
+    R = ph - 150
+    RX, RY = OX, OY - R * .50                                           # el portal
+    RR = 62
+    ANG = math.radians(36)
+    lados = {n: (-1 if i == 0 else 1) for i, (n, _) in enumerate(sujetos)}
+    casa = {n: (OX + s * 92, OY - 172) for n, s in lados.items()}
+    lejos = {n: (OX + s * 132, OY - R * .80) for n, s in lados.items()}
+    fh = fuente("mb", 30)
+    fn_ = fuente("b", 40, "Bold Condensed")
+    fp = fuente("mb", 27)
+    fbt = fuente("b", 34, "Bold Condensed")
+    n_m = sum(2 if p[0] == "rotulo" else 1 for p in pasos)
+    todos = list(inicio) + list(pasos)
+    n0 = len(inicio)
+
+    def _brillo_barrido(dt, r):
+        u = (dt - r / R * .5) % 1.1
+        return math.exp(-u / .8)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n_m, .5, .9)
+        T, T2, j = [-99.0] * n0, {}, 0
+        for i, p in enumerate(pasos):
+            T.append(mk[j])
+            if p[0] == "rotulo":
+                T2[n0 + i] = mk[j + 1] if j + 1 < len(mk) else mk[j] + .8
+            j += 2 if p[0] == "rotulo" else 1
+        # ---- estado acumulado de los pasos
+        sit = {n: None for n, _ in sujetos}                              # None | 'casa' | 'lejos'
+        pos_s, ap_t, pild = {}, {}, {}
+        objeto, filas, perdido = None, [], set()
+        anillo = 0.0 if modo == "emergencia" else 1.0
+        off_t, aviso_t, destella_t, cara_g, rotulo = None, None, None, None, None
+        for i, p in enumerate(todos):
+            t0 = T[i]
+            if dt < t0:
+                break
+            v = dt - t0
+            if p[0] == "aparece":
+                sit[p[1]], pos_s[p[1]], ap_t[p[1]] = "casa", casa[p[1]], t0
+            elif p[0] == "entra":
+                k = _eo(v / 1.0)
+                for nn in p[1:]:
+                    if sit[nn] is None:
+                        ap_t[nn] = -99
+                    a0, a1 = casa[nn], lejos[nn]
+                    if k < .5:
+                        q = k / .5
+                        pos_s[nn] = (a0[0] + (RX - a0[0]) * q, a0[1] + (RY - a0[1]) * q)
+                    else:
+                        q = (k - .5) / .5
+                        pos_s[nn] = (RX + (a1[0] - RX) * q, RY + (a1[1] - RY) * q)
+                    sit[nn] = "lejos" if k >= .5 else "casa"
+            elif p[0] == "sale":
+                k = _eo(v / 1.0)
+                a0, a1 = lejos[p[1]], casa[p[1]]
+                if k < .5:
+                    q = k / .5
+                    pos_s[p[1]] = (a0[0] + (RX - a0[0]) * q, a0[1] + (RY - a0[1]) * q)
+                else:
+                    q = (k - .5) / .5
+                    pos_s[p[1]] = (RX + (a1[0] - RX) * q, RY + (a1[1] - RY) * q)
+                sit[p[1]] = "casa" if k >= .5 else "lejos"
+                if v > .9:
+                    pild[p[1]] = (p[2], VERDE, "ok", t0 + .9, False)
+            elif p[0] == "queda":
+                pild[p[1]] = (p[2], AMBAR, None, t0, True)
+            elif p[0] == "objeto":
+                objeto = dict(etiq=p[2], t=t0, cruza=None, etiq2=None)
+            elif p[0] == "cruza" and objeto:
+                objeto["cruza"], objeto["etiq2"] = t0, p[2]
+            elif p[0] == "fila":
+                filas.append((p[1], t0))
+            elif p[0] == "aviso":
+                aviso_t = t0
+            elif p[0] == "apaga":
+                off_t = t0
+                anillo = 1 - _eo(v / .35)
+                if v > .3:
+                    perdido |= {nn for nn in sit if sit[nn] == "lejos"}
+            elif p[0] == "perdido":
+                perdido.add(p[1])
+                sit[p[1]], pos_s[p[1]], ap_t[p[1]] = "lejos", lejos[p[1]], -99
+                anillo = 0.0
+            elif p[0] == "cara":
+                cara_g = (p[1], p[2], t0)
+            elif p[0] == "rotulo":
+                rotulo = (p[1], p[2], t0, T2.get(i, t0 + .8))
+            elif p[0] == "destella":
+                destella_t = t0
+                filas.append((p[1], t0 + .3))
+        apagado = off_t is not None and dt >= off_t + apagon
+        out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        im, _ = _cristal(pw, ph, M=0, alfa=.60)
+        d = ImageDraw.Draw(im)
+        _escuadras(d, 6, 6, pw - 6, ph - 6, 230, L=38, color=FOS)
+        cab = ("REGISTRO · " + (sub or "").upper()) if modo == "registro" else titulo.upper() + (" / " + sub.upper() if sub else "")
+        _txt(d, (30, 38), cab[:int(dt * 70) + 1], fh, ROJO if modo == "emergencia" else AMBAR, "lm", 255, track=2)
+        sen = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))                  # capa de fósforo (con brillo)
+        ds = ImageDraw.Draw(sen)
+        af = 255 * atenua
+        a0g, a1g = -90 - math.degrees(ANG), -90 + math.degrees(ANG)
+        zona_im = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))              # franja del otro lado (tinte ámbar)
+        dz = ImageDraw.Draw(zona_im)
+        dz.pieslice((OX - R, OY - R, OX + R, OY + R), a0g, a1g, fill=(AMBAR if modo != "emergencia" else ROJO) + (int(34 * atenua),))
+        r_in = R * .64
+        dz.pieslice((OX - r_in, OY - r_in, OX + r_in, OY + r_in), a0g, a1g, fill=(0, 0, 0, 0))
+        im.alpha_composite(zona_im)
+        for k in (.25, .5, .64, .82, 1.0):
+            rr = R * k
+            ds.arc((OX - rr, OY - rr, OX + rr, OY + rr), a0g, a1g, fill=FOS + (int(af * .55),), width=2)
+        for s in (-1, 1):
+            ds.line([(OX, OY), (OX + math.sin(ANG) * s * R, OY - math.cos(ANG) * R)], fill=FOS + (int(af * .6),), width=2)
+        if modo != "emergencia" or dt > .4:
+            u = (dt % 1.1) / 1.1                                         # barrido que se expande
+            for q in range(6):
+                rr = R * max(0, u - q * .03)
+                if rr > 4:
+                    ds.arc((OX - rr, OY - rr, OX + rr, OY + rr), a0g, a1g, fill=FOS + (int(af * .9 * (1 - q / 6)),),
+                           width=5 if q == 0 else 2)
+        ds.ellipse((OX - 8, OY - 8, OX + 8, OY + 8), fill=FOS + (int(af),))
+        _txt(d, (OX, OY + 34), "LABORATORIO", fp, FOS, "mm", 220 * atenua, track=3)
+        _txt(d, (OX, OY - R * (.84 if rotulo else .93)), zona, fp, AMBAR if modo != "emergencia" else ROJO, "mm", 235 * atenua,
+             track=3)                                            # con rótulo, las filas van arriba: la zona baja (3-dic)
+        late = 1.0                                                       # latido del «?» al caer el rótulo
+        if rotulo and dt >= rotulo[3]:
+            late = 1 + .25 * math.exp(-((dt - rotulo[3]) % 1.6) * 4)
+        # ---- el portal
+        if anillo > 0:
+            rr = RR * anillo
+            halo = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+            dh = ImageDraw.Draw(halo)
+            dh.ellipse((RX - rr, RY - rr, RX + rr, RY + rr), fill=(8, 11, 12, 235))
+            lat = 1 + .06 * math.sin(dt * 7) if any(v_[4] for v_ in pild.values()) else 1.0
+            dh.ellipse((RX - rr * lat, RY - rr * lat, RX + rr * lat, RY + rr * lat), outline=AMBAR + (int(255 * atenua),), width=6)
+            for q, vel in enumerate((.9, -1.4, 2.1)):
+                r2 = rr * (.78 - q * .2)
+                ag = (dt * vel * 120) % 360
+                for s in range(0, 360, 60):
+                    dh.arc((RX - r2, RY - r2, RX + r2, RY + r2), ag + s, ag + s + 32, fill=AMBAR + (int(190 * atenua),), width=3)
+            im.alpha_composite(halo.filter(ImageFilter.GaussianBlur(7)))
+            im.alpha_composite(halo)
+        else:
+            ds.ellipse((RX - 30, RY - 30, RX + 30, RY + 30), outline=GRIS + (170,), width=3)     # portal cerrado
+            ds.line([(RX - 22, RY), (RX + 22, RY)], fill=GRIS + (190,), width=4)
+        if off_t is not None and 0 <= dt - off_t - .3 < .25:             # destello del cierre
+            ImageDraw.Draw(im).ellipse((RX - 36, RY - 36, RX + 36, RY + 36),
+                                       fill=(255, 250, 230, int(255 * (1 - (dt - off_t - .3) / .25))))
+        # ---- señales de los sujetos (punto, camafeo, nombre, pastilla)
+        for nn, _r in sujetos:
+            if not sit.get(nn):
+                continue
+            x, y = pos_s[nn]
+            e = _reb((dt - ap_t.get(nn, -99)) / .35)
+            al = 1.0 if sit[nn] == "casa" else .62
+            lado_ = lados[nn]
+            if nn in perdido:
+                ds.ellipse((x - 18, y - 18, x + 18, y + 18), outline=GRIS + (210,), width=2)
+                _txt(d, (x, y + 1), "?", fuente("b", int(34 * late), "Bold Condensed"), GRIS, "mm", 240)
+            else:
+                kb = _brillo_barrido(dt, math.hypot(x - OX, y - OY))
+                rg = 11 + 9 * kb
+                ds.ellipse((x - rg, y - rg, x + rg, y + rg), fill=FOS + (int(af * al * (.35 + .65 * kb)),))
+                ds.ellipse((x - 7, y - 7, x + 7, y + 7), fill=(240, 255, 240, int(255 * al * atenua)))
+            if sit[nn] == "lejos" and nn not in perdido and anillo > 0:
+                ds.line([(x, y), (RX, RY)], fill=FOS + (int(80 * atenua),), width=1)
+            c = caras.get(nn)
+            cx_ = x + lado_ * (LC / 2 + 34)
+            if c is not None and e > 0:
+                lado = LC * min(1.0, e)
+                cc = c.resize((max(2, int(lado)),) * 2, Image.LANCZOS)
+                mcir = Image.new("L", cc.size, 0)
+                ImageDraw.Draw(mcir).ellipse((0, 0, cc.width - 1, cc.height - 1), fill=255)
+                k_a = (.3 if nn in perdido else al) * (atenua ** .5)
+                cc.putalpha(Image.fromarray((np.asarray(mcir, np.float32) * k_a).astype(np.uint8)))
+                if modo == "registro" or sit[nn] == "lejos":
+                    cc = Image.merge("RGBA", (*Image.merge("RGB", cc.split()[:3]).convert("L").convert("RGB").split(), cc.split()[3]))
+                im.alpha_composite(cc, (int(cx_ - cc.width / 2), int(y - cc.height / 2)))
+                ImageDraw.Draw(im).ellipse((cx_ - lado / 2, y - lado / 2, cx_ + lado / 2, y + lado / 2),
+                                           outline=(GRIS if nn in perdido else FOS) + (int(230 * k_a),), width=3)
+            _txt(d, (cx_, y + LC / 2 + 24), nn.upper(), fn_, BLANCO, "mm", 255 * (.5 if nn in perdido else al) * min(1, max(0, e)), track=2)
+            ypl = y + LC / 2 + 66
+            if nn in perdido:
+                if off_t is not None and dt >= off_t + .35:
+                    _pildora(d, cx_, ypl, "SEÑAL PERDIDA", ROJO, fp, 255 * _eo((dt - off_t - .35) / .12), "mm")
+            elif nn in pild:
+                tx_, col, mrk, t0, parp = pild[nn]
+                if not (parp and int((dt - t0) / .4) % 2 == 1):
+                    if tx_.endswith("…"):
+                        tx_ = tx_.rstrip("…") + "." * (1 + int(dt * 2.5) % 3)
+                    _pildora(d, cx_, ypl, tx_, col, fp, 255 * _eo((dt - t0) / .2), "mm", mrk)
+        # ---- contador
+        if modo == "vivo" and any(p[0] == "entra" and T[i] <= dt for i, p in enumerate(todos)):
+            n_otro = sum(1 for nn in sit if sit[nn] == "lejos" and nn not in perdido)
+            _txt(d, (pw - 30, ph - 40), f"AL OTRO LADO: {n_otro}", fh, HUESO, "rm", 240, track=1)
+        # ---- objeto (pizza en trazo del fósforo)
+        if objeto:
+            v = dt - objeto["t"]
+            L = 130
+            x0, y0 = OX + 230, OY - 300
+            if objeto["cruza"] is not None and dt >= objeto["cruza"]:
+                k = _eo((dt - objeto["cruza"]) / .8)
+                x1, y1 = OX + 150, OY - R * .82
+                if k < .5:
+                    q = k / .5
+                    x0, y0 = x0 + (RX - x0) * q, y0 + (RY - y0) * q
+                else:
+                    q = (k - .5) / .5
+                    x0, y0 = RX + (x1 - RX) * q, RY + (y1 - RY) * q
+            pz = _pizza(L, trazo=FOS, k=min(1.0, v / .6), ancho=5)
+            if objeto["cruza"] is not None and dt >= objeto["cruza"] + .4:
+                pz = _alfa(pz, .62)
+            sen.alpha_composite(pz, (int(x0 - L / 2), int(y0 - L / 2)))
+            if objeto["cruza"] is not None and dt >= objeto["cruza"] + .6:
+                e = _reb((dt - objeto["cruza"] - .6) / .35)
+                _txt(d, (x0 + L / 2 + 14, y0), objeto["etiq2"], fuente("b", max(8, int(52 * min(1.25, e))), "Bold Condensed"),
+                     AMBAR, "lm", 255, track=3)
+            elif objeto["cruza"] is None or dt < objeto["cruza"] + .25:
+                _txt(d, (x0 + L / 2 + 14, y0), objeto["etiq"], fbt, FOS, "lm", 255 * _eo(v / .3) * (atenua ** .3), track=3)
+        # ---- interruptor
+        sx, sy, bw, bh = pw - 210, 92, 170, 96
+        on = modo != "emergencia" and (off_t is None or dt < off_t)
+        _txt(d, (sx + bw / 2, sy - 22), interruptor, fp, HUESO, "mm", 240, track=2)
+        d.rounded_rectangle((sx, sy, sx + bw, sy + bh), radius=10, fill=(10, 13, 14, 235), outline=(110, 116, 118, 255), width=2)
+        if off_t is not None and dt >= off_t:
+            yk = sy + 8 + 44 * min(1.12, _reb((dt - off_t) / .22))
+        else:
+            yk = sy + 8 if on else sy + 52
+        d.rounded_rectangle((sx + 10, yk, sx + bw - 10, yk + 36), radius=6, fill=(VERDE if on else ROJO) + (255,))
+        _txt(d, (sx + bw / 2, yk + 18), "ON" if on else "OFF", fuente("b", 32, "Bold Condensed"), OSCURO, "mm", 255, track=3)
+        if aviso_t is not None and dt >= aviso_t and (off_t is None or dt < off_t):
+            hl = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+            ImageDraw.Draw(hl).rounded_rectangle((sx - 9, sy - 9, sx + bw + 9, sy + bh + 9), radius=14,
+                                                 outline=AMBAR + (int(160 + 95 * math.sin((dt - aviso_t) * 9)),), width=6)
+            im.alpha_composite(hl.filter(ImageFilter.GaussianBlur(5)))
+            im.alpha_composite(hl)
+        if destella_t is not None and 0 <= dt - destella_t < 1.2 and int((dt - destella_t) / .2) % 2 == 0:
+            ImageDraw.Draw(im).rounded_rectangle((sx - 7, sy - 7, sx + bw + 7, sy + bh + 7), radius=12, outline=ROJO + (255,), width=6)
+        # ---- ficha de la cara grande + rótulo
+        if cara_g:
+            nn, sb, t0 = cara_g
+            e = _reb((dt - t0) / .35)
+            c = caras_g.get(nn)
+            cx_, cy_ = pw - 250, 330
+            if c is not None and e > 0:
+                cc = c.resize((max(2, int(LG * min(1.08, e))),) * 2, Image.LANCZOS)
+                im.alpha_composite(cc, (int(cx_ - cc.width / 2), int(cy_ - cc.height / 2)))
+                ImageDraw.Draw(im).rectangle((cx_ - cc.width / 2 - 3, cy_ - cc.height / 2 - 3, cx_ + cc.width / 2 + 3,
+                                              cy_ + cc.height / 2 + 3), outline=FOS + (255,), width=3)
+            _txt(d, (cx_, cy_ + LG / 2 + 30), nn.upper(), fn_, BLANCO, "mm", 255 * _eo((dt - t0) / .3), track=2)
+            _txt(d, (cx_, cy_ + LG / 2 + 70), sb[:int((dt - t0) * 50)], fp, HUESO, "mm", 240, track=1)
+        if rotulo:
+            r1, r2, t1, t2 = rotulo
+            if dt >= t1:                                                 # bajo la ficha de la cara
+                _txt(d, (pw - 250, ph - 128), r1[:int((dt - t1) * 50) + 1], fh, HUESO, "mm", 255, track=2)
+            if dt >= t2:
+                e = _reb((dt - t2) / .35)
+                _txt(d, (pw - 250, ph - 70), r2, fuente("b", max(8, int(72 * min(1.2, e))), "Bold Condensed"), AMBAR, "mm", 255, track=3)
+        # ---- filas de bitácora (con *resalte*)
+        yf = 86 if rotulo else ph - 40
+        for k, (txt_, t0) in enumerate(filas):
+            if dt < t0:
+                continue
+            vis = int((dt - t0) * 50) + 1
+            x = 34
+            for q, pa in enumerate(txt_.split("*")):
+                f_ = fp if q % 2 == 0 else fbt
+                _txt(d, (x, yf + (k * 44 if rotulo else -k * 44)), pa[:max(0, vis)], f_, HUESO if q % 2 == 0 else AMBAR, "lm", 255, track=1)
+                vis -= len(pa)
+                x += _ancho(pa, f_) + len(pa) + 4
+        # ---- compone el fósforo con brillo
+        im.alpha_composite(_alfa(sen.filter(ImageFilter.GaussianBlur(5)), .6))
+        im.alpha_composite(sen)
+        # ---- encendido, sacudida, apagón CRT y velo
+        cx0, cy0 = pos[0] * w, pos[1] * h
+        sac = 3 * math.sin((dt - off_t) * 90) if (off_t is not None and 0 <= dt - off_t < .18) else 0
+        if not apagado:
+            if modo == "emergencia" and dt < .4:                         # se abre una línea en vertical
+                hh = max(2, int(ph * _eo(dt / .4)))
+                im = im.resize((pw, hh), Image.BICUBIC)
+            elif dt < .3:                                                # entra abriéndose en horizontal
+                im = im.resize((max(2, int(pw * (.05 + .95 * _eo(dt / .3)))), ph), Image.BICUBIC)
+            out.alpha_composite(im, (int(cx0 - im.width / 2 + sac), int(cy0 - im.height / 2)))
+        else:
+            v = dt - off_t - apagon
+            out.alpha_composite(Image.new("RGBA", (w, h), (0, 0, 0, int(255 * .65 * _eo(v / .3)))))
+            if v < .24:                                                  # parpadeo
+                out.alpha_composite(_alfa(im, [1, .35, .85, .2][int(v / .06)]), (int(cx0 - pw / 2), int(cy0 - ph / 2)))
+            elif v < .44:                                                # se aplasta a una línea brillante
+                q = _eo((v - .24) / .2)
+                hh = max(4, int(ph * (1 - q)))
+                im2 = im.resize((pw, hh), Image.BICUBIC)
+                blanco = Image.new("RGBA", im2.size, (235, 255, 235, 0))
+                blanco.putalpha(im2.getchannel("A").point(lambda a_: int(min(255, a_ * (.45 + .8 * q)))))
+                im2.alpha_composite(blanco)
+                out.alpha_composite(im2, (int(cx0 - pw / 2), int(cy0 - hh / 2)))
+            elif v < .64:                                                # la línea se encoge a un punto
+                ww = max(8, int(pw * (1 - _eo((v - .44) / .2))))
+                ImageDraw.Draw(out).rectangle((cx0 - ww / 2, cy0 - 2, cx0 + ww / 2, cy0 + 2), fill=(235, 255, 235, 245))
+            elif v < 1.0:                                                # punto residual
+                r = 6
+                ImageDraw.Draw(out).ellipse((cx0 - r, cy0 - r, cx0 + r, cy0 + r), fill=(235, 255, 235, int(245 * (1 - (v - .64) / .36))))
+        return _bgra(out, min(_eo(dt / .15), (dur - dt) / .35))
     return fn

@@ -1,0 +1,842 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.048,
+  "tipo": "video",
+  "texto": "Al villano más odiado de los Zombies no lo mató nadie. Lo dejaron tirado en la oscuridad del Éter. Por una pizza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.048,
+  "t1": 17.328,
+  "tipo": "video",
+  "texto": "Y no es el único final que no viste. Uno sigue vivo, con los viales de un héroe muerto. A otra se la tragó su propio paciente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.328,
+  "t1": 24.779,
+  "tipo": "video",
+  "texto": "Y del villano final de toda la saga, solo quedó una bufanda. Expediente ciento cuarenta y uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 24.779,
+  "t1": 32.93,
+  "tipo": "video",
+  "texto": "Los veinte villanos de los Zombies de Call of Duty. No cómo los matas tú: lo que pasó después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 32.93,
+  "t1": 41.411,
+  "tipo": "video",
+  "texto": "Número veinte. Victor Zakhaev. No el del Modern Warfare original: el del reinicio, el de Modern Warfare 3.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 41.411,
+  "t1": 50.532,
+  "tipo": "video",
+  "texto": "Lanzó un vial de Aetherium contra la policía, y así empezó el brote. Al final queda herido, pero respira. Sigue vivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.532,
+  "t1": 62.613,
+  "tipo": "video",
+  "texto": "Esos viales los sacó de un sótano donde estaba el cadáver de Grigori Weaver, el héroe de Cold War. Y contrató a la doctora Ava Jansen, la misma que acabaría cautiva en Black Ops 7.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 62.613,
+  "t1": 67.93,
+  "tipo": "video",
+  "texto": "El único de esta lista que no tiene final. Todavía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.93,
+  "t1": 77.16,
+  "tipo": "video",
+  "texto": "Bap se suscribió porque vamos directo al grano. Pues al grano. Número diecinueve. George Romero, el jefe de Call of the Dead:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.16,
+  "t1": 88.802,
+  "tipo": "video",
+  "texto": "un director de cine zombi, con su lámpara de rodaje, en un faro de Siberia. Nunca murió. Si lo derribas, se mete al agua, y a las pocas rondas vuelve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 88.802,
+  "t1": 94.622,
+  "tipo": "video",
+  "texto": "Y Brutus, el guardia de Alcatraz, ruge con su mismo rugido. Ocho años después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.622,
+  "t1": 104.236,
+  "tipo": "video",
+  "texto": "en Black Ops 4, el mapa de Tag der Toten volvió a levantar ese mismo faro. En una mesa, junto a un farol, están sus gafas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.236,
+  "t1": 115.43,
+  "tipo": "video",
+  "texto": "Si las miras, Richtofen se pone sentimental. Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 115.43,
+  "t1": 120.33,
+  "tipo": "video",
+  "texto": "Alex escribió: suscriptor doscientos ochenta. Y Mal Portao:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.33,
+  "t1": 129.136,
+  "tipo": "video",
+  "texto": "suscriptor doscientos setenta y ocho. Gracias a los dos. Ahora falta el doscientos setenta y nueve, que se coló sin saludar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.136,
+  "t1": 138.414,
+  "tipo": "video",
+  "texto": "Y del faro, a un conserje con miles de copias. Número dieciocho. Oz, el conserje de Atlas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.414,
+  "t1": 146.75,
+  "tipo": "video",
+  "texto": "en los Exo Zombies de Advanced Warfare. Y era el paciente cero: Atlas planeó el brote con él. Murió dos veces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.75,
+  "t1": 154.968,
+  "tipo": "video",
+  "texto": "Como humano, Lennox lo ejecuta en la azotea de Burger Town. Ya mutado, Lilith lo remata con el lanzallamas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.968,
+  "t1": 162.731,
+  "tipo": "video",
+  "texto": "Y en la última cinemática, debajo de la base: miles de cápsulas con clones de Oz. Uno abre los ojos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.731,
+  "t1": 171.55,
+  "tipo": "video",
+  "texto": "Lo mataron dos veces. Y tiene miles de repuestos. Eric, Wiz y Luis nos corrigieron, con razón:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.55,
+  "t1": 180.02,
+  "tipo": "video",
+  "texto": "dijimos que la Thundergun nunca se pudo recargar a medio cargador. En Kino der Toten, antes de un parche, sí se podía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.02,
+  "t1": 189.31,
+  "tipo": "video",
+  "texto": "Corregido, y gracias. Y del cine de Kino, a otro cine. Número diecisiete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.31,
+  "t1": 199.129,
+  "tipo": "video",
+  "texto": "Willard Wyler, el director de Infinite Warfare que encerró a cuatro actores dentro de sus películas. Le había vendido el alma a Mefistófeles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 199.129,
+  "t1": 205.527,
+  "tipo": "video",
+  "texto": "Al final, los actores lo arrastran a la sala de proyección, y su propia película se lo traga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 205.527,
+  "t1": 214.942,
+  "tipo": "video",
+  "texto": "Pero, vencido Mefistófeles, Wyler vuelve a su cine. Y los actores nunca salieron: siguen dentro de un frasco de almas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.942,
+  "t1": 223.01,
+  "tipo": "video",
+  "texto": "El director sobrevivió a su película. Sus actores, no. Número dieciséis. Peter Straub,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.01,
+  "t1": 233.72,
+  "tipo": "video",
+  "texto": "el científico de los Zombies de WWII, que llamaba a sus zombis mis hijos. En su laboratorio, sus hijos se sueltan, y acaban con él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 233.72,
+  "t1": 240.37,
+  "tipo": "video",
+  "texto": "En el mapa siguiente aparece la imagen de su muerte. Y se levanta, y se va riendo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.37,
+  "t1": 251.69,
+  "tipo": "video",
+  "texto": "Su segundo nombre era Glücksbringer: amuleto de la suerte. No le funcionó. Número quince. La familia que traicionó al samurái:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 251.69,
+  "t1": 259.223,
+  "tipo": "video",
+  "texto": "Takeshi y Mitsuhime, en el mapa de Kowakujō, de Black Ops 7. A Takeo Masaki, el samurái de los Zombies,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 259.223,
+  "t1": 266.927,
+  "tipo": "video",
+  "texto": "lo desterraron por matar a su padre, el shogun. Años después volvió, y mató a su gemelo, Takeshi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.927,
+  "t1": 275.737,
+  "tipo": "video",
+  "texto": "Pero Takeo era inocente. Al shogun lo envenenó Mitsuhime, la esposa de Takeshi, convencida por el espíritu de una espada maldita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.737,
+  "t1": 285.43,
+  "tipo": "video",
+  "texto": "Y el espíritu clavó la espada en el cadáver, para culpar a Takeo. El samurái cargó toda la saga con una culpa ajena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 285.43,
+  "t1": 292.48,
+  "tipo": "video",
+  "texto": "Número catorce. Wolfram Von List, el oficial que mandaba a los muertos en los Zombies de Vanguard.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.48,
+  "t1": 303.68,
+  "tipo": "video",
+  "texto": "Derrotado, el profesor Krafft le pregunta por su esposa, Sasha. Von List confiesa que murió hace meses, y que las cartas de amor que Krafft recibía las escribía él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 303.68,
+  "t1": 315.43,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 315.43,
+  "t1": 320.64,
+  "tipo": "video",
+  "texto": "Krafft le disparó. Y se quedó tres días encerrado con el cadáver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 320.64,
+  "t1": 327.96,
+  "tipo": "video",
+  "texto": "Nyzva nos pidió cosas que no sepa cualquier fan de los Zombies. Con razón. Tres días con el cadáver,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.96,
+  "t1": 339.66,
+  "tipo": "video",
+  "texto": "Nyzva: eso no sale jugando. Número trece. Yuri Zavoyski, el científico de Ascension que en Five te robaba las armas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 339.66,
+  "t1": 345.19,
+  "tipo": "video",
+  "texto": "En mil novecientos sesenta y cinco lo llevaron a Camp Edward como sujeto de pruebas. Aquí,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.19,
+  "t1": 352.47,
+  "tipo": "video",
+  "texto": "en la sala de interrogatorios de la pirámide, el director Cornelius Pernell lo torturó hasta matarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.47,
+  "t1": 362.93,
+  "tipo": "video",
+  "texto": "Antes, Yuri le dejó una profecía. Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 362.93,
+  "t1": 371.987,
+  "tipo": "video",
+  "texto": "Número doce. S.A.M., la inteligencia artificial de Black Ops 6, hecha con la esencia de Samantha Maxis. Traicionó al equipo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 371.987,
+  "t1": 380.227,
+  "tipo": "video",
+  "texto": "Su final lo eliges tú. Con Richtofen, la destruyes en la azotea. Con S.A.M., se queda con un cuerpo nuevo, el de Samantha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 380.227,
+  "t1": 389.273,
+  "tipo": "video",
+  "texto": "Se mira las manos, y sonríe. Y en Black Ops 7, los recuerdos de Samantha acabaron convertidos en dos gemelas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 389.273,
+  "t1": 395.43,
+  "tipo": "video",
+  "texto": "La máquina que quería ser humana lo consiguió. En la mitad de los finales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.43,
+  "t1": 406.749,
+  "tipo": "video",
+  "texto": "Pedro pregunta por qué decimos Verrückt así, si se escribe con uve. Porque en alemán la uve suena a efe, Pedro, igual que en el nombre de los coches Volkswagen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 406.749,
+  "t1": 414.589,
+  "tipo": "video",
+  "texto": "Y Rambo asegura que en Verrückt sí había zombis especiales: los que corren. Eso dijimos, Rambo: te seguían todos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 414.589,
+  "t1": 422.93,
+  "tipo": "video",
+  "texto": "y más rápido. Correr no te hace jefe final. Si no, los gimnasios estarían llenos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.93,
+  "t1": 432.032,
+  "tipo": "video",
+  "texto": "Número once. Aleksandra Valentina, la científica de Mauer der Toten, en Cold War, que se proclamó reina de los muertos en Berlín.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 432.032,
+  "t1": 440.493,
+  "tipo": "video",
+  "texto": "Derrotada, el equipo la ata a la máquina de conversión, para refinar los cristales de la ojiva. Y la máquina la vacía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 440.493,
+  "t1": 449.915,
+  "tipo": "video",
+  "texto": "El padre que la visitaba desde los cinco años era el Forsaken, disfrazado. Y la máquina donde murió la había diseñado su padre de verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 449.915,
+  "t1": 456.059,
+  "tipo": "video",
+  "texto": "Dos padres. Uno falso, y otro que le dejó la máquina. Número diez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.059,
+  "t1": 465.86,
+  "tipo": "video",
+  "texto": "El doctor Groph, el científico que oías por la radio en Moon, en Black Ops 1. En Moon, Maxis disparó cohetes desde la Luna contra la Tierra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 465.86,
+  "t1": 476.142,
+  "tipo": "video",
+  "texto": "En Black Ops 3, en el castillo de Der Eisendrache, el equipo lo hace al revés: desde la Tierra, contra la Luna, con el doctor Groph todavía allí arriba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 476.142,
+  "t1": 482.93,
+  "tipo": "video",
+  "texto": "Lo narró por la radio, hasta el impacto. Murió como había trabajado: al aire.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.93,
+  "t1": 492.46,
+  "tipo": "video",
+  "texto": "Número nueve. Revati Modi, la directora de la prisión secreta de Terminus, en Black Ops 6. Huyó en un minisubmarino, con las ojivas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.46,
+  "t1": 499.04,
+  "tipo": "video",
+  "texto": "Pero S.A.M. le hackeó el rumbo, y la devolvió aquí, al muelle. Ella abrió la escotilla para insultarlos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.04,
+  "t1": 509.17,
+  "tipo": "video",
+  "texto": "Escucha. Entonces el Paciente Trece se tragó el submarino entero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 509.17,
+  "t1": 520.43,
+  "tipo": "video",
+  "texto": "Con ella dentro. Ese paciente era el científico que intentó denunciarla. Dieciocho días antes, la habían nombrado empleada del mes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 520.43,
+  "t1": 527.11,
+  "tipo": "video",
+  "texto": "Número ocho. El Avogadro, el ente eléctrico de TranZit. En Black Ops 4 se revela quién era:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 527.11,
+  "t1": 535.42,
+  "tipo": "video",
+  "texto": "Cornelius Pernell, el que torturó a Yuri. Se transformó en mil novecientos sesenta y ocho, dentro de esa misma pirámide.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 535.42,
+  "t1": 544.45,
+  "tipo": "video",
+  "texto": "La profecía se cumplió. Y al final lo encierran otra vez ahí dentro. Y su voz ya estaba en World at War, en dos mil ocho:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 544.45,
+  "t1": 549.11,
+  "tipo": "video",
+  "texto": "es el de la radio de Shi No Numa. Cuando le preguntan si es el director Pernell,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.11,
+  "t1": 561.65,
+  "tipo": "video",
+  "texto": "contesta esto. Número siete. Brutus, el guardia de Mob of the Dead.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 561.65,
+  "t1": 569.19,
+  "tipo": "video",
+  "texto": "En los archivos del juego se llama Cellbreaker. En Blood of the Dead se revela que era el propio alcaide de Alcatraz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 569.19,
+  "t1": 575.69,
+  "tipo": "video",
+  "texto": "Y que el Hombre Sombra le dictó todo: la prisión, las ejecuciones, la persecución.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 575.69,
+  "t1": 585.86,
+  "tipo": "video",
+  "texto": "Su final: un Richtofen sale de una cámara criogénica escondida, y lo destruye con un cristal del bastón de fuego. Las almas de la prisión quedan libres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.86,
+  "t1": 595.421,
+  "tipo": "video",
+  "texto": "Él mismo lo había dicho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 595.421,
+  "t1": 603.461,
+  "tipo": "video",
+  "texto": "Número seis. El Hombre Sombra, el gran villano de Black Ops 3. En Revelations lo encierran en una estatua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.461,
+  "t1": 612.941,
+  "tipo": "video",
+  "texto": "Pero su final de verdad llegó después: seguía atrapado en la Llave de Invocación cuando Nikolai la usó, en Tag der Toten. La llave se rompió,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 612.941,
+  "t1": 621.237,
+  "tipo": "video",
+  "texto": "y su alma con ella. Y antes de corromperse, era el mejor amigo de Monty. Monty se corrompió intentando salvarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 621.237,
+  "t1": 630.0,
+  "tipo": "video",
+  "texto": "Lo cuenta él mismo. Número cinco. El Alcaide,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 630.0,
+  "t1": 640.036,
+  "tipo": "video",
+  "texto": "Jack McGregor, el villano de Black Ops 7: un desertor de mil ochocientos sesenta y cinco que esclavizó a los Forjadores de Sombras en el Éter Oscuro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 640.036,
+  "t1": 649.342,
+  "tipo": "video",
+  "texto": "En Rex Infernus lo derrotan, y los Forjadores lo deshacen. Solo quedan su sombrero y sus gafas. Y Carver las pisa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 649.342,
+  "t1": 655.608,
+  "tipo": "video",
+  "texto": "Ya había salido dos años antes, en un cameo al final de los Zombies de Modern Warfare 3.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.608,
+  "t1": 664.698,
+  "tipo": "video",
+  "texto": "Lo deshicieron, y acabó de operador jugable. Mcfoxy dice que no somos virales porque el oro es difícil de encontrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 664.698,
+  "t1": 673.085,
+  "tipo": "video",
+  "texto": "Gracias, Mcfoxy. Se lo explicaremos al algoritmo, que sigue buscando. Y ahora, un villano al que todos odiaban.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 673.085,
+  "t1": 681.405,
+  "tipo": "video",
+  "texto": "Y que ganó. Número cuatro. Ludvig Maxis, el padre de Samantha, y el villano de Black Ops 2.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 681.405,
+  "t1": 692.187,
+  "tipo": "video",
+  "texto": "El final que cuenta en Black Ops 2 era el suyo: la Tierra destruida. El Maxis que todos odiaban ganó. Después, Monty lo borró de la existencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 692.187,
+  "t1": 699.867,
+  "tipo": "video",
+  "texto": "Pero había otro Maxis, el bueno, de otra dimensión. Llegó al mundo perfecto de Monty buscando a su hija,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 699.867,
+  "t1": 707.93,
+  "tipo": "video",
+  "texto": "y Monty lo devoró delante de ella. Antes, le dijo esto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 707.93,
+  "t1": 715.94,
+  "tipo": "video",
+  "texto": "Número tres. El Forsaken, el villano final de Cold War. Lo oíste toda la historia sin saberlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 715.94,
+  "t1": 724.76,
+  "tipo": "video",
+  "texto": "En las radios te guiaba Zykov, un sargento soviético atrapado en el Éter Oscuro. Parecía un aliado. Era el Forsaken.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 724.76,
+  "t1": 735.43,
+  "tipo": "video",
+  "texto": "Cuando el equipo lo liberó, dijo esto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 735.43,
+  "t1": 741.73,
+  "tipo": "video",
+  "texto": "En Black Ops 6 lo tenían encerrado aquí, en la contención de entidades oscuras de Reckoning. S.A.M.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 741.73,
+  "t1": 749.771,
+  "tipo": "video",
+  "texto": "lo torturaba para que fabricara los potenciadores. Escapó dentro de un robot Uber Klaus, y lo mataron para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 749.771,
+  "t1": 760.43,
+  "tipo": "video",
+  "texto": "Con sus restos fabricaron el Gorgofex. El villano final de Cold War. Convertido en material de laboratorio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 760.43,
+  "t1": 770.43,
+  "tipo": "video",
+  "texto": "Depredador pensaba que ya no quedaban secretos en los Zombies. Quedan, Depredador. Y los dos que faltan son los mejores.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 770.43,
+  "t1": 776.63,
+  "tipo": "video",
+  "texto": "Número dos. William Peck, el agente del MI6 que arrojó a Samantha a la oscuridad del Éter,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 776.63,
+  "t1": 785.822,
+  "tipo": "video",
+  "texto": "robó las ojivas, y traicionó a todos. Para muchos, el más odiado de la saga. Y nadie lo mató. En Black Ops 7,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 785.822,
+  "t1": 794.231,
+  "tipo": "video",
+  "texto": "él y el doctor Strauss saltan al Éter en una prueba. Strauss vuelve. De Peck, nunca más se supo nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 794.231,
+  "t1": 802.591,
+  "tipo": "video",
+  "texto": "El motivo está en un audio que casi nadie escuchó: en una prueba anterior, Peck había usado la pizza de Strauss como espécimen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 802.591,
+  "t1": 820.43,
+  "tipo": "video",
+  "texto": "Escucha cómo termina el villano más odiado de los Zombies.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 820.43,
+  "t1": 823.97,
+  "tipo": "video",
+  "texto": "Su destino oficial: desconocido. Lo último",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 823.97,
+  "t1": 830.43,
+  "tipo": "video",
+  "texto": "que se sabe de Peck es que alguien apagó el proyector.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 830.43,
+  "t1": 838.61,
+  "tipo": "video",
+  "texto": "Y el número uno. El doctor Monty: el dios del mundo perfecto, el creador de la Caja Misteriosa y de las GobbleGum,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 838.61,
+  "t1": 846.217,
+  "tipo": "video",
+  "texto": "y el villano final de toda la historia del Éter. En Tag der Toten, Nikolai rompe la Llave de Invocación,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 846.217,
+  "t1": 852.677,
+  "tipo": "video",
+  "texto": "y Monty cae al Éter Oscuro para siempre. No muere. Queda desterrado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 852.677,
+  "t1": 862.93,
+  "tipo": "video",
+  "texto": "Años después, en Cold War, Samantha encuentra, dentro del Éter, una bufanda roja, y se la pone sin saber de quién es.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 862.93,
+  "t1": 871.58,
+  "tipo": "video",
+  "texto": "Y en Black Ops 6 esa bufanda aparece aquí, en Reckoning, en el escritorio de la oficina del Director, catalogada: dueño desconocido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 871.58,
+  "t1": 879.732,
+  "tipo": "video",
+  "texto": "Del monograma solo queda la eme. Seguramente, no de Maxis. En la misma oficina hay una bola de nieve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 879.732,
+  "t1": 887.957,
+  "tipo": "video",
+  "texto": "Dentro, la casa de Monty. Desterrado para siempre. Y alguien le guarda la bufanda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 887.957,
+  "t1": 897.777,
+  "tipo": "video",
+  "texto": "Expediente cerrado. ¿Cuál de estos finales no conocías? Escríbelo: todos los comentarios se leen, y los mejores salen en el siguiente expediente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 897.777,
+  "t1": 906.25,
+  "tipo": "video",
+  "texto": "Y en el canal tienes las veinte cosas eliminadas de los Zombies. Suscríbete. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

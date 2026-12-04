@@ -3,7 +3,7 @@
 - canal: ninguno · perfil PERSONAL de Facebook de Edson · PUBLICADO 3-dic: https://www.facebook.com/reel/1435995998519534/ · 104 s vertical · no va a YouTube · misma fórmula que `jch_poda_arboles`
 - estilo: 3D por código (three.js) = valle REAL en arcilla al óleo suave (acabado prueba 1 de jch_poda_arboles) + carretera con topes
 - etapa: ✔ investigación · ✔ guion v2 (petición con firmas) · ✔ voz v2 · ✔ escenas 3D v2 · ✔ música · ✔ SFX · ✔ mezcla · ✔ render · ✔ MASTER · ✔ Whisper · ✔ publicado
-- siguiente: ◐ formulario de firmas en Google Forms (Edson dijo SÍ, 3-dic; textos listos en `salida/formulario_firmas.md`; Chrome se trabó en docs.google.com, falta crearlo) → enlace al comentario del reel solo con su OK
+- siguiente: ◐ formulario de firmas en Google Forms (Edson dijo SÍ, 3-dic; textos en `salida/formulario_firmas.md`; falta crearlo) → enlace al reel solo con su OK · 4-dic: respondida la crítica de los topes del Remolino (datos IMT en `investigacion/topes_remolino_2024.md`)
 
 ## Decisiones (Edson, 3-dic-2026)
 - Tema: el exceso de topes en la 54 de El Remolino a El Tule («ya allá por el Tule»): desgaste, gasolina, tiempo,

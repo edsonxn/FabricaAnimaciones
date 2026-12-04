@@ -1,0 +1,90 @@
+######## 2014
+  km  118.0: acc=1 muertos=0 heridos=4 daños=10,000 causas=[1, 0, 0, 0, 0, 0] [G]
+  km  120.0: acc=1 muertos=0 heridos=2 daños=160,000 causas=[1, 0, 0, 0, 0, 0] [G]
+  km  123.0: acc=1 muertos=0 heridos=0 daños=15,000 causas=[1, 0, 0, 0, 0, 0] [N]
+TOTAL tramo: acc=60 muertos=11 heridos=65 (filas 51)
+km 113-121: acc=2 muertos=0 heridos=6 (filas 2)
+km 117-120: acc=2 muertos=0 heridos=6 (filas 2)
+km 118-119: acc=0 muertos=0 heridos=0 (filas 0)
+km 115-120: acc=2 muertos=0 heridos=6 (filas 2)
+######## 2015
+  km  120.1: acc=1 muertos=3 heridos=1 daños=215,000 causas=[1, 0, 0, 0, 0, 0] [G]
+TOTAL tramo: acc=30 muertos=9 heridos=26 (filas 20)
+km 113-121: acc=1 muertos=3 heridos=1 (filas 1)
+km 117-120: acc=1 muertos=3 heridos=1 (filas 1)
+km 118-119: acc=0 muertos=0 heridos=0 (filas 0)
+km 115-120: acc=1 muertos=3 heridos=1 (filas 1)
+######## 2016
+  km  117.0: acc=1 muertos=0 heridos=1 daños=40,000 causas=[1, 0, 0, 0, 0, 0] [AYY]
+  km  118.0: acc=1 muertos=0 heridos=0 daños=2,000 causas=[1, 0, 0, 0, 0, 0] [A]
+  km  120.0: acc=1 muertos=0 heridos=0 daños=35,000 causas=[1, 0, 0, 0, 0, 0] [H]
+  km  121.0: acc=2 muertos=0 heridos=3 daños=108,000 causas=[1, 0, 0, 1, 0, 0] [AO]
+  km  122.1: acc=1 muertos=0 heridos=3 daños=30,000 causas=[1, 0, 0, 0, 0, 0] [A]
+TOTAL tramo: acc=61 muertos=20 heridos=90 (filas 48)
+km 113-121: acc=5 muertos=0 heridos=4 (filas 4)
+km 117-120: acc=2 muertos=0 heridos=0 (filas 2)
+km 118-119: acc=0 muertos=0 heridos=0 (filas 0)
+km 115-120: acc=3 muertos=0 heridos=1 (filas 3)
+######## 2017
+  km  122.9: acc=1 muertos=0 heridos=0 daños=90,000 causas=[1, 0, 0, 0, 0, 0] [G]
+TOTAL tramo: acc=57 muertos=14 heridos=76 (filas 42)
+km 113-121: acc=0 muertos=0 heridos=0 (filas 0)
+km 117-120: acc=0 muertos=0 heridos=0 (filas 0)
+km 118-119: acc=0 muertos=0 heridos=0 (filas 0)
+km 115-120: acc=0 muertos=0 heridos=0 (filas 0)
+######## 2018
+  km  117.0: 1 0 1 35,000 1 0 0 0 0   [F∆∆]
+  km  118.0: 2 2 0 58,000 3 0 0 0 0   [AGꙈꙈꙈꙈꙈꙈꙈꙈꙈꙈꙈꙈ]
+  km  119.0: 1 0 0 200,000 1 0 0 0 1   [A]
+  km  121.0: 1 0 0 10,000 0 0 0 0 0   [A]
+  km  122.0: 1 0 0 4,500 1 0 0 0 0   [G]
+TOTAL tramo: acc=68 muertos=14 heridos=73 (filas 55)
+km 113-121: acc=5 muertos=2 heridos=1 (filas 4)
+km 117-120: acc=4 muertos=2 heridos=1 (filas 3)
+km 118-119: acc=3 muertos=2 heridos=0 (filas 2)
+km 115-120: acc=4 muertos=2 heridos=1 (filas 3)
+######## 2019
+  km  119.0: 1 0 1 60,000 1 0 0 0 0   [A¡¡A]
+TOTAL tramo: acc=73 muertos=15 heridos=99 (filas 58)
+km 113-121: acc=1 muertos=0 heridos=1 (filas 1)
+km 117-120: acc=1 muertos=0 heridos=1 (filas 1)
+km 118-119: acc=1 muertos=0 heridos=1 (filas 1)
+km 115-120: acc=1 muertos=0 heridos=1 (filas 1)
+######## 2020
+  km  115.0: 1 1 0 3,000 0 0 0 0 0 115   []
+  km  116.0: 1 0 3 50,000 2 0 0 0 0   []
+  km  119.0: 1 0 1 35,000 1 0 1 0 0   []
+TOTAL tramo: acc=43 muertos=12 heridos=48 (filas 38)
+km 113-121: acc=3 muertos=1 heridos=4 (filas 3)
+km 117-120: acc=1 muertos=0 heridos=1 (filas 1)
+km 118-119: acc=1 muertos=0 heridos=1 (filas 1)
+km 115-120: acc=3 muertos=1 heridos=4 (filas 3)
+######## 2021
+  km  119.0: 2 1 1 60,000 1 0 0 1 0   []
+  km  120.0: 1 0 3 175,000 1 0 0 0 0 120   []
+TOTAL tramo: acc=49 muertos=17 heridos=41 (filas 39)
+km 113-121: acc=3 muertos=1 heridos=4 (filas 2)
+km 117-120: acc=3 muertos=1 heridos=4 (filas 2)
+km 118-119: acc=2 muertos=1 heridos=1 (filas 1)
+km 115-120: acc=3 muertos=1 heridos=4 (filas 2)
+######## 2022
+TOTAL tramo: acc=37 muertos=6 heridos=36 (filas 30)
+km 113-121: acc=0 muertos=0 heridos=0 (filas 0)
+km 117-120: acc=0 muertos=0 heridos=0 (filas 0)
+km 118-119: acc=0 muertos=0 heridos=0 (filas 0)
+km 115-120: acc=0 muertos=0 heridos=0 (filas 0)
+######## 2023
+TOTAL tramo: acc=41 muertos=8 heridos=26 (filas 31)
+km 113-121: acc=0 muertos=0 heridos=0 (filas 0)
+km 117-120: acc=0 muertos=0 heridos=0 (filas 0)
+km 118-119: acc=0 muertos=0 heridos=0 (filas 0)
+km 115-120: acc=0 muertos=0 heridos=0 (filas 0)
+######## 2024
+  km  116.0: 1 0 1 10,000 2 0 0 0 0   []
+  km  117.0: 2 0 0 360,000 2 2 0 0 0   []
+  km  121.0: 2 0 1 65,500 4 0 0 0 0   []
+TOTAL tramo: acc=104 muertos=12 heridos=67 (filas 73)
+km 113-121: acc=5 muertos=0 heridos=2 (filas 3)
+km 117-120: acc=2 muertos=0 heridos=0 (filas 1)
+km 118-119: acc=0 muertos=0 heridos=0 (filas 0)
+km 115-120: acc=3 muertos=0 heridos=1 (filas 2)

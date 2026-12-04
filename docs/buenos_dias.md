@@ -5,6 +5,7 @@ El usuario arranca cada día con «buenos días». Claude propone el plan del d�
 ## 1. Al recibir «buenos días» (una sola sesión de gestión, barata)
 1. `get_usage` → `python fab.py buenosdias --uso <cuenta> <semanal%> <5h%> <resetsAt>` (cuenta = parte local del correo del usuario de esa sesión).
 2. `python fab.py buenosdias` (añade `--actualizar` si los datos de canales tienen > 1 día). No leas más archivos salvo el `ESTADO.md` del video elegido.
+   - **Comentarios de Facebook (4-dic-2026):** el tablero muestra los comentarios sin contestar de Historias Perdidas MX (`historias_mx`) y Lágrimas y Venganza (`novelas_ia`), publicaciones de 30 días, por la Graph API (`E:\PaginaFace\pagina.py`). Si hay, el plan incluye una línea «Comentarios: N» y se proponen las respuestas (`pagina.py --pagina <p> comentarios` para la lista completa); salen con `responder <id> --archivo … --si` SOLO tras el OK del usuario a ese texto; `visto <id>` para los que no se contestan. Noticias de Juchipila va en su propio tablero (§4): es anónima.
    - **Disco (25-nov-2026):** el tablero corre solo `limpiar --publicados --borrar --conservar-master --dias 2` (borra renders y mezclas de los públicos hace ≥ 2 días; conserva MASTER, voz, guion e imágenes) y muestra los GB libres de C:/D:/E:. Si un disco sale «← poco espacio», dilo en el plan.
 3. Responde con el plan en ≤ 12 líneas:
    - **Canal urgente** (ATRASADO o el primer hueco) y **qué hacer**: terminar un video en producción antes que empezar otro.

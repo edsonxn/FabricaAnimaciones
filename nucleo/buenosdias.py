@@ -1,6 +1,6 @@
 """«Buenos días»: datos mínimos para que Claude proponga el plan del día sin explorar el proyecto.
 
-  python fab.py buenosdias [--actualizar]                      tablero del día (canales, tramos pendientes, feedback, uso, disco)
+  python fab.py buenosdias [--actualizar]                      tablero del día (canales, tramos pendientes, feedback, uso, comentarios de Facebook, disco)
   python fab.py buenosdias --uso <cuenta> <semanal%> <5h%> <resetsAt ISO>   anota el uso de tokens de una cuenta (get_usage)
   python fab.py buenosdias --feedback <video> <aprobado|ajustes|rehacer> "<nota>"   anota el veredicto del usuario
 
@@ -85,7 +85,35 @@ def tablero(extra):
     if os.path.exists(USO):
         print("\n--- Uso de tokens (últimas filas) ---")
         print("".join(open(USO, encoding="utf-8").readlines()[-6:]).rstrip())
+    comentarios_facebook()
     disco()
+
+
+# 4-dic-2026 (el usuario): comentarios nuevos de las páginas de Facebook por la Graph API (E:\PaginaFace\pagina.py).
+# Noticias de Juchipila NO va aquí: es anónima y tiene su propio tablero (`buenosdias juchipila`).
+PAGINAS_FB = ("historias_mx", "novelas_ia")
+
+
+def comentarios_facebook():
+    print("\n--- Comentarios sin contestar en las páginas de Facebook (publicaciones de 30 días) ---")
+    raiz = r"E:\PaginaFace"
+    if not os.path.isdir(raiz):
+        print("  E: no está conectado: comentarios omitidos")
+        return
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    procs = {p: subprocess.Popen([sys.executable, "pagina.py", "--pagina", p, "comentarios", "--dias", "30", "--resumen", "4"],
+                                 cwd=raiz, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8")
+             for p in PAGINAS_FB}
+    for p, pr in procs.items():
+        try:
+            salida, _ = pr.communicate(timeout=120)
+        except subprocess.TimeoutExpired:
+            pr.kill()
+            print(f"  {p}: Facebook no respondió en 2 min")
+            continue
+        print(salida.rstrip() if pr.returncode == 0 else f"  {p}: " + (salida.strip().splitlines() or ["sin salida"])[-1][:200])
+    print("  Contestar: Claude propone las respuestas (dato con fuente, firma la página, nunca discutir) y salen con"
+          " «pagina.py --pagina <p> responder <id> --archivo … --si» SOLO tras el OK del usuario; «visto <id>» = no se contesta.")
 
 
 def disco():

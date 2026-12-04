@@ -186,6 +186,29 @@ css.textContent = `
 .mq-q .t3{font-size:12.5px;margin-top:4px;font-variant-numeric:tabular-nums}.mq-q .t3 b{font-weight:700}
 .mq-q .t4{font-size:12px;color:var(--mut);margin-top:2px}
 .mq-q .ojo{font-size:10.5px;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:0 6px;margin-left:4px}
+/* pasos de un mismo turno en UNA tarjeta (4-dic-2026): cuántos, barra de pasos y la lista plegada */
+.mq-q .mq-np{font-size:11px;font-weight:700;padding:1px 8px;border-radius:99px;color:var(--txt);
+  background:color-mix(in srgb,var(--c) 22%,transparent);border:1px solid color-mix(in srgb,var(--c) 55%,transparent)}
+.mq-pasos{display:flex;gap:3px;margin:7px 0 3px}
+.mq-pasos i{flex:1;min-width:3px;max-width:34px;height:6px;border-radius:3px;background:color-mix(in srgb,var(--c) 14%,transparent);
+  border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.mq-pasos i.h{background:var(--c);opacity:.5;border-color:transparent}
+.mq-pasos i.s{background:color-mix(in srgb,var(--c) 60%,transparent);animation:mqPaso 1.6s ease-in-out infinite}
+@keyframes mqPaso{50%{opacity:.35}}
+.mq-det{margin-top:6px;font-size:12px;color:var(--mut)}
+.mq-det summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);user-select:none}
+.mq-det summary::-webkit-details-marker{display:none}
+.mq-det summary::before{content:"▸";display:inline-block;transition:transform .2s}
+.mq-det[open] summary::before{transform:rotate(90deg)}
+.mq-det summary:hover{color:var(--txt);border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+.mq-det ol{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:1px;max-height:260px;overflow:auto}
+.mq-det li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center;padding:3px 6px;border-radius:8px;animation:mqFila .3s ease-out both}
+.mq-det li:nth-child(odd){background:color-mix(in srgb,var(--panel) 65%,transparent)}
+.mq-det li b{font-size:11px;color:var(--c);text-align:right;font-variant-numeric:tabular-nums}
+.mq-det li span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--txt)}
+.mq-det li em{font-style:normal;font-variant-numeric:tabular-nums}
+@keyframes mqFila{from{opacity:0;transform:translateY(-3px)}}
+.mq-pasos[hidden],.mq-det[hidden],.mq-np[hidden]{display:none}
 .mq-tl .zoom{margin-left:auto;display:flex;gap:4px}
 .mq-tl .zoom button{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer;letter-spacing:0;text-transform:none}
 .mq-tl .zoom button.on{background:var(--txt);color:var(--bg);border-color:var(--txt)}
@@ -586,30 +609,70 @@ function cola(d) {
   html($("mq-fin"), null, co.length ? `<em>La cola termina ≈</em> <b>${hhmm(d.fin_todo)}</b> <em>· ${enCuanto(d.fin_todo)}</em>` :
     ((d.trabajos || []).length ? `<em>Nadie espera turno. Lo que corre termina ≈</em> <b>${hhmm(d.fin_todo)}</b>` : `<em>Nadie espera turno</em> ✨`));
   const cont = $("mq-cola");
-  sync(cont, co, c => c.id, () => {
+  sync(cont, agrupar(co), g => g.k, () => {
     const e = document.createElement("div");
     e.className = "mq-q";
-    e.innerHTML = `<span class="num"></span><div class="ic"></div><div><div class="t1"><b class="et"></b><span class="mq-res"></span></div>
-      <div class="t2"></div><div class="t3"></div><div class="t4"></div></div>`;
+    e.innerHTML = `<span class="num"></span><div class="ic"></div><div><div class="t1"><b class="et"></b><span class="mq-res"></span><span class="mq-np" hidden></span></div>
+      <div class="t2"></div><div class="mq-pasos" hidden></div><div class="t3"></div><div class="t4"></div>
+      <details class="mq-det" hidden><summary></summary><ol></ol></details></div>`;
     return e;
-  }, (e, c) => {
+  }, (e, g) => {
+    const c = g.items[0], z = g.items[g.items.length - 1], varios = g.items.length > 1;
     e.style.setProperty("--c", col(c.tipo));
-    e._c = c;
+    e._c = g;
     set(e, ".ic", c.icono);
-    set(e, ".et", c.etiqueta);
-    const r = e.querySelector(".mq-res"); r.className = "mq-res " + (c.gpu ? "gpu" : "cpu"); set(r, null, c.gpu ? "GPU" : "CPU");
-    html(e, ".t2", vidTxt(c) + (c.sub ? ` · ${esc(c.sub)}` : "") + (c.paso ? ` · <span class="paso">paso ${esc(c.paso)}</span>` : ""));
+    set(e, ".et", g.etiqueta);
+    const r = e.querySelector(".mq-res"); r.className = "mq-res " + (g.gpu ? "gpu" : "cpu"); set(r, null, g.gpu ? "GPU" : "CPU");
+    const np = e.querySelector(".mq-np"); np.hidden = !varios; set(np, null, `${g.items.length} pasos`);
+    const [x, tot] = pasoDe(c), [y] = pasoDe(z);
+    const subs = varios ? (c.sub && z.sub ? ` · ${esc(c.sub)} → ${esc(z.sub)}` : "") : (c.sub ? ` · ${esc(c.sub)}` : "");
+    const rango = !tot ? "" : (varios ? `pasos ${x}–${y} de ${tot}` : `paso ${x} de ${tot}`);
+    html(e, ".t2", vidTxt(c) + subs + (rango ? ` · <span class="paso">${rango}</span>` : ""));
+    const pb = e.querySelector(".mq-pasos"); pb.hidden = !varios;
+    if (varios) {                                        // un segmento por paso del turno: los de antes ya pasaron, el siguiente late
+      const n = Math.min(60, tot || g.items.length), a = (x || 1) - 1;
+      html(pb, null, Array.from({length: n}, (_, i) => `<i class="${i < a ? "h" : (i === a ? "s" : "")}"></i>`).join(""));
+      pb.title = a ? `${a} de ${tot} pasos ya corrieron o están corriendo` : "ninguno ha corrido todavía";
+    }
     const w = c.espera_a ? `espera a ${c.espera_a.icono || ""} ${esc(c.espera_a.etiqueta || "")}${c.espera_a.video ? " · " + esc(c.espera_a.video) : ""}` : "";
     html(e, ".t4", `⏳ ${esc(c.motivo)}${w ? ": " + w : ""}${c.espera_desde ? ` · esperando desde ${hhmm(c.espera_desde)}` : ""}`);
+    const det = e.querySelector(".mq-det"); det.hidden = !varios;
+    if (varios) {                                        // la lista vive dentro del <details>: abierto o cerrado, se conserva entre lecturas
+      const mezcla = new Set(g.items.map(i => i.etiqueta)).size > 1;
+      set(det, "summary", `ver los ${g.items.length} pasos`);
+      html(det, "ol", g.items.map(i => `<li><b>${pasoDe(i)[0] || ""}</b><span>${mezcla ? `${i.icono} ${esc(i.etiqueta)}${i.sub ? " · " : ""}` : ""}${esc(i.sub || (mezcla ? "" : i.etiqueta))}</span>` +
+        `<em>${hhmm(i.ini)} → ${hhmm(i.fin)}</em></li>`).join(""));
+    }
     relojCola(e);
   });
   [...cont.children].forEach((e, i) => set(e, ".num", String(i + 1)));
+}
+const pasoDe = c => { const m = /(\d+)\s*de\s*(\d+)/.exec(c.paso || ""); return m ? [+m[1], +m[2]] : [0, 0]; };
+function agrupar(co) {                                   // pasos SEGUIDOS de un mismo turno → una tarjeta (4-dic-2026, pedido del usuario)
+  const out = [], veces = new Map();
+  for (const c of co) {
+    const t = c.id.includes(":") ? c.id.slice(0, c.id.lastIndexOf(":")) : c.id;   // id = «<turno>:<índice del comando>»
+    const g = out[out.length - 1];
+    if (g && g.turno === t) { g.items.push(c); continue; }
+    const v = veces.get(t) || 0;                         // el mismo turno partido en dos tramos (raro): dos tarjetas
+    veces.set(t, v + 1);
+    out.push({turno: t, k: v ? `${t}#${v}` : t, items: [c]});
+  }
+  for (const g of out) {
+    const it = g.items, a = it[0], z = it[it.length - 1], ets = [...new Set(it.map(c => c.etiqueta))];
+    Object.assign(g, {ini: a.ini, fin: z.fin, dur: it.reduce((s, c) => s + (c.dur || 0), 0), gpu: it.some(c => c.gpu), n: a.n,
+      fuente: it.some(c => c.fuente === "a_ojo") ? "a_ojo" : (it.every(c => c.fuente === "historial") ? "historial" : a.fuente),
+      etiqueta: ets.length === 1 ? ets[0] : (ets.length <= 3 ? ets.join(" → ") : `${ets[0]} → ${ets[1]} → …`)});
+  }
+  return out;
 }
 function relojCola(e) {
   const c = e._c;
   if (!c) return;
   const ojo = c.fuente === "a_ojo" ? `<span class="ojo" title="Aún no hay historial de este tipo de trabajo">a ojo</span>` : (c.fuente === "historial" ? `<span class="ojo" title="Mediana de ${c.n} veces anteriores">≈ ${c.n}×</span>` : "");
-  html(e, ".t3", `empieza ≈ <b>${hhmm(c.ini)}</b> (${enCuanto(c.ini)}) · dura ≈ <b>${corto(c.dur)}</b> · termina ≈ <b>${hhmm(c.fin)}</b>${ojo}`);
+  const k = c.items ? c.items.length : 1;
+  const dura = k > 1 ? `${k} pasos ≈ <b>${corto(c.dur)}</b> <span class="paso">(≈ ${corto(c.dur / k)} c/u)</span>` : `dura ≈ <b>${corto(c.dur)}</b>`;
+  html(e, ".t3", `empieza ≈ <b>${hhmm(c.ini)}</b> (${enCuanto(c.ini)}) · ${dura} · termina ≈ <b>${hhmm(c.fin)}</b>${ojo}`);
 }
 
 function chips(d) {

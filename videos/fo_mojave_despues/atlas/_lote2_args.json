@@ -1,0 +1,32 @@
+{
+ "video": "fo_mojave_despues",
+ "voz": "videos/fo_mojave_despues/atlas/_voz_tomas.txt (las ventanas de cada toma van en su idea: respétalas, fuera de ellas hay animaciones y clips)",
+ "previos": [
+  "videos/_atlas_yermo",
+  "videos/_kit_atlas3d",
+  "videos/fo_mojave_despues/atlas"
+ ],
+ "revisor": false,
+ "tomas": [
+  {
+   "id": "T7_presa_bola",
+   "idea": "VENTANA 535,5-556,1 s (c7_2 y c7_3). La Presa Hoover sobre el mapa ORIGINAL de New Vegas (medida en lugares.json): «¿Y en la serie? Nada», solo un cartel borroso; nadie dice quién la controla en 2296 (sello «SIN DUEÑO» o banderas de RNC/Legión/House que parpadean y se apagan); ★ «quince años después cabe en una bola de nieve»: la presa entera se encoge dentro de una bola de nieve de cristal sobre el mapa. No repitas la forma de T1-T6 de este video (su código está en videos/fo_mojave_despues/atlas/_dirigir/resultado/) ni de _atlas_yermo."
+  },
+  {
+   "id": "T8_hermandad_area51",
+   "idea": "VENTANA 601,3-620,8 s (c8_3 y c8_4). La Hermandad del Acero: el búnker de Hidden Valley (lugares.json) se apaga («el capítulo del Mojave no aparece»); cuatro capítulos del oeste convergen fuera del mapa al norte, en el Área 51 (flechas que salen del borde del mapa hacia el norte, sin invitar a la Commonwealth: una flecha de la Commonwealth rebota o queda gris); luego «guerra civil dentro de la Hermandad»: las flechas se vuelven unas contra otras."
+  },
+  {
+   "id": "T9_dlc_quintus",
+   "idea": "VENTANA 741,3-758,2 s (c10_2). El mapa de un tal Quintus en la serie marca el Gran Vacío al oeste: sobre el mapa original, el Gran Vacío (Big Empty) y la Divisoria (Divide) se marcan con un trazo de lápiz rojo de mapa hecho a mano (como copiado de un fan) + sello «SIN CONFIRMAR» (el director del juego dijo que…); entradas de los DLC como íconos en sus puntos (Sierra Madre, Zion, Gran Vacío, Divisoria) si caben en la ventana."
+  },
+  {
+   "id": "T10_legion_marcha",
+   "idea": "VENTANA W(c13_2,'Legión')-0,2 → E(c13_3). La Legión en guerra civil: dos Césares, dos campamentos frente a frente al este del Colorado (dos estandartes rojos enfrentados), entre ellos el esqueleto de Edward Sallow con su anillo (pegatina pequeña); el Legado (Macaulay Culkin, pegatina con la CARA) cruza el río hacia el Strip. Usa pegatinas de c13_* que existan en pegatinas/."
+  },
+  {
+   "id": "T11_house_77",
+   "idea": "VENTANA 1059,3-1072,2 s (c14_1). «El día de la Gran Guerra, setenta y siete cabezas nucleares venían hacia Las Vegas. House desactivó cincuenta y nueve, y los cañones láser del Lucky treinta y ocho derribaron otras nueve»: 77 trazas de misil caen hacia Las Vegas sobre el mapa original; contador 77 → 59 se apagan en el aire (desactivadas) y los láseres de la torre del Lucky 38 derriban 9; las 9 que sobran NO se dibujan (la voz no dice qué fue de ellas). ★ propio del director."
+  }
+ ]
+}

@@ -764,6 +764,15 @@ Lo que cambia es la PIEL del canal y de dónde salen el papel y el diorama. Arch
 
 Tiempos medidos: las 7 tomas (135 s de 3D) en ~4,5 min; el montaje (interfaz 2D + acabado CRT + mezcla) en ~15 min, solo CPU.
 
+### 9.5 Primer video largo con el kit: `videos/fo_mojave_despues/` (3-dic-2026, 11 tomas, 189 s de 3D)
+- **Toma de > 20 s o con salto de cámara → ventana de clip real DENTRO de la toma** (U13), no rehacer la cámara: `atlas/tomas/_ventanas.json` + `desde` en `efectos.py` retoma la toma donde iba. T7 tapó así un salto de ~33 u en 3 s con 2,3 s de combate real en la presa, sin re-render.
+- **Si la voz dice que algo NO se ve claro en la serie** (el cartel borroso de T2E5), no se presenta una imagen del juego como si fuera de la serie: foto del juego rotulada «EN EL JUEGO» + aviso de texto «EN LA SERIE: …».
+- **Nada de blancos rotulados sin fuente** (T11: Nellis y Camp Golf fuera; las 77 ojivas caen hacia Las Vegas sin nombre). Lo canon (23-oct-2077) sí, con su fuente en `_investigacion.md`.
+- **Sitio FUERA del mapa (Área 51): maqueta-esquema en una isla de papel** a su rumbo real desde el borde (`FUERA` en `tomas.py`, medido), con plano LATERAL desde el oeste para que el borde del mapa se lea como frontera.
+- **Sello y foto en la misma esquina se pisan:** mira cada cuadro del HUD final aunque el chequeo dé 0 ERROR (T8: la foto del episodio 4 tapaba «GUERRA CIVIL»; arreglo = mover la foto y rehacer SOLO `hud.py`, sin GPU).
+- **Dos lotes de 5-6 tomas** (flujo `disenar-tomas-3d` + un subagente que integra, prepara, renderiza por turno y aplica `efectos_cambios`) cupieron en una tarde; la crítica cambió 3 tomas antes del render, y eso ahorró re-renders.
+
+
 ## 10. ADAPTACIÓN A OTRO JUEGO: SKYRIM (PERGAMINO NÓRDICO) — demo `videos/_atlas_tamriel/` (2-dic-2026)
 Demo de 1:56 para Crónicas de Tamriel, NO subida: «La Garganta del Mundo». Voz del Profeta (8 de 10).
 

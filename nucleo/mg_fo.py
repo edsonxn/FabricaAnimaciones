@@ -27,6 +27,10 @@ Letra: Bahnschrift condensada (el juego usa una sans condensada parecida); termi
   anios(hitos, titulo, foco)            (30-nov) línea de tiempo: hitos (año, texto) a la misma distancia, «+N AÑOS» entre ellos
   antes_despues(nombre, antes, despues) (30-nov) REGISTRO de dos columnas: lo de FO3 se tacha y se escribe lo de FO4 + «ACTUALIZADO»
   holocinta(titulo, lineas, autor)      (30-nov) reproductor de holocinta: onda, progreso y transcripción línea a línea
+  escala(nombre, etiquetas, de, a, sello)  (3-dic) DATOS > REPUTACIÓN hecha regla: el cursor va de `de` a `a` en la 1.ª marca y el sello cae en la 2.ª
+  tragaperras(titulo, opciones, resultado) (3-dic) tres rodillos de un casino del Strip que paran uno por uno
+  divisas(titulo, monedas)              (3-dic) chapas / dólar RNC / denario con barra de valor que se desploma («SIN VALOR»)
+  (3-dic) antes_despues(…, alfa=.93) sobre cielo blanco; objetivo con panel .70 y aviso con sombra oscura difusa (se leían mal sobre fondo claro)
 Entrada de cada panel = ENCENDIDO DE CRT (franja que se abre en vertical con parpadeo de fósforo); salida con apagón corto.
 Probar SIEMPRE con una hoja de cuadros (`_prueba_mg.py` del video) y en `FAB_FX_FINAL=1 fab.py <v> fx hoja` antes del render.
 """
@@ -303,7 +307,7 @@ def objetivo(texto, sub=None, hecho=False, cab="MISIONES", w=820):
     h = 150 if sub else 112
 
     def fn(dt, dur, marcas):
-        im, M = _panel(w, h, alfa=.42)
+        im, M = _panel(w, h, alfa=.86)   # .42 → .70 → .86 (fo_mojave_despues 3-dic: sobre cielo claro, beige o el holograma verde de House no se leía)
         d = ImageDraw.Draw(im)
         x0 = M + 20
         _txt(d, (x0, M + 22), cab, fc, VERDE, "lm", 255 * _eo(dt / .25))
@@ -636,6 +640,15 @@ def aviso(texto, sub=None, icono=None, w=880):
         elif icono == "ok":
             d.line([(14, 40), (28, 56), (56, 20)], fill=VERDE + (int(255 * u),), width=7)
         vis = texto[:int(max(0, dt * 65))]
+        # sombra verde oscura difusa detrás (fo_mojave_despues 3-dic: sobre cielo claro el texto fino no se leía; §9.2)
+        ancho = max(_ancho(vis, f) if vis else 0, _ancho(sub, fs) if sub else 0)
+        if ancho > 0:
+            m = Image.new("L", (w, H), 0)
+            ImageDraw.Draw(m).rounded_rectangle((max(0, x - 14), 8, min(w - 1, x + ancho + 22), H - 8), 14,
+                                                fill=int(170 * u))
+            sombra = Image.new("RGBA", (w, H), FONDO + (255,))
+            sombra.putalpha(m.filter(ImageFilter.GaussianBlur(9)))
+            im.alpha_composite(sombra)
         _txt(d, (x, 40), vis, f, VERDE, "lm", 255)
         if sub:
             _txt(d, (x, 92), sub, fs, VERDE_T, "lm", 255 * _eo((dt - .4) / .3))
@@ -797,7 +810,7 @@ def anios(hitos, titulo="REGISTRO DEL YERMO", foco=None, w=1300):
 
 
 # ------------------------------------------------------------------ antes / después
-def antes_despues(nombre, antes, despues, cab_a="FALLOUT 3 · 2277", cab_d="FALLOUT 4 · 2287", w=1240):
+def antes_despues(nombre, antes, despues, cab_a="FALLOUT 3 · 2277", cab_d="FALLOUT 4 · 2287", w=1240, alfa=.74):
     """Registro ACTUALIZADO: dos columnas (antes → después). La izquierda se escribe, luego cada línea se TACHA con una
     raya de fósforo y la derecha se escribe; arriba parpadea «ACTUALIZADO». `antes`/`despues` = listas de líneas cortas
     (*x* resalta). Marca 0 = empieza a tachar; marca 1 = sale el sello."""
@@ -809,7 +822,7 @@ def antes_despues(nombre, antes, despues, cab_a="FALLOUT 3 · 2277", cab_d="FALL
     h = int(170 + filas * 52 + 40)
 
     def fn(dt, dur, marcas):
-        im, M = _panel(w, h)
+        im, M = _panel(w, h, alfa=alfa)   # `alfa` sube a ~.93 sobre cielo blanco (fo_mojave_despues 3-dic)
         d = ImageDraw.Draw(im)
         x0, x1 = M + 20, M + w - 20
         _cabecera(d, x0, M + 18, x1, "REGISTRO", fc, 255, _eo(dt / .45))
@@ -896,5 +909,170 @@ def holocinta(titulo, lineas, autor=None, w=1180):
                 _rica(d, x0 + 30, yy, ln, f2, BLANCO, VERDE, 255, "l", hasta=vis)
                 vis -= len(ln.replace("*", ""))
                 yy += lh2
+        return _crt(im, dt, dur)
+    return fn
+
+
+# ================================================================== NUEVAS (fo_mojave_despues, 3-dic-2026; R48) — New Vegas
+# ------------------------------------------------------------------ escala = REPUTACIÓN del Pip-Boy de New Vegas
+def escala(nombre, etiquetas, de, a, cab="REPUTACIÓN", sub_a=None, sub_b=None, sello=None, w=1180):
+    """La pantalla DATOS > REPUTACIÓN de New Vegas hecha regla: el nombre de la facción, una escala con `etiquetas`
+    repartidas (izq → der) y el cursor ▼ que va de la posición `de` a la `a` (0-1) en la 1.ª marca, dejando la estela;
+    debajo, `sub_a` (año/fuente del punto de partida) y `sub_b` (del de llegada). `sello` = texto que se estampa al final
+    (2.ª marca). Para «cómo estaba en 2281 → cómo está en 2296»."""
+    fc = fuente("b", 30, "Bold Condensed")
+    fn_ = ajustar(nombre.upper(), "b", 58, w - 160, peso="Bold Condensed")
+    fe = fuente("b", 26, "Bold Condensed")
+    fs = fuente("b", 30)
+    fse = fuente("b", 46, "Bold Condensed")
+    h = 360
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        _txt(d, (x0 + 14, M + 86), nombre.upper(), fn_, VERDE, "lm", 255 * _eo((dt - .1) / .3))
+        ya, xa, xb = M + 190, x0 + 60, x1 - 60
+        u = _eo((dt - .25) / .5)
+        d.line([(xa, ya), (xa + (xb - xa) * u, ya)], fill=VERDE + (255,), width=4)
+        n = len(etiquetas)
+        for k, e in enumerate(etiquetas):
+            x = xa + (xb - xa) * k / max(1, n - 1)
+            uk = _eo((dt - .35 - .07 * k) / .25)
+            if uk <= 0:
+                continue
+            d.line([(x, ya - 12), (x, ya + 12)], fill=VERDE + (int(255 * uk),), width=3)
+            _txt(d, (x, ya + 38), e.upper(), fe, VERDE_T, "mm", 255 * uk)
+        t_m = _marca_t(marcas, 0, dur * .35)
+        k = _eo((dt - t_m) / 1.1)
+        pos = de + (a - de) * k
+        xc = xa + (xb - xa) * pos
+        if dt > .5:
+            x_de = xa + (xb - xa) * de
+            if k > 0:                                   # estela del cambio
+                d.line([(x_de, ya), (xc, ya)], fill=BLANCO + (230,), width=8)
+                d.polygon([(x_de - 9, ya - 34), (x_de + 9, ya - 34), (x_de, ya - 18)], outline=APAGADO + (255,))
+            d.polygon([(xc - 15, ya - 44), (xc + 15, ya - 44), (xc, ya - 18)], fill=VERDE + (255,))
+            if sub_a and k < .05:
+                _txt(d, (xc, ya - 62), sub_a, fs, VERDE, "mm", 255)
+            if sub_a and k >= .05:
+                _txt(d, (x_de, ya - 62), sub_a, fs, APAGADO, "mm", 220)
+            if sub_b and k > .9:
+                _txt(d, (xc, ya - 62), sub_b, fs, BLANCO, "mm", 255 * _eo((k - .9) / .1))
+        t_s = _marca_t(marcas, 1, t_m + 1.4)
+        if sello and dt > t_s:
+            s = _eo((dt - t_s) / .18)
+            tw = _ancho(sello, fse) / 2 + 22
+            cx, cy = x1 - tw - 30, M + 86
+            if (dt - t_s) > .5 or int((dt - t_s) * 9) % 2 == 0:
+                d.rectangle((cx - tw, cy - 30, cx + tw, cy + 30), fill=VERDE + (int(235 * s),))
+                d.text((cx, cy + 1), sello, font=fse, fill=OSCURO + (int(255 * s),), anchor="mm")
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+# ------------------------------------------------------------------ tragaperras del casino
+def tragaperras(titulo, opciones, resultado, sello=None, w=1120):
+    """Tragaperras de un casino del Strip en fósforo: tres rodillos que giran con las `opciones` (textos cortos) y se
+    paran uno por uno (marcas 0, 1, 2) en `resultado` (lista de 3 textos; «?» vale); la palanca baja al empezar.
+    `sello` = cartel que parpadea arriba cuando para el último (p. ej. «SIN PREMIO», «LA CASA GANA»)."""
+    fc = fuente("b", 32, "Bold Condensed")
+    fr = fuente("b", 50, "Bold Condensed")
+    fse = fuente("b", 40, "Bold Condensed")
+    h = 430
+    rw = (w - 240) / 3
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 120
+        _cabecera(d, x0, M + 18, x1 + 90, titulo.upper(), fc, 255, _eo(dt / .45), engrane=False)
+        y0, y1 = M + 120, M + 330
+        yc = (y0 + y1) / 2
+        for r in range(3):
+            xr0 = x0 + 20 + r * (rw + 20)
+            xr1 = xr0 + rw
+            d.rectangle((xr0, y0, xr1, y1), outline=VERDE + (255,), width=3)
+            t_p = _marca_t(marcas, r, dur * (.35 + .17 * r))
+            if dt < t_p:                                 # girando: desfile vertical rápido de opciones
+                vel = 9.0
+                off = (dt * vel + r * .37) % 1
+                i = int(dt * vel + r * 1.7)
+                for j in (-1, 0, 1):
+                    s = opciones[(i + j) % len(opciones)]
+                    y = yc + (j - off) * 86 + 43
+                    if y0 + 10 < y < y1 - 10:
+                        f = ajustar(s.upper(), "b", 44, rw - 30, peso="Bold Condensed")
+                        _txt(d, ((xr0 + xr1) / 2, y), s.upper(), f, VERDE_T, "mm", 170)
+            else:                                        # parado con un rebote corto
+                reb = 14 * math.sin(min(1.0, (dt - t_p) / .25) * math.pi) * max(0.0, 1 - (dt - t_p) / .25)
+                s = resultado[r]
+                f = ajustar(s.upper(), "b", 54, rw - 30, peso="Bold Condensed")
+                _txt(d, ((xr0 + xr1) / 2, yc + reb), s.upper(), f, BLANCO, "mm", 255)
+            d.line([(xr0 + 6, yc - 46), (xr0 + 18, yc - 46)], fill=VERDE + (200,), width=2)
+        d.line([(x0 + 10, yc), (x0 + 30, yc)], fill=VERDE + (255,), width=4)
+        d.line([(x1 + 10, yc), (x1 - 10, yc)], fill=VERDE + (255,), width=4)
+        # palanca a la derecha: baja en .3-.7 s y vuelve
+        b = math.sin(min(1.0, max(0.0, (dt - .3) / .5)) * math.pi)
+        px = x1 + 60
+        ty = y0 + 10 + b * 150
+        d.line([(px, y1 - 20), (px, ty)], fill=VERDE + (255,), width=6)
+        d.ellipse((px - 20, ty - 20, px + 20, ty + 20), fill=VERDE + (255,))
+        t_fin = _marca_t(marcas, 2, dur * .69)
+        if sello and dt > t_fin + .2 and ((dt - t_fin) > .9 or int((dt - t_fin) * 8) % 2 == 0):
+            tw = _ancho(sello, fse) / 2 + 22
+            cx, cy = (x0 + x1) / 2 + 10, M + 376
+            d.rectangle((cx - tw, cy - 26, cx + tw, cy + 26), fill=VERDE + (235,))
+            d.text((cx, cy + 1), sello, font=fse, fill=OSCURO + (255,), anchor="mm")
+        return _crt(im, dt, dur)
+    return fn
+
+
+# ------------------------------------------------------------------ divisas del Mojave
+def divisas(titulo, monedas, w=1180):
+    """Las MONEDAS del Mojave como cajitas de trueque: cada moneda = (nombre, valor_antes, valor_despues, nota) con una barra
+    de valor; en su marca (una por moneda) la barra sube o se DESPLOMA hasta `valor_despues` (0-1) y, si llega a 0, se
+    estampa «SIN VALOR». Para chapas / dólares de la RNC / denarios y áureos de la Legión."""
+    fc = fuente("b", 30, "Bold Condensed")
+    fn_ = fuente("b", 40, "Bold Condensed")
+    fno = fuente("b", 28)
+    fse = fuente("b", 30, "Bold Condensed")
+    n = len(monedas)
+    h = int(110 + n * 108)
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, titulo.upper(), fc, 255, _eo(dt / .45), engrane=False)
+        for k, (nom, va, vb, nota) in enumerate(monedas):
+            y = M + 110 + k * 108
+            uk = _eo((dt - .25 - .12 * k) / .3)
+            if uk <= 0:
+                continue
+            a = 255 * uk
+            # moneda: círculo con el engrane del Refugio dentro
+            cx, cy = x0 + 46, y + 20
+            d.ellipse((cx - 30, cy - 30, cx + 30, cy + 30), outline=VERDE + (int(a),), width=4)
+            d.ellipse((cx - 12, cy - 12, cx + 12, cy + 12), outline=VERDE + (int(a),), width=3)
+            _txt(d, (x0 + 96, y + 4), nom.upper(), fn_, VERDE, "lm", a)
+            if nota:
+                _txt(d, (x0 + 96, y + 42), nota, fno, VERDE_T, "lm", a * .9)
+            bx0, bx1 = x0 + 500, x1 - 30
+            d.rectangle((bx0, y + 6, bx1, y + 34), outline=VERDE + (int(a * .8),), width=2)
+            t_m = _marca_t(marcas, k, dur * (.3 + .5 * k / max(1, n)))
+            q = _eo((dt - t_m) / .9)
+            v = va + (vb - va) * q
+            col = ROJO if (vb < va and q > .2) else VERDE
+            d.rectangle((bx0 + 3, y + 9, bx0 + 3 + (bx1 - bx0 - 6) * max(0.0, v), y + 31), fill=col + (int(a),))
+            if vb <= .001 and q > .95:
+                s = "SIN VALOR"
+                tw = _ancho(s, fse) / 2 + 14
+                cx2 = (bx0 + bx1) / 2
+                d.rectangle((cx2 - tw, y + 2, cx2 + tw, y + 38), fill=ROJO + (230,))
+                d.text((cx2, y + 21), s, font=fse, fill=BLANCO + (255,), anchor="mm")
+        _pie(d, x0, M + h - 10, x1, 220)
         return _crt(im, dt, dur)
     return fn

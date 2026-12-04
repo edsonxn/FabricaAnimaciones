@@ -1,0 +1,778 @@
+{
+ "sol": [
+  -60,
+  80,
+  10
+ ],
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   9.985,
+   8
+  ],
+  [
+   15.855,
+   8
+  ],
+  [
+   18.365,
+   6.5
+  ],
+  [
+   20.257,
+   6.5
+  ]
+ ],
+ "focoRango": 0.2,
+ "anclas": {
+  "cw_corte": [
+   0.4329,
+   -0.0657,
+   0.5
+  ],
+  "caida": [
+   0.3409,
+   -0.0137,
+   0.8
+  ],
+  "rumbo": [
+   0.4729,
+   -0.0671,
+   0.3
+  ]
+ },
+ "estrella": [
+  "«desentierra» → del cohete de juegos que asomaba se enciende la consola, las turbinas salen de sus silos y barren la duna, y salen de la arena los hangares de arco y la torre → principio 2",
+  "«se reúnen cuatro capítulos» → cuatro dirigibles clase Prydwen llegan cada uno por el rumbo real de su capítulo y forman una mesa redonda en el aire → principio 1",
+  "«Sin invitar a la Commonwealth» → el quinto puesto, al este, sigue gris con un dirigible fantasma en alambre y su línea al este se corta → principio 3",
+  "«guerra civil… derribado» → fuego cruzado ACERO contra ACERO, la alarma enciende los puestos y un dirigible cae de morro con estela de humo → principio 6",
+  "«allá en el este» → los tres que quedan giran la proa al este, la cámara se arrima por detrás y un rumbo ACERO corto pasa por donde se cortó la línea gris hasta el borde del cuadro → principio 8"
+ ],
+ "fondo": "#010603",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 20.257,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_mojave_despues/mapas/mojave_pip.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04"
+  },
+  {
+   "tipo": "area51_t8",
+   "u": 0.328,
+   "v": -0.062,
+   "radio": 5.0,
+   "t0": 1.06,
+   "dur": 1.6,
+   "rTurbina": 4.3,
+   "turbinas": [
+    30,
+    62,
+    150,
+    168,
+    252,
+    322
+   ],
+   "torre": [
+    330,
+    1.8
+   ],
+   "hangares": {
+    "rumbo": 200,
+    "r": 0.7,
+    "puertas": 340
+   },
+   "cohete": [
+    60,
+    2.0
+   ],
+   "puestos": [
+    {
+     "rumbo": 224,
+     "r": 4.8,
+     "t": 2.88
+    },
+    {
+     "rumbo": 284,
+     "r": 4.8,
+     "t": 5.73
+    },
+    {
+     "rumbo": 192,
+     "r": 4.8,
+     "t": 6.08
+    },
+    {
+     "rumbo": 118,
+     "r": 4.8,
+     "t": 6.33
+    },
+    {
+     "rumbo": 88,
+     "r": 4.8,
+     "t": null
+    }
+   ],
+   "vacio": 6.46,
+   "alarma": [
+    9.985,
+    15.525
+   ],
+   "colorAlarma": "#ffb347",
+   "ancla": "base",
+   "semilla": 51,
+   "estrella": true
+  },
+  {
+   "tipo": "dirigible_t8",
+   "id": "SF",
+   "de": [
+    0.2059,
+    0.0835,
+    5.4
+   ],
+   "a": [
+    0.2947,
+    -0.0275,
+    2.4
+   ],
+   "mira": [
+    0.328,
+    -0.062
+   ],
+   "t0": 0.23,
+   "dur": 2.8,
+   "curva": 1.6,
+   "largo": 2.4,
+   "alarma": [
+    9.985,
+    15.525
+   ],
+   "colorAlarma": "#ffb347",
+   "semilla": 11,
+   "ancla": "caswennan",
+   "estrella": true,
+   "proa": {
+    "t": 16.145,
+    "rumbo": 88,
+    "dur": 1.8,
+    "deriva": [
+     0.009,
+     0
+    ],
+    "sube": 0.3
+   }
+  },
+  {
+   "tipo": "dirigible_t8",
+   "id": "Y",
+   "de": [
+    0.1436,
+    -0.108,
+    5.6
+   ],
+   "a": [
+    0.2814,
+    -0.0736,
+    2.6
+   ],
+   "mira": [
+    0.328,
+    -0.062
+   ],
+   "t0": 3.28,
+   "dur": 2.6,
+   "curva": -1.6,
+   "largo": 2.4,
+   "alarma": [
+    9.985,
+    15.525
+   ],
+   "colorAlarma": "#ffb347",
+   "semilla": 12,
+   "estrella": true,
+   "proa": {
+    "t": 16.295,
+    "rumbo": 88,
+    "dur": 1.8,
+    "deriva": [
+     0.009,
+     0
+    ],
+    "sube": 0.3
+   }
+  },
+  {
+   "tipo": "dirigible_t8",
+   "id": "CO",
+   "de": [
+    0.2788,
+    0.1215,
+    5.8
+   ],
+   "a": [
+    0.318,
+    -0.015,
+    2.8
+   ],
+   "mira": [
+    0.328,
+    -0.062
+   ],
+   "t0": 3.63,
+   "dur": 2.6,
+   "curva": 1.6,
+   "largo": 2.4,
+   "alarma": [
+    9.985,
+    15.525
+   ],
+   "colorAlarma": "#ffb347",
+   "semilla": 13,
+   "estrella": true,
+   "cae": {
+    "t": 13.385,
+    "suelo": 14.855,
+    "a": [
+     0.3409,
+     -0.0137
+    ],
+    "humo": 6
+   }
+  },
+  {
+   "tipo": "dirigible_t8",
+   "id": "GC",
+   "de": [
+    0.5002,
+    0.0183,
+    5.2
+   ],
+   "a": [
+    0.3704,
+    -0.0395,
+    2.2
+   ],
+   "mira": [
+    0.328,
+    -0.062
+   ],
+   "t0": 3.98,
+   "dur": 2.5,
+   "curva": -1.6,
+   "largo": 2.4,
+   "alarma": [
+    9.985,
+    15.525
+   ],
+   "colorAlarma": "#ffb347",
+   "semilla": 14,
+   "estrella": true,
+   "proa": {
+    "t": 16.445,
+    "rumbo": 88,
+    "dur": 1.8,
+    "deriva": [
+     0.009,
+     0
+    ],
+    "sube": 0.3
+   }
+  },
+  {
+   "tipo": "dirigible_t8",
+   "id": "CW",
+   "fantasma": true,
+   "a": [
+    0.376,
+    -0.0637,
+    2.5
+   ],
+   "mira": [
+    0.328,
+    -0.062
+   ],
+   "t0": 6.41,
+   "dur": 0,
+   "largo": 2.4,
+   "ancla": "vacio",
+   "estrella": true,
+   "op": [
+    [
+     6.41,
+     0
+    ],
+    [
+     6.71,
+     0.5
+    ],
+    [
+     8.64,
+     0.5
+    ],
+    [
+     9.34,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.383,
+     -0.0639
+    ],
+    [
+     0.4329,
+     -0.0657
+    ]
+   ],
+   "t0": 8.09,
+   "dur": 0.6,
+   "color": "#9fb0a4",
+   "borde": "#0a1a10",
+   "ancho": 0.5,
+   "guion": 1.6,
+   "hueco": 0.7,
+   "punta": true,
+   "puntaColor": "rgba(200,215,205,1)",
+   "puntaColor2": "rgba(120,140,128,0)",
+   "op": [
+    [
+     8.74,
+     1
+    ],
+    [
+     9.14,
+     0.5
+    ],
+    [
+     9.485,
+     0.5
+    ],
+    [
+     9.885,
+     0
+    ]
+   ],
+   "estrella": true
+  },
+  {
+   "tipo": "fuego_t8",
+   "t0": 10.085,
+   "vuela": 0.3,
+   "color": "#bfe4ff",
+   "largo": 0.9,
+   "estrella": true,
+   "disparos": [
+    [
+     "SF",
+     "GC",
+     10.105
+    ],
+    [
+     "GC",
+     "Y",
+     10.365
+    ],
+    [
+     "CO",
+     "SF",
+     10.635
+    ],
+    [
+     "Y",
+     "CO",
+     10.885
+    ],
+    [
+     "SF",
+     "Y",
+     11.155
+    ],
+    [
+     "GC",
+     "CO",
+     11.405
+    ],
+    [
+     "Y",
+     "GC",
+     11.675
+    ],
+    [
+     "CO",
+     "GC",
+     11.985
+    ],
+    [
+     "SF",
+     "CO",
+     12.285
+    ],
+    [
+     "GC",
+     "SF",
+     12.535
+    ],
+    [
+     "Y",
+     "SF",
+     12.835
+    ],
+    [
+     "SF",
+     "CO",
+     13.065
+    ],
+    [
+     "GC",
+     "CO",
+     13.125
+    ],
+    [
+     "Y",
+     "CO",
+     13.185
+    ]
+   ]
+  },
+  {
+   "tipo": "nova",
+   "u": 0.328,
+   "v": -0.062,
+   "radio": 4.6,
+   "color": "#ffb347",
+   "t0": 9.985,
+   "t1": 12.085,
+   "cada": 1.0,
+   "intensidad": 30,
+   "dy": 0.12
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -17.2,
+    4,
+    -56.2
+   ],
+   "color": "#ffb347",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     9.975,
+     0
+    ],
+    [
+     10.045,
+     160
+    ],
+    [
+     10.885,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "nova",
+   "u": 0.318,
+   "v": -0.015,
+   "radio": 2.2,
+   "color": "#ffb347",
+   "t0": 13.385,
+   "t1": 14.435,
+   "cada": 1.2,
+   "intensidad": 60,
+   "dy": 2.8
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -18.2,
+    3.2,
+    -51.5
+   ],
+   "color": "#ffb347",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     13.375,
+     0
+    ],
+    [
+     13.445,
+     220
+    ],
+    [
+     14.285,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "nova",
+   "u": 0.3409,
+   "v": -0.0137,
+   "radio": 3.0,
+   "color": "#ffb347",
+   "t0": 14.855,
+   "t1": 15.905,
+   "cada": 1.2,
+   "intensidad": 50,
+   "dy": 0.15
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -15.91,
+    2.5,
+    -51.37
+   ],
+   "color": "#ffb347",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     14.845,
+     0
+    ],
+    [
+     14.915,
+     300
+    ],
+    [
+     15.755,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 14.855,
+   "dur": 0.35,
+   "u": 0.3409,
+   "v": -0.0137,
+   "radio": 0.012,
+   "n": 70,
+   "trozos": 18,
+   "tam": 1.2,
+   "vel": 2.4,
+   "sube": 0.8,
+   "vida": 1.8,
+   "color": "#6fa070",
+   "semilla": 81
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.06,
+   "dur": 0.9,
+   "u": 0.3256,
+   "v": -0.0554,
+   "radio": 0.018,
+   "n": 60,
+   "trozos": 10,
+   "tam": 0.9,
+   "vel": 1.3,
+   "sube": 0.7,
+   "vida": 1.6,
+   "color": "#5fae6a",
+   "semilla": 61
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.06,
+   "dur": 0.7,
+   "u": 0.3495,
+   "v": -0.0992,
+   "radio": 0.006,
+   "n": 14,
+   "trozos": 0,
+   "tam": 0.6,
+   "vel": 1.8,
+   "sube": 0.6,
+   "vida": 1.3,
+   "color": "#5fae6a",
+   "semilla": 63
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.13,
+   "dur": 0.7,
+   "u": 0.366,
+   "v": -0.0822,
+   "radio": 0.006,
+   "n": 14,
+   "trozos": 0,
+   "tam": 0.6,
+   "vel": 1.8,
+   "sube": 0.6,
+   "vida": 1.3,
+   "color": "#5fae6a",
+   "semilla": 64
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.2,
+   "dur": 0.7,
+   "u": 0.3495,
+   "v": -0.0248,
+   "radio": 0.006,
+   "n": 14,
+   "trozos": 0,
+   "tam": 0.6,
+   "vel": 1.8,
+   "sube": 0.6,
+   "vida": 1.3,
+   "color": "#5fae6a",
+   "semilla": 65
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.27,
+   "dur": 0.7,
+   "u": 0.3369,
+   "v": -0.0199,
+   "radio": 0.006,
+   "n": 14,
+   "trozos": 0,
+   "tam": 0.6,
+   "vel": 1.8,
+   "sube": 0.6,
+   "vida": 1.3,
+   "color": "#5fae6a",
+   "semilla": 66
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.34,
+   "dur": 0.7,
+   "u": 0.2871,
+   "v": -0.0487,
+   "radio": 0.006,
+   "n": 14,
+   "trozos": 0,
+   "tam": 0.6,
+   "vel": 1.8,
+   "sube": 0.6,
+   "vida": 1.3,
+   "color": "#5fae6a",
+   "semilla": 67
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.41,
+   "dur": 0.7,
+   "u": 0.3015,
+   "v": -0.0959,
+   "radio": 0.006,
+   "n": 14,
+   "trozos": 0,
+   "tam": 0.6,
+   "vel": 1.8,
+   "sube": 0.6,
+   "vida": 1.3,
+   "color": "#5fae6a",
+   "semilla": 68
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.384,
+     -0.064
+    ],
+    [
+     0.5179,
+     -0.0686
+    ]
+   ],
+   "t0": 18.315,
+   "dur": 0.7,
+   "color": "#9fd0ff",
+   "borde": "#0b1a26",
+   "ancho": 0.5,
+   "guion": 1.6,
+   "hueco": 0.7,
+   "punta": true,
+   "puntaColor": "rgba(210,235,255,1)",
+   "puntaColor2": "rgba(120,180,255,0)",
+   "estrella": true
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.308,
+   "v": 0.033,
+   "dist": 28,
+   "incl": 47,
+   "giro": -86,
+   "y": 0.8
+  },
+  {
+   "t": 3.02,
+   "u": 0.308,
+   "v": 0.028,
+   "dist": 27,
+   "incl": 47,
+   "giro": -91,
+   "y": 1.0
+  },
+  {
+   "t": 6.46,
+   "u": 0.323,
+   "v": 0.018,
+   "dist": 26,
+   "incl": 46,
+   "giro": -97,
+   "y": 1.0
+  },
+  {
+   "t": 9.985,
+   "u": 0.328,
+   "v": 0.006,
+   "dist": 24.5,
+   "incl": 47,
+   "giro": -103,
+   "y": 1.2
+  },
+  {
+   "t": 13.365,
+   "u": 0.322,
+   "v": 0.006,
+   "dist": 24,
+   "incl": 47,
+   "giro": -108,
+   "y": 1.2
+  },
+  {
+   "t": 16.245,
+   "u": 0.32,
+   "v": 0.006,
+   "dist": 23.5,
+   "incl": 47,
+   "giro": -112,
+   "y": 1.0
+  },
+  {
+   "t": 20.257,
+   "u": 0.318,
+   "v": -0.002,
+   "dist": 20,
+   "incl": 46,
+   "giro": -118,
+   "y": 1.0
+  }
+ ]
+}

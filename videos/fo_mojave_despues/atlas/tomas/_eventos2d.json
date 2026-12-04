@@ -1,0 +1,541 @@
+{
+ "_tiempos": "global",
+ "T1_mojave_cuatro": [
+  [
+   23.25,
+   "anio 2281"
+  ],
+  [
+   23.65,
+   "aviso QUINCE AÑOS DESPUÉS"
+  ],
+  [
+   24.17,
+   "anio 2296"
+  ],
+  [
+   25.41,
+   "pegatina TEMPORADA 2"
+  ],
+  [
+   27.39,
+   "marcador NEW VEGAS"
+  ],
+  [
+   29.65,
+   "aviso «NIEBLA DE GUERRA»"
+  ],
+  [
+   33.59,
+   "marcador ¡GANAMOS!"
+  ],
+  [
+   33.71,
+   "marcador ¡GANAMOS!"
+  ],
+  [
+   33.83,
+   "marcador ¡GANAMOS!"
+  ],
+  [
+   33.95,
+   "marcador ¡GANAMOS!"
+  ]
+ ],
+ "T2_shady_oeste": [
+  [
+   100.457,
+   "anio 2281"
+  ],
+  [
+   102.337,
+   "marcador SHADY SANDS"
+  ],
+  [
+   103.097,
+   "pegatina Shady Sands"
+  ],
+  [
+   104.877,
+   "contador HABITANTES · 2281"
+  ],
+  [
+   108.677,
+   "aviso FIN DEL MAPA JUGABLE"
+  ],
+  [
+   110.057,
+   "marcador MOJAVE OUTPOST"
+  ],
+  [
+   111.957,
+   "marcador CAMPAMENTO McCARRAN"
+  ],
+  [
+   114.129,
+   "anio 2296"
+  ],
+  [
+   115.599,
+   "sello SHADY SANDS"
+  ]
+ ],
+ "T3_rnc_tres": [
+  [
+   202.982,
+   "anio 2296"
+  ],
+  [
+   203.962,
+   "marcador PRIMM"
+  ],
+  [
+   205.142,
+   "marcador PUESTO DE LA RNC"
+  ],
+  [
+   208.942,
+   "pegatina CAPITANA RODRÍGUEZ"
+  ],
+  [
+   210.042,
+   "pegatina UN RANGER"
+  ],
+  [
+   211.002,
+   "pegatina BIFF"
+  ],
+  [
+   212.022,
+   "contador AÑOS EN EL MISMO PUESTO"
+  ],
+  [
+   215.404,
+   "pegatina EL NECRÓFAGO"
+  ],
+  [
+   217.444,
+   "aviso POSICIÓN VENDIDA A LA LEGIÓN"
+  ],
+  [
+   219.344,
+   "pegatina LUCY"
+  ]
+ ],
+ "T4_garras_quarry": [
+  [
+   286.875,
+   "anio 2296"
+  ],
+  [
+   287.145,
+   "contador garras mortales en el Strip"
+  ],
+  [
+   287.395,
+   "marcador EL STRIP"
+  ],
+  [
+   288.815,
+   "marcador FREESIDE"
+  ],
+  [
+   289.235,
+   "pegatina ATOMIC WRANGLER"
+  ],
+  [
+   290.715,
+   "pegatina SHOTGUN JEFF · cantinero"
+  ],
+  [
+   292.865,
+   "marcador QUARRY JUNCTION"
+  ],
+  [
+   293.315,
+   "pegatina QUARRY JUNCTION"
+  ],
+  [
+   293.815,
+   "aviso DE LA CANTERA AL STRIP"
+  ],
+  [
+   298.955,
+   "marcador GERENCIA: RNC"
+  ],
+  [
+   298.955,
+   "pegatina c2_rnc"
+  ],
+  [
+   300.975,
+   "marcador GERENCIA: LEGIÓN"
+  ],
+  [
+   300.975,
+   "pegatina c13_legion"
+  ],
+  [
+   303.435,
+   "marcador GERENCIA: ROBOTS"
+  ],
+  [
+   303.435,
+   "pegatina SECURITRONES"
+  ],
+  [
+   305.015,
+   "marcador GERENCIA: GARRAS MORTALES"
+  ],
+  [
+   305.115,
+   "pegatina GARRA MORTAL"
+  ],
+  [
+   305.955,
+   "sello BAJO NUEVA"
+  ]
+ ],
+ "T5_khan_novac": [
+  [
+   370.031,
+   "anio 2296"
+  ],
+  [
+   370.571,
+   "aviso DESCRIPCIÓN OFICIAL · TEMPORADA 2"
+  ],
+  [
+   370.831,
+   "marcador NOVAC"
+  ],
+  [
+   376.131,
+   "sello SIGUEN VIVOS"
+  ],
+  [
+   379.311,
+   "marcador LOS ÁNGELES"
+  ],
+  [
+   380.331,
+   "sello EN GUERRA"
+  ]
+ ],
+ "T6_mensajero": [
+  [
+   461.321,
+   "anio 2281"
+  ],
+  [
+   461.471,
+   "marcador CEMENTERIO DE GOODSPRINGS"
+  ],
+  [
+   462.831,
+   "marcador CASA DEL DOCTOR MITCHELL"
+  ],
+  [
+   462.981,
+   "contador OCTUBRE DE 2281"
+  ],
+  [
+   463.711,
+   "pegatina DOC MITCHELL"
+  ],
+  [
+   465.421,
+   "aviso 08:00 A. M."
+  ],
+  [
+   468.181,
+   "sello 8 DÍAS"
+  ]
+ ],
+ "T7_presa_bola": [
+  [
+   535.177,
+   "anio 2296"
+  ],
+  [
+   536.557,
+   "marcador PRESA HOOVER"
+  ],
+  [
+   539.147,
+   "pegatina CARTEL BORROSO · EPISODIO 5"
+  ],
+  [
+   540.947,
+   "pegatina LA BOLA DE NIEVE · EPISODIO 7"
+  ],
+  [
+   541.097,
+   "marcador BOLA DE NIEVE"
+  ],
+  [
+   543.487,
+   "aviso ¿QUIÉN LA CONTROLA?"
+  ],
+  [
+   547.715,
+   "marcador CAMPAMENTO McCARRAN"
+  ],
+  [
+   548.545,
+   "pegatina McCARRAN · CRÉDITOS DEL EPISODIO 4"
+  ],
+  [
+   551.695,
+   "pegatina c2_rnc"
+  ],
+  [
+   553.365,
+   "pegatina c13_legion"
+  ]
+ ],
+ "T8_hermandad_area51": [
+  [
+   600.968,
+   "anio 2296"
+  ],
+  [
+   602.288,
+   "marcador CASWENNAN"
+  ],
+  [
+   602.748,
+   "marcador ÁREA 51"
+  ],
+  [
+   602.898,
+   "pegatina ÁREA 51 · EPISODIO 2"
+  ],
+  [
+   605.528,
+   "aviso CUATRO CAPÍTULOS DEL OESTE"
+  ],
+  [
+   607.478,
+   "marcador SIN INVITAR"
+  ],
+  [
+   609.258,
+   "marcador COMMONWEALTH"
+  ],
+  [
+   611.473,
+   "sello GUERRA CIVIL"
+  ],
+  [
+   612.303,
+   "pegatina CUATRO DIRIGIBLES · EPISODIO 4"
+  ],
+  [
+   614.283,
+   "pegatina DIRIGIBLE DERRIBADO · EPISODIO 4"
+  ],
+  [
+   615.273,
+   "marcador DERRIBADO"
+  ],
+  [
+   618.393,
+   "pegatina ELDER MAXSON"
+  ],
+  [
+   619.733,
+   "marcador COMMONWEALTH"
+  ]
+ ],
+ "T9_dlc_quintus": [
+  [
+   740.862,
+   "anio 2296"
+  ],
+  [
+   741.432,
+   "aviso TEMPORADA 2 · EPISODIO 3"
+  ],
+  [
+   742.922,
+   "pegatina EL MAPA DE QUINTUS · EPISODIO 3"
+  ],
+  [
+   743.742,
+   "pegatina QUINTUS"
+  ],
+  [
+   745.292,
+   "pegatina GRAN VACÍO"
+  ],
+  [
+   746.892,
+   "marcador JACOBSTOWN"
+  ],
+  [
+   748.372,
+   "pegatina LA DIVISORIA"
+  ],
+  [
+   751.982,
+   "pegatina EL MAPA DEL FAN · Plkp1830"
+  ],
+  [
+   752.782,
+   "marcador MAPA DE UN FAN"
+  ],
+  [
+   754.292,
+   "pegatina JOSH SAWYER · DIRECTOR"
+  ],
+  [
+   756.402,
+   "marcador EN EL AIRE"
+  ]
+ ],
+ "T10_legion_marcha": [
+  [
+   988.151,
+   "anio 2296"
+  ],
+  [
+   988.901,
+   "marcador LEGIÓN DE CÉSAR"
+  ],
+  [
+   989.971,
+   "marcador GUERRA CIVIL"
+  ],
+  [
+   991.171,
+   "pegatina UN CÉSAR · EPISODIO 3"
+  ],
+  [
+   991.221,
+   "marcador CÉSAR"
+  ],
+  [
+   991.471,
+   "pegatina EL OTRO CÉSAR"
+  ],
+  [
+   991.521,
+   "marcador CÉSAR"
+  ],
+  [
+   993.451,
+   "marcador FALSO CÉSAR"
+  ],
+  [
+   993.451,
+   "marcador FALSO CÉSAR"
+  ],
+  [
+   995.673,
+   "marcador EL MURO"
+  ],
+  [
+   995.993,
+   "aviso ESQUEMA"
+  ],
+  [
+   997.453,
+   "pegatina EL ESQUELETO DE CÉSAR · EPISODIO 3"
+  ],
+  [
+   997.653,
+   "marcador EL ESQUELETO"
+  ],
+  [
+   998.173,
+   "marcador EDWARD SALLOW"
+  ],
+  [
+   999.773,
+   "marcador EDWARD SALLOW"
+  ],
+  [
+   1001.113,
+   "pegatina LA NOTA EN SU MANO · EPISODIO 3"
+  ],
+  [
+   1002.413,
+   "marcador LA NOTA"
+  ]
+ ],
+ "T11_house_77": [
+  [
+   1063.923,
+   "anio 2296"
+  ],
+  [
+   1064.423,
+   "aviso LA GRAN GUERRA"
+  ],
+  [
+   1064.883,
+   "anio 2077"
+  ],
+  [
+   1066.213,
+   "aviso 77 CABEZAS NUCLEARES"
+  ],
+  [
+   1068.863,
+   "marcador LAS VEGAS"
+  ],
+  [
+   1069.723,
+   "pegatina SR. HOUSE"
+  ],
+  [
+   1070.163,
+   "contador DESACTIVADAS POR HOUSE"
+  ],
+  [
+   1072.983,
+   "pegatina LUCKY 38"
+  ],
+  [
+   1073.073,
+   "marcador 1/9"
+  ],
+  [
+   1073.083,
+   "marcador CAÑONES LÁSER"
+  ],
+  [
+   1073.448,
+   "marcador 2/9"
+  ],
+  [
+   1073.823,
+   "marcador 3/9"
+  ],
+  [
+   1074.198,
+   "marcador 4/9"
+  ],
+  [
+   1074.573,
+   "marcador 5/9"
+  ],
+  [
+   1074.948,
+   "marcador 6/9"
+  ],
+  [
+   1075.323,
+   "marcador 7/9"
+  ],
+  [
+   1075.698,
+   "marcador 8/9"
+  ],
+  [
+   1076.073,
+   "marcador 9/9"
+  ]
+ ]
+}

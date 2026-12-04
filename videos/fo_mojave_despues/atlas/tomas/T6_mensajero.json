@@ -1,0 +1,144 @@
+{
+ "sol": [
+  40,
+  70,
+  15
+ ],
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   4.2,
+   7.5
+  ],
+  [
+   8.04,
+   8.5
+  ]
+ ],
+ "focoRango": 0.22,
+ "estrella": [
+  "«despiertas… el diecinueve… Ocho días en coma» → un monitor de latido de fósforo se levanta sobre la tumba y corre hasta la cama: 8 latidos, uno por día, el último alto en «diecinueve» (despiertas); en «Ocho» se encienden uno por uno → principio 1 (el sustantivo concreto se vuelve objeto)",
+  "«a las ocho de la mañana» → la noche del disparo se levanta: el mapa apagado del Pip-Boy se enciende en su sitio mientras el reloj marca 08:00 → principio 6 (el estado cambia en su sitio)"
+ ],
+ "anclas": {
+  "cementerio": [
+   0.3555,
+   0.5264,
+   0.45
+  ],
+  "casa": [
+   0.3342,
+   0.5668,
+   0.45
+  ],
+  "foto": [
+   0.3274,
+   0.5797,
+   0.45
+  ]
+ },
+ "fondo": "#010603",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 8.04,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_mojave_despues/mapas/mojave_pip.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04",
+   "oscuro": [
+    [
+     0.0,
+     0.45
+    ],
+    [
+     4.1,
+     0.45
+    ],
+    [
+     5.08,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "latido_t6",
+   "de": [
+    0.3555,
+    0.5264
+   ],
+   "a": [
+    0.3342,
+    0.5668
+   ],
+   "t0": 0.7,
+   "dur": 2.543,
+   "t": 5.62,
+   "paso": 0.15,
+   "cada": 1.0,
+   "latidos": 8,
+   "alto": 1.05,
+   "altoFin": 2.3,
+   "dy": 0.45,
+   "ancho": 0.055,
+   "color": "#7dff8a",
+   "encara": 0.5,
+   "resto": 0.42,
+   "sombra": 0.45,
+   "estrella": true
+  },
+  {
+   "tipo": "nova",
+   "u": 0.3342,
+   "v": 0.5668,
+   "radio": 1.7,
+   "color": "#7dff8a",
+   "t0": 3.02,
+   "t1": 4.07,
+   "cada": 1.2,
+   "intensidad": 26,
+   "dy": 0.05
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.3596,
+   "v": 0.54,
+   "dist": 9.6,
+   "incl": 58,
+   "giro": -111
+  },
+  {
+   "t": 3.04,
+   "u": 0.3572,
+   "v": 0.55,
+   "dist": 11.0,
+   "incl": 56,
+   "giro": -115
+  },
+  {
+   "t": 4.2,
+   "u": 0.3563,
+   "v": 0.5527,
+   "dist": 11.6,
+   "incl": 55,
+   "giro": -117
+  },
+  {
+   "t": 8.04,
+   "u": 0.3559,
+   "v": 0.5566,
+   "dist": 13.2,
+   "incl": 53,
+   "giro": -121
+  }
+ ]
+}

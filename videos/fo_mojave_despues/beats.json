@@ -1,0 +1,1130 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.262,
+  "tipo": "video",
+  "texto": "Buenos días, Mojave. Aquí Radio Yermo, transmitiendo desde una colina con vista al Strip. O a lo que queda de él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.262,
+  "t1": 18.662,
+  "tipo": "video",
+  "texto": "En Fallout New Vegas, tú decidías quién se quedaba con todo: la RNC, la Legión de César, el señor House, o nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.662,
+  "t1": 23.53,
+  "tipo": "video",
+  "texto": "Cuatro finales, y el juego nunca dijo cuál era el bueno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 23.53,
+  "t1": 35.655,
+  "tipo": "video",
+  "texto": "Quince años después, la serie de Prime Video volvió a New Vegas. Y sus creadores lo dijeron así: quince años más tarde, cada facción puede creer que ganó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 35.655,
+  "t1": 41.503,
+  "tipo": "video",
+  "texto": "Pero la serie sí enseña qué quedó en pie. Y no es lo que esperabas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 41.503,
+  "t1": 51.453,
+  "tipo": "video",
+  "texto": "Una capital borrada por una bomba, en un año que ni la propia serie se sabe. Un robot que pasó diez años creyendo que era una máquina de refrescos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.453,
+  "t1": 59.65,
+  "tipo": "video",
+  "texto": "Y una nota de César que alguien se comió para quedarse con el trono. Primero, las fechas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.65,
+  "t1": 70.736,
+  "tipo": "video",
+  "texto": "New Vegas pasa en dos mil doscientos ochenta y uno: le disparan al Mensajero en Goodsprings, y la Segunda Batalla de la Presa Hoover decide de quién es el Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 70.736,
+  "t1": 77.806,
+  "tipo": "video",
+  "texto": "La segunda temporada de la serie pasa en julio de dos mil doscientos noventa y seis. Quince años de hueco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.806,
+  "t1": 85.122,
+  "tipo": "video",
+  "texto": "Y en medio, ni Fallout cuatro ni Fallout setenta y seis dicen una sola palabra del Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.122,
+  "t1": 95.43,
+  "tipo": "video",
+  "texto": "Así que todo lo que sigue sale de la serie. Y conviene repasarlo: en julio, Bethesda confirmó que está rehaciendo New Vegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.43,
+  "t1": 104.827,
+  "tipo": "video",
+  "texto": "Capítulo uno. Shady Sands, la capital perdida. En New Vegas, Shady Sands es la capital de la RNC:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.827,
+  "t1": 113.829,
+  "tipo": "video",
+  "texto": "casi treinta y cinco mil habitantes. Nunca la pisas, pero de ahí sale todo lo que la RNC tiene en el Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.829,
+  "t1": 121.569,
+  "tipo": "video",
+  "texto": "En la serie ya no existe. Hank MacLean manda al centro a un caravanero con la mente controlada y una bomba nuclear.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.569,
+  "t1": 129.369,
+  "tipo": "video",
+  "texto": "Antes de que estalle, un mecánico mete a su hijo en un refrigerador. Y ese niño del refrigerador, años después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.369,
+  "t1": 137.402,
+  "tipo": "video",
+  "texto": "es Maximus. ¿Y cuándo pasó? Una pizarra del Refugio cuatro dice dos mil doscientos setenta y siete:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 137.402,
+  "t1": 145.242,
+  "tipo": "video",
+  "texto": "antes de New Vegas, cuando en el juego la ciudad sigue en pie. Todd Howard dijo que fue justo después del juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.242,
+  "t1": 154.551,
+  "tipo": "video",
+  "texto": "La web oficial de la temporada dos dice dos mil doscientos noventa y uno. Y el Necrófago dice que pasó hace más de veinte años.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.551,
+  "t1": 163.624,
+  "tipo": "video",
+  "texto": "Orion nos escribió que la Guía de supervivencia del Yermo no lo preparó para esto. Tranquilo, Orion: a los guionistas tampoco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.624,
+  "t1": 172.644,
+  "tipo": "video",
+  "texto": "Y un detalle del propio juego: en el Campamento McCarran, el jefe de científicos de la RNC ya calculaba que la república pasaría",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.644,
+  "t1": 182.93,
+  "tipo": "video",
+  "texto": "hambre hacia dos mil doscientos noventa y uno. La bomba no mató a la RNC. Solo le ahorró la espera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 182.93,
+  "t1": 190.412,
+  "tipo": "video",
+  "texto": "Capítulo dos. La RNC. En su mejor final, la RNC gana la presa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 190.412,
+  "t1": 198.602,
+  "tipo": "video",
+  "texto": "se queda con todo el Mojave y negocia anexarse el Strip. En los demás, se repliega a la frontera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 198.602,
+  "t1": 207.812,
+  "tipo": "video",
+  "texto": "Quince años después, el Campamento Golf está abandonado. Y cerca de Primm queda un puesto de la RNC con tres soldados:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.812,
+  "t1": 215.124,
+  "tipo": "video",
+  "texto": "la capitana Rodríguez, un ranger, y Biff, que lleva veinticinco años en el mismo puesto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.124,
+  "t1": 222.751,
+  "tipo": "video",
+  "texto": "Y el Necrófago vende su posición a la Legión, a cambio de Lucy. Pero la república no está muerta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.751,
+  "t1": 232.291,
+  "tipo": "video",
+  "texto": "En el último episodio, un ranger veterano dispara con un rifle antimaterial desde el techo del Silver Rush, igual que en la intro de New Vegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.291,
+  "t1": 242.61,
+  "tipo": "video",
+  "texto": "Y por la puerta este entra una columna de la RNC, con Rodríguez al frente. En los créditos, Freeside ya tiene oficina de reclutamiento,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 242.61,
+  "t1": 249.352,
+  "tipo": "video",
+  "texto": "un ayuntamiento nuevo, y un cartel que ofrece viales gratis a los reclutas necrófagos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.352,
+  "t1": 260.333,
+  "tipo": "video",
+  "texto": "La república más grande del Oeste, reclutando necrófagos con regalos. Eso no es una recuperación: es una oferta de temporada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 260.333,
+  "t1": 268.083,
+  "tipo": "video",
+  "texto": "Capítulo tres. El Strip. En New Vegas, los Securitrones del señor House vigilaban la puerta del Strip,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 268.083,
+  "t1": 275.193,
+  "tipo": "video",
+  "texto": "y adentro todo brillaba. En la serie, esos Securitrones están hechos pedazos en la entrada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.193,
+  "t1": 287.155,
+  "tipo": "video",
+  "texto": "junto a Reyes de Freeside convertidos en necrófagos salvajes. Adentro, el Strip está vacío e irradiado. Y de Gomorra sale una garra mortal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 287.155,
+  "t1": 293.745,
+  "tipo": "video",
+  "texto": "Hay cuatro. En el Atomic Wrangler, el cantinero Shotgun Jeff dice que subieron de Quarry Junction,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 293.745,
+  "t1": 301.535,
+  "tipo": "video",
+  "texto": "la cantera del sur. Para él es otro cambio de gerencia: primero la RNC, luego la Legión,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.535,
+  "t1": 309.245,
+  "tipo": "video",
+  "texto": "luego un ejército de robots. Ahora, garras mortales. Y no llegaron solas:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.245,
+  "t1": 318.723,
+  "tipo": "video",
+  "texto": "alguien las soltó sobre Las Vegas. Quién, lo vas a oír más adelante. Mauri nos escribió que todos los enemigos son muy fáciles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.723,
+  "t1": 328.44,
+  "tipo": "video",
+  "texto": "que si dominas el juego es pan comido. Mauri, date una vuelta por Quarry Junction con nivel cinco. Y luego nos cuentas qué tal el pan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.44,
+  "t1": 335.4,
+  "tipo": "video",
+  "texto": "En Las Vegas, la casa siempre gana. Ahora la casa tiene garras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.4,
+  "t1": 343.591,
+  "tipo": "video",
+  "texto": "Capítulo cuatro. Los Grandes Khan. New Vegas les daba siete finales a los Khan: irse a Idaho,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 343.591,
+  "t1": 352.095,
+  "tipo": "video",
+  "texto": "acabar en una reserva de la RNC, desaparecer bajo la Legión, o fundar un imperio con los Seguidores en Wyoming.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.095,
+  "t1": 361.563,
+  "tipo": "video",
+  "texto": "La serie no eligió ninguno. En el primer episodio, una banda de Khan ocupa Novac y cuelga al Necrófago en la alberca del motel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.563,
+  "t1": 370.261,
+  "tipo": "video",
+  "texto": "Y Lucy les dispara desde la boca de Dinky, el dinosaurio. El mismo nido de francotirador donde Boone esperaba en New Vegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.261,
+  "t1": 379.741,
+  "tipo": "video",
+  "texto": "La descripción oficial de la temporada los resume así: como las cucarachas, siempre sobreviven. Y ya tienen territorio hasta Los Ángeles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.741,
+  "t1": 387.332,
+  "tipo": "video",
+  "texto": "en guerra con la Legión. Siete finales escritos para ellos, y acabaron donde nadie los mandó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.332,
+  "t1": 395.142,
+  "tipo": "video",
+  "texto": "Muy Khan, la verdad. Capítulo cinco. Víctor, el robot vaquero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.142,
+  "t1": 405.042,
+  "tipo": "video",
+  "texto": "Víctor es el Securitrón vaquero que te vigila desde que despiertas en Goodsprings. Si ayudaste al pueblo, en el final de House se queda ahí como regalo de su jefe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 405.042,
+  "t1": 413.207,
+  "tipo": "video",
+  "texto": "Y como espía. Quince años después, aparece en el Campamento Golf abandonado. Y dice algo así:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.207,
+  "t1": 422.584,
+  "tipo": "video",
+  "texto": "me pasé los últimos diez años creyendo que era una máquina de refrescos. A sus hermanos les fue peor: en la entrada del Strip hay",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.584,
+  "t1": 432.3,
+  "tipo": "video",
+  "texto": "Securitrones destrozados por todos lados. Y en un recuerdo de antes de la guerra, Víctor saluda a Cooper Howard en el Lucky treinta y ocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 432.3,
+  "t1": 442.043,
+  "tipo": "video",
+  "texto": "Y Justin Theroux, el actor de House, cree que Víctor se diseñó a partir de Cooper Howard: un vaquero de la tele, convertido en robot.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 442.043,
+  "t1": 450.43,
+  "tipo": "video",
+  "texto": "El robot más leal del Mojave, confundido con una expendedora. Y ni así le dieron cambio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 450.43,
+  "t1": 458.081,
+  "tipo": "video",
+  "texto": "Capítulo seis. Goodsprings y Primm. Justo ahí, en ese cementerio, empezó todo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 458.081,
+  "t1": 466.821,
+  "tipo": "video",
+  "texto": "cuando Benny le dispara al Mensajero el once de octubre, y despiertas en la casa del doctor Mitchell el diecinueve, a las ocho de la mañana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 466.821,
+  "t1": 473.651,
+  "tipo": "video",
+  "texto": "Ocho días en coma. En la serie, Goodsprings no sale ni una vez. Primm sí,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 473.651,
+  "t1": 481.897,
+  "tipo": "video",
+  "texto": "en los créditos del primer episodio: el Bison Steve, el Mojave Express, y un Protectrón con sombrero vaquero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.897,
+  "t1": 492.405,
+  "tipo": "video",
+  "texto": "Un guiño a Primm Slim, el robot sheriff tan lento que en un final se le escapan los ladrones. Pero el Goodsprings de verdad existe, en Nevada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.405,
+  "t1": 502.065,
+  "tipo": "video",
+  "texto": "Desde dos mil veintidós, ahí se hace una fiesta de fans de Fallout. Y en noviembre del año pasado se aparecieron sin avisar Walton Goggins y Aaron Moten:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 502.065,
+  "t1": 510.306,
+  "tipo": "video",
+  "texto": "el Necrófago y Maximus, en el pueblo del juego. En el juego, todo el mundo quería salir de Goodsprings cuanto antes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 510.306,
+  "t1": 518.949,
+  "tipo": "video",
+  "texto": "En la vida real, hasta el Necrófago fue de visita. Capítulo siete. La Presa Hoover.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 518.949,
+  "t1": 524.669,
+  "tipo": "video",
+  "texto": "Toda la guerra de New Vegas era por esto: luz y agua para el Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.669,
+  "t1": 535.407,
+  "tipo": "video",
+  "texto": "La Segunda Batalla tiene cuatro desenlaces: gana la RNC, gana la Legión, gana House, o te la quedas tú con tus robots.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 535.407,
+  "t1": 542.167,
+  "tipo": "video",
+  "texto": "¿Y en la serie? Nada. La presa solo aparece en un cartel borroso y dentro de una bola de nieve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.167,
+  "t1": 551.125,
+  "tipo": "video",
+  "texto": "Nadie dice quién la controla en dos mil doscientos noventa y seis. Lo más cerca es el Campamento McCarran, en los créditos del cuarto episodio:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 551.125,
+  "t1": 559.387,
+  "tipo": "video",
+  "texto": "la RNC contra la Legión, con esqueletos en el suelo. Y dos detalles del juego que casi nadie vio:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 559.387,
+  "t1": 568.673,
+  "tipo": "video",
+  "texto": "de las seis turbinas solo funcionan cuatro, y en la batalla final los legionarios llevan máscara para que el juego ahorrara memoria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 568.673,
+  "t1": 579.474,
+  "tipo": "video",
+  "texto": "Toda una guerra por la presa, y quince años después cabe en una bola de nieve. Capítulo ocho. La Hermandad del Acero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 579.474,
+  "t1": 588.004,
+  "tipo": "video",
+  "texto": "En New Vegas, el capítulo del Mojave vive escondido en el búnker de Hidden Valley, después de perder Helios One contra la RNC.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 588.004,
+  "t1": 595.773,
+  "tipo": "video",
+  "texto": "Y en sus finales acaba enterrado bajo los escombros, expulsado, o en tregua con la RNC.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 595.773,
+  "t1": 603.838,
+  "tipo": "video",
+  "texto": "En la serie, el capítulo del Mojave no aparece. Ni un paladín. La Hermandad desentierra el Área cincuenta y uno,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.838,
+  "t1": 610.423,
+  "tipo": "video",
+  "texto": "y ahí se reúnen cuatro capítulos del oeste. Sin invitar a la Commonwealth.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.423,
+  "t1": 621.019,
+  "tipo": "video",
+  "texto": "Hasta que estalla una guerra civil dentro de la Hermandad, con un dirigible derribado. Todo por ganarse el reconocimiento del Elder Maxson, allá en el este.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 621.019,
+  "t1": 628.279,
+  "tipo": "video",
+  "texto": "Un oyente nos escribió que esta radio tenía contenido para rato si metía a los otros Fallout. Tenía razón:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 628.279,
+  "t1": 636.982,
+  "tipo": "video",
+  "texto": "hace poco contamos cómo un niño de Fallout tres llegó a Elder. Ahora el oeste entero se mata por caerle bien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.982,
+  "t1": 649.293,
+  "tipo": "video",
+  "texto": "¿Y por qué el Área cincuenta y uno no estaba en New Vegas? Josh Sawyer, el director del juego, dijo que el camino no tenía nada interesante, y que los aliens ya estaban en Mothership Zeta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 649.293,
+  "t1": 655.43,
+  "tipo": "video",
+  "texto": "La Hermandad del Mojave se escondió tan bien, que ni la serie la encontró.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.43,
+  "t1": 664.339,
+  "tipo": "video",
+  "texto": "Capítulo nueve. Los desaparecidos. Hay facciones que la serie ni menciona. Los Boomers: en su mejor final,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 664.339,
+  "t1": 672.877,
+  "tipo": "video",
+  "texto": "se les ve volar de vez en cuando sobre el desierto. Los Seguidores del Apocalipsis, que criaron a un niño llamado Edward Sallow:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 672.877,
+  "t1": 680.647,
+  "tipo": "video",
+  "texto": "el futuro César. En un final, el nuevo César los extermina por contar de dónde salió el viejo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.647,
+  "t1": 690.025,
+  "tipo": "video",
+  "texto": "Y la serie, ya lo verás, tiene César nuevo. Servibot, el robot que le dice que sí a todo, tampoco sale.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 690.025,
+  "t1": 697.445,
+  "tipo": "video",
+  "texto": "Lo contrario de Cristian, que nos escribió: otro canal bodrio con IA. Gracias por el otro, Cristian:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.445,
+  "t1": 706.134,
+  "tipo": "video",
+  "texto": "quiere decir que ya viste varios, y aquí sigues escuchando. Y el gran desaparecido: el Mensajero. Tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 706.134,
+  "t1": 716.986,
+  "tipo": "video",
+  "texto": "Quince diapositivas finales con medallas, oro y lujos. Y en la serie no aparece ni tu nombre. Lo más parecido sale al final de este programa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 716.986,
+  "t1": 724.186,
+  "tipo": "video",
+  "texto": "El juego terminaba diciendo que el camino del Mensajero había llegado a su fin, por ahora. Quince años después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 724.186,
+  "t1": 731.756,
+  "tipo": "video",
+  "texto": "sigue en el por ahora. Capítulo diez. Los DLC.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 731.756,
+  "t1": 741.142,
+  "tipo": "video",
+  "texto": "Joshua Graham, el Hombre Quemado. Ulysses y la Divisoria. El Gran Vacío. La Sierra Madre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 741.142,
+  "t1": 750.232,
+  "tipo": "video",
+  "texto": "En el tercer episodio, el mapa de un tal Quintus marca el Gran Vacío al oeste de Jacobstown, y la Divisoria más al noroeste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.232,
+  "t1": 758.603,
+  "tipo": "video",
+  "texto": "Pero ese mapa parece copiado del de un fan, y el director del juego dejó esos lugares en el aire a propósito.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.603,
+  "t1": 768.963,
+  "tipo": "video",
+  "texto": "Joseph nos felicitó por la investigación minuciosa, y se suscribió. Pues aquí va lo minucioso: un mapa de fondo, unos segundos en pantalla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 768.963,
+  "t1": 777.276,
+  "tipo": "video",
+  "texto": "No lo damos por canon hasta que la serie lo confirme. De Joshua Graham solo hay fotos filtradas del rodaje de la tercera temporada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 777.276,
+  "t1": 782.873,
+  "tipo": "video",
+  "texto": "con un grafiti que lo menciona. Si sale o no, está por verse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 782.873,
+  "t1": 792.93,
+  "tipo": "video",
+  "texto": "Lo quemaron vivo, lo tiraron al Gran Cañón, sobrevivió. Y lo más cerca que ha estado de la serie es una pared pintada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.93,
+  "t1": 800.882,
+  "tipo": "video",
+  "texto": "Capítulo once. Los refugios de Las Vegas. En New Vegas, el Refugio veintiuno es un hotel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 800.882,
+  "t1": 809.715,
+  "tipo": "video",
+  "texto": "Sarah Weintraub te avisa que no siempre lo fue: House lo selló y lo convirtió en negocio. La serie le dio la vuelta:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 809.715,
+  "t1": 819.131,
+  "tipo": "video",
+  "texto": "el letrero de Refugio veintiuno Hotel ya aparece antes de la guerra. Y debajo de la ciudad, a media milla de profundidad,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 819.131,
+  "t1": 828.087,
+  "tipo": "video",
+  "texto": "hay algo que el juego nunca enseñó: una bóveda de gestión de Vault-Tec, con trampas y chips de control mental.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 828.087,
+  "t1": 837.507,
+  "tipo": "video",
+  "texto": "Ahí trabaja Hank MacLean, ahí le lavan el cerebro a Biff, y ahí aparecen las cápsulas vacías de Barb y Janey Howard, con una postal:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 837.507,
+  "t1": 846.784,
+  "tipo": "video",
+  "texto": "Colorado fue buena idea. Guanaguaro se fijó en otro refugio: el veintidós, el de las plantas mutantes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 846.784,
+  "t1": 853.244,
+  "tipo": "video",
+  "texto": "En la serie no hay ni rastro de ellas, y cree que el Mensajero quizá nunca pasó por ahí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 853.244,
+  "t1": 862.557,
+  "tipo": "video",
+  "texto": "Si no fue, hizo bien: en ese refugio, las plantas te atacan. En Las Vegas, hasta los refugios tienen sótano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 862.557,
+  "t1": 871.881,
+  "tipo": "video",
+  "texto": "Y en el sótano, siempre hay alguien de Vault-Tec. Interrumpimos la transmisión para un parte de audiencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 871.881,
+  "t1": 880.491,
+  "tipo": "video",
+  "texto": "De cada cien personas que escuchan Radio Yermo, ni tres están suscritas. Si ya llevas aquí más rato que Víctor en el Campamento Golf,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 880.491,
+  "t1": 888.705,
+  "tipo": "video",
+  "texto": "aprieta el botón. A él nadie le apretó nada. Capítulo doce. El Enclave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 888.705,
+  "t1": 897.645,
+  "tipo": "video",
+  "texto": "En New Vegas, los Remanentes del Enclave son unos veteranos escondidos en un búnker, que salen una última vez para la batalla de la presa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 897.645,
+  "t1": 904.127,
+  "tipo": "video",
+  "texto": "Y después, desaparecen. En la serie, el Enclave es el que paga todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 904.127,
+  "t1": 914.533,
+  "tipo": "video",
+  "texto": "La bóveda de Las Vegas se construyó para ellos, y Hank responde a un complejo del Enclave en las Montañas Rocosas. ¿Y las garras mortales del Strip?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 914.533,
+  "t1": 921.445,
+  "tipo": "video",
+  "texto": "House revela quién las soltó sobre Las Vegas: los inversores. El Enclave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 921.445,
+  "t1": 930.345,
+  "tipo": "video",
+  "texto": "Pero alguien se les va a plantar. En el sexto episodio, en una iglesia de adobe con las letras de la RNC tachadas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.345,
+  "t1": 939.785,
+  "tipo": "video",
+  "texto": "un supermutante encapuchado anuncia que se acerca la guerra contra el Enclave. Y la voz de ese supermutante es la de Ron Perlman.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 939.785,
+  "t1": 949.587,
+  "tipo": "video",
+  "texto": "El narrador de casi toda la saga. El que en New Vegas te dice que la guerra nunca cambia, y el que narra tus diapositivas del final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 949.587,
+  "t1": 954.587,
+  "tipo": "video",
+  "texto": "(Ron Perlman, final de New Vegas: «War. War never changes.»)",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-111",
+  "t0": 954.587,
+  "t1": 961.627,
+  "tipo": "video",
+  "texto": "El hombre que contó tu final ahora es un supermutante que declara guerras. La guerra nunca cambia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 961.627,
+  "t1": 969.328,
+  "tipo": "video",
+  "texto": "El narrador, sí. Capítulo trece. La Legión de César.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 969.328,
+  "t1": 979.149,
+  "tipo": "video",
+  "texto": "En New Vegas, si César sobrevive, entra al Strip como en un triunfo romano. Si muere, el Legado se corona como el nuevo César.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 979.149,
+  "t1": 988.331,
+  "tipo": "video",
+  "texto": "Y el juego te dice quién es el sucesor: Lanius. En la serie, César está muerto, y no se sabe de qué.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 988.331,
+  "t1": 995.253,
+  "tipo": "video",
+  "texto": "La Legión está en guerra civil: dos Césares, y cada uno llama falso al otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 995.253,
+  "t1": 1004.915,
+  "tipo": "video",
+  "texto": "Entre los dos campamentos está el esqueleto de Edward Sallow, con su armadura. Y en la mano, una nota con el nombre de su sucesor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 1004.915,
+  "t1": 1014.515,
+  "tipo": "video",
+  "texto": "En el último episodio, el Legado que interpreta Macaulay Culkin la lee, y dice algo así: yo soy César, yo soy la Legión,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1014.515,
+  "t1": 1023.433,
+  "tipo": "video",
+  "texto": "termina conmigo. O sea, que no nombró a nadie. Así que el Legado se come la nota, apuñala al legionario que la vio,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1023.433,
+  "t1": 1029.755,
+  "tipo": "video",
+  "texto": "toma el laurel dorado y se proclama César. Y marcha sobre New Vegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1029.755,
+  "t1": 1039.335,
+  "tipo": "video",
+  "texto": "Hertt nos dijo que encontró oro, y que no le importa si es IA. El Legado también se encontró oro: el laurel dorado de César.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1039.335,
+  "t1": 1047.375,
+  "tipo": "video",
+  "texto": "Solo que Hertt no tuvo que apuñalar a nadie para quedárselo. ¿Y Lanius? En la serie, ni una palabra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1047.375,
+  "t1": 1060.43,
+  "tipo": "video",
+  "texto": "Solo un cartel en fotos filtradas del rodaje de la tercera temporada. Un imperio que prometía durar mil años, y no aguantó quince sin comerse sus propios papeles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1060.43,
+  "t1": 1065.643,
+  "tipo": "video",
+  "texto": "Capítulo catorce. El señor House. El día de la Gran Guerra,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1065.643,
+  "t1": 1077.517,
+  "tipo": "video",
+  "texto": "setenta y siete cabezas nucleares venían hacia Las Vegas. House desactivó cincuenta y nueve, y los cañones láser del Lucky treinta y ocho derribaron otras nueve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1077.517,
+  "t1": 1083.247,
+  "tipo": "video",
+  "texto": "En su final del juego, House gobierna New Vegas con calles ordenadas y frías.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1083.247,
+  "t1": 1090.868,
+  "tipo": "video",
+  "texto": "En los otros tres, muere o se queda encerrado. En la serie, el Necrófago entra al Lucky treinta y ocho,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1090.868,
+  "t1": 1099.727,
+  "tipo": "video",
+  "texto": "conecta un diodo, y aparece House en la pantalla, como inteligencia artificial. Y House cuenta cómo murió su cuerpo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1099.727,
+  "t1": 1107.637,
+  "tipo": "video",
+  "texto": "envenenado, baleado y apaleado con una palanca, por unos viajeros errantes que tenían algo que demostrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1107.637,
+  "t1": 1119.702,
+  "tipo": "video",
+  "texto": "Justo las formas de matarlo que te daba New Vegas. El House de carne murió. Lo que volvió es una copia, alimentada con la fusión fría que compró antes de la guerra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1119.702,
+  "t1": 1125.962,
+  "tipo": "video",
+  "texto": "Jorge nos pidió ponerle al locutor una cara animada con el traje del ciento uno, o lo haría él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1125.962,
+  "t1": 1135.869,
+  "tipo": "video",
+  "texto": "Jorge, mira cómo le fue a House por poner su cara en un monitor. Esto es una radio. Y si quieres tu propia emisora, en el Yermo sobran frecuencias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1135.869,
+  "t1": 1145.109,
+  "tipo": "video",
+  "texto": "Al final de la temporada, House parpadea en un monitor con la señal perdida, y el Necrófago se lo lleva dentro de un Pip-Boy, rumbo a Colorado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1145.109,
+  "t1": 1152.146,
+  "tipo": "video",
+  "texto": "Mientras, la Legión entra a New Vegas. La tercera temporada todavía no tiene fecha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1152.146,
+  "t1": 1160.374,
+  "tipo": "video",
+  "texto": "El hombre que salvó Las Vegas de setenta y siete bombas, ahora cabe en el bolsillo de un necrófago.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1160.374,
+  "t1": 1169.674,
+  "tipo": "video",
+  "texto": "Así que esa es la respuesta. Quince años después, la RNC recluta necrófagos, la Legión se come sus papeles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1169.674,
+  "t1": 1178.511,
+  "tipo": "video",
+  "texto": "House vive en un Pip-Boy y el Strip es de las garras mortales. Todas creen que ganaron. Ninguna ganó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1178.511,
+  "t1": 1188.571,
+  "tipo": "video",
+  "texto": "Ahora dime en los comentarios: ¿con qué final terminaste tú New Vegas? Todos los comentarios se leen, y los mejores salen en la próxima transmisión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1188.571,
+  "t1": 1193.891,
+  "tipo": "video",
+  "texto": "Y si lo tuyo es Skyrim, en Crónicas de Tamriel le pasamos la misma lupa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1193.891,
+  "t1": 1203.268,
+  "tipo": "video",
+  "texto": "Allá el mundo también se acaba, pero con dragones. Esto fue Radio Yermo. Suscríbete, no le apuestes al Lucky treinta y ocho,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1203.268,
+  "t1": 1212.5,
+  "tipo": "video",
+  "texto": "y recuerda: en el Mojave, la casa siempre gana. Aunque la casa sea un Pip-Boy.",
+  "clip_s": 8
+ }
+]

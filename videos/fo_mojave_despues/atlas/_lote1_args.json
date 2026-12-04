@@ -1,0 +1,38 @@
+{
+ "scriptPath": "C:/FabricaAnimaciones/.claude/workflows/disenar-tomas-3d.js",
+ "args": {
+  "video": "fo_mojave_despues",
+  "voz": "videos/fo_mojave_despues/atlas/_voz_tomas.txt (las ventanas de cada toma van en su idea: respétalas, fuera de ellas hay animaciones y clips)",
+  "previos": [
+   "videos/_atlas_yermo",
+   "videos/_kit_atlas3d"
+  ],
+  "revisor": false,
+  "tomas": [
+   {
+    "id": "T1_mojave_cuatro",
+    "idea": "VENTANA F(intro_2) → E(intro_2) (23,65-35,26 s). 4 bandos se reparten el Mojave (RNC ámbar, Legión roja, House cian, «nadie»/Sí Señor verde) sobre el mapa ORIGINAL de New Vegas teñido de fósforo; «quince años más tarde, cada facción puede creer que ganó» → ★ los 4 se estampan «GANAMOS» a la vez. Fallout: sin wow.export, figuras = pegatinas 2D del contrato del HUD (atlas/tomas.py), nombres = marcadores (el mapa no trae letras). Pegatinas disponibles en videos/fo_mojave_despues/pegatinas/ (_caras.json para caras)."
+   },
+   {
+    "id": "T2_shady_oeste",
+    "idea": "VENTANA F(c1_1) → W(c1_2,'existe')+1.2. Shady Sands, capital de la RNC, está FUERA del mapa al oeste (casi 35 000 habitantes; contador del HUD): una línea de suministro sale de ahí y entra al Mojave por el Mojave Outpost («de ahí sale todo lo que la RNC tiene en el Mojave»); en «En la serie ya no existe», nova NARANJA en Shady Sands y la línea se corta. Lo demás de c1_2 (Hank, la bomba, el refrigerador, Maximus) son clips de la serie: NO lo dibujes."
+   },
+   {
+    "id": "T3_rnc_tres",
+    "idea": "VENTANA W(c2_2,'cerca')-0,2 → E(c2_3). Lo que le queda a la RNC: un puesto cerca de Primm (medido en lugares.json) con 3 soldados = 3 marcadores/pegatinas (c2_rodriguez capitana Rodríguez, c2_ranger, c2_biff «25 años en el mismo puesto»); c2_3: el Necrófago (c1_necrofago) vende su posición a la Legión (flecha ROJA desde el puesto hacia el este/la Legión) a cambio de Lucy (c2_lucy). No repitas la forma de ninguna toma de _atlas_yermo."
+   },
+   {
+    "id": "T4_garras_quarry",
+    "idea": "VENTANA toda c3_3. Cuatro garras mortales (c3_garra, oscura: úsala chica o como silueta) suben de Quarry Junction (la cantera del sur, lugares.json) hasta el Strip: huellas/ruta; Atomic Wrangler y el cantinero Shotgun Jeff (c3_jeff, c3_wrangler); ★ «cambio de gerencia»: la losa del Strip cambia de tinte 4 veces al ritmo de «la RNC, luego la Legión, luego un ejército de robots. Ahora, garras mortales» (ámbar → rojo → cian → ácido)."
+   },
+   {
+    "id": "T5_khan_novac",
+    "idea": "VENTANA toda c4_4 (370,4-381,9 s, ~11 s). Los Grandes Khan (color ÓXIDO): «como las cucarachas, siempre sobreviven» y «ya tienen territorio hasta Los Ángeles (fuera del mapa, al oeste), en guerra con la Legión». Novac y Red Rock Canyon medidos en lugares.json; territorio que se extiende al oeste fuera del mapa; frente con la Legión (rojo). c4_papakhan / c4_khans como pegatinas si sirven."
+   },
+   {
+    "id": "T6_mensajero",
+    "idea": "VENTANA W(c6_1,'despiertas')-0,3 → E(c6_1) (~8 s; antes va el clip de Benny disparando). Del cementerio de Goodsprings (la tumba) a la casa del doctor Mitchell (c6_mitchell) en Goodsprings: del 11 al 19 de octubre, «a las ocho de la mañana», «ocho días en coma» → contador/fecha en el HUD. Toma corta, de cerca, sobre el mapa original de Goodsprings."
+   }
+  ]
+ }
+}

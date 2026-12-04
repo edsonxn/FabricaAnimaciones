@@ -1,0 +1,627 @@
+{
+ "sol": [
+  -45,
+  65,
+  25
+ ],
+ "anclas": {
+  "rnc_pie": [
+   0.7973,
+   0.4899,
+   0.3
+  ],
+  "house_pie": [
+   0.494,
+   0.264,
+   0.3
+  ]
+ },
+ "desenfoque": [
+  [
+   0.0,
+   6
+  ],
+  [
+   3.16,
+   7
+  ],
+  [
+   4.34,
+   9
+  ],
+  [
+   6.94,
+   9
+  ],
+  [
+   9.04,
+   6
+  ],
+  [
+   12.408,
+   6
+  ]
+ ],
+ "estrella": "«cada facción» → la niebla de guerra de Nolan tapa el Mojave y se abren 4 claros, cada uno con el estandarte REAL de su bando en su sitio (oso de la RNC, toro de la Legión, cara de House, bandera en blanco de nadie) → principios 1 y 3",
+ "fondo": "#010603",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 12.408,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_mojave_despues/mapas/mojave_pip.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04"
+  },
+  {
+   "tipo": "losa",
+   "poligono": [
+    [
+     0.416,
+     0.1874
+    ],
+    [
+     0.4829,
+     0.1846
+    ],
+    [
+     0.5314,
+     0.1886
+    ],
+    [
+     0.5486,
+     0.1943
+    ],
+    [
+     0.6143,
+     0.1931
+    ],
+    [
+     0.6183,
+     0.2314
+    ],
+    [
+     0.6114,
+     0.2686
+    ],
+    [
+     0.5989,
+     0.2771
+    ],
+    [
+     0.5989,
+     0.32
+    ],
+    [
+     0.584,
+     0.3486
+    ],
+    [
+     0.5783,
+     0.4
+    ],
+    [
+     0.5314,
+     0.4143
+    ],
+    [
+     0.4743,
+     0.4171
+    ],
+    [
+     0.4343,
+     0.4
+    ],
+    [
+     0.4171,
+     0.3486
+    ],
+    [
+     0.4274,
+     0.3086
+    ],
+    [
+     0.4143,
+     0.2514
+    ]
+   ],
+   "tinteK": 0.03,
+   "grosor": 0.45,
+   "elev": [
+    [
+     3.21,
+     0
+    ],
+    [
+     4.01,
+     0.8
+    ],
+    [
+     6.05,
+     0.8
+    ],
+    [
+     6.75,
+     0
+    ]
+   ],
+   "sale": [
+    [
+     3.11,
+     0
+    ],
+    [
+     3.56,
+     1
+    ],
+    [
+     6.55,
+     1
+    ],
+    [
+     7.15,
+     0
+    ]
+   ],
+   "op": [
+    [
+     3.11,
+     0
+    ],
+    [
+     3.21,
+     1
+    ],
+    [
+     7.05,
+     1
+    ],
+    [
+     7.25,
+     0
+    ]
+   ],
+   "brillo": "#7dff8a",
+   "brilloAncho": 1.1,
+   "canto": "#04200c",
+   "ancla": "nv"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 3.21,
+   "dur": 0.8,
+   "poligono": [
+    [
+     0.416,
+     0.1874
+    ],
+    [
+     0.4829,
+     0.1846
+    ],
+    [
+     0.5314,
+     0.1886
+    ],
+    [
+     0.5486,
+     0.1943
+    ],
+    [
+     0.6143,
+     0.1931
+    ],
+    [
+     0.6183,
+     0.2314
+    ],
+    [
+     0.6114,
+     0.2686
+    ],
+    [
+     0.5989,
+     0.2771
+    ],
+    [
+     0.5989,
+     0.32
+    ],
+    [
+     0.584,
+     0.3486
+    ],
+    [
+     0.5783,
+     0.4
+    ],
+    [
+     0.5314,
+     0.4143
+    ],
+    [
+     0.4743,
+     0.4171
+    ],
+    [
+     0.4343,
+     0.4
+    ],
+    [
+     0.4171,
+     0.3486
+    ],
+    [
+     0.4274,
+     0.3086
+    ],
+    [
+     0.4143,
+     0.2514
+    ]
+   ],
+   "n": 34,
+   "trozos": 0,
+   "tam": 0.7,
+   "vel": 0.6,
+   "sube": 0.5,
+   "color": "#4f9a5c",
+   "semilla": 88
+  },
+  {
+   "tipo": "niebla_guerra_t1",
+   "estrella": true,
+   "t0": 5.7,
+   "entra": 1.7,
+   "centro": [
+    0.515,
+    0.3
+   ],
+   "radio0": 30,
+   "t1": 9.24,
+   "abre": 0.7,
+   "escalon": 0,
+   "aviso": 1.8,
+   "escalonAviso": 0.38,
+   "ojos": [
+    {
+     "u": 0.494,
+     "v": 0.264,
+     "r": 4.2,
+     "color": "#58d6ff"
+    },
+    {
+     "u": 0.7973,
+     "v": 0.4899,
+     "r": 3.4,
+     "color": "#ffc04a"
+    },
+    {
+     "u": 0.8457,
+     "v": 0.4338,
+     "r": 3.4,
+     "color": "#c0302a"
+    },
+    {
+     "u": 0.3342,
+     "v": 0.5668,
+     "r": 4.2,
+     "color": "#7dff8a"
+    }
+   ],
+   "color": "#020a05",
+   "color2": "#1f4a2c",
+   "densidad": 0.45,
+   "alto": 0.35,
+   "escala": 0.06,
+   "deriva": [
+    0.35,
+    0.12
+   ],
+   "filo": 0.6,
+   "semilla": 7,
+   "op": [
+    [
+     11.6,
+     1
+    ],
+    [
+     12.308,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "estandarte",
+   "estrella": true,
+   "u": 0.494,
+   "v": 0.264,
+   "giro": -3,
+   "alto": 8,
+   "t0": 9.24,
+   "dur": 1.0,
+   "ancla": "house",
+   "textura": "/videos/fo_mojave_despues/pegatinas/c14_house.png",
+   "ancho": 4.4,
+   "largo": 2.75,
+   "colorRollo": "#0f3a22"
+  },
+  {
+   "tipo": "estandarte",
+   "estrella": true,
+   "u": 0.7973,
+   "v": 0.4899,
+   "giro": -3,
+   "alto": 8,
+   "t0": 9.24,
+   "dur": 1.0,
+   "ancla": "rnc",
+   "textura": "/videos/fo_mojave_despues/pegatinas/c2_rnc.png",
+   "ancho": 4.4,
+   "largo": 2.6,
+   "colorRollo": "#efe9d8"
+  },
+  {
+   "tipo": "estandarte",
+   "estrella": true,
+   "u": 0.8457,
+   "v": 0.4338,
+   "giro": -3,
+   "alto": 8,
+   "t0": 9.24,
+   "dur": 1.0,
+   "ancla": "legion",
+   "textura": "/videos/fo_mojave_despues/pegatinas/c13_legion.png",
+   "ancho": 3.4,
+   "largo": 3.6,
+   "colorRollo": "#8e1b14"
+  },
+  {
+   "tipo": "estandarte",
+   "estrella": true,
+   "u": 0.3342,
+   "v": 0.5668,
+   "giro": -3,
+   "alto": 8,
+   "t0": 9.24,
+   "dur": 1.0,
+   "ancla": "nadie",
+   "color": "#d6f5da",
+   "orla": "#2f9a45",
+   "emblema": "ninguno",
+   "ancho": 2.6,
+   "largo": 4.2,
+   "colorRollo": "#0b3a1a"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 9.24,
+   "dur": 0.8,
+   "u": 0.494,
+   "v": 0.264,
+   "radio": 0.025,
+   "n": 22,
+   "trozos": 0,
+   "tam": 0.9,
+   "vel": 0.8,
+   "sube": 0.6,
+   "color": "#4f9a5c",
+   "semilla": 31
+  },
+  {
+   "tipo": "polvo",
+   "t0": 9.24,
+   "dur": 0.8,
+   "u": 0.7973,
+   "v": 0.4899,
+   "radio": 0.025,
+   "n": 22,
+   "trozos": 0,
+   "tam": 0.9,
+   "vel": 0.8,
+   "sube": 0.6,
+   "color": "#4f9a5c",
+   "semilla": 32
+  },
+  {
+   "tipo": "polvo",
+   "t0": 9.24,
+   "dur": 0.8,
+   "u": 0.8457,
+   "v": 0.4338,
+   "radio": 0.025,
+   "n": 22,
+   "trozos": 0,
+   "tam": 0.9,
+   "vel": 0.8,
+   "sube": 0.6,
+   "color": "#4f9a5c",
+   "semilla": 33
+  },
+  {
+   "tipo": "polvo",
+   "t0": 9.24,
+   "dur": 0.8,
+   "u": 0.3342,
+   "v": 0.5668,
+   "radio": 0.025,
+   "n": 22,
+   "trozos": 0,
+   "tam": 0.9,
+   "vel": 0.8,
+   "sube": 0.6,
+   "color": "#4f9a5c",
+   "semilla": 34
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -0.6,
+    5,
+    -23.6
+   ],
+   "color": "#58d6ff",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     11.29,
+     0
+    ],
+    [
+     11.36,
+     90
+    ],
+    [
+     12.2,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    29.73,
+    5,
+    -1.01
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     11.35,
+     0
+    ],
+    [
+     11.42,
+     90
+    ],
+    [
+     12.26,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    34.57,
+    5,
+    -6.62
+   ],
+   "color": "#c0302a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     11.41,
+     0
+    ],
+    [
+     11.48,
+     90
+    ],
+    [
+     12.32,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -16.58,
+    5,
+    6.68
+   ],
+   "color": "#7dff8a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     11.47,
+     0
+    ],
+    [
+     11.54,
+     90
+    ],
+    [
+     12.38,
+     0
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.57,
+   "v": 0.43,
+   "dist": 80,
+   "incl": 58,
+   "giro": -8
+  },
+  {
+   "t": 1.32,
+   "u": 0.56,
+   "v": 0.41,
+   "dist": 76,
+   "incl": 57,
+   "giro": -6
+  },
+  {
+   "t": 3.16,
+   "u": 0.54,
+   "v": 0.35,
+   "dist": 50,
+   "incl": 54,
+   "giro": 0
+  },
+  {
+   "t": 4.34,
+   "u": 0.53,
+   "v": 0.335,
+   "dist": 40,
+   "incl": 52,
+   "giro": 6
+  },
+  {
+   "t": 5.6,
+   "u": 0.528,
+   "v": 0.333,
+   "dist": 38,
+   "incl": 51,
+   "giro": 10
+  },
+  {
+   "t": 6.94,
+   "u": 0.54,
+   "v": 0.35,
+   "dist": 46,
+   "incl": 52,
+   "giro": 8
+  },
+  {
+   "t": 9.04,
+   "u": 0.57,
+   "v": 0.4,
+   "dist": 68,
+   "incl": 48,
+   "giro": -2
+  },
+  {
+   "t": 12.408,
+   "u": 0.565,
+   "v": 0.405,
+   "dist": 66.5,
+   "incl": 47.5,
+   "giro": -4
+  }
+ ]
+}

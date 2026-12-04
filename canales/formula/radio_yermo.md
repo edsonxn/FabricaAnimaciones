@@ -78,6 +78,9 @@ capítulos (cada facción/lugar = un capítulo con su destino según FO3 + Broke
 Hueco: mié 2-dic 12:00 CDMX (ciclo 7 d desde el 25-nov). Reservas: «15 cosas que NUNCA debes hacer en New Vegas» y «Las armas que NUNCA debiste tener en Fallout».
 
 ## FÓRMULA VIGENTE — 2-dic-2026 (noche): el canal EXPLOTÓ y el usuario aprobó el Kit Atlas 3D Pip-Boy
+
+- **Comentarios leídos el 3-dic (fo_mojave_despues):** 28 nuevos en 10 días. Tres hablan de la IA (♥2, ♥2 y ♥0; uno a favor): se le reportan al usuario y no cambian la voz. Sugerencias: los otros Fallout (♥3), jefes de la saga (♥1), Nuka-Cola (♥0); ninguna con ♥ suficientes para `docs/ideas_guardadas.md`.
+- **Primer video del canal con tarjetas de comentarios dentro del punto (§R50):** medir con `python nucleo/ret_comentarios.py radio_yermo` a los 7-10 días de publicado (sale el 5-dic).
 Fuentes: `yt metricas radio_yermo 90` del 2-dic 23:50 (`canales/metricas/radio_yermo_2026-12-02.json`) + `ideas` del 30-nov (< 7 días) + la
 demo `videos/_atlas_yermo/` («me encantó… todo lo demás está perfecto»; solo pidió bajar los SFX que tapaban al narrador en 1:14).
 

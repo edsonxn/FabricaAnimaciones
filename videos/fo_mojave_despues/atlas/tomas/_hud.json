@@ -1,0 +1,1498 @@
+{
+ "T1_mojave_cuatro": [
+  {
+   "tipo": "zona",
+   "t": 23.25,
+   "texto": "MOJAVE"
+  },
+  {
+   "tipo": "anio",
+   "t": 23.25,
+   "valor": 2281
+  },
+  {
+   "tipo": "anio",
+   "t": 24.17,
+   "valor": 2296
+  },
+  {
+   "tipo": "aviso",
+   "t0": 23.65,
+   "t1": 25.31,
+   "texto": "QUINCE AÑOS DESPUÉS",
+   "sub": "DE 2281 A 2296",
+   "xy": [
+    960,
+    230
+   ]
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "i_serie_t2",
+   "xy": [
+    1590,
+    560
+   ],
+   "t0": 25.41,
+   "t1": 27.69,
+   "tam": 330,
+   "giro": -4,
+   "titulo": "TEMPORADA 2"
+  },
+  {
+   "tipo": "zona",
+   "t": 27.39,
+   "texto": "NEW VEGAS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nv",
+   "t0": 27.39,
+   "t1": 29.599999999999998,
+   "titulo": "NEW VEGAS",
+   "sub": "LA SERIE VUELVE · 2296",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "aviso",
+   "t0": 29.65,
+   "t1": 32.190000000000005,
+   "texto": "«NIEBLA DE GUERRA»",
+   "sub": "ASÍ LO LLAMÓ JONATHAN NOLAN",
+   "xy": [
+    960,
+    860
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 30.09,
+   "texto": "MOJAVE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rnc_pie",
+   "t0": 33.59,
+   "t1": 35.658,
+   "titulo": "¡GANAMOS!",
+   "sub": "RNC · PRESA HOOVER",
+   "color": "#ffc04a",
+   "lado": "abajo",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "legion",
+   "t0": 33.71,
+   "t1": 35.658,
+   "titulo": "¡GANAMOS!",
+   "sub": "LEGIÓN DE CÉSAR",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 80
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "house_pie",
+   "t0": 33.830000000000005,
+   "t1": 35.658,
+   "titulo": "¡GANAMOS!",
+   "sub": "SR. HOUSE · LUCKY 38",
+   "color": "#58d6ff",
+   "lado": "abajo",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nadie",
+   "t0": 33.95,
+   "t1": 35.658,
+   "titulo": "¡GANAMOS!",
+   "sub": "NADIE · TÚ",
+   "color": "#7dff8a",
+   "lado": "arriba",
+   "largo": 60
+  }
+ ],
+ "T2_shady_oeste": [
+  {
+   "tipo": "anio",
+   "t": 100.457,
+   "valor": 2281
+  },
+  {
+   "tipo": "zona",
+   "t": 101.737,
+   "texto": "FUERA DEL MAPA · OESTE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "shady",
+   "t0": 102.337,
+   "t1": 108.037,
+   "titulo": "SHADY SANDS",
+   "sub": "capital de la RNC · esquema",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c1_shady",
+   "xy": [
+    1460,
+    640
+   ],
+   "t0": 103.097,
+   "t1": 106.937,
+   "tam": 300,
+   "giro": -4,
+   "titulo": "Shady Sands"
+  },
+  {
+   "tipo": "contador",
+   "t0": 104.877,
+   "t1": 108.337,
+   "de": 0,
+   "a": 34852,
+   "etiqueta": "HABITANTES · 2281",
+   "xy": [
+    470,
+    650
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 108.677,
+   "t1": 109.957,
+   "texto": "FIN DEL MAPA JUGABLE",
+   "sub": "Shady Sands queda fuera",
+   "xy": [
+    1180,
+    735
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 109.617,
+   "texto": "MOJAVE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "outpost",
+   "t0": 110.05699999999999,
+   "t1": 112.997,
+   "titulo": "MOJAVE OUTPOST",
+   "sub": "por aquí entra la RNC",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mccarran",
+   "t0": 111.957,
+   "t1": 114.129,
+   "titulo": "CAMPAMENTO McCARRAN",
+   "sub": "cuartel de la RNC",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "anio",
+   "t": 114.129,
+   "valor": 2296
+  },
+  {
+   "tipo": "sello",
+   "t0": 115.599,
+   "t1": 116.64900000000002,
+   "l1": "SHADY SANDS",
+   "l2": "DESTRUIDA",
+   "color": "#ffb347",
+   "xy": [
+    340,
+    330
+   ],
+   "giro": -8
+  }
+ ],
+ "T3_rnc_tres": [
+  {
+   "tipo": "zona",
+   "t": 202.982,
+   "texto": "PRIMM · MOJAVE SUR"
+  },
+  {
+   "tipo": "anio",
+   "t": 202.982,
+   "valor": 2296
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "primm",
+   "t0": 203.962,
+   "t1": 211.60200000000003,
+   "titulo": "PRIMM",
+   "sub": "sur del Mojave",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bandera_rnc",
+   "t0": 205.14200000000002,
+   "t1": 208.74200000000002,
+   "titulo": "PUESTO DE LA RNC",
+   "sub": "cerca de Primm",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c2_rodriguez",
+   "ancla": "cara_rod",
+   "t0": 208.942,
+   "t1": 211.922,
+   "tam": 230,
+   "giro": -4,
+   "titulo": "CAPITANA RODRÍGUEZ"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c2_ranger_cara",
+   "ancla": "cara_ran",
+   "t0": 210.042,
+   "t1": 211.922,
+   "tam": 230,
+   "giro": 3,
+   "titulo": "UN RANGER"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c2_biff",
+   "ancla": "cara_biff",
+   "t0": 211.002,
+   "t1": 215.10399999999998,
+   "tam": 250,
+   "giro": -2,
+   "titulo": "BIFF"
+  },
+  {
+   "tipo": "contador",
+   "t0": 212.022,
+   "t1": 215.10399999999998,
+   "de": 0,
+   "a": 25,
+   "etiqueta": "AÑOS EN EL MISMO PUESTO",
+   "xy": [
+    6,
+    72
+   ],
+   "anc": "lt"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c1_necrofago",
+   "ancla": "cara_necro",
+   "t0": 215.404,
+   "t1": 220.489,
+   "tam": 250,
+   "giro": -3,
+   "titulo": "EL NECRÓFAGO"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 217.44400000000002,
+   "t1": 220.489,
+   "texto": "POSICIÓN VENDIDA A LA LEGIÓN",
+   "xy": [
+    1200,
+    110
+   ],
+   "anc": "lt"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c2_lucy",
+   "ancla": "lucy",
+   "t0": 219.344,
+   "t1": 220.489,
+   "tam": 230,
+   "giro": 4,
+   "titulo": "LUCY"
+  }
+ ],
+ "T4_garras_quarry": [
+  {
+   "tipo": "zona",
+   "t": 286.875,
+   "texto": "LAS VEGAS · EL STRIP"
+  },
+  {
+   "tipo": "anio",
+   "t": 286.875,
+   "valor": 2296
+  },
+  {
+   "tipo": "contador",
+   "t0": 287.145,
+   "t1": 289.115,
+   "de": 0,
+   "a": 4,
+   "etiqueta": "garras mortales en el Strip",
+   "xy": [
+    1480,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "strip_e",
+   "t0": 287.395,
+   "t1": 288.765,
+   "titulo": "EL STRIP",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "freeside",
+   "t0": 288.815,
+   "t1": 292.255,
+   "titulo": "FREESIDE",
+   "sub": "Atomic Wrangler",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c3_wrangler",
+   "xy": [
+    1480,
+    330
+   ],
+   "t0": 289.235,
+   "t1": 292.255,
+   "tam": 300,
+   "giro": -4,
+   "titulo": "ATOMIC WRANGLER"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c3_jeff_cara",
+   "xy": [
+    1540,
+    720
+   ],
+   "t0": 290.715,
+   "t1": 293.015,
+   "tam": 250,
+   "giro": 3,
+   "titulo": "SHOTGUN JEFF · cantinero"
+  },
+  {
+   "tipo": "zona",
+   "t": 292.815,
+   "texto": "QUARRY JUNCTION · LA CANTERA DEL SUR"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "quarry",
+   "t0": 292.865,
+   "t1": 295.575,
+   "titulo": "QUARRY JUNCTION",
+   "sub": "la cantera del sur",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c3_quarry",
+   "xy": [
+    330,
+    790
+   ],
+   "t0": 293.315,
+   "t1": 295.875,
+   "tam": 300,
+   "giro": -5,
+   "titulo": "QUARRY JUNCTION"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 293.815,
+   "t1": 296.755,
+   "texto": "DE LA CANTERA AL STRIP",
+   "sub": "ruta aproximada",
+   "xy": [
+    1450,
+    900
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 297.255,
+   "texto": "LAS VEGAS · EL STRIP"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "strip_e",
+   "t0": 298.955,
+   "t1": 300.925,
+   "titulo": "GERENCIA: RNC",
+   "sub": "primero",
+   "color": "#ffc04a",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "strip_e",
+   "t0": 300.975,
+   "t1": 303.385,
+   "titulo": "GERENCIA: LEGIÓN",
+   "sub": "luego",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "strip_e",
+   "t0": 303.435,
+   "t1": 304.965,
+   "titulo": "GERENCIA: ROBOTS",
+   "sub": "un ejército de robots",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "strip_e",
+   "t0": 305.015,
+   "t1": 307.515,
+   "titulo": "GERENCIA: GARRAS MORTALES",
+   "sub": "ahora",
+   "color": "#9dff3a",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c2_rnc",
+   "xy": [
+    1680,
+    850
+   ],
+   "t0": 298.955,
+   "t1": 300.925,
+   "tam": 200,
+   "giro": -5
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c13_legion",
+   "xy": [
+    1680,
+    840
+   ],
+   "t0": 300.975,
+   "t1": 303.385,
+   "tam": 190,
+   "giro": 4
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c3_securitron",
+   "xy": [
+    1680,
+    800
+   ],
+   "t0": 303.435,
+   "t1": 304.965,
+   "tam": 230,
+   "giro": -4,
+   "titulo": "SECURITRONES"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c3_garra",
+   "xy": [
+    1680,
+    860
+   ],
+   "t0": 305.115,
+   "t1": 307.515,
+   "tam": 250,
+   "giro": -6,
+   "titulo": "GARRA MORTAL"
+  },
+  {
+   "tipo": "sello",
+   "t0": 305.955,
+   "t1": 307.515,
+   "l1": "BAJO NUEVA",
+   "l2": "GERENCIA",
+   "color": "#9dff3a",
+   "xy": [
+    450,
+    800
+   ],
+   "giro": -8
+  }
+ ],
+ "T5_khan_novac": [
+  {
+   "tipo": "anio",
+   "t": 370.031,
+   "valor": 2296
+  },
+  {
+   "tipo": "zona",
+   "t": 370.031,
+   "texto": "NOVAC"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 370.571,
+   "t1": 373.501,
+   "texto": "DESCRIPCIÓN OFICIAL · TEMPORADA 2",
+   "sub": "«como una radcucaracha, siempre parecen sobrevivir»",
+   "xy": [
+    560,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "novac",
+   "t0": 370.83099999999996,
+   "t1": 376.38100000000003,
+   "titulo": "NOVAC",
+   "sub": "la ocupa una banda Khan",
+   "color": "#e07b39",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "sello",
+   "t0": 376.13100000000003,
+   "t1": 377.621,
+   "l1": "SIGUEN VIVOS",
+   "l2": null,
+   "color": "#e07b39",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -7
+  },
+  {
+   "tipo": "zona",
+   "t": 377.121,
+   "texto": "DE NOVAC A LOS ÁNGELES"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "la",
+   "t0": 379.311,
+   "t1": 382.301,
+   "titulo": "LOS ÁNGELES",
+   "sub": "territorio Khan · fuera del mapa",
+   "color": "#e07b39",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 380.331,
+   "t1": 382.301,
+   "l1": "EN GUERRA",
+   "l2": "con la Legión",
+   "color": "#c0302a",
+   "xy": [
+    430,
+    835
+   ],
+   "giro": -6
+  }
+ ],
+ "T6_mensajero": [
+  {
+   "tipo": "zona",
+   "t": 461.321,
+   "texto": "GOODSPRINGS"
+  },
+  {
+   "tipo": "anio",
+   "t": 461.321,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cementerio",
+   "t0": 461.471,
+   "t1": 467.041,
+   "titulo": "CEMENTERIO DE GOODSPRINGS",
+   "sub": "11 OCT · EL DISPARO",
+   "lado": "arriba",
+   "largo": 230
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 462.831,
+   "t1": 469.361,
+   "titulo": "CASA DEL DOCTOR MITCHELL",
+   "sub": "19 OCT · DESPIERTAS",
+   "lado": "abajo",
+   "largo": 80
+  },
+  {
+   "tipo": "contador",
+   "t0": 462.981,
+   "t1": 465.401,
+   "de": 11,
+   "a": 19,
+   "etiqueta": "OCTUBRE DE 2281",
+   "unidad": "",
+   "xy": [
+    470,
+    860
+   ]
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c6_mitchell",
+   "ancla": "foto",
+   "t0": 463.711,
+   "t1": 469.361,
+   "tam": 280,
+   "giro": 4,
+   "titulo": "DOC MITCHELL"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 465.421,
+   "t1": 468.091,
+   "texto": "08:00 A. M.",
+   "sub": "19 de octubre de 2281",
+   "xy": [
+    510,
+    860
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 468.181,
+   "t1": 469.361,
+   "l1": "8 DÍAS",
+   "l2": "EN COMA",
+   "color": "#7dff8a",
+   "xy": [
+    560,
+    330
+   ],
+   "giro": -7,
+   "escala": 0.9
+  }
+ ],
+ "T7_presa_bola": [
+  {
+   "tipo": "anio",
+   "t": 535.177,
+   "valor": 2296
+  },
+  {
+   "tipo": "zona",
+   "t": 535.177,
+   "texto": "PRESA HOOVER"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "presa",
+   "t0": 536.557,
+   "t1": 540.247,
+   "titulo": "PRESA HOOVER",
+   "sub": "en la serie: nada",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_cartel_e5",
+   "xy": [
+    380,
+    620
+   ],
+   "t0": 539.1469999999999,
+   "t1": 540.947,
+   "tam": 540,
+   "giro": -3,
+   "titulo": "CARTEL BORROSO · EPISODIO 5"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_bola_e7",
+   "xy": [
+    1430,
+    640
+   ],
+   "t0": 540.947,
+   "t1": 543.387,
+   "tam": 420,
+   "giro": 3,
+   "titulo": "LA BOLA DE NIEVE · EPISODIO 7"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bola",
+   "t0": 541.097,
+   "t1": 543.437,
+   "titulo": "BOLA DE NIEVE",
+   "sub": "con la presa dentro",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "aviso",
+   "t0": 543.487,
+   "t1": 546.026,
+   "texto": "¿QUIÉN LA CONTROLA?",
+   "sub": "en 2296 nadie lo dice",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 546.645,
+   "texto": "CAMPAMENTO McCARRAN"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mccarran",
+   "t0": 547.7149999999999,
+   "t1": 556.485,
+   "titulo": "CAMPAMENTO McCARRAN",
+   "sub": "créditos del episodio 4",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_mccarran_e4",
+   "xy": [
+    1270,
+    262
+   ],
+   "t0": 548.5450000000001,
+   "t1": 556.485,
+   "tam": 480,
+   "giro": 3,
+   "titulo": "McCARRAN · CRÉDITOS DEL EPISODIO 4"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c2_rnc",
+   "xy": [
+    330,
+    600
+   ],
+   "t0": 551.695,
+   "t1": 556.485,
+   "tam": 170,
+   "giro": -4
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c13_legion",
+   "xy": [
+    1600,
+    450
+   ],
+   "t0": 553.365,
+   "t1": 556.485,
+   "tam": 130,
+   "giro": 5
+  }
+ ],
+ "T8_hermandad_area51": [
+  {
+   "tipo": "anio",
+   "t": 600.968,
+   "valor": 2296
+  },
+  {
+   "tipo": "zona",
+   "t": 600.968,
+   "texto": "ÁREA 51 · FUERA DEL MAPA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "caswennan",
+   "t0": 602.288,
+   "t1": 605.238,
+   "titulo": "CASWENNAN",
+   "sub": "Caballeros de San Fernando",
+   "color": "#9fd0ff",
+   "lado": "abajo",
+   "largo": 100
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "base",
+   "t0": 602.748,
+   "t1": 605.388,
+   "titulo": "ÁREA 51",
+   "sub": "esquema · 130 km al NNO de Vegas",
+   "lado": "arriba",
+   "largo": 200
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c8_area51",
+   "xy": [
+    190,
+    860
+   ],
+   "t0": 602.898,
+   "t1": 605.038,
+   "tam": 280,
+   "giro": -4,
+   "titulo": "ÁREA 51 · EPISODIO 2"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 605.528,
+   "t1": 608.178,
+   "texto": "CUATRO CAPÍTULOS DEL OESTE",
+   "sub": "San Fernando · Coronado · Gran Cañón · Yosemite",
+   "xy": [
+    150,
+    935
+   ],
+   "anc": "lm"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "vacio",
+   "t0": 607.4780000000001,
+   "t1": 609.008,
+   "titulo": "SIN INVITAR",
+   "sub": "el sitio de la Commonwealth",
+   "color": "#9fb0a4",
+   "lado": "arriba",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cw_corte",
+   "t0": 609.258,
+   "t1": 610.803,
+   "titulo": "COMMONWEALTH",
+   "color": "#9fb0a4",
+   "lado": "arriba",
+   "largo": 20
+  },
+  {
+   "tipo": "sello",
+   "t0": 611.4730000000001,
+   "t1": 614.083,
+   "l1": "GUERRA CIVIL",
+   "l2": "dentro de la Hermandad",
+   "color": "#9fd0ff",
+   "xy": [
+    640,
+    205
+   ],
+   "giro": -7,
+   "escala": 0.82
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c8_guerra",
+   "xy": [
+    1640,
+    830
+   ],
+   "t0": 612.303,
+   "t1": 614.2330000000001,
+   "tam": 320,
+   "giro": 3,
+   "titulo": "CUATRO DIRIGIBLES · EPISODIO 4"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_derribado_e4",
+   "xy": [
+    1490,
+    760
+   ],
+   "t0": 614.283,
+   "t1": 618.343,
+   "tam": 540,
+   "giro": -3,
+   "titulo": "DIRIGIBLE DERRIBADO · EPISODIO 4"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "caida",
+   "t0": 615.273,
+   "t1": 617.763,
+   "titulo": "DERRIBADO",
+   "sub": "uno de los cuatro",
+   "color": "#ffb347",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c8_maxson",
+   "xy": [
+    900,
+    860
+   ],
+   "t0": 618.393,
+   "t1": 621.175,
+   "tam": 260,
+   "giro": -3,
+   "titulo": "ELDER MAXSON"
+  },
+  {
+   "tipo": "zona",
+   "t": 619.283,
+   "texto": "DEL ÁREA 51 A LA COMMONWEALTH"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rumbo",
+   "t0": 619.7330000000001,
+   "t1": 621.175,
+   "titulo": "COMMONWEALTH",
+   "sub": "3 800 km al este",
+   "color": "#9fd0ff",
+   "lado": "abajo",
+   "largo": 50
+  }
+ ],
+ "T9_dlc_quintus": [
+  {
+   "tipo": "zona",
+   "t": 740.862,
+   "texto": "JACOBSTOWN · NOROESTE"
+  },
+  {
+   "tipo": "anio",
+   "t": 740.862,
+   "valor": 2296
+  },
+  {
+   "tipo": "aviso",
+   "t0": 741.432,
+   "t1": 743.542,
+   "texto": "TEMPORADA 2 · EPISODIO 3",
+   "sub": "Fallout, la serie",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_quintus_mapa_e3",
+   "xy": [
+    1400,
+    770
+   ],
+   "t0": 742.922,
+   "t1": 746.282,
+   "tam": 600,
+   "giro": -2,
+   "titulo": "EL MAPA DE QUINTUS · EPISODIO 3"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c10_quintus",
+   "xy": [
+    1640,
+    270
+   ],
+   "t0": 743.742,
+   "t1": 750.182,
+   "tam": 250,
+   "giro": 4,
+   "titulo": "QUINTUS"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c10_gran_vacio",
+   "ancla": "gv",
+   "t0": 745.292,
+   "t1": 750.182,
+   "tam": 210,
+   "giro": -4,
+   "titulo": "GRAN VACÍO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "jacobstown",
+   "t0": 746.892,
+   "t1": 758.617,
+   "titulo": "JACOBSTOWN",
+   "sub": "en el mapa del juego",
+   "lado": "abajo",
+   "largo": 90
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c10_divisoria",
+   "xy": [
+    160,
+    600
+   ],
+   "t0": 748.372,
+   "t1": 750.182,
+   "tam": 190,
+   "giro": 5,
+   "titulo": "LA DIVISORIA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hoja_fan",
+   "t0": 752.782,
+   "t1": 755.112,
+   "titulo": "MAPA DE UN FAN",
+   "sub": "parece copiado",
+   "color": "#f3e3b6",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_mapa_fan",
+   "xy": [
+    1450,
+    330
+   ],
+   "t0": 751.982,
+   "t1": 754.242,
+   "tam": 470,
+   "giro": 3,
+   "titulo": "EL MAPA DEL FAN · Plkp1830"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c8_sawyer",
+   "xy": [
+    1660,
+    250
+   ],
+   "t0": 754.292,
+   "t1": 758.617,
+   "tam": 240,
+   "giro": -3,
+   "titulo": "JOSH SAWYER · DIRECTOR"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hoja_aire",
+   "t0": 756.402,
+   "t1": 757.442,
+   "titulo": "EN EL AIRE",
+   "sub": "a propósito",
+   "color": "#9fd0ff",
+   "lado": "abajo",
+   "largo": 60
+  }
+ ],
+ "T10_legion_marcha": [
+  {
+   "tipo": "zona",
+   "t": 988.151,
+   "texto": "ORILLA ESTE DEL COLORADO · TIERRA DE LA LEGIÓN"
+  },
+  {
+   "tipo": "anio",
+   "t": 988.151,
+   "valor": 2296
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "legion",
+   "t0": 988.901,
+   "t1": 989.641,
+   "titulo": "LEGIÓN DE CÉSAR",
+   "sub": "al este del Colorado",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 80
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "grieta",
+   "t0": 989.971,
+   "t1": 990.971,
+   "titulo": "GUERRA CIVIL",
+   "sub": "la Legión, partida en dos",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cesar1",
+   "t0": 991.221,
+   "t1": 993.401,
+   "titulo": "CÉSAR",
+   "sub": "pretendiente 1",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cesar2",
+   "t0": 991.521,
+   "t1": 993.401,
+   "titulo": "CÉSAR",
+   "sub": "pretendiente 2",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_cesar_a",
+   "xy": [
+    1610,
+    330
+   ],
+   "t0": 991.171,
+   "t1": 995.073,
+   "tam": 290,
+   "giro": 4,
+   "titulo": "UN CÉSAR · EPISODIO 3"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_cesar_b",
+   "xy": [
+    320,
+    640
+   ],
+   "t0": 991.471,
+   "t1": 995.073,
+   "tam": 290,
+   "giro": -4,
+   "titulo": "EL OTRO CÉSAR"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cesar1",
+   "t0": 993.451,
+   "t1": 995.223,
+   "titulo": "FALSO CÉSAR",
+   "sub": "dice el otro",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cesar2",
+   "t0": 993.451,
+   "t1": 995.223,
+   "titulo": "FALSO CÉSAR",
+   "sub": "dice el otro",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 995.373,
+   "texto": "ENTRE LOS DOS CAMPAMENTOS · ESQUEMA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "muro",
+   "t0": 995.673,
+   "t1": 997.353,
+   "titulo": "EL MURO",
+   "sub": "tierra entre los dos",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "aviso",
+   "t0": 995.993,
+   "t1": 997.353,
+   "texto": "ESQUEMA",
+   "sub": "la serie no dice dónde están",
+   "xy": [
+    1480,
+    880
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "craneo",
+   "t0": 997.653,
+   "t1": 998.123,
+   "titulo": "EL ESQUELETO",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "craneo",
+   "t0": 998.173,
+   "t1": 999.723,
+   "titulo": "EDWARD SALLOW",
+   "sub": "César, el fundador",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "craneo",
+   "t0": 999.773,
+   "t1": 1002.213,
+   "titulo": "EDWARD SALLOW",
+   "sub": "con su armadura",
+   "color": "#c0302a",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_sallow_e3",
+   "xy": [
+    1490,
+    690
+   ],
+   "t0": 997.453,
+   "t1": 1001.063,
+   "tam": 520,
+   "giro": 3,
+   "titulo": "EL ESQUELETO DE CÉSAR · EPISODIO 3"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "at_nota_e3",
+   "xy": [
+    1490,
+    690
+   ],
+   "t0": 1001.113,
+   "t1": 1004.753,
+   "tam": 520,
+   "giro": -3,
+   "titulo": "LA NOTA EN SU MANO · EPISODIO 3"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nota",
+   "t0": 1002.413,
+   "t1": 1004.853,
+   "titulo": "LA NOTA",
+   "sub": "el nombre de su sucesor",
+   "color": "#ffc04a",
+   "lado": "arriba",
+   "largo": 60
+  }
+ ],
+ "T11_house_77": [
+  {
+   "tipo": "zona",
+   "t": 1063.923,
+   "texto": "LAS VEGAS"
+  },
+  {
+   "tipo": "anio",
+   "t": 1063.923,
+   "valor": 2296
+  },
+  {
+   "tipo": "anio",
+   "t": 1064.883,
+   "valor": 2077
+  },
+  {
+   "tipo": "aviso",
+   "t0": 1064.423,
+   "t1": 1065.963,
+   "texto": "LA GRAN GUERRA",
+   "sub": "23 DE OCTUBRE DE 2077",
+   "xy": [
+    1600,
+    700
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 1066.213,
+   "t1": 1068.6129999999998,
+   "texto": "77 CABEZAS NUCLEARES",
+   "sub": "RUMBO A LAS VEGAS",
+   "xy": [
+    1600,
+    700
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nv",
+   "t0": 1068.8629999999998,
+   "t1": 1070.123,
+   "titulo": "LAS VEGAS",
+   "sub": "OBJETIVO",
+   "color": "#ffb347",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c14_house",
+   "xy": [
+    300,
+    790
+   ],
+   "t0": 1069.723,
+   "t1": 1072.783,
+   "tam": 250,
+   "giro": -4,
+   "titulo": "SR. HOUSE"
+  },
+  {
+   "tipo": "contador",
+   "t0": 1070.163,
+   "t1": 1072.733,
+   "de": 0,
+   "a": 59,
+   "etiqueta": "DESACTIVADAS POR HOUSE",
+   "xy": [
+    1470,
+    820
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 1072.983,
+   "texto": "LUCKY 38"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c5_lucky38",
+   "xy": [
+    1620,
+    250
+   ],
+   "t0": 1072.983,
+   "t1": 1077.6000000000001,
+   "tam": 270,
+   "giro": 4,
+   "titulo": "LUCKY 38"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "l38",
+   "t0": 1073.0829999999999,
+   "t1": 1077.6000000000001,
+   "titulo": "CAÑONES LÁSER",
+   "color": "#58d6ff",
+   "lado": "abajo",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe1",
+   "t0": 1073.073,
+   "t1": 1073.923,
+   "titulo": "1/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe2",
+   "t0": 1073.448,
+   "t1": 1074.298,
+   "titulo": "2/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe3",
+   "t0": 1073.823,
+   "t1": 1074.673,
+   "titulo": "3/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe4",
+   "t0": 1074.198,
+   "t1": 1075.048,
+   "titulo": "4/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe5",
+   "t0": 1074.573,
+   "t1": 1075.423,
+   "titulo": "5/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe6",
+   "t0": 1074.948,
+   "t1": 1075.798,
+   "titulo": "6/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe7",
+   "t0": 1075.323,
+   "t1": 1076.173,
+   "titulo": "7/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe8",
+   "t0": 1075.698,
+   "t1": 1076.548,
+   "titulo": "8/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "golpe9",
+   "t0": 1076.073,
+   "t1": 1076.923,
+   "titulo": "9/9",
+   "color": "#58d6ff",
+   "lado": "arriba",
+   "largo": 36
+  }
+ ]
+}

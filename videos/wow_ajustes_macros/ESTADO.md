@@ -6,6 +6,7 @@
 - siguiente: nada; sale solo el vie 4-dic 09:00. El 5-dic: métricas de las primeras 24 h → `canales/formula/cronicas_warcraft.md`.
 
 ## Sesiones (UNA sesión directo al MASTER, regla 5-nov)
+- 4-dic ~15:10: A/B de miniatura en Studio (Solo miniatura, 3: actual «ACTÍVALO YA» · «VIENEN APAGADOS» · «ANTES / VES EL DOBLE»), en curso; a 6 h tenía 2,2 mil vistas y CTR 6,6 %. Leer el resultado ~11-dic y apuntar el ganador en `canales/formula/cronicas_warcraft.md`.
 - 30-nov: nace al adelantar «15 FARMEOS de ORO» al mar 1-dic con el /6 (orden del usuario); el /8 del 4-dic necesita video nuevo y el usuario pidió producirlo. Tema elegido por Claude con datos (el usuario: «puedes ponerte a producirlo»).
 - 30-nov ~16:25: render (2.º intento, el 1.º cayó por RAM) → final → verificar (CER 0,001) → `yt subir` aXOdk80YkMc programado 2026-12-04T15:00Z → monetización + cuestionario → registro en `canales/cronicas_warcraft.json` + BITACORA. **«continúa el video ajustes y macros»**
 - alias: «ajustes y macros», «el de Overgear del 4-dic», «el video nuevo del viernes»

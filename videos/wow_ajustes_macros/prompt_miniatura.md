@@ -14,3 +14,12 @@ YouTube thumbnail 16:9 for a World of Warcraft Classic video about the best in-g
 - A la primera, x2, 1376x768. Descarga sin diálogo: `fetch(src '=s0')` → blob → `<a download>`.
 - `miniatura_ing/opciones/flow_a.jpg` ← **ELEGIDA** (ventana tipo macro del juego, la oveja a medio transformar se lee mejor) → `salida/miniatura.jpg`.
 - `flow_b.jpg` → `salida/miniatura_b.jpg` (reserva para A/B).
+
+## A/B del 4-dic-2026 (~15:10 CDMX, a 6 h del estreno: 2,2 mil vistas, CTR 6,6 %; al usuario no le gustó «ACTÍVALO YA»)
+Studio → Experimentos A/B → **Solo miniatura** (título sin tocar), 3 miniaturas, «En curso»:
+1. `salida/miniatura_ab_actual.jpg` = la original «ACTÍVALO YA» (control).
+2. `salida/miniatura_ab_apagados.jpg` ← `miniatura_ing/opciones/flow_ab_B2.jpg` «VIENEN APAGADOS»: troll in-game señalando la ventana de Opciones real con X rojas.
+   Ingredientes: `miniatura_ing/ab/ing_playa.jpg` (MASTER 20:25, Tuercespina) + `ing_opciones.jpg` (MASTER 20:30, Opciones › Controles en español).
+3. `salida/miniatura_ab_doble.jpg` ← `flow_ab_C1.jpg` «ANTES / VES EL DOBLE»: cámara pegada gris vs. cámara lejana con placas de nombre (ajuste n.º 8).
+   Ingrediente: `miniatura_ing/ab/ing_baldios.jpg` (MASTER 20:48). La 1.ª tanda falló («No se ha podido generar»); salió al reintentar.
+Prompts completos: los de B y C están en el historial del proyecto Flow (mismo enlace). Descarga: `fetch(src '=s0')` → `<a download>` en Chrome.

@@ -350,3 +350,6 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
 - **Comentarios (2-dic, ≤ 10 días):** la queja repetida es la VOZ IA (4 de los 10 usados, todos con 0 ♥: «ia slop», «Que asco de IA», «el BOT del audio», «pereza la voz de IA») → se atiende con la votación de las 3 voces que narran por turnos y una burla a esas críticas; ningún comentario con ♥ pide tema.
 - **Evitar:** el orco tachado y «ERRORES» como palabra principal; tier lists; «Classic»; Heroico/Mítico; cifras de vendedores de oro en pantalla.
 - **A vigilar (16-dic):** búsquedas «onyxia», «bandas», «hyjal» del 9 al 16-dic y el CTR con el kit Atlas 3D frente a la mediana de los últimos 5.
+- **A/B de miniatura de `wow_ajustes_macros` (aXOdk80YkMc, 4-dic ~15:10 CDMX, a 6 h: 2,2 mil vistas, CTR 6,6 %, 8 de 10 en el canal):** solo miniatura, 3 opciones:
+  «ACTÍVALO YA» (ventana de macro + Polimorfia, la original) · «VIENEN APAGADOS» (troll in-game + ventana de Opciones real con X rojas) ·
+  «ANTES / VES EL DOBLE» (cámara pegada vs. lejana). Leer el informe ~11-dic (junto con la vigilancia de 7 días) y apuntar aquí cuál gana.

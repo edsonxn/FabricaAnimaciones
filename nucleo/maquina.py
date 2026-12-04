@@ -538,6 +538,235 @@ def sesion_detalle(sid):
                 turnos=list(c.get("turnos") or ()), turno_ini=c.get("turno_ini"), ult=c.get("ult"))
 
 
+# ======================================================================== vista «✨ Visual» de las sesiones (4-dic-2026)
+# Pedido del usuario: un resumen más digerible y visual de cada sesión, generado con Claude SOLO cuando él oprime el botón.
+# Haiku (claude -p, sin herramientas ni MCP) recibe lo que ya leemos del historial y devuelve un JSON por sesión.
+VIS_ARCH = os.path.join(DATOS, "maquina_visual.json")
+VIS_TRABAJO = os.path.join(DATOS, "_visual_claude")     # cwd de esos claude -p (sus fichas no salen como sesiones)
+VIS_PARALELO = 4
+VIS_PROMPT = """Eres el narrador del tablero de la Fábrica de Animaciones de Edson (videos para YouTube, todo local).
+Te doy el estado de UNA sesión de Claude Code que trabaja para él. Escribe para que Edson entienda de un vistazo, en
+español de México, sin tecnicismos, sin rutas de archivos ni nombres de herramientas.
+
+Devuelve SOLO un JSON de una línea, sin nada más:
+{"emoji":"UN emoji del tema","titulo":"2 a 5 palabras","estado":"trabajando|te espera|terminó|en pausa|atorada",
+"resumen":"1 o 2 frases cortas: qué hace y cómo va","avance":0-100,"logros":["hasta 3 cosas ya hechas, 6 palabras máx. cada una"],
+"siguiente":"lo que sigue, 10 palabras máx.","te_necesita":"qué necesita de Edson en 12 palabras máx., o vacío si nada",
+"color":"#rrggbb que vaya con el tema (vivo, no gris)"}
+
+«te espera» = terminó su turno y le hizo una pregunta o le pide algo; «terminó» = cerró sin pendientes;
+«atorada» = lleva errores o dice que algo falla. «avance» sale del plan si lo hay.
+
+LA SESIÓN:
+{datos}"""
+
+
+def _vis_leer():
+    try:
+        with open(VIS_ARCH, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def _vis_guardar(d):
+    tmp = VIS_ARCH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False)
+    os.replace(tmp, VIS_ARCH)
+
+
+def _vis_firma(s, c):
+    """Cambia cuando la sesión tiene algo nuevo que contar (para saber a quién volver a resumir)."""
+    return "|".join(str(round(c[k][i])) if c.get(k) else "0" for k, i in (("dijo", 1), ("penso", 1), ("pidio", 1), ("recap", 2))) + \
+        "|" + "".join((p[1] or "?")[0] for p in c.get("plan") or []) + "|" + str(s.get("estado"))
+
+
+def _vis_datos(s, c):
+    pl = c.get("plan") or []
+    partes = [f"Título: {s.get('nombre')}", f"Estado ahora: {'trabajando' if s.get('estado') == 'busy' else 'en reposo'}"]
+    if pl:
+        partes.append("Plan:\n" + "\n".join(f"  [{'x' if p[1] == 'completed' else '>' if p[1] == 'in_progress' else ' '}] {p[0]}" for p in pl))
+    for k, tit, n in (("pidio", "Lo último que Edson le pidió", 1500), ("dijo", "Lo último que dijo la sesión", 2500),
+                      ("penso", "Lo último que pensó", 700)):
+        if c.get(k):
+            partes.append(f"{tit} ({time.strftime('%d-%b %H:%M', time.localtime(c[k][1]))}):\n{c[k][0][:n]}")
+    rc = c.get("recap")
+    if rc:
+        partes.append(f"Cierre de su último turno: {rc[0]}" + (f"\nLe preguntó a Edson: {rc[1]}" if rc[1] else ""))
+    act = list(c.get("act") or ())[-8:]
+    if act:
+        partes.append("Lo último que hizo: " + "; ".join(a[1] or a[0] for a in act))
+    return _tapar("\n\n".join(partes))
+
+
+def _vis_uno(sid, s, c):
+    import shutil
+    os.makedirs(VIS_TRABAJO, exist_ok=True)
+    mcp = os.path.join(VIS_TRABAJO, "mcp_vacio.json")
+    if not os.path.exists(mcp):
+        with open(mcp, "w") as f:
+            f.write('{"mcpServers":{}}')
+    exe = shutil.which("claude") or shutil.which("claude.cmd") or "claude"
+    env = {k: v for k, v in os.environ.items() if not (k.startswith("CLAUDE_CODE_") or k in ("CLAUDECODE", "ANTHROPIC_BASE_URL"))}
+    env.update(MAX_THINKING_TOKENS="0", PYTHONIOENCODING="utf-8")
+    cmd = [exe, "-p", "--model", "haiku", "--strict-mcp-config", "--mcp-config", mcp, "--setting-sources", "",
+           "--tools", "", "--output-format", "json"]
+    r = subprocess.run(cmd, input=VIS_PROMPT.replace("{datos}", _vis_datos(s, c)), capture_output=True, text=True,
+                       encoding="utf-8", errors="replace", cwd=VIS_TRABAJO, env=env, timeout=120,
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    d = json.loads(r.stdout)
+    if d.get("is_error"):
+        raise RuntimeError(str(d.get("result"))[:160])
+    m = re.search(r"\{.*\}", d.get("result") or "", re.S)
+    res = json.loads(m.group(0))
+    out = dict(emoji=str(res.get("emoji") or "🤖")[:4], titulo=str(res.get("titulo") or "")[:60],
+               estado=str(res.get("estado") or "")[:20], resumen=str(res.get("resumen") or "")[:400],
+               siguiente=str(res.get("siguiente") or "")[:120], te_necesita=str(res.get("te_necesita") or "")[:160],
+               logros=[str(x)[:60] for x in (res.get("logros") or [])][:3])
+    try:
+        out["avance"] = max(0, min(100, int(res.get("avance") or 0)))
+    except (TypeError, ValueError):
+        out["avance"] = 0
+    col = str(res.get("color") or "")
+    out["color"] = col if re.fullmatch(r"#[0-9a-fA-F]{6}", col) else "#d97757"
+    return out
+
+
+def _vis_hilo(lote):
+    st = _st()
+    v = st["vis"]
+    from concurrent.futures import ThreadPoolExecutor
+
+    def uno(x):
+        sid, s, c, firma = x
+        try:
+            res = _vis_uno(sid, s, c)
+            res.update(t=time.time(), firma=firma, nombre=s.get("nombre"))
+            with v["candado"]:
+                v["datos"][sid] = res
+                v["hechos"].append(sid)
+                _vis_guardar(v["datos"])
+        except Exception as e:                           # noqa: BLE001  (una sesión que falla no para a las demás)
+            with v["candado"]:
+                v["errores"][sid] = f"{type(e).__name__}: {e}"[:200]
+                v["hechos"].append(sid)
+    try:
+        with ThreadPoolExecutor(VIS_PARALELO) as ex:
+            list(ex.map(uno, lote))
+    finally:
+        v["gen"] = False
+        v["fin"] = time.time()
+
+
+def visual_generar(todas=False):
+    """Arranca la generación en segundo plano: solo las sesiones con novedades (o todas)."""
+    st = _st()
+    v = st.setdefault("vis", {})
+    if v.get("gen"):
+        return dict(ok=False, msg="Ya está generando")
+    v.setdefault("candado", threading.Lock())
+    v["datos"] = _vis_leer()
+    tx = st.get("cl_tx") or {}
+    lote = []
+    for s in (st.get("ultimo") or {}).get("sesiones") or []:
+        c = tx.get(s["id"])
+        if not c or not (c.get("dijo") or c.get("pidio")):
+            continue
+        firma = _vis_firma(s, c)
+        if not todas and (v["datos"].get(s["id"]) or {}).get("firma") == firma:
+            continue
+        lote.append((s["id"], dict(nombre=s.get("nombre"), estado=s.get("estado")), c, firma))
+    if not lote:
+        return dict(ok=True, n=0, msg="Nada nuevo que resumir: todas siguen igual")
+    v.update(gen=True, ini=time.time(), fin=None, cola=[x[0] for x in lote], hechos=[], errores={})
+    threading.Thread(target=_vis_hilo, args=(lote,), daemon=True, name="maquina-visual").start()
+    return dict(ok=True, n=len(lote), msg=f"Claude resume {len(lote)} sesiones")
+
+
+def visual_estado():
+    st = _st()
+    v = st.get("vis") or {}
+    datos = v.get("datos") if v.get("datos") is not None else _vis_leer()
+    tx = st.get("cl_tx") or {}
+    out = {}
+    for s in (st.get("ultimo") or {}).get("sesiones") or []:
+        r = datos.get(s["id"])
+        if not r:
+            continue
+        c = tx.get(s["id"])
+        out[s["id"]] = dict(r, novedades=bool(c and r.get("firma") != _vis_firma(s, c)))
+    return dict(gen=bool(v.get("gen")), ini=v.get("ini"), fin=v.get("fin"), cola=v.get("cola") or [], hechos=v.get("hechos") or [],
+                errores=v.get("errores") or {}, datos=out)
+
+
+# ======================================================================== sesiones ocultas en el panel (4-dic-2026)
+# Pedido del usuario: ocultar (NO cerrar) las sesiones sin nada pendiente suyo, a mano o con «🧹 Limpiar». Se guarda
+# {id: hora de su última actividad al ocultarla}; si la sesión trabaja otra vez o escribe algo nuevo, vuelve a salir sola.
+OCULTAS = os.path.join(DATOS, "maquina_ocultas.json")
+
+
+def _ocultas(st):
+    try:
+        mt = os.path.getmtime(OCULTAS)
+    except OSError:
+        return {}
+    c = st.get("oc")
+    if not c or c[0] != mt:
+        try:
+            with open(OCULTAS, encoding="utf-8") as f:
+                c = st["oc"] = (mt, {str(k): float(v) for k, v in json.load(f).items()})
+        except (OSError, ValueError, TypeError):
+            return {}
+    return c[1]
+
+
+def _ocultas_guardar(st, d):
+    tmp = OCULTAS + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(d, f)
+    os.replace(tmp, OCULTAS)
+    st.pop("oc", None)
+    st["resp"] = (None, None, None)                      # la siguiente lectura ya sale con el cambio
+
+
+def _ocultas_aplicar(st, ss):
+    """{id} de las que siguen ocultas; las que se movieron desde que se ocultaron salen de la lista (y se ven)."""
+    oc = _ocultas(st)
+    if not oc:
+        return set()
+    quedan, volvieron = set(), []
+    for x in ss:
+        t = oc.get(x["id"])
+        if t is None:
+            continue
+        if x.get("estado") == "busy" or (x.get("ult") or 0) > t + 5:
+            volvieron.append(x["id"])
+        else:
+            quedan.add(x["id"])
+    if volvieron:
+        _ocultas_guardar(st, {k: v for k, v in oc.items() if k not in volvieron})
+    return quedan
+
+
+def ocultar(accion, ids):
+    """accion: «ocultar» (ids = las que se ven en el panel) o «mostrar»."""
+    st = _st()
+    vivas = {x["id"]: x for x in (st.get("ultimo") or {}).get("sesiones") or []}
+    oc = {k: v for k, v in _ocultas(st).items() if k in vivas}          # las ya cerradas se olvidan
+    n = 0
+    for i in ids:
+        if accion == "ocultar" and i in vivas and vivas[i].get("estado") != "busy":
+            oc[i] = float(vivas[i].get("ult") or time.time())
+            n += 1
+        elif accion == "mostrar" and oc.pop(i, None) is not None:
+            n += 1
+    _ocultas_guardar(st, oc)
+    if accion == "ocultar":
+        return dict(ok=True, n=n, msg=f"Oculté {n} sesión{'es' if n != 1 else ''} (siguen abiertas; vuelven solas si se mueven)" if n else "No había nada que ocultar")
+    return dict(ok=True, n=n, msg="Visible otra vez" if n == 1 else f"{n} visibles otra vez")
+
+
 def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas):
     """Una entrada por sesión de Claude viva: su árbol de procesos (sin los trabajos de la fábrica, que van aparte y se
     enlazan con `_ses`), lo que hace ahora y lo que lanzó."""
@@ -551,6 +780,8 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
             if abs(int(f.get("procStart") or 0) - s[4]) > 3e7:     # pid reutilizado: la ficha es de otro proceso
                 continue
         except (TypeError, ValueError):
+            continue
+        if os.path.basename(str(f.get("cwd") or "").rstrip("\\/")) == "_visual_claude":   # los resúmenes de la vista Visual
             continue
         ses[pid] = f
 
@@ -1079,6 +1310,13 @@ def accion(acc, ids):
 
 
 def post(h, ruta, d):
+    if ruta == "/api/v2/maquina/ocultar":                # ocultar / mostrar sesiones en el panel (4-dic-2026)
+        ids = d.get("ids") or []
+        r = ocultar(str(d.get("accion", "")), [str(x) for x in (ids if isinstance(ids, list) else [ids])][:200])
+        return h._enviar(200, json.dumps(r, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
+    if ruta == "/api/v2/maquina/visual":                 # «✨ Visual»: generar con Claude (4-dic-2026)
+        r = visual_generar(bool(d.get("todas")))
+        return h._enviar(200, json.dumps(r, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
     if ruta == "/api/v2/maquina/accion":
         ids = d.get("ids") or []
         r = accion(str(d.get("accion", "")), [str(x) for x in (ids if isinstance(ids, list) else [ids])][:30])
@@ -1770,8 +2008,10 @@ def datos(desde=0.0, hist=False, mini=False):
     d = dict(t=u["t"], ahora=ahora, ncpu=u["ncpu"], cpu=u["cpu"], ram=u["ram"], gpu=u["gpu"], vram_pct=u["vram_pct"],
              trabajos=trabajos, cola=cola, fin_todo=fin_todo, serie=serie, error=st.get("error"),
              recientes=[dict(fin=r["fin"], tipo=r["tipo"]) for r in st["recientes"] if ahora - r["fin"] < 900])
-    ss = u.get("sesiones") or []                         # la franja de arriba (todas las pestañas) cuenta las sesiones
-    d["cl_res"] = dict(n=len(ss), busy=sum(x["estado"] == "busy" for x in ss),
+    ss_todas = u.get("sesiones") or []
+    ocultas = _ocultas_aplicar(st, ss_todas)
+    ss = [x for x in ss_todas if x["id"] not in ocultas]  # la franja de arriba (todas las pestañas) cuenta las que se ven
+    d["cl_res"] = dict(n=len(ss), ocultas=len(ocultas), busy=sum(x["estado"] == "busy" for x in ss),
                        preg=sum(1 for x in ss if x["estado"] != "busy" and x.get("recap") and x["recap"][1]
                                 and x["recap"][2] >= (x["turno_ini"] or 0) - 5))
     try:
@@ -1786,7 +2026,7 @@ def datos(desde=0.0, hist=False, mini=False):
                  claude=[dict(s, nombre=_tapar(s["nombre"]), ahora_h=(s["ahora_h"][0], _tapar(s["ahora_h"][1]), s["ahora_h"][2]) if s["ahora_h"] else None,
                               **{k: (_tapar(s[k][0]),) + tuple(s[k][1:]) for k in ("dijo", "penso", "pidio", "recap") if s.get(k)},
                               act=[(a[0], _tapar(a[1]), a[2]) for a in s.get("act") or ()], plan=[[_tapar(p[0]), p[1]] for p in s.get("plan") or []],
-                              lanzo=[dict(x, etiqueta=_tapar(x["etiqueta"] or "")) for x in s["lanzo"]])
+                              lanzo=[dict(x, etiqueta=_tapar(x["etiqueta"] or "")) for x in s["lanzo"]], oculta=s["id"] in ocultas)
                          for s in u.get("sesiones") or []],
                  procesos=u.get("procesos") or [], cpu_modo=u.get("cpu_modo"), prio=bool(st.get("prio")), sonidos=_sonidos_on())
     if hist:
@@ -1825,6 +2065,8 @@ def get(h, ruta, arg):
         return h._enviar(200, open(HTML, "rb").read(), "text/html; charset=utf-8", cache="no-cache")
     if ruta == "/v2/maquina.js":
         return h._enviar(200, open(JS, "rb").read(), "text/javascript; charset=utf-8", cache="no-cache")
+    if ruta == "/api/v2/maquina/visual":
+        return h._enviar(200, json.dumps(visual_estado(), ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
     if ruta == "/api/v2/maquina/sesion":                 # el cajón de una sesión de Claude (4-dic-2026)
         r = sesion_detalle(str(arg("id", "") or ""))
         return h._enviar(200, json.dumps(r, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")

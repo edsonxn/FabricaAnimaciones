@@ -379,6 +379,22 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   te espera; `cl_res` en cada lectura) que abre la Máquina directo en las sesiones; la sección va justo debajo de los
   anillos. OJO: la clase de la sección en modo detallado es `detallada`, NO `det` (panel.html ya tiene `.det{display:none}`
   y la sección desaparecía en el panel clásico, 4-dic).
+  **«✨ Visual»** (tercer modo, 4-dic, pedido del usuario: «más visual, un resumen más digerible, generado con Claude por
+  botón, con sonido cada uno y animación»): mosaico de una tarjeta por sesión con emoji, título corto, anillo de avance,
+  estado («te espera» ámbar), resumen de 1-2 frases, ✓ logros, «Sigue: …» y «🙋 lo que necesita de ti». Lo escribe
+  **Haiku SOLO al oprimir «✨ Generar / Actualizar con Claude»** (`POST /api/v2/maquina/visual`; «↻ Todas» rehace todas):
+  `maquina.visual_generar` lanza `claude -p --model haiku --tools ""` sin MCP, 4 a la vez, con cwd
+  `datos/maquina/_visual_claude` (así esos procesos no salen como sesiones), y solo para las sesiones cuya «firma»
+  (horas de lo último dicho/pensado/pedido/cierre + plan + estado) cambió. Medido: 22 sesiones en ~45 s, ~8 s cada una.
+  Guarda en `datos/maquina/maquina_visual.json`; `GET /api/v2/maquina/visual` da el avance (la vista pregunta cada 1 s
+  mientras genera). Cada resumen que llega gira y suelta chispas con una campanita (WebAudio en el navegador, escala
+  pentatónica que sube; acorde al final; 🔊/🔇 en la barra, `localStorage.mqVisSon`). El estado vivo (trabajando / te espera)
+  manda sobre lo que dijo Haiku; «● novedades» = la sesión cambió desde su resumen.
+  **Ocultar sesiones** (4-dic, pedido del usuario): 🙈 en cada tarjeta (los tres modos) y **«🧹 Limpiar N»** = oculta de golpe
+  las que no tienen nada pendiente tuyo (no trabajan, sin pregunta en su cierre, sin trabajos lanzados ni pasos a medias).
+  NO las cierra: `POST /api/v2/maquina/ocultar` guarda `{id: hora de su última actividad}` en
+  `datos/maquina/maquina_ocultas.json`; si la sesión trabaja o escribe algo después, vuelve a salir sola
+  (`_ocultas_aplicar`). «👁 N ocultas» las enseña atenuadas para regresarlas; el chip 🤖 de arriba no las cuenta.
 - **Procesos activos (clic en CPU, GPU, RAM o VRAM)** (4-dic, pedido del usuario: «por qué Windows y lo demás tiene
   35 %»): panel lateral con TODO lo que suma, ordenable por CPU/GPU/RAM: trabajos y servicios de la fábrica, sesiones de
   Claude, programas (nombre amable + qué hacen: Defender, telemetría CompatTelRunner, Acronis…), lo de Windows (Sistema,

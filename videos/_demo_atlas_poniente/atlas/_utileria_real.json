@@ -1,0 +1,2420 @@
+[
+{
+"clase": "arroyo",
+"modelo": "moonbrook_humantwostory_set2",
+"casilla": "29_52",
+"zona": [
+42.29,
+70.04
+],
+"alto": 44.8,
+"giro": 180.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "arroyo",
+"modelo": "moonbrookhearse",
+"casilla": "29_52",
+"zona": [
+42.42,
+66.39
+],
+"alto": 43.3,
+"giro": 48.0,
+"escala": 1.0693359375,
+"tipo": "m2"
+},
+{
+"clase": "arroyo",
+"modelo": "moonbrook_townhall_nowall_set0",
+"casilla": "29_52",
+"zona": [
+42.92,
+66.8
+],
+"alto": 44.6,
+"giro": 92.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "arroyo",
+"modelo": "moonbrook_inn_set0",
+"casilla": "29_52",
+"zona": [
+43.59,
+67.8
+],
+"alto": 43.3,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "arroyo",
+"modelo": "moonbrook_blacksmith_set0",
+"casilla": "29_52",
+"zona": [
+44.59,
+70.59
+],
+"alto": 43.5,
+"giro": 186.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "aserradero",
+"modelo": "westfall_lumbermill_set0",
+"casilla": "29_51",
+"zona": [
+54.02,
+54.02
+],
+"alto": 33.9,
+"giro": 322.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "29_52",
+"zona": [
+42.75,
+70.46
+],
+"alto": 43.8,
+"giro": 158.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "29_50",
+"zona": [
+44.79,
+25.47
+],
+"alto": 41.4,
+"giro": 4.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "29_51",
+"zona": [
+46.6,
+37.55
+],
+"alto": 40.1,
+"giro": 137.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "29_51",
+"zona": [
+48.06,
+47.16
+],
+"alto": 42.5,
+"giro": 315.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "29_51",
+"zona": [
+52.12,
+33.41
+],
+"alto": 36.9,
+"giro": 150.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "29_51",
+"zona": [
+54.74,
+54.19
+],
+"alto": 33.7,
+"giro": 343.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "29_50",
+"zona": [
+55.09,
+27.62
+],
+"alto": 40.7,
+"giro": 347.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "carreta",
+"modelo": "westfallwagon01",
+"casilla": "30_50",
+"zona": [
+59.67,
+19.65
+],
+"alto": 31.0,
+"giro": 306.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "casa",
+"modelo": "westfall_humantwostory_set1",
+"casilla": "29_50",
+"zona": [
+56.02,
+30.48
+],
+"alto": 38.0,
+"giro": 52.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "espantapajaros",
+"modelo": "westfallscarecrow",
+"casilla": "29_51",
+"zona": [
+44.86,
+35.26
+],
+"alto": 40.7,
+"giro": 358.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "espantapajaros",
+"modelo": "westfallscarecrow",
+"casilla": "29_52",
+"zona": [
+46.82,
+66.88
+],
+"alto": 45.8,
+"giro": 157.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "espantapajaros",
+"modelo": "westfallscarecrow",
+"casilla": "29_50",
+"zona": [
+51.2,
+22.01
+],
+"alto": 42.3,
+"giro": 25.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "espantapajaros",
+"modelo": "westfallscarecrow",
+"casilla": "29_51",
+"zona": [
+54.42,
+32.57
+],
+"alto": 37.1,
+"giro": 102.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "espantapajaros",
+"modelo": "westfallscarecrow",
+"casilla": "30_50",
+"zona": [
+58.29,
+18.21
+],
+"alto": 29.1,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "establo",
+"modelo": "westfall_stable_set0",
+"casilla": "29_52",
+"zona": [
+41.91,
+70.78
+],
+"alto": 43.0,
+"giro": 88.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "establo",
+"modelo": "westfall_stable_set0",
+"casilla": "29_51",
+"zona": [
+51.68,
+32.07
+],
+"alto": 37.0,
+"giro": 94.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granero",
+"modelo": "westfall_barn_set2",
+"casilla": "28_52",
+"zona": [
+38.71,
+57.75
+],
+"alto": 43.2,
+"giro": 266.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granero",
+"modelo": "westfall_barn_set1",
+"casilla": "29_50",
+"zona": [
+48.5,
+20.33
+],
+"alto": 41.1,
+"giro": 137.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granja",
+"modelo": "westfall_human_farm_set5",
+"casilla": "29_50",
+"zona": [
+49.43,
+19.14
+],
+"alto": 37.8,
+"giro": 131.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granja_arroyo",
+"modelo": "moonbrook_human_farm_set1",
+"casilla": "29_52",
+"zona": [
+42.3,
+68.66
+],
+"alto": 40.0,
+"giro": 179.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granja_arroyo",
+"modelo": "moonbrook_human_farm_set2",
+"casilla": "29_52",
+"zona": [
+44.44,
+68.17
+],
+"alto": 39.9,
+"giro": 92.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granja_arroyo",
+"modelo": "moonbrook_human_farm_set1",
+"casilla": "29_52",
+"zona": [
+45.46,
+70.29
+],
+"alto": 40.3,
+"giro": 292.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granja_arroyo",
+"modelo": "moonbrook_human_farm_set2",
+"casilla": "29_51",
+"zona": [
+46.18,
+39.03
+],
+"alto": 37.2,
+"giro": 306.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "granja_arroyo",
+"modelo": "moonbrook_human_farm_set1",
+"casilla": "30_50",
+"zona": [
+56.51,
+19.29
+],
+"alto": 29.9,
+"giro": 224.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone02",
+"casilla": "28_52",
+"zona": [
+39.61,
+67.79
+],
+"alto": 46.3,
+"giro": 108.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone01",
+"casilla": "28_52",
+"zona": [
+39.76,
+67.76
+],
+"alto": 45.2,
+"giro": 296.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "28_52",
+"zona": [
+39.76,
+68.1
+],
+"alto": 45.2,
+"giro": 270.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "28_52",
+"zona": [
+39.77,
+67.4
+],
+"alto": 46.0,
+"giro": 273.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "28_52",
+"zona": [
+39.85,
+67.0
+],
+"alto": 45.8,
+"giro": 288.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone01",
+"casilla": "28_52",
+"zona": [
+40.07,
+67.25
+],
+"alto": 45.9,
+"giro": 265.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "28_52",
+"zona": [
+40.07,
+67.56
+],
+"alto": 45.7,
+"giro": 257.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "28_52",
+"zona": [
+40.13,
+67.91
+],
+"alto": 45.0,
+"giro": 273.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "28_52",
+"zona": [
+40.13,
+68.09
+],
+"alto": 44.8,
+"giro": 259.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "28_52",
+"zona": [
+40.19,
+66.99
+],
+"alto": 46.4,
+"giro": 248.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone02",
+"casilla": "28_52",
+"zona": [
+40.33,
+67.12
+],
+"alto": 47.1,
+"giro": 76.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "28_52",
+"zona": [
+40.34,
+67.75
+],
+"alto": 45.9,
+"giro": 89.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "28_52",
+"zona": [
+40.4,
+66.83
+],
+"alto": 47.6,
+"giro": 291.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "28_52",
+"zona": [
+40.43,
+68.16
+],
+"alto": 45.3,
+"giro": 271.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "28_52",
+"zona": [
+40.48,
+67.18
+],
+"alto": 47.2,
+"giro": 81.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_50",
+"zona": [
+41.63,
+29.38
+],
+"alto": 40.6,
+"giro": 271.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_50",
+"zona": [
+41.64,
+29.23
+],
+"alto": 40.9,
+"giro": 78.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone02",
+"casilla": "29_51",
+"zona": [
+51.42,
+49.37
+],
+"alto": 31.4,
+"giro": 31.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone01",
+"casilla": "29_51",
+"zona": [
+51.53,
+49.13
+],
+"alto": 31.8,
+"giro": 33.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+51.55,
+49.31
+],
+"alto": 31.4,
+"giro": 358.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone02",
+"casilla": "29_51",
+"zona": [
+51.63,
+49.02
+],
+"alto": 32.0,
+"giro": 42.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_51",
+"zona": [
+51.72,
+49.21
+],
+"alto": 31.6,
+"giro": 20.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+51.74,
+48.96
+],
+"alto": 32.3,
+"giro": 20.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+51.81,
+48.91
+],
+"alto": 32.4,
+"giro": 45.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+51.81,
+49.47
+],
+"alto": 31.3,
+"giro": 27.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_51",
+"zona": [
+51.88,
+48.82
+],
+"alto": 32.8,
+"giro": 61.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+51.88,
+49.11
+],
+"alto": 31.8,
+"giro": 30.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone01",
+"casilla": "29_51",
+"zona": [
+51.89,
+49.43
+],
+"alto": 31.1,
+"giro": 30.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone01",
+"casilla": "29_51",
+"zona": [
+51.96,
+49.01
+],
+"alto": 31.9,
+"giro": 48.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_51",
+"zona": [
+51.97,
+49.35
+],
+"alto": 31.3,
+"giro": 25.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+52.02,
+48.9
+],
+"alto": 32.4,
+"giro": 54.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_51",
+"zona": [
+52.04,
+49.31
+],
+"alto": 31.4,
+"giro": 19.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_51",
+"zona": [
+52.07,
+48.81
+],
+"alto": 32.6,
+"giro": 70.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone02",
+"casilla": "29_51",
+"zona": [
+52.1,
+49.25
+],
+"alto": 31.6,
+"giro": 51.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_51",
+"zona": [
+52.12,
+49.56
+],
+"alto": 31.5,
+"giro": 39.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+52.15,
+49.14
+],
+"alto": 31.8,
+"giro": 50.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone02",
+"casilla": "29_51",
+"zona": [
+52.18,
+48.68
+],
+"alto": 33.5,
+"giro": 69.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone03",
+"casilla": "29_51",
+"zona": [
+52.21,
+49.51
+],
+"alto": 31.6,
+"giro": 29.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone01",
+"casilla": "29_51",
+"zona": [
+52.24,
+48.97
+],
+"alto": 32.3,
+"giro": 55.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "lapida",
+"modelo": "tombstone04",
+"casilla": "29_51",
+"zona": [
+52.31,
+48.8
+],
+"alto": 33.2,
+"giro": 53.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "elwynnminecart",
+"casilla": "28_52",
+"zona": [
+29.69,
+63.59
+],
+"alto": 39.2,
+"giro": 30.2,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "28_52",
+"zona": [
+37.64,
+56.0
+],
+"alto": 43.9,
+"giro": 49.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "29_51",
+"zona": [
+41.59,
+47.09
+],
+"alto": 49.7,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "md_goldmine_set0",
+"casilla": "29_50",
+"zona": [
+44.68,
+23.51
+],
+"alto": 44.5,
+"giro": 339.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "29_52",
+"zona": [
+45.27,
+69.94
+],
+"alto": 43.5,
+"giro": 248.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "29_50",
+"zona": [
+50.15,
+18.6
+],
+"alto": 40.9,
+"giro": 330.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "elwynnminecart",
+"casilla": "29_51",
+"zona": [
+51.04,
+39.22
+],
+"alto": 37.8,
+"giro": 274.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "29_51",
+"zona": [
+51.45,
+49.53
+],
+"alto": 31.3,
+"giro": 227.3,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "29_52",
+"zona": [
+52.79,
+62.75
+],
+"alto": 37.5,
+"giro": 359.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "29_51",
+"zona": [
+53.15,
+53.46
+],
+"alto": 33.0,
+"giro": 299.8,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "29_50",
+"zona": [
+55.74,
+30.73
+],
+"alto": 36.6,
+"giro": 56.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "30_50",
+"zona": [
+56.53,
+13.7
+],
+"alto": 36.0,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "mina",
+"modelo": "caveminewheelbarrow01",
+"casilla": "30_50",
+"zona": [
+56.62,
+28.44
+],
+"alto": 37.0,
+"giro": 357.3,
+"escala": 0.8564453125,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminepowderkeg",
+"casilla": "28_52",
+"zona": [
+26.3,
+68.39
+],
+"alto": -0.3,
+"giro": 315.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminepowderkeg",
+"casilla": "28_52",
+"zona": [
+26.32,
+68.32
+],
+"alto": 0.3,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargonethang",
+"casilla": "28_52",
+"zona": [
+27.31,
+59.72
+],
+"alto": 11.6,
+"giro": 125.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargonet01",
+"casilla": "28_52",
+"zona": [
+27.51,
+60.03
+],
+"alto": 9.2,
+"giro": 114.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargonetboxes",
+"casilla": "28_52",
+"zona": [
+27.61,
+59.56
+],
+"alto": 10.7,
+"giro": 3.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargoboxes",
+"casilla": "28_52",
+"zona": [
+27.88,
+60.05
+],
+"alto": 10.9,
+"giro": 95.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargoboxes",
+"casilla": "28_52",
+"zona": [
+27.92,
+59.89
+],
+"alto": 10.7,
+"giro": 258.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargonetboxes",
+"casilla": "28_52",
+"zona": [
+28.15,
+68.86
+],
+"alto": 11.0,
+"giro": 3.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargoboxes",
+"casilla": "28_52",
+"zona": [
+38.77,
+69.34
+],
+"alto": 42.6,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "az_deadmines_a_set0",
+"casilla": "28_52",
+"zona": [
+42.53,
+72.8
+],
+"alto": 45.3,
+"giro": 269.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargonetboxes",
+"casilla": "29_50",
+"zona": [
+42.62,
+12.35
+],
+"alto": 14.0,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminelumberpilesmall",
+"casilla": "29_52",
+"zona": [
+42.76,
+70.5
+],
+"alto": 44.8,
+"giro": 337.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargoboxes",
+"casilla": "29_52",
+"zona": [
+43.06,
+71.38
+],
+"alto": 42.6,
+"giro": 221.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargonetboxes",
+"casilla": "29_52",
+"zona": [
+43.14,
+71.29
+],
+"alto": 42.8,
+"giro": 335.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminepowderkeg",
+"casilla": "29_52",
+"zona": [
+43.14,
+71.48
+],
+"alto": 42.0,
+"giro": 239.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargonet01",
+"casilla": "29_52",
+"zona": [
+43.17,
+71.48
+],
+"alto": 41.7,
+"giro": 181.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminepowderkeg",
+"casilla": "29_52",
+"zona": [
+43.2,
+71.47
+],
+"alto": 42.0,
+"giro": 29.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminepowderkeg",
+"casilla": "29_50",
+"zona": [
+47.56,
+8.96
+],
+"alto": 1.3,
+"giro": 307.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminepowderkeg",
+"casilla": "29_51",
+"zona": [
+51.6,
+32.5
+],
+"alto": 36.5,
+"giro": 0.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "minas",
+"modelo": "deadminecargoboxes",
+"casilla": "29_51",
+"zona": [
+52.9,
+53.17
+],
+"alto": 33.2,
+"giro": 52.3,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "molino",
+"modelo": "westfallwindmill",
+"casilla": "29_50",
+"zona": [
+40.65,
+17.5
+],
+"alto": 39.2,
+"giro": 283.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "molino",
+"modelo": "westfallwindmill",
+"casilla": "29_52",
+"zona": [
+49.9,
+68.69
+],
+"alto": 41.9,
+"giro": 188.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "molino",
+"modelo": "westfallwindmill",
+"casilla": "29_51",
+"zona": [
+51.87,
+33.48
+],
+"alto": 36.1,
+"giro": 161.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "molino",
+"modelo": "westfallwindmill",
+"casilla": "29_51",
+"zona": [
+52.27,
+33.99
+],
+"alto": 36.3,
+"giro": 160.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.05,
+69.06
+],
+"alto": 45.2,
+"giro": 4.5,
+"escala": 1.072265625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.07,
+69.76
+],
+"alto": 44.5,
+"giro": 31.6,
+"escala": 1.1865234375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.27,
+68.44
+],
+"alto": 45.0,
+"giro": 73.1,
+"escala": 0.8681640625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.3,
+68.82
+],
+"alto": 46.1,
+"giro": 327.2,
+"escala": 0.9130859375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.33,
+65.86
+],
+"alto": 42.2,
+"giro": 118.2,
+"escala": 0.7548828125,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.35,
+67.4
+],
+"alto": 45.1,
+"giro": 4.7,
+"escala": 0.9326171875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.35,
+69.17
+],
+"alto": 46.0,
+"giro": 154.5,
+"escala": 0.951171875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.5,
+67.98
+],
+"alto": 45.9,
+"giro": 340.3,
+"escala": 1.0546875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.53,
+68.69
+],
+"alto": 46.6,
+"giro": 289.2,
+"escala": 0.9765625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.57,
+66.56
+],
+"alto": 43.9,
+"giro": 326.6,
+"escala": 0.8134765625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.69,
+67.46
+],
+"alto": 46.0,
+"giro": 161.4,
+"escala": 1.08984375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.78,
+66.36
+],
+"alto": 43.6,
+"giro": 229.2,
+"escala": 0.904296875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.8,
+68.11
+],
+"alto": 46.2,
+"giro": 301.7,
+"escala": 1.1357421875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.9,
+65.73
+],
+"alto": 42.1,
+"giro": 131.8,
+"escala": 1.0546875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+46.95,
+68.7
+],
+"alto": 45.1,
+"giro": 173.8,
+"escala": 1.0185546875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+47.08,
+67.14
+],
+"alto": 47.0,
+"giro": 134.5,
+"escala": 0.7802734375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+47.14,
+66.63
+],
+"alto": 45.9,
+"giro": 113.2,
+"escala": 1.2099609375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+47.23,
+68.04
+],
+"alto": 44.1,
+"giro": 97.0,
+"escala": 0.9150390625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+47.38,
+65.55
+],
+"alto": 39.7,
+"giro": 349.8,
+"escala": 0.8427734375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+47.51,
+66.18
+],
+"alto": 41.4,
+"giro": 335.3,
+"escala": 1.1328125,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_52",
+"zona": [
+47.55,
+66.9
+],
+"alto": 46.8,
+"giro": 175.1,
+"escala": 1.0615234375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+48.25,
+32.78
+],
+"alto": 38.2,
+"giro": 270.1,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+48.32,
+27.32
+],
+"alto": 43.7,
+"giro": 338.1,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+48.33,
+32.23
+],
+"alto": 38.6,
+"giro": 243.4,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+48.46,
+28.11
+],
+"alto": 44.4,
+"giro": 201.6,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+48.47,
+33.55
+],
+"alto": 37.5,
+"giro": 284.1,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+48.9,
+27.93
+],
+"alto": 43.1,
+"giro": 162.4,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+48.91,
+26.36
+],
+"alto": 43.0,
+"giro": 241.8,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+48.93,
+27.18
+],
+"alto": 43.3,
+"giro": 214.8,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+48.94,
+34.33
+],
+"alto": 37.1,
+"giro": 298.2,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+49.05,
+33.08
+],
+"alto": 36.9,
+"giro": 89.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+49.26,
+32.58
+],
+"alto": 38.2,
+"giro": 200.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+49.39,
+27.86
+],
+"alto": 42.5,
+"giro": 145.7,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+49.5,
+34.05
+],
+"alto": 36.4,
+"giro": 95.2,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+49.74,
+26.59
+],
+"alto": 44.0,
+"giro": 248.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+49.82,
+27.36
+],
+"alto": 43.1,
+"giro": 192.9,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+49.86,
+33.5
+],
+"alto": 37.1,
+"giro": 96.1,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+50.22,
+34.33
+],
+"alto": 37.1,
+"giro": 85.2,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+50.41,
+27.14
+],
+"alto": 42.6,
+"giro": 251.2,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+52.83,
+25.57
+],
+"alto": 41.7,
+"giro": 163.7,
+"escala": 0.80859375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+53.07,
+25.8
+],
+"alto": 43.3,
+"giro": 43.4,
+"escala": 0.837890625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+53.1,
+25.05
+],
+"alto": 42.1,
+"giro": 293.3,
+"escala": 1.109375,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+53.56,
+25.29
+],
+"alto": 43.7,
+"giro": 269.6,
+"escala": 1.1455078125,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+53.65,
+24.75
+],
+"alto": 43.1,
+"giro": 266.3,
+"escala": 1.0791015625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+53.68,
+25.7
+],
+"alto": 43.9,
+"giro": 10.3,
+"escala": 1.015625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+54.05,
+25.56
+],
+"alto": 43.8,
+"giro": 17.5,
+"escala": 1.2001953125,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+54.09,
+24.34
+],
+"alto": 41.0,
+"giro": 155.5,
+"escala": 0.873046875,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+54.53,
+24.9
+],
+"alto": 40.6,
+"giro": 325.3,
+"escala": 1.125,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+54.73,
+25.34
+],
+"alto": 41.6,
+"giro": 145.1,
+"escala": 1.2265625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+54.77,
+24.45
+],
+"alto": 39.4,
+"giro": 253.6,
+"escala": 1.01953125,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+55.08,
+24.75
+],
+"alto": 41.0,
+"giro": 24.7,
+"escala": 0.78515625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+55.23,
+25.2
+],
+"alto": 40.9,
+"giro": 78.2,
+"escala": 0.87890625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_50",
+"zona": [
+55.62,
+24.46
+],
+"alto": 42.1,
+"giro": 357.5,
+"escala": 1.0078125,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "29_51",
+"zona": [
+55.75,
+36.35
+],
+"alto": 39.8,
+"giro": 84.6,
+"escala": 0.931640625,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+56.67,
+20.57
+],
+"alto": 32.7,
+"giro": 129.3,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+56.81,
+21.18
+],
+"alto": 34.0,
+"giro": 172.1,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+56.89,
+19.99
+],
+"alto": 33.1,
+"giro": 177.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+57.17,
+20.73
+],
+"alto": 32.5,
+"giro": 261.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+57.33,
+21.64
+],
+"alto": 32.8,
+"giro": 79.1,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+57.39,
+20.2
+],
+"alto": 32.5,
+"giro": 38.6,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+57.45,
+21.15
+],
+"alto": 33.3,
+"giro": 113.3,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+57.74,
+20.53
+],
+"alto": 32.8,
+"giro": 62.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "pajar",
+"modelo": "westfallhaystack02",
+"casilla": "30_50",
+"zona": [
+57.77,
+20.05
+],
+"alto": 31.8,
+"giro": 341.8,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "ruinas",
+"modelo": "westfallruins03",
+"casilla": "28_52",
+"zona": [
+33.59,
+74.08
+],
+"alto": 37.0,
+"giro": 329.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "ruinas",
+"modelo": "westfallruins01",
+"casilla": "28_52",
+"zona": [
+33.96,
+74.97
+],
+"alto": 35.0,
+"giro": 61.0,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "ruinas",
+"modelo": "westfallruins01",
+"casilla": "29_51",
+"zona": [
+41.03,
+47.94
+],
+"alto": 43.2,
+"giro": 359.0,
+"escala": 1.0478515625,
+"tipo": "m2"
+},
+{
+"clase": "ruinas",
+"modelo": "westfallruins03",
+"casilla": "29_51",
+"zona": [
+41.41,
+47.18
+],
+"alto": 43.4,
+"giro": 263.6,
+"escala": 1.01953125,
+"tipo": "m2"
+},
+{
+"clase": "ruinas",
+"modelo": "westfallruins03",
+"casilla": "29_51",
+"zona": [
+41.44,
+48.07
+],
+"alto": 45.0,
+"giro": 82.7,
+"escala": 0.75390625,
+"tipo": "m2"
+},
+{
+"clase": "torre_guardia",
+"modelo": "guardtower_set1",
+"casilla": "29_51",
+"zona": [
+56.89,
+47.18
+],
+"alto": 60.5,
+"giro": 291.5,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "torre_guardia",
+"modelo": "guardtower_set1",
+"casilla": "30_50",
+"zona": [
+65.75,
+17.09
+],
+"alto": 33.1,
+"giro": 68.0,
+"escala": 1.0,
+"tipo": "wmo"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_52",
+"zona": [
+42.08,
+70.74
+],
+"alto": 43.3,
+"giro": 9.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_52",
+"zona": [
+42.33,
+70.62
+],
+"alto": 42.9,
+"giro": 255.5,
+"escala": 0.919921875,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_52",
+"zona": [
+45.74,
+59.91
+],
+"alto": 31.3,
+"giro": 42.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_52",
+"zona": [
+46.28,
+57.59
+],
+"alto": 31.8,
+"giro": 346.5,
+"escala": 1.0,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_52",
+"zona": [
+46.34,
+57.77
+],
+"alto": 30.8,
+"giro": 38.0,
+"escala": 0.849609375,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_52",
+"zona": [
+46.44,
+57.76
+],
+"alto": 31.4,
+"giro": 308.0,
+"escala": 0.8994140625,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_51",
+"zona": [
+48.59,
+40.89
+],
+"alto": 44.1,
+"giro": 249.1,
+"escala": 0.7451171875,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_51",
+"zona": [
+48.7,
+40.91
+],
+"alto": 43.5,
+"giro": 23.0,
+"escala": 0.83984375,
+"tipo": "m2"
+},
+{
+"clase": "vaca_muerta",
+"modelo": "deadcow",
+"casilla": "29_50",
+"zona": [
+52.09,
+21.89
+],
+"alto": 41.7,
+"giro": 139.0,
+"escala": 1.0,
+"tipo": "m2"
+}
+]

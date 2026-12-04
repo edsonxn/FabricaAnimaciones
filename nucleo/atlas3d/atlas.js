@@ -4280,6 +4280,1016 @@ function capaObjeto(c) {
   });
 }
 
+// ====== _demo_atlas_poniente (diseñado el 3-dic, integrado el 4-dic): capas nuevas del kit · campos_quemados_b, destello_b, remolino_pon_d, vetas_oro_e1, chispas_e1, compuerta_e2, sillares_calb, exodo_calb, carta_cae_f, factura_rollo_f
+// DÓNDE: las dos funciones van en nucleo/atlas3d/atlas.js ANTES de la línea `(async () => {` (después de capaFuegoT8).
+// Las dos líneas de REGISTRO (al final de este bloque) van en el despacho de capas, justo después de
+//       else if (c.tipo === 'ojivas_t11') capaOjivasT11(c);
+// Probado con una copia (atlas/_dirigir/B_granjas/atlas_prueba.mjs): node --check OK; chequeo 0 ERROR / 0 AVISO.
+
+// ====== _demo_atlas_poniente B_granjas (diseñado el 3-dic): capas nuevas del kit (solo se añaden; no cambian nada de arriba)
+// campos_quemados_b · destello_b
+// ------------------------------------------------------------------ CAMPOS QUEMADOS (3-dic-2026, _demo_atlas_poniente
+// B_granjas: «La Hermandad quemó los campos y saló la tierra para que nada volviera a crecer»). Sobre el rayado REAL de
+// cada campo del mapa M (polígono medido en el mapa de la zona): un frente de fuego irregular avanza desde `ini` y deja
+// detrás tierra calcinada (velo oscuro que DEJA VER el rayado original: nunca opaco), grietas de brasa que se enfrían,
+// humo que sube y, al final, la COSTRA DE SAL: motas blancas que se extienden desde el mismo punto. El estado del campo
+// cambia en su sitio: oro → negro → blanco muerto. Plano a la altura del suelo del centro del campo (sube con la losa:
+// el polígono tiene que caer ENTERO dentro de la losa; tomas.py lo recorta). No tapa letras: solo pinta dentro del campo.
+// c: campos [{poligono [[u, v]…], ini [u, v], retraso (s)}], t0, dur (1.5: el frente cruza el campo), brasas (1.8: vida
+//    de la brasa en s), sal (s desde t0 en que entra la sal; dur + .4), salDur (1.0), humo (14 bocanadas por campo),
+//    humoVida (2.6), color ('#2a1f19': calcinado), colorBrasa ('#ff6a1a'), colorSal ('#f3efe6'), velo (.62: opacidad
+//    máxima del calcinado), op (claves), dy (.1), semilla (5), ancla (encima del centro del primer campo)
+function capaCamposQuemadosB(c) {
+  const dur = c.dur || 1.5, vidaB = c.brasas || 1.8, tSal = c.sal ?? dur + .4, salDur = c.salDur || 1, velo = c.velo ?? .62;
+  const dy = c.dy ?? .1, sem = c.semilla || 5, r = rnd(sem), t0 = c.t0 || 0, nHumo = c.humo ?? 14, vidaH = c.humoVida || 2.6;
+  const cC = _col(c.color, '#2a1f19'), cB = _col(c.colorBrasa, '#ff6a1a'), cS = _col(c.colorSal, '#f3efe6');
+  const texHumo = texturaRadial('rgba(150,140,130,.85)', 'rgba(110,100,92,0)');
+  const ruido = `float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+    float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
+      return mix(mix(h21(i), h21(i + vec2(1., 0.)), f.x), mix(h21(i + vec2(0., 1.)), h21(i + vec2(1., 1.)), f.x), f.y); }
+    float fbm(vec2 p){ return .55 * vn(p) + .3 * vn(p * 2.03 + 7.1) + .15 * vn(p * 4.1 + 3.7); }`;
+  const comun = `varying vec2 vP; uniform sampler2D uMask; uniform vec2 uTam, uIni;
+    uniform float uDmax, uEdad, uDur, uVidaB, uSal, uOp, uVelo, uSem; uniform vec3 uC, uB, uS;
+    ${ruido}
+    float M(){ return texture2D(uMask, vec2(vP.x / uTam.x, 1. - vP.y / uTam.y)).r; }
+    float dist(){ return length(vP - uIni) + (fbm(vP * .55 + uSem) - .5) * 3.2; }`;
+  // vP = (este, sur) en unidades del mundo desde la esquina noroeste del campo (uv.y = 0 es el sur del plano)
+  const vs = 'varying vec2 vP; uniform vec2 uTam; void main(){ vP = vec2(uv.x, 1. - uv.y) * uTam; ' +
+             'gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }';
+  const fsCal = `${comun}
+    void main(){
+      float m = M(); if (m < .01 || uEdad < 0.) discard;
+      float d = dist(), R = uDmax * clamp(uEdad / uDur, 0., 1.);
+      float q = 1. - smoothstep(R - 1.4, R, d);                               // ya pasó el frente
+      float n = fbm(vP * 1.7 + uSem * 1.3);
+      gl_FragColor = vec4(uC * (.75 + .5 * n), clamp(q * uVelo * (.85 + .3 * n), 0., 1.) * m * uOp);
+      #include <colorspace_fragment>
+    }`;
+  const fsBrasa = `${comun}
+    void main(){
+      float m = M(); if (m < .01 || uEdad < 0.) discard;
+      float d = dist(), R = uDmax * clamp(uEdad / uDur, 0., 1.);
+      float e = (d - R) / .8, fr = exp(-e * e) * (1. - smoothstep(uDur, uDur + .5, uEdad));   // el frente encendido
+      float edad = uEdad - uDur * clamp(d / uDmax, 0., 1.);                   // s desde que el frente pasó por aquí
+      float g = abs(fbm(vP * 1.25 + uSem * .7) - .5);
+      float br = (1. - smoothstep(.012, .05, g)) * step(0., edad) * exp(-max(edad, 0.) / uVidaB) * (1. - .6 * uSal);
+      float k = (fr * 1.3 + br * (.85 + .25 * sin(uEdad * 9. + vP.x * 3.))) * m * uOp;
+      gl_FragColor = vec4(mix(uB, vec3(1., .86, .5), clamp(fr, 0., 1.) * .6), clamp(k, 0., 1.));
+      #include <colorspace_fragment>
+    }`;
+  const fsSal = `${comun}
+    void main(){
+      float m = M(); if (m < .01 || uSal <= 0.) discard;
+      float d = dist(), Rs = uDmax * uSal;
+      float fr = 1. - smoothstep(Rs - 1.6, Rs, d);                            // la sal se extiende desde el mismo punto
+      float mota = vn(vP * 9. + uSem * 2.1), th = mix(.92, .55, uSal);                  // grano fino: costra, no manchas
+      float a = (smoothstep(th, th + .14, mota) * .55 + .32 * uSal) * fr;
+      gl_FragColor = vec4(uS * (.92 + .08 * mota), clamp(a, 0., 1.) * m * uOp);
+      #include <colorspace_fragment>
+    }`;
+  const campos = (c.campos || []).map((f, j) => {
+    const pol = f.poligono;
+    const [u0, v0, u1, v1] = pol.reduce((b, [u, v]) => [Math.min(b[0], u), Math.min(b[1], v), Math.max(b[2], u), Math.max(b[3], v)], [1, 1, 0, 0]);
+    const Wd = Math.max((u1 - u0) * MAPA, .1), Hd = Math.max((v1 - v0) * D, .1);
+    const cv = document.createElement('canvas'); cv.width = 256; cv.height = Math.max(32, Math.round(256 * Hd / Wd));
+    const g = cv.getContext('2d'); g.filter = 'blur(1.5px)'; g.fillStyle = '#fff'; g.beginPath();   // fila 0 = v0 (norte)
+    pol.forEach(([u, v], i) => { const x = (u - u0) / (u1 - u0) * cv.width, y = (v - v0) / (v1 - v0) * cv.height; i ? g.lineTo(x, y) : g.moveTo(x, y); });
+    g.closePath(); g.fill();
+    const ini = f.ini || [(u0 + u1) / 2, (v0 + v1) / 2];
+    const iP = new THREE.Vector2((ini[0] - u0) * MAPA, (ini[1] - v0) * D);
+    const dMax = Math.max(...[[0, 0], [Wd, 0], [0, Hd], [Wd, Hd]].map(([x, z]) => Math.hypot(x - iP.x, z - iP.y))) * 1.08 + 1.6;
+    const U = { uMask: { value: new THREE.CanvasTexture(cv) }, uTam: { value: new THREE.Vector2(Wd, Hd) }, uIni: { value: iP },
+                uDmax: { value: dMax }, uEdad: { value: -1 }, uDur: { value: dur }, uVidaB: { value: vidaB }, uSal: { value: 0 },
+                uOp: { value: 1 }, uVelo: { value: velo }, uSem: { value: r() * 50 }, uC: { value: cC }, uB: { value: cB }, uS: { value: cS } };
+    const geo = new THREE.PlaneGeometry(Wd, Hd); geo.rotateX(-Math.PI / 2);
+    const capa = (fs, orden, suma) => {
+      const m = new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: vs, fragmentShader: fs, transparent: true,
+        depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, blending: suma ? THREE.AdditiveBlending : THREE.NormalBlending }));
+      m.renderOrder = orden; m.frustumCulled = false; m.visible = false; scene.add(m); return m;
+    };
+    const mallas = [capa(fsCal, 4, false), capa(fsSal, 5, false), capa(fsBrasa, 6, true)];
+    const cx = ((u0 + u1) / 2 - .5) * MAPA, cz = ((v0 + v1) / 2 - .5) * D;
+    const cu = pol.reduce((s, p) => s + p[0], 0) / pol.length, cvv = pol.reduce((s, p) => s + p[1], 0) / pol.length;
+    // humo: bocanadas desde puntos DENTRO del campo, cada una nace poco después de que el frente pase por su sitio
+    const humo = [];
+    for (let i = 0, intentos = 0; i < nHumo && intentos < 400; intentos++) {
+      const u = u0 + r() * (u1 - u0), v = v0 + r() * (v1 - v0);
+      if (!dentro(pol, u, v)) continue;
+      const paso = dur * clamp(Math.hypot((u - ini[0]) * MAPA, (v - ini[1]) * D) / dMax);
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texHumo, color: new THREE.Color('#3a332e'), transparent: true,
+        depthWrite: false, opacity: 0 }));
+      sp.renderOrder = 8; sp.visible = false; scene.add(sp);
+      humo.push({ sp, u, v, nace: paso + .15 + r() * (vidaB + .8), deriva: .6 + r() * .8, f: r() * 6.28 }); i++;
+    }
+    return { mallas, U, ret: f.retraso || 0, cx, cz, cu, cv: cvv, humo, pol };
+  });
+  if (c.ancla && campos.length) anclasDef[c.ancla] = () => P(campos[0].cu, campos[0].cv, dy + 1.2);
+  const gris = new THREE.Color(), oscuro = new THREE.Color('#2b2622'), claro = new THREE.Color('#9a928a');
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1);
+    for (const k of campos) {
+      const edad = t - t0 - k.ret, vis = edad >= -.01 && op > .01;
+      k.mallas.forEach(m => { m.visible = vis; });
+      if (!vis) { k.humo.forEach(h => { h.sp.visible = false; }); continue; }
+      const y = suelo(k.cu, k.cv) + dy;
+      k.mallas.forEach(m => m.position.set(k.cx, y, k.cz));
+      k.U.uEdad.value = edad; k.U.uOp.value = op; k.U.uSal.value = suave((edad - tSal) / salDur);
+      for (const h of k.humo) {
+        const a = (edad - h.nace) / vidaH;
+        h.sp.visible = a > 0 && a < 1; if (!h.sp.visible) continue;
+        const p = P(h.u, h.v, dy);
+        h.sp.position.set(p.x + a * h.deriva, y + .3 + a * 3.2 + .1 * Math.sin(t * 2 + h.f), p.z - a * .35);
+        h.sp.scale.setScalar(.8 + 2.6 * a);
+        h.sp.material.color.copy(gris.copy(oscuro).lerp(claro, a));
+        h.sp.material.opacity = .5 * Math.sin(Math.PI * a) * (1 - .3 * a) * op;
+      }
+    }
+  });
+}
+
+// ------------------------------------------------------------------ DESTELLO (3-dic-2026, _demo_atlas_poniente B_granjas:
+// «dejaron atrás el reloj de bolsillo»): el brillo con que el juego marca un OBJETO DE MISIÓN que se puede recoger
+// (estrella de cuatro puntas que late y chispas doradas que suben), puesto donde está el objeto de verdad (el ropero de
+// los Cejade, dentro de su casa). `sobre` (true por defecto) = se ve a través del tejado (sin prueba de profundidad).
+// u, v, dy (.6), alto (.9: la estrella), n (7 chispas), color ('#ffd76a'), t0, t1 (se encoge en .3 s), op (claves),
+// sobre, semilla (3), ancla (encima de la estrella)
+function capaDestelloB(c) {
+  const alto = c.alto || .9, n = c.n ?? 7, col = _col(c.color, '#ffd76a'), sobre = c.sobre !== false, r = rnd(c.semilla || 3);
+  const cv = document.createElement('canvas'); cv.width = cv.height = 128;
+  const g = cv.getContext('2d'), gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.16, 'rgba(255,255,255,.5)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
+  g.fillStyle = 'rgba(255,255,255,.95)'; g.beginPath();                    // estrella de cuatro puntas
+  g.moveTo(64, 0); g.lineTo(69, 59); g.lineTo(128, 64); g.lineTo(69, 69); g.lineTo(64, 128); g.lineTo(59, 69); g.lineTo(0, 64); g.lineTo(59, 59);
+  g.closePath(); g.fill();
+  const tex = new THREE.CanvasTexture(cv);
+  const hazSprite = () => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, depthWrite: false,
+    depthTest: !sobre, blending: THREE.AdditiveBlending, opacity: 0 })); s.renderOrder = 11; s.visible = false; scene.add(s); return s; };
+  const estrella = hazSprite(), chispas = [];
+  for (let i = 0; i < n; i++) chispas.push({ s: hazSprite(), f: r(), ang: r() * 6.28, rad: .25 + r() * .3 });
+  if (c.ancla) anclasDef[c.ancla] = () => P(c.u, c.v, (c.dy ?? .6) + alto * .9);
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9;
+  actualizables.push(t => {
+    const k = rebote((t - t0) / .5) * (1 - suave((t - (t1 - .3)) / .3)) * claves(c.op, t, 1), vis = t >= t0 && t <= t1 && k > .01;
+    estrella.visible = vis; chispas.forEach(q => { q.s.visible = vis; });
+    if (!vis) return;
+    const p = P(c.u, c.v, c.dy ?? .6);
+    estrella.position.copy(p); estrella.scale.setScalar(alto * Math.max(k, 1e-3) * (1 + .22 * Math.sin(t * 7)));
+    estrella.material.rotation = (t - t0) * .8; estrella.material.opacity = Math.min(k, 1);
+    for (const q of chispas) {
+      const a = ((t - t0) / 1.3 + q.f) % 1, s = Math.sin(Math.PI * a);
+      q.s.position.set(p.x + Math.cos(q.ang + a) * q.rad * alto, p.y + a * alto * 1.4, p.z + Math.sin(q.ang + a) * q.rad * alto);
+      q.s.scale.setScalar(.28 * alto * Math.max(s, 1e-3)); q.s.material.opacity = Math.min(k, 1) * s;
+    }
+  });
+}
+
+// ---- REGISTRO (en el despacho, justo después de `      else if (c.tipo === 'ojivas_t11') capaOjivasT11(c);`):
+
+// ====== _demo_atlas_poniente C_albaniles (diseñado el 3-dic): capas nuevas
+// ------------------------------------------------------------------ SILLARES (C_albaniles, frases 7-8: «la Hermandad de los
+// Albañiles la reconstruyó piedra por piedra… en los disturbios una piedra mató a la reina Tiffin Wrynn»)
+// La MURALLA de una ciudad se levanta sillar a sillar sobre su losa. Primero el CORDEL del replanteo: estacas en cada
+// vértice del eje y un hilo de tiza que se tiende de un extremo al otro (`abre`, en `trazaDur` s). Luego los sillares CAEN
+// uno a uno: los `lentos` primeros al ritmo de la voz (separados `paso0` s, con un destello dorado al asentar) y el resto
+// cada vez más deprisa hasta asentar el último en `t1`; hiladas a soga con la junta trabada (media pieza corrida) y, si
+// `almenas`, un remate de un sillar sí y otro no. Cada sillar levanta su bocanada de polvo y BORRA el `hollin` que tenía
+// más cerca (manchas de ceniza con brasa que salen en `hollin.aparece`: la ciudad arrasada sana piedra por piedra). Al
+// asentar el último, una luz dorada recorre el muro (`brilloDur`). `tiembla` (claves de amplitud) sacude los sillares
+// (el motín). `lanza` arranca el sillar del remate más cercano a `lanza.de`, lo tira en arco girando y cae en `lanza.a`
+// con un destello rojo y polvo; ahí se queda tirado (la piedra que mató a la reina).
+// c: muro [[u, v], …] (eje, de un extremo al otro; todo dentro de su losa), hiladas (3), largo (.6), alto (.32),
+//    fondo (.42), junta (.06), almenas (true), color ('#cfc2a2'), color2 ('#9d8e70'), abre (s; sin abre no hay cordel),
+//    trazaDur (1.2), colorTraza ('#fff0c0'), t0 (s: asienta el 1.er sillar), lentos (2), paso0 (.64), t1 (s: asienta el
+//    último), caida (.42 s), altoCaida (4.5), brilloDur (.9), tiembla (claves), hollin {n (30), area [u0, v0, u1, v1],
+//    radio (1.5), aparece (s), dur (.7)}, lanza {de [u, v], a [u, v], sale (s), llega (s), arco (3), color ('#ff3a22')},
+//    op (claves), dy (claves), semilla, ancla (encima del centro del muro), anclaGolpe (donde cae la piedra lanzada).
+// Tiempos LOCALES: t0, t1, abre, op y dy los pasa toma(); tiembla, hollin.aparece y lanza.sale/llega van con _lc().
+function texturaBrasaCalb() {                    // anillo de brasa (aditivo) para el borde de las manchas de hollín
+  const cv = document.createElement('canvas'); cv.width = cv.height = 128;
+  const g = cv.getContext('2d'), gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  // 4-dic: brasas SUELTAS (puntos irregulares + resplandor tenue), no un anillo: el anillo nítido leía como interfaz
+  gr.addColorStop(0, 'rgba(255,110,30,0)'); gr.addColorStop(.4, 'rgba(255,110,30,.10)'); gr.addColorStop(.75, 'rgba(255,120,40,.16)');
+  gr.addColorStop(1, 'rgba(255,90,20,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
+  let sem = 7; const al = () => (sem = (sem * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 46; i++) {
+    const ang = al() * 6.283, rr = 14 + al() * 44, x = 64 + Math.cos(ang) * rr, y = 64 + Math.sin(ang) * rr, ra = 1.5 + al() * 4;
+    const gp = g.createRadialGradient(x, y, 0, x, y, ra);
+    gp.addColorStop(0, `rgba(255,${170 + Math.round(al() * 60)},70,${(.55 + al() * .45).toFixed(2)})`); gp.addColorStop(1, 'rgba(255,90,20,0)');
+    g.fillStyle = gp; g.fillRect(x - ra, y - ra, ra * 2, ra * 2);
+  }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+function capaSillaresCalb(c) {
+  const r = rnd(c.semilla || 17);
+  const largo = c.largo || .6, alto = c.alto || .32, fondo = c.fondo || .42, junta = c.junta ?? .06;
+  const hiladas = c.hiladas || 3, paso = largo + junta, caida = c.caida || .42, altoCaida = c.altoCaida || 4.5;
+  // eje del muro en unidades del mundo, con distancia acumulada
+  const eje = c.muro.map(([u, v]) => [(u - .5) * MAPA, (v - .5) * D]);
+  const acum = [0];
+  for (let i = 1; i < eje.length; i++) acum.push(acum[i - 1] + Math.hypot(eje[i][0] - eje[i - 1][0], eje[i][1] - eje[i - 1][1]));
+  const total = acum[acum.length - 1];
+  const enEje = d => {                                 // (u, v) y rumbo (giro y de three) a la distancia d del eje
+    d = clamp(d, 0, total); let i = 0;
+    while (i < eje.length - 2 && acum[i + 1] < d) i++;
+    const s = (d - acum[i]) / Math.max(acum[i + 1] - acum[i], 1e-6);
+    const dx = eje[i + 1][0] - eje[i][0], dz = eje[i + 1][1] - eje[i][1];
+    return { u: (eje[i][0] + dx * s) / MAPA + .5, v: (eje[i][1] + dz * s) / D + .5, rumbo: Math.atan2(-dz, dx) };
+  };
+  // sillares: hiladas a soga con la junta trabada; las impares van al revés (el albañil vuelve por el otro lado)
+  const nH = Math.max(2, Math.floor((total + junta) / paso)), margen = (total - (nH * paso - junta)) / 2;
+  const sill = [];
+  const filas = hiladas + (c.almenas !== false ? 1 : 0);
+  for (let h = 0; h < filas; h++) {
+    const almena = h === hiladas, corre = h % 2 ? paso / 2 : 0, n = h % 2 ? nH - 1 : nH, fila = [];
+    for (let k = 0; k < n; k++) {
+      if (almena && k % 2) continue;
+      const d = margen + corre + k * paso + largo / 2;
+      fila.push({ h, d, ...enEje(d) });
+    }
+    if (h % 2) fila.reverse();
+    sill.push(...fila);
+  }
+  // cuándo asienta cada sillar: los lentos al ritmo de la voz; los demás se aceleran hasta t1
+  const N = sill.length, L = Math.min(c.lentos ?? 2, N), p0 = c.paso0 ?? .64, t0 = c.t0 ?? 0;
+  const tL = t0 + Math.max(L - 1, 0) * p0, t1 = Math.max(c.t1 ?? tL + 3, tL + .2), M = N - L;
+  sill.forEach((s, i) => { s.T = i < L ? t0 + i * p0 : tL + (t1 - tL) * Math.pow((i - L + 1) / Math.max(M, 1), .6); });
+  // mallas
+  const geo = new THREE.BoxGeometry(largo, alto, fondo);
+  const cA = new THREE.Color(c.color || '#cfc2a2'), cB = new THREE.Color(c.color2 || '#9d8e70'), oro = new THREE.Color('#ffcf70');
+  const nube = texturaNube((c.semilla || 17) + 3), colPolvo = new THREE.Color('#d9c7a3');
+  for (const s of sill) {
+    s.mat = new THREE.MeshStandardMaterial({ color: cA.clone().lerp(cB, r() * .8), roughness: .92, metalness: 0, emissive: oro.clone(),
+                                             emissiveIntensity: 0, transparent: true, opacity: 0 });
+    s.me = new THREE.Mesh(geo, s.mat); s.me.castShadow = true; s.me.receiveShadow = true; s.me.visible = false; scene.add(s.me);
+    s.ladeo = (r() - .5) * .5; s.fase = r() * 6.28; s.giro0 = (r() - .5) * .05;
+    s.polvo = [0, 1].map(lado => {
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: nube, color: colPolvo, transparent: true, depthWrite: false, opacity: 0 }));
+      sp.renderOrder = 9; sp.visible = false; scene.add(sp); return { sp, lado: lado ? 1 : -1 };
+    });
+  }
+  // destello dorado de los sillares lentos
+  const anillos = sill.slice(0, L).map(s => {
+    const m = new THREE.Mesh(new THREE.RingGeometry(.55, .75, 48).rotateX(-Math.PI / 2),
+      new THREE.MeshBasicMaterial({ color: '#ffd890', transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+    m.renderOrder = 7; m.visible = false; scene.add(m); return { m, s };
+  });
+  // cordel del replanteo: estacas en los vértices y un hilo por tramo que se tiende de un extremo al otro
+  const traza = [];
+  if (c.abre !== undefined) {
+    const mEst = new THREE.MeshStandardMaterial({ color: '#6b4a2a', roughness: .9 });
+    const mHilo = new THREE.MeshBasicMaterial({ color: c.colorTraza || '#fff0c0', transparent: true, depthWrite: false });
+    c.muro.forEach(([u, v], i) => {
+      const e = new THREE.Mesh(new THREE.CylinderGeometry(.035, .05, .5, 6), mEst); e.castShadow = true; e.visible = false; scene.add(e);
+      traza.push({ tipo: 'estaca', e, u, v, d: acum[i] });
+    });
+    for (let i = 0; i < c.muro.length - 1; i++) {
+      const h = new THREE.Mesh(new THREE.BoxGeometry(1, .035, .035), mHilo); h.renderOrder = 6; h.visible = false; scene.add(h);
+      traza.push({ tipo: 'hilo', e: h, i, mat: mHilo });
+    }
+  }
+  // hollín: manchas de ceniza con borde de brasa; cada una se borra cuando asienta el sillar más cercano
+  const hollin = [];
+  if (c.hollin) {
+    const HO = c.hollin, a = HO.area, texH = texturaRadial('rgba(26,15,8,.92)', 'rgba(26,15,8,0)'), texB = texturaBrasaCalb();
+    for (let i = 0; i < (HO.n || 30); i++) {
+      const u = a[0] + r() * (a[2] - a[0]), v = a[1] + r() * (a[3] - a[1]), rad = (HO.radio || 1.5) * (.6 + r() * .7);
+      const m1 = new THREE.Mesh(new THREE.CircleGeometry(rad, 28).rotateX(-Math.PI / 2),
+        new THREE.MeshBasicMaterial({ map: texH, transparent: true, depthWrite: false, opacity: 0 }));
+      const m2 = new THREE.Mesh(new THREE.CircleGeometry(rad * 1.05, 28).rotateX(-Math.PI / 2),
+        new THREE.MeshBasicMaterial({ map: texB, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+      m1.renderOrder = 4; m2.renderOrder = 5; m1.visible = m2.visible = false; scene.add(m1, m2);
+      const x = (u - .5) * MAPA, z = (v - .5) * D;     // se cura con el sillar más cercano
+      let mejor = 1e9, cura = t1;
+      for (const s of sill) { const dd = Math.hypot((s.u - .5) * MAPA - x, (s.v - .5) * D - z); if (dd < mejor) { mejor = dd; cura = s.T; } }
+      hollin.push({ m1, m2, u, v, sale: (HO.aparece || 0) + r() * (HO.dur || .7), cura: cura + .1, fase: r() * 6.28, dy: .03 + i * .002 });
+    }
+  }
+  // la piedra lanzada: el sillar del remate más cercano a lanza.de
+  let lanza = null;
+  if (c.lanza) {
+    const top = Math.max(...sill.map(s => s.h));
+    let mejor = 1e9;
+    for (const s of sill) if (s.h === top) {
+      const dd = Math.hypot((s.u - c.lanza.de[0]) * MAPA, (s.v - c.lanza.de[1]) * D);
+      if (dd < mejor) { mejor = dd; lanza = s; }
+    }
+    if (lanza) {
+      lanza.lanzada = true;
+      const ar = new THREE.Mesh(new THREE.RingGeometry(.5, .8, 48).rotateX(-Math.PI / 2),
+        new THREE.MeshBasicMaterial({ color: c.lanza.color || '#ff3a22', transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+      ar.renderOrder = 7; ar.visible = false; scene.add(ar);
+      const pol = [0, 1, 2, 3, 4, 5].map(k => {
+        const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: nube, color: new THREE.Color('#cbb894'), transparent: true, depthWrite: false, opacity: 0 }));
+        sp.renderOrder = 9; sp.visible = false; scene.add(sp); return { sp, a: k / 6 * 6.283 + r() * .5, v: .8 + r() * .8 };
+      });
+      lanza.golpe = { ar, pol, giroFinal: [r() * .6 + .2, r() * 6.28, Math.PI / 2 * (r() < .5 ? 1 : -1) * .35] };
+    }
+  }
+  const golpeUV = c.lanza && c.lanza.a ? c.lanza.a : null;
+  if (c.ancla) anclasDef[c.ancla] = () => { const m = enEje(total / 2); return P(m.u, m.v, claves(c.dy, ultimoT, 0) + filas * alto + .5); };
+  if (c.anclaGolpe && golpeUV) anclasDef[c.anclaGolpe] = () => P(golpeUV[0], golpeUV[1], claves(c.dy, ultimoT, 0) + .45);
+  const brilloDur = c.brilloDur || .9;
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), dy = claves(c.dy, t, 0), amp = claves(c.tiembla, t, 0);
+    const barrido = (t - t1) / brilloDur * (total + 3) - 1.5;              // la luz dorada recorre el muro al terminar
+    for (const s of sill) {
+      const k = (t - (s.T - caida)) / caida;
+      const vis = k >= 0 && op > .01;
+      s.me.visible = vis;
+      for (const q of s.polvo) q.sp.visible = false;
+      if (!vis) continue;
+      const base = P(s.u, s.v, dy + s.h * alto + alto / 2);
+      let ry = s.rumbo + s.giro0, rx = 0, rz = 0;
+      if (k < 1) {                                       // cae con gravedad y se endereza al llegar
+        base.y += altoCaida * (1 - k * k); rz = s.ladeo * (1 - k);
+      } else {
+        const e = t - s.T;
+        if (e < .16) base.y += .07 * Math.sin(e / .16 * Math.PI);            // rebote corto al asentar
+        if (amp > 0) {                                                        // motín: los sillares tiemblan
+          base.x += amp * Math.sin(t * 41 + s.fase); base.z += amp * Math.sin(t * 37 + s.fase * 1.7);
+          rz += amp * .8 * Math.sin(t * 29 + s.fase);
+        }
+        for (const q of s.polvo) {                                            // bocanadas a los dos lados
+          const vida = .9, ee = e / vida; if (ee >= 1) continue;
+          q.sp.visible = true;
+          const ab = 1 - Math.exp(-e * 3);
+          q.sp.position.copy(P(s.u, s.v, dy + s.h * alto + .1));
+          q.sp.position.x += Math.sin(s.rumbo) * q.lado * (fondo / 2 + .35 * ab); q.sp.position.z += Math.cos(s.rumbo) * q.lado * (fondo / 2 + .35 * ab);
+          q.sp.position.y += .35 * ab;
+          const sc = (s.T - t0 < .01 + p0 * (L - 1) ? 1.4 : .8) * (.4 + .9 * ab); q.sp.scale.set(sc, sc * .8, 1);
+          q.sp.material.opacity = .75 * op * Math.min(1, e / .08) * (1 - ee) ** 1.5;
+        }
+      }
+      if (s.lanzada && c.lanza.sale !== undefined && t >= c.lanza.sale) {    // la piedra lanzada
+        const L_ = c.lanza, q = clamp((t - L_.sale) / Math.max(L_.llega - L_.sale, .05));
+        const a = P(s.u, s.v, dy + s.h * alto + alto / 2), b = P(L_.a[0], L_.a[1], dy + fondo / 2);
+        base.lerpVectors(a, b, q); base.y += (L_.arco || 3) * 4 * q * (1 - q);
+        if (q < 1) { rx = q * Math.PI * 3.2; rz = q * Math.PI * 2.1; ry = s.rumbo + q * 1.3; }
+        else { [rx, ry, rz] = s.golpe.giroFinal; }
+        for (const q2 of s.polvo) q2.sp.visible = false;
+        const e = t - L_.llega, g = s.golpe;
+        g.ar.visible = e >= 0 && e < .8 && op > .01;
+        if (g.ar.visible) { g.ar.position.copy(P(L_.a[0], L_.a[1], dy + .06)); g.ar.scale.setScalar(.4 + e * 4.2); g.ar.material.opacity = (1 - e / .8) ** 1.4 * op; }
+        for (const p of g.pol) {
+          p.sp.visible = e >= 0 && e < 1.3 && op > .01; if (!p.sp.visible) continue;
+          const ab = 1 - Math.exp(-e * 2.6);
+          p.sp.position.copy(P(L_.a[0], L_.a[1], dy + .25));
+          p.sp.position.x += Math.cos(p.a) * p.v * 1.3 * ab; p.sp.position.z += Math.sin(p.a) * p.v * ab; p.sp.position.y += .7 * ab;
+          const sc = .5 + 1.3 * ab; p.sp.scale.set(sc, sc * .8, 1);
+          p.sp.material.opacity = .8 * op * Math.min(1, e / .06) * (1 - e / 1.3) ** 1.5;
+        }
+      }
+      s.me.position.copy(base); s.me.rotation.set(rx, ry, rz);
+      const kb = t >= t1 ? Math.exp(-((s.d - barrido) ** 2) / 1.4) * clamp(1 - (t - t1 - brilloDur) / .4) : 0;
+      s.mat.emissiveIntensity = .9 * kb;
+      s.mat.opacity = op * clamp(k * 3.5);
+      s.mat.transparent = s.mat.opacity < .999;
+    }
+    for (const { m, s } of anillos) {
+      const e = t - s.T; m.visible = e >= 0 && e < .7 && op > .01; if (!m.visible) continue;
+      m.position.copy(P(s.u, s.v, dy + .05)); m.scale.setScalar(.6 + e * 3.2); m.material.opacity = (1 - e / .7) ** 1.6 * op;
+    }
+    if (traza.length) {
+      const kT = suave((t - c.abre) / (c.trazaDur || 1.2)), dd = kT * total;
+      const fuera = clamp(1 - (t - t1) / .4) * op;                            // el cordel se recoge al terminar el muro
+      for (const q of traza) {
+        if (q.tipo === 'estaca') {
+          const k = clamp((dd - q.d + .6) / .6);
+          q.e.visible = t >= c.abre && k > 0 && fuera > .01; if (!q.e.visible) continue;
+          q.e.position.copy(P(q.u, q.v, dy + .25 * k - .25 * (1 - k)));
+          q.e.scale.set(1, Math.max(k, .01), 1);
+        } else {
+          const a = c.muro[q.i], b = c.muro[q.i + 1], seg = acum[q.i + 1] - acum[q.i], k = clamp((dd - acum[q.i]) / Math.max(seg, 1e-6));
+          q.e.visible = k > .001 && fuera > .01; if (!q.e.visible) continue;
+          const pa = P(a[0], a[1], dy + .32), pb = P(b[0], b[1], dy + .32), pm = pa.clone().lerp(pb, k);
+          q.e.position.copy(pa.clone().add(pm).multiplyScalar(.5));
+          q.e.scale.set(Math.max(pa.distanceTo(pm), 1e-3), 1, 1);
+          q.e.rotation.set(0, Math.atan2(-(pb.z - pa.z), pb.x - pa.x), Math.atan2(pb.y - pa.y, Math.hypot(pb.x - pa.x, pb.z - pa.z)));
+          q.mat.opacity = .95 * fuera;
+        }
+      }
+    }
+    for (const h of hollin) {
+      const kIn = clamp((t - h.sale) / .25), kOut = clamp((t - h.cura) / .35), k = kIn * (1 - kOut) * op;
+      h.m1.visible = h.m2.visible = k > .01; if (!h.m1.visible) continue;
+      const p = P(h.u, h.v, dy + h.dy); h.m1.position.copy(p); h.m2.position.copy(p); h.m2.position.y += .004;
+      h.m1.material.opacity = .78 * k;
+      h.m2.material.opacity = k * (.45 + .35 * Math.sin(t * 9 + h.fase)) * (1 - clamp((t - (h.cura - .35)) / .3));
+    }
+  });
+}
+
+// ------------------------------------------------------------------ ÉXODO (C_albaniles, frase 9: «VanCleef sacó a los
+// albañiles de la ciudad, juró venganza y fundó en Poniente la Hermandad Defias»)
+// Los albañiles = sus SILLARES. `n` sillares brotan uno tras otro (cada `sep` s) en la puerta (ruta[0]) y se van DANDO
+// SALTOS por `ruta` hasta su sitio en `destinos` (uno por sillar; el primero que sale va al más lejano): cada salto es un
+// cuarto de vuelta y levanta polvo al caer; los cantos de las losas los bajan o los suben con un saltito (la altura
+// mira 2,4 unidades atrás y adelante) en vez de atravesarlos. Desde `rojo` (s) el sillar se pone al rojo vivo y su
+// polvo se vuelve rojo Defias (juró venganza). En `hunde` (+ `sepHunde` por sillar) cada uno se HUNDE en la losa donde
+// cayó y deja una ONDA roja que se abre: la tierra pasa a ser de la Hermandad (el tinte de la losa lo pone la toma con
+// su `tinteK`).
+// c: ruta [[u, v], …], destinos [[u, v], …], sep (.2 s), tam (.5), salto (1.5 unidades), alturaSalto (.55), t0 (s: brota
+//    el primero), llega (s: asienta el primero; los demás + sepLlega), sepLlega (.06), rojo (s), hunde (s), sepHunde
+//    (.07), color ('#cdbf9f'), colorRojo ('#b3231b'), radioOnda (2.6), op (claves), semilla, ancla (sobre el primero).
+// Tiempos LOCALES: t0 y op los pasa toma(); llega, rojo y hunde van con _lc() en tomas.py.
+function capaExodoCalb(c) {
+  const r = rnd(c.semilla || 23), tam = c.tam || .5, alturaSalto = c.alturaSalto ?? .55;
+  const dest = c.destinos, n = dest.length, t0 = c.t0 || 0, sep = c.sep ?? .2, sepL = c.sepLlega ?? .06;
+  const colA = new THREE.Color(c.color || '#cdbf9f'), colR = new THREE.Color(c.colorRojo || '#b3231b');
+  const geo = new THREE.BoxGeometry(tam, tam * .62, tam * .8), nube = texturaNube((c.semilla || 23) + 5);
+  const ruta = c.ruta.map(([u, v]) => [(u - .5) * MAPA, (v - .5) * D]);
+  const fin = ruta[ruta.length - 1];
+  const largoRuta = (pts) => { let s = 0; for (let i = 1; i < pts.length; i++) s += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); return s; };
+  // el primero que sale va al destino más lejano (todos llegan casi a la vez)
+  const orden = dest.map((p, i) => [i, Math.hypot((p[0] - .5) * MAPA - fin[0], (p[1] - .5) * D - fin[1])]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  const bloques = orden.map((j, i) => {
+    const pts = ruta.concat([[(dest[j][0] - .5) * MAPA, (dest[j][1] - .5) * D]]);
+    const acum = [0]; for (let k = 1; k < pts.length; k++) acum.push(acum[k - 1] + Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]));
+    const Ltot = acum[acum.length - 1], nS = Math.max(1, Math.round(Ltot / (c.salto || 1.5)));
+    const mat = new THREE.MeshStandardMaterial({ color: colA.clone().lerp(new THREE.Color('#9d8e70'), r() * .6), roughness: .9,
+                                                 emissive: colR.clone(), emissiveIntensity: 0, transparent: true, opacity: 1 });
+    const me = new THREE.Mesh(geo, mat); me.castShadow = true; me.visible = false;
+    const piv = new THREE.Group(); piv.add(me); scene.add(piv);
+    const pol = [0, 1, 2].map(() => {
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: nube, color: colA.clone(), transparent: true, depthWrite: false, opacity: 0 }));
+      sp.renderOrder = 9; sp.visible = false; scene.add(sp); return sp;
+    });
+    const onda = new THREE.Mesh(new THREE.RingGeometry(.7, 1, 56).rotateX(-Math.PI / 2),
+      new THREE.MeshBasicMaterial({ color: colR.clone().lerp(new THREE.Color('#ff5a3a'), .5), transparent: true, depthWrite: false,
+                                    blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+    onda.renderOrder = 7; onda.visible = false; scene.add(onda);
+    const ts = t0 + i * sep, te = Math.max((c.llega ?? ts + 3) + i * sepL, ts + .5), th = (c.hunde ?? 1e9) + i * (c.sepHunde ?? .07);
+    return { pts, acum, Ltot, nS, paso: Ltot / nS, mat, me, piv, pol, onda, ts, te, th, dest: dest[j], fase: r() * 6.28 };
+  });
+  const enRuta = (b, d) => {                       // (x, z) y rumbo a la distancia d de su recorrido
+    d = clamp(d, 0, b.Ltot); let i = 0;
+    while (i < b.pts.length - 2 && b.acum[i + 1] < d) i++;
+    const s = (d - b.acum[i]) / Math.max(b.acum[i + 1] - b.acum[i], 1e-6), a = b.pts[i], z = b.pts[i + 1];
+    return [a[0] + (z[0] - a[0]) * s, a[1] + (z[1] - a[1]) * s, Math.atan2(-(z[1] - a[1]), z[0] - a[0])];
+  };
+  const sueloXZ = (x, z) => suelo(clamp(x / MAPA + .5), clamp(z / D + .5));
+  const alturaSuave = (b, d) => {                  // salta los cantos: máximo de lo que hay 2,4 u atrás y adelante, en parábola
+    let h = -1e9;
+    for (let k = -6; k <= 6; k++) {
+      const dd = k * .4, [x, z] = enRuta(b, d + dd);
+      h = Math.max(h, sueloXZ(x, z) - 1.6 * dd * dd);
+    }
+    return h;
+  };
+  if (c.ancla) anclasDef[c.ancla] = () => bloques[0].piv.position.clone().add(new THREE.Vector3(0, 1.2, 0));
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1);
+    for (const b of bloques) {
+      const vivo = t >= b.ts && t < b.th + .5 && op > .01;
+      b.me.visible = vivo; b.onda.visible = false;
+      for (const sp of b.pol) sp.visible = false;
+      const eO = t - b.th;
+      if (eO >= 0 && eO < 1.1 && op > .01) {                     // la onda roja donde se hunde
+        b.onda.visible = true;
+        b.onda.position.copy(P(b.dest[0], b.dest[1], .06));
+        b.onda.scale.setScalar(.3 + (c.radioOnda || 2.6) * (1 - (1 - eO / 1.1) ** 2));
+        b.onda.material.opacity = (1 - eO / 1.1) ** 1.3 * op;
+      }
+      if (!vivo) continue;
+      const q = clamp((t - b.ts) / (b.te - b.ts)), d = q * b.Ltot;
+      const iS = Math.min(Math.floor(d / b.paso), b.nS - 1), f = q >= 1 ? 1 : (d - iS * b.paso) / b.paso;
+      const [x, z, rumbo] = enRuta(b, d);
+      const giro = (iS + suave(f)) * Math.PI / 2;                 // un cuarto de vuelta por salto
+      const medio = .5 * (Math.abs(Math.cos(giro)) * tam * .62 + Math.abs(Math.sin(giro)) * tam);   // media altura del sillar girado
+      const y = alturaSuave(b, d) + medio + alturaSalto * 4 * f * (1 - f) * (q < 1 ? 1 : 0);
+      const hunde = clamp(eO / .45);
+      b.piv.position.set(x, y - (medio * 2 + .1) * suave(hunde), z);
+      b.piv.rotation.set(0, rumbo, 0);
+      b.me.rotation.set(0, 0, -giro);
+      const brota = clamp((t - b.ts) / .25);
+      b.me.scale.setScalar(Math.max(rebote(brota), .01));
+      const kR = clamp((t - (c.rojo ?? 1e9)) / .5);
+      b.mat.color.copy(colA).lerp(new THREE.Color('#6e2a20'), .75 * kR); b.mat.emissiveIntensity = .5 * kR * (.8 + .2 * Math.sin(t * 8 + b.fase));
+      b.mat.opacity = op; b.mat.transparent = op < .999;
+      // polvo: las 3 últimas caídas (cada sprite guarda la de su turno)
+      const ult = q >= 1 ? b.nS - 1 : iS - 1;
+      for (let k = 0; k < 3; k++) {
+        const j = ult - (((ult - k) % 3) + 3) % 3;
+        if (j < 0) continue;
+        const tj = b.ts + (b.te - b.ts) * ((j + 1) / b.nS), e = t - tj;
+        if (e < 0 || e > .8) continue;
+        const [px, pz] = enRuta(b, (j + 1) * b.paso), sp = b.pol[k];
+        sp.visible = true;
+        const ab = 1 - Math.exp(-e * 3);
+        sp.position.set(px, alturaSuave(b, (j + 1) * b.paso) + .15 + .35 * ab, pz);
+        const sc = .5 + .9 * ab; sp.scale.set(sc, sc * .75, 1);
+        sp.material.color.copy(tj >= (c.rojo ?? 1e9) ? colR : colA);
+        sp.material.opacity = .7 * op * Math.min(1, e / .06) * (1 - e / .8) ** 1.5;
+      }
+    }
+  });
+}
+// registro (en el despacho de capas de atlas.js, justo después de `else if (c.tipo === 'ojivas_t11') capaOjivasT11(c);`):
+//      else if (c.tipo === 'sillares_calb') capaSillaresCalb(c);
+//      else if (c.tipo === 'exodo_calb') capaExodoCalb(c);
+
+// ====== _demo_atlas_poniente D_viaje (3-dic-2026): ★ «pueblo fantasma»
+// REMOLINO DE POLVO (dust devil) que cruza la calle vacía del pueblo: embudo de motas que suben girando (más rápido abajo,
+// más ancho arriba) con el eje que serpentea, velo de bocanadas tenues que le da cuerpo, falda de polvo que levanta en la
+// base y su SOMBRA en el suelo (corrida según E.sol). Recorre `camina` [[t, u, v], ...] (tomas.py la pasa a local) a velocidad constante por tramo
+// (claves() frenaría en cada punto) pegado al suelo REAL (P(): mundo o losa). En `traga` el embudo se encoge, su base va
+// a `boca` [u, v] y se deshace con un soplo de polvo en la boca (la mina se lo traga).
+// c: camina, t0, alto (.7), radio (.07 abajo; arriba ×5), n (900), tam (.055), vel (7 rad/s), color ('#cdb48a'),
+//    colorFalda ('#d9c7a0'), op (claves), traga (t LOCAL: toma() no la convierte), boca [u, v], semilla, estrella.
+function capaRemolinoPonD(c) {
+  const r = rnd(c.semilla || 23), n = c.n || 900, A = c.alto || .7, R0 = c.radio || .07, t0 = c.t0 ?? 0;
+  const cam = c.camina && c.camina.length ? c.camina : [[t0, c.u, c.v]];
+  const dondeUV = t => {
+    if (t <= cam[0][0]) return [cam[0][1], cam[0][2]];
+    for (let i = 0; i < cam.length - 1; i++) {
+      const [a, ua, va] = cam[i], [b, ub, vb] = cam[i + 1];
+      if (t <= b) { const s = (t - a) / Math.max(b - a, 1e-6); return [ua + (ub - ua) * s, va + (vb - va) * s]; }
+    }
+    const z = cam[cam.length - 1]; return [z[1], z[2]];
+  };
+  const col = c.color || '#cdb48a', colF = c.colorFalda || '#d9c7a0', vel = c.vel || 7;
+  // 1) embudo: motas que suben girando y se reciclan
+  const pos = new Float32Array(n * 3), dat = [];
+  for (let i = 0; i < n; i++) dat.push({ a0: r() * 6.283, h0: r(), sube: .35 + r() * .5, rr: .55 + r() * .7, w: .7 + r() * .6, f: r() * 6.283 });
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const mat = new THREE.PointsMaterial({ color: col, size: c.tam || .055, map: texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'),
+    transparent: true, depthWrite: false, sizeAttenuation: true });
+  const nube = new THREE.Points(geo, mat); nube.renderOrder = 9; nube.frustumCulled = false; scene.add(nube);
+  // 2) velo y 3) falda: bocanadas (sprites de nube) del color de la tierra
+  const texN = texturaNube(c.semilla || 23);
+  const sprite = (color, ord) => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texN, color, transparent: true, depthWrite: false, opacity: 0 }));
+    sp.renderOrder = ord; scene.add(sp); return sp; };
+  const velo = Array.from({ length: 14 }, (_, i) => ({ sp: sprite(col, 9), h: (i + .5) / 14, f: r() * 6.283 }));
+  const falda = Array.from({ length: 10 }, () => ({ sp: sprite(colF, 9), a: r() * 6.283, vida: .9 + r() * .8, fase: r() }));
+  const soplo = Array.from({ length: 9 }, () => ({ sp: sprite(colF, 10), a: r() * 6.283, v: .6 + r() * .7, f: r() * 6.283 }));
+  // 4) sombra en el suelo, corrida hacia el lado contrario del sol
+  const sombra = new THREE.Mesh(new THREE.CircleGeometry(.5, 32).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ map: texturaRadial('rgba(0,0,0,.6)', 'rgba(0,0,0,0)'), transparent: true, depthWrite: false }));
+  sombra.renderOrder = 8; scene.add(sombra);
+  const [sx, sy, sz] = E.sol || [-40, 70, -30], kS = 1 / Math.max(sy, 1e-3);
+  actualizables.push(t => {
+    const e = t - t0, nace = suave(e / .5), kt = c.traga !== undefined ? suave((t - c.traga) / .35) : 0;
+    const op = claves(c.op, t, 1) * nace * (1 - kt * kt);
+    const vis = e >= 0 && op > .01;
+    nube.visible = sombra.visible = vis; velo.forEach(q => { q.sp.visible = vis; }); falda.forEach(q => { q.sp.visible = vis; });
+    const ks = c.traga !== undefined ? t - c.traga : -1;               // soplo en la boca al tragárselo
+    soplo.forEach(q => { q.sp.visible = ks > 0 && ks < .9 && claves(c.op, t, 1) > .01; });
+    let [u, v] = dondeUV(t);
+    if (c.boca && kt > 0) { u += (c.boca[0] - u) * kt; v += (c.boca[1] - v) * kt; }
+    if (c.boca && ks > 0 && ks < .9) {
+      const Bc = P(c.boca[0], c.boca[1], 0), k = ks / .9;
+      for (const q of soplo) {
+        const rr = R0 * 1.5 + k * (.25 + .25 * q.v);
+        q.sp.position.set(Bc.x + Math.cos(q.a) * rr, Bc.y + .05 + k * .22 * q.v, Bc.z + Math.sin(q.a) * rr);
+        const s = .12 + k * .45 * q.v; q.sp.scale.set(s, s * .65, 1); q.sp.material.rotation = q.f + k;
+        q.sp.material.opacity = claves(c.op, t, 1) * .42 * Math.sin(Math.min(1, k * 1.4) * Math.PI) * (1 - k * .3);
+      }
+    }
+    if (!vis) return;
+    const B = P(u, v, 0);
+    const Ah = A * (.35 + .65 * nace) * (1 - .75 * kt);                 // crece al nacer; se encoge al tragárselo la mina
+    // eje que serpentea: la parte de arriba va retrasada y oscila más
+    const eje = h => [Math.sin(t * 1.7 + h * 2.4) * .12 * h * Ah / .7 + Math.sin(t * .9) * .05 * h,
+                      Math.cos(t * 1.3 + h * 2.0) * .10 * h * Ah / .7];
+    for (let i = 0; i < n; i++) {
+      const q = dat[i], h = (q.h0 + e * q.sube * .6) % 1;
+      const rad = R0 * (1 + h * h * 4.2) * q.rr * (1 - kt * .6);
+      const a = q.a0 + t * vel * q.w * (1.5 - h * .8);
+      const [ox, oz] = eje(h);
+      pos[i * 3] = B.x + ox + Math.cos(a) * rad;
+      pos[i * 3 + 1] = B.y + .02 + h * Ah + Math.sin(a * 2 + q.f) * .01;
+      pos[i * 3 + 2] = B.z + oz + Math.sin(a) * rad;
+    }
+    geo.attributes.position.needsUpdate = true; mat.opacity = op * .85;
+    for (const q of velo) {
+      const [ox, oz] = eje(q.h), rad = R0 * (1 + q.h * q.h * 4.2) * (1 - kt * .6);
+      q.sp.position.set(B.x + ox, B.y + q.h * Ah, B.z + oz);
+      const s = rad * 3.2 + .05; q.sp.scale.set(s, s * .7, 1);
+      q.sp.material.rotation = q.f + t * vel * .3; q.sp.material.opacity = op * .22 * (1 - q.h * .5);
+    }
+    for (const q of falda) {
+      const k = ((e / q.vida) + q.fase) % 1, rr = R0 * 1.5 + k * R0 * 5;
+      q.sp.position.set(B.x + Math.cos(q.a + t * 2) * rr, B.y + .03 + k * Ah * .12, B.z + Math.sin(q.a + t * 2) * rr);
+      const s = R0 * 3 + k * R0 * 6; q.sp.scale.set(s, s * .6, 1);
+      q.sp.material.opacity = op * .35 * Math.sin(k * Math.PI);
+    }
+    const sh = Ah * .45 * kS;
+    sombra.position.set(B.x - sx * sh, B.y + .03, B.z - sz * sh);
+    sombra.scale.set(R0 * 5 + Ah * .25, 1, R0 * 4); sombra.material.opacity = op * .45;
+  });
+}
+
+// ---- línea de registro (en el despacho de capas de atlas.js, justo después de la de 'ojivas_t11'):
+
+// SIN CAMBIOS respecto a la entrega anterior (el ajuste del crítico es solo de capa 2D y de un ancla). Todavía NO está en
+// atlas.js. Comprobado otra vez contra el atlas.js de hoy: no existe ninguna función con estos nombres; las 2 líneas se
+// insertan bien después de 'ojivas_t11' (línea 6392); node --check OK.
+// ---- DESPACHO (nucleo/atlas3d/atlas.js): agregar estas 2 líneas justo DESPUÉS de
+//      `      else if (c.tipo === 'ojivas_t11') capaOjivasT11(c);`
+
+// ---- FUNCIONES: pegar al final de atlas.js (nivel superior; son declaraciones, se elevan solas). Ninguna es async.
+// ======================================================================= E1_minas (3-dic-2026, _demo_atlas_poniente)
+// DESTELLO E1: textura de brillo con 4 rayos finos (la estrella de una pepita de oro o de un fogonazo). c1 en rgba().
+function texturaDestelloE1(c1 = 'rgba(255,236,170,1)') {
+  const cv = document.createElement('canvas'); cv.width = cv.height = 128;
+  const g = cv.getContext('2d'), a0 = c1.replace(/[\d.]+\)$/, '0)');
+  const gr = g.createRadialGradient(64, 64, 0, 64, 64, 46);
+  gr.addColorStop(0, c1); gr.addColorStop(.18, c1.replace(/[\d.]+\)$/, '.6)')); gr.addColorStop(1, a0);
+  g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
+  g.globalCompositeOperation = 'lighter';
+  for (const [w, h] of [[124, 4], [4, 124]]) {
+    const rg = g.createRadialGradient(64, 64, 0, 64, 64, 62);
+    rg.addColorStop(0, c1); rg.addColorStop(1, a0);
+    g.fillStyle = rg; g.fillRect(64 - w / 2, 64 - h / 2, w, h);
+  }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+
+// VETAS DE ORO E1 (3-dic-2026, _demo_atlas_poniente, toma E1_minas; ★ «oro» → principio 6, el estado cambia en su
+// sitio): pepitas de oro metálicas con su destello que se ENCIENDEN EN OLA por los túneles del mapa de la mazmorra (de la
+// boca al fondo: «la mina de oro más rica») y en t1 («Hoy») dan un último fogonazo y se APAGAN: el oro ya no está.
+// Sin `t1`, se quedan. Campos: vetas [[u, v, s]] (s 0-1 = orden de la ola: 0 boca, 1 fondo), t0 (0), dur (1,2: lo que
+// tarda la ola), t1 (—), durApaga (.45), tam (.3: pepita), brillo (1,6: tamaño del destello), color ('#ffcf4a'),
+// dy (.22), op (claves), semilla (31). Todo con P() en cada cuadro: sube con las losas.
+function capaVetasOroE1(c) {
+  const V = c.vetas || [], t0 = c.t0 ?? 0, dur = c.dur ?? 1.2, t1 = c.t1, dA = c.durApaga ?? .45;
+  const tam = c.tam ?? .3, br = c.brillo ?? 1.6, dy = c.dy ?? .22, r = rnd(c.semilla || 31);
+  const geo = new THREE.IcosahedronGeometry(1, 0);
+  const mat = new THREE.MeshStandardMaterial({ color: c.color || '#ffcf4a', metalness: .85, roughness: .32,
+    emissive: '#8a5a00', emissiveIntensity: .35, flatShading: true });
+  const texD = texturaDestelloE1('rgba(255,236,160,1)');
+  const items = V.map(([u, v, s]) => {
+    const m = new THREE.Mesh(geo, mat); m.rotation.set(r() * 6.28, r() * 6.28, r() * 6.28);
+    const e = .7 + r() * .6; m.scale.set(tam * e, tam * e * (.6 + r() * .3), tam * e);
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texD, blending: THREE.AdditiveBlending, depthWrite: false,
+      transparent: true }));
+    sp.renderOrder = 9; m.visible = sp.visible = false; scene.add(m, sp);
+    return { u, v, s, m, sp, e, f: 3 + r() * 5, ph: r() * 6.28, base: m.scale.clone() };
+  });
+  const arriba = new THREE.Vector3();
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), ka = t1 == null ? 0 : clamp((t - t1) / dA);      // 0 → 1 mientras se apagan
+    for (const it of items) {
+      const tE = t0 + it.s * dur, kOn = suave5((t - tE) / .28);
+      const vis = kOn > .01 && ka < 1 && op > .01;
+      it.m.visible = it.sp.visible = vis; if (!vis) continue;
+      const p = P(it.u, it.v, dy), enc = kOn * (1 - suave5(ka));                       // tamaño de la pepita
+      it.m.position.copy(p); it.m.scale.copy(it.base).multiplyScalar(Math.max(enc, .001));
+      const tw = .55 + .45 * Math.pow(.5 + .5 * Math.sin(t * it.f + it.ph), 2);         // titileo
+      const pico = Math.max(0, 1 - Math.abs((t - tE) / .25)) * .9;                       // chispazo al encenderse
+      const fog = Math.sin(Math.PI * clamp(ka * 1.4)) * 1.2;                             // último fogonazo al apagarse
+      it.sp.position.copy(p).add(arriba.set(0, tam * .6, 0));
+      it.sp.scale.setScalar(br * it.e * (kOn * (.6 + .4 * tw) + pico + fog));
+      it.sp.material.opacity = op * Math.min(1, kOn * tw + pico + fog) * (1 - suave5((ka - .5) * 2));
+    }
+  });
+}
+
+// CHISPAS DE FRAGUA E1 (3-dic-2026, _demo_atlas_poniente, toma E1_minas; ★ «trabajan» → principio 2, el verbo le pasa
+// al mapa): la fundición TRABAJA: chispas con gravedad que saltan del fondo del pozo (amarillo → rojo al enfriarse),
+// con una luz naranja que parpadea. Con `destello` > 0 es un ESTALLIDO: fogonazo con rayos + pico de luz que cae en
+// ~.3 s (el aviso del cañón). Sitio: u, v (centro), radio (1,2 unidades: disco de salida), dy (.15). Tiempos: t0 (0),
+// t1 (t0 + 1: deja de emitir; las que ya saltaron terminan su vuelo). ritmo (40 chispas/s), vel ([3, 6]: subida),
+// apertura (.35: empuje horizontal × subida; NO se llama `abre` porque toma() lo pasaría a tiempo local), grav (9),
+// vida ([.5, 1.1] s), tam (.32), color ('#ffd27a'), color2 ('#ff4a12'), luz (40; 0 = sin luz), dyLuz (1,6),
+// entra (.3: fundido de la luz), destello (0 = sin fogonazo; si no, su tamaño), op (claves), semilla (53).
+function capaChispasE1(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? t0 + 1, ritmo = c.ritmo ?? 40, R = c.radio ?? 1.2, dy = c.dy ?? .15;
+  const [v0, v1] = c.vel || [3, 6], ap = c.apertura ?? .35, gv = c.grav ?? 9, [w0, w1] = c.vida || [.5, 1.1];
+  const N = Math.min(600, Math.max(1, Math.ceil(ritmo * Math.max(t1 - t0, .01)))), r = rnd(c.semilla || 53);
+  const ch = Array.from({ length: N }, (_, i) => {
+    const a = r() * 6.283, d = R * Math.sqrt(r()), vy = v0 + r() * (v1 - v0), b = r() * 6.283, h = ap * vy * (.3 + r() * .7);
+    return { tb: t0 + (i + r()) / ritmo, x: Math.cos(a) * d, z: Math.sin(a) * d, vx: Math.cos(b) * h, vz: Math.sin(b) * h, vy,
+      vida: w0 + r() * (w1 - w0) };
+  });
+  const pos = new Float32Array(N * 3), col = new Float32Array(N * 3), geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const mat = new THREE.PointsMaterial({ size: c.tam ?? .32, sizeAttenuation: true, vertexColors: true, transparent: true,
+    depthWrite: false, blending: THREE.AdditiveBlending, map: texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)') });
+  const pts = new THREE.Points(geo, mat); pts.frustumCulled = false; pts.renderOrder = 9; pts.visible = false; scene.add(pts);
+  const cA = new THREE.Color(c.color || '#ffd27a'), cB = new THREE.Color(c.color2 || '#ff4a12'), tmp = new THREE.Color();
+  const L = c.luz ?? 40, luz = L > 0 ? new THREE.PointLight(c.color2 || '#ff7a2a', 0, R * 12, 1.6) : null;
+  if (luz) scene.add(luz);
+  let fog = null;
+  if (c.destello) {
+    fog = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaDestelloE1('rgba(255,244,214,1)'), blending: THREE.AdditiveBlending,
+      depthWrite: false, transparent: true }));
+    fog.renderOrder = 9; fog.visible = false; scene.add(fog);
+  }
+  const entra = c.entra ?? .3, arriba = new THREE.Vector3();
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), C = P(c.u, c.v, dy), piso = C.y - dy;
+    let vivas = 0;
+    for (let i = 0; i < N; i++) {
+      const q = ch[i], a = t - q.tb, k = a / q.vida;
+      let x = 0, y = -1e4, z = 0, cr = 0, cg = 0, cb = 0;
+      if (a >= 0 && k < 1 && op > .01) {
+        const yy = C.y + q.vy * a - .5 * gv * a * a;
+        if (yy > piso) {
+          x = C.x + q.x + q.vx * a; y = yy; z = C.z + q.z + q.vz * a;
+          tmp.copy(cA).lerp(cB, Math.min(1, k * 1.3)); const f = Math.pow(1 - k, .7) * op;
+          cr = tmp.r * f; cg = tmp.g * f; cb = tmp.b * f; vivas++;
+        }
+      }
+      pos[i * 3] = x; pos[i * 3 + 1] = y; pos[i * 3 + 2] = z; col[i * 3] = cr; col[i * 3 + 1] = cg; col[i * 3 + 2] = cb;
+    }
+    geo.attributes.position.needsUpdate = true; geo.attributes.color.needsUpdate = true; pts.visible = vivas > 0;
+    const kF = c.destello && t >= t0 ? Math.exp(-(t - t0) / .18) : 0;
+    if (fog) {
+      fog.visible = kF * op > .02; fog.position.copy(C).add(arriba.set(0, .8, 0));
+      fog.scale.setScalar(c.destello * (.6 + .4 * kF) * (1 + .5 * (1 - kF))); fog.material.opacity = Math.min(1, kF * 1.3) * op;
+    }
+    if (luz) {
+      const env = suave5((t - t0) / entra) * (1 - suave5((t - t1) / entra));
+      const par = .75 + .25 * Math.sin(t * 23.0) * Math.sin(t * 7.3 + 1.1);
+      luz.position.copy(C).add(arriba.set(0, c.dyLuz ?? 1.6, 0));
+      luz.intensity = L * op * Math.max(env * par, kF);
+    }
+  });
+}
+
+// ---- 1) Pegar en nucleo/atlas3d/atlas.js ANTES de la línea «// ------------------------------------------------------------------ cámara»
+// (grep previo: no existe ninguna otra capaCompuertaE2 ni tipo 'compuerta_e2'; sin async)
+// COMPUERTA DE MAR (3-dic-2026, demo «Páramos de Poniente», toma E2_cala: «La puerta gigante está hecha para que zarpe
+// en cuanto lo terminen»). Es la puerta gigante de la Cala del Acorazado, que el mapa de la mazmorra no dibuja, así que va
+// en ESQUEMA: dos pilares de roca a lo ancho del barco y dos hojas de tablones con flejes de hierro, cruz y remaches.
+// Sube del suelo con `dy` (claves) y crece con `zoom` (claves, «gigante»). En `abre` las dos hojas se HUNDEN en el agua
+// una tras otra (paso libre, con espuma al pie) y en `t` vuelven a subir (se cierra: el barco nunca zarpó). u, v = centro
+// del paso; ancho = luz entre pilares (unidades); alto = alto de las hojas; pilar = grosor de cada pilar; giro (grados,
+// 0 = a lo largo de X, de cara al sur); op; t0/t1; durAbre/durCierra (s); ancla = encima del pilar de +X.
+function capaCompuertaE2(c) {
+  const A = c.ancho || 19, HH = c.alto || 3, PR = c.pilar || 1.8, HP = HH * 1.3, ESP = .45, AH = A / 2, NT = 9;
+  const r = rnd(c.semilla || 141);
+  const raiz = new THREE.Group(), hojas = [new THREE.Group(), new THREE.Group()];
+  const lam = (col, extra) => new THREE.MeshLambertMaterial(Object.assign({ color: col, transparent: true }, extra || {}));
+  const mMadera = [lam(c.color || '#6a4526'), lam('#5a3a20'), lam('#7a5230')];
+  const mFleje = lam(c.fleje || '#2b2d31'), mRemache = lam('#9aa0a8');
+  const mRoca = [lam(c.roca || '#6a5f52', { flatShading: true }), lam('#564c41', { flatShading: true })];
+  const mEspuma = new THREE.MeshBasicMaterial({ color: '#eef6f2', transparent: true, depthWrite: false, opacity: 0 });
+  const mats = [...mMadera, mFleje, mRemache, ...mRoca];
+  const caja = (w, h, d, m, x, y, z, padre) => {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z);
+    b.castShadow = true; b.receiveShadow = true; padre.add(b); return b;
+  };
+  // pilares de roca: cuatro bloques irregulares apilados a cada lado del paso
+  for (const s of [-1, 1]) {
+    const x = s * (AH + PR * .45);
+    for (let k = 0; k < 4; k++) {
+      const b = new THREE.Mesh(new THREE.IcosahedronGeometry(PR * (.62 - k * .07), 0), mRoca[k % 2]);
+      b.scale.set(1 + r() * .25, .75 + r() * .2, .9 + r() * .3);
+      b.rotation.set(r() * .6, r() * 6.28, r() * .6);
+      b.position.set(x + (r() - .5) * .3, PR * .45 + k * HP / 4.2, (r() - .5) * .3);
+      b.castShadow = true; b.receiveShadow = true; raiz.add(b);
+    }
+  }
+  // hojas: tablones verticales, tres flejes con remaches y un larguero en diagonal; cada una se hunde por su cuenta
+  const geoR = new THREE.SphereGeometry(ESP * .22, 6, 5);
+  hojas.forEach((h, i) => {
+    const s = i ? 1 : -1;
+    raiz.add(h);
+    for (let k = 0; k < NT; k++) {
+      const w = AH / NT;
+      caja(w * .94, HH * (1 + (r() - .5) * .04), ESP, mMadera[(k + i) % 3], s * (k + .5) * w, HH / 2, 0, h);
+    }
+    for (const f of [.18, .52, .86]) {
+      caja(AH * .98, HH * .07, ESP * 1.35, mFleje, s * AH / 2, HH * f, 0, h);
+      for (let k = 0; k < 6; k++) {
+        const m = new THREE.Mesh(geoR, mRemache); m.position.set(s * AH * (k + .5) / 6, HH * f, ESP * .7); h.add(m);
+      }
+    }
+    const dg = caja(Math.hypot(AH, HH * .64), HH * .06, ESP * 1.2, mFleje, s * AH / 2, HH * .52, -ESP * .05, h);
+    dg.rotation.z = s * Math.atan2(HH * .64, AH);
+  });
+  // espuma al pie de las hojas mientras se mueven
+  for (const s of [-1, 1]) {
+    const e = new THREE.Mesh(new THREE.PlaneGeometry(AH * 1.04, 1.6), mEspuma);
+    e.rotation.x = -Math.PI / 2; e.position.set(s * AH / 2, .06, 0); e.renderOrder = 3; raiz.add(e);
+  }
+  scene.add(raiz);
+  if (c.ancla) anclasDef[c.ancla] = () => { raiz.updateMatrixWorld(); return raiz.localToWorld(new THREE.Vector3(AH + PR * .45, HP + .6, 0)); };
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, abre = c.abre ?? 1e9, cierra = c.t ?? 1e9, giro = (c.giro || 0) * Math.PI / 180;
+  const dA = c.durAbre || .85, dC = c.durCierra || .75;
+  actualizables.push(t => {
+    const k = claves(c.op, t, 1) * suave((t - t0) / .15) * (1 - suave((t - t1) / .4));
+    raiz.visible = t >= t0 && t <= t1 + .4 && k > .01;
+    if (!raiz.visible) return;
+    raiz.position.copy(P(c.u, c.v, claves(c.dy, t, 0)));
+    raiz.rotation.set(0, giro, 0);
+    raiz.scale.setScalar(Math.max(claves(c.zoom, t, 1), 1e-3));
+    let espuma = 0;
+    hojas.forEach((h, i) => {
+      const ta = abre + i * .14, tc = cierra + (1 - i) * .1;
+      h.position.y = -HH * 1.04 * suave5((t - ta) / dA) * (1 - suave5((t - tc) / dC));
+      const mov = (t > ta && t < ta + dA ? Math.sin(Math.PI * (t - ta) / dA) : 0) + (t > tc && t < tc + dC ? Math.sin(Math.PI * (t - tc) / dC) : 0);
+      espuma = Math.max(espuma, mov);
+    });
+    mEspuma.opacity = k * .55 * espuma;
+    for (const m of mats) m.opacity = k;
+  });
+}
+
+// ---- 2) Línea de registro: en el despacho de capas, justo DESPUÉS de «      else if (c.tipo === 'ojivas_t11') capaOjivasT11(c);»
+
+// ------------------------------------------------------------------ CARTA QUE CAE (F_carta, demo Poniente, 3-dic): «Al vencerlo
+// cae una carta sin enviar» → un sobre de pergamino lacrado cae como una hoja (vaivén y giro que se apagan al bajar), rebota
+// apenas al tocar el mapa y deja un halo breve. Su sombra crece y se oscurece mientras baja y va con dy alto (no se esconde
+// en la cara de la losa). u, v, t0 (empieza a caer), dur (caída, .6), alto (altura inicial sobre el suelo, 5.5), tam (ancho
+// del sobre, 1.25), giro (rumbo final, grados), para / sub (destinatario y 2.ª línea, letra del juego), semilla, t1 (se
+// apaga en los .3 s previos), op (claves), dy (altura extra del reposo), ancla (el sobre).
+async function capaCartaCaeF(c) {
+  const FT = await fuentesDelJuego(c);
+  const tam = c.tam || 1.25, alto = c.alto ?? 5.5, t0 = c.t0 ?? 0, dur = c.dur || .6, t1 = c.t1 ?? 1e9;
+  const cv = document.createElement('canvas'); cv.width = 512; cv.height = 358;
+  const x = cv.getContext('2d'), r = rnd(c.semilla || 7);
+  const gr = x.createLinearGradient(0, 0, 512, 358); gr.addColorStop(0, '#f1e3bd'); gr.addColorStop(1, '#d6bf8e');
+  x.fillStyle = gr; x.fillRect(0, 0, 512, 358);
+  for (let i = 0; i < 900; i++) { x.fillStyle = `rgba(90,60,20,${.03 + r() * .05})`; x.fillRect(r() * 512, r() * 358, 2 + r() * 3, 1 + r() * 2); }
+  x.strokeStyle = 'rgba(80,52,20,.55)'; x.lineWidth = 5; x.strokeRect(9, 9, 494, 340);
+  x.beginPath(); x.moveTo(12, 14); x.lineTo(256, 190); x.lineTo(500, 14);                // solapa en V
+  x.strokeStyle = 'rgba(90,60,25,.65)'; x.lineWidth = 5; x.stroke();
+  x.fillStyle = '#7e160f'; x.beginPath(); x.arc(256, 190, 40, 0, Math.PI * 2); x.fill();   // lacre (liso: sin inventar sello)
+  x.fillStyle = '#b3352a'; x.beginPath(); x.arc(249, 183, 25, 0, Math.PI * 2); x.fill();
+  x.textAlign = 'center'; x.textBaseline = 'middle';
+  x.fillStyle = '#3b2610'; x.font = `44px ${FT.cuerpo}`; x.fillText(c.para || 'Baros Alexston', 256, 276);
+  x.fillStyle = '#5a3d1c'; x.font = `28px ${FT.cuerpo}`; x.fillText(c.sub || 'Ventormenta', 256, 320);
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const cara = new THREE.MeshLambertMaterial({ map: tex, emissive: '#3a2a12', emissiveMap: tex, emissiveIntensity: .35 });
+  const dorso = new THREE.MeshLambertMaterial({ color: '#d9c597' }), lado = new THREE.MeshLambertMaterial({ color: '#b89d68' });
+  const sobre = new THREE.Mesh(new THREE.BoxGeometry(tam, tam * .035, tam * .7), [lado, lado, cara, dorso, lado, lado]);
+  sobre.castShadow = true;
+  const raiz = new THREE.Group(); raiz.add(sobre); scene.add(raiz);
+  const sombra = new THREE.Mesh(new THREE.CircleGeometry(.5, 32).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ map: texturaRadial('rgba(0,0,0,.75)', 'rgba(0,0,0,0)'), transparent: true, depthWrite: false }));
+  sombra.renderOrder = 4; scene.add(sombra);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,238,196,1)', 'rgba(255,200,120,0)'),
+    blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
+  scene.add(halo);
+  const g1 = (c.giro || 0) * Math.PI / 180;
+  if (c.ancla) anclasDef[c.ancla] = () => raiz.position.clone().add(new THREE.Vector3(0, tam * .3, 0));
+  actualizables.push(t => {
+    const vis = t >= t0 && t <= t1;
+    raiz.visible = sombra.visible = halo.visible = vis;
+    if (!vis) return;
+    const op = claves(c.op, t, 1) * (1 - clamp((t - (t1 - .3)) / .3));
+    const s = clamp((t - t0) / dur), e = s * s * (1.6 - .6 * s);         // cae acelerando, sin frenar antes de tocar
+    const base = P(c.u, c.v, (c.dy || 0) + .06), tl = t - t0 - dur, vaiven = 1 - s;
+    const rebota = tl > 0 ? Math.abs(Math.sin(tl * 14)) * Math.exp(-tl * 9) * tam * .12 : 0;
+    raiz.position.set(base.x + Math.sin(s * 9.5) * tam * .9 * vaiven, base.y + alto * (1 - e) + rebota,
+                      base.z + Math.cos(s * 7) * tam * .4 * vaiven);
+    raiz.rotation.set(Math.sin(s * 9.5 + .6) * .7 * vaiven, g1 + vaiven * 2.4, Math.cos(s * 8) * .5 * vaiven);
+    const altura = Math.max(0, raiz.position.y - base.y);
+    sombra.position.set(raiz.position.x, base.y - .03 + Math.min(.12, altura * .3), raiz.position.z);
+    sombra.scale.setScalar(tam * (1.1 + altura * .12));
+    sombra.material.opacity = op * (.35 + .55 * (1 - clamp(altura / Math.max(alto, .01))));
+    const k = tl > 0 ? Math.exp(-tl * 3.2) * clamp(tl / .08) : 0;
+    halo.position.copy(base).add(new THREE.Vector3(0, .25, 0)); halo.scale.setScalar(tam * (1.6 + 1.4 * (1 - k)));
+    halo.material.opacity = k * .8 * op; halo.visible = k * op > .01;
+    for (const m of [cara, dorso, lado]) { m.transparent = op < .999; m.opacity = op; }
+  });
+}
+
+// ------------------------------------------------------------------ FACTURA QUE RUEDA (F_regreso, demo Poniente, 3-dic): «la
+// arruinó una factura sin pagar» → un rollo de papel cae en `de` (Ventormenta), RUEDA por el mapa hasta `a` (Poniente) y se
+// desenrolla dejando una factura larguísima pegada al suelo; al final se escribe A MANO «SIN PAGAR» en rojo (de izquierda a
+// derecha, con dos subrayados). El papel se apoya en el filo de las losas con una rampa (envolvente de pendiente máxima: nunca
+// las atraviesa) y se recalcula cuando una losa se mueve (verSuelo). El texto se lee desde el sur (cámara con giro ≈ 0).
+// de, a ([u, v]), t0 (cae el rollo, en .3 s), rueda (empieza a rodar; LOCAL), dur (rodada, .95), ancho (unidades, 4.2),
+// radio (radio inicial del rollo, .62; acaba en el 45 %), titulo, emisor, para, concepto, subconcepto, renglones ([texto]),
+// pie, sello {t (LOCAL), texto, color, dur}, semilla, t1, op (claves), dy (sobre el suelo, .04), ancla (el sello).
+async function capaFacturaRolloF(c) {
+  const FT = await fuentesDelJuego(c);
+  const de = c.de, a = c.a, ancho = c.ancho || 4.2, r0 = c.radio || .62, r1 = r0 * .45, kR = r0 * r0 - r1 * r1;
+  const t0 = c.t0 ?? 0, tr = c.rueda ?? (t0 + .3), dur = c.dur || .95, t1 = c.t1 ?? 1e9, dy0 = c.dy ?? .04;
+  const dx = (a[0] - de[0]) * MAPA, dz = (a[1] - de[1]) * D, L = Math.hypot(dx, dz) || 1;
+  const fx = dx / L, fz = dz / L, ex = fz, ez = -fx, hw = ancho / 2;    // e = up × f: costado derecho visto desde atrás
+  // --- el papel (lienzo largo con la factura; base guardada para reescribir el sello cuadro a cuadro)
+  const CW = 512, CH = Math.min(4096, Math.round(CW * L / ancho));
+  const lienzo = document.createElement('canvas'); lienzo.width = CW; lienzo.height = CH;
+  const base = document.createElement('canvas'); base.width = CW; base.height = CH;
+  const x = base.getContext('2d'), r = rnd(c.semilla || 11);
+  x.fillStyle = '#efe4c6'; x.fillRect(0, 0, CW, CH);
+  for (let i = 0; i < CH * 1.5; i++) { x.fillStyle = `rgba(110,80,40,${.025 + r() * .045})`; x.fillRect(r() * CW, r() * CH, 2 + r() * 4, 1 + r() * 2); }
+  for (const [x0, x1] of [[0, 46], [CW, CW - 46]]) {
+    const g = x.createLinearGradient(x0, 0, x1, 0); g.addColorStop(0, 'rgba(120,85,40,.5)'); g.addColorStop(1, 'rgba(120,85,40,0)');
+    x.fillStyle = g; x.fillRect(Math.min(x0, x1), 0, 46, CH);
+  }
+  x.fillStyle = 'rgba(90,60,25,.35)';
+  for (let y = 24; y < CH; y += 38) for (const px of [16, CW - 16]) { x.beginPath(); x.arc(px, y, 5, 0, Math.PI * 2); x.fill(); }
+  const Y = s => Math.round(s * CH);
+  x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.fillStyle = '#3a2410';
+  x.font = `118px ${FT.titulo}`; x.fillText(c.titulo || 'FACTURA', CW / 2, Y(.06));
+  x.font = `34px ${FT.cuerpo}`; x.fillText(c.emisor || 'Hermandad de los Albañiles', CW / 2, Y(.088));
+  x.fillStyle = '#5a3d1c'; x.font = `29px ${FT.cuerpo}`; x.fillText(c.para || 'Para: los nobles de Ventormenta', CW / 2, Y(.108));
+  x.strokeStyle = 'rgba(60,36,16,.7)'; x.lineWidth = 3;
+  for (const s of [.118, .123]) { x.beginPath(); x.moveTo(50, Y(s)); x.lineTo(CW - 50, Y(s)); x.stroke(); }
+  x.fillStyle = '#3a2410'; x.font = `36px ${FT.cuerpo}`; x.fillText(c.concepto || 'Reconstrucción de Ventormenta', CW / 2, Y(.152));
+  x.fillStyle = '#5a3d1c'; x.font = `italic 30px ${FT.cuerpo}`; x.fillText(c.subconcepto || 'piedra por piedra', CW / 2, Y(.172));
+  const filas = c.renglones || ['Piedra', 'Mortero', 'Andamios', 'Herramientas', 'Jornales', 'Horas extra'];
+  x.textAlign = 'left'; x.font = `38px ${FT.cuerpo}`;
+  filas.forEach((txt, i) => {
+    const y = Y(.22 + i * (.5 / Math.max(filas.length, 1)));
+    x.fillStyle = '#3a2410'; x.fillText(txt, 56, y);
+    const w = x.measureText(txt).width; x.fillStyle = 'rgba(60,36,16,.55)';
+    for (let px = 56 + w + 16; px < CW - 70; px += 16) x.fillRect(px, y - 6, 5, 5);   // puntos guía, sin cifras
+    x.fillStyle = '#3a2410'; x.fillText('—', CW - 62, y);
+  });
+  x.fillStyle = '#3a2410'; x.font = `40px ${FT.cuerpo}`; x.fillText(c.pie || 'Pagado:', 56, Y(.775));
+  x.strokeStyle = 'rgba(60,36,16,.6)'; x.lineWidth = 3; x.beginPath(); x.moveTo(220, Y(.775) + 6); x.lineTo(CW - 56, Y(.775) + 6); x.stroke();
+  const ctx = lienzo.getContext('2d'); ctx.drawImage(base, 0, 0);
+  const tex = new THREE.CanvasTexture(lienzo); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 16;
+  const sello = c.sello || null; let progSello = -1;
+  const escribe = k => {                                   // «SIN PAGAR» a mano: se descubre de izquierda a derecha
+    ctx.drawImage(base, 0, 0);
+    if (k > 0) {
+      ctx.save(); ctx.translate(CW / 2, Y(.885)); ctx.rotate(-.17);
+      const w = CW * .92, h = Y(.12);
+      ctx.beginPath(); ctx.rect(-w / 2 - 20, -h / 2 - 40, (w + 40) * k, h + 80); ctx.clip();
+      ctx.fillStyle = sello.color || '#b3231b'; ctx.strokeStyle = sello.color || '#b3231b';
+      const txtS = sello.texto || 'SIN PAGAR';
+      ctx.font = `150px ${FT.titulo}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const twS = ctx.measureText(txtS).width;                // 4-dic: cabe ENTERO en el ancho del papel (antes se cortaba)
+      if (twS > w * .9) ctx.font = `${Math.floor(150 * w * .9 / twS)}px ${FT.titulo}`;
+      ctx.globalAlpha = .9; ctx.fillText(txtS, 0, 0);
+      ctx.lineWidth = 9; ctx.lineCap = 'round';
+      for (const [yy, cu] of [[78, 10], [100, -8]]) { ctx.beginPath(); ctx.moveTo(-w / 2 + 10, yy); ctx.quadraticCurveTo(0, yy + cu, w / 2 - 10, yy - 6); ctx.stroke(); }
+      ctx.restore();
+    }
+    tex.needsUpdate = true;
+  };
+  const mat = new THREE.MeshLambertMaterial({ map: tex, emissive: '#2c2010', emissiveMap: tex, emissiveIntensity: .3,
+    side: THREE.DoubleSide, transparent: true });
+  // --- tira: N tramos, dos vértices por tramo; lo que queda delante del rollo se junta en el frente (sin área)
+  const N = 160, pos = new Float32Array((N + 1) * 2 * 3), uv = new Float32Array((N + 1) * 2 * 2), idx = [];
+  for (let i = 0; i <= N; i++) { uv.set([0, 1 - i / N, 1, 1 - i / N], i * 4); if (i < N) { const q = i * 2; idx.push(q, q + 2, q + 1, q + 1, q + 2, q + 3); } }
+  const geo = new THREE.BufferGeometry(); geo.setIndex(idx);
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  const tira = new THREE.Mesh(geo, mat); tira.receiveShadow = true; tira.renderOrder = 3; tira.frustumCulled = false; scene.add(tira);
+  // --- rollo: cilindro con el eje en el costado e; las tapas llevan la espiral del papel enrollado
+  const cvT = document.createElement('canvas'); cvT.width = cvT.height = 256; const xt = cvT.getContext('2d');
+  xt.fillStyle = '#e8dcbc'; xt.fillRect(0, 0, 256, 256); xt.strokeStyle = 'rgba(110,78,36,.75)'; xt.lineWidth = 3; xt.beginPath();
+  for (let k = 0; k < 900; k++) { const an = k * .06, rr = 14 + k * .125; xt.lineTo(128 + Math.cos(an) * rr, 128 + Math.sin(an) * rr); }
+  xt.stroke();
+  const texT = new THREE.CanvasTexture(cvT); texT.colorSpace = THREE.SRGBColorSpace;
+  const matL = new THREE.MeshLambertMaterial({ color: '#eadfc1', transparent: true }), matT = new THREE.MeshLambertMaterial({ map: texT, transparent: true });
+  const gR = new THREE.CylinderGeometry(1, 1, ancho * 1.01, 40, 1, false); gR.rotateZ(Math.PI / 2);
+  const rollo = new THREE.Mesh(gR, [matL, matT, matT]); rollo.castShadow = true;
+  const eje = new THREE.Group(); eje.rotation.y = Math.atan2(-ez, ex); eje.add(rollo); scene.add(eje);
+  const sombra = new THREE.Mesh(new THREE.CircleGeometry(.5, 32).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ map: texturaRadial('rgba(0,0,0,.7)', 'rgba(0,0,0,0)'), transparent: true, depthWrite: false }));
+  sombra.renderOrder = 4; scene.add(sombra);
+  // --- altura del papel: suelo en el eje y en los dos filos, con rampa de pendiente máxima (se apoya, no atraviesa)
+  let env = null, verEnv = -1;
+  const PEND = 1.0, paso = L / N;
+  const alturas = () => {
+    const raw = [];
+    for (let i = 0; i <= N; i++) {
+      const s = i / N, u = de[0] + (a[0] - de[0]) * s, v = de[1] + (a[1] - de[1]) * s;
+      const du = ex * hw / MAPA, dv = ez * hw / D;
+      raw.push(Math.max(suelo(u, v), suelo(clamp(u - du), clamp(v - dv)), suelo(clamp(u + du), clamp(v + dv))));
+    }
+    env = raw.map((_, i) => { let m = -1e9; for (let j = 0; j <= N; j++) m = Math.max(m, raw[j] - Math.abs(i - j) * paso * PEND); return m; });
+    verEnv = verSuelo;
+  };
+  const hEn = s => { const q = clamp(s) * N, i = Math.min(N - 1, Math.floor(q)), k = q - i; return env[i] * (1 - k) + env[i + 1] * k; };
+  const ptoEn = (s, lado) => {
+    const u = de[0] + (a[0] - de[0]) * s, v = de[1] + (a[1] - de[1]) * s;
+    return [(u - .5) * MAPA + lado * ex * hw, hEn(s) + dy0, (v - .5) * D + lado * ez * hw];
+  };
+  if (c.ancla) anclasDef[c.ancla] = () => { if (!env) alturas(); const p = ptoEn(.885, 0); return new THREE.Vector3(p[0], p[1] + .2, p[2]); };
+  let fAnt = -1;
+  actualizables.push(t => {
+    const vis = t >= t0 && t <= t1;
+    tira.visible = eje.visible = sombra.visible = vis;
+    if (!vis) return;
+    if (!env || verEnv !== verSuelo) { alturas(); fAnt = -1; }
+    const op = claves(c.op, t, 1);
+    const f = suave((t - tr) / dur);
+    if (Math.abs(f - fAnt) > 1e-5) {
+      for (let i = 0; i <= N; i++) {
+        const s = Math.min(i / N, f);
+        pos.set(ptoEn(s, -1), i * 6); pos.set(ptoEn(s, 1), i * 6 + 3);
+      }
+      geo.attributes.position.needsUpdate = true; geo.computeVertexNormals(); fAnt = f;
+    }
+    const rr = Math.sqrt(Math.max(r1 * r1, r0 * r0 - kR * f)), cae = suave5((t - t0) / .3);
+    const tl = t - t0 - .3, rebota = tl > 0 ? Math.abs(Math.sin(tl * 13)) * Math.exp(-tl * 10) * .35 : 0;
+    const p = ptoEn(f, 0), alturaCaida = (1 - cae) * 3.2 + rebota;
+    eje.position.set(p[0], p[1] + rr + alturaCaida, p[2]);
+    rollo.scale.set(1, rr, rr);
+    rollo.rotation.x = (2 * L / kR) * (r0 - rr);                // gira lo que rueda: ∫ ds / r(s)
+    sombra.position.set(p[0], p[1] - .02 + Math.min(.12, alturaCaida * .3), p[2]);
+    sombra.scale.set(ancho * 1.15, 1, rr * 2.6 + alturaCaida * .4); sombra.rotation.y = eje.rotation.y;
+    sombra.material.opacity = op * (.45 + .3 * (1 - clamp(alturaCaida / 3.2)));
+    if (sello) {
+      const ts = sello.t ?? 1e9, k = clamp((t - ts) / (sello.dur || .55)), kq = Math.round(k * 40) / 40;
+      if (kq !== progSello) { escribe(kq); progSello = kq; }
+    }
+    mat.opacity = matL.opacity = matT.opacity = op;
+  });
+}
+
 (async () => {
   try {
     E = await (await fetch(Q.get('escena'))).json();
@@ -4358,6 +5368,16 @@ function capaObjeto(c) {
       else if (c.tipo === 'letrero') await capaLetrero(c);
       else if (c.tipo === 'vuelo') await capaVuelo(c);
       else if (c.tipo === 'objeto') capaObjeto(c);
+      else if (c.tipo === 'campos_quemados_b') capaCamposQuemadosB(c);
+      else if (c.tipo === 'destello_b') capaDestelloB(c);
+      else if (c.tipo === 'remolino_pon_d') capaRemolinoPonD(c);
+      else if (c.tipo === 'vetas_oro_e1') capaVetasOroE1(c);
+      else if (c.tipo === 'chispas_e1') capaChispasE1(c);
+      else if (c.tipo === 'compuerta_e2') capaCompuertaE2(c);
+      else if (c.tipo === 'sillares_calb') capaSillaresCalb(c);
+      else if (c.tipo === 'exodo_calb') capaExodoCalb(c);
+      else if (c.tipo === 'carta_cae_f') await capaCartaCaeF(c);
+      else if (c.tipo === 'factura_rollo_f') await capaFacturaRolloF(c);
     }
     for (const c of escritorios) await capaEscritorio(c);
     for (const [id, [u, v, dy]] of Object.entries(E.anclas || {})) anclasDef[id] = () => P(u, v, dy || 0);

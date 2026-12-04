@@ -904,3 +904,289 @@ def gradacion(fr, calor=.06, vineta=.38):
 
 
 _vin = {}
+
+
+# ================================================================== U17 (3-dic-2026): la segunda referencia (p1TG7lQpB7s)
+# «mira las transiciones que hacen y formas de presentar, especialmente cómo muestran el mapa y luego cómo viaja a la escena
+# del cementerio» (docs/estilo_atlas3d.md U17). Medido cuadro a cuadro en videos/_demo_atlas_poniente/referencia/.
+# Además, los REQUISITOS de §7.4 que faltaban: tarjeta_foto, placa_nombre (verde del juego) y la etiqueta de época + FUENTE,
+# y Anclas (la lectura de <toma>.anclas.json fuera del motor SECUENCIA; fx_anclas para efectos.py está en atlas3d_flujo §7.2).
+
+def _abrir(im):
+    if im is None:
+        return None
+    if isinstance(im, str):
+        return Image.open(im).convert("RGBA")
+    if isinstance(im, np.ndarray):                       # BGR(A) de OpenCV
+        if im.shape[2] == 4:
+            return Image.fromarray(im[..., [2, 1, 0, 3]])
+        return Image.fromarray(np.ascontiguousarray(im[..., ::-1])).convert("RGBA")
+    return im.convert("RGBA")
+
+
+class Anclas:
+    """anclas.json de render.py → P(t, id) = (x, y) en píxeles 1920x1080 o None (fuera o tapada). t = segundo de la toma."""
+
+    def __init__(self, ruta):
+        import json as _j
+        A = _j.load(open(ruta, encoding="utf-8"))
+        self.an, self.fps = A["anclas"], A.get("fps", 30)
+
+    def P(self, t, i, margen=0):
+        k = min(max(int(round(t * self.fps)), 0), len(self.an) - 1)
+        v = self.an[k].get(i)
+        if not v or not v[2]:
+            return None
+        if -margen <= v[0] < W + margen and -margen <= v[1] < H + margen:
+            return (v[0], v[1])
+        return None
+
+
+def tarjeta_foto(img, t, xy, foto, titulo, sub="HOY · WOW: FOREVER", caja=(1330, 90), ancho=440, dur=4.0, giro=-2.0):
+    """TARJETA-FOTO de la referencia: captura con marco crema, sombra, girada 1-3°, pie NOMBRE / sub, y una línea guía
+    punteada que se dibuja en ~0,4 s desde la esquina de abajo más cercana hasta el lugar (xy; None = sin línea)."""
+    from PIL import ImageOps
+    a = env(t, dur, .3, .3)
+    if a <= 0:
+        return
+    f = ImageOps.fit(_abrir(foto), (ancho, int(ancho * .6)))
+    fT, fS = fuente("cinzel", 26, "Black"), fuente("friz", 18)
+    m = Image.new("RGBA", (ancho + 16, f.height + 16 + (70 if sub else 44)), (238, 228, 205, 255))
+    m.alpha_composite(f, (8, 8)); d = ImageDraw.Draw(m)
+    d.text((12, f.height + 14), titulo.upper(), font=fT, fill=CAFE_O + (255,))
+    if sub:
+        d.text((12, f.height + 46), sub, font=fS, fill=(150, 112, 50, 255))
+    m = m.rotate(giro, expand=True, resample=Image.BICUBIC)
+    s, mg = sombra(m, 8, .55)
+    x0, y0 = caja
+    if xy is not None:
+        ex, ey = (x0 if xy[0] < x0 + m.width / 2 else x0 + m.width), y0 + m.height
+        k, n = suave((t - .25) / .4), 40
+        capa = Image.new("RGBA", img.size, (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
+        for i in range(0, int(n * k), 2):
+            dc.line(((ex + (xy[0] - ex) * i / n, ey + (xy[1] - ey) * i / n),
+                     (ex + (xy[0] - ex) * (i + 1) / n, ey + (xy[1] - ey) * (i + 1) / n)), fill=(24, 16, 10, int(220 * a)), width=3)
+        if k > .98:
+            dc.ellipse((xy[0] - 6, xy[1] - 6, xy[0] + 6, xy[1] + 6), fill=ORO + (int(255 * a),), outline=CAFE_O + (int(255 * a),), width=2)
+        img.alpha_composite(capa)
+    pegar(img, s, x0 - mg, y0 - mg + (1 - suave(t / .35)) * 18, a)
+
+
+VERDE_PNJ, AMARILLO_PNJ, ROJO_PNJ = (64, 255, 64), (255, 255, 0), (255, 48, 32)
+
+
+def placa_nombre(img, t, xy, nombre, sub="", dur=3.0, color=VERDE_PNJ, alto=0):
+    """PLACA DE NOMBRE del juego sobre una mini: nombre en FRIZQT con contorno negro (verde = amistoso, amarillo = neutral,
+    rojo = hostil) y, si hay, la línea «<Milicia de Poniente>» debajo, más chica. Se apaga sola a los ~3 s (U17)."""
+    a = env(t, dur, .2, .35)
+    if a <= 0 or xy is None:
+        return
+    f1, f2 = fuente("friz", 30), fuente("friz", 22)
+    w = max(texto_ancho(f1, nombre), texto_ancho(f2, sub) if sub else 0) + 16
+    h = 40 + (30 if sub else 0)
+    p = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.text(((w - texto_ancho(f1, nombre)) / 2, 2), nombre, font=f1, fill=color + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 255))
+    if sub:
+        d.text(((w - texto_ancho(f2, sub)) / 2, 38), sub, font=f2, fill=color + (255,), stroke_width=2, stroke_fill=(0, 0, 0, 255))
+    k = rebote(t / .25)
+    pegar(img, p, xy[0], xy[1] - alto - h / 2, a, .7 + .3 * k, centro=True)
+
+
+def pildora_epoca(img, t, texto, color="naranja", dur=1e9, x=34, y=30):
+    """ETIQUETA DE ÉPOCA en píldora arriba a la izquierda (U17): punto naranja (pasado) o cian (hoy) + texto. Al cambiar de
+    época se llama otra con su propio t: entra deslizando desde la izquierda en 0,3 s."""
+    a = env(t, dur, .3, .3)
+    if a <= 0:
+        return
+    col = {"naranja": (255, 140, 40), "cian": (70, 220, 255), "rojo": (220, 40, 30)}.get(color, color)
+    f = fuente("cinzel", 20, "Bold")
+    w = texto_ancho(f, texto) + 60
+    p = Image.new("RGBA", (w, 40), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.rounded_rectangle((0, 0, w - 1, 39), radius=20, fill=(14, 12, 10, 205), outline=col + (200,), width=2)
+    lat = .8 + .2 * math.sin(t * 4)
+    d.ellipse((15, 13, 29, 27), fill=tuple(int(c * lat) for c in col) + (255,))
+    d.text((38, 8), texto, font=f, fill=(244, 236, 220, 255))
+    pegar(img, p, x - (1 - suave(t / .3)) * 70, y, a)
+
+
+def cintilla_fuente(img, t, texto, mini=None, dur=4.0, x=34, y=H - 92):
+    """CINTILLA DE FUENTE abajo a la izquierda (U17): miniatura de la captura + «FUENTE · …» en versalitas; sube 0,3 s."""
+    a = env(t, dur, .3, .3)
+    if a <= 0:
+        return
+    f = fuente("cinzel", 18, "Bold")
+    mi = None
+    if mini is not None:
+        from PIL import ImageOps
+        mi = ImageOps.fit(_abrir(mini), (84, 48))
+    w = texto_ancho(f, texto) + (124 if mi else 36)
+    p = Image.new("RGBA", (w, 60), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.rectangle((0, 0, w - 1, 59), fill=(14, 12, 10, 200))
+    d.rectangle((0, 0, 4, 59), fill=ORO + (255,))
+    if mi:
+        p.alpha_composite(mi, (14, 6)); d.rectangle((13, 5, 98, 54), outline=ORO + (180,), width=1)
+    d.text(((112 if mi else 20), 18), texto, font=f, fill=(236, 226, 204, 255))
+    pegar(img, p, x, y + (1 - suave(t / .3)) * 30, a)
+
+
+def tarjeta_video(img, t, cuadro, titulo, sub="", dur=5.0, x=48, y=48, ancho=None):
+    """TARJETA CON VIDEO DENTRO (U17): el cuadro del clip (PIL/BGR) en una tarjeta arriba a la izquierda (~40 % del ancho)
+    con filo dorado, título en versalitas con serifa y subtítulo dorado. Entra en 0,35 s (sube 20 px), sale en 0,15 s.
+    `cuadro` es el del instante t: quien llama saca el cuadro del clip con su propio reloj."""
+    a = env(t, dur, .35, .15)
+    if a <= 0 or cuadro is None:
+        return
+    from PIL import ImageOps
+    ancho = int(ancho or W * .4)
+    fr = ImageOps.fit(_abrir(cuadro), (ancho, int(ancho * 9 / 16)))
+    fT, fS = fuente("cinzel", 30, "Black"), fuente("cinzel", 20, "Bold")
+    pie = 54 + (30 if sub else 0)
+    c = Image.new("RGBA", (ancho + 12, fr.height + 12 + pie), (16, 13, 10, 236))
+    c.alpha_composite(fr, (6, 6)); d = ImageDraw.Draw(c)
+    d.rectangle((0, 0, c.width - 1, c.height - 1), outline=ORO + (255,), width=3)
+    d.rectangle((5, 5, ancho + 6, fr.height + 6), outline=(120, 92, 40, 255), width=1)
+    d.text((18, fr.height + 16), titulo.upper(), font=fT, fill=(250, 240, 220, 255))
+    if sub:
+        d.text((18, fr.height + 54), sub, font=fS, fill=ORO + (255,))
+    s, m = sombra(c, 10, .6)
+    pegar(img, s, x - m, y - m + (1 - suave(t / .35)) * 20, a)
+
+
+def placa_veredicto(img, t, xy, texto, dur=3.5, ancho=None):
+    """PLACA DE VEREDICTO (U17, losas de pertenencia): caja casi negra, texto en minúscula y franja roja a la izquierda;
+    xy = centro de la placa (anclado a la losa «de fuera»). Entra con un empujón de 0,2 s."""
+    a = env(t, dur, .2, .3)
+    if a <= 0 or xy is None:
+        return
+    f = fuente("cinzel", 24, "Bold")
+    tx = texto.lower()
+    w = int(ancho or texto_ancho(f, tx) + 52)
+    p = Image.new("RGBA", (w, 50), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.rectangle((0, 0, w - 1, 49), fill=(10, 9, 8, 222))
+    d.rectangle((0, 0, 7, 49), fill=(196, 30, 24, 255))
+    d.text((24, 10), tx, font=f, fill=(240, 232, 218, 255))
+    pegar(img, p, xy[0] + (1 - suave(t / .2)) * 26, xy[1], a, centro=True)
+
+
+def icono_dato(img, t, xy, icono, texto, dur=3.0, tam=78, lado="der"):
+    """ÍCONO DE DATO (U17): el ícono crece de 0 a su tamaño en 0,1 s y el texto le sigue 0,1 s después."""
+    a = env(t, dur, .1, .3)
+    if a <= 0 or xy is None:
+        return
+    ic = _abrir(icono).resize((tam, tam), Image.LANCZOS)
+    k = suave(t / .1)
+    pegar(img, ic, xy[0], xy[1], a, max(.05, k), centro=True)
+    at = a * suave((t - .1) / .25)
+    if at > .01:
+        f = fuente("cinzel", 28, "Black")
+        p = Image.new("RGBA", (texto_ancho(f, texto) + 20, 44), (0, 0, 0, 0))
+        ImageDraw.Draw(p).text((10, 4), texto, font=f, fill=(255, 244, 214, 255), stroke_width=3, stroke_fill=(20, 14, 8, 255))
+        dx = tam * .6 + 6 if lado == "der" else -(tam * .6 + 6 + p.width)
+        pegar(img, p, xy[0] + dx - (1 - suave((t - .1) / .25)) * 14 * (1 if lado == "der" else -1), xy[1] - 22, at)
+
+
+def comparador(img, t, antes, despues, etiquetas=("ANTES", "DESPUÉS"), caja=(560, 150, 1300, 732), sostener=2.0):
+    """COMPARADOR antes/después (U17): el panel entra deslizando (0,5 s), el divisor se queda en 85 % `sostener` s, barre
+    a 20 % en 1 s, se queda 1 s y el panel sale deslizando (0,3 s). Duración total = .5 + sostener + 1 + 1 + .3."""
+    from PIL import ImageOps
+    x0, y0, x1, y1 = caja
+    w, h = x1 - x0, y1 - y0
+    T1 = .5 + sostener; T2 = T1 + 1.0; T3 = T2 + 1.0; T4 = T3 + .3
+    if t < 0 or t > T4:
+        return
+    A, B = ImageOps.fit(_abrir(antes), (w, h)), ImageOps.fit(_abrir(despues), (w, h))
+    pos = .85 if t < T1 else .85 - .65 * suave((t - T1) / 1.0) if t < T2 else .2
+    cx = int(w * pos)
+    pan = A.copy(); pan.paste(B.crop((cx, 0, w, h)), (cx, 0))
+    d = ImageDraw.Draw(pan)
+    d.line((cx, 0, cx, h), fill=(255, 246, 220, 255), width=4)
+    d.ellipse((cx - 16, h / 2 - 16, cx + 16, h / 2 + 16), fill=(20, 16, 12, 230), outline=ORO + (255,), width=3)
+    d.polygon([(cx - 4, h / 2 - 7), (cx - 11, h / 2), (cx - 4, h / 2 + 7)], fill=ORO + (255,))
+    d.polygon([(cx + 4, h / 2 - 7), (cx + 11, h / 2), (cx + 4, h / 2 + 7)], fill=ORO + (255,))
+    f = fuente("cinzel", 22, "Black")
+    for txt, xx, vis in ((etiquetas[0], 16, cx > 140), (etiquetas[1], w - texto_ancho(f, etiquetas[1]) - 16, cx < w - 160)):
+        if vis:
+            d.text((xx, 14), txt, font=f, fill=(255, 246, 226, 255), stroke_width=3, stroke_fill=(10, 8, 6, 255))
+    d.rectangle((0, 0, w - 1, h - 1), outline=ORO + (255,), width=3)
+    s, m = sombra(pan, 12, .6)
+    if t < .5:
+        dx = (1 - suave(t / .5)) * (W - x0 + 40)
+    elif t > T3:
+        dx = suave((t - T3) / .3) * (W - x0 + 40)
+    else:
+        dx = 0
+    pegar(img, s, x0 - m + dx, y0 - m, 1.0)
+
+
+# ------------------------------------------------------------------ U17: transiciones sobre cuadros (BGR uint8 de OpenCV)
+_ruido = {}
+
+
+def _ruido_bajo(w, h, semilla=0, escala=24):
+    """ruido suave (0-1) de baja frecuencia, fijo por semilla: el borde orgánico de la máscara y la textura de la niebla."""
+    k = (w, h, semilla, escala)
+    if k not in _ruido:
+        r = np.random.default_rng(semilla).random((max(2, h // escala), max(2, w // escala))).astype(np.float32)
+        r = cv2.resize(r, (w, h), interpolation=cv2.INTER_CUBIC)
+        r = cv2.GaussianBlur(r, (0, 0), escala * .35)
+        _ruido[k] = (r - r.min()) / max(1e-6, r.max() - r.min())
+    return _ruido[k]
+
+
+def destapa(fr_a, fr_b, xy, k, suave_=.22, organico=.35, semilla=3):
+    """VIAJE (U17): fr_b (la capa 3D: mundo real o diorama, misma cámara) NACE sobre fr_a (el papel) con una máscara
+    radial SUAVE que sale del destino xy y crece hasta cubrir el cuadro con k 0→1. `suave_` = ancho del borde (fracción de
+    la diagonal), `organico` = cuánto ondula el borde (ruido fijo, no parpadea). Para el REGRESO: destapa(fr_3d, fr_papel,
+    xy_del_lado_contrario, k) = la capa 3D se disuelve empezando por el lado contrario."""
+    h, w = fr_a.shape[:2]
+    if k <= 0:
+        return fr_a
+    if k >= 1:
+        return fr_b
+    x, y = xy if xy is not None else (w / 2, h / 2)
+    diag = math.hypot(w, h)
+    rmax = max(math.hypot(x - cx, y - cy) for cx in (0, w) for cy in (0, h)) / diag + suave_ + organico * suave_
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    d = np.sqrt((xx - x) ** 2 + (yy - y) ** 2) / diag
+    d = d + (_ruido_bajo(w, h, semilla) - .5) * organico * suave_ * 2
+    r = (k ** 1.6) * rmax                         # arranca lento (nace) y luego se extiende
+    m = np.clip((r - d) / suave_, 0, 1)
+    m = (m * m * (3 - 2 * m))[..., None]
+    return (fr_a.astype(np.float32) * (1 - m) + fr_b.astype(np.float32) * m).astype(np.uint8)
+
+
+def niebla_corte(fr, k, semilla=7, color=(238, 240, 242)):
+    """BANCO DE NIEBLA (U17) que tapa el corte mapa→clip: casi blanco, con textura suave que deriva; k 0→1 a lo largo de
+    los ~0,1-0,2 s que dura (el corte va en k = .5, donde la niebla es casi opaca)."""
+    if k <= 0 or k >= 1:
+        return fr
+    h, w = fr.shape[:2]
+    a = math.sin(math.pi * k) ** .6 * .96
+    n = _ruido_bajo(w + 200, h, semilla, 60)[:, int(200 * k):int(200 * k) + w]
+    al = np.clip(a * (.78 + .44 * n), 0, 1)[..., None]
+    base = cv2.GaussianBlur(fr, (0, 0), 6 * a + .1)
+    col = np.array(color[::-1], np.float32)[None, None, :] * (.94 + .1 * n[..., None])
+    return (base.astype(np.float32) * (1 - al) + col * al).clip(0, 255).astype(np.uint8)
+
+
+def funde(fr_a, fr_b, k):
+    """CORTE-FUNDIDO de 0,3 s entre cámaras en una pausa de la voz (U17)."""
+    k = suave(k)
+    return cv2.addWeighted(fr_a, 1 - k, fr_b, k, 0)
+
+
+def regradua(fr, k, estilo="antiguo"):
+    """MAPA DE ÉPOCA (U17): regradúa la textura en 0,25 s sin mover nada. estilo = 'antiguo' (sepia apagado, otra época),
+    'frio' (azulado, presente sombrío) o 'noche'. k 0→1."""
+    if k <= 0:
+        return fr
+    k = suave(k)
+    f = fr.astype(np.float32)
+    g = f.mean(axis=2, keepdims=True)
+    if estilo == "antiguo":
+        o = g * np.array([.72, .9, 1.12], np.float32)[None, None] * .92 + 10
+    elif estilo == "frio":
+        o = (f * .55 + g * .45) * np.array([1.12, .98, .86], np.float32)[None, None]
+    else:
+        o = (f * .4 + g * .6) * np.array([1.05, .8, .62], np.float32)[None, None] * .7
+    return np.clip(f * (1 - k) + o * k, 0, 255).astype(np.uint8)

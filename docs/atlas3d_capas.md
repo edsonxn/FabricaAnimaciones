@@ -896,6 +896,43 @@ Puntos que giran alrededor de `u, v` (los de dentro, más rápido). En `abre` se
 - `abre` es un tiempo: hay que pasarlo a local en `toma()` (§8).
 - No la juntes con `niebla`: sale una mancha gris.
 
+### 5.20 U17: el VIAJE mapa → escena y las formas de presentar de la segunda referencia (3-dic-2026)
+Regla y medidas en `estilo_atlas3d.md` U17. Nada de esto es una capa nueva de `atlas.js`: la cámara sale de
+`nucleo/atlas3d/viaje.py` y la mezcla y las piezas 2D de `nucleo/mg_atlas.py`. Primer uso: `videos/_demo_atlas_poniente/`.
+
+**El VIAJE (~1 s) = dos pasadas de la MISMA toma + mezcla 2D.**
+1. Cámara: `viaje(t0, destino=(u, v), desde=(u, v), dist0, dist1, incl0=56, incl1=34, giro0, giro1, dur=1.0)` → 9 claves
+   densas: la distancia cae en progresión geométrica con ease-in (la zona crece ~×4 en la segunda mitad: compruébalo con
+   `factor_zoom(claves, t_a, t_b)`), la inclinación baja hacia rasante y el centro llega al destino en la primera mitad.
+   Bajar de incl 45 solo vale porque al final hay 3D grande (U1): la pasada B lleva `mundo` o `diorama`.
+2. Pasada A = la toma con el papel solo; pasada B = la misma toma con el `mundo` (marco de la zona) o el `diorama`
+   encima, `op` 1 desde el principio del viaje. Las dos con el mismo `camara`, la misma `desenfoque` y un ancla en el
+   destino (`anclas: {destino: [u, v, 0]}`).
+3. Mezcla por cuadro: `mg_atlas.destapa(frA, frB, xy_destino, k)`, con k de 0 a 1 entre el 20 % y el 80 % del viaje.
+   La máscara NACE en el destino, lenta al principio (k^1,6) y con un borde suave y algo ondulado (ruido fijo, no
+   parpadea); fuera de ella siguen el papel y sus letras.
+4. Corte al clip: `mg_atlas.niebla_corte(fr, k)` durante 0,1-0,2 s, con el corte en k = .5 (niebla casi opaca, color
+   hueso claro, textura que deriva). El clip arranca en un plano a ras de suelo del mismo lugar (U13).
+5. Regreso: `regreso(...)` (frena con ease-out) + `destapa(fr3D, frPapel, xy_del_lado_contrario, k)`: la capa 3D se
+   disuelve empezando por el lado opuesto al destino. El rótulo de zona vuelve con `rotulo` cuando ya se ve el papel.
+- **Retroceso que endereza:** `endereza(t0, uv, dist0, dist1, incl0=40, incl1=54, dur=.6)` (ease-out); las rutas
+  (`ruta`) se dejan 0,2 s más que el resto al apagar.
+- **Minis escalonados:** `escalonar(capas, t0, paso=.1, campo="t0")` (o `"entra"` en `modelo`).
+
+**Piezas 2D nuevas (`mg_atlas.py`, todas `f(img, t, …)` sobre PIL RGBA 1920x1080 salvo las de cuadro):**
+| Pieza | Para qué |
+|---|---|
+| `Anclas(ruta).P(t, id)` | Lee `<toma>.anclas.json` fuera del motor SECUENCIA: `(x, y)` o None |
+| `tarjeta_foto(img, t, xy, foto, titulo, sub, caja, ancho, dur, giro)` | REQUISITO §7.4: captura con marco crema y línea punteada al lugar (xy None = sin línea) |
+| `placa_nombre(img, t, xy, nombre, sub, dur=3, color=VERDE_PNJ)` | REQUISITO §7.4: placa verde del juego (FRIZQT con contorno) sobre la mini; `AMARILLO_PNJ` / `ROJO_PNJ` para neutral u hostil; se apaga sola a los ~3 s |
+| `pildora_epoca(img, t, texto, color="naranja"\|"cian")` | REQUISITO §7.4: época en píldora arriba a la izquierda (naranja = pasado, cian = hoy) |
+| `cintilla_fuente(img, t, texto, mini)` | REQUISITO §7.4: «FUENTE · …» abajo a la izquierda con miniatura |
+| `tarjeta_video(img, t, cuadro, titulo, sub, dur)` | Tarjeta con VIDEO dentro arriba a la izquierda (~40 % del ancho), filo dorado; el cuadro lo pasa quien llama |
+| `placa_veredicto(img, t, xy, texto)` | Losas de pertenencia: caja oscura, minúsculas, franja roja |
+| `icono_dato(img, t, xy, icono, texto)` | El ícono crece en 0,1 s y el texto le sigue |
+| `comparador(img, t, antes, despues, etiquetas, caja, sostener=2)` | Antes/después: entra 0,5 s, divisor en 85 %, barre a 20 % en 1 s, sale 0,3 s |
+| `destapa(frA, frB, xy, k)` · `niebla_corte(fr, k)` · `funde(frA, frB, k)` · `regradua(fr, k, estilo)` | Sobre cuadros BGR de OpenCV: el viaje, la niebla del corte, el corte-fundido de 0,3 s y el mapa de época |
+
 ---
 
 ## 6. Qué capa para qué frase (de la referencia al kit)

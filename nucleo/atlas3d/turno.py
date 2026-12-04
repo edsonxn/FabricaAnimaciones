@@ -44,17 +44,19 @@ def anotar(**k):
 anotar.d = {}
 
 
-def procesos(filtro="Name='python.exe'"):
-    """[(pid, pid del padre, línea de comandos)] de los procesos (por defecto, los python vivos)."""
+def procesos(filtro="Name='python.exe'", nombre=False):
+    """[(pid, pid del padre, línea de comandos)] de los procesos (por defecto, los python vivos);
+    con nombre=True, [(pid, pid del padre, nombre del ejecutable, línea de comandos)]."""
     out = subprocess.run(["powershell", "-NoProfile", "-Command",
                           f"Get-CimInstance Win32_Process -Filter \"{filtro}\" | ForEach-Object "
-                          "{ [string]$_.ProcessId + [char]9 + [string]$_.ParentProcessId + [char]9 + $_.CommandLine }"],
+                          "{ [string]$_.ProcessId + [char]9 + [string]$_.ParentProcessId + [char]9 + $_.Name + [char]9 + $_.CommandLine }"],
                          capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
     r = []
     for l in out.splitlines():
-        p = l.split("\t", 2)
-        if len(p) == 3 and p[0].strip().isdigit():
-            r.append((int(p[0]), int(p[1]) if p[1].strip().isdigit() else 0, p[2].strip()))
+        p = l.split("\t", 3)
+        if len(p) == 4 and p[0].strip().isdigit():
+            pid, pp = int(p[0]), int(p[1]) if p[1].strip().isdigit() else 0
+            r.append((pid, pp, p[2].strip(), p[3].strip()) if nombre else (pid, pp, p[3].strip()))
     return r
 
 
@@ -90,16 +92,18 @@ def delante(procs):
 
 def heredado():
     """True si este turno corre dentro de un trabajo que ya tiene la GPU (un python de PATRON u otro turno.py entre sus
-    padres). Solo cuentan los python: la línea de bash/cmd que lanzó el turno lleva el comando dentro y no es un trabajo."""
+    padres). Solo cuentan los procesos cuyo EJECUTABLE es python: la línea de bash/cmd/PowerShell con que Claude Code
+    lanza el turno lleva «python … turno.py» dentro y no es un trabajo (4-dic: por mirar la línea y no el ejecutable,
+    los turnos lanzados desde la herramienta Bash se saltaban la fila)."""
     try:
-        todos = {p: (pp, c) for p, pp, c in procesos("ProcessId > 0")}
+        todos = {p: (pp, n, c) for p, pp, n, c in procesos("ProcessId > 0", nombre=True)}
     except Exception:                                    # noqa: BLE001  (sin lista de procesos: hace cola como siempre)
         return False
-    p, vistos = todos.get(os.getpid(), (0, ""))[0], set()
+    p, vistos = todos.get(os.getpid(), (0, "", ""))[0], set()
     while p and p in todos and p not in vistos:
         vistos.add(p)
-        pp, c = todos[p]
-        if re.search(r"(^|[\\/\"\s])pythonw?(\.exe)?[\"\s]", c, re.I) and ("turno.py" in c or PATRON.search(c)):
+        pp, n, c = todos[p]
+        if re.fullmatch(r"pythonw?(3(\.\d+)?)?(\.exe)?", n, re.I) and ("turno.py" in c or PATRON.search(c)):
             return True
         p = pp
     return False

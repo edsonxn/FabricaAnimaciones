@@ -63,6 +63,7 @@ TIPOS = (
     ("idioma", "Revisión de idioma (Whisper)", "🌐", r"idioma_voz"),
     ("voz", "Generación de voz", "🎙️", r"tts_gen|chatterbox|applio|\brvc\b|fab\.py\s+\S+\s+voz\b|_voz\.py|[\\/]voz\.py"),
     ("transcribir", "Transcripción (Whisper)", "📝", r"whisper|transcrib|citas_audio"),
+    ("ocr", "Lectura de texto (OCR)", "🔎", r"\bocr|_ocr|ocr_|tesseract|easyocr|paddleocr|rapidocr"),
     ("tiempo", "Línea de tiempo", "⏱️", r"linea_tiempo|fab\.py\s+\S+\s+tiempo\b"),
     ("final", "Final del MASTER", "🏁", r"-m\s+final\b|fab\.py\s+\S+\s+final\b"),
     ("montaje", "Efectos y montaje", "🎞️", r"fab\.py\s+\S+\s+(fx|montaje)\b|[\\/]montaje\.py|video_paralelo"),
@@ -97,7 +98,7 @@ SERVICIOS = [(re.compile(rx, re.I), n) for rx, n in (
     (r"esperar_|vigia_wf|scratchpad|[\\/]Temp[\\/]", "Ayudante de una sesión de Claude"),
 )]
 # Lo que se usa mientras no hay historial (segundos, «a ojo»); en cuanto algo se mide una vez, manda lo medido.
-DEFECTO = dict(subida=300, descarga=180, render3d=600, reescalar=600, seleccion=600, voz=900, idioma=180, transcribir=240,
+DEFECTO = dict(subida=300, descarga=180, render3d=600, reescalar=600, seleccion=600, voz=900, idioma=180, transcribir=240, ocr=300,
                tiempo=60, final=600, montaje=1200, render=2400, mezcla=180, verificar=120, miniatura=120, comprimir=600,
                ia=600, ffmpeg=120, otro=300)
 POR_DURACION = {"render", "montaje", "final", "voz", "seleccion", "idioma", "transcribir", "mezcla", "verificar", "comprimir"}
@@ -380,6 +381,12 @@ def _paso_dentro(st):
             continue
         serv = _servicio(cmd_r) if base[r] != "blender" else None
         tipo = _clasificar(texto_h, cmd_r)
+        # Un ayudante de una sesión de Claude (script del scratchpad) que de verdad trabaja ES un trabajo (4-dic-2026: el OCR
+        # del MASTER de otra sesión, con 4 hijos de multiprocessing, se comía la CPU y la vista decía «nada trabajando»).
+        # Una vez pesado se queda como trabajo hasta que acabe, sin parpadear.
+        if serv == "Ayudante de una sesión de Claude" and (cpu >= 10 or g >= 10 or jid in st["otros_fijos"]):
+            st["otros_fijos"].add(jid)
+            serv = None
         if serv and not (tipo and video):
             servicios.append(dict(base_j, nombre=serv))
             continue

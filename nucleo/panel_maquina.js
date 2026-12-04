@@ -13,7 +13,7 @@ const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const REMOTO = !/^(127\.0\.0\.1|localhost|\[::1\])$/.test(location.hostname);   // por la puerta y el túnel: preguntar menos
 const TACTIL = matchMedia("(hover: none)").matches;
 const COL = {render: "#5b9dff", montaje: "#9d7bff", final: "#2fc78a", seleccion: "#ff6fae", voz: "#ff8a4c", idioma: "#3fc6e0",
-  transcribir: "#30b8b0", tiempo: "#c9a93a", mezcla: "#e0a53a", verificar: "#6cc75a", miniatura: "#c77dff", comprimir: "#8299b3",
+  transcribir: "#30b8b0", ocr: "#e07bd0",tiempo: "#c9a93a", mezcla: "#e0a53a", verificar: "#6cc75a", miniatura: "#c77dff", comprimir: "#8299b3",
   ia: "#ff4f7e", ffmpeg: "#7b88d8", render3d: "#22c49a", reescalar: "#b083ff", descarga: "#3fa9ff", subida: "#ff5f5f", otro: "#8e94bd"};
 const col = t => COL[t] || COL.otro;
 const REC = {gpu: "GPU", cpu: "CPU", red: "Red"};

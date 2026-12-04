@@ -75,7 +75,7 @@
   + recuadro en «retains the letter M» (cv2), 046 sin fundido a negro (recortado a 4,35 s, cámara lenta), 082 sin el negro de 2,2-3,03 s
   (concat), Peck REAL en 001/091 (`jmYSVOhx3QY`), cara de Straub en 028 (`coqO8557FkA`@56, sin el destello blanco), Takeshi más grande,
   CARAS de quien habla en las citas (Richtofen polaroid, Yuri, Brutus), rugido/risa/radio con su sonido (PISTAS voz=True) · ✔ `fx --sin-montaje`
-  218 FX · ✔ `mezcla` · ✔ re-render (19,3 min, MASTER 08:45, 941,6 MB) · ✔ cuadros de cada arreglo mirados en el MASTER · ✔ citas 11/11 en la mezcla final (Whisper CPU; Modi con medium) · ✔ el usuario vio el MASTER y lo aprobó («esta perfecto») · ✔ `yt subir` 1D9elSkiUL8 + publicados + BITACORA + pantalla final en Studio
+  218 FX · ✔ `mezcla` · ✔ re-render (19,3 min, MASTER 08:45, 941,6 MB) · ✔ `verificar` 09:28 (CER 0,99 %, 1080p30, desfase 0 ms; las 18 frases > 2 % son nombres propios mal oídos por Whisper; `previews/final_hoja.jpg` mirada) · ✔ cuadros de cada arreglo mirados en el MASTER · ✔ citas 11/11 en la mezcla final (Whisper CPU; Modi con medium) · ✔ el usuario vio el MASTER y lo aprobó («esta perfecto») · ✔ `yt subir` 1D9elSkiUL8 + publicados + BITACORA + pantalla final en Studio
   · NO arreglados a conciencia (menores): códec sin Ken Burns, audio de Groph, gamma de Weaver, fundidos de Bap, sensor, estatua, HUD del streamer
   → `python fab.py yt subir cod_villanos_zombies cronicas_cod private --publicar 2026-12-04T19:05:00Z`
   → pantalla final (upGOacb9se8) · publicados/BITACORA/panel · `fab.py avisar` · commit SOLO de rutas propias (código/md del video, atlas/*.py|json, pegatinas/_fuentes.txt, nucleo/mg_cod.py)

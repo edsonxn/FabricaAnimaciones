@@ -396,6 +396,11 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   resume SOLO las sesiones que cambiaron; las ocultas nunca gastan (salvo «↻ Todas»). Cada resumen anota su gasto en
   `datos/maquina/visual_uso.jsonl` (`t, id, auto, ent, cache_l, cache_e, sal, usd`; fuera de git). Medido: ~12 mil
   tokens por sesión (~8,6 mil escritura de caché + 3 mil lectura + 0,2-1 mil de salida), ~0,0025 USD a precio de lista.
+  **🔈 Escuchar** (4-dic, el usuario: «un audio con el resumen y si espera algo de nosotros que lo diga… voz gratis de
+  Windows o Google, sin ElevenLabs»): botón en cada tarjeta Visual (`hablaVis`); lee título, estado, resumen, avance,
+  logros, lo que sigue y «Ojo, te necesita: …» (la pregunta viva del cierre manda sobre `te_necesita` de Haiku) o «No espera
+  nada de ti». Voz = `speechSynthesis` del navegador, cero créditos: `vozEs()` prefiere «Natural/Online» (Edge), luego
+  Google (Chrome/Android), luego es-MX (Raúl/Sabina de Windows). Segundo clic o ⏹ = parar; la tarjeta que habla brilla.
   **Ocultar sesiones** (4-dic, pedido del usuario): 🙈 en cada tarjeta (los tres modos) y **«🧹 Limpiar N»** = oculta de golpe
   las que no tienen nada pendiente tuyo (no trabajan, sin pregunta en su cierre, sin trabajos lanzados ni pasos a medias).
   NO las cierra: `POST /api/v2/maquina/ocultar` guarda `{id: hora de su última actividad}` en

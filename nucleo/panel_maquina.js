@@ -555,6 +555,12 @@ css.textContent = `
 .mq-vt .oc{position:absolute;bottom:10px;right:10px;font-size:13px;width:28px;height:28px;border-radius:50%;border:0;background:var(--panel);cursor:pointer;opacity:0;transition:opacity .2s}
 .mq-vt:hover .oc{opacity:.9}
 @media (hover:none){.mq-vt .oc{opacity:.7}}
+.mq-vt .hab{position:absolute;bottom:10px;right:44px;font-size:14px;width:32px;height:32px;border-radius:50%;cursor:pointer;
+  border:1px solid color-mix(in srgb,var(--c) 55%,var(--line));background:color-mix(in srgb,var(--c) 20%,var(--panel));transition:transform .2s}
+.mq-vt .hab:hover{transform:scale(1.12)}
+.mq-vt.hablando{box-shadow:0 0 0 2px var(--c),0 10px 30px color-mix(in srgb,var(--c) 40%,transparent)}
+.mq-vt.hablando .hab{background:var(--c);animation:mqHabla 1s ease-in-out infinite}
+@keyframes mqHabla{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 25%,transparent)}}
 .mq-vt.llega{animation:mqLlega .9s cubic-bezier(.2,.9,.25,1.15)}
 @keyframes mqLlega{0%{transform:perspective(700px) rotateY(85deg) scale(.88);opacity:.15}60%{opacity:1}100%{transform:none}}
 .mq-vt.vacio{background:var(--panel2);border-style:dashed;opacity:.75}
@@ -1272,6 +1278,7 @@ function tarjetaVis(e, s, r, leyendo) {
   e.classList.toggle("vacio", !r && !leyendo);
   e.classList.toggle("leyendo", !!leyendo);
   e.classList.toggle("oculta", !!s.oculta);
+  e.classList.toggle("hablando", M.hablaK === s.id);
   if (r) e.style.setProperty("--c", r.color); else e.style.removeProperty("--c");
   const est = busy ? "trabajando" : preg ? "te espera" : (r && r.estado && r.estado !== "trabajando" ? r.estado : "en reposo");   // lo vivo manda
   const ce = /espera/.test(est) ? "espera" : /atorad/.test(est) ? "atorada" : "";
@@ -1286,7 +1293,61 @@ function tarjetaVis(e, s, r, leyendo) {
         (r.siguiente ? `<div class="sg">Sigue: <b>${esc(r.siguiente)}</b></div>` : "") + (r.te_necesita && !busy ? `<div class="tnc">🙋 ${esc(r.te_necesita)}</div>` : "") :
       `<div class="rs" style="color:var(--mut)">Sin resumen todavía: oprime «✨ Generar con Claude».</div>`) +
     (busy ? `<i class="vivo"></i>` : "") +
+    (leyendo ? "" : `<button class="hab" data-hab="1" title="${M.hablaK === s.id ? "Parar" : "Escuchar el resumen"}">${M.hablaK === s.id ? "⏹" : "🔈"}</button>`) +
     `<button class="oc" data-oc="${s.oculta ? "m" : "1"}" title="${s.oculta ? "Mostrar otra vez" : "Ocultar del panel (no la cierra; vuelve sola si se mueve)"}">${s.oculta ? "👁" : "🙈"}</button>`);
+}
+
+
+// ---------------------------------------------------------------- 🔈 escuchar el resumen de una tarjeta (4-dic-2026): voz GRATIS del navegador
+// speechSynthesis = voces de Windows (Sabina, Raúl…), de Edge (Dalia/Jorge «Natural») o de Google en Chrome/Android. Cero créditos.
+function vozEs() {
+  const vs = (window.speechSynthesis && speechSynthesis.getVoices()) || [];
+  const es = vs.filter(v => /^es\b|^es[-_]/i.test(v.lang));
+  const nota = v => (/natural|online|neural/i.test(v.name) ? 40 : 0) + (/google/i.test(v.name) ? 25 : 0) +
+    (/MX/i.test(v.lang) ? 15 : /US|419/i.test(v.lang) ? 10 : 0) + (v.localService ? 0 : 3);
+  return es.sort((a, b) => nota(b) - nota(a))[0] || null;
+}
+if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => {};   // Chrome carga la lista tarde
+const sinEmoji = t => String(t || "").replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\uFE0F\u200D]/gu, "").replace(/\s+/g, " ").trim();
+function textoVoz(s, r) {
+  const busy = busyDe(s), preg = preguntaDe(s), partes = [];
+  partes.push(`${r ? r.titulo : s.nombre}.`);
+  partes.push(busy ? "Está trabajando ahora." : preg ? "Te está esperando." : r && r.estado ? `Estado: ${r.estado}.` : "");
+  if (r) {
+    partes.push(r.resumen);
+    if (r.avance) partes.push(`Va en ${r.avance} por ciento.`);
+    if (r.logros && r.logros.length) partes.push("Ya hizo: " + r.logros.join("; ") + ".");
+    if (r.siguiente) partes.push(`Lo que sigue: ${r.siguiente}.`);
+  }
+  const pide = preg ? s.recap[1] : (r && r.te_necesita && !busy ? r.te_necesita : "");
+  if (pide) partes.push(`Ojo, te necesita: ${pide}`);
+  else if (!busy) partes.push("No espera nada de ti.");
+  return sinEmoji(partes.filter(Boolean).join(" ").replace(/\.\./g, "."));
+}
+function marcaHabla(k) {
+  M.hablaK = k;
+  vista.querySelectorAll(".mq-vt").forEach(el => {
+    const on = el.dataset.k === k;
+    el.classList.toggle("hablando", on);
+    const b = el.querySelector(".hab");
+    if (b) { set(b, null, on ? "⏹" : "🔈"); b.title = on ? "Parar" : "Escuchar el resumen"; }
+  });
+}
+function hablaVis(k) {
+  if (!window.speechSynthesis) { aviso("Este navegador no tiene voz"); return; }
+  const otra = M.hablaK !== k;
+  speechSynthesis.cancel();
+  marcaHabla(null);
+  if (!otra) return;                                        // segundo clic en la misma = parar
+  const s = (M.d && M.d.claude || []).find(x => x.id === k);
+  if (!s) return;
+  const u = new SpeechSynthesisUtterance(textoVoz(s, ((M.visD || {}).datos || {})[k]));
+  const v = vozEs();
+  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "es-MX";
+  u.rate = 1.05;
+  u.onend = u.onerror = () => { if (M.hablaK === k) marcaHabla(null); };
+  marcaHabla(k);
+  speechSynthesis.speak(u);
 }
 
 // ---------------------------------------------------------------- el cajón «Ver todo» de una sesión
@@ -1803,6 +1864,8 @@ vista.addEventListener("click", e => {
     if (M.d) sesiones(M.d);
     return;
   }
+  const hb = e.target.closest("[data-hab]");
+  if (hb) { const el = hb.closest("[data-k]"); if (el) hablaVis(el.dataset.k); return; }
   const vt = e.target.closest(".mq-vt");
   if (vt && !String(getSelection() || "")) { abreSes(vt.dataset.k); return; }
   const se = e.target.closest(".mq-se");

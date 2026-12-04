@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0915">
+<title>Profeta · control</title>
+<style>
+:root{--fondo:#0b0915;--panel:#161226;--borde:#2c2444;--tinta:#efe6d2;--tenue:#9a8f7a;--oro:#e8b84a;--turq:#58e1d0;--ambar:#f39a3d;--rojo:#ff6b7a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--fondo);color:var(--tinta);font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  min-height:100vh;display:flex;flex-direction:column;max-width:720px;margin:0 auto;padding:max(12px,env(safe-area-inset-top)) 12px 12px}
+header{display:flex;align-items:center;gap:12px;padding:6px 4px 12px}
+header h1{font:600 20px/1 Georgia,serif;letter-spacing:4px;color:var(--oro);flex:1}
+#punto{width:14px;height:14px;border-radius:50%;background:var(--tenue);box-shadow:0 0 10px currentColor}
+#est{font-size:14px;color:var(--tenue);text-transform:uppercase;letter-spacing:2px}
+.tarjeta{background:var(--panel);border:1px solid var(--borde);border-radius:16px;padding:12px 14px;margin-bottom:10px}
+#mic{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--tenue)}
+#medidor{flex:1;height:10px;background:#0006;border-radius:6px;overflow:hidden}
+#barra{height:100%;width:0;background:linear-gradient(90deg,var(--turq),var(--oro));transition:width .12s}
+.botones{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+button{background:#211b36;color:var(--tinta);border:1px solid var(--borde);border-radius:14px;padding:14px 6px;font-size:15px;font-weight:600}
+button:active{transform:scale(.97)}
+#callar{background:#3a1520;border-color:#6b2533;color:#ffd5d9;grid-column:span 3;font-size:20px;padding:18px}
+#log{flex:1;overflow:auto;min-height:220px;max-height:52vh;display:flex;flex-direction:column;gap:8px}
+.m{padding:9px 12px;border-radius:14px;max-width:88%;font-size:15px}
+.m.tu{align-self:flex-end;background:#123a37;border:1px solid #1f5e58}
+.m.tu.ign{opacity:.45;font-style:italic}
+.m.pr{align-self:flex-start;background:#2a2140;border:1px solid #43365f}
+.m.sis{align-self:center;color:var(--tenue);font-size:12px;max-width:100%;text-align:center}
+form{display:flex;gap:8px;margin-top:10px}
+input{flex:1;background:#0006;border:1px solid var(--borde);color:var(--tinta);border-radius:14px;padding:14px;font-size:16px}
+form button{padding:0 18px;background:var(--oro);color:#1a1205;border:none}
+#encargos .e{font-size:13px;color:#ffd7a8;padding:4px 0}
+#hilos .h{font-size:14px;padding:8px 0;border-bottom:1px solid var(--borde)}
+#hilos .h:last-child{border-bottom:none}
+#hilos .h b{color:var(--turq)}
+#hilos small{color:var(--tenue)}
+#hilos .hb{display:flex;justify-content:space-between;align-items:center;margin-top:6px;gap:8px}
+#hilos code{font-size:12px;color:var(--oro);background:#0006;padding:4px 8px;border-radius:8px}
+#hilos button{padding:8px 14px;font-size:13px;background:#3a1520;border-color:#6b2533}
+#gasto{display:flex;justify-content:space-between;font-size:13px;color:var(--tenue)}
+#gasto b{color:var(--oro)}
+#alerta{display:none;background:#3a0f14;border:1px solid var(--rojo);color:#ffd5d9;border-radius:12px;padding:10px;margin-bottom:10px;font-size:14px}
+</style>
+</head>
+<body>
+<header><span id="punto"></span><h1>EL PROFETA</h1><span id="est">…</span></header>
+<div id="alerta"></div>
+<div class="tarjeta">
+  <div id="mic"><span id="mic-nombre">micrófono…</span><div id="medidor"><div id="barra"></div></div></div>
+</div>
+<div class="tarjeta botones">
+  <button id="callar">✋ Cállate</button>
+  <button data-a="despertar">Despertar</button>
+  <button data-a="dormir">Dormir</button>
+  <button id="micbtn" data-a="mic_off">Silenciar mic</button>
+  <button data-a="cerrar_pizarra" style="grid-column:span 3">Quitar la gráfica de la tele</button>
+  <button data-a="tarjetas" style="grid-column:span 3">Tarjetas chicas ⇄ grandes</button>
+</div>
+<div class="tarjeta" id="conf" style="display:none;border-color:var(--oro)">
+  <div id="conf-q" style="font:600 18px Georgia,serif;color:var(--oro)"></div>
+  <div id="conf-t" style="font-weight:600;margin-top:6px"></div>
+  <div id="conf-x" style="font-size:14px;color:var(--tenue);margin-top:6px;white-space:pre-wrap"></div>
+  <div class="botones" style="grid-template-columns:1fr 1fr;margin-top:10px">
+    <button data-a="confirmar" style="background:#123a37;border-color:#1f5e58">Sí</button>
+    <button data-a="cancelar" style="background:#3a1520;border-color:#6b2533">No</button>
+  </div>
+</div>
+<div class="tarjeta" id="hilos" style="display:none"></div>
+<div class="tarjeta" id="encargos" style="display:none"></div>
+<div class="tarjeta" style="flex:1;display:flex;flex-direction:column">
+  <div id="log"></div>
+  <form id="f"><input id="txt" placeholder="Escríbele al Profeta…" autocomplete="off"><button>Enviar</button></form>
+</div>
+<div class="tarjeta" id="gasto"><span>Voz hoy: <b id="g-hoy">$0</b></span><span>Total: <b id="g-tot">$0</b></span><span id="g-fr"></span></div>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const COL = {dormido:"#4a5a8a",espera:"#9b7ad8",escuchando:"#58e1d0",pensando:"#f39a3d",hablando:"#ffd36b",arrancando:"#4a5a8a"};
+let ws;
+function enviar(m){ if (ws && ws.readyState === 1) ws.send(JSON.stringify(m)); }
+function linea(cls, tx){
+  const d = document.createElement("div"); d.className = "m " + cls; d.textContent = tx;
+  const L = $("#log"); L.appendChild(d); L.scrollTop = L.scrollHeight;
+  while (L.children.length > 120) L.firstChild.remove();
+}
+function conectar(){
+  ws = new WebSocket(`ws://${location.host}/ws`);
+  ws.onopen = () => enviar({t:"hola", rol:"control"});
+  ws.onclose = () => { $("#est").textContent = "sin conexión"; setTimeout(conectar, 2000); };
+  ws.onmessage = ev => {
+    const m = JSON.parse(ev.data);
+    if (m.t === "estado"){
+      $("#est").textContent = m.estado + (m.despierto ? "" : " · di «Profeta»");
+      $("#punto").style.background = $("#punto").style.color = COL[m.estado] || "#888";
+      $("#mic-nombre").textContent = (m.mic || "") + (m.whisper ? " · " + m.whisper : "");
+      const b = $("#micbtn"); b.dataset.a = m.mic_encendido ? "mic_off" : "mic_on"; b.textContent = m.mic_encendido ? "Silenciar mic" : "Encender mic";
+      const e = $("#encargos"); e.style.display = (m.encargos||[]).length ? "block" : "none";
+      e.innerHTML = (m.encargos||[]).map(x => `<div class="e">⏳ #${x.n} · ${x.seg}s · ${x.encargo.replace(/</g,"&lt;")}</div>`).join("");
+      if (m.gasto){ $("#g-hoy").textContent = "$" + m.gasto.hoy.mxn.toFixed(2) + " MXN"; $("#g-tot").textContent = "$" + m.gasto.total.mxn.toFixed(2) + " MXN";
+        $("#g-fr").textContent = `${m.gasto.hoy.chars} caract. hoy`; }
+      const c = m.confirmar, k = $("#conf");
+      k.style.display = c ? "block" : "none";
+      if (c){ $("#conf-q").textContent = {hilo:"¿Abro este hilo?", mensaje:"¿Se lo mando al hilo?", detener:"¿Detengo el hilo?"}[c.tipo] || "¿Lo hago?";
+        $("#conf-t").textContent = (c.n ? "Hilo " + c.n + " · " : "") + (c.titulo || ""); $("#conf-x").textContent = c.texto || ""; }
+      const H = $("#hilos"), hs = m.hilos || [];
+      H.style.display = hs.length ? "block" : "none";
+      H.innerHTML = hs.map(h => `<div class="h"><b>Hilo ${h.n}</b> · ${h.estado} · ${h.min} min · ${h.pasos} pasos<br>`
+        + `<span>${h.titulo.replace(/</g,"&lt;")}</span><br><small>${(h.ultimo||"").replace(/</g,"&lt;")}</small>`
+        + `<div class="hb"><code>claude attach ${h.id}</code>`
+        + (h.estado === "trabajando" ? `<button data-n="${h.n}" class="det">Detener</button>` : "") + `</div></div>`).join("");
+      H.querySelectorAll("button.det").forEach(b => b.onclick = () => {
+        if (confirm("¿Detener el hilo " + b.dataset.n + "?")) enviar({t:"accion", accion:"hilo_detener", n:+b.dataset.n}); });
+      if (!m.corteza_auth){ $("#alerta").style.display = "block"; $("#alerta").textContent = "Claude no tiene sesión: en una terminal corre «claude» y escribe /login."; }
+    }
+    else if (m.t === "nivel") $("#barra").style.width = Math.round(m.v*100) + "%";
+    else if (m.t === "oido") linea("tu" + (m.ignorado ? " ign" : ""), (m.ignorado ? (m.espera ? "(en espera) " : "(dormido) ") : "") + m.texto);
+    else if (m.t === "dice") linea("pr", m.texto);
+    else if (m.t === "log") linea("sis", m.texto);
+    else if (m.t === "alerta"){ $("#alerta").style.display = "block"; $("#alerta").textContent = m.texto; }
+  };
+}
+document.querySelectorAll("button[data-a]").forEach(b => b.onclick = () => enviar({t:"accion", accion:b.dataset.a}));
+$("#callar").onclick = () => enviar({t:"accion", accion:"callar"});
+$("#f").onsubmit = e => { e.preventDefault(); const t = $("#txt").value.trim(); if (t){ enviar({t:"texto", texto:t}); $("#txt").value = ""; } };
+conectar();
+</script>
+</body>
+</html>

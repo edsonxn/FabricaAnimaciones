@@ -62,6 +62,9 @@ COOKIE_AMAYA = "fab_amaya"
 AMAYA_PUBLICO = {"/ping.png", "/manifest.webmanifest", "/icono-192.png", "/icono-512.png", "/sw.js"}
 AMAYA_LOG = os.path.join(RAIZ, "amaya_estudio", "servidor_salida.log")
 ENVIVO = 8790                          # el directo (`fab.py envivo`): su control remoto va por /envivo/… con la misma clave
+PROFETA = 8796                         # el Profeta (4-dic-2026): la app del teléfono entra por /profeta/tel/ws con SU llave
+PROFETA_LLAVE = os.path.join(AQUI, "datos", "asistente", "telefono.json")   # la crea el Profeta (asistente/telefono.py)
+PROFETA_RUTAS = ("/tel/ws", "/m/")      # lo único que se abre de fuera (nunca /tel/parear, /control ni /api)
 SALTO = {"connection", "keep-alive", "proxy-authenticate", "proxy-authorization", "te", "trailers", "transfer-encoding",
          "upgrade", "host", "content-length", "accept-encoding", "cookie", "server", "date"}
 COMPRIMIBLE = ("text/", "application/json", "application/javascript", "image/svg+xml")
@@ -263,6 +266,8 @@ class Puerta(BaseHTTPRequestHandler):
             return self.end_headers()
         if ruta.startswith("/amaya/"):
             return self._amaya(ruta[len("/amaya"):], u.query)
+        if ruta.startswith("/profeta/"):
+            return self._profeta(ruta[len("/profeta"):], u.query)
         if PUBLICO.match(ruta) and self.command in ("GET", "HEAD"):
             return self._reenviar(panel_puerto(), self.path)
         if ruta.rstrip("/") in ATAJOS and self._con_llave():
@@ -306,6 +311,67 @@ class Puerta(BaseHTTPRequestHandler):
                                 "text/plain; charset=utf-8")
         return self._reenviar(AMAYA, resto + (f"?{query}" if query else ""))
 
+    def _con_llave_profeta(self, query):
+        k = self.headers.get("X-Profeta-Clave") or (parse_qs(query).get("k") or [""])[0]
+        try:
+            with open(PROFETA_LLAVE, encoding="utf-8") as f:
+                buena = json.load(f).get("clave", "")
+        except (OSError, ValueError):
+            return False
+        return bool(k and buena and secrets.compare_digest(k.encode(), buena.encode()))
+
+    def _profeta(self, resto, query):
+        """App del teléfono: /profeta/tel/ws (WebSocket) y /profeta/m/… (imágenes de las pizarras) -> 127.0.0.1:8796."""
+        if not resto.startswith(PROFETA_RUTAS) or self.command not in ("GET", "HEAD"):
+            return self._enviar(404, b"no", "text/plain")
+        if not self._con_llave_profeta(query):
+            log("profeta sin llave", self._ip())
+            return self._enviar(401, b'{"error":"sin llave del Profeta: emparejar en el wifi de la casa"}', "application/json")
+        destino = resto + (f"?{query}" if query else "")
+        if (self.headers.get("Upgrade") or "").lower() == "websocket":
+            return self._tunel_ws(PROFETA, destino)
+        return self._reenviar(PROFETA, destino)
+
+    def _tunel_ws(self, puerto, ruta):
+        """WebSocket: reenvía el saludo tal cual y luego bombea bytes en los dos sentidos hasta que uno cierre."""
+        try:
+            s = socket.create_connection(("127.0.0.1", puerto), timeout=5)
+        except OSError:
+            return self._enviar(502, "El Profeta no está corriendo. En la PC: python fab.py asistente".encode("utf-8"),
+                                "text/plain; charset=utf-8")
+        lineas = [f"GET {ruta} HTTP/1.1", f"Host: 127.0.0.1:{puerto}"]
+        lineas += [f"{k}: {v}" for k, v in self.headers.items() if k.lower() != "host"]
+        if not self.headers.get("X-Forwarded-For"):
+            lineas.append(f"X-Forwarded-For: {self._ip()}")      # el Profeta sabe que no llegó directo de la casa
+        s.sendall(("\r\n".join(lineas) + "\r\n\r\n").encode("latin-1", "replace"))
+        s.settimeout(None)
+        cli = self.connection
+        cli.settimeout(None)
+        self.close_connection = True
+
+        def bomba(a, b):
+            try:
+                while True:
+                    d = a.recv(65536)
+                    if not d:
+                        break
+                    b.sendall(d)
+            except OSError:
+                pass
+            finally:
+                for x in (a, b):
+                    try:
+                        x.shutdown(socket.SHUT_RDWR)
+                    except OSError:
+                        pass
+
+        log("profeta ws", self._ip())
+        t = threading.Thread(target=bomba, args=(s, cli), daemon=True)
+        t.start()
+        bomba(cli, s)
+        t.join(5)
+        s.close()
+
     def _reenviar(self, puerto, ruta, reintento=True):
         cuerpo = None
         if self.command == "POST":
@@ -325,6 +391,8 @@ class Puerta(BaseHTTPRequestHandler):
                     return self._reenviar(AMAYA, ruta, False)
                 return self._enviar(503, "El Estudio Amaya está dormido. En la PC: python fab.py amaya".encode("utf-8"),
                                     "text/plain; charset=utf-8")
+            if puerto == PROFETA:
+                return self._enviar(502, "El Profeta no está corriendo. En la PC: python fab.py asistente".encode("utf-8"), "text/plain; charset=utf-8")
             if puerto == ENVIVO:
                 return self._enviar(502, "El directo no está corriendo. En la PC: python fab.py envivo".encode("utf-8"), "text/plain; charset=utf-8")
             if reintento and puerto in PANELES:

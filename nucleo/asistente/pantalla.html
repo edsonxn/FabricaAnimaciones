@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Profeta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#07060d; --tinta:#efe6d2; --tenue:#9a8f7a; --oro:#e8b84a; --oro2:#ffdf8a; --turquesa:#58e1d0; --ambar:#f39a3d;
+  --vidrio:rgba(22,18,34,.72); --borde:rgba(232,184,74,.28);
+  --ojo:#58e1d0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:var(--fondo);overflow:hidden;color:var(--tinta);
+  font-family:"Barlow Condensed",Bahnschrift,"Roboto Condensed",Roboto,sans-serif}
+#escena{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;
+  background:radial-gradient(1200px 800px at 50% 60%,#1a1330 0%,#0b0915 55%,#050409 100%)}
+canvas#polvo{position:absolute;inset:0;width:1920px;height:1080px}
+
+/* ---------------- el Profeta ---------------- */
+#profeta{position:absolute;width:760px;height:900px;left:580px;top:110px;transition:left 1s cubic-bezier(.6,.1,.2,1),top 1s,transform 1s}
+body.con-pizarra #profeta{left:40px;top:150px;transform:scale(.86)}
+#profeta svg{width:100%;height:100%;overflow:visible}
+#aura{transform-origin:380px 380px}
+#runas{transform-origin:380px 360px;opacity:0;transition:opacity .8s}
+body.pensando #runas{opacity:1;animation:girar 14s linear infinite}
+body.hablando #runas{opacity:.35;animation:girar 40s linear infinite}
+@keyframes girar{to{transform:rotate(360deg)}}
+#capucha{transform-origin:380px 520px;animation:respira 6s ease-in-out infinite}
+@keyframes respira{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.008)}}
+.ojo{transition:fill .6s}
+#ondas circle{fill:none;stroke:var(--ojo);opacity:0}
+
+/* ---------------- textos ---------------- */
+#nombre{position:absolute;left:0;right:0;top:46px;text-align:center;font-family:Cinzel,serif;font-size:34px;letter-spacing:14px;
+  color:var(--oro);opacity:.85;transition:opacity 1s}
+body.con-pizarra #nombre{opacity:0}
+#estado{position:absolute;left:54px;top:44px;display:flex;align-items:center;gap:14px;font-size:30px;letter-spacing:3px;
+  text-transform:uppercase;color:var(--tenue)}
+#estado i{width:16px;height:16px;border-radius:50%;background:var(--tenue);box-shadow:0 0 14px currentColor}
+body.escuchando #estado i{background:var(--turquesa);color:var(--turquesa)}
+body.pensando #estado i{background:var(--ambar);color:var(--ambar);animation:late 1s infinite}
+body.hablando #estado i{background:var(--oro2);color:var(--oro2)}
+body.espera #estado i{background:#9b7ad8;color:#9b7ad8;animation:late 3s infinite}
+body.espera #estado{color:#c7b4f0}
+@keyframes late{50%{opacity:.25}}
+#esquina{position:absolute;right:54px;top:40px;text-align:right;font-size:30px;color:var(--tenue)}
+#reloj{font-size:44px;color:var(--tinta);font-weight:500;letter-spacing:2px}
+#gasto{font-size:24px;letter-spacing:1px}
+#subtitulo{position:absolute;left:160px;right:160px;bottom:70px;text-align:center;font-size:44px;line-height:1.25;
+  font-weight:500;color:var(--tinta);text-shadow:0 2px 18px #000,0 0 2px #000;transition:opacity .5s,left 1s,right 1s}
+body.con-pizarra #subtitulo{left:60px;right:1180px;bottom:60px;font-size:36px;text-align:left}
+#oido{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:28px;color:var(--turquesa);opacity:0;transition:opacity .4s}
+body.con-pizarra #oido{right:1140px;text-align:left;left:60px}
+#oido.ver{opacity:.85}
+#encargos{position:absolute;right:54px;bottom:40px;display:flex;flex-direction:column;gap:12px;align-items:flex-end;max-width:900px}
+body.con-pizarra #encargos{right:auto;left:60px;top:150px;bottom:auto;align-items:flex-start}
+.encargo{background:rgba(243,154,61,.12);border:1px solid rgba(243,154,61,.45);color:#ffd7a8;border-radius:40px;
+  padding:10px 24px;font-size:26px;display:flex;gap:14px;align-items:center;animation:entra .5s ease-out}
+.encargo b{color:var(--ambar);font-weight:600}
+.encargo .giro{width:20px;height:20px;border:3px solid var(--ambar);border-right-color:transparent;border-radius:50%;animation:girar 1s linear infinite}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+.encargo.hilo{background:rgba(88,225,208,.10);border-color:rgba(88,225,208,.45);color:#d4fff8;border-radius:22px;max-width:900px}
+.encargo.hilo b{color:var(--turquesa)}
+.encargo.hilo small{display:block;font-size:21px;opacity:.7;margin-top:2px}
+.encargo.hilo .giro{border-color:var(--turquesa);border-right-color:transparent}
+.encargo.hilo .punto{width:16px;height:16px;border-radius:50%;background:var(--oro2);flex:none}
+.encargo.hilo.esperando{border-color:rgba(255,211,107,.6)}
+.encargo.hilo.esperando b{color:var(--oro2)}
+/* tarjetas minimizadas (2-dic, <<TARJETAS: chicas>>): pastillas en la esquina de abajo a la derecha, bajo la pizarra */
+body.tarjetas-chicas #encargos,body.tarjetas-chicas.con-pizarra #encargos{left:auto;top:auto;right:28px;bottom:18px;
+  flex-direction:row;flex-wrap:wrap-reverse;justify-content:flex-end;align-items:center;gap:8px;max-width:760px;opacity:.85;z-index:5}
+body.tarjetas-chicas .encargo{font-size:17px;padding:4px 12px;gap:8px;border-radius:14px;max-width:240px;animation:none;white-space:nowrap}
+body.tarjetas-chicas .encargo .tt{overflow:hidden;text-overflow:ellipsis}
+body.tarjetas-chicas .encargo .giro{width:12px;height:12px;border-width:2px}
+body.tarjetas-chicas .encargo.hilo .punto{width:10px;height:10px}
+#confirmar{position:absolute;left:50%;top:110px;transform:translate(-50%,-20px);width:1180px;background:rgba(22,18,38,.96);
+  border:2px solid var(--oro2);border-radius:26px;padding:30px 44px;text-align:center;opacity:0;transition:opacity .4s,transform .5s;
+  box-shadow:0 30px 90px rgba(0,0,0,.7);pointer-events:none}
+#confirmar.ver{opacity:1;transform:translate(-50%,0)}
+#confirmar .cq{font-family:Cinzel,serif;font-size:44px;color:var(--oro2)}
+#confirmar .ct{font-size:36px;margin-top:10px;color:var(--tinta);font-weight:600}
+#confirmar .cx{font-size:27px;margin-top:12px;color:var(--tenue);line-height:1.3}
+#confirmar .cs{font-size:30px;margin-top:18px;color:var(--turquesa);letter-spacing:2px}
+#alerta{position:absolute;left:50%;top:120px;transform:translateX(-50%);background:#3a0f14;border:2px solid #ff5d6c;color:#ffd5d9;
+  font-size:32px;padding:18px 34px;border-radius:14px;display:none;max-width:1500px;text-align:center}
+
+/* ---------------- pizarra ---------------- */
+#pizarra{position:absolute;right:50px;top:120px;width:1110px;height:830px;border-radius:26px;background:var(--vidrio);
+  border:1px solid var(--borde);box-shadow:0 30px 90px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);
+  padding:46px 56px;opacity:0;transform:translateX(80px) scale(.97);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1);
+  backdrop-filter:blur(6px);display:flex;flex-direction:column}
+body.con-pizarra #pizarra{opacity:1;transform:none}
+body.tele #pizarra{backdrop-filter:none;background:rgba(22,18,38,.94)}
+body.tele #capucha{animation:none}
+#pz-titulo{font-family:Cinzel,serif;font-size:46px;font-weight:700;color:var(--oro2);line-height:1.1}
+#pz-sub{font-size:28px;color:var(--tenue);margin-top:8px;min-height:10px}
+#pz-cuerpo{flex:1;margin-top:26px;position:relative}
+#pz-nota{font-size:22px;color:var(--tenue);opacity:.8;margin-top:12px}
+#pz-cuerpo svg{width:100%;height:100%}
+.pz-numeros{display:grid;grid-template-columns:1fr 1fr;gap:26px;height:100%}
+.pz-num{background:rgba(255,255,255,.035);border:1px solid rgba(232,184,74,.18);border-radius:20px;padding:30px 34px;
+  display:flex;flex-direction:column;justify-content:center;animation:entra .6s both}
+.pz-num .v{font-size:84px;font-weight:700;color:var(--oro2);line-height:1;font-variant-numeric:tabular-nums}
+.pz-num .e{font-size:30px;color:var(--tinta);margin-top:10px;letter-spacing:1px}
+.pz-num .n{font-size:24px;color:var(--turquesa);margin-top:6px}
+.pz-lista{display:flex;flex-direction:column;gap:16px}
+/* galería (2-dic): fotos del avance de un video o de otro proyecto + opciones que puede decir */
+.pz-gal{display:grid;gap:18px;height:100%;grid-auto-rows:1fr}
+.pz-foto{position:relative;border-radius:16px;overflow:hidden;background:#0b0914;border:1px solid rgba(232,184,74,.22);animation:entra .6s both}
+.pz-foto img{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+.pz-foto .pie{position:absolute;left:0;right:0;bottom:0;padding:8px 14px;font-size:22px;color:#efe6d2;
+  background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.pz-foto .vid{position:absolute;top:12px;right:12px;font-size:20px;padding:4px 12px;border-radius:20px;background:rgba(232,184,74,.9);color:#140f1f;font-weight:700}
+.pz-ops{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.pz-ops span{font-size:24px;padding:8px 20px;border-radius:30px;border:2px solid var(--oro2);color:var(--oro2);animation:entra .6s both}
+body.pz-grande #pizarra{width:1380px;height:900px;top:90px}
+body.pz-grande:not(.tarjetas-chicas) #encargos{opacity:0}
+/* cine (2-dic): un MASTER o un video a pantalla completa */
+#cine{position:absolute;inset:0;background:#000;z-index:50;display:none}
+#cine video{width:100%;height:100%;object-fit:contain;background:#000}
+#cine-osd{position:absolute;right:60px;top:40px;font-size:40px;font-weight:600;color:var(--tinta);background:rgba(0,0,0,.55);
+  padding:10px 26px;border-radius:18px;opacity:0;transition:opacity .4s;font-variant-numeric:tabular-nums}
+#cine-osd.ver{opacity:1}
+#cine-t{position:absolute;left:50px;top:36px;font-family:Cinzel,serif;font-size:34px;color:var(--oro2);text-shadow:0 2px 10px #000;transition:opacity 1s}
+.pz-item{display:flex;gap:20px;align-items:flex-start;padding:14px 20px;border-radius:14px;background:rgba(255,255,255,.03);
+  border-left:4px solid var(--oro);animation:entra .5s both}
+.pz-item .ic{font-size:30px;width:40px;text-align:center;color:var(--oro)}
+.pz-item .tx{font-size:32px;line-height:1.15;font-weight:500}
+.pz-item .de{font-size:24px;color:var(--tenue);margin-top:4px}
+table.pz-tabla{width:100%;border-collapse:collapse;font-size:28px}
+.pz-tabla th{text-align:left;color:var(--oro);font-weight:600;padding:10px 14px;border-bottom:2px solid var(--borde);letter-spacing:1px}
+.pz-tabla td{padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.07);animation:entra .5s both}
+.pz-tabla td.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--oro2)}
+
+/* elementos que Edson pidió esconder (2-dic, <<OCULTAR>>; el servidor manda la lista al conectar y al cambiarla) */
+body.sin-encargos #encargos, body.sin-reloj #esquina, body.sin-gasto #gasto, body.sin-estado #estado, body.sin-nombre #nombre,
+body.sin-subtitulos #subtitulo, body.sin-oido #oido, body.sin-polvo #polvo, body.sin-profeta #profeta{display:none!important}
+#activar{position:absolute;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;
+  font-size:48px;color:var(--oro2);cursor:pointer;font-family:Cinzel,serif;letter-spacing:4px;z-index:9}
+</style>
+</head>
+<body class="dormido">
+<div id="escena">
+  <canvas id="polvo" width="1920" height="1080"></canvas>
+  <div id="nombre">EL PROFETA</div>
+  <div id="estado"><i></i><span id="estado-tx">Despertando</span></div>
+  <div id="esquina"><div id="reloj">--:--</div><div id="gasto"></div></div>
+
+  <div id="profeta">
+    <svg viewBox="0 0 760 900">
+      <defs>
+        <radialGradient id="gAura" cx="50%" cy="45%" r="50%">
+          <stop offset="0" stop-color="var(--ojo)" stop-opacity=".38"/>
+          <stop offset=".45" stop-color="var(--ojo)" stop-opacity=".08"/>
+          <stop offset="1" stop-color="var(--ojo)" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="gManto" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2a2140"/>
+          <stop offset=".55" stop-color="#16112a"/>
+          <stop offset="1" stop-color="#07060d"/>
+        </linearGradient>
+        <linearGradient id="gBorde" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#e8b84a" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#8a5a1c" stop-opacity=".5"/>
+        </linearGradient>
+        <radialGradient id="gCara" cx="50%" cy="40%" r="60%">
+          <stop offset="0" stop-color="#000"/>
+          <stop offset="1" stop-color="#0d0a18"/>
+        </radialGradient>
+        <filter id="brillo" x="-100%" y="-100%" width="300%" height="300%">
+          <feGaussianBlur stdDeviation="7" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="suave"><feGaussianBlur stdDeviation="2"/></filter>
+      </defs>
+      <circle id="aura" cx="380" cy="380" r="370" fill="url(#gAura)"/>
+      <g id="ondas"><circle cx="380" cy="340" r="160"/><circle cx="380" cy="340" r="160"/><circle cx="380" cy="340" r="160"/></g>
+      <g id="runas" fill="none" stroke="#e8b84a" stroke-opacity=".55">
+        <circle cx="380" cy="360" r="300" stroke-width="2" stroke-dasharray="4 14"/>
+        <circle cx="380" cy="360" r="330" stroke-width="1.5" stroke-opacity=".3"/>
+        <g id="glifos" font-family="serif" font-size="30" fill="#e8b84a" stroke="none" fill-opacity=".7"></g>
+      </g>
+      <g id="capucha">
+        <!-- manto -->
+        <path d="M380 120 C 250 120 175 230 170 360 C 165 470 130 560 70 700 C 40 770 30 850 30 900 L 730 900
+                 C 730 850 720 770 690 700 C 630 560 595 470 590 360 C 585 230 510 120 380 120 Z" fill="url(#gManto)"/>
+        <!-- borde dorado de la capucha -->
+        <path d="M380 150 C 270 150 210 245 208 360 C 206 455 228 520 262 572 C 300 620 340 640 380 640
+                 C 420 640 460 620 498 572 C 532 520 554 455 552 360 C 550 245 490 150 380 150 Z"
+              fill="none" stroke="url(#gBorde)" stroke-width="7"/>
+        <!-- hueco del rostro -->
+        <path d="M380 172 C 285 172 232 255 230 362 C 229 450 250 508 282 552 C 315 596 348 614 380 614
+                 C 412 614 445 596 478 552 C 510 508 531 450 530 362 C 528 255 475 172 380 172 Z" fill="url(#gCara)"/>
+        <!-- pliegues -->
+        <path d="M262 572 C 230 660 200 760 190 900" stroke="#e8b84a" stroke-opacity=".25" stroke-width="4" fill="none"/>
+        <path d="M498 572 C 530 660 560 760 570 900" stroke="#e8b84a" stroke-opacity=".25" stroke-width="4" fill="none"/>
+        <path d="M380 640 L 380 900" stroke="#e8b84a" stroke-opacity=".18" stroke-width="3" fill="none"/>
+        <!-- medallón -->
+        <g transform="translate(380 742)">
+          <circle r="34" fill="#120e20" stroke="#e8b84a" stroke-width="4"/>
+          <path d="M0 -20 L 17 10 L -17 10 Z" fill="none" stroke="#e8b84a" stroke-width="3"/>
+          <circle id="gema" r="7" cy="2" fill="var(--ojo)" filter="url(#brillo)"/>
+        </g>
+        <!-- ojos -->
+        <g id="ojos" filter="url(#brillo)">
+          <ellipse class="ojo" id="ojoI" cx="330" cy="372" rx="30" ry="9" fill="var(--ojo)"/>
+          <ellipse class="ojo" id="ojoD" cx="430" cy="372" rx="30" ry="9" fill="var(--ojo)"/>
+        </g>
+        <!-- boca de luz: solo se ve cuando habla -->
+        <ellipse id="boca" cx="380" cy="480" rx="44" ry="2" fill="var(--ojo)" opacity="0" filter="url(#brillo)"/>
+      </g>
+    </svg>
+  </div>
+
+  <div id="pizarra">
+    <div id="pz-titulo"></div>
+    <div id="pz-sub"></div>
+    <div id="pz-cuerpo"></div>
+    <div id="pz-nota"></div>
+  </div>
+
+  <div id="cine"><video id="cine-v" playsinline preload="auto"></video><div id="cine-t"></div><div id="cine-osd"></div></div>
+  <div id="encargos"></div>
+  <div id="confirmar"></div>
+  <div id="subtitulo"></div>
+  <div id="oido"></div>
+  <div id="alerta"></div>
+  <div id="activar">Toca para despertar al Profeta</div>
+</div>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const Q = new URLSearchParams(location.search);
+const MUDA = Q.has("muda");
+
+// ------------------------------------------------------------ escala 1920×1080 → pantalla
+// 2-dic: en la tele (WebView de Puente TV) innerWidth llegaba mal al cargar y no había "resize" → se veía cortado.
+// Medimos el área visible real y re-encuadramos cada segundo si cambia.
+let _medida = "";
+function medir(){
+  const vv = window.visualViewport;
+  const d = document.documentElement;
+  const w = (vv && vv.width) || d.clientWidth || innerWidth || screen.width;
+  const h = (vv && vv.height) || d.clientHeight || innerHeight || screen.height;
+  return [w, h];
+}
+function escalar(){
+  const [w, h] = medir();
+  if (!w || !h) return;
+  const clave = w + "x" + h;
+  if (clave === _medida) return;
+  _medida = clave;
+  const e = Math.min(w/1920, h/1080);
+  const el = $("#escena");
+  el.style.transform = `scale(${e})`;
+  el.style.left = ((w - 1920*e)/2) + "px";
+  el.style.top = ((h - 1080*e)/2) + "px";
+  window._medidas = {w, h, e: +e.toFixed(4), iw: innerWidth, ih: innerHeight,
+    cw: document.documentElement.clientWidth, ch: document.documentElement.clientHeight,
+    sw: screen.width, sh: screen.height, dpr: devicePixelRatio};
+  if (window._avisarMedidas) window._avisarMedidas();
+}
+addEventListener("resize", escalar);
+if (window.visualViewport) visualViewport.addEventListener("resize", escalar);
+addEventListener("load", escalar);
+setInterval(escalar, 1000);
+escalar();
+
+// ------------------------------------------------------------ runas alrededor
+(function(){
+  const g = $("#glifos"), letras = "ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ";
+  for(let i=0;i<24;i++){
+    const a = i/24*Math.PI*2, r = 300;
+    const t = document.createElementNS("http://www.w3.org/2000/svg","text");
+    t.setAttribute("x", 380 + Math.cos(a)*r); t.setAttribute("y", 370 + Math.sin(a)*r);
+    t.setAttribute("text-anchor","middle"); t.setAttribute("transform", `rotate(${a*180/Math.PI+90} ${380+Math.cos(a)*r} ${370+Math.sin(a)*r})`);
+    t.textContent = letras[i % letras.length]; g.appendChild(t);
+  }
+})();
+
+// ------------------------------------------------------------ polvo flotante
+const cv = $("#polvo"), cx = cv.getContext("2d");
+const motas = Array.from({length:90}, () => ({x:Math.random()*1920, y:Math.random()*1080, r:Math.random()*2+.4,
+  v:Math.random()*.25+.05, f:Math.random()*Math.PI*2}));
+
+// ------------------------------------------------------------ estado visual
+const COLOR = {dormido:"#4a5a8a", espera:"#9b7ad8", escuchando:"#58e1d0", pensando:"#f39a3d", hablando:"#ffd36b", arrancando:"#4a5a8a"};
+const NOMBRE = {dormido:"Dormido · di «Profeta»", espera:"En espera · di «Profeta»", escuchando:"Te escucho", pensando:"Pensando", hablando:"Hablando", arrancando:"Despertando"};
+let estado = "arrancando", nivelMic = 0, nivelVoz = 0, despierto = false;
+function ponerEstado(e, desp){
+  estado = e; if (desp !== undefined) despierto = desp;
+  document.body.classList.remove("dormido","espera","escuchando","pensando","hablando","arrancando");
+  document.body.classList.add(e);
+  document.documentElement.style.setProperty("--ojo", COLOR[e] || COLOR.dormido);
+  $("#estado-tx").textContent = NOMBRE[e] || e;
+}
+
+// En la tele (pantalla chica a doble densidad, o ?tele) dibujamos a ~24 cuadros y sin desenfoques caros:
+// la tele no da abasto con todo a 60 y el audio se entrecorta.
+const TELE = Q.has("tele") || (devicePixelRatio >= 1.5 && Math.max(screen.width, screen.height) <= 1280);
+if (TELE) document.body.classList.add("tele");
+let _ultimo = 0;
+function cuadro(t){
+  if (TELE && t - _ultimo < 41){ requestAnimationFrame(cuadro); return; }
+  _ultimo = t;
+  // polvo
+  cx.clearRect(0,0,1920,1080);
+  for(const m of motas){
+    m.y -= m.v * (estado==="hablando" ? 1 + nivelVoz*4 : 1); m.x += Math.sin(t/3000 + m.f)*.2;
+    if (m.y < -5){ m.y = 1085; m.x = Math.random()*1920; }
+    cx.globalAlpha = .25 + .35*Math.sin(t/900 + m.f)**2;
+    cx.fillStyle = estado==="pensando" ? "#f3b36b" : "#cbbf9f";
+    cx.beginPath(); cx.arc(m.x, m.y, m.r, 0, 7); cx.fill();
+  }
+  cx.globalAlpha = 1;
+  // ojos y aura
+  nivelVoz = medirVoz();
+  const quieto = estado==="dormido" || estado==="espera";   // en espera = ojos entornados, como dormido
+  const abierto = quieto ? 2.5 + Math.sin(t/1400)*1.2 : estado==="arrancando" ? 4 : 9 + nivelVoz*10;
+  const parpadeo = (!quieto && (t % 5200) < 140) ? .15 : 1;
+  for (const id of ["#ojoI","#ojoD"]) $(id).setAttribute("ry", (abierto*parpadeo).toFixed(2));
+  const aura = estado==="hablando" ? 1 + nivelVoz*.22 : estado==="escuchando" ? 1 + nivelMic*.12 : quieto ? .82 : 1 + Math.sin(t/500)*.03;
+  $("#aura").setAttribute("transform", `scale(${aura.toFixed(3)})`);
+  $("#aura").style.opacity = quieto ? .35 : 1;
+  const boca = $("#boca");
+  boca.setAttribute("opacity", estado==="hablando" ? (0.25 + nivelVoz*1.4).toFixed(2) : 0);
+  boca.setAttribute("ry", (2 + nivelVoz*16).toFixed(1));
+  // ondas al escuchar (nivel del micrófono)
+  const ondas = document.querySelectorAll("#ondas circle");
+  ondas.forEach((c,i) => {
+    if (estado === "escuchando"){
+      const k = ((t/1600 + i/3) % 1);
+      c.setAttribute("r", 160 + k*230); c.style.opacity = ((1-k) * (.18 + nivelMic*.8)).toFixed(3);
+      c.setAttribute("stroke-width", 2 + nivelMic*6);
+    } else c.style.opacity = 0;
+  });
+  requestAnimationFrame(cuadro);
+}
+requestAnimationFrame(cuadro);
+
+// ------------------------------------------------------------ reloj
+function reloj(){
+  const d = new Date();
+  $("#reloj").textContent = d.toLocaleTimeString("es-MX",{hour:"2-digit",minute:"2-digit"});
+}
+setInterval(reloj, 5000); reloj();
+
+// ------------------------------------------------------------ audio (cola de frases del Profeta)
+let ctx = null, analizador = null, datosA = null, cola = [], sonando = false, fuente = null;
+function audioCtx(){
+  if (!ctx){
+    // 2-dic: en la tele la voz salía entrecortada → búfer grande ("playback") en vez del de baja latencia
+    const AC = window.AudioContext || window.webkitAudioContext;
+    try { ctx = new AC({latencyHint: "playback"}); } catch(e) { ctx = new AC(); }
+    analizador = ctx.createAnalyser(); analizador.fftSize = 512; datosA = new Uint8Array(analizador.fftSize);
+    analizador.connect(ctx.destination);
+  }
+  if (ctx.state === "suspended"){
+    ctx.resume().catch(()=>{});
+    setTimeout(() => { if (ctx.state === "suspended") $("#activar").style.display = "flex"; }, 400);
+  }
+  return ctx;
+}
+$("#activar").onclick = () => { audioCtx().resume(); $("#activar").style.display = "none"; };
+// 2-dic: por WebAudio la tele (WebView de Android TV) dejaba la voz temblorosa y robótica. Ahora suena por un <audio>
+// normal (el decodificador de la tele) y WebAudio solo DECODIFICA para sacar la envolvente que mueve la boca y los ojos.
+// Si la tele no deja reproducir el <audio> sin un toque, se cae al camino viejo por WebAudio.
+const voz = new Audio(); voz.preload = "auto";
+voz.addEventListener("playing", () => { if (!voz._ok){ voz._ok = 1; enviar({t:"medidas", v:"audio: suena por <audio> (sin WebAudio)"}); } });
+let actual = null;
+function medirVoz(){
+  if (!sonando) return nivelVoz * .85;
+  if (fuente && analizador){                                   // camino WebAudio (respaldo)
+    analizador.getByteTimeDomainData(datosA);
+    let s = 0; for (const v of datosA){ const x = (v-128)/128; s += x*x; }
+    return Math.max(nivelVoz*.8, Math.min(1, Math.sqrt(s/datosA.length)*4.5));
+  }
+  if (actual && actual.env){                                   // envolvente precalculada (cada 25 ms)
+    const k = Math.floor(voz.currentTime / .025);
+    const v = actual.env[Math.min(k, actual.env.length-1)] || 0;
+    return Math.max(nivelVoz*.8, Math.min(1, v*4.5));
+  }
+  return .25 + .15*Math.sin(performance.now()/90);
+}
+function b64aBytes(b64){
+  const bin = atob(b64), u = new Uint8Array(bin.length);
+  for (let i=0;i<bin.length;i++) u[i] = bin.charCodeAt(i);
+  return u;
+}
+async function envolvente(it){
+  try{
+    const buf = await audioCtx().decodeAudioData(it.bytes.slice().buffer);
+    it.buf = buf;
+    const d = buf.getChannelData(0), paso = Math.round(buf.sampleRate * .025), env = new Float32Array(Math.ceil(d.length/paso));
+    for (let i=0;i<env.length;i++){
+      let s = 0; const a = i*paso, b = Math.min(d.length, a+paso);
+      for (let j=a;j<b;j+=4) s += d[j]*d[j];
+      env[i] = Math.sqrt(s / Math.max(1,(b-a)/4));
+    }
+    it.env = env;
+  }catch(e){ console.warn("envolvente", e); }
+}
+function encolar(m){
+  const bytes = b64aBytes(m.mp3);
+  const it = {texto:m.texto, bytes, url:URL.createObjectURL(new Blob([bytes], {type:"audio/mpeg"})), env:null, buf:null};
+  it.listo = envolvente(it);
+  cola.push(it);
+  if (!sonando) siguiente();
+}
+function siguiente(){
+  if (actual){ URL.revokeObjectURL(actual.url); actual = null; }
+  const it = cola.shift();
+  if (!it){ sonando = false; terminar(); return; }
+  sonando = true; actual = it;
+  subtitulo(it.texto);
+  voz.onended = () => siguiente();
+  voz.onerror = () => { console.warn("audio: no se pudo reproducir"); siguiente(); };
+  voz.src = it.url;
+  voz.play().catch(async e => {                                // la tele pide un toque: respaldo por WebAudio
+    console.warn("audio <audio> bloqueado, uso WebAudio", e);
+    enviar({t:"medidas", v:"audio: <audio> bloqueado → respaldo WebAudio (" + e + ")"});
+    voz.onended = voz.onerror = null;
+    await it.listo;
+    if (!it.buf || actual !== it){ siguiente(); return; }
+    fuente = ctx.createBufferSource(); fuente.buffer = it.buf; fuente.connect(analizador);
+    fuente.onended = () => { fuente = null; siguiente(); };
+    fuente.start();
+  });
+}
+function terminar(){ enviar({t:"fin_audio"}); }
+function callar(){
+  cola.forEach(it => URL.revokeObjectURL(it.url)); cola = [];
+  voz.onended = voz.onerror = null; try{ voz.pause(); }catch(e){}
+  if (fuente){ fuente.onended = null; try{ fuente.stop(); }catch(e){} fuente = null; }
+  if (actual){ URL.revokeObjectURL(actual.url); actual = null; }
+  sonando = false;
+}
+
+let subT = null;
+function subtitulo(tx){
+  const s = $("#subtitulo"); s.style.opacity = 1; s.textContent = tx;
+  clearTimeout(subT); subT = setTimeout(() => { s.style.opacity = 0; }, 9000);
+}
+let oidoT = null;
+function oido(tx){
+  const o = $("#oido"); o.textContent = "Tú: " + tx; o.classList.add("ver");
+  clearTimeout(oidoT); oidoT = setTimeout(() => o.classList.remove("ver"), 7000);
+}
+
+// ------------------------------------------------------------ pizarra
+const fmt = (v, f) => {
+  if (v === null || v === undefined || v === "") return "—";
+  if (typeof v !== "number") return String(v);
+  if (f === "porcentaje") return v.toLocaleString("es-MX",{maximumFractionDigits:1}) + " %";
+  if (f === "dolares") return "$" + v.toLocaleString("es-MX",{maximumFractionDigits:2}) + " USD";
+  if (f === "pesos") return "$" + v.toLocaleString("es-MX",{maximumFractionDigits:0});
+  if (Math.abs(v) >= 1e6) return (v/1e6).toLocaleString("es-MX",{maximumFractionDigits:1}) + " M";
+  if (Math.abs(v) >= 1e4) return (v/1e3).toLocaleString("es-MX",{maximumFractionDigits:1}) + " mil";
+  return v.toLocaleString("es-MX",{maximumFractionDigits:2});
+};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const PALETA = ["#e8b84a","#58e1d0","#f39a3d","#b58cff","#ff7a8a","#7fd36b"];
+let pizarraT = null;
+
+function pizarra(p){
+  $("#pz-titulo").textContent = p.titulo || "";
+  $("#pz-sub").textContent = p.subtitulo || "";
+  $("#pz-nota").textContent = p.nota || "";
+  const c = $("#pz-cuerpo"); c.innerHTML = "";
+  document.querySelectorAll("#pizarra .pz-ops").forEach(e => e.remove());
+  const tipo = (p.tipo || "barras").toLowerCase();
+  try{
+    if (tipo === "barras") barras(c, p);
+    else if (tipo === "lineas" || tipo === "líneas") lineas(c, p);
+    else if (tipo === "dona") dona(c, p);
+    else if (tipo === "numeros" || tipo === "números") numeros(c, p);
+    else if (tipo === "lista") lista(c, p);
+    else if (tipo === "tabla") tabla(c, p);
+    else if (tipo === "galeria" || tipo === "galería" || tipo === "fotos") galeria(c, p);
+    else lista(c, {items:[{texto:JSON.stringify(p).slice(0,300)}]});
+  }catch(e){ c.textContent = "No pude dibujar esta pizarra."; console.error(e); }
+  document.body.classList.add("con-pizarra");
+  document.body.classList.toggle("pz-grande", !!p.grande);
+  clearTimeout(pizarraT); pizarraT = setTimeout(cerrarPizarra, p.segundos ? p.segundos*1000 : 120000);
+}
+function cerrarPizarra(){ document.body.classList.remove("con-pizarra"); }
+
+function svg(w, h){ const s = document.createElementNS("http://www.w3.org/2000/svg","svg"); s.setAttribute("viewBox",`0 0 ${w} ${h}`); return s; }
+function el(s, tag, at, tx){ const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const k in at) e.setAttribute(k, at[k]); if (tx !== undefined) e.textContent = tx; s.appendChild(e); return e; }
+
+function barras(c, p){
+  const et = (p.etiquetas || []).slice(0, 12), ser = (p.series || [{valores:[]}]).slice(0, 3);
+  const W = 1000, H = 600, n = et.length || 1, filaH = Math.min(64, H / n), izq = 300, der = W - 150;
+  const max = Math.max(1, ...ser.flatMap(s => s.valores || []).filter(v => typeof v === "number"));
+  const s = svg(W, Math.max(filaH*n, 200)); c.appendChild(s);
+  et.forEach((e, i) => {
+    const y = i*filaH;
+    el(s, "text", {x: izq-18, y: y + filaH/2 + 9, "text-anchor":"end", fill:"#efe6d2", "font-size": Math.min(28, filaH*.5)}, String(e).slice(0, 26));
+    ser.forEach((se, j) => {
+      const v = (se.valores || [])[i] ?? 0, alto = (filaH*.62)/ser.length, yy = y + filaH*.19 + j*alto;
+      const w = Math.max(2, (der - izq) * v / max);
+      const r = el(s, "rect", {x: izq, y: yy, height: alto*.92, width: 0, rx: 6, fill: PALETA[j % PALETA.length]});
+      r.style.transition = `width 1s cubic-bezier(.2,.8,.2,1) ${i*70}ms`;
+      requestAnimationFrame(() => requestAnimationFrame(() => r.setAttribute("width", w)));
+      el(s, "text", {x: izq + w + 12, y: yy + alto*.7, fill:"#ffdf8a", "font-size": Math.min(26, alto*.8), "font-weight":600}, fmt(v));
+    });
+  });
+  if (ser.length > 1) leyenda(c, ser);
+}
+function leyenda(c, ser){
+  const d = document.createElement("div"); d.style.cssText = "display:flex;gap:28px;font-size:24px;margin-top:10px";
+  d.innerHTML = ser.map((s,j) => `<span><b style="color:${PALETA[j%PALETA.length]}">■</b> ${esc(s.nombre)}</span>`).join("");
+  c.appendChild(d);
+}
+function lineas(c, p){
+  const et = p.etiquetas || [], ser = (p.series || []).slice(0, 4);
+  const W = 1000, H = 560, iz = 90, ab = 60, ar = 20, de = 30;
+  const vals = ser.flatMap(s => s.valores || []).filter(v => typeof v === "number");
+  const max = Math.max(1, ...vals), min = Math.min(0, ...vals);
+  const X = i => iz + (W-iz-de) * (et.length > 1 ? i/(et.length-1) : .5), Y = v => ar + (H-ar-ab) * (1 - (v-min)/(max-min || 1));
+  const s = svg(W, H); c.appendChild(s);
+  for (let k=0;k<=4;k++){ const v = min + (max-min)*k/4; el(s,"line",{x1:iz,x2:W-de,y1:Y(v),y2:Y(v),stroke:"rgba(255,255,255,.08)"}); el(s,"text",{x:iz-12,y:Y(v)+8,"text-anchor":"end",fill:"#9a8f7a","font-size":20},fmt(v)); }
+  const paso = Math.ceil(et.length / 10);
+  et.forEach((e,i) => { if (i % paso === 0) el(s,"text",{x:X(i),y:H-22,"text-anchor":"middle",fill:"#9a8f7a","font-size":20},String(e).slice(0,10)); });
+  ser.forEach((se,j) => {
+    const pts = (se.valores||[]).map((v,i) => `${X(i)},${Y(v ?? 0)}`).join(" ");
+    const l = el(s,"polyline",{points:pts,fill:"none",stroke:PALETA[j%PALETA.length],"stroke-width":5,"stroke-linejoin":"round","stroke-linecap":"round"});
+    const L = 4000; l.style.strokeDasharray = L; l.style.strokeDashoffset = L; l.style.transition = `stroke-dashoffset 1.8s ease ${j*200}ms`;
+    requestAnimationFrame(() => requestAnimationFrame(() => l.style.strokeDashoffset = 0));
+    (se.valores||[]).forEach((v,i) => { if (i === (se.valores.length-1)) el(s,"text",{x:X(i)-6,y:Y(v)-16,"text-anchor":"end",fill:PALETA[j%PALETA.length],"font-size":24,"font-weight":600},fmt(v)); });
+  });
+  if (ser.length > 1) leyenda(c, ser);
+}
+function dona(c, p){
+  const et = (p.etiquetas || []).slice(0, 8), v = ((p.series||[{}])[0].valores || []).slice(0, 8);
+  const tot = v.reduce((a,b) => a + (b||0), 0) || 1, W = 1000, H = 560, cx0 = 300, cy0 = 280, R = 230, r0 = 140;
+  const s = svg(W, H); c.appendChild(s);
+  let a0 = -Math.PI/2;
+  v.forEach((x,i) => {
+    const a1 = a0 + (x||0)/tot*Math.PI*2, g = a1 - a0 > Math.PI ? 1 : 0;
+    const P = (a, rr) => `${cx0 + Math.cos(a)*rr} ${cy0 + Math.sin(a)*rr}`;
+    const d = `M ${P(a0,R)} A ${R} ${R} 0 ${g} 1 ${P(a1,R)} L ${P(a1,r0)} A ${r0} ${r0} 0 ${g} 0 ${P(a0,r0)} Z`;
+    const pth = el(s,"path",{d, fill:PALETA[i%PALETA.length], opacity:0}); pth.style.transition = `opacity .6s ${i*120}ms`;
+    requestAnimationFrame(() => requestAnimationFrame(() => pth.setAttribute("opacity", .92)));
+    el(s,"rect",{x:600,y:70+i*58,width:26,height:26,rx:5,fill:PALETA[i%PALETA.length]});
+    el(s,"text",{x:640,y:92+i*58,fill:"#efe6d2","font-size":26},`${String(et[i]??"").slice(0,22)} · ${Math.round((x||0)/tot*100)} %`);
+    a0 = a1;
+  });
+  el(s,"text",{x:cx0,y:cy0+12,"text-anchor":"middle",fill:"#ffdf8a","font-size":44,"font-weight":700},fmt(tot));
+}
+function numeros(c, p){
+  const d = document.createElement("div"); d.className = "pz-numeros"; c.appendChild(d);
+  const ns = (p.numeros || []).slice(0, 6);
+  if (ns.length > 4) d.style.gridTemplateColumns = "1fr 1fr 1fr";
+  ns.forEach((n,i) => {
+    const b = document.createElement("div"); b.className = "pz-num"; b.style.animationDelay = (i*120)+"ms";
+    b.innerHTML = `<div class="v">0</div><div class="e">${esc(n.etiqueta)}</div>${n.nota ? `<div class="n">${esc(n.nota)}</div>` : ""}`;
+    d.appendChild(b);
+    const v = b.querySelector(".v"), meta = Number(n.valor);
+    if (isNaN(meta)){ v.textContent = n.valor; return; }
+    const t0 = performance.now() + i*120;
+    (function sube(t){ const k = Math.min(1, Math.max(0, (t - t0)/1400)); const e = 1 - Math.pow(1-k, 3);
+      v.textContent = fmt(Number.isInteger(meta) ? Math.round(meta*e) : meta*e, n.formato); if (k < 1) requestAnimationFrame(sube); })(t0);
+  });
+}
+function galeria(c, p){
+  const ims = (p.imagenes || []).slice(0, 6), n = ims.length || 1;
+  const d = document.createElement("div"); d.className = "pz-gal";
+  d.style.gridTemplateColumns = n === 1 ? "1fr" : n <= 4 ? "1fr 1fr" : "1fr 1fr 1fr";
+  ims.forEach((im, i) => {
+    const b = document.createElement("div"); b.className = "pz-foto"; b.style.animationDelay = (i*120)+"ms";
+    b.innerHTML = `<img src="${esc(im.url)}" alt="">${im.texto ? `<div class="pie">${esc(im.texto)}</div>` : ""}${im.video ? `<div class="vid">▶ video</div>` : ""}`;
+    d.appendChild(b);
+  });
+  c.appendChild(d);
+  if ((p.opciones || []).length){
+    const o = document.createElement("div"); o.className = "pz-ops";
+    o.innerHTML = p.opciones.slice(0, 4).map((x,i) => `<span style="animation-delay:${400+i*120}ms">«${esc(x)}»</span>`).join("");
+    c.parentNode.insertBefore(o, $("#pz-nota"));
+    c._ops = o;
+  }
+}
+// ------------------------------------------------------------ cine
+function cine(m){
+  const c = $("#cine"), v = $("#cine-v");
+  cerrarPizarra(); callar();
+  v.src = m.url; v.currentTime = m.desde || 0; v.volume = 1;
+  $("#cine-t").textContent = m.titulo || ""; $("#cine-t").style.opacity = 1;
+  setTimeout(() => { $("#cine-t").style.opacity = 0; }, 6000);
+  c.style.display = "block";
+  v.play().catch(e => enviar({t:"aviso", texto:"cine: no arrancó (" + e.message + ")"}));
+  v.onended = () => { cerrarCine(); enviar({t:"video_fin"}); };
+}
+// 2-dic: «adelanta 30 segundos» / «regrésale un minuto» (<<MOVER_VIDEO>>): mueve y sigue sonando
+function mmss(t){ t = Math.max(0, Math.round(t)); return Math.floor(t/60) + ":" + String(t%60).padStart(2, "0"); }
+function moverCine(m){
+  const v = $("#cine-v");
+  if (!v.src || $("#cine").style.display !== "block"){ enviar({t:"aviso", texto:"cine: no hay video que mover"}); return; }
+  const dur = isFinite(v.duration) ? v.duration : 1e9;
+  const t = Math.max(0, Math.min(m.a != null ? m.a : v.currentTime + (m.delta || 0), dur - 1));
+  const sig = m.a != null ? "⇥" : (m.delta < 0 ? "⏪ −" + Math.abs(m.delta) + " s" : "⏩ +" + m.delta + " s");
+  v.currentTime = t; v.play().catch(()=>{});
+  const o = $("#cine-osd"); o.textContent = `${sig} · ${mmss(t)}${isFinite(v.duration) ? " / " + mmss(v.duration) : ""}`;
+  o.classList.add("ver"); clearTimeout(o._t); o._t = setTimeout(() => o.classList.remove("ver"), 2500);
+  enviar({t:"aviso", texto:`cine: movido a ${Math.round(t)} s`});
+}
+function cerrarCine(){ const v = $("#cine-v"); try{ v.pause(); }catch(e){} v.removeAttribute("src"); v.load(); $("#cine").style.display = "none"; }
+function lista(c, p){
+  const d = document.createElement("div"); d.className = "pz-lista"; c.appendChild(d);
+  (p.items || []).slice(0, 8).forEach((it,i) => {
+    const b = document.createElement("div"); b.className = "pz-item"; b.style.animationDelay = (i*110)+"ms";
+    b.innerHTML = `<div class="ic">${esc(it.icono || "◆")}</div><div><div class="tx">${esc(it.texto)}</div>${it.detalle ? `<div class="de">${esc(it.detalle)}</div>` : ""}</div>`;
+    d.appendChild(b);
+  });
+}
+function tabla(c, p){
+  const t = document.createElement("table"); t.className = "pz-tabla";
+  const cols = p.columnas || [];
+  t.innerHTML = `<tr>${cols.map(x => `<th>${esc(x)}</th>`).join("")}</tr>` +
+    (p.filas || []).slice(0, 9).map((f,i) => `<tr>${f.map(x => `<td class="${typeof x === "number" ? "num" : ""}" style="animation-delay:${i*90}ms">${esc(typeof x === "number" ? fmt(x) : x)}</td>`).join("")}</tr>`).join("");
+  c.appendChild(t);
+}
+
+// ------------------------------------------------------------ encargos
+const HILO_TX = {trabajando:"Trabajando", esperando:"Te espera", cerrado:"Terminó", detenido:"Detenido"};
+let CHICAS = false, ultEnc = [[], []];
+function encargos(lst, hilos){
+  ultEnc = [lst, hilos];
+  const d = $("#encargos"); d.innerHTML = "";
+  (hilos || []).forEach(h => {
+    const b = document.createElement("div"); b.className = "encargo hilo " + h.estado;
+    if (CHICAS){   // minimizada: solo icono, número y título corto
+      b.innerHTML = `${h.estado === "trabajando" ? '<span class="giro"></span>' : '<span class="punto"></span>'}<b>${h.n}</b><span class="tt">${esc(h.titulo)}</span>`;
+      d.appendChild(b); return;
+    }
+    b.innerHTML = `${h.estado === "trabajando" ? '<span class="giro"></span>' : '<span class="punto"></span>'}<span><b>Hilo ${h.n} · ${HILO_TX[h.estado] || h.estado}</b> ${esc(h.titulo)}`
+      + `<small>${h.estado === "trabajando" ? esc(h.ultimo) : ""}</small></span><span style="opacity:.6">${h.min} min · ${h.pasos} pasos</span>`;
+    d.appendChild(b);
+  });
+  (lst || []).forEach(e => {
+    const b = document.createElement("div"); b.className = "encargo";
+    if (CHICAS){ b.innerHTML = `<span class="giro"></span><span class="tt">Investigando · ${e.seg}s</span>`; d.appendChild(b); return; }
+    b.innerHTML = `<span class="giro"></span><span><b>Investigando</b> ${esc(e.encargo.slice(0, 70))}${e.encargo.length > 70 ? "…" : ""}</span><span style="opacity:.6">${e.seg}s</span>`;
+    d.appendChild(b);
+  });
+}
+const CONF_TX = {hilo:"¿Abro este hilo?", mensaje:"¿Se lo mando al hilo?", detener:"¿Detengo el hilo?"};
+function confirmar(c){
+  const k = $("#confirmar");
+  if (!c){ k.classList.remove("ver"); return; }
+  k.innerHTML = `<div class="cq">${CONF_TX[c.tipo] || "¿Lo hago?"}</div><div class="ct">${c.n ? "Hilo " + c.n + " · " : ""}${esc(c.titulo || "")}</div>`
+    + `<div class="cx">${esc((c.texto || "").slice(0, 260))}${(c.texto || "").length > 260 ? "…" : ""}</div><div class="cs">Di «sí» o «no»</div>`;
+  k.classList.add("ver");
+}
+
+// ------------------------------------------------------------ conexión
+let ws = null;
+function enviar(m){ if (ws && ws.readyState === 1) ws.send(JSON.stringify(m)); }
+// ------------------------------------------------------------ elementos escondidos e inventario (2-dic)
+const OCULTABLES = ["encargos","reloj","gasto","estado","nombre","subtitulos","oido","polvo","profeta"];
+function ocultos(v, chicas){
+  OCULTABLES.forEach(x => document.body.classList.toggle("sin-" + x, (v || []).includes(x)));
+  CHICAS = !!chicas; document.body.classList.toggle("tarjetas-chicas", CHICAS); encargos(...ultEnc);
+}
+function seVe(e){
+  if (!e) return false;
+  for (let x = e; x && x !== document.body; x = x.parentElement){
+    const c = getComputedStyle(x);
+    if (c.display === "none" || c.visibility === "hidden" || +c.opacity < .05) return false;
+  }
+  return true;
+}
+function limpio(t, n){ t = (t || "").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n) + "…" : t; }
+// <<MIRAR_TELE>>: lo que de verdad se ve ahora en esta pantalla, en texto, para que el Profeta sepa de qué le hablan
+function inventario(){
+  const L = [], ims = [];
+  const cine = $("#cine"), v = $("#cine-v");
+  let videoSeg = null;
+  if (cine.style.display === "block" && v.src){
+    videoSeg = Math.round(v.currentTime || 0);
+    L.push(`video a pantalla completa «${$("#cine-t").textContent}», segundo ${videoSeg} de ${Math.round(v.duration || 0)}, ${v.paused ? "en pausa" : "sonando"}`);
+  }
+  if (document.body.classList.contains("con-pizarra")){
+    const pz = $("#pizarra");
+    L.push(`pizarra a la derecha: «${limpio($("#pz-titulo").textContent, 120)}»` + ($("#pz-sub").textContent ? ` — ${limpio($("#pz-sub").textContent, 120)}` : ""));
+    const svgTx = [...pz.querySelectorAll("svg text")].map(t => t.textContent.trim()).filter(Boolean);
+    if (svgTx.length) L.push("textos de la gráfica: " + limpio(svgTx.join(" · "), 600));
+    pz.querySelectorAll(".pz-num").forEach(b => L.push("número: " + limpio(b.innerText, 120)));
+    pz.querySelectorAll(".pz-item").forEach(b => L.push("renglón: " + limpio(b.innerText, 160)));
+    pz.querySelectorAll("table.pz-tabla tr").forEach(r => L.push("fila: " + limpio([...r.cells].map(c => c.textContent).join(" | "), 200)));
+    pz.querySelectorAll(".pz-foto").forEach((f, i) => { const im = f.querySelector("img"); if (im) ims.push(im.getAttribute("src"));
+      L.push(`foto ${i+1} de la galería` + (f.querySelector(".pie") ? `: «${limpio(f.querySelector(".pie").textContent, 80)}»` : "") + (f.querySelector(".vid") ? " (es un video)" : "")); });
+    pz.querySelectorAll(".pz-ops span").forEach(o => L.push("opción en pantalla: " + o.textContent));
+    if ($("#pz-nota").textContent) L.push("nota: " + limpio($("#pz-nota").textContent, 160));
+  } else L.push("sin pizarra abierta");
+  if (seVe($("#confirmar")) && $("#confirmar").classList.contains("ver")) L.push("tarjeta de confirmación: " + limpio($("#confirmar").innerText, 200));
+  if (seVe($("#encargos"))) $("#encargos").querySelectorAll(".encargo").forEach(b => L.push((CHICAS ? "tarjeta minimizada: " : "tarjeta: ") + limpio(b.innerText, 160)));
+  if (seVe($("#subtitulo")) && +getComputedStyle($("#subtitulo")).opacity > .1 && $("#subtitulo").textContent) L.push("subtítulo: " + limpio($("#subtitulo").textContent, 160));
+  if (seVe($("#alerta")) && $("#alerta").style.display === "block") L.push("ALERTA: " + limpio($("#alerta").textContent, 160));
+  L.push(`tu figura: ${seVe($("#profeta")) ? "a la vista" : "escondida"} · reloj: ${seVe($("#esquina")) ? $("#reloj").textContent : "escondido"} · estado: ${$("#estado-tx").textContent}`);
+  const escond = OCULTABLES.filter(x => document.body.classList.contains("sin-" + x));
+  if (escond.length) L.push("escondidos: " + escond.join(", "));
+  return {lineas: L, imagenes: ims, video_seg: videoSeg};
+}
+function conectar(){
+  ws = new WebSocket(`ws://${location.host}/ws`);
+  ws.onopen = () => { enviar({t:"hola", rol:"pantalla", muda:MUDA}); $("#alerta").style.display = "none"; if (!MUDA) audioCtx();
+    window._avisarMedidas = () => enviar({t:"medidas", v:window._medidas}); window._avisarMedidas();
+    enviar({t:"visible", v:!document.hidden}); };
+  ws.onclose = () => { ponerEstado("arrancando"); setTimeout(conectar, 2000); };
+  ws.onmessage = ev => {
+    const m = JSON.parse(ev.data);
+    if (m.t === "estado"){
+      ponerEstado(m.estado, m.despierto);
+      encargos(m.encargos, m.hilos);
+      confirmar(m.confirmar);
+      if (m.gasto) $("#gasto").textContent = `Voz hoy: $${m.gasto.hoy.mxn.toFixed(2)} MXN`;
+    }
+    else if (m.t === "audio" && !MUDA) encolar(m);
+    else if (m.t === "dice" && MUDA) subtitulo(m.texto);
+    else if (m.t === "oido" && !m.ignorado) oido(m.texto);
+    else if (m.t === "nivel") nivelMic = nivelMic*.5 + m.v*.5;
+    else if (m.t === "pizarra") pizarra(m.p);
+    else if (m.t === "pizarra_cerrar") cerrarPizarra();
+    else if (m.t === "ocultos") ocultos(m.v, m.chicas);
+    else if (m.t === "inventario?") enviar({t:"inventario", id:m.id, v:inventario()});
+    else if (m.t === "callar") callar();
+    else if (m.t === "video") cine(m);
+    else if (m.t === "video_cerrar") cerrarCine();
+    else if (m.t === "video_mover") moverCine(m);
+    else if (m.t === "video_pausa"){ const v = $("#cine-v"); if (v.src) v.pause(); }
+    else if (m.t === "video_seguir"){ const v = $("#cine-v"); if (v.src) v.play().catch(()=>{}); }
+    else if (m.t === "alerta"){ const a = $("#alerta"); a.textContent = m.texto; a.style.display = "block"; }
+  };
+}
+conectar();
+// 2-dic: si Edson cambia de app en la tele, el servidor lo sabe y al oír «Profeta» vuelve a traer esta pantalla
+document.addEventListener("visibilitychange", () => enviar({t:"visible", v:!document.hidden}));
+addEventListener("pagehide", () => enviar({t:"visible", v:false}));
+</script>
+</body>
+</html>

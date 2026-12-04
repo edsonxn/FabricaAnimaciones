@@ -29,7 +29,7 @@ _PEG_MAC = os.path.join(_D, "..", "wow_ajustes_macros", "pegatinas")   # ícono 
 OG = r"medios\_overgear" + "\\"
 OGF = OG + "forever\\"
 CREATIVO = OG + "CRONICAS10_forever.mp4"
-CODIGO = ("Usa el código CRONICAS10", -0.4)   # el código del creativo sale ~3 s después de entrar: así coincide con la voz
+CODIGO = ("Usa el código CRONICAS10", -1.75)   # 3-dic (revisar-master #10): con -0.4 el código se leía 1,3 s tarde   # el código del creativo sale ~3 s después de entrar: así coincide con la voz
 FIN_OG = ("La cima del Hyjal es una", -.4)    # primera frase de la escena siguiente (relevo_3) − 0,4
 TEMA_PEG = "wow"
 V, RJ = "verde", "#ff3b3b"
@@ -132,6 +132,34 @@ def tarjc(en, slug, titulo, sub=None, dur=4.4, x=.76, y=.50, tam=480):
     return E.tarjeta_e(en, Fc(slug), titulo, sub, dur=dur, x=x, y=y, tam=tam)
 
 
+def _placa(d, desde):
+    """3-dic (revisar-master #11): placa oscura difuminada DETRÁS del título de una tarjeta (filas desde `desde` hasta el final
+    del dibujo), para que los nombres de jugadores del clip no se lean encima. Sigue el fundido de la propia tarjeta."""
+    import cv2 as _cv2
+    import numpy as _np
+    fn0 = d["fn"]
+
+    def fn(dt, dur, marcas):
+        im = _np.asarray(fn0(dt, dur, marcas)).copy()
+        h, w = im.shape[:2]
+        al = im[..., 3]
+        filas = _np.where(al[desde:].max(1) > 0)[0]
+        if not len(filas):
+            return im
+        y0, y1 = desde + filas[0] - 10, desde + filas[-1] + 14
+        m = _np.zeros((h, w), _np.float32)
+        _cv2.rectangle(m, (18, max(0, y0)), (w - 18, min(h - 1, y1)), 1.0, -1)
+        m = _cv2.GaussianBlur(m, (0, 0), 9) * .66 * (al.max() / 255.0)
+        a1 = al.astype(_np.float32) / 255.0
+        a_out = a1 + m * (1 - a1)
+        rgb = im[..., :3].astype(_np.float32) * (a1 / _np.maximum(a_out, 1e-4))[..., None]
+        im[..., :3] = _np.clip(rgb, 0, 255).astype(_np.uint8)
+        im[..., 3] = _np.clip(a_out * 255, 0, 255).astype(_np.uint8)
+        return im
+    d["fn"] = fn
+    return d
+
+
 def rotA(en, titulo, sub="", dur=3.0, x=.5, y=.84):
     """Rótulo SOBRE una toma Atlas (estilo_atlas3d.md: dentro de la toma, acabado mg_atlas: placa casi negra con filo dorado,
     Cinzel + FRIZQT; nunca oro ni madera encima del mapa). Revisión antes del render, 3-dic."""
@@ -228,7 +256,23 @@ def _fundido(i):
         entra = 0                                           # pegadas sin solape (K2b→K3): corte seco, sin hueco al fondo
     if i + 1 < len(_ORD) and _ORD[i + 1][1][0] < t1 + .05:
         sale = 0
+    elif _fin(i) != t1:
+        sale = 0                                            # sale en seco ya con el clip nuevo en su sitio (ver _fin)
     return entra, sale
+
+
+_B0 = [b["t0"] for b in _json.load(open(os.path.join(_D, "beats.json"), encoding="utf-8"))]
+
+
+def _fin(i):
+    """3-dic (revisar-master #4/#9): si la toma acaba a < .45 s de un cambio de beat, su fundido dejaba ver el clip viejo y
+    enseguida el empuje (dos cambios de imagen en medio segundo). Entonces la toma dura hasta que el empuje termina
+    (t0 del beat + .36) y sale en seco: debajo ya está el clip nuevo entero."""
+    n, (t0, t1) = _ORD[i]
+    if i + 1 < len(_ORD) and _ORD[i + 1][1][0] < t1 + .05:
+        return t1
+    cerca = [b for b in _B0 if abs(b - t1) < .45]
+    return round(min(cerca, key=lambda b: abs(b - t1)) + .36, 3) if cerca else t1
 
 
 # U13 (3-dic): VENTANAS de clip real dentro de las tomas. Cada toma se parte donde la voz cuenta un suceso o nombra a alguien:
@@ -247,6 +291,7 @@ def _piezas(i):
     """la toma i partida por las ventanas: [(p0, p1, entra, sale)] con desde = p0 − t0."""
     n, (t0, t1) = _ORD[i]
     e0, s0 = _fundido(i)
+    t1 = _fin(i)
     cortes = [(a, b) for a, b, _ in VENTANAS if a < t1 and b > t0]
     out, p0 = [], t0
     for a, b in cortes:
@@ -310,7 +355,7 @@ FX = [
     rot(("aparece un nombre que no", -.2), "Un nombre fuera de la lista de jefes", sello="?", dur=4.0),
     mapa("mundo_ruta", [(23.66, 18.07, "Cavernas del Túmulo y Cima Hyjal", "Monte Hyjal", "cavernas_tumulo_1"),
                         (26.18, 72.55, "Guarida de Onyxia", "Marjal Revolcafango", "onyxia")],
-         ("Así que hoy te llevo", -.2), ("Vamos de la más pequeña", -.2), ["en el mapa: dónde está", "cómo llegas"],
+         ("Así que hoy te llevo", -.2), ("Vamos de la más pequeña", .3), ["en el mapa: dónde está", "cómo llegas"],   # 4-dic: +.3 tapa el paso a scene-006
          "LAS TRES BANDAS EN EL MAPA", "dónde está cada entrada"),
     rot(("Vamos de la más pequeña", -.1), "De 10 a 40 jugadores", sello="3", dur=3.4),
     pv(("una cadena de misiones que", -.2), "o_amuleto_pirodraco_apagado", "Medio grupo afuera", dur=3.6, x=.80, y=.42),
@@ -326,7 +371,7 @@ FX = [
     rot(("la banda está inspirada en", -.2), "Warcraft III: Hermanos de sangre", sello="III", dur=4.6),
     pant("cavernas_tumulo_2", ("Por eso el corazón de", -.2), ("Y los guardianes de esa", -.1), zoom=(1.0, 1.09), pan=(0, 0, .02, -.02),
          nombre="cavernas_tumulo_2 Prisión de Vord'anaar"),
-    tarjc(("Se llaman los Vigías", -.2), "nelanna", "Los Vigías", "carceleros de los elfos de la noche", dur=5.2),
+    tarjc(("siguen ahí", -.2), "nelanna", "Los Vigías", "carceleros de los elfos de la noche", dur=6.2),   # 4-dic: legible ya en «Vigías»
     pv(("son carceleros de los elfos", -.1), "thera", "Thera, de los Vigías", dur=3.8, x=.17, y=.62, tam=340),
     pv(("De ellos depende la llave", -.2), "o_broche_celadores", "La llave", dur=4.0, x=.17, y=.62),
     # =========================================================== VOCES (157,5-215): papeleta al centro 178-214 (fx_voces)
@@ -362,9 +407,12 @@ FX = [
     rot(("Blizzard solo dice que lo", -.2), "Lo descubre cada grupo", sello="?", dur=4.0),
     rot(("Tómalo como rumor", -.2), "Rumor: guárdalo", sello="?", dur=3.6),
     # =========================================================== OVERGEAR (420-510 s)
-    pv(("cómo jugar tu clase dentro", -.2), os.path.join(_PEG_MAC, "ico_paladin.png"), "Tu clase, en banda", dur=3.8, x=.80, y=.44, tam=320),
+    # 3-dic (revisar-master #3/#5): sin tramos de solo fondo de marca > ~1,5 s (eran 26 s en 12 huecos)
+    # 4-dic (revisar-master #2): «antes de subir a la cima del Hyjal» ya no queda en fondo de marca vacío
+    pv(("Y antes de subir a la cima", -.1), "cima_hyjal_1", "Cima Hyjal", dur=4.7, x=.24, y=.46, tam=480),
+    pv(("cómo jugar tu clase dentro", -.2), os.path.join(_PEG_MAC, "ico_paladin.png"), "Tu clase, en banda", dur=7.0, x=.80, y=.44, tam=320),
     rot(("algo que ningún mapa te", -.2), "Cómo jugar tu clase en una banda", sello="!", dur=4.4),
-    pant("og_coaching_25nov", ("Son sesiones individuales por horas", -.2), "Un coach mira tus talentos", zoom=(1.0, 1.07),
+    pant("og_coaching_25nov", ("con su coaching para World", -.1), ("Porque las guías no siempre", -.2), zoom=(1.0, 1.07),
          pan=(0, 0, -.02, .04)),
     pant("og_coaching_precio", ("ahorras un cinco por ciento", -.3), "Y lo que aprendes se queda", zoom=(1.0, 1.06)),
     dict(tipo="video", ruta=OGF + "white-og-small-logo.mp4", croma=True, bucle=True,
@@ -379,15 +427,17 @@ FX = [
     dict(tipo="video", ruta=OGF + "packshot-text_greenscreen_wow-forever.mp4", croma=True, en="El enlace está en la descripción, y hay",
          a=CODIGO, entra=.2, nombre="og packshot", ver=2.5),
     dict(tipo="video", ruta=CREATIVO, croma=True, de=CODIGO, a=FIN_OG, entra=.15, nombre="og CODIGO", ver=3.0),
-    pv(("resistencia al fuego para la", -.3), "guarida_onyxia_carga", "Guarida de Onyxia", dur=4.4, x=.76, y=.42, tam=480),
-    pv(("consumibles, y qué equipo previo", -.2), "o_pocion_fuego_superior", "Consumibles", dur=3.6, x=.17, y=.62),
+    pv(("Y para las bandas del nueve", -.1), "guarida_onyxia_carga", "Guarida de Onyxia", dur=6.4, x=.76, y=.42, tam=480),
+    pv(("consumibles, y qué equipo previo", -.2), "o_pocion_fuego_superior", "Consumibles", dur=5.4, x=.17, y=.62),
     rot(("En un video de bandas", -.2), "Tu primera noche en una banda", sello="×2", dur=4.4),
+    pant("og_coaching_wins", ("tu primera noche en una", .4), ("ahorras un cinco por ciento", -.3), zoom=(1.0, 1.08), pan=(-.6, 0, -.25, .1),
+         ruta=OG + "coaching_pagina_25nov_completa.jpg", nombre="og coaching (página completa)"),
     # =========================================================== H_DONDE (525-580): K2b 533,5-542,4 · K3 542,4-569,7
     pv(("Segunda banda: la Cima", -.2), "cima_hyjal_1", "Cima Hyjal", dur=5.4, x=.75, y=.48, tam=620),
     rot(("Veinte jugadores, y trece jefes", -.1), "20 jugadores · 13 jefes", sello="2", dur=3.4),
     rotA(("en la cumbre del Monte", -.1), "Cumbre del Monte Hyjal", dur=1.7),
     rotA(("junto a Nordrassil", -.1), "Nordrassil", "el Árbol del Mundo", dur=3.0),
-    tarjc(540.1, "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=3.3, x=.80, y=.40,
+    tarjc(582.60, "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=3.3, x=.80, y=.40,
           tam=380),
     # 3-dic (promesa #17): la voz nombra a los dos maestros de vuelo sobre K3; sus nombres en rótulo Atlas (sin re-render de K3)
     rotA(("Bluebell, al sur de la", -.1), "Bluebell y Fayran Elthas", "maestros de vuelo del Monte Hyjal", dur=4.2),
@@ -415,7 +465,7 @@ FX = [
     tar(("Y Kathris la Atormentada tiene", -.2), "Kathris la Atormentada", "ability_mount_ridinghorse",
         ["Tiene hechizos de montura", "¿Monta algo, o algo la lleva?", dict(t="Sin confirmar", c=RJ)], dur=6.0),
     # =========================================================== BURLA1 (677,5-700)
-    com(("alguien resumió este canal en", -.3), "Ugwbsv9gTlH63G9fUJ54AaABAg", dur=7.6),
+    com(("alguien resumió este canal como", -.3), "Ugwbsv9gTlH63G9fUJ54AaABAg", dur=7.6),
     rot(("Me parece un intercambio justo", -.2), "13 jefes por 2 palabras", sello="!", dur=4.0),
     # =========================================================== H_REY (700-760)
     rot(("De todos, el que más", -.2), "El Rey Salvaje", sello="!", dur=4.2),
@@ -431,7 +481,7 @@ FX = [
         dur=11.0),
     rot(("el nueve de diciembre no", -.2), "El 9 de diciembre NO sale", sello="✕", dur=4.0),
     # =========================================================== O_GUARIDA (797,5-855): K4 Marjal 805,8-823,1
-    tarjc(("Y la tercera es la", -.2), "onyxia", "Guarida de Onyxia", "40 jugadores", dur=6.6, y=.42),
+    _placa(tarjc(("Y la tercera es la", -.2), "onyxia", "Guarida de Onyxia", "40 jugadores", dur=6.6, y=.34), 500),   # 4-dic: .42 se pegaba a una placa de hermandad
     rotA(("en el Marjal Revolcafango", -.4), "Marjal Revolcafango", "Kalimdor", dur=3.0),
     pt(("al sur de Theramore", -.2), "escudo_alianza", "Theramore, de la Alianza", dur=3.2),
     pt(("es la hermana menor de", -.2), "nefarian", "Nefarian, su hermano", dur=3.6),
@@ -457,11 +507,11 @@ FX = [
     pt(("El mariscal Windsor", -.2), "windsor", "Mariscal Windsor", dur=3.8),
     pv(("el Señor Gólem Argelmach", -.2), "argelmach", "Señor Gólem Argelmach", dur=2.05, x=.84, y=.40, tam=360),
     pv(("el general Forjainquina", -.2), "forjainquina", "General Forjainquina", dur=2.2, x=.84, y=.40, tam=360),
-    tarjc(997.5, "windsor", "Mariscal Windsor", "La fuga de la prisión", dur=4.1),
+    tarjc(1042.50, "windsor", "Mariscal Windsor", "La fuga de la prisión", dur=4.1),
     mapa("ventormenta", [(70.4, 85.6, "Escudero Rowe", "las puertas de la ciudad", "rowe"),
                          (77.6, 18.6, "Castillo de Ventormenta", "La gran farsa", "bolvar")],
          ("En Tienes una cita en", -.2), ("Y en La gran farsa", -.1),
-         ["el Escudero Rowe te espera", ("las puertas de la ciudad", .2)], "VENTORMENTA", "de la puerta al castillo"),
+         [("En Tienes una cita en", .8), ("las puertas de la ciudad", .2)], "VENTORMENTA", "de la puerta al castillo"),   # 4-dic: Rowe legible en «Rowe»
     pv(("se revela como Onyxia delante", -.2), "onyxia", "Lady Prestor era Onyxia", dur=4.6, x=.75, y=.48, tam=600),
     rot(("Spoiler de veinte años", -.1), "A Windsor no le va muy bien", sello="✕", dur=3.6),
     rot(("Un detalle que ahorra dolores", -.2), "Basta con tocar a los enemigos", sello="!", dur=4.6),
@@ -489,8 +539,8 @@ FX = [
     pt(("caer Omokk, Voone y", -.2), "omokk", "Omokk", dur=2.95, x=.57, y=.22),
     pt(("Voone y Vermiothalak", -.2), "voone", "Voone", dur=2.55, x=.72, y=.22),
     pt(("y Vermiothalak", -.1), "vermiothalak", "Vermiothalak", dur=1.7, x=.87, y=.22),
-    pt(("La sabiduría de Eitrigg", -.2), "eitrigg", "Eitrigg", dur=3.4),
-    pt(("a ver a Thrall, en", -.2), "thrall", "Thrall", dur=3.4, y=.46),
+    pt(("La sabiduría de Eitrigg", -.2), "eitrigg", "Eitrigg", dur=2.7),   # 3-dic: Thrall entraba 1,1 s antes de que saliera
+    pt(("a ver a Thrall, en", 0), "thrall", "Thrall", dur=3.4, y=.46),
     # #18: el clip de Rend (O9Gkb73SCuE) se descartó (oscuro, en alemán) → su cara grande mientras la flecha cae en su cráneo
     pv(("Jefe de Guerra Rend Puño", -.2), "rend", "Rend Puño Negro", dur=3.6, x=.84, y=.36, tam=380),
     pt(("buscar a Rexxar, que camina", -.2), "rexxar", "Rexxar", dur=4.0),
@@ -616,7 +666,7 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="Y LO LOGRAMOS", en="Y lo logramos", dur=2.4, tam=130, color="amarillo", y=.16),
     dict(texto="VICTORIA", en="la cuenta como victoria", dur=2.4, tam=160, color="amarillo", y=.16),
     dict(texto="NI DELANTE NI DETRÁS", en="ni delante ni detrás", dur=2.4, tam=110, color="rojo", y=.78),
-    dict(texto="BANDA ENTERA MUERTA", en="la banda entera muerta", dur=2.4, tam=110, color="amarillo", y=.16),
+    dict(texto="BANDA ENTERA MUERTA", en="la banda entera muerta", dur=1.9, tam=110, color="amarillo", y=.16),   # 4-dic: no pisa las fases
     dict(texto="EL QUE ESTÉ EN EL CAMINO, MUERE", en="El que esté en el camino", dur=2.6, tam=80, color="amarillo", y=.78),
     dict(texto="MUCHAS CRÍAS, ENCÁRGUENSE", en="muchas crías, encárguense", dur=3.0, tam=100, color="rojo", y=.16),
     dict(texto="+25 %", en="curan un veinticinco por ciento", dur=2.6, tam=160, color="amarillo", y=.16),
@@ -642,8 +692,9 @@ PISTAS = [
     dict(sfx="voz_francesa", en=("ahora esa voz lee", -.02), vol=1.0, voz=True),
     dict(sfx="ony_huevos", en="hay huevos que se abren", vol=.45),
     dict(sfx="ony_aliento", en=("Lo anuncia, y cruza la", 1.31), vol=.5),
-    dict(sfx="ony_rugido", en="El rugido asusta a toda", vol=.55),
-    dict(sfx="ony_lava", en=("el suelo de la cueva escupe", .76), vol=.45),
+    # 3-dic (revisar-master #1/#8): rugido y lava en su pausa (o_fasesb "pausas"), a nivel de voz y con la música agachada
+    dict(sfx="ony_rugido", en=("y se suma el rugido|fin", .15), vol=1.0, voz=True),
+    dict(sfx="ony_lava", en=("escupe lava por las grietas|fin", .1), a=("Por eso, para", -.05), sale=.35, vol=.85, voz=True),   # 4-dic: sin cola bajo «Por eso»
 ]
 
 APOYOS = [
@@ -656,4 +707,7 @@ APOYOS = [
         ["Muertes de Sonya Santoscuro", dict(t="La única jefa con contador", c=V)], dur=6.0),
     # el hechizo DATAMINEADO de verdad (Wowhead Forever 1309321, «Colmillo izquierdo de Umbrinoth»): la prueba del rumor
     dict(en=("con dos colmillos que hacen", -.1), wowhead="forever/spell/1309321", dur=4.6, x=.30, y=.44, size=.28),
+    # 4-dic (revisar-master #2): «resistencia al fuego» y «equipo previo» de Overgear se VEN (Wowhead Forever es-MX, comprobados)
+    dict(en=("resistencia al fuego para la", -.2), wowhead="forever/16980", dur=3.2, x=.30, y=.44, size=.28),   # Manto Bengala del Núcleo +24 RF
+    dict(en=("qué equipo previo a la", -.2), wowhead="forever/12640", dur=4.0, x=.70, y=.44, size=.28),   # Yelmo corazón de león
 ] + _TAR + _TIPS

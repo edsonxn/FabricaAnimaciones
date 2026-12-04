@@ -1,0 +1,325 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 6,
+ "fondo": "#0b0806",
+ "sol": [
+  30,
+  60,
+  90
+ ],
+ "luz": 0.8,
+ "noche": 0.3,
+ "capas": [
+  {
+   "tipo": "corte",
+   "montana": [
+    [
+     -90,
+     -10
+    ],
+    [
+     90,
+     -10
+    ],
+    [
+     90,
+     2
+    ],
+    [
+     70,
+     8
+    ],
+    [
+     52,
+     16
+    ],
+    [
+     36,
+     22
+    ],
+    [
+     22,
+     26
+    ],
+    [
+     8,
+     27
+    ],
+    [
+     -6,
+     24
+    ],
+    [
+     -20,
+     20
+    ],
+    [
+     -38,
+     14
+    ],
+    [
+     -56,
+     8
+    ],
+    [
+     -74,
+     4
+    ],
+    [
+     -90,
+     2
+    ]
+   ],
+   "camaras": [
+    [
+     [
+      -74,
+      6.5
+     ],
+     [
+      -66,
+      6.5
+     ],
+     [
+      -50,
+      3.5
+     ],
+     [
+      -36,
+      -0.5
+     ],
+     [
+      -30,
+      -2.5
+     ],
+     [
+      -30,
+      1.5
+     ],
+     [
+      -38,
+      3.5
+     ],
+     [
+      -52,
+      7.5
+     ],
+     [
+      -66,
+      10.5
+     ],
+     [
+      -74,
+      10.5
+     ]
+    ],
+    [
+     [
+      -30,
+      -6
+     ],
+     [
+      26,
+      -6
+     ],
+     [
+      34,
+      -2
+     ],
+     [
+      38,
+      4
+     ],
+     [
+      34,
+      11
+     ],
+     [
+      22,
+      16
+     ],
+     [
+      0,
+      18
+     ],
+     [
+      -20,
+      15
+     ],
+     [
+      -30,
+      9
+     ],
+     [
+      -32,
+      2
+     ]
+    ],
+    [
+     [
+      30,
+      -5
+     ],
+     [
+      44,
+      -5
+     ],
+     [
+      46,
+      0
+     ],
+     [
+      40,
+      4
+     ],
+     [
+      34,
+      3
+     ]
+    ]
+   ],
+   "profundo": 16,
+   "cara": "#5a4a3a",
+   "interior": "#3a2a20",
+   "faroles": [
+    [
+     -12,
+     14
+    ],
+    [
+     12,
+     14
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "color": "#ff6a20",
+   "xyz": [
+    0,
+    2,
+    -6
+   ],
+   "dist": 70,
+   "intensidad": [
+    [
+     0,
+     40
+    ],
+    [
+     3,
+     160
+    ],
+    [
+     6,
+     220
+    ]
+   ],
+   "halo": "rgba(255,140,60,1)",
+   "haloTam": 24,
+   "haloMax": 120
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
+   "xyz": [
+    38,
+    0,
+    -8
+   ],
+   "suelo": -5,
+   "alto": 3.2,
+   "anim": "Fly",
+   "giro": 90,
+   "t0": 2.0,
+   "entra": "escala",
+   "vuela": [
+    0.5,
+    2.0
+   ],
+   "fase": 0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
+   "xyz": [
+    40,
+    2,
+    -6
+   ],
+   "suelo": -5,
+   "alto": 3.2,
+   "anim": "Fly",
+   "giro": 110,
+   "t0": 2.3,
+   "entra": "escala",
+   "vuela": [
+    0.5,
+    2.0
+   ],
+   "fase": 1
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
+   "xyz": [
+    36,
+    -2,
+    -10
+   ],
+   "suelo": -5,
+   "alto": 3.2,
+   "anim": "Fly",
+   "giro": 70,
+   "t0": 2.6,
+   "entra": "escala",
+   "vuela": [
+    0.5,
+    2.0
+   ],
+   "fase": 2
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creature/dragonwhelp/dragonwhelpskinblack.glb",
+   "xyz": [
+    -28,
+    -1,
+    -8
+   ],
+   "suelo": -5,
+   "alto": 3.2,
+   "anim": "Fly",
+   "giro": -90,
+   "t0": 2.9,
+   "entra": "escala",
+   "vuela": [
+    0.5,
+    2.0
+   ],
+   "fase": 3
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 10,
+   "dist": 150,
+   "incl": 6,
+   "giro": 0
+  },
+  {
+   "t": 6,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 4,
+   "dist": 70,
+   "incl": 3,
+   "giro": 4
+  }
+ ]
+}

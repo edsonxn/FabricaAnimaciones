@@ -163,7 +163,7 @@ def correr(video, etapa, extra):
     print(f"\n=== [{video}] {etapa} ===", flush=True)
     # sin GPU no hay cola (19-oct-2026): la voz de ElevenLabs es una API, y `seleccionar` con FAB_WHISPER_CPU=1 evalúa en CPU
     sin_gpu = bool((etapa == "voz" and _re.search(r'motor\s*=\s*"elevenlabs"', _g))
-                   or (etapa == "seleccionar" and os.environ.get("FAB_WHISPER_CPU")))
+                   or (etapa in ("seleccionar", "verificar") and os.environ.get("FAB_WHISPER_CPU")))
     if etapa in ETAPAS_GPU_VOZ and not sin_gpu:
         with _CandadoVoz(f"{video} {etapa}"):
             r = subprocess.run(cmd, cwd=carpeta, env=env)

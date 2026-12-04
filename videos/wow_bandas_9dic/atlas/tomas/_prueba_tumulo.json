@@ -1,0 +1,104 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 6,
+ "sol": [
+  -40,
+  80,
+  30
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_bandas_9dic/mapas/norte_kalimdor.jpg",
+   "altura": "/videos/wow_bandas_9dic/mapas/norte_kalimdor_alt.png",
+   "segs": 420,
+   "relieve": [
+    [
+     0,
+     0
+    ],
+    [
+     2.0,
+     7
+    ]
+   ]
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.528,
+    0.2203
+   ],
+   "a": [
+    0.3088,
+    0.6163
+   ],
+   "t0": 2.2,
+   "dur": 1.2,
+   "color": "#3f74d8",
+   "ancho": 1.2,
+   "arco": 3
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.6075,
+    0.7831
+   ],
+   "a": [
+    0.3088,
+    0.6163
+   ],
+   "t0": 2.8,
+   "dur": 1.2,
+   "color": "#d89a3f",
+   "ancho": 1.2,
+   "arco": 3
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.24880000000000002,
+    0.7363
+   ],
+   "a": [
+    0.3088,
+    0.6163
+   ],
+   "t0": 3.4,
+   "dur": 1.0,
+   "color": "#3fd86a",
+   "ancho": 1.2,
+   "arco": 2
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 95,
+   "incl": 89,
+   "giro": 0,
+   "fov": 35
+  },
+  {
+   "t": 2.2,
+   "u": 0.3488,
+   "v": 0.5962999999999999,
+   "dist": 60,
+   "incl": 55,
+   "giro": -10
+  },
+  {
+   "t": 6,
+   "u": 0.32880000000000004,
+   "v": 0.6163,
+   "dist": 48,
+   "incl": 45,
+   "giro": -25
+  }
+ ]
+}

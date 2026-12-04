@@ -47,7 +47,10 @@ FONETICA_APPLIO = {
 FONETICA = {}   # ElevenLabs: escritura normal (FONETICA_APPLIO queda solo de respaldo)
 CER_MAX_POR_FRASE = {   # falsas alarmas de Whisper (nombres, cifras), revisadas a mano el 2-dic
     'h_jefes_4': 0.032, 'h_rey_4': 0.039, 'gracias1_0': 0.03, 'gracias2_0': 0.033,
-    't_donde_1': 0.03, 't_donde_2': 0.043, 't_donde_3': 0.035, 't_lore_2': 0.052, 't_jefes_0': 0.07, 't_jefes_1': 0.066, 't_puerta_4': 0.05, 't_puertab_4': 0.034, 't_puertab_5': 0.038, 'h_donde_0': 0.036, 'h_donde_1': 0.038, 'h_donde_2': 0.043, 'h_lore_0': 0.028, 'h_lore_1': 0.051, 'h_jefes_0': 0.045, 'h_jefes_1': 0.046, 'h_jefes_2': 0.048, 'h_jefes_5': 0.059, 'o_alianza2_2': 0.034, 'o_alianza2_7': 0.038, 'o_alianza2b_0': 0.039, 'o_horda_1': 0.065, 'o_horda_2': 0.092, 'o_horda_4': 0.051, 'o_horda_6': 0.026, 'o_hordab_2': 0.029, 'o_hordab_3': 0.034, 'o_hordab_5': 0.033, 'burla2_0': 0.027, 'burla2_1': 0.031, 'burla2_3': 0.024, 'relevo_9_0': 0.023, 'o_fases_1': 0.034, 'prep_1': 0.062, 'cierre_0': 0.041,
+    't_donde_1': 0.03, 't_donde_2': 0.043, 't_donde_3': 0.035, 't_lore_2': 0.052, 't_jefes_0': 0.07, 't_jefes_1': 0.066, 't_puerta_4': 0.05, 't_puertab_4': 0.034, 't_puertab_5': 0.038, 'h_donde_0': 0.036, 'h_donde_1': 0.038, 'h_donde_2': 0.043, 'h_lore_0': 0.028, 'h_lore_1': 0.051, 'h_jefes_0': 0.045, 'h_jefes_1': 0.046, 'h_jefes_2': 0.076, 'h_jefes_5': 0.059, 'o_alianza2_2': 0.034, 'o_alianza2_7': 0.038, 'o_alianza2b_0': 0.039, 'o_horda_1': 0.065, 'o_horda_2': 0.092, 'o_horda_4': 0.051, 'o_horda_6': 0.026, 'o_hordab_2': 0.029, 'o_hordab_3': 0.034, 'o_hordab_5': 0.033, 'burla2_0': 0.027, 'burla2_1': 0.031, 'burla2_3': 0.024, 'relevo_9_0': 0.023, 'o_fases_1': 0.034, 'prep_1': 0.062, 'cierre_0': 0.041,
+    'gracias1_1': 0.02, 'gracias2_1': 0.02,   # 3-dic, Oliver: Whisper escribe Natgrim/Lili (nombres bien dichos)
+    'voces_1': 0.4,   # 4-dic: cita francesa por PISTAS voz_francesa; comprobada en el MASTER: CER 0,04 aislada / 0,0 en contexto
+    't_puerta_2': 0.026,   # 3-dic, Oliver: las 4 tomas = «Aula gelada, la giladora» (aspira la H de Hiladora; R20: sin fonética en ElevenLabs)
 }
 TAIL_MAX_POR_FRASE = {}
 
@@ -59,9 +62,13 @@ SECUENCIA = dict(
     fundido=0.35,
     ambiente=0.0,
     ambiente_por={"scene-166": 1.0},   # cita ORIGINAL «Many whelps! Now, handle it!» (l7GoGIwLvhg, solo 1421,25-1424,85 s; _cita_whelps.py)
-    recorte_por={},   # se mide con las hojas de clips (previews/_rec), como en wow_ajustes_macros
+    # 4-dic (revisar-master #3): scene-032 trae la marca «Fragmentations» en la barra de abajo (~8 s) → fuera la franja inferior
+    recorte_por={"scene-032": (0, 0, 0, .17)},   # se mide con las hojas de clips (previews/_rec), como en wow_ajustes_macros
     yt=dict(sufijo="World of Warcraft", min_s=90, max_min=240, alto=1080, evitar_canales=[]),
 )
+
+# 4-dic (revisar-master #6): bajo Oliver (251-261,6 s) la música de Cuna del Invierno iba solo ~3,8 dB por debajo → -5 dB ahí
+MEZCLA = dict(musica_curva=[(0, 0), (250.3, 0), (250.8, -5), (261.7, -5), (262.2, 0), (1770, 0)])
 
 ESCENAS = [
     {"id": 'intro', "pre": 0.3, "frases": [
@@ -97,9 +104,18 @@ ESCENAS = [
         'Y la tercera soy yo, el Profeta. Más grave, más profundo, y sin ninguna prisa. Elegir no es difícil.',
         'Y para que compares, hoy las tres narramos este video por turnos. Vota en los comentarios: uno, dos o tres. La que gane narra el siguiente.',
     ]},
+    # 3-dic (el usuario): un pedazo corto con SU voz clonada («el Humano tras el Telón», nunca «el jefe»)
+    {"id": 'humano', "frases": [
+        '[sighs] Ya sé que les da pereza, y que no les gusta para nada elegir una voz nueva.',
+        'Pero nos quitaron la voz original, y después de secarnos las lágrimas, toca elegir una de las opciones. La que gane la votación se queda. Y esto solo pasa en este video.',
+    ]},
     {"id": 'relevo_1', "frases": [
         'Y para que puedas comparar, el veterano abre con los jefes. Todo tuyo, Remy de siempre.',
         'Gracias, Remy nuevo. Yo llevo años diciendo nombres de jefes en este canal, así que esto es como volver a casa.',
+    ]},
+    # 3-dic (el usuario): «la voz de Remy Applio con Jorge está muy chafa»: en el minuto 4 lo interrumpe Oliver (opción 2 nueva)
+    {"id": 'intruso', "frases": [
+        '[sighs] No, no, no, espérate tantito. ¿Esa es la voz de siempre? [laughs] Suena a GPS con gripa leyendo el directorio telefónico. Mira, mejor hablo yo por ti: aquí la gente vino a oír jefes, no un contestador descompuesto. Mucho gusto, soy Oliver. Y desde aquí, sigo yo.',
     ]},
     {"id": 't_jefes', "frases": [
         'Los ocho jefes, con el nombre que usa el juego en español. Aullahelada, Khalith la Hiladora de pavor, Amethrax, y Ravus y Darlissa, que van en pareja.',
@@ -163,8 +179,8 @@ ESCENAS = [
         'Y ojo: esta no es la banda de Burning Crusade, la de viajar al pasado para pelear contra Archimonde. En Forever, Archimonde ya está muerto. Esta cumbre cuenta otra historia.',
     ]},
     {"id": 'relevo_4', "frases": [
-        'Y ahora vienen trece nombres seguidos. Veterano, esto es lo tuyo.',
-        'Trece nombres, y sin acento francés. Esta vez Microsoft no me va a arruinar el momento.',
+        'Y ahora vienen trece nombres seguidos. Oliver, ya que te colaste, esto es lo tuyo.',
+        'Trece nombres, y ninguno va a sonar a GPS con gripa. Eso te lo prometo.',
     ]},
     {"id": 'h_jefes', "frases": [
         'Los trece jefes. Bandalar, el Batallón Perdido en el Tiempo, el Antiguo acechador penumbroso, Kathris la Atormentada, y el Ancestro Minderel.',
@@ -175,7 +191,7 @@ ESCENAS = [
         'Y Kathris la Atormentada tiene hechizos de montura: parece que monta algo, o que algo la lleva encima.',
     ]},
     {"id": 'burla1', "frases": [
-        'Trece nombres en español, uno por uno. Y en los comentarios, alguien resumió este canal en dos palabras: ia slop.',
+        'Trece nombres en español, uno por uno. Y en los comentarios, alguien resumió este canal como IA slop.',
         '[deadpan] Te traje trece jefes con su nombre completo, y tú me dejaste dos palabras en inglés. Me parece un intercambio justo. Y ahora, el jefe que más importa de los trece.',
     ]},
     {"id": 'h_rey', "frases": [
@@ -234,8 +250,8 @@ ESCENAS = [
         'Sí, para cerrar la cadena de la Alianza hay que cruzar a Kalimdor.',
     ]},
     {"id": 'relevo_7', "frases": [
-        'El final de la cadena de la Alianza se lo dejo al veterano. Él estuvo en este canal antes que yo.',
-        'Y sigo aquí. Me retiraron la voz base, pero no las ganas. Vamos con el final de la cadena.',
+        'El final de la cadena de la Alianza se lo dejo a Oliver. Total, ya se coló una vez.',
+        'Y me quedo. Nadie me invitó, pero tampoco nadie me ha corrido. Vamos con el final de la cadena.',
     ]},
     {"id": 'o_alianza2b', "post": 2.0, "frases": [
         'Y la última, el Amuleto Pirodraco: necesitas la sangre del General Drakkisath, al fondo de la parte alta de Cumbre de Roca Negra.',
@@ -293,15 +309,16 @@ ESCENAS = [
         'Y de las cuevas de los lados salen sus crías: una oleada grande al empezar la fase, y grupos más pequeños después.',
         'Es la fase de uno de los audios más famosos de la historia del juego: el líder de banda gritando muchas crías, encárguense.',
     ]},
-    {"id": 'o_fasesb', "pre": 0.3, "post": 1.5, "frases": [
+    # 3-dic (revisar-master #1/#8): el rugido y la lava quedaban 13 dB bajo la voz → se oyen SOLOS en una pausa tras su frase
+    {"id": 'o_fasesb', "pre": 0.3, "post": 1.5, "pausas": {0: 2.6, 1: 1.8}, "frases": [
         'En la tercera, del cuarenta por ciento al final, baja otra vez. Vuelven las habilidades del suelo, y se suma el rugido.',
         'El rugido asusta a toda la banda cada pocos segundos, y avisa con un temblor de pantalla. Y mientras todos corren, el suelo de la cueva escupe lava por las grietas.',
         'Por eso, para Onyxia, la resistencia al fuego importa. Contra su aliento y sus bolas de fuego, cada punto ayuda.',
     ]},
     # ---------------- 4. CÓMO PREPARARTE ----------------
     {"id": 'relevo_10', "frases": [
-        'Y para prepararte, nadie mejor que el que ya vivió todo esto en el canal. Veterano, tuyo.',
-        'Prepararse es lo mío. Yo me preparé para todo, menos para que Microsoft me cambiara el acento.',
+        'Y para prepararte, que hable el que llegó sin avisar. Oliver, tuyo.',
+        'Prepararse es lo mío. Yo hasta ensayé la interrupción del minuto cuatro.',
     ]},
     {"id": 'prep', "frases": [
         'Y ahora, cómo llegar preparado al nueve de diciembre. Cuatro cosas.',
@@ -338,8 +355,8 @@ ESCENAS = [
         'Lord Solux, desde Cali, pidió salir en el próximo video, y aquí está. Dice que la voz le da un poco de pereza, pero que por el trabajo se aguanta.',
         '[amused] Gracias por aguantar, Lord Solux. Es justo lo que vas a necesitar en la fase dos de Onyxia.',
         'Todos los comentarios se leen. Cuéntame cuál de las tres vas a hacer primero, si ya tienes el amuleto, y quién crees que es Umbrinoth.',
-        'Y no olvides la votación de la voz: uno, Remy de ElevenLabs; dos, Remy con la voz mexicana; tres, el Profeta.',
-        'Vota por el dos. Llevo años narrando este canal, y una voz retirada no me va a sacar tan fácil.',
+        'Y no olvides la votación de la voz: uno, Remy de ElevenLabs; dos, Oliver, el que se coló en el minuto cuatro; tres, el Profeta.',
+        'Vota por el dos. Me colé en el minuto cuatro, y pienso quedarme en todos los que siguen.',
         'Vota por el tres. O no votes. Al final, la voz más grave siempre se queda con la última palabra.',
         'Si este video te ahorra una noche perdida frente a una puerta cerrada, suscríbete y compártelo con tu hermandad.',
         '[mischievously] Y si tu líder de banda todavía cree que Onyxia se hace sin amuleto, ya sabes a quién mandárselo.',
@@ -354,7 +371,8 @@ LYRIA = dict(
     escenas={},
     tramos=[   # OST de WoW (musica_wow.py; solo temas ya bajados en audio/wow): se ajusta con la timeline de `tiempo`; cada tramo <= 175 s
         (['intro', 't_donde'], 'Legends of Azeroth'),
-        (['t_lore', 'voces', 'relevo_1', 't_jefes'], 'Feralas'),
+        (['t_lore', 'voces', 'humano', 'relevo_1'], 'Feralas'),
+        (['intruso', 't_jefes'], 'Cuna del Invierno'),
         (['t_puerta', 'relevo_2', 't_puertab'], 'Humedales'),
         (['overgear'], 'Posada'),
         (['relevo_3', 'h_donde', 'h_lore', 'relevo_4', 'h_jefes'], 'Tierras del Interior'),
@@ -373,23 +391,27 @@ LYRIA = dict(
 
 # --- VOCES: Remy Eleven narra; votación de 3 opciones (el usuario, 2-dic-2026: Microsoft retiró la base de Applio)
 PROFETA = "HNSF1CTQmub252yhXROX"   # «el Profeta» (God - Deep, Powerful), plano como en Tamriel/Runa
-VOCES = {"Remy Eleven": VOZ_REMY_ELEVEN, "Remy Applio": "applio", "el Profeta": PROFETA}
-LEMAS = {"Remy Eleven": "Opción 1 · ElevenLabs", "Remy Applio": "Opción 2 · voz base mexicana", "el Profeta": "Opción 3"}
+OLIVER = "jfIS2w2yJi0grJZPyEsk"   # «Oliver» (biblioteca pública: Oliver Silk, británico, grave; el usuario eligió la id 2 el 3-dic; muestra audio/muestras_intruso/u2_oliver.mp3)
+HUMANO = "3QkWPKtPhtG7qje5lcqN"   # clon del usuario en la cuenta 4 («el Humano tras el Telón»; las cuentas 1-3 dan voice_not_found y post() pasa a la 4)
+VOCES = {"Remy Eleven": VOZ_REMY_ELEVEN, "Remy Applio": "applio", "el Profeta": PROFETA, "Oliver": OLIVER, "el Humano tras el Telón": HUMANO}
+LEMAS = {"Remy Eleven": "Opción 1 · ElevenLabs", "Remy Applio": "Opción 2 · voz base mexicana", "el Profeta": "Opción 3",
+         "Oliver": "Opción 2 · se coló en el minuto 4", "el Humano tras el Telón": "El que hace este canal"}
 _POR_ESCENA = {   # 4 partes por voz, por turnos (el usuario, 2-dic-2026); relevos y votación aparte
     'intro': 'Remy Eleven', 't_donde': 'Remy Eleven', 't_lore': 'Remy Eleven',
-    't_jefes': 'Remy Applio', 't_puerta': 'Remy Applio',
+    'humano': 'el Humano tras el Telón', 'intruso': 'Oliver',
+    't_jefes': 'Oliver', 't_puerta': 'Oliver',
     't_puertab': 'el Profeta', 'overgear': 'el Profeta',
     'h_donde': 'Remy Eleven', 'h_lore': 'Remy Eleven',
-    'h_jefes': 'Remy Applio', 'burla1': 'Remy Applio', 'h_rey': 'Remy Applio',
+    'h_jefes': 'Oliver', 'burla1': 'Oliver', 'h_rey': 'Oliver',
     'h_reyb': 'el Profeta', 'o_guarida': 'el Profeta', 'o_prestor': 'el Profeta', 'o_alianza1': 'el Profeta',
     'o_alianza1b': 'Remy Eleven', 'o_alianza2': 'Remy Eleven',
-    'o_alianza2b': 'Remy Applio', 'gracias1': 'Remy Applio', 'o_horda': 'Remy Applio',
+    'o_alianza2b': 'Oliver', 'gracias1': 'Oliver', 'o_horda': 'Oliver',
     'o_hordab': 'el Profeta', 'burla2': 'el Profeta',
     'o_fases': 'Remy Eleven', 'o_fasesb': 'Remy Eleven',
-    'prep': 'Remy Applio', 'gracias2': 'Remy Applio', 'prep2': 'Remy Applio',
+    'prep': 'Oliver', 'gracias2': 'Oliver', 'prep2': 'Oliver',
     'prep2b': 'el Profeta', 'cierre': 'el Profeta',
 }
-_POR_FRASE = {"voces_3": "Remy Applio", "voces_4": "el Profeta", "cierre_4": "Remy Eleven", "cierre_5": "Remy Applio", "cierre_6": "el Profeta", "relevo_1_0": "Remy Eleven", "relevo_1_1": "Remy Applio", "relevo_2_0": "Remy Applio", "relevo_2_1": "el Profeta", "relevo_3_0": "el Profeta", "relevo_3_1": "Remy Eleven", "relevo_4_0": "Remy Eleven", "relevo_4_1": "Remy Applio", "relevo_5_0": "Remy Applio", "relevo_5_1": "el Profeta", "relevo_6_0": "el Profeta", "relevo_6_1": "Remy Eleven", "relevo_7_0": "Remy Eleven", "relevo_7_1": "Remy Applio", "relevo_8_0": "Remy Applio", "relevo_8_1": "el Profeta", "relevo_9_0": "el Profeta", "relevo_9_1": "Remy Eleven", "relevo_10_0": "Remy Eleven", "relevo_10_1": "Remy Applio", "relevo_11_0": "Remy Applio", "relevo_11_1": "el Profeta"}
+_POR_FRASE = {"voces_3": "Remy Applio", "voces_4": "el Profeta", "cierre_4": "Remy Eleven", "cierre_5": "Oliver", "cierre_6": "el Profeta", "relevo_1_0": "Remy Eleven", "relevo_1_1": "Remy Applio", "relevo_2_0": "Oliver", "relevo_2_1": "el Profeta", "relevo_3_0": "el Profeta", "relevo_3_1": "Remy Eleven", "relevo_4_0": "Remy Eleven", "relevo_4_1": "Oliver", "relevo_5_0": "Oliver", "relevo_5_1": "el Profeta", "relevo_6_0": "el Profeta", "relevo_6_1": "Remy Eleven", "relevo_7_0": "Remy Eleven", "relevo_7_1": "Oliver", "relevo_8_0": "Oliver", "relevo_8_1": "el Profeta", "relevo_9_0": "el Profeta", "relevo_9_1": "Remy Eleven", "relevo_10_0": "Remy Eleven", "relevo_10_1": "Oliver", "relevo_11_0": "Oliver", "relevo_11_1": "el Profeta"}
 NARRA = {f"{_e['id']}_{_i}": _POR_FRASE.get(f"{_e['id']}_{_i}", _POR_ESCENA.get(_e['id'], "Remy Eleven"))
          for _e in ESCENAS for _i in range(len(_e["frases"]))}
 VOZ_POR_FRASE = {k: VOCES[v] for k, v in NARRA.items() if v != "Remy Eleven"}

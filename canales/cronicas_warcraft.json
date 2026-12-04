@@ -328,6 +328,19 @@
    "formato": "guía-ruta de las 12 profesiones del 1 al 300 · 32:52 · secuencia_yt + Applio Remy + mapas originales con ícono en cada punto (original v0/v1/v2, oro, madera) + LISTA DE COMPRAS por tramo en cada parada + tooltips reales de Wowhead Forever + MG nuevos (nucleo/mg_prof.py) + 8 comentarios · OST de WoW",
    "patrocinio": "Overgear campaña 3, integración 2: http://overgear.s.gy/CRONICAS/7, código CRONICAS10, promoción pagada; promo entre la parada 1 (minería) y la 2 (4:40-5:55)",
    "nota": "26-nov-2026: rehecho tras la revisión del usuario y subido como video nuevo; programado dom 29-nov 09:00 CDMX con miniatura Flow y .srt; anuncios ACTIVADOS + cuestionario (Adecuado para anuncios) + mid-roll comprobado al recargar; yt monetizado hecho."
+  },
+  {
+   "video": "wow_bandas_9dic",
+   "id": "awvYmLcPzBI",
+   "titulo": "Las 3 BANDAS de WoW Forever que abren el 9 de DIC",
+   "visibilidad": "private",
+   "programado": "2026-12-09T15:00:00Z",
+   "subido": "2026-12-04T11:13:00-06:00",
+   "formato": "guía de las 3 bandas nuevas en el mapa · 29:30 · Cavernas del Túmulo (10, 8 jefes), Cima Hyjal (20, 13 jefes), Guarida de Onyxia (40) + cadena del Amuleto Pirodraco Alianza/Horda · secuencia_yt + KIT ATLAS 3D (14 tomas K1-K10: mapa M original con letras, losas con glow, minis de wow.export, U13-U16) con clips reales intercalados + tooltips Wowhead Forever + comentarios · OST de WoW",
+   "voz": "Remy Eleven (tono original) + Oliver (jfIS2w2yJi0grJZPyEsk) se cuela en el min 4 y se burla + el Humano tras el Telón (voz clonada del usuario); VOTACIÓN 1/2/3 de la voz del canal solo en este video (contar a los 7 días)",
+   "patrocinio": "Overgear: http://overgear.s.gy/CRONICAS/9, código CRONICAS10, promoción pagada; promo entre el 1.º y 2.º punto",
+   "prueba": "tema: noticia de las bandas del 9-dic con la fecha en el título; primer video completo con el Kit Atlas 3D; miniatura v2 «ONYXIA VUELVE» + logo real de WoW Forever (el texto ya no repite el título)",
+   "nota": "4-dic-2026: MASTER con 9 arreglos de revisar-master re-renderizando solo 198 s (nucleo/rehacer_tramos.py) y subido privado, programado mié 9-dic 09:00 CDMX con miniatura Flow v2 y .srt. Anuncios ACTIVADOS + cuestionario (Violencia 1.ª y Contenido desagradable 1.ª = «Adecuado para anuncios»); mid-roll tras la versión SD."
   }
  ],
  "ideas": {

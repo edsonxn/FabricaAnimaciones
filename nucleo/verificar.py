@@ -26,7 +26,9 @@ malas, cs = [], []
 if not SIN_VOZ:
     from faster_whisper import WhisperModel
     m16 = librosa.resample(y.mean(1).astype(np.float32), orig_sr=sr, target_sr=16000)
-    wm = WhisperModel("large-v3", device="cuda", compute_type="float16")
+    _cpu = bool(os.environ.get("FAB_WHISPER_CPU"))   # como idioma_voz/tts_select: CPU cuando otra sesión llena la GPU (4-dic-2026:
+    wm = WhisperModel("large-v3", device="cpu" if _cpu else "cuda",   # dos large-v3 en 8 GB tumbaron verificar con 0xC0000409)
+                      compute_type="int8" if _cpu else "float16")
 for e in ([] if SIN_VOZ else TL["escenas"]):
     for f in e["frases"]:
         a, b = int(max(0.0, f["t0"] - 0.15) * 16000), int((f["t1"] + 0.15) * 16000)

@@ -19,7 +19,7 @@ Caso medido: `videos/wow_bandas_9dic/` (Crónicas de Warcraft, 29 min, 202 beats
 | `ambiente` + `mezcla` | 0,5 + 3,8 min | CPU | |
 | `video --tramo a-b` de 3-4 s | 6-22 s | CPU | para comprobar un arreglo (§3) |
 | `video` (`secuencia.video`) | ~55 min | CPU, UN proceso | 52 000 cuadros en un solo Python (§2) |
-| `final` + `verificar` | ~8-10 min | CPU | |
+| `final` + `verificar` | 3,6 + 4,4 min | CPU + Whisper | `final` = mux + pantalla final (+20,6 s); `verificar` = Whisper de toda la mezcla (CER) y hoja; los dos pasan por `turno.py` y esperan si otra sesión usa Whisper |
 | tomas 3D del kit (cada una) | ~10-15 min | GPU | lo único que de verdad usa la RTX 4060 |
 
 Lo que MÁS costó en el día no fue la máquina: fue el **retrabajo** tras `revisar-antes-de-render` (40 hallazgos → 2 tomas 3D
@@ -38,7 +38,7 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   rehace los tramos incompletos. Cada tramo es un `fab.py <v> video --tramo a-b` (cortes en segundos enteros = cuadros
   contiguos, mismo x264 crf 18) y los une con `concat -c copy` en
   `salida/video_sin_audio.mp4`. Mismos píxeles que el render de un proceso. Luego `ambiente` (si no se hizo) → `mezcla` →
-  `final` → `verificar` como siempre. Con < 4 GB libres por tramo, `--n 2`. Tiempo medido: ver §6.
+  `final` → `verificar` como siempre. Con < 4 GB libres por tramo, `--n 2`. Tiempo medido: ver §6. La cola automática (12 tramos en 4 procesos) ya corrió de punta a punta sola el 4-dic (wow_bandas_9dic, 29:29): 32,9 min, tramos de 6-17 min (el de 444-592 s, con Overgear, el más lento), unión y `LISTO` sin tocar nada.
 - **Pocos hilos por tramo o no gana nada (medido 3-dic).** La 1.ª prueba con 4 tramos SIN límite de hilos iba a 2-4
   cuadros/s por tramo (≈ 9 en total, PEOR que un solo proceso) con el 39 % del CPU en el núcleo del sistema: cada tramo
   abría OpenCV, numba y x264 con los 16 hilos. `video_paralelo.py` ahora pone `FAB_HILOS=1` (OpenCV/numba/BLAS) y
@@ -59,6 +59,19 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   no pierde el lugar entre comandos. Un turno lanzado dentro de un trabajo que ya tiene la GPU (python de render u otro
   `turno.py` entre sus padres) no hace cola, para no trabarse esperando a los de detrás. Probado aislado con turnos falsos.
   Lo urgente se lanza TEMPRANO: nadie se puede colar.
+- **`montaje.py` propios de un video (demos del Kit Atlas, campaña DC…) en paralelo: `nucleo/pinta_paralelo.py` (4-dic).**
+  Esos scripts dibujan con `for i in range(n): componer(i / FPS, …)` en UN proceso (≈ 8 % de CPU, 30+ min) y x264
+  espera. Cambio en el montaje: la función de cuadro y la de estado a nivel de módulo, y `video()` llama a
+  `PP.pintar(n, _cuadro, destino, fps=FPS, preparar=_estado, x264=[…los mismos…])` (ejemplo completo en el docstring).
+  Por omisión `modo="tramos"`: tramos seguidos (3 por proceso, ≥ 10 s) en cola, cada hijo con su x264 y unión
+  `concat -c copy` (como `video_paralelo.py`); `FAB_HILOS=1` en los hijos. Comprobado en una copia del montaje de
+  `_demo_atlas_poniente` (8-38 s): los cuadros crudos de 4 procesos son IDÉNTICOS a los de 1 (md5 de los 900);
+  RESULTADO_TRAMOS. El modo `"cuadros"` (UN solo ffmpeg, tandas de 8 cuadros con `Pool.imap`) da un MP4 idéntico bit a
+  bit, pero en ese montaje NO escaló (1 → 6,6 cuadros/s; 4 → 8,6; 6 → 8,4; 8 → 7,9): cada hijo lee las tomas y clips
+  de corrido y tiene que decodificar también los cuadros de las tandas de los demás (899 `VideoCapture.read` de 26 ms
+  para 88 cuadros propios). Úsalo solo si `componer` no lee videos. Antes de usarlo en un montaje nuevo, compara 10-30 s
+  con `PP.comparar(…)` (md5 de todos los cuadros crudos, 1 contra N): lo que dependa del cuadro anterior (acumuladores,
+  `random` sin semilla) se rompe y tiene que calcularse desde `i`. `FAB_PINTA_PROCESOS=1` vuelve al bucle de siempre.
 - La GPU solo sirve para el Kit Atlas (three.js) y Whisper; NVENC está descartado (límite de sesiones, ver
   `flujo_produccion.md` § «Velocidad del render»).
 
@@ -81,6 +94,12 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
 - **`chequeo` re-pasa Whisper por TODA la voz (≈ 9 min) si `voz/final` es más nuevo que `voz/idioma.json`.** Si tocas
   la voz (p. ej. silenciar un tramo de `voces_1`), corre `python nucleo/idioma_voz.py <v>` en segundo plano en ese
   momento, no justo antes del render.
+- **`turno.py` lanzado desde la herramienta Bash se salta la fila de llegada (visto el 4-dic, sin arreglar).** Imprime
+  «turno dentro de un trabajo que ya tiene la GPU: no hago cola por orden de llegada»: `heredado()` toma por un python la
+  línea de `bash.exe` que lo lanzó (contiene «python … turno.py»). Sigue esperando la GPU libre, pero se cuela delante de
+  turnos que llegaron antes. Rodeo: `py -3.10 nucleo/atlas3d/turno.py …` (y `py -3.10` en los comandos de dentro).
+- **`--yo <v>` no cuenta como ocupado NADA con ese nombre**, tampoco el `montaje.py` de ese video que esté corriendo otra
+  sesión. Para una prueba sobre un video ajeno usa una etiqueta propia (`--yo prueba_<algo>`): así espera al render real.
 - **Esperas:** `sleep` largo está bloqueado; usa Bash en segundo plano con `until …; do sleep 20; done` o `turno.py`.
 
 - **Comprobar un arreglo = `fab.py <v> video --tramo a-b` de 2-4 s (6-22 s cada uno; se pueden lanzar 5 a la vez con `&`
@@ -110,6 +129,70 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
    `nucleo/datos/sfx_juego/wow/<tema>/` con `_fuentes.json` y mezclar con ffmpeg (amix + loudnorm); `sfx_eleven` no pisa
    un `sfx/<nombre>.mp3` que ya existe, así que el prompt de `SFX` queda solo de respaldo.
 
+## 4b. Cambiar voces o meter escenas DESPUÉS del MASTER (3-dic, wow_bandas_9dic: Applio → Oliver + el Humano tras el Telón)
+
+Cadena que funcionó, sin rehacer el video desde cero: `voz --solo` de las frases nuevas → `seleccionar` → `idioma_voz`
+completo en segundo plano → `tiempo` → `reajustar` → `atlas/tomas.py` → recorrer tiempos absolutos → beats nuevos → música
+→ `fx --sin-montaje` → ambiente → mezcla → chequeo → hoja FINAL → re-render solo de lo que cambió.
+
+- **Whisper en CPU si la GPU tiene cola.** `turno.py` esperaba a otras tres sesiones (idioma_voz, informe, reescalado) más
+  de una hora; `FAB_WHISPER_CPU=1 python fab.py <v> seleccionar` fuera de turno tardó 15-20 min y no estorba a nadie.
+- **`idioma_voz` COMPLETO justo después de `seleccionar`, en segundo plano, no `--solo`.** `--solo k1,k2…` deja en
+  `voz/idioma.json` SOLO esas claves, y `chequeo` vuelve a pasar Whisper por las 195 frases si `voz/final` es más nuevo
+  (lo hace él mismo, en la GPU y sin turno). Se perdió una espera en cola por un `--solo` que luego sobraba.
+- **Qué tomas 3D re-renderizar:** tras `atlas/tomas.py`, compara cada `atlas/tomas/*.json` con el viejo SIN las semillas;
+  solo cambian las tomas cuyos tiempos locales se movieron (3 de 12: K6b, K6c, K8). Las demás se restauran del respaldo.
+  Re-render = 10-15 min de GPU cada una, así que esto ahorró ~1,5 h.
+- **Tiempos absolutos (ventanas de clip, `tarjc(t,…)`, capítulos): mapearlos por PALABRAS**, igual que `reajustar`: cada
+  tiempo se ancla a la palabra que tenía delante en el timeline viejo (frase igual = exacto; si no, proporcional). Plantilla:
+  `videos/wow_bandas_9dic/_recorrer_3dic.py` (ensayo y `--aplicar`; control contra `_lista.json` de las tomas). Respaldar
+  antes `timeline.json`, `beats.json`, `atlas/tomas/` y `ventanas*.json` en `_antes_<cambio>/`.
+- **Escena nueva en medio:** `reajustar` estira sobre ella el beat de al lado. Se parte con un script que corta ese beat en
+  la primera palabra de la escena y mete beats con ids nuevos (scene-301…) anclados a palabras. Plantilla:
+  `videos/wow_bandas_9dic/_beats_oliver.py` (se puede repetir: parte de la copia sin partir).
+- **Clips de personaje gratis y reales: el video «All <raza> Emotes» en 4K** + recorte que quite el rótulo del autor y la
+  interfaz (`crop`) + `delogo` para los íconos sueltos. Si al beat le falta material, alarga la última pieza con el reposo
+  que sigue al emote (el personaje respira) en vez de congelar; mira que el original no mueva la cámara al final.
+- **Hojas de cuadros de un 4K AV1: ffmpeg `fps=2,crop=…,scale=240:135`** (2 min para 100 s); OpenCV saltando cuadro a
+  cuadro en AV1 4K se quedó colgado.
+- **Música tras cambiar el timeline:** `musica_wow.py` → `fab.py <v> musica` → `musica_wow.py aparta` (UNA vez) = 2-3 min.
+- **Palabras en inglés citadas (un comentario, un meme): DENTRO de la oración, nunca tras «:».** «…en dos palabras: ia slop.» hizo que Oliver (ElevenLabs) cortara y dijera «IA slop» como oración aparte en inglés (p(es) 0,00 → `chequeo` bloquea); con coma, igual. «…resumió este canal como IA slop.» pasó en las 3 tomas (p(es) 0,98). Antes de `seleccionar`, prueba las tomas candidatas oración por oración (lógica de `idioma_voz.py` sobre `voz/cands/*.wav`, en CPU, ~1 min).
+- **Una frase regenerada no mueve el video si cabe en la holgura de su escena:** cada escena dura compases enteros; mira `t1 − t0 − mínimo` antes de regenerar (burla1: +0,31 s / −2,2 s). Más corta = solo se re-anclan los beats de esa escena (4 cortes a mano); más larga que la holgura = todo lo de después se corre un compás (2,5 s).
+- **`idioma_voz --solo` + unir:** con una sola frase cambiada, `--solo <clave>` (en CPU, 1 min) y unir su resultado al `idioma.json` completo de antes; así `chequeo` no repite Whisper sobre las 195 frases.
+
+### 4c. Arreglos visuales tras `revisar-master` SIN re-renderizar todo (4-dic, wow_bandas_9dic)
+`fab.py <v> video --rehacer` solo existe en el motor viejo (render.py con `segmentos/`): en SECUENCIA, ocho arreglos chicos
+(árboles de una toma 3D, 2 tooltips, una marca de agua, 4 rótulos/tarjetas) costaban los 29 min enteros (33 min con
+`video_paralelo`). Ahora:
+```
+python nucleo/rehacer_tramos.py <v> 44.4-46 107.8-123 462.8-520.6 … --seco     # qué rangos (estirados a keyframes) y cuántos s
+python nucleo/atlas3d/turno.py --yo <v> "python nucleo/rehacer_tramos.py <v> 44.4-46 107.8-123 … --n 4"
+python fab.py <v> final        # toma salida/video_sin_audio.mp4 + audio/final.wav y vuelve a anexar la pantalla final
+```
+Parte de la pista de video que ya existe (`video_sin_audio.mp4`, o la del MASTER si `final` la borró), estira cada rango a
+sus keyframes (IDR; x264 con GOP cerrado), dibuja SOLO esos rangos con `video --tramo` (cuadro exacto) y vuelve a unir
+viejo/nuevo con `segment`/`concat -c copy`: lo de fuera queda bit a bit igual. Aquí: 8 rangos = 176 s de 1769 s.
+- **Rangos = lo que cambia EN PANTALLA**, con el `de`/`a` resuelto de cada elemento (anclas por palabra de `timeline.json`).
+  Un elemento que antes duraba más también cuenta: re-renderiza desde el inicio viejo hasta el fin viejo y el nuevo.
+- **Si cambias la DURACIÓN de un elemento con zoom/paneo (mapa, `pant` con `zoom=`), el rango empieza donde EMPIEZA ese
+  elemento**, no donde está el cambio: su movimiento se reparte en toda la duración y cada cuadro sale distinto. Con el
+  `mapa` del intro estirado 0,3 s, el borde en 43,67 s saltaba (PSNR viejo[k-1]→nuevo[k] = 31 contra 45 de un paso normal).
+- **Comprobar los bordes antes de `final`** (2 min): PSNR de viejo[k-1]→viejo[k] contra viejo[k-1]→nuevo[k] en cada borde
+  (`ffmpeg -ss … -i video_sin_audio.mp4 -ss … -i MASTER … psnr`; ojo, `-ss t` da el primer cuadro con pts ≥ t y el MASTER
+  lleva +0,021 s de `start_time` en el video). Parecidos = sin salto.
+- **`verificar` con la GPU llena → `FAB_WHISPER_CPU=1 python fab.py <v> verificar`** (4-dic: dos Whisper large-v3 en 8 GB
+  lo tumbaron tras 1,5 h con 0xC0000409; en CPU, sin cola de voz, tardó ~1 h 15 min para 29 min de voz y no estorba a nadie).
+  Si el MASTER solo cambió en video y el audio a MENOS fondo, la subida puede ir en paralelo con `verificar`.
+- **Audio aparte:** curva de música (`MEZCLA = dict(musica_curva=[(s, dB), …])` en guion.py) y PISTAS con `a=`/`sale=`
+  solo piden `fx --sin-montaje` (2 min) + `mezcla` (4 min); no tocan el video.
+- **Toma 3D: parchar SOLO su JSON** (`atlas/tomas/<K>.json`) además de `atlas/tomas.py`; correr `tomas.py` reescribe todas
+  las tomas. Re-render de una toma de 15 s: 50 s de GPU.
+- **turno.py lanzado desde el Bash de Claude se salta la fila** («turno dentro de un trabajo que ya tiene la GPU»): la línea
+  de `bash -c "… python nucleo/atlas3d/turno.py …"` cuenta como padre python. Lánzalo desde un `.sh`
+  (`bash videos/<v>/_turno_x.sh`) para que espere su turno por orden de llegada.
+- **Miniatura que repite el título:** edición en Flow con la miniatura como ingrediente («Change ONLY the two texts…»), 1 envío,
+  2 opciones, ~1 min. El logo real se pega con PIL. Receta en `videos/wow_bandas_9dic/prompt_miniatura.md` § v2.
+
 ## 5. Lo que NO se recorta (aunque tarde)
 
 Las revisiones de las reglas de oro se quedan: hoja FINAL de efectos, promesas visuales, `revisar-antes-de-render` y
@@ -120,4 +203,5 @@ subagentes, no que se salten.
 
 | Fecha | Video | Duración | Efectos | `fx` (solo audio) | `video` | `final`+`verificar` | Notas |
 |---|---|---|---|---|---|---|---|
-| 3-dic-2026 | wow_bandas_9dic | 29 min | 248 | 70 s | 39 min (4 a la vez, 9 piezas a mano) | (midiendo) | 1.er intento sin límite de hilos: 26 min perdidos a ~9 cuadros/s; con `FAB_HILOS`: 4 tramos sanos 33 min, Overgear (435-580 s) partido en 4 piezas; otra sesión con OCR -j 4 y un render 3D a la vez |
+| 3-dic-2026 | wow_bandas_9dic | 29 min | 248 | 70 s | 39 min (4 a la vez, 9 piezas a mano) | 8 min (+3 min de espera en `turno.py` por Whisper de otra sesión) | 1.er intento sin límite de hilos: 26 min perdidos a ~9 cuadros/s; con `FAB_HILOS`: 4 tramos sanos 33 min, Overgear (435-580 s) partido en 4 piezas; otra sesión con OCR -j 4 y un render 3D a la vez |
+| 4-dic-2026 | wow_bandas_9dic (arreglos tras revisar-master) | 29 min | 9 arreglos | 2 min + mezcla 4 min | **198 s redibujados en ~9 min** con `rehacer_tramos.py` (8 rangos a 4 a la vez = 5,9 min + 1 rango de 22 s = 2,1 min) en vez de 33 min | `final` 4 min; `verificar` > 1,5 h por compartir la GPU con otro Whisper large-v3 (subida lanzada en paralelo) | 1.er empalme falló por el corte 17 ms tarde (arreglado); borde del mapa del intro rehecho desde su arranque |

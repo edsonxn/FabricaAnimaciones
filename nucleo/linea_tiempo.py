@@ -6,6 +6,8 @@
 - Con DURACION fija, se busca el BPM (108-132) para que el video dure exactamente eso.
   Con DURACION = None se usa guion.BPM (120 por defecto) y la duración natural.
 Márgenes por defecto (s) — cualquier escena puede sobrescribirlos con "pre"/"post" en guion.py.
+"pausas": {i: s} en una escena = silencio de voz EXTRA tras su frase i (3-dic-2026: para que un sonido o una cita del juego
+suene sola entre dos frases sin partir la escena; las claves de las frases no cambian, así `reajustar` sigue sirviendo).
 """
 import json
 import math
@@ -45,7 +47,7 @@ def min_dur(k, e):
     durs = [pal[f"{e['id']}_{i}"]["dur"] for i in range(len(e["frases"]))]
     pre, post = margenes(k, e)
     gaps = ((GAP_TITULO if "num" in e else GAP) + GAP * (len(durs) - 2)) if len(durs) > 1 else 0.0
-    return pre + sum(durs) + gaps + post
+    return pre + sum(durs) + gaps + post + sum(float(v) for v in e.get("pausas", {}).values())
 
 
 mins = [min_dur(k, e) for k, e in enumerate(ESCENAS)]
@@ -105,7 +107,7 @@ for k, e in enumerate(ESCENAS):
         frases.append(dict(key=key, texto=e["frases"][i], t0=round(cur, 3), t1=round(cur + p["dur"], 3), words=words))
         cur += p["dur"]
         if i < n - 1:
-            cur += (GAP_TITULO if (i == 0 and "num" in e) else GAP) + gap_extra
+            cur += (GAP_TITULO if (i == 0 and "num" in e) else GAP) + gap_extra + float(e.get("pausas", {}).get(i, 0))
     esc = {kk: vv for kk, vv in e.items() if kk != "frases"}
     esc.update(t0=round(t, 4), t1=round(t + dur, 4), compases=None if ultima else COMPASES[k],
                frases=frases, fin_voz=round(cur, 3))
@@ -122,7 +124,7 @@ for k in range(len(escenas) - 1):
     trans.append(dict(t=b, t0=round(t0, 4), t1=round(t0 + d, 4), tipo=tipo,
                       de=escenas[k]["id"], a=escenas[k + 1]["id"]))
     # la transición no debe pisar voz (cada clip trae 0.12 s de cola silenciosa)
-    assert trans[-1]["t0"] >= escenas[k]["fin_voz"] - 0.15, (tipo, trans[-1]["t0"], escenas[k]["fin_voz"])
+    assert trans[-1]["t0"] >= escenas[k]["fin_voz"] - 0.15 - 1e-3, (tipo, trans[-1]["t0"], escenas[k]["fin_voz"])
     assert trans[-1]["t1"] <= escenas[k + 1]["frases"][0]["t0"] + 0.35, (tipo,)
 
 for e in escenas:

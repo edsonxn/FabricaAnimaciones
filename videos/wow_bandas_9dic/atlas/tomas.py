@@ -547,8 +547,9 @@ capas = [dict(tipo="mapa", textura=HJ4, segs=64, relieve=0, orla=.3, falda="#0d0
               op=[[tDe + .5, 1], [tDe + 1.3, 0]], estrella=True),
          polvo(tEn, .6, u=CEL[0], v=CEL[1], radio=.016, n=22, trozos=0, tam=.9, vel=.6, sube=.5, semilla=31),
          # ★ «diez mil años»: el bosque crece alrededor (fuera de los sellos, las letras, el río y las ruinas) y se REBOBINA
+         # 4-dic (revisar-master #1): #2f5a2a a .5 se leía como ~100 manchas negras sobre el mapa → verde medio y más grandes
          dict(tipo="arboles", poligono=_circ(CEL, 7.0), huecos=[LETRAS_CI, _circ(CEL, 4.0, 24), RIO_CI, RUINAS_CI],
-              n=100, tam=.5, semilla=17, color="#2f5a2a", crecer=[tDi - .05, tAn + .9], op=[[tDe + .3, 1], [tDe + 1.4, 0]],
+              n=100, tam=.62, semilla=17, color="#6f9e48", crecer=[tDi - .05, tAn + .9], op=[[tDe + .3, 1], [tDe + 1.4, 0]],
               estrella=True),
          # «Malfurion encerró»: el sello dorado del druida se estampa sobre el verde, girando al revés, con una nova
          dict(tipo="sello", u=CEL[0], v=CEL[1], radio=3.6, color="#f2dc7a", t0=tEo - .15, dur=.7, gira=-4, semilla=8,

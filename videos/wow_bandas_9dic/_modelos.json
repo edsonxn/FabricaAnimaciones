@@ -1,0 +1,194 @@
+{
+ "onyxia": {
+  "npc": 10184,
+  "env": "forever",
+  "model": 8570,
+  "nombre_en": "Onyxia"
+ },
+ "lady_prestor": {
+  "npc": 1749,
+  "env": "forever",
+  "model": 8769,
+  "nombre_en": "Lady Katrana Prestor"
+ },
+ "nefarian": {
+  "npc": 11583,
+  "env": "forever",
+  "model": 11380,
+  "nombre_en": "Nefarian"
+ },
+ "drakkisath": {
+  "npc": 10363,
+  "env": "forever",
+  "model": 10115,
+  "nombre_en": "General Drakkisath"
+ },
+ "argelmach": {
+  "npc": 8983,
+  "env": "forever",
+  "model": 8759,
+  "nombre_en": "Golem Lord Argelmach"
+ },
+ "forjainquina": {
+  "npc": 9033,
+  "env": "forever",
+  "model": 8756,
+  "nombre_en": "General Angerforge"
+ },
+ "rend": {
+  "npc": 10429,
+  "env": "forever",
+  "model": 9778,
+  "nombre_en": "Warchief Rend Blackhand"
+ },
+ "omokk": {
+  "npc": 9196,
+  "env": "forever",
+  "model": 11565,
+  "nombre_en": "Highlord Omokk"
+ },
+ "voone": {
+  "npc": 9237,
+  "env": "forever",
+  "model": 9733,
+  "nombre_en": "War Master Voone"
+ },
+ "vermiothalak": {
+  "npc": 9568,
+  "env": "forever",
+  "model": 8711,
+  "nombre_en": "Overlord Wyrmthalak"
+ },
+ "windsor": {
+  "npc": 9682,
+  "env": "forever",
+  "model": 9052,
+  "nombre_en": "Marshal Reginald Windsor"
+ },
+ "windsor_escolta": {
+  "npc": 12580,
+  "env": "forever",
+  "model": 9052,
+  "nombre_en": "Reginald Windsor"
+ },
+ "maxwell": {
+  "npc": 9560,
+  "env": "forever",
+  "model": 8685,
+  "nombre_en": "Marshal Maxwell"
+ },
+ "rowe": {
+  "npc": 17804,
+  "env": "forever",
+  "model": 17250,
+  "nombre_en": "Squire Rowe"
+ },
+ "aruspice": {
+  "npc": 10664,
+  "env": "forever",
+  "model": 6373,
+  "nombre_en": "Scryer"
+ },
+ "somnus": {
+  "npc": 12900,
+  "env": "forever",
+  "model": 7553,
+  "nombre_en": "Somnus"
+ },
+ "chronalis": {
+  "npc": 8197,
+  "env": "forever",
+  "model": 6370,
+  "nombre_en": "Chronalis"
+ },
+ "axtroz": {
+  "npc": 12899,
+  "env": "forever",
+  "model": 12821,
+  "nombre_en": "Axtroz"
+ },
+ "dientegore": {
+  "npc": 9077,
+  "env": "forever",
+  "model": 8331,
+  "nombre_en": "Warlord Goretooth"
+ },
+ "myranda": {
+  "npc": 11872,
+  "env": "forever",
+  "model": 11800,
+  "nombre_en": "Myranda the Hag"
+ },
+ "brasaliza": {
+  "npc": 10321,
+  "env": "forever",
+  "model": 6374,
+  "nombre_en": "Emberstrife"
+ },
+ "malfurion": {
+  "npc": 15362,
+  "env": "forever",
+  "model": 15399,
+  "nombre_en": "Malfurion Stormrage"
+ },
+ "thera": {
+  "npc": 268606,
+  "env": "forever",
+  "model": 145525,
+  "nombre_en": "Thera Duskwhisper"
+ },
+ "nelanna": {
+  "npc": 266861,
+  "env": "forever",
+  "model": 144275,
+  "nombre_en": "Nelanna Keeneye"
+ },
+ "illidan": {
+  "npc": 22917,
+  "env": "retail",
+  "model": 21135,
+  "nombre_en": "Illidan Stormrage"
+ },
+ "maiev": {
+  "npc": 23197,
+  "env": "retail",
+  "model": 21349,
+  "nombre_en": "Maiev Shadowsong"
+ },
+ "alamuerte": {
+  "npc": 46471,
+  "env": "retail",
+  "model": 35435,
+  "nombre_en": "Deathwing"
+ },
+ "alamuerte_2": {
+  "npc": 56173,
+  "env": "retail",
+  "model": 39355,
+  "nombre_en": "Deathwing"
+ },
+ "archimonde": {
+  "npc": 17968,
+  "env": "retail",
+  "model": 20939,
+  "nombre_en": "Archimonde"
+ },
+ "nazgrim": {
+  "npc": 71515,
+  "env": "retail",
+  "model": 48995,
+  "nombre_en": "General Nazgrim"
+ },
+ "nozdormu": {
+  "npc": 55624,
+  "env": "retail",
+  "model": 38754,
+  "nombre_en": "Nozdormu"
+ },
+ "nozdormu_2": {
+  "npc": 15185,
+  "env": "retail",
+  "model": 6370,
+  "nombre_en": "Brood of Nozdormu"
+ }
+}

@@ -874,7 +874,11 @@ def _video_cuadros(c, bs, f0, f1, total, borrador, capa, fund0, cv2, ff, prog, t
                 if c.get("transicion") == "slideleft":      # motor yt (Warcraft): el clip nuevo empuja al anterior hacia la izquierda
                     import numpy as np
                     d = int(round(u * W))
-                    img = np.concatenate([prev.cuadro(t)[:, d:], img[:, :d]], axis=1) if 0 < d < W else img
+                    # 3-dic (revisar-master wow_bandas_9dic): con d = 0 salía UN cuadro del clip nuevo entero antes del empuje
+                    if d <= 0:
+                        img = prev.cuadro(t)
+                    elif d < W:
+                        img = np.concatenate([prev.cuadro(t)[:, d:], img[:, :d]], axis=1)
                 else:
                     img = cv2.addWeighted(prev.cuadro(t), 1 - u, img, u, 0)
             else:

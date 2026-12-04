@@ -340,12 +340,16 @@ def _mk(marcas, i, defecto):
     return marcas[i] if i < len(marcas) else defecto
 
 
-def _sello(im, texto, cx, cy, u, color, tam=40, ang=-6):
-    """Sello de goma que cae girado y rebota (u = s desde su marca)."""
+def _sello(im, texto, cx, cy, u, color, tam=40, ang=-6, ancho_max=None):
+    """Sello de goma que cae girado y rebota (u = s desde su marca). ancho_max: se achica hasta caber (2-dic-2026)."""
     if u <= 0:
         return
     f = fuente("negra", tam)
     tw = int(ImageDraw.Draw(im).textlength(texto, font=f))
+    while ancho_max and tw + 60 > ancho_max and tam > 16:
+        tam -= 2
+        f = fuente("negra", tam)
+        tw = int(ImageDraw.Draw(im).textlength(texto, font=f))
     capa = Image.new("RGBA", (tw + 60, tam + 44), (0, 0, 0, 0))
     d = ImageDraw.Draw(capa)
     d.rounded_rectangle((4, 4, capa.width - 5, capa.height - 5), 10, outline=color + (255,), width=5)
@@ -2428,7 +2432,12 @@ def relevo(sale, entra, lema, ico_sale=None, ico_entra=None, ancho=880):
                 d.ellipse((x2 - ra, cy - ra, x2 + ra, cy + ra), outline=ORO_T + (int(220 * (1 - de / .7)),), width=4)
             x0 = x2 + r + 34
             _texto(d, (x0, M + 54), "NARRA", fuente("sans", 24), GRIS, "lm", 255 * _eo(de / .4))
-            f = fuente("serif", 54)
+            # el nombre se AJUSTA al ancho de la placa (3-dic-2026: «EL HUMANO TRAS EL TELÓN» salía cortado en «EL HUMANO TRA»);
+            # tope 54 px, piso 34 px; si ni así cabe, el que llama pasa un `ancho` mayor
+            tam = 54
+            while tam > 34 and d.textlength(entra.upper(), font=fuente("serif", tam)) > M + ancho - 28 - x0:
+                tam -= 2
+            f = fuente("serif", tam)
             tr = 22 * (1 - _eo(de / .8))
             x = x0
             for ch in entra.upper():
@@ -2803,6 +2812,14 @@ def gema(titulo, fragmentos, gema_, destino=None, ancho=1500):
                 d.rounded_rectangle((x - 75 * (1 - .25 * mov), y - 75 * (1 - .25 * mov), x + 75 * (1 - .25 * mov), y + 75 * (1 - .25 * mov)),
                                     10, outline=VIOLETA + (255,), width=4)
                 _texto(d, (x, y + 108), gema_[1].upper(), fuente("serif", 36), (215, 170, 255), "mm", 255 * _eo(ug / .4))
+                if mov > 0:                              # la receta queda a la izquierda: 5 fragmentos = la gema (2-dic: se veía vacío)
+                    paso_f = min(84, (x - 75 - 70 - (M + 70)) / max(1, n))
+                    for k, (src, nom) in enumerate(fragmentos):
+                        fx_ = M + 70 + paso_f * (k + .5)
+                        _pegar(im, _src(src, int(paso_f - 14)), fx_, y, _pop(mov - k * .06, .3), mov)
+                    d = ImageDraw.Draw(im)
+                    _texto(d, (M + 70 + paso_f * n / 2, y + 74), f"{n} FRAGMENTOS", fuente("sans", 24), BLANCO, "mm", 255 * mov)
+                    _texto(d, (x - 75 - 36, y), "=", fuente("serif", 60), ORO_T, "mm", 255 * mov)
         if destino and dt >= t[n + 1]:
             u = dt - t[n + 1]
             px, py = 26 + ancho - 230, gy
@@ -2844,7 +2861,7 @@ def reputacion(titulo, faccion, premio=None, sube=None, niveles=("NEUTRAL", "AMI
       meta   · el rango `meta` se enciende en oro con una bandera y la burbuja `pregunta` (y `nota_meta` debajo)
       sello  · `sello` rojo (texto corto) que cae sobre la barra.
     Solo dibuja lo que la voz dice: nunca cifras de reputación que nadie publicó."""
-    h = 520
+    h = 520 + (78 if sello and nota_meta else 0)        # con nota y sello, el sello va en su fila (2-dic: tapaba la barra)
     nv = len(niveles)
     bx0, bx1 = 26 + 60, 26 + ancho - (440 if premio else 60)
     by, bh = 26 + 230, 46
@@ -2944,7 +2961,7 @@ def reputacion(titulo, faccion, premio=None, sube=None, niveles=("NEUTRAL", "AMI
             if len(premio) > 2 and premio[2]:
                 _texto(d, (px, py + 100 + 36 * len(lin)), premio[2], fuente("sans", 23), BLANCO, "mm", a)
         if sello and dt >= t.get("sello", 1e9):
-            _sello(im, sello, bx0 + (bx1 - bx0) * .5, by + bh / 2, dt - t["sello"], ROJO, 40, ang=-5)
+            _sello(im, sello, bx0 + (bx1 - bx0) * .62, by + bh + (196 if nota_meta else 30), dt - t["sello"], ROJO, 34, ang=-4)
         return _salida(im, dt)
     return fn
 
@@ -2964,6 +2981,10 @@ def fases(retrato, nombre, fases_, activa, vida0=None, sello=None, ancho=1640):
     v_ini = ini[activa] if vida0 is None else vida0
     n = len(fases_)
     cw = (ancho - 120 - (n - 1) * 24) / n
+    _d = ImageDraw.Draw(Image.new("L", (4, 4)))
+    tam_h = 31                                           # las habilidades caben en su carta (hoja 2-dic: se salían)
+    while tam_h > 20 and max([_d.textlength(x, font=fuente("sans", tam_h)) for f in fases_ for x in f.get("habs", [])] or [0]) > cw - 84:
+        tam_h -= 1
 
     def fn(dt, dur, marcas):
         nh = len(fases_[activa].get("habs", []))
@@ -3035,12 +3056,12 @@ def fases(retrato, nombre, fases_, activa, vida0=None, sello=None, ancho=1640):
                     a = 255 * _eo(uj / .3)
                     dxj = 30 * (1 - _eo(uj / .35))
                     d.ellipse((x0 + 26 + dxj, yj - 8, x0 + 42 + dxj, yj + 8), fill=ROJO + (int(a),))
-                    _texto(d, (x0 + 56 + dxj, yj), hab, fuente("sans", 31), BLANCO, "lm", a)
+                    _texto(d, (x0 + 56 + dxj, yj), hab, fuente("sans", tam_h), BLANCO, "lm", a)
         if sello:
             ts = t[nh + 1]
             if dt >= ts:
                 x0 = M + 60 + activa * (cw + 24)
-                _sello(im, sello, x0 + cw / 2, M + h - 76, dt - ts, ROJO, 30, ang=-5)
+                _sello(im, sello, x0 + cw / 2, M + h - 76, dt - ts, ROJO, 30, ang=-5, ancho_max=cw - 40)
         return _salida(im, dt)
     return fn
 
@@ -3153,6 +3174,6 @@ def sellos(titulo, n, hitos=None, nueva=None, remate=None, lacre=(150, 22, 26), 
                 _texto(d, (x, y + 54), "NUEVA", fuente("negra", 22), BLANCO, "mm", a)
                 _halo(im, x, y, 60, (255, 220, 100), .35 + .2 * math.sin(dt * 5))
         if remate and dt >= t[3]:
-            _sello(im, remate, M + ancho / 2, M + h - 70, dt - t[3], ROJO, 40, ang=-4)
+            _sello(im, remate, M + ancho * .80, M + h - 70, dt - t[3], ROJO, 40, ang=-4)   # a la derecha: al centro tapaba un hito (2-dic)
         return _salida(im, dt)
     return fn

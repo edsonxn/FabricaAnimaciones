@@ -1,0 +1,1251 @@
+{
+ "_nota": "FASE 1 del subagente A (2-dic-2026, wow_bandas_9dic): fuentes de YouTube MIRADAS y VETADAS por escena del guion →",
+ "trailer_SiSLScfbQmQ": {
+  "nota": "Hoja cada 2 s (previews/_cand/_h_SiSLScfbQmQ_*.jpg) + subtítulos (_subs/SiSLScfbQmQ.en.txt). Los tiempos del brief (0:28-1:11 / 1:11-1:30 / 1:30-2:02) eran de la narración; la IMAGEN va así:",
+  "0-27": "montaje: Hyjal, entrada nevada, telarañas, cueva helada, salón del trono de Ventormenta (20), gnomo con tigre (24-25)",
+  "28-31": "rótulo «BARROW DEEPS / LEVEL 60» sobre la entrada nevada (no usar el rótulo)",
+  "32-69": "CAVERNAS: entrada 32-35/64, prisión 36, gigante 38, PUERTA 40-47 y 66-68, túnel y portal 48-52, cristal morado 54-56, furbolgs y hipogrifo 58, pasillo de raíces 60-62",
+  "70-73": "rótulo «HYJAL SUMMIT / LEVEL 60»",
+  "74-89": "CIMA HYJAL: Nordrassil luminoso 74, templete 76-78, ruinas y ancestros 80-89 (narración del Rey Salvaje 76-89)",
+  "90-95": "LADY PRESTOR, Bolvar y Anduin en el salón del trono (90-93), salón vacío 94",
+  "96-101": "boca de la guarida; 98-101 rótulo «ONYXIA'S LAIR / LEVEL 60»",
+  "102-121": "ONYXIA: alas 102-105, nidos 106-107, huevos en el túnel 108-110, cabeza 112, lava 114-115, aliento 116-117, en el aire 119-121",
+  "122-140": "montaje final (pasillo de raíces, araña, Hyjal, grupo, pasillo con portal); 136-140 «get raid ready»",
+  "142-170": "logo WoW Forever / PLAY NOW: NO USAR"
+ },
+ "sin_buen_candidato": {
+  "t_puerta_estatuilla": "estatuilla de búho con ojos de zafiro: no hay video → pegatina con el ícono/modelo de Wowhead o Flow «RECREACIÓN».",
+  "t_puerta_anillos": "los 4 anillos de los Vigías: sin video → tarjetas de Wowhead (tooltips).",
+  "t_puerta_umbrinoth": "Umbrinoth (demonio con dos colmillos de Sombrallama): sin video ni modelo visto → Flow «RECREACIÓN» o pegatina con el ícono de los colmillos.",
+  "t_puerta_broche": "Broche de los Celadores: el tráiler solo lo nombra (56-61) mientras se ve el cristal morado; el objeto en sí → tooltip/ícono de Wowhead.",
+  "t_lore_maiev": "Maiev NO sale en «Hermanos de sangre» (la misión la vigilan carceleras sin nombre). Para nombrar a Maiev: cinemática oficial (p. ej. «Harbingers - Illidan» mUfOIvlC6Eo, sin mirar) o pegatina. No hay clip mirado.",
+  "t_lore_vigias": "los Vigías (Watchers) de Forever no se distinguen en ningún clip; en WC3 hay carceleras en la misión pero no las identifiqué cuadro a cuadro → usar LO 1647-1656 (prisión) + pegatina.",
+  "h_rey_amuleto": "Amuleto del Rey Salvaje / «cieraguiloso» y el legendario Taldramir: solo texto de los archivos → tooltip de Wowhead o Flow «RECREACIÓN».",
+  "h_donde_guardian": "el guardián antiguo de la puerta de la Cima: nadie lo ha visto → LO 1623-1629 (gigante) como «lo que enseñó Blizzard» o Flow.",
+  "h_donde_vuelo": "Bluebell y Fayran Elthas por nombre: los videos de maestros de vuelo (Bue, Thanu) no rotulan cuál es cuál; mirar a tamaño real en la fase 2.",
+  "o_alianza1_helendis": "Helendis Rivacuerno y su misión: sin clip; la Vigilia de Morgan sí (Bue 45 s). Dragauros/vermintes negros de las Estepas: sin clip limpio.",
+  "o_alianza1_solomon_bolvar": "Solomon en persona y Bolvar diciendo que no: sin clip propio (Bue 10-23 = ayuntamiento). Para Bolvar: TR 90-93.",
+  "o_alianza1_maxwell": "Mariscal Maxwell: sin clip.",
+  "o_alianza2_windsor_celda": "Windsor preso en su celda de Roca Negra: no lo encontré limpio (Bue TIuUjzYIdOM 267-1464 recorre Roca Negra; Nul78umtW2g «Marshal Windsor Location» sin mirar).",
+  "o_alianza2_argelmach": "Argelmach/Forjainquina: solo F6US--kP-Nk (VETADO, retail). Usar Roca Negra genérica de DankeyKong.",
+  "o_alianza2_sello": "Sello de ascensión: sin clip (HRL5jk-8aag vetado: servidor 1.12 + rótulos).",
+  "o_horda_goretooth": "Señor de la guerra Dientegore por nombre: 792twKxGAEc 52-60 enseña un orco en la tienda de Kargath (no lo rotula); Sangre y truenos es misión nueva de Forever → sin clip.",
+  "o_horda_omokk_voone": "Omokk y Voone: solo Coh9FemsNv0 (rótulos amarillos del creador) → pegatina o LBRS genérico.",
+  "o_horda_eitrigg": "Eitrigg: sin clip (búsquedas = Retail/BfA).",
+  "o_horda_rend": "Rend Puño Negro: O9Gkb73SCuE (UI cargada, marca de web) y Yt7g6oVYDYM/VLER2TftKn8 sin mirar; DankeyKong UBRS Forever HSpOGLNdPkQ pendiente de ubicar el tramo.",
+  "o_horda_myranda": "Myranda: JEgZNLpsJtc 7-14 es oscuro y con ventana de misión → pegatina de su modelo si no basta.",
+  "o_fases_audio_crias": "«muchas crías, encárguense» = Onyxia Wipe Animation RlLl6bBq584 (169-172 «many whelps… handle it»): VETADO como imagen (dibujos y fotos de personas) y su 166,5 ya se usó en wow_jugadores_rompieron → no reciclar. Alternativa real: 1Eb3E24FQ3c 1501 («whelps incoming», otro líder).",
+  "o_fases_fases_exactas": "Fase 3 (rugido/miedo con temblor) y aliento profundo cruzando la sala: no lo pude aislar cuadro a cuadro en Classic (cULw3cMPvPs 416-432 = fuego en el suelo, 456 = bola de fuego en el aire). 3Fv45TpyIBI (aliento profundo) trae un DIAGRAMA encima → solo 8-27 sin diagrama. Flow o mapa 3D de la sala para el aliento en línea recta.",
+  "prep_consumibles": "pociones/comida/vendas en Forever: todo lo encontrado son LÁMINAS (Recoil Mojo, Bellocke) → pegatinas de íconos (Wowhead) sobre gameplay."
+ },
+ "reciclar_evitar": {
+  "uQuKE0KDgiM": [
+   20,
+   22.3,
+   60,
+   67.3,
+   95,
+   100,
+   106.3,
+   140,
+   149.1,
+   160
+  ],
+  "xXaXYxcbA6A": "40, 104.3, 105, 134.7, 150, 170.6, 182.9 usados → el Árbol del Mundo en tormenta (≈162) cae a < 15 s: NO",
+  "dvueCoFTkCk": "60, 60.7, 85, 90.4, 99.5, 125.7, 128, 145, 188, 212.8 usados → 135 (Hyjal) y 156 (elfa) NO; 230-250 libre",
+  "n2Wg46fwmb0": "usado hasta 1300 (otros videos); el bloque de bandas 1617-1773 está libre",
+  "cULw3cMPvPs": "30,100,150,250,300,334,400,453.4,480,500,550,600,601.1,700,750 usados → ventanas libres: 0-14, 45-85, 115-135, 165-235, 265-285, 349-385, 415-438, 515-535, 565-585, 616-685, 715-735, 765-819",
+  "84Nyu57rqCc": [
+   40
+  ],
+  "_r_TqtE2XlI": [
+   40
+  ],
+  "xFGcTAOoAcM": [
+   5,
+   30
+  ],
+  "pwWw_0IL-l8": [
+   20,
+   40,
+   60,
+   90,
+   120,
+   150
+  ],
+  "TIuUjzYIdOM": [
+   400,
+   600,
+   1200,
+   1300,
+   1800,
+   2000,
+   2300
+  ],
+  "WWUxcpmAexg": [
+   600,
+   1500,
+   3000
+  ],
+  "5bSGHYQTbQQ": [
+   1500,
+   2000,
+   2500,
+   3000
+  ],
+  "1Eb3E24FQ3c": [
+   639,
+   1377,
+   1464.4,
+   1974.6
+  ],
+  "IMRKnrIj8b8": [
+   60.3
+  ],
+  "fyACirXi3gg": [
+   60
+  ],
+  "jMDtrmb6hf4": [
+   345.3,
+   474.5
+  ],
+  "u2cfEH4Tjm0": [
+   30
+  ],
+  "RlLl6bBq584": [
+   20,
+   166.5
+  ],
+  "MyRgF07MnU0": [
+   99.3,
+   145.4,
+   160.3
+  ]
+ },
+ "idioma": "Todo en inglés (cliente/narración) o sin texto. Español: kjOYFDHIAdc (Mr. Acheee, sintonización de Onyxia) sin mirar. Warcraft III: Reforged (dd5-z7d9X0M, T5-KeKoYGPs, G-fgM_Mc5Hw, WzLcIMcgPSE) y clásico (Pc9FRSHnrFE, 8Kghg1jvPa8).",
+ "intro": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 0.0,
+   "hasta": 3.0,
+   "que_se_ve": "héroe en armadura dorada sobre una loma nevada del Hyjal, atardecer rosa (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 4.0,
+   "hasta": 6.0,
+   "que_se_ve": "estatua élfica con cuernos a la entrada nevada de las Cavernas (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 6.0,
+   "hasta": 9.0,
+   "que_se_ve": "torre élfica en la cumbre (6) y boca de la guarida con colmillos (8) (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1623.0,
+   "hasta": 1628.0,
+   "que_se_ve": "banda de Forever peleando contra un gigante de corteza en la nieve del Hyjal (oficial, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1635.0,
+   "hasta": 1640.0,
+   "que_se_ve": "Onyxia de pie en su guarida de lava (oficial, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 102.0,
+   "hasta": 106.0,
+   "que_se_ve": "Onyxia despliega las alas en el centro de la guarida (limpio)"
+  }
+ ],
+ "t_donde": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 32.0,
+   "hasta": 36.0,
+   "que_se_ve": "fachada élfica de la entrada a las Cavernas del Túmulo en la nieve (Cuna del Invierno), sin rótulo (28-31 trae «BARROW DEEPS LEVEL 60»)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 64.0,
+   "hasta": 66.0,
+   "que_se_ve": "otra vez la entrada nevada, plano general (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1641.0,
+   "hasta": 1646.0,
+   "que_se_ve": "rótulo «BARROW DEEPS» + portal verde en un tronco: una de las entradas (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dvueCoFTkCk",
+   "desde": 240.0,
+   "hasta": 244.0,
+   "que_se_ve": "entrada nevada de las Cavernas (240-242) y portal verde en la cueva helada (244) (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qzl0dQ_tRR4",
+   "desde": 16.0,
+   "hasta": 20.0,
+   "que_se_ve": "beta: entrada élfica en la nieve vista desde lejos (exploración, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Q4iLOomvXcM",
+   "desde": 1597.0,
+   "hasta": 1606.0,
+   "que_se_ve": "Cuna del Invierno en Forever: nieve rosada y pinos (cazador, sin comentario, interfaz completa)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Q4iLOomvXcM",
+   "desde": 2788.0,
+   "hasta": 2797.0,
+   "que_se_ve": "Cuna del Invierno: poblado nevado (Vista Eterna) (sin comentario)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8KI_IolT15k",
+   "desde": 50.0,
+   "hasta": 60.0,
+   "que_se_ve": "camino nevado de Cuna del Invierno hacia el Hyjal (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8KI_IolT15k",
+   "desde": 202.0,
+   "hasta": 212.0,
+   "que_se_ve": "túnel/cueva entre Cuna del Invierno y el Hyjal (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=84Nyu57rqCc",
+   "desde": 25.0,
+   "hasta": 34.0,
+   "que_se_ve": "Monte Hyjal en Forever: raíces gigantes y agua con luciérnagas (limpio; 40 usado en otro video)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RztAP5jtsSs",
+   "desde": 235.0,
+   "hasta": 244.0,
+   "que_se_ve": "Bastión Faucenegra por dentro: grupo contra furbolgs (DankeyKong, sin comentario, oscuro)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RztAP5jtsSs",
+   "desde": 1288.0,
+   "hasta": 1297.0,
+   "que_se_ve": "Faucenegra: túneles y furbolgs (sin comentario)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RztAP5jtsSs",
+   "desde": 2166.0,
+   "hasta": 2175.0,
+   "que_se_ve": "Faucenegra: «Blackmaw Behemoth», tramo final de la mazmorra (sin comentario)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WWUxcpmAexg",
+   "desde": 1790.0,
+   "hasta": 1799.0,
+   "que_se_ve": "Profundidades de Roca Negra en Forever, pasillos enanos (para «más terreno que Roca Negra»; 600/1500/3000 usados en otros videos)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WWUxcpmAexg",
+   "desde": 3934.0,
+   "hasta": 3943.0,
+   "que_se_ve": "Profundidades de Roca Negra, otra sala (sin comentario)"
+  }
+ ],
+ "t_lore": [
+  {
+   "url": "https://www.youtube.com/watch?v=dd5-z7d9X0M",
+   "desde": 1692.0,
+   "hasta": 1700.0,
+   "que_se_ve": "Warcraft III Reforged, Hermanos de sangre: la celda de Illidan, rejas con luz verde, antorchas",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dd5-z7d9X0M",
+   "desde": 1720.0,
+   "hasta": 1730.0,
+   "que_se_ve": "WC3 Reforged: primer plano de la jaula de Illidan tras las rejas",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dd5-z7d9X0M",
+   "desde": 1756.0,
+   "hasta": 1766.0,
+   "que_se_ve": "WC3 Reforged: Illidan fuera de la celda; diálogo con retrato de Malfurion abajo",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dd5-z7d9X0M",
+   "desde": 1588.0,
+   "hasta": 1600.0,
+   "que_se_ve": "WC3 Reforged: el túmulo, salas de piedra bajo tierra (gameplay con consola)",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Pc9FRSHnrFE",
+   "desde": 2176.0,
+   "hasta": 2186.0,
+   "que_se_ve": "Warcraft III clásico: la jaula de Illidan de cerca, barrotes verdes",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Pc9FRSHnrFE",
+   "desde": 2158.0,
+   "hasta": 2170.0,
+   "que_se_ve": "WC3 clásico: Tyrande ante la celda (escena con diálogo abajo)",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Pc9FRSHnrFE",
+   "desde": 731.0,
+   "hasta": 740.0,
+   "que_se_ve": "WC3 clásico: salas del Túmulo con columnas y braseros",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1647.0,
+   "hasta": 1656.0,
+   "que_se_ve": "las Cavernas en Forever: sala de la prisión y figura encapuchada; 1650 puerta ornamentada (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1686.0,
+   "hasta": 1689.0,
+   "que_se_ve": "suelo de piedra con runas azules en forma de constelación (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 35.5,
+   "hasta": 37.5,
+   "que_se_ve": "interior oscuro de la prisión, pasarela y columnas (limpio)"
+  }
+ ],
+ "t_jefes": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 21.0,
+   "hasta": 23.5,
+   "que_se_ve": "dos bestias de hielo en la cueva helada (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 12.0,
+   "hasta": 17.0,
+   "que_se_ve": "cueva con telarañas y hongos verdes (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 37.0,
+   "hasta": 39.5,
+   "que_se_ve": "gigante de piedra y hielo en la cueva (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 54.0,
+   "hasta": 57.0,
+   "que_se_ve": "elemental de cristal morado entre cristales (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 58.0,
+   "hasta": 60.0,
+   "que_se_ve": "furbolgs junto a un hipogrifo blanco caído (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 60.0,
+   "hasta": 63.0,
+   "que_se_ve": "criatura en un pasillo de raíces con antorchas (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1662.0,
+   "hasta": 1666.0,
+   "que_se_ve": "cueva de estalactitas de hielo sobre una bestia cornuda (la narración lo dice en 1661-1665)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1674.0,
+   "hasta": 1677.0,
+   "que_se_ve": "camino en espiral de hongos (narración: «large fungal path»)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1677.0,
+   "hasta": 1680.0,
+   "que_se_ve": "araña gigante en su red (narración: «eight-legged legend»)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1680.0,
+   "hasta": 1683.0,
+   "que_se_ve": "cristales morados (oficial)"
+  }
+ ],
+ "t_puerta": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 40.0,
+   "hasta": 47.0,
+   "que_se_ve": "la PUERTA enorme: arco élfico con gárgolas en la oscuridad (narración «massive door» 40-44; limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 66.0,
+   "hasta": 70.0,
+   "que_se_ve": "la misma puerta, plano frontal (limpio; 70 entra el rótulo HYJAL)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 48.0,
+   "hasta": 53.0,
+   "que_se_ve": "túnel oscuro con un orbe de luz al fondo y portal verde en la cueva (narración: «five bosses» 47-50)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 53.0,
+   "hasta": 57.0,
+   "que_se_ve": "cristal morado: «cada uno de los cinco primeros jefes suelta un fragmento» (narración 53-56)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1650.0,
+   "hasta": 1653.0,
+   "que_se_ve": "puerta ornamentada rosa y piedra (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dvueCoFTkCk",
+   "desde": 246.0,
+   "hasta": 249.0,
+   "que_se_ve": "túnel de piedra que acaba en una puerta (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qzl0dQ_tRR4",
+   "desde": 66.0,
+   "hasta": 75.0,
+   "que_se_ve": "beta: cuevas heladas profundas (exploración de los archivos)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qzl0dQ_tRR4",
+   "desde": 91.0,
+   "hasta": 100.0,
+   "que_se_ve": "beta: rincón de la cueva con cristales azules (exploración)"
+  }
+ ],
+ "h_donde": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 74.0,
+   "hasta": 79.0,
+   "que_se_ve": "la cumbre del Hyjal: tronco luminoso de Nordrassil, árboles secos y un templete (limpio; 72 trae el rótulo)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 80.0,
+   "hasta": 85.0,
+   "que_se_ve": "ruinas élficas con un árbol en la torre y ancestros (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1693.0,
+   "hasta": 1697.0,
+   "que_se_ve": "la cumbre nevada con una criatura de roca; el rótulo «HYJAL SUMMIT» va en 1689-1692 (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1746.0,
+   "hasta": 1757.0,
+   "que_se_ve": "panorámicas del Hyjal en Forever: puente élfico, torre, cascada nevada (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IG-ZNE0Z01Y",
+   "desde": 24.0,
+   "hasta": 32.0,
+   "que_se_ve": "Bue: maestro de vuelo del Monte Hyjal (Forever) y el mapa de la zona 33-43 (62 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VKj1kUe_xXA",
+   "desde": 8.0,
+   "hasta": 22.0,
+   "que_se_ve": "maestros de vuelo del Monte Hyjal en Forever (87 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=84Nyu57rqCc",
+   "desde": 99.0,
+   "hasta": 108.0,
+   "que_se_ve": "Hyjal en Forever: árbol colosal y luz rosada (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=84Nyu57rqCc",
+   "desde": 136.0,
+   "hasta": 145.0,
+   "que_se_ve": "Hyjal: ruinas élficas en el bosque (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=84Nyu57rqCc",
+   "desde": 211.0,
+   "hasta": 220.0,
+   "que_se_ve": "Hyjal: senderos y pinos (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=slCPddt5YsQ",
+   "desde": 56.0,
+   "hasta": 70.0,
+   "que_se_ve": "SOLO para «la versión de Cataclysm»: el Hyjal ardiendo visto desde un dragón (Cataclysm)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=slCPddt5YsQ",
+   "desde": 147.0,
+   "hasta": 156.0,
+   "que_se_ve": "Cataclysm: poblado élfico verde del Hyjal (para la comparación)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1704.0,
+   "hasta": 1712.0,
+   "que_se_ve": "bosque con niebla del Hyjal (narración: «thick mist») (oficial)"
+  }
+ ],
+ "h_lore": [
+  {
+   "url": "https://www.youtube.com/watch?v=T5-KeKoYGPs",
+   "desde": 4.0,
+   "hasta": 16.0,
+   "que_se_ve": "WC3 Reforged, final elfo: Archimonde trepa Nordrassil al atardecer (cinemática)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=T5-KeKoYGPs",
+   "desde": 40.0,
+   "hasta": 52.0,
+   "que_se_ve": "WC3 Reforged: los fuegos fatuos rodean el Árbol del Mundo (cinemática)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=T5-KeKoYGPs",
+   "desde": 56.0,
+   "hasta": 72.0,
+   "que_se_ve": "WC3 Reforged: Archimonde destruido por la explosión (cinemática)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=T5-KeKoYGPs",
+   "desde": 76.0,
+   "hasta": 82.0,
+   "que_se_ve": "WC3 Reforged: Nordrassil quemado tras el sacrificio (cinemática)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=T5-KeKoYGPs",
+   "desde": 104.0,
+   "hasta": 116.0,
+   "que_se_ve": "WC3 Reforged: el bosque del Hyjal en calma (cinemática)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8Kghg1jvPa8",
+   "desde": 16.0,
+   "hasta": 28.0,
+   "que_se_ve": "WC3 clásico: la misma cinemática «Eternity's End»"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=G-fgM_Mc5Hw",
+   "desde": 2740.0,
+   "hasta": 2750.0,
+   "que_se_ve": "WC3 Reforged, Batalla del Monte Hyjal: Archimonde (gigante morado) en la partida (gameplay con consola)",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=G-fgM_Mc5Hw",
+   "desde": 808.0,
+   "hasta": 817.0,
+   "que_se_ve": "WC3 Reforged: elfos, humanos y orcos defienden la montaña (gameplay)",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WzLcIMcgPSE",
+   "desde": 1315.0,
+   "hasta": 1324.0,
+   "que_se_ve": "WC3 Reforged: Nordrassil iluminado en el motor del juego (cinemática con diálogo)",
+   "recorte": [
+    0,
+    0,
+    0,
+    0.17
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wYUa7c5Yi0A",
+   "desde": 3514.0,
+   "hasta": 3523.0,
+   "que_se_ve": "SOLO para «no es la banda de Burning Crusade»: la banda del Hyjal de TBC (raid con interfaz)"
+  }
+ ],
+ "h_jefes": [
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1713.0,
+   "hasta": 1719.0,
+   "que_se_ve": "banda contra ancestros con rayos verdes (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1719.0,
+   "hasta": 1722.0,
+   "que_se_ve": "ancianos/árboles vivientes atacando (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1725.0,
+   "hasta": 1731.0,
+   "que_se_ve": "banda entre árboles junto a un ancestro gigante (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1695.0,
+   "hasta": 1701.0,
+   "que_se_ve": "druida junto a una criatura de caparazón gigante en la nieve (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1740.0,
+   "hasta": 1745.0,
+   "que_se_ve": "elfa con armadura de garras y figura vil verde (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1758.0,
+   "hasta": 1766.0,
+   "que_se_ve": "banda avanzando entre ancestros (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 86.0,
+   "hasta": 90.0,
+   "que_se_ve": "ancestros y gigante de piedra al contraluz (limpio)"
+  }
+ ],
+ "overgear": [],
+ "burla1": [
+  {
+   "url": "https://www.youtube.com/watch?v=84Nyu57rqCc",
+   "desde": 155.0,
+   "hasta": 164.0,
+   "que_se_ve": "Hyjal: claro del bosque (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1722.0,
+   "hasta": 1725.0,
+   "que_se_ve": "nieve y ruinas del Hyjal (oficial)"
+  }
+ ],
+ "h_rey": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 76.0,
+   "hasta": 80.0,
+   "que_se_ve": "cumbre del Hyjal: «aquí tu grupo se enfrenta al Rey Salvaje» (narración 76; limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 81.0,
+   "hasta": 89.0,
+   "que_se_ve": "ancestros y gigante de corteza (narración: inmortalidad, costo devastador; limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1623.0,
+   "hasta": 1628.0,
+   "que_se_ve": "banda contra el gigante de corteza en la nieve (oficial; la narración habla de «sacred beasts»)"
+  }
+ ],
+ "o_guarida": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 96.0,
+   "hasta": 98.0,
+   "que_se_ve": "boca de la guarida con colmillos sobre la lava (96-99; 98-101 trae «ONYXIA'S LAIR LEVEL 60»)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 102.0,
+   "hasta": 106.0,
+   "que_se_ve": "Onyxia despliega las alas (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 112.0,
+   "hasta": 114.0,
+   "que_se_ve": "Onyxia de cerca, cabeza y escamas (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1766.0,
+   "hasta": 1771.0,
+   "que_se_ve": "Onyxia en su guarida (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1635.0,
+   "hasta": 1640.0,
+   "que_se_ve": "Onyxia de pie en el centro (oficial; también en intro)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dvueCoFTkCk",
+   "desde": 230.0,
+   "hasta": 238.0,
+   "que_se_ve": "la guarida: boca con colmillos y nidos (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sqoLes2qgA4",
+   "desde": 140.0,
+   "hasta": 149.0,
+   "que_se_ve": "Marjal Revolcafango de noche camino a la cueva de Onyxia (Classic Era, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sqoLes2qgA4",
+   "desde": 174.0,
+   "hasta": 183.0,
+   "que_se_ve": "la boca de la cueva de Onyxia en el marjal (Classic Era, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 0.0,
+   "hasta": 12.0,
+   "que_se_ve": "túnel de entrada de la guarida, techo de lava (Classic; 30+ usado en otros videos)"
+  }
+ ],
+ "o_prestor": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 90.0,
+   "hasta": 94.0,
+   "que_se_ve": "LADY PRESTOR en el salón del trono de Ventormenta junto a Bolvar y Anduin (tráiler oficial, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 20.0,
+   "hasta": 22.0,
+   "que_se_ve": "el salón del trono de Ventormenta con Prestor y la corte (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 312.0,
+   "hasta": 330.0,
+   "que_se_ve": "salón del trono: Lady Prestor (de rojo) ante Bolvar, guardias alrededor (Classic, sin interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 344.0,
+   "hasta": 368.0,
+   "que_se_ve": "salón del trono, la corte esperando (Classic)"
+  }
+ ],
+ "o_alianza1": [
+  {
+   "url": "https://www.youtube.com/watch?v=syt9waYjhCc",
+   "desde": 132.0,
+   "hasta": 141.0,
+   "que_se_ve": "Estepas Ardientes: cielo rojo, tierra quemada (Classic, limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=syt9waYjhCc",
+   "desde": 330.0,
+   "hasta": 339.0,
+   "que_se_ve": "Estepas Ardientes: camino de piedra (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=sUNvP3p3-NY",
+   "desde": 4.0,
+   "hasta": 17.0,
+   "que_se_ve": "Bue: la Vigilia de Morgan, empalizada en las Estepas (45 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=syt9waYjhCc",
+   "desde": 172.0,
+   "hasta": 181.0,
+   "que_se_ve": "Estepas Ardientes: campamento con fogatas (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BZOX4gIsiEs",
+   "desde": 10.0,
+   "hasta": 23.0,
+   "que_se_ve": "Bue: Villa del Lago, el ayuntamiento del Magistrado Solomon (26 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9Y-iBlc6d7I",
+   "desde": 547.0,
+   "hasta": 556.0,
+   "que_se_ve": "Villa del Lago: muelle y casas (interfaz y nombres)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 0.0,
+   "hasta": 16.0,
+   "que_se_ve": "Ventormenta: puerta de la ciudad, jinetes (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fP8ukuxpTQw",
+   "desde": 4.0,
+   "hasta": 9.0,
+   "que_se_ve": "Bue: senda a la cueva de John Andrajoso en las Estepas (44 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fP8ukuxpTQw",
+   "desde": 17.0,
+   "hasta": 30.0,
+   "que_se_ve": "Bue: cueva de John Andrajoso (44 s)"
+  }
+ ],
+ "o_alianza2": [
+  {
+   "url": "https://www.youtube.com/watch?v=WWUxcpmAexg",
+   "desde": 2326.0,
+   "hasta": 2335.0,
+   "que_se_ve": "Profundidades de Roca Negra en Forever (sin comentario)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=x0AHEGKkgps",
+   "desde": 1341.0,
+   "hasta": 1350.0,
+   "que_se_ve": "Profundidades de Roca Negra: combate en el bloque de celdas (Classic Era, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CbRnU8TeQBM",
+   "desde": 408.0,
+   "hasta": 417.0,
+   "que_se_ve": "fuga de la prisión de Roca Negra: el grupo escolta en la mazmorra (Classic, oscuro)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 24.0,
+   "hasta": 40.0,
+   "que_se_ve": "camino de entrada a Ventormenta con el grupo de la escolta (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 48.0,
+   "hasta": 64.0,
+   "que_se_ve": "La gran farsa: escolta por el puente de Ventormenta (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 176.0,
+   "hasta": 200.0,
+   "que_se_ve": "escolta por las calles de Ventormenta (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 208.0,
+   "hasta": 216.0,
+   "que_se_ve": "Windsor de cerca en la ciudad (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 240.0,
+   "hasta": 260.0,
+   "que_se_ve": "entrada al castillo de Ventormenta (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 372.0,
+   "hasta": 395.0,
+   "que_se_ve": "LADY PRESTOR SE REVELA COMO ONYXIA: aparece la dragona con las alas abiertas en el salón (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 400.0,
+   "hasta": 424.0,
+   "que_se_ve": "guardias dragonantes contra la guardia de la ciudad en el salón del trono (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=01bA-I7tnEo",
+   "desde": 4.0,
+   "hasta": 21.0,
+   "que_se_ve": "Onyxia revelada en el salón del trono, plano limpio (45 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=01bA-I7tnEo",
+   "desde": 27.0,
+   "hasta": 41.0,
+   "que_se_ve": "dragonantes caídos en el salón (45 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5DZFhW7IDLM",
+   "desde": 438.0,
+   "hasta": 447.0,
+   "que_se_ve": "salón del trono: la pelea con los dragonantes (interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OhoaxtO_ayg",
+   "desde": 83.0,
+   "hasta": 92.0,
+   "que_se_ve": "Haleh, la dragona azul, en la cumbre de Mazthoril (Cuna del Invierno; interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yxJOquelkFE",
+   "desde": 61.0,
+   "hasta": 73.0,
+   "que_se_ve": "cueva helada de Mazthoril con dragón azul (Classic, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6DesVGRMsKQ",
+   "desde": 12.0,
+   "hasta": 31.0,
+   "que_se_ve": "el General Drakkisath (dragonante rojo) al fondo de la Cumbre de Roca Negra Superior (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fyACirXi3gg",
+   "desde": 86.0,
+   "hasta": 99.0,
+   "que_se_ve": "Drakkisath en su sala, tanque de frente (Classic; 60 usado en otro video)"
+  }
+ ],
+ "gracias1": [
+  {
+   "url": "https://www.youtube.com/watch?v=CoFATv1dcrM",
+   "desde": 96.0,
+   "hasta": 112.0,
+   "que_se_ve": "grupo esperando en el puente de Ventormenta (Classic)"
+  }
+ ],
+ "o_horda": [
+  {
+   "url": "https://www.youtube.com/watch?v=792twKxGAEc",
+   "desde": 8.0,
+   "hasta": 30.0,
+   "que_se_ve": "Kargath, en las Tierras Inhóspitas: orcos de la Horda en el campamento (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=792twKxGAEc",
+   "desde": 52.0,
+   "hasta": 60.0,
+   "que_se_ve": "Kargath: el señor de la guerra en su tienda (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_7dPcK7jHug",
+   "desde": 3.0,
+   "hasta": 14.0,
+   "que_se_ve": "Bue: Kargath entre las rocas rojas (36 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GQvHAX7rd_Q",
+   "desde": 24.0,
+   "hasta": 32.0,
+   "que_se_ve": "Señor Supremo Vermiothalak en la Cumbre de Roca Negra Inferior (45 s, título 0-4)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=K-1n7XdafEE",
+   "desde": 1063.0,
+   "hasta": 1072.0,
+   "que_se_ve": "Cumbre de Roca Negra Inferior en Forever (sanador, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gd-Faatwvl0",
+   "desde": 27.0,
+   "hasta": 41.0,
+   "que_se_ve": "Orgrimmar: el Fuerte Grommash con Thrall (59 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gd-Faatwvl0",
+   "desde": 45.0,
+   "hasta": 54.0,
+   "que_se_ve": "Thrall de cerca en su trono (59 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6IrngEdmb2s",
+   "desde": 17.0,
+   "hasta": 28.0,
+   "que_se_ve": "REXXAR con su oso en Desolace (ventana de misión a la izq: recortar)",
+   "recorte": [
+    0.22,
+    0,
+    0,
+    0.3
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JEgZNLpsJtc",
+   "desde": 7.0,
+   "hasta": 14.0,
+   "que_se_ve": "Myranda la Fada en la Peste del Oeste (oscuro, 75 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KBdXii4Ai4U",
+   "desde": 26.0,
+   "hasta": 45.0,
+   "que_se_ve": "disfraz del Amuleto de Subversión Dracónica en la cueva de Brasaliza (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KBdXii4Ai4U",
+   "desde": 70.0,
+   "hasta": 78.0,
+   "que_se_ve": "Brasaliza (Emberstrife), el dragón negro, de frente (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yxJOquelkFE",
+   "desde": 84.0,
+   "hasta": 96.0,
+   "que_se_ve": "Arúspice (Scryer), dragón azul, en Mazthoril (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VQsnCCUFuWQ",
+   "desde": 17.0,
+   "hasta": 32.0,
+   "que_se_ve": "Somnus, dragón verde, en el Pantano de las Penas (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TQwfdylULYg",
+   "desde": 22.0,
+   "hasta": 30.0,
+   "que_se_ve": "Somnus en Forever: aliento verde (68 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=04PklxfJ5Cw",
+   "desde": 37.0,
+   "hasta": 52.0,
+   "que_se_ve": "Chronalis, dragón bronce, en Tanaris junto a las Cavernas del Tiempo (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BiZhwICOcOc",
+   "desde": 33.0,
+   "hasta": 46.0,
+   "que_se_ve": "Chronalis en Forever (84 s)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yjMLw5qfmzA",
+   "desde": 109.0,
+   "hasta": 132.0,
+   "que_se_ve": "Axtroz, dragón rojo, en Grim Batol (Classic, baja resolución)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6DesVGRMsKQ",
+   "desde": 60.0,
+   "hasta": 78.0,
+   "que_se_ve": "Drakkisath, el campeón negro, al fondo de la Cumbre (Classic)"
+  }
+ ],
+ "burla2": [
+  {
+   "url": "https://www.youtube.com/watch?v=TQwfdylULYg",
+   "desde": 37.0,
+   "hasta": 47.0,
+   "que_se_ve": "Somnus en Forever, banda en el pantano (68 s)"
+  }
+ ],
+ "o_fases": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 107.0,
+   "hasta": 111.0,
+   "que_se_ve": "túnel de lava con HUEVOS de Onyxia (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 48.0,
+   "hasta": 64.0,
+   "que_se_ve": "túnel de entrada con techo de lava (Classic, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 116.0,
+   "hasta": 136.0,
+   "que_se_ve": "los guardas onyxianos (rótulo de nombre «Onyxian Warder» sobre ellos) (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 168.0,
+   "hasta": 176.0,
+   "que_se_ve": "otro guarda onyxiano en el túnel (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 116.0,
+   "hasta": 118.0,
+   "que_se_ve": "ALIENTO DE LLAMAS de Onyxia (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 112.0,
+   "hasta": 114.0,
+   "que_se_ve": "Onyxia de cerca, de pie (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 120.0,
+   "hasta": 122.0,
+   "que_se_ve": "Onyxia en el AIRE escupiendo una BOLA DE FUEGO (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 114.0,
+   "hasta": 116.0,
+   "que_se_ve": "lava que brota del suelo de la cueva (ERUPCIONES) (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 352.0,
+   "hasta": 360.0,
+   "que_se_ve": "Onyxia en la sala con la banda alrededor (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 416.0,
+   "hasta": 432.0,
+   "que_se_ve": "banda repartida por la sala y fuego en el suelo (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ig_x48bSRAM",
+   "desde": 146.0,
+   "hasta": 152.0,
+   "que_se_ve": "vanilla 2006: Onyxia volando sobre la banda (metraje de archivo, baja resolución)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ig_x48bSRAM",
+   "desde": 46.0,
+   "hasta": 66.0,
+   "que_se_ve": "vanilla 2006: la banda contra Onyxia en tierra (archivo)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1Eb3E24FQ3c",
+   "desde": 1754.0,
+   "hasta": 1763.0,
+   "que_se_ve": "Onyxia en el aire sobre la sala (Classic, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1Eb3E24FQ3c",
+   "desde": 1501.0,
+   "hasta": 1510.0,
+   "que_se_ve": "audio real: «whelps incoming» del líder; banda en la sala (Classic, interfaz)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IMRKnrIj8b8",
+   "desde": 103.0,
+   "hasta": 118.0,
+   "que_se_ve": "Onyxia volando sobre la banda (Classic, marcos de banda a la izq; 60 usado en otro video)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 618.0,
+   "hasta": 640.0,
+   "que_se_ve": "banda bajo el ala de Onyxia, fase final (Classic)"
+  }
+ ],
+ "prep": [
+  {
+   "url": "https://www.youtube.com/watch?v=cULw3cMPvPs",
+   "desde": 192.0,
+   "hasta": 210.0,
+   "que_se_ve": "banda de 40 entrando a la sala de Onyxia (Classic)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=WWUxcpmAexg",
+   "desde": 4470.0,
+   "hasta": 4479.0,
+   "que_se_ve": "mazmorra de nivel alto en Forever: Profundidades de Roca Negra (sin comentario)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RztAP5jtsSs",
+   "desde": 586.0,
+   "hasta": 595.0,
+   "que_se_ve": "mazmorra de nivel 55-60 en Forever: Faucenegra (sin comentario)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=K-1n7XdafEE",
+   "desde": 2335.0,
+   "hasta": 2344.0,
+   "que_se_ve": "sanador curando en la Cumbre Inferior en Forever (interfaz)"
+  }
+ ],
+ "gracias2": [
+  {
+   "url": "https://www.youtube.com/watch?v=84Nyu57rqCc",
+   "desde": 56.0,
+   "hasta": 64.0,
+   "que_se_ve": "Hyjal en Forever (limpio; 40 ya usado en otro video → no antes de 56)"
+  }
+ ],
+ "prep2": [
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1758.0,
+   "hasta": 1764.0,
+   "que_se_ve": "banda reunida en el Hyjal (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n2Wg46fwmb0",
+   "desde": 1764.0,
+   "hasta": 1767.0,
+   "que_se_ve": "banda peleando en la nieve (oficial)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 128.0,
+   "hasta": 132.0,
+   "que_se_ve": "grupo en una loma del Hyjal al atardecer (limpio)"
+  }
+ ],
+ "cierre": [
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 122.0,
+   "hasta": 126.0,
+   "que_se_ve": "pasillo de raíces con antorchas y araña (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 129.0,
+   "hasta": 131.0,
+   "que_se_ve": "grupo de aventureros en una loma (limpio)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
+   "desde": 134.0,
+   "hasta": 136.0,
+   "que_se_ve": "pasillo de piedra con portal (limpio; 142+ es la pantalla final)"
+  }
+ ]
+}

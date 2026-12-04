@@ -359,6 +359,22 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   tokens escritos, contexto (barra contra los 350 mil en que compacta), CPU/RAM de su árbol de procesos, «Lanzó» (los
   trabajos/turnos de la fábrica que salen de esa sesión) y la duración de sus últimos turnos. Sus procesos salen de «Otros
   programas» y forman el segmento «Sesiones de Claude» de «¿Quién usa la CPU?»; la app de escritorio queda como «Claude (la app)».
+  Desde el 4-dic cada tarjeta suma «tokens del turno» (todo lo procesado, caché incluida) y «última hora» (la sesión + sus subagentes).
+- **🪙 Tarjeta «Límite 5 h / tokens»** (4-dic, pedido del usuario: el uso de Claude importa más que su CPU): 5.º medidor
+  de la fila de arriba. Un hilo aparte (`maquina-tokens`) lee de TODOS los historiales de `~/.claude/projects/` (con
+  `subagents/`) solo el `usage` de cada respuesta, el modelo, su id y la hora (regex sobre bytes, sin el texto) y guarda
+  los tokens por minuto 8 días en `nucleo/datos/maquina/tokens_estado.json` (la 1.ª lectura, ~4 GB, tarda unos minutos).
+  Muestra tokens/min, por hora, hoy, los escritos por hora y barras de la última hora.
+  **El % del plan no se puede leer solo** (el panel no tiene la API de uso y no se tocan credenciales): manda la última
+  LECTURA REAL en `nucleo/datos/maquina/limites.json` + lo gastado desde entonces, con peso ≈ costo (entrada 1, caché
+  escrita 1.25, caché leída 0.1, salida 5; Sonnet ×0.6, Haiku ×0.2) y calibrado con esa misma lectura (% ÷ peso de lo
+  que va de la ventana). El 4-dic, a los 10 min, estimó 16 % y la lectura real fue 16 %. Ritmo: 5 h con la última media
+  hora; semana con las últimas 24 h («⚠ la semana se agota ≈ …» si no alcanza al reinicio). Tras el reinicio de 5 h
+  abre la ventana nueva con el primer token. Lecturas reales: cualquier sesión que llame a `get_usage` →
+  `python nucleo/limites_claude.py --anotar <5h%> <semanal%> <reinicio 5h ISO> <reinicio semanal ISO>`;
+  `fab.py buenosdias --uso …` anota también; y la status line de `claude` en terminal (`~/.claude/settings.json` →
+  `statusLine`, recibe `rate_limits`) anota sola. La app de escritorio no corre la status line. Solo cuenta lo de esta PC
+  (lo del celular o claude.ai entra en la calibración de la siguiente lectura).
 
 ## Pestaña «Canales» (8-oct-2026)
 El panel de estadísticas (`nucleo/estadisticas.py` + plantilla `nucleo/estadisticas.html`) vive dentro del panel como tercera pestaña: un `<iframe>` a `/canales`, que arma la misma plantilla con los datos de `canales/metricas/panel/<alias>.json` y los proyectos en producción. `python fab.py estadisticas` sigue generando la copia suelta (`canales/metricas/panel_canales.html`), sin botones que escriban.

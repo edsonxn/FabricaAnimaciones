@@ -38,6 +38,12 @@ def anotar_uso(cuenta, semanal, cinco, resets):
         if nuevo:
             w.writerow(["fecha", "cuenta", "semanal_pct", "semana_transcurrida_pct", "cinco_h_pct", "reinicio_semanal"])
         w.writerow([dt.date.today().isoformat(), cuenta, semanal, round(transcurrida), cinco, fin.date().isoformat()])
+    try:                                                 # la tarjeta «Tokens» de la Máquina se recalibra con esta lectura
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import limites_claude
+        limites_claude.guardar({"pct": float(cinco), "reinicio": None}, {"pct": float(semanal), "reinicio": fin.timestamp()}, "buenosdias")
+    except Exception as e:                               # noqa: BLE001
+        print("(no se anotó en la Máquina:", e, ")")
     ritmo = float(semanal) / max(transcurrida, 1)
     print(f"{cuenta}: {semanal}% usado con {transcurrida:.0f}% de la semana → ritmo ×{ritmo:.1f} del sostenible")
 

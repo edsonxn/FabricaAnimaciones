@@ -18,7 +18,7 @@ const COL = {render: "#5b9dff", montaje: "#9d7bff", final: "#2fc78a", seleccion:
 const col = t => COL[t] || COL.otro;
 const REC = {gpu: "GPU", cpu: "CPU", red: "Red"};
 const M = {d: null, serie: [], ultT: 0, hist: null, uso: [], histT: 0, vis: false, off: 0, val: {cpu: 0, gpu: 0, ram: 0, vram: 0},
-  obj: {cpu: 0, gpu: 0, ram: 0, vram: 0}, fase: {}, span: (() => { try { return +(localStorage.getItem("mqSpan") || 3) || 3; } catch (e) { return 3; } })(), tk: 0, tkT: 0, pedido: 0,
+  obj: {cpu: 0, gpu: 0, ram: 0, vram: 0, tok: 0}, fase: {}, span: (() => { try { return +(localStorage.getItem("mqSpan") || 3) || 3; } catch (e) { return 3; } })(), tk: 0, tkT: 0, pedido: 0,
   vuelo: false, recientes: "", osc: false, ganttT: 0, tips: new Map(), rot: new Map()};
 const ahora = () => (Date.now() + M.off) / 1000;
 const hhmm = t => t ? new Date(t * 1000).toLocaleTimeString("es-MX", {hour: "2-digit", minute: "2-digit", hour12: false}) : "—";
@@ -78,8 +78,13 @@ css.textContent = `
 .mq-titular b{font-weight:650}
 .mq-titular .em{display:inline-block;animation:mqFlota 3s ease-in-out infinite}
 @keyframes mqFlota{50%{transform:translateY(-3px)}}
-.mq-hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(240px,1.25fr);gap:var(--mq-gap);margin-bottom:var(--mq-gap)}
-@media (max-width:1050px){.mq-hero{grid-template-columns:repeat(2,minmax(0,1fr))}.mq-hero .mq-lado{grid-column:1/-1}}
+.mq-hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.45fr) minmax(240px,1.25fr);gap:var(--mq-gap);margin-bottom:var(--mq-gap)}
+@media (max-width:1050px){.mq-hero{grid-template-columns:repeat(2,minmax(0,1fr))}.mq-hero .mq-lado,.mq-hero .mq-tkc{grid-column:1/-1}}
+.mq-tkc{border-color:color-mix(in srgb,#d97757 40%,var(--line))}.mq-tkc .v i{color:#d97757}
+.mq-tkc .s b{color:var(--txt);font-variant-numeric:tabular-nums}
+.mq-tkc .sem{display:flex;align-items:center;gap:6px;width:100%;font-size:11.5px;color:var(--mut);margin-top:4px}
+.mq-tkc .sem u{flex:1;height:6px;border-radius:4px;background:var(--line);overflow:hidden;text-decoration:none}.mq-tkc .sem u i{display:block;height:100%;border-radius:4px}
+.mq-tkc .sem b{color:var(--txt);font-variant-numeric:tabular-nums}.mq-tkc .est{font-size:10.5px;color:var(--mut);text-align:center;margin-top:3px;line-height:1.3}
 .mq-g{position:relative;display:flex;flex-direction:column;align-items:center;padding:14px 12px 10px}
 .mq-g .anillo{position:relative;width:118px;height:118px}
 .mq-g svg{width:118px;height:118px;display:block;filter:drop-shadow(0 0 0 transparent);transition:filter .6s}
@@ -224,7 +229,7 @@ css.textContent = `
 .mq-se .hace{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;align-items:baseline;min-width:0}
 .mq-se .hace i{font-style:normal;flex:none;font-size:11px;font-weight:700;padding:0 7px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
 .mq-se .hace span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mq-se .num{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.mq-se .num{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
 .mq-se .num div{background:color-mix(in srgb,var(--panel) 70%,transparent);border-radius:9px;padding:4px 7px}
 .mq-se .num b{display:block;font-size:14px;font-variant-numeric:tabular-nums}.mq-se .num small{font-size:10.5px;color:var(--mut)}
 .mq-se .ctx{height:4px;border-radius:3px;background:var(--line);margin-top:3px;overflow:hidden}.mq-se .ctx i{display:block;height:100%;border-radius:3px;transition:width .6s}
@@ -347,6 +352,9 @@ vista.innerHTML = `<div class="mq">
   <div class="mq-titular" id="mq-tit">Midiendo la máquina…</div>
   <section class="mq-hero">
     ${GAUGES.map(([k, n]) => `<div class="caja mq-g" data-k="${k}"><div class="anillo">${anillo("")}<div class="v"><div><b>–<small>%</small></b><i>${n}</i></div></div></div><div class="s"></div><canvas></canvas></div>`).join("")}
+    <div class="caja mq-g mq-tkc" data-k="tok" title="Tokens que procesan TODAS las sesiones de Claude Code de esta PC (con sus subagentes; la caché leída cuenta). El anillo es el límite de 5 horas del plan: la última lectura real + lo gastado desde entonces (≈ estimado).">
+      <div class="anillo">${anillo("")}<div class="v"><div><b>–<small>%</small></b><i>LÍMITE 5 H</i></div></div></div>
+      <div class="s">midiendo tokens…</div><div class="sem"><span>Semana</span><u><i></i></u><b>–</b></div><div class="est"></div><canvas></canvas></div>
     <div class="caja mq-lado">
       <div><div class="mq-mini-t"><span>Núcleos de la CPU</span><span id="mq-nuc-t"></span></div><div class="mq-nuc" id="mq-nuc"></div></div>
       <div><div class="mq-mini-t"><span>Discos</span><span>actividad</span></div><div id="mq-discos"></div></div>
@@ -519,6 +527,7 @@ function pintaVista(conHist) {
   trabajos(d);
   cola(d);
   sesiones(d);
+  tokens(d);
   chips(d);
   if (conHist || !M.ganttT) { historial(); }
   gantt();
@@ -713,7 +722,7 @@ function relojCola(e) {
 }
 
 // ================================================================ sesiones de Claude (4-dic-2026)
-const tok = n => n >= 1e6 ? (n / 1e6).toFixed(2) + " M" : n >= 1000 ? Math.round(n / 1000) + " k" : String(n || 0);
+const tok = n => n >= 1e9 ? (n / 1e9).toFixed(2) + " G" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e8 ? 0 : n >= 1e7 ? 1 : 2) + " M" : n >= 1000 ? Math.round(n / 1000) + " k" : String(n || 0);
 const COMPACTA = 350000;                                 // Claude Code compacta el hilo a los 350 mil (CLAUDE.md, 26-nov)
 function sesiones(d) {
   const ss = d.claude || [];
@@ -741,16 +750,17 @@ function sesiones(d) {
     const ctx = s.ctx || 0, pc = Math.min(100, ctx / COMPACTA * 100);
     html(e, ".num", `<div title="Desde tu último mensaje"><b class="tt"></b><small>${busy ? "turno en curso" : "último turno"}</small></div>` +
       `<div title="Herramientas que usó en el turno"><b>${s.herr || 0}</b><small>herramientas</small></div>` +
-      `<div title="Tokens de salida del turno (lo que escribió y pensó)"><b>${tok(s.salida)}</b><small>escribió</small></div>` +
+      `<div title="Todo lo que procesó en el turno (la caché leída incluida) · escribió y pensó ${tok(s.salida)}"><b>${tok(s.tok)}</b><small>tokens del turno</small></div>` +
+      `<div title="Tokens de esta sesión y sus subagentes en los últimos 60 minutos"><b>${s.tok_h != null ? tok(s.tok_h) : "–"}</b><small>última hora</small></div>` +
       `<div title="Contexto: lo que carga en cada respuesta. A los ${tok(COMPACTA)} se compacta solo"><b>${tok(ctx)}</b><small>contexto</small><div class="ctx"><i style="width:${pc.toFixed(1)}%;background:${tono(pc)}"></i></div></div>`);
     const lz = (s.lanzo || []).map(x => `<span title="${x.cpu} % CPU · ${x.gpu} % GPU">${x.icono} ${esc(x.etiqueta || "")}${x.video ? " · " + esc(x.video) : ""}${x.cpu >= 1 ? ` <b>${Math.round(x.cpu)} %</b>` : ""}</span>`).join("");
     html(e, ".lz", (lz ? `<span style="border:0;background:none;padding-left:0;color:var(--mut)">Lanzó:</span>${lz}` : "") +
       `<span style="border:0;background:none;color:var(--mut)">CPU ${s.cpu} % · RAM ${gb(s.ram)} · ${s.n_proc} proc.</span>`);
-    const tn = [...(s.turnos || []).map(t => ({d: t[1] - t[0], ini: t[0], herr: t[3], sal: t[2]}))];
-    if (busy && s.turno_ini) tn.push({d: ahora() - s.turno_ini, ini: s.turno_ini, herr: s.herr, sal: s.salida, ya: true});
+    const tn = [...(s.turnos || []).map(t => ({d: t[1] - t[0], ini: t[0], herr: t[3], sal: t[2], tk: t[4]}))];
+    if (busy && s.turno_ini) tn.push({d: ahora() - s.turno_ini, ini: s.turno_ini, herr: s.herr, sal: s.salida, tk: s.tok, ya: true});
     const mx = Math.max(60, ...tn.map(t => t.d));
     const med = tn.filter(t => !t.ya).map(t => t.d).sort((a, b) => a - b);
-    html(e, ".tn", tn.map(t => `<i class="${t.ya ? "ya" : ""}" style="height:${Math.max(12, t.d / mx * 100).toFixed(0)}%" title="${hhmm(t.ini)} · ${reloj(t.d)} · ${t.herr} herramientas · ${tok(t.sal)} tokens${t.ya ? " (en curso)" : ""}"></i>`).join("") +
+    html(e, ".tn", tn.map(t => `<i class="${t.ya ? "ya" : ""}" style="height:${Math.max(12, t.d / mx * 100).toFixed(0)}%" title="${hhmm(t.ini)} · ${reloj(t.d)} · ${t.herr} herramientas · ${t.tk != null ? tok(t.tk) + " tokens · " : ""}escribió ${tok(t.sal)}${t.ya ? " (en curso)" : ""}"></i>`).join("") +
       (med.length ? `<em>turnos recientes · el típico dura ${corto(med[Math.floor(med.length / 2)])}</em>` : ""));
     relojSes(e);
   });
@@ -922,7 +932,8 @@ function anim(now) {
   tPrev = now;
   cuadro++;
   if (M.d && !document.hidden) {
-    for (const k of ["cpu", "gpu", "ram", "vram"]) {
+    for (const k of ["cpu", "gpu", "ram", "vram", "tok"]) {
+      M.val[k] = M.val[k] || 0;
       M.val[k] += (M.obj[k] - M.val[k]) * (1 - Math.exp(-dt * 5));
       const v = M.val[k];
       M.fase[k] = ((M.fase[k] || 0) + dt * (8 + v * 0.9)) % 100;      // la chispa corre más rápido cuanto más trabaja
@@ -945,7 +956,8 @@ function anim(now) {
         pinta1(g);
         g.classList.toggle("caliente", v > 80);
         g.style.setProperty("--glow", tono(v, .8));
-        if (cuadro % 3 === 0) chispa(g.querySelector("canvas"), GAUGES.find(x => x[0] === k)[2], v);
+        if (k === "tok") { if (cuadro % 30 === 0) chispaTk(g.querySelector("canvas")); }
+        else if (cuadro % 3 === 0) chispa(g.querySelector("canvas"), GAUGES.find(x => x[0] === k)[2], v);
       }
     }
     if (M.vis) {
@@ -965,6 +977,47 @@ function anim(now) {
   }
   requestAnimationFrame(anim);
 }
+function chispaTk(cv) {                                 // tokens por minuto, la última hora (barras)
+  const t = M.d && M.d.tokens;
+  if (!cv || !t || !t.serie) return;
+  const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  const w = Math.round(r.width * dpr), h = Math.round(r.height * dpr);
+  if (!w || !h) return;
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  const c = cv.getContext("2d"), s = t.serie, mx = Math.max(1, ...s), bw = w / s.length;
+  c.clearRect(0, 0, w, h);
+  s.forEach((v, i) => {
+    if (!v) return;
+    const bh = Math.max(1.5 * dpr, v / mx * (h - 3 * dpr));
+    c.fillStyle = i >= s.length - 5 ? "#d97757" : "rgba(217,119,87,.45)";
+    c.fillRect(i * bw + .5 * dpr, h - bh, Math.max(1, bw - 1 * dpr), bh);
+  });
+}
+function tokens(d) {
+  const t = d.tokens, el = vista.querySelector(".mq-tkc");
+  if (!t || !el) return;
+  const h5 = t.h5, sem = t.sem;
+  M.obj.tok = h5 && h5.pct != null ? h5.pct : 0;
+  const est = x => x && x.pct != null && Math.abs(x.pct - x.real) >= 0.5 ? "≈ " : "";
+  html(el, ".s", `<b>${tok(t.por_min)}</b>/min · <b>${tok(t.hora)}</b>/hora<br>hoy ${tok(t.hoy)} · escribió ${tok(t.salida_h)}/h${t.listo ? "" : " · leyendo historial…"}`);
+  el.querySelector(".s").title = `Última hora: ${tok(t.hora)} tokens, de ellos ${tok(t.cache_h)} de caché leída (casi no pesan en el límite) y ${tok(t.salida_h)} escritos (los que más pesan)`;
+  const sp = sem && sem.pct != null ? sem.pct : null;
+  const si = el.querySelector(".sem i");
+  si.style.width = (sp || 0) + "%"; si.style.background = tono(sp || 0);
+  set(el, ".sem b", sp != null ? `${est(sem)}${Math.round(sp)} %` : "–");
+  el.querySelector(".sem").title = sem ? `Límite semanal · reinicia ${dia(sem.reinicio)}${sem.ritmo_h ? ` · al ritmo de las últimas 24 h: +${sem.ritmo_h.toFixed(2)} % por hora` : ""}` : "";
+  const pz = [];
+  if (h5) {
+    if (h5.reinicio) pz.push(`${est(h5)}reinicia ${hhmm(h5.reinicio)}`);
+    else pz.push("ventana de 5 h sin abrir");
+    if (h5.agota) pz.push(`<b style="color:#e5484d">se agota ≈ ${hhmm(h5.agota)}</b>`);
+    else if (h5.ritmo_h) pz.push(`+${h5.ritmo_h.toFixed(1)} %/h`);
+    pz.push(`lectura hace ${corto(ahora() - h5.lectura)}`);
+    if (sem && sem.agota) pz.push(`<br><b style="color:#e5484d">⚠ la semana se agota ≈ ${dia(sem.agota)}</b>`);
+  } else pz.push("sin lectura del plan: <code>python nucleo/limites_claude.py --anotar</code>");
+  html(el, ".est", pz.join(" · ").replace(" · <br>", "<br>"));
+}
+const dia = t => t ? new Date(t * 1000).toLocaleString("es-MX", {weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false}) : "—";
 function chispa(cv, idx, v) {                           // las últimas 10 min, con la punta brillando
   if (!cv) return;
   const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1;

@@ -343,8 +343,8 @@ def _linea_cl(c, d):
         real = isinstance(cont, str) or (isinstance(cont, list) and not any(isinstance(x, dict) and x.get("type") == "tool_result" for x in cont))
         if real:                                         # mensaje nuevo: cierra el turno anterior
             if c["turno_ini"] is not None and c["ult"] and c["ult"] > c["turno_ini"]:
-                c["turnos"].append((round(c["turno_ini"]), round(c["ult"]), c["salida"], c["herr"]))
-            c.update(turno_ini=t, salida=0, herr=0, ids=set(), ahora_h=None)
+                c["turnos"].append((round(c["turno_ini"]), round(c["ult"]), c["salida"], c["herr"], c["tok"]))
+            c.update(turno_ini=t, salida=0, tok=0, herr=0, ids=set(), ahora_h=None)
         c["ult"] = t
         return
     c["ult"] = t
@@ -355,6 +355,7 @@ def _linea_cl(c, d):
         c["ids"].add(mid)
         c["salida"] += int(u.get("output_tokens") or 0)
         c["ctx"] = sum(int(u.get(k) or 0) for k in ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"))
+        c["tok"] += c["ctx"] + int(u.get("output_tokens") or 0)     # todo lo que procesó el turno (la caché leída incluida)
     if isinstance(cont, list):
         for x in cont:
             if isinstance(x, dict) and x.get("type") == "tool_use":
@@ -377,8 +378,9 @@ def _transcripto(st, sid):
                     break
         except OSError:
             pass
-        c = tx[sid] = dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, herr=0, ids=set(),
+        c = tx[sid] = dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, tok=0, herr=0, ids=set(),
                            ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12))
+    c.setdefault("tok", 0)                               # estados de antes del 4-dic (sobreviven a la recarga)
     if not c["ruta"]:
         return c
     try:
@@ -450,7 +452,7 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
         try:
             tx = _transcripto(st, sid)
         except Exception:                                # noqa: BLE001  (un historial raro no tumba la vista)
-            tx = dict(turno_ini=None, ult=None, salida=0, herr=0, ctx=0, modelo=None, ahora_h=None, turnos=())
+            tx = dict(turno_ini=None, ult=None, salida=0, tok=0, herr=0, ctx=0, modelo=None, ahora_h=None, turnos=())
         hijos_fab = []
         for nombre, j in lanzo.get(pid, ()):
             if nombre == "trabajo":
@@ -466,12 +468,279 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
                         carpeta=os.path.basename(str(f.get("cwd") or "").rstrip("\\/")), estado=f.get("status") or "",
                         desde_estado=(f.get("statusUpdatedAt") or 0) / 1000, inicio=(f.get("startedAt") or 0) / 1000,
                         cpu=round(sum(cpu_de(x) for x in arbol), 1), ram=round(sum(snap[x][2] for x in arbol) / 1048576),
-                        n_proc=len(arbol), turno_ini=tx["turno_ini"], ult=tx["ult"], salida=tx["salida"], herr=tx["herr"],
+                        n_proc=len(arbol), turno_ini=tx["turno_ini"], ult=tx["ult"], salida=tx["salida"], tok=tx["tok"], herr=tx["herr"], tok_h=_tk_ses(st, sid),
                         ctx=tx["ctx"], modelo=tx["modelo"], ahora_h=tx["ahora_h"], turnos=list(tx["turnos"])[-8:], lanzo=hijos_fab))
     vivos = {s["id"] for s in out}
     for k in [k for k in st.get("cl_tx", {}) if k not in vivos]:
         st["cl_tx"].pop(k, None)
     return out
+
+
+# ======================================================================== tokens de Claude (todas las sesiones de esta PC)
+# Del historial de cada sesión solo se leen el `usage` de cada respuesta, el modelo, su id y la hora: nunca el texto.
+TK_ESTADO = os.path.join(DATOS, "tokens_estado.json")
+LIMITES = os.path.join(DATOS, "limites.json")           # lecturas reales del % de 5 h y semanal (nucleo/limites_claude.py)
+TK_DIAS = 8                                              # por minuto, la semana del límite y un día más
+TK_TROZO = 32 * 2 ** 20
+TK_PASO = 96 * 2 ** 20                                   # lo más que se lee en una vuelta (la primera vez hay ~4 GB)
+_TK_U = re.compile(rb'"usage":\{"input_tokens":(\d+),"cache_creation_input_tokens":(\d+),"cache_read_input_tokens":(\d+),"output_tokens":(\d+)')
+_TK_ID = re.compile(rb'"message":\{"model":"([^"]+)","id":"([^"]+)"')
+_TK_TS = re.compile(rb'"timestamp":"([^"]+)"')
+
+
+def _tk_peso(modelo, i, cw, cr, o):
+    """Escala para estimar el % del límite entre lecturas reales: ≈ lo que cuesta cada token (la caché leída casi no
+    pesa; la salida, 5 veces). Solo es proporción: cada lectura real la calibra."""
+    m = 0.2 if "haiku" in modelo else 0.6 if "sonnet" in modelo else 1.0
+    return m * (i + 1.25 * cw + 0.1 * cr + 5 * o)
+
+
+def _tk():
+    st = _st()
+    tk = st.get("tk")
+    if tk is None:
+        tk = dict(lock=threading.Lock(), arch={}, min={}, ses={}, guardado=time.time(), listo=False, lim=(0.0, None),
+                  k5=None, ksem=None, err=None, lista=(0.0, []))
+        try:
+            with open(TK_ESTADO, encoding="utf-8") as f:
+                d = json.load(f)
+            tk["arch"] = {k: dict(off=v, ult=collections.deque(maxlen=64)) for k, v in d.get("arch", {}).items()}
+            tk["min"] = {int(k): v for k, v in d.get("min", {}).items()}
+            tk["ses"] = {s: {int(k): v for k, v in m.items()} for s, m in d.get("ses", {}).items()}
+            tk["k5"], tk["ksem"] = d.get("k5"), d.get("ksem")
+        except (OSError, ValueError, AttributeError, TypeError):
+            pass
+        st["tk"] = tk
+    return tk
+
+
+def _tk_archivos(tk, desde):
+    """Historiales (y los de sus subagentes) tocados desde `desde`. La lista de carpetas se rehace cada 30 s."""
+    t, lista = tk["lista"]
+    if time.time() - t > 30:
+        lista = []
+        try:
+            proys = os.listdir(CL_PROYECTOS)
+        except OSError:
+            proys = []
+        for pr in proys:
+            try:
+                ents = list(os.scandir(os.path.join(CL_PROYECTOS, pr)))
+            except OSError:
+                continue
+            for e in ents:
+                try:
+                    if e.name.endswith(".jsonl") and e.is_file():
+                        lista.append((e.path, e.name[:-6]))
+                    elif e.is_dir():
+                        sub = os.path.join(e.path, "subagents")
+                        if os.path.isdir(sub):
+                            lista.extend((os.path.join(r, f), e.name) for r, _, fs in os.walk(sub) for f in fs if f.endswith(".jsonl"))
+                except OSError:
+                    continue
+        tk["lista"] = (time.time(), lista)
+    out = []
+    for ruta, sid in lista:
+        try:
+            s = os.stat(ruta)
+        except OSError:
+            continue
+        if s.st_mtime >= desde:
+            out.append((ruta, sid, s.st_size))
+    return out
+
+
+def _tk_trozo(tk, data, sid, ult, desde):
+    mins, ses = tk["min"], tk["ses"].setdefault(sid, {})
+    s0 = time.time() - 26 * 3600
+    for m in _TK_U.finditer(data):
+        a = data.rfind(b"\n", 0, m.start()) + 1
+        b = data.find(b"\n", m.end())
+        linea = data[a:b if b >= 0 else len(data)]
+        i = _TK_ID.search(linea)
+        if not i or i.group(2) in ult:                   # la misma respuesta se guarda en un renglón por bloque
+            continue
+        ult.append(i.group(2))
+        ts = _TK_TS.findall(linea)
+        t = _ts(ts[-1].decode()) if ts else None
+        if t is None or t < desde:
+            continue
+        e, cw, cr, o = (int(x) for x in m.groups())
+        k = int(t // 60)
+        v = mins.get(k)
+        if v is None:
+            v = mins[k] = [0, 0, 0, 0, 0, 0.0]           # total, entrada, caché escrita, caché leída, salida, peso
+        tot = e + cw + cr + o
+        v[0] += tot; v[1] += e; v[2] += cw; v[3] += cr; v[4] += o                       # noqa: E702
+        v[5] += _tk_peso(i.group(1).decode(errors="replace"), e, cw, cr, o)
+        if t >= s0:
+            ses[k] = ses.get(k, 0) + tot
+
+
+def _tk_paso():
+    """Una vuelta del lector: lo nuevo de cada historial. Devuelve True si quedó algo pendiente (la primera lectura)."""
+    tk = _tk()
+    ahora = time.time()
+    desde = ahora - TK_DIAS * 86400
+    pend, leidos, vistos = False, 0, set()
+    for ruta, sid, tam in _tk_archivos(tk, desde):
+        vistos.add(ruta)
+        if leidos >= TK_PASO:
+            pend = True
+            continue
+        a = tk["arch"].get(ruta)
+        if a is None:
+            a = tk["arch"][ruta] = dict(off=0, ult=collections.deque(maxlen=64))
+        if tam < a["off"]:
+            a["off"] = 0
+        if tam == a["off"]:
+            continue
+        try:
+            with open(ruta, "rb") as f:
+                f.seek(a["off"])
+                data = f.read(min(tam - a["off"], TK_TROZO))
+        except OSError:
+            continue
+        fin = data.rfind(b"\n")
+        if fin < 0:
+            if len(data) >= TK_TROZO:                    # un renglón gigante: se salta
+                a["off"] += len(data)
+            continue
+        with tk["lock"]:
+            _tk_trozo(tk, data[:fin + 1], sid, a["ult"], desde)
+        a["off"] += fin + 1
+        leidos += fin + 1
+        pend = pend or tam > a["off"]
+    with tk["lock"]:
+        for r in [r for r in tk["arch"] if r not in vistos]:
+            tk["arch"].pop(r, None)
+        m0, s0 = int(desde // 60), int((ahora - 26 * 3600) // 60)
+        if tk["min"] and min(tk["min"]) < m0:
+            tk["min"] = {k: v for k, v in tk["min"].items() if k >= m0}
+        for sid in list(tk["ses"]):
+            m = {k: v for k, v in tk["ses"][sid].items() if k >= s0}
+            if m:
+                tk["ses"][sid] = m
+            else:
+                tk["ses"].pop(sid)
+    if not pend:
+        tk["listo"] = True
+        if ahora - tk["guardado"] > 120:
+            _tk_guardar(tk)
+    tk["err"] = None
+    return pend
+
+
+def _tk_guardar(tk):
+    tk["guardado"] = time.time()
+    with tk["lock"]:
+        d = dict(arch={k: v["off"] for k, v in tk["arch"].items()},
+                 min={str(k): v[:5] + [round(v[5])] for k, v in tk["min"].items()},
+                 ses={s: {str(k): v for k, v in m.items()} for s, m in tk["ses"].items()}, k5=tk["k5"], ksem=tk["ksem"])
+    try:
+        os.makedirs(DATOS, exist_ok=True)
+        with open(TK_ESTADO + ".tmp", "w", encoding="utf-8") as f:
+            json.dump(d, f, separators=(",", ":"))
+        os.replace(TK_ESTADO + ".tmp", TK_ESTADO)
+    except OSError:
+        pass
+
+
+def _hilo_tk():
+    while True:
+        pend = False
+        try:
+            pend = P._v2()._maquina()._tk_paso()
+        except Exception as e:                           # noqa: BLE001
+            ((P.__dict__.get("_MAQ") or {}).get("tk") or {})["err"] = f"{type(e).__name__}: {e}"
+        time.sleep(0.05 if pend else 10)
+
+
+def _tk_ses(st, sid):
+    """Tokens de una sesión (con sus subagentes) en la última hora."""
+    tk = st.get("tk")
+    if not tk:
+        return None
+    m0 = int(time.time() // 60) - 59
+    with tk["lock"]:
+        return sum(v for k, v in (tk["ses"].get(sid) or {}).items() if k >= m0)
+
+
+def _tk_W(mins, a, b):
+    ma, mb = int(a // 60), int(b // 60)
+    return sum(v[5] for k, v in mins.items() if ma <= k < mb)
+
+
+def _limites(tk):
+    try:
+        mt = os.path.getmtime(LIMITES)
+    except OSError:
+        return None
+    if tk["lim"][0] != mt:
+        try:
+            with open(LIMITES, encoding="utf-8") as f:
+                d = json.load(f)
+        except (OSError, ValueError):
+            d = None
+        tk["lim"] = (mt, d)
+    return tk["lim"][1]
+
+
+def _tk_ventana(tk, mins, r, t_lect, dur, kk, ahora, ritmo_s=1800):
+    """% de una ventana del límite: la última lectura real + lo gastado desde entonces (calibrado con esa lectura)."""
+    if not r or r.get("pct") is None or not r.get("reinicio") or not t_lect:
+        return None
+    pct, rein = float(r["pct"]), float(r["reinicio"])
+    if tk["listo"] and pct >= 2:                         # calibrar: % por unidad de peso en lo que va de la ventana
+        w = _tk_W(mins, rein - dur, t_lect)
+        if w > 0:
+            tk[kk] = pct / w
+    k = tk.get(kk)
+    out = dict(real=pct, lectura=t_lect, cal=bool(k))
+    if ahora < rein:
+        est = pct + (k * _tk_W(mins, t_lect, ahora) if k else 0.0)
+    else:                                                # ya se reinició: la ventana nueva empieza con el primer token
+        ini = rein
+        while True:
+            ks = [x for x in mins if x * 60 >= ini]
+            if not ks:
+                ini = None
+                break
+            ini = min(ks) * 60
+            if ini + dur > ahora:
+                break
+            ini += dur
+        if ini is None:
+            out.update(pct=0.0, reinicio=None, nueva=True)
+            return out
+        rein, est = ini + dur, (k * _tk_W(mins, ini, ahora) if k else None)
+        out["nueva"] = True
+    out.update(pct=round(min(100.0, est), 1) if est is not None else None, reinicio=rein)
+    if k and est is not None:
+        ritmo = k * _tk_W(mins, ahora - ritmo_s, ahora) * 3600 / ritmo_s     # % por hora al ritmo reciente
+        out["ritmo_h"] = round(ritmo, 2)
+        if ritmo > 0:
+            lleno = ahora + max(0.0, 100 - est) / ritmo * 3600
+            if lleno < rein:
+                out["agota"] = round(lleno)
+    return out
+
+
+def _tk_resumen(ahora):
+    tk = _tk()
+    with tk["lock"]:
+        mins = tk["min"]
+        m = int(ahora // 60)
+        ult = [mins.get(k) for k in range(m - 59, m + 1)]
+        serie = [v[0] if v else 0 for v in ult]
+        hoy0 = time.mktime(time.localtime(ahora)[:3] + (0, 0, 0, 0, 0, -1))
+        lim = _limites(tk) or {}
+        d = dict(listo=tk["listo"], por_min=round(sum(serie[-6:-1]) / 5), hora=sum(serie), serie=serie,
+                 salida_h=sum(v[4] for v in ult if v), cache_h=sum(v[3] for v in ult if v),
+                 hoy=sum(v[0] for k, v in mins.items() if k * 60 >= hoy0), fuente=lim.get("fuente"), err=tk.get("err"),
+                 h5=_tk_ventana(tk, mins, lim.get("h5"), lim.get("t"), 5 * 3600, "k5", ahora),
+                 sem=_tk_ventana(tk, mins, lim.get("sem"), lim.get("t"), 7 * 86400, "ksem", ahora, 86400))      # la semana, al ritmo de las últimas 24 h
+    return d
 
 
 def _estado_turnos():
@@ -1101,7 +1370,11 @@ def datos(desde=0.0, hist=False, mini=False):
     serie = [x for x in st["serie"] if x[0] > desde][-900:]
     d = dict(t=u["t"], ahora=ahora, ncpu=u["ncpu"], cpu=u["cpu"], ram=u["ram"], gpu=u["gpu"], vram_pct=u["vram_pct"],
              trabajos=trabajos, cola=cola, fin_todo=fin_todo, serie=serie, error=st.get("error"),
-             recientes=[dict(fin=r["fin"], tipo=r["tipo"]) for r in st["recientes"] if ahora - r["fin"] < 900])   # la vista solo mira «fin» (por el túnel pesa: 3-dic)
+             recientes=[dict(fin=r["fin"], tipo=r["tipo"]) for r in st["recientes"] if ahora - r["fin"] < 900])
+    try:
+        d["tokens"] = _tk_resumen(ahora)
+    except Exception as e:                               # noqa: BLE001
+        d["tokens"] = dict(listo=False, err=f"{type(e).__name__}: {e}")   # la vista solo mira «fin» (por el túnel pesa: 3-dic)
     if not mini:
         d.update(discos=u["discos"], red=u["red"],
                  servicios=[dict(nombre=_tapar(s["nombre"]), cpu=s["cpu"], ram=s["ram"], gpu=s["gpu"], desde=round(s["desde"]),
@@ -1135,6 +1408,10 @@ def asegurar_hilo():
     if not (st["hilo"] and st["hilo"].is_alive()):
         st["hilo"] = threading.Thread(target=_hilo, daemon=True, name="maquina-monitor")
         st["hilo"].start()
+    h = st.get("hilo_tk")
+    if not (h and h.is_alive()):
+        st["hilo_tk"] = threading.Thread(target=_hilo_tk, daemon=True, name="maquina-tokens")
+        st["hilo_tk"].start()
 
 
 def get(h, ruta, arg):

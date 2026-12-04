@@ -646,7 +646,9 @@ $("mq-nuc").style.setProperty("--n", 16);
 // ================================================================ utilidades de DOM
 function sync(cont, items, clave, crear, poner, salir) {    // lista con clave: crea, actualiza, reordena y despide con animación
   const viejos = new Map();
-  for (const el of [...cont.children]) if (!el.classList.contains("sale")) viejos.set(el.dataset.k, el);
+  // solo los que tienen clave: el letrero «😴 Nada corriendo» no la tiene, y antes se despedía como trabajo terminado
+  // (palomita verde a pantalla completa, porque él no tiene position:relative; 4-dic)
+  for (const el of [...cont.children]) if (el.dataset.k !== undefined && !el.classList.contains("sale")) viejos.set(el.dataset.k, el);
   const antes = new Map([...cont.children].map(e => [e, e.getBoundingClientRect()]));
   let prev = null;
   for (const it of items) {

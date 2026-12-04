@@ -43,6 +43,7 @@ DATOS = os.path.join(AQUI, "datos", "maquina")
 HISTORIAL = os.path.join(DATOS, "historial.jsonl")
 COLA = os.path.join(DATOS, "cola")
 JS = os.path.join(AQUI, "panel_maquina.js")
+HTML = os.path.join(AQUI, "panel_maquina.html")         # la Máquina sola, para el celular (/v2/maquina; puerta /maquina)
 TURNO_PY = os.path.join(AQUI, "atlas3d", "turno.py")
 LOCK_VOZ = os.path.join(RAIZ, "voz_gpu.lock")
 SIN_VENTANA = getattr(subprocess, "CREATE_NO_WINDOW", 0)
@@ -877,7 +878,7 @@ def datos(desde=0.0, hist=False, mini=False):
     serie = [x for x in st["serie"] if x[0] > desde][-900:]
     d = dict(t=u["t"], ahora=ahora, ncpu=u["ncpu"], cpu=u["cpu"], ram=u["ram"], gpu=u["gpu"], vram_pct=u["vram_pct"],
              trabajos=trabajos, cola=cola, fin_todo=fin_todo, serie=serie, error=st.get("error"),
-             recientes=[dict(r, etiqueta=_tapar(r.get("etiqueta") or "")) for r in st["recientes"] if ahora - r["fin"] < 900])
+             recientes=[dict(fin=r["fin"], tipo=r["tipo"]) for r in st["recientes"] if ahora - r["fin"] < 900])   # la vista solo mira «fin» (por el túnel pesa: 3-dic)
     if not mini:
         d.update(discos=u["discos"], red=u["red"],
                  servicios=[dict(nombre=_tapar(s["nombre"]), cpu=s["cpu"], ram=s["ram"], gpu=s["gpu"], desde=round(s["desde"]),
@@ -911,6 +912,8 @@ def asegurar_hilo():
 
 
 def get(h, ruta, arg):
+    if ruta in ("/v2/maquina", "/v2/maquina/"):
+        return h._enviar(200, open(HTML, "rb").read(), "text/html; charset=utf-8", cache="no-cache")
     if ruta == "/v2/maquina.js":
         return h._enviar(200, open(JS, "rb").read(), "text/javascript; charset=utf-8", cache="no-cache")
     if ruta == "/api/v2/maquina":

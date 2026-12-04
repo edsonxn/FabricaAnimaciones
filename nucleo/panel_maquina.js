@@ -1,20 +1,24 @@
 /* «⚡ Máquina» del panel clásico (3-dic-2026, pedido del usuario): en qué trabajan la CPU y la GPU, qué espera turno,
    cuándo termina cada cosa y cuánto tarda cada proceso. Datos: /api/v2/maquina (nucleo/maquina.py, se recarga solo).
    Dibuja (1) la franja de arriba, en todas las pestañas (#maq-mini) y (2) la pestaña completa (#vista-maq).
-   panel.html llama a MAQ.mostrar(true|false) al cambiar de pestaña. Editar este archivo NO exige reiniciar el panel. */
+   panel.html llama a MAQ.mostrar(true|false) al cambiar de pestaña. Editar este archivo NO exige reiniciar el panel.
+   Sola en el celular (3-dic-2026): panel_maquina.html → /v2/maquina (puerta /maquina; dominio clicknbusiness.com.mx/maquina/).
+   Por el túnel pregunta cada 5 s (no 2), el historial cada 90 s y nada con la pantalla apagada (cupo de ngrok). */
 (() => {
 "use strict";
 if (document.documentElement.classList.contains("embebido")) return;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const REMOTO = !/^(127\.0\.0\.1|localhost|\[::1\])$/.test(location.hostname);   // por la puerta y el túnel: preguntar menos
+const TACTIL = matchMedia("(hover: none)").matches;
 const COL = {render: "#5b9dff", montaje: "#9d7bff", final: "#2fc78a", seleccion: "#ff6fae", voz: "#ff8a4c", idioma: "#3fc6e0",
   transcribir: "#30b8b0", tiempo: "#c9a93a", mezcla: "#e0a53a", verificar: "#6cc75a", miniatura: "#c77dff", comprimir: "#8299b3",
   ia: "#ff4f7e", ffmpeg: "#7b88d8", render3d: "#22c49a", reescalar: "#b083ff", descarga: "#3fa9ff", subida: "#ff5f5f", otro: "#8e94bd"};
 const col = t => COL[t] || COL.otro;
 const REC = {gpu: "GPU", cpu: "CPU", red: "Red"};
 const M = {d: null, serie: [], ultT: 0, hist: null, uso: [], histT: 0, vis: false, off: 0, val: {cpu: 0, gpu: 0, ram: 0, vram: 0},
-  obj: {cpu: 0, gpu: 0, ram: 0, vram: 0}, fase: {}, span: +(localStorage.getItem("mqSpan") || 3), tk: 0, tkT: 0, pedido: 0,
+  obj: {cpu: 0, gpu: 0, ram: 0, vram: 0}, fase: {}, span: (() => { try { return +(localStorage.getItem("mqSpan") || 3) || 3; } catch (e) { return 3; } })(), tk: 0, tkT: 0, pedido: 0,
   vuelo: false, recientes: "", osc: false, ganttT: 0, tips: new Map(), rot: new Map()};
 const ahora = () => (Date.now() + M.off) / 1000;
 const hhmm = t => t ? new Date(t * 1000).toLocaleTimeString("es-MX", {hour: "2-digit", minute: "2-digit", hour12: false}) : "—";
@@ -175,6 +179,7 @@ css.textContent = `
 .mq-q:first-child .num{animation:mqLat 2s ease-in-out infinite}
 @keyframes mqLat{50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 30%,transparent)}}
 .mq-q .ic{font-size:22px;display:grid;place-items:center;opacity:.9}
+.mq-q>div:last-child,.mq-job>div:last-child{min-width:0}          /* sin esto, un texto largo ensancha la tarjeta (en el celular se salía)*/
 .mq-q .t1{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:14px}
 .mq-q .t1 b{font-weight:650}.mq-q .paso{font-size:11.5px;color:var(--mut)}
 .mq-q .t2{font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -185,10 +190,11 @@ css.textContent = `
 .mq-tl .zoom button{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer;letter-spacing:0;text-transform:none}
 .mq-tl .zoom button.on{background:var(--txt);color:var(--bg);border-color:var(--txt)}
 .mq-gantt{position:relative;margin-top:4px;user-select:none}
-.mq-eje{position:relative;height:20px;margin-left:58px;font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mq-gantt{--lbl:58px}
+.mq-eje{position:relative;height:20px;margin-left:var(--lbl);font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
 .mq-eje span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
 .mq-carril{position:relative;display:flex;border-top:1px solid var(--line)}
-.mq-carril .nom{flex:none;width:58px;font-size:11px;font-weight:800;letter-spacing:.8px;color:var(--mut);display:flex;align-items:center}
+.mq-carril .nom{flex:none;width:var(--lbl);font-size:11px;font-weight:800;letter-spacing:.8px;color:var(--mut);display:flex;align-items:center}
 .mq-carril .pista{position:relative;flex:1;min-height:34px;overflow:hidden}
 .mq-carril svg{position:absolute;inset:0;width:100%;height:100%}
 .mq-bl{position:absolute;height:17px;border-radius:5px;background:var(--c);opacity:.88;transition:left 1s linear,width 1s linear,top .4s;
@@ -228,6 +234,47 @@ css.textContent = `
 .mq-chip u{display:inline-block;width:34px;height:5px;border-radius:9px;background:color-mix(in srgb,var(--mut) 22%,transparent);overflow:hidden;text-decoration:none}
 .mq-chip u i{display:block;height:100%;background:var(--run);border-radius:9px;transition:width 1s}
 .mq-nota{font-size:12px;color:var(--mut);margin-top:10px;line-height:1.45}
+/* ---- teléfono (3-dic-2026): dos anillos por fila, tarjetas a lo ancho, textos que caben, nada que dependa del ratón */
+@media (max-width:640px){
+  #vista-maq{--mq-gap:10px}
+  .mq .caja{padding:12px;border-radius:16px}
+  .mq h3{font-size:12px;flex-wrap:wrap}
+  .mq-titular{font-size:14.5px;line-height:1.45;padding:10px 12px}
+  .mq-g{padding:10px 8px 8px}
+  .mq-g .anillo,.mq-g svg{width:96px;height:96px}
+  .mq-g .v b{font-size:25px}.mq-g .v b small{font-size:12px}
+  .mq-g .s{font-size:11.5px;min-height:2.4em}
+  .mq-g canvas{height:30px}
+  .mq-nuc{height:40px;gap:2px}
+  .mq-disco{grid-template-columns:24px 1fr;font-size:12px}.mq-disco em{grid-column:1/-1;font-size:11.5px;margin-top:-2px}
+  .mq-barra{height:26px}.mq-barra .sg{font-size:11px}
+  .mq-ley{font-size:12px;gap:5px 10px}
+  .mq-job{grid-template-columns:44px 1fr;gap:10px;padding:11px 11px 11px 10px;max-height:340px}
+  .mq-ico{width:44px;height:44px;font-size:20px}.mq-ico svg{width:44px;height:44px}
+  .mq-jt{font-size:14px}
+  .mq-jm{gap:3px 10px;font-size:12px}.mq-jm .fu{margin-left:0}
+  .mq-jd{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .mq-cinta{padding-left:26px}.mq-cinta::before{left:10px}
+  .mq-q{grid-template-columns:28px 1fr;gap:8px;padding:9px 10px}
+  .mq-q .num{left:-27px;width:24px;height:24px;margin-top:-12px;font-size:11px}
+  .mq-q .ic{font-size:19px}
+  .mq-q .t1{font-size:13.5px}.mq-q .t3{font-size:12px}.mq-q .t4{font-size:11.5px}
+  .mq-q .t2{white-space:normal;font-size:12px}
+  .mq-tl .zoom{margin-left:0;width:100%}
+  .mq-tl .zoom button{flex:1;padding:6px 0;font-size:12.5px}
+  .mq-gantt{--lbl:34px}
+  .mq-carril .nom{font-size:9.5px;letter-spacing:.3px}
+  .mq-eje{font-size:10px}
+  .mq-bl{height:15px;line-height:15px;font-size:9.5px}
+  .mq-tipos .fila{grid-template-columns:26px 1fr;gap:4px 8px}
+  .mq-tipos .fila>div:last-child{grid-column:1/-1}
+  .mq-hoy{max-height:360px}
+  .mq-hoy .r{grid-template-columns:38px 20px 1fr auto;gap:6px;font-size:12.5px}
+  .mq-hoy .d u{display:none}
+  .mq-chip{font-size:12px;padding:4px 9px}
+  .mq-tip{max-width:calc(100vw - 20px)}
+}
+@media (hover:none){.mq-bl:hover{outline:none}.mq-bl.toque{opacity:1;outline:2px solid var(--txt);z-index:3}}
 @media (prefers-reduced-motion:reduce){#vista-maq *,#maq-mini *{animation:none!important;transition:none!important}}
 `;
 document.head.appendChild(css);
@@ -260,7 +307,7 @@ vista.innerHTML = `<div class="mq">
   <div class="mq-cols">
     <section class="caja"><h3>Trabajando ahora <span class="n" id="mq-nt">0</span></h3><div class="mq-lista" id="mq-trab"></div></section>
     <section class="caja"><h3>En cola <span class="n" id="mq-nc">0</span></h3><div id="mq-fin"></div><div class="mq-lista mq-cinta" id="mq-cola"></div>
-      <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan cada 2 s: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
+      <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan en cada lectura: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
   </div>
   <section class="caja mq-tl" style="margin-bottom:var(--mq-gap)"><h3>Línea del tiempo <span class="m" style="text-transform:none;letter-spacing:0;font-weight:400">lo que corrió, lo que corre y lo que viene</span>
     <span class="zoom">${[1, 3, 8, 24].map(h => `<button data-mq-span="${h}" class="${h === M.span ? "on" : ""}">${h} h</button>`).join("")}</span></h3>
@@ -317,7 +364,7 @@ async function pedir() {
   if (M.vuelo) return;
   M.vuelo = true;
   const t = ahora();
-  const quiereHist = M.vis && (!M.hist || t - M.histT > 30);
+  const quiereHist = M.vis && (!M.hist || t - M.histT > (REMOTO ? 90 : 30));
   const q = `/api/v2/maquina?desde=${M.ultT.toFixed(1)}` + (quiereHist ? "&hist=1" : "") + (M.vis ? "" : "&mini=1");
   try {
     const r = await fetch(q, {cache: "no-store"});
@@ -338,15 +385,18 @@ async function pedir() {
     M.osc = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim() === "#0e1024";
     pinta();
     if (quiereHist || M.vis) pintaVista(!!d.historial);
+    dispatchEvent(new CustomEvent("maq:datos", {detail: d}));
   } catch (e) {
     set(mini, ".mm-tk", "Sin conexión con el monitor de la máquina");
+    dispatchEvent(new CustomEvent("maq:datos", {detail: {error_red: true}}));
   } finally {
     M.vuelo = false;
   }
 }
 function programa() {
   clearTimeout(M.timer);
-  const cada = document.hidden ? 15000 : (M.vis ? 2000 : 4000);
+  if (document.hidden && REMOTO) return;               // pantalla apagada por el túnel: nada (vuelve al despertar)
+  const cada = document.hidden ? 15000 : (M.vis ? (REMOTO ? 5000 : 2000) : (REMOTO ? 10000 : 4000));
   M.timer = setTimeout(async () => { await pedir(); programa(); }, cada);
 }
 
@@ -650,9 +700,11 @@ function gantt() {
       `<div class="mq-futuro"></div><div class="mq-ahora"></div>`;
   }
   // eje
-  const paso = [600, 1800, 3600, 10800][[1, 3, 8, 24].indexOf(M.span)] || 1800;
+  const base = [600, 1800, 3600, 10800][[1, 3, 8, 24].indexOf(M.span)] || 1800;
+  const anchoEje = (g.querySelector(".mq-eje") || {}).clientWidth || 700;      // en el celular caben menos horas: que no se encimen
+  const paso = Math.max(base, [600, 900, 1800, 3600, 7200, 10800, 21600].find(p => (t1 - t0) / p * 52 <= anchoEje) || 21600);
   const marcas = [];
-  for (let x = Math.ceil(t0 / paso) * paso; x <= t1; x += paso) if (Math.abs(X(x) - X(t)) > 3.5) marcas.push(x);   // la que choca con «ahora» se calla
+  for (let x = Math.ceil(t0 / paso) * paso; x <= t1; x += paso) if (Math.abs(X(x) - X(t)) / 100 * anchoEje > 30) marcas.push(x);   // la que choca con «ahora» se calla
   html(g, ".mq-eje", marcas.map(x => `<span style="left:${X(x)}%">${hhmm(x)}</span>`).join(""));
   const curvaDe = {gpu: [2, "#b45cff", 100], cpu: [1, "#3d7dff", 100], red: [4, "#1aa0e6", null]};
   for (const l of ["gpu", "cpu", "red"]) {
@@ -704,8 +756,8 @@ function gantt() {
   }
   const xa = X(t);
   const ah = g.querySelector(".mq-ahora");
-  ah.style.left = `calc(58px + (100% - 58px) * ${xa / 100})`;
-  g.querySelector(".mq-futuro").style.left = `calc(58px + (100% - 58px) * ${xa / 100})`;
+  ah.style.left = `calc(var(--lbl) + (100% - var(--lbl)) * ${xa / 100})`;
+  g.querySelector(".mq-futuro").style.left = `calc(var(--lbl) + (100% - var(--lbl)) * ${xa / 100})`;
 }
 
 // ================================================================ animación continua (anillos, chispas de las gráficas, relojes)
@@ -800,6 +852,7 @@ function chispa(cv, idx, v) {                           // las últimas 10 min, 
 // ================================================================ eventos
 const tip = $("mq-tip");
 vista.addEventListener("mousemove", e => {
+  if (TACTIL) return;
   const b = e.target.closest(".mq-bl");
   if (!b) { tip.classList.remove("on"); return; }
   const h = M.tips.get(b.dataset.k);
@@ -811,7 +864,24 @@ vista.addEventListener("mousemove", e => {
   tip.classList.add("on");
 });
 vista.addEventListener("mouseleave", () => tip.classList.remove("on"));
+if (TACTIL) addEventListener("scroll", () => tip.classList.remove("on"), {passive: true});
 vista.addEventListener("click", e => {
+  const bl = e.target.closest(".mq-bl");
+  vista.querySelectorAll(".mq-bl.toque").forEach(x => x !== bl && x.classList.remove("toque"));
+  if (TACTIL || e.pointerType === "touch") {
+    const h = bl && M.tips.get(bl.dataset.k);
+    clearTimeout(tip._t);
+    if (!h || bl.classList.contains("toque")) { tip.classList.remove("on"); if (bl) bl.classList.remove("toque"); }
+    else {
+      bl.classList.add("toque");
+      tip.innerHTML = h; tip._h = h;
+      tip.classList.add("on");
+      const r = bl.getBoundingClientRect(), w = tip.offsetWidth, hh = tip.offsetHeight;
+      tip.style.left = Math.max(10, Math.min(innerWidth - w - 10, e.clientX - w / 2)) + "px";
+      tip.style.top = (r.top > hh + 16 ? r.top - hh - 8 : r.bottom + 8) + "px";
+      tip._t = setTimeout(() => { tip.classList.remove("on"); bl.classList.remove("toque"); }, 5000);
+    }
+  }
   const z = e.target.closest("[data-mq-span]");
   if (!z) return;
   M.span = +z.dataset.mqSpan;

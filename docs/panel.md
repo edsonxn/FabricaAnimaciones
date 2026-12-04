@@ -339,6 +339,14 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
 - **Nunca espera al escaneo de proyectos:** con la CPU al 100 % `estado()` tarda ~45 s; la Máquina usa el último que tenga el
   panel y pide otro en segundo plano. El texto visible pasa por `agente_vivo.tapar` y no manda líneas de comandos crudas
   (el panel remoto la reenvía).
+- **En el celular** (3-dic-2026, pedido del usuario): **`clicknbusiness.com.mx/maquina/`** (carpeta de `DOMINIO_EXTRAS`
+  que reenvía al túnel de hoy; entra sola si ese celular ya guardó la clave con `…/fabrica/#k=`) · por la puerta `/maquina`
+  (`ATAJOS`) · en la PC `/v2/maquina`. Es `nucleo/panel_maquina.html` (cabecera fija, ◐ tema, 🏭 vuelve al panel móvil) con
+  la MISMA vista; en el panel móvil, los anillos de arriba y el botón «⚡ Máquina» la abren. A ≤ 640 px: dos anillos por
+  fila, tarjetas a lo ancho, eje con menos horas, y tocar un bloque de la línea del tiempo abre su ficha (no hay ratón).
+  **Por el túnel** pregunta cada 5 s (local 2 s), el historial cada 90 s y nada con la pantalla apagada; cada lectura ~11 KB
+  (~2 KB con gzip de la puerta). Requiere `python fab.py panel --remoto` encendido; ngrok gratis pide «Visit Site» con cada
+  URL nueva (la app Android no).
 
 ## Pestaña «Canales» (8-oct-2026)
 El panel de estadísticas (`nucleo/estadisticas.py` + plantilla `nucleo/estadisticas.html`) vive dentro del panel como tercera pestaña: un `<iframe>` a `/canales`, que arma la misma plantilla con los datos de `canales/metricas/panel/<alias>.json` y los proyectos en producción. `python fab.py estadisticas` sigue generando la copia suelta (`canales/metricas/panel_canales.html`), sin botones que escriban.

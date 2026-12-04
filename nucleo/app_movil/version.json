@@ -1,9 +1,9 @@
 {
  "web": {
-  "version": "2026.10.30-a",
-  "fecha": "30 de octubre de 2026",
+  "version": "2026.12.03-a",
+  "fecha": "3 de diciembre de 2026",
   "notas": [
-   "🤖 En vivo en el teléfono: el botón 🤖 de arriba abre a los robots trabajando, y cada video tiene el suyo en su ficha."
+   "⚡ Máquina: toca los anillos de arriba (o el botón ⚡) para ver qué trabaja en la CPU y la GPU, la cola de lo que espera turno con su hora de término y cuánto tarda cada proceso."
   ]
  },
  "apk": {

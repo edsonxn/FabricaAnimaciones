@@ -42,6 +42,12 @@ header{position:sticky;top:0;z-index:20;padding:calc(10px + var(--safe-t)) 16px 
 
 /* ---------- sistema (anillos) */
 .sis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.sis{cursor:pointer}
+.ver-maq{display:flex;align-items:center;gap:7px;width:100%;margin-top:8px;padding:9px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);
+  font-size:13px;text-align:left;transition:transform .15s}
+.ver-maq:active{transform:scale(.98)}
+.ver-maq span{flex:1;min-width:0;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ver-maq i{font-style:normal;color:var(--run);font-weight:700}
 .anillo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 6px 7px;display:flex;flex-direction:column;align-items:center;gap:2px}
 .anillo svg{width:44px;height:44px;transform:rotate(-90deg)}
 .anillo circle{fill:none;stroke-width:5}
@@ -217,7 +223,8 @@ nav.abajo button.on span{transform:translateY(-2px) scale(1.12)}
       <button class="ico" id="b-app" title="App"><span>📲</span></button>
     </div>
   </div>
-  <div class="sis" id="sis"></div>
+  <div class="sis" id="sis" title="Abrir la Máquina"></div>
+  <button class="ver-maq" id="b-maq">⚡ <b>Máquina</b><span>qué corre, la cola y cuándo termina</span><i>›</i></button>
   <div class="tabs" id="tabs"><div class="ind" id="ind"></div></div>
   <div class="buscar" id="buscar"><input id="q" type="search" placeholder="Buscar video…" autocomplete="off"></div>
   <div class="chips" id="chips"></div>
@@ -229,7 +236,7 @@ nav.abajo button.on span{transform:translateY(-2px) scale(1.12)}
 <div class="toasts" id="toasts"></div>
 <script>
 "use strict";
-const RUTA=k=>location.pathname.startsWith("/v2/")?({"/juego":"/v2/aldea","/m":"/v2/movil","/fabrica3d":"/v2/juego"}[k]||k):k;   // en la PC sin la puerta no hay atajos
+const RUTA=k=>location.pathname.startsWith("/v2/")?({"/juego":"/v2/aldea","/m":"/v2/movil","/fabrica3d":"/v2/juego","/maquina":"/v2/maquina"}[k]||k):k;   // en la PC sin la puerta no hay atajos
 const $=s=>document.querySelector(s),enc=encodeURIComponent,encR=r=>r.split("/").map(enc).join("/");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -560,6 +567,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-ir]"
   if(b.dataset.ir==="fabrica3d"){location.href=RUTA("/fabrica3d");return;}
   if(b.dataset.ir==="recargar"){sfx("refresca");S.firmaLista="";await Promise.all([cargar(true),cargarSis(),cargarPor()]);toast("↻ Datos al día","run");}});
 $("#b-vivo").onclick=()=>{sfx("abre");vibra(15);location.href="/v2/vivo";};
+$("#b-maq").onclick=$("#sis").onclick=()=>{sfx("abre");vibra(15);location.href=RUTA("/maquina");};   // «⚡ Máquina» (3-dic-2026)
 $("#b-buscar").onclick=()=>{const b=$("#buscar");b.classList.toggle("on");sfx("tap");if(b.classList.contains("on"))$("#q").focus();else{$("#q").value="";S.q="";pintar();}};
 $("#q").oninput=e=>{S.q=e.target.value.trim();S.limite=24;pintar();};
 // deslizar a los lados cambia de pestaña

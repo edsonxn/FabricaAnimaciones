@@ -18,6 +18,7 @@ Estudio Amaya (10-nov-2026): /amaya/… -> nucleo/amaya/servidor.py (127.0.0.1:8
 PROPIA llave (`clave_amaya`, cookie fab_amaya) que SOLO abre /amaya/ (la de papá también entra); en el dominio,
 clicknbusiness.com.mx/amaya/ (página propia con ping y pantalla «la fábrica está dormida»).
 
+«⚡ Máquina» (3-dic-2026): /maquina = qué corre en la CPU/GPU, la cola y cuándo termina; dominio …/maquina/.
 App del teléfono (28-oct-2026): /m (o /movil) = panel de estatus, /juego = la fábrica en 3D; en el dominio,
 clicknbusiness.com.mx/panel/, /juego/ y /vivo/ (carpetas hermanas de /fabrica/, mismo reenvío).
 
@@ -50,11 +51,12 @@ LOG_TUNEL = os.path.join(RAIZ, "panel_remoto_tunel.log")
 PUERTO = 8770
 PANELES = (8765, 8766)                 # el primero que sirva /v2 (el de 8765 puede ser anterior al lienzo)
 COOKIE = "fab_llave"
-ATAJOS = {"/m": "/v2/movil", "/movil": "/v2/movil", "/juego": "/v2/aldea", "/aldea": "/v2/aldea", "/fabrica3d": "/v2/juego", "/vivo": "/v2/vivo"}
+ATAJOS = {"/m": "/v2/movil", "/movil": "/v2/movil", "/juego": "/v2/aldea", "/aldea": "/v2/aldea", "/fabrica3d": "/v2/juego", "/vivo": "/v2/vivo",
+          "/maquina": "/v2/maquina"}                  # «⚡ Máquina» en el celular (3-dic-2026)
 # sin clave: lo que el navegador pide sin cookie para instalar la app (manifest, iconos, service worker, three.js)
 PUBLICO = re.compile(r"^/v2/app/[A-Za-z0-9_.-]+\.(png|webmanifest|js|json)$")
 DOMINIO_EXTRAS = {"panel": "/m", "juego": "/juego", "vivo": "/v2/vivo",    # carpetas del dominio además de la principal -> ruta del túnel
-                  "envivo": "/envivo/movil"}
+                  "envivo": "/envivo/movil", "maquina": "/maquina"}
 AMAYA = 8795                           # Estudio Amaya (nucleo/amaya/servidor.py): /amaya/… con la llave de Amaya o la de papá
 COOKIE_AMAYA = "fab_amaya"
 AMAYA_PUBLICO = {"/ping.png", "/manifest.webmanifest", "/icono-192.png", "/icono-512.png", "/sw.js"}
@@ -560,7 +562,7 @@ def iniciar(a):
         d = c["dominio"]
         raiz = d["url"].rsplit("/", 2)[0]
         print(f"  Dirección fija (siempre lleva al túnel de hoy): {d['url']}")
-        print(f"  En el teléfono: panel {raiz}/panel/  ·  juego {raiz}/juego/")
+        print(f"  En el teléfono: panel {raiz}/panel/  ·  máquina {raiz}/maquina/  ·  juego {raiz}/juego/")
         print(f"  Primera vez en un celular (guarda la clave en ESE celular, nunca en el servidor): {d['url']}#k={quote(c['clave'])}")
     print(f"  Enlace directo con la clave (luego basta {c['url']}/v2):")
     print(f"  {enlace}")

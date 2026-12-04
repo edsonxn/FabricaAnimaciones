@@ -24,6 +24,7 @@ Solo lee, salvo las miniaturas (previews/_v2/), el audio liviano para el navegad
   /v2/obra[?video=X|?tele=1]   «La obra» (19-nov-2026): vista RTS de lo que se produce (pop-up de «Canales» y vista 1 de la tele)
   /api/v2/obra                 {obras: [video, titulo, canal, progreso, etapa_n, sale, vistazos, materiales…], libres: [huecos por llenar]}
   /v2/obra/img/<n> · /v2/obra/sonido/<n>   sprites y sonidos de nucleo/obra/ (lista blanca de nombres)
+  /v2/maquina                  la Máquina sola, para el celular (nucleo/panel_maquina.html; puerta /maquina)
   /api/v2/maquina · /v2/maquina.js   monitor de la máquina: trabajos de CPU/GPU, cola con horas estimadas e historial
                                (3-dic-2026; lo sirve maquina.py, que se recarga solo como este módulo)
 """
@@ -868,7 +869,7 @@ def get(h, ruta):
         return h._enviar(200, open(os.path.join(AQUI, "panel_vivo.html"), "rb").read(), "text/html; charset=utf-8", cache="no-cache")
     if ruta.rstrip("/") == "/v2/obra" or ruta.startswith("/v2/obra/") or ruta == "/api/v2/obra":
         return _obra_get(h, ruta)
-    if ruta in ("/v2/maquina.js", "/api/v2/maquina"):      # pestaña «⚡ Máquina» del panel clásico (3-dic-2026)
+    if ruta in ("/v2/maquina", "/v2/maquina/", "/v2/maquina.js", "/api/v2/maquina"):   # «⚡ Máquina» (3-dic-2026): pestaña y página del celular
         return _maquina().get(h, ruta, arg)
     if ruta == "/api/v2/agente":
         try:

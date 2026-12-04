@@ -456,7 +456,9 @@ def _linea_cl(c, d):
                 if nom == "update_plan":
                     _plan_cl(c, inp)
                 elif nom == "wrap_up":
-                    c["plan"] = [[p[0], "completed" if p[1] == "in_progress" else p[1]] for p in (c.get("plan") or [])]
+                    # cerrar el turno palomea TODA la lista, como la app (antes solo el paso en curso y lo demás quedaba
+                    # «pendiente» para siempre: el Visual decía «sigue: armar el video» con el video ya entregado; 4-dic)
+                    c["plan"] = [[p[0], "completed"] for p in (c.get("plan") or [])]
                     c["recap"] = (str(inp.get("recap") or "")[:1200], str(inp.get("ask") or "")[:300], t)
                 else:
                     c["act"].append((nom, _que_hace(inp), t))
@@ -466,7 +468,7 @@ def _transcripto(st, sid):
     """Estado del historial de una sesión, leído por partes (desde donde se quedó la vez anterior)."""
     tx = st.setdefault("cl_tx", {})
     c = tx.get(sid)
-    if c is None or c.get("v") != 4 or (not c["ruta"] and time.time() - c["buscado"] > 60):
+    if c is None or c.get("v") != 5 or (not c["ruta"] and time.time() - c["buscado"] > 60):
         ruta = None
         try:
             for dd in os.listdir(CL_PROYECTOS):
@@ -477,7 +479,7 @@ def _transcripto(st, sid):
         except OSError:
             pass
         c = tx[sid] = dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, tok=0, herr=0, ids=set(),
-                           ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12), v=4,
+                           ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12), v=5,
                            dijo=None, penso=None, pidio=None, plan=[], recap=None, act=collections.deque(maxlen=24))
     if not c["ruta"]:
         return c

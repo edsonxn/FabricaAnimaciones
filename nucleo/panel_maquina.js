@@ -334,6 +334,43 @@ css.textContent = `
 }
 @media (hover:none){.mq-bl:hover{outline:none}.mq-bl.toque{opacity:1;outline:2px solid var(--txt);z-index:3}}
 @media (prefers-reduced-motion:reduce){#vista-maq *,#maq-mini *{animation:none!important;transition:none!important}}
+.mq-g[data-k="cpu"],.mq-g[data-k="gpu"],.mq-g[data-k="ram"],.mq-g[data-k="vram"]{cursor:pointer}
+.mq-g[data-k="cpu"]:hover,.mq-g[data-k="gpu"]:hover,.mq-g[data-k="ram"]:hover,.mq-g[data-k="vram"]:hover{border-color:color-mix(in srgb,var(--txt) 35%,var(--line))}
+.mq-g .ver{font-size:10.5px;color:var(--mut);margin-top:3px;opacity:.8}
+.mq-pm{position:fixed;inset:0;z-index:80;background:rgba(5,8,20,.55);backdrop-filter:blur(3px);display:flex;justify-content:flex-end}
+.mq-pm[hidden]{display:none}
+.mq-pm-c{width:min(660px,100%);height:100%;overflow:auto;background:var(--panel);border-left:1px solid var(--line);padding:0 18px 18px;color:var(--txt);box-shadow:-20px 0 60px rgba(0,0,0,.35)}
+.mq-pm .hd{display:flex;align-items:center;gap:8px;position:sticky;top:0;background:var(--panel);padding:14px 0 10px;z-index:2;flex-wrap:wrap}
+.mq-pm .hd>b{font-size:17px;flex:1;min-width:150px}
+.mq-pm .hd button,.mq-pm .bt button,.mq-acc button,.mq-pm .nota button{font:inherit;font-size:12px;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);cursor:pointer}
+.mq-pm .hd button.on{background:var(--txt);color:var(--panel);border-color:var(--txt)}
+.mq-pm .bt button.on,.mq-acc button.on{background:#d97757;border-color:#d97757;color:#fff}
+.mq-pm .bt button:disabled,.mq-acc button:disabled{opacity:.5;cursor:wait}
+.mq-pm .rb{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--panel2);margin:4px 0 6px;border:1px solid var(--line)}
+.mq-pm .rb i{display:block;height:100%}
+.mq-pm .ly{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mut)}
+.mq-pm .ly b{color:var(--txt);font-variant-numeric:tabular-nums}
+.mq-pm .ly i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.mq-pm .nota{font-size:12.5px;line-height:1.45;margin:10px 0 0;padding:9px 12px;border-radius:11px;background:var(--panel2);border-left:3px solid #e0a23c}
+.mq-pm .nota.prio{border-left-color:#d97757}
+.mq-pm .lista{margin-top:10px}
+.mq-pm .fp{display:grid;grid-template-columns:26px minmax(0,1fr) 128px;gap:3px 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--line)}
+.mq-pm .fp .ic{font-size:17px;text-align:center}
+.mq-pm .fp .nm{min-width:0}.mq-pm .fp .nm b{font-size:13.5px;font-weight:650}
+.mq-pm .fp .nm em{font-style:normal;font-size:10.5px;padding:0 7px;border-radius:99px;margin-left:6px;vertical-align:1px;color:#fff}
+.mq-pm .fp .nm small{display:block;color:var(--mut);font-size:11.5px;line-height:1.35;margin-top:1px}
+.mq-pm .fp .vl{text-align:right;font-variant-numeric:tabular-nums;font-size:13px;font-weight:650}
+.mq-pm .fp .vl small{display:block;font-weight:400;font-size:11px;color:var(--mut)}
+.mq-pm .fp .vl u{display:block;height:5px;border-radius:3px;background:var(--line);margin-top:3px;overflow:hidden;text-decoration:none}
+.mq-pm .fp .vl u i{display:block;height:100%;border-radius:3px}
+.mq-pm .fp .bt{grid-column:2/-1;display:flex;gap:6px;flex-wrap:wrap}
+.mq-acc{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.mq-job.pausado{opacity:.62}.mq-job.pausado .orb{animation:none}
+.mq-toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);opacity:0;z-index:90;background:var(--txt);color:var(--panel);
+  padding:9px 16px;border-radius:12px;font-size:13px;box-shadow:0 8px 30px rgba(0,0,0,.35);transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
+.mq-toast.on{opacity:1;transform:translateX(-50%)}
+@media (max-width:640px){.mq-pm-c{padding:0 12px 14px}.mq-pm .fp{grid-template-columns:22px minmax(0,1fr) 96px}}
+
 `;
 document.head.appendChild(css);
 
@@ -351,7 +388,7 @@ const GAUGES = [["cpu", "CPU", 1], ["gpu", "GPU", 2], ["ram", "RAM", 3], ["vram"
 vista.innerHTML = `<div class="mq">
   <div class="mq-titular" id="mq-tit">Midiendo la máquina…</div>
   <section class="mq-hero">
-    ${GAUGES.map(([k, n]) => `<div class="caja mq-g" data-k="${k}"><div class="anillo">${anillo("")}<div class="v"><div><b>–<small>%</small></b><i>${n}</i></div></div></div><div class="s"></div><canvas></canvas></div>`).join("")}
+    ${GAUGES.map(([k, n]) => `<div class="caja mq-g" data-k="${k}"><div class="anillo">${anillo("")}<div class="v"><div><b>–<small>%</small></b><i>${n}</i></div></div></div><div class="s"></div><canvas></canvas><div class="ver">ver procesos ›</div></div>`).join("")}
     <div class="caja mq-g mq-tkc" data-k="tok" title="Tokens que procesan TODAS las sesiones de Claude Code de esta PC (con sus subagentes; la caché leída cuenta). El anillo es el límite de 5 horas del plan: la última lectura real + lo gastado desde entonces (≈ estimado).">
       <div class="anillo">${anillo("")}<div class="v"><div><b>–<small>%</small></b><i>LÍMITE 5 H</i></div></div></div>
       <div class="s">midiendo tokens…</div><div class="sem"><span>Semana</span><u><i></i></u><b>–</b></div><div class="est"></div><canvas></canvas></div>
@@ -528,6 +565,7 @@ function pintaVista(conHist) {
   cola(d);
   sesiones(d);
   tokens(d);
+  if (M.pm) procesosPm();
   chips(d);
   if (conHist || !M.ganttT) { historial(); }
   gantt();
@@ -592,7 +630,7 @@ function trabajos(d) {
     e.innerHTML = `<div class="mq-ico"><svg viewBox="0 0 52 52"><circle class="halo" cx="26" cy="26" r="21"/><circle class="orb" cx="26" cy="26" r="24"/></svg><span></span></div>
       <div><div class="mq-jt"><b class="et"></b><span class="mq-res"></span><span class="sub"></span></div><div class="mq-jv"></div>
       <div class="mq-bar"><i></i></div><div class="mq-jm"><span class="ll"></span><span class="fa"></span><span class="te"></span><span class="fu"></span></div>
-      <div class="mq-jd"></div><div class="mq-jr"></div></div>`;
+      <div class="mq-jd"></div><div class="mq-jr"></div><div class="mq-acc"></div></div>`;
     return e;
   }, (e, j) => {
     e.style.setProperty("--c", col(j.tipo));
@@ -604,7 +642,10 @@ function trabajos(d) {
     set(e, ".et", j.etiqueta + (j.miembros > 1 ? ` ×${j.miembros}` : ""));
     const r = e.querySelector(".mq-res"); r.className = "mq-res " + j.recurso; set(r, null, REC[j.recurso] || "");
     set(e, ".sub", j.sub || "");
-    html(e, ".mq-jv", vidTxt(j) + (j.en_turno ? ` · <span title="lo lanzó turno.py">en turno</span>` : ""));
+    html(e, ".mq-jv", vidTxt(j) + (j.en_turno ? ` · <span title="lo lanzó turno.py">en turno</span>` : "") +
+      (j.pausado ? ` · <b>⏸ en pausa</b>` : "") + (j.prio ? ` · <b style="color:#d97757">⚡ con prioridad</b>` : ""));
+    e.classList.toggle("pausado", !!j.pausado);
+    html(e, ".mq-acc", botones(j));
     set(e, ".mq-jd", j.detalle || "");
     const fu = e.querySelector(".fu");
     fu.className = "fu " + (j.fuente || "");
@@ -1057,6 +1098,92 @@ function chispa(cv, idx, v) {                           // las últimas 10 min, 
   c.shadowBlur = 0;
 }
 
+
+// ================================================================ procesos (clic en CPU/GPU/RAM) y control de trabajos (4-dic)
+const CAT = {fab: ["Fábrica", "#5b8def"], claude: ["Sesiones de Claude", "#d97757"], win: ["Windows", "#8a93b8"], otro: ["Otros programas", "#c9a04a"]};
+const pm = document.createElement("div");
+pm.className = "mq mq-pm"; pm.id = "mq-pm"; pm.hidden = true;
+pm.innerHTML = `<div class="mq-pm-c" role="dialog" aria-label="Procesos activos"><div class="hd"><b>Procesos activos</b>
+  <button data-o="cpu">CPU</button><button data-o="gpu">GPU</button><button data-o="ram">RAM</button><button class="x" aria-label="Cerrar">✕</button></div>
+  <div class="res"></div><div class="notas"></div><div class="lista"></div></div>`;
+document.body.appendChild(pm);
+const toast = document.createElement("div");
+toast.className = "mq-toast";
+document.body.appendChild(toast);
+function aviso(t) { toast.textContent = t; toast.classList.add("on"); clearTimeout(toast._t); toast._t = setTimeout(() => toast.classList.remove("on"), 4200); }
+function abrePm(o) { M.pm = o; pm.hidden = false; document.documentElement.style.overflow = "hidden"; procesosPm(); }
+function cierraPm() { M.pm = null; pm.hidden = true; document.documentElement.style.overflow = ""; }
+function botones(j) {
+  const ids = esc((j.ids || [j.id]).join(","));
+  return `<button data-a="${j.prio ? "normal" : "prioridad"}" data-ids="${ids}" class="${j.prio ? "on" : ""}" title="${j.prio ? "Quitar la prioridad: todos vuelven a compartir por igual" :
+    "Este trabajo va primero: sube su prioridad y baja la de los demás trabajos de la fábrica (el panel, las sesiones y tus programas no se tocan). Se quita sola cuando termina."}">${j.prio ? "⚡ Con prioridad · quitar" : "⚡ Darle prioridad"}</button>` +
+    `<button data-a="${j.pausado ? "seguir" : "pausar"}" data-ids="${ids}" class="${j.pausado ? "on" : ""}" title="${j.pausado ? "Que siga trabajando donde se quedó" :
+    "Congela este trabajo (no gasta CPU ni GPU) para que otro termine antes; sigue ocupando su RAM y VRAM. Si tiene el turno de la GPU, los que esperan siguen esperando."}">${j.pausado ? "▶ Seguir" : "⏸ Pausar"}</button>`;
+}
+async function accionMq(b) {
+  if (b.dataset.a === "pausar" && !confirm("¿Pausar este trabajo? Se congela donde va y sigue con ▶ Seguir.")) return;
+  b.disabled = true;
+  try {
+    const r = await fetch("/api/v2/maquina/accion", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({accion: b.dataset.a, ids: (b.dataset.ids || "").split(",").filter(Boolean)})});
+    const d = await r.json();
+    aviso(d.msg || (d.ok ? "Hecho" : "No se pudo"));
+  } catch (e) { aviso("No se pudo: " + e.message); }
+  setTimeout(() => { b.disabled = false; pedir(); }, 600);
+}
+function procesosPm() {
+  const d = M.d;
+  if (!d || !M.pm) return;
+  const o = M.pm, val = f => (o === "ram" ? f.ram : f[o]) || 0;
+  pm.querySelectorAll(".hd button[data-o]").forEach(b => b.classList.toggle("on", b.dataset.o === o));
+  const fs = (d.procesos || []).filter(f => val(f) > (o === "ram" ? 50 : 0.05)).sort((a, b) => val(b) - val(a));
+  const por = {};
+  fs.forEach(f => por[f.cat] = (por[f.cat] || 0) + val(f));
+  let res;
+  if (o === "ram") {
+    const ram = d.ram || {}, tot = (ram.total_gb || 0) * 1024;
+    const segs = Object.keys(CAT).filter(k => por[k]).map(k => ({k, v: tot ? por[k] / tot * 100 : 0}));
+    res = `<div class="rb">${segs.map(s => `<i style="width:${s.v.toFixed(1)}%;background:${CAT[s.k][1]}"></i>`).join("")}</div>` +
+      `<div class="ly">${segs.map(s => `<span><i style="background:${CAT[s.k][1]}"></i>${CAT[s.k][0]} <b>${gb(por[s.k])}</b></span>`).join("")}<span>en uso <b>${ram.usado_gb ?? "–"} de ${ram.total_gb ?? "–"} GB</b></span></div>`;
+  } else {
+    const tot = Math.max(0, Math.min(100, o === "cpu" ? (d.cpu && d.cpu.uso) || 0 : (d.gpu && d.gpu.uso) || 0));
+    const suma = Object.values(por).reduce((a, b) => a + b, 0), k = suma > tot && suma ? tot / suma : 1;
+    const segs = Object.keys(CAT).filter(c => por[c] >= 0.1).map(c => ({c, v: por[c] * k}));
+    const sin = Math.max(0, tot - suma * k);
+    res = `<div class="rb">${segs.map(s => `<i style="width:${s.v.toFixed(1)}%;background:${CAT[s.c][1]}" title="${CAT[s.c][0]} ${Math.round(s.v)} %"></i>`).join("")}` +
+      (sin >= 0.5 ? `<i style="width:${sin.toFixed(1)}%;background:color-mix(in srgb,var(--mut) 40%,transparent)"></i>` : "") + `</div>` +
+      `<div class="ly">${segs.map(s => `<span><i style="background:${CAT[s.c][1]}"></i>${CAT[s.c][0]} <b>${Math.round(s.v)} %</b></span>`).join("")}` +
+      (sin >= 0.5 ? `<span>sin atribuir <b>${Math.round(sin)} %</b></span>` : "") + `<span>libre <b>${Math.round(100 - tot)} %</b></span></div>`;
+  }
+  html(pm, ".res", res);
+  const notas = [];
+  if (d.prio) notas.push(`<div class="nota prio">⚡ Un trabajo tiene prioridad: los demás de la fábrica trabajan con lo que sobre. <button data-a="normal">Quitar prioridad</button></div>`);
+  const ram = d.ram || {};
+  if (ram.pct >= 85) notas.push(`<div class="nota">La <b>RAM está al ${Math.round(ram.pct)} %</b>: Windows comprime memoria y la manda al disco, y eso gasta CPU (la «Compresión de memoria» y buena parte del modo núcleo) y frena a todos. Pausar un trabajo pesado o cerrar pestañas de Chrome lo baja.</div>`);
+  const md = d.cpu_modo || {};
+  if (o === "cpu" && md.nucleo != null) notas.push(`<div class="nota" style="border-left-color:var(--line)">De la CPU, <b>${md.nucleo} %</b> es modo núcleo (leer y escribir archivos, memoria, controladores: cuenta dentro de cada programa) e <b>${md.irq} %</b> interrupciones del hardware. «Procesos cortos» son los que nacen y mueren entre dos lecturas (cada comando de una sesión, ffprobe…).</div>`);
+  if (o === "gpu") notas.push(`<div class="nota" style="border-left-color:var(--line)">La GPU se reparte por turnos de tiempo entre quien la pida. Para que una tarea la tenga toda, pausa las demás que la usan (⏸).</div>`);
+  html(pm, ".notas", notas.join(""));
+  const mx = Math.max(1, ...fs.map(val));
+  html(pm, ".lista", fs.slice(0, 70).map(f => {
+    const j = f.job ? (d.trabajos || []).find(t => (t.ids || [t.id]).includes(f.k)) : null;
+    const v = val(f), c = CAT[f.cat] || CAT.otro;
+    const otros = [o !== "cpu" ? `CPU ${f.cpu} %` : "", o !== "gpu" && f.gpu >= 0.5 ? `GPU ${f.gpu} %` : "", o !== "ram" ? gb(f.ram) : "", f.n > 1 ? `${f.n} proc.` : ""].filter(Boolean).join(" · ");
+    return `<div class="fp"><div class="ic">${esc(f.icono || "·")}</div><div class="nm"><b>${esc(f.nombre)}</b><em style="background:${c[1]}">${esc(c[0])}</em>` +
+      `<small>${esc([f.video, f.desc, f.exe && f.exe !== f.nombre.toLowerCase() ? f.exe + ".exe" : ""].filter(Boolean).join(" · "))}</small></div>` +
+      `<div class="vl">${o === "ram" ? gb(v) : v.toFixed(1) + " %"}<u><i style="width:${(v / mx * 100).toFixed(1)}%;background:${c[1]}"></i></u><small>${esc(otros)}</small></div>` +
+      (j ? `<div class="bt">${botones(j)}</div>` : "") + `</div>`;
+  }).join("") || `<div class="mq-vacio">Sin datos todavía</div>`);
+}
+pm.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (e.target === pm || (b && b.classList.contains("x"))) return cierraPm();
+  if (!b) return;
+  if (b.dataset.o) { M.pm = b.dataset.o; procesosPm(); return; }
+  if (b.dataset.a) accionMq(b);
+});
+addEventListener("keydown", e => { if (e.key === "Escape" && M.pm) cierraPm(); });
+
 // ================================================================ eventos
 const tip = $("mq-tip");
 vista.addEventListener("mousemove", e => {
@@ -1074,6 +1201,10 @@ vista.addEventListener("mousemove", e => {
 vista.addEventListener("mouseleave", () => tip.classList.remove("on"));
 if (TACTIL) addEventListener("scroll", () => tip.classList.remove("on"), {passive: true});
 vista.addEventListener("click", e => {
+  const ab = e.target.closest("button[data-a]");
+  if (ab) { accionMq(ab); return; }
+  const gg = e.target.closest(".mq-g");
+  if (gg && ["cpu", "gpu", "ram", "vram"].includes(gg.dataset.k)) { abrePm(gg.dataset.k === "vram" ? "gpu" : gg.dataset.k); return; }
   const bl = e.target.closest(".mq-bl");
   vista.querySelectorAll(".mq-bl.toque").forEach(x => x !== bl && x.classList.remove("toque"));
   if (TACTIL || e.pointerType === "touch") {

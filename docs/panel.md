@@ -360,6 +360,21 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   trabajos/turnos de la fábrica que salen de esa sesión) y la duración de sus últimos turnos. Sus procesos salen de «Otros
   programas» y forman el segmento «Sesiones de Claude» de «¿Quién usa la CPU?»; la app de escritorio queda como «Claude (la app)».
   Desde el 4-dic cada tarjeta suma «tokens del turno» (todo lo procesado, caché incluida) y «última hora» (la sesión + sus subagentes).
+- **Procesos activos (clic en CPU, GPU, RAM o VRAM)** (4-dic, pedido del usuario: «por qué Windows y lo demás tiene
+  35 %»): panel lateral con TODO lo que suma, ordenable por CPU/GPU/RAM: trabajos y servicios de la fábrica, sesiones de
+  Claude, programas (nombre amable + qué hacen: Defender, telemetría CompatTelRunner, Acronis…), lo de Windows (Sistema,
+  Compresión de memoria), «Interrupciones y DPC» y «Procesos cortos y sin atribuir» (los que nacen y mueren entre dos
+  lecturas). Notas: RAM ≥ 85 % (Windows comprime y pagina = CPU en modo núcleo) y el % de modo núcleo. Lo medido el
+  4-dic: 34 % de la CPU en modo núcleo con la RAM al 92-94 %; compresión de memoria ~7 %, telemetría ~5 %.
+- **⚡ Darle prioridad / ⏸ Pausar / ▶ Seguir** (4-dic, mismo pedido: «destinar todo el CPU o GPU a una tarea») en cada
+  tarjeta de trabajo y en el panel de procesos (`POST /api/v2/maquina/accion`, solo sobre trabajos de la fábrica).
+  Prioridad: el elegido sube a «arriba de lo normal» y los demás TRABAJOS bajan a «abajo de lo normal» (panel, servicios,
+  sesiones y programas no se tocan); se quita sola al terminar y cada proceso vuelve a la clase que tenía
+  (`cache_escenas` ya corre abajo de lo normal). Pausa: suspende el árbol del trabajo (no gasta CPU/GPU; sigue ocupando
+  RAM/VRAM y, si tenía el turno de GPU, los que esperan siguen esperando); se guarda en `datos/maquina/pausados.json`,
+  así que sobrevive a un reinicio del panel. La GPU no tiene prioridades: para dársela toda a una tarea, pausar las otras.
+  Ojo: repartir la CPU no suma tiempo total (el trabajo es el mismo; con prioridad uno acaba antes y los demás después);
+  lo que sí frena a todos es la RAM o la VRAM llenas.
 - **🪙 Tarjeta «Límite 5 h / tokens»** (4-dic, pedido del usuario: el uso de Claude importa más que su CPU): 5.º medidor
   de la fila de arriba. Un hilo aparte (`maquina-tokens`) lee de TODOS los historiales de `~/.claude/projects/` (con
   `subagents/`) solo el `usage` de cada respuesta, el modelo, su id y la hora (regex sobre bytes, sin el texto) y guarda

@@ -952,6 +952,8 @@ def get(h, ruta):
 
 
 def post(h, ruta, datos):
+    if ruta.startswith("/api/v2/maquina/"):                    # botones de la Máquina: prioridad / pausa (4-dic-2026)
+        return _maquina().post(h, ruta, datos)
     if ruta == "/api/v2/revelar":
         return _json(h, revelar(str(datos.get("video", "")), str(datos.get("ruta", ""))))
     if ruta == "/api/v2/archivar":

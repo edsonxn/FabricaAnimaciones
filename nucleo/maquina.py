@@ -236,6 +236,9 @@ def _cpu_maquina(st):
         idle = b.idle - a.idle
         nuc.append(round(max(0.0, min(100.0, 100 * (1 - idle / tot))) if tot > 0 else 0.0, 1))
         tb, ti = tb + tot, ti + idle
+    if tb > 0:
+        ks = lambda nm: sum(getattr(b, nm, 0) - getattr(a, nm, 0) for a, b in zip(pc, ct))    # noqa: E731
+        st["cpu_modo"] = dict(nucleo=round(100 * ks("system") / tb, 1), irq=round(100 * (ks("interrupt") + ks("dpc")) / tb, 1))
     return (round(max(0.0, min(100.0, 100 * (1 - ti / tb))), 1) if tb > 0 else None), nuc
 
 
@@ -743,6 +746,208 @@ def _tk_resumen(ahora):
     return d
 
 
+# ======================================================================== procesos (clic en CPU/GPU) y control de trabajos
+# 4-dic-2026, pedido del usuario: «al dar clic a CPU ver los procesos activos… por qué Windows y lo demás tiene 35 %» y
+# «un botón para destinar todo el CPU o GPU a una tarea».
+WIN_PROC = {"system", "memory compression", "memcompression", "registry", "secure system", "svchost", "dwm", "csrss", "lsass",
+            "services", "wininit", "winlogon", "smss", "explorer", "searchindexer", "searchhost", "searchprotocolhost",
+            "searchfilterhost", "msmpeng", "nissrv", "mpdefendercoreservice", "compattelrunner", "wmiprvse", "audiodg",
+            "taskmgr", "runtimebroker", "sihost", "ctfmon", "spoolsv", "fontdrvhost", "textinputhost", "startmenuexperiencehost",
+            "shellexperiencehost", "securityhealthservice", "smartscreen", "tiworker", "trustedinstaller", "conhost", "dllhost",
+            "taskhostw", "wudfhost", "lsaiso", "dashost", "usocoreworker", "musnotification", "mousocoreworker", "sgrmbroker",
+            "phoneexperiencehost", "crossdeviceservice", "widgets", "widgetservice", "backgroundtaskhost", "systemsettings",
+            "applicationframehost", "searchapp", "msedgewebview2", "onedrive", "onedrive.sync.service", "wlanext", "unsecapp"}
+DESC_PROC = {
+    "system": ("Sistema (núcleo de Windows)", "Discos, red y controladores; sube cuando se escriben muchos archivos"),
+    "memory compression": ("Compresión de memoria", "Windows comprime la RAM porque está casi llena; baja si se libera RAM"),
+    "memcompression": ("Compresión de memoria", "Windows comprime la RAM porque está casi llena; baja si se libera RAM"),
+    "registry": ("Registro de Windows", ""),
+    "compattelrunner": ("Telemetría de Windows", "«Compatibility Appraiser»: revisa programas para Microsoft; se puede cerrar"),
+    "msmpeng": ("Windows Defender", "Revisa cada archivo nuevo (los renders escriben muchos)"),
+    "mpdefendercoreservice": ("Windows Defender", ""),
+    "anti_ransomware_service": ("Acronis (protección)", "Vigila los archivos que cambian"),
+    "svchost": ("Servicios de Windows", "Actualizaciones, red, audio… varios en uno"),
+    "dwm": ("Pantalla de Windows", "Dibuja las ventanas"),
+    "taskmgr": ("Administrador de tareas", "Abierto también gasta CPU"),
+    "searchindexer": ("Indexador de búsqueda", "Windows cataloga archivos nuevos"),
+    "tiworker": ("Windows Update", "Instalando actualizaciones"),
+    "trustedinstaller": ("Windows Update", "Instalando actualizaciones"),
+    "wmiprvse": ("WMI de Windows", "Responde consultas del sistema (los monitores lo usan)"),
+    "audiodg": ("Audio de Windows", ""),
+    "explorer": ("Explorador de Windows", ""),
+    "chrome": ("Chrome", "Pestañas y extensiones abiertas"),
+    "msedge": ("Edge", ""),
+    "msedgewebview2": ("WebView de Edge", "Ventanas web de otras apps"),
+    "claude": ("Claude (la app)", "Ventanas de la app de escritorio"),
+    "nvidia overlay": ("NVIDIA Overlay", "Se puede apagar en GeForce Experience"),
+    "onedrive": ("OneDrive", "Sincronizando archivos"),
+    "truimagemonitor": ("Acronis True Image", ""),
+    "trueimagemonitor": ("Acronis True Image", ""),
+}
+PRIO_ALTA, PRIO_BAJA, PRIO_NORMAL = 0x8000, 0x4000, 0x20     # ABOVE_NORMAL, BELOW_NORMAL, NORMAL (clases de Windows)
+PAUSADOS = os.path.join(DATOS, "pausados.json")
+
+
+def _procesos(st, snap, base, cpu_de, pmon, fab_set, cl_set, listas, sesiones, cpu_tot):
+    """Todas las filas que suman la CPU: trabajos, sesiones de Claude, programas, Windows, interrupciones y lo que no se
+    alcanza a atribuir (procesos que nacen y mueren entre dos lecturas)."""
+    filas = []
+    que = dict(trabajo="Trabajo de la fábrica", turno="Turno de GPU: espera o lanza el siguiente paso",
+               servicio="Servicio o ayudante de la fábrica", espera="Espera el candado de la voz")
+    for nombre, lista in listas:
+        for j in lista:
+            et = j.get("etiqueta") or j.get("nombre") or ("Turno de GPU" if nombre == "turno" else "Espera")
+            filas.append(dict(k=j["id"], cat="fab", nombre=_tapar(et), video=j.get("video"), icono=j.get("icono") or
+                              {"turno": "⏳", "servicio": "🛠️", "espera": "⏸️"}.get(nombre, "⚙️"), n=j["n_proc"], cpu=j["cpu"],
+                              gpu=j["gpu"], ram=j["ram"], desc=que[nombre], job=nombre == "trabajo"))
+    for s in sesiones:
+        filas.append(dict(k="s" + s["id"], cat="claude", nombre=_tapar(s["nombre"]), icono="🤖", n=s["n_proc"], cpu=s["cpu"], gpu=0,
+                          ram=s["ram"], desc="Sesión de Claude Code (lo que lanzó va en su trabajo)"))
+    grupos = {}
+    for pid, sp in snap.items():
+        if pid == 0 or pid in fab_set or pid in cl_set:
+            continue
+        b = base[pid] or ("system" if pid == 4 else "")
+        if not b:
+            continue
+        g = grupos.setdefault(b, dict(k="p" + b, n=0, cpu=0.0, ram=0.0, gpu=0.0))
+        g["n"] += 1
+        g["cpu"] += cpu_de(pid)
+        g["ram"] += sp[2] / 1048576
+        g["gpu"] += pmon.get(pid, 0.0)
+    for b, g in grupos.items():
+        nom, desc = DESC_PROC.get(b, (b, ""))
+        win = b in WIN_PROC
+        g.update(cat="win" if win else "otro", icono="🪟" if win else "📦", nombre=nom, exe=b, desc=desc,
+                 cpu=round(g["cpu"], 1), ram=round(g["ram"]), gpu=round(g["gpu"], 1))
+        filas.append(g)
+    modo = st.get("cpu_modo") or {}
+    if (modo.get("irq") or 0) >= 0.1:
+        filas.append(dict(k="irq", cat="win", nombre="Interrupciones y DPC", icono="⚡", n=0, cpu=modo["irq"], gpu=0, ram=0,
+                          desc="Controladores de hardware (tarjeta de video, red, USB, discos)"))
+    resto = round((cpu_tot or 0) - sum(f["cpu"] for f in filas), 1)
+    if resto >= 0.5:
+        filas.append(dict(k="resto", cat="win", nombre="Procesos cortos y sin atribuir", icono="·", n=0, cpu=resto, gpu=0, ram=0,
+                          desc="Los que nacen y terminan entre dos lecturas (ffprobe, comandos de las sesiones de Claude…)"))
+    filas = [f for f in filas if f["cpu"] >= 0.1 or f["gpu"] >= 0.5 or f["ram"] >= 200]
+    filas.sort(key=lambda f: -(f["cpu"] * 3 + f["gpu"]))
+    return filas[:90]
+
+
+def _pausados():
+    try:
+        with open(PAUSADOS, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def _guardar_pausados(pz):
+    try:
+        os.makedirs(DATOS, exist_ok=True)
+        with open(PAUSADOS, "w", encoding="utf-8") as f:
+            json.dump(pz, f)
+    except OSError:
+        pass
+
+
+def _control(st, snap):
+    """Aplica la prioridad pedida: el trabajo elegido sube a «arriba de lo normal» y los demás trabajos de la fábrica bajan
+    a «abajo de lo normal» (el panel, los servicios y las sesiones no se tocan). Se quita sola cuando el elegido termina.
+    Limpia las pausas de trabajos que ya no existen."""
+    if not psutil:
+        return
+    miem = st.get("miembros") or {}
+    prio = {j for j in (st.get("prio") or ()) if j in miem}
+    if st.get("prio") and not prio:
+        st["prio"] = None                                # el elegido terminó: todos vuelven a normal
+    hecho = st.setdefault("prio_hecho", {})              # pid → (creado, clase que puso el panel, clase que tenía)
+    quiero = {}
+    if prio:
+        for jid, ms in miem.items():
+            for pid in ms:
+                quiero[pid] = PRIO_ALTA if jid in prio else PRIO_BAJA
+    for pid, clase in quiero.items():
+        crea = snap[pid][4] if pid in snap else None
+        h = hecho.get(pid)
+        if crea is None or (h and h[0] == crea and h[1] == clase):
+            continue
+        try:
+            pr = psutil.Process(pid)
+            orig = h[2] if h and h[0] == crea else int(pr.nice())    # la de antes (cache_escenas ya corre abajo de lo normal)
+            pr.nice(clase)
+            hecho[pid] = (crea, clase, orig)
+        except Exception:                                # noqa: BLE001  (protegido o ya terminó)
+            hecho[pid] = (crea, clase, PRIO_NORMAL)
+    for pid in [p for p in hecho if p not in quiero]:
+        h = hecho.pop(pid)
+        if pid in snap and snap[pid][4] == h[0]:
+            try:
+                psutil.Process(pid).nice(h[2] if len(h) > 2 else PRIO_NORMAL)
+            except Exception:                            # noqa: BLE001
+                pass
+    pz = st.get("pausados")
+    if pz is None:
+        pz = st["pausados"] = _pausados()
+    vivos = [j for j, ps in pz.items() if any(p in snap and snap[p][4] == c for p, c in ps)]
+    if len(vivos) != len(pz):
+        st["pausados"] = {j: pz[j] for j in vivos}
+        _guardar_pausados(st["pausados"])
+
+
+def accion(acc, ids):
+    """Botones de la vista: prioridad / normal / pausar / seguir sobre trabajos de la fábrica (nunca otros procesos)."""
+    st = _st()
+    miem = st.get("miembros") or {}
+    ids = [i for i in ids if i in miem] if acc != "normal" else ids
+    if acc == "normal":
+        st["prio"] = None
+        return dict(ok=True, msg="Todos los trabajos vuelven a compartir la máquina por igual")
+    if not ids:
+        return dict(ok=False, msg="Ese trabajo ya terminó")
+    if acc == "prioridad":
+        st["prio"] = set(ids)
+        snap = (st.get("prev") or (0, {}))[1]
+        try:
+            _control(st, snap)
+        except Exception:                                # noqa: BLE001
+            pass
+        return dict(ok=True, msg="Prioridad puesta: ese trabajo va primero y los demás de la fábrica esperan detrás")
+    if acc in ("pausar", "seguir") and psutil:
+        snap = (st.get("prev") or (0, {}))[1]
+        pz = st.get("pausados")
+        if pz is None:
+            pz = st["pausados"] = _pausados()
+        n = 0
+        for jid in ids:
+            ps = pz.get(jid) if acc == "seguir" else [[p, snap[p][4]] for p in miem[jid] if p in snap]
+            for pid, crea in ps or ():
+                if pid not in snap or snap[pid][4] != crea:
+                    continue
+                try:
+                    pr = psutil.Process(pid)
+                    pr.suspend() if acc == "pausar" else pr.resume()
+                    n += 1
+                except Exception:                        # noqa: BLE001
+                    pass
+            if acc == "pausar":
+                pz[jid] = ps
+            else:
+                pz.pop(jid, None)
+        _guardar_pausados(pz)
+        return dict(ok=n > 0, msg=(f"En pausa ({n} procesos): no gasta CPU ni GPU, pero sigue ocupando RAM y VRAM" if acc == "pausar"
+                                   else f"Sigue trabajando ({n} procesos)") if n else "No se pudo (¿ya terminó?)")
+    return dict(ok=False, msg="Acción desconocida")
+
+
+def post(h, ruta, d):
+    if ruta == "/api/v2/maquina/accion":
+        ids = d.get("ids") or []
+        r = accion(str(d.get("accion", "")), [str(x) for x in (ids if isinstance(ids, list) else [ids])][:30])
+        return h._enviar(200, json.dumps(r, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
+    return h._enviar(404, b"", "text/plain")
+
+
 def _estado_turnos():
     """{pid: estado} de los turnos que anotan su estado (turno.py desde el 3-dic-2026)."""
     out = {}
@@ -826,6 +1031,7 @@ def _paso_dentro(st):
     crea_s = lambda pid: (snap[pid][4] - EPOCA_NT) / 1e7    # noqa: E731
     cubiertos = set()
     trabajos, servicios, turnos, esperas = [], [], [], []
+    miem = {}
     for r in raices:
         ms = miembros(r)
         cubiertos.update(ms)
@@ -886,6 +1092,9 @@ def _paso_dentro(st):
             sub = ("dentro de «todo»" + (" · " + sub if sub else ""))
         trabajos.append(dict(base_j, tipo=tipo, etiqueta=etiqueta, icono=ICONO.get(tipo, "⚙️"), sub=sub, ini=ini,
                              parcial=bool(_PARCIAL.search(texto))))
+        miem[jid] = ms
+    st["miembros"] = miem
+    fab_set = set(cubiertos)
     try:                                                 # sesiones de Claude: sus procesos salen de «Otros programas»
         sesiones = _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos,
                              (("trabajo", trabajos), ("turno", turnos), ("servicio", servicios), ("espera", esperas)))
@@ -902,6 +1111,15 @@ def _paso_dentro(st):
         o["ram"] += s[2] / 1048576
         o["gpu"] += pmon.get(pid, 0.0)
     otros = sorted(otros.values(), key=lambda o: -(o["cpu"] * 40 + o["ram"] / 50 + o["gpu"] * 40))[:14]
+    try:
+        procesos = _procesos(st, snap, base, cpu_de, pmon, fab_set, cubiertos - fab_set,
+                             (("trabajo", trabajos), ("turno", turnos), ("servicio", servicios), ("espera", esperas)), sesiones, cpu_tot)
+    except Exception as e:                               # noqa: BLE001
+        procesos, st["error_proc"] = [], f"{type(e).__name__}: {e}"
+    try:
+        _control(st, snap)
+    except Exception as e:                               # noqa: BLE001
+        st["error_ctl"] = f"{type(e).__name__}: {e}"
     for o in otros:
         o.update(cpu=round(o["cpu"], 1), ram=round(o["ram"]), gpu=round(o["gpu"], 1))
     vivos_ids = {(pid, snap[pid][4]) for pid in snap}
@@ -931,7 +1149,7 @@ def _paso_dentro(st):
     _registrar(st, trabajos, esperas, turnos, ahora)
     st["ultimo"] = dict(t=ahora, ncpu=ncpu, cpu=dict(uso=cpu_tot, nucleos=nucleos), ram=ram, gpu=gpu, vram_pct=vram, discos=discos,
                         red=red, trabajos=trabajos, servicios=servicios, otros=otros, turnos=turnos, esperas=esperas, lock=lock_txt,
-                        sesiones=sesiones)
+                        sesiones=sesiones, procesos=procesos, cpu_modo=st.get("cpu_modo"))
     st["error"] = None
 
 
@@ -1275,7 +1493,8 @@ def _publico(j, p, av):
                 video=j["video"], titulo_video=(p or {}).get("titulo"), canal=(p or {}).get("canal"),
                 canal_nombre=(p or {}).get("canal_nombre"), cpu=j["cpu"], gpu=j["gpu"], ram=j["ram"], n_proc=j["n_proc"],
                 desde=round(j["desde"]), ini=round(j["ini"]), recurso="gpu" if (j["gpu"] >= 12 or j["tipo"] in GPU_TIPOS) else
-                ("red" if j["tipo"] in RED_TIPOS else "cpu"), **av)
+                ("red" if j["tipo"] in RED_TIPOS else "cpu"), ids=[j["id"]], prio=j["id"] in (_st().get("prio") or ()),
+                pausado=j["id"] in (_st().get("pausados") or {}), **av)
 
 
 def _agrupar(trabajos):
@@ -1293,6 +1512,8 @@ def _agrupar(trabajos):
             out.append(g)
             continue
         g["miembros"] += 1
+        g["ids"] = g["ids"] + t["ids"]
+        g["prio"], g["pausado"] = g["prio"] or t["prio"], g["pausado"] or t["pausado"]
         g["_prog"].append(t["progreso"] or 0)
         for c in ("cpu", "gpu"):
             g[c] = round(g[c] + t[c], 1)
@@ -1382,7 +1603,8 @@ def datos(desde=0.0, hist=False, mini=False):
                  otros=[dict(o, nombre="Claude (la app)" if o["nombre"] == "claude" else _tapar(o["nombre"])) for o in u["otros"]],
                  claude=[dict(s, nombre=_tapar(s["nombre"]), ahora_h=(s["ahora_h"][0], _tapar(s["ahora_h"][1]), s["ahora_h"][2]) if s["ahora_h"] else None,
                               lanzo=[dict(x, etiqueta=_tapar(x["etiqueta"] or "")) for x in s["lanzo"]])
-                         for s in u.get("sesiones") or []])
+                         for s in u.get("sesiones") or []],
+                 procesos=u.get("procesos") or [], cpu_modo=u.get("cpu_modo"), prio=bool(st.get("prio")))
     if hist:
         d["historial"] = _resumen_hist(st, ahora)
         d["uso"] = _uso_reciente(ahora - 26 * 3600)

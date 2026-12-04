@@ -376,6 +376,120 @@ css.textContent = `
 .mq-toast.on{opacity:1;transform:translateX(-50%)}
 @media (max-width:640px){.mq-pm-c{padding:0 12px 14px}.mq-pm .fp{grid-template-columns:22px minmax(0,1fr) 96px}}
 
+/* sesiones de Claude DETALLADAS (4-dic-2026, pedido del usuario): lo último que dijo, pensó y pidió, el plan y la actividad */
+@property --mqAng{syntax:"<angle>";inherits:false;initial-value:0deg}
+.mq-cl-modo{margin-left:auto;display:flex;gap:3px;padding:3px;border-radius:99px;background:var(--panel2);border:1px solid var(--line)}
+.mq-cl-modo button{font:inherit;font-size:12px;letter-spacing:0;text-transform:none;padding:3px 11px;border-radius:99px;border:0;background:none;color:var(--mut);cursor:pointer;transition:background .25s,color .25s}
+.mq-cl-modo button.on{background:#d97757;color:#fff;box-shadow:0 2px 10px color-mix(in srgb,#d97757 45%,transparent)}
+.mq-cl.det .mq-cl-lista{grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:12px}
+.mq-cl.det .mq-cl-quietas{display:none}
+.mq-cl:not(.det) .mq-se .xd,.mq-se [hidden]{display:none!important}
+.mq-se.busy{border-color:transparent}
+.mq-se.busy::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+  background:conic-gradient(from var(--mqAng),#d97757,transparent 25%,transparent 55%,#ffc49e 80%,#d97757);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:mqGiro 3.2s linear infinite}
+@keyframes mqGiro{to{--mqAng:360deg}}
+.mq-se.quieta{opacity:.78;border-color:var(--line)}.mq-se.quieta::before{background:var(--mut)}.mq-se.quieta .bot{filter:grayscale(.7)}
+.mq-se.quieta:hover{opacity:1}
+.mq-se.pregunta{border-color:#e0a23c}.mq-se.pregunta::before{background:#e0a23c}
+.mq-se .rel.esp{background:color-mix(in srgb,#e0a23c 25%,transparent)}
+.mq-se .rel.rep{background:color-mix(in srgb,var(--mut) 18%,transparent);color:var(--mut)}
+.mq-se .pl{margin-top:9px}
+.mq-se .plb{display:flex;gap:3px;height:6px}
+.mq-se .plb i{flex:1;border-radius:3px;background:var(--line);transition:background .5s}
+.mq-se .plb i.c{background:#d97757}
+.mq-se .plb i.p{background:linear-gradient(90deg,#d97757 0 30%,color-mix(in srgb,#d97757 35%,transparent) 30%);background-size:200% 100%;animation:mqCorre 1.4s linear infinite}
+@keyframes mqCorre{from{background-position:100% 0}to{background-position:-100% 0}}
+.mq-se .plt{font-size:12px;margin-top:4px;display:flex;gap:6px;min-width:0}
+.mq-se .plt b{flex:none;color:#d97757;font-variant-numeric:tabular-nums}.mq-se .plt span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mq-se .cv{margin-top:9px;display:flex;flex-direction:column;gap:6px}
+.mq-se .pd{font-size:12px;color:var(--mut);display:flex;gap:6px;min-width:0}
+.mq-se .pd span{min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mq-se .pd b{flex:none;white-space:nowrap;color:var(--txt);font-weight:600}
+.mq-se .dj{position:relative;padding:8px 11px;border-radius:4px 13px 13px 13px;background:color-mix(in srgb,#d97757 11%,var(--panel));
+  border:1px solid color-mix(in srgb,#d97757 28%,var(--line));font-size:13px;line-height:1.45}
+.mq-se .dj .tx{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.mq-se .eti{display:flex;gap:6px;align-items:baseline;font-size:10.5px;font-weight:750;letter-spacing:.5px;text-transform:uppercase;color:#d97757;margin-bottom:2px}
+.mq-se .eti em{font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:var(--mut)}
+.mq-se .pn{font-size:12px;font-style:italic;color:var(--mut);padding-left:11px;border-left:2px dashed color-mix(in srgb,var(--mut) 45%,transparent)}
+.mq-se .pn .tx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mq-se .pn .eti{color:var(--mut)}
+.mq-se .nuevo{animation:mqNuevo .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes mqNuevo{0%{opacity:0;transform:translateY(6px)}40%{opacity:1;box-shadow:0 0 0 3px color-mix(in srgb,#d97757 35%,transparent)}100%{box-shadow:0 0 0 0 transparent}}
+.mq-se .rc{margin-top:8px;font-size:12px;line-height:1.4;padding:7px 10px;border-radius:10px;background:color-mix(in srgb,var(--run) 10%,var(--panel));border-left:3px solid var(--run)}
+.mq-se .rc .q{display:flex;gap:6px;align-items:center;margin-top:5px;font-weight:650;color:var(--txt)}
+.mq-se .rc .q::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#e0a23c;animation:mqPulsoA 1.6s infinite}
+@keyframes mqPulsoA{0%{box-shadow:0 0 0 0 color-mix(in srgb,#e0a23c 70%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+.mq-se .ac{display:flex;gap:5px;margin-top:8px;overflow:hidden;mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.mq-se .ac span{flex:none;max-width:190px;font-size:11px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--panel) 70%,transparent);
+  border:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:mqFicha .45s cubic-bezier(.2,.8,.2,1) both}
+.mq-se .ac span:first-child{border-color:color-mix(in srgb,#d97757 55%,var(--line))}
+.mq-se .ac span small{color:var(--mut);margin-left:4px}
+@keyframes mqFicha{from{opacity:0;transform:translateX(-12px) scale(.9)}}
+.mq-se .pie{display:flex;justify-content:flex-end;margin-top:8px}
+.mq-se .pie button{font:inherit;font-size:12px;padding:4px 12px;border-radius:99px;border:1px solid color-mix(in srgb,#d97757 50%,var(--line));background:none;color:var(--txt);cursor:pointer;transition:background .2s,transform .2s}
+.mq-se .pie button:hover{background:color-mix(in srgb,#d97757 18%,transparent);transform:translateX(2px)}
+.mq-cl.det .mq-se{cursor:pointer}
+.mq-puntos::after{content:"";display:inline-block;width:1.4em;text-align:left;animation:mqPuntos 1.2s steps(4) infinite}
+@keyframes mqPuntos{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+/* el cajón de una sesión */
+.mq-sd{position:fixed;inset:0;z-index:81;background:rgba(5,8,20,.5);backdrop-filter:blur(4px);display:flex;justify-content:flex-end;animation:mqVelo .3s ease-out}
+.mq-sd[hidden]{display:none}
+@keyframes mqVelo{from{background:rgba(5,8,20,0);backdrop-filter:blur(0)}}
+.mq-sd-c{width:min(720px,100%);height:100%;overflow:auto;background:var(--panel);border-left:1px solid var(--line);padding:0 20px 24px;color:var(--txt);
+  box-shadow:-24px 0 70px rgba(0,0,0,.4);animation:mqCajon .42s cubic-bezier(.2,.9,.25,1)}
+@keyframes mqCajon{from{transform:translateX(70px);opacity:0}}
+.mq-sd .hd{position:sticky;top:0;z-index:2;background:var(--panel);padding:16px 0 10px;display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line)}
+.mq-sd .hd .bot{flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:color-mix(in srgb,#d97757 22%,transparent)}
+.mq-sd .hd.busy .bot{animation:mqBot 1.6s ease-in-out infinite}
+.mq-sd .hd .tt{flex:1;min-width:0}.mq-sd .hd .tt b{display:block;font-size:17px;line-height:1.25}
+.mq-sd .hd .tt small{display:block;font-size:12px;color:var(--mut);margin-top:2px}
+.mq-sd .hd .rel{flex:none;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,#d97757 22%,transparent);font-variant-numeric:tabular-nums}
+.mq-sd .hd button{flex:none;font:inherit;font-size:14px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);color:var(--txt);cursor:pointer}
+.mq-sd .nums{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:12px}
+.mq-sd .nums div{background:var(--panel2);border-radius:11px;padding:7px 9px}.mq-sd .nums b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
+.mq-sd .nums small{font-size:11px;color:var(--mut)}
+.mq-sd sec{display:block;margin-top:16px;animation:mqSube .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * 60ms)}
+@keyframes mqSube{from{opacity:0;transform:translateY(10px)}}
+.mq-sd sec>h4{margin:0 0 7px;font-size:11.5px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--mut);display:flex;gap:7px;align-items:baseline}
+.mq-sd sec>h4 em{font-style:normal;font-weight:500;letter-spacing:0;text-transform:none}
+.mq-sd .ck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+.mq-sd .ck li{display:flex;gap:9px;align-items:center;font-size:13.5px;padding:6px 10px;border-radius:10px;background:var(--panel2)}
+.mq-sd .ck li i{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;border:2px solid var(--line);color:transparent}
+.mq-sd .ck li.c i{background:#d97757;border-color:#d97757;color:#fff;animation:mqCheck .4s cubic-bezier(.3,1.6,.5,1) both}
+.mq-sd .ck li.c span{color:var(--mut);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--mut) 50%,transparent)}
+.mq-sd .ck li.p{background:color-mix(in srgb,#d97757 14%,var(--panel2));font-weight:600}
+.mq-sd .ck li.p i{border-color:#d97757 transparent #d97757 #d97757;animation:mqGira 1s linear infinite}
+@keyframes mqCheck{from{transform:scale(.3)}}
+@keyframes mqGira{to{transform:rotate(360deg)}}
+.mq-sd .caja-t{font-size:13.5px;line-height:1.55;padding:11px 14px;border-radius:13px;background:var(--panel2);max-height:420px;overflow:auto;overflow-wrap:anywhere}
+.mq-sd .caja-t.yo{white-space:pre-wrap;border-left:3px solid var(--mut)}
+.mq-sd .caja-t.cl{background:color-mix(in srgb,#d97757 9%,var(--panel2));border:1px solid color-mix(in srgb,#d97757 25%,var(--line))}
+.mq-sd .caja-t.pn{font-style:italic;color:var(--mut);white-space:pre-wrap;border-left:3px dashed color-mix(in srgb,var(--mut) 50%,transparent)}
+.mq-sd .caja-t.rc{border-left:3px solid var(--run)}
+.mq-sd .caja-t .q{margin-top:8px;padding:7px 10px;border-radius:9px;background:color-mix(in srgb,#e0a23c 16%,transparent);font-weight:650}
+.mq-sd .md p{margin:0 0 8px}.mq-sd .md p:last-child{margin:0}
+.mq-sd .md h5{margin:10px 0 4px;font-size:13.5px}
+.mq-sd .md ul{margin:0 0 8px;padding-left:20px}.mq-sd .md li{margin:2px 0}
+.mq-sd .md code{font-family:ui-monospace,Consolas,monospace;font-size:12px;padding:1px 5px;border-radius:5px;background:color-mix(in srgb,var(--txt) 9%,transparent)}
+.mq-sd .md pre{margin:6px 0 8px;padding:8px 10px;border-radius:9px;background:color-mix(in srgb,var(--txt) 7%,transparent);overflow:auto;font-size:11.5px;line-height:1.45}
+.mq-sd .md pre code{background:none;padding:0}
+.mq-sd .md u{text-decoration-color:color-mix(in srgb,#d97757 60%,transparent)}
+.mq-sd .tl{list-style:none;margin:0;padding:0 0 0 16px;position:relative}
+.mq-sd .tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(#d97757,var(--line))}
+.mq-sd .tl li{position:relative;display:grid;grid-template-columns:58px 22px 1fr;gap:6px;align-items:baseline;padding:4px 0;font-size:12.5px;animation:mqSube .4s both;animation-delay:calc(var(--i,0) * 25ms)}
+.mq-sd .tl li::before{content:"";position:absolute;left:-15px;top:10px;width:8px;height:8px;border-radius:50%;background:var(--panel);border:2px solid #d97757}
+.mq-sd .tl li:first-child::before{background:#d97757;animation:mqPulso 1.6s infinite}
+.mq-sd .tl .h{color:var(--mut);font-variant-numeric:tabular-nums;font-size:11.5px}
+.mq-sd .tl .x{min-width:0;overflow-wrap:anywhere}.mq-sd .tl .x b{font-weight:650;margin-right:5px}
+.mq-sd .tn2{display:flex;align-items:flex-end;gap:5px;height:56px}
+.mq-sd .tn2 i{flex:1;max-width:44px;border-radius:5px 5px 2px 2px;background:color-mix(in srgb,#d97757 55%,transparent);transform-origin:bottom;animation:mqCrece .6s cubic-bezier(.2,.8,.2,1) both}
+.mq-sd .tn2 i.ya{background:#d97757;animation:mqCrece .6s both,mqPaso 1.6s ease-in-out .6s infinite}
+@keyframes mqCrece{from{transform:scaleY(0)}}
+.mq-sd .vacio{font-size:12.5px;color:var(--mut);font-style:italic}
+@media (max-width:640px){.mq-cl.det .mq-cl-lista{grid-template-columns:1fr}.mq-sd-c{padding:0 12px 18px}.mq-sd .nums{grid-template-columns:repeat(3,1fr)}
+  .mq-cl-modo{margin-left:0}}
+
 `;
 document.head.appendChild(css);
 
@@ -415,7 +529,8 @@ vista.innerHTML = `<div class="mq">
       <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan en cada lectura: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
   </div>
   <section class="caja mq-cl" style="margin-bottom:var(--mq-gap)"><h3>🤖 Sesiones de Claude <span class="n" id="mq-ncl">0</span>
-    <span class="m" id="mq-cl-res" style="text-transform:none;letter-spacing:0;font-weight:400"></span></h3>
+    <span class="m" id="mq-cl-res" style="text-transform:none;letter-spacing:0;font-weight:400"></span>
+    <span class="mq-cl-modo" title="Detalladas: lo último que dijo, pensó y le pediste a cada sesión, su plan y lo que hace (clic en una tarjeta = ver todo)"><button data-clm="0">Compactas</button><button data-clm="1">Detalladas</button></span></h3>
     <div class="mq-cl-lista" id="mq-cl"></div><div class="mq-cl-quietas" id="mq-cl-q"></div>
     <div class="mq-nota">Cada sesión es un <b>claude.exe</b>: su CPU y RAM son las de sus procesos (bash, PowerShell, servidores). Lo que lanzó a la fábrica sale en «Lanzó» y se cuenta en «Trabajando ahora». <b>Contexto</b> = lo que la sesión carga en cada respuesta (más grande = más lenta y gasta más); <b>escribió</b> = tokens de salida del turno.</div></section>
   <section class="caja mq-tl" style="margin-bottom:var(--mq-gap)"><h3>Línea del tiempo <span class="m" style="text-transform:none;letter-spacing:0;font-weight:400">lo que corrió, lo que corre y lo que viene</span>
@@ -778,24 +893,49 @@ function relojCola(e) {
 // ================================================================ sesiones de Claude (4-dic-2026)
 const tok = n => n >= 1e9 ? (n / 1e9).toFixed(2) + " G" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e8 ? 0 : n >= 1e7 ? 1 : 2) + " M" : n >= 1000 ? Math.round(n / 1000) + " k" : String(n || 0);
 const COMPACTA = 350000;                                 // Claude Code compacta el hilo a los 350 mil (CLAUDE.md, 26-nov)
+const ICH = {Bash: "💻", PowerShell: "💻", Read: "📖", Edit: "✏️", Write: "📝", NotebookEdit: "📝", Grep: "🔎", Glob: "🔎", Agent: "🧑‍🚀",
+  Workflow: "🧑‍🚀", WebSearch: "🌐", WebFetch: "🌐", ToolSearch: "🧰", Skill: "✨", SendMessage: "📨", start_session: "🚀", AskUserQuestion: "❓",
+  Monitor: "👀", aviso: "🔔", SendUserFile: "📤", computer: "🧭", navigate: "🧭", javascript_tool: "🧭", find: "🧭", read_page: "🧭",
+  browser_batch: "🧭", get_page_text: "🧭", preview_start: "🧭", TaskStop: "⏹️", ScheduleWakeup: "⏰"};
+const ich = n => ICH[n] || (/^(publish|edit_version|read_artifact)/.test(n) ? "🖼️" : /^(list_|get_|read_|search)/.test(n) ? "🔍" : "🔧");
+M.clDet = (() => { try { return localStorage.getItem("mqSesDet") !== "0"; } catch (e) { return true; } })();
+const haceTxt = t => t ? "hace " + corto(Math.max(0, ahora() - t)) : "";
+const busyDe = s => s.estado === "busy";
+const preguntaDe = s => !busyDe(s) && s.recap && s.recap[1] && s.recap[2] >= (s.turno_ini || 0) - 5;
+function pasoPlan(p) {
+  if (!p || !p.length) return null;
+  const k = p.findIndex(x => x[1] === "in_progress"), hechos = p.filter(x => x[1] === "completed").length;
+  return {k, hechos, n: p.length, txt: k >= 0 ? p[k][0] : (hechos === p.length ? "todo hecho" : p.find(x => x[1] === "pending")?.[0] || "")};
+}
 function sesiones(d) {
   const ss = d.claude || [];
-  const viva = s => s.estado === "busy" || (s.lanzo || []).length || s.cpu >= 5;
-  const vivas = ss.filter(viva).sort((a, b) => (b.estado === "busy") - (a.estado === "busy") || (a.turno_ini || 0) - (b.turno_ini || 0));
+  const det = M.clDet;
+  const viva = s => busyDe(s) || (s.lanzo || []).length || s.cpu >= 5;
+  const orden = (a, b) => busyDe(b) - busyDe(a) || (busyDe(a) ? (a.turno_ini || 0) - (b.turno_ini || 0) : 0) ||   // orden quieto: no saltan
+    (!!preguntaDe(b)) - (!!preguntaDe(a)) || viva(b) - viva(a) || (b.desde_estado || 0) - (a.desde_estado || 0);
+  const vivas = ss.filter(viva).sort((a, b) => busyDe(b) - busyDe(a) || (a.turno_ini || 0) - (b.turno_ini || 0));
   const quietas = ss.filter(s => !viva(s)).sort((a, b) => (b.desde_estado || 0) - (a.desde_estado || 0));
-  const nb = ss.filter(s => s.estado === "busy").length, ram = ss.reduce((x, s) => x + (s.ram || 0), 0);
+  const tarjetas = det ? [...ss].sort(orden) : vivas;
+  const nb = ss.filter(busyDe).length, np = ss.filter(preguntaDe).length, ram = ss.reduce((x, s) => x + (s.ram || 0), 0);
   set($("mq-ncl"), null, String(ss.length));
-  set($("mq-cl-res"), null, ss.length ? `${nb} trabajando · ${ss.length - nb} en reposo · ${gb(ram)} de RAM entre todas` : "");
+  set($("mq-cl-res"), null, ss.length ? `${nb} trabajando${np ? ` · ${np} con pregunta para ti` : ""} · ${ss.length - nb} en reposo · ${gb(ram)} de RAM entre todas` : "");
+  $("mq-cl").closest(".mq-cl").classList.toggle("det", det);
+  vista.querySelectorAll("[data-clm]").forEach(b => b.classList.toggle("on", (b.dataset.clm === "1") === det));
   const cont = $("mq-cl");
-  sync(cont, vivas, s => s.id, () => {
+  sync(cont, tarjetas, s => s.id, () => {
     const e = document.createElement("article");
     e.className = "mq-se";
     e.innerHTML = `<div class="c1"><span class="bot">🤖</span><span class="nom"></span><span class="rel"></span></div><div class="c2"></div>
-      <div class="hace"></div><div class="num"></div><div class="lz"></div><div class="tn"></div>`;
+      <div class="hace"></div><div class="pl xd"></div><div class="cv xd"><div class="pd"></div><div class="dj"></div><div class="pn"></div></div>
+      <div class="rc xd"></div><div class="ac xd"></div><div class="num"></div><div class="lz"></div><div class="tn"></div>
+      <div class="pie xd"><button data-ses="1">Ver todo ›</button></div>`;
     return e;
   }, (e, s) => {
     e._s = s;
-    const busy = s.estado === "busy";
+    const busy = busyDe(s), preg = preguntaDe(s);
+    e.classList.toggle("busy", busy);
+    e.classList.toggle("quieta", !viva(s));
+    e.classList.toggle("pregunta", !!preg);
     e.querySelector(".bot").style.animationPlayState = busy ? "running" : "paused";
     set(e, ".nom", s.nombre);
     e.querySelector(".nom").title = s.nombre;
@@ -816,20 +956,155 @@ function sesiones(d) {
     const med = tn.filter(t => !t.ya).map(t => t.d).sort((a, b) => a - b);
     html(e, ".tn", tn.map(t => `<i class="${t.ya ? "ya" : ""}" style="height:${Math.max(12, t.d / mx * 100).toFixed(0)}%" title="${hhmm(t.ini)} · ${reloj(t.d)} · ${t.herr} herramientas · ${t.tk != null ? tok(t.tk) + " tokens · " : ""}escribió ${tok(t.sal)}${t.ya ? " (en curso)" : ""}"></i>`).join("") +
       (med.length ? `<em>turnos recientes · el típico dura ${corto(med[Math.floor(med.length / 2)])}</em>` : ""));
+    if (det) detalleTarjeta(e, s, busy, preg);
     relojSes(e);
   });
-  html($("mq-cl-q"), null, quietas.map(s => `<span class="q" title="${esc(s.nombre)} · ${s.n_proc} procesos · contexto ${tok(s.ctx)}">💤 <b>${esc(s.nombre)}</b> · ${s.desde_estado ? "en reposo hace " + corto(ahora() - s.desde_estado) : "en reposo"} · ${gb(s.ram)}</span>`).join(""));
+  html($("mq-cl-q"), null, det ? "" : quietas.map(s => `<span class="q" title="${esc(s.nombre)} · ${s.n_proc} procesos · contexto ${tok(s.ctx)}">💤 <b>${esc(s.nombre)}</b> · ${s.desde_estado ? "en reposo hace " + corto(ahora() - s.desde_estado) : "en reposo"} · ${gb(s.ram)}</span>`).join(""));
+  if (M.sd) cajon();
+}
+function nuevo(el, clave) {                               // cambió el texto: entra con una animación
+  if (el._k === clave) return false;
+  const antes = el._k !== undefined;
+  el._k = clave;
+  if (antes && !RM) { el.classList.remove("nuevo"); void el.offsetWidth; el.classList.add("nuevo"); }
+  return true;
+}
+function detalleTarjeta(e, s, busy, preg) {
+  const pp = pasoPlan(s.plan);
+  html(e, ".pl", pp ? `<div class="plb">${s.plan.map(p => `<i class="${p[1] === "completed" ? "c" : p[1] === "in_progress" ? "p" : ""}" title="${esc(p[0])}"></i>`).join("")}</div>` +
+    `<div class="plt"><b>${pp.k >= 0 ? `Paso ${pp.k + 1}/${pp.n}` : `${pp.hechos}/${pp.n}`}</b><span title="${esc(pp.txt)}">${esc(pp.txt)}</span></div>` : "");
+  const pd = e.querySelector(".pd"), dj = e.querySelector(".dj"), pn = e.querySelector(".pn");
+  pd.hidden = !s.pidio;
+  if (s.pidio) html(pd, null, `<b>🗣 Tú</b><span>${esc(s.pidio[0])} <em data-hace="${s.pidio[1]}" style="font-style:normal;opacity:.75"></em></span>`);
+  const pensando = busy && s.penso && (!s.dijo || s.penso[1] > s.dijo[1]) && (!s.ahora_h || s.penso[1] >= s.ahora_h[2]);
+  dj.hidden = !s.dijo;
+  if (s.dijo && nuevo(dj, s.dijo[1] + s.dijo[0].length))
+    html(dj, null, `<div class="eti">💬 Claude dijo <em data-hace="${s.dijo[1]}"></em></div><div class="tx">${esc(s.dijo[0])}</div>`);
+  pn.hidden = !s.penso;
+  if (s.penso && nuevo(pn, s.penso[1] + (pensando ? "p" : "")))
+    html(pn, null, `<div class="eti">💭 ${pensando ? `<span class="mq-puntos">pensando</span>` : "pensó"} <em data-hace="${s.penso[1]}"></em></div><div class="tx">${esc(s.penso[0])}</div>`);
+  const rc = e.querySelector(".rc"), verRc = !busy && s.recap && s.recap[2] >= (s.turno_ini || 0) - 5;
+  rc.hidden = !verRc;
+  if (verRc) html(rc, null, `<b>✅ Cerró el turno:</b> ${esc(s.recap[0])}${preg ? `<div class="q">Te pregunta: ${esc(s.recap[1])}</div>` : ""}`);
+  const ac = (s.act || []).slice().reverse();
+  html(e, ".ac", ac.map(a => `<span title="${esc(a[0])} · ${esc(a[1] || "")} · ${hhmm(a[2])}">${ich(a[0])} ${esc(a[1] || a[0])}<small data-hace="${a[2]}"></small></span>`).join(""));
 }
 function relojSes(e) {
   const s = e._s;
   if (!s) return;
-  const busy = s.estado === "busy", t = ahora();
-  set(e, ".rel", busy ? (s.turno_ini ? "trabajando " + reloj(t - s.turno_ini) : "trabajando") : "esperando");
+  const busy = busyDe(s), t = ahora(), preg = preguntaDe(s);
+  const rel = e.querySelector(".rel");
+  set(rel, null, busy ? (s.turno_ini ? "trabajando " + reloj(t - s.turno_ini) : "trabajando") : preg ? "❓ te espera" : (e.classList.contains("quieta") && s.desde_estado ? "💤 " + corto(t - s.desde_estado) : "esperando"));
+  rel.classList.toggle("esp", !!preg);
+  rel.classList.toggle("rep", !busy && !preg);
   set(e, ".tt", s.turno_ini ? reloj((busy ? t : (s.ult || t)) - s.turno_ini) : "—");
   const h = s.ahora_h;
-  html(e, ".hace", h ? `<i>${esc(h[0])}</i><span>${esc(h[1] || (busy ? "trabajando…" : ""))}</span><span style="flex:none;color:var(--mut)">· hace ${corto(t - h[2])}</span>` :
+  html(e, ".hace", h ? `<i>${ich(h[0])} ${esc(h[0])}</i><span>${esc(h[1] || (busy ? "trabajando…" : ""))}</span><span style="flex:none;color:var(--mut)">· hace ${corto(t - h[2])}</span>` :
     `<span style="color:var(--mut)">${busy ? "pensando…" : "sin herramientas en este turno"}</span>`);
+  e.querySelectorAll("[data-hace]").forEach(x => set(x, null, (x.tagName === "SMALL" ? "" : "· ") + haceTxt(+x.dataset.hace)));
 }
+
+// ---------------------------------------------------------------- el cajón «Ver todo» de una sesión
+const sd = document.createElement("div");
+sd.className = "mq-sd"; sd.hidden = true;
+sd.innerHTML = `<div class="mq-sd-c" role="dialog" aria-label="Sesión de Claude"><div class="hd"><span class="bot">🤖</span><div class="tt"><b></b><small></small></div>
+  <span class="rel"></span><button class="x" aria-label="Cerrar">✕</button></div><div class="nums"></div><div class="cuerpo"></div></div>`;
+document.body.appendChild(sd);
+function md(t) {                                          // markdown ligero: bloques de código, títulos, listas, negritas, código y enlaces
+  const partes = String(t || "").split(/```[\w-]*\n?/);
+  return partes.map((p, i) => {
+    if (i % 2) return `<pre><code>${esc(p.replace(/\n$/, ""))}</code></pre>`;
+    return p.split(/\n{2,}/).map(b => {
+      b = b.trim();
+      if (!b) return "";
+      const lin = b.split("\n");
+      const inl = x => esc(x).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+        .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "<u>$1</u>");
+      if (lin.every(l => /^\s*\|/.test(l))) return `<pre><code>${esc(b)}</code></pre>`;
+      if (lin.every(l => /^\s*([-*•]|\d+[.)])\s+/.test(l)))
+        return `<ul>${lin.map(l => `<li>${inl(l.replace(/^\s*([-*•]|\d+[.)])\s+/, ""))}</li>`).join("")}</ul>`;
+      return lin.map(l => /^#{1,6}\s/.test(l) ? `<h5>${inl(l.replace(/^#+\s*/, ""))}</h5>` : inl(l)).join("<br>").replace(/<\/h5><br>/g, "</h5>").replace(/^(?!<h5>)(.*)$/s, "<p>$1</p>");
+    }).join("");
+  }).join("");
+}
+async function abreSes(id) {
+  M.sd = {id, det: null, t: 0};
+  sd.hidden = false;
+  sd.querySelector(".mq-sd-c").scrollTop = 0;
+  html(sd, ".cuerpo", `<p class="vacio" style="margin-top:16px">Leyendo la sesión…</p>`);
+  document.documentElement.style.overflow = "hidden";
+  cajon();
+  await pideSes();
+}
+function cierraSes() { M.sd = null; sd.hidden = true; document.documentElement.style.overflow = M.pm ? "hidden" : ""; }
+async function pideSes() {
+  const o = M.sd;
+  if (!o || o.vuelo) return;
+  o.vuelo = true;
+  try {
+    const r = await fetch(`/api/v2/maquina/sesion?id=${encodeURIComponent(o.id)}`, {cache: "no-store"});
+    const d = await r.json();
+    if (M.sd === o) { o.det = d; o.t = Date.now(); cajon(); }
+  } catch (e) { /* vuelve a intentar con la siguiente lectura */ }
+  o.vuelo = false;
+}
+function cajon() {
+  const o = M.sd;
+  if (!o) return;
+  const s = (M.d && M.d.claude || []).find(x => x.id === o.id);
+  if (Date.now() - o.t > (REMOTO ? 6000 : 3000)) pideSes();
+  const hd = sd.querySelector(".hd");
+  if (!s) { set(hd, ".tt b", "La sesión se cerró"); html(sd, ".nums", ""); return; }
+  const busy = busyDe(s), t = ahora();
+  hd.classList.toggle("busy", busy);
+  set(hd, ".tt b", s.nombre);
+  set(hd, ".tt small", [s.modelo && s.modelo.replace(/^claude-/, ""), s.carpeta, s.inicio && "abierta " + new Date(s.inicio * 1000).toLocaleString("es-MX", {weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false}),
+    `${s.n_proc} procesos · CPU ${s.cpu} % · RAM ${gb(s.ram)}`].filter(Boolean).join(" · "));
+  set(hd, ".rel", busy ? (s.turno_ini ? "trabajando " + reloj(t - s.turno_ini) : "trabajando") : preguntaDe(s) ? "❓ te espera" : "en reposo");
+  const pc = Math.min(100, (s.ctx || 0) / COMPACTA * 100);
+  html(sd, ".nums", `<div><b>${s.turno_ini ? reloj((busy ? t : (s.ult || t)) - s.turno_ini) : "—"}</b><small>${busy ? "turno en curso" : "último turno"}</small></div>` +
+    `<div><b>${s.herr || 0}</b><small>herramientas</small></div><div><b>${tok(s.tok)}</b><small>tokens del turno</small></div>` +
+    `<div><b>${s.tok_h != null ? tok(s.tok_h) : "–"}</b><small>última hora</small></div>` +
+    `<div><b>${tok(s.ctx)}</b><small>contexto · ${pc.toFixed(0)} %</small><div class="ctx" style="height:4px;border-radius:3px;background:var(--line);margin-top:3px;overflow:hidden"><i style="display:block;height:100%;width:${pc.toFixed(1)}%;background:${tono(pc)}"></i></div></div>`);
+  const d = o.det;
+  if (!d) return;
+  if (!d.ok) { html(sd, ".cuerpo", `<p class="vacio" style="margin-top:16px">${esc(d.msg || "Sin datos")}</p>`); return; }
+  let i = 0;
+  const hz = x => `<span data-hace0="${x}">${haceTxt(x)}</span>`;
+  const sec = (tit, extra, cuerpo) => `<sec style="--i:${i++}"><h4>${tit}${extra ? ` <em>${extra}</em>` : ""}</h4>${cuerpo}</sec>`;
+  const ini = s.turno_ini || d.turno_ini || 0;
+  const pp = pasoPlan(d.plan);
+  let h = "";
+  if (pp) h += sec("📋 El plan", pp.k >= 0 ? `paso ${pp.k + 1} de ${pp.n}` : `${pp.hechos} de ${pp.n} hechos`,
+    `<ul class="ck">${d.plan.map(p => `<li class="${p[1] === "completed" ? "c" : p[1] === "in_progress" ? "p" : ""}"><i>✓</i><span>${esc(p[0])}</span></li>`).join("")}</ul>`);
+  if (!busy && d.recap && d.recap[2] >= ini - 5)
+    h += sec("✅ Cómo cerró el turno", hz(d.recap[2]), `<div class="caja-t rc">${esc(d.recap[0])}${d.recap[1] ? `<div class="q">❓ ${esc(d.recap[1])}</div>` : ""}</div>`);
+  if (d.dijo) h += sec("💬 Lo último que dijo Claude", hz(d.dijo[1]) + (d.dijo[1] < ini ? " · antes de tu último mensaje" : ""), `<div class="caja-t cl md">${md(d.dijo[0])}</div>`);
+  if (d.penso) h += sec(busy && (!d.dijo || d.penso[1] > d.dijo[1]) ? `💭 <span class="mq-puntos">Pensando</span>` : "💭 Lo que pensó", hz(d.penso[1]), `<div class="caja-t pn">${esc(d.penso[0])}</div>`);
+  if (d.pidio) h += sec("🗣 Lo que le pediste", hz(d.pidio[1]), `<div class="caja-t yo">${esc(d.pidio[0])}</div>`);
+  const act = (d.act || []).slice().reverse();
+  h += sec("⏱ Actividad", act.length ? `las últimas ${act.length}` : "",
+    act.length ? `<ul class="tl">${act.map((a, k) => `<li style="--i:${k}"><span class="h">${new Date(a[2] * 1000).toLocaleTimeString("es-MX", {hour12: false})}</span><span>${ich(a[0])}</span>` +
+      `<span class="x"><b>${esc(a[0])}</b>${esc(a[1] || "")}</span></li>`).join("")}</ul>` : `<p class="vacio">Sin herramientas todavía.</p>`);
+  const tn = (d.turnos || []).map(x => ({d: x[1] - x[0], ini: x[0], herr: x[3], tk: x[4]}));
+  if (busy && ini) tn.push({d: t - ini, ini, herr: s.herr, tk: s.tok, ya: true});
+  if (tn.length) {
+    const mx = Math.max(60, ...tn.map(x => x.d));
+    h += sec("📊 Turnos recientes", "alto = cuánto duró", `<div class="tn2">${tn.map((x, k) => `<i class="${x.ya ? "ya" : ""}" style="height:${Math.max(8, x.d / mx * 100).toFixed(0)}%;animation-delay:${k * 40}ms" title="${hhmm(x.ini)} · ${reloj(x.d)} · ${x.herr} herramientas${x.tk != null ? " · " + tok(x.tk) + " tokens" : ""}${x.ya ? " (en curso)" : ""}"></i>`).join("")}</div>`);
+  }
+  const clave = JSON.stringify([d.plan, d.recap, d.dijo && d.dijo[1], d.penso && d.penso[1], d.pidio && d.pidio[1], act.length && act[0][2], busy, tn.length]);
+  const cu = sd.querySelector(".cuerpo");
+  if (cu._c === clave) {                                  // nada nuevo: solo los «hace…»
+    cu.querySelectorAll("[data-hace0]").forEach(x => set(x, null, haceTxt(+x.dataset.hace0)));
+    return;
+  }
+  const primera = !cu._c;
+  cu._c = clave;
+  cu.innerHTML = h;
+  if (!primera) cu.querySelectorAll("sec, .tl li, .tn2 i").forEach(x => x.style.animation = "none");   // al refrescar no se repite la entrada
+}
+sd.addEventListener("click", e => { if (e.target === sd || e.target.closest(".hd button.x")) cierraSes(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && M.sd) cierraSes(); });
 
 function chips(d) {
   html($("mq-otros"), null, (d.otros || []).slice(0, 12).map(o => `<span class="mq-chip" title="${o.n} procesos"><b>${esc(o.nombre)}</b>` +
@@ -1216,6 +1491,16 @@ if (TACTIL) addEventListener("scroll", () => tip.classList.remove("on"), {passiv
 vista.addEventListener("click", e => {
   const ab = e.target.closest("button[data-a]");
   if (ab) { accionMq(ab); return; }
+  const cm = e.target.closest("[data-clm]");
+  if (cm) {
+    M.clDet = cm.dataset.clm === "1";
+    try { localStorage.setItem("mqSesDet", M.clDet ? "1" : "0"); } catch (x) { /* sin almacenamiento */ }
+    vista.querySelectorAll("[data-clm]").forEach(b => b.classList.toggle("on", (b.dataset.clm === "1") === M.clDet));
+    if (M.d) sesiones(M.d);
+    return;
+  }
+  const se = e.target.closest(".mq-se");
+  if (se && (M.clDet || e.target.closest("[data-ses]")) && !String(getSelection() || "")) { abreSes(se.dataset.k); return; }
   const gg = e.target.closest(".mq-g");
   if (gg && ["cpu", "gpu", "ram", "vram"].includes(gg.dataset.k)) { abrePm(gg.dataset.k === "vram" ? "gpu" : gg.dataset.k); return; }
   const bl = e.target.closest(".mq-bl");

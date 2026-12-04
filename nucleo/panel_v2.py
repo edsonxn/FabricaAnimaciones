@@ -869,7 +869,7 @@ def get(h, ruta):
         return h._enviar(200, open(os.path.join(AQUI, "panel_vivo.html"), "rb").read(), "text/html; charset=utf-8", cache="no-cache")
     if ruta.rstrip("/") == "/v2/obra" or ruta.startswith("/v2/obra/") or ruta == "/api/v2/obra":
         return _obra_get(h, ruta)
-    if ruta in ("/v2/maquina", "/v2/maquina/", "/v2/maquina.js", "/api/v2/maquina"):   # «⚡ Máquina» (3-dic-2026): pestaña y página del celular
+    if ruta in ("/v2/maquina", "/v2/maquina/", "/v2/maquina.js", "/api/v2/maquina", "/api/v2/maquina/sesion"):   # «⚡ Máquina» (3-dic-2026): pestaña y página del celular
         return _maquina().get(h, ruta, arg)
     if ruta == "/api/v2/agente":
         try:

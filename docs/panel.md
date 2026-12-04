@@ -355,11 +355,26 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   trabaja o tiene algo lanzado; las que están en reposo, en una fila de pastillas. Datos: la ficha
   `~/.claude/sessions/<pid>.json` (título, carpeta, busy/idle; los `.key` NUNCA se leen) y su historial
   `~/.claude/projects/<carpeta>/<id>.jsonl`, leído por partes (la 1.ª vez solo los últimos 6 MB) y del que solo se toman
-  horas, nombre y `description` de las herramientas y tokens, nunca el texto. Muestra turno en curso, herramientas,
+  horas, herramientas y tokens (y desde el 4-dic el texto, ver «Tarjetas DETALLADAS»). Muestra turno en curso, herramientas,
   tokens escritos, contexto (barra contra los 350 mil en que compacta), CPU/RAM de su árbol de procesos, «Lanzó» (los
   trabajos/turnos de la fábrica que salen de esa sesión) y la duración de sus últimos turnos. Sus procesos salen de «Otros
   programas» y forman el segmento «Sesiones de Claude» de «¿Quién usa la CPU?»; la app de escritorio queda como «Claude (la app)».
   Desde el 4-dic cada tarjeta suma «tokens del turno» (todo lo procesado, caché incluida) y «última hora» (la sesión + sus subagentes).
+  **Tarjetas DETALLADAS** (4-dic, pedido del usuario: «un vistazo general de todas las sesiones, su estado, qué dijo la última
+  vez y qué pensó» sin navegar la barra lateral): conmutador «Compactas | Detalladas» en el título (se recuerda en
+  `localStorage.mqSesDet`; por defecto Detalladas). Detalladas = TODAS las sesiones como tarjeta (las de reposo atenuadas;
+  primero las que trabajan, luego las que te dejaron pregunta, orden quieto para que no salten) con: barra del plan
+  (`update_plan`: pasos hechos / en curso, «Paso 4/7 …»), 🗣 lo último que le pediste, 💬 lo último que dijo Claude,
+  💭 lo que pensó («pensando…» animado si es lo más reciente), ✅ el cierre del turno (`wrap_up`: recap y «Te pregunta: …»;
+  la tarjeta se pinta ámbar y su chip dice «❓ te espera») y las últimas herramientas como fichas. Borde giratorio en las
+  que trabajan; lo nuevo entra con animación. Clic en la tarjeta → **cajón «Ver todo»**: plan con palomitas, cierre del turno,
+  último mensaje con markdown ligero, lo que pensó y lo que pediste completos (≤ 6000 letras), línea del tiempo de las
+  últimas 24 herramientas y barras de los turnos; se refresca cada 3 s (6 s por el túnel) con
+  `GET /api/v2/maquina/sesion?id=<sessionId>` (`maquina.sesion_detalle`). AHORA SÍ se lee el texto del historial
+  (`_linea_cl`: bloques `text`, `thinking`, el mensaje del usuario sin `<system-reminder>`, entradas de `update_plan` y
+  `wrap_up`), pasado por `_tapar` (llaves); `<task-notification>`, `<side-sessions-event>` y el resumen de compactación no
+  cuentan como «lo que pediste»: van a la actividad como 🔔. En la lectura de cada 1-2 s solo van recortes (~300 letras).
+  Si se cambia lo que se guarda por sesión, subir `v` en `_transcripto` para que se relea.
 - **Procesos activos (clic en CPU, GPU, RAM o VRAM)** (4-dic, pedido del usuario: «por qué Windows y lo demás tiene
   35 %»): panel lateral con TODO lo que suma, ordenable por CPU/GPU/RAM: trabajos y servicios de la fábrica, sesiones de
   Claude, programas (nombre amable + qué hacen: Defender, telemetría CompatTelRunner, Acronis…), lo de Windows (Sistema,

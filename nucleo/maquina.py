@@ -331,6 +331,74 @@ def _herr_corta(nombre):
     return nombre.split("__")[-1] if nombre.startswith("mcp__") else nombre
 
 
+CL_TXT = 6000                                            # lo más que se guarda de cada texto (vista detallada, 4-dic-2026)
+_CL_RUIDO = re.compile(r"<(system-reminder|ide_[a-z_]+|local-command-[a-z]+)>.*?</\1>", re.S)
+
+
+def _texto_user(cont):
+    """Lo que escribió el usuario (sin los recordatorios que el sistema mete en el mismo mensaje)."""
+    if isinstance(cont, str):
+        s = cont
+    elif isinstance(cont, list):
+        s = "\n".join(str(x.get("text") or "") for x in cont if isinstance(x, dict) and x.get("type") == "text")
+    else:
+        s = ""
+    s = re.sub(r"<command-message>.*?</command-message>", "", _CL_RUIDO.sub("", s), flags=re.S)
+    return re.sub(r"</?command-[a-z]+>", " ", s).strip()[:CL_TXT]
+
+
+_CL_AVISOS = {"task-notification": "terminó un trabajo de fondo", "side-sessions-event": "noticias de otra sesión",
+              "ci-monitor-event": "aviso del PR", "scheduled-task": "tarea programada"}
+
+
+def _que_hace(inp):
+    """Una línea de qué hace una herramienta: su descripción, o el archivo, o lo que busca."""
+    if not isinstance(inp, dict):
+        return ""
+    for k in ("description", "action_summary", "title"):
+        if inp.get(k):
+            return str(inp[k])[:110]
+    qs = inp.get("questions")
+    if isinstance(qs, list) and qs and isinstance(qs[0], dict):
+        return "❓ " + str(qs[0].get("question") or "")[:105]
+    for k in ("file_path", "notebook_path", "path"):
+        if inp.get(k):
+            return os.path.basename(str(inp[k]).rstrip("\\/"))[:110]
+    for k in ("pattern", "query", "url", "skill", "recap"):
+        if inp.get(k):
+            return str(inp[k])[:110]
+    if isinstance(inp.get("items"), list):
+        return f"plan de {len(inp['items'])} pasos"
+    if inp.get("advance"):
+        return "siguiente paso"
+    return ""
+
+
+def _plan_cl(c, inp):
+    """La lista de pasos que la sesión enseña (update_plan), con advance/done/start aplicados."""
+    p = [list(x) for x in (c.get("plan") or [])]
+    if isinstance(inp.get("items"), list):
+        p = [[str(i.get("content") or "")[:140], str(i.get("status") or "pending")] for i in inp["items"] if isinstance(i, dict)][:14]
+    else:
+        def poner(k, est):
+            if isinstance(k, int) and 0 <= k < len(p):
+                p[k][1] = est
+        if inp.get("advance"):
+            k = next((i for i, x in enumerate(p) if x[1] == "in_progress"), None)
+            if k is not None:
+                p[k][1] = "completed"
+            sig = next((i for i in range((k or 0), len(p)) if p[i][1] == "pending"), None)
+            poner(sig, "in_progress")
+        for k in inp.get("done") or []:
+            poner(int(k) - 1 if str(k).isdigit() else None, "completed")
+        if str(inp.get("start") or "").isdigit():
+            for x in p:
+                if x[1] == "in_progress":
+                    x[1] = "pending"
+            poner(int(inp["start"]) - 1, "in_progress")
+    c["plan"] = p
+
+
 def _linea_cl(c, d):
     tipo = d.get("type")
     if tipo not in ("user", "assistant") or d.get("isSidechain"):
@@ -348,6 +416,14 @@ def _linea_cl(c, d):
             if c["turno_ini"] is not None and c["ult"] and c["ult"] > c["turno_ini"]:
                 c["turnos"].append((round(c["turno_ini"]), round(c["ult"]), c["salida"], c["herr"], c["tok"]))
             c.update(turno_ini=t, salida=0, tok=0, herr=0, ids=set(), ahora_h=None)
+            txt = _texto_user(cont)
+            ev = re.match(r"<([\w-]+)", txt)
+            if ev and ev.group(1) in _CL_AVISOS:         # no lo escribió el usuario: va a la actividad
+                c["act"].append(("aviso", _CL_AVISOS[ev.group(1)], t))
+            elif txt.startswith("This session is being continued from a previous conversation"):
+                c["act"].append(("aviso", "compactó el hilo (resumen de lo anterior)", t))
+            elif txt:
+                c["pidio"] = (txt, t)
         c["ult"] = t
         return
     c["ult"] = t
@@ -361,17 +437,36 @@ def _linea_cl(c, d):
         c["tok"] += c["ctx"] + int(u.get("output_tokens") or 0)     # todo lo que procesó el turno (la caché leída incluida)
     if isinstance(cont, list):
         for x in cont:
-            if isinstance(x, dict) and x.get("type") == "tool_use":
+            if not isinstance(x, dict):
+                continue
+            k = x.get("type")
+            if k == "text" and str(x.get("text") or "").strip():
+                txt = str(x["text"]).strip()
+                d0 = c.get("dijo")
+                if d0 and d0[2] == mid:                  # varios bloques de texto de una misma respuesta: se juntan
+                    txt = d0[0] + "\n\n" + txt
+                c["dijo"] = (txt[-CL_TXT:] if len(txt) > CL_TXT else txt, t, mid)
+            elif k == "thinking" and str(x.get("thinking") or "").strip():
+                c["penso"] = (str(x["thinking"]).strip()[:CL_TXT], t)
+            elif k == "tool_use":
                 c["herr"] += 1
                 inp = x.get("input") if isinstance(x.get("input"), dict) else {}
-                c["ahora_h"] = (_herr_corta(str(x.get("name") or "")), str(inp.get("description") or "")[:100], t)
+                nom = _herr_corta(str(x.get("name") or ""))
+                c["ahora_h"] = (nom, _que_hace(inp), t)
+                if nom == "update_plan":
+                    _plan_cl(c, inp)
+                elif nom == "wrap_up":
+                    c["plan"] = [[p[0], "completed" if p[1] == "in_progress" else p[1]] for p in (c.get("plan") or [])]
+                    c["recap"] = (str(inp.get("recap") or "")[:1200], str(inp.get("ask") or "")[:300], t)
+                else:
+                    c["act"].append((nom, _que_hace(inp), t))
 
 
 def _transcripto(st, sid):
     """Estado del historial de una sesión, leído por partes (desde donde se quedó la vez anterior)."""
     tx = st.setdefault("cl_tx", {})
     c = tx.get(sid)
-    if c is None or (not c["ruta"] and time.time() - c["buscado"] > 60):
+    if c is None or c.get("v") != 4 or (not c["ruta"] and time.time() - c["buscado"] > 60):
         ruta = None
         try:
             for dd in os.listdir(CL_PROYECTOS):
@@ -382,8 +477,8 @@ def _transcripto(st, sid):
         except OSError:
             pass
         c = tx[sid] = dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, tok=0, herr=0, ids=set(),
-                           ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12))
-    c.setdefault("tok", 0)                               # estados de antes del 4-dic (sobreviven a la recarga)
+                           ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12), v=4,
+                           dijo=None, penso=None, pidio=None, plan=[], recap=None, act=collections.deque(maxlen=24))
     if not c["ruta"]:
         return c
     try:
@@ -411,6 +506,36 @@ def _transcripto(st, sid):
             except ValueError:
                 continue
     return c
+
+
+def _cachito(txt, n):
+    """Las primeras n letras de un texto en una sola línea limpia (sin markdown pesado), para la tarjeta."""
+    s = re.sub(r"```.*?```", " [código] ", txt or "", flags=re.S)
+    s = re.sub(r"[#*_`>|]+", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + "…"
+
+
+def _resumen_cl(tx):
+    """Lo que dijo, pensó y pidió por última vez, el plan y lo último que hizo: en corto, para cada lectura (1-2 s)."""
+    dj, pn, pd, rc = tx.get("dijo"), tx.get("penso"), tx.get("pidio"), tx.get("recap")
+    return dict(dijo=(_cachito(dj[0], 300), dj[1]) if dj else None, penso=(_cachito(pn[0], 170), pn[1]) if pn else None,
+                pidio=(_cachito(pd[0], 150), pd[1]) if pd else None, plan=[list(p) for p in tx.get("plan") or []],
+                recap=(_cachito(rc[0], 240), _cachito(rc[1], 140), rc[2]) if rc else None, act=list(tx.get("act") or ())[-6:])
+
+
+def sesion_detalle(sid):
+    """Todo lo guardado de una sesión (el cajón «Ver todo» de la tarjeta)."""
+    c = (_st().get("cl_tx") or {}).get(sid)
+    if not c:
+        return dict(ok=False, msg="Esa sesión ya no está abierta")
+    dj, pn, pd, rc = c.get("dijo"), c.get("penso"), c.get("pidio"), c.get("recap")
+    tp = lambda x: _tapar(x or "")                   # noqa: E731  (llaves que se colaron en un texto, tapadas)
+    return dict(ok=True, id=sid, dijo=(tp(dj[0]), dj[1]) if dj else None, penso=(tp(pn[0]), pn[1]) if pn else None,
+                pidio=(tp(pd[0]), pd[1]) if pd else None, recap=(tp(rc[0]), tp(rc[1]), rc[2]) if rc else None,
+                plan=[[tp(p[0]), p[1]] for p in c.get("plan") or []],
+                act=[(a[0], tp(a[1]), a[2]) for a in list(c.get("act") or ())],
+                turnos=list(c.get("turnos") or ()), turno_ini=c.get("turno_ini"), ult=c.get("ult"))
 
 
 def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas):
@@ -455,7 +580,8 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
         try:
             tx = _transcripto(st, sid)
         except Exception:                                # noqa: BLE001  (un historial raro no tumba la vista)
-            tx = dict(turno_ini=None, ult=None, salida=0, tok=0, herr=0, ctx=0, modelo=None, ahora_h=None, turnos=())
+            tx = dict(turno_ini=None, ult=None, salida=0, tok=0, herr=0, ctx=0, modelo=None, ahora_h=None, turnos=(),
+                      dijo=None, penso=None, pidio=None, plan=[], recap=None, act=())
         hijos_fab = []
         for nombre, j in lanzo.get(pid, ()):
             if nombre == "trabajo":
@@ -472,7 +598,8 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
                         desde_estado=(f.get("statusUpdatedAt") or 0) / 1000, inicio=(f.get("startedAt") or 0) / 1000,
                         cpu=round(sum(cpu_de(x) for x in arbol), 1), ram=round(sum(snap[x][2] for x in arbol) / 1048576),
                         n_proc=len(arbol), turno_ini=tx["turno_ini"], ult=tx["ult"], salida=tx["salida"], tok=tx["tok"], herr=tx["herr"], tok_h=_tk_ses(st, sid),
-                        ctx=tx["ctx"], modelo=tx["modelo"], ahora_h=tx["ahora_h"], turnos=list(tx["turnos"])[-8:], lanzo=hijos_fab))
+                        ctx=tx["ctx"], modelo=tx["modelo"], ahora_h=tx["ahora_h"], turnos=list(tx["turnos"])[-8:], lanzo=hijos_fab,
+                        **_resumen_cl(tx)))
     vivos = {s["id"] for s in out}
     for k in [k for k in st.get("cl_tx", {}) if k not in vivos]:
         st["cl_tx"].pop(k, None)
@@ -480,7 +607,7 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
 
 
 # ======================================================================== tokens de Claude (todas las sesiones de esta PC)
-# Del historial de cada sesión solo se leen el `usage` de cada respuesta, el modelo, su id y la hora: nunca el texto.
+# Del historial de cada sesión, ESTE contador solo lee el `usage` de cada respuesta, el modelo, su id y la hora (el texto lo lee _linea_cl, para las tarjetas).
 TK_ESTADO = os.path.join(DATOS, "tokens_estado.json")
 LIMITES = os.path.join(DATOS, "limites.json")           # lecturas reales del % de 5 h y semanal (nucleo/limites_claude.py)
 TK_DIAS = 8                                              # por minuto, la semana del límite y un día más
@@ -1653,6 +1780,8 @@ def datos(desde=0.0, hist=False, mini=False):
                                  video=s["video"]) for s in sorted(u["servicios"], key=lambda s: -(s["cpu"] * 50 + s["ram"] / 40))],
                  otros=[dict(o, nombre="Claude (la app)" if o["nombre"] == "claude" else _tapar(o["nombre"])) for o in u["otros"]],
                  claude=[dict(s, nombre=_tapar(s["nombre"]), ahora_h=(s["ahora_h"][0], _tapar(s["ahora_h"][1]), s["ahora_h"][2]) if s["ahora_h"] else None,
+                              **{k: (_tapar(s[k][0]),) + tuple(s[k][1:]) for k in ("dijo", "penso", "pidio", "recap") if s.get(k)},
+                              act=[(a[0], _tapar(a[1]), a[2]) for a in s.get("act") or ()], plan=[[_tapar(p[0]), p[1]] for p in s.get("plan") or []],
                               lanzo=[dict(x, etiqueta=_tapar(x["etiqueta"] or "")) for x in s["lanzo"]])
                          for s in u.get("sesiones") or []],
                  procesos=u.get("procesos") or [], cpu_modo=u.get("cpu_modo"), prio=bool(st.get("prio")), sonidos=_sonidos_on())
@@ -1692,6 +1821,9 @@ def get(h, ruta, arg):
         return h._enviar(200, open(HTML, "rb").read(), "text/html; charset=utf-8", cache="no-cache")
     if ruta == "/v2/maquina.js":
         return h._enviar(200, open(JS, "rb").read(), "text/javascript; charset=utf-8", cache="no-cache")
+    if ruta == "/api/v2/maquina/sesion":                 # el cajón de una sesión de Claude (4-dic-2026)
+        r = sesion_detalle(str(arg("id", "") or ""))
+        return h._enviar(200, json.dumps(r, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
     if ruta == "/api/v2/maquina":
         try:
             desde = float(arg("desde", "0") or 0)

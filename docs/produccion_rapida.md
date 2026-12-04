@@ -66,8 +66,11 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   Por omisión `modo="tramos"`: tramos seguidos (3 por proceso, ≥ 10 s) en cola, cada hijo con su x264 y unión
   `concat -c copy` (como `video_paralelo.py`); `FAB_HILOS=1` en los hijos. Comprobado en una copia del montaje de
   `_demo_atlas_poniente` (8-38 s): los cuadros crudos de 4 procesos son IDÉNTICOS a los de 1 (md5 de los 900);
-  RESULTADO_TRAMOS. El modo `"cuadros"` (UN solo ffmpeg, tandas de 8 cuadros con `Pool.imap`) da un MP4 idéntico bit a
-  bit, pero en ese montaje NO escaló (1 → 6,6 cuadros/s; 4 → 8,6; 6 → 8,4; 8 → 7,9): cada hijo lee las tomas y clips
+  30 s en 1,4 min contra 2,2 min (10,4 contra 6,8 cuadros/s = 1,5×, con el arranque de los hijos dentro; cada hijo va
+  a ~3,3 cuadros/s con 1 hilo y el de un proceso usaba OpenCV con todos), MP4 con el mismo crf 17 y PSNR 48,5 dB contra
+  el de un proceso (no son los mismos bytes: cada tramo es otro x264). En un video entero (12 tramos, sin arranque que
+  pese) debería acercarse a 2×; 6 u 8 procesos aún no se midieron. El modo `"cuadros"` (UN solo ffmpeg, tandas de 8
+  cuadros con `Pool.imap`) da un MP4 idéntico bit a bit, pero en ese montaje NO escaló (1 → 6,6 cuadros/s; 4 → 8,6; 6 → 8,4; 8 → 7,9): cada hijo lee las tomas y clips
   de corrido y tiene que decodificar también los cuadros de las tandas de los demás (899 `VideoCapture.read` de 26 ms
   para 88 cuadros propios). Úsalo solo si `componer` no lee videos. Antes de usarlo en un montaje nuevo, compara 10-30 s
   con `PP.comparar(…)` (md5 de todos los cuadros crudos, 1 contra N): lo que dependa del cuadro anterior (acumuladores,

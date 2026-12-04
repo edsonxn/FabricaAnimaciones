@@ -66,6 +66,13 @@ css.textContent = `
 #maq-mini .mm-prog{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--run),var(--ok));transition:width 1.2s linear;border-radius:0 3px 3px 0}
 #maq-mini .mm-prog::after{content:"";position:absolute;right:-2px;top:-2px;width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
 #maq-mini .mm-ver{flex:none;font-size:12px;color:var(--run);font-weight:600}
+#maq-mini .mm-cl{flex:none;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut);padding:4px 10px 4px 6px;border-radius:99px;
+  border:1px solid color-mix(in srgb,#d97757 40%,var(--line));background:color-mix(in srgb,#d97757 8%,transparent);transition:background .2s}
+#maq-mini .mm-cl:hover{background:color-mix(in srgb,#d97757 20%,transparent)}
+#maq-mini .mm-cl b{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:#d97757;color:#fff;font-variant-numeric:tabular-nums}
+#maq-mini .mm-cl.trab .mm-clb{animation:mqBot 1.6s ease-in-out infinite;display:inline-block}
+#maq-mini .mm-cl.preg{border-color:#e0a23c}#maq-mini .mm-cl.preg b{background:#e0a23c;animation:mmLat 2.4s ease-in-out infinite}
+@media (max-width:640px){#maq-mini .mm-cl .mm-clt{display:none}}
 .r-bg{fill:none;stroke:var(--panel2);stroke-width:11}
 .r-fg{fill:none;stroke-width:11;stroke-linecap:round;transform:rotate(-90deg);transform-origin:60px 60px}
 .r-com{fill:none;stroke-width:11;stroke-linecap:round;transform:rotate(-90deg);transform-origin:60px 60px;stroke:#fff;opacity:.55;mix-blend-mode:overlay}
@@ -381,9 +388,9 @@ css.textContent = `
 .mq-cl-modo{margin-left:auto;display:flex;gap:3px;padding:3px;border-radius:99px;background:var(--panel2);border:1px solid var(--line)}
 .mq-cl-modo button{font:inherit;font-size:12px;letter-spacing:0;text-transform:none;padding:3px 11px;border-radius:99px;border:0;background:none;color:var(--mut);cursor:pointer;transition:background .25s,color .25s}
 .mq-cl-modo button.on{background:#d97757;color:#fff;box-shadow:0 2px 10px color-mix(in srgb,#d97757 45%,transparent)}
-.mq-cl.det .mq-cl-lista{grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:12px}
-.mq-cl.det .mq-cl-quietas{display:none}
-.mq-cl:not(.det) .mq-se .xd,.mq-se [hidden]{display:none!important}
+.mq-cl.detallada .mq-cl-lista{grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:12px}
+.mq-cl.detallada .mq-cl-quietas{display:none}
+.mq-cl:not(.detallada) .mq-se .xd,.mq-se [hidden]{display:none!important}
 .mq-se.busy{border-color:transparent}
 .mq-se.busy::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
   background:conic-gradient(from var(--mqAng),#d97757,transparent 25%,transparent 55%,#ffc49e 80%,#d97757);
@@ -429,7 +436,7 @@ css.textContent = `
 .mq-se .pie{display:flex;justify-content:flex-end;margin-top:8px}
 .mq-se .pie button{font:inherit;font-size:12px;padding:4px 12px;border-radius:99px;border:1px solid color-mix(in srgb,#d97757 50%,var(--line));background:none;color:var(--txt);cursor:pointer;transition:background .2s,transform .2s}
 .mq-se .pie button:hover{background:color-mix(in srgb,#d97757 18%,transparent);transform:translateX(2px)}
-.mq-cl.det .mq-se{cursor:pointer}
+.mq-cl.detallada .mq-se{cursor:pointer}
 .mq-puntos::after{content:"";display:inline-block;width:1.4em;text-align:left;animation:mqPuntos 1.2s steps(4) infinite}
 @keyframes mqPuntos{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
 /* el cajón de una sesión */
@@ -487,7 +494,7 @@ css.textContent = `
 .mq-sd .tn2 i.ya{background:#d97757;animation:mqCrece .6s both,mqPaso 1.6s ease-in-out .6s infinite}
 @keyframes mqCrece{from{transform:scaleY(0)}}
 .mq-sd .vacio{font-size:12.5px;color:var(--mut);font-style:italic}
-@media (max-width:640px){.mq-cl.det .mq-cl-lista{grid-template-columns:1fr}.mq-sd-c{padding:0 12px 18px}.mq-sd .nums{grid-template-columns:repeat(3,1fr)}
+@media (max-width:640px){.mq-cl.detallada .mq-cl-lista{grid-template-columns:1fr}.mq-sd-c{padding:0 12px 18px}.mq-sd .nums{grid-template-columns:repeat(3,1fr)}
   .mq-cl-modo{margin-left:0}}
 
 `;
@@ -500,9 +507,20 @@ const mini = $("maq-mini"), vista = $("vista-maq");
 if (!mini || !vista) return;
 mini.innerHTML = `<div class="mm-g" data-k="cpu">${anillo("")}<b>–</b><span>CPU</span></div><div class="mm-g" data-k="gpu">${anillo("")}<b>–</b><span>GPU</span></div>
   <div class="mm-ahora"><span class="mm-lbl">Ahora</span><span class="mm-tk">Midiendo la máquina…</span></div>
+  <div class="mm-cl" title="Ver las sesiones de Claude: qué dijo, qué pensó y en qué anda cada una"><span class="mm-clb">🤖</span><b>0</b><span class="mm-clt">sesiones</span></div>
   <div class="mm-cola"><b>0</b><span class="mm-ct">en cola</span></div><span class="mm-ver">⚡ Máquina ›</span><i class="mm-prog"></i>`;
 mini.title = "Abrir la pestaña Máquina: qué hace la CPU y la GPU, la cola y cuánto tarda cada cosa";
-mini.addEventListener("click", () => { if (typeof pestana === "function") pestana("maq"); });
+mini.addEventListener("click", e => {
+  if (e.target.closest(".mm-cl")) M.irSes = true;          // el chip 🤖: abre la Máquina directo en las sesiones
+  if (typeof pestana === "function") pestana("maq");
+});
+function irSesiones() {
+  if (!M.irSes) return;
+  M.irSes = false;
+  const ir = suave => $("mq-cl").closest(".mq-cl").scrollIntoView({behavior: suave && !RM ? "smooth" : "auto", block: "start"});
+  setTimeout(() => ir(true), 120);
+  setTimeout(() => ir(false), 1300);                     // los anillos crecen al llegar los datos: se acomoda otra vez
+}
 const GAUGES = [["cpu", "CPU", 1], ["gpu", "GPU", 2], ["ram", "RAM", 3], ["vram", "VRAM", 4]];
 vista.innerHTML = `<div class="mq">
   <div class="mq-top"><div class="mq-titular" id="mq-tit">Midiendo la máquina…</div>
@@ -519,6 +537,11 @@ vista.innerHTML = `<div class="mq">
       <div><div class="mq-mini-t"><span>Red</span></div><div class="mq-red" id="mq-red"></div></div>
     </div>
   </section>
+  <section class="caja mq-cl" style="margin-bottom:var(--mq-gap)"><h3>🤖 Sesiones de Claude <span class="n" id="mq-ncl">0</span>
+    <span class="m" id="mq-cl-res" style="text-transform:none;letter-spacing:0;font-weight:400"></span>
+    <span class="mq-cl-modo" title="Detalladas: lo último que dijo, pensó y le pediste a cada sesión, su plan y lo que hace (clic en una tarjeta = ver todo)"><button data-clm="0">Compactas</button><button data-clm="1">Detalladas</button></span></h3>
+    <div class="mq-cl-lista" id="mq-cl"></div><div class="mq-cl-quietas" id="mq-cl-q"></div>
+    <div class="mq-nota">Cada sesión es un <b>claude.exe</b>: su CPU y RAM son las de sus procesos (bash, PowerShell, servidores). Lo que lanzó a la fábrica sale en «Lanzó» y se cuenta en «Trabajando ahora». <b>Contexto</b> = lo que la sesión carga en cada respuesta (más grande = más lenta y gasta más); <b>escribió</b> = tokens de salida del turno.</div></section>
   <section class="mq-rep">
     <div class="caja"><h3>¿Quién usa la CPU?</h3><div class="mq-barra" id="mq-rep-cpu"></div><div class="mq-ley" id="mq-ley-cpu"></div></div>
     <div class="caja"><h3>¿Quién usa la GPU?</h3><div class="mq-barra" id="mq-rep-gpu"></div><div class="mq-ley" id="mq-ley-gpu"></div></div>
@@ -528,11 +551,6 @@ vista.innerHTML = `<div class="mq">
     <section class="caja"><h3>En cola <span class="n" id="mq-nc">0</span></h3><div id="mq-fin"></div><div class="mq-lista mq-cinta" id="mq-cola"></div>
       <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan en cada lectura: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
   </div>
-  <section class="caja mq-cl" style="margin-bottom:var(--mq-gap)"><h3>🤖 Sesiones de Claude <span class="n" id="mq-ncl">0</span>
-    <span class="m" id="mq-cl-res" style="text-transform:none;letter-spacing:0;font-weight:400"></span>
-    <span class="mq-cl-modo" title="Detalladas: lo último que dijo, pensó y le pediste a cada sesión, su plan y lo que hace (clic en una tarjeta = ver todo)"><button data-clm="0">Compactas</button><button data-clm="1">Detalladas</button></span></h3>
-    <div class="mq-cl-lista" id="mq-cl"></div><div class="mq-cl-quietas" id="mq-cl-q"></div>
-    <div class="mq-nota">Cada sesión es un <b>claude.exe</b>: su CPU y RAM son las de sus procesos (bash, PowerShell, servidores). Lo que lanzó a la fábrica sale en «Lanzó» y se cuenta en «Trabajando ahora». <b>Contexto</b> = lo que la sesión carga en cada respuesta (más grande = más lenta y gasta más); <b>escribió</b> = tokens de salida del turno.</div></section>
   <section class="caja mq-tl" style="margin-bottom:var(--mq-gap)"><h3>Línea del tiempo <span class="m" style="text-transform:none;letter-spacing:0;font-weight:400">lo que corrió, lo que corre y lo que viene</span>
     <span class="zoom">${[1, 3, 8, 24].map(h => `<button data-mq-span="${h}" class="${h === M.span ? "on" : ""}">${h} h</button>`).join("")}</span></h3>
     <div class="mq-gantt" id="mq-gantt"></div></section>
@@ -636,6 +654,14 @@ function pinta() {
   set(b, null, String(co.length));
   b.classList.toggle("hay", co.length > 0);
   set(mini, ".mm-ct", co.length ? `en cola · todo listo ≈ ${hhmm(d.fin_todo)}` : (tr.length ? `en cola · libre ≈ ${hhmm(d.fin_todo)}` : "en cola"));
+  const cr = d.cl_res;
+  if (cr) {
+    const cl = mini.querySelector(".mm-cl");
+    set(cl, "b", String(cr.busy));
+    set(cl, ".mm-clt", `trabajando${cr.preg ? ` · ${cr.preg} te ${cr.preg > 1 ? "esperan" : "espera"}` : ""} · ${cr.n} abiertas`);
+    cl.classList.toggle("trab", cr.busy > 0);
+    cl.classList.toggle("preg", cr.preg > 0);
+  }
   tickMini(true);
 }
 function tickMini(forzar) {
@@ -686,6 +712,7 @@ function pintaVista(conHist) {
   trabajos(d);
   cola(d);
   sesiones(d);
+  irSesiones();
   tokens(d);
   if (M.pm) procesosPm();
   if (d.sonidos != null) {
@@ -919,7 +946,7 @@ function sesiones(d) {
   const nb = ss.filter(busyDe).length, np = ss.filter(preguntaDe).length, ram = ss.reduce((x, s) => x + (s.ram || 0), 0);
   set($("mq-ncl"), null, String(ss.length));
   set($("mq-cl-res"), null, ss.length ? `${nb} trabajando${np ? ` · ${np} con pregunta para ti` : ""} · ${ss.length - nb} en reposo · ${gb(ram)} de RAM entre todas` : "");
-  $("mq-cl").closest(".mq-cl").classList.toggle("det", det);
+  $("mq-cl").closest(".mq-cl").classList.toggle("detallada", det);   // «det» NO: panel.html ya la usa con display:none
   vista.querySelectorAll("[data-clm]").forEach(b => b.classList.toggle("on", (b.dataset.clm === "1") === det));
   const cont = $("mq-cl");
   sync(cont, tarjetas, s => s.id, () => {

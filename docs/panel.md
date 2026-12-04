@@ -375,6 +375,10 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   `wrap_up`), pasado por `_tapar` (llaves); `<task-notification>`, `<side-sessions-event>` y el resumen de compactación no
   cuentan como «lo que pediste»: van a la actividad como 🔔. En la lectura de cada 1-2 s solo van recortes (~300 letras).
   Si se cambia lo que se guarda por sesión, subir `v` en `_transcripto` para que se relea.
+  Desde cualquier pestaña: chip 🤖 en la franja de arriba («3 trabajando · 1 te espera · 22 abiertas», ámbar si alguna
+  te espera; `cl_res` en cada lectura) que abre la Máquina directo en las sesiones; la sección va justo debajo de los
+  anillos. OJO: la clase de la sección en modo detallado es `detallada`, NO `det` (panel.html ya tiene `.det{display:none}`
+  y la sección desaparecía en el panel clásico, 4-dic).
 - **Procesos activos (clic en CPU, GPU, RAM o VRAM)** (4-dic, pedido del usuario: «por qué Windows y lo demás tiene
   35 %»): panel lateral con TODO lo que suma, ordenable por CPU/GPU/RAM: trabajos y servicios de la fábrica, sesiones de
   Claude, programas (nombre amable + qué hacen: Defender, telemetría CompatTelRunner, Acronis…), lo de Windows (Sistema,

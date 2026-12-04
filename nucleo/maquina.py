@@ -1770,6 +1770,10 @@ def datos(desde=0.0, hist=False, mini=False):
     d = dict(t=u["t"], ahora=ahora, ncpu=u["ncpu"], cpu=u["cpu"], ram=u["ram"], gpu=u["gpu"], vram_pct=u["vram_pct"],
              trabajos=trabajos, cola=cola, fin_todo=fin_todo, serie=serie, error=st.get("error"),
              recientes=[dict(fin=r["fin"], tipo=r["tipo"]) for r in st["recientes"] if ahora - r["fin"] < 900])
+    ss = u.get("sesiones") or []                         # la franja de arriba (todas las pestañas) cuenta las sesiones
+    d["cl_res"] = dict(n=len(ss), busy=sum(x["estado"] == "busy" for x in ss),
+                       preg=sum(1 for x in ss if x["estado"] != "busy" and x.get("recap") and x["recap"][1]
+                                and x["recap"][2] >= (x["turno_ini"] or 0) - 5))
     try:
         d["tokens"] = _tk_resumen(ahora)
     except Exception as e:                               # noqa: BLE001

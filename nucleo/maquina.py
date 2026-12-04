@@ -630,10 +630,17 @@ def _vis_uno(sid, s, c):
         out["avance"] = 0
     col = str(res.get("color") or "")
     out["color"] = col if re.fullmatch(r"#[0-9a-fA-F]{6}", col) else "#d97757"
+    u = d.get("usage") or {}
+    out["_gasto"] = dict(ent=int(u.get("input_tokens") or 0), cache_l=int(u.get("cache_read_input_tokens") or 0),
+                         cache_e=int(u.get("cache_creation_input_tokens") or 0), sal=int(u.get("output_tokens") or 0),
+                         usd=round(float(d.get("total_cost_usd") or 0), 6))
     return out
 
 
-def _vis_hilo(lote):
+VIS_USO = os.path.join(DATOS, "visual_uso.jsonl")       # lo que gasta cada resumen (para medir cuánto de la semana se va)
+
+
+def _vis_hilo(lote, auto=False):
     st = _st()
     v = st["vis"]
     from concurrent.futures import ThreadPoolExecutor
@@ -642,7 +649,13 @@ def _vis_hilo(lote):
         sid, s, c, firma = x
         try:
             res = _vis_uno(sid, s, c)
+            g = res.pop("_gasto", {})
             res.update(t=time.time(), firma=firma, nombre=s.get("nombre"))
+            try:
+                with open(VIS_USO, "a", encoding="utf-8") as f:
+                    f.write(json.dumps(dict(t=round(res["t"]), id=sid[:8], auto=auto, **g)) + "\n")
+            except OSError:
+                pass
             with v["candado"]:
                 v["datos"][sid] = res
                 v["hechos"].append(sid)
@@ -659,7 +672,7 @@ def _vis_hilo(lote):
         v["fin"] = time.time()
 
 
-def visual_generar(todas=False):
+def visual_generar(todas=False, auto=False):
     """Arranca la generación en segundo plano: solo las sesiones con novedades (o todas)."""
     st = _st()
     v = st.setdefault("vis", {})
@@ -668,8 +681,11 @@ def visual_generar(todas=False):
     v.setdefault("candado", threading.Lock())
     v["datos"] = _vis_leer()
     tx = st.get("cl_tx") or {}
+    ocultas = set(_ocultas(st))
     lote = []
     for s in (st.get("ultimo") or {}).get("sesiones") or []:
+        if s["id"] in ocultas and not todas:             # las ocultas no gastan
+            continue
         c = tx.get(s["id"])
         if not c or not (c.get("dijo") or c.get("pidio")):
             continue
@@ -680,7 +696,7 @@ def visual_generar(todas=False):
     if not lote:
         return dict(ok=True, n=0, msg="Nada nuevo que resumir: todas siguen igual")
     v.update(gen=True, ini=time.time(), fin=None, cola=[x[0] for x in lote], hechos=[], errores={})
-    threading.Thread(target=_vis_hilo, args=(lote,), daemon=True, name="maquina-visual").start()
+    threading.Thread(target=_vis_hilo, args=(lote, auto), daemon=True, name="maquina-visual").start()
     return dict(ok=True, n=len(lote), msg=f"Claude resume {len(lote)} sesiones")
 
 
@@ -1315,7 +1331,7 @@ def post(h, ruta, d):
         r = ocultar(str(d.get("accion", "")), [str(x) for x in (ids if isinstance(ids, list) else [ids])][:200])
         return h._enviar(200, json.dumps(r, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
     if ruta == "/api/v2/maquina/visual":                 # «✨ Visual»: generar con Claude (4-dic-2026)
-        r = visual_generar(bool(d.get("todas")))
+        r = visual_generar(bool(d.get("todas")), bool(d.get("auto")))
         return h._enviar(200, json.dumps(r, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
     if ruta == "/api/v2/maquina/accion":
         ids = d.get("ids") or []

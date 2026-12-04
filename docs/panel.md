@@ -390,6 +390,12 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   mientras genera). Cada resumen que llega gira y suelta chispas con una campanita (WebAudio en el navegador, escala
   pentatónica que sube; acorde al final; 🔊/🔇 en la barra, `localStorage.mqVisSon`). El estado vivo (trabajando / te espera)
   manda sobre lo que dijo Haiku; «● novedades» = la sesión cambió desde su resumen.
+  **⏱ Auto cada 2 min** (4-dic, el usuario: «pongamos cada 2 minutos y mañana medimos cuánto de la semana se gasta»):
+  botón en la barra (encendido por defecto, `localStorage.mqVisAuto`, cuenta regresiva m:ss). Solo corre con la vista Visual
+  en pantalla (`document.hidden` falso), sin otra tanda en curso, 2 min después de la última; manda `{auto: true}` y
+  resume SOLO las sesiones que cambiaron; las ocultas nunca gastan (salvo «↻ Todas»). Cada resumen anota su gasto en
+  `datos/maquina/visual_uso.jsonl` (`t, id, auto, ent, cache_l, cache_e, sal, usd`; fuera de git). Medido: ~12 mil
+  tokens por sesión (~8,6 mil escritura de caché + 3 mil lectura + 0,2-1 mil de salida), ~0,0025 USD a precio de lista.
   **Ocultar sesiones** (4-dic, pedido del usuario): 🙈 en cada tarjeta (los tres modos) y **«🧹 Limpiar N»** = oculta de golpe
   las que no tienen nada pendiente tuyo (no trabajan, sin pregunta en su cierre, sin trabajos lanzados ni pasos a medias).
   NO las cierra: `POST /api/v2/maquina/ocultar` guarda `{id: hora de su última actividad}` en

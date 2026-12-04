@@ -518,6 +518,7 @@ css.textContent = `
 .mq-vis-bar .gen:disabled{cursor:wait;opacity:.9}
 @keyframes mqGrad{to{background-position:-300% 0}}
 .mq-vis-bar .sec{font:inherit;font-size:12px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);cursor:pointer}
+.mq-vis-bar .sec.on{border-color:#7c5cff;background:color-mix(in srgb,#7c5cff 18%,var(--panel2));font-variant-numeric:tabular-nums}
 .mq-vis-bar .info{font-size:12.5px;color:var(--mut);flex:1;min-width:200px}
 .mq-vis-bar .info b{color:var(--txt)}
 .mq-vis-prog{height:6px;border-radius:4px;background:var(--line);overflow:hidden;margin:-6px 0 14px}
@@ -1031,6 +1032,7 @@ function sesiones(d) {
   if (modo === "visual") {
     pintaVis(d, [...ss].sort(orden));
     if (!M.visD || Date.now() - M.visT > 15000) pideVis();
+    visAutoToca();
   } else $("mq-cl-vis").hidden = true;
   const cont = $("mq-cl");
   sync(cont, tarjetas, s => s.id, () => {
@@ -1142,6 +1144,16 @@ function limpiar() {
 // ---------------------------------------------------------------- vista «✨ Visual» (4-dic-2026): resumen digerible hecho por Claude a pedido
 M.visD = null; M.visT = 0; M.visVisto = null;
 M.visSon = (() => { try { return localStorage.getItem("mqVisSon") !== "0"; } catch (e) { return true; } })();
+M.visAuto = (() => { try { return localStorage.getItem("mqVisAuto") !== "0"; } catch (e) { return true; } })();   // 4-dic: cada 2 min
+M.visAutoT = 0;
+const VIS_CADA = 120000;
+function visUltima() { return Math.max(0, ...Object.values((M.visD && M.visD.datos) || {}).map(x => (x.t || 0) * 1000)); }
+function visAutoToca() {                                    // solo con la vista Visual en pantalla y sin otra tanda corriendo
+  if (!M.visAuto || !M.visD || M.visD.gen || document.hidden || !M.vis || M.clModo !== "visual") return;
+  if (Date.now() - Math.max(visUltima(), M.visAutoT) < VIS_CADA) return;
+  M.visAutoT = Date.now();
+  generarVis(false, true);
+}
 let AC = null;
 function ac() {
   try {
@@ -1210,11 +1222,11 @@ function celebra(k, i) {
   if (M.visSon) ding(i);
   chispas(el);
 }
-async function generarVis(todas) {
-  ac();                                                    // el clic desbloquea el sonido del navegador
+async function generarVis(todas, auto) {
+  if (!auto) ac();                                         // el clic desbloquea el sonido del navegador
   try {
-    const d = await postMq("/api/v2/maquina/visual", {todas});
-    aviso(d.msg || "Hecho");
+    const d = await postMq("/api/v2/maquina/visual", {todas, auto: !!auto});
+    if (!auto || d.n) aviso(auto ? `⏱ Auto: ${d.msg}` : (d.msg || "Hecho"));
     if (d.ok && d.n && M.visSon) { nota(-5, .1, .35); nota(0, .1, .5, .12); }
   } catch (e) { aviso("No se pudo: " + e.message); }
   pideVis();
@@ -1226,6 +1238,7 @@ function pintaVis(d, lista) {
   if (!box._ok) {
     box.innerHTML = `<div class="mq-vis-bar"><button class="gen" data-vis="1"></button>
       <button class="sec" data-vis="todas" title="Volver a resumir TODAS, aunque no tengan novedades">↻ Todas</button>
+      <button class="sec" data-visauto="1" title="Cada 2 minutos vuelve a resumir SOLO las sesiones que cambiaron, y solo mientras esta vista está en pantalla (Haiku: ~13 mil tokens por sesión)"></button>
       <button class="sec" data-visson="1" title="Sonido al llegar cada resumen"></button><span class="info"></span></div>
       <div class="mq-vis-prog"><i></i></div><div class="mq-vis-grid"></div>`;
     box._ok = true;
@@ -1238,6 +1251,10 @@ function pintaVis(d, lista) {
   btn.title = "Claude (Haiku) lee cada sesión con novedades y la resume en sencillo; solo corre cuando oprimes";
   box.querySelector('[data-vis="todas"]').hidden = gen || !hay;
   set(box.querySelector("[data-visson]"), null, M.visSon ? "🔊" : "🔇");
+  const ba = box.querySelector("[data-visauto]");
+  ba.classList.toggle("on", M.visAuto);
+  const falta = Math.max(0, VIS_CADA - (Date.now() - Math.max(visUltima(), M.visAutoT)));
+  set(ba, null, M.visAuto ? (gen ? "⏱ Auto 2 min" : `⏱ Auto · ${reloj(falta / 1000)}`) : "⏱ Auto apagado");
   const ult = Math.max(0, ...Object.values(datos).map(x => x.t || 0));
   const ne = Object.keys(v.errores || {}).length;
   html(box, ".info", gen ? "Haiku lee cada sesión y la cuenta en sencillo; van llegando una por una." :
@@ -1772,6 +1789,13 @@ vista.addEventListener("click", e => {
   if (ocb) { const el = ocb.closest("[data-k]"); if (el) ocultarSes([el.dataset.k], ocb.dataset.oc === "m" ? "mostrar" : "ocultar"); return; }
   const vb = e.target.closest("[data-vis]");
   if (vb) { generarVis(vb.dataset.vis === "todas"); return; }
+  if (e.target.closest("[data-visauto]")) {
+    M.visAuto = !M.visAuto;
+    try { localStorage.setItem("mqVisAuto", M.visAuto ? "1" : "0"); } catch (x) { /* sin almacenamiento */ }
+    aviso(M.visAuto ? "⏱ Auto: cada 2 min resume las sesiones que cambiaron (solo con esta vista en pantalla)" : "⏱ Auto apagado: solo con el botón");
+    if (M.d) sesiones(M.d);
+    return;
+  }
   if (e.target.closest("[data-visson]")) {
     M.visSon = !M.visSon;
     try { localStorage.setItem("mqVisSon", M.visSon ? "1" : "0"); } catch (x) { /* sin almacenamiento */ }

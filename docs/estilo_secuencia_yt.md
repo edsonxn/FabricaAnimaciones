@@ -57,7 +57,13 @@ Motor: `nucleo/secuencia_yt.py` (fuente de medios) + `nucleo/secuencia.py` (beat
 > `--rehacer`; `chequeo` lo corre solo (sección 6). **22-nov-2026: solo marca texto con forma de AJENO** (subtítulo centrado
 > abajo, rótulo centrado ancho o título grande, con frase de ≥ 12 letras): antes marcaba 168/210 clips de wow_errores_60, casi todo
 > HUD, y la lista no servía. Guarda las cajas en `previews/texto_clips_cajas.json` → `--refiltrar` re-filtra sin OCR; `--todo` = lo
-> de antes. Una marca de agua CHICA en una esquina ya no la ve (es igual que el HUD): esa sale en las hojas de `medios`. Subtítulos, rótulos o títulos de otro canal = `bajar N --rehacer` u otra fuente;
+> de antes. Una marca de agua CHICA en una esquina ya no la ve (es igual que el HUD): esa sale en las hojas de `medios`.
+> **4-dic-2026 (`cod_villanos_zombies`, ~15 clips medidos a mano):** ahora también ve la letra CHICA del juego (CoD < 3 % del
+> alto, BOCW/BO4 al 60 %: diálogo «Nombre: frase» del 55 % hacia abajo), el aviso de trofeo/logro de la consola, la barra
+> FPS/LATENCY del streamer pegada arriba y el texto dentro de las franjas negras de una cinemática (mide las dos franjas), y
+> PROPONE el `recorte_por` de cada clip con la regla del 30-nov (franja negra incluida), listo para pegar. Lee el
+> `recorte_por` de guion.py: lo que ya queda tapado sale ✔ y no entra en `texto_clips.json`, así el `chequeo` §6 solo enseña
+> lo que se sigue viendo. `--cada 0.5` = 2 cuadros/s (subtítulo que asoma medio segundo). Subtítulos, rótulos o títulos de otro canal = `bajar N --rehacer` u otra fuente;
 > el HUD/menús del propio juego sí valen. En las búsquedas, evitar «guide/walkthrough with captions»; preferir longplays sin narrar.
 > (16) **VERSUS SOLO CON DUELO REAL** (el usuario, 13-nov-2026: «a veces pones el versus en situaciones donde no encajan… ponla
 > bien y no nada más porque sí»). `PR.versus` = dos lados que CHOCAN en el guion en ese momento (uno le pone una trampa al otro y
@@ -395,7 +401,7 @@ python fab.py <v> fx montaje        tramos con MG/videos pre-renderizados a 960 
 - **Clip 4:3 con barras laterales** (Warcraft I, pillarbox): `recorte_por` 0.13 lo llena. Lo cazó la hoja del MASTER, no la de medios.
 - **Subtítulos del juego (30-nov-2026, `fo_yermo_capital`)**: `CAMARA` de efectos.py solo mueve imágenes fijas y NO recorta clips (el
   1.er MASTER salió con todos los subtítulos). Usa `recorte_por` = `(0, 0, 0, 1 − (y_min − 10)/H)` con el `y_min` del texto en
-  `previews/texto_clips_cajas.json`, **con 10 px de margen**: sin él asoma el nombre de quien habla en FO4 (y≈400 de 540). En el mismo
+  `previews/texto_clips_cajas.json` (desde el 4-dic lo calcula `texto_clips.py`: `previews/texto_clips_recorte.json`), **con 10 px de margen**: sin él asoma el nombre de quien habla en FO4 (y≈400 de 540). En el mismo
   beat, suma arriba la franja negra de origen (0.085) y a un lado los avisos de misión de FO3 (075: izq. 0.3). Comprueba en el MASTER
   con una hoja de 3 cuadros por beat recortado; con `segmentos/` vacío, `video --rehacer` rehace el video entero (~20 min).
 - **`img=` local en APOYOS**: ahora se incrusta como data URI (`nucleo/apoyos.py`); antes `file://` salía en blanco. Usa

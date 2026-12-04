@@ -7,7 +7,17 @@
 - salida: `salida/demo_atlas_poniente_MASTER.mp4` (1080p) → `verificar` → `avisar` → Rayo
 
 ## En curso
-✔ ENTREGADO — 4-dic 09:58 · `salida/demo_atlas_poniente_MASTER.mp4` (1920x1080, 30 fps, 2:43,8, AAC 256k).
+◐ 4-dic 11:35 · ARREGLO pedido por el usuario («revisa la primera escena… la posición de los mapas la pusiste mal… asegúrate
+que no vuelva a pasar»): en A_reinos las losas de Elwynn y Poniente subían una zona al NORTE de la suya (Elwynn sobre «DEL
+ESTE»). Causa: `PAPEL()` ponía `orla` .35 fija y `papel/reinos_base_orla.jpg` trae .15 → atlas.js estiraba la pintura ×1,31
+desde el centro; las losas (en su u,v real) quedaban corridas. Arreglo: `PAPEL()` MIDE la orla de la textura (también en la
+plantilla `wow_bandas_9dic/atlas/tomas.py`); `tomas.py` regenerado (solo cambia `A_reinos.json`: orla .35 → .15; las demás
+iguales en contenido); `nucleo/atlas3d/chequeo.py` (12) da ERROR si la orla declarada ≠ la real o si una losa es de otro rect
+(pasado por todos los videos del kit: solo fallaba esta toma); regla en `docs/estilo_atlas3d.md` (U15 «REGISTRO» y §6).
+A_reinos re-renderizado (40 s, cuadros mirados: la losa calza con la frontera pintada) → MASTER rehecho por `turno.py`
+(`_master_orla.log`). Respaldos en `atlas/_tomas_antes_orla/`. Falta: hoja de la primera escena, Rayo, commit.
+
+✔ ENTREGADO (versión con el error de A_reinos) — 4-dic 09:58 · `salida/demo_atlas_poniente_MASTER.mp4` (1920x1080, 30 fps, 2:43,8, AAC 256k).
 `verificar_demo.py` (= `nucleo/verificar.py` adaptado: Whisper large-v3 frase por frase sobre la mezcla FINAL): CER medio
 1,3 %; las frases con CER > 2 % son nombres del juego que Whisper escribe a su modo también en la voz limpia (Sejade,
 aldean, Nolstar Parrío, Berna, «rey» por «reino» al final), salvo una: el cañonazo de «su propia puerta» la tapaba

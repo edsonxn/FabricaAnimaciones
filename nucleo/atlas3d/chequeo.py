@@ -53,6 +53,12 @@ del video si hay `_lista.json`), lo que rompe el estilo de «Azeroth Mapped Out�
      (objetivo 50-70 %, atlas3d_gramatica.md §3). Sobre el papel del continente o un mosaico la zona va al 15-25 %: ahí
      solo avisa por debajo del 12 % o por encima del 80 %. Se calcula con dist, incl, giro, fov y el contorno.
  11. Final de la toma: no termina con un `mapa` opaco (op ≥ .9) = no vuelve al mapa 2D ORIGINAL (U4), haya o no 3D.
+ 12. REGISTRO papel ↔ losas (4-dic-2026; demo Poniente: la losa de Elwynn salía sobre «DEL ESTE», una zona al norte de
+     la suya). Un `mapa` con `orlaReal` dice cuánta orla trae su textura (`orla`, fracción por lado); si la textura
+     `<rect>_base_orla` trae OTRA (se mide contra `<rect>_base`), atlas.js estira el papel ×(1+2·dicha)/(1+2·real) desde
+     el centro y TODO lo que va en u,v (losas, banderas, puntos, rutas) cae corrido de su sitio pintado → ERROR. Igual si
+     una losa usa `<otro rect>_losas` que el papel de la toma (sus u,v son las del papel) o si `_losas` y `_base` no
+     miden lo mismo. Nunca se arregla subiendo/bajando la losa ni moviendo la cámara: se arregla la orla.
   + Tiempos fuera de la toma (p. ej. un `abre` que se quedó en segundos GLOBALES; ≥ 5e4 = centinela «nunca», solo
     aviso), claves de cámara incompletas o desordenadas y mapa original tapado (gris/oscuro > .5).
   Un `corte` justificado lleva `"motivo": "…"` en la capa; si es el ÚNICO corte del video baja a AVISO.
@@ -725,6 +731,74 @@ def ch_losas(toma):
                      f"una zona con foco)", b)
 
 
+def _tam_img(p, cache):
+    """(ancho, alto) de una imagen en disco, o None."""
+    if p not in cache:
+        try:
+            from PIL import Image
+            with Image.open(p) as im:
+                cache[p] = im.size
+        except Exception:                                 # noqa: BLE001 — sin PIL o imagen ilegible: no se mide
+            cache[p] = None
+    return cache[p]
+
+
+def ch_registro(toma, cache):
+    """(12) el papel y las losas en el MISMO registro u,v: orla declarada = orla real de la textura; losas del mismo rect."""
+    tam = {}
+    norm = lambda p: os.path.normcase(os.path.normpath(p))
+    prefijos = {}                                         # prefijo <rect> del papel → índice de la capa
+    for i, c in enumerate(toma.capas):
+        if c.get("tipo") != "mapa" or not isinstance(c.get("textura"), str):
+            continue
+        p = _resolver(c["textura"])
+        if not p or not os.path.exists(p):
+            continue                                      # remota o ausente (ch_archivos ya lo dice)
+        m = re.match(r"^(.*)_base(_orla)?(\.[a-z0-9]+)$", p, re.I)
+        if m:
+            prefijos[norm(m.group(1))] = i
+        if not c.get("orlaReal"):
+            continue
+        dicha = c.get("orla") or 0
+        if not (m and m.group(2)):
+            toma.msg("AVISO", None, f"mapa #{i}: orlaReal con una textura que no se llama <rect>_base_orla: no puedo medir "
+                                    f"su orla real (debe ser exactamente \"orla\": {dicha:g})")
+            continue
+        base = m.group(1) + "_base" + m.group(3)
+        so, sb = _tam_img(p, tam), (_tam_img(base, tam) if os.path.exists(base) else None)
+        if not (so and sb):
+            toma.msg("AVISO", None, f"mapa #{i}: no encuentro {os.path.basename(base)} para medir la orla real de "
+                                    f"{os.path.basename(p)} (debe ser exactamente \"orla\": {dicha:g})")
+            continue
+        rx, ry = (so[0] / sb[0] - 1) / 2, (so[1] / sb[1] - 1) / 2
+        if abs(rx - dicha) > .01 or abs(ry - dicha) > .01:
+            k = (1 + 2 * dicha) / (1 + 2 * rx)
+            toma.msg("ERROR", None, f"mapa #{i}: {os.path.basename(p)} trae orla {rx:.2f} por lado ({so[0]} px contra {sb[0]} "
+                                    f"de la base) pero la capa dice \"orla\": {dicha:g}: atlas.js estira el papel ×{k:.2f} desde "
+                                    f"el centro y las losas, banderas y puntos caen CORRIDOS de su zona pintada. Pon "
+                                    f"\"orla\": {rx:.2f} (o mídela de la textura); no lo compenses con la losa ni la cámara")
+    if not prefijos:
+        return
+    for i, c in enumerate(toma.capas):
+        if c.get("tipo") != "losa" or not isinstance(c.get("textura"), str):
+            continue
+        p = _resolver(c["textura"])
+        m = re.match(r"^(.*)_losas(\.[a-z0-9]+)$", p or "", re.I)
+        if not m or not os.path.exists(p):
+            continue
+        if norm(m.group(1)) not in prefijos:
+            papel = toma.capas[next(iter(prefijos.values()))].get("textura")
+            toma.msg("ERROR", None, f"losa #{i}: su textura {os.path.basename(p)} es de OTRO rect que el papel de la toma "
+                                    f"({os.path.basename(str(papel))}): las u,v de la losa son las del papel y su dibujo sale "
+                                    f"corrido. Usa <rect del papel>_losas")
+            continue
+        base = m.group(1) + "_base" + m.group(2)
+        sl, sb = _tam_img(p, tam), (_tam_img(base, tam) if os.path.exists(base) else None)
+        if sl and sb and abs(sl[0] / sl[1] - sb[0] / sb[1]) > .005:
+            toma.msg("ERROR", None, f"losa #{i}: {os.path.basename(p)} ({sl[0]}×{sl[1]}) no tiene la proporción de "
+                                    f"{os.path.basename(base)} ({sb[0]}×{sb[1]}): no cubre el mismo rect que el papel")
+
+
 def ch_mapa_original(toma):
     """el mapa original (con sus letras gigantes) no se tapa: la referencia casi no lo oscurece."""
     for i, c in enumerate(toma.capas):
@@ -1273,6 +1347,7 @@ def main():
     for t in tomas:
         ch_parametros(t, kit)
         ch_archivos(t, cache)
+        ch_registro(t, cache)
         ch_tiempos(t, kit)
         ch_camara_basica(t)
         if t.aux:

@@ -112,11 +112,17 @@ ZONAS_LZ = json.load(open(os.path.join(AQUI, "papel", "zonas.json"), encoding="u
 
 def PAPEL(nombre, **kw):
     """fondo = MAPA M DEL CONTINENTE tal cual (papel/papel.py), con la orla de verdad (<rect>_base_orla.jpg → orlaReal)."""
-    c = dict(tipo="mapa", textura=f"{R}/atlas/papel/{nombre}_base_orla.jpg", orlaReal=True, segs=64, relieve=0, orla=.35,
+    # 4-dic: la orla se MIDE de la textura (antes se daba por hecho .35; «reinos» trae .15 → el papel salía estirado ×1,31
+    # y la losa de Elwynn caía sobre «DEL ESTE», una zona al norte de la suya). chequeo.py (12) lo da como ERROR.
+    from PIL import Image
+    fo, fb = (os.path.join(AQUI, "papel", f"{nombre}_{s}.jpg") for s in ("base_orla", "base"))
+    c = dict(tipo="mapa", textura=f"{R}/atlas/papel/{nombre}_base_orla.jpg", orlaReal=True, segs=64, relieve=0,
              falda="#0d0b08", gris=.28)
+    if os.path.exists(fo) and os.path.exists(fb):
+        c["orla"] = round((Image.open(fo).size[0] / Image.open(fb).size[0] - 1) / 2, 4)
+    else:
+        c.update(textura=f"{R}/atlas/papel/{nombre}_base.jpg", orla=.35); c.pop("orlaReal")
     c.update(kw)
-    if c["orla"] != .35 or not os.path.exists(os.path.join(AQUI, "papel", f"{nombre}_base_orla.jpg")):
-        c["textura"] = f"{R}/atlas/papel/{nombre}_base.jpg"; c.pop("orlaReal", None)
     return c
 
 

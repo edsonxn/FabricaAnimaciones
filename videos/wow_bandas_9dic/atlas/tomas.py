@@ -105,11 +105,17 @@ def PAPEL(nombre, **kw):
     """3-dic: fondo = MAPA M DEL CONTINENTE tal cual (papel/papel.py; el usuario: «el original del juego cuando aprietas M,
     el de texturas planas»). La textura trae la orla de verdad (<rect>_base_orla.jpg, rect ampliado .35 por lado →
     orlaReal en atlas.js): si la cámara se asoma al borde sigue el mapa M, no el espejo con letras al revés."""
-    c = dict(tipo="mapa", textura=f"{R}/atlas/papel/{nombre}_base_orla.jpg", orlaReal=True, segs=64, relieve=0, orla=.35,
+    # 4-dic: la orla se MIDE de la textura, no se da por hecha (en la demo de Poniente un papel de .15 con «orla» .35 estiró
+    # la pintura ×1,31 y las losas cayeron una zona al norte de la suya). chequeo.py (12) lo da como ERROR.
+    from PIL import Image
+    fo, fb = (os.path.join(AQUI, "papel", f"{nombre}_{s}.jpg") for s in ("base_orla", "base"))
+    c = dict(tipo="mapa", textura=f"{R}/atlas/papel/{nombre}_base_orla.jpg", orlaReal=True, segs=64, relieve=0,
              falda="#0d0b08", gris=.28)
+    if os.path.exists(fo) and os.path.exists(fb):
+        c["orla"] = round((Image.open(fo).size[0] / Image.open(fb).size[0] - 1) / 2, 4)
+    else:
+        c.update(textura=f"{R}/atlas/papel/{nombre}_base.jpg", orla=.35); c.pop("orlaReal")
     c.update(kw)
-    if c["orla"] != .35 or not os.path.exists(os.path.join(AQUI, "papel", f"{nombre}_base_orla.jpg")):
-        c["textura"] = f"{R}/atlas/papel/{nombre}_base.jpg"; c.pop("orlaReal", None)
     return c
 
 

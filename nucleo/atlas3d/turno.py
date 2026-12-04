@@ -6,9 +6,15 @@ whisper de OTRA sesión, y entonces corre los comandos dados, uno tras otro. Nun
   python nucleo/atlas3d/turno.py --yo <video> "<comando 1>" ["<comando 2>" ...]
 
 --yo <video>: no cuenta como «ocupado» lo que lleve ese nombre en su línea de comandos (lo propio).
-Cede el paso: exige 15 s seguidos de GPU libre, así otra sesión que ya esperaba (2 lecturas libres) arranca primero.
+Cede el paso: exige 15 s seguidos de GPU libre.
 Cola visible (3-dic-2026): anota su estado en nucleo/datos/maquina/cola/turno_<pid>.json (qué comando corre, cuáles
 esperan y a quién) para la pestaña «⚡ Máquina» del panel (nucleo/maquina.py); lo borra al terminar. Solo escribe ahí.
+Orden de llegada (3-dic-2026): además de la GPU libre, espera a todo turno vivo que llegó ANTES (`inicio` de su archivo
+en la cola) y sigue «esperando», aunque lo que ese otro espera sea «lo suyo» de este (--yo). Antes ganaba el primero que
+viera la GPU libre: Radio Yermo, con su propio idioma_voz corriendo, se coló delante de Expediente 141, que esperaba desde
+una hora antes. Una cadena (video → final → verificar) conserva su lugar entre comandos porque su `inicio` no cambia.
+Un turno lanzado DENTRO de un proceso que ya tiene la GPU (un python de PATRON o otro turno.py entre sus padres) no
+hace cola: es parte de ese trabajo, y esperar a los de detrás lo trabaría para siempre.
 """
 import json
 import os
@@ -38,24 +44,82 @@ def anotar(**k):
 anotar.d = {}
 
 
-def ocupado(yo):
+def procesos(filtro="Name='python.exe'"):
+    """[(pid, pid del padre, línea de comandos)] de los procesos (por defecto, los python vivos)."""
     out = subprocess.run(["powershell", "-NoProfile", "-Command",
-                          "Get-CimInstance Win32_Process -Filter \"Name='python.exe'\" | ForEach-Object { $_.CommandLine }"],
+                          f"Get-CimInstance Win32_Process -Filter \"{filtro}\" | ForEach-Object "
+                          "{ [string]$_.ProcessId + [char]9 + [string]$_.ParentProcessId + [char]9 + $_.CommandLine }"],
                          capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
-    return [l.strip() for l in out.splitlines()
-            if PATRON.search(l) and "turno.py" not in l and not (yo and yo in l)]
+    r = []
+    for l in out.splitlines():
+        p = l.split("\t", 2)
+        if len(p) == 3 and p[0].strip().isdigit():
+            r.append((int(p[0]), int(p[1]) if p[1].strip().isdigit() else 0, p[2].strip()))
+    return r
 
 
-def esperar(yo):
+def ocupado(yo, procs=None):
+    procs = procesos() if procs is None else procs
+    return [c for _, _, c in procs if PATRON.search(c) and "turno.py" not in c and not (yo and yo in c)]
+
+
+def delante(procs):
+    """Turnos vivos que llegaron antes que este y siguen esperando (orden de llegada), del más antiguo al más nuevo."""
+    vivos = {p for p, _, c in procs if "turno.py" in c}
+    mio = (anotar.d.get("inicio") or 0, os.getpid())
+    out = []
+    try:
+        nombres = os.listdir(COLA)
+    except OSError:
+        return out
+    for n in nombres:
+        m = re.match(r"^turno_(\d+)\.json$", n)
+        pid = int(m.group(1)) if m else 0
+        if not m or pid == os.getpid() or pid not in vivos:          # archivo de un turno muerto: no cuenta
+            continue
+        try:
+            with open(os.path.join(COLA, n), encoding="utf-8") as f:
+                d = json.load(f)
+        except (OSError, ValueError):
+            continue
+        ini = d.get("inicio")
+        if d.get("estado") == "esperando" and isinstance(ini, (int, float)) and (ini, pid) < mio:
+            out.append(dict(d, pid=pid))
+    return sorted(out, key=lambda d: (d["inicio"], d["pid"]))
+
+
+def heredado():
+    """True si este turno corre dentro de un trabajo que ya tiene la GPU (un python de PATRON u otro turno.py entre sus
+    padres). Solo cuentan los python: la línea de bash/cmd que lanzó el turno lleva el comando dentro y no es un trabajo."""
+    try:
+        todos = {p: (pp, c) for p, pp, c in procesos("ProcessId > 0")}
+    except Exception:                                    # noqa: BLE001  (sin lista de procesos: hace cola como siempre)
+        return False
+    p, vistos = todos.get(os.getpid(), (0, ""))[0], set()
+    while p and p in todos and p not in vistos:
+        vistos.add(p)
+        pp, c = todos[p]
+        if re.search(r"(^|[\\/\"\s])pythonw?(\.exe)?[\"\s]", c, re.I) and ("turno.py" in c or PATRON.search(c)):
+            return True
+        p = pp
+    return False
+
+
+def esperar(yo, fila=True):
     libres = 0
     while libres < 5:
-        o = ocupado(yo)
-        if o:
-            if libres or not esperar.dicho:
-                print("  espero GPU:", o[0][:140], flush=True)
+        procs = procesos()
+        o = ocupado(yo, procs)
+        antes = delante(procs) if fila and not o else []
+        if o or antes:
+            motivo = o[0] if o else "turno de {} (llegó {}, antes que este)".format(
+                antes[0].get("yo") or "otra sesión", time.strftime("%H:%M", time.localtime(antes[0]["inicio"])))
+            if libres or not esperar.dicho or esperar.ultimo != motivo[:300]:
+                print("  espero GPU:", motivo[:140], flush=True)
                 esperar.dicho = True
-            if anotar.d.get("espera_a") != o[0][:300]:
-                anotar(espera_a=o[0][:300])
+            esperar.ultimo = motivo[:300]
+            if anotar.d.get("espera_a") != motivo[:300]:
+                anotar(espera_a=motivo[:300])
             libres = 0
             time.sleep(10)
         else:
@@ -64,6 +128,7 @@ def esperar(yo):
 
 
 esperar.dicho = False
+esperar.ultimo = ""
 
 if __name__ == "__main__":
     a = sys.argv[1:]
@@ -71,10 +136,13 @@ if __name__ == "__main__":
     if a[:1] == ["--yo"]:
         yo, a = a[1], a[2:]
     anotar(pid=os.getpid(), yo=yo, comandos=a, inicio=time.time(), hechos=[])
+    fila = not heredado()
+    if not fila:
+        print("  turno dentro de un trabajo que ya tiene la GPU: no hago cola por orden de llegada", flush=True)
     try:
         for i, cmd in enumerate(a):
             anotar(actual=i, estado="esperando", desde_espera=time.time(), espera_a="")
-            esperar(yo)
+            esperar(yo, fila)
             t0 = time.time()
             anotar(estado="corriendo", desde=t0, espero_s=round(t0 - anotar.d["desde_espera"], 1))
             print(">>", time.strftime("%H:%M:%S"), cmd, flush=True)

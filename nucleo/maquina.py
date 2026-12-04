@@ -693,7 +693,7 @@ def _cola(st, u, vivos_pub, proyectos, ahora):
     pub = {j["id"]: j for j in vivos_pub}
     # lo que ocupa la GPU ahora (regla de turno.py) y hasta cuándo
     ocupan = [(j, _fin_probable(pub[j["id"]], ahora)) for j in u["trabajos"] if patron.search(j["_texto"]) and j["id"] in pub]
-    pendientes = []                                      # (listo_desde, orden de llegada, turno, índice del comando)
+    pendientes = []                                      # (listo_desde, orden de llegada, espera desde, turno, índice)
     vista = st["cola_vista"]
     pids_turno = {t["pid"] for t in u["turnos"]}
     voz_en_turno = {e["abuelo"] for e in u["esperas"] if e.get("abuelo") in pids_turno}
@@ -720,21 +720,36 @@ def _cola(st, u, vivos_pub, proyectos, ahora):
             continue
         t["_corre"] = corriendo[1]["id"] if corriendo else None
         t["_voz"] = t["pid"] in voz_en_turno
+        llegada = (a or {}).get("inicio") or t["desde"]  # orden de llegada del turno (turno.py, 3-dic-2026)
         if estado == "corriendo":
-            if idx + 1 < len(cmds):                      # sus siguientes: detrás de los que ya esperaban
-                pendientes.append((_fin_probable(pub.get(corriendo[1]["id"], {}), ahora), t["desde"] + 1e9, t, idx + 1))
+            if idx + 1 < len(cmds):                      # sus siguientes conservan el lugar del turno en la fila
+                pendientes.append((_fin_probable(pub.get(corriendo[1]["id"], {}), ahora), llegada, None, t, idx + 1))
         else:
             desde_esp = (a or {}).get("desde_espera") or vista.setdefault(f"{t['id']}:{idx}", ahora)
-            pendientes.append((ahora, desde_esp, t, idx))
+            pendientes.append((ahora, llegada, desde_esp, t, idx))
     for e in u["esperas"]:                               # `fab.py <v> voz|seleccionar` esperando el candado de voz
         if e.get("abuelo") in pids_turno:                # ya lo cuenta su turno
             continue
-        pendientes.append((ahora, e["desde"], dict(id=e["id"], pid=e["pid"], yo=e["video"] or "", desde=e["desde"],
-                                                  comandos=[e["_cmd"]], _voz=True), 0))
+        pendientes.append((ahora, e["desde"], e["desde"], dict(id=e["id"], pid=e["pid"], yo=e["video"] or "", desde=e["desde"],
+                                                              comandos=[e["_cmd"]], _voz=True), 0))
+
+    def bloqueo(t, listo):
+        """Lo que ocupa la GPU (corriendo o ya puesto antes en la simulación) sin ser «lo suyo» (--yo): (hasta, quién)."""
+        yo = t.get("yo") or ""
+        bloq_fin, bloq = listo, None
+        for j, fin in ocupan:
+            if yo and yo in j["_texto"]:
+                continue
+            if fin > bloq_fin:
+                bloq_fin, bloq = fin, j
+        return bloq_fin, bloq
+
     items = []
     while pendientes:
-        pendientes.sort(key=lambda x: (x[0], x[1]))
-        listo, ordt, t, i = pendientes.pop(0)
+        # regla de turno.py: arranca el que llegó primero entre los que ya esperan cuando la GPU se libera para alguien
+        pronto = min(bloqueo(x[3], x[0])[0] for x in pendientes)
+        k = min((n for n, x in enumerate(pendientes) if x[0] <= pronto), key=lambda n: (pendientes[n][1], pendientes[n][2] or 0))
+        listo, _llegada, ordt, t, i = pendientes.pop(k)
         cmd = t["comandos"][i]
         texto = cmd
         tipo = _clasificar("", texto) or "otro"
@@ -743,14 +758,7 @@ def _cola(st, u, vivos_pub, proyectos, ahora):
         parcial = bool(_PARCIAL.search(texto))
         dur, fuente, n = estimar(st, tipo, parcial, _escala(video, proyectos))
         usa_gpu = bool(patron.search(texto))
-        yo = t.get("yo") or ""
-        # lo bloquea lo que ocupa la GPU (corriendo o ya puesto antes en la simulación) sin ser «lo suyo» (--yo)
-        bloq_fin, bloq = listo, None
-        for j, fin in ocupan:
-            if yo and yo in j["_texto"]:
-                continue
-            if fin > bloq_fin:
-                bloq_fin, bloq = fin, j
+        bloq_fin, bloq = bloqueo(t, listo)
         ini = max(listo, bloq_fin)
         fin = ini + dur
         etiqueta = ETIQUETA.get(tipo, _script(texto) or "Comando")
@@ -760,13 +768,13 @@ def _cola(st, u, vivos_pub, proyectos, ahora):
         it = dict(id=f"{t['id']}:{i}", tipo=tipo, etiqueta=etiqueta, icono=ICONO.get(tipo, "⚙️"), video=video,
                   titulo_video=(p or {}).get("titulo"), canal=(p or {}).get("canal"), canal_nombre=(p or {}).get("canal_nombre"),
                   sub=_tapar(_sub(texto, tipo)), gpu=usa_gpu, ini=round(ini), fin=round(fin), dur=round(dur), fuente=fuente, n=n,
-                  espera_desde=round(ordt) if ordt < 1e9 else None, motivo=motivo,
+                  espera_desde=round(ordt) if ordt else None, motivo=motivo,
                   espera_a=(_pub_bloq(bloq) if bloq else None), paso=f"{i + 1} de {len(t['comandos'])}" if len(t["comandos"]) > 1 else "")
         items.append(it)
         if usa_gpu:
             ocupan.append((dict(_texto=texto, etiqueta=etiqueta, video=video, icono=it["icono"], tipo=tipo, id=it["id"]), fin))
         if i + 1 < len(t["comandos"]):
-            pendientes.append((fin, ordt, t, i + 1))
+            pendientes.append((fin, _llegada, None, t, i + 1))
     viejos = [k for k in vista if ahora - vista[k] > 86400]
     for k in viejos:
         vista.pop(k, None)

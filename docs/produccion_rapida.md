@@ -52,6 +52,13 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   los 4 tramos, otra sesión corría `texto_clips.py cod_villanos_zombies -j 4` (4 procesos OCR de ~2,3 núcleos cada uno)
   y un `bajar -j 4`. Con eso los tramos iban a 0,06-0,18× tiempo real cada uno. Antes de lanzar `video_paralelo.py` mira
   `Get-Process python` (CPU) y, si hay OCR/bajadas de otra sesión, espera o usa `--n 2`.
+- **`turno.py` da el turno por ORDEN DE LLEGADA (3-dic).** Antes ganaba el primero que viera la GPU libre, y lo propio
+  (`--yo`) no contaba como ocupado. Por eso Radio Yermo, con su `idioma_voz` corriendo desde hacía 75 min, se coló delante
+  de Expediente 141, que esperaba desde una hora antes. Ahora cada turno espera también a todo turno vivo que llegó antes
+  (`inicio` en `nucleo/datos/maquina/cola/`) y sigue «esperando». Una cadena (`video_paralelo` → `final` → `verificar`)
+  no pierde el lugar entre comandos. Un turno lanzado dentro de un trabajo que ya tiene la GPU (python de render u otro
+  `turno.py` entre sus padres) no hace cola, para no trabarse esperando a los de detrás. Probado aislado con turnos falsos.
+  Lo urgente se lanza TEMPRANO: nadie se puede colar.
 - La GPU solo sirve para el Kit Atlas (three.js) y Whisper; NVENC está descartado (límite de sesiones, ver
   `flujo_produccion.md` § «Velocidad del render»).
 

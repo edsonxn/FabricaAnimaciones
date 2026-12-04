@@ -324,8 +324,9 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   ajeno (navegador, Claude, wow.export…) = «Otros programas». Las tandas de descargas/ffmpeg se agrupan en una tarjeta «×N».
 - **Cola:** sale de `nucleo/atlas3d/turno.py` (cada turno anota su estado en `nucleo/datos/maquina/cola/turno_<pid>.json`:
   comandos, cuál corre, a quién espera) y de los `fab.py … voz/seleccionar` detenidos en el candado de voz. Se simula en
-  orden: lo que usa GPU espera a que acabe lo de GPU de otro video; cada renglón trae «empieza ≈ / dura ≈ / termina ≈» y a
-  quién espera.
+  orden: lo que usa GPU espera a que acabe lo de GPU de otro video y, cuando la GPU se libera, entra el turno que LLEGÓ
+  primero (la regla de `turno.py` desde el 3-dic; una cadena conserva su lugar entre comandos); cada renglón trae
+  «empieza ≈ / dura ≈ / termina ≈» y a quién espera.
 - **Tiempos:** tres fuentes, con su insignia: **medido** (avance real del render/voz que ya calcula el panel), **≈ N×**
   (mediana de las veces anteriores del mismo tipo; por segundo de video en render/voz/mezcla…) y **a ojo** (`DEFECTO`, hasta
   que haya historial). Si un trabajo pasa de lo típico, la barra se vuelve ámbar con «tarda más de lo normal +X». Todo se

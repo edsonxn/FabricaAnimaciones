@@ -86,6 +86,8 @@ videos/_*.txt
 
 # Bitácora de uso del panel (comportamiento personal; la analiza el skill analizar-uso-panel)
 nucleo/datos/uso_panel/
+# Pestaña «⚡ Máquina»: historial de procesos, uso por minuto y estado de los turnos (3-dic-2026)
+nucleo/datos/maquina/
 canales/comentarios/
 
 # app del teléfono: APK construido y llave de firma (28-oct-2026)

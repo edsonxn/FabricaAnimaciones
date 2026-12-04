@@ -288,7 +288,9 @@ h1 small{display:block;font-size:12.5px;font-weight:500;color:var(--mut);letter-
     <h1>Panel de producción<small>Fábrica de Animaciones · se actualiza solo cada 3 s</small></h1>
     <div class="sys" id="sys"></div>
   </header>
-  <nav class="pest"><button data-pest="proy" class="on">Proyectos</button><button data-pest="est">Estilos</button><button data-pest="can">Canales</button></nav>
+  <div id="maq-mini"></div>
+  <nav class="pest"><button data-pest="proy" class="on">Proyectos</button><button data-pest="est">Estilos</button><button data-pest="can">Canales</button><button data-pest="maq">⚡ Máquina</button></nav>
+  <div id="vista-maq" style="display:none"></div>
   <div id="vista-can" style="display:none"><iframe id="can-frame" title="Canales: calendario y estadísticas" style="display:block;width:100%;height:900px;border:0"></iframe></div>
   <div id="vista-est" style="display:none">
     <p style="margin:0 0 14px;color:var(--mut);font-size:13.5px">Un video ya producido por cada estilo visual de la fábrica. Pasa el ratón sobre las miniaturas y haz clic para verlo completo.</p>
@@ -1195,6 +1197,8 @@ function pestana(p){
   $("vista-proy").style.display=p==="proy"?"":"none";
   $("vista-est").style.display=p==="est"?"":"none";
   $("vista-can").style.display=p==="can"?"":"none";
+  $("vista-maq").style.display=p==="maq"?"":"none";
+  if(window.MAQ)MAQ.mostrar(p==="maq");                     // pestaña «⚡ Máquina» (nucleo/panel_maquina.js, 3-dic-2026)
   if(p==="can"&&!$("can-frame").getAttribute("src"))$("can-frame").src="/canales";      // calendario + estadísticas (nucleo/estadisticas.html)
   document.querySelectorAll("[data-pest]").forEach(b=>b.classList.toggle("on",b.dataset.pest===p));
   try{localStorage.setItem("pest",p)}catch(e){}
@@ -1264,9 +1268,10 @@ if(EMB_DLG){
   const v=EMB.get("v")||"",t=parseFloat(EMB.get("t"));let visto=false;
   ({mj:()=>mjAbrir(v),vp:()=>vpAbrir(v,isNaN(t)?undefined:t),mu:()=>muAbrir(v,false)})[EMB_DLG]();
   setInterval(()=>{if($(EMB_DLG).classList.contains("on"))visto=true;else if(visto)parent.postMessage({fab:"cerrar"},"*");},250);
-}else{try{if(["est","can"].includes(localStorage.getItem("pest")))pestana(localStorage.getItem("pest"));}catch(e){}}
+}else{try{if(["est","can","maq"].includes(localStorage.getItem("pest")))pestana(localStorage.getItem("pest"));}catch(e){}}
 cargar();setInterval(cargar,3000);
 </script>
+<script src="/v2/maquina.js"></script>
 <script src="/uso.js"></script>
 </body>
 </html>

@@ -1,0 +1,837 @@
+/* «⚡ Máquina» del panel clásico (3-dic-2026, pedido del usuario): en qué trabajan la CPU y la GPU, qué espera turno,
+   cuándo termina cada cosa y cuánto tarda cada proceso. Datos: /api/v2/maquina (nucleo/maquina.py, se recarga solo).
+   Dibuja (1) la franja de arriba, en todas las pestañas (#maq-mini) y (2) la pestaña completa (#vista-maq).
+   panel.html llama a MAQ.mostrar(true|false) al cambiar de pestaña. Editar este archivo NO exige reiniciar el panel. */
+(() => {
+"use strict";
+if (document.documentElement.classList.contains("embebido")) return;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const COL = {render: "#5b9dff", montaje: "#9d7bff", final: "#2fc78a", seleccion: "#ff6fae", voz: "#ff8a4c", idioma: "#3fc6e0",
+  transcribir: "#30b8b0", tiempo: "#c9a93a", mezcla: "#e0a53a", verificar: "#6cc75a", miniatura: "#c77dff", comprimir: "#8299b3",
+  ia: "#ff4f7e", ffmpeg: "#7b88d8", render3d: "#22c49a", reescalar: "#b083ff", descarga: "#3fa9ff", subida: "#ff5f5f", otro: "#8e94bd"};
+const col = t => COL[t] || COL.otro;
+const REC = {gpu: "GPU", cpu: "CPU", red: "Red"};
+const M = {d: null, serie: [], ultT: 0, hist: null, uso: [], histT: 0, vis: false, off: 0, val: {cpu: 0, gpu: 0, ram: 0, vram: 0},
+  obj: {cpu: 0, gpu: 0, ram: 0, vram: 0}, fase: {}, span: +(localStorage.getItem("mqSpan") || 3), tk: 0, tkT: 0, pedido: 0,
+  vuelo: false, recientes: "", osc: false, ganttT: 0, tips: new Map(), rot: new Map()};
+const ahora = () => (Date.now() + M.off) / 1000;
+const hhmm = t => t ? new Date(t * 1000).toLocaleTimeString("es-MX", {hour: "2-digit", minute: "2-digit", hour12: false}) : "—";
+function reloj(s) {                                    // 4:05 · 1 h 12 min
+  if (s == null || !isFinite(s)) return "—";
+  s = Math.max(0, Math.round(s));
+  if (s < 60) return s + " s";
+  const m = Math.floor(s / 60);
+  if (m < 60) return m + ":" + String(s % 60).padStart(2, "0");
+  return Math.floor(m / 60) + " h " + String(m % 60).padStart(2, "0") + " min";
+}
+function corto(s) {                                    // 45 s · 12 min · 2 h 05
+  s = Math.max(0, Math.round(s || 0));
+  if (s < 60) return s + " s";
+  const m = Math.round(s / 60);
+  return m < 60 ? m + " min" : Math.floor(m / 60) + " h " + String(m % 60).padStart(2, "0");
+}
+const enCuanto = t => { const s = t - ahora(); return s <= 20 ? "ya" : "en " + corto(s); };
+function tono(v, a = 1) {                             // verde (libre) → ámbar → rojo (al tope)
+  v = Math.max(0, Math.min(100, v || 0));
+  return `hsl(${Math.round(150 - 1.48 * v)} 80% ${M.osc ? 60 : 44}% / ${a})`;
+}
+const gb = mb => mb >= 1024 ? (mb / 1024).toFixed(1) + " GB" : Math.round(mb) + " MB";
+
+// ================================================================ estilos (solo de esta pestaña y la franja)
+const css = document.createElement("style");
+css.textContent = `
+#maq-mini{position:relative;display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  padding:7px 16px 9px 10px;margin:-4px 0 14px;box-shadow:var(--shadow);cursor:pointer;overflow:hidden;min-height:54px;transition:border-color .3s}
+#maq-mini:hover{border-color:var(--run)}
+#maq-mini .mm-g{position:relative;width:42px;height:42px;flex:none}
+#maq-mini .mm-g svg{width:42px;height:42px;display:block}
+#maq-mini .mm-g b{position:absolute;inset:0;display:grid;place-items:center;font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;padding-bottom:7px}
+#maq-mini .mm-g span{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:8.5px;letter-spacing:.6px;color:var(--mut);font-weight:700}
+#maq-mini .mm-ahora{flex:1;min-width:0;display:flex;align-items:center;gap:10px}
+#maq-mini .mm-lbl{flex:none;font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--mut);font-weight:700}
+#maq-mini .mm-tk{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+#maq-mini .mm-tk.va{animation:mmEntra .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes mmEntra{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+#maq-mini .mm-tk .mut{color:var(--mut)}
+#maq-mini .mm-cola{flex:none;font-size:13px;color:var(--mut);display:flex;align-items:center;gap:6px}
+#maq-mini .mm-cola b{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 7px;border-radius:99px;background:var(--panel2);color:var(--txt);font-variant-numeric:tabular-nums}
+#maq-mini .mm-cola b.hay{background:var(--warn);color:#fff;animation:mmLat 2.4s ease-in-out infinite}
+@keyframes mmLat{50%{transform:scale(1.12)}}
+#maq-mini .mm-prog{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--run),var(--ok));transition:width 1.2s linear;border-radius:0 3px 3px 0}
+#maq-mini .mm-prog::after{content:"";position:absolute;right:-2px;top:-2px;width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
+#maq-mini .mm-ver{flex:none;font-size:12px;color:var(--run);font-weight:600}
+.r-bg{fill:none;stroke:var(--panel2);stroke-width:11}
+.r-fg{fill:none;stroke-width:11;stroke-linecap:round;transform:rotate(-90deg);transform-origin:60px 60px}
+.r-com{fill:none;stroke-width:11;stroke-linecap:round;transform:rotate(-90deg);transform-origin:60px 60px;stroke:#fff;opacity:.55;mix-blend-mode:overlay}
+#vista-maq{--mq-gap:14px}
+.mq h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.9px;color:var(--mut);display:flex;align-items:center;gap:8px}
+.mq h3 .n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--panel2);color:var(--txt);font-size:12px;letter-spacing:0}
+.mq .caja{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:var(--shadow);min-width:0}
+.mq-titular{font-size:17px;line-height:1.5;margin:0 0 var(--mq-gap);padding:12px 18px;border-radius:16px;
+  background:linear-gradient(110deg,color-mix(in srgb,var(--run) 14%,var(--panel)),var(--panel) 60%);border:1px solid var(--line)}
+.mq-titular b{font-weight:650}
+.mq-titular .em{display:inline-block;animation:mqFlota 3s ease-in-out infinite}
+@keyframes mqFlota{50%{transform:translateY(-3px)}}
+.mq-hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(240px,1.25fr);gap:var(--mq-gap);margin-bottom:var(--mq-gap)}
+@media (max-width:1050px){.mq-hero{grid-template-columns:repeat(2,minmax(0,1fr))}.mq-hero .mq-lado{grid-column:1/-1}}
+.mq-g{position:relative;display:flex;flex-direction:column;align-items:center;padding:14px 12px 10px}
+.mq-g .anillo{position:relative;width:118px;height:118px}
+.mq-g svg{width:118px;height:118px;display:block;filter:drop-shadow(0 0 0 transparent);transition:filter .6s}
+.mq-g.caliente svg{filter:drop-shadow(0 0 9px var(--glow))}
+.mq-g .v{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.mq-g .v b{font-size:30px;font-weight:750;font-variant-numeric:tabular-nums;line-height:1}
+.mq-g .v b small{font-size:14px;font-weight:600;color:var(--mut);margin-left:1px}
+.mq-g .v i{display:block;font-style:normal;font-size:11px;letter-spacing:1px;color:var(--mut);font-weight:700;margin-top:4px}
+.mq-g .s{font-size:12.5px;color:var(--mut);margin-top:6px;text-align:center;min-height:2.6em;line-height:1.3}
+.mq-g canvas{width:100%;height:40px;display:block;margin-top:4px}
+.mq-lado{display:flex;flex-direction:column;gap:12px}
+.mq-nuc{display:grid;grid-template-columns:repeat(var(--n,16),1fr);gap:3px;height:54px;align-items:end}
+.mq-nuc i{display:block;border-radius:3px 3px 1px 1px;min-height:3px;transition:height .9s cubic-bezier(.2,.8,.2,1),background-color .9s}
+.mq-mini-t{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--mut);font-weight:700;margin-bottom:5px;display:flex;justify-content:space-between}
+.mq-disco{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;font-size:12.5px;margin-top:4px}
+.mq-disco u{display:block;height:7px;border-radius:9px;background:var(--panel2);overflow:hidden;text-decoration:none}
+.mq-disco u i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--run),#9d7bff);transition:width 1s}
+.mq-disco em{font-style:normal;color:var(--mut);font-variant-numeric:tabular-nums}
+.mq-red{display:flex;gap:14px;font-size:13px;font-variant-numeric:tabular-nums}
+.mq-red span{display:flex;align-items:center;gap:4px}
+.mq-red .fl{display:inline-block;color:var(--run);font-weight:800}
+.mq-red .fl.on{animation:mqBaja 1s linear infinite}.mq-red .sube .fl.on{animation-name:mqSube}
+@keyframes mqBaja{0%{transform:translateY(-4px);opacity:0}50%{opacity:1}100%{transform:translateY(4px);opacity:0}}
+@keyframes mqSube{0%{transform:translateY(4px);opacity:0}50%{opacity:1}100%{transform:translateY(-4px);opacity:0}}
+.mq-rep{display:grid;grid-template-columns:1fr 1fr;gap:var(--mq-gap);margin-bottom:var(--mq-gap)}
+@media (max-width:900px){.mq-rep{grid-template-columns:1fr}}
+.mq-barra{position:relative;display:flex;height:30px;border-radius:10px;overflow:hidden;background:var(--panel2)}
+.mq-barra .sg{position:relative;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;font-size:12px;
+  font-weight:700;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35);transition:width 1s cubic-bezier(.2,.8,.2,1);min-width:0;border-right:1px solid rgba(0,0,0,.12)}
+.mq-barra .sg.act{background-image:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);background-size:220% 100%;animation:mqBrillo 2.6s linear infinite}
+@keyframes mqBrillo{from{background-position:120% 0}to{background-position:-120% 0}}
+.mq-barra .sg.gris{background-color:color-mix(in srgb,var(--mut) 45%,transparent);color:var(--txt);text-shadow:none}
+.mq-ley{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:9px;font-size:12.5px}
+.mq-ley span{display:flex;align-items:center;gap:6px}
+.mq-ley i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.mq-ley b{font-variant-numeric:tabular-nums}
+.mq-cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--mq-gap);margin-bottom:var(--mq-gap)}
+@media (max-width:1000px){.mq-cols{grid-template-columns:1fr}}
+.mq-lista{display:flex;flex-direction:column;gap:10px}
+.mq-vacio{color:var(--mut);font-size:14px;padding:18px 6px;text-align:center}
+.mq-vacio .z{display:inline-block;font-size:26px;animation:mqFlota 3s ease-in-out infinite}
+.mq-job{position:relative;display:grid;grid-template-columns:54px 1fr;gap:12px;padding:12px 14px;border-radius:14px;background:var(--panel2);
+  border-left:4px solid var(--c);overflow:hidden;transition:opacity .5s,transform .5s,max-height .6s,padding .6s,margin .6s;max-height:300px}
+.mq-job::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 0% 0%,color-mix(in srgb,var(--c) 16%,transparent),transparent 60%);pointer-events:none}
+.entra{opacity:0;transform:translateY(14px) scale(.98)}
+.mq-ico{position:relative;width:52px;height:52px;display:grid;place-items:center;font-size:24px}
+.mq-ico svg{position:absolute;inset:0;width:52px;height:52px}
+.mq-ico .orb{fill:none;stroke:var(--c);stroke-width:2.4;stroke-dasharray:5 6;stroke-linecap:round;transform-origin:26px 26px;opacity:.85}
+.mq-ico .halo{fill:color-mix(in srgb,var(--c) 18%,transparent)}
+.mq-job.gpu .mq-ico .halo{animation:mqHalo 1.6s ease-in-out infinite}
+@keyframes mqHalo{50%{fill:color-mix(in srgb,var(--c) 38%,transparent)}}
+.mq-ico span{position:relative;filter:drop-shadow(0 2px 3px rgba(0,0,0,.2))}
+.mq-jt{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:15px}
+.mq-jt b{font-weight:650}
+.mq-jt .sub{font-size:12px;color:var(--mut)}
+.mq-res{font-size:10.5px;font-weight:800;letter-spacing:.8px;padding:2px 7px;border-radius:99px;color:#fff;background:var(--mut)}
+.mq-res.gpu{background:#b45cff}.mq-res.cpu{background:#3d7dff}.mq-res.red{background:#1aa0e6}
+.mq-jv{font-size:12.5px;color:var(--mut);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mq-jv b{color:var(--txt);font-weight:600}
+.mq-bar{position:relative;height:10px;border-radius:99px;background:color-mix(in srgb,var(--mut) 22%,transparent);margin:9px 0 6px;overflow:visible}
+.mq-bar>i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:99px;background-color:var(--c);transition:width 1.4s linear;
+  background-image:linear-gradient(45deg,rgba(255,255,255,.22) 25%,transparent 25%,transparent 50%,rgba(255,255,255,.22) 50%,rgba(255,255,255,.22) 75%,transparent 75%);
+  background-size:16px 16px;animation:mqRayas 1s linear infinite}
+.mq-bar>i::after{content:"";position:absolute;right:-3px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 30%,transparent),0 0 14px var(--c)}
+.mq-job.est .mq-bar>i{opacity:.62;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 6px,transparent 6px 11px);animation:mqRayas2 1.4s linear infinite;background-size:22px 100%}
+.mq-job.exc .mq-bar>i{background-color:var(--warn);animation:mqRayas 1s linear infinite,mqLatido 1.6s ease-in-out infinite}
+@keyframes mqRayas{to{background-position:16px 0}}@keyframes mqRayas2{to{background-position:22px 0}}
+@keyframes mqLatido{50%{filter:brightness(1.25)}}
+.mq-jm{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mq-jm b{color:var(--txt);font-weight:650}
+.mq-jm .fu{margin-left:auto;font-size:11px;padding:1px 8px;border-radius:99px;border:1px solid var(--line)}
+.mq-jm .fu.medido{border-color:color-mix(in srgb,var(--ok) 60%,transparent);color:var(--ok)}
+.mq-jd{font-size:12px;color:var(--mut);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mq-jr{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:7px;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mq-jr span{display:flex;align-items:center;gap:6px}
+.mq-jr u{display:inline-block;width:46px;height:5px;border-radius:9px;background:color-mix(in srgb,var(--mut) 22%,transparent);overflow:hidden;text-decoration:none}
+.mq-jr u i{display:block;height:100%;border-radius:9px;transition:width 1s}
+.mq-job.listo{max-height:0!important;padding-top:0!important;padding-bottom:0!important;margin-top:-10px;opacity:0;transition-delay:2.1s}
+.mq-hecho{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px;font-size:16px;font-weight:700;
+  background:color-mix(in srgb,var(--ok) 88%,var(--panel));color:#fff;animation:mqHecho .5s cubic-bezier(.2,.8,.2,1);z-index:2}
+@keyframes mqHecho{from{clip-path:circle(0% at 30px 50%)}to{clip-path:circle(150% at 30px 50%)}}
+.mq-hecho svg{width:30px;height:30px}.mq-hecho path{fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30;animation:mqPalomita .5s .3s forwards}
+@keyframes mqPalomita{to{stroke-dashoffset:0}}
+.mq-hecho .p{position:absolute;left:44px;top:50%;width:7px;height:7px;border-radius:50%;background:#fff;animation:mqChispa .9s .35s ease-out forwards;opacity:0}
+@keyframes mqChispa{0%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3)}}
+.mq-fin{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:-2px 0 12px;font-size:14px}
+.mq-fin b{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}
+.mq-fin em{font-style:normal;color:var(--mut)}
+.mq-cinta{position:relative;padding-left:30px}
+.mq-cinta::before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:4px;border-radius:9px;
+  background:repeating-linear-gradient(180deg,var(--warn) 0 8px,transparent 8px 16px);opacity:.55;animation:mqCinta 1.2s linear infinite}
+@keyframes mqCinta{to{background-position:0 -16px}}
+.mq-q{position:relative;display:grid;grid-template-columns:36px 1fr;gap:10px;padding:10px 12px;border-radius:14px;background:var(--panel2);
+  border:1px dashed color-mix(in srgb,var(--c) 70%,transparent);transition:opacity .5s,transform .5s}
+.mq-q .num{position:absolute;left:-30px;top:50%;margin-top:-13px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;
+  font-weight:800;background:var(--panel);border:2px solid var(--c);color:var(--txt);font-variant-numeric:tabular-nums}
+.mq-q:first-child .num{animation:mqLat 2s ease-in-out infinite}
+@keyframes mqLat{50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 30%,transparent)}}
+.mq-q .ic{font-size:22px;display:grid;place-items:center;opacity:.9}
+.mq-q .t1{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:14px}
+.mq-q .t1 b{font-weight:650}.mq-q .paso{font-size:11.5px;color:var(--mut)}
+.mq-q .t2{font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mq-q .t3{font-size:12.5px;margin-top:4px;font-variant-numeric:tabular-nums}.mq-q .t3 b{font-weight:700}
+.mq-q .t4{font-size:12px;color:var(--mut);margin-top:2px}
+.mq-q .ojo{font-size:10.5px;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:0 6px;margin-left:4px}
+.mq-tl .zoom{margin-left:auto;display:flex;gap:4px}
+.mq-tl .zoom button{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer;letter-spacing:0;text-transform:none}
+.mq-tl .zoom button.on{background:var(--txt);color:var(--bg);border-color:var(--txt)}
+.mq-gantt{position:relative;margin-top:4px;user-select:none}
+.mq-eje{position:relative;height:20px;margin-left:58px;font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums}
+.mq-eje span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.mq-carril{position:relative;display:flex;border-top:1px solid var(--line)}
+.mq-carril .nom{flex:none;width:58px;font-size:11px;font-weight:800;letter-spacing:.8px;color:var(--mut);display:flex;align-items:center}
+.mq-carril .pista{position:relative;flex:1;min-height:34px;overflow:hidden}
+.mq-carril svg{position:absolute;inset:0;width:100%;height:100%}
+.mq-bl{position:absolute;height:17px;border-radius:5px;background:var(--c);opacity:.88;transition:left 1s linear,width 1s linear,top .4s;
+  font-size:10.5px;line-height:17px;color:#fff;overflow:hidden;white-space:nowrap;padding:0 4px;box-sizing:border-box;cursor:default;text-shadow:0 1px 1px rgba(0,0,0,.3)}
+.mq-bl:hover{opacity:1;outline:2px solid var(--txt);z-index:3}
+.mq-bl.encima{opacity:.6;transform:translateY(3px)}
+.mq-bl.vivo{opacity:1;box-shadow:0 0 10px color-mix(in srgb,var(--c) 70%,transparent)}
+.mq-bl.vivo::after{content:"";position:absolute;right:0;top:0;bottom:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4));animation:mqBrillo 1.8s linear infinite}
+.mq-bl.prev{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 50%,transparent) 0 5px,color-mix(in srgb,var(--c) 22%,transparent) 5px 10px);
+  color:var(--txt);text-shadow:none;border:1px dashed var(--c);opacity:.95}
+.mq-ahora{position:absolute;top:20px;bottom:0;width:2px;background:var(--bad);z-index:4;pointer-events:none;margin-left:-1px}
+.mq-ahora::before{content:"ahora";position:absolute;top:-19px;left:50%;transform:translateX(-50%);font-size:10.5px;font-weight:800;color:var(--bad);background:var(--panel);padding:0 4px;border-radius:4px}
+.mq-ahora::after{content:"";position:absolute;left:-4px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--bad);animation:mqPulso 1.6s infinite}
+@keyframes mqPulso{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--bad) 60%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+.mq-futuro{position:absolute;top:20px;bottom:0;right:0;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--mut) 7%,transparent) 0 8px,transparent 8px 16px);pointer-events:none}
+.mq-tip{position:fixed;z-index:99;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:12.5px;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:320px;opacity:0;transition:opacity .15s}
+.mq-tip.on{opacity:1}.mq-tip b{font-weight:650}.mq-tip .m{color:var(--mut)}
+.mq-tipos .fila{display:grid;grid-template-columns:30px minmax(110px,180px) 1fr;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.mq-tipos .fila:last-child{border:0}
+.mq-tipos .ic{font-size:20px;text-align:center}
+.mq-tipos .nm{font-size:13.5px;font-weight:600;line-height:1.25}.mq-tipos .nm small{display:block;font-weight:400;color:var(--mut);font-size:11.5px}
+.mq-tipos u{display:block;height:12px;border-radius:9px;background:var(--panel2);overflow:hidden;text-decoration:none}
+.mq-tipos u i{display:block;height:100%;width:0;border-radius:9px;background:var(--c);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.mq-tipos .dt{font-size:11.5px;color:var(--mut);margin-top:3px;font-variant-numeric:tabular-nums}.mq-tipos .dt b{color:var(--txt)}
+.mq-hoy{max-height:430px;overflow:auto}
+.mq-hoy .r{display:grid;grid-template-columns:44px 24px 1fr auto;gap:8px;align-items:center;padding:6px 2px;border-bottom:1px solid var(--line);font-size:13px}
+.mq-hoy .r:last-child{border:0}
+.mq-hoy .h{color:var(--mut);font-variant-numeric:tabular-nums;font-size:12px}
+.mq-hoy .xn{font-size:11px;font-weight:750;color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent);border-radius:99px;padding:0 6px}
+.mq-hoy .x{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mq-hoy .x small{color:var(--mut)}
+.mq-hoy .d{display:flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums;font-weight:650}
+.mq-hoy .d u{display:block;width:60px;height:6px;border-radius:9px;background:var(--panel2);overflow:hidden;text-decoration:none}.mq-hoy .d u i{display:block;height:100%;background:var(--c)}
+.mq-chips{display:flex;flex-wrap:wrap;gap:7px}
+.mq-chip{display:flex;align-items:center;gap:7px;background:var(--panel2);border-radius:99px;padding:5px 11px;font-size:12.5px;font-variant-numeric:tabular-nums}
+.mq-chip .m{color:var(--mut)}
+.mq-chip u{display:inline-block;width:34px;height:5px;border-radius:9px;background:color-mix(in srgb,var(--mut) 22%,transparent);overflow:hidden;text-decoration:none}
+.mq-chip u i{display:block;height:100%;background:var(--run);border-radius:9px;transition:width 1s}
+.mq-nota{font-size:12px;color:var(--mut);margin-top:10px;line-height:1.45}
+@media (prefers-reduced-motion:reduce){#vista-maq *,#maq-mini *{animation:none!important;transition:none!important}}
+`;
+document.head.appendChild(css);
+
+// ================================================================ esqueleto
+const anillo = cls => `<svg viewBox="0 0 120 120" class="${cls}"><circle class="r-bg" cx="60" cy="60" r="50" pathLength="100"/>` +
+  `<circle class="r-fg" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="0 100"/><circle class="r-com" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="0 100"/></svg>`;
+const mini = $("maq-mini"), vista = $("vista-maq");
+if (!mini || !vista) return;
+mini.innerHTML = `<div class="mm-g" data-k="cpu">${anillo("")}<b>–</b><span>CPU</span></div><div class="mm-g" data-k="gpu">${anillo("")}<b>–</b><span>GPU</span></div>
+  <div class="mm-ahora"><span class="mm-lbl">Ahora</span><span class="mm-tk">Midiendo la máquina…</span></div>
+  <div class="mm-cola"><b>0</b><span class="mm-ct">en cola</span></div><span class="mm-ver">⚡ Máquina ›</span><i class="mm-prog"></i>`;
+mini.title = "Abrir la pestaña Máquina: qué hace la CPU y la GPU, la cola y cuánto tarda cada cosa";
+mini.addEventListener("click", () => { if (typeof pestana === "function") pestana("maq"); });
+const GAUGES = [["cpu", "CPU", 1], ["gpu", "GPU", 2], ["ram", "RAM", 3], ["vram", "VRAM", 4]];
+vista.innerHTML = `<div class="mq">
+  <div class="mq-titular" id="mq-tit">Midiendo la máquina…</div>
+  <section class="mq-hero">
+    ${GAUGES.map(([k, n]) => `<div class="caja mq-g" data-k="${k}"><div class="anillo">${anillo("")}<div class="v"><div><b>–<small>%</small></b><i>${n}</i></div></div></div><div class="s"></div><canvas></canvas></div>`).join("")}
+    <div class="caja mq-lado">
+      <div><div class="mq-mini-t"><span>Núcleos de la CPU</span><span id="mq-nuc-t"></span></div><div class="mq-nuc" id="mq-nuc"></div></div>
+      <div><div class="mq-mini-t"><span>Discos</span><span>actividad</span></div><div id="mq-discos"></div></div>
+      <div><div class="mq-mini-t"><span>Red</span></div><div class="mq-red" id="mq-red"></div></div>
+    </div>
+  </section>
+  <section class="mq-rep">
+    <div class="caja"><h3>¿Quién usa la CPU?</h3><div class="mq-barra" id="mq-rep-cpu"></div><div class="mq-ley" id="mq-ley-cpu"></div></div>
+    <div class="caja"><h3>¿Quién usa la GPU?</h3><div class="mq-barra" id="mq-rep-gpu"></div><div class="mq-ley" id="mq-ley-gpu"></div></div>
+  </section>
+  <div class="mq-cols">
+    <section class="caja"><h3>Trabajando ahora <span class="n" id="mq-nt">0</span></h3><div class="mq-lista" id="mq-trab"></div></section>
+    <section class="caja"><h3>En cola <span class="n" id="mq-nc">0</span></h3><div id="mq-fin"></div><div class="mq-lista mq-cinta" id="mq-cola"></div>
+      <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan cada 2 s: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
+  </div>
+  <section class="caja mq-tl" style="margin-bottom:var(--mq-gap)"><h3>Línea del tiempo <span class="m" style="text-transform:none;letter-spacing:0;font-weight:400">lo que corrió, lo que corre y lo que viene</span>
+    <span class="zoom">${[1, 3, 8, 24].map(h => `<button data-mq-span="${h}" class="${h === M.span ? "on" : ""}">${h} h</button>`).join("")}</span></h3>
+    <div class="mq-gantt" id="mq-gantt"></div></section>
+  <div class="mq-cols">
+    <section class="caja mq-tipos"><h3>¿En qué se va el tiempo? <span class="m" style="text-transform:none;letter-spacing:0;font-weight:400">últimos 7 días</span></h3><div id="mq-tipos"></div></section>
+    <section class="caja"><h3>Lo que terminó hoy <span class="n" id="mq-nh">0</span></h3><div class="mq-hoy" id="mq-hoy"></div></section>
+  </div>
+  <div class="mq-cols">
+    <section class="caja"><h3>Otros programas</h3><div class="mq-chips" id="mq-otros"></div></section>
+    <section class="caja"><h3>Servicios de fondo</h3><div class="mq-chips" id="mq-serv"></div></section>
+  </div>
+</div><div class="mq-tip" id="mq-tip"></div>`;
+$("mq-nuc").style.setProperty("--n", 16);
+
+// ================================================================ utilidades de DOM
+function sync(cont, items, clave, crear, poner, salir) {    // lista con clave: crea, actualiza, reordena y despide con animación
+  const viejos = new Map();
+  for (const el of [...cont.children]) if (!el.classList.contains("sale")) viejos.set(el.dataset.k, el);
+  const antes = new Map([...cont.children].map(e => [e, e.getBoundingClientRect()]));
+  let prev = null;
+  for (const it of items) {
+    const k = clave(it);
+    let el = viejos.get(k);
+    if (el) viejos.delete(k);
+    else {
+      el = crear(it);
+      el.dataset.k = k;
+      if (!RM) { el.classList.add("entra"); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove("entra"))); }
+    }
+    poner(el, it);
+    const sig = prev ? prev.nextSibling : cont.firstChild;
+    if (sig !== el) cont.insertBefore(el, sig);
+    prev = el;
+  }
+  for (const el of viejos.values()) {
+    el.classList.add("sale");
+    if (salir) salir(el); else el.remove();
+  }
+  if (RM) return;
+  for (const el of cont.children) {                       // FLIP: lo que cambió de lugar se desliza
+    const a = antes.get(el);
+    if (!a || el.classList.contains("sale")) continue;
+    const b = el.getBoundingClientRect(), dy = a.top - b.top, dx = a.left - b.left;
+    if (Math.abs(dy) > 2 || Math.abs(dx) > 2) el.animate([{transform: `translate(${dx}px,${dy}px)`}, {transform: "none"}], {duration: 550, easing: "cubic-bezier(.2,.8,.2,1)"});
+  }
+}
+const set = (el, sel, txt) => { const x = sel ? el.querySelector(sel) : el; if (x && x.textContent !== txt) x.textContent = txt; };
+const html = (el, sel, h) => { const x = sel ? el.querySelector(sel) : el; if (x && x._h !== h) { x.innerHTML = h; x._h = h; } };
+const vidTxt = it => it.video ? `<b>${esc(it.video)}</b>${it.canal_nombre ? ` · ${esc(it.canal_nombre)}` : ""}` : "sin proyecto";
+
+// ================================================================ datos
+async function pedir() {
+  if (M.vuelo) return;
+  M.vuelo = true;
+  const t = ahora();
+  const quiereHist = M.vis && (!M.hist || t - M.histT > 30);
+  const q = `/api/v2/maquina?desde=${M.ultT.toFixed(1)}` + (quiereHist ? "&hist=1" : "") + (M.vis ? "" : "&mini=1");
+  try {
+    const r = await fetch(q, {cache: "no-store"});
+    const d = await r.json();
+    if (d.cargando) { setTimeout(pedir, 1200); return; }
+    M.off = d.ahora * 1000 - Date.now();
+    if (d.serie && d.serie.length) {
+      M.serie.push(...d.serie);
+      M.ultT = M.serie[M.serie.length - 1][0];
+      const lim = d.ahora - 1200;
+      while (M.serie.length && M.serie[0][0] < lim) M.serie.shift();
+    }
+    if (d.historial) { M.hist = d.historial; M.uso = d.uso || []; M.histT = d.ahora; }
+    const rec = (d.recientes || []).map(x => x.fin).join(",");
+    if (rec !== M.recientes) { if (M.recientes) M.histT = 0; M.recientes = rec; }   // terminó algo: el historial se pide ya
+    if (!d.discos && M.d) { d.discos = M.d.discos; d.red = M.d.red; d.servicios = M.d.servicios; d.otros = M.d.otros; }
+    M.d = d;
+    M.osc = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim() === "#0e1024";
+    pinta();
+    if (quiereHist || M.vis) pintaVista(!!d.historial);
+  } catch (e) {
+    set(mini, ".mm-tk", "Sin conexión con el monitor de la máquina");
+  } finally {
+    M.vuelo = false;
+  }
+}
+function programa() {
+  clearTimeout(M.timer);
+  const cada = document.hidden ? 15000 : (M.vis ? 2000 : 4000);
+  M.timer = setTimeout(async () => { await pedir(); programa(); }, cada);
+}
+
+// ================================================================ la franja de arriba (todas las pestañas)
+function pinta() {
+  const d = M.d;
+  M.obj.cpu = d.cpu && d.cpu.uso != null ? d.cpu.uso : 0;
+  M.obj.gpu = d.gpu && d.gpu.uso != null ? d.gpu.uso : 0;
+  M.obj.ram = d.ram ? d.ram.pct : 0;
+  M.obj.vram = d.vram_pct || 0;
+  const tr = d.trabajos || [], co = d.cola || [];
+  const b = mini.querySelector(".mm-cola b");
+  set(b, null, String(co.length));
+  b.classList.toggle("hay", co.length > 0);
+  set(mini, ".mm-ct", co.length ? `en cola · todo listo ≈ ${hhmm(d.fin_todo)}` : (tr.length ? `en cola · libre ≈ ${hhmm(d.fin_todo)}` : "en cola"));
+  tickMini(true);
+}
+function tickMini(forzar) {
+  const d = M.d;
+  if (!d) return;
+  const tr = d.trabajos || [];
+  const t = Date.now();
+  if (!forzar && t - M.tkT < 4500) return;
+  if (!forzar || !M.tkT) M.tk = (M.tk + (forzar ? 0 : 1)) % Math.max(1, tr.length);
+  M.tkT = t;
+  const el = mini.querySelector(".mm-tk");
+  let h;
+  if (!tr.length) h = d.cola && d.cola.length ? `⏳ <b>Nadie trabaja</b> <span class="mut">· ${d.cola.length} esperan turno</span>` : `😴 <b>La máquina descansa</b> <span class="mut">· nada en marcha ni en cola</span>`;
+  else {
+    const j = tr[M.tk % tr.length];
+    const fin = j.eta_fin ? ` <span class="mut">· termina ≈ ${hhmm(j.eta_fin)}</span>` : (j.excedido ? ` <span class="mut">· tarda más de lo normal</span>` : "");
+    h = `${tr.length > 1 ? `<span class="mut">${M.tk % tr.length + 1}/${tr.length}</span> ` : ""}${j.icono} <b>${esc(j.etiqueta)}</b>${j.video ? ` <span class="mut">· ${esc(j.video)}</span>` : ""}` +
+      `${j.progreso != null ? ` <span class="mut">· ${Math.round(j.progreso * 100)} %</span>` : ""}${fin}`;
+    mini.querySelector(".mm-prog").style.width = (j.progreso != null ? Math.round(j.progreso * 100) : 0) + "%";
+  }
+  if (!tr.length) mini.querySelector(".mm-prog").style.width = "0";
+  if (el._h !== h) { el.innerHTML = h; el._h = h; if (!RM) { el.classList.remove("va"); void el.offsetWidth; el.classList.add("va"); } }
+}
+
+// ================================================================ la pestaña
+function pintaVista(conHist) {
+  const d = M.d;
+  if (!d || !M.vis) return;
+  titular(d);
+  const nuc = d.cpu && d.cpu.nucleos || [];
+  const cont = $("mq-nuc");
+  if (cont.children.length !== nuc.length) { cont.style.setProperty("--n", nuc.length || 16); cont.innerHTML = nuc.map(() => "<i></i>").join(""); }
+  nuc.forEach((v, i) => { const e = cont.children[i]; e.style.height = Math.max(4, v) + "%"; e.style.backgroundColor = tono(v); });
+  set($("mq-nuc-t"), null, `${nuc.length} hilos`);
+  const g = d.gpu || {}, ram = d.ram || {};
+  const subt = {cpu: `${d.ncpu || nuc.length} hilos · ${(d.trabajos || []).length} trabajos`,
+    gpu: g.nombre ? `${esc(g.nombre.replace(/NVIDIA GeForce /, ""))}<br>${g.temp != null ? Math.round(g.temp) + " °C" : ""}${g.reloj ? " · " + Math.round(g.reloj) + " MHz" : ""}${g.ventilador != null ? " · ventilador " + Math.round(g.ventilador) + " %" : ""}` : "sin tarjeta",
+    ram: ram.total_gb ? `${ram.usado_gb} de ${ram.total_gb} GB` : "", vram: g.mem_total ? `${(g.mem / 1024).toFixed(1)} de ${(g.mem_total / 1024).toFixed(0)} GB` : ""};
+  vista.querySelectorAll(".mq-g").forEach(el => html(el, ".s", subt[el.dataset.k] || ""));
+  html($("mq-discos"), null, (d.discos || []).filter(x => ["C:", "E:"].includes(x.unidad) || x.act).map(x =>
+    `<div class="mq-disco"><b>${esc(x.unidad)}</b><u title="ocupado ${x.act ?? 0} % del tiempo"><i style="width:${Math.min(100, x.act || 0)}%"></i></u>` +
+    `<em>${x.lee != null ? `↓${x.lee} ↑${x.esc} MB/s · ` : ""}${x.libre_gb} GB libres</em></div>`).join(""));
+  const red = d.red || {};
+  html($("mq-red"), null, `<span class="baja"><i class="fl ${red.baja > 0.05 ? "on" : ""}">↓</i> ${red.baja ?? "–"} MB/s</span>` +
+    `<span class="sube"><i class="fl ${red.sube > 0.05 ? "on" : ""}">↑</i> ${red.sube ?? "–"} MB/s</span>`);
+  reparto("cpu", d);
+  reparto("gpu", d);
+  trabajos(d);
+  cola(d);
+  chips(d);
+  if (conHist || !M.ganttT) { historial(); }
+  gantt();
+}
+function titular(d) {
+  const tr = d.trabajos || [];
+  const cpu = Math.round(d.cpu && d.cpu.uso || 0), gpu = Math.round(d.gpu && d.gpu.uso || 0);
+  const topG = [...tr].sort((a, b) => b.gpu - a.gpu)[0], topC = [...tr].sort((a, b) => b.cpu - a.cpu)[0];
+  const ot = (d.otros || [])[0];
+  let fg = gpu < 8 ? `la <b>GPU</b> está libre` : (topG && topG.gpu >= 5 ? `la <b>GPU (${gpu} %)</b> la usa <span class="em">${topG.icono}</span> <b>${esc(topG.etiqueta)}</b>${topG.video ? ` de ${esc(topG.video)}` : ""}` :
+    `la <b>GPU (${gpu} %)</b> la usan programas de fuera de la fábrica`);
+  let fc = cpu < 12 ? `la <b>CPU</b> está tranquila (${cpu} %)` : (topC && topC.cpu >= 4 ? `la <b>CPU (${cpu} %)</b> trabaja sobre todo en <span class="em">${topC.icono}</span> <b>${esc(topC.etiqueta)}</b>${topC.video ? ` de ${esc(topC.video)}` : ""}` :
+    `la <b>CPU (${cpu} %)</b> se va en otros programas${ot ? ` (más que nadie <b>${esc(ot.nombre)}</b>)` : ""}`);
+  const co = d.cola || [];
+  const cola = co.length ? ` · <b>${co.length}</b> ${co.length === 1 ? "espera" : "esperan"} turno y todo queda listo ≈ <b>${hhmm(d.fin_todo)}</b>` : "";
+  html($("mq-tit"), null, `Ahora ${fg}, y ${fc}${cola}.`);
+}
+function reparto(k, d) {
+  const tot = Math.max(0, Math.min(100, k === "cpu" ? (d.cpu && d.cpu.uso || 0) : (d.gpu && d.gpu.uso || 0)));
+  const segs = [];
+  let suma = 0;
+  for (const j of d.trabajos || []) {
+    const v = j[k] || 0;
+    if (v < 0.5) continue;
+    segs.push({k: "j" + j.id, n: `${j.icono} ${j.etiqueta}${j.video ? " · " + j.video : ""}`, v, c: col(j.tipo), act: true, ic: j.icono});
+    suma += v;
+  }
+  const serv = (d.servicios || []).reduce((s, x) => s + (x[k] || 0), 0);
+  if (serv >= 0.5) { segs.push({k: "serv", n: "Servicios de la fábrica", v: serv, c: "#6f7ca8", ic: "🛠️"}); suma += serv; }
+  const otros = [...(d.otros || [])].sort((a, b) => (b[k] || 0) - (a[k] || 0));
+  const ot = otros.reduce((s, x) => s + (x[k] || 0), 0);
+  if (ot >= 0.5) { segs.push({k: "otros", n: `Otros programas (${otros.filter(x => (x[k] || 0) >= 0.5).slice(0, 3).map(x => x.nombre).join(", ")})`, v: ot, c: "#a3a9c9", ic: "🪟"}); suma += ot; }
+  const escala = suma > tot && suma > 0 ? tot / suma : 1;   // pmon suma por proceso y puede pasar del total
+  segs.forEach(s => s.v *= escala);
+  const resto = Math.max(0, tot - suma * escala);
+  if (resto >= 1) segs.push({k: "resto", n: k === "cpu" ? "Windows y lo demás" : "Sin atribuir", v: resto, c: null, gris: true, ic: "·"});
+  segs.push({k: "libre", n: "Libre", v: Math.max(0, 100 - tot), c: "transparent", libre: true});
+  const bar = $("mq-rep-" + k);
+  sync(bar, segs, s => s.k, () => { const e = document.createElement("div"); e.className = "sg"; return e; }, (e, s) => {
+    e.style.width = s.v.toFixed(2) + "%";
+    if (s.c && !s.gris) e.style.backgroundColor = s.c;
+    e.classList.toggle("act", !!s.act && !RM);
+    e.classList.toggle("gris", !!s.gris);
+    e.title = `${s.n}: ${Math.round(s.v)} %`;
+    set(e, null, s.libre ? "" : (s.v >= 7 ? `${s.ic || ""} ${Math.round(s.v)}%` : ""));
+  });
+  html($("mq-ley-" + k), null, segs.filter(s => !s.libre).map(s => `<span><i style="background:${s.c || "color-mix(in srgb,var(--mut) 45%,transparent)"}"></i>${esc(s.n)} <b>${Math.round(s.v)} %</b></span>`).join("") +
+    `<span style="color:var(--mut)"><i style="background:var(--panel2);border:1px solid var(--line)"></i>libre ${Math.round(Math.max(0, 100 - tot))} %</span>`);
+}
+
+function trabajos(d) {
+  const tr = d.trabajos || [];
+  set($("mq-nt"), null, String(tr.length));
+  const cont = $("mq-trab");
+  let v = cont.querySelector(".mq-vacio");
+  if (!tr.length && !v) { v = document.createElement("div"); v.className = "mq-vacio"; v.innerHTML = `<span class="z">😴</span><br>Nada de la fábrica corriendo ahora.`; }
+  sync(cont, tr, j => j.id, j => {
+    const e = document.createElement("article");
+    e.className = "mq-job";
+    e.innerHTML = `<div class="mq-ico"><svg viewBox="0 0 52 52"><circle class="halo" cx="26" cy="26" r="21"/><circle class="orb" cx="26" cy="26" r="24"/></svg><span></span></div>
+      <div><div class="mq-jt"><b class="et"></b><span class="mq-res"></span><span class="sub"></span></div><div class="mq-jv"></div>
+      <div class="mq-bar"><i></i></div><div class="mq-jm"><span class="ll"></span><span class="fa"></span><span class="te"></span><span class="fu"></span></div>
+      <div class="mq-jd"></div><div class="mq-jr"></div></div>`;
+    return e;
+  }, (e, j) => {
+    e.style.setProperty("--c", col(j.tipo));
+    e._j = j;
+    e.classList.toggle("gpu", j.recurso === "gpu");
+    e.classList.toggle("est", !!j.estimado);
+    e.classList.toggle("exc", !!j.excedido);
+    set(e, ".mq-ico span", j.icono);
+    set(e, ".et", j.etiqueta + (j.miembros > 1 ? ` ×${j.miembros}` : ""));
+    const r = e.querySelector(".mq-res"); r.className = "mq-res " + j.recurso; set(r, null, REC[j.recurso] || "");
+    set(e, ".sub", j.sub || "");
+    html(e, ".mq-jv", vidTxt(j) + (j.en_turno ? ` · <span title="lo lanzó turno.py">en turno</span>` : ""));
+    set(e, ".mq-jd", j.detalle || "");
+    const fu = e.querySelector(".fu");
+    fu.className = "fu " + (j.fuente || "");
+    set(fu, null, j.fuente === "medido" ? "medido" : j.fuente === "historial" ? `≈ según ${j.n} ${j.n === 1 ? "vez" : "veces"}` : "a ojo");
+    fu.title = j.fuente === "medido" ? "Avance real que mide el panel (segmentos, frases)" : j.fuente === "historial" ? `Lo típico: ${reloj(j.tipico)}` : "Aún no hay historial de este tipo de trabajo: valor aproximado";
+    html(e, ".mq-jr", `<span>CPU <u><i style="width:${Math.min(100, j.cpu * 2)}%;background:${tono(j.cpu * 2)}"></i></u> ${j.cpu} %</span>` +
+      `<span>GPU <u><i style="width:${Math.min(100, j.gpu)}%;background:${tono(j.gpu)}"></i></u> ${j.gpu} %</span><span>RAM ${gb(j.ram)}</span>` +
+      (j.n_proc > 1 ? `<span>${j.n_proc} procesos</span>` : ""));
+    relojJob(e);
+  }, e => {                                              // terminó: palomita, chispas y se pliega
+    const j = e._j || {};
+    const n = 10, ch = Array.from({length: n}, (_, i) => { const a = i / n * Math.PI * 2; return `<i class="p" style="--dx:${Math.cos(a) * 60}px;--dy:${Math.sin(a) * 30}px"></i>`; }).join("");
+    const capa = document.createElement("div");
+    capa.className = "mq-hecho";
+    capa.innerHTML = `<svg viewBox="0 0 30 30"><path d="M6 15.5l6 6L24 9"/></svg>${ch}<span>Terminó ${esc(j.etiqueta || "")} · ${reloj(ahora() - (j.ini || ahora()))}</span>`;
+    e.appendChild(capa);
+    requestAnimationFrame(() => e.classList.add("listo"));
+    setTimeout(() => e.remove(), 3000);
+  });
+  if (!tr.length && v && !v.parentNode) cont.appendChild(v);
+  else if (tr.length && v && v.parentNode) v.remove();
+}
+function relojJob(e) {                                   // lo que cambia cada segundo, sin repintar la tarjeta
+  const j = e._j;
+  if (!j) return;
+  const t = ahora(), lleva = t - j.ini;
+  let pr = j.progreso;
+  if (j.estimado && j.tipico) pr = Math.min(0.97, lleva / j.tipico);
+  const i = e.querySelector(".mq-bar>i");
+  const w = (j.excedido ? 100 : Math.round((pr || 0) * 1000) / 10) + "%";
+  if (i.style.width !== w) i.style.width = w;
+  html(e, ".ll", `lleva <b>${reloj(lleva)}</b>`);
+  if (j.excedido) {
+    html(e, ".fa", `tarda más de lo normal <b>+${corto(lleva - (j.tipico || 0))}</b>`);
+    html(e, ".te", `lo típico: ${reloj(j.tipico)}`);
+  } else if (j.eta_fin) {
+    html(e, ".fa", `faltan ≈ <b>${reloj(j.eta_fin - t)}</b>`);
+    html(e, ".te", `termina <b>${hhmm(j.eta_fin)}</b>`);
+  } else {
+    html(e, ".fa", pr != null ? `<b>${Math.round(pr * 100)} %</b>` : "");
+    html(e, ".te", "");
+  }
+}
+
+function cola(d) {
+  const co = d.cola || [];
+  set($("mq-nc"), null, String(co.length));
+  html($("mq-fin"), null, co.length ? `<em>La cola termina ≈</em> <b>${hhmm(d.fin_todo)}</b> <em>· ${enCuanto(d.fin_todo)}</em>` :
+    ((d.trabajos || []).length ? `<em>Nadie espera turno. Lo que corre termina ≈</em> <b>${hhmm(d.fin_todo)}</b>` : `<em>Nadie espera turno</em> ✨`));
+  const cont = $("mq-cola");
+  sync(cont, co, c => c.id, () => {
+    const e = document.createElement("div");
+    e.className = "mq-q";
+    e.innerHTML = `<span class="num"></span><div class="ic"></div><div><div class="t1"><b class="et"></b><span class="mq-res"></span></div>
+      <div class="t2"></div><div class="t3"></div><div class="t4"></div></div>`;
+    return e;
+  }, (e, c) => {
+    e.style.setProperty("--c", col(c.tipo));
+    e._c = c;
+    set(e, ".ic", c.icono);
+    set(e, ".et", c.etiqueta);
+    const r = e.querySelector(".mq-res"); r.className = "mq-res " + (c.gpu ? "gpu" : "cpu"); set(r, null, c.gpu ? "GPU" : "CPU");
+    html(e, ".t2", vidTxt(c) + (c.sub ? ` · ${esc(c.sub)}` : "") + (c.paso ? ` · <span class="paso">paso ${esc(c.paso)}</span>` : ""));
+    const w = c.espera_a ? `espera a ${c.espera_a.icono || ""} ${esc(c.espera_a.etiqueta || "")}${c.espera_a.video ? " · " + esc(c.espera_a.video) : ""}` : "";
+    html(e, ".t4", `⏳ ${esc(c.motivo)}${w ? ": " + w : ""}${c.espera_desde ? ` · esperando desde ${hhmm(c.espera_desde)}` : ""}`);
+    relojCola(e);
+  });
+  [...cont.children].forEach((e, i) => set(e, ".num", String(i + 1)));
+}
+function relojCola(e) {
+  const c = e._c;
+  if (!c) return;
+  const ojo = c.fuente === "a_ojo" ? `<span class="ojo" title="Aún no hay historial de este tipo de trabajo">a ojo</span>` : (c.fuente === "historial" ? `<span class="ojo" title="Mediana de ${c.n} veces anteriores">≈ ${c.n}×</span>` : "");
+  html(e, ".t3", `empieza ≈ <b>${hhmm(c.ini)}</b> (${enCuanto(c.ini)}) · dura ≈ <b>${corto(c.dur)}</b> · termina ≈ <b>${hhmm(c.fin)}</b>${ojo}`);
+}
+
+function chips(d) {
+  html($("mq-otros"), null, (d.otros || []).slice(0, 12).map(o => `<span class="mq-chip" title="${o.n} procesos"><b>${esc(o.nombre)}</b>` +
+    `<u><i style="width:${Math.min(100, o.cpu * 3)}%"></i></u><span class="m">${o.cpu} % CPU · ${gb(o.ram)}${o.gpu >= 1 ? ` · ${Math.round(o.gpu)} % GPU` : ""}</span></span>`).join("") || `<span class="mq-vacio">—</span>`);
+  html($("mq-serv"), null, (d.servicios || []).slice(0, 18).map(s => `<span class="mq-chip" title="desde ${hhmm(s.desde)}"><b>${esc(s.nombre)}</b>` +
+    `<span class="m">${s.cpu} % · ${gb(s.ram)}</span></span>`).join("") || `<span class="mq-vacio">—</span>`);
+}
+
+function historial() {
+  const h = M.hist;
+  if (!h) return;
+  const tipos = h.tipos || [];
+  const mx = Math.max(1, ...tipos.map(t => t.total_7d));
+  const cont = $("mq-tipos");
+  if (!tipos.length) html(cont, null, `<div class="mq-vacio"><span class="z">⏱️</span><br>Aún no hay historial: cada trabajo que termine se mide y aparece aquí (y afina las horas de la cola).</div>`);
+  else {
+    if (cont.querySelector(".mq-vacio")) cont.innerHTML = "";
+    sync(cont, tipos, t => t.tipo, () => {
+      const e = document.createElement("div");
+      e.className = "fila";
+      e.innerHTML = `<div class="ic"></div><div class="nm"></div><div><u><i></i></u><div class="dt"></div></div>`;
+      return e;
+    }, (e, t) => {
+      e.style.setProperty("--c", col(t.tipo));
+      set(e, ".ic", t.icono);
+      html(e, ".nm", `${esc(t.etiqueta)}<small>${corto(t.total_7d)} en 7 días</small>`);
+      const w = (100 * t.total_7d / mx).toFixed(1) + "%";
+      const i = e.querySelector("u i");
+      if (i.style.width !== w) requestAnimationFrame(() => { i.style.width = w; });
+      html(e, ".dt", `<b>${t.n}</b> ${t.n === 1 ? "vez" : "veces"} · típico <b>${reloj(t.mediana)}</b> · el más largo ${reloj(t.maximo)}` +
+        (t.total_hoy ? ` · hoy <b>${corto(t.total_hoy)}</b>` : "") + (t.espera_media ? ` · espera media ${corto(t.espera_media)}` : ""));
+    });
+  }
+  const hoy0 = new Date(); hoy0.setHours(0, 0, 0, 0);
+  const crudo = (h.lista || []).filter(r => r.fin * 1000 >= hoy0.getTime()).sort((a, b) => b.fin - a.fin);
+  set($("mq-nh"), null, String(crudo.length));
+  // seguidos del mismo tipo, video y nombre (las descargas de una tanda…) = un renglón «×N» con la suma
+  const lista = [];
+  for (const r of crudo) {
+    const u = lista[lista.length - 1];
+    if (u && u.tipo === r.tipo && (u.video || "") === (r.video || "") && u.etiqueta === r.etiqueta) {
+      u.n++; u.dur += r.dur; u.cpu = Math.max(u.cpu, r.cpu); u.gpu = Math.max(u.gpu, r.gpu); u.ram = Math.max(u.ram || 0, r.ram || 0);
+      u.desde = r.ini; u.sub = ""; continue;
+    }
+    lista.push(Object.assign({}, r, {n: 1, desde: r.ini}));
+  }
+  const mxd = Math.max(1, ...lista.map(r => r.dur));
+  html($("mq-hoy"), null, lista.length ? lista.slice(0, 60).map(r => `<div class="r" style="--c:${col(r.tipo)}"><span class="h">${hhmm(r.fin)}</span><span>${r.icono || "⚙️"}</span>` +
+    `<span class="x">${esc(r.etiqueta)}${r.n > 1 ? ` <b class="xn">×${r.n}</b>` : ""}${r.sub ? ` <small>${esc(r.sub)}</small>` : ""}${r.video ? ` <small>· ${esc(r.video)}</small>` : ""}</span>` +
+    `<span class="d" title="${r.n > 1 ? `${r.n} seguidos, de ${hhmm(r.desde)} a ${hhmm(r.fin)} · suman ${reloj(r.dur)} · ` : ""}CPU ${r.cpu} % · GPU ${r.gpu} % · RAM ${gb(r.ram || 0)}${r.espera ? " · esperó " + corto(r.espera) : ""}"><u><i style="width:${(100 * r.dur / mxd).toFixed(1)}%"></i></u>${reloj(r.dur)}</span></div>`).join("")
+    : `<div class="mq-vacio">Todavía nada terminado hoy desde que se mide.</div>`);
+}
+
+// ---------------------------------------------------------------- línea del tiempo
+function gantt() {
+  const d = M.d;
+  if (!d || !M.vis) return;
+  M.ganttT = Date.now();
+  const t = ahora(), span = M.span * 3600;
+  const fin = Math.max(t + Math.max(900, span * 0.18), Math.min((d.fin_todo || 0) + 300, t + span));
+  const t0 = t - span, t1 = fin, X = x => (x - t0) / (t1 - t0) * 100;
+  const items = [];
+  const lane = (tipo, gpu, rec) => rec === "red" || tipo === "subida" || tipo === "descarga" ? "red" : (rec === "gpu" || gpu >= 12 || ["voz", "seleccion", "idioma", "transcribir", "render3d", "reescalar", "ia"].includes(tipo) ? "gpu" : "cpu");
+  for (const r of (M.hist && M.hist.lista) || []) if (r.fin >= t0) items.push({k: `h${r.ini}${r.tipo}`, a: r.ini, b: r.fin, l: lane(r.tipo, r.gpu), tipo: r.tipo, cls: "", v: r.video || "", ico: r.icono || "", et: r.etiqueta, dur: r.dur,
+    tip: `<b>${r.icono || ""} ${esc(r.etiqueta)}</b>${r.video ? "<br>" + esc(r.video) : ""}<br><span class="m">${hhmm(r.ini)} – ${hhmm(r.fin)} · duró</span> <b>${reloj(r.dur)}</b><br><span class="m">CPU ${r.cpu} % · GPU ${r.gpu} %${r.espera ? " · esperó " + corto(r.espera) : ""}</span>`, txt: `${r.icono || ""} ${r.etiqueta}`});
+  for (const j of d.trabajos || []) items.push({k: `j${j.id}`, a: j.ini, b: Math.max(t, j.eta_fin || (t + 60)), l: lane(j.tipo, j.gpu, j.recurso), tipo: j.tipo, cls: "vivo",
+    tip: `<b>${j.icono} ${esc(j.etiqueta)}</b>${j.video ? "<br>" + esc(j.video) : ""}<br><span class="m">desde ${hhmm(j.ini)} · lleva</span> <b>${reloj(t - j.ini)}</b>${j.eta_fin ? `<br><span class="m">termina ≈</span> <b>${hhmm(j.eta_fin)}</b>` : ""}`, txt: `${j.icono} ${j.etiqueta}${j.video ? " · " + j.video : ""}`});
+  for (const c of d.cola || []) items.push({k: `q${c.id}`, a: c.ini, b: c.fin, l: c.gpu ? "gpu" : (c.tipo === "subida" || c.tipo === "descarga" ? "red" : "cpu"), tipo: c.tipo, cls: "prev",
+    tip: `<b>${c.icono} ${esc(c.etiqueta)}</b> <span class="m">(en cola)</span>${c.video ? "<br>" + esc(c.video) : ""}<br><span class="m">≈ ${hhmm(c.ini)} – ${hhmm(c.fin)} · dura ≈</span> <b>${corto(c.dur)}</b>`, txt: `${c.icono} ${c.etiqueta}`});
+  // lo ya terminado del mismo tipo y video, seguido (descargas, ffmpeg cortos…), va en UN bloque «×N»: si no, el carril se abre en decenas de filas
+  const GAP = Math.max(120, span * 0.012), abiertos = new Map(), fusion = [];
+  for (const it of items.filter(i => i.cls === "").sort((a, b) => a.a - b.a)) {
+    const clave = `${it.l}|${it.tipo}|${it.v}`, gr = abiertos.get(clave);
+    if (gr && it.a <= gr.b + GAP) { gr.b = Math.max(gr.b, it.b); gr.n++; gr.suma += it.dur || 0; continue; }
+    const nuevo = Object.assign({}, it, {n: 1, suma: it.dur || 0});
+    fusion.push(nuevo); abiertos.set(clave, nuevo);
+  }
+  for (const gr of fusion) if (gr.n > 1) {
+    gr.tip = `<b>${gr.ico} ${esc(gr.et)} ×${gr.n}</b>${gr.v ? "<br>" + esc(gr.v) : ""}<br><span class="m">${hhmm(gr.a)} – ${hhmm(gr.b)} · ${gr.n} veces, suman</span> <b>${reloj(gr.suma)}</b>`;
+    gr.txt = `${gr.ico} ${gr.et} ×${gr.n}`;
+  }
+  items.splice(0, items.length, ...fusion, ...items.filter(i => i.cls !== ""));
+  const MAXF = 4;                                     // tope de filas por carril: lo que no cabe se encima en la fila que se libera antes
+  const g = $("mq-gantt");
+  if (!g.firstChild) {
+    g.innerHTML = `<div class="mq-eje"></div>` + ["gpu", "cpu", "red"].map(l => `<div class="mq-carril" data-l="${l}"><span class="nom">${REC[l]}</span><div class="pista"><svg viewBox="0 0 1000 100" preserveAspectRatio="none"><path class="area"/><path class="lin" fill="none" vector-effect="non-scaling-stroke"/></svg></div></div>`).join("") +
+      `<div class="mq-futuro"></div><div class="mq-ahora"></div>`;
+  }
+  // eje
+  const paso = [600, 1800, 3600, 10800][[1, 3, 8, 24].indexOf(M.span)] || 1800;
+  const marcas = [];
+  for (let x = Math.ceil(t0 / paso) * paso; x <= t1; x += paso) if (Math.abs(X(x) - X(t)) > 3.5) marcas.push(x);   // la que choca con «ahora» se calla
+  html(g, ".mq-eje", marcas.map(x => `<span style="left:${X(x)}%">${hhmm(x)}</span>`).join(""));
+  const curvaDe = {gpu: [2, "#b45cff", 100], cpu: [1, "#3d7dff", 100], red: [4, "#1aa0e6", null]};
+  for (const l of ["gpu", "cpu", "red"]) {
+    const car = g.querySelector(`.mq-carril[data-l="${l}"]`), pista = car.querySelector(".pista");
+    const its = items.filter(i => i.l === l && i.b >= t0 && i.a <= t1).sort((a, b) => a.a - b.a);
+    const finFila = [];
+    for (const it of its) {
+      let f = finFila.findIndex(x => x <= it.a);
+      it.encima = false;
+      if (f < 0 && finFila.length < MAXF) { f = finFila.length; finFila.push(0); }
+      else if (f < 0) { f = finFila.indexOf(Math.min(...finFila)); it.encima = true; }
+      finFila[f] = Math.max(finFila[f], it.b + (t1 - t0) * 0.004);
+      it.f = f;
+    }
+    const filas = Math.max(1, finFila.length);
+    pista.style.height = (filas * 21 + 12) + "px";
+    // curva de uso real (minutos guardados + los últimos segundos)
+    const [idx, color, tope] = curvaDe[l];
+    const pts = (M.uso || []).filter(p => p[0] >= t0 - 60 && p[idx] != null).map(p => [p[0], p[idx]]);
+    const ult = pts.length ? pts[pts.length - 1][0] : 0;
+    for (const p of M.serie) if (p[0] > ult + 30 && p[idx] != null && idx !== 4) pts.push([p[0], p[idx]]);
+    const mx = tope || Math.max(0.5, ...pts.map(p => p[1]));
+    const sv = car.querySelector("svg");
+    if (pts.length > 1) {
+      const P = pts.map(p => `${(X(p[0]) * 10).toFixed(1)},${(100 - Math.min(100, p[1] / mx * 100) * 0.9).toFixed(1)}`);
+      sv.querySelector(".lin").setAttribute("d", "M" + P.join("L"));
+      sv.querySelector(".lin").setAttribute("stroke", color);
+      sv.querySelector(".lin").setAttribute("stroke-opacity", ".55");
+      sv.querySelector(".area").setAttribute("d", `M${P[0].split(",")[0]},100L` + P.join("L") + `L${P[P.length - 1].split(",")[0]},100Z`);
+      sv.querySelector(".area").setAttribute("fill", color);
+      sv.querySelector(".area").setAttribute("fill-opacity", ".10");
+    } else { sv.querySelector(".lin").removeAttribute("d"); sv.querySelector(".area").removeAttribute("d"); }
+    // bloques
+    const viejos = new Map([...pista.querySelectorAll(".mq-bl")].map(e => [e.dataset.k, e]));
+    for (const it of its) {
+      let e = viejos.get(it.k);
+      if (e) viejos.delete(it.k);
+      else { e = document.createElement("div"); e.dataset.k = it.k; pista.appendChild(e); }
+      const a = Math.max(0, X(it.a)), b = Math.min(100, X(it.b));
+      e.className = "mq-bl " + it.cls + (it.encima ? " encima" : "");
+      e.style.setProperty("--c", col(it.tipo));
+      e.style.left = a + "%";
+      e.style.width = Math.max(0.35, b - a) + "%";
+      e.style.top = (6 + it.f * 21) + "px";
+      e.textContent = b - a > 6 ? it.txt : "";
+      M.tips.set(it.k, it.tip);
+    }
+    for (const e of viejos.values()) e.remove();
+  }
+  const xa = X(t);
+  const ah = g.querySelector(".mq-ahora");
+  ah.style.left = `calc(58px + (100% - 58px) * ${xa / 100})`;
+  g.querySelector(".mq-futuro").style.left = `calc(58px + (100% - 58px) * ${xa / 100})`;
+}
+
+// ================================================================ animación continua (anillos, chispas de las gráficas, relojes)
+let tPrev = performance.now(), cuadro = 0;
+function anim(now) {
+  const dt = Math.min(0.1, (now - tPrev) / 1000);
+  tPrev = now;
+  cuadro++;
+  if (M.d && !document.hidden) {
+    for (const k of ["cpu", "gpu", "ram", "vram"]) {
+      M.val[k] += (M.obj[k] - M.val[k]) * (1 - Math.exp(-dt * 5));
+      const v = M.val[k];
+      M.fase[k] = ((M.fase[k] || 0) + dt * (8 + v * 0.9)) % 100;      // la chispa corre más rápido cuanto más trabaja
+      const p = Math.max(0, v - 3) > 0 ? M.fase[k] % Math.max(1, v - 2) : 0;
+      const pinta1 = el => {
+        if (!el) return;
+        const fg = el.querySelector(".r-fg"), cm = el.querySelector(".r-com");
+        fg.setAttribute("stroke-dasharray", `${v.toFixed(2)} 100`);
+        fg.style.stroke = tono(v);
+        cm.setAttribute("stroke-dasharray", v > 4 ? "2.5 97.5" : "0 100");
+        cm.setAttribute("stroke-dashoffset", (-p).toFixed(2));
+        const b = el.querySelector("b");
+        const txt = String(Math.round(v));
+        if (b && b.firstChild && b.firstChild.nodeType === 3) { if (b.firstChild.nodeValue !== txt) b.firstChild.nodeValue = txt; }
+        else if (b && b.textContent !== txt) b.textContent = txt;
+      };
+      pinta1(mini.querySelector(`.mm-g[data-k="${k}"]`));
+      if (M.vis) {
+        const g = vista.querySelector(`.mq-g[data-k="${k}"]`);
+        pinta1(g);
+        g.classList.toggle("caliente", v > 80);
+        g.style.setProperty("--glow", tono(v, .8));
+        if (cuadro % 3 === 0) chispa(g.querySelector("canvas"), GAUGES.find(x => x[0] === k)[2], v);
+      }
+    }
+    if (M.vis) {
+      vista.querySelectorAll(".mq-job").forEach(e => {        // la órbita de cada icono gira según lo que trabaja
+        const j = e._j;
+        if (!j) return;
+        const vel = 20 + Math.min(100, Math.max(j.cpu * 2, j.gpu)) * 4;
+        const a = ((M.rot.get(e) || 0) + dt * vel) % 360;
+        M.rot.set(e, a);
+        const o = e.querySelector(".orb");
+        if (o) o.style.transform = `rotate(${a}deg)`;
+      });
+      if (cuadro % 15 === 0) { vista.querySelectorAll(".mq-job").forEach(relojJob); vista.querySelectorAll(".mq-q").forEach(relojCola); }
+      if (Date.now() - M.ganttT > 5000) gantt();
+    }
+    if (cuadro % 30 === 0) tickMini(false);
+  }
+  requestAnimationFrame(anim);
+}
+function chispa(cv, idx, v) {                           // las últimas 10 min, con la punta brillando
+  if (!cv) return;
+  const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  const w = Math.round(r.width * dpr), h = Math.round(r.height * dpr);
+  if (!w || !h) return;
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  const c = cv.getContext("2d");
+  c.clearRect(0, 0, w, h);
+  const t1 = ahora(), t0 = t1 - 600;
+  const pts = M.serie.filter(p => p[0] >= t0 - 10 && p[idx] != null);
+  if (pts.length < 2) return;
+  const X = t => (t - t0) / (t1 - t0) * w, Y = y => h - 3 * dpr - (Math.min(100, y) / 100) * (h - 6 * dpr);
+  c.beginPath();
+  c.moveTo(X(pts[0][0]), Y(pts[0][idx]));
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], b = pts[i], xm = (X(a[0]) + X(b[0])) / 2;
+    c.bezierCurveTo(xm, Y(a[idx]), xm, Y(b[idx]), X(b[0]), Y(b[idx]));
+  }
+  const ul = pts[pts.length - 1];
+  c.strokeStyle = tono(v);
+  c.lineWidth = 1.7 * dpr;
+  c.stroke();
+  c.lineTo(X(ul[0]), h);
+  c.lineTo(X(pts[0][0]), h);
+  c.closePath();
+  const gr = c.createLinearGradient(0, 0, 0, h);
+  gr.addColorStop(0, tono(v, .32));
+  gr.addColorStop(1, tono(v, 0));
+  c.fillStyle = gr;
+  c.fill();
+  c.beginPath();
+  c.arc(X(ul[0]), Y(ul[idx]), 2.8 * dpr, 0, Math.PI * 2);
+  c.fillStyle = tono(v);
+  c.shadowColor = tono(v);
+  c.shadowBlur = 10 * dpr;
+  c.fill();
+  c.shadowBlur = 0;
+}
+
+// ================================================================ eventos
+const tip = $("mq-tip");
+vista.addEventListener("mousemove", e => {
+  const b = e.target.closest(".mq-bl");
+  if (!b) { tip.classList.remove("on"); return; }
+  const h = M.tips.get(b.dataset.k);
+  if (!h) return;
+  if (tip._h !== h) { tip.innerHTML = h; tip._h = h; }
+  const x = Math.min(innerWidth - 330, e.clientX + 14), y = Math.min(innerHeight - tip.offsetHeight - 10, e.clientY + 16);
+  tip.style.left = x + "px";
+  tip.style.top = y + "px";
+  tip.classList.add("on");
+});
+vista.addEventListener("mouseleave", () => tip.classList.remove("on"));
+vista.addEventListener("click", e => {
+  const z = e.target.closest("[data-mq-span]");
+  if (!z) return;
+  M.span = +z.dataset.mqSpan;
+  try { localStorage.setItem("mqSpan", M.span); } catch (x) { /* sin almacenamiento */ }
+  vista.querySelectorAll("[data-mq-span]").forEach(b => b.classList.toggle("on", +b.dataset.mqSpan === M.span));
+  gantt();
+});
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { pedir(); programa(); } });
+
+window.MAQ = {
+  mostrar(on) {
+    M.vis = !!on;
+    mini.style.display = on ? "none" : "";
+    if (on) { M.histT = M.hist ? M.histT : 0; pedir(); }
+    programa();
+  },
+};
+M.vis = vista.style.display !== "none";
+mini.style.display = M.vis ? "none" : "";
+pedir();
+programa();
+requestAnimationFrame(anim);
+})();

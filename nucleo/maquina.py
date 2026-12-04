@@ -1,0 +1,947 @@
+# -*- coding: utf-8 -*-
+"""Monitor de la máquina (3-dic-2026, pedido del usuario): en qué trabajan la CPU y la GPU, qué espera turno, cuándo
+termina cada cosa y cuánto tarda cada proceso. Lo muestra la pestaña «⚡ Máquina» del panel clásico (http://127.0.0.1:8765)
+y la franja de arriba de todas sus pestañas (`nucleo/panel_maquina.js`).
+
+  /api/v2/maquina[?desde=t][&hist=1][&mini=1]   máquina, trabajos, cola (y con hist=1: línea de tiempo e historial)
+  /v2/maquina.js                                 la vista
+
+Lo carga panel_v2.py (`_maquina()`) y se RECARGA SOLO si cambia este archivo: editarlo no exige reiniciar el panel.
+Un hilo de fondo mide cada 2 s mientras alguien mira y cada 5 s si no (así el historial no tiene huecos):
+  - procesos: UNA instantánea de Windows (panel_v2._instantanea) -> árbol completo. Un TRABAJO = un proceso de la fábrica
+    (python, ffmpeg, node, blender…) cuyo padre no es de la fábrica + TODOS sus descendientes (cmd, Edge sin ventana…);
+    su CPU es la suma de esos procesos medida entre dos instantáneas;
+  - GPU por proceso: `nvidia-smi pmon` (% de SM de cada proceso; en Windows --query-compute-apps no da memoria);
+  - la cola: los `nucleo/atlas3d/turno.py` vivos (estado en nucleo/datos/maquina/cola/, lo escribe turno.py; si no
+    está, se deduce de sus hijos) y los `fab.py <v> voz|seleccionar` que esperan el candado `voz_gpu.lock`.
+Tiempos: el avance MEDIDO del panel (render por segmentos, voz/selección por frases); si no lo hay, la mediana de lo que
+tardó lo mismo antes (historial, por segundo de video cuando se puede); sin historial, «a ojo» (DEFECTO). La cola se
+simula: la GPU se libera cuando termina lo que la ocupa (regla de turno.py) y cada comando dura lo que suele durar.
+Todo texto que sale pasa por agente_vivo.tapar (el panel remoto da a internet): nunca líneas de comandos crudas.
+Datos privados (fuera de git): nucleo/datos/maquina/historial.jsonl (un renglón por trabajo terminado) y
+uso_AAAA-MM-DD.jsonl (promedios por minuto de CPU, GPU, RAM, VRAM y red).
+Prueba sin panel: python nucleo/maquina.py
+"""
+import collections
+import json
+import os
+import re
+import statistics
+import subprocess
+import threading
+import time
+
+try:
+    import psutil
+except ImportError:                    # sin psutil no hay CPU por núcleo ni RAM; lo demás sigue
+    psutil = None
+
+P = None                               # panel.py en marcha (lo asigna panel_v2._maquina)
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.dirname(AQUI)
+DATOS = os.path.join(AQUI, "datos", "maquina")
+HISTORIAL = os.path.join(DATOS, "historial.jsonl")
+COLA = os.path.join(DATOS, "cola")
+JS = os.path.join(AQUI, "panel_maquina.js")
+TURNO_PY = os.path.join(AQUI, "atlas3d", "turno.py")
+LOCK_VOZ = os.path.join(RAIZ, "voz_gpu.lock")
+SIN_VENTANA = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+EPOCA_NT = 116444736000000000          # 1601 -> 1970 en unidades de 100 ns
+FABRICA = ("python", "pythonw", "ffmpeg", "ffprobe", "yt-dlp", "node", "blender", "realesrgan-ncnn-vulkan")
+NO_OTROS = ("", "idle", "system", "registry", "memory compression", "secure system", "system idle process")
+MIN_REGISTRO = 8                       # s: lo que dura menos no entra al historial (ffprobe, arranques)
+
+# (clave, etiqueta, icono, regex). Se busca primero en los HIJOS del trabajo (así `fab.py <v> todo` cambia de tipo
+# según la etapa que corre) y luego en el proceso raíz. El orden importa.
+TIPOS = (
+    ("subida", "Subida a YouTube", "📤", r"fab\.py\s+yt\s+(subir|aplicar|publicar)|\bupload"),
+    ("descarga", "Descarga de clips", "📥", r"yt[-_]dlp|fab\.py\s+\S+\s+(bajar|medios|fuentes|ingesta|busquedas)\b|descarg"),
+    ("render3d", "Render 3D del Kit Atlas", "🗺️", r"atlas3d[\\/]+render|render3d|tactica3d|mesa3d|blender"),
+    ("reescalar", "Reescalado (ESRGAN)", "🔍", r"reescalar|esrgan|upscal"),
+    ("seleccion", "Selección de voz", "🎧", r"tts_select|fab\.py\s+\S+\s+seleccionar\b"),
+    ("idioma", "Revisión de idioma (Whisper)", "🌐", r"idioma_voz"),
+    ("voz", "Generación de voz", "🎙️", r"tts_gen|chatterbox|applio|\brvc\b|fab\.py\s+\S+\s+voz\b|_voz\.py|[\\/]voz\.py"),
+    ("transcribir", "Transcripción (Whisper)", "📝", r"whisper|transcrib|citas_audio"),
+    ("tiempo", "Línea de tiempo", "⏱️", r"linea_tiempo|fab\.py\s+\S+\s+tiempo\b"),
+    ("final", "Final del MASTER", "🏁", r"-m\s+final\b|fab\.py\s+\S+\s+final\b"),
+    ("montaje", "Efectos y montaje", "🎞️", r"fab\.py\s+\S+\s+(fx|montaje)\b|[\\/]montaje\.py|video_paralelo"),
+    ("render", "Render del video", "🎬", r"-m\s+render\b|render_par|render_seguro|render_parcial|fab\.py\s+\S+\s+(video|todo|escena|prueba)\b|[\\/]render\.py"),
+    ("mezcla", "Mezcla de audio", "🎚️", r"-m\s+(mezcla|musica|sfx)\b|fab\.py\s+\S+\s+(mezcla|musica|sfx|ambiente)\b|demucs|armar_(musica|ost)|lyria"),
+    ("verificar", "Verificación", "✅", r"-m\s+verificar\b|verificar|comprobar|chequeo|medir_brillo"),
+    ("miniatura", "Miniatura", "🖼️", r"miniatura"),
+    ("comprimir", "Compresión", "🗜️", r"comprim|libx265|hevc"),
+    ("ia", "IA local", "🧠", r"\bwan\b|comfy|flux|ollama"),
+    ("ffmpeg", "Codificación (ffmpeg)", "🎥", r"ffmpeg"),
+)
+_TIPOS_RX = [(k, e, i, re.compile(rx, re.I)) for k, e, i, rx in TIPOS]
+ETIQUETA = {k: e for k, e, _, _ in TIPOS}
+ICONO = {k: i for k, _, i, _ in TIPOS}
+ETIQUETA["otro"], ICONO["otro"] = "Proceso", "⚙️"
+# Lo que vive siempre (no es «trabajo»): sale aparte, con su CPU y RAM.
+SERVICIOS = [(re.compile(rx, re.I), n) for rx, n in (
+    (r"panel_remoto", "Panel remoto"),
+    (r"preview_worker", "Motor de vista previa"),
+    (r"[\\/]panel\.py|fab\.py\s+panel\b", "Panel de la fábrica"),
+    (r"asistente|profeta", "El Profeta (asistente de voz)"),
+    (r"chatterbox_server", "Chatterbox (servidor de voz)"),
+    (r"PaginaFace|vigia\.py\s+servicio", "Vigía de Noticias de Juchipila"),
+    (r"Camara[\\/]vigia", "Vigía de la cámara"),
+    (r"monitor_red", "Monitor de red"),
+    (r"monitor_server", "Monitor (CNB)"),
+    (r"PuenteTV|tablero[\\/]+servidor", "Puente TV"),
+    (r"puente_edson", "Puente (CNB)"),
+    (r"baileys|WhatsappBot", "Bot de WhatsApp"),
+    (r"amaya", "Estudio Amaya"),
+    (r"\bmcp\b|modelcontextprotocol|server\.js|server\.mjs", "Servidor MCP"),
+    (r"esperar_|vigia_wf|scratchpad|[\\/]Temp[\\/]", "Ayudante de una sesión de Claude"),
+)]
+# Lo que se usa mientras no hay historial (segundos, «a ojo»); en cuanto algo se mide una vez, manda lo medido.
+DEFECTO = dict(subida=300, descarga=180, render3d=600, reescalar=600, seleccion=600, voz=900, idioma=180, transcribir=240,
+               tiempo=60, final=600, montaje=1200, render=2400, mezcla=180, verificar=120, miniatura=120, comprimir=600,
+               ia=600, ffmpeg=120, otro=300)
+POR_DURACION = {"render", "montaje", "final", "voz", "seleccion", "idioma", "transcribir", "mezcla", "verificar", "comprimir"}
+GPU_TIPOS = {"voz", "seleccion", "idioma", "transcribir", "render3d", "reescalar", "ia"}
+RED_TIPOS = {"subida", "descarga"}
+AGRUPAR = {"descarga", "ffmpeg", "otro", "comprimir", "subida", "miniatura"}    # muchos iguales a la vez: una sola tarjeta «×N»
+_PARCIAL = re.compile(r"--(tramo|hasta|rehacer|solo|desde)\s+(\S+)", re.I)
+
+
+# ======================================================================== estado compartido (sobrevive a las recargas)
+def _st():
+    return P.__dict__.setdefault("_MAQ", dict(
+        cerrojo=threading.Lock(), hilo=None, pedido=0.0, prev=None, cpu_prev=None, red_prev=None, cmd={}, vivos={},
+        turnos={}, otros_fijos=set(), serie=collections.deque(maxlen=900), minuto=None, hist=None, recientes=collections.deque(maxlen=30),
+        ultimo=None, error=None, gpu=(0.0, None), discos=(0.0, []), videos=(0.0, set()), resp=(0.0, None), cola_vista={}))
+
+
+def _tapar(texto):
+    try:
+        return P._v2()._vivo().tapar(texto or "")
+    except Exception:                                    # noqa: BLE001
+        return re.sub(r"\b(sk|AIza|ya29|gh[pousr])[\w.-]{12,}", "••••", texto or "")
+
+
+def _videos(st):
+    t, s = st["videos"]
+    if time.time() - t > 60:
+        try:
+            s = {d for d in os.listdir(os.path.join(RAIZ, "videos")) if not d.startswith((".", "_"))}
+        except OSError:
+            s = set()
+        st["videos"] = (time.time(), s)
+    return s
+
+
+def _video_de(texto, nombres):
+    for rx in (r"fab\.py\s+(?:yt\s+\w+\s+)?([\w\-]+)", r"--yo\s+([\w\-]+)", r"videos[\\/]+([\w\-]+)"):
+        for m in re.finditer(rx, texto or "", re.I):
+            if m.group(1) in nombres:
+                return m.group(1)
+    for tok in re.split(r"[\s\"'\\/=,]+", texto or ""):
+        if tok in nombres:
+            return tok
+    return None
+
+
+def _clasificar(texto_hijos, texto_raiz):
+    for texto in (texto_hijos, texto_raiz):
+        if not texto:
+            continue
+        for k, _, _, rx in _TIPOS_RX:
+            if rx.search(texto):
+                return k
+    return None
+
+
+def _servicio(texto):
+    for rx, n in SERVICIOS:
+        if rx.search(texto or ""):
+            return n
+    return None
+
+
+def _script(texto):
+    m = re.search(r"([\w\-]+\.(?:py|js|mjs|cmd|ps1))\b", texto or "")
+    if m:
+        return m.group(1)
+    m = re.search(r"-m\s+([\w\.]+)", texto or "")
+    return m.group(1) if m else None
+
+
+def _sub(texto, tipo):
+    """Detalle corto del comando: tramo parcial, toma del atlas, «dentro de todo»."""
+    partes = []
+    m = re.search(r"tomas[\\/]+([\w\-]+)", texto or "")
+    if tipo == "render3d" and m:
+        partes.append(f"toma {m.group(1)}")
+    for m in _PARCIAL.finditer(texto or ""):
+        partes.append(f"{m.group(1)} {m.group(2)[:24]}")
+    return " · ".join(partes)
+
+
+# ======================================================================== mediciones
+def _nvidia(st, ahora):
+    """Estado de la tarjeta (cada lectura) y % de SM por proceso (`pmon`)."""
+    g = None
+    try:
+        r = subprocess.run(["nvidia-smi", "--query-gpu=name,utilization.gpu,memory.used,memory.total,temperature.gpu,power.draw,"
+                            "clocks.sm,clocks.max.sm,fan.speed,utilization.encoder,utilization.decoder",
+                            "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=6, creationflags=SIN_VENTANA)
+        c = [x.strip() for x in r.stdout.strip().split("\n")[0].split(",")]
+        n = lambda s: float(s) if re.match(r"^-?\d+(\.\d+)?$", s or "") else None   # noqa: E731
+        g = dict(nombre=c[0], uso=n(c[1]), mem=n(c[2]), mem_total=n(c[3]), temp=n(c[4]), watts=n(c[5]), reloj=n(c[6]),
+                 reloj_max=n(c[7]), ventilador=n(c[8]), enc=n(c[9]), dec=n(c[10]))
+    except Exception:                                    # noqa: BLE001  (sin nvidia-smi: sin tarjeta)
+        g = None
+    por = {}
+    if g:
+        try:
+            r = subprocess.run(["nvidia-smi", "pmon", "-c", "1", "-s", "u"], capture_output=True, text=True, timeout=6,
+                               creationflags=SIN_VENTANA)
+            for linea in r.stdout.splitlines():
+                p = linea.split()
+                if len(p) >= 5 and not linea.lstrip().startswith("#") and p[1].isdigit():
+                    sm = float(p[3]) if re.match(r"^\d+(\.\d+)?$", p[3]) else 0.0
+                    enc = float(p[5]) if len(p) > 5 and re.match(r"^\d+$", p[5]) else 0.0
+                    if sm or enc:
+                        por[int(p[1])] = por.get(int(p[1]), 0.0) + sm + enc
+        except Exception:                                # noqa: BLE001
+            pass
+    return g, por
+
+
+def _cpu_maquina(st):
+    """(% total, [% por núcleo]) desde la lectura anterior de este hilo (no comparte la referencia de psutil.cpu_percent)."""
+    if not psutil:
+        return None, []
+    ct = psutil.cpu_times(percpu=True)
+    pc, st["cpu_prev"] = st["cpu_prev"], ct
+    if not pc or len(pc) != len(ct):
+        return None, []
+    nuc, tb, ti = [], 0.0, 0.0
+    for a, b in zip(pc, ct):
+        tot = sum(b) - sum(a)
+        idle = b.idle - a.idle
+        nuc.append(round(max(0.0, min(100.0, 100 * (1 - idle / tot))) if tot > 0 else 0.0, 1))
+        tb, ti = tb + tot, ti + idle
+    return (round(max(0.0, min(100.0, 100 * (1 - ti / tb))), 1) if tb > 0 else None), nuc
+
+
+def _red(st, ahora):
+    if not psutil:
+        return None
+    r = psutil.net_io_counters()
+    pr, st["red_prev"] = st["red_prev"], (ahora, r)
+    if not pr or ahora <= pr[0]:
+        return None
+    dt = ahora - pr[0]
+    return dict(baja=round((r.bytes_recv - pr[1].bytes_recv) / dt / 1048576, 2), sube=round((r.bytes_sent - pr[1].bytes_sent) / dt / 1048576, 2))
+
+
+def _cmd(st, pid, crea):
+    k = (pid, crea)
+    if k not in st["cmd"]:
+        cmd = []
+        try:
+            cmd = psutil.Process(pid).cmdline() if psutil else []
+        except Exception:                                # noqa: BLE001  (protegido o ya terminó)
+            cmd = []
+        st["cmd"][k] = cmd
+    return st["cmd"][k]
+
+
+def _cwd(st, pid, crea):
+    """Carpeta de trabajo (una vez por proceso): dice el video de un `yt-dlp -o archivo` lanzado dentro de videos/<v>/."""
+    c = st.setdefault("cwd", {})
+    k = (pid, crea)
+    if k not in c:
+        try:
+            c[k] = psutil.Process(pid).cwd() if psutil else ""
+        except Exception:                                # noqa: BLE001
+            c[k] = ""
+    return c[k]
+
+
+def _leer(ruta, n=300):
+    try:
+        with open(ruta, encoding="utf-8", errors="replace") as f:
+            return "".join(c for c in f.read(n) if c.isprintable()).strip()
+    except OSError:
+        return ""
+
+
+def _estado_turnos():
+    """{pid: estado} de los turnos que anotan su estado (turno.py desde el 3-dic-2026)."""
+    out = {}
+    try:
+        nombres = os.listdir(COLA)
+    except OSError:
+        return out
+    for n in nombres:
+        m = re.match(r"^turno_(\d+)\.json$", n)
+        if not m:
+            continue
+        try:
+            with open(os.path.join(COLA, n), encoding="utf-8") as f:
+                out[int(m.group(1))] = json.load(f)
+        except (OSError, ValueError):
+            pass
+    return out
+
+
+# ======================================================================== una lectura (la hace el hilo de fondo)
+def _paso():
+    st = _st()
+    if not st["cerrojo"].acquire(blocking=False):
+        return
+    try:
+        _paso_dentro(st)
+    finally:
+        st["cerrojo"].release()
+
+
+def _paso_dentro(st):
+    ahora = time.time()
+    v2 = P._v2()
+    snap = v2._instantanea()                             # {pid: (ppid, nombre, memoria, cpu_100ns, creado_100ns)}
+    prev, st["prev"] = st["prev"], (ahora, snap)
+    dt = ahora - prev[0] if prev else 0.0
+    ncpu = os.cpu_count() or 1
+    nombres = _videos(st)
+
+    def cpu_de(pid):
+        q = prev[1].get(pid) if prev and dt > 0.3 else None
+        s = snap[pid]
+        return max(0.0, (s[3] - q[3]) / 1e7 / dt / ncpu * 100) if q and q[4] == s[4] else 0.0
+
+    base = {pid: (s[1].lower()[:-4] if s[1].lower().endswith(".exe") else s[1].lower()) for pid, s in snap.items()}
+
+    def padre(pid):
+        pp = snap[pid][0]
+        q = snap.get(pp)
+        return pp if q is not None and pp != pid and q[4] <= snap[pid][4] else None   # pid reutilizado: no es su padre
+
+    hijos = collections.defaultdict(list)
+    for pid in snap:
+        pp = padre(pid)
+        if pp is not None:
+            hijos[pp].append(pid)
+    es_fab = {pid for pid in snap if base[pid] in FABRICA and pid > 4}
+    raices = [pid for pid in es_fab if padre(pid) not in es_fab]
+    son_raiz = set(raices)
+    gpu, pmon = _nvidia(st, ahora)
+    cpu_tot, nucleos = _cpu_maquina(st)
+
+    def miembros(r):
+        out, pila = [], [r]
+        while pila:
+            x = pila.pop()
+            out.append(x)
+            pila.extend(h for h in hijos.get(x, ()) if h not in son_raiz)
+        return out
+
+    def abuelo_fab(r):                                   # el proceso de la fábrica más cercano por encima (turno.py → cmd → fab.py)
+        x, n = padre(r), 0
+        while x is not None and n < 8:
+            if x in es_fab:
+                return x
+            x, n = padre(x), n + 1
+        return None
+
+    lock_txt = _leer(LOCK_VOZ, 200)
+    tturnos = _estado_turnos()
+    crea_s = lambda pid: (snap[pid][4] - EPOCA_NT) / 1e7    # noqa: E731
+    cubiertos = set()
+    trabajos, servicios, turnos, esperas = [], [], [], []
+    for r in raices:
+        ms = miembros(r)
+        cubiertos.update(ms)
+        cmd_r = " ".join(_cmd(st, r, snap[r][4]))
+        hf = [m for m in ms if m != r and m in es_fab]
+        textos_h = [(m, " ".join(_cmd(st, m, snap[m][4]))) for m in hf]
+        texto_h = " ".join(t for _, t in textos_h)
+        cpu = sum(cpu_de(m) for m in ms)
+        ram = sum(snap[m][2] for m in ms) / 1048576
+        g = sum(pmon.get(m, 0.0) for m in ms)
+        jid = f"{r}-{snap[r][4]}"
+        texto = cmd_r + " " + texto_h
+        video = _video_de(texto, nombres) or _video_de(_cwd(st, r, snap[r][4]), nombres)
+        base_j = dict(id=jid, pid=r, desde=crea_s(r), cpu=round(cpu, 1), ram=round(ram), gpu=round(min(100.0, g), 1),
+                      video=video, abuelo=abuelo_fab(r), _texto=texto, _cmd=cmd_r, n_proc=len(ms))
+        if re.search(r"turno\.py", cmd_r):
+            cmdl = _cmd(st, r, snap[r][4])
+            i = next((k for k, x in enumerate(cmdl) if x.lower().endswith("turno.py")), None)
+            args = cmdl[i + 1:] if i is not None else []
+            yo = ""
+            if args[:1] == ["--yo"] and len(args) > 1:
+                yo, args = args[1], args[2:]
+            turnos.append(dict(base_j, yo=yo, comandos=args, archivo=tturnos.get(r)))
+            continue
+        serv = _servicio(cmd_r) if base[r] != "blender" else None
+        tipo = _clasificar(texto_h, cmd_r)
+        if serv and not (tipo and video):
+            servicios.append(dict(base_j, nombre=serv))
+            continue
+        m = re.search(r"fab\.py\s+([\w\-]+)\s+(voz|seleccionar)\b", cmd_r)
+        if m and m.group(1) in nombres and not re.search(r"-m\s+tts_", texto_h) and lock_txt and \
+                lock_txt != f"{m.group(1)} {m.group(2)}" and ahora - crea_s(r) > 3 and cpu < 5:
+            esperas.append(dict(base_j, tipo="seleccion" if m.group(2) == "seleccionar" else "voz", quien=lock_txt))
+            continue
+        if not tipo:
+            if jid not in st["otros_fijos"] and cpu < 3 and g < 3:       # vigila o espera: no es un trabajo
+                servicios.append(dict(base_j, nombre=_script(cmd_r) or base[r]))
+                continue
+            st["otros_fijos"].add(jid)                   # trabajó alguna vez: se queda como trabajo (sin parpadeo)
+            tipo = "otro"
+        ini = crea_s(r)
+        rx = next((x for k, _, _, x in _TIPOS_RX if k == tipo), None)
+        if rx is not None:                               # la etapa la da un hijo (`-m tts_select`…): su arranque es el de esta
+            ts = [crea_s(mm) for mm, t in textos_h if rx.search(t)]    # etapa; lo de antes fue espera (candado, carga)
+            if ts:
+                ini = min(ts)
+        etiqueta = ETIQUETA.get(tipo, "Proceso")
+        if tipo == "otro":
+            etiqueta = _script(cmd_r) or base[r]
+        sub = _sub(texto, tipo)
+        if re.search(r"fab\.py\s+\S+\s+todo\b", cmd_r):
+            sub = ("dentro de «todo»" + (" · " + sub if sub else ""))
+        trabajos.append(dict(base_j, tipo=tipo, etiqueta=etiqueta, icono=ICONO.get(tipo, "⚙️"), sub=sub, ini=ini,
+                             parcial=bool(_PARCIAL.search(texto))))
+    # el resto del equipo, agrupado por programa
+    otros = {}
+    for pid, s in snap.items():
+        if pid in cubiertos or pid <= 4 or base[pid] in NO_OTROS:
+            continue
+        o = otros.setdefault(base[pid], dict(nombre=base[pid], n=0, cpu=0.0, ram=0.0, gpu=0.0))
+        o["n"] += 1
+        o["cpu"] += cpu_de(pid)
+        o["ram"] += s[2] / 1048576
+        o["gpu"] += pmon.get(pid, 0.0)
+    otros = sorted(otros.values(), key=lambda o: -(o["cpu"] * 40 + o["ram"] / 50 + o["gpu"] * 40))[:14]
+    for o in otros:
+        o.update(cpu=round(o["cpu"], 1), ram=round(o["ram"]), gpu=round(o["gpu"], 1))
+    vivos_ids = {(pid, snap[pid][4]) for pid in snap}
+    st["cmd"] = {k: v for k, v in st["cmd"].items() if k in vivos_ids}
+    st["cwd"] = {k: v for k, v in st.get("cwd", {}).items() if k in vivos_ids}
+    st["otros_fijos"] = {j for j in st["otros_fijos"] if any(j == t["id"] for t in trabajos)}
+    _limpiar_cola(tturnos, snap)
+    # máquina
+    if ahora - st["discos"][0] > 30:
+        try:
+            st["discos"] = (ahora, v2._discos())
+        except Exception:                                # noqa: BLE001
+            pass
+    try:
+        act = v2._vivo().tasas_discos(st)
+    except Exception:                                    # noqa: BLE001
+        act = {}
+    discos = [dict(d, **(act.get(d["unidad"]) or {})) for d in st["discos"][1]]
+    ram = None
+    if psutil:
+        vm = psutil.virtual_memory()
+        ram = dict(usado_gb=round((vm.total - vm.available) / 1e9, 1), total_gb=round(vm.total / 1e9, 1), pct=vm.percent)
+    red = _red(st, ahora)
+    vram = round(100 * gpu["mem"] / gpu["mem_total"], 1) if gpu and gpu.get("mem") and gpu.get("mem_total") else None
+    st["serie"].append([round(ahora, 1), cpu_tot, gpu.get("uso") if gpu else None, ram["pct"] if ram else None, vram])
+    _minuto(st, ahora, cpu_tot, gpu, ram, vram, red)
+    _registrar(st, trabajos, esperas, turnos, ahora)
+    st["ultimo"] = dict(t=ahora, ncpu=ncpu, cpu=dict(uso=cpu_tot, nucleos=nucleos), ram=ram, gpu=gpu, vram_pct=vram, discos=discos,
+                        red=red, trabajos=trabajos, servicios=servicios, otros=otros, turnos=turnos, esperas=esperas, lock=lock_txt)
+    st["error"] = None
+
+
+def _limpiar_cola(tturnos, snap):
+    """Borra el estado de turnos que ya no corren (cerrados a la fuerza)."""
+    for pid in tturnos:
+        if pid not in snap:
+            try:
+                ruta = os.path.join(COLA, f"turno_{pid}.json")
+                if time.time() - os.path.getmtime(ruta) > 60:
+                    os.remove(ruta)
+            except OSError:
+                pass
+
+
+# ======================================================================== historial
+def _hist(st):
+    if st["hist"] is None:
+        h = []
+        try:
+            with open(HISTORIAL, encoding="utf-8") as f:
+                for linea in f:
+                    try:
+                        h.append(json.loads(linea))
+                    except ValueError:
+                        pass
+        except OSError:
+            pass
+        st["hist"] = h[-6000:]
+    return st["hist"]
+
+
+def _proyectos_ultimos():
+    try:
+        v = (P._est or {}).get("v") or {}
+        return {p["nombre"]: p for p in v.get("proyectos") or []}
+    except Exception:                                    # noqa: BLE001
+        return {}
+
+
+def _proyectos_sin_esperar(st):
+    """El último estado de los proyectos que ya tenga el panel, SIN esperarlo: con la CPU al 100 % el escaneo completo
+    (`P.estado()`) tarda ~45 s y la Máquina debe contestar al instante. Si está viejo (> 20 s), pide otro en segundo
+    plano (uno a la vez); la pestaña Proyectos, si está abierta, ya lo refresca sola."""
+    try:
+        viejo = time.time() - float((P._est or {}).get("t") or 0) > 20
+    except Exception:                                    # noqa: BLE001
+        viejo = True
+    h = st.get("hilo_est")
+    if viejo and not (h and h.is_alive()):
+        def _pedir():
+            try:
+                P.estado_cache(20.0)
+            except Exception:                            # noqa: BLE001
+                pass
+        st["hilo_est"] = threading.Thread(target=_pedir, daemon=True, name="maquina-estado")
+        st["hilo_est"].start()
+    return _proyectos_ultimos()
+
+
+def _escala(video, proyectos):
+    p = proyectos.get(video) if video else None
+    try:
+        d = float((p or {}).get("duracion") or 0)
+    except (TypeError, ValueError):
+        d = 0.0
+    return d if d > 5 else None
+
+
+def _registrar(st, trabajos, esperas, turnos, ahora):
+    """Sigue cada trabajo vivo; cuando termina (o cambia de etapa) deja un renglón en el historial."""
+    vivos = st["vivos"]
+    proys = None
+    vistos = set()
+    t_turno = {t["pid"]: t for t in turnos}
+    for j in trabajos:
+        k = j["id"]
+        vistos.add(k)
+        rec = vivos.get(k)
+        if rec and rec["tipo"] != j["tipo"]:
+            _cerrar(st, rec, ahora)
+            rec = None
+        if not rec:
+            if proys is None:
+                proys = _proyectos_ultimos()
+            espera = None
+            tt = t_turno.get(j.get("abuelo"))
+            if tt and isinstance(tt.get("archivo"), dict) and tt["archivo"].get("estado") == "corriendo":
+                espera = tt["archivo"].get("espero_s")
+            if espera is None and j["ini"] - j["desde"] > 5:
+                espera = round(j["ini"] - j["desde"], 1)
+            rec = vivos[k] = dict(id=k, tipo=j["tipo"], etiqueta=j["etiqueta"], icono=j["icono"], video=j["video"], sub=j["sub"],
+                                  parcial=j["parcial"], ini=j["ini"] if j["ini"] >= j["desde"] else j["desde"], n=0, cpu=0.0,
+                                  gpu=0.0, ram=0, escala=_escala(j["video"], proys), espera=espera)
+        rec.update(n=rec["n"] + 1, cpu=rec["cpu"] + j["cpu"], gpu=rec["gpu"] + j["gpu"], ram=max(rec["ram"], j["ram"]), visto=ahora,
+                   etiqueta=j["etiqueta"], sub=j["sub"])
+    for k in [k for k in vivos if k not in vistos]:
+        rec = vivos.pop(k)
+        _cerrar(st, rec, ahora if ahora - rec.get("visto", ahora) < 7 else rec["visto"])
+
+
+def _cerrar(st, rec, fin):
+    dur = fin - rec["ini"]
+    if dur < MIN_REGISTRO:
+        return
+    r = dict(tipo=rec["tipo"], etiqueta=rec["etiqueta"], icono=rec["icono"], video=rec["video"], sub=rec.get("sub") or "",
+             parcial=rec["parcial"], ini=round(rec["ini"], 1), fin=round(fin, 1), dur=round(dur, 1),
+             cpu=round(rec["cpu"] / max(1, rec["n"]), 1), gpu=round(rec["gpu"] / max(1, rec["n"]), 1), ram=rec["ram"],
+             escala=rec.get("escala"), espera=rec.get("espera"))
+    _hist(st).append(r)
+    st["recientes"].append(r)
+    try:
+        os.makedirs(DATOS, exist_ok=True)
+        with open(HISTORIAL, "a", encoding="utf-8") as f:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
+def _minuto(st, ahora, cpu, gpu, ram, vram, red):
+    """Promedio por minuto a uso_AAAA-MM-DD.jsonl (para la curva de la línea de tiempo)."""
+    m = int(ahora // 60)
+    acc = st["minuto"]
+    if acc and acc["m"] != m and acc["n"]:
+        n = acc["n"]
+        linea = dict(t=acc["m"] * 60, cpu=round(acc["cpu"] / n, 1), gpu=round(acc["gpu"] / n, 1), ram=round(acc["ram"] / n, 1),
+                     vram=round(acc["vram"] / n, 1), red=round(acc["red"] / n, 2), temp=acc["temp"])
+        try:
+            os.makedirs(DATOS, exist_ok=True)
+            with open(os.path.join(DATOS, time.strftime("uso_%Y-%m-%d.jsonl", time.localtime(acc["m"] * 60))), "a", encoding="utf-8") as f:
+                f.write(json.dumps(linea) + "\n")
+        except OSError:
+            pass
+        acc = None
+    if not acc or acc["m"] != m:
+        acc = st["minuto"] = dict(m=m, n=0, cpu=0.0, gpu=0.0, ram=0.0, vram=0.0, red=0.0, temp=None)
+    acc["n"] += 1
+    acc["cpu"] += cpu or 0
+    acc["gpu"] += (gpu or {}).get("uso") or 0
+    acc["ram"] += (ram or {}).get("pct") or 0
+    acc["vram"] += vram or 0
+    acc["red"] += ((red or {}).get("baja") or 0) + ((red or {}).get("sube") or 0)
+    acc["temp"] = max(acc["temp"] or 0, (gpu or {}).get("temp") or 0) or None
+
+
+def _uso_reciente(desde):
+    out = []
+    for d in sorted({time.strftime("%Y-%m-%d", time.localtime(desde)), time.strftime("%Y-%m-%d")}):
+        try:
+            with open(os.path.join(DATOS, f"uso_{d}.jsonl"), encoding="utf-8") as f:
+                for linea in f:
+                    try:
+                        x = json.loads(linea)
+                    except ValueError:
+                        continue
+                    if x.get("t", 0) >= desde:
+                        out.append([x["t"], x.get("cpu"), x.get("gpu"), x.get("ram"), x.get("red")])
+        except OSError:
+            pass
+    return out
+
+
+# ======================================================================== estimaciones
+def _clave(tipo, parcial):
+    return tipo + ("·parcial" if parcial else "")
+
+
+def estimar(st, tipo, parcial, escala):
+    """(segundos, fuente, n): mediana de lo medido (por segundo de video si se puede) o «a ojo»."""
+    recs = [r for r in _hist(st)[-3000:] if _clave(r["tipo"], r.get("parcial")) == _clave(tipo, parcial) and r["dur"] >= MIN_REGISTRO][-20:]
+    if not recs and parcial:
+        recs = [r for r in _hist(st)[-3000:] if r["tipo"] == tipo and r["dur"] >= MIN_REGISTRO][-20:]
+    if recs:
+        con = [r for r in recs if r.get("escala")]
+        if escala and tipo in POR_DURACION and not parcial and len(con) >= 2:
+            return statistics.median(r["dur"] / r["escala"] for r in con) * escala, "historial", len(con)
+        return statistics.median(r["dur"] for r in recs), "historial", len(recs)
+    return float(DEFECTO.get(tipo, 300)), "a_ojo", 0
+
+
+def _avance(st, j, p, ahora):
+    """Avance y hora de término de un trabajo vivo: medido por el panel si lo hay, si no por el historial."""
+    out = dict(progreso=None, eta_fin=None, fuente=None, n=0, detalle="", excedido=None, tipico=None)
+    if p:
+        r, vv = p.get("render"), p.get("voz_vivo")
+        if j["tipo"] in ("render", "montaje", "final") and isinstance(r, dict) and r.get("total"):
+            fin = (r.get("vivo") or {}).get("eta_fin")
+            out.update(progreso=min(1.0, r["hechos"] / r["total"]), eta_fin=fin, fuente="medido",
+                       detalle=f"{r['hechos']}/{r['total']} segmentos" + (f" · {len(r.get('vuelo') or [])} dibujándose" if r.get("vuelo") else ""))
+        elif j["tipo"] in ("voz", "seleccion") and isinstance(vv, dict) and vv.get("total"):
+            out.update(progreso=min(1.0, vv["hechos"] / vv["total"]), eta_fin=vv.get("eta_fin"), fuente="medido",
+                       detalle=_tapar(f"{vv['hechos']}/{vv['total']} {vv.get('unidad') or ''} · {vv.get('ahora') or ''}").strip(" ·"))
+        else:
+            et = (p.get("etapas") or {}).get(p.get("etapa_actual") or "")
+            if et and et.get("estado") == "en_curso" and et.get("detalle"):
+                out["detalle"] = _tapar(et["detalle"])[:120]
+    est, fuente, n = estimar(st, j["tipo"], j.get("parcial"), _escala(j.get("video"), {j.get("video"): p} if p else {}))
+    out["tipico"] = round(est)
+    lleva = ahora - j["ini"]
+    if out["eta_fin"] is None:
+        out.update(fuente=out["fuente"] or fuente, n=n)
+        if out["progreso"] is None:
+            out["progreso"] = min(0.97, lleva / est) if est > 0 else None
+            out["estimado"] = True
+        if lleva < est:
+            out["eta_fin"] = j["ini"] + est
+        else:
+            out["excedido"] = round(lleva - est)
+    return out
+
+
+def _fin_probable(j, ahora):
+    """Para la cola: cuándo se libera lo que ocupa este trabajo (si ya pasó de lo normal, un poco más)."""
+    if j.get("eta_fin"):
+        return max(ahora, j["eta_fin"])
+    return ahora + max(60.0, 0.15 * (j.get("tipico") or 300))
+
+
+def _norm(s):
+    toks = [t for t in re.split(r"[\s\"']+", s or "") if t]
+    toks = [t.replace("\\", "/").lower() for t in toks if not re.search(r"(^|[\\/])pythonw?(\.exe)?$", t, re.I)]
+    return " ".join(toks)
+
+
+def _patron_turno():
+    try:
+        with open(TURNO_PY, encoding="utf-8") as f:
+            m = re.search(r'PATRON = re\.compile\((r".*?")\s*\n\s*(r".*?"), re\.I\)', f.read(), re.S)
+        if m:
+            return re.compile(eval(m.group(1)) + eval(m.group(2)), re.I)    # noqa: S307  (dos literales r"" de nuestro archivo)
+    except Exception:                                    # noqa: BLE001
+        pass
+    return re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|todo|seleccionar)\b|tts_select|whisper", re.I)
+
+
+def _cola(st, u, vivos_pub, proyectos, ahora):
+    """Simula la cola: qué espera, a quién, cuándo empieza y termina cada cosa."""
+    patron = _patron_turno()
+    nombres = _videos(st)
+    jpid = {}
+    for j in u["trabajos"]:
+        jpid.setdefault(j.get("abuelo"), []).append(j)
+    pub = {j["id"]: j for j in vivos_pub}
+    # lo que ocupa la GPU ahora (regla de turno.py) y hasta cuándo
+    ocupan = [(j, _fin_probable(pub[j["id"]], ahora)) for j in u["trabajos"] if patron.search(j["_texto"]) and j["id"] in pub]
+    pendientes = []                                      # (listo_desde, orden de llegada, turno, índice del comando)
+    vista = st["cola_vista"]
+    pids_turno = {t["pid"] for t in u["turnos"]}
+    voz_en_turno = {e["abuelo"] for e in u["esperas"] if e.get("abuelo") in pids_turno}
+    for t in u["turnos"]:
+        cmds = t["comandos"]
+        if not cmds:
+            continue
+        a = t.get("archivo") if isinstance(t.get("archivo"), dict) else None
+        corriendo = None                                 # (índice, trabajo) del comando que ya corre
+        for j in jpid.get(t["pid"], []):
+            nj = _norm(j["_cmd"])
+            for i, c in enumerate(cmds):
+                if _norm(c) and (_norm(c) in nj or nj.endswith(_norm(c))):
+                    corriendo = (i, j)
+        ref = st["turnos"].setdefault(t["id"], dict(i=-1))
+        if corriendo:
+            idx, estado = corriendo[0], "corriendo"
+            ref["i"] = idx
+        elif a and isinstance(a.get("actual"), int):     # lo anotó turno.py; si lo lanzó y no se ve, espera (candado, arranque)
+            idx, estado = a["actual"], "esperando"
+        else:                                            # turno sin estado (anterior al 3-dic): el siguiente al último visto
+            idx, estado = ref["i"] + 1, "esperando"
+        if idx >= len(cmds):
+            continue
+        t["_corre"] = corriendo[1]["id"] if corriendo else None
+        t["_voz"] = t["pid"] in voz_en_turno
+        if estado == "corriendo":
+            if idx + 1 < len(cmds):                      # sus siguientes: detrás de los que ya esperaban
+                pendientes.append((_fin_probable(pub.get(corriendo[1]["id"], {}), ahora), t["desde"] + 1e9, t, idx + 1))
+        else:
+            desde_esp = (a or {}).get("desde_espera") or vista.setdefault(f"{t['id']}:{idx}", ahora)
+            pendientes.append((ahora, desde_esp, t, idx))
+    for e in u["esperas"]:                               # `fab.py <v> voz|seleccionar` esperando el candado de voz
+        if e.get("abuelo") in pids_turno:                # ya lo cuenta su turno
+            continue
+        pendientes.append((ahora, e["desde"], dict(id=e["id"], pid=e["pid"], yo=e["video"] or "", desde=e["desde"],
+                                                  comandos=[e["_cmd"]], _voz=True), 0))
+    items = []
+    while pendientes:
+        pendientes.sort(key=lambda x: (x[0], x[1]))
+        listo, ordt, t, i = pendientes.pop(0)
+        cmd = t["comandos"][i]
+        texto = cmd
+        tipo = _clasificar("", texto) or "otro"
+        video = _video_de(texto, nombres) or (t.get("yo") or None)
+        p = proyectos.get(video)
+        parcial = bool(_PARCIAL.search(texto))
+        dur, fuente, n = estimar(st, tipo, parcial, _escala(video, proyectos))
+        usa_gpu = bool(patron.search(texto))
+        yo = t.get("yo") or ""
+        # lo bloquea lo que ocupa la GPU (corriendo o ya puesto antes en la simulación) sin ser «lo suyo» (--yo)
+        bloq_fin, bloq = listo, None
+        for j, fin in ocupan:
+            if yo and yo in j["_texto"]:
+                continue
+            if fin > bloq_fin:
+                bloq_fin, bloq = fin, j
+        ini = max(listo, bloq_fin)
+        fin = ini + dur
+        etiqueta = ETIQUETA.get(tipo, _script(texto) or "Comando")
+        if tipo == "otro":
+            etiqueta = _script(texto) or "Comando"
+        motivo = "candado de voz" if (t.get("_voz") and listo <= ahora) else ("turno de GPU" if listo <= ahora else "después del anterior")
+        it = dict(id=f"{t['id']}:{i}", tipo=tipo, etiqueta=etiqueta, icono=ICONO.get(tipo, "⚙️"), video=video,
+                  titulo_video=(p or {}).get("titulo"), canal=(p or {}).get("canal"), canal_nombre=(p or {}).get("canal_nombre"),
+                  sub=_tapar(_sub(texto, tipo)), gpu=usa_gpu, ini=round(ini), fin=round(fin), dur=round(dur), fuente=fuente, n=n,
+                  espera_desde=round(ordt) if ordt < 1e9 else None, motivo=motivo,
+                  espera_a=(_pub_bloq(bloq) if bloq else None), paso=f"{i + 1} de {len(t['comandos'])}" if len(t["comandos"]) > 1 else "")
+        items.append(it)
+        if usa_gpu:
+            ocupan.append((dict(_texto=texto, etiqueta=etiqueta, video=video, icono=it["icono"], tipo=tipo, id=it["id"]), fin))
+        if i + 1 < len(t["comandos"]):
+            pendientes.append((fin, ordt, t, i + 1))
+    viejos = [k for k in vista if ahora - vista[k] > 86400]
+    for k in viejos:
+        vista.pop(k, None)
+    return items
+
+
+def _pub_bloq(j):
+    return dict(etiqueta=j.get("etiqueta"), video=j.get("video"), icono=j.get("icono"), tipo=j.get("tipo"), id=j.get("id"))
+
+
+# ======================================================================== la respuesta
+def _publico(j, p, av):
+    return dict(id=j["id"], tipo=j["tipo"], etiqueta=_tapar(j["etiqueta"]), icono=j["icono"], sub=_tapar(j.get("sub") or ""),
+                video=j["video"], titulo_video=(p or {}).get("titulo"), canal=(p or {}).get("canal"),
+                canal_nombre=(p or {}).get("canal_nombre"), cpu=j["cpu"], gpu=j["gpu"], ram=j["ram"], n_proc=j["n_proc"],
+                desde=round(j["desde"]), ini=round(j["ini"]), recurso="gpu" if (j["gpu"] >= 12 or j["tipo"] in GPU_TIPOS) else
+                ("red" if j["tipo"] in RED_TIPOS else "cpu"), **av)
+
+
+def _agrupar(trabajos):
+    """Los trabajos menudos del mismo tipo y video (10 yt-dlp de una sesión) van en una tarjeta con su suma."""
+    grupos, out = {}, []
+    for t in trabajos:
+        if t["tipo"] not in AGRUPAR or t.get("en_turno"):
+            out.append(dict(t, miembros=1))
+            continue
+        k = (t["tipo"], t["video"], t["etiqueta"])
+        g = grupos.get(k)
+        if not g:
+            g = grupos[k] = dict(t, id="g-" + re.sub(r"[^\w-]", "", f"{t['tipo']}-{t['video'] or 'x'}-{t['etiqueta']}")[:60], miembros=1,
+                                 _prog=[t["progreso"] or 0])
+            out.append(g)
+            continue
+        g["miembros"] += 1
+        g["_prog"].append(t["progreso"] or 0)
+        for c in ("cpu", "gpu"):
+            g[c] = round(g[c] + t[c], 1)
+        g["ram"] += t["ram"]
+        g["n_proc"] += t["n_proc"]
+        g["ini"], g["desde"] = min(g["ini"], t["ini"]), min(g["desde"], t["desde"])
+        if (t.get("eta_fin") or 0) > (g.get("eta_fin") or 0):
+            g["eta_fin"] = t["eta_fin"]
+        g["excedido"] = max(g.get("excedido") or 0, t.get("excedido") or 0) or None
+    for g in grupos.values():
+        pr = g.pop("_prog")
+        g["progreso"] = sum(pr) / len(pr)
+        if g["miembros"] > 1:
+            g["sub"] = (f"{g['miembros']} a la vez" + (" · " + g["sub"] if g.get("sub") else ""))
+    return out
+
+
+def _resumen_hist(st, ahora):
+    h = _hist(st)
+    hoy0 = time.mktime(time.localtime(ahora)[:3] + (0, 0, 0, 0, 0, -1))
+    sem = ahora - 7 * 86400
+    por = {}
+    for r in h:
+        if r["fin"] < ahora - 30 * 86400:
+            continue
+        d = por.setdefault(r["tipo"], dict(tipo=r["tipo"], etiqueta=ETIQUETA.get(r["tipo"], r.get("etiqueta") or r["tipo"]),
+                                           icono=ICONO.get(r["tipo"], r.get("icono") or "⚙️"), durs=[], total_7d=0.0, total_hoy=0.0,
+                                           n_hoy=0, esperas=[], ultimo=0))
+        d["durs"].append(r["dur"])
+        if r["fin"] >= sem:
+            d["total_7d"] += r["dur"]
+        if r["fin"] >= hoy0:
+            d["total_hoy"] += r["dur"]
+            d["n_hoy"] += 1
+        if r.get("espera"):
+            d["esperas"].append(r["espera"])
+        d["ultimo"] = max(d["ultimo"], r["fin"])
+    tipos = []
+    for d in por.values():
+        durs = d.pop("durs")
+        esp = d.pop("esperas")
+        d.update(n=len(durs), mediana=round(statistics.median(durs)), media=round(sum(durs) / len(durs)), maximo=round(max(durs)),
+                 espera_media=round(sum(esp) / len(esp)) if esp else None, total_7d=round(d["total_7d"]), total_hoy=round(d["total_hoy"]))
+        tipos.append(d)
+    tipos.sort(key=lambda d: -d["total_7d"])
+    lista = [dict(r, etiqueta=_tapar(r.get("etiqueta") or ""), sub=_tapar(r.get("sub") or "")) for r in h if r["fin"] >= ahora - 26 * 3600]
+    return dict(tipos=tipos, lista=lista[-400:], n_total=len(h))
+
+
+def datos(desde=0.0, hist=False, mini=False):
+    st = _st()
+    st["pedido"] = time.time()
+    asegurar_hilo()
+    u = st.get("ultimo")
+    if not u:
+        return dict(cargando=True, error=st.get("error"))
+    ahora = time.time()
+    clave = (round(u["t"], 1), round(desde), hist, mini)
+    if st["resp"][1] is not None and st["resp"][0] == clave:
+        return st["resp"][2]
+    proyectos = _proyectos_sin_esperar(st)
+    trabajos = []
+    for j in u["trabajos"]:
+        p = proyectos.get(j["video"])
+        trabajos.append(_publico(j, p, _avance(st, j, p, ahora)))
+    try:
+        cola = _cola(st, u, trabajos, proyectos, ahora)
+    except Exception as e:                               # noqa: BLE001  (una cola mal leída no tumba la vista)
+        cola, st["error"] = [], f"cola: {type(e).__name__}: {e}"
+    for t in trabajos:                                   # el turno al que pertenece (para dibujar la fila)
+        t["en_turno"] = any(tt.get("_corre") == t["id"] for tt in u["turnos"])
+    trabajos = _agrupar(trabajos)
+    trabajos.sort(key=lambda t: (-(t["gpu"] + t["cpu"]), t["ini"]))
+    fin_todo = max([c["fin"] for c in cola] + [t["eta_fin"] or 0 for t in trabajos] + [0]) or None
+    serie = [x for x in st["serie"] if x[0] > desde][-900:]
+    d = dict(t=u["t"], ahora=ahora, ncpu=u["ncpu"], cpu=u["cpu"], ram=u["ram"], gpu=u["gpu"], vram_pct=u["vram_pct"],
+             trabajos=trabajos, cola=cola, fin_todo=fin_todo, serie=serie, error=st.get("error"),
+             recientes=[dict(r, etiqueta=_tapar(r.get("etiqueta") or "")) for r in st["recientes"] if ahora - r["fin"] < 900])
+    if not mini:
+        d.update(discos=u["discos"], red=u["red"],
+                 servicios=[dict(nombre=_tapar(s["nombre"]), cpu=s["cpu"], ram=s["ram"], gpu=s["gpu"], desde=round(s["desde"]),
+                                 video=s["video"]) for s in sorted(u["servicios"], key=lambda s: -(s["cpu"] * 50 + s["ram"] / 40))],
+                 otros=[dict(o, nombre=_tapar(o["nombre"])) for o in u["otros"]])
+    if hist:
+        d["historial"] = _resumen_hist(st, ahora)
+        d["uso"] = _uso_reciente(ahora - 26 * 3600)
+    st["resp"] = (clave, True, d)
+    return d
+
+
+# ======================================================================== hilo de fondo
+def _hilo():
+    """Mide siempre (2 s si alguien mira, 5 s si no). Siempre corre la versión vigente del módulo."""
+    while True:
+        st = P.__dict__.get("_MAQ") or {}
+        mirando = time.time() - st.get("pedido", 0) < 45
+        try:
+            P._v2()._maquina()._paso()
+        except Exception as e:                           # noqa: BLE001
+            st["error"] = f"{type(e).__name__}: {e}"
+        time.sleep(2 if mirando else 5)
+
+
+def asegurar_hilo():
+    st = _st()
+    if not (st["hilo"] and st["hilo"].is_alive()):
+        st["hilo"] = threading.Thread(target=_hilo, daemon=True, name="maquina-monitor")
+        st["hilo"].start()
+
+
+def get(h, ruta, arg):
+    if ruta == "/v2/maquina.js":
+        return h._enviar(200, open(JS, "rb").read(), "text/javascript; charset=utf-8", cache="no-cache")
+    if ruta == "/api/v2/maquina":
+        try:
+            desde = float(arg("desde", "0") or 0)
+        except ValueError:
+            desde = 0.0
+        d = datos(desde, arg("hist") == "1", arg("mini") == "1")
+        return h._enviar(200, json.dumps(d, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
+    return h._enviar(404, b"", "text/plain")
+
+
+if __name__ == "__main__":                               # prueba sin panel: dos lecturas y el resumen
+    import sys
+    sys.path.insert(0, AQUI)
+    import panel as _panel
+    import panel_v2 as _v2m
+    _v2m.P = _panel
+    _panel._V2.update(mod=_v2m, t=os.path.getmtime(os.path.join(AQUI, "panel_v2.py")))
+    P = _panel
+    _v2m._maquina = lambda: sys.modules[__name__]
+    _paso()
+    time.sleep(2)
+    _paso()
+    d = datos(hist=True)
+    print("CPU", d["cpu"]["uso"], "GPU", (d["gpu"] or {}).get("uso"), "RAM", (d["ram"] or {}).get("pct"))
+    for t in d["trabajos"]:
+        print("TRABAJA", t["icono"], t["etiqueta"], t["video"], t["cpu"], t["gpu"], t["fuente"], t["progreso"], t["eta_fin"])
+    for c in d["cola"]:
+        print("COLA", c["icono"], c["etiqueta"], c["video"], time.strftime("%H:%M", time.localtime(c["ini"])),
+              time.strftime("%H:%M", time.localtime(c["fin"])), (c["espera_a"] or {}).get("etiqueta"))
+    print("SERVICIOS", [s["nombre"] for s in d["servicios"]])
+    print("OTROS", [(o["nombre"], o["cpu"], o["ram"]) for o in d["otros"][:6]])
+    print("ERROR", d.get("error"))

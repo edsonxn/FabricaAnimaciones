@@ -310,6 +310,36 @@ le hace el video, SIEMPRE con el estilo y la voz de su canal **Amaya Vibes** (sc
 - Si algo falla: ¿responde `http://127.0.0.1:8795/`? (`python fab.py amaya`) · ¿la puerta y el túnel? (`python fab.py panel
   --remoto estado`) · en el teléfono, «dormida» = PC apagada o túnel caído.
 
+## Pestaña «⚡ Máquina» (3-dic-2026, pedido del usuario)
+En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, de TODOS los proyectos y sesiones a la vez.
+- **Archivos:** `nucleo/maquina.py` (medición + cola + historial; endpoints `/api/v2/maquina[?desde=t][&hist=1][&mini=1]` y
+  `/v2/maquina.js`, servidos por `panel_v2.get`) · `nucleo/panel_maquina.js` (la vista; inyecta su propio CSS) · en
+  `panel.html`: la tira `#maq-mini` (visible en todas las pestañas; clic = abre la pestaña) y la pestaña `#vista-maq`.
+  **Sin reiniciar el panel:** `panel_v2` recarga `maquina.py` cuando cambia su fecha, y el `.js` se lee en cada carga.
+- **Medición:** un hilo (`maquina-monitor`) cada 2 s si alguien mira y 5 s si no. Un «trabajo» = proceso de la fábrica
+  (python, ffmpeg, yt-dlp, node, blender, realesrgan) cuyo padre no lo es, más todos sus hijos; su tipo sale de la línea de
+  comandos (`TIPOS`: voz, selección, idioma, Whisper, render, montaje, fx, mezcla, final, reescalado, descargas…) y el video
+  de la línea o de la carpeta donde corre. CPU por diferencia de tiempos de proceso, RAM, GPU por proceso con
+  `nvidia-smi pmon` (en Windows no da VRAM por proceso). Lo de fondo (panel, Profeta, vigías, puentes) = «Servicios»; lo
+  ajeno (navegador, Claude, wow.export…) = «Otros programas». Las tandas de descargas/ffmpeg se agrupan en una tarjeta «×N».
+- **Cola:** sale de `nucleo/atlas3d/turno.py` (cada turno anota su estado en `nucleo/datos/maquina/cola/turno_<pid>.json`:
+  comandos, cuál corre, a quién espera) y de los `fab.py … voz/seleccionar` detenidos en el candado de voz. Se simula en
+  orden: lo que usa GPU espera a que acabe lo de GPU de otro video; cada renglón trae «empieza ≈ / dura ≈ / termina ≈» y a
+  quién espera.
+- **Tiempos:** tres fuentes, con su insignia: **medido** (avance real del render/voz que ya calcula el panel), **≈ N×**
+  (mediana de las veces anteriores del mismo tipo; por segundo de video en render/voz/mezcla…) y **a ojo** (`DEFECTO`, hasta
+  que haya historial). Si un trabajo pasa de lo típico, la barra se vuelve ámbar con «tarda más de lo normal +X». Todo se
+  recalcula en cada lectura.
+- **Datos** (privados, en `.gitignore`): `nucleo/datos/maquina/historial.jsonl` (un renglón por trabajo terminado de ≥ 8 s:
+  tipo, video, duración, CPU/GPU/RAM medias, espera) y `uso_AAAA-MM-DD.jsonl` (promedio por minuto de CPU/GPU/RAM/red).
+- **Vista:** titular en una frase · anillos CPU/GPU/RAM/VRAM con gráfica de 10 min · núcleos, discos y red · «¿Quién usa la
+  CPU/GPU?» · tarjetas de lo que corre (lleva / faltan / termina, palomita al acabar) · cinta de la cola · línea del tiempo
+  GPU/CPU/Red (1/3/8/24 h, lo pasado + lo que corre + lo que viene, con la curva de uso real detrás; las tandas seguidas se
+  juntan en un bloque «×N» y cada carril tiene tope de 4 filas) · «¿En qué se va el tiempo?» (7 días) · «Lo que terminó hoy».
+- **Nunca espera al escaneo de proyectos:** con la CPU al 100 % `estado()` tarda ~45 s; la Máquina usa el último que tenga el
+  panel y pide otro en segundo plano. El texto visible pasa por `agente_vivo.tapar` y no manda líneas de comandos crudas
+  (el panel remoto la reenvía).
+
 ## Pestaña «Canales» (8-oct-2026)
 El panel de estadísticas (`nucleo/estadisticas.py` + plantilla `nucleo/estadisticas.html`) vive dentro del panel como tercera pestaña: un `<iframe>` a `/canales`, que arma la misma plantilla con los datos de `canales/metricas/panel/<alias>.json` y los proyectos en producción. `python fab.py estadisticas` sigue generando la copia suelta (`canales/metricas/panel_canales.html`), sin botones que escriban.
 - **¿Qué canal se queda sin video?** (arriba): una fila por canal con sus videos programados sobre una línea de tiempo (14/30/60 días) y la fecha del primer hueco del ciclo sin video = último programado (o último público) + ciclo. Urgente ≤ 3 días, pronto ≤ 7. Filtros por urgencia y por canal (las fichas de arriba), orden, y clic en la fila para el detalle: programados, último publicado, siguientes huecos libres, privados sin fecha y proyectos en producción. Cálculo: `estadisticas.calendario()`; en consola, `python fab.py canales`. Además de la lectura de YouTube, cuenta lo

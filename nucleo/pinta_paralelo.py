@@ -40,8 +40,8 @@ Reglas para que salga IDÉNTICO al bucle de un proceso:
 Hilos: los hijos nacen con FAB_HILOS=1 y OpenCV/numba/BLAS/decodificador a 1 hilo (como nucleo/video_paralelo.py);
 x264 de cada tramo = núcleos/procesos − 1 hilos. Memoria: un hijo ≈ lo que use el montaje en un proceso (VideoCapture,
 fuentes…) × procesos; en modo cuadros, además ≈ 6 MB por cuadro 1080p en vuelo (tope `en_vuelo`). No lo corras junto a
-otro render: lánzalo con `turno.py` (y con `py -3.10`, no `python`, si lo lanzas desde la herramienta Bash: ver
-`docs/produccion_rapida.md` § 2).
+otro render: lánzalo con `turno.py` (para una PRUEBA sobre el video de otra sesión, `--yo prueba_<algo>`, no
+`--yo <v>`: así espera a su montaje real; ver `docs/produccion_rapida.md` § 3).
 
     python nucleo/pinta_paralelo.py --prueba     (autoprueba sintética: 1 vs 4 procesos en los dos modos)
 """

@@ -97,10 +97,11 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
 - **`chequeo` re-pasa Whisper por TODA la voz (≈ 9 min) si `voz/final` es más nuevo que `voz/idioma.json`.** Si tocas
   la voz (p. ej. silenciar un tramo de `voces_1`), corre `python nucleo/idioma_voz.py <v>` en segundo plano en ese
   momento, no justo antes del render.
-- **`turno.py` lanzado desde la herramienta Bash se salta la fila de llegada (visto el 4-dic, sin arreglar).** Imprime
-  «turno dentro de un trabajo que ya tiene la GPU: no hago cola por orden de llegada»: `heredado()` toma por un python la
-  línea de `bash.exe` que lo lanzó (contiene «python … turno.py»). Sigue esperando la GPU libre, pero se cuela delante de
-  turnos que llegaron antes. Rodeo: `py -3.10 nucleo/atlas3d/turno.py …` (y `py -3.10` en los comandos de dentro).
+- **`turno.py` lanzado desde la herramienta Bash se saltaba la fila de llegada (4-dic, ARREGLADO en `f54d3a2`).**
+  Imprimía «turno dentro de un trabajo que ya tiene la GPU: no hago cola por orden de llegada»: `heredado()` tomaba por
+  un python la línea de `bash.exe` que lo lanzó (contiene «python … turno.py»). Ahora solo cuentan los padres cuyo
+  EJECUTABLE es python; comprobado: desde Bash → no heredado (hace fila), dentro de un python con turno.py → heredado.
+  Si vuelves a ver ese mensaje lanzando un turno suelto, es este fallo otra vez.
 - **`--yo <v>` no cuenta como ocupado NADA con ese nombre**, tampoco el `montaje.py` de ese video que esté corriendo otra
   sesión. Para una prueba sobre un video ajeno usa una etiqueta propia (`--yo prueba_<algo>`): así espera al render real.
 - **Esperas:** `sleep` largo está bloqueado; usa Bash en segundo plano con `until …; do sleep 20; done` o `turno.py`.

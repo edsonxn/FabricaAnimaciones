@@ -898,6 +898,17 @@ def _control(st, snap):
 def accion(acc, ids):
     """Botones de la vista: prioridad / normal / pausar / seguir sobre trabajos de la fábrica (nunca otros procesos)."""
     st = _st()
+    if acc in ("sonidos", "probar_sonidos"):
+        import maquina_sonidos as MS
+        if acc == "sonidos":
+            on = bool(ids) and ids[0] == "on"
+            MS.guardar_ajustes(on=on)
+            if on:
+                _sonar("fin_cpu")
+            return dict(ok=True, on=on, msg="Sonidos prendidos: suenan en las bocinas de la PC" if on else "Sonidos apagados")
+        for nm, nv in (("inicio_cpu", 0), ("inicio_gpu", 0), ("fin_cpu", 0), ("fin_gpu", 0), ("todo_listo", 0)):
+            _sonar(nm, nv)
+        return dict(ok=True, msg="Inicio CPU · inicio GPU · fin CPU · fin GPU · todo listo")
     miem = st.get("miembros") or {}
     ids = [i for i in ids if i in miem] if acc != "normal" else ids
     if acc == "normal":
@@ -1243,12 +1254,52 @@ def _registrar(st, trabajos, esperas, turnos, ahora):
                 espera = round(j["ini"] - j["desde"], 1)
             rec = vivos[k] = dict(id=k, tipo=j["tipo"], etiqueta=j["etiqueta"], icono=j["icono"], video=j["video"], sub=j["sub"],
                                   parcial=j["parcial"], ini=j["ini"] if j["ini"] >= j["desde"] else j["desde"], n=0, cpu=0.0,
-                                  gpu=0.0, ram=0, escala=_escala(j["video"], proys), espera=espera)
+                                  gpu=0.0, ram=0, escala=_escala(j["video"], proys), espera=espera,
+                                  son=ahora - (j["ini"] if j["ini"] >= j["desde"] else j["desde"]) > 30)   # ya corría (panel recién abierto): sin sonido
         rec.update(n=rec["n"] + 1, cpu=rec["cpu"] + j["cpu"], gpu=rec["gpu"] + j["gpu"], ram=max(rec["ram"], j["ram"]), visto=ahora,
                    etiqueta=j["etiqueta"], sub=j["sub"])
+        if not rec.get("son") and ahora - rec["ini"] >= 4:              # suena al cumplir 4 s (los de un instante, no)
+            rec["son"] = True
+            ya = sum(1 for x in vivos.values() if x.get("son") and x is not rec)
+            _sonar("inicio_gpu" if j["tipo"] in GPU_TIPOS or j["gpu"] >= 12 else "inicio_cpu", ya)
     for k in [k for k in vivos if k not in vistos]:
         rec = vivos.pop(k)
-        _cerrar(st, rec, ahora if ahora - rec.get("visto", ahora) < 7 else rec["visto"])
+        fin = ahora if ahora - rec.get("visto", ahora) < 7 else rec["visto"]
+        _cerrar(st, rec, fin)
+        if rec.get("son") and fin - rec["ini"] >= MIN_REGISTRO:
+            quedan = sum(1 for x in vivos.values() if x.get("son"))
+            if not quedan and not turnos and not esperas:
+                _sonar("todo_listo")
+            else:
+                _sonar("fin_gpu" if rec["tipo"] in GPU_TIPOS or rec["gpu"] / max(1, rec["n"]) >= 12 else "fin_cpu", quedan)
+
+
+def _sonar(nombre, nivel=0):
+    """Sonido por las bocinas de la PC (nucleo/maquina_sonidos.py), si están prendidos en la vista."""
+    try:
+        import importlib
+        import maquina_sonidos as MS
+        mt = os.path.getmtime(MS.__file__)
+        if P.__dict__.get("_MAQ_SON_MT") != mt:          # nuevo o editado: la versión vigente y un reproductor nuevo
+            MS = importlib.reload(MS)
+            P.__dict__.pop("_MAQ_SON", None)
+        P.__dict__["_MAQ_SON_MT"] = mt
+        if not MS.ajustes().get("on", True):
+            return
+        rp = P.__dict__.get("_MAQ_SON")
+        if rp is None or not rp.hilo.is_alive():
+            rp = P.__dict__["_MAQ_SON"] = MS.Reproductor()
+        rp.tocar(nombre, nivel)
+    except Exception:                                    # noqa: BLE001  (sin numpy/bocinas: en silencio)
+        pass
+
+
+def _sonidos_on():
+    try:
+        import maquina_sonidos as MS
+        return bool(MS.ajustes().get("on", True))
+    except Exception:                                    # noqa: BLE001
+        return False
 
 
 def _cerrar(st, rec, fin):
@@ -1604,7 +1655,7 @@ def datos(desde=0.0, hist=False, mini=False):
                  claude=[dict(s, nombre=_tapar(s["nombre"]), ahora_h=(s["ahora_h"][0], _tapar(s["ahora_h"][1]), s["ahora_h"][2]) if s["ahora_h"] else None,
                               lanzo=[dict(x, etiqueta=_tapar(x["etiqueta"] or "")) for x in s["lanzo"]])
                          for s in u.get("sesiones") or []],
-                 procesos=u.get("procesos") or [], cpu_modo=u.get("cpu_modo"), prio=bool(st.get("prio")))
+                 procesos=u.get("procesos") or [], cpu_modo=u.get("cpu_modo"), prio=bool(st.get("prio")), sonidos=_sonidos_on())
     if hist:
         d["historial"] = _resumen_hist(st, ahora)
         d["uso"] = _uso_reciente(ahora - 26 * 3600)

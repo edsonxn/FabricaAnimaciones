@@ -76,6 +76,11 @@ css.textContent = `
 .mq-titular{font-size:17px;line-height:1.5;margin:0 0 var(--mq-gap);padding:12px 18px;border-radius:16px;
   background:linear-gradient(110deg,color-mix(in srgb,var(--run) 14%,var(--panel)),var(--panel) 60%);border:1px solid var(--line)}
 .mq-titular b{font-weight:650}
+.mq-top{display:flex;gap:10px;align-items:stretch;margin:0 0 var(--mq-gap)}.mq-top .mq-titular{flex:1;margin:0;min-width:0}
+.mq-son{display:flex;flex-direction:column;gap:6px;justify-content:center}
+.mq-son button{font:inherit;font-size:12.5px;padding:6px 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--txt);cursor:pointer;white-space:nowrap}
+.mq-son button.on{border-color:color-mix(in srgb,var(--ok) 60%,var(--line));background:color-mix(in srgb,var(--ok) 14%,var(--panel))}
+@media (max-width:640px){.mq-top{flex-direction:column}.mq-son{flex-direction:row}}
 .mq-titular .em{display:inline-block;animation:mqFlota 3s ease-in-out infinite}
 @keyframes mqFlota{50%{transform:translateY(-3px)}}
 .mq-hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.45fr) minmax(240px,1.25fr);gap:var(--mq-gap);margin-bottom:var(--mq-gap)}
@@ -386,7 +391,9 @@ mini.title = "Abrir la pestaña Máquina: qué hace la CPU y la GPU, la cola y c
 mini.addEventListener("click", () => { if (typeof pestana === "function") pestana("maq"); });
 const GAUGES = [["cpu", "CPU", 1], ["gpu", "GPU", 2], ["ram", "RAM", 3], ["vram", "VRAM", 4]];
 vista.innerHTML = `<div class="mq">
-  <div class="mq-titular" id="mq-tit">Midiendo la máquina…</div>
+  <div class="mq-top"><div class="mq-titular" id="mq-tit">Midiendo la máquina…</div>
+    <div class="mq-son"><button data-a="sonidos" data-ids="off" id="mq-son" title="Sonidos en las bocinas de la PC: uno al empezar y otro al terminar cada trabajo (distintos para CPU y GPU); el tono sube con cuantos más trabajen y «todo listo» cuando ya no queda nada">🔊 Sonidos</button>
+    <button data-a="probar_sonidos" title="Oír los 5 sonidos: inicio CPU, inicio GPU, fin CPU, fin GPU y todo listo">♪ Probar</button></div></div>
   <section class="mq-hero">
     ${GAUGES.map(([k, n]) => `<div class="caja mq-g" data-k="${k}"><div class="anillo">${anillo("")}<div class="v"><div><b>–<small>%</small></b><i>${n}</i></div></div></div><div class="s"></div><canvas></canvas><div class="ver">ver procesos ›</div></div>`).join("")}
     <div class="caja mq-g mq-tkc" data-k="tok" title="Tokens que procesan TODAS las sesiones de Claude Code de esta PC (con sus subagentes; la caché leída cuenta). El anillo es el límite de 5 horas del plan: la última lectura real + lo gastado desde entonces (≈ estimado).">
@@ -566,6 +573,12 @@ function pintaVista(conHist) {
   sesiones(d);
   tokens(d);
   if (M.pm) procesosPm();
+  if (d.sonidos != null) {
+    const sb = $("mq-son");
+    sb.classList.toggle("on", !!d.sonidos);
+    sb.dataset.ids = d.sonidos ? "off" : "on";
+    set(sb, null, d.sonidos ? "🔊 Sonidos" : "🔇 Sin sonidos");
+  }
   chips(d);
   if (conHist || !M.ganttT) { historial(); }
   gantt();

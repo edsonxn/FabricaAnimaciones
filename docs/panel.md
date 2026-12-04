@@ -375,6 +375,14 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   así que sobrevive a un reinicio del panel. La GPU no tiene prioridades: para dársela toda a una tarea, pausar las otras.
   Ojo: repartir la CPU no suma tiempo total (el trabajo es el mismo; con prioridad uno acaba antes y los demás después);
   lo que sí frena a todos es la RAM o la VRAM llenas.
+- **🔊 Sonidos** (4-dic, pedido del usuario: «saber por el oído cuánto se trabaja y cuánto se ha terminado»): por las
+  BOCINAS DE LA PC, desde el monitor del panel (suenan aunque la vista esté cerrada). `nucleo/maquina_sonidos.py` los
+  sintetiza con numpy (sin archivos de fuera; caché en `datos/maquina/sonidos/`) y los toca en fila con winsound:
+  inicio CPU (dos golpes de marimba), inicio GPU (barrido grave que sube + campanita), fin CPU (campanas do-mi-sol),
+  fin GPU (arpegio con destello) y «todo listo» (arpegio lento) cuando no queda ningún trabajo, turno ni espera. El
+  inicio suena a los 4 s de vida (los de un instante no) y sube 2 semitonos por cada trabajo que ya corría; el fin baja
+  según los que quedan y solo si duró ≥ 8 s; un trabajo que ya corría al abrir el panel no suena. Botón «🔊 Sonidos /
+  🔇 Sin sonidos» y «♪ Probar» junto al titular (`datos/maquina/sonidos.json`); lo que sonó queda en `sonidos.log`.
 - **🪙 Tarjeta «Límite 5 h / tokens»** (4-dic, pedido del usuario: el uso de Claude importa más que su CPU): 5.º medidor
   de la fila de arriba. Un hilo aparte (`maquina-tokens`) lee de TODOS los historiales de `~/.claude/projects/` (con
   `subagents/`) solo el `usage` de cada respuesta, el modelo, su id y la hora (regex sobre bytes, sin el texto) y guarda

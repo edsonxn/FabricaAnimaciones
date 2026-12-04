@@ -209,6 +209,36 @@ css.textContent = `
 .mq-det li em{font-style:normal;font-variant-numeric:tabular-nums}
 @keyframes mqFila{from{opacity:0;transform:translateY(-3px)}}
 .mq-pasos[hidden],.mq-det[hidden],.mq-np[hidden]{display:none}
+/* sesiones de Claude (4-dic-2026) */
+.mq-cl-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px}
+.mq-se{position:relative;padding:11px 13px 10px;border-radius:14px;background:var(--panel2);border:1px solid color-mix(in srgb,#d97757 45%,var(--line));
+  overflow:hidden;transition:opacity .5s,transform .5s}
+.mq-se::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:#d97757}
+.mq-se .c1{display:flex;align-items:center;gap:8px;min-width:0}
+.mq-se .bot{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-size:17px;background:color-mix(in srgb,#d97757 20%,transparent);
+  animation:mqBot 1.6s ease-in-out infinite}
+@keyframes mqBot{50%{transform:translateY(-2px) rotate(-6deg);box-shadow:0 0 0 4px color-mix(in srgb,#d97757 18%,transparent)}}
+.mq-se .nom{font-weight:650;font-size:14px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.mq-se .rel{flex:none;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;padding:2px 9px;border-radius:99px;background:color-mix(in srgb,#d97757 22%,transparent)}
+.mq-se .c2{font-size:12px;color:var(--mut);margin:2px 0 0 38px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mq-se .hace{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;align-items:baseline;min-width:0}
+.mq-se .hace i{font-style:normal;flex:none;font-size:11px;font-weight:700;padding:0 7px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
+.mq-se .hace span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mq-se .num{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.mq-se .num div{background:color-mix(in srgb,var(--panel) 70%,transparent);border-radius:9px;padding:4px 7px}
+.mq-se .num b{display:block;font-size:14px;font-variant-numeric:tabular-nums}.mq-se .num small{font-size:10.5px;color:var(--mut)}
+.mq-se .ctx{height:4px;border-radius:3px;background:var(--line);margin-top:3px;overflow:hidden}.mq-se .ctx i{display:block;height:100%;border-radius:3px;transition:width .6s}
+.mq-se .lz{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;font-size:11.5px}
+.mq-se .lz span{padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--panel) 70%,transparent);border:1px solid var(--line)}
+.mq-se .tn{display:flex;align-items:flex-end;gap:3px;height:22px;margin-top:8px}
+.mq-se .tn i{flex:1;max-width:26px;min-height:3px;border-radius:3px 3px 1px 1px;background:color-mix(in srgb,#d97757 55%,transparent)}
+.mq-se .tn i.ya{background:#d97757;animation:mqPaso 1.6s ease-in-out infinite}
+.mq-se .tn em{font-style:normal;font-size:10.5px;color:var(--mut);margin-left:6px;align-self:center;white-space:nowrap}
+.mq-cl-quietas{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.mq-cl-quietas .q{font-size:12px;padding:4px 10px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);color:var(--mut);max-width:100%;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mq-cl-quietas .q b{color:var(--txt);font-weight:600}
+@media (max-width:640px){.mq-cl-lista{grid-template-columns:1fr}.mq-se .num{grid-template-columns:repeat(2,1fr)}.mq-se .c2{margin-left:0}}
 .mq-tl .zoom{margin-left:auto;display:flex;gap:4px}
 .mq-tl .zoom button{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer;letter-spacing:0;text-transform:none}
 .mq-tl .zoom button.on{background:var(--txt);color:var(--bg);border-color:var(--txt)}
@@ -332,6 +362,10 @@ vista.innerHTML = `<div class="mq">
     <section class="caja"><h3>En cola <span class="n" id="mq-nc">0</span></h3><div id="mq-fin"></div><div class="mq-lista mq-cinta" id="mq-cola"></div>
       <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan en cada lectura: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
   </div>
+  <section class="caja mq-cl" style="margin-bottom:var(--mq-gap)"><h3>🤖 Sesiones de Claude <span class="n" id="mq-ncl">0</span>
+    <span class="m" id="mq-cl-res" style="text-transform:none;letter-spacing:0;font-weight:400"></span></h3>
+    <div class="mq-cl-lista" id="mq-cl"></div><div class="mq-cl-quietas" id="mq-cl-q"></div>
+    <div class="mq-nota">Cada sesión es un <b>claude.exe</b>: su CPU y RAM son las de sus procesos (bash, PowerShell, servidores). Lo que lanzó a la fábrica sale en «Lanzó» y se cuenta en «Trabajando ahora». <b>Contexto</b> = lo que la sesión carga en cada respuesta (más grande = más lenta y gasta más); <b>escribió</b> = tokens de salida del turno.</div></section>
   <section class="caja mq-tl" style="margin-bottom:var(--mq-gap)"><h3>Línea del tiempo <span class="m" style="text-transform:none;letter-spacing:0;font-weight:400">lo que corrió, lo que corre y lo que viene</span>
     <span class="zoom">${[1, 3, 8, 24].map(h => `<button data-mq-span="${h}" class="${h === M.span ? "on" : ""}">${h} h</button>`).join("")}</span></h3>
     <div class="mq-gantt" id="mq-gantt"></div></section>
@@ -484,6 +518,7 @@ function pintaVista(conHist) {
   reparto("gpu", d);
   trabajos(d);
   cola(d);
+  sesiones(d);
   chips(d);
   if (conHist || !M.ganttT) { historial(); }
   gantt();
@@ -511,6 +546,8 @@ function reparto(k, d) {
     segs.push({k: "j" + j.id, n: `${j.icono} ${j.etiqueta}${j.video ? " · " + j.video : ""}`, v, c: col(j.tipo), act: true, ic: j.icono});
     suma += v;
   }
+  const cl = (d.claude || []).reduce((s, x) => s + (k === "cpu" ? (x.cpu || 0) : 0), 0);    // sus procesos propios (lo que lanzó va en su trabajo)
+  if (cl >= 0.5) { segs.push({k: "claude", n: "Sesiones de Claude", v: cl, c: "#d97757", ic: "🤖"}); suma += cl; }
   const serv = (d.servicios || []).reduce((s, x) => s + (x[k] || 0), 0);
   if (serv >= 0.5) { segs.push({k: "serv", n: "Servicios de la fábrica", v: serv, c: "#6f7ca8", ic: "🛠️"}); suma += serv; }
   const otros = [...(d.otros || [])].sort((a, b) => (b[k] || 0) - (a[k] || 0));
@@ -673,6 +710,61 @@ function relojCola(e) {
   const k = c.items ? c.items.length : 1;
   const dura = k > 1 ? `${k} pasos ≈ <b>${corto(c.dur)}</b> <span class="paso">(≈ ${corto(c.dur / k)} c/u)</span>` : `dura ≈ <b>${corto(c.dur)}</b>`;
   html(e, ".t3", `empieza ≈ <b>${hhmm(c.ini)}</b> (${enCuanto(c.ini)}) · ${dura} · termina ≈ <b>${hhmm(c.fin)}</b>${ojo}`);
+}
+
+// ================================================================ sesiones de Claude (4-dic-2026)
+const tok = n => n >= 1e6 ? (n / 1e6).toFixed(2) + " M" : n >= 1000 ? Math.round(n / 1000) + " k" : String(n || 0);
+const COMPACTA = 350000;                                 // Claude Code compacta el hilo a los 350 mil (CLAUDE.md, 26-nov)
+function sesiones(d) {
+  const ss = d.claude || [];
+  const viva = s => s.estado === "busy" || (s.lanzo || []).length || s.cpu >= 5;
+  const vivas = ss.filter(viva).sort((a, b) => (b.estado === "busy") - (a.estado === "busy") || (a.turno_ini || 0) - (b.turno_ini || 0));
+  const quietas = ss.filter(s => !viva(s)).sort((a, b) => (b.desde_estado || 0) - (a.desde_estado || 0));
+  const nb = ss.filter(s => s.estado === "busy").length, ram = ss.reduce((x, s) => x + (s.ram || 0), 0);
+  set($("mq-ncl"), null, String(ss.length));
+  set($("mq-cl-res"), null, ss.length ? `${nb} trabajando · ${ss.length - nb} en reposo · ${gb(ram)} de RAM entre todas` : "");
+  const cont = $("mq-cl");
+  sync(cont, vivas, s => s.id, () => {
+    const e = document.createElement("article");
+    e.className = "mq-se";
+    e.innerHTML = `<div class="c1"><span class="bot">🤖</span><span class="nom"></span><span class="rel"></span></div><div class="c2"></div>
+      <div class="hace"></div><div class="num"></div><div class="lz"></div><div class="tn"></div>`;
+    return e;
+  }, (e, s) => {
+    e._s = s;
+    const busy = s.estado === "busy";
+    e.querySelector(".bot").style.animationPlayState = busy ? "running" : "paused";
+    set(e, ".nom", s.nombre);
+    e.querySelector(".nom").title = s.nombre;
+    html(e, ".c2", [s.carpeta && s.carpeta !== "FabricaAnimaciones" ? `📁 ${esc(s.carpeta)}` : "", s.modelo ? esc(s.modelo.replace(/^claude-/, "")) : "",
+      s.inicio ? `abierta desde ${new Date(s.inicio * 1000).toLocaleString("es-MX", {weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false})}` : ""].filter(Boolean).join(" · "));
+    const ctx = s.ctx || 0, pc = Math.min(100, ctx / COMPACTA * 100);
+    html(e, ".num", `<div title="Desde tu último mensaje"><b class="tt"></b><small>${busy ? "turno en curso" : "último turno"}</small></div>` +
+      `<div title="Herramientas que usó en el turno"><b>${s.herr || 0}</b><small>herramientas</small></div>` +
+      `<div title="Tokens de salida del turno (lo que escribió y pensó)"><b>${tok(s.salida)}</b><small>escribió</small></div>` +
+      `<div title="Contexto: lo que carga en cada respuesta. A los ${tok(COMPACTA)} se compacta solo"><b>${tok(ctx)}</b><small>contexto</small><div class="ctx"><i style="width:${pc.toFixed(1)}%;background:${tono(pc)}"></i></div></div>`);
+    const lz = (s.lanzo || []).map(x => `<span title="${x.cpu} % CPU · ${x.gpu} % GPU">${x.icono} ${esc(x.etiqueta || "")}${x.video ? " · " + esc(x.video) : ""}${x.cpu >= 1 ? ` <b>${Math.round(x.cpu)} %</b>` : ""}</span>`).join("");
+    html(e, ".lz", (lz ? `<span style="border:0;background:none;padding-left:0;color:var(--mut)">Lanzó:</span>${lz}` : "") +
+      `<span style="border:0;background:none;color:var(--mut)">CPU ${s.cpu} % · RAM ${gb(s.ram)} · ${s.n_proc} proc.</span>`);
+    const tn = [...(s.turnos || []).map(t => ({d: t[1] - t[0], ini: t[0], herr: t[3], sal: t[2]}))];
+    if (busy && s.turno_ini) tn.push({d: ahora() - s.turno_ini, ini: s.turno_ini, herr: s.herr, sal: s.salida, ya: true});
+    const mx = Math.max(60, ...tn.map(t => t.d));
+    const med = tn.filter(t => !t.ya).map(t => t.d).sort((a, b) => a - b);
+    html(e, ".tn", tn.map(t => `<i class="${t.ya ? "ya" : ""}" style="height:${Math.max(12, t.d / mx * 100).toFixed(0)}%" title="${hhmm(t.ini)} · ${reloj(t.d)} · ${t.herr} herramientas · ${tok(t.sal)} tokens${t.ya ? " (en curso)" : ""}"></i>`).join("") +
+      (med.length ? `<em>turnos recientes · el típico dura ${corto(med[Math.floor(med.length / 2)])}</em>` : ""));
+    relojSes(e);
+  });
+  html($("mq-cl-q"), null, quietas.map(s => `<span class="q" title="${esc(s.nombre)} · ${s.n_proc} procesos · contexto ${tok(s.ctx)}">💤 <b>${esc(s.nombre)}</b> · ${s.desde_estado ? "en reposo hace " + corto(ahora() - s.desde_estado) : "en reposo"} · ${gb(s.ram)}</span>`).join(""));
+}
+function relojSes(e) {
+  const s = e._s;
+  if (!s) return;
+  const busy = s.estado === "busy", t = ahora();
+  set(e, ".rel", busy ? (s.turno_ini ? "trabajando " + reloj(t - s.turno_ini) : "trabajando") : "esperando");
+  set(e, ".tt", s.turno_ini ? reloj((busy ? t : (s.ult || t)) - s.turno_ini) : "—");
+  const h = s.ahora_h;
+  html(e, ".hace", h ? `<i>${esc(h[0])}</i><span>${esc(h[1] || (busy ? "trabajando…" : ""))}</span><span style="flex:none;color:var(--mut)">· hace ${corto(t - h[2])}</span>` :
+    `<span style="color:var(--mut)">${busy ? "pensando…" : "sin herramientas en este turno"}</span>`);
 }
 
 function chips(d) {
@@ -866,7 +958,7 @@ function anim(now) {
         const o = e.querySelector(".orb");
         if (o) o.style.transform = `rotate(${a}deg)`;
       });
-      if (cuadro % 15 === 0) { vista.querySelectorAll(".mq-job").forEach(relojJob); vista.querySelectorAll(".mq-q").forEach(relojCola); }
+      if (cuadro % 15 === 0) { vista.querySelectorAll(".mq-job").forEach(relojJob); vista.querySelectorAll(".mq-q").forEach(relojCola); vista.querySelectorAll(".mq-se").forEach(relojSes); }
       if (Date.now() - M.ganttT > 5000) gantt();
     }
     if (cuadro % 30 === 0) tickMini(false);

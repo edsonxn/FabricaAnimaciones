@@ -23,6 +23,7 @@ uso_AAAA-MM-DD.jsonl (promedios por minuto de CPU, GPU, RAM, VRAM y red).
 Prueba sin panel: python nucleo/maquina.py
 """
 import collections
+import datetime
 import json
 import os
 import re
@@ -51,6 +52,15 @@ EPOCA_NT = 116444736000000000          # 1601 -> 1970 en unidades de 100 ns
 FABRICA = ("python", "pythonw", "ffmpeg", "ffprobe", "yt-dlp", "node", "blender", "realesrgan-ncnn-vulkan")
 NO_OTROS = ("", "idle", "system", "registry", "memory compression", "secure system", "system idle process")
 MIN_REGISTRO = 8                       # s: lo que dura menos no entra al historial (ffprobe, arranques)
+# Sesiones de Claude Code (4-dic-2026, pedido del usuario: «agregar los procesos de claude al panel… ver los cuellos de
+# botella»). Cada sesión es un claude.exe que deja su ficha en ~/.claude/sessions/<pid>.json (título, carpeta, busy/idle);
+# su historial ~/.claude/projects/<carpeta>/<sessionId>.jsonl da el turno en curso, herramientas, tokens y contexto.
+# Solo se leen los .json de fichas (los .key NO) y del historial solo tipos, horas, nombres de herramienta, su
+# «description» y el uso de tokens: nunca el texto de la conversación.
+CL_DIR = os.path.join(os.path.expanduser("~"), ".claude")
+CL_FICHAS = os.path.join(CL_DIR, "sessions")
+CL_PROYECTOS = os.path.join(CL_DIR, "projects")
+CL_COLA_INICIAL = 6 * 2 ** 20          # la primera vez, del historial solo los últimos 6 MB (los hay de 200 MB)
 
 # (clave, etiqueta, icono, regex). Se busca primero en los HIJOS del trabajo (así `fab.py <v> todo` cambia de tipo
 # según la etapa que corre) y luego en el proceso raíz. El orden importa.
@@ -272,6 +282,198 @@ def _leer(ruta, n=300):
         return ""
 
 
+# ======================================================================== sesiones de Claude
+def _fichas_claude(st):
+    """{pid: ficha} de ~/.claude/sessions/<pid>.json, releídas solo si cambian. Nunca abre los .key."""
+    cache = st.setdefault("cl_fichas", {})
+    out = {}
+    try:
+        nombres = os.listdir(CL_FICHAS)
+    except OSError:
+        return out
+    for n in nombres:
+        m = re.match(r"^(\d+)\.json$", n)
+        if not m:
+            continue
+        ruta = os.path.join(CL_FICHAS, n)
+        try:
+            mt = os.path.getmtime(ruta)
+        except OSError:
+            continue
+        c = cache.get(n)
+        if not c or c[0] != mt:
+            try:
+                with open(ruta, encoding="utf-8") as f:
+                    d = json.load(f)
+            except (OSError, ValueError):
+                continue
+            c = cache[n] = (mt, {k: d.get(k) for k in ("sessionId", "cwd", "startedAt", "procStart", "name", "status",
+                                                      "statusUpdatedAt", "kind", "entrypoint")})
+        out[int(m.group(1))] = c[1]
+    vivos = set(nombres)
+    for n in [k for k in cache if k not in vivos]:
+        cache.pop(n, None)
+    return out
+
+
+def _ts(s):
+    try:
+        return datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp()
+    except (TypeError, ValueError):
+        return None
+
+
+def _herr_corta(nombre):
+    """mcp__ccd_turn__update_plan → update_plan; Bash queda Bash."""
+    return nombre.split("__")[-1] if nombre.startswith("mcp__") else nombre
+
+
+def _linea_cl(c, d):
+    tipo = d.get("type")
+    if tipo not in ("user", "assistant") or d.get("isSidechain"):
+        return
+    t = _ts(d.get("timestamp"))
+    if t is None:
+        return
+    m = d.get("message") or {}
+    cont = m.get("content")
+    if tipo == "user":
+        if d.get("isMeta"):
+            return
+        real = isinstance(cont, str) or (isinstance(cont, list) and not any(isinstance(x, dict) and x.get("type") == "tool_result" for x in cont))
+        if real:                                         # mensaje nuevo: cierra el turno anterior
+            if c["turno_ini"] is not None and c["ult"] and c["ult"] > c["turno_ini"]:
+                c["turnos"].append((round(c["turno_ini"]), round(c["ult"]), c["salida"], c["herr"]))
+            c.update(turno_ini=t, salida=0, herr=0, ids=set(), ahora_h=None)
+        c["ult"] = t
+        return
+    c["ult"] = t
+    c["modelo"] = m.get("model") or c["modelo"]
+    u = m.get("usage") or {}
+    mid = m.get("id")
+    if u and mid not in c["ids"]:                        # el mismo mensaje se guarda en varios renglones (uno por bloque)
+        c["ids"].add(mid)
+        c["salida"] += int(u.get("output_tokens") or 0)
+        c["ctx"] = sum(int(u.get(k) or 0) for k in ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"))
+    if isinstance(cont, list):
+        for x in cont:
+            if isinstance(x, dict) and x.get("type") == "tool_use":
+                c["herr"] += 1
+                inp = x.get("input") if isinstance(x.get("input"), dict) else {}
+                c["ahora_h"] = (_herr_corta(str(x.get("name") or "")), str(inp.get("description") or "")[:100], t)
+
+
+def _transcripto(st, sid):
+    """Estado del historial de una sesión, leído por partes (desde donde se quedó la vez anterior)."""
+    tx = st.setdefault("cl_tx", {})
+    c = tx.get(sid)
+    if c is None or (not c["ruta"] and time.time() - c["buscado"] > 60):
+        ruta = None
+        try:
+            for dd in os.listdir(CL_PROYECTOS):
+                r = os.path.join(CL_PROYECTOS, dd, f"{sid}.jsonl")
+                if os.path.isfile(r):
+                    ruta = r
+                    break
+        except OSError:
+            pass
+        c = tx[sid] = dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, herr=0, ids=set(),
+                           ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12))
+    if not c["ruta"]:
+        return c
+    try:
+        tam = os.path.getsize(c["ruta"])
+    except OSError:
+        return c
+    saltar = False
+    if c["off"] is None or tam < c["off"]:
+        c["off"] = max(0, tam - CL_COLA_INICIAL)
+        saltar = c["off"] > 0                            # empezó a media línea
+    if tam == c["off"]:
+        return c
+    with open(c["ruta"], "rb") as f:
+        f.seek(c["off"])
+        data = f.read(min(tam - c["off"], 16 * 2 ** 20))
+    fin = data.rfind(b"\n")
+    if fin < 0:
+        return c
+    c["off"] += fin + 1
+    lineas = data[:fin + 1].split(b"\n")
+    for l in (lineas[1:] if saltar else lineas):
+        if l.strip():
+            try:
+                _linea_cl(c, json.loads(l))
+            except ValueError:
+                continue
+    return c
+
+
+def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas):
+    """Una entrada por sesión de Claude viva: su árbol de procesos (sin los trabajos de la fábrica, que van aparte y se
+    enlazan con `_ses`), lo que hace ahora y lo que lanzó."""
+    fichas = _fichas_claude(st)
+    ses = {}
+    for pid, f in fichas.items():
+        s = snap.get(pid)
+        if not s or base.get(pid) != "claude":
+            continue
+        try:
+            if abs(int(f.get("procStart") or 0) - s[4]) > 3e7:     # pid reutilizado: la ficha es de otro proceso
+                continue
+        except (TypeError, ValueError):
+            continue
+        ses[pid] = f
+
+    def de_quien(r):
+        x, n = padre(r), 0
+        while x is not None and n < 14:
+            if x in ses:
+                return x
+            x, n = padre(x), n + 1
+        return None
+
+    lanzo = collections.defaultdict(list)
+    for nombre, lista in listas:
+        for j in lista:
+            j["_ses"] = de_quien(j["pid"])
+            if j["_ses"]:
+                lanzo[j["_ses"]].append((nombre, j))
+    out = []
+    for pid, f in ses.items():
+        arbol, pila = [], [pid]
+        while pila:
+            x = pila.pop()
+            arbol.append(x)
+            pila.extend(h for h in hijos.get(x, ()) if h not in son_raiz)
+        cubiertos.update(arbol)
+        sid = f.get("sessionId") or str(pid)
+        try:
+            tx = _transcripto(st, sid)
+        except Exception:                                # noqa: BLE001  (un historial raro no tumba la vista)
+            tx = dict(turno_ini=None, ult=None, salida=0, herr=0, ctx=0, modelo=None, ahora_h=None, turnos=())
+        hijos_fab = []
+        for nombre, j in lanzo.get(pid, ()):
+            if nombre == "trabajo":
+                hijos_fab.append(dict(k="t", id=j["id"], icono=ICONO.get(j.get("tipo"), "⚙️"), etiqueta=j.get("etiqueta"),
+                                      video=j.get("video"), cpu=j.get("cpu", 0), gpu=j.get("gpu", 0)))
+            elif nombre == "turno":
+                hijos_fab.append(dict(k="c", id=j["id"], icono="⏳", etiqueta="turno de GPU", video=j.get("yo") or j.get("video"),
+                                      cpu=j.get("cpu", 0), gpu=j.get("gpu", 0)))
+            elif j.get("cpu", 0) >= 1:                   # ayudantes y servidores: solo si trabajan
+                hijos_fab.append(dict(k="s", id=j["id"], icono="🛠️", etiqueta=j.get("nombre"), video=j.get("video"),
+                                      cpu=j.get("cpu", 0), gpu=j.get("gpu", 0)))
+        out.append(dict(id=sid, pid=pid, nombre=f.get("name") or "Sesión sin título",
+                        carpeta=os.path.basename(str(f.get("cwd") or "").rstrip("\\/")), estado=f.get("status") or "",
+                        desde_estado=(f.get("statusUpdatedAt") or 0) / 1000, inicio=(f.get("startedAt") or 0) / 1000,
+                        cpu=round(sum(cpu_de(x) for x in arbol), 1), ram=round(sum(snap[x][2] for x in arbol) / 1048576),
+                        n_proc=len(arbol), turno_ini=tx["turno_ini"], ult=tx["ult"], salida=tx["salida"], herr=tx["herr"],
+                        ctx=tx["ctx"], modelo=tx["modelo"], ahora_h=tx["ahora_h"], turnos=list(tx["turnos"])[-8:], lanzo=hijos_fab))
+    vivos = {s["id"] for s in out}
+    for k in [k for k in st.get("cl_tx", {}) if k not in vivos]:
+        st["cl_tx"].pop(k, None)
+    return out
+
+
 def _estado_turnos():
     """{pid: estado} de los turnos que anotan su estado (turno.py desde el 3-dic-2026)."""
     out = {}
@@ -415,6 +617,11 @@ def _paso_dentro(st):
             sub = ("dentro de «todo»" + (" · " + sub if sub else ""))
         trabajos.append(dict(base_j, tipo=tipo, etiqueta=etiqueta, icono=ICONO.get(tipo, "⚙️"), sub=sub, ini=ini,
                              parcial=bool(_PARCIAL.search(texto))))
+    try:                                                 # sesiones de Claude: sus procesos salen de «Otros programas»
+        sesiones = _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos,
+                             (("trabajo", trabajos), ("turno", turnos), ("servicio", servicios), ("espera", esperas)))
+    except Exception as e:                               # noqa: BLE001
+        sesiones, st["error_cl"] = [], f"{type(e).__name__}: {e}"
     # el resto del equipo, agrupado por programa
     otros = {}
     for pid, s in snap.items():
@@ -454,7 +661,8 @@ def _paso_dentro(st):
     _minuto(st, ahora, cpu_tot, gpu, ram, vram, red)
     _registrar(st, trabajos, esperas, turnos, ahora)
     st["ultimo"] = dict(t=ahora, ncpu=ncpu, cpu=dict(uso=cpu_tot, nucleos=nucleos), ram=ram, gpu=gpu, vram_pct=vram, discos=discos,
-                        red=red, trabajos=trabajos, servicios=servicios, otros=otros, turnos=turnos, esperas=esperas, lock=lock_txt)
+                        red=red, trabajos=trabajos, servicios=servicios, otros=otros, turnos=turnos, esperas=esperas, lock=lock_txt,
+                        sesiones=sesiones)
     st["error"] = None
 
 
@@ -898,7 +1106,10 @@ def datos(desde=0.0, hist=False, mini=False):
         d.update(discos=u["discos"], red=u["red"],
                  servicios=[dict(nombre=_tapar(s["nombre"]), cpu=s["cpu"], ram=s["ram"], gpu=s["gpu"], desde=round(s["desde"]),
                                  video=s["video"]) for s in sorted(u["servicios"], key=lambda s: -(s["cpu"] * 50 + s["ram"] / 40))],
-                 otros=[dict(o, nombre=_tapar(o["nombre"])) for o in u["otros"]])
+                 otros=[dict(o, nombre="Claude (la app)" if o["nombre"] == "claude" else _tapar(o["nombre"])) for o in u["otros"]],
+                 claude=[dict(s, nombre=_tapar(s["nombre"]), ahora_h=(s["ahora_h"][0], _tapar(s["ahora_h"][1]), s["ahora_h"][2]) if s["ahora_h"] else None,
+                              lanzo=[dict(x, etiqueta=_tapar(x["etiqueta"] or "")) for x in s["lanzo"]])
+                         for s in u.get("sesiones") or []])
     if hist:
         d["historial"] = _resumen_hist(st, ahora)
         d["uso"] = _uso_reciente(ahora - 26 * 3600)

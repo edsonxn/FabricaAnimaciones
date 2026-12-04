@@ -348,6 +348,17 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   **Por el túnel** pregunta cada 5 s (local 2 s), el historial cada 90 s y nada con la pantalla apagada; cada lectura ~11 KB
   (~2 KB con gzip de la puerta). Requiere `python fab.py panel --remoto` encendido; ngrok gratis pide «Visit Site» con cada
   URL nueva (la app Android no).
+- **Cola agrupada** (4-dic): los pasos seguidos de un mismo `turno.py` van en UNA tarjeta («N pasos», barra de pasos y lista
+  plegable con la hora de cada uno). Un ayudante de sesión (script del scratchpad) con ≥ 10 % de CPU/GPU cuenta como
+  trabajo, no como servicio (tipo nuevo 🔎 OCR).
+- **🤖 Sesiones de Claude** (4-dic, pedido del usuario: ver cuellos de botella): una tarjeta por sesión de Claude Code que
+  trabaja o tiene algo lanzado; las que están en reposo, en una fila de pastillas. Datos: la ficha
+  `~/.claude/sessions/<pid>.json` (título, carpeta, busy/idle; los `.key` NUNCA se leen) y su historial
+  `~/.claude/projects/<carpeta>/<id>.jsonl`, leído por partes (la 1.ª vez solo los últimos 6 MB) y del que solo se toman
+  horas, nombre y `description` de las herramientas y tokens, nunca el texto. Muestra turno en curso, herramientas,
+  tokens escritos, contexto (barra contra los 350 mil en que compacta), CPU/RAM de su árbol de procesos, «Lanzó» (los
+  trabajos/turnos de la fábrica que salen de esa sesión) y la duración de sus últimos turnos. Sus procesos salen de «Otros
+  programas» y forman el segmento «Sesiones de Claude» de «¿Quién usa la CPU?»; la app de escritorio queda como «Claude (la app)».
 
 ## Pestaña «Canales» (8-oct-2026)
 El panel de estadísticas (`nucleo/estadisticas.py` + plantilla `nucleo/estadisticas.html`) vive dentro del panel como tercera pestaña: un `<iframe>` a `/canales`, que arma la misma plantilla con los datos de `canales/metricas/panel/<alias>.json` y los proyectos en producción. `python fab.py estadisticas` sigue generando la copia suelta (`canales/metricas/panel_canales.html`), sin botones que escriban.

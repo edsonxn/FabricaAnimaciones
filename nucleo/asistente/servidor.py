@@ -123,7 +123,7 @@ class Asistente(Acciones, Vista, Telefono):
         self.seq = 0
         self.corteza = Corteza(args.modelo, al_evento=self._evento_corteza, al_estado=self._aviso)
         self.invest = Investigador(args.investigador, al_terminar=self._fin_encargo, al_estado=self._aviso)
-        self.hilos = Hilos(al_terminar=self._fin_hilo, al_estado=self._aviso, maximo=args.hilos)
+        self.hilos = Hilos(al_terminar=self._fin_hilo, al_estado=self._aviso, maximo=args.hilos, al_sesion=self._al_sesion)
         self.hilos_enviado = None
         self.por_confirmar = None           # hilo / mensaje / detener propuesto por la corteza, esperando el «sí»
         self.pantalla_visible = False       # la página del Profeta está al frente en la tele
@@ -367,6 +367,34 @@ class Asistente(Acciones, Vista, Telefono):
         self.poner_estado("pensando")
         await self.enviar(self.info())
 
+    async def mensaje_sesion(self, valor):
+        """<<SESION_MENSAJE: sesión | texto>> (4-dic): las palabras de Edson a una sesión que él abrió en la app."""
+        destino, _, texto = valor.partition("|")
+        if not texto.strip():
+            self.pendientes.append(dict(tipo="sistema", texto="[SISTEMA] SESION_MENSAJE sin texto: pregúntale a Edson qué le digo."))
+            return
+        self._aviso(f"✉ a la sesión «{destino.strip()}»: {texto.strip()[:90]}")
+        _log_conv(quien="profeta", sesion_mensaje=destino.strip(), texto_enviado=texto.strip())
+        estado, det = await self.loop.run_in_executor(None, self.hilos.mensaje_sesion, destino, texto)
+        if estado == "enviado":
+            msg = (f"[SISTEMA] Mensaje entregado a la sesión «{det}». Cuando termine su turno te llega lo que contestó. "
+                   f"Dile a Edson en una frase que ya se lo pasaste.")
+        elif estado == "duda":
+            msg = f"[SISTEMA] No mandé nada: varias sesiones encajan ({det}). Pregúntale a Edson a cuál, en una frase."
+        else:
+            msg = f"[SISTEMA] No se pudo mandar el mensaje ({det}). Díselo a Edson en una frase, sin tecnicismos."
+        self._aviso(f"✉ {estado}: {det[:120]}")
+        self.pendientes.append(dict(tipo="sistema", texto=msg))
+        await self.enviar(self.info())
+
+    def _al_sesion(self, nombre, texto):
+        self.loop.call_soon_threadsafe(lambda: self.pendientes.append(dict(tipo="resultado", texto=(
+            f"[LA SESIÓN «{nombre}» CONTESTÓ TU MENSAJE] "
+            + (f"Su último mensaje: «{texto[-900:]}». Cuéntaselo a Edson en 1 a 3 frases; si pregunta algo, házsela tal cual "
+               f"y su respuesta mándala con otro <<SESION_MENSAJE>>." if texto else
+               "Terminó su turno sin texto. Dile a Edson que la sesión ya lo procesó.")))))
+        self._aviso(f"✉ la sesión «{nombre}» contestó")
+
     def _fin_hilo(self, h):
         self.loop.call_soon_threadsafe(lambda: asyncio.ensure_future(self.fin_hilo(h)))
 
@@ -521,6 +549,8 @@ class Asistente(Acciones, Vista, Telefono):
             self.cerrar_al_terminar = True
         elif tipo in ("HILO", "HILO_MENSAJE", "HILO_DETENER"):
             await self.proponer(tipo, valor)
+        elif tipo == "SESION_MENSAJE":
+            asyncio.ensure_future(self.mensaje_sesion(valor))
         elif tipo == "REINICIARME":
             asyncio.ensure_future(self.reiniciarme())
         elif tipo in ("AVANCE", "VER", "YOUTUBE", "FOTOS", "NO_MOLESTAR", "CERRAR_VIDEO", "MOVER_VIDEO"):

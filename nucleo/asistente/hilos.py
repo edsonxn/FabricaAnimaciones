@@ -58,6 +58,25 @@ MENSAJE = """[MENSAJE DE EDSON POR VOZ, vía el Profeta]
 
 (Recuerda: termina con 2 a 4 frases para que el Profeta se las lea; nada irreversible por voz.)"""
 
+# 4-dic-2026: mensajes a sesiones que Edson abrió en la app (no son hilos del Profeta). Van por el buzón entre sesiones de
+# Claude Code (herramienta SendMessage); un `claude -p` con haiku hace de cartero: busca la sesión con ListAgents y entrega.
+CARTA = """[Mensaje de Edson enviado desde el Profeta, su asistente de voz; él no está frente a esta ventana. Sus palabras: «{texto}»]
+Tómalo como una indicación de Edson para lo que estás haciendo. Lo irreversible (subir, publicar, programar, borrar)
+espera a que él lo confirme aquí en la computadora. Tu último mensaje de este turno el Profeta se lo cuenta a Edson:
+termina con 1 a 3 frases claras."""
+
+CARTERO = """Eres el cartero del Profeta. Usa ListAgents para ver las sesiones de Claude Code de esta PC y elige la que
+corresponde a «{destino}» (solo sesiones «interactive» abiertas; nunca las de Remote Control offline ni las «Profeta N»).
+Si hay UNA que encaja claramente, mándale con SendMessage (to = su nombre tal como lo lista ListAgents, con su [ref]
+si hay otra con el mismo nombre) este mensaje, palabra por palabra:
+
+{carta}
+
+Contesta SOLO una línea, sin nada más:
+ENVIADO: <nombre exacto de la sesión, sin el [ref]>
+DUDA: <2 a 4 candidatas separadas por « ; »>     (si varias encajan; no mandes nada)
+NO: <por qué>                                    (si ninguna encaja o falló el envío)"""
+
 
 def _exe():
     p = os.path.join(os.environ.get("APPDATA", ""), "npm", "node_modules", "@anthropic-ai", "claude-code", "bin", "claude.exe")
@@ -119,8 +138,11 @@ def _resumir_herramienta(c):
 
 
 class Hilos:
-    def __init__(self, al_terminar=None, al_estado=None, maximo=2):
+    def __init__(self, al_terminar=None, al_estado=None, maximo=2, al_sesion=None):
         self.al_terminar = al_terminar or (lambda h: None)
+        self.al_sesion = al_sesion        # (nombre, último texto) de una sesión de la app a la que se le escribió (4-dic)
+        self.vigiladas = {}               # sessionId -> sesión de la app esperando a que conteste
+        self.abiertas = []                # sesiones abiertas en la app (para que la corteza sepa a cuál escribir)
         self.al_estado = al_estado or (lambda t: None)
         self.maximo = maximo
         self.lock = threading.Lock()
@@ -195,6 +217,73 @@ class Hilos:
         self.al_estado(f"hilo #{n} retomado con tu mensaje")
         return None
 
+    def mensaje_sesion(self, destino, texto):
+        """Manda las palabras de Edson a una sesión ABIERTA en la app (no a un hilo). Devuelve (estado, detalle):
+        ("enviado", nombre) · ("duda", candidatas) · ("no", motivo). La respuesta de la sesión llega por al_sesion()."""
+        prompt = CARTERO.replace("{destino}", destino.strip()).replace("{carta}", CARTA.replace("{texto}", texto.strip()))
+        try:
+            r = subprocess.run([_exe(), "-p", "--model", "haiku", "--strict-mcp-config", "--setting-sources", "",
+                                "--tools", "ToolSearch,ListAgents,SendMessage",
+                                "--allowedTools", "ToolSearch", "ListAgents", "SendMessage", "--output-format", "json"],
+                               input=prompt, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                               cwd=DATOS, env=_entorno(), timeout=150,
+                               creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+            res = (json.loads(r.stdout or "{}").get("result") or "").strip()
+        except (ValueError, subprocess.SubprocessError) as e:
+            return "no", f"el cartero falló ({e})"
+        m = re.search(r"^\W*(ENVIADO|DUDA|NO)\W*:\s*(.+?)\s*$", res, re.M)   # haiku a veces agrega texto después
+        if not m:
+            return "no", "respuesta rara del cartero: " + res[:160]
+        tipo, det = m.group(1).upper(), m.group(2).strip()
+        if tipo == "ENVIADO":
+            nombre = re.sub(r"\s*\[[0-9a-f]{4,}\]\s*$", "", det)
+            cands = [s for s in sesiones() if s.get("kind") == "interactive" and (s.get("name") or "") == nombre]
+            if len(cands) == 1:                   # se vigila para contarle a Edson lo que conteste
+                sid = cands[0].get("sessionId")
+                ruta = _transcript(sid, cands[0].get("cwd") or RAIZ)
+                try:
+                    with open(ruta, encoding="utf-8", errors="replace") as f:
+                        leidas = sum(1 for _ in f)
+                except (OSError, TypeError):
+                    leidas = 0
+                with self.lock:
+                    self.vigiladas[sid] = dict(nombre=nombre, cwd=cands[0].get("cwd") or RAIZ, t=time.time(),
+                                               visto_ocupada=False, leidas=leidas)
+            return "enviado", nombre
+        return ("duda" if tipo == "DUDA" else "no"), det
+
+    def _revisar_vigiladas(self, por_sesion):
+        """Sesiones de la app a las que se les mandó algo: al terminar su turno, su último texto va a la corteza."""
+        with self.lock:
+            for sid, v in list(self.vigiladas.items()):
+                s = por_sesion.get(sid)
+                if s is not None and s.get("status") == "busy":
+                    v["visto_ocupada"] = True
+                    continue
+                if time.time() - v["t"] > 1800 or s is None:
+                    self.vigiladas.pop(sid, None)           # no lo tomó en 30 min o se cerró
+                    continue
+                if not v["visto_ocupada"]:
+                    continue
+                texto = ""
+                try:
+                    with open(_transcript(sid, v["cwd"]), encoding="utf-8", errors="replace") as f:
+                        lineas = f.readlines()
+                except (OSError, TypeError):
+                    lineas = []
+                for ln in lineas[v["leidas"]:]:
+                    try:
+                        o = json.loads(ln)
+                    except ValueError:
+                        continue
+                    if o.get("type") == "assistant" and not o.get("isSidechain"):
+                        for c in (o.get("message") or {}).get("content") or []:
+                            if isinstance(c, dict) and c.get("type") == "text" and c.get("text", "").strip():
+                                texto = c["text"].strip()
+                self.vigiladas.pop(sid, None)
+                if self.al_sesion:
+                    threading.Thread(target=self.al_sesion, args=(v["nombre"], texto), daemon=True).start()
+
     def detener(self, n):
         h = self.hilo(n)
         if not h:
@@ -241,6 +330,11 @@ class Hilos:
         mios = {h.get("sesion") for h in self.reg}
         self.otras = [s.get("name") or s.get("sessionId", "")[:8] for s in todas
                       if s.get("status") == "busy" and s.get("sessionId") not in mios]
+        abiertas = sorted((s for s in todas if s.get("kind") == "interactive" and s.get("sessionId") not in mios
+                           and s.get("name")), key=lambda s: -int(s.get("startedAt") or 0))
+        self.abiertas = [(s["name"], s.get("status") == "busy") for s in abiertas]
+        if self.vigiladas:
+            self._revisar_vigiladas(por_sesion)
         terminados = []
         with self.lock:
             for h in self.trabajando():
@@ -280,7 +374,7 @@ class Hilos:
                     self.revisar()
                 except Exception as e:                     # nunca tumbar al Profeta por esto
                     self.al_estado(f"hilos: {e}")
-                time.sleep(cada if self.trabajando() else 30)   # sin hilos: solo ver quién más trabaja
+                time.sleep(cada if (self.trabajando() or self.vigiladas) else 30)   # sin hilos: solo ver quién más trabaja
         threading.Thread(target=bucle, daemon=True).start()
 
     # ------------------------------------------------------------------ para la corteza y la tele
@@ -297,6 +391,11 @@ class Hilos:
                               f"{h.get('pasos', 0)} pasos; su último mensaje: «{fin}»")
         if self.otras:
             lineas.append("- Otras sesiones de Claude Code trabajando ahora en la PC: " + "; ".join(self.otras[:6]))
+        if self.abiertas:
+            lineas.append("- Sesiones ABIERTAS en la app (puedes escribirles con SESION_MENSAJE; la más nueva primero): "
+                          + "; ".join(n for n, _ in self.abiertas[:30]))
+        if self.vigiladas:
+            lineas.append("- Esperando que contesten tu mensaje: " + "; ".join(v["nombre"] for v in self.vigiladas.values()))
         return "\n".join(lineas) if lineas else "- Ningún hilo abierto."
 
     def para_pantalla(self):

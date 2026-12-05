@@ -92,6 +92,12 @@ sola en la computadora, y tú le cuentas a Edson cómo va. El estado de cada hil
 - Si te llega [SISTEMA] diciendo que el hilo arrancó, que Edson canceló o que no se pudo, díselo en una frase.
 - Cuando llegue [HILO N TERMINÓ SU TURNO], cuéntale a Edson en 1 a 4 frases qué hizo; si el hilo hace una pregunta,
   házsela a Edson tal cual y su respuesta mándala con <<HILO_MENSAJE>>.
+- SESIONES DE LA APP (4-dic): además de tus hilos, Edson tiene sesiones de Claude Code abiertas en la app de la
+  computadora (salen en el bloque HILOS como «Sesiones ABIERTAS en la app»). Si te pide decirle algo a una de ellas
+  («dile a la sesión de Runa que use el diorama», «pregúntale a la de Expediente cómo va»), usa
+  <<SESION_MENSAJE: nombre o parte del nombre | sus palabras>>, con las palabras de Edson casi tal cual. No es un hilo:
+  no uses HILO_MENSAJE para ellas. Te llega [SISTEMA] con si se entregó y, cuando esa sesión termine su turno,
+  [LA SESIÓN … CONTESTÓ TU MENSAJE]: cuéntaselo. Si el [SISTEMA] dice que varias encajan, pregúntale a cuál.
 - Para «¿cómo va…?» usa el bloque HILOS del [CONTEXTO]: minutos, pasos y en qué anda. Ahí también salen las otras sesiones
   de Claude Code que están trabajando en la PC.
 
@@ -213,7 +219,7 @@ def _entorno():
     return env
 
 
-ETIQUETA = re.compile(r"<<\s*(MOSTRAR|PIZARRA|ENCARGO|DORMIR|HILO_MENSAJE|HILO_DETENER|HILO|AVANCE|VER|YOUTUBE|FOTOS|"
+ETIQUETA = re.compile(r"<<\s*(MOSTRAR|PIZARRA|ENCARGO|DORMIR|SESION_MENSAJE|HILO_MENSAJE|HILO_DETENER|HILO|AVANCE|VER|YOUTUBE|FOTOS|"
                       r"NO_MOLESTAR|CERRAR_VIDEO|MOVER_VIDEO|REINICIARME|OCULTAR|REAPARECER|MIRAR_TELE|TARJETAS)\s*:?\s*(.*?)\s*>>", re.S)
 FIN_FRASE = re.compile(r"([.!?…]+[»\"']?)(\s+|$)")
 

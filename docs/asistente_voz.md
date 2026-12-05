@@ -252,3 +252,19 @@ investigador sonnet, hilos = sesiones de Claude Code): la app es otro cliente co
   en ~40 s y luego solo lo que cambió, antes de cada consulta (búsqueda ≈ 0,5 s). Probado: «¿qué voz quedó para
   Warcraft y por qué?» → respuesta correcta con fecha en 21 s.
 - Estrenar cambios: «Profeta, reiníciate», o matar `fab.py asistente` y volver a lanzarlo `--callado --no-abrir`.
+
+## Escribirles a las sesiones de la app (4-dic-2026, pedido de Edson)
+Además de sus hilos, el Profeta le pasa recados a las sesiones de Claude Code que Edson abrió en la app de la computadora:
+«Profeta, dile a la sesión de Runa que use el diorama».
+- La corteza ve en el bloque HILOS las «Sesiones ABIERTAS en la app» (`claude agents --json --all`, kind `interactive`) y
+  pone `<<SESION_MENSAJE: nombre o parte | palabras de Edson>>`.
+- `hilos.py: mensaje_sesion` lanza un `claude -p` con haiku de «cartero» (herramientas ToolSearch, ListAgents y SendMessage,
+  el buzón entre sesiones de Claude Code): busca la sesión, entrega la carta (`CARTA`: son palabras de Edson vía el
+  Profeta, nada irreversible sin su OK aquí, terminar con 1 a 3 frases) y contesta `ENVIADO`/`DUDA`/`NO`. Si varias encajan
+  (p. ej. tres «Buenos días»), no manda nada y la corteza pregunta a cuál. ~13 s por envío, cupo del plan.
+- La sesión queda vigilada (`vigiladas`): cuando pasa por «trabajando» y vuelve a «idle», su último texto llega a la corteza
+  como `[LA SESIÓN … CONTESTÓ TU MENSAJE]` y el Profeta se lo cuenta a Edson. Si no lo toma en 30 min, se suelta.
+- La sesión que recibe lo trata como mensaje de otra sesión: lo usa para su trabajo, pero puede pedir confirmación en su
+  ventana para algo grande. No se detienen ni cierran sesiones de la app desde el Profeta.
+- Probado: por `/api/texto`, «dile a la sesión del tono relajado que…» → entregado en 13 s; «la de Buenos días» → DUDA con
+  las 3 candidatas, sin enviar.

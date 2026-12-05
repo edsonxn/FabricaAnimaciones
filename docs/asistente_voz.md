@@ -94,6 +94,9 @@ Supuestos: el Profeta habla ~900 caracteres por minuto de voz y, en una plática
 ## Siguientes mejoras posibles
 - Medir la latencia real de la corteza con haiku y, si pasa de ~2 s, bajar el prompt o probar `--effort low`.
 - App propia en el celular (mantén para hablar + ✋ + texto de lo que entendió) en lugar de WO Mic.
+- PENDIENTE (4-dic, Edson: «ahorita no»): el teléfono oyó audio de fondo (serie/juego) de 18:10 a 18:24 y cada frase lo
+  mantuvo despierto; la corteza leyó «cuchilla» y repitió alertas de crisis 15 min (gasto de voz). Idea: por el teléfono
+  atender solo con «Profeta» u orbe, sin ventana de 150 s; descartar frases sin sentido seguidas.
 - Modo «premium» con ElevenLabs Agents para interrumpir a media frase con audífonos.
 - Que el Profeta avise solo cuando termine un render o una subida (escuchar `fab.py avisar`).
 

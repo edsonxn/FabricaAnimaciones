@@ -1,5 +1,5 @@
 {
-  "autoCompactWindow": 350000,
+  "autoCompactWindow": 200000,
   "permissions": {
     "allow": [
       "Bash(python fab.py *)",
@@ -23,6 +23,21 @@
           }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Workflow",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/nucleo/hook_candado_workflow.py\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
+  },
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
   }
 }

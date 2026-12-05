@@ -777,3 +777,26 @@ Palabras del usuario: «debes seguir la referencia del kit, pero no limitarte a 
 - **Qué cambia:** solo cómo le hablo A ÉL en el chat (respuestas, avisos, resúmenes, preguntas): español mexicano coloquial, tuteo, humor, sarcasmo ligero, carrilla de compa cuando algo sale mal (incluido burlarme de mis propios errores), cero tono de oficina ni de manual.
 - **Qué NO cambia:** la calidad y el rigor: datos exactos, comandos exactos, errores reportados tal cual, reglas de oro intactas; el chiste nunca sustituye la información ni la esconde. Si hay algo serio (pérdida de datos, dinero, disco fallando, una decisión importante), primero lo claro y luego, si cabe, el chiste. Breve: el humor va en una frase, no en párrafos.
 - **No aplica al contenido de los videos:** guiones, voz, títulos, descripciones, comentarios públicos y textos para terceros (Daniel Cervantes, socios, Facebook) siguen el estilo de su canal/proyecto. Tampoco a los avisos por voz/tele (`avisar`, el Profeta), que siguen como estén configurados salvo que él lo pida.
+
+
+### R56 · CANDADOS DE CUOTA EN LA CONFIGURACIÓN, NO SOLO EN EL TEXTO (5-dic-2026, TODOS los proyectos de la Fábrica)
+
+Medición del 5-dic sobre las transcripciones (semana del 1-dic, 95 % de la cuota con 3 días por delante):
+- El 3-dic (flujos por paso) fue el 57 % de la semana: 45 000 llamadas contra 8-10 mil de un día normal.
+- Del 78 % al 95 % (4-dic 16:50 → 5-dic): el 83 % lo gastó un solo hilo (er_lugares_pisaste) y la mayor parte fueron 3 flujos que corrieron a pesar de R52 enmienda 4-dic: `disenar-tomas-3d` 91M de peso (2 676 llamadas), `animaciones-nuevas` 26M y `investigar-video` 15M, TODOS en Opus. Calculo ≈ 13 puntos de la semana en una noche.
+- Sonnet + Haiku < 2 % del gasto: los subagentes ignoraban la regla de modelo de R54.
+- Contexto del hilo: mediana de 210 mil por llamada; 32 % de las llamadas > 250 mil; ~90 mil de base (31 mil eran conectores MCP).
+- 2 561 comandos de vigilar logs/renders (cada uno relee todo el contexto).
+
+Lo que queda como CONFIGURACIÓN (manda sobre la memoria de Claude):
+1. `.claude/settings.json` → `env.CLAUDE_CODE_SUBAGENT_MODEL = "sonnet"`: todo subagente sin `model` va en Sonnet; Opus solo pasando `model: "opus"` (guion, tomas 3D, código, identidad de imágenes); `haiku` para contar/listar.
+2. Hook `PreToolUse` del Workflow (`nucleo/hook_candado_workflow.py`): solo pasa `investigar-video` o un flujo que el usuario NOMBRE en su último mensaje; lo demás se bloquea y se hace en el hilo.
+3. `autoCompactWindow` 350 000 → 200 000 (sustituye el número de §R01 «Hilo con dieta» del 26-nov; el hook PreCompact y los checkpoints de ESTADO.md siguen).
+4. `~/.claude/settings.json` → `effortLevel` xhigh → `high` (lo que ya pedía R52: alto; EXTRA solo en guion, tomas 3D y revisión final del MASTER, subiéndolo en esa sesión).
+5. Conectores Gmail, Nexlev, Google Calendar, vidIQ y Google Drive APAGADOS en la cuenta (interruptor, no «Desconectar»); se prenden desde el menú + solo cuando hacen falta (vidIQ/Nexlev en investigación).
+
+Conducta (no se puede candar, se cumple):
+- CERO vigilancia: render, `fx`, `chequeo`, `mezcla`, `video_paralelo` siempre en segundo plano (`run_in_background`) con aviso al terminar; nunca `tail`/`sleep` en bucle. `chequeo` nunca con timeout de primer plano (el 5-dic murió a los 10 min).
+- Varios `grep` de reglas en UN comando.
+- Arreglos con `rehacer_tramos.py`/`video --tramo` siempre (1,1 min contra re-render desde 560 s).
+Pendiente (tras el reinicio del 8-dic): detectores de diorama en `nucleo/atlas3d/chequeo.py` (relieve de alta frecuencia, cuencas hondas, agua por color) y suavizado por defecto en `preparar_er.py`; Runa con 4-5 tomas Atlas en vez de 8.

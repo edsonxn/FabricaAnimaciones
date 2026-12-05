@@ -171,6 +171,8 @@ def correr(video, etapa, extra):
         r = subprocess.run(cmd, cwd=carpeta, env=env)
     if r.returncode != 0:
         sys.exit(f"La etapa '{etapa}' falló (código {r.returncode}).")
+    if etapa == "verificar" and not extra:   # 4-dic-2026 (RGC §R52): negros/congelados/franjas en el MASTER, sin tokens; solo avisa
+        subprocess.run([sys.executable, os.path.join(NUCLEO, "detectores.py"), video, "--master"], env=env)
 
 
 def todo(video):

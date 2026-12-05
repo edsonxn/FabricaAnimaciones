@@ -1,7 +1,7 @@
 export const meta = {
   name: 'revisar-antes-de-render',
   description: 'Revisión LIGERA antes del render del MASTER (4-dic): 3 lentes en Sonnet, solo lo que notaría el espectador (dato/imagen/clip equivocado, cara tapada, protagonista que no sale, sonido nombrado, comentario repetido); sin acabados ni papeleo',
-  whenToUse: 'Con efectos.py listo y antes de `fab.py <v> video`/`final`, cualquier canal; args = {video}',
+  whenToUse: 'APAGADO 4-dic-2026 (RGC §R52): NO lanzar por tu cuenta; solo si el usuario lo pide por nombre. En su lugar: `fab.py <v> chequeo` (con detectores de negro/congelado/franjas + hoja). Antes: Con efectos.py listo y antes de `fab.py <v> video`/`final`, cualquier canal; args = {video}',
   phases: [
     { title: 'Lentes', detail: '3 revisiones en Sonnet; cada una comprueba su evidencia antes de reportar', model: 'sonnet' },
   ],

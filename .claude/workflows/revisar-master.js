@@ -1,7 +1,7 @@
 export const meta = {
   name: 'revisar-master',
   description: 'Revisión LIGERA del MASTER antes de subir (4-dic): 3 lentes en Sonnet: negros/congelados/barras/cosas ajenas detectados con ffmpeg, citas y sonidos nombrados con Whisper sobre la mezcla FINAL (+ citas_audio.mp3), y datos de publicación',
-  whenToUse: 'args = {video, parte?}. parte "adelantado" = audio + publicación, en cuanto hay mezcla (audio/final.wav) y MIENTRAS se renderiza; parte "imagen" = solo imagen, al salir el MASTER; sin parte = las tres tras `final` + `verificar`',
+  whenToUse: 'APAGADO 4-dic-2026 (RGC §R52): NO lanzar por tu cuenta; solo si el usuario lo pide por nombre. En su lugar: `fab.py <v> verificar` (corre detectores --master + hoja) y la revisión final del hilo en esfuerzo extra. Antes: args = {video, parte?}. parte "adelantado" = audio + publicación, en cuanto hay mezcla (audio/final.wav) y MIENTRAS se renderiza; parte "imagen" = solo imagen, al salir el MASTER; sin parte = las tres tras `final` + `verificar`',
   phases: [
     { title: 'Lentes', detail: 'imagen · audio · publicación, en Sonnet; cada una comprueba su evidencia', model: 'sonnet' },
   ],

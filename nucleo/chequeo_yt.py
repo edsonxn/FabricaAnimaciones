@@ -378,6 +378,11 @@ def main():
     fuentes()
     idioma(carpeta)
     texto_clips(carpeta)
+    try:   # 4-dic-2026 (RGC §R52): negros, congelados y franjas en los clips, sin tokens (en lugar de revisar-antes-de-render)
+        import detectores
+        detectores.informe(carpeta)
+    except Exception as e:
+        print(f"(no pude correr los detectores de negro/congelado/franjas: {e})")
     try:   # REGLA DE ORO 26-nov-2026: ningún comentario se usa dos veces (ni en pantalla ni en la voz)
         import comentarios
         print("\n== Comentarios repetidos ==")

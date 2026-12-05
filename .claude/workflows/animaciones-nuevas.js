@@ -1,7 +1,7 @@
 export const meta = {
   name: 'animaciones-nuevas',
   description: 'R48: ≥ 3 animaciones NUEVAS por video: buscar los momentos del guion donde una animación cuenta mejor el dato, proponer diseños en paralelo, juez anti-repetición y programarlas en el kit del canal',
-  whenToUse: 'Al planear los efectos de un video (antes de fx), cualquier canal; args = {video, alias, n?}',
+  whenToUse: 'APAGADO 4-dic-2026 (RGC §R52): NO lanzar por tu cuenta; solo si el usuario lo pide por nombre. En su lugar: el hilo principal (≥ 3 animaciones nuevas, §R48). Antes: Al planear los efectos de un video (antes de fx), cualquier canal; args = {video, alias, n?}',
   phases: [
     { title: 'Momentos', detail: 'dónde del guion hace falta una forma nueva de mostrar el dato' },
     { title: 'Propuestas', detail: 'un diseñador por momento' },

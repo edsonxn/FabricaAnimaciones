@@ -1,7 +1,7 @@
 export const meta = {
   name: 'disenar-tomas-3d',
   description: 'Kit Atlas 3D: un director por cada 2 tomas contiguas dirige la escena frase por frase (estilo Azeroth Mapped Out) y escribe su código; un crítico busca composiciones repetidas; se ajusta lo que rompe reglas',
-  whenToUse: 'Al llegar a las tomas 3D de mapa de un video (cualquier canal con mapas de juego); args = {video, tomas:[{id, idea?, actual?}], voz?, previos?, revisor?, porDirector?}',
+  whenToUse: 'APAGADO 4-dic-2026 (RGC §R52): NO lanzar por tu cuenta; solo si el usuario lo pide por nombre. En su lugar: el hilo principal en esfuerzo extra. Antes: Al llegar a las tomas 3D de mapa de un video (cualquier canal con mapas de juego); args = {video, tomas:[{id, idea?, actual?}], voz?, previos?, revisor?, porDirector?}',
   phases: [
     { title: 'Diseño', detail: 'un director por cada 2 tomas contiguas: voz → escena + código para atlas/tomas.py' },
     { title: 'Revisión', detail: '(opcional, args.revisor) API del kit, palabras, coordenadas' },

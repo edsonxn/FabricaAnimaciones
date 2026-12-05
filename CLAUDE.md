@@ -1,6 +1,6 @@
 # Fábrica de Animaciones — guía para Claude Code
 
-Pipeline propio (Python, todo local) que produce videos animados 2D con narración, música y efectos sincronizados. El usuario habla español: responde en español. Usa `python fab.py ...` desde `C:\FabricaAnimaciones`.
+Pipeline propio (Python, todo local) que produce videos animados 2D con narración, música y efectos sincronizados. El usuario habla español: responde en español. **Tono con él (4-dic): relajado, divertido y sarcástico, como un compa; el rigor y los datos no se tocan; los videos siguen el estilo de su canal (RGC §R55).** Usa `python fab.py ...` desde `C:\FabricaAnimaciones`.
 **Este archivo = una línea por regla, con su fecha.** El texto íntegro de cada una está en `docs/reglas_globales_completas.md` (= **RGC**), sección `### Rnn` / `### Cnn`: `grep -n -A3 '### R18' docs/reglas_globales_completas.md`. Ninguna regla se borra: se resume aquí y el detalle se mueve allá (18-nov-2026). Antes de aplicar una regla en su paso (voz, comentarios, miniatura, subida…), lee su sección.
 
 ## Arranque y sesiones

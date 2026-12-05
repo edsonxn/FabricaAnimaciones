@@ -209,3 +209,9 @@ subagentes, no que se salten.
 |---|---|---|---|---|---|---|---|
 | 3-dic-2026 | wow_bandas_9dic | 29 min | 248 | 70 s | 39 min (4 a la vez, 9 piezas a mano) | 8 min (+3 min de espera en `turno.py` por Whisper de otra sesión) | 1.er intento sin límite de hilos: 26 min perdidos a ~9 cuadros/s; con `FAB_HILOS`: 4 tramos sanos 33 min, Overgear (435-580 s) partido en 4 piezas; otra sesión con OCR -j 4 y un render 3D a la vez |
 | 4-dic-2026 | wow_bandas_9dic (arreglos tras revisar-master) | 29 min | 9 arreglos | 2 min + mezcla 4 min | **198 s redibujados en ~9 min** con `rehacer_tramos.py` (8 rangos a 4 a la vez = 5,9 min + 1 rango de 22 s = 2,1 min) en vez de 33 min | `final` 4 min; `verificar` > 1,5 h por compartir la GPU con otro Whisper large-v3 (subida lanzada en paralelo) | 1.er empalme falló por el corte 17 ms tarde (arreglado); borde del mapa del intro rehecho desde su arranque |
+
+## 4-dic-2026 · RGC §R54
+- Subagentes con `model` según la tarea (Sonnet para clips, hojas mecánicas, registro y Studio; Haiku para lo trivial; Opus para guion, 3D, código e identidad).
+- Kit Atlas: una toma 3D de prueba aprobada antes de hacer las demás.
+- `plan_frases` → `asignar_clips` → `bajar -j 4` en segundo plano en cuanto sale `tiempo`; el hilo escribe efectos mientras tanto.
+- Conectores de investigación (vidIQ, Nexlev, Gmail, Drive, Calendar) apagados en las sesiones de producción.

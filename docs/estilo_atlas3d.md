@@ -347,6 +347,7 @@ Una mazmorra, banda o cueva con mapa en la guía del juego se cuenta sobre ESE m
 ---
 
 ## 4. LISTA DE CONTROL
+- **(4-dic, RGC §R54) Antes de todo: UNA toma de prueba dirigida, renderizada y aprobada por el usuario; las demás, con ese estilo.**
 
 ### 4.0 El VIDEO entero (antes de diseñar las tomas)
 Cada toma puede pasar el chequeo y el video seguir sin parecerse a la referencia. Esto se mira sobre el guion completo (`referencia_azeroth_mapped_out.md` §4, §5 y §7):

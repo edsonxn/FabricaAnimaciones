@@ -1,0 +1,35 @@
+{
+ "_nota": "rect del mapa M de Silithus en el lienzo (ajustado por armar_sur.py: desierto del mapa M contra el contorno pintado; score = correlación)",
+ "zonas": {
+  "silithus": {
+   "rect": [
+    [
+     13138,
+     23593
+    ],
+    [
+     17713,
+     26643
+    ]
+   ],
+   "score": 0.748,
+   "mapa": "mapas/silithus_4k.jpg"
+  }
+ },
+ "losas": {
+  "sur_kalimdor": {
+   "archivo": "atlas/papel/sur_kalimdor_losas.jpg",
+   "tam": [
+    4096,
+    2304
+   ],
+   "zonas": {
+    "silithus": {
+     "mapa": "silithus",
+     "px": 1532024,
+     "en_su_mapa": 0.995
+    }
+   }
+  }
+ }
+}

@@ -3177,3 +3177,154 @@ def sellos(titulo, n, hitos=None, nueva=None, remate=None, lacre=(150, 22, 26), 
             _sello(im, remate, M + ancho * .80, M + h - 70, dt - t[3], ROJO, 40, ang=-4)   # a la derecha: al centro tapaba un hito (2-dic)
         return _salida(im, dt)
     return fn
+
+
+# ---------------------------------------------------------------- wow_oro_60 (5-dic-2026): dos formas NUEVAS (R48)
+_PERG = {}
+
+
+def _pergamino(w, h):
+    """Hoja de pergamino con bordes quemados y rollos arriba/abajo (se calcula una vez; distinto del panel azul)."""
+    k = (w, h)
+    if k not in _PERG:
+        rng = np.random.default_rng(7)
+        base = np.zeros((h, w, 4), np.uint8)
+        yy, xx = np.mgrid[0:h, 0:w]
+        ruido = rng.normal(0, 1, (h // 8 + 1, w // 8 + 1))
+        ruido = np.array(Image.fromarray(((ruido - ruido.min()) / np.ptp(ruido) * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)) / 255.
+        borde = np.minimum.reduce([xx, w - 1 - xx, yy, h - 1 - yy]).astype(float)
+        osc = np.clip(1 - borde / 70, 0, 1) ** 1.6
+        base[..., 0] = np.clip(232 - 40 * ruido - 120 * osc, 0, 255)
+        base[..., 1] = np.clip(208 - 44 * ruido - 130 * osc, 0, 255)
+        base[..., 2] = np.clip(158 - 46 * ruido - 120 * osc, 0, 255)
+        base[..., 3] = 250
+        im = Image.fromarray(base, "RGBA")
+        d = ImageDraw.Draw(im)
+        for y0 in (0, h - 34):                         # rollos de madera oscura
+            for q in range(34):
+                c = int(70 + 60 * math.sin(math.pi * q / 34))
+                d.line([(0, y0 + q), (w, y0 + q)], fill=(c, int(c * .62), int(c * .35), 255))
+        _PERG[k] = im
+    return _PERG[k].copy()
+
+
+TINTA = (58, 34, 18)
+
+
+def factura(titulo, lineas, total, sello=None, ancho=1080):
+    """Recibo del herrero/maestro de equitación en pergamino que se DESENROLLA: lineas = [(ícono, concepto, oro), ...];
+    marca k: la línea k se escribe a pluma (barrido) y su cifra corre · marca len(lineas): raya doble y TOTAL en oro con
+    monedas que caen · marca len+1: `sello` de lacre."""
+    fila = 92
+    h = 190 + len(lineas) * fila + 150 + (96 if sello else 0)   # el sello va en su fila (tapaba el TOTAL)
+
+    def fn(dt, dur, marcas):
+        u0 = _eo(dt / .6)                              # se desenrolla
+        hv = max(40, int(h * u0))
+        hoja = _pergamino(ancho, h)
+        d = ImageDraw.Draw(hoja)
+        _texto(d, (ancho / 2, 92), titulo, fuente("serif", 46), TINTA, "mm")
+        d.line([(90, 130), (ancho - 90, 130)], fill=TINTA + (180,), width=2)
+        y0 = 160
+        for k, (ic, nom, oro) in enumerate(lineas):
+            tk = _mk(marcas, k, .7 + k * 1.0)
+            if dt < tk:
+                continue
+            u, y = dt - tk, y0 + k * fila
+            _pegar(hoja, icono(ic, 64), 140, y + 40, _pop(u))
+            d = ImageDraw.Draw(hoja)
+            capa = Image.new("RGBA", (ancho, fila), (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            dc.text((200, 40), nom, font=fuente("serif", 38), fill=TINTA + (255,), anchor="lm")
+            v = int(oro * _eo(u / .8))
+            dc.text((ancho - 110, 40), f"{v:,}".replace(",", " ") + " g", font=fuente("negra", 40), fill=(150, 104, 10, 255), anchor="rm")
+            corte = int(ancho * _eo(u / .55))          # barrido de pluma de izquierda a derecha
+            m = Image.new("L", capa.size, 0)
+            ImageDraw.Draw(m).rectangle((0, 0, corte, fila), fill=255)
+            capa.putalpha(Image.composite(capa.getchannel("A"), Image.new("L", capa.size, 0), m))
+            hoja.alpha_composite(capa, (0, y))
+            d = ImageDraw.Draw(hoja)
+            for xp in range(200, ancho - 110, 18):     # renglón punteado
+                d.line([(xp, y + 74), (xp + 8, y + 74)], fill=TINTA + (70,), width=1)
+        kt = _mk(marcas, len(lineas), 1e9)
+        if dt >= kt:
+            u = dt - kt
+            yt = y0 + len(lineas) * fila + 20
+            w2 = int((ancho - 180) * _eo(u / .4))
+            d.line([(ancho - 90 - w2, yt), (ancho - 90, yt)], fill=TINTA + (255,), width=3)
+            d.line([(ancho - 90 - w2, yt + 8), (ancho - 90, yt + 8)], fill=TINTA + (255,), width=3)
+            _texto(d, (200, yt + 64), "TOTAL", fuente("serif", 44), TINTA, "lm", 255 * _eo(u / .3))
+            v = int(total * _eo((u - .2) / .9)) if u > .2 else 0
+            _texto(d, (ancho - 110, yt + 64), f"{v:,}".replace(",", " ") + " de oro", fuente("negra", 56), (176, 120, 0), "rm", 255 * _eo(u / .3))
+            for j in range(7):                         # monedas que caen sobre el total
+                uj = u - .25 - j * .09
+                if 0 < uj < 1.2:
+                    yy = yt + 10 + 60 * min(1, uj / .35) - (12 * abs(math.sin(uj * 9)) if uj > .35 else 0)
+                    _pegar(hoja, icono("inv_misc_coin_01", 34), 400 + j * 34, yy, 1.0, min(1, uj / .1))   # entre TOTAL y la cifra
+        if sello and dt >= _mk(marcas, len(lineas) + 1, 1e9):
+            _sello(hoja, sello, ancho * .5, h - 70, dt - marcas[len(lineas) + 1], (160, 20, 20), 40, ang=-5)
+        hoja = hoja.crop((0, 0, ancho, hv))
+        M = 26
+        im = Image.new("RGBA", (ancho + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((M + 10, M + 16, M + ancho - 4, M + hv + 10), fill=(0, 0, 0, 170))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+        im.alpha_composite(hoja, (M, M))
+        return _salida(im, dt)
+    return fn
+
+
+def transmuta(titulo, ico_de, nom_de, ico_a, nom_a, viejo, nuevo, sello=None, ancho=1400):
+    """La piedra filosofal en marcha: marca 0: la barra de `ico_de` entra a la izquierda · 1: chispas y un arco de luz la
+    llevan a la derecha convertida en `ico_a` · 2: reloj de enfriamiento `viejo` (24 h) TACHADO en rojo · 3: reloj `nuevo`
+    (1 h) en verde que da la vuelta completa · 4: `sello`."""
+    h = 430
+
+    def reloj(d, cx, cy, r, txt, q, col):
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(6, 8, 22, 230), outline=ORO + (255,), width=4)
+        if q > 0:
+            d.pieslice((cx - r + 8, cy - r + 8, cx + r - 8, cy + r - 8), -90, -90 + 360 * q, fill=col + (150,))
+        _texto(d, (cx, cy), txt, fuente("negra", int(r * .55)), BLANCO, "mm")
+
+    def fn(dt, dur, marcas):
+        im, M = _base(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        t = [_mk(marcas, i, .4 + i * 1.2) for i in range(5)]
+        xa, xb, yi = M + 170, M + 560, M + 200
+        if dt >= t[0]:
+            u = dt - t[0]
+            g = 1 - _eo((u - (t[1] - t[0])) / .5) * .65 if dt >= t[1] else 1
+            _pegar(im, icono(ico_de, 120), xa, yi, _pop(u) * (.75 + .25 * g), g)
+            d = ImageDraw.Draw(im)
+            _texto(d, (xa, yi + 92), nom_de, fuente("sans", 28), GRIS, "mm", 255 * _eo(u / .3))
+        if dt >= t[1]:
+            u = dt - t[1]
+            p = _eo(u / .7)
+            pts = [(xa + (xb - xa) * s, yi - 120 * math.sin(math.pi * s)) for s in np.linspace(0, p, 24)]
+            if len(pts) > 1:
+                d.line(pts, fill=ORO_T + (230,), width=6)
+            for j in range(10):                         # chispas
+                a = j * 0.63 + u * 3
+                rr = 30 + 50 * ((u * 1.3 + j * .1) % 1)
+                xx, yy = pts[-1][0] + rr * math.cos(a), pts[-1][1] + rr * math.sin(a)
+                d.ellipse((xx - 4, yy - 4, xx + 4, yy + 4), fill=(255, 230, 120, int(220 * max(0, 1 - u / 2.5))))
+            if u > .6:
+                _pegar(im, icono(ico_a, 130), xb, yi, _pop(u - .6))
+                d = ImageDraw.Draw(im)
+                _texto(d, (xb, yi + 96), nom_a, fuente("sans", 30), ORO_T, "mm", 255 * _eo((u - .6) / .3))
+        xr1, xr2, yr = M + 880, M + 1170, M + 225
+        if dt >= t[2]:
+            u = dt - t[2]
+            reloj(d, xr1, yr, 105 * _pop(u) + 1, viejo, 1.0, (120, 120, 140))
+            _texto(d, (xr1, yr + 140), "lo de siempre", fuente("sans", 26), GRIS, "mm", 255 * _eo(u / .3))
+            if u > .5:
+                q = _eo((u - .5) / .3)
+                d.line([(xr1 - 110, yr - 110), (xr1 - 110 + 220 * q, yr - 110 + 220 * q)], fill=ROJO + (255,), width=12)
+        if dt >= t[3]:
+            u = dt - t[3]
+            reloj(d, xr2, yr, 105 * _pop(u) + 1, nuevo, (u / 2.4) % 1.0, (40, 220, 70))
+            _texto(d, (xr2, yr + 140), "en esta versión", fuente("sans", 26), VERDE, "mm", 255 * _eo(u / .3))
+        if sello and dt >= t[4]:
+            _sello(im, sello, (xa + xb) / 2, M + h - 52, dt - t[4], ROJO, 38, ang=-4)   # bajo la transmutación: al centro tapaba «lo de siempre»
+        return _salida(im, dt)
+    return fn

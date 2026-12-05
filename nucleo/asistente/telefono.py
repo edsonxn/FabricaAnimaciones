@@ -246,7 +246,7 @@ class Telefono:
                     await self.enviar(self.info(), solo=ws)
                 elif t == "texto" and d.get("texto", "").strip():
                     self.tel_tomar(ws)
-                    await self.oyo(d["texto"].strip(), "telefono")
+                    await self.oyo(d["texto"].strip(), "telefono", escrito=True)   # escrito → contesta en texto (4-dic)
                 elif t == "fin_audio" and ws is self.reproductor:
                     await self.fin_audio()
                 elif t == "accion" and d.get("accion") == "hablar":     # botón «hablar»: escucha sin decir «Profeta»

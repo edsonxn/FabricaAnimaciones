@@ -129,6 +129,7 @@ class Asistente(Acciones, Vista, Telefono):
         self.pantalla_visible = False       # la página del Profeta está al frente en la tele
         self.trayendo_hasta = 0             # se está volviendo a abrir la pantalla en la tele
         self.ultimo_video = None            # el último video de la Fábrica que enseñó (para «ponlo», «continúalo»)
+        self.modo_texto = False             # 4-dic: lo último de Edson fue ESCRITO → se contesta en texto, sin ElevenLabs
         self._init_acciones()
         self._init_vista()
         self._init_telefono()
@@ -254,7 +255,8 @@ class Asistente(Acciones, Vista, Telefono):
             self.loop.call_soon_threadsafe(lambda: asyncio.ensure_future(
                 self.enviar({"t": "nivel", "v": round(nivel, 3), "voz": hablando})))
 
-    async def oyo(self, texto, origen, t_fin=None, t_whisper=0):
+    async def oyo(self, texto, origen, t_fin=None, t_whisper=0, escrito=False):
+        escrito = escrito or origen == "escrito"
         if origen in ("voz", "telefono") and self.tel_duplicado(texto, origen):
             return
         if origen == "voz":
@@ -279,7 +281,7 @@ class Asistente(Acciones, Vista, Telefono):
                 await self.enviar({"t": "video_pausa"})     # le hablan con el video puesto: se pausa para oírlo
             await self.traer_pantalla()
         self.despierto_hasta = time.time() + DESPIERTO_S
-        _log_conv(quien="edson", texto=texto, origen=origen, whisper_s=round(t_whisper, 2))
+        _log_conv(quien="edson", texto=texto, origen=origen, whisper_s=round(t_whisper, 2), escrito=escrito)
         await self.enviar({"t": "oido", "texto": texto})
         # ¿contesta a un hilo propuesto? El «sí» lo decide el servidor, no la corteza (una orden mal oída no arranca nada)
         self.cerrar_al_terminar = False
@@ -294,7 +296,7 @@ class Asistente(Acciones, Vista, Telefono):
             if len(corto.split()) <= 6 and NO.match(corto):
                 await self.confirmar(False)
                 return
-        self.pendientes.append(dict(texto=texto, tipo="edson", t_fin=t_fin, origen=origen))
+        self.pendientes.append(dict(texto=texto, tipo="edson", t_fin=t_fin, origen=origen, escrito=escrito))
         self.poner_estado("pensando")
 
     async def traer_pantalla(self):
@@ -433,7 +435,13 @@ class Asistente(Acciones, Vista, Telefono):
                     msg += (f"[Edson te interrumpió mientras decías: «…{self.interrumpido}». No lo retomes "
                             f"salvo que te lo pida.]\n")
                     self.interrumpido = None
-                msg += f"Edson{' (por el teléfono)' if p.get('origen') == 'telefono' else ''}: {p['texto']}"
+                # 4-dic: si lo ESCRIBIÓ, la respuesta (y lo que llegue después: encargos, hilos) sale en texto, sin voz,
+                # hasta que vuelva a hablar. Lo escrito no gasta ElevenLabs.
+                self.modo_texto = bool(p.get("escrito"))
+                donde = " (por el teléfono)" if p.get("origen") == "telefono" else ""
+                if self.modo_texto:
+                    donde += " [ESCRITO: tu respuesta se LEE, no se oye]"
+                msg += f"Edson{donde}: {p['texto']}"
             else:
                 msg = self._contexto() + p["texto"]
             if p.get("imagenes"):                # <<MIRAR_TELE>>: el mensaje lleva lo que se ve en la tele
@@ -451,8 +459,22 @@ class Asistente(Acciones, Vista, Telefono):
     async def _relleno(self, tid):
         """La parte «prefrontal»: si la corteza tarda, un «veamos» del Profeta para que se sienta que escuchó."""
         await asyncio.sleep(1.5)
+        if self.modo_texto:
+            return
         if not self.primera_frase.get(tid) and not self.hablando and tid == self.turno_actual:
             self.cola_voz.put_nowait((tid, random.choice(RELLENOS), "relleno"))
+
+    def decir(self, tid, texto, origen="charla"):
+        """Una frase del Profeta: por voz (ElevenLabs) o, en modo texto, solo escrita (gratis)."""
+        if self.modo_texto:
+            asyncio.ensure_future(self.decir_texto(texto))
+        else:
+            self.cola_voz.put_nowait((tid, texto, origen))
+
+    async def decir_texto(self, texto):
+        """Modo texto: la frase va escrita a la tele (subtítulo), a /control y al teléfono; no se sintetiza."""
+        await self.enviar({"t": "dice", "texto": texto, "escrito": True})
+        _log_conv(quien="profeta", texto=texto, escrito=True)
 
     def _evento_corteza(self, tid, ev):
         self.loop.call_soon_threadsafe(lambda: asyncio.ensure_future(self.evento(tid, ev)))
@@ -463,15 +485,17 @@ class Asistente(Acciones, Vista, Telefono):
         tipo = ev[0]
         if tipo == "frase":
             self.primera_frase[tid] = True
-            self.cola_voz.put_nowait((tid, ev[1], "charla"))
+            self.decir(tid, ev[1], "charla")
         elif tipo == "etiqueta":
             await self.etiqueta(ev[1], ev[2])
         elif tipo == "error":
             if self.corteza.error_auth:
-                self.cola_voz.put_nowait((tid, "Mi mente está desconectada. Inicia sesión en Claude desde la terminal y vuelve a llamarme.", "aviso"))
+                self.decir(tid, "Mi mente está desconectada. Inicia sesión en Claude desde la terminal y vuelve a llamarme.", "aviso")
                 await self.enviar({"t": "alerta", "texto": "Claude no tiene sesión: abre una terminal, corre «claude» y escribe /login"})
         elif tipo == "fin":
-            if not self.hablando and self.cola_voz.empty():
+            if self.modo_texto and not self.hablando and self.cola_voz.empty():
+                await self.fin_audio()            # dormir / cerrar / abrir pendiente, como al terminar de hablar
+            elif not self.hablando and self.cola_voz.empty():
                 self.poner_estado(self.reposo())
 
     async def etiqueta(self, tipo, valor):

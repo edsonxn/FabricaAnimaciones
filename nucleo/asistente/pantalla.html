@@ -721,7 +721,7 @@ function conectar(){
       if (m.gasto) $("#gasto").textContent = `Voz hoy: $${m.gasto.hoy.mxn.toFixed(2)} MXN`;
     }
     else if (m.t === "audio" && !MUDA) encolar(m);
-    else if (m.t === "dice" && MUDA) subtitulo(m.texto);
+    else if (m.t === "dice" && (MUDA || m.escrito)) subtitulo(m.texto);   // escrito = modo texto (4-dic), sin audio
     else if (m.t === "oido" && !m.ignorado) oido(m.texto);
     else if (m.t === "nivel") nivelMic = nivelMic*.5 + m.v*.5;
     else if (m.t === "pizarra") pizarra(m.p);

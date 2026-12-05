@@ -231,3 +231,21 @@ investigador sonnet, hilos = sesiones de Claude Code): la app es otro cliente co
   puerta, dormido/«Profeta», eco no corta, hablarle encima sí, duplicados, soltar la voz al desconectar).
 - **Requisito:** el `claude` de la terminal con sesión (la corteza, el investigador y los hilos lo usan). Si el Profeta dice
   «mi mente está desconectada»: en una terminal `claude` y `/login`.
+
+## Modo texto y memoria de las sesiones (4-dic-2026, pedido de Edson)
+«Pienso hablar mucho contigo: rápido, sin costo y que sigas sabiendo lo de las sesiones de Claude.»
+- **Modo texto:** si Edson ESCRIBE (app del teléfono o `/control`), el Profeta contesta escrito, sin ElevenLabs: el
+  mensaje llega a la corteza con `[ESCRITO]`, cada frase va como `{"t":"dice","escrito":true}` (subtítulo en la tele,
+  línea en `/control`, burbuja en el teléfono) y no hay rellenos. Todo lo que llegue después (encargos, hilos) sigue
+  escrito hasta que vuelva a HABLAR; los avisos proactivos (`/api/aviso`) siguen por voz. Gasto = solo cupo del plan
+  (Haiku). Probado: pregunta escrita → respuesta en 2 s, 0 caracteres de voz (`servidor.py: decir/decir_texto`,
+  `oyo(..., escrito=True)`).
+- **Memoria:** la corteza recibe al arrancar el índice `MEMORY.md` de Claude Code (decisiones y preferencias con fecha) y
+  contesta con eso al momento. Lo que se habló en una sesión va por ENCARGO: el investigador tiene `--add-dir` a la
+  carpeta `memory/` y `nucleo/asistente/memoria.py`:
+  `buscar <palabras>` · `sesiones [n] [--desde]` · `ver <id> [--ultimos]` · `profeta [días]`. El índice
+  (`nucleo/datos/asistente/sesiones_idx/`, ~7 MB, fuera de git) guarda solo los mensajes de Edson y el texto de Claude
+  (sin herramientas ni subagentes, ahí podrían salir claves) de los ~540 historiales (~15 GB); se rehace la primera vez
+  en ~40 s y luego solo lo que cambió, antes de cada consulta (búsqueda ≈ 0,5 s). Probado: «¿qué voz quedó para
+  Warcraft y por qué?» → respuesta correcta con fecha en 21 s.
+- Estrenar cambios: «Profeta, reiníciate», o matar `fab.py asistente` y volver a lanzarlo `--callado --no-abrir`.

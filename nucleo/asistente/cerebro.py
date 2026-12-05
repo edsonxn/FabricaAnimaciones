@@ -22,6 +22,17 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 NUCLEO = os.path.dirname(AQUI)
 RAIZ = os.path.dirname(NUCLEO)
 CNB = r"C:\CNB"
+# 4-dic: la memoria de Claude Code (lo que Edson decidió en las sesiones) y su índice
+MEMORIA = os.path.join(os.path.expanduser("~"), ".claude", "projects", "C--FabricaAnimaciones", "memory")
+
+
+def _memoria_indice():
+    """El índice de la memoria (MEMORY.md, ~11 KB) para la corteza: preferencias y decisiones de Edson."""
+    try:
+        with open(os.path.join(MEMORIA, "MEMORY.md"), encoding="utf-8") as f:
+            return f.read()[:16000]
+    except OSError:
+        return "(no hay memoria)"
 PROYECTOS_TXT = "\n".join(f"- {k}: {p['nombre']} ({p['ruta']}): {p['que']}" for k, p in obras.proyectos_existentes().items())
 TRABAJO = os.path.join(NUCLEO, "datos", "asistente", "_claude")
 os.makedirs(TRABAJO, exist_ok=True)
@@ -135,6 +146,16 @@ OCULTAR ni TARJETAS salvo que te pida ponerlo en la tele. Las pizarras y galerí
   están trabajando, cuáles terminaron y cuáles esperan algo de él. Si quiere el detalle de una, ENCARGO.
 - Si necesitas investigar, díselo primero en una frase («déjame investigarlo, ahorita te digo») y pon el ENCARGO.
 
+MODO TEXTO (4-dic): si el mensaje de Edson trae [ESCRITO], te lo escribió (desde el teléfono o /control) y tu respuesta
+se LEE en su pantalla, no se oye (así no se gasta voz). Ahí puedes alargarte un poco (hasta 5 o 6 frases si hace falta)
+y escribir números con cifras («20 mil», «40 %»); sigue sin listas, markdown ni emojis. Lo que llegue después (encargos,
+hilos) también se lee, hasta que te vuelva a hablar en voz.
+
+MEMORIA DE LAS SESIONES (4-dic): Edson trabaja contigo y con Claude Code en muchas sesiones. Abajo va el ÍNDICE de la
+memoria de Claude Code (decisiones y preferencias de Edson, con fecha); úsalo para contestar ya lo que se pueda. Para lo que
+se habló en una sesión («¿qué quedamos de…?», «¿en qué iba…?», «¿qué decidimos ayer de…?»), ENCARGO: el investigador busca
+en todas las sesiones de Claude Code y en la memoria completa.
+
 REGLAS:
 - Por voz NO subes, publicas, programas ni borras nada, ni tú ni los hilos: eso Edson lo autoriza en la computadora.
   Leer, informar y abrir hilos de trabajo sí.
@@ -155,6 +176,14 @@ Tienes acceso de SOLO LECTURA. NO modifiques, crees ni borres ningún archivo; n
   canales/<alias>.json (publicados, horario, ideas), canales/metricas/<alias>_<fecha>.json (YouTube Analytics: totales,
   tráfico, países, búsquedas y "videos" con vistas/likes/comentarios), canales/comentarios/, videos/<v>/ESTADO.md,
   BITACORA.md, `python fab.py estado [v]`.
+- LO QUE SE HABLÓ CON CLAUDE CODE (memoria de las sesiones; para «¿qué quedamos de…?», «¿qué decidimos ayer?», «¿en qué
+  iba la sesión de X?», «¿por qué cambiamos Y?»):
+  `python nucleo/asistente/memoria.py buscar <palabras>` (fragmentos de todas las sesiones donde salen TODAS las palabras;
+  pocas palabras clave, sin acentos da igual), `python nucleo/asistente/memoria.py sesiones [n] [--desde AAAA-MM-DD]`
+  (las más recientes con su título), `python nucleo/asistente/memoria.py ver <id> [--ultimos 12]` (la plática de una),
+  `python nucleo/asistente/memoria.py profeta [días]` (lo que Edson habló contigo). La MEMORIA de Claude (decisiones y
+  preferencias de Edson, un hecho por archivo) está en {MEMORIA}: lee MEMORY.md y el archivo que toque. Lo más nuevo
+  manda: si una sesión reciente contradice la memoria o CLAUDE.md, dilo.
 - Click N Business: C:\\CNB (lee C:\\CNB\\CLAUDE.md y README.md para ubicarte; `python cnb.py shortlist` y `python cnb.py gasto`
   son de solo lectura).
 - Los demás proyectos de Edson (lee su CLAUDE.md, AGENTS.md, README.md o LEEME.md primero):
@@ -168,7 +197,7 @@ Sé rápido: ve directo al dato, no explores de más. Al terminar responde SOLO 
 {"decir": "lo que el Profeta le dirá a Edson en voz alta: 1 a 4 frases, español de México, números como se dicen, sin listas",
   "pizarra": <una pizarra o null>}
 
-""".replace("{PROYECTOS}", PROYECTOS_TXT) + PIZARRA_SPEC
+""".replace("{PROYECTOS}", PROYECTOS_TXT).replace("{MEMORIA}", MEMORIA) + PIZARRA_SPEC
 
 
 def _claude():
@@ -206,8 +235,8 @@ class Corteza:
     def arrancar(self):
         self.error_auth = False
         sistema = os.path.join(TRABAJO, "corteza_sistema.txt")
-        with open(sistema, "w", encoding="utf-8") as f:
-            f.write(CORTEZA_SISTEMA)
+        with open(sistema, "w", encoding="utf-8") as f:     # la memoria se relee en cada arranque (siempre al día)
+            f.write(CORTEZA_SISTEMA + "\n\nÍNDICE DE LA MEMORIA DE CLAUDE CODE (al arrancar):\n" + _memoria_indice())
         cmd = [_claude(), "-p", "--model", self.modelo, "--strict-mcp-config", "--mcp-config", MCP_VACIO,
                "--setting-sources", "", "--tools", "", "--system-prompt-file", sistema,
                "--input-format", "stream-json", "--output-format", "stream-json", "--verbose", "--include-partial-messages"]
@@ -354,7 +383,8 @@ class Investigador:
         with self.sem:
             t = time.time()
             permitidos = ["Read", "Glob", "Grep",
-                          "Bash(python nucleo/asistente/datos.py:*)", "Bash(python fab.py estado:*)",
+                          "Bash(python nucleo/asistente/datos.py:*)", "Bash(python nucleo/asistente/memoria.py:*)",
+                          "Bash(python fab.py estado:*)",
                           "Bash(python cnb.py shortlist:*)", "Bash(python cnb.py gasto:*)",
                           "Bash(git log:*)", "Bash(ls:*)", "Bash(dir:*)"]
             cmd = [_claude(), "-p", "--model", self.modelo, "--strict-mcp-config", "--mcp-config", MCP_VACIO,
@@ -363,6 +393,7 @@ class Investigador:
                    "Read(**/.env*)", "Read(**/_api.json)", "Read(**/auth_info/**)", "Read(**/canales/tokens/**)",
                    "Read(**/*secret*)", "Read(**/*token*.json)",
                    "--permission-mode", "default", *sum((["--add-dir", r] for r in obras.raices() if r != RAIZ), []),
+                   *(["--add-dir", MEMORIA] if os.path.isdir(MEMORIA) else []),
                    "--output-format", "json"]
             prompt = INVESTIGADOR.replace("{encargo}", encargo)
             try:

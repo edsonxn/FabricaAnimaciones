@@ -1,9 +1,9 @@
 export const meta = {
   name: 'disenar-tomas-3d',
-  description: 'Kit Atlas 3D: un director por toma dirige la escena frase por frase (estilo Azeroth Mapped Out) y escribe su código; un crítico busca composiciones repetidas; se ajusta lo que rompe reglas',
-  whenToUse: 'Al llegar a las tomas 3D de mapa de un video (cualquier canal con mapas de juego); args = {video, tomas:[{id, idea?, actual?}], voz?, previos?, revisor?}',
+  description: 'Kit Atlas 3D: un director por cada 2 tomas contiguas dirige la escena frase por frase (estilo Azeroth Mapped Out) y escribe su código; un crítico busca composiciones repetidas; se ajusta lo que rompe reglas',
+  whenToUse: 'Al llegar a las tomas 3D de mapa de un video (cualquier canal con mapas de juego); args = {video, tomas:[{id, idea?, actual?}], voz?, previos?, revisor?, porDirector?}',
   phases: [
-    { title: 'Diseño', detail: 'un director por toma: voz → escena + código para atlas/tomas.py' },
+    { title: 'Diseño', detail: 'un director por cada 2 tomas contiguas: voz → escena + código para atlas/tomas.py' },
     { title: 'Revisión', detail: '(opcional, args.revisor) API del kit, palabras, coordenadas' },
     { title: 'Crítica', detail: 'composiciones repetidas y frases sin imagen' },
     { title: 'Ajuste', detail: 'aplicar las notas «cambiar» del crítico' },
@@ -15,7 +15,8 @@ export const meta = {
 //   tomas: [{id: 'K1', actual: 'K1_kalimdor', idea: 'opcional: idea inicial, el director la mejora o la tira'}, ...],
 //   voz: 'opcional: ruta a un .txt con lo que dice la voz en cada toma (segundos)',
 //   previos: ['videos/_kit_atlas3d'],   // videos cuyas composiciones NO se repiten
-//   revisor: false                       // true = un revisor por toma (más caro; la integración ya corre chequeo.py y --cuadros)
+//   revisor: false,                      // true = un revisor por toma (más caro; la integración ya corre chequeo.py y --cuadros)
+//   porDirector: 2                       // tomas contiguas por director (4-dic: lee docs y kit UNA vez para las dos; 1 = como antes)
 // }})
 // Después (hilo principal, NO aquí): pegar el código en videos/<v>/atlas/tomas.py, `PYTHONUTF8=1 python tomas.py`,
 // `python nucleo/atlas3d/chequeo.py videos/<v>/atlas/tomas --previos ...`, `render.py ... --cuadros` a 640 px, render una a una.
@@ -71,17 +72,26 @@ const REVISADO = {
   required: ['ok', 'problemas', 'codigo_tomas', 'codigo_js_nuevo', 'preparacion', 'efectos_cambios'],
 }
 
-const dirigir = t => agent(`Eres el DIRECTOR de la toma ${t.id} del video ${A.video}${t.actual ? ` (hoy existe como ${t.actual})` : ''}. Diseña la escena 3D frase por frase según lo que dice la voz y escribe su código, siguiendo el MÉTODO DE DIRECCIÓN de docs/estilo_atlas3d.md: qué debe VER el espectador en cada frase → modo (papel original con letras / diorama del mapa pintado / mundo real de wow.export) → forma REAL desde su fuente (mapa original, contorno con cv2, coordenadas medidas en el mapa) → ≥ 1 improvisación ★ propia nacida de la frase → cámara inclinada y cercana con desenfoque → algo nuevo cada 2-4 s → anclas para la capa 2D.
+// 4-dic-2026 (RGC §R52, consumo): cada director lee docs largos + atlas.js + tomas.py; con un director por cada 2 tomas
+// contiguas esa lectura se paga la mitad de veces y las dos tomas vecinas no se repiten entre sí.
+const POR = Math.max(1, Math.min(3, A.porDirector || 2))
+const grupos = []
+for (let i = 0; i < A.tomas.length; i += POR) grupos.push(A.tomas.slice(i, i + POR))
+const GRUPO = { type: 'object', properties: { tomas: { type: 'array', items: { type: 'object',
+  properties: { id: { type: 'string' }, ...DISENO.properties }, required: ['id', ...DISENO.required] } } }, required: ['tomas'] }
+const dirigir = g => agent(`Eres el DIRECTOR de ${g.length > 1 ? `estas ${g.length} tomas contiguas` : 'la toma'} del video ${A.video}: ${g.map(t => `${t.id}${t.actual ? ` (hoy existe como ${t.actual})` : ''}${t.idea ? ` — IDEA INICIAL (tú diriges: mejórala, cámbiala o tírala): ${t.idea}` : ''}`).join(' · ')}. Lee la documentación y el kit UNA vez y dirige cada toma por separado. Diseña cada escena 3D frase por frase según lo que dice la voz y escribe su código, siguiendo el MÉTODO DE DIRECCIÓN de docs/estilo_atlas3d.md: qué debe VER el espectador en cada frase → modo (papel original con letras / diorama del mapa pintado / mundo real de wow.export) → forma REAL desde su fuente (mapa original, contorno con cv2, coordenadas medidas en el mapa) → ≥ 1 improvisación ★ propia nacida de la frase en CADA toma → cámara inclinada y cercana con desenfoque → algo nuevo cada 2-4 s → anclas para la capa 2D.${g.length > 1 ? ' Las tomas de tu grupo NO se repiten entre sí (composición, encuadre, recorrido de cámara, improvisación).' : ''}
 ${CONTEXTO}
-${t.idea ? `IDEA INICIAL (tú diriges: mejórala, cámbiala o tírala): ${t.idea}` : ''}
-Usa SOLO capas y parámetros que existan en atlas.js; si tu improvisación pide una capa nueva, escríbela completa en codigo_js_nuevo con el patrón de las existentes. Devuelve también preparación, cambios en efectos.py y archivos viejos a borrar.`,
-  { label: `dirigir:${t.id}`, phase: 'Diseño', schema: DISENO })
+Usa SOLO capas y parámetros que existan en atlas.js; si tu improvisación pide una capa nueva, escríbela completa en codigo_js_nuevo con el patrón de las existentes (sin chocar de nombre con la otra toma de tu grupo). Devuelve en «tomas» un elemento por toma, con su id exacto (${g.map(t => t.id).join(', ')}), su código, preparación, cambios en efectos.py y archivos viejos a borrar.`,
+  { label: `dirigir:${g.map(t => t.id).join('+')}`, phase: 'Diseño', schema: GRUPO })
+    .then(r => g.map(t => { const d = r && r.tomas.find(x => x.id === t.id); if (!d) return null; const { id, ...resto } = d; return resto }))
 
 const revisar = (d, t) => !d ? null : !A.revisor ? d : agent(`Eres REVISOR del código de la toma ${t.id} de ${A.video}. Abre los archivos reales y comprueba: cada capa/parámetro existe en atlas.js (o en el JS nuevo, que debe ser válido); helpers de tomas.py con su firma real; cada W/F usa claves y palabras que EXISTEN (compruébalo con python); tiempos dentro del tramo; u,v de lo nombrado donde está en su mapa (recorta a 640 px y mira); rutas de archivos existen; reglas (nada de corte lateral genérico, letras del papel intactas, mapa original, ≥ 1 improvisación, todo lo nombrado se ve); nombres no definidos. Devuelve el código corregido completo.
 ${CONTEXTO}
 DISEÑO: ${JSON.stringify(d)}`, { label: `revisar:${t.id}`, phase: 'Revisión', schema: REVISADO }).then(r => r ? { ...d, ...r } : d)   // conserva tomas_nuevas/direccion del director
 
-const hechos = await pipeline(A.tomas, dirigir, revisar)
+const porGrupo = await pipeline(grupos, dirigir)
+const disenos = porGrupo.flatMap((r, k) => r || grupos[k].map(() => null))
+const hechos = A.revisor ? await pipeline(A.tomas, (t, _, i) => revisar(disenos[i], t)) : disenos
 const paquete = A.tomas.map((t, i) => ({ id: t.id, v: hechos[i] })).filter(x => x.v)
 const faltan = A.tomas.filter((t, i) => !hechos[i]).map(t => t.id)
 if (faltan.length) log(`Sin diseño: ${faltan.join(', ')} (repetir solo esas)`)
@@ -102,10 +112,16 @@ const aAjustar = paquete.filter(x => porToma[x.id])
 log(`Crítico: ${aAjustar.length} toma(s) a ajustar${aAjustar.length ? ': ' + aAjustar.map(x => x.id).join(', ') : ''}`)
 
 phase('Ajuste')
-const ajustes = await parallel(aAjustar.map(x => () => agent(`Ajusta la toma ${x.id} de ${A.video} según las notas del crítico sin romper lo que ya funciona; vuelve a comprobar que todo lo que uses exista (capas, parámetros, palabras de W, rutas). Devuelve el código completo.
+const GRUPO_AJ = { type: 'object', properties: { tomas: { type: 'array', items: { type: 'object',
+  properties: { id: { type: 'string' }, ...REVISADO.properties }, required: ['id', ...REVISADO.required] } } }, required: ['tomas'] }
+const gruposAj = []
+for (let i = 0; i < aAjustar.length; i += POR) gruposAj.push(aAjustar.slice(i, i + POR))
+const ajPorGrupo = await parallel(gruposAj.map(g => () => agent(`Ajusta ${g.length > 1 ? 'estas tomas' : 'la toma'} de ${A.video} según las notas del crítico sin romper lo que ya funciona; vuelve a comprobar que todo lo que uses exista (capas, parámetros, palabras de W, rutas). Devuelve en «tomas» un elemento por toma con su id exacto y su código completo.
 ${CONTEXTO}
+${g.map(x => `TOMA ${x.id}
 NOTAS: ${porToma[x.id].join(' | ')}
-CÓDIGO ACTUAL: ${JSON.stringify(x.v)}`, { label: `ajustar:${x.id}`, phase: 'Ajuste', schema: REVISADO })))
+CÓDIGO ACTUAL: ${JSON.stringify(x.v)}`).join('\n\n')}`, { label: `ajustar:${g.map(x => x.id).join('+')}`, phase: 'Ajuste', schema: GRUPO_AJ })))
+const ajustes = aAjustar.map(x => { const k = gruposAj.findIndex(g => g.includes(x)); const r = ajPorGrupo[k]; const d = r && r.tomas.find(t => t.id === x.id); if (!d) return null; const { id, ...resto } = d; return resto })
 
 const final = paquete.map(x => {
   const j = aAjustar.findIndex(a => a.id === x.id)

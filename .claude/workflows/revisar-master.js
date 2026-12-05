@@ -1,7 +1,7 @@
 export const meta = {
   name: 'revisar-master',
   description: 'Revisión LIGERA del MASTER antes de subir (4-dic): 3 lentes en Sonnet: negros/congelados/barras/cosas ajenas detectados con ffmpeg, citas y sonidos nombrados con Whisper sobre la mezcla FINAL (+ citas_audio.mp3), y datos de publicación',
-  whenToUse: 'Tras `fab.py <v> final` + `verificar` y antes de `yt subir`, cualquier canal; args = {video}',
+  whenToUse: 'args = {video, parte?}. parte "adelantado" = audio + publicación, en cuanto hay mezcla (audio/final.wav) y MIENTRAS se renderiza; parte "imagen" = solo imagen, al salir el MASTER; sin parte = las tres tras `final` + `verificar`',
   phases: [
     { title: 'Lentes', detail: 'imagen · audio · publicación, en Sonnet; cada una comprueba su evidencia', model: 'sonnet' },
   ],
@@ -11,8 +11,12 @@ export const meta = {
 // 4-dic-2026 (RGC §R52, decisión por consumo): antes 3 lentes + 3 verificadores en Opus (27-85 min). Ahora 3 lentes en
 // Sonnet sin verificador aparte; la imagen arranca con detectores de ffmpeg y no repite la revisión de promesas (ya se hizo
 // antes del render); solo 'bloquea'/'importante', máximo 12 por lente.
+// 4-dic (tiempo): audio y publicación no necesitan el MASTER → se adelantan durante el render; tras el MASTER solo queda
+// la imagen (≈ 1/3 del flujo) en el camino a la subida.
 const A = args || {}
 if (!A.video) throw new Error('Falta args.video')
+const PARTE = A.parte || 'todo'
+if (!['todo', 'adelantado', 'imagen'].includes(PARTE)) throw new Error('args.parte = adelantado | imagen (o nada)')
 const R = 'C:/FabricaAnimaciones'
 const V = `${R}/videos/${A.video}`
 const BASE = `Proyecto ${R} (escribe en español). Video ${V}: MASTER en salida/*_MASTER.mp4 (+ .srt), guion.py, efectos.py, youtube.json, ESTADO.md, audio/.
@@ -25,12 +29,15 @@ const HALL = { type: 'object', properties: { hallazgos: { type: 'array', items: 
   required: ['donde', 'regla', 'evidencia', 'arreglo', 'gravedad'] } }, revisado: { type: 'string' }, archivos: { type: 'string', description: 'archivos de revisión generados (p. ej. previews/citas_audio.mp3)' } },
   required: ['hallazgos', 'revisado', 'archivos'] }
 
-const LENTES = [
+const TODAS = [
   { k: 'imagen', e: 'medium', p: `IMAGEN DEL MASTER (RGC §R13, §R44, §R04-3): primero los detectores sobre el MASTER a 640 px: \`blackdetect=d=0.3\`, \`freezedetect=n=-60dB:d=1.5\` y \`cropdetect\` muestreado (barras negras o bandas grandes). Mira el cuadro de cada detección. Después saca 1 cuadro cada 10 s (320 px, en hojas) y busca solo: logo o cara de otro youtuber, nombres de jugadores o puntero del ratón, subtítulos del juego legibles, texto o tarjeta encima de la cara de un personaje, cuadros vacíos o rotos. No repitas la revisión de promesas: ya se hizo antes del render.` },
-  { k: 'audio', e: 'medium', p: `CITAS Y SONIDOS EN LA MEZCLA FINAL (RGC §R04-10, §R17): busca en el guion las frases que mandan escuchar («escucha», «oye», «dice», «suena así», «grita», cita en otro idioma) o que nombran un sonido. Para cada una extrae ESE tramo del audio del MASTER (ffmpeg, no de la pista suelta), pásalo por Whisper y comprueba que se entiende por encima de la música. Junta los tramos en ${V}/previews/citas_audio.mp3 (0,5 s de silencio entre ellos). Whisper usa la GPU: antes comprueba que no corre ningún render/voz de la fábrica (lista los procesos python con su línea de comandos; NO mates ninguno; si hay uno, espera a que acabe).` },
-  { k: 'publicacion', e: 'low', p: `PUBLICACIÓN: corre \`python fab.py ${A.video} verificar\` y reporta solo errores reales. youtube.json: título según §R08 (40-55 caracteres, sin paréntesis/corchetes/|/emoji), .srt presente Y enlazado en youtube.json, capítulos dentro de la duración REAL del MASTER (ffprobe) y en orden, promo a otro canal propio al final y en la descripción (§R06), caracteres invisibles en título/descripción, día y hora del hueco según \`horario\` de canales/<alias>.json sin otro video del mismo canal ese día (§R24, comprueba el día de la semana con Python), y si el canal es "monetizado": true, recordar el paso de Studio (§R07). 1080p.` },
+  { k: 'audio', e: 'medium', p: `CITAS Y SONIDOS EN LA MEZCLA FINAL (RGC §R04-10, §R17): busca en el guion las frases que mandan escuchar («escucha», «oye», «dice», «suena así», «grita», cita en otro idioma) o que nombran un sonido. Para cada una extrae ESE tramo del audio del MASTER (ffmpeg, no de la pista suelta; si el MASTER aún no existe, de ${V}/audio/final.wav, que es la misma mezcla), pásalo por Whisper y comprueba que se entiende por encima de la música. Junta los tramos en ${V}/previews/citas_audio.mp3 (0,5 s de silencio entre ellos). Antes lista los procesos python con su línea de comandos (NO mates ninguno): si corre un render o voz de la fábrica, usa faster-whisper en CPU (modelo small, int8) en vez de la GPU, sin esperar.` },
+  { k: 'publicacion', e: 'low', p: `PUBLICACIÓN: corre \`python fab.py ${A.video} verificar\` y reporta solo errores reales. youtube.json: título según §R08 (40-55 caracteres, sin paréntesis/corchetes/|/emoji), .srt presente Y enlazado en youtube.json, capítulos dentro de la duración REAL del MASTER (ffprobe) y en orden, promo a otro canal propio al final y en la descripción (§R06), caracteres invisibles en título/descripción, día y hora del hueco según \`horario\` de canales/<alias>.json sin otro video del mismo canal ese día (§R24, comprueba el día de la semana con Python), y si el canal es "monetizado": true, recordar el paso de Studio (§R07). 1080p. Si el MASTER aún no existe, salta lo que dependa de él (duración real, .srt) y dilo en «revisado».` },
 ]
 
+const LENTES = TODAS.filter(l => PARTE === 'todo' || (PARTE === 'imagen' ? l.k === 'imagen' : l.k !== 'imagen'))
+if (PARTE === 'imagen') LENTES[0] = { ...LENTES[0], p: LENTES[0].p + ` Comprueba además que salida/ tenga el .srt junto al MASTER y que youtube.json lo enlace, y que los capítulos de youtube.json quepan en la duración real del MASTER (ffprobe).` }
+log(`Parte: ${PARTE} → ${LENTES.map(l => l.k).join(', ')}`)
 phase('Lentes')
 const todo = (await parallel(LENTES.map(l => () =>
   agent(`Revisa el MASTER desde esta lente. ${l.p}

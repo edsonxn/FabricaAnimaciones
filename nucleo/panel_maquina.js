@@ -561,6 +561,8 @@ css.textContent = `
 .mq-vt.hablando{box-shadow:0 0 0 2px var(--c),0 10px 30px color-mix(in srgb,var(--c) 40%,transparent)}
 .mq-vt.hablando .hab{background:var(--c);animation:mqHabla 1s ease-in-out infinite}
 @keyframes mqHabla{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 25%,transparent)}}
+.mq-se .pl.viejo,.ck.viejo{opacity:.55;filter:saturate(.5)}
+.mq-se .pl.viejo .plt b::after{content:" · de un turno cerrado";font-weight:500;color:#e0a23c}
 .mq-vt.llega{animation:mqLlega .9s cubic-bezier(.2,.9,.25,1.15)}
 @keyframes mqLlega{0%{transform:perspective(700px) rotateY(85deg) scale(.88);opacity:.15}60%{opacity:1}100%{transform:none}}
 .mq-vt.vacio{background:var(--panel2);border-style:dashed;opacity:.75}
@@ -1009,6 +1011,7 @@ M.clModo = (() => { try { return localStorage.getItem("mqSesModo") || (localStor
 const haceTxt = t => t ? "hace " + corto(Math.max(0, ahora() - t)) : "";
 const busyDe = s => s.estado === "busy";
 const preguntaDe = s => !busyDe(s) && s.recap && s.recap[1] && s.recap[2] >= (s.turno_ini || 0) - 5;
+const planViejo = s => !!(s && s.plan && s.plan.length && s.recap && s.recap[2] > (s.plan_t || 0) + 1);   // lista de un turno ya cerrado
 function pasoPlan(p) {
   if (!p || !p.length) return null;
   const k = p.findIndex(x => x[1] === "in_progress"), hechos = p.filter(x => x[1] === "completed").length;
@@ -1099,6 +1102,8 @@ function detalleTarjeta(e, s, busy, preg) {
   const pp = pasoPlan(s.plan);
   html(e, ".pl", pp ? `<div class="plb">${s.plan.map(p => `<i class="${p[1] === "completed" ? "c" : p[1] === "in_progress" ? "p" : ""}" title="${esc(p[0])}"></i>`).join("")}</div>` +
     `<div class="plt"><b>${pp.k >= 0 ? `Paso ${pp.k + 1}/${pp.n}` : `${pp.hechos}/${pp.n}`}</b><span title="${esc(pp.txt)}">${esc(pp.txt)}</span></div>` : "");
+  e.querySelector(".pl").classList.toggle("viejo", planViejo(s));
+  e.querySelector(".pl").title = planViejo(s) ? "Lista de un turno que ya cerró: la sesión no la ha vuelto a actualizar y puede no estar al día" : "";
   const pd = e.querySelector(".pd"), dj = e.querySelector(".dj"), pn = e.querySelector(".pn");
   pd.hidden = !s.pidio;
   if (s.pidio) html(pd, null, `<b>🗣 Tú</b><span>${esc(s.pidio[0])} <em data-hace="${s.pidio[1]}" style="font-style:normal;opacity:.75"></em></span>`);
@@ -1423,8 +1428,10 @@ function cajon() {
   const ini = s.turno_ini || d.turno_ini || 0;
   const pp = pasoPlan(d.plan);
   let h = "";
-  if (pp) h += sec("📋 El plan", pp.k >= 0 ? `paso ${pp.k + 1} de ${pp.n}` : `${pp.hechos} de ${pp.n} hechos`,
-    `<ul class="ck">${d.plan.map(p => `<li class="${p[1] === "completed" ? "c" : p[1] === "in_progress" ? "p" : ""}"><i>✓</i><span>${esc(p[0])}</span></li>`).join("")}</ul>`);
+  const pv = planViejo(d);
+  if (pp) h += sec("📋 El plan", (pp.k >= 0 ? `paso ${pp.k + 1} de ${pp.n}` : `${pp.hechos} de ${pp.n} hechos`) +
+    (pv ? ` · <span style="color:#e0a23c">de un turno ya cerrado, puede no estar al día</span>` : ""),
+    `<ul class="ck${pv ? " viejo" : ""}">${d.plan.map(p => `<li class="${p[1] === "completed" ? "c" : p[1] === "in_progress" ? "p" : ""}"><i>✓</i><span>${esc(p[0])}</span></li>`).join("")}</ul>`);
   if (!busy && d.recap && d.recap[2] >= ini - 5)
     h += sec("✅ Cómo cerró el turno", hz(d.recap[2]), `<div class="caja-t rc">${esc(d.recap[0])}${d.recap[1] ? `<div class="q">❓ ${esc(d.recap[1])}</div>` : ""}</div>`);
   if (d.dijo) h += sec("💬 Lo último que dijo Claude", hz(d.dijo[1]) + (d.dijo[1] < ini ? " · antes de tu último mensaje" : ""), `<div class="caja-t cl md">${md(d.dijo[0])}</div>`);

@@ -455,20 +455,53 @@ def _linea_cl(c, d):
                 c["ahora_h"] = (nom, _que_hace(inp), t)
                 if nom == "update_plan":
                     _plan_cl(c, inp)
+                    c["plan_t"] = t
                 elif nom == "wrap_up":
-                    # cerrar el turno palomea TODA la lista, como la app (antes solo el paso en curso y lo demás quedaba
-                    # «pendiente» para siempre: el Visual decía «sigue: armar el video» con el video ya entregado; 4-dic)
-                    c["plan"] = [[p[0], "completed"] for p in (c.get("plan") or [])]
+                    # cerrar el turno NO toca los pasos: un video largo cierra turnos a media lista (Runa salía «9 de 9»
+                    # a medio video). Si la lista es más vieja que el último cierre, la vista la marca «puede no estar
+                    # al día» y Haiku cree lo que la sesión dijo después (Bajo Diseño: video entregado, pasos sin palomear). 4-dic
                     c["recap"] = (str(inp.get("recap") or "")[:1200], str(inp.get("ask") or "")[:300], t)
                 else:
                     c["act"].append((nom, _que_hace(inp), t))
+
+
+def _cl_nuevo(ruta):
+    return dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, tok=0, herr=0, ids=set(),
+                ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12), v=7,
+                dijo=None, penso=None, pidio=None, plan=[], plan_t=0, recap=None, act=collections.deque(maxlen=24))
+
+
+def _plan_previo(c, hasta):
+    """La primera lectura solo toma la cola (6 MB): la lista de pasos y el último cierre suelen estar antes.
+    Recorre lo saltado buscando SOLO las líneas con update_plan / wrap_up (barato) y los repite en un borrador. 4-dic"""
+    b = _cl_nuevo(c["ruta"])
+    try:
+        with open(c["ruta"], "rb") as f:
+            resto = b""
+            leido = 0
+            while leido < hasta:
+                trozo = f.read(min(8 * 2 ** 20, hasta - leido))
+                if not trozo:
+                    break
+                leido += len(trozo)
+                partes = (resto + trozo).split(b"\n")
+                resto = partes.pop()
+                for l in partes:
+                    if b"update_plan" in l or b"wrap_up" in l:
+                        try:
+                            _linea_cl(b, json.loads(l))
+                        except ValueError:
+                            continue
+    except OSError:
+        return
+    c["plan"], c["plan_t"], c["recap"] = b["plan"], b["plan_t"], b["recap"]
 
 
 def _transcripto(st, sid):
     """Estado del historial de una sesión, leído por partes (desde donde se quedó la vez anterior)."""
     tx = st.setdefault("cl_tx", {})
     c = tx.get(sid)
-    if c is None or c.get("v") != 5 or (not c["ruta"] and time.time() - c["buscado"] > 60):
+    if c is None or c.get("v") != 7 or (not c["ruta"] and time.time() - c["buscado"] > 60):
         ruta = None
         try:
             for dd in os.listdir(CL_PROYECTOS):
@@ -478,9 +511,7 @@ def _transcripto(st, sid):
                     break
         except OSError:
             pass
-        c = tx[sid] = dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, tok=0, herr=0, ids=set(),
-                           ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12), v=5,
-                           dijo=None, penso=None, pidio=None, plan=[], recap=None, act=collections.deque(maxlen=24))
+        c = tx[sid] = _cl_nuevo(ruta)
     if not c["ruta"]:
         return c
     try:
@@ -491,6 +522,8 @@ def _transcripto(st, sid):
     if c["off"] is None or tam < c["off"]:
         c["off"] = max(0, tam - CL_COLA_INICIAL)
         saltar = c["off"] > 0                            # empezó a media línea
+        if saltar:
+            _plan_previo(c, c["off"])
     if tam == c["off"]:
         return c
     with open(c["ruta"], "rb") as f:
@@ -522,7 +555,7 @@ def _resumen_cl(tx):
     """Lo que dijo, pensó y pidió por última vez, el plan y lo último que hizo: en corto, para cada lectura (1-2 s)."""
     dj, pn, pd, rc = tx.get("dijo"), tx.get("penso"), tx.get("pidio"), tx.get("recap")
     return dict(dijo=(_cachito(dj[0], 300), dj[1]) if dj else None, penso=(_cachito(pn[0], 170), pn[1]) if pn else None,
-                pidio=(_cachito(pd[0], 150), pd[1]) if pd else None, plan=[list(p) for p in tx.get("plan") or []],
+                pidio=(_cachito(pd[0], 150), pd[1]) if pd else None, plan=[list(p) for p in tx.get("plan") or []], plan_t=tx.get("plan_t") or 0,
                 recap=(_cachito(rc[0], 240), _cachito(rc[1], 140), rc[2]) if rc else None, act=list(tx.get("act") or ())[-6:])
 
 
@@ -535,7 +568,7 @@ def sesion_detalle(sid):
     tp = lambda x: _tapar(x or "")                   # noqa: E731  (llaves que se colaron en un texto, tapadas)
     return dict(ok=True, id=sid, dijo=(tp(dj[0]), dj[1]) if dj else None, penso=(tp(pn[0]), pn[1]) if pn else None,
                 pidio=(tp(pd[0]), pd[1]) if pd else None, recap=(tp(rc[0]), tp(rc[1]), rc[2]) if rc else None,
-                plan=[[tp(p[0]), p[1]] for p in c.get("plan") or []],
+                plan=[[tp(p[0]), p[1]] for p in c.get("plan") or []], plan_t=c.get("plan_t") or 0,
                 act=[(a[0], tp(a[1]), a[2]) for a in list(c.get("act") or ())],
                 turnos=list(c.get("turnos") or ()), turno_ini=c.get("turno_ini"), ult=c.get("ult"))
 
@@ -587,7 +620,12 @@ def _vis_firma(s, c):
 def _vis_datos(s, c):
     pl = c.get("plan") or []
     partes = [f"Título: {s.get('nombre')}", f"Estado ahora: {'trabajando' if s.get('estado') == 'busy' else 'en reposo'}"]
-    if pl:
+    rc0 = c.get("recap")
+    if pl and rc0 and rc0[2] > (c.get("plan_t") or 0) + 1:
+        partes.append("Plan (ATENCIÓN: es de un turno que ya cerró y la sesión no lo volvió a actualizar; puede estar viejo: "
+                      "si lo que dijo o el cierre cuentan que algo ya se hizo, CRÉELE a eso y no al plan):\n" +
+                      "\n".join(f"  [{'x' if p[1] == 'completed' else '>' if p[1] == 'in_progress' else ' '}] {p[0]}" for p in pl))
+    elif pl:
         partes.append("Plan:\n" + "\n".join(f"  [{'x' if p[1] == 'completed' else '>' if p[1] == 'in_progress' else ' '}] {p[0]}" for p in pl))
     for k, tit, n in (("pidio", "Lo último que Edson le pidió", 1500), ("dijo", "Lo último que dijo la sesión", 2500),
                       ("penso", "Lo último que pensó", 700)):

@@ -471,29 +471,41 @@ def _cl_nuevo(ruta):
                 dijo=None, penso=None, pidio=None, plan=[], plan_t=0, recap=None, act=collections.deque(maxlen=24))
 
 
+PREVIO_MAX = 48 * 2 ** 20                                # tope de lo que se relee hacia atrás (un historial llega a 200 MB)
+
+
 def _plan_previo(c, hasta):
     """La primera lectura solo toma la cola (6 MB): la lista de pasos y el último cierre suelen estar antes.
-    Recorre lo saltado buscando SOLO las líneas con update_plan / wrap_up (barato) y los repite en un borrador. 4-dic"""
+    Lee HACIA ATRÁS en trozos de 8 MB, se queda solo con las líneas de update_plan / wrap_up y para en cuanto encuentra
+    la última lista completa (`items`), o a los 48 MB. Leerlo todo hacia adelante congeló el panel el 4-dic (~10 s por
+    historial de 200 MB, dentro de la petición). Luego repite esas líneas en orden en un borrador."""
     b = _cl_nuevo(c["ruta"])
+    hallado, guardadas, pos, resto, leido = False, [], hasta, b"", 0
     try:
         with open(c["ruta"], "rb") as f:
-            resto = b""
-            leido = 0
-            while leido < hasta:
-                trozo = f.read(min(8 * 2 ** 20, hasta - leido))
-                if not trozo:
-                    break
-                leido += len(trozo)
-                partes = (resto + trozo).split(b"\n")
-                resto = partes.pop()
-                for l in partes:
-                    if b"update_plan" in l or b"wrap_up" in l:
-                        try:
-                            _linea_cl(b, json.loads(l))
-                        except ValueError:
-                            continue
+            while pos > 0 and not hallado and leido < PREVIO_MAX:
+                ini = max(0, pos - 8 * 2 ** 20)
+                f.seek(ini)
+                datos = f.read(pos - ini) + resto
+                leido += pos - ini
+                pos = ini
+                if ini > 0:                              # la primera línea va a medias: se completa con el trozo anterior
+                    k = datos.find(b"\n")
+                    resto, datos = (datos[:k], datos[k + 1:]) if k >= 0 else (datos, b"")
+                else:
+                    resto = b""
+                if b"update_plan" not in datos and b"wrap_up" not in datos:
+                    continue
+                aqui = [l for l in datos.split(b"\n") if b"update_plan" in l or b"wrap_up" in l]
+                hallado = any(b"update_plan" in l and b'"items"' in l for l in aqui)
+                guardadas[:0] = aqui
     except OSError:
         return
+    for l in guardadas:
+        try:
+            _linea_cl(b, json.loads(l))
+        except ValueError:
+            continue
     c["plan"], c["plan_t"], c["recap"] = b["plan"], b["plan_t"], b["recap"]
 
 

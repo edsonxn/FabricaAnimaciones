@@ -1,0 +1,51 @@
+{{Arma
+|nombre=
+|imagen=Shotel del eclipse.png
+|tipo de arma=Espada curva
+|tipo de daño=Tajo
+|Habilidad=Llamarada mortal
+|Consumo=PC 16 (- 16)
+|Mejora=
+|Daño físico=77
+|Protección contra daño físico=35
+|Daño mágico=0
+|Protección contra magia=25
+|Daño por fuego=0
+|Protección contra fuego=25
+|Daño por rayo=0
+|Protección contra rayo=25
+|Daño sagrado=77
+|Protección contra sagrado=50
+|Golpe crítico=100
+|Estabilidad=25
+|Bonus de fuerza=E
+|Bonus de destreza=D
+|Bonus de inteligencia=-
+|Bonus de fe=E
+|Bonus de arcano=-
+|Requisitos de fuerza=10
+|Requisitos de destreza=25
+|Requisitos de inteligencia=-
+|Requisitos de fe=30
+|Requisitos de arcano=-
+|Efectos=
+|Peso=3.0
+|Venta=1.000
+|Compra=-
+}}
+El '''{{PAGENAME}}''' es una espada curva en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=La famosa espada atesorada en el Castillo de Sól, representa un sol eclipsado y carente de color.<br />Es una de las armas legendarias.
+
+En Sól, el eclipse infunde un gran temor, pero no es posible apartar la mirada ante tal fenómeno.
+
+Habilidad única: Llamarada mortal<br />Haz arder el sol desprovisto de brillo con las llamas del Príncipe de la Muerte. Este encantamiento inflige muerte a los enemigos. Vuelve a pulsar el botón para bajar el arma y desencadenar una explosión.
+}}
+
+==Obtención==
+[[Picos de los gigantes]]: Se encuentra en la '''Iglesia del Eclipse''' del [[Castillo de Sól]].
+
+[[Categoría:Espadas curvas]]
+[[Categoría:Armas legendarias]]

@@ -1,0 +1,54 @@
+{{Objeto
+| titulo             = 
+| imagen             = Luna de Nokstella.png
+| leyenda            = 
+| tipo               = talisman
+| peso               = 0.8
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste pc           = 
+| ranuras            = 
+| afinidad           = 
+| efecto objeto      = Aumenta las ranuras nemotécnicas
+| obtenido           = 
+| precio compra      = 
+| precio venta       = 2.000
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 
+| fe req             = 
+| arc req            = 
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+La '''{{PAGENAME}}''' es un talismán en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=Este talismán legendario es un tesoro de Nokstella, la Ciudad Eterna.
+
+Aumenta las ranuras nemotécnicas.
+
+Este talismán representa la luna negra perdida.<br />La luna de Nokstella fue la guía de numerosas estrellas.
+}}
+
+==Obtención==
+Se encuentra dentro de un cofre ubicado debajo de un trono masivo en [[Nokstella, Ciudad Eterna]]. El cofre está en la sala más elevada de la ciudad, y es custodiado por dos lágrimas miméticas y una guerrera Nox.
+
+==Efecto==
+Aumenta las ranuras nemotécnicas en 2.
+
+[[Categoría:Talismanes]]
+[[Categoría:Talismanes legendarios]]

@@ -1,0 +1,82 @@
+{{stub}}{{Infobox Faction
+| title         = Finger Maidens
+| japanese      = 
+| aka           = 
+| label         = 
+| label2        = 
+| label3        = 
+| label4        = 
+| label5        = 
+| image         = Eldenringtherolinanpc.jpg
+| image2        = 
+| image3        = 
+| image4        = 
+| image5        = 
+| image desc    =
+| image desc2   = 
+| image desc3   = 
+| image desc4   = 
+| image desc5   = 
+| status        = Active
+| founded       = 
+| dissolved     = 
+| race          = 
+| type          = 
+| class         = 
+| ideology      = 
+| religion      = 
+| role          = Guide the [[Tarnished]]
+| founder       = [[Two Fingers]]
+| leaders       = 
+| members       = [[Finger Maiden]]<br/>[[Finger Maiden Therolina]]<br/>[[Vyke's Finger Maiden]]
+| divisions     = 
+| allegiance    = 
+| affiliation   = [[Finger Readers]]<br/>[[Tarnished]]
+| followers     = 
+| era           = Post-[[Shattering]]
+| events        = 
+| capital       = 
+| hq            = [[Roundtable Hold]]
+| location      = 
+| locations     = 
+| origin        = 
+| ancestors     = 
+| descendants   = 
+| predecessors  = 
+| successors    = 
+| ost           = 
+}}{{Quote|text= Have you heard of the finger maidens? They serve the Two Fingers, offering guidance, and aid, to the Tarnished.|speaker= [[Melina]]}}
+The '''Finger Maidens''' are a [[:Category:Factions|faction]] in {{ER}}.
+
+==Overview==
+The finger maidens are said to serve the [[Two Fingers]], offering guidance and aid to the [[Tarnished]]. 
+
+==Background==
+The maidens live to serve a chosen Tarnished, sharing their guidance and the wisdom of the Two Fingers.
+
+Long ago, it was promised that the guidance of [[grace]] would ensure that the pair be brought together. <ref> [[Finger Maiden Robe]] </ref> Nonetheless, some never saw such guidance. <ref> [[Finger Maiden Therolina Puppet]] </ref>
+
+They can turn rune fragments into strength.<ref> [[Melina]]: ''I can play the role of maiden. Turning rune fragments into strength.'' </ref> However, not much else is known about them.
+
+== List of Finger Maidens ==
+* An unnamed '''[[Finger Maiden]]''' is found dead in the [[Chapel of Anticipation]], holding a [[Tarnished's Wizened Finger]]. She was the maiden originally intended for [[The Tarnished (Protagonist)|the Tarnished]] and her blood can be used to soak [[Lord of Blood's Favor]] for [[White Mask Varré]].
+* '''[[Finger Maiden Therolina]]''' never met her Tarnished to guide, and was at some point captured by [[Seluvis]] and added to the collection of [[puppets]] in his secret chambers. Her puppeted form is present for the [[Radahn Festival]] at [[Redmane Castle]] and can be summoned to assist in fighting [[General Radahn]].
+* '''[[Vyke's Finger Maiden]]''', another nameless Finger Maiden (who may have guided [[Roundtable Knight Vyke]] before he turned coat) is found dead in the [[Church of Inhibition]], holding the [[Finger Maiden Fillet]], [[Finger Maiden Robe|Robe]], and [[Finger Maiden Shoes|Shoes]]. Her blood can be used to soak Lord of Blood's Favor.
+* '''[[Irina of Morne]]''' is never identified as a Finger Maiden, but can be killed in order to advance [[White-Faced Varré]]'s quest line.
+* '''[[Lightseeker Hyetta]]''' seeks to become a Finger Maiden, but follows [[Three Fingers]] instead.
+* '''[[Melina]]''' the kindling maiden is not technically a Finger Maiden, but will act as such for [[the Tarnished (Protagonist)|the Tarnished]] to aid them on their journey.
+* {{cut}} '''[[Bernahl's Finger Maiden]]''', a bandaged maiden at the [[Smoldering Church]] who wished to be burned by flames.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER NPC Finger Maiden.png|The player's Finger Maiden at the Chapel of Anticipation
+ER NPC Closeup Finger Maiden.png|The player's Finger Maiden
+ER NPC Closeup Finger Maiden01.png|The player's Finger Maiden
+
+ER Character Face Finger Maiden.png|The face of the player's Finger Maiden
+</gallery>
+
+==References==
+{{reflist|2}}
+
+[[Category:Factions]]

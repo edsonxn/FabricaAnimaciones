@@ -1,0 +1,62 @@
+{{Infobox Armor
+| type       = head
+| title      = Nox Mirrorhelm
+| image      = ER Icon Armor Nox Mirrorhelm.png
+| weight     = 7.5
+| buy_price  = <!--n/a-->
+| sell_price = 1,000
+| altered    = <!--n/a-->
+| effects    = <!--n/a-->
+
+| physical   = 4.0
+| vs_slash   = 5.5
+| vs_strike  = 3.4
+| vs_pierce  = 5.0
+| magic      = 6.7
+| fire       = 5.3
+| lightning  = 4.2
+| holy       = 5.3
+| immunity   = 29
+| robustness = 33
+| focus      = 26
+| vitality   = 42
+| poise      = 6
+}}
+
+The '''Nox Mirrorhelm''' is [[Headwear]] {{in|ER}}.
+
+==Description==
+{{Description
+| EN_line1 = Helm fashioned from a crystal looking-glass. One among the [[Eternal Cities|Eternal City]]'s ritual implements. Easily broken and weak against [[Strike|striking attacks]].
+| EN_line2 = Worn by [[Nox|those]] committed to [[Fingerslayer Blade|high treason]], it wards off the intervention of the [[Greater Will]] and its vassal [[Two Fingers|Fingers]].
+| EN_line3 = 
+| EN_line4 = 
+| EN_line5 = 
+| JP_line1 = 結晶鏡で作られた兜 永遠の都の呪具のひとつ 割れやすく、打撃には弱い
+| JP_line2 = それは、大逆に従う者の装束であり<br/>大いなる意志と、その使いたる指のあらゆる干渉を跳ね除けるという
+| JP_line3 = 
+| JP_line4 = 
+| JP_line5 = 
+}}
+
+==Acquisition==
+'''Location''': [[Cliffbottom Catacombs]]
+* The Nox Mirrorhelm is located in the [[Cliffbottom Catacombs]] in southeastern [[Liurnia of the Lakes]]. It is found on a body behind a [[Imp Statue]] that is unlocked with one [[Stonesword Key]].
+
+==Notes==
+* Slot: [[Head]]
+* Sell value: {{r}} 1,000 runes
+
+==Trivia==
+* [[Game Version/1.07|Patch 1.07]] increased the {{stat|poise}} [[Poise]] from 4 to 6.
+
+==See Also==
+* [[Iji's Mirrorhelm]]
+* [[Marionette Soldier Helm]]
+* [[Mask of Confidence]]
+* [[Night Maiden Twin Crown]]
+* [[Pumpkin Helm]]
+
+{{Navbox Armor|head}}
+
+[[ru:Зеркальный шлем нокса]]

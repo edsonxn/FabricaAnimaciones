@@ -1,0 +1,145 @@
+{{Infobox Character
+ | image       = Loretta.png
+ | japanese    = ローレッタ<br/>Rōretta
+}}
+'''Royal Knight Loretta''', also known as '''Loretta, Knight of the Haligtree''', is a recurring, optional [[boss|Great Enemy boss]] in {{ER}}.
+
+==Overview==
+Loretta is the boss of two [[locations]]: [[Caria Manor]] and [[Miquella's Haligtree]]. Her oath-sworn [[Spirits|spectral]] form—Royal Knight Loretta—is found at the former, while her corporeal body defends the latter. Loretta is mechanically similar to the [[Tree Sentinel]]s and [[Draconic Tree Sentinel]]s and cannot be separated from her [[mounts|steed]].
+
+==Background==
+Loretta was once a royal [[Carian Knights|Carian knight]],<ref name=":0">[[Royal Knight Armor]]</ref> and served as a personal guard for [[Carian Royal Family|Carian royalty]].<ref name="war sickle">[[Loretta's War Sickle]]</ref> Loretta's favored weapon was said to be the bow, and she developed [[sorceries]] imitating the power of a [[Loretta's Greatbow|greatbow]].<ref>[[Loretta's Greatbow]]</ref><ref>[[Loretta's Mastery]]</ref> 
+
+Loretta eventually became concerned with the plight of the [[Albinauric]]s and embarked on a long and bloody journey searching for a haven for the Albinauric people. She determined that the [[Haligtree]] was their best chance for eventual salvation.<ref>[[Royal Knight Helm]]</ref><ref>[[Royal Knight Gauntlets]]</ref><ref>[[Royal Knight Greaves]]</ref> It was rumored she was actually an Albinauric herself, due to the shape and symbolism associated with her [[Silver Mirrorshield]].<ref>[[Silver Mirrorshield]]</ref>  She would eventually find it at the [[Haligtree]], in service to [[Demigods|demigod]] [[Miquella of the Haligtree|Miquella]], where she now remains. 
+
+Loretta appears to have entered into Miquella's service, replacing the [[Glintstone#Blue Glintstone|blue glintstone]] that once adorned her [[Loretta's War Sickle|war sickle]] with [[Unalloyed Gold|unalloyed gold]].<ref name="war sickle" /> Now she stands guard within the Haligtree, refusing to abandon her post although Miquella himself is long gone. Her lapis-lazuli blue cape is the emblem of the knightly pride that continues to guide her.<ref name=":0" />
+
+==Drops==
+{| class="article-table"
+|+
+!Item
+!Drop Rate
+!Notes
+|-
+|<center>
+[[File:ER Icon Spell Loretta's Greatbow.png|75px]]<br>
+[[Loretta's Greatbow]]</center>
+| 100%
+| [[Caria Manor]]
+|-
+|<center>[[File:ER Icon ash of war Loretta's Slash.png|75px]]<br>
+[[Ash of War: Loretta's Slash]]</center>
+| 100%
+| [[Caria Manor]]
+|-
+|<center>[[File: ER Icon Spell Loretta's Mastery.png|75px]]<br>
+[[Loretta's Mastery]] </center>
+| 100%
+| [[Miquella's Haligtree]]
+|-
+|<center>[[File:ER Icon weapon Loretta's War Sickle.png |75px]]<br>
+[[Loretta's War Sickle]]</center>
+| 100%
+| [[Miquella's Haligtree]]
+|}
+
+==Bosses==
+<tabber>
+|-|
+Royal Knight Loretta=
+{{Infobox Boss
+ | type     = Great Enemy
+ | title    = Royal Knight Loretta
+ | japanese = 親衛騎士ローレッタ<br/>Shin'ei Kishi Rōretta
+ | image    = ER Royal Knight Loretta 2.png
+ | location = [[Caria Manor]]
+ | hp       = 4,214
+ | runes    = 10,000
+ | drops    = [[Loretta's Greatbow]], [[Ash of War: Loretta's Slash]]
+}}
+===Background===
+'''Royal Knight Loretta''' is a boss in {{ER}}. She can be found at [[Caria Manor]] in the [[Royal Moongazing Grounds]].
+
+She appears to be an apparition of Loretta summoned to guard Caria Manor, just as the real Loretta presumably used to do before leaving her duty to help find sanctuary for the mistreated [[Albinauric]]s.
+
+Defeating her disables the magical spell of warding that complicates the approach to the Manor.
+|-|
+Loretta, Knight of the Haligtree=
+{{Infobox Boss
+ | type     = Great Enemy
+ | title    = Loretta, Knight of the Haligtree
+ | japanese = 聖樹の騎士、ローレッタ<br/>Seiju no Kishi, Rōretta
+ | image    = ER, Knight of the Haligtree Loretta.png
+ | location = [[Miquella's Haligtree]]
+ | hp       = 13,397
+ | runes    = 200,000
+ | drops    = [[Loretta's Mastery]], [[Loretta's War Sickle]]
+}}
+===Background===
+'''Loretta, Knight of the Haligtree''' is a mini-boss in {{ER}} found in [[Miquella's Haligtree]] and is required to progress to [[Elphael, Brace of the Haligtree]]. This boss is a stronger version of [[Royal Knight Loretta]], found in Caria Manor.
+
+It is possible to parry Loretta's halberd swings.
+ 
+</tabber>
+
+==Notes==
+* Defeating [[Royal Knight Loretta]] for the first time unlocks the "[[Royal Knight Loretta (Achievement/Trophy)|Royal Knight Loretta]]" [[Achievements and Trophies|achievement]]. Similarly, defeating [[Loretta, Knight of the Haligtree]] for the first time unlocks the "[[Loretta, Knight of the Haligtree (Achievement/Trophy)|Loretta, Knight of the Haligtree]]" achievement.
+* Loretta is presumed to be an [[Albinauric Archer]] in disguise.
+** Rumored to be an Albinauric, she cares deeply for them, abandoning her duty to travel to the [[Haligtree]].
+** This female [[Characters|character]] appears only on horseback and demonstrates unmatched skill with the bow.
+** Her naming scheme aligns with [[Latenna the Albinauric|Latenna]]<!-- and [[Phillia, Towering Little Sister|Phillia]]<!--Three syllables, repeated consonant in the back, as opposed to the front like Rennala and Rellana. Male Albinaurics use a different scheme (Alb-us/Gai-us).-->.
+** [[Loretta's War Sickle]], [[Royal Knight Armor]], and [[Silver Mirrorshield]] were crafted from silver.
+** The Carians were known to employ Albinaurics as servants.
+** Although she bleeds red when struck, so does [[Commander Gaius]], a known [[First-Generation Albinauric]]. The red blood may be attributed to the mount and rider being coded as a single enemy, with red chosen over white because players are more likely to hit the horse or boar.
+
+==Trivia==
+* Internal names: '''TreeGuardMagic''' (ID: 325200) and '''TreeGuardMagicPhantom''' (ID: 325210)
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Royal Knight Loretta.png|[[Royal Knight Loretta]] at the [[Royal Moongazing Grounds]]
+ER Loretta at the Haligtree.png|[[Loretta, Knight of the Haligtree]]
+ER Concept Art Loretta.jpg|Loretta [[Concept Art|concept art]]
+ER Concept Art Loretta1.jpg|Loretta concept art
+Loretta concept art.jpg|[[Royal Knight Set]]
+ER Achievement-Trophy Royal Knight Loretta.png|"Royal Knight Loretta" achievement
+ER Achievement-Trophy Loretta, Knight of the Haligtree.png|"Loretta, Knight of the Haligtree" achievement
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon Armor Royal Knight Helm.png|[[Royal Knight Helm]]
+ER Icon Armor Royal Knight Armor.png|[[Royal Knight Armor]]
+ER Icon Armor Royal Knight Gauntlets.png|[[Royal Knight Gauntlets]]
+ER Icon Armor Royal Knight Greaves.png|[[Royal Knight Greaves]]
+
+ER Icon weapon Loretta's War Sickle.png|[[Loretta's War Sickle]]
+ER Icon shield Silver Mirrorshield.png|[[Silver Mirrorshield]]
+
+ER Icon ash of war Loretta's Slash.png|[[Ash of War: Loretta's Slash]]
+ER Icon Spell Loretta's Greatbow.png|[[Loretta's Greatbow]]
+ER Icon Spell Loretta's Mastery.png|[[Loretta's Mastery]]
+
+
+</gallery>
+
+==See also==
+* [[Latenna the Albinauric]]
+* [[Phillia, Towering Little Sister]]
+* [[Pidia, Carian Servant]]
+* [[Preceptor Seluvis]]
+* [[Tree Sentinel]]
+
+==References==
+{{reflist|2}}
+
+{{stub}}
+
+{{Navbox Bosses}}
+
+[[Category:Characters]]
+[[Category:Bosses]]
+[[Category:Albinaurics]]
+[[Category:Carians]]
+[[Category:Glintstone Sorcerers]]
+
+[[ru:Лоретта, рыцарь Святого Древа]]
+[[Category:Nightreign Bosses]]

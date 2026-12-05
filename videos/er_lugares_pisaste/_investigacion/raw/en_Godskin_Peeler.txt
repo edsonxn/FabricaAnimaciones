@@ -1,0 +1,76 @@
+{{Infobox Weapon
+| title         = Godskin Peeler
+| japanese      = 神肌剥ぎ<br/>(Kamihadahagi)
+| image         = ER Icon weapon Godskin Peeler.png
+| type          = Twinblade
+| attack_type   = Standard/Pierce
+| skills        = [[Black Flame Tornado]]
+| fp_cost       = 30
+| weight        = 8.0
+| buy_price     = 
+| sell_price    = 500
+
+| physical_power    = 121
+| magic_power       = 0
+| fire_power        = 0
+| lightning_power   = 0
+| holy_power        = 0
+| critical          = 100
+| physical_guarded  = 47
+| magic_guarded     = 31
+| fire_guarded      = 31
+| lightning_guarded = 31
+| holy_guarded      = 31
+| guard_boost       = 31
+| range             = 
+| sorcery_scaling   = 
+| incant_scaling    = 
+
+| str_scale     = E
+| dex_scale     = C
+| int_scale     = -
+| fai_scale     = -
+| arc_scale     = -
+| str_req       = 17
+| dex_req       = 22
+| int_req       = 0
+| fai_req       = 0
+| arc_req       = 0
+| effects       = 
+}}
+
+The '''Godskin Peeler''' is a [[Twinblades|Twinblade]], a [[Melee Armament|melee armament]] {{in|er}}.
+
+== Description ==
+{{Description
+|EN_line1= Unique twinblade wielded by [[Godskin Apostle]]s characterized by its disturbing design. One end features a sickle for [[Standard|slicing attacks]] while the other boasts a winding spike for [[Pierce|boring]] into flesh.
+|EN_line2= Much skill is required to wield this weapon due to its asymmetric nature.
+|JP_line1= 切り裂く鎌の刃と、穿つ螺旋の針を持つ<br/>秘色の両刃剣。神肌の使徒たちの得物
+|JP_line2= 対称性のない異形の両刃剣であり<br/>使用には熟練を要する
+
+}}
+
+==Skill==
+* [[Skill]]: [[Black Flame Tornado]]
+
+==Acquisition==
+Defeat the [[Godskin Apostle]] at [[Dominula, Windmill Village]] in the northern [[Altus Plateau]].
+
+==Upgrading==
+* At +25, this weapon has a base scaling of D/B and 296 base damage.
+
+==Notes==
+* Wielded by [[Godskin Apostle]]s
+* Features [[spiral]]s and dark purple gems
+
+==See also==
+* [[Celebrant's Sickle]]
+* [[Godslayer Incantations]]
+* [[Godskin Stitcher]]
+* [[Godslayer's Greatsword]]
+* [[Godslayer's Seal]]
+* {{cut}} [[Heretic's Hook]]
+
+{{Navbox Weapons|twinblade}}
+
+[[ru:Свежеватель божественной кожи]]

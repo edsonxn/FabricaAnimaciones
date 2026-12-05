@@ -1,0 +1,73 @@
+{{Infobox Subregion
+
+| title= 
+| image= ER Consecrated Snowfield.png
+| image1=
+| caption1=
+| region= [[Mountaintops of the Giants]]
+| type= Sub-region
+}}
+
+{{Quote|text=The route through this land, crossed east to west by a frozen river, leads to Miquella's Haligtree. This is the path taken by those unchosen, though it is a trial all the same.|speaker=[[Map Consecrated Snowfield]]|citation={{ER}}}}
+The '''{{PAGENAME}}''' is a [[subregions|subregion]] located on the [[Mountaintops of the Giants]].
+
+==Overview==
+[[File:Eldenringconsnowfieldmap1.jpg|thumb|Map of the Consecrated Snowfield]]
+A snow-swept, misty area to the west of the [[Mountaintops of the Giants]]. The Consecrated Snowfield is final trial for those who seek [[Miquella's Haligtree]], and can only be accessed by uniting the two halves of the Haligtree Secret Medallion, found in the [[Village of the Albinaurics]] and [[Castle Sol]], and bringing them to the [[Grand Lift of Rold]].
+
+Visibility is limited in many parts of the snowfield. Small, golden lights illuminate the path from the upper section to the broad, snowy plane below, through which a frozen river runs. In the south-west are the [[Yelough Anix Ruins]], consumed by the Flame of Frenzy. Far to the north lies the [[Apostate Derelict]], where the gentle yet towering sister of [[Latenna the Albinauric]] resides. South-east of there is [[Ordina, Liturgical Town]], which hides the entrance to the Haligtree. There is also a waygate, tucked away on the western cliffs, which leads to [[Mohgwyn Palace]].
+
+==Dungeons==
+{| class=" mw-collapsible article-table" style=" width:100%"
+|-
+|-
+!'''Dungeons'''
+|-
+|
+<gallery>
+ER Consecrated Snowfield Catacombs.png|[[Consecrated Snowfield Catacombs]]|link=Consecrated Snowfield Catacombs
+ER Yelough Anix Tunnel.png|[[Yelough Anix Tunnel]]|link=Yelough Anix Tunnel
+ER Cave of the Forlorn.png|[[Cave of the Forlorn]]|link=Cave of the Forlorn
+</gallery>
+|}
+
+==Landmarks==
+{| class=" mw-collapsible article-table" style=" width:100%"
+|-
+|-
+!'''Landmarks'''
+|-
+|
+<gallery>
+ER Yelough Anix Ruins.png|[[Yelough Anix Ruins]]|link=Yelough Anix Ruins
+ER Albinauric Rise.png|[[Albinauric Rise]]|link=Albinauric Rise
+ER Minor Erdtree (Consecrated Snowfield).png|[[Minor Erdtree (Consecrated Snowfield)]]|link=Minor Erdtree (Consecrated Snowfield)
+ER Apostate Derelict.png|[[Apostate Derelict]]|link=Apostate Derelict
+Ordina Liturgical Town.png|[[Ordina, Liturgical Town]]|link=Ordina, Liturgical Town
+</gallery>
+|}
+
+==Sites of Grace==
+{| class = " mw-collapsible article-table"  style= " width:100%"
+|-
+|-
+!'''Sites of Grace'''
+|-
+|
+<Gallery>
+ER Site of Grace Consecrated Snowfield.png|Consecrated Snowfield
+ER Site of Grace Inner Consecrated Snowfield.png|Inner Consecrated Snowfield
+ER Site of Grace Ordina Liturgical Town Day.png|Ordina Liturgical Town
+ER Site of Grace Apostate Derelict.png|Apostate Derelict
+ER Site of Grace Consecrated Snowfield Catacombs.png|Consecrated Snowfield Catacombs
+ER Site of Grace Cave of the Forlorn.png|Cave of the Forlorn
+ER Site of Grace Yelough Anix Tunnel.png|Yelough Anix Tunnel
+</Gallery>
+|}
+
+{{Navbox Locations}}
+
+[[Category:Locations]]
+[[Category:Subregions]]
+
+[[ru:Священное заснеженное поле]]

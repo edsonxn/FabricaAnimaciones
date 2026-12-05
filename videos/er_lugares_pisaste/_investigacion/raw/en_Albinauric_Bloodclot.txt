@@ -1,0 +1,42 @@
+{{Infobox Item
+|title=Albinauric Bloodclot
+|japanese=しろがねの凝血 <br>(Shirogane no Gyōketsu)
+|image= ER Icon material albinauric bloodclot.png
+|item_effect= Material used for crafting items
+|type = Crafting Material
+|max_held = 999
+|max_stored= 999
+|sell_price= 100
+|obtained= Found by killing [[Albinauric|Albinaurics]].
+}}
+
+'''Albinauric Bloodclot''' is an item used for crafting in {{ER}}.
+
+==Description==
+{{Description
+|EN=The thick, coagulated blood of the [[Albinaurics]]. 
+<br>Material used for [[crafting]] items. 
+
+[[Albinaurics]] are lifeforms made by human hands. 
+<br>Thus, many believe them to live [[impure]] lives, untouched by the [[Erdtree]]'s [[grace]].
+
+|JP=どろりと固まった、しろがね人たちの血液 
+<br>アイテム製作に用いる素材のひとつ 
+
+しろがね人とは、人に創造された生命である 
+<br>それ故に、彼らは黄金樹に祝福されぬ 
+<br>穢れた命であると考える人々がいる
+}}
+
+==Crafting Recipes==
+
+==Locations==
+* Dropped by [[Elder Albinauric]]s and [[Young Albinauric]]s.
+
+==Notes==
+
+{{Navbox Crafting Materials}}
+
+[[Category:Crafting Materials]]
+
+[[ru:Сгусток крови альбинора]]

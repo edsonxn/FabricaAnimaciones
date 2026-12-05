@@ -1,0 +1,141 @@
+{{Missing data|stats, moves}}{{Infobox Boss
+| title       = Godskin Apostle
+| japanese    = 神肌の使徒 <br>(Kamihada no Shito)
+| image       = ER Render Godskin Apostle.png 
+| location    = 
+| hp          = 
+| runes       = 
+| drops       = 
+}}
+
+'''Godskin Apostles''' are [[Bosses]] in {{ER}} and {{ERN}}.
+
+==Overview==
+Lanky humanoids clad in robes sewn together from patches of smooth skin.<ref name=":0">[[Godskin Apostle Robe]]</ref> The Godskin Apostles were led by the [[Gloam-Eyed Queen]]<ref>[[Black Flame Ritual]]</ref>, who cradled them as newborns in a swaddling cloth made from skin much like their robes<ref>[[Godskin Swaddling Cloth]]</ref>. They served [[Rune of Death|Destined Death]]<ref name=":0" />, and wielded god-slaying black flame. However, when [[Maliketh, the Black Blade]], sealed away the Rune of Death, the flame's true power was lost.<ref>[[Scouring Black Flame]]</ref> 
+
+==Locations==
+* [[Dominula, Windmill Village]]
+* [[Spiritcaller Cave]]
+* [[Divine Tower of Caelid]]
+
+==Drops==
+{| class="article-table"
+|+
+!Item
+!Drop Rate
+!Notes
+|-
+|[[Godskin Peeler]]
+|100%
+|[[Dominula, Windmill Village]]
+|-
+|[[Scouring Black Flame]]
+|100%
+|[[Dominula, Windmill Village]]
+|-
+|[[Godskin Apostle Set]]
+|100%
+|[[Divine Tower of Caelid]]
+|}
+
+==Combat Overview==
+
+===Resistances===
+===Moveset===
+
+==Encounters==
+<tabber>
+|-|Dominula, Windmill Village=
+{{Infobox Boss
+|title = Godskin Apostle (Dominula)
+| japanese    = 神肌の使徒 <br>(Kamihada no Shito)
+|image = ER Godskin Apostle Dominula.jpeg
+|location = [[Dominula, Windmill Village]]
+|hp= 7,528
+|runes= 14,000
+|drops= [[Godskin Peeler]]<br/>[[Scouring Black Flame]]
+}}
+===Background===
+A Godskin Apostle at the highest point of [[Dominula, Windmill Village]] oversees the [[Dominula Dancer]]'s [[Dominula Festival]].<ref>[[Stranded Souls|Stranded Soul]]: ''"Eek... I hear a festive melody... No, no, don't skin me... My hide is filthy, I swear..."''</ref> Torrent may be used during this fight. [[Millicent]] is available as a summon for this fight, provided she has been given the [[Valkyrie's Prosthesis]].
+
+|-|Divine Tower of Caelid=
+{{Infobox Boss
+|title = Godskin Apostle (Divine Tower)
+| japanese    = 神肌の使徒 <br>(Kamihada no Shito)
+|image = Eldenringgodskinapostle.jpg
+|location = [[Divine Tower of Caelid]]
+|hp= 13,596
+|runes= 94,000
+|drops= [[Godskin Apostle Hood]]<br/>[[Godskin Apostle Robe]]<br/>[[Godskin Apostle Bracelets]]<br/>[[Godskin Apostle Trousers]]
+}}
+===Background===
+A Godskin Apostle is found at the bottom of the [[Divine Tower of Caelid]], guarding a chest containing the [[Godslayer's Greatsword]]. To reach this boss, the player must complete a platforming section through the inside of the tower, which includes encounters with [[Redmane Knight]]s and [[Blackflame Monk]]s.
+
+|-|Spiritcaller Snail=
+{{Infobox Boss
+|title = Godskin Apostle (Spiritcaller Cave)
+| japanese    = 霊喚びつむり <br>(Reiyobi Tsumuri)
+|image = ER Godskin Spiritcaller.jpeg
+|location = [[Spiritcaller Cave]]
+|hp= 9,847
+|runes= 70,000
+|drops= [[Black Flame Ritual]]<br>[[Godskin Swaddling Cloth]] (dropped by the Spiritcaller Snail)
+}}
+===Background===
+{{Main|Spiritcaller Snail}}
+The spirit of a Godskin Apostle, along with that of a [[Godskin Noble]], is summoned by the [[Spiritcaller Snail]] at the end of [[Spiritcaller Cave]] in the [[Mountaintops of the Giants]]. The Apostle must be defeated first, followed by the Noble, before the snail appears and can be killed to end the fight.
+
+|-|Godskin Duo=
+{{Infobox Boss
+|title = Godskin Apostle (Godskin Duo)
+| japanese    = 神肌のふたり <br>(Kamihada no Futari)
+|image = ER Godskin Apostle Duo.jpeg
+|location = [[Crumbling Farum Azula]]
+|hp= 6,668 (Godskin Apostle)<br>8,000 (Godskin Noble)<br>26,350 (both)
+|runes= 170,000
+|drops= [[Ash of War: Black Flame Tornado]]<br/>[[Smithing Stone Miner's Bell Bearing [4]]]
+}}
+===Background===
+{{Main|Godskin Duo}}
+A duo consisting of a Godskin Apostle and [[Godskin Noble]], encountered in the {{grace}} [[Dragon Temple]] within [[Crumbling Farum Azula]]. They share a health bar and have their own individual health. If one is killed, the other will resurrect them shortly. If both are killed before the shared health bar reaches 0, the Noble will respawn and summon the Apostle shortly. 
+
+{{dmg|sleep}} [[Sleep]] is highly effective against both enemies and temporarily incapacitates them when inflicted. [[Knight Bernahl|Recusant Bernahl]] is available as a summon for this boss.
+</tabber>
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art GodskinApostle.jpg|Godskin Apostle concept art
+Day 1 promo artwork.jpg|Godskin Apostle promotional art
+
+ER Godskin Apostle Caelid.jpeg|Godskin Apostle in the Divine Tower of Caelid
+
+Godskin apostle set.png|[[Godskin Apostle Set]] render
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Achievement-Trophy Godskin Duo.png|[[Godskin Duo (Achievement/Trophy)|"Godskin Duo"]] trophy
+ER Icon Armor Godskin Apostle Hood.png|[[Godskin Apostle Hood]]
+ER Icon Armor Godskin Apostle Robe.png|[[Godskin Apostle Robe]]
+ER Icon Armor Godskin Apostle Bracelets.png|[[Godskin Apostle Bracelets]]
+ER Icon Armor Godskin Apostle Trousers.png|[[Godskin Apostle Trousers]]
+
+ER Icon weapon Godskin Peeler.png|[[Godskin Peeler]]
+ER Icon Talisman Godskin Swaddling Cloth.png|[[Godskin Swaddling Cloth]]
+
+ER Icon ash of war Black Flame Tornado.png|[[Ash of War: Black Flame Tornado]]
+ER Icon Spell Scouring Black Flame.png|[[Scouring Black Flame]]
+</gallery>
+
+===Videos===
+<gallery position=center spacing=small>
+File:Босс Апостол божественной кожи - ELDEN RING
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Bosses}}
+
+[[Category:Bosses]]
+[[Category:Nightreign Bosses]]
+[[Category:Godskin Apostles]]
+
+[[ru:Апостол божественной кожи]]

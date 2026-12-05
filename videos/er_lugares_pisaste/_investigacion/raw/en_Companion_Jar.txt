@@ -1,0 +1,28 @@
+{{Infobox_Item
+| title       = Companion Jar
+| image       = talisman_companion_jar.png
+| type        = Talisman
+| item_effect = Raises potency of throwing pots
+| weight      = 0.6
+| sell_price  = 500
+|japanese=友なる壺}}
+'''Companion Jar''' is a [[Talismans|talisman]] in {{ER}}.
+
+Provides a 20% increase to damage, from throwing pots.
+
+== Description ==
+{{Description
+|EN=
+''A talisman given by the jars to their friends.<br/>Raises potency of thrown jars.''
+
+''Though the jars are brought to life by human flesh and blood, they are all rather kindly folk. Perhaps they were made to be better than their innards.''
+|JP_line1=壺たちが、友に贈るタリスマン
+投擲壺アイテムの威力を高める|JP_line2=人の血肉を、その生の源としながらも
+壺たちは皆善良である。あるいはそれこそが
+彼らが作られた理由であったろうか}}
+
+== Acquisition == 
+* Obtained from [[Jar Bairn]], in [[Jarburg]], after completing his questline, by giving him [[Alexander's Innards]].
+
+{{Navbox Talismans}}
+[[ru:Сосуд спутника]]

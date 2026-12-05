@@ -1,0 +1,72 @@
+{{Infobox Weapon
+| title     	= Eclipse Crest Greatshield
+| japanese  	= 蝕紋の大盾<br/>(Shokumon no Ōtate)
+| image     	= ER Icon shield Eclipse Crest Greatshield.png
+| type      	= Greatshield
+| attack_type   = Strike
+| skills    	= [[No Skill]]
+| fp_cost   	= -
+| weight    	= 15
+| buy_price 	= -
+| sell_price	= 200
+
+| physical_power	= 110
+| magic_power   	= 0
+| fire_power    	= 0
+| lightning_power   = 0
+| holy_power    	= 0
+| critical      	= 100
+| physical_guarded  = 100
+| magic_guarded 	= 72
+| fire_guarded  	= 57
+| lightning_guarded = 51
+| holy_guarded  	= 59
+| guard_boost   	= 67
+| range         	= 
+| sorcery_scaling   = 
+| incant_scaling	= 
+
+| str_scale 	= D
+| dex_scale 	= -
+| int_scale 	= -
+| fai_scale 	= -
+| arc_scale 	= -
+| str_req   	= 32
+| dex_req   	= 0
+| int_req   	= 0
+| fai_req   	= 0
+| arc_req   	= 0
+| effects   	= Increases [[immunity]], [[robustness]] and [[focus]] by 50.
+}}
+
+The '''Eclipse Crest Greatshield''' is a [[shields|Greatshield]] in {{ER}}.
+
+==Description==
+{{Description
+| EN_line1 = Metal greatshield painted with a [[sun]] in [[eclipse]]. Carried by the headless [[Mausoleum Knight|mausoleum knights]].
+| EN_line2 = The eclipsed sun, drained of color, is the protective [[Stars|star]] of [[Spirits|soulless]] [[Demigods|demigods]]. It aids the mausoleum knights by keeping [[Rune of Death|Destined Death]] at bay.
+| JP_line1 = 蝕の太陽が描かれた、金属の大盾<br>首のない、霊廟騎士たちの得物
+| JP_line2 = 蝕まれ、色を失くした太陽は<br>魂無きデミゴッドの守護星であり<br>彼らを、運命の死から遠ざけるという
+}}
+
+==Acquisition==
+4% chance to be dropped by [[Mausoleum Knight]]s near [[Wandering Mausoleum]]s, in the [[Nameless Eternal City]] and outside the [[Black Knife Catacombs]].
+
+==Skills==
+* 
+
+==Upgrading==
+* 
+
+==Notes==
+* 
+
+==See Also==
+* [[Eclipse Crest Heater Shield]]
+* [[Eclipse Shotel]]
+* [[Mausoleum Knight Armor]]
+* [[Sun Realm Shield]]
+
+{{Navbox Weapons|shield}}
+
+[[ru:Большой щит с гербом затмения]]

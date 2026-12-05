@@ -1,0 +1,74 @@
+{{Infobox Weapon
+| title         = Veteran's Prosthesis
+| japanese      = 宿将の義足<br/>(Shukushō no Gisoku)
+| image         = ER Icon weapon Veteran's Prosthesis.png
+| type          = Fist
+| attack_type   = Slash/Pierce
+| skills        = Storm Kick
+| fp_cost       =10 ( 15 -) 
+| weight        = 4.0
+| buy_price     = 
+| sell_price    =500 
+
+| physical_power    = 83
+| magic_power       = 0
+| fire_power        = 0
+| lightning_power   = 53
+| holy_power        = 0
+| critical          = 100
+| physical_guarded  = 30
+| magic_guarded     = 20
+| fire_guarded      = 20
+| lightning_guarded = 48
+| holy_guarded      = 20
+| guard_boost       = 24
+| range             = 
+| sorcery_scaling   = 
+| incant_scaling    = 
+
+| str_scale     = D
+| dex_scale     = D
+| int_scale     = -
+| fai_scale     = -
+| arc_scale     = -
+| str_req       = 15
+| dex_req       = 12
+| int_req       = -
+| fai_req       = -
+| arc_req       = -
+| effects       = 
+}}
+
+The '''Veteran's Prosthesis''' is a [[Fists|Fist]], a [[Melee Armaments|melee armament]] {{in|er}}. It is a [[Paired Weapons|Paired Weapon]].
+
+== Description ==
+{{Description
+
+|EN_line1= Bladed prosthetic leg enwreathed with the power of [[lightning]], instead attached to the fist. 
+|EN_line2= [[Commander Niall]], veteran of [[Castle Sol]], offered this prosthesis in exchange for the lives of the [[Banished Knights|defeated knights]] held prisoner. He went on to lead these men as an army of no nation.
+|EN_line3= [[Unique Skill]]: [[Storm Kick]]
+|EN_line4= Thrust the prosthetic leg blade into the ground, creating a [[storm]]. Follow up with a strong attack to perform a lightning-infused jumping attack.
+
+|JP_line1= 刃の仕込まれた義足を、拳にはめ<br>武器として振るうもの。雷の力を帯びている
+|JP_line2= ソールの宿将、ニアールは<br>その脚と引き換えに、敗軍の騎士たちの助命を請い<br>後に彼ら、失地の軍勢を率いることとなった
+|JP_line3= 専用戦技「嵐蹴撃」
+|JP_line4= 義足の刃を地に突き立て、嵐を生じる戦技<br>強攻撃で、その刃に雷を纏った<br>跳躍攻撃に繋げられる
+
+}}
+
+== Acquisition ==
+Defeat [[Commander Niall]] in [[Castle Sol]].
+
+==Trivia==
+* While the English item description mentions that Niall offered up his prosthesis in exchange for the lives of the knights, the Japanese description says that he exchanged his leg.
+
+==See Also==
+* [[Commander's Standard]]
+* [[Fire Giant]]
+* [[Tibia Mariner]]
+* [[Valkyrie's Prosthesis]]
+* [[Veteran's Armor]]
+
+{{Navbox Weapons|melee}}
+
+[[ru:Протез ветерана]]

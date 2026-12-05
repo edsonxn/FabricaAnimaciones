@@ -1,0 +1,68 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = ER Zamor Ruins.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Ruin
+|region   = [[Mountaintops of the Giants]]
+|location =
+|owner    =
+}}
+
+'''{{PAGENAME}}''' is a [[Location]] in {{ER}}.
+
+==Overview==
+The [[ruins]] of an ancient settlement inhabited by the [[Zamor Knight]]s, who once challenged the [[Fire Giants]]. The Zamor Ruins are found in the southwestern section of the [[Mountaintops of the Giants]].
+
+The [[Zamor Ice Storm]] sorcery spell is found on a corpse by a stone archway in the southernmost section of the ruins. The [[Smithing-Stone Miner's Bell Bearing 3|<nowiki>Smithing-Stone Miner's Bell Bearing [3]</nowiki>]] is found in an underground cellar accessed from the southwest section of the ruins.
+
+==[[Sites of Grace]]==
+{| class="article-table centerheaders"
+! Site of Grace !! Description
+|-
+| style="text-align:center; width:130px;" | [[File:ER Site of Grace Zamor Ruins.png|128x128px]]<br/>[[Zamor Ruins (grace)|Zamor Ruins]] || The Zamor Ruins site of grace is located northwest of the Zamor Ruins.
+|}
+
+==NPCs==
+*[[Shabriri]]
+==Enemies==
+* [[Zamor Knight]]s
+
+==Notable Loot==
+*[[Zamor Ice Storm]]
+*[[Smithing-Stone Miner's Bell Bearing 3]]
+*[[Invigorating Cured Meat]]
+==Crafting Materials==
+*[[Arteria Leaf]]
+*[[Fire Blossom]]
+*[[Nascent Butterfly]]
+*[[Rimed Rowa]]
+
+==Notes==
+*
+
+==Trivia==
+* {{cut}} The Zamor Ruins was named '''Glaiis Ruins''' in {{1.00}}.
+
+==Gallery==
+<gallery position=center spacing=small>
+Elden Ring Zamor Ruins North.png|Zamor Ruins, north
+</gallery>
+
+==See also==
+* [[Flame Peak]]
+* [[Giant-Conquering Hero's Grave]]
+* [[Stargazer's Ruins]]
+* [[Weeping Evergaol]]
+
+{{Navbox Locations|Mountaintops of the Giants}}
+
+[[Category:Locations]]
+[[Category:Ruins]]
+
+[[ru:Руины Замора]]

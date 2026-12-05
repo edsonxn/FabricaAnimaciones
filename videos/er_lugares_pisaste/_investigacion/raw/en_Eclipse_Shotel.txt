@@ -1,0 +1,78 @@
+{{Infobox Weapon
+| title         = Eclipse Shotel
+| japanese      = 蝕のショーテル<br/>(Shoku no Shōteru)
+| image         = ER Icon weapon Eclipse Shotel.png
+| type          = Curved Sword
+| attack_type   = Slash
+| skills        = Death Flare
+| fp_cost       =16 ( - 16) 
+| weight        = 3.0
+| buy_price     = 
+| sell_price    =1000 
+
+| physical_power    = 77
+| magic_power       = 0
+| fire_power        = 0
+| lightning_power   = 0
+| holy_power        = 77
+| critical          = 100
+| physical_guarded  = 35
+| magic_guarded     = 25
+| fire_guarded      = 25
+| lightning_guarded = 25
+| holy_guarded      = 50
+| guard_boost       = 25
+| range             = 
+| sorcery_scaling   = 
+| incant_scaling    = 
+
+| str_scale     = E
+| dex_scale     = D
+| int_scale     = -
+| fai_scale     = E
+| arc_scale     = -
+| str_req       = 10
+| dex_req       = 25
+| int_req       =0 
+| fai_req       = 30
+| arc_req       =0 
+| effects       = 
+}}
+
+The '''Eclipse Shotel''' is a [[Curved Swords|Curved Sword]], a [[Melee Armaments|melee armament]] {{in|ER}}. It is one of the [[Legendary Armaments (Achievement/Trophy)|legendary armaments]].
+
+== Description ==
+{{Description
+
+|EN_line1= Storied sword and treasure of [[Castle Sol]] that depicts an eclipsed [[sun]] drained of color. One of the [[legendary armaments]].
+
+|EN_line2= In Sol, the sight of an [[eclipse]] inspires a dreadful awe, preventing an onlooker from averting his gaze.
+
+|EN_line3= [[Unique Skill]]: [[Death Flare]]
+
+|EN_line4= Set the lusterless sun ablaze with the [[Prince of Death]]'s [[Prince of Death's Flame|flames]], inflicting the [[Death Blight|death ailment]] upon foes. Follow up with an additional input to bring down the armament, triggering an explosion.
+
+|JP_line1= ソールの城砦に所蔵される宝剣<br/>蝕まれ、色を失くした太陽を象ったもの<br/>「伝説の武器」のひとつ
+
+|JP_line2= ソールでは、それは絶望的畏敬の対象である<br/>人は、大いなる恐れから、目を背けることができない
+
+|JP_line3= 専用戦技「死のフレア」
+
+|JP_line4= 色を失くした太陽に、死王子の炎を宿す戦技<br/>それは、死の状態異常効果を持つ<br/>追加入力で斬り下ろし、炎を爆発させる
+
+}}
+
+== Acquisition ==
+[[Castle Sol]], in the {{grace}} [[Church of the Eclipse]] where there is also a [[Sites of Grace|grace]].
+
+==See Also==
+* [[Eclipse Crest Greatshield]]
+* [[Eclipse Crest Heater Shield]]
+* [[Godwyn the Golden]]
+* [[Helphen's Steeple]]
+* [[Mausoleum Knight]]
+* [[Somber Ancient Dragon Smithing Stone]]
+
+{{Navbox Weapons|curved sword}}
+
+[[ru:Шотель затмения]]

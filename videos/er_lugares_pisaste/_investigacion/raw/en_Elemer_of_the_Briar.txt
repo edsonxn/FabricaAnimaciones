@@ -1,0 +1,340 @@
+{{Infobox Character|japanese=Tesshi no Eremēru 鉄茨のエレメール|image=ER Elemer of the Briar 2.png|aka=Bell Bearing Hunter|location=The Shaded Castle|drops=[[Marais Executioner Sword]]<br>[[Briar's Greatshield]]|predecessors=House of [[Eochaid]]|affiliation=[[Eochaid]]|followers=Briar sorcerers}}
+
+
+'''{{PAGENAME}}''' is a reoccurring boss in {{ER}}.
+
+==Overview==
+Elemer of the Briar, also known as the '''Bell Bearing Hunter''', originally hailed from [[Eochaid]], a land of proudly solitary ascetics.<ref>[[Briar Greatshield]]</ref> He wears iron armor wrapped in iron thorns, which are a mark of the guilty and of those sentenced to death.<ref>[[Briar Helm]]</ref> He was slated for execution at the [[Shaded Castle]], home of the family of House Marais, however he evaded death by snatching the sword from the site of his looming execution and furnished it with battle skills from his homeland.<ref>[[Marais Executioner's Sword]]</ref> He gained the moniker "Bell Bearing Hunter" by killing numerous merchants and instructors<ref>[[Briar Armor]]</ref>, and taking their Bell Bearings.
+
+Elemer can be encountered in the Castellan's Hall of the Shaded Castle, the site of his failed execution. He can also appear in various locations throughout the [[Lands Between]], typically in places where merchants can be found.
+
+The Bell-Bearing Hunter will only appear when resting at night; to make him reappear after being defeated yourself, rest at the grace and set the time to night and then rest again. 
+
+<div class="mw-collapsible mw-collapsed" style="width:100%">
+===Moveset===
+<div class="mw-collapsible-content">
+{| class="article-table"
+! colspan="3" |Eochaid's Dancing Blade
+|-
+|Phase 1
+|Physical
+|Cannot be parried
+|-
+| colspan="3" |Description of move
+|-
+! colspan="3" |Shield slam
+|-
+|Phase 1
+|Physical
+|Cannot be parried
+|-
+| colspan="3" |Description of move
+|-
+! colspan="3" |Sword combo
+|-
+|Phase 1
+|Physical
+|Can be parried
+|-
+| colspan="3" |Description of move
+|-
+|}
+
+
+Can include a separate table for a specific instance of this variant's moveset.
+
+</div>
+</div>
+
+== Strategy ==
+* Try to stick close to him as his ranged sword swipes are much wider and generally harder to predict. 
+* It is possible to bait him into a cycle of repeated shield slams by getting behind him and only landing one attack (lighter weapons can possibly use an uncharged heavy attack and some skills are quick enough to also be used) after each slam. Be aware that he can also follow up with an explosion sometimes, so take a moment to see if the shield begins to glow red as he is about to pull it up. 
+* The grab is rather hard to dodge and very delayed. Wait until his hand begins to move towards you before dodging. It is also possible to dodge by running far enough away or by being behind him. 
+* The blade drill is hard to avoid if rolling to the right and has some reach so try to roll forward and to the left. 
+* His shield charge is very quick so try to stay relatively close as to not provoke it. 
+
+==Bosses==
+<tabber>
+Elemer of the Briar=
+{{Infobox Boss
+|title = Elemer of the Briar
+| japanese    = 鉄茨のエレメール <br>(Tesshi no Eremēru)
+|image = ER Elemer of the Briar 2.png
+|position = left
+|location = [[Shaded Castle]]
+|hp= 4,897
+|runes= 24,000
+|drops= [[Marais Executioner's Sword]]<br>
+[[Briar Greatshield]]
+}}
+===Background===
+Elemer is encountered in the hall at the top of the Shaded Castle. He can channel energy through his sword, allowing him to send it towards the player and control it at a distance, or fire a red beam by rotating it quickly.
+
+The first time he is encountered he will be facing the painting at the end of the room, making a heavy initial attack such as a charged heavy attack more possible. On subsequent attempts he will be facing the entrance. 
+|-|
+Warmaster's Shack=
+{{Infobox Boss
+|title = Bell Bearing Hunter
+| japanese    = 鈴玉狩り <br>(Suzudamagari)
+|image = ER Bell Bearing Hunter Warmaster's Shack.png
+|position = left
+|location = [[Warmaster's Shack]]
+|hp= 2,495
+|runes= 2,700
+|drops= 
+[[Bone Peddler's Bell Bearing]]
+}}
+===Background===
+The Bell Bearing Hunter appears in Warmaster's Shack at night. He will only spawn if the player has talked to [[Knight Bernahl]] and exhausted his dialogue. Bernahl will not be present while the Bell Bearing Hunter is spawned, but will reappear if the player dies or if they defeat the boss.
+|-|
+Church of Vows=
+{{Infobox Boss
+|title = Bell Bearing Hunter
+| japanese    = 鈴玉狩り <br>(Suzudamagari)
+|image = ER Bell Bearing Hunter Church of Vows.png
+|position = left
+|location = [[Church of Vows]]
+|hp= 4,050
+|runes= 6,000
+|drops= 
+[[Meat Peddler's Bell Bearing]]
+}}
+===Background===
+The Bell Bearing Hunter will appear inside the Church of Vows at night. To get him to spawn, speak to [[Miriel, Pastor of Vows]] and listen to all of his dialogue options. Miriel will not be present when the Bell Bearing Hunter appears, but will reappear if the player dies or if they defeat the boss.
+|-|
+Hermit Merchant's Shack=
+{{Infobox Boss
+|title = Bell Bearing Hunter
+| japanese    = 鈴玉狩り <br>(Suzudamagari)
+|image = ER Bell Bearing Hunter Hermit Merchant's Shack.png
+|position = left
+|location = [[Hermit Merchant's Shack]] 
+|hp= 6,216
+|runes= 20,000
+|drops= 
+[[Medicine Peddler's Bell Bearing]]
+}}
+===Background===
+The Bell Bearing Hunter appears at night, in the Hermit Merchant's Shack in the [[Capital Outskirts]]. The [[Hermit Merchant (Capital Outskirts)]] will disappear for the duration of the fight, but will reappear if the player dies or if they defeat the boss. 
+
+This version is actually stronger than Elemer's own fight. 
+|-|
+Isolated Merchant's Shack=
+{{Infobox Boss
+|title = Bell Bearing Hunter
+| japanese    = 鈴玉狩り <br>(Suzudamagari)
+|image = ER Bell Bearing Hunter Isolated Merchant's Shack.png
+|position = left
+|location = [[Isolated Merchant's Shack (Dragonbarrow)]]
+|hp= 10,619
+|runes= 50,000
+|drops= 
+[[Gravity Stone Peddler's Bell Bearing]]
+}}
+===Background===
+The Bell Bearing Hunter appears at night, outside the Isolated Merchant's Shack in [[Greyoll's Dragonbarrow]]. The [[Isolated Merchant (Dragonbarrow)]] will disappear for the duration of the fight, but will reappear if the player dies or if they defeat the boss.
+
+This version is actually the strongest of all the Bell-Bearing Hunter encounters and has twice the health of Elemer's own, named encounter. 
+</tabber>
+
+==Notes==
+* After defeating Elemer of the Briar in Shaded Castle, the [[Briar Set]] will be available for purchase from [[Finger Reader Enia]].
+
+==Trivia==
+*Internally referred to as ''Hagetakakishi'', which means "vulture knight"
+
+==Gallery==
+<gallery>
+ER Concept Art Elemer.jpg|Elemer of the Briar [[Concept Art|concept art]]
+</gallery>
+
+==References==
+{{reflist}}
+{{Navbox Bosses}}
+[[Category:Bosses]]
+
+[[ru:Элемер из Шипов]]<!--
+{{Infobox Boss
+ | type           = Great Enemy
+ | title          = Elemer of the Briar
+ | japanese       = 鉄茨のエレメール<br/>(Tesshi no Eremēru)
+ | aka            = [[Bell Bearing Hunter]]
+ | image          = ER Elemer of the Briar 2.png
+ | ost            = Fallen Knights
+ | location       = 
+ | runes          = 24,000
+ | drops          = 
+* [[Briar Greatshield]]
+* [[Marais Executioner's Sword]]
+ | hp             = 4,897
+ | defense        = 111
+ | poise          = 80
+ | strong_vs      = {{dmg|bleed}} [[Blood Loss]], {{dmg|frost}} [[Frostbite]]
+ | weakness       = {{dmg|pierce}} [[Pierce]], {{dmg|lightning}} [[Lightning]]
+ | res standard   = 35
+ | res slash      = 35
+ | res strike     = 35
+ | res pierce     = 10
+ | res magic      = 40
+ | res fire       = 40
+ | res lightning  = 20
+ | res holy       = 40
+ | res poison     = 332
+ | res rot        = 332
+ | res bleed      = 543
+ | res frost      = 543
+ | res sleep      = 332
+ | res madness    = immune
+ | res death      = immune
+ | status         = 
+ | classification = 
+ | race           = 
+ | role           = 
+ | affiliation    = 
+}}
+{{for|other encounters|Bell Bearing Hunter}}
+{{Quote
+ | citation = Marais Executioner's Sword
+ | speaker  =
+ | text     = Elemer of the Briar, the Bell Bearing Hunter, snatched the sword from the site of his looming execution, and furnished it with battle skills from his home of Eochaid.
+}}
+
+{{Nihongo|'''Elemer of the Briar'''|鉄茨のエレメール|Tesshi no Eremēru|Elemer of the Iron Thorn}}, also known as the '''[[Bell Bearing Hunter]]''', is an optional Great Enemy [[Bosses|boss]] in {{ER}}.
+
+==Background==
+Elemer was an [[aescetics|ascetic]] from [[Eochaid]], a long-vanished lesser kingdom outside the [[Lands Between]].<ref name="Briar Greatshield">[[Briar Greatshield]]: ''"Greatshield from a foreign land, used by Elemer of the Briar. Attacks with this armament utilize the iron thorns that have been wound around its frame. Originates from Eochaid, a land of proudly solitary ascetics."''</ref><ref name="Regalia of Eochaid">[[Regalia of Eochaid]]: ''"Treasured sword of Eochaid, a lesser, long-vanished domain. The copper coloration is not to be confused for rust, but is a conduit for its wielder to move it by their will alone. Swords of Eochaid dance through the skies."''</ref> After [[The Shattering (war)|the Shattering war]] subsided, Elemer stalked and killed numerous merchants and instructors, amassing their [[Bell Bearings]]. He was eventually captured, and enwreathed in rusted iron [[thorns]], marking him for death.<ref name="Briar Helm">[[Briar Helm]]: ''"Battered iron helm from a foreign land. Worn by Elemer of the Briar. The winding, rusted iron briars are a mark of the guilty, and typically indicate a sentence of death. Elemer murdered numerous instructors and merchants, and was known as the Bell Bearing Hunter."''</ref> Before his execution at [[The Shaded Castle]], Elemer seized the ceremonial copper [[Marais Executioner's Sword]], furnishing it with battle skills from his homeland,<ref name="Marais Executioner's Sword">[[Marais Executioner's Sword]]: ''"Storied sword of House Marais, the family of executioners who presided over the Shaded Castle. One of the legendary armaments. Elemer of the Briar, the Bell Bearing Hunter, snatched the sword from the site of his looming execution, and furnished it with battle skills from his home of Eochaid."''</ref> and drove [[Maleigh Marais, Shaded Castle Castellan|Castellan Maleigh Marais]] from the [[castles|castle]], claiming both for himself.<ref name="Stranded Soul Shaded Castle">[[Stranded Soul]] <small>([[The Shaded Castle]])</small>: ''"House Marais is ruined... Just deserts, for falling for that severed harpy. No surprise that guilty cretin took the castle and our storied sword..."''</ref>
+
+He projected himself across the Lands Between as the [[Bell Bearing Hunter]]
+
+==Overview==
+* Variant: [[Bell Bearing Hunter]]
+* {{icon|hp}} [[HP]] (solo): 4,897
+* {{icon|defense}} [[Defense]]: 111
+* [[Stance]]: 80
+* This boss is vulnerable to a [[Critical Attack]] after his [[stance]] is broken
+* Can be [[Parrying|parried]]; two [[Parrying|parries]] are required to break stance
+* Deals {{dmg|standard}} [[Standard]], {{dmg|strike}} [[Strike]]], {{dmg|pierce}} [[Pierce]], and {{dmg|magic}} [[Magic damage]]
+* [[Spirit Ashes]] and [[Multiplayer]] are allowed for this encounter
+
+===Resistances===
+<center>
+{| class="article-table center" style="text-align:left; width:50%;"
+|+ colspan="4" style="text-align:center;" | <big><b>[[Damage Negation]]</b></big><br/><small>A lower value indicates weakness (more damage is dealt).</small>
+|-
+| [[File:ER Custom Stat Icon Defense Standard.png|20px|link=Standard]] '''[[Standard|Std]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|35}}</span>
+| [[File:ER Custom Stat Icon Defense Magic.png|20px|link=Magic]] '''[[Magic]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|40}}</span>
+|-
+| [[File:ER Custom Stat Icon Defense Slash.png|20px|link=Slash]] '''[[Slash]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|35}}</span>
+| [[File:ER Custom Stat Icon Defense Fire.png|20px|link=Fire]] '''[[Fire]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|40}}</span>
+|-
+| [[File:ER Custom Stat Icon Defense Strike.png|20px|link=Strike]] '''[[Strike]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|35}}</span>
+| [[File:ER Custom Stat Icon Defense Lightning.png|20px|link=Lightning]] '''[[Lightning|Ltng]]:''' 
+| style="text-align:right;" | <span>{{TextColor|yellow|20}}</span>
+|-
+| [[File:ER Custom Stat Icon Defense Pierce.png|20px|link=Pierce]] '''[[Pierce]]:''' 
+| style="text-align:right;" | <span>{{TextColor|yellow|10}}</span>
+| [[File:ER Custom Stat Icon Defense Holy.png|20px|link=Holy]] '''[[Holy]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|40}}</span>
+|}
+{| class="article-table center" style="text-align:left; min-width:50%;"
+|+ colspan="4" style="text-align:center;" | <big><b>[[Status Resistance]]</b></big><br/><small>A lower value indicates weakness (less buildup is required to proc).</small>
+|-
+| {{icon|poison|20px|link=Poison}} '''[[Poison]]:''' 
+| style="text-align:right;" | <span>332/430/720/1177</span>
+| {{icon|scarlet rot|20px|link=Scarlet Rot}} '''[[Scarlet Rot|Rot]]:''' 
+| style="text-align:right;" | <span>332/430/720/1177</span>
+|-
+| {{icon|blood loss|20px|link=Blood Loss}} '''[[Blood Loss|Bleed]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|543/833/1290}}</span>
+| {{icon|frostbite|20px|link=Frostbite}} '''[[Frostbite|Frost]]:''' 
+| style="text-align:right;" | <span>{{TextColor|orange|543/833/1290}}</span>
+|-
+| {{icon|sleep|20px|link=Sleep}} '''[[Sleep]]:''' 
+| style="text-align:right;" | <span>332/430/720/1177</span>
+| {{icon|madness|20px|link=Madness}} '''[[Madness]]:''' 
+| style="text-align:right;" | <span>{{TextColor|red|{{immune}}}}</span>
+|}</center>
+
+==Drops==
+* {{r}} 24,000 [[runes]] <small>(solo)</small>
+** {{r}} 18,000 [[runes]] <small>(host)</small>, {{r}} 6,000 [[runes]] <small>(cooperators)</small>
+* [[Briar Greatshield]]
+* [[Marais Executioner's Sword]]
+
+==Location==
+Elemer is encountered in the {{grace}} [[Castellan's Hall]] at the top of [[the Shaded Castle]], the site of his failed execution. He gazes at a large painting of [[Malenia, Blade of Miquella]].
+* Nearest [[Site of Grace]]: {{grace}} [[Shaded Castle Inner Gate]]
+
+==Moveset==
+{{Missing data|}}--><!--stats, moves,...--><!--
+{{Image needed|}}<!--variants, concept art, etc.--><!--
+{| class="article-table mw-collapsible" style="min-width:50%;"
+! colspan="2" | Moveset
+
+|-
+| 
+| 
+
+|-
+| 
+| 
+
+|-
+| 
+| 
+
+|}--><!--
+* Uses [[Eochaid's Dancing Blade]], a violent corkscrew attack
+* He can channel energy through his sword, allowing him to send it towards the player and control it at a distance, or fire a red beam by rotating it quickly.
+
+==Strategy==
+* Try to stick close to him as his ranged sword swipes are much wider and generally harder to predict. 
+* It is possible to bait him into a cycle of repeated shield slams by getting behind him and only landing one attack (lighter weapons can possibly use an uncharged heavy attack and some skills are quick enough to also be used) after each slam. Be aware that he can also follow up with an explosion sometimes, so take a moment to see if the shield begins to glow red as he is about to pull it up. 
+* The grab is rather hard to dodge and very delayed. Wait until his hand begins to move towards you before dodging. It is also possible to dodge by running far enough away or by being behind him. 
+* The blade drill is hard to avoid if rolling to the right and has some reach so try to roll forward and to the left. 
+* His shield charge is very quick so try to stay relatively close as to not provoke it.
+* The first time he is encountered he will be facing the painting at the end of the room, making a heavy initial attack such as a charged heavy attack more possible. 
+
+==Notes==
+* Wears the [[Briar Set]]: [[Briar Helm]], [[Briar Armor]], [[Briar Gauntlets]], [[Briar Greaves]]
+* Wields the [[Briar Greatshield]] and [[Marais Executioner's Sword]]
+* Elemer faces the entrance on subsequent attempts.
+* After defeating Elemer of the Briar in Shaded Castle, the [[Briar Set]] will be available for purchase from [[Finger Reader Enia]].
+
+==Trivia==
+* Internal name: ''Hagetakakishi'' (vulture knight)
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art Elemer.jpg|Elemer of the Briar [[Concept Art|concept art]]
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon weapon Marais Executioner's Sword.png|[[Marais Executioner's Sword]]
+ER Icon shield Briar Greatshield.png|[[Briar Greatshield]]
+
+ER Icon Armor Briar Helm.png|[[Briar Helm]]
+ER Icon Armor Briar Armor.png|[[Briar Armor]]
+ER Icon Armor Briar Armor (Altered).png|[[Briar Armor (Altered)]]
+ER Icon Armor Briar Gauntlets.png|[[Briar Gauntlets]]
+ER Icon Armor Briar Greaves.png|[[Briar Greaves]]
+</gallery>
+
+==See also==
+
+==References==
+{{Reflist|2}}
+
+{{Navbox Bosses}}
+[[Category:Characters]]
+[[Category:Bosses]]
+[[ru:Элемер из Шипов]]
+-->
+[[Category:Knights]]
+[[Category:Nightreign Bosses]]
+[[Category:Characters]]
+[[Category:Lore]]

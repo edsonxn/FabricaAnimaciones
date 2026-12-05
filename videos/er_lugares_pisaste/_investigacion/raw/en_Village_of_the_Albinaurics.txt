@@ -1,0 +1,64 @@
+{{Infobox_Location|title=|type=|region=[[Liurnia of the Lakes]]|location=|appearances=|image=ER Village of the Albinaurics 2.jpeg}}'''Village of the Albinaurics''' is a location in {{ER}}.
+==Overview==
+A secluded Albinauric settlement built into the cliffs beneath a plateau in Liurnia. The village has been ransacked by minions of [[Sir Gideon Ofnir, the All-Knowing]], in search of a medallion which will open the path to [[Miquella's Haligtree]]. The surviving Albinaurics have lost their senses, and will attack when approached.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Village of the Albinaurics  = 
+
+{{Infobox Location
+
+|title =  Village of the Albinaurics
+|image =  ER Site of Grace Village of the Albinaurics.png
+
+}}
+
+In a shack within the village, left after climbing up the slope.
+
+</tabber>
+==NPCs==
+*[[Nepheli Loux|Nepheli Loux, Warrior]]
+*[[Albus the Albinauric]]
+==Bosses==
+*[[Omenkiller]]
+==Enemies==
+*[[Albinauric]]
+*[[Depraved Perfumer]]
+*[[Dog]]
+==Notable Loot==
+*[[Larval Tear]]
+*[[Crystal Sword]]
+*[[Rune Arc]]
+*[[Ivory Sickle]]
+*[[Haligtree Secret Medallion (Right)]] (given by Albus)
+*[[Crucible Knot Talisman]] (obtained from Omenkiller)
+==Crafting Materials==
+*[[Erdleaf Flower]]
+*[[Herba]]
+*[[Miquella's Lily]]
+*[[Mushroom]]
+*[[Rowa Fruit]]
+*[[Albinauric Bloodclot]]
+
+==Notes==
+* 
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Village of the Albinaurics.jpeg|Village of the Albinaurics
+</gallery>
+
+==See also==
+* [[Apostate Derelict]]
+* [[Ensha of the Royal Remains]]
+* [[Ordina, Liturgical Town]]
+* [[Pidia, Carian Servant]]
+
+{{Navbox Locations}}
+
+[[Category:Locations]]
+[[Category:Villages]]
+
+[[ru:Деревня альбиноров]]

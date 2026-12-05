@@ -1,0 +1,32 @@
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -m tts_select
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -m tts_select
+>> 22:20:01 python nucleo/atlas3d/render.py videos/er_lugares_pisaste/atlas/tomas/T6_aldea.json videos/er_lugares_pisaste/atlas/render/T6_aldea.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning THREE.WebGLProgram: Program Info Log: (87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577:
+  0/1047 cuadros (3 s)
+  150/1047 cuadros (16 s)
+  300/1047 cuadros (31 s)
+  450/1047 cuadros (42 s)
+  600/1047 cuadros (53 s)
+  750/1047 cuadros (64 s)
+  900/1047 cuadros (75 s)
+videos/er_lugares_pisaste/atlas/render/T6_aldea.mp4: 1047 cuadros en 86 s
+>> 22:21:48 python videos/er_lugares_pisaste/atlas/hud.py T6_aldea
+T6_aldea: 1047 cuadros → C:\FabricaAnimaciones\videos\er_lugares_pisaste\atlas\final\T6_aldea.mp4
+LISTO 22:24:01
+fin turno 0
+total 846244
+drwxr-xr-x 1 jaire 197609         0 Dec  4 22:24 .
+drwxr-xr-x 1 jaire 197609         0 Dec  4 22:16 ..
+-rw-r--r-- 1 jaire 197609 105173826 Dec  4 20:00 T1_alfileres.mp4
+-rw-r--r-- 1 jaire 197609  78464357 Dec  4 21:19 T2_capilla.mp4
+-rw-r--r-- 1 jaire 197609  90944988 Dec  4 20:43 T3_dominula.mp4
+-rw-r--r-- 1 jaire 197609 200643332 Dec  4 20:20 T4_nokron.mp4
+-rw-r--r-- 1 jaire 197609  92634248 Dec  4 22:16 T5_sol.mp4
+-rw-r--r-- 1 jaire 197609  57456054 Dec  4 22:24 T6_aldea.mp4
+-rw-r--r-- 1 jaire 197609  49793109 Dec  4 20:30 T7_direccion.mp4
+-rw-r--r-- 1 jaire 197609 191418260 Dec  4 20:34 T8_expediente.mp4

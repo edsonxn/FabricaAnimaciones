@@ -1,0 +1,89 @@
+{{Región
+| titulo      = 
+| imagen      = Picos de los gigantes.png
+| fuente      = 
+| tipo        = Región
+| subareas    = [[Tierras prohibidas]]
+[[Pico de la llama]]<br />[[Campo sacroníveo]]
+| mazmorra    = 
+}}
+{{Cita|texto=La remota y desolada cima oriental es el punto más alto y remoto de las Tierras Intermedias y mira hacia el sur, en dirección al Pico de la llama.|habla=Mapa: Picos de los gigantes, este}}
+Los '''{{PAGENAME}}''' son una localización y una región en ''[[Elden Ring]]''.
+
+==Subáreas==
+*[[Tierras prohibidas]]
+*[[Pico de la llama]]
+*[[Campo sacroníveo]]
+
+==Mazmorras==
+<gallery position="center" captionalign="center">
+ER Giants' Mountaintop Catacombs.png|[[Catacumbas de los Picos de los gigantes]]
+ER Castle Sol.png|[[Castillo de Sól]]
+ER Spiritcaller Cave.png|[[Cueva invocadora]]
+ER Giant-Conquering Hero's Grave.png|[[Tumba del héroe matagigantes]]
+ER Hidden Path to the Haligtree.png|[[Camino oculto al Árbol Hierático]]
+ER Consecrated Snowfield Catacombs.png|[[Catacumbas sacroníveas]]
+ER Yelough Anix Tunnel.png|[[Galería de Yelough Anix]]
+ER Cave of the Forlorn.png|[[Cueva del Desolado]]
+</gallery>
+
+==Puntos de interés==
+<gallery position="center" captionalign="center">
+ER Grand Lift of Rold.png|[[Gran Elevador de Rold]]
+ER Zamor Ruins.png|[[Ruinas de Zamor]]
+ER Shack of the Lofty.png|[[Cabaña de los gigantes]]
+ER Stargazer's Ruins.png|[[Ruinas de los Astrónomos]]
+ER Minor Erdtree (Mountaintops of the Giants).png|[[Árbol Áureo pequeño (Picos de los gigantes)]]
+ER Heretical Rise.png|[[Torre de la herejía]]
+ER First Church of Marika (Entrance).png|[[Primera iglesia de Márika]]
+ER Lord Contender's Evergaol.png|[[Cárcel eterna del aspirante a Señor]]
+ER Guardians' Garrison.png|[[Fortín de los guardianes]]
+ER Church of Repose.png|[[Iglesia del Reposo]]
+ER Forge of the Giants.png|[[Forja de los gigantes]]
+ER Yelough Anix Ruins.png|[[Ruinas de Yelough Anix]]
+ER Albinauric Rise.png|[[Torre albináurica]]
+ER Minor Erdtree (Consecrated Snowfield).png|[[Árbol Áureo pequeño (Campo sacroníveo)]]
+ER Apostate Derelict.png|[[Ruinas de la apostasía]]
+Ordina Liturgical Town.png|[[Ordina, ciudad litúrgica]]
+</gallery>
+
+==Lugares de Gracia==
+===[[Tierras prohibidas]]===
+*Tierras prohibidas
+*Gran elevador de Rold
+*Camino oculto al Árbol Hierático
+*Puerta de la torre sagrada oriental de Altus
+*Torre sagrada oriental de Altus
+
+===Picos de los gigantes===
+*Ruinas de Zamor
+*Antiguas ruinas de Valdeneva
+*Lago glacial
+*Primera iglesia de Márika
+*Camino a Crestablanca
+*Mirador de las ruinas de Valdeneva
+*Puerta principal del castillo de Sól
+*Iglesia del Eclipse
+*Azotea del castillo de Sól
+*Cueva invocadora
+
+===[[Pico de la llama]]===
+*Necroposte de los gigantes
+*Iglesia del Reposo
+*Pie de la forja
+*Gigante de fuego
+*Forja de los gigantes
+*Catacumbas de los Picos de los gigantes
+*Tumba del héroe matagigantes
+
+===[[Campo sacroníveo]]===
+*Campo sacroníveo
+*Interior del campo sacroníveo
+*Ordina, ciudad litúrgica
+*Ruinas de la apostasía
+*Catacumbas sacroníveas
+*Cueva del Desolado
+*Galería de Yelough Anix
+
+[[Categoría:Regiones]]
+[[Categoría:Localizaciones]]

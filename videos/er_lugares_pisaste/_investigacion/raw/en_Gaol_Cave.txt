@@ -1,0 +1,62 @@
+{{stub}}{{Infobox_Dungeon
+|region=[[Caelid]]
+|type= Cave
+|boss=[[Frenzied Duelist]]
+|image1=ER Gaol Cave.png
+}}
+
+'''{{PAGENAME}}''' is a dungeon in {{ER}}
+
+==Overview==
+A cave beneath [[Fort Gael]] which has been converted into a prison, accessible by crossing a pool of [[Scarlet Rot]] and unlocked using a [[Stonesword Key]]. The intricate cave system features many locked cells, containing enemies and loot. In the depths of the cave is a chamber occupied by vulgar militiamen, as well as a lever which will unlock the cells when pulled.
+The boss room opens onto a cliff in [[Limgrave]].
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Gaol Cave  = 
+
+{{Infobox Location
+
+|title =  Gaol Cave
+|image =  ER Gaol Cave Grace.png
+
+}}
+
+Found near the entrance to the cave, after passing through a short tunnel. The chest next to the Site of Grace contains a Rune Arc.
+
+</tabber>
+
+
+==Bosses==
+*[[Frenzied Duelist]]
+
+==Enemies==
+
+* [[Giant Rat]]
+* [[Massive Rat]]
+* [[Burning Putrid Corpse]]
+* [[Vulgar Militia]]<br />
+==Notable Loot==
+* [[Rune Arc]]
+* [[Golden Rune 2]]
+* [[Golden Rune 4]]
+* [[Golden Rune 5]]
+* [[Somber Smithing Stone 5]]
+* [[Pillory Shield]]
+* [[Wakizashi]]
+* [[Stonesword Key]]
+* [[Rainbow Stone]]
+* [[Regalia of Eochaid]]
+* [[Glowstone]]
+
+==Crafting Materials==
+* [[Turtle Neck Meat]]
+* [[Old Fang]]
+
+{{Navbox Locations}}
+[[Category:Locations]]
+[[Category:Caves]
+
+[[ru:Тюремная пещера]]

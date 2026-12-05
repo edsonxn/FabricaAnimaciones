@@ -1,0 +1,524 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   2.56,
+   7.5
+  ],
+  [
+   5.192,
+   8
+  ],
+  [
+   13.692,
+   8
+  ],
+  [
+   18.136,
+   8.5
+  ],
+  [
+   22.256,
+   9
+  ],
+  [
+   29.216,
+   8.5
+  ],
+  [
+   40.013,
+   9
+  ],
+  [
+   42.648,
+   9
+  ]
+ ],
+ "estrella": [
+  "«empieza» → tus huellas salen de junto a El primer paso hacia la Iglesia de Elleh y nacen justo delante de su cuerpo: te fuiste sin verla → principio 2",
+  "«a tu espalda» → la cámara se da la vuelta 163° sobre el arranque de las huellas → principio 2",
+  "«tirada contra el muro, en un charco de su propia sangre» → contorno de tiza contra la pared sur de tiza y un charco de sangre que se extiende (charco_sangre_t2c) → principio 1",
+  "«la que te tocaba a ti» → un hilo dorado sale de la doncella y corre entre tus huellas hasta donde fuiste: estaba atada a ti → principio 3",
+  "«lo que llevaba encima» → el brillo de objeto recogible de Elden Ring sobre el cuerpo (botin_t2c) → principio 4"
+ ],
+ "anclas": {
+  "gracia": [
+   0.3836,
+   0.8062,
+   0.6
+  ],
+  "elleh": [
+   0.38,
+   0.792,
+   0.6
+  ],
+  "cuerpo": [
+   0.3841,
+   0.8033,
+   0.25
+  ],
+  "peg_doncella": [
+   0.3997,
+   0.8064,
+   0.3
+  ]
+ },
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 42.648,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/er_lugares_pisaste/mapas/mundo_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "nova",
+   "u": 0.3836,
+   "v": 0.8062,
+   "radio": 1.0,
+   "color": "#ffd27a",
+   "t0": 5.192,
+   "t1": 7.652,
+   "cada": 1.25,
+   "intensidad": 18,
+   "dy": 0.05
+  },
+  {
+   "tipo": "nova",
+   "u": 0.3836,
+   "v": 0.8062,
+   "radio": 1.9,
+   "color": "#fff4d6",
+   "t0": 7.302,
+   "t1": 8.352,
+   "cada": 1.1,
+   "intensidad": 40,
+   "dy": 0.05
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -11.64,
+    3,
+    30.62
+   ],
+   "color": "#fff4d6",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     7.312,
+     0
+    ],
+    [
+     7.382,
+     160
+    ],
+    [
+     8.222,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "huellas",
+   "ruta": [
+    [
+     0.38454,
+     0.79911
+    ],
+    [
+     0.3833,
+     0.7966
+    ],
+    [
+     0.3814,
+     0.7941
+    ],
+    [
+     0.3803,
+     0.7929
+    ]
+   ],
+   "t0": 13.102,
+   "dur": 3.6,
+   "paso": 0.12,
+   "tam": 0.16,
+   "lado": 0.05,
+   "color": "#2a1a0e",
+   "fresca": 0.35,
+   "dy": 0.05
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.3764,
+     0.80644
+    ],
+    [
+     0.3918,
+     0.80644
+    ]
+   ],
+   "t0": 20.006,
+   "dur": 0.55,
+   "color": "#f4f1e8",
+   "borde": "#2a2622",
+   "ancho": 0.045,
+   "guion": 0.22,
+   "hueco": 0.05,
+   "punta": false,
+   "puntaColor": "rgba(255,235,180,1)",
+   "puntaColor2": "rgba(255,200,90,0)",
+   "dy": -0.3
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.37739,
+     0.8033
+    ],
+    [
+     0.37772,
+     0.80237
+    ],
+    [
+     0.37849,
+     0.80195
+    ],
+    [
+     0.37937,
+     0.80225
+    ],
+    [
+     0.3797,
+     0.8019
+    ],
+    [
+     0.38058,
+     0.80097
+    ],
+    [
+     0.3819,
+     0.80039
+    ],
+    [
+     0.38278,
+     0.80027
+    ],
+    [
+     0.383,
+     0.80074
+    ],
+    [
+     0.38212,
+     0.80109
+    ],
+    [
+     0.38102,
+     0.80179
+    ],
+    [
+     0.383,
+     0.8019
+    ],
+    [
+     0.38476,
+     0.80202
+    ],
+    [
+     0.38674,
+     0.80167
+    ],
+    [
+     0.38894,
+     0.80121
+    ],
+    [
+     0.3907,
+     0.80132
+    ],
+    [
+     0.39092,
+     0.8019
+    ],
+    [
+     0.38916,
+     0.80214
+    ],
+    [
+     0.38718,
+     0.8026
+    ],
+    [
+     0.38542,
+     0.80295
+    ],
+    [
+     0.38718,
+     0.80342
+    ],
+    [
+     0.38938,
+     0.80377
+    ],
+    [
+     0.39092,
+     0.804
+    ],
+    [
+     0.3907,
+     0.80458
+    ],
+    [
+     0.38872,
+     0.80446
+    ],
+    [
+     0.3863,
+     0.80435
+    ],
+    [
+     0.38454,
+     0.80446
+    ],
+    [
+     0.38256,
+     0.8047
+    ],
+    [
+     0.38146,
+     0.80505
+    ],
+    [
+     0.38234,
+     0.80574
+    ],
+    [
+     0.3819,
+     0.80609
+    ],
+    [
+     0.38058,
+     0.80539
+    ],
+    [
+     0.3797,
+     0.8047
+    ],
+    [
+     0.37937,
+     0.80435
+    ],
+    [
+     0.37849,
+     0.80465
+    ],
+    [
+     0.37772,
+     0.80423
+    ],
+    [
+     0.37739,
+     0.8033
+    ]
+   ],
+   "t0": 24.156,
+   "dur": 1.05,
+   "color": "#f4f1e8",
+   "borde": "#2a2622",
+   "ancho": 0.028,
+   "guion": 0.09,
+   "hueco": 0.025,
+   "punta": false,
+   "puntaColor": "rgba(255,235,180,1)",
+   "puntaColor2": "rgba(255,200,90,0)",
+   "estrella": true,
+   "dy": -0.3
+  },
+  {
+   "tipo": "charco_sangre_t2c",
+   "u": 0.383,
+   "v": 0.804,
+   "radio": 0.36,
+   "alarga": 1.45,
+   "giro": 0,
+   "t0": 25.356,
+   "dur": 3.6,
+   "color": "#6a0c0c",
+   "borde": "#2a0404",
+   "brillo": 0.5,
+   "semilla": 7,
+   "dy": 0.04,
+   "estrella": true
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.38454,
+     0.80097
+    ],
+    [
+     0.38454,
+     0.79911
+    ],
+    [
+     0.3833,
+     0.7966
+    ],
+    [
+     0.3814,
+     0.7941
+    ],
+    [
+     0.3803,
+     0.7929
+    ]
+   ],
+   "t0": 30.896,
+   "dur": 0.9,
+   "color": "#ffd27a",
+   "borde": "#3a2a10",
+   "ancho": 0.03,
+   "guion": 0.07,
+   "hueco": 0.035,
+   "punta": false,
+   "puntaColor": "rgba(255,235,180,1)",
+   "puntaColor2": "rgba(255,200,90,0)",
+   "dy": -0.29
+  },
+  {
+   "tipo": "botin_t2c",
+   "u": 0.38234,
+   "v": 0.80237,
+   "dy": 0.3,
+   "t0": 40.013,
+   "tam": 0.32,
+   "color": "#fff4d6",
+   "halo": "#ffd27a",
+   "motas": 9,
+   "intensidad": 6,
+   "alcance": 3.2,
+   "semilla": 11,
+   "estrella": true
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.379,
+   "v": 0.799,
+   "dist": 30,
+   "incl": 50,
+   "giro": -14
+  },
+  {
+   "t": 2.56,
+   "u": 0.3822,
+   "v": 0.8035,
+   "dist": 20,
+   "incl": 52,
+   "giro": -12
+  },
+  {
+   "t": 5.192,
+   "u": 0.3832,
+   "v": 0.8045,
+   "dist": 15.5,
+   "incl": 54,
+   "giro": -10.5
+  },
+  {
+   "t": 7.652,
+   "u": 0.3835,
+   "v": 0.8048,
+   "dist": 13.5,
+   "incl": 55,
+   "giro": -9.5
+  },
+  {
+   "t": 12.952,
+   "u": 0.3835,
+   "v": 0.8,
+   "dist": 11.2,
+   "incl": 54,
+   "giro": -9
+  },
+  {
+   "t": 16.152,
+   "u": 0.382,
+   "v": 0.796,
+   "dist": 10.5,
+   "incl": 53,
+   "giro": -8.5
+  },
+  {
+   "t": 18.136,
+   "u": 0.3824,
+   "v": 0.7972,
+   "dist": 11.4,
+   "incl": 54,
+   "giro": -8
+  },
+  {
+   "t": 21.956,
+   "u": 0.3841,
+   "v": 0.803,
+   "dist": 11.0,
+   "incl": 51,
+   "giro": 155
+  },
+  {
+   "t": 25.866,
+   "u": 0.3841,
+   "v": 0.8032,
+   "dist": 10.5,
+   "incl": 54,
+   "giro": 160
+  },
+  {
+   "t": 28.446,
+   "u": 0.3841,
+   "v": 0.8033,
+   "dist": 10.3,
+   "incl": 55,
+   "giro": 163
+  },
+  {
+   "t": 33.333,
+   "u": 0.3843,
+   "v": 0.8032,
+   "dist": 11.0,
+   "incl": 56,
+   "giro": 166
+  },
+  {
+   "t": 40.013,
+   "u": 0.3842,
+   "v": 0.8033,
+   "dist": 10.6,
+   "incl": 56.5,
+   "giro": 168
+  },
+  {
+   "t": 42.648,
+   "u": 0.3841,
+   "v": 0.8034,
+   "dist": 10.1,
+   "incl": 58,
+   "giro": 173
+  }
+ ]
+}

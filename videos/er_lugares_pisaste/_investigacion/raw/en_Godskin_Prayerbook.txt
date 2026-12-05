@@ -1,0 +1,55 @@
+{{Infobox Item
+ | type         = Key Item
+ | sub_type     = Prayerbook
+ | title        = Godskin Prayerbook
+ | image        = ER Icon Book Godskin Prayerbook.png
+ | max_held     = 1
+ | item_effect  = Give to a learned cleric to acquire new [[incantations]]
+ | obtained     = [[Stormveil Castle]]
+ | required_for = [[Black Flame]]<br/>[[Black Flame Blade]]
+}}
+
+The '''Godskin Prayerbook''' is a [[Spellbook]] in {{ER}}.
+
+==Description==
+{{Description
+ | EN_line1 = [[Prayerbook]] bound in supple skin. 
+ | EN_line2 = [[Incantations]] of the [[Gods|god]]-slaying [[Blackflame|black flame]] are written within.
+ | EN_line3 = Can be given to a learned cleric to gain access to the following incantations:
+ | EN_line4 = - [[Black Flame]]<br/>- [[Black Flame Blade]]
+}}
+
+==Effects==
+* The {{PAGENAME}} may be given to either [[Brother Corhyn]] or [[Miriel, Pastor of Vows]] to unlock the following [[Godslayer Incantations|Godslayer incantations]] for purchase:
+** [[Black Flame]] ({{r}} 7,500)
+** [[Black Flame Blade]] ({{r}} 6,000)
+
+==Acquisition==
+'''Location''': [[Stormveil Castle]]
+* Found inside a chest behind an [[Imp Statue|imp statue]] fog wall that requires a [[Stonesword Key]] to open.
+* The cellar entrance is to the left of the courtyard when entering through the main gate and is guarded by [[Giant Rat|rats]].
+
+==Notes==
+* The benefits of the {{PAGENAME}} do not carry over into [[New Game Plus|New Game Plus (NG+)]].
+* The Godskin Prayerbook was likely among the treasures stolen by [[Godrick the Grafted]] when he fled [[Leyndell, Royal Capital]] during [[the Shattering]].<ref>[[Mimic's Veil]]</ref>
+
+==Gallery==
+<gallery>
+ER Icon Spell Black Flame.png|[[Black Flame]]
+ER Icon Spell Black Flame Blade.png|[[Black Flame Blade]]
+</gallery>
+
+==See also==
+* [[Blackflame]]
+* [[Gloam-Eyed Queen]]
+* [[Godskin Apostles]]
+* [[Godskin Swaddling Cloth]]
+* [[Godslayer's Seal]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Key Items}}
+[[Category:Key Items]]
+[[Category:Spellbooks]]
+
+[[ru:Молитвослов божественной кожи]]

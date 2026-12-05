@@ -1,0 +1,39 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = ER Wyndham Ruins.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Ruin
+|region   = [[Altus Plateau]]
+|location = 
+|owner    =
+}}
+
+'''{{PAGENAME}}''' is a location in {{ER}}.
+
+==Overview==
+A flooded, ruined settlement at the base of [[Mt. Gelmir]]. The ruins are overrun by [[Those Who Live in Death]], led by a Tibia Mariner.
+
+==Bosses==
+*[[Tibia Mariner]]
+==Enemies==
+*[[Skeleton]]
+==Notable Loot==
+*[[Smithing Stone 5]]
+*[[Pearldrake Talisman +1]]
+*[[Dappled White Cured Meat]]
+*[[Tibia's Summons]] (dropped by Tibia Mariner)
+*[[Deathroot]] (dropped by Tibia Mariner)
+==Crafting Materials==
+*[[Altus Bloom]]
+*[[Golden Rowa]]
+{{Navbox Locations}}
+[[Category: Locations]]
+[[Category: Ruins]]
+
+[[ru:Руины Виндхэма]]

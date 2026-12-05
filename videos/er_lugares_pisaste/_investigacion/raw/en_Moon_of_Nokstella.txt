@@ -1,0 +1,31 @@
+{{Infobox_Item
+| title       = Moon of Nokstella
+| image       = talisman_moon_of_nokstella.png
+| type        = Talisman
+| item_effect = Increases memory slots by 2
+| weight      = 0.8
+| sell_price  = 2,000
+|japanese=ノクステラの月}}
+'''Moon of Nokstella''' is a [[Talismans|talisman]] in {{ER}}.
+
+Increases memory slots by 2.
+
+== Description ==
+{{Description
+| EN_line1 = This [[Legendary Talismans (Achievement/Trophy)|legendary talisman]] is a treasure of [[Nokstella, Eternal City|Nokstella]], the [[Eternal Cities|Eternal City]].
+| EN_line2 = Increases [[Memory Slots|memory slots]].
+| EN_line3 = This talisman represents the lost [[Black Moon|black moon]]. The [[moon]] of Nokstella was the guide of countless [[stars]].
+| JP_line1 = 永遠の都、ノクステラの秘宝<br/>「伝説のタリスマン」のひとつ
+| JP_line2 = 記憶スロットを増やす
+| JP_line3 = それは、彼らが失くした黒い月を模している<br/>ノクステラの月は、無数の星を従えていた}}
+
+== Acquisition ==
+'''Location''':  [[Nokstella, Eternal City]]
+* The {{PAGENAME}} is the end of dungeon reward for Nokstella, Eternal City. It is looted from a treasure chest in the base of a [[Chair-Crypt]] housed within a cathedral located in the upper northwestern section of the city.
+* It is protected by a [[Nox Swordstress]] and two [[Mimic Tear]]s.
+
+==Notes==
+* Stacks with [[Memory Stone]]s and other Memory Slot buffs.
+
+{{Navbox Talismans}}
+[[ru:Луна Нокстеллы]]

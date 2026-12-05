@@ -1,0 +1,48 @@
+{{Infobox Armor
+| title      = Festive Garb
+| image      = ER Icon Armor Festive Garb.png
+| type       = Chest
+| altered    = Yes
+| weight     =  4.1
+| buy_price  = 
+| sell_price =100 
+
+| physical   = 4.2
+| vs_strike  = 5.3
+| vs_slash   = 6.1
+| vs_pierce  = 5.3
+| magic      = 12.6
+| fire       = 11.9
+| lightning  = 12.4
+| holy       = 13.0
+| immunity   = 42
+| robustness = 21
+| focus      = 67
+| vitality   = 67
+| poise      = 1
+}}
+'''Festive Garb''' is an [[armor|armor piece]] found in {{ER}}.
+
+== Description ==
+{{Description
+|EN=''Ceremonial garb worn by [[Dominula Dancer|dancers]] at the [[Dominula Festival|festivities]] in [[Dominula]], the [[Villages|village]] of [[windmills]].''
+
+''Faintly [[blood]]stained.''
+
+|JP=風車の村、ドミヌラの祝祭で用いられる 踊り子たちの礼服
+
+うっすらと血汚れが見られる
+}}
+
+== Acquisition ==
+Chance to drop from the dancing enemies that wear it in Windmill Village, located in Altus Plateau. Cannot be altered by yourself or by Boc.
+
+==Notes==
+* The altered version has the exact same description as the normal version.
+
+==See Also==
+*[[Festive Garb (Altered)]]
+
+{{Navbox Armor|chest}}
+
+[[ru:Праздничная одежда]]

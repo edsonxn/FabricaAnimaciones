@@ -1,0 +1,64 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = ER Night's Sacred Ground.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     =
+|region   = [[Nokron, Eternal City]]
+|location =
+|owner    =
+}}
+
+'''{{PAGENAME}}''' is a location in {{ER}}.
+
+==Overview==
+A district within [[Nokron, Eternal City]], accessed by traversing the rooftops south of the Ancestral Woods Site of Grace. A large cathedral-like building can be entered via a window, by climbing across the top of a large gate. The [[Mimic Tear Ashes]] can be obtained from a chest behind a door that requires a [[Stonesword Key]] to open. 
+
+On the lower level is a long street populated by [[Silver Tear]]s and Mimic Tears, one of which transforms into a [[Troll]]. The secret treasure of Nokron, the [[Fingerslayer Blade]], is found below a chair-crypt that props up a vast corpse.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Night's Sacred Ground  = 
+
+{{Infobox Location
+
+|title =  Night's Sacred Ground
+|image =  ER Site of Grace Night's Sacred Ground.png
+
+}}
+Found at the lowest level of the area, after exiting the cathedral.
+
+</tabber>
+
+==Enemies==
+*[[Silver Tear]]
+*[[Mimic Tear]]
+*[[Silver Tear|Giant Silver Tear]]
+*[[Nox Swordstress]]
+*[[Nox Nightmaiden]]
+*[[Troll]] (mimic)
+==Notable Loot==
+*[[Mimic Tear Ashes]]
+*[[Fingerslayer Blade]]
+*[[Celestial Dew]]
+*[[Black Whetblade]]
+*[[Smithing Stone 3]]
+*[[Nox Flowing Hammer]]
+*[[Golden Rune 7]]
+*[[Soft Cotton]]
+*[[Rejuvenating Boluses]]
+*[[Rune Arc]]
+==Crafting Materials==
+*[[Silver Tear Husk]]
+*
+{{Navbox Locations}}
+[[Category: Locations]]
+
+[[ru:Священная земля Ночи]]

@@ -1,0 +1,357 @@
+{
+    "mapImage": "ER Full map.jpg",
+    "pageCategories": [],
+    "defaultSort": "",
+    "description": "Displays the location of different [[Maps]].",
+    "coordinateOrder": "xy",
+    "mapBounds": [
+        [
+            0,
+            0
+        ],
+        [
+            7932,
+            14999
+        ]
+    ],
+    "origin": "bottom-left",
+    "useMarkerClustering": false,
+    "categories": [
+        {
+            "id": "1",
+            "listId": 1,
+            "name": "Map",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": "",
+            "icon": "File:ER Interactive Map Icon Map.png"
+        }
+    ],
+    "markers": [
+        {
+            "categoryId": "1",
+            "position": [
+                3117.084054692111,
+                9276.75
+            ],
+            "popup": {
+                "title": "Map: Limgrave, West",
+                "description": "Found by the crossroad in the middle of [[Waypoint Ruins]].",
+                "link": {
+                    "url": "Map Limgrave, West",
+                    "label": "Map: Limgrave, West"
+                },
+                "image": "File:ER Icon Map (Limgrave, West).png"
+            },
+            "id": "1"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                3698.9610915475096,
+                9199.459223236983
+            ],
+            "popup": {
+                "title": "Map: Limgrave, East",
+                "description": "Found near the road in the middle of [[Mistwood]].",
+                "link": {
+                    "url": "Map Limgrave, East",
+                    "label": "Map: Limgrave, East"
+                },
+                "image": "File:ER Icon Map (Limgrave, East).png"
+            },
+            "id": "2"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                3478.0158538303003,
+                8146.5772260502135
+            ],
+            "popup": {
+                "title": "Map: Weeping Peninsula",
+                "description": "Found on the road south of the [[Castle Morne Rampart]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Weeping Peninsula",
+                    "label": "Map: Weeping Peninsula"
+                },
+                "image": "File:ER Icon Map (Weeping Peninsula).png"
+            },
+            "id": "3"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                2244.757044650648,
+                10026.774157225243
+            ],
+            "popup": {
+                "title": "Map: Liurnia, East",
+                "description": "Found near the road in the middle of [[Laskyar Ruins]].",
+                "link": {
+                    "url": "Map Liurnia, East",
+                    "label": "Map: Liurnia, East"
+                },
+                "image": "File:ER Icon Map (Liurnia, East).png"
+            },
+            "id": "4"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                1977.775162961055,
+                10589.631155049736
+            ],
+            "popup": {
+                "title": "Map: Liurnia, North",
+                "description": "Found near the [[Academy Gate Town]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Liurnia, North",
+                    "label": "Map: Liurnia, North"
+                },
+                "image": "File:ER Icon Map (Liurnia, North).png"
+            },
+            "id": "5"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                1352.4303334240753,
+                11565.792066477763
+            ],
+            "popup": {
+                "title": "Map: Liurnia, West",
+                "description": "Found near the road south of [[Kingsrealm Ruins]].",
+                "link": {
+                    "url": "Map Liurnia, West",
+                    "label": "Map: Liurnia, West"
+                },
+                "image": "File:ER Icon Map (Liurnia, West).png"
+            },
+            "id": "6"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                4447.699291756837,
+                9194
+            ],
+            "popup": {
+                "title": "Map: Caelid",
+                "description": "Found near the road, east of the [[Cathedral of Dragon Communion]].",
+                "link": {
+                    "url": "Map Caelid",
+                    "label": "Map: Caelid"
+                },
+                "image": "File:ER Icon Map (Caelid).png"
+            },
+            "id": "7"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                4538.285990072496,
+                9867.498354762973
+            ],
+            "popup": {
+                "title": "Map: Dragonbarrow",
+                "description": "Found near the road south of the [[Divine Tower of Caelid]].",
+                "link": {
+                    "url": "Map Dragonbarrow",
+                    "label": "Map: Dragonbarrow"
+                },
+                "image": "File:ER Icon Map (Dragonbarrow).png"
+            },
+            "id": "8"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                2525.588727129648,
+                12309
+            ],
+            "popup": {
+                "title": "Map: Altus Plateau",
+                "description": "Found near the road, north of the [[Altus Highway Junction]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Altus Plateau",
+                    "label": "Map: Altus Plateau"
+                },
+                "image": "File:ER Icon Map (Altus Plateau).png"
+            },
+            "id": "9"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                1728.2348427971187,
+                12692.38994560323
+            ],
+            "popup": {
+                "title": "Map: Mt. Gelmir",
+                "description": "Found west of the [[Road of Iniquity]] [[Site of Grace]], north of [[Volcano Manor]].",
+                "link": {
+                    "url": "Map Mt. Gelmir",
+                    "label": "Map: Mt. Gelmir"
+                },
+                "image": "File:ER Icon Map (Mt. Gelmir).png"
+            },
+            "id": "10"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                3029.066622004465,
+                12120.870889709204
+            ],
+            "popup": {
+                "title": "Map: Leyndell, Royal Capital",
+                "description": "Found near the [[Outer Wall Phantom Tree]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Leyndell, Royal Capital",
+                    "label": "Map: Leyndell, Royal Capital"
+                },
+                "image": "File:ER Icon Map (Leyndell, Royal Capital).png"
+            },
+            "id": "11"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                4589.839169781625,
+                12627
+            ],
+            "popup": {
+                "title": "Map: Mountaintops of the Giants, West",
+                "description": "Found south of the [[Zamor Ruins]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Mountaintops of the Giants, West",
+                    "label": "Map: Mountaintops of the Giants, West"
+                },
+                "image": "File:ER Icon Map (Mountaintops of the Giants, West).png"
+            },
+            "id": "12"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                5108.679142221976,
+                12843.887573472448
+            ],
+            "popup": {
+                "title": "Map: Mountaintops of the Giants, East",
+                "description": "Found near the [[Giant's Gravepost]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Mountaintops of the Giants, East",
+                    "label": "Map: Mountaintops of the Giants, East"
+                },
+                "image": "File:ER Icon Map (Mountaintops of the Giants, East).png"
+            },
+            "id": "13"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                4396.881709844903,
+                13241.281584499287
+            ],
+            "popup": {
+                "title": "Map: Consecrated Snowfield",
+                "description": "Found past the frozen river north of the [[Inner Consecrated Snowfield]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Consecrated Snowfield",
+                    "label": "Map: Consecrated Snowfield"
+                },
+                "image": "File:ER Icon Map (Consecrated Snowfield).png"
+            },
+            "id": "14"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                4128.973306821571,
+                1772.7167004346745
+            ],
+            "popup": {
+                "title": "Map: Siofra River",
+                "description": "Located on a corpse at the bottom of the stairs leading to the [[Hallowhorn Grounds]].",
+                "link": {
+                    "url": "Map: Siofra River",
+                    "label": "Map: Siofra River"
+                },
+                "image": "File:ER Icon Map (Siofra River).png"
+            },
+            "id": "15"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                4682.102646075153,
+                1972
+            ],
+            "popup": {
+                "title": "Map: Mohgwyn Palace",
+                "description": "Located on a corpse in the middle of the ruins next to the [[Dynasty Mausoleum Entrance]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Mohgwyn Palace",
+                    "label": "Map: Mohgwyn Palace"
+                },
+                "image": "File:ER Icon Map (Mohgwyn Palace).png"
+            },
+            "id": "16"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                1959.9799089327098,
+                3723.4475330330624
+            ],
+            "popup": {
+                "title": "Map: Ainsel River",
+                "description": "Located on a corpse next to the [[Hermit Merchant (Ainsel River)|Hermit Merchant]] of [[Ainsel River]].",
+                "link": {
+                    "url": "Map: Ainsel River",
+                    "label": "Map: Ainsel River"
+                },
+                "image": "File:ER Icon Map (Ainsel River).png"
+            },
+            "id": "17"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                1710.4915123584017,
+                3684.0263299819126
+            ],
+            "popup": {
+                "title": "Map: Lake of Rot",
+                "description": "Located on the shore south of the [[Lake of Rot Shoreside]] [[Site of Grace]].",
+                "link": {
+                    "url": "Map Lake of Rot",
+                    "label": "Map: Lake of Rot"
+                },
+                "image": "File:ER Icon Map (Lake of Rot).png"
+            },
+            "id": "18"
+        },
+        {
+            "categoryId": "1",
+            "position": [
+                3547.4047583740107,
+                4745.39360854292
+            ],
+            "popup": {
+                "title": "Map: Deeproot Depths",
+                "description": "Located on a corpse found on the steps of a folly.",
+                "link": {
+                    "url": "Map Deeproot Depths",
+                    "label": "Map: Deeproot Depths"
+                },
+                "image": "File:ER Icon Map (Deeproot Depths).png"
+            },
+            "id": "19"
+        }
+    ],
+    "paths": [],
+    "regions": []
+}

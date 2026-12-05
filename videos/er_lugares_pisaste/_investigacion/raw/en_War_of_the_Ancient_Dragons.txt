@@ -1,0 +1,72 @@
+{{Infobox Lore
+| type       = Event
+| title      = War of the Ancient Dragons
+| image      = ER Leyndell, Royal Capital.png
+| location   = *[[Leyndell, Royal Capital]]
+*[[Altus Plateau]]
+*[[Crumbling Farum Azula]]
+| status     = * Ancient Dragons defeated.
+**Ancient Dragons assimilated into the Golden Order.
+***Ancient Dragon Cult spread among knights of Leyndell.
+****Knights of Leyndell gain the power of golden lightning.
+| combatants = * [[Ancient Dragon]]s
+** [[Beastmen]]
+** [[Banished Knight]]s
+----
+* [[Tree Sentinel]]s
+** [[Draconic Tree Sentinel]]s
+* [[Leyndell Knight]]s
+**[[Leyndell Soldier]]s
+***[[Leyndell Foot Soldier]]s
+| commanders = *[[Ancient Dragon Gransax]]
+*[[Lichdragon Fortissax|Ancient Dragon Fortissax]]
+----
+*[[Queen Marika the Eternal]]
+**[[Godwyn the Golden]]
+}}
+
+{{Quote
+|text=Godwyn the Golden fought to the last, earning the friendship of dread Fortissax.}}
+
+The '''War of the Ancient Dragons'''<ref>[[Dragon Cult Prayerbook]]</ref>, refers to the conflict in the [[Lands Between]] between the forces of [[Leyndell, Royal Capital|Leyndell]] and the [[Ancient Dragons]].<ref>[[Lightning Strike]]</ref>
+
+== Background ==
+During the reign of [[Queen Marika the Eternal]] and [[Godfrey, First Elden Lord|Godfrey]], the first [[Elden Lord]], at some point after the end of the [[Age of Plenty]]<ref>[[:File:ER Icon Spell Golden Lightning Fortification.png]]</ref> the royal capital of Leyndell was attacked by [[Ancient Dragon Gransax]].<ref name="Fortification">[[Golden Lightning Fortification]]: "''This incantation was used by the knights of the Erdtree during the assault by the great ancient dragon Gransax, and the bitter War of the Ancient Dragons that followed.''"</ref> 
+
+The immense dragon wielding a [[Bolt of Gransax|giant golden spear]] managed to fell the walls of Leyndell for the first time in recorded history and wreck havoc upon the city until it was finally defeated, his massive corpse left lying between the [[Fortified Manor]] and the lower city. Gransax's assault marked the beginning of the War against the Ancient Dragons.<ref>[[Bolt of Gransax]]: "''A great ancient dragon, Gransax once rained calamity upon the Royal Capital - the only time in historical record that Leyndell's walls have fallen. This marked the dawn of the war against the ancient dragons.''"</ref> 
+
+For the battles to come, the priests of the Erdtree would develop [[Golden Lightning Fortification|incantations]] to protect the knights of Leyndell against the lightning of the dragons.<ref name="Fortification"/>
+
+==Battles==
+
+The dragon's attack on the capital caused some among the [[Tree Sentinel]]s, the guardians of the [[Erdtree]],<ref>[[Tree Sentinel Armor]]</ref> to have an epiphany; According to them, the only way to protect the Erdtree was to become [[dragon]]s themselves.<ref name="Armor">[[Malformed Dragon Helm]]: "''A malformed golden helm. Adorned with various dragon imagery and worn by the misshapen Tree Sentinels. After the great ancient dragon Gransax attacked, the sentinels had an epiphany. The only way to truly protect the Erdtree was to become dragons themselves.''"</ref> Thus, some of the Sentinels began to emulate the Ancient Dragons in order to provide proper protection for the Erdtree against the new threat. They adorned their [[Malformed Dragon Armor|armor]] with dragon imagery<ref name="Armor"/> and wielding [[Dragon Greatclaw|weapons]] and [[Dragonclaw Shield|shields]] imbued with red [[lightning]], crafted whittling from the claws of great dragon that fell on their city.<ref>[[Dragon Greatclaw]]: "''Weapon said to have been whittled from the claw of a great, ancient dragon, wielded by grotesque Tree Sentinels who yet serve the Erdtree. The claw is enwreathed with lightning, and tears through the dragons' feeble descendants with ease.''"</ref><ref>[[Dragonclaw Shield]]: "''Greatshield said to have been whittled from the claw of a great, ancient dragon, wielded by grotesque Tree entinels who yet serve the Erdtree. Imbued with lightning.''"</ref> From then on, these grotesque Tree Sentinels are referred to as [[Draconic Tree Sentinel]]s. 
+
+The last battle of the war happened in the [[Altus Plateau]], outside the outer walls of Leyndell.<ref name="Monumen">[[Sword Monuments]]: "''The Routing of the Ancient Dragons. Godwyn the Golden fought to the last, Earning the friendship of dread Fortissax''"</ref> [[Godwyn the Golden]], the son of Queen Marika and Lord Godfrey, engaged in conflict against [[Lichdragon Fortissax|Ancient Dragon Fortissax]], who had stood out during the war for its usage of [[Fortissax's Lightning Spear|twin red lightning stakes]] and was known as the "mightiest boulderstone".<ref name="Fortissax">[[Fortissax's Lightning Spear]]: "''During the War of the Ancient Dragons, these twin red lightning stakes were the hallmark of one ancient dragon who was called the mightiest boulderstone.''"</ref>
+
+Fighting with courage, Godwyn triumphed over Fortissax before eventually befriending him and sparing his life.<ref name="Spear">[[Lightning Spear]]: "''Long ago, Godwyn the Golden defeated the ancient dragon Fortissax, and befriended his fallen foe — an event that gave rise to the ancient dragon cult in the capital.''"</ref> This event marked the end of the war against the Ancient Dragons and their integration into the [[Golden Order]].<ref name="Spear"/>  
+
+== Aftermath ==
+
+Through his friendship with Fortissax, Godwyn learned to channel golden lightning.<ref>[[Death Lightning]]: ''"Incantation that channels the power of the ancient dragon Fortissax, now corrupted by Death. It is said that this golden lightning was wielded by Godwyn, who befriended Fortissax."''</ref> and their bond gave rise to the [[Ancient Dragon Cult]] in Leyndell. The dragon cult worshiped the ancient dragons and their [[Dragon Cult Incantations|incantations]] channeled lightning instead of the power of the [[Erdtree]], but these practices were sanctioned by the Golden Order, as [[lightning]] and the [[Gravel Stone]]s of the dragons were imbued with [[gold]].<ref>[[Gravel Stone Seal]]: ''"Sacred seal made from Gravel Stone thought to be an ancient dragon scale. Enhances Dragon Cult incantations of the Royal Capital. The worship of the ancient dragons does not conflict with belief in the Erdtree. After all, this seal, and lighting itself, are both imbued with gold."''</ref> 
+
+The cultists devotedly worshipped the Ancient Dragons and prayed for their golden lightning incantations thus adding another great power to Leyndell's arsenal,<ref>[[Ancient Dragon Knight Kristoff]]</ref><ref>[[Honed Bolt]]</ref> although the red-hued incantations remained a secret of Farum Azula, as its [[Ancient Dragon Prayerbook|prayerbooks]] never reached the rest of the Lands Between.<ref>[[Ancient Dragons' Lightning Spear]]: "''A secret incantation of the capital's ancient dragon cult. [...] Spoken of in legend, red lightning is the weapon wielded by the ancient dragons.''"</ref><ref>[[Ancient Dragon Prayerbook]]: "''Prayerbook of the capital's Dragon Cult. A lost tome that never reached the Lands Between.''"</ref><ref>[[Ancient Dragon Prayerbook#Acquisition]]</ref>
+
+[[Ancient Dragon Lansseax]], the sister of Fortissax, assumed a human form and became the priestess for the Dragon Cult of Leyndell to interact with its knights.<ref>[[Lansseax's Glaive]]: "''Lansseax was the sister of Fortissax. It is said that she took the form of a human to commune with the knights as a priestess of the ancient dragon cult.''"</ref>  Only those loved by the dragons could receive the blessing of their lightning and survive their lightning,<ref>[[Dragonbolt Blessing]]</ref> with [[Vyke the Dragonspear]] being the most favored by Lansseax and able to imbue his body even with red lightning.<ref>[[Vyke's Dragonbolt]]</ref>
+
+==Trivia==
+*It is possible that during the war, battles between Leyndell forces and Dragons happened even in [[Crumbling Farum Azula]].
+**The [[Golden Lightning Fortification]] incantation used during the war is obtained from a scarab rolling the ashes left on the ruined city<ref>[[Golden Lightning Fortification#Acquisition]]</ref>
+**Golden Runes from 9 to 12, those of people born at the foot of the Erdtree and those of people that first served it, can be found on the ruined city.
+**Two [[Crucible Knight]]s can still be found fighting [[Beastmen]] in the ruined city.<ref>[[Crucible Knight#Locations]]</ref>
+*It is possible that, in the last battle of the war, [[Demigods]] or nobles closely affiliated with the [[Golden Lineage]] fought and died.
+**The [[Sainted Hero's Grave]], built close to the site of the last battle, implies that champions of holy status were buried in the catacomb.
+***The banners found on the Sainted Hero's Grave display the symbol of the Golden Lineage.<ref>[[:File:Sainted Grave Banner.jpg]]</ref>
+****Godwyn was the first Demigod to die in "recorded history".<ref>[[Sorcerer Rogier]]: "''Someone stole a fragment of the Rune of Death from Maliketh, the Black Blade. And on a bitter night, murdered Godwyn the Golden. That was the first recorded Death of a demigod in all history.''"</ref>
+
+== References ==
+{{reflist|2}}
+
+[[Category:Lore]]
+[[Category:Events]]
+
+[[ru:Война против древних драконов]]

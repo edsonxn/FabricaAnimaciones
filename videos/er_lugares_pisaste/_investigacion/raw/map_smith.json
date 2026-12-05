@@ -1,0 +1,177 @@
+{
+    "mapImage": "ER Full map.jpg",
+    "pageCategories": [],
+    "defaultSort": "",
+    "description": "{{stub}}\nLocations of smithing stones",
+    "coordinateOrder": "xy",
+    "mapBounds": [
+        [
+            0,
+            0
+        ],
+        [
+            7932,
+            14999
+        ]
+    ],
+    "origin": "bottom-left",
+    "useMarkerClustering": true,
+    "categories": [
+        {
+            "id": "1",
+            "listId": 1,
+            "name": "Smithing Stone 1",
+            "color": "#684723",
+            "symbol": "1",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "2",
+            "listId": 2,
+            "name": "Smithing Stone 2",
+            "color": "#684723",
+            "symbol": "2",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "3",
+            "listId": 3,
+            "name": "Smithing Stone 3",
+            "color": "#684723",
+            "symbol": "3",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "4",
+            "listId": 4,
+            "name": "Smithing Stone 4",
+            "color": "#684723",
+            "symbol": "4",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "5",
+            "listId": 5,
+            "name": "Smithing Stone 5",
+            "color": "#a48618",
+            "symbol": "5",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "6",
+            "listId": 6,
+            "name": "Smithing Stone 6",
+            "color": "#a48618",
+            "symbol": "6",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "7",
+            "listId": 7,
+            "name": "Smithing Stone 7",
+            "color": "#59607a",
+            "symbol": "7",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "8",
+            "listId": 8,
+            "name": "Smithing Stone 8",
+            "color": "#59607a",
+            "symbol": "8",
+            "symbolColor": "#fff"
+        },
+        {
+            "id": "9",
+            "listId": 9,
+            "name": "Ancient Dragon Smithing Stone",
+            "color": "#bea844",
+            "symbol": "A",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "10",
+            "listId": 10,
+            "name": "Somber Smithing Stone 1",
+            "color": "#dddddd",
+            "symbol": "1",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "11",
+            "listId": 11,
+            "name": "Somber Smithing Stone 2",
+            "color": "#dddddd",
+            "symbol": "2",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "12",
+            "listId": 12,
+            "name": "Somber Smithing Stone 3",
+            "color": "#dddddd",
+            "symbol": "3",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "13",
+            "listId": 13,
+            "name": "Somber Smithing Stone 4",
+            "color": "#dddddd",
+            "symbol": "4",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "14",
+            "listId": 14,
+            "name": "Somber Smithing Stone 5",
+            "color": "#dddddd",
+            "symbol": "5",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "15",
+            "listId": 15,
+            "name": "Somber Smithing Stone 6",
+            "color": "#dddddd",
+            "symbol": "6",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "16",
+            "listId": 16,
+            "name": "Somber Smithing Stone 7",
+            "color": "#dddddd",
+            "symbol": "7",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "17",
+            "listId": 17,
+            "name": "Somber Smithing Stone 8",
+            "color": "#dddddd",
+            "symbol": "8",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "18",
+            "listId": 18,
+            "name": "Somber Smithing Stone 9",
+            "color": "#dddddd",
+            "symbol": "9",
+            "symbolColor": "#000"
+        },
+        {
+            "id": "19",
+            "listId": 19,
+            "name": "Somber Ancient Dragon Smithing Stone",
+            "color": "#dddddd",
+            "symbol": "A",
+            "symbolColor": "#000"
+        }
+    ],
+    "markers": [],
+    "paths": [],
+    "regions": [],
+    "markerProgress": true
+}

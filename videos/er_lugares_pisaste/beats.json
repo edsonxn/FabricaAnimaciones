@@ -1,0 +1,1170 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.37,
+  "tipo": "video",
+  "texto": "En Liurnia, al pie de un acantilado, hay un pueblo destrozado. Casas rotas, vasijas que hablan,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.37,
+  "t1": 18.953,
+  "tipo": "video",
+  "texto": "y unos seres pálidos que salen a tu encuentro en cuanto pones un pie dentro. Casi todo el mundo pasa por ahí, mata al jefe y sigue su camino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.953,
+  "t1": 28.383,
+  "tipo": "video",
+  "texto": "Pero el hombre que ordenó destrozar ese pueblo no está ahí. Está en la Mesa Redonda, y te da consejos desde el primer día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 28.383,
+  "t1": 33.463,
+  "tipo": "video",
+  "texto": "Y en algún momento, sin que te des cuenta, te da también la dirección del pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.463,
+  "t1": 42.26,
+  "tipo": "video",
+  "texto": "Para que vayas tú a terminar el trabajo. Elden Ring está lleno de sitios así.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.26,
+  "t1": 50.482,
+  "tipo": "video",
+  "texto": "Los cruzas con prisa, mirando el mapa para saber a dónde vas, y nunca te preguntas qué pasó ahí antes de que llegaras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.482,
+  "t1": 59.582,
+  "tipo": "video",
+  "texto": "Hoy el mapa es la escena del crimen. Cinco lugares que pisaste. En cada uno, una prueba escondida en la descripción de un objeto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.582,
+  "t1": 67.762,
+  "tipo": "video",
+  "texto": "o en la boca de alguien a quien casi nadie escucha hasta el final. Y detrás de cada uno, un culpable.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.762,
+  "t1": 77.022,
+  "tipo": "video",
+  "texto": "Gabo nos contó que empezó Elden Ring en septiembre, y que lo terminó sin terminar de entender el lore. Gabo, eso le pasa a casi todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.022,
+  "t1": 84.201,
+  "tipo": "video",
+  "texto": "Lo bueno es que hoy no te va a hacer falta entender el lore. Te va a bastar con mirar al suelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 84.201,
+  "t1": 94.141,
+  "tipo": "video",
+  "texto": "Y antes de empezar, la reseña de Óscar, en el video de Márika. Dale chance a los personajes secundarios. Los empíreos son los protagonistas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.141,
+  "t1": 102.786,
+  "tipo": "video",
+  "texto": "y uno sabe ligeramente las cosas que hacen. Ligeramente. Quince videos contando lo que hacen, con la fuente en pantalla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.786,
+  "t1": 113.214,
+  "tipo": "video",
+  "texto": "Pero ligeramente. Óscar, te hicimos caso. Hoy los protagonistas son tan secundarios que ni siquiera hablan. Son el suelo que pisaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.214,
+  "t1": 119.874,
+  "tipo": "video",
+  "texto": "En otros dos comentarios, Óscar nos pidió a Ymir. Lo tenemos apuntado. Ymir, por su parte,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.874,
+  "t1": 129.43,
+  "tipo": "video",
+  "texto": "todavía no ha pedido ni un video de Óscar. Empezamos por el primer sitio del juego. El que pisaste en el minuto uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.43,
+  "t1": 136.422,
+  "tipo": "video",
+  "texto": "Número cinco. La Capilla de la Espera. Es lo primero que ves al empezar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.422,
+  "t1": 146.606,
+  "tipo": "video",
+  "texto": "Despiertas en el suelo de una capilla de piedra, a los pies de la estatua de una doncella. Sales por la puerta, y el juego empieza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.606,
+  "t1": 154.686,
+  "tipo": "video",
+  "texto": "Lo que casi nadie ve está en la pared sur, a tu espalda. Una doncella de los Dedos, tirada contra el muro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.686,
+  "t1": 161.363,
+  "tipo": "video",
+  "texto": "en un charco de su propia sangre. Es tu doncella. La que te tocaba a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 161.363,
+  "t1": 171.428,
+  "tipo": "video",
+  "texto": "En el video de Mohg ya salió su cadáver, porque sirve para una misión. Lo que no contamos es lo que llevaba encima.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.428,
+  "t1": 178.508,
+  "tipo": "video",
+  "texto": "Su cuerpo guarda un dedo. Ese dedo arrugado que usas todo el juego para escribir mensajes en el suelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 178.508,
+  "t1": 189.595,
+  "tipo": "video",
+  "texto": "Lo llevas en el inventario desde el primer minuto, y su descripción dice esto. Un dedo de cera de cadáver, tan consumido que se le ve el hueso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.595,
+  "t1": 196.33,
+  "tipo": "video",
+  "texto": "Es una reliquia de los que vinieron antes, dejada para ayudar a los que vendrían después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.33,
+  "t1": 207.648,
+  "tipo": "video",
+  "texto": "Los que vinieron antes. A esta capilla ya habían llegado otros antes que tú. Y lo único que queda de ellos es un dedo para escribir en el suelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.648,
+  "t1": 212.308,
+  "tipo": "video",
+  "texto": "Y en el suelo, al lado de tu doncella muerta, hay un mensaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 212.308,
+  "t1": 220.166,
+  "tipo": "video",
+  "texto": "Dice que, aunque el camino esté roto y sea incierto, reclames tu lugar como Señor del Círculo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 220.166,
+  "t1": 230.916,
+  "tipo": "video",
+  "texto": "Te despiertas junto a un cadáver, con el dedo de un muerto en el bolsillo, y lo primero que te dicen es que vayas a por la corona. Nadie te dice quién la mató.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 230.916,
+  "t1": 240.019,
+  "tipo": "video",
+  "texto": "Ni cuántos despertaron ahí antes que tú. Y nadie vuelve a preguntarlo, porque para regresar a esa capilla hace falta un portal",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.019,
+  "t1": 247.655,
+  "tipo": "video",
+  "texto": "escondido en Liurnia y una llave que casi nadie se molesta en usar. Número cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 247.655,
+  "t1": 257.457,
+  "tipo": "video",
+  "texto": "Dominula, la aldea del molinar. Al oeste de la Meseta Altus. Molinos que giran, flores por todas partes y",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.457,
+  "t1": 264.817,
+  "tipo": "video",
+  "texto": "unas mujeres con capa azul que bailan en corro a tu alrededor. Hasta que el baile se convierte en una emboscada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 264.817,
+  "t1": 275.274,
+  "tipo": "video",
+  "texto": "Y en el centro del pueblo te espera un Apóstol Sacrodermo. Es uno de los sitios más bonitos del juego. Hasta que lees la ropa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.274,
+  "t1": 282.974,
+  "tipo": "video",
+  "texto": "El traje de las bailarinas tiene descripción. Dice que es la vestimenta ceremonial de las que bailan en las fiestas de Dominula,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 282.974,
+  "t1": 291.035,
+  "tipo": "video",
+  "texto": "la aldea de los molinos. Y termina con tres palabras. Ligeramente manchado de sangre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.035,
+  "t1": 302.34,
+  "tipo": "video",
+  "texto": "Ligeramente. Como quien dice que una fiesta salió un poco movida. Luego está la grasa festiva, la que se unta en las armas durante la fiesta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 302.34,
+  "t1": 311.4,
+  "tipo": "video",
+  "texto": "Se prepara mezclando, entre otras cosas, trozos de hueso. Y su descripción explica por qué nadie la prohibió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 311.4,
+  "t1": 321.042,
+  "tipo": "video",
+  "texto": "Esta alegre fiesta es una tradición antigua. Tan antigua, que el Árbol Áureo toleraba en silencio que siguiera celebrándose.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 321.042,
+  "t1": 326.302,
+  "tipo": "video",
+  "texto": "El Árbol Áureo. La fe de la Reina Márika. Lo sabían.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 326.302,
+  "t1": 335.987,
+  "tipo": "video",
+  "texto": "Y miraban para otro lado. Y al sur del pueblo hay un alma varada, de esas que solo hablan si te acercas a tocarlas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.987,
+  "t1": 342.847,
+  "tipo": "video",
+  "texto": "Oye la música de la fiesta y empieza a suplicar. Ay, oigo una melodía festiva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.847,
+  "t1": 353.425,
+  "tipo": "video",
+  "texto": "No, no, no me desuellen. Mi pellejo está sucio, lo juro. Oye la música. Y lo primero que pide es que no le arranquen la piel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 353.425,
+  "t1": 360.325,
+  "tipo": "video",
+  "texto": "Del Apóstol y de su túnica ya hablamos en el video de Maliketh. Lo nuevo es lo de alrededor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 360.325,
+  "t1": 370.145,
+  "tipo": "video",
+  "texto": "Un traje con sangre. Una grasa de huesos. Un alma que tiembla con la música. Y un árbol sagrado que lo toleraba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.145,
+  "t1": 377.476,
+  "tipo": "video",
+  "texto": "¿Qué se celebraba en Dominula? El juego no lo dice. Pero las bailarinas siguen bailando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 377.476,
+  "t1": 386.956,
+  "tipo": "video",
+  "texto": "Arian nos escribió que estos videos le ahorran mucho tiempo, porque no tiene ganas de leer los objetos ni los diálogos. Arian, para eso estamos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.956,
+  "t1": 396.43,
+  "tipo": "video",
+  "texto": "Ya ves lo que te perdías por no leer un traje. Y el Zampaheces, que ya nos pediste tres veces, queda apuntado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.43,
+  "t1": 404.342,
+  "tipo": "video",
+  "texto": "Número tres. Nokron, la Ciudad Eterna. Bajo Necrolimbo hay otro mundo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.342,
+  "t1": 412.142,
+  "tipo": "video",
+  "texto": "Bajas a un río subterráneo, y te encuentras con algo que no debería estar ahí. Un cielo estrellado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 412.142,
+  "t1": 419.892,
+  "tipo": "video",
+  "texto": "Bajo tierra. Casi todos lo recuerdan como un paisaje bonito. Ruinas, estrellas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 419.892,
+  "t1": 428.764,
+  "tipo": "video",
+  "texto": "unos monjes con yelmos de espejo, y la lágrima mimética, ese espíritu que te copia y pelea a tu lado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 428.764,
+  "t1": 434.999,
+  "tipo": "video",
+  "texto": "Pero ese cielo no es un adorno. La capucha de los monjes Nox lo explica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 434.999,
+  "t1": 444.059,
+  "tipo": "video",
+  "texto": "Hace mucho tiempo, los Nox se ganaron la ira de la Voluntad Mayor, y fueron desterrados a lo más profundo de la tierra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 444.059,
+  "t1": 453.918,
+  "tipo": "video",
+  "texto": "Ahora viven bajo un falso cielo nocturno, a la espera eterna de su señor. Desterrados, bajo un cielo falso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 453.918,
+  "t1": 465.269,
+  "tipo": "video",
+  "texto": "Y en la versión japonesa del juego es más duro todavía. No dice solo que los desterraron. Dice que los destruyeron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 465.269,
+  "t1": 472.318,
+  "tipo": "video",
+  "texto": "¿Y qué hicieron los de Nokron para merecer semejante castigo? Las cenizas de la lágrima mimética lo dicen,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.318,
+  "t1": 481.93,
+  "tipo": "video",
+  "texto": "en la versión española del juego. Las lágrimas miméticas son el resultado del intento de la Ciudad Eterna de forjar a un señor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.93,
+  "t1": 487.49,
+  "tipo": "video",
+  "texto": "Un pueblo que quiso fabricarse su propio señor, sin pedir permiso a los dioses.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 487.49,
+  "t1": 496.976,
+  "tipo": "video",
+  "texto": "Y por eso lo enterraron, con un cielo pintado encima, para que siguiera creyendo que era de noche. Y hay una prueba más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 496.976,
+  "t1": 506.856,
+  "tipo": "video",
+  "texto": "Esta pasa por tus manos. La Hoja dactilocida. En este canal la llamamos la Hoja matadedos: la que le llevas a Ranni.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 506.856,
+  "t1": 516.601,
+  "tipo": "video",
+  "texto": "Su descripción dice esto. Esta hoja supuestamente nacida de un cadáver es el tesoro oculto de la Ciudad Eterna de Nokron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 516.601,
+  "t1": 525.617,
+  "tipo": "video",
+  "texto": "Este amuleto manchado de sangre es la prueba de la alta traición cometida por las ciudades eternas, y simboliza su caída.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.617,
+  "t1": 531.717,
+  "tipo": "video",
+  "texto": "La prueba de la alta traición. Lo que le entregas a Ranni no es un arma cualquiera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 531.717,
+  "t1": 540.309,
+  "tipo": "video",
+  "texto": "Es la prueba del crimen por el que enterraron a una ciudad entera. Y ella la quiere para lo que dice su nombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 540.309,
+  "t1": 550.049,
+  "tipo": "video",
+  "texto": "Su consejero, Iji, lleva un yelmo de espejo como el de los Nox. Su descripción dice que lo visten los que se comprometen con la alta traición,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.049,
+  "t1": 557.119,
+  "tipo": "video",
+  "texto": "porque los protege de la intervención de la Voluntad Mayor. Y termina así. Iji tenía miedo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 557.119,
+  "t1": 566.394,
+  "tipo": "video",
+  "texto": "Estaba aterrado de su propia traición. Aterrado. Sabía muy bien qué les había pasado a los últimos que lo intentaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 566.394,
+  "t1": 575.303,
+  "tipo": "video",
+  "texto": "Una ciudad entera bajo tierra, esperando a un señor que nunca vuelve, bajo unas estrellas que no son de verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 575.303,
+  "t1": 585.43,
+  "tipo": "video",
+  "texto": "Y la próxima vez que bajes a ese río a contemplar el cielo, acuérdate: no lo estás mirando. Estás dentro de la celda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.43,
+  "t1": 592.17,
+  "tipo": "video",
+  "texto": "Antes del número dos: hoy somos casi mil quinientos en el canal, y vamos por los dos mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 592.17,
+  "t1": 600.215,
+  "tipo": "video",
+  "texto": "Para llegar no hace falta enterrar a nadie bajo un cielo falso. Basta con el botón de suscribirse. Número dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 600.215,
+  "t1": 609.347,
+  "tipo": "video",
+  "texto": "El Castillo de Sól. En los Picos de los gigantes, camino del Campo sacroníveo. Un castillo enterrado en la nieve,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 609.347,
+  "t1": 619.9,
+  "tipo": "video",
+  "texto": "con el Comandante Niall esperándote arriba con su pierna de metal. Y en una iglesia del castillo, sobre un altar, el Shotel del eclipse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.9,
+  "t1": 626.84,
+  "tipo": "video",
+  "texto": "La mayoría sube a por la otra mitad del medallón que hay ahí, porque es la llave del Árbol Hierático de Miquella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 626.84,
+  "t1": 635.622,
+  "tipo": "video",
+  "texto": "La coges y te vas. Pero en esa iglesia hay un alma varada. Si te acercas, reza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 635.622,
+  "t1": 644.661,
+  "tipo": "video",
+  "texto": "Oh, gran sol. Frío sol de Sól. Entrégate al eclipse. Da vida a los huesos sin alma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 644.661,
+  "t1": 654.289,
+  "tipo": "video",
+  "texto": "Rezaban para que el eclipse se tragara al sol. Y con eso, darle vida a unos huesos que no tenían alma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 654.289,
+  "t1": 661.729,
+  "tipo": "video",
+  "texto": "Y arriba, en la azotea, hay otra alma. La última. Y esta le habla a alguien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 661.729,
+  "t1": 668.699,
+  "tipo": "video",
+  "texto": "Señor Miquella, perdóname. El sol no ha sido tragado. Nuestras plegarias no bastaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 668.699,
+  "t1": 676.335,
+  "tipo": "video",
+  "texto": "Tu camarada sigue sin alma. Ya nunca podré verlo. Tu divino Árbol Hierático.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 676.335,
+  "t1": 686.055,
+  "tipo": "video",
+  "texto": "Señor Miquella. Un castillo entero rezando a un sol helado, por encargo de Miquella, para devolverle el alma a un camarada suyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 686.055,
+  "t1": 696.016,
+  "tipo": "video",
+  "texto": "No funcionó. Y el último que queda se muere pidiéndole perdón. ¿Quién era ese camarada sin alma? El juego no lo dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 696.016,
+  "t1": 702.711,
+  "tipo": "video",
+  "texto": "Tenemos un sospechoso. Pero ese, para otro video. Y luego está el comandante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 702.711,
+  "t1": 712.289,
+  "tipo": "video",
+  "texto": "La Prótesis de veterano, su pierna de metal, dice esto en la versión española. El Comandante Niall, veterano del Castillo de Sól,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 712.289,
+  "t1": 721.28,
+  "tipo": "video",
+  "texto": "ofreció su prótesis a cambio de las vidas de los caballeros derrotados y apresados, a quienes reunió en un ejército apátrida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.28,
+  "t1": 730.06,
+  "tipo": "video",
+  "texto": "En la versión japonesa no ofrece la prótesis. Ofrece su pierna. Se quedó sin pierna para comprar la vida de sus hombres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 730.06,
+  "t1": 738.146,
+  "tipo": "video",
+  "texto": "La cuchilla de metal con la que te patea es lo que le pusieron en su lugar. Y en Sól, dice el Shotel del eclipse,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 738.146,
+  "t1": 748.456,
+  "tipo": "video",
+  "texto": "el eclipse infunde un gran temor, pero no es posible apartar la mirada ante tal fenómeno. Un castillo aterrado de lo que pedía en sus rezos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 748.456,
+  "t1": 753.365,
+  "tipo": "video",
+  "texto": "Y rezándolo igual, una y otra vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 753.365,
+  "t1": 763.059,
+  "tipo": "video",
+  "texto": "Andrés nos escribió que siempre respondemos los comentarios con elocuencia y respeto. Gracias, Andrés. Lo de la elocuencia lo mantenemos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.059,
+  "t1": 772.302,
+  "tipo": "video",
+  "texto": "Porque hablando de rezar dos veces lo mismo, John. En el video de Messmer nos escribió: te faltan las atrocidades de Sellen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 772.302,
+  "t1": 780.173,
+  "tipo": "video",
+  "texto": "Seis días después, en el de Márika, otra vez, letra por letra: te faltan las atrocidades de Sellen. Esta",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 780.173,
+  "t1": 789.523,
+  "tipo": "video",
+  "texto": "vez con puntos suspensivos, como quien ya va perdiendo la fe. John, el alma de la azotea de Sól por lo menos variaba un poco su plegaria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 789.523,
+  "t1": 797.295,
+  "tipo": "video",
+  "texto": "Tú la rezas igualita, palabra por palabra. Y eso, John, ya es pura devoción.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 797.295,
+  "t1": 804.068,
+  "tipo": "video",
+  "texto": "Sellen está apuntada, John. Tu plegaria, a diferencia de la de Sól, sí se escuchó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 804.068,
+  "t1": 812.128,
+  "tipo": "video",
+  "texto": "Y esa mitad del medallón que bajas de Sól tiene una historia. La otra mitad, la primera, venía de un pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 812.128,
+  "t1": 820.652,
+  "tipo": "video",
+  "texto": "Y para el número uno hay que volver a él. Número uno. La Aldea de los albináuricos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 820.652,
+  "t1": 827.992,
+  "tipo": "video",
+  "texto": "Al suroeste de Liurnia, bajo los acantilados de la meseta del Altar. Un pueblo hecho pedazos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 827.992,
+  "t1": 838.179,
+  "tipo": "video",
+  "texto": "Los albináuricos que quedan se esconden dentro de vasijas para que no los encuentren. Y en el centro del pueblo te espera un Asesino de augurios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 838.179,
+  "t1": 847.259,
+  "tipo": "video",
+  "texto": "Ya los perseguían de antes. La descripción de la vasija albináurica empieza con una sentencia de los caballeros de Cuclillo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 847.259,
+  "t1": 854.886,
+  "tipo": "video",
+  "texto": "contemplad vuestra sangre profanada. Si hablas con una de esas vasijas, sale un viejo. Albus.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 854.886,
+  "t1": 867.43,
+  "tipo": "video",
+  "texto": "Y te dice esto. Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 867.43,
+  "t1": 872.79,
+  "tipo": "video",
+  "texto": "Estamos acabados. Todo el pueblo está acabado. Esos sembradores",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 872.79,
+  "t1": 879.952,
+  "tipo": "video",
+  "texto": "de maldiciones lo han destruido todo. Albus te entrega media medalla del Árbol Hierático de Miquella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 879.952,
+  "t1": 888.367,
+  "tipo": "video",
+  "texto": "Te dice que a los albináuricos les espera una tierra elegida, y que ese medallón es la llave de la ciudad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 888.367,
+  "t1": 898.047,
+  "tipo": "video",
+  "texto": "El refugio de Miquella. Su gente murió defendiendo la llave de un sitio al que nunca llegó. Hasta sus hoces de marfil lo dicen:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 898.047,
+  "t1": 906.514,
+  "tipo": "video",
+  "texto": "devoción al Árbol Hierático, aunque nunca estuvieron en su presencia. ¿Y quién mandó a los que arrasaron el pueblo?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 906.514,
+  "t1": 915.234,
+  "tipo": "video",
+  "texto": "Te lo cuenta una testigo que estuvo allí: Nepheli, la guerrera que te encuentras en la cuesta de la aldea. Si sigues su historia hasta el final,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 915.234,
+  "t1": 930.43,
+  "tipo": "video",
+  "texto": "en la Mesa Redonda, te lo cuenta. Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.43,
+  "t1": 935.49,
+  "tipo": "video",
+  "texto": "Ya no puede confiar en su padre. Pensar que ordenó a sus hombres semejante",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 935.49,
+  "t1": 939.96,
+  "tipo": "video",
+  "texto": "tragedia. ¿Dónde está la justicia que él predica?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 939.96,
+  "t1": 951.09,
+  "tipo": "video",
+  "texto": "Su padre. Nepheli es la hija de Sir Gideon Ofnir, el Omnisciente. El hombre de la Mesa Redonda que te da consejos desde el primer día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 951.09,
+  "t1": 955.15,
+  "tipo": "video",
+  "texto": "Y cuando vuelves a hablar con ella, te confirma lo peor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 955.15,
+  "t1": 966.188,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 966.188,
+  "t1": 976.054,
+  "tipo": "video",
+  "texto": "Su padre la echó. Por dejarse llevar por sus emociones. Por olvidar la misión. Castigo por quitar de en medio a sus peones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 976.054,
+  "t1": 985.585,
+  "tipo": "video",
+  "texto": "Sus peones. Los que arrasaron la aldea. El Asesino de augurios que mataste con la ayuda de Nepheli, en el centro del pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 985.585,
+  "t1": 992.365,
+  "tipo": "video",
+  "texto": "Y aquí entras tú. En la Mesa Redonda, si llevas media medalla encima, te embosca Ensha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 992.365,
+  "t1": 1001.59,
+  "tipo": "video",
+  "texto": "El subordinado de Gideon. Lo matas. Y Gideon, tan tranquilo, te da la dirección exacta de la otra mitad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1001.59,
+  "t1": 1009.99,
+  "tipo": "video",
+  "texto": "Si tienes la izquierda: busca el pueblo de los albináuricos, al suroeste de Liurnia, bajo los acantilados del Altar;",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1009.99,
+  "t1": 1017.53,
+  "tipo": "video",
+  "texto": "algunos viejos del pueblo escondieron ahí la otra mitad. Si tienes la derecha: busca a la mujer albináurica,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1017.53,
+  "t1": 1028.074,
+  "tipo": "video",
+  "texto": "la que se esconde en una cueva al oeste de las ruinas de Laskyar. Adrián nos lo pidió en el video de Márika: que sacáramos a la luz los oscuros secretos de Gideon,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1028.074,
+  "t1": 1034.305,
+  "tipo": "video",
+  "texto": "el Omnisciente, porque de santo no tiene nada. Adrián, aquí los tienes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1034.305,
+  "t1": 1043.626,
+  "tipo": "video",
+  "texto": "Y lo peor no es lo que hizo él. Es lo que te hizo hacer a ti. La mujer de la cueva es Latenna, la albináurica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1043.626,
+  "t1": 1053.046,
+  "tipo": "video",
+  "texto": "Vive con su lobo, Lobo, al que llama su mejor mitad. Y cuando llegas, antes de saber quién eres, te recibe así.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1053.046,
+  "t1": 1068.195,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1068.195,
+  "t1": 1072.795,
+  "tipo": "video",
+  "texto": "Le dijo a ese bruto que todo lo oye que ella no tiene ningún medallón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1072.795,
+  "t1": 1077.301,
+  "tipo": "video",
+  "texto": "¿O vienes a quitarle más? ¿No le bastó con su otra mitad?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1077.301,
+  "t1": 1089.321,
+  "tipo": "video",
+  "texto": "Un bruto que todo lo oye. Otro Sinluz como tú, que llegó antes, buscando el mismo medallón. Y en todo el juego hay uno solo que presume de saberlo todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1089.321,
+  "t1": 1097.416,
+  "tipo": "video",
+  "texto": "Gideon, el Omnisciente. Esa es la atrocidad que pisaste. Un pueblo arrasado por un medallón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1097.416,
+  "t1": 1103.916,
+  "tipo": "video",
+  "texto": "Una guerrera que lo vio, y a la que echaron por llorarlo. Una mujer interrogada en su cueva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1103.916,
+  "t1": 1113.43,
+  "tipo": "video",
+  "texto": "Y un recadero que llegó después, con la dirección exacta, a terminar el trabajo. El recadero eras tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1113.43,
+  "t1": 1122.77,
+  "tipo": "video",
+  "texto": "Esa es la lista. Una capilla donde despiertas junto al cadáver de tu doncella. Una aldea de molinos con trajes manchados de sangre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1122.77,
+  "t1": 1128.83,
+  "tipo": "video",
+  "texto": "Una ciudad enterrada bajo un cielo falso. Un castillo que rezaba por un eclipse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1128.83,
+  "t1": 1138.14,
+  "tipo": "video",
+  "texto": "Y un pueblo que te mandaron a terminar. Cinco lugares. Y si los marcas en el mapa, verás que no están escondidos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1138.14,
+  "t1": 1148.01,
+  "tipo": "video",
+  "texto": "Están en el camino. Pasaste por todos. El mapa de Elden Ring no es un paisaje. Es un expediente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1148.01,
+  "t1": 1155.99,
+  "tipo": "video",
+  "texto": "Edmas nos preguntaba si alguien en Elden Ring es realmente inocente, y decía que quería creer que Boc.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1155.99,
+  "t1": 1164.08,
+  "tipo": "video",
+  "texto": "Edmas, después de hoy, la lista de inocentes no ha crecido. Boc, de momento, se salva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1164.08,
+  "t1": 1172.44,
+  "tipo": "video",
+  "texto": "Tú, en cambio, ya sabes lo que hiciste en Liurnia. Y dos comentarios para despedir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1172.44,
+  "t1": 1183.28,
+  "tipo": "video",
+  "texto": "John dice que nos sigue desde que los videos duraban mucho menos, y que con las atrocidades la rompimos. Y Alucard nos va a escuchar en sus largos turnos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1183.28,
+  "t1": 1189.332,
+  "tipo": "video",
+  "texto": "Alucard, este dura poco más de veinte minutos. Para tus turnos, casi un descanso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1189.332,
+  "t1": 1199.432,
+  "tipo": "video",
+  "texto": "Gracias a los dos. Y a todos: cada comentario se lee, uno por uno, los buenos y los otros, y con ellos se decide lo que viene.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1199.432,
+  "t1": 1208.232,
+  "tipo": "video",
+  "texto": "Ahora mismo, los que más piden son Bayle y Midra, el Señor de la Llama Frenética, que ya va por el día tres de súplicas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1208.232,
+  "t1": 1216.152,
+  "tipo": "video",
+  "texto": "Dinos cuál va primero. En el canal tienes las atrocidades de Márika, Radagon, Miquella, Malenia, Ranni,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1216.152,
+  "t1": 1224.852,
+  "tipo": "video",
+  "texto": "Melina, Radahn, Morgott, Mohg, Godrick, Godfrey, Rykard, Messmer, Maliketh, y las tuyas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1224.852,
+  "t1": 1232.892,
+  "tipo": "video",
+  "texto": "Suscríbete, que vamos por los dos mil. Y si te gustan estos lugares con secretos, Crónicas de Tamriel, nuestro canal hermano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1232.892,
+  "t1": 1241.499,
+  "tipo": "video",
+  "texto": "cuenta los de Skyrim. Te lo dejo aquí al final. Y la próxima vez que empieces una partida nueva, cuando despiertes en la capilla,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1241.499,
+  "t1": 1250.25,
+  "tipo": "video",
+  "texto": "date la vuelta. Tu doncella sigue ahí.",
+  "clip_s": 8
+ }
+]

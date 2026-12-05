@@ -1,0 +1,50 @@
+{{Infobox Armor
+| title      = Godskin Apostle Hood
+| image      = ER Icon Armor Godskin Apostle Hood.png
+| type       = Head
+| weight     =  2.2
+| buy_price  = 
+| sell_price =1000 
+
+| physical   = 2.3
+| vs_strike  = 2.1
+| vs_slash   = 2.1
+| vs_pierce  = 1.4
+| magic      = 4.6
+| fire       = 4.4
+| lightning  = 4.5
+| holy       = 5.0
+| immunity   = 20
+| robustness = 10
+| focus      = 33
+| vitality   = 31
+| poise      = 1
+}}
+'''Godskin Apostle Hood''' is an [[armor|armor piece]] found in {{ER}}.
+
+== Description ==
+
+{{Description
+|EN=Hood made by sewing together patches of smooth skin.
+Worn by the [[Godskin Apostle]]s.
+
+The [[Godskins|apostles]], once said to serve [[Destined Death]], are wielders
+of the [[god]]-slaying [[blackflame|black flame]]. But after their defeat by [[Maliketh, the Black Blade]], the source of their power was [[seal]]ed away.
+
+|JP=滑らかな皮膚を縫い合わせたフード
+神肌の使徒たちの装束
+
+神狩りの黒炎を操る使徒たちは
+かつて、運命の死に仕えていたという
+しかし、黒き剣のマリケスに敗れ
+それを封印されてしまった
+}}
+== Acquisition ==
+Received alongside with the rest of the set upon defeating the [[Godskin Apostle]] boss at the bottom of the [[Divine Tower of Caelid]].
+
+==Trivia==
+* {{cut}} Short description: ''"Hood made from tanned Demigod skin"''
+
+{{Navbox Armor|head}}
+
+[[ru:Капюшон апостола божественной кожи]]

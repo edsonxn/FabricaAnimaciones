@@ -1,0 +1,67 @@
+{{Infobox Armor
+| type       = head
+| title      = Marais Mask
+| image      = ER Icon Armor Marais Mask.png
+| weight     = 2.2
+| buy_price  = <!--n/a-->
+| sell_price = 500
+| altered    = <!--n/a-->
+| effects    = +1 to {{stat|arcane}} [[Arcane]].
+
+| physical   = 2.1
+| vs_strike  = 2.3
+| vs_slash   = 1.8
+| vs_pierce  = 1.4
+| magic      = 4.6
+| fire       = 4.5
+| lightning  = 4.5
+| holy       = 4.6
+| immunity   = 20
+| robustness = 14
+| focus      = 35
+| vitality   = 33
+| poise      = 4
+}}
+
+The '''Marais Mask''' is [[Headwear]] {{in|ER}}.
+
+==Description==
+{{Description
+| EN_line1 = Mask in the image of a white-haired young noble. Customarily worn by the head of [[House Marais]]. Increases [[arcane]].
+| EN_line2 = The Marais family has a dual history spanning generations, serving as both executioners and castellans of [[the Shaded Castle]]. This mask bears the likeness of the first of their line.
+| EN_line3 =
+| EN_line4 =
+| EN_line5 =
+| JP_line1 = 白髪の貴公子を象った仮面<br/>マレー家の当主の装束<br/>神秘を高める
+| JP_line2 = 日陰城の城主たるマレー家は<br/>代々、処刑人の一族でもあり<br/>この仮面は、その初代の似姿である
+| JP_line3 =
+| JP_line4 =
+| JP_line5 =
+}}
+
+==Effects==
+* Increases {{stat|arcane}} [[Arcane]] by '''1'''.
+
+==Acquisition==
+'''Location''': [[The Shaded Castle]]
+* The Marais Mask is dropped by [[Maleigh Marais, Shaded Castle Castellan]] upon defeat. He is found outside [[the Shaded Castle]].
+
+==Notes==
+* Slot: [[Head]]
+* Sell value: {{r}} 500 runes
+* Part of the [[Marais Set]], which also includes the [[Marais Robe]].
+* Worn by [[Maleigh Marais, Shaded Castle Castellan]].
+
+==Trivia==
+* Armor ID: 963000
+* {{cut}} Short description: ''"An eerie white haired silver mask"''
+* [[Game Version/1.07|Patch 1.07]] increased the [[Poise]] from 1 to 4.
+
+==See Also==
+* [[Bloodsoaked Manchettes]]
+* [[Bloodsoaked Mask]]
+* [[Thiollier's Mask]]
+
+{{Navbox Armor|head}}
+
+[[ru:Маска Марэ]]

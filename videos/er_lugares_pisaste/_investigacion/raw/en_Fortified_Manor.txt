@@ -1,0 +1,22 @@
+{{Infobox Location
+|title=Fortified Manor
+|image=Eldenringftfmanor.jpg
+|region=[[Leyndell, Royal Capital]]
+}}
+
+'''Fortified Manor''' is a [[location]] in {{ER}}.
+
+It is the former [[Roundtable Hold]] in [[Leyndell, Royal Capital]] and stands empty, except for a few servant enemies.
+
+==Items==
+The [["Flightless Bird" Painting]] is found here next to the grace of the same name, as well as the [[Coded Sword]], [[Hammer]], and a lot of other items.
+
+==Notes==
+* Note that you '''cannot''' visit the Fortified Manor anymore after defeating [[Maliketh]].
+
+{{stub}}
+{{missing data|}}
+{{Navbox Locations|Altus Plateau}}
+[[Category:Locations]]
+
+[[ru:Укреплённое поместье]]

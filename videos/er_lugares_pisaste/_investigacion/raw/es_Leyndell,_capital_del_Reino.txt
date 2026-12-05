@@ -1,0 +1,45 @@
+{{Esbozo}}
+{{Mazmorra
+| titulo  = 
+| imagen  = Leyndell, capital del Reino.png
+| fuente  = 
+| region  = [[Meseta Altus]]
+| tipo    = Mazmorra clásica
+| jefe    = [[Godfrey, primer Señor del Círculo (sombra dorada)]]
+[[Morgott, rey de los Augurios]]
+| imagen2 = 
+| fuente2 = 
+}}
+{{Cita|texto=Leyndell, la ciudad del Árbol Áureo, es una metrópolis rodeada de murallas dobles y, en concreto, la muralla interior ha permanecido intacta hasta hoy.|habla=Mapa: Leyndell, capital del Reino}}
+'''{{PAGENAME}}''' es una localización y una mazmorra clásica en ''[[Elden Ring]]''. Está ubicada al este de la [[Meseta Altus]].
+
+==Puntos de interés==
+<gallery position="center" captionalign="center">
+ER Location Royal Colosseum.png|[[Coliseo del Reino]]
+ER Subterranean Shunning-Grounds.png|[[Subsuelo de los marginados]]
+</gallery>
+
+==Lugares de Gracia==
+===Leyndell, capital del Reino===
+*Santuario del Árbol Áureo
+*Muralla este de la capital
+*Iglesia inferior de la capital
+*Mirador de la avenida
+*Muralla oeste de la capital
+*Alcoba de la reina
+*Planta baja de la mansión fortificada
+*Puente sagrado
+*Trono de Elden
+
+===[[Subsuelo de los marginados]]===
+*Camino subterráneo
+*Abismo de los Desamparados
+*Catacumbas de Leyndell
+*Cámara de la llama frenética
+*Catedral de los Desamparados
+
+==Véase también==
+*[[Leyndell, capital cinérea]]
+
+[[Categoría:Mazmorras clásicas]]
+[[Categoría:Localizaciones]]

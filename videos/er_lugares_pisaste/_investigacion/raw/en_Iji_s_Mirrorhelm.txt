@@ -1,0 +1,46 @@
+{{Infobox Armor
+| title      = Iji's Mirrorhelm
+| image      = ER Icon Armor Iji's Mirrorhelm.png
+| type       = Head
+| weight     =  7.5
+| buy_price  = 
+| sell_price =1000 
+
+| physical   = 3.8
+| vs_strike  = 3.8
+| vs_slash   = 5.2
+| vs_pierce  = 5.2
+| magic      = 6.2
+| fire       = 4.6
+| lightning  = 4.8
+| holy       = 5.8
+| immunity   = 22
+| robustness = 42
+| focus      = 26
+| vitality   = 39
+| poise      = 5
+}}
+'''Iji's Mirrorhelm''' is a [[helm]] [[armor|armor]] found in {{ER}}.
+
+==Description==
+{{Description
+| EN_line1 = Helm fashioned from a crystal looking-glass, said to have never left [[War Counselor Iji]]'s head. Easily broken and weak against [[Strike|striking]] attacks.
+| EN_line2 = Worn by [[Nox|those]] committed to [[Fingerslayer Blade|high treason]], it wards off the intervention of the [[Greater Will]] and its vassal [[Two Fingers|Fingers]].
+| EN_line3 = Iji was afraid. Terrified of his own treachery.
+| JP_line1 = 結晶鏡で作られた兜<br/>軍師イジーが、肌身離さず被っていた<br/>割れやすく、打撃には弱い
+| JP_line2 = それは、大逆に従う者の装束であり<br/>大いなる意志と、その使いたる指のあらゆる干渉を跳ね除けるという
+| JP_line3 = イジーは恐怖していたのだ<br/>自らの裏切りを
+}}
+
+== Acquisition ==
+Can be looted from [[War Counselor Iji]] after completing [[Blaidd]]'s questline.
+
+==See also==
+* [[Black Wolf Mask]]
+* [[Marionette Soldier Helm]]
+* [[Night Maiden Twin Crown]]
+* [[Nox Mirrorhelm]]
+* [[Preceptor's Big Hat]]
+* [[Pumpkin Helm]]
+
+[[ru:Зеркальный шлем Иджи]]

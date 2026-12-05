@@ -1,0 +1,51 @@
+{{Infobox Boss
+|image = Commander Niall.jpg
+|location = [[Castle Sol]]
+|hp= 15,541
+|runes= 90,000
+|drops= [[Veteran's Prosthesis]]
+}}
+'''Commander Niall''' is an optional [[boss]] in {{ER}}. Defeating him will unlock the [[Commander Niall (Achievement/Trophy)|Commander Niall]] [[Achievements and Trophies|achievement]].
+
+==Overview==
+Commander Niall, a veteran general of [[Castle Sol]], offered his [[Veteran's Prosthesis|prosthesis]] in exchange for the lives of [[Banished Knights|imprisoned knights]], forming an army of no nation.<ref>[[Veteran's Prosthesis]]</ref> A lone survivor, Niall commands the [[spirits]] of deceased knights to defend his master, who has long passed.<ref>[[Veteran's Armor]]</ref> Niall guards a chest containing the [[Haligtree Secret Medallion (Left)]], one-half of the Medallion required to gain access to the [[Consecrated Snowfield]], the land of [[Miquella's Haligtree]].
+
+==Moveset==
+At the beginning of the fight, Niall summons the spirits of two [[Banished Knight]]s, one with a sword and shield, and the other wielding dual swords. Niall will be relatively passive while the knights are alive, instead buffing them until they have both been defeated or his health has been reduced to half. Both Banished Knights will inflict [[Frostbite]] with their attacks. Niall himself uses a mixture of [[lightning]] and [[frost]]-based attacks. He can imbue his prosthesis with lightning and perform kicks and stomps, and he can use his halberd to generate frost.
+<!--{| class="article-table"
+! colspan="3" |Move Name
+|-
+|Phase
+|Damage Type
+|Can Be Parried/Cannot Be Parried
+|-
+| colspan="3" |Description of move
+|}-->
+
+==Notes==
+
+==Trivia==
+* Internal name: '''OldGeneral''' (ID: 3050)
+* The Japanese description for [[Veteran's Prosthesis]] states Niall offered his leg, rather than his prosthetic, in exchange for his knights.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art Niall.jpg|Commander Niall [[Concept Art|concept art]]
+ER Commander Niall.png|Commander Niall with two Banished Knights
+ER Achievement-Trophy Commander Niall.png|Commander Niall on his achievement icon
+Eldenringcommanderniall.jpg|Commander Niall
+</gallery>
+
+==See Also==
+* [[Banished Knight]]
+* [[Commander O'Niel]]
+* [[Exile Soldier]]
+
+==References==
+{{Reflist|2}}
+{{Missing data}}
+{{Navbox Bosses}}
+[[Category:Bosses]]
+[[Category:Banished Knights]]
+
+[[ru:Командир Найлл]]

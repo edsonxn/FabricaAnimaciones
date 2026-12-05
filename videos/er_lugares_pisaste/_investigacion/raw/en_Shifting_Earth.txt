@@ -1,0 +1,58 @@
+'''Shifting Earth''' is a [[Nightreign Gameplay|gameplay feature]] in {{ERN}}.
+
+==Overview==
+<section begin="Shifting Earth"/>Shifting Earth events are semi-random [[Expedition]] modifiers that drastically alter the landscape of [[Limveld]]. Each one replaces part of the map with a sprawling new location filled with [[Nightreign Enemies|enemies]], [[Nightreign Bosses|bosses]], and valuable treasures. These changes are static and remain consistent across Expeditions.
+
+Shifting Earth events are unlocked by defeating the [[Nightlords]] or by advancing select [[Remembrance Quests|Remembrance]] quests. Once unlocked, they are cycled by defeating the [[Nightlords]]. Events persist for several runs before fading on their own, though they can also be skipped early by resting in the bed at the [[Shrouded Roundtable Hold|Roundtable Hold]] and choosing to pass time. The active event is displayed when launching an Expedition.
+
+The '''four''' possible Shifting Earth events spawn the following locations:
+* Shifting Earth: [[The Crater]]
+* Shifting Earth: [[Mountaintop]]
+* Shifting Earth: [[Rotted Woods]]
+* Shifting Earth: [[Noklateo, the Shrouded City]]
+* Shifting Earth: [[The Great Hollow]] <small>(upcoming DLC content)</small><section end="Shifting Earth"/>
+
+==List of Shifting Earth Events==
+{| class="article-table collapsible" style="text-align:left"
+|+ colspan="2" | <big>'''{{PAGENAME}} Events '''</big>
+|-
+! Shifting Earth !! Description
+|-
+| [[File:ERN Shifting Earth The Crater.png|128px]]<br/>[[The Crater]]
+| The Crater is a massive volcanic pit that appears at the center of Limveld. It erupts with lava and contains an ancient temple built to honor the divine [[smithing]] arts, now guarded by the [[Fire Monks]]. Reaching the bottom and defeating the [[Magma Wyrm]] allows the Nightfarers to upgrade a single [[Nightreign Armaments|Armament]] to Legendary quality at the [[Smithing Altar]].<ref name="Shifting Earth: The Crater">[[The Crater]]: ''"A sublime smoldering crater.<br/>An ancient temple built to honor the smithing arts that were acts of the divine.<br/>Eruptions over the ages have laid ruins to most, but one last ancient forging art remains, close to the crater.<br/>According to legend, he who braves the treacherous heights will forge a legendary weapon."''</ref>
+* This event is unlocked by defeating [[Gladius, Beast of Night]].
+|-
+| [[File:ERN Shifting Earth Mountaintop.png|128px]]<br/>[[Mountaintop]]
+| The Mountaintop is a freezing region of the [[Mountaintops of the Giants]] that appears in the top-left quadrant of Limveld. The glacial First Peak was once home to the [[Ice Dragon]]s. Blue ice crystals found here grant resistance to {{dmg|frost}} [[Frostbite]].<ref name="Shifting Earth: Mountaintop">[[Mountaintop]]: ''"The First Peak.<br/>In the wintry cold of the First Peak, only the strongest survive, and a dragon who commands frost has thrived longer than any other.<br/>Legend states that a secret protective blessing that manipulates frost can be found at the peak, but the dragon pounces on anyone who might claim it."''</ref>
+* This event is unlocked by defeating three different Nightlords.
+* It can be accessed early during chapter 6 of the [[Executor]]'s Remembrance quest.
+|-
+| [[File:ERN Shifting Earth Rotted Woods.png|128px]]<br/>[[Rotted Woods]]
+| The Rotted Woods appear in the bottom-right quadrant of Limveld. The forest is blighted by [[scarlet rot]], but a tower of fire keeps it at bay. A red flower found within grants a protective blessing of the forest.<ref name="Shifting Earth: Rotted Woods">[[Rotted Woods]]: ''"A forest transformed by the power of an outer god, overrun by scarlet rot and filled with all manner of decay.<br/>But life has found ways to resist. Survivors of the forest built a tower of fire to cleanse rotting miasma, and nurture materials that temporarily stave off rot.<br/>Legend speaks of a secret protective forest blessing hidden inside the tower, alongside the countless heirlooms of would-be treasure seekers who lost their way."''</ref>
+* This event is unlocked by defeating five different Nightlords.
+|-
+| [[File:ERN Shifting Earth Noklateo, the Shrouded City.png|128px]]<br/>[[Noklateo, the Shrouded City]]
+| Noklateo is an [[Eternal Cities|Eternal City]] that appears in the bottom-left quadrant of Limveld. It was purged, destroyed, and sealed underground in a single night long ago. Only undead [[Mausoleum Knight]]s and treasure hunters, such as the [[Fallen Hawks]], remain. The city contains an ancient object that allows the duplication of any Armament.<ref name="Shifting Earth: Noklateo, the Shrouded City">[[Noklateo, the Shrouded City]]: ''"A lost city that was desolated in a single night and sealed underground, but recently resurfaced.<br/>The vast city, showing no signs of life, is brimming with curses and overrun by undead; the sole remains of those who sought the secret treasures said to be hidden in there.<br/>An object from an age long past lies enshrined here— the means to duplicate any weapon, or so it is said."''</ref>
+* This event is unlocked by defeating seven different Nightlords.
+* It can be accessed early during chapter 3 of the [[Wylder]]'s Remembrace quest.
+|-
+| [[File:FH Promo Key05.png|128px]]<br/>[[The Great Hollow]]
+| A vast chasm lying deep within Limveld, littered with strange ruins and sacred towers that mark the remnants of an ancient civilization, and filled with crystals that release a cursed, life-draining mist.<ref name="PS 2025-11-11">{{cite web |url=https://blog.playstation.com/2025/11/11/elden-ring-nightreign-the-forsaken-hollows-dlc-launches-dec-4-on-ps5-ps4/ |title=Elden Ring Nightreign The Forsaken Hollows DLC launches Dec 4 on PS5 & PS4 |accessdate=2025-11-11 |author=Miku Watanabe (Marketing Representative, FromSoftware, Inc) |date=2025-11-11 |publisher=PlayStation |archiveurl= |archivedate= |quote=<b>Shifting Earth: The Great Hollow</b>: A great cavity in the depths of Limveld. The hollow is strewn with exotic ruins and temples; sacred towers denoting the remains of an ancient people; and crystals that exude a cursed, life-draining miasma.
+}}</ref>
+* This event is included in the {{fh}} DLC.
+|}
+
+==Notes==
+* Discovering the secret of each Shifting Earth event for the first time unlocks an [[Nightreign Achievements|achievement]]. There is also an achievement for discovering all four secrets.
+* The [[Smithing Altar]] at [[the Crater]] can be accessed after the nearby [[Magma Wyrm]] is defeated.<ref>Tooltip: ''"Smithing table is sealed"''</ref>
+
+==Gallery==
+<gallery position=center spacing=small>
+ERN Promo Limveld.png|Mountaintop
+ERN Promo Limveld01.png|Rotted Woods
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox ERN}}
+[[Category:Nightreign Gameplay]]

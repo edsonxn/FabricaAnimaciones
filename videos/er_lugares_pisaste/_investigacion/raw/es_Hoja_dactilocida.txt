@@ -1,0 +1,53 @@
+{{Objeto
+| titulo             = 
+| imagen             = Hoja dactilocida.png
+| leyenda            = 
+| tipo               = objeto principal
+| peso               = 
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste pc           = 
+| ranuras            = 
+| afinidad           = 
+| efecto objeto      = Tesoro oculto de Nokron, Ciudad Eterna
+| obtenido           = 
+| precio compra      = 
+| precio venta       = 
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 
+| fe req             = 
+| arc req            = 
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+La '''{{PAGENAME}}''' es un objeto principal en ''[[Elden Ring]]''. Este objeto forma parte de la historia de [[Ranni, la Bruja]].
+
+==Descripción==
+{{Descripción
+|ES=Esta hoja supuestamente nacida de un cadáver es el tesoro oculto de la Ciudad Eterna de Nokron.
+
+Este amuleto manchado de sangre es la prueba de la alta traición cometida por las ciudades eternas y simboliza su caída.
+
+Quienes carecen de destino no pueden blandirla, aunque se afirma que es capaz de infligir daño a la Voluntad Mayor y sus vasallos.
+}}
+
+==Obtención==
+[[Nokron, Ciudad Eterna]], [[Tierra sacra de la Noche]]: Se encuentra dentro de un cofre debajo del esqueleto gigante sentado en el trono.
+
+==Uso==
+Dásela a [[Ranni, la Bruja|Ranni]] para recibir la [[Estatua invertida cariana]], la cual desbloquea un camino oculto en el [[Liceo cariano]].
+
+[[Categoría:Objetos principales]]

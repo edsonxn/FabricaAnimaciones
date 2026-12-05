@@ -1,0 +1,145 @@
+{{Missing data|attacks}}{{Infobox Boss
+ | type           = Legend
+ | title          = Astel, Naturalborn of the Void
+ | japanese       = 暗黒の落とし子、アステール <br>(Ankoku no Otoshigo, Asutēru)
+ | image          = ER Astel, Naturalborn of the Void.png
+ | phases         = 2
+ | ost            = ''Astel, Naturalborn of the Void'' by Tai Tomisawa
+ | location       = [[Grand Cloister]]
+ | runes          = 80,000
+ | drops          = [[Remembrance of the Naturalborn]]
+ | strong_vs      = [[Non-Physical|Non-Physical]]
+ | weakness       = [[Physical]], [[Gravity]]
+ 
+ | hp             = 11,170
+ | defense        = 114
+ | poise          = 120
+ | weak spot      = Head
+ | strong spot    = <!-- Spot (x0.5) -->
+ | res standard   = 10
+ | res strike     = 10
+ | res slash      = 10
+ | res pierce     = 10
+ | res magic      = 40
+ | res fire       = 40
+ | res lightning  = 40
+ | res holy       = 40
+ | res poison     = 552
+ | res rot        = 552
+ | res bleed      = 552
+ | res frost      = no
+ | res sleep      = no
+ | res madness    = no
+ | res death      = no
+ 
+ | status         = 
+ | classification = 
+ | race           = [[Star]]
+ | role           = 
+ | affiliation    = 
+ | predecessors   = 
+ | successors     = 
+ | partners       = 
+ | children       = 
+ | parents        = None
+ | siblings       = 
+ | relatives      = [[Fallingstar Beast]]<br/>[[Withered Astel]]
+ | descendants    = 
+ | ancestors      = 
+}}
+{{for|the Site of Grace|Astel, Naturalborn of the Void (grace)|other uses|Astel}}
+{{Quote
+ | citation = Remembrance of the Naturalborn
+ | speaker  =
+ | text     = A malformed star born in the lightless void far away. Once destroyed an Eternal City and took away their sky. A falling star of ill omen.
+}}
+
+'''{{PAGENAME}}''' is an optional [[Bosses|Boss]] in {{ER}}.
+
+==Background==
+{{Transcludesection|article=Astel|section=background|options=nointro}}
+
+==Characteristics==
+{{Transcludesection|article=Astel|section=characteristics|options=nointro}}
+
+==Location==
+Astel, Naturalborn of the Void, is encountered within a secluded, starlit cavern somewhere along the underground [[Ainsel River]], beyond the [[Lake of Rot]]. This area is accessed by entering the [[Transportation Coffin]] overlooking a chasm at the [[Grand Cloister]]. The elevator Astel blocks is the only path to the hidden [[Moonlight Altar]], a necessary step for [[Ranni the Witch]]'s questline.
+
+==Overview==
+* {{icon|hp}} [[HP]] (solo): 11,170
+* {{icon|defense}} [[Defense]]: 114
+* [[Stance]]: 120
+* Deals {{dmg|standard}} [[Standard]] and {{dmg|magic}} [[Magic damage]]
+* Cannot be [[Parrying|Parried]]
+* Vulnerable to a [[Critical Hit]] after being stance broken
+* Weakness: [[Gravity]] effects
+* Weak spot: Head
+
+===Drops===
+* {{r}} 80,000 [[runes]]
+* [[Remembrance of the Naturalborn]]
+
+===Resistances===
+{{Resist table
+| standard     = 10
+| slash        = 10
+| strike       = 10
+| pierce       = 10
+| magic        = 40
+| fire         = 40
+| lightning    = 40
+| holy         = 40
+| poison       = 552/842/1299
+| scarlet rot  = 552/842/1299
+| blood loss   = 552/842/1299
+| frostbite    = no
+| sleep        = no
+| madness      = no
+}}
+
+==Moveset==
+
+==Notes==
+* Defeating [[Astel, Naturalborn of the Void]] for the first time unlocks the "[[Astel, Naturalborn of the Void (Achievement/Trophy)|Astel, Naturalborn of the Void]]" achievement.
+* Defeating this boss is optional, though it is mandatory for the "[[Age of the Stars]]" ending.
+* Astel resembles a [[Great Dragonfly]].
+* Astel, Naturalborn of the Void, is the boss of the Grand Cloister, an area populated by insect-like [[Kindred of Rot]].
+
+==Trivia==
+* {{cut}} This boss was named '''Astel, Misbegotten of the Void''' in {{1.00}}. At the time, the [[Misbegotten]] were referred to as "Aberrations."
+* {{cut}} Astel has an [[Unused Content#Unused Animations|unused animation]] in which it fell from the sky, crashing to the earth like a meteor. This move is used by [[Starscourge Radahn]].
+* {{cut}} The internal data Astel's boss arena includes spawn markers for an [[Ancestor Spirit]] and its [[spirits|spirit]] animals, suggesting the Grand Cloister boss was reassigned to Astel from a third Ancestor Spirit encounter.<!--
+* The presence of the [[scarlet rot]] [[Ancestral Followers]] in {{1.00}} implies a scrapped rotten Ancestor Spirit. These enemies were replaced with [[Kindred of Rot]] in the subsequent patch.-->
+** It is also possible that one of the Ancestor Spirit boss rooms was duplicated and used as a template.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art Astel.jpg|Astel [[Concept Art|concept art]]
+GIF 20240621 202912 833.gif|Grab Attack
+GIF 20240621 200901 134.gif|Grab Attack
+GIF 20240621 201015 664.gif|Grab Attack
+ER Site of Grace Astel, Naturalborn of the Void 1.png|[[Astel, Naturalborn of the Void (grace)|Astel, Naturalborn of the Void]] [[Sites of Grace|Site of Grace]]
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Achievement-Trophy Astel, Naturalborn of the Void.png|[[Astel, Naturalborn of the Void (Achievement/Trophy)|Astel, Naturalborn of the Void]] trophy
+ER Icon Remembrance of the Naturalborn.png|[[Remembrance of the Naturalborn]]
+ER Icon weapon Bastard's Stars.png|[[Bastard's Stars]]
+ER Icon weapon Wing of Astel.png|[[Wing of Astel]]
+ER Icon Spell Meteorite of Astel.png|[[Meteorite of Astel]]
+ER Icon ash of war Waves of Darkness.png|[[Ash of War: Waves of Darkness]]
+</gallery>
+
+==See also==
+* [[Astel, Stars of Darkness]]
+* [[Elden Beast]]
+* [[Full-Grown Fallingstar Beast]]
+* [[Maris, Fathom of Night]]
+* [[Metyr, Mother of Fingers]]
+* [[Naturalborn of the Void]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Bosses}}
+[[Category:Bosses]]
+[[Category:Remembrance bosses]]
+[[Category:Fallingstar]]

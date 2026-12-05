@@ -1,0 +1,72 @@
+{{Infobox Armor
+| type       = head
+| title      = Festive Hood
+| image      = ER Icon Armor Festive Hood.png
+| weight     = 1.7
+| buy_price  = <!--n/a-->
+| sell_price = 100
+| altered    = Yes
+| effects    = <!--n/a-->
+
+| physical   = 1.4
+| vs_strike  = 1.8
+| vs_slash   = 2.1
+| vs_pierce  = 1.8
+| magic      = 4.5
+| fire       = 4.2
+| lightning  = 4.4
+| holy       = 4.6
+| immunity   = 18
+| robustness = 9
+| focus      = 29
+| vitality   = 29
+| poise      = 2
+}}
+
+The '''Festive Hood''' is [[Headwear]] {{in|ER}}.
+
+==Description==
+{{Description
+| EN_line1 = Hood worn by [[Dominula Dancer|dancers]] at the [[Dominula Festival|festivities]] in [[Dominula]], the [[village]] of [[windmills]].
+| EN_line2 = Decorated with many-colored [[flowers]].
+| EN_line3 =
+| EN_line4 =
+| EN_line5 =
+| JP_line1 = 風車の村、ドミヌラの祝祭で用いられる<br/>踊り子たちのフード
+| JP_line2 = 色とりどりの花で、可憐に飾られている
+| JP_line3 =
+| JP_line4 =
+| JP_line5 =
+}}
+
+==Acquisition==
+* The Festive Hood has a 1.50% chance to drop from [[Dominula Dancer]]s that wear it. Many are found at [[Dominula, Windmill Village]] in northern [[Altus Plateau]].
+
+==Notes==
+* Slot: [[Head]]
+* Sell value: {{r}} 100 runes
+* Part of the [[Festive Set]], which also includes the [[Festive Garb]].
+* Worn by [[Dominula Dancer]]s.
+* Can be [[Armor Adjustment|altered]] into [[Festive Hood (Altered)]].
+
+==Trivia==
+* Armor ID: 800000
+* {{cut}} Short description: ''"Hood worn for a humble festival"''
+* [[Game Version/1.07|Patch 1.07]] increased the [[Poise]] from 0 to 2.
+* {{cut}} This item had a different description in {{1.00}}:
+{{Description
+| EN_line1 = A dyed hood of gorgeous blue. Attire worn during a humble festival beseeching the blessing of the [[gods]].
+| EN_line2 = The most important role in the festival can only be performed by [[Maiden|young maids]]. They are distinguished by a wreath of stunning wildflowers in full bloom.
+}}
+
+==See Also==
+* [[Bastard's Stars]]<!--"many-colored"-->
+* [[Blue Festive Hood]]
+* [[Celebrant's Cleaver]]
+* [[Celebrant's Skull]]
+* [[Festive Grease]]
+* {{cut}} [[Grass Hair Ornament]]
+
+{{Navbox Armor|head}}
+
+[[ru:Праздничный капюшон]]

@@ -1,0 +1,51 @@
+{{Arma
+|nombre=
+|imagen=Espada del ejecutor Marais.png
+|tipo de arma=Espadón
+|tipo de daño=Estándar/Perforación
+|Habilidad=Espada danzante de Eochaid
+|Consumo=PC 15
+|Mejora=
+|Daño físico=94
+|Protección contra daño físico=68
+|Daño mágico=61
+|Protección contra magia=49
+|Daño por fuego=0
+|Protección contra fuego=36
+|Daño por rayo=0
+|Protección contra rayo=36
+|Daño sagrado=0
+|Protección contra sagrado=36
+|Golpe crítico=100
+|Estabilidad=46
+|Bonus de fuerza=C
+|Bonus de destreza=E
+|Bonus de inteligencia=-
+|Bonus de fe=-
+|Bonus de arcano=D
+|Requisitos de fuerza=24
+|Requisitos de destreza=14
+|Requisitos de inteligencia=-
+|Requisitos de fe=-
+|Requisitos de arcano=23
+|Efectos=
+|Peso=11.5
+|Venta=1.000
+|Compra=-
+}}
+La '''{{PAGENAME}}''' es un espadón en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=Famosa espada de la Casa Marais, la familia de ejecutores que preside el Castillo Sombrío.<br />Es una de las armas legendarias.
+
+Elemer de la Zarza, el temido cazador de esferas, cogió la espada del lugar de su ejecución inminente y la dotó de las habilidades de combate de su hogar, Eochaid.
+
+Habilidad única: Espada danzante de Eochaid<br />Imbuye la espada de energía y luego lánzala hacia delante en un ataque en forma de tirabuzón. La espada infligirá daño de forma continua mientras gira. Carga el ataque para aumentar el alcance y la duración.
+}}
+
+==Obtención==
+Recompensa por derrotar al jefe [[Elemer de la Zarza]] en [[El Castillo Sombrío]].
+
+[[Categoría:Espadones]]
+[[Categoría:Armas legendarias]]

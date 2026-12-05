@@ -1,0 +1,62 @@
+{{Infobox_Location|
+region=[[Limgrave]]|
+location=|
+type=Church|
+|image = <gallery>
+Elden Ring Church of Elleh Front Entrance View.png|Entrance
+Elden Ring Church of Elleh Interior View.png|Interior
+</gallery>|
+}}
+
+'''Church of Elleh''' is a location in {{ER}}.
+
+== Overview ==
+The Church of Elleh is located just north of the First Step, where the player first emerges after leaving the [[Stranded Graveyard]]. The merchant [[Kalé]] can be found here as well as a [[Smithing Table]] and Site of Grace. After the player meets [[Melina]] and unlocks the ability to call on [[Torrent]], [[Ranni the Witch]] will appear here under the name "Renna", offering the player the Spirit Calling Bell and Lone Wolf Ashes.
+
+== Sites of Grace ==
+<tabber>
+
+|-|
+Church of Elleh  = 
+
+{{Infobox Location
+
+|title =  Church of Elleh
+|image =  ER Site of Grace Church of Elleh.png
+
+}}
+
+Found inside the church.
+
+</tabber>
+
+== NPCs ==
+
+* [[Kalé]]
+* [[Ranni the Witch]]
+
+== Notable Loot ==
+
+* [[Golden Rune 2]]
+* [[Smithing Stone 1]]
+
+== Crafting Materials ==
+
+* [[Rowa Fruit]]
+* [[Erdleaf Flower]]
+
+==Gallery==
+<gallery>
+Elden Ring Church of Elleh North-East View.png|The entrance from the northeast
+Elden Ring Church of Elleh South-East View.png|The church as seen from the southeast by the ''First Step'' Site of Grace.
+Elden Ring Church of Elleh South-West View.png|The church from the southwest
+Elden Ring Church of Elleh West View.png|The backside of the church as seen from the west
+ER Location Church of Elleh.png|Church of Elleh
+Eldenringelleh.jpeg|Church of Elleh
+</gallery>
+
+{{Navbox Locations|Limgrave}}
+[[Category:Locations]]
+[[Category:Churches]]
+
+[[ru:Храм Элле]]

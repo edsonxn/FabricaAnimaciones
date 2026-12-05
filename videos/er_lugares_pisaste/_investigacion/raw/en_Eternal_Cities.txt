@@ -1,0 +1,87 @@
+{{Infobox Location
+| title         = Eternal Cities
+| japanese      = 
+| image         = ER Map Icon Eternal City.png
+| aka           = 
+| type          = Landmark
+| class         = 
+| status        = 
+| function      = 
+| ideology      = 
+| location      = Underground
+| locations     = [[Nokron, Eternal City]]<br/>[[Nokstella, Eternal City]]<br/>[[The Nameless Eternal City]]<br/>[[Noklateo, the Shrouded City]]
+| origin        = 
+| builders      = [[Nox]]
+| owners        = [[Nox]]
+| built         = 
+| destroyed     = [[Astel]]
+}}
+{{Quote
+| citation = Fingerslayer Blade
+| speaker  = 
+| text     = This blood-drenched fetish is proof of the high treason committed by the Eternal City and symbolizes its downfall. Cannot be wielded by those without a fate, but is said to be able to harm the Greater Will and its vassals.
+}}
+
+The '''{{PAGENAME}}''' are [[Locations|landmarks]] in {{ER}}.
+
+==Overview==
+The Eternal Cities of the [[Lands Between]] are buried deep underground. The city of [[Nokstella, Eternal City|Nokstella]] rests along the [[Ainsel River Main]], while [[Nokron, Eternal City|Nokron]] is perched on a plateau overlooking the [[Siofra River]]. These cities are inhabited by the [[Nox]] and their [[Silver Tear]]s, or patrolled by scouting [[Fallen Hawks]]. An uninhabited, third [[The Nameless Eternal City|nameless Eternal City]] lies in ruins below the {{grace}} [[Prince of Death's Throne]] in the [[Deeproot Depths]].
+
+===List of Eternal Cities===
+* [[Noklateo, the Shrouded City]] {{icon|ERN}}
+* [[Nokron, Eternal City]]
+** [[Siofra Aqueduct]]
+* [[Nokstella, Eternal City]]
+* [[Nameless Eternal City|The Nameless Eternal City]]
+<gallery position=center spacing=small>
+ER Nokron, Eternal City.png|[[Nokron, Eternal City]]
+Eldenringnokstellaloc.jpg|[[Nokstella, Eternal City]]
+ER Deeproot Depths.png|[[The Nameless Eternal City]] <small>(unmarked)</small>
+ER Siofra Aqueduct.png|[[Siofra Aqueduct]]
+ERN Shifting Earth Noklateo, the Shrouded City.png|[[Noklateo, the Shrouded City]]
+</gallery>
+
+==Background==
+[[File:Chair Crypt Ainsel River Dragonkin of Nokstella - MENU Load 00019 PS5.png|thumb|The chair-crypt of Nokstella was guarded by a [[Dragonkin Soldier]]]]
+
+The Eternal Cities were built by the [[Nox]], who were devoted to the starry night sky. These cities contained massive stone [[Chair-Crypt]]s that seated giant maidens. The Nox used weapons forged from the liquid metal of [[Silver Tear]]s,<ref>[[Nox Flowing Sword]]</ref> which could mimic other forms. They used these [[Mimic Tear]]s in an attempt to create their own [[Elden Lord|Lord]].<ref>[[Mimic Tear Ashes]]</ref>
+
+Long ago, the Nox conspired against the [[Greater Will]]. They donned [[Nox Mirrorhelm]]s to repel its light and used the [[Fingerslayer Blade]] to inflict a grievous wound upon a vassal of the Greater Will. As punishment for their blasphemy, they were banished deep underground.<ref>[[Shifting Earth]]: ''"A lost city that was desolated in a single night and sealed underground, but recently resurfaced. The vast city, showing no signs of life, is brimming with curses and overrun by undead, the sole remains of those who sought the secret treasures said to be hidden in there. An object from an age long past lies enshrined here- the means to duplicate any weapon, or so it is said."''</ref> The [[Black Moon]] that hung over Nokstella was shattered into [[Memory Stone]]s,<ref name="Moon of Nokstella">[[Moon of Nokstella]]</ref> and [[Astel, Naturalborn of the Void]] was unleashed upon one of their cities and it stole its false night sky.<ref name="Eternal Darkness">[[Eternal Darkness]]</ref><ref>[[Remembrance of the Naturalborn]]</ref> Although the nameless Eternal City was completely leveled,<ref>[[Meteorite of Astel]]</ref> the others were left mostly intact. Although the efforts of the Nox all ended in failure, they continued to believe a [[Lord of Night]] would one day come to usher in an [[Age of the Stars]].<ref name="Nox Monk Hood">[[Nox Monk Hood]]</ref>
+
+Eternal City architecture also appears in [[Sellia, Town of Sorcery]], [[Ordina, Liturgical Town]], [[Leyndell, Royal Capital]], and the [[Ainsel River Main]].
+
+==Inhabitants==
+* The Eternal Cities were home to the Nox clergy, which included [[Nox Monk]]s,<ref name="Nox Monk Hood"/> [[Nox Swordstress]]es,<ref>[[Nox Swordstress Crown]]</ref> and [[Night Maiden]]s.<ref>[[Night Maiden Twin Crown]]</ref><ref>[[Night Maiden's Mist]]</ref>
+* [[Silver Tear]]s are found throughout Nokron and Nokstella.
+* The [[Fallen Hawks]] now wander Nokron and the Siofra Aqueduct.
+* The [[Dragonkin Soldier]]s, who wielded [[Ice Lightning|ice lightning]], were born in the Eternal Cities after they were sent underground.<ref>[[Frozen Lightning Spear]]</ref>
+* The Nox of the nameless Eternal City crafted [[Valiant Gargoyle]]s with [[Corpse Wax]].
+* [[War Counselor Iji]] wears a [[Iji's Mirrorhelm|Mirrorhelm]], the description of which either implicates his involvement in the plot to use the Fingerslayer Blade or his knowledge of it and his blasphemous desire to use it for Ranni's plans.<ref>[[Iji's Mirrorhelm]]</ref>
+* The nameless Eternal City is populated by [[Basilisk]]s, [[Mausoleum Knight]]s and [[Mausoleum Soldier]]s and [[Gargoyles]].
+
+==Notes==
+* Many of the buildings constructed by the Nox, such as the Siofra Aqueduct, appear inverted, hanging like stalactites from the cavern ceiling. It is unclear whether these were built after their banishment.
+** The [[Carian Study Hall]] was built with a similar design.
+* Eternal City ruins are strewn about the [[Ainsel River Main]] near Nokstella. This area is red with [[Scarlet Rot|scarlet rot]] and prowled by a [[Baleful Shadow]] during [[Ranni the Witch]]'s questline. An aqueduct drains water from the Ainsel into the stagnant lake.
+* [[Sellia, Town of Sorcery]] was founded in [[Caelid]]. Many notable [[Glintstone Sorcerers|glintstone sorcerers]] came from Sellia, including [[Primeval Sorcerer Lusat]], who went on to found the [[Olivinus]] conspectus at the [[Academy of Raya Lucaria]]. The Sellians were known assassins who utilized [[Night Sorceries|night sorceries]] to hunt their peers.<ref>[[Night Shard]]</ref> The secret chair-crypt at this location is vacant.
+* The Eternal Cities were likely buried after the [[Ancient Dynasty|ancient dynasty]] ended, as they are found surrounded by their [[underground Ruins|underground ruins]].<ref>[[Map Siofra River|Map: Siofra River]]</ref>
+
+==Trivia==
+* The nameless Eternal City is the only one without a chair-crypt. 
+
+==Gallery==
+<gallery>
+ER Site of Grace Nokstella Waterfall Basin 1.png|[[Nokstella Waterfall Basin]]
+ER Icon Key Item Celestial Dew.png|[[Celestial Dew]]
+ER Icon Talisman Moon of Nokstella.png|[[Moon of Nokstella]]
+ER Icon Spell Eternal Darkness.png|[[Eternal Darkness]]
+ER Enemy Mimic Tear Zweihander.png|[[Mimic Tear]]
+ER Enemy Mimic Tear Troll.png|[[Mimic Tear]]
+</gallery>
+
+==References==
+{{reflist|2}}
+{{Navbox Landmarks}}
+[[Category:Landmarks]]
+[[Category:Eternal Cities| ]]
+[[Category:Lore]]

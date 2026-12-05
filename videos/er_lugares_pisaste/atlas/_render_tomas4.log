@@ -1,0 +1,32 @@
+>> 22:12:23 python nucleo/atlas3d/render.py videos/er_lugares_pisaste/atlas/tomas/T5_sol.json videos/er_lugares_pisaste/atlas/render/T5_sol.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning THREE.WebGLProgram: Program Info Log: (87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577:
+  0/950 cuadros (4 s)
+  150/950 cuadros (15 s)
+  300/950 cuadros (26 s)
+  450/950 cuadros (32 s)
+  600/950 cuadros (37 s)
+  750/950 cuadros (46 s)
+  900/950 cuadros (58 s)
+videos/er_lugares_pisaste/atlas/render/T5_sol.mp4: 950 cuadros en 64 s
+>> 22:13:46 python videos/er_lugares_pisaste/atlas/hud.py T5_sol
+  marcador «Castillo de Sól»: arriba -> abajo (no cabía)
+  marcador «Árbol Hierático»: arriba -> abajo (no cabía)
+T5_sol: 950 cuadros → C:\FabricaAnimaciones\videos\er_lugares_pisaste\atlas\final\T5_sol.mp4
+LISTO 22:16:01
+fin turno 0
+total 846448
+drwxr-xr-x 1 jaire 197609         0 Dec  4 22:16 .
+drwxr-xr-x 1 jaire 197609         0 Dec  4 22:12 ..
+-rw-r--r-- 1 jaire 197609 105173826 Dec  4 20:00 T1_alfileres.mp4
+-rw-r--r-- 1 jaire 197609  78464357 Dec  4 21:19 T2_capilla.mp4
+-rw-r--r-- 1 jaire 197609  90944988 Dec  4 20:43 T3_dominula.mp4
+-rw-r--r-- 1 jaire 197609 200643332 Dec  4 20:20 T4_nokron.mp4
+-rw-r--r-- 1 jaire 197609  92634248 Dec  4 22:16 T5_sol.mp4
+-rw-r--r-- 1 jaire 197609  57667163 Dec  4 21:02 T6_aldea.mp4
+-rw-r--r-- 1 jaire 197609  49793109 Dec  4 20:30 T7_direccion.mp4
+-rw-r--r-- 1 jaire 197609 191418260 Dec  4 20:34 T8_expediente.mp4

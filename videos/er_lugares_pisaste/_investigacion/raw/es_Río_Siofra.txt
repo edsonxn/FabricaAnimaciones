@@ -1,0 +1,48 @@
+{{Región
+| titulo      = 
+| imagen      = Río Siofra.png
+| fuente      = 
+| tipo        = Región
+| subareas    = [[Nokron, Ciudad Eterna]]
+[[Palacio de Mohgwyn]]
+| mazmorra    = 
+}}
+{{Cita|texto=Dos grandes ríos fluyen bajo las Tierras Intermedias, el Siofra y el Ainsel. Se dice que esta vasta región es la tumba de las civilizaciones anteriores al Árbol Áureo.|habla=Mapa: Río Siofra}}
+El '''{{PAGENAME}}''' es una localización y una región subterránea en ''[[Elden Ring]]''.
+
+==Subáreas==
+*[[Nokron, Ciudad Eterna]]
+*[[Palacio de Mohgwyn]]
+
+==Puntos de interés==
+<gallery position="center" captionalign="center">
+ER Hallowhorn Grounds (South).png|[[Terreno Cornosacro (Sur)]]
+ER Hallowhorn Grounds (North).png|[[Terreno Cornosacro (Norte)]]
+ER Night's Sacred Ground.png|[[Tierra sacra de la Noche]]
+ER Siofra Aqueduct.png|[[Acueducto de Siofra]]
+ER Mohgwyn Dynasty Mausoleum.png|[[Palacio de la dinastía Mohgwyn]]
+</gallery>
+
+==Lugares de Gracia==
+===[[Nokron, Ciudad Eterna]]===
+*Nokron, Ciudad Eterna
+*Lágrima mimética
+*Bosque ancestral
+*Tierra sacra de la Noche
+*Acantilado frente al acueducto
+*Cuenca de la Gran Cascada
+
+===Río Siofra===
+*Fondo del pozo del río Siofra
+*Orilla del río Siofra
+*Bosque de los Devotos
+*Bajo el pozo
+
+===[[Palacio de Mohgwyn]]===
+*Desfiladero hacia el templo
+*Entrada al Panteón de la dinastía
+*Antesala del Panteón de la dinastía
+*Crisálida de Empíreo
+
+[[Categoría:Regiones]]
+[[Categoría:Localizaciones]]

@@ -1,0 +1,59 @@
+{{Infobox_Item
+| title       = Lansseax's Glaive
+| japanese    = ランサクスの薙刀<br/>(Ransakusu no Naginata)
+| image       = ER Icon Spell Lansseax's Glaive.png
+| type        = Incantation
+| sub_type    = dragon cult
+| item_effect = Sweeps from above with red lightning glaive
+| fp_cost     = 22
+| hp_cost     = 
+| slots_used  = 1
+| int_req     = 0
+| fai_req     = 40
+| arc_req     = 0
+| buy_price   = 
+| obtained    = Defeat [[Ancient Dragon Lansseax]] ([[Altus Plateau]])
+| max_held    = 99
+| max_stored  = 600
+}}
+'''Lansseax's Glaive''' is an [[incantation]] [[Spells|spell]] in {{ER}}. It is one of the [[Dragon Cult Incantations]].
+
+==Description==
+{{Description
+| EN_line1 = Incantation that channels the power of the [[Ancient Dragon|ancient dragon]] [[Ancient Dragon Lansseax|Lansseax]].
+| EN_line2 = Creates a red-lightning [[glaive]] and sweeps the area from above. This attack unleashes trails of [[lightning]].
+| EN_line3 = Lansseax was the sister of [[Lichdragon Fortissax|Fortissax]]. It is said that she took the form of a human to commune with the [[Leyndell Knight|knights]] as a [[Dragon Communion Priestess|priestess]] of the [[Ancient Dragon Cult|ancient dragon cult]].
+| JP_line1 = [[Ancient Dragon Lansseax|古竜ランサクス]]の力を振るう祈祷
+| JP_line2 = 赤い雷の薙刀を呼び、上空から薙ぎ払う<br>その斬撃は雷を奔らせる
+| JP_line3 = ランサクスは[[Lichdragon Fortissax|フォルサクス]]の姉であり<br>人の姿に化け、[[Ancient Dragon Cult|古竜信仰]]の司祭として<br>騎士たちと交わったという
+}}
+
+==Acquisition==
+* Lansseax's Glaive is obtained by defeating [[Ancient Dragon Lansseax]] on the [[Altus Plateau]], south of the [[Rampartside Path]] site of grace outside of the wall to the [[Capital Outskirts]].
+
+==Effect==
+Call down a glaive made of red lightning that is then swept horizontally, hitting for [[Lightning]] Attack Power equal to 325% of [[Incantation Scaling]], and sending out a wave of red lightning with Attack Power equal to 167% of Incantation Scaling.  
+
+==Notes==
+*Casting the spell costs 45 points of [[Stamina]]. 
+*Deals 12 [[Stance]] damage on a direct hit. The wave deals 5 Stance damage. 
+*Attack Power is boosted by 15% per [[Gravel Stone Seal]] held in an active hand (2 max).
+*Attack Power is boosted by 2% per piece of the [[Death Knight Set]] that is being worn.
+*A bit too slow to be used against tough foes but very effective against crowds. 
+
+==Trivia==
+*Like other red lightning incantations, this spell doesn't actually make the caster create a bolt of lightning in the hand, instead summoning the bolt from somewhere above them. 
+*[[Game Version/1.07|Patch 1.07]] decreased FP consumption.
+**[[FP]] cost was reduced from 28 to 22. 
+*[[Game Version/1.04|Patch 1.04]] included an undocumented change that reduced the FP cost. 
+**FP cost was reduced from 35 to 28. 
+
+==See also==
+* [[Vyke's Dragonbolt]] 
+* [[Black Blade]]
+* [[Adula's Moonblade]]
+* [[Ancient Dragons' Lightning Spear]]
+* [[Carian Greatsword]]
+* [[Fortissax's Lightning Spear]]
+{{Navbox Spells}}
+[[ru:Глефа Лансеаксы]]

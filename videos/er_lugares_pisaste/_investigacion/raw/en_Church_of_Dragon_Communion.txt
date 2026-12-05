@@ -1,0 +1,56 @@
+{{Infobox_Location|title=|type=Church|region=[[Limgrave]]|location=|appearances=|
+|image = <<gallery>>
+Elden Ring Church of Dragon Communion Interior.png|Interior
+Elden Ring Church of Dragon Communion Exterior (Panorama).png|Exterior
+<</gallery>>
+}}'''Church of Dragon Communion''' is a location in {{ER}}.
+==Overview==
+A church on an isolated island off the west coast on [[Limgrave]], accessible via [[Coastal Cave]]. Inside this church is the corpse of an [[Ancient Dragon]], and in front of it, an altar. By offering up [[Dragon Heart|Dragon Hearts]], the player may learn dragon incantations.  
+
+Here, only the [[Dragonclaw]], [[Dragonmaw]], and [[Dragonfire]] [[Dragon Communion Incantations]] can be bought. For the rest, seek out the [[Cathedral of Dragon Communion]] in southern [[Caelid]].  
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Church of Dragon Communion  = 
+
+{{Infobox Location
+
+|title =  Church of Dragon Communion
+|image =  ER Site of Grace Church of Dragon Communion.png
+
+}}
+
+Found in front of the church.
+
+</tabber>
+==Enemies==
+*[[Spirit Jellyfish]]
+==Notable Loot==
+*[[Exalted Flesh]]
+*[[Smithing Stone 2]]
+==Crafting Materials==
+*[[Rowa Fruit]]
+*[[Great Dragonfly Head]]
+*[[Erdleaf Flower]]
+*[[Herba]]
+
+==Notes==
+* 
+
+==Gallery==
+<gallery position=center spacing=small>
+Elden Ring Island of Dragon Communion.png|Island of Dragon Communion
+EldenringChurchofDragon.jpeg|Dragon Communion Altar at the Church of Dragon Communion
+</gallery>
+
+==See also==
+* [[Cathedral of Dragon Communion]]
+* [[Grand Altar of Dragon Communion]]
+
+{{Navbox Locations}}
+[[Category:Locations]]
+[[Category:Churches]]
+
+[[ru:Храм драконьего причастия (Замогилье)]]

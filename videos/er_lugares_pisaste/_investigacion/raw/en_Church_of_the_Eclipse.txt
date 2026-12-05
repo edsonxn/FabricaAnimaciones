@@ -1,0 +1,47 @@
+{{stub}}{{missing data}}{{Infobox_Location
+ |type     = Grace
+ |title    = Church of the Eclipse
+ |japanese = 
+ |aka      = 
+ |label    = Church
+ |label2   = Grace
+ |image    = Elden Ring Church of the Eclipse (Panorama).png
+ |caption  =
+ |image2   = ER Site of Grace Church of the Eclipse.png
+ |caption2 =
+ |region   = [[Mountaintops of the Giants]]
+ |location = [[Castle Sol]]
+ |owner    = [[Banished Knight]]s
+ |bosses   = 
+}}
+{{Quote
+| speaker = Stranded Soul
+| text    = Ohh great sun! Frigid sun of Sol! Surrender yourself to the eclipse! Grant life to the soulless bones!
+}}
+
+The '''Church of the Eclipse''' is a [[Sites of Grace|Site of Grace]] located in the [[Lands Between]] in {{ER}}.
+
+==Background==
+Those at [[Castle Sol]] were bewitched by the [[Eclipse]], and prayed for it to appear again.{{cite}}
+
+==Location==
+The Church of the Eclipse is found in [[Castle Sol]], located on the northern [[Mountaintops of the Giants]].
+
+==Encounters==
+* [[Stranded Soul]]
+
+==Items==
+* [[Eclipse Shotel]]
+
+==Notes==
+
+==Gallery==
+
+==See also==
+
+==References==
+{{Reflist|2}}
+{{Navbox Sites of Grace}}
+
+[[Category:Sites of Grace]]
+[[Category:Churches]]

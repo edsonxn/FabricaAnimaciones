@@ -1,0 +1,730 @@
+{{Infobox_Character
+|title=Jar-Bairn
+|aka=
+|location=[[Jarburg]]
+|image=ER NPC Closeup Jar-Bairn.png
+|race=Living Jar
+|japanese=小壺 (Kotsubo)
+|relatives=[[Iron Fist Alexander]] <small>(Uncle)</small>}}
+{{Quote|text=One day, I'll be just like Uncle Alexander. And I'll have to leave the village to become a champion.|speaker=Jar-Bairn}}
+'''Jar-Bairn''' is an NPC in {{ER}}.
+
+==Overview==
+Jar-Bairn is a young [[Living Jar]] who lives in the secluded village of [[Jarburg]] in [[Liurnia of the Lakes]]. Like his uncle [[Alexander, Warrior Jar|Alexander]], he is a warrior jar<ref>Jar-Bairn: ''"So...please don't tell anyone, coz, but... I'm actually a warrior jar as well!"''</ref>, and strives to become a champion just like Alexander.<ref>Jar-Bairn: ''"I'm actually a warrior jar as well! One day, I'll be just like Uncle Alexander And I'll have to leave the village to become a champion."''</ref>  
+
+Presently, however, he is on the lookout for a new Potentate for the village. He meets the [[The Tarnished (Protagonist)|Tarnished]] when they pay a visit to Jarburg, but determines that they are not suited to be the new Potentate due to their rough hands.<ref>Jar-Bairn: ''"Hmm. Your skin isn't so smooth, is it... You need slick, slidey hands to be Potentate, you know. I'm sorry coz, but I don't think you've got what it takes..."''</ref> Nevertheless, he welcomes them to the village and invites them to come back and pick the flowers growing in the village whenever they want.<ref>Jar-Bairn: ''"Have you noticed the rare flowers growing in this village? I asked the villagers if you could pick some of them. And they said you'd be very welcome!"''</ref> He also warns the Tarnished of poachers who hunt and destroy other living jars.<ref>jar-Bairn: ''"Do you know what a poacher is, coz? They hunt us, smash us, and then take us away."''</ref> 
+
+Eventually, Jar-Bairn finds a new Potentate in [[Knight Diallos|Diallos Hoslow]], a former Recusant who abandoned Volcano Manor after giving up on his path of revenge.<ref>Knight Diallos: ''"No. It's worse than that. As things stand I've given up on the path of revenge and sullied the name of my house."''</ref> Despite his disappointment that Diallos is not as strong as the Tarnished, he admires his smooth hands.<ref>Jar-Bairn: ''"His smooth and silky hands feel nice when he pats us. But I wish we had a potentate big and strong like you."''</ref> 
+
+Not long after Diallos becomes Potentate, Jarburg is beset by poachers. Diallos defends the village and fights off the attackers, but many of the jars are broken<ref>Jar-Bairn: ''"I'm glad you came. But we're fine now. Diallos fought the poacher. Though quite a lot of us got broken..."''</ref> and Diallos himself succumbs to his wounds. Jar-Bairn vows to become a warrior like Diallos, so that he can protect everybody.<ref>jar-Bairn: ''"The tale of [[House Hoslow]] is told in blood.''
+
+''That's the kind of warrior I'm going to be. One who protects everybody."''</ref> The Tarnished, having fought and defeated Alexander, offers the young jar his [[Alexander's Innards|innards]], which he uses to become even stronger, deciding to leave the village in search of glory, like his uncle.<ref>Jar-Bairn: ''"I'll begin my journey once I'm ready to go.''
+
+''As a warrior jar, in search of glory."''</ref> 
+
+==Character Information==
+
+===Basic Info===
+{| class="article-table"
+!Location
+!HP
+!Runes
+!Drops
+|-
+|Liurnia of the Lakes (Jarburg)
+|2558
+|
+|
+|}
+
+===Quest Items===
+{| class="article-table"
+!Image
+!Item Name
+!Requirements
+|-
+|[[File:Talisman companion jar.png|50x50px]]
+|[[Companion Jar]]
+|Obtained from Jar-Bairn after giving him Alexander's Innards.
+|}
+
+<references group="note" />
+
+==Questline Progression== 
+
+#Jarburg
+#*Jar-Bairn can be found sitting in front of a house north-west of the Site of Grace. Exhaust his dialogue and decide whether or not to accept his request- the decision does not affect the rest of the questline. After resting at a Site of Grace, speak to him again to exhaust his new dialogue.
+#Jarburg
+#*If you have met Alexander, Warrior Jar, Jar-Bairn will have new dialogue after you rest at a Site of Grace again.
+#Jarburg
+#*After reloading the area, speak to him again to receive dialogue about poachers. This dialogue becomes available after Knight Diallos has arrived at Volcano Manor.
+#Jarburg
+#*After Knight Diallos has left Volcano Manor, return to Jarburg and speak to Jar-Bairn again.
+#Jarburg
+#*Reload the area six times and speak to Jar-Bairn near the middle of the village. Speak to Diallos and then reload the area and speak to Jar-Bairn once more.
+#Jarburg
+#*After defeating Alexander, Warrior Jar in [[Crumbling Farum Azula]], return to Jarburg and give Jar-Bairn Alexander's Innards. Reload the area, and speak to Jar-Bairn again to receive his final dialogue.
+
+==Notes==
+
+*Jar-Bairn was added to the game as part of Update 1.03. Prior to this, Diallos's questline did not have a conclusion and Alexander's Innards served no purpose.
+
+
+==Dialogue==
+<tabber>
+EN=
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''English Dialogue''' &nbsp;
+|-
+!Introduction
+|-
+|Hallo coz, what are you doing here?
+|-
+|I didn't think anyone knew about this place, 'cept us jars.
+|-
+|Oh! Are you going to be the new Potentate?
+|-
+!"I'm no Potentate"
+|-
+|Oh, well, I'm sorry.
+|-
+!I'll be your Potentate"
+|-
+|Gosh, truly? That's wonderful news!
+|-
+|It's not easy being Potentate, though.
+|-
+|I know, show me your hands.
+|-
+|It's just a little test, coz, to see if you've got the right stuff.
+|-
+|Hmm.
+|-
+|Your skin isn't so smooth, is it...
+|-
+|You need slick, slidey hands to be Potentate, you know.
+|-
+|I'm sorry coz, but I don't think you've got what it takes...
+|-
+|What a shame...
+|-
+!If talked to after selecting "I'm no Potentate"
+|-
+|Coz. You'll be our Potentate after all, then?
+|-
+!If talked to after selecting "I'll be your Potentate"
+|-
+|Don't look so glum, coz.
+|-
+|We can still chat, Potentate or not.
+|-
+|Come back and visit me, when you can.
+|-
+!After resting at a Site of Grace
+|-
+|Oh, hallo again, coz.
+|-
+|I'm happy you came back.
+|-
+|I have good tidings for you, coz.
+|-
+|Have you noticed the rare flowers growing in this village?
+|-
+|I asked the villagers if you could pick some of them.
+|-
+|And they said you'd be very welcome!
+|-
+!If talked to again
+|-
+|Go on, coz, you really should pick some of our flowers.
+|-
+|Who knows, they might be of some use.
+|-
+!If talked to after meeting Alexander, Warrior Jar
+|-
+|Ah, hallo again.
+|-
+|Say, coz. Have you met Uncle Alexander?
+|-
+|He used to live here with us, but then he left, to be a champion.
+|-
+|I asked to go with him, but he said "The path of champions must be trod alone".
+|-
+|So heroic, right? I miss him though.
+|-
+|If you see him, you should ask him to teach you how to fight, coz.
+|-
+|He's big and tough and strong!
+|-
+!If talked to again
+|-
+|Uncle Alexander said he won't be back again.
+|-
+|"My home is of the past. And the past, as they say, is a different country."
+|-
+|I suppose that's part of being a warrior, isn't it.
+|-
+|So...please don't tell anyone, coz, but...
+|-
+|I'm actually a warrior jar as well! One day, I'll be just like Uncle Alexander
+|-
+|And I'll have to leave the village to become a champion.
+|-
+!If talked to again
+|-
+|Uncle Alexander won't come back here again.
+|-
+|"My home is of the past. And the past, as they say, is a different country."
+|-
+|I suppose that's part of being a warrior, isn't it.
+|-
+!After resting at a Site of Grace
+|-
+|Ah, hallo again.
+|-
+|Do you know what a poacher is, coz?
+|-
+|They hunt us, smash us, and then take us away.
+|-
+|This village is kept secret, so I think we're safe here.
+|-
+|But you should be careful if you ever meet one of them, coz.
+|-
+|I hope uncle Alexander beats them all up, first...
+|-
+!If talked to again
+|-
+|Those awful poachers. I hope uncle Alexander beats them all up.
+|-
+!After Knight Diallos arrives in Jarburg
+|-
+|Oh, hallo again, coz.
+|-
+|Have you heard? A new Potentate's come to the village!
+|-
+|I think he said his name was Diallos.
+|-
+|He seems a little down in the dumps, but his hands!
+|-
+|As smooth as silk!
+|-
+!If talked to again
+|-
+|I don't know, I'm a little disappointed actually.
+|-
+|Even though good sir Diallos has a wonderful suit of armour...
+|-
+|He says he isn't a warrior.
+|-
+|And since he's a coward, he won't be fighting anymore.
+|-
+|His smooth and silky hands feel nice when he pats us.
+|-
+|But I wish we had a potentate big and strong like you.
+|-
+!If talked to again
+|-
+|Diallos' smooth and silky hands feel nice when he pats us...
+|-
+|But I wish we had a potentate big and strong like you.
+|-
+!After the poachers attack Jarburg
+|-
+|O-oh! Coz!
+|-
+|I'm glad you came.
+|-
+|But we're fine now. Diallos fought the poacher.
+|-
+|Though quite a lot of us got broken...
+|-
+|...
+|-
+|I won't cry though... I'm a warrior jar. A warrior.
+|-
+!If talked to again
+|-
+|"The tale of House Hoslow is told in blood."
+|-
+|That's the kind of warrior I want to be one day, coz.
+|-
+|Even if I'm scared, I'll still fight to protect everyone.
+|-
+!If talked to again
+|-
+|"The tale of House Hoslow is told in blood."
+|-
+|That's the kind of warrior I'm going to be.
+|-
+|One who protects everybody.
+|-
+!After resting at a Site of Grace
+|-
+|Thanks for coming back, coz.
+|-
+|I've been thinking. It's time for me to set out on a journey.
+|-
+|As a warrior jar, upon the path of champions.
+|-
+!If talked to again
+|-
+|I'm about to go on a journey.
+|-
+|As a warrior jar, in search of glory.
+|-
+!After reloading the area
+|-
+|Oh, hallo again, coz.
+|-
+|No, I haven't changed my mind.
+|-
+|I'll begin my journey once I'm ready to go.
+|-
+|As a warrior jar, in search of glory.
+|-
+!If talked to again
+|-
+|I'll begin my journey once I'm ready to go.
+|-
+|As a warrior jar, in search of glory.
+|-
+!"Give Alexander's Innards"
+|-
+|Wow, coz, are these...
+|-
+|Insides?
+|-
+|From Uncle Alexander?
+|-
+|...
+|-
+|Thank you, coz.
+|-
+|I'm a warrior jar, so I need to be strong.
+|-
+|I can really have them, right?
+|-
+|I understand. I'll get strong.
+|-
+|Strong enough I deserve to have Uncle's insides.
+|-
+!If talked to again
+|-
+|I don't think I'll see you again, when I set out.
+|-
+|Warriors are supposed to work alone.
+|-
+|Goodbye, coz.
+|-
+!Talking in his sleep
+|-
+|Coz...
+|-
+|Tell me a story... About the big, wide world...
+|-
+|...
+|-
+!Talking in his sleep (after talking about Alexander)
+|-
+|Uncle Alexander, look!
+|-
+|It's me! I'm a warrior jar too!
+|-
+|...
+|-
+!Talking in his sleep (after talking about poachers)
+|-
+|Stop, no...
+|-
+|Please, no, don't break us...
+|-
+|...
+|-
+!Talking in his sleep (after Diallos becomes Potentate)
+|-
+|They're wonderful, Diallos.
+|-
+|So smooth, and silky...
+|-
+|...
+|-
+!Talking in his sleep (after poacher attack)
+|-
+|The tale of House Hoslow...
+|-
+|...is told in blood...
+|-
+|...
+|-
+|If attacked (before poacher attack)
+|-
+!Oh?
+|-
+|What's the matter, coz?
+|-
+|Don't be such a nasty brute.
+|-
+!Death (before poacher attack)
+|-
+|Is this who you are, coz?
+|-
+|You've cracked my heart.
+|-
+|Please, don't crack the others...
+|-
+|...
+|-
+!If one of the Living Jars is attacked
+|-
+|You were a poacher, all along.
+|-
+|You've cracked my heart.
+|-
+|Please, don't crack the others...
+|-
+|...
+|-
+!Death (after poacher attack)
+|-
+|So, you were a poacher, too.
+|-
+|But the tale of house Hoslow is told in blood.
+|-
+|I'll find you, one day, coz...
+|}
+
+|-|JP=
+Jar-Bairn uses お兄ちゃん (older brother) when talking to male characters and お姉ちゃん (older sister) when talking to female characters. Both variations will be included on this page, written as お兄ちゃん / お姉ちゃん
+
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''Japanese Dialogue''' &nbsp;
+|-
+!Introduction
+|-
+|…お兄ちゃん、/ お姉ちゃん、どうしてここにいるの？
+|-
+|壺以外には、絶対に秘密の場所なのに
+|-
+|あ、そうか。もしかして、僕たちの壺師さんになってくれるの？
+|-
+!"I'm no Potentate"
+|-
+|…なんだ、そうなのか…
+|-
+!I'll be your Potentate"
+|-
+|え、ほんと？嬉しいな
+|-
+|でも、壺師さんになるのは難しいんだ
+|-
+|そうだ、手を見せてよ
+|-
+|お兄ちゃん / お姉ちゃん が壺師さんになれるかどうか、僕が試してあげるよ
+|-
+|…うーん…
+|-
+|あんまり、つるつるじゃないかなあ
+|-
+|壺師さんの手は、つるつるじゃないとダメなんだ
+|-
+|だからお兄ちゃん / お姉ちゃん は、僕たちの壺師さんにはなれないと思う…
+|-
+|すごく残念だけど…
+|-
+!If talked to after selecting "I'm no Potentate"
+|-
+|…お兄ちゃん。 / お姉ちゃん。やっぱり、僕たちの壺師さんになってくれるの？
+|-
+!If talked to after selecting "I'll be your Potentate"
+|-
+|お兄ちゃん、 / お姉ちゃん、 あんまりがっかりしないでね
+|-
+|壺師さんでなくったって、お話はできるんだから
+|-
+|また、きてくれると嬉しいな
+|-
+!After resting at a Site of Grace
+|-
+|あ、お兄ちゃん、 / お姉ちゃん、 またきてくれたんだね
+|-
+|またお話しできて嬉しいな
+|-
+|それに、今日はお兄ちゃん / お姉ちゃん に、いい報告があるんだ
+|-
+|この村には、珍しい花が咲いているでしょう？
+|-
+|お兄ちゃん / お姉ちゃん が、それを摘んでもいいよねって、村のみんなにお願いしたんだ
+|-
+|みんな、いいよって、言ってくれたよ
+|-
+!If talked to again
+|-
+|お兄ちゃん / お姉ちゃん がよければ、村の花を摘んでいってよ
+|-
+|それが、役に立ったら嬉しいな
+|-
+!If talked to after meeting Alexander, Warrior Jar
+|-
+|あ、またきてくれたんだね
+|-
+|そういえば、お兄ちゃん、 / お姉ちゃん、 アレキサンダーのおじちゃんは知ってる？
+|-
+|昔はこの村にいたんだけど、英雄になるための旅に出ちゃって
+|-
+|連れてって言ったんだけど、「戦士は孤独なものだから」って…
+|-
+|寂しいけど、すごくかっこいいんだよ
+|-
+|お兄ちゃん / お姉ちゃん も、アレキサンダーのおじちゃんに会ったら、戦い方を教えてもらうといいよ
+|-
+|すごくかたくて、強いんだからね！
+|-
+!If talked to again
+|-
+|…でも、おじちゃんは、もうこの村には戻らないんだ
+|-
+|「故郷は遠くで偲ぶものだから」って…
+|-
+|寂しいけど、きっとそれが戦士なんだよね
+|-
+|…それとね、お兄ちゃん。 / お姉ちゃん。 みんなには秘密だけど…
+|-
+|僕も実は、戦士の壺なんだ。いつか、アレキサンダーのおじちゃんのように
+|-
+|…この村を旅立って、英雄になるつもりなんだ
+|-
+!If talked to again
+|-
+|…アレキサンダーのおじちゃんは、もうこの村には戻らないんだ
+|-
+|「故郷は遠くで偲ぶものだから」って…
+|-
+|寂しいけど、きっとそれが戦士なんだよね
+|-
+!After resting at a Site of Grace
+|-
+|あ、またきてくれたんだね
+|-
+|…お兄ちゃん、 / お姉ちゃん、密猟者って知ってる？
+|-
+|僕たち壺を探して、壊して、持っていってしまうんだって
+|-
+|この村は、絶対秘密の場所だから、大丈夫だとは思うんだけど
+|-
+|そんなに悪い人がいるのなら、お兄ちゃん / お姉ちゃん も、気を付けた方がいいと思ってさ
+|-
+|アレキサンダーのおじちゃんが、成敗してくれればいいのになあ…
+|-
+!If talked to again
+|-
+|…密猟者なんて、アレキサンダーのおじちゃんが、成敗してくれればいいのになあ…
+|-
+!After Knight Diallos arrives in Jarburg
+|-
+|あ、お兄ちゃん、 / お姉ちゃん、またきてくれたんだね
+|-
+|もう、知ってるかな？この村に、新しい壺師さんがきてくれたんだよ
+|-
+|ディアロスさん、って言ったかな？
+|-
+|なんだがすごく元気がないんだけど、手はつるつるなんだよ
+|-
+!If talked to again
+|-
+|…でも僕は、少し残念なんだ
+|-
+|ディアロスさん、あんなに立派な鎧を着ているのに
+|-
+|戦士じゃないって言うんだよ
+|-
+|いくじなしだから、もう戦うことはしないんだって
+|-
+|…つるつるの手で、優しく撫でてくれるんだけど
+|-
+|僕は、お兄ちゃん / お姉ちゃん みたいな、強い人がよかったなあ
+|-
+!If talked to again
+|-
+|…ディアロスさん、つるつるの手で、優しく撫でてくれるんだけど
+|-
+|僕は、お兄ちゃん / お姉ちゃん みたいな、強い人がよかったなあ
+|-
+!After the poachers attack Jarburg
+|-
+|…あ、お兄ちゃん！ / お姉ちゃん！
+|-
+|きてくれたんだね
+|-
+|でも、大丈夫だよ。密猟者は、ディアロスさんが、やっつけてくれたんだ
+|-
+|村のみんなも、いっぱ壊れちゃったけど…
+|-
+|...
+|-
+|…でも、泣かないよ。僕は戦士の壺だから
+|-
+!If talked to again
+|-
+|…ホスローは血潮で物語る
+|-
+|お兄ちゃん、 / お姉ちゃん、 僕はきっと、そういう戦士になるよ
+|-
+|いくじなしでも、みんなを守れる英雄に
+|-
+!If talked to again
+|-
+|…ホスローは血潮で物語る…
+|-
+|僕はなるんだ。そういう戦士に
+|-
+|みんなを守れる英雄に…
+|-
+!After resting at a Site of Grace
+|-
+|…お兄ちゃん、 / お姉ちゃん、きてくれたんだね
+|-
+|僕は、旅に出ようと思うんだ
+|-
+|戦士の壺として、英雄になる旅にさ
+|-
+!If talked to again
+|-
+|…僕は、旅に出ようと思うんだ
+|-
+|戦士の壺として、英雄になる旅にさ
+|-
+!After reloading the area
+|-
+|…お兄ちゃん、 / お姉ちゃん、またきてくれたんだね
+|-
+|うん。気持ちは変わってないよ
+|-
+|準備ができたら、僕は旅に出るよ
+|-
+|戦士の壺として、英雄になる旅にさ
+|-
+!If talked to again
+|-
+|…準備ができたら、僕は旅に出るよ
+|-
+|戦士の壺として、英雄になる旅にさ
+|-
+!"Give Alexander's Innards"
+|-
+|…お兄ちゃん、 / お姉ちゃん、これは…
+|-
+|もしかして、中身なの？
+|-
+|アレキサンダーの、おじちゃんの…
+|-
+|...
+|-
+|…ありがとう、お兄ちゃん / お姉ちゃん
+|-
+|僕が戦士の壺だから、強くなければだめだから
+|-
+|これを、僕にくれたんだよね
+|-
+|分かったよ。僕は強くなる
+|-
+|おじちゃんの中身に相応しいように
+|-
+!If talked to again
+|-
+|…僕が旅に出たら、きっともう会えないよね
+|-
+|戦士は孤独なんだから
+|-
+|さようなら、お兄ちゃん / お姉ちゃん
+|-
+!Talking in his sleep
+|-
+|…お兄ちゃん / …お姉ちゃん
+|-
+|外のお話、聞かせてよ…
+|-
+|ムニャムニャ
+|-
+!Talking in his sleep (after talking about Alexander)
+|-
+|…おじちゃん、見てよ
+|-
+|ほら。僕も、戦士の壺だよ…
+|-
+|ムニャムニャ
+|-
+!Talking in his sleep (after talking about poachers)
+|-
+|やめて、やめてよ…
+|-
+|どうして、僕たちを壊すのさ…
+|-
+|...
+|-
+!Talking in his sleep (after Diallos becomes Potentate)
+|-
+|…すごいよ、ディアロスさん
+|-
+|すごく、つるつるだよ…
+|-
+|ムニャムニャ
+|-
+!Talking in his sleep (after poacher attack)
+|-
+|…ホスローは…
+|-
+|血潮で、物語るんだ…
+|-
+|ムニャムニャ
+|-
+|If attacked (before poacher attack)
+|-
+!いたっ
+|-
+|どうしたの？お兄ちゃん / お姉ちゃん
+|-
+|乱暴なことはやめてよ
+|-
+!Death (before poacher attack)
+|-
+|…お兄ちゃん、 / お姉ちゃん、そういう人だったんだね
+|-
+|僕、悲しいよ
+|-
+|お願いだから、みんなを壊さないで…
+|-
+|（そのままフェードアウトする）
+|-
+!If one of the Living Jars is attacked
+|-
+|…お兄ちゃん、 / お姉ちゃん、密猟者だったんだね
+|-
+|僕、悲しいよ
+|-
+|お願いだから、みんなを壊さないで…
+|-
+|（そのままフェードアウトする）
+|-
+!Death (after poacher attack)
+|-
+|…お兄ちゃん / お姉ちゃん も、密猟者だったんだね
+|-
+|でも、ホスト―は血潮で物語るんだ
+|-
+|いつかきっと、僕が、お兄ちゃん / お姉ちゃん を…
+|}
+</tabber>
+
+==Gallery==
+<gallery position=center spacing=small>
+ER NPC Jar-Bairn (1.1).png|Jar-Bairn at Jarburg
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Characters}}
+
+[[Category:Characters]]
+[[Category:NPC]]
+
+[[ru:Дитя кувшина]]

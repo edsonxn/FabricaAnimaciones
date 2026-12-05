@@ -1,0 +1,34 @@
+[
+ {
+  "id": "T1_alfileres",
+  "idea": "39-68 s (termina en «un culpable»: en 67,9 entra la tarjeta del comentario de Gabo). introb: el mapa ENTERO de las Tierras Intermedias = escena del crimen; aparecen los 5 lugares (capilla, dominula, pozo_siofra/ruinas_neblinoso, castillo_sol, aldea_albinauricos de mapas/lugares.json) como alfileres de expediente; ★ propia"
+ },
+ {
+  "id": "T2_capilla",
+  "idea": "129-172 s. p5: Capilla de la Espera = gracia «El primer paso» (0,3836 0,8062; la capilla no está dibujada en el mapa: va junto a la costa oeste de Necrolimbo). Mapa ORIGINAL de Necrolimbo inclinado y cerca; la doncella muerta y el dedo como pegatinas ancladas (pegatinas/doncella_dedos.png, dedo_marchito.png); VENTANA para el clip del despertar en la capilla; ★ propia"
+ },
+ {
+  "id": "T3_dominula",
+  "idea": "246-297 s. p4: Dominula (0,379 0,279) en la Meseta Altus: DIORAMA del mapa pintado `altus` (CAJAS en tomas.py, dio/altus_*) que sube del papel y vuelve al papel; molinos/bailarinas como pegatinas (pantallas/dominula.jpg, pegatinas/traje_festivo.png, apostol_render.png); VENTANAS para clips de bailarinas; ★ propia · HUD: deja LIBRE el cuarto de arriba a la derecha (x 0,52-0,97 · y 0,03-0,50) de 275 a 291 s: ahí efectos.py pone la ficha del traje festivo («Faintly bloodstained.»)"
+ },
+ {
+  "id": "T4_nokron",
+  "idea": "396-465 s. p3: Nokron bajo Necrolimbo: pozo de Siofra (0,475 0,770) y ruinas del Bosque Neblinoso (0,459 0,785). ★ el papel del mundo se levanta como una TAPA y debajo aparece el mapa subterráneo REAL (mapas/rios_8k.jpg, mismo marco u,v que mundo_8k.jpg: Siofra está debajo de Necrolimbo) con su cielo de estrellas falso; capucha Nox y Hoja dactilocida como pegatinas; VENTANAS para clips de Siofra · HUD: deja LIBRE el cuarto de arriba a la derecha (x 0,52-0,97 · y 0,03-0,50) de 435 a 450 s: ahí efectos.py pone la ficha de la capucha Nox («false night sky»)"
+ },
+ {
+  "id": "T5_sol",
+  "idea": "598-629 s (RECORTADA por animaciones-nuevas: 629-635 va en clip REAL de la iglesia y 635-648 es el MG eclipse_fallido). p2_1-p2_3: Castillo de Sól (0,630 0,195) en los Picos: DIORAMA `picos_sol` (nieve, lago helado hundido 0,686 0,224) que sube y vuelve al papel; Niall y el Shotel del eclipse/iglesia como pegatinas; la otra mitad del medallón (llave del Árbol Hierático); SIN el alma que reza (es del MG eclipse_fallido); VENTANAS para clips de Sól y Niall; ★ propia"
+ },
+ {
+  "id": "T6_aldea",
+  "idea": "819-854 s. p1: Aldea de los albináuricos (0,248 0,663 ⚠ loma bajo la meseta del Altar) en Liurnia sur: DIORAMA `liurnia_sur`; vasijas/Asesino de augurios como pegatinas; ★ propia; termina antes del «Escúchalo» (desde 854 suena Albus: clip, no Atlas) · HUD: deja LIBRE el cuarto de arriba a la derecha (x 0,52-0,97 · y 0,03-0,50) de 841 a 853 s: ahí efectos.py pone la ficha de la vasija albináurica («Behold, thy defiled blood…»)"
+ },
+ {
+  "id": "T7_direccion",
+  "idea": "1000-1027 s (RECORTADA: 969-985 es el MG mesa_peones y la emboscada de Ensha 988-999 va en clip REAL). p1d_3: la DIRECCIÓN que te da Gideon: ruta trazada sobre el mapa ORIGINAL de Liurnia hacia la aldea (0,248 0,663) «suroeste de Liurnia, bajo los acantilados del Altar» y hacia la cueva de Latenna «al oeste de las ruinas de Laskyar» (0,240 0,645 / Laskyar 0,265 0,648); ★ la dirección como carta/encargo que se escribe sobre el mapa; sin tablero ni peones (eso es mesa_peones, justo antes)"
+ },
+ {
+  "id": "T8_expediente",
+  "idea": "1116-1152 s. cierre: los 5 lugares vuelven a marcarse en el mapa entero; «no están escondidos, están en el camino»: ★ un hilo rojo de expediente une los alfileres; «el mapa es un expediente». Distinta de T1 (encuadre, cámara y forma). Viene justo después de ~12 s del MG mesa_peones SIN clip: abrir con una VENTANA de clip real (U13) en «Una capilla donde despiertas…» y otra hacia la mitad, para no pasar de 20 s sin clip"
+ }
+]

@@ -1,0 +1,122 @@
+{{Enemigo
+|titulo       = 
+|japones      = 
+|imagen       = Asesino de augurios.jpg
+|localizacion = [[Mansión del Volcán]]
+[[Meseta Altus]]<br />[[Leyndell, capital del Reino]]
+|ps           = 1.674 <small>(Mansión)</small>
+1.052 <small>(Meseta)</small>
+<br />1.507 <small>(Leyndell)</small>
+|runas        = 1.769 <small>(Mansión)</small>
+1.153 <small>(Meseta)</small>
+<br />1.588 <small>(Leyndell)</small>
+|suelta       = [[Gran machete de asesino de augurios]] <small>(Mansión)</small>
+[[Máscara sonriente de augurio]] <small>(Leyndell)</small>
+<br />[[Conjunto de asesino de augurios]] <small>(Meseta)</small>
+}}
+Los '''Asesinos de augurios''' son jefes opcionales y enemigos recurrentes en ''[[Elden Ring]]''.
+
+==Trasfondo==
+Individuos que se encargan de cazar y asesinar [[augurio]]s. Llevan máscaras con cuernos largos, retorcidos y aterradores, hechas a imagen y semejanza de los espíritus malvados que pueblan las pesadillas de los augurios,<ref>Descripción de la [[Máscara sonriente de augurio]].</ref> y empuñan machetes emparejados compuestos de cuernos amputados de augurios.<ref>Descripción del [[Gran machete de asesino de augurios]].</ref> Portan un grueso mandil en memoria de [[Rollo, asesino de augurios|Rollo]], el fundador de los asesinos de augurios,<ref>Descripción de la [[Túnica de asesino de augurios]].</ref> un famoso perfumista que bebió una médika para desprenderse de las emociones con el fin de llevar a cabo su dantesca misión de dar caza a los augurios.<ref>Descripción de las cenizas de [[Rollo, asesino de augurios]].</ref>
+
+{{Clear}}
+==Jefes==
+<tabber>Aldea de los albináuricos=
+{{Jefe
+|titulo       = Asesino de augurios<br />(Aldea de los albináuricos)
+|japones      = 
+|imagen       = Asesino de augurios (Aldea).jpg
+|alias        = 
+|rol          = 
+|raza         = 
+|localizacion = [[Aldea de los albináuricos]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = 
+|tipo         = ENEMIGO
+|ps           = 2.306
+|runas        = 4.900
+|suelta       = [[Talismán de nudo del crisol]]
+}}
+===Localización===
+[[Liurnia, tierra encharcada]]: Un Asesino de augurios que se encuentra en la [[Aldea de los albináuricos]], cruzando el puente desde el Lugar de Gracia. Este Asesino de augurios parece ser el responsable de la matanza de los albinaúricos, por orden de [[Gideon Ofnir]].<ref>Diálogo de [[Nepheli Loux, la guerrera]].</ref> El Asesino de augurios va acompañado por tres perros.
+
+===Invocaciones===
+[[Nepheli Loux, la guerrera]] está disponible como invocación para este jefe, siempre y cuando hayas hablado con ella en la entrada de la aldea.
+
+===Resistencias===
+{{Resistencias2
+|posición = 75
+|veneno = 539
+|putrefacción roja = 539
+|hemorragia = 239
+|congelación = 239
+|sueño = 179
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 0
+|golpe = 0
+|tajo = 0
+|perforación = 0
+|magia = 20
+|fuego = 40
+|rayo = 20
+|sagrado = 20
+}}
+
+----
+
+|-|Gruta del Perfumista=
+{{Jefe
+|titulo       = Asesino de augurios<br />(Gruta del Perfumista)
+|japones      = 
+|imagen       = Asesino de augurios (Gruta).jpg
+|alias        = 
+|rol          = 
+|raza         = 
+|localizacion = [[Gruta del Perfumista]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = 
+|tipo         = ENEMIGO
+|ps           = 2.306
+|runas        = 8.400
+|suelta       = [[Gran machete de asesino de augurios]]
+}}
+===Localización===
+[[Meseta Altus]]: Un Asesino de augurios que lucha junto a otro jefe, [[Miranda, la flor marchita]], al final de la [[Gruta del Perfumista]].
+
+===Resistencias===
+{{Resistencias2
+|posición = 75
+|veneno = 539
+|putrefacción roja = 539
+|hemorragia = 239
+|congelación = 239
+|sueño = 179
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 0
+|golpe = 0
+|tajo = 0
+|perforación = 0
+|magia = 20
+|fuego = 40
+|rayo = 20
+|sagrado = 20
+}}
+
+----
+
+</tabber>
+
+==Referencias==
+
+[[Categoría:Jefes]]
+[[Categoría:Criaturas y enemigos]]

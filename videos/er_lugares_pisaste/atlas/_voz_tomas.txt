@@ -1,0 +1,47 @@
+## T1_alfileres  (39-68 s globales)
+  [39.47-50.20] introb_0: Elden Ring está lleno de sitios así. Los cruzas con prisa, mirando el mapa para saber a dónde vas, y nunca te preguntas qué pasó ahí antes de que llegaras.
+  [50.60-67.48] introb_1: Hoy el mapa es la escena del crimen. Cinco lugares que pisaste. En cada uno, una prueba escondida en la descripción de un objeto, o en la boca de alguien a quien casi nadie escucha hasta el final. Y detrás de cada uno, un culpable.
+  [67.88-83.40] introb_2: Gabo nos contó que empezó Elden Ring en septiembre, y que lo terminó sin terminar de entender el lore. Gabo, eso le pasa a casi todos. Lo bueno es que hoy no te va a hacer falta entender el lore. Te va a bastar con mirar al suelo.
+
+## T2_capilla  (129-172 s globales)
+  [129.55-133.19] p5_0: Número cinco. La Capilla de la Espera.
+  [133.78-146.13] p5_1: Es lo primero que ves al empezar. Despiertas en el suelo de una capilla de piedra, a los pies de la estatua de una doncella. Sales por la puerta, y el juego empieza.
+  [146.73-160.89] p5_2: Lo que casi nadie ve está en la pared sur, a tu espalda. Una doncella de los Dedos, tirada contra el muro, en un charco de su propia sangre. Es tu doncella. La que te tocaba a ti.
+  [161.48-169.71] p5_3: En el video de Mohg ya salió su cadáver, porque sirve para una misión. Lo que no contamos es lo que llevaba encima.
+  [171.55-184.54] p5b_0: Su cuerpo guarda un dedo. Ese dedo arrugado que usas todo el juego para escribir mensajes en el suelo. Lo llevas en el inventario desde el primer minuto, y su descripción dice esto.
+
+## T3_dominula  (246-297 s globales)
+  [246.38-250.85] p4_0: Número cuatro. Dominula, la aldea del molinar.
+  [251.18-269.56] p4_1: Al oeste de la Meseta Altus. Molinos que giran, flores por todas partes y unas mujeres con capa azul que bailan en corro a tu alrededor. Hasta que el baile se convierte en una emboscada. Y en el centro del pueblo te espera un Apóstol Sacrodermo.
+  [269.88-275.07] p4_2: Es uno de los sitios más bonitos del juego. Hasta que lees la ropa.
+  [275.39-290.83] p4_3: El traje de las bailarinas tiene descripción. Dice que es la vestimenta ceremonial de las que bailan en las fiestas de Dominula, la aldea de los molinos. Y termina con tres palabras. Ligeramente manchado de sangre.
+  [291.15-296.51] p4_4: Ligeramente. Como quien dice que una fiesta salió un poco movida.
+
+## T4_nokron  (396-465 s globales)
+  [396.55-401.19] p3_0: Número tres. Nokron, la Ciudad Eterna.
+  [401.70-414.02] p3_1: Bajo Necrolimbo hay otro mundo. Bajas a un río subterráneo, y te encuentras con algo que no debería estar ahí. Un cielo estrellado. Bajo tierra.
+  [414.53-428.37] p3_2: Casi todos lo recuerdan como un paisaje bonito. Ruinas, estrellas, unos monjes con yelmos de espejo, y la lágrima mimética, ese espíritu que te copia y pelea a tu lado.
+  [428.88-434.61] p3_3: Pero ese cielo no es un adorno. La capucha de los monjes Nox lo explica.
+  [435.12-450.23] p3_4: Hace mucho tiempo, los Nox se ganaron la ira de la Voluntad Mayor, y fueron desterrados a lo más profundo de la tierra. Ahora viven bajo un falso cielo nocturno, a la espera eterna de su señor.
+  [450.74-463.54] p3_5: Desterrados, bajo un cielo falso. Y en la versión japonesa del juego es más duro todavía. No dice solo que los desterraron. Dice que los destruyeron.
+
+## T5_sol  (598-629 s globales)
+  [585.55-598.75] p2_0: Antes del número dos: hoy somos casi mil quinientos en el canal, y vamos por los dos mil. Para llegar no hace falta enterrar a nadie bajo un cielo falso. Basta con el botón de suscribirse.
+  [599.17-602.38] p2_1: Número dos. El Castillo de Sól.
+  [602.80-619.60] p2_2: En los Picos de los gigantes, camino del Campo sacroníveo. Un castillo enterrado en la nieve, con el Comandante Niall esperándote arriba con su pierna de metal. Y en una iglesia del castillo, sobre un altar, el Shotel del eclipse.
+  [620.02-628.98] p2_3: La mayoría sube a por la otra mitad del medallón que hay ahí, porque es la llave del Árbol Hierático de Miquella. La coges y te vas.
+
+## T6_aldea  (819-854 s globales)
+  [819.50-823.39] p1_0: Número uno. La Aldea de los albináuricos.
+  [823.77-840.92] p1_1: Al suroeste de Liurnia, bajo los acantilados de la meseta del Altar. Un pueblo hecho pedazos. Los albináuricos que quedan se esconden dentro de vasijas para que no los encuentren. Y en el centro del pueblo te espera un Asesino de augurios.
+  [841.30-853.22] p1_2: Ya los perseguían de antes. La descripción de la vasija albináurica empieza con una sentencia de los caballeros de Cuclillo: contemplad vuestra sangre profanada.
+  [853.60-860.87] p1_3: Si hablas con una de esas vasijas, sale un viejo. Albus. Y te dice esto. Escúchalo.
+
+## T7_direccion  (1000-1027 s globales)
+  [999.29-1024.78] p1d_3: Y Gideon, tan tranquilo, te da la dirección exacta de la otra mitad. Si tienes la izquierda: busca el pueblo de los albináuricos, al suroeste de Liurnia, bajo los acantilados del Altar; algunos viejos del pueblo escondieron ahí la otra mitad. Si tienes la derecha: busca a la mujer albináurica, la que se esconde en una cueva al oeste de las ruinas de Laskyar.
+  [1025.09-1042.29] p1d_4: Adrián nos lo pidió en el video de Márika: que sacáramos a la luz los oscuros secretos de Gideon, el Omnisciente, porque de santo no tiene nada. Adrián, aquí los tienes. Y lo peor no es lo que hizo él. Es lo que te hizo hacer a ti.
+
+## T8_expediente  (1116-1152 s globales)
+  [1116.55-1134.79] cierre_0: Esa es la lista. Una capilla donde despiertas junto al cadáver de tu doncella. Una aldea de molinos con trajes manchados de sangre. Una ciudad enterrada bajo un cielo falso. Un castillo que rezaba por un eclipse. Y un pueblo que te mandaron a terminar.
+  [1135.44-1150.48] cierre_1: Cinco lugares. Y si los marcas en el mapa, verás que no están escondidos. Están en el camino. Pasaste por todos. El mapa de Elden Ring no es un paisaje. Es un expediente.
+  [1151.13-1171.37] cierre_2: Edmas nos preguntaba si alguien en Elden Ring es realmente inocente, y decía que quería creer que Boc. Edmas, después de hoy, la lista de inocentes no ha crecido. Boc, de momento, se salva. Tú, en cambio, ya sabes lo que hiciste en Liurnia.

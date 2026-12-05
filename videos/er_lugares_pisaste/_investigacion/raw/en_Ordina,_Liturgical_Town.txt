@@ -1,0 +1,73 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = Ordina Liturgical Town.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Village
+|region   = [[Consecrated Snowfield]]
+|location =
+|owner    = [[Albinaurics]]
+}}
+
+'''{{PAGENAME}}''' is a [[location]] in {{ER}}.
+
+==Overview==
+A small town in the north of the [[Consecrated Snowfield]]. Ordina is the final stop on the path to [[Miquella's Haligtree]], although to gain entry, one must dispel a magical barrier. An [[Evergaol]] on the north side of town will allow the player to enter a version of the town inhabited by many [[Albinauric Archer]]s, as well as two invisible [[Black Knife Assassin]]s. There are three candles held by statues of [[Miquella the Kind|Miquella]] in the town, which must be lit in order to open the way to the [[Haligtree]]. The candles will remain lit even if the player dies after lighting them.
+
+In the regular version of the town, the [[spirits]] of the Albinauric Archers, their [[Dire Wolf|wolves]], and the assassins, can be seen wandering through the streets, although they cannot be fought or interacted with.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Ordina, Liturgical Town  = 
+
+{{Infobox Location
+
+|title =  Ordina, Liturgical Town
+|image =  ER Site of Grace Ordina Liturgical Town Day.png
+
+}}
+On the southern outskirts of the town.
+
+</tabber>
+==Enemies==
+*[[Albinauric Archer]]
+*[[Black Knife Assassin]] 
+
+==Notable Loot==
+*[[Black Knife Set]]
+*[[Crystal Dart]]
+*[[Cuckoo Glintstone]]
+*[[Freezing Grease]]
+*[[Golden Rune 10]]
+*[[Golden Rune 12]]
+*[[Golden Rune 13]]
+*[[Invigorating Cured Meat]]
+*[[Rune Arc]]
+
+==Crafting Materials==
+*[[Hefty Beast Bone]]
+*[[Miquella's Lily]]
+*[[Nascent Butterfly]]
+*[[Old Fang]]
+*[[Slumbering Egg]]
+
+==Gallery==
+<gallery position=center spacing=small>
+Gladiator at Ordina.png|[[Rotten Duelist]] in the outskirts of Ordina, Liturgical Town
+</gallery>
+
+==References==
+{{reflist}}
+
+{{Navbox Locations}}
+
+[[Category: Locations]]
+
+[[ru:Ордина, литургический город]]

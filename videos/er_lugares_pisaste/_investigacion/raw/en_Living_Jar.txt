@@ -1,0 +1,153 @@
+'''{{PAGENAME}}s''' are [[enemies]] in {{ER}}.
+
+==Overview==
+Sentient, animated jars found throughout the [[Lands Between]]. They are brought to life by human flesh and blood, and are considered a kindly folk,<ref>[[Companion Jar]]</ref> however they will protect themselves from perceived threats. They contain human innards within them, from which they inherit the dregs of those who came before.<ref>[[Alexander's Innards]]</ref> Fragments of their bodies are sought after due to the magical power locked within, making them targets of poachers.<ref>[[Living Jar Shard]]</ref>
+
+An enclave of peaceful Living Jars reside in [[Jarburg]], on the cliffs of [[Liurnia of the Lakes]].  
+
+<tabber>
+Little=
+{{Infobox Enemy
+|title = Little Living Jar
+|image = ER Little Living Jar.jpg
+|location = 
+[[Stormveil Castle]]<br>
+[[Caria Manor]]<br>
+[[Liurnia of the Lakes]]<br>
+[[Academy of Raya Lucaria]]<br>
+[[Auriza Side Tomb]]<br>
+[[Volcano Manor]]<br>
+[[Giant's Mountaintop Catacombs]]
+|hp= 248-822
+|runes= 72-518
+|drops= 
+[[Living Jar Shard]]
+}}
+===Variant Description===
+Small, childlike Living Jars, often found under the protection of Warrior Jars. They are often passive unless provoked. 
+
+==Drops==
+{| class="article-table"
+|+
+! Item
+!Drop Rate
+!Notes
+|-
+|Living Jar Shard 
+|1% - 5%
+|Little Jars found in Stormveil and Liurnia have a 1% chance.<br>
+Little Jars found in Mt. Gelmir, Altus, and Mountaintops have 5% chance.<br>
+|}
+
+|-|Soldjar=
+{{Infobox Enemy
+|title = Soldjar
+|image = ER Soldjar.jpg
+|location = 
+[[Auriza Side Tomb]]<br>
+[[Giant's Mountaintop Catacombs]]
+|hp= 487-726
+|runes= 244-499
+|drops= 
+[[Living Jar Shard]]
+}}
+===Variant Description===
+Living Jars with distinct yellow lids. Their primary tactic is to rush at their enemies and then explode, killing themselves and dealing damage to friends and foes alike. They will also explode if they come into contact with fire.
+
+==Drops==
+{| class="article-table"
+|+
+! Item
+!Drop Rate
+!Notes
+|-
+|Living Jar Shard 
+| 5%
+| -
+|}
+
+|-|Warrior=
+{{Infobox Enemy
+|title = Living Jar Warrior
+|image = ER Living Jar Warrior.jpg
+|location = 
+[[Stormveil Castle]]<br>
+[[Caria Manor]]<br>
+[[Liurnia of the Lakes]]<br>
+[[Academy of Raya Lucaria]]<br>
+[[Auriza Side Tomb]]<br>
+[[Volcano Manor]]<br>
+[[Giant's Mountaintop Catacombs]]
+|hp= 743-2,174
+|runes= 353-1,831
+|drops= 
+[[Living Jar Shard]]
+[[Raw Meat Dumpling]]
+}}
+===Variant Description===
+Larger Living Jars that contain the remnants of warriors.<ref>Alexander, Warrior Jar: ''"I was created to be a warrior vessel. Many great warriors reside within me, ever dreaming of becoming a great champion."''</ref> They pass these warrior's innards from jar to jar, carrying their dreams of greatness with them.<ref>[[Alexander's Innards]]</ref>
+
+==Drops==
+{| class="article-table"
+|+
+! Item
+!Drop Rate
+!Notes
+|-
+|Living Jar Shard 
+| 100%
+| -
+|-
+|Living Jar Shard 
+| 20%
+| Has a 20% chance to drop a second Living Jar Shard
+|-
+|[[Raw Meat Dumpling]]
+| 100%
+| -
+|}
+</tabber>
+
+==Notes==
+* The [[Companion Jar]] talisman mentions that perhaps they were made to be better than their innards. In [[Shadow of the Erdtree]], it is revealed that undesirable people were stuffed into jars so that they could be [[Rebirth|reborn]] into good people.<ref>[[Caterpillar Mask]]: ''"Grotesque mask constructed from countless solidified caterpillars. A ritual implement of the greater potentates of Bonny Village. Used to ward off thoughts of impurity, doubt, temptation, and other wickednesses one is vulnerable to while absorbed in divine ritual.'' (</ref><ref>[[Stranded Souls|Stranded Soul]] <small>([[Whipping Hut]])</small>: ''"For pity's sake, your place is in the jar. Nigh-sainthood itself awaits you within. For shamans like you, this is your lot. Life were you accorded for this alone."''</ref><ref>[[Companion Jar]]: ''"Though the jars are brought to life by human flesh and blood, they are all rather kindly folk. Perhaps they were made to be better than their innards."''</ref> Shamans then perform their worship at [[gaol]]s where they offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood, or good people. This is the cycle of death and rebirth, taken into the hands of mortal men.<ref>[[Greatjar]]: ''"Attire of the shamans who perform their worship at gaols. [...] They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men."''</ref>
+** Living Jars drop [[Raw Meat Dumpling]]s that contain teeth and inflict {{dmg|poison}} [[Poison]], not unlike the {{dmg|poison}} [[Poison]]-inflicting [[Tooth Whip]]s used by [[Greater Potentate]]s to tenderize Shamans.<ref>[[Raw Meat Dumpling]]: ''"A pungent raw meatball, made succulent by virtue of being on the verge of turning. Restores HP but also poisons the user. Not recommended for those who prefer to know the origin of their meats."''</ref><ref>[[Tooth Whip]]: ''"Whip bestrewn with rotting, misshapen teeth. Filthy and seething with disease, the teeth are embedded in the whip and dose the victim with deadly poison upon each strike. As the wounds ripen they grow inflamed and ooze pus. The flesh of shamans was said to meld harmoniously with others."''</ref><ref>[[Painful Strike]]: ''"A chastening whip strike, honed to maximize pain. Temporarily reduces the rate at which stamina recovers. Thus does the pain encourage obedience."''</reF>
+
+==Trivia==
+* In the context of Living Jars, "saint" and "sainthood" refer to "a very virtuous, kind, or patient person" and "a person acknowledged as holy or virtuous and typically regarded as being in heaven after death." The Japanese version uses 善き人 (lit. "good/righteous person"), rather than terms specific to Catholic and Orthodox saints. This applies to the following texts:
+***"''I swear'''—a living saint''' I'll surely be!''" [[Stranded Souls]] -> 天に誓う。'''善き人'''になる
+***"'''''Nigh-sainthood''' itself awaits you within.''" [[Stranded Souls]] -> そして、'''善き人'''になりなさい 
+***"''This is what becomes of the condemned, who get sliced up and stuffed into jars to become '''saints''' instead.''" [[Innard Meat]] -> '''善き人'''になるために 切り刻まれ、大壺に詰め込まれた罪人どもの なれの果てである
+***"''They offer their prayers to the innards of the greatjars, such that they might be reborn one day into '''sainthood.'''''" [[Greatjar]] -> その祈りは大壺の中身に捧げられる いつか、'''善き人'''として生まれ変わるように それは、人の手による輪廻である
+
+==Gallery==
+<gallery position=center spacing=small>
+SE Enemy Living Jar Little.png|Little Living Jar in the Shadow Realm
+SE Enemy Living Jar Little01.png|Little Living Jar in the Shadow Realm
+ER site of grace promo.jpg|Living Jar [[promotional art]] and [[loading screen]]
+
+ER Concept Art Living Jar.png|Living Jar concept art
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon Ash Soldjars of Fortune Ashes.png|[[Soldjars of Fortune Ashes]]
+ER Icon material living jar shard.png|[[Living Jar Shard]]
+ER Icon Tool Raw Meat Dumpling.png|[[Raw Meat Dumpling]]
+ER Icon Weapon Tooth Whip.png|[[Tooth Whip]]
+</gallery>
+
+==See Also==
+* [[Alexander, Warrior Jar]]
+* [[Great Jar]]
+* [[Jar Dweller]]
+* [[Jar-Bairn]]
+* [[Jarwight]]
+* [[St. Trina]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+{{Missing data|stats, moves, locations}}
+
+[[Category:Enemies]]
+[[Category:Factions]]
+
+[[ru:Живой кувшин]]

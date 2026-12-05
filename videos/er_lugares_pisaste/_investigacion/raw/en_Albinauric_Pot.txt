@@ -1,0 +1,43 @@
+{{Infobox Item
+|title= Albinauric Pot
+| japanese = しろがね壺 <br>(Shirogane Tsubo)
+|image= ER Icon pot albinauric.png
+|item_effect= Impede recovery actions using a flask of tears.
+|type = Tool
+|sub_type=pot
+|max_held = 10
+|max_stored= 600
+|fp_cost= 8
+  | str_scale = -
+  | dex_scale = -
+  | int_scale = -
+  | fai_scale = -
+  | arc_scale = -
+|obtained=Craftable
+|cookbook= [[Glintstone Craftsman's Cookbook 3|Glintstone Craftsman's Cookbook [3]]]
+|required_items=* [[Mushroom]] x2
+* [[Albinauric Bloodclot]] x1
+* [[Ritual Pot]] x1
+}}
+
+'''Albinauric Pot ''' is a craftable, consumable [[tool]] in {{ER}}.
+
+==Description==
+{{Description
+|EN_line1= [[Craftable]] item prepared using a ritual pot. Enchanted by [[sorceries]] of the Cuckoos.
+|EN_line2= Consumes [[FP]]. Throw at enemies to impede recovery actions using a [[flask of tears]] for a certain duration.
+|EN_line3= The [[Knights of the Cuckoo]]s do declare. Behold, thy [[Albinauric Bloodclot|defiled blood]]. Unlike any humor that flows in our [[Lands Between|grand realm]].
+
+|JP_line1= 
+|JP_line2= 
+|JP_line3= 
+}}
+
+==Required items==
+* [[Mushroom]] x2 
+* [[Albinauric Bloodclot]] x1
+* [[Ritual Pot]] x1
+
+{{Navbox Tools}}
+
+[[ru:Горшок альбинора]]

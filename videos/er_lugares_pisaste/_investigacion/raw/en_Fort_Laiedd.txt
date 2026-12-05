@@ -1,0 +1,61 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = ER Fort Laiedd.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Fort
+|region   = [[Mt. Gelmir]]
+|location =
+|owner    =
+}}
+
+'''{{PAGENAME}}''' is a location in {{ER}}.
+
+==Overview==
+A fort on the north-western side of [[Mt. Gelmir]]. Fire Monks and Guilty are engaged in combat against Leyndell's forces here, while a Prelate awaits inside. On the top level of the fort, a voice stemming from a [[Stranded Souls|Stranded Soul]] can be heard.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Seethewater Terminus  = 
+
+{{Infobox Location
+
+|title =  Seethewater Terminus
+|image =  ER Site of Grace Seethewater Terminus.png
+
+}}
+Found south-east of the fort.
+
+</tabber>
+
+==Bosses==
+*[[Magma Wyrm]]
+==Enemies==
+*[[Guilty]]
+*[[Fire Monk]]
+*[[Flame Chariot]]
+*[[Fire Prelate]]
+*[[Leyndell Soldier]]
+*[[Spirit Jellyfish]]
+==Notable Loot==
+*[[Golden Rune 8]]
+*[[Armorer's Cookbook 7]]
+*[[Fire Scorpion Charm]]
+*[[Stonesword Key]]
+*[[Dragon Heart]] (dropped by Magma Wyrm)
+*[[Prelate's Inferno Crozier]] (dropped by Fire Prelate)
+==Crafting Materials==
+*[[Volcanic Stone]]
+*[[Mushroom]]
+{{Navbox Locations}}
+[[Category: Locations]]
+[[Category:Forts]]
+
+[[ru:Форт Лайед]]

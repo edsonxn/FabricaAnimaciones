@@ -1,0 +1,43 @@
+{{Infobox_Item
+| title       = Meteorite of Astel
+| japanese = アステール・メテオ<br>(Asutēru Meteo)
+| image       = ER Icon Spell Meteorite of Astel.png
+| type        = Sorcery 
+| item_effect =  Calls a hail of small meteorites from the void. 
+| fp_cost     = 60 (12)
+| hp_cost     = 
+| slots_used  = 2
+| int_req     = 55
+| fai_req     = 0
+| arc_req     = 0
+| buy_price   = 
+| obtained    = 
+}}
+'''Meteorite of Astel''' is a [[Spells|spell]] in {{ER}}.
+
+==Description==
+{{Description
+| EN_line1 = One of the [[Glintstone Sorceries|glintstone sorceries]] that manipulates [[Gravity Sorceries|gravitational forces]].
+| EN_line2 = Summons a [[Abyss|void]] that emits a hail of [[Meteorite|meteorites]]. Hold to continue the effect.
+| EN_line3 = A manifestation of the power with which [[Astel]] leveled the [[Eternal Cities|Eternal City]].
+| JP_line1 = 重力を操る輝石魔術のひとつ
+| JP_line2 = 虚空から小隕石を呼び、大量に落下させる<br>長押している間、隕石落下は続く
+| JP_line3 = それは、かつて[[Astel|アステール]]が<br>[[Eternal Cities|永遠の都]]を、破壊し尽くした力である
+}}
+
+==Acquisition==
+'''Guaranteed Drop:''' [[Consecrated Snowfield]]
+*Acquired from defeating the [[Astel, Stars of Darkness]] bossfight that lurks at the end of [[Yelough Anix Tunnel]].
+
+==Effects==
+
+==Notes==
+
+===Strategies===
+
+==Gallery==
+<gallery captionalign=center>
+</gallery>
+{{Navbox Spells}}
+[[Category:Sorceries]]
+[[ru:Метеорит Астеля]]

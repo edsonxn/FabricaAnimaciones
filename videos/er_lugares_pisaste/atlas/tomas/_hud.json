@@ -1,0 +1,907 @@
+{
+ "T1_alfileres": [
+  {
+   "tipo": "zona",
+   "t": 39.07,
+   "texto": "Liurnia, tierra encharcada"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "aldea",
+   "t0": 39.45,
+   "t1": 42.080000000000005,
+   "titulo": "Aldea de los albináuricos",
+   "icono": "albinauric_village",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "zona",
+   "t": 42.13,
+   "texto": "Necrolimbo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ruinas",
+   "t0": 42.589999999999996,
+   "t1": 44.07,
+   "titulo": "Ruinas del Bosque Neblinoso",
+   "icono": "ruins",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "velo",
+   "t0": 45.44,
+   "t1": 46.699999999999996,
+   "titulo": "Castillo de Velo Tormentoso",
+   "icono": "stormveil",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 50.452,
+   "texto": "Las Tierras Intermedias"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 51.792,
+   "t1": 53.321999999999996,
+   "texto": "ESCENA DEL CRIMEN",
+   "sub": "Hoy, el mapa",
+   "xy": [
+    960,
+    520
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mV",
+   "t0": 53.402,
+   "t1": 55.572,
+   "titulo": "V · El primer paso",
+   "sub": null,
+   "color": "#c0392b",
+   "icono": "chapel_of_anticipation",
+   "lado": "abajo",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mIV",
+   "t0": 53.662,
+   "t1": 55.572,
+   "titulo": "IV · Dominula",
+   "sub": null,
+   "color": "#c0392b",
+   "icono": "dominula_windmill_village",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mIII",
+   "t0": 53.922,
+   "t1": 55.572,
+   "titulo": "III · Nokron, Ciudad Eterna",
+   "sub": "bajo el Bosque Neblinoso",
+   "color": "#c0392b",
+   "icono": "eternal_city",
+   "lado": "arriba",
+   "largo": 110
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mII",
+   "t0": 54.182,
+   "t1": 55.572,
+   "titulo": "II · Castillo de Sól",
+   "sub": null,
+   "color": "#c0392b",
+   "icono": "castle_sol",
+   "lado": "abajo",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mI",
+   "t0": 54.501999999999995,
+   "t1": 55.572,
+   "titulo": "I · Aldea de los albináuricos",
+   "sub": null,
+   "color": "#c0392b",
+   "icono": "albinauric_village",
+   "lado": "abajo",
+   "largo": 25
+  },
+  {
+   "tipo": "zona",
+   "t": 56.982,
+   "texto": "Necrolimbo"
+  },
+  {
+   "tipo": "descripcion",
+   "t0": 57.582,
+   "t1": 60.112,
+   "nombre": "Hoja dactilocida",
+   "tipo_obj": "Objeto clave",
+   "icono": "hoja_dactilocida",
+   "xy": [
+    560,
+    560
+   ],
+   "anc": "cm",
+   "ancho": 820,
+   "escala": 0.9,
+   "texto": "…Este amuleto *manchado de sangre* es *la prueba de la alta traición* cometida por las ciudades eternas…"
+  },
+  {
+   "tipo": "zona",
+   "t": 60.162000000000006,
+   "texto": "Liurnia, tierra encharcada"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "albus",
+   "ancla": "ald_cara",
+   "t0": 60.462,
+   "t1": 64.44200000000001,
+   "tam": 300,
+   "giro": -3,
+   "titulo": "Viejo Albus"
+  },
+  {
+   "tipo": "zona",
+   "t": 65.52199999999999,
+   "texto": "Las Tierras Intermedias"
+  }
+ ],
+ "T2_capilla": [
+  {
+   "tipo": "zona",
+   "t": 129.04999999999998,
+   "texto": "NECROLIMBO"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 129.55,
+   "t1": 133.485,
+   "texto": "LA CAPILLA DE LA ESPERA",
+   "sub": "NÚMERO CINCO",
+   "xy": [
+    960,
+    860
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gracia",
+   "t0": 131.41,
+   "t1": 136.502,
+   "titulo": "EL PRIMER PASO",
+   "sub": "aquí sales a Necrolimbo · la capilla no sale en el mapa",
+   "icono": "site_of_grace",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "elleh",
+   "t0": 145.002,
+   "t1": 147.886,
+   "titulo": "IGLESIA DE ELLEH",
+   "sub": "justo al norte",
+   "icono": "church",
+   "icono_alto": 70,
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "doncella_cadaver",
+   "ancla": "peg_doncella",
+   "t0": 151.106,
+   "t1": 154.716,
+   "tam": 250,
+   "giro": -3,
+   "titulo": "UNA DONCELLA DE LOS DEDOS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cuerpo",
+   "t0": 158.066,
+   "t1": 161.283,
+   "titulo": "TU DONCELLA",
+   "sub": "la que te tocaba a ti",
+   "color": "#c0392b",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "mohg_cara",
+   "xy": [
+    345,
+    500
+   ],
+   "t0": 162.183,
+   "t1": 165.383,
+   "tam": 240,
+   "giro": 2,
+   "titulo": "EN EL VIDEO DE MOHG"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cuerpo",
+   "t0": 165.483,
+   "t1": 168.663,
+   "titulo": "SU CADÁVER",
+   "sub": "su sangre sirve para una misión",
+   "color": "#c0392b",
+   "lado": "arriba"
+  }
+ ],
+ "T3_dominula": [
+  {
+   "tipo": "aviso",
+   "t0": 246.375,
+   "t1": 249.315,
+   "texto": "Dominula",
+   "sub": "Número cuatro",
+   "xy": [
+    960,
+    864
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "dominula",
+   "t0": 249.415,
+   "t1": 253.45700000000002,
+   "titulo": "Dominula",
+   "sub": "la aldea del molinar",
+   "color": "#d6b66e",
+   "lado": "abajo",
+   "largo": 70,
+   "icono": "dominula_windmill_village",
+   "icono_alto": 74
+  },
+  {
+   "tipo": "zona",
+   "t": 251.897,
+   "texto": "Meseta Altus"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "bailarina_dominula",
+   "ancla": "baila",
+   "t0": 257.597,
+   "t1": 262.077,
+   "tam": 280,
+   "giro": 3,
+   "titulo": "Las bailarinas"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tu",
+   "t0": 260.607,
+   "t1": 262.897,
+   "titulo": "Tú",
+   "color": "#ffd27a",
+   "lado": "abajo",
+   "largo": 46
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "plaza",
+   "t0": 267.657,
+   "t1": 270.058,
+   "titulo": "Apóstol Sacrodermo",
+   "sub": "te espera en la plaza",
+   "color": "#c0392b",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "apostol_dominula",
+   "ancla": "apostol",
+   "t0": 267.707,
+   "t1": 270.008,
+   "tam": 300,
+   "giro": -3
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "traje_festivo",
+   "ancla": "traje",
+   "t0": 274.15000000000003,
+   "t1": 275.284,
+   "tam": 300,
+   "giro": 2
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "plaza",
+   "t0": 282.294,
+   "t1": 285.594,
+   "titulo": "Dominula",
+   "sub": "la aldea de los molinos",
+   "color": "#d6b66e",
+   "lado": "abajo",
+   "largo": 60,
+   "icono": "dominula_windmill_village",
+   "icono_alto": 64
+  }
+ ],
+ "T4_nokron": [
+  {
+   "tipo": "zona",
+   "t": 396.00000000000006,
+   "texto": "NECROLIMBO · BOSQUE NEBLINOSO"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 396.6,
+   "t1": 400.90999999999997,
+   "texto": "NOKRON, LA CIUDAD ETERNA",
+   "sub": "Número tres"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pozo",
+   "t0": 397.29,
+   "t1": 404.36199999999997,
+   "titulo": "Pozo del río Siofra",
+   "sub": "la bajada al subsuelo",
+   "icono": "underground_river_well",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ruinas_nb",
+   "t0": 399.90999999999997,
+   "t1": 404.36199999999997,
+   "titulo": "Ruinas del Bosque Neblinoso",
+   "sub": "su cráter baja a Nokron",
+   "icono": "ruins",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 404.662,
+   "texto": "RÍO SIOFRA · BAJO NECROLIMBO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "f_rio",
+   "t0": 407.222,
+   "t1": 411.40200000000004,
+   "titulo": "Río Siofra",
+   "sub": "un río bajo tierra",
+   "color": "#d6b66e",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cielo",
+   "t0": 409.60200000000003,
+   "t1": 417.30199999999996,
+   "titulo": "Un cielo estrellado",
+   "sub": "bajo tierra",
+   "color": "#96baff",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "f_nokron",
+   "t0": 417.532,
+   "t1": 420.052,
+   "titulo": "Ruinas de Nokron",
+   "sub": "la Ciudad Eterna",
+   "icono": "eternal_city",
+   "color": "#d6b66e",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "lagrima_mimetica",
+   "ancla": "f_lagrima",
+   "t0": 423.212,
+   "t1": 428.944,
+   "tam": 230,
+   "giro": -4,
+   "titulo": "Lágrima mimética"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cielo",
+   "t0": 429.30400000000003,
+   "t1": 431.254,
+   "titulo": "Ese cielo",
+   "sub": "no es un adorno",
+   "color": "#c0392b",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nox_arriba",
+   "t0": 436.87899999999996,
+   "t1": 440.67900000000003,
+   "titulo": "Los Nox",
+   "sub": "la ira de la Voluntad Mayor",
+   "color": "#d6b66e",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "f_fondo",
+   "t0": 442.05899999999997,
+   "t1": 445.29900000000004,
+   "titulo": "Desterrados",
+   "sub": "a lo más profundo",
+   "color": "#c0392b",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cielo",
+   "t0": 445.849,
+   "t1": 447.709,
+   "titulo": "Un falso cielo nocturno",
+   "sub": "bajo tierra",
+   "color": "#96baff",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "monje_nox",
+   "ancla": "f_monje",
+   "t0": 447.909,
+   "t1": 450.488,
+   "tam": 300,
+   "giro": 3,
+   "titulo": "Monje Nox · a la espera"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cielo",
+   "t0": 451.418,
+   "t1": 454.29800000000006,
+   "titulo": "Desterrados",
+   "sub": "bajo un cielo falso",
+   "color": "#96baff",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "aviso",
+   "t0": 458.898,
+   "t1": 462.118,
+   "texto": "DESTERRADOS",
+   "sub": "Lo que dice el texto en inglés",
+   "xy": [
+    960,
+    870
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 462.138,
+   "t1": 465.389,
+   "texto": "DESTRUIDOS",
+   "sub": "Lo que dice el texto japonés",
+   "xy": [
+    960,
+    870
+   ]
+  }
+ ],
+ "T5_sol": [
+  {
+   "tipo": "aviso",
+   "t0": 599.025,
+   "t1": 601.945,
+   "texto": "El Castillo de Sól",
+   "sub": "Número dos",
+   "xy": [
+    960,
+    864
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "castillo",
+   "t0": 601.845,
+   "t1": 606.307,
+   "titulo": "Castillo de Sól",
+   "icono": "castle_sol",
+   "icono_alto": 78,
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "zona",
+   "t": 603.017,
+   "texto": "Picos de los gigantes"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sacroniveo",
+   "t0": 605.307,
+   "t1": 607.237,
+   "titulo": "Campo sacroníveo",
+   "sub": "al oeste",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "iglesia_eclipse_foto",
+   "xy": [
+    500,
+    500
+   ],
+   "t0": 614.607,
+   "t1": 617.677,
+   "tam": 300,
+   "giro": -3,
+   "titulo": "Iglesia del Eclipse"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "shotel_eclipse",
+   "xy": [
+    1520,
+    520
+   ],
+   "t0": 617.727,
+   "t1": 619.097,
+   "tam": 280,
+   "giro": 4,
+   "titulo": "Shotel del eclipse"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "medallon_izq",
+   "xy": [
+    480,
+    560
+   ],
+   "t0": 622.23,
+   "t1": 627.3,
+   "tam": 260,
+   "giro": -4,
+   "titulo": "Medallón secreto · izquierda"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "arbol_hieratico",
+   "t0": 624.97,
+   "t1": 629.28,
+   "titulo": "Árbol Hierático",
+   "icono": "haligtree",
+   "icono_alto": 78,
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "miquella",
+   "xy": [
+    1450,
+    380
+   ],
+   "t0": 626.13,
+   "t1": 628.98,
+   "tam": 230,
+   "giro": 3,
+   "titulo": "Miquella"
+  }
+ ],
+ "T6_aldea": [
+  {
+   "tipo": "zona",
+   "t": 821.612,
+   "texto": "Liurnia, tierra encharcada"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "aldea",
+   "t0": 818.279,
+   "t1": 822.0419999999999,
+   "titulo": "Aldea de los albináuricos",
+   "icono": "albinauric_village",
+   "color": "#d6b66e"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "meseta",
+   "t0": 823.952,
+   "t1": 825.572,
+   "titulo": "Meseta del Altar",
+   "color": "#d6b66e"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "asesino_augurios",
+   "ancla": "centro",
+   "t0": 836.012,
+   "t1": 839.5790000000001,
+   "tam": 250,
+   "giro": -3,
+   "titulo": "Asesino de augurios"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "centro",
+   "t0": 846.119,
+   "t1": 849.899,
+   "titulo": "La sentencia",
+   "sub": "de los caballeros de Cuclillo",
+   "color": "#c0392b",
+   "lado": "arriba"
+  }
+ ],
+ "T7_direccion": [
+  {
+   "tipo": "pegatina",
+   "slug": "gideon_cara",
+   "xy": [
+    1585,
+    330
+   ],
+   "t0": 999.13,
+   "t1": 1002.56,
+   "tam": 240,
+   "giro": 3,
+   "titulo": "Gideon"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "medallon",
+   "t0": 1000.97,
+   "t1": 1002.61,
+   "titulo": "Medallón secreto",
+   "sub": "del Árbol Hierático · en dos mitades",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "medallon",
+   "t0": 1002.76,
+   "t1": 1006.07,
+   "titulo": "Mitad izquierda",
+   "sub": "la del Castillo de Sól",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "aldea",
+   "t0": 1004.9,
+   "t1": 1012.51,
+   "titulo": "Aldea de los albináuricos",
+   "sub": "al suroeste de Liurnia",
+   "icono": "albinauric_village",
+   "icono_alto": 74,
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 1006.95,
+   "texto": "Liurnia, tierra encharcada"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "altar",
+   "t0": 1009.22,
+   "t1": 1011.17,
+   "titulo": "Altar del claro de luna",
+   "sub": "los acantilados sobre la aldea",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "albus",
+   "xy": [
+    1560,
+    740
+   ],
+   "t0": 1010.53,
+   "t1": 1012.51,
+   "tam": 200,
+   "giro": -3,
+   "titulo": "Albus"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "medallon",
+   "t0": 1014.75,
+   "t1": 1018.77,
+   "titulo": "Mitad derecha",
+   "sub": "la de Albus",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "latenna",
+   "xy": [
+    1480,
+    640
+   ],
+   "t0": 1017.87,
+   "t1": 1022.633,
+   "tam": 200,
+   "giro": 3,
+   "titulo": "Latenna"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "latenna_luz",
+   "t0": 1018.92,
+   "t1": 1022.633,
+   "titulo": "Cabaña del lobo aletargado",
+   "sub": "su escondite, al oeste de Laskyar",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "laskyar",
+   "t0": 1020.26,
+   "t1": 1022.633,
+   "titulo": "Ruinas de Laskyar",
+   "sub": "en el lago",
+   "icono": "ruins",
+   "icono_alto": 70,
+   "lado": "abajo",
+   "largo": 45
+  }
+ ],
+ "T8_expediente": [
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "cap",
+   "t0": 1115.4199999999998,
+   "t1": 1116.6599999999999,
+   "titulo": "Capilla de la Espera",
+   "sub": "el cadáver de tu doncella",
+   "icono": "chapel_of_anticipation",
+   "largo": 64
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "dom",
+   "t0": 1119.61,
+   "t1": 1122.13,
+   "titulo": "Dominula, la aldea del molinar",
+   "sub": "trajes manchados de sangre",
+   "icono": "dominula_windmill_village",
+   "largo": 64
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "nok",
+   "t0": 1123.4299999999998,
+   "t1": 1125.3,
+   "titulo": "Nokron, la Ciudad Eterna",
+   "sub": "enterrada bajo un cielo falso",
+   "icono": "eternal_city",
+   "largo": 64
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "sol",
+   "t0": 1126.7899999999997,
+   "t1": 1128.5,
+   "titulo": "Castillo de Sól",
+   "sub": "rezaba por un eclipse",
+   "icono": "castle_sol",
+   "largo": 64
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "ald",
+   "t0": 1131.03,
+   "t1": 1132.94,
+   "titulo": "Aldea de los albináuricos",
+   "sub": "te mandaron a terminarla",
+   "icono": "albinauric_village",
+   "largo": 64
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "cap",
+   "t0": 1134.42,
+   "t1": 1139.5981595569165,
+   "titulo": "Capilla",
+   "icono": "chapel_of_anticipation",
+   "icono_alto": 50,
+   "largo": 44
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "nok",
+   "t0": 1134.6000000000001,
+   "t1": 1139.5981595569165,
+   "titulo": "Nokron",
+   "icono": "eternal_city",
+   "icono_alto": 50,
+   "largo": 44
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "ald",
+   "t0": 1134.7800000000002,
+   "t1": 1139.5981595569165,
+   "titulo": "Aldea albináurica",
+   "icono": "albinauric_village",
+   "icono_alto": 50,
+   "largo": 44
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "dom",
+   "t0": 1140.680908543178,
+   "t1": 1142.6,
+   "titulo": "Dominula",
+   "icono": "dominula_windmill_village",
+   "icono_alto": 50,
+   "largo": 44
+  },
+  {
+   "tipo": "marcador",
+   "lado": "abajo",
+   "color": "#d6b66e",
+   "ancla": "sol",
+   "t0": 1141.35,
+   "t1": 1142.6,
+   "titulo": "Castillo de Sól",
+   "icono": "castle_sol",
+   "icono_alto": 50,
+   "largo": 44
+  },
+  {
+   "tipo": "aviso",
+   "t0": 1146.4199999999998,
+   "t1": 1148.28,
+   "texto": "EXPEDIENTE",
+   "sub": "Cinco lugares que pisaste",
+   "xy": [
+    960,
+    950
+   ]
+  }
+ ]
+}

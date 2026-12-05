@@ -1,0 +1,57 @@
+{{Infobox Item
+  | type                        = Tool
+  | sub_type                    = Remembrance
+  | title                       = Remembrance of the Naturalborn
+  | japanese                    = 暗黒の落とし子の追憶<br/>(Ankoku no Otoshigo no Tsuioku)
+  | image                       = ER Icon Remembrance of the Naturalborn.png
+  | item_effect                 = Take the power of its namesake via [[Finger Reader Enia|Finger Reader]]
+  | obtained                    = Defeat [[Astel, Naturalborn of the Void]]
+  | sell_price                  = 30,000
+  | max_held                    = 99
+  | max_stored                  = 600
+  | trade                       = Yes
+}}
+
+The '''{{PAGENAME}}''' is a [[Remembrance]], a type of consumable [[Tool]] in {{ER}}.
+
+==Description==
+{{Description
+ | EN_line1 = [[Remembrance]] of [[Astel, Naturalborn of the Void]], hewn into the [[Erdtree]].
+ | EN_line2 = The power of its namesake can be unlocked by the [[Finger Reader Enia|Finger Reader]].<br/>Alternatively, it can be used to gain a great bounty of [[runes]].
+ | EN_line3 = A malformed [[Stars|star]] born in the lightless [[Abyss|void]] far away.<br/>Once destroyed an [[Eternal Cities|Eternal City]] and took away their sky.<br/>A [[Fallingstar Beast|falling star]] of ill omen.
+ | EN_line4 =
+ | JP_line1 = 黄金樹に刻まれた<br/>暗黒の落とし子、アステールの追憶
+ | JP_line2 = 指読みにより、主の力を得ることができる<br/>また、使用により莫大なルーンを得ることもできる
+ | JP_line3 = 遥か彼方、光の無い暗黒で生まれた星の異形<br/>それはかつて、永遠の都を滅ぼし<br/>彼らから空を奪った、悪意ある流星である
+ | JP_line4 =
+}}
+
+==Effects==
+* Consume to gain {{r}} 30,000 [[runes]]
+* Tradeable; speak with [[Finger Reader Enia]] and select "'''Receive power from remembrance'''" to gain either [[Bastard's Stars]] or [[Ash of War: Waves of Darkness]], each at the cost of {{r}} 10,000.
+<gallery position="center" spacing="small" widths="125" caption="Possible Rewards:">
+ER Icon weapon Bastard's Stars.png|[[Bastard's Stars]]
+ER Icon ash of war Waves of Darkness.png|[[Ash of War: Waves of Darkness]]
+</gallery>
+
+==Acquisition==
+'''Location''': [[Ainsel River]]
+* The {{PAGENAME}} is obtained upon defeating [[Astel, Naturalborn of the Void]] within a cavern at the western end of the [[Ainsel River]], accessible via [[Transportation Coffin]] at the [[Grand Cloister]].
+
+==Notes==
+* Once acquired, this Remembrance can be duplicated at any [[Wandering Mausoleum]] without a bell.
+* While [[Remembrances]] can be duplicated more than once through different duplicators, they cannot be exchanged for additional copies of an item already obtained in the same playthrough.
+* Max held: 99
+* Max stored: 600
+* Sell value: {{r}} 30,000 [[runes]]
+
+==See also==
+* [[Elden Remembrance]]
+* [[Night of the Fathom]]
+* [[Remembrance of Putrescence]]
+* [[Remembrance of the Mother of Fingers]]
+
+{{Navbox Tools}}
+
+[[Category:Remembrances]]
+[[ru:Воспоминание о Рождённом Бездной]]

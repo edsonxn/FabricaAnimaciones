@@ -1,0 +1,40 @@
+marika	copia de videos/er_rykard_atrocidades/pegatinas/marika.png
+miquella	copia de videos/er_rykard_atrocidades/pegatinas/miquella.png
+ranni	copia de videos/er_rykard_atrocidades/pegatinas/ranni.png
+gideon	copia de videos/er_rykard_atrocidades/pegatinas/gideon.png
+bayle	copia de videos/er_rykard_atrocidades/pegatinas/bayle.png
+zampaheces	copia de videos/er_rykard_atrocidades/pegatinas/zampaheces.png
+maliketh	copia de videos/er_rykard_atrocidades/pegatinas/maliketh.png
+midra	copia de videos/er_marika_atrocidades/pegatinas/midra.png
+dedo_marchito	https://static.wikia.nocookie.net/eldenring/images/8/8a/ER_Icon_Tool_Tarnished%27s_Wizened_Finger.png/revision/latest?cb=20220411012803
+traje_festivo	https://static.wikia.nocookie.net/eldenring/images/c/cf/ER_Icon_Armor_Festive_Garb.png/revision/latest?cb=20220410232015
+grasa_festiva	https://static.wikia.nocookie.net/eldenring/images/6/6e/ER_Icon_Tool_Festive_Grease.png/revision/latest?cb=20240804194127
+apostol_render	https://static.wikia.nocookie.net/eldenring/images/4/41/ER_Render_Godskin_Apostle.png/revision/latest?cb=20260118004323
+hoja_dactilocida	https://static.wikia.nocookie.net/eldenring/images/4/48/ER_Icon_Key_Item_Fingerslayer_Blade.png/revision/latest?cb=20220411011507
+capucha_nox	https://static.wikia.nocookie.net/eldenring/images/8/89/ER_Icon_Armor_Nox_Monk_Hood.png/revision/latest?cb=20220410230215
+yelmo_iji	https://static.wikia.nocookie.net/eldenring/images/a/a2/ER_Icon_Armor_Iji%27s_Mirrorhelm.png/revision/latest?cb=20220410233217
+lagrima_mimetica	https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Icon_Ash_Mimic_Tear_Ashes.png/revision/latest?cb=20220410234723
+recuerdo_innato	https://static.wikia.nocookie.net/eldenring/images/2/2b/ER_Icon_Remembrance_of_the_Naturalborn.png/revision/latest?cb=20220412231525
+protesis_veterano	https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_Icon_weapon_Veteran%27s_Prosthesis.png/revision/latest?cb=20220411005831
+shotel_eclipse	https://static.wikia.nocookie.net/eldenring/images/3/39/ER_Icon_weapon_Eclipse_Shotel.png/revision/latest?cb=20220411004414
+niall	https://static.wikia.nocookie.net/eldenring/images/f/f5/Commander_Niall.jpg/revision/latest?cb=20241231045024
+albus	https://static.wikia.nocookie.net/eldenring/images/6/67/ER_NPC_Closeup_Albus.png/revision/latest?cb=20230712224653
+latenna	https://static.wikia.nocookie.net/eldenring/images/4/4a/ER_NPC_Closeup_Latenna.png/revision/latest?cb=20230712224552
+nepheli	https://static.wikia.nocookie.net/eldenring/images/2/22/ER_NPC_Closeup_Nepheli.png/revision/latest?cb=20230712224532
+gideon_cara	https://static.wikia.nocookie.net/eldenring/images/9/98/ER_NPC_Closeup_Gideon.png/revision/latest?cb=20230710220210
+asesino_augurios	https://static.wikia.nocookie.net/eldenring/images/4/4c/ER_Enemy_Omenkiller.png/revision/latest?cb=20240212101631
+medallon_izq	https://static.wikia.nocookie.net/eldenring/images/c/c8/ER_Icon_Key_Item_Haligtree_Secret_Medallion_%28Left%29.png/revision/latest?cb=20220411011950
+medallon_der	https://static.wikia.nocookie.net/eldenring/images/5/57/ER_Icon_Key_Item_Haligtree_Secret_Medallion_%28Right%29.png/revision/latest?cb=20220411011955
+vasija_albinaurica	https://static.wikia.nocookie.net/eldenring/images/9/92/ER_Icon_pot_albinauric.png/revision/latest?cb=20220411012536
+hoz_marfil	https://static.wikia.nocookie.net/eldenring/images/3/33/ER_Icon_weapon_Ivory_Sickle.png/revision/latest?cb=20220411003841
+doncella_dedos	https://static.wikia.nocookie.net/eldenring/images/c/c6/Eldenringtherolinanpc.jpg/revision/latest?cb=20220416063108
+monje_nox	https://static.wikia.nocookie.net/eldenring/images/c/c0/ER_Nox_Monk.png/revision/latest?cb=20230521161506
+iji	https://static.wikia.nocookie.net/eldenring/images/6/61/ER_NPC_Closeup_Iji.png/revision/latest?cb=20230710220248
+ensha	https://static.wikia.nocookie.net/eldenring/images/3/3c/ER_NPC_Closeup_Ensha.png/revision/latest?cb=20230710220156
+boc	https://static.wikia.nocookie.net/eldenring/images/2/2b/Eldenringbocseamster.jpg/revision/latest?cb=20220416040504
+sellen	https://static.wikia.nocookie.net/eldenring/images/5/55/ER_NPC_Closeup_Sellen.png/revision/latest?cb=20230710220435
+ymir	https://static.wikia.nocookie.net/eldenring/images/d/d1/ER_NPC_Ymir.png/revision/latest?cb=20240701161453
+alma_varada	https://static.wikia.nocookie.net/eldenring/images/9/9c/Stranded_Soul_Dectus.png/revision/latest?cb=20230409111733
+bailarina_dominula	cuadro 1,2 s de medios/scene-031.mp4 (clip I2KNu5xofXw@26, bailarina de Dominula), recorte 940² desde arriba
+apostol_dominula	recorte (110,250,510,650) de pantallas/dominula_apostol.jpg (Apóstol Sacrodermo en Dominula), cara desde arriba
+iglesia_eclipse_foto	recorte de pantallas/iglesia_eclipse.jpg (wiki, Church of the Eclipse panorama)

@@ -1,0 +1,104 @@
+{{Infobox Location
+ | type           = Village
+ | title          = Hermit Village
+ | japanese       = 
+ | aka            = 
+ | image          = ER Hermit Village.png
+ | image2         = 
+ | caption        = 
+ | caption2       = 
+ | connection     = 
+ | region         = [[Mt. Gelmir]]
+ | graces         = 
+ | bosses         = [[Demi-Human Queen Maggie]]
+ | owner          = [[Demi-Humans]]<br/>[[Glintstone Sorcerer]]
+}}
+{{Quote
+| citation = 
+| speaker  = 
+| text     = 
+}}
+The '''{{PAGENAME}}''' is a [[locations|location]] in the [[Lands Between]] in {{ER}}.
+
+==Overview==
+An isolated [[Villages|village]] on the southeastern side of [[Mt. Gelmir]]. The inhabitants are a mixture of [[Demi-Humans]], and sorcerers from the [[Academy of Raya Lucaria]]. [[Azur]], one of the founding [[Glintstone Sorcerers]], settled here after his exile.
+
+The bodies of numerous [[Dominula Dancer]]s litter the area, seemingly slaughtered despite the village defenses.
+
+==[[Site of Grace]]==
+<tabber>
+|-|Primeval Sorcerer Azur = 
+{{Infobox Location
+|type  = Grace
+|title = Primeval Sorcerer Azur
+|image = ER Site of Grace Primeval Sorcerer Azur.png
+}}
+
+Found beyond [[Demi-Human Queen Maggie]], in front of [[Primeval Sorcerer Azur]].</tabber>
+
+==Characters==
+* [[Primeval Sorcerer Azur]]
+
+===Bosses===
+* [[Demi-Human Queen Maggie]]
+
+===Enemies===
+<div style="columns: 0px 3;">
+* [[Abductor Virgin]] <small>(beheaded)</small>
+* [[Demi-Human]]
+* [[Fierce Demi-Human]]
+* [[Glintstone Sorcerer]]
+* [[Mighty Demi-Human]]
+</div>
+
+==Items==<!--
+===Notable loot===-->
+<div style="columns: 0px 3;">
+*[[Errant Sorcerer Set]]
+*[[Hierodas Glintstone Crown]]
+*[[Prattling Pate "You're Beautiful"]]
+*[[Starlight Shards]]
+*[[Comet Azur]] (given by Primeval Sorcerer Azur)
+*[[Memory Stone]] (dropped by Demi-Human Queen Maggie)
+</div><!--
+
+===Minor loot===
+<div style="columns: 0px 3;">
+* 
+</div>-->
+
+===Harvestables===
+<div style="columns: 0px 3;">
+*[[Volcanic Stone]]
+*[[Mushroom]]
+*[[Sacramental Bud]]
+</div><!--
+
+==Objects==
+* 
+
+==Notes==
+* <!--
+
+==Trivia==
+*
+-->
+==Gallery==
+{{image needed|}}<!--
+<gallery>
+</gallery>-->
+
+==See also==
+* [[Demi-Human Forest Ruins]]
+* [[Dominula, Windmill Village]]
+* [[Shaman Village]]
+* [[Village Windmill Pasture]]
+
+==References==
+{{reflist|2}}
+{{missing data|}}
+{{Navbox Locations|Altus Plateau}}
+[[Category:Locations]]
+[[Category:Villages]]
+
+[[ru:Деревня отшельников]]

@@ -1,0 +1,124 @@
+{{Infobox Weapon
+| title         = Ivory Sickle
+| japanese      = 象牙の手鎌<br>(Zōge no Tegama)
+| image         = ER Icon weapon Ivory Sickle.png
+| type          = Dagger
+| attack_type   = Slash/Pierce
+| skills        = [[Skill: Quickstep|Quickstep]]
+| fp_cost       =3 
+| weight        = 2.0
+| buy_price     = 
+| sell_price    =100 
+
+| physical_power    = 60
+| magic_power       = 60
+| fire_power        = 0
+| lightning_power   = 0
+| holy_power        = 0
+| critical          = 100
+| physical_guarded  = 26
+| magic_guarded     = 42
+| fire_guarded      = 15
+| lightning_guarded = 15
+| holy_guarded      = 15
+| guard_boost       = 15
+| range             = 
+| sorcery_scaling   = 
+| incant_scaling    = 
+
+| str_scale     = E
+| dex_scale     = D
+| int_scale     = D
+| fai_scale     = 
+| arc_scale     = 
+| str_req       = 6
+| dex_req       = 11
+| int_req       = 13
+| fai_req       =0 
+| arc_req       =0 
+| effects       = 
+}}
+'''Ivory Sickle''' is a [[Daggers|dagger]] found in {{ER}}.
+
+==Description==
+{{Description
+|EN_line1= Sickle fashioned from [[ivory]]. Weapon carried by [[Elder Albinauric|aged Albinaurics]].
+|EN_line2= These weapons are evidence of their dedication to the [[Haligtree]], despite never having entered its presence.
+|JP_line1= 象牙を加工して作られた手鎌<br>年老いた[[Albinaurics|しろがね人たち]]の得物
+|JP_line2= それは、仕える証であるという<br>見たこともない[[Haligtree|聖樹]]に
+}}
+
+==Acquisition==
+'''Location''': [[Village of the Albinaurics]]
+* The {{PAGENAME}} is looted from a stone coffin atop a hill at the [[Village of the Albinaurics]], located beneath the [[Moonlight Altar]] in southwestern [[Liurnia of the Lakes]]. The item is near [[Old Albus]] and the {{grace}} [[Village of the Albinaurics (grace)|Village of the Albinaurics]] [[site of grace]]. Beware the [[Depraved Perfumer]].
+
+==Notes==
+*While the skill, [[Skill: Quickstep|Quickstep]], is rather generic for an innate, locked skill, it's still very useful for quicker traversal on surfaces that slow you down, like deep muck or water, and for getting around in combat aggressively. 
+**Due to this weapon's mild Intelligence requirement and light weight, it allows for exploiting the fact that Quickstep costs 0 [[FP]] if the weapon's requirements aren't met and 8 out of 10 [[Origins]] won't do so by default (only the [[Astrologer]] and [[Prisoner]] meet them). While this heavily limits the skill's in-combat usage (decreases amount of i-frames from 15 to 5) it does make it ideal for traveling over slowing surfaces. 
+*Unusually for a weapon upgraded with [[Smithing Stones]], this weapon cannot be [[Buff#Weapon Buffs|buffed]] or have its affinity changed. 
+*Though its [[Dexterity]]-scaling is slightly stronger than its [[Intelligence]]-scaling it gains the most Attack Power from a hybrid Dexterity/Intelligence approach. 
+**Though the description may give the impression that this is a [[Faith]]-scaling weapon, it has not association with that stat. 
+*Overall a somewhat awkward weapon when it comes to how to best use it. A pure Intelligence build would do better with any other dagger with a Magic affinity while a hybrid Dex/Int build would probably prefer the [[Glintstone Kris]]. 
+**It does admittedly serve as a decent stand-in for the aforementioned Glintstone Kris before getting it since it requires defeating two specific bosses holding [[Great Runes]] while the Ivory Sickle can be gained without defeating any boss at all if [[Stormveil Castle]] is bypassed and is available a bit earlier than most Cold or Magic affinity [[Skill]]s. It's also a decent off-hand weapon but is somewhat hampered by requiring the somewhat hard-to-get-enough-of regular Smithing Stones. 
+*All attacks ignore 50% of guarded damage negation, though the dagger's low original Attack Power may make it appear to be lower than that.
+**This applies to both the [[Physical]] damage and the [[Magic]] damage. 
+**As a dagger it will bounce away when hitting [[Medium Shields]] and [[Greatshields]] which means the weapon should preferably be used two-handed when attacking against those so that the guard-piercing can be fully exploited. 
+
+==Upgrade Information==
+*Upgraded with regular [[Smithing Stones]]. 
+*Cannot have its Affinity or Skill changed. 
+*The upper number in the Atk column denotes [[Physical]] base damage while the lower, colored number in the Atk column denotes elemental base damage: <font color="red">red</font> for [[Fire]] damage, <font color="yellow">yellow</font> for [[Lightning]] damage, <font color="orange">orange</font> for [[Holy]] damage, and <font color="cyan">cyan</font> for [[Magic]] damage.
+* See the [[Weapon Scaling]] page for what the scaling values mean.
+
+{| class="fandom-table" style="text-align: center;"
+!Level
+!Atk
+!STR Scaling
+!DEX Scaling
+!INT Scaling
+!FAI Scaling
+!ARC Scaling
+!Grd Boost
+|-
+| rowspan="2" | +0
+|60
+| rowspan="2" |E
+0.23
+| rowspan="2" |D
+0.59
+| rowspan="2" |D
+0.40
+| rowspan="2" | -
+| rowspan="2" | -
+| rowspan="2" |15
+|-
+|<font color="cyan">60</font>
+|-
+|↑/Lv
+| +5.8%
+| +2%
+| +2%
+| +3.2%
+| -
+| -
+| +1%
+|-
+| rowspan="2" | +25
+|147
+| rowspan="2" |E
+0.34
+| rowspan="2" |C
+0.88
+| rowspan="2" |C
+0.72
+| rowspan="2" | -
+| rowspan="2" | -
+| rowspan="2" |18
+|-
+|<font color="cyan">147</font>
+|}
+
+==See also==
+{{Navbox Weapons|dagger}}
+
+[[ru:Серп из слоновой кости]]

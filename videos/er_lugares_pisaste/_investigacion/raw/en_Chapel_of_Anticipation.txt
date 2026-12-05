@@ -1,0 +1,74 @@
+{{Infobox Location
+ | type           = Legacy dungeon
+ | title          = Chapel of Anticipation
+ | image          = Eldenringchapelofantic.jpg
+ | image2         = 
+ | caption        = 
+ | caption2       = 
+ | ost            = 
+ | map fragment   = [[Map Limgrave, West|Map: Limgrave, West]]
+ | region         = [[Limgrave]]
+ | legacy-dungeon = 
+ | connections    = [[Stranded Graveyard]]
+ | location       = 
+ | locations      = 
+ | graces         = 
+ | bosses         = [[Grafted Scion]]
+ | owner          = [[Golden Lineage]]
+}}
+{{Quote
+| citation = The Four Belfries
+| speaker  = 
+| text     = Precipice of Anticipation
+}}
+
+The '''Chapel of Anticipation''' is a [[Legacy Dungeons|legacy dungeon]] in {{ER}}.
+
+==Overview==
+The Chapel of Anticipation is the first [[location]] the player explores when they begin the game. It consists of a small chapel connected by rope bridge to a wide-open courtyard featuring a large statue of [[Queen Marika]]. The path to [[Stormveil Castle]] and the rest of [[Limgrave]] has crumbled away, and a [[Grafted Scion (boss)|Grafted Scion]] is prepared to ambush any [[Tarnished]] who enter the courtyard.
+
+After crossing the [[Sea of Fog]], [[The Tarnished (Protagonist)|the Tarnished]] awakens beneath a maiden statue in the chapel. Their ill-starred [[Finger Maiden]] is slumped against the south wall, lying in a pool of her blood. Her body holds the [[Tarnished's Wizened Finger]]. An encouraging [[Messages|Message]] on the floor reads ''"Though the path be broken and uncertain, claim your place as [[Elden Lord]]."'' The room is exited through an operable door nearby.
+
+===Leaving===
+There are three ways to leave the Chapel of Anticipation:
+# Defeat the Grafted Scion
+# Be killed by the Grafted Scion
+# Fall from the cliff by walking near the [[Nascent Butterfly|Nascent Butterflies]]
+
+Upon doing so, the player is transported to the [[Stranded Graveyard]], where they are by rescued by [[Melina]] and [[Torrent]].
+
+===Second visit===
+The player may revisit the area later via the ''"Precipice of Anticipation"'' [[Sending Gate]] at [[The Four Belfries]] in [[Liurnia of the Lakes]]. However, the teleporter must first be activated with an [[Imbued Sword Key]]. The destination point is on the side opposite the initial spawn point.
+
+If the Grafted Scion was not defeated previously, it can be challenged once more. Additionally, the door at the side of the chapel will now be unlocked, allowing the player to collect [[Stormhawk Deenh]] and [[The Stormhawk King]].
+
+==Encounters==
+===Character===
+* [[Finger Maiden]]{{rip}}
+
+===Boss===
+* [[Grafted Scion]]
+
+==Notable Loot==
+* [[Nascent Butterfly]]
+* [[Tarnished's Wizened Finger]]
+* [[Stormhawk Deenh]] <small>(inaccessible on first visit)</small>
+* [[The Stormhawk King]] <small>(inaccessible on first visit)</small>
+* [[Ornamental Straight Sword]] <small>(defeat the Grafted Scion)</small>
+* [[Golden Beast Crest Shield]] <small>(defeat the Grafted Scion)</small>
+
+==Notes==
+* Torrent cannot be summoned in this area.
+
+==Gallery==
+<gallery>
+ER Statue Figure with Outstretched Arm.png|Unique statue of a maiden with an outstretched arm, found directly behind the player spawn point
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Locations|Limgrave}}
+[[Category:Locations]]
+[[Category:Subregions]]
+[[Category:Legacy Dungeons]]
+[[ru:Часовня ожидания]]

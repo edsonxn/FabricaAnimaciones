@@ -1,0 +1,45 @@
+{{Infobox_Item
+| title       = Mimic Tear Ashes 
+| japanese = 写し身の雫の遺灰 <br>(Utsushimi no Shizuku no Ihai)
+| image       = ER Icon Ash Mimic Tear Ashes.png
+| type        = Spirit Ashes
+| item_effect = Summons [[Mimic Tear]] spirit 
+| hp_cost     = 660 
+| buy_price   = 
+| obtained    = [[Nokron, Eternal City]]
+}}
+'''Mimic Tear Ashes''' is a [[Ashes|spirit ash]] in {{ER}}.
+
+==Description==
+{{Description
+|EN_line1= [[Legendary Ashen Remains (Achievement/Trophy)|Legendary ashen remains]]. Use to summon the [[spirit]] of a [[Mimic Tear|mimic tear]]. Summoning consumes [[HP]] rather than [[FP]].
+|EN_line2= This spirit takes the form of the summoner to fight alongside them, but its mimicry does not extend to imitating the summoner's will. Mimic [[tears]] are the result of an attempt by the [[Eternal City]] to forge a [[Elden Lord|lord]].
+
+|JP_line1= 「伝説の遺灰」のひとつ<br>写し身の雫の霊体を召喚する<br>召喚には、ＦＰでなくＨＰを消費する
+|JP_line2= 召喚者の姿を模倣し、戦う霊体<br>ただし、その意志までは模倣できない<br>永遠の都が、王を創らんとした遺物である
+}}
+
+==Acquisition==
+In a treasure chest behind a [[Stonesword Key]] imp statue in [[Nokron, Eternal City]].
+
+==Notes==
+* Upgraded with [[Ghost Glovewort 1|Ghost Gloveworts]]. 
+* Summons an exact, AI-controlled copy of the player that uses their current equipment, including armor, talismans, spells, weapons, and consumable items. 
+** However, the Mimic Tear deals less direct damage than a player would with the same equipment. However, healing and [[Status Effects|status]] build-up (and the damage from said status effect) remains the same. 
+** Has a hard time selecting between several damaging spells, so it's best to only carry 1, maybe 2 such spells when using this Ash. 
+* Takes much longer to becomes active compared to other [[Ashes|Spirit Ashes]], roughly 5 seconds instead of about 1 second. 
+* A +10 Mimic Tear has 3.3 times the [[HP]] of the unupgraded (+0) version. 
+* Rolls only rarely, meaning it is more inclined towards heavier, tankier setups. 
+* This Spirit Ash is vulnerable to [[Death Blight]]. 
+* Has infinite uses of all consumable [[Items]]. 
+** [[Raw Meat Dumpling]]s can serve as an infinite-use healing item, especially so since the Mimic is immune to [[Poison]]. 
+** Hard to get or farm for items such as [[Sleep Pot]]s are also very useful to slot. 
+
+==Trivia==
+* [[Game Version/1.03|Patch 1.03]] decreased the damage dealt by the Mimic Tear Ashes. 
+** This only applies to direct damage. Damage from status effect such as [[Blood Loss]] and [[Poison]] remains the same. 
+* This is one of the Spirit Ashes required for the [[Legendary Ashen Remains (Achievement/Trophy)]]. 
+* {{cut}} This item was originally intended to be part of a now cut quest, where it was named [[Asimi]]. 
+
+{{Navbox Ashes}}
+[[ru:Прах Ложной Слезы]]

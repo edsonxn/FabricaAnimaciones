@@ -1,0 +1,28 @@
+{{Infobox_Item
+|title = Tarnished's Wizened Finger
+| japanese = 褪せ人の老指 <br>(Asebito no Rōyubi)
+|image= ER Icon Tool Tarnished's Wizened Finger.png
+| type        = Tool
+|max_held=1
+|item_effect=Used to write messages to other worlds}}
+
+The '''Tarnished's Wizened Finger''' is a reusable [[Tool]] in {{ER}}.
+
+==Description==
+{{Description
+ | EN_line1 = Item for [[online]] play.<br/>(Can also be used from the Multiplayer menu.)
+ | EN_line2 = Use to write [[message]]s. Your messages will be conveyed to other worlds, allowing other [[player]]s to read them.
+ | EN_line3 = A [[finger]] of [[Corpse Wax|corpse wax]], so emaciated the bone is visible.<br/>It is a relic of those who came before, left to help those who would come after.
+ | JP_line1 = オンラインプレイ専用アイテム<br>（メッセージメニューからも使用できる）
+ | JP_line2 = メッセージを書く。それは他世界に伝播し 他プレイヤーがそれを読むことができる
+ | JP_line3 = 骨皮に痩せ細った、死蝋の指 後人を助けんとした先人たちの遺物
+}}
+
+==Acquisition==
+'''Location''': [[Chapel of Anticipation]]
+* The {{PAGENAME}} is looted from a corpse at the [[Chapel of Anticipation]].
+
+{{Navbox Tools}}
+[[Category:Multiplayer items]]
+
+[[ru:Иссохший палец Погасшего]]

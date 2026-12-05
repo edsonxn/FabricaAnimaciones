@@ -1,0 +1,57 @@
+{{Jefe
+|titulo       = 
+|japones      = 
+|imagen       = Comandante Niall.png
+|alias        = 
+|rol          = 
+|raza         = 
+|localizacion = [[Castillo de Sól]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = 
+|tipo         = GRAN ENEMIGO
+|ps           = 15.541
+|runas        = 90.000
+|suelta       = [[Prótesis de veterano]]
+}}
+El '''{{PAGENAME}}''' es un jefe opcional en ''[[Elden Ring]]''.
+
+==Trasfondo==
+El Comandante Niall, veterano del [[Castillo de Sól]], ofreció su prótesis a cambio de las vidas de los caballeros derrotados y apresados, a quienes reunió en un ejército apátrida.<ref>Descripción de la [[Prótesis de veterano]].</ref> Niall era un superviviente que controlaba a los espíritus para defender a su maestro, que falleció hace tiempo.<ref>Descripción de la [[Armadura de veterano]].</ref>
+
+==Información del jefe==
+===Localización===
+[[Castillo de Sól]]: Desde el Lugar de Gracia '''Iglesia del Eclipse''' en la sección sureste del Castillo de Sól, toma la salida este de la iglesia hacia otro edificio. Atraviesa este edificio y llegarás al nivel superior de la sección este. En este nivel superior, verás la niebla del Comandante Niall, así como un ascensor que puedes enviar como atajo para futuros intentos contra este jefe.
+
+===Resistencias===
+{{Resistencias2
+|posición = 90
+|veneno = 343
+|putrefacción roja = 343
+|hemorragia = 343
+|congelación = 343
+|sueño = 343
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 10
+|golpe = 10
+|tajo = 35
+|perforación = 0
+|magia = 20
+|fuego = 20
+|rayo = 20
+|sagrado = 20
+}}
+
+==Notas==
+*Aunque la descripción de la [[Prótesis de veterano]] establece que Niall ofreció su prótesis a cambio de las vidas de los caballeros derrotados, la descripción del objeto en japonés aclara que ofreció su pierna.
+
+==Véase también==
+*[[Comandante O'Neil]]
+
+==Referencias==
+
+[[Categoría:Jefes]]

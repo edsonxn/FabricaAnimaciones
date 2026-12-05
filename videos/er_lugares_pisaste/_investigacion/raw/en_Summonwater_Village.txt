@@ -1,0 +1,64 @@
+{{Infobox_Location|title=Summonwater Village|type=Ruin|region=[[Limgrave]]|location=|appearances=|image=Eldenringsummonwater.jpeg}}
+
+'''Summonwater Village''' is a [[location]] in {{ER}}. 
+
+== Overview ==
+Summonwater Village is a seemingly abandoned settlement in the eastern region of [[Limgrave]]. The [[Villages|village]] is flooded and inhabited by [[Those Who Live in Death]], led by a [[Tibia Mariner]].
+
+In the southeastern part of the village is a cellar, sealed by an [[Imp Statue|imp statue]], in which a number of [[turtle]]s dwell. 
+
+== Sites of Grace ==
+<tabber>
+
+|-|
+Summonwater Village Outskirts  = 
+
+{{Infobox Location
+
+|title =  Summonwater Village Outskirts
+|image =  ER Site of Grace Summonwater Village Outskirts.png
+
+}}
+
+Found on the western outskirts of the village.
+
+</tabber>
+
+== NPCs ==
+
+* [[D, Hunter of the Dead]]
+
+== Bosses ==
+
+* [[Tibia Mariner]]
+
+== Enemies ==
+
+* [[Skeleton]]
+
+== Notable Loot ==
+
+* [[Smithing Stone 1]]
+* [[Green Turtle Talisman]]
+* [[Deathroot]]
+* [[Skeletal Militiaman Ashes]]
+
+== Crafting Materials ==
+
+* [[Mushroom]]
+* [[Trina's Lily]]
+* [[Rowa Fruit]]
+* [[Erdleaf Flower]]
+
+==Gallery==
+<gallery>
+ER Site of Grace Summonwater Village Outskirts 1.png|[[Summonwater Village Outskirts]]
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Locations|Limgrave}}
+[[Category:Locations]]
+[[Category:Ruins]]
+
+[[ru:Деревня у вод призыва]]

@@ -1,0 +1,38 @@
+{{Infobox Armor
+| title      = Marais Robe
+| image      = ER Icon Armor Marais Robe.png
+| type       = Chest
+| weight     =  4.1
+| buy_price  = 
+| sell_price =500 
+
+| physical   = 5.3
+| vs_strike  = 6.1
+| vs_slash   = 4.2
+| vs_pierce  = 2.7
+| magic      = 12.6
+| fire       = 12.4
+| lightning  = 12.4
+| holy       = 12.6
+| immunity   = 42
+| robustness = 28
+| focus      = 71
+| vitality   = 67
+| poise      = 2
+}}
+'''Marais Robe''' is an [[armor|armor piece]] found in {{ER}}.
+
+==Description==
+{{Description
+ | EN_line1 = Robe with a black mantle across the shoulders. Customarily worn by the head of [[House Marais]].
+ | EN_line2 = The sons of House Marais are all sickly born. Little wonder that [[Maleigh Marais]] would be so beguiled by the beautiful and fierce [[Malenia, Goddess of Rot|goddess]] who was born into [[Scarlet Rot|rot]].
+ | JP_line1 = 黒い外套を肩にかけたローブ マレー家の当主の装束
+ | JP_line2 = マレー家の男子は、皆病と共に生まれる だからこそ、マレーマレーは惹かれたのだろう 生まれながらに、腐敗の宿痾に侵されながら 美しくも熾烈な女神に
+}}
+
+== Acquisition ==
+Dropped by [[Maleigh Marais, Shaded Castle Castellan]].
+
+{{Navbox Armor|chest}}
+
+[[ru:Одеяние Марэ]]

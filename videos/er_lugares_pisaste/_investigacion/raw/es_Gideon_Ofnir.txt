@@ -1,0 +1,62 @@
+{{Personaje
+|titulo       = 
+|japones      = 
+|imagen       = NPC Gideon.png
+|alias        = [[Sir Gideon Ofnir el Omnisciente (jefe)|Sir Gideon Ofnir el Omnisciente]]
+|rol          = Personaje
+|raza         = [[Sinluz]]
+|localizacion = [[Mesa Redonda]]
+|estado       = 
+|parejas      = 
+|hijos        = [[Nepheli Loux, la guerrera|Nepheli Loux]] <small>(hija adoptiva)</small>
+|voz          = Joe McGann
+}}
+'''{{PAGENAME}}''' es un personaje en ''[[Elden Ring]]''.
+
+==Trasfondo==
+[[Archivo:Sir Gideon Ofnir el Omnisciente Intro.png|thumb|left|250px]]
+Gideon Ofnir era el líder [[Sinluz]] de la [[Mesa Redonda]] y el padre adoptivo de [[Nepheli Loux, la guerrera|Nepheli Loux]].<ref name="Gideon">Diálogo de Gideon Ofnir.</ref> Llamado a las [[Tierras Intermedias]] por la guía de la Gracia, Gideon deseaba convertirse en [[Señor del Círculo]].<ref name="Loux">Diálogo de [[Nepheli Loux, la guerrera]].</ref> Para este fin, acumulaba información sobre los [[portadores de esquirlas]], empleando una red de espías<ref>Descripción del [[Sobretodo ocular]].</ref> para ayudarlo en su búsqueda de conocimiento. Al principio desconfiaba del [[El Sinluz (Protagonista)|campeón Sinluz]], pero después de que este reclamó una [[Gran Runa]], se mostró dispuesto a compartir su conocimiento de los portadores de esquirlas restantes.
+
+En el pasado, Gideon acogió a Nepheli Loux después de que ella perdiera la guía de la Gracia, aprovechándose de su credulidad juvenil.<ref name="Gideon" /> Él le prometió que no permitiría que los oprimidos siguieran siendo engañados si se convertía en Señor del Círculo.<ref name="Loux" /> También se familiarizó con el [[Seluvis|Preceptor Seluvis]] y [[Marioneta de Dolores, la Flecha Durmiente|Dolores, la Flecha Durmiente]], aunque él y Seluvis irían por caminos separados debido a Dolores.<ref>Descripción de la [[Marioneta de Dolores, la Flecha Durmiente]].</ref>
+
+En algún punto, Gideon tuvo un largo intercambio con los [[Dos Dedos]], y al hacerlo se enteró de que todo, incluido el [[Árbol Áureo]] y los propios Dos Dedos, se habían roto hace tiempo.<ref>Descripción del encantamiento [[Fortaleza divina de señor]].</ref> También vislumbró la voluntad de la [[Reina Márika la Eterna]], estremeciéndose de miedo ante un final que no debería ocurrir.<ref>Descripción de la [[Armadura del Omnisciente]].</ref> Llegó a la conclusión de que la Reina deseaba que los Sinluz lucharan eternamente.<ref name="Gideon" />
+
+Aunque Gideon había acumulado conocimiento sobre muchos de los portadores de esquirlas, no había averiguado el paradero de cuatro [[semidioses]]: [[Ranni, la Bruja]], [[Mohg, Señor de la Sangre]], [[Malenia, la Espada de Miquella]], y [[Miquella|Miquella del Árbol Hierático]]. En su búsqueda de este último, envió a sus hombres a saquear la [[Aldea de los albinaúricos]] en [[Liurnia, tierra encharcada]], sabiendo que los albinaúricos poseían la mitad de un [[Medallón secreto del Árbol Hierático (derecho)|medallón secreto]] que abriría el camino al [[Árbol Hierático de Miquella]]. La matanza de los albinaúricos hizo que Nepheli pierda la fe en él, y a su vez, Gideon la terminó abandonando.<ref name="Gideon" /> También buscó a [[Latenna la albináurica|Latenna]], una mujer albinaúrica que conocía la ubicación de la otra mitad del medallón.<ref name="Gideon" /> Si el Sinluz reclama la mitad del medallón, [[Ensha]], el subordinado de Gideon, le tenderá una emboscada en la Mesa Redonda, aparentemente por su propia voluntad.<ref name="Gideon" /> Después de que Ensha es derrotado, Gideon compensa al Sinluz compartiendo el posible paradero de la otra mitad del medallón.
+
+Después de que el Sinluz quema el [[Árbol Áureo]] y desata la [[Runa de la Muerte]], Gideon se dirige a [[Leyndell, capital cinérea]], donde se enfrenta al Sinluz en el Santuario del Árbol Áureo. Tras su derrota, declara que un Sinluz no puede convertirse en Señor, y que un hombre no puede matar a un dios.<ref name="Gideon" />
+
+==Historia==
+[[Mesa Redonda]] (Opcional)
+*Si visitas la [[Mesa Redonda]] antes de derrotar a un portador de esquirlas, podrás encontrar a Gideon en la cámara central. Después de agotar su diálogo se trasladará a su estudio.
+
+Mesa Redonda
+*Después de derrotar a un portador de esquirlas y hablar con la [[Lectora de Dedos Enia]], Gideon te dará la bienvenida como miembro de la Mesa Redonda y te ofrecerá información sobre [[Godrick, el Injertado]], [[Rennala, Reina de la Luna Llena]], [[Radahn, Azote de las Estrellas]], [[Rykard, señor de la Blasfemia]] y [[Morgott, rey de los Augurios]]. También hablará sobre [[Nepheli Loux, la guerrera|Nepheli Loux]] si habías hablado con ella.
+
+Mesa Redonda (Opcional)
+*Si obtienes una de las mitades del medallón secreto del [[Árbol Hierático de Miquella|Árbol Hierático]], [[Ensha]] te tenderá una emboscada la próxima vez que regreses a la Mesa Redonda. Tras derrotarlo, habla con Gideon para conocer la ubicación de la otra mitad.
+*Si has obtenido la poción de [[Seluvis]], puedes dársela a Gideon para que se deshaga de ella. Esto la eliminará del inventario, y ya no se podrá obtener la [[Marioneta de Nepheli Loux]] o la [[Marioneta del Zampaheces]].
+
+Mesa Redonda
+*Descansar en cualquier Lugar de Gracia en [[Leyndell, capital del Reino]] hará que Gideon reciba nuevo diálogo sobre los [[semidioses]] restantes.
+
+Mesa Redonda
+*Gideon ahora ofrecerá recompensas si cumples ciertos requisitos:
+**[[Protección de la llama negra]]: activa un Lugar de Gracia en el [[Árbol Hierático de Miquella]].
+**[[Fortaleza divina de señor]]: derrota a [[Malenia, la Espada de Miquella]].
+**[[Manual de Fevor 3|Manual de Fevor [3]]]: activa un Lugar de Gracia en el [[Palacio de Mohgwyn]].
+**[[Ley de causalidad]]: derrota a [[Mohg, Señor de la Sangre]].
+
+[[Leyndell, capital cinérea]]
+*Después de derrotar a [[Maliketh, la Hoja Negra]], Gideon estará presente en el '''Santuario del Árbol Áureo''' como un [[Sir Gideon Ofnir el Omnisciente (jefe)|jefe]]. Las anteriores fases de su historia quedarán bloqueadas, pero las recompensas del paso anterior se podrán comprar en la tienda de las [[Doncellas gemelas quiescentes]].
+
+==Notas==
+*Nepheli insinúa que el [[Asesino de augurios]] en la [[Aldea de los albinaúricos]] es uno de los agentes de Gideon. Debido a la conexión entre los Asesinos de augurios y los perfumistas, el perfumista depravado de la aldea podría haber estado trabajando con el Asesino de augurios.
+*El [[Recusante Henricus]], un invasor de [[Necrolimbo]], va vestido con un [[Sobretodo ocular]] que usan los "ojos y oídos" de Gideon.
+*El [[Sobretodo ocular]] se puede obtener de un cadáver en la arena del jefe [[Rykard, señor de la Blasfemia]]. Este podría ser otro agente de Gideon.
+
+==Véase también==
+*[[Sir Gideon Ofnir el Omnisciente (jefe)]]
+
+==Referencias==
+
+[[Categoría:Personajes]]

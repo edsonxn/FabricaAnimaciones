@@ -1,0 +1,93 @@
+{{Infobox Location
+ | type           = Village
+ | title          = Jarburg
+ | japanese       = 
+ | image          = Eldenringjarburg.jpeg
+ | image1         = 
+ | image2         = 
+ | label          = 
+ | label1         = 
+ | label2         = 
+ | caption        = 
+ | caption1       = 
+ | caption2       = 
+ | region         = [[Liurnia of the Lakes]] (east)
+ | graces         = 1
+ | owner          = [[Living Jar]]s
+}}
+{{Quote
+| citation = 
+| speaker  = Jar-Bairn
+| text     = Hallo coz, what are you doing here? I didn't think anyone knew about this place, 'cept us jars. Oh! Are you going to be the new Potentate?
+}}
+
+'''{{PAGENAME}}''' is a [[Locations|Location]] in {{ER}}.
+
+==Overview==
+A peaceful [[villages|village]] populated by [[Living Jar]]s, secluded on the eastern coast of [[Liurnia of the Lakes]]. Jarburg is the home of [[Alexander, Warrior Jar]], though he left to pursue his [[fate]] some time ago,<ref>[[Alexander, Warrior Jar]]: ''"I was created to be a warrior vessel. Many great warriors reside within me, ever dreaming of becoming a great champion."''</ref><ref>[[Alexander, Warrior Jar]]: ''"It is my ordeal, you could say. To test myself, to better myself, to fell ever greater foes. And then, one day, we'll be a single great champion. The greatest of them all!"''</ref> [[vow]]ing to never return.<ref>[[Alexander, Warrior Jar]]: ''"Yes, indeed, I too have a home. Though it is one to which I have vowed not to return."''</ref><ref>[[Jar-Bairn]]: ''"Have you met Uncle Alexander? He used to live here with us, but then he left, to be a champion. I asked to go with him, but he said "The path of champions must be trod alone"."''</ref> The villagers are in need of a [[Potentate]] to protect them from [[Depraved Perfumer|poachers]].<ref>[[Jar-Bairn]]: ''"Do you know what a poacher is, coz? They hunt us, smash us, and then take us away. This village is kept secret, so I think we're safe here. But you should be careful if you ever meet one of them, coz."''</ref><ref>[[Jar-Bairn]]: ''"Have you heard? A new Potentate's come to the village! I think he said his name was Diallos. He seems a little down in the dumps, but his hands! As smooth as silk!"''</ref>
+
+Jarburg is difficult and dangerous to access. Located on a lower level south of [[Carian Study Hall]], it can be reached by descending massive gravestones jutting from the side of eastern the cliff.
+
+It contains a multitude of respawning [[flowers]] in gardens scattered around the area.
+
+==[[Sites of Grace]]==
+{| class="article-table"
+! Grace !! Description
+
+|-
+| [[File:ER Site of Grace Jarburg.png|thumb]]<br/>[[Jarburg]] || Found in front of a building on the southern side of Jarburg.
+|}
+
+==Encounters==
+===Characters===
+* [[Jar-Bairn]]
+* [[Potentate Diallos]] (optional)
+
+===Enemies===
+* [[Living Jar]] (not hostile unless provoked)
+
+==Items==
+* [[Cracked Pot]] x3
+* [[Ritual Pot]] x2
+* [[Smithing Stone 3|<nowiki>Smithing Stone [3]</nowiki>]]
+
+==Harvestables==
+<div style="columns: 0px 3;">
+*[[Arteria Leaf]]
+*[[Crystal Bud]]
+*[[Erdleaf Flower]]
+*[[Eye of Yelough]]
+*[[Grave Violet]]
+*[[Mushroom]]
+*[[Poisonbloom]]
+*[[Rowa Fruit]]
+*[[Tarnished Golden Sunflower]]
+*[[Trina's Lily]]
+</div>
+
+==Notes==
+* There is a nearby [[Cemeteries|Cemetery]].<!--
+
+==Trivia==
+* -->
+
+==Gallery==
+<gallery position=center spacing=small>
+ER NPC Jar-Bairn (1.1).png|[[Jar-Bairn]]
+Eldenringdiallos2.jpg|[[Potentate Diallos]]
+Eldenringdiallosnpc3.jpg|Diallos defeated the poaches
+Eldenringjarbairndiallos.jpg|Jar-Bairn mourns Diallos
+</gallery>
+
+==See Also==
+* [[Bonny Gaol]]
+* [[Bonny Village]]
+
+==References==
+{{reflist|2}}
+{{Navbox Locations|Liurnia of the Lakes}}
+
+[[Category:Locations]]
+[[Category:Villages]]
+
+[[ru:Кувшинград]]

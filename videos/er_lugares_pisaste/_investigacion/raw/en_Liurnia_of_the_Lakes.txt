@@ -1,0 +1,381 @@
+{{Infobox Location
+ | type           = Region
+ | title          = Liurnia of the Lakes
+ | image          = ER Liurnia Lake-Facing Cliffs Panorama.png
+ | image2         = 
+ | caption        = 
+ | caption2       = 
+ | ost            = 
+ | map fragment   = [[Map Liurnia, East|Map: Liurnia, East]]<br/>[[Map Liurnia, North|Map: Liurnia, North]]<br/>[[Map Liurnia, West|Map: Liurnia, West]]
+ | sub-regions    = [[Bellum Highway]]<br/>[[Liurnia of the Lakes]]<!--eponymous subregion--><br/>[[Moonlight Altar]]<br/>[[Ruin-Strewn Precipice]]
+ | legacy-dungeon = [[Academy of Raya Lucaria]]
+ | location       = 
+ | locations      = 50 <small>(see [[#Landmarks|list]])</small>
+ | graces         = 63
+ | bosses         = 9 <small>(see [[#Field Bosses|list]])</small>
+ | owner          = [[Academy of Raya Lucaria]]
+}}
+{{Quote
+| citation = Map Liurnia, West
+| speaker  = 
+| text     = The majority of Liurnia, known for its vast forests and ever-present fog, is sinking into a lake.
+}}
+
+'''Liurnia of the Lakes''', also known as '''Liurnia''', is a [[region]] in {{ER}}.
+
+==Overview==
+[[File:ER Region Map Liurnia of the Lakes.jpg|thumb|Map of Liurnia]]
+Liurnia is the westernmost region of the [[Lands Between]]. Characterized by its vast forests, sheer cliffs, and ever-present fog, the majority of the region is sinking into a lake. On the eastern side, the [[Bellum Highway]] runs north to south, connecting the area to the regions of [[Altus Plateau]] and [[Limgrave]]. The western coast is closely associated with the [[Carian Royal Family|Carian royal family]], and this is where their [[Caria Manor|Manor]] stands. The [[Academy of Raya Lucaria]] rises above the lake in the center of the region, at a junction between two highroads, with the [[Academy Gate Town]] spreading around it, slowly disappearing into the waters.<ref>[[Map Liurnia, West|Map: Liurnia, West]]: ''"The majority of Liurnia, known for its vast forests and ever-present fog, is sinking into a lake. The western coast has always been closely associated with Carian royalty."''</ref><ref>[[Map Liurnia, East|Map: Liurnia, East]]: ''"The eastern coast is home to a highroad running north and south."''</ref><ref>[[Map Liurnia, North|Map: Liurnia North]]: ''"The Academy of Raya Lucaria towers over the north, while at its base spreads the town built around it, now flooded. Two highroads end their journeys here."''</ref>
+
+The [[Moonlight Altar]], a high plateau at the southern point, obscures the [[Village of the Albinaurics]] and its surrounding [[poison]]ous lake on the overworld [[map]]. It can only be accessed via an elevator located past the [[Grand Cloister]] deep underground, guarded by [[Astel, Naturalborn of the Void]].
+
+==Map Fragments==
+* [[Map Liurnia, East|Map: Liurnia, East]]
+* [[Map Liurnia, North|Map: Liurnia, North]]
+* [[Map Liurnia, West|Map: Liurnia, West]]
+
+==Locations==
+===[[Subregions]]===
+* [[Academy of Raya Lucaria]]
+* [[Bellum Highway]]
+* [[Liurnia of the Lakes]]<!--eponymous subregion-->
+* [[Moonlight Altar]]
+* [[Ruin-Strewn Precipice]]
+
+===[[Landmarks]]===
+<gallery position=center spacing=small>
+ER Academy Crystal Cave.png|[[Academy Crystal Cave]]|link=Academy Crystal Cave
+Eldenringacademygate.jpeg|[[Academy Gate Town]]|link=Academy Gate Town
+ER Ainsel River Well.png|[[Ainsel River Well]]|link=Ainsel River Well
+Eldenringartistsshackliurnia.jpeg|[[Artist's Shack (Liurnia)|Artist's Shack]]|link=Artist's Shack (Liurnia) 
+Bellum Church.png|[[Bellum Church]]|link=Bellum Church
+ER Black Knife Catacombs.png|[[Black Knife Catacombs]]|link=Black Knife Catacombs
+Eldenringboilprawn.jpeg|[[Boilprawn Shack]]|link=Boilprawn Shack
+Caria Manor 2.png|[[Caria Manor]]|link=Caria Manor
+Eldenringcarianstudyhallentrance.jpeg|[[Carian Study Hall]]|link=Carian Study Hall
+Manus Celes up (2).png|[[Cathedral of Manus Celes]]|link=Cathedral of Manus Celes
+Chelona 2.png|[[Chelona's Rise]]|link=Chelona's Rise
+Vyke Invade.png|[[Church of Inhibition]]|link=Church of Inhibition
+Eldenringirith.jpeg|[[Church of Irith]]|link=Church of Irith
+Eldenringchurchofvows.jpg|[[Church of Vows]]|link=Church of Vows
+Eldenringcliffbottom.jpeg|[[Cliffbottom Catacombs]]|link=Cliffbottom Catacombs
+Converted Fringe tower.png|[[Converted Fringe Tower]]|link=Converted Fringe Tower
+ER Converted Tower.jpeg|[[Converted Tower]]|link=Converted Tower
+ER Cuckoo's Evergaol.jpeg|[[Cuckoo's Evergaol]]|link=Cuckoo's Evergaol
+Deep Ainsel River Well.png|[[Deep Ainsel Well]]|link=Deep Ainsel Well
+Divine Tower of Liurnia.png|[[Divine Tower of Liurnia]]|link=Divine Tower of Liurnia
+Frenzy Vil.png|[[Frenzied Flame Village]]|link=Frenzied Flame Village
+Frenzy Tower 3.png|[[Frenzy-Flaming Tower]]|link=Frenzy-Flaming Tower
+Lift 3.png|[[Grand Lift of Dectus]]|link=Grand Lift of Dectus
+Eldenringlookouttowerliurnia.jpeg|[[Highway Lookout Tower (Liurnia)]]|link=Highway Lookout Tower (Liurnia)
+Eldenringjarburg.jpeg|[[Jarburg]]|link=Jarburg
+ER Kingsrealm Ruins.jpeg|[[Kingsrealm Ruins]]|link=Kingsrealm Ruins
+Lakeside Crystal Cave 2.png|[[Lakeside Crystal Cave]]|link= Lakeside Crystal Cave
+Eldenringlaskyar.jpeg|[[Laskyar Ruins]]|link=Laskyar Ruins
+Lunar Estate Ruins.png|[[Lunar Estate Ruins]]|link=Lunar Estate Ruins
+Eldenringmalefactors.jpeg|[[Malefactor's Evergaol]]|link=Malefactor's Evergaol
+Eldenringminorerdtreeliurniaeast.jpeg|[[Minor Erdtree (East Liurnia)|Minor Erdtree]] (east)|link=Minor Erdtree (East Liurnia)
+ER Minor Erdtree Liurnia W.jpeg|[[Minor Erdtree (West Liurnia)|Minor Erdtree]] (west)|link=Minor Erdtree (West Liurnia)
+Moonfolk Ruins.png|[[Moonfolk Ruins]]|link=Moonfolk Ruins
+Eldenringpurifiedruins.jpeg|[[Purified Ruins]]|link=Purified Ruins
+Ranni Rise.png|[[Ranni's Rise]]|link=Ranni's Rise
+ER Raya Lucaria Crystal Tunnel.png|[[Raya Lucaria Crystal Tunnel]]|link= Raya Lucaria Crystal Tunnel
+Renna's Rise.png|[[Renna's Rise]]|link=Renna's Rise
+ER Revenger's Shack.jpeg|[[Revenger's Shack]]|link=Revenger's Shack
+Alecto Evergaol.png|[[Ringleader's Evergaol]]|link=Ringleader's Evergaol
+ER Roads End Catacombs.png|[[Road's End Catacombs]]|link=Road's End Catacombs
+Rose Church.png|[[Rose Church]]|link=Rose Church
+Evergaol not generic.png|[[Royal Grave Evergaol]]|link=Royal Grave Evergaol
+Seluvis Rise.png|[[Seluvis's Rise]]|link=Seluvis's Rise
+Slumbering Wolf Shack.png|[[Slumbering Wolf's Shack]]|link=Slumbering Wolf's Shack
+Eldenringstillwater.jpeg|[[Stillwater Cave]]|link=Stillwater Cave
+ER Temple Quarter.jpeg|[[Temple Quarter]]|link=Temple Quarter
+ER The Four Belfries.jpeg|[[The Four Belfries]]|link=The Four Belfries
+The Three sister.png|[[Three Sisters]]|link=Three Sisters
+Eldenringuldpalace.jpeg|[[Uld Palace Ruins]]|link=Uld Palace Ruins
+ER Village of the Albinaurics 2.jpeg|[[Village of the Albinaurics]]|link=Village of the Albinaurics
+</gallery>
+
+===[[Sites of Grace]]===
+====Liurnia of the Lakes====
+<gallery position=center spacing=small>
+ER Site of Grace Lake-Facing Cliffs.png|[[Lake-Facing Cliffs]]
+ER Site of Grace Liurnia Lake Shore.png|[[Liurnia Lake Shore]]
+ER Site of Grace Laskyar Ruins.png|[[Laskyar Ruins]]
+ER Site of Grace Scenic Isle.png|[[Scenic Isle]]
+ER Site of Grace Academy Gate Town.png|[[Academy Gate Town]]
+ER Site of Grace South Raya Lucaria Gate.png|[[South Raya Lucaria Gate]]
+ER Site of Grace Main Academy Gate.png|[[Main Academy Gate]]
+ER Site of Grace Liurnia Highway South.png|[[Liurnia Highway South]]
+ER Site of Grace Liurnia Highway North.png|[[Liurnia Highway North]]
+ER Site of Grace Gate Town Bridge.png|[[Gate Town Bridge]]
+ER Site of Grace Artist's Shack (Liurnia).png|[[Artist's Shack (Liurnia)|Artist's Shack]]
+ER Site of Grace Eastern Liurnia Lake Shore.png|[[Eastern Liurnia Lake Shore]]
+ER Site of Grace Jarburg.png|[[Jarburg]]
+ER Site of Grace Ranni's Chamber.png|[[Ranni's Chamber]]
+ER Site of Grace Eastern Tableland.png|[[Eastern Tableland]]
+ER Site of Grace Cathedral of Vows.png|[[Church of Vows]]
+ER Site of Grace Ruined Labyrinth.png|[[Ruined Labyrinth]]
+ER Site of Grace Mausoleum Compound.png|[[Mausoleum Compound]]
+ER Site of Grace Slumbering Wolf's Shack.png|[[Slumbering Wolf's Shack]]
+ER Site of Grace Boilprawn Shack.png|[[Boilprawn Shack]]
+ER Site of Grace Fallen Ruins on the Lake.png|[[Fallen Ruins of the Lake]]
+ER Site of Grace Folly on the Lake.png|[[Folly on the Lake]]
+ER Site of Grace Village of the Albinaurics.png|[[Village of the Albinaurics]]
+ER Site of Grace Converted Tower.png|[[Converted Tower]]
+ER Site of Grace Revenger's Shack.png|[[Revenger's Shack]]
+ER Site of Grace Temple Quarter.png|[[Temple Quarter]]
+ER Site of Grace Crystalline Woods.png|[[Crystalline Woods]]
+ER Site of Grace Foot of the Four Belfries.png|[[Foot of the Four Belfries]]
+ER Site of Grace The Four Belfries.png|[[The Four Belfries]]
+ER Site of Grace Sorcerer's Isle.png|[[Sorcerer's Isle]]
+ER Site of Grace East Gate Bridge Trestle.png|[[East Gate Bridge Trestle]]
+ER Site of Grace Gate Town North.png|[[Gate Town North]]
+ER Site of Grace Northern Liurnia Lake Shore.png|[[Northern Liurnia Lake Shore]]
+ER Site of Grace Road to the Manor.png|[[Road to the Manor]]
+ER Site of Grace Main Caria Manor Gate.png|[[Main Caria Manor Gate]]
+ER Site of Grace Manor Upper Level.png|[[Manor Upper Level]]
+ER Site of Grace Manor Lower Level.png|[[Manor Lower Level]]
+ER Site of Grace Royal Moongazing Grounds.png|[[Royal Moongazing Grounds]]
+ER Site of Grace Ranni's Rise.png|[[Ranni's Rise]]
+ER Site of Grace Behind Caria Manor.png|[[Behind Caria Manor]]
+ER Site of Grace The Ravine.png|[[The Ravine]]
+ER Site of Grace Ravine-Veiled Village.png|[[Ravine-Veiled Village]]
+ER Site of Grace Cliffbottom Catacombs.png|[[Cliffbottom Catacombs]]
+ER Site of Grace Road's End Catacombs.png|[[Road's End Catacombs]]
+ER Site of Grace Black Knife Catacombs.png|[[Black Knife Catacombs]]
+ER Site of Grace Stillwater Cave.png|[[Stillwater Cave]]
+ER Site of Grace Lakeside Crystal Cave.png|[[Lakeside Crystal Cave]]
+ER Site of Grace Academy Crystal Cave.png|[[Academy Crystal Cave]]
+ER Site of Grace Raya Lucaria Crystal Tunnel.png|[[Raya Lucaria Crystal Tunnel]]
+ER Site of Grace Study Hall Entrance.png|[[Study Hall Entrance]]
+ER Site of Grace Liurnia Tower Bridge.png|[[Liurnia Tower Bridge]]
+ER Site of Grace Divine Tower of Liurnia.png|[[Divine Tower of Liurnia]]
+</Gallery>
+
+====Bellum Highway====
+<gallery position=center spacing=small>
+ER Site of Grace East Raya Lucaria Gate.png|[[East Raya Lucaria Gate]]
+ER Site of Grace Bellum Church.png|[[Bellum Church]]
+ER Site of Grace Grand Lift of Dectus.png|[[Grand Lift of Dectus]]
+ER Site of Grace Frenzied Flame Village Outskirts.png|[[Frenzied Flame Village Outskirts]]
+ER Site of Grace Church of Inhibition.png|[[Church of Inhibition]]
+</Gallery>
+
+====Ruin-Strewn Precipice====
+<gallery position=center spacing=small>
+ER Site of Grace Ruin-Strewn Precipice.png|[[Ruin-Strewn Precipice]]
+ER Site of Grace Ruin-Strewn Precipice Overlook.png|[[Ruin-Strewn Precipice Overlook]]
+ER Site of Grace Magma Wyrm Makar.png|[[Magma Wyrm Makar]]
+</Gallery>
+
+====Moonlight Altar====
+<gallery position=center spacing=small>
+ER Site of Grace Moonlight Altar.png|[[Moonlight Altar]]
+ER Site of Grace Cathedral of Manus Celes.png|[[Cathedral of Manus Celes]]
+ER Site of Grace Altar South.png|[[Altar South]]
+</Gallery>
+
+==Encounters==
+
+===NPCs===   
+<div style="columns: 0px 2;">
+* [[Alexander, Warrior Jar]]
+* [[Blackguard Big Boggart]]
+* [[Blaidd the Half-Wolf]]
+* [[Bloody Finger Hunter Yura]]
+* [[Boc the Seamster]]
+* [[Dolores the Sleeping Arrow]]{{rip}}
+* [[Edgar the Revenger]]
+* [[Finger Maiden Therolina]]{{rip}}
+* [[Finger Reader Crone]]
+* [[Isolated Merchant (Liurnia of the Lakes)]]
+* [[Jar-Bairn]]
+* [[Knight Diallos]]
+* [[Lanya]]{{rip}}
+* [[Latenna the Albinauric]]
+* [[Lightseeker Hyetta]]
+* [[Lobo]]{{rip}}
+* [[Melina]]
+* [[Miriel, Pastor of Vows]]
+* [[Nepheli Loux]]
+* [[Nomadic Merchant (Liurnia Lake Shore)]]
+* [[Nomadic Merchant (Northern Liurnia)]]
+* [[Old Albus]]
+* [[Painter Spirit]]
+* [[Patches]]
+* [[Pidia, Carian Servant]]
+* [[Preceptor Seluvis]]
+* [[Ranni the Witch]]
+* [[Rennala, Queen of the Full Moon]]
+* [[Rya the Scout]]
+* [[Sorcerer Thops]]
+* [[Sorceress Sellen]]
+* [[Stranded Souls]]
+* [[Smithing Master Iji]]
+* [[White Mask Varré]]
+* [[Witch-Hunter Jerren]]
+</div>
+
+===Field Bosses===
+<div style="columns: 0px 2;">
+* [[Bloody Finger Ravenmount Assassin]] <small>([[adversary]])</small>
+* [[Deathbird]]
+* [[Death Rite Bird]]
+* [[Erdtree Avatar]] <small>(northeast)</small>
+* [[Erdtree Avatar]] <small>(southwest)</small>
+* [[Festering Fingerprint Vyke]] <small>([[invader]])</small>
+* [[Glintstone Dragon Adula]]
+* [[Glintstone Dragon Smarag]]
+* [[Godskin Noble]]
+* [[Moongrum, Carian Knight]] <small>(hostile)</small>
+* [[Night's Cavalry#Bellum Highway|Night's Cavalry]] <small>(Bellum Highway)</small>
+* [[Night's Cavalry#Liurnia|Night's Cavalry]] <small>(south)</small>
+* [[Omenkiller]]
+* [[Preceptor Miriam]] <small>(hostile)</small>
+* [[Tibia Mariner]]
+</div>
+
+===Enemies===
+<div style="columns: 0px 3;">
+* [[Abductor Virgin]]
+* [[Ancestral Follower Warrior]]
+* [[Archer's Wolf]]
+* [[Avionette Soldier]]
+* [[Balloon]]
+* [[Bloodhound Knight]]
+* [[Catapult]]
+* [[Crab]]
+* [[Crystal Snail]]
+* [[Crystalian]]
+* [[Cuckoo Knight]]
+* [[Deer]]
+* [[Demi-Human]]
+* [[Depraved Perfumer]]
+* [[Eagle]]
+* [[Elder Albinauric]]
+* [[Fierce Demi-Human]]
+* [[Fingercreeper]]
+* [[Fire Monk]]
+* [[Fire Slug]]
+* [[Flame Chariot]]
+* [[Flamespitter]]
+* [[Frenzied Commoner]]
+* [[Frenzied Foot Soldier]]
+* [[Frenzied Knight]]
+* [[Frenzied Soldier]]
+* [[Giant Crab]]
+* [[Giant Crayfish]]
+* [[Giant Fingercreeper]]
+* [[Giant Land Octopus]]
+* [[Giant Land Squirt]]
+* [[Giant Rat]]
+* [[Glintstone Dragon]]
+* [[Glintstone Miranda Blossom]]
+* [[Glintstone Miranda Sprout]]
+* [[Glintstone Sorcerer]]
+* [[Godrick Knight]]
+* [[Graven Mass]]
+* [[Great Dragonfly]]
+* [[Guardian]]
+* [[Guardian Golem]]
+* [[Guillemot]]
+* [[Guilty]]
+* [[Imp]]
+* [[Land Octopus]]
+* [[Land Squirt]]
+* [[Lazuli Sorcerer]]
+* [[Leyndell Knight]]
+* [[Living Jar]]
+* [[Mad Pumpkin Head]]
+* [[Man-Bat]]
+* [[Marionette Soldier]]
+* [[Mausoleum Knight]]
+* [[Mausoleum Soldier]]
+* [[Miner]]
+* [[Mule]]
+* [[Noble Sorcerer]]
+* [[Omen]]
+* [[Operatic Bat]]
+* [[Page]]
+* [[Ram]]
+* [[Raya Lucaria Foot Soldier]]
+* [[Raya Lucaria Soldier]]
+* [[Red Wolf]]
+* [[Revenant Follower]]
+* [[Rot Disciple]]
+* [[Royal Revenant]]
+* [[Runebear]]
+* [[Sanguine Noble]]
+* [[Scarab]]
+* [[Sentry Stone]]
+* [[Skeletal Grave Warden]]
+* [[Skeletal Militiaman]]
+* [[Spirit Jellyfish]]
+* [[Springhare]]
+* [[Steed]]
+* [[Troll]]
+* [[Troll Knight]]
+* [[Turtle]]
+* [[Twinsage Sorcerer]]
+* [[Vulgar Militia]]
+* [[Wandering Noble]]
+* [[Wolf]]
+* [[Young Albinauric]]
+</div>
+
+===Mimic Tears===
+* [[Grafted Scion]] disguised as a Giant Crayfish
+
+==Items==
+{{missing data|}}
+
+==Objects==
+<div style="columns: 0px 2;">
+* [[Arteria Leaf]]
+* [[Birdseye Telescope]] - in the flooded forest north of [[Laskyar Ruins]] and southeast of [[Boilprawn Shack]]
+* [[Bloodrose]]
+* [[Crystal Bud]]
+* [[Erdleaf Flower]]
+* [[Eye of Yelough]]
+* [[Golden Centipede]]
+* [[Gold-Tinged Excrement]]
+* [[Grave Violet]]
+* [[Herba]]
+* [[Miquella's Lily]]
+* [[Mushroom]]
+* [[Poisonbloom]]
+* [[Silver Firefly]]
+* [[Root Resin]]
+* [[Rowa Fruit]]
+* [[Ruin Fragment]]
+* [[Smoldering Butterfly]]
+* [[Tarnished Golden Sunflower]]
+* [[Trina's Lily]]
+* [[Sanctuary Stone]]
+* [[Yellow Ember]]
+</div>
+
+==Notes==
+* 
+
+==Gallery==
+<gallery position=center spacing=small>
+Eldenringliurniamap1.jpg|Map of Liurnia with locations marked
+Liurnia Revenant Worshipper Horse - MENU Load 00016 PS5.png|Liurnia of the Lakes [[loading screen]]
+</gallery>
+
+==See also==
+* [[Eternal Cities]]
+* [[Lake of Rot]]
+* [[Mountaintops of the Giants]]
+
+==References==
+{{reflist|2}}
+{{Navbox Locations|Liurnia of the Lakes}}
+
+[[Category:Locations]]
+[[Category:Regions]]
+[[Category:Subregions]]
+
+[[ru:Озёрная Лиурния]]

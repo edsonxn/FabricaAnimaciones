@@ -1,0 +1,29 @@
+{{Personaje
+|titulo       = 
+|japones      = 
+|imagen       = NPC Latenna.png
+|alias        = 
+|rol          = Personaje
+|localizacion = [[Liurnia, tierra encharcada]]: [[Cabaña del lobo aletargado]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = Jennifer English
+}}
+'''{{PAGENAME}}''' es un personaje en ''[[Elden Ring]]''.
+
+==Historia==
+[[Liurnia, tierra encharcada]], [[Cabaña del lobo aletargado]]
+*Podrás encontrar a Latenna en la [[Cabaña del lobo aletargado]], accesible después de completar la [[Caverna de cristal del humedal]]. Habla con Latenna teniendo el [[Medallón secreto del Árbol Hierático (derecho)]], obtenido del [[Albus|Viejo Albus]] en la [[Aldea de los albinaúricos]], y accede a su petición de llevarla hasta la [[Campo sacroníveo|tierra del Árbol Hierático de Miquella]]. Latenna se convertirá en un [[Latenna la albináurica (cenizas)|espíritu]] voluntariamente.
+*Si ya habías obtenido el [[Medallón del Árbol Hierático (izquierdo)]] del [[Castillo de Sól]], Latenna ya estará muerta y no podrás completar su historia.
+
+[[Picos de los gigantes]], [[Castillo de Sól]]
+*Después de derrotar al [[Comandante Niall]], continúa más allá de su arena y luego obtén el [[Medallón secreto del Árbol Hierático (izquierdo)]].
+
+[[Campo sacroníveo]], [[Ruinas de la apostasía]]
+*Ve a las [[Ruinas de la apostasía]] en la parte más al norte del [[Campo sacroníveo]] y acércate a la mujer albinaúrica gigante para invocar a Latenna. Agota el diálogo de Latenna para recibir una [[Umbrapiedra de forja de dragón antiguo]].
+
+[[Archivo:Latenna y la mujer albináurica gigante.jpg|250px|center]]
+
+[[Categoría:Personajes]]

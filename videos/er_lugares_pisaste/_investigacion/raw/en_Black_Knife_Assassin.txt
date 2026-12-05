@@ -1,0 +1,225 @@
+{{missing data|stats, moveset}}{{Infobox Enemy
+|japanese = <!--黒き刃の刺客<br>(Kuroki Yaiba no Shikaku)-->
+|image = ER Black Knife Assassin Leyndell.jpeg
+|location = [[Leyndell, Royal Capital]]<br/>[[Ordina, Liturgical Town]]
+|hp= 2706 <small>(Leyndell)</small><br/>{{stat|hp}} 5025 <small>(Ordina)</small>
+|runes= 3200 <small>(Leyndell)</small><br/>{{r}} ???? <small>(Ordina)</small>
+|drops= [[Ghost Glovewort 9|Ghost Glovewort [9]]] <small>(Ordina)</small>
+| race  = [[Numen]]
+| affiliation = [[Eternal Cities]]<br/>[[Queen Marika]]<br/>[[Ranni the Witch]]
+}}
+{{Quote
+| citation = Black Knife Armor
+| speaker  = 
+| text     = The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself.
+}}
+
+{{Nihongo|'''Black Knife Assassins'''|黒き刃の刺客|Kuroki Yaiba no Shikaku}} are [[Bosses]] and [[Enemies]] in {{ER}}.
+
+==Background==
+Scions of the [[Eternal Cities]], the Black Knife Assassins were a group of women with close ties to [[Queen Marika the Eternal]].<ref>[[Black Knife Hood]]: ''"Hood used by the Black Knife Assassins. The assassins that carried out the deeds of the Night of the Black Knives were all women, and rumored to be Numen who had close ties with Marika herself."''</ref> Led by [[Alecto, Black Knife Ringleader]], they were coconspirators of [[Ranni the Witch]], who robbed the [[Rune of Death]] from [[Maliketh, the Black Blade]].<ref name="Black Knifeprint">[[Black Knifeprint]]: ''"On the Night of the Black Knives, someone stole a fragment of Destined Death from Maliketh, the Black Blade, and imbued its power into the assassins' daggers. This mark is evidence of the ritual, and hides the truth of the conspiracy."''</ref> She imbued it into [[Blade of Calling|Blades of Calling]], fashioning a set of [[gods|god]]-slaying [[Black Knife|Black Knives]].<ref>[[Black Knife]]: ''"Dagger once belonging to one of the assassins who murdered Godwyn the Golden on the Night of the Black Knives. A ritual performed on the oddly misshapen blade imbued it with the power of the stolen Rune of Death."''</ref><ref>[[Ranni the Witch]]: ''"I stole a fragment of the Rune of Death, and used it to forge the godslaying black knives through fearsome rite. I did it all."''</ref> The Assassins carried out the [[Night of Black Knives]], carving [[Cursemark of Death|Cursemarks of Death]] into Ranni and [[Godwyn the Golden]].<ref name="Cursemark of Death">[[Cursemark of Death]]: ''"Cursemark carved into the discarded flesh of Ranni the Witch. Also known as the half-wheel wound of the centipede. This cursemark was carved at the moment of Death of the first demigod, and should have taken the shape of a circle."''</ref> They wore silent, [[silver]] scale armor and used [[Concealing Veil]]s to mask their presence, rendering them effectively invisible.<ref>[[Black Knife Armor]]: ''"Scale armor used by the Black Knife Assassins, forged to make no sound. Traces of power yet remain in its conceiling veil, which muffles the sound of footsteps."''</ref><ref>[[Sorcerer Rogier]]: ''"They say the assassins who carried out the deed were scions of the Eternal City. A group entirely of women, arrayed in armour of silver under cloaks which fooled the eye."''</ref><ref>[[Concealing Veil]]: ''"Talisman put together from dark cloth, with a lustrous sheen. Completely conceals the wearer's presence while crouching at a distance from foes. Part of one of the concealing veils used by the assassins on the Night of Black Knives."''</ref>
+
+Presently, they are scattered throughout the [[Lands Between]], and can be found in many different [[regions]].
+
+==Drops==
+{| class="article-table"
+|+
+! Item
+! Drop Rate
+! Encounter
+
+|-
+| [[Assassin's Cerulean Dagger]]<br/>[[Black Knifeprint]]
+| 100%
+| [[Black Knife Catacombs]]
+
+|-
+| [[Assassin's Crimson Dagger]]
+| 100%
+| [[Deathtouched Catacombs]]
+
+|-
+| [[Black Knife]]
+| 100%
+| [[Sainted Hero's Grave]]
+
+|-
+| [[Concealing Veil]]
+| 100%
+| [[Sage's Cave]]
+
+|-
+|[[Ghost Glovewort 9|<nowiki>Ghost Glovewort [9]</nowiki>]]
+|100%
+|[[Ordina, Liturgical Town]]
+
+|}
+
+==Locations==
+* Twenty Black Knife Assassins appear in ''Elden Ring''.<!-- Seven Assassins are spectral.-->
+** x2 [[Malefactor's Evergaol]] ([[Alecto, Black Knife Ringleader]] and [[Black Knife Tiche]]{{rip}})
+** x1 [[Deathtouched Catacombs]]
+** x1 [[Sage's Cave]]
+** x1 [[Sainted Hero's Grave]]
+** x1 [[Black Knife Catacombs]]
+** x1 [[Queen's Bedchamber]]
+** x1 [[Ordina, Liturgical Town]]
+** x1 [[Ordina, Liturgical Town]] (dead{{rip}})
+** x4 [[Ordina, Liturgical Town]] (spectral, inside [[evergaol]])
+** x3 [[Kingsrealm Ruins]] (slain by [[War Counselor Iji]] during his quest)
+** x4 [[Ranni's Rise]] (slain by [[Blaidd the Half-Wolf]] during his quest)
+* At least four Assassins appear around [[Limveld]] in {{ERN}}. Two stalk the streets of [[Noklateo, the Shrouded City]], one roams near the easternmost evergaol, and another acts as the central castle boss.
+
+==Overview==
+* {{stat|stance}} [[Stance]]: 80
+* This enemy has [[Parryable]] attacks
+* Vulnerable to a [[Critical Attack]] after its Stance breaks
+* Deals {{dmg|standard}} [[Standard]], {{dmg|slash}} [[Slash]], {{dmg|pierce}} [[Pierce]], and {{dmg|holy}} [[Holy damage]]
+
+===Resistances===
+{{Resist table
+| standard     = 10
+| slash        = 10
+| strike       = 10
+| pierce       = 35
+| magic        = 20
+| fire         = 20
+| lightning    = 20
+| holy         = 40
+| poison       = no
+| scarlet rot  = no
+| blood loss   = no
+| frostbite    = ≥ 310 / 408 / 698 / 1155
+| sleep        = no
+| madness      = no
+}}
+
+===Moveset===
+
+==Bosses==
+<tabber>
+|-|Deathtouched Catacombs=
+{{Infobox Boss
+|title = Black Knife Assassin (Deathtouched Catacombs)
+|image = ER Black Knife Assassin Deathtouched.jpeg
+|location = [[Deathtouched Catacombs]]
+|hp= 1,668
+|runes= 1,600
+|drops= [[Assassin's Crimson Dagger]]
+}}
+
+===Background===
+This assassin sustained a grievous wound, retreating deep within the [[Deathtouched Catacombs]]. Uniquely, her health bar has already been partially depleted before the player arrives so that she starts at 60% [[HP]]. She is the only wounded Black Knife Assassin. Although red blood stains her armor, she bleeds darkness on hit.
+
+She drops the [[Assassin's Crimson Dagger]], a Talisman which allows the player to recover HP after performing a [[critical hit]].
+
+|-|Black Knife Catacombs=
+{{Infobox Boss
+|title = Black Knife Assassin (Black Knife Catacombs)
+|image = ER Black Knife Assassin BK Catacombs bright.jpg
+|location = [[Black Knife Catacombs]]
+|hp= 3,312
+|runes= 4,200
+|drops= [[Assassin's Cerulean Dagger]]<br/>[[Black Knifeprint]]
+}}
+===Background===
+An assassin hiding in a small chapel within the Catacombs, concealed behind an illusory wall. As well as dropping the Assassin's Cerulean Dagger, which allows the player to recover FP from critical hits, she also leaves behind a Black Knifeprint, which can be given to Sorcerer Rogier to progress his questline.
+
+[[D, Hunter of the Dead]] can be summoned for this fight.
+|-|
+Sage's Cave=
+{{Infobox Boss
+|title = Black Knife Assassin (Sage's Cave)
+|image = ER Black Knife Sage's Cave bright.png
+|location = [[Sage's Cave]]
+|hp= 3,929
+|runes= 9,000
+|drops= [[Concealing Veil]]
+}}
+===Background===
+This assassin is invisible, save for the ripples she makes in the water in her boss room. Using the [[Sentry's Torch]] will render her visible.
+
+|-|Sainted Hero's Grave=
+{{Infobox Boss
+|title = Black Knife Assassin (Sainted Hero's Grave)
+|image = ER Black Knife Assassin Sainted Hero's Grave.jpeg
+|location = [[Sainted Hero's Grave]] exterior ([[Altus Plateau]])
+|hp= 5,413
+|runes= 10,800
+|drops= [[Black Knife]]
+}}
+
+===Background===
+A Black Knife Assassin blocks the entrance to the [[Sainted Hero's Grave]], located in central [[Altus Plateau]]. 
+
+|-|Alecto, Black Knife Ringleader=
+{{Infobox Boss
+|title = Alecto, Black Knife Ringleader
+|japanese = 黒き刃の長、アレクトー<br>(Kuroki Yaiba no Chō, Arekutō)
+|image = ER Alecto.jpeg
+|location = [[Ringleader's Evergaol]]
+|hp= 17,482
+|runes= 80,000
+|drops= [[Black Knife Tiche]]
+}}
+
+===Background===
+{{main|Alecto, Black Knife Ringleader}}
+The ringleader of the Black Knife Assassins is currently imprisoned in an Evergaol in the [[Moonlight Altar]] area of [[Liurnia of the Lakes]]. [[Tiche]], Alecto's daughter, died protecting her mother during their flight from the Capital after the assassination of Godwyn.<ref>[[Black Knife Tiche]]: ''"Tiche was one of the assassins who, on the night of the plot, imbued her black knife with the Rune of Death and slew Godwyn the Golden. She was the daughter of the Black Knife Ringleader, Alecto, and was killed protecting her mother during their flight from the royal capital."''</ref>
+</tabber>
+
+==Notes==
+* Black Knife Assassin enemies are unmarked bosses that do not respawn once defeated.
+* Their bodies are invisible.
+* They float when they backstep, as if manipulated by unseen strings.
+* [[Melina]] uses the Black Knife Assassin model and animations, noticeable when summoned as a [[cooperator]] against [[Morgott, the Omen King]]. She wields the [[Blade of Calling]], and may cast [[Minor Erdtree (Spell)|Minor Erdtree]] and [[Miranda's Prayer]].
+* Black Knife Assassins have immunity to all [[Status Effects]] except {{dmg|frost}} [[Frostbite]], corroborating Destined Death's vulnerability to the [[Eclipse]].<ref name="Eclipse Crest Greatshield">[[Eclipse Crest Greatshield]]: ''"Metal greatshield painted with a sun in eclipse. Carried by the headless mausoleum knights. The eclipsed sun, drained of color, is the protective star of soulless demigods. It aids the mausoleum knights by keeping Destined Death at bay."''</ref>
+
+==Trivia==
+* Internal name: '''BlackSword''' (ID: 2100)
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Render Black Knife Assassin.png|Black Knife Assassin render
+ER Render Black Knife Assassin01.png|Black Knife Assassin render
+ER Render Black Knife Assassin02.png|Black Knife Assassin render
+ER Render Black Knife Assassin03.png|Black Knife Assassin render
+
+Godwyn's assassination.jpg|Black Knife Assassins carve the cursemark into Godwyn the Golden
+ER trailer riders.jpg|Black Knife Assassins ride to the Capital
+Eldenringblaiddassassins.jpg|Black Knife Assassins slain by [[Blaidd the Half-Wolf]]
+Eldenringblackknifeboss.jpg|Black Knife Assassin (Sainted Hero's Grave)
+ER Detailed Appearance Tattoo-Mark 29.png|Black Knife [[Tattoos|tattoo]]
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon Armor Black Knife Hood.png|[[Black Knife Hood]]
+ER Icon Armor Black Knife Armor.png|[[Black Knife Armor]]
+ER Icon Armor Black Knife Armor (Altered).png|[[Black Knife Armor (Altered)]]
+ER Icon Armor Black Knife Gauntlets.png|[[Black Knife Gauntlets]]
+ER Icon Armor Black Knife Greaves.png|[[Black Knife Greaves]]
+ER Icon weapon Black Knife.png|[[Black Knife]]
+ER Icon Talisman Concealing Veil.png|[[Concealing Veil]]
+ER Icon Talisman Assassin's Cerulean Dagger.png|[[Assassin's Cerulean Dagger]]
+ER Icon Talisman Assassin's Crimson Dagger.png|[[Assassin's Crimson Dagger]]
+ER Icon Ash Black Knife Tiche.png|[[Black Knife Tiche]]
+ER Icon Key Item Black Knifeprint.png|[[Black Knifeprint]]
+ER Icon Key Item Cursemark of Death.png|[[Cursemark of Death]]
+</gallery>
+
+===Videos===
+<gallery position=center spacing=small>
+Босс Убийца из Чёрных ножей - ELDEN RING
+</gallery>
+
+==External Links==
+* Elden Ring Sound Design - Black Knife Assassin ([https://youtu.be/2zKuBvGQtJ0 YouTube])
+
+==References==
+{{reflist|2}}
+{{Navbox Bosses}}
+{{Navbox Enemies}}
+[[Category:Bosses]]
+[[Category:Enemies]]
+
+[[pl:Zabójcy Czarnych Noży]]
+[[ru:Убийца из Чёрных ножей]]

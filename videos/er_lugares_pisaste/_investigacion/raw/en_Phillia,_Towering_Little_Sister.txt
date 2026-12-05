@@ -1,0 +1,96 @@
+{{Infobox Character
+ | type           = [[NPC]]
+ | title          = Phillia, Towering Little Sister
+ | japanese       = 
+ | aka            = 
+ | image          = ER NPC Closeup Phillia.png
+ | image2         = <!--n/a-->
+ | caption        = <!--n/a-->
+ | caption2       = <!--n/a-->
+ | label          = <!--n/a-->
+ | label2         = <!--n/a-->
+ | voice          = <!--n/a-->
+ | ost            = <!--n/a-->
+ | location       = [[Apostate Derelict]]
+ | runes          = <!--n/a-->
+ | drops          = <!--n/a-->
+ | summon         = <!--n/a-->
+
+ | classification = 
+ | affiliation    = [[Latenna the Albinauric]]
+ | allegiance     = 
+ | followers      = 
+ | role           = [[Mother]] <small>(optional)</small>
+ | predecessors   = <!--n/a-->
+ | successors     = <!--n/a-->
+ 
+ | race           = [[Albinauric]] ([[Albinauric Archer]])
+ | parents        = <!--n/a-->
+ | siblings       = <!--n/a-->
+ | partners       = <!--n/a-->
+ | children       = <!--n/a-->
+ | relatives      = <!--n/a-->
+ | ancestors      = <!--n/a-->
+ | descendants    = <!--n/a-->
+
+ | hp             = 
+ | vig            = 
+ | mnd            = 
+ | end            = 
+ | str            = 
+ | dex            = 
+ | int            = 
+ | fai            = 
+ | arc            = 
+}}
+{{Quote
+ | citation = 
+ | speaker  = Latenna the Albinauric
+ | text     = Oh young yet towering sister of ours. Let the birthing droplet in. And create life. For us. For all the Albinaurics.
+}}
+
+'''{{PAGENAME}}''' is a [[NPCs|character]] in {{ER}}.
+
+==Characteristics==
+Phillia is a gigantic [[Albinauric Archer]] dressed in [[Blue Silver Mail Armor]], [[Blue Silver Mail Hood]], [[Blue Silver Mail Skirt]], and [[Blue Silver Bracelets]]. She sits passively and does not speak.
+
+==Background==
+Phillia is the big little sister of all Albinauric Archers,<ref>[[Blue Silver Mail Armor]]: ''"Chainmail armor crafted with blue silver. Worn by the wolf-riding Albinauric archers. Blue silver is a metal born from the same mother as the archers themselves, and provides protection from magic and frost."''</ref> capable of accepting the [[Birthing Droplet|birthing droplet]] and creating life and hope for all [[Albinaurics]].<ref>[[Latenna the Albinauric]]: ''"Ohh...Phillia Take...the birthing...droplet..."''</ref><ref>[[Latenna the Albinauric]]: ''"Oh young yet towering sister of ours. Let the birthing droplet in. And create life. For us. For all the Albinaurics."''</ref> [[Latenna the Albinauric]] departed from the [[Consecrated Snowfield]] to fetch an item of great importance for Phillia. Latenna intends to deliver her the birthing droplet, thereby fulfilling her purpose.<ref>[[Latenna the Albinauric]]: ''"Mm, the medallion is better off in your hands, anyway. Would you consider doing me a great service? I must go back. There is something that I must do, even if I must say farewell to my wolf, Lobo. Will you show me the way? To the land of Miquella's Haligtree. If you accept, I would gladly apprise you. Of the whereabouts of the medallion's other half."''</ref><ref>[[Latenna the Albinauric]]: ''"A rare case of one who chose to become a spirit voluntarily. Latenna was renowned as a deft magic archer. But having lost her beloved wolf companion, Lobo, she cannot move from the place where she was summoned."''</ref><ref>[[Latenna the Albinauric]]: ''"Do you hear me? It is I, Latenna. We have reached the land of Miquella's Haligtree, where Lobo and I began our travels. It's entirely thanks to you that I'm so close to home. These great snow-laden lands stretch far to the north. And beyond the ancient bowers, and the liturgical town of Ordina, lies the place to which I must return."''</ref><ref>[[Latenna the Albinauric]]: ''"Thank you. I've finally fulfilled my purpose. Our young yet towering sister will give us hope. Now that nothing is left unfinished, I will join you in battle to the bitter end. And when the fighting is done, then you may lay me to rest. Beside Lobo, my dear wolf. ..."</ref>
+
+==Location==
+Phillia, Towering Little Sister, is found at the [[Apostate Derelict]] in northwestern [[Consecrated Snowfield]].
+
+=={{PAGENAME}}'s Quest==
+* {{PAGENAME}}'s questline intersects with the following NPCs: [[Latenna the Albinauric]], [[Old Albus]], and [[Ensha of the Royal Remains]].
+
+===Questline Steps===
+# [[Slumbering Wolf's Shack]]
+#* Speak with [[Latenna the Albinauric]] and acquire [[Latenna the Albinauric (Spirit Ash)|Latenna the Albinauric (spirit ash)]].
+# [[Apostate Derelict]]
+#* Bring Latenna the Albinauric to the Apostate Derelict in the [[Consecrated Snowfield]].
+
+==Notes==
+* Phillia cannot be attacked or killed.
+
+==Trivia==
+* {{cut}} Phillia, Towering Little Sister, was named '''Big Little Sister Amalga''' in {{1.00}}.
+
+==Gallery==
+<gallery position=center spacing=small>
+Eldenringlatennaend.jpg|Phillia, Towering Little Sister at Apostate Derelict
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon Ash Latenna the Albinauric.png|[[Latenna the Albinauric (Spirit Ash)|Latenna the Albinauric]]
+ER Icon Armor Blue Silver Mail Armor.png|[[Blue Silver Mail Armor]]
+ER Icon Armor Blue Silver Mail Hood.png|[[Blue Silver Mail Hood]]
+ER Icon Armor Blue Silver Bracelets.png|[[Blue Silver Bracelets]]
+ER Icon Armor Blue Silver Mail Skirt.png|[[Blue Silver Mail Skirt]]
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Characters}}
+
+[[Category:Characters]]
+[[Category:NPC]]
+[[Category:Albinaurics]]

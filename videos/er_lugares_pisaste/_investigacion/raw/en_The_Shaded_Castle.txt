@@ -1,0 +1,119 @@
+{{Infobox Dungeon
+  | title= 
+  | title1=
+  | image= ER Shaded Castle.png
+  | caption = 
+  
+  | image1= 
+  | caption1= 
+
+  | region= [[Altus Plateau]]
+  | type= Castle
+  | boss= [[Elemer of the Briar]]
+  
+  | image2= (this is for map)
+  | caption2= 
+
+}}
+'''{{PAGENAME}}''' is a dungeon in {{ER}}.
+==Overview==
+A derelict castle sinking into a poisonous mire in the north of Altus Plateau. For generations, the Shaded Castle was ruled over by House Marais, who served as both executioners and castellans.<ref>[[Marais Mask]]</ref> [[Maleigh Marais]], born sickly like all sons of House Marais, became beguiled by [[Malenia]]<ref>[[Marais Robe]]</ref>, claiming to feel her presence when he held the [[Valkyrie's Prosthesis]]<ref>[[Valkyrie's Prosthesis]]</ref>
+
+[[Elemer of the Briar]], an infamous killer of instructors and merchants<ref>[[Briar Armor]]</ref>, was held in the castle for execution. However, he managed to steal the executioner's sword of House Marais and furnished it with the battle skills of his home of [[Eochaid]], thus avoiding execution.<ref>[[Marais Executioner's Sword]]</ref> Elemer succeeded in taking over the castle, bringing about the ruin of House Marais.<ref>[[Stranded Souls|Stranded Soul]]: ''"House Marais is ruined... Just deserts, for falling for that severed harpy. No surprise that guilty cretin took the castle and our storied sword..."''</ref> Maleigh Marais can be found wandering the craggy wasteland to the west of the castle.
+==Sites of Grace==
+<tabber>
+
+|-|
+Shaded Castle Ramparts  = 
+
+{{Infobox Location
+
+|title =  Shaded Castle Ramparts
+|image =  ER Site of Grace Shaded Castle Ramparts.png
+
+}}
+Found on the south-eastern ramparts, near the entrance to the castle.
+
+|-|
+Shaded Castle Inner Gate  = 
+
+{{Infobox Location
+
+|title =  Shaded Castle Inner Gate
+|image =  ER Site of Grace Shaded Castle Inner Gate.png
+
+}}
+Found below a portcullis on the southern wall of the main keep.
+
+|-|
+Castellan's Hall  = 
+
+{{Infobox Location
+
+|title =  Castellan's Hall
+|image =  ER Site of Grace Castellan's Hall.png
+
+}}
+Found in the boss room. Appears after defeating Elemer of the Briar.
+</tabber>
+==Bosses==
+*[[Elemer of the Briar]]
+==Enemies==
+*[[Depraved Perfumer]]
+*[[Basilisk]]
+*[[Cleanrot Knight]]
+*[[Royal Revenant]]
+*[[Revenant Follower]]
+*[[Miranda Sprout]]
+*[[Noble Page]]
+*[[Rotten Stray]]
+*[[Slug]]
+*[[Wandering Noble]]
+*[[Putrid Corpse|Maggot-Infested Corpse]]
+==Notable Loot==
+*[[Starlight Shards]]
+*[[Golden Rune 3]]
+*[[Poison Grease]]
+*[[Golden Rune 6]]
+*[["Champion's Song" Painting]]
+*[[Glass Shard]]
+*[[Poisonbone Dart]]
+*[[Smithing Stone 4]]
+*[[Smithing Stone 5]]
+*[[Drawstring Fire Grease]]
+*[[Beast Blood]]
+*[[Somber Smithing Stone 5]]
+*[[Neutralizing Boluses]]
+*[[Valkyrie's Prosthesis]]
+*[[Perfume Bottle]]
+*[[Stonesword Key]]
+*[[Rot Grease]]
+*[[Golden Rune 4]]
+*[[Perfumer's Cookbook 2]]
+*[[Hefty Beast Bone]]
+*[[Gold Firefly]]
+*[[Marais Executioner's Sword]] (dropped by Elemer of the Briar)
+*[[Briar Greatshield]] (dropped by Elemer of the Briar)
+
+==Crafting Materials==
+*[[Altus Bloom]]
+*[[Grave Violet]]
+*[[Thin Beast Bones]]
+*[[Mushroom]]
+*[[Toxic Mushroom]]
+*[[Miranda Powder]]
+*[[Poisonbloom]]
+*[[Beast Blood]]
+*[[Trina's Lily]]
+
+==Gallery==
+<gallery widths=125>
+ER Poison Swamp Shaded Castle.png
+</gallery>
+
+==References==
+{{reflist}}
+{{Navbox Locations}}
+[[Category: Locations]]
+
+[[ru:Сумрачный замок]]

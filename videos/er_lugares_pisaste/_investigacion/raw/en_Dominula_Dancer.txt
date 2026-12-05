@@ -1,0 +1,303 @@
+{{Infobox Enemy
+ | title                  = Dominula Dancer
+ | aka                    = Celebrant
+ | voice                  = Mali Harries
+ | label                  = 
+ | label2                 = 
+ | image                  = 
+<gallery>
+ER Dominula Dancer Braids.png|Braid
+ER Dominula Dancer Hood.png|Hood
+ER Dominula Dancer Blue Garb.png|Blue Garb
+</gallery>
+ | image2                 = 
+ | caption                = 
+ | caption2               = 
+ | location               = [[Dominula, Windmill Village]]<br/>[[East Windmill Pasture]]
+ | hp                     = 435 – 626
+ | runes                  = 279
+ | drops                  = [[Celebrant's Cleaver]]<br/>[[Celebrant's Sickle]]<br/>[[Celebrant's Rib-Rake]]<br/>[[Festive Set]]<br/>[[Human Bone Shard]]<br/>[[Golden Rune 3|Golden Rune [3]]]
+ | poise                  = 30
+ | defense                = 
+ | negation_standard      = 
+ | negation_strike        = 
+ | negation_slash         = 
+ | negation_pierce        = 
+ | negation_magic         = 
+ | negation_fire          = 
+ | negation_lightning     = 
+ | negation_holy          = 
+ | resistance_poison      = 
+ | resistance_scarlet_rot = 
+ | resistance_blood_loss  = 
+ | resistance_frostbite   = 
+ | resistance_sleep       = 
+ | resistance_madness     = 
+ | resistance_death       = 
+ | alluring               = 
+ | beastlure              = 
+ | bewitching             = 
+ | darkness               = 
+}}
+{{quote
+ | citation = Festive Grease
+ | speaker  =
+ | text     = The delightful festival is an old tradition; one old enough for the Erdtree to tacitly tolerate its endurance.
+}}
+
+'''{{PAGENAME}}s''', also known as '''Celebrants''', are [[Enemies]] in {{ER}}.
+
+==Overview==
+Joyous Dominula Dancers<!-- wearing wreathes of many-colored [[flowers]]--> twirl barefoot beneath the [[windmills]] in northern [[Altus Plateau]], their skin and clothing caked with dried [[blood]].<ref name="Festive Garb">[[Festive Garb]]: ''"Ceremonial garb worn by dancers at the festivities in Dominula, the village of windmills. Faintly bloodstained."''</ref> The [[maiden]]s of [[Dominula, Windmill Village]] and its surrounding pastures have gathered to celebrate an old festival to which [[Queen Marika]] paid a blind eye. Each wears a crown of many-colored [[flowers]] and wields a ritual implement blessed to draw in the power of [[runes]].<ref>[[Festive Hood]]: ''"Hood worn by dancers at the festivities in Dominula, the village of windmills. Decorated with many-colored flowers."''</ref><ref name="Festive Grease">[[Festive Grease]]: ''"Solidified knotgrease made from a mixture of bone shards. Craftable item. Coats armament, imparting a festive incantation that grants the wielder a scant few runes on landing attacks. The effect lasts only for a short time. The delightful festival is an old tradition; one old enough for the Erdtree to tacitly tolerate its endurance."''</ref> The young girls in vibrant blue capes played a central role by separating sacrifices from their skin.<ref>[[Blue Festive Garb]]: ''"Ceremonial garb worn by dancers at the festivities in Dominula, the village of windmills. Use of this garb, dyed in a stunning blue, is only permitted for the young maids who play the central role in the festival."''</ref><ref>[[Stranded Souls|Stranded Soul]] <small>([[Dominula, Windmill Village]])</small>: ''"Eek... I hear a festive melody... No, no, don't skin me... My hide is filthy, I swear..."''</ref>
+
+Celebrants are smiling woman with elongated fingers, [[gold]]-colored [[eyes]], and [[silver]] hair, worn in two braids—one long and the other cut short. Dressed in filthy clothing, some don yellow or blue hooded capes embroidered with designs associated with the [[Erdtree]] and [[Godskins|Godskin Apostles]], respectively. They wear crowns of pink and violet flowers, golden linchpins, and large amulets with six gold spheres orbiting a central orb. Their ceremonial weapons and festival grease are fashioned from [[Human Bone Shard|human bones]] decorated with vibrant flowers and fabrics.<ref>[[Celebrant's Rib-Rake]]: ''"Rake decorated with many-colored fabrics. Ceremonial tool used by dancers during the festivities of Dominula, Windmill Village. Crafted from human bone. Grants trace amounts of runes upon landing attacks."''</ref> Some wield hefty clubs made from the skulls of [[giants]],<ref>[[Celebrant's Skull]]: ''"Large bludgeon decorated with flowers and many-decorated fabrics. Ceremonial tool used by dancers during the festivities of Dominula, Windmill Village. The striking end is a skull too large in size to be human. Grants trace amount of runes on landing attacks."''</ref> though the blue maidens exclusively use daggers and the [[Celebrant's Sickle]].
+
+Dominula Dancers laugh and chatter peacefully while they dance, seemingly oblivious to the player. However, they draw their weapons and become hostile if one of them is attacked. Celebrants sometimes bite their wrists and attack by spewing their own blood.
+
+==Variants==
+* [[Celebrant's Cleaver]]
+* [[Celebrant's Lantern]] + [[Fire Pot]] + [[Oil Pot]]
+* [[Celebrant's Rib-Rake]]
+* [[Celebrant's Sickle]] + Dagger (blue-hooded)
+* [[Celebrant's Skull]] (highest HP)
+
+==Locations==
+{{Enemy table|start}}
+{{Enemy table|row
+| zone  = [[Dominula, Windmill Village]]
+| hp    = 435 – 626
+| runes = 279
+}}
+{{Enemy table|row
+| zone  = [[East Windmill Pasture]]
+| hp    = 435 – 626
+| runes = 279
+}}
+{{Enemy table|end}}
+
+==Drops==
+{{Drops table|start}}
+{{Drops table|row
+| name      = [[Human Bone Shard]]
+| drop rate = 10.0
+| quantity  = 1
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Golden Rune 3]]
+| drop rate = 5.00
+| quantity  = 1
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Blue Festive Garb]]
+| drop rate = 1.50
+| quantity  = 1
+| notes     = Dropped by those who wear it
+}}
+{{Drops table|row
+| name      = [[Blue Festive Hood]]
+| drop rate = 1.50
+| quantity  = 1
+| notes     = Dropped by those who wear it
+}}
+{{Drops table|row
+| name      = [[Festive Garb]]
+| drop rate = 1.50
+| quantity  = 1
+| notes     = Dropped by those who wear it
+}}
+{{Drops table|row
+| name      = [[Festive Garb (Altered)]]
+| drop rate = 1.50
+| quantity  = 1
+| notes     = Dropped by those who wear it
+}}
+{{Drops table|row
+| name      = [[Festive Hood]]
+| drop rate = 1.50
+| quantity  = 1
+| notes     = Dropped by those who wear it
+}}
+{{Drops table|row
+| name      = [[Celebrant's Cleaver]]
+| drop rate = 0.50
+| quantity  = 1
+| notes     = Dropped by those who wield it
+}}
+{{Drops table|row
+| name      = [[Celebrant's Rib-Rake]]
+| drop rate = 0.50
+| quantity  = 1
+| notes     = Dropped by those who wield it
+}}
+{{Drops table|row
+| name      = [[Celebrant's Sickle]]
+| drop rate = 0.50
+| quantity  = 1
+| notes     = Dropped by those who wield it
+}}
+{{Drops table|end}}
+
+==Combat Stats==
+* {{stat|stance}} [[Stance]]: 30
+
+{{Resist table
+| standard     = 0
+| slash        = 10, 12
+| strike       = 0
+| pierce       = -10, -12
+| magic        = 0
+| fire         = 0
+| lightning    = 0
+| holy         = 0, 22
+| poison       = 179 - 181
+| scarlet rot  = 179 - 181
+| blood loss   = 179 - 181
+| frostbite    = 179 - 181
+| sleep        = 239 - 241
+| madness      = no
+}}
+
+==Moveset==
+{| class="article-table mw-collapsible" style="min-width:100%;"
+|+ colspan="2" | Movesets
+
+|-
+! colspan="2" | [[Celebrant's Cleaver]]
+|-
+| Blood Spit || Bites down on her right wrist, then spews blood from her mouth. Also inflicts {{dmg|poison}} [[Poison]] buildup.
+|-
+| Dash Attack || Dashes forward, swinging her blade in a wide horizontal arc.
+|-
+| Horizontal Chop || Slashes horizontally from left to right.
+|-
+| Double Chop || Horizontal cut that chains into a second hit.
+|-
+| Overhead Chop || Using both hands, she lifts her blade over her head before executing an vertical chop.
+|-
+| Wild Strikes || Performs a three-hit combo using [[Wild Strikes]].
+
+|-
+! colspan="2" | [[Celebrant's Rib-Rake]]
+|-
+| Blood Spit || Bites down on her right wrist, then spews blood from her mouth. Also inflicts {{dmg|poison}} [[Poison]] buildup.
+|-
+| Backstep || Dashes backwards.
+|-
+| Overhead Slam || Using both hands, she lifts her rake over her head before executing an vertical slam.
+|-
+| Double Sweep || Swings the rake in a wide horizontal arc twice.
+|-
+| Heavy Thrust || A large, single thrust.
+|-
+| Multi Thrust || Thrusts repeatedly.
+
+|-
+! colspan="2" | [[Celebrant's Sickle]] & Dagger
+|-
+| Blood Spit || Bites down on her right wrist, then spews blood from her mouth. Also inflicts {{dmg|poison}} [[Poison]] buildup.
+|-
+| Sidestep || Dodges to the side.
+|-
+| Double Overhead || Lifts blades above her head and slashes downward, inflicting {{dmg|bleed}} [[Blood Loss]] buildup.
+|-
+| Delayed Double Overhead || Stabs blades into ground after a delay, inflicting {{dmg|bleed}} [[Blood Loss]] buildup.
+|-
+| Dagger Slash || Slashes with knife, inflicting {{dmg|bleed}} [[Blood Loss]] buildup.
+|-
+| Double Slash || Slashes with knife, then with sickle, inflicting {{dmg|bleed}} [[Blood Loss]] buildup.
+|-
+| Wide Slash || Retracts right arm and executes a wide slash with the sickle, inflicting {{dmg|bleed}} [[Blood Loss]] buildup. If it connects, she follows up with the dagger.
+|-
+| Multi Slash || Slashes six times by alternating weapons, inflicting {{dmg|bleed}} [[Blood Loss]] buildup. Always begins with the dagger.
+
+|-
+! colspan="2" | [[Celebrant's Skull]]
+|-
+| Blood Spit || Bites down on her right wrist, then spews blood from her mouth. Also inflicts {{dmg|poison}} [[Poison]] buildup.
+|-
+| Horizontal Swing || Sweeps the heavy weapon in a horizontal arc.
+|-
+| Thrust || Thrusts the weapon.
+|-
+| Heavy Slam || Heavy overhead slam.
+|-
+| Multi Slam || Repeatedly slams overhead.
+
+|-
+! colspan="2" | '''Celebrant's Lantern'''
+|-
+| Blood Spit || Bites down on her right wrist, then spews blood from her mouth. Also inflicts {{dmg|poison}} [[Poison]] buildup.
+|-
+| Fire Pot || Throws a [[Fire Pot]].
+|-
+| Oil Pot || Throws an [[Oil Pot]].
+
+|}
+
+==Notes==
+* They do not drop the [[Celebrant's Skull]] weapon.
+* They are noticeably taller than the [[player]].
+* Dominula Dancers cut off one braid like Marika, suggesting they might be [[Numen]] [[Shamans]].
+* They decorate the doors of their homes with circular wreaths with pink flowers. They likewise use pink flowers to adorn crosses in the shape of [[Marika's Rune]].
+* The ring around their necks resembles the [[Spectral Steed Whistle]].
+* The festival is likely associated with [[God Hunt|god hunt]] of the [[Gloam-Eyed Queen]] and her [[Godskin Noble]]s.<ref name="Festive Grease"/>
+** A [[Godskin Apostle]] watches over the festival.
+** The design on the cape of the important [[Blue Festive Garb]] matches that on the front of the [[Godskin Apostle Robe]] and [[Godskin Noble Robe]].
+* The dancers from the [[West Windmill Pasture]] and [[Village Windmill Pasture]] have mostly gathered at Dominula for the festival. A group at [[East Windmill Pasture]] dance around a pile of [[Burning Putrid Corpse]]s.
+* A group of dead celebrants in golden godslayer capes are strewn about the [[Hermit Village]] on [[Mt. Gelmir]], presumably killed during the [[Shattering]] or by the [[Demi-Humans|forces]] of [[Demi-Human Queen Maggie]] that now occupy the area.
+
+==Trivia==
+* The internal names for Dominula Celebrants are '''EaterAnOldWoman_Nata''' (ID: 307000), '''EaterAnOldWoman_Ianthanum''' (ID: 307010), '''EaterAnOldWoman_Sickle''' (ID: 307020), '''EaterAnOldWoman_Hammer''' (ID: 307030), and '''EaterAnOldWoman_Mulberry''' (ID: 307040).
+* Voice actor: [[wp:Mali Harries|Mali Harries]]
+* {{cut}} An icon for an [[Unused Content|unused]] ''[[Celebrant's Lantern]]'' [[Torch]] weapon was left in the game files. A single [[Throwing Pots|Throwing Pot]] Dominula Dancer carry it like a [[Torches|lamp]]. It contains a flickering candle light but isn't used to make attacks.
+* [[wp:Birch|Birch trees]], such as those found in Dominula, can regrow their bark once peeled off. The [[Secret Rite Scroll]] was written on birch bark.
+* The phrase "many-colored" is only used in relation to the Celebrants' accouterments and [[Astel]]'s [[stars|stellar]] body.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art Celebrant.png|Dominula Dancer concept art
+ER Concept Art Celebrant01.png|Dominula Dancer concept art
+
+ER Enemy Dominula Dancer w Cleaver.png|Celebrant with a cleaver
+ER Enemy Dominula Dancer w Rake.png|Celebrant with a rib-rake
+ER Enemy Dominula Dancer w Skull.png|Celebrant with a skull
+ER Enemy Dominula Dancer w Fire Pot.png|Celebrant with a lantern and fire pot
+ER Enemy Dominula Dancer w Cleaver Red Eyes.png|Red-eyed celebrant with a cleaver
+ER Enemy Dominula Dancer w Rake Red Eyes.png|Red-eyed celebrant with a rib-rake
+ER Enemy Dominula Dancer w Sicke Red Eyes.png|Red-eyed celebrant with a sickle
+ER Enemy Dominula Dancer w Skull Red Eyes.png|Red-eyed celebrant with a skull
+ER Enemy Celebrant Exultation.png|Celebrant's exultation
+ER Armor Festive Blue Garb.webp|The design on the blue festive cape
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon Armor Blue Festive Hood.png|[[Blue Festive Hood]]
+ER Icon Armor Blue Festive Garb.png|[[Blue Festive Garb]]
+ER Icon Armor Festive Hood.png|[[Festive Hood]]
+ER Icon Armor Festive Hood (Altered).png|[[Festive Hood (Altered)]]
+ER Icon Armor Festive Garb.png|[[Festive Garb]]
+ER Icon Armor Festive Garb (Altered).png|[[Festive Garb (Altered)]]
+ER Icon weapon Celebrant's Cleaver.png|[[Celebrant's Cleaver]]
+ER Icon weapon Celebrant's Rib-Rake.png|[[Celebrant's Rib-Rake]]
+ER Icon weapon Celebrant's Sickle.png|[[Celebrant's Sickle]]
+ER Icon weapon Celebrant's Skull.png|[[Celebrant's Skull]]
+ER Icon weapon 10923.png|{{cut}} [[Unused Content|Unused]] torch or flail weapon made from finger bones. It holds a small candle, which is lit when used by enemies.
+ER Icon Tool Festive Grease.png|[[Festive Grease]]
+</gallery>
+
+==See also==
+* [[Gloam-Eyed Queen]]
+* [[Greater Potentate]]
+* [[Guilty|Guilty Thorn Sorcerers]]
+* [[Shamans]]
+* [[Woodfolk Ruins]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+
+[[Category:Enemies]]
+[[Category:Factions]]
+
+[[ru:Танцовщица из Доминулы]]

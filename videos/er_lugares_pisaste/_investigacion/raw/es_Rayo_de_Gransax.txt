@@ -1,0 +1,51 @@
+{{Arma
+|nombre=
+|imagen=Rayo de Gransax.png
+|tipo de arma=Lanza
+|tipo de daño=Perforación
+|Habilidad=Lanza fulgurante antigua
+|Consumo=PC 25
+|Mejora=
+|Daño físico=98
+|Protección contra daño físico=60
+|Daño mágico=0
+|Protección contra magia=31
+|Daño por fuego=0
+|Protección contra fuego=31
+|Daño por rayo=63
+|Protección contra rayo=47
+|Daño sagrado=0
+|Protección contra sagrado=31
+|Golpe crítico=100
+|Estabilidad=40
+|Bonus de fuerza=D
+|Bonus de destreza=D
+|Bonus de inteligencia=-
+|Bonus de fe=-
+|Bonus de arcano=-
+|Requisitos de fuerza=20
+|Requisitos de destreza=40
+|Requisitos de inteligencia=-
+|Requisitos de fe=-
+|Requisitos de arcano=-
+|Efectos=
+|Peso=8.5
+|Venta=1.000
+|Compra=-
+}}
+El '''{{PAGENAME}}''' es una lanza en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=Lanza tallada a partir del arma que empuñaba Gransax.<br />Es una de las armas legendarias.
+
+Gransax era un dragón antiguo que, en una ocasión, hizo llover la calamidad sobre la capital del Reino. Es el único momento registrado en la historia en el que los muros de Leyndell han caído. Esto marcó el inicio de la guerra contra los dragones antiguos.
+
+Habilidad única: Lanza fulgurante antigua<br />Imbuye el arma del rayo rojo de los dragones antiguos y luego úsala como si fuera una lanza. Puede cargarse para aumentar su poder.
+}}
+
+==Obtención==
+Se encuentra en [[Leyndell, capital del Reino]] después de derrotar a [[Godfrey, primer Señor del Círculo (sombra dorada)]]. Desde el Lugar de Gracia '''Santuario del Árbol Áureo''', sal por la puerta occidental, desciende mediante el ascensor, baja por las escaleras hasta la pasarela, luego salta hacia la ubicación de abajo con la lanza gigante alojada en el edificio y camina hacia arriba (se puede observar el Rayo de Gransax brillando cerca del mango de la lanza gigante).
+
+[[Categoría:Lanzas]]
+[[Categoría:Armas legendarias]]

@@ -1,0 +1,38 @@
+{{Infobox_Location|title=Ailing Village| japanese  	= 病村<br/>(Yamimura)|type=Village|region=[[Weeping Peninsula]]|location=|appearances=|image=Eldenringailingvillage.jpeg}}'''Ailing Village''' is a location in {{ER}}.
+==Overview==
+A small settlement on the [[Weeping Peninsula]], due north of [[Castle Morne]]. The inhabitants have been driven mad by the Frenzied Flame, and are gathered around a pyre in the centre of the village. [[Callu Baptismal Church]] rests at the southern end of the village.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Ailing Village Outskirts  = 
+
+{{Infobox Location
+
+|title =  Ailing Village Outskirts
+| japanese  	= 病村のはずれ<br/>(Yamimura no Hazure)
+|image =  ER Site of Grace Ailing Village Outskirts.png
+
+}}
+
+Founds north of the Ailing Village.
+
+</tabber>
+==Enemies==
+*[[Frenzied Commoner]]
+*[[Frenzied Giant Rat]]
+==Notable Loot==
+*[[Flame Crest Wooden Shield]]
+==Crafting Materials==
+*[[Rowa Fruit]]
+*[[Eye of Yelough]]
+*[[Mushroom]]
+*[[Erdleaf Flower]]
+*[[Yellow Ember]]
+*[[Gold-Tinged Excrement]]
+*[[Arteria Leaf]]
+{{Navbox Locations}}
+[[Category:Locations]]
+
+[[ru:Чахлая деревня]]

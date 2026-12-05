@@ -1,0 +1,810 @@
+{{Infobox_Character
+|image=ER NPC Closeup Nepheli.png
+|title=Nepheli Loux, Warrior
+|type = [[NPCs|NPC]] ([[Cooperators|cooperator]])
+|location=[[Stormveil Castle]]<br/>[[Roundtable Hold]]<br/>[[Village of the Albinaurics]]
+|japanese=戦士ネフェリ・ルー (Senshi Neferi Rū)
+|voice=Cara Theobold
+
+ | race           = [[Human]] ([[Loner]])
+ | classification = [[Tarnished]]
+ | affiliation    = [[The Stormhawk King]] <small>(optional)</small>
+ | role           = [[Hero|Warrior]]<br/>[[Lord of Stormveil]] <small>(optional)</small>
+ | parents        = [[Sir Gideon Ofnir, the All-Knowing|Gideon Ofnir]] <small>(adoptive)</small>
+}}
+{{Quote|text= Let the scars I carve remind them. I am Nepheli Loux. Warrior.|speaker=Nepheli Loux, Warrior}}
+
+'''Nepheli Loux, Warrior''' is an [[NPC]] in {{ER}}.
+
+==Background==
+Nepheli Loux is a [[Tarnished]] warrior<ref>[[Nepheli Loux, Warrior]]: ''"I am Nepheli Loux. Tarnished and warrior, like you."''</ref> from the [[Badlands]]. In her infancy, Nepheli lived through murder and pillage unchecked.<ref>[[Nepheli Loux, Warrior]]: ''""Well, what do you make of it? What's happened to this village? I witnessed a sight much the same, in my infancy. The oppression of the weak. Murder and pillage unchecked. A waking nightmare, made by men."''</ref> At some point, she lost the guidance of grace, and was taken in by [[Gideon Ofnir]], who became her foster father.<ref>[[Sir Gideon Ofnir, the All-Knowing]]: ''"I understand you've been speaking to Nepheli. She is my daughter. I took her in when she lost the guidance of grace."''</ref> Gideon promised Nepheli that if he became Elden Lord he would never allow the downtrodden to be cheated again,<ref>[[Nepheli Loux, Warrior]]: ''"He once told me that if he became Elden Lord, he would never allow the downtrodden to be cheated ever again."''</ref> earning her loyalty and aid in his pursuit of the title of Elden Lord.<ref>[[Nepheli Loux, Warrior]]: ''"Father...rather, Lord Gideon has offered me guidance all my life. I would have done anything for him, to place him on the throne of Elden Lord."''</ref>
+
+===Game Events===
+At the behest of Gideon, Nepheli infiltrates [[Stormveil Castle]],<ref>[[Nepheli Loux, Warrior]]: ''"I'm here by decree of my father."''</ref> the home of the demigod [[Godrick the Grafted]]. Here, she encounters a [[The Tarnished (Protagonist)|Tarnished]], who aids her in defeating the decrepit demigod. With Godrick slain, she returns to [[Roundtable Hold]], where she awards them with an [[Arsenal Charm]] she found in Stormveil, and encourages them to speak to her foster father.
+
+Travelling to [[Liurnia of the Lakes]], Nepheli comes upon the [[Village of the Albinaurics]], where she witnesses the slaughter of the [[Albinaurics|Albinauric]] inhabitants at the hands of her father's men.<ref>[[Nepheli Loux, Warrior]]: ''"I...can no longer trust in father... To think he'd order his men to enact such tragedy..."''</ref> Reminded of the brutality she witnessed as a child, Nepheli vows to deliver justice to the oppressors,<ref>[[Nepheli Loux, Warrior]]: ''"But this time, I'm a woman grown. And though the suffering cannot be undone, I can still mete out justice. Justice to the oppressors. Let the scars I carve remind them. I am Nepheli Loux. Warrior."''</ref> assisting the Tarnished in defeating the [[Omenkiller]] responsible for the slaughter.
+
+For giving into her emotions and abandoning the mission, Nepheli is cast aside by Gideon.<ref>[[Nepheli Loux, Warrior]]: ''"Right. It's true. My father cast me out. For indulging my emotions. Forgetting the mission. Punishment for offing his pawns."''</ref> Without her estranged father's guidance, she becomes crestfallen, resigning to the lower levels of Roundtable Hold where she questions the faith she had in Gideon.<ref>[[Nepheli Loux, Warrior]]: ''"I...can no longer trust in father... To think he'd order his men to enact such tragedy..."''</ref>  
+
+The Tarnished obtains the ashes of [[The Stormhawk King]] in the [[Chapel of Anticipation]], which they may choose to give to Nepheli. She can smell the ancient storm within the ash,<ref>[[Nepheli Loux, Warrior]]: ''"Is that ash? I can smell the ancient storm in it... My thanks. I'll gladly take it."''</ref> and is reminded of her first hawk.<ref>[[Nepheli Loux, Warrior]]: ''"Still, this ash.. It reminds me of my first hawk."''</ref> Despite her inability to sense [[spirits]] within ash,<ref>[[Nepheli Loux, Warrior]]: ''"I'm...not like Roderika. I don't feel the presence of spirits, let alone see them."''</ref> she gladly receives them.
+
+After claiming the Stormhawk King's ashes, Nepheli encounters [[Kenneth Haight]], who recognises her as a worthy heir of [[Limgrave]].<ref>[[Kenneth Haight]]: ''"Ah, quite. I have indeed selected a new ruler. Lady Nepheli is strong and just. Worthy of the burden of Limgrave's lineage. Such is the sincere opinion of I, Kenneth Haight, no less."''</ref> Nepheli accepts the role, having been reminded by Limgrave of her own home.<ref>[[Nepheli Loux, Warrior]]: ''"This land is much like the one from which I hail."''</ref> As the new [[lord of Limgrave]], Nepheli pledges to aid the Tarnished should they become Elden Lord,<ref>[[Nepheli Loux, Warrior]]: ''"Should you become Elden Lord. I would gladly lighten your burden."''</ref> pledging to call upon the storm to drive away the foulness that has settled on the winds.<ref>[[Nepheli Loux, Warrior]]: ''""I will call upon the storm, to drive away the foulness that has settled on the winds."''</ref>
+
+==Character Information==
+
+===Basic Info===
+{| class="article-table"
+!Location
+!HP
+!Runes
+!Drops
+|-
+|Limgrave
+|1,098
+|2,000
+|[[Stormhawk Axe]] x2
+|-
+|Limgrave 
+(summon vs [[Godrick the Grafted]])
+|3,790
+| -
+| -
+|-
+|[[Liurnia of the Lakes]]
+|1,427
+|2,000
+| Stormhawk Axe x2
+|-
+| Liurnia of the Lakes 
+(summon vs [[Omenkiller]])
+|3,790
+| -
+| -
+|-
+|[[Leyndell, Ashen Capital]] 
+(summon vs [[Godfrey, First Elden Lord]])
+|13,110
+| -
+| -
+|}
+
+===Equipment ===
+{| class="article-table"
+!Right Hand
+!Left Hand
+!Armor
+!Items
+!Spells
+|-
+|Stormhawk Axe +3
+|Stormhawk Axe +3
+|[[Champion's Set]]
+|[[Flask of Crimson Tears]] x1
+| -
+|}
+
+===Quest Items===
+{| class="article-table"
+!Image
+!Item Name 
+
+!Requirements
+|-
+|[[File:Talisman arsenal charm.png|50x50px]]
+|
+[[Arsenal Charm]]
+|Talk to her at the [[Roundtable Hold]] after defeating Godrick the Grafted.
+|-
+|[[File:ER Icon Key Item The Stormhawk King.png|50x50px]]
+|[[The Stormhawk King]]
+|Found in the Chapel of Anticipation. Given to Nepheli in Roundtable Hold to progress her questline.
+|-
+|[[File:ER Icon Key Item Seluvis's Potion.png|50x50px]]
+|[[Seluvis's Potion]]
+|Obtained from Seluvis. Can be given to Nepheli to turn her into a puppet.
+|-
+|[[File:ER Icon smithing stone ancient dragon.png|50x50px]]
+|[[Ancient Dragon Smithing Stone]] x1 
+|Finishing her questline, talk to her at Stormveil Castle's throne room.
+|}
+
+<references group="note" />
+
+==Questline Progression==
+#[[Limgrave]] (Stormhill Shack)
+#*Talk with [[Roderika]], receiving the [[Spirit Jellyfish Ashes]], and give her the [[Chrysalids' Memento]] retrieved from Godrick's grafting grounds in [[Stormveil Castle]] to have her move to the [[Roundtable Hold]]. Otherwise, just entering [[Liurnia of the Lakes]] is enough to trigger this passage and, while the Spirit Jellyfish Ashes will be lost, the [[Golden Seed]] you'd have received at the Hold can instead be found in her spot at the shack.
+#Roundtable Hold 
+#*Talk with [[Sir Gideon Ofnir, the All-Knowing]] and exhaust his dialogues to have him move inside his study guarded by Ensha of the Royal Remains.
+#*Talk with [[Hewg]] selecting '''About Roderika''', then speak to her selecting '''Tell her what the blacksmith said''' and finally return to the smithing master selecting '''About Roderika''' -> '''Would you watch over Roderika?''' -> '''It's what she wants'''. Roderika becoming a Spirit Tuner under Hewg's wing is necessary to complete step #7.
+#Limgrave (Liftside Chamber)
+#*Past the first two Stormhawks, Nepheli can be found in a small room on the path leading to the Secluded Cell [[Sites of Grace|Site of Grace]]. Exhaust her dialogue to unlock her summon sign outside the fog gate of [[Godrick the Grafted]].
+#**''(Optional)'' Summoning her will unlock alternate dialogue in the next step of her questline.
+#Roundtable Hold
+#*Nepheli will be standing just outside Gideon's study. Talk to her to receive the [[Arsenal Charm]].
+#**If you defeated Godrick without speaking to her in the previous step, she will not give the Arsenal Charm.
+#Liurnia of the Lakes ([[Village of the Albinaurics]]) 
+#* Nepheli can be found on the slope leading up to the village. Exhaust her dialogue to unlock her summon sign past the bridge leading to the [[Omenkiller]] Mini-Boss.
+#Liurnia of the Lakes ([[The Four Belfries]])   
+#*Use an [[Imbued Sword Key]] (one is found in the chest near the Site of Grace) at the '''Precipice of Anticipation'''<nowiki/>'s Sending Gate to return to the starting area of the game and, past the [[Grafted Scion]], enter the previously closed door next to the Chapel of Anticipation to reach the rooftop where [[The Stormhawk King]] is found.
+#Roundtable Hold 
+#*With the Omenkiller defeated (regardless of whether you summoned her), she will return to the Roundtable Hold, relocating at the bottom of the stairs near Hewg. Talk to her, then speak with Gideon selecting '''Nepheli's despair''' and return to Nepheli to exhaust her dialogues. At this point, you'll have the following options available:
+#**'''Give Seluvis's Potion''': if you have initiated [[Ranni the Witch]]'s questline at Caria Manor and talked with [[Seluvis|Preceptor Seluvis]], you can administer this tonic to Nepheli, ending her questline prematurely, with [[Nepheli Loux Puppet]] becoming available for purchase from [[Pidia, Carian Servant]].
+#**'''Give The Stormhawk King''': this [[Key Items|Key Item]] will allow her questline to enter its final stage, once exhausted all of her dialogues.
+# Limgrave (Godrick the Grafted)
+#*After defeating [[Morgott, the Omen King]], return to the Godrick the Grafted Site of Grace and exhaust Gatekeeper Gostoc's dialogues, reloadig the area until he disappears from stomping on Godrick's corpse. Gostoc and Nepheli will now be found within the throne room of Stormveil Caste: exhaust her dialogues to receive [[Ancient Dragon Smithing Stone]] x1 and he too will now sell one for 20,000 Runes.
+#**While this also concludes [[Kenneth Haight]]'s questline, without the need to have proceeded through any of the other steps in his questline in order to unlock this step, he is completely optional for Nepheli and Gostoc's questline.
+# [[Leyndell, Ashen Capital]] (Queen's Bed Chamber)
+#*''(Optional)'' Nepheli's summon sign can be found outside the fog gate of [[Godfrey, First Elden Lord]], alongside Shabriri's if the player has followed [[Lightseeker Hyetta|Hyetta]] and [[Bloody Finger Hunter Yura|Yura]]'s questlines.
+
+==Dialogue==
+<tabber>
+EN=
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''English Dialogue''' &nbsp;
+|-
+!When approached in Stormveil Castle
+|-
+|Be proud. You were a fine warrior. 
+|-
+|Your only mistake was your choice of master. 
+|-
+|Let the winds lift you, to a higher place. 
+|-
+!Introduction 
+|-
+|Well, who do we have here? 
+|-
+|Tarnished, are you? Clearly not one of Godrick's lot. 
+|-
+|I am Nepheli Loux. Tarnished and warrior, like you. 
+|-
+|I'm here by decree of my father. 
+|-
+|How utterly repellant this is. 
+|-
+|This "grafting" of Godrick's ill befits a Lord. 
+|-
+|He's tainted the very winds.
+|-
+!If talked to again
+|-
+|If you intend to challenge Godrick, 
+|-
+|I ask you call upon me. 
+|-
+|The winds run foul with his deeds. 
+|-
+|I'm certain father would permit me aid the fight. 
+|-
+!If talked to again
+|-
+|Apologies, but I've idled long enough. 
+|-
+|As fellow Tarnished we must each follow our own guidance. 
+|-
+|Down whatever road takes us to the throne of Elden Lord.
+|-
+!In Roundtable Hold (if summoned against Godrick the Grafted)
+|-
+|You again...
+|-
+|I thought you'd receive a summons to the Roundtable.
+|-
+|Nepheli Loux. We met at Stormveil. 
+|-
+|I'm glad to see you here. I have something for you. 
+|-
+|I found it in Godrick's grafting grounds. 
+|-
+|You defeated him. You should have it. 
+|-
+|Make good use of it. 
+|-
+|I don't intend to make a habit of scavenging corpses.
+|-
+!In Roundtable Hold (if not summoned against Godrick the Grafted)
+|-
+|You again... 
+|-
+|I thought you'd receive a summons to the Roundtable. 
+|-
+|Nepheli Loux. We met at Stormveil. 
+|-
+|I'm glad to see you here. I have something for you. 
+|-
+|I found it in Godrick's grafting grounds. 
+|-
+|You were the one to defeat him, I would hazard? 
+|-
+|Make good use of it. 
+|-
+|I don't intend to make a habit of scavenging corpses. 
+|-
+!In Roundtable Hold (if Godrick the Grafted has not been defeated)
+|-
+|You again... 
+|-
+|You received a summons to the Roundtable? 
+|-
+|Nepheli Loux. We met at Stormveil. 
+|-
+|The pleasure's mine, as a fellow Tarnished, guided by grace to the Roundtable Hold.
+|-
+!In Roundtable Hold (if not talked to in Stormveil Castle) 
+|-
+|Oh, hello. 
+|-
+|I've not seen you here before. 
+|-
+|I am Nepheli Loux. Warrior. 
+|-
+|Here by decree of my father. 
+|-
+|The pleasure's mine, as a fellow Tarnished, guided by grace to the Roundtable Hold.
+|-
+!If talked to again
+|-
+|Ah, yes. 
+|-
+|I wonder if you've met my foster father? 
+|-
+|He's in his study. The room Ensha's guarding just over there. 
+|-
+|If you haven't already, I advise you introduce yourself. 
+|-
+|Father is leader of the Roundtable. 
+|-
+|I'm sure talking to him will be worth your while.
+|-
+!If talked to again
+|-
+|It's about time I headed off. 
+|-
+|I'll see you again, warrior, should the fates deign it.
+|-
+!Attempt to give Seluvis's Potion (before defeating the Omenkiller)
+|-
+|Is that some kind of medicine? 
+|-
+|One that affects the heart, I'd wager. 
+|-
+|If it's what I think, I have no need of it. 
+|-
+|I am a warrior. 
+|-
+|I need no external aid. 
+|-
+|Not to brave the horrors of battle. Nor to bolster my resolve.
+|-
+!In the Village of the Albinaurics 
+|-
+|Oh, it's you... 
+|-
+|Well, what do you make of it? What's happened to this village? 
+|-
+|I witnessed a sight much the same, in my infancy. 
+|-
+|The oppression of the weak. Murder and pillage unchecked. 
+|-
+|A waking nightmare, made by men.
+|-
+!If talked to again
+|-
+|But this time, I'm a woman grown. 
+|-
+|And though the suffering cannot be undone, I can still mete out justice. 
+|-
+|Justice to the oppressors. 
+|-
+|Let the scars I carve remind them. I am Nepheli Loux. Warrior.
+|-
+!In Roundtable Hold (After defeating the Omenkiller)
+|-
+|Ah, you... 
+|-
+|Please, leave me be. 
+|-
+|It's pathetic, I know, but I...need to think.
+|-
+!"I heard from Gideon" (after "Nepheli's despair" dialogue from Gideon) 
+|-
+|...So you know already, do you? 
+|-
+|Right. It's true. My father cast me out. 
+|-
+|For indulging my emotions. Forgetting the mission. Punishment for offing his pawns. 
+|-
+|Father...rather, Lord Gideon has offered me guidance all my life. 
+|-
+|I would have done anything for him, to place him on the throne of Elden Lord. 
+|-
+|And yet I... Though it was not my intent... 
+|-
+|I betrayed him...
+|-
+!If talked to again
+|-
+|I...can no longer trust in father... 
+|-
+|To think he'd order his men to enact such tragedy... 
+|-
+|Where is the justice he purports, in that? 
+|-
+|He once told me that if he became Elden Lord, 
+|-
+|he would never allow the downtrodden to be cheated ever again. 
+|-
+|Was he simply lying to me?
+|-
+!If talked to again 
+|-
+|No, no, no... 
+|-
+|How could I say that? 
+|-
+|Father has always given me his guidance... 
+|-
+|And now...I've lost it... 
+|-
+|...
+|-
+!"Give Seluvis's Potion" (after defeating the Omenkiller)
+|-
+| Medicine, is it? 
+|-
+|Fine. I'll take a dose. Perhaps it'll do me some good. 
+|-
+|... 
+|-
+|It's very sweet...isn't it... 
+|-
+|And very...very... 
+|-
+|...
+|-
+!"Give the Stormhawk King" 
+|-
+|Is that ash? 
+|-
+|I can smell the ancient storm in it... 
+|-
+|My thanks. I'll gladly take it.
+|-
+! If talked to again
+|-
+|I'm...not like Roderika. 
+|-
+|I don't feel the presence of spirits, let alone see them. 
+|-
+|Still, this ash.. 
+|-
+|It reminds me of my first hawk. 
+|-
+|Thank you.
+|-
+!If talked to again
+|-
+|In this ash, I can smell the ancient storm. 
+|-
+|It reminds me of my first hawk.
+|-
+!In Stormveil Castle (After giving The Stormhawk King)
+|-
+|It's been some time. 
+|-
+|I must thank you, for your aid. 
+|-
+|I told father I would be with him no longer. 
+|-
+|I remembered the vow I took when I first became a warrior, so many moons ago. 
+|-
+|This land is much like the one from which I hail. 
+|-
+|I will call upon the storm, to drive away the foulness that has settled on the winds.
+|-
+!If talked to again
+|-
+|Again, I am Nepheli Loux. Warrior. 
+|-
+|Some call me by the title of Lady, but I remain the same woman underneath. 
+|-
+|Though I have now abandoned my former guidance. 
+|-
+|I cannot express how much you've helped me. 
+|-
+|Should you become Elden Lord. 
+|-
+|I would gladly lighten your burden.
+|-
+!If talked to again
+|-
+|Farewell, fellow warrior. 
+|-
+|I will remain, to summon the storm. 
+|-
+|But your guidance, and your fight... 
+|-
+|Surely lie elsewhere.
+|-
+!If talked to again
+|-
+|I will remain, to summon the storm. 
+|-
+|But your guidance, and your fight... 
+|-
+|Surely lie elsewhere.
+|-
+!If attacked
+|-
+|What do you intend? 
+|-
+|Such conduct ill befits a warrior.
+|-
+!If turned hostile
+|-
+|I see. You are but a simple villain. 
+|-
+|Let the scars remind you; this lesson comes from Nepheli Loux!
+|-
+!If the player is killed
+|-
+|You wouldn't even register as a threat to father. 
+|-
+|Hurry up and die
+|-
+!Death
+|-
+|Father... I am slain. 
+|-
+|Please...become Elden Lord...
+|}
+
+|-|JP=
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''Japanese Dialogue''' &nbsp;
+|-
+!When approached in Stormveil Castle
+|-
+|誇れ。お前は、よい戦士だった
+|-
+|ただ主を、誤っただけだ
+|-
+|…風と共に逝くがよい。遥かなる頂に
+|-
+!Introduction 
+|-
+|…ほう、お前は…
+|-
+|...
+|-
+|褪せ人か。ゴドリックの一味では、ないようだな
+|-
+|私はネフェリ・ルー。お前と同じ褪せ人、戦士だ
+|-
+|義父の命により、ここにいる
+|-
+|…それにしても、酷いものだ
+|-
+|ゴドリックめ、接ぎなどと、君主の所業じゃあない
+|-
+|風が汚れてしまっている
+|-
+!If talked to again
+|-
+|…もしお前が、ゴドリックに挑むのなら
+|-
+|その時は、私を呼ぶがよい
+|-
+|…あれは風を汚しすぎる
+|-
+|助力くらいは、きっと義父も許してくれるだろう
+|-
+!If talked to again
+|-
+|すまん、少し喋りすぎたな
+|-
+|互いに褪せ人、己が導きを信じ行くとしよう
+|-
+|そしていつか、エルデの王座に
+|-
+!In Roundtable Hold (if summoned against Godrick the Grafted)
+|-
+|…ほう、お前は…
+|-
+|やはり、円卓に招かれたのだな
+|-
+|ネフェリ・ルー。ストームヴィル以来だな
+|-
+|会えてよかった。渡したいものがあるんだ
+|-
+|ゴドリックの接ぎ場で見つけたものでな
+|-
+|あれを倒した、お前のものだ
+|-
+|…拒まないでくれよ
+|-
+|私は、戦場漁りにはなりたくない
+|-
+!In Roundtable Hold (if not summoned against Godrick the Grafted)
+|-
+|…ほう、お前は…
+|-
+|やはり、円卓に招かれたのだな
+|-
+|ネフェリ・ルー。ストームヴィル以来だな
+|-
+|会えてよかった。渡したいものがあるんだ
+|-
+|ゴドリックの接ぎ場で見つけたものでな
+|-
+|あれを倒したのは、お前なんだろう？ 
+|-
+|…拒まないでくれよ
+|-
+|私は、戦場漁りにはなりたくない 
+|-
+!In Roundtable Hold (if Godrick the Grafted has not been defeated)
+|-
+|…ほう、お前は…
+|-
+|円卓に招かれたのだな
+|-
+|ネフェリ・ルー。ストームヴィル以来だな
+|-
+|同じ、円卓に導かれた褪せ人として、よろしく頼む
+|-
+!In Roundtable Hold (if not talked to in Stormveil Castle) 
+|-
+|…ほう、お前は…
+|-
+|初めて見る顔だな
+|-
+|私はネフェリ・ルー。戦士だ
+|-
+|義父の命により、ここにいる
+|-
+|同じ、円卓に導かれた褪せ人として、よろしく頼む
+|-
+!If talked to again
+|-
+|…ああ、そうだ 
+|-
+|義父には、もう会ったのか？
+|-
+|彼は今、書斎にいる。すぐそこの、エンシャ殿の見張る扉だ
+|-
+|もしまだなら、会っていくといい
+|-
+|義父は、円卓の指導者だ
+|-
+|きっと、よい話をしてくれるだろう
+|-
+!If talked to again
+|-
+|…さて、私はそろそろ行く
+|-
+|縁があればまた会おう、戦士よ
+|-
+!Attempt to give Seluvis's Potion (before defeating the Omenkiller)
+|-
+|…それは、何かの薬か？
+|-
+|どうやら、心に作用する類のようだな
+|-
+|だったら、私には不要だ 
+|-
+|ネフェリ・ルーは戦士だ
+|-
+|戦いの恐れも、一時の迷いも
+|-
+|すべて私自身で、受け止めることにしている
+|-
+|''Note: 心 means can mean "heart", but can also mean "spirit" or "mind."''
+|-
+!In the Village of the Albinaurics 
+|-
+|…ああ、お前だったか
+|-
+|...
+|-
+|お前は、どう見る？この村の惨状を
+|-
+|…幼き日、同じ光景を見たことがある
+|-
+|弱き者たちの蹂躙、略奪、殺戮を
+|-
+|…人の世の悪夢を
+|-
+!If talked to again
+|-
+|…だが私はもう、あの頃の幼子ではない
+|-
+|時遅しとはいえ、せめて報いをくれてやろう
+|-
+|…蹂躙の主たちにな
+|-
+|刻んでやる。ネフェリ・ルーは戦士だ
+|-
+!In Roundtable Hold (After defeating the Omenkiller)
+|-
+|…ああ、お前か
+|-
+|すまんが、一人にしてくれないか
+|-
+|情けないことだが、心が乱れているんだ
+|-
+!"I heard from Gideon" (after "Nepheli's despair" dialogue from Gideon) 
+|-
+|…聞いていたのか
+|-
+|ああ、そうだ。私は義父に捨てられたのだ
+|-
+|感傷に溺れ、命を忘れ…、彼の手駒を損なった、罰としてな
+|-
+|…義父は、ギデオン卿は、ずっと私の導きだった
+|-
+|彼がエルデの王になるために、何でもするつもりだった
+|-
+|それなのに、私は…
+|-
+|彼を裏切ってしまった
+|-
+!If talked to again
+|-
+|…そして私はもう、義父を信じきれずにいるのだ 
+|-
+|あの者たちが、義父の命であの惨劇を起こしたのなら
+|-
+|彼の正義はどこにある？ 
+|-
+|義父は言っていた。彼がエルデの王になれば 
+|-
+|もう二度と、弱き者が奪われぬ治世を敷くと
+|-
+|あの言葉は偽りだったのか？
+|-
+!If talked to again 
+|-
+|…ああ、違う、違うんだ
+|-
+|忘れてくれ
+|-
+|義父は、私の導きなのだ
+|-
+|そして私は、それを失ったのだ…
+|-
+|...
+|-
+!"Give Seluvis's Potion" (after defeating the Omenkiller)
+|-
+|…それは、薬か？
+|-
+|ああ、今の私には、相応しいかもしれんな
+|-
+|... 
+|-
+|…こんなにも、甘いものなのだな
+|-
+|それに、とても…
+|-
+|...
+|-
+!"Give the Stormhawk King" 
+|-
+|…それは、遺灰か？
+|-
+|古い、嵐の匂いがするのだな
+|-
+|ありがとう。受け取らせてくれ
+|-
+! If talked to again
+|-
+|…私は、ローデリカとは違う
+|-
+|霊を視ることも、感じることもできぬ
+|-
+|それでも、この遺灰は
+|-
+|…最初の鷹を思い出す
+|-
+|ありがとう
+|-
+!If talked to again
+|-
+|…この遺灰は、古い嵐の匂いがする
+|-
+|…最初の鷹を思い出す
+|-
+!In Stormveil Castle (After giving The Stormhawk King)
+|-
+|…久しぶりだな
+|-
+|あの時は、世話になった
+|-
+|ああ、義父には別れを告げてきたよ
+|-
+|思い出したのだ。遥か昔、戦士となった時の誓いを
+|-
+|…この地は、故郷に似ていてな
+|-
+|嵐を呼び、吹き飛ばしたいのだ。風の汚れを
+|-
+!If talked to again
+|-
+|改めて、ネフェリ・ルー。戦士だ
+|-
+|王と呼ぶ者もいるが、私は何も変わっていない
+|-
+|ただ、導きを捨てただけだ
+|-
+|…お前には、感謝している
+|-
+|もしお前が、エルデの王となったなら
+|-
+|私は、喜んでその一翼となろう
+|-
+!If talked to again
+|-
+|…さらばだ
+|-
+|私はここで、嵐を呼ぶ
+|-
+|だが、お前の導きは、戦いは
+|-
+|…ここにはないはずだ
+|-
+!If talked to again
+|-
+|私はここで、嵐を呼ぶ
+|-
+|だが、お前の導きは、戦いは
+|-
+|…ここにはないはずだ
+|-
+!If attacked
+|-
+|…何のつもりだ？
+|-
+|これは、戦士の振舞いではない
+|-
+!If turned hostile
+|-
+|…なるほど、凶賊の類だったか
+|-
+|ならば、刻んでやる。ネフェリ・ルーが
+|-
+!If the player is killed
+|-
+|…お前など、義父の手を煩わせる価値もない
+|-
+|死んでゆけ
+|-
+!Death
+|-
+|…義父よ。私は、敗れました
+|-
+|ルデの王に、おなりください…
+|}
+</tabber>
+
+==Notes==
+* Nepheli Loux's name implies that she is related to [[Godfrey]], who's name following his banishment from the Lands Between is [[Hoarah Loux]]. This connection is also supported by Kenneth Haight's decision to appoint her as the new lord of Limgrave, following his proclamation to find someone of the "proper lineage".
+
+==Gallery==
+<gallery position="center" spacing="small">
+ER NPC Nepheli (Stormveil) (9.16).png|Nepheli Loux, Warrior, at Stormveil Castle
+Eldenringnepheli.jpg|Nepheli Loux, Warrior
+
+ER Character Face Nepheli Loux, Warrior.png|Nepheli Loux's face
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Characters}}
+
+[[Category:Characters]]
+[[Category:NPC]]
+[[Category:Cooperators]]
+[[Category:Tarnished]]
+
+[[ru:Нефели Лукс]]

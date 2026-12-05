@@ -1,0 +1,111 @@
+{{Infobox legacy dungeon
+|image=ER Leyndell, Royal Capital.png
+|region=[[Altus Plateau]]
+|bosses=[[Godfrey, First Elden Lord]]<br/>[[Morgott, the Omen King]]
+|optional=No}}{{for|the area later in the game|Leyndell, Ashen Capital}}
+{{Quote|text= Journey to the capital Leyndell, to the east of the Altus Plateau, at the foot of the Erdtree. The Two Fingers will deny your passage no longer. You may be our best hope. Find your way to the Elden Ring.|speaker=Gideon Ofnir}}
+
+'''Leyndell, Royal Capital''' is a [[Legacy Dungeons|legacy dungeon]] on the [[Altus Plateau]] in {{ER}}. This area is revealed on the map by collecting [[Map Leyndell, Royal Capital|Map: Leyndell, Royal Capital]].
+
+==Overview==
+[[File:ER Legacy Dungeon Map Leyndell, Royal Capital.jpg|thumb|Map of Leyndell]]
+Leyndell, Royal Capital sits at the foot of the [[Erdtree]] on [[Altus Plateau]]. It is connected to the [[Capital Outskirts]], [[Forbidden Lands]], and [[Subterranean Shunning-Grounds]]. The city is enclosed by double ramparts,<ref>[[Map Leyndell, Royal Capital]]</ref> with the city proper contained within the inner wall. The current lord of Leyndell is [[Morgott, the Omen King|Morgott the Grace-Given]],<ref>[[Sir Gideon Ofnir, the All-Knowing]]: ''"Morgott the Grace-Given is Lord of Leyndell, the capital city."''</ref> a [[Demigods|Demigod]] of the Golden Lineage,<ref>[[Morgott's Great Rune]]</ref> who took it upon himself to become the Erdtree's protector, despite being born a graceless [[Omen (Lore)|Omen]].<ref>[[Remembrance of the Omen King]]</ref>
+
+Long ago, the city was assaulted by the colossal [[Ancient Dragon]] [[Ancient Dragon Gransax|Gransax]]- the only time in recorded history that Leyndell's walls have fallen. This marked the dawn of the [[War of the Ancient Dragons]].<ref>[[Bolt of Gransax]]</ref> The bloody conflict came to an end when [[Godwyn the Golden]] befriended the dread [[Lichdragon Fortissax|Fortissax]],<ref>[[Sword Monuments|Sword Monument]]: ''"The Routing of the Ancient Dragons Godwyn the Golden fought to the last, Earning the friendship of dread Fortissax"''</ref> an event which gave rise to the capital's [[Ancient Dragon Cult]].<ref>[[Lightning Spear]]</ref> Gransax's corpse can still be found towering over much of the city.
+
+The [[Fortified Manor]], in the southwestern portion of the city, is a perfect likeness of the [[Roundtable Hold]]. In its heyday, the manor was the headquarters of the [[Two Fingers]] and the warriors of [[Elden Lord]] [[Godfrey, First Elden Lord|Godfrey]].<ref>[[Coded Sword]]</ref> Unlike the [[Table of Lost Grace]], where [[Tarnished]] champions gather, the Fortified Manor is completely abandoned.
+
+Far below the city is the [[Subterranean Shunning-Grounds]], a network of sewers and waterways inhabited by the [[Omen (Enemy)|Omen]]. The [[Leyndell Catacombs]] also branch off from this underground realm. Even further below lies the [[Cathedral of the Forsaken]], where the [[Great Caravan]] of [[nomad]]ic [[Nomadic Merchants|merchants]] were entombed so as to bury the [[Madness]] that followed them.<ref>[[Nomad Ashes]]</ref> In their underground prison they chanted a curse of despair, summoning the [[Frenzied Flame]].<ref>[[Nomadic Merchant's Finery]]</ref>
+
+The [[Elden Throne]] sits beneath the Erdtree, in the south-eastern area of the city. It is here that Morgott stands guard, determined to protect the Erdtree from would-be champions.
+
+==Locations==
+Leyndell contains the following [[Landmarks]] and [[Locations]]:
+
+<Gallery>
+Eldenringftfmanor.jpg|[[Fortified Manor]]
+ER Location Royal Colosseum.png|[[Royal Colosseum]]|link=Royal Colosseum
+</Gallery>
+
+===[[Sites of Grace]]===
+<!-- Graces have been sectioned and listed in the order given to them by the game's "Sites of Grace" list found on the map screen.-->
+<Gallery>
+ER Site of Grace Erdtree Sanctuary.png|[[Erdtree Sanctuary]]
+ER Site of Grace East Capital Rampart.png|[[East Capital Rampart]]
+ER Site of Grace Lower Capital Church.png|[[Lower Capital Church]]
+ER Site of Grace Avenue Balcony.png|[[Avenue Balcony]]
+ER Site of Grace West Capital Rampart.png|[[West Capital Rampart]]
+
+ER Site of Grace Queen's Bedchamber.png|[[Queen's Bedchamber]]
+ER Site of Grace Fortified Manor, First Floor.png|[[Fortified Manor, First Floor]]
+ER Site of Grace Divine Bridge.png|[[Divine Bridge]]
+ER Site of Grace Elden Throne.png|[[Elden Throne]]
+
+</Gallery>
+
+==Enemies==
+*[[Abductor Virgin]]
+*[[First-Generation_Albinauric#Black Dumpling|Black Dumpling Albinauric]]
+*[[Erdtree Guardian]]
+*[[Leyndell Foot Soldier]] 
+*[[Leyndell Soldier]]
+*[[Leyndell Knight]] 
+*[[Noble Page]]
+*[[Fingercreeper]]
+*[[Misbegotten]]
+*[[Misbegotten Warrior]]
+*[[Omenkiller]]
+*[[Oracle Envoy]]
+*[[Putrid Corpse]]
+*[[Rat]]
+*[[Ravaged Gargoyle]]
+
+==Bosses==
+*[[Godfrey, First Elden Lord]] <small>(phantom)</small>
+*[[Morgott, the Omen King]]
+*[[Crucible Tree Knight]] <small>(unmarked)</small>
+*[[Erdtree Avatar]] <small>(unmarked)</small>
+*[[Guardian Golem]] <small>(unmarked)</small>
+*[[Ulcerated Tree Spirit]] <small>(unmarked)</small>
+
+==Characters== 
+* [[Boc the Seamster]] <small>(optional)</small>
+* [[Melina]]
+* [[Morgott, the Omen King]]
+
+==Notable Loot==
+
+==Materials==
+
+==Walkthrough==
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Site of Grace Avenue Balcony 1.png|[[Avenue Balcony]]
+ER Site of Grace Erdtree Sanctuary 1.png|[[Erdtree Sanctuary]]
+ER Site of Grace Erdtree Sanctuary 2.png|Erdtree Sanctuary
+ER Site of Grace Queen's Bedchamber 1.png|[[Queen's Bedchamber]]
+Leyndell Royal Capital Queen s Bedchamber - MENU Load 00013 PS5- compressed.png|Queen's Bedchamber [[loading screen]]
+Leyndell Coffin Carriage 1.jpg|A [[Great Coffin]] left on the road going from Leyndell to the Forbidden Lands (1).
+Leyndell Coffin Carriage 2.jpg|A Great Coffin left on the road going from Leyndell to the Forbidden Lands (2).
+Leyndell Coffin Carriage 3.jpg|A Great Coffin left on the road going from Leyndell to the Forbidden Lands (3).
+Elevator Leyndell Forbidden Lands 1.jpg|The elevator leading from Leyndell's walls to the Forbidden Lands (1). 
+Elevator Leyndell Forbidden Lands 2.jpg|The elevator leading from Leyndell's walls to the Forbidden Lands (2). 
+Elevator Leyndell Forbidden Lands 3.jpg|Statue on the elevator leading from Leyndell's walls to the Forbidden Lands (3). 
+Painting-AET220 123 a9.png|[[Paintings (gallery)|Painting]] of Leyndell bathed in gold
+ER Misc Leyndell Ancient Dynasty Rug.png|[[Bearded Ancient Dynasty Statue|Bald elders]] on a rug found at Leyndell, Royal Capital
+ER Misc Leyndell Ancient Dynasty Screen.png|Bald elders on a folding screen at Leyndell, Royal Capital
+</gallery>
+
+==References==
+{{Reflist|2}}
+
+{{missing data|loot}}
+{{stub|first and second defense of Leyndell, Night of Black Knives}}
+{{Navbox Locations|Altus Plateau}}
+
+[[Category:Locations]]
+[[Category:Subregions]]
+[[Category:Legacy Dungeons]]
+
+[[ru:Лейнделл, столица королевства]]

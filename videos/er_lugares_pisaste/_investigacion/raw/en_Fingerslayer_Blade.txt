@@ -1,0 +1,64 @@
+{{Infobox Item
+ | type         = Key Item
+ | sub_type     = 
+ | title        = Fingerslayer Blade
+ | japanese     = 指殺しの刃<br/>(Yubigoroshi no Yaiba)
+ | image        = ER Icon Key Item Fingerslayer Blade.png
+ | max_held     = 1
+ | item_effect  = Hidden treasure of the Eternal City of Nokron
+ | obtained     = Chest: [[Nokron, Eternal City]]
+}}
+
+The '''Fingerslayer Blade''' is a [[Key Items|Key Item]] in {{ER}}. It is part of [[Ranni the Witch]]'s questline.
+
+==Description==
+{{Description
+ | EN_line1 = The hidden treasure of the [[Eternal Cities|Eternal City]] of [[Nokron]]; a blade said to have been born of a [[Gods|corpse]].
+ | EN_line2 = This blood-drenched fetish is proof of the [[Metyr, Mother of Fingers|high treason]] committed by the Eternal City and symbolizes its [[Astel, Naturalborn of the Void|downfall]].
+ | EN_line3 = Cannot be wielded by those without a [[fate]], but is said to be able to harm the [[Greater Will]] and its [[Two Fingers|vassals]].
+
+ | JP_line1 = 永遠の都、ノクローンの秘宝<br/>遺体から生まれたとされる刃
+ | JP_line2 = 永遠の都の大逆の証であり<br/>その滅びを象徴する、血濡れた呪物
+ | JP_line3 = 運命なき者には振るうことはできず<br/>大いなる意志と、その使いたちを<br/>傷つけることができるという
+}}
+
+==Effects==
+* The {{PAGENAME}} must be given to [[Ranni the Witch]] at [[Ranni's Rise]] to advance her questline.
+* In exchange, Ranni will reward the player with the [[Carian Inverted Statue]], which opens the path from the [[Carian Study Hall]] to the [[Divine Tower of Liurnia]].
+* Grants access to the [[Cursemark of Death]] and the [[Stargazer Heirloom]].
+
+==Acquisition==
+'''Location''': [[Night's Sacred Ground]]
+* The {{PAGENAME}} is found inside a treasure chest at the base of the [[Chair-Crypt]] in [[Nokron, Eternal City]]. The chest is guarded by a [[Mimic Troll]] and multiple [[Silver Tear|Silver Mimic Tears]].
+* The locked Nox treasure chest containing the {{PAGENAME}} only opens for [[Ranni's Followers|Ranni's followers]]. "'''You are not destined to open this'''" displays if the [[the Tarnished (Protagonist)|player]] tries to open it before agreeing to serve [[Ranni the Witch]] at [[Ranni's Rise]].
+* Nokron, the upper Eternal City section of the Siofra River, becomes accessible after defeating [[Starscourge Radahn]] at the [[Wailing Dunes]]. The death of the Red Lion General releases certain [[stars]] from his [[Gravity Sorcery|gravitational]] grip, resuming [[fate]]s held in stasis since the [[Starscourge Conflict]]. A falling star crashes to the earth in [[Limgrave]], setting Ranni's [[Empyrean]] destiny back into motion. The [[Starfall Crater|starfall crater]] enables passage to the long-lost Eternal City.
+
+==Notes==
+* The misshapen {{PAGENAME}} has a [[spiral]]ing, [[Crescent Moon|crescent]]-shaped<!--Bandit's Curved Sword--> blade that faintly glows at its tip. Its crossguard bends in a downward arch, similar to the [[Rune of Death]].
+* It strongly resembles the [[Sacred Relic Sword]] fashioned from the extracted remains of [[Radagon of the Golden Order]],<ref>[[Sacred Relic Sword]]: ''"Sword wrought from the remains of a god who should have lived a life eternal."''</ref> suggesting it was once a [[vessel]] that held the [[Elden Ring (concept)|Elden Ring]].
+** As per its reveal, only the [[Elden Beast]] can transform [[gods]] into [[armaments]].
+** The {{PAGENAME}} is unlikely to originate from among the known cast.
+* [[Nox]] conspirators who wore [[Nox Mirrorhelm]]s wielded the Fingerslayer Blade,<ref name="Nox Mirrorhelm">[[Nox Mirrorhelm]]: ''"Helm fashioned from a crystal looking-glass. One among the Eternal City's ritual implements. Easily broken and weak against striking attacks. Worn by those committed to high treason, it wards off the intervention of the Greater Will and its vassal Fingers."''</ref> likely against [[Metyr, Mother of Fingers]], the daughter of the [[Greater Will]] who retreated beneath the [[Cathedral of Manus Metyr]].<ref name="Ringed Finger">[[Ringed Finger]]: ''"Bludgeon made of an enormous finger sheathed in several heavy rings. Thought to have been cut from an ancestor of the Fingercreeper. Some life yet remains in this legacy of an ancient act of blasphemy, as evidenced by the barely perceptible warmth it still exudes."''</ref><ref name="Remembrance of the Mother of Fingers">[[Remembrance of the Mother of Fingers]]: ''"The mother of all Two Fingers and Fingercreepers was in turn a magnificently gleaming daughter of the Greater Will, and the first shooting star to fall upon the Lands Between."''</ref> This act triggered the invasion of [[Astel]] and the downfall of the [[Eternal Cities]].<ref name="Nightmaiden's Twin Crown">[[Night Maiden Twin Crown]]: ''"Long ago, the Nox invoked the ire of the Greater Will, and were banished deep underground. Now they live under a false night sky, in eternal anticipation of their liege. Of the coming age of the stars. And their Lord of Night."''</ref>
+* Later, [[Ranni the Witch]] can use the {{PAGENAME}} against her [[Two Fingers]], hidden beneath the [[Cathedral of Manus Celes]].
+* The {{PAGENAME}}, an item with which treacherous [[War Counselor Iji]] is well-versed, is guarded by a [[Troll]].<ref name="Iji's Mirrorhelm">[[Iji's Mirrorhelm]]: ''"Helm fashioned from a crystal looking-glass, said to have never left War Counselor Iji's head. Easily broken and weak against striking attacks. Worn by those committed to high treason, it wards off the intervention of the Greater Will and its vassal Fingers. Iji was afraid. Terrified of his own treachery."''</ref><ref name="Sword Monument">[[Sword Monument]]: ''"The War against the Giants / Champions battle, trolls betray / Fire vanquished, the era of the Erdtree begins"''</ref>
+
+==Gallery==
+{{image needed|treasure chest containing Fingerslayer Blade}}
+<gallery position=center spacing=small>
+ER Enemy Mimic Tear Troll.png|The [[Mimic Troll]] is the last line of defense
+ER.Ranni Quest cutscene 1.jpg|The Fingerslayer Blade can kill [[Two Fingers]]
+</gallery>
+
+==See also==<!--
+* [[Fell God]], an evil, malformed [[Giants' Flame|fire]] deity associated with the [[sun]].<ref name="As Sure as Night Follows Day">[[Melina]]: ''"Should you rise, as the Lord of Chaos, I will kill you, as sure as night follows day. Such is my duty, for allowing you the strength of runes. Goodbye, my companion."''</ref>-->
+* [[Iji's Mirrorhelm]] – Another instrument of high treason.
+* [[Night]] — The [[Outer God]]
+* [[Ringed Finger]] – Another relic of high treason.
+* [[Sword of Milos]] – Another weapon made from a corpse.
+
+==References==
+{{Reflist|2}}
+{{Navbox Key Items}}
+[[Category:Key Items]]
+
+[[ru:Клинок убийцы Пальцев]]

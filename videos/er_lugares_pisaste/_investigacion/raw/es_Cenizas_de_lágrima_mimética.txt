@@ -1,0 +1,49 @@
+{{Objeto
+| titulo             = 
+| imagen             = Cenizas de lágrima mimética.png
+| leyenda            = 
+| tipo               = cenizas
+| peso               = 
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste ps           = 660
+| ranuras            = 
+| afinidad           = 
+| efecto objeto      = Invoca el espíritu de una lágrima mimética
+| obtenido           = 
+| precio compra      = 
+| precio venta       = 
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 
+| fe req             = 
+| arc req            = 
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+'''{{PAGENAME}}''' es un espíritu legendario invocable en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=Restos cenicientos legendarios.<br />Úsalos para invocar al espíritu de una lágrima mimética.<br />La invocación consume PS en vez de PC.
+
+El espíritu adquiere la forma de quien lo invoca para luchar a su vera, pero su mimetismo no llega a imitar la voluntad de dicha persona.<br />Las lágrimas miméticas son el resultado del intento de la Ciudad Eterna de forjar a un señor.
+}}
+
+==Obtención==
+[[Nokron, Ciudad Eterna]]: Se encuentra dentro de un cofre en la [[Tierra sacra de la Noche]], en una sala bloqueada por una estatua de diablillo que requiere una [[Llave de espada pétrea]].
+
+[[Categoría:Cenizas de espíritus]]
+[[Categoría:Restos cenicientos legendarios]]

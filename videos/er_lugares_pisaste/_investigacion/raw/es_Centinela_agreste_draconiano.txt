@@ -1,0 +1,101 @@
+{{Jefe
+|titulo       = 
+|japones      = 
+|imagen       = Centinela agreste draconiano.png
+|alias        = 
+|rol          = 
+|raza         = 
+|localizacion = [[Afueras de la capital]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = 
+|tipo         = ENEMIGO
+|ps           = 8.398
+|runas        = 50.000
+|suelta       = [[Gran garra de dragón]]
+[[Escudo de garra de dragón]]
+}}
+El '''{{PAGENAME}}''' es un jefe y un enemigo único en ''[[Elden Ring]]''.
+
+==Descripción==
+Enorme caballero vestido con una armadura dorada que monta un caballo y posee magia dracónica.
+
+==Trasfondo==
+Tras el ataque del gran dragón antiguo Gransax, los [[Centinela agreste|centinelas]] tuvieron una revelación. La única forma de proteger el [[Árbol Áureo]] era convirtiéndose ellos mismos en dragones.<ref>Descripción de la [[Armadura deforme dragontina]].</ref>
+
+==Información del jefe==
+===Localización===
+Se encuentra en las [[Afueras de la capital]], bloqueando la entrada a [[Leyndell, capital del Reino]].
+
+===Invocaciones===
+*[[Millicent]]: Para poder invocarla debes entregarle la [[Prótesis de la valquiria]] del [[El Castillo Sombrío|Castillo Sombrío]] y luego derrotar al [[Apóstol sacrodermo]] en [[Dominula, la aldea del molinar]].
+*Tragoth: En el camino cuesta abajo desde la efigie de Márika.
+
+===Resistencias===
+{{Resistencias2
+|posición = 80
+|veneno = 345
+|putrefacción roja = 345
+|hemorragia = 565
+|congelación = 565
+|sueño = 345
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 10
+|golpe = 10
+|tajo = 35
+|perforación = 10
+|magia = 20
+|fuego = 40
+|rayo = 40
+|sagrado = 20
+}}
+
+==Enemigo normal==
+{{Enemigo
+|titulo       = {{PAGENAME}}<br />(Farum Azula, la ciudad en ruinas)
+|japones      = 
+|imagen       = Centinela agreste draconiano (Farum Azula).png
+|localizacion = [[Farum Azula, la ciudad en ruinas]]
+|ps           = 13.362
+|runas        = 28.080
+|suelta       = [[Casco deforme dragontino]]
+[[Armadura deforme dragontina]]<br>
+[[Guanteletes deformes dragontinos]]<br>
+[[Grebas deformes dragontinas]]
+}}
+===Información===
+Se encuentra en el Gran Puente de [[Farum Azula, la ciudad en ruinas|Farum Azula]], justo antes de la niebla que conduce hacia [[Maliketh, la Hoja Negra]]. Este enemigo no reaparecerá después de ser derrotado.
+
+===Resistencias===
+{{Resistencias2
+|posición = 80
+|veneno = 345
+|putrefacción roja = 345
+|hemorragia = 565
+|congelación = 565
+|sueño = 345
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 10
+|golpe = 10
+|tajo = 35
+|perforación = 10
+|magia = 20
+|fuego = 40
+|rayo = 40
+|sagrado = 20
+}}
+
+{{Clear}}
+==Véase también==
+*[[Centinela agreste]]
+
+==Referencias==
+
+[[Categoría:Jefes]]
+[[Categoría:Criaturas y enemigos]]

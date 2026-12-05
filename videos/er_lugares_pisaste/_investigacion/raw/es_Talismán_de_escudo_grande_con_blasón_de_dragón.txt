@@ -1,0 +1,52 @@
+{{Objeto
+| titulo             = 
+| imagen             = Talismán de escudo grande con blasón de dragón.png
+| leyenda            = 
+| tipo               = talisman
+| peso               = 0.8
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste pc           = 
+| ranuras            = 
+| afinidad           = 
+| efecto objeto      = Aumenta drásticamente la negación de daños físicos
+| obtenido           = 
+| precio compra      = 
+| precio venta       = 100
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 
+| fe req             = 
+| arc req            = 
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+El '''{{PAGENAME}}''' es un talismán en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=Talismán legendario de hierro forjado en el que aparece un enorme dragón antiguo.<br />Aumenta drásticamente la negación de daños físicos.
+
+Los dragones antiguos, que gobernaban en la era prehistórica anterior al Árbol Áureo, protegieron a su señor como muros de piedra vivientes.<br />Y por ello la forma del dragón se ha convertido en un símbolo de todos los tipos de protección.
+}}
+
+==Obtención==
+Se encuentra dentro de un cofre en [[Elphael, tutor del Árbol Hierático]]. Desde el '''Desaguadero''', dirígete hacia el este y recorre las raíces de los árboles, las ramas y los contrafuertes para llegar al techo de la iglesia cercana, que está llena de [[Ancestro de la putrefacción|alimañas]]. Déjate caer por un agujero en el techo y dirígete hacia el suroeste a lo largo de las vigas para llegar a una plataforma superior donde está ubicado el cofre.
+
+==Efecto==
+Aumenta drásticamente la negación de daños físicos (20%).
+
+[[Categoría:Talismanes]]
+[[Categoría:Talismanes legendarios]]

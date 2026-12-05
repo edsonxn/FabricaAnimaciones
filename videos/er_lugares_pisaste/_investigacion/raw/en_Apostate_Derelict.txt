@@ -1,0 +1,75 @@
+{{Infobox_Location
+|title    = Apostate Derelict
+|japanese =
+|aka      =
+
+|image    = ER Apostate Derelict.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Church
+|region   = [[Consecrated Snowfield]]
+|location =
+|owner    = [[Albinaurics]]
+}}
+{{Quote
+ | citation = 
+ | speaker  = 
+ | text     = 
+}}
+
+The '''{{PAGENAME}}''' is a [[location]] and [[Site of Grace]] in {{ER}}.
+
+==Overview==
+A ruined [[church]] at the northernmost point of [[Consecrated Snowfield]], beyond the [[Wandering Mausoleums|Wandering Mausoleum]]. A towering [[Albinauric]] woman can be found within- finding her marks the end of [[Latenna the Albinauric|Latenna]]'s quest.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Apostate Derelict  = 
+
+{{Infobox Location
+
+|title =  Apostate Derelict
+|image =  ER Site of Grace Apostate Derelict.png
+
+}}
+
+Found inside the church.
+
+</tabber>
+
+==NPCs==
+*[[Phillia, Towering Little Sister]]
+==Enemies==
+*[[Spirit Jellyfish]]
+==Notable Loot==
+*[[Somber Smithing Stone 9]]
+*[[Somber Ancient Dragon Smithing Stone]] (given by Latenna after finishing her questline)
+*[[Silver Mirrorshield]]
+==Crafting Materials==
+*[[Rimed Rowa]]
+*[[Trina's Lily]]
+*[[Rimed Crystal Bud]]
+
+==Notes==
+* 
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Map Icon Church.png|Apostate Derelict map icon
+</gallery>
+
+==See Also==
+* [[Slumbering Wolf's Shack]]
+
+{{Navbox Locations|Mountaintops of the Giants}}
+{{Navbox Sites of Grace}}
+
+[[Category:Locations]]
+[[Category:Sites of Grace]]
+[[Category:Churches]]
+
+[[ru:Руины вероотступников]]

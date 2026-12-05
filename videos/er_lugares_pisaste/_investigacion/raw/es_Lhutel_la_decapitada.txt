@@ -1,0 +1,61 @@
+{{Objeto
+| titulo             = 
+| imagen             = Lhutel la decapitada.png
+| leyenda            = 
+| tipo               = cenizas
+| peso               = 
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste pc           = 104
+| ranuras            = 
+| afinidad           = 
+| efecto objeto      = Invoca el espíritu de Lhutel la decapitada
+| obtenido           = 
+| precio compra      = 
+| precio venta       = 
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 
+| fe req             = 
+| arc req            = 
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+'''{{PAGENAME}}''' es un espíritu legendario invocable en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=Restos cenicientos en los que aún habitan espíritus. Úsalos para invocar el espíritu de Lhutel la decapitada.
+
+Este es el espíritu de una caballera desprovista de cabeza que dirige a los soldados del mausoleo.Es portadora de una lanza imbuida en Muerte y arroja jabalinas espectrales a sus enemigos.
+
+Lhutel sacrificó su vida para poder seguir protegiendo a los semidioses carentes de alma tras su muerte. Al revivir, fue recibida como toda una heroína de vuelta al Árbol Áureo.
+|EN=Legendary ashen remains. Use to summon the spirit of Lhutel the Headless.
+
+Spirit of a headless knight who leads the mausoleum soldiers. Wields a lance enrobed in Death and hurls spectral lances at foes.
+
+Lhutel sacrificed her life so that in Death she could continue to protect a soulless demigod until their revival, earning her the hero's honor of Erdtree Burial. 
+|JP=「伝説の遺灰」のひとつ首無し騎士、ルーテルの霊体を召喚する
+
+霊廟兵の長となる、首のない騎士の霊体 死を纏う槍を振るい、幻影の槍を投じる
+
+ルーテルが殉死し、守り続けた 魂無きデミゴッドが再誕した時 彼女は英雄として、還樹を賜った
+}}
+
+==Obtención==
+Recompensa por derrotar al jefe [[Sombra de cementerio]] en las [[Catacumbas de la necrohondonada]].
+
+[[Categoría:Cenizas de espíritus]]
+[[Categoría:Restos cenicientos legendarios]]

@@ -1,0 +1,109 @@
+[[File:ER Custom Icon Dragon Communion.png|thumb]]{{for|the spells|Dragon Communion Incantations|the object|Dragon Communion Altar}}
+{{Quote
+| citation = Dragon Heart
+| text     = An offering used in the Dragon Communion. Consume a dragon's heart at the altar to make its power yours. While a terrible and savage-looking thing, the heart has a peculiar beauty to it.
+}}
+
+{{Nihongo|'''Dragon Communion'''|竜餐|Ryūsan|lit=Dragon Feast}} is a historical practice in {{ER}}. It involves the hunting of [[Dragon|drakes]], the descendants of [[Ancient Dragon]]s, in pursuit of their [[Gravel Stone|gravel stone-covered]] [[Dragon Heart|hearts]]. Specifically, ''Dragon Communion'' is the act of consuming dragon hearts to acquire the [[Dragon Communion Incantations|draconic powers]] within. The hearts are consumed at a [[Dragon Communion Altar]], which is usually in the presence of a fallen [[dragon]].
+
+==Background==
+In the distant past, the lord of the [[ancient dragons]], [[Placidusax]], was attacked by the great drake, [[Bayle the Dread]]. Their clash ended in a stalemate and left both gravely injured, with Bayle fleeing the field of battle. As vengeance for Bayle's transgression, Placidusax had some of his followers take mortal forms as [[Dragon Communion Priestess|humanoid priestesses]] and travel to the lands of men, where they would beckon human warriors to their cause. They established the practice of dragon communion to hunt down and punish Bayle and his descendants, the drakes. The human warriors were lured to this cause with the promise of great power, which could only be acquired by consuming the [[Dragon Heart|heart]] of a drake.{{cite}}
+
+As time passed, the practice continued without the priestesses' influence; however, many practitioners forgot the original purpose of these hunts and continued consuming hearts for personal gain. Many practitioners develop a hunger for hearts as they hunt, which gradually intensifies the more hearts they devour. This leads many to commune without restraint, an act that has dire consequences for their humanity, as their bodies and minds gradually become increasingly draconic. The result is transformation into [[Magma Wyrm]]s, dragon-like creatures with pitifully small wings, incapable of flight, and cursed to crawl the earth on their bellies until the end of their days. Ironically, this end often comes at the hands of their fellow communers as their own hearts are now a sufficient target for dragon communion as well.{{cite}}
+
+==Dragon Communion Altars==
+[[File:ER Main Menu Icon Dragon Communion.png|thumb|[[Dragon Communion Altar]]]]
+Dragon Communion can be performed at [[Dragon Communion Altar]]s, though certain powers may only be redeemed at specific Altars. There are three Dragon Communion Altars in the Lands Between:
+* [[Church of Dragon Communion]]
+* [[Cathedral of Dragon Communion]]
+* [[Grand Altar of Dragon Communion]]
+
+==Known Practitioners of Dragon Communion==
+* [[Ancient Dragon-Man]]<ref>[[Dragon-Hunter's Great Katana]]</ref>
+* [[Ancient Dragons]]
+* [[Drake Knights]]
+* [[Drake Warrior Igon]]
+* [[Eleonora, Violet Bloody Finger]]
+* [[Great Wyrm Theodorix]]
+* [[Banished Knight|Hooded Banished Knights]]
+* [[Magma Wyrm Makar]]
+* [[Magma Wyrm#Gael Tunnel|Nameless Magma Wyrm at Gael Tunnel]]
+* [[Magma Wyrm#Mt. Gelmir|Nameless Magma Wyrm at Mt. Gelmir]]
+* [[Magma Wyrm#Volcano Manor|Nameless Magma Wyrm at Volcano Manor]]
+
+==Notes==
+* Some drakes have become aware of this practice, such as [[Decaying Ekzykes|Ekzykes the Decaying]], who even after succumbing to [[Malenia|Malenia's]] [[Scarlet Rot|rot]] would never forget his hatred and thus keeps himself stationed at the entrance of the [[Cathedral of Dragon Communion]], so that he may kill or deter any would-be practitioners before they can reach the altar.{{cite}}
+* [[Yura|Yura, Hunter of Bloody Fingers]] abstains from consuming dragon hearts to avoid the risk of losing himself, though it's possible he once did, and bargained with [[Shabriri]] to escape his fate.
+* The ultimate form of Dragon Communion is consuming the [[Heart of Bayle]].
+* Feasting on [[Rock Heart]]s was the ancient, original form of Dragon Communion, transforming oneself into an [[Ancient Dragon]].<ref name="Rock Heart">[[Rock Heart]]: ''"Heart consumed in the ancient, original form of Dragon Communion. Use while disrobed to turn one's human flesh into an ancient dragon. The change cannot be undone except by death. Using this heart while already transformed temporarily boosts Dragon Communion incantations. The last thing the partaker saw with human eyes was a sunset, its colors faded and tarnished—a remote thing from eternity."''</ref>
+
+==Gallery==
+<gallery position=center spacing=small>
+EldenringChurchofDragon.jpeg|Dragon Communion Altar at the Church of Dragon Communion
+ER Enemy Banished Knight Sword Dragon Communion.png|Banished Communion Knight (Sword) casts an incantation
+ER Detailed Appearance Tattoo-Mark 36.png|Dragon Communion [[Tattoos|tattoo]]
+</gallery>
+<gallery position=center spacing=small widths="125">
+ER Icon Key Item Dragon Heart.png|[[Dragon Heart]]
+ER Icon Tool Rock Heart.png|[[Rock Heart]]
+ER Icon Tool grease dragonwound.png|[[Dragonwound Grease]]
+ER Icon Consumable Dragon Communion Grease.png|[[Dragon Communion Grease]]
+ER Icon Consumable Dragon Communion Flesh.png|[[Dragon Communion Flesh]]
+ER Icon Consumable Dragonscale Flesh.png|[[Dragonscale Flesh]]
+ER Icon Tool Dragon Communion Harpoon.png|[[Dragon Communion Harpoon]]
+ER Icon ammo Igon's Harpoon.png|[[Igon's Harpoon]]
+
+ER Icon Spell Dragonfire.png|[[Dragonfire]]
+ER Icon Spell Agheel's Flame.png|[[Agheel's Flame]]
+ER Icon Spell Magma Breath.png|[[Magma Breath]]
+ER Icon Spell Theodorix's Magma.png|[[Theodorix's Magma]]
+ER Icon Spell Glintstone Breath.png|[[Glintstone Breath]]
+
+ER Icon Spell Smarag's Glintstone Breath.png|[[Smarag's Glintstone Breath]]
+ER Icon Spell Rotten Breath.png|[[Rotten Breath]]
+ER Icon Spell Ekzykes's Decay.png|[[Ekzykes's Decay]]
+ER Icon Spell Dragonice.png|[[Dragonice]]
+ER Icon Spell Borealis's Mist.png|[[Borealis's Mist]]
+
+ER Icon Spell Dragonclaw.png|[[Dragonclaw]]
+ER Icon Spell Dragonmaw.png|[[Dragonmaw]]
+ER Icon Spell Greyoll's Roar.png|[[Greyoll's Roar]]
+ER Icon Spell Ghostflame Breath.png|[[Ghostflame Breath]]
+ER Icon Spell Bayle's Tyranny.png|[[Bayle's Tyranny]]
+ER Icon Spell Bayle's Flame Lightning.png|[[Bayle's Flame Lightning]]
+
+ER Icon weapon Magma Wyrm's Scalesword.png|[[Magma Wyrm's Scalesword]]
+ER Icon weapon Dragon Communion Seal.png|[[Dragon Communion Seal]]
+ER Icon Weapon Dragon-Hunter's Great Katana.png|[[Dragon-Hunter's Great Katana]]
+ER Icon Weapon Igon's Greatbow.png|[[Igon's Greatbow]]
+ER Icon Weapon Flowerstone Gavel.png|[[Flowerstone Gavel]]
+
+ER Icon Armor Drake Knight Helm.png|[[Drake Knight Helm]]
+ER Icon Armor Drake Knight Helm (Altered).png|[[Drake Knight Helm (Altered)]]
+ER Icon Armor Drake Knight Armor.png|[[Drake Knight Armor]]
+ER Icon Armor Drake Knight Armor (Altered).png|[[Drake Knight Armor (Altered)]]
+ER Icon Armor Drake Knight Gauntlets.png|[[Drake Knight Gauntlets]]
+ER Icon Armor Drake Knight Greaves.png|[[Drake Knight Greaves]]
+ER Icon Armor Banished Knight Helm.png|[[Banished Knight Helm]]
+ER Icon Armor Banished Knight Armor (Altered).png|[[Banished Knight Armor (Altered)]]
+ER Icon Armor Banished Knight Gauntlets.png|[[Banished Knight Gauntlets]]
+ER Icon Armor Banished Knight Greaves.png|[[Banished Knight Greaves]]
+ER Icon Armor Igon's Helm.png|[[Igon's Helm]]
+ER Icon Armor Igon's Helm (Altered).png|[[Igon's Helm (Altered)]]
+ER Icon Armor Igon's Armor.png|[[Igon's Armor]]
+ER Icon Armor Igon's Armor (Altered).png|[[Igon's Armor (Altered)]]
+ER Icon Armor Igon's Gauntlets.png|[[Igon's Gauntlets]]
+ER Icon Armor Igon's Loincloth.png|[[Igon's Loincloth]]
+</gallery>
+
+==See also== 
+* [[Dragonkin Soldier]]
+* [[Draconian]]
+
+==References==
+{{Reflist|2}}
+
+[[Category:Gameplay]]
+[[Category:Lore]]
+[[Category:Concepts]]
+[[Category:Dragon Communion| ]]

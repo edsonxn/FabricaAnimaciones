@@ -1,0 +1,60 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = ER Lux Ruins.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Ruin
+|region   = [[Altus Plateau]]
+|location =
+|owner    =
+}}
+
+'''Lux Ruins''' is a location in {{ER}}.
+
+==Overview==
+A ruined structure in south-western [[Altus Plateau]]. A small tribe of Demi-Humans has taken up residence here, along with their queen.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Erdtree-Gazing Hill  = 
+
+{{Infobox Location
+
+|title =  Erdtree-Gazing Hill
+|image =  ER Site of Grace Erdtree-Gazing Hill.png
+
+}}
+
+North of then ruins, at the bottom of the cliff.
+
+</tabber>
+
+==NPCs==
+*[[Rya the Scout]] (if met in [[Liurnia of the Lakes]])
+==Bosses==
+*[[Demi-Human Queen|Demi-Human Queen Gilika]]
+==Enemies==
+*[[Demi-Human]]
+*[[Demi-Human Chief]]
+==Notable Loot==
+*[[Lightningproof Dried Liver]]
+*[[Ash of War: Shield Crash]]
+*[[Ritual Sword Talisman]] (chest after Demi-Human Queen Gilika)
+==Crafting Materials==
+*[[Altus Bloom]]
+*[[String]]
+*[[Trina's Lily]]
+*[[Mushroom]]
+*[[Crystal Bud]]
+{{Navbox Locations}}
+[[Category: Locations]]
+[[Category: Ruins]]
+
+[[ru:Руины Люкса]]

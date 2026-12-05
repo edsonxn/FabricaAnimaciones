@@ -1,0 +1,94 @@
+{{Infobox_Region
+|title=Siofra River
+|image=ER Siofra River.png
+|type=Region|location=Underground area beneath [[Mistwood]] and [[Caelid]]|appearances={{ER}}|sub-regions=[[Nokron, Eternal City]]<br>[[Mohgwyn Palace]]<br>[[Night's Sacred Ground]]}}
+
+'''Siofra River''' is an underground [[region]] in {{ER}}.
+
+==Overview ==
+[[File:ER Region Map Siofra River.png|thumb|Map of Siofra River]]
+One of the two great rivers that flow beneath the [[Lands Between]]. Siofra is said to be the grave of civilizations that flourished before the [[Erdtree]]<ref>[[Map Siofra River]]</ref>, and evidence of this can be found in the many ancient structures that litter the vast, subterranean space. The towering remains of an ancient dynasty<ref>[[Clayman's Harpoon]]</ref> are prominent throughout the area, inhabited by the [[Clayman|Claymen]] who once served as the dynasty's priests.<ref>[[Oracle Bubbles]]</ref>
+
+The lower portion of Siofra River can be accessed via the [[Siofra River Well]] in [[Limgrave]]'s Mistwood. This wooded area is home to spectral [[Ancestral Follower]]s, who live alongside a diverse assortment of wildlife. The remains of a great, horned beast can be found in the Hallowhorn Grounds. Interacting with the remains after lighting the flames scattered throughout the area will facilitate an encounter with an [[Ancestor Spirit]]. This area also connects to [[Caelid]] via the [[Deep Siofra Well]].
+
+Towering over the woodland is Nokron, one of the Eternal Cities inhabited by the [[Nox]]. Nokron is initially inaccessible, however a route is opened when a star falls upon Limgrave, following the defeat of [[Starscourge Radahn]]. The [[Fingerslayer Blade]], a treasure of Nokron said to be able to harm the [[Greater Will]] and its vassal Fingers<ref>[[Fingerslayer Blade]]</ref>, is found within Night's Sacred Ground, beneath a chair-crypt that holds a vast corpse. This upper region also houses another Hallowhorn Grounds, from which the [[Regal Ancestor Spirit]] can be encountered. Nearby, the aqueduct hides a coffin which can be used to access [[Deeproot Depths]], guarded by a pair of [[Valiant Gargoyle]]s.
+
+To the east, on a separate island within the vast cavern, are the ruins of an ancient palace. It is here that [[Mohg, Lord of Blood]] has established the seat of his coming Mohgwyn Dynasty, and all the nightmares it may bring.<ref>[[Map Mohgwyn Palace]]</ref>
+
+==Subregions==
+* [[Night's Sacred Ground]]
+* [[Nokron, Eternal City]]
+* [[Mohgwyn Palace]]
+* [[Siofra River]]
+
+==Landmarks==
+<gallery captionalign=center>
+ER Hallowhorn Grounds (South).png|[[Hallowhorn Grounds (South)]]|link=Hallowhorn Grounds (South)
+ER Hallowhorn Grounds (North).png|[[Hallowhorn Grounds (North)]]|link=Hallowhorn Grounds (North)
+ER Night's Sacred Ground.png|[[Night's Sacred Ground]]|link=Night's Sacred Ground
+ER Siofra Aqueduct.png|[[Siofra Aqueduct]]|link=Siofra Aqueduct
+ER Mohgwyn Dynasty Mausoleum.png|[[Mohgwyn Dynasty Mausoleum]]|link=Mohgwyn Dynasty Mausoleum
+</gallery>
+
+==Sites of Grace== 
+<!-- Graces have been sectioned and listed in the order given to them by the game's "Sites of Grace" list found on the map screen.-->
+<tabber>
+|-|Siofra River=
+<gallery captionalign=center>
+ER Site of Grace Siofra River Well Depths.png|Siofra River Well Depths
+ER Site of Grace Siofra River Bank.png|Siofra River Bank
+ER Site of Grace Worshippers' Woods.png|Worshippers' Woods
+ER Site of Grace Below the Well.png|Below the Well
+</gallery>
+
+|-|Nokron, Eternal City=
+<gallery captionalign=center>
+ER Site of Grace Nokron, Eternal City.png|Nokron, Eternal City
+ER Site of Grace Mimic Tear.png|Mimic Tear
+ER Site of Grace Ancestral Woods.png|Ancestral Woods
+ER Site of Grace Night's Sacred Ground.png|Night's Sacred Ground
+ER Site of Grace Aqueduct-Facing Cliffs.png|Aqueduct-Facing Cliffs
+</gallery>
+
+|-|Mohgwyn Palace=
+<gallery captionalign=center>
+ER Site of Grace Palace Approach Ledge-Road.png|Palace Approach Ledge-Road
+ER Site of Grace Dynasty Mausoleum Entrance.png|Dynasty Mausoleum Entrance
+ER Site of Grace Dynasty Mausoleum Midpoint.png|Dynasty Mausoleum Midpoint
+ER Site of Grace Cocoon of the Empyrean.png|Cocoon of the Empyrean
+</gallery>
+</tabber>
+
+==Characters==
+<!--Siofra River Subregion only-->
+* [[Blaidd the Half-Wolf]] (optional)
+* [[Nomadic Merchants]]
+
+==Bosses==
+<!--Siofra River Subregion only-->
+* [[Ancestor Spirit]]
+
+==Enemies==
+<!--Siofra River Subregion only-->
+* [[Ancestral Follower Warrior]]
+* [[Clayman]]
+* [[Giant Crab]]
+* [[Miranda Blossom]]
+* [[Miranda Sprout]]
+* [[Red Wolf]]
+* [[Spark Orb]]
+* [[Wolf]]
+
+==Trivia==
+* The name [https://en.m.wikipedia.org/wiki/Changeling#Ireland Siofra] is pronounced "SHEE-fra". It is a girl's name in the Irish Gaelic language, meaning "sprite, fairy, elf, changeling". A changeling was believed to be a fairy that had been left in place of a human (typically a child) stolen by other fairies. The name [https://en.wikipedia.org/wiki/My_Own_Self Ainsel] has similar origins.
+
+==References==
+{{Reflist}}
+
+{{Navbox Locations|siofra river}}
+[[Category:Locations]]
+[[Category:Regions]]
+[[Category:Subregions]]
+
+[[ru:Река Сиофра]]
+{{stub}}

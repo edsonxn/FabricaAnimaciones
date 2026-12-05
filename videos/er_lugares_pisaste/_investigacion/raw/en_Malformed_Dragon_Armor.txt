@@ -1,0 +1,41 @@
+{{Infobox Armor
+| title      = Malformed Dragon Armor
+| image      = ER Icon Armor Malformed Dragon Armor.png
+| type       = Chest
+| weight     = 16.0
+| buy_price  = 
+| sell_price =1000 
+
+| physical   = 16.8
+| vs_strike  = 15.0
+| vs_slash   = 17.5
+| vs_pierce  = 16.8
+| magic      = 13.0
+| fire       = 13.0
+| lightning  = 13.8
+| holy       = 13.0
+| immunity   = 57
+| robustness = 76
+| focus      = 38
+| vitality   = 38
+| poise      = 26
+}}
+'''Malformed Dragon Armor''' is an [[armor|armor piece]] found in {{ER}}.
+
+== Description ==
+{{Description
+|EN= ''Malformed [[gold]]en armor. Adorned with various [[dragon]] imagery and worn by the [[Draconic Tree Sentinel|misshapen Tree Sentinels]].''
+
+''After the great [[Ancient Dragon Gransax|ancient dragon Gransax]] attacked, the [[Tree Sentinel|sentinels]] had an epiphany. The only way to truly protect the [[Erdtree]] was to become dragons themselves.''
+
+|JP=黄金で作られた歪な鎧 竜の諸相が散りばめられた 異形のツリーガードの装備
+
+大古竜の襲来の後、彼らは悟った 黄金樹を護り続けたいのなら 自らが、竜になる他ないのだと
+}}
+
+== Acquisition ==
+Received upon defeating the [[Draconic Tree Sentinel]] enemy right after the [[Beside the Great Bridge]] site of grace in [[Crumbling Farum Azula]].
+
+{{Navbox Armor|chest}}
+
+[[ru:Уродливый драконий доспех]]

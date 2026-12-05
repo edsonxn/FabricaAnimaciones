@@ -1,0 +1,76 @@
+{{DISPLAYTITLE:The Gloam-Eyed Queen}}{{Infobox Character
+ | type           = Unseen character
+ | title          = The Gloam-Eyed Queen
+ | japanese       = 宵眼の女王 (Shōgan no Joō)
+ | image          = ER Spell Sigil Godslayer.png
+ | image2         = 
+ | caption        = 
+ | caption2       = 
+ | label          = 
+ | label2         = 
+ | aka            = {{cut}} Dusk-Eyed Queen
+ | location       = 
+ | status         = Defeated
+ | classification = [[Empyrean]]
+ | role           = [[God Hunt]]
+ | successors     = 
+ | allegiance     = [[Destined Death]]
+ | affiliation    = [[Blackflame|Black Flame]]<br/>[[Rune of Death]]
+ | followers      = [[Godskin Apostles]]
+}}
+{{Quote
+| citation = Godskin Swaddling Cloth
+| text     = The Gloam-Eyed Queen cradles newborn apostles swaddled in this cloth. Soon they will grow to become the death of the gods.
+}}
+
+The '''Gloam-Eyed Queen''' is a [[Unseen Characters|unseen character]] mentioned in {{ER}}.
+
+==Background==
+The Gloam-Eyed Queen was an [[Empyrean]] chosen by the [[Two Fingers]] long ago.<ref name="Black Flame Ritual">[[Black Flame Ritual]]: ''"The Gloam-Eyed Queen led the apostles. It is said that she was an Empyrean chosen by the Fingers."''</ref> She had a special [[eye]]<ref name="Ansbach"/> and an affinity for [[god]]-slaying [[Rune of Death]], manipulating its [[Blackflame|black flames]] in her palm and into her [[Godslayer's Greatsword]].<ref name="Godslayer's Seal">[[Godslayer's Seal]]: ''"Sacred seal of the Godskin Apostles, inlaid with obsidian. Said to represent the manipulation of black flame, this catalyst enhances godslayer incantations."''</ref><ref name="Godslayer's Greatsword">[[Godslayer's Greatsword]]: ''"Sacred sword of the Gloam-Eyed Queen who controlled the Godskin Apostles before her defeat at the hands of Maliketh. The black flames wielded by the apostles are channeled from this sword."''</ref><ref name="The Queen's Black Flame">[[Unique Skill: The Queen's Black Flame]]: ''"Set the blade ablaze with the god-slaying black flame before delivering a sweeping slash. The black flames will continue to wear down HP for a while."''</ref> She embraced the highborn [[Godskin Noble]]s, [[needle]]-bearing servants of [[Destined Death]],<ref name="Godskin Stitcher">[[Godskin Stitcher]]: ''"Elegant piercing sword with a celadon colored blade wielded by Godskin Nobles. The nobles possess skill with the sword unmatched by any lowborn. Despite its size, successive attacks from this weapon are swifter than the eye can follow."''</ref> and cradled newborn [[Godskin Apostle]]s in a swaddling cloth sewn from supple skin. Like their predecessors, the apostles assimilated [[serpents|serpentine]] physiology in a manner akin to the [[Crucible]], and grew to bring [[death]] to the gods.<ref name="Black Flame's Protection">[[Black Flame's Protection]]: ''"The Apostles were all embraced by the Gloam-Eyed Queen, and the black flame was their armor within."''</ref><ref name="Godskin Noble Robe">[[Godskin Noble Robe]]: ''"Robe made by sewing together patches of smooth skin. Subcutaneous fat makes it plump and soft. Worn by Godskin Nobles, known for their seven-face aprons. Nobles are the most ancient apostles who are said to have assimilated inhuman physiology. Not unlike the crucible, the Erdtree in its primordial form."''</ref><ref name="Godskin Swaddling Cloth">[[Godskin Swaddling Cloth]]: ''"Sacred cloth of the Godskin Apostles, made from supple skin sewn together. The Gloam-Eyed Queen cradles newborn apostles swaddled in this cloth. Soon they will grow to become the death of the gods."''</ref> Several [[Fire Monks]] abandoned their posts to swear fealty as [[Blackflame Monk]]s.
+
+The Gloam-Eyed Queen led the [[Godskins|Godskin Apostles]] during a victorious [[God Hunt|god-hunt]],<ref name="Black Flame Ritual"/><ref name="Noble Presence">[[Noble Presence]]: ''"Once a sign of the gods' wrath, this incantation became a trophy of the Nobles' god hunt."''</ref> however, she was defeated by [[Maliketh]],<ref name="Godslayer's Greatsword"/> the [[Shadowbound Beast|shadowbound beast]] of [[Queen Marika]]. Afterward, Marika removed the [[Rune of Death]] from the [[Elden Ring (concept)|Elden Ring]], and Maliketh [[seal]]ed it away within his [[Maliketh's Black Blade|Black Blade]], creating the [[Golden Order]]<ref name="Enia">[[Finger Reader Enia]]: ''"The Rune of Death goes by two names; the other is Destined Death. The forbidden shadow, plucked from the Golden Order upon its creation…"''</ref><ref name="Mending Rune of the Death-Prince">[[Mending Rune of the Death-Prince]]: ''"Formed of the two hallowbrand half-wheels combined, it will embed the principle of life within Death into Order. The Golden Order was created by confining Destined Death. Thus, this new Order will be one of Death restored."''</ref> and suppressing the true power of the [[Godslayer Incantations|Godslayer incantations]].<ref name="Remembrance of the Black Blade">[[Remembrance of the Black Blade]]: ''"Maliketh was a shadowbound beast given to his Empyrean. Marika's sole need of her shadow was a vessel to lock away Destined Death. Even then, she betrayed him."'' ('''Note''': The Japanese version uses 望み, meaning ''"to desire/to hope/to wish something."'')</ref><ref name="Godskin Apostle Set">[[Godskin Apostle Robe]]: ''"Robe made by sewing together patches of smooth skin. Worn by the Godskin Apostles. The apostles, once said to serve Destined Death, are wielders of the god-slaying black flame. But after their defeat by Maliketh, the Black Blade, the source of their power was sealed away."''</ref><ref name="Scouring Black Flame">[[Scouring Black Flame]]: ''"A black flame incantation of the Godskin Apostles. The black flame could once slay gods. But when Maliketh sealed Destined Death, the true power of the black flame was lost."''</ref> The Gloam-Eyed Queen's sword was locked away at the bottom of the [[Divine Tower of Caelid]] and her [[Godskin Swaddling Cloth]] is in [[Spiritcaller's Cave]] on the [[Mountaintops of the Giants]], guarded by a [[Spiritcaller Snail]] that summons the [[spirits]] of Godskin Apostles.
+
+==Followers==
+The [[Godskin Apostles]] were the followers of the {{PAGENAME}}:
+* [[Blackflame Monk]]
+* [[Blackflame Monk Amon]]
+* [[Blackflame Sorcerer]] {{icon|ERN}}
+* [[Godskin Apostle]]
+* [[Godskin Noble]]
+
+==Notes==
+* The Gloam-Eyed Queen may be connected to the [[Dominula Festival]], which involves flaying people to obtain their skins and [[runes]]. The blue capes worn by chosen maidens are embroidered with the design that appears on [[Godskin Noble Robe]]s.
+
+==Trivia==
+* {{cut}} In {{1.00}}, this character was referred to as the '''Dusk-Eyed Queen''' and the '''Queen in Black''' in English and '''女骑士''' (horsewoman/female knight) in Chinese.<ref>{{cut}} [[Godslayer's Greatsword]], ''Chinese 1.00'': 寄宿着黑炎的猎神圣剑。神皮神父们率领的女骑士爱用的武器。<br/>''Korean 1.00'': 검은 불꽃을 품은, 신을 사냥하는 성검. 신의 살갗의 귀인을 이끄는 여기사의 애용품.</ref>
+* "GloamEyedKnight" and 宵眼の女王の騎士 (''Yoime no Joi no Kishi'', lit. Gloam Eyed Queen Knight/Horseman) are internal names for the [[Putrescent Knight]], which gained [[Eternal Rest|eternal rest]] by imbibing [[St. Trina]]'s nectar in the [[Garden of Deep Purple]].
+
+==Gallery==
+<gallery position=center spacing=small>
+Rune of Death.png|The Rune of Death
+ER Icon Spell Black Flame.png|Her black flame was once capable of killing the gods
+Talisman godskin swaddling cloth.png|She swaddled her apostles in cloth made from skin
+ER Icon weapon Godslayer's Greatsword.png|The Gloam-Eyed Queen channeled her power through her sword
+ER Icon Key Item Beast Eye.png|Maliketh defeated the Gloam-Eyed Queen and wielded Destined Death
+</gallery>
+
+==See Also==
+* [[Abductor Virgin]]
+* [[Black Flame]]
+* [[Dominula Dancer]]
+* [[Melina]]
+* [[Metyr, Mother of Fingers]]
+* [[Shield of the Guilty]]<!--Blackflame Guilty Sorcerers in ERN added further support to this connection-->
+
+===External links===
+* [[w:c:darksouls:Sister Friede|Blackflame Frieda]] ([[w:c:darksouls:Dark Souls III|''Dark Souls III'']])
+
+==References ==
+{{reflist|2}}
+{{Navbox Unseen Characters}}
+[[Category:Characters]]
+[[Category:Empyreans]]
+[[Category:Lore]]
+[[Category:Unseen Characters]]
+
+[[ru:Черноокая Королева]]

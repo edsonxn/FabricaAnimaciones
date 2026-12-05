@@ -1,0 +1,25 @@
+{{Infobox_Armor|title=Festive Garb (Altered)|image= ER Icon Armor Festive Garb (Altered).png|fire=11.4|vitality=57|focus=57|robustness=16|immunity=34|holy=12.8|lightning=11.9|magic=12.4|type=Chest|vs_pierce=4.2|vs_slash=5.3|vs_strike=4.2|physical=2.7|sell_price=100|weight=3.2|altered=Yes|poise=0}}
+
+'''Festive Garb (Altered)''' is an [[Armor|armor piece]] found in ''[[Elden Ring (game)|Elden Ring]]''.
+
+== Description ==
+{{Description
+|EN= ''Ceremonial garb worn by [[Dominula Dancer|dancers]] at the [[Dominula Festival|festivities]] in [[Dominula]], the [[Villages|village]] of [[windmills]].''
+
+''Faintly [[blood]]stained.''
+
+|JP= 風車の村、ドミヌラの祝祭で用いられる 踊り子たちの礼服
+
+うっすらと血汚れが見られる
+}}
+
+== Acquisition ==
+Chance to drop from the dancing enemies that wear it in [[Windmill Village]], located in [[Altus Plateau]]. Cannot be unaltered by yourself or by [[Boc the Seamster|Boc]].
+
+==Notes==
+* The altered version has the exact same description as the normal version.
+
+==See Also==
+*[[Festive Garb]]
+
+{{Navbox Armor|chest}}

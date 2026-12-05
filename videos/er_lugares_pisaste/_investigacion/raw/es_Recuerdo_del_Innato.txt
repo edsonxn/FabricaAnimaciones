@@ -1,0 +1,59 @@
+{{Objeto
+| titulo             = 
+| imagen             = Recuerdo del Innato.png
+| leyenda            = 
+| tipo               = Herramienta
+| peso               = 
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste pc           = 
+| ranuras            = 
+| afinidad           = 
+| efecto objeto      = Libera el poder de su homónimo gracias a la Lectora de Dedos.
+| obtenido           = [[Astel, Innato del Vacío]]
+| precio compra      = 
+| precio venta       = 
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 
+| fe req             = 
+| arc req            = 
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+El '''{{PAGENAME}}''' es una herramienta consumible en ''[[Elden Ring]]''.
+
+==Descripción==
+{{Descripción
+|ES=Recuerdo de Astel, Innato de Vacío, tallado en el Árbol Áureo.
+
+El poder de su homónimo puede ser liberado por la Letora de Dedos.<br />De forma alternativa, se puede utilizar para obtener una gran cantidad de runas.
+
+En su día, esta estrella deforme nacida en el lejano vacío sin luz destruyó una Ciudad Eterna y conquistó sus cielos. Es una estrella fugaz de mal agüero.
+}}
+
+==Obtención==
+Recompensa por derrotar a [[Astel, Innato del Vacío]].
+
+==Uso==
+Puedes consumirlo para obtener 30.000 runas o intercambiarlo con la [[Lectora de Dedos Enia]] por el mayal [[Estrellas del bastardo]] o por la [[Ceniza de Guerra: Olas de oscuridad]].
+
+<gallery widths="125" position="center" captionalign="center" caption= "Recompensas:">
+ER Icon weapon Bastard's Stars.png|[[Estrellas del bastardo]]
+ER Icon ash of war Waves of Darkness.png|[[Ceniza de Guerra: Olas de oscuridad]]
+</gallery>
+
+[[Categoría:Herramientas]]
+[[Categoría:Recuerdos]]

@@ -1,0 +1,73 @@
+{{Infobox Location
+ | title         = Stranded Graveyard 
+ | japanese      = 
+ | image         = ER Landmark Stranded Graveyard.png
+ | caption       = 
+ | label         = 
+ | image1        = 
+ | caption1      = 
+ | label1        = 
+ | image2        = 
+ | caption2      = 
+ | label2        = 
+ | type          = [[Subregions|Subregion]]
+ | region        = [[Limgrave]]
+ | subregions    = 
+ | owner         = 
+ | locations     = 
+ | connection    = 
+ | graces        = 2
+ | variation     = 
+ | map           = 
+ | map fragment  = 
+ | notes         = 
+}}
+The '''Stranded Graveyard''' is a [[Legacy Dungeons|dungeon]] in {{ER}}.
+
+==Overview==
+After their death at the [[Chapel of Anticipation]], [[The Tarnished (Protagonist)|the Tarnished]] washed up in the Stranded Graveyard, where they are chosen by [[Torrent]] and [[Melina]] to receive the [[Sacred Flasks]].
+
+The Stranded Graveyard is a small, damp [[Caves|cavern]] filled with coffins below the [[Fringefolk Hero's Grave]] in Limgrave. It contains a small [[illusory tree]] and the deeper [[Cave of Knowledge]]. [[Fringefolk Hero's Grave]] is also accessed from this area, the entrance to which is locked by an [[Imp Statue|imp statue]] requiring a [[Stonesword Key]].
+
+The cave may be reached by descending the elevator at the Fringefolk Hero's Grave and passing through a large door. It may also be accessed from a beach on the southwestern coast of [[Limgrave]], where the [[Haligdrake Talisman]] can be picked up.
+
+==[[Dungeons]]==
+<Gallery>
+Eldenringcaveofknowledge.jpeg|[[Cave of Knowledge]]
+ER Poison Swamp Fringefolk Hero's Grave.png|[[Fringefolk Hero's Grave]]
+</Gallery>
+
+==[[Sites of Grace]]== 
+<Gallery>
+ER Site of Grace Cave of Knowledge.png|Cave of Knowledge
+ER Site of Grace Stranded Graveyard.png|Stranded Graveyard
+</Gallery>
+
+==Characters==
+* [[Stranded Souls|Stranded Soul]]
+* [[Melina]] <small>(cutscene)</small>
+* [[Torrent]] <small>(cutscene)</small>
+
+==Notable Loot==
+*[[Haligdrake Talisman]]
+*[[Finger Severer]]
+*[[Tarnished's Furled Finger]]
+*[[Strength!]]
+
+==Notes==
+* Torrent cannot be summoned in the Stranded Graveyard.
+
+==Gallery==
+<gallery>
+Eldenringstrandedgraveyard.jpeg
+ER Character Tarnished Stranded Graveyard.png|Stranded Graveyard cutscene
+</gallery>
+
+==References==
+{{reflist}}
+{{Navbox Locations|Limgrave}}
+[[Category:Locations]]
+[[Category:Legacy Dungeons]]
+[[Category:Caves]]
+
+[[ru:Плавучее кладбище]]

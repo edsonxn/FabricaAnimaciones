@@ -1,0 +1,56 @@
+{{Infobox Item
+ | type         = Key Item
+ | sub_type     = 
+ | title        = Valkyrie's Prosthesis
+ | japanese     = 戦乙女の義手<br/>(Ikusaotome no Gishu)
+ | image        = ER Icon Key Item Valkyrie's Prosthesis.png
+ | max_held     = 1
+ | item_effect  = Golden prosthesis used by the [[Malenia, Blade of Miquella|one-armed Valkyrie]]
+ | obtained     = [[The Shaded Castle]]
+}}
+
+The '''Valkyrie's Prosthesis''' is a [[Key Items|Key Item]] in {{ER}}.
+
+==Description==
+{{Description
+ | EN_line1 = Golden prosthesis once used by the [[Malenia, Blade of Miquella|one-armed valkyrie]]. A masterwork of craftsmanship, with practice and skill it can be used as proficiently as a real arm.
+ | EN_line2 = When [[Maleigh Marais, Shaded Castle Castellan|Maleigh Marais]], Lord of [[The Shaded Castle|the Shaded Castle]], embraced this prosthesis, he claimed to feel the presence of his personal [[Gods|goddess]].
+ | EN_line3 = 
+
+ | JP_line1 = 隻腕の戦乙女が用いたという黄金の義手<br/>極めて精巧であり、鍛錬と才能があれば<br/>本当の腕のように扱えるだろう
+ | JP_line2 = [[Maleigh Marais, Shaded Castle Castellan|日陰の城主マレーマレー]]は<br/>これを抱き、[[Malenia, Blade of Miquella|彼だけの女神]]を感じていた
+ | JP_line3 = 
+}}
+
+==Effects==
+* Must be given to [[Millicent]] to progress her questline.
+
+==Acquisition==
+'''Location''': [[The Shaded Castle]]
+* The Valkyrie's Prosthesis is found inside a treasure chest guarded by a [[Cleanrot Knight]] in the Shaded Castle on the [[Altus Plateau]].
+
+==Notes==
+* Maleigh Marais became fixated on [[Malenia, Goddess of Rot]] when she and [[Cleanrot Knight Finlay]] rested at the Shaded Castle after the [[Battle of Aeonia]].<ref>[[Marais Robe]]</ref><ref>[[Cleanrot Knight Finlay]]</ref>
+
+==Gallery==
+<gallery>
+ER Concept Art Malenia1.jpg|Valkyrie's Prosthesis [[Concept Art|concept art]]
+ER Icon Talisman Millicent's Prosthesis.png|[[Millicent's Prosthesis]]
+Malenia Icon.png|Malenia's portrait at the Shaded Castle
+<!--ER Malenia Phase 2.png|Malenia wearing her prosthesis
+</gallery>
+
+==See also==
+* [[Antspur Rapier]]
+* [[God of Rot]]
+* [[Hand of Malenia]]
+* [[House Marais]]
+* [[Millicent's Prosthesis]]
+* [[Veteran's Prosthesis]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Key Items}}
+[[Category:Key Items]]
+
+[[ru:Протез валькирии]]

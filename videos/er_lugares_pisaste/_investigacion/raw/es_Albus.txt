@@ -1,0 +1,21 @@
+{{Personaje
+|titulo       = 
+|japones      = 
+|imagen       = NPC Albus.png
+|alias        = Viejo Albus
+|rol          = Personaje
+|localizacion = [[Liurnia, tierra encharcada]]: [[Aldea de los albináuricos]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = Martyn Ellis
+}}
+'''Albus''' es un personaje en ''[[Elden Ring]]''. Forma parte de la historia de [[Latenna la albináurica]].
+
+==Historia==
+[[Liurnia, tierra encharcada]], [[Aldea de los albináuricos]]
+*Se encuentra camuflado como una vasija en la [[Aldea de los albináuricos]]. Para llegar a su ubicación hay que seguir el camino en subida desde el Lugar de Gracia '''Aldea de los albináuricos'''. Se recomienda rodar hacia la vasija para revelar la ilusión de Albus.
+*Después de revelar su verdadera forma, habla con él nuevamente para activar un segundo diálogo y obtener el [[Medallón secreto del Árbol Hierático (derecho)]]. Puedes mostrarle este medallón a [[Latenna la albináurica]] para progresar en su [[Latenna la albináurica#Historia|historia]].
+
+[[Categoría:Personajes]]

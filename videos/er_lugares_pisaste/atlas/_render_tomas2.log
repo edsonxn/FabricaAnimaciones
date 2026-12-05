@@ -1,0 +1,70 @@
+>> 20:39:02 python nucleo/atlas3d/render.py videos/er_lugares_pisaste/atlas/tomas/T3_dominula.json videos/er_lugares_pisaste/atlas/render/T3_dominula.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning THREE.WebGLProgram: Program Info Log: (87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577:
+  0/1543 cuadros (4 s)
+  150/1543 cuadros (13 s)
+  300/1543 cuadros (24 s)
+  450/1543 cuadros (31 s)
+  600/1543 cuadros (37 s)
+  750/1543 cuadros (46 s)
+  900/1543 cuadros (54 s)
+  1050/1543 cuadros (61 s)
+  1200/1543 cuadros (68 s)
+  1350/1543 cuadros (76 s)
+  1500/1543 cuadros (84 s)
+videos/er_lugares_pisaste/atlas/render/T3_dominula.mp4: 1543 cuadros en 87 s
+>> 20:40:49 python videos/er_lugares_pisaste/atlas/hud.py T3_dominula
+T3_dominula: 1543 cuadros → C:\FabricaAnimaciones\videos\er_lugares_pisaste\atlas\final\T3_dominula.mp4
+>> 20:44:14 python nucleo/atlas3d/render.py videos/er_lugares_pisaste/atlas/tomas/T5_sol.json videos/er_lugares_pisaste/atlas/render/T5_sol.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning THREE.WebGLProgram: Program Info Log: (87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577:
+  0/950 cuadros (3 s)
+  150/950 cuadros (14 s)
+  300/950 cuadros (25 s)
+  450/950 cuadros (30 s)
+  600/950 cuadros (35 s)
+  750/950 cuadros (43 s)
+  900/950 cuadros (53 s)
+videos/er_lugares_pisaste/atlas/render/T5_sol.mp4: 950 cuadros en 58 s
+>> 20:45:32 python videos/er_lugares_pisaste/atlas/hud.py T5_sol
+  marcador «Castillo de Sól»: arriba -> abajo (no cabía)
+  marcador «Árbol Hierático»: arriba -> abajo (no cabía)
+T5_sol: 950 cuadros → C:\FabricaAnimaciones\videos\er_lugares_pisaste\atlas\final\T5_sol.mp4
+>> 20:47:50 python nucleo/atlas3d/render.py videos/er_lugares_pisaste/atlas/tomas/T6_aldea.json videos/er_lugares_pisaste/atlas/render/T6_aldea.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+[navegador] warning THREE.WebGLProgram: Program Info Log: (87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(87,17-31): warning X3577:
+  0/1047 cuadros (3 s)
+  150/1047 cuadros (13 s)
+  300/1047 cuadros (23 s)
+  450/1047 cuadros (31 s)
+  600/1047 cuadros (38 s)
+  750/1047 cuadros (45 s)
+  900/1047 cuadros (53 s)
+videos/er_lugares_pisaste/atlas/render/T6_aldea.mp4: 1047 cuadros en 61 s
+>> 20:49:11 python videos/er_lugares_pisaste/atlas/hud.py T6_aldea
+T6_aldea: 1047 cuadros → C:\FabricaAnimaciones\videos\er_lugares_pisaste\atlas\final\T6_aldea.mp4
+LISTO 20:51:18
+fin turno 0
+total 847356
+drwxr-xr-x 1 jaire 197609         0 Dec  4 20:51 .
+drwxr-xr-x 1 jaire 197609         0 Dec  4 20:38 ..
+-rw-r--r-- 1 jaire 197609 105173826 Dec  4 20:00 T1_alfileres.mp4
+-rw-r--r-- 1 jaire 197609  78487185 Dec  4 20:04 T2_capilla.mp4
+-rw-r--r-- 1 jaire 197609  90944988 Dec  4 20:43 T3_dominula.mp4
+-rw-r--r-- 1 jaire 197609 200643332 Dec  4 20:20 T4_nokron.mp4
+-rw-r--r-- 1 jaire 197609  93558123 Dec  4 20:47 T5_sol.mp4
+-rw-r--r-- 1 jaire 197609  57650337 Dec  4 20:51 T6_aldea.mp4
+-rw-r--r-- 1 jaire 197609  49793109 Dec  4 20:30 T7_direccion.mp4
+-rw-r--r-- 1 jaire 197609 191418260 Dec  4 20:34 T8_expediente.mp4

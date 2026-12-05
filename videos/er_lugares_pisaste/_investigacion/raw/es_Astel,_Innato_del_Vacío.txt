@@ -1,0 +1,56 @@
+{{Jefe
+|titulo       = 
+|japones      = 
+|imagen       = Astel, Innato del Vacío.png
+|alias        = '''Astel, Nacido del Vacío'''
+<small>(versión latinoamericana)</small>
+|rol          = 
+|raza         = 
+|localizacion = [[Lago de la Putrefacción]]:
+[[Gran Claustro]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = 
+|tipo         = LEYENDA
+|ps           = 11.170
+|runas        = 80.000
+|suelta       = [[Recuerdo del Innato]]
+}}
+'''{{PAGENAME}}''' es un jefe legendario opcional en ''[[Elden Ring]]''. Es necesario derrotar a este jefe para poder avanzar en la [[Ranni, la Bruja#Historia|historia]] de [[Ranni, la Bruja|Ranni]].
+
+==Trasfondo==
+Una estrella deforme nacida en el lejano vacío sin luz,<ref name="Recuerdo">Descripción del [[Recuerdo del Innato]].</ref> compuesta por residuos de estrellas de muchos colores.<ref>Descripción de las [[Estrellas del bastardo]].</ref> Se dice que asaltó una Ciudad Eterna,<ref>Descripción del [[Ala de Astel]].</ref><ref>Descripción del hechizo [[Meteoritos de Astel]].</ref> destruyéndola y conquistando sus cielos.<ref name="Recuerdo" />
+
+==Información del jefe==
+===Localización===
+[[Lago de la Putrefacción]]: Desde el Lugar de Gracia '''Gran Claustro''', dirígete hacia el oeste hasta que termine el camino y baja con cuidado por los bordes rotos hasta el piso de abajo. Cruza el pequeño río de putrefacción roja y síguelo hacia el oeste y luego hacia el sur hasta que veas un ataúd. Viaja en el ataúd hacia una caverna que conduce a la niebla de Astel.
+
+===Resistencias===
+{{Resistencias2
+|posición = 120
+|veneno = 552
+|putrefacción roja = 552
+|hemorragia = 552
+|congelación = ∞
+|sueño = ∞
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 10
+|golpe = 10
+|tajo = 10
+|perforación = 10
+|magia = 40
+|fuego = 40
+|rayo = 40
+|sagrado = 40
+}}
+
+==Véase también==
+*[[Astel, el astro fosco]]
+
+==Referencias==
+
+[[Categoría:Jefes]]

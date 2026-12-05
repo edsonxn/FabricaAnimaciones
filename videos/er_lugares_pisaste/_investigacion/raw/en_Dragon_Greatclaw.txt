@@ -1,0 +1,69 @@
+{{Infobox Weapon
+| title         = Dragon Greatclaw
+| japanese      = 大竜爪<br/>(Dairyūsō)
+| image         = ER Icon weapon Dragon Greatclaw.png
+| type          = Colossal Weapon
+| attack_type   = Standard
+| skills        = [[Endure]]
+| fp_cost       =9 
+| weight        = 16.0
+| buy_price     = 
+| sell_price    =500 
+
+| physical_power    = 120
+| magic_power       = 0
+| fire_power        = 0
+| lightning_power   = 78
+| holy_power        = 0
+| critical          = 100
+| physical_guarded  = 66
+| magic_guarded     = 40
+| fire_guarded      = 40
+| lightning_guarded = 52
+| holy_guarded      = 40
+| guard_boost       = 47
+| range             = 
+| sorcery_scaling   = 
+| incant_scaling    = 
+
+| str_scale     = D
+| dex_scale     = D
+| int_scale     = -
+| fai_scale     = -
+| arc_scale     = -
+| str_req       = 30
+| dex_req       = 14
+| int_req       =0 
+| fai_req       =0 
+| arc_req       =0 
+| effects       = Increased damage against [[Dragon]] enemies.
+}}
+
+The '''Dragon Greatclaw''' is a [[Colossal Weapons|Colossal Weapon]], a [[Melee Armament|melee armament]] {{in|er}}.
+
+== Description ==
+{{Description
+
+|EN_line1= Weapon said to have been whittled from the claw of a [[Ancient Dragon Gransax|great, ancient dragon]], wielded by [[Draconic Tree Sentinel|grotesque Tree Sentinels]] who yet serve the [[Erdtree]].
+
+|EN_line2= The claw is enwreathed with [[lightning]], and tears through the dragons' [[Dragon|feeble descendants]] with ease.
+
+|JP_line1= 大古竜の爪を削ったという武器<br>黄金樹に仕える、異形のツリーガードの得物
+
+|JP_line2= その爪は、雷の力を帯びており<br>卑小な竜の末裔たちを引き裂く
+
+}}
+
+== Acquisition ==
+Dropped by the [[Draconic Tree Sentinel]] boss guarding the entrance to [[Leyndell, Royal Capital]] in the [[Capital Outskirts]].
+
+==See Also==
+* [[Dragon King's Cragblade]]
+* [[Dragonclaw]]
+* [[Dragonclaw Shield]]
+* [[Dragonscale Blade]]
+* [[Malformed Dragon Helm]]
+
+{{Navbox Weapons|melee}}
+
+[[ru:Драконий коготь]]

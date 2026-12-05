@@ -1,0 +1,154 @@
+{
+    "mapImage": "ER Full Map Old-min.jpg",
+    "pageCategories": [],
+    "defaultSort": "",
+    "description": "Map of {{ER}} detailing the position and naming of items and locations as they were on the [[Game_Version\/1.00|initial, disc version]] of the game. Before even the [[Game_Version\/1.02|day-one patch]].",
+    "coordinateOrder": "xy",
+    "mapBounds": [
+        [
+            0,
+            0
+        ],
+        [
+            7932,
+            14999
+        ]
+    ],
+    "origin": "bottom-left",
+    "useMarkerClustering": false,
+    "categories": [
+        {
+            "id": "1",
+            "listId": 1,
+            "name": "General",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "2",
+            "listId": 2,
+            "name": "Melee Armament",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": "",
+            "icon": "File:ER Interactive Map Icon Melee Armament.png"
+        },
+        {
+            "id": "3",
+            "listId": 3,
+            "name": "Ranged Weapon",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": "",
+            "icon": "File:ER Interactive Map Icon Ranged Armament.png"
+        },
+        {
+            "id": "4",
+            "listId": 4,
+            "name": "Torch",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": "",
+            "icon": "File:ER Interactive Map Icon Shield.png"
+        },
+        {
+            "id": "5",
+            "listId": 5,
+            "name": "Shield",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": "",
+            "icon": "File:ER Interactive Map Icon Shield.png"
+        }
+    ],
+    "markers": [
+        {
+            "categoryId": "2",
+            "position": [
+                3004.232517666476,
+                9068.821218456884
+            ],
+            "popup": {
+                "title": "Dagger",
+                "description": "Sold by [[Merchant Kal\u00e9]] for 400 [[Runes]].",
+                "link": {
+                    "url": "Dagger",
+                    "label": "Dagger"
+                },
+                "image": "File:ER Icon weapon Dagger.png"
+            },
+            "id": "1"
+        },
+        {
+            "categoryId": "2",
+            "position": [
+                3006.0879985686342,
+                9068.910496348743
+            ],
+            "popup": {
+                "title": "Shortsword",
+                "description": "Sold by [[Merchant Kal\u00e9]] for 600 [[Runes]].",
+                "link": {
+                    "url": "Shortsword",
+                    "label": "Shortsword"
+                },
+                "image": "File:ER Icon weapon Short Sword.png"
+            },
+            "id": "2"
+        },
+        {
+            "categoryId": "4",
+            "position": [
+                3008.146777963819,
+                9068.70999847445
+            ],
+            "popup": {
+                "title": "Torch",
+                "description": "Sold by [[Merchant Kal\u00e9]] for 200 [[Runes]].",
+                "link": {
+                    "url": "Torch",
+                    "label": "Torch"
+                },
+                "image": "File:ER Icon weapon Torch.png"
+            },
+            "id": "3"
+        },
+        {
+            "categoryId": "5",
+            "position": [
+                3004.527239300203,
+                9066.941638492008
+            ],
+            "popup": {
+                "title": "Horse-Crest Wooden Shield",
+                "description": "Sold by [[Merchant K\u00e1le]] for 1000 [[Runes]].",
+                "link": {
+                    "url": "Horse-Crest Wooden Shield",
+                    "label": "Horse-Crest Wooden Shield"
+                },
+                "image": "File:ER Icon shield Horse Crest Wooden Shield.png"
+            },
+            "id": "4"
+        },
+        {
+            "categoryId": "5",
+            "position": [
+                3006.2074609035913,
+                9066.765347002645
+            ],
+            "popup": {
+                "title": "Large Leather Shield",
+                "description": "Sold by [[Merchant Kal\u00e9]] for 600 [[Runes]].",
+                "link": {
+                    "url": "Large Leather Shield",
+                    "label": "Large Leather Shield"
+                },
+                "image": "File:ER Icon shield Large Leather Shield.png"
+            },
+            "id": "5"
+        }
+    ],
+    "paths": [],
+    "regions": []
+}

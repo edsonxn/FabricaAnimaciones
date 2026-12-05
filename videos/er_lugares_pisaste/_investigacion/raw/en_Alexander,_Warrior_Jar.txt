@@ -1,0 +1,1301 @@
+{{Infobox_Character
+|image=Eldenringalexander.jpg
+|title=Alexander, Warrior Jar
+|aka=Iron Fist Alexander (鉄拳のアレキサンダー, ''Tekken no Arekisandā'')
+|type=[[NPC]], [[Cooperator]]
+|race=[[Living Jar]]
+|location=[[Stormhill]]<br/>[[Gael Tunnel]]<br>[[Redmane Castle]]<br>[[Wailing Dunes]]<br>[[Liurnia of the Lakes]]<br>[[Mt. Gelmir]]<br>[[Crumbling Farum Azula]]
+|japanese=戦士の壺、アレキサンダー (Senshi no Tsubo, Arekisandā)|voice=Kevin Howarth}}
+{{Quote|text=I was created to be a warrior vessel. Many great warriors reside within me, ever dreaming of becoming a great champion.
+|speaker=Alexander, Warrior Jar}}
+'''Alexander, Warrior Jar''' is an [[NPC]] in {{ER}}.
+
+==Overview==
+Alexander is a [[Living Jar|living jar]] who travels the [[Lands Between]], honing his strength to become a great warrior.<ref>[[Alexander, Warrior Jar]]: ''"It is my ordeal, you could say. To test myself, to better myself, to fell ever greater foes. And then, one day, we'll be a single great champion. The greatest of them all!"''</ref> Alexander was created to be a warrior vessel, and the remains of many great warriors reside within him.<ref>[[Alexander, Warrior Jar]]: ''"I was created to be a warrior vessel. Many great warriors reside within me, ever dreaming of becoming a great champion."''</ref> He originally came from [[Jarburg]], a hidden village of living jars in [[Liurnia of the Lakes]]; however, he vowed never to return,<ref>[[Alexander, Warrior Jar]]: ''"Yes, indeed, I too have a home. Though it is one to which I have vowed not to return."''</ref> claiming that "the path of champions must be trod alone".<ref>[[Jar-Bairn]]: ''"Have you met Uncle Alexander? He used to live here with us, but then he left, to be a champion. I asked to go with him, but he said "The path of champions must be trod alone"."''</ref>
+
+On his journey to become a grand champion, he seeks out [[Redmane Castle]] in [[Caelid]], following rumours of a festival of combat.<ref>[[Alexander, Warrior Jar]]: ''"Beyond these lands lie the scarlet rot-blighted Caelid Wilds. And upon their southern edge is Redmane Castle, in which a festival of combat is being held. I'd heard whispers of such festivities before..."''</ref> On his way to the festival, he crosses paths with the [[The Tarnished (Protagonist)|Tarnished]] multiple times, often requiring their assistance to get out of unfortunate situations such as being stuck in potholes.
+
+Alexander finally participates in the [[Radahn Festival]], a brawl between several champions and [[Starscourge Radahn]]. Alexander survives the ordeal, however, he suffers damage to his body and is forced to hide for the remainder of the battle.<ref>[[Alexander, Warrior Jar]]: ''"One hit was all it took to crack me, and for my insides to come spilling out... After that, I hid like a coward."''</ref> Undeterred, he replenishes himself with the bodies of mighty warriors littering the battlefield, vowing to grow even stronger.<ref>[[Alexander, Warrior Jar]]: ''"...But don't you think I've given up just yet. As luck would have it, there's a veritable mountain of warriors' bodies right here. If I can just squeeze this bunch down inside me, I'll be a mighty warrior again in no time. And you know... The bodies found here are exceedingly fine. Who could expect any less from the very warriors who fought in the Shattering, the greatest of all wars! Just you wait and see, friend. I'll grow even stronger! Just you wait, when next we meet! Heh heh..."''</ref>
+
+Next, Alexander travels to [[Mt. Gelmir]], hoping to temper his body in the sea of fire,<ref>[[Alexander, Warrior Jar]]: ''"O mountain of fire! Bake me in your flames!"''</ref> such that it would never crack again. Finding the lava to be lukewarm and insufficient to strengthen his vessel, he sets his sights upon the [[Mountaintops of the Giants]], seeking out the flame of ruin.<ref>[[Alexander, Warrior Jar]]: ''"There's an old saying I've caught wind of. "Above the lofty clouds, the icy giant's peak doth soar, here lieth the flame of ruin, which ever burning roars."''</ref>
+
+Alexander travels to the mountaintops, where he witnesses the Tarnished's fight with the [[Fire Giant]].<ref>[[Alexander, Warrior Jar]]: ''"But that aside, I can't believe you felled that giant. It was practically a god..."''</ref> He then finds himself in [[Crumbling Farum Azula|Farum Azula]], where he encounters the Tarnished for a final time. Impressed by his companion's feats of strength, he requests a duel.<ref>[[Alexander, Warrior Jar]]: ''"Would you kindly undertake my ordeal? Come and tell me when you're ready. I've been longing to fight a warrior as accomplished as you."''</ref> The Tarnished emerges victorious and Alexander accepts his defeat, asking the Tarnished to take his innards with his final words.<ref>[[Alexander, Warrior Jar]]: ''"My thanks. I knew you were the stuff of champions. It was a marvellous battle. I implore you, take what I bequeath...from inside me... All vessels are destined to one day break. But the great Alexander lived as a warrior to his last! Ha ha ha ha!"''</ref>
+
+The Tarnished may present these innards to Alexander's nephew, the [[Jar-Bairn]], who vows to become strong like his uncle Alexander.<ref>[[Jar-Bairn]]: ''"Wow, coz, are these... Insides? From Uncle Alexander? ... Thank you, coz. I'm a warrior jar, so I need to be strong. I can really have them, right? I understand. I'll get strong. Strong enough I deserve to have Uncle's insides."''</ref>
+
+==Character Information==
+
+===Basic Info===
+{| class="article-table"
+!Location
+!HP
+!Runes
+!Drops
+|-
+|[[Limgrave]]
+|512
+|1500
+|[[Warrior Jar Shard]]
+|-
+|[[Gael Tunnel]]
+|512
+|1500
+|Warrior Jar Shard
+|-
+|[[Wailing Dunes]] (cooperator)
+|3600
+|
+|
+|-
+|Wailing Dunes
+|1080
+|1500
+|Warrior Jar Shard
+|-
+|Liurnia of the Lakes
+article-table
+|1500
+|Warrior Jar Shard
+|-
+|Mt Gelmir
+article-table
+|1500
+|Warrior Jar Shard
+|-
+|Mountaintops of the Giants
+|8370
+|
+|
+|-
+|Crumbling Farum Azula
+|2946
+|1500
+|[[Shard of Alexander]]
+[[Alexander's Innards]]
+|}
+
+===Quest Items===
+{| class="article-table"
+!Image
+!Item Name
+!Requirements
+|-
+|[[File:ER Icon Armor Jar.png|50x50px]]
+|[[Jar (helm)|Jar]]
+|Obtained from Alexander during Mt. Gelmir encounter.
+|-
+|[[File:Talisman shard of alexander.png|50x50px]]
+|Shard of Alexander
+|Obtained from Alexander after defeating him in Crumbling Farum Azula.
+|-
+|[[File:ER Icon Key Item Alexander's innards.png|50x50px]]
+|Alexander's Innards
+|Obtained from Alexander after defeating him in Crumbling Farum Azula.
+|-
+|[[File:ER Icon Tool exalted flesh.png|50x50px]]
+|[[Exalted Flesh]]
+|Obtained from Alexander during first Limgrave encounter.
+|-
+|[[File:ER Icon Tool exalted flesh.png|50x50px]]
+|Exalted Flesh x3
+|Obtained from Alexander during Liurnia of the Lakes encounter.
+|}
+
+<references group="note" />
+
+==Questline Progression== 
+
+#Limgrave (Stormhill)
+#*''(Optional)'' Alexander can first be found in Stormhill, stuck in a pothole atop a cliff southwest of the Saintsbridge Site of Grace. He will call out once you get close. After talking to him, agree to help him and then stand behind him and hit him. Once you have dealt sufficient damage, he will burst free of the hole. Exhaust his dialogue again to receive an Exhalted Flesh.
+#Limgrave ([[Gael Tunnel]])
+#*''(Optional)'' Alexander can next be found near the Rear Gael Tunnel Site of Grace, accessible via the Limgrave entrance. By progressing through the dungeon from the Caelid entrance, you will be able to unlock the door blocking Alexander's path. Exhaust his dialogue to continue his questline.
+#Caelid (Redmane Castle) 
+#*''(Optional)'' Alexander will be standing in the plaza as long as you have triggered the Radahn Festival. He is also available as a summon during the Starscourge Radahn boss fight.
+#Caelid (Redmane Castle)
+#*After defeating Starscourge Radahn, Alexander can be found near the Site of Grace in the Wailing Dunes. Exhaust his dialogue to progress his questline.
+#Liurnia of the Lakes
+#*(Optional) Alexander will be in a pothole on the cliffs above Jarburg, south of the [[Artist's Shack (Liurnia of the lakes)]]. He will once again ask you to hit him, however doing so will not free him. You must throw an Oil Pot at him, talk to him again, and then hit him several more times to free him. Speak to him again to receive three Exalted Flesh.
+#Mt Gelmir
+#*Alexander can be found in a pool of lava south of [[Fort Laiedd]], near a [[Magma Wyrm]] encounter. To speak to him without taking damage from the lava, ride Torrent to a sloped rock in front of him and dismount. Speak to him to receive the Jar helmet.
+#Mountaintops of the Giants
+#*''(Optional)'' Alexander can be summoned during the Fire Giant boss fight. His summon sign is just inside the arena.
+#Crumbling Farum Azula
+#*Alexander will be standing on a floating platform close to the Dragon Temple Lift Site of Grace. He will request a duel. After defeating him, exhaust his dialogue and pick up Alexander's Innards and a Shard of Alexander.
+#*Alexander's Innards can be given to Jar-Bairn at the end of his own questline.
+
+==Notes==
+
+
+==Dialogue==
+<tabber>
+EN=
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''English Dialogue'''&nbsp;&nbsp;
+|-
+!Calling out when the player is nearby in Limgrave
+|-
+|Hello-o? Can you hear me?
+|-
+|Help me! I'm stuck!
+|-
+|Hello? Hellooo! Anyone?
+|-
+!Introduction in Limgrave
+|-
+|Oh my stars I'm so happy to see you!
+|-
+|I am Alexander, also known as the Iron Fist. And as you can see, I'm stuck here.
+|-
+|Please, can you help me out of this?
+|-
+!"Help him out"
+|-
+|My thanks! A thousand thanks!
+|-
+|Just give me a good smack from the rear, with something nice and big.
+|-
+|And I'll pop clean out. I'm sure!
+|-
+|Don't dally. No no, there's no need to fret, I'm very well trained.
+|-
+|Give it your all, I say!
+|-
+!"Don't help"
+|-
+|I see. More's the pity.
+|-
+|No no. I apologise. Don't you worry about a thing.
+|-
+|Despite my appearance, I am but a chip off a greater jar. I'll pop out eventually, just you wait.
+|-
+!If talked to after selecting "Help him out" but before hitting him
+|-
+|Come on, give me a good smack from behind with something nice and big.
+|-
+|I'll pop clean out. I'm sure, of it!
+|-
+!If talked to after selecting "Don't help"
+|-
+|Ah, what's that look, good sir/lady?
+|-
+|Are you willing to help me out after all?
+|-
+!When hit
+|-
+|Ah!
+|-
+|Ouuch!
+|-
+|Ahhh!
+|-
+!When hit from the front
+|-
+|G-good gosh, stop, please! That's my face!
+|-
+|Smack me from the other end! The other end!
+|-
+!If talked to after hitting him, but not freeing him
+|-
+|Don't stop now, friend.
+|-
+|Just keeping clobbering away at the old behind!
+|-
+|Put those doubts to rest, I'll be just fine. I'm very well trained.
+|-
+|Give it your all, I say!
+|-
+!After freeing him
+|-
+|Ahh! Well played, good sir/lady. Well played!
+|-
+|Though that mighty wallop of yours almost spelt the end of me!
+|-
+|Ha ha ha ha!
+|-
+|Well, I'm out now, and that's what counts.
+|-
+|I thank you, and as a token of my appreciation, I'd like you to have this.
+|-
+!If talked to again
+|-
+|Once again, the pleasure is mine. I am the warrior jar known as Alexander. Iron Fist Alexander, in fact.
+|-
+|I journey to the east, where I intend to further my education in the ways of war.
+|-
+|Beyond these lands lie the scarlet rot-blighted Caelid Wilds.
+|-
+|And upon their southern edge is Redmane Castle, in which a festival of combat is being held.
+|-
+|I'd heard whispers of such festivities before...
+|-
+|Doesn't the notion set your breast aflutter!
+|-
+|Ha ha ha ha!
+|-
+!If talked to again
+|-
+|I'm heading eastward.
+|-
+|To Redmane Castle on the southern edge of the scarlet rot-blighted Caelid Wilds.
+|-
+|I've heard there's to be a festival held there.
+|-
+!If talked to in Gael Tunnel (already encountered in Limgrave)
+|-
+|Oh, I hadn't expected to see your face again.
+|-
+|Are you heading to the festival of combat, too?
+|-
+|Oh, no need to be coy with me.
+|-
+|Judging by the fine wallop you gave the old backside earlier, I would venture you're something of a warrior yourself.
+|-
+|The mere thought of such a festival gets the blood pumping, eh!
+|-
+|Now, now, according to my calculations, passing through this road should lead us to the Caelid Wilds.
+|-
+|But however you slice it, it seems we've reached a dead end.
+|-
+|I'm sorry to have raised your hopes.
+|-
+|It seems my calculations must have been off...
+|-
+!If talked to in Gael Tunnel (first encounter)
+|-
+|Ah, if it isn't a Tarnished warrior.
+|-
+|Are you travelling my way?
+|-
+|I'm heading to the festival at Redmane Castle, on the southern edge of the scarlet rot-blighted Caelid Wilds.
+|-
+|Oh, no need to be coy with me.
+|-
+|I can tell from your bearing you're skilled in the arts of combat.
+|-
+|Ah, yes, the mere thought of such a festival gets the blood pumping, eh!
+|-
+|I am the warrior jar, Iron Fist Alexander.
+|-
+|And according to my calculations, passing through this road should lead us to the Caelid Wilds.
+|-
+|But however you slice it, it seems we've reached a dead end.
+|-
+|I'm sorry to have raised your hopes.
+|-
+|It seems my calculations must have been off...
+|-
+!If talked to again
+|-
+|I was created to be a warrior vessel.
+|-
+|Many great warriors reside within me, ever dreaming of becoming a great champion.
+|-
+|It's my destiny. And the reason for which I quest.
+|-
+|It is my ordeal, you could say. To test myself, to better myself, to fell ever greater foes.
+|-
+|And then, one day, we'll be a single great champion. The greatest of them all!
+|-
+|What do you think, eh? How do you rate my chances?
+|-
+|Heh heh...
+|-
+!After opening the door in Gael Tunnel (if previously spoken to in Gael Tunnel)
+|-
+|...!
+|-
+|Good sir/lady, where did you spring from?
+|-
+|This was supposed to be a dead end, I'm sure of it.
+|-
+|What's going on here? A door, from thin air!
+|-
+|Well, stranger things happen at sea, or so I'm told, but onward! To the Caelid Wilds.
+|-
+|I suppose my calculations were right all along. You should head this way as well, friend.
+|-
+|Heh heh...
+|-
+!After opening the door in Gael Tunnel (if not previously spoken to in Gael Tunnel)
+|-
+|...!
+|-
+|The esteemed warrior. Where did you spring from?
+|-
+|This was supposed to be a dead end, I'm sure of it.
+|-
+|What's going on here? A door, from thin air!
+|-
+|Well, stranger things happen at sea, or so I'm told, but onward! To the Caelid Wilds.
+|-
+|Gosh, that dead-end had me rather stumped!
+|-
+|Heh heh...
+|-
+!After opening the door in Gael Tunnel (first meeting)
+|-
+|...!
+|-
+|Where did you spring from?
+|-
+|This was supposed to be a dead end, I'm sure of it.
+|-
+|What's going on here? A door, from thin air!
+|-
+|Well, stranger things happen at sea, or so I'm told, but onward I shall go.
+|-
+|I am the warrior jar, Iron Fist Alexander.
+|-
+|I was heading to Redmane Castle on the southern edge of the scarlet rot-blighted Caelid Wilds.
+|-
+|Where a festival is being held. Until I was stumped by that dead end!
+|-
+|Heh heh...
+|-
+!If talked to again
+|-
+|It's time I set off.
+|-
+|To the festival at Redmane Castle on the southern edge of the scarlet rot-blighted Caelid Wilds.
+|-
+|Doesn't the thought just set your heart aflutter!
+|-
+!If talked to at Castle Redmane (if previously met)
+|-
+|Ah, you came, how delightful!
+|-
+|Indeed, I thought I might find you here.
+|-
+|By the by, do you know for whom this festival is being held?
+|-
+|Well, it is none other than General Radahn himself!
+|-
+|To think, I could face a great champion of the Shattering, a demigod in the flesh...
+|-
+|In truth I quiver at the thought, such is his frightful repute.
+|-
+|But! The fear simply assures me the ordeal is worth undertaking!
+|-
+|Now, be sure to get a good vantage, my friend.
+|-
+|I, Iron Fist Alexander, do hereby vow to unflinchingly brave this ordeal.
+|-
+!If talked to at Castle Redmane (first meeting)
+|-
+|Ah, if it isn't a Tarnished warrior.
+|-
+|I am the warrior jar, Iron Fist Alexander. The pleasure is mine.
+|-
+|Do you know for whom this festival is being held?
+|-
+|Well, it is none other than General Radahn himself!
+|-
+|To think, I could face a great champion of the Shattering, a demigod in the flesh...
+|-
+|In truth I quiver at the thought, such is his frightful repute.
+|-
+|But! The fear simply assures me the ordeal is worth undertaking!
+|-
+|Be sure to get a good vantage, my friend.
+|-
+|I, Iron Fist Alexander, do hereby vow to unflinchingly brave this ordeal.
+|-
+!If talked to again
+|-
+|Be sure to get a good vantage, my friend.
+|-
+|I, Iron Fist Alexander, do hereby vow to unflinchingly brave this ordeal.
+|-
+!If talked to after defeating Starscourge Radahn
+|-
+|A-ah, hello there.
+|-
+|It was a battle marvellously fought. You are well and truly a champion, friend.
+|-
+|I, on the other hand, am nothing but a crock.
+|-
+|One hit was all it took to crack me, and for my insides to come spilling out...
+|-
+|After that, I hid like a coward.
+|-
+|And as such, I can hardly stand to face one such as you.
+|-
+!If talked to again
+|-
+|...But don't you think I've given up just yet.
+|-
+|As luck would have it, there's a veritable mountain of warriors' bodies right here.
+|-
+|If I can just squeeze this bunch down inside me, I'll be a mighty warrior again in no time.
+|-
+|And you know... The bodies found here are exceedingly fine.
+|-
+|Who could expect any less from the very warriors who fought in the Shattering, the greatest of all wars!
+|-
+|Just you wait and see, friend. I'll grow even stronger!
+|-
+|Just you wait, when next we meet!
+|-
+|Heh heh...
+|-
+!If talked to again
+|-
+|The bodies found here are exceedingly fine.
+|-
+|Who could expect any less from the very warriors who fought in the Shattering, the greatest of all wars!
+|-
+|Just you wait and see, friend. I'll grow even stronger!
+|-
+|Just you wait, when next we meet!
+|-
+|Heh heh...
+|-
+!If talked to again
+|-
+|Alright lads, I'm going to take you on a little journey.
+|-
+|You'll all be inside me, and be part of me.
+|-
+|From now on, we're all in it together.
+|-
+|So let's all of us dream big.
+|-
+!Calling out when the player is nearby in Liurnia of the Lakes
+|-
+|Hello-o? Can you hear me?
+|-
+|Help me! I'm stuck!
+|-
+|Hello? Hellooo! Anyone?
+|-
+!If talked to in Liurnia of the Lakes (if previously helped in Limgrave)
+|-
+|Ahh, hello! How nice it is to see a friendly face!
+|-
+|As you can surmise, I've got myself stuck in another hole.
+|-
+|Would you mind helping me out, again?
+|-
+!If talked to in Liurnia of the Lakes (if not previously helped in Limgrave)
+|-
+|Ahh, hello! How nice it is to see a friendly face!
+|-
+|As you can surmise, I've got myself stuck in a hole.
+|-
+|Would you mind helping me out?
+|-
+!"Help him out"
+|-
+|My thanks in advance, I know you're the man/woman for the job!
+|-
+|You know what to do, hm?
+|-
+|Give me a good smack from behind with something nice and big.
+|-
+|Don't worry about my wound sustained at the festival.
+|-
+|I'm stuck back together good and proper!
+|-
+|Just give it your all!
+|-
+!"Don't help"
+|-
+|I see. More's the pity.
+|-
+|No no. I apologise. Don't you worry about a thing.
+|-
+|Despite my appearance, I am but a chip off a greater jar. I'll pop out eventually, just you wait.
+|-
+!When hit
+|-
+|Ah!
+|-
+|Ouuch!
+|-
+!After hitting him several times
+|-
+|P-please! Wait. I have a terrible feeling about this!
+|-
+|Would you stop hitting me for a minute!
+|-
+!If talked to again
+|-
+|I can feel my lower half is stuck on something.
+|-
+|I don't think you can get me out just by hitting me, this time.
+|-
+|Hmm...
+|-
+|Let's think... Perhaps there's a way to slide me out a little more smoothly...
+|-
+|What if I could somehow be made slippery, or somesuch?
+|-
+!If talked to after throwing an Oil Pot at him
+|-
+|By the gods you are a man/woman of vision!
+|-
+|This will have me as slippery as a toad.
+|-
+|I have a good feeling about this, my friend.
+|-
+|Right! Give me a good smack from behind with something nice and big!
+|-
+!After freeing him
+|-
+|My thanks! To you and your razor-sharp wits.
+|-
+|As a token of my thanks, I'd like you to have this.
+|-
+|Deary me, I'm oilier than a toad!
+|-
+|There were countless oil jars back where I'm from, actually.
+|-
+|And now I know what it's like to be one of them!
+|-
+|Heh heh...
+|-
+!If talked to again
+|-
+|Yes, indeed, I too have a home.
+|-
+|Though it is one to which I have vowed not to return.
+|-
+|So, I thought I might look out from atop the cliff, but as I drew closer and closer...
+|-
+|Pow! Wouldn't you know it, I was perfectly stuck in that blasted hole.
+|-
+|I can feel the warriors inside admonishing me for my mawkishness.
+|-
+|To walk the path of champions, one cannot cleave to the past!
+|-
+|I'm headed to the fiery mount in the north.
+|-
+|I can strengthen myself there, without fear of cracking this vessel.
+|-
+|I will forge myself anew in its flames!
+|-
+!If talked to again
+|-
+|I'm headed to the fiery mount in the north.
+|-
+|I can strengthen myself there, without fear of cracking this vessel.
+|-
+|I will forge myself anew in its flames!
+|-
+!Calling out when the player is nearby in Mt. Gelmir
+|-
+|Ngh!
+|-
+|Rnnngh!
+|-
+|O mountain of fire! Bake me in your flames!
+|-
+|Rrrrngh!
+|-
+!If talked to in Mt. Gelmir
+|-
+|Nnngh!
+|-
+|Ah, good sir, what business might you have in such a place as this?
+|-
+|Ah, good lady, what business might you have in such a place as this?
+|-
+|I hardly think you're here to temper yourself with flame, considering that fleshly form of yours.
+|-
+|Your timing though, is impeccable as ever!
+|-
+|I've been making just the thing for you on my journey here.
+|-
+|Take it, I'm sure it'll suit you to a tee.
+|-
+|But oh, it's hardly more than lukewarm here.
+|-
+|I won't be able to temper my body such that it'll never crack again.
+|-
+|Perhaps I'll head eastward.
+|-
+|There's an old saying I've caught wind of.
+|-
+|"Above the lofty clouds, the icy giant's peak doth soar, here lieth the flame of ruin, which ever burning roars."
+|-
+!If talked to in Crumbling Farum Azula
+|-
+|Ah, I see you've finally made it here yourself.
+|-
+|The city hanging in the air is slowly crumbling. What an incredible place we find ourselves.
+|-
+|But that aside, I can't believe you felled that giant. It was practically a god...
+|-
+|I doubt there's another soul out there who could've done the same.
+|-
+|Of course I count myself, the great Alexander, among the many.
+|-
+|Which means, I've but one thing to ask of you.
+|-
+|Would you kindly undertake my ordeal?
+|-
+|Come and tell me when you're ready.
+|-
+|I've been longing to fight a warrior as accomplished as you.
+|-
+!If talked to again
+|-
+|You are ready then, I take it?
+|-
+|Then let us begin!
+|-
+|I am the great jar warrior, Iron Fist Alexander!
+|-
+|Lend me strength, O warriors within!
+|-
+|I am the great jar warrior, Iron Fist Alexander!
+|-
+!If the player is defeated (Crumbling Farum Azula)
+|-
+|Good sir/lady, I can't believe your heart was in it at all.
+|-
+!If Alexander is defeated (Crumbling Farum Azula)
+|-
+|As I suspected... Victory...was impossible.
+|-
+|This vessel...was found lacking...
+|-
+!If talked to after his defeat
+|-
+|My thanks. I knew you were the stuff of champions.
+|-
+|It was a marvellous battle.
+|-
+|I implore you, take what I bequeath...from inside me...
+|-
+|All vessels are destined to one day break.
+|-
+|But the great Alexander lived as a warrior to his last!
+|-
+|Ha ha ha ha!
+|-
+!If attacked (prior to Crumbling Farum Azula)
+|-
+|Ngh!
+|-
+|What are you playing at?
+|-
+|This is no time for games!
+|-
+!If turned hostile
+|-
+|Wait, I see. I see it now.
+|-
+|Humans all lose their wits, eventually.
+|-
+|Then there's nothing left to say, except...
+|-
+|I am Iron Fist Alexander!
+|-
+|The great jar warrior!
+|-
+!If the player is killed
+|-
+|A finer battle was never witnessed.
+|-
+|How do you fancy joining the lads inside, eh?
+|-
+|Death
+|-
+|How could this...
+|-
+|Was my whole existence... just a crock?
+|}
+
+|-|JP=
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''Japanese Dialogue'''&nbsp;&nbsp;
+|-
+!Calling out when the player is nearby in Limgrave
+|-
+|…おーい、誰かいないかー？
+|-
+|助けてくれー、嵌ってしまったんだー
+|-
+|おーい、おーい、誰かー
+|-
+!Introduction in Limgrave
+|-
+|おお、貴公、よくきてくれた！
+|-
+|俺は戦士の壺、鉄拳アレキサンダー。見ての通り、穴に嵌ってしまってな
+|-
+|脱出を手伝って欲しいんだ
+|-
+!"Help him out"
+|-
+|そうか！感謝する
+|-
+|では、俺の尻を、何か大きなもので殴りつけてくれ
+|-
+|そのまますぽっと抜けるようにな
+|-
+|なあに、俺は丈夫だ。鍛えているからな
+|-
+|思い切りやってくれていいぞ
+|-
+!"Don't help"
+|-
+|そうか…、残念だ…
+|-
+|いや、すまなかった。貴公が気にすることはない
+|-
+|こう見えて俺も壺の端くれ。いつかころっと抜けるだろうさ
+|-
+!If talked to after selecting "Help him out" but before hitting him
+|-
+|さあ、俺の尻を、何か大きなもので殴りつけてくれ
+|-
+|そのまますぽっと抜けるようにな
+|-
+!If talked to after selecting "Don't help"
+|-
+|…貴公、どうした？ 
+|-
+|もしかして、脱出を手伝ってくれるのか？
+|-
+!When hit
+|-
+|おうっ！
+|-
+|おおうっ！
+|-
+|おおうっ！
+|-
+!When hit from the front
+|-
+|ちょっ、貴公、待ってくれ！そっちは顔だ！
+|-
+|俺の尻を、尻の方を殴りつけてくれ！
+|-
+!If talked to after hitting him, but not freeing him
+|-
+|貴公、もっとだ
+|-
+|もっと、俺の尻を殴りつけてくれ
+|-
+|なあに、俺は丈夫だ。鍛えているからな
+|-
+|思い切りやってくれていいぞ
+|-
+!After freeing him
+|-
+|ああ、貴公、見事な一撃だったぞ！ 
+|-
+|このアレキサンダー、危うく割れるところであった
+|-
+|ワッハッハッハ
+|-
+|しかし、おかげで何とか抜け出せた
+|-
+|ありがとう。感謝の印に、これを受け取って欲しい
+|-
+!If talked to again
+|-
+|改めて、俺は戦士の壺、鉄拳アレキサンダー
+|-
+|己を鍛えるため、東に向かっているんだ
+|-
+|この地の先には、朱く腐ったケイリッドの野がある
+|-
+|その南端にある赤獅子城で、戦祭りが開かれると聞いてな
+|-
+|戦祭りなど、伝承の中でしか知らなかったが
+|-
+|何とも胸の躍ることだと思わないか？
+|-
+|ワッハッハッハ
+|-
+!If talked to again
+|-
+|俺は、東に向かっているんだ
+|-
+|朱く腐ったケイリッドの野、その南端にある赤獅子城で
+|-
+|戦祭りが開かれると聞いてな
+|-
+!If talked to in Gael Tunnel (already encountered in Limgrave)
+|-
+|おお、また会うことになるとはな
+|-
+|もしや貴公も、戦祭りに向かっているのでは？
+|-
+|いやいや、隠す必要はない
+|-
+|先だって我が尻を叩いた見事な一撃、貴公もまた手練れの戦士なれば
+|-
+|戦祭りに胸躍るのは当然のことだからな
+|-
+|それにしても、俺の見立てでは、この坑道を抜ければケイリッドの野に出るはずなのだが…
+|-
+|どうにもここは行き止まりのようだ
+|-
+|期待してもらったのに、すまないのだが
+|-
+|俺としたことが、見立て違いだったようだ…
+|-
+!If talked to in Gael Tunnel (first encounter)
+|-
+|おお貴公、褪せ人の戦士か
+|-
+|もしや貴公も、向かっているのでは？
+|-
+|朱く腐ったケイリッドの野、その南端にある赤獅子城で開かれる、戦祭りに
+|-
+|いやいや、隠す必要はない
+|-
+|見たところ、貴公もまた手練れの戦士なれば
+|-
+|戦祭りに胸躍るのは当然のことだからな
+|-
+|俺は戦士の壺、鉄拳アレキサンダー
+|-
+|見立てでは、この坑道を抜ければケイリッドの野に出るはずなのだが…
+|-
+|どうにもここは行き止まりのようだ
+|-
+|期待してもらったのに、すまないのだが
+|-
+|俺としたことが、見立て違いだったようだ…
+|-
+!If talked to again
+|-
+|…俺は、戦士の壺として作られたんだ
+|-
+|数多の戦士たちが、俺の中にあり、英雄たる夢を見続けている
+|-
+|それは俺の運命。だからこそ俺は、求めるのだ
+|-
+|試練を。己を試し、鍛える、強く大きな敵を
+|-
+|そしていつか、俺たちは英雄となる。もっとも強い英雄に
+|-
+|どうだい？俺たちは、なれると思うかい？
+|-
+|ワッハッハッハ
+|-
+!After opening the door in Gael Tunnel (if previously spoken to in Gael Tunnel)
+|-
+|...!
+|-
+|おお、貴公、どこから現れたのだ？
+|-
+|そちらは確か、行き止まりだったはず…
+|-
+|…なんと。いつの間に、扉が現れたのだ！
+|-
+|不思議なこともあるものだが、これで、ケイリッドの野に行けそうだな
+|-
+|やはり俺の見立て通りだ。貴公も、是非この道を使うとよい
+|-
+|ワッハッハッハ
+|-
+!After opening the door in Gael Tunnel (if not previously spoken to in Gael Tunnel)
+|-
+|...!
+|-
+|おお、貴公、どこから現れたのだ？
+|-
+|そちらは確か、行き止まりだったはず…
+|-
+|…なんと。いつの間に、扉が現れたのだ！
+|-
+|不思議なこともあるものだが、これで、ケイリッドの野に行けそうだな
+|-
+|行き止まりに困っていたのだよ
+|-
+|ワッハッハッハ
+|-
+!After opening the door in Gael Tunnel (first meeting)
+|-
+|...!
+|-
+|おお、貴公、どこから現れたのだ？
+|-
+|そちらは確か、行き止まりだったはず…
+|-
+|…なんと。いつの間に、扉が現れたのだ！
+|-
+|不思議なこともあるものだが、これで、先に行けそうだな
+|-
+|ああ、俺は戦士の壺、鉄拳アレキサンダー
+|-
+|朱く腐ったケイリッドの野、その南端にある赤獅子城で開かれるという
+|-
+|戦祭りに向かっていたのだが、行き止まりに困っていたのだよ
+|-
+|ワッハッハッハ
+|-
+!If talked to again
+|-
+|さて、そろそろ向かうとするか
+|-
+|朱く腐ったケイリッドの野、その南端にある赤獅子城で、戦祭りは開かれる
+|-
+|何とも胸の躍ることじゃあないか
+|-
+!If talked to at Castle Redmane (if previously met)
+|-
+|おお、貴公、やはりきたのだな！
+|-
+|嬉しいぞ。俺の見込んだとおりだ
+|-
+|それに、貴公聞いているか？この戦祭りが、誰をおくるものなのか
+|-
+|かの戦神、将軍ラダーンというではないか
+|-
+|まさか、デミゴッドそして破砕戦争最大の英雄と見えることができるとは
+|-
+|…ああ、俺は震えているんだ。恐ろしいのさ
+|-
+|だがこの戦慄こそ、挑むべき試練の証
+|-
+|…貴公も、見ていてくれよ
+|-
+|鉄拳アレキサンダー、決して臆さず、勇ましく戦い抜くと誓おう
+|-
+!If talked to at Castle Redmane (first meeting)
+|-
+|おお貴公、褪せ人の戦士か
+|-
+|俺は戦士の壺、鉄拳アレキサンダー。よろしく頼む
+|-
+|貴公、聞いているか？この戦祭りが、誰をおくるものなのか
+|-
+|かの戦神、将軍ラダーンというではないか
+|-
+|まさか、デミゴッドそして破砕戦争最大の英雄と見えることができるとは
+|-
+|…ああ、俺は震えているんだ。恐ろしいのさ
+|-
+|だがこの戦慄こそ、挑むべき試練の証
+|-
+|…貴公も、見ていてくれよ
+|-
+|鉄拳アレキサンダー、決して臆さず、勇ましく戦い抜くと誓おう
+|-
+!If talked to again
+|-
+|…貴公も、見ていてくれよ
+|-
+|鉄拳アレキサンダー、決して臆さず、勇ましく戦い抜くと誓おう
+|-
+!If talked to after defeating Starscourge Radahn
+|-
+|…ああ、貴公か
+|-
+|見事な戦いであったな。貴公こそ、英雄よ
+|-
+|…それに比べ俺は、ダメ壺であった
+|-
+|一撃でひび割れ、中身がかなりこぼれてしまって…
+|-
+|そこからは、ただの臆病者だった
+|-
+|…貴公に合わせる顔もないよ
+|-
+!If talked to again
+|-
+|…ああ、だが、俺は諦めてはいないぞ
+|-
+|幸いここには、戦士たちの死体がたくさんある
+|-
+|それを集め、俺の中に詰め込めば、俺はまた戦士の壺になれる
+|-
+|…それに、この地の死体は皆すばらしい
+|-
+|さすがは、あの破砕戦争を戦った戦士たちよ
+|-
+|貴公、俺はもっと強くなるぞ
+|-
+|楽しみにしていてくれよ。いつかまた会う時を
+|-
+|ワッハッハッハ
+|-
+!If talked to again
+|-
+|…この地の死体は皆すばらしい
+|-
+|さすがは、あの破砕戦争を戦った戦士たちよ
+|-
+|貴公、俺はもっと強くなるぞ
+|-
+|楽しみにしていてくれよ。いつかまた会う時を
+|-
+|ワッハッハッハ
+|-
+!If talked to again
+|-
+|…さあ戦士よ、我の中身になってくれ
+|-
+|我の中身になってくれ
+|-
+|そして、共に見ようではないか
+|-
+|英雄たる夢を
+|-
+!Calling out when the player is nearby in Liurnia of the Lakes
+|-
+|…おーい、誰かいないかー？
+|-
+|助けてくれー、嵌ってしまったんだー
+|-
+|おーい、おーい、誰かー
+|-
+!If talked to in Liurnia of the Lakes (if previously helped in Limgrave)
+|-
+|おお、貴公、久しいな！よくきてくれた！
+|-
+|見ての通り、また穴に嵌ってしまってな
+|-
+|また、脱出を手伝って欲しいんだ
+|-
+!If talked to in Liurnia of the Lakes (if not previously helped in Limgrave)
+|-
+|おお、貴公、久しいな！よくきてくれた！
+|-
+|見ての通り、穴に嵌ってしまってな
+|-
+|脱出を手伝って欲しいんだ
+|-
+!"Help him out"
+|-
+|それでこそ貴公よ！感謝する
+|-
+|では、あとは分かるよな？
+|-
+|俺の尻を、何か大きなもので殴りつけてくれ
+|-
+|ああ、戦祭りの傷なら大丈夫だ
+|-
+|もうぴったりとくっついているよ
+|-
+|だから、思い切りやってくれていいぞ
+|-
+!"Don't help"
+|-
+|そうか…、残念だ…
+|-
+|いや、すまなかった。貴公が気にすることはない
+|-
+|こう見えて俺も壺の端くれ。いつかころっと抜けるだろうさ
+|-
+!When hit
+|-
+|おうっ！
+|-
+|おおうっ！
+|-
+!After hitting him several times
+|-
+|貴公、待ってくれ！嫌な予感がする！
+|-
+|殴るのをやめてくれないか！
+|-
+!If talked to again
+|-
+|…どうやら、下半身がどこか引っかかっているようだ
+|-
+|このまま殴ってもらっても、抜けそうにない…
+|-
+|…うーむ…
+|-
+|何とか、こう…、つるんと抜け出す方法はないだろうか
+|-
+|俺がぬるぬるならよかったのだが…
+|-
+!If talked to after throwing an Oil Pot at him
+|-
+|おお、貴公、冴えているな！
+|-
+|確かにこれは、ぬるぬるだ
+|-
+|これなら、いけそうな気がするぞ
+|-
+|さあ、俺の尻を、何か大きなもので殴りつけてくれ！
+|-
+!After freeing him
+|-
+|ああ、ありがとう。貴公の機転で助かった
+|-
+|感謝の印に、これを受け取って欲しい
+|-
+|いや、しかし、これはまたぬるぬるだな
+|-
+|故郷にも幾人か油壷がいたものだが…
+|-
+|今やっと、やつらの気持ちが分かったわ
+|-
+|ワッハッハッハ
+|-
+!If talked to again
+|-
+|…ああ、俺にも故郷があるんだ
+|-
+|二度と帰らぬと決めているがな
+|-
+|まあ、ただ、崖の上から眺めるくらいならよいと思って、のこのこと近づき
+|-
+|見事、穴に嵌ってしまったというわけさ
+|-
+|…我が内にある戦士たちが、俺の弱気を叱ったのだと思うよ
+|-
+|英雄をめざすものならば、郷愁は捨てていけとな
+|-
+|…北の火の山に、向かうとするよ
+|-
+|あれから、考えたんだ。壺として強くなり、ひび割れぬために
+|-
+|この体に焼き入れが必要だとな
+|-
+!If talked to again
+|-
+|…北の火の山に、向かうとするよ
+|-
+|あれから、考えたんだ。壺として強くなり、ひび割れぬために
+|-
+|この体に焼き入れが必要だとな
+|-
+!Calling out when the player is nearby in Mt. Gelmir
+|-
+|ぬおっ！
+|-
+|ぬおおおおおうっ！
+|-
+|火の山よ！我、アレキサンダーを焼くがよい！
+|-
+|ぬおおおおおうっ！
+|-
+!If talked to in Mt. Gelmir
+|-
+|ぬおおっ…
+|-
+|うん、貴公、どうしてこんなところに？
+|-
+|肉の身では、焼かれて強くなることもあるまいに
+|-
+|ああ、だが、丁度よかった
+|-
+|貴公のために、旅をしながら作ってみたのだ
+|-
+|受け取ってくれ。きっと似合うと思う
+|-
+|ああ、それにしても、ここは思ったより温いな
+|-
+|これでは我が体を、決して割れぬまで鍛えることはできそうにない
+|-
+|…東に向かってみるとするか
+|-
+|ほら、古い伝承にあるだろう
+|-
+|遥か雲の上、雪深い巨人の山嶺に、滅びの火がずっと燃えていると…
+|-
+!If talked to in Crumbling Farum Azula
+|-
+|…おお、貴公も辿り着いていたのだな
+|-
+|空に浮かんだ街が、ゆっくりと壊れていく…。この地は、まこと不思議な場所よな
+|-
+|…それにしても、あの神のごとき巨人を倒すなど
+|-
+|貴公以外には決してできぬことだろう
+|-
+|…もちろん、このアレキサンダーを含めてだ
+|-
+|…それでな、貴公にひとつ願いがあるのだ
+|-
+|我が試練となってはくれぬか
+|-
+|…準備ができたら、もう一度声をかけて欲しい
+|-
+|俺は、万全の貴公と戦いたいのだ
+|-
+!If talked to again
+|-
+|貴公、準備はよいのだな
+|-
+|では、はじめようか
+|-
+|我こそは壺の戦士、鉄拳アレキサンダー！
+|-
+|我が内にある戦士たちよ、力を貸したまえ！
+|-
+|共に英雄となるために！
+|-
+!If the player is defeated (Crumbling Farum Azula)
+|-
+|…貴公、そんなものではないだろう？
+|-
+!If Alexander is defeated (Crumbling Farum Azula)
+|-
+|…やはり、とうてい届かぬか
+|-
+|この器では、足りぬのだな…
+|-
+!If talked to after his defeat
+|-
+|ありがとう。さすがは俺の見込んだ英雄だ
+|-
+|素晴らしい、戦いであった
+|-
+|是非、受け取ってくれ。俺の中身を
+|-
+|壺はいつか壊れるもの
+|-
+|このアレキサンダーは、最後まで戦士の壺であったぞ！
+|-
+|ワ―ッハッハッハ
+|-
+!If attacked (prior to Crumbling Farum Azula)
+|-
+|ぐわっ！
+|-
+|貴公、何をするか！
+|-
+|やめるんだ！
+|-
+!If turned hostile
+|-
+|なるほど、そういうことか
+|-
+|人はいつか正気を失う
+|-
+|ならば、もう何も言うまい
+|-
+|我こそは鉄拳アレキサンダー！
+|-
+|壺の戦士よ！
+|-
+!If the player is killed
+|-
+|…見事な、戦いであった
+|-
+|我の中身に、なってはくれぬか？
+|-
+|Death
+|-
+|…まさか、こんな…
+|-
+|俺は、出来損ない…ダメ壺だったのか…？
+|}
+</tabber>
+
+==Gallery==
+<gallery position=center spacing=small>
+ER NPC Alexander (Stormhill) (1.1).png|Ironfist Alexander at Stormhill
+ER Menu Icon Alexander.png|{{cut}} Alexander HUD element
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox characters}}
+[[Category:Characters]]
+[[Category:NPC]]
+[[Category:Cooperators]]
+
+[[ru:Александр, Железный кулак]]

@@ -1,0 +1,82 @@
+{{Infobox Weapon
+| title         = Marais Executioner's Sword
+| japanese      = マレー家の執行剣<br/>(Marē-ke no Shikkōken)
+| image         = ER Icon weapon Marais Executioner's Sword.png
+| type          = Greatsword  
+| attack_type   = Standard/Pierce
+| skills        = Eochaid's Dancing Blade
+| fp_cost       =15 
+| weight        =  11.5
+| buy_price     = 
+| sell_price    =1000 
+
+| physical_power    = 94
+| magic_power       = 61
+| fire_power        = 0
+| lightning_power   = 0
+| holy_power        = 0
+| critical          = 100
+| physical_guarded  = 68
+| magic_guarded     = 49
+| fire_guarded      = 36
+| lightning_guarded = 36
+| holy_guarded      = 36
+| guard_boost       = 46
+| incant_scaling    = 
+| range             = 
+| sorcery_scaling   = 
+
+| str_scale     =C 
+| dex_scale     =E 
+| int_scale     = -
+| fai_scale     = -
+| arc_scale     =D 
+| str_req       =24 
+| dex_req       =14 
+| int_req       =0 
+| fai_req       =0 
+| arc_req       =23 
+| effects       = 
+}}
+'''Marais Executioner's Sword''' is a [[weapons|melee armament]] found in {{ER}}.
+
+== Description ==
+{{Description
+
+|EN_line1= Storied sword of [[House Marais]], the family of executioners who presided over [[the Shaded Castle]]. One of the [[Legendary Armaments (Achievement/Trophy)|legendary armaments]].
+
+|EN_line2= [[Elemer of the Briar]], the [[Bell Bearing Hunter]], snatched the sword from the site of his looming execution, and furnished it with [[Skills|battle skills]] from his home of [[Eochaid]].
+
+|EN_line3= [[Unique Skill]]: [[Eochaid's Dancing Blade]]
+
+|EN_line4= Infuse the sword with energy, then fling it forwards in a corkscrew attack. The sword continuously deals damage while violently spinning. Charge the attack to increase reach and duration of the spin.
+
+|JP_line1= [[The Shaded Castle|日陰城]]の城主にして処刑人の一族たる<br/>[[House Marais|マレー家]]の宝剣。「伝説の武器」のひとつ 
+
+|JP_line2= 鈴玉狩りとして恐れられた、[[Elemer of the Briar|鉄茨のエレメール]]は<br/>処刑場でこれを奪い、自らの得物とし<br/>故郷たる[[Eochaid|エオヒド]]の戦技を付与したのだ
+
+|JP_line3= 専用戦技「エオヒドの剣舞」
+
+|JP_line4= 剣に気を宿し、捻りを加え前方に放つ戦技<br/>その剣は激しく回転し、連続でダメージを与える<br/>タメ使用で飛距離を増し、回転の持続時間も増す
+
+}}
+
+== Acquisition ==
+Defeat [[Elemer of the Briar]].
+
+==Upgrading==
+
+==Notes==
+* 
+
+==See Also==
+* [[Briar Armor]]
+* [[Briar Gauntlets]]
+* [[Briar Greatshield]]
+* [[Briar Greaves]]
+* [[Briar Helm]]
+* [[Regalia of Eochaid]]
+
+{{Navbox Weapons|melee}}
+
+[[ru:Меч палача Марэ]]

@@ -1,0 +1,73 @@
+{{Infobox Location
+|type      = Hero's Grave
+|title     = Fringefolk Hero's Grave
+|region    = [[Limgrave]]
+|bosses    = [[Ulcerated Tree Spirit]]
+|image     = ER Poison Swamp Fringefolk Hero's Grave.png
+}}
+
+The '''Fringefolk Hero's Grave''' is a [[dungeon]] in {{ER}}.
+
+==Overview ==
+This [[Hero's Grave]] is located in [[Limgrave]], connected to the underground [[Stranded Graveyard]]. It is locked behind a fog gate, but is accessible after expending two [[Stonesword Key]]s to open the [[seal]]. This sprawling tomb houses the remains of [[fringefolk]] who fought valiantly for the [[Erdtree]] and earned the heroic honor of [[Erdtree Burial|Erdtree burial]]. Though it is primarily guarded by the [[spirits]] of [[Exile Soldier]]s and [[Banished Knight]]s, its main walkways are tracks for a [[Merciless Chariot]]. Additionally, a pair of [[Grafted Scion]]s lurk near the [[Erdtree's Favor]] talisman. The Erdtree burial chamber contains the ashes of [[Banished Knight Oleg]] and is protected by an [[Ulcerated Tree Spirit]].
+
+==Sites of Grace ==
+<tabber>
+|-|Stranded Graveyard = 
+
+{{Infobox Location
+|type  = Grace
+|title = Stranded Graveyard
+|image = ER Site of Grace Stranded Graveyard.png
+
+}}
+
+The {{PAGENAME}} does not contain a dedicated [[site of grace]]. The nearest is the {{grace}} '''Stranded Graveyard''' site of grace, which is found at the entrance to the dungeon. It is between the Stranded Graveyard and the lift to Limgrave.
+
+</tabber>
+
+==Bosses==
+*[[Ulcerated Tree Spirit]]
+
+==Enemies==
+*[[Exile Soldier]]
+*[[Banished Knight]]
+*[[Grafted Scion]]
+*[[Fanged Imp]]
+
+==Notable Loot==
+*[[Poisonbone Dart]]
+*[[Golden Rune 5]]
+*[[Lightning Grease]]
+*[[Erdtree's Favor]]
+*[[Stonesword Key]]
+*[[Dragonwound Grease]]
+*[[Grave Glovewort 1]]
+*[[Golden Seed]] (obtained from Ulcerated Tree Spirit)
+*[[Banished Knight Oleg Ashes]] (obtained from Ulcerated Tree Spirit)
+*[[Erdtree Greatbow]] (obtained by destroying Chariot)
+*[[Dragon Communion Seal]] (obtained from Banished Knight)
+
+==Gallery==
+<gallery>
+ER Location Fringefolk Hero's Grave.png|Fringefolk Hero's Grave exterior (1)
+ER Location Fringefolk Hero's Grave (1.1).png|Fringefolk Hero's Grave exterior (2)
+ER Statue Hero's Grave.png|Erdtree burial statue (1)
+ER Statue Hero's Grave01.png|Erdtree burial statue (2)
+ER Statue Hero's Grave02.png|Erdtree burial statue (3)
+ER Statue Hero's Grave03.png|Erdtree burial statue (4)
+ER Statue Hero's Grave Erdtree01.png|Erdtree burial statue marches to the Erdtree
+Fringefolk Grave Knight Seal Praying.jpg|A Banished Knight's spirit holding the Dragon Communion Seal.
+Eldenringfringefolkhg.jpeg|Fringefolk Hero's Grave
+Fringefolk Grave Temple Detail.jpg|Temple inside the Fringefolk Hero's Grave.
+Fringefolk Grave Temple.jpg|Close-up of the temple inside the Fringefolk Hero's Grave.
+Fringefolk Grave Banner.jpg|A Dragon Communion Banner inside the Fringefolk Hero's Grave.
+Erdtree Burial Ceiling Roots.jpg|Erdtree roots collecting corpses from the ceiling.
+</gallery>
+
+==See also==
+{{Navbox Locations|Limgrave}}
+[[Category:Locations]]
+[[Category:Hero's Graves]]
+
+[[ru:Могила героя окраин]]

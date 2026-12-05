@@ -1,0 +1,92 @@
+{{Infobox Enemy
+|image= ER Enemy Albinauric Archer.png
+|location= [[Consecrated Snowfield]]<br>[[Ordina, Liturgical Town]]
+}}
+'''{{PAGENAME}}''' is an [[enemy]] in {{ER}}.
+
+==Overview==
+Female [[Albinauric]]s that have become masters of archery. They don armor made from [[Blue Silver|blue silver]], a material born from the same [[mother]] as the archers themselves that provides protection from [[magic]] and [[frost]].<ref>[[Blue Silver Mail Armor]]</ref> Some have chosen to compensate for their weak legs by riding on [[Archer's Wolf|Dire Wolves]] but even then, they are capable of picking off a target from great distances. Their [[Albinauric Bow]] splits their arrows into three magical homing projectiles for extra effect. 
+
+{{Infobox Enemy
+|image = ER Albinauric Archer.jpg
+|location = [[Consecrated Snowfield]]
+|hp= Consecrated Snowfield:
+*3,348
+|runes= Consecrated Snowfield:
+*4,243
+*4,711 (Wolfback)
+|drops= [[Blue Silver Set]]<br>[[Albinauric Bow]]<br>[[Albinauric Bloodclot]]
+}}
+
+==Drops==
+{| class="article-table"
+|+
+!Item
+!Drop Rate
+!Notes
+|-
+|[[Albinauric Bloodclot]]
+| 15%
+|
+|-
+|[[Albinauric Bow]]
+| 4%
+|
+|-
+|[[Blue Silver Mail Hood]]
+| 2%
+|
+|-
+|[[Blue Silver Mail Armor]]
+| 2%
+|
+|-
+|[[Blue Silver Bracelets]]
+| 2%
+|
+|-
+|[[Blue Silver Mail Skirt]]
+| 2%
+|
+|-
+|[[Arrow]]
+| 10%
+|x5 arrows per drop
+|-
+|[[St. Trina's Arrow]]
+| 2.5%
+|x5 arrows per drop
+|}
+
+== Strategy ==
+The '''{{PAGENAME}}'''s are dangerous and a bit of a nuisance even from a distance they shoot three magical arrows at the player that can deal devastating damage. They are very agile with their wolf and can evade the players attacks their wolf can cause frostbite with their frost breathe.
+
+It’s also important to note that when players do kill their mount the '''{{PAGENAME}}''' will still continue shooting their arrows at the player but there are some useful tips for defeating them having a fully upgraded Ballista or crossbow will stagger them allowing the player to get a hit in and repeating the process.
+
+==Notes==
+* The [[wp:Tibia|tibia]] also known as the shinbone or shankbone, is the larger, stronger, and anterior (frontal) of the two bones in the leg below the knee. The first generation of Albinaurics lost the use of their tibias, and are unable to walk on their own.
+* Unlike male [[Elder Albinauric]]s, female Albinaurics don't appear to suffer from their fatal condition of their legs disappearing.
+
+==Trivia==
+* Internal name: '''WolfRider''' (ID: 3170)
+* ''Albinauric'' is a constructed term derived from Latin roots ''[https://en.m.wiktionary.org/wiki/albus albus]'' (pale, white) and ''[[wp:Gold|aurum]]'' (gold), suggesting an approximation of silver made from gold.
+
+==Gallery==
+<gallery>
+ER Concept Art AlbinauricArcher.jpg|Albinauric Archer [[Concept Art|concept art]]
+</gallery>
+
+==See Also==
+*[[Albinauric]]
+*[[Second-Generation Albinauric]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+
+{{Missing data|}}
+
+[[Category:Enemies]]
+[[Category:Albinaurics]]
+
+[[ru:Лучница-альбинорка]]

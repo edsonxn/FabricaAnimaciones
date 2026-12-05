@@ -1,0 +1,151 @@
+{{Región
+| titulo      = 
+| imagen      = Liurnia, tierra encharcada.png
+| fuente      = 
+| tipo        = Región
+| subareas    = [[Camino de Bellum]]
+[[Despeñarruinas]]<br />[[Altar del claro de luna]]
+| mazmorra    = [[Academia de Raya Lucaria]]
+}}
+{{Cita|texto=La mayor parte de Liurnia, conocida por sus vastos bosques y su sempiterna niebla, se está hundiendo en las aguas de un humedal.|habla=Mapa: Liurnia, oeste}}
+'''{{PAGENAME}}''' es una localización y una región en ''[[Elden Ring]]''.
+
+==Subáreas==
+*[[Camino de Bellum]]
+*[[Despeñarruinas]]
+*[[Altar del claro de luna]]
+
+==Mazmorras==
+<gallery position="center" captionalign="center">
+Eldenringstillwater.jpeg|[[Cueva de Aguaponzoña]]
+Lakeside Crystal Cave 2.png|[[Caverna de cristal del humedal]]
+Eldenringcliffbottom.jpeg|[[Catacumbas al pie del acantilado]] 
+ER Black Knife Catacombs.png|[[Catacumbas de los Cuchillos Negros]] 
+ER Raya Lucaria Crystal Tunnel.png|[[Mina de cristal de Raya Lucaria]]
+ER Academy Crystal Cave.png|[[Caverna de cristal de la Academia]]
+Elden Ring Ruin Strewn Precipice.png|[[Despeñarruinas]]
+Caria Manor 2.png|[[Mansión de los Caria]]
+Eldenringcarianstudyhallentrance.jpeg|[[Liceo cariano]]
+ER Roads End Catacombs.png|[[Catacumbas de Finisenda]]
+</gallery>
+
+==Puntos de interés==
+<gallery position="center" captionalign="center">
+Eldenringirith.jpeg|[[Iglesia de Irith]]
+Eldenringmalefactors.jpeg|[[Cárcel eterna del Malhechor]]
+Eldenringpurifiedruins.jpeg|[[Ruinas purificadas]]
+Eldenringlaskyar.jpeg|[[Ruinas de Laskyar]]
+Eldenringboilprawn.jpeg|[[Cabaña del marisquero]]
+Slumbering Wolf Shack.png|[[Cabaña del lobo aletargado]]
+Eldenringlookouttowerliurnia.jpeg|[[Atalaya de la calzada (Liurnia)]]
+ER Village of the Albinaurics 2.jpeg|[[Aldea de los albináuricos]]
+Manus Celes up (2).png|[[Catedral de Manus Celes]]
+Chelona 2.png|[[Torre de Chelona]]
+Eldenringacademygate.jpeg|[[Asentamiento frente a la Academia]]
+ER Temple Quarter.jpeg|[[Barrio de los templos]]
+Eldenringjarburg.jpeg|[[Tarroburgo]]
+Eldenringartistsshackliurnia.jpeg|[[Cabaña del artista (Liurnia)]]
+Divine Tower of Liurnia.png|[[Torre sagrada de Liurnia]]
+ER Converted Tower.jpeg|[[Torre de los conversos]]
+ER The Four Belfries.jpeg|[[Los cuatro campanarios]]
+Vyke Invade.png|[[Iglesia de la Inhibición]]
+Bellum Church.png|[[Iglesia de Bellum]]
+The Three sister.png|[[Tres Hermanas]]
+Ranni Rise.png|[[Torre de Ranni]]
+ER Ainsel River Well.png|[[Pozo del río Ainsel]]
+Frenzy Vil.png|[[Aldea de la llama frenética]]
+Frenzy Tower 3.png|[[Torre de la llama frenética]]
+Converted Fringe tower.png|[[Torre marginal de los conversos]]
+Eldenringtestus.jpeg|[[Torre de Testu]]
+Evergaol not generic.png|[[Cárcel eterna de la Tumba Real]]
+Eldenringchurchofvows.jpg|[[Iglesia de los Juramentos]]
+ER Cuckoo's Evergaol.jpeg|[[Cárcel eterna del Cuco]]
+Deep Ainsel River Well.png|[[Pozo profundo de Ainsel]]
+ER Kingsrealm Ruins.jpeg|[[Ruinas de los dominios reales]]
+Eldenringuldpalace.jpeg|[[Ruinas del palacio de Uld]]
+Renna's Rise.png|[[Torre de Renna]]
+Seluvis Rise.png|[[Torre de Seluvis]]
+Lunar Estate Ruins.png|[[Ruinas de la finca lunar]]
+Moonfolk Ruins.png|[[Ruinas de los selénicos]]
+Alecto Evergaol.png|[[Cárcel eterna de la jefa conspiradora]]
+Eldenringminorerdtreeliurniaeast.jpeg|[[Árbol Áureo pequeño (Liurnia este)]]
+ER Minor Erdtree Liurnia W.jpeg|[[Árbol Áureo pequeño (Liurnia oeste)]]
+Rose Church.png|[[Iglesia de la Rosa]]
+ER Revenger's Shack.jpeg|[[Cabaña del vengador]]
+Lift 3.png|[[Gran Elevador de Dectus]]
+</gallery>
+
+==Lugares de Gracia==
+===Liurnia, tierra encharcada===
+*Acantilado frente al humedal
+*Orilla sur del humedal de Liurnia
+*Ruinas de Laskyar
+*Isla pintoresca
+*Asentamiento frente a la Academia
+*Puerta sur de Raya Lucaria
+*Puerta principal de la Academia
+*Calzada sur de Liurnia
+*Calzada norte de Liurnia
+*Puente hacia el asentamiento
+*Cabaña del artista
+*Orilla este del humedal de Liurnia
+*Tarroburgo
+*Alcoba de Ranni
+*Meseta este
+*Iglesia de los Juramentos
+*Laberinto en ruinas
+*Recinto de los mausoleos
+*Cabaña del lobo aletargado
+*Cabaña del marisquero
+*Ruinas caídas del humedal
+*Capricho del humedal
+*Aldea de los albináuricos
+*Torre de los conversos
+*Cabaña del vengador
+*Barrio de los templos
+*Soto cristalino
+*Pie de los cuatro campanarios
+*Los cuatro campanarios
+*Isla del Hechicero
+*Puente en arcos de la puerta este
+*Norte del asentamiento
+*Orilla norte del humedal de Liurnia
+*Camino a la mansión
+*Puerta principal de la mansión de los Caria
+*Nivel superior de la mansión
+*Nivel inferior de la mansión
+*Patio-observatorio lunar real
+*Torre de Ranni
+*Retaguardia de la mansión de los Caria
+*El desfiladero
+*Aldea oculta en el desfiladero
+*Catacumbas al pie del acantilado
+*Catacumbas de Finisenda
+*Catacumbas de los Cuchillos Negros
+*Cueva de Aguaponzoña
+*Caverna de cristal del humedal
+*Caverna de cristal de la Academia
+*Mina de cristal de Raya Lucaria
+*Entrada al liceo
+*Puente de la torre de Liurnia
+*Torre sagrada de Liurnia
+
+===[[Camino de Bellum]]===
+*Puerta este de Raya Lucaria
+*Iglesia de Bellum
+*Gran Elevador de Dectus
+*Afueras de la aldea de la llama frenética
+*Iglesia de la Inhibición
+
+===[[Despeñarruinas]]===
+*Saliente de Despeñarruinas
+*Mirador de Despeñarruinas
+*Dragón de magma Makar
+
+===[[Altar del claro de luna]]===
+*Altar del claro de luna
+*Catedral de Manus Celes
+*Sur del altar
+
+[[Categoría:Regiones]]
+[[Categoría:Localizaciones]]

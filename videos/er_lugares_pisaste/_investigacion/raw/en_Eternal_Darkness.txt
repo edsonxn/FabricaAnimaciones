@@ -1,0 +1,54 @@
+{{Infobox_Item
+| title       = Eternal Darkness
+| image       = ER Icon Spell Eternal Darkness.png
+| japanese = 永遠の暗黒<br>(Eien no Ankoku)
+| type        = Sorcery
+| sub_type    = Night
+| item_effect = Creates a dark space that draws in [[spells]]
+| fp_cost     = 25
+| hp_cost     = 
+| slots_used  = 1
+| int_req     = 35
+| fai_req     = 0
+| arc_req     = 0
+| buy_price   = 
+| obtained    = [[Swamp Lookout Tower]]
+}}
+
+'''Eternal Darkness''' is a [[Spells|spell]] in {{ER}}.
+
+==Description==
+{{Description
+|EN_line1= Forbidden sorcery of [[Sellia, Town of Sorcery]].
+|EN_line2= Creates a space of darkness that draws in [[sorceries]] and [[incantations]]. This sorcery can be cast while in motion.
+|EN_line3= Originally a lost sorcery of the [[Eternal Cities|Eternal City]]; the despair that brought about its ruin made manifest.
+
+|JP_line1= [[Sellia, Town of Sorcery|魔術街サリア]]の禁断の魔術
+|JP_line2= 暗黒を生じ、魔術や祈祷を引き寄せる<br>足を止めずに使用できる
+|JP_line3= それは、永遠の都の失われた魔術であり<br>その滅びをもたらした、絶望であったという
+}}
+
+==Effects==
+* 
+
+==Acquisition==
+'''Loot:''' [[Caelid]]
+*Acquired from a corpse inside the [[Swamp Lookout Tower]].
+
+==Notes==
+* [[Greater Will]], [[Astel]]s, and [[Fallingstar Beast]]s live within a [[Abyss|lightless void]] far away.
+* Astel destroyed an Eternal City and stole its false night sky.
+
+==Trivia==
+* {{PAGENAME}} creates a [[wp:Black hole|black hole]].
+
+==See also==
+* [[Astel, Naturalborn of the Void]]
+* [[Meteorite]]
+* [[Meteorite of Astel]]
+* [[Metyr, Mother of Fingers]]
+* [[Night]]
+
+{{Navbox Spells}}
+
+[[ru:Вечная тьма]]

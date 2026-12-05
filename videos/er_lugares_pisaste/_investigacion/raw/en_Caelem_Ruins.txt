@@ -1,0 +1,55 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = ER Caelem Ruins.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Ruin
+|region   = [[Caelid]]
+|location =
+|owner    =
+}}
+
+'''Caelem Ruins''' is a location in {{ER}}.
+
+==Overview==
+A ruin in the north-west of Caelid, east of the [[Shack of the Rotting]]. The ruin is littered with exploding [[Putrid Corpse]]s and patrolled by [[Flame Chariot]]s. A pair of Pumpkin Heads reside in the cellar below the structure.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Caelem Ruins  = 
+
+{{Infobox Location
+
+|title =  Caelem Ruins
+|image =  ER Caelem Ruins Grace.png
+
+}}
+
+Found just north of the ruin.
+
+</tabber>
+
+==Bosses==
+*[[Mad Pumpkin Head (Hammer) & Mad Pumpkin Head (Flail)]]
+==Enemies==
+*[[Burning Putrid Corpse]]
+*[[Flame Chariot]]
+==Notable Loot==
+*[[Drawstring Fire Grease]]
+*[[Visage Shield]] (dropped by Mad Pumpkin Heads)
+==Crafting Materials==
+*[[Faded Erdleaf Flower]]
+*[[Smoldering Butterfly]]
+
+{{Navbox Locations}}
+[[Category: Locations]]
+[[Category: Ruins]]
+
+[[ru:Руины Калема]]

@@ -1,0 +1,143 @@
+{{Infobox Enemy
+|label  = Sword
+|label2 = Partisan
+|label3 = Greatbow
+|image = ER Mausoleum Knight w Sword.png
+|image2= ER Mausoleum Knight w Partisan.png
+|image3= ER Mausoleum Knight w Greatbow.png
+|location = 
+* [[Black Knife Catacombs]]
+* [[Consecrated Snowfield]]
+* [[Deeproot Depths]]
+* [[Liurnia of the Lakes]]
+|hp= 1,305–3,960
+|runes= 406–4,056
+|drops= 
+[[Knight's Greatsword]]<br/>[[Partisan]]<br/>[[Eclipse Crest Greatshield]]<br/>[[Greatbow]]<br/>[[Mausoleum Knight Set]]<br/>[[Great Arrow]]
+}}
+{{Quote
+| citation = Mausoleum Knight Armor
+| text     = Armor worn by headless knights who endlessly guard the Wandering Mausoleum. The wing-shaped ornaments on its back evoke the Deathbird. A self-inflicted curse that ties the spirits of these loyal knights to the land, having willingly beheaded themselves so that they may serve their masters in death.
+}}
+
+'''{{PAGENAME}}s''' is [[enemies]] in {{ER}}.
+
+==Overview==
+The Mausoleum Knights of [[Castle Sol]] willingly beheaded themselves to serve their masters in [[Death]], a self-inflicted curse that bound their [[souls]] to the [[Lands Between|land]].<ref name="Mausoleum Knight Armor"/> In doing so, they became phantasmal guardians of the [[Wandering Mausoleum]]s—enormous, tolling belfries interring the soulless cadavers of dead [[Demigods]].<ref name="Mausoleum Surcoat">[[Mausoleum Surcoat]]: ''"Armor worn by headless soldiers who endlessly guard the Wandering Mausoleum. The surcoat depicts the mausoleum bell, which rings in constant mourning for the soulless demigods."''</ref><ref name="Mausoleum Gauntlets">[[Mausoleum Gauntlets]]: ''"Rust-worn and stained through unending conflict."''</ref><ref name="Stranded Soul">[[Stranded Soul]] <small>([[Tombsward]])</small>: ''"The mausoleum prowls. Cradling the soulless demigod. O Marika, Queen Eternal. He is your unwanted child."''</ref> [[Lhutel the Headless]], leader of the Mausoleum Knights, sacrificed her life to continue serving a soulless Demigod until their revival, earning her the [[Hero's Graves|hero's honor]] of [[Erdtree Burial]].<ref name="Lhutel the Headless">[[Lhutel the Headless]]: ''"Legendary ashen remains. Use to summon the spirit of Lhutel the Headless. Spirit of a headless knight who leads the mausoleum soldiers. Wields a lance enrobed in Death and hurls spectral lances at foes. Lhutel sacrificed her life so that in Death she could continue to protect a soulless demigod until their revival, earning her the hero's honor of Erdtree Burial."''</ref>
+
+The Knights commanded the [[Mausoleum Soldier]]s and [[Mausoleum Foot Soldier]]s, and maintained a large presence in [[Tombsward]], northern [[Liurnia of the Lakes|Liurnia]], and around the [[Nameless Eternal City]] in the [[Deeproot Depths]]. A detachment at [[Noklateo, the Shrouded City]] included [[Headless Troll]]s, [[Headless Gladiator]]s, and [[Headless Fallen Hawk Soldier]]s.
+
+They wore wing-shaped ornaments on their backs to evoke the wicked [[Deathbirds]] of old<ref name="Mausoleum Knight Armor">[[Mausoleum Knight Armor]]: ''"Armor worn by headless knights who endlessly guard the Wandering Mausoleum. The wing-shaped ornaments on its back evoke the Deathbird. A self-inflicted curse that ties the spirits of these loyal knights to the land, having willingly beheaded themselves so that they may serve their masters in death."''</ref><ref name="Hidden Plumage">{{cut}} [[Hidden Plumage]]: ''"Rarely-seen dark plumage found inside the wing. […] Death's bearers were once said to have taken the form of birds, symbolized by these black feathers"''</ref>—offspring of the [[Twinbird]] who burned death in cold [[ghostflame]] to release vengeful spirits.<ref name="Twinbird Kite Shield">[[Twinbird Kite Shield]]: ''"Shield featuring a vividly painted twinbird. The twinbird is said to be the envoy of an outer god, and mother of the Deathbirds. At dwindling levels of HP, this shield slightly boosts both attack and defense."''</ref><ref name="Hefty Rancor Pot">[[Hefty Rancor Pot]]: ''"In times of old, the dead were burned with ghostflame, and from those cinders arose vengeful spirits."''</ref> Their [[crest]]ed shields displayed the [[sun]] in [[eclipse]], a [[star]] that protected the soulless by keeping [[Rune of Death|Destined Death]] at bay.<ref name="Eclipse Crest Heater Shield">[[Eclipse Crest Heater Shield]]: ''"The sun in eclipse is said to be the symbol of the Wandering Mausoleum where the soulless demigods slumber."''</ref><ref>[[Eclipse Crest Greatshield]]: ''"Metal greatshield painted with a sun in eclipse. Carried by the headless mausoleum knights. The eclipsed sun, drained of color, is the protective star of soulless demigods. It aids the mausoleum knights by keeping Destined Death at bay."''</ref><ref name="Mausoleum Knight Gauntlets">[[Mausoleum Knight Gauntlets]]: ''"Time has yet to dull their luster."''</ref> They bore weapons enrobed in the [[Prince of Death]]'s black-and-gold [[Prince of Death's Flame|flame]], inflicting {{dmg|holy}} [[Holy damage]] and {{dmg|death}} [[Death Blight]] buildup,<ref name="Death Flare">[[Death Flare]]: ''"Set the lusterless sun ablaze with the Prince of Death's flames, inflicting the death ailment upon foes. Follow up with an additional input to bring down the armament, triggering an explosion."''</ref> and they hurled phantasmal spears.<ref name="Spectral Lance">[[Ash of War: Spectral Lance|Spectral Lance]]: ''"Skill of the headless Mausoleum Knights. Hurl a phantasmic spear at foes."''</ref>
+
+==Locations==
+* [[Bellum Highway]] <small>([[Black Knife Catacombs]] exterior)</small> x1
+* [[Consecrated Snowfield]]
+* [[Deeproot Depths]]
+* [[Liurnia of the Lakes]] <small>(northeast of the [[Academy of Raya Lucaria]])</small>
+* [[Nameless Eternal City]]
+{{Enemy table|start}}
+{{Enemy table|row
+| zone  = [[Bellum Highway]], [[Liurnia of the Lakes]]
+| hp    = 1,305
+| runes = 406
+}}
+{{Enemy table|row
+| zone  = [[Deeproot Depths]], [[Nameless Eternal City]]
+| hp    = 2,376
+| runes = 1,383
+}}
+{{Enemy table|row
+| zone  = [[Consecrated Snowfield]]
+| hp    = 3,960
+| runes = 4,056
+}}
+{{Enemy table|end}}
+
+==Drops==
+{{Drops table|start}}
+{{Drops table|row
+| name      = [[Knight's Greatsword]]
+| drop rate = 4.00
+| quantity  = 
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Partisan]]
+| drop rate = 4.00
+| quantity  = 
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Eclipse Crest Greatshield]]
+| drop rate = 4.00
+| quantity  = 
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Greatbow]]
+| drop rate = 4.00
+| quantity  = 
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Mausoleum Knight Armor]]
+| drop rate = 3.00
+| quantity  = 
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Mausoleum Knight Gauntlets]]
+| drop rate = 3.00
+| quantity  = 
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Mausoleum Knight Greaves]]
+| drop rate = 3.00
+| quantity  = 
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Great Arrow]]
+| drop rate = 15.00
+| quantity  = 5
+| notes     = 
+}}
+{{Drops table|end}}
+
+==Moveset==
+{{Missing data|stats, moves}}
+
+==Notes==
+* Certain Mausoleum Knights in the Nameless Eternal City are [[mounts|mounted]] on [[Mausoleum Knight's Steed|Headless Steeds]].
+* Mausoleum Knights in the vicinity of Wandering Mausoleums stop respawning once the Mausoleum is used.
+* [[Mausoleum Knight (boss)|Mausoleum Knight]] is a Great Church [[Nightreign Bosses|boss]] in {{ERN}}.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Mausoleum Knight w Partisan.png|Mausoleum Knight (partisan)
+ER Mausoleum Knight w Greatbow.png|Mausoleum Knight (greatbow)
+ER Enemy Mausoleum Knight's Steed.png|[[Mausoleum Knight's Steed]]
+ER Emblem Mausoleum Knight Cape.png|Mausoleum Knight cape emblem
+ER Render Mausoleum Knight.png|Mausoleum Knight render
+ER Render Mausoleum Knight01.png|Mausoleum Knight render
+</gallery>
+
+==See Also==
+*[[Mausoleum Foot Soldier]]
+*[[Mausoleum Soldier]]
+*[[Mausoleum Soldier Ashes]]
+*[[Death Rite Bird]]
+*[[Gravebird]]
+*[[Wandering Mausoleum]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+
+[[Category:Enemies]]
+[[Category:Factions]]
+[[Category:Knights]]
+
+[[ru:Рыцарь Мавзолея]]
+[[Category:Nightreign Bosses]]

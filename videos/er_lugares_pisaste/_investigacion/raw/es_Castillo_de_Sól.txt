@@ -1,0 +1,19 @@
+{{Esbozo}}
+{{Mazmorra
+| titulo  = 
+| imagen  = Castillo de Sól.png
+| fuente  = 
+| region  = [[Picos de los gigantes]]
+| tipo    = Mazmorra
+| jefe    = [[Comandante Niall]]
+| imagen2 = 
+| fuente2 = 
+}}
+El '''{{PAGENAME}}''' es una localización y una mazmorra en ''[[Elden Ring]]''. Está ubicado en los [[Picos de los gigantes]].
+
+==Lugares de Gracia==
+*Puerta principal del castillo de Sól
+*Iglesia del Eclipse
+*Azotea del castillo de Sól
+
+[[Categoría:Localizaciones]]

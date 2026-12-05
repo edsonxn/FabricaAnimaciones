@@ -1,0 +1,136 @@
+{{Región
+| titulo      = 
+| imagen      = Necrolimbo.png
+| fuente      = 
+| tipo        = Región
+| subareas    = [[Tumba abandonada]]
+[[Colina Tormentosa]]<br />[[Península del Llanto]]
+| mazmorra    = [[Castillo de Velo Tormentoso]]
+}}
+{{Cita|texto=El dominio de Necrolimbo, al sur del Árbol Áureo, colinda con los acantilados noroccidentales de Velo Tormentoso y, bajo sus cielos siempre nublados, se extienden las estepas de las tierras pálidas.|habla=Mapa: Necrolimbo, oeste}}
+'''{{PAGENAME}}''' ('''Limgrave''' en la versión latinoamericana) es una localización y una región en ''[[Elden Ring]]''.
+
+==Subáreas==
+*[[Tumba abandonada]]
+*[[Colina Tormentosa]]
+*[[Península del Llanto]]
+
+==Mazmorras==
+<Gallery position="center" captionalign="center">
+Eldenringcaveofknowledge.jpeg|[[Cueva del Conocimiento]]
+ER Poison Swamp Fringefolk Hero's Grave.png|[[Tumba del héroe de los aledaños]]
+ER Dungeon Entrance Groveside Cave.png|[[Cueva de la arboleda]]
+Eldenringstormfoot.jpeg|[[Catacumbas de Escarpe Tormentoso]]
+ER Dungeon Entrance Coastal Cave.png|[[Cueva del litoral]]
+Eldenringmurkwaterd.jpeg|[[Catacumbas de Agualóbrega]]
+Eldenringmurkwaterc.jpeg|[[Cueva de Agualóbrega]]
+ER Dungeon Entrance Limgrave Tunnels.png|[[Mina de Necrolimbo]]
+Eldenringhighroadcave.jpeg|[[Cueva de Altasenda]]
+Eldenringdeathtouched.jpeg|[[Catacumbas de la Muerte]]
+Eldenringearthbore.jpeg|[[Cueva soterraña]]
+Eldenringmornetunnel.jpeg|[[Galería de Morne]]
+ER Dungeon Tombsward Catacombs.png|[[Catacumbas de la necrohondonada]]
+Eldenringimpalers.jpeg|[[Catacumbas del Empalador]]
+Eldenringtombswardcave.jpeg|[[Cueva de la necrohondonada]]
+ER Dungeon Castle Morne Exterior.png|[[Castillo de Morne]]
+</Gallery>
+
+==Puntos de interés==
+<Gallery position="center" captionalign="center">
+ER Landmark Chapel of Anticipation Interior.png|[[Capilla de la espera]]
+ER Landmark Stranded Graveyard.png|[[Tumba abandonada]]
+Elden Ring Church of Elleh Front Entrance View.png|[[Iglesia de Elleh]]
+Elden Ring Gatefront Ruins South View.png|[[Ruinas de la puerta]]
+Eldenringstormgate.jpeg|[[Puerta Tormentosa]]
+Eldenringstormhillshack.jpeg|[[Cabaña en Colina Tormentosa]]
+Eldenringwarmasters.jpeg|[[Cabaña del Señor de la Guerra]]
+ER Location Limgrave Colosseum.png|[[Coliseo de Necrolimbo]]
+Eldenringsummonwater.jpeg|[[Aldea de Aguainvocante]]
+Eldenringthirdchurch.jpeg|[[Tercera iglesia de Márika]]
+Eldenringartistsshack.jpeg|[[Cabaña del artista (Necrolimbo)]]
+Eldenringstormhillevergaol.jpeg|[[Cárcel eterna en Colina Tormentosa]]
+Eldenringsiofrariverwell.jpeg|[[Pozo del río Siofra]]
+Divine Tower of Limgrave - MENU Load 00005 PS5.png|[[Torre sagrada de Necrolimbo]]
+Elden Ring Church of Dragon Communion Interior.png|[[Iglesia de la Comunión Dragontina]]
+Eldenringdragonburnt.jpeg|[[Ruinas abrasadas por un dragón]]
+Eldenringwaypoint.jpeg|[[Ruinas de una posta]]
+Eldenringmistwoodr.jpeg|[[Ruinas del bosque neblinoso]]
+Eldenringminorerdtreelimgrave.jpeg|[[Árbol Áureo pequeño (Necrolimbo)]]
+Eldenringforlornhoundevergaol.jpeg|[[Cárcel eterna del Sabueso Desolado]]
+Eldenringbridgeofsacrifice.jpeg|[[Puente del sacrificio]]
+ER Landmark Fort Haight.png|[[Fuerte de Haight]]
+Eldenringoridys.jpeg|[[Torre de Oridys]]
+ER Landmark Forest Lookout Tower.png|[[Torre vigía del bosque]]
+Eldenringailingvillage.jpeg|[[La aldea enfermada]]
+Eldenringcallu.jpeg|[[Baptisterio de Callu]]
+Eldenringdemihumanforest.jpeg|[[Ruinas del bosque del semihumano]]
+Eldenringminorerdtreeweeping.jpeg|[[Árbol Áureo pequeño (Península del Llanto)]]
+Eldenringchurchofpilgrimage.jpeg|[[Iglesia de peregrinación]]
+Eldenringtombswardr.jpeg|[[Ruinas de la necrohondonada]]
+Eldenringweepingevergaol.jpeg|[[Cárcel eterna del llanto]]
+Eldenringfourthchurch.jpeg|[[Cuarta iglesia de Márika]]
+Eldenringwitchbane.jpeg|[[Ruinas de la Perdición de la Bruja]]
+Eldenringisolatedmerchant.jpeg|[[Cabaña del comerciante solitario]]
+Eldenringtowerofreturn.jpeg|[[Torre de retorno]]
+</Gallery>
+
+==Lugares de Gracia==
+===Necrolimbo===
+*El primer paso
+*Iglesia de Elleh
+*Parte delantera de la puerta
+*Sótano de las ruinas de la posta
+*Cabaña del artista
+*Tercera iglesia de Márika
+*Alrededores del Fuerte de Haight
+*Sur de la charca de Agheel
+*Norte de la charca de Agheel
+*Iglesia de la Comunión Dragontina
+*Ruinas a orillas del mar
+*Afueras del bosque neblinoso
+*Ribera de Agualóbrega
+*Afueras de la Aldea de Aguainvocante
+*Catacumbas de Escarpe Tormentoso
+*Catacumbas de Agualóbrega
+*Cueva de la arboleda
+*Cueva del litoral
+*Cueva de Agualóbrega
+*Cueva de Altasenda
+*Mina de Necrolimbo
+
+===[[Tumba abandonada]]===
+*Cueva del Conocimiento
+*Tumba abandonada
+
+===[[Colina Tormentosa]]===
+*Cabaña en Colina Tormentosa
+*Túnel de la guardia del castillo
+*Margit, el Augurio Caído
+*Cabaña del Señor de la Guerra
+*Puente de los Santos
+*Catacumbas de la Muerte
+*Puente de la torre de Necrolimbo
+*Torre sagrada de Necrolimbo
+
+===[[Península del Llanto]]===
+*Iglesia de peregrinación
+*Muralla del castillo de Morne
+*La necrohondonada
+*Sur de la torre vigía
+*Afueras de la aldea enfermada
+*Claro impactado por meteoros
+*Cabaña del comerciante solitario
+*Cuarta iglesia de Márika
+*Puente del sacrificio
+*Elevador del castillo de Morne
+*Retaguardia del castillo
+*Patio de los reos
+*Fosa de los lamentos de Morne
+*Catacumbas del Empalador
+*Catacumbas de la necrohondonada
+*Cueva soterraña
+*Cueva de la necrohondonada
+*Galería de Morne
+
+[[Categoría:Regiones]]
+[[Categoría:Localizaciones]]

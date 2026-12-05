@@ -1,0 +1,53 @@
+{{Infobox Armor
+| title      = Briar Armor
+| image      = ER Icon Armor Briar Armor.png
+| type       = Chest
+| altered    = Yes
+| weight     =  11.8
+| buy_price  =6000 
+| sell_price =500 
+
+| physical   = 12.9
+| vs_strike  = 11.4
+| vs_slash   = 13.5
+| vs_pierce  = 12.4
+| magic      = 10.9
+| fire       = 12.4
+| lightning  = 8.8
+| holy       = 10.9
+| immunity   = 35
+| robustness = 71
+| focus      = 24
+| vitality   = 24
+| poise      = 14
+}}
+'''Briar Armor''' is an [[armor|armor piece]] found in {{ER}}.
+
+It is part of the [[Briar Set]]. 
+
+== Description ==
+{{Description
+|EN=
+''Battered iron armor from a [[Eochaid|foreign land]]. Worn by [[Elemer of the Briar]].''
+
+''The winding, rusted iron [[Briars of Sin|briars]] are a mark of [[the guilty]], and typically indicate a sentence of death. They also cause this armor to deal damage when performing dodge rolls.''
+
+''Elemer murdered numerous instructors and [[merchants]], and was known as the [[Bell Bearing Hunter]].''
+|JP= 壊れかけの、異国の鉄鎧 鉄茨のエレメールの装備
+
+巻き付けられた、錆びた鉄茨は 咎人、特に死刑囚であることを示す エレメールは、数多の師範、商人たちを殺し 鈴玉狩りとして恐れられた
+
+}}
+
+== Acquisition ==
+Can be bought from [[Finger Reader Enia]] at [[Roundtable Hold]] for 6,000 runes after defeating [[Elemer of the Briar]].
+
+==Notes==
+*This armors deals a slight amount of damage if colliding with an enemy when rolling.
+*Its altered version has exactly the same description.
+
+==See Also==
+*[[Briar Armor (Altered)]]
+
+{{Navbox Armor|chest}}
+[[ru:Доспех с шипами]]

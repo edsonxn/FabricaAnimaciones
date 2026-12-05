@@ -1,0 +1,732 @@
+{{Infobox Character
+|title=Knight Diallos
+|aka=Potentate Diallos
+|image=ER NPC Closeup Diallos.png
+|role=NPC
+|race=Human
+Tarnished
+|location=[[Roundtable Hold]]
+[[Academy Gate Town]]<br>
+[[Volcano Manor]]<br>
+[[Jarburg]]|japanese=騎士ディアロス (Kishi Diarosu)|voice=Peter Caulfield}}
+'''Diallos Hoslow''' is an NPC in {{ER}}.
+
+==Background ==
+Diallos Hoslow is a scion of [[House Hoslow]] and the younger brother of [[Juno Hoslow, Knight of Blood|Juno Hoslow]]. From a young age, Diallos was all talk and no trousers, with an inability to commit to action. As a result, Juno inherited the Hoslow legacy without resistance. Juno loved his brother dearly and showered him with adoration. Diallos, in turn, admired his brother, a mighty warrior who lived up to the bloody legacy of House Hoslow. Diallos aspired to be like his older brother, knowing that pursuing the bloody legacy of their house would break his brother's heart.
+
+Diallos had a servant by the name of [[Lanya]] and the two were companions since childhood. At some point, the two set out on a journey in the [[Lands Between]], but Diallos lost track of the fickle Lanya, and the two became separated. He made his way to [[Roundtable Hold]] where he implored the Hold's visitors to keep an eye out for Lanya.
+
+Diallos eventually managed to track Lanya down to [[Liurnia of the Lakes]], where he found her dead. He deduced that the recusants of the [[Volcano Manor]] were behind her death and swore vengeance upon them. He tracked them down to their hideout on [[Mt. Gelmir]], but when the proprietor of the manor, [[Tanith|Lady Tanith]], offered him a place among them, flattering him by telling him he had the stuff of champions, Diallos abandoned his vengeance and decided to join the manor as a recusant. 
+
+Diallos pursued the path of a recusant, dirtying his hands time and again, but soon came to realize his folly. Having achieved nothing, he declared himself a complete fool, just as his brother had said, for abandoning the path of revenge and sullying the name of his house. 
+
+Diallos left the Volcano Manor and travelled to [[Jarburg]], a settlement for [[Living Jar|Living Jars]]. Diallos became Jarburg's new "Potentate" and devoted himself to caring for the jars. Diallos was at peace with his new calling, feeling for the first time in his life that he was on the straight and narrow. The jars enjoyed his soft, silky hands, but they were disappointed by his apparent lack of strength and courage.
+
+When Jarburg was invaded by jar-poachers, Diallos took up arms to defend his charges. He was mortally wounded in the battle, but managed to drive off the poachers and saved most of the jars. Diallos died at peace, having finally proven his worth to his dear jars and to himself.
+
+== Character Information==
+
+===Basic Info===
+{| class="article-table"
+!Location
+!HP
+!Runes
+!Drops
+|-
+|Academy Gate Town
+|1427
+|1000
+|[[Hoslow's Petal Whip]]
+[[Diallos's Mask]]
+|-
+|Jarburg
+|2652
+|1000
+| Hoslow's Petal Whip
+Diallos's Mask
+|}
+
+===Equipment===
+{| class="article-table"
+!Right Hand
+!Left Hand
+!Armor 
+!Items
+|-
+|[[Hoslow's Petal Whip]] +3
+([[Kick]])
+|[[Distinguished Greatshield]] +10
+|[[Hoslow's Set]] (no headpiece)
+|[[Flask of Crimson Tears]] x1
+|}
+
+===Quest Items ===
+{| class="article-table"
+!Image
+!Item Name
+!Requirements
+|-
+|[[File:ER Icon weapon Hoslow's Petal Whip.png|50x50px]]
+|Hoslow's Petal Whip
+| Defeating him or completing his questline
+|-
+|[[File:ER Icon Armor Diallos's Mask.png|50x50px]]
+|Diallos's Mask
+|Defeating him or completing his questline
+|} 
+
+==Questline Progression ==
+
+#Roundtable Hold
+#*(Optional) Diallos can be found in Roundtable Hold upon the player's first visit. He will ask you to look out for his servant, Lanya, who has gone missing.
+#Liurnia of the Lakes (Academy Gate Town)
+#*Diallos will appear in Liurnia of the Lakes, northwest of the Academy Gate Town Site of Grace. Talk to him and exhaust his dialogue.
+#Roundtable Hold
+#*Diallos will return to Roundtable Hold. Speak to him to learn the location of Volcano Manor.
+#Mt. Gelmir (Volcano Manor}
+#*After joining the Recusants, Diallos will appear in the drawing room in Volcano Manor.
+#*After defeating Rykard, Lord of Blasphemy or completing one of Tanith's requests, speak to Diallos again and exhaust his dialogue.
+#Liurnia of the Lakes (Jarburg)
+#*After progressing the Jar-Bairn's questline, Diallos will relocate to Jarburg in Liurnia of the Lakes.
+#*After resting at a Site of Grace five times, return to Jarburg to find Diallos dying. Speak to him and then reload the area to obtain Diallos's Mask and Hoslow's Petal Whip.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER NPC Diallos (Roundtable Hold) (9.16).png|Knight Diallos at Roundtable Hold
+Eldenringdiallosnpc.jpg|Knight Diallos at Roundtable Hold
+Eldenringdiallos2.jpg|Potentate Diallos with [[Jar-Bairn]]
+Babyjar.png|Potentate Diallos at Jarburg
+Eldenringjarbairndiallos.jpg|Potentate Diallos
+Eldenringdiallosnpc3.jpg|Potentate Diallos
+
+ER NPC Face Diallos.png|Diallos's face
+</gallery>
+
+==Dialogue ==
+
+<tabber>
+EN=
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''English Dialogue''' &nbsp;
+|-
+!First encounter in Roundtable Hold
+|-
+|Ah, hello. You must be new here.
+|-
+|I'm...
+|-
+|Well, just call me Diallos.
+|-
+|The honor of one's house holds little import in these lands.
+|-
+|By the way, have you met a young woman named Lanya on your travels?
+|-
+|She's my servant, but fickle as the wind.
+|-
+|Take your eyes off her for but a moment and she's good as gone.
+|-
+|If you find her, please be sure to tell me. 
+|-
+!If talked to again
+|-
+|Be sure to tell me if you meet a young woman named Lanya.
+|-
+|She's a servant to my house.
+|-
+|She's been my companion since childhood.
+|-
+|I've lost count of the number of times I've had to find her like this.
+|-
+|Honestly, she's such a little tomboy. 
+|-
+!If approached in Liurnia of the Lakes 
+|-
+|Lanya... Lanya...
+|-
+|It's me, Diallos. Answer me, would you? 
+|-
+!Dialogue in Liurnia of the Lakes (if previously met in Roundtable Hold)
+|-
+| Hello, friend. Tell me if you know, would you. The whereabouts of the hidden house of those despicable fiends.
+|-
+|The recusants who hunt their fellow Tarnished.
+|-
+|They laid hands upon my servant Lanya, and I refuse to let the insult stand.
+|-
+|The tale of House Hoslow is told in blood.
+|-
+|I, Diallos, swear to deliver the message. 
+|-
+!Dialogue in Liurnia of the Lakes (if not previously met in Roundtable Hold)
+|-
+|Who on earth are you?
+|-
+|Hmph, never mind. But tell me if you know, would you.
+|-
+|The whereabouts of the hidden house of those despicable fiends. The recusants who hunt their fellow Tarnished.
+|-
+|They laid hands upon my servant Lanya, and I refuse to let the insult stand.
+|-
+|The tale of House Hoslow is told in blood.
+|-
+|I, Diallos, swear to deliver the message.
+|-
+!If talked to again
+|-
+|They laid hands upon my servant Lanya, and I refuse to let the insult stand.
+|-
+|The tale of House Hoslow is told in blood.
+|-
+|I, Diallos, swear to deliver the message.
+|-
+!Second encounter in Roundtable Hold
+|-
+|Ah, you again, is it?
+|-
+|The recusants sent a lackey.
+|-
+|Can you believe they invited me to join them? Now! After what they did...
+|-
+|I can scarcely believe it myself. Do they think me a fool?
+|-
+|You might be surprised to learn I took them up on the offer.
+|-
+|Then I only had to ask. The location of the recusant hideout.
+|-
+|It's on Mt. Gelmir, found off the old road that leads west from the town of windmills.
+|-
+|That's where they hide. The manor on the peak.
+|-
+|Just you wait, wretched recusants.
+|-
+|You'll rue the day you insulted my name by laying hands on Lanya.
+|-
+|"The tale of House Hoslow is told in blood" after all. 
+|-
+!If talked to again
+|-
+| It's on Mt. Gelmir, found off the old road that leads west from the town of windmills.
+|-
+|That's where they hide. The manor on the peak.
+|-
+|Just you wait, wretched recusants.
+|-
+|"The tale of House Hoslow is told in blood" after all.
+|-
+!Dialogue in Volcano Manor
+|-
+| Ah. Oh... I-it's you, is it?
+|-
+|Well. Nice to see you again.
+|-
+|So you've been invited as well, I see.
+|-
+|Then we're comrades in arms, henceforth. You watch my back, and I'll watch yours, yes?
+|-
+!If talked to again
+|-
+|I, um, I can tell... You're wondering about Lanya...
+|-
+|Well, you see, I...
+|-
+|After much internal debate, I've come to realise...
+|-
+|Revenge is not the answer.
+|-
+|According to Lady Tanith...
+|-
+|I've got the stuff of champions.
+|-
+|And champions, ironic as it is, are oft forced to walk a tainted path.
+|-
+|It hit me like a bolt from the blue...
+|-
+|That my former thoughts were simple naiveté.
+|-
+|Of course, my heart weeps for Lanya.
+|-
+|That unfortunate incident was a cruel twist of fate indeed.
+|-
+|But succumbing to the pain and sadness caused won't make me a champion, will it.
+|-
+|Lanya knows this, I'm certain. Fate has laid hard roads for us both.
+|-
+|But such is true of any road trod by champions.
+|-
+!If talked to again
+|-
+|I always resented these hands.
+|-
+|Their pale complexion, a far cry from any warrior's. The shame of House Hoslow.
+|-
+|But that won't be the case for long.
+|-
+|They'll be darkened by grit, once I've set out on the path of champions.
+|-
+|"The tale of House Hoslow is told in blood" after all. 
+|-
+!If approached after completing one of Tanith's requests or killing Rykard
+|-
+|It's just as my noble brother says.
+|-
+|I'm a complete fool. I can't believe I thought I could become a champion.
+|-
+!If talked to after completing one of Tanith's requests or killing Rykard
+|-
+|Ah, it's you, is it.
+|-
+|I'm terribly sorry, but would you mind giving me some time to myself?
+|-
+|I haven't achieved anything at all thus far.
+|-
+|Even though I've dirtied my hands time and time again.
+|-
+|I'm still yet to achieve anything.
+|-
+|Perhaps I am a fool after all...
+|-
+|No. It's worse than that. As things stand I've given up on the path of revenge and sullied the name of my house.
+|-
+|What an easy mark I must have been...
+|-
+|How did it take me so long to realise, honestly...
+|-
+|There's just no end to my foolishness, is there...
+|-
+! If talked to again
+|-
+|Perhaps I am a fool after all...
+|-
+|No. It's worse than that. As things stand I've given up on the path of revenge and sullied the name of my house.
+|-
+|What an easy mark I must have been...
+|-
+!Speaking to a Living Jar in Jarburg
+|-
+|Well. Aren't you full of beans.
+|-
+|No wonder you're covered in muck.
+|-
+!Dialogue in Jarburg
+|-
+|Oh? My friend, it's been far too long.
+|-
+|I have to say you caught me at a rather low point.
+|-
+|But...as you see, I've put all that behind me.
+|-
+|Left the Volcano Manor. Forging my own path now. Making my own choices.
+|-
+|Even a fool like me can look after some simple jars.
+|-
+|Do you pity me? Well don't. I feel like for the first time in my life I'm on the straight and narrow. 
+|-
+!If talked to again
+|-
+|A fool I may be, but I can look after some simple jars.
+|-
+|Do you pity me? Well don't. I feel like for the first time in my life I'm on the straight and narrow.
+|-
+!After poacher attack on Jarburg
+|-
+| ...Ah, you...
+|-
+|Are the jars...they alright?
+|-
+|Did I defend them?
+|-
+!Answering "You defended them" 
+|-
+|Then all is well...
+|-
+|This fool proved his worth, in the end... 
+|-
+!Answering "I'm afraid not" 
+|-
+|Ha...ha ha...
+|-
+|I see... I see...
+|-
+|I've been a fool...to the last...
+|-
+!If attacked in Academy Gate Town
+|-
+|Agh!
+|-
+|What on earth was that for!
+|-
+!If attacked in Academy Gate Town
+|-
+|Now I see. You're a wretched recusant!
+|-
+|May you rue the day that you thought to trample me!
+|-
+|The tale of House Hoslow is told in blood!
+|-
+|In blood!
+|-
+!If the player dies in Academy Gate Town
+|-
+| Lanya, your honour has been restored.
+|-
+|As a charge of House Hoslow, you can rest easy. 
+|-
+! Death in Academy Gate Town
+|-
+|Ha ha...ha...
+|-
+|I am the shame of House Hoslow after all...
+|-
+!If attacked in Jarburg
+|-
+|Ugh!
+|-
+|What's the matter? Please, stop!
+|-
+|I've no quarrel with the Volcano Manor.
+|-
+|I will never brandish a sword again, I swear!
+|-
+!If attacked in Jarburg
+|-
+|Why on earth...?
+|-
+|Wait, you're a poacher, aren't you?
+|-
+|I'll turn my back on duty no more.
+|-
+|The tale of House Hoslow is told in blood!
+|-
+|In blood!
+|-
+!If the player dies in Jarburg
+|-
+|Unharmed, thank the stars.
+|-
+!Death in Jarburg
+|-
+|Ahh, just what I deserve...
+|-
+|For absconding from my duties...
+|-
+|I'm sorry, my dear jars...
+|}
+
+|-|JP=
+{| class="mw-collapsible mw-collapsed article-table centerheaders "
+|style= "text-align:left; background-color: black; color: white;" |'''Japanese Dialogue''' &nbsp;
+|-
+!First encounter in Roundtable Hold
+|-
+|ほう、貴公、新顔だな
+|-
+|私は…
+|-
+|そうだな、ただ、ディアロスと呼んでくれ
+|-
+|狭間の地では、いかに立派な家名とて、無意味だからな
+|-
+|ところで、貴公。どこかで、ラニアという娘を見かけなかったか？
+|-
+|私の従士なのだが、どうにも気まぐれでな
+|-
+|目を離すと、すぐに姿を消してしまう
+|-
+|もし見かけたら、私に教えてくれないか
+|-
+!If talked to again
+|-
+|ラニアという娘を見かけたら、教えてくれ
+|-
+|彼女は私の従士なのだ
+|-
+|もう、幼い自分からの付き合いだが
+|-
+|こうして行方を探すのも、幾度目になるか
+|-
+|まったく、あのおてんばめ
+|-
+!If approached in Liurnia of the Lakes 
+|-
+|ラニア…、ラニア…
+|-
+|俺だ、ディアロスだ。返事をしてくれないか…
+|-
+!Dialogue in Liurnia of the Lakes (if previously met in Roundtable Hold)
+|-
+|…貴公、もし知っていたら教えてくれ
+|-
+|背律者、同胞を狩る褪せ人…、その唾棄すべき連中の隠れ家を
+|-
+|奴らは私の従士に、ラニアに手をかけた。その報いを受けさせねばならん
+|-
+|「ホスローは血潮で物語る」
+|-
+|このディアロスが、それを思い知らせてやる
+|-
+!Dialogue in Liurnia of the Lakes (if not previously met in Roundtable Hold)
+|-
+|…貴公、何者だ？
+|-
+|いや、誰でもいい、もし知っていたら教えてくれ
+|-
+|背律者、同胞を狩る褪せ人…、その唾棄すべき連中の隠れ家を
+|-
+|奴らは私の従士に、ラニアに手をかけた。その報いを受けさせねばならん
+|-
+|「ホスローは血潮で物語る」
+|-
+|このディアロスが、それを思い知らせてやる
+|-
+!If talked to again
+|-
+|奴らは私の従士に、ラニアに手をかけた。その報いを受けさせねばならん
+|-
+|「ホスローは血潮で物語る」
+|-
+|このディアロスが、それを思い知らせてやる
+|-
+!Second encounter in Roundtable Hold
+|-
+|ああ、貴公か
+|-
+|背律者どもから、使いの者がやってきたよ
+|-
+|この期に及び、私を仲間に招きたいなどと…
+|-
+|ふざけたことを！私を無能と思ってか！
+|-
+|…だが、私は敢えて、その誘いにのってやった
+|-
+|そして聞き出したのさ。背律者どもの隠れ家がどこにあるのか
+|-
+|風車の町を西に逸れた旧道の先にある、ゲルミア火山
+|-
+|その山頂にある館に、連中は隠れている
+|-
+|…唾棄すべき背律者どもめ、待っていろよ
+|-
+|ラニアに手をかけ、このディアロスを侮った罪を、きっと後悔させてやろう
+|-
+|「ホスローは血潮で物語る」のだ
+|-
+!If talked to again
+|-
+|風車の町を西に逸れた旧道の先にある、ゲルミア火山
+|-
+|その山頂にある館に、連中は隠れている
+|-
+|…唾棄すべき背律者どもめ、待っていろよ
+|-
+|「ホスローは血潮で物語る」のだ
+|-
+!Dialogue in Volcano Manor
+|-
+|あ、ああ…、貴公だったか…
+|-
+|うむ、久しぶりだな
+|-
+|貴公も、招かれていたのだな
+|-
+|これからは同志というわけだ。改めて、よろしく頼むよ
+|-
+!If talked to again
+|-
+|…ああ、分かっている。ラニアのことだろう…
+|-
+|そうだな、私は…
+|-
+|復讐は止めにしたのだ
+|-
+|苦悩の末の決断だった…
+|-
+|タニス殿が仰るには…
+|-
+|私には、英雄の道を行く資質があるという
+|-
+|そして真の英雄とは、敢えてこそ、汚れた道を行くものだと
+|-
+|…瞳に光が射した思いだったよ
+|-
+|ああ、それこそが、私に足りぬ覚悟であったと
+|-
+|勿論、ラニアは気の毒だった
+|-
+|あれは、悲しく、残酷な出来事だった
+|-
+|けれど、その悲しさ、残酷さに惑わされては、私は英雄になれぬだろう
+|-
+|きっとラニアも分かってくれる。彼女と、私の、過酷な運命を
+|-
+|だからこそ、英雄たる道を歩むのだと
+|-
+!If talked to again
+|-
+|…ずっと侮られていた
+|-
+|私の生白い手は、戦士のものではない…、ホスローの恥部だとな
+|-
+|だから私は、楽しみなのだ
+|-
+|この手を汚し、英雄たる道を歩むのがな
+|-
+|…「ホスローは血潮で物語る」のだ
+|-
+!If approached after completing one of Tanith's requests or killing Rykard
+|-
+|…ああ、兄上、あなたの言う通りでした
+|-
+|私はひどい無能でした。英雄など、夢見るべきではなかったのです…
+|-
+!If talked to after completing one of Tanith's requests or killing Rykard
+|-
+|…貴公か
+|-
+|すまんが、少し一人にしておいてくれないか…
+|-
+|私はまだ、何もできていない
+|-
+|何度も、何度も、この手を汚しているのに
+|-
+|まだ、何もできていない
+|-
+|やはり私は、ただの無能だったのか…
+|-
+|いや、それよりも悪い。このままでは、復讐を捨て、家名を汚した
+|-
+|恥知らずの、痴れ者ではないか…
+|-
+|なぜもっと早く、気づけなかったのだ…
+|-
+|己の、底のない無能ぶりに…
+|-
+! If talked to again
+|-
+|…やはり私は、ただの無能だったのか…
+|-
+|いや、それよりも悪い。このままでは、復讐を捨て、家名を汚した
+|-
+|恥知らずの、痴れ者ではないか…
+|-
+!Speaking to a Living Jar in Jarburg
+|-
+|フ…、お前は元気だな…
+|-
+|だから、このように汚れるのだ
+|-
+!Dialogue in Jarburg
+|-
+|…ん？貴公、懐かしいな
+|-
+|恥ずかしいところを見られてしまった
+|-
+|…ああ、そうさ、私は逃げ出したんだ
+|-
+|火山館から…、いや、私が選び、覚悟したはずのすべてから
+|-
+|だがこんな無能でも、壺の世話くらいならできるらしい
+|-
+|憐れな男と思うかい？だが私は、初めて、真っ当に生きている気がするんだ
+|-
+!If talked to again
+|-
+|…こんな無能でも、壺の世話くらいならできるらしい
+|-
+|憐れな男と思うかい？だが私は、初めて、真っ当に生きている気がするんだ
+|-
+!After poacher attack on Jarburg
+|-
+|ああ、貴公…
+|-
+|壺たちは、無事か…？
+|-
+|私は、守れたのか…？
+|-
+!Answering "You defended them" 
+|-
+|…そうか、よかった…
+|-
+|こんな無能でも、最後に…
+|-
+!Answering "I'm afraid not" 
+|-
+|ハハ、ハハハッ…
+|-
+|そうか、そうだろうな…
+|-
+|私は底なしの…
+|-
+!If attacked in Academy Gate Town
+|-
+|ぐっ
+|-
+|何をする、貴公！
+|-
+!If attacked in Academy Gate Town
+|-
+|…そうか。貴公、背律者か！
+|-
+|ならば後悔するがよい！このディアロスを侮った罪を！
+|-
+|ホスローは、血潮で物語る！
+|-
+|うおぉぉぉぉぉ！
+|-
+!If the player dies in Academy Gate Town
+|-
+|…ラニア、仇はとったよ
+|-
+|だから、心配するな
+|-
+! Death in Academy Gate Town
+|-
+|…ははっ
+|-
+|やはり私は、ホスローの恥部か…
+|-
+!If attacked in Jarburg
+|-
+|ぐっ
+|-
+|貴公、どうしたのだ？やめてくれ！
+|-
+|私は、火山館に仇なすつもりはない
+|-
+|もう、剣を持つつもりはないんだ！
+|-
+!If attacked in Jarburg
+|-
+|…貴公、なぜ…
+|-
+|まさか、密猟者なのか？
+|-
+|ならば私は、もう逃げ出さない
+|-
+|ホスローは、血潮で物語る！
+|-
+|うおぉぉぉぉぉ！
+|-
+!If the player dies in Jarburg
+|-
+|…なんとか、守れたのか
+|-
+!Death in Jarburg
+|-
+|…ああ、これが報いか
+|-
+|すべてから逃げた、私の…
+|-
+|すまぬ、壺たちよ…
+|}
+</tabber>
+
+==References==
+{{Reflist|2}}
+{{Navbox Characters}}
+
+[[Category:Characters]]
+[[Category:NPC]]
+[[Category:Recusants]]
+[[Category:Tarnished]]
+
+[[ru:Рыцарь Диаллос]]

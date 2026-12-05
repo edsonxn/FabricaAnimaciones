@@ -1,0 +1,95 @@
+{{Infobox Location
+
+| title= 
+| image= ER Nokron, Eternal City.png
+| image1=
+| caption1=
+| region= [[Siofra River]]
+| type= Subregion
+}}
+{{Quote
+ |text     = Descend underground where the fallen star struck Limgrave. And make it yours. The precious treasure of Nokron.
+ | speaker = War Counselor Iji}}
+'''{{PAGENAME}}''' is a [[subregion]] in {{ER}}, located along the [[Siofra River]].
+
+==Overview==
+Nokron is one of the [[Eternal Cities]] of the [[Nox]], who were banished underground after invoking the ire of the [[Greater Will]].<ref>[[Nox Swordstress Armor]]</ref> Nokron's [[Chair-Crypt|chair-crypt]] houses the [[Fingerslayer Blade]], a blood-drenched fetish made from a corpse that can harm the Greater Will and its vassals, and is proof of the treason of the Nox.<ref>[[Fingerslayer Blade]]</ref>
+
+Nokron is notably difficult to access. Long ago, a band of slaves-turned-soldiers called the [[Fallen Hawks]] were ordered to explore the Eternal Cities.<ref>[[Inverted Hawk Heater Shield]]</ref> Although they managed to find their way into the subterranean realm, they became trapped after they discovered the [[Ghostflame]].<ref>[[Ghostflame Torch]]</ref> While the city is visible from the lower portion of Siofra River, the route to it is only opened after [[Starscourge Radahn]] is defeated, which causes a [[stars|star]] to fall upon [[Limgrave]], opening a [[Starfall Crater|deep crater]] near [[Fort Haight]].
+
+==[[Landmarks]]==
+<gallery>
+ER Hallowhorn Grounds (North).png|[[Hallowhorn Grounds (North)]]|link=Hallowhorn Grounds (North)
+ER Night's Sacred Ground.png|[[Night's Sacred Ground]]|link=Night's Sacred Ground
+ER Siofra Aqueduct.png|[[Siofra Aqueduct]]|link=Siofra Aqueduct
+</gallery>
+
+==[[Sites of Grace]]==
+<Gallery>
+ER Site of Grace Nokron, Eternal City.png|[[Nokron, Eternal City (grace)|Nokron, Eternal City]]
+ER Site of Grace Mimic Tear.png|[[Mimic Tear]]
+ER Site of Grace Ancestral Woods.png|[[Ancestral Woods]]
+ER Site of Grace Night's Sacred Ground.png|[[Night's Sacred Ground]]
+ER Site of Grace Aqueduct-Facing Cliffs.png|[[Aqueduct-Facing Cliffs]]
+</Gallery>
+
+==Characters==
+*[[D, Beholder of Death]]
+
+===Bosses===
+*[[Mimic Tear]]
+*[[Valiant Gargoyle]]s
+*[[Regal Ancestor Spirit]]
+
+===Enemies===
+*[[Fallen Hawk Soldier]]
+*[[Ancestral Follower]]
+*[[Ancestral Follower Shaman]]
+*[[Nox]]
+*[[Silver Tear]]
+*[[Wolf]]
+*[[Giant Rat]]
+*[[Red Wolf]]
+*[[Crucible Knight]]
+*[[Spirit Jellyfish]]
+
+==Crafting materials==
+*[[Dewkissed Herba]]
+*[[Silver Tear Husk]]
+*[[Formic Rock]]
+*[[Golden Centipede]]
+*[[Melted Mushroom]]
+*[[Nascent Butterfly]]
+*[[Trina's Lily]]
+*[[Silver Firefly]]
+
+==Notable loot==
+*[[Clarifying Horn Charm +1]]
+*[[Mottled Necklace +1]]
+*[[Ghostflame Torch]]
+*[[Mimic Tear Ashes]]
+*[[Ancestral Infant's Head]]
+*[[Black Whetblade]]
+*[[Celestial Dew]]
+*[[Larval Tear]]
+*[[Order Healing]]
+*[[Ghost-Glovewort Picker's Bell Bearing]]
+*[[Greatshield Soldier Ashes]]
+*[[Missionary's Cookbook 5]]
+*[[Ash of War: Enchanted Shot]]
+*[[Fingerslayer Blade]]
+*[[Silver Tear Mask]] (dropped by Mimic Tear)
+*[[Gargoyle's Greatsword]] (dropped by Valiant Gargoyles)
+*[[Gargoyle's Twinblade]] (dropped by Valiant Gargoyles)
+*[[Remembrance of the Regal Ancestor]] (dropped by Regal Ancestor Spirit)
+
+==References==
+{{Reflist}}
+
+{{Navbox Locations|Siofra River}}
+
+[[Category:Locations]]
+[[Category:Subregions]]
+[[Category:Eternal Cities]]
+
+[[ru:Нокрон, Вечный город]]

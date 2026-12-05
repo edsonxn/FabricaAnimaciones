@@ -1,0 +1,51 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    =ER Cathedral of Dragon Communion.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Church
+|region   = [[Caelid]]
+|location =
+|owner    =
+}}
+
+'''Cathedral of Dragon Communion''' is a location in {{ER}}.
+
+==Overview==
+A church in southern Caelid where Dragon Communion is practiced. Incantations can be obtained in exchange for [[Dragon Heart|Dragon Hearts]]. The church is guarded by knights who wield draconic powers, while a dragon infested by [[Scarlet Rot]] prowls nearby.
+
+Unlike the limited selection at the [[Church of Dragon Communion]], all [[Dragon Communion Incantations]] can be bought here. 
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Cathedral of Dragon Communion  = 
+
+{{Infobox Location
+
+|title =  Cathedral of Dragon Communion
+|image =  ER Cathedral of Dragon Communion Grace.png
+
+}}
+
+Found inside the church.
+
+</tabber>
+==Bosses==
+*[[Decaying Ekzykes]]
+==Enemies==
+*[[Banished Knight]]
+==Notable Loot==
+*[[Ancient Dragon Apostle's Cookbook 3]]
+==Crafting Materials==
+*[[Faded Erdleaf Flower]]
+*[[Toxic Mushroom]]
+{{Navbox Locations}}
+[[Category: Locations]]
+[[Category:Churches]]

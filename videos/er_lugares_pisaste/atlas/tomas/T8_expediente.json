@@ -1,0 +1,532 @@
+{
+ "sol": [
+  -45,
+  60,
+  35
+ ],
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   2.35,
+   7.5
+  ],
+  [
+   9.2,
+   7
+  ],
+  [
+   9.5,
+   5
+  ],
+  [
+   10.15,
+   7.5
+  ],
+  [
+   12.3,
+   7
+  ],
+  [
+   12.88,
+   5
+  ],
+  [
+   13.5,
+   7.5
+  ],
+  [
+   19.2,
+   7.5
+  ],
+  [
+   21.15,
+   6
+  ],
+  [
+   26.648,
+   5.5
+  ],
+  [
+   28.2,
+   6
+  ],
+  [
+   32.2,
+   6
+  ],
+  [
+   35.18,
+   6.5
+  ]
+ ],
+ "focoRango": 0.24,
+ "anclas": {
+  "cap": [
+   0.3836,
+   0.8062,
+   0.25
+  ],
+  "dom": [
+   0.379,
+   0.279,
+   0.25
+  ],
+  "nok": [
+   0.459,
+   0.785,
+   0.25
+  ],
+  "sol": [
+   0.63,
+   0.195,
+   0.25
+  ],
+  "ald": [
+   0.248,
+   0.663,
+   0.25
+  ]
+ },
+ "estrella": [
+  "«Están en el camino» → un hilo rojo de expediente se tiende de alfiler en alfiler en el orden de la partida (Necrolimbo → Liurnia → Nokron → Altus → Cimas) y la cámara lo sigue hacia el norte → principio 3",
+  "«Es un expediente» → la cámara se aleja, el papel está en la mesa del cartógrafo (se ondula, bordes quemados) y un sello de latón aplasta lacre rojo en la Capilla, donde empieza el hilo → principio 8",
+  "«enterrada bajo un cielo falso» → el alfiler de Nokron se hunde en el papel y se cierra encima una cúpula de cielo estrellado → principio 2",
+  "«manchados de sangre» → una mancha de sangre se extiende bajo el alfiler de Dominula y se queda → principio 2"
+ ],
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 35.18,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/er_lugares_pisaste/mapas/mundo_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": false,
+   "quema": [
+    [
+     29.25,
+     0
+    ],
+    [
+     31.52,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "escritorio",
+   "semilla": 5,
+   "papel": [
+    [
+     29.25,
+     0
+    ],
+    [
+     31.52,
+     0.6
+    ]
+   ],
+   "vineta": [
+    [
+     29.25,
+     0
+    ],
+    [
+     31.72,
+     0.5
+    ]
+   ],
+   "utileria": [
+    {
+     "tipo": "libro",
+     "u": -0.11,
+     "v": 0.27,
+     "giro": 18,
+     "alto": 9
+    },
+    {
+     "tipo": "libro",
+     "u": -0.1,
+     "v": 0.47,
+     "giro": -12,
+     "alto": 5
+    },
+    {
+     "tipo": "vela",
+     "u": -0.12,
+     "v": 0.11,
+     "alto": 11
+    },
+    {
+     "tipo": "tintero",
+     "u": 1.07,
+     "v": 0.55,
+     "alto": 6
+    },
+    {
+     "tipo": "pluma",
+     "u": 1.07,
+     "v": 0.55,
+     "alto": 24,
+     "giro": -65
+    },
+    {
+     "tipo": "copa",
+     "u": 1.09,
+     "v": 0.31,
+     "alto": 6.5
+    }
+   ]
+  },
+  {
+   "tipo": "alfiler_t8",
+   "u": 0.3836,
+   "v": 0.8062,
+   "t0": 2.22,
+   "inclina": 6,
+   "rumbo": 30,
+   "semilla": 11,
+   "late": [
+    33.3
+   ]
+  },
+  {
+   "tipo": "alfiler_t8",
+   "u": 0.379,
+   "v": 0.279,
+   "t0": 6.39,
+   "inclina": 8,
+   "rumbo": 200,
+   "semilla": 12,
+   "late": [
+    27.88,
+    33.36
+   ]
+  },
+  {
+   "tipo": "mancha_t8",
+   "u": 0.383,
+   "v": 0.281,
+   "t0": 8.07,
+   "dur": 0.9,
+   "radio": 2.3,
+   "semilla": 23
+  },
+  {
+   "tipo": "alfiler_t8",
+   "u": 0.459,
+   "v": 0.785,
+   "t0": 10.21,
+   "inclina": 5,
+   "rumbo": 110,
+   "semilla": 13,
+   "hunde": {
+    "t": 10.47,
+    "dur": 0.7,
+    "k": 0.5
+   },
+   "late": [
+    33.42
+   ]
+  },
+  {
+   "tipo": "cielo_t8",
+   "u": 0.459,
+   "v": 0.785,
+   "t0": 11.64,
+   "dur": 1.0,
+   "radio": 3.2,
+   "semilla": 31,
+   "t1": 24.86,
+   "estrella": true
+  },
+  {
+   "tipo": "alfiler_t8",
+   "u": 0.63,
+   "v": 0.195,
+   "t0": 13.57,
+   "inclina": 7,
+   "rumbo": 320,
+   "semilla": 14,
+   "late": [
+    27.96,
+    33.48
+   ]
+  },
+  {
+   "tipo": "alfiler_t8",
+   "u": 0.248,
+   "v": 0.663,
+   "t0": 17.79,
+   "inclina": 9,
+   "rumbo": 250,
+   "semilla": 15,
+   "late": [
+    33.54
+   ]
+  },
+  {
+   "tipo": "faro_t8",
+   "puntos": [
+    [
+     0.3836,
+     0.8062
+    ],
+    [
+     0.379,
+     0.279
+    ],
+    [
+     0.459,
+     0.785
+    ],
+    [
+     0.63,
+     0.195
+    ],
+    [
+     0.248,
+     0.663
+    ]
+   ],
+   "t0": 23.86,
+   "cada": 0.12,
+   "dur": 0.5,
+   "alto": 16,
+   "radio": 0.55,
+   "color": "#ffd27a",
+   "t1": 25.06
+  },
+  {
+   "tipo": "hilo_rojo_t8",
+   "puntos": [
+    [
+     0.3836,
+     0.8062,
+     2.35
+    ],
+    [
+     0.248,
+     0.663,
+     2.35
+    ],
+    [
+     0.459,
+     0.785,
+     1.05
+    ],
+    [
+     0.379,
+     0.279,
+     2.35
+    ],
+    [
+     0.63,
+     0.195,
+     2.35
+    ]
+   ],
+   "t0": 25.2,
+   "dur": 3.0,
+   "color": "#b3261e",
+   "grosor": 0.11,
+   "comba": 0.035,
+   "tenso": [
+    [
+     28.26,
+     0
+    ],
+    [
+     31.92,
+     1
+    ]
+   ],
+   "estrella": true
+  },
+  {
+   "tipo": "lacre_t8",
+   "u": 0.3836,
+   "v": 0.8062,
+   "t0": 29.88,
+   "gotas": [
+    31.12,
+    31.72,
+    32.27
+   ],
+   "sella": 33.25,
+   "radio": 2.6,
+   "color": "#8e1b14",
+   "semilla": 41,
+   "estrella": true
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.392,
+   "v": 0.79,
+   "dist": 31,
+   "incl": 60,
+   "giro": -26
+  },
+  {
+   "t": 2.35,
+   "u": 0.3836,
+   "v": 0.802,
+   "dist": 23.5,
+   "incl": 56,
+   "giro": -16
+  },
+  {
+   "t": 3.46,
+   "u": 0.3838,
+   "v": 0.8035,
+   "dist": 22.5,
+   "incl": 55,
+   "giro": -13
+  },
+  {
+   "t": 5.86,
+   "u": 0.379,
+   "v": 0.275,
+   "dist": 21,
+   "incl": 56,
+   "giro": 14
+  },
+  {
+   "t": 8.85,
+   "u": 0.3792,
+   "v": 0.2765,
+   "dist": 19.5,
+   "incl": 55,
+   "giro": 18
+  },
+  {
+   "t": 9.5,
+   "u": 0.44,
+   "v": 0.52,
+   "dist": 54,
+   "incl": 60,
+   "giro": 6
+  },
+  {
+   "t": 10.15,
+   "u": 0.459,
+   "v": 0.781,
+   "dist": 22,
+   "incl": 56,
+   "giro": -8
+  },
+  {
+   "t": 12.3,
+   "u": 0.4592,
+   "v": 0.783,
+   "dist": 19.5,
+   "incl": 54,
+   "giro": -13
+  },
+  {
+   "t": 12.88,
+   "u": 0.55,
+   "v": 0.49,
+   "dist": 58,
+   "incl": 61,
+   "giro": 8
+  },
+  {
+   "t": 13.5,
+   "u": 0.63,
+   "v": 0.193,
+   "dist": 22,
+   "incl": 62,
+   "giro": 28
+  },
+  {
+   "t": 15.3,
+   "u": 0.6302,
+   "v": 0.1945,
+   "dist": 20.5,
+   "incl": 61,
+   "giro": 31
+  },
+  {
+   "t": 17.37,
+   "u": 0.248,
+   "v": 0.659,
+   "dist": 21.5,
+   "incl": 56,
+   "giro": -30
+  },
+  {
+   "t": 19.2,
+   "u": 0.2485,
+   "v": 0.6605,
+   "dist": 20.5,
+   "incl": 55,
+   "giro": -32
+  },
+  {
+   "t": 21.15,
+   "u": 0.35,
+   "v": 0.73,
+   "dist": 30,
+   "incl": 52,
+   "giro": -26
+  },
+  {
+   "t": 24.95,
+   "u": 0.355,
+   "v": 0.732,
+   "dist": 31,
+   "incl": 53,
+   "giro": -22
+  },
+  {
+   "t": 26.648,
+   "u": 0.43,
+   "v": 0.55,
+   "dist": 44,
+   "incl": 54,
+   "giro": -2
+  },
+  {
+   "t": 28.2,
+   "u": 0.51,
+   "v": 0.25,
+   "dist": 32,
+   "incl": 58,
+   "giro": 20
+  },
+  {
+   "t": 29.3,
+   "u": 0.508,
+   "v": 0.252,
+   "dist": 33,
+   "incl": 58,
+   "giro": 23
+  },
+  {
+   "t": 32.2,
+   "u": 0.47,
+   "v": 0.56,
+   "dist": 126,
+   "incl": 48,
+   "giro": 8
+  },
+  {
+   "t": 35.18,
+   "u": 0.46,
+   "v": 0.6,
+   "dist": 116,
+   "incl": 49,
+   "giro": 6
+  }
+ ]
+}

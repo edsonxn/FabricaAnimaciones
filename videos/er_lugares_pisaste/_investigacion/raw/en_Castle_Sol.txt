@@ -1,0 +1,170 @@
+{{Infobox Location
+  | title= Castle Sol
+  | title1=
+  | image= ER Castle Sol.png
+
+  | caption = 
+  
+  | image1= 
+  | caption1= 
+
+  | region= [[Mountaintops of the Giants]]
+  | type= Castle
+  | bosses= [[Commander Niall]]
+  | owner  = [[Banished Knight]]s, [[Mausoleum Knight]]s  
+  | image2= (this is for map)
+  | caption2= 
+}}
+{{Quote
+| citation = Eclipse Shotel
+| text     = In Sol, the sight of an eclipse inspires a dreadful awe, preventing an onlooker from averting his gaze.
+}}
+
+'''{{PAGENAME}}''' is a [[landmark]] in {{ER}}.
+
+==Overview==
+{{PAGENAME}} is a [[Castles|castle]] in the northern [[Mountaintops of the Giants]].
+* [[Wandering Mausoleum]] outside
+* [[Elder Lion]]s inside the main courtyard
+* [[Banished Knight]] spirits with unique movesets inside
+* Boss: [[Commander Niall]]
+
+==Background==
+[[File:Elden Ring Church of the Eclipse (Panorama).png|thumb|<center>''"Ohh great sun! Frigid sun of Sol! Surrender yourself to the eclipse! Grant life to the soulless bones!"''</center>]]
+
+Castle Sol was an old fortress built on the northernmost tip of the [[Lands Between]], belonging to those who later became [[Banished Knights]]. These drake hunters would gift an [[Icerind Hatchet]], made from a scale of [[Borealis the Freezing Fog]], to [[Liurnia of the Lakes]] as part of their diplomatic relationships.<ref name="Icerind Hatchet">[[Icerind Hatchet]]: ''"A hatchet with a frost-coated blade. One of several gifts given by Castle Sol in the distant north. Known as "freezing fog," the blade is thought to be a dragon's scale. Inflicts a powerful frost effect."''</ref>
+
+In the distant past, a frigid, awe-inspiring [[eclipse]] mesmerized the knights of {{PAGENAME}}. Drained of its color, the lusterless [[sun]] repelled [[Destined Death]] and granted [[life]] to the [[soulless]].<ref name="Eclipse Crest Greatshield">[[Eclipse Crest Greatshield]]: ''"Metal greatshield painted with a sun in eclipse. Carried by the headless mausoleum knights. The eclipsed sun, drained of color, is the protective star of soulless demigods. It aids the mausoleum knights by keeping Destined Death at bay."''</ref><ref name="Death Flare">[[Death Flare]]: ''"Set the lusterless sun ablaze with the Prince of Death's flames, inflicting the death ailment upon foes. Follow up with an additional input to bring down the armament, triggering an explosion."''</ref> The castle's inhabitants gathered at its [[Church of the Eclipse]], where they used the storied [[Eclipse Shotel]] in worship of the dreadful [[Stars|celestial event]].<ref name="Stranded Soul1">[[Stranded Souls|Stranded Soul]] <small>([[Church of the Eclipse]])</small>: ''"Ohh great sun! Frigid sun of Sol! Surrender yourself to the eclipse! Grant life to the soulless bones!"''</ref><ref name="Eclipse Shotel">[[Eclipse Shotel]]: ''"Storied sword and treasure of Castle Sol that depicts an eclipsed sun drained of color. One of the legendary armaments. In Sol, the sight of an eclipse inspires a dreadful awe, preventing an onlooker from averting his gaze."''</ref><ref name="Royal Remains Armor">[[Royal Remains Armor]]: ''"It is said that the bones belong to an ancient lord―the soulless king. The lord of the lost and desperate, who was known as Ensha."''</ref>
+
+In a later [[ages|age]],<!--If his men are spirits, then the last eclipse occurred before their defeat ! Or they just recently died because the Castle has been overrun.--> when veteran [[Commander Niall]] and his men were garrisoned at Sol, another force defeated them in battle even though they wielded [[storm]] and [[lightning]]-clad weapons.<ref name="Banished Knight Helm (Altered)">[[Banished Knight Helm (Altered)]]: ''"Thick, full set of armor covering the entire body. This helm was worn by knights who, whether by misfortune or misdeed, were forced to abandon their homes. These fierce warriors were each and all accomplished. Perhaps that is why, despite their territorial losses, they were still named knights."''</ref> In exchange for the captured lives of his fallen men, Niall offered his <!--prosthetic-->right leg. Unable to die, and with nowhere to fade to, Niall eternally led the summoned [[spirits]] of his army of no nation.<ref name="Prosthesis">[[Veteran's Prosthesis]]: ''"Bladed prosthetic leg enwreathed with the power of lightning, instead attached to the fist. Commander Niall, veteran of Castle Sol, offered this prosthesis in exchange for the lives of the defeated knights held prisoner. He went on to lead these men as an army of no nation."''</ref><ref name="Veteran">[[Veteran's Armor]]: ''"Old armor that has seen many battles. Worn by Niall, the veteran general of Sol. Niall was a lone survivor who commanded spirits to defend his long-passed master. This aging general could not die, nor did he have anywhere to fade away."''</ref> 
+
+Following the [[Night of Black Knives]], Sol's inhabitants fervently prayed for another eclipse, hoping to call a [[Spirits|spirit]] into the soulless [[Demigods|demigod]] interred with their [[Wandering Mausoleum#Mountaintops of the Giants|mausoleum]].<ref name="Stranded Soul1"
+/><ref name="Eclipse Crest Heater Shield">[[Eclipse Crest Heater Shield]]: ''"The sun in eclipse is said to be the symbol of the Wandering Mausoleum where the soulless demigods slumber."''</ref> The [[Mausoleum Knight]]s, who beheaded themselves to protect their masters as [[spirits]], displayed the Eclipse to ward off the Destined Death of [[Godwyn the Golden]].<ref>[[Death Knight Armor]]: ''"These knights, once Godwyn's personal guard, quested to find their transfigured master's cadaver surrogate—for the coming age of the Duskborn."''</ref> 
+
+Later, [[Miquella the Kind]] visited to castle and petitioned the master to return the life of his comrade.<ref name="Stranded Soul1"/><ref>[[Golden Epitaph]]: ''A sword made to commemorate the death of Godwyn the Golden, first of the demigods to die. Infused with the humble prayer of a young boy; "O brother, lord brother, please die a true death."''</ref><ref>[[Unique Skill: Last Rites|Last Rites]]: ''"Raise the epitaph to grant the effect of Sacred Order to yourself and allies in the vicinity. Particularly effective at laying to rest [[Those Who Live in Death]]."''</ref> He bestowed half of a [[Haligtree Secret Medallion (Left)|secret medallion]] to the master that would allow him to access the then-upcoming [[Haligtree]] if he had succeeded in his task.<ref>[[Millicent]]: ''"I'm searching for a fort to the north of the ruins. I heard the master of the fort was given a medallion that allowed him to visit the Haligtree."''</ref> However, the awaited eclipse never came to pass, making the master of the castle unable to visit the Haligtree as he wasn't able to fulfill his duty, thus he lost hope and perished.<ref name="Stranded Soul2">[[Stranded Souls|Stranded Soul]] <small>([[Castle Sol Rooftop]])</small>: ''"Lord Miquella, forgive me. The sun has not been swallowed. Our prayers were lacking. Your comrade remains soulless... I will never set my eyes upon it now... Your divine Haligtree..."''</ref> Niall, the commander of Castle Sol, left alone in the castle to protect his long-passed master, continue commanding the nationless spirits of his [[Banished Knight]] army.<ref name="Veteran"/><ref name="Prosthesis"/>
+
+==Location==
+{{PAGENAME}} is situated on the northern edge of the [[Mountaintops of the Giants]], north {{grace}} [[Snow Valley Ruins Overlook]]. It is accessed from the east, after traveling down from the [[graveyard]] with [[Giant Skeleton]]s. The path is guarded by a [[Tibia Mariner]] and [[Death Rite Bird]].
+
+==Sites of Grace==
+<tabber>
+|-|Castle Sol Main Gate  = 
+
+{{Infobox Location
+
+|title =  Castle Sol Main Gate
+|image =  ER Site of Grace Castle Sol Main Gate.png
+
+}}
+
+The {{grace}} [[Castle Sol Main Gate]] is found on the castle exterior near the entrance, before the [[Elder Lion]]s.
+
+|-|Church of the Eclipse  = 
+
+{{Infobox Location
+
+|title =  Church of the Eclipse
+|image =  ER Site of Grace Church of the Eclipse.png
+
+}}
+
+The {{grace}} [[Church of the Eclipse]] is found in a side room within the small church on the upper level of the castle.
+
+|-|Castle Sol Rooftop  = 
+
+{{Infobox Location
+
+|title =  Castle Sol Rooftop
+|image =  ER Site of Grace Castle Sol Rooftop.png
+
+}}
+
+The {{grace}} [[Castle Sol Rooftop]] [[site of grace]] appears in the boss room after defeating Commander Niall. A [[Stranded Soul]] also appears on the rooftop after resting at any grace. He faces the Haligtree and laments the failed Eclipse.
+
+</tabber>
+
+==Encounters==
+===Bosses===
+* [[Commander Niall]] <small>(summons Banished Knights)</small>
+
+===Enemies===
+<div style="columns: 0px 2;">
+* [[Elder Albinauric#Black Dumpling|Albinauric Black Dumpling]]
+* [[Elder Albinauric#Lookout|Albinauric Lookout]]
+* [[Ballista]]
+* [[Elder Lion]]
+* [[Banished Knight#Banished Knight Phantom|Phantom Banished Knight (dual swords)]]
+* [[Banished Knight#Banished Knight Phantom|Phantom Banished Knight (halberd)]]
+* [[Banished Knight#Banished Knight Phantom|Phantom Banished Knight (shield)]]
+* [[Exile Soldier#Exile Soldier Phantom|Phantom Exile Soldier (ballista)]]
+* [[Exile Soldier#Exile Soldier Phantom|Phantom Exile Soldier (fire pot)]]
+* [[Exile Soldier#Exile Soldier Phantom|Phantom Exile Soldier (spear)]]
+* [[Exile Soldier#Exile Soldier Phantom|Phantom Exile Soldier (sword)]]
+* [[Slug]]
+* [[Warhawk]]
+* [[Wolf]]
+</div>
+
+==Items==
+<div style="columns: 0px 3;">
+* [["Sorcerer" Painting]]
+* [[Cerulean Amber Medallion +1]]
+* [[Eclipse Shotel]]
+* [[Fan Daggers]] <small>(x5)</small>
+* [[Freezing Grease]]
+* [[Furlcalling Finger Remedy]]
+* [[Golden Rune 9|Golden Rune <nowiki>[9]</nowiki>]]
+* [[Golden Rune 10|Golden Rune <nowiki>[10]</nowiki>]]
+* [[Haligtree Secret Medallion (Left)]]
+* [[Nascent Butterfly]]
+* [[Rune Arc]]
+* [[Smithing Stone 5|Smithing Stone <nowiki>[5]</nowiki>]]
+* [[Smithing Stone 6|Smithing Stone <nowiki>[6]</nowiki>]]
+* [[Smithing Stone 7|Smithing Stone <nowiki>[7]</nowiki>]] <small>(x3)</small>
+* [[Somber Smithing Stone 8|Somber Smithing Stone <nowiki>[8]</nowiki>]] <small>(x2)</small>
+* [[Stonesword Key]]
+* [[Stormhawk Axe]]
+* [[Thawfrost Boluses]] <small>(x4)</small>
+* [[Veteran's Prosthesis]] <small>(defeat Commander Niall)</small>
+</div>
+
+==Notes==
+* {{PAGENAME}} gifted the [[Icerind Hatchet]] and other gifts to [[Albinaurics]] at [[Academy Gate Town]].<ref name="Icerind Hatchet"/><ref name="Black Leather Shield">[[Black Leather Shield]]: ''"Roundshield covered in black leather. On the larger side for a medium-sized shield. From the north, this shield depicts the polar star in rivets of gold. The inside is lined with fur, protecting the carrier from frost."''</ref>
+* The onlookers at {{PAGENAME}} must have experienced an eclipse in the past, as they could not be transfixed on an event that failed to occur.<ref name="Eclipse Shotel"/><ref name="Royal Remains Armor"/>
+* Banished Knights here perform [[Two Fingers Incantations]]
+* The [[Polar Star]] may represent Castle Sol.<ref name="Black Leather Shield"/>
+* The Haligtree medallion counterpart is held by [[Old Albus]], who lives in the [[Village of the Albinaurics]].
+
+==Trivia==
+* {{PAGENAME}} is derived from the Latin noun ''[https://en.m.wiktionary.org/wiki/sol#Latin Sol]'' (the Sun). It also meant "gold" in the context of alchemy.
+* [[wp:Sol (Roman mythology)|Sol]] was a god and personification of the sun in the [[wp:Religion in ancient Rome|ancient Roman religion]]<!-- thought to be two separate gods until the mid-1990s (twinbird?) -->.
+
+==Gallery==
+<gallery position=center spacing=small>
+Eldenringcastlesol1.jpg|Castle Sol
+Elden Ring Castle Sol Main Gate Grace.png|Castle Sol Main Gate
+Elden Ring Castle Sol Rooftop Grace (Panorama).png|Castle Sol Rooftop
+ER Commander Niall.png|[[Commander Niall]] guards [[Haligtree Secret Medallion (Left)]]
+
+ER Icon weapon Eclipse Shotel.png|[[Eclipse Shotel]]
+ER Detailed Appearance Tattoo-Mark 37.png|Eclipse [[tattoos|tattoo]]
+
+ER Spectral Banished Knight w Dual Sword.png|Elite Phantom Banished Knight (dual swords)
+ER Enemy Banished Knight Phantom w Surcoat and Dual Swords.png|Elite Phantom Banished Knight (dual swords)
+ER Enemy Banished Knight Phantom w Surcoat and Halberd.png|Elite Phantom Banished Knight (halberd)
+ER Enemy Banished Knight Phantom w Sword and Altered Helm.png|Phantom Banished Knight
+ER Spectral Exile Soldier.png|Phantom Exile Soldier
+ER Enemy Exile Soldier Phantom w Ballista.png|Phantom Exile Soldier (ballista)
+ER Enemy Exile Soldier Phantom w Fire Pot.png|Phantom Exile Soldier (fire pot)
+ER Enemy Exile Soldier Phantom w Spear.png|Phantom Exile Soldier (spear and shield)
+ER Enemy Exile Soldier Phantom w Sword and Shield.png|Phantom Exile Soldier (sword and shield)
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Locations|Mountaintops of the Giants}}
+
+[[Category:Locations]]
+[[Category:Castles]]
+
+[[ru:Замок Сол]]

@@ -1,0 +1,105 @@
+{{Infobox legacy dungeon
+| title    = Elphael, Brace of the Haligtree
+| japanese = 
+| image    = Eldenringelphael1.jpg
+| aka      = 
+| type     = Legacy Dungeon
+| region   = [[Miquella's Haligtree]]
+| bosses   = [[Malenia, Blade of Miquella]]<br/>[[Millicent]]<br/>[[Millicent's Sisters]]
+| optional = Yes
+}}
+'''Elphael, Brace of the Haligtree''' is a [[legacy dungeon]] in {{ER}}. It is accessible after defeating [[Loretta, Knight of the Haligtree]] in [[Miquella's Haligtree]].
+
+==Overview==
+It is an optional endgame [[locations]] that can only be reached by descending from [[Miquella's Haligtree]], past [[Loretta, Knight of the Haligtree]]. The boss at the end of this area is [[Malenia, Blade of Miquella]].
+
+==Sites of Grace==
+There are five [[Sites of Grace]] in Elphael:
+<gallery>
+ER Site of Grace Prayer Room.png|[[Prayer Room]]
+ER Site of Grace Elphael Inner Wall.png|[[Elphael Inner Wall]]
+ER Site of Grace Drainage Channel.png|[[Drainage Channel]]
+ER Site of Grace Haligtree Roots.png|[[Haligtree Roots]]
+ER Site of Grace Malenia, Goddess of Rot.png|[[Malenia, Goddess of Rot]]
+</gallery>
+
+==Enemies==
+*[[Cleanrot Knight]]
+*[[Haligtree Foot Soldier]]
+*[[Haligtree Knight]]
+*[[Haligtree Soldier]]
+*[[Kindred of Rot]]
+*[[Putrid Avatar]]
+*[[Putrid Crystalian]]
+*[[Putrid Tree Spirit]]
+*[[Rot Larva]]
+*[[Royal Revenant]]
+
+==Bosses==
+* [[Millicent]] or [[Millicent's Sisters]]
+* [[Malenia, Blade of Miquella]] / [[Malenia, Goddess of Rot]]
+
+==Loot==
+{{missing data}}
+
+==Notes==
+* Fallen red oak and maple leaves, identical to those near the [[Scadutree Chalice]], blanket the land around Elphael, Brace of the Haligtree.
+
+==Gallery==
+<gallery position=center spacing=small>
+Eldenringelphael2.jpg|Elphael, Brace of the Haligtree
+Elphael Church Outside 1.jpg|The church at the ingress of Elphael
+Elphael Church Outside 3.jpg|The church at the ingress of Elphael
+Elphael Church Altar.jpg|Statue of a veiled human holding a needle on the altar of the church
+Elphael Soldiers Patrol.jpg|Haligtree soldiers patrolling Elphael
+Elphael Soldiers Resting.jpg|Haligtree soldiers resting inside Elphael
+Elphael Cocoon 1.jpg|Humanoid inside a cocoon in Elphael
+Elphael Cocoon 2.jpg|Humanoid inside a cocoon in Elphael
+Elphael Cocoon 3.jpg|Humanoid inside a cocoon in Elphael
+Elphael Cocoon Detail.jpg|Close-up of a humanoid inside a cocoon in Elphael
+Elphael Maiden Statue.jpg|Statue of a maiden in Elphael
+Elphael Soldier-Baby Relief.jpg|Reliefs of knights protecting babies in Elphael
+Elphael Tree Babies Relief.jpg|Reliefs of a tree and babies in Elphael
+Elphael Miquellan Sword Bell.jpg|The bell tower in which the Miquellan Knight's Sword was kept
+Finlay Ashes Room Soldier 1.jpg|A Haligtree soldier protecting Finlay's ashes
+Finlay Ashes Room Soldier 2.jpg|A Haligtree soldier protecting Finlay's ashes
+Finlay Ashes Room Knight 1.jpg|A Cleanrot knight protecting Finlay's ashes.
+Finlay Ashes Room Knight 2.jpg| Close-up of the Cleanrot knight protecting Finlay's ashes
+Elphael Interior 1.jpg|Interior of Elphael
+Elphael Interior 2.jpg|Interior of Elphael
+Elphael Interior 3.jpg|Interior of Elphael
+Elphael Interior 4.jpg|Interior of Elphael
+Elphael Veiled Needle Statue.jpg|Statue of a veiled human holding a needle in Elphael
+Elphael Miranda Flower.jpg|A Rotten Miranda Flower in Elphael
+Elphael Great Basin 1.jpg|The great basin of Elphael
+Elphael Great Basin 2.jpg|The great basin of Elphael
+Elphael Knight Side.jpg|An Haligtree Knight in Elphael
+Elphael Rotten Crystallian Group.jpg|A group of Putrid Crystallians in Elphael
+Haligtree Roots Church Exterior 1.jpg|The church above the Haligtree's roots as seen from outside
+Haligtree Roots Church Interior 1.jpg|The church above the Haligtree's roots as seen from inside
+Haligtree Roots Church Interior 2.jpg|The church above the Haligtree's roots as seen from inside
+Haligtree Graveyard Soldiers 1.jpg|Haligtree Soldiers praying in a graveyard
+Haligtree Graveyard Soldiers 2.jpg|Haligtree Soldiers praying in a graveyard
+Haligtree Graveyard Kindred 1.jpg|Kindred of Rot and Soldiers praying in a graveyard
+Haligtree Graveyard Kindred 2.jpg|Kindred of Rot praying in a graveyard
+Haligtree Graveyard Kindred 3.jpg|Kindred of Rot praying in a graveyard
+Haligtree Roots Tomb 1.jpg|Tomb with a tree design close to the Haligtree's roots
+Haligtree Roots Tomb 2.jpg|Tomb with a tree design close to the Haligtree's roots
+Haligtree Roots Needle Statue.jpg|Statue of a veiled human holding a needle near the Haligtree Roots
+Haligtree Roots Coffin 1.jpg|Coffin with the relief of a veiled human holding a needle
+Haligtree Roots Coffin 2.jpg|Coffin with the relief of a veiled human holding a needle
+Haligtree Roots Coffin 3.jpg|Coffin with the relief of a veiled human holding a needle
+ER Statue Elphael Needle 01.png|Veiled figure clutching a needle, surrounded by tormented undead
+Haligtree Roots Valkyrie Bloom.jpg|The bloom of one of Malenia's daughters
+Haligtree Roots Core Flora.jpg|The flowers close to the Haligtree Roots
+Haligtree Roots Miquella Cocoon.jpg|The remnants of Miquella's cocoon at the Haligtree Roots
+Haligtree Roots Malenia Bloom.jpg|The bloom of Malenia
+</gallery>
+
+==References==
+{{reflist}}
+
+[[Category:Locations]]
+[[Category:Legacy Dungeons]]
+
+{{stub}}

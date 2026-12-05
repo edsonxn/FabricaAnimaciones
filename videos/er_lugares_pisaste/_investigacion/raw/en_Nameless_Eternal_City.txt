@@ -1,0 +1,55 @@
+{{DISPLAYTITLE:The Nameless Eternal City}}
+{{Infobox Location
+| type     = grace
+| title    = The Nameless Eternal City
+| image    = ER Deeproot Depths.png
+| region   = [[Deeproot Depths]]
+| builders = [[Nox]]
+}}
+
+'''The Nameless Eternal City''' is [[Sites of Grace|Site of Grace]] and [[unmarked location]] in {{ER}}.
+
+==Overview==
+Unlike its sister cities, the nameless [[Eternal Cities|Eternal City]] lacks a false night sky.<ref>[[Night Maiden Twin Crown]]</ref> Its ruins sit at the edge of a tremendous chasm in the [[Deeproot Depths]], far below the [[Erdtree]], at the source of the [[Siofra River|Siofra]] and [[Ainsel River]]s. 
+
+It is flooded and sinking into a bog of milky white liquid. Its streets are patrolled by the headless [[spirits]] of [[Mausoleum Knight]]s and the last of the [[Ravaged Gargoyle]]s keep watch over its empty towers. The city is home to a large [[Basilisk]] population, indicating the [[Prince of Death's Throne]] must be nearby.
+
+==Background==
+The nameless [[Eternal Cities|Eternal City]] was built by the [[Nox]] in a bygone age at the source of great underground rivers of the Lands Between. It was protected by the same [[Valiant Gargoyle]]s made with the [[Corpse Wax]] of fallen champions that served as the guardians of [[Leyndell]].<ref>[[Gargoyle's Greatsword]]</ref> 
+
+The city would be destroyed by a falling [[stars|star]] long ago after its inhabitants sinned against the [[Greater Will]], a ruin that would be manifested by the [[Eternal Darkness|eternal darkness]] conjured by Night Sorcery<ref>[[Eternal Darkness]]</ref>.
+
+At some point, [[Astel, Naturalborn of the Void]] appeared suddenly<ref>[[Remembrance of the Naturalborn]]</ref> and, after stealing its false night sky, devastated the city with bombardment of [[Meteorite of Astel|meteorites]].<ref>[[Eternal Darkness]]</ref><ref>[[Meteorite of Astel]]</ref> The Eternal City was fully depopulated and the corpses of its inhabitants were left to drift along the path of the Ainsel river.<ref>[[Remembrance of the Naturalborn]]</ref>
+==Encounters==
+* [[Basilisk]]
+* [[Mausoleum Foot Soldier]]
+* [[Mausoleum Knight]]
+* [[Mausoleum Knight's Steed]]
+* [[Mausoleum Soldier]]
+* [[Ravaged Gargoyle]]
+* [[Wandering Mausoleum]]
+
+==Items==
+{{missing data|}}
+* [[Prince of Death's Staff]]
+
+==Notes==
+* There are no [[Silver Tear]]s in The Nameless Eternal City.
+* [[Godwyn the Golden]] received [[Erdtree Burial]] just above the city.
+
+==Gallery==
+<gallery>
+ER Site of Grace The Nameless Eternal City.png|[[The Nameless Eternal City (grace)|The Nameless Eternal City]]
+</gallery>
+
+==See Also==
+* [[Noklateo, the Shrouded City]]
+* [[Nokron, Eternal City]]
+* [[Nokstella, Eternal City]]
+* [[Siofra Aqueduct]]
+
+==References==
+{{reflist|2}}
+{{Navbox Sites of Grace}}
+[[Category:Sites of Grace]]
+[[Category:Eternal Cities]]

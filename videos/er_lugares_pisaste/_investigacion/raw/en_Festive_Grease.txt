@@ -1,0 +1,68 @@
+{{Infobox Item
+ | title           = Festive Grease
+ | japanese        = 
+ | image           = ER Icon Tool Festive Grease.png
+ | caption         =
+ | type            = Tool
+ | sub_type        = grease
+ | attack_type     = [[Holy]]
+ | max_held        = 10
+ | max_stored      = 600
+ | item_effect     = Coats armament, granting wielder trace amount of [[runes]] on landing attacks
+ | obtained        = [[Crafting|Craftable]], Loot
+ | buy_price       =
+ | sell_price      = 200
+ | cookbook        = [[Battlefield Priest's Cookbook 2|Battlefield Priest's Cookbook [2]]]
+ | required_items  = 
+* [[Knot Resin]] x1
+* [[Blessed Bone Shard]] x1
+ | physical_power  =
+ | magic_power     =
+ | fire_power      = 
+ | lightning_power =
+ | holy_power      = +100
+ | critical        =
+ | passive_effects = +25 [[runes]] on hit
+}}
+'''{{PAGENAME}}''' is a [[Crafting|craftable]], consumable [[Tools|tool]] in {{SotE}}.
+
+==Description==
+{{Description
+|EN_line1 = Solidified [[Greases|knotgrease]] made from a mixture of [[Human Bone Shard|bone shards]]. [[Crafting|Craftable]] item. 
+|EN_line2 = Coats [[Armaments|armament]], imparting a festive [[incantation]] that grants the wielder a scant few [[runes]] on landing attacks. The effect lasts only for a short time.
+|EN_line3 = The delightful [[Dominula Festival|festival]] is an old tradition; one old enough for the [[Erdtree]] to tacitly tolerate its endurance.
+
+|JP_line1 =祝祭脂 
+|JP_line2 =遺骨の欠片などを混ぜ合わせた瘤脂 製作可能なアイテムのひとつ 
+|JP_line3 =武器に塗り、祝祭の祈祷を付与し 攻撃命中時に僅かなルーンを得る その効果は一定時間で消える 
+|JP_line4=可憐な祝祭は、古い習俗であり 黄金樹はそれを黙認していた}}
+
+==Effects==
+Festive Grease applies a [[buff]] to the [[Melee Armaments|melee weapon]] equipped in the right hand that adds '''+100''' flat {{icon|holy|link=Holy}} [[Holy|Holy damage]] and generates '''+25''' {{icon|runes|link=Runes}} [[runes]] on hit for '''60''' seconds.
+* This item is consumed upon use.
+* This tool may be used while [[Mounts|mounted]].
+
+==Locations==
+* [[Gravesite Plain]]
+* [[Fort of Reprimand]] x2
+* [[Shadow Keep]] x1
+
+==Required items==
+The recipe for Festive Grease is learned upon collecting [[Battlefield Priest's Cookbook 2|Battlefield Priest's Cookbook <nowiki>[2]</nowiki>]].
+* [[Knot Resin]] x1
+* [[Blessed Bone Shard]] x1
+
+==Notes==
+* Festive Grease is adorned with multicolored [[flowers]].
+* Weapons with faster attack animations benefit more from Festive Grease than slower weapons.
+* This item may be dropped and discarded.
+* This tool may be used during [[multiplayer]].
+* Festive Grease is not sold by any [[merchants|merchant]].
+
+==See also==
+* [[Celebrant's Cleaver]]
+* [[Celebrant's Rib-Rake]]
+* [[Celebrant's Sickle]]
+* [[Celebrant's Skull]]
+
+{{Navbox Greases}}

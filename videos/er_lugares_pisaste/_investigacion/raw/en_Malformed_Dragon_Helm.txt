@@ -1,0 +1,45 @@
+{{Infobox Armor
+| title      = Malformed Dragon Helm
+| image      = ER Icon Armor Malformed Dragon Helm.png
+| type       = Head
+| weight     =  6.8
+| buy_price  = 
+| sell_price =1000 
+
+| physical   = 6.1
+| vs_strike  = 5.4
+| vs_slash   = 6.3
+| vs_pierce  = 6.1
+| magic      = 4.6
+| fire       = 4.6
+| lightning  = 4.9
+| holy       = 4.6
+| immunity   = 24
+| robustness = 33
+| focus      = 16
+| vitality   = 16
+| poise      = 8
+}}
+'''Malformed Dragon Helm''' is an [[armor|armor piece]] found in {{ER}}.
+
+== Description ==
+{{Description
+|EN=A malformed golden helm. Adorned with various dragon
+imagery and worn by the misshapen Tree Sentinels.
+
+After the great ancient dragon Gransax attacked, the sentinels
+had an epiphany. The only way to truly protect the Erdtree was
+to become dragons themselves.
+
+|JP=黄金で作られた歪な兜
+竜の諸相が散りばめられた
+異形のツリーガードの装備
+
+大古竜の襲来の後、彼らは悟った
+黄金樹を護り続けたいのなら
+自らが、竜になる他ないのだと
+}}
+== Acquisition ==
+Received upon defeating the [[Draconic Tree Sentinel]] enemy right after the Beside the Great Bridge site of grace in [[Crumbling Farum Azula]].
+
+[[ru:Уродливый драконий шлем]]

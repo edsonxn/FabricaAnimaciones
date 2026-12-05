@@ -1,0 +1,91 @@
+{{DISPLAYTITLE:The Nox}}
+{{Infobox Faction
+ | title = The Nox
+ | image = ER Emblem Nox.png
+ | location = [[Eternal Cities]]
+}}
+
+The '''{{PAGENAME}}''' are a [[faction]] in {{ER}}.
+
+==Overview==
+[[File:Nokstella Chair Crypt 5.jpg|thumb|A Crypt-Chair mummy]]
+<section begin="lore"/>
+The Nox are the inhabitants of the subterranean [[Eternal Cities]] of [[Nokron, Eternal City|Nokron]] and [[Nokstella, Eternal City|Nokstella]]. They are a grey-skinned, cold-blooded race known for wielding flowing weapons forged from the liquid metal of [[Silver Tear]]s.<ref>[[Nightmaiden & Swordstress Puppets]]</ref><ref>[[Nox Flowing Sword]]</ref><section end="lore"/> They used the [[Fingerslayer Blade]] and are responsible for the creation the [[Mimic Tear]] and [[Dragonkin Soldier]]s.<ref>[[Fingerslayer Blade]]</ref><ref>[[Mimic Tear Ashes]]</ref><ref>[[Frozen Lightning Spear]]</ref>
+
+The [[Nox Monk|Monks]], [[Nox Swordstress|Swordstresses]], and [[Nox Nightmaiden|Nightmaidens]] of the Eternal Cities are highly skilled warriors and clerics, distinguished by their flowing silk garments and veiled crowns. They wield unique flowing weapons, capable of reforming to suit their needs. The high-ranking nightmaidens cast a life-sapping [[Night Maiden's Mist|silver mist]].<ref>[[Night Maiden's Mist]]</ref>
+
+==Background==
+<section begin="lore"/>
+Long ago, the Nox committed treason against the [[Greater Will]] and its vassal [[Two Fingers|Fingers]], fashioning [[Nox Mirrorhelm|crystalline helmets]] out of glass to ward off their intervention.<ref>[[Nox Mirrorhelm]]</ref> However, they invoked the ire of the Greater Will and were banished deep underground, forced to live under a false night sky in eternal anticipation of the coming [[Age of the Stars]], and of their [[Lord of Night]].<ref>[[Nox Monk Hood]]</ref><section end="lore"/>
+
+==List of Nox==
+* [[Alecto, Black Knife Ringleader]]
+* [[Black Knife Assassin]]
+* [[Black Knife Tiche]]
+* [[Chair-Crypt Mummies]]
+* [[Dragonkin Soldier]]
+* [[Dragonkin Soldier of Nokstella]]
+* [[Giant Silver Tear]]
+* [[Mimic Tear]]
+* [[Nightfolk]]
+* [[Nightmaiden & Swordstress Puppets]]
+* [[Nox Monk]]
+* [[Nox Nightmaiden]]
+* [[Nox Swordstress]]
+* [[Nox Swordstress & Nox Monk]]
+* [[Silver Tear]]
+
+==Locations==
+* [[Church of Vows]]
+* [[Night's Sacred Ground]]
+* [[Noklateo, the Shrouded City]]
+* [[Nokron, Eternal City]]
+* [[Nokstella, Eternal City]]
+* [[Sellia, Town of Sorcery]]
+* [[Ordina, Liturgical Town]]
+* [[Siofra Aqueduct]]
+* [[The Nameless Eternal City]]
+
+==Notes==
+* In the Japanese script, rather than being "banished deep underground," the Greater Will's ire [https://jisho.org/word/%E8%A7%A6%E3%82%8C 触れ] (<nowiki>''Fure''</nowiki>, lit. touches, proclaims) the Nox deep underground and [https://jisho.org/search/%E6%BB%85%E3%81%BC%E3%81%95%E3%82%8C%E3%81%9F 滅ぼされた] (''Horobosareta,'' lit. destroyed, overthrew) them,<ref>Nox Set: 大古、大いなる意志の怒りに触れ 地下深くに滅ぼされた、ノクスの民は Roughly: ''Long ago, the Greater Will's rage touched deep underground and destroyed them, the Nox citizens.''</ref> leaving open the possibility the Nox were already living underground at the time, as the Eternal Cities architecture suggests. The kanji for destruction used in this context, 滅, is also used to refer to the '''ruin''' that [[Eternal Darkness]] manifested,<ref name=":0" /> and when Astel "'''destroyed''' at Eternal City and took away its sky," implying Astel's attack and the Greater Will's destruction of the Nox deep underground were one and the same event. This destruction may be the cause of the strange masses of petrified humanoids at [[Nokron, Eternal City|Nokron]], [[Nokstella, Eternal City|Nokstella]], and [[Noklateo, the Shrouded City]].
+** Additionally, this is said to have occurred 大古 (''Dai Inishie''), the same timescale given for the [[Fire Giant]]s chasing the [[Borealis's Mist|Ice Dragons]] from the Mountaintops and coming into conflict with the [[Ancient Hero of Zamor|Zamor]], placing the destruction of the Nox sometime after [[Bayle the Dread|Bayle]]'s rebellion and the proliferation of drakes but before the [[War Against the Giants]]. 
+**Notably, the Nox use [[Gravel Stone]]s in their Silver Tear experiments to create lightning-generating Tears, and manufactured [[Dragonkin Soldier|Dragonkin Soldiers]] in a failed attempt to emulate the [[Ancient Dragon]]s, suggesting they sided against [[Dragonlord Placidusax]] in Bayle's rebellion. It is possible that such conflict against the Greater Will's vassal dragons lead to its ire and the Nox's destruction.
+* {{icon|ERN}} Although the English script describes Noklateo being "desolated in a single night and sealed underground" as a single action, in the Japanese script there is a line break between "A lost city [https://jisho.org/word/%E5%A3%8A%E6%BB%85 desolated] in a single night" and "Once [https://jisho.org/search/%E5%B0%81%E3%81%98%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F sealed] underground, it has now appeared on the surface"<ref>Noklateo Shifting Earth: 一夜にして壊滅した隠された都 
+'''''(Line break.)'''''
+  地下に封じられていたが、地表へ姿を現した
+</ref> with no reference to it '''re'''surfacing, preserving the Japanese base games ambiguity on whether the Nox were already underground when they faced the Greater Will's ire. 
+* The [[Black Moon]] once provided a [[Sorceries|magical]] boon for the Nox of Nokstella.<ref>[[Moon of Nokstella]]</ref><ref>[[Memory Stone]]</ref>
+* The Nox are the oldest known users of [[puppets]]. Some willingly became dolls.<ref>[[Nightmaiden & Swordstress Puppets]]</ref>
+* The [[Eternal Darkness]] [[spells|spell]] used by came to symbolize the downfall of the Eternal Cities.<ref name=":0">[[Eternal Darkness]]</ref>
+* [[Astel]] was the punishment inflicted upon the Eternal Cities.<ref>[[Remembrance of the Naturalborn]]</ref><ref>[[Meteorite of Astel]]</ref>
+* Nox descendants later founded [[Sellia, Town of Sorcery]], where [[Glintstone Sorcerers|glintstone sorcerers]] used invisible [[Night Sorceries|night sorceries]] to carry out assassinations.<ref>[[Night Shard]]</ref> 
+** The [[Black Knife Assassins]] were fellow descendants of the Nox. They had personal ties to [[Queen Marika the Eternal]].<ref>[[Black Knife Armor]]</ref> In the Japanese script they are referred to with the same word for [https://jisho.org/word/%E6%9C%AB%E8%A3%94 descendant] as the Sellians, fellow surface-dwelling invisible Nox-descended assassins, implying their origin likely lies in Sellia, or perhaps [[Ordina, Liturgical Town|Ordina]], where the Black Knives are found in greatest concentration to this day.
+* The Nox collected [[Celestial Dew]].
+* A statue of a swordstress pours Celestial Dew into the [[Basin of Atonement]] at the [[Church of Vows]].
+* Silver Tears around Nokstella are charged with yellow [[lightning]].
+* The Silver Tears may have been an attempt to replicate the process by which the [[Golem Smith]]s imbued [[souls]] into [[Magma Tear]]s to create [[Smithscript]] weapons.<ref>[[Smithing Talisman]]</ref>
+* The [[Albinaurics]] are likely another creation of the Nox.<ref>[[Albinauric Shield]]</ref><ref>{{Cut}}Cut [[Sorcerer Thops|Thops]] Dialogue: ''Oh, one more thing... Beware the Albinaurics... accursed souls born of a forbidden rite of the Eternal City. The curse withered the legs of the old, and silenced the tongues of the Frogs. And now they hold deep grudges for anyone left untouched.''</ref>
+* The [[Snow Witch]] may be associated with the Nox.<ref>[[Glintstone Icecrag]]</ref><ref>[[Snow Witch Hat]]</ref>
+* It is implied the Nox and or [[War Counselor Iji]] used the Fingerslayer Blade to sever the [[Ringed Finger]] from [[Metyr, Mother of Fingers]],<ref>[[Iji's Mirrorhelm]]</ref><ref>The final Mimic Tear guarding the Fingerslayer Blade transforms into a [[Troll Knight]]</ref> ending her link to the Greater Will.<ref>[[Ringed Finger]]</ref><ref>[[Remembrance of the Mother of Fingers]]</ref><ref>[[Staff of the Great Beyond]]</ref>
+* {{cut}} Cut content reveals that the Nox were once intended to be descendants of Marika in earlier drafts of the script.<ref>[[Nightmaiden & Swordstress Puppets]] [[Game Version/1.00|Version 1.00]]: ''Summons the spirit of a descendent of Marika from nearby a rebirth monument found throughout the land.''</ref><ref>[[Nox Monk Armor]] ''et al,'' [[Game Version/1.00|Version 1.00]]: ''Armor worn by members of the Empyrean family.''</ref> Additionally, the Eternal Cities are internally labeled as マリカ遺跡 (''Marika Iseki'', or Marika Ruins) while Nox enemies and [[Silver Tear|Silver Tears]] are internally labeled as MarikaLineageMan and MarikaLineageSlime, respectively.<ref>[https://docs.google.com/spreadsheets/d/17io1Np-vWQTmYT8PcWlv-AAgwpDmWg9gZwK7sysIq2c/edit?gid=1626400558#gid=1626400558 Elden Ring Internal NPC AI names]</ref>
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Nox Monk.png|[[Nox Monk]]
+ER Nox Swordstress.png|[[Nox Swordstress]]
+ER Nox Nightmaiden.png|[[Nox Nightmaiden]]
+Nox Monk Dual Spheres.png|A Nox Monk whose hammer has transformed into a pair of spiked half-spheres.
+ER Nox Monk Extended Hammer.png|A Nox Monk extending their hammer for extra range.
+ER Nox Monk Sphere.png|A Nox Monk whose hammer has transformed into a giant sphere.
+ER Nox Swordstress w Giant Ant.png|Nox Swordstress & [[Giant Ant]]
+ER Misc Corpse Nox.png|Petrified corpses at Nokron, Eternal City
+ER Spell Sigil Night (Color).png|[[Night Sorcery]] [[spell sigil]]
+</gallery>
+
+==References==
+{{reflist|3}}
+
+[[Category:Factions]]
+[[Category:Nox| ]]
+
+[[ru:Мечница-нокс]]

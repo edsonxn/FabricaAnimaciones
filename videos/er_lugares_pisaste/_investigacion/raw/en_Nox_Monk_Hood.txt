@@ -1,0 +1,40 @@
+{{Infobox Armor
+| title      = Nox Monk Hood
+| image      = ER Icon Armor Nox Monk Hood.png
+| type       = Head
+| altered    = Yes
+| weight     = 3.0
+| buy_price  = 
+| sell_price =200 
+
+| physical   = 2.8
+| vs_strike  = 3.1
+| vs_slash   = 2.8
+| vs_pierce  = 2.5
+| magic      = 4.0
+| fire       = 3.8
+| lightning  = 3.8
+| holy       = 3.1
+| immunity   = 24
+| robustness = 15
+| focus      = 18
+| vitality   = 18
+| poise      = 1
+}}
+'''Nox Monk Hood''' is an [[armor|armor piece]] found in {{ER}}.
+
+== Description ==
+{{Description
+|EN=''Silk hood worn by monks of the Eternal City.''
+
+''Long ago, the Nox invoked the ire of the Greater Will, and were banished deep underground. Now they live under a false night sky, in eternal anticipation of their liege. Of the coming age of the stars. And their Lord of Night.''
+
+|JP=永遠の都の僧たちの絹のフード
+
+大古、大いなる意志の怒りに触れ 地下深くに滅ぼされた、ノクスの民は　 偽りの夜空を戴き、永遠に待っている 王を。星の世紀、夜の王を
+}}
+
+== Acquisition ==
+Chance to drop from Nox Monk enemies.
+
+[[ru:Капюшон монаха-нокса]]

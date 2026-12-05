@@ -1,0 +1,42 @@
+{{Esbozo}}
+{{Región
+| titulo      = 
+| imagen      = Campo sacroníveo.png
+| fuente      = 
+| tipo        = Subregión
+| subareas    = 
+| mazmorra    = [[Árbol Hierático de Miquella]]
+}}
+{{Cita|texto=La ruta que atraviesa estas tierras, por la que discurre un río congelado de este a oeste, conduce hasta el Árbol Hierático de Miquella. Esta es la senda que toman los no elegidos, pero no por ello deja de ser un reto.|habla=Mapa: Campo sacroníveo}}
+El '''{{PAGENAME}}''' es una localización en ''[[Elden Ring]]''. Es una subregión de los [[Picos de los gigantes]].
+
+==Descripción==
+Se trata de un área oculta a la que solo se puede acceder después de usar ambos Medallones secretos del Árbol Hierático en el [[Gran Elevador de Rold]]. El [[Medallón secreto del Árbol Hierático (derecho)|medallón derecho]] te lo entrega [[Albus]], mientras que el [[Medallón secreto del Árbol Hierático (izquierdo)|izquierdo]] se encuentra en la cima del [[Castillo de Sól]].
+
+==Mazmorras==
+<gallery position="center" captionalign="center">
+ER Consecrated Snowfield Catacombs.png|[[Catacumbas sacroníveas]]
+ER Yelough Anix Tunnel.png|[[Galería de Yelough Anix]]
+ER Cave of the Forlorn.png|[[Cueva del Desolado]]
+</gallery>
+
+==Puntos de interés==
+<gallery position="center" captionalign="center">
+ER Yelough Anix Ruins.png|[[Ruinas de Yelough Anix]]
+ER Albinauric Rise.png|[[Torre albináurica]]
+ER Minor Erdtree (Consecrated Snowfield).png|[[Árbol Áureo pequeño (Campo sacroníveo)]]
+ER Apostate Derelict.png|[[Ruinas de la apostasía]]
+Ordina Liturgical Town.png|[[Ordina, ciudad litúrgica]]
+</gallery>
+
+==Lugares de Gracia==
+*Campo sacroníveo
+*Interior del campo sacroníveo
+*Ordina, ciudad litúrgica
+*Ruinas de la apostasía
+*Catacumbas sacroníveas
+*Cueva del Desolado
+*Galería de Yelough Anix
+
+[[Categoría:Subregiones]]
+[[Categoría:Localizaciones]]

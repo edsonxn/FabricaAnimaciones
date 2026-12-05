@@ -1,0 +1,73 @@
+{{Infobox Weapon
+| title         = Bolt of Gransax
+| japanese      = グランサクスの雷<br/>(Guransakusu no Ikazuchi)
+| image         = ER Icon weapon Bolt of Gransax.png
+| type          = Spear
+| attack_type   = Pierce
+| skills        = [[Unique Skill: Ancient Lightning Spear|Ancient Lightning Spear]]
+| fp_cost       = 25
+| weight        = 8.5
+| buy_price     = 
+| sell_price    = 1000
+
+| physical_power    = 98
+| magic_power       = 0
+| fire_power        = 0
+| lightning_power   = 63
+| holy_power        = 0
+| critical          = 100
+| physical_guarded  = 60
+| magic_guarded     = 31
+| fire_guarded      = 31
+| lightning_guarded = 47
+| holy_guarded      = 31
+| guard_boost       = 40
+| range             = 
+| sorcery_scaling   = 
+| incant_scaling    = 
+
+| str_scale     = D
+| dex_scale     = D
+| int_scale     = -
+| fai_scale     = -
+| arc_scale     = -
+| str_req       = 20
+| dex_req       = 40
+| int_req       =0 
+| fai_req       =0 
+| arc_req       =0 
+}}
+
+The '''Bolt of Gransax''' is a [[Spears|Spear]], a [[Melee Armaments|melee armament]] {{in|er}}. It is one of the [[Legendary Armaments (Achievement/Trophy)|Legendary Armaments]].
+
+==Description==
+{{Description
+| EN_line1 = Spear whittled from the weapon wielded by [[Ancient Dragon Gransax|Gransax]]. One of the [[Legendary Armaments (Achievement/Trophy)|legendary armaments]].
+| EN_line2 = A great [[ancient dragon]], Gransax once rained calamity upon the [[Leyndell, Royal Capital|Royal Capital]] - the only time in historical record that Leyndell's walls have fallen. This marked the dawn of the [[War of the Ancient Dragons|war against the ancient dragons]].
+| EN_line3 = [[Unique Skill]]: [[Ancient Lightning Spear]]
+| EN_line4 = Imbue the armament with the ancient dragons' [[red lightning]], then throw it as a spear. Can be charged to increase its [[Attack Power|power]].
+| JP_line1 = 大古竜グランサクスの得物から削り出した槍<br>「伝説の武器」のひとつ
+| JP_line2 = 大古竜の襲来は、ローデイルの城壁が破れた<br>歴史上唯一の事例であり<br>続く古竜たちとの戦いの端緒でもあった
+| JP_line3 = 専用戦技「古竜の雷」
+| JP_line4 = 古竜の武器たる赤い雷を武器に纏い<br>それを、槍となして投擲する戦技<br>タメ使用で強化される
+}}
+
+==Acquisition==
+Located in [[Leyndell, Royal Capital]]. 
+
+Exit the [[Erdtree Sanctuary]] and descend with the elevator, then jump over the street railing and down onto the building below. The spear is on top of its gigantic version. 
+
+'''Warning''': This item is not present in [[Leyndell, Ashen Capital]]. It must be obtained prior to defeating [[Maliketh, the Black Blade]].
+
+==See Also==
+* [[Ash of War: Ice Spear]]
+* [[Ash of War: Spectral Lance]]
+* [[Flowerstone Gavel]]
+* [[Dragon King's Cragblade]]
+* [[Greatsword of Damnation]]
+* [[Lightning Spear]]
+* [[Spear of the Impaler]]
+
+{{Navbox Weapons|spear}}
+
+[[ru:Болт Грансакса]]

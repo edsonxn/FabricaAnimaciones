@@ -1,0 +1,1145 @@
+{
+    "mapImage": "ER Lands Between Map.jpg",
+    "pageCategories": [],
+    "defaultSort": "",
+    "description": "Map of the Lands Between.",
+    "coordinateOrder": "xy",
+    "mapBounds": [
+        [
+            0,
+            0
+        ],
+        [
+            9644,
+            9118
+        ]
+    ],
+    "origin": "bottom-left",
+    "useMarkerClustering": true,
+    "categories": [
+        {
+            "id": "1",
+            "listId": 1,
+            "name": "General",
+            "color": "#000000",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "8",
+            "listId": 2,
+            "name": "Site of Grace",
+            "color": "#faf600",
+            "symbol": "",
+            "symbolColor": "",
+            "icon": "File:ER Interactive Map Icon Site of Grace.png"
+        },
+        {
+            "id": "3",
+            "listId": 3,
+            "name": "Legacy Dungeon",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "6",
+            "listId": 4,
+            "name": "Region",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "7",
+            "listId": 5,
+            "name": "Sub-Region",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "2",
+            "listId": 6,
+            "name": "Church",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "4",
+            "listId": 7,
+            "name": "Ruins",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "5",
+            "listId": 8,
+            "name": "Hero's Grave",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "9",
+            "listId": 9,
+            "name": "Ash of War",
+            "color": "#7c7967",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "10",
+            "listId": 10,
+            "name": "Sorcery",
+            "color": "#00e5fa",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "11",
+            "listId": 11,
+            "name": "Incantation",
+            "color": "#fac900",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "12",
+            "listId": 12,
+            "name": "Armament",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "13",
+            "listId": 13,
+            "name": "Tool",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "15",
+            "listId": 14,
+            "name": "Spirit Ashes",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "14",
+            "listId": 15,
+            "name": "Crafting Material",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "20",
+            "listId": 16,
+            "name": "Smithing Stone",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "21",
+            "listId": 17,
+            "name": "Somberstone",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "16",
+            "listId": 18,
+            "name": "Key Item",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "17",
+            "listId": 19,
+            "name": "Armor",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "18",
+            "listId": 20,
+            "name": "Talisman",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        },
+        {
+            "id": "19",
+            "listId": 21,
+            "name": "Gesture",
+            "color": "#fa005a",
+            "symbol": "",
+            "symbolColor": ""
+        }
+    ],
+    "markers": [
+        {
+            "categoryId": "3",
+            "position": [
+                3140.0561785217897,
+                2432.147395137741
+            ],
+            "popup": {
+                "title": "Stormveil Castle",
+                "description": "One of the [[Legacy Dungeons]]. \nRuled over by [[Godrick the Grafted]].",
+                "link": {
+                    "url": "[[Stormveil Castle]]",
+                    "label": "Stormveil Castle"
+                }
+            },
+            "id": "1"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3665.124934427177,
+                1898.7508785158136
+            ],
+            "popup": {
+                "title": "Church of Elleh",
+                "description": "",
+                "link": {
+                    "url": "Church of Elleh",
+                    "label": "Church of Elleh"
+                },
+                "image": "File:Elden Ring Church of Elleh Interior View.png"
+            },
+            "id": "2"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3699.021862310735,
+                1766.8645687269166
+            ],
+            "popup": {
+                "title": "The First Step",
+                "description": "First [[Site of Grace]] found on the surface. <br>[[White Mask Varr\u00e9]] will be standing by, ready to welcome the player and a [[Tree Sentinel]] can be found patrolling nearby.",
+                "link": {
+                    "url": "The First Step",
+                    "label": "The First Step"
+                },
+                "image": "File:Elden Ring First Step Grace.png"
+            },
+            "id": "3"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3741.932447991812,
+                2189.73780413341
+            ],
+            "popup": {
+                "title": "Gatefront",
+                "description": "",
+                "link": {
+                    "url": "Gatefront",
+                    "label": "Gatefront"
+                },
+                "image": "File:ER Site of Grace Gatefront.png"
+            },
+            "id": "4"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3884.183420235957,
+                2141.8644433122176
+            ],
+            "popup": {
+                "title": "Agheel Lake North",
+                "description": "",
+                "link": {
+                    "url": "Agheel Lake North",
+                    "label": "Agheel Lake North"
+                },
+                "image": "File:ER Site of Grace Agheel Lake North.png"
+            },
+            "id": "5"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4244.766205936981,
+                1863.8792815917182
+            ],
+            "popup": {
+                "title": "Waypoint Ruins Cellar",
+                "description": "",
+                "link": {
+                    "url": "Waypoint Ruins Cellar",
+                    "label": "Waypoint Ruins Cellar"
+                },
+                "image": "File:ER Site of Grace Waypoint Ruins Cellar 2.png"
+            },
+            "id": "6"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4202.060924625764,
+                2310.0835051823396
+            ],
+            "popup": {
+                "title": "Artist's Shack",
+                "description": "",
+                "link": {
+                    "url": "Artist's Shack (Limgrave)",
+                    "label": "Artist's Shack"
+                },
+                "image": "File:ER Site of Grace Artist's Shack.png"
+            },
+            "id": "7"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4640.128823975791,
+                2403.45380040368
+            ],
+            "popup": {
+                "title": "Third Church of Marika",
+                "description": "",
+                "link": {
+                    "url": "Third Church of Marika",
+                    "label": "Third Church of Marika"
+                },
+                "image": "File:ER Site of Grace Third Church of Marika.png"
+            },
+            "id": "8"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4596.851987824047,
+                1774.6988393732026
+            ],
+            "popup": {
+                "title": "Fort Haight West",
+                "description": "",
+                "link": {
+                    "url": "Fort Haight West",
+                    "label": "Fort Haight West"
+                },
+                "image": "File:ER Site of Grace Fort Haight West.png"
+            },
+            "id": "9"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4179.602589320875,
+                1605.420683671245
+            ],
+            "popup": {
+                "title": "Agheel Lake South",
+                "description": "",
+                "link": {
+                    "url": "Agheel Lake South",
+                    "label": "Agheel Lake South"
+                },
+                "image": "File:ER Site of Grace Agheel Lake South.png"
+            },
+            "id": "10"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3398.34517313197,
+                1540.6917078918914
+            ],
+            "popup": {
+                "title": "Church of Dragon Communion",
+                "description": "",
+                "link": {
+                    "url": "Church of Dragon Communion",
+                    "label": "Church of Dragon Communion"
+                },
+                "image": "File:ER Site of Grace Church of Dragon Communion.png"
+            },
+            "id": "11"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3949.374418902226,
+                1616.8740698067854
+            ],
+            "popup": {
+                "title": "Seaside Ruins",
+                "description": "",
+                "link": {
+                    "url": "Seaside Ruins",
+                    "label": "Seaside Ruins"
+                },
+                "image": "File:ER Site of Grace Seaside Ruins.png"
+            },
+            "id": "12"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4349.352991538384,
+                2180.952766855664
+            ],
+            "popup": {
+                "title": "Mistwood Outskirts",
+                "description": "",
+                "link": {
+                    "url": "Mistwood Outskirts",
+                    "label": "Mistwood Outskirts"
+                },
+                "image": "File:ER Site of Grace Mistwood Outskirts 1.png"
+            },
+            "id": "13"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4082.9274202429233,
+                2294.713929174238
+            ],
+            "popup": {
+                "title": "Murkwater Coast",
+                "description": "",
+                "link": {
+                    "url": "Murkwater Coast",
+                    "label": "Murkwater Coast"
+                },
+                "image": "File:ER Site of Grace Murkwater Coast.png"
+            },
+            "id": "14"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4342.563925852701,
+                2552.641886667554
+            ],
+            "popup": {
+                "title": "Summonwater Village Outskirts",
+                "description": "",
+                "link": {
+                    "url": "Summonwater Village Outskirts",
+                    "label": "Summonwater Village Outskirts"
+                },
+                "image": "File:ER Site of Grace Summonwater Village Outskirts.png"
+            },
+            "id": "15"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3518.0888055164305,
+                2066.471844896335
+            ],
+            "popup": {
+                "title": "Stormfoot Catacombs",
+                "description": "",
+                "link": {
+                    "url": "Stormfoot Catacombs",
+                    "label": "Stormfoot Catacombs"
+                },
+                "image": "File:ER Site of Grace Stormfoot Catacombs.png"
+            },
+            "id": "16"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4069.9806866585923,
+                2406.592910713665
+            ],
+            "popup": {
+                "title": "Murkwater Catacombs",
+                "description": "",
+                "link": {
+                    "url": "Murkwater Catacombs",
+                    "label": "Murkwater Catacombs"
+                },
+                "image": "File:ER Site of Grace Murkwater Catacombs.png"
+            },
+            "id": "17"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3665.9954568719486,
+                2056.997519484761
+            ],
+            "popup": {
+                "title": "Groveside Cave",
+                "description": "",
+                "link": {
+                    "url": "Groveside Cave",
+                    "label": "Groveside Cave"
+                },
+                "image": "File:ER Site of Grace Groveside Cave.png"
+            },
+            "id": "18"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3538.518369605428,
+                1763.3506673537859
+            ],
+            "popup": {
+                "title": "Coastal Cave",
+                "description": "",
+                "link": {
+                    "url": "Coastal Cave",
+                    "label": "Coastal Cave"
+                },
+                "image": "File:ER Site of Grace Coastal Cave.png"
+            },
+            "id": "19"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4054.9997886917185,
+                2136.4991731615874
+            ],
+            "popup": {
+                "title": "Murkwater Cave",
+                "description": "",
+                "link": {
+                    "url": "Murkwater Cave",
+                    "label": "Murkwater Cave"
+                },
+                "image": "File:ER Site of Grace Murkwater Cave.png"
+            },
+            "id": "20"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4045.6122891027676,
+                2667.9927651638873
+            ],
+            "popup": {
+                "title": "Highroad Cave",
+                "description": "",
+                "link": {
+                    "url": "Highroad Cave",
+                    "label": "Highroad Cave"
+                },
+                "image": "File:ER Site of Grace Highroad Cave.png"
+            },
+            "id": "21"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3736.427224358935,
+                1726.1677172559353
+            ],
+            "popup": {
+                "title": "Stranded Graveyard",
+                "description": "",
+                "link": {
+                    "url": "Stranded Graveyard",
+                    "label": "Stranded Graveyard"
+                },
+                "image": "File:ER Site of Grace Stranded Graveyard.png"
+            },
+            "id": "22"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3779.7461435683176,
+                1763.1149966503865
+            ],
+            "popup": {
+                "title": "Cave of Knowledge",
+                "description": "",
+                "link": {
+                    "url": "Cave of Knowledge",
+                    "label": "Cave of Knowledge"
+                },
+                "image": "File:ER Site of Grace Cave of Knowledge.png"
+            },
+            "id": "23"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3479.1725963682984,
+                2342.559739075331
+            ],
+            "popup": {
+                "title": "Stormhill Shack",
+                "description": "",
+                "link": {
+                    "url": "Stormhill Shack",
+                    "label": "Stormhill Shack"
+                },
+                "image": "File:ER Site of Grace Stormhill Shack.png"
+            },
+            "id": "24"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3375.698270324495,
+                2299.781507949394
+            ],
+            "popup": {
+                "title": "Castleward Tunnel",
+                "description": "",
+                "link": {
+                    "url": "Castleward Tunnel",
+                    "label": "Castleward Tunnel"
+                },
+                "image": "File:ER Site of Grace Castleward Tunnel.png"
+            },
+            "id": "25"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3313.699326865902,
+                2282.7920501391586
+            ],
+            "popup": {
+                "title": "Margit, the Fell Omen",
+                "description": "",
+                "link": {
+                    "url": "Margit, the Fell Omen",
+                    "label": "Margit, the Fell Omen"
+                },
+                "image": "File:ER Site of Grace Margit, the Fell Omen.png"
+            },
+            "id": "26"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3704.496196450934,
+                2422.4896645198387
+            ],
+            "popup": {
+                "title": "Warmaster's Shack",
+                "description": "",
+                "link": {
+                    "url": "Warmaster's Shack",
+                    "label": "Warmaster's Shack"
+                },
+                "image": "File:ER Site of Grace Warmaster's Shack.png"
+            },
+            "id": "27"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3988.6313068480986,
+                2585.178271767682
+            ],
+            "popup": {
+                "title": "Saintsbridge",
+                "description": "",
+                "link": {
+                    "url": "Saintsbridge",
+                    "label": "Saintsbridge"
+                },
+                "image": "File:ER Site of Grace Saintsbridge.png"
+            },
+            "id": "28"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3879.351301072132,
+                2615.664938998274
+            ],
+            "popup": {
+                "title": "Deathtouched Catacombs",
+                "description": "",
+                "link": {
+                    "url": "Deathtouched Catacombs",
+                    "label": "Deathtouched Catacombs"
+                },
+                "image": "File:ER Site of Grace Deathtouched Catacombs.png"
+            },
+            "id": "29"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3256.089657867829,
+                2430.3404201863123
+            ],
+            "popup": {
+                "title": "Limgrave Tower Bridge",
+                "description": "",
+                "link": {
+                    "url": "Limgrave Tower Bridge",
+                    "label": "Limgrave Tower Bridge"
+                },
+                "image": "File:ER Site of Grace Limgrave Tower Bridge.png"
+            },
+            "id": "30"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4265.2722282230025,
+                2909.9526635008624
+            ],
+            "popup": {
+                "title": "Divine Tower of Limgrave",
+                "description": "",
+                "link": {
+                    "url": "Divine Tower of Limgrave",
+                    "label": "Divine Tower of Limgrave"
+                },
+                "image": "File:ER Site of Grace Divine Tower of Limgrave.png"
+            },
+            "id": "31"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3856.9996830375776,
+                1426
+            ],
+            "popup": {
+                "title": "Church of Pilgrimage",
+                "description": "",
+                "link": {
+                    "url": "Church of Pilgrimage",
+                    "label": "Church of Pilgrimage"
+                },
+                "image": "File:ER Site of Grace Church of Pilgrimage.png"
+            },
+            "id": "32"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4331.5423433631895,
+                964.4274143990747
+            ],
+            "popup": {
+                "title": "Castle Morne Rampart",
+                "description": "",
+                "link": {
+                    "url": "Castle Morne Rampart",
+                    "label": "Castle Morne Rampart"
+                },
+                "image": "File:ER Site of Grace Castle Morne Rampart.png"
+            },
+            "id": "33"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3787.1840070154967,
+                1010.8050728441613
+            ],
+            "popup": {
+                "title": "Tombsward",
+                "description": "",
+                "link": {
+                    "url": "Tombsward",
+                    "label": "Tombsward"
+                },
+                "image": "File:ER Site of Grace Tombsward.png"
+            },
+            "id": "34"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4214.55346752866,
+                1141.8708967756488
+            ],
+            "popup": {
+                "title": "South of the Lookout Tower",
+                "description": "",
+                "link": {
+                    "url": "South of the Lookout Tower",
+                    "label": "South of the Lookout Tower"
+                },
+                "image": "File:ER Site of Grace South of the Lookout Tower.png"
+            },
+            "id": "35"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4150.011043541516,
+                1109.4499550186442
+            ],
+            "popup": {
+                "title": "Ailing Village Outskirts",
+                "description": "",
+                "link": {
+                    "url": "Ailing Village Outskirts",
+                    "label": "Ailing Village Outskirts"
+                },
+                "image": "File:ER Site of Grace Ailing Village Outskirts.png"
+            },
+            "id": "36"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4411.82878860377,
+                1100.45706154048
+            ],
+            "popup": {
+                "title": "Beside the Crater-Pocked Glade",
+                "description": "",
+                "link": {
+                    "url": "Beside the Crater-Pocked Glade",
+                    "label": "Beside the Crater-Pocked Glade"
+                },
+                "image": "File:ER Site of Grace Beside the Crater-Pocked Glade.png"
+            },
+            "id": "37"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3460.8116807693605,
+                903.1512961644613
+            ],
+            "popup": {
+                "title": "Isolated Merchant's Shack",
+                "description": "",
+                "link": {
+                    "url": "Isolated Merchant's Shack (Weeping Peninsula)",
+                    "label": "Isolated Merchant's Shack"
+                },
+                "image": "File:ER Site of Grace Isolated Merchant's Shack 1.png"
+            },
+            "id": "38"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3509.2307061456977,
+                1115.9175228683143
+            ],
+            "popup": {
+                "title": "Fourth Church of Marika",
+                "description": "",
+                "link": {
+                    "url": "Fourth Church of Marika",
+                    "label": "Fourth Church of Marika"
+                },
+                "image": "File:ER Site of Grace Fourth Church of Marika.png"
+            },
+            "id": "39"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4331.463480811335,
+                1302.3068144168046
+            ],
+            "popup": {
+                "title": "Bridge of Sacrifice",
+                "description": "",
+                "link": {
+                    "url": "Bridge of Sacrifice",
+                    "label": "Bridge of Sacrifice"
+                },
+                "image": "File:ER Site of Grace Bridge of Sacrifice.png"
+            },
+            "id": "40"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4069.210420550678,
+                530.2717925980423
+            ],
+            "popup": {
+                "title": "Castle Morne Lift",
+                "description": "",
+                "link": {
+                    "url": "Castle Morne Lift",
+                    "label": "Castle Morne Lift"
+                },
+                "image": "File:ER Site of Grace Castle Morne Lift.png"
+            },
+            "id": "41"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4001.87142579534,
+                416.8374011887992
+            ],
+            "popup": {
+                "title": "Behind the Castle",
+                "description": "",
+                "link": {
+                    "url": "Behind the Castle",
+                    "label": "Behind the Castle"
+                },
+                "image": "File:ER Site of Grace Behind the Castle.png"
+            },
+            "id": "42"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3978.180957945291,
+                387.4926159353198
+            ],
+            "popup": {
+                "title": "Beside the Rampart Gaol",
+                "description": "",
+                "link": {
+                    "url": "Beside the Rampart Gaol",
+                    "label": "Beside the Rampart Gaol"
+                },
+                "image": "File:ER Site of Grace Beside the Rampart Gaol.png"
+            },
+            "id": "43"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3934.4836735705776,
+                254.7132091811926
+            ],
+            "popup": {
+                "title": "Morne Moangrave",
+                "description": "",
+                "link": {
+                    "url": "Morne Moangrave",
+                    "label": "Morne Moangrave"
+                },
+                "image": "File:ER Site of Grace Morne Moangrave.png"
+            },
+            "id": "44"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4461.4311243346065,
+                1255.9160664696733
+            ],
+            "popup": {
+                "title": "Impaler's Catacombs",
+                "description": "",
+                "link": {
+                    "url": "Impaler's Catacombs",
+                    "label": "Impaler's Catacombs"
+                },
+                "image": "File:ER Site of Grace Impaler's Catacombs.png"
+            },
+            "id": "45"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3857.476316963059,
+                1159.4811838889498
+            ],
+            "popup": {
+                "title": "Tombsward Catacombs",
+                "description": "",
+                "link": {
+                    "url": "Tombsward Catacombs",
+                    "label": "Tombsward Catacombs"
+                },
+                "image": "File:ER Site of Grace Tombsward Catacombs.png"
+            },
+            "id": "46"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4141.888637219535,
+                1256.2843610141379
+            ],
+            "popup": {
+                "title": "Earthbore Cave",
+                "description": "",
+                "link": {
+                    "url": "Earthbore Cave",
+                    "label": "Earthbore Cave"
+                },
+                "image": "File:ER Site of Grace Earthbore Cave.png"
+            },
+            "id": "47"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3599.372032021177,
+                1066.661641720306
+            ],
+            "popup": {
+                "title": "Tombsward Cave",
+                "description": "",
+                "link": {
+                    "url": "Tombsward Cave",
+                    "label": "Tombsward Cave"
+                },
+                "image": "File:ER Site of Grace Tombsward Cave.png"
+            },
+            "id": "48"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                4011.999577383437,
+                980.9952456791257
+            ],
+            "popup": {
+                "title": "Morne Tunnel",
+                "description": "",
+                "link": {
+                    "url": "Morne Tunnel",
+                    "label": "Morne Tunnel"
+                },
+                "image": "File:ER Site of Grace Morne Tunnel.png"
+            },
+            "id": "49"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3240.089943252004,
+                2326.6820958953417
+            ],
+            "popup": {
+                "title": "Stormveil Main Gate",
+                "description": "",
+                "link": {
+                    "url": "Stormveil Main Gate",
+                    "label": "Stormveil Main Gate"
+                },
+                "image": "File:ER Site of Grace Stormveil Main Gate.png"
+            },
+            "id": "50"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3208.6056857189724,
+                2311.6433378447373
+            ],
+            "popup": {
+                "title": "Gateside Chamber",
+                "description": "",
+                "link": {
+                    "url": "Gateside Chamber",
+                    "label": "Gateside Chamber"
+                },
+                "image": "File:ER Site of Grace Gateside Chamber.png"
+            },
+            "id": "51"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3130.844169417633,
+                2284.63837681426
+            ],
+            "popup": {
+                "title": "Stormveil Cliffside",
+                "description": "",
+                "link": {
+                    "url": "Stormveil Cliffside",
+                    "label": "Stormveil Cliffside"
+                },
+                "image": "File:ER Site of Grace Stormveil Cliffside.png"
+            },
+            "id": "52"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3069.997992571326,
+                2423.254547611271
+            ],
+            "popup": {
+                "title": "Rampart Tower",
+                "description": "",
+                "link": {
+                    "url": "Rampart Tower",
+                    "label": "Rampart Tower"
+                },
+                "image": "File:ER Site of Grace Rampart Tower.png"
+            },
+            "id": "53"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3059.5976560042773,
+                2545.956694338125
+            ],
+            "popup": {
+                "title": "Liftside Chamber",
+                "description": "",
+                "link": {
+                    "url": "Liftside Chamber",
+                    "label": "Liftside Chamber"
+                },
+                "image": "File:ER Site of Grace Liftside Chamber.png"
+            },
+            "id": "54"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3141.4965144502635,
+                2619.0239786309307
+            ],
+            "popup": {
+                "title": "Secluded Cell",
+                "description": "",
+                "link": {
+                    "url": "Secluded Cell",
+                    "label": "Secluded Cell"
+                },
+                "image": "File:ER Site of Grace Secluded Cell.png"
+            },
+            "id": "55"
+        },
+        {
+            "categoryId": "8",
+            "position": [
+                3092.347363544643,
+                2660.0722748830076
+            ],
+            "popup": {
+                "title": "Godrick the Grafted",
+                "description": "",
+                "link": {
+                    "url": "Godrick the Grafted",
+                    "label": "Godrick the Grafted"
+                },
+                "image": "File:ER Site of Grace Godrick the Grafted.png"
+            },
+            "id": "56"
+        }
+    ],
+    "paths": [],
+    "regions": []
+}

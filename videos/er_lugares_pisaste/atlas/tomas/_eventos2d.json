@@ -1,0 +1,315 @@
+{
+ "_tiempos": "global",
+ "T1_alfileres": [
+  [
+   39.45,
+   "marcador Aldea de los albináuricos"
+  ],
+  [
+   42.59,
+   "marcador Ruinas del Bosque Neblinoso"
+  ],
+  [
+   45.44,
+   "marcador Castillo de Velo Tormentoso"
+  ],
+  [
+   51.792,
+   "aviso ESCENA DEL CRIMEN"
+  ],
+  [
+   53.402,
+   "marcador V · El primer paso"
+  ],
+  [
+   53.662,
+   "marcador IV · Dominula"
+  ],
+  [
+   53.922,
+   "marcador III · Nokron, Ciudad Eterna"
+  ],
+  [
+   54.182,
+   "marcador II · Castillo de Sól"
+  ],
+  [
+   54.502,
+   "marcador I · Aldea de los albináuricos"
+  ],
+  [
+   57.582,
+   "descripcion …Este amuleto *manchado de sangre* es *la prueba de la alta traición* cometida por las ciudades eternas…"
+  ],
+  [
+   60.462,
+   "pegatina Viejo Albus"
+  ]
+ ],
+ "T2_capilla": [
+  [
+   129.55,
+   "aviso LA CAPILLA DE LA ESPERA"
+  ],
+  [
+   131.41,
+   "marcador EL PRIMER PASO"
+  ],
+  [
+   145.002,
+   "marcador IGLESIA DE ELLEH"
+  ],
+  [
+   151.106,
+   "pegatina UNA DONCELLA DE LOS DEDOS"
+  ],
+  [
+   158.066,
+   "marcador TU DONCELLA"
+  ],
+  [
+   162.183,
+   "pegatina EN EL VIDEO DE MOHG"
+  ],
+  [
+   165.483,
+   "marcador SU CADÁVER"
+  ]
+ ],
+ "T3_dominula": [
+  [
+   246.375,
+   "aviso Dominula"
+  ],
+  [
+   249.415,
+   "marcador Dominula"
+  ],
+  [
+   257.597,
+   "pegatina Las bailarinas"
+  ],
+  [
+   260.607,
+   "marcador Tú"
+  ],
+  [
+   267.657,
+   "marcador Apóstol Sacrodermo"
+  ],
+  [
+   267.707,
+   "pegatina apostol_dominula"
+  ],
+  [
+   274.15,
+   "pegatina traje_festivo"
+  ],
+  [
+   282.294,
+   "marcador Dominula"
+  ]
+ ],
+ "T4_nokron": [
+  [
+   396.6,
+   "aviso NOKRON, LA CIUDAD ETERNA"
+  ],
+  [
+   397.29,
+   "marcador Pozo del río Siofra"
+  ],
+  [
+   399.91,
+   "marcador Ruinas del Bosque Neblinoso"
+  ],
+  [
+   407.222,
+   "marcador Río Siofra"
+  ],
+  [
+   409.602,
+   "marcador Un cielo estrellado"
+  ],
+  [
+   417.532,
+   "marcador Ruinas de Nokron"
+  ],
+  [
+   423.212,
+   "pegatina Lágrima mimética"
+  ],
+  [
+   429.304,
+   "marcador Ese cielo"
+  ],
+  [
+   436.879,
+   "marcador Los Nox"
+  ],
+  [
+   442.059,
+   "marcador Desterrados"
+  ],
+  [
+   445.849,
+   "marcador Un falso cielo nocturno"
+  ],
+  [
+   447.909,
+   "pegatina Monje Nox · a la espera"
+  ],
+  [
+   451.418,
+   "marcador Desterrados"
+  ],
+  [
+   458.898,
+   "aviso DESTERRADOS"
+  ],
+  [
+   462.138,
+   "aviso DESTRUIDOS"
+  ]
+ ],
+ "T5_sol": [
+  [
+   599.025,
+   "aviso El Castillo de Sól"
+  ],
+  [
+   601.845,
+   "marcador Castillo de Sól"
+  ],
+  [
+   605.307,
+   "marcador Campo sacroníveo"
+  ],
+  [
+   614.607,
+   "pegatina Iglesia del Eclipse"
+  ],
+  [
+   617.727,
+   "pegatina Shotel del eclipse"
+  ],
+  [
+   622.23,
+   "pegatina Medallón secreto · izquierda"
+  ],
+  [
+   624.97,
+   "marcador Árbol Hierático"
+  ],
+  [
+   626.13,
+   "pegatina Miquella"
+  ]
+ ],
+ "T6_aldea": [
+  [
+   818.279,
+   "marcador Aldea de los albináuricos"
+  ],
+  [
+   823.952,
+   "marcador Meseta del Altar"
+  ],
+  [
+   836.012,
+   "pegatina Asesino de augurios"
+  ],
+  [
+   846.119,
+   "marcador La sentencia"
+  ]
+ ],
+ "T7_direccion": [
+  [
+   999.13,
+   "pegatina Gideon"
+  ],
+  [
+   1000.97,
+   "marcador Medallón secreto"
+  ],
+  [
+   1002.76,
+   "marcador Mitad izquierda"
+  ],
+  [
+   1004.9,
+   "marcador Aldea de los albináuricos"
+  ],
+  [
+   1009.22,
+   "marcador Altar del claro de luna"
+  ],
+  [
+   1010.53,
+   "pegatina Albus"
+  ],
+  [
+   1014.75,
+   "marcador Mitad derecha"
+  ],
+  [
+   1017.87,
+   "pegatina Latenna"
+  ],
+  [
+   1018.92,
+   "marcador Cabaña del lobo aletargado"
+  ],
+  [
+   1020.26,
+   "marcador Ruinas de Laskyar"
+  ]
+ ],
+ "T8_expediente": [
+  [
+   1115.42,
+   "marcador Capilla de la Espera"
+  ],
+  [
+   1119.61,
+   "marcador Dominula, la aldea del molinar"
+  ],
+  [
+   1123.43,
+   "marcador Nokron, la Ciudad Eterna"
+  ],
+  [
+   1126.79,
+   "marcador Castillo de Sól"
+  ],
+  [
+   1131.03,
+   "marcador Aldea de los albináuricos"
+  ],
+  [
+   1134.42,
+   "marcador Capilla"
+  ],
+  [
+   1134.6,
+   "marcador Nokron"
+  ],
+  [
+   1134.78,
+   "marcador Aldea albináurica"
+  ],
+  [
+   1140.681,
+   "marcador Dominula"
+  ],
+  [
+   1141.35,
+   "marcador Castillo de Sól"
+  ],
+  [
+   1146.42,
+   "aviso EXPEDIENTE"
+  ]
+ ]
+}

@@ -1,0 +1,113 @@
+{{Infobox Faction
+| title         = Godskin Apostles
+| japanese      = 
+| aka           = 
+| label         = 
+| label2        = 
+| label3        = 
+| label4        = 
+| label5        = 
+| image         = Godskin Duo.jpg
+| image2        = 
+| image3        = 
+| image4        = 
+| image5        = 
+| image desc    = 
+| image desc2   = 
+| image desc3   = 
+| image desc4   = 
+| image desc5   = 
+| status        = Inactive
+| founded       = Unknown
+| dissolved     = 
+| race          = 
+| type          = 
+| class         = 
+| ideology      = [[Godslayer Incantations|Godslaying]]
+| religion      = [[Destined Death]]
+| role          = God Hunt
+| founder       = [[Gloam-Eyed Queen]]
+| leaders       = <!-- [[Gloam-Eyed Queen]] -->
+| members       = [[Godskin Apostle]]s<br/>[[Godskin Noble]]s
+| divisions     = 
+| allegiance    = <!-- [[Gloam-Eyed Queen]] -->
+| affiliation   = 
+| followers     = [[Blackflame Monk]]s
+| era           = Unknown
+| events        = • [[God Hunt]]<br/>• Defeated by [[Maliketh]]
+| capital       = Unknown
+| hq            = 
+| location      = 
+| locations     = [[Crumbling Farum Azula]]<br/>[[Divine Tower of Caelid]]<br/>[[Divine Tower of Liurnia]]<br/>[[Dominula, Windmill Village]]<br/>[[Spiritcaller Cave]]<br/>[[Temple of Eiglay]]
+| origin        = <!-- [[Gloam-Eyed Queen]] -->
+| ancestors     = <!-- [[Gloam-Eyed Queen]] -->
+| descendants   = 
+| predecessors  = 
+| successors    = 
+| ost           = 
+}}
+{{Quote
+ | citation = Godskin Swaddling Cloth
+ | text     = The Gloam-Eyed Queen cradles newborn apostles swaddled in this cloth. Soon they will grow to become the death of the gods.
+}}
+The '''Godskin Apostles''' are a [[faction]] in {{ER}}.
+
+==Overview==
+The Godskin Apostles were servants of [[Destined Death]], and the followers of the [[Gloam-Eyed Queen]], an [[Empyreans|Empyrean]] who cradled them from infancy.<ref>[[Godskin Swaddling Cloth]]</ref><ref>[[Black Flame Ritual]]</ref> They wore hoods and robes stitched together from patches of smooth, pale skin and wielded the [[Gods|god]]-slaying power of the [[blackflame]], <ref>[[Godskin Apostle Hood]]</ref><ref>[[Godskin Apostle Trousers]]</ref> and assimilated inhuman physiology, such as the ability to stretch like [[Gelmir Man-Serpent]]s, not unlike the [[Crucible]].<ref>[[Godskin Noble Hood]]</ref> Though they stand in opposition to the [[Erdtree]],{{cite}} they have golden eyes. Additionally, the faces on their clothes bear the [[Grace|Grace of Gold]] in their eyes.<ref>[[Godskin Noble Robe]]</ref><!--
+
+DESCRIBE THEM, THEIR ARMOR, THEIR WEAPONS, AND THEIR POWERS
+
+-->
+
+The [[Godskin Noble]]s were the first of these god-killers, who claimed [[Noble Presence]] during their [[God Hunt|god hunt]].<ref>[[Noble Presence]]</ref> Their crusade came to an end when the Gloam-Eyed Queen was defeated by [[Maliketh]],<ref>[[Godslayer's Greatsword]]</ref> the [[Shadowbound Beast|shadowbound beast]] of [[Queen Marika the Eternal|Marika]]. With the Rune of Death sealed away by Maliketh within his [[Maliketh's Black Blade|Black Blade]], the true power of the [[Godslayer Incantations]] was lost.<ref>[[Godskin Apostle Robe]]</ref><ref>[[Scouring Black Flame]]</ref><!--
+
+INSERT WHAT THEY ARE DOING NOW
+
+-->
+
+==List of Godskin Apostles==
+There are two groups of Godskin Apostles:
+* [[Godskin Apostle]]
+* [[Godskin Noble]]
+
+==Locations==
+* A Godskin Apostle protects the [[Godslayer's Greatsword]] at the bottom of the [[Divine Tower of Caelid]].
+* A Godskin Apostle attends the delightful festival of [[Dominula, Windmill Village]].
+* A pair of Godskins are summoned by a [[Spiritcaller Snail]] at [[Spiritcaller Cave]]. They guard the [[Godskin Swaddling Cloth]].
+* A Godskin Noble appear on the bridge leading to the [[Divine Tower of Liurnia]], where [[Ranni the Witch]] slew her flesh on the [[Night of Black Knives]].
+* A Godskin Noble attends the {{grace}} [[Temple of Eiglay]] at the [[Volcano Manor]] on [[Mt. Gelmir]].
+* The [[Godskin Duo]] guards the {{grace}} [[Dragon Temple Altar]] at [[Crumbling Farum Azula]].
+
+==Notes==
+* Marika's [[Golden Order]] was created when she removed the Rune of Death from [[Elden Ring (Concept)|the Elden Ring]].<ref>[[Mending Rune of the Death-Prince]]</ref>
+* The god-slaying [[Blackflame|black flames]] wielded by the Godskin Apostles were channeled through their queen's [[Godslayer's Greatsword]].<ref name=":1">[[Godslayer's Greatsword]]</ref>
+
+==Gallery==
+<gallery position=center spacing=small>
+ER_Godskin_Apostle_Dominula.jpeg|[[Godskin Apostle]]
+ER_Godskin_Noble_Liurnia.jpeg|[[Godskin Noble]]
+Day 1 promo artwork.jpg|{{ER}} [[Promotional Art|promotional art]]
+ER Concept Art GodskinApostle.jpg|Godskin Apostle [[Concept Art|Concept art]]
+ER Concept Art GodskinNoble.jpg|Godskin Noble Concept art
+ER Armor Festive Blue Garb.webp|[[Blue Festive Garb]] worn by the maiden playing the central role in the festival
+ER Enemy Blackflame Monk w Hammer.png|[[Blackflame Monk]]
+
+ERN Enemy Blackflame Guilty.png|Guilty Blackflame Thorn Sorcerer
+ERN Enemy Blackflame Guilty 01.png|Guilty Blackflame Thorn Sorcerer
+ERN Enemy Blackflame Guilty 02.png|Guilty Blackflame Thorn Sorcerer
+ERN Enemy Blackflame Guilty 03.png|Guilty Blackflame Thorn Sorcerer
+</gallery>
+
+==See also==
+* [[Blackflame Monk]]
+* [[Crucible Knight]]
+* [[Dominula Dancer]]
+* [[Fire Knight]]
+* [[Fire Monks]]
+
+==References==
+{{Reflist|2}}
+
+[[Category:Lore]]
+[[Category:Factions]]
+[[Category:Godskin Apostles| ]]

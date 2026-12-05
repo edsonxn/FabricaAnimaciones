@@ -1,0 +1,115 @@
+{{Región
+| titulo      = 
+| imagen      = Meseta Altus.png
+| fuente      = 
+| tipo        = Región
+| subareas    = [[Monte Gelmir]]
+[[Afueras de la capital]]
+| mazmorra    = [[Leyndell, capital del Reino]]
+}}
+{{Cita|texto=La Meseta Altus, donde se encuentra el pie del Árbol Áureo, comprende Leyndell, la capital del Reino, al este y el monte Gelmir al oeste. En la actualidad, las secuelas de la Devastación aún son visibles en esta zona.|habla=Mapa: Meseta Altus}}
+La '''{{PAGENAME}}''' es una localización y una región en ''[[Elden Ring]]''.
+
+==Subáreas==
+*[[Monte Gelmir]]
+*[[Afueras de la capital]]
+
+==Mazmorras==
+<gallery position="center" captionalign="center">
+ER Unsightly Catacombs.png|[[Catacumbas repulsivas]]
+ER Perfumer's Grotto.png|[[Gruta del Perfumista]]
+ER Sage's Cave.png|[[Cueva del Sabio]]
+ER Old Altus Tunnel.png|[[Antigua galería de Altus]]
+ER The Shaded Castle.png|[[El Castillo Sombrío]]
+ER Altus Tunnel.png|[[Galería de Altus]]
+ER Sainted Hero's Grave.png|[[Tumba del héroe santificado]]
+ER Wyndham Catacombs.png|[[Catacumbas de Wyndham]]
+ER Seethewater Cave.png|[[Cueva de Aguahirviente]]
+ER Gelmir Hero's Grave.png|[[Tumba del héroe de Gelmir]]
+ER Volcano Cave.png|[[Cueva del volcán]]
+ER Subterranean Inquisition Chamber.png|[[Cámara subterránea de la inquisición]]
+ER Auriza Hero's Grave.png|[[Tumba del héroe de Auriza]]
+ER Auriza Side Tomb.png|[[Tumba al borde de Auriza]]
+ER Sealed Tunnel.png|[[Túnel sellado]]
+</gallery>
+
+==Puntos de interés==
+<gallery position="center" captionalign="center">
+ER Lux Ruins.png|[[Ruinas de Lux]]
+ER Golden Lineage Evergaol.png|[[Cárcel eterna del linaje dorado]]
+ER Stormcaller Church.png|[[Iglesia del invocador de tormentas]]
+ER Second Church of Marika.png|[[Segunda iglesia de Márika]]
+ER Perfumer's Ruins.png|[[Perfumería en ruinas]]
+ER Wyndham Ruins.png|[[Ruinas de Wyndham]]
+ER Writheblood Ruins.png|[[Ruinas de Sanguifuria]]
+ER Minor Erdtree (Altus Plateau).png|[[Árbol Áureo pequeño (Meseta Altus)]]
+ER Woodfolk Ruins.png|[[Ruinas de los silvanos]]
+ER Mirage Rise.png|[[Torre del espejismo]]
+ER West Windmill Pasture.png|[[Pastos occidentales del molinar]]
+ER East Windmill Pasture.png|[[Pastos orientales del molinar]]
+ER Village Windmill Pasture.png|[[Pastos de la aldea del molinar]]
+ER Dominula, Windmill Village.png|[[Dominula, la aldea del molinar]]
+ER Highway Lookout Tower (Altus Plateau).png|[[Atalaya de la calzada (Meseta Altus)]]
+ER Fort Laiedd.png|[[Fuerte Laiedd]]
+ER Hermit's Shack.png|[[Cabaña del ermitaño]]
+ER Craftsman's Shack.png|[[Cabaña del artesano]]
+ER Hermit Village.png|[[Aldea del ermitaño]]
+ER Corpse-Stench Shack.png|[[Cabaña del hedor cadavérico]]
+ER Minor Erdtree (Mt Gelmir).png|[[Árbol Áureo pequeño (Monte Gelmir)]]
+ER Hermit Merchant's Shack.png|[[Cabaña del comerciante ermitaño]]
+ER Minor Erdtree (Capital Outskirts).png|[[Árbol Áureo pequeño (Afueras de la capital)]]
+ER Minor Erdtree Church.png|[[Iglesia del Árbol Áureo pequeño]]
+ER Divine Tower of West Altus.png|[[Torre sagrada occidental de Altus]]
+ER Divine Tower of East Altus.png|[[Torre sagrada oriental de Altus]]
+</gallery>
+
+==Lugares de Gracia==
+===Meseta Altus===
+*Sepulcros abandonados
+*Colina frente al Árbol Áureo
+*Meseta Altus
+*Cruce de caminos de Altus
+*Gran puente del bosque
+*Arboleda de la abundancia
+*Aldea del molinar
+*Atalaya del molinar
+*Desvío del camino de la iniquidad
+*Camino de la muralla
+*Murallas del Castillo Sombrío
+*Puerta interior del Castillo Sombrío
+*Salón del señor del castillo
+*Catacumbas repulsivas
+*Tumba del héroe santificado
+*Cueva del Sabio
+*Gruta del Perfumista
+*Antigua galería de Altus
+*Galería de Altus
+
+===[[Monte Gelmir]]===
+*Puente de la iniquidad
+*Primer campamento del monte Gelmir
+*Noveno campamento del monte Gelmir
+*Camino de la iniquidad
+*Río de Aguahirviente
+*Límite de Aguahirviente
+*Cabaña del artesano
+*Hechicero primigenio Azur
+*Catacumbas de Wyndham
+*Tumba del héroe de Gelmir
+*Cueva de Aguahirviente
+*Cueva del volcán
+
+===[[Afueras de la capital]]===
+*Árbol fantasma del muro exterior
+*Iglesia del Árbol Áureo pequeño
+*Muro exterior del campo de batalla
+*Cabaña del comerciante ermitaño
+*Muralla de la capital
+*Tumba al borde de Auriza
+*Tumba del héroe de Auriza
+*Túnel sellado
+*Puerta de la torre sagrada occidental de Altus
+*Torre sagrada occidental de Altus
+
+[[Categoría:Regiones]]
+[[Categoría:Localizaciones]]

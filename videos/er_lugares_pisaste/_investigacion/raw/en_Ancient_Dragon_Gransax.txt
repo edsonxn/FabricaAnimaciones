@@ -1,0 +1,62 @@
+{{Infobox Character
+ | title          = Ancient Dragon Gransax
+ | japanese       = 
+ | image          = ER Object Ancient Dragon Gransax01.png
+ | image2         = 
+ | caption        = 
+ | caption2       = 
+ | label          = 
+ | label2         = 
+ | aka            = 
+ | type           = 
+ | location       = [[Leyndell, Royal Capital]]<br/>[[Crumbling Farum Azula]] <small>(formerly)</small>
+ | status         = Deceased
+ | race           = [[Ancient Dragon]]
+ | classification = 
+ | role           = [[War of the Ancient Dragons]]
+ | affiliation    = 
+ | allegiance     = 
+ | followers      = 
+ | relatives      = 
+}}
+{{Quote
+ | text     = A great ancient dragon, Gransax once rained calamity upon the Royal Capital—the only time in historical record that Leyndell's walls have fallen. This marked the dawn of the war against the ancient dragons.
+ | citation = Bolt of Gransax
+ | speaker  = 
+}}
+'''{{PAGENAME}}''' was a [[Characters|character]] in {{ER}}.
+
+==Overview==
+Gransax was an enormous [[Ancient Dragon|ancient dragon]] who wielded a [[Bolt of Gransax|great spear]] modeled after a spiraling bolt of yellow [[lightning]].
+
+==Background==
+During the early [[Age of the Erdtree]],<ref>[[Protection of the Erdtree]]</ref> Gransax attacked [[Leyndell, Royal Capital|Leyndell]], breaching the walls of the Royal Capital and triggered the [[War of the Ancient Dragons]].<ref>[[Bolt of Gransax]]</ref> During his assault, the [[Leyndell Knight|knights]] of the [[Erdtree]] employed [[Golden Lightning Fortification]], an [[Erdtree Worship Incantations|Erdtree Worship incantation]], to shield themselves from his [[red lightning]].<ref>[[Golden Lightning Fortification]]</ref><ref>[[Unique Skill: Ancient Lightning Spear]]</ref> Gransax was ultimately defeated, frozen in place at the [[Fortified Manor]]. In the aftermath, a faction of [[Tree Sentinel]]s concluded that the only way to protect the Erdtree was to transform into dragons themselves, becoming the malformed [[Draconic Tree Sentinel]]s.<ref>[[Malformed Dragon Armor]]</ref>
+
+==Location==
+The Gransax's immense stone body lies where he fell in [[Leyndell, Royal Capital]], at the [[Fortified Manor]].
+
+==Notes==
+* It is unclear what exactly prompted Gransax and the ancient dragons to descend from Farum Azula and attack the Royal Capital.
+* Gransax is approximately 328 meters in length—nine times larger than the standard ancient dragon.
+* Gransax's body is partially buried in ash in [[Leyndell, Ashen Capital]].
+
+==Trivia==
+* The [[Bolt of Gransax]] is one of the [[Legendary Armaments (Achievement/Trophy)|legendary armaments]] required for the [[Achievements and Trophies|achievement]].
+* Gransax (~328m) dethroned the [[w:c:demonssouls:Dragon God|Dragon God]] (182m) from ''[[w:c:demonssouls:Demon's Souls|Demon's Souls]]'' as the largest dragon in a [[FromSoftware]] game. However, with the release of {{SotE}}, Gransax lost this title to the [[Colossal Dragon|colossal drake]] (~392m) located at the [[Grand Altar of Dragon Communion]]. 
+
+==Gallery==
+<gallery>
+ER Leyndell, Royal Capital.png|Gransax at [[Leyndell, Royal Capital]]
+ER Leyndell, Ashen Capital.png|Gransax at [[Leyndell, Ashen Capital]]
+ER Icon weapon Bolt of Gransax.png|[[Bolt of Gransax]]
+</gallery>
+
+==References==
+{{Reflist|2}}
+
+{{Navbox Unseen Characters}}
+{{Character Roster}}
+
+[[Category:Characters]]
+[[Category:Ancient Dragons]]
+[[Category:Unseen Characters]]

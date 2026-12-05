@@ -1,0 +1,59 @@
+{{Infobox_Location
+|title    =
+|japanese =
+|aka      =
+
+|image    = ER Fort Gael.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Fort
+|region   = [[Caelid]]
+|location = 
+|owner    =
+}}
+
+'''Fort Gael''' is a location in {{ER}}.
+
+==Overview==
+A fort occupied by the forces of [[General Radahn]]. The front is heavily fortified and manned by torch-wielding soldiers and an archer who commands gravitational abilities. A lion is confined within the fort, but can only be fought after scaling the outside of the structure and dropping down from above.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Fort Gael North  = 
+
+{{Infobox Location
+
+|title =  Fort Gael North
+|image =  ER Fort Gael North Grace.png
+
+}}
+
+Found north of the fort, just beyond the soldiers and knights guarding it.
+
+</tabber>
+
+==Enemies==
+*[[Radahn Foot Soldier]]
+*[[Radahn Soldier]]
+*[[Redmane Knight]]
+*[[Elder Lion]]
+*[[Flame Chariot]] 
+==Notable Loot==
+*[[Rune Arc]]
+*[[Warming Stone]]
+*[[Katar]]
+*[[Starscourge Heirloom]]
+*[[Smithing Stone 3]]
+==Crafting Materials==
+*[[Mushroom]]
+*[[Fire Blossom]]
+*[[Smoldering Butterfly]]
+{{Navbox Locations}}
+[[Category: Locations]]
+[[Category: Forts]]
+
+[[ru:Форт Гаэль]]

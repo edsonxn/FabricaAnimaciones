@@ -1,0 +1,1199 @@
+{{main|Sir Gideon Ofnir, the All-Knowing}}
+This is the [[dialogue]] page for [[Sir Gideon Ofnir, the All-Knowing]], a [[characters|character]] in {{ER}}.
+
+==Dialogue==
+<section begin=":1"/>
+{| class="article-table centerheaders mw-collapsible mw-collapsed" style="width:100%;"
+| style="text-align:left; background-color:black; color:white;" | '''English dialogue&nbsp;'''
+
+|-
+! Introduction in [[Roundtable Hold]] (if no [[shardbearers]] have been defeated)
+|-
+| Oh, this is a rare occasion.
+|-
+| I can't remember the last time a new Tarnished made their way to the Roundtable.
+|-
+| Very well. As your senior, I bid you welcome.
+|-
+| It is safe here. You may let down your guard.
+
+|-
+! If talked to again
+|-
+| Allow me a word of advice, as your senior.
+|-
+| You are a mere visitor to the Roundtable, nothing more.
+|-
+| A house guest, yet to earn their keep.
+|-
+| Remember your place, newcomer.
+
+|-
+! If talked to again
+|-
+| There's nothing left to say. Be at your leisure.
+
+|-
+! At his desk in his study
+|-
+| What do you need? I have little time to spare.
+
+|-
+! "Say Nothing"
+|-
+| If you haven't anything to say, I would prefer you didn't pester me for attention.
+|-
+| Try not to make a spectacle of yourself either. Or are you as irredeemably foolish as you appear?
+
+|-
+! "What do you mean, a house guest?"
+|-
+| Oh, are you aggrieved? At the notion you are but a visitant here?
+|-
+| Then you would do well to remember the first words of grace given to you.
+|-
+| Stand before the Elden Ring, and become the Elden Lord.
+|-
+| If those words held any meaning to you...
+|-
+| Follow the guidance of grace, lay low the shardbearers, and claim for yourself a Great Rune.
+|-
+| Do so, and the doors to the Roundtable's inner chamber will open.
+|-
+| And you will receive the wisdom of the Two Fingers.
+
+|-
+! If talked to again after replying "What do you mean, a house guest?"
+|-
+| Once the wisdom of the Two Fingers becomes your own, I'll impart to you a proper welcome.
+|-
+| As a true member of the Roundtable.
+|-
+| I have high hopes for you.
+|-
+| I'm sick and tired of them.
+|-
+| These namby-pamby Tarnished think us no more than a shelter from the rain...
+
+|-
+! If talked to again
+|-
+| We've spoken long enough. I have matters to attend to.
+
+|-
+! After speaking to Finger Reader Enia
+|-
+| You've received the wisdom of the Two Fingers, have you not?
+|-
+| Then just as promised, I bid you welcome, as a true member of the Roundtable.
+|-
+| I am known as Gideon Ofnir.
+|-
+| As a Tarnished who wishes to stand before the Elden Ring and become Elden Lord,
+|-
+| I am accumulating knowledge. To be all-knowing.
+|-
+| You now belong to a select group of fellows. As such, I ask that you remain constant.
+
+|-
+! If talked to again
+|-
+| You'll be after more Great Runes, now eh?
+|-
+| Then as your fellow, allow me to divulge a little knowledge.
+|-
+| The inheritors of the Great Runes; the shardbearers.
+|-
+| We of the Roundtable know the location of five of them, including the one you defeated.
+|-
+| Godrick the Grafted, Lord of Stormveil.
+|-
+| General Radahn, who fought Malenia and her rot to a standstill in the Caelid Wilds.
+|-
+| Praetor Rykard, Lord of the Volcano Manor of Mt. Gelmir.
+|-
+| Morgott the Grace-Given, Veiled Monarch and Lord of Leyndell.
+|-
+| And Rennala, Queen of the Full Moon, ruler of Raya Lucaria's Academy.
+|-
+| ...You'll still be after more Great Runes, won't you?
+
+|-
+! "About Godrick"
+|-
+| So. Godrick the Grafted, Lord of Stormveil.
+|-
+| Despite being the blood of Godfrey, first Elden Lord, he's a grotesque old fool, grasping for power.
+|-
+| His castle lies upon the cliff to Limgrave's northwest.
+|-
+| ...but I suspect you know that well enough already.
+
+|-
+! "About Radahn"
+|-
+| General Radahn, the famed Red Lion and scourge of the stars, is a ferocious warrior.
+|-
+| He fought Malenia and her rot to a standstill in the Caelid Wilds to Limgrave's east.
+|-
+| And now Caelid has been engulfed by the scarlet rot, even approaching the region is no mean feat.
+|-
+| I've heard survivors of Radahn's army are still in the wilds, staving off the rot with fire.
+|-
+| And if it's true, I suspect Radahn is still there as well, in Caelid.
+|-
+| Though I doubt he much resembles his former self anymore...
+
+|-
+! "About Radahn" (second time)
+|-
+| General Radahn, the famed Red Lion and scourge of the stars, is a ferocious warrior.
+|-
+| He fought Malenia and her rot to a standstill in the Caelid Wilds to Limgrave's east.
+|-
+| And by my reckoning Radahn remains there, even now.
+|-
+| Though I doubt he much resembles his former self anymore...
+
+|-
+! "About Rykard"
+|-
+| Praetor Rykard is the Lord of the Volcano Manor on Mt. Gelmir.
+|-
+| He is a ruthless justiciar who commands a company of inquisitors, reviled for his serpentine demeanour.
+|-
+| The volcano, Mt. Gelmir, lies in the west of the Altus Plateau; the realm of the Erdtree.
+|-
+| It was the stage of the most appalling battle in the entirety of the Shattering.
+|-
+| Rykard has committed the grave sin of blasphemy. Marking himself as an enemy, never to be forgiven.
+
+|-
+! "About Morgott"
+|-
+| Morgott the Grace-Given is Lord of Leyndell, the capital city.
+|-
+| It lies at the foot of the Erdtree, in the east of the Altus Plateau.
+|-
+| But the Two Fingers forbid us from venturing there.
+|-
+| Until we've acquired enough Great Runes to repair the Elden Ring.
+|-
+| Set your sights elsewhere for the time being. The Veiled Monarch can wait.
+
+|-
+! "About Morgott" (second time)
+|-
+| Morgott the Grace-Given is Lord of Leyndell, the capital city.
+|-
+| It lies at the foot of the Erdtree, in the east of the Altus Plateau.
+|-
+| But the Two Fingers forbid us from venturing there.
+|-
+| Until we've acquired enough Great Runes to repair the Elden Ring.
+
+|-
+! "About Rennala"
+|-
+| The Academy of Raya Lucaria lies to Limgrave's north, towering over the mist-laden lands of Liurnia.
+|-
+| Rennala is the queen of the Carian royals, who govern the academy.
+|-
+| But Rennala herself is no demigod.
+|-
+| She is merely the recipient of an amber egg, given to her by Radagon,
+|-
+| Her beloved, Radagon, left her to become Queen Marika's second husband, taking the title of King Consort.
+|-
+| The Great Rune dwells within the amber egg that was Radagon's gift to her.
+
+|-
+! "About Rennala" (second time)
+|-
+| The Academy of Raya Lucaria lies to Limgrave's north, towering over the mist-laden lands of Liurnia.
+|-
+| Rennala is the queen of the Carian royals, who govern the academy.
+|-
+| And her Great Rune dwells within the egg she so dearly clutches.
+
+|-
+! Generic greeting
+|-
+| Ah, you. What is it?
+|-
+| Well...what is it now?
+
+|-
+! After obtaining two Great Runes
+|-
+| Well. I see you've found another Great Rune.
+|-
+| Wonderful. You are a worthy fellow Tarnished, indeed.
+|-
+| Make the journey.
+|-
+| To the capital Leyndell, that lies to the east of the Altus Plateau, at the foot of the Erdtree.
+|-
+| The Two Fingers will deny your passage no longer.
+|-
+| You may be our best hope. Find your way to the Elden Ring.
+|-
+| For we are Tarnished. And we must answer the call of grace.
+
+|-
+! If talked to again after obtaining two Great Runes
+|-
+| Journey to the capital Leyndell, to the east of the Altus Plateau, at the foot of the Erdtree.
+|-
+| The Two Fingers will deny your passage no longer.
+|-
+| You may be our best hope. Find your way to the Elden Ring.
+
+|-
+! "About Nepheli"
+|-
+| I understand you've been speaking to Nepheli.
+|-
+| She is my daughter.
+|-
+| I took her in when she lost the guidance of grace.
+|-
+| Though a mere axe-wielding barbarian, her youthful credulity suited my purposes.
+|-
+| So I put her to work.
+|-
+| Do not hesitate to employ her, should her services benefit you.
+|-
+| Despite her looks, she is more than capable in the press of battle.
+
+|-
+! "Nepheli's Despair"
+|-
+| Ahh, you've already heard?
+|-
+| Indeed, it seemed the whelp harboured suspicions.
+|-
+| So I had no further use for her.
+|-
+| Honestly, what's a man to do.
+|-
+| A determined plebian is more wicked than an Omen horn, quite frankly.
+|-
+| I suspect...that's just what the Queen wants.
+|-
+| A dose of ambition, to incite the Tarnished.
+
+|-
+! Show him Seluvis's Potion
+|-
+| Is that potion what I think it is?
+|-
+| Bloody Seluvis. I suppose he's up to something again.
+|-
+| Oh, I won't interfere. You go ahead and do what you must.
+|-
+| The Roundtable has no code to speak of.
+|-
+| But, I ask you this. Are you really going to do the bidding of that twisted dolly botherer?
+|-
+| Or would you rather hand that potion to me, and see if we can't get one over on the bastard?
+
+|-
+! "Hand over Seluvis's Potion"
+|-
+| Good. I'll dispose of the potion myself.
+|-
+| You go and see Seluvis, but don't give anything away.
+|-
+| Just tell him that you tricked your mark into drinking the potion as planned.
+|-
+| Despite knowing next to bloody nothing, he's so far up his own arse he won't suspect a thing.
+|-
+| His inevitable display of arrogance will certainly be a sight to behold
+
+|-
+! "Don't hand it over"
+|-
+| Well, I won't force you.
+|-
+| If you want to do that dolly botherer's bidding, that's up to you.
+|-
+| Not that I could fathom why you'd want to...
+
+|-
+! "Don't hand it over" (after "Nepheli's Despair")
+|-
+| Well, I won't force you.
+|-
+| But I think your plan would be a dreadful waste.
+|-
+| She's not herself right now, and though I have no need of her, she still has potential.
+|-
+| Certainly more value than she'd have as a bloody puppet.
+
+|-
+! After completing Nepheli's questline
+|-
+| I hear you helped get the girl back on her feet.
+|-
+| Though I'm not her foster father anymore, I'd still like to thank you.
+|-
+| Sorry. For the time you had to waste.
+
+|-
+! "About Ensha"
+|-
+| Oh, my apologies for that nasty business.
+|-
+| Ensha got rather ahead of himself, it seems.
+|-
+| As his master, I'd like to express my regret.
+|-
+| But now, Ensha is slain and gone.
+|-
+| Finished, forever more.
+
+|-
+! "About [[Ensha]]" (Haligtree Medallion Right)
+|-
+| Ah, yes, by way of apology,
+|-
+| allow me to tender some advice, in regard to the half of the secret medallion you possess.
+|-
+| Find the Albinauric woman.
+|-
+| She hides in a cave to the west of the Laskyar Ruins which jut from the mist-shrouded lake of Liurnia,
+|-
+| {{cut}} together with her great wolf.
+|-
+| She knows the location of the medallion's counterpart, I am sure.
+
+|-
+! "About [[Ensha]]" <small>([[Haligtree Secret Medallion (Left)]])</small>
+|-
+| Ah, yes, by way of apology,
+|-
+| allow me to tender some advice, in regard to the half of the secret medallion you possess.
+|-
+| Find the village of the Albinaurics.
+|-
+| It lies to the southwest of Liurnia, below the Altar clifflands.
+|-
+| And some of the old village folk have hidden the secret medallion's other half somewhere.
+
+|-
+! After obtaining both [[Haligtree Secret Medallion]] halves
+|-
+| Ahh, I see you've laid your hands on the other secret medallion.
+|-
+| I'm glad to see my counsel has borne fruit, but the honour of the deed is yours alone.
+|-
+| You've made more of yourself than Ensha has...
+|-
+| Now, more importantly, both secret medallions are in your hands.
+|-
+| I suppose you'd like to know then? What awaits you on the path ahead?
+|-
+| Me too, my friend, me too. I wait with baited breath.
+
+|-
+! After defeating [[Morgott, the Omen King]]
+|-
+| If you're heading to the forge of the flame of ruin, in the snowy mountaintops of the giants.
+|-
+| You'll need to find the Grand Lift of Rold, beyond the forbidden region.
+|-
+| I marked your map with its location.
+|-
+| Go, if you would. Take no heed of "cardinal sin".
+|-
+| The Two Fingers lost their purpose a long, long time ago.
+
+|-
+! "Unlocated [[Demigods]]"
+|-
+| There are four more demigods yet to be located.
+|-
+| Miquella of the Haligtree, the Unalloyed.
+|-
+| His twin, Malenia, the undefeated swordswoman.
+|-
+| Lunar Princess Ranni, daughter to Rennala.
+|-
+| And the one only known as the Lord of Blood.
+|-
+| Ranni is said to have cast aside her Great Rune,
+|-
+| so here at the Hold, we seek the whereabouts of the remaining three shardbearers.
+|-
+| If you should learn anything of these matters,
+|-
+| I'll trade your findings for a hidden treasure, or a long-lost rite, known only to me.
+|-
+| We both desire to stand before the Elden Ring, and become Elden Lord.
+|-
+| As such, I hope we are compelled to work together.
+|-
+| I'll trade your findings for something rather special.
+
+|-
+! After reaching [[Miquella's Haligtree]]
+|-
+| Ahh, so the secret medallions led you to the land of the Haligtree?
+|-
+| I'd expect to find Malenia there. She who fought Radahn to a standstill.
+|-
+| Well, if the scarlet rot hasn't eaten her away completely.
+|-
+| But...with the Haligtree as it is...
+|-
+| I suppose Miquella must already be...
+|-
+| Ah, my apologies. Lost myself, for a moment there.
+|-
+| The information you've shared is of great value. As promised, your reward:
+|-
+| A secret rite known only to me.
+|-
+| You are a true fellow. All I ask is that you remain constant.
+
+|-
+! "About the [[Malenia, Goddess of Rot (grace)|Haligtree roots]]"
+|-
+| So. The Haligtree, now but a husk...
+|-
+| I heard speculation Miquella embedded himself in the Haligtree,
+|-
+| but before he could finish, someone cut the tree open and absconded with his infant form.
+|-
+| Indeed, it seems those words held weight.
+|-
+| How vexing. That the All-knowing didn't have the full story...
+|-
+| Perhaps the Queen's sorrow was justified...
+|-
+| Ah, my apologies. Lost myself, for a moment there.
+|-
+| The information you've shared is of great value. As promised, your reward:
+|-
+| A secret rite known only to me.
+
+|-
+! "[[Mohgwyn Palace]]"
+|-
+| Oh, so that's where the so-called Lord of Blood was hiding himself eh.
+|-
+| A fitting little squat for that deluded maniac to bleat about the revival of his precious dynasty, while he turns our fellow Tarnished into Bloody Fingers.
+|-
+| Let him stay there. That way, his delusions will remain as they are - distant and unattainable.
+|-
+| But perhaps it's worth looking into...
+|-
+| If what I've heard is right, then maybe...
+|-
+| Ah, my apologies. Lost myself, for a moment there.
+|-
+| The information you've shared is of great value. As promised, your reward:
+|-
+| A hidden treasure, known only to me.
+|-
+| And it is a wondrous thing indeed.
+
+|-
+! "About the [[Lord of Blood]]'s [[Cocoon of the Empyrean|cocoon]]"
+|-
+| Ahh, I see! So Miquella was with the Lord of Blood after all!
+|-
+| That is some fine intelligence indeed!
+|-
+| With it, the final clue has been brought into the light.
+|-
+| One of the last few pieces the Roundtable-- I need, to put everything together.
+|-
+| As promised, allow me to impart to you the last of the hidden treasures known only to me.
+|-
+| the last of the secret rites known only to me.
+|-
+| a thing most wondrous, known only to me.
+|-
+| Well, I wonder what comes next...
+|-
+| If he continues his slumber within the cocoon, all would be well.
+|-
+| But perhaps it would be safer to destroy it.
+|-
+| Miquella is the one thing that remains a mystery to me...
+
+|-
+! After [[Cardinal Sin|burning]] the [[Erdtree]]
+|-
+| You...burned the Erdtree, didn't you?
+|-
+| Then the Roundtable is soon to follow.
+|-
+| Ah, no need to fret about that.
+|-
+| The Roundtable Hold served to put a Tarnished upon the throne of Elden Lord.
+|-
+| And if the Erdtree needed to burn for that to happen,
+|-
+| then the Roundtable must go, as well.
+
+|-
+! Talk
+|-
+| I'll stay at the Roundtable, for a time.
+|-
+| I must learn all that can be taken from this place, and sear it into my memory.
+|-
+| How could I call myself the All-Knowing, if I did any less?
+
+|-
+! Talk
+|-
+| The pursuit of knowledge is without end, for knowledge is never a thing complete.
+|-
+| Thus, I maintain the mantle of All-Knowing.
+|-
+| Perhaps the same could be said of guidance.
+|-
+| Who's to say whether we'll remain who we are, once the fight is finished?
+|-
+| What do you think, as one who aspires to become Elden Lord?
+
+|-
+! Before combat
+|-
+| Ahh, I knew you'd come.
+|-
+| To stand before the Elden Ring. To become Elden Lord.
+|-
+| What a sad state of affairs.
+|-
+| I commend your spirit, but alas, none shall take the throne.
+|-
+| Queen Marika has high hopes for us.
+|-
+| That we continue to struggle. Unto eternity.
+
+|-
+! If the player is killed
+|-
+| My fellow, you've fought well, until now.
+
+|-
+! Death
+|-
+| I know...in my bones...
+|-
+| A Tarnished cannot become a Lord. Not even you.
+|-
+| A man cannot kill a god...
+
+|-
+! {{cut}} Offer [[Dreambrew]]
+|-
+| You think I don't know what that is?
+|-
+| I have no secrets for you to salaciously gawp at.
+|-
+| You think too little of Gideon Ofnir, the All-knowing.
+
+|}
+{| class="article-table centerheaders mw-collapsible mw-collapsed" style="width:100%;"
+| style="text-align:left; background-color:black; color:white;" | '''Japanese dialogue&nbsp;'''
+
+|-
+! Introduction in [[Roundtable Hold]] <small>(if no [[shardbearers]] have been defeated)</small>
+|-
+| …ほう、随分と久しぶりだ
+|-
+| 新しい褪せ人が、円卓を訪れるなど
+|-
+| まあ、よい。円卓の先達として、君を受け容れよう
+|-
+| ここは安全だ。…ゆっくりとしていきたまえ
+
+|-
+! If talked to again
+|-
+| …先達として、ひとつ忠告しておこう
+|-
+| 君はまだ、この円卓を、ただ訪れたにすぎぬ
+|-
+| いわば、居候のようなものなのだ
+|-
+| それを忘れず、弁えてくれたまえよ
+
+|-
+! If talked to again
+|-
+| …話は終わりだ。精々、ゆっくりとしていきたまえ
+
+|-
+! If talked to in Gideon's study
+|-
+| …何用かね？私は、忙しいのだが…
+
+|-
+! "Say Nothing"
+|-
+| …言葉を持たぬなら、話しかけなどしないことだ
+|-
+| ひけらかすこともあるまい。自らが、度し難い愚物であると
+
+|-
+! "What do you mean, a house guest?"
+|-
+| …ほう、不満かね。円卓の居候であることが
+|-
+| ならば、せめて思い出すがよい。もたらされた祝福の、最初の言葉を
+|-
+| そしてもし君が、決して絵空事でなく
+|-
+| エルデンリングに見え、エルデの王にならんと欲するなら…
+|-
+| 導きに従い、破片の君主を倒し、大ルーンの主となりたまえよ
+|-
+| そうすれば、円卓の奥の間は扉を開き
+|-
+| 君は二本指の言葉を聞くだろう
+
+|-
+! If talked to again after replying "What do you mean, a house guest?"
+|-
+| もし君が、二本指の言葉を聞いたのなら、歓迎しよう
+|-
+| 円卓の、真の一員としてな
+|-
+| …期待しているよ
+|-
+| もう、うんざりなのだ
+|-
+| 円卓を、避難所か何かと勘違いしている、褪せ人擬きどもには
+
+|-
+! If talked to again
+|-
+| …話は終わりだ。私は、忙しいのだ
+
+|-
+! After speaking to [[Finger Reader Enia]]
+|-
+| …君、二本指の言葉を聞いたのだね
+|-
+| では、約束通り君を歓迎しよう。円卓の真の一員として
+|-
+| 私は、ギデオン＝オーフニール
+|-
+| 褪せ人として、エルデンリングに見え、エルデの王となるために
+|-
+| すべてを、識ろうとしている
+|-
+| …君は、数少ない同志だ。ずっと、そうであってくれたまえ
+
+|-
+! If talked to again
+|-
+| …君は、更なる大ルーンを求めるのだろう？
+|-
+| であれば、同志として、少しばかり伝えておこう
+|-
+| 大ルーンを宿す、破片の君主
+|-
+| 円卓は、その内の５人の居場所を把握している。君が倒した者を含めてな
+|-
+| 一人は、ストームヴィルの主、接ぎ木のゴドリック
+|-
+| 一人は、ケイリッドの野でマレニアの腐敗と相討った、将軍ラダーン
+|-
+| 一人は、ゲルミアの火山館の主、法務官ライカード
+|-
+| 一人は、王都ローデイルの主、姿なき王、祝福のモーゴット
+|-
+| そして魔術学院レアルカリア、満月の女王レナラ
+|-
+| …君は、どの大ルーンを求めるのかね？
+
+|-
+! "About [[Godrick]]"
+|-
+| ストームヴィルの主、接ぎ木のゴドリックは
+|-
+| 最初のエルデの王、ゴッドフレイの末裔にして、無き力を求めた異形の老醜
+|-
+| その城は、リムグレイブの地、その北西の断崖にある
+|-
+| …おそらくは、君がよく知っているようにな
+
+|-
+! "About [[Radahn]]"
+|-
+| 星砕きの赤獅子、将軍ラダーンは、圧倒的な武人だった
+|-
+| だが、リムグレイブの東に広がるケイリッドの野で、マレニアの腐敗と相討った
+|-
+| …以来ケイリッドは朱い腐敗に飲まれ、容易に近づくことすらできぬが
+|-
+| ラダーン軍の残党はまだかの地に留まり、火によって腐敗に対していると聞く
+|-
+| であれば、ラダーンはまだ、ケイリッドにいるのだろう
+|-
+| …おそらくは、まともな姿ではなかろうがな
+
+|-
+! "About [[Radahn]]" <small>(second time)</small>
+|-
+| 星砕きの赤獅子、将軍ラダーンは、圧倒的な武人だった
+|-
+| だが、リムグレイブの東に広がるケイリッドの野で、マレニアの腐敗と相討った
+|-
+| そしてラダーンはまだ、ケイリッドにいるはずだ
+|-
+| …おそらくは、まともな姿ではなかろうが
+
+|-
+! "About [[Rykard]]"
+|-
+| 法務官ライカードは、ゲルミアの火山館の主
+|-
+| 慈悲なき裁判官にして、責問吏たちの長。蛇のように忌み嫌われた男
+|-
+| ゲルミア火山は、黄金樹の大地、アルター高原の西にある
+|-
+| 破砕戦争で最も凄惨な戦いの舞台となった場所だ
+|-
+| …ライカードは、冒涜の罪を侵したのだよ。そして、許されざる敵となったのだ
+
+|-
+! "About [[Morgott]]"
+|-
+| 祝福のモーゴットは、王都ローデイルの主
+|-
+| アルター高原の東、黄金樹の麓にその都はあるが…
+|-
+| 二本指は、我らがそこに近付くことを許していない
+|-
+| エルデンリングの修復、そのために必要な、複数の大ルーンを持たぬ内はな
+|-
+| 故にこの姿なき王は、当面の狙いとはならぬだろう
+|-
+| ''Note: 姿なき王 is more literally "Formless King" or "Shapeless King", "Veiled" gets the likely intended meaning across very well.''
+
+|-
+! "About [[Morgott]]" <small>(second time)</small>
+|-
+| 祝福のモーゴットは、王都ローデイルの主
+|-
+| アルター高原の東、黄金樹の麓にその都はあるが…
+|-
+| 二本指は、我らがそこに近付くことを許していない
+|-
+| エルデンリングの修復、そのために必要な、複数の大ルーンを持たぬ内はな
+
+|-
+! "About [[Rennala]]"
+|-
+| 魔術学院レアルカリアは、リムグレイブの北、霧深いリエーニエの地に聳え立っている
+|-
+| レナラは、その長たるカーリア王家の女王なのだ
+|-
+| …だがレナラ自身はデミゴッドではない
+|-
+| 彼女は、琥珀のタマゴを送られたのだ。
+|-
+| 彼女を捨て、女王マリカの二人目の夫となった、王配ラダゴン
+|-
+| その男から贈られたという、琥珀のタマゴに、大ルーンは宿っているのだよ
+
+|-
+! "About [[Rennala]]" <small>(second time)</small>
+|-
+| 魔術学院レアルカリアは、リムグレイブの北、霧深いリエーニエの地に聳え立っている
+|-
+| レナラは、その長たるカーリア王家の女王なのだ
+|-
+| そして大ルーンは、彼女の抱く琥珀のタマゴに宿っている
+
+|-
+! Generic greeting
+|-
+| …ああ、君か。何用かね？
+
+|-
+! Generic greeting
+|-
+| …まだ、何かあるのかね？
+
+|-
+! After obtaining two [[Great Runes]]
+|-
+| …ほう、手にしたのかね。もう一つの、大ルーンを
+|-
+| 素晴らしい。君は素晴らしい同志、褪せ人だ
+|-
+| …ならば、さあ、向かうがよい
+|-
+| アルター高原の東、黄金樹の麓にある、王都ローデイルに
+|-
+| 二本指の封印も、もはや君を拒むまい
+|-
+| …期待していよう。君が、エルデンリングに近付くことを
+|-
+| それが、我ら褪せ人の導き、その示す先なのだからな
+
+|-
+! If talked to again after obtaining two [[Great Runes]]
+|-
+| 向かうがよい。アルター高原の東、黄金樹の麓にある、王都ローデイルに
+|-
+| 二本指の封印も、もはや君を拒むまい
+|-
+| …期待していよう。君が、エルデンリングに近付くことを
+
+|-
+! "About [[Nepheli]]"
+|-
+| …君、ネフェリと話したのかね
+|-
+| ああ、あれは私の娘でな
+|-
+| 導きを失っていたところを、拾ったのだ
+|-
+| 斧を振るうしか能がない蛮人だが、疑わぬ幼さが好ましくてな
+|-
+| 私の助けをさせている、というわけだ
+|-
+| …もし、君の助けになるようなら、使ってくれ
+|-
+| ああ見えて、腕は確かなはずだ
+
+|-
+! "[[Nepheli]]'s Despair"
+|-
+| …ほう、知っていたのかね？
+|-
+| ああ、あれは疑いを抱いた
+|-
+| …もう、用済みという訳だ
+|-
+| …まったく、困ったことだ
+|-
+| 凡愚の意志など、忌み角にも劣る害悪というのに
+|-
+| …だが女王は、それをこそお望みかもしれぬ
+|-
+| 我ら褪せ人にな
+
+|-
+! Show him [[Seluvis's Potion]]
+|-
+| …ほう、その薬は…
+|-
+| セルブスめ、また悪い癖がはじまったようだな
+|-
+| ああ、構わんよ。君には君のやり方がある
+|-
+| 円卓は、何者をも縛るものではない
+|-
+| だがね、君。あの不快な男の言いなりになるのかね？
+|-
+| それよりも、その薬を私に渡し、あ奴を欺いてはみないかね？
+
+|-
+! "Hand over [[Seluvis's Potion]]"
+|-
+| …宜しい。精薬は、私の方で始末しておく
+|-
+| 君は、素知らぬ顔でセルブスに会いに行くといい
+|-
+| あの薬を、見事対象に飲ませた、とな
+|-
+| あ奴は、何も気付かぬよ。大事なことは何も識らず、そうと想像もできぬ腐れ儒者だ
+|-
+| 滑稽な尊大さを、眺めてやるといい
+
+|-
+! "Don't hand it over"
+|-
+| …まあ、無理にとは言わぬ
+|-
+| 君が、あの男の言いなりを望むのなら、それもよかろう
+|-
+| 到底理解はできぬがな…
+
+|-
+! "Don't hand it over" <small>(if already listened to "Nepheli's Despair" dialogue)</small>
+|-
+| …まあ、無理にとは言わぬ
+|-
+| だが、勿体ないとは思わぬか
+|-
+| 今はあの様だが、あの娘は確かに原石だ。私好みではないとしてもね
+|-
+| …それを、つまらぬ傀儡になどと
+
+|-
+! After completing [[Nepheli]]'s questline
+|-
+| …あの娘が、世話になったようだな
+|-
+| 義父だったものとして、一言礼を言っておこう
+|-
+| …くだらぬ手間を、かけさせたな
+
+|-
+! "About [[Ensha]]"
+|-
+| …ああ、その節はすまなかったな
+|-
+| エンシャが、先走ってしまったようだ
+|-
+| あれの主として、詫びておこう
+|-
+| だが、エンシャは敗れ、もう死んだ
+|-
+| あれはもう、終わったのだ
+
+|-
+! "About [[Ensha]] <small>(second time, if in possession of [[Haligtree Secret Medallion (Right)]])</small>
+|-
+| …ああ、詫びといってはなんだが
+|-
+| 君が手に入れた秘割符、その片割れの情報を提供しよ
+|-
+| …しろがね人の女を、探したまえ
+|-
+| リエーニエの霧の湖、ラスカーの廃墟の西にある洞窟に
+|-
+| 彼女は、きっと知っているはずだ。もう片方の、秘割符の在り処を
+
+|-
+! "About [[Ensha]] <small>(second time, if in possession of [[Haligtree Secret Medallion (Left)]])</small>
+|-
+| …ああ、詫びといってはなんだが
+|-
+| 君が手に入れた秘割符、その片割れの情報を提供しよう…しろがね村を探したまえ
+|-
+| リエーニエの南西、祭壇の崖地の下にある、しろがね村を
+|-
+| …村の老人どもは、どこかに隠しているはずだ。もう片方の秘割符を
+
+|-
+! After obtaining both [[Haligtree Secret Medallion]] halves
+|-
+| …ほう、２つの秘割符、どちらも手に入れたか
+|-
+| 助言した甲斐があったというものだが…、やはり君は優秀だ
+|-
+| エンシャなどよりも、余程にな…
+|-
+| ともあれ、ようやく秘割符が揃ったのだ
+|-
+| 君も識りたいのだろう？その示す先に、何があるのか
+|-
+| ああ、私もそうだ。楽しみしているよ
+
+|-
+! After defeating [[Morgott, the Omen King]]
+|-
+| …雪深い巨人の山嶺、滅びの火の釜を目指すのなら
+|-
+| 向かうべきは禁域の先、ロルドの大昇降機だ
+|-
+| …先ほど、地図に印をつけておいた
+|-
+| 行くがいい。たとえそれが、大罪であろうとも
+|-
+| …二本指など、とうの昔に壊れていたのだ
+|-
+| ''Note: He says that the Two Fingers were broken long ago, correlating with the description of the [[Lord's Divine Fortification]] incantation.''
+
+|-
+! "Unlocated [[Demigods]]"
+|-
+| 私と円卓が、まだ居場所を知らぬデミゴッドは、４人いる
+|-
+| 無垢なる黄金、聖樹のミケラ
+|-
+| その双子、不敗の剣マレニア
+|-
+| レナラの娘、月の王女ラニ
+|-
+| そして、血の君主と呼ばれる何者か
+|-
+| 円卓は、居場所を探り続けているのだ
+|-
+| 大ルーンを棄てたとされる、ラニ以外の３人の居場所をな
+|-
+| もし君が、その情報をもたらしてくれたのなら…
+|-
+| 対価として、君に提供しようではないか。私だけが識る秘宝、あるいは秘術を
+|-
+| エルデンリングに見え、エルデの王にならんとする同志として
+|-
+| 是非、協力してくれたまえ
+|-
+| 対価として、君に提供しようではないか。特別な品を
+
+|-
+! After reaching [[Miquella's Haligtree]]
+|-
+| …そうか。やはり聖樹の地は、秘割符が導く先にあったか
+|-
+| ラダーンと相討ったマレニアも、おそらくはそこにいるのだろう
+|-
+| …朱い腐敗に、自ら崩れ去っていなければな
+|-
+| …だが、聖樹がそのあり様とは…
+|-
+| やはりミケラは、もう…
+|-
+| ああ、すまない。耽ってしまった
+|-
+| 君の情報は価値がある。約束通り、提供しよう
+|-
+| 私だけが識る、秘術を
+|-
+| …やはり君は、同志だ。ずっと、そうであってくれたまえ
+
+|-
+! "About the [[Malenia, Goddess of Rot (grace)|Haligtree roots]]"
+|-
+| …なるほどな。やはり聖樹は、抜け殻だったか
+|-
+| ミケラは聖樹に宿ろうとした
+|-
+| だが完全な宿りを前に、何者かが聖樹を切開し、幼子を奪った
+|-
+| …あの言葉、どうやら事実であったらしい
+|-
+| …厄介なことだ。百智卿が、こうまで識ることができぬと
+|-
+| 女王の憂いも、むべなるかな…
+|-
+| ああ、すまない。耽ってしまった
+|-
+| 君の情報は価値がある。約束通り、提供しよう
+|-
+| 私だけが識る、秘術を
+
+|-
+! "[[Mohgwyn Palace]]"
+|-
+| …ほう、血の君主とやらは、そんなところに潜んでいたか
+|-
+| 我ら褪せ人を血の指となし、王朝復古をうそぶく誇大妄想家には、相応しい穴倉だな
+|-
+| …ずっと、潜み続けていればよい。そうすれば、妄想は見果てぬ甘い夢のままだ
+|-
+| …しかし、調べてみる価値はありそうだな
+|-
+| あの言葉が正しいとしたら、あるいは…
+|-
+| ああ、すまない。耽ってしまった
+|-
+| 君の情報は価値がある。約束通り、提供しよう
+|-
+| 私だけが識る、秘宝を
+|-
+| 特別な品を
+
+|-
+! "About the [[Lord of Blood]]'s [[Cocoon of the Empyrean|cocoon]]"
+|-
+| …おお、そうか！やはりミケラは、血の君主の元にいたか！
+|-
+| 君、それは素晴らしい情報だ
+|-
+| 円卓が、いや私が識るべきすべての、最後のひとつ
+|-
+| その手掛かりが、ようやく明らかになったのだからな
+|-
+| …約束通り、君に提供しよう
+|-
+| 私だけが識る、秘宝。その最たるものをな
+|-
+| 私だけが識る、秘術。その最たるものをな
+|-
+| 私だけが識る、特別な品を
+|-
+| …さて、どうしてくれようか
+|-
+| 繭の内で、眠り続けるのであれば、それでよいが
+|-
+| あるいは、滅ぼすべきかもしれんな
+|-
+| …ミケラ、あればかりは得体が知れぬ…
+
+|-
+! After [[Cardinal Sin|burning]] the [[Erdtree]]
+|-
+| …君、黄金樹を焼いたのだな
+|-
+| この円卓も、もうすぐ終わりというわけだ
+|-
+| ああ、別に構うことはない
+|-
+| もとよりこの円卓は、褪せ人が、エルデの王となるためのもの
+|-
+| その必然として、黄金樹が焼かれるのなら
+|-
+| 円卓の終わりも、また必然ということだ
+
+|-
+! Talk
+|-
+| …私はしばらく、円卓に留まる
+|-
+| ここにある識るべきすべてを、識っておかねばならぬ
+|-
+| 私自身に、刻んでおかねばならぬ
+|-
+| …百智卿とは、つまりそういうことなのだよ
+
+|-
+! Talk
+|-
+| …識ることに終わりはなく、また完全もない
+|-
+| それ故に私は、百智卿であり続ける
+|-
+| 導きも、あるいはそうなのかもしれぬ
+|-
+| その戦いが終わるとき、我らは我らであり続けるものか？
+|-
+| …君は、どう考えるね。エルデの王に、ならんとする者よ
+
+|-
+! Before combat
+|-
+| …ああ、やはり君だったか
+|-
+| エルデンリングに見え、エルデの王になるのだな
+|-
+| …しかし、残念だ
+|-
+| その意志はよい、だが、達せられるべきではないのだよ
+|-
+| 女王マリカは、私たちに望んでいるのだ
+|-
+| ずっと、足掻き続けることをね
+
+|-
+! If the player is killed
+|-
+| …同志よ。これまで君は、よく戦った
+
+|-
+! Death
+|-
+| …私は、識っているぞ
+|-
+| 褪せ人は、王とはなれぬ。たとえ、君であっても
+|-
+| …人は、神を殺せぬのだ
+
+|}<section end=":1"/>
+
+[[Category:Elden Ring dialogue]]

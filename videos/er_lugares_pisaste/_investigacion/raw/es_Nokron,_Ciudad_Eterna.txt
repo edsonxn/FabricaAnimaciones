@@ -1,0 +1,31 @@
+{{Esbozo}}
+{{Región
+| titulo      = 
+| imagen      = Nokron, Ciudad Eterna.png
+| fuente      = 
+| tipo        = Subregión
+| subareas    = 
+| mazmorra    = 
+}}
+'''{{PAGENAME}}''' es una localización subterránea en ''[[Elden Ring]]''. Es una subregión del [[Río Siofra]].
+
+Para acceder a esta área hay que descender por el cráter creado por una estrella fugaz después de derrotar a [[Radahn, Azote de las Estrellas]]. El cráter se encuentra al sur de las [[Ruinas del bosque neblinoso]] en [[Necrolimbo]].
+
+{{Clear}}
+==Puntos de interés==
+<gallery position="center" captionalign="center">
+ER Hallowhorn Grounds (North).png|[[Terreno Cornosacro (Norte)]]
+ER Night's Sacred Ground.png|[[Tierra sacra de la Noche]]
+ER Siofra Aqueduct.png|[[Acueducto de Siofra]]
+</gallery>
+
+==Lugares de Gracia==
+*Nokron, Ciudad Eterna
+*Lágrima mimética
+*Bosque ancestral
+*Tierra sacra de la Noche
+*Acantilado frente al acueducto
+*Cuenca de la Gran Cascada
+
+[[Categoría:Subregiones]]
+[[Categoría:Localizaciones]]

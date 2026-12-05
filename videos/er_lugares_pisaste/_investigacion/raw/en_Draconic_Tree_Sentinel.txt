@@ -1,0 +1,101 @@
+{{Infobox_Enemy
+|title=Draconic Tree Sentinel
+| japanese    = 竜のツリーガード <br>(Ryū no Tsurīgādo)
+|type=Boss
+|location=[[Capital Outskirts]] <br> [[Crumbling Farum Azula]]
+|drops=
+|image=File:ER Draconic Tree Sentinel Farum Azula.png
+}}
+{{Quote
+ | citation = Malformed Dragon Armor
+ | speaker  = 
+ | text     = After the great ancient dragon Gransax attacked, the sentinels had an epiphany. The only way to truly protect the Erdtree was to become dragons themselves.
+}}
+
+'''Draconic Tree Sentinel''' is a recurring field [[boss]] in {{ER}}. 
+
+==Overview==
+Misshapen [[Tree Sentinel]]s using a malformed [[gold]]en armor adorned with various [[dragon]] imagery. They adopted draconic features to protect the [[Erdtree]] after [[Ancient Dragon Gransax]] attacked [[Leyndell, Royal Capital]].<ref>[[Malformed Dragon Armor]]</ref>
+
+==Drops==
+{| class="article-table"
+|+
+!
+!Item
+!Drop Rate
+!Notes
+|-
+| 
+[[File:ER Icon shield Dragonclaw Shield.png|80px]]
+|[[Dragonclaw Shield]]
+| 100%
+| [[Capital Outskirts]]
+|-
+| 
+[[File:ER Icon weapon Dragon Greatclaw.png|80px]]
+|[[Dragon Greatclaw]]
+| 100%
+| [[Capital Outskirts]]
+|-
+| 
+[[File:ER Icon Armor Malformed Dragon Helm.png|80px]]
+| [[Malformed Dragon Armor]] (set)
+| 100%
+| [[Crumbling Farum Azula]]
+|}
+
+==Bosses==
+<tabber>
+Outskirts Draconic Tree Sentinel=
+{{Infobox Boss
+| japanese    = 竜のツリーガード <br>(Ryū no Tsurīgādo)
+|image = File:ER Draconic Tree Sentinel Outskirts.png
+|position = left
+|location = Location
+|hp= HP
+|runes= Runes
+|drops= [[Dragonclaw Shield]] <br> [[Dragon Greatclaw]].
+}}
+===Background===
+Guards the Entrance to [[Leyndell, Royal Capital]]. The fog blocking the entrance will only disappear once the sentinel is defeated.
+
+|-|
+Farum Azula Draconic Tree Sentinel=
+{{Infobox Boss
+| japanese    = 竜のツリーガード <br>(Ryū no Tsurīgādo)
+|image = File:ER Draconic Tree Sentinel.png
+|position = left
+|location = [[Crumbling Farum Azula]]
+|hp= HP
+|runes= Runes
+|drops= [[Malformed Dragon Set]]
+}}
+===Background===
+Optional field boss in Farum Azula. Protects the entrance where [[Maliketh, the Black Blade]] is. Can be simply ignored, or defeated to obtain its armor. 
+|-|
+</tabber>
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art Draconic Tree Sentinel.png|Draconic Tree Sentinel concept art
+ER Concept Art Draconic Tree Sentinel01.png|Draconic Tree Sentinel concept art
+</gallery>
+
+==Notes==
+* Their hammer attacks can be parried. 
+* Their [[Honed Bolt]]-like overhead lightning strike has some unusual characteristics. It's unblockable (in fact, blocking will cause the character to take more damage as knockback is prevented and all 3 individual bolts of the attack will land) and cannot hit characters standing under the Sentinel's shield. 
+* Even though the fog wall at the first encounter only disappears once the Draconic Tree Sentinel is defeated, the boss can be skipped by taking the gateway portal at the Prince of Death's Throne in [[Deeproot Depths]]. Oddly enough, you can not step through the fog wall from inside of the capital.
+
+==Trivia==
+* Internal name: '''TreeGuardVariant''' (ID: 3250)
+
+==References==
+{{reflist}}
+{{Navbox Bosses}}
+{{Navbox Enemies}}
+
+[[Category:Bosses]]
+[[Category:Enemies]]
+[[Category:Nightreign Bosses]]
+
+[[ru:Драконий Страж Древа]]

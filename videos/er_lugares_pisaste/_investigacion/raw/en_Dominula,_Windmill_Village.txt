@@ -1,0 +1,122 @@
+{{Infobox_Location
+|title    = Dominula, Windmill Village
+|japanese =
+|aka      =
+
+|image    = ER Dominula, Windmill Village.png
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Village
+|region   = [[Altus Plateau]]
+|location =
+|owner    = [[Dominula Dancer]]s<br/>[[Godskin Apostles]]
+|graces   = 2
+|bosses   = [[Godskin Apostle]]
+}}
+{{quote
+ | citation = Festive Garb
+ | speaker  =
+ | text     = Ceremonial garb worn by dancers at the festivities in Dominula, the village of windmills. Faintly bloodstained.
+}}
+
+'''{{PAGENAME}}''' is a [[location]] in {{ER}}.
+
+==Overview==
+[[File:ER Dominula Crucifixes.png|thumb|A delightful festival is underway]]
+Dominula is a [[Villages|village]] situated on a hill in the northern [[Altus Plateau]], north of the [[Woodfolk Ruins]]. A number of wooden crosses shaped like [[Marika's Rune]] and adorned with pink floral wreathes are erected around the village. Flowers also rest on the heads of the villagers,<ref>[[Festive Hood]]</ref> who wear white robes stained with dried blood.<ref>[[Festive Garb (Altered)]]</ref> The celebrants dance barefoot beneath the [[windmills]], twirling in place as part of their ancient tradition.<ref>[[Festive Grease]]</ref>
+
+Most of the dancers are too caught up in the festivities to attack the player. Those who are not dancing will attack on sight, however, and will alert the rest of the villagers to attack. The eyes of many villagers glow red. On the south side of the village, a [[Stranded Souls|Stranded Soul]] cowers in fear of a festive melody, pleading to not be skinned.{{cite}}
+
+At the top of the hill upon which the village stands is a [[Godskin Apostle#Dominula, Windmill Village|Godskin Apostle]], a member of a [[Godskin Apostles|group]] that once hunted and flayed the [[gods]].{{cite}}
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Windmill Village  = 
+
+{{Infobox Location
+
+|title =  Windmill Village
+|image =  ER Site of Grace Windmill Village.png
+
+}}
+Found just past the southwestern gate.
+
+|-|
+Windmill Heights  = 
+
+{{Infobox Location
+
+|title =  Windmill Heights
+|image =  ER Site of Grace Windmill Heights.png
+
+}}
+Found at the northern point of the village. Appears after defeating the [[Godskin Apostle]].
+
+</tabber>
+
+==Characters==
+===NPCs===
+*[[Millicent]] (also appears as a [[Cooperator]] for Godskin Apostle)
+===Bosses===
+*[[Godskin Apostle]]
+===Enemies===
+*[[Dominula Dancer]]
+*[[Rotten Stray]]
+
+==Items==
+===Notable Loot===
+<div style="columns: 0px 3;">
+*[[Celebrant's Skull]]
+*[[Golden Rune 5]]
+*[[Rune Arc]]
+*[[Exalted Flesh]]
+*[[Fire's Deadly Sin]] <small>([[Painter Spirit]])</small>
+*[[Holyproof Dried Liver]]
+*[[Lightning Grease]]
+*[[Godskin Peeler]] (dropped by Godskin Apostle)
+*[[Scouring Black Flame]] (dropped by Godskin Apostle)
+</div>
+===Crafting Materials===
+*[[Altus Bloom]]
+*[[Golden Rowa]]
+*[[Mushroom]]
+*[[Herba]]
+
+==Notes==
+* Dominula is the midpoint of an east-west route that once linked [[Leyndell, Royal Capital]] to the [[Volcano Manor]] on [[Mt. Gelmir]].
+* A southern route from the [[Villages|village]] was severed when the [[Forest-Spanning Greatbridge]] collapsed.
+* The delightful festival is similar to the [[Gloam-Eyed Queen]]'s [[God Hunt|god hunt]]. It involves flaying people to obtain their skins and [[runes]]. The blue capes worn by the maidens are embroidered with a design that appears on [[Godskin Noble Robe]]s.
+
+==Trivia==
+* The maiden in blue is likely a [[wp:May queen|May queen]].
+
+==Gallery==
+<gallery position=center spacing=small>
+Painting-AET007 286 a.png|[["Flightless Bird" Painting]] depicting the [[Highway Lookout Tower (Altus Plateau)]], [[Erdtree]], and [[Capital Outskirts]] to the southeast
+ER Godskin Apostle Dominula.jpeg|[[Godskin Apostle]]
+ER Misc Dominula Cross (1.1).png|A cross enrobed in pink flowers
+</gallery>
+
+==See also==
+* [[Bonny Village]]
+* [[East Windmill Pasture]]
+* [[Shaman Village]]
+* [[Village Windmill Pasture]]
+* [[West Windmill Pasture]]
+
+===External links===
+* [[w:c:sekiro-shadows-die-twice:Red and White Pinwheel|Red and White Pinwheel]]
+* [[w:c:sekiro-shadows-die-twice:White Pinwheel|White Pinwheel]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Locations|Altus Plateau}}
+[[Category:Locations]]
+[[Category:Villages]]
+[[Category:Windmills]]
+
+[[ru:Доминула, деревня ветряной мельницы]]

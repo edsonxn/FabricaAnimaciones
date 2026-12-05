@@ -1,0 +1,92 @@
+{{Infobox Location
+|title    = Nokstella, Eternal City
+|japanese =
+|aka      =
+
+|image    = Eldenringnokstellaloc.jpg
+|caption  =
+|image2   =
+|caption2 =
+
+|type     = Legacy dungeon
+|region   = [[Ainsel River]]<!--[[Ainsel River Main]]-->
+|location = 
+|owner    = [[Nox]]
+}}
+
+'''{{PAGENAME}}''' is a [[subregion]] of the [[Ainsel River]] in {{ER}}.
+
+==Overview==
+Nokstella is one of the [[Eternal Cities]] inhabited by the [[Nox]], who were banished underground after invoking the ire of the [[Greater Will]].<ref>[[Nox Swordstress Armor]]</ref> It is located in the [[Ainsel River Main]], on the west side of the underground river, and can only be accessed by using the [[Sending Gate]] in [[Renna's Rise]] and following the path through the northern [[Uhl Palace Ruins]]. 
+
+The lost [[Black Moon]] of Nokstella was once the guide to countless [[stars]], and a [[Moon of Nokstella|talisman]] made in its image was regarded as the treasure of the city.<ref>[[Moon of Nokstella]]</ref>
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Nokstella, Eternal City  = 
+
+{{Infobox Location
+
+|title =  Nokstella, Eternal City
+|image =  ER Site of Grace Nokstella, Eternal City.png
+
+}}
+Found on the east side of the city, after dropping down from above.
+
+|-|
+Nokstella Waterfall Basin  = 
+
+{{Infobox Location
+
+|title =  Nokstella Waterfall Basin
+|image =  ER Site of Grace Nokstella Waterfall Basin.png
+
+}}
+Found at the bottom of a lift from the Eternal City.
+
+</tabber>
+
+==Enemies==
+*[[Nox]]
+*[[Silver Tear]]
+*[[Giant Ant]]
+*[[Skeletal Snail]]
+
+==Notable Loot==
+*[[Smithing Stone 6]]
+*[[Somber Smithing Stone 6]]
+*[[Somber Smithing Stone 7]]
+*[[Ghost Glovewort 7]]
+*[[Ghost Glovewort 8]]
+*[[Great Ghost Glovewort]]
+*[[Golden Seed]]
+*[[Ant's Skull Plate]]
+*[[Moon of Nokstella]]
+*[[Archer Ashes]]
+*[[Celestial Dew]]
+*[[Nightmaiden & Swordstress Puppets]]
+*[[Stonesword Key]]
+*[[Ghost-Glovewort Picker's Bell Bearing 2]]
+
+==Crafting Materials==
+*[[Silver Tear Husk]]
+*[[Silver Firefly]]
+*[[Formic Rock]]
+
+==Gallery==
+<gallery>
+ER Site of Grace Nokstella Waterfall Basin 1.png|[[Nokstella Waterfall Basin]]
+ER Map Icon Eternal City.png|Eternal City map marker
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox Locations|Ainsel River}}
+
+[[Category:Locations]]
+[[Category:Subregions]]
+[[Category:Eternal Cities]]
+
+[[ru:Нокстелла, Вечный город]]

@@ -1,50 +1,45 @@
 export const meta = {
   name: 'revisar-antes-de-render',
-  description: 'Revisión del video ANTES del render del MASTER, por varias lentes en paralelo (promesas visuales, identidad de imágenes y caras, todo lo nombrado se ve, comentarios, voz/sonido/título, chequeos automáticos, tomas 3D), cada hallazgo verificado con escepticismo',
+  description: 'Revisión LIGERA antes del render del MASTER (4-dic): 3 lentes en Sonnet, solo lo que notaría el espectador (dato/imagen/clip equivocado, cara tapada, protagonista que no sale, sonido nombrado, comentario repetido); sin acabados ni papeleo',
   whenToUse: 'Con efectos.py listo y antes de `fab.py <v> video`/`final`, cualquier canal; args = {video}',
   phases: [
-    { title: 'Lentes', detail: 'una revisión por tipo de regla' },
-    { title: 'Verificación', detail: 'un escéptico por lente intenta refutar cada hallazgo' },
+    { title: 'Lentes', detail: '3 revisiones en Sonnet; cada una comprueba su evidencia antes de reportar', model: 'sonnet' },
   ],
 }
 
 // Uso: Workflow({scriptPath: 'C:/FabricaAnimaciones/.claude/workflows/revisar-antes-de-render.js', args: {video: 'wow_bandas_9dic'}})
-// Devuelve los hallazgos CONFIRMADOS con su arreglo; el hilo principal arregla y vuelve a correr chequeo / fx hoja.
+// Devuelve los hallazgos con su arreglo; el hilo principal arregla.
+// 4-dic-2026 (RGC §R52, decisión por consumo): antes eran 6 lentes + 6 verificadores en Opus (≈ 12 agentes, 45-55 min,
+// 40-66 hallazgos por video, más de la mitad acabados finos o papeleo). Ahora: 3 lentes en Sonnet, sin verificador aparte,
+// solo 'bloquea'/'importante' y como máximo 12 por lente.
 const A = args || {}
 if (!A.video) throw new Error('Falta args.video')
 const R = 'C:/FabricaAnimaciones'
 const V = `${R}/videos/${A.video}`
-const BASE = `Proyecto ${R} (escribe en español). Video ${V}: guion.py, efectos.py, ESTADO.md, promesas.md, previews/ (promesas_NN.jpg, fx_NN.jpg de \`FAB_FX_FINAL=1 fab.py ${A.video} fx hoja\`, pegatinas_check*.jpg), pegatinas/, medios/, youtube.json, voz/ (tiempos). El canal y su estilo salen de ESTADO.md y de la tabla de CLAUDE.md.
-SOLO LECTURA: no edites nada del video ni del núcleo; puedes escribir notas/recortes en ${V}/previews/revision/. No corras render/video/final/fx hoja, ni nada con GPU (voz, whisper, navegador), no mates procesos python, no hagas commits. Imágenes reducidas (≤ 640 px).
-Cada hallazgo: segundo o escena, qué regla rompe (RGC §Rnn), evidencia concreta (archivo:línea, cuadro, comando) y el arreglo propuesto. No reportes gustos.`
+const BASE = `Proyecto ${R} (escribe en español). Video ${V}: guion.py, efectos.py, ESTADO.md, previews/ (fx_NN.jpg de \`FAB_FX_FINAL=1 fab.py ${A.video} fx hoja\`, pegatinas_check*.jpg), pegatinas/ (+ _fuentes), medios/ (+ fuentes.json), youtube.json, voz/ (tiempos). El canal y su estilo salen de ESTADO.md y de la tabla de CLAUDE.md.
+SOLO LECTURA: no edites nada del video ni del núcleo; puedes escribir recortes en ${V}/previews/revision/. No corras render/video/final/fx hoja, ni nada con GPU (voz, whisper, navegador), no mates procesos python, no hagas commits. Imágenes a 320-640 px.
+CRITERIO DEL USUARIO (4-dic): «no hay que ser tan perfeccionistas con errores básicos». Reporta SOLO lo que un espectador del canal notaría o le haría desconfiar del video. Antes de reportar algo, ábrelo tú mismo (cuadro, archivo, fuente): si no lo puedes demostrar, no lo reportes.
+NO REPORTES (aunque rompa una regla al pie de la letra): desfases de imagen menores de ~1,5 s, fundidos o rótulos que entran/salen unas décimas antes o después, negros < 0,3 s, tamaños/colores/acabados de árboles, modelos o rótulos, niveles finos de audio, hojas de revisión o promesas.md desactualizadas, ESTADO.md o logs desactualizados, gustos.
+Máximo 12 hallazgos, los más graves primero. Cada uno: segundo o escena, regla (RGC §Rnn), evidencia concreta y el arreglo propuesto.`
 
 const HALL = { type: 'object', properties: { hallazgos: { type: 'array', items: { type: 'object', properties: {
-  donde: { type: 'string' }, regla: { type: 'string' }, evidencia: { type: 'string' }, arreglo: { type: 'string' }, gravedad: { type: 'string', enum: ['bloquea', 'importante', 'menor'] } },
+  donde: { type: 'string' }, regla: { type: 'string' }, evidencia: { type: 'string' }, arreglo: { type: 'string' }, gravedad: { type: 'string', enum: ['bloquea', 'importante'] } },
   required: ['donde', 'regla', 'evidencia', 'arreglo', 'gravedad'] } }, revisado: { type: 'string', description: 'qué se revisó y qué no se pudo revisar' } },
   required: ['hallazgos', 'revisado'] }
 
 const LENTES = [
-  { k: 'promesas', p: 'PROMESAS VISUALES (RGC §R33, §R04-2): toda frase del guion que describe algo que el espectador debería ver. Compara contra promesas.md y los cuadros previews/promesas_*.jpg y fx_*.jpg de ese segundo: ¿se ve de verdad? Busca también frases que NO están en promesas.md y deberían.' },
-  { k: 'identidad', p: 'IDENTIDAD DE IMÁGENES Y CARAS (RGC §R32, §R44): cada pegatina/foto/ícono es de lo que se nombra, comprobado contra su fuente (infobox de la wiki por web: especie, juego, desambiguación); revisa previews/pegatinas_check*.jpg; personajes en tarjeta con la CARA visible; mapas originales con ícono en cada punto; ningún clip o imagen de otro juego/tema (§R04-3).' },
-  { k: 'nombrado', p: 'TODO LO NOMBRADO SE VE (RGC §R34, §R35, §R36): personaje, objeto, lugar o paso que la voz nombra = clip o captura nítida o pegatina GRANDE en ese segundo; hechizos/efectos se ven FUNCIONANDO; sucesos importantes en movimiento (clip real o Flow marcado RECREACIÓN). Cruza el guion (con tiempos de voz/) contra efectos.py y los beats/medios.' },
-  { k: 'comentarios', p: 'COMENTARIOS (RGC §R46, §R18, §R50): corre `python fab.py yt repetidos ' + A.video + '` y revisa: ningún comentario/corrección/persona repetida de otro video, ≥ 4 agradecimientos con algo dentro, 2-3 críticas con contraburla del comentario (no de la persona), ≤ 10 días, nada de «antes de seguir»/«otra tanda», «todos se leen» solo en el cierre, bloque ≤ 25 s con gancho, nunca pegado a Overgear.' },
-  { k: 'voz_titulo', p: 'VOZ, SONIDO Y PUBLICACIÓN: corre `python nucleo/idioma_voz.py ' + A.video + '` si hay voz (§R21); la voz no cita fuentes (§R22); si la voz nombra un sonido, ese sonido está puesto (SFX/ambiente_por/pausa; §R17); citas de audio original con su beat y ambiente_por (§R04-10); título y descripción en youtube.json según §R08 y §R06 (promo al final), Overgear según su brief si aplica; capítulos dentro de la duración real.' },
-  { k: 'automaticos', p: 'CHEQUEOS AUTOMÁTICOS: corre `python fab.py ' + A.video + ' chequeo` y `python fab.py ' + A.video + ' fx --seco` y explica cada aviso real (densidad, voz ↔ imagen, clip de otro juego, variedad de pegatinas, ≥ 3 animaciones nuevas anotadas en ESTADO.md § «Animaciones nuevas» — §R48). Si existe ' + V + '/atlas/tomas/, corre `python nucleo/atlas3d/chequeo.py ' + V + '/atlas/tomas --previos videos/_kit_atlas3d` (si el script existe) y revisa que cada toma 3D listada en atlas/tomas/_lista.json tenga su mp4 en atlas/render/ legible (ffprobe).' },
+  { k: 'material', e: 'medium', p: 'MATERIAL EQUIVOCADO (RGC §R32, §R44, §R04-3): (1) cada pegatina/foto/cara es de QUIEN o LO QUE se nombra, comprobado contra su fuente (_fuentes, infobox de la wiki): persona, versión (juego vs serie, beta vs final), lugar, fecha o cifra escrita en la imagen; (2) ningún clip de OTRO juego, otra entrega u otro momento distinto del que cuenta la voz (mira el título del video de origen en fuentes.json y un cuadro); (3) personajes en tarjeta con la CARA visible y sin rótulos o tarjetas encima de la cara (revisa previews/fx_*.jpg).' },
+  { k: 'se_ve', e: 'medium', p: 'LO PRINCIPAL SE VE (RGC §R34, §R35, versión ligera): por cada punto/puesto del guion, el PROTAGONISTA (personaje, jefe, lugar u objeto central) aparece reconocible, con la cara si es personaje, en algún momento de su tramo, y el SUCESO CENTRAL del punto se ve (clip, captura o Flow marcado RECREACIÓN), no solo texto. NO revises cada frase ni la sincronía al segundo: solo protagonistas y sucesos centrales que no aparecen en todo su tramo.' },
+  { k: 'oido_y_reglas', e: 'low', p: `AUTOMÁTICOS Y OÍDO: corre \`python fab.py ${A.video} chequeo\`, \`python fab.py yt repetidos ${A.video}\` y, si hay voz, \`python nucleo/idioma_voz.py ${A.video}\`. Reporta solo: comentario o persona ya usados en otro video (§R46), frase en otro idioma (§R21), la voz manda escuchar una cita o nombra un sonido y no hay SFX/ambiente_por/pausa que lo haga sonar (§R17, §R04-10), bloque de comentarios > 30 s o pegado a Overgear (§R50), clip con subtítulos del juego legibles o barras negras que el chequeo marque (§R13), y tomas 3D de atlas/tomas/_lista.json sin su mp4 legible en atlas/render/ (ffprobe). Ignora el resto de avisos del chequeo.` },
 ]
 
-const lentes = await pipeline(LENTES,
-  l => agent(`Revisa el video desde esta lente. ${l.p}
-${BASE}`, { label: `lente:${l.k}`, phase: 'Lentes', schema: HALL }),
-  (r, l) => !r || !r.hallazgos.length ? { lente: l.k, confirmados: [], revisado: r ? r.revisado : 'falló' } :
-    agent(`Eres un verificador ESCÉPTICO. Intenta REFUTAR cada uno de estos hallazgos abriendo tú mismo la evidencia (archivo, cuadro, comando). Quédate solo con los que de verdad se sostienen; si dudas, refutado. Devuelve los confirmados (puedes afinar su arreglo).
-${BASE}
-LENTE: ${l.p}
-HALLAZGOS: ${JSON.stringify(r.hallazgos)}`, { label: `verificar:${l.k}`, phase: 'Verificación', schema: HALL })
-      .then(v => ({ lente: l.k, confirmados: v ? v.hallazgos : r.hallazgos, revisado: r.revisado, sin_verificar: !v })))
+phase('Lentes')
+const todo = (await parallel(LENTES.map(l => () =>
+  agent(`Revisa el video desde esta lente. ${l.p}
+${BASE}`, { label: `lente:${l.k}`, phase: 'Lentes', schema: HALL, model: 'sonnet', effort: l.e })
+    .then(r => ({ lente: l.k, confirmados: r ? r.hallazgos.slice(0, 12) : [], revisado: r ? r.revisado : 'falló' }))))).filter(Boolean)
 
-const todo = lentes.filter(Boolean)
 const conf = todo.flatMap(l => l.confirmados.map(h => ({ lente: l.lente, ...h })))
-const orden = { bloquea: 0, importante: 1, menor: 2 }
-conf.sort((a, b) => orden[a.gravedad] - orden[b.gravedad])
-log(`${conf.length} hallazgo(s) confirmados · ${conf.filter(h => h.gravedad === 'bloquea').length} bloquean`)
-return { confirmados: conf, cobertura: todo.map(l => ({ lente: l.lente, revisado: l.revisado, sin_verificar: !!l.sin_verificar })) }
+conf.sort((a, b) => (a.gravedad === 'bloquea' ? 0 : 1) - (b.gravedad === 'bloquea' ? 0 : 1))
+log(`${conf.length} hallazgo(s) · ${conf.filter(h => h.gravedad === 'bloquea').length} bloquean`)
+return { confirmados: conf, cobertura: todo.map(l => ({ lente: l.lente, revisado: l.revisado })) }

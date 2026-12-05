@@ -7,13 +7,13 @@
   derecha (`pt()`), nunca mapas ni pantallas (se dibujan encima del video y taparían la toma).
 - Animaciones NUEVAS (R48) en nucleo/mg_wow.py: `gema` (5 fragmentos → gema corrupta → los Vigías), `reputacion` (barra de los
   Vigías, broche, estatuilla de búho, ¿Honorable?), `fases` (Onyxia 100/65/40 con sus habilidades, 3 veces), `sellos` (16 misiones
-  de la Alianza y 15 de la Horda en un pergamino de lacre) + `relevo` y `votacion` de fx_voces.py.
+  de la Alianza y 15 de la Horda en un pergamino de lacre) + `relevo` de fx_voces.py (5-dic: 2 voces, sin votación).
 - Comentarios (≤ 10 días, ninguno usado antes): burla1 bad.3lood · gracias1 Rubén, Héctor · burla2 Cristian, Vill, Jordi ·
   gracias2 Lily, Zona Interditada, Jornada Casual · cierre Lord Solux.
 - Overgear (420-510 s, el Profeta): fondo de marca DEBAJO de reseñas, packshot y código; logo blanco en la esquina; capturas de la
   página de coaching (pantallas/og_coaching_25nov.jpg, og_coaching_precio.jpg); CRONICAS10 cuando la voz lo dice. Sin BiS, sin
   prometer botín, nada contra comprar oro. Enlace /CRONICAS/9 en la descripción.
-- Esquina abajo-izquierda (x .27, y .86) LIBRE en los relevos (~4,6 s; placa de fx_voces) y el centro libre en las papeletas.
+- Esquina abajo-izquierda (x .27, y .86) LIBRE en cada cambio de voz (~4,6 s; placa de fx_voces).
   python fab.py wow_bandas_9dic fx --seco | python fab.py wow_bandas_9dic chequeo | python videos/wow_bandas_9dic/_promesas.py
 """
 import json as _json
@@ -30,7 +30,7 @@ OG = r"medios\_overgear" + "\\"
 OGF = OG + "forever\\"
 CREATIVO = OG + "CRONICAS10_forever.mp4"
 CODIGO = ("Usa el código CRONICAS10", -1.75)   # 3-dic (revisar-master #10): con -0.4 el código se leía 1,3 s tarde   # el código del creativo sale ~3 s después de entrar: así coincide con la voz
-FIN_OG = ("La cima del Hyjal es una", -.4)    # primera frase de la escena siguiente (relevo_3) − 0,4
+FIN_OG = ("Una pausa rápida. Soy yo", -.4)    # 5-dic: primera frase de la escena siguiente (humano, su voz) − 0,4
 TEMA_PEG = "wow"
 V, RJ = "verde", "#ff3b3b"
 
@@ -374,7 +374,6 @@ FX = [
     tarjc(("siguen ahí", -.2), "nelanna", "Los Vigías", "carceleros de los elfos de la noche", dur=6.2),   # 4-dic: legible ya en «Vigías»
     pv(("son carceleros de los elfos", -.1), "thera", "Thera, de los Vigías", dur=3.8, x=.17, y=.62, tam=340),
     pv(("De ellos depende la llave", -.2), "o_broche_celadores", "La llave", dur=4.0, x=.17, y=.62),
-    # =========================================================== VOCES (157,5-215): papeleta al centro 178-214 (fx_voces)
     # =========================================================== T_JEFES (230-282,5)
     pv(("Los ocho jefes, con el", -.2), "logro_profundo", "Los 8 jefes", dur=16.6, x=.72, y=.50, tam=720),
     rot(("Esa estadística suele guardarse para", -.2), "¿La jefa final?", sello="?", dur=4.0),
@@ -434,10 +433,10 @@ FX = [
          ruta=OG + "coaching_pagina_25nov_completa.jpg", nombre="og coaching (página completa)"),
     # =========================================================== H_DONDE (525-580): K2b 533,5-542,4 · K3 542,4-569,7
     pv(("Segunda banda: la Cima", -.2), "cima_hyjal_1", "Cima Hyjal", dur=5.4, x=.75, y=.48, tam=620),
-    rot(("Veinte jugadores, y trece jefes", -.1), "20 jugadores · 13 jefes", sello="2", dur=3.4),
+    rot(("Veinte jugadores, y trece jefes", 1.7), "20 jugadores · 13 jefes", sello="2", dur=3.4),   # 5-dic: tras la placa Humano→Remy
     rotA(("en la cumbre del Monte", -.1), "Cumbre del Monte Hyjal", dur=1.7),
     rotA(("junto a Nordrassil", -.1), "Nordrassil", "el Árbol del Mundo", dur=3.0),
-    tarjc(582.60, "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=3.3, x=.80, y=.40,
+    tarjc(500.10, "illidan", "Illidan Tempestira", "10 000 años encerrado ahí abajo", dur=3.3, x=.80, y=.40,
           tam=380),
     # 3-dic (promesa #17): la voz nombra a los dos maestros de vuelo sobre K3; sus nombres en rótulo Atlas (sin re-render de K3)
     rotA(("Bluebell, al sur de la", -.1), "Bluebell y Fayran Elthas", "maestros de vuelo del Monte Hyjal", dur=4.2),
@@ -496,7 +495,7 @@ FX = [
     pv(("es Onyxia disfrazada", -.2), "onyxia", "Onyxia disfrazada", dur=4.6, x=.75, y=.58, tam=520),
     pv(("La hija de Alamuerte", -.2), "alamuerte_arte", "Alamuerte, su padre", dur=3.8, x=.17, y=.62, tam=340),
     rot(("Y toda la cadena de", -.2), "La cadena: quitarle el disfraz", sello="!", dur=4.2),
-    # =========================================================== O_ALIANZA1 (885-967,5): K5 Alianza este 885,4-966,7 (relevo_6 919-924)
+    # =========================================================== O_ALIANZA1 (885-967,5): K5 Alianza este 885,4-966,7
     pt(("con Helendis Rivacuerno y su", -.2), "helendis", "Helendis Rivacuerno", dur=3.8),
     pt(("entre el Magistrado Solomon, en", -.2), "solomon", "Magistrado Solomon", dur=6.9),
     pt(("y Bolvar, en Ventormenta", -.2), "bolvar", "Bolvar", dur=3.4, y=.50),
@@ -507,7 +506,7 @@ FX = [
     pt(("El mariscal Windsor", -.2), "windsor", "Mariscal Windsor", dur=3.8),
     pv(("el Señor Gólem Argelmach", -.2), "argelmach", "Señor Gólem Argelmach", dur=2.05, x=.84, y=.40, tam=360),
     pv(("el general Forjainquina", -.2), "forjainquina", "General Forjainquina", dur=2.2, x=.84, y=.40, tam=360),
-    tarjc(1042.50, "windsor", "Mariscal Windsor", "La fuga de la prisión", dur=4.1),
+    tarjc(932.50, "windsor", "Mariscal Windsor", "La fuga de la prisión", dur=4.1),
     mapa("ventormenta", [(70.4, 85.6, "Escudero Rowe", "las puertas de la ciudad", "rowe"),
                          (77.6, 18.6, "Castillo de Ventormenta", "La gran farsa", "bolvar")],
          ("En Tienes una cita en", -.2), ("Y en La gran farsa", -.1),
@@ -537,7 +536,7 @@ FX = [
          ("Te la da el Señor", -.2), ("Luego, La orden del Señor", -.5), ["el Señor de la guerra Dientegore"],
          "TIERRAS INHÓSPITAS", "Kargath"),
     pt(("caer Omokk, Voone y", -.2), "omokk", "Omokk", dur=2.95, x=.57, y=.22),
-    pt(("Voone y Vermiothalak", -.2), "voone", "Voone", dur=2.55, x=.72, y=.22),
+    pt(("Voone y Vermiothalak", -.2), "voone", "Voone", dur=2.55, x=.72, y=.28),   # 5-dic: se cortaba arriba
     pt(("y Vermiothalak", -.1), "vermiothalak", "Vermiothalak", dur=1.7, x=.87, y=.22),
     pt(("La sabiduría de Eitrigg", -.2), "eitrigg", "Eitrigg", dur=2.7),   # 3-dic: Thrall entraba 1,1 s antes de que saliera
     pt(("a ver a Thrall, en", 0), "thrall", "Thrall", dur=3.4, y=.46),
@@ -584,7 +583,7 @@ FX = [
               ("Y ahora, cómo llegar preparado", -.2), ("Primera, los consumibles", 1.8),
               [("Y ahora, cómo llegar preparado", .2), ("Y ahora, cómo llegar preparado", .8), ("Y ahora, cómo llegar preparado", 1.4),
                "Cuatro cosas"],
-              etiquetas=["Consumibles", "Aguante", "Reinicio", "Botín"], x=.5, y=.50),
+              etiquetas=["Consumibles", "Aguante", "Reinicio", "Botín"], x=.5, y=.43),   # 5-dic: libre la placa de voz de 1365 s
 ] + filav(("la comida, las vendas y", -.2), [("o_queso_alterac", "Comida", None),
                                             ("o_venda_runica", "Vendas", ("las vendas y las pociones", -.1)),
                                             ("o_pocion_sanacion_sublime", "Pociones", ("y las pociones curan", -.1))],
@@ -595,7 +594,7 @@ FX = [
         ["Cada punto por encima de 20:", dict(t="15 de vida (antes 10)", c=V), "Noticia enorme para los tanques"], dur=8.0),
     rot(("Así que el equipo previo", -.2), "El equipo previo va a costar más", sello="!", dur=4.4),
     # =========================================================== GRACIAS2 (1522,5-1555)
-    com(("Lily empezó en World of", -.3), "UgwKSJBlZ8yukqysGYZ4AaABAg", dur=9.6),
+    com(("Lily llegó con Forever, y", -.3), "UgwKSJBlZ8yukqysGYZ4AaABAg", dur=9.6),
     pv(("el Amuleto Pirodraco no se", -.2), "o_amuleto_pirodraco", "No se salta", dur=3.6, x=.80, y=.46),
     com(("Y desde Brasil, Zona Interditada", -.3), "Ugzztxz77TgBmCEPzuZ4AaABAg", dur=6.0, x=.30, y=.28, tam=700),
     com(("y Jornada Casual nos escribieron", -.2), "UgyuuXtHHDTRsmXVz0V4AaABAg", dur=6.0, x=.70, y=.66, tam=700),
@@ -605,7 +604,7 @@ FX = [
     rot(("Lo que sí se sabe", -.2), "Abren a la vez en todo el mundo", sello="?", dur=4.0),
     mg(M.calendario("DICIEMBRE · LA APERTURA", 6, 0, 6, [(4, 4, "ASIA: 10 DE DICIEMBRE", M.ORO_T),
                                                           (3, 3, "AMÉRICA: TARDE O NOCHE DEL 9", M.ROJO)]),
-       ("En Asia, Blizzard ya anuncia", -.2), ("Y el último punto es", -.4),
+       ("En Asia, Blizzard ya anuncia", -.2), ("Y cuarta, el botín", -.4),
        ["En Asia, Blizzard ya anuncia", "lo más probable es que#2"], "calendario apertura Asia América nueve de diciembre", y=.46),
     # =========================================================== PREP2B (1600-1650)
     tar(("Blizzard decidió que las estadísticas", -.2), "Objeto nuevo", "inv_misc_questionmark",
@@ -618,7 +617,7 @@ FX = [
           y=.62, tam=260, dur=4.0, xs=(.13, .33, .53)) + [
     rot(("Y hay una sola dificultad", -.2), "Una sola dificultad", sello="!", dur=3.6),
     rot(("Sus creadores dicen que apuntan", -.2), "Nivel Naxxramas", sello="!", dur=4.6),
-    # =========================================================== CIERRE (1650-1732,5): papeleta al centro 1686-1710 (fx_voces)
+    # =========================================================== CIERRE
 ] + filav(("esas son las tres bandas", -.2), [("cavernas_tumulo_1", "Cavernas del Túmulo", ("las Cavernas del Túmulo, la", -.1)),
                                            ("cima_hyjal_1", "Cima Hyjal", ("la Cima Hyjal y la", -.1)),
                                            ("guarida_onyxia_carga", "Guarida de Onyxia", ("y la Guarida de Onyxia", -.1))],
@@ -630,7 +629,7 @@ FX = [
     rot(("Nos vemos en la próxima", 0), "Nos vemos en Azeroth", sello="!", dur=3.6),
 ]
 
-import fx_voces  # noqa: E402  (placas de relevo + papeletas de la votación)
+import fx_voces  # noqa: E402  (placas de cambio de voz + chat del Humano)
 FX += fx_voces.fx()
 # lo que la voz manda VER: «avisa con un temblor de pantalla» (revisión antes del render, 3-dic)
 FX += [dict(tipo="temblor", en=("El rugido asusta a toda", .1), amp=16, dur=.7),
@@ -644,7 +643,6 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="NADIE LAS HA JUGADO", en="y nadie las ha jugado", dur=2.8, tam=110, color="rojo", y=.16),
     dict(texto="NO SE COMPRA", en="un amuleto que no se compra", dur=2.6, tam=120, color="rojo", y=.16),
     dict(texto="PRISIÓN DE VORD'ANAAR", en="la Prisión de Vord'anaar", dur=3.0, tam=100, color="amarillo", y=.16),
-    dict(texto="ASÍ SUENA HOY", en="ahora esa voz lee el", dur=2.9, tam=120, color="rojo", y=.16),
     dict(texto="PISTA, NO HECHO", en="así que tómalo como pista", dur=2.6, tam=110, color="amarillo", y=.16),
     dict(texto="SORPRESA", en="se va a llevar una sorpresa", dur=2.4, tam=150, color="rojo", y=.16),
     dict(texto="NO SE ABRE SOLA", en="Y no se abre sola", dur=2.6, tam=120, color="rojo", y=.16),
@@ -672,7 +670,7 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="+25 %", en="curan un veinticinco por ciento", dur=2.6, tam=160, color="amarillo", y=.16),
     dict(texto="+20 % EXTERIORES", en="pegan un veinte por ciento", dur=2.6, tam=120, color="rojo", y=.16),
     dict(texto="+10 % MAZMORRAS 50+", en="un diez por ciento más", dur=2.6, tam=110, color="rojo", y=.16),
-    dict(texto="OBRIGADO", en="Obrigado a los dos", dur=2.4, tam=150, color="amarillo", y=.16),
+    dict(texto="OBRIGADO", en="Gracias a los dos", dur=2.4, tam=150, color="amarillo", y=.16),
     dict(texto="SE LO ESTÁ INVENTANDO", en="se lo está inventando", dur=2.4, tam=110, color="rojo", y=.16),
     dict(texto="NO EN 45 SEGUNDOS", en="en cuarenta y cinco segundos", dur=2.4, tam=110, color="amarillo", y=.16),
     dict(texto="TODOS SE LEEN", en="Todos los comentarios se leen", dur=2.6, tam=130, color="amarillo", y=.16),
@@ -687,9 +685,6 @@ SFX = {
     "ony_lava": ("Lava erupting from cracks in a rocky cave floor, bubbling hiss and fiery bursts", 3),
 }
 PISTAS = [
-    # §R17 (lo que la voz describe se OYE): la base de Microsoft retirada lee la misma frase con fonética francesa
-    # (edge-tts fr-FR-RemyMultilingualNeural, 3-dic; Whisper: fr 0,81). voz/final/voces_1.wav calla desde «ahora».
-    dict(sfx="voz_francesa", en=("ahora esa voz lee", -.02), vol=1.0, voz=True),
     dict(sfx="ony_huevos", en="hay huevos que se abren", vol=.45),
     dict(sfx="ony_aliento", en=("Lo anuncia, y cruza la", 1.31), vol=.5),
     # 3-dic (revisar-master #1/#8): rugido y lava en su pausa (o_fasesb "pausas"), a nivel de voz y con la música agachada

@@ -1084,10 +1084,9 @@ tLa = min(w["s"] for w in FR["o_alianza1_0"]["words"] if _n(w["w"]) == "la" and 
 tLim, tQui, tDie = W("o_alianza1_1", "limpiar"), W("o_alianza1_1", "quince"), W("o_alianza1_1", "diez")
 tCua, tUn, tDco = W("o_alianza1_1", "cuatro"), W("o_alianza1_1", "un"), W("o_alianza1_1", "draco")
 tVue, tCer = W("o_alianza1_1", "Vuelo"), W("o_alianza1_1", "cerca")
-tCmn, tCad = W("relevo_6_0", "camina"), W("relevo_6_0", "cadena")
-tQue, tYo = W("relevo_6_0", "Que"), W("relevo_6_0", "Yo")
-tCla, tTu, tApa = W("relevo_6_1", "Claro"), W("relevo_6_1", "Tu"), W("relevo_6_1", "apareces")
-tBue, tSeg, tAli2 = W("relevo_6_1", "Bueno"), W("relevo_6_1", "seguimos"), W("relevo_6_1", "Alianza")
+# 5-dic: el relevo 6 (la cadena, las huellas y la Piedra de hogar) salió con el cambio a 2 voces: o_alianza1b sigue a 2,5 s
+tAli2 = F("o_alianza1b_0") - .05                     # la bandera de la Vigilia vuelve a subir al entrar la frase siguiente
+tCmn = tAli2 - .35                                    # se acaba la noche de la Vigilia
 tRar, tSeis = W("o_alianza1b_0", "raro"), W("o_alianza1b_0", "seis")
 tIda, tVta, tEnt = W("o_alianza1b_0", "ida"), W("o_alianza1b_0", "vuelta"), W("o_alianza1b_0", "entre")
 tMag, tSo, tVil = W("o_alianza1b_0", "Magistrado"), W("o_alianza1b_0", "Solomon"), W("o_alianza1b_0", "Villa")
@@ -1151,32 +1150,13 @@ capas += [dict(tipo="modelo", gltf=DRAGON, u=.60, v=.53, dy=6.5, alto=3.4, anim=
                        [tCer + .3, .69, .70], [tCer + 1.3, .645, .672], [tBaja + .6, .585, .60]]),
           # «El Vuelo Negro está demasiado cerca»: la Cumbre de Roca Negra se enciende y su flecha cae sobre la Vigilia
           dict(tipo="sello", u=CUMBRE[0], v=CUMBRE[1], radio=3.0, color="#ff4a2a", t0=tVue - .1, dur=.9, gira=5, haz=9,
-               op=[[tBaja + .8, 1], [tCmn - .2, 0]]),
+               op=[[tBaja + .3, 1], [tBaja + .8, 0]]),
           flecha(CUMBRE, VM, tVue + .5, ROJO, dur=1.1, ancho=1.3, arco=4.5, curva=.12, borde="#3b0b06", brillo="#ff8a6a",
                  op=[[tBaja, 1], [tBaja + .6, 0]]),
           # «demasiado cerca»: la flecha cae y la Vigilia queda marcada con un anillo rojo de alarma, al pie de la bandera
           dict(tipo="sello", u=VM[0], v=VM[1], radio=1.8, color="#ff4a2a", t0=tCer + .3, dur=.5, gira=-5, semilla=31,
                op=[[tBaja - .3, 1], [tBaja, 0]])]
-# ---------------------------------------------------------------- 2 · relevo: la cadena, las huellas y la Piedra de hogar
-# «camina mucho: es una cadena» → la cadena entera se dibuja enredada (ida y vuelta, Kalimdor y de vuelta a la Cumbre);
-# acaba en «cadena» (+ .25 s) y la cámara se queda en el plano general hasta «Que»
-CADENA = [VM, VL, [.42, .79], CASTILLO, [.42, .835], VL, [.665, .79], VM, [.665, .55], RT, PRN_UV, [.56, .52], VM, [.46, .80], ROWE,
-          CASTILLO, [.03, .64], [.035, .585], CUMBRE]
-capas += [dict(tipo="ruta", ruta=CADENA, t0=tCmn - .1, dur=tCad - tCmn + .35, color="#ffe6a8", borde="#4a2a0a", ancho=.42,
-               guion=1.0, hueco=.6, dy=.1, op=[[tQue + .2, 1], [tQue + .8, .4], [tSeg, .4], [tSeg + .8, 0]])]
-# «Que la camine el nuevo» → huellas de la Vigilia hacia Villa del Lago… «Yo no camino» → se detienen a medio camino
-H55 = [round(VM[0] + (VL[0] - VM[0]) * .55, 4), round(VM[1] + (VL[1] - VM[1]) * .55, 4)]
-capas += [dict(tipo="huellas", ruta=[VM, H55], t0=tQue - .05, dur=tYo - tQue + .1, paso=.85, tam=.8, lado=.3, color="#2a1a0e",
-               op=[[tSeg, 1], [tSeg + .8, 0]], estrella=True)]                                      # ★
-# «Yo no camino… Claro, Profeta: tú solo apareces» → donde se paran las huellas sale la barra de lanzamiento de la Piedra de
-# hogar (ícono y nombre del juego), se llena con la voz y en «apareces» destella en verde; en Villa del Lago, el destello de
-# llegada (resplandor, onda y chispas que suben girando; sin runas ni columna)
-capas += [dict(tipo="lanzamiento", u=H55[0] - .004, v=H55[1] + .004, dy=1.7, ancho=5.2, texto="Piedra de hogar", icono=PIEDRA_HOGAR,
-               t0=tYo + .45, dur=tApa - tYo - .45, t1=tApa + .75, estrella=True),                    # ★
-          dict(tipo="lanzamiento", modo="llegada", u=VL[0], v=VL[1], t0=tApa, color="#9fdcff", semilla=7, ancla="llegada"),
-          dict(tipo="luz", xyz=[round((VL[0] - .5) * 100, 2), 2.2, round((VL[1] - .5) * 56.25, 2)], color="#bfe6ff", dist=10, decae=1.5,
-               intensidad=[[tApa - .05, 0], [tApa + .15, 22], [tApa + 1.4, 0]]),
-          polvo(tApa, .5, u=VL[0], v=VL[1], radio=.02, n=40, trozos=0, tam=1.1, vel=1.4, sube=1.6, color="#bfe8ff", semilla=23),
+capas += [
           # «lo raro»: se marcan los dos extremos del ir y venir (anillos dorados, sin columna)
           dict(tipo="sello", u=VL[0], v=VL[1], radio=1.5, color=ORO, t0=tRar - .1, dur=.6, gira=3, semilla=8,
                op=[[tSo - .3, 1], [tSo + .3, 0]]),
@@ -1187,7 +1167,7 @@ capas += [dict(tipo="lanzamiento", u=H55[0] - .004, v=H55[1] + .004, dy=1.7, anc
           # «ida y vuelta»: misma curva en los dos sentidos = un lazo
           flecha(VL, CASTILLO, tIda - .1, AZUL, dur=.9, ancho=1.4, arco=4, curva=.16, op=[[tSo, 1], [tSo + .6, 0]]),
           flecha(CASTILLO, VL, tVta - .05, "#7fa0ff", dur=.9, ancho=1.4, arco=4, curva=.16, op=[[tSo, 1], [tSo + .6, 0]])]
-# «Bueno, seguimos con la Alianza» → la bandera de la Vigilia, que se hundió con la losa, vuelve a subir: la cadena sigue
+# «Y lo raro…» → la bandera de la Vigilia, que se hundió con la losa, vuelve a subir: la cadena sigue
 capas += bandera(tAli2 - .1, VM, AZUL, "leon", alto=3.2, giro=10)
 # ---------------------------------------------------------------- 3 · Solomon ⇄ Bolvar: Crestagrana y Elwynn en su losa
 capas += ZONA(RS, "crestagrana", [(tMag - .2, tAdi)], puntos=[VL, SOL, *CERCO])
@@ -1253,12 +1233,6 @@ cam = [dict(t=g0, u=.47, v=.64, dist=82, incl=60, giro=-6),                # el 
        dict(t=tDco + .4, u=.68, v=.635, dist=31, incl=46, giro=18),
        dict(t=tVue + .6, u=.585, v=.565, dist=50, incl=54, giro=6),         # la Cumbre de Roca Negra y la Vigilia
        dict(t=tBaja + .4, u=.57, v=.58, dist=56, incl=56, giro=2),
-       dict(t=tCad, u=.43, v=.63, dist=84, incl=62, giro=0),               # la cadena entera
-       dict(t=tQue, u=.46, v=.65, dist=78, incl=61, giro=-2),               # se queda en el general: la cadena completa
-       dict(t=tQue + .9, u=.66, v=.75, dist=38, incl=52, giro=-8),          # las huellas
-       dict(t=tYo + .5, u=.652, v=.79, dist=32, incl=50, giro=-12),         # se paran: sale la barra de la Piedra de hogar
-       dict(t=tTu, u=.632, v=.835, dist=31, incl=53, giro=-14),
-       dict(t=tApa + .3, u=.618, v=.862, dist=29, incl=55, giro=-16),       # la barra destella y llega a Villa del Lago
        dict(t=tAli2, u=.5, v=.82, dist=48, incl=58, giro=-8),
        dict(t=tSeis, u=.43, v=.80, dist=58, incl=58, giro=-4),
        dict(t=tVta + .2, u=.42, v=.805, dist=56, incl=57, giro=-2),
@@ -1287,15 +1261,12 @@ cam = [dict(t=g0, u=.47, v=.64, dist=82, incl=60, giro=-6),                # el 
        dict(t=tSab + .3, u=.612, v=.458, dist=25, incl=48, giro=-2),
        dict(t=g1, u=.59, v=.452, dist=29, incl=50, giro=6)]
 tomaK5("K5_alianza_este", g0, g1, capas, cam, focoRango=.22, sol=[-40, 80, 30],
-       desenfoque=[[g0, 4], [tVig, 7], [tVue, 7], [tVue + 1, 5], [tBaja + .5, 4], [tQue, 4], [tQue + .9, 7], [tApa + 1, 7],
+       desenfoque=[[g0, 4], [tVig, 7], [tVue, 7], [tVue + 1, 5], [tBaja + .5, 4],
                    [tAli2, 5], [tSW, 5], [tSo2, 7], [tAse, 8.5], [tParte + .3, 5], [tLlega + .1, 7], [tAdi, 8], [tCal, 9],
                    [tFin + .2, 5], [tMax, 8], [g1, 8]],
        noche=[[tVig - .5, 0], [tVig + 1.5, .22], [tBaja, .22], [tCmn, 0], [tAdi - .3, 0], [tQuien + .4, .14], [tFin - .2, .14],
               [tFin + .6, 0], [tJoh, 0], [tCue + .3, .28], [g1, .3]],
        estrella=["«La amenaza de los dragonantes» → el rastreador de la misión se llena línea a línea con la voz → principio 4",
-                 "«Yo no camino» → las huellas se detienen a medio camino → principio 2",
-                 "«Tú solo apareces» → la barra de lanzamiento de la Piedra de hogar se llena con la voz y destella en Villa del "
-                 "Lago → principio 4",
                  "«Ardientes» → la losa sube con brillo de brasa y suelta brasas → principio 2",
                  "«bajo asedio» → una empalizada de estacas brota alrededor de Villa del Lago y enciende sus antorchas → principio 2",
                  "«Adivina quién está al lado» → placa de nombre del juego sin nombre que en «Lady Prestor» se reescribe → principio 6",
@@ -1889,10 +1860,7 @@ tDes, tSi, tFe = W("o_horda_5", "Desolace"), W("o_horda_5", "Sierra"), W("o_hord
 tTe, tMy = W("o_horda_6", "testimonio"), W("o_horda_6", "Myranda")
 tTi, tPes, tOe = W("o_horda_6", "Tierras"), W("o_horda_6", "Peste"), W("o_horda_6", "Oeste")
 tIl, tPi, tVe = W("o_horda_6", "Ilusiones"), W("o_horda_6", "pide"), W("o_horda_6", "veinte")
-tPu, tCu = W("relevo_8_0", "prueba"), W("relevo_8_0", "cuatro")
-tPr, tTa = W("relevo_8_0", "Profeta"), W("relevo_8_0", "tamano")
-tEs, tRe = W("relevo_8_1", "escuchan"), W("relevo_8_1", "respeto")
-tCr, tMa = W("relevo_8_1", "craneos"), W("relevo_8_1", "mas")
+tFinOjos = E("o_horda_6")           # 5-dic: el relevo 8 (prueba de los cráneos con 4 ojos de dragón) salió con las 2 voces
 tOj, tDi = W("o_hordab_0", "ojos"), W("o_hordab_0", "disfraz")
 tAm, tDr = W("o_hordab_0", "Amuleto"), W("o_hordab_0", "Draconica")
 tDz, tMar, tBr = W("o_hordab_0", "disfraz", 1), W("o_hordab_0", "Marjal"), W("o_hordab_0", "Brasaliza")
@@ -2023,22 +1991,10 @@ capas += [_letrero(tPes + .1, tIl, [.8794, .2302], "TIERRAS DE LA PESTE DEL OEST
           # ★ «veinte ojos de dragauro negro»: el contador de la misión hecho objeto (ojos como el ícono del objeto)
           dict(tipo="ojos", forma="globo", u=CAL[0], v=CAL[1], n=20, radio=1.9, alto=1.5, tam=.42, color="#c8641e", semilla=8,
                t0=tVe, cada=round((E("o_horda_6") - .2 - tVe) / 20, 3),
-               contador="Ojo de dragauro negro", contadorT0=L(tPi), contadorT1=L(tPu - .45), contadorPx=32,
+               contador="Ojo de dragauro negro", contadorT0=L(tPi), contadorT1=L(tFinOjos - .1), contadorPx=32,
                caldero=.5, t0caldero=L(tOe + .1), burbujas="#a8ff7a",
-               mira=L(tEs), reverencia=[L(tRe)], parpadeo=[L(tMa), L(tMa + .38)], caen=L(tOj),
+               mira=L(tFinOjos + .25), parpadeo=[L(tFinOjos + .7)], caen=L(tOj),
                op=[[tMar - .3, 1], [tMar + .3, 0]], estrella=True),
-          _letrero(tPu - .1, tPr - .1, CAL, "LA PRUEBA DE LOS CRÁNEOS", "cuatro dragones", dy=4.6, px=26),   # por encima del corro de dragones
-          # ★ «cuatro dragones»: cuatro ojos de dragón de los cuatro vuelos, en un corro más alto; «de tu tamaño» → se hinchan
-          dict(tipo="ojos", forma="dragon", u=CAL[0], v=CAL[1], n=4, radio=1.05, alto=2.55, tam=.6, colores=VUELOS, semilla=31,
-               t0=tCu - .1, cada=.12, t0giro=L(tCu),
-               crece=[[L(tTa - .1), 1], [L(tTa + .3), 1.8], [L(tEs - .7), 1.8], [L(tEs - .2), 1.2]],
-               mira=L(tEs), reverencia=[L(tRe)], op=[[tCr - .12, 1], [tCr + .02, 0]], estrella=True),
-          dict(tipo="nova", u=CAL[0], v=CAL[1], radio=2.4, t0=tTa - .05, t1=tTa + .9, cada=1.6, color="#ffc65a"),   # «tamaño»
-          # ★ «Sus cráneos, todavía más»: en el MISMO sitio, cada ojo de dragón se vuelve su cráneo (ícono real del objeto)
-          dict(tipo="ojos", forma="icono", imagen=f"{R}/pegatinas/o_craneo_aruspice.png", u=CAL[0], v=CAL[1], n=4, radio=1.05,
-               alto=2.55, tam=.6, semilla=31, t0=tCr - .1, cada=0, t0giro=L(tCu), crece=1.2, mira=L(tEs), reverencia=[L(tMa)],
-               op=[[tMa + 1.3, 1], [tMa + 1.8, 0]], estrella=True),
-          polvo(tMa + 1.9, .9, u=CAL[0], v=CAL[1], radio=.004, n=30, trozos=0, tam=.45, vel=.5, sube=1.3, color="#9bff6a", semilla=16),
           dict(tipo="nova", u=CAL[0], v=CAL[1], radio=2.6, t0=tOj + .75, t1=tOj + 1.8, cada=1.6, color=MORADO),        # los ojos al caldero
           # disfraz: polvo morado, el sello del Amuleto bajo el orco (aro morado, el modelo sin tinte: U10), ruge y se va corriendo
           polvo(tDi, 1.0, u=ORCO_P[0], v=ORCO_P[1], radio=.01, n=70, trozos=0, tam=.9, vel=1.2, sube=1.6, color="#b58cff", semilla=17),
@@ -2076,11 +2032,6 @@ cam = [dict(t=g0, u=ORG[0] + .006, v=ORG[1] + .018, dist=24, incl=54, giro=-12),
        dict(t=tOe, u=CAL[0] - .004, v=CAL[1] - .01, dist=30, incl=56, giro=-8),            # sube la Peste
        dict(t=tIl, u=CAL[0] - .005, v=CAL[1], dist=20, incl=50, giro=4, sobre=.8),                    # caldero y orco
        dict(t=tVe + 1.0, u=CAL[0] - .003, v=CAL[1] + .002, dist=15, incl=47, giro=12, sobre=1.7),     # los 20 ojos y su contador
-       dict(t=tCu, u=CAL[0] - .002, v=CAL[1] + .002, dist=17, incl=49, giro=7, sobre=2.0),            # los cuatro ojos de dragón
-       dict(t=tTa + .3, u=CAL[0] - .001, v=CAL[1] + .002, dist=19, incl=50, giro=2, sobre=2.3),       # se hinchan: un paso atrás
-       dict(t=tEs - .2, u=CAL[0] - .001, v=CAL[1] + .003, dist=16, incl=48, giro=-3, sobre=2.1),      # miran a cámara
-       dict(t=tRe + .5, u=CAL[0], v=CAL[1] + .004, dist=14, incl=46, giro=-6, sobre=1.9),              # reverencia
-       dict(t=tMa + .4, u=CAL[0], v=CAL[1] + .004, dist=13, incl=45, giro=-10, sobre=2.1),            # cráneos; parpadean
        dict(t=tOj, u=CAL[0] - .003, v=CAL[1] + .003, dist=16, incl=48, giro=-14, sobre=1.2),          # caen al caldero
        dict(t=tAm, u=ORCO_P[0] + .004, v=ORCO_P[1] + .002, dist=12, incl=46, giro=8, sobre=.9),      # el orco disfrazado
        dict(t=tDz, u=ORCO_P[0], v=ORCO_P[1], dist=16, incl=50, giro=2, sobre=.9),
@@ -2092,8 +2043,7 @@ toma("K8_horda_mundo", g0, g1, capas, cam, sol=[-40, 80, 30], desenfoque=7, foco
      noche=[[tTi, 0], [tIl, .28], [tMar - .2, .28], [tMar + .8, 0]],
      estrella=["«Lo que trae el viento» → tres ráfagas de viento entran del mar y barren Orgrimmar → principio 1 (el sustantivo concreto se vuelve objeto)",
                "«veinte ojos de dragauro negro» → el contador de la misión hecho objeto: 20 ojos, como el ícono del objeto, brotan en corro alrededor del caldero con su línea de misión k/20 hasta 20/20 → principio 4 (la interfaz del juego como prueba)",
-               "«cuatro dragones… de tu tamaño» → cuatro ojos de dragón (azul, verde, bronce y rojo) se abren sobre el corro y en «tamaño» se hinchan con un golpe de luz → principio 1 (el sustantivo concreto se vuelve objeto)",
-               "«Sus cráneos, todavía más» → en su mismo sitio cada ojo de dragón se vuelve su cráneo (el ícono real del objeto) y vuelve a inclinarse → principio 5 (lo nuevo nace de lo viejo, en su sitio)"],
+               "«Con esos ojos» → los 20 ojos miran a cámara, parpadean y caen en espiral al caldero → principio 5 (lo nuevo nace de lo viejo, en su sitio)"],
      anclas=dict(orgrimmar=[*ORG, 4.0], desolace=[*DESO_L, 4.5], rexxar=[*MEET, 2.5], caldero=[*CAL, 3.0],
                  brasaliza=[*DR, 5.0]))
 

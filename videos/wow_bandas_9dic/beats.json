@@ -2,1671 +2,1447 @@
  {
   "id": "scene-001",
   "t0": 0.0,
-  "t1": 9.687,
+  "t1": 11.293,
   "tipo": "video",
   "texto": "El nueve de diciembre, World of Warcraft Forever abre tres bandas el mismo día. Una para diez jugadores, una para veinte, y una para cuarenta.",
   "clip_s": 8
  },
  {
   "id": "scene-002",
-  "t0": 9.687,
-  "t1": 16.552,
+  "t0": 11.293,
+  "t1": 19.116,
   "tipo": "video",
   "texto": "Dos de ellas son nuevas, y nadie las ha jugado: no estuvieron en la beta, ni están en el reino de pruebas.",
   "clip_s": 8
  },
  {
   "id": "scene-003",
-  "t0": 16.552,
-  "t1": 25.505,
+  "t0": 19.116,
+  "t1": 30.022,
   "tipo": "video",
   "texto": "La tercera es la dragona que todo veterano recuerda: Onyxia. Y para verla, cada uno de los cuarenta necesita un amuleto que no se compra.",
   "clip_s": 8
  },
  {
   "id": "scene-004",
-  "t0": 25.505,
-  "t1": 35.09,
+  "t0": 30.022,
+  "t1": 41.624,
   "tipo": "video",
   "texto": "En una de las nuevas hay una puerta que muy pocos van a cruzar la primera semana. Y en los archivos del juego aparece un nombre que no está en ninguna lista de jefes.",
   "clip_s": 8
  },
  {
   "id": "scene-005",
-  "t0": 35.09,
-  "t1": 45.134,
+  "t0": 41.624,
+  "t1": 53.595,
   "tipo": "video",
   "texto": "Así que hoy te llevo a las tres, en el mapa: dónde está cada entrada, cómo llegas, qué necesitas antes de entrar, y cómo prepararte para la primera noche.",
   "clip_s": 8
  },
  {
   "id": "scene-006",
-  "t0": 45.134,
-  "t1": 52.93,
+  "t0": 53.595,
+  "t1": 62.734,
   "tipo": "video",
   "texto": "Vamos de la más pequeña a la más grande. Y la de cuarenta tiene una cadena de misiones que deja a medio grupo afuera.",
   "clip_s": 8
  },
  {
   "id": "scene-007",
-  "t0": 52.93,
-  "t1": 62.259,
+  "t0": 62.734,
+  "t1": 73.206,
   "tipo": "video",
   "texto": "Primera banda: las Cavernas del Túmulo. Diez jugadores y ocho jefes. Es la primera banda de diez que tiene World of Warcraft Forever.",
   "clip_s": 8
  },
  {
   "id": "scene-008",
-  "t0": 62.259,
-  "t1": 68.679,
+  "t0": 73.206,
+  "t1": 80.866,
   "tipo": "video",
   "texto": "Están debajo del Monte Hyjal, en el norte de Kalimdor. Y tienen algo que ninguna otra banda del juego tiene:",
   "clip_s": 8
  },
  {
   "id": "scene-009",
-  "t0": 68.679,
-  "t1": 79.119,
+  "t0": 80.866,
+  "t1": 92.151,
   "tipo": "video",
   "texto": "tres entradas. Una, desde el propio Monte Hyjal. Otra, desde Cuna del Invierno, la tierra nevada que queda al noreste de la montaña.",
   "clip_s": 8
  },
  {
   "id": "scene-010",
-  "t0": 79.119,
-  "t1": 88.837,
+  "t0": 92.151,
+  "t1": 102.944,
   "tipo": "video",
   "texto": "Y la tercera, desde Bastión Faucenegra, la mazmorra de los furbolgs en el norte de Azshara. Una de las puertas a la banda está detrás de su último jefe.",
   "clip_s": 8
  },
  {
   "id": "scene-011",
-  "t0": 88.837,
-  "t1": 96.578,
+  "t0": 102.944,
+  "t1": 111.813,
   "tipo": "video",
   "texto": "Y Faucenegra no es una mazmorra pequeña: según sus creadores, ocupa más terreno que las Profundidades de Roca Negra.",
   "clip_s": 8
  },
  {
   "id": "scene-012",
-  "t0": 96.578,
-  "t1": 103.218,
+  "t0": 111.813,
+  "t1": 118.893,
   "tipo": "video",
   "texto": "Lo bueno: las Cavernas no piden sintonización. Llegas a cualquiera de las tres puertas, con tu grupo de diez,",
   "clip_s": 8
  },
  {
   "id": "scene-013",
-  "t0": 103.218,
-  "t1": 114.898,
+  "t0": 118.893,
+  "t1": 132.002,
   "tipo": "video",
-  "texto": "y entras. Y no es una cueva cualquiera. Ahí abajo estuvo encerrado Illidan Tempestira durante diez mil años.",
+  "texto": "y entras. Y ojo, que esto no es una cueva cualquiera. Ahí abajo estuvo encerrado Illidan Tempestira durante diez mil años.",
   "clip_s": 8
  },
  {
   "id": "scene-014",
-  "t0": 114.898,
-  "t1": 122.986,
+  "t0": 132.002,
+  "t1": 141.453,
   "tipo": "video",
   "texto": "Malfurion encerró a su propio hermano después de la Guerra de los Ancestros, por crear un nuevo Pozo de la Eternidad en la cima del Hyjal.",
   "clip_s": 8
  },
  {
   "id": "scene-015",
-  "t0": 122.986,
-  "t1": 128.796,
+  "t0": 141.453,
+  "t1": 147.903,
   "tipo": "video",
   "texto": "Y lo dejó al cuidado de Maiev y de sus carceleras. Si jugaste Warcraft tres, ya bajaste aquí:",
   "clip_s": 8
  },
  {
   "id": "scene-016",
-  "t0": 128.796,
-  "t1": 137.933,
+  "t0": 147.903,
+  "t1": 157.802,
   "tipo": "video",
   "texto": "la banda está inspirada en la misión Hermanos de sangre. La de sacar a Illidan de su celda. Por eso el corazón de la banda tiene nombre propio:",
   "clip_s": 8
  },
  {
   "id": "scene-017",
-  "t0": 137.933,
-  "t1": 145.661,
+  "t0": 157.802,
+  "t1": 166.813,
   "tipo": "video",
   "texto": "la Prisión de Vord'anaar. Y los guardianes de esa red de prisiones bajo tierra siguen ahí. Se llaman los Vigías,",
   "clip_s": 8
  },
  {
   "id": "scene-018",
-  "t0": 145.661,
-  "t1": 154.849,
+  "t0": 166.813,
+  "t1": 177.484,
   "tipo": "video",
   "texto": "son carceleros de los elfos de la noche, y su trabajo es que nada se escape. De ellos depende la llave de la mitad de esta banda. Pero primero,",
   "clip_s": 8
  },
  {
   "id": "scene-019",
-  "t0": 154.849,
-  "t1": 161.81,
+  "t0": 177.484,
+  "t1": 180.55,
   "tipo": "video",
-  "texto": "los jefes. Y si la voz te suena un poco distinta hoy, no es tu imaginación.",
+  "texto": "los jefes.",
   "clip_s": 8
- },
- {
-  "id": "scene-020",
-  "t0": 161.81,
-  "t1": 171.093,
-  "tipo": "video",
-  "texto": "La voz de siempre tuvo un problema que no fue culpa de nadie aquí. Se hacía con un programa que partía de una voz de Microsoft. Y Microsoft la retiró:",
-  "clip_s": 8
- },
- {
-  "id": "scene-021",
-  "t0": 171.093,
-  "t1": 180.526,
-  "tipo": "video",
-  "texto": "ahora esa voz lee el español con acento francés. Así que hay tres opciones, y tú decides cuál se queda. La primera soy yo: Remy,",
-  "clip_s": 8
- },
- {
-  "id": "scene-022",
-  "t0": 180.526,
-  "t1": 190.206,
-  "tipo": "video",
-  "texto": "el mismo de siempre, pero hecho de nuevo en ElevenLabs. Y yo soy la segunda opción: Remy en el programa de siempre, pero sobre una voz mexicana.",
-  "clip_s": 8
- },
- {
-  "id": "scene-023",
-  "t0": 190.206,
-  "t1": 198.174,
-  "tipo": "video",
-  "texto": "Me parezco más a la de antes, aunque no soy igual. Y la tercera soy yo, el Profeta. Más grave,",
-  "clip_s": 8
- },
- {
-  "id": "scene-024",
-  "t0": 198.174,
-  "t1": 204.377,
-  "tipo": "video",
-  "texto": "más profundo, y sin ninguna prisa. Elegir no es difícil.",
-  "clip_s": 8
- },
- {
-  "id": "scene-025",
-  "t0": 204.377,
-  "t1": 215.116,
-  "tipo": "video",
-  "texto": "Y para que compares, hoy las tres narramos este video por turnos. Vota en los comentarios: uno, dos o tres. La que gane narra el siguiente.",
-  "clip_s": 8
- },
- {
-  "id": "scene-301",
-  "t0": 215.116,
-  "t1": 221.309,
-  "tipo": "video",
-  "clip_s": 7,
-  "texto": "Ya sé que les da pereza, y que no les gusta para nada elegir una voz nueva."
- },
- {
-  "id": "scene-302",
-  "t0": 221.309,
-  "t1": 224.979,
-  "tipo": "video",
-  "clip_s": 4,
-  "texto": "Pero nos quitaron la voz original, y después de secarnos las lágrimas,"
  },
  {
   "id": "scene-303",
-  "t0": 224.979,
-  "t1": 232.771,
+  "t0": 180.55,
+  "t1": 192.931,
   "tipo": "video",
   "clip_s": 8,
-  "texto": "toca elegir una de las opciones. La que gane la votación se queda. Y esto solo pasa en este video."
- },
- {
-  "id": "scene-026",
-  "t0": 232.771,
-  "t1": 241.158,
-  "tipo": "video",
-  "texto": "Y para que puedas comparar, el veterano abre con los jefes. Todo tuyo, Remy de siempre. Gracias, Remy nuevo.",
-  "clip_s": 8
- },
- {
-  "id": "scene-027",
-  "t0": 241.158,
-  "t1": 247.7,
-  "tipo": "video",
-  "texto": "Yo llevo años diciendo nombres de jefes en este canal, así que esto es como volver a casa.",
-  "clip_s": 8
- },
- {
-  "id": "scene-304",
-  "t0": 247.7,
-  "t1": 253.05,
-  "tipo": "video",
-  "clip_s": 6,
-  "texto": "No, no, no, espérate tantito. ¿Esa es la voz de siempre?"
- },
- {
-  "id": "scene-305",
-  "t0": 253.05,
-  "t1": 257.47,
-  "tipo": "video",
-  "clip_s": 5,
-  "texto": "Suena a GPS con gripa leyendo el directorio telefónico."
- },
- {
-  "id": "scene-306",
-  "t0": 257.47,
-  "t1": 263.49,
-  "tipo": "video",
-  "clip_s": 7,
-  "texto": "Mira, mejor hablo yo por ti: aquí la gente vino a oír jefes, no un contestador descompuesto."
- },
- {
-  "id": "scene-307",
-  "t0": 263.49,
-  "t1": 270.192,
-  "tipo": "video",
-  "clip_s": 7,
-  "texto": "Mucho gusto, soy Oliver. Y desde aquí, sigo yo."
- },
- {
-  "id": "scene-028",
-  "t0": 270.192,
-  "t1": 280.705,
-  "tipo": "video",
-  "texto": "Los ocho jefes, con el nombre que usa el juego en español. Aullahelada, Khalith la Hiladora de pavor, Amethrax, y Ravus y Darlissa, que van en pareja.",
-  "clip_s": 8
+  "texto": "Los ocho jefes, con el nombre que usa el juego en español. Aullahelada, Khalith la Hiladora de pavor, Amethrax, y Ravus y Darlissa, que van en pareja."
  },
  {
   "id": "scene-029",
-  "t0": 280.705,
-  "t1": 290.313,
+  "t0": 192.931,
+  "t1": 203.352,
   "tipo": "video",
   "texto": "Luego, el Anciano Zarpanudo, el Pozo de lamento, Del'lynar Xilocanto, y Sonya Santoscuro. Y hay una pista de quién cierra la banda.",
   "clip_s": 8
  },
  {
   "id": "scene-030",
-  "t0": 290.313,
-  "t1": 296.66,
+  "t0": 203.352,
+  "t1": 210.88,
   "tipo": "video",
   "texto": "De las Cavernas, el juego solo lleva la cuenta de muertes de una jefa: Sonya Santoscuro.",
   "clip_s": 8
  },
  {
   "id": "scene-031",
-  "t0": 296.66,
-  "t1": 307.735,
+  "t0": 210.88,
+  "t1": 223.193,
   "tipo": "video",
   "texto": "Esa estadística suele guardarse para el jefe final. Blizzard no lo ha confirmado, así que tómalo como pista, no como hecho. De sus peleas no se sabe nada más.",
   "clip_s": 8
  },
  {
   "id": "scene-032",
-  "t0": 307.735,
-  "t1": 316.417,
+  "t0": 223.193,
+  "t1": 232.915,
   "tipo": "video",
   "texto": "Nadie ha visto estas bandas por dentro todavía. Lo que sí dijeron sus creadores es la dificultad: un poco más dura que el Núcleo de Magma,",
   "clip_s": 8
  },
  {
   "id": "scene-033",
-  "t0": 316.417,
-  "t1": 322.93,
+  "t0": 232.915,
+  "t1": 240.43,
   "tipo": "video",
   "texto": "más cerca de la Guarida Alanegra. Y el que llegue confiado, se va a llevar una sorpresa.",
   "clip_s": 8
  },
  {
   "id": "scene-034",
-  "t0": 322.93,
-  "t1": 332.472,
+  "t0": 240.43,
+  "t1": 251.56,
   "tipo": "video",
   "texto": "Y aquí está el truco de esta banda. Cerca de la entrada hay una puerta enorme que lleva a la parte más profunda de la prisión. Y no se abre sola.",
   "clip_s": 8
  },
  {
   "id": "scene-035",
-  "t0": 332.472,
-  "t1": 341.72,
+  "t0": 251.56,
+  "t1": 262.063,
   "tipo": "video",
   "texto": "Primero tienes que vencer a cinco jefes. Y en los datos del juego hay exactamente cinco fragmentos corruptos, cada uno con el nombre de un jefe.",
   "clip_s": 8
  },
  {
   "id": "scene-036",
-  "t0": 341.72,
-  "t1": 349.66,
+  "t0": 262.063,
+  "t1": 272.023,
   "tipo": "video",
   "texto": "Aullahelada, la Hiladora de pavor, Zarpanudo, el Pozo de lamento y Amethrax. Si los fragmentos dicen la verdad,",
   "clip_s": 8
  },
  {
   "id": "scene-037",
-  "t0": 349.66,
-  "t1": 358.343,
+  "t0": 272.023,
+  "t1": 281.836,
   "tipo": "video",
   "texto": "esos son los cinco de antes de la puerta. Los cinco fragmentos se juntan en una gema corrupta. Y esa gema se lleva a los Vigías,",
   "clip_s": 8
  },
  {
   "id": "scene-038",
-  "t0": 358.343,
-  "t1": 369.663,
+  "t0": 281.836,
+  "t1": 295.38,
   "tipo": "video",
   "texto": "a su campamento en Cuna del Invierno. Con eso, y con suficiente reputación con los Vigías, se forja el Broche de los Celadores: la llave de la Prisión de Vord'anaar.",
   "clip_s": 8
  },
  {
   "id": "scene-039",
-  "t0": 369.663,
-  "t1": 376.193,
+  "t0": 295.38,
+  "t1": 302.49,
   "tipo": "video",
   "texto": "El problema es la reputación. Hoy solo se conoce una forma de subirla: una estatuilla de búho,",
   "clip_s": 8
  },
  {
   "id": "scene-040",
-  "t0": 376.193,
-  "t1": 387.95,
+  "t0": 302.49,
+  "t1": 310.0,
   "tipo": "video",
-  "texto": "de piedra y con dos ojos de zafiro, que se encuentra dentro de las mismas Cavernas. Y ahora llega la parte de la puerta, que es la más enredada de esta banda.",
-  "clip_s": 8
- },
- {
-  "id": "scene-041",
-  "t0": 387.95,
-  "t1": 394.297,
-  "tipo": "video",
-  "texto": "Profeta, ¿sigues tú? Me animo a todo. Hablas como si una puerta pudiera detenerme.",
+  "texto": "de piedra y con dos ojos de zafiro, que se encuentra dentro de las mismas Cavernas.",
   "clip_s": 8
  },
  {
   "id": "scene-042",
-  "t0": 394.297,
-  "t1": 402.61,
+  "t0": 310.0,
+  "t1": 315.11,
   "tipo": "video",
-  "texto": "Sigamos. Y cuánta reputación pide el broche, Blizzard todavía no lo ha dicho.",
+  "texto": "Y cuánta reputación pide el broche, Blizzard todavía no lo ha dicho.",
   "clip_s": 8
  },
  {
   "id": "scene-043",
-  "t0": 402.61,
-  "t1": 412.798,
+  "t0": 315.11,
+  "t1": 325.298,
   "tipo": "video",
   "texto": "Una pieza de la misión pide Honorable, pero eso no garantiza que el broche pida lo mismo. A cambio, los Vigías venden cuatro líneas de anillos,",
   "clip_s": 8
  },
  {
   "id": "scene-044",
-  "t0": 412.798,
-  "t1": 420.876,
+  "t0": 325.298,
+  "t1": 333.376,
   "tipo": "video",
   "texto": "una por rol: para cuerpo a cuerpo y cazadores, para lanzadores, para sanadores y para tanques.",
   "clip_s": 8
  },
  {
   "id": "scene-045",
-  "t0": 420.876,
-  "t1": 431.574,
+  "t0": 333.376,
+  "t1": 344.074,
   "tipo": "video",
   "texto": "O sea: lo más probable es que la primera semana muchos grupos se queden frente a esa puerta. La reputación no se salta, se sube.",
   "clip_s": 8
  },
  {
   "id": "scene-046",
-  "t0": 431.574,
-  "t1": 438.512,
+  "t0": 344.074,
+  "t1": 351.012,
   "tipo": "video",
   "texto": "Y detrás de la puerta, ¿qué hay? Blizzard solo dice que lo tendrá que descubrir cada grupo.",
   "clip_s": 8
  },
  {
   "id": "scene-047",
-  "t0": 438.512,
-  "t1": 446.072,
+  "t0": 351.012,
+  "t1": 358.572,
   "tipo": "video",
   "texto": "Pero en los archivos del juego hay un nombre que no aparece en la lista de los ocho: Umbrinoth. Un demonio,",
   "clip_s": 8
  },
  {
   "id": "scene-048",
-  "t0": 446.072,
-  "t1": 455.197,
+  "t0": 358.572,
+  "t1": 367.697,
   "tipo": "video",
   "texto": "con dos colmillos que hacen daño de Sombrallama. Sus creadores ya dijeron que habrá jefes ocultos. Si Umbrinoth es uno de ellos,",
   "clip_s": 8
  },
  {
   "id": "scene-049",
-  "t0": 455.197,
-  "t1": 462.93,
+  "t0": 367.697,
+  "t1": 375.43,
   "tipo": "video",
   "texto": "nadie lo sabe todavía. Tómalo como rumor, y guárdalo.",
   "clip_s": 8
  },
  {
   "id": "scene-050",
-  "t0": 462.93,
-  "t1": 473.884,
+  "t0": 375.43,
+  "t1": 386.384,
   "tipo": "video",
   "texto": "Y antes de subir a la cima del Hyjal, algo que ningún mapa te enseña: cómo jugar tu clase dentro de una banda. Para eso existe el patrocinador de hoy.",
   "clip_s": 8
  },
  {
   "id": "scene-051",
-  "t0": 473.884,
-  "t1": 480.045,
+  "t0": 386.384,
+  "t1": 392.545,
   "tipo": "video",
   "texto": "Este video lo patrocina Overgear, con su coaching para World of Warcraft Forever.",
   "clip_s": 8
  },
  {
   "id": "scene-052",
-  "t0": 480.045,
-  "t1": 487.716,
+  "t0": 392.545,
+  "t1": 400.216,
   "tipo": "video",
   "texto": "Son sesiones individuales por horas, por voz o por texto. Y juegas tú con tu personaje todo el tiempo.",
   "clip_s": 8
  },
  {
   "id": "scene-053",
-  "t0": 487.716,
-  "t1": 498.626,
+  "t0": 400.216,
+  "t1": 411.126,
   "tipo": "video",
   "texto": "Un coach mira tus talentos, tu rotación y tus propios errores, con la versión del juego que está activa hoy. Porque las guías no siempre van al día.",
   "clip_s": 8
  },
  {
   "id": "scene-054",
-  "t0": 498.626,
-  "t1": 506.812,
+  "t0": 411.126,
+  "t1": 419.312,
   "tipo": "video",
   "texto": "Una rama de talentos escrita antes del último ajuste ya puede estar desfasada. Y si todavía vas camino del sesenta,",
   "clip_s": 8
  },
  {
   "id": "scene-055",
-  "t0": 506.812,
-  "t1": 515.814,
+  "t0": 419.312,
+  "t1": 428.314,
   "tipo": "video",
   "texto": "también te ayudan con eso. Y para las bandas del nueve de diciembre: resistencia al fuego para la Guarida de Onyxia, consumibles,",
   "clip_s": 8
  },
  {
   "id": "scene-056",
-  "t0": 515.814,
-  "t1": 522.896,
+  "t0": 428.314,
+  "t1": 435.396,
   "tipo": "video",
   "texto": "y qué equipo previo a la banda vale la pena buscar. En un video de bandas, esto cuenta doble:",
   "clip_s": 8
  },
  {
   "id": "scene-057",
-  "t0": 522.896,
-  "t1": 532.702,
+  "t0": 435.396,
+  "t1": 445.202,
   "tipo": "video",
   "texto": "tu primera noche en una banda se aprende más rápido con alguien que ya sabe qué mirar. Si reservas dos horas o más, ahorras un cinco por ciento,",
   "clip_s": 8
  },
  {
   "id": "scene-058",
-  "t0": 532.702,
-  "t1": 539.589,
+  "t0": 445.202,
+  "t1": 452.089,
   "tipo": "video",
   "texto": "con reembolso en cada pedido. Y lo que aprendes se queda contigo para la siguiente banda.",
   "clip_s": 8
  },
  {
   "id": "scene-059",
-  "t0": 539.589,
-  "t1": 552.93,
+  "t0": 452.089,
+  "t1": 465.007,
   "tipo": "video",
   "texto": "El enlace está en la descripción, y hay un código para ti. Usa el código CRONICAS10 y te llevas un diez por ciento de descuento.",
   "clip_s": 8
  },
  {
-  "id": "scene-060",
-  "t0": 552.93,
-  "t1": 557.64,
+  "id": "scene-311",
+  "t0": 465.007,
+  "t1": 470.727,
   "tipo": "video",
-  "texto": "La cima del Hyjal es una montaña, y las montañas me quedan bien.",
-  "clip_s": 8
+  "clip_s": 6,
+  "texto": "Una pausa rápida. Soy yo, el que hace este canal. Si la voz te suena distinta,"
  },
  {
-  "id": "scene-061",
-  "t0": 557.64,
-  "t1": 567.93,
+  "id": "scene-312",
+  "t0": 470.727,
+  "t1": 474.094,
   "tipo": "video",
-  "texto": "Pero se la dejo al nuevo. Que aprenda. Gracias por la confianza, Profeta. Y tranquilo, que aprendo rápido.",
-  "clip_s": 8
+  "clip_s": 4,
+  "texto": "es porque nos retiraron la voz con la que se hacía a Remy."
+ },
+ {
+  "id": "scene-313",
+  "t0": 474.094,
+  "t1": 485.43,
+  "tipo": "video",
+  "clip_s": 12,
+  "texto": "Después de secarnos las lágrimas, nos quedamos con dos: el Profeta lleva casi todo, y Remy entra de vez en cuando. Ahora sí, a la cumbre del Hyjal."
  },
  {
   "id": "scene-062",
-  "t0": 567.93,
-  "t1": 576.085,
+  "t0": 485.43,
+  "t1": 493.585,
   "tipo": "video",
   "texto": "Segunda banda: la Cima Hyjal. Veinte jugadores, y trece jefes. Es la que más jefes tiene de las tres.",
   "clip_s": 8
  },
  {
   "id": "scene-063",
-  "t0": 576.085,
-  "t1": 584.965,
+  "t0": 493.585,
+  "t1": 502.465,
   "tipo": "video",
   "texto": "Está arriba, en la cumbre del Monte Hyjal, junto a Nordrassil, el Árbol del Mundo. Justo encima de la prisión de la que te acabo de hablar.",
   "clip_s": 8
  },
  {
   "id": "scene-064",
-  "t0": 584.965,
-  "t1": 592.365,
+  "t0": 502.465,
+  "t1": 509.865,
   "tipo": "video",
   "texto": "En el Monte Hyjal hay dos maestros de vuelo: Bluebell, al sur de la montaña, y Fayran Elthas, más hacia el este.",
   "clip_s": 8
  },
  {
   "id": "scene-065",
-  "t0": 592.365,
-  "t1": 601.542,
+  "t0": 509.865,
+  "t1": 519.042,
   "tipo": "video",
   "texto": "La primera vez, como siempre, toca llegar a pie. Y arriba no se vuela. La cumbre se recorre a pie, y sus creadores la describen como",
   "clip_s": 8
  },
  {
   "id": "scene-066",
-  "t0": 601.542,
-  "t1": 612.241,
+  "t0": 519.042,
+  "t1": 529.741,
   "tipo": "video",
   "texto": "mucho más salvaje que la versión que vimos en Cataclysm. Tampoco pide sintonización. Y la banda se abre con un combate contra un guardián antiguo, en la puerta.",
   "clip_s": 8
  },
  {
   "id": "scene-067",
-  "t0": 612.241,
-  "t1": 618.321,
+  "t0": 529.741,
+  "t1": 535.821,
   "tipo": "video",
   "texto": "Dentro, el camino no es un pasillo: va por la superficie de la montaña, y también por debajo,",
   "clip_s": 8
  },
  {
   "id": "scene-068",
-  "t0": 618.321,
-  "t1": 627.21,
+  "t0": 535.821,
+  "t1": 544.71,
   "tipo": "video",
   "texto": "por túneles. Y esa cumbre tiene historia. Ahí se libró la Batalla del Monte Hyjal:",
   "clip_s": 8
  },
  {
   "id": "scene-069",
-  "t0": 627.21,
-  "t1": 635.609,
+  "t0": 544.71,
+  "t1": 553.109,
   "tipo": "video",
   "texto": "elfos de la noche, humanos y orcos, juntos contra la Legión Ardiente. Archimonde cayó a los pies del Árbol del Mundo.",
   "clip_s": 8
  },
  {
   "id": "scene-070",
-  "t0": 635.609,
-  "t1": 643.664,
+  "t0": 553.109,
+  "t1": 561.164,
   "tipo": "video",
   "texto": "Y Nordrassil se sacrificó para detenerlo. Con ese sacrificio, los elfos de la noche perdieron su inmortalidad.",
   "clip_s": 8
  },
  {
   "id": "scene-071",
-  "t0": 643.664,
-  "t1": 653.282,
+  "t0": 561.164,
+  "t1": 570.782,
   "tipo": "video",
   "texto": "Acuérdate de esa palabra, porque vuelve en un minuto. Y ojo: esta no es la banda de Burning Crusade, la de viajar al pasado para pelear contra Archimonde.",
   "clip_s": 8
  },
  {
   "id": "scene-072",
-  "t0": 653.282,
-  "t1": 660.427,
+  "t0": 570.782,
+  "t1": 577.79,
   "tipo": "video",
   "texto": "En Forever, Archimonde ya está muerto. Esta cumbre cuenta otra historia.",
   "clip_s": 8
  },
  {
-  "id": "scene-073",
-  "t0": 660.427,
-  "t1": 672.93,
-  "tipo": "video",
-  "texto": "Y ahora vienen trece nombres seguidos. Oliver, ya que te colaste, esto es lo tuyo. Trece nombres, y ninguno va a sonar a GPS con gripa. Eso te lo prometo.",
-  "clip_s": 8
- },
- {
   "id": "scene-074",
-  "t0": 672.93,
-  "t1": 679.69,
+  "t0": 577.79,
+  "t1": 585.57,
   "tipo": "video",
   "texto": "Los trece jefes. Bandalar, el Batallón Perdido en el Tiempo, el Antiguo acechador penumbroso,",
   "clip_s": 8
  },
  {
   "id": "scene-075",
-  "t0": 679.69,
-  "t1": 687.411,
+  "t0": 585.57,
+  "t1": 594.256,
   "tipo": "video",
   "texto": "Kathris la Atormentada, y el Ancestro Minderel. Después, el Consejo de Espinas, El Rey Salvaje,",
   "clip_s": 8
  },
  {
   "id": "scene-076",
-  "t0": 687.411,
-  "t1": 699.571,
+  "t0": 594.256,
+  "t1": 607.96,
   "tipo": "video",
   "texto": "el Anciano de la descomposición, y Sylvestris Cantocaso. Y cierran Gharalis el Abisal, Anara Viento Gélido, el Rastreador Ventoleve, y Nythus el Atasueños.",
   "clip_s": 8
  },
  {
   "id": "scene-077",
-  "t0": 699.571,
-  "t1": 706.148,
+  "t0": 607.96,
+  "t1": 614.925,
   "tipo": "video",
   "texto": "Y de esos trece, los archivos del juego ya dejan ver un par de pistas, todavía sin confirmar.",
   "clip_s": 8
  },
  {
   "id": "scene-078",
-  "t0": 706.148,
-  "t1": 714.341,
+  "t0": 614.925,
+  "t1": 624.027,
   "tipo": "video",
   "texto": "Sylvestris Cantocaso tendría la vida compartida con otro ser. Si es así, lo que le quitas a uno se lo quitas a los dos.",
   "clip_s": 8
  },
  {
   "id": "scene-079",
-  "t0": 714.341,
-  "t1": 722.93,
+  "t0": 624.027,
+  "t1": 632.93,
   "tipo": "video",
   "texto": "Y Kathris la Atormentada tiene hechizos de montura: parece que monta algo, o que algo la lleva encima.",
   "clip_s": 8
  },
  {
   "id": "scene-080",
-  "t0": 722.93,
-  "t1": 730.94,
+  "t0": 632.93,
+  "t1": 642.367,
   "tipo": "video",
-  "texto": "Trece nombres en español, uno por uno. Y en los comentarios, alguien resumió este canal como IA slop.",
+  "texto": "Trece nombres, todos en español, uno por uno. Y en los comentarios, alguien resumió este canal como IA slop.",
   "clip_s": 8
  },
  {
   "id": "scene-081",
-  "t0": 730.94,
-  "t1": 738.68,
+  "t0": 642.367,
+  "t1": 651.047,
   "tipo": "video",
   "texto": "Te traje trece jefes con su nombre completo, y tú me dejaste dos palabras en inglés. Me parece un intercambio justo. Y ahora,",
   "clip_s": 8
  },
  {
   "id": "scene-082",
-  "t0": 738.68,
-  "t1": 746.93,
+  "t0": 651.047,
+  "t1": 660.15,
   "tipo": "video",
   "texto": "el jefe que más importa de los trece. De todos, el que más llama la atención es El Rey Salvaje.",
   "clip_s": 8
  },
  {
   "id": "scene-083",
-  "t0": 746.93,
-  "t1": 757.298,
+  "t0": 660.15,
+  "t1": 672.371,
   "tipo": "video",
   "texto": "Blizzard lo dice claro: busca recuperar su inmortalidad, y la que alguna vez tuvieron los elfos de la noche. Sí, la misma inmortalidad que se perdió en esta cumbre.",
   "clip_s": 8
  },
  {
   "id": "scene-084",
-  "t0": 757.298,
-  "t1": 764.404,
+  "t0": 672.371,
+  "t1": 680.375,
   "tipo": "video",
   "texto": "Y recuperarla, dice Blizzard, tendrá un costo devastador. Y otra pista: de toda la banda,",
   "clip_s": 8
  },
  {
   "id": "scene-085",
-  "t0": 764.404,
-  "t1": 773.925,
+  "t0": 680.375,
+  "t1": 691.019,
   "tipo": "video",
   "texto": "el juego solo cuenta las muertes del Rey Salvaje. Igual que con Sonya abajo. Todo apunta a que es el jefe final, aunque nadie lo ha confirmado.",
   "clip_s": 8
  },
  {
   "id": "scene-086",
-  "t0": 773.925,
-  "t1": 781.995,
+  "t0": 691.019,
+  "t1": 699.969,
   "tipo": "video",
   "texto": "Hay hasta un objeto de misión con su nombre: el Amuleto del Rey Salvaje. Y su descripción bromea con que el collar parece un oso,",
   "clip_s": 8
  },
  {
   "id": "scene-087",
-  "t0": 781.995,
-  "t1": 791.374,
+  "t0": 699.969,
+  "t1": 709.803,
   "tipo": "video",
   "texto": "un ciervo y un águila a la vez. Un cieraguiloso, lo llama el propio juego. Blizzard también tiene sentido del humor.",
   "clip_s": 8
  },
  {
   "id": "scene-088",
-  "t0": 791.374,
-  "t1": 798.764,
+  "t0": 709.803,
+  "t1": 717.913,
   "tipo": "video",
-  "texto": "Ahora, el legendario. Blizzard dijo que estas dos bandas nuevas preparan el terreno para encuentros, conjuntos",
+  "texto": "Ahora, el legendario. Blizzard dijo que estas dos bandas nuevas preparan el terreno para encuentros, conjuntos nuevos,",
   "clip_s": 8
  },
  {
   "id": "scene-089",
-  "t0": 798.764,
-  "t1": 810.884,
+  "t0": 717.913,
+  "t1": 722.689,
   "tipo": "video",
-  "texto": "nuevos, y una recompensa legendaria. Un legendario merece una voz a su altura. Profeta, adelante, que tú sí suenas a bastón de dos manos.",
-  "clip_s": 8
- },
- {
-  "id": "scene-090",
-  "t0": 810.884,
-  "t1": 817.689,
-  "tipo": "video",
-  "texto": "Lo tomo como un cumplido. Ese legendario, entonces.",
+  "texto": "y una recompensa legendaria.",
   "clip_s": 8
  },
  {
   "id": "scene-091",
-  "t0": 817.689,
-  "t1": 830.311,
+  "t0": 722.689,
+  "t1": 735.311,
   "tipo": "video",
   "texto": "Ese legendario ya tiene nombre: Taldramir, el Bosque Susurrante, un bastón a dos manos. Pero su misión está anunciada para la primavera de dos mil veintisiete.",
   "clip_s": 8
  },
  {
   "id": "scene-092",
-  "t0": 830.311,
-  "t1": 837.331,
+  "t0": 735.311,
+  "t1": 742.331,
   "tipo": "video",
   "texto": "O sea: el nueve de diciembre no sale. Y todavía nadie sabe de qué jefe sale,",
   "clip_s": 8
  },
  {
   "id": "scene-093",
-  "t0": 837.331,
-  "t1": 846.11,
+  "t0": 742.331,
+  "t1": 751.11,
   "tipo": "video",
   "texto": "ni lo que hace. El que te diga lo contrario, lo está adivinando. Y la tercera es la que muchos estaban esperando.",
   "clip_s": 8
  },
  {
   "id": "scene-094",
-  "t0": 846.11,
-  "t1": 854.398,
+  "t0": 751.11,
+  "t1": 759.398,
   "tipo": "video",
   "texto": "La Guarida de Onyxia, para cuarenta jugadores. Está en el Marjal Revolcafango, al sur de Theramore.",
   "clip_s": 8
  },
  {
   "id": "scene-095",
-  "t0": 854.398,
-  "t1": 860.998,
+  "t0": 759.398,
+  "t1": 765.998,
   "tipo": "video",
   "texto": "Y Blizzard dice que vuelve como la recuerdas. Onyxia es la hermana menor de Nefarian.",
   "clip_s": 8
  },
  {
   "id": "scene-096",
-  "t0": 860.998,
-  "t1": 868.133,
+  "t0": 765.998,
+  "t1": 773.133,
   "tipo": "video",
   "texto": "Una dragona del Vuelo Negro que protege a su camada mientras manipula a las razas mortales.",
   "clip_s": 8
  },
  {
   "id": "scene-097",
-  "t0": 868.133,
-  "t1": 878.452,
+  "t0": 773.133,
+  "t1": 783.452,
   "tipo": "video",
   "texto": "Pero antes de que te emociones, el detalle que deja a medio grupo afuera: para entrar, cada jugador necesita el Amuleto Pirodraco en sus bolsas.",
   "clip_s": 8
  },
  {
   "id": "scene-098",
-  "t0": 878.452,
-  "t1": 888.311,
+  "t0": 783.452,
+  "t1": 793.311,
   "tipo": "video",
   "texto": "No hace falta ponérselo, solo llevarlo. Y de paso da quince puntos de resistencia al fuego. Contra Onyxia, eso no sobra.",
   "clip_s": 8
  },
  {
   "id": "scene-099",
-  "t0": 888.311,
-  "t1": 896.211,
+  "t0": 793.311,
+  "t1": 801.211,
   "tipo": "video",
   "texto": "Ese amuleto no se compra. Se gana con una cadena de misiones larga, que es distinta para la Alianza y para la",
   "clip_s": 8
  },
  {
   "id": "scene-100",
-  "t0": 896.211,
-  "t1": 904.29,
+  "t0": 801.211,
+  "t1": 809.29,
   "tipo": "video",
   "texto": "Horda. Para entender la cadena, primero un secreto a voces.",
   "clip_s": 8
  },
  {
   "id": "scene-101",
-  "t0": 904.29,
-  "t1": 913.867,
+  "t0": 809.29,
+  "t1": 818.867,
   "tipo": "video",
   "texto": "En la corte de Ventormenta hay una consejera, Lady Katrana Prestor, que tiene al regente Bolvar convencido de todo.",
   "clip_s": 8
  },
  {
   "id": "scene-102",
-  "t0": 913.867,
-  "t1": 922.989,
+  "t0": 818.867,
+  "t1": 827.989,
   "tipo": "video",
   "texto": "Lady Prestor es Onyxia disfrazada. La hija de Alamuerte, gobernando un reino humano desde la silla de al lado.",
   "clip_s": 8
  },
  {
   "id": "scene-103",
-  "t0": 922.989,
-  "t1": 930.43,
+  "t0": 827.989,
+  "t1": 835.43,
   "tipo": "video",
   "texto": "Y toda la cadena de la Alianza va de eso: de quitarle el disfraz.",
   "clip_s": 8
  },
  {
   "id": "scene-104",
-  "t0": 930.43,
-  "t1": 939.14,
+  "t0": 835.43,
+  "t1": 844.14,
   "tipo": "video",
   "texto": "Alianza. Todo empieza en las Estepas Ardientes, en la Vigilia de Morgan, con Helendis Rivacuerno y su misión:",
   "clip_s": 8
  },
  {
   "id": "scene-105",
-  "t0": 939.14,
-  "t1": 948.541,
+  "t0": 844.14,
+  "t1": 853.541,
   "tipo": "video",
   "texto": "La amenaza de los dragonantes. Te pide limpiar la zona: quince estirpes negras, diez dragauros negros,",
   "clip_s": 8
  },
  {
   "id": "scene-106",
-  "t0": 948.541,
-  "t1": 957.93,
+  "t0": 853.541,
+  "t1": 862.93,
   "tipo": "video",
   "texto": "cuatro vermintes negros y un draco negro. El Vuelo Negro está demasiado cerca.",
   "clip_s": 8
  },
  {
-  "id": "scene-107",
-  "t0": 957.93,
-  "t1": 964.74,
-  "tipo": "video",
-  "texto": "La Alianza camina mucho para esta cadena. Que la camine el nuevo. Yo no camino.",
-  "clip_s": 8
- },
- {
-  "id": "scene-108",
-  "t0": 964.74,
-  "t1": 972.93,
-  "tipo": "video",
-  "texto": "Claro, Profeta. Tú solo apareces. Bueno, seguimos con la Alianza.",
-  "clip_s": 8
- },
- {
   "id": "scene-109",
-  "t0": 972.93,
-  "t1": 983.664,
+  "t0": 862.93,
+  "t1": 873.664,
   "tipo": "video",
   "texto": "Luego viene lo raro: seis misiones de Los verdaderos maestros, que te mandan de ida y vuelta entre el Magistrado Solomon, en Villa del Lago, y Bolvar, en Ventormenta.",
   "clip_s": 8
  },
  {
   "id": "scene-110",
-  "t0": 983.664,
-  "t1": 990.164,
+  "t0": 873.664,
+  "t1": 880.164,
   "tipo": "video",
   "texto": "Solomon pide ayuda para Crestagrana, que vive bajo asedio. Y en Ventormenta nadie le hace caso.",
   "clip_s": 8
  },
  {
   "id": "scene-111",
-  "t0": 990.164,
-  "t1": 1001.821,
+  "t0": 880.164,
+  "t1": 891.821,
   "tipo": "video",
   "texto": "Adivina quién está al lado de Bolvar cuando dice que no. Exacto: Lady Prestor. En una de las seis tienes que hablar con ella. Y te despacha con toda la calma del mundo.",
   "clip_s": 8
  },
  {
   "id": "scene-112",
-  "t0": 1001.821,
-  "t1": 1008.891,
+  "t0": 891.821,
+  "t1": 898.891,
   "tipo": "video",
   "texto": "Al final de las seis, el Mariscal Maxwell te manda con John Andrajoso, que vive en una cueva al norte de las Ruinas de Thaurissan.",
   "clip_s": 8
  },
  {
   "id": "scene-113",
-  "t0": 1008.891,
-  "t1": 1019.26,
+  "t0": 898.891,
+  "t1": 909.26,
   "tipo": "video",
   "texto": "Él sabe qué pasó con Windsor. Después, El mariscal Windsor. Hay que entrar a las Profundidades de Roca Negra y averiguar qué le pasó.",
   "clip_s": 8
  },
  {
   "id": "scene-114",
-  "t0": 1019.26,
-  "t1": 1026.611,
+  "t0": 909.26,
+  "t1": 916.611,
   "tipo": "video",
   "texto": "Lo encuentras preso, en una celda. Esperanza perdida, Una nota arrugada y Una brizna de esperanza:",
   "clip_s": 8
  },
  {
   "id": "scene-115",
-  "t0": 1026.611,
-  "t1": 1032.623,
+  "t0": 916.611,
+  "t1": 922.623,
   "tipo": "video",
   "texto": "en esas tres juntas lo que Windsor necesita. La nota cae de los enemigos de Roca Negra.",
   "clip_s": 8
  },
  {
   "id": "scene-116",
-  "t0": 1032.623,
-  "t1": 1042.486,
+  "t0": 922.623,
+  "t1": 932.486,
   "tipo": "video",
   "texto": "Y la información perdida la tienen dos jefes de la mazmorra: el Señor Gólem Argelmach y el general Forjainquina. Luego, La fuga de la prisión:",
   "clip_s": 8
  },
  {
   "id": "scene-117",
-  "t0": 1042.486,
-  "t1": 1051.928,
+  "t0": 932.486,
+  "t1": 941.928,
   "tipo": "video",
   "texto": "escoltas a Windsor mientras recupera su equipo y libera a sus amigos. En Tienes una cita en Ventormenta, el Escudero Rowe te espera en las puertas de la ciudad.",
   "clip_s": 8
  },
  {
   "id": "scene-118",
-  "t0": 1051.928,
-  "t1": 1060.815,
+  "t0": 941.928,
+  "t1": 950.815,
   "tipo": "video",
   "texto": "Y en La gran farsa escoltas a Windsor hasta el castillo. Al llegar, Lady Prestor se revela como Onyxia delante de toda la corte,",
   "clip_s": 8
  },
  {
   "id": "scene-119",
-  "t0": 1060.815,
-  "t1": 1067.418,
+  "t0": 950.815,
+  "t1": 957.417,
   "tipo": "video",
   "texto": "y llama a sus guardias dragonantes. Spoiler de veinte años: a Windsor no le va muy bien.",
   "clip_s": 8
  },
  {
   "id": "scene-120",
-  "t0": 1067.418,
-  "t1": 1077.12,
+  "t0": 957.417,
+  "t1": 967.12,
   "tipo": "video",
   "texto": "Un detalle que ahorra dolores: ahí puedes dejar que los guardias de la ciudad peleen, y basta con tocar a los enemigos para que te cuente. Con eso, El Ojo del Dragón:",
   "clip_s": 8
  },
  {
   "id": "scene-121",
-  "t0": 1077.12,
-  "t1": 1084.742,
+  "t0": 967.12,
+  "t1": 974.742,
   "tipo": "video",
   "texto": "Haleh, en Cuna del Invierno, al fondo de la cueva de Mazthoril. Una runa al final de la cueva te lleva hasta ella.",
   "clip_s": 8
  },
  {
   "id": "scene-122",
-  "t0": 1084.742,
-  "t1": 1093.108,
+  "t0": 974.742,
+  "t1": 979.882,
   "tipo": "video",
-  "texto": "Sí, para cerrar la cadena de la Alianza hay que cruzar a Kalimdor. El final de la cadena de la Alianza se lo dejo a Oliver.",
-  "clip_s": 8
- },
- {
-  "id": "scene-123",
-  "t0": 1093.108,
-  "t1": 1099.987,
-  "tipo": "video",
-  "texto": "Total, ya se coló una vez. Y me quedo. Nadie me invitó, pero tampoco nadie me ha corrido.",
+  "texto": "Sí, para cerrar la cadena de la Alianza hay que cruzar a Kalimdor.",
   "clip_s": 8
  },
  {
   "id": "scene-124",
-  "t0": 1099.987,
-  "t1": 1111.883,
+  "t0": 979.882,
+  "t1": 990.289,
   "tipo": "video",
-  "texto": "Vamos con el final de la cadena. Y la última, el Amuleto Pirodraco: necesitas la sangre del General Drakkisath, al fondo de la parte alta de Cumbre de Roca Negra.",
+  "texto": "Y la última, el Amuleto Pirodraco: necesitas la sangre del General Drakkisath, al fondo de la parte alta de Cumbre de Roca Negra.",
   "clip_s": 8
  },
  {
   "id": "scene-125",
-  "t0": 1111.883,
-  "t1": 1118.784,
+  "t0": 990.289,
+  "t1": 998.026,
   "tipo": "video",
   "texto": "Para abrir esa parte, alguien del grupo necesita el Sello de ascensión. Con que lo tenga uno, basta.",
   "clip_s": 8
  },
  {
   "id": "scene-126",
-  "t0": 1118.784,
-  "t1": 1127.93,
+  "t0": 998.026,
+  "t1": 1007.93,
   "tipo": "video",
   "texto": "Dieciséis misiones, de las Estepas Ardientes a Cuna del Invierno, con dos mazmorras de por medio.",
   "clip_s": 8
  },
  {
   "id": "scene-127",
-  "t0": 1127.93,
-  "t1": 1136.02,
+  "t0": 1007.93,
+  "t1": 1017.067,
   "tipo": "video",
   "texto": "Rubén nos escribió que le gusta que aquí nada se toma personal, y que esa actitud el General Nazgrim la llamaría honorable.",
   "clip_s": 8
  },
  {
   "id": "scene-128",
-  "t0": 1136.02,
-  "t1": 1142.35,
+  "t0": 1017.067,
+  "t1": 1024.124,
   "tipo": "video",
   "texto": "Rubén, si a Nazgrim le parece bien, ya tenemos más honor que Lady Prestor en toda la cadena.",
   "clip_s": 8
  },
  {
   "id": "scene-129",
-  "t0": 1142.35,
-  "t1": 1152.19,
+  "t0": 1024.124,
+  "t1": 1034.804,
   "tipo": "video",
   "texto": "Y Héctor ya compró la doble especialización y la montura, va en el nivel cincuenta, y sigue ahorrando para el sesenta. Héctor, guarda algo para las reparaciones:",
   "clip_s": 8
  },
  {
   "id": "scene-130",
-  "t0": 1152.19,
-  "t1": 1160.98,
+  "t0": 1034.804,
+  "t1": 1044.23,
   "tipo": "video",
   "texto": "Onyxia también cobra. Horda. Y aquí World of Warcraft Forever trae la única novedad de las dos cadenas:",
   "clip_s": 8
  },
  {
   "id": "scene-131",
-  "t0": 1160.98,
-  "t1": 1170.491,
+  "t0": 1044.23,
+  "t1": 1054.051,
   "tipo": "video",
   "texto": "una misión nueva al principio, Sangre y truenos. Te la da el Señor de la guerra Dientegore, en Kargath, en las Tierras Inhóspitas.",
   "clip_s": 8
  },
  {
   "id": "scene-132",
-  "t0": 1170.491,
-  "t1": 1182.837,
+  "t0": 1054.051,
+  "t1": 1068.364,
   "tipo": "video",
   "texto": "Con ella entras a la Fuerza Expedicionaria de Kargath. Luego, La orden del Señor de la Guerra: en la parte baja de Cumbre de Roca Negra tienen que caer Omokk, Voone y Vermiothalak.",
   "clip_s": 8
  },
  {
   "id": "scene-133",
-  "t0": 1182.837,
-  "t1": 1189.177,
+  "t0": 1068.364,
+  "t1": 1075.544,
   "tipo": "video",
   "texto": "Y hay que recuperar unos documentos importantes de Roca Negra, que aparecen en uno de cuatro lugares al azar.",
   "clip_s": 8
  },
  {
   "id": "scene-134",
-  "t0": 1189.177,
-  "t1": 1195.694,
+  "t0": 1075.544,
+  "t1": 1083.081,
   "tipo": "video",
   "texto": "Paciencia. Después, La sabiduría de Eitrigg, que te lleva a ver a Thrall, en la capital de la Horda.",
   "clip_s": 8
  },
  {
   "id": "scene-135",
-  "t0": 1195.694,
-  "t1": 1202.375,
+  "t0": 1083.081,
+  "t1": 1091.422,
   "tipo": "video",
   "texto": "Y Por la Horda, que te pide la cabeza del Jefe de Guerra Rend Puño Negro, en la parte alta de la Cumbre.",
   "clip_s": 8
  },
  {
   "id": "scene-136",
-  "t0": 1202.375,
-  "t1": 1211.956,
+  "t0": 1091.422,
+  "t1": 1102.795,
   "tipo": "video",
   "texto": "Lo que trae el viento es el relato de Thrall. Y El Campeón de la Horda te manda a buscar a Rexxar, que camina por Desolace, entre Sierra Espolón y Feralas.",
   "clip_s": 8
  },
  {
   "id": "scene-137",
-  "t0": 1211.956,
-  "t1": 1222.93,
+  "t0": 1102.795,
+  "t1": 1115.287,
   "tipo": "video",
   "texto": "Con El testimonio de Rexxar vas a ver a Myranda la Fada, en las Tierras de la Peste del Oeste. Y en Ilusiones oculares te pide veinte ojos de dragauro negro.",
   "clip_s": 8
  },
  {
-  "id": "scene-138",
-  "t0": 1222.93,
-  "t1": 1229.74,
-  "tipo": "video",
-  "texto": "Y ahora llega la prueba de los cráneos, con cuatro dragones. Profeta, esos son de tu tamaño.",
-  "clip_s": 8
- },
- {
-  "id": "scene-139",
-  "t0": 1229.74,
-  "t1": 1237.787,
-  "tipo": "video",
-  "texto": "Los dragones me escuchan con respeto. Sus cráneos, todavía más.",
-  "clip_s": 8
- },
- {
   "id": "scene-140",
-  "t0": 1237.787,
-  "t1": 1247.027,
+  "t0": 1115.287,
+  "t1": 1124.527,
   "tipo": "video",
   "texto": "Con esos ojos, Myranda te prepara un disfraz: el Amuleto de Subversión Dracónica. Y disfrazado vas al Marjal Revolcafango,",
   "clip_s": 8
  },
  {
   "id": "scene-141",
-  "t0": 1247.027,
-  "t1": 1253.428,
+  "t0": 1124.527,
+  "t1": 1130.928,
   "tipo": "video",
   "texto": "a ver a Brasaliza, un dragón negro. Y aquí viene la mejor parte de la cadena.",
   "clip_s": 8
  },
  {
   "id": "scene-142",
-  "t0": 1253.428,
-  "t1": 1265.136,
+  "t0": 1130.928,
+  "t1": 1142.636,
   "tipo": "video",
   "texto": "Para convencer a un dragón negro de que la Horda es digna, tienes que cazar a un campeón de cada uno de los otros vuelos. La prueba de los cráneos son cuatro misiones.",
   "clip_s": 8
  },
  {
   "id": "scene-143",
-  "t0": 1265.136,
-  "t1": 1273.197,
+  "t0": 1142.636,
+  "t1": 1150.697,
   "tipo": "video",
   "texto": "Arúspice, del Vuelo Azul, en Mazthoril. Somnus, del Vuelo Verde, en el Pantano de las Penas.",
   "clip_s": 8
  },
  {
   "id": "scene-144",
-  "t0": 1273.197,
-  "t1": 1280.297,
+  "t0": 1150.697,
+  "t1": 1157.797,
   "tipo": "video",
   "texto": "Chronalis, del Vuelo Bronce, el hijo de Nozdormu, que custodia las Cavernas del Tiempo en Tanaris.",
   "clip_s": 8
  },
  {
   "id": "scene-145",
-  "t0": 1280.297,
-  "t1": 1290.279,
+  "t0": 1157.797,
+  "t1": 1167.779,
   "tipo": "video",
   "texto": "Y Axtroz, del Vuelo Rojo, en Grim Batol, en los Humedales. Las cuatro se hacen en el orden que quieras, pero todas piden grupo.",
   "clip_s": 8
  },
  {
   "id": "scene-146",
-  "t0": 1290.279,
-  "t1": 1297.999,
+  "t0": 1167.779,
+  "t1": 1175.499,
   "tipo": "video",
   "texto": "Y cierras con El ascenso, y La sangre de dragón Negro Campeón. El campeón es el mismo Drakkisath,",
   "clip_s": 8
  },
  {
   "id": "scene-147",
-  "t0": 1297.999,
-  "t1": 1307.655,
+  "t0": 1175.499,
+  "t1": 1185.155,
   "tipo": "video",
   "texto": "al fondo de la Cumbre. Con su sangre, el amuleto apagado se enciende. Quince misiones, de las Tierras Inhóspitas a Desolace,",
   "clip_s": 8
  },
  {
   "id": "scene-148",
-  "t0": 1307.655,
-  "t1": 1317.93,
+  "t0": 1185.155,
+  "t1": 1195.43,
   "tipo": "video",
   "texto": "a la Peste del Oeste, al Marjal, y a cuatro rincones del mundo. La Horda viaja más.",
   "clip_s": 8
  },
  {
   "id": "scene-149",
-  "t0": 1317.93,
-  "t1": 1323.15,
+  "t0": 1195.43,
+  "t1": 1200.65,
   "tipo": "video",
   "texto": "Cristian nos preguntó si es tan difícil grabar un audio con voz propia.",
   "clip_s": 8
  },
  {
   "id": "scene-150",
-  "t0": 1323.15,
-  "t1": 1333.442,
+  "t0": 1200.65,
+  "t1": 1210.942,
   "tipo": "video",
   "texto": "Difícil no es. Difícil es decir Myranda la Fada, Brasaliza y Vermiothalak en la misma frase sin trabarse. Y lo logramos.",
   "clip_s": 8
  },
  {
   "id": "scene-151",
-  "t0": 1333.442,
-  "t1": 1341.883,
+  "t0": 1210.942,
+  "t1": 1219.383,
   "tipo": "video",
   "texto": "Y Vill, desde Suiza, dice que su única crítica es el bot del audio, pero que son de las mejores guías que ha visto.",
   "clip_s": 8
  },
  {
   "id": "scene-152",
-  "t0": 1341.883,
-  "t1": 1349.421,
+  "t0": 1219.383,
+  "t1": 1226.921,
   "tipo": "video",
   "texto": "Vill, el bot leyó tu comentario. Y una sola crítica en todo el video, la cuenta como victoria.",
   "clip_s": 8
  },
  {
   "id": "scene-153",
-  "t0": 1349.421,
-  "t1": 1360.365,
+  "t0": 1226.921,
+  "t1": 1237.5,
   "tipo": "video",
   "texto": "Jordi dice que las respuestas a los críticos son lo mejor. Jordi, estas tres fueron para ti. Y ahora, adentro de la guarida.",
   "clip_s": 8
  },
  {
-  "id": "scene-154",
-  "t0": 1360.365,
-  "t1": 1368.72,
-  "tipo": "video",
-  "texto": "Las fases de Onyxia piden calma. Por eso se las doy al nuevo: así aprende a tenerle miedo a algo.",
-  "clip_s": 8
- },
- {
   "id": "scene-155",
-  "t0": 1368.72,
-  "t1": 1375.02,
+  "t0": 1237.5,
+  "t1": 1240.02,
   "tipo": "video",
-  "texto": "Muy amable, Profeta. Entremos a la guarida. Ya con el amuleto, la guarida.",
+  "texto": "Ya con el amuleto, la guarida.",
   "clip_s": 8
  },
  {
   "id": "scene-156",
-  "t0": 1375.02,
-  "t1": 1383.161,
+  "t0": 1240.02,
+  "t1": 1248.161,
   "tipo": "video",
   "texto": "En el túnel de entrada hay huevos que se abren si te acercas, y antes de Onyxia, cuatro guardas onyxianos con nova de fuego.",
   "clip_s": 8
  },
  {
   "id": "scene-157",
-  "t0": 1383.161,
-  "t1": 1393.179,
+  "t0": 1248.161,
+  "t1": 1258.179,
   "tipo": "video",
   "texto": "Y Onyxia tiene tres fases. En la primera, del cien al sesenta y cinco por ciento de vida, pelea en el suelo. Su aliento de llamas quema todo lo que tenga enfrente,",
   "clip_s": 8
  },
  {
   "id": "scene-158",
-  "t0": 1393.179,
-  "t1": 1401.765,
+  "t0": 1258.179,
+  "t1": 1266.765,
   "tipo": "video",
   "texto": "y su barrido de cola derriba todo lo que tenga detrás. Si no eres el tanque, ni delante ni detrás. Y no se le puede provocar.",
   "clip_s": 8
  },
  {
   "id": "scene-159",
-  "t0": 1401.765,
-  "t1": 1411.651,
+  "t0": 1266.765,
+  "t1": 1276.651,
   "tipo": "video",
   "texto": "Así que el daño tiene que entrar despacio, o se va contra el que más pega. Ojo con la cola: un barrido mal parado puede mandar a alguien a la cueva de las crías.",
   "clip_s": 8
  },
  {
   "id": "scene-160",
-  "t0": 1411.651,
-  "t1": 1418.939,
+  "t0": 1276.651,
+  "t1": 1283.939,
   "tipo": "video",
   "texto": "Y de ahí, más de una vez, ha salido la banda entera muerta. En la segunda, del sesenta y cinco al cuarenta,",
   "clip_s": 8
  },
  {
   "id": "scene-161",
-  "t0": 1418.939,
-  "t1": 1426.134,
+  "t0": 1283.939,
+  "t1": 1291.134,
   "tipo": "video",
   "texto": "se va al aire. El cuerpo a cuerpo ya no la alcanza, y lanza bolas de fuego al que tenga más amenaza.",
   "clip_s": 8
  },
  {
   "id": "scene-162",
-  "t0": 1426.134,
-  "t1": 1437.199,
+  "t0": 1291.134,
+  "t1": 1302.199,
   "tipo": "video",
   "texto": "Esa bola salpica a los que estén cerca, y le borra la amenaza al que la recibe. Y la más temida: el aliento profundo. Lo anuncia, y cruza la sala en línea recta.",
   "clip_s": 8
  },
  {
   "id": "scene-163",
-  "t0": 1437.199,
-  "t1": 1446.016,
+  "t0": 1302.199,
+  "t1": 1311.016,
   "tipo": "video",
   "texto": "El que esté en el camino, muere. Es el único cambio que sus creadores han confirmado: lo arreglaron para que Onyxia lo use de forma fiable.",
   "clip_s": 8
  },
  {
   "id": "scene-164",
-  "t0": 1446.016,
-  "t1": 1453.027,
+  "t0": 1311.016,
+  "t1": 1318.027,
   "tipo": "video",
   "texto": "Ya no hay suerte que te salve. Y de las cuevas de los lados salen sus crías: una oleada grande al empezar la fase,",
   "clip_s": 8
  },
  {
   "id": "scene-165",
-  "t0": 1453.027,
-  "t1": 1462.048,
+  "t0": 1318.027,
+  "t1": 1327.048,
   "tipo": "video",
   "texto": "y grupos más pequeños después. Es la fase de uno de los audios más famosos de la historia del juego: el líder de banda gritando muchas crías,",
   "clip_s": 8
  },
  {
   "id": "scene-166",
-  "t0": 1462.048,
-  "t1": 1470.56,
+  "t0": 1327.048,
+  "t1": 1335.56,
   "tipo": "video",
   "texto": "encárguense. En la tercera, del cuarenta por ciento al final,",
   "clip_s": 8
  },
  {
   "id": "scene-167",
-  "t0": 1470.56,
-  "t1": 1481.279,
+  "t0": 1335.56,
+  "t1": 1346.279,
   "tipo": "video",
   "texto": "baja otra vez. Vuelven las habilidades del suelo, y se suma el rugido. El rugido asusta a toda la banda cada pocos segundos,",
   "clip_s": 8
  },
  {
   "id": "scene-168",
-  "t0": 1481.279,
-  "t1": 1490.708,
+  "t0": 1346.279,
+  "t1": 1355.708,
   "tipo": "video",
   "texto": "y avisa con un temblor de pantalla. Y mientras todos corren, el suelo de la cueva escupe lava por las grietas.",
   "clip_s": 8
  },
  {
   "id": "scene-169",
-  "t0": 1490.708,
-  "t1": 1500.24,
+  "t0": 1355.708,
+  "t1": 1365.43,
   "tipo": "video",
   "texto": "Por eso, para Onyxia, la resistencia al fuego importa. Contra su aliento y sus bolas de fuego, cada punto ayuda.",
   "clip_s": 8
  },
  {
-  "id": "scene-170",
-  "t0": 1500.24,
-  "t1": 1505.269,
-  "tipo": "video",
-  "texto": "Y para prepararte, que hable el que llegó sin avisar. Oliver, tuyo.",
-  "clip_s": 8
- },
- {
-  "id": "scene-171",
-  "t0": 1505.269,
-  "t1": 1510.306,
-  "tipo": "video",
-  "texto": "Prepararse es lo mío. Yo hasta ensayé la interrupción del minuto cuatro.",
-  "clip_s": 8
- },
- {
   "id": "scene-172",
-  "t0": 1510.306,
-  "t1": 1516.98,
+  "t0": 1365.43,
+  "t1": 1373.552,
   "tipo": "video",
   "texto": "Y ahora, cómo llegar preparado al nueve de diciembre. Cuatro cosas. Primera, los consumibles.",
   "clip_s": 8
  },
  {
   "id": "scene-173",
-  "t0": 1516.98,
-  "t1": 1528.164,
+  "t0": 1373.552,
+  "t1": 1385.683,
   "tipo": "video",
   "texto": "Desde el arreglo del primero de diciembre, la comida, las vendas y las pociones curan un veinticinco por ciento más. Y las bebidas devuelven un veinticinco por ciento más de maná.",
   "clip_s": 8
  },
  {
   "id": "scene-174",
-  "t0": 1528.164,
-  "t1": 1535.129,
+  "t0": 1385.683,
+  "t1": 1394.13,
   "tipo": "video",
   "texto": "O sea: la misma bolsa de pociones que tenías la semana pasada ahora rinde más. Llénala antes del nueve.",
   "clip_s": 8
  },
  {
   "id": "scene-175",
-  "t0": 1535.129,
-  "t1": 1540.971,
+  "t0": 1394.13,
+  "t1": 1401.281,
   "tipo": "video",
   "texto": "Y no solo de pociones: también de comida y de vendas. Segunda, el aguante.",
   "clip_s": 8
  },
  {
   "id": "scene-176",
-  "t0": 1540.971,
-  "t1": 1549.155,
+  "t0": 1401.281,
+  "t1": 1410.731,
   "tipo": "video",
   "texto": "Cada punto por encima de veinte ya da quince de vida, y no diez. Para los tanques, eso es una noticia enorme.",
   "clip_s": 8
  },
  {
   "id": "scene-177",
-  "t0": 1549.155,
-  "t1": 1560.28,
+  "t0": 1410.731,
+  "t1": 1423.518,
   "tipo": "video",
   "texto": "Y el aviso: los enemigos de exteriores pegan un veinte por ciento más, y en las mazmorras de nivel cincuenta en adelante, un diez por ciento más. Así que el equipo previo a la banda,",
   "clip_s": 8
  },
  {
   "id": "scene-178",
-  "t0": 1560.28,
-  "t1": 1569.366,
+  "t0": 1423.518,
+  "t1": 1434.29,
   "tipo": "video",
-  "texto": "el que sacas de esas mazmorras, va a costar más de lo que esperabas. Y si esta va a ser tu primera banda, no eres la única persona.",
+  "texto": "el que sacas de esas mazmorras, va a costar más de lo que esperabas. Y si esta va a ser tu primera banda, no eres la única persona. Lily",
   "clip_s": 8
  },
  {
   "id": "scene-179",
-  "t0": 1569.366,
-  "t1": 1576.246,
+  "t0": 1434.29,
+  "t1": 1441.24,
   "tipo": "video",
-  "texto": "Lily empezó en World of Warcraft con Forever, y ve nuestros videos con su esposo, que lleva años jugando.",
+  "texto": "llegó con Forever, y ve nuestros videos con su esposo, que lleva años en el juego.",
   "clip_s": 8
  },
  {
   "id": "scene-180",
-  "t0": 1576.246,
-  "t1": 1583.009,
+  "t0": 1441.24,
+  "t1": 1448.847,
   "tipo": "video",
   "texto": "Lily, el nueve de diciembre te toca enseñarle algo a él: que el Amuleto Pirodraco no se salta.",
   "clip_s": 8
  },
  {
   "id": "scene-181",
-  "t0": 1583.009,
-  "t1": 1590.549,
+  "t0": 1448.847,
+  "t1": 1456.987,
   "tipo": "video",
-  "texto": "Y desde Brasil, Zona Interditada y Jornada Casual nos escribieron en portugués que ya se suscribieron. Obrigado a los dos.",
+  "texto": "Y desde Brasil, Zona Interditada y Jornada Casual nos escribieron en portugués que ya se suscribieron. Gracias a los dos.",
   "clip_s": 8
  },
  {
   "id": "scene-182",
-  "t0": 1590.549,
-  "t1": 1600.71,
+  "t0": 1456.987,
+  "t1": 1469.23,
   "tipo": "video",
   "texto": "La resistencia al fuego se dice casi igual en portugués. Tercera, el reinicio. Por ahora, Blizzard tiene planeado un reinicio semanal.",
   "clip_s": 8
  },
  {
   "id": "scene-183",
-  "t0": 1600.71,
-  "t1": 1606.019,
+  "t0": 1469.23,
+  "t1": 1475.641,
   "tipo": "video",
   "texto": "O sea: una oportunidad por semana en cada banda, con el mismo personaje.",
   "clip_s": 8
  },
  {
   "id": "scene-184",
-  "t0": 1606.019,
-  "t1": 1616.77,
+  "t0": 1475.641,
+  "t1": 1487.531,
   "tipo": "video",
   "texto": "Y la hora de apertura todavía no está publicada. Lo que sí se sabe es que las bandas abren a la vez en todo el mundo. En Asia, Blizzard ya anuncia el diez de diciembre.",
   "clip_s": 8
  },
  {
   "id": "scene-185",
-  "t0": 1616.77,
-  "t1": 1622.782,
+  "t0": 1487.531,
+  "t1": 1495.0,
   "tipo": "video",
   "texto": "Así que en América, lo más probable es que abran la tarde o la noche del nueve.",
   "clip_s": 8
  },
  {
-  "id": "scene-186",
-  "t0": 1622.782,
-  "t1": 1630.389,
-  "tipo": "video",
-  "texto": "Y el último punto es el botín. Profeta, cuéntales tú, que a mí me da tristeza no poder prometer nada.",
-  "clip_s": 8
- },
- {
   "id": "scene-187",
-  "t0": 1630.389,
-  "t1": 1640.07,
+  "t0": 1495.0,
+  "t1": 1497.57,
   "tipo": "video",
-  "texto": "Yo no hago promesas, yo hago anuncios. Y esto es lo que se sabe del botín. Y cuarta, el botín.",
+  "texto": "Y cuarta, el botín.",
   "clip_s": 8
  },
  {
   "id": "scene-188",
-  "t0": 1640.07,
-  "t1": 1647.348,
+  "t0": 1497.57,
+  "t1": 1504.848,
   "tipo": "video",
   "texto": "Blizzard decidió que las estadísticas de los objetos nuevos se vean solo cuando alguien los encuentra.",
   "clip_s": 8
  },
  {
   "id": "scene-189",
-  "t0": 1647.348,
-  "t1": 1657.244,
+  "t0": 1504.848,
+  "t1": 1514.744,
   "tipo": "video",
   "texto": "Cada jefe tiene una probabilidad baja de soltar un objeto codiciado. Y la idea es que sea la comunidad la que descubra qué es lo mejor.",
   "clip_s": 8
  },
  {
   "id": "scene-190",
-  "t0": 1657.244,
-  "t1": 1666.578,
+  "t0": 1514.744,
+  "t1": 1524.078,
   "tipo": "video",
   "texto": "Así que hoy nadie te puede decir qué sueltan estos jefes. El que te lo prometa, se lo está inventando. Y los tamaños son fijos:",
   "clip_s": 8
  },
  {
   "id": "scene-191",
-  "t0": 1666.578,
-  "t1": 1676.648,
+  "t0": 1524.078,
+  "t1": 1534.148,
   "tipo": "video",
   "texto": "diez, veinte y cuarenta. Si son nueve, toca buscar al décimo. Y hay una sola dificultad, la misma para todos.",
   "clip_s": 8
  },
  {
   "id": "scene-192",
-  "t0": 1676.648,
-  "t1": 1683.928,
+  "t0": 1534.148,
+  "t1": 1541.428,
   "tipo": "video",
   "texto": "Sus creadores dicen que apuntan a la dificultad de un encuentro típico de Naxxramas. Y que las peleas no se van a",
   "clip_s": 8
  },
  {
   "id": "scene-193",
-  "t0": 1683.928,
-  "t1": 1691.455,
+  "t0": 1541.428,
+  "t1": 1548.935,
   "tipo": "video",
   "texto": "acabar en cuarenta y cinco segundos. Y esas son las tres bandas que abren el nueve de diciembre:",
   "clip_s": 8
  },
  {
   "id": "scene-194",
-  "t0": 1691.455,
-  "t1": 1701.142,
+  "t0": 1548.935,
+  "t1": 1558.622,
   "tipo": "video",
   "texto": "las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia. Lord Solux, desde Cali, pidió salir en el próximo video,",
   "clip_s": 8
  },
  {
   "id": "scene-195",
-  "t0": 1701.142,
-  "t1": 1709.919,
+  "t0": 1558.622,
+  "t1": 1567.399,
   "tipo": "video",
   "texto": "y aquí está. Dice que la voz le da un poco de pereza, pero que por el trabajo se aguanta. Gracias por aguantar, Lord Solux.",
   "clip_s": 8
  },
  {
   "id": "scene-196",
-  "t0": 1709.919,
-  "t1": 1718.919,
+  "t0": 1567.399,
+  "t1": 1576.399,
   "tipo": "video",
   "texto": "Es justo lo que vas a necesitar en la fase dos de Onyxia. Todos los comentarios se leen. Cuéntame cuál de las tres vas a hacer primero,",
   "clip_s": 8
  },
  {
   "id": "scene-197",
-  "t0": 1718.919,
-  "t1": 1726.039,
+  "t0": 1576.399,
+  "t1": 1581.269,
   "tipo": "video",
-  "texto": "si ya tienes el amuleto, y quién crees que es Umbrinoth. Y no olvides la votación de la voz:",
-  "clip_s": 8
- },
- {
-  "id": "scene-198",
-  "t0": 1726.039,
-  "t1": 1735.325,
-  "tipo": "video",
-  "texto": "uno, Remy de ElevenLabs; dos, Oliver, el que se coló en el minuto cuatro; tres, el Profeta. Vota por el dos. Me",
-  "clip_s": 8
- },
- {
-  "id": "scene-199",
-  "t0": 1735.325,
-  "t1": 1742.05,
-  "tipo": "video",
-  "texto": "colé en el minuto cuatro, y pienso quedarme en todos los que siguen. Vota por el tres. O no votes.",
+  "texto": "si ya tienes el amuleto, y quién crees que es Umbrinoth.",
   "clip_s": 8
  },
  {
   "id": "scene-200",
-  "t0": 1742.05,
-  "t1": 1751.56,
+  "t0": 1581.269,
+  "t1": 1585.379,
   "tipo": "video",
-  "texto": "Al final, la voz más grave siempre se queda con la última palabra. Si este video te ahorra una noche perdida frente a una puerta cerrada,",
+  "texto": "Si este video te ahorra una noche perdida frente a una puerta cerrada,",
   "clip_s": 8
  },
  {
   "id": "scene-201",
-  "t0": 1751.56,
-  "t1": 1761.47,
+  "t0": 1585.379,
+  "t1": 1595.349,
   "tipo": "video",
   "texto": "suscríbete y compártelo con tu hermandad. Y si tu líder de banda todavía cree que Onyxia se hace sin amuleto, ya sabes a quién mandárselo.",
   "clip_s": 8
  },
  {
   "id": "scene-202",
-  "t0": 1761.47,
-  "t1": 1769.375,
+  "t0": 1595.349,
+  "t1": 1603.125,
   "tipo": "video",
   "texto": "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
   "clip_s": 8

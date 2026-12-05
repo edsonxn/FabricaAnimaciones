@@ -594,14 +594,33 @@ def subir(carpeta, cid, privacidad="private", publicar=None, forzar=False):
                         json=dict(snippet=_snippet(m), status=status))
     if ini.status_code != 200:
         raise RuntimeError(f"No se pudo iniciar la subida: {ini.text[:400]}")
-    destino, pos, TROZO = ini.headers["Location"], 0, 32 * 1024 * 1024
+    destino, pos, TROZO, fallos = ini.headers["Location"], 0, 32 * 1024 * 1024, 0
     with open(video, "rb") as f:
         while pos < tam:
             f.seek(pos)
             datos = f.read(TROZO)
-            r = requests.put(destino, data=datos, headers={
-                "Authorization": "Bearer " + access_token(cid),
-                "Content-Range": f"bytes {pos}-{pos + len(datos) - 1}/{tam}"}, timeout=600)
+            try:
+                r = requests.put(destino, data=datos, headers={
+                    "Authorization": "Bearer " + access_token(cid),
+                    "Content-Range": f"bytes {pos}-{pos + len(datos) - 1}/{tam}"}, timeout=600)
+            except requests.exceptions.RequestException as e:   # 5-dic-2026: un SSLEOFError a media subida tumbaba 1,3 GB
+                fallos += 1
+                if fallos > 8:
+                    raise
+                print(f"  corte de red ({type(e).__name__}), reintento {fallos}/8 …", flush=True)
+                time.sleep(min(60, 5 * fallos))
+                try:   # pregunta a YouTube hasta dónde llegó y sigue desde ahí
+                    q = requests.put(destino, headers={"Authorization": "Bearer " + access_token(cid),
+                                                       "Content-Range": f"bytes */{tam}"}, timeout=120)
+                    if q.status_code in (200, 201):
+                        vid = q.json()["id"]
+                        break
+                    if q.status_code == 308:
+                        pos = int(q.headers["Range"].split("-")[1]) + 1 if "Range" in q.headers else 0
+                except requests.exceptions.RequestException:
+                    pass
+                continue
+            fallos = 0
             if r.status_code in (200, 201):
                 vid = r.json()["id"]
                 break

@@ -337,6 +337,15 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   CPU/GPU?» · tarjetas de lo que corre (lleva / faltan / termina, palomita al acabar) · cinta de la cola · línea del tiempo
   GPU/CPU/Red (1/3/8/24 h, lo pasado + lo que corre + lo que viene, con la curva de uso real detrás; las tandas seguidas se
   juntan en un bloque «×N» y cada carril tiene tope de 4 filas) · «¿En qué se va el tiempo?» (7 días) · «Lo que terminó hoy».
+- **🤖 Claude leyendo y escribiendo como proceso** (4-dic, el usuario: «que también se vean las cosas que hace Claude cuando
+  el tiempo se gasta en esperar que termine de leer/escribir»): `_linea_cl` mide el tiempo de MODELO de cada sesión = de tu
+  mensaje o del resultado de una herramienta al último renglón de la respuesta (lo que corre la herramienta no cuenta: ya es
+  su proceso). Respuestas seguidas con herramientas < 20 s (`CM_HUECO`) = un bloque; un tramo > 900 s no cuenta. Cada bloque
+  ≥ 8 s va a `historial.jsonl` como `tipo: "claude"` (`dur` = solo tiempo de modelo; `ini`/`fin` = la racha; `sub` = la
+  sesión; `ses`, `resp`, `sal`). `datos/maquina/claude_ult.json` guarda hasta dónde se registró cada sesión, para no repetir
+  al releer (caché nueva, panel reiniciado); la primera vez rellena lo de los últimos 6 MB de cada sesión abierta. Vista:
+  carril **Claude** en la línea del tiempo (sin curva; el bloque vivo = sesión trabajando con tramo en los últimos 45 s),
+  fila propia en «¿En qué se va el tiempo?» y en «Lo que terminó hoy» (agrupada por sesión). No suena ni entra a la cola.
 - **Nunca espera al escaneo de proyectos:** con la CPU al 100 % `estado()` tarda ~45 s; la Máquina usa el último que tenga el
   panel y pide otro en segundo plano. El texto visible pasa por `agente_vivo.tapar` y no manda líneas de comandos crudas
   (el panel remoto la reenvía).

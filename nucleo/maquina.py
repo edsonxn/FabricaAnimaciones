@@ -88,6 +88,7 @@ TIPOS = (
 _TIPOS_RX = [(k, e, i, re.compile(rx, re.I)) for k, e, i, rx in TIPOS]
 ETIQUETA = {k: e for k, e, _, _ in TIPOS}
 ICONO = {k: i for k, _, i, _ in TIPOS}
+ETIQUETA["claude"], ICONO["claude"] = "Claude leyendo y escribiendo", "🤖"
 ETIQUETA["otro"], ICONO["otro"] = "Proceso", "⚙️"
 # Lo que vive siempre (no es «trabajo»): sale aparte, con su CPU y RAM.
 SERVICIOS = [(re.compile(rx, re.I), n) for rx, n in (
@@ -412,6 +413,9 @@ def _linea_cl(c, d):
         if d.get("isMeta"):
             return
         real = isinstance(cont, str) or (isinstance(cont, list) and not any(isinstance(x, dict) and x.get("type") == "tool_result" for x in cont))
+        if real:
+            _cm_cerrar(c)                                # mensaje tuyo: el bloque de «Claude leyendo y escribiendo» acaba aquí
+        c["cm_desde"] = t                                # desde aquí Claude lee (tu mensaje o lo que devolvió la herramienta)
         if real:                                         # mensaje nuevo: cierra el turno anterior
             if c["turno_ini"] is not None and c["ult"] and c["ult"] > c["turno_ini"]:
                 c["turnos"].append((round(c["turno_ini"]), round(c["ult"]), c["salida"], c["herr"], c["tok"]))
@@ -430,8 +434,11 @@ def _linea_cl(c, d):
     c["modelo"] = m.get("model") or c["modelo"]
     u = m.get("usage") or {}
     mid = m.get("id")
+    _cm_tramo(c, t, mid)
     if u and mid not in c["ids"]:                        # el mismo mensaje se guarda en varios renglones (uno por bloque)
         c["ids"].add(mid)
+        if c.get("cm"):
+            c["cm"]["sal"] += int(u.get("output_tokens") or 0)
         c["salida"] += int(u.get("output_tokens") or 0)
         c["ctx"] = sum(int(u.get(k) or 0) for k in ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"))
         c["tok"] += c["ctx"] + int(u.get("output_tokens") or 0)     # todo lo que procesó el turno (la caché leída incluida)
@@ -465,10 +472,96 @@ def _linea_cl(c, d):
                     c["act"].append((nom, _que_hace(inp), t))
 
 
+# ---------------------------------------------------------------- tiempo de Claude leyendo y escribiendo (4-dic-2026)
+# Pedido del usuario: «que en la línea del tiempo y lo demás también se vea cuando el tiempo se va en esperar a que Claude
+# termine de leer/escribir, como procesos». Tiempo de MODELO = de tu mensaje (o de lo que devolvió una herramienta) al último
+# renglón de su respuesta; lo que corre una herramienta NO cuenta (eso ya sale como su proceso). Respuestas seguidas con
+# herramientas cortas (< CM_HUECO) van en un solo bloque; el bloque se guarda en historial.jsonl como tipo «claude».
+CM_HUECO = 20                                            # s: una herramienta más larga (o tu silencio) parte el bloque
+CM_TOPE = 900                                            # s: un tramo más largo es raro (reloj, cola): no cuenta
+CM_ULT = os.path.join(DATOS, "claude_ult.json")          # hasta dónde se registró cada sesión (no repetir al releer)
+
+
+def _cm_cerrar(c):
+    cm = c.get("cm")
+    if cm:
+        c.setdefault("cm_listos", []).append(cm)
+        c["cm"] = None
+
+
+def _cm_tramo(c, t, mid):
+    desde = c.get("cm_desde")
+    if desde is None:
+        return
+    previo = c.get("cm_t") or 0
+    ini = max(desde, previo)                             # primer renglón de una respuesta: desde que llegó lo que lee
+    seg = t - ini
+    c["cm_t"] = t
+    if seg < 0 or seg > CM_TOPE:
+        return
+    cm = c.get("cm")
+    if cm and desde > previo and desde - cm["fin"] > CM_HUECO:
+        _cm_cerrar(c)
+        cm = None
+    if not cm:
+        cm = c["cm"] = dict(ini=ini, fin=t, pensar=0.0, sal=0, n=0, mids=set())
+    cm["fin"] = t
+    cm["pensar"] += seg
+    if mid not in cm["mids"]:
+        cm["mids"].add(mid)
+        cm["n"] += 1
+
+
+def _cm_ult(st):
+    if st.get("cm_ult") is None:
+        try:
+            with open(CM_ULT, encoding="utf-8") as f:
+                st["cm_ult"] = json.load(f)
+        except (OSError, ValueError):
+            st["cm_ult"] = {}
+    return st["cm_ult"]
+
+
+def _cm_registrar(st, sid, c, nombre):
+    """Pasa al historial los bloques cerrados (y el abierto si ya no se mueve): una vez cada uno, aunque se relea el historial."""
+    cm = c.get("cm")
+    if cm and time.time() - max(cm["fin"], c.get("cm_desde") or 0) > 45:
+        _cm_cerrar(c)
+    listos = c.pop("cm_listos", None)
+    if not listos:
+        return
+    ult = _cm_ult(st)
+    hasta = ult.get(sid, 0)
+    nuevos = False
+    for b in listos:
+        if b["ini"] <= hasta + 0.5 or b["pensar"] < MIN_REGISTRO:
+            continue
+        r = dict(tipo="claude", etiqueta="Claude leyendo y escribiendo", icono="🤖", video=None, sub=_tapar(nombre or ""),
+                 parcial=False, ini=round(b["ini"], 1), fin=round(b["fin"], 1), dur=round(b["pensar"], 1), cpu=0.0, gpu=0.0, ram=0,
+                 escala=None, espera=None, ses=sid[:8], resp=b["n"], sal=b["sal"])
+        _hist(st).append(r)
+        st["recientes"].append(r)
+        try:
+            os.makedirs(DATOS, exist_ok=True)
+            with open(HISTORIAL, "a", encoding="utf-8") as f:
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        except OSError:
+            pass
+        ult[sid] = max(ult.get(sid, 0), b["fin"])
+        nuevos = True
+    if nuevos:
+        try:
+            with open(CM_ULT, "w", encoding="utf-8") as f:
+                json.dump(ult, f)
+        except OSError:
+            pass
+
+
 def _cl_nuevo(ruta):
     return dict(ruta=ruta, buscado=time.time(), off=None, turno_ini=None, ult=None, salida=0, tok=0, herr=0, ids=set(),
-                ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12), v=7,
-                dijo=None, penso=None, pidio=None, plan=[], plan_t=0, recap=None, act=collections.deque(maxlen=24))
+                ctx=0, modelo=None, ahora_h=None, turnos=collections.deque(maxlen=12), v=8,
+                dijo=None, penso=None, pidio=None, plan=[], plan_t=0, recap=None, act=collections.deque(maxlen=24),
+                cm=None, cm_desde=None, cm_t=0, cm_listos=[])
 
 
 PREVIO_MAX = 48 * 2 ** 20                                # tope de lo que se relee hacia atrás (un historial llega a 200 MB)
@@ -506,14 +599,14 @@ def _plan_previo(c, hasta):
             _linea_cl(b, json.loads(l))
         except ValueError:
             continue
-    c["plan"], c["plan_t"], c["recap"] = b["plan"], b["plan_t"], b["recap"]
+    c["plan"], c["plan_t"], c["recap"] = b["plan"], b["plan_t"], b["recap"]     # (sus bloques de tiempo se tiran)
 
 
 def _transcripto(st, sid):
     """Estado del historial de una sesión, leído por partes (desde donde se quedó la vez anterior)."""
     tx = st.setdefault("cl_tx", {})
     c = tx.get(sid)
-    if c is None or c.get("v") != 7 or (not c["ruta"] and time.time() - c["buscado"] > 60):
+    if c is None or c.get("v") != 8 or (not c["ruta"] and time.time() - c["buscado"] > 60):
         ruta = None
         try:
             for dd in os.listdir(CL_PROYECTOS):
@@ -881,6 +974,10 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
         except Exception:                                # noqa: BLE001  (un historial raro no tumba la vista)
             tx = dict(turno_ini=None, ult=None, salida=0, tok=0, herr=0, ctx=0, modelo=None, ahora_h=None, turnos=(),
                       dijo=None, penso=None, pidio=None, plan=[], recap=None, act=())
+        try:
+            _cm_registrar(st, sid, tx, f.get("name"))
+        except Exception:                                # noqa: BLE001  (el registro del tiempo de Claude no tumba la vista)
+            pass
         hijos_fab = []
         for nombre, j in lanzo.get(pid, ()):
             if nombre == "trabajo":
@@ -898,6 +995,8 @@ def _sesiones(st, snap, base, hijos, padre, cpu_de, son_raiz, cubiertos, listas)
                         cpu=round(sum(cpu_de(x) for x in arbol), 1), ram=round(sum(snap[x][2] for x in arbol) / 1048576),
                         n_proc=len(arbol), turno_ini=tx["turno_ini"], ult=tx["ult"], salida=tx["salida"], tok=tx["tok"], herr=tx["herr"], tok_h=_tk_ses(st, sid),
                         ctx=tx["ctx"], modelo=tx["modelo"], ahora_h=tx["ahora_h"], turnos=list(tx["turnos"])[-8:], lanzo=hijos_fab,
+                        pensando=(round(tx["cm"]["ini"], 1), round(tx["cm"]["fin"], 1), round(tx["cm"]["pensar"]), tx["cm"]["n"])
+                        if tx.get("cm") else None,
                         **_resumen_cl(tx)))
     vivos = {s["id"] for s in out}
     for k in [k for k in st.get("cl_tx", {}) if k not in vivos]:
@@ -2044,6 +2143,7 @@ def _resumen_hist(st, ahora):
         tipos.append(d)
     tipos.sort(key=lambda d: -d["total_7d"])
     lista = [dict(r, etiqueta=_tapar(r.get("etiqueta") or ""), sub=_tapar(r.get("sub") or "")) for r in h if r["fin"] >= ahora - 26 * 3600]
+    lista.sort(key=lambda r: r["fin"])
     return dict(tipos=tipos, lista=lista[-400:], n_total=len(h))
 
 

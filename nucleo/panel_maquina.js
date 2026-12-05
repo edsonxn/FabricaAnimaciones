@@ -14,9 +14,9 @@ const REMOTO = !/^(127\.0\.0\.1|localhost|\[::1\])$/.test(location.hostname);   
 const TACTIL = matchMedia("(hover: none)").matches;
 const COL = {render: "#5b9dff", montaje: "#9d7bff", final: "#2fc78a", seleccion: "#ff6fae", voz: "#ff8a4c", idioma: "#3fc6e0",
   transcribir: "#30b8b0", ocr: "#e07bd0",tiempo: "#c9a93a", mezcla: "#e0a53a", verificar: "#6cc75a", miniatura: "#c77dff", comprimir: "#8299b3",
-  ia: "#ff4f7e", ffmpeg: "#7b88d8", render3d: "#22c49a", reescalar: "#b083ff", descarga: "#3fa9ff", subida: "#ff5f5f", otro: "#8e94bd"};
+  ia: "#ff4f7e", ffmpeg: "#7b88d8", render3d: "#22c49a", reescalar: "#b083ff", descarga: "#3fa9ff", subida: "#ff5f5f", otro: "#8e94bd", claude: "#d97757"};
 const col = t => COL[t] || COL.otro;
-const REC = {gpu: "GPU", cpu: "CPU", red: "Red"};
+const REC = {gpu: "GPU", cpu: "CPU", red: "Red", claude: "Claude"};
 const M = {d: null, serie: [], ultT: 0, hist: null, uso: [], histT: 0, vis: false, off: 0, val: {cpu: 0, gpu: 0, ram: 0, vram: 0},
   obj: {cpu: 0, gpu: 0, ram: 0, vram: 0, tok: 0}, fase: {}, span: (() => { try { return +(localStorage.getItem("mqSpan") || 3) || 3; } catch (e) { return 3; } })(), tk: 0, tkT: 0, pedido: 0,
   vuelo: false, recientes: "", osc: false, ganttT: 0, tips: new Map(), rot: new Map()};
@@ -1500,9 +1500,9 @@ function historial() {
   const lista = [];
   for (const r of crudo) {
     const u = lista[lista.length - 1];
-    if (u && u.tipo === r.tipo && (u.video || "") === (r.video || "") && u.etiqueta === r.etiqueta) {
+    if (u && u.tipo === r.tipo && (u.video || "") === (r.video || "") && u.etiqueta === r.etiqueta && (r.tipo !== "claude" || u.ses === r.ses)) {
       u.n++; u.dur += r.dur; u.cpu = Math.max(u.cpu, r.cpu); u.gpu = Math.max(u.gpu, r.gpu); u.ram = Math.max(u.ram || 0, r.ram || 0);
-      u.desde = r.ini; u.sub = ""; continue;
+      u.desde = r.ini; if (r.tipo !== "claude") u.sub = ""; continue;     // Claude: el nombre de la sesión se queda
     }
     lista.push(Object.assign({}, r, {n: 1, desde: r.ini}));
   }
@@ -1522,9 +1522,18 @@ function gantt() {
   const fin = Math.max(t + Math.max(900, span * 0.18), Math.min((d.fin_todo || 0) + 300, t + span));
   const t0 = t - span, t1 = fin, X = x => (x - t0) / (t1 - t0) * 100;
   const items = [];
-  const lane = (tipo, gpu, rec) => rec === "red" || tipo === "subida" || tipo === "descarga" ? "red" : (rec === "gpu" || gpu >= 12 || ["voz", "seleccion", "idioma", "transcribir", "render3d", "reescalar", "ia"].includes(tipo) ? "gpu" : "cpu");
-  for (const r of (M.hist && M.hist.lista) || []) if (r.fin >= t0) items.push({k: `h${r.ini}${r.tipo}`, a: r.ini, b: r.fin, l: lane(r.tipo, r.gpu), tipo: r.tipo, cls: "", v: r.video || "", ico: r.icono || "", et: r.etiqueta, dur: r.dur,
+  const lane = (tipo, gpu, rec) => tipo === "claude" ? "claude" : rec === "red" || tipo === "subida" || tipo === "descarga" ? "red" : (rec === "gpu" || gpu >= 12 || ["voz", "seleccion", "idioma", "transcribir", "render3d", "reescalar", "ia"].includes(tipo) ? "gpu" : "cpu");
+  for (const r of (M.hist && M.hist.lista) || []) if (r.fin >= t0) items.push(r.tipo === "claude" ?
+    // Claude leyendo y escribiendo (4-dic): un bloque por racha de respuestas de una sesión; «pensó» = solo tiempo de modelo
+    {k: `h${r.ini}${r.tipo}${r.ses || ""}`, a: r.ini, b: r.fin, l: "claude", tipo: "claude", cls: "", v: r.sub || "", ico: "🤖", et: r.sub || "Claude", dur: r.dur,
+      tip: `<b>🤖 Claude leyendo y escribiendo</b>${r.sub ? "<br>" + esc(r.sub) : ""}<br><span class="m">${hhmm(r.ini)} – ${hhmm(r.fin)} · esperaste a Claude</span> <b>${reloj(r.dur)}</b>` +
+        `<br><span class="m">${r.resp || 1} respuesta${(r.resp || 1) > 1 ? "s" : ""}${r.sal ? ` · ${(r.sal / 1000).toFixed(1)} mil tokens escritos` : ""}${r.fin - r.ini - r.dur > 5 ? ` · lo demás (${corto(r.fin - r.ini - r.dur)}) corrieron herramientas` : ""}</span>`,
+      txt: `🤖 ${r.sub || "Claude"}`} :
+    {k: `h${r.ini}${r.tipo}`, a: r.ini, b: r.fin, l: lane(r.tipo, r.gpu), tipo: r.tipo, cls: "", v: r.video || "", ico: r.icono || "", et: r.etiqueta, dur: r.dur,
     tip: `<b>${r.icono || ""} ${esc(r.etiqueta)}</b>${r.video ? "<br>" + esc(r.video) : ""}<br><span class="m">${hhmm(r.ini)} – ${hhmm(r.fin)} · duró</span> <b>${reloj(r.dur)}</b><br><span class="m">CPU ${r.cpu} % · GPU ${r.gpu} %${r.espera ? " · esperó " + corto(r.espera) : ""}</span>`, txt: `${r.icono || ""} ${r.etiqueta}`});
+  for (const s of d.claude || []) if (s.pensando && busyDe(s) && t - s.pensando[1] < 45 && !s.oculta) items.push({k: `c${s.id}`, a: s.pensando[0], b: t, l: "claude", tipo: "claude", cls: "vivo",
+    tip: `<b>🤖 Claude leyendo y escribiendo</b><br>${esc(s.nombre)}<br><span class="m">desde ${hhmm(s.pensando[0])} · ${s.pensando[3]} respuesta${s.pensando[3] > 1 ? "s" : ""}, ha pensado</span> <b>${reloj(s.pensando[2])}</b>`,
+    txt: `🤖 ${s.nombre}`});
   for (const j of d.trabajos || []) items.push({k: `j${j.id}`, a: j.ini, b: Math.max(t, j.eta_fin || (t + 60)), l: lane(j.tipo, j.gpu, j.recurso), tipo: j.tipo, cls: "vivo",
     tip: `<b>${j.icono} ${esc(j.etiqueta)}</b>${j.video ? "<br>" + esc(j.video) : ""}<br><span class="m">desde ${hhmm(j.ini)} · lleva</span> <b>${reloj(t - j.ini)}</b>${j.eta_fin ? `<br><span class="m">termina ≈</span> <b>${hhmm(j.eta_fin)}</b>` : ""}`, txt: `${j.icono} ${j.etiqueta}${j.video ? " · " + j.video : ""}`});
   for (const c of d.cola || []) items.push({k: `q${c.id}`, a: c.ini, b: c.fin, l: c.gpu ? "gpu" : (c.tipo === "subida" || c.tipo === "descarga" ? "red" : "cpu"), tipo: c.tipo, cls: "prev",
@@ -1545,7 +1554,7 @@ function gantt() {
   const MAXF = 4;                                     // tope de filas por carril: lo que no cabe se encima en la fila que se libera antes
   const g = $("mq-gantt");
   if (!g.firstChild) {
-    g.innerHTML = `<div class="mq-eje"></div>` + ["gpu", "cpu", "red"].map(l => `<div class="mq-carril" data-l="${l}"><span class="nom">${REC[l]}</span><div class="pista"><svg viewBox="0 0 1000 100" preserveAspectRatio="none"><path class="area"/><path class="lin" fill="none" vector-effect="non-scaling-stroke"/></svg></div></div>`).join("") +
+    g.innerHTML = `<div class="mq-eje"></div>` + ["gpu", "cpu", "red", "claude"].map(l => `<div class="mq-carril" data-l="${l}"><span class="nom">${REC[l]}</span><div class="pista"><svg viewBox="0 0 1000 100" preserveAspectRatio="none"><path class="area"/><path class="lin" fill="none" vector-effect="non-scaling-stroke"/></svg></div></div>`).join("") +
       `<div class="mq-futuro"></div><div class="mq-ahora"></div>`;
   }
   // eje
@@ -1556,7 +1565,7 @@ function gantt() {
   for (let x = Math.ceil(t0 / paso) * paso; x <= t1; x += paso) if (Math.abs(X(x) - X(t)) / 100 * anchoEje > 30) marcas.push(x);   // la que choca con «ahora» se calla
   html(g, ".mq-eje", marcas.map(x => `<span style="left:${X(x)}%">${hhmm(x)}</span>`).join(""));
   const curvaDe = {gpu: [2, "#b45cff", 100], cpu: [1, "#3d7dff", 100], red: [4, "#1aa0e6", null]};
-  for (const l of ["gpu", "cpu", "red"]) {
+  for (const l of ["gpu", "cpu", "red", "claude"]) {
     const car = g.querySelector(`.mq-carril[data-l="${l}"]`), pista = car.querySelector(".pista");
     const its = items.filter(i => i.l === l && i.b >= t0 && i.a <= t1).sort((a, b) => a.a - b.a);
     const finFila = [];
@@ -1571,7 +1580,7 @@ function gantt() {
     const filas = Math.max(1, finFila.length);
     pista.style.height = (filas * 21 + 12) + "px";
     // curva de uso real (minutos guardados + los últimos segundos)
-    const [idx, color, tope] = curvaDe[l];
+    const [idx, color, tope] = curvaDe[l] || [-1, "", null];       // el carril de Claude no tiene curva
     const pts = (M.uso || []).filter(p => p[0] >= t0 - 60 && p[idx] != null).map(p => [p[0], p[idx]]);
     const ult = pts.length ? pts[pts.length - 1][0] : 0;
     for (const p of M.serie) if (p[0] > ult + 30 && p[idx] != null && idx !== 4) pts.push([p[0], p[idx]]);

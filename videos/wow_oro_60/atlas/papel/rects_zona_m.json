@@ -28,6 +28,66 @@
    ],
    "score": 0.762,
    "mapa": "mapas/ungoro.jpg"
+  },
+  "feralas": {
+   "rect": [
+    [
+     11160,
+     18656
+    ],
+    [
+     17832,
+     23104
+    ]
+   ],
+   "score": null,
+   "mapa": "mapas/feralas.jpg",
+   "fuente": "Wowhead (zona)"
+  },
+  "baldios": {
+   "rect": [
+    [
+     13866,
+     14836
+    ],
+    [
+     23594,
+     21322
+    ]
+   ],
+   "score": null,
+   "mapa": "mapas/baldios.jpg",
+   "fuente": "Wowhead (zona)"
+  },
+  "tuercespina": {
+   "rect": [
+    [
+     35244,
+     25058
+    ],
+    [
+     41370,
+     29142
+    ]
+   ],
+   "score": null,
+   "mapa": "mapas/tuercespina.jpg",
+   "fuente": "Wowhead (zona)"
+  },
+  "cuna_invierno": {
+   "rect": [
+    [
+     16688,
+     8192
+    ],
+    [
+     23504,
+     12736
+    ]
+   ],
+   "score": null,
+   "mapa": "mapas/cuna_invierno.jpg",
+   "fuente": "Wowhead (zona)"
   }
  },
  "losas": {
@@ -47,6 +107,63 @@
      "mapa": "ungoro",
      "px": 1060476,
      "en_su_mapa": 0.971
+    }
+   }
+  },
+  "oeste_kalimdor": {
+   "archivo": "atlas/papel/oeste_kalimdor_losas.jpg",
+   "tam": [
+    4096,
+    2304
+   ],
+   "zonas": {
+    "feralas": {
+     "mapa": "feralas",
+     "px": 871118,
+     "en_su_mapa": 0.984
+    },
+    "baldios": {
+     "mapa": "baldios",
+     "px": 972989,
+     "en_su_mapa": 0.972
+    }
+   }
+  },
+  "mundo_sur": {
+   "archivo": "atlas/papel/mundo_sur_losas.jpg",
+   "tam": [
+    4096,
+    2304
+   ],
+   "zonas": {
+    "feralas": {
+     "mapa": "feralas",
+     "px": 144401,
+     "en_su_mapa": 0.997
+    },
+    "baldios": {
+     "mapa": "baldios",
+     "px": 168725,
+     "en_su_mapa": 0.99
+    },
+    "tuercespina": {
+     "mapa": "tuercespina",
+     "px": 69167,
+     "en_su_mapa": 0.997
+    }
+   }
+  },
+  "cuna_norte": {
+   "archivo": "atlas/papel/cuna_norte_losas.jpg",
+   "tam": [
+    4096,
+    2304
+   ],
+   "zonas": {
+    "cuna_invierno": {
+     "mapa": "cuna_invierno",
+     "px": 1576148,
+     "en_su_mapa": 0.99
     }
    }
   }

@@ -24,7 +24,7 @@ OGF = OG + "forever\\"
 CREATIVO = OG + "CRONICAS10_forever.mp4"
 CODIGO = ("Usa el código CRONICAS10", -1.75)   # como Bandas (revisar-master 3-dic #10): el código del creativo coincide con la voz
 FIN_OG = ("Farmeo número cuatro: el cráter", -.4)   # primera frase de la escena siguiente − 0,4
-QUIEN = {"UgwE7vwboZ5X7aY_Q714AaABAg": "Jorge Soler", "UgzUEYkp1wGMUgrAizh4AaABAg": "Kaizerola"}
+QUIEN = {"UgwE7vwboZ5X7aY_Q714AaABAg": "Jorge Soler", "UgzUEYkp1wGMUgrAizh4AaABAg": "Kaizerola", "UgyUwd8E2hPVUT9ReCN4AaABAg": "Españoleitor"}
 
 
 def F(slug):
@@ -128,6 +128,10 @@ _LUGARES = {
              "Crepúsculo cultistas tela rúnica túnica capucha ruta en círculo",
     "sil_3": "Silithus escorpiones Pilapiedra colmenas desuello escamas cuero basto Fuerte Cenarion Un'Goro",
     "ung_1": "Un'Goro cráter volcán devilsaurios élites desuello cuero refugio del Alguacil vuelo",
+    "fer_1": "Feralas costa oeste La Masacre Eldre'Thalas tres alas Este Oeste Norte brujo sátiros imps tela vil tela rúnica "
+             "Mojache Plumaluna tope 5 mazmorras",
+    "tue_1": "Feralas Baldíos Trinquete barco Bahía del Botín Tuercespina Pix Xizzix misión semanal Bolsa Undermine reinicio",
+    "cuna_1": "Cuna del Invierno Vista Eterna Frondavil túnel furbolg sables de escarcha osos desuello cuero ruta",
 }
 try:
     _TOMAS = _json.load(open(os.path.join(_D, "atlas", "tomas", "_lista.json"), encoding="utf-8"))
@@ -166,7 +170,8 @@ def _fundido(i):
 VENTANAS = [(111.93, 117.53, "W1 cultistas (013 Fuerte → 014 Geólogo)"),
             (141.2, 145.0, "W2 campamento del Crepúsculo (017; la 018 es retail: no entra)"),
             (250.91, 255.15, "W3 desollando escorpiones (030 Silithus)"),
-            (417.38, 420.44, "W5 devilsaurio tirano en Un'Goro (049)")]
+            (417.38, 420.44, "W5 devilsaurio tirano en Un'Goro (049)"),
+            (563.87, 567.37, "W8 Feralas camino a las ruinas (066)")]
 # Ventanas cuyo beat de abajo NO sirve (033 = Nagrand de TBC, 052 = retail): el clip va ENCIMA de la toma, de otro beat.
 def _clipW(a, b, esc, desde, nota):
     return dict(tipo="video", ruta=os.path.join(_D, "medios", esc + ".mp4"), de=a, a=b, desde=desde, entra=_FV, sale=_FV,
@@ -307,6 +312,34 @@ FX = [
     # =========================================================== ung_2 (470-502,5): agradecimiento Kaizerola (2-dic, primera vez)
     com(("Kaizerola nos contó que", -.3), "UgzUEYkp1wGMUgrAizh4AaABAg", dur=7.6),
     pv(("y que encima las desuella", -.2), "o_desuello", "Desuello", dur=3.6, x=.78, y=.44),
+    rot(("Ahora toca subir por el oeste", -.1), "Siguiente parada: Feralas", sello="→", dur=3.4),
+    # =========================================================== fer_2 (clips): La Masacre en grupo + hotfix 1-dic
+    rot(("Y para los que tienen cuatro amigos", -.1), "La Masacre en grupo de 5 · ≈ 12 de oro/h (juego original)", sello="5", dur=4.6),
+    rot(("Immol'thar y Tsu'zee vuelven", -.6), "Ajuste del 1-dic: Immol'thar y Tsu'zee vuelven", sello="!", dur=4.2),
+    rot(("ahora pegan un diez por ciento más", -.2), "+10 % de daño en mazmorras 50+", sello="!", dur=3.6),
+    pv(("Más lento, más reparaciones", -.1), "o_reparar", "Más reparaciones", dur=3.4, x=.80, y=.40),
+    rot(("por el tributo del Rey Gordok", -.2), "Tributo del Rey Gordok ≠ montura", sello="✗", dur=3.8),
+    # =========================================================== burla1 (clips): crítica a Españoleitor (1-dic, primera vez)
+    # =========================================================== fer_1 (502,5-572): TOMA ATLAS; encima solo pt() y rotA
+    rotA(("Farmeo número cinco", -.1), "Farmeo 5", "La Masacre Este · brujos", dur=3.6),
+    pt(("para brujos", -.2), "ico_brujo", "Brujo", dur=3.6),
+    _clipW(533.37, 536.97, "scene-062", 5.0, "W7 brujo farmeando La Masacre Este (062; la 063 es un mago)"),
+    pt(("doscientos telas rúnicas", -.2), "o_pano_runico", "Tela rúnica", dur=3.6),
+    # =========================================================== tue_1 (617-689): TOMA ATLAS
+    rotA(("Farmeo número seis", -.1), "Farmeo 6", "misión semanal de Pix · nueva de Forever", dur=3.8),
+    _clipW(642.71, 649.39, "scene-073", 0.5, "W9 Tuercespina vanilla rumbo a Bahía del Botín (la 076 es retail)"),
+    rotA(("La recompensa es una Bolsa Undermine", -.1), "Bolsa Undermine", "pepita · cuarzo · collar · anillo", dur=4.0),
+    rotA(("las misiones de Pix que no", -.2), "Reinicio semanal", "lo que no termines, se borra", dur=3.6),
+    com(("Españoleitor T mil escribió", -.3), "UgyUwd8E2hPVUT9ReCN4AaABAg", dur=9.0),
+    rot(("Es una teoría seria", -.1), "Teoría seria: no cupo en un comentario", sello="?", dur=4.0),
+    rot(("en el lugar exacto que describiste", -.2), "La teoría que se cumple sola", sello="!", dur=4.0),
+    # =========================================================== cuna_1 (735-804,5): TOMA ATLAS
+    _clipW(747.11, 750.71, "scene-090", 2.0, "W10 camino nevado a la puerta de Vista Eterna (090; la 088 trae logo)"),
+    rotA(("Farmeo número siete", -.1), "Farmeo 7", "sables y osos · desuello 280+", dur=3.8),
+    pt(("Esto es desuello", -.2), "o_desuello", "Desuello 280+", dur=3.4),
+    pt(("una treintena de Cuero basto", -.2), "o_cuero_basto", "Cuero basto", dur=3.4),
+    rotA(("Vendido, rondaba los nueve", -.2), "≈ 9 de oro por hora", "sables · juego original", dur=3.4),
+    rotA(("Algo menos: unos siete", -.2), "≈ 7 de oro por hora", "osos · sin medir en Forever", dur=3.4),
 ]
 
 FX = [d for x in FX for d in (x if isinstance(x, list) else [x])]
@@ -319,6 +352,7 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="EQUITACIÓN GRATIS", en="te sale gratis", dur=2.8, tam=130, color="amarillo", y=.16),
     dict(texto="7 DE CADA 10", en=("Unos siete de cada diez", .1), dur=2.8, tam=140, color="amarillo", y=.16),
     dict(texto="LA MISMA MALA SUERTE", en="la misma mala suerte", dur=2.6, tam=110, color="rojo", y=.16),
+    dict(texto="CINCO AGRADECIMIENTOS", en=("hoy van cinco agradecimientos", .1), dur=2.8, tam=110, color="amarillo", y=.16),
     dict(texto="10 % DE DESCUENTO", en=("un diez por ciento de descuento", .1), dur=2.8, tam=130, color="amarillo", y=.16),
 ]
 SFX = {}

@@ -809,6 +809,655 @@ HUECOS["ung_1"] = [[round(tPat - .4, 2), round(tSuyo + .5, 2), "devilsaurios él
                    [round(tCae + .1, 2), round(tPri + .5, 2), "pelea y desuello de un devilsaurio (Un'Goro)"]]
 json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
+# ======================================================================= fer_1 · FERALAS: La Masacre (Eldre'Thalas), brujos 55-57
+# Papel oeste_kalimdor (costa oeste con mar rayado) + losa de Feralas con su mapa M. Dirección por frase (★ = improvisado de la voz):
+#  «Feralas está en la costa oeste de Kalimdor, al norte de Silithus y sur de Desolace» → la cámara ENTRA DESDE EL MAR (bajo, de oeste a
+#    este), olas de luz azul besan la costa y la losa de Feralas sube; letreros DESOLACE (norte) y flecha al sur hacia Silithus
+#  «bosque húmedo, árboles enormes» → el bosque del bioma crece en la losa + bruma húmeda · «en medio de todo, La Masacre» → onda dorada
+#  «las ruinas de la antigua ciudad élfica, partida en tres alas» → ★ un aro dorado se PARTE en tres arcos de color (Este, Oeste, Norte),
+#    cada uno con su letrero y su farol · «cada ala… llenarte o vaciarte la bolsa» → monedas y bolsa vacía latiendo
+#  «Farmeo 5: La Masacre Este para brujos» → la cámara baja al ala Este, el aro Este brilla en púrpura de brujo
+#  HUECO 1 (brujo limpiando) · «sátiros e imps» → sátiros e imps del juego se despliegan del mapa en el ala Este
+#  «17 telas viles y 200+ runicas por hora, ~27 de oro» → láminas de tela cayendo en pilas con su cifra + monedas
+#  «no convierte al brujo en la mejor clase… caso de clase… no medido» → ★ la cifra «27» se tacha y queda «SIN MEDIR EN FOREVER»
+#  «vuelas al puesto de tu facción en Feralas» → dos vuelos: Mojache (Horda, rojo) y Plumaluna (Alianza, azul) · «caminas hasta las ruinas»
+#    → las dos rutas se trazan hacia La Masacre y el grunt camina la de la Horda · HUECO 2 (entrada a las ruinas)
+#  «tope de cinco mazmorras por hora» → cinco sellos en fila «5 / h» · «cada reinicio cuenta» → La Masacre late; la cámara sale al papel.
+FR0, FR1 = 502.5, 572.0
+(FX0, FY0), (FX1, FY1) = RZM["zonas"]["feralas"]["rect"]
+(OX0, OY0), (OX1, OY1) = RECTS["oeste_kalimdor"]["rect"]
+
+
+def MF(fu, fv):
+    """fracción (x/100, y/100) del mapa M de Feralas → u,v del papel oeste_kalimdor."""
+    x, y = FX0 + fu * (FX1 - FX0), FY0 + fv * (FY1 - FY0)
+    return [round((x - OX0) / (OX1 - OX0), 4), round((y - OY0) / (OY1 - OY0), 4)]
+
+
+f_fer, f_cos, f_oes, f_kal = (W("fer_1_0", "Feralas"), W("fer_1_0", "costa"), W("fer_1_0", "oeste"), W("fer_1_0", "Kalimdor"))
+f_nor, f_sil, f_sur, f_des = W("fer_1_0", "norte"), W("fer_1_0", "Silithus"), W("fer_1_0", "sur"), W("fer_1_0", "Desolace")
+f_bos, f_arb, f_eno, f_mas = W("fer_1_0", "bosque"), W("fer_1_0", "arboles"), W("fer_1_0", "enormes"), W("fer_1_0", "masacre")
+f_ruin, f_eld, f_tres, f_este, f_oeste, f_norte, f_bols = (W("fer_1_1", "ruinas"), W("fer_1_1", "Eldre'Thalas"), W("fer_1_1", "tres"),
+                                                          W("fer_1_1", "este"), W("fer_1_1", "oeste"), W("fer_1_1", "norte"), W("fer_1_1", "bolsa"))
+f_cada, f_llen = W("fer_1_1", "cada"), W("fer_1_1", "llenarte")
+f_farm, f_mas2, f_este2, f_bru, f_orig = (W("fer_1_2", "Farmeo"), W("fer_1_2", "Masacre"), W("fer_1_2", "Este"), W("fer_1_2", "brujos"),
+                                          W("fer_1_2", "original"))
+f_55, f_limp, f_sat, f_imp = W("fer_1_2", "cincuenta"), W("fer_1_2", "limpiaba"), W("fer_1_2", "satiros"), W("fer_1_2", "imps")
+f_17, f_viles, f_200, f_run, f_hora, f_27, f_oro, f_vend = (W("fer_1_3", "diecisiete"), W("fer_1_3", "viles"), W("fer_1_3", "doscientos"),
+                                                            W("fer_1_3", "runicas"), W("fer_1_3", "hora"), W("fer_1_3", "veintisiete"),
+                                                            W("fer_1_3", "oro"), W("fer_1_3", "vendes"))
+f_27b, f_mej, f_caso, f_area, f_for, f_med = (W("fer_1_4", "veintisiete"), W("fer_1_4", "mejor"), W("fer_1_4", "caso"), W("fer_1_4", "area"),
+                                              W("fer_1_4", "Forever"), W("fer_1_4", "medido"))
+f_vue, f_pue, f_fac, f_fer2, f_cam, f_rui2, f_cin, f_maz, f_rei = (W("fer_1_5", "vuelas"), W("fer_1_5", "puesto"), W("fer_1_5", "faccion"),
+                                                                  W("fer_1_5", "Feralas"), W("fer_1_5", "caminas"), W("fer_1_5", "ruinas"),
+                                                                  W("fer_1_5", "cinco"), W("fer_1_5", "mazmorras"), W("fer_1_5", "reinicio"))
+
+MASA0, MOJA0, PLUM0 = MF(.620, .333), MF(.752, .438), MF(.311, .446)
+losaF, POLF = ZONA("oeste_kalimdor", "feralas", [(f_fer - .4, None)], puntos=[MASA0, MOJA0, PLUM0])
+MASA, MOJA, PLUM = (adentro(POLF, p) for p in (MASA0, MOJA0, PLUM0))
+losaF[0].update(brillo="#7fe0a0", brilloAncho=2.4)
+ALA_E, ALA_O, ALA_N = off(MASA, 4.2, 1.2), off(MASA, -4.2, 1.2), off(MASA, 0, -4.4)
+COSTA = [.17, .62]                                       # costa oeste de Feralas (papel)
+MAR = [.05, .62]
+VERDE_F, AZUL_F, MORADO_F = "#7fe0a0", "#6ab8ff", "#b46aff"
+
+cf = [PAPEL("oeste_kalimdor")] + losaF
+# «costa oeste de Kalimdor»: olas de luz azul que llegan a la costa desde el mar (la cámara entra por ahí)
+for i in range(3):
+    t = f_cos - .4 + i * .55
+    cf += [dict(tipo="nova", u=MAR[0] + .05 * i, v=MAR[1] + .06 * (i - 1), radio=9 + 2 * i, t0=t, t1=t + 1.8, cada=2.0, color=AZUL_F, intensidad=12)]
+cf += [LET(f_cos - .1, f_oes + 1.6, COSTA, "COSTA OESTE", sub="Kalimdor", dy=6.0, px=30),
+       dict(tipo="luz", color="#9ad0ff", xyz=xyz(COSTA, 3.0), dist=22, decae=1.2,
+            intensidad=[[f_fer - .4, 0], [f_cos + .2, 16], [f_sil, 16], [f_sil + 1.0, 0]])]
+# «norte de Silithus, sur de Desolace»: letrero arriba (Desolace) y flecha que baja a Silithus
+DESO, SILI_F = [.42, .22], [.46, .985]
+cf += [LET(f_des - .3, f_bos - .3, DESO, "DESOLACE", sub="al norte", dy=4.6, px=26),
+       flecha(MASA, off(SILI_F, 0, -1.0), f_sil - .3, "#ffd27a", dur=1.3, ancho=1.0, arco=3.0, curva=.1, op=[[f_bos - .1, 1], [f_bos + .6, 0]]),
+       LET(f_sil - .2, f_bos - .3, off(SILI_F, 0, -2.5), "SILITHUS", sub="al sur", dy=4.2, px=26)]
+# «bosque húmedo, árboles enormes»: el bioma crece en la losa (sin tapar La Masacre) + bruma húmeda
+HUE = [[round(MASA[0] + 5.6 * math.cos(a) / 100, 4), round(MASA[1] + 5.6 * math.sin(a) / D_S, 4)] for a in [i * math.pi / 6 for i in range(12)]]
+cf += [dict(tipo="arboles", poligono=POLF, huecos=[HUE], n=130, tam=.75, semilla=31, color="#2f7a3a", crecer=[f_bos - .1, f_eno + 1.0],
+            op=[[f_bos - .2, 0], [f_bos, 1], [f_este - .4, 1], [f_este + .8, .55], [FR1 - 3, .55], [FR1 - 1, 0]]),
+       dict(tipo="niebla", n=22, poligono=POLF, color="#bfe4d0", tam=10, alto=2.0, deriva=[.0015, -.001], semilla=9,
+            op=[[f_bos, 0], [f_arb, .4], [f_este - .6, .4], [f_este + .6, 0]]),
+       polvo(f_bos, 1.4, poligono=POLF, n=50, trozos=0, tam=1.6, vel=.8, sube=.5, color="#cfe8d4", semilla=211)]
+# «en medio de todo, La Masacre»: onda dorada + sello
+cf += [dict(tipo="nova", u=MASA[0], v=MASA[1], radio=9, t0=f_mas - .1, t1=f_mas + 1.3, cada=2.0, color=ORO, intensidad=18),
+       dict(tipo="sello", u=MASA[0], v=MASA[1], radio=6.4, color=ORO, t0=f_mas - .1, dur=.7, gira=3, semilla=17,
+            op=[[f_mas - .15, 0], [f_mas - .1, 1], [f_tres + .5, 1], [f_tres + 1.1, 0]]),
+       LET(f_mas, f_ruin + 2.0, MASA, "LA MASACRE", sub="Eldre'Thalas", dy=7.0, px=32)]
+# ★ «partida en tres alas»: el aro se PARTE en tres arcos (E morado, O verde, N azul) con su letrero y farol
+cf.append(dict(tipo="sello", u=MASA[0], v=MASA[1], radio=6.4, color=ORO, t0=f_tres - .15, dur=.5, gira=-2, semilla=18,
+               estrella=True,
+               op=[[f_tres - .2, 0], [f_tres - .15, 1], [f_este - .1, 1], [f_este + .3, 0]]))
+for ala, col, t, nom, sem in ((ALA_E, MORADO_F, f_este, "ALA ESTE", 41), (ALA_O, VERDE_F, f_oeste, "ALA OESTE", 42), (ALA_N, AZUL_F, f_norte, "ALA NORTE", 43)):
+    cf += [dict(tipo="sello", u=ala[0], v=ala[1], radio=2.5, color=col, t0=t - .1, dur=.6, gira=3, semilla=sem,
+                op=[[t - .15, 0], [t - .1, 1], [FR1 - 4, 1], [FR1 - 2, 0]]),
+           dict(tipo="nova", u=ala[0], v=ala[1], radio=4.0, t0=t - .05, t1=t + 1.2, cada=2.0, color=col, intensidad=18),
+           dict(tipo="modelo", gltf=CANDELABRO, u=ala[0], v=ala[1], alto=2.2, t0=t, t1=FR1 - 3, dy=0, entra="escala", mancha=False),
+           LET(t - .05, t + 1.9, ala, nom, dy=4.6, px=26)]
+# «llenarte o vaciarte la bolsa»: monedas que brotan y una bolsa que late
+cf += [dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_02"), u=ALA_E[0], v=ALA_E[1], ancho=1.8, giro=0, t0=f_llen - .1, dur=.5,
+            alto=3.6, dy=.2, borde="#c9a24a", op=[[f_llen - .15, 0], [f_llen, 1], [f_farm - .1, 1], [f_farm + .4, 0]]),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_bag_10"), u=ALA_O[0], v=ALA_O[1], ancho=2.0, giro=-6, t0=f_bols - .5, dur=.5,
+            alto=3.6, dy=.2, borde="#c9a24a", op=[[f_bols - .55, 0], [f_bols - .5, 1], [f_farm - .1, 1], [f_farm + .4, 0]]),
+       polvo(f_llen, .6, u=ALA_E[0], v=ALA_E[1], radio=.008, n=14, trozos=0, tam=.6, vel=.6, sube=.5, color=ORO, semilla=221)]
+# «Farmeo 5: La Masacre Este para brujos»: el ala Este late en púrpura de brujo
+cf += [dict(tipo="luz", color=MORADO_F, xyz=xyz(ALA_E, 3.0), dist=12, decae=1.3,
+            intensidad=[[f_este2 - .2, 0], [f_este2 + .4, 22], [f_orig, 22], [f_limp + 3.2, 12], [f_cin - .5, 12], [f_cin + .3, 0]]),
+       dict(tipo="nova", u=ALA_E[0], v=ALA_E[1], radio=5.0, t0=f_este2, t1=f_bru + 1.6, cada=1.0, color=MORADO_F, intensidad=22),
+       LET(f_bru - .1, f_55 - .1, ALA_E, "BRUJO", sub="La Masacre Este", dy=6.6, px=30),
+       LET(f_orig, f_55 - .1, off(ALA_E, 0, 3), "JUEGO ORIGINAL", dy=5.0, px=24),
+       LET(f_55 - .05, f_limp + 1.2, ALA_E, "NIVEL 55 - 57", sub="limpia sátiros e imps", dy=6.6, px=30),
+       dict(tipo="nova", u=ALA_E[0], v=ALA_E[1], radio=3.0, t0=f_orig + .2, t1=f_orig + 1.0, cada=2.0, color=MORADO_F, intensidad=26),
+       dict(tipo="nova", u=ALA_E[0], v=ALA_E[1], radio=3.0, t0=f_limp, t1=f_limp + 1.0, cada=2.0, color=MORADO_F, intensidad=26)]
+# ★ «satiros e imps»: sátiros e imps del juego se despliegan del mapa en el ala Este
+PSAT = [off(ALA_E, -2.4, 1.6), off(ALA_E, 2.2, 2.0), off(ALA_E, 0.6, -2.4)]
+PIMP = [off(ALA_E, 3.6, -.4), off(ALA_E, -3.6, -1.2)]
+for k, p in enumerate(PSAT):
+    t = f_sat + .05 + k * .18
+    cf.append(dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/satiro.png", u=p[0], v=p[1], alto=3.4, t0=t, t1=f_cin - .2,
+                   elev=[[t, 0], [t + .55, 1]], sale=[[0, 0]], op=[[t, 1], [f_cin - .8, 1], [f_cin - .2, 0]], dy=.03, semilla=600 + k,
+                   **({"estrella": True} if k == 0 else {})))
+for k, p in enumerate(PIMP):
+    t = f_imp + .05 + k * .18
+    cf.append(dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/imp.png", u=p[0], v=p[1], alto=2.6, t0=t, t1=f_cin - .2,
+                   elev=[[t, 0], [t + .55, 1]], sale=[[0, 0]], op=[[t, 1], [f_cin - .8, 1], [f_cin - .2, 0]], dy=.03, semilla=620 + k))
+cf.append(polvo(f_sat, .7, u=ALA_E[0], v=ALA_E[1], radio=.012, n=30, trozos=8, tam=1.0, vel=1.0, sube=.8, color="#6a2a8a", semilla=231))
+# «17 telas viles, 200+ rúnicas, ~27 de oro»: láminas de tela cayendo en dos pilas + monedas
+PIL_V, PIL_R = off(ALA_E, -2.2, 6.4), off(ALA_E, 2.4, 6.4)
+for j in range(4):
+    cf += [dict(tipo="lamina", imagen=icono_grande("inv_fabric_felcloth_ebon"), u=PIL_V[0], v=PIL_V[1], ancho=1.7, giro=j * 6 - 9,
+                t0=f_17 - .1 + j * .2, dur=.5, alto=1.0 + j * .5, dy=.2, borde="#8a5acc", op=[[f_run + .2, 1], [f_run + .9, 0]]),
+           polvo(f_17 - .1 + j * .2, .3, u=PIL_V[0], v=PIL_V[1], radio=.007, n=8, trozos=0, tam=.5, vel=.5, sube=.4, color="#b490e0", semilla=240 + j)]
+    cf += [dict(tipo="lamina", imagen=icono_grande("inv_fabric_purplefire_01"), u=PIL_R[0], v=PIL_R[1], ancho=1.7, giro=j * 6 - 9,
+                t0=f_200 - .1 + j * .12, dur=.5, alto=1.0 + j * .5, dy=.2, borde="#c9a24a", op=[[f_oro + .8, 1], [f_oro + 1.4, 0]]),
+           polvo(f_200 - .1 + j * .12, .3, u=PIL_R[0], v=PIL_R[1], radio=.007, n=8, trozos=0, tam=.5, vel=.5, sube=.4, color="#e0b0a0", semilla=250 + j)]
+cf += [LET(f_17 - .1, f_200 + .4, PIL_V, "x 17 / h", sub="Tela vil", dy=5.6, px=28),
+       LET(f_200 - .05, f_oro + 1.0, PIL_R, "200+ / h", sub="Tela rúnica", dy=5.6, px=28),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_02"), u=off(ALA_E, 0, 10)[0], v=off(ALA_E, 0, 10)[1], ancho=2.0, giro=0,
+            t0=f_27 - .1, dur=.6, alto=2.4, dy=.25, borde="#c9a24a", op=[[f_27b + 1.6, 1], [f_27b + 2.2, 0]]),
+       LET(f_27 - .1, f_27b + 1.6, off(ALA_E, 0, 10), "~27 de oro / h", sub="estimación, juego original", dy=5.8, px=28)]
+cf += [dict(tipo="nova", u=PIL_R[0], v=PIL_R[1], radio=3.0, t0=f_oro - .1, t1=f_oro + .9, cada=2.0, color=ORO, intensidad=22),
+       flecha(PIL_R, off(ALA_E, 0, 10), f_vend - .1, "#ffd27a", dur=1.2, ancho=1.0, arco=3.0, curva=.1, op=[[f_27b + .3, 1], [f_27b + 1.0, 0]]),
+       dict(tipo="sello", u=off(ALA_E, 0, 10)[0], v=off(ALA_E, 0, 10)[1], radio=1.8, color=ROJO, t0=f_27b - .1, dur=.5, gira=3, semilla=62,
+            op=[[f_27b - .15, 0], [f_27b - .1, 1], [f_27b + 1.2, 1], [f_27b + 1.8, 0]]),
+       LET(f_27b + 1.3, f_mej + .9, ALA_E, "¿LA MEJOR CLASE?", dy=7.2, px=28),
+       dict(tipo="nova", u=ALA_E[0], v=ALA_E[1], radio=4.0, t0=f_27b + 1.5, t1=f_27b + 2.3, cada=2.0, color=ROJO, intensidad=20)]
+# ★ «no convierte al brujo en la mejor clase… no medido en Forever»: el sello dorado se tacha en rojo y queda «SIN MEDIR»
+cf += [dict(tipo="sello", u=ALA_E[0], v=ALA_E[1], radio=3.6, color=ROJO, t0=f_mej - .1, dur=.6, gira=-3, semilla=61,
+            estrella=True,
+            op=[[f_mej - .15, 0], [f_mej - .1, 1], [f_vue - .6, 1], [f_vue + .2, 0]]),
+       LET(f_caso - .1, f_for - .1, ALA_E, "CASO DE CLASE", sub="cualquier clase con daño de área", dy=7.2, px=28),
+       LET(f_for, f_vue - .2, ALA_E, "SIN MEDIR EN FOREVER", dy=7.2, px=28)]
+# «vuelas al puesto de tu facción en Feralas, caminas hasta las ruinas»: Mojache (Horda) y Plumaluna (Alianza)
+cf += [dict(tipo="sello", u=MOJA[0], v=MOJA[1], radio=1.9, color=ROJO, t0=f_pue - .1, dur=.6, gira=3, semilla=71,
+            op=[[f_pue - .15, 0], [f_pue - .1, 1], [FR1 - 3, 1], [FR1 - 1.4, 0]]),
+       dict(tipo="sello", u=PLUM[0], v=PLUM[1], radio=1.9, color=AZUL_F, t0=f_pue - .1, dur=.6, gira=-3, semilla=72,
+            op=[[f_pue - .15, 0], [f_pue - .1, 1], [FR1 - 3, 1], [FR1 - 1.4, 0]]),
+       dict(tipo="nova", u=MOJA[0], v=MOJA[1], radio=3.4, t0=f_fac - .1, t1=f_fac + 1.1, cada=2.0, color=ROJO, intensidad=16),
+       dict(tipo="nova", u=PLUM[0], v=PLUM[1], radio=3.4, t0=f_fac - .1, t1=f_fac + 1.1, cada=2.0, color=AZUL_F, intensidad=16),
+       flecha([.02, .45], PLUM, f_vue - .1, "#bfe4ff", dur=1.3, ancho=1.0, arco=4.0, curva=.1, op=[[f_cam + .4, 1], [f_cam + 1.0, 0]]),
+       flecha([.98, .55], MOJA, f_vue - .1, "#ffb0a0", dur=1.3, ancho=1.0, arco=4.0, curva=-.1, op=[[f_cam + .4, 1], [f_cam + 1.0, 0]]),
+       LET(f_pue, f_fer2 + 1.2, MOJA, "MOJACHE", sub="Horda", dy=4.4, px=24),
+       LET(f_pue, f_fer2 + 1.2, PLUM, "PLUMALUNA", sub="Alianza", dy=4.4, px=24)]
+RU_H = [MOJA, adentro(POLF, off(MOJA, -3, -3.5)), adentro(POLF, off(MASA, 5.5, 5)), ALA_E]
+RU_A = [PLUM, adentro(POLF, off(PLUM, 3.5, -3)), adentro(POLF, off(MASA, -5.5, 5)), ALA_O]
+CAM_T = f_cam - .05
+cf += [dict(tipo="ruta", ruta=RU_H, t0=CAM_T, dur=2.4, color=ROJO, borde="#3a0a08", ancho=.34, guion=1.0, hueco=.55, dy=.12,
+            op=[[CAM_T - .05, 1], [FR1 - 3, 1], [FR1 - 1.4, 0]]),
+       dict(tipo="ruta", ruta=RU_A, t0=CAM_T, dur=2.4, color=AZUL_F, borde="#0a1a3a", ancho=.34, guion=1.0, hueco=.55, dy=.12,
+            op=[[CAM_T - .05, 1], [FR1 - 3, 1], [FR1 - 1.4, 0]]),
+       dict(tipo="huellas", ruta=RU_H, t0=CAM_T + .2, dur=2.6, tam=.7, paso=.7, lado=.2, color="#3a2412", fresca=.5, dy=.08,
+            op=[[CAM_T, 1], [f_cin - .2, 1], [f_cin + .6, 0]]),
+       dict(tipo="modelo", gltf=GRUNT, u=RU_H[0][0], v=RU_H[0][1], alto=1.5, anim="Run", t0=CAM_T, t1=CAM_T + 2.6, entra="escala",
+            camina=[[CAM_T + i * 2.4 / 3, u, v] for i, (u, v) in enumerate(RU_H)])]
+# «tope de cinco mazmorras por hora»: cinco sellos en fila «5 / h» + «cada reinicio cuenta»
+FILA = [off(MASA, -6 + 3 * i, 9.5) for i in range(5)]
+for i, p in enumerate(FILA):
+    t = f_cin + i * .22
+    cf += [dict(tipo="sello", u=p[0], v=p[1], radio=1.05, color=ORO, t0=t, dur=.5, gira=3, semilla=700 + i,
+                op=[[t - .05, 0], [t, 1], [FR1 - 1.8, 1], [FR1 - .6, 0]]),
+           polvo(t, .35, u=p[0], v=p[1], radio=.006, n=8, trozos=0, tam=.5, vel=.5, sube=.4, color=ORO, semilla=720 + i)]
+cf += [LET(f_cin - .1, f_rei + .2, off(MASA, 0, 9.5), "TOPE: 5 MAZMORRAS / HORA", dy=4.6, px=26),
+       dict(tipo="nova", u=MASA[0], v=MASA[1], radio=7.0, t0=f_rei, t1=FR1 - 1.2, cada=.9, color=ORO, intensidad=20)]
+
+tFin = FR1
+camf = [dict(t=FR0, u=.02, v=.60, dist=46, incl=62, giro=84),                                    # EN EL MAR, mirando al este
+        dict(t=f_cos + .4, u=.10, v=.60, dist=38, incl=58, giro=92),                            # entra por la costa
+        dict(t=f_kal + .6, u=.20, v=.56, dist=44, incl=56, giro=100),
+        dict(t=f_des + 1.0, u=.34, v=.46, dist=52, incl=58, giro=112),                          # sube a ver Silithus / Desolace
+        dict(t=f_bos + .8, u=.40, v=.55, dist=36, incl=52, giro=130),                           # bosque
+        dict(t=f_mas + .6, u=MASA[0] - .04, v=MASA[1] + .04, dist=26, incl=50, giro=150),      # La Masacre
+        dict(t=f_tres + .3, u=MASA[0], v=MASA[1] + .01, dist=22, incl=52, giro=168),            # tres alas
+        dict(t=f_llen + .2, u=MASA[0] - .01, v=MASA[1] + .02, dist=24, incl=48, giro=190),
+        dict(t=f_este2 + .5, u=ALA_E[0], v=ALA_E[1] + .02, dist=18, incl=44, giro=214),         # ala Este
+        dict(t=f_sat + .5, u=ALA_E[0] + .005, v=ALA_E[1] + .03, dist=16, incl=42, giro=236),
+        dict(t=f_17 + .4, u=off(ALA_E, 0, 3.5)[0], v=off(ALA_E, 0, 3.5)[1], dist=20, incl=48, giro=252),   # las pilas
+        dict(t=f_27 + .5, u=off(ALA_E, 0, 5)[0], v=off(ALA_E, 0, 5)[1], dist=24, incl=52, giro=268),
+        dict(t=f_mej + .5, u=ALA_E[0], v=ALA_E[1] + .02, dist=20, incl=48, giro=282),
+        dict(t=f_pue + .3, u=MASA[0] + .02, v=MASA[1] + .04, dist=40, incl=56, giro=292),       # los dos puestos
+        dict(t=f_cam + .7, u=MASA[0] + .02, v=MASA[1] + .06, dist=34, incl=54, giro=302),
+        dict(t=f_cin + .4, u=MASA[0], v=MASA[1] + .06, dist=24, incl=48, giro=316),
+        dict(t=f_rei + .4, u=MASA[0], v=MASA[1] + .04, dist=26, incl=50, giro=328),
+        dict(t=FR1 - 2.4, u=.52, v=.50, dist=54, incl=58, giro=338),
+        dict(t=FR1, u=.50, v=.56, dist=66, incl=60, giro=344)]                                    # sale al papel
+EST_F = ["«partida en tres alas» → el aro de La Masacre se parte en tres sellos de color: Este, Oeste y Norte, cada uno con su farol → principio 2 (el sustantivo se vuelve objeto)",
+         "«sátiros e imps» → 3 sátiros y 2 imps del juego (Wildspawn) se despliegan del mapa en el ala Este → principio 2",
+         "«no lo ha medido nadie» → el aro del brujo se tacha en rojo y el letrero pasa a «SIN MEDIR EN FOREVER» → principio 7"]
+toma("fer_1", FR0, FR1, cf, camf, sol=[-35, 72, 25], desenfoque=8, focoRango=.2, estrella=EST_F,
+     anclas=dict(feralas=[*MASA, 4.0], masacre=[*MASA, 2.0], mojache=[*MOJA, 1.0], plumaluna=[*PLUM, 1.0], ala_este=[*ALA_E, 1.5]))
+HUECOS["fer_1"] = [[round(f_limp - .2, 2), round(f_limp + 3.4, 2), "brujo limpiando sátiros e imps con daño de área en La Masacre Este (Eldre'Thalas)"],
+                   [round(f_rui2 + .1, 2), round(f_rui2 + 3.6, 2), "grupo entrando a las ruinas de Eldre'Thalas (La Masacre), Feralas"]]
+json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+# ======================================================================= tue_1 · LA MISIÓN DE PIX XIZZIX: Feralas → Baldíos → Trinquete → barco → Bahía del Botín
+# Papel mundo_sur (Kalimdor + mar + Reinos del Este, sur) y TRES losas (Feralas, Baldíos, Vega de Tuercespina): es el ALEJAMIENTO LARGO
+# de la serie (la cámara cruza el mar), sin el orbitar de las otras tomas. Dirección por frase (★ = improvisado de la voz):
+#  «misión semanal de La Masacre… empieza al otro lado del mar» → la cámara arranca sobre Feralas (La Masacre late) y SE ALEJA hasta
+#    ver Kalimdor + mar + Reinos del Este; ★ olas de luz azul recorren el mar entre los dos continentes
+#  «Pix Xizzix, Bahía del Botín, extremo sur de la Vega de Tuercespina» → la losa de Tuercespina sube en el otro continente; Pix (npc
+#    real 121329) se despliega del mapa con su letrero «PIX XIZZIX» · «puerto goblin» → faroles en la bahía
+#  «la ruta: Feralas → Baldíos → Trinquete → barco → Bahía» → la ruta dorada se TRAZA tramo por tramo con la voz (vuelo, camino, mar);
+#    ★ el barco = un marinero del juego navega la ruta de mar dejando una estela de olas
+#  «hablas con Pix, aceptas, vuelves por el mismo camino» → la misión (pergamino) se estampa; la ruta de regreso en azul
+#  «logística goblin» → sello goblin (engranaje) · «limpiar las tres alas de La Masacre en grupo de cinco» → la cámara salta a Feralas:
+#    tres sellos (E/O/N) y cinco sellos de grupo
+#  «Bolsa Undermine… pepita, gema, collar, anillo» → la bolsa del juego se abre y suelta sus 4 objetos (íconos reales) uno por uno
+#  «todo se vende, una vez por semana» → monedas y un calendario de 7 puntos que se enciende uno · ★ «el reinicio semanal se la lleva» →
+#    el pergamino de Pix se rompe en ceniza roja y Pix se da la vuelta sin despedirse.
+TU0, TU1 = 617.0, 689.0
+MS = "mundo_sur"
+(MSX0, MSY0), (MSX1, MSY1) = RECTS[MS]["rect"]
+
+
+def PM(zona, fu, fv):
+    """fracción (x/100, y/100) del mapa M de la zona → u,v del papel mundo_sur."""
+    (a, b), (c, d) = RZM["zonas"][zona]["rect"]
+    x, y = a + fu * (c - a), b + fv * (d - b)
+    return [round((x - MSX0) / (MSX1 - MSX0), 4), round((y - MSY0) / (MSY1 - MSY0), 4)]
+
+
+u_far, u_far2, u_for, u_mis, u_sem, u_mas, u_cur, u_emp, u_fer, u_otro, u_mar = (
+    W("tue_1_0", "Farmeo"), W("tue_1_0", "nuevo"), W("tue_1_0", "Forever"), W("tue_1_0", "mision"), W("tue_1_0", "semanal"),
+    W("tue_1_0", "masacre"), W("tue_1_0", "curioso"), W("tue_1_0", "empieza"), W("tue_1_0", "Feralas"), W("tue_1_0", "otro"),
+    W("tue_1_0", "mar"))
+u_pix, u_bah, u_bot, u_pue, u_gob, u_ext, u_veg, u_tue, u_rei, u_est = (
+    W("tue_1_1", "Pix"), W("tue_1_1", "bahia"), W("tue_1_1", "Botin"), W("tue_1_1", "puerto"), W("tue_1_1", "goblin"),
+    W("tue_1_1", "extremo"), W("tue_1_1", "Vega"), W("tue_1_1", "Tuercespina"), W("tue_1_1", "reinos"), W("tue_1_1", "este"))
+u_rut, u_fe3, u_vue, u_bal, u_baj, u_pu3, u_tri, u_tom, u_bar, u_cru, u_mar3, u_bah3, u_bot3 = (
+    W("tue_1_2", "ruta"), W("tue_1_2", "Feralas"), W("tue_1_2", "vuelas"), W("tue_1_2", "Baldios"), W("tue_1_2", "bajas"),
+    W("tue_1_2", "puerto"), W("tue_1_2", "Trinquete"), W("tue_1_2", "tomas"), W("tue_1_2", "barco"), W("tue_1_2", "cruza"),
+    W("tue_1_2", "mar"), W("tue_1_2", "bahia"), W("tue_1_2", "Botin"))
+u_hab, u_pix4, u_ace, u_mis4, u_vuel, u_mism, u_via, u_reg, u_bien, u_log = (
+    W("tue_1_3", "hablas"), W("tue_1_3", "Pix"), W("tue_1_3", "aceptas"), W("tue_1_3", "mision"), W("tue_1_3", "vuelves"),
+    W("tue_1_3", "mismo"), W("tue_1_3", "viaje"), W("tue_1_3", "regreso"), W("tue_1_3", "bienvenido"), W("tue_1_3", "logistica"))
+u_tar, u_lim, u_alas, u_mas5, u_gru, u_cin = (W("tue_1_4", "tarea"), W("tue_1_4", "limpiar"), W("tue_1_4", "alas"),
+                                              W("tue_1_4", "masacre"), W("tue_1_4", "grupo"), W("tue_1_4", "cinco"))
+u_rec, u_bol, u_und, u_pep, u_gem, u_col, u_ani = (W("tue_1_5", "recompensa"), W("tue_1_5", "bolsa"), W("tue_1_5", "undermine"),
+                                                   W("tue_1_5", "pepita"), W("tue_1_5", "gema"), W("tue_1_5", "collar"),
+                                                   W("tue_1_5", "anillo"))
+u_ven, u_cif, u_oro6, u_vez, u_sem6, u_sin, u_nor = (W("tue_1_6", "vende"), W("tue_1_6", "cifra"), W("tue_1_6", "oro"),
+                                                     W("tue_1_6", "vez"), W("tue_1_6", "semana"), W("tue_1_6", "quitarle"),
+                                                     W("tue_1_6", "normal"))
+u_avi, u_mis7, u_ter, u_bor, u_rei7, u_ace7, u_dej, u_rei8, u_lle, u_pix7, u_des = (
+    W("tue_1_7", "aviso"), W("tue_1_7", "misiones"), W("tue_1_7", "termines"), W("tue_1_7", "borran"), W("tue_1_7", "reinicio"),
+    W("tue_1_7", "aceptas"), W("tue_1_7", "dejas"), W("tue_1_7", "reinicio", 1), W("tue_1_7", "lleva"), W("tue_1_7", "Pix", 1),
+    W("tue_1_7", "despide"))
+
+MASA_T, MOJA_T = PM("feralas", .620, .333), PM("feralas", .752, .438)
+CRUCE0, TRINQ0, BOTIN0 = PM("baldios", .521, .306), PM("baldios", .622, .379), PM("tuercespina", .272, .756)
+losaTF, POLTF = ZONA(MS, "feralas", [(u_far - .3, None)], puntos=[MASA_T, MOJA_T])
+losaTB, POLTB = ZONA(MS, "baldios", [(u_bal - .6, u_bar + .5)], puntos=[CRUCE0, TRINQ0])
+losaTT, POLTT = ZONA(MS, "tuercespina", [(u_pix - .6, None)], puntos=[BOTIN0])
+MASA_T, MOJA_T = adentro(POLTF, MASA_T), adentro(POLTF, MOJA_T)
+CRUCE, TRINQ, BOTIN = adentro(POLTB, CRUCE0), adentro(POLTB, TRINQ0), adentro(POLTT, BOTIN0)
+losaTF[0].update(brillo="#7fe0a0", brilloAncho=2.4)
+losaTB[0].update(brillo="#e0c070", brilloAncho=2.4)
+losaTT[0].update(brillo="#ffb04a", brilloAncho=2.4)
+AZ_T, OR_T = "#6ab8ff", ORO
+# ruta de mar: Trinquete → alta mar → Bahía del Botín (por el mar entre los continentes)
+MAR_R = [TRINQ, [.31, .34], [.40, .48], [.52, .60], [.64, .72], [.74, .80], [.79, .85], BOTIN]
+PIX_P = off(BOTIN, -1.0, -3.0)
+
+ct = [PAPEL(MS)] + losaTF + losaTB + losaTT
+# «empieza al otro lado del mar»: La Masacre late en Feralas; ★ olas de luz azul cruzan el mar de un continente al otro
+ct += [dict(tipo="nova", u=MASA_T[0], v=MASA_T[1], radio=4.0, t0=u_mas - .1, t1=u_mas + 1.4, cada=1.2, color=OR_T, intensidad=18),
+       dict(tipo="sello", u=MASA_T[0], v=MASA_T[1], radio=2.6, color=OR_T, t0=u_mas - .1, dur=.6, gira=3, semilla=17,
+            op=[[u_mas - .15, 0], [u_mas - .1, 1], [u_bah + .4, 1], [u_bah + 1.1, 0]]),
+       LET(u_mas, u_fer + 1.6, MASA_T, "LA MASACRE", sub="Feralas", dy=5.2, px=28),
+       LET(u_emp, u_otro + .4, off(MASA_T, 8, 4), "EMPIEZA AQUI", dy=4.6, px=26)]
+for i in range(5):
+    t = u_otro - .2 + i * .5
+    p = [round(.26 + .09 * i, 3), round(.34 + .09 * i, 3)]
+    ct.append(dict(tipo="nova", u=p[0], v=p[1], radio=6.5, t0=t, t1=t + 1.4, cada=2.0, color=AZ_T, intensidad=14,
+                   **({"estrella": True} if i == 0 else {})))
+ct.append(LET(u_mar - .2, u_pix - .5, [.50, .56], "EL MAR", sub="al otro lado: Reinos del Este", dy=5.0, px=26))
+# «Pix Xizzix, Bahía del Botín… extremo sur de la Vega de Tuercespina»: Pix se despliega del mapa; faroles del puerto
+ct += [dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/pix.png", u=PIX_P[0], v=PIX_P[1], alto=3.6, t0=u_pix, t1=u_dej + 3.0,
+            elev=[[u_pix, 0], [u_pix + .55, 1]], sale=[[0, 0]], op=[[u_pix, 1], [u_des + .6, 1], [u_des + 1.3, 0]], dy=.03, semilla=800),
+       LET(u_pix - .05, u_bah + 1.8, PIX_P, "PIX XIZZIX", sub="Bahía del Botín", dy=6.0, px=28),
+       dict(tipo="sello", u=BOTIN[0], v=BOTIN[1], radio=1.5, color=OR_T, t0=u_bah - .1, dur=.6, gira=-4, semilla=12,
+            op=[[u_bah - .15, 0], [u_bah - .1, 1], [TU1 - 3, 1], [TU1 - 1.4, 0]]),
+       dict(tipo="nova", u=BOTIN[0], v=BOTIN[1], radio=3.2, t0=u_bah, t1=u_bah + 1.2, cada=2.0, color=OR_T, intensidad=18),
+       dict(tipo="luces", ruta=[off(BOTIN, 2.4 * math.cos(a), 1.8 * math.sin(a)) for a in [i * math.pi / 6 for i in range(13)]], paso=1.0,
+            t0=u_pue - .1, dur=1.3, tam=.8, op=[[u_pue - .2, 1], [u_rut - .3, 1], [u_rut + .4, 0]]),
+       LET(u_ext, u_tue + 1.4, off(BOTIN, 0, 5.2), "VEGA DE TUERCESPINA", sub="extremo sur", dy=4.0, px=24),
+       LET(u_rei, u_est + 1.2, [.80, .70], "REINOS DEL ESTE", dy=5.0, px=26)]
+# «la ruta»: tramo por tramo con la voz. Vuelo Feralas → Baldíos · camino → Trinquete · barco → Bahía
+T_V, T_C, T_B = u_vue - .1, u_baj - .1, u_tom - .1
+ct += [flecha(MOJA_T, CRUCE, T_V, "#ffd27a", dur=1.4, ancho=1.1, arco=5.0, curva=.1, op=[[u_baj + .4, 1], [u_baj + 1.2, 0]]),
+       dict(tipo="sello", u=CRUCE[0], v=CRUCE[1], radio=1.5, color=OR_T, t0=u_bal - .1, dur=.5, gira=3, semilla=21,
+            op=[[u_bal - .15, 0], [u_bal - .1, 1], [u_vuel + 1.0, 1], [u_vuel + 1.8, 0]]),
+       LET(u_bal, u_pu3 + .4, CRUCE, "BALDIOS", sub="El Cruce", dy=4.4, px=24),
+       dict(tipo="ruta", ruta=[CRUCE, adentro(POLTB, off(CRUCE, 1.6, 1.4)), TRINQ], t0=T_C, dur=1.0, color=OR_T, borde="#3a2508", ancho=.30,
+            guion=1.0, hueco=.55, dy=.12, op=[[T_C - .05, 1], [u_vuel + 1.0, 1], [u_vuel + 1.8, 0]]),
+       dict(tipo="sello", u=TRINQ[0], v=TRINQ[1], radio=1.5, color=OR_T, t0=u_tri - .1, dur=.5, gira=-3, semilla=22,
+            op=[[u_tri - .15, 0], [u_tri - .1, 1], [u_vuel + 1.0, 1], [u_vuel + 1.8, 0]]),
+       LET(u_pu3, u_bar + 1.0, TRINQ, "TRINQUETE", sub="puerto", dy=4.4, px=24),
+       dict(tipo="ruta", ruta=MAR_R, t0=T_B, dur=u_bah3 - T_B + .9, color="#8ad0ff", borde="#0a2a4a", ancho=.34, guion=1.0, hueco=.6, dy=.12,
+            op=[[T_B - .05, 1], [u_vuel + 1.0, 1], [u_vuel + 1.8, 0]]),
+       dict(tipo="huellas", ruta=MAR_R, t0=T_B + .1, dur=round(u_bah3 - T_B + .9, 3), tam=.9, paso=.9, lado=0, color="#e8f4ff", fresca=.8, dy=.1,
+            op=[[T_B, 1], [u_vuel + 1.0, 1], [u_vuel + 1.8, 0]]),
+       LET(u_tom, u_bar + 1.8, [.48, .55], "BARCO", sub="Trinquete → Bahía del Botín", dy=5.0, px=26)]
+# ★ el barco: un marinero del juego salta de ola en ola por la ruta de mar (cada parada dura lo que tarda la voz en cruzarla)
+NM = len(MAR_R)
+for i, (a_, b_) in enumerate(MAR_R):
+    ta = T_B + .3 + i * (u_bah3 + .6 - T_B - .3) / (NM - 1)
+    tb = ta + (u_bah3 + .6 - T_B - .3) / (NM - 1) + .15
+    ct.append(dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/marinero.png", u=a_, v=b_, alto=3.0, t0=ta, t1=tb,
+                   elev=[[ta, 0], [ta + .35, 1]], sale=[[0, 0]], op=[[ta, 1], [tb - .2, 1], [tb, 0]], dy=.03, semilla=801 + i,
+                   **({"estrella": True} if i == 0 else {})))
+    ct.append(dict(tipo="nova", u=a_, v=b_, radio=2.6, t0=ta, t1=ta + .9, cada=2.0, color="#8ad0ff", intensidad=14))
+# «hablas con Pix, aceptas la misión»: pergamino que se estampa · «vuelves por el mismo camino»: ruta de regreso en azul
+PERG = off(PIX_P, 3.4, 0)
+ct += [dict(tipo="nova", u=PIX_P[0], v=PIX_P[1], radio=2.6, t0=u_hab, t1=u_hab + 1.0, cada=2.0, color=OR_T, intensidad=16),
+       dict(tipo="lamina", imagen=icono_grande("inv_scroll_03"), u=PERG[0], v=PERG[1], ancho=2.0, giro=-6, t0=u_ace - .1, dur=.5, alto=3.4,
+            dy=.2, borde="#c9a24a", op=[[u_ace - .15, 0], [u_ace - .1, 1], [u_bol - .3, 1], [u_bol + .3, 0]]),
+       LET(u_ace, u_mis4 + 1.2, PERG, "MISION ACEPTADA", dy=5.6, px=26),
+       dict(tipo="ruta", ruta=list(reversed(MAR_R)), t0=u_vuel - .1, dur=2.4, color="#6ab8ff", borde="#0a1a3a", ancho=.30, guion=1.0, hueco=.55,
+            dy=.1, op=[[u_vuel - .15, 1], [u_alas, 1], [u_alas + .6, 0]]),
+       flecha(BOTIN, TRINQ, u_mism, "#bfe4ff", dur=1.6, ancho=1.0, arco=6.0, curva=.1, op=[[u_via + 1.0, 1], [u_via + 1.8, 0]]),
+       LET(u_via, u_reg + 1.2, [.52, .60], "VIAJE DE VUELTA", dy=4.6, px=24),
+       dict(tipo="sello", u=BOTIN[0], v=BOTIN[1], radio=3.2, color="#6ad06a", t0=u_log - .05, dur=.7, gira=-3, semilla=33,
+            op=[[u_log - .1, 0], [u_log - .05, 1], [u_tar + .2, 1], [u_tar + .9, 0]]),
+       LET(u_log, u_tar + .6, BOTIN, "LOGISTICA GOBLIN", dy=6.4, px=28)]
+# «limpiar las tres alas de La Masacre en grupo de cinco»: tres sellos (E/O/N) + cinco sellos de grupo
+ALAS_T = [off(MASA_T, 1.8, .5), off(MASA_T, -1.8, .5), off(MASA_T, 0, -1.8)]
+for i, (p, col) in enumerate(zip(ALAS_T, ("#b46aff", "#7fe0a0", "#6ab8ff"))):
+    t = u_alas - .1 + i * .3
+    ct += [dict(tipo="sello", u=p[0], v=p[1], radio=1.2, color=col, t0=t, dur=.5, gira=3, semilla=40 + i,
+                op=[[t - .05, 0], [t, 1], [u_rec - .2, 1], [u_rec + .5, 0]]),
+           dict(tipo="nova", u=p[0], v=p[1], radio=2.0, t0=t, t1=t + 1.0, cada=2.0, color=col, intensidad=18)]
+for i in range(5):
+    p = off(MASA_T, -3.6 + 1.8 * i, 4.2)
+    t = u_gru - .1 + i * .08
+    ct.append(dict(tipo="sello", u=p[0], v=p[1], radio=.55, color=OR_T, t0=t, dur=.4, gira=3, semilla=50 + i,
+                   op=[[t - .05, 0], [t, 1], [u_rec - .2, 1], [u_rec + .5, 0]]))
+ct.append(LET(u_lim, u_cin + 1.0, MASA_T, "3 ALAS · GRUPO DE 5", sub="La Masacre", dy=5.4, px=26))
+# «Bolsa Undermine… pepita, gema, collar, anillo»: la bolsa del juego suelta sus 4 objetos uno por uno
+BOLSA = off(BOTIN, -1.0, -6.5)
+OBJ = [("inv_ore_gold_01", "PEPITA DE ORO", u_pep, "#e0b84a"), ("inv_misc_gem_crystal_01", "GEMA DE CUARZO", u_gem, "#bfe4ff"),
+       ("inv_jewelry_necklace_04", "COLLAR DE PLATA", u_col, "#d0d8e0"), ("inv_jewelry_ring_03", "ANILLO DE ORO", u_ani, "#e0b84a")]
+ct += [dict(tipo="lamina", imagen=icono_grande("inv_misc_bag_10"), u=BOLSA[0], v=BOLSA[1], ancho=2.6, giro=0, t0=u_bol - .2, dur=.6, alto=3.8,
+            dy=.25, borde="#c9a24a", op=[[u_bol - .25, 0], [u_bol - .2, 1], [u_ven + 2.6, 1], [u_ven + 3.2, 0]]),
+       LET(u_bol - .1, u_und + 1.6, BOLSA, "BOLSA UNDERMINE", dy=7.2, px=28),
+       dict(tipo="nova", u=BOLSA[0], v=BOLSA[1], radio=3.0, t0=u_und, t1=u_und + 1.2, cada=2.0, color=OR_T, intensidad=20)]
+for i, (ico, nom, t, col) in enumerate(OBJ):
+    p = off(BOLSA, -4.2 + 2.8 * i, 3.0)
+    ct += [dict(tipo="lamina", imagen=icono_grande(ico), u=p[0], v=p[1], ancho=1.7, giro=i * 5 - 8, t0=t - .1, dur=.5, alto=2.8 + (i % 2) * .6,
+                dy=.2, borde=col, op=[[t - .15, 0], [t - .1, 1], [u_ven + 2.6, 1], [u_ven + 3.2, 0]]),
+           polvo(t - .1, .4, u=p[0], v=p[1], radio=.007, n=10, trozos=0, tam=.5, vel=.5, sube=.4, color=col, semilla=860 + i),
+           LET(t - .05, t + 1.5, p, nom, dy=5.0 + (i % 2) * .8, px=22)]
+# «todo se vende… una vez por semana»: monedas y calendario de 7 puntos que se encienden uno a uno
+CAL = off(BOLSA, 0, 7.0)
+ct.append(dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_02"), u=CAL[0], v=CAL[1], ancho=2.0, giro=0, t0=u_ven - .1, dur=.5, alto=2.6,
+               dy=.25, borde="#c9a24a", op=[[u_ven - .15, 0], [u_ven - .1, 1], [u_avi - .3, 1], [u_avi + .3, 0]]))
+for i in range(7):
+    p = off(CAL, -4.5 + 1.5 * i, 2.4)
+    t = u_oro6 + i * .17
+    col = ROJO if i == 6 else OR_T
+    ct.append(dict(tipo="sello", u=p[0], v=p[1], radio=.5, color=col, t0=t, dur=.35, gira=3, semilla=900 + i,
+                   op=[[t - .05, 0], [t, 1], [u_avi - .3, 1], [u_avi + .3, 0]]))
+ct += [LET(u_cif, u_sin + .8, CAL, "1 VEZ POR SEMANA", sub="sin cifra fija", dy=5.6, px=26),
+       LET(u_sin, u_nor + 1.0, off(CAL, 0, 5), "SIN QUITARLE NADA AL FARMEO", dy=4.2, px=22)]
+# ★ «el reinicio semanal se la lleva… Pix ni se despide»: el pergamino de Pix se rompe en ceniza roja y Pix se desvanece
+PERG2 = off(PIX_P, 3.4, 1.0)
+ct += [dict(tipo="lamina", imagen=icono_grande("inv_scroll_03"), u=PERG2[0], v=PERG2[1], ancho=2.0, giro=-6, t0=u_mis7 - .1, dur=.5, alto=3.2,
+            dy=.2, borde="#c9a24a", op=[[u_mis7 - .15, 0], [u_mis7 - .1, 1], [u_rei8 + 1.0, 1], [u_rei8 + 1.6, 0]]),
+       LET(u_ter, u_bor + 1.2, PERG2, "SIN TERMINAR", dy=5.6, px=26),
+       dict(tipo="nova", u=PERG2[0], v=PERG2[1], radio=3.4, t0=u_rei7, t1=u_rei7 + 1.2, cada=.9, color=ROJO, intensidad=24,
+            estrella=True),
+       dict(tipo="sello", u=BOTIN[0], v=BOTIN[1], radio=4.2, color=ROJO, t0=u_rei7 - .1, dur=.6, gira=-3, semilla=95,
+            op=[[u_rei7 - .15, 0], [u_rei7 - .1, 1], [u_lle + 1.2, 1], [u_lle + 1.8, 0]]),
+       LET(u_rei7 - .05, u_ace7 + .6, BOTIN, "REINICIO SEMANAL", dy=7.0, px=30),
+       polvo(u_lle - .3, 1.3, u=PERG2[0], v=PERG2[1], radio=.012, n=50, trozos=12, tam=1.2, vel=1.2, sube=1.0, color="#7a1a10", semilla=91),
+       LET(u_lle, u_des + .6, off(PERG2, 0, 3), "SE LA LLEVA", dy=5.0, px=26)]
+
+camt = [dict(t=TU0, u=MASA_T[0] + .02, v=MASA_T[1] - .01, dist=30, incl=56, giro=270),                 # sobre Feralas
+        dict(t=u_mas + .5, u=MASA_T[0] + .03, v=MASA_T[1], dist=26, incl=50, giro=262),
+        dict(t=u_emp + .3, u=MASA_T[0] + .08, v=MASA_T[1] + .02, dist=34, incl=54, giro=256),
+        dict(t=u_mar + .8, u=.44, v=.56, dist=60, incl=66, giro=248),                                  # alejamiento: se ven los dos continentes
+        dict(t=u_pix + .6, u=.64, v=.68, dist=50, incl=62, giro=240),
+        dict(t=u_bah + .7, u=BOTIN[0] - .02, v=BOTIN[1] - .03, dist=26, incl=50, giro=232),            # Pix en la bahía
+        dict(t=u_ext + .5, u=BOTIN[0] - .04, v=BOTIN[1] - .06, dist=34, incl=52, giro=228),
+        dict(t=u_est + .8, u=.54, v=.58, dist=62, incl=68, giro=222),                                  # todo el sur: Kalimdor y Reinos del Este
+        dict(t=u_rut + .3, u=.26, v=.42, dist=62, incl=56, giro=214),                                   # arranca la ruta
+        dict(t=u_vue + .6, u=.22, v=.36, dist=44, incl=54, giro=206),                                   # vuelo a Baldíos
+        dict(t=u_pu3 + .4, u=TRINQ[0] + .04, v=TRINQ[1] + .04, dist=40, incl=54, giro=198),
+        dict(t=u_bar + .6, u=.46, v=.54, dist=54, incl=62, giro=190),                                   # barco cruzando el mar
+        dict(t=u_bah3 + .6, u=.66, v=.72, dist=44, incl=54, giro=182),
+        dict(t=u_hab + .5, u=BOTIN[0] - .02, v=BOTIN[1] - .04, dist=22, incl=48, giro=174),            # hablas con Pix
+        dict(t=u_vuel + .8, u=.54, v=.58, dist=58, incl=66, giro=166),
+        dict(t=u_log + .4, u=.42, v=.52, dist=60, incl=66, giro=160),
+        dict(t=u_tar + .6, u=MASA_T[0] + .03, v=MASA_T[1] + .02, dist=30, incl=52, giro=152),          # salto a Feralas
+        dict(t=u_alas + .5, u=MASA_T[0] + .01, v=MASA_T[1] + .03, dist=22, incl=50, giro=146),
+        dict(t=u_rec + .5, u=BOLSA[0] + .03, v=BOLSA[1] - .02, dist=62, incl=56, giro=138),            # viaja de vuelta a la bahía
+        dict(t=u_und + .5, u=BOLSA[0], v=BOLSA[1] - .01, dist=22, incl=50, giro=130),                  # la bolsa
+        dict(t=u_col + .3, u=BOLSA[0] + .01, v=BOLSA[1], dist=20, incl=48, giro=124),
+        dict(t=u_ven + .6, u=CAL[0], v=CAL[1], dist=24, incl=50, giro=118),
+        dict(t=u_vez + .5, u=CAL[0], v=CAL[1] - .01, dist=22, incl=48, giro=112),
+        dict(t=u_avi + .6, u=PERG2[0], v=PERG2[1] + .01, dist=20, incl=46, giro=106),              # el aviso
+        dict(t=u_rei7 + .5, u=BOTIN[0], v=BOTIN[1] - .02, dist=24, incl=48, giro=100),
+        dict(t=u_lle + .5, u=PERG2[0], v=PERG2[1], dist=22, incl=48, giro=96),
+        dict(t=TU1 - 2.6, u=.50, v=.56, dist=58, incl=64, giro=92),
+        dict(t=TU1, u=.50, v=.56, dist=60, incl=66, giro=90)]                                          # sale al papel
+EST_T = ["«al otro lado del mar» → olas de luz azul cruzan el mar de Kalimdor a los Reinos del Este mientras la cámara se aleja → principio 2",
+         "«tomas el barco» → un marinero del juego navega la ruta de mar dejando estela de olas, de Trinquete a Bahía del Botín → principio 2",
+         "«el reinicio se la lleva» → el pergamino de Pix se rompe en ceniza roja bajo un aro de «REINICIO SEMANAL» → principio 7"]
+toma("tue_1", TU0, TU1, ct, camt, sol=[-35, 72, 25], desenfoque=8, focoRango=.2, estrella=EST_T,
+     anclas=dict(masacre=[*MASA_T, 1.0], pix=[*PIX_P, 1.5], botin=[*BOTIN, 1.5], trinquete=[*TRINQ, 1.0], bolsa=[*BOLSA, 1.5]))
+HUECOS["tue_1"] = [[round(u_hab - .2, 2), round(u_hab + 3.6, 2), "hablar con Pix Xizzix en Bahía del Botín y aceptar la misión semanal"],
+                   [round(u_bar + .1, 2), round(u_bar + 3.9, 2), "el barco de Trinquete a Bahía del Botín cruzando el mar"]]
+json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+# ======================================================================= cuna_1 · CUNA DEL INVIERNO: sables de escarcha y osos Dientepiedra (nivel 56-60, desuello 280+)
+# Papel cuna_norte (la esquina noreste de Kalimdor, mapa M del continente) + losa de Cuna del Invierno. Dirección por frase (★ = improvisado de la voz):
+#  «Volvemos a Kalimdor, arriba del todo… norte nevado… esquina noreste, justo encima de Frondavil» → la cámara DESCIENDE desde muy alto
+#    sobre el borde norte del continente, con NIEVE cayendo en todo el papel; la losa de Cuna del Invierno sube con glow azul hielo;
+#    letreros KALIMDOR / NORESTE y, arriba, FRONDAVIL con flecha hacia la losa («encima de»)
+#  «Vista Eterna, pueblo goblin en medio de la nieve» → vuelo (flecha) hasta Vista Eterna, sello + faroles + nova
+#  ★ «caminando por el túnel de los furbolgs desde Frondavil» → boca de cueva con gorros de nieve en el túnel de Frondavil y una fila de
+#    zarpas de furbolg que baja por el valle hasta Vista Eterna (el túnel se enciende en azul)
+#  HUECO 1 (Vista Eterna volando) · «Farmeo 7: sables de escarcha y osos Dientepiedra, 56-60» → sables y osos del juego salen del mapa; sellos 56-60
+#  «desuello 280+» → tijera/cuero: lámina de cuero que se desuella · «Cuero de sable, ~21/h, ~30 cuero basto, ~9 de oro» → láminas + cifras
+#  «osos… cuero de oso de guerra… ~7 de oro/h, sin medir en Forever» → mismas láminas con cifras más bajas; sello «SIN MEDIR»
+#  ★ «vuelta larga por los valles nevados… desollando… vuelves al pueblo cada vez que se llenan las bolsas» → ruta que rodea Vista Eterna
+#    mientras la cámara ORBITA una vuelta entera; en cada parada se desuella una pieza de cuero y la bolsa del pueblo va llenándose
+CU0, CU1 = 735.0, 804.5
+(CX0, CY0), (CX1, CY1) = RZM["zonas"]["cuna_invierno"]["rect"]
+(PX0, PY0), (PX1, PY1) = RECTS["cuna_norte"]["rect"]
+
+
+def MC(fu, fv):
+    """fracción (x/100, y/100) del mapa M de Cuna del Invierno → u,v del papel cuna_norte."""
+    x, y = CX0 + fu * (CX1 - CX0), CY0 + fv * (CY1 - CY0)
+    return [round((x - PX0) / (PX1 - PX0), 4), round((y - PY0) / (PY1 - PY0), 4)]
+
+
+c_vol, c_kal, c_arr, c_cuna, c_inv, c_nor, c_nev, c_con, c_esq, c_noreste, c_enc, c_fron = (
+    W("cuna_1_0", "Volvemos"), W("cuna_1_0", "Kalimdor"), W("cuna_1_0", "arriba"), W("cuna_1_0", "Cuna"), W("cuna_1_0", "Invierno"),
+    W("cuna_1_0", "norte"), W("cuna_1_0", "nevado"), W("cuna_1_0", "continente"), W("cuna_1_0", "esquina"), W("cuna_1_0", "noreste"),
+    W("cuna_1_0", "encima"), W("cuna_1_0", "Frondavil"))
+c_lle, c_vola, c_vista, c_pueb, c_gob, c_nie, c_cam, c_tun, c_fur, c_desde, c_caminar, c_miren, c_raro = (
+    W("cuna_1_1", "llega"), W("cuna_1_1", "volando"), W("cuna_1_1", "Vista"), W("cuna_1_1", "pueblo"), W("cuna_1_1", "goblin"),
+    W("cuna_1_1", "nieve"), W("cuna_1_1", "caminando"), W("cuna_1_1", "tunel"), W("cuna_1_1", "furbolgs"), W("cuna_1_1", "desde"),
+    W("cuna_1_1", "caminar"), W("cuna_1_1", "miren"), W("cuna_1_1", "raro"))
+c_farm, c_siete, c_sabl, c_esc, c_osos, c_dien, c_niv, c_56, c_60, c_desu, c_200, c_80 = (
+    W("cuna_1_2", "Farmeo"), W("cuna_1_2", "siete"), W("cuna_1_2", "sables"), W("cuna_1_2", "escarcha"), W("cuna_1_2", "osos"),
+    W("cuna_1_2", "Dientepiedra"), W("cuna_1_2", "nivel"), W("cuna_1_2", "cincuenta"), W("cuna_1_2", "sesenta"), W("cuna_1_2", "desuello"),
+    W("cuna_1_2", "doscientos"), W("cuna_1_2", "ochenta"))
+d_sab, d_cue, d_21, d_hor, d_ori, d_30, d_cb, d_bas, d_ven, d_9, d_oro = (
+    W("cuna_1_3", "sables"), W("cuna_1_3", "Cuero"), W("cuna_1_3", "veintiuno"), W("cuna_1_3", "hora"), W("cuna_1_3", "original"),
+    W("cuna_1_3", "treintena"), W("cuna_1_3", "Cuero", 1), W("cuna_1_3", "basto"), W("cuna_1_3", "Vendido"), W("cuna_1_3", "nueve"),
+    W("cuna_1_3", "oro"))
+e_osos, e_cue, e_gue, e_bas, e_alg, e_7, e_oro, e_hor, e_med, e_for = (
+    W("cuna_1_4", "osos"), W("cuna_1_4", "Cuero"), W("cuna_1_4", "guerra"), W("cuna_1_4", "basto"), W("cuna_1_4", "Algo"),
+    W("cuna_1_4", "siete"), W("cuna_1_4", "oro"), W("cuna_1_4", "hora"), W("cuna_1_4", "medir"), W("cuna_1_4", "Forever"))
+g_ruta, g_vuelta, g_larga, g_valles, g_nev, g_alr, g_vista, g_desol, g_vuelves, g_pueblo, g_bolsas, g_llen = (
+    W("cuna_1_5", "ruta"), W("cuna_1_5", "vuelta"), W("cuna_1_5", "larga"), W("cuna_1_5", "valles"), W("cuna_1_5", "nevados"),
+    W("cuna_1_5", "alrededor"), W("cuna_1_5", "Vista"), W("cuna_1_5", "desollando"), W("cuna_1_5", "vuelves"), W("cuna_1_5", "pueblo"),
+    W("cuna_1_5", "bolsas"), W("cuna_1_5", "llenan"))
+
+VE0, EF0, TU0_, SAB0, OSO0 = MC(.612, .382), MC(.512, .271), MC(.685, .061), MC(.40, .36), MC(.66, .60)
+losaC, POLC = ZONA("cuna_norte", "cuna_invierno", [(c_cuna - .4, None)], puntos=[VE0, EF0, TU0_, SAB0, OSO0])
+VE, EF, TUN, SAB, OSO = (adentro(POLC, p) for p in (VE0, EF0, TU0_, SAB0, OSO0))
+losaC[0].update(brillo="#9fd8ff", brilloAncho=2.4)
+HIELO, AZUL_C, CUERO = "#bfe6ff", "#6ab8ff", "#c98a4a"
+FRON = [TUN[0] + .02, 0.03]                                  # Frondavil queda fuera (al norte) de la losa: solo letrero
+TURUTA = [TUN, adentro(POLC, off(TUN, -3.2, 5.5)), adentro(POLC, off(VE, 3.0, -9.0)), adentro(POLC, off(VE, 1.2, -3.0)), VE]
+AREA = [[0.0, 0.0], [1.0, 0.0], [1.0, 1.0], [0.0, 1.0]]
+
+cc = [PAPEL("cuna_norte")] + losaC
+# NIEVE: copos sobre todo el papel desde el primer segundo (nieve en el norte) y más densa sobre la losa
+cc += [dict(tipo="nieve", poligono=AREA, n=380, tam=.7, alto=12, vel=2.2, deriva=.6, color="#ffffff", t0=CU0, t1=CU1 - .8, opMax=.8, semilla=33),
+       dict(tipo="nieve", poligono=POLC, n=420, tam=.55, alto=9, vel=2.0, deriva=.5, color="#ffffff", t0=c_cuna - .2, t1=CU1 - .8, opMax=.9, semilla=34)]
+# «Volvemos a Kalimdor, arriba del todo»: letrero del continente + nova azul en el borde norte
+cc += [LET(c_vol + .1, c_arr + 1.2, [.5, .62], "KALIMDOR", sub="arriba del todo", dy=6.0, px=34),
+       dict(tipo="nova", u=.5, v=.14, radio=14, t0=c_arr, t1=c_arr + 1.6, cada=2.0, color=HIELO, intensidad=12),
+       dict(tipo="luz", color="#aad8ff", xyz=xyz([.5, .35], 6.0), dist=40, decae=1.1,
+            intensidad=[[CU0, 0], [c_kal + .2, 14], [c_noreste + 1.5, 14], [c_enc + .5, 6]])]
+# «Cuna del Invierno, el norte nevado»: sello helado en el centro de la losa + letrero
+CEN = MC(.50, .50)
+cc += [dict(tipo="sello", u=CEN[0], v=CEN[1], radio=12, color=HIELO, t0=c_cuna - .1, dur=.8, gira=2, semilla=81,
+            op=[[c_cuna - .15, 0], [c_cuna - .1, 1], [c_nor + .6, 1], [c_nor + 1.3, 0]]),
+       dict(tipo="nova", u=CEN[0], v=CEN[1], radio=16, t0=c_cuna, t1=c_inv + 1.2, cada=2.0, color=AZUL_C, intensidad=16),
+       LET(c_cuna - .1, c_nev + 1.2, CEN, "CUNA DEL INVIERNO", sub="Winterspring", dy=8.0, px=34)]
+# «esquina noreste del continente»: flecha del continente a la esquina + letrero
+NE = [.90, .06]
+cc += [flecha([.52, .55], NE, c_esq - .1, "#bfe4ff", dur=1.4, ancho=1.0, arco=4.0, curva=.1, op=[[c_noreste + .8, 1], [c_noreste + 1.6, 0]]),
+       LET(c_esq + .1, c_enc - .2, NE, "ESQUINA NORESTE", dy=4.4, px=26)]
+# «justo encima de Frondavil»: letrero al norte de la losa + flecha hacia el túnel
+cc += [LET(c_enc - .1, c_vista - .4 + 1.5, FRON, "FRONDAVIL", sub="justo debajo", dy=3.6, px=28),
+       flecha(FRON, TUN, c_enc + .1, "#ffd27a", dur=1.1, ancho=1.0, arco=2.0, curva=.1, op=[[c_fron + 1.0, 1], [c_fron + 1.6, 0]]),
+       dict(tipo="nova", u=FRON[0], v=FRON[1] + .01, radio=4.0, t0=c_fron - .1, t1=c_fron + 1.2, cada=2.0, color=HIELO, intensidad=18)]
+# «Se llega volando a Vista Eterna, pueblo goblin»: flecha de vuelo del borde a Vista Eterna + sello + faroles + nova
+cc += [flecha([.30, .10], VE, c_lle - .1, "#fff0b0", dur=1.6, ancho=1.2, arco=6.0, curva=-.12, op=[[c_vista + 1.0, 1], [c_vista + 1.8, 0]]),
+       dict(tipo="sello", u=VE[0], v=VE[1], radio=2.6, color=ORO, t0=c_vista - .1, dur=.6, gira=3, semilla=91,
+            op=[[c_vista - .15, 0], [c_vista - .1, 1], [CU1 - 8, 1], [CU1 - 6, 0]]),
+       dict(tipo="nova", u=VE[0], v=VE[1], radio=4.6, t0=c_vista, t1=c_pueb + .8, cada=2.0, color=ORO, intensidad=20),
+       dict(tipo="modelo", gltf=CANDELABRO, u=off(VE, -2.0, 1.4)[0], v=off(VE, -2.0, 1.4)[1], alto=1.8, t0=c_pueb, t1=CU1 - 4, dy=0,
+            entra="escala", mancha=False),
+       dict(tipo="modelo", gltf=CANDELABRO, u=off(VE, 2.0, 1.4)[0], v=off(VE, 2.0, 1.4)[1], alto=1.8, t0=c_gob, t1=CU1 - 4, dy=0,
+            entra="escala", mancha=False),
+       LET(c_vista - .1, c_nie + 1.4, VE, "VISTA ETERNA", sub="pueblo goblin", dy=5.6, px=30),
+       polvo(c_gob, 1.2, u=VE[0], v=VE[1], radio=.01, n=24, trozos=0, tam=.9, vel=.6, sube=.6, color="#ffffff", semilla=261)]
+# ★ «caminando por el túnel de los furbolgs desde Frondavil»: boca de cueva con nieve + zarpas de furbolg hasta el pueblo
+cc += [dict(tipo="cueva", t0=c_tun - .4, color="#8fd0ff", op=[[c_miren + .6, 1], [c_raro + .8, 0]],
+            boca=dict(u=TUN[0], v=TUN[1], dt=0, dur=.7, ancho=1.3, giro=170, roca="#5f6b7c", semilla=7), estrella=True),
+       dict(tipo="zarpas", ruta=TURUTA, t0=c_fur - .1, dur=3.6, tam=.9, paso=1.0, color="#1a1a22", op=[[c_fur - .15, 1], [c_raro + 3.0, 1], [c_raro + 3.8, 0]]),
+       LET(c_tun - .2, c_desde + 1.0, TUN, "TÚNEL DE LOS FURBOLGS", dy=5.2, px=26),
+       LET(c_caminar - .1, c_raro + 1.0, off(TURUTA[2], 0, 0), "¿CAMINAR? SÍ, GRACIAS", dy=4.0, px=24),
+       dict(tipo="nova", u=TUN[0], v=TUN[1], radio=3.2, t0=c_fur, t1=c_fur + 1.0, cada=2.0, color="#8fd0ff", intensidad=22)]
+# «Farmeo número siete: sables de escarcha y osos Dientepiedra, nivel 56 a 60»
+cc += [LET(c_farm - .1, c_sabl - .1, CEN, "FARMEO 7", sub="Cuna del Invierno", dy=8.0, px=34),
+       dict(tipo="nova", u=SAB[0], v=SAB[1], radio=5.0, t0=c_sabl - .1, t1=c_sabl + 1.4, cada=2.0, color=AZUL_C, intensidad=20),
+       LET(c_sabl - .1, c_osos - .2, SAB, "SABLES DE ESCARCHA", dy=5.0, px=26),
+       dict(tipo="nova", u=OSO[0], v=OSO[1], radio=5.0, t0=c_osos - .1, t1=c_osos + 1.4, cada=2.0, color=ROJO, intensidad=18),
+       LET(c_osos - .1, c_niv + .6, OSO, "OSOS DIENTEPIEDRA", dy=5.0, px=26),
+       dict(tipo="sello", u=SAB[0], v=SAB[1], radio=2.6, color=AZUL_C, t0=c_niv - .1, dur=.6, gira=3, semilla=101,
+            op=[[c_niv - .15, 0], [c_niv - .1, 1], [c_desu - .2, 1], [c_desu + .4, 0]]),
+       dict(tipo="sello", u=OSO[0], v=OSO[1], radio=2.6, color=ROJO, t0=c_niv - .1, dur=.6, gira=-3, semilla=102,
+            op=[[c_niv - .15, 0], [c_niv - .1, 1], [c_desu - .2, 1], [c_desu + .4, 0]]),
+       LET(c_niv, c_desu - .2, off(SAB, 0, 4.5), "NIVEL 56 - 60", dy=6.0, px=30),
+       dict(tipo="nova", u=OSO[0], v=OSO[1], radio=3.0, t0=c_60 - .3, t1=c_60 + .7, cada=2.0, color=ORO, intensidad=22)]
+# los animales del juego (stand-in: sable de escarcha ×2, Ice Claw Bear ×2): salen del mapa
+PSAB = [SAB, off(SAB, 3.0, 2.2), off(SAB, -2.6, 2.6)]
+POSO = [OSO, off(OSO, -3.2, 2.0)]
+for k, p in enumerate(PSAB):
+    t = c_sabl + .1 + k * .2
+    cc.append(dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/{'sable' if k % 2 == 0 else 'sable2'}.png", u=p[0], v=p[1], alto=3.4, t0=t, t1=CU1 - 10,
+                   elev=[[t, 0], [t + .55, 1]], sale=[[0, 0]], op=[[t, 1], [CU1 - 12, 1], [CU1 - 10, 0]], dy=.03, semilla=800 + k))
+for k, p in enumerate(POSO):
+    t = c_osos + .1 + k * .2
+    cc.append(dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/oso.png", u=p[0], v=p[1], alto=3.6, t0=t, t1=CU1 - 10,
+                   elev=[[t, 0], [t + .55, 1]], sale=[[0, 0]], op=[[t, 1], [CU1 - 12, 1], [CU1 - 10, 0]], dy=.03, semilla=820 + k))
+# «desuello de doscientos ochenta en adelante»: lámina de cuero que se desuella (crece) + cifra
+DES = off(SAB, 0, -4.2)
+cc += [dict(tipo="lamina", imagen=icono_grande("inv_misc_leatherscrap_08"), u=DES[0], v=DES[1], ancho=2.0, giro=-6, t0=c_desu - .1, dur=.5,
+            alto=3.4, dy=.2, borde="#c9a24a", op=[[c_desu - .15, 0], [c_desu, 1], [d_sab - .2, 1], [d_sab + .4, 0]]),
+       LET(c_200 - .1, d_sab - .2, DES, "DESUELLO 280+", dy=6.4, px=30),
+       dict(tipo="nova", u=DES[0], v=DES[1], radio=3.0, t0=c_200, t1=c_80 + .8, cada=2.0, color=CUERO, intensidad=20)]
+# «Cuero de sable de escarcha ~21/h + una treintena de cuero basto, vendido ~9 de oro»
+L_SAB, L_BAS = off(SAB, -3.4, 6.4), off(SAB, 3.4, 6.4)
+for j in range(4):
+    cc += [dict(tipo="lamina", imagen=icono_grande("inv_misc_leatherscrap_05"), u=L_SAB[0], v=L_SAB[1], ancho=1.7, giro=j * 6 - 9,
+                t0=d_cue - .1 + j * .2, dur=.5, alto=1.0 + j * .5, dy=.2, borde="#8ac0ff", op=[[d_ven - .2, 1], [d_ven + .5, 0]]),
+           polvo(d_cue - .1 + j * .2, .3, u=L_SAB[0], v=L_SAB[1], radio=.007, n=8, trozos=0, tam=.5, vel=.5, sube=.4, color="#cfe8ff", semilla=270 + j)]
+    cc += [dict(tipo="lamina", imagen=icono_grande("inv_misc_leatherscrap_03"), u=L_BAS[0], v=L_BAS[1], ancho=1.7, giro=j * 6 - 9,
+                t0=d_cb - .1 + j * .12, dur=.5, alto=1.0 + j * .5, dy=.2, borde="#c9a24a", op=[[d_ven - .2, 1], [d_ven + .5, 0]]),
+           polvo(d_cb - .1 + j * .12, .3, u=L_BAS[0], v=L_BAS[1], radio=.007, n=8, trozos=0, tam=.5, vel=.5, sube=.4, color="#e0c8a0", semilla=280 + j)]
+GAN = off(SAB, 0, 11)
+cc += [LET(d_cue - .1, d_21 + 1.2, L_SAB, "CUERO DE SABLE", sub="de escarcha", dy=5.6, px=26),
+       LET(d_21 - .05, d_ori + 1.0, L_SAB, "~21 / h", sub="juego original", dy=6.8, px=30),
+       LET(d_30 - .1, d_ven - .1, L_BAS, "~30 CUERO BASTO", dy=5.6, px=26),
+       flecha(L_BAS, GAN, d_ven - .1, "#ffd27a", dur=1.2, ancho=1.0, arco=3.0, curva=.1, op=[[d_9 + 1.0, 1], [d_9 + 1.6, 0]]),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_02"), u=GAN[0], v=GAN[1], ancho=2.0, giro=0, t0=d_9 - .1, dur=.6, alto=2.4, dy=.25,
+            borde="#c9a24a", op=[[d_oro + 1.4, 1], [d_oro + 2.0, 0]]),
+       LET(d_9 - .1, d_oro + 1.4, GAN, "~9 de oro", sub="vendido", dy=5.8, px=30),
+       dict(tipo="nova", u=GAN[0], v=GAN[1], radio=3.0, t0=d_oro - .1, t1=d_oro + .9, cada=2.0, color=ORO, intensidad=22)]
+# «Los osos dan cuero de oso de guerra y bastante cuero basto. ~7 de oro la hora, sin medir en Forever»
+G_OSO, G_ORO = off(OSO, -3.4, 6.4), off(OSO, 3.4, 6.4)
+for j in range(3):
+    cc += [dict(tipo="lamina", imagen=icono_grande("inv_misc_leatherscrap_08"), u=G_OSO[0], v=G_OSO[1], ancho=1.7, giro=j * 6 - 9,
+                t0=e_cue - .1 + j * .2, dur=.5, alto=1.0 + j * .5, dy=.2, borde="#c98a4a", op=[[e_alg - .2, 1], [e_alg + .5, 0]]),
+           polvo(e_cue - .1 + j * .2, .3, u=G_OSO[0], v=G_OSO[1], radio=.007, n=8, trozos=0, tam=.5, vel=.5, sube=.4, color="#e0b890", semilla=290 + j)]
+cc += [LET(e_cue - .1, e_bas + 1.0, G_OSO, "CUERO DE OSO", sub="de guerra", dy=5.6, px=26),
+       LET(e_bas - .1, e_alg + .2, G_ORO, "+ CUERO BASTO", dy=5.6, px=26),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_01"), u=G_ORO[0], v=G_ORO[1], ancho=1.8, giro=0, t0=e_7 - .1, dur=.6, alto=2.2, dy=.25,
+            borde="#c9a24a", op=[[e_hor + 1.0, 1], [e_hor + 1.6, 0]]),
+       LET(e_7 - .1, e_hor + 1.0, G_ORO, "~7 de oro / h", sub="estimación", dy=6.6, px=30),
+       dict(tipo="sello", u=OSO[0], v=OSO[1], radio=3.4, color=ROJO, t0=e_med - .1, dur=.6, gira=-3, semilla=111,
+            op=[[e_med - .15, 0], [e_med - .1, 1], [g_ruta - .6, 1], [g_ruta + .2, 0]]),
+       LET(e_med - .1, g_ruta - .3, OSO, "SIN MEDIR EN FOREVER", dy=7.0, px=28),
+       dict(tipo="nova", u=OSO[0], v=OSO[1], radio=4.0, t0=e_med + .3, t1=e_med + 1.2, cada=2.0, color=ROJO, intensidad=22)]
+# ★ «una vuelta larga por los valles nevados alrededor de Vista Eterna, desollando… vuelves al pueblo cada vez que se llenan las bolsas»
+VUE = [VE, off(VE, 7, -6), off(VE, -1, -11), off(VE, -9, -9), off(VE, -9, -1), off(VE, -3, 8), off(VE, 1, 18), off(VE, 2, 8), VE]
+T_V = g_vuelta - .1
+DUR_V = g_vuelves - g_vuelta + .1
+cc += [dict(tipo="ruta", ruta=VUE, t0=T_V, dur=DUR_V, color="#7fd0ff", borde="#0a2038", ancho=.36, guion=1.0, hueco=.55, dy=.12, estrella=True,
+            op=[[T_V - .05, 1], [CU1 - 3, 1], [CU1 - 1.4, 0]]),
+       dict(tipo="huellas", ruta=VUE, t0=T_V + .2, dur=DUR_V, tam=.7, paso=.7, lado=.2, color="#3a2f26", fresca=.5, dy=.08,
+            op=[[T_V, 1], [CU1 - 3, 1], [CU1 - 2, 0]]),
+       dict(tipo="modelo", gltf=GRUNT, u=VUE[0][0], v=VUE[0][1], alto=1.5, anim="Run", t0=T_V, t1=T_V + DUR_V + .3, entra="escala",
+            camina=[[T_V + i * DUR_V / (len(VUE) - 1), u, v] for i, (u, v) in enumerate(VUE)]),
+       LET(g_ruta - .1, g_valles + .6, VE, "LA RUTA", sub="vuelta larga", dy=7.0, px=30),
+       LET(g_valles - .1, g_alr + .6, VUE[4], "VALLES NEVADOS", dy=4.6, px=26)]
+PARAD = [VUE[2], VUE[4], VUE[6]]
+tpar = [g_desol - .2, g_desol + 1.5, g_desol + 3.1]
+for k, (p, t) in enumerate(zip(PARAD, tpar)):
+    cc += [dict(tipo="lamina", imagen=icono_grande("inv_misc_leatherscrap_08" if k % 2 else "inv_misc_leatherscrap_05"), u=p[0], v=p[1], ancho=1.6, giro=k * 8 - 8,
+                t0=t, dur=.5, alto=2.4, dy=.2, borde="#c9a24a", op=[[t + 1.2, 1], [t + 1.8, 0]]),
+           dict(tipo="nova", u=p[0], v=p[1], radio=2.6, t0=t, t1=t + .9, cada=2.0, color=CUERO, intensidad=22),
+           polvo(t, .4, u=p[0], v=p[1], radio=.007, n=10, trozos=0, tam=.5, vel=.5, sube=.4, color="#f0d8b0", semilla=300 + k)]
+cc += [LET(g_desol - .1, g_vuelves - .2, PARAD[0], "DESOLLANDO", dy=4.4, px=26)]
+# el pueblo recibe: bolsa que va llenándose (3 láminas crecientes) + letrero
+BOL = off(VE, 0, -4.2)
+cc += [dict(tipo="lamina", imagen=icono_grande("inv_misc_bag_10"), u=BOL[0], v=BOL[1], ancho=1.6 + .5 * j, giro=-4 + 4 * j, t0=t, dur=.5,
+            alto=2.6 + .6 * j, dy=.22, borde="#c9a24a", **({"estrella": True} if j == 2 else {}), op=[[t + 1.3, 1], [t + 1.8, 0]] if j < 2 else [[CU1 - 3, 1], [CU1 - 1.4, 0]])
+       for j, t in enumerate((g_desol + .3, g_desol + 1.9, g_bolsas - .4))]
+cc += [LET(g_vuelves - .1, g_bolsas + 1.2, VE, "VUELVES AL PUEBLO", dy=6.0, px=28),
+       LET(g_bolsas - .1, CU1 - 1.0, BOL, "BOLSAS LLENAS", sub="y a repetir", dy=5.0, px=26),
+       dict(tipo="nova", u=VE[0], v=VE[1], radio=5.0, t0=g_vuelves, t1=CU1 - 1.6, cada=1.1, color=ORO, intensidad=20)]
+
+tFin = CU1
+camc = [dict(t=CU0, u=.52, v=.82, dist=72, incl=64, giro=8),                                     # desde muy alto, sobre el sur del papel
+        dict(t=c_kal + .3, u=.50, v=.62, dist=66, incl=62, giro=14),
+        dict(t=c_arr + .8, u=.50, v=.40, dist=56, incl=60, giro=22),                              # sube hacia el norte
+        dict(t=c_cuna + .6, u=CEN[0], v=CEN[1], dist=44, incl=56, giro=34),                       # Cuna del Invierno
+        dict(t=c_nev + .5, u=CEN[0] + .04, v=CEN[1] - .06, dist=40, incl=54, giro=44),
+        dict(t=c_esq + .5, u=.74, v=.20, dist=38, incl=52, giro=58),                              # esquina noreste
+        dict(t=c_fron + .4, u=TUN[0], v=TUN[1] + .03, dist=28, incl=50, giro=24),                 # sobre Frondavil
+        dict(t=c_lle + .6, u=.54, v=.22, dist=30, incl=48, giro=-6),                              # vuelo
+        dict(t=c_vista + .8, u=VE[0], v=VE[1] + .03, dist=20, incl=44, giro=-24),                 # Vista Eterna
+        dict(t=c_nie + .6, u=VE[0] - .01, v=VE[1] + .02, dist=18, incl=42, giro=-40),
+        dict(t=c_tun + .5, u=TUN[0] - .01, v=TUN[1] + .05, dist=22, incl=46, giro=-18),            # túnel
+        dict(t=c_fur + 1.4, u=TURUTA[2][0], v=TURUTA[2][1], dist=24, incl=48, giro=10),            # zarpas
+        dict(t=c_raro + .8, u=VE[0], v=VE[1] - .02, dist=22, incl=46, giro=30),
+        dict(t=c_farm + .5, u=SAB[0] + .06, v=SAB[1] + .05, dist=38, incl=54, giro=52),            # farmeo
+        dict(t=c_sabl + .6, u=SAB[0], v=SAB[1] + .02, dist=18, incl=44, giro=74),
+        dict(t=c_osos + .6, u=OSO[0] - .02, v=OSO[1] - .01, dist=22, incl=48, giro=98),
+        dict(t=c_desu + .6, u=DES[0], v=DES[1] + .03, dist=20, incl=46, giro=122),
+        dict(t=d_cue + .8, u=SAB[0], v=SAB[1] + .07, dist=22, incl=48, giro=146),
+        dict(t=d_9 + .6, u=GAN[0], v=GAN[1], dist=24, incl=50, giro=166),
+        dict(t=e_cue + .8, u=OSO[0], v=OSO[1] + .06, dist=24, incl=50, giro=190),
+        dict(t=e_med + .6, u=OSO[0], v=OSO[1], dist=26, incl=52, giro=206),
+        dict(t=g_ruta + .2, u=VE[0] - .03, v=VE[1] + .06, dist=34, incl=56, giro=224),             # empieza la ORBITA completa alrededor de la ruta
+        dict(t=g_valles + .6, u=VE[0] - .04, v=VE[1] + .06, dist=32, incl=54, giro=262),
+        dict(t=g_desol + 1.0, u=VE[0] - .04, v=VE[1] + .06, dist=30, incl=52, giro=312),
+        dict(t=g_desol + 2.6, u=VE[0] - .04, v=VE[1] + .06, dist=30, incl=52, giro=360),
+        dict(t=g_vuelves + .6, u=VE[0], v=VE[1] + .02, dist=24, incl=48, giro=396),
+        dict(t=CU1 - 2.0, u=.52, v=.46, dist=44, incl=56, giro=410),
+        dict(t=CU1, u=.50, v=.50, dist=58, incl=60, giro=418)]
+EST_C = ["«el túnel de los furbolgs desde Frondavil» → una boca de cueva con gorros de nieve brota en el túnel y una fila de zarpas de furbolg baja por el valle hasta Vista Eterna → principio 2 (el sustantivo se vuelve objeto)",
+         "«una vuelta larga por los valles nevados» → la ruta rodea Vista Eterna y la cámara ORBITA una vuelta entera siguiendo al jugador, que desuella una pieza de cuero en cada parada → principio 4",
+         "«vuelves al pueblo cada vez que se llenan las bolsas» → la bolsa de Vista Eterna crece en tres láminas, una por viaje → principio 7"]
+toma("cuna_1", CU0, CU1, cc, camc, sol=[-35, 72, 25], desenfoque=8, focoRango=.2, estrella=EST_C,
+     anclas=dict(cuna=[*CEN, 4.0], vista_eterna=[*VE, 2.0], tunel=[*TUN, 1.5], sables=[*SAB, 1.5], osos=[*OSO, 1.5]))
+HUECOS["cuna_1"] = [[round(c_vista - .1, 2), round(c_vista + 3.5, 2), "volar a Vista Eterna (pueblo goblin) en Cuna del Invierno, nieve cayendo"],
+                    [round(c_sabl - .3, 2), round(c_sabl + 3.7, 2), "jugador desollando sables de escarcha en Cuna del Invierno"]]
+json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
 json.dump(LISTA, open(os.path.join(AQUI, "tomas", "_lista.json"), "w", encoding="utf-8"), indent=1)
 for n, (a, b) in LISTA.items():
     print(f"{n:10s} {a:8.2f} → {b:8.2f}  ({b - a:5.1f} s)")

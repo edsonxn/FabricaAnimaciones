@@ -19,6 +19,12 @@ _D = os.path.dirname(os.path.abspath(__file__))
 _PEG, _PAN, _CAR = (os.path.join(_D, c) for c in ("pegatinas", "pantallas", "caras"))
 TEMA_PEG = "wow"
 V, RJ = "verde", "#ff3b3b"
+OG = r"medios\_overgear" + "\\"
+OGF = OG + "forever\\"
+CREATIVO = OG + "CRONICAS10_forever.mp4"
+CODIGO = ("Usa el código CRONICAS10", -1.75)   # como Bandas (revisar-master 3-dic #10): el código del creativo coincide con la voz
+FIN_OG = ("Farmeo número cuatro: el cráter", -.4)   # primera frase de la escena siguiente − 0,4
+QUIEN = {"UgwE7vwboZ5X7aY_Q714AaABAg": "Jorge Soler", "UgzUEYkp1wGMUgrAizh4AaABAg": "Kaizerola"}
 
 
 def F(slug):
@@ -70,6 +76,11 @@ def filav(en, items, y=.62, tam=280, dur=4.2, xs=(.12, .28, .44, .60, .76)):
     return [pv(it[2] or en, it[0], it[1], dur=dur, x=xs[i], y=y, tam=tam) for i, it in enumerate(items)]
 
 
+def com(en, id_, dur=5.4, x=.30, y=.30, tam=760):
+    return dict(tipo="mg", fn=T.pegatina(F("com_" + id_), "", tam), en=en, dur=dur, x=x, y=y, sale=.3,
+                nombre=f"pegatina com_{id_} {QUIEN.get(id_, '')}".strip(), ver=1.0)
+
+
 def pant(slug, de, a, zoom=(1.0, 1.10), pan=(0, 0, 0, 0), oscuro=0.0, ruta=None, nombre=None):
     r = ruta or os.path.join(_PAN, slug + ".jpg")
     return dict(tipo="pantalla", fn=M.pantalla(r, zoom, pan, oscuro=oscuro), de=de, a=a, entra=.5, sale=.5,
@@ -115,6 +126,8 @@ def mg(fn, de, a, marcas, nombre, y=.50, x=.5):
 _LUGARES = {
     "sil_1": "Kalimdor sur Silithus Un'Goro Feralas Fuerte Cenarion puesto de vuelo vendedor reparación campamentos del "
              "Crepúsculo cultistas tela rúnica túnica capucha ruta en círculo",
+    "sil_3": "Silithus escorpiones Pilapiedra colmenas desuello escamas cuero basto Fuerte Cenarion Un'Goro",
+    "ung_1": "Un'Goro cráter volcán devilsaurios élites desuello cuero refugio del Alguacil vuelo",
 }
 try:
     _TOMAS = _json.load(open(os.path.join(_D, "atlas", "tomas", "_lista.json"), encoding="utf-8"))
@@ -151,7 +164,13 @@ def _fundido(i):
 # U13: VENTANAS de clip real dentro de las tomas: en [a, b] la toma se aparta (fundido .3 s) y se ve el clip del beat de abajo;
 # después la toma sigue donde iba (desde = b − t0). Puestas a mano según el guion de la toma (huecos de 4-8 s).
 VENTANAS = [(111.93, 117.53, "W1 cultistas (013 Fuerte → 014 Geólogo)"),
-            (141.2, 145.0, "W2 campamento del Crepúsculo (017; la 018 es retail: no entra)")]
+            (141.2, 145.0, "W2 campamento del Crepúsculo (017; la 018 es retail: no entra)"),
+            (250.91, 255.15, "W3 desollando escorpiones (030 Silithus)"),
+            (417.38, 420.44, "W5 devilsaurio tirano en Un'Goro (049)")]
+# Ventanas cuyo beat de abajo NO sirve (033 = Nagrand de TBC, 052 = retail): el clip va ENCIMA de la toma, de otro beat.
+def _clipW(a, b, esc, desde, nota):
+    return dict(tipo="video", ruta=os.path.join(_D, "medios", esc + ".mp4"), de=a, a=b, desde=desde, entra=_FV, sale=_FV,
+                nombre=f"clip {nota}")
 _FV = .3
 
 
@@ -182,7 +201,11 @@ TRANSMUTA = M.transmuta("HIERRO EN ORO", "inv_ingot_iron", "Barra de hierro", "i
 
 CAMARA = {}
 FUNDIDO = {}
-FX = TOMAS + [
+FX = [
+    # =========================================================== OVERGEAR: fondo de marca PRIMERO (debajo de reseñas, packshot y código)
+    dict(tipo="video", ruta=OG + r"background\Background.mp4", bucle=True, de="Si reservas dos horas", a=FIN_OG,
+         entra=.3, nombre="og fondo marca"),
+] + TOMAS + [
     # =========================================================== INTRO (0-85 s): MG desde el segundo 0
     pv(("en World of Warcraft Forever", -.2), "logo_wow_forever", "World of Warcraft Forever", dur=3.6, x=.82, y=.30, tam=380),
     mg(FACTURA, ("Mil doscientos de oro", 2.9), ("Y el miércoles nueve", -.3),
@@ -223,6 +246,67 @@ FX = TOMAS + [
     # =========================================================== sil_2 (167,5-240)
     rot(("Farmeo número dos, en el", -.1), "Campamentos de tela rúnica", sello="2", dur=3.8),
     pv(("vienes por la tela", -.2), "o_pano_runico", "Tela rúnica", dur=4.0, x=.80, y=.40),
+    # sil_2_1 Punta de Staghelm · sil_2_2 Flamereaver · sil_2_3 ruta en círculo
+    pv(("En la Punta de Staghelm", -.1), "twilight_avenger", "Twilight Avenger", dur=5.6, x=.80, y=.46, tam=440),
+    rot(("de nivel cincuenta y ocho", -.2), "Punta de Staghelm · nivel 58-60", sello="4", dur=4.0),
+    pv(("el campamento de los Twilight", -.2), "twilight_flamereaver", "Twilight Flamereaver", dur=5.6, x=.20, y=.46, tam=440),
+    rot(("seis enemigos de nivel sesenta", -.2), "6 enemigos · ≈ 3 de plata por muerte", sello="6", dur=4.4),
+    filav(("limpias uno, cruzas al otro", -.2), [("twilight_avenger", "Campamento 1", None),
+                                               ("twilight_flamereaver", "Campamento 2", ("cruzas al otro", -.1)),
+                                               ("o_pano_runico", "Y vuelta", ("cuando vuelves ya están", -.1))],
+          dur=6.4, xs=(.22, .50, .78), y=.56, tam=320),
+    # sil_2_4/5 agradecimiento: Jorge Soler (1-dic, primera vez que se usa)
+    com(("Jorge Soler pidió una guía", -.3), "UgwE7vwboZ5X7aY_Q714AaABAg", dur=7.4),
+    pv(("mil doscientos de oro de grind", -.2), "o_montura_epica", "Tu montura épica", dur=4.4, x=.78, y=.44, tam=420),
+    rot(("El canal ya cumplió", -.1), "Ahora te toca farmear a ti", sello="!", dur=3.6),
+    # =========================================================== sil_3 (240-305): TOMA ATLAS; encima solo pt() y rotA
+    rotA(("Farmeo número tres", -.1), "Farmeo 3", "Escorpiones Pilapiedra · nivel 54-58", dur=3.6),
+    pt(("los escorpiones Pilapiedra", -.2), "escorpion_pilapiedra", "Escorpión Pilapiedra", dur=3.8),
+    pt(("con desuello de doscientos sesenta", -.2), "o_desuello", "Desuello 260+", dur=3.4, y=.52),
+    pt(("unas treinta y seis Escamas", -.2), "o_escama_escorpido", "Escama pesada de escórpido", dur=3.6),
+    pt(("veintisiete piezas de Cuero", -.2), "o_cuero_basto", "Cuero basto", dur=3.4, y=.52),
+    rotA(("rondaba los nueve de oro", -.2), "≈ 9 de oro por hora", "juego original · estimación", dur=3.6),
+    _clipW(275.53, 279.59, "scene-032", .4, "W4 desollar todo (032 Silithus; la 033 es Nagrand)"),
+    rotA(("cada criatura se desuella", -.2), "1 desuello por criatura", "visto en la beta de Forever", dur=3.8),
+    pt(("vendes, reparas", -.2), "o_reparar", "Vendedor y reparación", dur=3.4),
+    pt(("en un cráter lleno de", -.2), "ungoro", "Cráter de Un'Goro", dur=3.6, y=.52),
+    # =========================================================== OVERGEAR (305-397,5 s): sin tramos de solo fondo de marca > ~1,5 s
+    # la scene-037 (309,5-317,2) es Orgrimmar de retail: fondo de marca debajo desde aquí (enlaza con «el patrocinador de hoy»)
+    dict(tipo="video", ruta=OG + r"background\Background.mp4", bucle=True, de=("el oro que más rinde es", -.4),
+         a=("con su coaching para World", .3), entra=.4, nombre="og fondo previo (tapa 037 retail)"),
+    pv(("el oro que más rinde es", -.2), "o_reparar", "Reparaciones", dur=7.6, x=.24, y=.46, tam=340),
+    rot(("algo que ningún mapa te", -.2), "El oro que no gastas en reparaciones", sello="!", dur=4.4),
+    pant("og_coaching_25nov", ("con su coaching para World", -.1), ("Porque las guías no siempre", -.2), zoom=(1.0, 1.07),
+         pan=(0, 0, -.02, .04)),
+    pant("og_coaching_precio", ("ahorras un cinco por ciento", -.3), "Y lo que aprendes se queda", zoom=(1.0, 1.06)),
+    dict(tipo="video", ruta=OGF + "white-og-small-logo.mp4", croma=True, bucle=True,
+         de="Este video lo patrocina Overgear", a="El enlace está en la descripción, y hay", entra=.3, sale=.3, nombre="og logo esquina"),
+    dict(tipo="video", ruta=OGF + "cards-1-coaching_green-screen_wow-forever.mp4", croma=True, en=("Este video lo patrocina Overgear", .3),
+         dur=4.0, sale=.25, nombre="og coaching"),
+    dict(tipo="video", ruta=OGF + "2 pair_green_wow-forever.mp4", croma=True, en="Un coach mira tus talentos", dur=4.0, sale=.25, nombre="og pros"),
+    dict(tipo="video", ruta=OGF + "cards-2_green-screen_wow-forever.mp4", croma=True, en="Y si todavía vas camino del", dur=3.6, sale=.25,
+         nombre="og leveling"),
+    dict(tipo="video", ruta=OGF + "Reviews_v3_redscreen_march_wow-forever.mp4", croma="rojo", en="Y lo que aprendes se queda", dur=4.0,
+         sale=.25, nombre="og reseñas"),
+    dict(tipo="video", ruta=OGF + "packshot-text_greenscreen_wow-forever.mp4", croma=True, en="El enlace está en la descripción, y hay",
+         a=CODIGO, entra=.2, nombre="og packshot", ver=2.5),
+    dict(tipo="video", ruta=CREATIVO, croma=True, de=CODIGO, a=FIN_OG, entra=.15, nombre="og CODIGO", ver=3.0),
+    pv(("Y para las bandas del nueve", -.1), "guarida_onyxia_carga", "Guarida de Onyxia", dur=6.4, x=.76, y=.42, tam=480),
+    pv(("consumibles, y qué equipo previo", -.2), "o_pocion_fuego_superior", "Consumibles", dur=5.4, x=.17, y=.62),
+    rot(("En un video de oro, esto", -.2), "Cada muerte = una reparación", sello="×2", dur=4.4),
+    pant("og_coaching_wins", ("cada muerte en la banda", .4), ("ahorras un cinco por ciento", -.3), zoom=(1.0, 1.08), pan=(-.6, 0, -.25, .1),
+         ruta=OG + "coaching_pagina_25nov_completa.jpg", nombre="og coaching (página completa)"),
+    # =========================================================== ung_1 (397,5-470): TOMA ATLAS; encima solo pt() y rotA
+    rotA(("Farmeo número cuatro", -.1), "Farmeo 4", "Cráter de Un'Goro · devilsaurios", dur=3.6),
+    pt(("Aquí vienes por los devilsaurios", -.2), "devilsaurio", "Devilsaurio", dur=4.0, tam=320),
+    pt(("sacas Cuero de devilsaurio", -.2), "o_cuero_devilsaurio", "Cuero de devilsaurio", dur=3.6),
+    _clipW(440.91, 444.15, "scene-050", 2.0, "W6 pelea con devilsaurio (050 Un'Goro; la 052 es retail)"),
+    rotA(("un descuido es una visita", -.2), "Pegan como carretas", "un descuido = visita al espíritu", dur=3.6),
+    pt(("Para vender y reparar", -.2), "o_reparar", "Vendedor y reparación", dur=3.4),
+    rotA(("y un vuelo para salir", -.2), "Refugio del Alguacil", "vendedor · reparación · vuelo", dur=3.6),
+    # =========================================================== ung_2 (470-502,5): agradecimiento Kaizerola (2-dic, primera vez)
+    com(("Kaizerola nos contó que", -.3), "UgzUEYkp1wGMUgrAizh4AaABAg", dur=7.6),
+    pv(("y que encima las desuella", -.2), "o_desuello", "Desuello", dur=3.6, x=.78, y=.44),
 ]
 
 FX = [d for x in FX for d in (x if isinstance(x, list) else [x])]
@@ -233,6 +317,9 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="MORIR JUNTOS SALE CARO", en="decide morir junto", dur=2.6, tam=110, color="rojo", y=.16),
     dict(texto="BRÚJULA, NO PROMESA", en="como brújula, no como promesa", dur=2.8, tam=120, color="amarillo", y=.16),
     dict(texto="EQUITACIÓN GRATIS", en="te sale gratis", dur=2.8, tam=130, color="amarillo", y=.16),
+    dict(texto="7 DE CADA 10", en=("Unos siete de cada diez", .1), dur=2.8, tam=140, color="amarillo", y=.16),
+    dict(texto="LA MISMA MALA SUERTE", en="la misma mala suerte", dur=2.6, tam=110, color="rojo", y=.16),
+    dict(texto="10 % DE DESCUENTO", en=("un diez por ciento de descuento", .1), dur=2.8, tam=130, color="amarillo", y=.16),
 ]
 SFX = {}
 PISTAS = []

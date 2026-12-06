@@ -93,11 +93,10 @@
   "Silithus no commentary",
   "Silithus Meisio"
  ],
- "scene-021": [
-  "Runecloth",
-  "Silithus Runecloth farm",
-  "Silithus Twilight"
- ],
+ "scene-021": {
+  "url": "https://youtu.be/jh9MV2G0X_k",
+  "desde": 198.5
+ },
  "scene-022": [
   "Twilight Avenger Silithus",
   "Twilight Master Silithus",
@@ -116,11 +115,10 @@
   "Silithus Meisio",
   "Silithus gameplay"
  ],
- "scene-026": [
-  "Silithus no commentary",
-  "Silithus Meisio",
-  "Orgrimmar no commentary"
- ],
+ "scene-026": {
+  "url": "https://youtu.be/jh9MV2G0X_k",
+  "desde": 160
+ },
  "scene-027": [
   "Epic mount 60",
   "Silithus gameplay",

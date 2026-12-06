@@ -14,6 +14,20 @@
    ],
    "score": 0.748,
    "mapa": "mapas/silithus_4k.jpg"
+  },
+  "ungoro": {
+   "rect": [
+    [
+     15244,
+     21707
+    ],
+    [
+     19894,
+     24807
+    ]
+   ],
+   "score": 0.762,
+   "mapa": "mapas/ungoro.jpg"
   }
  },
  "losas": {
@@ -28,6 +42,11 @@
      "mapa": "silithus",
      "px": 1532024,
      "en_su_mapa": 0.995
+    },
+    "ungoro": {
+     "mapa": "ungoro",
+     "px": 1060476,
+     "en_su_mapa": 0.971
     }
    }
   }

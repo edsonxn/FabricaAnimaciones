@@ -3328,3 +3328,55 @@ def transmuta(titulo, ico_de, nom_de, ico_a, nom_a, viejo, nuevo, sello=None, an
             _sello(im, sello, (xa + xb) / 2, M + h - 52, dt - t[4], ROJO, 38, ang=-4)   # bajo la transmutación: al centro tapaba «lo de siempre»
         return _salida(im, dt)
     return fn
+
+
+def enfriamientos(titulo, filas, tope=48, sello=None, ancho=1500):
+    """Tabla de enfriamientos (oro al 60, 6-dic): una fila por receta, marca i = entra la fila i. Cada fila = ícono +
+    nombre + barra de tiempo a escala real contra `tope` horas. filas = [(icono, nombre, horas, horas_antes|None)]: si
+    hay `horas_antes`, primero sale la barra vieja gris y se encoge hasta la nueva (verde); sin ella, la barra crece en
+    ámbar/rojo según lo larga que sea. Regla de horas abajo (0 · 12 · 24 · 36 · 48). Marca len(filas) = `sello`."""
+    fh, top = 112, 150
+    h = top + fh * len(filas) + 150
+
+    def fn(dt, dur, marcas):
+        im, M = _base(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 540, ancho - M - 150
+        esc = (x1 - x0) / tope
+        yb = M + top - 40 + fh * len(filas)
+        for k in range(0, tope + 1, 12):              # regla de horas
+            xx = x0 + k * esc
+            d.line([(xx, M + top - 30), (xx, yb)], fill=(255, 255, 255, 40), width=2)
+            _texto(d, (xx, yb + 26), f"{k} h", fuente("sans", 24), GRIS, "mm")
+        for i, (ico, nom, hn, ha) in enumerate(filas):
+            t = _mk(marcas, i, .3 + i * 1.4)
+            if dt < t:
+                continue
+            u = dt - t
+            y = M + top + fh * i + 10
+            _pegar(im, icono(ico, 78), M + 60, y, _pop(u))
+            d = ImageDraw.Draw(im)
+            _texto(d, (M + 115, y), nom, fuente("sans", 30), BLANCO, "lm", 255 * _eo(u / .3))
+            if ha:
+                p = _eo((u - .3) / .5)                  # 1) barra vieja crece
+                q = _eo((u - 1.0) / .6)                 # 2) se encoge a la nueva
+                wv = ha * esc * p
+                d.rounded_rectangle((x0, y - 20, x0 + max(wv, 4), y + 20), 8, fill=(120, 120, 140, int(200 - 120 * q)))
+                if q > 0:
+                    wn = max(hn * esc, 14)
+                    w = wv + (wn - wv) * q
+                    d.rounded_rectangle((x0, y - 20, x0 + w, y + 20), 8, fill=(40, 220, 70, 255))
+                    _texto(d, (x0 + ha * esc + 16, y), f"antes {ha} h", fuente("sans", 24), GRIS, "lm", 255 * q)
+                    if q > .5:
+                        _texto(d, (x0 + wn + 14, y), f"{hn} h", fuente("negra", 34), VERDE, "lm", 255 * _eo((q - .5) / .5))
+            else:
+                p = _eo((u - .3) / (.5 + hn / tope * .9))
+                col = ROJO if hn >= tope * .75 else ORO_T
+                w = max(hn * esc * p, 4)
+                d.rounded_rectangle((x0, y - 20, x0 + w, y + 20), 8, fill=col + (255,))
+                if p > .9:
+                    _texto(d, (x0 + w + 14, y), f"{hn} h", fuente("negra", 34), col, "lm")
+        if sello and dt >= _mk(marcas, len(filas), .3 + len(filas) * 1.4):
+            _sello(im, sello, x0 + (x1 - x0) * .62, yb + 78, dt - _mk(marcas, len(filas), 0), ROJO, 34, ang=-4)
+        return _salida(im, dt)
+    return fn

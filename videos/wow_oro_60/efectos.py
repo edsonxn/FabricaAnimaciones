@@ -24,7 +24,8 @@ OGF = OG + "forever\\"
 CREATIVO = OG + "CRONICAS10_forever.mp4"
 CODIGO = ("Usa el código CRONICAS10", -1.75)   # como Bandas (revisar-master 3-dic #10): el código del creativo coincide con la voz
 FIN_OG = ("Farmeo número cuatro: el cráter", -.4)   # primera frase de la escena siguiente − 0,4
-QUIEN = {"UgwE7vwboZ5X7aY_Q714AaABAg": "Jorge Soler", "UgzUEYkp1wGMUgrAizh4AaABAg": "Kaizerola", "UgyUwd8E2hPVUT9ReCN4AaABAg": "Españoleitor"}
+QUIEN = {"UgwE7vwboZ5X7aY_Q714AaABAg": "Jorge Soler", "UgzUEYkp1wGMUgrAizh4AaABAg": "Kaizerola", "UgyUwd8E2hPVUT9ReCN4AaABAg": "Españoleitor",
+         "UgzHXX_phQkvtWZV7SN4AaABAg": "Javi Carrillo", "UgzUGwsaLfxwnm-UX2F4AaABAg": "The Blumer"}
 
 
 def F(slug):
@@ -201,6 +202,11 @@ TOMAS = [dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", n + ".mp4")
 # ---------------------------------------------------------------- animaciones NUEVAS de este guion (nucleo/mg_wow.py)
 FACTURA = M.factura("CORRER A VELOCIDAD ÉPICA", [("ability_mount_ridinghorse", "Equitación de oficial", 1000),
                                                 ("ability_mount_blackpanther", "Montura épica", 200)], 1200, sello="MÁS O MENOS")
+ENFRIA = M.enfriamientos("CADA CUÁNTO SE TRANSMUTA", [("inv_ingot_02", "Hierro en Oro", 1, 24),
+                                                       ("inv_ingot_08", "Mitril en Plata verdadera", 1, 24),
+                                                       ("inv_misc_stonetablet_05", "Arcanita", 47, None),
+                                                       ("spell_fire_volcano", "Esencias (8 recetas)", 23, None)],
+                          sello="LA ARCANITA NO SE APURA")   # 3.ª animación nueva (alq_1)
 TRANSMUTA = M.transmuta("HIERRO EN ORO", "inv_ingot_iron", "Barra de hierro", "inv_ingot_02", "Barra de oro", "24 h", "1 h",
                         sello="CADA HORA")
 
@@ -340,6 +346,38 @@ FX = [
     pt(("una treintena de Cuero basto", -.2), "o_cuero_basto", "Cuero basto", dur=3.4),
     rotA(("Vendido, rondaba los nueve", -.2), "≈ 9 de oro por hora", "sables · juego original", dur=3.4),
     rotA(("Algo menos: unos siete", -.2), "≈ 7 de oro por hora", "osos · sin medir en Forever", dur=3.4),
+    # =========================================================== cuna_2 (805-840, clips): agradecimiento Javi Carrillo (1-dic, primera vez)
+    com(("Javi Carrillo es nivel", -.3), "UgzHXX_phQkvtWZV7SN4AaABAg", dur=9.0),
+    pv(("contra una dual de cincuenta", -.6), "o_oro", "13 de oro vs. 50", dur=4.4, x=.80, y=.42),
+    rot(("Gracias por la suscripción, Javi", -.1), "Javi: +1 suscriptor, −37 de oro", sello="+1", dur=4.0),
+    # =========================================================== cuna_3 (840-905): TOMA ATLAS pendiente (mar 8); encima solo rotA/pt
+    _clipW(843.4, 853.2, "scene-096", .3, "PROV cuna_3: tapa la 099 (Northrend)"),
+    _clipW(887.6, 894.3, "scene-095", 4.0, "PROV cuna_3: tapa la 104 (patrón Rasganorte)"),
+    rotA(("Farmeo número ocho", -.1), "Farmeo 8", "furbolgs Winterfall · Firewater y E'ko", dur=3.8),
+    rotA(("se pedía a poco menos", -.2), "Firewater < 1 de oro · E'ko < ½", "subasta, hace unas semanas", dur=3.8),
+    rotA(("Farmeo número nueve", -.1), "Farmeo 9", "Tela lunar · Costura 230", dur=3.8),
+    pt(("con dos telas viles", -.2), "o_pano_runico", "Tela vil ×2 → Tela lunar", dur=3.6),
+    rotA(("todavía no está confirmada", -.3), "Espera: 4 días en el original", "en Forever, sin confirmar", dur=3.4),
+    # =========================================================== alq_1 (905-952,5, clips 107/109 con texto ajeno → MG encima)
+    mg(ENFRIA, ("lo que sonaba a mentira", -.6), ("Magnus Frostwake", 2.4),
+       [("pueden transmutar Hierro", -.1), ("y Mitril en Plata verdadera", -.1), ("La Arcanita, en cambio", -.1),
+        ("Y las ocho transmutaciones", -.1), ("cuarenta y siete horas", 1.0)], "enfriamientos de transmutación"),
+    _clipW(937.3, 943.3, "scene-105", 5.0, "alq_1: tapa la 110 (Dalaran, Wrath) bajo el MG"),
+    # =========================================================== peste_1 (952,5-1015): TOMA ATLAS pendiente (mar 8)
+    _clipW(988.6, 997.5, "scene-112", 0.0, "PROV peste_1: tapa la 116 (Drakuru, Northrend)"),
+    rotA(("Ahora cruzamos el mar", -.1), "Tierras de la Peste del Este", "noreste de los Reinos del Este", dur=3.8),
+    rotA(("Farmeo número diez", -.1), "Farmeo 10", "Zul'Mashar · trols Mossflayer 57-59", dur=3.8),
+    pt(("Son ocho enemigos", .8), "o_pano_runico", "Tela rúnica", dur=3.4),
+    rotA(("la fama no paga", -.4), "Tyr's Hand: todavía no", "ya verás por qué", dur=3.2),
+    # =========================================================== peste_2 (1015-1062,5, clips): cuero basto + agradecimiento The Blumer
+    rot(("Farmeo número once", -.1), "Farmeo 11 · cuero basto · desuello 275", sello="11", dur=4.0),
+    pv(("cuatro patas y mal aliento", -.6), "o_desuello", "Desuello 275", dur=3.6, x=.80, y=.42),
+    pv(("casi cincuenta Cueros bastos", -.2), "o_cuero_basto", "≈ 50 Cueros bastos/h", dur=4.4, x=.18, y=.60),
+    rot(("el mejor desuello", -.3), "≈ 13 de oro/h · el mejor desuello de la lista (juego original)", sello="!", dur=4.0),
+    _clipW(1028.6, 1038.2, "scene-021", 0.0, "peste_2: tapa la 121 (calabozo con orbe; la voz dice Silithus)"),
+    _clipW(1038.2, 1042.7, "scene-026", 1.0, "peste_2: tapa la 121 (segunda mitad)"),
+    com(("The Blumer nos dijo", -.3), "UgzUGwsaLfxwnm-UX2F4AaABAg", dur=7.4),
+    rot(("acusar de tener suerte", -.6), "Ya no es suerte: es método", sello="✓", dur=3.6),
 ]
 
 FX = [d for x in FX for d in (x if isinstance(x, list) else [x])]
@@ -353,6 +391,7 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="7 DE CADA 10", en=("Unos siete de cada diez", .1), dur=2.8, tam=140, color="amarillo", y=.16),
     dict(texto="LA MISMA MALA SUERTE", en="la misma mala suerte", dur=2.6, tam=110, color="rojo", y=.16),
     dict(texto="CINCO AGRADECIMIENTOS", en=("hoy van cinco agradecimientos", .1), dur=2.8, tam=110, color="amarillo", y=.16),
+    dict(texto="LAS MATEMÁTICAS DUELEN", en=("pero sí duelen", -.2), dur=2.6, tam=110, color="rojo", y=.16),
     dict(texto="10 % DE DESCUENTO", en=("un diez por ciento de descuento", .1), dur=2.8, tam=130, color="amarillo", y=.16),
 ]
 SFX = {}

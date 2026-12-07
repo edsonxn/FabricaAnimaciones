@@ -1161,10 +1161,38 @@ async function capaMundo(c) {
   for (let i = 0; i < alt.length; i++) alt[i] /= (hmax || 1);
   escRelieve = hmax;
   const escY = obj.scale.y, baseY = obj.position.y;
+  E._mundoObj = obj; E._mundoTerreno = terreno;                                          // para anclar fuego a los tejados (raycast)
   if (c.relieve !== undefined) actualizables.push(t => {        // el mundo crece desde plano (paso del mapa de papel al mundo)
     const k = Math.max(claves(c.relieve, t, 1), .002);
-    obj.scale.y = escY * k; obj.position.y = baseY * k; escRelieve = hmax * k;
+    obj.scale.y = escY * k; obj.position.y = baseY * k + (c.revela ? .03 : 0); escRelieve = hmax * k;
   });
+  // REVELA (INMERSIÓN, 7-dic-2026; docs/atlas3d_capas.md §«inmersion»): `revela:{centro:[u,v], radio:[[t,r],…] (en fracciones de
+  // ancho de mapa), borde:.04, brillo:[[t,k]]}` → el mundo SOLO existe dentro del círculo (el resto se descarta y se ve el papel) y
+  // el borde del círculo es una brasa que se quema hacia afuera (anillo emisivo naranja con ruido). Sin `revela`, nada cambia.
+  if (c.revela) {
+    const R = c.revela, uR = { c: { value: new THREE.Vector2((R.centro[0] - .5) * MAPA, (R.centro[1] - .5) * D) }, r: { value: 0 },
+      b: { value: (R.borde ?? .04) * MAPA }, k: { value: 1 } };
+    E._revela = R;
+    const vs = 'varying vec3 vRevW;\n', fs = ['varying vec3 vRevW; uniform vec2 uRevC; uniform float uRevR, uRevB, uRevK;',
+      'float rvH(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }',
+      'float rvN(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);',
+      '  return mix(mix(rvH(i), rvH(i + vec2(1., 0.)), f.x), mix(rvH(i + vec2(0., 1.)), rvH(i + vec2(1., 1.)), f.x), f.y); }', ''].join('\n');
+    mats.forEach(m => {
+      m.onBeforeCompile = sh => {
+        sh.uniforms.uRevC = uR.c; sh.uniforms.uRevR = uR.r; sh.uniforms.uRevB = uR.b; sh.uniforms.uRevK = uR.k;
+        sh.vertexShader = vs + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  vRevW = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+        sh.fragmentShader = fs + sh.fragmentShader
+          .replace('void main() {', 'void main() {\n  float rvD = length(vRevW.xz - uRevC);\n  float rvL = uRevR * (1. + .10 * (rvN(vRevW.xz * .9) - .5) + .05 * (rvN(vRevW.xz * 3.1) - .5));\n  if (rvD > rvL) discard;')
+          .replace('#include <dithering_fragment>', ['#include <dithering_fragment>',
+            '  { float rv = smoothstep(rvL - uRevB, rvL, rvD) * step(rvD, rvL); float asc = rv * (.55 + .45 * rvN(vRevW.xz * 5.));',
+            '    gl_FragColor.rgb = mix(gl_FragColor.rgb, gl_FragColor.rgb * vec3(.25, .12, .07), smoothstep(.0, .7, rv));',
+            '    gl_FragColor.rgb += mix(vec3(1., .22, .02), vec3(1., .85, .45), pow(rv, 4.)) * asc * asc * 1.5 * uRevK; }'].join('\n'));
+      };
+      m.customProgramCacheKey = () => 'revela';
+      m.needsUpdate = true;
+    });
+    actualizables.push(t => { uR.r.value = claves(R.radio, t, 0) * MAPA; uR.k.value = claves(R.brillo, t, 1); });
+  }
   console.log(`[mundo] ${terreno.length} mallas de terreno, ${fuera} fuera, ${mats.length} materiales, D=${D.toFixed(1)}, altura máx ${hmax.toFixed(2)}`);
   actualizables.push(t => {
     const op = claves(c.op, t, 1); raiz.visible = op > .001;
@@ -3703,6 +3731,14 @@ function curvaMono(ts, ys, t) {
   const h = ts[i + 1] - ts[i], s = (t - ts[i]) / h, s2 = s * s, s3 = s2 * s;
   return (2 * s3 - 3 * s2 + 1) * ys[i] + (s3 - 2 * s2 + s) * h * m[i] + (-2 * s3 + 3 * s2) * ys[i + 1] + (s3 - s2) * h * m[i + 1];
 }
+// INMERSIÓN: `sobreSuelo` (E, en unidades; ej. .07 ≈ 1,3 m): si la cámara quedaría bajo el terreno del mundo real, sube a esa altura
+// sobre él (un rayo hacia abajo contra las mallas de terreno; el objetivo no cambia, así el encuadre solo se inclina).
+function camaraSobreSuelo() {
+  const T = E._mundoTerreno; if (!T || !T.length) return;
+  const rc = new THREE.Raycaster(new THREE.Vector3(camera.position.x, camera.position.y + 60, camera.position.z), new THREE.Vector3(0, -1, 0), 0, 400);
+  const h = rc.intersectObjects(T, false);
+  if (h.length) camera.position.y = Math.max(camera.position.y, h[0].point.y + E.sobreSuelo);
+}
 function camaraEn(t) {
   const k = E.camara;
   if (E.curva !== false && k.length > 2) {
@@ -3713,6 +3749,7 @@ function camaraEn(t) {
     const objetivo = new THREE.Vector3((u - .5) * MAPA, ty, (v - .5) * D);
     const ri = incl * Math.PI / 180, rg = giro * Math.PI / 180;
     camera.position.set(objetivo.x + dist * Math.cos(ri) * Math.sin(rg), objetivo.y + dist * Math.sin(ri), objetivo.z + dist * Math.cos(ri) * Math.cos(rg));
+    if (E.sobreSuelo !== undefined) camaraSobreSuelo();       // INMERSIÓN: la cámara rasante nunca queda bajo el terreno
     camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(objetivo); distFoco = dist;
     return;
   }
@@ -4043,6 +4080,125 @@ async function capaOjos(c) {
 }
 
 // ------------------------------------------------------------------ arranque
+// ====== INMERSIÓN (7-dic-2026; spec estilo_atlas3d.md §3.6 + referencia_plaguelands §1; doc atlas3d_capas.md «inmersion») ======
+// Capas nuevas, todas deterministas (rnd(semilla) y senos de fase fija: ni Math.random ni reloj):
+//   brasa    {u,v,dy,tam,int:[[t,k]],op}  brasa naranja sobre el papel: sprite aditivo + PointLight; k=1 es el estallido.
+//   fuego    {puntos:[[u,v,esc,dy]],op,semilla,luz,chispas,humo} llamas (billboards aditivos), chispas que suben y humo,
+//            ancladas al TECHO del mundo real (raycast contra E._mundoObj en u,v) + luz cálida que parpadea.
+//   ambiente {cielo:{arriba,abajo,op}, niebla:{color,densidad:[[t,k]]}, relleno:{arriba,abajo,int:[[t,k]]}}
+//            cielo en degradado (esfera que sigue a la cámara), FogExp2 de color y luz de relleno cálida.
+// La cámara rasante usa las claves normales de `camara` (con `sobre`) y, en la toma, `near`/`far` (E.near, E.far).
+function techoMundo(u, v, def = 0) {
+  const obj = E._mundoObj; if (!obj) return P(u, v, def).y;
+  if (!E._mundoMallas) { E._mundoMallas = []; obj.traverse(o => { if (o.isMesh && o.material && o.material.blending !== THREE.AdditiveBlending && o.visible) E._mundoMallas.push(o); }); }
+  obj.updateMatrixWorld(true);
+  const rc = new THREE.Raycaster(new THREE.Vector3((u - .5) * MAPA, 500, (v - .5) * D), new THREE.Vector3(0, -1, 0), 0, 2000);
+  const h = rc.intersectObjects(E._mundoMallas, false);
+  return h.length ? h[0].point.y : P(u, v, def).y;
+}
+const ruidoDet = (t, f, ph) => .5 + .5 * (Math.sin(t * f + ph) * .55 + Math.sin(t * f * 2.37 + ph * 1.7) * .3 + Math.sin(t * f * 5.11 + ph * 2.9) * .15);   // parpadeo 0..1 sin azar
+let _texLlama = null;
+function texturaLlama() {
+  if (_texLlama) return _texLlama;
+  const cv = document.createElement('canvas'); cv.width = 64; cv.height = 128;
+  const g = cv.getContext('2d'); g.translate(32, 100); g.scale(1, 1.9);
+  const gr = g.createRadialGradient(0, 0, 0, 0, 0, 30);
+  gr.addColorStop(0, 'rgba(255,250,200,1)'); gr.addColorStop(.25, 'rgba(255,200,70,.95)'); gr.addColorStop(.6, 'rgba(255,90,10,.55)'); gr.addColorStop(1, 'rgba(160,20,0,0)');
+  g.fillStyle = gr; g.beginPath(); g.moveTo(0, -50); g.bezierCurveTo(26, -10, 30, 14, 0, 30); g.bezierCurveTo(-30, 14, -26, -10, 0, -50); g.fill();
+  _texLlama = new THREE.CanvasTexture(cv); _texLlama.colorSpace = THREE.SRGBColorSpace; return _texLlama;
+}
+
+function capaBrasa(c) {
+  const tex = texturaRadial('rgba(255,240,190,1)', 'rgba(255,100,10,0)'), tex2 = texturaRadial('rgba(255,150,40,.5)', 'rgba(255,80,0,0)');
+  const nucleo = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false }));
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex2, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false }));
+  nucleo.renderOrder = halo.renderOrder = 30; scene.add(halo, nucleo);
+  const luz = new THREE.PointLight('#ff7a22', 0, c.luzDist ?? 60, 1.3); scene.add(luz);
+  const tam = c.tam ?? 5, ph = (c.semilla ?? 3) * 1.7;
+  actualizables.push(t => {
+    const k = claves(c.int, t, 0), op = claves(c.op, t, 1), p = P(c.u, c.v, c.dy ?? .6);
+    const f = .88 + .12 * ruidoDet(t, 9, ph), vis = k * op > .002;
+    nucleo.visible = halo.visible = vis; luz.visible = vis; if (!vis) return;
+    nucleo.position.copy(p); halo.position.copy(p); luz.position.copy(p).y += 1.2;
+    nucleo.scale.setScalar(tam * (.12 + .5 * Math.min(k, 2)) * f); halo.scale.setScalar(tam * (.35 + 1.9 * Math.min(k, 2)) * f);
+    nucleo.material.opacity = Math.min(1, .35 + k) * op; halo.material.opacity = Math.min(1, .25 + k * .8) * op;
+    luz.intensity = (c.luz ?? 900) * k * op * f;
+  });
+}
+
+function capaFuego(c) {
+  const r = rnd(c.semilla || 41), pts = c.puntos || [], nL = c.llamas ?? 6, nS = c.chispas ?? 28, nH = c.humo === false ? 0 : (c.humo ?? 4);
+  const tl = texturaLlama(), th = texturaNube(c.semilla || 9);
+  const fu = pts.map(([u, v, esc = .5, dy = 0]) => {
+    const y = techoMundo(u, v) + dy * esc, x = (u - .5) * MAPA, z = (v - .5) * D;
+    const o = { x, y, z, esc, ph: r() * 40, ll: [], hu: [] };
+    for (let i = 0; i < nL; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tl, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false }));
+      s.renderOrder = 20; scene.add(s); o.ll.push({ s, off: r(), dx: (r() - .5) * esc * .7, dz: (r() - .5) * esc * .7, va: .75 + r() * .6 }); }
+    for (let i = 0; i < nH; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: th, color: '#2a211b', transparent: true, depthWrite: false, opacity: 0, fog: false }));
+      s.renderOrder = 8; scene.add(s); o.hu.push({ s, off: r(), vd: .7 + r() * .6, giro: r() * 6.28 }); }
+    o.halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,170,70,.55)', 'rgba(255,90,10,0)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false }));
+    o.halo.renderOrder = 19; scene.add(o.halo);
+    if ((c.luz ?? 1) > 0) { o.l = new THREE.PointLight('#ff8a32', 0, (c.luzDist ?? 2.8) * esc * 4, 1.6); scene.add(o.l); }
+    o.ch = []; for (let i = 0; i < nS; i++) o.ch.push({ off: r(), vel: .35 + r() * .7, dx: (r() - .5) * 2, dz: (r() - .5) * 2, alt: .8 + r() * 1.6, fase: r() * 6.28 });
+    return o;
+  });
+  const N = fu.length * nS, pos = new Float32Array(N * 3), col = new Float32Array(N * 3), geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const puntos = new THREE.Points(geo, new THREE.PointsMaterial({ size: c.chispaTam ?? .05, vertexColors: true, map: texturaRadial('rgba(255,230,160,1)', 'rgba(255,100,10,0)'),
+    blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false, sizeAttenuation: true }));
+  puntos.frustumCulled = false; puntos.renderOrder = 25; scene.add(puntos);
+  const viento = c.viento ?? [.5, 0];
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1); let n = 0;
+    for (const o of fu) {
+      const e = o.esc, ap = Math.min(1, Math.max(0, op));
+      const fl = ruidoDet(t, 7, o.ph);
+      for (const q of o.ll) {
+        const s = (t * q.va / .9 + q.off) % 1, a = ap * Math.pow(1 - s, .8) * (.7 + .3 * fl);
+        q.s.visible = a > .01; if (!q.s.visible) continue;
+        q.s.position.set(o.x + q.dx * (1 - s) + Math.sin(t * 5 + q.off * 20) * e * .08 * s, o.y + s * e * 1.1, o.z + q.dz * (1 - s));
+        q.s.scale.set(e * .55 * (1 - .65 * s), e * 1.25 * (1 - .4 * s), 1); q.s.material.opacity = a;
+      }
+      o.halo.visible = ap > .01; o.halo.position.set(o.x, o.y + e * .3, o.z); o.halo.scale.setScalar(e * (3.2 + 1.2 * fl)); o.halo.material.opacity = ap * (.55 + .45 * fl);
+      for (const q of o.hu) {
+        const s = (t / (6 * q.vd) + q.off) % 1; q.s.visible = ap > .01;
+        q.s.position.set(o.x + viento[0] * e * 2 * s, o.y + e * (.8 + 6 * s), o.z + viento[1] * e * 2 * s);
+        const z = e * (1.2 + 4.5 * s); q.s.scale.set(z, z * .85, 1); q.s.material.rotation = q.giro + s * 1.2;
+        q.s.material.opacity = ap * .5 * Math.sin(Math.PI * Math.pow(s, .7)) ;
+      }
+      if (o.l) o.l.intensity = ap * (c.luz ?? 1) * (c.luzInt ?? 6) * (.6 + .4 * fl) * (.5 + .5 * ruidoDet(t, 3.1, o.ph * 1.3)), o.l.position.set(o.x, o.y + e * .9, o.z);
+      for (const q of o.ch) {
+        const s = (t * q.vel + q.off) % 1, h = e * (.4 + q.alt * 3 * s), brillo = ap * (1 - s) * (.6 + .4 * Math.sin(t * 40 + q.fase));
+        pos[n * 3] = o.x + (q.dx * e * .8 + viento[0] * e * 1.5) * s + Math.sin(t * 3 + q.fase) * e * .15 * s;
+        pos[n * 3 + 1] = o.y + h; pos[n * 3 + 2] = o.z + (q.dz * e * .8 + viento[1] * e * 1.5) * s;
+        col[n * 3] = brillo; col[n * 3 + 1] = brillo * (.75 - .45 * s); col[n * 3 + 2] = brillo * (.35 - .3 * s); n++;
+      }
+    }
+    geo.attributes.position.needsUpdate = geo.attributes.color.needsUpdate = true;
+  });
+}
+
+function capaAmbiente(c) {
+  let dom = null, mat = null;
+  if (c.cielo) {
+    mat = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, depthTest: false, fog: false, transparent: false,
+      uniforms: { uA: { value: new THREE.Color(c.cielo.arriba || '#1a1020') }, uB: { value: new THREE.Color(c.cielo.abajo || '#ff7a2a') }, uO: { value: 1 } },
+      vertexShader: 'varying vec3 vD; void main() { vD = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+      fragmentShader: 'uniform vec3 uA, uB; uniform float uO; varying vec3 vD; void main() { float h = normalize(vD).y; vec3 c = mix(uB, uA, smoothstep(-.02, .55, h));\n'
+        + ' gl_FragColor = vec4(c, uO);\n #include <colorspace_fragment>\n }' });
+    dom = new THREE.Mesh(new THREE.SphereGeometry((E.far ?? 2000) * .45, 24, 16), mat); dom.renderOrder = -100; dom.frustumCulled = false; scene.add(dom);
+  }
+  let niebla = null;
+  if (c.niebla) { niebla = new THREE.FogExp2(c.niebla.color || '#5a3a22', 0); scene.fog = niebla; }
+  let rel = null;
+  if (c.relleno) { rel = new THREE.HemisphereLight(c.relleno.arriba || '#ff8a40', c.relleno.abajo || '#0c1a0e', 0); scene.add(rel); }
+  actualizables.push(t => {
+    if (dom) { const op = claves(c.cielo.op, t, 1); dom.visible = op > .01; mat.uniforms.uO.value = op; camaraAhora(t); dom.position.copy(camera.position); }
+    if (niebla) { niebla.density = claves(c.niebla.densidad, t, 0); if (c.niebla.color2) niebla.color.set(c.niebla.color).lerp(new THREE.Color(c.niebla.color2), claves(c.niebla.mezcla, t, 0)); }
+    if (rel) rel.intensity = claves(c.relleno.int, t, 0);
+  });
+}
+
 window.cuadro = t => {
   ultimoT = t;
   for (const f of actualizables) f(t);
@@ -8821,7 +8977,7 @@ function capaLacreT8(c) {
     if (Q.get('png')) renderer.setClearColor(0x000000, 0);
     document.body.appendChild(renderer.domElement);
     scene = new THREE.Scene();
-    camera = new THREE.PerspectiveCamera(35, W / H, .1, 2000);
+    camera = new THREE.PerspectiveCamera(35, W / H, E.near ?? .1, E.far ?? 2000);   // near/far opcionales (INMERSIÓN: rasante a 2-4 m = near .01)
     cielo = new THREE.HemisphereLight('#dfe8ff', '#6b5a3c', 1.5); scene.add(cielo);
     sol = new THREE.DirectionalLight('#fff2dc', 2.3);
     const [sx, sy, sz] = E.sol || [-40, 70, -30];
@@ -8850,6 +9006,9 @@ function capaLacreT8(c) {
       else if (c.tipo === 'niebla') capaNiebla(c);
       else if (c.tipo === 'modelo') await capaModelo(c);
       else if (c.tipo === 'mundo') await capaMundo(c);
+      else if (c.tipo === 'brasa') capaBrasa(c);
+      else if (c.tipo === 'fuego') capaFuego(c);
+      else if (c.tipo === 'ambiente') capaAmbiente(c);
       else if (c.tipo === 'vela') await capaVela(c);
       else if (c.tipo === 'escritorio') escritorios.push(c);   // al final: necesita el D del mapa y las losas
       else if (c.tipo === 'corte') capaCorte(c);

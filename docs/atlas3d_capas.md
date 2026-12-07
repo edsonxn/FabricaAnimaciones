@@ -1114,3 +1114,15 @@ Esta sección era una lista de diferencias entre el código y `docs/estilo_atlas
 | Decía que `papel.py` borraba las letras del continente | Corregido: **las letras del continente se quedan** (`BORRAR_LETRAS = False`); solo se borran los rótulos del mar (estilo §3.2) |
 | `preparar.py diorama` con `--lado 2048 --detalle .6` | Corregido: valores del código `--lado 1024 --detalle .35` y `--agua .6`; `--lado 2048` desde el `_4k` como opción (estilo §3.3) |
 | Campos que los comentarios del código citan y **no existen**: `luzK` en `mundo` y `luz` en la utilería del `escritorio` | Anotado en estilo §8.2 (sigue siendo cierto: §5.5 y §5.6 de este archivo) |
+
+---
+
+## 11. Modo 3 INMERSIÓN (7-dic-2026): `revela`, `brasa`, `fuego`, `ambiente`, `near`/`far`, `sobreSuelo`
+
+Gramática: papel → brasa naranja → mundo real revelado en círculo → vuelo rasante (2-4 m) → contrapicado → vuelta sin corte. Ejemplo: `videos/_kit_atlas3d/inmersion.py` → `tomas/I_inmersion.json` (60 s).
+- **Escena (E):** `near` (def. .1) y `far` (def. 2000) de la cámara (rasante: near .01); `sobreSuelo` (unidades; .07 ≈ 1,3 m): si la cámara quedaría bajo el terreno del mundo, sube a esa altura (rayo contra las mallas de terreno). `atlas.js` `camaraSobreSuelo`.
+- **`mundo.revela`** `{centro:[u,v], borde, radio:[[t,r]] (en unidades de mapa, 0 = oculto, ≥1.6 = todo), brillo:[[t,k]]}`: shader por `onBeforeCompile` que descarta fuera del círculo (borde con ruido) y pinta un anillo de brasa. Con `revela` el relieve se sube .03 sobre el papel (sin z-fighting).
+- **`brasa`** `{u,v,dy,tam,int:[[t,k]],op,luz,luzDist,semilla}`: sprites aditivos + PointLight sobre un punto del papel.
+- **`fuego`** `{puntos:[[u,v,esc,dy]],op,semilla,llamas,chispas,humo,luz,luzInt,luzDist,viento,chispaTam}`: llamas billboard, halo, humo, chispas y luz que parpadea, ancladas al techo/suelo del mundo por raycast; todo determinista (`rnd`, `ruidoDet`).
+- **`ambiente`** `{cielo:{arriba,abajo,op}, niebla:{color,densidad:[[t,k]]}, relleno:{arriba,abajo,int}}`: cúpula de cielo degradado que sigue a la cámara (NO transparente: si lo fuera se pintaría sobre el mundo), `FogExp2` y luz hemisférica.
+- Cámara rasante: `dist` 2-3 y `sobre` .33-.7 evitan meterse en muros; pegarse a edificios/árboles tapa el cuadro.

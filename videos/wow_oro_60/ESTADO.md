@@ -44,7 +44,14 @@ Referencia: `docs/referencia_plaguelands_itdCdQPT9ug.md` (P1-P19) · reglas: `do
    - Cambiar las `VENTANAS`/`_clipW` de ≤ 6 s por `ventana_clip` con leyenda («WOW: FOREVER · <ZONA> – HOY»).
    - Meter 2-3 MG por cada pedazo de clips (lo prometido el 6-dic).
 3. **Tomas ya hechas de las partes 1 y 2** (sil_1, sil_3, ung_1): lo mismo, solo 2D (el usuario ya dio el visto bueno a la parte 1; no tocar su ritmo).
-4. **Construir P1-P5 (inmersión) en `atlas.js`/`viaje.py`** con UNA prueba → visto bueno del usuario por Rayo (§R54).
+4. **Inmersión: la prueba de 60 s ya existe** (7-dic, commit 2e32b0e; `videos/_kit_atlas3d/inmersion.py` → `tomas/I_inmersion.json`, hoja `render/prueba_inmersion_hoja.jpg`, enviada por Rayo). Funciona: la brasa (12 s), el revelado en círculo con borde quemado (14 s) y el contrapicado con fuego (47 s). Falta arreglar:
+   - (a) 16-20 s: la cámara queda pegada a una ladera (plano oscuro); hay que bajarla sobre la calle, no detrás del cerro.
+   - (b) 26-42 s: el naranja está sobreexpuesto; bajar la luz de relleno y la niebla y dejar ver la textura.
+   - (c) 52 s: vuelve el día antes de cerrar el círculo; el ambiente tiene que apagarse después del revelado.
+   - (d) 58 s: el terreno atraviesa el papel en manchas (z-fighting). Al cerrar, bajar `relieve` a 0 y ocultar el mundo.
+   - (e) 404 sin identificar; ★ por toma.
+
+   Después: visto bueno del usuario → **Construir P1-P5 (inmersión) en `atlas.js`/`viaje.py`** con UNA prueba → visto bueno del usuario por Rayo (§R54).
 5. **peste_1 (952,5-1015) = la inmersión del video:**
    - Brasa → revelado radial → mundo de las Tierras de la Peste de noche, con niebla verde (P6) y la zona desaturada (P7) antes de subir.
    - El ★ y el umbral salen de la frase, no de Andorhal (U7).

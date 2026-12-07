@@ -346,6 +346,24 @@ Una mazmorra, banda o cueva con mapa en la guía del juego se cuenta sobre ESE m
 
 ---
 
+### 3.6 Modo 3: INMERSIÓN, el mapa SE CONVIERTE en el lugar (ref. Plaguelands 0:12-0:20; 7-dic-2026)
+Detalle cuadro por cuadro en `referencia_plaguelands_itdCdQPT9ug.md` §1. **No está construido.** Piezas P1-P5 de ese doc: `revelado` radial, brasa, fuego/chispas/humo, ambiente de noche y recorrido rasante.
+- **Cuándo:** la voz cuenta un SUCESO en un lugar concreto (una ciudad que arde, una peste, una batalla) y hay que METER al espectador. Como mucho 1-2 por video, dentro del ≈ 5 % de 3D grande, y en tramos de 6-10 s.
+- **Gramática:**
+  1. Nace una brasa naranja en el punto del mapa, en la sílaba del lugar.
+  2. Crece hasta un estallido.
+  3. El mundo de wow.export se REVELA EN CÍRCULO desde ese punto, con borde de brasa, mientras se sigue viendo el pergamino alrededor.
+  4. La cámara baja de cenital a ~35° en ≈ 3 s y vuela rasante (2-4 m) con ambiente de suceso: noche, cielo de color, humo, fuego y luz que parpadea.
+  5. Cruza un umbral (puerta, arco, puente).
+  6. Remata en contrapicado sobre lo que nombra la voz.
+  7. Para volver, al revés en ≈ 1,2 s: sube recta, el círculo se cierra hacia el punto y queda una brasa que se apaga sobre el papel ORIGINAL (U4, sin corte).
+- **Diferencia con §3.3 y §3.4:**
+  - En el diorama sube un bloque y vuelve.
+  - En el mundo real se entra con zoom o fundido.
+  - En la inmersión el mapa se convierte en el lugar a partir de un punto, y la cámara entra en él.
+- **Chequeo:** la `incl` rasante (< 20, también contrapicado) solo se admite con el revelado completo (radio ≥ el cuadro). El tramo cuenta como 3D grande.
+- **U7:** se copia la gramática, nunca la escena. El umbral, el ambiente y el ★ salen de la frase; ni Andorhal ni el mismo recorrido dos veces.
+
 ## 4. LISTA DE CONTROL
 - **(4-dic, RGC §R54) Antes de todo: UNA toma de prueba dirigida, renderizada y aprobada por el usuario; las demás, con ese estilo.**
 
@@ -689,6 +707,34 @@ Hoy cada video copia las líneas 1-210 de su `tomas.py` y su `papel.py`. Lo que 
 - **Mapa 3D completo con cámara libre:** HECHO en la v4 (capa `mundo` + `mundo_glb.py`). Falta textura del terreno más nítida («High 8K» si hay disco), agua animada, luces de los faroles reales de noche y otras zonas (cada una con su `marco` de WorldMapArea).
 - **Piezas de la referencia que el motor no tiene** (cada una cuenta como animación nueva al construirla, §R48): conos de montaña de tinta, losa que se quema (y que se inunda, se hiela o se corrompe), estatuas de mármol (material `marmol`), cortinilla antes/después, regla de distancia, fundido de opacidad del diorama, cintas de papel y sellos de tinta en 3D, y las piezas 2D de §7.4.
 - **[medir]** cuando haya herramientas de video (NexLev se renueva el 7-dic, o el método del navegador integrado): entrada y vaivén del estandarte de Farholde (≈ 32-38 s), si el glow de la sublosa late, la salida de las tarjetas-foto y la inclinación exacta del diorama a los 26-28 s.
+
+### 8.13 Piezas nuevas de la referencia Plaguelands (7-dic-2026; por construir)
+Lista completa, con el cómo, en `referencia_plaguelands_itdCdQPT9ug.md` §2-§3 (P1-P19).
+
+**3D (`atlas.js` y `viaje.py`):**
+- Inmersión con revelado radial y brasa (§3.6).
+- Fuego, chispas y humo.
+- Cielo en degradado, niebla de color y luz que parpadea.
+- Recorrido rasante.
+- **Niebla de color baja sobre el papel** (verde en la peste, por ejemplo).
+- **Zona del tema desaturada** frente al resto a color, y tinte de suceso que la invade en círculo.
+- **Mesa de madera y utilería desenfocada en primer plano**: nunca tapa las letras de la zona.
+- **Cuadros enmarcados de pie sobre el tablero**, con sombra.
+- Minis integradas: sombra de contacto, la niebla alrededor y su propia luz puntual.
+
+**2D (`mg_atlas.py` y `efectos.py`):**
+- **`ventana_clip`:** el clip a ~62 % con marco dorado y leyenda, y el mapa desenfocado alrededor. Para clips de ≤ 6 s es la alternativa a `VENTANAS` de pantalla completa.
+- **`clip_archivo`:** bordes fundidos a un halo, con la placa «PERSONAJE · JUEGO» y el logo.
+- `insignia` con punto de color (cian = hoy, naranja = pasado) y fundido al cambiar de época.
+- **`linea_tiempo`** con un punto que se desliza.
+- **`mision_aceptada`** con su SFX.
+- **`titulo_preguntas`.**
+- `rotulo_rio`, que sigue la curva del río.
+- `rotulo_vecina`, una placa negra pequeña.
+- Medallones enlazados con `conector` y etiqueta «ROL · NOMBRE».
+- Transición por desenfoque y alejamiento.
+
+**Densidad en el gancho:** un elemento nuevo cada 1-2 s durante el primer minuto.
 
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:

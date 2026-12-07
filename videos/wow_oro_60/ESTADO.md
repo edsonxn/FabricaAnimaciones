@@ -27,6 +27,31 @@
 - ◐ 6-dic (tramo 3, 480,8-805,3 s, el usuario: «Si»): ✅ efectos fin de ung_2 + fer_2 + burla1 (tarjeta com de Españoleitor `UgyUwd8E2hPVUT9ReCN4AaABAg`, ROTULO «CINCO AGRADECIMIENTOS»); ojo: «con el ajuste del primero» sale 2 veces en el guion → ancla «Immol'thar y Tsu'zee vuelven». ✅ tomas fer_1 (502,5-572), tue_1 (617-689), cuna_1 (735-804,5) (subagente; 0 ERROR; aproximados: Plumaluna/Bahía del Botín dentro de su losa, sables/osos sin fuente, sustitutos sátiro/imp Wildspawn, oso Ice Claw, marinero en vez de barco, íconos sin verificar; reaplicar: `cp atlas/_tomas_antes.py atlas/tomas.py && python atlas/_aplicar.py fer1 tue1 cuna1`) · ventana W8 (066) + `_clipW` 062 (brujo; la 063 es mago), 073 (la 076 es retail), 090 (la 088 trae logo) · ✅ fx (102 efectos) + mezcla + `salida/wow_oro_60_AVANCE_3.mp4` (324,5 s) por Rayo (buzón 6-dic 01:23), sin negros ni congelados. Pendiente menor: la scene-057 abre el tramo con «Death Flayer <Four's Pet>» (recorte arriba 0,28 del `_texto.log`, el mar 8). **Clips prohibidos:** 018 004 052 037 076 079 (retail), 074 (TBC), 033 (Nagrand), 053, 088, 089, 091, 063, 064. Siguiente: tramo 4 desde 805,3 (cuna_2, cuna_3…).
 - ◐ 6-dic (tramo 4, 805,3-1062,5 s, el usuario: «Si»; cuota semanal al 98 % → eligió «solo efectos y clips»): ✅ cuna_2 (tarjeta com Javi Carrillo `UgzHXX_phQkvtWZV7SN4AaABAg`), alq_1 (`M.enfriamientos` encima de las 107/109), peste_2 (com The Blumer `UgzUGwsaLfxwnm-UX2F4AaABAg`), ROTULO «LAS MATEMÁTICAS DUELEN». **PROVISIONAL:** cuna_3 (840-905) y peste_1 (952,5-1015) van con clips crudos + rotA/pt; las 099/104/116 (Northrend) tapadas con `_clipW` «PROV» (096, 095, 112) → el mar 8 se cambian por las tomas Atlas cuna_3 y peste_1 y se borran las líneas PROV. Íconos de enfriamientos sin mirar (inv_ingot_08, spell_fire_volcano). además 110 (Dalaran) → `_clipW` 105 y 121 (calabozo con orbe) → 021+026 Silithus vanilla. ✅ `salida/wow_oro_60_AVANCE_4.mp4` (257 s) por Rayo (buzón 6-dic 03:11); sin negros; congelado 2,6 s al final (scene-124, inicio de strat: revisar el mar 8). **Clips prohibidos +:** 099 104 116 (Northrend), 110 (Dalaran), 121. Siguiente: mar 8 tomas Atlas cuna_3, peste_1 y de 1062,5 en adelante.
 
+## Kit Plaguelands: aplicar el mar 8 (pedido del usuario, 7-dic: «apliques todo a lo ya hecho y lo que harás»)
+Referencia: `docs/referencia_plaguelands_itdCdQPT9ug.md` (P1-P19) · reglas: `docs/estilo_atlas3d.md` §3.6 (inmersión) y §8.13. Orden, por lo que pidió el usuario:
+1. **Construir las piezas 2D sin GPU** en `mg_atlas.py`, cada una con su hoja:
+   - P10 `ventana_clip`
+   - P12 `insignia` con punto de color
+   - P13 `linea_tiempo`
+   - P14 `mision_aceptada`
+   - P17 `rotulo_vecina`
+   - P18 medallones enlazados
+   - P19 transición por desenfoque
+
+   Las que sean nuevas cuentan para §R48.
+2. **Partes 3 y 4 (lo ya hecho), sin rehacer el 3D:**
+   - Sumar placas y rótulos encima de fer_1, tue_1 y cuna_1 (vecinas en placa negra, insignia con época y línea de tiempo del farmeo).
+   - Cambiar las `VENTANAS`/`_clipW` de ≤ 6 s por `ventana_clip` con leyenda («WOW: FOREVER · <ZONA> – HOY»).
+   - Meter 2-3 MG por cada pedazo de clips (lo prometido el 6-dic).
+3. **Tomas ya hechas de las partes 1 y 2** (sil_1, sil_3, ung_1): lo mismo, solo 2D (el usuario ya dio el visto bueno a la parte 1; no tocar su ritmo).
+4. **Construir P1-P5 (inmersión) en `atlas.js`/`viaje.py`** con UNA prueba → visto bueno del usuario por Rayo (§R54).
+5. **peste_1 (952,5-1015) = la inmersión del video:**
+   - Brasa → revelado radial → mundo de las Tierras de la Peste de noche, con niebla verde (P6) y la zona desaturada (P7) antes de subir.
+   - El ★ y el umbral salen de la frase, no de Andorhal (U7).
+   - Si P1-P5 no salen el martes, peste_1 va como diorama (§3.3) con niebla verde, y la inmersión pasa al siguiente video.
+6. **Tomas nuevas** (cuna_3, strat_1, oeste_1, est_1, roca_1): nacen con P6/P7 donde el tema lo pida, minis con sombra, niebla y luz propia, y cuadros de pie (P9) si ya existen.
+7. Reenviar AVANCE_3 y AVANCE_4 rehechos y seguir con el resto del pendiente (abajo).
+
 ## Animaciones nuevas (§R48)
 - `M.factura` (mg_wow): la cuenta de 1 200 de oro que se va llenando línea por línea (intro f0).
 - `M.transmuta` (mg_wow): transmutación con 5 marcas sincronizadas a la voz (intro f4).

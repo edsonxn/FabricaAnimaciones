@@ -135,7 +135,7 @@ def barra_lanzar(img, t):
 def capa2d(img, t):
     # rótulo de la zona al acercarse
     if t < 4.2:
-        M.rotulo(img, t - .5, A(t, "volcan"), "CRÁTER DE UN'GORO", "farmeo: cuero de devilsaurio", dur=3.4)
+        M.rotulo(img, t - .5, A(t, "volcan"), "CRÁTER DE UN'GORO", "farmeo: cuero de demosaurio", dur=3.4)
     # placas con barra de vida
     dv, dl = vida(t, DANO_D, VIDA_D), vida(t - .45, DANO_D, VIDA_D)
     a_d = M.env(t - 4.4, 16.0, .25, .5)
@@ -147,13 +147,13 @@ def capa2d(img, t):
         mx, lado = (xyd[0] + xyg[0]) / 2, 1 if xyd[0] >= xyg[0] else -1
         y0 = min(xyd[1], xyg[1])
         xyd, xyg = (mx + lado * 125, y0), (mx - lado * 125, y0)
-    placa(img, t, xyd, "Devilsaurio", "55  Élite", dv, max(dv, dl), M.ROJO_PNJ, a_d)
+    placa(img, t, xyd, "Demosaurio", "55  Élite", dv, max(dv, dl), M.ROJO_PNJ, a_d)
     placa(img, t, xyg, "Tú", "60  Guerrero orco", gv, max(gv, gl), M.VERDE_PNJ, a_g)
     # emote del rugido
     if 6.0 <= t <= 9.0:
         xy = A(t, "devil")
         if xy:
-            M.pegar(img, texto("¡El Devilsaurio ruge con furia!", 30, (255, 128, 64), 3), xy[0], xy[1] - 150,
+            M.pegar(img, texto("¡El Demosaurio ruge con furia!", 30, (255, 128, 64), 3), xy[0], xy[1] - 150,
                     M.env(t - 6.0, 3.0, .2, .4), 1.0, centro=True)
     # números de daño
     for i, (ti, dmg, crit) in enumerate(DANO_D):
@@ -175,21 +175,21 @@ def capa2d(img, t):
     if 20.3 <= t <= 22.3:
         xy = A(20.3, "devil")
         if xy:
-            M.pegar(img, texto("Devilsaurio muere.", 30, (255, 255, 255), 3), xy[0], xy[1] - 40, M.env(t - 20.3, 2.0, .2, .4), 1.0, centro=True)
+            M.pegar(img, texto("Demosaurio muere.", 30, (255, 255, 255), 3), xy[0], xy[1] - 40, M.env(t - 20.3, 2.0, .2, .4), 1.0, centro=True)
     barra_lanzar(img, t)
     T_R = 20.4                                           # el rastreador cuenta desde aquí: los tiempos van relativos
-    obj = [("Devilsaurios abatidos: 1/1", .2, .9),
-           ("Cuero de devilsaurio: " + ("1/1" if t >= T_VUELA + 1.4 else "0/1"), .5, T_VUELA + 1.4 - T_R)]
+    obj = [("Demosaurios abatidos: 1/1", .2, .9),
+           ("Cuero de demosaurio: " + ("1/1" if t >= T_VUELA + 1.4 else "0/1"), .5, T_VUELA + 1.4 - T_R)]
     M.rastreador(img, t - T_R, "Farmeo · Un'Goro", obj, dur=9.0, x=RASTR[0], y=RASTR[1])
     M.vuela(img, t - T_VUELA, A(T_VUELA, "devil") or (W / 2, H / 2), (RASTR[0] + 40, RASTR[1] + 140), CUERO, dur=1.3, curva=-.25, tam=78)
-    M.tooltip(img, t - (T_VUELA + 1.5), 1120, 600, CUERO, "Cuero de devilsaurio", [("Material de comercio", (255, 255, 255)),
+    M.tooltip(img, t - (T_VUELA + 1.5), 1120, 600, CUERO, "Cuero de demosaurio", [("Material de comercio", (255, 255, 255)),
                                                                               ("Se apila hasta 10", (255, 255, 255))], dur=3.2)
     # el primo
     if t >= 25.6:
         xy = A(t, "primo")
         a = M.env(t - 25.6, 6.0, .3, .3)
         if xy:
-            placa(img, t, xy, "Devilsaurio", "55  Élite", 1.0, 1.0, M.ROJO_PNJ, a)
+            placa(img, t, xy, "Demosaurio", "55  Élite", 1.0, 1.0, M.ROJO_PNJ, a)
             M.pegar(img, texto("…y su primo ya viene", 40, (255, 255, 255), 4, "morpheus"), xy[0], xy[1] - 170, a * M.suave((t - 26.0) / .4),
                     .9 + .1 * M.rebote((t - 26.0) / .3), centro=True)
 
@@ -227,7 +227,8 @@ def main():
             ok, fr = cap.read()
             cv2.imwrite(os.path.join(AQUI, "render", f"_pelea_{t:05.1f}.jpg"), cuadro(fr, t))
         return
-    dst = os.path.join(os.path.dirname(AQUI), "salida", "wow_oro_60_PELEA_PRUEBA.mp4")
+    gancho = "--gancho" in sys.argv            # GANCHO del video (8-dic): render/gancho.mp4 sin audio + gancho_sfx.json para PISTAS
+    dst = os.path.join(AQUI, "render", "gancho.mp4") if gancho else os.path.join(os.path.dirname(AQUI), "salida", "wow_oro_60_PELEA_PRUEBA.mp4")
     p = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-framerate", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", dst], stdin=subprocess.PIPE)
     for i in range(n):
@@ -236,19 +237,30 @@ def main():
             break
         p.stdin.write(cuadro(fr, i / FPS).tobytes())
     p.stdin.close(); p.wait()
-    sonido(dst)
+    if gancho:
+        import json
+        json.dump([[round(t, 3), k, v] for t, k, v in eventos()], open(dst.replace(".mp4", "_sfx.json"), "w"), indent=0)
+    else:
+        sonido(dst)
     print(dst)
 
 
-def sonido(dst):
-    """SFX de la biblioteca (prueba): golpes, parada, rugidos, caída y botín, cada uno en su segundo."""
-    B = r"E:\FabricaAnimaciones\sfx_biblioteca"
-    f = {k: os.path.join(B, k + ".mp3") for k in ("tes_armas_poderosas__golpe_metal", "wow_tres_noches__espada", "estres_cuerpo__rugido",
-                                                  "wow_estofado_poniente__impacto", "tes_cosas_inutiles__monedas_b")}
+SFX_B = r"E:\FabricaAnimaciones\sfx_biblioteca"
+
+
+def eventos():
+    """(segundo, sfx de la biblioteca, volumen): golpes, parada, rugidos, caída y botín."""
     ev = [(ti, "tes_armas_poderosas__golpe_metal", .9 if c else .55) for ti, _, c in DANO_D]
     ev += [(ti, "wow_estofado_poniente__impacto" if d else "wow_tres_noches__espada", .6) for ti, d in DANO_G]
     ev += [(6.0, "estres_cuerpo__rugido", .9), (26.0, "estres_cuerpo__rugido", .45), (20.3, "wow_estofado_poniente__impacto", 1.0),
            (T_VUELA + 1.3, "tes_cosas_inutiles__monedas_b", .7)]
+    return ev
+
+
+def sonido(dst):
+    """SFX de la biblioteca (prueba): cada evento en su segundo."""
+    ev = eventos()
+    f = {k: os.path.join(SFX_B, k + ".mp3") for _, k, _ in ev}
     args, fil = [FFMPEG, "-v", "error", "-y", "-i", dst], []
     for i, (ti, k, vol) in enumerate(ev):
         args += ["-i", f[k]]

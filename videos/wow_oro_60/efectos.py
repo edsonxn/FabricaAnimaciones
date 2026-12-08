@@ -233,7 +233,7 @@ TOMAS = [dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", n + ".mp4")
 
 # ---------------------------------------------------------------- animaciones NUEVAS de este guion (nucleo/mg_wow.py)
 FACTURA = M.factura("CORRER A VELOCIDAD ÉPICA", [("ability_mount_ridinghorse", "Equitación de oficial", 1000),
-                                                ("ability_mount_blackpanther", "Montura épica", 200)], 1200, sello="MÁS O MENOS")
+                                                ("ability_mount_blackpanther", "Montura épica", 200)], 1200, sello="MÁS O MENOS", ancho=700)
 ENFRIA = M.enfriamientos("CADA CUÁNTO SE TRANSMUTA", [("inv_ingot_02", "Hierro en Oro", 1, 24),
                                                        ("inv_ingot_08", "Mitril en Plata verdadera", 1, 24),
                                                        ("inv_misc_stonetablet_05", "Arcanita", 47, None),
@@ -250,17 +250,17 @@ AJUSTE = M.expediente("AJUSTE DEL 1 DE DICIEMBRE", [("1-dic", "Immol'thar y Tsu'
                                                    ("=", "Más lento · más reparaciones · menos oro", (255, 96, 96))],
                       ("LA ECONOMÍA SE RÍE", 3))
 TEORIA = M.tiempos("CÓMO SE ESCRIBIÓ LA TEORÍA", [("ve el video", 3, (120, 200, 255)), ("llega a lo que le molesta", 1.4, (255, 96, 96)),
-                                                  ("escribe la teoría", 2, (255, 209, 0))], nota="no cupo en un comentario")
+                                                  ("escribe la teoría", 2, (255, 209, 0))], nota="a media reproducción")
 CONTEO = M.votacion("LA TEORÍA, CONTADA", ["1 burla", "2 gracias (su teoría)", "5 gracias (hoy)"], remate="SIGUE CONTANDO")
 DUAL = M.meta("LA DUAL DE JAVI", [("ability_mount_ridinghorse", "Montura"), ("inv_misc_coin_02", "13 de oro"),
                                   ("inv_misc_book_11", "Dual: 50 de oro")], 2, remate="FALTAN 37 DE ORO")
-FURBOLG = M.subasta("SUBASTA, HACE UNAS SEMANAS", [("inv_potion_92", "Winterfall Firewater", "< 1 de oro", (255, 209, 0)),
-                                                   ("inv_stone_01", "Winterfall E'ko", "< ½ de oro", (255, 209, 0))],
+FURBOLG = M.subasta("SUBASTA, HACE UNAS SEMANAS", [("inv_potion_92", "Aguardiente Nevada", "< 1 de oro", (255, 209, 0)),
+                                                   ("inv_stone_01", "E'ko Nevada", "< ½ de oro", (255, 209, 0))],
                     sello="MIRA EL PRECIO")
 LUNAR = M.forja("TELA LUNAR · COSTURA 230", [("inv_fabric_felrag", "Tela vil", 2)], ("inv_fabric_moonrag_01", "Tela lunar"),
                 remate="espera: 4 días (original)")
 CUERO = M.contadores("DESUELLO EN LA PESTE", [("inv_misc_leatherscrap_02", "Cueros bastos por hora", 50, 0, 1),
-                                              ("inv_misc_pelt_bear_ruin_02", "Pieles bastas por hora", 3, 1, 2),
+                                              ("inv_misc_pelt_bear_ruin_02", "Pellejos bastos por hora", 3, 1, 2),
                                               ("inv_misc_coin_01", "Oro por hora", 13, 2, 3)],
                      remate=("EL MEJOR DESUELLO DE LA LISTA", 3))
 TRANSMUTA = M.transmuta("HIERRO EN ORO", "inv_ingot_iron", "Barra de hierro", "inv_ingot_02", "Barra de oro", "24 h", "1 h",
@@ -274,20 +274,24 @@ FX = [
          entra=.3, nombre="og fondo marca"),
 ] + TOMAS + [
     # =========================================================== INTRO (0-85 s): MG desde el segundo 0
+    # GANCHO (8-dic, pedido del usuario): abre con lo mejor del kit = pelea de farmeo en Un'Goro (relieve que sube de la losa,
+    # orco contra demosaurio con interfaz del juego, desuello) hasta «repartidos por el mapa», donde entra el mapa del mundo.
+    dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", "gancho.mp4"), de=0, a=("repartidos por el mapa", .6), desde=0,
+         entra=0, sale=.4, nombre="GANCHO pelea de farmeo Un'Goro (atlas/_montaje_pelea.py --gancho)"),
     pv(("en World of Warcraft Forever", -.2), "logo_wow_forever", "World of Warcraft Forever", dur=3.6, x=.82, y=.30, tam=380),
     mg(FACTURA, ("Mil doscientos de oro", 2.9), ("Y el miércoles nueve", -.3),
        [("mil por la equitación", -.1), ("unos doscientos por la", -.1), ("unos doscientos por la", 1.5),
-        ("Y el miércoles nueve", -1.3)], "factura equitación + montura = 1 200", x=.40),
+        ("Y el miércoles nueve", -1.3)], "factura equitación + montura = 1 200", x=.20),   # a la izquierda: la pelea se ve
     # f1: bandas del 9-dic = consumibles y reparación
     filav(("frascos, pociones, comida", -.2),
           [("frasco_titanes", "Frascos", None), ("o_pocion", "Pociones", ("pociones, comida", -.1)),
            ("comida", "Comida", ("comida, y una factura", -.1)), ("o_reparar", "Reparación", ("una factura de reparación", -.1))],
-          dur=5.6, xs=(.14, .32, .50, .68), y=.60),
+          dur=5.6, xs=(.08, .19, .30, .41), y=.15, tam=190),   # arriba y chica: abajo muere el demosaurio
     # f2: el mapa ORIGINAL del mundo tapa la scene-004 (retail) entera
     mapa("mundo_ruta", [(11.0, 89.5, "Silithus", "las arenas", F("fuerte_cenarion")),
                         (28.49, 11.91, "Cuna del Invierno", "las nieves", F("o_pano_runico")),
                         (93.2, 25.5, "Tierras de la Peste", "Reinos del Este", F("o_oro"))],
-         ("Así que aquí van quince", -.6), ("Y una advertencia honesta", .5),
+         ("repartidos por el mapa", -.1), ("Y una advertencia honesta", .5),
          [("de las arenas de Silithus", -.1), ("a las nieves de Cuna", -.1), ("y a las Tierras de la", -.1)],
          "15 FARMEOS POR EL MAPA", "del desierto a la Peste"),
     # f3: advertencia honesta
@@ -313,10 +317,10 @@ FX = [
     # =========================================================== sil_2 (167,5-240)
     rot(("Farmeo número dos, en el", -.1), "Campamentos de tela rúnica", sello="2", dur=3.8),
     pv(("vienes por la tela", -.2), "o_pano_runico", "Tela rúnica", dur=4.0, x=.80, y=.40),
-    # sil_2_1 Punta de Staghelm · sil_2_2 Flamereaver · sil_2_3 ruta en círculo
-    pv(("En la Punta de Staghelm", -.1), "twilight_avenger", "Twilight Avenger", dur=5.6, x=.80, y=.46, tam=440),
-    rot(("de nivel cincuenta y ocho", -.2), "Punta de Staghelm · nivel 58-60", sello="4", dur=4.0),
-    pv(("el campamento de los Twilight", -.2), "twilight_flamereaver", "Twilight Flamereaver", dur=5.6, x=.20, y=.46, tam=440),
+    # sil_2_1 primer campamento · sil_2_2 Flamereaver · sil_2_3 ruta en círculo
+    pv(("En el primer campamento", -.1), "twilight_avenger", "Vengador Crepuscular", dur=5.6, x=.80, y=.46, tam=440),
+    rot(("de nivel cincuenta y ocho", -.2), "Vengadores y Maestros · nivel 58-60", sello="4", dur=4.0),
+    pv(("el de los Flamatracadores", -.2), "twilight_flamereaver", "Flamatracador Crepuscular", dur=5.6, x=.20, y=.46, tam=440),
     rot(("seis enemigos de nivel sesenta", -.2), "6 enemigos · ≈ 3 de plata por muerte", sello="6", dur=4.4),
     filav(("limpias uno, cruzas al otro", -.2), [("twilight_avenger", "Campamento 1", None),
                                                ("twilight_flamereaver", "Campamento 2", ("cruzas al otro", -.1)),
@@ -364,9 +368,9 @@ FX = [
     pant("og_coaching_wins", ("cada muerte en la banda", .4), ("ahorras un cinco por ciento", -.3), zoom=(1.0, 1.08), pan=(-.6, 0, -.25, .1),
          ruta=OG + "coaching_pagina_25nov_completa.jpg", nombre="og coaching (página completa)"),
     # =========================================================== ung_1 (397,5-470): TOMA ATLAS; encima solo pt() y rotA
-    rotA(("Farmeo número cuatro", -.1), "Farmeo 4", "Cráter de Un'Goro · devilsaurios", dur=3.6),
-    pt(("Aquí vienes por los devilsaurios", -.2), "devilsaurio", "Devilsaurio", dur=4.0, tam=320),
-    pt(("sacas Cuero de devilsaurio", -.2), "o_cuero_devilsaurio", "Cuero de devilsaurio", dur=3.6),
+    rotA(("Farmeo número cuatro", -.1), "Farmeo 4", "Cráter de Un'Goro · demosaurios", dur=3.6),
+    pt(("Aquí vienes por los demosaurios", -.2), "devilsaurio", "Demosaurio", dur=4.0, tam=320),
+    pt(("sacas Cuero de demosaurio", -.2), "o_cuero_devilsaurio", "Cuero de demosaurio", dur=3.6),
     _clipW(440.91, 444.15, "scene-050", 2.0, "W6 pelea con devilsaurio (050 Un'Goro; la 052 es retail)"),
     rotA(("un descuido es una visita", -.2), "Pegan como carretas", "un descuido = visita al espíritu", dur=3.6),
     pt(("Para vender y reparar", -.2), "o_reparar", "Vendedor y reparación", dur=3.4),
@@ -422,10 +426,10 @@ FX = [
     # =========================================================== cuna_3 (840-905): TOMA ATLAS pendiente (mar 8); encima solo rotA/pt
     _clipW(843.4, 853.2, "scene-096", .3, "PROV cuna_3: tapa la 099 (Northrend)"),
     _clipW(887.6, 894.3, "scene-095", 4.0, "PROV cuna_3: tapa la 104 (patrón Rasganorte)"),
-    rotA(("Farmeo número ocho", -.1), "Farmeo 8", "furbolgs Winterfall · Firewater y E'ko", dur=3.8),
+    rotA(("Farmeo número ocho", -.1), "Farmeo 8", "furbolgs Nevada · Aguardiente y E'ko", dur=3.8),
     farmeos(("Farmeo número ocho", .3), 8),
     mg(FURBOLG, ("Hace unas semanas", -.2), ("Los poblados de furbolgs", -.2),
-       [("la Firewater se pedía", -.1), ("y el E'ko a menos", -.1), ("mira el precio antes", -.2)], "subasta Firewater y E'ko"),
+       [("el Aguardiente se pedía", -.1), ("y el E'ko a menos", -.1), ("mira el precio antes", -.2)], "subasta Aguardiente y E'ko"),
     rotA(("Farmeo número nueve", -.1), "Farmeo 9", "Tela lunar · Costura 230", dur=3.8),
     farmeos(("Farmeo número nueve", .3), 9),
     mg(LUNAR, ("Con dos Telas viles", -.3), ("todavía no está confirmada", 1.2),
@@ -439,9 +443,9 @@ FX = [
     _clipW(988.6, 997.5, "scene-112", 0.0, "PROV peste_1: tapa la 116 (Drakuru, Northrend)"),
     rotA(("Ahora cruzamos el mar", -.1), "Tierras de la Peste del Este", "noreste de los Reinos del Este", dur=3.8),
     farmeos(("Farmeo número diez", .3), 10),
-    rotA(("Farmeo número diez", -.1), "Farmeo 10", "Zul'Mashar · trols Mossflayer 57-59", dur=3.8),
+    rotA(("Farmeo número diez", -.1), "Farmeo 10", "Zul'Mashar · trols Fustamusgo 57-59", dur=3.8),
     pt(("Son ocho enemigos", .8), "o_pano_runico", "Tela rúnica", dur=3.4),
-    rotA(("la fama no paga", -.4), "Tyr's Hand: todavía no", "ya verás por qué", dur=3.2),
+    rotA(("la fama no paga", -.4), "Mano de Tyr: todavía no", "ya verás por qué", dur=3.2),
     # =========================================================== peste_2 (1015-1062,5, clips): cuero basto + agradecimiento The Blumer
     rot(("Farmeo número once", -.1), "Farmeo 11 · cuero basto · desuello 275", sello="11", dur=4.0),
     pv(("cuatro patas y mal aliento", -.6), "o_desuello", "Desuello 275", dur=3.6, x=.80, y=.42),
@@ -470,5 +474,8 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="10 % DE DESCUENTO", en=("un diez por ciento de descuento", .1), dur=2.8, tam=130, color="amarillo", y=.16),
 ]
 SFX = {}
-PISTAS = []
+# SFX de la pelea del gancho (atlas/render/gancho_sfx.json, mismos segundos que el video; debajo del narrador)
+_GSFX = os.path.join(_D, "atlas", "render", "gancho_sfx.json")
+PISTAS = [dict(sfx="pelea_" + k.split("__")[-1], en=t, vol=round(v * .5, 2))
+          for t, k, v in (_json.load(open(_GSFX)) if os.path.exists(_GSFX) else [])]
 APOYOS = []

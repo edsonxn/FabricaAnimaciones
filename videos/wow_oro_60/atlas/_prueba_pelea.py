@@ -40,6 +40,19 @@ GRU = off(PEL, -1.9, 0)                              # el grunt a la izquierda (
 MED = off(PEL, 0, 0)
 
 c = [PAPEL(SR)] + losaU
+# ACERCAMIENTO EN RELIEVE (pedido del usuario, 8-dic): al bajar la cámara, el cráter de Un'Goro crece DESDE el mapa M de zona
+# (misma textura que la losa, preparar.py diorama → papel/ungoro_dio_*) con el volcán y los riscos del borde; la pelea arranca
+# sobre el terreno con montañas y, a media pelea, el relieve baja y queda otra vez la losa plana (sin corte; ≤ 14 s de 3D grande).
+# zocalo 1.7 > elev 1.6 de la losa: el diorama sale de ADENTRO de la losa y el suelo (max de los dos) nunca salta.
+CAJA_U = [.6077, .0981, .9036, .6403]
+c += [dict(tipo="diorama", caja=CAJA_U, poligono=POLU, textura=f"{R}/atlas/papel/{SR}_losas.jpg",
+           altura=f"{R}/atlas/papel/ungoro_dio_alt.png", pintura=f"{R}/atlas/papel/ungoro_dio_pin.png",
+           alto=3.6, zocalo=1.7, estratos=1.4, roca="#6b4a34", sueloSuave=True,
+           relieve=[[1.8, 0], [2.6, .5], [3.6, 1], [15.2, 1], [16.6, 0]],
+           pinturaK=[[1.8, 0], [3.0, .3], [4.0, 1], [15.0, 1], [16.4, 0]],
+           op=[[1.4, 0], [1.45, 1], [16.8, 1], [16.85, 0]]),
+      dict(tipo="ambiente", niebla=dict(color="#a8bf8a", densidad=[[2.0, 0], [3.6, .008], [15.2, .008], [16.6, 0]])),
+      polvo(2.0, 1.4, area=CAJA_U, areaPol=POLU, n=80, trozos=26, tam=2.0, vel=1.8, sube=1.8, color="#8a7a58", semilla=19)]
 # el volcán arde de fondo y la selva rodea el claro
 c += [dict(tipo="luz", color="#ff7a2a", xyz=xyz(VOLC, 3.6), dist=12, decae=1.4, intensidad=[[1.0, 0], [2.2, 24], [28, 24], [30, 8]]),
       dict(tipo="nova", u=VOLC[0], v=VOLC[1], radio=3.6, t0=1.6, t1=3.6, cada=1.0, color="#ff6a2a", intensidad=24),
@@ -59,7 +72,7 @@ c += [dict(tipo="arboles", poligono=POLU, huecos=HUECOS, n=14, semilla=23, alto=
            modelos=modelos("ungoro", "utileria", incluir="coconut")),
       dict(tipo="arboles", puntos=[[*off(PEL, -14.0, 6.0), 3.2, 0], [*off(PEL, 15.0, 8.0), 2.6, 0]], semilla=8, alto=3.0,
            op=[[1.0, 0], [1.3, 1]], modelos=modelos("ungoro", "utileria", incluir="geyser")),
-      dict(tipo="arboles", puntos=[[*off(PEL, -9.5, 3.5), 2.2, 140]], semilla=10, alto=2.2, op=[[1.0, 0], [1.3, 1]],
+      dict(tipo="arboles", puntos=[[*off(PEL, -9.5, 3.5), 2.6, 140]], semilla=10, alto=2.6, medida="mayor", op=[[1.0, 0], [1.3, 1]],
            modelos=modelos("ungoro", "utileria", incluir="threshadoncorpse")),
       dict(tipo="arboles", poligono=POLU, huecos=HUECOS, n=26, semilla=41, alto=1.4, crecer=[1.4, 3.0], op=[[1.0, 0], [1.3, 1]],
            modelos=modelos("ungoro", "roca", incluir="crystal|rock")),
@@ -83,8 +96,8 @@ G0 = off(GRU, -8.0, 1.4)
 GRU2 = off(DEV, -1.6, .25)                           # junto al cadáver, para desollar
 gru_anims = [[6.8, "Run"], [8.6, "Ready1H"], [9.0, "Attack1H"], [10.0, "Attack1H"], [10.95, "Parry1H"], [11.6, "Special1H"],
              [12.6, "Ready1H"], [13.2, "CombatWound"], [13.8, "Attack1H"], [14.8, "Attack1H"], [16.0, "CombatWound"],
-             [16.6, "Special1H"], [17.6, "Attack1H"], [18.5, "Special1H"], [19.5, "Ready1H"], [20.5, "Walk"], [21.2, "Loot"],
-             [24.7, "EmoteCheer"], [27.5, "Stand"]]
+             [16.6, "Special1H"], [17.6, "Attack1H"], [18.5, "Special1H"], [19.5, "Ready1H"], [20.5, "Walk"], [21.2, "KneelStart", 1.3, False],
+             [22.5, "KneelLoop"], [23.4, "KneelEnd", 1.4, False], [24.7, "EmoteCheer"], [27.5, "Stand"]]
 GOLPE_G = [13.2, 16.0]
 c.append(dict(tipo="modelo", gltf=GRUNT_P, u=GRU[0], v=GRU[1], alto=1.5, t0=6.8, t1=28.6, entra="escala", anims=gru_anims, fundido=.15,
               camina=[[6.8, *G0], [8.6, *GRU], [20.5, *off(GRU, .02, 0)], [21.2, *GRU2]], golpes=GOLPE_G, ancla="grunt"))
@@ -115,7 +128,7 @@ c += [dict(tipo="modelo", gltf=DEVIL, u=P0[0], v=P0[1], alto=3.4, t0=25.4, t1=30
 
 cam = [dict(t=0, u=.7, v=.5, dist=66, incl=58, giro=18),
        dict(t=2.0, u=VOLC[0], v=VOLC[1] + .03, dist=40, incl=54, giro=14),
-       dict(t=4.2, u=MED[0] + .006, v=MED[1], dist=19, incl=46, giro=12, sobre=1.5),
+       dict(t=4.2, u=MED[0] + .006, v=MED[1], dist=19, incl=43, giro=12, sobre=1.5),
        dict(t=7.0, u=MED[0] + .004, v=MED[1], dist=16, incl=40, giro=28, sobre=1.5),
        dict(t=9.0, u=MED[0], v=MED[1], dist=15, incl=36, giro=40, sobre=1.5),
        dict(t=13.0, u=MED[0], v=MED[1], dist=14.5, incl=34, giro=78, sobre=1.5),

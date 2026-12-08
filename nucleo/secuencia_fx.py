@@ -325,6 +325,15 @@ class Capa:
                 else:                                  # cuadro entero
                     import secuencia as S
                     v = cv2.resize(S._cubrir(v, W, H), (W, H), interpolation=cv2.INTER_LINEAR)
+                if d.get("marco") and d.get("ancho"):  # P10 (8-dic-2026, ref. Plaguelands): VENTANA DE CLIP con marco dorado,
+                    f = np.ascontiguousarray(f)        # sombra y leyenda; lo de abajo (la toma Atlas) se desenfoca y oscurece
+                    k = e * d.get("desenfoque", 1.0)
+                    if k > .01:
+                        fb = (cv2.GaussianBlur(f, (0, 0), 3 + 7 * k).astype(np.float32) * (1 - .3 * k))
+                        f = (f.astype(np.float32) * (1 - k) + fb * k).astype(np.uint8)
+                    self._pegar(f, _ventana_marco(v, d.get("leyenda")), d.get("x", .5) * W, d.get("y", .47) * H,
+                                .94 + .06 * ease(clamp(dt / .35)), e)
+                    continue
                 if d.get("croma"):
                     v = _croma(v, d["croma"])
                 elif d.get("ancho"):
@@ -541,6 +550,43 @@ def _zoom_video(v, d, dt):
     y0 = min(max(cy * h - ch / 2, 0), h - ch)
     m = np.float32([[z, 0, -x0 * z], [0, z, -y0 * z]])
     return cv2.warpAffine(v, m, (w, h), flags=cv2.INTER_LINEAR)
+
+
+_vm_cache = {}
+
+
+def _ventana_marco(v, leyenda=None):
+    """P10: clip BGR → BGRA con filo dorado de 3 px (y uno fino interior), sombra suave y leyenda en versalitas debajo."""
+    import cv2
+    import numpy as np
+    from PIL import Image, ImageDraw
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import mg_atlas as MA
+    h, w = v.shape[:2]
+    k = (w, h, leyenda)
+    if k not in _vm_cache:
+        pie = 52 if leyenda else 0
+        m = 30
+        c = Image.new("RGBA", (w + 12 + 2 * m, h + 12 + pie + 2 * m), (0, 0, 0, 0))
+        sm = Image.new("RGBA", c.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sm).rectangle((m + 4, m + 10, m + w + 16, m + h + 18 + pie), fill=(0, 0, 0, 170))
+        from PIL import ImageFilter
+        c.alpha_composite(sm.filter(ImageFilter.GaussianBlur(12)))
+        d = ImageDraw.Draw(c)
+        d.rectangle((m, m, m + w + 11, m + h + 11 + pie), fill=(16, 13, 10, 240))
+        d.rectangle((m, m, m + w + 11, m + h + 11), outline=MA.ORO + (255,), width=3)
+        d.rectangle((m + 5, m + 5, m + w + 6, m + h + 6), outline=(120, 92, 40, 255), width=1)
+        if leyenda:
+            f = MA.fuente("cinzel", 26, "Bold")
+            s = leyenda.upper()
+            d.text((m + (w + 12 - MA.texto_ancho(f, s)) / 2, m + h + 20), s, font=f, fill=(244, 230, 200, 255))
+        _vm_cache.clear()
+        _vm_cache[k] = (cv2.cvtColor(np.array(c), cv2.COLOR_RGBA2BGRA), m)
+    base, m = _vm_cache[k]
+    out = base.copy()
+    out[m + 6:m + 6 + h, m + 6:m + 6 + w, :3] = v[:, :, :3]
+    out[m + 6:m + 6 + h, m + 6:m + 6 + w, 3] = 255
+    return out
 
 
 def _croma(v, clave=True):

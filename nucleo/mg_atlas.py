@@ -1190,3 +1190,121 @@ def regradua(fr, k, estilo="antiguo"):
     else:
         o = (f * .4 + g * .6) * np.array([1.05, .8, .62], np.float32)[None, None] * .7
     return np.clip(f * (1 - k) + o * k, 0, 255).astype(np.uint8)
+
+
+# ------------------------------------------------------------------ piezas de la referencia Plaguelands (8-dic-2026, P12-P18)
+def epocas(img, t, tramos, dur=1e9, x=34, y=30):
+    """P12 · INSIGNIA CON CAMBIO DE ÉPOCA: tramos = [(t0, texto, color), ...] (t relativo a la pieza; color «cian» = hoy,
+    «naranja» = pasado/juego original). La píldora activa cede a la siguiente con fundido de 0,3 s (sale y entra la nueva)."""
+    for k, (t0, texto, color) in enumerate(tramos):
+        t1 = tramos[k + 1][0] if k + 1 < len(tramos) else dur
+        if t0 - .01 <= t <= t1 + .01:
+            pildora_epoca(img, t - t0, texto, color, dur=t1 - t0, x=x, y=y)
+
+
+def linea_tiempo(img, t, marcas, pasos, dur=1e9, x=None, y=92, ancho=560, titulo="", color=(70, 220, 255)):
+    """P13 · LÍNEA DE TIEMPO arriba a la derecha: eje fino con `marcas` (etiquetas cortas: años, etapas o números de farmeo)
+    y un punto de color que se desliza con easeInOut (0,7 s) a la marca que cuenta la voz. pasos = [(t_i, índice), ...]
+    (t relativo a la pieza). Las marcas ya visitadas quedan doradas; las que faltan, grises."""
+    a = env(t, dur, .4, .4)
+    if a <= 0 or not marcas:
+        return
+    n = len(marcas)
+    x = W - ancho - 90 if x is None else x
+    f = fuente("cinzel", 19 if n <= 10 else 16, "Bold")
+    fT = fuente("cinzel", 15, "Bold")
+    h = 74 if titulo else 56
+    p = Image.new("RGBA", (ancho + 40, h), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.rounded_rectangle((0, 0, ancho + 39, h - 1), radius=10, fill=(14, 12, 10, 170))
+    y0 = h - 30
+    if titulo:
+        d.text((20, 6), titulo, font=fT, fill=ORO + (230,))
+    x0, x1 = 26, ancho + 14
+    d.line((x0, y0, x1, y0), fill=(150, 140, 120, 200), width=2)
+    # posición del punto: interpolar entre pasos con easeInOut de 0,7 s
+    pos, visto = None, -1
+    for k, (ti, idx) in enumerate(pasos):
+        if t >= ti:
+            ant = pasos[k - 1][1] if k else idx
+            u = suave((t - ti) / .7)
+            pos = ant + (idx - ant) * u
+            visto = max(visto, idx if u > .95 else ant)
+    for i, m in enumerate(marcas):
+        cx = x0 + (x1 - x0) * (i / max(1, n - 1))
+        on = i <= visto
+        d.line((cx, y0 - 6, cx, y0 + 6), fill=(ORO if on else (120, 112, 98)) + (255,), width=2)
+        tw = texto_ancho(f, m)
+        d.text((cx - tw / 2, y0 + 8), m, font=f, fill=(ORO_C if on else (150, 142, 128)) + (255,))
+    if pos is not None:
+        cx = x0 + (x1 - x0) * (pos / max(1, n - 1))
+        d.line((x0, y0, cx, y0), fill=color + (255,), width=3)
+        hal = Image.new("RGBA", p.size, (0, 0, 0, 0)); ImageDraw.Draw(hal).ellipse((cx - 16, y0 - 16, cx + 16, y0 + 16), fill=color + (150,))
+        p.alpha_composite(hal.filter(ImageFilter.GaussianBlur(6)))
+        d = ImageDraw.Draw(p)
+        lat = .85 + .15 * math.sin(t * 5)
+        r = 8 * lat
+        d.ellipse((cx - r, y0 - r, cx + r, y0 + r), fill=color + (255,), outline=(255, 255, 255, 255), width=2)
+    pegar(img, p, x + (1 - suave(t / .4)) * 60, y, a)
+
+
+AMARILLO = (255, 209, 0)
+
+
+def mision_aceptada(img, t, pregunta, sub="", dur=4.0, y=150, titulo="MISIÓN ACEPTADA"):
+    """P14 · «MISIÓN ACEPTADA» con la tipografía del juego (FRIZQT) en dorado con contorno oscuro, una línea de luz que barre
+    el rótulo al entrar, y debajo la pregunta (Cinzel) y el subtítulo. Centrado arriba. Va con el SFX de aceptar misión."""
+    a = env(t, dur, .25, .35)
+    if a <= 0:
+        return
+    f1, f2, f3 = fuente("friz", 54), fuente("cinzel", 40, "Black"), fuente("friz", 26)
+    w = int(max(texto_ancho(f1, titulo), texto_ancho(f2, pregunta), texto_ancho(f3, sub) if sub else 0) + 120)
+    h = 96 + 58 + (40 if sub else 0)
+    p = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    fondo = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(fondo).rounded_rectangle((20, 20, w - 20, h - 8), radius=18, fill=(0, 0, 0, 150))
+    p.alpha_composite(fondo.filter(ImageFilter.GaussianBlur(14)))
+    d = ImageDraw.Draw(p)
+    tw = texto_ancho(f1, titulo)
+    d.text(((w - tw) / 2, 14), titulo, font=f1, fill=AMARILLO + (255,), stroke_width=3, stroke_fill=(30, 16, 4, 255))
+    k = suave((t - .05) / .55)                                       # barrido de luz sobre el rótulo
+    if 0 < k < 1:
+        bx = (w - tw) / 2 - 60 + (tw + 120) * k
+        luz = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        ImageDraw.Draw(luz).polygon([(bx - 26, 10), (bx + 8, 10), (bx - 14, 88), (bx - 48, 88)], fill=(255, 250, 220, 170))
+        luz = luz.filter(ImageFilter.GaussianBlur(5))
+        msk = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(msk).text(((w - tw) / 2, 14), titulo, font=f1, fill=255, stroke_width=3)
+        luz.putalpha(Image.fromarray((np.array(luz.getchannel("A")) * (np.array(msk) / 255.)).astype(np.uint8)))
+        p.alpha_composite(luz)
+    a2 = suave((t - .35) / .35)
+    capa2 = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d2 = ImageDraw.Draw(capa2)
+    d2.line((w / 2 - 180, 88, w / 2 + 180, 88), fill=ORO + (200,), width=2)
+    d2.text(((w - texto_ancho(f2, pregunta)) / 2, 96), pregunta, font=f2, fill=(250, 240, 220, 255), stroke_width=2, stroke_fill=(0, 0, 0, 200))
+    if sub:
+        d2.text(((w - texto_ancho(f3, sub)) / 2, 148), sub, font=f3, fill=(230, 210, 170, 255), stroke_width=2, stroke_fill=(0, 0, 0, 200))
+    pegar(p, capa2, 0, (1 - a2) * 12, a2)
+    pegar(img, p, (W - w) / 2, y, a, escala=1.0 + .06 * (1 - rebote(t / .3)) if t < .3 else 1.0)
+
+
+def rotulo_vecina(img, t, xy, texto, dur=4.0, visible=True):
+    """P17 · RÓTULO DE ZONA VECINA: placa negra pequeña, versalitas grises, SIN dato ni línea guía (ubica lo que rodea a la
+    zona en foco sin competir con ella). xy = centro (ancla del 3D)."""
+    a = env(t, dur, .35, .3) * (1 if visible else 0)
+    if a <= 0 or xy is None:
+        return
+    f = fuente("cinzel", 17, "Bold")
+    s = texto.upper()
+    w = texto_ancho(f, s) + 26
+    p = Image.new("RGBA", (w, 32), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
+    d.rounded_rectangle((0, 0, w - 1, 31), radius=4, fill=(10, 10, 10, 200), outline=(90, 90, 90, 160), width=1)
+    d.text((13, 6), s, font=f, fill=(196, 196, 190, 255))
+    pegar(img, p, xy[0] - w / 2, xy[1] - 16, a)
+
+
+def enlace(img, t, a_xy, b_xy, ret_a, ret_b, rol_a, nom_a, rol_b, nom_b, dur=5.0, t_b=.6, d=112):
+    """P18 · MEDALLONES ENLAZADOS: el medallón A entra; en t_b aparece B y una línea punteada con flecha se dibuja de A a B
+    en 0,5 s. Etiquetas «ROL · NOMBRE» (rol en dorado pequeño)."""
+    medallon(img, t, a_xy, ret_a, nom_a.upper(), rol_a.upper(), dur=dur, d=d)
+    if t >= t_b:
+        medallon(img, t - t_b, b_xy, ret_b, nom_b.upper(), rol_b.upper(), dur=dur - t_b, d=d)
+        conector(img, t - t_b, a_xy, b_xy, "", dur=dur - t_b)

@@ -180,6 +180,38 @@ def _clipW(a, b, esc, desde, nota):
 _FV = .3
 
 
+def ventC(a, b, esc, desde, nota, leyenda):
+    """P10 (ref. Plaguelands, 8-dic): VENTANA DE CLIP con marco dorado y leyenda; la toma Atlas sigue debajo, desenfocada."""
+    d = _clipW(a, b, esc, desde, nota)
+    d.update(marco=True, ancho=.62, leyenda=leyenda, nombre="ventana " + d["nombre"])
+    return d
+
+
+def atl(en, dur, pieza, nombre, **kw):
+    """Pieza 2D de mg_atlas (lienzo RGBA 1920x1080, t relativo) como FX mg a cuadro entero."""
+    import cv2 as _cv2
+    import numpy as _np
+    from PIL import Image as _Im
+
+    def fn(dt, du, m):
+        im = _Im.new("RGBA", (1920, 1080), (0, 0, 0, 0))
+        pieza(im, dt, dur=du, **kw)
+        return _cv2.cvtColor(_np.array(im), _cv2.COLOR_RGBA2BGRA)
+    return dict(tipo="mg", fn=fn, en=en, dur=dur, x=.5, y=.5, sale=.01, nombre="atlas " + nombre, ver=1.0)
+
+
+def farmeos(en, n, dur=6.0):
+    """P13: rastreador «15 FARMEOS» arriba a la derecha; el punto pasa del farmeo n-1 al n."""
+    import mg_atlas as _MA
+    return atl(en, dur, _MA.linea_tiempo, f"15 farmeos → {n}", marcas=[str(i) for i in range(1, 16)],
+               pasos=[(0, max(0, n - 2)), (.8, n - 1)], titulo="15 FARMEOS", color=(255, 209, 0))
+
+
+def _ico(nombre):
+    M.icono(nombre, 64)
+    return os.path.join(os.path.dirname(os.path.abspath(M.__file__)), "datos", "iconos_wow", nombre.lower() + ".jpg")
+
+
 def _piezas(i):
     n, (t0, t1) = _ORD[i]
     e0, s0 = _fundido(i)
@@ -207,6 +239,30 @@ ENFRIA = M.enfriamientos("CADA CUÁNTO SE TRANSMUTA", [("inv_ingot_02", "Hierro 
                                                        ("inv_misc_stonetablet_05", "Arcanita", 47, None),
                                                        ("spell_fire_volcano", "Esencias (8 recetas)", 23, None)],
                           sello="LA ARCANITA NO SE APURA")   # 3.ª animación nueva (alq_1)
+DOS_X_UNO = M.cadena("DOS POR UNO", [(_ico("ability_hunter_pet_turtle"), "Tortugas", "Mil Agujas", False),
+                                     (_ico("ability_hunter_pet_scorpid"), "Tu escórpido", "sube de nivel", False),
+                                     (_ico("inv_misc_leatherscrap_02"), "Desuello", "el alquiler", False)])
+MASACRE5 = M.filas("LA MASACRE COMPLETA", [("Jugadores", 5, ["inv_shield_06", "spell_holy_flashheal", "ability_backstab",
+                                                            "spell_fire_flamebolt", "ability_marksmanship"]),
+                                          ("Alas", 3, ["inv_misc_key_10"])])
+AJUSTE = M.expediente("AJUSTE DEL 1 DE DICIEMBRE", [("1-dic", "Immol'thar y Tsu'zee vuelven a aparecer", None),
+                                                   ("1-dic", "Mazmorras 50+: los enemigos pegan +10 %", (255, 96, 96)),
+                                                   ("=", "Más lento · más reparaciones · menos oro", (255, 96, 96))],
+                      ("LA ECONOMÍA SE RÍE", 3))
+TEORIA = M.tiempos("CÓMO SE ESCRIBIÓ LA TEORÍA", [("ve el video", 3, (120, 200, 255)), ("llega a lo que le molesta", 1.4, (255, 96, 96)),
+                                                  ("escribe la teoría", 2, (255, 209, 0))], nota="no cupo en un comentario")
+CONTEO = M.votacion("LA TEORÍA, CONTADA", ["1 burla", "2 gracias (su teoría)", "5 gracias (hoy)"], remate="SIGUE CONTANDO")
+DUAL = M.meta("LA DUAL DE JAVI", [("ability_mount_ridinghorse", "Montura"), ("inv_misc_coin_02", "13 de oro"),
+                                  ("inv_misc_book_11", "Dual: 50 de oro")], 2, remate="FALTAN 37 DE ORO")
+FURBOLG = M.subasta("SUBASTA, HACE UNAS SEMANAS", [("inv_potion_92", "Winterfall Firewater", "< 1 de oro", (255, 209, 0)),
+                                                   ("inv_stone_01", "Winterfall E'ko", "< ½ de oro", (255, 209, 0))],
+                    sello="MIRA EL PRECIO")
+LUNAR = M.forja("TELA LUNAR · COSTURA 230", [("inv_fabric_felrag", "Tela vil", 2)], ("inv_fabric_moonrag_01", "Tela lunar"),
+                remate="espera: 4 días (original)")
+CUERO = M.contadores("DESUELLO EN LA PESTE", [("inv_misc_leatherscrap_02", "Cueros bastos por hora", 50, 0, 1),
+                                              ("inv_misc_pelt_bear_ruin_02", "Pieles bastas por hora", 3, 1, 2),
+                                              ("inv_misc_coin_01", "Oro por hora", 13, 2, 3)],
+                     remate=("EL MEJOR DESUELLO DE LA LISTA", 3))
 TRANSMUTA = M.transmuta("HIERRO EN ORO", "inv_ingot_iron", "Barra de hierro", "inv_ingot_02", "Barra de oro", "24 h", "1 h",
                         sello="CADA HORA")
 
@@ -317,30 +373,42 @@ FX = [
     rotA(("y un vuelo para salir", -.2), "Refugio del Alguacil", "vendedor · reparación · vuelo", dur=3.6),
     # =========================================================== ung_2 (470-502,5): agradecimiento Kaizerola (2-dic, primera vez)
     com(("Kaizerola nos contó que", -.3), "UgzUEYkp1wGMUgrAizh4AaABAg", dur=7.6),
-    pv(("y que encima las desuella", -.2), "o_desuello", "Desuello", dur=3.6, x=.78, y=.44),
+    mg(DOS_X_UNO, ("Kaizerola, ese es exactamente", -.2), ("Gracias por compartirlo", .8),
+       [("subir a la mascota", -.1), ("cobrarle el alquiler", -.1), ("en el mismo viaje", -.1)], "dos por uno (Kaizerola)"),
     rot(("Ahora toca subir por el oeste", -.1), "Siguiente parada: Feralas", sello="→", dur=3.4),
     # =========================================================== fer_2 (clips): La Masacre en grupo + hotfix 1-dic
-    rot(("Y para los que tienen cuatro amigos", -.1), "La Masacre en grupo de 5 · ≈ 12 de oro/h (juego original)", sello="5", dur=4.6),
-    rot(("Immol'thar y Tsu'zee vuelven", -.6), "Ajuste del 1-dic: Immol'thar y Tsu'zee vuelven", sello="!", dur=4.2),
-    rot(("ahora pegan un diez por ciento más", -.2), "+10 % de daño en mazmorras 50+", sello="!", dur=3.6),
-    pv(("Más lento, más reparaciones", -.1), "o_reparar", "Más reparaciones", dur=3.4, x=.80, y=.40),
+    mg(MASACRE5, ("Y para los que tienen cuatro amigos", -.2), ("Con el ajuste del primero#2", -.3),
+       [("en grupo de cinco", -.1), ("En el juego original era", -.1)], "La Masacre completa: 5 jugadores, 3 alas", y=.44),
+    rot(("alrededor de doce", -.4), "≈ 12 de oro por hora · la que más daba (juego original)", sello="12", dur=3.6),
+    mg(AJUSTE, ("Con el ajuste del primero#2", -.3), ("Y si vas a La Masacre Norte", -.2),
+       [("Immol'thar y Tsu'zee", -.4), ("ahora pegan un diez", -.2), ("Más lento, más reparaciones", -.1),
+        ("La economía también", -.1)], "expediente ajuste del 1-dic"),
     rot(("por el tributo del Rey Gordok", -.2), "Tributo del Rey Gordok ≠ montura", sello="✗", dur=3.8),
     # =========================================================== burla1 (clips): crítica a Españoleitor (1-dic, primera vez)
     # =========================================================== fer_1 (502,5-572): TOMA ATLAS; encima solo pt() y rotA
     rotA(("Farmeo número cinco", -.1), "Farmeo 5", "La Masacre Este · brujos", dur=3.6),
     pt(("para brujos", -.2), "ico_brujo", "Brujo", dur=3.6),
-    _clipW(533.37, 536.97, "scene-062", 5.0, "W7 brujo farmeando La Masacre Este (062; la 063 es un mago)"),
+    farmeos(("Farmeo número cinco", .3), 5),
+    ventC(533.37, 536.97, "scene-062", 5.0, "W7 brujo farmeando La Masacre Este (062; la 063 es un mago)", "Un brujo en La Masacre Este"),
     pt(("doscientos telas rúnicas", -.2), "o_pano_runico", "Tela rúnica", dur=3.6),
     # =========================================================== tue_1 (617-689): TOMA ATLAS
     rotA(("Farmeo número seis", -.1), "Farmeo 6", "misión semanal de Pix · nueva de Forever", dur=3.8),
-    _clipW(642.71, 649.39, "scene-073", 0.5, "W9 Tuercespina vanilla rumbo a Bahía del Botín (la 076 es retail)"),
+    farmeos(("Farmeo número seis", .3), 6),
+    ventC(642.71, 649.39, "scene-073", 0.5, "W9 Tuercespina vanilla rumbo a Bahía del Botín (la 076 es retail)",
+          "Vega de Tuercespina · rumbo a Bahía del Botín"),
     rotA(("La recompensa es una Bolsa Undermine", -.1), "Bolsa Undermine", "pepita · cuarzo · collar · anillo", dur=4.0),
     rotA(("las misiones de Pix que no", -.2), "Reinicio semanal", "lo que no termines, se borra", dur=3.6),
     com(("Españoleitor T mil escribió", -.3), "UgyUwd8E2hPVUT9ReCN4AaABAg", dur=9.0),
-    rot(("Es una teoría seria", -.1), "Teoría seria: no cupo en un comentario", sello="?", dur=4.0),
+    mg(TEORIA, ("Tan seria que no cupo", -.2), ("Y aquí estás, Españoleitor", .3),
+       [("después de verse el video", -.1), ("hasta la parte que dice", -.1), ("que le molesta", .3), ("que le molesta", 1.2)],
+       "cómo se escribió la teoría (Españoleitor)"),
     rot(("en el lugar exacto que describiste", -.2), "La teoría que se cumple sola", sello="!", dur=4.0),
+    mg(CONTEO, ("Para compensar", -.3), ("Volvemos a Kalimdor", -.2),
+       [("Para compensar", .2), ("y no dos", -.2), ("hoy van cinco", .2), ("Si sigues contando", -.1)], "la teoría, contada", y=.56),
     # =========================================================== cuna_1 (735-804,5): TOMA ATLAS
-    _clipW(747.11, 750.71, "scene-090", 2.0, "W10 camino nevado a la puerta de Vista Eterna (090; la 088 trae logo)"),
+    ventC(747.11, 750.71, "scene-090", 2.0, "W10 camino nevado a la puerta de Vista Eterna (090; la 088 trae logo)",
+          "Camino a Vista Eterna"),
+    farmeos(("Farmeo número siete", .3), 7),
     rotA(("Farmeo número siete", -.1), "Farmeo 7", "sables y osos · desuello 280+", dur=3.8),
     pt(("Esto es desuello", -.2), "o_desuello", "Desuello 280+", dur=3.4),
     pt(("una treintena de Cuero basto", -.2), "o_cuero_basto", "Cuero basto", dur=3.4),
@@ -348,16 +416,20 @@ FX = [
     rotA(("Algo menos: unos siete", -.2), "≈ 7 de oro por hora", "osos · sin medir en Forever", dur=3.4),
     # =========================================================== cuna_2 (805-840, clips): agradecimiento Javi Carrillo (1-dic, primera vez)
     com(("Javi Carrillo es nivel", -.3), "UgzHXX_phQkvtWZV7SN4AaABAg", dur=9.0),
-    pv(("contra una dual de cincuenta", -.6), "o_oro", "13 de oro vs. 50", dur=4.4, x=.80, y=.42),
+    mg(DUAL, ("Porque después de la montura", -.2), ("Gracias por la suscripción", -.2),
+       [("contra una dual", -.2), ("pero sí duelen", -.4)], "la dual de Javi: 13 contra 50"),
     rot(("Gracias por la suscripción, Javi", -.1), "Javi: +1 suscriptor, −37 de oro", sello="+1", dur=4.0),
     # =========================================================== cuna_3 (840-905): TOMA ATLAS pendiente (mar 8); encima solo rotA/pt
     _clipW(843.4, 853.2, "scene-096", .3, "PROV cuna_3: tapa la 099 (Northrend)"),
     _clipW(887.6, 894.3, "scene-095", 4.0, "PROV cuna_3: tapa la 104 (patrón Rasganorte)"),
     rotA(("Farmeo número ocho", -.1), "Farmeo 8", "furbolgs Winterfall · Firewater y E'ko", dur=3.8),
-    rotA(("se pedía a poco menos", -.2), "Firewater < 1 de oro · E'ko < ½", "subasta, hace unas semanas", dur=3.8),
+    farmeos(("Farmeo número ocho", .3), 8),
+    mg(FURBOLG, ("Hace unas semanas", -.2), ("Los poblados de furbolgs", -.2),
+       [("la Firewater se pedía", -.1), ("y el E'ko a menos", -.1), ("mira el precio antes", -.2)], "subasta Firewater y E'ko"),
     rotA(("Farmeo número nueve", -.1), "Farmeo 9", "Tela lunar · Costura 230", dur=3.8),
-    pt(("con dos telas viles", -.2), "o_pano_runico", "Tela vil ×2 → Tela lunar", dur=3.6),
-    rotA(("todavía no está confirmada", -.3), "Espera: 4 días en el original", "en Forever, sin confirmar", dur=3.4),
+    farmeos(("Farmeo número nueve", .3), 9),
+    mg(LUNAR, ("Con dos Telas viles", -.3), ("todavía no está confirmada", 1.2),
+       [("Con dos Telas viles", .3), ("haces una Tela lunar", -.1), ("era de cuatro días", -.1)], "forja de la Tela lunar"),
     # =========================================================== alq_1 (905-952,5, clips 107/109 con texto ajeno → MG encima)
     mg(ENFRIA, ("lo que sonaba a mentira", -.6), ("Magnus Frostwake", 2.4),
        [("pueden transmutar Hierro", -.1), ("y Mitril en Plata verdadera", -.1), ("La Arcanita, en cambio", -.1),
@@ -366,16 +438,19 @@ FX = [
     # =========================================================== peste_1 (952,5-1015): TOMA ATLAS pendiente (mar 8)
     _clipW(988.6, 997.5, "scene-112", 0.0, "PROV peste_1: tapa la 116 (Drakuru, Northrend)"),
     rotA(("Ahora cruzamos el mar", -.1), "Tierras de la Peste del Este", "noreste de los Reinos del Este", dur=3.8),
+    farmeos(("Farmeo número diez", .3), 10),
     rotA(("Farmeo número diez", -.1), "Farmeo 10", "Zul'Mashar · trols Mossflayer 57-59", dur=3.8),
     pt(("Son ocho enemigos", .8), "o_pano_runico", "Tela rúnica", dur=3.4),
     rotA(("la fama no paga", -.4), "Tyr's Hand: todavía no", "ya verás por qué", dur=3.2),
     # =========================================================== peste_2 (1015-1062,5, clips): cuero basto + agradecimiento The Blumer
     rot(("Farmeo número once", -.1), "Farmeo 11 · cuero basto · desuello 275", sello="11", dur=4.0),
     pv(("cuatro patas y mal aliento", -.6), "o_desuello", "Desuello 275", dur=3.6, x=.80, y=.42),
-    pv(("casi cincuenta Cueros bastos", -.2), "o_cuero_basto", "≈ 50 Cueros bastos/h", dur=4.4, x=.18, y=.60),
-    rot(("el mejor desuello", -.3), "≈ 13 de oro/h · el mejor desuello de la lista (juego original)", sello="!", dur=4.0),
+    farmeos(("Farmeo número once", .3), 11),
     _clipW(1028.6, 1038.2, "scene-021", 0.0, "peste_2: tapa la 121 (calabozo con orbe; la voz dice Silithus)"),
     _clipW(1038.2, 1042.7, "scene-026", 1.0, "peste_2: tapa la 121 (segunda mitad)"),
+    mg(CUERO, ("En el juego original, aquí y en Silithus", -.2), ("The Blumer nos dijo", -.3),
+       [("casi cincuenta Cueros", -.1), ("unas tres Pieles", -.1), ("Rondaba los trece", -.1), ("el mejor desuello", -.2)],
+       "contadores desuello en la Peste"),
     com(("The Blumer nos dijo", -.3), "UgzUGwsaLfxwnm-UX2F4AaABAg", dur=7.4),
     rot(("acusar de tener suerte", -.6), "Ya no es suerte: es método", sello="✓", dur=3.6),
 ]

@@ -77,7 +77,7 @@ Este documento dice qué PUEDE hacer el motor. Lo que DEBE hacerse lo deciden es
 | `bandera` | Asta 3D que sube del suelo y paño que ondea | **Ninguna:** el estandarte de Farholde es un ícono PLANO colgado a un lado (ref. §2E); la `bandera` 3D es adaptación nuestra | Solo si la voz habla de estandartes, dueños o una toma; nunca como pin genérico |
 | `polvo` | Bocanadas y terrones cuando algo sale de la tierra | Acompaña a losas y modelos | — |
 | `niebla` | Nubes que derivan | Bruma o tormenta | — |
-| `arboles` | Bosque procedural en un polígono | Close-up con relieve | — |
+| `arboles` | Bosque en un polígono: con `modelos` = árboles/rocas/utilería DEL JUEGO (§5.14 b, regla 8-dic); sin él, procedural solo para el diorama de papel | Close-up con relieve | — |
 | `modelo` | Modelo glTF del juego (PNJ, criatura, edificio) | Minis todo el video | Nada de `fantasma`/`silueta`/`brillo` con personajes |
 | `sello` | Círculo de runas que se enciende y gira | Pieza del 2-dic | Ejemplo de improvisación, no plantilla |
 | `pozo` | Agua encendida con remolino | Pieza del 2-dic (sin estrenar) | Ídem |
@@ -641,6 +641,40 @@ Ejemplo de los CAMPOS (no de la dirección): `prueba_hyjal.json` (relieve `[[1.4
 **Animable:** `op` (más `crecer`).
 
 **Suelo:** usa `P()`.
+
+#### 5.14 b · `arboles` con `modelos`: árboles, rocas y utilería DEL JUEGO (REGLA del usuario, 8-dic-2026)
+
+> «los árboles y objetos que uses en las escenas 3D tienen que ser del mismo juego; haz una librería completa que también funcione para futuros videos».
+
+→ El bosque procedural de arriba (copas facetadas) queda SOLO para el diorama pintado de papel. Todo árbol, arbusto, roca, cristal o utilería suelta que se vea en 3D sale de la **biblioteca del juego**: `nucleo/atlas3d/biblioteca.py` + índice `nucleo/datos/wow_utileria/indice.json` (1 886 GLB exportados con wow.export el 8-dic: Kalimdor por zona, Lordaeron entero, Forjaz/Dun Morogh, Loch Modan, parte de Azeroth y Khaz Modan, y `world/generic/` por raza).
+
+```python
+sys.path.insert(0, ".../nucleo/atlas3d"); from biblioteca import modelos
+dict(tipo="arboles", poligono=POL, huecos=[…], n=70, alto=7.0, crecer=[1.2, 2.8], semilla=23,
+     modelos=modelos("ungoro", "arbol"))                                   # bioma, tipo
+dict(tipo="arboles", puntos=[[u, v, alto, giro°], …], alto=1.6,               # a mano, uno por uno
+     modelos=modelos("ungoro", "roca", incluir="crystal_(green|yellow)"))
+```
+
+| Parámetro extra | Tipo | Efecto |
+|---|---|---|
+| `modelos` | lista de rutas web GLB | con esto la capa usa modelos del juego (InstancedMesh, modo de mezcla del juego, alpha recortado y sombra con la forma de la hoja) |
+| `pesos` | lista | cuánto sale cada modelo (por defecto igual) |
+| `alto` | unidades | altura media (cada uno varía ×0,7-1,3); el devilsaurio mide 3,4 |
+| `puntos` | `[[u, v, alto?, giro°?]]` | en vez de `poligono`/`n`: colocados a mano |
+| `medida` | `'alto'` / `'mayor'` | `alto` mide la altura (árboles, rocas); con `'mayor'` mide el lado más largo: OBLIGATORIO en lo plano (huellas, charcos, tablones), que escalado por su altura sale gigante |
+
+**No usar quietos** los modelos que en el juego viven de su animación de partículas o burbujas (p. ej. `ungoroblackbubble`: quietas son bolas negras flotando). Probado el 8-dic en la pelea de Un'Goro: `ungorotreebreak*` (troncos rotos) a `alto` ≤ 3, nunca 7 (tapan la cámara).
+
+**Tipos** (los decide el nombre del archivo y, si no dice, su carpeta): `arbol`, `arbusto`, `roca` (incluye cristales), `cerca`, `utileria`. **Biomas** = la zona de la carpeta del juego (`ungoro`, `elwynn`, `plagueland`, `winterspring`…) o `generic_<raza>` (`generic_human`, `generic_orc`, `generic_dwarf`…).
+
+```
+python nucleo/atlas3d/biblioteca.py biomas                 # qué hay por bioma
+python nucleo/atlas3d/biblioteca.py bioma ungoro arbol     # nombres de un bioma/tipo (para `incluir`)
+python nucleo/atlas3d/biblioteca.py indexar                # tras exportar más
+```
+
+**Sumar un bioma que falta:** wow.export → Models → filtro `world/<continente>/<zona>/passivedoodads` → seleccionar todo (subir la lista arrastrando el pulgar de la barra, clic en la 1.ª fila y Shift+clic en la última o Shift+↓; ver el contador «N selected») → **Export GLB** (sale a `E:/FabricaAnimaciones/wowexport/<ruta del juego>`) → `biblioteca.py indexar`. Más de ~100 a la vez: por tandas (Shift+↑ desde la última fila). `modelos()` NUNCA toma de otro bioma: si falta, falla y dice qué exportar. **Pendiente (8-dic):** Tuercespina `passivedoodads` completo (sus árboles de jungla y helechos, que Un'Goro también usa) y Los Humedales (57; hoy 6).
 
 ### 5.15 `modelo`: minis, PNJ, criaturas y edificios del juego
 

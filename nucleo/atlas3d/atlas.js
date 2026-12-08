@@ -853,6 +853,70 @@ function capaArboles(c) {
   });
 }
 
+// ÁRBOLES Y UTILERÍA DEL JUEGO (8-dic-2026, regla del usuario: «los árboles y objetos de las escenas 3D tienen que ser del
+// mismo juego»). Igual que `arboles` (poligono, huecos, n, crecer, op, semilla) pero cada ejemplar es un modelo REAL de
+// wow.export: `modelos` = lista de GLB (la arma `biblioteca.py` por bioma: python nucleo/atlas3d/biblioteca.py bioma ungoro);
+// cada uno se instancia (InstancedMesh por malla) y se normaliza a `alto` unidades (± 30 %); `pesos` reparte cuántos de cada uno;
+// `puntos` = [[u, v, alto?, giro?]…] los pone a mano en vez de sembrarlos. Sombra de cada ejemplar; respeta el alfa del juego.
+async function capaArbolesJuego(c) {
+  const r = rnd(c.semilla || 7), pos = [];
+  if (c.puntos) c.puntos.forEach(([u, v, a, g]) => pos.push([u, v, r(), a ? a / (c.alto || 2.6) : .8 + r() * .5, g !== undefined ? g * Math.PI / 180 : r() * 6.28]));
+  else {
+    const n = c.n || 120;
+    const [u0, v0, u1, v1] = c.poligono.reduce((b, [u, v]) => [Math.min(b[0], u), Math.min(b[1], v), Math.max(b[2], u), Math.max(b[3], v)], [1, 1, 0, 0]);
+    let intentos = 0;
+    while (pos.length < n && intentos++ < n * 40) {
+      const u = u0 + r() * (u1 - u0), v = v0 + r() * (v1 - v0);
+      if (!dentro(c.poligono, u, v)) continue;
+      if (c.huecos && c.huecos.some(h => dentro(h, u, v))) continue;
+      pos.push([u, v, r(), .7 + r() * .6, r() * 6.28]);
+    }
+  }
+  const lista = c.modelos, pesos = c.pesos || lista.map(() => 1), suma = pesos.reduce((a, b) => a + b, 0);
+  const elige = x => { let acc = 0; for (let i = 0; i < lista.length; i++) { acc += pesos[i] / suma; if (x < acc) return i; } return lista.length - 1; };
+  const quien = pos.map(() => elige(r()));
+  const altoU = c.alto || 2.6, M4 = new THREE.Matrix4(), S = new THREE.Vector3(), Qt = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0);
+  const grupos = [];                                  // [{im (InstancedMesh), base (matriz de la malla normalizada), idx[]}]
+  for (let k = 0; k < lista.length; k++) {
+    const idx = quien.map((q, i) => q === k ? i : -1).filter(i => i >= 0);
+    if (!idx.length) continue;
+    if (!cacheGltf[lista[k]]) cacheGltf[lista[k]] = new GLTFLoader().loadAsync(lista[k]);
+    const g = await cacheGltf[lista[k]];
+    g.scene.updateMatrixWorld(true);
+    const caja = new THREE.Box3().setFromObject(g.scene), tam = new THREE.Vector3(); caja.getSize(tam);
+    // medida 'alto' (por defecto: árboles, rocas) o 'mayor' (lo plano: huellas, charcos, tablones; si no, sale gigante)
+    const alto0 = (c.medida === 'mayor' ? Math.max(tam.x, tam.y, tam.z) : tam.y) || 1;
+    const cx = (caja.min.x + caja.max.x) / 2, cz = (caja.min.z + caja.max.z) / 2;
+    // normaliza: centro de la planta en 0, pie en y=0, medida 1
+    const norm = new THREE.Matrix4().makeScale(1 / alto0, 1 / alto0, 1 / alto0).multiply(new THREE.Matrix4().makeTranslation(-cx, -caja.min.y, -cz));
+    g.scene.traverse(o => {
+      if (!o.isMesh) return;
+      const ms = (Array.isArray(o.material) ? o.material : [o.material]).map(m => { const x = m.clone(); if (x.map) x.map.colorSpace = THREE.SRGBColorSpace; modoJuego(x);
+        if (x.map && x.alphaTest === 0 && x.transparent) { x.alphaTest = .5; x.transparent = false; x.side = THREE.DoubleSide; } return x; });
+      const im = new THREE.InstancedMesh(o.geometry, Array.isArray(o.material) ? ms : ms[0], idx.length);
+      im.castShadow = true; im.receiveShadow = true; im.frustumCulled = false;
+      const mm = ms.find(m => m.map && m.alphaTest > 0);
+      if (mm) im.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: mm.map, alphaTest: mm.alphaTest });
+      scene.add(im);
+      grupos.push({ im, base: norm.clone().multiply(o.matrixWorld), idx });
+    });
+  }
+  const [t0, t1] = c.crecer || [0, 0], T = new THREE.Matrix4();
+  actualizables.push(t => {
+    const salida = claves(c.op, t, 1);
+    for (const gr of grupos) {
+      gr.idx.forEach((i, j) => {
+        const q = pos[i];
+        const k = t1 > t0 ? suave5((t - t0 - q[2] * (t1 - t0) * .75) / Math.max((t1 - t0) * .25, .2)) : 1;
+        const s = Math.max(1e-3, k * q[3] * altoU * salida);
+        Qt.setFromAxisAngle(Y, q[4]); S.set(s, s, s);
+        M4.compose(P(q[0], q[1]), Qt, S); T.multiplyMatrices(M4, gr.base); gr.im.setMatrixAt(j, T);
+      });
+      gr.im.instanceMatrix.needsUpdate = true; gr.im.visible = salida > .01;
+    }
+  });
+}
+
 function capaLuces(c) {
   const { pts, total } = polilinea(c.ruta, c.paso || 1.6);
   const tex = texturaRadial(c.nucleo || 'rgba(255,236,170,1)', 'rgba(255,150,40,0)');
@@ -1027,13 +1091,26 @@ async function capaModelo(c) {
   scene.add(raiz);
   const mixer = new THREE.AnimationMixer(obj);
   let clip = null;
-  if (g.animations.length) {
-    const busca = c.anim ?? 0;
-    clip = typeof busca === 'number' ? g.animations[busca] :
-      (g.animations.find(a => a.name.toLowerCase() === String(busca).toLowerCase()) ||
-       g.animations.find(a => a.name.toLowerCase().includes(String(busca).toLowerCase())) || g.animations[0]);
+  const buscaClip = busca => typeof busca === 'number' ? g.animations[busca] :
+    (g.animations.find(a => a.name.toLowerCase() === String(busca).toLowerCase()) ||
+     g.animations.find(a => a.name.toLowerCase().includes(String(busca).toLowerCase())) || g.animations[0]);
+  // SECUENCIA DE ANIMACIONES (8-dic, peleas): `anims: [[t, 'Attack1H', vel?, bucle?], …]` (t absoluto de la toma).
+  // Cada tramo arranca su clip desde 0 en su t; bucle=false se queda en el último cuadro (Death). Cruce de `fundido` s.
+  let sec = null;
+  if (g.animations.length && c.anims) {
+    sec = c.anims.map(([ta, nom, vel, bucle]) => { const cl = buscaClip(nom);
+      return { ta, cl, ac: null, vel: vel || 1, bucle: bucle ?? !/death|dead|muer/i.test(cl.name) }; });
+    // la misma animación en dos tramos comparte acción: se usa una acción por tramo con clips clonados
+    sec.forEach((s, i) => { s.ac = mixer.clipAction(s.cl.clone()); s.ac.play(); s.ac.setEffectiveWeight(0); });
+  } else if (g.animations.length) {
+    clip = buscaClip(c.anim ?? 0);
     mixer.clipAction(clip).play();
   }
+  // GOLPES (8-dic): `golpes: [t, …]` = el modelo recibe un golpe: destello rojo-blanco y retroceso corto
+  const golpeK = t => { if (!c.golpes) return 0; let k = 0;
+    for (const tg of c.golpes) { const d = t - tg; if (d >= 0 && d < .35) k = Math.max(k, 1 - d / .35); } return k; };
+  if (c.golpes) obj.traverse(o => { if (o.isMesh) (Array.isArray(o.material) ? o.material : [o.material]).forEach(m => {
+    if (!m.emissive) m.emissive = new THREE.Color(0); m.userData.emi0 = m.emissive.clone(); m.userData.emiK0 = m.emissiveIntensity ?? 1; }); });
   // sombra de mancha bajo los pies
   const mancha = new THREE.Mesh(new THREE.CircleGeometry(.5, 24).rotateX(-Math.PI / 2),
     new THREE.MeshBasicMaterial({ map: texturaRadial('rgba(0,0,0,.75)', 'rgba(0,0,0,0)'), transparent: true, depthWrite: false }));
@@ -1073,6 +1150,28 @@ async function capaModelo(c) {
     mancha.scale.setScalar((c.mancha > 0 ? c.mancha : c.ancho ? c.ancho * 1.3 : altoFinal * .9) * ent * (c.vuela ? .7 : 1));
     if (aro) { aro.position.copy(mancha.position); aro.position.y += .03; aro.scale.setScalar((c.alto || 2) * .8 * ent); }
     if (clip) mixer.setTime(((t - t0) * (c.vel || 1)) % Math.max(clip.duration, .01));
+    if (sec) {
+      let i = -1; sec.forEach((s, j) => { if (t >= s.ta) i = j; });
+      if (i < 0) i = 0;
+      const fundido = c.fundido ?? .18, w = i > 0 ? clamp((t - sec[i].ta) / fundido) : 1;
+      sec.forEach((s, j) => {
+        const peso = j === i ? w : j === i - 1 ? 1 - w : 0;
+        s.ac.setEffectiveWeight(peso);
+        const dur = Math.max(s.cl.duration, .01), lt = Math.max(0, t - s.ta) * s.vel;
+        s.ac.time = s.bucle ? lt % dur : Math.min(lt, dur - .001);
+      });
+      mixer.update(0);
+    }
+    const gk = golpeK(t);
+    if (c.golpes) {
+      obj.traverse(o => { if (o.isMesh) (Array.isArray(o.material) ? o.material : [o.material]).forEach(m => {
+        if (!m.userData.emi0) return;
+        m.emissive.copy(m.userData.emi0).lerp(new THREE.Color(c.golpeColor || '#ff5a3c'), gk);
+        m.emissiveIntensity = m.userData.emiK0 + gk * 1.2; }); });
+      // retroceso: se empuja hacia atrás de su frente (el modelo mira a +X local)
+      const atras = new THREE.Vector3(-1, 0, 0).applyAxisAngle(new THREE.Vector3(0, 1, 0), raiz.rotation.y);
+      raiz.position.addScaledVector(atras, gk * gk * altoFinal * .12);
+    }
     const op = claves(c.op, t, 1);
     obj.traverse(o => { if (o.isMesh) { const ms = Array.isArray(o.material) ? o.material : [o.material];
       ms.forEach(m => { if (op < .999 || m.userData.opOrig !== undefined) { if (m.userData.opOrig === undefined) m.userData.opOrig = m.opacity;
@@ -2084,17 +2183,28 @@ function capaZarpas(c) {
 // Plano con la imagen sobre un marco con canto (sombra real), que cae desde `alto` girando y ladeado, se asienta con un bote
 // y queda tumbado con su borde de arriba hacia el norte (giro 0 = de frente a la cámara por defecto). Para comparar tamaños.
 // c: imagen, u, v, ancho (6; el largo sale de la proporción), giro, t0, dur (.9), alto (8), dy (.3), borde, grueso (.08), op, ancla
+// 8-dic-2026 (el usuario: «cuando apilas varios íconos de cuero, telas… a la misma altura la textura se rompe, uno quiere
+// ponerse arriba del otro»): z-fighting entre láminas con el mismo dy. Cada lámina nueva sube un escalón (ESCALON_LAMINA)
+// sobre la anterior → la que se crea después queda ENCIMA, como una pila de cartas; la cara lleva polygonOffset y renderOrder.
+// Solo sube si se TOCA con otra ya puesta (círculos que se cruzan en el mapa): las sueltas se quedan en su dy.
+let _nLamina = 0;
+const _laminas = [], ESCALON_LAMINA = .05;
 async function capaLamina(c) {
   const tex = await new THREE.TextureLoader().loadAsync(c.imagen);
   tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 16;
   const ancho = c.ancho || 6, largo = ancho * tex.image.height / tex.image.width, gros = c.grueso || .08;
+  const kL = _nLamina++, xL = (c.u - .5) * MAPA, zL = (c.v - .5) * D, rL = Math.hypot(ancho, largo) * .55;
+  const piso = _laminas.filter(q => Math.hypot(q.x - xL, q.z - zL) < q.r + rL).reduce((m, q) => Math.max(m, q.nivel + 1), 0);
+  _laminas.push({ x: xL, z: zL, r: rL, nivel: piso });
+  const extra = piso * ESCALON_LAMINA;
   const g = new THREE.Group(); scene.add(g);
   const cara = new THREE.Mesh(new THREE.PlaneGeometry(ancho, largo).rotateX(-Math.PI / 2),
-    new THREE.MeshStandardMaterial({ map: tex, roughness: .85, metalness: 0 }));
-  cara.position.y = gros + .012; cara.receiveShadow = true;
+    new THREE.MeshStandardMaterial({ map: tex, roughness: .85, metalness: 0, polygonOffset: true,
+      polygonOffsetFactor: -2, polygonOffsetUnits: -4 }));
+  cara.position.y = gros + .02; cara.receiveShadow = true; cara.renderOrder = 2 + kL;
   const marco = new THREE.Mesh(new THREE.BoxGeometry(ancho * 1.05, gros, largo + ancho * .05),
     new THREE.MeshStandardMaterial({ color: c.borde || '#c9a24a', roughness: .5, metalness: .5 }));
-  marco.position.y = gros / 2; marco.castShadow = true; marco.receiveShadow = true;
+  marco.position.y = gros / 2; marco.castShadow = true; marco.receiveShadow = true; marco.renderOrder = 1 + kL;
   g.add(marco, cara);
   if (c.ancla) anclasDef[c.ancla] = () => g.position.clone().add(new THREE.Vector3(0, 1, 0));
   const t0 = c.t0 ?? 0, dur = c.dur || .9, alto = c.alto ?? 8, giro = (c.giro || 0) * Math.PI / 180;
@@ -2102,7 +2212,7 @@ async function capaLamina(c) {
     const op = claves(c.op, t, 1), vis = t >= t0 && op > .01; g.visible = vis; if (!vis) return;
     const s = clamp((t - t0) / dur), e = clamp((t - t0 - dur) / .35);
     const bote = t > t0 + dur ? Math.sin(e * Math.PI) * .25 * (1 - e) : 0;
-    g.position.copy(P(c.u, c.v, (c.dy ?? .3) + alto * (1 - s * s) + bote));       // cae acelerando
+    g.position.copy(P(c.u, c.v, (c.dy ?? .3) + extra + alto * (1 - s * s) + bote));   // cae acelerando (+ escalón de la pila)
     g.rotation.set((1 - s) * .55, giro + (1 - s) * 1.3, (1 - s) * -.25);
     for (const m of [cara.material, marco.material]) { m.transparent = op < .999; m.opacity = op; }
   });
@@ -9001,7 +9111,7 @@ function capaLacreT8(c) {
       else if (c.tipo === 'huellas') capaHuellas(c);
       else if (c.tipo === 'mirada') capaMirada(c);
       else if (c.tipo === 'ventisca') capaVentisca(c);
-      else if (c.tipo === 'arboles') capaArboles(c);
+      else if (c.tipo === 'arboles') { if (c.modelos) await capaArbolesJuego(c); else capaArboles(c); }
       else if (c.tipo === 'luces') capaLuces(c);
       else if (c.tipo === 'ruta') capaRuta(c);
       else if (c.tipo === 'niebla') capaNiebla(c);

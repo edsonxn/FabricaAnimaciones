@@ -11,4 +11,4 @@ for k in range(n):
 cols=3; rows=(n+cols-1)//cols
 S=Image.new("RGB",(640*cols,360*rows))
 for k,im in enumerate(ims): S.paste(im,((k%cols)*640,(k//cols)*360))
-S.save(f"videos/wow_oro_60/previews/atlas_{i}.jpg",quality=85)
+S.thumbnail((1400,1400)); S.save(f"videos/wow_oro_60/previews/atlas_{i}.jpg",quality=85)

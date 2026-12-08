@@ -88,6 +88,21 @@
    "score": null,
    "mapa": "mapas/cuna_invierno.jpg",
    "fuente": "Wowhead (zona)"
+  },
+  "peste_este": {
+   "rect": [
+    [
+     39349,
+     10627
+    ],
+    [
+     43219,
+     13207
+    ]
+   ],
+   "score": null,
+   "mapa": "mapas/peste_este.jpg",
+   "fuente": "zamimg 139 (encuadre Classic); rect derivado (ver cabecera de armar_peste.py)"
   }
  },
  "losas": {
@@ -164,6 +179,20 @@
      "mapa": "cuna_invierno",
      "px": 1576148,
      "en_su_mapa": 0.99
+    }
+   }
+  },
+  "peste_norte": {
+   "archivo": "atlas/papel/peste_norte_losas.jpg",
+   "tam": [
+    4096,
+    2304
+   ],
+   "zonas": {
+    "peste_este": {
+     "mapa": "peste_este",
+     "px": 467661,
+     "en_su_mapa": 0.976
     }
    }
   }

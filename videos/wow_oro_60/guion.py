@@ -63,11 +63,11 @@ VOZ = dict(motor="elevenlabs", voice_id=VOZ_REMY_ELEVEN, modelo="eleven_v4_turbo
            referencia=r"C:\chatterbox_voices\RemyOriginal_applio.wav")
 
 FONETICA = {}   # ElevenLabs: escritura normal
-CER_MAX_POR_FRASE = {   # 5-dic, falsas alarmas de Whisper revisadas a mano (nombres: Devilsaurios, Kaizerola, Frondavil, Dientepiedra, Zul'Mashar, Mossflayer, Jarien/Sothos, Scholomance, Riverglades, Sr. Periss, E'ko, Immol'thar/Tsu'zee, «1 de diciembre»)
-    'ung_1_3': 0.019, 'ung_2_0': 0.019, 'ung_2_1': 0.019, 'fer_1_0': 0.029, 'fer_2_1': 0.079, 'tue_1_1': 0.023, 'burla1_2': 0.02, 'cuna_1_0': 0.02, 'cuna_1_1': 0.018, 'cuna_1_2': 0.019, 'cuna_3_1': 0.018, 'cuna_3_3': 0.046, 'peste_1_2': 0.037, 'peste_1_4': 0.023, 'peste_2_1': 0.017, 'peste_2_2': 0.023, 'peste_2_3': 0.025, 'strat_1_3': 0.018, 'roca_1_1': 0.023, 'nofun_2_1': 0.039, 'nofun_2_2': 0.041, 'subasta_2_3': 0.057, 'nofun_2_0': 0.03,
+CER_MAX_POR_FRASE = {   # 5-dic, falsas alarmas de Whisper revisadas a mano (nombres: Demosaurios, Kaizerola, Frondavil, Dientepiedra, Zul'Mashar, Fustamusgo, Jarien/Sothos, Scholomance, Riverglades, Sr. Periss, E'ko, Immol'thar/Tsu'zee, «1 de diciembre»)
+    'ung_1_3': 0.019, 'ung_2_0': 0.019, 'ung_2_1': 0.019, 'fer_1_0': 0.029, 'fer_2_1': 0.079, 'tue_1_1': 0.023, 'burla1_2': 0.02, 'cuna_1_0': 0.02, 'cuna_1_1': 0.018, 'cuna_1_2': 0.019, 'cuna_3_1': 0.018, 'cuna_3_3': 0.046, 'peste_1_2': 0.037, 'peste_1_4': 0.023, 'peste_2_1': 0.017, 'peste_2_2': 0.023, 'peste_2_3': 0.025, 'strat_1_3': 0.018, 'roca_1_1': 0.023, 'nofun_2_1': 0.039, 'nofun_2_2': 0.041, 'subasta_2_3': 0.057, 'nofun_2_0': 0.03, 'subasta_1_1': 0.02,   # 8-dic: «Ascua Juju» (Whisper oye «Asco Ayuyu»)
 }
 TAIL_MAX_POR_FRASE = {   # 5-dic, el Profeta habla hasta el final de la toma; transcripciones completas revisadas a mano (ninguna corta la última palabra)
-    'ung_1_3': 0.59, 'ung_2_0': 0.51, 'ung_2_1': 0.69, 'fer_1_0': 0.85, 'fer_2_1': 0.58, 'tue_1_1': 0.4, 'burla1_2': 0.78, 'cuna_1_0': 0.66, 'cuna_1_1': 0.54, 'cuna_1_2': 0.71, 'cuna_3_1': 0.57, 'cuna_3_3': 0.83, 'peste_1_2': 0.79, 'peste_1_4': 0.58, 'peste_2_1': 0.71, 'peste_2_2': 0.76, 'peste_2_3': 0.8, 'strat_1_3': 0.62, 'roca_1_1': 0.72, 'nofun_2_1': 0.75, 'nofun_2_2': 0.44, 'subasta_2_3': 0.71, 'nofun_2_0': 0.7,
+    'ung_1_3': 0.62, 'ung_2_0': 0.51, 'ung_2_1': 0.69, 'fer_1_0': 0.85, 'fer_2_1': 0.58, 'tue_1_1': 0.4, 'burla1_2': 0.78, 'cuna_1_0': 0.66, 'cuna_1_1': 0.54, 'cuna_1_2': 0.71, 'cuna_3_1': 0.57, 'cuna_3_3': 0.83, 'peste_1_2': 0.88, 'peste_1_4': 0.61, 'peste_2_1': 0.76, 'peste_2_2': 0.76, 'peste_2_3': 0.8, 'strat_1_3': 0.62, 'roca_1_1': 0.72, 'nofun_2_1': 0.75, 'nofun_2_2': 0.48, 'subasta_2_3': 0.71, 'nofun_2_0': 0.7, 'subasta_1_1': 0.9,   # 8-dic, tomas nuevas revisadas: frase completa
 }
 
 SECUENCIA = dict(
@@ -107,8 +107,8 @@ ESCENAS = [
     ]},
     {"id": 'sil_2', "frases": [
         'Farmeo número dos, en el mismo desierto: los campamentos de tela rúnica. Aquí no vienes por la ropa, vienes por la tela, y se nota en cada bolsa.',
-        'En la Punta de Staghelm hay un grupo de cuatro Twilight Avenger y Twilight Master, de nivel cincuenta y ocho a sesenta. Unos siete de cada diez sueltan tela rúnica.',
-        'Y no muy lejos, el campamento de los Twilight Flamereaver: seis enemigos de nivel sesenta, la misma proporción de tela y casi tres de plata por muerte con lo que vendes.',
+        'En el primer campamento hay cuatro Vengadores y Maestros Crepusculares, de nivel cincuenta y ocho a sesenta. Unos siete de cada diez sueltan tela rúnica.',
+        'Y no muy lejos, el de los Flamatracadores Crepusculares: seis enemigos de nivel sesenta, la misma proporción de tela y casi tres de plata por muerte con lo que vendes.',
         'Los dos campamentos se hacen en círculo: limpias uno, cruzas al otro, y cuando vuelves ya están ahí otra vez, con la misma túnica y la misma mala suerte.',
         'Jorge Soler pidió una guía para farmearse la montura épica, y dijo que no estaría nada mal. Jorge, aquí está: mil doscientos de oro de grind, servidos en quince rutas.',
         'Gracias por pedirlo, Jorge, y por lo de buen video. El canal ya cumplió; ahora el que tiene que farmear la tela rúnica eres tú.',
@@ -139,9 +139,9 @@ ESCENAS = [
     # ---------- BLOQUE 2: UN'GORO ----------
     {"id": 'ung_1', "post": 2.0, "frases": [
         "Farmeo número cuatro: el cráter de Un'Goro, justo al noreste de Silithus y al oeste de Tanaris. Una selva hundida, con un volcán en medio y la fauna menos amable de Kalimdor.",
-        'Aquí vienes por los devilsaurios: élites de nivel cincuenta y cuatro a cincuenta y seis que patrullan el cráter como si el lugar fuera suyo. Y la verdad, lo es.',
-        'Con desuello de doscientos setenta sacas Cuero de devilsaurio. En el juego original, unos treinta por hora, que vendidos rondaban los cinco de oro.',
-        'La ruta es un círculo grande alrededor del volcán: los devilsaurios caminan, tú los sigues, y cuando uno cae, lo desuellas antes de que aparezca su primo.',
+        'Aquí vienes por los demosaurios: élites de nivel cincuenta y cuatro a cincuenta y seis que patrullan el cráter como si el lugar fuera suyo. Y la verdad, lo es.',
+        'Con desuello de doscientos setenta sacas Cuero de demosaurio. En el juego original, unos treinta por hora, que vendidos rondaban los cinco de oro.',
+        'La ruta es un círculo grande alrededor del volcán: los demosaurios caminan, tú los sigues, y cuando uno cae, lo desuellas antes de que aparezca su primo.',
         'Y no, no son fáciles. Son élites, pegan como carretas, y con el veinte por ciento extra de daño del mundo exterior, un descuido es una visita al ángel de los espíritus.',
         'Para vender y reparar tienes el refugio del norte del cráter, pegado a la pared de roca, y un vuelo para salir cuando las bolsas pidan clemencia.',
     ]},
@@ -180,7 +180,7 @@ ESCENAS = [
     # ---------- CRÍTICA 1 ----------
     {"id": 'burla1', "frases": [
         'Españoleitor T mil escribió para decir que cree que soy una IA, que siempre saco un comentario que no me gusta para burlarme, y luego pongo dos favorables para dar las gracias.',
-        'Es una teoría seria. Tan seria que no cupo entera en un comentario, y la escribió después de verse el video justo hasta la parte que dice que le molesta.',
+        'Es una teoría seria. Tan seria que la escribió a media reproducción, justo al llegar a la parte que le molestaba, sin terminar el video.',
         '[deadpan] Y aquí estás, Españoleitor, en el lugar exacto que describiste: el comentario elegido para la burla. Lo bueno de tu teoría es que se cumple sola.',
         'Para compensar, hoy van cinco agradecimientos y no dos. Si sigues contando con esa dedicación, a lo mejor tu próximo párrafo ya es de felicitación.',
     ]},
@@ -200,8 +200,8 @@ ESCENAS = [
         'Gracias por la suscripción, Javi. Cuando llegues aquí, los sables de escarcha te esperan, y ellos no traen saco de dormir.',
     ]},
     {"id": 'cuna_3', "post": 2.0, "frases": [
-        'Farmeo número ocho, en la misma nieve: los furbolgs Winterfall. Sueltan Winterfall Firewater y Winterfall E\'ko, dos cosas que los grupos de banda suelen buscar.',
-        'Hace unas semanas, en la subasta, la Firewater se pedía a poco menos de un oro y el E\'ko a menos de medio. Con las bandas del nueve encima, mira el precio antes de vender.',
+        'Farmeo número ocho, en la misma nieve: los furbolgs Nevada. Sueltan Aguardiente Nevada y E\'ko Nevada, dos cosas que los grupos de banda suelen buscar.',
+        'Hace unas semanas, en la subasta, el Aguardiente se pedía a poco menos de un oro y el E\'ko a menos de medio. Con las bandas del nueve encima, mira el precio antes de vender.',
         'Los poblados de furbolgs están repartidos por la zona; la ruta es ir de uno a otro y volver a Vista Eterna a vender, como un cartero con garrote.',
         'Farmeo número nueve, sin salir del pueblo: las profesiones. En Vista Eterna, Qia o Evie Whirlbrew venden el patrón de la Tela lunar; necesitas Costura doscientos treinta.',
         'Con dos Telas viles haces una Tela lunar. La espera entre una y otra era de cuatro días en el juego original; en Forever todavía no está confirmada.',
@@ -217,13 +217,13 @@ ESCENAS = [
     {"id": 'peste_1', "post": 2.0, "frases": [
         'Ahora cruzamos el mar. Las Tierras de la Peste del Este están en la esquina noreste de los Reinos del Este, por encima de las Tierras del Interior.',
         'Desde Kalimdor tomas el barco o el zepelín de tu facción hacia los Reinos del Este, y luego vuelas hasta la Capilla de la Esperanza de la Luz, donde se vende y se repara.',
-        "Farmeo número diez: el campamento de Zul'Mashar, un poblado trol al norte de la zona, con Mossflayer Shadowhunter y Mossflayer Cannibal de nivel cincuenta y siete a cincuenta y nueve.",
+        "Farmeo número diez: el campamento de Zul'Mashar, un poblado trol al norte de la zona, con Cazasombras y Caníbales Fustamusgo de nivel cincuenta y siete a cincuenta y nueve.",
         'Son ocho enemigos, unos siete de cada diez sueltan tela rúnica, y cada muerte deja casi tres de plata con el vendedor. Ocho trols, una vuelta, y otra vez.',
-        "Y no te acerques todavía a Tyr's Hand, al sureste. Ese lugar tiene fama de punto de oro, y en un rato vas a ver por qué la fama no paga.",
+        "Y no te acerques todavía a la Mano de Tyr, al sureste. Ese lugar tiene fama de punto de oro, y en un rato vas a ver por qué la fama no paga.",
     ]},
     {"id": 'peste_2', "frases": [
         'Farmeo número once: el cuero basto de esta zona, con desuello de doscientos setenta y cinco. Bestias de nivel cincuenta y cinco a cincuenta y ocho que tengan cuatro patas y mal aliento.',
-        'En el juego original, aquí y en Silithus salían casi cincuenta Cueros bastos y unas tres Pieles bastas por hora. Rondaba los trece de oro: el mejor desuello de toda la lista.',
+        'En el juego original, aquí y en Silithus salían casi cincuenta Cueros bastos y unos tres Pellejos bastos por hora. Rondaba los trece de oro: el mejor desuello de toda la lista.',
         'The Blumer nos dijo que, subiendo de nivel, ya hacía varios de estos métodos sin haber visto el video, y que va por buen camino.',
         'Pues eso tiene nombre, amigo: hacer lo correcto sin saberlo. Ahora que ya lo sabes, por lo menos nadie te puede acusar de tener suerte.',
     ]},
@@ -231,8 +231,8 @@ ESCENAS = [
     # ---------- BLOQUE 6: STRATHOLME (Remy) ----------
     {"id": 'strat_1', "post": 2.0, "frases": [
         'Al norte de las Tierras de la Peste del Este está Stratholme, la ciudad que Arthas purgó. Hoy es mazmorra, y tiene dos mitades: el lado vivo y el lado muerto.',
-        'Farmeo número doce: los Orbes Justos del lado vivo, en grupo de cinco, contra la Cruzada Escarlata de nivel cincuenta y siete a sesenta.',
-        'En el juego original, una vuelta por hora daba algo más de un Orbe Justo y unos diecisiete telas rúnicas. Unos cuatro de oro la hora. Modesto, pero con jefes.',
+        'Farmeo número doce: los Orbes rectos del lado vivo, en grupo de cinco, contra la Cruzada Escarlata de nivel cincuenta y siete a sesenta.',
+        'En el juego original, una vuelta por hora daba algo más de un Orbe recto y unas diecisiete telas rúnicas. Unos cuatro de oro la hora. Modesto, pero con jefes.',
         'Y aquí hay novedad del primero de diciembre: el botín de Jarien y Sothos ahora va al grupo. Antes se lo quedaba el que abría el cofre, que casualmente siempre era el pícaro.',
         'También se corrigieron Timmy y Ramstein, que no volvían a aparecer. Y recuerda el tope: cinco entradas por hora, que antes eran diez.',
         'Para llegar, sales de la Capilla, subes hacia el norte hasta las puertas de la ciudad, y para reparar, de vuelta a la Capilla. Stratholme no tiene herrero amable.',
@@ -246,8 +246,8 @@ ESCENAS = [
 
     # ---------- BLOQUE 7: TIERRAS DE LA PESTE DEL OESTE ----------
     {"id": 'oeste_1', "post": 2.0, "frases": [
-        'Las Tierras de la Peste del Oeste están justo al lado, entre Tirisfal y las Tierras de la Peste del Este: campos podridos, granjas vacías, y al norte, Hearthglen.',
-        'Farmeo número trece: en Hearthglen trabajan los obreros de la Cruzada Escarlata, de nivel cincuenta y cinco a cincuenta y siete. Son trece, y están todos juntos.',
+        'Las Tierras de la Peste del Oeste están justo al lado, entre Tirisfal y las Tierras de la Peste del Este: campos podridos, granjas vacías, y al norte, Vega del Amparo.',
+        'Farmeo número trece: en Vega del Amparo trabajan los obreros de la Cruzada Escarlata, de nivel cincuenta y cinco a cincuenta y siete. Son trece, y están todos juntos.',
         'Uno de cada tres suelta tela rúnica, y cada muerte deja unas tres de plata con el vendedor. Lo bueno no es lo que suelta cada uno: es que están todos amontonados.',
         'La ruta es un recorrido por el pueblo, de taller en taller, y cuando terminas, el primero ya volvió a su puesto. Nadie les paga horas extra, pero ahí siguen.',
         'Para vender y reparar, vuelves al campamento de tu facción en la zona o vuelas a una capital. Y con eso cerramos el norte: toca bajar hacia el fuego.',
@@ -267,22 +267,21 @@ ESCENAS = [
         'Farmeo número quince: las mazmorras completas. Y la Montaña Roca Negra, justo al norte de las Estepas, tiene dos: la Cumbre de Roca Negra y las Profundidades de Roca Negra.',
         'En el juego original, la Cumbre daba unos nueve de oro por hora y las Profundidades unos seis. Stratholme rondaba los ocho, Scholomance los siete, y La Masacre, arriba de todas, unos doce.',
         'Todas en grupo de cinco, y con el tope de cinco entradas por hora. Así que la mazmorra ideal no es la que más paga por vuelta, sino la que tu grupo termina sin morir.',
-        'Y aquí vuelve el ajuste del primero de diciembre: más daño enemigo, más tiempo por vuelta, menos oro por hora. Nada de eso está medido todavía en Forever.',
         'Y desde la montaña, el mapa se cierra: recorrimos Kalimdor de Silithus a Cuna del Invierno, y los Reinos del Este de la Peste a las Estepas.',
     ]},
 
     # ---------- LO QUE NO FUNCIONA (Remy) ----------
     {"id": 'nofun_1', "frases": [
         'Y ahora, lo que NO funciona. Porque por cada farmeo bueno hay tres que suenan bien en el chat y luego pagan en calderilla.',
-        "Primero, Tyr's Hand. Tiene fama de punto de oro, y en el juego original daba alrededor de un oro la hora con el vendedor. Un oro. Por hora. En grupo de cinco.",
+        "Primero, la Mano de Tyr. Tiene fama de punto de oro, y en el juego original daba alrededor de un oro la hora con el vendedor. Un oro. Por hora. En grupo de cinco.",
         '[amused] Las fórmulas de encantamiento que tanto se mencionan caen una vez cada setenta y cinco horas, o cada ciento treinta. Si te sale una, enmárcala.',
         'Segundo, el tributo del Rey Gordok en La Masacre Norte, solo por el tributo: menos de ocho de plata la hora en el juego original. Eso no paga ni la reparación del tanque.',
-        'Tercero, los elementales de Silithus: Esencia de aire y Aliento de viento por poco más de un oro la hora. Los Cyclone Warriors del centro de la zona, menos de uno. Pelear contra el viento, literalmente.',
+        'Tercero, los elementales de Silithus: Esencia de aire y Aliento de viento por poco más de un oro la hora. Los Guerreros ciclónicos del centro de la zona, menos de uno. Pelear contra el viento, literalmente.',
     ]},
     {"id": 'nofun_2', "frases": [
-        'Y cuarto, la Wildvine: hace poco se pedía a dos de plata en la subasta. Dos. De plata. No la recojas ni por lástima.',
+        'Y cuarto, el Atriplex salvaje: hace poco se pedía a dos de plata en la subasta. Dos. De plata. No la recojas ni por lástima.',
         'Y hablando de cosas que no funcionan: Sr Periss pasó por el último video y dejó su análisis completo. Dos palabras, vaya farmeos, y una risa.',
-        'Gracias por la reseña, Sr Periss. Es la única del canal que se lee más rápido que un farmeo de Wildvine, y rinde exactamente lo mismo.',
+        'Gracias por la reseña, Sr Periss. Es la única del canal que se lee más rápido que un farmeo de Atriplex salvaje, y rinde exactamente lo mismo.',
         'Rukiv, en cambio, sí vino con números. Dice que nuestra cifra de pesca estaba inflada, y que él, con la maestría, saca hasta dieciséis cofres de mitril y diez peces hinchados por hora.',
         'Según sus cuentas, eso son entre catorce y veinte de oro la hora, entre vendedor y subasta. Rukiv, puede que tengas razón: tú lo mediste con caña, y nosotros con optimismo.',
         '[amused] Así que la cifra buena es la tuya. Y aun así, catorce de oro la hora sentado junto al agua le gana a la mitad de esta lista. Ironías del oficio.',
@@ -291,15 +290,15 @@ ESCENAS = [
     # ---------- SUBASTA Y CONSUMIBLES PARA LAS BANDAS DEL 9-DIC ----------
     {"id": 'subasta_1', "frases": [
         'Y ahora, el oro que se gana sin salir de la ciudad: vender lo que las bandas del nueve de diciembre van a pedir.',
-        'Para la Guarida de Onyxia, todo lo que tenga resistencia al fuego: el Flask of Chromatic Resistance, veinticinco a todas las resistencias durante dos horas, y el Juju Ember, quince de fuego por diez minutos.',
-        'Y la Poción de protección contra el fuego mayor, que absorbe entre mil novecientos cincuenta y tres mil doscientos cincuenta de daño de fuego durante dos minutos. Onyxia respira, tú bebes.',
+        'Para la Guarida de Onyxia, todo lo que tenga resistencia al fuego: el Frasco de resistencia cromática, veinticinco a todas las resistencias durante dos horas, y el Ascua Juju, quince de fuego por diez minutos.',
+        'Y la Poción de protección contra el fuego superior, que absorbe entre mil novecientos cincuenta y tres mil doscientos cincuenta de daño de fuego durante dos minutos. Onyxia respira, tú bebes.',
         'Para las Cavernas del Túmulo y la Cima Hyjal, los frascos Naturales: treinta de aguante extra y un pequeño bonus dentro de esas zonas.',
-        'Se hacen con Loto de la muerte, un Vial imbuido y una hierba, Demonsage o Marefoil.',
+        'Se hacen con un Vial imbuido y con hierbas que solo existen en Forever.',
         'El problema: todavía no se sabe dónde se aprenden las recetas de los frascos Naturales. Así que el negocio seguro no es el frasco, son sus ingredientes.',
     ]},
     {"id": 'subasta_2', "frases": [
-        'Los materiales de elixires: hace unas tres semanas, en la subasta se pedía la Winterfall Firewater a poco menos de un oro, el Ghost Mushroom a menos de medio, y la Gromsblood a un cuarto.',
-        'Y la Sandworm Meat, de los Dredge Strikers y los Dredge Crushers de Silithus, a un cuarto de oro. Si ya estás en el desierto, no la dejes en el suelo.',
+        'Los materiales de elixires: hace unas tres semanas, en la subasta se pedía el Champiñón fantasma a menos de medio oro, y la Gromsanguina a un cuarto.',
+        'Y la Carne de gusano de arena, de los Asediadores y los Trituradores deslizantes de Silithus, a un cuarto de oro. Si ya estás en el desierto, no la dejes en el suelo.',
         'Ojo: esos precios son viejos, y eran lo que se pedía, no lo que se vendía. Antes del nueve, abre la subasta y míralo tú mismo.',
         'Y si algo escaso se dispara, recuerda que Mister Graphed, en Puerto Pólvora de Riverglades, vende algunos materiales a precio fijo. Ese precio es el techo de lo que alguien te va a pagar.',
     ]},

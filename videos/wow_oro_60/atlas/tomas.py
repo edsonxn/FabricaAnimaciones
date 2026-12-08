@@ -23,6 +23,7 @@ W_, H_ = 1920, 1080
 
 TL = json.load(open(os.path.join(V, "timeline.json"), encoding="utf-8"))
 FR = {f["key"]: f for e in TL["escenas"] for f in e["frases"]}
+ESC = {e["id"]: (e["inicio"] if "inicio" in e else e["t0"], e["fin"] if "fin" in e else e["t1"]) for e in TL["escenas"]}   # 8-dic: bordes de toma = bordes de escena (no a mano)
 RECTS = json.load(open(os.path.join(V, "mapas", "_rects.json"), encoding="utf-8"))
 RZM = json.load(open(os.path.join(AQUI, "papel", "rects_zona_m.json"), encoding="utf-8"))
 
@@ -201,7 +202,7 @@ def icono_grande(nombre, lado=256):
 #    al papel y la toma acaba en el mapa original opaco.
 SR = "sur_kalimdor"
 D_S = 100 * 2304 / 4096                     # fondo del papel sur_kalimdor (4096x2304) en unidades del kit
-g0, g1 = 85.0, 167.5
+g0, g1 = ESC["sil_1"][0], ESC["sil_1"][1]
 (MX0, MY0), (MX1, MY1) = RZM["zonas"]["silithus"]["rect"]       # mapa M de Silithus en el lienzo (armar_sur.py)
 (SX0, SY0), (SX1, SY1) = RECTS[SR]["rect"]
 
@@ -438,7 +439,7 @@ GRUNT = WX + "/npc/grunt.glb"
 #  «beta de Forever… una sola vez» → ★ el sello de «desollado» se estampa UNA vez; el segundo intento rebota en rojo y se apaga
 #  «bolsas… vuelves al norte… vendes, reparas» → bolsas llenas, flecha de vuelo al Fuerte, sello oro, faroles
 #  «lo que sigue está justo encima, en un cráter» → ★ la flecha sale hacia Un'Goro (arriba a la derecha) y su losa sube con GLOW verde
-S0, S1 = 240.0, 305.0
+S0, S1 = ESC["sil_3"][0], ESC["sil_3"][1]
 HUECOS = {"sil_1": HUECOS["sil_1"]}
 
 
@@ -637,7 +638,7 @@ HUECOS["sil_3"] = [[round(tDsl - .6, 2), round(tHor + .1, 2), "desollando escorp
 #  HUECO 2 (pelea y desuello) · «pegan como carretas / veinte por ciento extra» → ★ aro «+20 % DAÑO» rojo que late
 #  «ángel de los espíritus» → luz azul que sube del suelo · «refugio del norte pegado a la pared de roca» → faroles, sello oro y
 #    línea marrón de la pared · «un vuelo para salir» → flecha de vuelo y bolsa.
-UN0, UN1 = 397.5, 470.0
+UN0, UN1 = ESC["ung_1"][0], ESC["ung_1"][1]
 UV = W
 (UX0, UY0), (UX1, UY1) = RZM["zonas"]["ungoro"]["rect"]
 
@@ -650,7 +651,7 @@ def MU(fu, fv):
 tFa4, tCr4, tNE, tSi4, tOe, tTa = (UV("ung_1_0", "Farmeo"), UV("ung_1_0", "crater"), UV("ung_1_0", "noreste"), UV("ung_1_0", "Silithus"),
                                    UV("ung_1_0", "oeste"), UV("ung_1_0", "Tanaris"))
 tSel, tVol, tFau = UV("ung_1_0", "selva"), UV("ung_1_0", "volcan"), UV("ung_1_0", "fauna")
-tDev, tCin, tPat, tSuyo = UV("ung_1_1", "devilsaurios"), UV("ung_1_1", "cincuenta"), UV("ung_1_1", "patrullan"), UV("ung_1_1", "suyo")
+tDev, tCin, tPat, tSuyo = UV("ung_1_1", "demosaurios"), UV("ung_1_1", "cincuenta"), UV("ung_1_1", "patrullan"), UV("ung_1_1", "suyo")
 tDs4, t270, tCue4, tTre4, tCin4 = (UV("ung_1_2", "desuello"), UV("ung_1_2", "doscientos"), UV("ung_1_2", "Cuero"),
                                    UV("ung_1_2", "treinta"), UV("ung_1_2", "cinco"))
 tRu4, tCi4, tCam, tSig4, tCae, tDes4, tPri = (UV("ung_1_3", "ruta"), UV("ung_1_3", "circulo"), UV("ung_1_3", "caminan"),
@@ -711,7 +712,7 @@ for k in range(3):
                      semilla=500 + k,
                      **({"estrella": "«devilsaurios… patrullan» → 3 devilsaurios del juego se despliegan del mapa en el círculo del volcán"} if k == 0 else {})))
 c4 += DEVS
-c4.append(LET(tCin - .1, tSuyo + .3, VOLC, "ELITES 54 - 56", sub="devilsaurios", dy=7.6, px=30))
+c4.append(LET(tCin - .1, tSuyo + .3, VOLC, "ÉLITES 54 - 56", sub="demosaurios", dy=7.6, px=30))
 c4.append(dict(tipo="sello", u=VOLC[0], v=VOLC[1], radio=10.5, color=ROJO, t0=tSuyo - .15, dur=.7, gira=2, semilla=71,
                op=[[tSuyo - .2, 0], [tSuyo - .15, 1], [tDs4, 1], [tDs4 + .7, 0]]))
 # «Cuero de devilsaurio… treinta por hora… cinco de oro»
@@ -722,7 +723,7 @@ for j in range(4):
     c4 += [dict(tipo="lamina", imagen=icono_grande("inv_misc_leatherscrap_08"), u=PIL4[0], v=PIL4[1], ancho=1.8, giro=j * 7 - 10,
                 t0=tCue4 - .15 + j * .22, dur=.5, alto=1.1 + j * .55, dy=.2, borde="#c9a24a", op=[[tCin4 + .9, 1], [tCin4 + 1.6, 0]]),
            polvo(tCue4 - .15 + j * .22, .3, u=PIL4[0], v=PIL4[1], radio=.008, n=8, trozos=0, tam=.5, vel=.5, sube=.4, semilla=360 + j)]
-c4 += [LET(tTre4 - .05, tCin4 + 1.3, PIL4, "x 30 / h", sub="Cuero de devilsaurio", dy=5.0),
+c4 += [LET(tTre4 - .05, tCin4 + 1.3, PIL4, "x 30 / h", sub="Cuero de demosaurio", dy=5.0),
        dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_02"), u=off(PIL4, 6, 0)[0], v=off(PIL4, 6, 0)[1], ancho=2.0, giro=0,
             t0=tCin4 - .3, dur=.6, alto=2.2, dy=.25, borde="#c9a24a", op=[[tRu4 - .1, 1], [tRu4 + .6, 0]]),
        LET(tCin4 - .1, tRu4 + .3, off(PIL4, 6, 0), "~5 de oro / h", sub="estimación, juego original", dy=5.6, px=28)]
@@ -823,7 +824,7 @@ json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="ut
 #  «vuelas al puesto de tu facción en Feralas» → dos vuelos: Mojache (Horda, rojo) y Plumaluna (Alianza, azul) · «caminas hasta las ruinas»
 #    → las dos rutas se trazan hacia La Masacre y el grunt camina la de la Horda · HUECO 2 (entrada a las ruinas)
 #  «tope de cinco mazmorras por hora» → cinco sellos en fila «5 / h» · «cada reinicio cuenta» → La Masacre late; la cámara sale al papel.
-FR0, FR1 = 502.5, 572.0
+FR0, FR1 = ESC["fer_1"][0], ESC["fer_1"][1] - .5
 (FX0, FY0), (FX1, FY1) = RZM["zonas"]["feralas"]["rect"]
 (OX0, OY0), (OX1, OY1) = RECTS["oeste_kalimdor"]["rect"]
 
@@ -1026,7 +1027,7 @@ json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="ut
 #  «Bolsa Undermine… pepita, gema, collar, anillo» → la bolsa del juego se abre y suelta sus 4 objetos (íconos reales) uno por uno
 #  «todo se vende, una vez por semana» → monedas y un calendario de 7 puntos que se enciende uno · ★ «el reinicio semanal se la lleva» →
 #    el pergamino de Pix se rompe en ceniza roja y Pix se da la vuelta sin despedirse.
-TU0, TU1 = 617.0, 689.0
+TU0, TU1 = ESC["tue_1"][0] - .5, ESC["tue_1"][1] - 1.0
 MS = "mundo_sur"
 (MSX0, MSY0), (MSX1, MSY1) = RECTS[MS]["rect"]
 
@@ -1244,7 +1245,7 @@ json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="ut
 #  «osos… cuero de oso de guerra… ~7 de oro/h, sin medir en Forever» → mismas láminas con cifras más bajas; sello «SIN MEDIR»
 #  ★ «vuelta larga por los valles nevados… desollando… vuelves al pueblo cada vez que se llenan las bolsas» → ruta que rodea Vista Eterna
 #    mientras la cámara ORBITA una vuelta entera; en cada parada se desuella una pieza de cuero y la bolsa del pueblo va llenándose
-CU0, CU1 = 735.0, 804.5
+CU0, CU1 = ESC["cuna_1"][0], ESC["cuna_1"][1] - .5
 (CX0, CY0), (CX1, CY1) = RZM["zonas"]["cuna_invierno"]["rect"]
 (PX0, PY0), (PX1, PY1) = RECTS["cuna_norte"]["rect"]
 
@@ -1474,13 +1475,13 @@ json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="ut
 #  «Farmeo 9… sin salir del pueblo» → la cámara entra a Vista Eterna · «Qia o Evie Whirlbrew» → las dos goblins se despliegan de pie
 #    (cada una en su sitio) · «patrón de Tela lunar… Costura 230» → tooltip del juego + lámina de la Tela lunar
 #  [890,7-902,5 lo tapa el MG LUNAR: debajo, 2 Telas viles → 1 Tela lunar, cuatro marcas de día y «sin confirmar»] → sale al papel
-Q0, Q1 = 840.0, 905.0
+Q0, Q1 = ESC["cuna_3"][0], ESC["cuna_3"][1]
 a_farm, a_misma, a_nieve, a_furb, a_wint, a_suel, a_fw, a_eko, a_grup, a_banda, a_busc = (
-    W("cuna_3_0", "Farmeo"), W("cuna_3_0", "misma"), W("cuna_3_0", "nieve"), W("cuna_3_0", "furbolgs"), W("cuna_3_0", "Winterfall"),
-    W("cuna_3_0", "Sueltan"), W("cuna_3_0", "Firewater"), W("cuna_3_0", "E'ko"), W("cuna_3_0", "grupos"), W("cuna_3_0", "banda"),
+    W("cuna_3_0", "Farmeo"), W("cuna_3_0", "misma"), W("cuna_3_0", "nieve"), W("cuna_3_0", "furbolgs"), W("cuna_3_0", "Nevada"),
+    W("cuna_3_0", "Sueltan"), W("cuna_3_0", "Aguardiente"), W("cuna_3_0", "E'ko"), W("cuna_3_0", "grupos"), W("cuna_3_0", "banda"),
     W("cuna_3_0", "buscar"))
 b_sub, b_fw, b_oro, b_eko, b_med, b_bandas, b_mira, b_precio, b_vender = (
-    W("cuna_3_1", "subasta"), W("cuna_3_1", "Firewater"), W("cuna_3_1", "oro"), W("cuna_3_1", "E'ko"), W("cuna_3_1", "medio"),
+    W("cuna_3_1", "subasta"), W("cuna_3_1", "Aguardiente"), W("cuna_3_1", "oro"), W("cuna_3_1", "E'ko"), W("cuna_3_1", "medio"),
     W("cuna_3_1", "bandas"), W("cuna_3_1", "mira"), W("cuna_3_1", "precio"), W("cuna_3_1", "vender"))
 c_pob, c_rep, c_ruta, c_uno, c_otro, c_volv, c_vista, c_vend, c_cart, c_garr = (
     W("cuna_3_2", "poblados"), W("cuna_3_2", "repartidos"), W("cuna_3_2", "ruta"), W("cuna_3_2", "uno"), W("cuna_3_2", "otro"),
@@ -1499,7 +1500,7 @@ losaQ, POLQ = ZONA("cuna_norte", "cuna_invierno", [(Q0 + .3, Q1 - 1.6)], puntos=
 PO, PS, PW, VE3 = (adentro(POLQ, p) for p in (PO0, PS0, PW0, VE30))
 losaQ[0].update(brillo="#9fd8ff", brilloAncho=2.4)
 HIELO, LUNA, VERDE_F = "#bfe6ff", "#d8ccff", "#9fe07a"
-POBS = [("FROSTFIRE", PO), ("CAMPAMENTO", PS), ("POBLADO WINTERFALL", PW)]
+POBS = [("FROSTFIRE", PO), ("CAMPAMENTO", PS), ("POBLADO NEVADA", PW)]
 
 qq = [PAPEL("cuna_norte")] + losaQ
 # «la misma nieve» (esta vez solo cae sobre la losa: la cámara baja la ve de lado, en vez de la cortina de cuna_1)
@@ -1512,17 +1513,17 @@ for k, (nom, p) in enumerate(POBS):
     qq += [dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/shaman.png", u=p[0], v=p[1], alto=3.0, t0=t, t1=d_salir + .1,
                 elev=[[t, 0], [t + .55, 1], [d_farm + .6, 1], [d_salir, 0]], sale=[[t, 0], [t + .7, .6]], hunde=.18, op=[[t, 1], [d_farm + .8, 1], [d_salir, 0]], dy=.03, semilla=840 + k),
            dict(tipo="nova", u=p[0], v=p[1], radio=3.2, t0=t, t1=t + 1.0, cada=2.0, color=HIELO, intensidad=20)]
-qq += [LET(a_wint - .1, a_suel + 1.0, off(PW, 0, 0), "FURBOLGS WINTERFALL", dy=6.2, px=30)]
+qq += [LET(a_wint - .1, a_suel + 1.0, off(PW, 0, 0), "FURBOLGS NEVADA", dy=6.2, px=30)]
 # «Sueltan Firewater y E'ko»: brillo de botín en el poblado Winterfall y las dos láminas con su nombre
 BOT = off(PW, -2.4, 2.2)
 L_FW, L_EKO = off(PW, -3.6, -3.0), off(PW, 3.0, -3.4)
 qq += [dict(tipo="botin_t2c", u=BOT[0], v=BOT[1], t0=a_suel - .1, t1=b_sub, tam=.4, motas=12, semilla=88),
        dict(tipo="lamina", imagen=icono_grande("inv_potion_92"), u=L_FW[0], v=L_FW[1], ancho=1.9, giro=-6, t0=a_fw - .1, dur=.5,
             alto=3.0, dy=.2, borde="#c9a24a", op=[[a_fw - .15, 0], [a_fw, 1], [b_oro + .4, 1], [b_oro + 1.0, 0]]),
-       LET(a_fw - .1, a_eko - .2, L_FW, "FIREWATER", sub="Winterfall", dy=5.4, px=26),
+       LET(a_fw - .1, a_eko - .2, L_FW, "AGUARDIENTE", sub="Nevada", dy=5.4, px=26),
        dict(tipo="lamina", imagen=icono_grande("inv_stone_01"), u=L_EKO[0], v=L_EKO[1], ancho=1.9, giro=6, t0=a_eko - .1, dur=.5,
             alto=3.0, dy=.2, borde="#c9a24a", op=[[a_eko - .15, 0], [a_eko, 1], [b_med + .4, 1], [b_med + 1.0, 0]]),
-       LET(a_eko - .1, a_grup + .2, L_EKO, "E'KO", sub="Winterfall", dy=5.4, px=26)]
+       LET(a_eko - .1, a_grup + .2, L_EKO, "E'KO", sub="Nevada", dy=5.4, px=26)]
 # «grupos de banda las buscan»: fila de peones que marcha por el camino hasta el poblado Winterfall
 CAM_B = [off(VE3, -3.0, 6.0), off(VE3, 1.0, 4.0), off(PW, -2.0, 3.0), off(PW, -.6, 1.2)]
 qq += [dict(tipo="peones", ruta=CAM_B, n=5, sep=1.1, alto=1.3, t0=a_grup - .1, marcha=[[a_grup - Q0, 0], [b_sub + 1.2 - Q0, 1]],
@@ -1533,10 +1534,10 @@ SUB = off(VE3, 0, -3.6)
 qq += [dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_02"), u=SUB[0], v=SUB[1], ancho=2.0, giro=0, t0=b_sub - .1, dur=.6, alto=2.6, dy=.25,
             borde="#c9a24a", op=[[b_sub - .15, 0], [b_sub, 1], [b_vender + .6, 1], [b_vender + 1.2, 0]]),
        LET(b_sub - .1, b_oro - .2, SUB, "SUBASTA", dy=5.4, px=28),
-       LET(b_oro - .1, b_eko - .2, L_FW, "< 1 ORO", sub="Firewater", dy=5.6, px=30),
+       LET(b_oro - .1, b_eko - .2, L_FW, "< 1 ORO", sub="Aguardiente", dy=5.6, px=30),
        LET(b_eko - .1, b_bandas - .2, L_EKO, "< ½ ORO", sub="E'ko", dy=5.6, px=30),
        dict(tipo="nova", u=CAM_B[2][0], v=CAM_B[2][1], radio=3.0, t0=b_bandas - .1, t1=b_bandas + 1.0, cada=2.0, color=ORO, intensidad=18),
-       dict(tipo="tooltip", u=SUB[0], v=SUB[1], dy=2.8, alto=2.6, titulo="Winterfall Firewater",
+       dict(tipo="tooltip", u=SUB[0], v=SUB[1], dy=2.8, alto=2.6, titulo="Aguardiente Nevada",
             lineas=[["Precio en subasta: varía", "#ffffff"], ["Míralo antes de vender", "#ffd100"]], tacha=-1,
             t0=b_mira - .1, t=b_vender, t1=c_pob - .2),
        dict(tipo="nova", u=SUB[0], v=SUB[1], radio=3.0, t0=b_vender - .1, t1=b_vender + .9, cada=2.0, color=ORO, intensidad=22)]
@@ -1553,7 +1554,7 @@ TR, DR = c_ruta - .1, c_vista - c_ruta + .2
 qq += [dict(tipo="ruta", ruta=RUTA_C, t0=TR, dur=DR, color="#ffe9b0", borde="#3a2410", ancho=.22, guion=.55, hueco=.4, dy=.12, estrella=True,
             op=[[TR - .05, 1], [d_salir, 1], [d_salir + .8, 0]]),
        LET(c_ruta - .1, c_otro + .4, RUTA_C[1], "LA RUTA", sub="de poblado en poblado", dy=4.4, px=26)]
-PARA = [("Frostfire", PO, c_ruta + .05), ("Campamento", PS, c_uno + .05), ("Poblado Winterfall", PW, c_otro + .25)]
+PARA = [("Frostfire", PO, c_ruta + .05), ("Campamento", PS, c_uno + .05), ("Poblado Nevada", PW, c_otro + .25)]
 for k, (nom, p, t) in enumerate(PARA):
     qq += [dict(tipo="carta_cae_f", u=p[0] + .012, v=p[1] + .03, t0=t, dur=.6, alto=4.5, tam=1.1, giro=-12 + 12 * k, para=nom,
                 sub="reparto de botín", semilla=170 + k, t1=d_salir, dy=.1, estrella=True)]
@@ -1665,7 +1666,7 @@ json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="ut
 #    «fama de punto de oro» → halo dorado y monedas · «la fama no paga» → el halo se apaga a gris y las monedas caen
 # Posiciones APROXIMADAS: Zul'Mashar, Capilla y Tyr's Hand medidas a ojo sobre los íconos del mapa M de la losa (Capilla sin
 # rótulo en ese mapa); Tierras del Interior, Tirisfal y la costa de Menethil, a ojo sobre el papel.
-P0, P1 = 952.5, 1015.0
+P0, P1 = ESC["peste_1"][0], ESC["peste_1"][1]
 (MX0, MY0), (MX1, MY1) = RZM["zonas"]["peste_este"]["rect"]
 (NX0, NY0), (NX1, NY1) = RECTS["peste_norte"]["rect"]
 
@@ -1684,13 +1685,13 @@ q_kal, q_bar, q_zep, q_rei, q_vue, q_cap, q_luz, q_ven, q_rep = (
     W("peste_1_1", "Capilla"), W("peste_1_1", "Luz"), W("peste_1_1", "vende"), W("peste_1_1", "repara"))
 r_farm, r_camp, r_zul, r_pob, r_trol, r_nor, r_sha, r_can, r_niv, r_nue = (
     W("peste_1_2", "Farmeo"), W("peste_1_2", "campamento"), W("peste_1_2", "Zul"), W("peste_1_2", "poblado"), W("peste_1_2", "trol"),
-    W("peste_1_2", "norte"), W("peste_1_2", "Shadowhunter"), W("peste_1_2", "Cannibal"), W("peste_1_2", "nivel"), W("peste_1_2", "nueve"))
+    W("peste_1_2", "norte"), W("peste_1_2", "Cazasombras"), W("peste_1_2", "Can"), W("peste_1_2", "nivel"), W("peste_1_2", "nueve"))
 s_och, s_sie, s_tel, s_run, s_mue, s_tre, s_pla, s_ven, s_och2, s_tro, s_vue, s_otr, s_vez = (
     W("peste_1_3", "ocho"), W("peste_1_3", "siete"), W("peste_1_3", "tela"), W("peste_1_3", "runica"), W("peste_1_3", "muerte"),
     W("peste_1_3", "tres"), W("peste_1_3", "plata"), W("peste_1_3", "vendedor"), W("peste_1_3", "ocho", 1), W("peste_1_3", "trols"),
     W("peste_1_3", "vuelta"), W("peste_1_3", "otra"), W("peste_1_3", "vez"))
 u_acer, u_tyr, u_sur, u_fama, u_oro, u_fama2, u_paga = (
-    W("peste_1_4", "acerques"), W("peste_1_4", "Tyr"), W("peste_1_4", "sureste"), W("peste_1_4", "fama"), W("peste_1_4", "oro"),
+    W("peste_1_4", "acerques"), W("peste_1_4", "Mano"), W("peste_1_4", "sureste"), W("peste_1_4", "fama"), W("peste_1_4", "oro"),
     W("peste_1_4", "fama", 1), W("peste_1_4", "paga"))
 
 ZM0, CAP0, TYR0, NE0 = MP(.725, .14), MP(.815, .585), MP(.87, .80), MP(.80, .26)
@@ -1783,8 +1784,8 @@ for k, p in enumerate(ANILLO):
 for k, (p, img, t) in enumerate(TROLS):
     pp += [dict(tipo="icono_nevado_t5sol", imagen=f"{R}/atlas/papel/{img}.png", u=p[0], v=p[1], alto=2.6 if k < 2 else 2.0, t0=t, t1=t1D + 1.0,
                 elev=[[t, 0], [t + .45, 1], [t1D + .2, 1], [t1D + .8, 0]], op=[[t, 1], [t1D + .5, 1], [t1D + .9, 0]], dy=.03, semilla=900 + k)]
-pp += [LET(r_sha - .05, r_niv - .2, TROLS[0][0], "MOSSFLAYER SHADOWHUNTER", dy=3.8, px=24),
-       LET(r_can - .05, r_niv + 1.4, TROLS[1][0], "MOSSFLAYER CANNIBAL", dy=3.8, px=24),
+pp += [LET(r_sha - .05, r_niv - .2, TROLS[0][0], "CAZASOMBRAS FUSTAMUSGO", dy=3.8, px=24),
+       LET(r_can - .05, r_niv + 1.4, TROLS[1][0], "CANÍBAL FUSTAMUSGO", dy=3.8, px=24),
        LET(r_niv - .1, s_och - .2, off(RC, 0, 3.4), "NIVEL 57-59", dy=2.6, px=30),
        LET(s_och - .05, t1D + .5, off(RC, 0, 3.4), "8 ENEMIGOS", dy=2.6, px=30)]
 # «siete de cada diez sueltan tela rúnica» → diez marcas, siete se encienden + la Tela rúnica del juego
@@ -1824,7 +1825,7 @@ pp += [dict(tipo="ruta", ruta=BUCLE, t0=s_vue - .1, dur=s_otr - s_vue, color="#f
 # «no te acerques todavía a Tyr's Hand, al sureste» → sello rojo con columna y flecha roja cortada desde Zul'Mashar
 pp += [dict(tipo="sello", u=TYR[0], v=TYR[1], radio=2.4, color=ROJO, t0=u_tyr - .05, dur=.6, gira=-3, haz=4, semilla=351,
             op=[[u_tyr - .1, 0], [u_tyr, 1], [u_fama - .1, 1], [u_fama + .3, 0]]),
-       LET(u_tyr - .1, u_fama2 - .2, TYR, "TYR'S HAND", sub="al sureste", dy=5.2, px=28),
+       LET(u_tyr - .1, u_fama2 - .2, TYR, "MANO DE TYR", sub="al sureste", dy=5.2, px=28),
        flecha(ZM, off(TYR, -2.0, -3.0), u_sur - .1, ROJO, dur=1.0, ancho=1.0, arco=2.4, curva=-.1, op=[[u_fama, 1], [u_fama + .6, 0]]),
        dict(tipo="nova", u=TYR[0], v=TYR[1], radio=3.4, t0=u_acer, t1=u_sur + 1.0, cada=1.2, color=ROJO, intensidad=22)]
 # «fama de punto de oro» → halo dorado y monedas sobre Tyr's Hand · «la fama no paga» → el halo se apaga a gris

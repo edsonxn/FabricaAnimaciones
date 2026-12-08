@@ -354,7 +354,7 @@
    "tam": 2.0,
    "vel": 1.8,
    "sube": 1.5,
-   "semilla": 32
+   "semilla": 15
   },
   {
    "tipo": "sello",
@@ -2903,7 +2903,7 @@
    "tam": 2.0,
    "vel": 1.8,
    "sube": 1.5,
-   "semilla": 63
+   "semilla": 45
   },
   {
    "tipo": "huellas",

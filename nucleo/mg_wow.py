@@ -3211,6 +3211,15 @@ def _pergamino(w, h):
 TINTA = (58, 34, 18)
 
 
+def _cabe(tipo, tam, texto, ancho_max, minimo=20):
+    """La fuente más grande (≤ tam) con la que `texto` cabe en ancho_max px."""
+    from PIL import ImageDraw as _ID, Image as _I
+    dd = _ID.Draw(_I.new("L", (1, 1)))
+    while tam > minimo and dd.textlength(texto, font=fuente(tipo, tam)) > ancho_max:
+        tam -= 2
+    return fuente(tipo, tam)
+
+
 def factura(titulo, lineas, total, sello=None, ancho=1080):
     """Recibo del herrero/maestro de equitación en pergamino que se DESENROLLA: lineas = [(ícono, concepto, oro), ...];
     marca k: la línea k se escribe a pluma (barrido) y su cifra corre · marca len(lineas): raya doble y TOTAL en oro con
@@ -3223,7 +3232,7 @@ def factura(titulo, lineas, total, sello=None, ancho=1080):
         hv = max(40, int(h * u0))
         hoja = _pergamino(ancho, h)
         d = ImageDraw.Draw(hoja)
-        _texto(d, (ancho / 2, 92), titulo, fuente("serif", 46), TINTA, "mm")
+        _texto(d, (ancho / 2, 92), titulo, _cabe("serif", 46, titulo, ancho - 70), TINTA, "mm")   # cabe en el pergamino (8-dic: a 700 px se cortaba)
         d.line([(90, 130), (ancho - 90, 130)], fill=TINTA + (180,), width=2)
         y0 = 160
         for k, (ic, nom, oro) in enumerate(lineas):
@@ -3235,9 +3244,11 @@ def factura(titulo, lineas, total, sello=None, ancho=1080):
             d = ImageDraw.Draw(hoja)
             capa = Image.new("RGBA", (ancho, fila), (0, 0, 0, 0))
             dc = ImageDraw.Draw(capa)
-            dc.text((200, 40), nom, font=fuente("serif", 38), fill=TINTA + (255,), anchor="lm")
+            fv = fuente("negra", 40)
+            wv = dc.textlength(f"{oro:,}".replace(",", " ") + " g", font=fv)       # el concepto no pisa la cifra (8-dic)
+            dc.text((200, 40), nom, font=_cabe("serif", 38, nom, ancho - 110 - wv - 30 - 200), fill=TINTA + (255,), anchor="lm")
             v = int(oro * _eo(u / .8))
-            dc.text((ancho - 110, 40), f"{v:,}".replace(",", " ") + " g", font=fuente("negra", 40), fill=(150, 104, 10, 255), anchor="rm")
+            dc.text((ancho - 110, 40), f"{v:,}".replace(",", " ") + " g", font=fv, fill=(150, 104, 10, 255), anchor="rm")
             corte = int(ancho * _eo(u / .55))          # barrido de pluma de izquierda a derecha
             m = Image.new("L", capa.size, 0)
             ImageDraw.Draw(m).rectangle((0, 0, corte, fila), fill=255)
@@ -3256,11 +3267,16 @@ def factura(titulo, lineas, total, sello=None, ancho=1080):
             _texto(d, (200, yt + 64), "TOTAL", fuente("serif", 44), TINTA, "lm", 255 * _eo(u / .3))
             v = int(total * _eo((u - .2) / .9)) if u > .2 else 0
             _texto(d, (ancho - 110, yt + 64), f"{v:,}".replace(",", " ") + " de oro", fuente("negra", 56), (176, 120, 0), "rm", 255 * _eo(u / .3))
-            for j in range(7):                         # monedas que caen sobre el total
+            xa = 200 + d.textlength("TOTAL", font=fuente("serif", 44)) + 30          # hueco entre TOTAL y la cifra (8-dic:
+            xb = ancho - 110 - d.textlength(f"{total:,}".replace(",", " ") + " de oro", font=fuente("negra", 56)) - 24   # tapaban la cifra)
+            nmon = max(0, min(7, int((xb - xa) // 30)))     # solo las que caben sin tapar la cifra
+            paso = 30 if nmon < 7 else min(34, (xb - xa) / 7)
+            for j in range(nmon):                         # monedas que caen sobre el total y se desvanecen al aterrizar
                 uj = u - .25 - j * .09
                 if 0 < uj < 1.2:
                     yy = yt + 10 + 60 * min(1, uj / .35) - (12 * abs(math.sin(uj * 9)) if uj > .35 else 0)
-                    _pegar(hoja, icono("inv_misc_coin_01", 34), 400 + j * 34, yy, 1.0, min(1, uj / .1))   # entre TOTAL y la cifra
+                    al = min(1, uj / .1) * (1 - _eo((uj - .8) / .4) if uj > .8 else 1)
+                    _pegar(hoja, icono("inv_misc_coin_01", 34), xa + 17 + j * paso, yy, 1.0, al)
         if sello and dt >= _mk(marcas, len(lineas) + 1, 1e9):
             _sello(hoja, sello, ancho * .5, h - 70, dt - marcas[len(lineas) + 1], (160, 20, 20), 40, ang=-5)
         hoja = hoja.crop((0, 0, ancho, hv))

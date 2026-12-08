@@ -233,7 +233,7 @@ TOMAS = [dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", n + ".mp4")
 
 # ---------------------------------------------------------------- animaciones NUEVAS de este guion (nucleo/mg_wow.py)
 FACTURA = M.factura("CORRER A VELOCIDAD ÉPICA", [("ability_mount_ridinghorse", "Equitación de oficial", 1000),
-                                                ("ability_mount_blackpanther", "Montura épica", 200)], 1200, sello="MÁS O MENOS", ancho=700)
+                                                ("ability_mount_blackpanther", "Montura épica", 200)], 1200, sello="MÁS O MENOS", ancho=860)
 ENFRIA = M.enfriamientos("CADA CUÁNTO SE TRANSMUTA", [("inv_ingot_02", "Hierro en Oro", 1, 24),
                                                        ("inv_ingot_08", "Mitril en Plata verdadera", 1, 24),
                                                        ("inv_misc_stonetablet_05", "Arcanita", 47, None),
@@ -249,7 +249,7 @@ AJUSTE = M.expediente("AJUSTE DEL 1 DE DICIEMBRE", [("1-dic", "Immol'thar y Tsu'
                                                    ("1-dic", "Mazmorras 50+: los enemigos pegan +10 %", (255, 96, 96)),
                                                    ("=", "Más lento · más reparaciones · menos oro", (255, 96, 96))],
                       ("LA ECONOMÍA SE RÍE", 3))
-TEORIA = M.tiempos("CÓMO SE ESCRIBIÓ LA TEORÍA", [("ve el video", 3, (120, 200, 255)), ("llega a lo que le molesta", 1.4, (255, 96, 96)),
+TEORIA = M.tiempos("CÓMO SE ESCRIBIÓ LA TEORÍA", [("da play", 3, (120, 200, 255)), ("llega a lo que le molesta", 1.4, (255, 96, 96)),
                                                   ("escribe la teoría", 2, (255, 209, 0))], nota="a media reproducción")
 CONTEO = M.votacion("LA TEORÍA, CONTADA", ["1 burla", "2 gracias (su teoría)", "5 gracias (hoy)"], remate="SIGUE CONTANDO")
 DUAL = M.meta("LA DUAL DE JAVI", [("ability_mount_ridinghorse", "Montura"), ("inv_misc_coin_02", "13 de oro"),
@@ -279,9 +279,9 @@ FX = [
     dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", "gancho.mp4"), de=0, a=("repartidos por el mapa", .6), desde=0,
          entra=0, sale=.4, nombre="GANCHO pelea de farmeo Un'Goro (atlas/_montaje_pelea.py --gancho)"),
     pv(("en World of Warcraft Forever", -.2), "logo_wow_forever", "World of Warcraft Forever", dur=3.6, x=.82, y=.30, tam=380),
-    mg(FACTURA, ("Mil doscientos de oro", 2.9), ("Y el miércoles nueve", -.3),
-       [("mil por la equitación", -.1), ("unos doscientos por la", -.1), ("unos doscientos por la", 1.5),
-        ("Y el miércoles nueve", -1.3)], "factura equitación + montura = 1 200", x=.20),   # a la izquierda: la pelea se ve
+    mg(FACTURA, ("Mil doscientos de oro", 2.9), ("Y el miércoles nueve", .3),     # 8-dic: el TOTAL salía en 0 y el sello antes que él
+       [("mil por la equitación", -.1), ("unos doscientos por la", -.1), ("unos doscientos por la", 1.0),
+        ("Y el miércoles nueve", -.7)], "factura equitación + montura = 1 200", x=.245),   # a la izquierda: la pelea se ve
     # f1: bandas del 9-dic = consumibles y reparación
     filav(("frascos, pociones, comida", -.2),
           [("frasco_titanes", "Frascos", None), ("o_pocion", "Pociones", ("pociones, comida", -.1)),
@@ -403,8 +403,8 @@ FX = [
     rotA(("La recompensa es una Bolsa Undermine", -.1), "Bolsa Undermine", "pepita · cuarzo · collar · anillo", dur=4.0),
     rotA(("las misiones de Pix que no", -.2), "Reinicio semanal", "lo que no termines, se borra", dur=3.6),
     com(("Españoleitor T mil escribió", -.3), "UgyUwd8E2hPVUT9ReCN4AaABAg", dur=9.0),
-    mg(TEORIA, ("Tan seria que no cupo", -.2), ("Y aquí estás, Españoleitor", .3),
-       [("después de verse el video", -.1), ("hasta la parte que dice", -.1), ("que le molesta", .3), ("que le molesta", 1.2)],
+    mg(TEORIA, ("Tan seria que la escribió", -.2), ("Y aquí estás, Españoleitor", .3),
+       [("a media reproducción", -.1), ("justo al llegar a la parte", -.1), ("que le molestaba", .3), ("sin terminar el video", -.1)],
        "cómo se escribió la teoría (Españoleitor)"),
     rot(("en el lugar exacto que describiste", -.2), "La teoría que se cumple sola", sello="!", dur=4.0),
     mg(CONTEO, ("Para compensar", -.3), ("Volvemos a Kalimdor", -.2),
@@ -453,7 +453,7 @@ FX = [
     _clipW(1028.6, 1038.2, "scene-021", 0.0, "peste_2: tapa la 121 (calabozo con orbe; la voz dice Silithus)"),
     _clipW(1038.2, 1042.7, "scene-026", 1.0, "peste_2: tapa la 121 (segunda mitad)"),
     mg(CUERO, ("En el juego original, aquí y en Silithus", -.2), ("The Blumer nos dijo", -.3),
-       [("casi cincuenta Cueros", -.1), ("unas tres Pieles", -.1), ("Rondaba los trece", -.1), ("el mejor desuello", -.2)],
+       [("casi cincuenta Cueros", -.1), ("unos tres Pellejos", -.1), ("Rondaba los trece", -.1), ("el mejor desuello", -.2)],
        "contadores desuello en la Peste"),
     com(("The Blumer nos dijo", -.3), "UgzUGwsaLfxwnm-UX2F4AaABAg", dur=7.4),
     rot(("acusar de tener suerte", -.6), "Ya no es suerte: es método", sello="✓", dur=3.6),
@@ -464,7 +464,7 @@ FX = [d for x in FX for d in (x if isinstance(x, list) else [x])]
 ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco; arriba (y .16)
     dict(texto="1 200 DE ORO", en="Mil doscientos de oro", dur=3.0, tam=150, color="amarillo", y=.16),
     dict(texto="9 DE DICIEMBRE", en=("el miércoles nueve de diciembre", .1), dur=3.0, tam=140, color="amarillo", y=.16),
-    dict(texto="MORIR JUNTOS SALE CARO", en="decide morir junto", dur=2.6, tam=110, color="rojo", y=.16),
+    dict(texto="MORIR JUNTOS SALE CARO", en="decide morir junto", dur=2.6, tam=96, color="rojo", y=.77),   # 8-dic: a .16 pisaba las pegatinas y a .36 el rastreador
     dict(texto="BRÚJULA, NO PROMESA", en="como brújula, no como promesa", dur=2.8, tam=120, color="amarillo", y=.16),
     dict(texto="EQUITACIÓN GRATIS", en="te sale gratis", dur=2.8, tam=130, color="amarillo", y=.16),
     dict(texto="7 DE CADA 10", en=("Unos siete de cada diez", .1), dur=2.8, tam=140, color="amarillo", y=.16),

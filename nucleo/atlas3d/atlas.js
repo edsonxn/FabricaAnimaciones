@@ -1191,7 +1191,7 @@ async function capaMundo(c) {
       m.customProgramCacheKey = () => 'revela';
       m.needsUpdate = true;
     });
-    actualizables.push(t => { uR.r.value = claves(R.radio, t, 0) * MAPA; uR.k.value = claves(R.brillo, t, 1); });
+    actualizables.push(t => { uR.r.value = claves(R.radio, t, 0) * MAPA; uR.k.value = claves(R.brillo, t, 1); obj.visible = uR.r.value > .001; });  // radio 0 = mundo OCULTO de verdad
   }
   console.log(`[mundo] ${terreno.length} mallas de terreno, ${fuera} fuera, ${mats.length} materiales, D=${D.toFixed(1)}, altura máx ${hmax.toFixed(2)}`);
   actualizables.push(t => {
@@ -3750,7 +3750,8 @@ function camaraEn(t) {
     const ri = incl * Math.PI / 180, rg = giro * Math.PI / 180;
     camera.position.set(objetivo.x + dist * Math.cos(ri) * Math.sin(rg), objetivo.y + dist * Math.sin(ri), objetivo.z + dist * Math.cos(ri) * Math.cos(rg));
     if (E.sobreSuelo !== undefined) camaraSobreSuelo();       // INMERSIÓN: la cámara rasante nunca queda bajo el terreno
-    camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(objetivo); distFoco = dist;
+    camera.fov = fov; if (E.nearAuto) camera.near = Math.max(E.near ?? .1, dist * .004);   // near sube con la distancia: sin z-fighting del papel de lejos
+    camera.updateProjectionMatrix(); camera.lookAt(objetivo); distFoco = dist;
     return;
   }
   let i = 0;
@@ -4159,7 +4160,7 @@ function capaFuego(c) {
         q.s.position.set(o.x + q.dx * (1 - s) + Math.sin(t * 5 + q.off * 20) * e * .08 * s, o.y + s * e * 1.1, o.z + q.dz * (1 - s));
         q.s.scale.set(e * .55 * (1 - .65 * s), e * 1.25 * (1 - .4 * s), 1); q.s.material.opacity = a;
       }
-      o.halo.visible = ap > .01; o.halo.position.set(o.x, o.y + e * .3, o.z); o.halo.scale.setScalar(e * (3.2 + 1.2 * fl)); o.halo.material.opacity = ap * (.55 + .45 * fl);
+      o.halo.visible = ap > .01; o.halo.position.set(o.x, o.y + e * .3, o.z); o.halo.scale.setScalar(e * (2.2 + .8 * fl)); o.halo.material.opacity = ap * (.55 + .45 * fl);
       for (const q of o.hu) {
         const s = (t / (6 * q.vd) + q.off) % 1; q.s.visible = ap > .01;
         q.s.position.set(o.x + viento[0] * e * 2 * s, o.y + e * (.8 + 6 * s), o.z + viento[1] * e * 2 * s);

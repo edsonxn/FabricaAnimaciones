@@ -170,9 +170,9 @@ def _fundido(i):
 # después la toma sigue donde iba (desde = b − t0). Puestas a mano según el guion de la toma (huecos de 4-8 s).
 VENTANAS = [(111.93, 117.53, "W1 cultistas (013 Fuerte → 014 Geólogo)"),
             (141.2, 145.0, "W2 campamento del Crepúsculo (017; la 018 es retail: no entra)"),
-            (250.91, 255.15, "W3 desollando escorpiones (030 Silithus)"),
-            (417.38, 420.44, "W5 devilsaurio tirano en Un'Goro (049)"),
-            (563.87, 567.37, "W8 Feralas camino a las ruinas (066)")]
+            (248.41, 252.65, "W3 desollando escorpiones (030 Silithus)"),
+            (414.61, 417.77, "W5 devilsaurio tirano en Un'Goro (049)"),
+            (561.37, 564.87, "W8 Feralas camino a las ruinas (066)")]
 # Ventanas cuyo beat de abajo NO sirve (033 = Nagrand de TBC, 052 = retail): el clip va ENCIMA de la toma, de otro beat.
 def _clipW(a, b, esc, desde, nota):
     return dict(tipo="video", ruta=os.path.join(_D, "medios", esc + ".mp4"), de=a, a=b, desde=desde, entra=_FV, sale=_FV,
@@ -337,7 +337,7 @@ FX = [
     pt(("unas treinta y seis Escamas", -.2), "o_escama_escorpido", "Escama pesada de escórpido", dur=3.6),
     pt(("veintisiete piezas de Cuero", -.2), "o_cuero_basto", "Cuero basto", dur=3.4, y=.52),
     rotA(("rondaba los nueve de oro", -.2), "≈ 9 de oro por hora", "juego original · estimación", dur=3.6),
-    _clipW(275.53, 279.59, "scene-032", .4, "W4 desollar todo (032 Silithus; la 033 es Nagrand)"),
+    _clipW(273.03, 277.09, "scene-032", .4, "W4 desollar todo (032 Silithus; la 033 es Nagrand)"),
     rotA(("cada criatura se desuella", -.2), "1 desuello por criatura", "visto en la beta de Forever", dur=3.8),
     pt(("vendes, reparas", -.2), "o_reparar", "Vendedor y reparación", dur=3.4),
     pt(("en un cráter lleno de", -.2), "ungoro", "Cráter de Un'Goro", dur=3.6, y=.52),
@@ -371,7 +371,7 @@ FX = [
     rotA(("Farmeo número cuatro", -.1), "Farmeo 4", "Cráter de Un'Goro · demosaurios", dur=3.6),
     pt(("Aquí vienes por los demosaurios", -.2), "devilsaurio", "Demosaurio", dur=4.0, tam=320),
     pt(("sacas Cuero de demosaurio", -.2), "o_cuero_devilsaurio", "Cuero de demosaurio", dur=3.6),
-    _clipW(440.91, 444.15, "scene-050", 2.0, "W6 pelea con devilsaurio (050 Un'Goro; la 052 es retail)"),
+    _clipW(438.58, 441.92, "scene-050", 2.0, "W6 pelea con devilsaurio (050 Un'Goro; la 052 es retail)"),
     rotA(("un descuido es una visita", -.2), "Pegan como carretas", "un descuido = visita al espíritu", dur=3.6),
     pt(("Para vender y reparar", -.2), "o_reparar", "Vendedor y reparación", dur=3.4),
     rotA(("y un vuelo para salir", -.2), "Refugio del Alguacil", "vendedor · reparación · vuelo", dur=3.6),
@@ -393,12 +393,12 @@ FX = [
     rotA(("Farmeo número cinco", -.1), "Farmeo 5", "La Masacre Este · brujos", dur=3.6),
     pt(("para brujos", -.2), "ico_brujo", "Brujo", dur=3.6),
     farmeos(("Farmeo número cinco", .3), 5),
-    ventC(533.37, 536.97, "scene-062", 5.0, "W7 brujo farmeando La Masacre Este (062; la 063 es un mago)", "Un brujo en La Masacre Este"),
+    ventC(530.87, 534.47, "scene-062", 5.0, "W7 brujo farmeando La Masacre Este (062; la 063 es un mago)", "Un brujo en La Masacre Este"),
     pt(("doscientos telas rúnicas", -.2), "o_pano_runico", "Tela rúnica", dur=3.6),
     # =========================================================== tue_1 (617-689): TOMA ATLAS
     rotA(("Farmeo número seis", -.1), "Farmeo 6", "misión semanal de Pix · nueva de Forever", dur=3.8),
     farmeos(("Farmeo número seis", .3), 6),
-    ventC(642.71, 649.39, "scene-073", 0.5, "W9 Tuercespina vanilla rumbo a Bahía del Botín (la 076 es retail)",
+    ventC(640.21, 646.89, "scene-073", 0.5, "W9 Tuercespina vanilla rumbo a Bahía del Botín (la 076 es retail)",
           "Vega de Tuercespina · rumbo a Bahía del Botín"),
     rotA(("La recompensa es una Bolsa Undermine", -.1), "Bolsa Undermine", "pepita · cuarzo · collar · anillo", dur=4.0),
     rotA(("las misiones de Pix que no", -.2), "Reinicio semanal", "lo que no termines, se borra", dur=3.6),
@@ -410,7 +410,7 @@ FX = [
     mg(CONTEO, ("Para compensar", -.3), ("Volvemos a Kalimdor", -.2),
        [("Para compensar", .2), ("y no dos", -.2), ("hoy van cinco", .2), ("Si sigues contando", -.1)], "la teoría, contada", y=.56),
     # =========================================================== cuna_1 (735-804,5): TOMA ATLAS
-    ventC(747.11, 750.71, "scene-090", 2.0, "W10 camino nevado a la puerta de Vista Eterna (090; la 088 trae logo)",
+    ventC(744.61, 748.21, "scene-090", 2.0, "W10 camino nevado a la puerta de Vista Eterna (090; la 088 trae logo)",
           "Camino a Vista Eterna"),
     farmeos(("Farmeo número siete", .3), 7),
     rotA(("Farmeo número siete", -.1), "Farmeo 7", "sables y osos · desuello 280+", dur=3.8),
@@ -423,9 +423,7 @@ FX = [
     mg(DUAL, ("Porque después de la montura", -.2), ("Gracias por la suscripción", -.2),
        [("contra una dual", -.2), ("pero sí duelen", -.4)], "la dual de Javi: 13 contra 50"),
     rot(("Gracias por la suscripción, Javi", -.1), "Javi: +1 suscriptor, −37 de oro", sello="+1", dur=4.0),
-    # =========================================================== cuna_3 (840-905): TOMA ATLAS pendiente (mar 8); encima solo rotA/pt
-    _clipW(843.4, 853.2, "scene-096", .3, "PROV cuna_3: tapa la 099 (Northrend)"),
-    _clipW(887.6, 894.3, "scene-095", 4.0, "PROV cuna_3: tapa la 104 (patrón Rasganorte)"),
+    # =========================================================== cuna_3 (837,5-902,5): TOMA ATLAS (8-dic); encima rotA/pt y los MG FURBOLG/LUNAR
     rotA(("Farmeo número ocho", -.1), "Farmeo 8", "furbolgs Nevada · Aguardiente y E'ko", dur=3.8),
     farmeos(("Farmeo número ocho", .3), 8),
     mg(FURBOLG, ("Hace unas semanas", -.2), ("Los poblados de furbolgs", -.2),
@@ -438,9 +436,8 @@ FX = [
     mg(ENFRIA, ("lo que sonaba a mentira", -.6), ("Magnus Frostwake", 2.4),
        [("pueden transmutar Hierro", -.1), ("y Mitril en Plata verdadera", -.1), ("La Arcanita, en cambio", -.1),
         ("Y las ocho transmutaciones", -.1), ("cuarenta y siete horas", 1.0)], "enfriamientos de transmutación"),
-    _clipW(937.3, 943.3, "scene-105", 5.0, "alq_1: tapa la 110 (Dalaran, Wrath) bajo el MG"),
-    # =========================================================== peste_1 (952,5-1015): TOMA ATLAS pendiente (mar 8)
-    _clipW(988.6, 997.5, "scene-112", 0.0, "PROV peste_1: tapa la 116 (Drakuru, Northrend)"),
+    _clipW(934.8, 940.8, "scene-105", 5.0, "alq_1: tapa la 110 (Dalaran, Wrath) bajo el MG"),
+    # =========================================================== peste_1 (950-1012,5): TOMA ATLAS (8-dic)
     rotA(("Ahora cruzamos el mar", -.1), "Tierras de la Peste del Este", "noreste de los Reinos del Este", dur=3.8),
     farmeos(("Farmeo número diez", .3), 10),
     rotA(("Farmeo número diez", -.1), "Farmeo 10", "Zul'Mashar · trols Fustamusgo 57-59", dur=3.8),
@@ -450,8 +447,8 @@ FX = [
     rot(("Farmeo número once", -.1), "Farmeo 11 · cuero basto · desuello 275", sello="11", dur=4.0),
     pv(("cuatro patas y mal aliento", -.6), "o_desuello", "Desuello 275", dur=3.6, x=.80, y=.42),
     farmeos(("Farmeo número once", .3), 11),
-    _clipW(1028.6, 1038.2, "scene-021", 0.0, "peste_2: tapa la 121 (calabozo con orbe; la voz dice Silithus)"),
-    _clipW(1038.2, 1042.7, "scene-026", 1.0, "peste_2: tapa la 121 (segunda mitad)"),
+    _clipW(1025.99, 1035.81, "scene-021", 0.0, "peste_2: tapa la 121 (calabozo con orbe; la voz dice Silithus)"),
+    _clipW(1035.81, 1040.33, "scene-026", 1.0, "peste_2: tapa la 121 (segunda mitad)"),
     mg(CUERO, ("En el juego original, aquí y en Silithus", -.2), ("The Blumer nos dijo", -.3),
        [("casi cincuenta Cueros", -.1), ("unos tres Pellejos", -.1), ("Rondaba los trece", -.1), ("el mejor desuello", -.2)],
        "contadores desuello en la Peste"),

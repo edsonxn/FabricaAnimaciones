@@ -353,6 +353,7 @@ FX = [
                                                ("twilight_flamereaver", "Campamento 2", ("cruzas al otro", -.1)),
                                                ("o_pano_runico", "Y vuelta", ("cuando vuelves ya están", -.1))],
           dur=6.4, xs=(.22, .50, .78), y=.56, tam=320),
+    _clipW(229.6, 231.97, "scene-031", 6.0, "sil_2: tapa los subtítulos en inglés de la 027 (OCR, 8-dic)"),
     # sil_2_4/5 agradecimiento: Jorge Soler (1-dic, primera vez que se usa)
     com(("Jorge Soler pidió una guía", -.3), "UgwE7vwboZ5X7aY_Q714AaABAg", dur=7.4),
     pv(("mil doscientos de oro de grind", -.2), "o_montura_epica", "Tu montura épica", dur=4.4, x=.78, y=.44, tam=420),
@@ -460,10 +461,14 @@ FX = [
     mg(LUNAR, ("Con dos Telas viles", -.3), ("todavía no está confirmada", 1.2),
        [("Con dos Telas viles", .3), ("haces una Tela lunar", -.1), ("era de cuatro días", -.1)], "forja de la Tela lunar"),
     # =========================================================== alq_1 (905-952,5, clips 107/109 con texto ajeno → MG encima)
+    # el MG es un panel al centro: los bordes dejaban ver la 106 (mapa de Nagrand, TBC), la página de Wowhead y la
+    # infografía ARTISAN de la 107 y el texto de la 109 (OCR, 8-dic) → fondo limpio de Cuna (103/101, bajo la toma cuna_3)
+    dict(_clipW(903.29, 909.5, "scene-103", 0.0, "alq_1: tapa la 106 (Nagrand, TBC)"), entra=0),
+    _clipW(908.91, 917.57, "scene-101", 0.0, "alq_1: tapa la 107 (Wowhead + infografía ARTISAN)"),
     mg(ENFRIA, ("lo que sonaba a mentira", -.6), ("Magnus Frostwake", 2.4),
        [("pueden transmutar Hierro", -.1), ("y Mitril en Plata verdadera", -.1), ("La Arcanita, en cambio", -.1),
         ("Y las ocho transmutaciones", -.1), ("cuarenta y siete horas", 1.0)], "enfriamientos de transmutación"),
-    _clipW(934.8, 940.8, "scene-105", 5.0, "alq_1: tapa la 110 (Dalaran, Wrath) bajo el MG"),
+    _clipW(931.7, 940.8, "scene-105", 1.9, "alq_1: tapa el texto de la 109 y la 110 (Dalaran, Wrath) bajo el MG"),
     # =========================================================== peste_1 (950-1012,5): TOMA ATLAS (8-dic)
     rotA(("Ahora cruzamos el mar", -.1), "Tierras de la Peste del Este", "noreste de los Reinos del Este", dur=3.8),
     farmeos(("Farmeo número diez", .3), 10),
@@ -515,6 +520,7 @@ FX = [
        "desmentido lo que no funciona"),
     com(("Sr Periss pasó por el último video", -.3), "Ugz6Miw51mNBg2042aB4AaABAg", dur=10.0),
     com(("Rukiv, en cambio, sí vino", -.3), "UgzsNrr8YGbldxXzFcF4AaABAg", dur=12.0),
+    _clipW(1463.9, 1465.6, "scene-173", 10.3, "nofun_2: tapa el rótulo Auction House de la 172 (OCR, 8-dic)"),
     mg(PESCA, ("Según sus cuentas", -.3), ("Ironías del oficio", -.1),
        [("Según sus cuentas", .1), ("entre catorce y veinte", -.1), ("tú lo mediste con caña", -.1), ("Así que la cifra buena", -.1)],
        "balanza la pesca de Rukiv"),

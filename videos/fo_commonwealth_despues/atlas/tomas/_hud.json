@@ -1,0 +1,723 @@
+{
+ "T1_intro_senal": [
+  {
+   "tipo": "encendido",
+   "t0": 0.0,
+   "dur": 0.45
+  },
+  {
+   "tipo": "zona",
+   "t": 0.0,
+   "texto": "COMMONWEALTH"
+  },
+  {
+   "tipo": "anio",
+   "t": 0.0,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "pestana",
+   "t": 2.784,
+   "texto": "RADIO"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 2.6839999999999997,
+   "t1": 5.553999999999999,
+   "texto": "RADIO YERMO",
+   "sub": "EN EL AIRE",
+   "xy": [
+    70,
+    250
+   ],
+   "anc": "lm"
+  },
+  {
+   "tipo": "pestana",
+   "t": 4.704,
+   "texto": "MAPA"
+  },
+  {
+   "tipo": "foto",
+   "slug": "cw_red_rocket",
+   "ancla": "rr",
+   "xy": [
+    1450,
+    420
+   ],
+   "t0": 5.084,
+   "t1": 7.264,
+   "tam": 420,
+   "giro": 3,
+   "titulo": "EL TECHO DE LA RED ROCKET"
+  },
+  {
+   "tipo": "zona",
+   "t": 6.164,
+   "texto": "PARADA RED ROCKET · CONCORD"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rr",
+   "t0": 6.2139999999999995,
+   "t1": 7.824,
+   "titulo": "RED ROCKET",
+   "sub": "JUNTO A SANCTUARY",
+   "lado": "izq",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 8.624,
+   "texto": "BOSTON"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "boston",
+   "t0": 8.624,
+   "t1": 9.819,
+   "titulo": "BOSTON",
+   "sub": "LO QUE QUEDA",
+   "lado": "der",
+   "largo": 80
+  }
+ ],
+ "T2_intro_lugares": [
+  {
+   "tipo": "zona",
+   "t": 44.821,
+   "texto": "COMMONWEALTH"
+  },
+  {
+   "tipo": "anio",
+   "t": 44.821,
+   "valor": "10.2287"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "i_boston",
+   "titulo": "LA COMMONWEALTH",
+   "t0": 45.341,
+   "t1": 48.061,
+   "xy": [
+    1600,
+    760
+   ],
+   "tam": 300,
+   "giro": 4
+  },
+  {
+   "tipo": "anio",
+   "t": 50.001,
+   "valor": "10.2288"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.076,
+   "valor": "10.2289"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.151,
+   "valor": "10.2290"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.226,
+   "valor": "10.2291"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.301,
+   "valor": "10.2292"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.376,
+   "valor": "10.2293"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.451,
+   "valor": "10.2294"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.526,
+   "valor": "10.2295"
+  },
+  {
+   "tipo": "anio",
+   "t": 50.601,
+   "valor": "07.2296"
+  }
+ ],
+ "T3_linea_111": [
+  {
+   "tipo": "zona",
+   "t": 56.3,
+   "texto": "SANCTUARY HILLS"
+  },
+  {
+   "tipo": "anio",
+   "t": 56.3,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "anio",
+   "t": 57.43,
+   "valor": "10.2287"
+  },
+  {
+   "tipo": "foto",
+   "slug": "l_refugio111",
+   "ancla": "v111",
+   "xy": [
+    1460,
+    430
+   ],
+   "t0": 59.91,
+   "t1": 62.989999999999995,
+   "tam": 380,
+   "giro": -3,
+   "titulo": "EL REFUGIO 111"
+  },
+  {
+   "tipo": "zona",
+   "t": 61.05,
+   "texto": "REFUGIO 111"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "v111",
+   "t0": 61.15,
+   "t1": 66.17,
+   "titulo": "REFUGIO 111",
+   "sub": "SALES AQUÍ",
+   "lado": "izq",
+   "largo": 60
+  },
+  {
+   "tipo": "contador",
+   "t0": 63.089999999999996,
+   "t1": 66.17,
+   "a": 210,
+   "unidad": "AÑOS",
+   "etiqueta": "CONGELADO",
+   "xy": [
+    1440,
+    300
+   ]
+  }
+ ],
+ "T4_concord_jared": [
+  {
+   "tipo": "zona",
+   "t": 138.71099999999998,
+   "texto": "CONCORD"
+  },
+  {
+   "tipo": "anio",
+   "t": 138.71099999999998,
+   "valor": "10.2287"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "concord",
+   "t0": 143.501,
+   "t1": 144.871,
+   "titulo": "CONCORD",
+   "sub": "MUSEO DE LA LIBERTAD",
+   "lado": "izq",
+   "largo": 60
+  },
+  {
+   "tipo": "foto",
+   "slug": "c1_murphy",
+   "ancla": "concord",
+   "xy": [
+    1430,
+    420
+   ],
+   "t0": 144.77100000000002,
+   "t1": 147.65300000000002,
+   "tam": 380,
+   "giro": 3,
+   "titulo": "VIENEN POR MAMÁ MURPHY"
+  },
+  {
+   "tipo": "zona",
+   "t": 155.593,
+   "texto": "LEXINGTON"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c1_jared",
+   "ancla": "lex",
+   "xy": [
+    1450,
+    700
+   ],
+   "t0": 157.043,
+   "t1": 162.119,
+   "tam": 360,
+   "giro": -3,
+   "titulo": "JARED · JEFE DE LOS SAQUEADORES"
+  }
+ ],
+ "T5_sanctuary_1775": [
+  {
+   "tipo": "zona",
+   "t": 198.623,
+   "texto": "SANCTUARY HILLS"
+  },
+  {
+   "tipo": "anio",
+   "t": 198.623,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "san",
+   "t0": 199.193,
+   "t1": 200.88299999999998,
+   "titulo": "SANCTUARY",
+   "sub": "TU CASA",
+   "lado": "der",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "grid",
+   "t0": 201.38299999999998,
+   "t1": 209.322,
+   "titulo": "42°28' N · 71°21' O",
+   "sub": "COORDENADAS REALES",
+   "lado": "der",
+   "largo": 70
+  },
+  {
+   "tipo": "foto",
+   "slug": "c2_concord_real",
+   "ancla": "san",
+   "xy": [
+    1440,
+    760
+   ],
+   "t0": 202.383,
+   "t1": 209.322,
+   "tam": 400,
+   "giro": 2,
+   "titulo": "PARQUE HISTÓRICO · CONCORD REAL"
+  },
+  {
+   "tipo": "sello",
+   "t0": 205.423,
+   "t1": 209.322,
+   "l1": "19·IV·1775",
+   "l2": "AQUÍ EMPEZÓ LA GUERRA",
+   "xy": [
+    560,
+    800
+   ],
+   "color": "#ffc04a",
+   "giro": -7,
+   "escala": 0.8
+  }
+ ],
+ "T6_diamond_corte": [
+  {
+   "tipo": "zona",
+   "t": 277.84900000000005,
+   "texto": "DIAMOND CITY"
+  },
+  {
+   "tipo": "anio",
+   "t": 277.84900000000005,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c3_diamond",
+   "ancla": "dc",
+   "xy": [
+    1450,
+    410
+   ],
+   "t0": 279.249,
+   "t1": 283.409,
+   "tam": 380,
+   "giro": -3,
+   "titulo": "LA GRAN JOYA VERDE"
+  },
+  {
+   "tipo": "sello",
+   "t0": 292.53799999999995,
+   "t1": 294.858,
+   "l1": "CONTENIDO CORTADO",
+   "l2": "UNA MISIÓN QUE NO SALIÓ",
+   "xy": [
+    960,
+    300
+   ],
+   "color": "#ffc04a",
+   "giro": -6,
+   "escala": 0.75
+  },
+  {
+   "tipo": "zona",
+   "t": 295.058,
+   "texto": "EL INSTITUTO CONTRA DIAMOND CITY"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ins",
+   "t0": 295.058,
+   "t1": 298.78499999999997,
+   "titulo": "EL INSTITUTO",
+   "sub": "INVADE DIAMOND CITY",
+   "lado": "izq",
+   "largo": 60,
+   "color": "#eaf6ee"
+  }
+ ],
+ "T7_goodneighbor": [
+  {
+   "tipo": "zona",
+   "t": 350.08200000000005,
+   "texto": "GOODNEIGHBOR"
+  },
+  {
+   "tipo": "anio",
+   "t": 350.08200000000005,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c4_hancock",
+   "ancla": "gn",
+   "xy": [
+    1450,
+    430
+   ],
+   "t0": 350.53200000000004,
+   "t1": 354.702,
+   "tam": 380,
+   "giro": 3,
+   "titulo": "HANCOCK · ALCALDE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gn",
+   "t0": 354.802,
+   "t1": 360.734,
+   "titulo": "JOHN McDONOUGH",
+   "sub": "SU NOMBRE REAL",
+   "lado": "der",
+   "largo": 60
+  },
+  {
+   "tipo": "foto",
+   "slug": "c3_mcdonough",
+   "ancla": "dc",
+   "xy": [
+    520,
+    380
+   ],
+   "t0": 358.002,
+   "t1": 361.234,
+   "tam": 340,
+   "giro": -3,
+   "titulo": "SU HERMANO · EL ALCALDE"
+  },
+  {
+   "tipo": "zona",
+   "t": 360.834,
+   "texto": "DE DIAMOND CITY A GOODNEIGHBOR"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gn",
+   "t0": 364.154,
+   "t1": 368.238,
+   "titulo": "HANCOCK",
+   "sub": "NECRÓFAGO A PROPÓSITO",
+   "lado": "der",
+   "largo": 70,
+   "color": "#9dff3a"
+  }
+ ],
+ "T8_mar_cero": [
+  {
+   "tipo": "zona",
+   "t": 491.851,
+   "texto": "MAR RESPLANDECIENTE"
+  },
+  {
+   "tipo": "anio",
+   "t": 491.851,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "zona",
+   "t": 492.591,
+   "texto": "ZONA CERO"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c6_mar",
+   "ancla": "cra",
+   "xy": [
+    1450,
+    400
+   ],
+   "t0": 492.69100000000003,
+   "t1": 496.631,
+   "tam": 380,
+   "giro": -3,
+   "titulo": "EL MAR RESPLANDECIENTE"
+  },
+  {
+   "tipo": "anio",
+   "t": 496.631,
+   "valor": "10.2077"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "san8",
+   "t0": 501.671,
+   "t1": 503.21099999999996,
+   "titulo": "SANCTUARY",
+   "sub": "DE AQUÍ SE VIO",
+   "lado": "der",
+   "largo": 70
+  }
+ ],
+ "T9_far_harbor": [
+  {
+   "tipo": "zona",
+   "t": 548.385,
+   "texto": "COSTA NORTE"
+  },
+  {
+   "tipo": "anio",
+   "t": 548.385,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c7_isla",
+   "ancla": "fh",
+   "xy": [
+    500,
+    420
+   ],
+   "t0": 549.2249999999999,
+   "t1": 553.6850000000001,
+   "tam": 380,
+   "giro": -3,
+   "titulo": "LA ISLA · MAINE"
+  },
+  {
+   "tipo": "zona",
+   "t": 552.145,
+   "texto": "FAR HARBOR · FUERA DEL MAPA"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c5_dima",
+   "ancla": "fh",
+   "xy": [
+    1450,
+    520
+   ],
+   "t0": 553.785,
+   "t1": 556.702,
+   "tam": 360,
+   "giro": 3,
+   "titulo": "DIMA · HERMANO DE NICK"
+  }
+ ],
+ "T10_nuka_puestos": [
+  {
+   "tipo": "zona",
+   "t": 628.402,
+   "texto": "NUKA-WORLD · ESTACIÓN"
+  },
+  {
+   "tipo": "anio",
+   "t": 628.402,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c8_nukaworld",
+   "ancla": "nw",
+   "xy": [
+    1450,
+    420
+   ],
+   "t0": 628.922,
+   "t1": 634.602,
+   "tam": 380,
+   "giro": -3,
+   "titulo": "NUKA-WORLD"
+  },
+  {
+   "tipo": "anio",
+   "t": 631.982,
+   "valor": "04.2286"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c8_gage",
+   "titulo": "PORTER GAGE",
+   "t0": 634.802,
+   "t1": 640.634,
+   "xy": [
+    1560,
+    420
+   ],
+   "tam": 300,
+   "giro": -4
+  },
+  {
+   "tipo": "zona",
+   "t": 641.834,
+   "texto": "COMMONWEALTH · PUESTOS DE SAQUEADORES"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nw",
+   "t0": 644.194,
+   "t1": 646.934,
+   "titulo": "LOS JEFES",
+   "sub": "O LOS MATAS",
+   "lado": "der",
+   "largo": 70,
+   "color": "#e07b39"
+  }
+ ],
+ "T11_castillo": [
+  {
+   "tipo": "zona",
+   "t": 701.818,
+   "texto": "MUSEO DE LA LIBERTAD"
+  },
+  {
+   "tipo": "anio",
+   "t": 701.818,
+   "valor": "10.2287"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c8_preston",
+   "ancla": "mus",
+   "xy": [
+    1450,
+    430
+   ],
+   "t0": 702.958,
+   "t1": 705.358,
+   "tam": 360,
+   "giro": 3,
+   "titulo": "PRESTON GARVEY"
+  },
+  {
+   "tipo": "zona",
+   "t": 707.078,
+   "texto": "QUINCY"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c9_quincy",
+   "ancla": "qui",
+   "xy": [
+    470,
+    400
+   ],
+   "t0": 708.678,
+   "t1": 711.198,
+   "tam": 360,
+   "giro": -3,
+   "titulo": "QUINCY · LA MASACRE"
+  },
+  {
+   "tipo": "zona",
+   "t": 712.838,
+   "texto": "EL CASTILLO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cas",
+   "t0": 712.838,
+   "t1": 715.255,
+   "titulo": "EL CASTILLO",
+   "sub": "MINUTEMEN",
+   "lado": "der",
+   "largo": 60,
+   "color": "#6fb7ff"
+  }
+ ],
+ "T12_ferrocarril": [
+  {
+   "tipo": "zona",
+   "t": 819.647,
+   "texto": "BOSTON"
+  },
+  {
+   "tipo": "anio",
+   "t": 819.647,
+   "valor": "07.2296"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rr12",
+   "t0": 822.6769999999999,
+   "t1": 824.4870000000001,
+   "titulo": "EL FERROCARRIL",
+   "sub": "IGLESIA DE OLD NORTH",
+   "lado": "der",
+   "largo": 60,
+   "color": "#d0553a"
+  },
+  {
+   "tipo": "zona",
+   "t": 823.787,
+   "texto": "EL INSTITUTO"
+  },
+  {
+   "tipo": "zona",
+   "t": 825.267,
+   "texto": "AEROPUERTO DE BOSTON · EL PRYDWEN"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c10_prydwen",
+   "ancla": "pry",
+   "xy": [
+    470,
+    420
+   ],
+   "t0": 825.267,
+   "t1": 827.747,
+   "tam": 360,
+   "giro": -3,
+   "titulo": "EL PRYDWEN"
+  },
+  {
+   "tipo": "foto",
+   "slug": "c10_maxson",
+   "ancla": "pry",
+   "xy": [
+    1450,
+    440
+   ],
+   "t0": 827.747,
+   "t1": 830.127,
+   "tam": 360,
+   "giro": 3,
+   "titulo": "MAESTRE MAXSON · ELIMINAR"
+  }
+ ]
+}

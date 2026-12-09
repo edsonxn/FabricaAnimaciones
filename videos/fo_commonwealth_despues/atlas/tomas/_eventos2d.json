@@ -1,0 +1,275 @@
+{
+ "_tiempos": "global",
+ "T1_intro_senal": [
+  [
+   0.0,
+   "anio 07.2296"
+  ],
+  [
+   0.0,
+   "encendido "
+  ],
+  [
+   2.684,
+   "aviso RADIO YERMO"
+  ],
+  [
+   2.784,
+   "pestana RADIO"
+  ],
+  [
+   4.704,
+   "pestana MAPA"
+  ],
+  [
+   5.084,
+   "foto EL TECHO DE LA RED ROCKET"
+  ],
+  [
+   6.214,
+   "marcador RED ROCKET"
+  ],
+  [
+   8.624,
+   "marcador BOSTON"
+  ]
+ ],
+ "T2_intro_lugares": [
+  [
+   44.821,
+   "anio 10.2287"
+  ],
+  [
+   45.341,
+   "pegatina LA COMMONWEALTH"
+  ],
+  [
+   50.001,
+   "anio 10.2288"
+  ],
+  [
+   50.076,
+   "anio 10.2289"
+  ],
+  [
+   50.151,
+   "anio 10.2290"
+  ],
+  [
+   50.226,
+   "anio 10.2291"
+  ],
+  [
+   50.301,
+   "anio 10.2292"
+  ],
+  [
+   50.376,
+   "anio 10.2293"
+  ],
+  [
+   50.451,
+   "anio 10.2294"
+  ],
+  [
+   50.526,
+   "anio 10.2295"
+  ],
+  [
+   50.601,
+   "anio 07.2296"
+  ]
+ ],
+ "T3_linea_111": [
+  [
+   56.3,
+   "anio 07.2296"
+  ],
+  [
+   57.43,
+   "anio 10.2287"
+  ],
+  [
+   59.91,
+   "foto EL REFUGIO 111"
+  ],
+  [
+   61.15,
+   "marcador REFUGIO 111"
+  ],
+  [
+   63.09,
+   "contador CONGELADO"
+  ]
+ ],
+ "T4_concord_jared": [
+  [
+   138.711,
+   "anio 10.2287"
+  ],
+  [
+   143.501,
+   "marcador CONCORD"
+  ],
+  [
+   144.771,
+   "foto VIENEN POR MAMÁ MURPHY"
+  ],
+  [
+   157.043,
+   "foto JARED · JEFE DE LOS SAQUEADORES"
+  ]
+ ],
+ "T5_sanctuary_1775": [
+  [
+   198.623,
+   "anio 07.2296"
+  ],
+  [
+   199.193,
+   "marcador SANCTUARY"
+  ],
+  [
+   201.383,
+   "marcador 42°28' N · 71°21' O"
+  ],
+  [
+   202.383,
+   "foto PARQUE HISTÓRICO · CONCORD REAL"
+  ],
+  [
+   205.423,
+   "sello 19·IV·1775"
+  ]
+ ],
+ "T6_diamond_corte": [
+  [
+   277.849,
+   "anio 07.2296"
+  ],
+  [
+   279.249,
+   "foto LA GRAN JOYA VERDE"
+  ],
+  [
+   292.538,
+   "sello CONTENIDO CORTADO"
+  ],
+  [
+   295.058,
+   "marcador EL INSTITUTO"
+  ]
+ ],
+ "T7_goodneighbor": [
+  [
+   350.082,
+   "anio 07.2296"
+  ],
+  [
+   350.532,
+   "foto HANCOCK · ALCALDE"
+  ],
+  [
+   354.802,
+   "marcador JOHN McDONOUGH"
+  ],
+  [
+   358.002,
+   "foto SU HERMANO · EL ALCALDE"
+  ],
+  [
+   364.154,
+   "marcador HANCOCK"
+  ]
+ ],
+ "T8_mar_cero": [
+  [
+   491.851,
+   "anio 07.2296"
+  ],
+  [
+   492.691,
+   "foto EL MAR RESPLANDECIENTE"
+  ],
+  [
+   496.631,
+   "anio 10.2077"
+  ],
+  [
+   501.671,
+   "marcador SANCTUARY"
+  ]
+ ],
+ "T9_far_harbor": [
+  [
+   548.385,
+   "anio 07.2296"
+  ],
+  [
+   549.225,
+   "foto LA ISLA · MAINE"
+  ],
+  [
+   553.785,
+   "foto DIMA · HERMANO DE NICK"
+  ]
+ ],
+ "T10_nuka_puestos": [
+  [
+   628.402,
+   "anio 07.2296"
+  ],
+  [
+   628.922,
+   "foto NUKA-WORLD"
+  ],
+  [
+   631.982,
+   "anio 04.2286"
+  ],
+  [
+   634.802,
+   "pegatina PORTER GAGE"
+  ],
+  [
+   644.194,
+   "marcador LOS JEFES"
+  ]
+ ],
+ "T11_castillo": [
+  [
+   701.818,
+   "anio 10.2287"
+  ],
+  [
+   702.958,
+   "foto PRESTON GARVEY"
+  ],
+  [
+   708.678,
+   "foto QUINCY · LA MASACRE"
+  ],
+  [
+   712.838,
+   "marcador EL CASTILLO"
+  ]
+ ],
+ "T12_ferrocarril": [
+  [
+   819.647,
+   "anio 07.2296"
+  ],
+  [
+   822.677,
+   "marcador EL FERROCARRIL"
+  ],
+  [
+   825.267,
+   "foto EL PRYDWEN"
+  ],
+  [
+   827.747,
+   "foto MAESTRE MAXSON · ELIMINAR"
+  ]
+ ]
+}

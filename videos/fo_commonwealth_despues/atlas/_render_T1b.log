@@ -1,0 +1,20 @@
+  espero GPU: turno de tes_tesoros_escondidos (llegó 14:21, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p11b
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p11a
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p7.j
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p12.
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p9.j
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p10.
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p8.j
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_tesoros_escondidos/atlas/tomas/at_p5.j
+>> 14:37:18 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T1_intro_senal.json videos/fo_commonwealth_despues/atlas/render/T1_intro_senal.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/295 cuadros (2 s)
+  150/295 cuadros (9 s)
+videos/fo_commonwealth_despues/atlas/render/T1_intro_senal.mp4: 295 cuadros en 19 s
+>> 14:38:06 python videos/fo_commonwealth_despues/atlas/hud.py T1_intro_senal
+T1_intro_senal: 295 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T1_intro_senal.mp4
+LISTO 14:39:57

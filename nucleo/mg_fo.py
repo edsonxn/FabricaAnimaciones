@@ -30,6 +30,10 @@ Letra: Bahnschrift condensada (el juego usa una sans condensada parecida); termi
   escala(nombre, etiquetas, de, a, sello)  (3-dic) DATOS > REPUTACIÓN hecha regla: el cursor va de `de` a `a` en la 1.ª marca y el sello cae en la 2.ª
   tragaperras(titulo, opciones, resultado) (3-dic) tres rodillos de un casino del Strip que paran uno por uno
   divisas(titulo, monedas)              (3-dic) chapas / dólar RNC / denario con barra de valor que se desploma («SIN VALOR»)
+  visiones(cartas, grieta)              (9-dic) naipes de la vidente que giran uno por marca (emblema + visión); uno se agrieta
+  palabras_prohibidas(palabras, objetos) (9-dic) terminal que escanea N episodios: cada palabra = 0, sello NUNCA DICHO + inventario
+  matriz_finales(filas, columnas, valores, quedan)  (9-dic) tabla final × pregunta con ✓/✗; tacha las filas que no encajan
+  hermanos(a, b, enlace, revela, onda)  (9-dic) dos fichas enlazadas; una se revela SYNTH (glitch) y/o una onda de voz común
   (3-dic) antes_despues(…, alfa=.93) sobre cielo blanco; objetivo con panel .70 y aviso con sombra oscura difusa (se leían mal sobre fondo claro)
 Entrada de cada panel = ENCENDIDO DE CRT (franja que se abre en vertical con parpadeo de fósforo); salida con apagón corto.
 Probar SIEMPRE con una hoja de cuadros (`_prueba_mg.py` del video) y en `FAB_FX_FINAL=1 fab.py <v> fx hoja` antes del render.
@@ -42,6 +46,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 VERDE = (40, 255, 70)          # fósforo (texto y barras); medido (33, 238, 39) en la barra elegida
 VERDE_T = (120, 235, 120)      # texto secundario
 APAGADO = (52, 120, 58)        # objetivos hechos / pestañas no elegidas
+APAGADO_LEE = (110, 190, 115)   # objetivo hecho: apagado pero legible (9-dic, fo_commonwealth_despues: el verde oscuro no se leía)
+TACHADO = (125, 185, 128)       # filas tachadas de matriz_finales: legibles bajo la raya roja
 FONDO = (6, 28, 10)            # panel (verde muy oscuro, translúcido)
 OSCURO = (4, 16, 6)            # texto sobre barra elegida
 ROJO = (236, 98, 74)           # nombre del enemigo, rads
@@ -313,7 +319,7 @@ def objetivo(texto, sub=None, hecho=False, cab="MISIONES", w=820):
         _txt(d, (x0, M + 22), cab, fc, VERDE, "lm", 255 * _eo(dt / .25))
         t_ok = _marca_t(marcas, 0, dur * .65) if hecho else 1e9
         ok = _eo((dt - t_ok) / .25)
-        col = tuple(int(VERDE_T[i] * (1 - ok) + APAGADO[i] * ok) for i in range(3))
+        col = tuple(int(VERDE_T[i] * (1 - ok) + APAGADO_LEE[i] * ok) for i in range(3))
         y = M + 70
         d.rectangle((x0 + 4, y - 14, x0 + 32, y + 14), outline=VERDE + (255,), width=3)
         if ok > 0:
@@ -1073,6 +1079,319 @@ def divisas(titulo, monedas, w=1180):
                 cx2 = (bx0 + bx1) / 2
                 d.rectangle((cx2 - tw, y + 2, cx2 + tw, y + 38), fill=ROJO + (230,))
                 d.text((cx2, y + 21), s, font=fse, fill=BLANCO + (255,), anchor="mm")
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+# ================================================================== fo_commonwealth_despues (9-dic-2026): 4 animaciones NUEVAS (R48)
+def _foto(ruta, w, h, cara=None, verde=0.0):
+    """Recorte w×h de una imagen real; `cara` = (cx, cy, zoom) en fracciones → el recorte se centra en la cara (R44).
+    `verde` = cuánto se tiñe de fósforo (0 = color real)."""
+    im = Image.open(ruta).convert("RGBA")
+    W, H = im.size
+    cx, cy, z = cara if cara else (.5, .5, 1.0)
+    r = w / h
+    cw = min(W, H * r) / max(1.0, z)
+    ch = cw / r
+    if ch > H:
+        ch, cw = H, H * r
+    x0 = min(max(0, cx * W - cw / 2), W - cw)
+    y0 = min(max(0, cy * H - ch / 2), H - ch)
+    im = im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((int(w), int(h)), Image.LANCZOS)
+    if verde > 0:
+        g = im.convert("L")
+        t = Image.merge("RGB", (g.point(lambda v: int(v * VERDE[0] / 255)), g, g.point(lambda v: int(v * VERDE[2] / 255))))
+        t.putalpha(im.getchannel("A"))
+        im = Image.blend(im, t, verde)
+    return im
+
+
+def visiones(cartas, titulo="LAS VISIONES DE MAMÁ MURPHY", grieta=None, w=1500):
+    """(c1) Naipes de una vidente sobre la mesa: cada carta = (ruta_emblema | None, facción, visión de 3-6 palabras).
+    Entran boca abajo (engrane del Refugio) y giran UNA POR MARCA mostrando el emblema y la visión; `grieta` = índice de la
+    carta que se agrieta en rojo después (marca n, o 0,9 s después de girar la última). Para «tiene una para cada facción»."""
+    n = len(cartas)
+    fc = fuente("b", 32, "Bold Condensed")
+    cw, chh, gap = 300, 430, 36
+    w = max(w, int(n * cw + (n - 1) * gap + 120))
+    h = chh + 170
+    ff = fuente("b", 34, "Bold Condensed")
+    caras_ = []
+    for ruta, fac, vis in cartas:
+        caras_.append(_foto(ruta, cw - 60, 170) if ruta else None)
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.88)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, titulo.upper(), fc, 255, _eo(dt / .45))
+        tot = n * cw + (n - 1) * gap
+        for k, (ruta, fac, vis) in enumerate(cartas):
+            xc = M + (w - tot) / 2 + k * (cw + gap) + cw / 2
+            yc = M + 100 + chh / 2
+            ue = _eo((dt - .15 - .1 * k) / .35)                  # reparte la carta desde arriba
+            if ue <= 0:
+                continue
+            yc -= (1 - ue) * 60
+            t_g = _marca_t(marcas, k, dur * (.2 + .55 * k / max(1, n)))
+            g = min(1.0, max(0.0, (dt - t_g) / .45))
+            ang = g * math.pi
+            sx = abs(math.cos(ang))
+            frente = ang > math.pi / 2
+            hw = max(3, cw / 2 * sx)
+            caja_ = (xc - hw, yc - chh / 2, xc + hw, yc + chh / 2)
+            a = int(255 * ue)
+            if not frente:
+                d.rectangle(caja_, fill=FONDO + (int(240 * ue),), outline=VERDE + (a,), width=4)
+                r = 46 * sx
+                if r > 6:
+                    d.ellipse((xc - r, yc - r, xc + r, yc + r), outline=VERDE + (a,), width=5)
+                    d.ellipse((xc - r * .38, yc - r * .38, xc + r * .38, yc + r * .38), fill=VERDE + (a,))
+                for j in range(1, 4):
+                    d.rectangle((caja_[0] + 12 * j * sx, caja_[1] + 12 * j, caja_[2] - 12 * j * sx, caja_[3] - 12 * j),
+                                outline=APAGADO + (int(a * .5),), width=1)
+            else:
+                d.rectangle(caja_, fill=(10, 40, 14, 245), outline=VERDE + (255,), width=4)
+                foto = caras_[k]
+                if foto is not None and sx > .05:
+                    fw = max(2, int(foto.width * sx))
+                    im.alpha_composite(foto.resize((fw, foto.height)), (int(xc - fw / 2), int(yc - chh / 2 + 26)))
+                if sx > .6:
+                    al = 255 * _eo((sx - .6) / .4)
+                    f1 = ajustar(fac.upper(), "b", 40, cw - 40, peso="Bold Condensed")
+                    _txt(d, (xc, yc - chh / 2 + 230), fac.upper(), f1, VERDE, "mm", al)
+                    d.line([(xc - cw / 2 + 30, yc - chh / 2 + 258), (xc + cw / 2 - 30, yc - chh / 2 + 258)], fill=VERDE + (int(al),), width=2)
+                    fv, ls, lh = caja(vis, "b", 34, cw - 44, max_lineas=4)
+                    for i, ln in enumerate(ls):
+                        _txt(d, (xc, yc - chh / 2 + 300 + i * lh), ln, fv, BLANCO, "mm", al)
+            if grieta == k and frente:
+                t_c = _marca_t(marcas, n, _marca_t(marcas, n - 1, dur * .75) + .9)
+                c = _eo((dt - t_c) / .35)
+                if c > 0:
+                    pts = [(xc - 20, caja_[1]), (xc + 14, yc - 120), (xc - 18, yc - 30), (xc + 22, yc + 60), (xc - 6, caja_[3])]
+                    m = max(2, int(len(pts) * c))
+                    d.line(pts[:m], fill=ROJO + (255,), width=6)
+                    if c > .5:                                    # rama de la grieta
+                        d.line([(xc + 14, yc - 120), (xc + 70, yc - 90)], fill=ROJO + (230,), width=4)
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def palabras_prohibidas(palabras, episodios=16, titulo="BÚSQUEDA EN 16 EPISODIOS", sello="NUNCA DICHO", objetos=(),
+                        cab_obj="LO QUE SÍ SALE", w=1500):
+    """(c12) Terminal que ESCANEA la serie: contador EP 01 → `episodios` y, por palabra, una barra que busca (parpadea) y
+    se queda vacía con «0»; al acabar (marca 0) cae el `sello`. `objetos` = utilería que sí aparece (textos cortos) en
+    un inventario del Pip-Boy a la derecha, uno por marca (marcas 1…n). Para «nadie dice synth, ni Instituto…»."""
+    fc = fuente("b", 32, "Bold Condensed")
+    fp = fuente("mb", 40)
+    fm = fuente("m", 30)
+    fse = fuente("b", 54, "Bold Condensed")
+    fo = fuente("b", 34, "Bold Condensed")
+    np_ = len(palabras)
+    izq = w if not objetos else int(w * .60)
+    h = 180 + np_ * 78 + 40
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.88)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, M + izq - 20, titulo.upper(), fc, 255, _eo(dt / .45), engrane=False)
+        t_fin = _marca_t(marcas, 0, dur * .45)
+        esc = min(1.0, max(0.0, (dt - .4) / max(.3, t_fin - .4)))
+        ep = max(1, min(episodios, int(1 + esc * (episodios - 1) + .001)))
+        _txt(d, (x0 + 10, M + 84), f"EP {ep:02d}/{episodios}", fm, VERDE_T, "lm", 255)
+        bx0, bx1 = x0 + 230, M + izq - 60
+        d.rectangle((bx0, M + 72, bx1, M + 96), outline=VERDE + (200,), width=2)
+        d.rectangle((bx0 + 3, M + 75, bx0 + 3 + (bx1 - bx0 - 6) * esc, M + 93), fill=VERDE + (200,))
+        for k, p in enumerate(palabras):
+            y = M + 160 + k * 78
+            uk = _eo((dt - .3 - .1 * k) / .3)
+            if uk <= 0:
+                continue
+            _txt(d, (x0 + 10, y), p.upper(), fp, VERDE, "lm", 255 * uk)
+            gx0, gx1 = x0 + 360, M + izq - 150
+            d.rectangle((gx0, y - 16, gx1, y + 16), outline=VERDE + (int(200 * uk),), width=2)
+            if esc < 1:
+                xs = gx0 + (gx1 - gx0) * ((dt * 1.7 + k * .23) % 1)
+                d.rectangle((xs - 18, y - 13, xs + 18, y + 13), fill=VERDE + (110,))
+                _txt(d, (gx1 + 60, y), "…", fp, VERDE_T, "mm", 200)
+            else:
+                _txt(d, (gx1 + 60, y), "0", fp, ROJO, "mm", 255)
+        if dt > t_fin + .25:
+            s = _eo((dt - t_fin - .25) / .18)
+            if (dt - t_fin) > .8 or int((dt - t_fin) * 9) % 2 == 0:
+                tw = _ancho(sello, fse) / 2 + 24
+                cx, cy = M + izq / 2 + 60, M + h - 70
+                d.rectangle((cx - tw, cy - 34, cx + tw, cy + 34), fill=ROJO + (int(235 * s),))
+                d.text((cx, cy + 1), sello, font=fse, fill=BLANCO + (int(255 * s),), anchor="mm")
+        if objetos:
+            ox0 = M + izq + 10
+            uo = _eo((dt - .5) / .4)
+            _cabecera(d, ox0, M + 18, x1, cab_obj.upper(), fc, 255 * uo, uo, engrane=False)
+            for k, o in enumerate(objetos):
+                t_o = _marca_t(marcas, k + 1, t_fin + .8 + .7 * k)
+                a = _eo((dt - t_o) / .3)
+                if a <= 0:
+                    continue
+                y = M + 100 + k * 62
+                _txt(d, (ox0 + 20, y), o.upper(), fo, VERDE, "lm", 255 * a)
+                _txt(d, (x1 - 20, y), "1", fo, VERDE_T, "rm", 255 * a)
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def matriz_finales(filas, columnas, valores, quedan=(), titulo="¿QUÉ FINAL ENCAJA CON LA SERIE?", remate=None, w=1400):
+    """(c13) Tabla de compatibilidad: `filas` = finales (o (ruta_emblema, nombre)), `columnas` = preguntas, `valores[i][j]` =
+    True/False/None («?»). Cada fila se llena en su marca (marcas 0…n-1); en la marca n se TACHAN en rojo las filas que no
+    están en `quedan` (índices) y las que quedan se encienden; `remate` (texto) cae al final (marca n+1)."""
+    fc = fuente("b", 32, "Bold Condensed")
+    fcol = fuente("b", 30, "Bold Condensed")
+    ff = fuente("b", 40, "Bold Condensed")
+    fv = fuente("b", 52, "Bold Condensed")
+    fr = fuente("b", 40, "Bold Condensed")
+    nf, nc = len(filas), len(columnas)
+    rh = 88
+    h = 170 + nf * rh + (80 if remate else 30)
+    emb = []
+    for f in filas:
+        emb.append(_foto(f[0], 64, 64) if isinstance(f, tuple) and f[0] else None)
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.88)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, titulo.upper(), fc, 255, _eo(dt / .45), engrane=False)
+        cx0 = x0 + 520
+        cwid = (x1 - cx0) / nc
+        for j, c in enumerate(columnas):
+            uj = _eo((dt - .2 - .1 * j) / .3)
+            fcj, ls, lh = caja(c.upper(), "b", 30, cwid - 20, max_lineas=2)
+            for i, ln in enumerate(ls):
+                _txt(d, (cx0 + cwid * (j + .5), M + 82 + i * lh - (len(ls) - 1) * lh / 2), ln, fcj, VERDE_T, "mm", 255 * uj)
+        t_tacha = _marca_t(marcas, nf, dur * .7)
+        for i, f in enumerate(filas):
+            nom = f[1] if isinstance(f, tuple) else f
+            y = M + 160 + i * rh
+            t_f = _marca_t(marcas, i, dur * (.15 + .45 * i / max(1, nf)))
+            ui = _eo((dt - t_f) / .3)
+            if ui <= 0:
+                continue
+            a = 255 * ui
+            vive = i in quedan
+            tach = dt > t_tacha and not vive
+            if dt > t_tacha and vive:
+                d.rectangle((x0, y - rh / 2 + 6, x1, y + rh / 2 - 6), fill=VERDE + (int(34 * _eo((dt - t_tacha) / .3)),))
+            col = TACHADO if tach else VERDE
+            xt = x0 + 14
+            if emb[i] is not None:
+                im.alpha_composite(emb[i], (int(xt), int(y - 32)))
+                xt += 84
+            _txt(d, (xt, y), nom.upper(), ajustar(nom.upper(), "b", 40, cx0 - xt - 20, peso="Bold Condensed"), col, "lm", a)
+            for j in range(nc):
+                uv = _eo((dt - t_f - .15 - .12 * j) / .2)
+                if uv <= 0:
+                    continue
+                v = valores[i][j]
+                s, c = ("✓", VERDE) if v is True else (("✗", ROJO) if v is False else ("?", VERDE_T))
+                xc = cx0 + cwid * (j + .5)
+                if s == "✓":
+                    d.line([(xc - 18, y), (xc - 4, y + 16), (xc + 22, y - 18)], fill=(TACHADO if tach else c) + (int(255 * uv),), width=7)
+                elif s == "✗":
+                    for sg in (-1, 1):
+                        d.line([(xc - 18, y - 18 * sg), (xc + 18, y + 18 * sg)], fill=(TACHADO if tach else c) + (int(255 * uv),), width=7)
+                else:
+                    _txt(d, (xc, y), s, fv, TACHADO if tach else c, "mm", 255 * uv)
+            if tach:
+                u = _eo((dt - t_tacha - .08 * i) / .3)
+                d.line([(x0, y), (x0 + (x1 - x0) * u, y)], fill=ROJO + (255,), width=8)
+            d.line([(x0, y + rh / 2), (x1, y + rh / 2)], fill=VERDE + (int(60 * ui),), width=1)
+        if remate:
+            t_r = _marca_t(marcas, nf + 1, t_tacha + 1.2)
+            r = _eo((dt - t_r) / .35)
+            if r > 0:
+                _txt(d, (M + w / 2, M + h - 52), remate.upper(), ajustar(remate.upper(), "b", 44, w - 140, peso="Bold Condensed"),
+                     BLANCO, "mm", 255 * r)
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def hermanos(a, b, enlace, revela=None, onda=None, titulo="REGISTRO FAMILIAR", w=1400):
+    """(c4/c5) Dos fichas de personaje enlazadas: `a`/`b` = (ruta, nombre, sub, cara) con cara = (cx, cy, zoom) o None.
+    El enlace (línea doble con `enlace` en medio) se tiende en la marca 0. `revela` = (0|1, «SYNTH») → esa ficha se
+    glitchea y le cae el sello en la marca 1 (el hermano no era su hermano). `onda` = texto («MISMA VOZ») → en la marca 1
+    (o 2 si hay `revela`) una onda de voz común viaja por el enlace entre las dos fichas."""
+    fc = fuente("b", 32, "Bold Condensed")
+    fn_ = fuente("b", 44, "Bold Condensed")
+    fs = fuente("b", 28)
+    fe = fuente("b", 34, "Bold Condensed")
+    fse = fuente("b", 50, "Bold Condensed")
+    fw_, fh_ = 330, 360
+    h = fh_ + 230
+    fotos = [_foto(p[0], fw_, fh_, p[3]) for p in (a, b)]
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.88)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, titulo.upper(), fc, 255, _eo(dt / .45))
+        xs = [x0 + 60, x1 - 60 - fw_]
+        yf = M + 90
+        t_l = _marca_t(marcas, 0, dur * .3)
+        t_r = _marca_t(marcas, 1, t_l + 1.6)
+        t_o = _marca_t(marcas, 2 if revela else 1, t_l + 1.6)
+        for k, (p, xf) in enumerate(zip((a, b), xs)):
+            u = _eo((dt - .2 - .25 * k) / .4)
+            if u <= 0:
+                continue
+            foto = fotos[k]
+            if revela and revela[0] == k and dt > t_r:
+                g = dt - t_r
+                if g < .6 and int(g * 20) % 2 == 0:            # glitch: franjas desplazadas
+                    arr = np.array(foto)
+                    for yy in range(0, arr.shape[0], 24):
+                        arr[yy:yy + 12] = np.roll(arr[yy:yy + 12], int(30 * math.sin(yy + g * 40)), axis=1)
+                    foto = Image.fromarray(arr)
+                foto = _foto(p[0], fw_, fh_, p[3], verde=min(.85, g * 1.4))
+            fo = foto.copy()
+            fo.putalpha(Image.eval(fo.getchannel("A"), lambda v: int(v * u)))
+            im.alpha_composite(fo, (int(xf), int(yf + (1 - u) * 30)))
+            d.rectangle((xf - 4, yf - 4, xf + fw_ + 4, yf + fh_ + 4), outline=VERDE + (int(255 * u),), width=4)
+            _txt(d, (xf + fw_ / 2, yf + fh_ + 40), p[1].upper(), ajustar(p[1].upper(), "b", 44, fw_ + 60, peso="Bold Condensed"),
+                 VERDE, "mm", 255 * u)
+            if p[2]:
+                _txt(d, (xf + fw_ / 2, yf + fh_ + 82), p[2], fs, VERDE_T, "mm", 230 * u)
+            if revela and revela[0] == k and dt > t_r + .45:
+                s = _eo((dt - t_r - .45) / .18)
+                tw = _ancho(revela[1], fse) / 2 + 20
+                cx, cy = xf + fw_ / 2, yf + fh_ * .84   # sello sobre el pecho, no sobre los ojos (rev. 9-dic)
+                d.rectangle((cx - tw, cy - 32, cx + tw, cy + 32), fill=ROJO + (int(235 * s),))
+                d.text((cx, cy + 1), revela[1], font=fse, fill=BLANCO + (int(255 * s),), anchor="mm")
+        la, lb = xs[0] + fw_ + 14, xs[1] - 14
+        yl = yf + fh_ / 2
+        u = _eo((dt - t_l) / .6)
+        if u > 0:
+            xm = la + (lb - la) * u
+            d.line([(la, yl - 8), (xm, yl - 8)], fill=VERDE + (255,), width=4)
+            d.line([(la, yl + 8), (xm, yl + 8)], fill=VERDE + (255,), width=4)
+            if u > .9:
+                tw = _ancho(enlace.upper(), fe) / 2 + 18
+                cx = (la + lb) / 2
+                d.rectangle((cx - tw, yl - 64, cx + tw, yl - 24), fill=FONDO + (240,), outline=VERDE + (255,), width=2)
+                _txt(d, (cx, yl - 44), enlace.upper(), fe, VERDE, "mm", 255 * _eo((u - .9) / .1))
+        if onda and dt > t_o:
+            g = dt - t_o
+            amp = 26 * min(1.0, g / .4)
+            pts = []
+            for i in range(int(lb - la)):
+                x = la + i
+                env = math.sin(math.pi * i / max(1, lb - la))
+                pts.append((x, yl + 50 + amp * env * math.sin(i * .21 - g * 14) * (0.6 + .4 * math.sin(i * .05 + g * 3))))
+            d.line(pts, fill=BLANCO + (230,), width=3)
+            _txt(d, ((la + lb) / 2, yl + 110), onda.upper(), fe, BLANCO, "mm", 255 * min(1.0, g / .4))
         _pie(d, x0, M + h - 10, x1, 220)
         return _crt(im, dt, dur)
     return fn

@@ -1,0 +1,150 @@
+{
+ "sol": [
+  -30,
+  55,
+  30
+ ],
+ "anclas": {
+  "fh": [
+   0.9,
+   -0.07,
+   1.2
+  ]
+ },
+ "desenfoque": [
+  [
+   0.0,
+   6
+  ],
+  [
+   3.76,
+   8
+  ],
+  [
+   8.317,
+   9
+  ]
+ ],
+ "estrella": "«en la costa de Maine, al norte» → la niebla de la isla entra por el borde norte del mapa",
+ "fondo": "#010603",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 8.317,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_commonwealth_despues/mapas/commonwealth_pip.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04"
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.79,
+    0.24
+   ],
+   "a": [
+    0.9,
+    -0.02
+   ],
+   "t0": 0.54,
+   "dur": 1.2,
+   "color": "#c8ffd2",
+   "ancho": 0.5,
+   "curva": 0.04,
+   "arco": 0.25,
+   "dy": 0.3,
+   "grosor": 0.05
+  },
+  {
+   "tipo": "niebla",
+   "estrella": true,
+   "poligono": [
+    [
+     0.55,
+     -0.16
+    ],
+    [
+     1.04,
+     -0.16
+    ],
+    [
+     1.04,
+     0.07
+    ],
+    [
+     0.86,
+     0.1
+    ],
+    [
+     0.7,
+     0.06
+    ],
+    [
+     0.55,
+     0.03
+    ]
+   ],
+   "n": 34,
+   "tam": 7,
+   "alto": 1.2,
+   "color": "#cfe8d4",
+   "deriva": [
+    0.0,
+    0.006
+   ],
+   "semilla": 17,
+   "op": [
+    [
+     2.02,
+     0
+    ],
+    [
+     4.16,
+     0.42
+    ],
+    [
+     8.317,
+     0.48
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.78,
+   "v": 0.3,
+   "dist": 40,
+   "incl": 58,
+   "giro": 4
+  },
+  {
+   "t": 2.42,
+   "u": 0.82,
+   "v": 0.2,
+   "dist": 42,
+   "incl": 52,
+   "giro": 10
+  },
+  {
+   "t": 4.06,
+   "u": 0.85,
+   "v": 0.1,
+   "dist": 46,
+   "incl": 48,
+   "giro": 14
+  },
+  {
+   "t": 8.317,
+   "u": 0.86,
+   "v": 0.09,
+   "dist": 44,
+   "incl": 47,
+   "giro": 16
+  }
+ ]
+}

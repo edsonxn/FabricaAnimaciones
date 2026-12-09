@@ -1,0 +1,51 @@
+  espero GPU: turno de tes_tesoros_escondidos (llegó 15:16, antes que este)
+  espero GPU: python  fab.py tes_tesoros_escondidos chequeo
+  espero GPU: turno de fo_commonwealth_despues (llegó 15:17, antes que este)
+  espero GPU: python  _voces_whisper.py
+>> 15:26:20 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T9_far_harbor.json videos/fo_commonwealth_despues/atlas/render/T9_far_harbor.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/250 cuadros (3 s)
+  150/250 cuadros (10 s)
+videos/fo_commonwealth_despues/atlas/render/T9_far_harbor.mp4: 250 cuadros en 14 s
+>> 15:26:57 python videos/fo_commonwealth_despues/atlas/hud.py T9_far_harbor --cuadros
+>> 15:27:19 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T10_nuka_puestos.json videos/fo_commonwealth_despues/atlas/render/T10_nuka_puestos.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/556 cuadros (4 s)
+  150/556 cuadros (12 s)
+  300/556 cuadros (20 s)
+  450/556 cuadros (27 s)
+videos/fo_commonwealth_despues/atlas/render/T10_nuka_puestos.mp4: 556 cuadros en 34 s
+>> 15:28:16 python videos/fo_commonwealth_despues/atlas/hud.py T10_nuka_puestos --cuadros
+>> 15:28:38 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T11_castillo.json videos/fo_commonwealth_despues/atlas/render/T11_castillo.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/403 cuadros (2 s)
+  150/403 cuadros (9 s)
+  300/403 cuadros (16 s)
+videos/fo_commonwealth_despues/atlas/render/T11_castillo.mp4: 403 cuadros en 22 s
+>> 15:29:20 python videos/fo_commonwealth_despues/atlas/hud.py T11_castillo --cuadros
+>> 15:29:43 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T12_ferrocarril.json videos/fo_commonwealth_despues/atlas/render/T12_ferrocarril.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/314 cuadros (2 s)
+  150/314 cuadros (9 s)
+  300/314 cuadros (16 s)
+videos/fo_commonwealth_despues/atlas/render/T12_ferrocarril.mp4: 314 cuadros en 18 s
+>> 15:30:21 python videos/fo_commonwealth_despues/atlas/hud.py T12_ferrocarril --cuadros
+  marcador «EL FERROCARRIL»: der -> izq (no cabía en el marco)
+LISTO 15:30:25
+TERMINADO 15:30:25
+total 15212
+drwxr-xr-x 1 jaire 197609        0 Dec  9 14:39 .
+drwxr-xr-x 1 jaire 197609        0 Dec  9 15:24 ..
+-rw-r--r-- 1 jaire 197609 15570146 Dec  9 14:39 T1_intro_senal.mp4

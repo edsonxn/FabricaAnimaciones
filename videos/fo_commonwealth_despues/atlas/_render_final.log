@@ -1,0 +1,93 @@
+  espero GPU: turno de tes_tesoros_escondidos (llegó 16:03, antes que este)
+  espero GPU: python  nucleo/rehacer_tramos.py tes_tesoros_escondidos 561.5-570.8 --n 2
+  espero GPU: python  nucleo/rehacer_tramos.py tes_tesoros_escondidos 17.1-36.5 41.0-49.6 101.6-110.6 185.1-192.7 199.7-209.5 234.4-251.9 287.0-295.1 308.
+>> 16:13:12 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T2_intro_lugares.json videos/fo_commonwealth_despues/atlas/render/T2_intro_lugares.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/225 cuadros (2 s)
+  150/225 cuadros (9 s)
+videos/fo_commonwealth_despues/atlas/render/T2_intro_lugares.mp4: 225 cuadros en 13 s
+>> 16:13:44 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T7_goodneighbor.json videos/fo_commonwealth_despues/atlas/render/T7_goodneighbor.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/545 cuadros (2 s)
+  150/545 cuadros (9 s)
+  300/545 cuadros (16 s)
+  450/545 cuadros (23 s)
+videos/fo_commonwealth_despues/atlas/render/T7_goodneighbor.mp4: 545 cuadros en 28 s
+>> 16:14:32 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T8_mar_cero.json videos/fo_commonwealth_despues/atlas/render/T8_mar_cero.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/341 cuadros (2 s)
+  150/341 cuadros (7 s)
+  300/341 cuadros (14 s)
+videos/fo_commonwealth_despues/atlas/render/T8_mar_cero.mp4: 341 cuadros en 16 s
+>> 16:15:08 python nucleo/atlas3d/render.py videos/fo_commonwealth_despues/atlas/tomas/T9_far_harbor.json videos/fo_commonwealth_despues/atlas/render/T9_far_harbor.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/250 cuadros (2 s)
+  150/250 cuadros (8 s)
+videos/fo_commonwealth_despues/atlas/render/T9_far_harbor.mp4: 250 cuadros en 12 s
+>> 16:15:40 python videos/fo_commonwealth_despues/atlas/hud.py T2_intro_lugares
+T2_intro_lugares: 225 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T2_intro_lugares.mp4
+  espero GPU: python  nucleo/rehacer_tramos.py tes_tesoros_escondidos 17.1-36.5 41.0-49.6 101.6-110.6 185.1-192.7 199.7-209.5 234.4-251.9 287.0-295.1 308.
+>> 16:18:10 python videos/fo_commonwealth_despues/atlas/hud.py T2_intro_lugares --cuadros
+>> 16:18:32 python videos/fo_commonwealth_despues/atlas/hud.py T3_linea_111
+T3_linea_111: 296 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T3_linea_111.mp4
+  espero GPU: python  fab.py tes_tesoros_escondidos final
+>> 16:21:58 python videos/fo_commonwealth_despues/atlas/hud.py T3_linea_111 --cuadros
+>> 16:22:19 python videos/fo_commonwealth_despues/atlas/hud.py T4_concord_jared
+T4_concord_jared: 702 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T4_concord_jared.mp4
+  espero GPU: python  fab.py tes_tesoros_escondidos verificar
+>> 16:27:41 python videos/fo_commonwealth_despues/atlas/hud.py T4_concord_jared --cuadros
+>> 16:28:03 python videos/fo_commonwealth_despues/atlas/hud.py T5_sanctuary_1775
+T5_sanctuary_1775: 321 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T5_sanctuary_1775.mp4
+>> 16:29:44 python videos/fo_commonwealth_despues/atlas/hud.py T5_sanctuary_1775 --cuadros
+>> 16:30:21 python videos/fo_commonwealth_despues/atlas/hud.py T6_diamond_corte
+T6_diamond_corte: 628 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T6_diamond_corte.mp4
+>> 16:34:05 python videos/fo_commonwealth_despues/atlas/hud.py T6_diamond_corte --cuadros
+>> 16:34:31 python videos/fo_commonwealth_despues/atlas/hud.py T7_goodneighbor
+T7_goodneighbor: 545 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T7_goodneighbor.mp4
+>> 16:37:14 python videos/fo_commonwealth_despues/atlas/hud.py T7_goodneighbor --cuadros
+>> 16:37:39 python videos/fo_commonwealth_despues/atlas/hud.py T8_mar_cero
+T8_mar_cero: 341 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T8_mar_cero.mp4
+>> 16:38:51 python videos/fo_commonwealth_despues/atlas/hud.py T8_mar_cero --cuadros
+>> 16:39:12 python videos/fo_commonwealth_despues/atlas/hud.py T9_far_harbor
+T9_far_harbor: 250 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T9_far_harbor.mp4
+>> 16:40:09 python videos/fo_commonwealth_despues/atlas/hud.py T9_far_harbor --cuadros
+>> 16:40:31 python videos/fo_commonwealth_despues/atlas/hud.py T10_nuka_puestos
+T10_nuka_puestos: 556 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T10_nuka_puestos.mp4
+>> 16:42:17 python videos/fo_commonwealth_despues/atlas/hud.py T10_nuka_puestos --cuadros
+>> 16:42:39 python videos/fo_commonwealth_despues/atlas/hud.py T11_castillo
+T11_castillo: 403 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T11_castillo.mp4
+>> 16:43:56 python videos/fo_commonwealth_despues/atlas/hud.py T11_castillo --cuadros
+>> 16:44:17 python videos/fo_commonwealth_despues/atlas/hud.py T12_ferrocarril
+  marcador «EL FERROCARRIL»: der -> izq (no cabía en el marco)
+T12_ferrocarril: 314 cuadros → C:\FabricaAnimaciones\videos\fo_commonwealth_despues\atlas\final\T12_ferrocarril.mp4
+>> 16:45:25 python videos/fo_commonwealth_despues/atlas/hud.py T12_ferrocarril --cuadros
+  marcador «EL FERROCARRIL»: der -> izq (no cabía en el marco)
+LISTO 16:45:28
+TERMINADO 16:45:28
+total 159280
+drwxr-xr-x 1 jaire 197609        0 Dec  9 16:45 .
+drwxr-xr-x 1 jaire 197609        0 Dec  9 16:07 ..
+-rw-r--r-- 1 jaire 197609 15727268 Dec  9 16:41 T10_nuka_puestos.mp4
+-rw-r--r-- 1 jaire 197609 18470279 Dec  9 16:43 T11_castillo.mp4
+-rw-r--r-- 1 jaire 197609 12682779 Dec  9 16:45 T12_ferrocarril.mp4
+-rw-r--r-- 1 jaire 197609 15570146 Dec  9 14:39 T1_intro_senal.mp4
+-rw-r--r-- 1 jaire 197609  9758623 Dec  9 16:16 T2_intro_lugares.mp4
+-rw-r--r-- 1 jaire 197609  5956456 Dec  9 16:19 T3_linea_111.mp4
+-rw-r--r-- 1 jaire 197609 17298271 Dec  9 16:24 T4_concord_jared.mp4
+-rw-r--r-- 1 jaire 197609  9610477 Dec  9 16:29 T5_sanctuary_1775.mp4
+-rw-r--r-- 1 jaire 197609 21236105 Dec  9 16:33 T6_diamond_corte.mp4
+-rw-r--r-- 1 jaire 197609 20401432 Dec  9 16:36 T7_goodneighbor.mp4
+-rw-r--r-- 1 jaire 197609  9743184 Dec  9 16:38 T8_mar_cero.mp4
+-rw-r--r-- 1 jaire 197609  6611716 Dec  9 16:39 T9_far_harbor.mp4

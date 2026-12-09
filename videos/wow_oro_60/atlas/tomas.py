@@ -153,6 +153,8 @@ def toma(nombre, g0, g1, capas, camara, **EX):
             c["camina"] = [[round(a - g0, 3), u, v] for a, u, v in c["camina"]]
         if c.get("crecer"):
             c["crecer"] = [round(x - g0, 3) for x in c["crecer"]]
+        if c.get("anims"):
+            c["anims"] = [[round(x[0] - g0, 3), *x[1:]] for x in c["anims"]]
         return c
     for k in ("noche", "desenfoque"):
         if isinstance(EX.get(k), list) and EX[k] and isinstance(EX[k][0], list):
@@ -1878,6 +1880,907 @@ toma("peste_1", P0, P1, pp, camp, sol=[-30, 58, 40], desenfoque=[[P0, 7], [t0D +
 HUECOS["peste_1"] = [[round(q_zep + .1, 2), round(q_vue + .2, 2), "barco o zepelín de facción cruzando a los Reinos del Este (viaje real)"],
                      [round(t1D + 1.1, 2), round(s_och2 - .2, 2), "trols Mossflayer en Zul'Mashar: farmear y soltar tela rúnica"],
                      [round(u_fama - .2, 2), round(u_fama2 - .4, 2), "Tyr's Hand en la Peste del Este (la ciudad escarlata)"]]
+# ======================================================================= strat_1 · STRATHOLME (farmeo 12): tres tomas, un solo mapa por toma
+# strat_1a: papel peste_norte, la losa de la Peste vuelve a subir y la cámara viaja AL NORTE de la zona hasta Stratholme.
+#   ★ «la ciudad que Arthas purgó» → la ciudad del mapa M ARDE (fuego, chispas y humo en 5 puntos) mientras la cámara baja.
+# strat_1b: el mapa ORIGINAL de la Guía de mazmorras, sus DOS pisos lado a lado (2017-1 vivo | 2017-2 muerto), como una mesa.
+#   «dos mitades» → una costura dorada parte el mapa · «el lado vivo» → la mitad izquierda sube con glow cálido · «el lado
+#   muerto» → la derecha sube con glow verde y niebla · «Orbes rectos del lado vivo» → el lado muerto se apaga y baja ·
+#   «grupo de cinco» → los 5 íconos de clase en la puerta · «Cruzada Escarlata» → estandartes escarlata en las plazas ·
+#   «una vuelta por hora» → el bucle por las calles hasta el Trono Carmesí · «Orbe… diecisiete telas… cuatro de oro» → botín ·
+#   «con jefes» → los cráneos del mapa se encienden rojos · ★ «el botín de Jarien y Sothos ahora va al grupo» → el COFRE del
+#   juego en el Trono Carmesí reparte cinco rutas a los cinco íconos; «Antes… el que abría el cofre» → una sola ruta, al
+#   pícaro; «el pícaro» → una X roja la tacha y vuelven las cinco · «Timmy y Ramstein» → sus plazas en cada mitad, REAPARECEN ·
+#   ★ «tope: cinco entradas por hora, antes eran diez» → el reloj del juego con un anillo de diez marcas: cinco de oro y
+#   cinco fantasmas grises que se apagan.
+# strat_1c: de vuelta al papel: «sales de la Capilla, subes al norte hasta las puertas» → la ruta por el camino; «para
+#   reparar, de vuelta a la Capilla» → la ruta de regreso con el martillo · ★ «no tiene herrero amable» → martillo TACHADO.
+S0, S1 = ESC["strat_1"][0], ESC["strat_1"][1]
+a_nor, a_pes, a_str, a_ciu, a_art, a_hoy = (W("strat_1_0", "norte"), W("strat_1_0", "Peste"), W("strat_1_0", "Stratholme"),
+                                            W("strat_1_0", "ciudad"), W("strat_1_0", "Arthas"), W("strat_1_0", "Hoy"))
+b_dos, b_mit, b_viv, b_mue = W("strat_1_0", "dos"), W("strat_1_0", "mitades"), W("strat_1_0", "vivo"), W("strat_1_0", "muerto")
+c_farm, c_orb, c_viv, c_gru, c_cin, c_cru, c_niv, c_ses = (W("strat_1_1", "Farmeo"), W("strat_1_1", "Orbes"), W("strat_1_1", "vivo"),
+    W("strat_1_1", "grupo"), W("strat_1_1", "cinco"), W("strat_1_1", "Cruzada"), W("strat_1_1", "nivel"), W("strat_1_1", "sesenta"))
+d_vue, d_hor, d_orb, d_die, d_tel, d_cua, d_oro, d_mod, d_jef = (W("strat_1_2", "vuelta"), W("strat_1_2", "hora"), W("strat_1_2", "Orbe"),
+    W("strat_1_2", "diecisiete"), W("strat_1_2", "telas"), W("strat_1_2", "cuatro"), W("strat_1_2", "oro"), W("strat_1_2", "Modesto"),
+    W("strat_1_2", "jefes"))
+e_nov, e_dic, e_bot, e_jar, e_aho, e_gru, e_ant, e_abr, e_cof, e_cas, e_pic = (W("strat_1_3", "novedad"), W("strat_1_3", "diciembre"),
+    W("strat_1_3", "botin"), W("strat_1_3", "Jarien"), W("strat_1_3", "ahora"), W("strat_1_3", "grupo"), W("strat_1_3", "Antes"),
+    W("strat_1_3", "abria"), W("strat_1_3", "cofre"), W("strat_1_3", "casualmente"), W("strat_1_3", "picaro"))
+f_tim, f_ram, f_vol, f_apa, f_rec, f_tope, f_cin, f_hor, f_ant, f_die = (W("strat_1_4", "Timmy"), W("strat_1_4", "Ramstein"),
+    W("strat_1_4", "volvian"), W("strat_1_4", "aparecer"), W("strat_1_4", "recuerda"), W("strat_1_4", "tope"), W("strat_1_4", "cinco"),
+    W("strat_1_4", "hora"), W("strat_1_4", "antes"), W("strat_1_4", "diez"))
+g_par, g_sal, g_cap, g_nor, g_pue, g_rep, g_vue, g_cap2, g_str, g_her, g_ama = (W("strat_1_5", "Para"), W("strat_1_5", "sales"),
+    W("strat_1_5", "Capilla"), W("strat_1_5", "norte"), W("strat_1_5", "puertas"), W("strat_1_5", "reparar"), W("strat_1_5", "vuelta"),
+    W("strat_1_5", "Capilla", 1), W("strat_1_5", "Stratholme"), W("strat_1_5", "herrero"), W("strat_1_5", "amable"))
+SA1, SB1 = a_hoy - .05, g_par - .05                                  # cortes: 1a → 1b en «Hoy» · 1b → 1c en «Para llegar»
+STR0, PUE0 = MP(.30, .10), MP(.31, .18)                              # Stratholme y sus puertas en el mapa M (a ojo sobre el ícono)
+CAMI0 = [CAP0, MP(.66, .52), MP(.58, .30), MP(.45, .27), MP(.33, .22), PUE0]   # camino de la Capilla a las puertas (a ojo)
+
+# --------------------------------------------------------------- strat_1a · al norte, la ciudad que arde
+L_ = lambda t: round(t - S0, 3)
+losaA, POLA = ZONA("peste_norte", "peste_este", [(a_pes - .1, None)], puntos=[STR0, PUE0])
+STR, PUE = adentro(POLA, STR0), adentro(POLA, PUE0)
+losaA[0].update(brillo=VERDE_P, brilloAncho=2.4, tinte="#b4d68a", tinteK=.2, gris=.15)
+pa = [PAPEL("peste_norte", gris=.28, sat=[[S0, .85], [a_pes + .4, .6], [SA1, .6]])] + losaA
+pa += [dict(tipo="niebla", n=36, poligono=POLA, color=NIEBLA_P, tam=6, alto=1.4, deriva=[.0025, .001], semilla=81,
+            op=[[a_pes, 0], [a_pes + 1.4, .26], [SA1, .26]]),
+       dict(tipo="sello", u=STR[0], v=STR[1], radio=2.4, color="#ff9a4a", t0=a_str - .05, dur=.6, gira=3, haz=5, semilla=401,
+            op=[[a_str - .1, 0], [a_str, 1], [SA1, 1]]),
+       LET(a_str - .05, SA1 + .2, STR, "STRATHOLME", sub="la ciudad que Arthas purgó", dy=5.0, px=30),
+       flecha(MP(.5, .55), off(STR, 1.2, 2.2), a_nor - .05, "#e9d29a", dur=1.2, ancho=1.0, arco=2.6, curva=-.06,
+              op=[[a_str + .6, 1], [a_str + 1.2, 0]])]
+# ★ «la ciudad que Arthas purgó» → la ciudad del mapa M arde: fuego, chispas y humo en 5 puntos del casco
+FUE = [off(STR, -1.4, -.6), off(STR, .9, -1.0), off(STR, .2, .7), off(STR, -.6, 1.6), off(STR, 1.7, .9)]
+pa += [dict(tipo="fuego", puntos=[[p[0], p[1], .8 if k % 2 else 1.0, .2] for k, p in enumerate(FUE)], llamas=7, chispas=26,
+            humo=4, luzInt=5, viento=[.4, -.2], semilla=47, op=[[a_ciu - .2, 0], [a_art - .1, 1], [SA1, 1]]),
+       polvo(a_art, .7, u=STR[0], v=STR[1], radio=.02, n=30, trozos=8, tam=.8, vel=.8, sube=.9, color="#3a2a22", semilla=403)]
+cama = [dict(t=S0, u=.60, v=.50, dist=60, incl=58, giro=12),
+        dict(t=a_nor + .3, u=(MIDZ[0] + STR[0]) / 2, v=(MIDZ[1] + STR[1]) / 2, dist=50, incl=56, giro=8),
+        dict(t=a_str + .2, u=STR[0], v=STR[1] + .04, dist=30, incl=56, giro=2),
+        dict(t=a_art + .2, u=STR[0], v=STR[1] + .02, dist=24, incl=62, giro=-2),
+        dict(t=SA1, u=STR[0], v=STR[1] + .01, dist=18, incl=70, giro=0)]
+toma("strat_1a", S0, SA1, pa, cama, sol=[-30, 58, 40], desenfoque=[[S0, 7], [SA1, 8]], focoRango=.2,
+     estrella=["«la ciudad que Arthas purgó» → la ciudad del mapa M ARDE (fuego, chispas y humo en 5 puntos) mientras la cámara baja sobre ella → principio 2 (el verbo le pasa al mapa)"],
+     anclas=dict(stratholme=[*STR, 2.0]))
+
+# --------------------------------------------------------------- strat_1b · la mazmorra: los dos pisos de la guía, lado a lado
+MAZ = f"{R}/mapas/mazmorras"
+DB = 100 * 2672 / 8176                                                # fondo del mapa doble (8176x2672) en unidades
+
+
+def offB(p, du, dv):
+    return [round(p[0] + du / 100, 4), round(p[1] + dv / DB, 4)]
+
+
+def RECT(u0, v0, u1, v1):
+    return [[u0, v0], [u1, v0], [u1, v1], [u0, v1]]
+
+
+VIVO, MUERTO = RECT(.015, .03, .485, .97), RECT(.515, .03, .985, .97)
+ENT, ENT_M = [.33, .89], [.825, .90]
+CRUZ, MERC, REY, TRONO, TESO, DEG = [.17, .21], [.29, .21], [.335, .50], [.10, .81], [.04, .50], [.715, .19]
+TIMMY = [.245, .175]
+JEFES = [[.30, .32], [.367, .195], [.148, .40], [.135, .73], TIMMY, [.10, .81]]
+tVi, tMu = b_viv - .05, b_mue - .05
+WARM, VERDE_M = "#ffcf7a", "#8fe07a"
+gb0 = SA1
+pb = [dict(tipo="mapa", textura=f"{MAZ}/strat_doble_4k.jpg", segs=64, relieve=0, orla=.3, falda="#0d0b08",
+           gris=[[gb0, .08], [tVi - .3, .08], [tVi + .2, .3], [c_orb + .6, .3], [e_nov, .3], [e_nov + .6, .12], [SB1, .12]])]
+# «dos mitades» → costura dorada que parte el mapa en dos
+pb += [dict(tipo="ruta", ruta=[[.5, .04], [.5, .96]], t0=b_dos - .1, dur=.7, color=ORO, borde="#3a2508", ancho=.45, guion=1.2, hueco=.35,
+            dy=.14, punta=False, op=[[b_dos - .1, 1], [c_farm, 1], [c_farm + .6, 0]]),
+       LET(b_mit - .1, tVi - .1, [.5, .5], "DOS MITADES", dy=3.6, px=34)]
+# «el lado vivo» / «el lado muerto» → cada mitad sube en su losa (glow cálido / verde con niebla)
+pb += [dict(tipo="losa", poligono=VIVO, textura=f"{MAZ}/strat_doble_4k.jpg", tinteK=.03, grosor=1.0, brillo=WARM, brilloAncho=2.6,
+            elev=[[tVi, 0], [tVi + .8, 1.4], [SB1, 1.4]], sale=[[tVi - .1, 0], [tVi + .35, 1]], op=[[tVi - .1, 0], [tVi, 1]]),
+       polvo(tVi, .9, poligono=VIVO, n=60, trozos=20, tam=2.0, vel=1.8, sube=1.5, semilla=411),
+       LET(b_viv - .05, c_farm - .1, [.25, .60], "LADO VIVO", sub="la Cruzada Escarlata", dy=4.0, px=32),
+       dict(tipo="losa", poligono=MUERTO, textura=f"{MAZ}/strat_doble_4k.jpg", tinteK=.03, grosor=1.0, brillo=VERDE_M, brilloAncho=2.6,
+            gris=[[c_orb + .2, 0], [c_viv, .6]],
+            elev=[[tMu, 0], [tMu + .8, 1.4], [c_viv - .2, 1.4], [c_viv + .6, 0]], sale=[[tMu - .1, 0], [tMu + .35, 1], [c_viv + .3, 1], [c_viv + .9, 0]],
+            op=[[tMu - .1, 0], [tMu, 1], [c_viv + .8, 1], [c_viv + 1.0, 0]]),
+       polvo(tMu, .9, poligono=MUERTO, n=60, trozos=20, tam=2.0, vel=1.8, sube=1.5, color="#a8c8a0", semilla=412),
+       dict(tipo="niebla", n=40, poligono=MUERTO, color="#8fbf6a", tam=6, alto=1.4, deriva=[.002, .001], semilla=413,
+            op=[[tMu, 0], [tMu + 1.0, .34], [c_orb, .34], [c_viv + .4, 0]]),
+       LET(b_mue - .05, c_farm - .1, [.75, .60], "LADO MUERTO", sub="los no-muertos", dy=4.0, px=32)]
+# «Farmeo número doce: los Orbes rectos del lado vivo» → sello en la puerta del lado vivo + el Orbe recto del juego
+ORBE = [.42, .66]
+pb += [dict(tipo="sello", u=ENT[0], v=ENT[1], radio=2.2, color=ORO, t0=c_farm - .05, dur=.6, gira=3, haz=5, semilla=421,
+            op=[[c_farm - .1, 0], [c_farm, 1], [c_cru, 1], [c_cru + .5, 0]]),
+       LET(c_farm - .05, c_orb - .1, offB(ENT, 0, -4.0), "FARMEO 12", dy=3.2, px=36),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_gem_pearl_03"), u=ORBE[0], v=ORBE[1], ancho=2.2, giro=-6, t0=c_orb - .1, dur=.5,
+            alto=3.0, dy=.2, borde="#9fd8ff", op=[[c_orb - .15, 0], [c_orb, 1], [c_cru - .1, 1], [c_cru + .4, 0]]),
+       LET(c_orb - .05, c_cru - .2, ORBE, "ORBES RECTOS", sub="del lado vivo", dy=4.6, px=28)]
+# «en grupo de cinco» → los cinco íconos de clase en la puerta (se quedan hasta el reparto del cofre)
+CLASES = ["classicon_warrior", "classicon_priest", "classicon_mage", "classicon_paladin", "classicon_rogue"]
+GRUPO = [[.255 + .04 * k, .72] for k in range(5)]
+ROGUE = GRUPO[4]
+for k, (ico, p) in enumerate(zip(CLASES, GRUPO)):
+    t = c_gru - .05 + k * .1
+    pb += [dict(tipo="lamina", imagen=icono_grande(ico), u=p[0], v=p[1], ancho=1.9, giro=-8 + 4 * k, t0=t, dur=.45, alto=2.4, dy=.2,
+                borde="#e9d29a", op=[[t - .05, 0], [t + .1, 1], [d_vue - .2, 1], [d_vue + .2, .0], [e_bot - .2, 0], [e_bot + .2, 1],
+                                     [f_tim - .3, 1], [f_tim + .2, 0]])]
+pb += [LET(c_cin - .05, c_cru - .2, offB(GRUPO[2], 0, -3.0), "GRUPO DE 5", dy=3.0, px=30)]
+# «contra la Cruzada Escarlata de nivel 57 a 60» → estandartes escarlata en las plazas del lado vivo
+for k, p in enumerate([CRUZ, MERC, REY, [.22, .45]]):
+    t = c_cru + k * .15
+    pb += [dict(tipo="bandera", u=p[0], v=p[1], alto=3.2, t0=t, t1=d_mod - .2, color="#b0141c", orla="#f0e6d0", emblema="leon", giro=-10 + 7 * k)]
+pb += [LET(c_cru - .05, d_vue - .2, [.26, .36], "CRUZADA ESCARLATA", sub="nivel 57-60", dy=4.4, px=28)]
+# «una vuelta por hora» → el bucle por las calles: puerta → Plaza del Rey → Mercado → Cruzados → pasillo del oeste → Trono
+VUELTA = [ENT, [.33, .74], [.33, .60], REY, [.31, .40], [.30, .32], [.30, .24], MERC, [.23, .22], CRUZ, [.155, .28], [.148, .38],
+          [.125, .47], [.11, .58], [.12, .68], [.135, .73], TRONO]
+pb += [dict(tipo="ruta", ruta=VUELTA, t0=d_vue - .1, dur=d_orb - d_vue + .2, color="#f4e6c0", borde="#3a2410", ancho=.32, guion=.6, hueco=.4,
+            dy=.14, op=[[d_vue - .1, 1], [d_mod - .2, 1], [d_mod + .2, 0]]),
+       LET(d_vue - .05, d_orb - .1, [.20, .62], "1 VUELTA POR HORA", sub="en el juego original", dy=3.6, px=28)]
+# «algo más de un Orbe recto… diecisiete telas rúnicas… cuatro de oro la hora» → el botín, en fila sobre el papel vacío
+for k, (ico, t, txt, brd) in enumerate([("inv_misc_gem_pearl_03", d_orb, "1+ ORBE", "#9fd8ff"),
+                                         ("inv_fabric_purplefire_01", d_die, "17 TELAS", "#c08aff"),
+                                         ("inv_misc_coin_01", d_cua, "~4 DE ORO/H", "#e0b850")]):
+    p = [.205 + .05 * k, .58]
+    pb += [dict(tipo="lamina", imagen=icono_grande(ico), u=p[0], v=p[1], ancho=2.0, giro=-6 + 6 * k, t0=t - .1, dur=.5, alto=2.6, dy=.2,
+                borde=brd, op=[[t - .15, 0], [t, 1], [d_mod - .1, 1], [d_mod + .3, 0]]),
+           LET(t - .05, d_mod - .1, p, txt, dy=4.0, px=26)]
+# «Modesto, pero con jefes» → los cráneos de jefe del mapa se encienden rojos
+for k, p in enumerate(JEFES):
+    t = d_jef - .1 + k * .07
+    pb += [dict(tipo="sello", u=p[0], v=p[1], radio=1.0, color=ROJO, t0=t, dur=.4, gira=-2, haz=3, semilla=430 + k,
+                op=[[t - .05, 0], [t, 1], [e_jar - .3, 1], [e_jar + .2, 0]])]
+pb += [LET(d_jef - .05, e_nov - .2, [.24, .30], "CON JEFES", dy=3.4, px=30)]
+# «novedad del primero de diciembre» → letrero
+pb += [LET(e_nov - .05, e_aho - .1, [.25, .14], "NOVEDAD · 1 DE DICIEMBRE", dy=3.8, px=30)]
+# ★ «el botín de Jarien y Sothos ahora va al grupo» → el COFRE del juego en el Trono Carmesí reparte a los cinco
+COFRE = offB(TRONO, 1.2, -.6)
+pb += [dict(tipo="modelo", gltf=WX + "/world/generic/activedoodads/chest01/chest01.glb", u=COFRE[0], v=COFRE[1], alto=1.6, giro=30,
+            t0=e_bot - .1, t1=f_tim + .3),
+       polvo(e_bot - .1, .6, u=COFRE[0], v=COFRE[1], radio=.015, n=24, trozos=6, tam=.6, vel=.7, sube=.6, color="#e0c080", semilla=441),
+       dict(tipo="sello", u=COFRE[0], v=COFRE[1], radio=1.8, color="#c08aff", t0=e_jar - .05, dur=.6, gira=2, haz=4, semilla=442,
+            op=[[e_jar - .1, 0], [e_jar, 1], [f_tim - .3, 1], [f_tim + .2, 0]]),
+       LET(e_jar - .05, e_ant - .1, offB(TRONO, 0, -3.0), "JARIEN Y SOTHOS", sub="su cofre, en el Trono Carmesí", dy=4.2, px=28)]
+for k, p in enumerate(GRUPO):                                        # «ahora va al grupo» → cinco rutas a los cinco
+    pb += [flecha(COFRE, p, e_aho + k * .08, ORO, dur=.9, ancho=.55, arco=1.8, curva=.02 * (k - 2), op=[[e_ant - .1, 1], [e_ant + .3, 0]])]
+    t = e_pic + .5 + k * .06                                         # … y vuelven tras tachar al pícaro
+    pb += [flecha(COFRE, p, t, ORO, dur=.6, ancho=.55, arco=1.8, curva=.02 * (k - 2), op=[[f_tim - .3, 1], [f_tim + .1, 0]])]
+pb += [LET(e_aho - .05, e_ant - .1, offB(GRUPO[2], 0, -3.2), "AHORA: AL GRUPO", dy=3.2, px=30),
+       flecha(COFRE, ROGUE, e_abr - .1, "#e0e0ea", dur=1.0, ancho=.7, arco=1.8, curva=-.04, op=[[e_pic + .3, 1], [e_pic + .6, 0]]),
+       LET(e_ant - .05, e_pic - .1, offB(GRUPO[2], 0, -3.2), "ANTES: EL QUE ABRÍA EL COFRE", dy=3.2, px=28),
+       LET(e_cas - .05, e_pic + 1.0, offB(ROGUE, 1.0, 2.6), "«CASUALMENTE» EL PÍCARO", dy=2.6, px=26)]
+X1, X2, X3, X4 = offB(ROGUE, -1.4, -1.4), offB(ROGUE, 1.4, 1.4), offB(ROGUE, -1.4, 1.4), offB(ROGUE, 1.4, -1.4)
+for k, (a, b) in enumerate([(X1, X2), (X3, X4)]):                    # «el pícaro» → X roja encima del ícono
+    pb += [dict(tipo="ruta", ruta=[a, b], t0=e_pic + .05 + k * .15, dur=.25, color=ROJO, borde="#2a0a06", ancho=.5, guion=3, hueco=.01,
+                dy=2.8, punta=False, op=[[e_pic, 1], [f_tim - .3, 1], [f_tim + .1, 0]])]
+# «Timmy y Ramstein, que no volvían a aparecer» → sus plazas, una en cada mitad: REAPARECEN
+for k, (p, nom) in enumerate([(TIMMY, "TIMMY EL CRUEL"), (DEG, "RAMSTEIN EL GLOTÓN")]):
+    t = (f_tim, f_ram)[k]
+    pb += [dict(tipo="sello", u=p[0], v=p[1], radio=2.2, color=ROJO, t0=t - .05, dur=.6, gira=3 - 6 * k, haz=5, semilla=450 + k,
+                op=[[t - .1, 0], [t, 1], [f_rec, 1], [f_rec + .5, 0]]),
+           LET(t - .05, f_rec + .1, p, nom, sub="plaza de los Cruzados" if k == 0 else "plaza del Degolladero", dy=4.4, px=28),
+           dict(tipo="nova", u=p[0], v=p[1], radio=3.2, t0=f_apa - .1, t1=f_rec + .3, cada=1.0, color=ORO, intensidad=22)]
+pb += [LET(f_vol - .05, f_rec + .1, [.48, .34], "REAPARECEN", dy=3.0, px=34),
+       flecha(TIMMY, offB(DEG, -1.5, .6), f_vol, "#e9d29a", dur=1.0, ancho=.7, arco=4.0, curva=-.05, op=[[f_rec, 1], [f_rec + .5, 0]])]
+# ★ «el tope: cinco entradas por hora, que antes eran diez» → el reloj del juego y un anillo de diez marcas
+RELOJ = [.5, .56]
+pb += [dict(tipo="lamina", imagen=icono_grande("inv_misc_pocketwatch_01"), u=RELOJ[0], v=RELOJ[1], ancho=2.6, giro=0, t0=f_tope - .1, dur=.5,
+            alto=2.4, dy=.2, borde="#e9d29a", op=[[f_tope - .15, 0], [f_tope, 1], [SB1 - .3, 1], [SB1, 0]]),
+       LET(f_cin - .05, SB1, offB(RELOJ, 0, 5.0), "TOPE: 5 ENTRADAS POR HORA", sub="antes eran 10", dy=2.6, px=30)]
+for k in range(10):
+    a = math.radians(-90 + 36 * k)
+    p = offB(RELOJ, 4.2 * math.cos(a), 4.2 * math.sin(a))
+    if k < 5:
+        t = f_cin - .05 + k * .1
+        op = [[t - .05, 0], [t, 1], [SB1 - .2, 1], [SB1, 0]]
+        col = ORO
+    else:
+        t = f_die - .1 + (k - 5) * .06
+        op = [[t - .05, 0], [t, .55], [t + .5, .55], [SB1 - .3, .15], [SB1, 0]]
+        col = "#8a8a8a"
+    pb += [dict(tipo="sello", u=p[0], v=p[1], radio=.7, color=col, t0=t, dur=.4, gira=2, semilla=460 + k, op=op)]
+camb = [dict(t=gb0, u=.25, v=.16, dist=22, incl=66, giro=0),                       # entra sobre el rótulo de la guía
+        dict(t=b_mit + .3, u=.5, v=.5, dist=80, incl=56, giro=0),                  # abre: los dos pisos
+        dict(t=tVi + .5, u=.30, v=.52, dist=60, incl=54, giro=-6),
+        dict(t=tMu + .5, u=.70, v=.52, dist=60, incl=54, giro=6),
+        dict(t=c_farm + .3, u=.36, v=.66, dist=50, incl=56, giro=0),
+        dict(t=c_gru + .3, u=.33, v=.70, dist=34, incl=54, giro=-4),
+        dict(t=c_cru + .4, u=.27, v=.38, dist=46, incl=52, giro=-8),
+        dict(t=d_vue + .2, u=.23, v=.48, dist=56, incl=58, giro=-6),
+        dict(t=d_orb + .2, u=.24, v=.60, dist=40, incl=54, giro=-3),
+        dict(t=d_jef + .3, u=.24, v=.45, dist=56, incl=56, giro=0),
+        dict(t=e_bot, u=.13, v=.76, dist=30, incl=52, giro=-14),                   # el cofre en el Trono Carmesí
+        dict(t=e_gru + .3, u=.22, v=.74, dist=42, incl=54, giro=-8),
+        dict(t=e_cof + .3, u=.24, v=.75, dist=38, incl=54, giro=-4),
+        dict(t=e_pic + .6, u=.27, v=.73, dist=34, incl=54, giro=0),
+        dict(t=f_tim + .3, u=.48, v=.30, dist=80, incl=56, giro=0),                # Timmy y Ramstein, cada uno en su mitad
+        dict(t=f_apa + .4, u=.48, v=.34, dist=76, incl=56, giro=2),
+        dict(t=f_tope + .3, u=.5, v=.58, dist=32, incl=56, giro=4),                # el reloj
+        dict(t=f_die + .3, u=.5, v=.58, dist=30, incl=58, giro=6),
+        dict(t=SB1, u=.42, v=.72, dist=40, incl=62, giro=2)]
+toma("strat_1b", gb0, SB1, pb, camb, sol=[-40, 70, 30], desenfoque=8, focoRango=.2,
+     estrella=["«el botín de Jarien y Sothos ahora va al grupo… antes, el que abría el cofre, casualmente el pícaro» → el COFRE del juego en el Trono Carmesí reparte cinco rutas a los cinco íconos de clase; antes, una sola al pícaro, que una X roja tacha → principio 2 (la frase se vuelve gesto)",
+               "«tope: cinco entradas por hora, que antes eran diez» → el reloj del juego con un anillo de diez marcas: cinco de oro y cinco fantasmas grises → principio 4 (la interfaz del juego como prueba)"],
+     anclas=dict(puerta=[*ENT, 1.5], trono=[*TRONO, 1.5], cruzados=[*CRUZ, 1.5], degolladero=[*DEG, 1.5], reloj=[*RELOJ, 1.5]))
+
+# --------------------------------------------------------------- strat_1c · el camino: Capilla ⇄ puertas, y sin herrero
+losaC, POLC = ZONA("peste_norte", "peste_este", [(SB1 - 1.0, None)], puntos=[STR0, PUE0, CAP0])
+losaC[0].update(brillo=VERDE_P, brilloAncho=2.2, tinte="#b4d68a", tinteK=.2, gris=.15)
+CAMI = [adentro(POLC, p) for p in CAMI0]
+STRc, PUEc, CAPc = adentro(POLC, STR0), adentro(POLC, PUE0), adentro(POLC, CAP0)
+pc = [PAPEL("peste_norte", gris=.28, sat=.6)] + losaC[:1]
+pc += [dict(tipo="sello", u=CAPc[0], v=CAPc[1], radio=2.0, color="#ffe9a0", t0=g_cap - .05, dur=.6, gira=2, haz=5, semilla=471,
+            op=[[g_cap - .1, 0], [g_cap, 1], [S1, 1]]),
+       LET(g_cap - .05, g_pue + .4, CAPc, "CAPILLA", sub="de la Esperanza de la Luz", dy=4.6, px=26),
+       dict(tipo="ruta", ruta=CAMI, t0=g_sal, dur=g_pue - g_sal + .3, color="#f4e6c0", borde="#3a2410", ancho=.3, guion=.6, hueco=.4, dy=.14,
+            op=[[g_sal, 1], [g_rep, 1], [g_rep + .4, .35], [S1, .35]]),
+       LET(g_nor - .05, g_rep - .1, off(CAMI[2], 1.5, -1.5), "AL NORTE", dy=3.2, px=26),
+       dict(tipo="sello", u=PUEc[0], v=PUEc[1], radio=1.8, color=ORO, t0=g_pue - .05, dur=.6, gira=-3, haz=4, semilla=472,
+            op=[[g_pue - .1, 0], [g_pue, 1], [g_rep + .3, 1], [g_rep + .8, 0]]),
+       LET(g_pue - .05, g_rep - .1, PUEc, "PUERTAS DE STRATHOLME", dy=4.2, px=26),
+       # «para reparar, de vuelta a la Capilla» → ruta de regreso en oro + el martillo del juego en la Capilla
+       dict(tipo="ruta", ruta=CAMI[::-1], t0=g_rep + .1, dur=g_cap2 - g_rep + .2, color=ORO, borde="#3a2508", ancho=.34, guion=.9, hueco=.4,
+            dy=.18, op=[[g_rep, 1], [S1, 1]]),
+       dict(tipo="lamina", imagen=icono_grande("trade_blacksmithing"), u=off(CAPc, 2.6, 2.4)[0], v=off(CAPc, 2.6, 2.4)[1], ancho=1.8, giro=6,
+            t0=g_cap2 - .1, dur=.5, alto=2.4, dy=.2, borde="#c9a24a", op=[[g_cap2 - .15, 0], [g_cap2, 1], [S1, 1]]),
+       LET(g_rep - .05, g_str - .1, off(CAPc, 0, 3.6), "REPARAR: EN LA CAPILLA", dy=3.4, px=26),
+       dict(tipo="nova", u=CAPc[0], v=CAPc[1], radio=3.0, t0=g_cap2, t1=g_cap2 + 1.2, cada=2.0, color="#ffe9a0", intensidad=18)]
+# ★ «Stratholme no tiene herrero amable» → el martillo del juego sobre la ciudad, TACHADO en rojo
+HM = off(STRc, 0, -1.0)
+pc += [dict(tipo="lamina", imagen=icono_grande("trade_blacksmithing"), u=HM[0], v=HM[1], ancho=2.0, giro=-4, t0=g_str - .1, dur=.5, alto=2.8,
+            dy=.2, borde="#8a8a8a", op=[[g_str - .15, 0], [g_str, 1], [S1, 1]]),
+       LET(g_her - .05, S1, off(STRc, 0, -1.0), "SIN HERRERO", sub="Stratholme", dy=5.6, px=30)]
+for k, (a, b) in enumerate([(off(HM, -1.4, -1.4), off(HM, 1.4, 1.4)), (off(HM, -1.4, 1.4), off(HM, 1.4, -1.4))]):
+    pc += [dict(tipo="ruta", ruta=[a, b], t0=g_her + k * .15, dur=.25, color=ROJO, borde="#2a0a06", ancho=.5, guion=3, hueco=.01,
+                dy=3.2, punta=False)]
+camc = [dict(t=SB1, u=PUEc[0], v=PUEc[1] + .01, dist=20, incl=66, giro=0),           # arranca cerca de las puertas (sigue a 1b)
+        dict(t=g_sal + .2, u=(PUEc[0] + CAPc[0]) / 2, v=(PUEc[1] + CAPc[1]) / 2 + .03, dist=48, incl=56, giro=-10),
+        dict(t=g_pue + .3, u=(PUEc[0] + CAPc[0]) / 2, v=(PUEc[1] + CAPc[1]) / 2 + .02, dist=46, incl=56, giro=-14),
+        dict(t=g_cap2 + .3, u=CAPc[0] - .02, v=CAPc[1] + .01, dist=34, incl=54, giro=-18),
+        dict(t=g_str + .3, u=STRc[0], v=STRc[1] + .03, dist=30, incl=54, giro=-10),
+        dict(t=S1, u=STRc[0], v=STRc[1] + .03, dist=26, incl=54, giro=-6)]
+toma("strat_1c", SB1, S1, pc, camc, sol=[-30, 58, 40], desenfoque=7, focoRango=.2,
+     estrella=["«Stratholme no tiene herrero amable» → el martillo del juego sobre la ciudad, tachado con una X roja → principio 2 (la frase se vuelve gesto)"],
+     anclas=dict(capilla_c=[*CAPc, 2.0], puertas=[*PUEc, 2.0]))
+HUECOS["strat_1b"] = [[round(c_cru - .05, 2), round(E("strat_1_1") + .2, 2), "grupo de cinco contra la Cruzada Escarlata en el lado vivo de Stratholme"],
+                      [round(d_mod - .1, 2), round(E("strat_1_2") + .2, 2), "un jefe de Stratholme cayendo (lado vivo)"],
+                      [round(f_tim - .05, 2), round(f_rec - .1, 2), "Timmy el Cruel / Ramstein el Glotón en Stratholme"]]
+
+# ======================================================================= oeste_1 · TIERRAS DE LA PESTE DEL OESTE: los obreros escarlata de Vega del Amparo (farmeo 13)
+# Papel peste_norte + losa de la Peste del OESTE con su mapa M (Vega del Amparo, El Baluarte, Campamento del Orvallo…).
+# Forma PROPIA: la cámara arranca sobre la Peste del Este (donde acabó strat_1c) y se DESLIZA de lado hacia el oeste («justo al
+# lado»), abriendo para que se lean los dos vecinos; luego baja en picado al pueblo y se queda MUY cerca (dist 12-14) en una
+# órbita corta; al final sale alta y se inclina AL SUR («toca bajar hacia el fuego»), sin 3D grande (0 %: es una toma de ubicar
+# y de ruta). Enriquecida con árboles, setas y utilería DEL JUEGO del bioma plagueland y de generic_human (U16, biblioteca).
+# Dirección por frase:
+#  «Peste del Oeste» → la losa sube con glow pardo · «entre Tirisfal y la Peste del Este» → letreros a cada lado y dos
+#    corchetes punteados que señalan la losa · «campos podridos» → niebla parda baja y crecen árboles secos y setas de la Peste
+#  «granjas vacías» → tres granjas del mapa con su pajar, carreta y letrina del juego, sellos GRISES · «al norte, Vega del Amparo»
+#    → la cámara sube al pueblo, sello dorado
+#  «Farmeo número trece» → letrero grande · HUECO A (clip): obreros de la Cruzada trabajando
+#  ★ «Son trece, y están todos juntos» → trece estandartes escarlata brotan uno tras otro en los talleres del pueblo y un
+#    contador sube de 1 a 13
+#  «Uno de cada tres suelta tela rúnica» → sobre uno de cada tres estandartes aparece la Tela rúnica (4 de 13) · «tres de
+#    plata» → moneda de plata · HUECO B (clip): «Lo bueno… amontonados»
+#  ★ «La ruta… de taller en taller» → la ruta en oro pasa por los cinco talleres y los estandartes CAEN a su paso; «el primero ya
+#    volvió a su puesto» → el primero vuelve a brotar con el reloj de bolsillo del juego: «YA VOLVIÓ» · HUECO C (clip): «Nadie
+#    les paga horas extra, pero ahí siguen»
+#  «vender y reparar… campamento de tu facción» → dos vuelos desde el pueblo: El Baluarte (Horda) y Campamento del Orvallo
+#    (Alianza) con su estandarte · «o vuelas a una capital» → Entrañas (Tirisfal) y Forjaz (fuera del papel, al sur)
+#  «cerramos el norte» → la losa baja y el papel se apaga · «toca bajar hacia el fuego» → flecha naranja al sur y brasas en el
+#    borde sur del papel (siguiente toma: Estepas Ardientes)
+# Posiciones APROXIMADAS: pueblo, talleres, granjas y campamentos a ojo sobre el mapa M (cuadrícula po_rej, 8-dic).
+import sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.dirname(V)))
+from nucleo.atlas3d.biblioteca import modelos
+
+O0, O1 = ESC["oeste_1"][0], ESC["oeste_1"][1]
+(OX0, OY0), (OX1, OY1) = RZM["zonas"]["peste_oeste"]["rect"]
+
+
+def MPO(fu, fv):
+    """fracción del mapa M de la Peste del Oeste → u,v del papel peste_norte."""
+    x, y = OX0 + fu * (OX1 - OX0), OY0 + fv * (OY1 - OY0)
+    return [round((x - NX0) / (NX1 - NX0), 4), round((y - NY0) / (NY1 - NY0), 4)]
+
+
+a_oes, a_tir, a_est, a_cam, a_gra, a_nor, a_veg = (W("oeste_1_0", "Oeste"), W("oeste_1_0", "Tirisfal"), W("oeste_1_0", "Este"),
+    W("oeste_1_0", "campos"), W("oeste_1_0", "granjas"), W("oeste_1_0", "norte"), W("oeste_1_0", "Vega"))
+b_farm, b_veg, b_obr, b_cru, b_niv, b_son, b_jun = (W("oeste_1_1", "Farmeo"), W("oeste_1_1", "Vega"), W("oeste_1_1", "obreros"),
+    W("oeste_1_1", "Cruzada"), W("oeste_1_1", "nivel"), W("oeste_1_1", "Son"), W("oeste_1_1", "juntos"))
+c_uno, c_tel, c_mue, c_pla, c_bue, c_amo = (W("oeste_1_2", "Uno"), W("oeste_1_2", "tela"), W("oeste_1_2", "muerte"),
+    W("oeste_1_2", "plata"), W("oeste_1_2", "bueno"), W("oeste_1_2", "amontonados"))
+d_rut, d_tal, d_ter, d_pri, d_vol, d_nad, d_ext, d_sig = (W("oeste_1_3", "ruta"), W("oeste_1_3", "taller"), W("oeste_1_3", "terminas"),
+    W("oeste_1_3", "primero"), W("oeste_1_3", "volvio"), W("oeste_1_3", "Nadie"), W("oeste_1_3", "extra"), W("oeste_1_3", "siguen"))
+e_ven, e_cam, e_fac, e_vue, e_cap, e_cer, e_nor, e_baj, e_fue = (W("oeste_1_4", "vender"), W("oeste_1_4", "campamento"),
+    W("oeste_1_4", "faccion"), W("oeste_1_4", "vuelas"), W("oeste_1_4", "capital"), W("oeste_1_4", "cerramos"), W("oeste_1_4", "norte"),
+    W("oeste_1_4", "bajar"), W("oeste_1_4", "fuego"))
+
+VEG0 = MPO(.46, .16)
+TALL0 = [MPO(.42, .14), MPO(.455, .125), MPO(.495, .14), MPO(.50, .185), MPO(.44, .19)]      # cinco talleres del pueblo (a ojo)
+GRA0 = [MPO(.38, .55), MPO(.52, .58), MPO(.58, .52)]                                      # granjas de los campos (a ojo)
+BAL0, ORV0 = MPO(.28, .59), MPO(.47, .84)                                                 # El Baluarte (H) · Campamento del Orvallo (A)
+losaO, POLO = ZONA("peste_norte", "peste_oeste", [(a_oes - .1, e_cer + .2)], puntos=[VEG0, *TALL0, *GRA0, BAL0, ORV0])
+VEG, BAL, ORV = (adentro(POLO, p) for p in (VEG0, BAL0, ORV0))
+TALL = [adentro(POLO, p) for p in TALL0]
+GRA = [adentro(POLO, p) for p in GRA0]
+losaO[0].update(brillo="#d8b06a", brilloAncho=2.4, tinte="#b8a070", tinteK=.15, gris=.1)
+CEN_O = [round(sum(p[0] for p in POLO) / len(POLO), 4), round(sum(p[1] for p in POLO) / len(POLO), 4)]
+PARDO = "#c8a878"
+
+po = [PAPEL("peste_norte", gris=[[O0, .28], [e_cer, .28], [e_cer + .8, .5]],
+            sat=[[O0, .7], [a_oes + .4, .55], [e_cer, .55], [e_cer + .8, .35], [O1, .35]])] + losaO
+# «entre Tirisfal y las Tierras de la Peste del Este» → letreros a cada lado y dos corchetes punteados hacia la losa
+BORDE_O, BORDE_E = off(CEN_O, -6.0, .5), off(CEN_O, 6.5, .5)
+po += [LET(a_tir - .1, a_cam - .1, TIR, "TIRISFAL", sub="al oeste", dy=3.6, px=26),
+       dict(tipo="ruta", ruta=[TIR, BORDE_O], t0=a_tir, dur=.7, color="#e9d29a", borde="#2a1c0a", ancho=.24, guion=.6, hueco=.45, dy=.12,
+            op=[[a_tir, 1], [a_cam, 1], [a_cam + .5, 0]]),
+       LET(a_est - .1, a_cam + .3, off(MIDZ, -4.0, 0), "PESTE DEL ESTE", sub="al este", dy=3.6, px=26),
+       dict(tipo="ruta", ruta=[off(MIDZ, -4.0, 0), BORDE_E], t0=a_est, dur=.7, color="#9be06a", borde="#14240a", ancho=.24, guion=.6, hueco=.45,
+            dy=.12, op=[[a_est, 1], [a_cam + .3, 1], [a_cam + .8, 0]]),
+       LET(a_oes - .05, a_tir - .2, CEN_O, "PESTE DEL OESTE", sub="Tierras de la Peste", dy=4.6, px=30)]
+# «campos podridos» → niebla parda baja + árboles secos, tocones y setas DEL JUEGO (bioma plagueland) que crecen en la losa
+HUE_V = [[round(VEG[0] + 3.4 * math.cos(a) / 100, 4), round(VEG[1] + 2.6 * math.sin(a) / 56.25, 4)] for a in [i * math.pi / 8 for i in range(16)]]
+HUE_G = [[[round(g[0] + 1.4 * math.cos(a) / 100, 4), round(g[1] + 1.1 * math.sin(a) / 56.25, 4)] for a in [i * math.pi / 6 for i in range(12)]]
+         for g in GRA]
+OP_A = [[a_cam - .2, 0], [a_cam + .2, 1], [e_cer - .2, 1], [e_cer + .3, 0]]
+po += [dict(tipo="niebla", n=34, poligono=POLO, color="#9a8a5a", tam=5, alto=.9, deriva=[.002, .0008], semilla=91,
+            op=[[a_cam - .1, 0], [a_cam + 1.4, .28], [e_cer - .4, .28], [e_cer + .3, 0]]),
+       dict(tipo="arboles", poligono=POLO, huecos=[HUE_V, *HUE_G], n=22, semilla=61, alto=1.3, crecer=[a_cam - .1, a_cam + 1.6], op=OP_A,
+            modelos=modelos("plagueland", "arbol", incluir="plaguelandtree|stump")),
+       dict(tipo="arboles", poligono=POLO, huecos=[HUE_V, *HUE_G], n=16, semilla=67, alto=.32, crecer=[a_cam + .1, a_cam + 1.8], op=OP_A,
+            modelos=modelos("plagueland", "arbusto", incluir="mushroom|westernbush"))]
+# «granjas vacías» → pajar, carreta y letrina del juego en las tres granjas, sellos GRISES
+UT_G = [("plaguelandhaystack", .7, 20), ("plaguewagon", .6, 140), ("outhousetrapped", .7, 260)]
+for k, (g, (nom, al, gi)) in enumerate(zip(GRA, UT_G)):
+    po += [dict(tipo="arboles", puntos=[[*g, al, gi]], semilla=70 + k, alto=al, crecer=[a_gra + k * .2, a_gra + .6 + k * .2], op=OP_A,
+                modelos=modelos("plagueland", "utileria", incluir=nom)),
+           dict(tipo="sello", u=g[0], v=g[1], radio=1.0, color="#9a9a9a", t0=a_gra + k * .2, dur=.5, gira=2, semilla=501 + k,
+                op=[[a_gra + k * .2 - .1, 0], [a_gra + k * .2, 1], [a_veg, 1], [a_veg + .6, 0]])]
+po += [LET(a_gra, a_veg - .1, GRA[1], "GRANJAS VACÍAS", sub="campos podridos", dy=3.2, px=24)]
+# «al norte, Vega del Amparo» → sello dorado en el pueblo; utilería de taller del juego (leña, tablones, cajas de grano)
+po += [dict(tipo="sello", u=VEG[0], v=VEG[1], radio=2.2, color="#ffd27a", t0=a_veg - .05, dur=.6, gira=3, haz=5, semilla=511,
+            op=[[a_veg - .1, 0], [a_veg, 1], [b_obr - .3, 1], [b_obr + .2, 0]]),
+       LET(a_veg - .05, b_farm - .1, VEG, "VEGA DEL AMPARO", sub="al norte", dy=4.4, px=28),
+       dict(tipo="arboles", puntos=[[*off(TALL[0], -.5, .4), .45, 30], [*off(TALL[2], .5, -.3), .45, 200], [*off(TALL[4], -.4, .3), .45, 110]],
+            semilla=81, alto=.45, crecer=[a_veg, a_veg + .8], op=OP_A, modelos=modelos("generic_human", "utileria", incluir="firewoodpile01")),
+       dict(tipo="arboles", puntos=[[*off(TALL[1], .5, .4), .4, 80], [*off(TALL[3], .5, .4), .4, 10]], semilla=83, alto=.4, medida="mayor",
+            crecer=[a_veg + .2, a_veg + 1.0], op=OP_A, modelos=modelos("generic_human", "utileria", incluir="deadminelumberpilesmall")),
+       dict(tipo="arboles", puntos=[[*off(TALL[2], -.3, .6), .35, 45], [*off(TALL[4], .5, -.4), .35, 0]], semilla=85, alto=.35,
+            crecer=[a_veg + .3, a_veg + 1.1], op=OP_A, modelos=modelos("generic_human", "utileria", incluir="crategrainempty"))]
+# «Farmeo número trece» → letrero grande
+po += [LET(b_farm - .05, b_son - .2, off(VEG, 0, -1.2), "FARMEO 13", sub="obreros de la Cruzada Escarlata", dy=3.9, px=34),
+       dict(tipo="nova", u=VEG[0], v=VEG[1], radio=2.0, t0=b_veg, t1=b_veg + 1.0, cada=1.0, color="#ffd27a", intensidad=12),
+       dict(tipo="sello", u=VEG[0], v=VEG[1], radio=2.6, color="#d0202a", t0=b_cru - .05, dur=.6, gira=3, haz=6, semilla=521,
+            op=[[b_cru - .1, 0], [b_cru, 1], [b_son - .2, 1], [b_son + .3, 0]]),
+       LET(b_niv - .05, b_son - .2, off(VEG, -2.6, .8), "NIVEL 55-57", dy=3.4, px=28)]
+# ★ «Son trece, y están todos juntos» → trece estandartes escarlata brotan uno tras otro en los cinco talleres + contador 1 → 13
+REP = [3, 3, 3, 2, 2]
+OBR, ki = [], 0
+for ti, (tp, n) in enumerate(zip(TALL, REP)):
+    for j in range(n):
+        a = 2 * math.pi * j / n + ti
+        OBR.append((ti, off(tp, .55 * math.cos(a), .45 * math.sin(a))))
+t_pop = [b_son - .1 + .09 * k for k in range(13)]
+ORDEN_T = [0, 1, 2, 3, 4]
+paso = [d_rut + .3 + 1.0 * i for i in range(5)]                                 # la ruta llega a cada taller
+CAE = {k: paso[ti] + .25 for k, (ti, _) in enumerate(OBR)}                   # cae al paso de la ruta
+for k, (ti, p) in enumerate(OBR):
+    po += [dict(tipo="bandera", u=p[0], v=p[1], alto=1.1, t0=t_pop[k], t1=CAE[k], color="#b0141c", orla="#f0e6d0", emblema="leon",
+                giro=-12 + 2 * k)]
+for k in range(13):
+    po += [LET(t_pop[k], t_pop[k + 1] if k < 12 else c_uno - .1, off(VEG, 2.6, -.6), f"{k + 1}", sub="obreros" if k == 12 else None,
+               dy=3.4, px=42)]
+po += [LET(b_jun - .05, c_uno - .1, off(VEG, -2.4, -1.0), "TODOS JUNTOS", sub="un solo pueblo", dy=3.0, px=26)]
+# «Uno de cada tres suelta tela rúnica» → la Tela rúnica sobre uno de cada tres (4 de 13) · «tres de plata» → moneda de plata
+for j, k in enumerate([0, 3, 6, 9]):
+    p = OBR[k][1]
+    po += [dict(tipo="lamina", imagen=icono_grande("inv_fabric_purplefire_01"), u=p[0], v=p[1], ancho=.8, giro=-6 + 4 * j, t0=c_tel - .1 + .12 * j,
+                dur=.4, alto=2.2, dy=.2, borde="#b07cff", op=[[c_tel - .15 + .12 * j, 0], [c_tel + .12 * j, 1], [c_bue - .3, 1], [c_bue, 0]])]
+po += [LET(c_uno - .05, c_bue - .2, off(VEG, -2.6, 1.4), "1 DE CADA 3", sub="suelta Tela rúnica", dy=3.4, px=28),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_03"), u=off(VEG, 2.6, 1.2)[0], v=off(VEG, 2.6, 1.2)[1], ancho=1.1, giro=6,
+            t0=c_pla - .15, dur=.4, alto=2.4, dy=.2, borde="#c0c0c8", op=[[c_pla - .2, 0], [c_pla - .05, 1], [c_bue - .3, 1], [c_bue, 0]]),
+       LET(c_pla - .1, c_bue - .2, off(VEG, 2.6, 1.2), "~3 DE PLATA", sub="por muerte, con el vendedor", dy=3.9, px=26),
+       LET(c_bue - .05, c_amo - .1, off(VEG, 0, -1.4), "LO BUENO", sub="no es el botín", dy=3.6, px=30),
+       dict(tipo="sello", u=VEG[0], v=VEG[1], radio=1.8, color="#e9d29a", t0=W("oeste_1_2", "uno", 1) - .05, dur=.5, gira=2, semilla=523,
+            op=[[W("oeste_1_2", "uno", 1) - .1, 0], [W("oeste_1_2", "uno", 1), 1], [c_amo, 1], [c_amo + .4, 0]]),
+       dict(tipo="nova", u=VEG[0], v=VEG[1], radio=3.0, t0=c_amo, t1=d_rut - .2, cada=.9, color="#ff3a24", intensidad=16),
+       LET(c_amo - .05, d_rut - .2, off(VEG, 0, -1.4), "AMONTONADOS", sub="13 en un solo pueblo", dy=3.6, px=32)]
+# ★ «La ruta… de taller en taller» → ruta en oro por los cinco talleres (los estandartes caen a su paso) y de vuelta al primero
+RUTA_T = [off(TALL[0], -.6, .9)] + [off(t, 0, .7) for t in TALL] + [off(TALL[0], 0, .7)]
+po += [dict(tipo="ruta", ruta=RUTA_T, t0=d_rut + .1, dur=5.4, color="#ffd27a", borde="#3a2608", ancho=.11, guion=.32, hueco=.3, dy=.1,
+            op=[[d_rut, 1], [d_nad - .2, 1], [d_nad + .3, 0]]),
+       LET(d_tal - .1, d_ter - .1, off(VEG, -2.8, 1.6), "DE TALLER EN TALLER", dy=3.2, px=24)]
+# «el primero ya volvió a su puesto» → los tres del primer taller vuelven a brotar con el reloj de bolsillo del juego
+for k, (ti, p) in enumerate(OBR):
+    if ti == 0:
+        po += [dict(tipo="bandera", u=p[0], v=p[1], alto=1.1, t0=d_pri + .1 * k, t1=O1, color="#b0141c", orla="#f0e6d0", emblema="leon",
+                    giro=-12 + 2 * k)]
+    else:                                                                        # tras el clip C ya están todos de vuelta
+        po += [dict(tipo="bandera", u=p[0], v=p[1], alto=1.1, t0=d_sig + .3 + .05 * k, t1=e_cer + .2, color="#b0141c", orla="#f0e6d0",
+                    emblema="leon", giro=-12 + 2 * k)]
+po += [dict(tipo="nova", u=TALL[0][0], v=TALL[0][1], radio=1.4, t0=d_pri, t1=d_vol + 1.0, cada=1.0, color="#ffd27a", intensidad=16),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_pocketwatch_01"), u=off(TALL[0], -1.1, -.6)[0], v=off(TALL[0], -1.1, -.6)[1], ancho=1.0,
+            giro=-8, t0=d_pri - .1, dur=.4, alto=2.6, dy=.2, borde="#e9d29a", op=[[d_pri - .15, 0], [d_pri, 1], [d_nad - .3, 1], [d_nad, 0]]),
+       LET(d_vol - .1, d_nad - .2, off(TALL[0], -1.1, -.6), "YA VOLVIÓ", sub="a su puesto", dy=4.4, px=28)]
+# «vender y reparar… campamento de tu facción» → vuelos del pueblo a El Baluarte (Horda) y al Campamento del Orvallo (Alianza)
+po += [flecha(VEG, BAL, e_cam - .1, ROJO_H, dur=1.2, ancho=.5, arco=2.6, curva=.08, op=[[e_cer, 1], [e_cer + .5, 0]]),
+       flecha(VEG, ORV, e_cam + .1, AZUL_A, dur=1.4, ancho=.5, arco=2.6, curva=-.06, op=[[e_cer, 1], [e_cer + .5, 0]]),
+       dict(tipo="lamina", imagen=icono_grande("inv_bannerpvp_01"), u=BAL[0], v=BAL[1], ancho=1.4, giro=8, t0=e_fac - .2, dur=.4, alto=2.4, dy=.2,
+            borde=ROJO_H, op=[[e_fac - .25, 0], [e_fac - .1, 1], [e_cer, 1], [e_cer + .5, 0]]),
+       LET(e_fac - .1, e_cer, BAL, "EL BALUARTE", sub="Horda", dy=4.2, px=24),
+       dict(tipo="lamina", imagen=icono_grande("inv_bannerpvp_02"), u=ORV[0], v=ORV[1], ancho=1.4, giro=-8, t0=e_fac, dur=.4, alto=2.4, dy=.2,
+            borde=AZUL_A, op=[[e_fac - .05, 0], [e_fac + .1, 1], [e_cer, 1], [e_cer + .5, 0]]),
+       LET(e_fac, e_cer, ORV, "CAMPAMENTO DEL ORVALLO", sub="Alianza", dy=4.2, px=24),
+       dict(tipo="lamina", imagen=icono_grande("trade_blacksmithing"), u=off(VEG, 0, 2.0)[0], v=off(VEG, 0, 2.0)[1], ancho=1.0, giro=4,
+            t0=e_ven - .1, dur=.4, alto=2.4, dy=.2, borde="#8a8a8a", op=[[e_ven - .15, 0], [e_ven, 1], [e_cap, 1], [e_cap + .5, 0]])]
+# «o vuelas a una capital» → Entrañas (Tirisfal) y Forjaz (fuera del papel, al sur)
+FOR = [.47, .985]
+po += [flecha(VEG, TIR, e_vue - .05, ROJO_H, dur=1.2, ancho=.6, arco=4.0, curva=.06, op=[[e_cer + .3, 1], [e_cer + .8, 0]]),
+       flecha(VEG, FOR, e_vue + .15, AZUL_A, dur=1.4, ancho=.6, arco=5.0, curva=-.04, op=[[e_cer + .3, 1], [e_cer + .8, 0]]),
+       LET(e_cap - .1, e_cer + .3, TIR, "ENTRAÑAS", sub="capital de la Horda", dy=3.8, px=24),
+       LET(e_cap, e_cer + .3, off(FOR, 0, -2.0), "FORJAZ ↓", sub="capital de la Alianza", dy=3.4, px=24)]
+# «toca bajar hacia el fuego» → flecha naranja al sur y brasas en el borde sur del papel
+FUE_S = [.52, .965]
+po += [flecha(off(CEN_O, 0, 3.0), FUE_S, e_baj - .1, "#ff8a3a", dur=1.6, ancho=1.2, arco=3.4, curva=.02),
+       dict(tipo="fuego", puntos=[[*off(FUE_S, -2.0, 0), .9, .2], [*FUE_S, 1.1, .2], [*off(FUE_S, 2.2, .2), .8, .2]], llamas=6, chispas=22,
+            humo=3, luzInt=6, viento=[.2, -.3], semilla=53, op=[[e_baj, 0], [e_fue, 1], [O1, 1]]),
+       LET(e_fue - .05, O1, off(FUE_S, 0, -1.6), "AL SUR: EL FUEGO", dy=4.0, px=30)]
+camo = [dict(t=O0, u=MIDZ[0] - .03, v=MIDZ[1] - .03, dist=44, incl=52, giro=-16),
+        dict(t=a_oes + .4, u=(MIDZ[0] + CEN_O[0]) / 2, v=CEN_O[1], dist=52, incl=54, giro=2),
+        dict(t=a_tir + .3, u=CEN_O[0] - .01, v=CEN_O[1] + .01, dist=60, incl=55, giro=12),
+        dict(t=a_cam + .3, u=CEN_O[0], v=CEN_O[1] + .05, dist=38, incl=58, giro=18),
+        dict(t=a_veg + .2, u=VEG[0], v=VEG[1] + .03, dist=24, incl=60, giro=12),
+        dict(t=b_farm + .5, u=VEG[0], v=VEG[1] - .005, dist=26, incl=60, giro=6),
+        dict(t=b_son, u=VEG[0], v=VEG[1] - .015, dist=21, incl=64, giro=0),
+        dict(t=c_bue, u=VEG[0], v=VEG[1] - .015, dist=20, incl=66, giro=-10),
+        dict(t=d_tal, u=VEG[0], v=VEG[1] - .015, dist=22, incl=64, giro=-22),
+        dict(t=d_nad, u=VEG[0], v=VEG[1] - .015, dist=21, incl=63, giro=-34),
+        dict(t=e_ven + .3, u=(VEG[0] + ORV[0]) / 2, v=(VEG[1] + ORV[1]) / 2, dist=40, incl=56, giro=-18),
+        dict(t=e_cap + .2, u=CEN_O[0] - .03, v=CEN_O[1] + .06, dist=58, incl=52, giro=-8),
+        dict(t=e_cer + .3, u=CEN_O[0], v=CEN_O[1] + .14, dist=62, incl=48, giro=0),
+        dict(t=O1, u=.52, v=.70, dist=58, incl=47, giro=0)]
+toma("oeste_1", O0, O1, po, camo, sol=[-30, 58, 40], desenfoque=[[O0, 7], [b_son, 9], [d_nad, 9], [e_ven, 7]], focoRango=.2,
+     estrella=["«Son trece, y están todos juntos» → trece estandartes escarlata brotan en los talleres con un contador de 1 a 13 → principio 1 (el número se ve contar)",
+               "«el primero ya volvió a su puesto» → la ruta en oro tumba los estandartes a su paso y el primero vuelve a brotar con el reloj de bolsillo del juego → principio 2 (la frase se vuelve gesto)"],
+     anclas=dict(vega=[*VEG, 2.0], baluarte=[*BAL, 2.0], orvallo=[*ORV, 2.0]))
+HUECOS["oeste_1"] = [[round(b_obr - .1, 2), round(b_son - .15, 2), "obreros de la Cruzada Escarlata trabajando en Vega del Amparo (Peste del Oeste)"],
+                     [round(c_bue - .1, 2), round(E("oeste_1_2") + .1, 2), "jugador farmeando a los obreros amontonados de Vega del Amparo"],
+                     [round(d_nad - .1, 2), round(E("oeste_1_3") + .1, 2), "obreros escarlata de Vega del Amparo trabajando (reaparecen)"]]
+
+# ======================================================================= est_1 · ESTEPAS ARDIENTES: los campamentos Roca Negra (farmeo 14)
+# Papel reinos_sur + losa de las Estepas Ardientes con su mapa M (Montaña Roca Negra, Altar de las Tormentas, Pilar de Ceniza…).
+# Forma PROPIA (≠ oeste_1 travelling lateral, ≠ K5 de Bandas): la cámara ENTRA BAJA desde el sur (Crestagrana) en contrapicado
+# hacia el volcán y sube; luego ÓRBITA lenta que recorre el círculo Altar ↔ Pilar; los escorpiones se ven de paso por el oeste y
+# al final la cámara queda BAJA en el Pilar con el volcán de fondo. Sin 3D grande (toma de ubicar y de ruta). Bioma burningsteppes
+# del juego (U16, biblioteca): árboles de ceniza, rocas, esteras orcas, vigas quemadas y respiraderos volcánicos.
+# Dirección por frase (★ = improvisado de la voz):
+#  «Estepas Ardientes… centro de los Reinos del Este» → losa con glow de brasa · «al sur de la Montaña Roca Negra» → flecha al
+#    volcán y estandarte Roca Negra · «al norte de Crestagrana» → flecha al sur · «ceniza, lava» → niebla de ceniza, árboles
+#    quemados y fuego en los anillos de lava · «orcos de muy mal humor» → un grunt RUGE (BattleRoar) en el campamento
+#  «Farmeo número catorce» → letrero grande · «campamentos» → dos estandartes Roca Negra con esteras y vigas del juego
+#  ★ «cinco brujos» → cinco sellos violetas en pentágono alrededor del Altar (HUECO A dentro) · ★ «siete de cada diez» → diez
+#    fichas en corro y SIETE se encienden con la Tela rúnica
+#  «Pilar de Ceniza… soldados, matadores y brujos» → tres estandartes (HUECO B) · «la mitad» → cinco de diez con tela
+#  ★ «entre los dos campamentos haces tu círculo» → ruta en oro CERRADA Altar ↔ Pilar y un grunt la recorre corriendo
+#  «escorpiones Cola de fuego» → cinco láminas del escórpido brotan en el oeste (HUECO C) · «nueve de oro la hora» → moneda ·
+#    «como los Pilapiedra de Silithus» → flecha al oeste fuera del papel
+#  ★ «misma receta de tela y escorpión… sin arena en las botas» → los dos íconos se juntan con un «+»; una nube de ARENA dorada
+#    («desierto») cubre la losa y se barre, y la reemplaza la ceniza con el volcán humeando de fondo
+# Posiciones APROXIMADAS a ojo sobre el mapa M (est_rej, 8-dic): Altar ~ estructura del anillo de lava del oeste; Pilar (45.3, 52.6)
+# del wiki; escorpiones «oeste de las Estepas» sin coordenadas.
+S0, S1 = ESC["est_1"][0], ESC["est_1"][1]
+(SX0, SY0), (SX1, SY1) = RZM["zonas"]["estepas"]["rect"]
+(RX0, RY0), (RX1, RY1) = RECTS["reinos_sur"]["rect"]
+
+
+def MPE(fu, fv):
+    """fracción del mapa M de las Estepas → u,v del papel reinos_sur."""
+    x, y = SX0 + fu * (SX1 - SX0), SY0 + fv * (SY1 - SY0)
+    return [round((x - RX0) / (RX1 - RX0), 4), round((y - RY0) / (RY1 - RY0), 4)]
+
+
+a_est, a_cen, a_sur, a_mon, a_nor, a_cre, a_cez, a_lav, a_orc, a_hum = (W("est_1_0", w) for w in
+    ("Estepas", "centro", "sur", "Montana", "norte", "Crestagrana", "Ceniza", "lava", "orcos", "humor"))
+b_farm, b_cat, b_cam, b_alt, b_cin, b_bru, b_niv, b_sie, b_sue, b_tel = (W("est_1_1", w) for w in
+    ("Farmeo", "catorce", "campamentos", "Altar", "cinco", "brujos", "nivel", "siete", "sueltan", "tela"))
+c_pil, c_sol, c_mat, c_bru, c_cin, c_mit, c_ent, c_cam, c_hac, c_cir = (W("est_1_2", w) for w in
+    ("Pilar", "soldados", "matadores", "brujos", "cincuenta", "mitad", "entre", "campamentos", "haces", "circulo"))
+d_pas, d_esc, d_col, d_niv, d_nue, d_oro, d_ori, d_pila, d_sil = (W("est_1_3", w) for w in
+    ("paso", "escorpiones", "Cola", "nivel", "nueve", "oro", "original", "Pilapiedra", "Silithus"))
+e_mis, e_rec, e_des, e_vol, e_are, e_bot = (W("est_1_4", w) for w in ("misma", "receta", "desierto", "volcan", "arena", "botas"))
+
+MON0 = MPE(.29, .36)
+ALT0, PIL0 = MPE(.15, .31), MPE(.453, .526)
+LAV0 = [MPE(.19, .27), MPE(.25, .41), MPE(.35, .43)]
+ESCO0 = [MPE(.20, .55), MPE(.26, .60), MPE(.31, .53), MPE(.22, .64), MPE(.34, .62)]
+losaS, POLS = ZONA("reinos_sur", "estepas", [(a_est - .1, S1 + 1)], puntos=[MON0, ALT0, PIL0, *LAV0, *ESCO0])
+MON, ALT, PIL = (adentro(POLS, p) for p in (MON0, ALT0, PIL0))
+LAV = [adentro(POLS, p) for p in LAV0]
+ESCO = [adentro(POLS, p) for p in ESCO0]
+losaS[0].update(brillo="#ff7a2a", brilloAncho=2.6, tinte="#c05020", tinteK=.12, gris=.08)
+CEN_S = [round(sum(p[0] for p in POLS) / len(POLS), 4), round(sum(p[1] for p in POLS) / len(POLS), 4)]
+CRE = [.70, .90]
+MED = [round((ALT[0] + PIL[0]) / 2, 4), round((ALT[1] + PIL[1]) / 2, 4)]
+ESC_C = [round(sum(p[0] for p in ESCO) / 5, 4), round(sum(p[1] for p in ESCO) / 5, 4)]
+OP_S = [[a_cez - .2, 0], [a_cez + .3, 1], [S1, 1]]
+
+ps = [PAPEL("reinos_sur", gris=.28, sat=[[S0, .7], [a_est + .4, .5], [S1, .5]])] + losaS
+ps += [LET(a_est - .05, a_sur - .2, CEN_S, "ESTEPAS ARDIENTES", sub="centro de los Reinos del Este", dy=4.2, px=30),
+       dict(tipo="sello", u=CEN_S[0], v=CEN_S[1], radio=2.4, color="#ffb060", t0=a_cen - .05, dur=.6, gira=3, haz=6, semilla=601,
+            op=[[a_cen - .1, 0], [a_cen, 1], [a_sur, 1], [a_sur + .4, 0]])]
+# «al sur de la Montaña Roca Negra» → flecha al volcán, estandarte Roca Negra y humo · «al norte de Crestagrana» → flecha al sur
+ps += [flecha(CEN_S, MON, a_sur - .1, "#ff8a3a", dur=1.0, ancho=.7, arco=2.4, curva=.05, op=[[a_nor, 1], [a_nor + .5, 0]]),
+       dict(tipo="bandera", u=off(MON, .8, .4)[0], v=off(MON, .8, .4)[1], alto=1.4, t0=a_mon, t1=S1, color="#2a2a2a", orla="#d04020",
+            emblema="montana", giro=10),
+       LET(a_mon - .05, a_cre - .2, MON, "MONTAÑA ROCA NEGRA", sub="al norte", dy=4.0, px=26),
+       dict(tipo="fuego", puntos=[[*off(MON, -.6, .2), 1.0, .2], [*off(MON, .5, -.3), 1.2, .2]], llamas=4, chispas=18, humo=6, luzInt=5,
+            viento=[.15, -.2], semilla=611, op=[[a_mon, 0], [a_mon + .6, 1], [S1, 1]]),
+       flecha(CEN_S, CRE, a_nor - .05, "#e9d29a", dur=1.1, ancho=.7, arco=2.4, curva=-.05, op=[[a_cez, 1], [a_cez + .5, 0]]),
+       LET(a_cre - .05, a_lav, off(CRE, 0, -1.0), "CRESTAGRANA", sub="al sur", dy=3.6, px=26)]
+# «ceniza, lava» → niebla de ceniza oscura, árboles quemados del juego y fuego en los tres anillos de lava
+HUE = [[[round(c[0] + r * math.cos(a) / 100, 4), round(c[1] + r * .8 * math.sin(a) / D_S, 4)] for a in [i * math.pi / 6 for i in range(12)]]
+       for c, r in ((ALT, 2.0), (PIL, 2.2), (MON, 1.6), (ESC_C, 2.4))]
+ps += [dict(tipo="niebla", n=40, poligono=POLS, color="#4a3a34", tam=5, alto=1.0, deriva=[.003, -.001], semilla=621,
+            op=[[a_cez - .1, 0], [a_cez + 1.2, .3], [e_des - .2, .3], [e_des + .4, .05], [e_bot - .2, .05], [e_bot + .6, .34], [S1, .34]]),
+       dict(tipo="arboles", poligono=POLS, huecos=HUE, n=20, semilla=623, alto=1.2, crecer=[a_cez - .1, a_cez + 1.5], op=OP_S,
+            modelos=modelos("burningsteppes", "arbol")),
+       dict(tipo="arboles", poligono=POLS, huecos=HUE, n=10, semilla=627, alto=.5, crecer=[a_cez + .1, a_cez + 1.7], op=OP_S,
+            modelos=modelos("burningsteppes", "roca")),
+       dict(tipo="fuego", puntos=[[*p, .8, .2] for p in LAV], llamas=5, chispas=20, humo=2, luzInt=7, viento=[.1, -.2], semilla=631,
+            op=[[a_lav - .1, 0], [a_lav + .3, 1], [S1, 1]]),
+       dict(tipo="arboles", puntos=[[*off(p, .7, .3), .5, 40 * k] for k, p in enumerate(LAV)], semilla=633, alto=.5, crecer=[a_lav, a_lav + .8],
+            op=OP_S, modelos=modelos("burningsteppes", "utileria", incluir="volcanicvent")),
+       LET(a_lav - .05, a_orc - .1, off(LAV[1], 0, .6), "CENIZA Y LAVA", dy=3.4, px=28)]
+# «orcos de muy mal humor» → un grunt Roca Negra RUGE en el Altar y otro en el Pilar
+GRUNT_P = WX + "/npc_ok/grunt_pelea.glb"
+for k, (p, gi) in enumerate(((off(ALT, .9, .6), 200), (off(PIL, -.9, .6), 160))):
+    t = a_orc - .1 + .3 * k
+    ps += [dict(tipo="modelo", gltf=GRUNT_P, u=p[0], v=p[1], alto=1.5, giro=gi, t0=t, t1=S1, entra="escala",
+                anims=[[t, "BattleRoar", 1.0, False], [t + 2.4, "Stand"]])]
+ps += [LET(a_hum - .2, b_farm - .1, off(ALT, .9, .2), "DE MUY MAL HUMOR", sub="orcos Roca Negra", dy=3.6, px=28)]
+# «Farmeo número catorce: los campamentos Roca Negra» → letrero + dos estandartes Roca Negra con esteras y vigas del juego
+ps += [LET(b_farm - .05, b_alt - .1, off(MED, 0, -.8), "FARMEO 14", sub="campamentos Roca Negra", dy=3.9, px=34)]
+for k, c in enumerate((ALT, PIL)):
+    t = b_cam + .2 * k
+    ps += [dict(tipo="bandera", u=off(c, -.7, -.4)[0], v=off(c, -.7, -.4)[1], alto=1.3, t0=t, t1=S1, color="#2a2a2a", orla="#d04020",
+                emblema="montana", giro=-8 + 16 * k),
+           dict(tipo="sello", u=c[0], v=c[1], radio=1.8, color="#ff5a2a", t0=t, dur=.5, gira=2, semilla=641 + k,
+                op=[[t - .1, 0], [t, 1], [b_alt + .6, 1], [b_alt + 1.2, 0]]),
+           dict(tipo="arboles", puntos=[[*off(c, .6, -.5), .3, 30], [*off(c, -.4, .7), .3, 120]], semilla=645 + k, alto=.3, medida="mayor",
+                crecer=[t, t + .7], op=[[t - .1, 0], [t, 1], [S1, 1]], modelos=modelos("burningsteppes", "utileria", incluir="orcsleepmat")),
+           dict(tipo="arboles", puntos=[[*off(c, 1.0, .1), .45, 70 + 50 * k]], semilla=649 + k, alto=.45, crecer=[t + .2, t + .9],
+                op=[[t - .1, 0], [t, 1], [S1, 1]], modelos=modelos("burningsteppes", "utileria", incluir="burnedbeam|deadheadboar"))]
+ps += [dict(tipo="nova", u=ALT[0], v=ALT[1], radio=1.8, t0=b_alt, t1=b_alt + 1.0, cada=1.0, color="#ff8a3a", intensidad=12),
+       LET(b_alt - .05, b_cin - .1, ALT, "ALTAR DE LAS TORMENTAS", dy=4.0, px=26)]
+# ★ «cinco brujos» → cinco sellos violetas en pentágono alrededor del Altar (corre dentro del HUECO A del clip)
+PENT = [off(ALT, 1.3 * math.sin(2 * math.pi * i / 5), -1.0 * math.cos(2 * math.pi * i / 5)) for i in range(5)]
+for i, p in enumerate(PENT):
+    t = b_cin + .12 * i
+    ps += [dict(tipo="sello", u=p[0], v=p[1], radio=.55, color=MORADO, t0=t, dur=.4, gira=2, semilla=651 + i,
+                op=[[t - .1, 0], [t, 1], [b_sie - .3, 1], [b_sie, 0]])]
+ps += [dict(tipo="ruta", ruta=[PENT[i] for i in (0, 2, 4, 1, 3, 0)], t0=b_bru, dur=1.2, color=MORADO, borde="#1a0a2a", ancho=.08, guion=.3,
+            hueco=.2, dy=.1, op=[[b_bru, 1], [b_sie - .3, 1], [b_sie, 0]]),
+       dict(tipo="bandera", u=off(ALT, .2, -1.4)[0], v=off(ALT, .2, -1.4)[1], alto=1.2, t0=b_bru, t1=b_sie, color="#3a1a5a", orla="#b07cff",
+            emblema="ojo", giro=4),
+       LET(b_cin - .05, b_niv - .1, off(ALT, 0, -1.2), "5 BRUJOS", sub="Roca Negra", dy=3.4, px=30),
+       LET(b_niv - .05, b_sie - .1, off(ALT, 0, -1.2), "NIVEL 56-57", dy=3.4, px=30)]
+# ★ «siete de cada diez sueltan tela rúnica» → diez fichas en corro; siete se encienden con la Tela rúnica
+CORRO = [off(ALT, 1.9 * math.cos(2 * math.pi * i / 10), 1.4 * math.sin(2 * math.pi * i / 10)) for i in range(10)]
+for i, p in enumerate(CORRO):
+    t = b_sie - .1 + .06 * i
+    ps += [dict(tipo="sello", u=p[0], v=p[1], radio=.32, color="#8a7a6a", t0=t, dur=.3, gira=1, semilla=661 + i,
+                op=[[t - .1, 0], [t, 1], [c_pil - .2, 1], [c_pil + .2, 0]])]
+    if i < 7:
+        tt = b_sue + .1 * i
+        ps += [dict(tipo="lamina", imagen=icono_grande("inv_fabric_purplefire_01"), u=p[0], v=p[1], ancho=.85, giro=-6 + 2 * i, t0=tt - .05,
+                    dur=.3, alto=1.6, dy=.15, borde="#b07cff", op=[[tt - .1, 0], [tt, 1], [c_pil - .2, 1], [c_pil + .2, 0]])]
+ps += [LET(b_sie - .05, c_pil - .1, off(ALT, 0, -1.6), "7 DE CADA 10", sub="sueltan Tela rúnica", dy=3.8, px=30)]
+# «Pilar de Ceniza… soldados, matadores y brujos» → tres estandartes (HUECO B) · «la mitad» → cinco de diez con tela
+ps += [dict(tipo="nova", u=PIL[0], v=PIL[1], radio=2.0, t0=c_pil, t1=c_pil + 1.0, cada=1.0, color="#ff8a3a", intensidad=12),
+       LET(c_pil - .05, c_sol - .1, PIL, "PILAR DE CENIZA", dy=4.0, px=28)]
+for k, (tt, em, col, txt) in enumerate(((c_sol, "montana", "#5a1a10", "SOLDADOS"), (c_mat, "dragon", "#6a2a10", "MATADORES"),
+                                        (c_bru, "ojo", "#3a1a5a", "BRUJOS"))):
+    p = off(PIL, -1.4 + 1.4 * k, -1.0)
+    ps += [dict(tipo="bandera", u=p[0], v=p[1], alto=1.2, t0=tt - .1, t1=c_ent, color=col, orla="#e0a060", emblema=em, giro=-10 + 10 * k),
+           LET(tt - .1, (c_mat, c_bru, c_cin)[k] - .1, off(PIL, 0, -1.2), txt, sub="Roca Negra", dy=3.4, px=30)]
+ps += [LET(c_cin - .05, c_mit - .1, off(PIL, 0, -1.2), "NIVEL 55-57", dy=3.4, px=30)]
+CORRO_P = [off(PIL, 1.9 * math.cos(2 * math.pi * i / 10), 1.4 * math.sin(2 * math.pi * i / 10)) for i in range(10)]
+for i, p in enumerate(CORRO_P):
+    t = c_mit - .15 + .05 * i
+    ps += [dict(tipo="sello", u=p[0], v=p[1], radio=.32, color="#8a7a6a", t0=t, dur=.3, gira=1, semilla=671 + i,
+                op=[[t - .1, 0], [t, 1], [c_ent - .1, 1], [c_ent + .3, 0]])]
+    if i % 2 == 0:
+        tt = c_mit + .15 + .08 * i
+        ps += [dict(tipo="lamina", imagen=icono_grande("inv_fabric_purplefire_01"), u=p[0], v=p[1], ancho=.85, giro=4 - 2 * i, t0=tt - .05,
+                    dur=.3, alto=1.6, dy=.15, borde="#b07cff", op=[[tt - .1, 0], [tt, 1], [c_ent - .1, 1], [c_ent + .3, 0]])]
+ps += [LET(c_mit - .05, c_ent - .1, off(PIL, 0, -1.6), "LA MITAD", sub="suelta Tela rúnica", dy=3.8, px=30)]
+# ★ «entre los dos campamentos haces tu círculo» → ruta en oro CERRADA Altar ↔ Pilar y un grunt que la recorre corriendo
+CIR = [off(ALT, 1.4, .9), off(MED, 0, 1.6), off(PIL, -1.0, 1.2), off(PIL, 1.2, 0), off(PIL, -.6, -1.3), off(MED, 0, -1.4),
+       off(ALT, 1.0, -1.2), off(ALT, -1.2, 0), off(ALT, 1.4, .9)]
+T_C, DUR_C = c_ent + .1, 4.2
+ps += [dict(tipo="ruta", ruta=CIR, t0=T_C, dur=DUR_C, color=ORO, borde="#3a2608", ancho=.12, guion=.34, hueco=.28, dy=.1,
+            op=[[T_C, 1], [d_esc, 1], [d_esc + .5, .35], [S1, .35]]),
+       dict(tipo="modelo", gltf=GRUNT, u=CIR[0][0], v=CIR[0][1], alto=1.3, anim="Run", t0=T_C, t1=T_C + DUR_C + .2, entra="escala",
+            camina=[[T_C + i * DUR_C / (len(CIR) - 1), u, v] for i, (u, v) in enumerate(CIR)]),
+       LET(c_cam - .1, d_pas - .1, off(MED, 0, -.2), "HACES TU CÍRCULO", sub="Altar ↔ Pilar", dy=3.6, px=30)]
+# «escorpiones Cola de fuego» → cinco láminas del escórpido brotan en el oeste (HUECO C dentro) · «nueve de oro» → moneda
+for i, p in enumerate(ESCO):
+    t = d_esc - .1 + .1 * i
+    ps += [dict(tipo="lamina", imagen=icono_grande("ability_hunter_pet_scorpid"), u=p[0], v=p[1], ancho=1.25, giro=-10 + 5 * i, t0=t, dur=.35,
+                alto=1.8, dy=.15, borde="#ff8a3a", op=[[t - .05, 0], [t + .1, 1], [e_des, 1], [e_des + .4, 0]])]
+ps += [LET(d_col - .1, d_niv - .1, off(ESC_C, 0, -1.4), "COLA DE FUEGO", sub="escorpiones, de paso", dy=3.8, px=30),
+       dict(tipo="nova", u=ESC_C[0], v=ESC_C[1], radio=2.2, t0=d_col + .4, t1=d_col + 1.4, cada=1.0, color="#ff5a2a", intensidad=12),
+       LET(d_niv - .05, d_nue - .1, off(ESC_C, 0, -1.4), "NIVEL 52-57", dy=3.8, px=30),
+       dict(tipo="lamina", imagen=icono_grande("inv_misc_coin_01"), u=off(ESC_C, 2.2, -.4)[0], v=off(ESC_C, 2.2, -.4)[1], ancho=1.1, giro=6,
+            t0=d_nue - .15, dur=.4, alto=2.4, dy=.2, borde=ORO, op=[[d_nue - .2, 0], [d_nue - .05, 1], [e_mis - .2, 1], [e_mis + .2, 0]]),
+       LET(d_nue - .1, d_pila - .1, off(ESC_C, 2.2, -.4), "~9 ORO / HORA", sub="en el juego original", dy=4.0, px=28)]
+# «como los Pilapiedra de Silithus» → flecha al oeste fuera del papel
+SIL = [.015, .62]
+ps += [flecha(off(ESC_C, -1.6, 0), SIL, d_pila - .15, "#e9c070", dur=1.2, ancho=.6, arco=3.0, curva=.04, op=[[e_mis, 1], [e_mis + .4, 0]]),
+       LET(d_pila - .1, e_mis - .1, off(ESC_C, -3.2, -1.6), "← COMO EN SILITHUS", sub="los Pilapiedra", dy=3.4, px=26)]
+# ★ «misma receta de tela y escorpión» → los dos íconos con un «+» · «desierto» → ARENA dorada que se barre y vuelve la ceniza
+RCP = off(PIL, -2.6, -2.2)
+for k, (ico, bo) in enumerate((("inv_fabric_purplefire_01", "#b07cff"), ("ability_hunter_pet_scorpid", "#ff8a3a"))):
+    p = off(RCP, -1.0 + 2.0 * k, 0)
+    t = e_rec - .1 + .4 * k
+    ps += [dict(tipo="lamina", imagen=icono_grande(ico), u=p[0], v=p[1], ancho=1.5, giro=-6 + 12 * k, t0=t, dur=.4, alto=2.8, dy=.2, borde=bo,
+                op=[[t - .05, 0], [t + .1, 1], [e_vol, 1], [e_vol + .4, 0]])]
+ps += [LET(e_rec - .05, e_des - .1, off(RCP, 0, -.6), "TELA + ESCORPIÓN", sub="la misma receta", dy=4.6, px=28),
+       dict(tipo="niebla", n=44, poligono=POLS, color="#e6c98e", tam=6, alto=1.1, deriva=[-.004, .001], semilla=691,
+            op=[[e_des - .2, 0], [e_des + .4, .4], [e_are, .4], [e_bot + .4, 0]]),
+       LET(e_des - .05, e_vol - .1, off(RCP, 0, -.6), "COMO EN EL DESIERTO", dy=4.0, px=28),
+       dict(tipo="fuego", puntos=[[*off(MON, 0, .4), 1.6, .2]], llamas=6, chispas=30, humo=10, luzInt=9, viento=[.2, -.3], semilla=693,
+            op=[[e_vol - .2, 0], [e_vol + .4, 1], [S1, 1]]),
+       LET(e_vol - .05, e_are - .1, MON, "CON EL VOLCÁN DE FONDO", dy=4.2, px=28),
+       LET(e_are - .05, S1, off(PIL, 0, -1.0), "SIN ARENA EN LAS BOTAS", dy=3.6, px=30)]
+cams = [dict(t=S0, u=CRE[0] - .06, v=.86, dist=58, incl=46, giro=-6),
+        dict(t=a_est + .6, u=CEN_S[0], v=CEN_S[1] + .08, dist=56, incl=48, giro=-4),
+        dict(t=a_mon + .2, u=(CEN_S[0] + MON[0]) / 2, v=MON[1] + .06, dist=44, incl=50, giro=-12),
+        dict(t=a_cre + .2, u=CEN_S[0], v=CEN_S[1] + .07, dist=60, incl=54, giro=-4),
+        dict(t=a_lav + .2, u=(ALT[0] + LAV[1][0]) / 2, v=LAV[1][1] + .02, dist=28, incl=58, giro=-16),
+        dict(t=a_hum, u=ALT[0] + .015, v=ALT[1] + .012, dist=21, incl=62, giro=-22),
+        dict(t=b_cam, u=MED[0], v=MED[1] + .01, dist=36, incl=60, giro=-26),
+        dict(t=b_alt, u=ALT[0] + .01, v=ALT[1] + .005, dist=26, incl=62, giro=-30),
+        dict(t=b_sie, u=ALT[0] + .01, v=ALT[1] + .005, dist=24, incl=64, giro=-40),
+        dict(t=b_tel + .5, u=ALT[0] + .01, v=ALT[1] + .005, dist=23, incl=64, giro=-46),
+        dict(t=c_pil + .3, u=PIL[0], v=PIL[1] + .005, dist=26, incl=63, giro=-62),
+        dict(t=c_mit, u=PIL[0], v=PIL[1] + .005, dist=24, incl=64, giro=-74),
+        dict(t=c_ent + .4, u=MED[0], v=MED[1] + .01, dist=38, incl=62, giro=-80),
+        dict(t=c_cir + .6, u=MED[0], v=MED[1] + .01, dist=36, incl=60, giro=-66),
+        dict(t=d_col, u=ESC_C[0], v=ESC_C[1] + .01, dist=26, incl=60, giro=-40),
+        dict(t=d_pila, u=ESC_C[0] - .04, v=ESC_C[1] + .02, dist=46, incl=56, giro=-14),
+        dict(t=e_rec, u=RCP[0] + .02, v=RCP[1] + .04, dist=34, incl=58, giro=0),
+        dict(t=e_vol, u=(PIL[0] + MON[0]) / 2, v=PIL[1] + .02, dist=34, incl=48, giro=-6),
+        dict(t=S1, u=(PIL[0] * 2 + MON[0]) / 3, v=PIL[1] + .02, dist=30, incl=46, giro=-10)]
+toma("est_1", S0, S1, ps, cams, sol=[30, 50, 40], desenfoque=[[S0, 7], [b_alt, 9], [c_cir, 8], [e_vol, 9]], focoRango=.2,
+     estrella=["«cinco brujos… siete de cada diez sueltan tela rúnica» → cinco sellos violetas en pentágono alrededor del Altar y un corro de diez fichas donde se encienden SIETE con la Tela rúnica → principio 1 (el número se ve contar)",
+               "«entre los dos campamentos haces tu círculo» → ruta en oro cerrada Altar ↔ Pilar y un grunt que la recorre corriendo → principio 2 (la frase se vuelve gesto)",
+               "«sin arena en las botas» → una nube de arena dorada («desierto») cubre las Estepas, se barre y vuelve la ceniza con el volcán humeando → principio 2"],
+     anclas=dict(altar=[*ALT, 2.0], pilar=[*PIL, 2.0], montana=[*MON, 2.4]))
+HUECOS["est_1"] = [[round(b_cin - .2, 2), round(b_sie - .25, 2), "brujos Roca Negra en el Altar de las Tormentas (Estepas Ardientes)"],
+                   [round(c_sol - .2, 2), round(c_mit - .3, 2), "soldados, matadores y brujos Roca Negra en el Pilar de Ceniza (Estepas Ardientes)"],
+                   [round(d_niv - .2, 2), round(d_nue - .25, 2), "escorpiones Cola de fuego en las Estepas Ardientes"]]
+
+# ======================================================================= roca_1 · MONTAÑA ROCA NEGRA: las mazmorras completas (farmeo 15) y el cierre del mapa
+# TRES tomas con forma propia (8-dic):
+#  roca_1a (papel reinos_sur, ~10 s): sigue donde acabó est_1, sobre el volcán. «Farmeo número quince» → letrero grande en la
+#    montaña; «Montaña Roca Negra» → el estandarte Roca Negra DEL JUEGO sube del volcán y la lava arde; «al norte de las
+#    Estepas» → la losa de las Estepas late; ★ «tiene dos» → los DOS mapas originales de la Guía de mazmorras CAEN sobre el
+#    volcán, uno encima del otro (anuncian la mesa de la toma siguiente).
+#  roca_1b (mesa oscura, ~32 s): los dos mapas de la Guía apilados EN DIAGONAL (Profundidades abajo a la izquierda, Cumbre
+#    FLOTANDO arriba a la derecha) ≠ strat_1b (dos pisos lado a lado en el mismo plano). ★ «nueve… seis… ocho… siete… doce» →
+#    TORRES DE MONEDAS que se apilan moneda a moneda, una por mazmorra (Cumbre y Profundidades sobre su propio mapa;
+#    Stratholme, Scholomance y La Masacre en la esquina oscura), La Masacre la más alta · «grupo de cinco» → cinco íconos de
+#    clase en arco · ★ «tope de cinco entradas por hora» → cinco flechas de oro entran por un RASTRILLO del juego que CAE y
+#    cierra (≠ reloj de strat_1b, ≠ sellos en fila de fer_1) · «no es la que más paga» → X roja sobre la torre de La Masacre,
+#    que se apaga · ★ «la que tu grupo termina sin morir» → las otras cuatro torres se encienden y un montón de cráneos del
+#    juego cae junto a La Masacre en «morir».
+#  roca_1c (papel mundo_ruta, ~14 s): «el mapa se cierra» → la cámara se ALEJA desde el volcán hasta ver los dos continentes;
+#    las losas de los farmeos suben EN CADENA con su ruta de oro (Kalimdor: Silithus → Un'Goro → Feralas → Baldíos → Cuna del
+#    Invierno; Reinos del Este: Peste del Este → Peste del Oeste → Estepas) y ★ cada una deja caer su moneda; ★ al final una
+#    ruta cruza el Mare Magnum y queda el letrero «15 FARMEOS».
+# Cifras de oro/h = las de la voz (guion verificado). Sin 3D grande (tomas de ubicar y de dato).
+from nucleo.atlas3d.biblioteca import modelos as _mod_r
+R0, R1 = ESC["roca_1"][0], ESC["roca_1"][1]
+r_farm, r_qui, r_maz, r_com, r_mon, r_nor, r_est, r_dos, r_cum, r_pro = (W("roca_1_0", w) for w in
+    ("Farmeo", "quince", "mazmorras", "completas", "Montana", "norte", "Estepas", "dos", "Cumbre", "Profundidades"))
+s_jue, s_cum, s_nue, s_pro, s_sei, s_str, s_och, s_sch, s_sie, s_mas, s_arr, s_doc = (W("roca_1_1", w) for w in
+    ("juego", "Cumbre", "nueve", "Profundidades", "seis", "Stratholme", "ocho", "Scholomance", "siete", "Masacre", "arriba", "doce"))
+u_tod, u_gru, u_tope, u_cin, u_ent, u_hor, u_asi, u_paga, u_vue, u_tu, u_ter, u_mor = (W("roca_1_2", w) for w in
+    ("Todas", "grupo", "tope", "cinco", "entradas", "hora", "Asi", "paga", "vuelta", "tu", "termina", "morir"))
+v_des, v_mapa, v_cie, v_rec, v_kal, v_sil, v_cun, v_inv, v_rei, v_este, v_pes, v_est = (W("roca_1_3", w) for w in
+    ("desde", "mapa", "cierra", "recorrimos", "Kalimdor", "Silithus", "Cuna", "Invierno", "Reinos", "Este", "Peste", "Estepas"))
+u_cin = W("roca_1_2", "cinco", 1)                                     # «tope de CINCO entradas» (la 2.ª «cinco»)
+RA1 = r_cum - .35                                                     # corte 1a → 1b justo antes de «la Cumbre»
+RB1 = v_des - .1                                                      # corte 1b → 1c en «Y desde la montaña»
+MAZ_R = f"{R}/mapas/mazmorras"
+GUIA = "/videos/wow_bandas_9dic/mapas/mazmorras"
+COIN = icono_grande("inv_misc_coin_02")
+
+# --------------------------------------------------------------- roca_1a · el volcán: farmeo 15 y «tiene dos»
+losaR, _ = ZONA("reinos_sur", "estepas", [(R0 - 2, None)], puntos=[MON0])
+losaR[0].update(brillo="#ff7a2a", brilloAncho=2.6, tinte="#c05020", tinteK=.12, gris=.08)
+pa = [PAPEL("reinos_sur", gris=.28, sat=.5), losaR[0]]
+pa += [dict(tipo="sello", u=MON[0], v=MON[1], radio=2.6, color=ORO, t0=r_farm - .05, dur=.6, gira=3, haz=6, semilla=701,
+            op=[[r_farm - .1, 0], [r_farm, 1], [r_mon, 1], [r_mon + .4, 0]]),
+       LET(r_farm - .05, r_mon - .1, MON, "FARMEO 15", sub="las mazmorras completas", dy=4.4, px=36),
+       dict(tipo="niebla", n=30, poligono=POLS, color="#4a3a34", tam=5, alto=1.0, deriva=[.003, -.001], semilla=702, op=.3),
+       dict(tipo="fuego", puntos=[[*off(MON, -.6, .2), 1.2, .25], [*off(MON, .5, -.3), 1.5, .25], [*off(MON, 0, .6), 1.0, .2]],
+            llamas=6, chispas=30, humo=3, luzInt=8, viento=[.15, -.2], semilla=703,
+            op=[[R0, .5], [r_mon - .1, .5], [r_mon + .4, 1], [RA1, 1]])]
+# «la Montaña Roca Negra» → el estandarte del clan Roca Negra (modelo del juego) sube del volcán
+BAN = off(MON, -1.6, .9)
+pa += [dict(tipo="modelo", gltf=_mod_r("wetlands", "roca", incluir="blackrockclanbanner01")[0], u=BAN[0], v=BAN[1], alto=4.0, giro=-20,
+            t0=r_mon - .05, entra="sube"),
+       LET(r_mon - .05, r_dos - .1, off(MON, 0, -2.4), "MONTAÑA ROCA NEGRA", dy=3.6, px=28)]
+# «justo al norte de las Estepas» → la losa de las Estepas late y un rótulo debajo
+pa += [dict(tipo="nova", u=CEN_S[0], v=CEN_S[1], radio=6.0, t0=r_est - .1, t1=r_est + 1.2, cada=1.4, color="#ff9a4a", intensidad=16),
+       LET(r_nor - .05, r_dos - .1, CEN_S, "ESTEPAS ARDIENTES", sub="al sur", dy=3.2, px=24)]
+# ★ «tiene dos» → los dos mapas ORIGINALES de la Guía caen sobre el volcán, uno encima del otro
+for k, (img, du, dv, g, brd) in enumerate([("1584-2_4k.jpg", -1.0, .8, -8, "#c9a24a"), ("1583-7_4k.jpg", 1.0, -.8, 10, "#e07a3a")]):
+    p, t = off(MON, du, dv), r_dos - .1 + k * .3
+    pa += [dict(tipo="lamina", imagen=f"{GUIA}/{img}", u=p[0], v=p[1], ancho=4.2, giro=g, t0=t, dur=.5, alto=3.5, dy=.6, borde=brd)]
+pa += [LET(r_dos, RA1, off(MON, 0, 3.0), "TIENE DOS", dy=3.0, px=30)]
+cama = [dict(t=R0, u=MON[0] - .005, v=MON[1] + .03, dist=30, incl=50, giro=-10),
+        dict(t=r_maz, u=MON[0], v=MON[1] + .025, dist=24, incl=56, giro=-4),
+        dict(t=r_mon + .3, u=MON[0] - .01, v=MON[1] + .02, dist=26, incl=54, giro=6),
+        dict(t=r_est, u=(MON[0] + CEN_S[0]) / 2, v=(MON[1] + CEN_S[1]) / 2 + .02, dist=36, incl=56, giro=10),
+        dict(t=r_dos + .2, u=MON[0], v=MON[1] + .01, dist=26, incl=64, giro=4),
+        dict(t=RA1, u=MON[0], v=MON[1] + .005, dist=22, incl=68, giro=0)]
+toma("roca_1a", R0, RA1, pa, cama, sol=[30, 50, 40], desenfoque=8, focoRango=.2,
+     estrella=["«la Montaña Roca Negra… tiene dos» → los dos mapas ORIGINALES de la Guía de mazmorras caen sobre el volcán uno encima del otro y anuncian la mesa de la toma siguiente → principio 2 (la frase se vuelve gesto)"],
+     anclas=dict(montana_r=[*MON, 2.4]))
+
+# --------------------------------------------------------------- roca_1b · la mesa: dos mazmorras apiladas en diagonal + torres de monedas
+PROF_R, CUMB_R = RECT(.02, .37, .54, .974), RECT(.46, .026, .98, .63)
+T_CUM, T_PRO = [.885, .47], [.085, .885]
+T_STR, T_SCH, T_MAS = [.66, .86], [.78, .86], [.90, .86]
+PASO_M = .34                                                          # alto de cada moneda (+ el escalón .05 que pone el kit)
+
+
+def torre(p, n, t0, cada=.08, borde="#e0b850", op=None):
+    out = []
+    for k in range(n):
+        t = t0 + k * cada
+        out.append(dict(tipo="lamina", imagen=COIN, u=p[0], v=p[1], ancho=3.0, grueso=.3, giro=(k * 37) % 30 - 15, t0=t, dur=.28,
+                        alto=3.0, dy=.2 + k * PASO_M, borde=borde, op=op or [[t - .05, 0], [t, 1]]))
+    return out
+
+
+def tope(n):
+    return .2 + n * (PASO_M + .05) + 1.2                              # dy para un letrero sobre una torre de n monedas
+
+
+pb_ = [dict(tipo="mapa", textura=f"{MAZ_R}/roca_base_4k.jpg", segs=64, relieve=0, orla=.3, falda="#0d0b08", gris=.12),
+       dict(tipo="losa", poligono=CUMB_R, textura=f"{MAZ_R}/roca_cumbre_4k.jpg", tinteK=.03, grosor=1.0, brillo="#ff7a2a", brilloAncho=2.6,
+            elev=[[r_cum - .1, 0], [r_cum + .9, 3.0], [RB1, 3.0]], sale=[[r_cum - .2, 0], [r_cum + .35, 1]], op=[[r_cum - .2, 0], [r_cum - .1, 1]]),
+       polvo(r_cum, .9, poligono=CUMB_R, n=60, trozos=20, tam=2.0, vel=1.8, sube=1.5, semilla=711),
+       dict(tipo="losa", poligono=PROF_R, textura=f"{MAZ_R}/roca_base_4k.jpg", tinteK=.03, grosor=1.0, brillo="#ffb060", brilloAncho=2.6,
+            elev=[[r_pro - .1, 0], [r_pro + .8, .9], [RB1, .9]], sale=[[r_pro - .2, 0], [r_pro + .35, 1]], op=[[r_pro - .2, 0], [r_pro - .1, 1]]),
+       polvo(r_pro, .9, poligono=PROF_R, n=60, trozos=20, tam=2.0, vel=1.8, sube=1.5, semilla=712),
+       LET(r_cum - .05, s_jue - .1, [.72, .33], "CUMBRE DE ROCA NEGRA", sub="arriba", dy=5.6, px=30),
+       LET(r_pro - .05, s_jue - .1, [.28, .67], "PROFUNDIDADES DE ROCA NEGRA", sub="abajo", dy=3.2, px=30),
+       LET(s_jue - .1, s_cum - .1, [.5, .5], "EN EL JUEGO ORIGINAL", dy=5.0, px=30),
+       dict(tipo="niebla", n=30, poligono=RECT(.55, .66, .99, .99), color="#3a2a22", tam=5, alto=.8, deriva=[.002, 0], semilla=713, op=.25)]
+# ★ las torres de monedas: una por mazmorra, con su cifra al decirla
+MASOP = [[u_paga + .5, 1], [u_vue + .4, .15]]
+for (p, n, t0, tnum, nom, brd) in [(T_CUM, 9, s_cum + .05, s_nue, "CUMBRE", "#ff9a4a"), (T_PRO, 6, s_pro + .1, s_sei, "PROFUNDIDADES", "#ffb060"),
+                                   (T_STR, 8, s_str + .05, s_och, "STRATHOLME", "#9be06a"), (T_SCH, 7, s_sch + .05, s_sie, "SCHOLOMANCE", "#b48aff"),
+                                   (T_MAS, 12, s_mas + .05, s_doc, "LA MASACRE", "#e0b850")]:
+    cada = min(.08, (tnum - t0 - .1) / n) if tnum - t0 > .4 else .07
+    opm = ([[t0 - .05, 0], [t0, 1]] + MASOP) if nom == "LA MASACRE" else None
+    for c in torre(p, n, t0, cada=cada, borde=brd):
+        if opm:
+            c["op"] = [[c["t0"] - .05, 0], [c["t0"], 1]] + MASOP
+        pb_.append(c)
+    pb_ += [LET(tnum - .05, RB1, p, f"{nom} · {n}", sub="de oro por hora" if nom == "CUMBRE" else None, dy=tope(n), px=24)]
+pb_ += [dict(tipo="nova", u=T_MAS[0], v=T_MAS[1], radio=2.6, t0=s_arr - .1, t1=s_doc + 1.0, cada=1.2, color=ORO, intensidad=20)]
+# «Todas en grupo de cinco» → cinco íconos de clase en arco sobre la esquina de las torres
+ARCO = [[.63 + .06 * k, .70 - .035 * math.sin(math.pi * k / 4)] for k in range(5)]
+for k, (ico, p) in enumerate(zip(CLASES, ARCO)):
+    t = u_gru - .05 + k * .1
+    pb_ += [dict(tipo="lamina", imagen=icono_grande(ico), u=p[0], v=p[1], ancho=3.0, giro=-10 + 5 * k, t0=t, dur=.4, alto=2.4, dy=.2,
+                 borde="#e9d29a", op=[[t - .05, 0], [t + .1, 1]])]
+pb_ += [LET(u_tod - .05, u_tope - .1, off(ARCO[2], 0, -2.6), "GRUPO DE 5", sub="en todas", dy=3.0, px=28)]
+# ★ «tope de cinco entradas por hora» → cinco flechas de oro entran por la puerta y el RASTRILLO del juego cae y cierra
+PUERTA_R = [.575, .76]
+pb_ += [dict(tipo="modelo", gltf=_mod_r("stratholme", "utileria", incluir="largeportcullis")[0], u=PUERTA_R[0], v=PUERTA_R[1], alto=4.2,
+             giro=80, t0=u_hor - .15, entra="cae", mancha=False),
+        dict(tipo="sello", u=PUERTA_R[0], v=PUERTA_R[1], radio=1.6, color=ROJO, t0=u_hor + .2, dur=.5, gira=2, haz=4, semilla=721,
+             op=[[u_hor + .15, 0], [u_hor + .25, 1], [u_asi + .6, 1], [u_asi + 1.0, 0]]),
+        LET(u_tope - .05, u_asi + .6, off(PUERTA_R, 0, 2.6), "TOPE: 5 ENTRADAS POR HORA", dy=3.0, px=28)]
+for k, p in enumerate(ARCO):
+    pb_ += [flecha(p, PUERTA_R, u_cin + k * .14, ORO, dur=.45, ancho=.4, arco=.5, curva=.02 * (k - 2), op=[[u_hor + .3, 1], [u_asi, 0]])]
+# «la ideal no es la que más paga por vuelta» → X roja sobre la torre de La Masacre, que se apaga
+XT = tope(12) - 1.0
+for k, (a, b) in enumerate([(off(T_MAS, -1.3, -1.3), off(T_MAS, 1.3, 1.3)), (off(T_MAS, -1.3, 1.3), off(T_MAS, 1.3, -1.3))]):
+    pb_ += [dict(tipo="ruta", ruta=[a, b], t0=u_paga + k * .15, dur=.25, color=ROJO, borde="#2a0a06", ancho=.5, guion=3, hueco=.01,
+                 dy=XT, punta=False)]
+pb_ += [LET(u_paga - .05, u_tu - .1, off(T_MAS, -3.0, -1.0), "NO LA QUE MÁS PAGA", dy=tope(12) + .6, px=26)]
+# ★ «la que tu grupo termina sin morir» → las otras cuatro torres se encienden; en «morir», cráneos del juego junto a La Masacre
+for k, p in enumerate([T_STR, T_SCH, T_PRO, T_CUM]):
+    pb_ += [dict(tipo="nova", u=p[0], v=p[1], radio=2.2, t0=u_ter - .1 + k * .12, t1=RB1 + .2, cada=1.6, color=ORO, intensidad=16)]
+CRA = off(T_MAS, -2.6, 2.6)
+pb_ += [dict(tipo="modelo", gltf=_mod_r("generic_troll", "utileria", incluir="trollskullpile")[0], u=CRA[0], v=CRA[1], alto=2.0, giro=40,
+             t0=u_mor - .1, entra="cae"),
+        LET(u_tu - .05, RB1, [.74, .74], "LA QUE TERMINAS SIN MORIR", dy=5.2, px=28)]
+YC, YP, YT = 3.0 + 2.4, .9 + 1.8, 2.4                                  # mirar a media torre (Cumbre flota a 3.0, Profundidades a .9)
+camb_ = [dict(t=RA1, u=.56, v=.42, dist=52, incl=60, giro=-8),                         # la mesa oscura: sube la Cumbre
+         dict(t=r_cum + .8, u=.66, v=.36, dist=46, incl=56, giro=-10, y=3.0),
+         dict(t=r_pro + .6, u=.40, v=.55, dist=60, incl=56, giro=-12, y=1.5),           # las dos, apiladas en diagonal
+         dict(t=s_jue, u=.52, v=.52, dist=70, incl=58, giro=-14, y=1.5),
+         dict(t=s_cum + .2, u=T_CUM[0] - .01, v=T_CUM[1] + .02, dist=24, incl=48, giro=-8, y=YC),   # torre de la Cumbre (arriba)
+         dict(t=s_nue + .5, u=T_CUM[0] - .02, v=T_CUM[1] + .02, dist=22, incl=44, giro=0, y=YC),
+         dict(t=s_pro + .3, u=T_PRO[0] + .02, v=T_PRO[1] - .01, dist=24, incl=48, giro=-10, y=YP),   # torre de Profundidades
+         dict(t=s_sei + .4, u=T_PRO[0] + .03, v=T_PRO[1] - .01, dist=22, incl=44, giro=-4, y=YP),
+         dict(t=s_str + .2, u=T_STR[0], v=T_STR[1] - .01, dist=24, incl=46, giro=4, y=YT),          # Stratholme · Scholomance · La Masacre
+         dict(t=s_sch + .2, u=T_SCH[0], v=T_SCH[1] - .01, dist=24, incl=44, giro=8, y=YT),
+         dict(t=s_mas + .2, u=T_MAS[0] - .01, v=T_MAS[1] - .01, dist=24, incl=42, giro=12, y=YT + .6),
+         dict(t=s_doc + .3, u=T_SCH[0], v=T_SCH[1] - .03, dist=40, incl=50, giro=6, y=YT),
+         dict(t=u_gru + .3, u=.75, v=.74, dist=34, incl=54, giro=0, y=1.5),
+         dict(t=u_cin + .2, u=.66, v=.74, dist=28, incl=52, giro=-8, y=1.2),                       # el rastrillo
+         dict(t=u_hor + .4, u=.61, v=.76, dist=24, incl=50, giro=-14, y=1.6),
+         dict(t=u_paga - .3, u=T_MAS[0] - .02, v=T_MAS[1] - .02, dist=26, incl=46, giro=10, y=YT + .6),   # X sobre La Masacre
+         dict(t=u_ter, u=.77, v=.80, dist=36, incl=50, giro=0, y=2.0),
+         dict(t=RB1, u=.76, v=.79, dist=40, incl=52, giro=-4, y=2.0)]
+toma("roca_1b", RA1, RB1, pb_, camb_, sol=[-30, 62, 40], desenfoque=8, focoRango=.2,
+     estrella=["«la Cumbre daba unos nueve… las Profundidades unos seis… Stratholme ocho, Scholomance siete, La Masacre doce» → TORRES DE MONEDAS que se apilan moneda a moneda, una por mazmorra, La Masacre la más alta → principio 1 (el número se ve contar)",
+               "«con el tope de cinco entradas por hora» → cinco flechas de oro entran por la puerta y un rastrillo del juego CAE y cierra → principio 2 (la frase se vuelve gesto)",
+               "«no es la que más paga… sino la que tu grupo termina sin morir» → X roja sobre la torre de La Masacre, que se apaga; las otras cuatro se encienden y caen cráneos del juego en «morir» → principio 2"],
+     anclas=dict(cumbre=[*T_CUM, 3.5], profundidades=[*T_PRO, 1.5], masacre=[*T_MAS, 1.5], rastrillo=[*PUERTA_R, 1.5]))
+HUECOS["roca_1b"] = [[round(u_asi - .1, 2), round(u_paga - .2, 2), "grupo de cinco en Profundidades de Roca Negra (Montaña Roca Negra)"]]
+
+# --------------------------------------------------------------- roca_1c · el mapa se cierra: los dos continentes y sus farmeos
+RZ = {}
+CAD = [("estepas", R0 - 2), ("silithus", v_sil - .1), ("ungoro", v_sil + .2), ("feralas", v_sil + .45), ("baldios", v_sil + .7),
+       ("cuna_invierno", v_cun - .05), ("peste_este", v_pes - .1), ("peste_oeste", v_pes + .25)]
+pr = [PAPEL("mundo_ruta", gris=.3, sat=.55)]
+KB = v_rei - .2                                                       # Kalimdor baja cuando entran los Reinos (U3: ≤ 3 losas arriba)
+INTV = dict(estepas=[(RB1 - 1, v_cie + .3), (v_est - .1, None)], silithus=[(v_sil - .1, v_sil + .6)], ungoro=[(v_sil + .2, v_cun - .15)],
+            feralas=[(v_sil + .45, KB)], baldios=[(v_sil + .7, KB)], cuna_invierno=[(v_cun - .05, KB)],
+            peste_este=[(v_pes - .1, None)], peste_oeste=[(v_pes + .25, None)])
+for z, t in CAD:
+    capas_z, pol = ZONA("mundo_ruta", z, INTV[z], elev=1.2)
+    capas_z[0].update(brillo="#ffd27a", brilloAncho=2.2, tinteK=.05)
+    pr += capas_z
+    cu, cv = sum(a for a, _ in pol) / len(pol), sum(b for _, b in pol) / len(pol)
+    RZ[z] = adentro(pol, [cu, min(cv, .93)])
+pr[pr.index(next(c for c in pr if c.get("tipo") == "losa"))]["brillo"] = "#ff7a2a"   # las Estepas: brasa
+MON_M = adentro(POLZ("mundo_ruta", "estepas"), off(RZ["estepas"], -.4, -.9))
+pr += [dict(tipo="sello", u=MON_M[0], v=MON_M[1], radio=1.4, color="#ff9a4a", t0=v_des - .05, dur=.5, gira=2, haz=4, semilla=731,
+            op=[[v_des - .1, 0], [v_des, 1], [v_rec, 1], [v_rec + .5, 0]]),
+       LET(v_des - .05, v_cie + .2, MON_M, "DESDE LA MONTAÑA", dy=3.0, px=24)]
+# rutas de oro en cadena + ★ cada farmeo deja caer su moneda
+KAL = ["silithus", "ungoro", "feralas", "baldios", "cuna_invierno"]
+REI = ["peste_este", "peste_oeste", "estepas"]
+TZ = dict(CAD)
+for ruta_ in (KAL, REI):
+    for a, b in zip(ruta_, ruta_[1:]):
+        ta = TZ[a] + .15 if b != "estepas" else v_pes + .5
+        dur = max(.3, (TZ[b] if b != "estepas" else v_est) - ta)
+        pr += [flecha(RZ[a], RZ[b], ta, ORO, dur=dur, ancho=1.0, arco=2.4, curva=.04)]
+for z, t in CAD:
+    tc = t + .3 if z != "estepas" else v_est
+    p = off(RZ[z], 1.2, -.8)
+    pr += [dict(tipo="lamina", imagen=COIN, u=p[0], v=p[1], ancho=2.2, grueso=.2, giro=(hash(z) % 30) - 15, t0=tc, dur=.35, alto=3.0,
+                dy=.3, borde="#e0b850")]
+pr += [LET(v_kal - .05, v_rei - .1, off(RZ["baldios"], 0, -6), "KALIMDOR", sub="de Silithus a Cuna del Invierno", dy=4.0, px=30),
+       LET(v_rei - .05, v_est + .8, off(RZ["peste_oeste"], -2, 10), "REINOS DEL ESTE", sub="de la Peste a las Estepas", dy=4.0, px=30),
+       dict(tipo="nova", u=RZ["estepas"][0], v=RZ["estepas"][1], radio=3.0, t0=v_est - .05, t1=R1 + .2, cada=1.6, color="#ff9a4a", intensidad=16)]
+# ★ «el mapa se cierra» → la ruta cruza el Mare Magnum (Cuna del Invierno → Peste del Este) y queda el total
+pr += [dict(tipo="ruta", ruta=[RZ["cuna_invierno"], [.45, .30], [.62, .26], [.80, .22], RZ["peste_este"]], t0=E("roca_1_3") - .1, dur=1.2,
+            color=ORO, borde="#3a2508", ancho=.7, guion=1.4, hueco=.5, dy=.3),
+       LET(E("roca_1_3") + .6, R1, [.5, .52], "15 FARMEOS", sub="el mapa, cerrado", dy=5.0, px=40)]
+CU_K = [round(sum(RZ[z][0] for z in KAL) / 5, 4), round(sum(RZ[z][1] for z in KAL) / 5, 4)]
+camc_ = [dict(t=RB1, u=MON_M[0], v=MON_M[1] + .03, dist=24, incl=62, giro=0),          # desde la montaña…
+         dict(t=v_mapa, u=RZ["estepas"][0] - .02, v=RZ["estepas"][1] - .02, dist=34, incl=60, giro=-4),
+         dict(t=v_cie + .5, u=.70, v=.55, dist=90, incl=58, giro=-6),                   # … el mapa se cierra: se aleja
+         dict(t=v_sil - .2, u=CU_K[0] + .02, v=.72, dist=80, incl=56, giro=-10),       # Kalimdor
+         dict(t=v_inv + .2, u=CU_K[0] + .04, v=.52, dist=86, incl=56, giro=-6),
+         dict(t=v_este, u=.80, v=.54, dist=84, incl=56, giro=4),                        # Reinos del Este
+         dict(t=v_est + .2, u=.82, v=.52, dist=84, incl=58, giro=6),
+         dict(t=R1, u=.52, v=.56, dist=106, incl=58, giro=0)]                           # los dos continentes
+toma("roca_1c", RB1, R1, pr, camc_, sol=[-30, 60, 30], desenfoque=6, focoRango=.25,
+     estrella=["«el mapa se cierra» → la cámara se aleja del volcán hasta ver los dos continentes; las losas de los farmeos suben en cadena con su ruta de oro y cada una deja caer su moneda; al final una ruta cruza el Mare Magnum y queda «15 FARMEOS» → principio 2 (la frase se vuelve gesto)"],
+     anclas=dict(estepas_m=[*RZ["estepas"], 1.6], silithus_m=[*RZ["silithus"], 1.6], cuna_m=[*RZ["cuna_invierno"], 1.6]))
+
 json.dump(HUECOS, open(os.path.join(AQUI, "huecos_clip.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 json.dump(LISTA, open(os.path.join(AQUI, "tomas", "_lista.json"), "w", encoding="utf-8"), indent=1)

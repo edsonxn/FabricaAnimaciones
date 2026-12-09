@@ -13,91 +13,149 @@
  ],
  "sil_3": [
   [
-   250.91,
-   255.15,
+   248.41,
+   252.65,
    "desollando escorpiones Pilapiedra (Silithus)"
   ],
   [
-   275.53,
-   279.59,
+   273.03,
+   277.09,
    "farmeo de escorpiones: desollar todo lo que se mueva (Silithus)"
   ]
  ],
  "ung_1": [
   [
-   417.38,
-   420.44,
+   414.53,
+   417.75,
    "devilsaurios élite patrullando el cráter de Un'Goro"
   ],
   [
-   440.91,
-   444.15,
+   438.59,
+   441.93,
    "pelea y desuello de un devilsaurio (Un'Goro)"
   ]
  ],
  "fer_1": [
   [
-   533.37,
-   536.97,
+   530.87,
+   534.47,
    "brujo limpiando sátiros e imps con daño de área en La Masacre Este (Eldre'Thalas)"
   ],
   [
-   563.87,
-   567.37,
+   561.38,
+   564.88,
    "grupo entrando a las ruinas de Eldre'Thalas (La Masacre), Feralas"
   ]
  ],
  "tue_1": [
   [
-   645.59,
-   649.39,
+   643.09,
+   646.89,
    "hablar con Pix Xizzix en Bahía del Botín y aceptar la misión semanal"
   ],
   [
-   642.71,
-   646.51,
+   640.21,
+   644.01,
    "el barco de Trinquete a Bahía del Botín cruzando el mar"
   ]
  ],
  "cuna_1": [
   [
-   747.11,
-   750.71,
+   744.61,
+   748.21,
    "volar a Vista Eterna (pueblo goblin) en Cuna del Invierno, nieve cayendo"
   ],
   [
-   759.44,
-   763.44,
+   756.94,
+   760.94,
    "jugador desollando sables de escarcha en Cuna del Invierno"
   ]
  ],
  "cuna_3": [
   [
-   843.91,
-   849.59,
+   841.47,
+   846.13,
    "furbolgs Winterfall en su poblado de Cuna del Invierno (nieve)"
   ],
   [
-   876.46,
-   880.1,
+   873.97,
+   877.61,
    "Vista Eterna por dentro: el pueblo goblin y sus vendedores"
   ]
  ],
  "peste_1": [
   [
-   965.88,
-   969.8,
+   963.39,
+   967.31,
    "barco o zepelín de facción cruzando a los Reinos del Este (viaje real)"
   ],
   [
-   990.67,
-   997.63,
+   987.44,
+   994.4,
    "trols Mossflayer en Zul'Mashar: farmear y soltar tela rúnica"
   ],
   [
-   1006.47,
-   1010.37,
+   1003.58,
+   1007.7,
    "Tyr's Hand en la Peste del Este (la ciudad escarlata)"
+  ]
+ ],
+ "strat_1b": [
+  [
+   1076.57,
+   1080.05,
+   "grupo de cinco contra la Cruzada Escarlata en el lado vivo de Stratholme"
+  ],
+  [
+   1088.55,
+   1090.67,
+   "un jefe de Stratholme cayendo (lado vivo)"
+  ],
+  [
+   1102.19,
+   1105.6,
+   "Timmy el Cruel / Ramstein el Glotón en Stratholme"
+  ]
+ ],
+ "oeste_1": [
+  [
+   1185.57,
+   1190.74,
+   "obreros de la Cruzada Escarlata trabajando en Vega del Amparo (Peste del Oeste)"
+  ],
+  [
+   1201.75,
+   1206.92,
+   "jugador farmeando a los obreros amontonados de Vega del Amparo"
+  ],
+  [
+   1215.38,
+   1218.97,
+   "obreros escarlata de Vega del Amparo trabajando (reaparecen)"
+  ]
+ ],
+ "est_1": [
+  [
+   1254.05,
+   1257.84,
+   "brujos Roca Negra en el Altar de las Tormentas (Estepas Ardientes)"
+  ],
+  [
+   1264.27,
+   1270.93,
+   "soldados, matadores y brujos Roca Negra en el Pilar de Ceniza (Estepas Ardientes)"
+  ],
+  [
+   1279.67,
+   1282.4,
+   "escorpiones Cola de fuego en las Estepas Ardientes"
+  ]
+ ],
+ "roca_1b": [
+  [
+   1331.48,
+   1334.02,
+   "grupo de cinco en Profundidades de Roca Negra (Montaña Roca Negra)"
   ]
  ]
 }

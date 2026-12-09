@@ -13,7 +13,7 @@
 ## Decisiones del episodio (5-dic, el usuario)
 - Duración ≥ 24 min · ≥ 50 % Atlas 3D → **tomas LARGAS (~12 de ~60 s)** en vez de ~24 cortas (elegido por él tras el aviso: Bandas = 404 s de Atlas en 13 tomas y 3 días; aquí ~21 h entre el reinicio y la publicación).
 - Tema: **ORO AL 60** (montura épica + consumibles de las bandas que abren el 9-dic). Él dudó de «mazmorras por nivel»: lo que funciona son guías de oro y de leveleo (ORO 39 mil, RUTA 38 mil, FARMEOS 15 mil/1 d). Riesgo aceptado: 3.er video de oro en ~3 semanas.
-- Voces: como Bandas del 5-dic = Profeta 75 % / Remy Eleven 25 % en bloques (sin Humano: ya explicó el cambio en Bandas).
+- Voces: ~~Profeta 75 % / Remy 25 %~~ → **SOLO el Profeta en todo el video** (el usuario 9-dic 02:59: «debes dejar 1 sola voz la del profeta mejor en todo el video»; guion v2 `_REMY = set()`).
 - Rutas de farmeo sobre el mapa = el esqueleto de las tomas Atlas; cada farmeo con zona y coordenadas de Wowhead (la investigación NO trae x,y: sacarlas el martes al diseñar tomas).
 - Rigor: casi todo el farmeo al 60 es del juego original SIN confirmar en Forever → la voz no da oro/hora como hecho de Forever; cifras solo «estimación» con fuente; confirmados: montura (equitación 1 000 g + ~200 g la épica, Method.gg 21-oct; paladín/brujo gratis, hotfix 25-nov), tope 5 mazmorras/h (20-nov), hotfix 1-dic (+10 % daño en mazmorras 50+, +20 % mundo; botín Jarien y Sothos al grupo).
 

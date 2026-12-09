@@ -223,6 +223,11 @@ Antes de generar voz, revisa esta lista. Cada punto costó una ronda completa (~
    Afecta a TODO video de Tamriel/Skyrim con esta voz. **Desde el 23-oct-2026 la grafía es `"Skyrim": "Escairim"`** (el usuario: «Eskaai
    rim» sonaba mal en `tes_cosas_inutiles`); el método de medir cuánto dura la palabra y quedarse con la toma más larga sigue valiendo.
 
+## Guion rehecho = apartar la voz vieja (wow_oro_60, 9-dic-2026; RGC §R61-15)
+Si el guion se reescribe (no un par de frases), antes de `voz` se mueven `voz/cands`, `voz/final`, `voz/eval.json`, `voz/palabras.json`,
+`voz/idioma.json` y `voz/regenerar.json` a `voz/_v1/`. Sin `voz/textos.json`, `tts_gen.py` no puede saber qué tomas son del texto
+viejo y las reusaría; desde el 9-dic se detiene con un mensaje (seguir a propósito: `FAB_VOZ_SIN_TEXTOS=1`).
+
 ## Voz sin GPU y selección en CPU (banjo_tooie, 19-oct-2026)
 - `fab.py <v> voz` con `motor="elevenlabs"` ya NO hace cola de GPU (es una API). `seleccionar` con `$env:FAB_WHISPER_CPU = "1"` evalúa con
   Whisper en CPU (int8) y tampoco hace cola: sirve cuando otra sesión ocupa la GPU con Chatterbox (~30 s por frase en vez de ~3).
@@ -235,5 +240,6 @@ Antes de generar voz, revisa esta lista. Cada punto costó una ronda completa (~
 
 ## Voz de Edson PLANA en los reels de Juchipila (12-nov-2026)
 - El usuario eligió la «opción A» para `jch_gorditas`: su voz clonada `GUEeiSJYQQdbv0NJ86Im` (cuenta 2; en la 3 `hCU4QZdzzUliy58ezPBz`, `VOZ["por_cuenta"]`), `eleven_v4_turbo`, stability 1.0, style 0, SIN corchetes de emoción (`sin_etiquetas` con laugh/amused/warm/serious/calm). Muestra: `videos/jch_gorditas/audio/prueba_voz_edson_A_plana.mp3`.
+- **Cuenta 4 (3-dic-2026, `jch_topes_54`):** el clon también vive en la cuenta 4 (`3QkWPKtPhtG7qje5lcqN`, mismas 2 notas, con su OK); las cuentas 2 y 3 se quedaron sin saldo. `por_cuenta = {2: …, 3: …, 4: "3QkWPKtPhtG7qje5lcqN"}`.
 - Con stability 1.0 cada toma sale igual: si `seleccionar` la rechaza, regenerar no sirve; o se ajusta `CER_MAX_POR_FRASE`/`TAIL_MAX_POR_FRASE` tras revisar la transcripción, o se reescribe la frase («Aquí te esperamos» → «Aquí te estamos esperando»).
 - **«Voz total» de `seleccionar` = solo las frases ACEPTADAS (16-nov-2026, `er_sinluz_atrocidades`):** con 87/139 frases aceptadas decía 1 019 s y se creyó que el video quedaba corto (se escribieron 7 escenas de más); con umbrales por frase (`_revisar_voz.py --umbrales`) eran 2 223 s (38 min). Antes de juzgar la duración: `ls voz/final | wc -l` = nº de frases del guion, o mirar el timeline de `tiempo`. Y tras regenerar una frase, `tiempo`+`beats` pueden recortar distinto TODO el video (192 → 193 beats): los clips van por id de beat; regenerar voz DESPUÉS de `bajar` obliga a remapear (`_reasignar.py` del mismo video).

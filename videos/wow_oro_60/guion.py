@@ -125,8 +125,8 @@ ESCENAS = [
     {"id": "p13", "post": 1.5, "frases": [
         "Número trece: las rutas de hierbas, con herboristería en trescientos. Tres zonas: Frondavil, las Tierras de la Peste del Este y el Monte Hyjal.",
         "Hay una medición hecha en Forever: entre treinta y cincuenta de oro por hora. Frondavil dio de cuarenta a cincuenta; la Peste del Este, unos cuarenta sin un solo loto; y Hyjal, una vuelta mala de once de oro en veinte minutos.",
-        "Julián Rivera contó que sube de nivel con herboristería, pesca, primeros auxilios y cocina, y que con eso ya cubrió sus gastos. Bien jugado, Julián.",
-        "También dijo que deberíamos ser Horda. [deadpan] Julián, la Flor de plaga crece igual para las dos facciones. Lo que cambia es quién te la quita primero.",
+        "Julián Rivera contó que sube de nivel con profesiones de recolección, pesca, primeros auxilios y cocina, y que con eso ya cubrió sus gastos. Bien jugado, Julián.",
+        "También dijo que el canal debería ser Horda. [deadpan] Julián, la Flor de plaga crece igual para las dos facciones. Lo que cambia es quién te la quita primero.",
         "Lo que mueve la cuenta es el Loto negro, entre trece y catorce de oro cada uno. Y en esta versión hay una flor que el juego original no tenía: el Loto de la muerte, a unos ocho de oro.",
         "Lo demás es relleno con dignidad: Hojasueño a cincuenta de plata, Flor de plaga a veintitrés y Salviargenta de montaña a dieciséis.",
         "La clave es no casarte con una sola zona: si en Hyjal la vuelta sale mala, cambias a Frondavil y sigues. La hierba no espera, y los demás herbolarios tampoco.",
@@ -195,7 +195,7 @@ ESCENAS = [
         "La idea es pelear lo mínimo: entras en sigilo, le vacías el bolsillo a cada enano que se deje, y solo luchas cuando no queda otra.",
         "De los bolsillos sale el Rubí estrella y, sobre todo, la Llave del arca de reliquias, que abre las arcas repartidas por la mazmorra.",
         "Sin las arcas, las guías hablan de cuarenta y cinco a cincuenta y cinco de oro por hora. Con las arcas en la ruta, de setenta a cien.",
-        "Obatalá contó que lleva más de veinte años jugando por diversión, y que con estas guías se dio cuenta de que no sabe jugar.",
+        "Obatalá contó que lleva más de veinte años jugando por diversión, y que con este video se dio cuenta de que no sabe jugar.",
         "Obatalá, veinte años jugando por diversión es saber jugar. Lo que no sabías era cobrar. Y para eso, un pícaro con los dedos largos es buen maestro.",
         "Y ya que estamos en Roca Negra, no salgas todavía: el siguiente farmeo es en la misma mazmorra, con otra clase.",
     ]},
@@ -315,7 +315,7 @@ ESCENAS = [
     # ---------- CIERRE ----------
     {"id": "cierre", "frases": [
         "Quince farmeos, dos continentes, y una montura épica al final de la cuenta.",
-        "Delnardo, que nos tiene en otra pantalla para ir repasando cada guía, pidió una guía de puntos de legado, para experiencia y profesiones. Queda anotada.",
+        "Delnardo, que nos tiene en otra pantalla para ir revisando los videos, pidió una guía de puntos de legado, para experiencia y profesiones. Queda anotada.",
         "Todos los comentarios se leen. Cuéntame cuál de estos te rinde más en Forever, con tu cifra real.",
         "Si esta guía te ahorra una tarde dando vueltas, suscríbete y compártela con tu hermandad.",
         "[deadpan] Y si tu hermandad pregunta de dónde salió tanto oro, mándales este mapa. O no, y te quedas La Masacre para ti solo.",

@@ -865,3 +865,28 @@ Origen: el usuario pidió estudiar los primeros 5 min de «Azeroth Mapped Out �
 Diferencia asumida: la referencia repite formatos cambiando el contenido; nosotros no (§R58): cada aparición cambia de forma. Cuesta más tiempo por video; el usuario lo sabe (PDF del 8-dic).
 **Candados automáticos (8-dic, noche; «quiero asegurar la calidad y las nuevas reglas»):** `nucleo/atlas3d/chequeo.py` ya bloquea el render con ERROR en: mini-personaje quieto > 3 s (punto 5; respeta `op`, `posa`/`fondo` lo exime), toma con 3D sin `ambientacion` o con `sombra: false` (punto 9), giro > ±40° (§R59) y huecos sin evento > 6 s; avisa del reparto del video (punto 1: minis < 12 % o > 40 %). `nucleo/atlas3d/repetidos.py` bloquea el reciclaje (§R58). Lo que ninguna herramienta ve (transiciones distintas, leyenda de colores, barra de capítulos, caras) se revisa a ojo en `fx hoja` mandada por Rayo, con su casilla en `videos/<v>/control_calidad.md`.
 Detalle: `docs/estilo_atlas3d.md` U21 y §8.13 · `docs/referencia_plaguelands_itdCdQPT9ug.md` §5.
+
+### R61 · LECCIONES DE `wow_oro_60` PARA TODOS LOS CANALES (9-dic-2026)
+Origen: el usuario, tras ver el Oro al 60 v1 y pedir rehacerlo: «todas las mejoras y aprendizajes que tengamos en esta sesión documéntalas para aplicarlas a futuro en cualquier canal». Cada punto costó una vuelta; se suman a §R04, §R18, §R33, §R44, §R51, §R57-§R60 (no las reemplazan).
+**Guion**
+1. **Atemporal SIEMPRE, también en canales de actualidad:** la voz nunca ata el video a su fecha de salida («el nueve», «antes del martes», «esta semana», «hoy abren»): se ve meses después y suena viejo. La noticia se cuenta por lo que es, no por cuándo sale el video. Comprobar con grep antes de `voz`.
+2. **Nombres oficiales del juego en el idioma de la voz, de fuente** (Wowhead es-MX, UESP, wiki oficial), nunca traducidos de memoria («costura» → Sastrería, «plata verdadera» → Veraplata): tabla de nombres en la investigación y grep contra la tabla antes de `voz`.
+3. **Investigación con cifras medidas y contra el video anterior del mismo tema:** si el canal ya hizo una guía parecida, la nueva la iguala o la supera y lo dice con el dato (el n.º 1 viejo daba 41 g/h: la lista nueva no puede quedar debajo sin explicarlo). Rangos y «medido con cronómetro» antes que promesas.
+4. **Comentarios cotejados con su texto REAL** (`yt comentarios` / script del video): la voz dice lo que la persona escribió, no un resumen que cambie su sentido (Julián, Obatalá y Delnardo salieron torcidos en el borrador). Se suma a §R18 y §R46.
+5. **Sin chistes de relleno:** cada remate trae un dato o le da la vuelta a uno; si no, fuera.
+6. **Una sola voz por video** salvo que el usuario pida diálogo de voces; cambiar de voz a mitad de video «suena a otro video».
+**Imagen (todo canal, con o sin Kit Atlas)**
+7. **GANCHO = escaparate:** los primeros segundos muestran la MEJOR animación del video (la pieza más ambiciosa del kit del canal), no un clip suelto ni el kit viejo; después se mezcla con clips y lo demás. «Que calen la calidad que va a tener el video.»
+8. **Modelo 3D antes que foto 2D:** si el animal, enemigo, objeto o lugar existe como modelo del juego (biblioteca, wow.export), va el modelo actuando; la foto 2D solo cuando no hay modelo.
+9. **Lugar correcto y en su sitio:** el letrero, la losa y el mapa de fondo nombran la MISMA zona; cada punto va en sus coordenadas reales (Wowhead/UESP) anotadas en el código y mirado en la hoja contra el mapa original.
+10. **La cámara mira a lo que la voz presenta;** nunca gira al lado contrario al nombrar un lugar.
+11. **Todo dentro de cuadro** (tarjetas, textos, efectos): `chequeo.py` lo bloquea con ERROR en tomas Atlas; en lo demás, `fx hoja` con `FAB_FX_FINAL=1`.
+12. **Clips solo de la versión del juego de la que habla el video** (WoW original/Forever ≠ Burning Crusade/WotLK/retail; Skyrim ≠ Oblivion…).
+13. **Iconos apilados = pila de cartas:** cada lámina nueva sube un escalón y queda encima (`ESCALON_LAMINA` + `polygonOffset` en `atlas.js`); dos láminas a la misma altura parpadean.
+14. **Animaciones del juego sin bucles feos:** Start → Loop → End con `bucle=False` (el orco que se agachaba y se levantaba sin parar al saquear; §R57).
+**Proceso**
+15. **Rehacer el guion = apartar la voz vieja:** `voz/cands`, `voz/final`, `voz/eval.json`, `voz/palabras.json` a `voz/_v1/` antes de `voz`; desde el 9-dic `tts_gen.py` se niega a seguir si hay tomas viejas sin `voz/textos.json` (se habrían reusado en silencio).
+16. **Lista de control por video** (`control_calidad.md`): cada regla con CÓMO y CUÁNDO se comprueba, palomeada con su prueba; antes del MASTER, cruzar TODOS los mensajes del usuario del hilo (también los mandados mientras Claude trabajaba) contra la lista.
+17. **Modelos:** guion, investigación, tomas y revisiones en Opus; Sonnet prohibido para todo (§R56, 8-dic).
+18. **Todo render, prueba u hoja que Claude mire también va por Rayo**, sin que lo pida (8-dic).
+19. **Hilo largo = director + UNA sesión vinculada** para lo pesado (tomas Atlas), no subagentes en cadena (`docs/sesiones.md` §9).

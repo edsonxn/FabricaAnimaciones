@@ -29,10 +29,21 @@ Nada se da por bueno de memoria (§R04-9).
 - [ ] Clips reales del juego intercalados, ≤ 20 s sin clip (U13); clips vetados fuera (018 004 052 037 076 079 074 033 053 088 089 091 063 064 099 104 116 110 121).
 - [ ] Mapas = mapa M original con sus letras; fondo = mapa M del continente plano (U14/U15); zona en foco con 3-8 elementos del juego (U16); árboles y utilería de `biblioteca.py`.
 - [ ] Tarjeta de personaje con la CARA (§R44).
+- [ ] **Cruce de los 60 mensajes del usuario (9-dic, «no perdiste mis mensajes?»), lo que faltaba:**
+  - [ ] ≥ 50 % del video en tomas Atlas (5-dic): suma de segundos de tomas ≥ ½ de la duración tras `tiempo` (el 60 % de mapa 2D con placas cuenta como Atlas).
+  - [ ] GANCHO = escaparate del kit (8-dic 21:17): los primeros segundos son la MEJOR toma Atlas del video (pelea de farmeo con relieve o inmersión), no un clip ni el kit viejo; después se mezcla.
+  - [ ] Fondo y letrero de la MISMA zona (9-dic 02:50: «dice Silithus pero el fondo muestra Vallefresno»): el título, la losa y el mapa M de fondo nombran el mismo lugar; se mira en la hoja.
+  - [ ] Posiciones con coordenadas de Wowhead sobre el mapa M (9-dic 03:07, Cuna del Invierno: Frondavil al O/SO, Fauces de Madera en el borde O): cada punto anotado con su x,y en `tomas.py` y comprobado en la hoja.
+  - [ ] Modelo 3D antes que foto 2D (9-dic 02:52-02:55): si el bicho o el lugar existe en la biblioteca o en wow.export, va el modelo (escorpiones EN los puntos rojos, devilsaurio 3D, el volcán/montaña 3D del juego); foto 2D solo si no hay modelo.
+  - [ ] La cámara MIRA a lo que la voz presenta (9-dic 02:59, Feralas): al nombrar una zona, la cámara llega a ella, nunca gira al lado contrario (`ch_encuadre` sin AVISO en ese tramo + hoja).
+  - [ ] Nada fuera de cuadro (9-dic 02:56, 03:13): `ch_fuera_de_cuadro` con 0 ERROR (tarjetas, textos, efectos).
+  - [ ] Iconos apilados sin parpadeo (8-dic 19:11): láminas con `ESCALON_LAMINA` (atlas.js); se mira de cerca en la hoja.
+  - [ ] Acciones de los minis sin bucles feos (8-dic 21:09, el saqueo del orco): `bucle=False`, Start→Loop→End (R57).
 - [ ] UNA toma de prueba con el visto bueno del usuario antes de las demás (§R54); su hoja y su video por Rayo.
 - [ ] Toda toma: `python nucleo/atlas3d/chequeo.py videos/wow_oro_60/atlas/tomas` con 0 ERROR + hoja de cuadros mirada por mí Y mandada por Rayo antes de renderizar.
 
 ## C. Antes del render del MASTER
+- [ ] Clips SOLO del juego original/Forever: nada de Burning Crusade, WotLK ni retail (6-dic: «pusiste escenas de una mazmorra de Burning Crusade»); hoja de clips mirada.
 - [ ] Promesas visuales: lo que dice la voz se ve en ese momento (`promesas.md` + `previews/promesas_NN.jpg`) (§R33).
 - [ ] `FAB_FX_FINAL=1 fab.py wow_oro_60 fx hoja`: cada animación en su cuadro final, mandada por Rayo.
 - [ ] `fab.py wow_oro_60 chequeo` (detectores de negro/congelado/franjas + hoja).

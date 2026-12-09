@@ -8,6 +8,7 @@ import argparse
 import glob
 import json
 import os
+import sys
 
 import config
 
@@ -25,6 +26,13 @@ os.makedirs(OUT, exist_ok=True)
 # si el texto de una frase cambió en guion.py, sus tomas viejas ya no sirven: borrarlas
 actuales = {f"{e}_{i}": config.FRASES_TTS.get(f"{e}_{i}", t) for e, i, t in todas_las_frases()}   # con corchetes: cambiar una etiqueta también regenera
 prev = json.load(open("voz/textos.json", encoding="utf-8")) if os.path.exists("voz/textos.json") else {}
+# sin textos.json no se sabe si las tomas viejas son del texto actual: se reusarían en silencio (wow_oro_60, 8-dic-2026:
+# guion rehecho entero y las tomas del v1 habrían pasado como buenas). Parar y pedir que se aparten a voz/_v1/.
+viejas = [k for k in actuales if glob.glob(f"{OUT}/{k}_s*.wav")]
+if not prev and viejas and not os.environ.get("FAB_VOZ_SIN_TEXTOS"):
+    sys.exit(f"voz/textos.json no existe y hay {len(viejas)} frases con tomas en {OUT}: no se puede saber si son del texto actual. "
+             "Si el guion cambió, mueve voz/cands, voz/final, voz/eval.json y voz/palabras.json a voz/_v1/; "
+             "si las tomas sí son de este texto, repite con FAB_VOZ_SIN_TEXTOS=1.")
 cambiadas = [k for k, t in actuales.items() if k in prev and prev[k] != t]
 if cambiadas:
     print("texto cambiado, se regeneran:", cambiadas)

@@ -770,6 +770,22 @@ Lista completa, con el cómo, en `referencia_plaguelands_itdCdQPT9ug.md` §2-§3
 
 **Densidad en el gancho:** un elemento nuevo cada 1-2 s durante el primer minuto.
 
+### 8.14 Lecciones de `wow_oro_60` v1 (8/9-dic-2026; RGC §R61) — lo que el usuario encontró viendo el video
+- **Silithus con fondo de Vallefresno:** el letrero, la losa y el mapa M de fondo deben ser del MISMO lugar; mirarlo en la hoja de cada toma.
+- **Cuna del Invierno al revés** (Frondavil «del norte», la cueva mal puesta): cada punto con sus x,y de Wowhead anotadas en `tomas.py`, comprobadas contra el mapa M en la hoja; nada de memoria.
+- **Escorpiones:** los puntos de farmeo llevan el MODELO del bicho (de pie o actuando) sobre el punto rojo, no solo el punto.
+- **Devilsaurio en foto 2D** teniendo el modelo en la biblioteca: modelo 3D siempre que exista (R61-8).
+- **El volcán** de Un'Goro: el hito del lugar va como modelo/relieve del juego (U16), no un árbol genérico encima.
+- **Feralas:** la cámara giró al lado contrario al presentar la zona; al nombrar un lugar la cámara LLEGA a él (`ch_encuadre`).
+- **Tarjeta fuera de cámara:** `ch_fuera_de_cuadro` (ERROR) desde el 8-dic.
+- **Minuto 13, «reciclaste todo, nomás cambiaste de mapa»:** mismas animaciones, mismo movimiento de cámara y mismos efectos en tomas distintas = reciclaje (R58); `repetidos.py` antes de renderizar cada toma.
+- **Mapa reflejado debajo / Tuercespina repetida:** espejo prohibido (R59/U20).
+- **Iconos apilados que parpadean:** pila de cartas con `ESCALON_LAMINA` (atlas.js `capaLamina`).
+- **Saqueo en bucle:** Start → Loop → End con `bucle=False` (R57).
+- **3D sin sombras ni ambientación:** `ambientacion=True` + sombras de contacto + SSAO; `chequeo.py` da ERROR sin ellas (U21).
+- **Gancho:** el video abre con la MEJOR toma del kit (pelea de farmeo con relieve o inmersión), luego mezcla (R61-7).
+- **≥ 50 % Atlas** cuando el usuario lo pida: se mide sumando segundos de tomas contra la duración tras `tiempo`; el 60 % de mapa 2D con placas cuenta.
+
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:
 - papel el 90 % del tiempo;

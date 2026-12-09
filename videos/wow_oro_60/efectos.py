@@ -25,7 +25,8 @@ CREATIVO = OG + "CRONICAS10_forever.mp4"
 CODIGO = ("Usa el código CRONICAS10", -1.75)   # como Bandas (revisar-master 3-dic #10): el código del creativo coincide con la voz
 FIN_OG = ("Farmeo número cuatro: el cráter", -.4)   # primera frase de la escena siguiente − 0,4
 QUIEN = {"UgwE7vwboZ5X7aY_Q714AaABAg": "Jorge Soler", "UgzUEYkp1wGMUgrAizh4AaABAg": "Kaizerola", "UgyUwd8E2hPVUT9ReCN4AaABAg": "Españoleitor",
-         "UgzHXX_phQkvtWZV7SN4AaABAg": "Javi Carrillo", "UgzUGwsaLfxwnm-UX2F4AaABAg": "The Blumer"}
+         "UgzHXX_phQkvtWZV7SN4AaABAg": "Javi Carrillo", "UgzUGwsaLfxwnm-UX2F4AaABAg": "The Blumer",
+         "Ugz6Miw51mNBg2042aB4AaABAg": "Sr Periss", "UgzsNrr8YGbldxXzFcF4AaABAg": "Rukiv", "Ugz0nFjcxadUl1pqnHZ4AaABAg": "Alexander Herrera"}
 
 
 def F(slug):
@@ -265,6 +266,32 @@ CUERO = M.contadores("DESUELLO EN LA PESTE", [("inv_misc_leatherscrap_02", "Cuer
                      remate=("EL MEJOR DESUELLO DE LA LISTA", 3))
 TRANSMUTA = M.transmuta("HIERRO EN ORO", "inv_ingot_iron", "Barra de hierro", "inv_ingot_02", "Barra de oro", "24 h", "1 h",
                         sello="CADA HORA")
+# --- tramo final (strat_2 → cierre), 8-dic: desmentido y balanza son NUEVAS (R48); el resto, del kit con cambios
+PALADIN = M.contadores("EL TRUCO DEL PALADÍN", [("inv_fabric_purplefire_01", "Telas rúnicas por hora", 160, 0, 1),
+                                               ("inv_misc_coin_01", "Oro por hora", 12, 2, 3)],
+                       remate=("+ ESENCIAS E ICORES DE NO-MUERTE", 3))
+NOFUN = M.desmentido("LO QUE NO FUNCIONA", [("spell_holy_sealofwrath", "Mano de Tyr", "≈ 1 de oro/h"),
+                                            ("inv_misc_note_01", "Fórmulas de encantamiento", "1 cada 75-130 h"),
+                                            ("inv_box_01", "Tributo del Rey Gordok", "< 8 de plata/h"),
+                                            ("spell_nature_earthbind", "Elementales de Silithus", "≈ 1 de oro/h"),
+                                            ("inv_misc_herb_03", "Atriplex salvaje", "2 de plata")],
+                     sello="CALDERILLA")
+PESCA = M.balanza("LA PESCA DE RUKIV", ("con optimismo", [("inv_misc_coin_01", 1)], "INFLADA"),
+                  ("con caña", [("inv_box_02", 16), ("inv_misc_monsterhead_04", 10)], "14-20 de oro/h"),
+                  sello="LA CIFRA BUENA ES LA SUYA")
+ONYXIA = M.cadena("CONTRA EL ALIENTO DE ONYXIA", [(_ico("inv_potion_48"), "Frasco cromático", "+25 a todo · 2 h", False),
+                                                  (_ico("inv_misc_monsterscales_15"), "Ascua Juju", "+15 fuego · 10 min", False),
+                                                  (_ico("inv_potion_24"), "Protección fuego sup.", "absorbe 1 950-3 250", False)],
+                  remate=("ONYXIA RESPIRA, TÚ BEBES", 3))
+NATURAL = M.forja("FRASCO NATURAL", [("inv_drink_06", "Vial imbuido", 1), ("inv_misc_questionmark", "Hierba de Forever", 1)],
+                  ("inv_misc_questionmark", "Frasco Natural"), remate="receta: nadie sabe dónde")
+SUBASTA2 = M.subasta("SUBASTA, HACE TRES SEMANAS", [("inv_mushroom_08", "Champiñón fantasma", "< ½ de oro", (255, 209, 0)),
+                                                    ("inv_misc_herb_16", "Gromsanguina", "¼ de oro", (255, 209, 0)),
+                                                    ("inv_misc_food_51", "Carne de gusano de arena", "¼ de oro", (255, 209, 0))],
+                     sello="PRECIOS VIEJOS · MÍRALO TÚ", cab=("MATERIAL", "SE PEDÍA"))
+FACTURA2 = M.factura("SI ERES HONORABLE", [("ability_mount_ridinghorse", "Equitación de oficial", 900),
+                                          ("ability_mount_blackpanther", "Montura épica", 180)], 1080,
+                     sello="HONORABLE −10 %", ancho=860)
 
 CAMARA = {}
 FUNDIDO = {}
@@ -454,6 +481,77 @@ FX = [
        "contadores desuello en la Peste"),
     com(("The Blumer nos dijo", -.3), "UgzUGwsaLfxwnm-UX2F4AaABAg", dur=7.4),
     rot(("acusar de tener suerte", -.6), "Ya no es suerte: es método", sello="✓", dur=3.6),
+    # =========================================================== strat_1 (1060-1122,5): TOMA ATLAS
+    pt(("la ciudad que Arthas purgó", -.6), "arthas", "Arthas", dur=3.6),
+    farmeos(("Farmeo número doce", .3), 12),
+    rotA(("Farmeo número doce", -.1), "Farmeo 12", "Orbes rectos · Cruzada Escarlata 57-60", dur=3.8),
+    rotA(("Unos cuatro de oro la hora", -.2), "≈ 4 de oro por hora", "lado vivo · juego original", dur=3.4),
+    pt(("el botín de Jarien y Sothos", -.2), "jarien", "Jarien", dur=3.4, x=.13),
+    pt(("el botín de Jarien y Sothos", .2), "sothos", "Sothos", dur=3.4),
+    pt(("y Ramstein, que no volvían", -.2), "ramstein", "Ramstein", dur=3.2),
+    # =========================================================== strat_2 (1122,5-1167,5, clips 132-136)
+    _clipW(1128.30, 1132.68, "scene-131", 0.5, "strat_2: tapa la 132 (título «Bosses / Loot» del youtuber; la 131 quedó bajo el Atlas)"),
+    pv(("un paladín que junta", -.4), "paladin", "Paladín", dur=4.6, x=.80, y=.42),
+    mg(PALADIN, ("Por hora salían", -.3), ("Antes de que los demás protesten", -.2),
+       [("unos ciento sesenta telas", -.1), ("Esencias de no-muerte", -.1), ("Unos doce de oro", -.1), ("más o menos", -.1)],
+       "contadores el truco del paladín"),
+    rot(("con el diez por ciento extra", -.4), "Mazmorras 50+: los enemigos pegan +10 %", sello="!", dur=4.4),
+    # =========================================================== oeste_1 (1167,5-1232,5): TOMA ATLAS
+    farmeos(("Farmeo número trece", .3), 13),
+    rotA(("Farmeo número trece", -.1), "Farmeo 13", "Vega del Amparo · obreros 55-57", dur=3.8),
+    pt(("Uno de cada tres suelta tela", -.1), "o_pano_runico", "Tela rúnica", dur=3.4),
+    # =========================================================== est_1 (1232,5-1297,5): TOMA ATLAS
+    farmeos(("Farmeo número catorce", .3), 14),
+    rotA(("Farmeo número catorce", -.1), "Farmeo 14", "Altar de las Tormentas · Pilar de Ceniza", dur=3.8),
+    rotA(("unos nueve de oro la hora", -.2), "Cola de fuego ≈ 9 de oro", "escorpiones 52-57 · juego original", dur=3.4),
+    # =========================================================== roca_1 (1297,5-1352,5): TOMA ATLAS
+    farmeos(("Farmeo número quince", .3), 15),
+    # =========================================================== nofun_1/2 (1352,5-1472,5, clips): lo que NO funciona + Periss + Rukiv
+    _clipW(1372.59, 1380.80, "scene-160", 0.0, "nofun_1: tapa la 162 (globo en inglés)"),
+    _clipW(1380.80, 1381.95, "scene-161", 8.9, "nofun_1: tapa la 162 (cola)"),
+    mg(NOFUN, ("Y ahora, lo que NO funciona", -.2), ("Y hablando de cosas que no funcionan", -.3),
+       [("Primero, la Mano de Tyr", -.1), ("Las fórmulas de encantamiento", -.1), ("Segundo, el tributo", -.1),
+        ("Tercero, los elementales", -.1), ("Y cuarto, el Atriplex", -.1), ("No la recojas ni por lástima", -.2)],
+       "desmentido lo que no funciona"),
+    com(("Sr Periss pasó por el último video", -.3), "Ugz6Miw51mNBg2042aB4AaABAg", dur=10.0),
+    com(("Rukiv, en cambio, sí vino", -.3), "UgzsNrr8YGbldxXzFcF4AaABAg", dur=12.0),
+    mg(PESCA, ("Según sus cuentas", -.3), ("Ironías del oficio", -.1),
+       [("Según sus cuentas", .1), ("entre catorce y veinte", -.1), ("tú lo mediste con caña", -.1), ("Así que la cifra buena", -.1)],
+       "balanza la pesca de Rukiv"),
+    # =========================================================== subasta_1 (1472,5-1535, clips)
+    pv(("Para la Guarida de Onyxia", -.3), "guarida_onyxia_carga", "Guarida de Onyxia", dur=3.6, x=.80, y=.40),
+    mg(ONYXIA, ("el Frasco de resistencia cromática", -.3), ("Para las Cavernas del Túmulo", -.3),
+       [("el Frasco de resistencia cromática", -.1), ("y el Ascua Juju", -.1), ("Y la Poción de protección", -.1),
+        ("Onyxia respira", -.1)], "cadena contra el aliento de Onyxia"),
+    rot(("los frascos Naturales", -.3), "Frascos Naturales · +30 aguante", sello="T", dur=4.0),
+    _clipW(1517.96, 1523.19, "scene-166", 0.5, "subasta_1: tapa la 179 (meme de caras)"),
+    mg(NATURAL, ("Se hacen con un Vial imbuido", -.3), ("Los materiales de elixires", -.3),
+       [("Se hacen con un Vial imbuido", .1), ("con hierbas que solo existen", -.1), ("El problema", -.1),
+        ("no es el frasco", -.1)], "forja del Frasco Natural"),
+    # =========================================================== subasta_2 (1535-1582,5, clips)
+    _clipW(1540.20, 1546.58, "scene-167", 1.5, "subasta_2: tapa la 182 (caja «Nothing to see»)"),
+    _clipW(1546.58, 1556.40, "scene-164", 0.0, "subasta_2: tapa la 183 (logo WoW retail)"),
+    _clipW(1556.40, 1558.96, "scene-030", 0.5, "subasta_2: tapa la 183 (cola)"),
+    mg(SUBASTA2, ("Los materiales de elixires", -.2), ("Y si algo escaso", -.3),
+       [("se pedía el Champiñón", -.1), ("y la Gromsanguina", -.1), ("Y la Carne de gusano", -.1), ("Antes del nueve", -.2)],
+       "subasta materiales de elixires"),
+    _clipW(1572.89, 1582.79, "scene-170", 0.0, "subasta_2: tapa la 186 (texto Moulder/Timmy)"),
+    rot(("Mister Graphed, en Puerto Pólvora", -.2), "Mister Graphed · Puerto Pólvora · precio fijo = techo", sello="$", dur=5.0),
+    # =========================================================== montura (1582,5-1647,5, clips)
+    mg(FACTURA2, ("Si eres Honorable", -.3), ("Paladines y brujos", -.4),
+       [("unos novecientos por la equitación", -.1), ("unos ciento ochenta", -.1), ("según nuestras cuentas", -.3),
+        ("según nuestras cuentas", .4)], "factura Honorable −10 %"),
+    pv(("Paladines y brujos", -.3), "montura_paladin", "Corcel de guerra · paladín", dur=4.2, x=.20, y=.42),
+    pv(("Paladines y brujos", .3), "montura_brujo", "Corcel nefasto · brujo", dur=4.0, x=.80, y=.42),
+    rot(("reciben la equitación de oficial gratis", -.3), "Paladín y brujo: equitación de oficial GRATIS con su misión", sello="0", dur=4.2),
+    rot(("desde el diez de noviembre se ligan", -.4), "Raciales: ligadas al recogerlas desde el 10-nov", sello="✕", dur=4.4),
+    _clipW(1626.49, 1634.84, "scene-169", 0.0, "montura: tapa la 192 (Dalaran)"),
+    com(("Alexander Herrera es nivel", -.3), "Ugz0nFjcxadUl1pqnHZ4AaABAg", dur=9.0),
+    rot(("Te faltan unos mil ciento", -.3), "Alexander: faltan ~1 159 de oro", sello="41", dur=4.4),
+    # =========================================================== cierre (1647,5-1693,75, clips)
+    rot(("Quince farmeos, dos continentes", -.2), "15 farmeos · 2 continentes · tope 5 por hora", sello="15", dur=5.0),
+    dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", "roca_1c.mp4"), de=1677.34, a=1686.01, desde=4.6,
+         entra=_FV, sale=_FV, nombre="clip cierre: el mapa cerrado (roca_1c) tapa la 198 «mándale este mapa»"),
 ]
 
 FX = [d for x in FX for d in (x if isinstance(x, list) else [x])]
@@ -469,6 +567,9 @@ ROTULOS = [   # solo énfasis (nada de subtítulos); paleta amarillo/rojo/blanco
     dict(texto="CINCO AGRADECIMIENTOS", en=("hoy van cinco agradecimientos", .1), dur=2.8, tam=110, color="amarillo", y=.16),
     dict(texto="LAS MATEMÁTICAS DUELEN", en=("pero sí duelen", -.2), dur=2.6, tam=110, color="rojo", y=.16),
     dict(texto="10 % DE DESCUENTO", en=("un diez por ciento de descuento", .1), dur=2.8, tam=130, color="amarillo", y=.16),
+    dict(texto="5 ENTRADAS POR HORA", en=("cinco entradas por hora", .1), dur=2.8, tam=120, color="amarillo", y=.16),
+    dict(texto="IRONÍAS DEL OFICIO", en=("Ironías del oficio", .4), dur=2.6, tam=110, color="amarillo", y=.16),
+    dict(texto="SUSCRÍBETE", en="suscríbete y compártelo con tu", dur=3.0, tam=150, color="amarillo", y=.16),
 ]
 SFX = {}
 # SFX de la pelea del gancho (atlas/render/gancho_sfx.json, mismos segundos que el video; debajo del narrador)

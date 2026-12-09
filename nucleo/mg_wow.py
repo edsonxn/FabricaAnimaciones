@@ -3396,3 +3396,130 @@ def enfriamientos(titulo, filas, tope=48, sello=None, ancho=1500):
             _sello(im, sello, x0 + (x1 - x0) * .62, yb + 78, dt - _mk(marcas, len(filas), 0), ROJO, 34, ang=-4)
         return _salida(im, dt)
     return fn
+
+
+# ------------------------------------------------------------------ wow_oro_60 (8-dic-2026): «lo que NO funciona» y la balanza de Rukiv
+def desmentido(titulo, filas_, sello=None, ancho=1560):
+    """La FAMA contra la CIFRA REAL (wow_oro_60, nofun: Mano de Tyr, tributo Gordok, elementales, Atriplex).
+    filas_ = [(ícono, nombre, real), ...]: la fila k entra en la marca k con cinco estrellas doradas de «fama» que se llenan;
+    0,7 s después una raya roja las tacha, se apagan a gris y la cifra `real` cae en rojo desde arriba con una moneda que
+    rebota. La marca len(filas_): `sello` (p. ej. «CALDERILLA») cruzado sobre la tabla."""
+    T, fila = 72, 98
+    h = 120 + len(filas_) * fila + 40
+
+    def estrella(d, cx, cy, r, col):
+        p = []
+        for i in range(10):
+            a = -math.pi / 2 + i * math.pi / 5
+            rr = r if i % 2 == 0 else r * .45
+            p.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+        d.polygon(p, fill=col)
+
+    def fn(dt, dur, marcas):
+        im, M = _base(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        xs = M + 40 + T + 28 + 470                    # columna de la fama
+        xr = M + ancho - 60                           # la cifra real, a la derecha
+        _texto(d, (xs + 130, M + 96), "FAMA", fuente("sans", 24), ORO, "mm", 200)
+        _texto(d, (xr, M + 96), "LO QUE PAGA", fuente("sans", 24), (255, 120, 110), "rm", 200)
+        for k, (ico, nom, real) in enumerate(filas_):
+            t0 = _mk(marcas, k, .4 + k * 1.6)
+            if dt < t0:
+                continue
+            u = dt - t0
+            y = M + 120 + k * fila
+            a = 255 * _eo(u / .3)
+            _casilla(im, d, M + 40, y, T, ico, u)
+            _texto(d, (M + 40 + T + 24, y + T / 2), nom, fuente("sans", 34), BLANCO, "lm", a)
+            tacha = (u - .7) / .25                      # 0..1: la raya avanza
+            for i in range(5):
+                lleno = _eo((u - .1 - i * .07) / .15)
+                col = ORO_T if tacha < 1 else GRIS
+                estrella(d, xs + i * 52 + 26, y + T / 2, 21 * max(.3, lleno), col + (int(a * max(.25, lleno)),))
+            if tacha > 0:
+                x1 = xs + 4 + (5 * 52 - 4) * min(1.0, tacha)
+                d.line([(xs, y + T / 2 + 10), (x1, y + T / 2 - 10)], fill=ROJO + (255,), width=7)
+            if u > .95:
+                v = u - .95
+                caida = (1 - _eo(v / .3)) * -46
+                _texto(d, (xr, y + T / 2 + caida), real, fuente("negra", 44), (255, 96, 90), "rm", 255 * _eo(v / .2))
+                im.alpha_composite(icono("inv_misc_coin_03", 40), (int(xr - d.textlength(real, font=fuente("negra", 44)) - 58),
+                                                                  int(y + T / 2 - 20 + caida * .5 + 8 * math.exp(-5 * v) * math.sin(14 * v))))
+        if sello:
+            ts = _mk(marcas, len(filas_), .4 + len(filas_) * 1.6 + .6)
+            if dt >= ts:
+                _sello(im, sello, M + ancho * .66, M + h / 2 + 20, dt - ts, ROJO, 58, ang=-9, ancho_max=ancho * .6)
+        return _salida(im, dt)
+    return fn
+
+
+def balanza(titulo, izq, der, sello=None, ancho=1500):
+    """Una BALANZA de dos platos (wow_oro_60, nofun_2: la pesca de Rukiv). izq/der = (rótulo, [(ícono, n), ...], cifra).
+    marca 0: la balanza nivelada con el plato izquierdo y su rótulo (pocas piezas, «con optimismo») · marca 1: caen al plato
+    derecho las piezas de cada ícono, una tras otra con su contador ×n, y el brazo se inclina hacia la derecha con rebote ·
+    marca 2: las cifras de cada plato salen debajo (la derecha en verde, la izquierda en gris) · marca 3: `sello`."""
+    h = 560
+
+    def fn(dt, dur, marcas):
+        im, M = _base(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        t = [_mk(marcas, i, .4 + i * 1.6) for i in range(4)]
+        cx, cy = M + ancho / 2, M + 150
+        a0 = 255 * _eo((dt - t[0]) / .3)
+        if dt < t[0]:
+            return _salida(im, dt)
+        n_der = sum(n for _, n in der[1])
+        caidas = []                                  # (k, t de caída) de cada pieza derecha
+        if dt >= t[1]:
+            paso = min(.09, 1.6 / max(1, n_der))
+            k = 0
+            for ico, n in der[1]:
+                for _ in range(n):
+                    caidas.append((ico, t[1] + k * paso))
+                    k += 1
+        pesadas = sum(1 for _, tc in caidas if dt >= tc + .2)
+        objetivo = .19 * pesadas / max(1, n_der)      # radianes que se inclina (derecha abajo)
+        if dt >= t[1] and caidas:
+            v = dt - caidas[-1][1] - .2
+            ang = objetivo + (0 if v <= 0 else .05 * math.exp(-3 * v) * math.sin(9 * v))
+        else:
+            ang = 0
+        L = ancho * .33
+        xl, yl = cx - L * math.cos(ang), cy - L * math.sin(ang)
+        xr, yr = cx + L * math.cos(ang), cy + L * math.sin(ang)
+        d.polygon([(cx - 34, M + h - 60), (cx + 34, M + h - 60), (cx + 8, cy), (cx - 8, cy)], fill=(96, 72, 30, int(a0)))
+        d.line([(xl, yl), (xr, yr)], fill=ORO + (int(a0),), width=10)
+        d.ellipse((cx - 16, cy - 16, cx + 16, cy + 16), fill=ORO_T + (int(a0),))
+        for (px, py), lado, col in (((xl, yl), izq, GRIS), ((xr, yr), der, VERDE)):
+            plato_y = py + 150
+            for s in (-1, 1):
+                d.line([(px, py), (px + s * 150, plato_y)], fill=ORO + (int(a0 * .8),), width=3)
+            d.chord((px - 180, plato_y - 40, px + 180, plato_y + 40), 0, 180, fill=(70, 52, 24, int(a0)), outline=ORO + (int(a0),))
+            _texto(d, (px, py - 34), lado[0], fuente("sans", 30), BLANCO, "mm", a0)
+        # piezas del plato izquierdo: pocas, desde el inicio
+        pl = [ico for ico, n in izq[1] for _ in range(n)]
+        for i, ico in enumerate(pl):
+            im.alpha_composite(icono(ico, 54), (int(xl - 27 * len(pl) + i * 54), int(yl + 150 - 58)))
+        # piezas derechas: pila por ícono, con contador
+        col_x = {ico: xr - 120 + j * 150 for j, (ico, _) in enumerate(der[1])}
+        cuenta = {}
+        for ico, tc in caidas:
+            if dt < tc:
+                continue
+            cuenta[ico] = cuenta.get(ico, 0) + 1
+            i = cuenta[ico] - 1
+            caida = (1 - _eo((dt - tc) / .2)) * -260
+            if i < 6 or dt < tc + .2:                # solo se dibujan 6 de alto; el resto lo dice el contador
+                im.alpha_composite(icono(ico, 50), (int(col_x[ico] - 25), int(yr + 150 - 56 - min(i, 5) * 22 + caida)))
+        d = ImageDraw.Draw(im)
+        for ico, n in der[1]:
+            if cuenta.get(ico):
+                _texto(d, (col_x[ico], yr + 150 - 56 - 6 * 22 - 24), f"×{cuenta[ico]}", fuente("negra", 34), ORO_T, "mm")
+        if dt >= t[2]:
+            u = dt - t[2]
+            _texto(d, (xl, M + h - 52), izq[2], fuente("negra", max(8, int(44 * _pop(u, .3)))), GRIS, "mm")
+            _texto(d, (xr, M + h - 52), der[2], fuente("negra", max(8, int(52 * _pop(u - .25, .3)))), VERDE, "mm")
+        if sello and dt >= t[3]:
+            _sello(im, sello, cx, M + h / 2 + 40, dt - t[3], ORO_T, 44, ang=-7, ancho_max=ancho * .5)
+        return _salida(im, dt)
+    return fn

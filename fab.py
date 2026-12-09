@@ -65,6 +65,7 @@ ETAPAS = {
     "vivo": ["-m", "vivo"],         # imágenes vivas (parallax + recorte animado): caché medios/capas/, candidatos y hoja vivo_NN
     "apoyos": ["-m", "apoyos"],     # efectos.py APOYOS -> apoyos/*.png (tooltips Wowhead, tarjetas, capturas) + hoja fx
 }
+    "mapa": ["-m", "mapa_video"],   # 9-dic: índice de 1 página (escenas, Atlas, efectos; --en A-B con línea de efectos.py) en vez de grep/sed
 
 
 # Etapas que usan la GPU para voz (Chatterbox / Whisper): nunca dos a la vez, aunque sean de videos distintos.

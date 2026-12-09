@@ -54,7 +54,9 @@ USD_POR_MIL = 0.04         # eleven_v4_turbo (docs/apis.md): igual en todos los 
 MXN_POR_USD = 18.0
 CRED_POR_CHAR = 0.20       # cuentas Starter (turbo)
 
-GIROS = ("hoy", "sesiones", "fila", "videos", "hechos", "calendario", "claude", "avisos")
+GIROS = ("hoy", "sesiones", "fila", "lineas", "videos", "hechos", "calendario", "claude", "avisos")
+HISTORIAL = os.path.join(AQUI, "datos", "maquina", "historial.jsonl")   # lo escribe maquina.py: un renglón por trabajo terminado
+AVANCE = os.path.join(DATOS, "avance.jsonl")                            # % de cada video cada 10 min (para medir su ritmo)
 DEFECTO = {
     "giro_seg": 15,             # cuánto dura cada giro
     "voz": True,                # el Profeta platica
@@ -595,6 +597,12 @@ def datos(V2):
                               _texto_sesiones(ses), "carrusel_giro"))
     if on.get("fila"):
         giros.append(_con_voz(dict(id="fila", tipo="fila", titulo="La fila de la máquina", **fila), _texto_fila(fila), "carrusel_giro"))
+    _avance_anotar(obras)
+    if on.get("lineas", True) and isinstance(maq, dict):
+        ls = _lineas(maq, obras, titulos)
+        if ls:
+            giros.append(_con_voz(dict(id="lineas", tipo="lineas", titulo="Línea de tiempo de cada video", ahora=time.time(), videos=ls),
+                                  _texto_lineas(ls), "carrusel_giro"))
     if on.get("videos"):
         for o in obras:
             ts = _iso_ts(o.get("sale"))
@@ -624,6 +632,238 @@ def datos(V2):
     return dict(t=time.time(), giros=giros, resumen=resumen, avisos=av[:6], config=c, costo=estimar(c, giros, resumen),
                 voz_ok=voz_permitida(c), silencio=(_leer(MODO, {}) or {}).get("activo", False))
 
+
+
+# ====================================================================== línea de tiempo por video (10-dic-2026)
+# «Una barrita por cada video: lo que ya se hizo y a qué hora, qué hace ahora, cuánto le falta, a qué hora empieza lo
+# siguiente de la cola y más o menos cuándo queda el video, según lo que ha generado y lo que está tardando.»
+def _historial(horas=20):
+    """Trabajos terminados de las últimas `horas` (solo los de un video), del final de historial.jsonl."""
+    desde, out = time.time() - horas * 3600, []
+    try:
+        with open(HISTORIAL, "rb") as f:
+            f.seek(0, 2)
+            n = f.tell()
+            f.seek(max(0, n - 3 * 2 ** 20))
+            crudo = f.read().decode("utf-8", "replace").splitlines()[1:]
+    except OSError:
+        return out
+    for ln in crudo:
+        try:
+            r = json.loads(ln)
+        except ValueError:
+            continue
+        if r.get("video") and (r.get("fin") or 0) >= desde and r.get("tipo") != "claude":
+            out.append(r)
+    return out
+
+
+def _sub_ok(t):
+    """Sin rutas ni basura de comandos en pantalla."""
+    t = _limpio(t or "")
+    return "" if (not t or "\\" in t or ":/" in t or len(t) > 70) else t
+
+
+def _bloques(regs, hueco=240):
+    """Junta los trabajos seguidos del mismo tipo (las 30 tomas de un lote = un bloque)."""
+    out = []
+    for r in sorted(regs, key=lambda r: r.get("ini") or 0):
+        b = out[-1] if out else None
+        if b and b["tipo"] == r.get("tipo") and (r.get("ini") or 0) - b["fin"] < hueco:
+            b["fin"] = max(b["fin"], r.get("fin") or b["fin"])
+            b["n"] += 1
+            sb = _sub_ok(r.get("sub"))
+            if sb and len(b["subs"]) < 3 and sb not in b["subs"]:
+                b["subs"].append(sb)
+            continue
+        out.append(dict(tipo=r.get("tipo"), etiqueta=_limpio(r.get("etiqueta")), icono=r.get("icono") or "⚙️",
+                        ini=r.get("ini") or 0, fin=r.get("fin") or 0, n=1, subs=[_sub_ok(r.get("sub"))] if _sub_ok(r.get("sub")) else []))
+    return out
+
+
+def _avance_anotar(obras):
+    """Un renglón por video cada 10 min (o al cambiar su %): de ahí sale su ritmo."""
+    ult = _cache.setdefault("av_ult", {})
+    if not ult:
+        for r in _avance_leer(48):
+            ult[r["v"]] = (r["t"], r["p"])
+    ahora, nuevos = time.time(), []
+    for o in obras:
+        v, p = o.get("video"), o.get("progreso")
+        if not v or p is None:
+            continue
+        t0, p0 = ult.get(v, (0, None))
+        if ahora - t0 >= 600 or (p0 is not None and abs(p - p0) >= 0.01 and ahora - t0 >= 120):
+            ult[v] = (ahora, p)
+            nuevos.append(json.dumps(dict(t=round(ahora), v=v, p=round(p, 4))))
+    if nuevos:
+        os.makedirs(DATOS, exist_ok=True)
+        with open(AVANCE, "a", encoding="utf-8") as f:
+            f.write("\n".join(nuevos) + "\n")
+
+
+def _avance_leer(horas=12):
+    desde, out = time.time() - horas * 3600, []
+    try:
+        for ln in open(AVANCE, encoding="utf-8"):
+            try:
+                r = json.loads(ln)
+            except ValueError:
+                continue
+            if r.get("t", 0) >= desde:
+                out.append(r)
+    except OSError:
+        pass
+    return out
+
+
+def _ritmo(v, p, avance):
+    """(%/h, hora estimada de 100 %) con lo que avanzó en las últimas horas; None si aún no hay con qué medir."""
+    ahora = time.time()
+    pts = [r for r in avance if r["v"] == v and r["t"] <= ahora - 1200]
+    if p is None or not pts:
+        return None, None
+    viejo = min(pts, key=lambda r: r["t"])
+    horas = (ahora - viejo["t"]) / 3600
+    if horas < 0.33 or p <= viejo["p"]:
+        return (0.0 if horas >= 0.33 else None), None
+    r = (p - viejo["p"]) / horas
+    return r, ahora + (1 - p) / r * 3600 if p < 1 else ahora
+
+
+def _lineas(maq, obras, titulos):
+    regs = _cacheado("hist", 30, _historial)
+    avance = _cacheado("avance", 60, lambda: _avance_leer(12))
+    por_obra = {o["video"]: o for o in obras if o.get("video")}
+    vids = list(por_obra)
+    for t in (maq.get("trabajos") or []) + (maq.get("cola") or []):
+        if t.get("video") and t["video"] not in vids:
+            vids.append(t["video"])
+    out = []
+    for v in vids:
+        o = por_obra.get(v, {})
+        ahora_ = [dict(etiqueta=_limpio(t.get("etiqueta")), sub=_sub_ok(t.get("sub")), icono=t.get("icono") or "⚙️",
+                       ini=t.get("ini"), fin=t.get("eta_fin"), progreso=t.get("progreso"))
+                  for t in maq.get("trabajos") or [] if t.get("video") == v]
+        cola = [dict(etiqueta=_limpio(t.get("etiqueta")), sub=_sub_ok(t.get("sub")), icono=t.get("icono") or "⏳",
+                     ini=t.get("ini"), fin=t.get("fin"))
+                for t in maq.get("cola") or [] if t.get("video") == v]
+        hechos = _bloques([r for r in regs if r.get("video") == v])
+        if not (ahora_ or cola or hechos or o):
+            continue
+        fins = [x["fin"] for x in ahora_ + cola if x.get("fin")]
+        p = o.get("progreso")
+        ritmo, eta = _ritmo(v, p, avance)
+        out.append(dict(video=v, titulo=_limpio(o.get("titulo") or titulos.get(v) or v), canal=o.get("canal_nombre"),
+                        logo=o.get("logo"), color=o.get("color"), progreso=p, etapa=o.get("etapa_n"),
+                        sale=_iso_ts(o.get("sale")), hechos=hechos[-14:], ahora=ahora_, cola=cola[:8],
+                        siguiente=(cola[0] if cola else None), fila_fin=max(fins) if fins else None,
+                        ritmo=ritmo, eta=eta))
+    # primero lo que se mueve
+    out.sort(key=lambda x: (not x["ahora"], not x["cola"], -(x["hechos"][-1]["fin"] if x["hechos"] else 0)))
+    return out[:5]
+
+
+def _texto_lineas(ls):
+    vivos = [x for x in ls if x["ahora"] or x["cola"]]
+    if not vivos:
+        return "Ningún video tiene trabajo en la máquina ahorita; las barras están quietas."
+    t = []
+    for x in vivos[:3]:
+        nom = _hablado(x["titulo"])[:60]
+        a = x["ahora"][0]["etiqueta"].lower() if x["ahora"] else "esperando turno"
+        f = f"{nom}: {a}"
+        if x["fila_fin"]:
+            f += f"; su fila termina a {_hora_dicha(x['fila_fin'])}"
+        if x["eta"] and x["progreso"] is not None and x["progreso"] < 1:
+            f += f", y al ritmo de hoy queda completo {_cuando_dicho(x['eta'])}"
+        t.append(f + ".")
+    return " ".join(t)
+
+
+# ====================================================================== explorar: clips del Atlas y todo lo de un video
+EXT_V, EXT_I, EXT_A = (".mp4", ".webm", ".m4v"), (".jpg", ".jpeg", ".png", ".webp", ".gif"), (".wav", ".mp3", ".ogg", ".m4a", ".flac")
+
+
+def _tipo(n):
+    e = os.path.splitext(n)[1].lower()
+    return "v" if e in EXT_V else "i" if e in EXT_I else "a" if e in EXT_A else None
+
+
+def _lista_videos(V2):
+    obra = _cacheado("obra", 30, V2.obra_datos) or {}
+    titulos = _titulos(V2)
+    out, vistos = [], set()
+    for o in obra.get("obras") or []:
+        vistos.add(o["video"])
+        out.append(dict(video=o["video"], titulo=_limpio(o.get("titulo")), canal=o.get("canal_nombre"), logo=o.get("logo"),
+                        progreso=o.get("progreso"), obra=True))
+    otros = []
+    for n in os.listdir(VIDEOS):
+        car = os.path.join(VIDEOS, n)
+        if n in vistos or n.startswith("_") or not os.path.isfile(os.path.join(car, "guion.py")):
+            continue
+        try:
+            m = max(os.path.getmtime(os.path.join(car, x)) for x in ("ESTADO.md", "guion.py") if os.path.exists(os.path.join(car, x)))
+        except ValueError:
+            continue
+        otros.append((m, n))
+    for m, n in sorted(otros, reverse=True)[:40]:
+        out.append(dict(video=n, titulo=_limpio(titulos.get(n) or n), m=int(m), obra=False))
+    return out
+
+
+def _atlas(maximo=90):
+    out = []
+    for n in os.listdir(VIDEOS):
+        for sub in ("atlas/render", "atlas/final"):
+            car = os.path.join(VIDEOS, n, *sub.split("/"))
+            try:
+                es = [e for e in os.scandir(car) if e.is_file() and _tipo(e.name) == "v" and "_tmp" not in e.name]
+            except OSError:
+                continue
+            for e in es:
+                st = e.stat()
+                if st.st_size < 20000:
+                    continue
+                out.append(dict(video=n, r=sub + "/" + e.name, n=os.path.splitext(e.name)[0], m=int(st.st_mtime), b=st.st_size,
+                                final=sub.endswith("final")))
+    out.sort(key=lambda x: -x["m"])
+    return out[:maximo]
+
+
+def _explorar(V2, v):
+    car = os.path.join(VIDEOS, v)
+    if not re.fullmatch(r"[\w-]+", v or "") or not os.path.isdir(car):
+        return dict(error="video desconocido")
+    grupos = []
+    # voces, en el orden del guion y con su texto
+    try:
+        textos = json.load(open(os.path.join(car, "voz", "textos.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        textos = {}
+    try:
+        wavs = {os.path.splitext(e.name)[0]: e for e in os.scandir(os.path.join(car, "voz", "final")) if _tipo(e.name) == "a"}
+    except OSError:
+        wavs = {}
+    if wavs:
+        orden = [k for k in textos if k in wavs] + sorted(k for k in wavs if k not in textos)
+        grupos.append(dict(id="voz", nombre="Voces", items=[dict(n=k, r="voz/final/" + wavs[k].name, t="a", m=int(wavs[k].stat().st_mtime),
+                                                                     txt=re.sub(r"\[[^\]]*\]\s*", "", textos.get(k, ""))[:220]) for k in orden]))
+    try:
+        rec = V2.recursos(v)
+    except Exception:  # noqa: BLE001 — el explorador no se cae por un archivo raro
+        rec = {}
+    for g in rec.get("grupos") or []:
+        its = [dict(n=i["n"], r=i["r"], t=i["t"], m=i["m"]) for i in g.get("items") or [] if i.get("t") in ("v", "i", "a")
+               and not os.path.splitext(i["n"])[1].lower() in (".mov",)]
+        if its:
+            grupos.append(dict(id=g["id"], nombre=g["nombre"], items=its))
+    # lo que más se quiere ver, primero
+    peso = lambda g: (0 if g["id"] == "salida" else 1 if g["id"].startswith("atlas") else 2 if g["id"] == "voz" else
+                      3 if g["id"].startswith(("clips", "medios")) else 4 if g["id"].startswith("previews") else 5)
+    grupos.sort(key=peso)
+    return dict(video=v, titulo=_limpio(_titulos(V2).get(v) or v), grupos=grupos)
 
 # ====================================================================== voz y costo
 def _gasto_reciente(seg=3600, prefijo="carrusel"):
@@ -753,6 +993,15 @@ def get(h, ruta, arg, V2):
         h._enviar(codigo, json.dumps(d, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
     if ruta.rstrip("/") == "/v2/carrusel":
         return h._enviar(200, open(HTML, "rb").read(), "text/html; charset=utf-8", cache="no-cache")
+    if ruta == "/api/v2/carrusel" and arg("ver"):            # explorar (va por la ruta que el tablero ya deja pasar)
+        ver = arg("ver")
+        if ver == "videos":
+            return js(dict(videos=_cacheado("lista_videos", 30, lambda: _lista_videos(V2))))
+        if ver == "atlas":
+            return js(dict(clips=_cacheado("atlas", 20, _atlas), titulos=_titulos(V2)))
+        if ver == "explorar":
+            return js(_explorar(V2, arg("video", "")))
+        return js(dict(error="ver desconocido"), 400)
     if ruta == "/api/v2/carrusel":
         if arg("tele") == "1":
             latir(arg("visible", "1") == "1", arg("p", ""))

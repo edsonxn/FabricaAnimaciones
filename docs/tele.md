@@ -176,5 +176,17 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   (el latido guarda `pantalla` = «escW x escH x innerW x innerH x dpr»; en la tele: 960x540x960x540x2). (2) La voz por
   WebAudio (`createMediaElementSource`) se quebraba como la del Profeta el 2-dic → suena por `<audio>` normal y WebAudio
   solo decodifica una copia para la envolvente del orbe; en la tele se dibuja a ~24 cuadros y el fondo a media resolución.
+- **Pausa, línea de tiempo y explorador (9-dic, 2.º pedido):** OK = pausa: la píldora «⏸ en pausa» va abajo con las
+  demás y el giro se queda pero se pone al día cada 10 s (sin repetir la animación de entrada: clases `quieto`/`fijo`).
+  Giro **«Línea de tiempo de cada video»** (`lineas`): una pista por video con lo hecho (bloques de `historial.jsonl` de
+  la Máquina, mismos tipos juntos), lo que corre (rayado), la cola punteada con su hora de arranque, marcas de «fila lista»,
+  «100 %» y «sale»; el ritmo (%/h) se mide con `nucleo/datos/carrusel/avance.jsonl` (el % de cada video cada 10 min; da
+  «midiendo ritmo…» los primeros 20 min). **▼ = «Ir a…»**: *Clips del Atlas* (`videos/*/atlas/render|final/*.mp4`, lo
+  último primero; en el visor siguen solos al terminar) · *Explorar un video* (en obra primero y los 40 movidos más
+  recientes → grupos: salida, atlas, Voces en orden del guion con su texto, medios, previews, pegatinas, audio…; imágenes,
+  videos y voces se ven/oyen en la tele) · *Ajustes*. Datos por `/api/v2/carrusel?ver=atlas|videos|explorar&video=`
+  (la ruta que el tablero ya deja pasar) y los archivos por `/v2/archivo`, `/v2/mini`, `/v2/oir` del panel. En el
+  visor: ◀ ▶ anterior/siguiente · OK pausa · ▲▼ o ⏪⏩ 10 s · Atrás volver. Mientras se explora, el carrusel se pausa y
+  calla la música.
 - **Instalar apps de la casa sin ADB (9-dic):** Puente TV 1.261209.1437 acepta `POST /actualizar?otra=1` con el APK de
   otra app; Android pide «Instalar» en la tele una vez. (ADB inalámbrico estaba «offline»: la tele olvidó la llave.)

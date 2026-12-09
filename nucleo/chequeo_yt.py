@@ -394,6 +394,12 @@ def main():
         comentarios.repetidos(os.path.basename(carpeta))
     except Exception as e:
         print(f"(no pude revisar comentarios repetidos: {e})")
+    try:   # 9-dic-2026 (RGC §R61-23): en wow_oro_60 no hubo promesas.md y el MASTER salió igual
+        import candados_entrega
+        if candados_entrega.informe(carpeta, que=("promesas",)):
+            print("  ⛔ NO RENDERIZAR el MASTER hasta tener promesas.md + su hoja (no se salta con prisa)")
+    except Exception as e:
+        print(f"(no pude revisar los candados de entrega: {e})")
     print("Lista completa de capas: docs/estilo_secuencia_yt.md § LISTA DE CONTROL")
 
 

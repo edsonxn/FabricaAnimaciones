@@ -115,6 +115,12 @@ Referencia: `docs/referencia_plaguelands_itdCdQPT9ug.md` (P1-P19) · reglas: `do
 - roca_1c (1338,96-1352,5): mundo_ruta; la cámara se aleja del volcán a los dos continentes; losas en RELEVO (≤ 3 arriba) Silithus → Un'Goro → Feralas → Baldíos → Cuna, luego Peste E/O → Estepas, con ruta de oro y su moneda cada una; ★ ruta punteada cruza el Mare Magnum y queda «15 FARMEOS».
 
 
+## Cierre (9-dic, balance con el usuario)
+- Lecciones del día de entrega → RGC §R61 20-25 · estándar del canal → `canales/formula/cronicas_warcraft.md` § «LO QUE DEJÓ wow_oro_60».
+- **Se subió SIN `promesas.md` ni `previews/citas_audio.mp3`** (la voz no manda escuchar nada: citas no aplicaban) y con `control_calidad.md` B/C/D sin palomear: la B quedó a medias porque el Atlas bajó a 3 tomas. Desde hoy `yt subir` no sube sin promesas (`nucleo/candados_entrega.py`).
+- `verificar` (10:26) dejó sin anotar: congelado 1361,9-1364,9 s (2,9 s), banda negra 1517-1519 s, congelado 1614-1619 s (¿pantalla final?). Los negros 351-400 s son el fondo de Overgear (buscados). Mirar `previews/detectores_master.jpg` antes de decidir si vale resubir (no, si son planos quietos a propósito).
+- Datos corregidos tarde (los cachó el usuario): 36 de PLATA (no «36 s»), Esencia de agua = Azshara, Sables de hielo sin Cuero encantado, clips del n.º 14 de otra zona.
+
 ## Lecciones (8-dic)
 - El barrido entre clips del montaje dura ~0,4 s DESPUÉS del corte: una tapa que termina en seco en t1 deja asomar el clip viejo → alargarla hasta t1+0,5 con `sale=.35`.
 - Las tomas Atlas también son `video` en el ORDEN: una tapa `_clipW` larga las esconde → cortarla antes del inicio de la toma (peste_1100 se comía strat_1a).

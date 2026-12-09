@@ -578,6 +578,13 @@ def cambiar_visibilidad(cid, vid, privacidad="public", publicar=None, forzar=Fal
 
 def subir(carpeta, cid, privacidad="private", publicar=None, forzar=False):
     m = _con_campana(_meta(carpeta), cid)
+    if "#shorts" not in m["titulo"].lower() and os.path.exists(os.path.join(carpeta, "guion.py")):
+        import candados_entrega   # 9-dic-2026 (RGC §R61-23): wow_oro_60 se subió sin promesas.md ni citas_audio.mp3
+        if candados_entrega.informe(carpeta):
+            if not forzar:
+                raise SystemExit("No subo: faltan las comprobaciones de arriba (regla de oro). Hazlas, o `--forzar` "
+                                 "solo si el usuario lo decide.")
+            print("  --forzar: se sube SIN esas comprobaciones (anótalo en el ESTADO.md)")
     if publicar or privacidad == "public":
         comprobar_separacion(cid, publicar, None, forzar, short="#shorts" in m["titulo"].lower())
     video = glob.glob(os.path.join(carpeta, "salida", "*_MASTER.mp4"))[0]

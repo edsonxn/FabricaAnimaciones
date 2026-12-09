@@ -64,8 +64,8 @@ ETAPAS = {
     "montaje": ["-m", "montaje_codigo"],   # videos por código: borradores 640x360 por escena para el 🎞 Montaje del panel
     "vivo": ["-m", "vivo"],         # imágenes vivas (parallax + recorte animado): caché medios/capas/, candidatos y hoja vivo_NN
     "apoyos": ["-m", "apoyos"],     # efectos.py APOYOS -> apoyos/*.png (tooltips Wowhead, tarjetas, capturas) + hoja fx
-}
     "mapa": ["-m", "mapa_video"],   # 9-dic: índice de 1 página (escenas, Atlas, efectos; --en A-B con línea de efectos.py) en vez de grep/sed
+}
 
 
 # Etapas que usan la GPU para voz (Chatterbox / Whisper): nunca dos a la vez, aunque sean de videos distintos.
@@ -174,6 +174,8 @@ def correr(video, etapa, extra):
         sys.exit(f"La etapa '{etapa}' falló (código {r.returncode}).")
     if etapa == "verificar" and not extra:   # 4-dic-2026 (RGC §R52): negros/congelados/franjas en el MASTER, sin tokens; solo avisa
         subprocess.run([sys.executable, os.path.join(NUCLEO, "detectores.py"), video, "--master"], env=env)
+        # 9-dic-2026 (RGC §R61-23): promesas + citas comprobadas; `yt subir` no sube sin ellas (salvo --forzar)
+        subprocess.run([sys.executable, os.path.join(NUCLEO, "candados_entrega.py"), video], env=env)
 
 
 def todo(video):

@@ -9,7 +9,7 @@ etapas de siempre; aquí solo se decide QUÉ medio va en cada instante y se arma
   python fab.py <v> servir [min]     sirve flow/escenas.json a la página de Flow (para lanzar el lote sin pegar prompts)
   python fab.py <v> ingesta [carpeta] [--espera 0]   copia scene-XXX.* de Descargas/<carpeta> a medios/ hasta completar
   python fab.py <v> medios           hojas de revisión previews/medios_NN.jpg (20 por hoja, con su frase)
-  python fab.py <v> video [--borrador] [--tramo 0-60]   arma salida/video_sin_audio.mp4 (y audio/ambiente.wav)
+  python fab.py <v> video [--borrador] [--tramo 0-60 [--con-audio]]   arma salida/video_sin_audio.mp4 (y audio/ambiente.wav)
   python fab.py <v> ambiente         solo audio/ambiente.wav: el sonido propio de los clips de Flow, que `mezcla` suma bajo la voz
 
 guion.py:  MOTOR = "secuencia"  y opcionalmente
@@ -832,6 +832,8 @@ def video(args):
         print(f"listo: {salida}  {os.path.getsize(salida) / 1e6:.1f} MB  en {time.time() - t_ini:.0f}s")
         if hasta:
             _avance(salida, hasta)
+        elif tramo and "--con-audio" in args:          # 9-dic-2026: vista previa de un tramo de en medio CON su audio
+            _avance(salida, (f1 - f0) / FPS, desde=f0 / FPS)
         if not tramo:
             if prog:
                 _progreso(prog, estado="ambiente")
@@ -844,14 +846,17 @@ def video(args):
         _progreso(prog, estado="listo", fin=time.time())
 
 
-def _avance(mudo, hasta):
-    """Vista previa con sonido: el tramo inicial + los primeros `hasta` s de audio/final.wav (voz + Lyria + SFX + ambiente;
-    haz `fx`, `ambiente` y `mezcla` ANTES) -> salida/<video>_AVANCE.mp4. No toca el MASTER."""
-    dest = f"salida/{os.path.basename(os.getcwd())}_AVANCE.mp4"
+def _avance(mudo, hasta, desde=0.0):
+    """Vista previa con sonido: el tramo + `hasta` s de audio/final.wav desde `desde` (voz + Lyria + SFX + ambiente;
+    haz `fx`, `ambiente` y `mezcla` ANTES) -> salida/<video>_AVANCE.mp4 (o _AVANCE_<a>_<b>.mp4 con
+    `video --tramo a-b --con-audio`; 9-dic-2026: en wow_oro_60 el audio de los AVANCE se pegaba a mano). No toca el MASTER."""
+    v = os.path.basename(os.getcwd())
+    dest = f"salida/{v}_AVANCE.mp4" if not desde else f"salida/{v}_AVANCE_{int(desde)}_{int(desde + hasta)}.mp4"
     if not os.path.exists("audio/final.wav"):
         print(f"OJO: sin audio/final.wav la vista previa va MUDA ({mudo}); corre `mezcla` y repite")
         return
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mudo, "-i", "audio/final.wav", "-t", f"{hasta:.3f}",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mudo, "-ss", f"{desde:.3f}", "-i", "audio/final.wav",
+                    "-t", f"{hasta:.3f}",
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
                     dest], check=True)
     print(f"vista previa con audio: {dest}")

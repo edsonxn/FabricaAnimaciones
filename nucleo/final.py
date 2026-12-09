@@ -23,6 +23,37 @@ def ff(*args):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *args], check=True)
 
 
+_ABIERTO = ("El MASTER está abierto en otro programa (VLC, el reproductor de Windows, el panel…): ciérralo y "
+            "vuelve a correr `final`. 9-dic-2026, wow_oro_60: VLC lo tuvo bloqueado y `final` falló tras el ffmpeg.")
+
+
+def libre(ruta):
+    """9-dic-2026 (RGC §R61-25): en Windows un archivo abierto en VLC no se puede reemplazar. Se comprueba ANTES
+       del ffmpeg, para no perder el minuto de trabajo y enterarse al final."""
+    if not os.path.exists(ruta):
+        return
+    try:
+        os.rename(ruta, ruta)   # en Windows falla si otro programa lo tiene abierto
+        with open(ruta, "r+b"):
+            pass
+    except OSError:
+        raise SystemExit(_ABIERTO + f"\n  archivo: {ruta}")
+
+
+def reemplazar(tmp, destino):
+    """os.replace con 5 reintentos de 3 s (un reproductor que suelta el archivo tarde) y mensaje claro."""
+    import time
+    for i in range(5):
+        try:
+            os.replace(tmp, destino)
+            return
+        except PermissionError:
+            if i == 4:
+                raise SystemExit(_ABIERTO + f"\n  el nuevo quedó en: {tmp} (renómbralo a mano o corre `final` otra vez)")
+            print(f"  {os.path.basename(destino)} ocupado; reintento en 3 s…", flush=True)
+            time.sleep(3)
+
+
 def srt(ruta):
     def ts(x):
         h, r = divmod(x, 3600)
@@ -80,7 +111,7 @@ def anexar_pantalla(master, pf):
     with open(lst, "w", encoding="utf-8") as f:
         f.write(f"file '{os.path.abspath(master)}'\nfile '{os.path.abspath(pf_tmp)}'\n".replace("\\", "/"))
     ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", out)
-    os.replace(out, master)
+    reemplazar(out, master)
     for x in (pf_tmp, lst):
         os.remove(x)
     print(f"pantalla final anexada: {os.path.basename(pf)}")
@@ -90,6 +121,7 @@ def main():
     titulo = TL.get("titulo") or os.path.basename(os.getcwd())
     base = os.path.join("salida", config.ARCHIVO or slug(titulo))
     master, wa = base + "_MASTER.mp4", base + "_WHATSAPP.mp4"
+    libre(master)
     # fuente de video: el render sin audio; si ya se limpió, la pista de video del MASTER anterior
     fuente = "salida/video_sin_audio.mp4"
     if not os.path.exists(fuente):
@@ -102,7 +134,7 @@ def main():
     # -t: si la fuente es un MASTER anterior, ya traía la pantalla final; se corta para no anexarla dos veces
     ff("-i", fuente, "-i", "audio/final.wav", "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-t", f"{dur:.3f}",
        "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-metadata", f"title={titulo}", tmp)
-    os.replace(tmp, master)
+    reemplazar(tmp, master)
     if fuente.endswith("_video_previo.mp4"):
         os.remove(fuente)
     pf = pantalla_final()

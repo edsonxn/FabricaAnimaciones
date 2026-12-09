@@ -378,6 +378,11 @@ def main():
     fuentes()
     idioma(carpeta)
     texto_clips(carpeta)
+    try:   # 9-dic-2026 (RGC §R64): Atlas ≤ 30 % (Expediente 141: 10 %), cargado al inicio, nada en el último 30 %
+        from atlas3d import cuota
+        cuota.informe(carpeta)
+    except Exception as e:
+        print(f"(no pude revisar la cuota del Atlas: {e})")
     try:   # 4-dic-2026 (RGC §R52): negros, congelados y franjas en los clips, sin tokens (en lugar de revisar-antes-de-render)
         import detectores
         detectores.informe(carpeta)

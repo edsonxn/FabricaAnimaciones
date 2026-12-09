@@ -143,6 +143,12 @@ def resumen(esc, total, c, err):
         for n, a, b, h, s in at:
             est = "RENDER ✓" if h else ("spec" if s else "falta")
             print(f"  {n:<14} {mmss(a) if a is not None else '?':>7}-{mmss(b) if b is not None else '?':<7} {est}")
+        try:   # RGC §R64: cuota ≤ 30 % (Expediente 141: 10 %), cargado al inicio, nada en el último 30 %
+            from atlas3d import cuota
+            for nivel, txt in cuota.revisar(os.getcwd()):
+                print(f"  {nivel:5s} {txt}")
+        except Exception as e:  # noqa: BLE001
+            print(f"  (cuota del Atlas: {e})")
 
     if c is None:
         print(f"\nEFECTOS: {err}")

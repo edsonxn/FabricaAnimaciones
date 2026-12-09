@@ -327,6 +327,7 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
 - **A vigilar a los 7 días (11-dic):** si supera la mediana ×2 con CTR ≥ 7 %, «ajustes/configuración» entra en la rotación (macros por clase como serie).
 
 ## FÓRMULA VIGENTE (2-dic-2026) — integración Overgear del mié 9-dic (/9, día en que abren las bandas) + 1.ª prueba del KIT ATLAS 3D
+> **ATLAS = GANCHO, MÁX. 30 % (el usuario, 9-dic-2026; RGC §R64):** el Kit Atlas ocupa como máximo el 30 % del video y va cargado al INICIO: una toma en el primer minuto (gancho), ≥ 60 % de sus segundos en el primer 35 % del video y NADA de Atlas en el último 30 % (ahí ya queda poca gente: clips reales + MG). Manda sobre cualquier % de Atlas anterior de esta fórmula. Lo revisan solos `fab.py <v> chequeo`, `fab.py <v> mapa` y `nucleo/atlas3d/chequeo.py`.
 - **Lo nuestro (métricas 90 d, hoy):** manda lo ÚTIL para quien ya juega: ORO 39 462 · RUTA 1→60 37 765 · errores 30-60 28 763 · experiencia 17 423 ·
   FARMEOS de ORO 15 198 en ~1 día (1-dic) · secretos 13 412 · profesiones 8 065 · errores al 60 7 978. % visto 36-42 %. Búsqueda «wow forever» 4 385.
   A/B de errores 60: la miniatura de ONYXIA ganó al orco por 10,5 puntos. Censo 60.tools 2-dic: 7,8 % en 60 y el 60 ya es el nivel con más personajes.

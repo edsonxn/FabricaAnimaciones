@@ -1,6 +1,7 @@
 # Fórmula — Runa Caída (`runa_caida`, Elden Ring, lore)
 
 ## FÓRMULA VIGENTE — investigación del 2026-12-04 (RGC §R45; corregida el mismo 4-dic tras la revisión)
+> **ATLAS = GANCHO, MÁX. 30 % (el usuario, 9-dic-2026; RGC §R64):** el Kit Atlas ocupa como máximo el 30 % del video y va cargado al INICIO: una toma en el primer minuto (gancho), ≥ 60 % de sus segundos en el primer 35 % del video y NADA de Atlas en el último 30 % (ahí ya queda poca gente: clips reales + MG). Manda sobre cualquier % de Atlas anterior de esta fórmula. Lo revisan solos `fab.py <v> chequeo`, `fab.py <v> mapa` y `nucleo/atlas3d/chequeo.py`.
 **Encargo del usuario (4-dic):** tema GEOGRÁFICO, porque el 30 % del video (≈ 6-7 min de ≥ 20) va con el Kit Atlas 3D (tomas
 del mapa de Elden Ring + dioramas del mapa pintado): lugares, regiones, rutas o zonas de las Tierras Intermedias o de la Tierra
 Sombría. Se mantienen los 5 puestos y la PLANTILLA del 26-nov (sigue vigente; está abajo, en el historial), con el título rotado y una

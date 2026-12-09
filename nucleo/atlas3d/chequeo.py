@@ -1685,6 +1685,12 @@ def main():
         print("\n── ★ de cada toma (cópialo al aviso de render: `python fab.py avisar \"…\"`; solo la lista: --estrellas)")
         for t in mostradas_e:
             print(f"   {t.nombre}: {' · '.join(t.estrellas) if t.estrellas else 'FALTA ★ (ERROR)'}")
+    try:   # RGC §R64 (9-dic-2026): Atlas ≤ 30 % (Expediente 141: 10 %), cargado al inicio, nada en el último 30 %
+        import cuota
+        _base = arg.tomas if os.path.isdir(arg.tomas) else os.path.dirname(arg.tomas)
+        n_err += cuota.informe(os.path.dirname(os.path.dirname(os.path.abspath(_base))))
+    except Exception as e:  # noqa: BLE001
+        print(f"(no pude revisar la cuota del Atlas: {e})")
     print(f"\nRESUMEN: {len(mostradas)} tomas · {n_err} ERROR · {n_av} AVISO → "
           + ("NO renderizar hasta corregir los ERROR" if n_err else "listo para renderizar (revisa los AVISO)"))
     print("Huecos: cuentan solo lo que ENTRA en el cuadro (la cámara y el tono del mapa no); la capa 2D de mg_atlas cuenta si "

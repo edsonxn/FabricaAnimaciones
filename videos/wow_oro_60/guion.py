@@ -1,51 +1,54 @@
 # -*- coding: utf-8 -*-
-"""GUION — «ORO al 60 en WoW Forever: 15 FARMEOS para tu ÉPICA» (Crónicas de Warcraft, 5-dic-2026; mié 9-dic 09:00 CDMX).
-Alternativas de título (40-55, sin paréntesis/|/emoji): «15 FARMEOS de ORO al 60 en WoW Forever para tu ÉPICA» ·
-«ORO para tu ÉPICA en WoW Forever: 15 RUTAS al 60».
-Motor SECUENCIA YT + KIT ATLAS 3D (docs/estilo_atlas3d.md): mapa ORIGINAL de la tecla M inclinado, la zona nombrada sube con
-brillo, rutas dibujadas e ícono en cada punto. Copiado de wow_bandas_9dic.
-Tema: oro al nivel 60 para la montura épica (~1 200 g) y para consumibles/reparaciones de las bandas que abren el 9-dic
-(Cavernas del Túmulo 10, Cima Hyjal 20, Guarida de Onyxia 40: solo como motivo; su contenido va en el video del lun 7).
-DECISIONES: ≥ 24 min (~4 000 palabras) · ≥ 50 % del tiempo en Atlas, en 12 tomas largas de ~60 s (BLOQUES DE MAPA) con
-continuidad de zona a zona y gameplay/clips entre ellas · voces 75 % el Profeta / 25 % Remy Eleven en 3 bloques (Feralas +
-Bahía del Botín, Stratholme lado vivo, «lo que NO funciona») · casi todas las cifras de oro/hora son del juego ORIGINAL y se dicen
-como estimación («en el juego original», «sin medir en Forever»); firmes solo montura, paladín/brujo gratis (25-nov),
-tope 5 mazmorras/h (20-nov) y hotfix del 1-dic.
-FUENTE: videos/_investigacion_wow_oro_60.md (nada fuera de ahí; la voz no cita fuentes).
-OVERGEAR campaña 3, integración 4: http://overgear.s.gy/CRONICAS/9 · CRONICAS10 · tras el 1.er bloque fuerte (Silithus,
-min ~4-5) · sin BiS, sin prometer botín, sin «sáltate el grind», NADA contra (ni a favor de) comprar oro.
-COMENTARIOS (≤ 10 días; correr `yt comentario <id>` antes de grabar): gracias @jorgesolersillero-bv1td (sil_2) ·
-@Kaizerola (ung_2) · @javicarrillo4594 (cuna_2) · @theblumer9688 (peste_2) · @alexanderherrera8682 (montura) ·
-burla @españoleitorT1000 (burla1; texto cortado: solo se parafrasea lo seguro) · burla @srperiss (nofun_2; sin la grosería) ·
-@rukiv0130 (nofun_2; corrección de la pesca con sus datos: se le da la razón con humor). Ninguno junto a Overgear.
+"""GUION v2 (REHECHO 8-dic-2026) — «ORO al 60 en WoW Forever: 15 FARMEOS para tu ÉPICA» (Crónicas de Warcraft).
+Datos: SOLO videos/_investigacion_wow_oro_60_v2.md (cifras [A] medidas en Forever primero; [B] dichas como rango «reportan»).
+Voz: UNA, el Profeta (plano; solo [deadpan] y [short pause]). Atemporal: sin fechas, sin bandas, sin «el nueve»; nunca «Classic».
+R22: sin «según» ni nombres de creadores. Sin exploits ni de broma (capas, Blackmaw). El tope de 5 entradas por hora NO se dice
+si es por personaje o por cuenta. Sin debate de «la mejor clase»: la clase es requisito. El tributo de La Masacre Norte NO es farmeo.
 
-BLOQUES DE MAPA (id → zona del mapa M · ruta a dibujar):
- 1. sil_1   → Kalimdor sur: SILITHUS (al suroeste de Un'Goro, bajo Feralas) · vuelo al puesto del norte → círculo por los
-              campamentos del Crepúsculo; íconos: vendedor/reparación al norte, campamentos, túnica/capucha/tela rúnica.
- 2. sil_3   → SILITHUS · vuelta larga por la arena entre colmenas (escorpiones Pilapiedra) → regreso al norte a vender;
-              flecha final hacia Un'Goro (arriba a la derecha).
- 3. ung_1   → CRÁTER DE UN'GORO (noreste de Silithus, oeste de Tanaris) · círculo alrededor del volcán (devilsaurios) →
-              refugio del norte del cráter (vendedor/vuelo); al cierre, flecha a Mil Agujas (norte de Tanaris).
- 4. fer_1   → FERALAS (costa oeste, entre Silithus y Desolace) · vuelo al puesto de la facción → La Masacre (3 alas: Este,
-              Oeste, Norte) con ícono de sátiro/imp en el Este.
- 5. tue_1   → Feralas → Baldíos → puerto de Trinquete → BARCO por el mar → BAHÍA DEL BOTÍN (sur de Tuercespina, Reinos del
-              Este) · Pix Xizzix · ruta de vuelta igual hasta La Masacre; íconos de la Bolsa Undermine (pepita, cuarzo, collar, anillo).
- 6. cuna_1  → CUNA DEL INVIERNO (noreste de Kalimdor, encima de Frondavil) · vuelo a Vista Eterna o túnel desde Frondavil →
-              vuelta por los valles nevados (sables de escarcha / osos Dientepiedra) → Vista Eterna.
- 7. cuna_3  → CUNA DEL INVIERNO · poblados furbolgs Winterfall ↔ Vista Eterna (Firewater/E'ko) + ícono de Qia/Evie
-              Whirlbrew (Tela lunar) en Vista Eterna.
- 8. peste_1 → Kalimdor → barco/zepelín → REINOS DEL ESTE: TIERRAS DE LA PESTE DEL ESTE (noreste, sobre Tierras del Interior)
-              · Capilla de la Esperanza de la Luz (vender/reparar) → Zul'Mashar (norte) en círculo; Tyr's Hand (sureste) marcado gris.
- 9. strat_1 → Norte de las Tierras de la Peste del Este: STRATHOLME (lado vivo / lado muerto) · Capilla → puertas de la ciudad;
-              íconos Orbe Justo, cofre de Jarien y Sothos, Timmy/Ramstein.
-10. oeste_1 → TIERRAS DE LA PESTE DEL OESTE (entre Tirisfal y la Peste del Este) · HEARTHGLEN al norte, recorrido de taller en
-              taller (13 obreros escarlatas) → campamento de la facción; flecha final al sur, hacia el fuego.
-11. est_1   → ESTEPAS ARDIENTES (al sur de la Montaña Roca Negra, al norte de las Montañas Crestagrana) · Altar de las
-              Tormentas ↔ Pilar de Ceniza en círculo + escorpiones Cola de fuego.
-12. roca_1  → MONTAÑA ROCA NEGRA (Cumbre y Profundidades) + íconos de Stratholme, Scholomance y La Masacre con su cifra;
-              al final, alejamiento a los dos continentes con la ruta completa del video (Silithus → Cuna → Peste → Estepas).
-Tramos de gameplay/clips entre bloques: intro, sil_2, overgear, ung_2, fer_2, burla1, cuna_2, alq_1, peste_2, strat_2,
-nofun_1, nofun_2, subasta_1, subasta_2, montura, cierre.
+CUENTA REGRESIVA del 15 al 1 (de menos a más oro por hora); el n.º 1 al final. Overgear tras el n.º 13 (~min 4,5).
+
+LEYENDA DE COLOR DEL MAPA (la explica la escena `regla`; se respeta en TODO el video, U21 «el mapa habla con colores»):
+  ORO = farmeo que paga hoy · GRIS = ya no paga (escena `nopaga`) · ROJO = peligro (enemigos que llaman ayuda, facción
+  contraria) · VERDE = recolección (hierbas, vetas, pieles).
+REPARTO U21/R60 (por bloque y en el total): ≈ 60 % mapa 2D ORIGINAL (tecla M) con placas/ventanas/medallones · ≈ 20 % minis 3D
+  de wow.export ACTUANDO sobre la losa (nunca posan) · ≤ 7 % mundo 3D grande (1-2 veces cada 5 min, con ambientacion + sombras
+  + SSAO) · resto clips reales del juego (yt-dlp) y tarjetas de comentario. Barra de capítulos fija con el número del farmeo.
+  Cada farmeo trae su MEDALLÓN DE CIFRA (oro/hora) que cambia de estado (medido = sello lleno; reportado = sello punteado;
+  «a la baja» = sello que se agrieta). Cada frase, una animación NUEVA (U19/R58); nada se repite: ni recorrido de cámara,
+  ni forma de presentar textos/tarjetas, ni transición (repetidos.py + chequeo.py con 0 ERROR).
+TOMAS POR BLOQUE (idea base; cada toma con ≥ 1 ★ propio):
+  gancho  → montura épica que «se arma» con monedas cayendo en una balanza 1 000 + 200; la cifra 41 de la guía pasada
+            frente al 100 de hoy en dos columnas de monedas. ★ la balanza se inclina sola al decir «más del doble».
+  regla   → mapa M de Azeroth se tiñe por la leyenda (oro, gris, rojo, verde) zona por zona; puerta de mazmorra con un
+            contador 5/5 que se llena. ★ un enemigo mini «crece» un 20 % al decirlo.
+  p15     → Cuna del Invierno M, Vista Eterna; mini desollador + Sable de hielo; tooltips de Cuero encantado y E'ko.
+  p14     → Estepas Ardientes M; cronómetro de 36 s sobre un Cola de fuego; medallón que se agrieta; tarjeta de Frander.
+  p13     → tres losas (Frondavil, Peste del Este, Hyjal) con ruta verde de nodos; Loto de la muerte con sello «solo Forever».
+  overgear→ fondo de marca Overgear; coach en ventana sobre el mapa; código CRONICAS10.
+  p12     → lago de la Peste del Este M; mini pescando; gráfica de precio de la esencia bajando (8 → 6).
+  p11     → Desolace M → plano de Maraudon; Cetro de Celebras abre el atajo (puerta que se abre); tarjeta Serolf.
+  p10     → Estepas M (otro encuadre y otro recorrido que p14); escama Dragontina con el volumen diario como pila.
+  p9      → mazmorra de ogros con sello «propia de Forever»; guerrero mini girando en Torbellino; tarjeta Orlis.
+  p8      → Profundidades de Roca Negra (plano de mazmorra); pícaro en sigilo vaciando bolsillos; arcas que se abren.
+  p7      → misma mazmorra, otra ruta: 5 calaveras de jefe encadenadas; balanza «con / sin Encantamiento».
+  p6      → Feralas M → La Masacre Este; libros azul/morado con su precio; tarjeta crítica de Krein con burla.
+  p5      → Peste del Este M: valle de hongos (O) y claro venenoso (E); vetas verdes; Cristal Arcano que brilla; tarjeta Artemisa.
+  p4      → Cuna del Invierno al sur de Vista Eterna (regreso prometido); 5 barras de las vueltas medidas (59-83); botín en ruleta.
+  p3      → noreste de la Peste del Este, Zul'Mashar; explorador troll en ROJO corriendo a por ayuda; tarjeta Max.
+  p2      → Tanaris M → Zul'Farrak; ticket de caja 103,3 g desglosado; precio del fragmento 2,55 → 1,69; tarjeta Joel.
+  p1      → La Masacre Este con sacerdote (otro encuadre que p6); dona 70-80 % del oro de una sola ruta; tarjeta Zé.
+  nopaga  → todo en GRIS: tributo, Demosaurios (1,70 → 0,61), Mano de Tyr, Silithus, pargos; tarjeta crítica de Valentine.
+  extras  → pozo lunar con Tela lunar y reloj de 4 días; barra de arcanita; bolsa semanal.
+  cuentas → reloj de arena: 12 h a 100, 17 h a 70, 29 h a 41; montura que se completa.
+  cierre  → mapa de los dos continentes con los 15 puntos encendidos; tarjeta Delnardo; suscripción.
+COMENTARIOS (todos ≤ 10 días, ninguno usado antes; tarjeta DENTRO del punto, ≤ 25 s, nunca «antes de seguir»; ninguno pegado a
+Overgear): gracias → p13 @julianrivera2119 (UgzGZ_PPoIbMST_YG7d4AaABAg) · p12 @paskufuentes9660 (UgxxdiAoAV55OX6y3AR4AaABAg,
+TARDE en p12) · p11 @SirSerolfGrind (Ugx1ugf0vABm0tGEwIh4AaABAg) · p8 @obatala753 (UgyKakOPG_67Bav8Mep4AaABAg) · p5 @ArtemisaVtuber
+(UgzXzWw_upWC6DggDkF4AaABAg) · p3 @max-ig3tc (Ugx6_5FJdQtbK7XuqC54AaABAg) · p2 @joelmontalvan7216 (UgwH1KJ47xKoYfNUsZd4AaABAg) ·
+p1 @zédaroçainterior (UgyKAtV0IIpv3ABrYnB4AaABAg). Críticas con burla (solo su lógica) → p14 @frandermontero4023
+(Ugza2HN8AS34_9Foy_t4AaABAg) · p6 @Krein-Lopson (Ugxv5jERITGKwPYTWVl4AaABAg) · nopaga @mr.valentine2718 (Ugy5C7_BC1Fg-UXhpi14AaABAg).
+Peticiones con broma amable → p9 @orlis832 (Ugzn_XcDfdHVj2xegC14AaABAg) · cierre @delnardo (UgyuivCUoUL9RjwKpi14AaABAg).
+Clips PROHIBIDOS (de la versión vieja): 018 004 052 037 076 079 074 033 053 088 089 091 063 064 099 104 116 110 121.
 """
 
 TITULO = "ORO al 60 en WoW Forever: 15 FARMEOS para tu ÉPICA"
@@ -63,12 +66,8 @@ VOZ = dict(motor="elevenlabs", voice_id=VOZ_REMY_ELEVEN, modelo="eleven_v4_turbo
            referencia=r"C:\chatterbox_voices\RemyOriginal_applio.wav")
 
 FONETICA = {}   # ElevenLabs: escritura normal
-CER_MAX_POR_FRASE = {   # 5-dic, falsas alarmas de Whisper revisadas a mano (nombres: Demosaurios, Kaizerola, Frondavil, Dientepiedra, Zul'Mashar, Fustamusgo, Jarien/Sothos, Scholomance, Riverglades, Sr. Periss, E'ko, Immol'thar/Tsu'zee, «1 de diciembre»)
-    'ung_1_3': 0.019, 'ung_2_0': 0.019, 'ung_2_1': 0.019, 'fer_1_0': 0.029, 'fer_2_1': 0.079, 'tue_1_1': 0.023, 'burla1_2': 0.02, 'cuna_1_0': 0.02, 'cuna_1_1': 0.018, 'cuna_1_2': 0.019, 'cuna_3_1': 0.018, 'cuna_3_3': 0.046, 'peste_1_2': 0.037, 'peste_1_4': 0.023, 'peste_2_1': 0.017, 'peste_2_2': 0.023, 'peste_2_3': 0.025, 'strat_1_3': 0.018, 'roca_1_1': 0.023, 'nofun_2_1': 0.039, 'nofun_2_2': 0.041, 'subasta_2_3': 0.057, 'nofun_2_0': 0.03, 'subasta_1_1': 0.02,   # 8-dic: «Ascua Juju» (Whisper oye «Asco Ayuyu»)
-}
-TAIL_MAX_POR_FRASE = {   # 5-dic, el Profeta habla hasta el final de la toma; transcripciones completas revisadas a mano (ninguna corta la última palabra)
-    'ung_1_3': 0.62, 'ung_2_0': 0.51, 'ung_2_1': 0.69, 'fer_1_0': 0.85, 'fer_2_1': 0.58, 'tue_1_1': 0.4, 'burla1_2': 0.78, 'cuna_1_0': 0.66, 'cuna_1_1': 0.54, 'cuna_1_2': 0.71, 'cuna_3_1': 0.57, 'cuna_3_3': 0.83, 'peste_1_2': 0.88, 'peste_1_4': 0.61, 'peste_2_1': 0.76, 'peste_2_2': 0.76, 'peste_2_3': 0.8, 'strat_1_3': 0.62, 'roca_1_1': 0.72, 'nofun_2_1': 0.75, 'nofun_2_2': 0.48, 'subasta_2_3': 0.71, 'nofun_2_0': 0.7, 'subasta_1_1': 0.9,   # 8-dic, tomas nuevas revisadas: frase completa
-}
+CER_MAX_POR_FRASE = {}    # 8-dic: guion rehecho; se llena tras `comprobar` solo con falsas alarmas revisadas a mano
+TAIL_MAX_POR_FRASE = {}
 
 SECUENCIA = dict(
     fuente="yt",
@@ -85,267 +84,269 @@ SECUENCIA = dict(
 
 ESCENAS = [
     # ---------- GANCHO ----------
-    {"id": 'intro', "pre": 0.3, "frases": [
-        'Mil doscientos de oro. Eso cuesta, más o menos, correr a velocidad épica en World of Warcraft Forever: mil por la equitación de oficial y unos doscientos por la montura.',
-        'Y el miércoles nueve de diciembre abren tres bandas que también cobran: frascos, pociones, comida, y una factura de reparación cada vez que tu grupo decide morir junto.',
-        'Así que aquí van quince farmeos para el nivel sesenta, repartidos por el mapa: de las arenas de Silithus a las nieves de Cuna del Invierno y a las Tierras de la Peste.',
-        'Y una advertencia honesta: casi todas las cifras de oro por hora vienen del juego original. En Forever todavía nadie las ha medido bien, así que tómalas como brújula, no como promesa.',
-        'Aunque hay una cosa que suena a mentira y no lo es: en esta versión, un alquimista puede convertir hierro en oro cada hora, no cada día. Ya llegaremos a eso.',
-        '[short pause] Y si eres paladín o brujo, enhorabuena: la equitación de oficial te sale gratis con tu misión de montura épica. Los demás, vayan sacando la pala.',
-        'Empezamos donde el mapa de Kalimdor se acaba por abajo: en un desierto lleno de insectos, sectarios y gente que se viste igual por voluntad propia.',
+    {"id": "gancho", "pre": 0.3, "frases": [
+        "Mil doscientos de oro. Eso cuesta correr a velocidad épica en World of Warcraft Forever: mil por la equitación de oficial y unos doscientos por la montura.",
+        "En la guía pasada del canal, el número uno eran las Mollejas de buitre de los Destripadores negros, en las Tierras Devastadas: unos cuarenta y uno de oro por hora.",
+        "Hoy, el más flojo de esta lista ya ronda esa cifra. Y el número uno, en el mejor caso, la pasa de largo: más del doble.",
+        "Son quince farmeos para el nivel sesenta, del que menos paga al que más, cada uno con su zona en el mapa, su clase o su profesión, y su cifra.",
+        "Las cifras vienen de jugadores que midieron su hora en Forever, o de los rangos que reportan las guías. Y la subasta se mueve cada semana, así que tómalas como brújula, no como contrato.",
+        "[short pause] Si eres paladín o brujo, la equitación de oficial te sale gratis con tu misión de montura épica. Los demás, pónganse cómodos.",
     ]},
 
-    # ---------- BLOQUE 1: SILITHUS ----------
-    {"id": 'sil_1', "post": 2.0, "frases": [
-        "Silithus está en el extremo sur de Kalimdor, al suroeste del cráter de Un'Goro y debajo de Feralas: un desierto amarillo con colmenas gigantes y campamentos del Crepúsculo por todas partes.",
-        'Se llega volando al puesto de vuelo del norte de la zona, y ahí mismo tienes vendedor y reparación, lo único amable en kilómetros.',
-        'Farmeo número uno: los cultistas del Crepúsculo. Viven en campamentos repartidos por el desierto, y lo que llevan puesto es su peor problema y tu mejor negocio.',
-        'Sueltan tela rúnica, y además la Túnica y la Capucha de cultista del Crepúsculo, que se venden directo al vendedor, sin pelearte con nadie en la subasta.',
-        'La ruta es sencilla: un campamento, luego el siguiente, y das la vuelta en círculo para que el primero ya haya reaparecido cuando regreses.',
-        'En el juego original, a unas sesenta muertes por hora, esto rondaba los seis de oro la hora contando lo que vendes. En esta versión, tómalo como una estimación con arena dentro.',
-        'Y ojo con el ajuste del primero de diciembre: los enemigos del mundo exterior pegan un veinte por ciento más fuerte. Los sectarios no ganaron fe, ganaron daño.',
-    ]},
-    {"id": 'sil_2', "frases": [
-        'Farmeo número dos, en el mismo desierto: los campamentos de tela rúnica. Aquí no vienes por la ropa, vienes por la tela, y se nota en cada bolsa.',
-        'En el primer campamento hay cuatro Vengadores y Maestros Crepusculares, de nivel cincuenta y ocho a sesenta. Unos siete de cada diez sueltan tela rúnica.',
-        'Y no muy lejos, el de los Flamatracadores Crepusculares: seis enemigos de nivel sesenta, la misma proporción de tela y casi tres de plata por muerte con lo que vendes.',
-        'Los dos campamentos se hacen en círculo: limpias uno, cruzas al otro, y cuando vuelves ya están ahí otra vez, con la misma túnica y la misma mala suerte.',
-        'Jorge Soler pidió una guía para farmearse la montura épica, y dijo que no estaría nada mal. Jorge, aquí está: mil doscientos de oro de grind, servidos en quince rutas.',
-        'Gracias por pedirlo, Jorge, y por lo de buen video. El canal ya cumplió; ahora el que tiene que farmear la tela rúnica eres tú.',
-    ]},
-    {"id": 'sil_3', "post": 2.0, "frases": [
-        'Farmeo número tres, sin salir de Silithus: los escorpiones Pilapiedra, de nivel cincuenta y cuatro a cincuenta y ocho. Esto ya es trabajo de desollador, con desuello de doscientos sesenta en adelante.',
-        'Por hora, en el juego original, salían unas treinta y seis Escamas pesadas de escórpido y unas veintisiete piezas de Cuero basto. Vendido todo, rondaba los nueve de oro la hora.',
-        'La ruta se dibuja sola: los escorpiones andan por la arena abierta entre colmena y colmena, así que das una vuelta larga desollando todo lo que se mueva con tenazas.',
-        'Un detalle que se vio en la beta de Forever: cada criatura se desuella una sola vez. Ni sacas dos pieles del mismo bicho, ni el bicho te lo agradece.',
-        'Cuando las bolsas se llenen, vuelves al norte de la zona, vendes, reparas y miras el mapa: lo que sigue está justo encima, en un cráter lleno de dinosaurios.',
+    # ---------- CÓMO LEER EL MAPA ----------
+    {"id": "regla", "post": 1.2, "frases": [
+        "Antes de empezar, cómo leer el mapa. Dorado es un farmeo que paga hoy. Gris, uno que ya no paga. Rojo, peligro. Y verde, recolección: hierbas, vetas y pieles.",
+        "Y dos reglas de Forever que cambian todas las cuentas. La primera: los enemigos del mundo exterior pegan un veinte por ciento más, y en las mazmorras de nivel cincuenta en adelante, un diez por ciento más.",
+        "Así que un farmeo que se midió antes de ese ajuste hoy puede ir más lento.",
+        "La segunda: el juego solo te deja cinco entradas por hora a una misma mazmorra. Si tu plan era entrar y salir sin parar, el juego ya lo pensó antes que tú.",
+        "Y cada farmeo dice para qué clase o profesión es. Aquí no hay debate de la mejor clase: hay requisitos.",
     ]},
 
-    # ---------- OVERGEAR (tras el 1.er bloque fuerte, min ~4-5) ----------
-    {"id": 'overgear', "post": 2.6, "frases": [
-        'Y antes de bajar al cráter, algo que ningún mapa te enseña: el oro que más rinde es el que no gastas en reparaciones. Para eso existe el patrocinador de hoy.',
-        'Este video lo patrocina Overgear, con su coaching para World of Warcraft Forever.',
-        'Son sesiones individuales por horas, por voz o por texto. Y juegas tú con tu personaje todo el tiempo.',
-        'Un coach mira tus talentos, tu rotación y tus propios errores, con la versión del juego que está activa hoy.',
-        'Porque las guías no siempre van al día. Una rama de talentos escrita antes del último ajuste ya puede estar desfasada.',
-        'Y si todavía vas camino del sesenta, también te ayudan con eso.',
-        'Y para las bandas del nueve de diciembre: resistencia al fuego para la Guarida de Onyxia, consumibles, y qué equipo previo a la banda vale la pena buscar.',
-        'En un video de oro, esto cuenta doble: cada muerte en la banda es una reparación, y llegar sabiendo qué mirar es oro que se queda en tu bolsa.',
-        'Si reservas dos horas o más, ahorras un cinco por ciento, con reembolso en cada pedido. Y lo que aprendes se queda contigo para la siguiente banda.',
-        'El enlace está en la descripción, y hay un código para ti.',
-        'Usa el código CRONICAS10 y te llevas un diez por ciento de descuento.',
+    # ---------- N.º 15: SABLES DE HIELO ----------
+    {"id": "p15", "post": 1.5, "frases": [
+        "Número quince: los Sables de hielo de Cuna del Invierno, alrededor de Vista Eterna, de nivel cincuenta y cinco a sesenta. Trabajo de desollador.",
+        "Y aquí está el detalle que casi nadie mira: el Cuero de sable de hielo vale unos once de plata. Lo que paga es lo que cae de vez en cuando.",
+        "El Cuero encantado anda por un oro y sesenta de plata, y el E'ko de sable de hielo, por quince de plata.",
+        "Las guías reportan entre veintisiete y cuarenta de oro por hora. Con el cuero al precio de hoy, lo prudente es pensar en veinticinco o menos.",
+        "Es el último de la lista, pero te deja en la puerta de Vista Eterna. Y a esa puerta volveremos más adelante, con algo mucho más grande.",
     ]},
 
-    # ---------- BLOQUE 2: UN'GORO ----------
-    {"id": 'ung_1', "post": 2.0, "frases": [
-        "Farmeo número cuatro: el cráter de Un'Goro, justo al noreste de Silithus y al oeste de Tanaris. Una selva hundida, con un volcán en medio y la fauna menos amable de Kalimdor.",
-        'Aquí vienes por los demosaurios: élites de nivel cincuenta y cuatro a cincuenta y seis que patrullan el cráter como si el lugar fuera suyo. Y la verdad, lo es.',
-        'Con desuello de doscientos setenta sacas Cuero de demosaurio. En el juego original, unos treinta por hora, que vendidos rondaban los cinco de oro.',
-        'La ruta es un círculo grande alrededor del volcán: los demosaurios caminan, tú los sigues, y cuando uno cae, lo desuellas antes de que aparezca su primo.',
-        'Y no, no son fáciles. Son élites, pegan como carretas, y con el veinte por ciento extra de daño del mundo exterior, un descuido es una visita al ángel de los espíritus.',
-        'Para vender y reparar tienes el refugio del norte del cráter, pegado a la pared de roca, y un vuelo para salir cuando las bolsas pidan clemencia.',
-    ]},
-    {"id": 'ung_2', "frases": [
-        'Kaizerola nos contó que estuvo farmeando las tortugas de Mil Agujas para subir de nivel a su escórpido, que rinde, y que encima las desuella para sacarles más.',
-        'Kaizerola, ese es exactamente el espíritu del sesenta: subir a la mascota y cobrarle el alquiler a la tortuga en el mismo viaje. Gracias por compartirlo.',
-        'Ahora toca subir por el oeste de Kalimdor. Siguiente parada: unas ruinas élficas en Feralas, donde los sátiros todavía creen que pagan renta.',
+    # ---------- N.º 14: COLA DE FUEGO ----------
+    {"id": "p14", "post": 1.5, "frases": [
+        "Número catorce: los escorpiones Cola de fuego de las Estepas Ardientes, de nivel cincuenta y seis y cincuenta y siete. Piden desuello doscientos ochenta y cinco.",
+        "Sueltan la Escama de escórpido gruesa, a unos dieciséis de plata, y la Sangre de escórpido resplandeciente, entre veinticinco y treinta y cinco de plata.",
+        "Quien lo cronometró tardaba unos treinta y seis segundos por escorpión, desuello incluido. Eso da entre veintisiete y cuarenta y uno de oro por hora, y la tendencia va a la baja.",
+        "Frander preguntó qué tiene que ver todo esto con la Navidad. [deadpan] Nada, Frander. Aquí no hay renos, hay escorpiones de fuego.",
+        "Lo único navideño de este farmeo es abrir la bolsa esperando un regalo y encontrar escamas de dieciséis de plata.",
+        "Sirve de paso si ya tienes desuello alto y andas por las Estepas por otra cosa. Y no te vayas lejos: más adelante volvemos a esta misma zona, con otra presa.",
     ]},
 
-    # ---------- BLOQUE 3: FERALAS (Remy) ----------
-    {"id": 'fer_1', "post": 2.0, "frases": [
-        'Feralas está en la costa oeste de Kalimdor, al norte de Silithus y al sur de Desolace: bosque húmedo, árboles enormes, y en medio de todo, La Masacre.',
-        "La Masacre son las ruinas de la antigua ciudad élfica de Eldre'Thalas, partida en tres alas: Este, Oeste y Norte. Y cada ala tiene su manera de llenarte o vaciarte la bolsa.",
-        'Farmeo número cinco: La Masacre Este, para brujos. En el juego original, un brujo de nivel cincuenta y cinco a cincuenta y siete limpiaba solo a los sátiros y a los imps.',
-        'Y la cifra es la más alta de toda la lista: unas diecisiete Telas viles y más de doscientos telas rúnicas por hora, que rondaban los veintisiete de oro contando lo que vendes.',
-        '[amused] Sí, veintisiete. Y no, eso no convierte al brujo en la mejor clase: es un caso de clase, cualquier clase con buen daño de área acelera, y en Forever nadie lo ha medido todavía.',
-        'Para entrar, vuelas al puesto de tu facción en Feralas y caminas hasta las ruinas. Y recuerda que el tope es de cinco mazmorras por hora, así que cada reinicio cuenta.',
-    ]},
-    {"id": 'fer_2', "frases": [
-        'Y para los que tienen cuatro amigos: La Masacre completa, en grupo de cinco. En el juego original era la mazmorra que más oro daba por hora, alrededor de doce.',
-        "Con el ajuste del primero de diciembre, Immol'thar y Tsu'zee vuelven a aparecer como deben. Se acabaron los jefes que se tomaban vacaciones después del reinicio.",
-        'Eso sí: los enemigos de las mazmorras de nivel cincuenta en adelante ahora pegan un diez por ciento más. Más lento, más reparaciones, menos oro por hora. La economía también tiene sentido del humor.',
-        '[amused] Y si vas a La Masacre Norte por el tributo del Rey Gordok, pequeño adelanto: con eso no te compras la montura. Te compras una lección de humildad.',
-    ]},
-    {"id": 'tue_1', "post": 2.0, "frases": [
-        'Farmeo número seis, y este es nuevo de Forever: la misión semanal de La Masacre. Lo curioso es que no empieza en Feralas, sino al otro lado del mar.',
-        'Te la da Pix Xizzix, en Bahía del Botín, el puerto goblin del extremo sur de la Vega de Tuercespina, ya en los Reinos del Este.',
-        'La ruta en el mapa: de Feralas vuelas a los Baldíos, bajas al puerto de Trinquete y tomas el barco que cruza el mar hasta Bahía del Botín.',
-        'Hablas con Pix, aceptas la misión y vuelves por el mismo camino. Sí, un viaje en barco para que te manden de regreso. Bienvenido a la logística goblin.',
-        'La tarea: limpiar las tres alas de La Masacre en grupo de cinco.',
-        'La recompensa es una Bolsa Undermine, que puede traer una Pepita de oro, una Gema de cuarzo enorme, un Collar de plata o un Anillo de oro.',
-        'Todo eso se vende. No hay cifra fija, pero es oro que llega una vez por semana sin quitarle nada a tu farmeo normal.',
-        '[amused] Un aviso: las misiones de Pix que no termines se borran con el reinicio semanal. Si la aceptas y la dejas para luego, el reinicio se la lleva y Pix ni se despide.',
+    # ---------- N.º 13: RUTAS DE HIERBAS ----------
+    {"id": "p13", "post": 1.5, "frases": [
+        "Número trece: las rutas de hierbas, con herboristería en trescientos. Tres zonas: Frondavil, las Tierras de la Peste del Este y el Monte Hyjal.",
+        "Hay una medición hecha en Forever: entre treinta y cincuenta de oro por hora. Frondavil dio de cuarenta a cincuenta; la Peste del Este, unos cuarenta sin un solo loto; y Hyjal, una vuelta mala de once de oro en veinte minutos.",
+        "Julián Rivera contó que sube de nivel con herboristería, pesca, primeros auxilios y cocina, y que con eso ya cubrió sus gastos. Bien jugado, Julián.",
+        "También dijo que deberíamos ser Horda. [deadpan] Julián, la Flor de plaga crece igual para las dos facciones. Lo que cambia es quién te la quita primero.",
+        "Lo que mueve la cuenta es el Loto negro, entre trece y catorce de oro cada uno. Y en esta versión hay una flor que el juego original no tenía: el Loto de la muerte, a unos ocho de oro.",
+        "Lo demás es relleno con dignidad: Hojasueño a cincuenta de plata, Flor de plaga a veintitrés y Salviargenta de montaña a dieciséis.",
+        "La clave es no casarte con una sola zona: si en Hyjal la vuelta sale mala, cambias a Frondavil y sigues. La hierba no espera, y los demás herbolarios tampoco.",
     ]},
 
-    # ---------- CRÍTICA 1 ----------
-    {"id": 'burla1', "frases": [
-        'Españoleitor T mil escribió para decir que cree que soy una IA, que siempre saco un comentario que no me gusta para burlarme, y luego pongo dos favorables para dar las gracias.',
-        'Es una teoría seria. Tan seria que la escribió a media reproducción, justo al llegar a la parte que le molestaba, sin terminar el video.',
-        '[deadpan] Y aquí estás, Españoleitor, en el lugar exacto que describiste: el comentario elegido para la burla. Lo bueno de tu teoría es que se cumple sola.',
-        'Para compensar, hoy van cinco agradecimientos y no dos. Si sigues contando con esa dedicación, a lo mejor tu próximo párrafo ya es de felicitación.',
+    # ---------- OVERGEAR (tras el n.º 13, min ~4,5; ningún comentario pegado) ----------
+    {"id": "overgear", "post": 2.6, "frases": [
+        "Y si no tienes tiempo de farmear tantas horas, hay otra forma de cuidar tu oro: morir menos y sacarle más a cada vuelta. Para eso existe el patrocinador de hoy.",
+        "Este video lo patrocina Overgear, con su coaching para World of Warcraft Forever.",
+        "Son sesiones individuales por horas, por voz o por texto. Y juegas tú, con tu personaje, todo el tiempo.",
+        "Un coach mira tus talentos, tu rotación y tus errores, con la versión del juego que está activa hoy.",
+        "Porque las guías no siempre van al día, y una rama de talentos escrita antes del último ajuste ya puede estar desfasada.",
+        "Y si todavía vas camino del sesenta, también te ayudan a llegar.",
+        "En un video de oro, esto cuenta: una rotación limpia mata más rápido, y cada muerte que te ahorras es una reparación que no pagas.",
+        "Si reservas dos horas o más, ahorras un cinco por ciento, con reembolso en cada pedido.",
+        "El enlace está en la descripción, y hay un código para ti.",
+        "Usa el código CRONICAS10 y te llevas un diez por ciento de descuento.",
     ]},
 
-    # ---------- BLOQUE 4: CUNA DEL INVIERNO ----------
-    {"id": 'cuna_1', "post": 2.0, "frases": [
-        'Volvemos a Kalimdor, pero arriba del todo: Cuna del Invierno, el norte nevado del continente, en la esquina noreste, justo encima de Frondavil.',
-        'Se llega volando a Vista Eterna, el pueblo goblin en medio de la nieve, o caminando por el túnel de los furbolgs desde Frondavil, si te gusta caminar y que te miren raro.',
-        'Farmeo número siete: los sables de escarcha y los osos Dientepiedra, de nivel cincuenta y seis a sesenta. Esto es desuello de doscientos ochenta en adelante.',
-        'Los sables dan Cuero de sable de escarcha, unos veintiuno por hora en el juego original, más una treintena de Cuero basto. Vendido, rondaba los nueve de oro.',
-        'Los osos dan Cuero de oso de guerra y bastante cuero basto. Algo menos: unos siete de oro la hora, más o menos, y sin medir en Forever.',
-        'La ruta: das una vuelta larga por los valles nevados alrededor de Vista Eterna, desollando lo que encuentres, y vuelves al pueblo cada vez que se llenan las bolsas.',
-    ]},
-    {"id": 'cuna_2', "frases": [
-        'Javi Carrillo es nivel cincuenta y se fue con saco de dormir y comida a desollar buitres y todo lo que pille, para ver cuánto oro saca de aquí al cincuenta y uno.',
-        'Porque después de la montura se quedó con trece de oro, y quiere la doble especialización. Javi: trece de oro contra una dual de cincuenta. Las matemáticas no mienten, pero sí duelen.',
-        'Gracias por la suscripción, Javi. Cuando llegues aquí, los sables de escarcha te esperan, y ellos no traen saco de dormir.',
-    ]},
-    {"id": 'cuna_3', "post": 2.0, "frases": [
-        'Farmeo número ocho, en la misma nieve: los furbolgs Nevada. Sueltan Aguardiente Nevada y E\'ko Nevada, dos cosas que los grupos de banda suelen buscar.',
-        'Hace unas semanas, en la subasta, el Aguardiente se pedía a poco menos de un oro y el E\'ko a menos de medio. Con las bandas del nueve encima, mira el precio antes de vender.',
-        'Los poblados de furbolgs están repartidos por la zona; la ruta es ir de uno a otro y volver a Vista Eterna a vender, como un cartero con garrote.',
-        'Farmeo número nueve, sin salir del pueblo: las profesiones. En Vista Eterna, Qia o Evie Whirlbrew venden el patrón de la Tela lunar; necesitas Costura doscientos treinta.',
-        'Con dos Telas viles haces una Tela lunar. La espera entre una y otra era de cuatro días en el juego original; en Forever todavía no está confirmada.',
-    ]},
-    {"id": 'alq_1', "frases": [
-        'Y aquí viene lo que sonaba a mentira: los alquimistas pueden transmutar Hierro en Oro, y Mitril en Plata verdadera, cada hora. Antes era una vez al día, o cada dos días.',
-        'Que nadie se emocione de más: transmutar hierro en oro no te da monedas, te da barras. Pero si el hierro está barato y el oro caro, la diferencia es tuya, cada hora.',
-        'La Arcanita, en cambio, sigue esperando casi dos días: cuarenta y siete horas, con una Barra de torio y un Cristal Arcano.',
-        'Y las ocho transmutaciones de esencias van cada veintitrés horas, con recetas que tienen Magnus Frostwake y Meilosh.',
+    # ---------- N.º 12: ESENCIA DE AGUA (pesca) ----------
+    {"id": "p12", "post": 1.5, "frases": [
+        "Número doce: la Esencia de agua, pescando en las Tierras de la Peste del Este, con un personaje de nivel cincuenta y seis a cincuenta y ocho.",
+        "Aquí no matas a nadie: lanzas la caña en los bancos de la zona y, entre pescado y pescado, de vez en cuando sale un Globo de agua o una Esencia de agua.",
+        "Quien lo midió en Forever sacó unos cincuenta de oro por hora, con mala suerte, cuando cada esencia se vendía a unos ocho de oro.",
+        "Hoy la esencia anda entre cinco oros con sesenta de plata y seis de oro. Haz la cuenta: la misma hora ahora rinde entre treinta y cinco y cuarenta y cinco.",
+        "Es el farmeo más tranquilo de la lista: nadie te persigue, nadie te pega un veinte por ciento más, y el único enemigo es la paciencia.",
+        "Y sobre precios que se mueven, Pasku nos corrigió con un dato de primera mano. En la guía pasada dijimos que la molleja andaba a dos de oro, y él cuenta que los primeros dos días cada una pasaba de seis.",
+        "Gracias, Pasku: tienes razón, y es justo lo que pasa aquí. La esencia también valía más al principio. En la subasta cobra el que llega primero; el que llega con la guía en la mano cobra lo que queda.",
     ]},
 
-    # ---------- BLOQUE 5: TIERRAS DE LA PESTE DEL ESTE ----------
-    {"id": 'peste_1', "post": 2.0, "frases": [
-        'Ahora cruzamos el mar. Las Tierras de la Peste del Este están en la esquina noreste de los Reinos del Este, por encima de las Tierras del Interior.',
-        'Desde Kalimdor tomas el barco o el zepelín de tu facción hacia los Reinos del Este, y luego vuelas hasta la Capilla de la Esperanza de la Luz, donde se vende y se repara.',
-        "Farmeo número diez: el campamento de Zul'Mashar, un poblado trol al norte de la zona, con Cazasombras y Caníbales Fustamusgo de nivel cincuenta y siete a cincuenta y nueve.",
-        'Son ocho enemigos, unos siete de cada diez sueltan tela rúnica, y cada muerte deja casi tres de plata con el vendedor. Ocho trols, una vuelta, y otra vez.',
-        "Y no te acerques todavía a la Mano de Tyr, al sureste. Ese lugar tiene fama de punto de oro, y en un rato vas a ver por qué la fama no paga.",
-    ]},
-    {"id": 'peste_2', "frases": [
-        'Farmeo número once: el cuero basto de esta zona, con desuello de doscientos setenta y cinco. Bestias de nivel cincuenta y cinco a cincuenta y ocho que tengan cuatro patas y mal aliento.',
-        'En el juego original, aquí y en Silithus salían casi cincuenta Cueros bastos y unos tres Pellejos bastos por hora. Rondaba los trece de oro: el mejor desuello de toda la lista.',
-        'The Blumer nos dijo que, subiendo de nivel, ya hacía varios de estos métodos sin haber visto el video, y que va por buen camino.',
-        'Pues eso tiene nombre, amigo: hacer lo correcto sin saberlo. Ahora que ya lo sabes, por lo menos nadie te puede acusar de tener suerte.',
+    # ---------- N.º 11: MARAUDON ----------
+    {"id": "p11", "post": 1.5, "frases": [
+        "Número once: Maraudon, en Desolace, a nivel sesenta y en solitario. La mazmorra es de nivel cuarenta y seis a cincuenta y cinco, así que aquí el peligro eres tú.",
+        "La ruta va directo a los últimos jefes, y la llave de todo es el Cetro de Celebras: abre el atajo hacia el final. Sin él, la vuelta no sale a cuenta.",
+        "Lo hacen mejor el sacerdote de las Sombras y el brujo, y también el cazador.",
+        "Cae el Rubí estrella, a unos cincuenta y seis de plata, y equipo azul de nivel cincuenta y cuatro que, ojo, da más vendido al vendedor que desencantado.",
+        "Las guías hablan de unos cuarenta y cinco de oro por hora, y de cincuenta a cincuenta y cinco si recoges hierbas y minerales por el camino.",
+        "Serolf, que juega cazador, nos dejó su propia lista: arriba de todo pondría el tributo de La Masacre Norte, aunque es complicado, y después la princesa de Maraudon, a unos cincuenta de oro por hora.",
+        "Gracias, Serolf: tu princesa coincide con nuestra cifra casi al oro. Y del tributo hablamos al final, porque ahí hay noticias.",
     ]},
 
-    # ---------- BLOQUE 6: STRATHOLME (Remy) ----------
-    {"id": 'strat_1', "post": 2.0, "frases": [
-        'Al norte de las Tierras de la Peste del Este está Stratholme, la ciudad que Arthas purgó. Hoy es mazmorra, y tiene dos mitades: el lado vivo y el lado muerto.',
-        'Farmeo número doce: los Orbes rectos del lado vivo, en grupo de cinco, contra la Cruzada Escarlata de nivel cincuenta y siete a sesenta.',
-        'En el juego original, una vuelta por hora daba algo más de un Orbe recto y unas diecisiete telas rúnicas. Unos cuatro de oro la hora. Modesto, pero con jefes.',
-        'Y aquí hay novedad del primero de diciembre: el botín de Jarien y Sothos ahora va al grupo. Antes se lo quedaba el que abría el cofre, que casualmente siempre era el pícaro.',
-        'También se corrigieron Timmy y Ramstein, que no volvían a aparecer. Y recuerda el tope: cinco entradas por hora, que antes eran diez.',
-        'Para llegar, sales de la Capilla, subes hacia el norte hasta las puertas de la ciudad, y para reparar, de vuelta a la Capilla. Stratholme no tiene herrero amable.',
-    ]},
-    {"id": 'strat_2', "frases": [
-        'Y en el lado muerto, el truco famoso del juego original: un paladín que junta montones de esqueletos y los derriba a todos a la vez.',
-        'Por hora salían unos ciento sesenta telas rúnicas, además de Esencias de no-muerte e Icores de no-muerte. Unos doce de oro la hora, más o menos.',
-        '[deadpan] Antes de que los demás protesten: no es que el paladín sea la mejor clase. Es que tiene las herramientas para ese truco. Una clase con daño de área también acelera.',
-        'Y nada de esto está medido en Forever, con el diez por ciento extra de daño en las mazmorras de nivel cincuenta en adelante. Pruébalo con calma y mira si tu reparación lo aguanta.',
+    # ---------- N.º 10: DRAGAUROS NEGROS ----------
+    {"id": "p10", "post": 1.5, "frases": [
+        "Número diez: volvemos a las Estepas Ardientes, ahora por los Dragauros negros y los Verminte negros, de nivel cincuenta a cincuenta y ocho. Otra vez, desuello.",
+        "Lo que se busca es la Dragontina negra, una escama que se vende entre veintiuno y treinta y dos de plata, y que mueve unas seiscientas setenta y cinco unidades al día en la subasta.",
+        "Eso es lo bueno: siempre hay quien compre. Lo malo es el precio.",
+        "Las guías reportaban entre cuarenta y cincuenta y cinco de oro por hora, con precios más altos que los de hoy.",
+        "Con la escama donde está ahora, lo honesto es decirlo claro: probablemente rinde bastante menos. Es el más dudoso de toda la lista, y por eso está en el diez y no más arriba.",
+        "Si ya tienes desuello alto y te tocó estar en las Estepas, junta este con los escorpiones del catorce en la misma vuelta, y la hora sale menos triste.",
     ]},
 
-    # ---------- BLOQUE 7: TIERRAS DE LA PESTE DEL OESTE ----------
-    {"id": 'oeste_1', "post": 2.0, "frases": [
-        'Las Tierras de la Peste del Oeste están justo al lado, entre Tirisfal y las Tierras de la Peste del Este: campos podridos, granjas vacías, y al norte, Vega del Amparo.',
-        'Farmeo número trece: en Vega del Amparo trabajan los obreros de la Cruzada Escarlata, de nivel cincuenta y cinco a cincuenta y siete. Son trece, y están todos juntos.',
-        'Uno de cada tres suelta tela rúnica, y cada muerte deja unas tres de plata con el vendedor. Lo bueno no es lo que suelta cada uno: es que están todos amontonados.',
-        'La ruta es un recorrido por el pueblo, de taller en taller, y cuando terminas, el primero ya volvió a su puesto. Nadie les paga horas extra, pero ahí siguen.',
-        'Para vender y reparar, vuelves al campamento de tu facción en la zona o vuelas a una capital. Y con eso cerramos el norte: toca bajar hacia el fuego.',
+    # ---------- N.º 9: KROL'DOK CON GUERRERO ----------
+    {"id": "p9", "post": 1.5, "frases": [
+        "Número nueve: Krol'dok, una mazmorra de ogros que el juego de dos mil cuatro no tenía. Es de las mazmorras propias de Forever, de nivel cuarenta a cuarenta y cinco.",
+        "A nivel sesenta, esto es trabajo de guerrero, en Furia o en Protección: entras, limpias la mazmorra completa y sales con las bolsas pesadas.",
+        "Lo que paga son las piezas de placa que se ligan al equiparse, para la subasta, y todo lo demás va directo al vendedor.",
+        "Las guías reportan entre cuarenta y cinco y cincuenta y cinco de oro por hora. Nadie lo ha medido todavía con cronómetro en Forever, así que tómalo como rango.",
+        "Y como la mazmorra te queda quince niveles o más por debajo, aquí no hace falta equipo de banda: hace falta paciencia.",
+        "Orlis pidió farmeos para los niveles veinte a cuarenta. Orlis, Krol'dok empieza en el cuarenta: estás a un suspiro de la primera puerta de esta lista.",
+        "Y lo de farmear entre el veinte y el cuarenta queda anotado. Mientras tanto, sigue subiendo: aquí te esperamos.",
     ]},
 
-    # ---------- BLOQUE 8: ESTEPAS ARDIENTES ----------
-    {"id": 'est_1', "post": 2.0, "frases": [
-        'Las Estepas Ardientes están en el centro de los Reinos del Este, al sur de la Montaña Roca Negra y al norte de las Montañas Crestagrana. Ceniza, lava, y orcos de muy mal humor.',
-        'Farmeo número catorce: los campamentos Roca Negra. En el Altar de las Tormentas hay cinco brujos Roca Negra de nivel cincuenta y seis a cincuenta y siete; siete de cada diez sueltan tela rúnica.',
-        'En el Pilar de Ceniza hay soldados, matadores y brujos Roca Negra, de cincuenta y cinco a cincuenta y siete. La mitad suelta tela rúnica, y entre los dos campamentos haces tu círculo.',
-        'Y de paso, los escorpiones Cola de fuego, de nivel cincuenta y dos a cincuenta y siete: unos nueve de oro la hora en el juego original, como los Pilapiedra de Silithus.',
-        'La misma receta de tela y escorpión que en el desierto, pero con el volcán de fondo y sin arena en las botas.',
+    # ---------- N.º 8: PÍCARO ROBANDO BOLSILLOS EN PROFUNDIDADES DE ROCA NEGRA ----------
+    {"id": "p8", "post": 1.5, "frases": [
+        "Número ocho: robar bolsillos en Profundidades de Roca Negra, con pícaro y a nivel sesenta.",
+        "La idea es pelear lo mínimo: entras en sigilo, le vacías el bolsillo a cada enano que se deje, y solo luchas cuando no queda otra.",
+        "De los bolsillos sale el Rubí estrella y, sobre todo, la Llave del arca de reliquias, que abre las arcas repartidas por la mazmorra.",
+        "Sin las arcas, las guías hablan de cuarenta y cinco a cincuenta y cinco de oro por hora. Con las arcas en la ruta, de setenta a cien.",
+        "Obatalá contó que lleva más de veinte años jugando por diversión, y que con estas guías se dio cuenta de que no sabe jugar.",
+        "Obatalá, veinte años jugando por diversión es saber jugar. Lo que no sabías era cobrar. Y para eso, un pícaro con los dedos largos es buen maestro.",
+        "Y ya que estamos en Roca Negra, no salgas todavía: el siguiente farmeo es en la misma mazmorra, con otra clase.",
     ]},
 
-    # ---------- BLOQUE 9: MONTAÑA ROCA NEGRA ----------
-    {"id": 'roca_1', "post": 2.0, "frases": [
-        'Farmeo número quince: las mazmorras completas. Y la Montaña Roca Negra, justo al norte de las Estepas, tiene dos: la Cumbre de Roca Negra y las Profundidades de Roca Negra.',
-        'En el juego original, la Cumbre daba unos nueve de oro por hora y las Profundidades unos seis. Stratholme rondaba los ocho, Scholomance los siete, y La Masacre, arriba de todas, unos doce.',
-        'Todas en grupo de cinco, y con el tope de cinco entradas por hora. Así que la mazmorra ideal no es la que más paga por vuelta, sino la que tu grupo termina sin morir.',
-        'Y desde la montaña, el mapa se cierra: recorrimos Kalimdor de Silithus a Cuna del Invierno, y los Reinos del Este de la Peste a las Estepas.',
+    # ---------- N.º 7: DRUIDA FERAL, RUTA DE CINCO JEFES ----------
+    {"id": "p7", "post": 1.5, "frases": [
+        "Número siete: Profundidades de Roca Negra otra vez, ahora con druida feral, por una ruta de cinco jefes.",
+        "El druida va de jefe en jefe por un camino fijo, sin limpiar todo lo de en medio. El pícaro roba; el druida derriba.",
+        "Y aquí la profesión lo cambia todo: con Encantamiento, las guías reportan de cincuenta a sesenta de oro por hora. Sin él, de treinta y cinco a cuarenta.",
+        "La diferencia está en el desencantamiento: lo que el vendedor paga barato, convertido en polvo y fragmentos, vale bastante más en la subasta.",
+        "Si tu druida no tiene Encantamiento, esta ruta baja del siete al fondo de la lista. Si lo tiene, le pelea el lugar a los de arriba.",
     ]},
 
-    # ---------- LO QUE NO FUNCIONA (Remy) ----------
-    {"id": 'nofun_1', "frases": [
-        'Y ahora, lo que NO funciona. Porque por cada farmeo bueno hay tres que suenan bien en el chat y luego pagan en calderilla.',
-        "Primero, la Mano de Tyr. Tiene fama de punto de oro, y en el juego original daba alrededor de un oro la hora con el vendedor. Un oro. Por hora. En grupo de cinco.",
-        '[amused] Las fórmulas de encantamiento que tanto se mencionan caen una vez cada setenta y cinco horas, o cada ciento treinta. Si te sale una, enmárcala.',
-        'Segundo, el tributo del Rey Gordok en La Masacre Norte, solo por el tributo: menos de ocho de plata la hora en el juego original. Eso no paga ni la reparación del tanque.',
-        'Tercero, los elementales de Silithus: Esencia de aire y Aliento de viento por poco más de un oro la hora. Los Guerreros ciclónicos del centro de la zona, menos de uno. Pelear contra el viento, literalmente.',
-    ]},
-    {"id": 'nofun_2', "frases": [
-        'Y cuarto, el Atriplex salvaje: hace poco se pedía a dos de plata en la subasta. Dos. De plata. No la recojas ni por lástima.',
-        'Y hablando de cosas que no funcionan: Sr Periss pasó por el último video y dejó su análisis completo. Dos palabras, vaya farmeos, y una risa.',
-        'Gracias por la reseña, Sr Periss. Es la única del canal que se lee más rápido que un farmeo de Atriplex salvaje, y rinde exactamente lo mismo.',
-        'Rukiv, en cambio, sí vino con números. Dice que nuestra cifra de pesca estaba inflada, y que él, con la maestría, saca hasta dieciséis cofres de mitril y diez peces hinchados por hora.',
-        'Según sus cuentas, eso son entre catorce y veinte de oro la hora, entre vendedor y subasta. Rukiv, puede que tengas razón: tú lo mediste con caña, y nosotros con optimismo.',
-        '[amused] Así que la cifra buena es la tuya. Y aun así, catorce de oro la hora sentado junto al agua le gana a la mitad de esta lista. Ironías del oficio.',
+    # ---------- N.º 6: LA MASACRE ESTE CON BRUJO ----------
+    {"id": "p6", "post": 1.5, "frases": [
+        "Número seis: La Masacre Este, en Feralas, con brujo.",
+        "Aquí el negocio es doble. Por un lado, la Tela vil, que se vende entre sesenta y cinco y noventa de plata la pieza.",
+        "Por el otro, los libros de clase: los azules andan entre cincuenta y cien de oro, y los morados, entre doscientos y trescientos.",
+        "Un brujo que lo midió en Forever saca, como mínimo, unos cincuenta de oro por hora. Y eso sin contar el día que cae un libro morado.",
+        "Y aquí va una crítica. Krein dice que una hora de coach cuesta lo mismo que tres meses de World of Warcraft, y que vas a aprender más en esos tres meses jugando.",
+        "[deadpan] Krein, en tres meses jugando también se aprende a perder tres meses. Un brujo que no sabe su rotación tarda el doble en limpiar esta mazmorra, y esa diferencia la paga su bolsa.",
+        "A cincuenta de oro por hora, cada hora perdida también tiene precio. Solo que esa no llega en la factura.",
+        "Y guarda este mapa: La Masacre Este vuelve en el número uno, con otra clase.",
     ]},
 
-    # ---------- SUBASTA Y CONSUMIBLES PARA LAS BANDAS DEL 9-DIC ----------
-    {"id": 'subasta_1', "frases": [
-        'Y ahora, el oro que se gana sin salir de la ciudad: vender lo que las bandas del nueve de diciembre van a pedir.',
-        'Para la Guarida de Onyxia, todo lo que tenga resistencia al fuego: el Frasco de resistencia cromática, veinticinco a todas las resistencias durante dos horas, y el Ascua Juju, quince de fuego por diez minutos.',
-        'Y la Poción de protección contra el fuego superior, que absorbe entre mil novecientos cincuenta y tres mil doscientos cincuenta de daño de fuego durante dos minutos. Onyxia respira, tú bebes.',
-        'Para las Cavernas del Túmulo y la Cima Hyjal, los frascos Naturales: treinta de aguante extra y un pequeño bonus dentro de esas zonas.',
-        'Se hacen con un Vial imbuido y con hierbas que solo existen en Forever.',
-        'El problema: todavía no se sabe dónde se aprenden las recetas de los frascos Naturales. Así que el negocio seguro no es el frasco, son sus ingredientes.',
-    ]},
-    {"id": 'subasta_2', "frases": [
-        'Los materiales de elixires: hace unas tres semanas, en la subasta se pedía el Champiñón fantasma a menos de medio oro, y la Gromsanguina a un cuarto.',
-        'Y la Carne de gusano de arena, de los Asediadores y los Trituradores deslizantes de Silithus, a un cuarto de oro. Si ya estás en el desierto, no la dejes en el suelo.',
-        'Ojo: esos precios son viejos, y eran lo que se pedía, no lo que se vendía. Antes del nueve, abre la subasta y míralo tú mismo.',
-        'Y si algo escaso se dispara, recuerda que Mister Graphed, en Puerto Pólvora de Riverglades, vende algunos materiales a precio fijo. Ese precio es el techo de lo que alguien te va a pagar.',
+    # ---------- N.º 5: TORIO ENRIQUECIDO Y CRISTAL ARCANO ----------
+    {"id": "p5", "post": 1.5, "frases": [
+        "Número cinco: el torio enriquecido de las Tierras de la Peste del Este, con minería en doscientos setenta y cinco y un personaje de nivel cincuenta y siete a sesenta.",
+        "La ruta va por dos partes de la zona: el valle de los hongos, al oeste, y el claro venenoso, al este. Vas de veta en veta, y en medio matas lo que se cruce.",
+        "Lo curioso es que el mineral casi no paga: la Mena de torio anda por quince de plata. Lo que sostiene todo es el Cristal Arcano, que sale de esas vetas y se vende entre catorce y quince de oro.",
+        "Sin minería, matando lo que hay por la zona, las guías hablan de unos cuarenta. Con minería, reportan de setenta a cien. Nosotros nos quedamos con setenta, la cifra prudente.",
+        "Artemisa nos dejó tres consejos de quien ya farmeó en serio. Uno: no malvendas en la subasta.",
+        "Dos: las criaturas reaparecen a los cinco minutos, así que la ruta se planea en círculo. Y tres: la facción contraria te va a buscar pelea, y los de tu propia facción con mejor equipo te van a ganar los enemigos.",
+        "Gracias, Artemisa. Es el manual de supervivencia que faltaba: la veta no se defiende, la gente sí.",
     ]},
 
-    # ---------- LA CUENTA DE LA MONTURA ----------
-    {"id": 'montura', "frases": [
-        'Hagamos la cuenta final. Equitación de oficial, mil de oro. Montura épica, unos doscientos. Total, unos mil doscientos de oro para dejar de ser el más lento de la banda.',
-        'Si eres Honorable con tu facción, hay un diez por ciento menos: unos novecientos por la equitación y unos ciento ochenta por la montura, según nuestras cuentas.',
-        'Paladines y brujos, desde el ajuste del veinticinco de noviembre, reciben la equitación de oficial gratis con su misión de montura épica. Sí, otra vez ellos.',
-        'Y no pienses en comprar monturas raciales para revenderlas: desde el diez de noviembre se ligan al recogerlas.',
-        'Alexander Herrera es nivel treinta y ocho y lleva cuarenta y uno de oro, recogiendo todo lo que sueltan los enemigos.',
-        'Alexander, cuarenta y uno de oro a nivel treinta y ocho es un comienzo honrado. Te faltan unos mil ciento cincuenta y nueve. [short pause] Pero ya tienes la ruta.',
+    # ---------- N.º 4: GIGANTES MACHACAHIELO ----------
+    {"id": "p4", "post": 1.5, "frases": [
+        "Número cuatro: de vuelta en Cuna del Invierno, a la puerta de Vista Eterna, como prometimos. Al sur del pueblo viven los Gigantes Machacahielo, y aquí ya se juega a nivel sesenta.",
+        "Es de los pocos farmeos de esta lista medidos con cronómetro: cinco vueltas de una hora, con una media de setenta de oro por hora. La peor fue de cincuenta y nueve, y la mejor, de ochenta y tres.",
+        "Y el botín es una tómbola cara. La Mochila de viajero, unos diecinueve de oro. El Cristal Arcano, unos catorce. Y la Receta: poción de Protección contra la Escarcha superior, unos seis oros con veinte de plata.",
+        "El Zafiro azul, entre cuatro y cuatro y medio.",
+        "Lo que casi nadie aprovecha es el E'ko de los Machacahielo: cae entre cuatro y cinco veces de cada cien, vale unos tres de oro, y para que empiece a caer hace falta una cadena de misión de dos partes.",
+        "Y si llevas minería, en la misma zona hay vetas de torio enriquecido, que ya sabes lo que esconden.",
+        "Setenta de oro por hora, medidos y sin trucos. De aquí para arriba, la lista ya no baja de ese número.",
+    ]},
+
+    # ---------- N.º 3: ZUL'MASHAR ----------
+    {"id": "p3", "post": 1.5, "frases": [
+        "Número tres: Zul'Mashar, en el noreste de las Tierras de la Peste del Este. Las ruinas donde viven los trolls Fustamusgo, de nivel cincuenta y siete a cincuenta y nueve.",
+        "Sirve cualquier clase, y si llevas minería o herboristería, mejor, porque por ahí también hay Loto negro, torio y Flor de plaga.",
+        "Los trolls sueltan un poco de todo: Paño rúnico, que vale menos de cinco de plata; Mojo potente, entre treinta y nueve y cuarenta y cinco de plata; cartas de la Luna Negra, pociones y equipo verde y azul.",
+        "Medido en Forever, la media sale en unos ochenta de oro por hora. Otro jugador llegó a casi cien con comida, elixires y bufos, y a ciento cincuenta la hora en que le cayó una épica.",
+        "Pero ojo con dos tipos de troll. Los Caníbales Fustamusgo te lanzan un maleficio, y los Exploradores Fustamusgo salen corriendo a traer a sus amigos.",
+        "Así que aquí hace falta control de masas. Sin él, cada explorador que se escapa vuelve con compañía.",
+        "Max contó que todavía iba en el nivel cincuenta y siete. Pues mira, Max: Zul'Mashar empieza justo en el cincuenta y siete. Esta lista sí tenía un farmeo de tu talla. Gracias por comentar.",
+    ]},
+
+    # ---------- N.º 2: ZUL'FARRAK CON PÍCARO ----------
+    {"id": "p2", "post": 1.5, "frases": [
+        "Número dos: Zul'Farrak, en Tanaris, con pícaro y Encantamiento. Una mazmorra de nivel cuarenta y cuatro a cincuenta y cuatro, a nivel sesenta y en solitario.",
+        "Para la ruta completa hace falta la Marra de Zul'Farrak, y esa se consigue en las Tierras del Interior. Así que antes del desierto, una excursión a la selva.",
+        "La ruta va por jefes, y lo que sueltan se desencanta. El premio es el Fragmento radiante grande.",
+        "Hay una medición con todos los números: ciento tres oros con treinta de plata en una hora y diez minutos. Veintiséis fragmentos radiantes grandes, sesenta y seis de oro con treinta; treinta y cinco con setenta de vendedor; y uno con treinta de tela.",
+        "Eso da unos ochenta y ocho de oro por hora, respetando el tope de cinco entradas.",
+        "Pero el fragmento estaba a dos oros con cincuenta y cinco, y hoy anda por uno con sesenta y nueve. Con ese precio, la misma hora da unos ochenta. Sigue siendo el número dos.",
+        "Joel probó el segundo farmeo de la guía pasada y contó que sacó seis de oro, con suerte.",
+        "[deadpan] Joel, seis de oro con suerte es una tragedia con final feliz. El segundo de esta lista da unos ochenta por hora, y aquí la suerte es opcional. Gracias por probarlo y por contarlo.",
+    ]},
+
+    # ---------- N.º 1: LA MASACRE ESTE CON SACERDOTE DE LAS SOMBRAS ----------
+    {"id": "p1", "post": 2.0, "frases": [
+        "Y número uno: La Masacre Este otra vez, ahora con sacerdote de las Sombras. La misma mazmorra del número seis, otra clase y otra cifra.",
+        "Un sacerdote que la midió en varias sesiones de Forever nunca bajó de sesenta. Lo normal, al menos setenta, y en sus mejores horas, unos cien.",
+        "Una de esas horas dio unos noventa, con un libro épico incluido. Así que la cifra honesta es entre setenta y cien de oro por hora.",
+        "Y el dato que lo explica todo: entre el setenta y el ochenta por ciento de todo el oro que ese jugador ha hecho en Forever salió de esta sola ruta.",
+        "El truco del botín es sencillo: lo que vale menos de tres de oro no se vende, se desencanta en Fragmento luminoso grande, que anda por dos con noventa.",
+        "Lo que se vende son los libros de clase, los cofres y, si tienes mucha suerte, el As de Elementales, una carta que vale entre setenta y nueve y noventa y uno de oro.",
+        "Y si llevas minería, hay una ruta opcional de torio enriquecido que suma al final de la vuelta.",
+        "Zé nos escribió desde Brasil que ya iba a empezar a farmear sus cien de oro. Zé, con el número uno, esos cien son más o menos una hora. Los otros mil cien, unas once horas más. Ánimo, y gracias.",
+    ]},
+
+    # ---------- LO QUE YA NO PAGA (todo en GRIS) ----------
+    {"id": "nopaga", "post": 1.5, "frases": [
+        "Antes de cerrar, lo que ya no paga. Porque una guía de oro también sirve para saber dónde no perder la tarde.",
+        "El tributo de La Masacre Norte. Muchos lo ponían arriba de todo, pero cambió dos veces: los bufos del tributo ya no aguantan la muerte, y el botín ligado de los jefes, cofre del tributo incluido, solo es para quien estuvo en la muerte del jefe.",
+        "En solitario, hoy ya no sale. Por eso no está en la lista.",
+        "Los Demosaurios de Un'Goro: su cuero pasó de un oro con setenta por pieza a sesenta y uno de plata. Lo que era un farmeo hoy es una caminata con dinosaurios.",
+        "El Paño rúnico solo, a menos de cinco de plata la pieza. Y las mazmorras completas en grupo, unos veinticuatro de oro por hora.",
+        "La Mano de Tyr: en grupo de cinco, alrededor de un oro por hora para cada uno, y las fórmulas de encantamiento caen una vez cada setenta y cinco o ciento treinta horas.",
+        "Los elementales de Silithus, alrededor de un oro por hora. Y el Atriplex salvaje, a dos de plata.",
+        "Y la pesca de Pargo de fuego: treinta de cobre la pieza. Para la montura épica, son unos cuatrocientos mil pargos.",
+        "Y una crítica: Valentine dice que la regamos. [deadpan] No dijo dónde, ni en qué, ni con qué cifra.",
+        "Valentine, un comentario sin un solo dato paga como el Pargo de fuego: treinta de cobre, y eso siendo generosos.",
+    ]},
+
+    # ---------- EXTRAS: ORO QUE NO ES POR HORA ----------
+    {"id": "extras", "post": 1.2, "frases": [
+        "Y oro que no se farmea por hora, pero suma. La Tela lunar se vende entre cuarenta y cinco y cincuenta y tres de oro.",
+        "Necesitas Sastrería en doscientos treinta, la receta, que se compra en Vista Eterna, y dos Telas viles por pieza. Se hace junto a un pozo lunar, y se puede repetir cada cuatro días.",
+        "Cada cuatro días, casi cincuenta de oro sin matar a nadie. Y la Tela vil del número seis ya tiene destino.",
+        "La Barra de arcanita, entre veintinueve y treinta y dos de oro, para el alquimista que la transmute.",
+        "Y la recompensa semanal de La Masacre: trae un objeto que se vende al vendedor por diez, veinte, cuarenta o hasta cien de oro. Lo normal, entre veinte y cuarenta.",
+        "No es oro por hora, es oro por semana, y cae en la misma mazmorra que ya estás farmeando.",
+    ]},
+
+    # ---------- LA CUENTA FINAL ----------
+    {"id": "cuentas", "post": 1.2, "frases": [
+        "Y ahora, la cuenta final. Mil doscientos de oro por la equitación de oficial y la montura.",
+        "Si tienes reputación Honorable con tu ciudad, la equitación baja a unos novecientos, y la montura, a unos ciento ochenta.",
+        "Paladín y brujo, como ya dijimos, se ahorran la equitación con su misión de montura épica. Y las monturas raciales se ligan al recogerlas, así que en la subasta no hay atajo.",
+        "Con el número uno, a cien de oro por hora, son unas doce horas. A setenta, unas diecisiete.",
+        "Con el número uno de la guía pasada, a cuarenta y uno la hora, eran unas veintinueve. La misma montura, en menos de la mitad del tiempo.",
+        "Y no hace falta hacerlo todo en un solo farmeo: si te aburres de La Masacre, saltas a Zul'Mashar o a los gigantes, y la cuenta casi no cambia.",
     ]},
 
     # ---------- CIERRE ----------
-    {"id": 'cierre', "frases": [
-        'Quince farmeos, dos continentes, un tope de cinco mazmorras por hora, y una montura épica esperando al final del camino.',
-        'Todos los comentarios se leen. Cuéntame cuál de estos farmeos te rinde más en Forever, con tu cifra real, y la próxima vez la cifra buena puede ser la tuya, como la de Rukiv.',
-        'Si esta ruta te ahorra una tarde dando vueltas por el desierto, suscríbete y compártelo con tu hermandad antes de las bandas del nueve.',
-        '[deadpan] Y si tu líder de banda pregunta por qué llegas sin pociones, mándale este mapa. O mejor, mándale la cuenta de las reparaciones.',
-        'Nos vemos en la próxima crónica. Y nos vemos en Azeroth.',
+    {"id": "cierre", "frases": [
+        "Quince farmeos, dos continentes, y una montura épica al final de la cuenta.",
+        "Delnardo, que nos tiene en otra pantalla para ir repasando cada guía, pidió una guía de puntos de legado, para experiencia y profesiones. Queda anotada.",
+        "Todos los comentarios se leen. Cuéntame cuál de estos te rinde más en Forever, con tu cifra real.",
+        "Si esta guía te ahorra una tarde dando vueltas, suscríbete y compártela con tu hermandad.",
+        "[deadpan] Y si tu hermandad pregunta de dónde salió tanto oro, mándales este mapa. O no, y te quedas La Masacre para ti solo.",
+        "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
     ]},
 ]
-# CUENTA (5-dic): 4203 palabras (151 frases) · el Profeta 3195 (76 % de caracteres) · Remy Eleven 1008 (24 %) · bloques de mapa 1999 palabras (48 %, más sus post de 2 s) · ~25.5 min de voz a 165 ppm + ~1.5 min de pausas = ~27 min · Overgear empieza tras ~723 palabras (~min 4,5)
+# CUENTA (8-dic, v2): 22 escenas · 151 frases · 3 885 palabras ≈ 24-26 min con el Profeta · Overgear empieza en la palabra 798
+# (~min 4,8) · comentarios verificados palabra por palabra contra canales/comentarios/cronicas_warcraft.json (13, todos 2-8 dic)
 
 TRANSICIONES = [("continua", 0.1)] * (len(ESCENAS) - 1)
 
 LYRIA = dict(
     estilo="Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
     escenas={},
-    tramos=[   # OST de WoW (musica_wow.py; solo temas ya bajados en audio/wow): se ajusta con la timeline de `tiempo`; cada tramo <= 175 s
-        (['intro', 'sil_1'], 'Legends of Azeroth'),
-        (['sil_2', 'sil_3'], 'Tanaris'),
+    tramos=[   # OST de WoW (solo temas ya bajados en audio/wow): se ajusta con la timeline de `tiempo`; cada tramo <= 175 s
+        (['gancho', 'regla'], 'Legends of Azeroth'),
+        (['p15', 'p14'], 'Baldíos'),
+        (['p13'], 'Bosque del Ocaso'),
         (['overgear'], 'Posada'),
-        (['ung_1', 'ung_2'], "Un'Goro"),
-        (['fer_1', 'fer_2'], 'Feralas'),
-        (['tue_1', 'burla1'], 'Tuercespina'),
-        (['cuna_1', 'cuna_2'], 'Cuna del Invierno'),
-        (['cuna_3', 'alq_1'], 'Baldíos'),
-        (['peste_1', 'peste_2'], 'Peste del Oeste'),
-        (['strat_1', 'strat_2'], 'Bosque del Ocaso'),
-        (['oeste_1'], 'Trabalomas'),
-        (['est_1'], 'Estepas Ardientes'),
-        (['roca_1'], 'Roca Negra'),
-        (['nofun_1', 'nofun_2'], 'Garganta de Fuego'),
-        (['subasta_1', 'subasta_2'], 'Humedales'),
-        (['montura', 'cierre'], 'Legends of Azeroth'),
+        (['p12', 'p11'], 'Peste del Oeste'),
+        (['p10', 'p9'], 'Estepas Ardientes'),
+        (['p8', 'p7'], 'Roca Negra'),
+        (['p6'], 'Feralas'),
+        (['p5'], 'Humedales'),
+        (['p4'], 'Cuna del Invierno'),
+        (['p3'], 'Tuercespina'),
+        (['p2'], 'Tanaris'),
+        (['p1'], 'Garganta de Fuego'),
+        (['nopaga'], "Un'Goro"),
+        (['extras', 'cuentas'], 'Trabalomas'),
+        (['cierre'], 'Legends of Azeroth'),
     ],
     reemplazos={"overgear": dict(archivo=r"medios\_overgear\musica_promo.mp3", desde=0.3, db=0, cruce=1.5)},
 )
@@ -354,7 +355,7 @@ LYRIA = dict(
 PROFETA = "HNSF1CTQmub252yhXROX"   # «el Profeta» (God - Deep, Powerful), plano como en Tamriel/Runa
 VOCES = {"Remy Eleven": VOZ_REMY_ELEVEN, "el Profeta": PROFETA}
 LEMAS = {"Remy Eleven": "Remy", "el Profeta": "el Profeta"}
-_REMY = {'fer_1', 'fer_2', 'tue_1', 'strat_1', 'nofun_1', 'nofun_2'}
+_REMY = set()   # 8-dic: el usuario pidió UNA sola voz, el Profeta, en todo el video (antes fer_1 fer_2 tue_1 strat_1 nofun_1 nofun_2 = Remy)
 _POR_ESCENA = {_e['id']: ('Remy Eleven' if _e['id'] in _REMY else 'el Profeta') for _e in ESCENAS}
 _POR_FRASE = {}
 NARRA = {f"{_e['id']}_{_i}": _POR_FRASE.get(f"{_e['id']}_{_i}", _POR_ESCENA[_e['id']])

@@ -5,16 +5,16 @@ Cada regla tiene CÓMO se comprueba y CUÁNDO. Se palomea [x] con la prueba (arc
 Nada se da por bueno de memoria (§R04-9).
 
 ## A. Guion (paso 3, antes de `voz`)
-- [ ] Nombres oficiales es-MX (investigación v2 §5): Sastrería, Barra de veraplata, Paño rúnico, Tela vil, Mena de torio, Fragmento luminoso grande, Flor de plaga, Salviargenta de montaña, Escama de escórpido gruesa, Cuero de sable de hielo, E'ko de los Machacahielo, Fustamusgo, Mojo potente, Dragontina negra, Dragauro negro, Marra de Zul'Farrak, Cristal Arcano, Vista Eterna → grep contra la lista de nombres prohibidos («costura», «plata verdadera», «no-muerte», «brillante», «sable de escarcha», «Orbe Justo»).
-- [ ] Atemporal: ni «nueve», ni «diciembre», ni «esta semana», ni «hoy abren» → grep.
-- [ ] «WoW Forever», nunca «Classic» → grep.
-- [ ] La voz no cita fuentes (§R22): sin «según», sin nombres de creadores (TempOH, Frostakat, Atixus, Cengo, Ryan Geldun, Conquest Capped…) → grep.
-- [ ] Sin exploits ni de broma (saltar de capa, Blackmaw Hold); el tributo de La Masacre Norte NO es farmeo; sin «la mejor clase»; el tope de 5 entradas/h sin decir si es por personaje o por cuenta.
-- [ ] Una sola voz, el Profeta (`_REMY = set()`); etiquetas solo `[deadpan]` / `[short pause]`.
-- [ ] Sin chistes tontos; remates con dato.
-- [ ] Comentarios (§R18, §R46, §R50): ≥ 4 agradecimientos con remate, 2-3 críticas que ridiculizan la LÓGICA, ninguno usado antes (`fab.py yt repetidos wow_oro_60`), ≤ 10 días, tarjeta dentro del punto, sin «antes de seguir», ≤ 25 s, ninguno junto a Overgear, «todos se leen» solo en el cierre.
-- [ ] Overgear tras el 1.er punto fuerte (min ~4-5): enlace /9, CRONICAS10, nada contra comprar oro, texto atemporal.
-- [ ] Pedir suscripción; cuenta de palabras ~4 000 (≈ 24 min).
+- [x] Nombres oficiales es-MX (investigación v2 §5): Sastrería, Barra de veraplata, Paño rúnico, Tela vil, Mena de torio, Fragmento luminoso grande, Flor de plaga, Salviargenta de montaña, Escama de escórpido gruesa, Cuero de sable de hielo, E'ko de los Machacahielo, Fustamusgo, Mojo potente, Dragontina negra, Dragauro negro, Marra de Zul'Farrak, Cristal Arcano, Vista Eterna → grep contra la lista de nombres prohibidos («costura», «plata verdadera», «no-muerte», «brillante», «sable de escarcha», «Orbe Justo»).
+- [x] Atemporal: ni «nueve», ni «diciembre», ni «esta semana», ni «hoy abren» → grep.
+- [x] «WoW Forever», nunca «Classic» → grep.
+- [x] La voz no cita fuentes (§R22): sin «según», sin nombres de creadores (TempOH, Frostakat, Atixus, Cengo, Ryan Geldun, Conquest Capped…) → grep.
+- [x] Sin exploits ni de broma (saltar de capa, Blackmaw Hold); el tributo de La Masacre Norte NO es farmeo; sin «la mejor clase»; el tope de 5 entradas/h sin decir si es por personaje o por cuenta.
+- [x] Una sola voz, el Profeta (`_REMY = set()`); etiquetas solo `[deadpan]` / `[short pause]`.
+- [x] Sin chistes tontos; remates con dato.
+- [x] Comentarios (§R18, §R46, §R50): ≥ 4 agradecimientos con remate, 2-3 críticas que ridiculizan la LÓGICA, ninguno usado antes (`fab.py yt repetidos wow_oro_60`), ≤ 10 días, tarjeta dentro del punto, sin «antes de seguir», ≤ 25 s, ninguno junto a Overgear, «todos se leen» solo en el cierre.
+- [x] Overgear tras el 1.er punto fuerte (min ~4-5): enlace /9, CRONICAS10, nada contra comprar oro, texto atemporal.
+- [x] Pedir suscripción; cuenta de palabras ~4 000 (≈ 24 min).
 - [ ] `python nucleo/idioma_voz.py wow_oro_60` tras `seleccionar` (§R21).
 
 ## B. Tomas Atlas (paso 5) — R58 / R59 / R60 / U13-U21

@@ -531,6 +531,14 @@ FX = [
         ("Onyxia respira", -.1)], "cadena contra el aliento de Onyxia"),
     rot(("los frascos Naturales", -.3), "Frascos Naturales · +30 aguante", sello="T", dur=4.0),
     _clipW(1517.96, 1523.19, "scene-166", 0.5, "subasta_1: tapa la 179 (meme de caras)"),
+    # detectores del MASTER (8-dic): 119 = Masacre Norte en 4:3 con franjas; 124 = Tuercespina y congelada 2,5 s;
+    # 180 termina en el mapa 4:3 con franjas. Tramos nuevos de Meisio (mismos videos de fuentes.json).
+    dict(_clipW(1012.76, 1019.95, "_extra/peste_420", 0.0, "peste_2: bestia de la Peste (tapa la 119 en 4:3)"),
+         entra=0, sale=.35),   # hasta 1019.95: el barrido 119→120 dura ~0,4 s y asomaba la 119
+    dict(_clipW(1054.21, 1060.4, "_extra/peste_1100", 0.0, "peste_2: bosque de la Peste (tapa la 124 congelada)"),
+         entra=0, sale=0),
+    dict(_clipW(1530.6, 1535.25, "_extra/ungoro_700", 0.0, "subasta_1: Un'Goro (tapa el mapa 4:3 de la 180)"),
+         sale=0),
     mg(NATURAL, ("Se hacen con un Vial imbuido", -.3), ("Los materiales de elixires", -.3),
        [("Se hacen con un Vial imbuido", .1), ("con hierbas que solo existen", -.1), ("El problema", -.1),
         ("no es el frasco", -.1)], "forja del Frasco Natural"),

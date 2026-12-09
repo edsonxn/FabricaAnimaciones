@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.95,
+  "tipo": "video",
+  "texto": "Mil doscientos de oro. Eso cuesta, más o menos, correr a velocidad épica en World of Warcraft Forever:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.95,
+  "t1": 17.66,
+  "tipo": "video",
+  "texto": "mil por la equitación de oficial y unos doscientos por la montura. Y el miércoles nueve de diciembre abren tres bandas que también cobran:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.66,
+  "t1": 25.32,
+  "tipo": "video",
+  "texto": "frascos, pociones, comida, y una factura de reparación cada vez que tu grupo decide morir junto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.32,
+  "t1": 36.817,
+  "tipo": "video",
+  "texto": "Así que aquí van quince farmeos para el nivel sesenta, repartidos por el mapa: de las arenas de Silithus a las nieves de Cuna del Invierno y a las Tierras de la Peste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 36.817,
+  "t1": 43.157,
+  "tipo": "video",
+  "texto": "Y una advertencia honesta: casi todas las cifras de oro por hora vienen del juego original.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.157,
+  "t1": 50.303,
+  "tipo": "video",
+  "texto": "En Forever todavía nadie las ha medido bien, así que tómalas como brújula, no como promesa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.303,
+  "t1": 60.933,
+  "tipo": "video",
+  "texto": "Aunque hay una cosa que suena a mentira y no lo es: en esta versión, un alquimista puede convertir hierro en oro cada hora, no cada día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.933,
+  "t1": 69.78,
+  "tipo": "video",
+  "texto": "Ya llegaremos a eso. Y si eres paladín o brujo, enhorabuena: la equitación de oficial te sale gratis con tu misión de montura épica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.78,
+  "t1": 76.309,
+  "tipo": "video",
+  "texto": "Los demás, vayan sacando la pala. Empezamos donde el mapa de Kalimdor se acaba por abajo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.309,
+  "t1": 85.43,
+  "tipo": "video",
+  "texto": "en un desierto lleno de insectos, sectarios y gente que se viste igual por voluntad propia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.43,
+  "t1": 94.75,
+  "tipo": "video",
+  "texto": "Silithus está en el extremo sur de Kalimdor, al suroeste del cráter de Un'Goro y debajo de Feralas: un desierto amarillo con colmenas",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.75,
+  "t1": 102.484,
+  "tipo": "video",
+  "texto": "gigantes y campamentos del Crepúsculo por todas partes. Se llega volando al puesto de vuelo del norte de la zona,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.484,
+  "t1": 112.521,
+  "tipo": "video",
+  "texto": "y ahí mismo tienes vendedor y reparación, lo único amable en kilómetros. Farmeo número uno: los cultistas del Crepúsculo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.521,
+  "t1": 121.257,
+  "tipo": "video",
+  "texto": "Viven en campamentos repartidos por el desierto, y lo que llevan puesto es su peor problema y tu mejor negocio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.257,
+  "t1": 128.737,
+  "tipo": "video",
+  "texto": "Sueltan tela rúnica, y además la Túnica y la Capucha de cultista del Crepúsculo, que se venden directo al vendedor,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.737,
+  "t1": 135.703,
+  "tipo": "video",
+  "texto": "sin pelearte con nadie en la subasta. La ruta es sencilla: un campamento, luego el siguiente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 135.703,
+  "t1": 145.056,
+  "tipo": "video",
+  "texto": "y das la vuelta en círculo para que el primero ya haya reaparecido cuando regreses. En el juego original, a unas sesenta muertes por hora,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.056,
+  "t1": 153.718,
+  "tipo": "video",
+  "texto": "esto rondaba los seis de oro la hora contando lo que vendes. En esta versión, tómalo como una estimación con arena dentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.718,
+  "t1": 163.368,
+  "tipo": "video",
+  "texto": "Y ojo con el ajuste del primero de diciembre: los enemigos del mundo exterior pegan un veinte por ciento más fuerte. Los sectarios no ganaron fe,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.368,
+  "t1": 170.882,
+  "tipo": "video",
+  "texto": "ganaron daño. Farmeo número dos, en el mismo desierto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.882,
+  "t1": 180.104,
+  "tipo": "video",
+  "texto": "los campamentos de tela rúnica. Aquí no vienes por la ropa, vienes por la tela, y se nota en cada bolsa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.104,
+  "t1": 187.271,
+  "tipo": "video",
+  "texto": "En el primer campamento hay cuatro Vengadores y Maestros Crepusculares, de nivel cincuenta y ocho a sesenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 187.271,
+  "t1": 197.268,
+  "tipo": "video",
+  "texto": "Unos siete de cada diez sueltan tela rúnica. Y no muy lejos, el de los Flamatracadores Crepusculares: seis enemigos de nivel sesenta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.268,
+  "t1": 203.068,
+  "tipo": "video",
+  "texto": "la misma proporción de tela y casi tres de plata por muerte con lo que vendes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 203.068,
+  "t1": 215.05,
+  "tipo": "video",
+  "texto": "Los dos campamentos se hacen en círculo: limpias uno, cruzas al otro, y cuando vuelves ya están ahí otra vez, con la misma túnica y la misma mala suerte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.05,
+  "t1": 221.37,
+  "tipo": "video",
+  "texto": "Jorge Soler pidió una guía para farmearse la montura épica, y dijo que no estaría nada mal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 221.37,
+  "t1": 231.671,
+  "tipo": "video",
+  "texto": "Jorge, aquí está: mil doscientos de oro de grind, servidos en quince rutas. Gracias por pedirlo, Jorge, y por lo de buen video.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.671,
+  "t1": 237.93,
+  "tipo": "video",
+  "texto": "El canal ya cumplió; ahora el que tiene que farmear la tela rúnica eres tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 237.93,
+  "t1": 246.27,
+  "tipo": "video",
+  "texto": "Farmeo número tres, sin salir de Silithus: los escorpiones Pilapiedra, de nivel cincuenta y cuatro a cincuenta y ocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 246.27,
+  "t1": 254.037,
+  "tipo": "video",
+  "texto": "Esto ya es trabajo de desollador, con desuello de doscientos sesenta en adelante. Por hora, en el juego original,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 254.037,
+  "t1": 265.214,
+  "tipo": "video",
+  "texto": "salían unas treinta y seis Escamas pesadas de escórpido y unas veintisiete piezas de Cuero basto. Vendido todo, rondaba los nueve de oro la hora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 265.214,
+  "t1": 271.534,
+  "tipo": "video",
+  "texto": "La ruta se dibuja sola: los escorpiones andan por la arena abierta entre colmena y colmena,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 271.534,
+  "t1": 279.824,
+  "tipo": "video",
+  "texto": "así que das una vuelta larga desollando todo lo que se mueva con tenazas. Un detalle que se vio en la beta de Forever:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 279.824,
+  "t1": 287.791,
+  "tipo": "video",
+  "texto": "cada criatura se desuella una sola vez. Ni sacas dos pieles del mismo bicho, ni el bicho te lo agradece.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 287.791,
+  "t1": 297.011,
+  "tipo": "video",
+  "texto": "Cuando las bolsas se llenen, vuelves al norte de la zona, vendes, reparas y miras el mapa: lo que sigue está justo encima,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 297.011,
+  "t1": 307.01,
+  "tipo": "video",
+  "texto": "en un cráter lleno de dinosaurios. Y antes de bajar al cráter, algo que ningún mapa te enseña:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 307.01,
+  "t1": 314.719,
+  "tipo": "video",
+  "texto": "el oro que más rinde es el que no gastas en reparaciones. Para eso existe el patrocinador de hoy.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 314.719,
+  "t1": 324.52,
+  "tipo": "video",
+  "texto": "Este video lo patrocina Overgear, con su coaching para World of Warcraft Forever. Son sesiones individuales por horas, por voz o por texto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 324.52,
+  "t1": 333.105,
+  "tipo": "video",
+  "texto": "Y juegas tú con tu personaje todo el tiempo. Un coach mira tus talentos, tu rotación y tus propios errores,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 333.105,
+  "t1": 339.59,
+  "tipo": "video",
+  "texto": "con la versión del juego que está activa hoy. Porque las guías no siempre van al día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 339.59,
+  "t1": 350.27,
+  "tipo": "video",
+  "texto": "Una rama de talentos escrita antes del último ajuste ya puede estar desfasada. Y si todavía vas camino del sesenta, también te ayudan con eso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 350.27,
+  "t1": 361.035,
+  "tipo": "video",
+  "texto": "Y para las bandas del nueve de diciembre: resistencia al fuego para la Guarida de Onyxia, consumibles, y qué equipo previo a la banda vale la pena buscar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.035,
+  "t1": 366.665,
+  "tipo": "video",
+  "texto": "En un video de oro, esto cuenta doble: cada muerte en la banda es una reparación,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 366.665,
+  "t1": 375.387,
+  "tipo": "video",
+  "texto": "y llegar sabiendo qué mirar es oro que se queda en tu bolsa. Si reservas dos horas o más, ahorras un cinco por ciento,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 375.387,
+  "t1": 386.436,
+  "tipo": "video",
+  "texto": "con reembolso en cada pedido. Y lo que aprendes se queda contigo para la siguiente banda. El enlace está en la descripción, y hay un código para ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.436,
+  "t1": 395.274,
+  "tipo": "video",
+  "texto": "Usa el código CRONICAS10 y te llevas un diez por ciento de descuento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.274,
+  "t1": 402.654,
+  "tipo": "video",
+  "texto": "Farmeo número cuatro: el cráter de Un'Goro, justo al noreste de Silithus y al oeste de Tanaris.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 402.654,
+  "t1": 409.353,
+  "tipo": "video",
+  "texto": "Una selva hundida, con un volcán en medio y la fauna menos amable de Kalimdor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 409.353,
+  "t1": 417.863,
+  "tipo": "video",
+  "texto": "Aquí vienes por los demosaurios: élites de nivel cincuenta y cuatro a cincuenta y seis que patrullan el cráter como si el lugar fuera suyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 417.863,
+  "t1": 427.692,
+  "tipo": "video",
+  "texto": "Y la verdad, lo es. Con desuello de doscientos setenta sacas Cuero de demosaurio. En el juego original, unos treinta por hora,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 427.692,
+  "t1": 434.566,
+  "tipo": "video",
+  "texto": "que vendidos rondaban los cinco de oro. La ruta es un círculo grande alrededor del volcán:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 434.566,
+  "t1": 444.565,
+  "tipo": "video",
+  "texto": "los demosaurios caminan, tú los sigues, y cuando uno cae, lo desuellas antes de que aparezca su primo. Y no, no son fáciles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 444.565,
+  "t1": 455.699,
+  "tipo": "video",
+  "texto": "Son élites, pegan como carretas, y con el veinte por ciento extra de daño del mundo exterior, un descuido es una visita al ángel de los espíritus.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.699,
+  "t1": 461.389,
+  "tipo": "video",
+  "texto": "Para vender y reparar tienes el refugio del norte del cráter, pegado a la pared de roca,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 461.389,
+  "t1": 467.766,
+  "tipo": "video",
+  "texto": "y un vuelo para salir cuando las bolsas pidan clemencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 467.766,
+  "t1": 478.336,
+  "tipo": "video",
+  "texto": "Kaizerola nos contó que estuvo farmeando las tortugas de Mil Agujas para subir de nivel a su escórpido, que rinde, y que encima las desuella para sacarles más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 478.336,
+  "t1": 487.236,
+  "tipo": "video",
+  "texto": "Kaizerola, ese es exactamente el espíritu del sesenta: subir a la mascota y cobrarle el alquiler a la tortuga en el mismo viaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 487.236,
+  "t1": 495.852,
+  "tipo": "video",
+  "texto": "Gracias por compartirlo. Ahora toca subir por el oeste de Kalimdor. Siguiente parada: unas ruinas élficas en Feralas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 495.852,
+  "t1": 506.03,
+  "tipo": "video",
+  "texto": "donde los sátiros todavía creen que pagan renta. Feralas está en la costa oeste de Kalimdor, al norte de Silithus y al sur de Desolace:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 506.03,
+  "t1": 511.094,
+  "tipo": "video",
+  "texto": "bosque húmedo, árboles enormes, y en medio de todo, La Masacre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 511.094,
+  "t1": 523.01,
+  "tipo": "video",
+  "texto": "La Masacre son las ruinas de la antigua ciudad élfica de Eldre'Thalas, partida en tres alas: Este, Oeste y Norte. Y cada ala tiene su manera de llenarte o vaciarte la bolsa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 523.01,
+  "t1": 530.59,
+  "tipo": "video",
+  "texto": "Farmeo número cinco: La Masacre Este, para brujos. En el juego original, un brujo de nivel cincuenta y cinco a",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 530.59,
+  "t1": 537.171,
+  "tipo": "video",
+  "texto": "cincuenta y siete limpiaba solo a los sátiros y a los imps. Y la cifra es la más alta de toda la lista:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 537.171,
+  "t1": 546.746,
+  "tipo": "video",
+  "texto": "unas diecisiete Telas viles y más de doscientos telas rúnicas por hora, que rondaban los veintisiete de oro contando lo que vendes. Sí, veintisiete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 546.746,
+  "t1": 557.155,
+  "tipo": "video",
+  "texto": "Y no, eso no convierte al brujo en la mejor clase: es un caso de clase, cualquier clase con buen daño de área acelera, y en Forever nadie lo ha medido todavía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 557.155,
+  "t1": 565.105,
+  "tipo": "video",
+  "texto": "Para entrar, vuelas al puesto de tu facción en Feralas y caminas hasta las ruinas. Y recuerda que el tope es de cinco mazmorras por hora,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 565.105,
+  "t1": 573.73,
+  "tipo": "video",
+  "texto": "así que cada reinicio cuenta. Y para los que tienen cuatro amigos: La Masacre completa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 573.73,
+  "t1": 581.058,
+  "tipo": "video",
+  "texto": "en grupo de cinco. En el juego original era la mazmorra que más oro daba por hora, alrededor de doce.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 581.058,
+  "t1": 590.946,
+  "tipo": "video",
+  "texto": "Con el ajuste del primero de diciembre, Immol'thar y Tsu'zee vuelven a aparecer como deben. Se acabaron los jefes que se tomaban vacaciones después del reinicio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 590.946,
+  "t1": 599.616,
+  "tipo": "video",
+  "texto": "Eso sí: los enemigos de las mazmorras de nivel cincuenta en adelante ahora pegan un diez por ciento más. Más lento, más reparaciones,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 599.616,
+  "t1": 608.775,
+  "tipo": "video",
+  "texto": "menos oro por hora. La economía también tiene sentido del humor. Y si vas a La Masacre Norte por el tributo del Rey Gordok, pequeño adelanto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 608.775,
+  "t1": 615.43,
+  "tipo": "video",
+  "texto": "con eso no te compras la montura. Te compras una lección de humildad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 615.43,
+  "t1": 625.902,
+  "tipo": "video",
+  "texto": "Farmeo número seis, y este es nuevo de Forever: la misión semanal de La Masacre. Lo curioso es que no empieza en Feralas, sino al otro lado del mar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 625.902,
+  "t1": 634.073,
+  "tipo": "video",
+  "texto": "Te la da Pix Xizzix, en Bahía del Botín, el puerto goblin del extremo sur de la Vega de Tuercespina, ya en los Reinos del Este.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 634.073,
+  "t1": 643.175,
+  "tipo": "video",
+  "texto": "La ruta en el mapa: de Feralas vuelas a los Baldíos, bajas al puerto de Trinquete y tomas el barco que cruza el mar hasta Bahía del Botín.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 643.175,
+  "t1": 650.895,
+  "tipo": "video",
+  "texto": "Hablas con Pix, aceptas la misión y vuelves por el mismo camino. Sí, un viaje en barco para que te manden de regreso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 650.895,
+  "t1": 657.948,
+  "tipo": "video",
+  "texto": "Bienvenido a la logística goblin. La tarea: limpiar las tres alas de La Masacre en grupo de cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 657.948,
+  "t1": 668.178,
+  "tipo": "video",
+  "texto": "La recompensa es una Bolsa Undermine, que puede traer una Pepita de oro, una Gema de cuarzo enorme, un Collar de plata o un Anillo de oro. Todo eso se vende.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 668.178,
+  "t1": 674.713,
+  "tipo": "video",
+  "texto": "No hay cifra fija, pero es oro que llega una vez por semana sin quitarle nada a tu farmeo normal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 674.713,
+  "t1": 687.93,
+  "tipo": "video",
+  "texto": "Un aviso: las misiones de Pix que no termines se borran con el reinicio semanal. Si la aceptas y la dejas para luego, el reinicio se la lleva y Pix ni se despide.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.93,
+  "t1": 694.09,
+  "tipo": "video",
+  "texto": "Españoleitor T mil escribió para decir que cree que soy una IA, que siempre saco",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 694.09,
+  "t1": 701.595,
+  "tipo": "video",
+  "texto": "un comentario que no me gusta para burlarme, y luego pongo dos favorables para dar las gracias. Es una teoría seria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 701.595,
+  "t1": 710.069,
+  "tipo": "video",
+  "texto": "Tan seria que la escribió a media reproducción, justo al llegar a la parte que le molestaba, sin terminar el video.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 710.069,
+  "t1": 720.876,
+  "tipo": "video",
+  "texto": "Y aquí estás, Españoleitor, en el lugar exacto que describiste: el comentario elegido para la burla. Lo bueno de tu teoría es que se cumple sola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 720.876,
+  "t1": 727.736,
+  "tipo": "video",
+  "texto": "Para compensar, hoy van cinco agradecimientos y no dos. Si sigues contando con esa dedicación,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 727.736,
+  "t1": 735.857,
+  "tipo": "video",
+  "texto": "a lo mejor tu próximo párrafo ya es de felicitación. Volvemos a Kalimdor, pero arriba del todo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 735.857,
+  "t1": 743.614,
+  "tipo": "video",
+  "texto": "Cuna del Invierno, el norte nevado del continente, en la esquina noreste, justo encima de Frondavil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 743.614,
+  "t1": 755.019,
+  "tipo": "video",
+  "texto": "Se llega volando a Vista Eterna, el pueblo goblin en medio de la nieve, o caminando por el túnel de los furbolgs desde Frondavil, si te gusta caminar y que te miren raro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 755.019,
+  "t1": 763.019,
+  "tipo": "video",
+  "texto": "Farmeo número siete: los sables de escarcha y los osos Dientepiedra, de nivel cincuenta y seis a sesenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.019,
+  "t1": 772.244,
+  "tipo": "video",
+  "texto": "Esto es desuello de doscientos ochenta en adelante. Los sables dan Cuero de sable de escarcha, unos veintiuno por hora en el juego original,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 772.244,
+  "t1": 778.02,
+  "tipo": "video",
+  "texto": "más una treintena de Cuero basto. Vendido, rondaba los nueve de oro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 778.02,
+  "t1": 788.757,
+  "tipo": "video",
+  "texto": "Los osos dan Cuero de oso de guerra y bastante cuero basto. Algo menos: unos siete de oro la hora, más o menos, y sin medir en Forever.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 788.757,
+  "t1": 796.587,
+  "tipo": "video",
+  "texto": "La ruta: das una vuelta larga por los valles nevados alrededor de Vista Eterna, desollando lo que encuentres,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 796.587,
+  "t1": 802.804,
+  "tipo": "video",
+  "texto": "y vuelves al pueblo cada vez que se llenan las bolsas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 802.804,
+  "t1": 813.964,
+  "tipo": "video",
+  "texto": "Javi Carrillo es nivel cincuenta y se fue con saco de dormir y comida a desollar buitres y todo lo que pille, para ver cuánto oro saca de aquí al cincuenta y uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 813.964,
+  "t1": 823.964,
+  "tipo": "video",
+  "texto": "Porque después de la montura se quedó con trece de oro, y quiere la doble especialización. Javi: trece de oro contra una dual de cincuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 823.964,
+  "t1": 831.165,
+  "tipo": "video",
+  "texto": "Las matemáticas no mienten, pero sí duelen. Gracias por la suscripción, Javi. Cuando llegues aquí,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 831.165,
+  "t1": 840.97,
+  "tipo": "video",
+  "texto": "los sables de escarcha te esperan, y ellos no traen saco de dormir. Farmeo número ocho, en la misma nieve:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 840.97,
+  "t1": 850.244,
+  "tipo": "video",
+  "texto": "los furbolgs Nevada. Sueltan Aguardiente Nevada y E'ko Nevada, dos cosas que los grupos de banda suelen buscar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 850.244,
+  "t1": 858.464,
+  "tipo": "video",
+  "texto": "Hace unas semanas, en la subasta, el Aguardiente se pedía a poco menos de un oro y el E'ko a menos de medio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 858.464,
+  "t1": 866.738,
+  "tipo": "video",
+  "texto": "Con las bandas del nueve encima, mira el precio antes de vender. Los poblados de furbolgs están repartidos por la zona;",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 866.738,
+  "t1": 873.852,
+  "tipo": "video",
+  "texto": "la ruta es ir de uno a otro y volver a Vista Eterna a vender, como un cartero con garrote.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 873.852,
+  "t1": 885.132,
+  "tipo": "video",
+  "texto": "Farmeo número nueve, sin salir del pueblo: las profesiones. En Vista Eterna, Qia o Evie Whirlbrew venden el patrón de la Tela lunar;",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 885.132,
+  "t1": 891.846,
+  "tipo": "video",
+  "texto": "necesitas Costura doscientos treinta. Con dos Telas viles haces una Tela lunar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 891.846,
+  "t1": 902.93,
+  "tipo": "video",
+  "texto": "La espera entre una y otra era de cuatro días en el juego original; en Forever todavía no está confirmada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 902.93,
+  "t1": 908.91,
+  "tipo": "video",
+  "texto": "Y aquí viene lo que sonaba a mentira: los alquimistas pueden transmutar Hierro en Oro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 908.91,
+  "t1": 917.269,
+  "tipo": "video",
+  "texto": "y Mitril en Plata verdadera, cada hora. Antes era una vez al día, o cada dos días.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 917.269,
+  "t1": 927.069,
+  "tipo": "video",
+  "texto": "Que nadie se emocione de más: transmutar hierro en oro no te da monedas, te da barras. Pero si el hierro está barato y el oro caro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 927.069,
+  "t1": 934.816,
+  "tipo": "video",
+  "texto": "la diferencia es tuya, cada hora. La Arcanita, en cambio, sigue esperando casi dos días:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 934.816,
+  "t1": 940.772,
+  "tipo": "video",
+  "texto": "cuarenta y siete horas, con una Barra de torio y un Cristal Arcano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 940.772,
+  "t1": 952.09,
+  "tipo": "video",
+  "texto": "Y las ocho transmutaciones de esencias van cada veintitrés horas, con recetas que tienen Magnus Frostwake y Meilosh. Ahora cruzamos el mar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 952.09,
+  "t1": 960.788,
+  "tipo": "video",
+  "texto": "Las Tierras de la Peste del Este están en la esquina noreste de los Reinos del Este, por encima de las Tierras del Interior.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 960.788,
+  "t1": 970.218,
+  "tipo": "video",
+  "texto": "Desde Kalimdor tomas el barco o el zepelín de tu facción hacia los Reinos del Este, y luego vuelas hasta la Capilla de la Esperanza de la Luz,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 970.218,
+  "t1": 976.797,
+  "tipo": "video",
+  "texto": "donde se vende y se repara. Farmeo número diez: el campamento de Zul'Mashar,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 976.797,
+  "t1": 985.397,
+  "tipo": "video",
+  "texto": "un poblado trol al norte de la zona, con Cazasombras y Caníbales Fustamusgo de nivel cincuenta y siete a cincuenta y nueve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 985.397,
+  "t1": 994.477,
+  "tipo": "video",
+  "texto": "Son ocho enemigos, unos siete de cada diez sueltan tela rúnica, y cada muerte deja casi tres de plata con el vendedor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 994.477,
+  "t1": 1002.598,
+  "tipo": "video",
+  "texto": "Ocho trols, una vuelta, y otra vez. Y no te acerques todavía a la Mano de Tyr, al sureste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1002.598,
+  "t1": 1012.76,
+  "tipo": "video",
+  "texto": "Ese lugar tiene fama de punto de oro, y en un rato vas a ver por qué la fama no paga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1012.76,
+  "t1": 1019.439,
+  "tipo": "video",
+  "texto": "Farmeo número once: el cuero basto de esta zona, con desuello de doscientos setenta y cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1019.439,
+  "t1": 1025.967,
+  "tipo": "video",
+  "texto": "Bestias de nivel cincuenta y cinco a cincuenta y ocho que tengan cuatro patas y mal aliento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1025.967,
+  "t1": 1040.325,
+  "tipo": "video",
+  "texto": "En el juego original, aquí y en Silithus salían casi cincuenta Cueros bastos y unos tres Pellejos bastos por hora. Rondaba los trece de oro: el mejor desuello de toda la lista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1040.325,
+  "t1": 1046.945,
+  "tipo": "video",
+  "texto": "The Blumer nos dijo que, subiendo de nivel, ya hacía varios de estos métodos sin haber visto el video,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1046.945,
+  "t1": 1054.207,
+  "tipo": "video",
+  "texto": "y que va por buen camino. Pues eso tiene nombre, amigo: hacer lo correcto sin saberlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1054.207,
+  "t1": 1063.715,
+  "tipo": "video",
+  "texto": "Ahora que ya lo sabes, por lo menos nadie te puede acusar de tener suerte. Al norte de las Tierras de la Peste del Este está Stratholme,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1063.715,
+  "t1": 1072.462,
+  "tipo": "video",
+  "texto": "la ciudad que Arthas purgó. Hoy es mazmorra, y tiene dos mitades: el lado vivo y el lado muerto. Farmeo número doce:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1072.462,
+  "t1": 1080.069,
+  "tipo": "video",
+  "texto": "los Orbes rectos del lado vivo, en grupo de cinco, contra la Cruzada Escarlata de nivel cincuenta y siete a sesenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1080.069,
+  "t1": 1090.688,
+  "tipo": "video",
+  "texto": "En el juego original, una vuelta por hora daba algo más de un Orbe recto y unas diecisiete telas rúnicas. Unos cuatro de oro la hora. Modesto, pero con jefes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1090.688,
+  "t1": 1098.398,
+  "tipo": "video",
+  "texto": "Y aquí hay novedad del primero de diciembre: el botín de Jarien y Sothos ahora va al grupo. Antes se lo quedaba el que abría el cofre,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1098.398,
+  "t1": 1106.624,
+  "tipo": "video",
+  "texto": "que casualmente siempre era el pícaro. También se corrigieron Timmy y Ramstein, que no volvían a aparecer. Y recuerda el tope:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1106.624,
+  "t1": 1114.66,
+  "tipo": "video",
+  "texto": "cinco entradas por hora, que antes eran diez. Para llegar, sales de la Capilla, subes hacia el norte hasta las puertas de la ciudad,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1114.66,
+  "t1": 1122.93,
+  "tipo": "video",
+  "texto": "y para reparar, de vuelta a la Capilla. Stratholme no tiene herrero amable.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1122.93,
+  "t1": 1132.677,
+  "tipo": "video",
+  "texto": "Y en el lado muerto, el truco famoso del juego original: un paladín que junta montones de esqueletos y los derriba a todos a la vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1132.677,
+  "t1": 1140.817,
+  "tipo": "video",
+  "texto": "Por hora salían unos ciento sesenta telas rúnicas, además de Esencias de no-muerte e Icores de no-muerte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1140.817,
+  "t1": 1148.676,
+  "tipo": "video",
+  "texto": "Unos doce de oro la hora, más o menos. Antes de que los demás protesten: no es que el paladín sea la mejor clase.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1148.676,
+  "t1": 1157.538,
+  "tipo": "video",
+  "texto": "Es que tiene las herramientas para ese truco. Una clase con daño de área también acelera. Y nada de esto está medido en Forever,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1157.538,
+  "t1": 1167.93,
+  "tipo": "video",
+  "texto": "con el diez por ciento extra de daño en las mazmorras de nivel cincuenta en adelante. Pruébalo con calma y mira si tu reparación lo aguanta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1167.93,
+  "t1": 1175.317,
+  "tipo": "video",
+  "texto": "Las Tierras de la Peste del Oeste están justo al lado, entre Tirisfal y las Tierras de la Peste del Este: campos",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1175.317,
+  "t1": 1183.331,
+  "tipo": "video",
+  "texto": "podridos, granjas vacías, y al norte, Vega del Amparo. Farmeo número trece: en",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1183.331,
+  "t1": 1194.45,
+  "tipo": "video",
+  "texto": "Vega del Amparo trabajan los obreros de la Cruzada Escarlata, de nivel cincuenta y cinco a cincuenta y siete. Son trece, y están todos juntos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1194.45,
+  "t1": 1201.16,
+  "tipo": "video",
+  "texto": "Uno de cada tres suelta tela rúnica, y cada muerte deja unas tres de plata con el vendedor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1201.16,
+  "t1": 1211.058,
+  "tipo": "video",
+  "texto": "Lo bueno no es lo que suelta cada uno: es que están todos amontonados. La ruta es un recorrido por el pueblo, de taller en taller,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1211.058,
+  "t1": 1219.21,
+  "tipo": "video",
+  "texto": "y cuando terminas, el primero ya volvió a su puesto. Nadie les paga horas extra, pero ahí siguen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1219.21,
+  "t1": 1227.59,
+  "tipo": "video",
+  "texto": "Para vender y reparar, vuelves al campamento de tu facción en la zona o vuelas a una capital. Y con eso cerramos el norte:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1227.59,
+  "t1": 1236.918,
+  "tipo": "video",
+  "texto": "toca bajar hacia el fuego. Las Estepas Ardientes están en el centro de los Reinos del Este,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1236.918,
+  "t1": 1242.748,
+  "tipo": "video",
+  "texto": "al sur de la Montaña Roca Negra y al norte de las Montañas Crestagrana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1242.748,
+  "t1": 1251.846,
+  "tipo": "video",
+  "texto": "Ceniza, lava, y orcos de muy mal humor. Farmeo número catorce: los campamentos Roca Negra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1251.846,
+  "t1": 1262.807,
+  "tipo": "video",
+  "texto": "En el Altar de las Tormentas hay cinco brujos Roca Negra de nivel cincuenta y seis a cincuenta y siete; siete de cada diez sueltan tela rúnica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1262.807,
+  "t1": 1270.647,
+  "tipo": "video",
+  "texto": "En el Pilar de Ceniza hay soldados, matadores y brujos Roca Negra, de cincuenta y cinco a cincuenta y siete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-149",
+  "t0": 1270.647,
+  "t1": 1276.675,
+  "tipo": "video",
+  "texto": "La mitad suelta tela rúnica, y entre los dos campamentos haces tu círculo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-150",
+  "t0": 1276.675,
+  "t1": 1287.857,
+  "tipo": "video",
+  "texto": "Y de paso, los escorpiones Cola de fuego, de nivel cincuenta y dos a cincuenta y siete: unos nueve de oro la hora en el juego original, como los Pilapiedra de Silithus.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-151",
+  "t0": 1287.857,
+  "t1": 1297.93,
+  "tipo": "video",
+  "texto": "La misma receta de tela y escorpión que en el desierto, pero con el volcán de fondo y sin arena en las botas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-152",
+  "t0": 1297.93,
+  "t1": 1307.04,
+  "tipo": "video",
+  "texto": "Farmeo número quince: las mazmorras completas. Y la Montaña Roca Negra, justo al norte de las Estepas, tiene dos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-153",
+  "t0": 1307.04,
+  "t1": 1312.023,
+  "tipo": "video",
+  "texto": "la Cumbre de Roca Negra y las Profundidades de Roca Negra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-154",
+  "t0": 1312.023,
+  "t1": 1322.323,
+  "tipo": "video",
+  "texto": "En el juego original, la Cumbre daba unos nueve de oro por hora y las Profundidades unos seis. Stratholme rondaba los ocho, Scholomance los siete,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-155",
+  "t0": 1322.323,
+  "t1": 1331.458,
+  "tipo": "video",
+  "texto": "y La Masacre, arriba de todas, unos doce. Todas en grupo de cinco, y con el tope de cinco entradas por hora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-156",
+  "t0": 1331.458,
+  "t1": 1338.858,
+  "tipo": "video",
+  "texto": "Así que la mazmorra ideal no es la que más paga por vuelta, sino la que tu grupo termina sin morir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-158",
+  "t0": 1338.858,
+  "t1": 1345.658,
+  "tipo": "video",
+  "texto": "Y desde la montaña, el mapa se cierra: recorrimos Kalimdor de Silithus a Cuna del Invierno,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-159",
+  "t0": 1345.658,
+  "t1": 1354.87,
+  "tipo": "video",
+  "texto": "y los Reinos del Este de la Peste a las Estepas. Y ahora, lo que NO funciona.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-160",
+  "t0": 1354.87,
+  "t1": 1362.719,
+  "tipo": "video",
+  "texto": "Porque por cada farmeo bueno hay tres que suenan bien en el chat y luego pagan en calderilla. Primero, la Mano de Tyr.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-161",
+  "t0": 1362.719,
+  "t1": 1372.585,
+  "tipo": "video",
+  "texto": "Tiene fama de punto de oro, y en el juego original daba alrededor de un oro la hora con el vendedor. Un oro. Por hora. En grupo de cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-162",
+  "t0": 1372.585,
+  "t1": 1381.946,
+  "tipo": "video",
+  "texto": "Las fórmulas de encantamiento que tanto se mencionan caen una vez cada setenta y cinco horas, o cada ciento treinta. Si te sale una, enmárcala.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-163",
+  "t0": 1381.946,
+  "t1": 1389.906,
+  "tipo": "video",
+  "texto": "Segundo, el tributo del Rey Gordok en La Masacre Norte, solo por el tributo: menos de ocho de plata la hora en el juego original.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-164",
+  "t0": 1389.906,
+  "t1": 1399.741,
+  "tipo": "video",
+  "texto": "Eso no paga ni la reparación del tanque. Tercero, los elementales de Silithus: Esencia de aire y Aliento de viento por poco más de un oro la hora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-165",
+  "t0": 1399.741,
+  "t1": 1407.93,
+  "tipo": "video",
+  "texto": "Los Guerreros ciclónicos del centro de la zona, menos de uno. Pelear contra el viento, literalmente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-166",
+  "t0": 1407.93,
+  "t1": 1415.12,
+  "tipo": "video",
+  "texto": "Y cuarto, el Atriplex salvaje: hace poco se pedía a dos de plata en la subasta. Dos. De plata.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-167",
+  "t0": 1415.12,
+  "t1": 1423.865,
+  "tipo": "video",
+  "texto": "No la recojas ni por lástima. Y hablando de cosas que no funcionan: Sr Periss pasó por el último video y dejó su análisis completo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-168",
+  "t0": 1423.865,
+  "t1": 1430.542,
+  "tipo": "video",
+  "texto": "Dos palabras, vaya farmeos, y una risa. Gracias por la reseña, Sr Periss.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-169",
+  "t0": 1430.542,
+  "t1": 1440.518,
+  "tipo": "video",
+  "texto": "Es la única del canal que se lee más rápido que un farmeo de Atriplex salvaje, y rinde exactamente lo mismo. Rukiv, en cambio, sí vino con números.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-170",
+  "t0": 1440.518,
+  "t1": 1450.036,
+  "tipo": "video",
+  "texto": "Dice que nuestra cifra de pesca estaba inflada, y que él, con la maestría, saca hasta dieciséis cofres de mitril y diez peces hinchados por hora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-171",
+  "t0": 1450.036,
+  "t1": 1458.196,
+  "tipo": "video",
+  "texto": "Según sus cuentas, eso son entre catorce y veinte de oro la hora, entre vendedor y subasta. Rukiv, puede que tengas razón:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-172",
+  "t0": 1458.196,
+  "t1": 1465.37,
+  "tipo": "video",
+  "texto": "tú lo mediste con caña, y nosotros con optimismo. Así que la cifra buena es la tuya. Y aun así,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-173",
+  "t0": 1465.37,
+  "t1": 1476.711,
+  "tipo": "video",
+  "texto": "catorce de oro la hora sentado junto al agua le gana a la mitad de esta lista. Ironías del oficio. Y ahora, el oro que se gana sin salir de la ciudad:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-174",
+  "t0": 1476.711,
+  "t1": 1484.64,
+  "tipo": "video",
+  "texto": "vender lo que las bandas del nueve de diciembre van a pedir. Para la Guarida de Onyxia, todo lo que tenga resistencia al fuego:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-175",
+  "t0": 1484.64,
+  "t1": 1492.45,
+  "tipo": "video",
+  "texto": "el Frasco de resistencia cromática, veinticinco a todas las resistencias durante dos horas, y el Ascua Juju,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-176",
+  "t0": 1492.45,
+  "t1": 1501.09,
+  "tipo": "video",
+  "texto": "quince de fuego por diez minutos. Y la Poción de protección contra el fuego superior, que absorbe entre mil novecientos cincuenta y",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-177",
+  "t0": 1501.09,
+  "t1": 1508.496,
+  "tipo": "video",
+  "texto": "tres mil doscientos cincuenta de daño de fuego durante dos minutos. Onyxia respira, tú bebes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-178",
+  "t0": 1508.496,
+  "t1": 1517.965,
+  "tipo": "video",
+  "texto": "Para las Cavernas del Túmulo y la Cima Hyjal, los frascos Naturales: treinta de aguante extra y un pequeño bonus dentro de esas zonas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-179",
+  "t0": 1517.965,
+  "t1": 1523.194,
+  "tipo": "video",
+  "texto": "Se hacen con un Vial imbuido y con hierbas que solo existen en Forever.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-180",
+  "t0": 1523.194,
+  "t1": 1535.254,
+  "tipo": "video",
+  "texto": "El problema: todavía no se sabe dónde se aprenden las recetas de los frascos Naturales. Así que el negocio seguro no es el frasco, son sus ingredientes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-181",
+  "t0": 1535.254,
+  "t1": 1540.202,
+  "tipo": "video",
+  "texto": "Los materiales de elixires: hace unas tres semanas, en la subasta",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-182",
+  "t0": 1540.202,
+  "t1": 1546.583,
+  "tipo": "video",
+  "texto": "se pedía el Champiñón fantasma a menos de medio oro, y la Gromsanguina a un cuarto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-183",
+  "t0": 1546.583,
+  "t1": 1558.957,
+  "tipo": "video",
+  "texto": "Y la Carne de gusano de arena, de los Asediadores y los Trituradores deslizantes de Silithus, a un cuarto de oro. Si ya estás en el desierto, no la dejes en el suelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-184",
+  "t0": 1558.957,
+  "t1": 1564.577,
+  "tipo": "video",
+  "texto": "Ojo: esos precios son viejos, y eran lo que se pedía, no lo que se vendía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-185",
+  "t0": 1564.577,
+  "t1": 1572.894,
+  "tipo": "video",
+  "texto": "Antes del nueve, abre la subasta y míralo tú mismo. Y si algo escaso se dispara, recuerda que Mister Graphed,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-186",
+  "t0": 1572.894,
+  "t1": 1582.93,
+  "tipo": "video",
+  "texto": "en Puerto Pólvora de Riverglades, vende algunos materiales a precio fijo. Ese precio es el techo de lo que alguien te va a pagar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-187",
+  "t0": 1582.93,
+  "t1": 1590.44,
+  "tipo": "video",
+  "texto": "Hagamos la cuenta final. Equitación de oficial, mil de oro. Montura épica, unos doscientos. Total,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-188",
+  "t0": 1590.44,
+  "t1": 1599.625,
+  "tipo": "video",
+  "texto": "unos mil doscientos de oro para dejar de ser el más lento de la banda. Si eres Honorable con tu facción, hay un diez por ciento menos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-189",
+  "t0": 1599.625,
+  "t1": 1606.92,
+  "tipo": "video",
+  "texto": "unos novecientos por la equitación y unos ciento ochenta por la montura, según nuestras cuentas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-190",
+  "t0": 1606.92,
+  "t1": 1615.76,
+  "tipo": "video",
+  "texto": "Paladines y brujos, desde el ajuste del veinticinco de noviembre, reciben la equitación de oficial gratis con su misión de montura épica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-191",
+  "t0": 1615.76,
+  "t1": 1626.49,
+  "tipo": "video",
+  "texto": "Sí, otra vez ellos. Y no pienses en comprar monturas raciales para revenderlas: desde el diez de noviembre se ligan al recogerlas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-192",
+  "t0": 1626.49,
+  "t1": 1634.842,
+  "tipo": "video",
+  "texto": "Alexander Herrera es nivel treinta y ocho y lleva cuarenta y uno de oro, recogiendo todo lo que sueltan los enemigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-193",
+  "t0": 1634.842,
+  "t1": 1643.582,
+  "tipo": "video",
+  "texto": "Alexander, cuarenta y uno de oro a nivel treinta y ocho es un comienzo honrado. Te faltan unos mil ciento cincuenta y nueve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-194",
+  "t0": 1643.582,
+  "t1": 1650.561,
+  "tipo": "video",
+  "texto": "Pero ya tienes la ruta. Quince farmeos, dos continentes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-195",
+  "t0": 1650.561,
+  "t1": 1658.911,
+  "tipo": "video",
+  "texto": "un tope de cinco mazmorras por hora, y una montura épica esperando al final del camino. Todos los comentarios se leen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-196",
+  "t0": 1658.911,
+  "t1": 1668.401,
+  "tipo": "video",
+  "texto": "Cuéntame cuál de estos farmeos te rinde más en Forever, con tu cifra real, y la próxima vez la cifra buena puede ser la tuya, como la de Rukiv.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-197",
+  "t0": 1668.401,
+  "t1": 1677.341,
+  "tipo": "video",
+  "texto": "Si esta ruta te ahorra una tarde dando vueltas por el desierto, suscríbete y compártelo con tu hermandad antes de las bandas del nueve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-198",
+  "t0": 1677.341,
+  "t1": 1686.006,
+  "tipo": "video",
+  "texto": "Y si tu líder de banda pregunta por qué llegas sin pociones, mándale este mapa. O mejor, mándale la cuenta de las reparaciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-199",
+  "t0": 1686.006,
+  "t1": 1693.75,
+  "tipo": "video",
+  "texto": "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
+  "clip_s": 8
+ }
+]

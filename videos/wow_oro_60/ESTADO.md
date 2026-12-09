@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: cronicas_warcraft · **mié 9-dic-2026 09:00 CDMX (2026-12-09T15:00:00Z)** · Overgear campaña 3, integración 4: http://overgear.s.gy/CRONICAS/9 · CRONICAS10
 - estilo: secuencia_yt + KIT ATLAS 3D (≥ 50 % del tiempo en tomas de mapa, el usuario 5-dic) → docs: docs/estilo_secuencia_yt.md · docs/estilo_atlas3d.md (leer ENTERO antes de diseñar tomas) · copiar de `videos/wow_bandas_9dic/`
-- etapa: ✅ voz + tiempo (28:31) · lo pesado el mar 8 (5-dic, cuota semanal al 96 %: hoy SOLO lo ligero; lo pesado el mar 8 tras el reinicio de las 11:59 CDMX)
-- siguiente: mar 8: coordenadas Wowhead + diseño de las 12 tomas Atlas largas (bloques en el docstring de guion.py) → clips en segundo plano → efectos
+- etapa: ✅ MASTER (28:14) · ✅ SUBIDO nZTgQoTPs0w 8-dic 20:05, programado mié 9-dic 09:00 CDMX · anuncios ACTIVADOS + cuestionario guardado
+- siguiente: comprobar la casilla MID-ROLL en Studio (sale al terminar la versión SD) → `fab.py yt monetizado nZTgQoTPs0w`; tras publicar, medir retención de la pelea-gancho y de las tomas Atlas largas
 
 ## Sesiones
 - alias: «el video de Warcraft del 9 de diciembre», «oro al 60»
@@ -18,6 +18,8 @@
 - Rigor: casi todo el farmeo al 60 es del juego original SIN confirmar en Forever → la voz no da oro/hora como hecho de Forever; cifras solo «estimación» con fuente; confirmados: montura (equitación 1 000 g + ~200 g la épica, Method.gg 21-oct; paladín/brujo gratis, hotfix 25-nov), tope 5 mazmorras/h (20-nov), hotfix 1-dic (+10 % daño en mazmorras 50+, +20 % mundo; botín Jarien y Sothos al grupo).
 
 ## En curso (checkpoint)
+- ✅ 8-dic 20:05: detectores del MASTER con 3 fallas (119 Masacre Norte 4:3 con franjas, 124 Tuercespina congelada 2,5 s, 180 mapa 4:3) → tapadas con tramos nuevos de Meisio (`medios/_extra/peste_420`, `peste_1100`, `ungoro_700`) + `rehacer_tramos` + `final`; hoja de detectores limpia (solo los negros de Overgear y la pantalla final). SUBIDO y programado; anuncios activados.
+- ◐ 8-dic noche (2): roca_1a/b/c RENDERIZADAS; EFECTOS COMPLETOS 0-1693 s (186 efectos, 13 rótulos; MG nuevas `desmentido` y `balanza` en mg_wow; clips ajenos tapados 132/162/179/182/183/186/192/198; hoja FX_FINAL revisada). Sigue: audio (fx_voces, ambiente_por, sfx, mezcla) → chequeo → MASTER `fx --sin-montaje` → verificar.
 - ◐ 8-dic noche: strat_1a/b/c, oeste_1 y est_1 RENDERIZADAS y revisadas; roca_1 partida en 3 tomas (roca_1a volcán 1297,5-1307,16 · roca_1b mesa de mazmorras con torres de monedas -1338,96 · roca_1c el mapa se cierra en mundo_ruta -1352,5): chequeo 0 ERROR, cuadros revisados → render en curso (uno tras otro, logs en atlas/render/roca_1*.log). Sigue: hoja del render → efectos desde ~1060 s.
 - ◐ 8-dic ~17:25: ung_1, cuna_3 y peste_1 RENDERIZADAS (entran solas por _lista.json; quitados los 3 _clipW PROV; hoja 837-1013 OK). `reajustar` hecho (roca_1_4→roca_1_3 a mano en timeline_beats; scene-157 fuera porque su frase se borró; respaldo en scratchpad), VENTANAS/_clipW con segundos fijos movidos a la voz nueva. Bajando de nuevo 010/159/169/183 (quedaron cortos), con la misma url y desde. Falta: strat_1, oeste_1, est_1, roca_1, audio, MASTER.
 - ◐ 8-dic ~17:30: voz nueva lista (150/150, 1583 s de voz; video 1693,75 s); umbrales TAIL/CER de ung_1_3, peste_1_2/1_4, peste_2_1, nofun_2_2, subasta_1_1 subidos (frases completas; «Ascua Juju» → Whisper oye «Asco Ayuyu»: comprobar en la mezcla FINAL). `tiempo` OK: desde sil_2 todo −2,5 s. `atlas/tomas.py` ahora toma los bordes de `ESC` (timeline). Anclas de efectos arregladas (burla1_1, «unos tres Pellejos»); `fx --seco` OK (135 efectos). Chequeo Atlas 0 ERROR. Renderizando ung_1 → cuna_3 → peste_1. Falta: hoja del gancho, AVANCE con lo nuevo, resto de tomas y MASTER.
@@ -80,3 +82,9 @@ Referencia: `docs/referencia_plaguelands_itdCdQPT9ug.md` (P1-P19) · reglas: `do
 - roca_1a (1297,5-1307,16): sobre reinos_sur, encima del volcán; «FARMEO 15» con sello, estandarte Roca Negra del juego sube, la losa de las Estepas late con nova; ★ los dos mapas ORIGINALES de la Guía de mazmorras caen sobre el volcán, uno encima del otro («tiene dos»).
 - roca_1b (1307,16-1338,96): mesa oscura con los dos mapas de la Guía APILADOS EN DIAGONAL (Profundidades abajo a la izquierda, a .9; la Cumbre FLOTA a 3,0 arriba a la derecha); ★ torres de monedas que se apilan moneda a moneda (9/6/8/7/12); cinco íconos de clase en ARCO; ★ cinco flechas de oro entran por un rastrillo del juego que cae y cierra (tope 5/h); X roja y La Masacre se apaga; las otras 4 se encienden y caen cráneos del juego en «morir».
 - roca_1c (1338,96-1352,5): mundo_ruta; la cámara se aleja del volcán a los dos continentes; losas en RELEVO (≤ 3 arriba) Silithus → Un'Goro → Feralas → Baldíos → Cuna, luego Peste E/O → Estepas, con ruta de oro y su moneda cada una; ★ ruta punteada cruza el Mare Magnum y queda «15 FARMEOS».
+
+
+## Lecciones (8-dic)
+- El barrido entre clips del montaje dura ~0,4 s DESPUÉS del corte: una tapa que termina en seco en t1 deja asomar el clip viejo → alargarla hasta t1+0,5 con `sale=.35`.
+- Las tomas Atlas también son `video` en el ORDEN: una tapa `_clipW` larga las esconde → cortarla antes del inicio de la toma (peste_1100 se comía strat_1a).
+- `medios/_respaldo/` son copias idénticas, no alternativas; para tapar, bajar tramos nuevos del mismo video de `fuentes.json`.

@@ -4,6 +4,57 @@ Pedido del usuario (3-dic-2026): «documenta lo necesario para que los videos as
 calidad». Aquí va SOLO lo que ahorra tiempo o dinero medido en un video real; nada de esto baja una regla de calidad.
 Caso medido: `videos/wow_bandas_9dic/` (Crónicas de Warcraft, 29 min, 202 beats, 248 efectos, 37 rótulos, 15 tomas 3D).
 
+## 0. CARRILES: qué corre a la vez (9-dic-2026, balance de `wow_oro_60`)
+
+Pregunta del usuario (9-dic): «¿se puede paralelizar procesos para agilizar la creación sin perder calidad?». Sí, pero solo
+lo que no pelea por el mismo recurso. **El límite duro es la RTX 4060 de 8 GB: UNA cosa de GPU a la vez** (Whisper de
+`seleccionar`/`idioma_voz`/`chequeo`/`verificar`, voz local, render de tomas Atlas). `turno.py` ya pone en fila lo de Whisper.
+En oro_60 lo que más tiempo se comió NO fue la falta de paralelo: fue el RETRABAJO (v1 rehecho entero, 3 datos corregidos el
+día de salida, 67 de 186 clips vetados). Paralelizar no arregla eso; RGC §R61 20-25 sí.
+
+**Los 5 carriles**
+
+| Carril | Qué corre ahí | Regla |
+|---|---|---|
+| **GPU** | tomas Atlas (sesión vinculada), Whisper, voz local | una a la vez; nunca voz Chatterbox + render |
+| **CPU / red** | `beats`, `busquedas`, `bajar -j 4`, `medios`, `texto_clips`, `fx --seco`, hojas, `_promesas.py`, `musica`/`sfx`/`ambiente`/`mezcla`, `video_paralelo --n 4` | en segundo plano con log, sin vigilar (§R56); `FAB_HILOS` si hay otro proceso pesado |
+| **API** | voz ElevenLabs, SFX, Flow (miniatura) | no usa la GPU: puede ir mientras la GPU trabaja |
+| **Hilo director (Claude)** | guion, efectos, MG nuevos, revisar hojas, `promesas.md`, publicación | nunca espera a la máquina: escribe lo siguiente mientras corre |
+| **Usuario** | visto bueno por Rayo (toma de prueba, avances, MASTER) | se le manda en tandas y se sigue trabajando mientras contesta |
+
+**Orden por fases (lo que va en paralelo dentro de cada una)**
+
+1. **Investigación → guion** (hilo, Opus). Aquí no se paraleliza nada: el guion manda sobre todo lo demás. Sale con la tabla
+   de nombres es-MX, la **unidad de cada cifra** y el «Lo suelta / Pescado en» de cada objeto (§R61-20/21). Lo que se
+   ahorra aquí se paga triple después.
+2. **Voz (API) ∥ diseño del gancho.** Mientras ElevenLabs genera, la sesión de tomas diseña la toma del GANCHO (la mejor
+   pieza: pelea de farmeo, §R57). No depende de los segundos exactos; se ajusta tras `tiempo`. Luego `seleccionar` →
+   `idioma_voz` → `tiempo` (GPU, en fila).
+3. **Tras `tiempo`, tres carriles a la vez:**
+   - **GPU:** render de la toma del gancho → se **mide el ritmo** (segundos de Atlas por hora, dirigir + chequeo + render)
+     → con eso se fija la lista de tomas que caben antes de la fecha (≤ 30 %, cargadas al inicio, §R64) → el resto de franjas
+     se diseña en 2D DESDE YA, no el día de salida (§R61-24).
+   - **CPU/red:** `beats` → `busquedas` (primero tramos FIJOS comprobados con yt-dlp, cada beat con la ZONA de su frase,
+     §R61-22) → `bajar -j 4` → `medios` → `texto_clips`.
+   - **Hilo:** `efectos.py` base + los ≥ 3 MG nuevos (con las cifras exactas de la voz) + `promesas.md` (sale del guion:
+     copiar `videos/wow_bandas_9dic/_promesas.py` y `--md`).
+   - **Usuario:** visto bueno de la toma de prueba por Rayo (§R54).
+4. **Revisión de clips por ZONA ∥ siguientes tomas Atlas.** El hilo mira las hojas de `medios` (o UN subagente Opus si son
+   > 10 hojas) mientras la GPU renderiza; lo vetado se re-baja de inmediato (`bajar … --rehacer -j 4`).
+5. **Efectos completos ∥ audio ∥ Atlas.** Hilo (o 1 subagente/sesión para una parte) escribe efectos; CPU corre `fx --seco`,
+   `FAB_FX_FINAL=1 fx hoja`, `_promesas.py` (hojas), `musica`/`sfx`/`ambiente`/`mezcla`; la GPU sigue con las tomas.
+6. **MASTER.** Con TODAS las tomas listas: `chequeo` (0 ⛔) → `fx --sin-montaje` → `video_paralelo --n 4` → `final` →
+   `verificar` (+ `citas_audio.mp3` si la voz manda escuchar). **Mientras renderiza:** `youtube.json`, capítulos, miniatura
+   en Flow, comentario fijado; y nadie abre el MASTER en VLC hasta que `final` termine (§R61-25).
+7. **Subir + programar + monetizar** (§R43, §R07): `yt subir` ya no sube sin promesas (`candados_entrega.py`).
+
+**Lo que NO se paraleliza (medido)**
+- Dos cosas de GPU a la vez, ni voz Chatterbox con render.
+- Más de 1-2 sesiones vinculadas o enjambres de subagentes: el consumo diario subió ×4,5 (4-dic, §R52).
+- Sonnet para «ir más rápido»: hundió la investigación y las tomas de oro_60 v1 (§R56). Todo en Opus.
+- Nada que dependa de un dato sin comprobar: un clip o una toma hechos sobre una frase que luego cambia = retrabajo
+  (36 de plata, Azshara, Sables de hielo en oro_60).
+
 ## 1. Dónde se va el tiempo (medido)
 
 | Paso | Tiempo | Quién trabaja | Nota |
@@ -211,9 +262,10 @@ subagentes, no que se salten.
 |---|---|---|---|---|---|---|---|
 | 3-dic-2026 | wow_bandas_9dic | 29 min | 248 | 70 s | 39 min (4 a la vez, 9 piezas a mano) | 8 min (+3 min de espera en `turno.py` por Whisper de otra sesión) | 1.er intento sin límite de hilos: 26 min perdidos a ~9 cuadros/s; con `FAB_HILOS`: 4 tramos sanos 33 min, Overgear (435-580 s) partido en 4 piezas; otra sesión con OCR -j 4 y un render 3D a la vez |
 | 4-dic-2026 | wow_bandas_9dic (arreglos tras revisar-master) | 29 min | 9 arreglos | 2 min + mezcla 4 min | **198 s redibujados en ~9 min** con `rehacer_tramos.py` (8 rangos a 4 a la vez = 5,9 min + 1 rango de 22 s = 2,1 min) en vez de 33 min | `final` 4 min; `verificar` > 1,5 h por compartir la GPU con otro Whisper large-v3 (subida lanzada en paralelo) | 1.er empalme falló por el corte 17 ms tarde (arreglado); borde del mapa del intro rehecho desde su arranque |
+| 9-dic-2026 | wow_oro_60 v2 | 26:47 | 283 | — | `video_paralelo --n 4` (cadena en segundo plano) | `final` falló 1 vez por VLC (arreglado) | rehecho entero en ~13 h (guion 8-dic 23:10 → subido 9-dic 11:23); Atlas planeado ≥ 50 %, salió 9 % (3 tomas); director + 1 sesión de tomas con avisos por archivo |
 
 ## 4-dic-2026 · RGC §R54
-- Subagentes con `model` según la tarea (Sonnet para clips, hojas mecánicas, registro y Studio; Haiku para lo trivial; Opus para guion, 3D, código e identidad).
+- ~~Subagentes con `model` según la tarea (Sonnet para clips, hojas mecánicas, registro y Studio; Haiku para lo trivial; Opus para guion, 3D, código e identidad).~~ **Sustituido el 8-dic (§R56): TODO subagente en Opus, Sonnet prohibido.**
 - Kit Atlas: una toma 3D de prueba aprobada antes de hacer las demás.
 - `plan_frases` → `asignar_clips` → `bajar -j 4` en segundo plano en cuanto sale `tiempo`; el hilo escribe efectos mientras tanto.
 - Conectores de investigación (vidIQ, Nexlev, Gmail, Drive, Calendar) apagados en las sesiones de producción.

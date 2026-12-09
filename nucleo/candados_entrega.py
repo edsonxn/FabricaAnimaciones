@@ -32,7 +32,8 @@ def promesas(carpeta):
     faltas = []
     md = os.path.join(carpeta, "promesas.md")
     if not os.path.exists(md):
-        faltas.append("falta promesas.md (§R33): cada frase que describe algo que se debe VER, con su segundo y cómo se ve")
+        faltas.append("falta promesas.md (§R33): cada frase que describe algo que se debe VER, con su segundo y cómo se ve. "
+                      "Lo arma `videos/wow_bandas_9dic/_promesas.py` (cópialo al video; ~4 min de CPU, corre en paralelo)")
     elif not glob.glob(os.path.join(carpeta, "previews", "promesas_*.jpg")):
         faltas.append("promesas.md sin hoja: falta previews/promesas_NN.jpg con el cuadro real de cada promesa (§R33)")
     return faltas

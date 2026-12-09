@@ -171,5 +171,10 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   `/api/v2/carrusel/salir`) o sin latido 45 s (vigía de 15 s en el panel) se devuelve el modo que tenía; si él ya lo tenía
   en silencio, no se toca. Probado el 9-dic: todo → silencio → aviso guardado → todo. Límite: Puente TV no deja quitar
   «urgentes en la esquinita» por `/modo`; un URGENTE que llegue directo a la tele (CNB) aún sale en la esquina.
+- **En la tele (9-dic, corregido tras verlo):** (1) el WebView da innerWidth 1920 al arrancar y luego 960 sin «resize»:
+  la escena salía al doble, cortada en la esquina → `escalar()` mide `clientWidth`/`visualViewport` y re-mide cada 1 s
+  (el latido guarda `pantalla` = «escW x escH x innerW x innerH x dpr»; en la tele: 960x540x960x540x2). (2) La voz por
+  WebAudio (`createMediaElementSource`) se quebraba como la del Profeta el 2-dic → suena por `<audio>` normal y WebAudio
+  solo decodifica una copia para la envolvente del orbe; en la tele se dibuja a ~24 cuadros y el fondo a media resolución.
 - **Instalar apps de la casa sin ADB (9-dic):** Puente TV 1.261209.1437 acepta `POST /actualizar?otra=1` con el APK de
   otra app; Android pide «Instalar» en la tele una vez. (ADB inalámbrico estaba «offline»: la tele olvidó la llave.)

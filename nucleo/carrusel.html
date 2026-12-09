@@ -259,12 +259,25 @@ const dichos = JSON.parse(localStorage.getItem("carrusel_dichos") || "{}");
 const previo = JSON.parse(localStorage.getItem("carrusel_prev") || "{}");
 
 // ====================================================================== escala 1920x1080 → pantalla
-function escalar() {
-  const s = Math.min(innerWidth / 1920, innerHeight / 1080);
-  const e = $("#escena");
-  e.style.transform = `translate(${(innerWidth - 1920 * s) / 2}px, ${(innerHeight - 1080 * s) / 2}px) scale(${s})`;
+// 9-dic: en la tele (WebView de Android TV) innerWidth vale 1920 al arrancar y luego la ventana real (960 CSS px a doble
+// densidad) sin avisar con "resize": la escena se quedaba al doble, cortada en la esquina. Se mide el documento y se
+// vuelve a medir cada segundo.
+let escW = 0, escH = 0;
+function ventana() {
+  const d = document.documentElement, v = window.visualViewport;
+  const w = Math.min(d.clientWidth || innerWidth, innerWidth || 1e9, v ? v.width : 1e9);
+  const h = Math.min(d.clientHeight || innerHeight, innerHeight || 1e9, v ? v.height : 1e9);
+  return [w, h];
 }
-addEventListener("resize", escalar); escalar();
+function escalar() {
+  const [w, h] = ventana();
+  if (!w || !h || (w === escW && h === escH)) return;
+  escW = w; escH = h;
+  const s = Math.min(w / 1920, h / 1080);
+  $("#escena").style.transform = `translate(${(w - 1920 * s) / 2}px, ${(h - 1080 * s) / 2}px) scale(${s})`;
+}
+addEventListener("resize", escalar); addEventListener("load", escalar); escalar();
+setInterval(escalar, 1000);
 
 // ====================================================================== reloj
 const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
@@ -371,7 +384,9 @@ let acentoRGB = [255, 181, 71], acentoObj = [255, 181, 71];
 const parts = Array.from({ length: 70 }, () => ({ x: Math.random(), y: Math.random(), z: .2 + Math.random() * .8, a: Math.random() * 6.28 }));
 function hex2rgb(h) { const n = parseInt(h.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
 function fondo(t) {
-  const w = FC.width = innerWidth, h = FC.height = innerHeight;
+  const [vw, vh] = ventana(), q = TELE ? .5 : 1;          // en la tele el fondo va a media resolución (es difuso)
+  const w = Math.round(vw * q), h = Math.round(vh * q);
+  if (FC.width !== w || FC.height !== h) { FC.width = w; FC.height = h; }
   for (let i = 0; i < 3; i++) acentoRGB[i] += (acentoObj[i] - acentoRGB[i]) * .03;
   const [r, g, b] = acentoRGB.map(Math.round);
   fx.fillStyle = "#000"; fx.fillRect(0, 0, w, h);
@@ -397,7 +412,7 @@ function orbe(cv, t, grande) {
   const c = cv.getContext("2d"), W = cv.width, R = W * (grande ? .2 : .19);
   c.clearRect(0, 0, W, W);
   let nivel = 0;
-  if (hablando && analizador) { analizador.getByteFrequencyData(fft); for (let i = 2; i < 40; i++) nivel += fft[i]; nivel /= 38 * 255; }
+  if (hablando && vozActual && vozEnv) { const i = Math.floor(vozActual.currentTime * 30); nivel = vozEnv[Math.min(i, vozEnv.length - 1)] || 0; }
   const base = hablando ? .25 + nivel * 1.4 : .12 + .05 * Math.sin(t / 900);
   const g = c.createRadialGradient(W / 2, W / 2, R * .2, W / 2, W / 2, R * (1.6 + base));
   g.addColorStop(0, `rgba(205,185,255,${.55 + base * .4})`); g.addColorStop(.45, `rgba(124,92,255,${.25 + base * .3})`); g.addColorStop(1, "rgba(60,30,160,0)");
@@ -405,7 +420,7 @@ function orbe(cv, t, grande) {
   c.strokeStyle = `rgba(230,220,255,${.5 + base * .5})`; c.lineWidth = grande ? 4 : 2.2;
   c.beginPath();
   for (let i = 0; i <= 96; i++) {
-    const a = i / 96 * 6.283, k = hablando ? fft[(i * 3) % 64] / 255 : 0;
+    const a = i / 96 * 6.283, k = hablando ? nivel * (.55 + .45 * Math.sin(a * 7 + t / 120)) : 0;
     const rr = R * (1 + .08 * Math.sin(a * 5 + t / 400) * (.3 + base) + k * .5);
     const x = W / 2 + Math.cos(a) * rr, y = W / 2 + Math.sin(a) * rr;
     i ? c.lineTo(x, y) : c.moveTo(x, y);
@@ -413,7 +428,10 @@ function orbe(cv, t, grande) {
   c.closePath(); c.stroke();
   c.fillStyle = "rgba(255,255,255,.9)"; c.beginPath(); c.arc(W / 2, W / 2, R * (.18 + base * .2), 0, 6.28); c.fill();
 }
+let ultimoCuadro = 0;
 function bucle(t) {
+  if (TELE && t - ultimoCuadro < 41) { requestAnimationFrame(bucle); return; }
+  ultimoCuadro = t;
   fondo(t);
   orbe(orbes[0], t, false);
   if ($("#resumen").classList.contains("on")) orbe(orbes[1], t, true);
@@ -460,7 +478,7 @@ function estadoArmar() {
 // ====================================================================== datos
 async function cargar() {
   try {
-    const r = await fetch("/api/v2/carrusel" + (TELE ? "?tele=1&visible=" + (document.hidden ? 0 : 1) : ""), { cache: "no-store" });
+    const r = await fetch("/api/v2/carrusel" + (TELE ? "?tele=1&visible=" + (document.hidden ? 0 : 1) + "&p=" + encodeURIComponent([escW, escH, innerWidth, innerHeight, devicePixelRatio].join("x")) : ""), { cache: "no-store" });
     const d = await r.json();
     const primera = !D;
     detectarNovedades(D, d);
@@ -690,15 +708,41 @@ function narrar(g) {
   if ((nGiro - 1) % c.voz_cada !== 0) return;
   decir(g.vk, g.voz, () => { dichos[g.id] = g.vk; localStorage.setItem("carrusel_dichos", JSON.stringify(dichos)); }, false);
 }
-function decir(vk, texto, alTerminar, enResumen) {
-  const ac = audio(); if (!ac) return;
+// 9-dic: igual que el Profeta el 2-dic: si la voz pasa por WebAudio (createMediaElementSource) la tele la deja
+// temblorosa y quebrada. Ahora suena por un <audio> normal y WebAudio solo DECODIFICA una copia para sacar la
+// envolvente (30 valores por segundo) que mueve el orbe.
+let vozEnv = null, vozN = 0;
+async function decir(vk, texto, alTerminar, enResumen) {
+  const ac = audio();
   if (vozActual) { vozActual.pause(); vozActual = null; }
-  const a = new Audio("/api/v2/carrusel/voz?h=" + encodeURIComponent(vk));
-  a.crossOrigin = "anonymous";
-  let fuente = null;
-  try { fuente = ac.createMediaElementSource(a); fuente.connect(analizador); } catch (e) { }
-  vozActual = a;
+  const n = ++vozN;
   const subt = enResumen ? $("#resumen .txt") : $("#subt");
+  const fin = ok => {
+    if (n !== vozN) return;
+    hablando = false; vozEnv = null; musicaNivel(); subt.classList.remove("on"); vozActual = null;
+    if (ok && alTerminar) alTerminar();
+    if (enResumen) setTimeout(cerrarResumen, 1800);
+  };
+  let bytes;
+  try {
+    const r = await fetch("/api/v2/carrusel/voz?h=" + encodeURIComponent(vk), { cache: "no-store" });
+    topeVoz = r.status === 429; if (topeVoz) estadoArmar();
+    if (r.status !== 200) return fin(false);
+    bytes = await r.arrayBuffer();
+  } catch (e) { return fin(false); }
+  if (n !== vozN) return;
+  vozEnv = null;
+  if (ac) ac.decodeAudioData(bytes.slice(0), b => {
+    const d = b.getChannelData(0), paso = Math.floor(b.sampleRate / 30), out = new Float32Array(Math.ceil(d.length / paso));
+    let max = 1e-4;
+    for (let i = 0; i < out.length; i++) { let q = 0; const a0 = i * paso, a1 = Math.min(d.length, a0 + paso); for (let j = a0; j < a1; j += 4) q += d[j] * d[j]; out[i] = Math.sqrt(q / ((a1 - a0) / 4 || 1)); if (out[i] > max) max = out[i]; }
+    for (let i = 0; i < out.length; i++) out[i] = Math.min(1, out[i] / max * .75);
+    if (n === vozN) vozEnv = out;
+  }, () => { });
+  const a = new Audio(URL.createObjectURL(new Blob([bytes], { type: "audio/mpeg" })));
+  a.preload = "auto";
+  a.volume = 1;
+  vozActual = a;
   const palabras = texto.split(/\s+/);
   subt.innerHTML = palabras.map(w => `<span class="w">${esc(w)} </span>`).join("");
   a.addEventListener("loadedmetadata", () => {
@@ -710,19 +754,11 @@ function decir(vk, texto, alTerminar, enResumen) {
   });
   a.addEventListener("timeupdate", () => {
     if (!a.duration) return;
-    const n = Math.floor(a.currentTime / a.duration * palabras.length * 1.04);
-    subt.querySelectorAll(".w").forEach((w, i) => w.classList.toggle("d", i <= n));
+    const k = Math.floor(a.currentTime / a.duration * palabras.length * 1.04);
+    subt.querySelectorAll(".w").forEach((w, i) => w.classList.toggle("d", i <= k));
   });
-  const fin = ok => {
-    hablando = false; musicaNivel(); subt.classList.remove("on"); vozActual = null;
-    if (ok && alTerminar) alTerminar();
-    if (enResumen) setTimeout(cerrarResumen, 1800);
-  };
-  a.addEventListener("ended", () => fin(true));
-  a.addEventListener("error", () => {
-    fetch("/api/v2/carrusel/voz?h=" + encodeURIComponent(vk)).then(r => { topeVoz = r.status === 429; estadoArmar(); }).catch(() => { });
-    fin(false);
-  });
+  a.addEventListener("ended", () => { URL.revokeObjectURL(a.src); fin(true); });
+  a.addEventListener("error", () => fin(false));
   a.play().catch(() => fin(false));
 }
 function resumen() {

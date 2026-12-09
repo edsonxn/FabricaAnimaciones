@@ -161,8 +161,8 @@ def _tele():
     return tele
 
 
-def latir(visible=True):
-    d = {"t": time.time(), "visible": bool(visible)}
+def latir(visible=True, pantalla=""):
+    d = {"t": time.time(), "visible": bool(visible), "pantalla": pantalla[:80]}
     _escribir(LATIDO, d)
     threading.Thread(target=_asegurar_silencio, daemon=True).start()
 
@@ -755,7 +755,7 @@ def get(h, ruta, arg, V2):
         return h._enviar(200, open(HTML, "rb").read(), "text/html; charset=utf-8", cache="no-cache")
     if ruta == "/api/v2/carrusel":
         if arg("tele") == "1":
-            latir(arg("visible", "1") == "1")
+            latir(arg("visible", "1") == "1", arg("p", ""))
         return js(datos(V2))
     if ruta == "/api/v2/carrusel/config":
         if arg("set"):

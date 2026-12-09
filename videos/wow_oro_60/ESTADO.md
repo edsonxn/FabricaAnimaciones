@@ -3,7 +3,7 @@
 - canal: cronicas_warcraft · **mié 9-dic-2026 12:00 CDMX (2026-12-09T18:00:00Z)** · Overgear campaña 3, integración 4: http://overgear.s.gy/CRONICAS/9 · CRONICAS10
 - estilo: secuencia_yt v2 + Kit Atlas SOLO de gancho (at_gancho, at_regla, at_p15 = 139 s = 9 %, RGC §R64; el usuario 9-dic: quitar tomas para salir a las 12:00) → docs/estilo_secuencia_yt.md · docs/estilo_atlas3d.md
 - etapa: ✅ MASTER v2 (26:47 + pantalla final) · ✅ SUBIDO **R6p4eFZNHig** 9-dic 11:23, programado 12:00 CDMX · anuncios ACTIVADOS + cuestionario enviado (Violencia 1.ª) · el viejo nZTgQoTPs0w sigue privado sin fecha
-- siguiente: marcar mid-roll cuando termine la versión SD → `fab.py yt monetizado R6p4eFZNHig`. Tras publicar: medir retención del gancho Atlas y del N.º 14 (clips nuevos); at_p14 en Atlas NO se hizo (no llegó a las 11:15)
+- siguiente: ✅ monetización completa (anuncios «Comprobando» + mid-roll marcado, `yt monetizado` hecho 9-dic 11:45). Tras publicar: medir retención del gancho Atlas y del N.º 14 (clips nuevos); at_p14 en Atlas NO se hizo (no llegó a las 11:15)
 
 ## Sesiones
 - alias: «el video de Warcraft del 9 de diciembre», «oro al 60»

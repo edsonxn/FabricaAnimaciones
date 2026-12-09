@@ -25,6 +25,7 @@
   python fab.py <video> limpiar [--previews]    borra segmentos/ del render (y previews/ con --previews) al aprobar el video
   python fab.py limpiar --publicados [--borrar] libera disco: videos y mezclas .wav de los ya públicos en YouTube (conserva proyecto y voz)
   python fab.py envivo [canal] [--tema "…"] [--modelo sonnet|haiku] [--abrir]  DIRECTO generado en tiempo real: pantalla :8790/ + ventanita /control
+  python fab.py asistente [--sin-tele] [--mic "WO Mic"] [--sin-mic]  EL PROFETA: asistente de voz en la tele (:8796/ + /control; docs/asistente_voz.md)
   python fab.py panel [--puerto 8765] [--abrir] panel web con el avance de todos los proyectos (nucleo/panel.py)
   python fab.py panel --remoto [--tunel cloudflared] [estado|parar]  el lienzo desde el celular: puerta con clave + túnel (imprime el enlace)
   python fab.py estudio [--puerto 8790] [--abrir]  ESTUDIO: interfaz sencilla (comercial) para videos de 60 s (estudio/servidor.py)
@@ -276,9 +277,32 @@ def main():
     if a[0] == "tele":                # el Google TV de la casa: avisos, avances, montajes, tablero y preguntas con botones (docs/tele.md)
         env = dict(os.environ, PYTHONIOENCODING="utf-8", FAB_CWD=os.getcwd())   # rutas relativas de otro proyecto
         sys.exit(subprocess.run([sys.executable, os.path.join(NUCLEO, "tele.py"), *a[1:]], cwd=RAIZ, env=env).returncode)
+    if a[0] == "carrusel":            # el carrusel de la tele: avance de sesiones, fila, videos y el Profeta narrando (nucleo/carrusel.py)
+        env = dict(os.environ, PYTHONIOENCODING="utf-8")
+        sys.exit(subprocess.run([sys.executable, os.path.join(NUCLEO, "carrusel.py"), *a[1:]], cwd=RAIZ, env=env).returncode)
     if a[0] == "envivo":              # directo que se genera y se edita en tiempo real; cambia de tema al vuelo (docs/estilo_envivo.md)
         env = dict(os.environ, PYTHONIOENCODING="utf-8")
         sys.exit(subprocess.run([sys.executable, os.path.join(NUCLEO, "envivo", "servidor.py"), *a[1:]], cwd=RAIZ, env=env).returncode)
+    if a[0] == "asistente":           # el Profeta: asistente de voz en tiempo real en la tele (docs/asistente_voz.md)
+        env = dict(os.environ, PYTHONIOENCODING="utf-8")
+        caidas = []
+        while True:                   # código 3 = el Profeta se reinicia para estrenar cambios hechos a sí mismo (2-dic-2026)
+            rc = subprocess.run([sys.executable, os.path.join(NUCLEO, "asistente", "servidor.py"), *a[1:]], cwd=RAIZ, env=env).returncode
+            env.pop("PROFETA_REINICIO", None)
+            env.pop("PROFETA_CAIDA", None)
+            if rc == 3:
+                env["PROFETA_REINICIO"] = "1"
+                print("\n— el Profeta se reinicia con sus cambios —\n", flush=True)
+                continue
+            # se cayó solo (p. ej. 0xC0000005 en una librería nativa, 2-dic-2026): vuelve callado, escuchando, sin tocar la
+            # tele; Ctrl-C (0xC000013A) o una salida normal terminan. Más de 5 caídas en 10 min = algo roto: se rinde.
+            cae = rc < 0 or (rc >= 0xC0000000 and rc != 0xC000013A)
+            caidas = [t for t in caidas if time.time() - t < 600] + [time.time()]
+            if not cae or len(caidas) > 5:
+                sys.exit(rc)
+            env["PROFETA_CAIDA"] = hex(rc & 0xFFFFFFFF)
+            print(f"\n— el Profeta se cayó (código {hex(rc & 0xFFFFFFFF)}); lo vuelvo a levantar —\n", flush=True)
+            time.sleep(2)
     if a[0] == "amaya":               # Estudio Amaya (app de su hija; nucleo/amaya/, docs/panel.md § «Estudio Amaya»)
         sys.stdout.reconfigure(encoding="utf-8")
         sys.path.insert(0, NUCLEO)

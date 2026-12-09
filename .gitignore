@@ -126,3 +126,6 @@ videos/*/wx/
 videos/_kit_atlas3d/render/
 nucleo/asistente/inicio_windows.log
 videos/*/atlas/_dirigir/
+
+# carrusel de la tele: config, latido y avisos guardados (solo esta PC)
+nucleo/datos/carrusel/

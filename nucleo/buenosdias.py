@@ -134,6 +134,27 @@ def disco():
         print(f"  {u}: {libre:6.1f} GB libres" + ("  ← poco espacio" if libre < 20 else ""))
 
 
+def carrusel():
+    """9-dic-2026 (el usuario): el carrusel de la tele es parte de los buenos días. Se abre solo si la tele está prendida y
+    no está reproduciendo nada (no se le tapa lo que ve); si no, queda la línea con el comando."""
+    print("\n--- Carrusel de la tele ---")
+    try:
+        sys.path.insert(0, os.path.join(RAIZ, "nucleo"))
+        import tele
+        t = tele.tele(obligatoria=False)
+        if not t or t[1].get("pantalla") is False:
+            print("  La tele está apagada: «activa el carrusel» cuando la prendas (python fab.py carrusel tele)")
+            return
+        diag = t[1].get("diag") or {}
+        if diag.get("sesiones") or diag.get("audio") or t[1].get("mostrando"):
+            print("  La tele está ocupada (algo se reproduce): no lo abro encima → python fab.py carrusel tele")
+            return
+        tele._post_json("/abrir", {"paquete": "com.puente.carrusel"})
+        print("  Abierto en la tele (Atrás para salir; ▲ ajustes; los avisos se guardan ahí mientras se vea)")
+    except (Exception, SystemExit) as e:
+        print(f"  No se pudo abrir ({str(e)[:120]}) → python fab.py carrusel tele")
+
+
 def main():
     a = sys.argv[1:]
     if a[:1] == ["juchipila"]:  # 19-nov-2026: «buenos días Juchipila» = tablero de la página Noticias de Juchipila
@@ -147,6 +168,8 @@ def main():
         anotar_feedback(a[1], a[2], " ".join(a[3:]))
     else:
         tablero([x for x in a if x == "--actualizar"])
+        if "--sin-carrusel" not in a:
+            carrusel()
 
 
 if __name__ == "__main__":

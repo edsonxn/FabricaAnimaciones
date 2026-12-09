@@ -272,6 +272,14 @@ class Acciones:
         texto = ". ".join(x.strip().rstrip(".") for x in (titulo, mensaje) if x and x.strip()) + "."
         _hist = dict(t=dt.datetime.now().isoformat(timespec="seconds"), titulo=titulo, mensaje=mensaje, nivel=nivel, origen=origen)
         self.bandeja = (getattr(self, "bandeja", []) + [_hist])[-30:]
+        try:                                  # 9-dic-2026: con el carrusel en pantalla no sale; queda en su cinta
+            import carrusel
+            if carrusel.activo():
+                carrusel.guardar_aviso(titulo, mensaje, nivel, origen)
+                self._aviso(f"aviso guardado (carrusel en pantalla): {texto[:90]}")
+                return "carrusel"
+        except Exception:
+            pass
         if time.time() < self.no_molestar_hasta and nivel != "urgente":
             self._aviso(f"aviso guardado (no molestar): {texto[:90]}")
             return "guardado"

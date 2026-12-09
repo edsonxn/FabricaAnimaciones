@@ -34,6 +34,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import threading
 import time
 from urllib.parse import parse_qs, urlparse
@@ -674,6 +675,18 @@ def _maquina():
     return m
 
 
+def _carrusel():
+    """El carrusel de la tele (carrusel.py), recargado si cambió su archivo, como la Máquina."""
+    import importlib
+    import carrusel as m
+    t = os.path.getmtime(m.__file__)
+    c = _compartido()
+    if c.get("carrusel_t") not in (None, t):
+        m = importlib.reload(m)
+    c["carrusel_t"] = t
+    return m
+
+
 def _vivo():
     """El lector del agente (agente_vivo.py), recargado si cambió, como este módulo: no exige reiniciar el panel."""
     import importlib
@@ -869,6 +882,8 @@ def get(h, ruta):
         return h._enviar(200, open(os.path.join(AQUI, "panel_vivo.html"), "rb").read(), "text/html; charset=utf-8", cache="no-cache")
     if ruta.rstrip("/") == "/v2/obra" or ruta.startswith("/v2/obra/") or ruta == "/api/v2/obra":
         return _obra_get(h, ruta)
+    if ruta.rstrip("/") == "/v2/carrusel" or ruta.startswith("/api/v2/carrusel"):   # el carrusel de la tele (9-dic-2026, nucleo/carrusel.py)
+        return _carrusel().get(h, ruta, arg, sys.modules[__name__])
     if ruta in ("/v2/maquina", "/v2/maquina/", "/v2/maquina.js", "/api/v2/maquina", "/api/v2/maquina/sesion", "/api/v2/maquina/visual"):   # «⚡ Máquina» (3-dic-2026): pestaña y página del celular
         return _maquina().get(h, ruta, arg)
     if ruta == "/api/v2/agente":

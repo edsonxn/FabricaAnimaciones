@@ -113,6 +113,8 @@ python fab.py tele respuestas | cerrar
 `POST /archivo?nombre=x.mp4` → `{"archivo":"archivo_0.mp4"}` · `POST /pregunta` (JSON: id, titulo, mensaje, opciones[],
 estilo, momento, archivo, audio_b64, voz_tv, espera) · `GET /respuesta?id=` → `{estado: pendiente|mostrando|respondida|cerrada,
 opcion, indice}` · `GET /respuestas` · `POST /cerrar[?todo=1]` · `POST /control?accion=pausar|reanudar` · `POST /actualizar` (APK).
+2-dic-2026 (el Profeta): `POST /abrir` JSON `{url}` (YouTube → app de YouTube de la tele) o `{paquete}` (lanza esa app) ·
+`POST /inicio` (pantalla de inicio) · `/aviso` con `estilo: "profeta"` = mini Profeta en la esquina (con `audio_b64`).
 
 ## Cambiar la app de la tele
 `cd D:\PuenteTV\tv` → `JAVA_HOME="/c/Program Files/Android/Android Studio/jbr" ./gradlew assembleRelease` → copiar
@@ -139,3 +141,35 @@ la tele se instala sola en ~15 s (`GET /estado` → `version` nueva). No actuali
   ADB `192.168.0.187:37341`), `dumpsys gfxinfo com.puente.obra` tras `reset` + 60 s: 2698 cuadros ≈ **45 fps**, 26 % con
   tirones, p50 25 ms, p90 38 ms (GPU p50 10 ms). Los 54-55 de antes eran con UNA obra (ahora 2). Las burbujas no eran (49d59d0: pintadas una vez, sigue 45,7 fps, GPU p50 10 ms → CPU/compositor); revisar por bloques qué cuesta
   (tintas nuevas a canvas reducido, burbujas «z»/«…» con texto cada cuadro, 10 aldeanos y 2 obras en pantalla).
+
+## Carrusel (9-dic-2026, pedido del usuario)
+«Un carrusel en la tele, fondo negro, vistoso, adictivo, con buenos sonidos, que vaya mostrando el avance de las sesiones de
+Claude y de los videos; configurar cuánto dura cada giro; que el Profeta platique cómo va todo y un resumen cuando yo
+quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mientras esté en pantalla los avisos no salgan.»
+- **Piezas:** `nucleo/carrusel.py` (datos, voz, costo, silencio de avisos; rutas en `panel_v2.py` → se recarga sin reiniciar
+  el panel) · `nucleo/carrusel.html` (la página, 1920×1080 escalada; sonidos sintetizados con WebAudio, sin archivos) ·
+  app **Carrusel** `com.puente.carrusel` (`D:\PuenteTV\carrusel`, clon de «La obra»; APK `D:\PuenteTV\Carrusel.apk`) ·
+  proxy del tablero 8741 (rutas `/v2/carrusel` y `/api/v2/carrusel*` en `FAB_EXACTAS`; respaldo `servidor.py.bak_carrusel`).
+- **Comandos:** `fab.py carrusel tele | cerrar | pc | instalar | estado | costo | config clave=valor… | apagar`. Skill global
+  `carrusel-tv` («activa el carrusel»). Buenos días lo abre solo si la tele está prendida y sin reproducir nada.
+- **Giros:** Hoy (contadores, racha de días estrenando, fin de la fila) · Sesiones de Claude (de `/api/v2/maquina`: estado,
+  paso del plan, qué hace ahora) · La fila de la máquina (corriendo con ETA, esperando turno con cuánto llevan, Gantt hasta
+  que todo termina) · un giro por video en obra (vistazos con Ken Burns, % con delta desde la última vez, materiales,
+  cuenta atrás a la salida) · Lo que salió hoy (MASTER del día + subidas; fanfarria y confeti cuando sale uno nuevo) ·
+  Próximos estrenos (8 días: programados, en obra y huecos) · Uso de Claude · Avisos guardados (solo si hay).
+- **Voz:** el Profeta (`nucleo/asistente/voz.py`, caché por texto, gasto en `nucleo/datos/asistente/gasto.jsonl` con origen
+  `carrusel_giro`/`carrusel_resumen`). Horas y minutos se dicen redondeados a 5 min para que el texto cambie poco y la
+  caché salga gratis. Ajustes (`nucleo/datos/carrusel/config.json`; en la tele con ▲): duración del giro, voz sí/no,
+  narrar «solo si cambió» / siempre / nunca, 1 de cada N giros, resumen cada X min (al abrir, primero el resumen), horario,
+  **tope MXN por hora** (lo nuevo calla al pasarlo; lo repetido siempre suena), sonidos, música, volumen. El menú muestra
+  el costo estimado por hora (fracción de texto nuevo medida en las últimas 3 h; 0,04 US$ por 1 000 caracteres, 18 MXN/US$).
+  Con 15 s y «solo si cambió» + resumen cada 30 min ≈ 2,5 MXN/h.
+- **Avisos con el carrusel en pantalla:** «activo» = latido de la app (cada 20 s, `?tele=1`) de < 45 s. `tele.aviso`,
+  `fab.py avisar` (`espejo_avisar`) y el Profeta (`acciones.avisar`, toma efecto al reiniciarlo) los guardan en
+  `nucleo/datos/carrusel/avisos.jsonl` y salen en la cinta y en el giro «Avisos guardados». Además la tele pasa a
+  «no molestar» en tramos de 8 min (cubre CNB y lo que llegue directo a Puente TV); al salir de la app (`onStop` →
+  `/api/v2/carrusel/salir`) o sin latido 45 s (vigía de 15 s en el panel) se devuelve el modo que tenía; si él ya lo tenía
+  en silencio, no se toca. Probado el 9-dic: todo → silencio → aviso guardado → todo. Límite: Puente TV no deja quitar
+  «urgentes en la esquinita» por `/modo`; un URGENTE que llegue directo a la tele (CNB) aún sale en la esquina.
+- **Instalar apps de la casa sin ADB (9-dic):** Puente TV 1.261209.1437 acepta `POST /actualizar?otra=1` con el APK de
+  otra app; Android pide «Instalar» en la tele una vez. (ADB inalámbrico estaba «offline»: la tele olvidó la llave.)

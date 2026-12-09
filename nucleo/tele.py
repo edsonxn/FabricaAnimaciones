@@ -212,8 +212,21 @@ def _con_voz(cuerpo, texto, voz=True):
 
 
 # ====================================================================== acciones
+def _carrusel_activo():
+    """9-dic-2026 (pedido del usuario): con el carrusel en pantalla los avisos NO salen; se guardan y él los ve en su cinta."""
+    try:
+        import carrusel
+        return carrusel.activo()
+    except Exception:
+        return False
+
+
 def aviso(mensaje, titulo="", estilo="info", pausar=None, voz=True, duracion=0, nivel=None, origen="fabrica"):
     """Devuelve la respuesta de la tele; `entrega` dice cómo llegó (completo, banner o bandeja). Una tele vieja no la trae."""
+    if origen != "carrusel" and _carrusel_activo():
+        import carrusel
+        carrusel.guardar_aviso(titulo, mensaje, nivel or estilo, origen)
+        return {"ok": True, "entrega": "carrusel"}
     pausar = conf()["pausar_avisos"] if pausar is None else pausar
     cuerpo = dict(titulo=titulo, mensaje=mensaje, estilo=estilo, pausar=pausar, duracion=duracion, origen=origen)
     if nivel:
@@ -267,12 +280,32 @@ def disponible():
 def espejo_avisar(texto):
     """Lo llama `fab.py avisar`: REGLA (el usuario, 4-nov-2026) = primero la tele si está disponible. True si la tele
     lo recibió (entonces la PC ya no lo dice por las bocinas). Nunca falla."""
+    if os.environ.get("FAB_SIN_TELE") != "1" and _carrusel_activo():     # carrusel en pantalla: se guarda, ni tele ni bocinas
+        try:
+            import carrusel
+            carrusel.guardar_aviso("Fábrica de Animaciones", texto, "importante", "fabrica")
+            return True
+        except Exception:
+            pass
+    if os.environ.get("FAB_SIN_TELE") != "1" and por_profeta(texto):
+        return True
     try:
         if not conf()["espejo_avisar"] or not disponible():
             return False
         aviso(texto, titulo="Fábrica de Animaciones", estilo="listo", nivel="importante", origen="fabrica")
         return True                 # también si quedó en la bandeja: el usuario pidió silencio, no se repite en las bocinas
     except (Exception, SystemExit):
+        return False
+
+
+def por_profeta(texto, titulo="Aviso de Claude", nivel="importante"):
+    """2-dic-2026 (pedido de Edson): si el Profeta está prendido (`fab.py asistente`, puerto 8796), el aviso lo da él: lo dice
+    en su pantalla o sale el mini Profeta en la esquina de la tele pausando lo que ve; respeta su «no molestar». True si lo tomó."""
+    try:
+        r = requests.post("http://127.0.0.1:8796/api/aviso", json=dict(titulo=titulo, mensaje=texto, nivel=nivel,
+                                                                       origen="fabrica"), timeout=4)
+        return r.ok and r.json().get("ok", False)
+    except (requests.RequestException, ValueError):
         return False
 
 

@@ -781,6 +781,14 @@ Palabras del usuario: «debes seguir la referencia del kit, pero no limitarte a 
 
 ### R56 · CANDADOS DE CUOTA EN LA CONFIGURACIÓN, NO SOLO EN EL TEXTO (5-dic-2026, TODOS los proyectos de la Fábrica)
 
+**ENMIENDA 8-dic-2026 (el usuario: «si es mejor que todo salga con opus ya no metas agentes de baja calidad»): TODO subagente
+en OPUS** (`CLAUDE_CODE_SUBAGENT_MODEL = "opus"`; ni Sonnet ni Haiku en ningún paso). Motivo medido: en `wow_oro_60` la
+investigación en Sonnet trajo cifras del juego original («cuota mínima», n.º 1 ≈ 9 g/h contra 41 g/h medidos en Forever en el
+video anterior) y 5 tomas Atlas en Sonnet cargaron casi todas sus quejas; hubo que rehacer el video la noche antes de publicar.
+Costo: la propia medición de abajo dice que Sonnet + Haiku eran < 2 % del gasto; lo caro eran los FLUJOS en Opus, que siguen
+candados (punto 2). Para no gastar de más: menos subagentes (lo mecánico se hace en el hilo) y el guion siempre en el hilo.
+Los puntos 1 de esta sección y el modelo por tarea de R54 quedan sustituidos por esta enmienda.
+
 Medición del 5-dic sobre las transcripciones (semana del 1-dic, 95 % de la cuota con 3 días por delante):
 - El 3-dic (flujos por paso) fue el 57 % de la semana: 45 000 llamadas contra 8-10 mil de un día normal.
 - Del 78 % al 95 % (4-dic 16:50 → 5-dic): el 83 % lo gastó un solo hilo (er_lugares_pisaste) y la mayor parte fueron 3 flujos que corrieron a pesar de R52 enmienda 4-dic: `disenar-tomas-3d` 91M de peso (2 676 llamadas), `animaciones-nuevas` 26M y `investigar-video` 15M, TODOS en Opus. Calculo ≈ 13 puntos de la semana en una noche.
@@ -800,3 +808,58 @@ Conducta (no se puede candar, se cumple):
 - Varios `grep` de reglas en UN comando.
 - Arreglos con `rehacer_tramos.py`/`video --tramo` siempre (1,1 min contra re-render desde 560 s).
 Pendiente (tras el reinicio del 8-dic): detectores de diorama en `nucleo/atlas3d/chequeo.py` (relieve de alta frecuencia, cuencas hondas, agua por color) y suavizado por defecto en `preparar_er.py`; Runa con 4-5 tomas Atlas en vez de 8.
+
+- **Enmienda 8-dic ~22:10 (el usuario: «ya no usemos a sonnet para nada, es mejor calidad siempre»):** Sonnet prohibido en TODO: subagentes (`CLAUDE_CODE_SUBAGENT_MODEL=opus`), flujos (`model: 'opus'`), investigador del Profeta, guionista de `envivo` y guía de Amaya pasan a Opus. Haiku solo donde manda la latencia (corteza del Profeta). Nada nuevo nace en Sonnet.
+
+### R57 · PELEA DE FARMEO EN EL KIT ATLAS: modelos del juego animados sobre el mapa + acercamiento en relieve de vez en cuando (8-dic-2026, canales con Kit Atlas)
+Origen: prueba de `wow_oro_60` (orco contra devilsaurio en Un'Goro). El usuario: «quedó perfecto… me gustó el estilo ese de que sean objetos 3D sobre mapa plano, pero de vez en cuando… si vas a acercar la batalla, que sea como el mapa ya bien… en 3D, tiene profundidad, tiene montañas… se asemeja por las texturas». Pidió además cuidar los bucles de animación («se agacha y se levanta, se agacha y se levanta»).
+- Pelea o farmeo contado por la voz → escenificado con el enemigo de wow.export y el personaje del jugador, cada uno con SUS animaciones del juego, sobre la losa del mapa M con utilería de la biblioteca, + interfaz 2D del juego encima y SFX del juego.
+- De vez en cuando (la pelea más importante, no todas), al acercar la cámara el diorama de la zona sube desde la losa con la textura del mapa M (montañas, relieve) y baja antes de 14 s, sin corte (`zocalo` > `elev` de la losa).
+- Acciones de una vez con `bucle=False` o secuencia entrada-bucle-salida; nunca un clip corto en bucle.
+Detalle y receta: `docs/estilo_atlas3d.md` §1 U18; ejemplo `videos/wow_oro_60/atlas/_prueba_pelea.py` + `_montaje_pelea.py`.
+
+### R58 · KIT ATLAS: CADA FRASE, UNA ANIMACIÓN NUEVA; NINGÚN EFECTO SE RECICLA EN EL VIDEO (REGLA DE ORO, la más importante del kit; 8-dic-2026, todo video con mapas)
+Origen: revisión de `wow_oro_60`. El usuario: «recuerda la regla de oro la más importante para el atlas 3d, siempre debes de proponer nuevas formas de presentar las animaciones durante los mapas 3d que nunca se repita o recicle alguna animación o efecto, debe ser muy dinámica como ocurre en los videos de referencia» (ref. `youtu.be/itdCdQPT9ug`, Azeroth Mapped Out, Plaguelands) · «reciclaste efecto de suelo ese de runa y el candelabro, eso nunca debe pasar en el mismo video reciclar efecto o animación» · «ocurren muy pocas cosas durante la narración… debe de pasar algo cada poco tiempo».
+Lo que hace la referencia (frames de los min 0, 3, 7, 11, 16 y 21, uno cada 2 s): cada 2-4 s entra algo DISTINTO que ACTÚA la frase, casi nunca un efecto abstracto:
+- minis del juego sobre el mapa que hacen la escena (Tirion junto a Eitrigg y la torre, la tropa de la Mano de Plata que llega, cruzados que matan a Taelan, Thrall con su Horda), con globo de diálogo del juego encima y texto de combate;
+- una ruta que se dibuja mientras el mini camina; una etiqueta roja de veredicto («CULPABLE DE TRAICIÓN») que cuelga de la línea;
+- la zona que cambia de COLOR (verde → gris de la peste), calderos que brotan en 3D, una luz que sale de un punto;
+- el diario de misión / libro del juego abierto al costado, la portada de la fuente (manual de WC3) en una esquina, una ventana dorada con el clip o la cinemática, corte a cinemática a pantalla completa con subtítulo y vuelta al mapa;
+- retrato-medallón con nombre y cargo que entra cuando se nombra a alguien; título «Misión aceptada», banda de capítulo, rastreador de capítulos arriba a la derecha, placa de época arriba a la izquierda;
+- utilería en la mesa del mapa (bolsa, figurita, telón).
+Lo que SÍ se repite en la referencia es la GRAMÁTICA de su interfaz (medallón, rótulo, placa de época, rastreador, losa con glow): siempre igual de diseño, con contenido nuevo. Lo que NUNCA se repite es el EVENTO: cada frase tiene su propia acción.
+Reglas:
+1. **Un evento nuevo cada 3-5 s de narración sobre el mapa** (nunca > 6 s sin que entre o cambie algo). Antes de escribir la toma: lista frase → evento (★) en el docstring, y cada evento de un TIPO distinto al de las frases vecinas.
+2. **Ningún efecto o animación se usa dos veces en el mismo video** (ni entre tomas): firma = tipo de capa + asset (modelo/imagen) + color + papel. Gramática exenta: losa/papel/ZONA, letrero (texto distinto), ruta principal, medallón/retrato, placa de época, `polvo` de aparición pequeño, cámara. Un modelo del juego vuelve SOLO si es el mismo ser/objeto que la voz vuelve a nombrar; NUNCA como «marcador» genérico (el candelabro en 4 campamentos = reciclaje).
+3. **Actuar la frase antes que decorarla:** primero minis del juego que hacen lo que dice la voz (con sus animaciones, §R57), interfaz del juego (diario de misión, globo de diálogo, botín, barra de vida, texto de combate, tooltip), cambio del propio mapa (color, zona que crece, relieve); los aros/sellos/novas solo como acento, y cada uno con una forma distinta.
+4. **Prohibido** como relleno: el mismo sello rúnico, nova, luz o candelabro marcando puntos en varias tomas; árboles procedurales (siempre de la biblioteca del juego); recortables 2D de algo que existe en 3D en la biblioteca.
+5. `python nucleo/atlas3d/repetidos.py videos/<v>` (también en `chequeo.py`) cuenta las firmas de todas las tomas del video y da ERROR en cada repetida y AVISO en cada hueco > 6 s sin evento.
+**Enmienda 8-dic (noche), confirmada por el usuario viendo el min 13 de `wow_oro_60`:** «se siente como que reciclaste todo, nomás cambiaste de mapa pero son las mismas animaciones, mismo movimiento de cámara, mismos efectos; nunca debes repetir nada en el mismo video» · «lo mismo aplica a la forma de presentar los textos y tarjetas: siempre proponiendo nuevas formas… quiero ver esa calidad de efectos y transiciones y esa variedad» (ref. itdCdQPT9ug: el bosque de la Peste que ARDE y deja un hueco negro en el mapa, el mapa que se vuelve diorama en el mismo encuadre, rastreador de capítulos I-IX, placa «TODAY · WOW: FOREVER»). Por eso, en el mismo video, además de los efectos:
+6. **El RECORRIDO de cámara no se repite**: cada toma con su propio movimiento (picado que baja, travelling lateral siguiendo la ruta, giro corto ≤ 35° alrededor del hito, empuje hacia la losa, retroceso que revela el continente, paneo que sigue al mini…); nunca dos tomas con «acercar a la losa → bajar inclinación → alejar». La cámara deja de ser gramática exenta.
+7. **Textos y tarjetas: cada vez una FORMA nueva de presentarlos** (letrero que se graba en el papel, pergamino que se desenrolla, tooltip del juego, nota clavada con chincheta, etiqueta colgada de la ruta, sello de lacre, ventana de misión, cartel que cae…); lo que se repite es la tipografía y la paleta, no la entrada, el marco ni la animación.
+8. **Transiciones entre tomas también distintas** (el mapa arde/se quema hacia la siguiente, la losa se hunde y emerge otra, el papel se dobla, diorama que crece desde el mapa en el mismo encuadre…), nunca el mismo corte/fundido dos veces seguidas.
+9. **Todo lo que entra se VE en cuadro**: textos, tarjetas, efectos y minis dentro del encuadre (margen ≥ 5 %), comprobado en `fx hoja` y en el chequeo de encuadre.
+10. **Nombres del juego = los OFICIALES en español** (Sastrería, no «Costura»; Veraplata, no «Plata verdadera»): cada nombre de profesión, objeto, zona o PNJ, de Wowhead en español, en guion Y en pantalla.
+Detalle: `docs/estilo_atlas3d.md` §1 U19 (REGLA DE ORO) · referencia `docs/referencia_azeroth_mapped_out.md`.
+
+### R59 · MAPAS EN SU ORIENTACIÓN ORIGINAL Y SIN ESPEJO (8-dic-2026, todo video con mapas)
+Origen: `wow_oro_60` (Kalimdor de cabeza a las 10:35; bajo Tuercespina el papel REFLEJABA el continente a las 10:59). El usuario: «no pongas los mapas al revés porque se puede confundir; siempre muestra los mapas en su orientación original; puedes rotar un poco pero no completo» · «arregla eso del mapa: se repite abajo… como un mapa reflejado».
+1. Norte arriba: `giro` ≤ ±35° en toda la toma (sin órbitas); `tomas.py` lo comprime con `_norte_arriba()` y `nucleo/atlas3d/chequeo.py` da ERROR si pasa de ±40°.
+2. El papel nunca se refleja: fuera del marco de la pintura va mar sintético (retazos de mar abierto + color extendido; `videos/wow_bandas_9dic/atlas/papel/papel.py`, `ESPEJO = False`). Los videos que copiaron papeles viejos los rehacen (`wow_oro_60/atlas/papel/rehacer_papeles.py`).
+Detalle: `docs/estilo_atlas3d.md` U20.
+
+
+### R60 · KIT ATLAS: CALIDAD «PLAGUELANDS» = reparto del tiempo, el mapa que habla con colores, fuentes del juego en pantalla, medallones de reparto, minis que actúan (8-dic-2026, todo video con mapas)
+Origen: el usuario pidió estudiar los primeros 5 min de «Azeroth Mapped Out – Plaguelands» (`youtu.be/itdCdQPT9ug`) y, con el PDF de fichas en la mano (estudio interno en `canales/arte/cronicas_warcraft/ref_plaguelands/`, nunca se publica ni se versiona): «¿qué propones meter a la regla para tener una calidad como esa?». Lo que se suma (no reemplaza U1-U20, §R51, §R58):
+1. **Reparto del tiempo** de un bloque de mapa (medido): ≈ 60 % mapa 2D ORIGINAL con placas, tarjetas y ventanas encima; ≈ 20 % mapa + minis 3D ACTUANDO; ≤ 7 % mundo 3D completo (1-2 veces cada 5 min, en el lugar o suceso más icónico, con inmersión §3.6); ≈ 5 % mesa 3D con el tablero; el resto, clip del juego en ventana. El 3D con objetos NO va siempre. Cada toma anota su reparto en el docstring.
+2. **El mapa habla con colores**: leyenda fija por video (oro = vigente, gris = ya no paga, rojo = peligro, verde = recolección…) y zonas que CAMBIAN de color animado al cambiar su estado.
+3. **Fuentes del juego en pantalla con resaltado al ritmo de la voz**: ventana del PNJ o de misión, libro del juego, página escaneada, tooltip, botín, subasta; cintilla discreta de origen abajo a la izquierda (la voz no cita fuentes, §R22).
+4. **Medallones de reparto fijo**: el personaje vive en una esquina mientras dura su tramo y cambia de estado con la voz (gris, tachado, calavera, otra imagen).
+5. **Los minis actúan, nunca posan**: cada mini lleva un verbo de la frase; > 3 s quieto = error de dirección.
+6. **Interfaz fija del video**: barra de capítulos arriba a la derecha que avanza, pestaña del capítulo y cintilla de fuente; cada actualización con animación distinta.
+7. **Transiciones suaves y cada una distinta** (desenfoque + alejamiento, papel que se quema, revelado radial, relevo de losas); nunca corte seco entre tomas de mapa.
+8. **Densidad**: un elemento nuevo cada 2-3 s (1-2 s en el primer minuto).
+9. **Acabado 3D**: sombras de contacto + SSAO en toda toma con modelos (`ajustarSol()` en `nucleo/atlas3d/atlas.js`).
+10. **Piezas por construir** (cuando la toma las pida, se suman a `estilo_atlas3d.md` §8.13): medallón que cambia de estado/imagen, lista que se tacha, página escaneada con resaltado progresivo, documento que se minimiza a la esquina, zona que cambia de color, contorno de subzona, modelo que se derrumba, minis que corren por la ruta, puntos que se esparcen, portada u objeto-fuente de pie, cuadro 3D colgado, preguntas que se escriben una tras otra.
+Diferencia asumida: la referencia repite formatos cambiando el contenido; nosotros no (§R58): cada aparición cambia de forma. Cuesta más tiempo por video; el usuario lo sabe (PDF del 8-dic).
+Detalle: `docs/estilo_atlas3d.md` U21 y §8.13 · `docs/referencia_plaguelands_itdCdQPT9ug.md` §5.

@@ -115,3 +115,19 @@ La lista paso a paso está en `videos/wow_oro_60/ESTADO.md` § «Kit Plaguelands
 - **Tomas que faltan** (cuna_3, peste_1, strat_1, oeste_1, est_1, roca_1): nacen con niebla de color (P6) y zona desaturada (P7) si el tema lo pide.
 - **UNA inmersión** (P1-P5) en el lugar que pide el guion, la que más lo merezca: **peste_1** (Tierras de la Peste: la ciudad en ruinas y la peste) es el calco natural de la referencia. Hay que hacer primero la prueba con su visto bueno (regla del Kit: UNA toma de prueba antes de las demás, §R54).
 - **Regla anti-calco (U7):** se copia la GRAMÁTICA (la brasa, el revelado radial, entrar, el contrapicado), no la escena. Ni Andorhal ni el mismo recorrido: el lugar, el ambiente y el ★ salen de nuestra frase.
+
+---
+
+## 5. MINUTOS 0-5 COMPLETOS (8-dic-2026): el PDF y la regla que sale de él
+
+El usuario pidió ampliar el estudio a los primeros 5 minutos y verlo en PDF (una ficha por animación con su cuadro, cómo se mueve y si ya está en el kit). Generador: `canales/arte/cronicas_warcraft/ref_plaguelands/hacer_pdf_5min.py` (el PDF y los cuadros son estudio interno: no se versionan ni se publican).
+
+Lo que enseñan los 5 minutos y ya es regla (U21 · RGC §R60):
+- **Reparto medido** (cuadros cada 2 s): mapa 2D con placas y ventanas ≈ 62 % · mapa + minis 3D ≈ 20 % · mundo 3D completo ≈ 7 % (0:12-0:20 y 1:29-1:42) · mesa 3D ≈ 5 % · clip casi a pantalla completa ≈ 3 %.
+- El mapa cuenta con colores (gris = peste, verde = antes de la plaga, azul = el reino, morado = el culto).
+- Fuentes del juego en pantalla con resaltado que avanza al ritmo de la voz (ventana del PNJ, «Annals of Darrowshire», página del manual).
+- Medallones de reparto que se quedan en las esquinas y cambian de estado (a gris al exiliarse; de cara a calavera).
+- Minis que actúan (caminan, aparecen, una torre se derrumba, un ejército corre por una ruta roja).
+- Interfaz fija: barra de capítulos arriba a la derecha, pestaña del capítulo arriba a la izquierda, cintilla de fuente abajo a la izquierda; 3 capítulos en 5 min.
+- Transiciones siempre suaves (desenfoque + alejamiento; el papel que se quema y deja salir el 3D).
+- Ellos SÍ repiten formatos (ventana de PNJ 3 veces, placa de capítulo 3); nosotros no (U19).

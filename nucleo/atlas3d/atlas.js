@@ -1534,6 +1534,7 @@ async function capaEscritorio(c) {
   vin.renderOrder = 9999; vin.frustumCulled = false; scene.add(vin);
   // la sombra del sol cubre también la utilería que queda fuera del mapa (antes ±70: los tomos no tenían sombra)
   Object.assign(sol.shadow.camera, { left: -115, right: 115, top: 115, bottom: -115 }); sol.shadow.camera.updateProjectionMatrix();
+  E._escritorio = true;   // ajustarSol() no la toca: la utilería vive fuera del mapa
   let polvo = null;
   if (c.polvo !== false) {
     const n = 420, pos = new Float32Array(n * 3), base = [], rr = rnd(77);
@@ -3884,25 +3885,34 @@ function camaraEn(t) {
 // 0 = apagado); el foco es el punto al que mira la cámara; `E.focoRango` (fracción de la distancia, 0.18) = lo nítido.
 // `E.dofSano` (opcional, 3-dic, wow_bandas_9dic): descarta las muestras NaN/Inf (pow de base negativa en un halo aditivo,
 // p. ej. el filo de auraLosa) que el desenfoque esparcía como puntos negros; sin él, todo igual que antes.
+// AMBIENTACIÓN (8-dic-2026, el usuario con un cuadro de itdCdQPT9ug: «tienen sombra y más ambientación»): `E.ambientacion`
+// = true u objeto → oclusión en rincones (curvatura de la profundidad: pies de árboles, muros, grietas), bruma cálida por
+// distancia desde el foco, color (saturación, contraste, tinte) y viñeta, en la misma pasada del desenfoque. Con el sol
+// bajo (`E.sol` ≈ [-70, 34, -45]) las sombras se alargan como en la maqueta de la referencia.
 let distFoco = 50, dofRT = null, dofQuad = null;
 function renderDOF(t) {
   const radio = claves(E.desenfoque, t, 0);
-  if (!(radio > .05)) { renderer.render(scene, camera); return; }
+  const AM = E.ambientacion === true ? {} : E.ambientacion;            // AMBIENTACIÓN (8-dic): ver abajo
+  if (!(radio > .05) && !AM) { renderer.render(scene, camera); return; }
   if (!dofRT) {
     dofRT = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType });
     dofRT.depthTexture = new THREE.DepthTexture(W, H); dofRT.depthTexture.type = THREE.FloatType;
     const mat = new THREE.ShaderMaterial({
       uniforms: { tC: { value: null }, tZ: { value: null }, uRes: { value: new THREE.Vector2(W, H) }, uR: { value: 0 },
-                  uF: { value: 50 }, uRango: { value: .18 }, uN: { value: .1 }, uL: { value: 2000 }, uSano: { value: 0 } },
+                  uF: { value: 50 }, uRango: { value: .18 }, uN: { value: .1 }, uL: { value: 2000 }, uSano: { value: 0 },
+                  uAO: { value: 0 }, uAOr: { value: .6 }, uBru: { value: 0 }, uBruC: { value: new THREE.Color() }, uTin: { value: new THREE.Vector3(1, 1, 1) },
+                  uSat: { value: 1 }, uCon: { value: 1 }, uVin: { value: 0 }, uTan: { value: new THREE.Vector2(1, 1) }, uFoc: { value: 1000 } },
       vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }',
       fragmentShader: `varying vec2 vUv; uniform sampler2D tC, tZ; uniform vec2 uRes; uniform float uR, uF, uRango, uN, uL, uSano;
+        uniform float uAO, uAOr, uBru, uSat, uCon, uVin, uFoc; uniform vec3 uBruC, uTin; uniform vec2 uTan;
         bool malo(vec3 s) { return uSano > .5 && (any(isnan(s)) || any(isinf(s)) || !(s.r + s.g + s.b < 1e4)); }
         float zv(vec2 p) { float d = texture2D(tZ, p).x; return uN * uL / (uL - d * (uL - uN)); }
+        vec3 pv(vec2 p) { float z = zv(p); return vec3((p * 2. - 1.) * uTan * z, -z); }
         float coc(float z) { return clamp((abs(z - uF) / uF - uRango) / (1. - uRango) * 2.2, 0., 1.); }
         void main() {
           float c0 = coc(zv(vUv)); vec3 acc = texture2D(tC, vUv).rgb; float w = 1.;
           if (malo(acc)) { acc = vec3(0.); w = 0.; }
-          for (int i = 0; i < 48; i++) {
+          if (uR > .05) for (int i = 0; i < 48; i++) {
             float a = float(i) * 2.39996, r = sqrt((float(i) + .5) / 48.);
             vec2 o = vec2(cos(a), sin(a)) * r * uR / uRes * (uRes.y / 1080.);
             vec2 q = vUv + o * c0; float cq = coc(zv(q));
@@ -3910,7 +3920,37 @@ function renderDOF(t) {
             vec3 s = texture2D(tC, q).rgb; if (malo(s)) continue;
             acc += s * wq; w += wq;
           }
-          gl_FragColor = vec4(acc / max(w, 1e-4), 1.);
+          vec3 col = acc / max(w, 1e-4);
+          float zc = zv(vUv);
+          if (uAO > 0. && zc < uL * .9) {     // SSAO (8-dic, el usuario: «el SSAO que usaste creo que no va»): hemisferio de la
+            // normal (reconstruida del depth) + prueba de rango: lo que está MUCHO más cerca (silueta contra el suelo) no
+            // oscurece = sin halos negros; solo rincones, pies de árboles y bajo los modelos. Ruido IGN por píxel, 16 muestras.
+            vec2 px = 1. / uRes; vec3 Pc = pv(vUv);
+            vec3 Pr = pv(vUv + vec2(px.x, 0.)), Pl = pv(vUv - vec2(px.x, 0.)), Pu = pv(vUv + vec2(0., px.y)), Pd = pv(vUv - vec2(0., px.y));
+            vec3 dx = abs(Pr.z - Pc.z) < abs(Pc.z - Pl.z) ? Pr - Pc : Pc - Pl;
+            vec3 dy = abs(Pu.z - Pc.z) < abs(Pc.z - Pd.z) ? Pu - Pc : Pc - Pd;
+            vec3 nrm = normalize(cross(dx, dy));
+            float rp = clamp(uAOr * uFoc / max(zc, .1), 2., 90.);
+            float ign = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715))));
+            float occ = 0.;
+            for (int i = 0; i < 16; i++) {
+              float a = (float(i) + ign) * 2.39996, r = (float(i) + ign + .5) / 16.;
+              vec2 q = vUv + vec2(cos(a), sin(a)) * r * rp * px;
+              vec3 v = pv(q) - Pc; float d = length(v);
+              float rango = 1. - smoothstep(uAOr * .6, uAOr * 1.6, d);
+              occ += max(dot(nrm, v / max(d, 1e-4)) - .12, 0.) * rango;
+            }
+            occ = clamp(occ / 16. * 2.2, 0., 1.);
+            col *= 1. - uAO * occ * mix(1., .35, c0);          // en lo desenfocado, la mitad (no dibuja detalle nítido encima)
+          }
+          if (uBru > 0.) col = mix(col, uBruC, clamp(1. - exp(-uBru * max(zc / uF - .75, 0.)), 0., .8));
+          if (uSat != 1. || uCon != 1.) {
+            float l = dot(col, vec3(.2126, .7152, .0722)); col = max(mix(vec3(l), col, uSat), 0.);
+            col = pow(col / .18, vec3(uCon)) * .18;
+          }
+          col *= uTin;
+          if (uVin > 0.) { vec2 d = (vUv - .5) * vec2(uRes.x / uRes.y, 1.); col *= mix(1. - uVin, 1., smoothstep(1.02, .38, length(d))); }
+          gl_FragColor = vec4(col, 1.);
           #include <colorspace_fragment>
         }`,
       depthTest: false, depthWrite: false });
@@ -3921,7 +3961,13 @@ function renderDOF(t) {
   renderer.setRenderTarget(dofRT); renderer.render(scene, camera); renderer.setRenderTarget(null);
   const u = dofQuad.material.uniforms;
   u.tC.value = dofRT.texture; u.tZ.value = dofRT.depthTexture; u.uR.value = radio; u.uF.value = distFoco;
+  u.uTan.value.set(Math.tan(camera.fov * Math.PI / 360) * camera.aspect, Math.tan(camera.fov * Math.PI / 360)); u.uFoc.value = H * .5 / Math.tan(camera.fov * Math.PI / 360);
   u.uRango.value = E.focoRango ?? .18; u.uN.value = camera.near; u.uL.value = camera.far; u.uSano.value = E.dofSano ? 1 : 0;
+  if (AM) {   // E.ambientacion: true o {ao, aoRadio, bruma, brumaColor, tinte:[r,g,b], sat, contraste, vineta}; cada valor admite claves
+    u.uAO.value = claves(AM.ao, t, .6); u.uAOr.value = AM.aoRadio ?? 1.1; u.uBru.value = claves(AM.bruma, t, .3);
+    u.uBruC.value.set(AM.brumaColor || '#6e5a44'); const ti = AM.tinte || [1.05, .98, .87]; u.uTin.value.set(ti[0], ti[1], ti[2]);
+    u.uSat.value = claves(AM.sat, t, 1.12); u.uCon.value = claves(AM.contraste, t, 1.16); u.uVin.value = claves(AM.vineta, t, .55);
+  } else { u.uAO.value = 0; u.uBru.value = 0; u.uSat.value = 1; u.uCon.value = 1; u.uTin.value.set(1, 1, 1); u.uVin.value = 0; }
   renderer.render(dofQuad.userData.esc, dofQuad.userData.cam);
 }
 
@@ -3930,9 +3976,12 @@ const DIA = { sol: new THREE.Color('#fff2dc'), cielo: new THREE.Color('#dfe8ff')
 const NOCHE = { sol: new THREE.Color('#6f86c9'), cielo: new THREE.Color('#2a3a66'), tierra: new THREE.Color('#151320') };
 function luces(t) {
   const n = claves(E.noche, t, 0), L = E.luz || 1;
-  sol.color.copy(DIA.sol).lerp(NOCHE.sol, n); sol.intensity = (2.3 - 1.75 * n) * L;
+  const AMl = E.ambientacion === true ? {} : (E.ambientacion || null);   // ambientación: menos relleno, sol más fuerte y cálido
+  const kS = AMl ? (AMl.sol ?? 1.5) : 1, kC = AMl ? (AMl.relleno ?? .36) : 1;
+  sol.color.copy(DIA.sol).lerp(NOCHE.sol, n); if (AMl) sol.color.lerp(new THREE.Color('#ffc98a'), .35 * (1 - n));
+  sol.intensity = (2.3 - 1.75 * n) * L * kS;
   cielo.color.copy(DIA.cielo).lerp(NOCHE.cielo, n); cielo.groundColor.copy(DIA.tierra).lerp(NOCHE.tierra, n);
-  cielo.intensity = (1.55 - 1.05 * n) * L;
+  cielo.intensity = (1.55 - 1.05 * n) * L * kC;
   const fondo = new THREE.Color(E.fondo || '#1b160f').lerp(new THREE.Color('#05060c'), n);
   if (!Q.get('png')) scene.background = fondo;
 }
@@ -3943,52 +3992,201 @@ function luces(t) {
 // (camaraEn es pura: llamarla otra vez en el cuadro no cambia nada).
 function camaraAhora(t) { camaraEn(t); camera.updateMatrixWorld(); }
 
-// LETRERO: rótulo del kit (placa café con filete oro, letras Cinzel crema y pico abajo) clavado a un punto del mapa con
-// una línea fina al suelo, a TAMAÑO DE PANTALLA fijo (se lee igual de cerca que en la vista general); entra con rebote.
-// Para nombrar lo que la voz nombra mientras la capa 2D de mg_atlas no esté integrada en la toma.
-// c: u, v, dy (altura sobre el suelo, 3), texto, sub, t0, t1, px (alto de la letra a 1080p, 28), op
+// LETRERO: rótulo clavado a un punto del mapa con una línea fina al suelo, a TAMAÑO DE PANTALLA fijo (se lee igual de cerca
+// que en la vista general). c: u, v, dy (altura sobre el suelo, 3), texto, sub, t0, t1, px (alto de la letra a 1080p, 28), op.
+// ESTILOS (8-dic-2026, el usuario: «nunca debes repetir nada en el mismo video… lo mismo aplica a la forma de presentar los
+// textos y tarjetas»): `estilo` = cómo se ve y `entrada` = cómo llega (cada estilo trae la suya; se pueden cruzar):
+//   placa (café, filete oro; rebote) · pergamino (rollo; se desenrolla desde el centro) · mision (amarillo del rastreador de
+//   misiones; se escribe letra a letra) · piedra (tablilla cincelada; sube del suelo) · runa (pizarra con letras que brillan;
+//   se encienden en desorden) · cinta (banderola heráldica; gira) · cartel (flecha de madera, `apunta` 'der'|'izq'; cae y se
+//   clava tambaleándose) · tinta (tira de papel escrita a mano; barrido de izquierda a derecha) · oro (placa dorada; zoom y
+//   destello que la recorre). repetidos.py firma estilo+entrada: dos letreros del video con la misma pareja = reciclaje.
+const ENTRADA_LETRERO = { placa: 'rebote', pergamino: 'desenrolla', mision: 'escribe', piedra: 'sube', runa: 'runas',
+  cinta: 'gira', cartel: 'clavo', tinta: 'barrido', oro: 'zoom' };
+const DUR_ENTRADA = { rebote: .45, desenrolla: .7, escribe: 1.0, sube: .6, runas: 1.0, gira: .55, clavo: .5, barrido: .65, zoom: .5 };
+// márgenes extra de cada estilo (px del lienzo a letra 64): [izq, der, arriba, abajo] — chequeo.py los replica
+const MARGEN_LETRERO = { placa: [0, 0, 0, 22], pergamino: [34, 34, 0, 0], mision: [10, 10, 0, 0], piedra: [8, 8, 6, 6],
+  runa: [6, 6, 0, 0], cinta: [64, 64, 0, 16], cartel: [10, 54, 0, 0], tinta: [6, 6, 8, 18], oro: [0, 0, 0, 0] };
 let _fuenteLetrero = null;
+function _letras(g, s, cx, y, alfa, pinta) {   // s centrado en cx, letra por letra con su alfa (máquina de escribir, runas)
+  const w = g.measureText(s).width, a0 = g.globalAlpha; g.textAlign = 'left';
+  for (let i = 0; i < s.length; i++) {
+    const a = alfa(i), x = cx - w / 2 + g.measureText(s.slice(0, i)).width;
+    if (a > 0) { g.globalAlpha = a0 * a; pinta(s[i], x, y); }
+  }
+  g.globalAlpha = a0; g.textAlign = 'center';
+}
+function _caminoRedondo(g, x, y, w, h, r) {
+  g.beginPath(); g.moveTo(x + r, y); g.lineTo(x + w - r, y); g.quadraticCurveTo(x + w, y, x + w, y + r); g.lineTo(x + w, y + h - r);
+  g.quadraticCurveTo(x + w, y + h, x + w - r, y + h); g.lineTo(x + r, y + h); g.quadraticCurveTo(x, y + h, x, y + h - r);
+  g.lineTo(x, y + r); g.quadraticCurveTo(x, y, x + r, y); g.closePath();
+}
+function _dibujaLetrero(L, frac, brillo) {
+  const { g, cv, est, fam, PX, SUB, pad, pw, ph, m, c } = L, x0 = 4 + m[0], y0 = 4 + m[2], cx = x0 + pw / 2;
+  const yT = y0 + pad / 2 + PX * .6, yS = y0 + pad / 2 + PX * 1.15 + SUB * .6, r = rnd(c.semilla || 11);
+  g.clearRect(0, 0, cv.width, cv.height); g.textAlign = 'center'; g.textBaseline = 'middle'; g.shadowBlur = 0;
+  let colT = '#f6d68c', colS = '#e8d3a8', trazo = null, sombra = null;
+  if (est === 'placa') {
+    const pico = 22, rr = 10;
+    g.beginPath(); g.moveTo(x0 + rr, y0); g.lineTo(x0 + pw - rr, y0); g.quadraticCurveTo(x0 + pw, y0, x0 + pw, y0 + rr);
+    g.lineTo(x0 + pw, y0 + ph - rr); g.quadraticCurveTo(x0 + pw, y0 + ph, x0 + pw - rr, y0 + ph);
+    g.lineTo(cx + pico * .8, y0 + ph); g.lineTo(cx, y0 + ph + pico); g.lineTo(cx - pico * .8, y0 + ph);
+    g.lineTo(x0 + rr, y0 + ph); g.quadraticCurveTo(x0, y0 + ph, x0, y0 + ph - rr); g.lineTo(x0, y0 + rr); g.quadraticCurveTo(x0, y0, x0 + rr, y0);
+    g.closePath(); g.fillStyle = 'rgba(46,31,19,.92)'; g.fill(); g.lineWidth = 5; g.strokeStyle = '#d6ac54'; g.stroke();
+    g.lineWidth = 1.5; g.strokeStyle = 'rgba(246,214,140,.5)'; g.strokeRect(x0 + 10, y0 + 10, pw - 20, ph - 20);
+  } else if (est === 'pergamino') {
+    const gr = g.createLinearGradient(0, y0, 0, y0 + ph); gr.addColorStop(0, '#efdcae'); gr.addColorStop(.5, '#e4cc95'); gr.addColorStop(1, '#cfb178');
+    g.fillStyle = gr; g.fillRect(x0, y0 + 4, pw, ph - 8);
+    for (let i = 0; i < 60; i++) { g.fillStyle = `rgba(120,80,30,${.04 + r() * .06})`; g.beginPath(); g.arc(x0 + r() * pw, y0 + 4 + r() * (ph - 8), 2 + r() * 9, 0, 6.3); g.fill(); }
+    for (const lado of [0, 1]) {
+      const xr = lado ? x0 + pw - 6 : x0 - m[0] + 2, gr2 = g.createLinearGradient(xr, 0, xr + m[0] + 4, 0);
+      gr2.addColorStop(0, '#6e4a26'); gr2.addColorStop(.45, '#c49a5e'); gr2.addColorStop(1, '#5a3a1c');
+      g.fillStyle = gr2; _caminoRedondo(g, xr, y0 - 2, m[0] + 4, ph + 4, 12); g.fill();
+      g.strokeStyle = 'rgba(40,25,10,.6)'; g.lineWidth = 2; g.stroke();
+    }
+    colT = '#3b2412'; colS = '#5e3d1d';
+  } else if (est === 'mision') {
+    const gr = g.createLinearGradient(x0 - m[0], 0, x0 + pw + m[1], 0);
+    gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(.18, 'rgba(0,0,0,.62)'); gr.addColorStop(.82, 'rgba(0,0,0,.62)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(x0 - m[0], y0, pw + m[0] + m[1], ph);
+    colT = '#ffd100'; colS = '#ffffff'; trazo = ['#000', 8];
+  } else if (est === 'piedra') {
+    g.beginPath(); const n = 26, pts = [];
+    for (let i = 0; i < n; i++) { const a = i / n; let x, y;
+      if (a < .25) { x = x0 + a * 4 * pw; y = y0; } else if (a < .5) { x = x0 + pw; y = y0 + (a - .25) * 4 * ph; }
+      else if (a < .75) { x = x0 + pw - (a - .5) * 4 * pw; y = y0 + ph; } else { x = x0; y = y0 + ph - (a - .75) * 4 * ph; }
+      pts.push([x + (r() - .5) * 10, y + (r() - .5) * 10]); }
+    pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath();
+    const gr = g.createLinearGradient(0, y0, 0, y0 + ph); gr.addColorStop(0, '#b3afa5'); gr.addColorStop(1, '#77736b');
+    g.fillStyle = gr; g.fill(); g.lineWidth = 4; g.strokeStyle = '#3a3833'; g.stroke();
+    g.save(); g.clip(); for (let i = 0; i < 140; i++) { g.fillStyle = r() < .5 ? 'rgba(255,255,255,.08)' : 'rgba(0,0,0,.12)'; g.fillRect(x0 + r() * pw, y0 + r() * ph, 2 + r() * 4, 2 + r() * 4); }
+    g.strokeStyle = 'rgba(40,38,34,.5)'; g.lineWidth = 2; for (let i = 0; i < 3; i++) { g.beginPath(); let x = x0 + r() * pw, y = y0; g.moveTo(x, y); for (let k = 0; k < 4; k++) { x += (r() - .5) * 40; y += ph / 4; g.lineTo(x, y); } g.stroke(); }
+    g.restore();
+    colT = '#1c1a17'; colS = '#26231f'; sombra = ['rgba(236,232,222,.85)', 2, 3];
+  } else if (est === 'runa') {
+    _caminoRedondo(g, x0, y0, pw, ph, 18); g.fillStyle = 'rgba(14,18,32,.88)'; g.fill();
+    g.shadowColor = '#4fc3ff'; g.shadowBlur = 22; g.lineWidth = 3; g.strokeStyle = '#7fd8ff'; g.stroke(); g.shadowBlur = 0;
+    g.fillStyle = 'rgba(127,216,255,.45)';     // rombos grabados arriba y abajo (Cinzel no trae runas: nada de cuadritos)
+    for (const yy of [y0 + 9, y0 + ph - 9]) for (let k = -3; k <= 3; k++) { const xx = cx + k * 26, q = k ? 4 : 6;
+      g.beginPath(); g.moveTo(xx, yy - q); g.lineTo(xx + q, yy); g.lineTo(xx, yy + q); g.lineTo(xx - q, yy); g.closePath(); g.fill(); }
+    colT = '#c8f2ff'; colS = '#8fd9f5';
+  } else if (est === 'cinta') {
+    const yb = y0, hb = ph, cola = m[0];
+    for (const lado of [-1, 1]) {
+      const xa = lado < 0 ? x0 : x0 + pw, xe = xa + lado * cola;
+      g.beginPath(); g.moveTo(xa, yb + 14); g.lineTo(xe, yb + 14); g.lineTo(xe - lado * cola * .35, yb + 14 + (hb + 6) / 2); g.lineTo(xe, yb + hb + 20);
+      g.lineTo(xa, yb + hb + 20); g.closePath(); g.fillStyle = '#5e130d'; g.fill(); g.strokeStyle = '#c9a046'; g.lineWidth = 3; g.stroke();
+    }
+    const gr = g.createLinearGradient(0, yb, 0, yb + hb); gr.addColorStop(0, '#b02a1c'); gr.addColorStop(.55, '#8a1d13'); gr.addColorStop(1, '#6b150e');
+    g.fillStyle = gr; g.fillRect(x0, yb, pw, hb); g.strokeStyle = '#e2b74f'; g.lineWidth = 4; g.strokeRect(x0 + 6, yb + 6, pw - 12, hb - 12);
+    colT = '#ffe9a8'; colS = '#f3d58c'; sombra = ['rgba(30,5,0,.8)', 3, 3];
+  } else if (est === 'cartel') {
+    const der = (c.apunta || 'der') !== 'izq', punta = m[1], xa = der ? x0 - m[0] : x0 - punta + m[0], xb = xa + pw + m[0] + m[1] - punta;
+    g.beginPath();
+    if (der) { g.moveTo(xa, y0); g.lineTo(xb, y0); g.lineTo(xb + punta, y0 + ph / 2); g.lineTo(xb, y0 + ph); g.lineTo(xa, y0 + ph); }
+    else { g.moveTo(xb + punta, y0); g.lineTo(xa + punta, y0); g.lineTo(xa, y0 + ph / 2); g.lineTo(xa + punta, y0 + ph); g.lineTo(xb + punta, y0 + ph); }
+    g.closePath(); const gr = g.createLinearGradient(0, y0, 0, y0 + ph); gr.addColorStop(0, '#8d6139'); gr.addColorStop(1, '#5f3f22');
+    g.fillStyle = gr; g.fill(); g.lineWidth = 5; g.strokeStyle = '#2e1d0e'; g.stroke();
+    g.save(); g.clip(); g.strokeStyle = 'rgba(40,24,10,.35)'; g.lineWidth = 2;
+    for (let i = 0; i < 9; i++) { const y = y0 + 6 + i * ph / 9 + r() * 4; g.beginPath(); g.moveTo(x0 - 80, y); g.bezierCurveTo(x0 + pw * .3, y + (r() - .5) * 10, x0 + pw * .7, y + (r() - .5) * 10, x0 + pw + 80, y); g.stroke(); }
+    g.restore(); g.fillStyle = '#c9c3b6'; for (const xx of [x0 + 14, x0 + pw - 14]) { g.beginPath(); g.arc(xx, y0 + ph / 2, 6, 0, 6.3); g.fill(); }
+    colT = '#f6e6c4'; colS = '#e9d3a6'; trazo = ['#2a190a', 6];
+  } else if (est === 'tinta') {
+    g.beginPath(); g.moveTo(x0, y0 + 6);
+    for (let x = x0; x <= x0 + pw; x += 14) g.lineTo(x, y0 + (r() * 10));
+    for (let x = x0 + pw; x >= x0; x -= 14) g.lineTo(x, y0 + ph + (r() * 10));
+    g.closePath(); g.fillStyle = '#f2e9d2'; g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 12; g.shadowOffsetY = 4; g.fill(); g.shadowBlur = 0; g.shadowOffsetY = 0;
+    colT = '#1d1712'; colS = '#3a2e22';
+  } else if (est === 'oro') {
+    _caminoRedondo(g, x0, y0, pw, ph, 14);
+    const gr = g.createLinearGradient(0, y0, 0, y0 + ph); gr.addColorStop(0, '#fbe7a1'); gr.addColorStop(.35, '#e0b54a'); gr.addColorStop(.7, '#a8761f'); gr.addColorStop(1, '#e6c36a');
+    g.fillStyle = gr; g.fill(); g.lineWidth = 5; g.strokeStyle = '#5c3b0c'; g.stroke();
+    g.lineWidth = 2; g.strokeStyle = 'rgba(255,246,210,.7)'; _caminoRedondo(g, x0 + 8, y0 + 8, pw - 16, ph - 16, 9); g.stroke();
+    colT = '#3a2405'; colS = '#4e330a'; sombra = ['rgba(255,240,190,.7)', 0, 2];
+  }
+  const total = c.texto.length + (c.sub ? c.sub.length : 0), rango = L.rango;
+  const alfa = j => L.ent === 'escribe' ? clamp(frac * total * 1.0001 - j) : L.ent === 'runas' ? clamp(frac * total * 1.25 - rango[j]) : 1;
+  const pinta = (col, s, x, y) => {
+    if (trazo) { g.lineJoin = 'round'; g.lineWidth = trazo[1]; g.strokeStyle = trazo[0]; g.strokeText(s, x, y); }
+    if (sombra) { g.fillStyle = sombra[0]; g.fillText(s, x + sombra[1], y + sombra[2]); }
+    if (est === 'runa') { g.shadowColor = '#4fc3ff'; g.shadowBlur = 24; }
+    g.fillStyle = col; g.fillText(s, x, y); g.shadowBlur = 0;
+  };
+  g.font = `700 ${PX}px ${fam}`; _letras(g, c.texto, cx, yT, alfa, (s, x, y) => pinta(colT, s, x, y));
+  if (c.sub) { g.font = `400 ${SUB}px ${fam}`; const n0 = c.texto.length; _letras(g, c.sub, cx, yS, j => alfa(n0 + j), (s, x, y) => pinta(colS, s, x, y)); }
+  if (est === 'tinta') {     // subrayado a mano que se traza con el barrido
+    g.strokeStyle = '#7a1b12'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath();
+    const w = Math.min(pw - 30, g.measureText(c.texto).width + 30) * clamp(frac * 1.2), xa = cx - Math.min(pw - 30, g.measureText(c.texto).width + 30) / 2;
+    g.moveTo(xa, y0 + ph - 8); g.quadraticCurveTo(xa + w / 2, y0 + ph + 2, xa + w, y0 + ph - 10); g.stroke();
+  }
+  if (est === 'oro' && brillo >= 0 && brillo <= 1) {   // destello que la recorre
+    g.save(); _caminoRedondo(g, x0, y0, pw, ph, 14); g.clip(); g.globalCompositeOperation = 'lighter';
+    const xs = x0 - 120 + brillo * (pw + 240), gr = g.createLinearGradient(xs - 60, 0, xs + 60, 0);
+    gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(.5, 'rgba(255,250,220,.75)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = gr; g.setTransform(1, 0, -.35, 1, 0, 0); g.fillRect(xs - 60 + .35 * y0, y0, 120 + .35 * ph, ph); g.restore();
+  }
+  L.tex.needsUpdate = true;
+}
 async function capaLetrero(c) {
   if (!_fuenteLetrero) _fuenteLetrero = new FontFace('CinzelAtlas', 'url(/nucleo/datos/fuentes_atlas/Cinzel.ttf)').load()
     .then(f => { document.fonts.add(f); return 'CinzelAtlas'; }).catch(() => 'Georgia');
-  const fam = await _fuenteLetrero, PX = 64, SUB = 36, pad = 30, pico = 22;
+  const est = ENTRADA_LETRERO[c.estilo] ? c.estilo : 'placa', ent = DUR_ENTRADA[c.entrada] ? c.entrada : ENTRADA_LETRERO[est];
+  const fam = await _fuenteLetrero, PX = 64, SUB = 36, pad = 30, m = MARGEN_LETRERO[est];
   const cv = document.createElement('canvas'), g = cv.getContext('2d');
   g.font = `700 ${PX}px ${fam}`; const w1 = g.measureText(c.texto).width;
   g.font = `400 ${SUB}px ${fam}`; const w2 = c.sub ? g.measureText(c.sub).width : 0;
   const pw = Math.ceil(Math.max(w1, w2) + pad * 2), ph = Math.ceil(PX * 1.15 + (c.sub ? SUB * 1.3 : 0) + pad);
-  cv.width = pw + 8; cv.height = ph + pico + 8;
-  const x0 = 4, y0 = 4, rr = 10;
-  g.beginPath(); g.moveTo(x0 + rr, y0); g.lineTo(x0 + pw - rr, y0); g.quadraticCurveTo(x0 + pw, y0, x0 + pw, y0 + rr);
-  g.lineTo(x0 + pw, y0 + ph - rr); g.quadraticCurveTo(x0 + pw, y0 + ph, x0 + pw - rr, y0 + ph);
-  g.lineTo(x0 + pw / 2 + pico * .8, y0 + ph); g.lineTo(x0 + pw / 2, y0 + ph + pico); g.lineTo(x0 + pw / 2 - pico * .8, y0 + ph);
-  g.lineTo(x0 + rr, y0 + ph); g.quadraticCurveTo(x0, y0 + ph, x0, y0 + ph - rr); g.lineTo(x0, y0 + rr); g.quadraticCurveTo(x0, y0, x0 + rr, y0);
-  g.closePath(); g.fillStyle = 'rgba(46,31,19,.92)'; g.fill(); g.lineWidth = 5; g.strokeStyle = '#d6ac54'; g.stroke();
-  g.lineWidth = 1.5; g.strokeStyle = 'rgba(246,214,140,.5)'; g.strokeRect(x0 + 10, y0 + 10, pw - 20, ph - 20);
-  g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.font = `700 ${PX}px ${fam}`; g.fillStyle = '#f6d68c'; g.fillText(c.texto, x0 + pw / 2, y0 + pad / 2 + PX * .6);
-  if (c.sub) { g.font = `400 ${SUB}px ${fam}`; g.fillStyle = '#e8d3a8'; g.fillText(c.sub, x0 + pw / 2, y0 + pad / 2 + PX * 1.15 + SUB * .6); }
+  cv.width = pw + 8 + m[0] + m[1]; cv.height = ph + 8 + m[2] + m[3];
   const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+  const total = c.texto.length + (c.sub ? c.sub.length : 0), r = rnd((c.semilla || 3) + total);
+  const rango = Array.from({ length: total }, (_, i) => i).sort(() => r() - .5);   // runas: orden en que se encienden
+  const L = { g, cv, est, ent, fam, PX, SUB, pad, pw, ph, m, c, tex, rango };
+  let ultimo = null; const dibuja = (f, b) => { const k = `${f.toFixed(3)}|${b.toFixed(3)}`; if (k !== ultimo) { ultimo = k; _dibujaLetrero(L, f, b); } };
+  dibuja(1, -1);
   const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, sizeAttenuation: false }));
   sp.center.set(.5, 0); sp.renderOrder = 20; sp.frustumCulled = false; scene.add(sp);
+  const colLinea = { placa: '#f6d68c', pergamino: '#e7cf98', mision: '#ffd100', piedra: '#b9b4aa', runa: '#7fd8ff', cinta: '#e2b74f',
+    cartel: '#5a3d22', tinta: '#7a1b12', oro: '#ffe08a' }[est];
   const lg = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
-  const ln = new THREE.Line(lg, new THREE.LineBasicMaterial({ color: '#f6d68c', transparent: true, depthWrite: false }));
+  const ln = new THREE.Line(lg, new THREE.LineBasicMaterial({ color: colLinea, transparent: true, depthWrite: false }));
   ln.renderOrder = 19; ln.frustumCulled = false; scene.add(ln);
-  const pt = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,230,160,1)', 'rgba(255,200,90,0)'), transparent: true,
-    depthWrite: false, blending: THREE.AdditiveBlending }));
+  const pt = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial(est === 'runa' ? 'rgba(160,230,255,1)' : 'rgba(255,230,160,1)',
+    est === 'runa' ? 'rgba(80,190,255,0)' : 'rgba(255,200,90,0)'), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
   pt.renderOrder = 19; scene.add(pt);
-  const t0 = c.t0 ?? -1e9, t1 = c.t1 ?? 1e9, hf = (c.px || 28) / 1080 * (cv.height / PX);
+  const t0 = c.t0 ?? -1e9, t1 = c.t1 ?? 1e9, hf = (c.px || 28) / 1080 * (cv.height / PX), dIn = DUR_ENTRADA[ent] * (ent === 'escribe' ? clamp(total / 22, .6, 1.8) : 1);
+  const GEOM = { desenrolla: 1, barrido: 1, gira: 1, sube: 1 };
   actualizables.push(t => {
-    const k = (t < t0 ? 0 : rebote((t - t0) / .45)) * (1 - suave((t - t1) / .35)) * claves(c.op, t, 1);
-    sp.visible = ln.visible = pt.visible = k > .01; if (!sp.visible) return;
+    const pIn = t < t0 ? 0 : (t - t0) / dIn, kOut = 1 - suave((t - t1) / .35), op = claves(c.op, t, 1);
+    const vis = pIn > 0 && kOut > .01 && op > .01;
+    sp.visible = ln.visible = pt.visible = vis; if (!vis) return;
     camaraAhora(t);
-    const base = P(c.u, c.v, .05), top = P(c.u, c.v, c.dy ?? 3);
-    sp.position.copy(top);
+    const kin = clamp(pIn), kg = Math.min(kin, kOut);
+    let esc = 1, alfa = 1, alzar = 1, rot = 0, cae = 0, sx = 1, wipe = null, frac = 1;
+    if (ent === 'rebote') { esc = rebote(pIn); alfa = clamp(pIn * 3); }
+    else if (ent === 'desenrolla') { wipe = ['centro', Math.max(suave(kg), .02)]; alfa = clamp(pIn * 4); }
+    else if (ent === 'barrido') { wipe = ['izq', Math.max(suave(kg), .02)]; frac = suave(kin); }
+    else if (ent === 'escribe') { alfa = clamp(pIn * 6); frac = kin; }
+    else if (ent === 'sube') { alzar = suave(kg); alfa = clamp(alzar * 2.2); }
+    else if (ent === 'runas') { alfa = clamp(pIn * 3); frac = kin; }
+    else if (ent === 'gira') { sx = Math.max(Math.sin(kg * Math.PI / 2), .02); }
+    else if (ent === 'clavo') { cae = (1 - suave(Math.min(pIn, 1))) * ((c.dy ?? 3) * .8 + 1.5); const tau = t - t0 - dIn;
+      rot = tau > 0 ? .2 * Math.exp(-4.5 * tau) * Math.sin(15 * tau) : 0; alfa = clamp(pIn * 3); }
+    else if (ent === 'zoom') { esc = 1 + .7 * (1 - suave(kin)); alfa = suave(kin); }
+    if (!GEOM[ent]) esc *= kOut;
+    alfa *= kOut * op;
+    const brillo = est === 'oro' ? ((t - t0 - dIn * .6) % 3.4) / 1.0 : -1;
+    dibuja(frac, brillo >= 0 && brillo <= 1 ? brillo : -1);
+    const base = P(c.u, c.v, .05), top = P(c.u, c.v, c.dy ?? 3), arriba = P(c.u, c.v, (c.dy ?? 3) + cae);
+    sp.position.copy(arriba); if (alzar < 1) sp.position.lerpVectors(base, top, alzar);
     // sprite sin atenuación: alto en pantalla = escala × proyección[5] / 2 → escala = fracción × 2 / proyección[5]
-    const h = hf * 2 / camera.projectionMatrix.elements[5] * Math.max(k, .001);
-    sp.scale.set(h * cv.width / cv.height, h, 1); sp.material.opacity = clamp(k);
-    const lp = lg.attributes.position; lp.setXYZ(0, base.x, base.y, base.z); lp.setXYZ(1, top.x, top.y, top.z); lp.needsUpdate = true;
-    ln.material.opacity = clamp(k) * .8;
-    pt.position.copy(base); pt.scale.setScalar(.9 * clamp(k)); pt.material.opacity = clamp(k) * .9;
+    const h = hf * 2 / camera.projectionMatrix.elements[5] * Math.max(esc, .001);
+    let ancho = h * cv.width / cv.height * sx;
+    if (wipe) { const kw = wipe[1]; ancho *= kw; tex.repeat.x = kw; tex.offset.x = wipe[0] === 'centro' ? (1 - kw) / 2 : 0;
+      sp.center.set(wipe[0] === 'centro' ? .5 : Math.min(.5 / kw, 50), 0); }
+    sp.scale.set(ancho, h, 1); sp.material.opacity = clamp(alfa); sp.material.rotation = rot;
+    const lp = lg.attributes.position; lp.setXYZ(0, base.x, base.y, base.z); lp.setXYZ(1, sp.position.x, sp.position.y, sp.position.z); lp.needsUpdate = true;
+    ln.material.opacity = clamp(alfa) * .8;
+    pt.position.copy(base); pt.scale.setScalar(.9 * clamp(alfa)); pt.material.opacity = clamp(alfa) * .9;
   });
 }
 
@@ -4310,10 +4508,26 @@ function capaAmbiente(c) {
   });
 }
 
+// SOMBRA AJUSTADA (8-dic, el usuario: «no tienes sombras en el tuyo»): la cámara de sombra cubría ±70-115 u fijos = cada
+// texel de 3-6 cm de mapa → sombras borrosas y pálidas. Ahora se centra cada cuadro en lo que mira la cámara y su tamaño sigue
+// a la distancia (±0,95 × dist, entre 14 y 115): a dist 30 la sombra es 4-8 veces más nítida. Con ambientación o E.sombra
+// ({min, max, k}); sin ellas, como antes (las tomas viejas no cambian si se re-renderiza un tramo).
+const _rcSol = new THREE.Raycaster(), _plSol = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), _fcSol = new THREE.Vector3(), _dSol = new THREE.Vector3();
+function ajustarSol() {
+  if (!(E.ambientacion || E.sombra) || E.sombra === false || E._escritorio) return;
+  camera.updateMatrixWorld(); _rcSol.setFromCamera({ x: 0, y: 0 }, camera);
+  if (!_rcSol.ray.intersectPlane(_plSol, _fcSol)) _fcSol.set(camera.position.x, 0, camera.position.z);
+  const S = typeof E.sombra === 'object' ? E.sombra : {};
+  const r = Math.min(S.max ?? 115, Math.max(S.min ?? 14, distFoco * (S.k ?? .95)));
+  const [sx, sy, sz] = E.sol || [-40, 70, -30]; _dSol.set(sx, sy, sz).normalize();
+  sol.position.copy(_fcSol).addScaledVector(_dSol, 160); sol.target.position.copy(_fcSol); sol.target.updateMatrixWorld();
+  Object.assign(sol.shadow.camera, { left: -r, right: r, top: r, bottom: -r, near: 1, far: 340 }); sol.shadow.camera.updateProjectionMatrix();
+}
+
 window.cuadro = t => {
   ultimoT = t;
   for (const f of actualizables) f(t);
-  luces(t); camaraEn(t);
+  luces(t); camaraEn(t); ajustarSol();
   renderDOF(t);
   const a = {};
   for (const [id, fn] of Object.entries(anclasDef)) {

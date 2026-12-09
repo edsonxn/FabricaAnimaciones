@@ -335,10 +335,16 @@ def _con_campana(m, cid):
     p = cfg.get("promo_canal")
     if p and p["url"] not in m["descripcion"]:
         lineas.append(f"{p['linea']}: {p['url']}")
-    if not lineas:
-        return m
-    intro, _, resto = m["descripcion"].partition("\n\n")
-    return dict(m, descripcion=f"{intro}\n\n" + "\n".join(lineas) + (f"\n\n{resto}" if resto else ""))
+    if lineas:
+        intro, _, resto = m["descripcion"].partition("\n\n")
+        m = dict(m, descripcion=f"{intro}\n\n" + "\n".join(lineas) + (f"\n\n{resto}" if resto else ""))
+    # 9-dic-2026 (tes_tesoros_escondidos): YouTube cuenta BYTES (UTF-8, tope 5000), no caracteres; 4857 caracteres + estas
+    # dos líneas = 5212 bytes y la API solo dijo «invalidDescription». Avisar antes de subir, con cuánto sobra.
+    nb = len(m["descripcion"].encode("utf-8"))
+    if nb > 5000:
+        raise SystemExit(f"la descripción final (con campaña y canal hermano) pesa {nb} bytes UTF-8 y YouTube acepta 5000: "
+                         f"recorta ~{nb - 4950} bytes de youtube.json")
+    return m
 
 
 def _snippet(m, previo=None):

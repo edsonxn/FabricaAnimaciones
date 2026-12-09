@@ -71,6 +71,14 @@ def revisar(carpeta):
     for n, a, b in tarde:
         out.append(("ERROR", f"{n} ({a:.0f}-{b:.0f} s) cae en el último {100 - corte} % del video: ahí ya no va Atlas, "
                              f"cámbiala por clips reales + MG o súbela al principio"))
+    # 9-dic-2026 (tes_tesoros_escondidos): la cuota salía OK leyendo _lista.json, pero efectos.py no declaraba las tomas como
+    # FX `video` y el MASTER salió SIN Atlas. Si efectos.py no las nombra (ni lee una _lista.json), el render no las dibuja.
+    efx = os.path.join(carpeta, "efectos.py")
+    if os.path.exists(efx):
+        txt = open(efx, encoding="utf-8").read()
+        if "_lista.json" not in txt and not any(n in txt for n, _, _ in ts):
+            out.append(("ERROR", "efectos.py no mete las tomas Atlas como FX tipo «video» (ni lee atlas/_lista.json): "
+                                 "el render saldría SIN Atlas. Ejemplo: bloque TOMAS de videos/tes_tesoros_escondidos/efectos.py"))
     if not any(a < GANCHO_S for _, a, _ in ts):
         out.append(("AVISO", f"ninguna toma Atlas en el primer minuto: el Atlas es el gancho (RGC §R64)"))
     frente = sum(max(0.0, min(b, FRENTE[0] / 100 * total) - a) for _, a, b in ts)

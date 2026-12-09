@@ -1,0 +1,211 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   8.98,
+   8
+  ],
+  [
+   9.8,
+   7
+  ]
+ ],
+ "focoRango": 0.22,
+ "estrella": "«siguiendo el fondo» → el sello se enciende en el mar y su haz baja al cofre hundido → principio 6",
+ "sol": [
+  -40,
+  70,
+  -30
+ ],
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 9.8,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": [
+    [
+     0.0,
+     0.23
+    ],
+    [
+     3.04,
+     0.19
+    ],
+    [
+     8.98,
+     0.25
+    ],
+    [
+     9.8,
+     0.22
+    ]
+   ]
+  },
+  {
+   "tipo": "gota",
+   "u": 0.4755,
+   "v": 0.1412,
+   "alto": 4,
+   "t0": 0.84,
+   "dur": 0.7,
+   "color": "#7fb8e0",
+   "tam": 0.6
+  },
+  {
+   "tipo": "anillos_puesto_t3",
+   "u": 0.4803,
+   "v": 0.16419999999999998,
+   "n": 12,
+   "r0": 0.25,
+   "paso": 0.09,
+   "ancho": 0.035,
+   "color": "#e9d9a8",
+   "t0": 2.92,
+   "dur": 1.0,
+   "ritmo": "eo",
+   "diana": 5.42,
+   "colorDiana": "#a3180c",
+   "cierra": 0.7,
+   "cruz": false,
+   "dy": 0.06,
+   "op": [
+    [
+     6.38,
+     1
+    ],
+    [
+     6.88,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.4803,
+     0.16419999999999998
+    ],
+    [
+     0.4773,
+     0.1507
+    ],
+    [
+     0.4735,
+     0.1392
+    ]
+   ],
+   "t0": 5.98,
+   "dur": 1.5,
+   "color": "#1d4f7a",
+   "borde": "#eaf3ff",
+   "ancho": 0.3,
+   "guion": 0.8,
+   "hueco": 0.5,
+   "punta": true,
+   "puntaColor": "#bfe3ff",
+   "op": [
+    [
+     6.08,
+     1
+    ],
+    [
+     9.2,
+     1
+    ],
+    [
+     9.6,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "sello",
+   "u": 0.4735,
+   "v": 0.1372,
+   "radio": 1.7,
+   "color": "#7fd6ff",
+   "t0": 7.4,
+   "dur": 0.7,
+   "gira": 6,
+   "haz": -5,
+   "dy": 0.05,
+   "op": [
+    [
+     7.5,
+     1
+    ],
+    [
+     9.4,
+     1
+    ],
+    [
+     9.75,
+     0
+    ]
+   ],
+   "estrella": "«siguiendo el fondo» → el sello se enciende en el mar y su haz baja al cofre hundido → principio 6"
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.495,
+   "v": 0.18,
+   "dist": 31,
+   "incl": 56,
+   "giro": -5
+  },
+  {
+   "t": 1.64,
+   "u": 0.482,
+   "v": 0.158,
+   "dist": 33,
+   "incl": 65,
+   "giro": -4
+  },
+  {
+   "t": 3.34,
+   "u": 0.482,
+   "v": 0.164,
+   "dist": 18,
+   "incl": 59,
+   "giro": 0
+  },
+  {
+   "t": 6.38,
+   "u": 0.478,
+   "v": 0.152,
+   "dist": 23,
+   "incl": 62,
+   "giro": 2
+  },
+  {
+   "t": 9.08,
+   "u": 0.474,
+   "v": 0.14,
+   "dist": 16,
+   "incl": 66,
+   "giro": 3
+  },
+  {
+   "t": 9.8,
+   "u": 0.477,
+   "v": 0.148,
+   "dist": 26,
+   "incl": 62,
+   "giro": 1
+  }
+ ]
+}

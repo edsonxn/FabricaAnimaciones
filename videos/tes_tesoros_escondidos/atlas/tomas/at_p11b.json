@@ -1,0 +1,199 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   1.255,
+   8
+  ],
+  [
+   6.1,
+   7
+  ]
+ ],
+ "focoRango": 0.22,
+ "estrella": "«el mapa te manda» → el pergamino del mapa IX vuela de la choza a la cascada → principio 3",
+ "sol": [
+  -40,
+  70,
+  -30
+ ],
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 6.1,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": [
+    [
+     0.0,
+     0.22
+    ],
+    [
+     1.255,
+     0.19
+    ],
+    [
+     6.1,
+     0.23
+    ]
+   ]
+  },
+  {
+   "tipo": "pergamino",
+   "de": [
+    0.6987,
+    0.5462
+   ],
+   "a": [
+    0.9271,
+    0.8143
+   ],
+   "t0": 0.05,
+   "parte": 0.525,
+   "dur": 1.15,
+   "dy": 0.6,
+   "arco": 7,
+   "tam": 1.5,
+   "op": [
+    [
+     0.0,
+     1
+    ],
+    [
+     5.5,
+     1
+    ],
+    [
+     5.9,
+     0
+    ]
+   ],
+   "estrella": "«el mapa te manda» → el pergamino del mapa IX vuela de la choza a la cascada → principio 3"
+  },
+  {
+   "tipo": "pozo",
+   "u": 0.9271,
+   "v": 0.8143,
+   "radio": 0.9,
+   "color": "#6fc8ff",
+   "color2": "#e6f7ff",
+   "t0": 1.155,
+   "dur": 0.8,
+   "intensidad": 30,
+   "dy": 0.05,
+   "op": [
+    [
+     5.5,
+     1
+    ],
+    [
+     5.9,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "letrero",
+   "texto": "HONDONADA DEL TIMÓN ROTO",
+   "estilo": "pergamino",
+   "u": 0.905,
+   "v": 0.842,
+   "t0": 2.225,
+   "t1": 5.75,
+   "px": 48
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.883,
+    0.791
+   ],
+   "a": [
+    0.9211,
+    0.8113
+   ],
+   "t0": 4.415,
+   "dur": 0.7,
+   "color": "#8e1b14",
+   "oro": "#e9d9a8",
+   "borde": "#1a0c08",
+   "ancho": 0.55,
+   "arco": 1.0,
+   "curva": -0.15,
+   "op": [
+    [
+     4.515,
+     1
+    ],
+    [
+     5.6,
+     1
+    ],
+    [
+     5.95,
+     0
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.71,
+   "v": 0.56,
+   "dist": 26,
+   "incl": 60,
+   "giro": 2
+  },
+  {
+   "t": 1.075,
+   "u": 0.81,
+   "v": 0.69,
+   "dist": 50,
+   "incl": 60,
+   "giro": 4
+  },
+  {
+   "t": 1.455,
+   "u": 0.918,
+   "v": 0.806,
+   "dist": 19,
+   "incl": 61,
+   "giro": 6
+  },
+  {
+   "t": 2.675,
+   "u": 0.915,
+   "v": 0.812,
+   "dist": 21,
+   "incl": 61,
+   "giro": 18
+  },
+  {
+   "t": 4.715,
+   "u": 0.903,
+   "v": 0.8,
+   "dist": 27,
+   "incl": 59,
+   "giro": 16
+  },
+  {
+   "t": 6.1,
+   "u": 0.903,
+   "v": 0.8,
+   "dist": 30,
+   "incl": 59,
+   "giro": 15
+  }
+ ]
+}

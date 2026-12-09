@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.071,
+  "tipo": "video",
+  "texto": "En Skyrim hay una choza junto al camino que casi todos hemos visto. Y casi nadie ha bajado a su sótano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.071,
+  "t1": 17.012,
+  "tipo": "video",
+  "texto": "Ahí abajo hay un botón en la pared. Y detrás, una cueva entera, con un tesoro que el mapa no marca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.012,
+  "t1": 27.228,
+  "tipo": "video",
+  "texto": "Hoy, quince tesoros escondidos de Skyrim que nunca encontraste: dónde están, cómo se llega, y por qué casi nadie los ve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 27.228,
+  "t1": 33.148,
+  "tipo": "video",
+  "texto": "Y quédate hasta el número uno: la espada del último superviviente de un templo de los Cuchillas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.148,
+  "t1": 40.946,
+  "tipo": "video",
+  "texto": "Que no aparece si llegas por la misión de siempre. Número quince. Guarda Pineda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 40.946,
+  "t1": 49.732,
+  "tipo": "video",
+  "texto": "Está en Falkreath, entre los pinos, al oeste de Helgen. Desde fuera es una choza más, con cerradura de nivel adepto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 49.732,
+  "t1": 57.958,
+  "tipo": "video",
+  "texto": "En el sótano, junto a una estantería, hay un botón en la pared. Púlsalo, y la estantería se abre a un túnel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 57.958,
+  "t1": 67.598,
+  "tipo": "video",
+  "texto": "Abajo hay una guarida de bandidos con muros de tumba nórdica. Su jefa, Rigel Brazo Fuerte, lleva la llave de la sala del tesoro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.598,
+  "t1": 76.957,
+  "tipo": "video",
+  "texto": "cerradura de maestro, dardos y lanzas. Dentro, en un sarcófago: lingotes de oro y de plata, mena de ébano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.957,
+  "t1": 85.038,
+  "tipo": "video",
+  "texto": "gemas, un yelmo encantado y el Molde de plata curioso. Y en una carta, su padre le contesta:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.038,
+  "t1": 95.093,
+  "tipo": "video",
+  "texto": "«¡Usa esos brazos recios que tienes, chica! ¡Y deja de mandarme dinero!». La única bandida de Skyrim que asalta caminos para mantener a su papá.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.093,
+  "t1": 101.572,
+  "tipo": "video",
+  "texto": "Y su papá no quiere. Número catorce. Azote de trols.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 101.572,
+  "t1": 110.866,
+  "tipo": "video",
+  "texto": "En la Cuenca, al oeste de la Torre Cuna de Piedra, hay un risco que el mapa no marca. Y ahí viven dos trols.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 110.866,
+  "t1": 120.558,
+  "tipo": "video",
+  "texto": "Entre cráneos y huesos hay un cadáver con nombre: Frofnir Azote de Trols. Lleva un martillo de guerra de acero que se llama,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.558,
+  "t1": 128.462,
+  "tipo": "video",
+  "texto": "cómo no, Azote de trols. Quema con quince puntos de fuego. Pero solo a los trols.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.462,
+  "t1": 136.528,
+  "tipo": "video",
+  "texto": "Un hombre con el arma, el apellido y la vocación. Y los trols, que no leyeron nada de eso, siguen vivos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.528,
+  "t1": 147.188,
+  "tipo": "video",
+  "texto": "Javier nos contó que hizo pollo frito con una gallina de Cauce Boscoso, y el pueblo le dejó claro que eran vegetarianos. Javier, estos dos no lo son.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.188,
+  "t1": 157.67,
+  "tipo": "video",
+  "texto": "Lleva fuego. Fabrizio dice que lo que más le gusta del canal es la sección de anulación de haters y elevación de lovers.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 157.67,
+  "t1": 162.613,
+  "tipo": "video",
+  "texto": "Considérate elevado, Fabrizio. Ahora, la otra mitad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.613,
+  "t1": 171.039,
+  "tipo": "video",
+  "texto": "Rina escribió que dejar que un canal como este te diga lo que debes hacer es no tener ni un miligramo de criterio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.039,
+  "t1": 180.186,
+  "tipo": "video",
+  "texto": "Rina, hoy no te digo qué hacer. Te digo dónde está el oro. Lo que hagas con él ya depende de tu miligramo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.186,
+  "t1": 188.754,
+  "tipo": "video",
+  "texto": "Número trece. Los cofres hundidos del Martillo del Mar. Al noroeste de Lucero del Alba hay un barco encallado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 188.754,
+  "t1": 197.846,
+  "tipo": "video",
+  "texto": "Sale en el mapa, y casi todos lo saquean y se van. En el camarote, un esqueleto en su cama, aplastado por un cofre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.846,
+  "t1": 207.59,
+  "tipo": "video",
+  "texto": "Eso es lo fácil. Lo escondido está mar adentro. Desde la punta noroeste de la lengua de tierra donde encalló, nada recto al norte,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.59,
+  "t1": 215.209,
+  "tipo": "video",
+  "texto": "siguiendo el fondo. Junto a una roca sumergida hay un cofre de cerradura experta, lleno de botín,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.209,
+  "t1": 223.304,
+  "tipo": "video",
+  "texto": "con el libro «Sithis», que te sube Alteración. Del barco no se sabe ni de dónde venía ni a dónde iba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.304,
+  "t1": 234.364,
+  "tipo": "video",
+  "texto": "Solo queda un muerto aplastado por su propio cofre. Que también es una forma de cuidar el tesoro. Número doce. El tesoro del muerto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 234.364,
+  "t1": 241.764,
+  "tipo": "video",
+  "texto": "Muy al noreste de Hibernalia, más allá del naufragio del Guerra de Invierno, hay un islote en el mar helado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.764,
+  "t1": 252.174,
+  "tipo": "video",
+  "texto": "Sin nombre y sin marcador. Sigue la orilla al norte desde el naufragio, y rodea a nado unas rocas de hielo, por la derecha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 252.174,
+  "t1": 257.974,
+  "tipo": "video",
+  "texto": "Bajo una bandera hay un esqueleto, seis lingotes de oro, una daga encantada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.974,
+  "t1": 267.999,
+  "tipo": "video",
+  "texto": "y el libro «Mendigo», que sube Carterismo. Alguien enterró su tesoro, plantó una bandera para encontrarlo, y se murió encima.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.999,
+  "t1": 274.915,
+  "tipo": "video",
+  "texto": "El plan salió a medias. Juan Carlos dice que es nuevo en el canal, pero que lleva años jugando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 274.915,
+  "t1": 284.59,
+  "tipo": "video",
+  "texto": "Juan Carlos, este islote también lleva años ahí. Y nadie le ha hecho caso. Número once.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 284.59,
+  "t1": 292.525,
+  "tipo": "video",
+  "texto": "Lorenzo el afortunado. En la Marca Oriental, en la orilla del río Blanco, frente a la Prisión abandonada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.525,
+  "t1": 301.52,
+  "tipo": "video",
+  "texto": "hay una choza destrozada. Dentro está Lorenzo, un bandido. Le cayó un árbol encima, en su propia casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.52,
+  "t1": 308.115,
+  "tipo": "video",
+  "texto": "En el bolsillo lleva el Mapa del tesoro nueve. Y «La sensual doncella argoniana».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 308.115,
+  "t1": 318.91,
+  "tipo": "video",
+  "texto": "El mapa te manda a una cascada junto a la Hondonada del Timón Roto, al sureste de Riften. El truco: ese cofre no aparece hasta que recoges el mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.91,
+  "t1": 327.489,
+  "tipo": "video",
+  "texto": "Puedes pasar cien veces por esa cascada, y ahí no hay nada. Lorenzo el afortunado: un árbol en la cabeza,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.489,
+  "t1": 335.43,
+  "tipo": "video",
+  "texto": "y ese libro en el bolsillo. En Skyrim, hasta los apodos tienen sentido del humor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.43,
+  "t1": 344.456,
+  "tipo": "video",
+  "texto": "Número diez. El botín de Punta de la Arpía, que te llevas sin entrar. En la Cuenca, al oeste de Puente del Dragón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.456,
+  "t1": 354.929,
+  "tipo": "video",
+  "texto": "Punta de la Arpía son unas ruinas tomadas por un cuervo sombrío. Casi todos entran por la puerta. Lo mejor está fuera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 354.929,
+  "t1": 361.929,
+  "tipo": "video",
+  "texto": "Trepa la ladera a la izquierda de la puerta hasta lo alto de la cascada: ahí están Gracia de depredador,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.929,
+  "t1": 370.988,
+  "tipo": "video",
+  "texto": "unas botas que apagan tus pasos, y un cofre. Luego ve hacia la izquierda por la colina, y salta a la plataforma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.988,
+  "t1": 379.608,
+  "tipo": "video",
+  "texto": "En la mano de una bruja muerta está Espina sangrienta: una daga que atrapa almas. Y que además drena salud,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.608,
+  "t1": 387.184,
+  "tipo": "video",
+  "texto": "aunque su descripción no lo diga. Una daga que miente en su propia ficha. Y era de una bruja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.184,
+  "t1": 394.32,
+  "tipo": "video",
+  "texto": "Qué sorpresa. Número nueve. El Laberinto de Shalidor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 394.32,
+  "t1": 404.747,
+  "tipo": "video",
+  "texto": "En la Marca de Hjaal, a la entrada de Laberintia, hay un laberinto de muros de piedra. Casi todos pasan corriendo, camino de la misión del Colegio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.747,
+  "t1": 411.992,
+  "tipo": "video",
+  "texto": "Dentro hay un cadáver calcinado, con una nota: «Entra dos veces, sal solo una.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 411.992,
+  "t1": 423.378,
+  "tipo": "video",
+  "texto": "La alteración te llevará a la destrucción. Solo la ilusión te mostrará la senda de la restauración. No conjures, intenta ser conjurado».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 423.378,
+  "t1": 429.558,
+  "tipo": "video",
+  "texto": "No es poesía: es la solución. Cada muro lleva el sigilo de una escuela,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.558,
+  "t1": 439.645,
+  "tipo": "video",
+  "texto": "y se abre con un hechizo de esa escuela, en ese orden. En la última prueba, te conjuran a ti un dremora y sus atronachs.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.645,
+  "t1": 448.154,
+  "tipo": "video",
+  "texto": "El premio es la Diadema de sabio: los hechizos de las cinco escuelas te cuestan un cinco por ciento menos de magia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.154,
+  "t1": 455.535,
+  "tipo": "video",
+  "texto": "El de la entrada tenía la nota en la mano. Leerla, la leyó. Entenderla, ya vemos que no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.535,
+  "t1": 463.945,
+  "tipo": "video",
+  "texto": "Dante es novato con los mods, y pide una guía para instalarlos. Anotado, Dante. Este tesoro no necesita ninguno:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 463.945,
+  "t1": 473.43,
+  "tipo": "video",
+  "texto": "solo leer mejor que el de la entrada. Y Edatronash escribió que en el video de las cosas que haces mal me equivoqué:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 473.43,
+  "t1": 480.122,
+  "tipo": "video",
+  "texto": "que encantar da más experiencia cuanto más caro es el encantamiento. Lo volví a mirar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 480.122,
+  "t1": 489.402,
+  "tipo": "video",
+  "texto": "Al encantar, el juego da la misma experiencia por cada objeto: no importan el valor, ni el efecto, ni el tamaño del alma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 489.402,
+  "t1": 500.324,
+  "tipo": "video",
+  "texto": "Lo que sí cambia según el efecto es desencantar. Edatronash, gastar un alma grande para subir Encantamiento es pagar un chicle con un billete grande.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 500.324,
+  "t1": 509.953,
+  "tipo": "video",
+  "texto": "Te dan el mismo chicle, y el billete se queda en la tienda. Número ocho. La Mina de la Posibilidad Fugaz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 509.953,
+  "t1": 518.792,
+  "tipo": "video",
+  "texto": "En la Grieta, al este de Riften, hay una mina abandonada. Y según su propio diario, dentro no hay nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 518.792,
+  "t1": 524.812,
+  "tipo": "video",
+  "texto": "El diario es de Hadrir. Su compañero Bern llegó con el título de una vieja mina de oro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.812,
+  "t1": 534.405,
+  "tipo": "video",
+  "texto": "y excavaron tres semanas sin sacar ni una veta. Y Bern insistía, una y otra vez: «Solo un poco más, Hadrir».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.405,
+  "t1": 542.44,
+  "tipo": "video",
+  "texto": "«Estamos muy cerca, Hadrir». Un día, Hadrir volvió de Riften, y Bern ya no estaba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.44,
+  "t1": 549.14,
+  "tipo": "video",
+  "texto": "Lo último que escribió: «Bern, si encuentras esto, esperaba más de ti».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.14,
+  "t1": 561.465,
+  "tipo": "video",
+  "texto": "Ahora sube a la repisa que hay detrás de la cascada de la mina. Al fondo de un pasillo corto: tres vetas de oro. Y un esqueleto bajo un derrumbe, abrazado a su pico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 561.465,
+  "t1": 570.801,
+  "tipo": "video",
+  "texto": "Bern nunca se largó. Encontró el oro, y se le vino el techo encima. Y Hadrir lo maldijo sin saber que estaba detrás del agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 570.801,
+  "t1": 577.321,
+  "tipo": "video",
+  "texto": "Manyacds no sabe cómo llegó al canal, pero dice que encontró oro. Gracias, algoritmo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 577.321,
+  "t1": 585.43,
+  "tipo": "video",
+  "texto": "Bern también encontró oro, Manyacds. Tú, por lo menos, sigues aquí para contarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.43,
+  "t1": 595.319,
+  "tipo": "video",
+  "texto": "Número siete. El hacha detrás del trono. En Hibernalia, al suroeste de la ciudad, está el Túmulo de la Cuaderna del Hierro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 595.319,
+  "t1": 602.292,
+  "tipo": "video",
+  "texto": "Al fondo espera el Señor de la guerra Gathrik, en un trono que da la espalda a la entrada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.292,
+  "t1": 609.564,
+  "tipo": "video",
+  "texto": "Lo matas, abres su cofre, y te vas por el atajo. Y nunca miras detrás del trono.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 609.564,
+  "t1": 620.437,
+  "tipo": "video",
+  "texto": "Ahí está el Hacha de combate de acero de alma exaltada. Su encantamiento es único: quema y atrapa almas, las dos cosas a la vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 620.437,
+  "t1": 626.741,
+  "tipo": "video",
+  "texto": "Y si la desencantas, aprendes ese encantamiento doble para tus propias armas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 626.741,
+  "t1": 636.398,
+  "tipo": "video",
+  "texto": "Un señor de la guerra que guarda su mejor arma detrás de la silla. Como el control remoto, pero con fuego. Número seis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.398,
+  "t1": 645.637,
+  "tipo": "video",
+  "texto": "La granja que borraron del juego. En Carrera Blanca, al sureste del Campamento del Árbol Somnoliento, hay unas ruinas sin nombre:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.637,
+  "t1": 653.436,
+  "tipo": "video",
+  "texto": "piedras enormes, y tres pilares giratorios con una serpiente, una ballena y un águila.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 653.436,
+  "t1": 662.955,
+  "tipo": "video",
+  "texto": "En el editor del juego, el lugar sí tiene nombre: la granja Barleydark, una granja que se empezó y nunca se terminó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.955,
+  "t1": 670.695,
+  "tipo": "video",
+  "texto": "La solución está en las piedras de alrededor. Gira los pilares, tira de la palanca, y se abre una reja:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 670.695,
+  "t1": 681.558,
+  "tipo": "video",
+  "texto": "abajo, un esqueleto y un cofre. Pero si te equivocas y tiras de la palanca, tienes que esperar treinta días del juego para volver a intentarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 681.558,
+  "t1": 689.934,
+  "tipo": "video",
+  "texto": "Una granja sin casa, sin granjero y sin cosecha. Lo único que terminaron fue el cofre. Prioridades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.934,
+  "t1": 700.396,
+  "tipo": "video",
+  "texto": "Marco dice que pasan los años y no deja de aprender algo nuevo de Skyrim. Marco, de esta granja ni sus constructores se acuerdan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 700.396,
+  "t1": 706.022,
+  "tipo": "video",
+  "texto": "Por cierto, Juan Pe escribió que cansa tanta inteligencia artificial.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 706.022,
+  "t1": 716.528,
+  "tipo": "video",
+  "texto": "Juan, lo escribiste en un canal de Skyrim, un juego donde guardias, tenderos y bandidos se mueven con un sistema que Bethesda llamó Radiant AI.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 716.528,
+  "t1": 723.668,
+  "tipo": "video",
+  "texto": "O sea, que la IA te cansa desde hace más de diez años. Pero aquella te mete a la cárcel por un tenedor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 723.668,
+  "t1": 732.496,
+  "tipo": "video",
+  "texto": "Esta, por lo menos, te dice dónde está el oro. Número cinco. El Arco negro enano del destino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.496,
+  "t1": 740.706,
+  "tipo": "video",
+  "texto": "En Solstheim, al sur del Templo de Miraak, están las ruinas enanas de Kagrumez. Al fondo, una puerta que,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 740.706,
+  "t1": 750.879,
+  "tipo": "video",
+  "texto": "según quien la encontró, nadie ha abierto desde los tiempos de los enanos. Para abrirla necesitas cuatro de las cinco gemas de resonancia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.879,
+  "t1": 758.382,
+  "tipo": "video",
+  "texto": "Dos las lleva un saqueador muerto en las ruinas. Las otras, el juego las repartió por media isla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.382,
+  "t1": 766.868,
+  "tipo": "video",
+  "texto": "Cada combinación de gemas abre una arena llena de autómatas enanos. Tres arenas después, la puerta cede.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 766.868,
+  "t1": 775.378,
+  "tipo": "video",
+  "texto": "Dentro, diamantes, y el arco: cada flecha tiene la mitad de probabilidades de robar salud, aguante y magia,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 775.378,
+  "t1": 784.974,
+  "tipo": "video",
+  "texto": "cada una por separado. Raleth Eldri, el que encontró la puerta, escribió que contrataría a gente que solo se moviera por el tesoro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 784.974,
+  "t1": 792.9,
+  "tipo": "video",
+  "texto": "Él está muerto en su tienda. Su saqueador, muerto dentro. Con dos gemas en el bolsillo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.9,
+  "t1": 800.144,
+  "tipo": "video",
+  "texto": "Número cuatro. El mapa del tesoro que te cruza medio Skyrim. En la costa helada de Hibernalia,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 800.144,
+  "t1": 809.628,
+  "tipo": "video",
+  "texto": "al sureste de la Cueva de la Costa Lúgubre, hay dos cazadores muertos, dos horkers muertos, y un horker vivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 809.628,
+  "t1": 819.028,
+  "tipo": "video",
+  "texto": "Uno de los cazadores, a veces tapado por un horker, lleva el Mapa del tesoro ocho. Y el mapa te manda al otro extremo del norte:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 819.028,
+  "t1": 827.922,
+  "tipo": "video",
+  "texto": "a Puente del Dragón, en Haafingar. La llave está en un morral, al pie de uno de cinco árboles al sur del puente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 827.922,
+  "t1": 835.858,
+  "tipo": "video",
+  "texto": "Y el cofre, con cerradura de maestro, bajo el agua del río Karth. Dos cazadores contra tres horkers.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 835.858,
+  "t1": 842.93,
+  "tipo": "video",
+  "texto": "Ganaron los horkers. Y el que sobrevivió se quedó de guardia. Por si vuelves.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 842.93,
+  "t1": 852.94,
+  "tipo": "video",
+  "texto": "Un momento. Casi nueve de cada diez personas que ven este canal no están suscritas. Somos siete mil quinientos, camino de diez mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 852.94,
+  "t1": 862.93,
+  "tipo": "video",
+  "texto": "Si hoy te llevas un tesoro, suscribirte es gratis. Y, a diferencia del cofre del río, no necesita llave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 862.93,
+  "t1": 869.85,
+  "tipo": "video",
+  "texto": "Número tres. El arco que no está a la venta. En Solstheim, al sur de Kagrumez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 869.85,
+  "t1": 879.51,
+  "tipo": "video",
+  "texto": "hay un puesto comercial en ruinas. De día, vacío. Entre la medianoche y las cinco de la mañana aparece un mercader dunmer,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 879.51,
+  "t1": 886.476,
+  "tipo": "video",
+  "texto": "Falas Selvayn, con el Arco de cristal del príncipe ciervo. Es un arco que crece contigo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 886.476,
+  "t1": 894.666,
+  "tipo": "video",
+  "texto": "te da cinco de salud y de aguante, y cinco más por cada veinte animales que caces con él, hasta veinticinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 894.666,
+  "t1": 903.94,
+  "tipo": "video",
+  "texto": "El príncipe ciervo es Hircine, el daedra de la caza. El problema: Falas no lo vende. Y es esencial:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 903.94,
+  "t1": 913.233,
+  "tipo": "video",
+  "texto": "no puede morir. Con la ventaja de Carterismo Dirección errónea, se lo robas. Sin ella, le metes un arma en el bolsillo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 913.233,
+  "t1": 921.477,
+  "tipo": "video",
+  "texto": "se la equipa, suelta el arco, y ya se lo puedes comprar. Un mercader que abre a medianoche, en unas ruinas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 921.477,
+  "t1": 931.709,
+  "tipo": "video",
+  "texto": "con un arco que no vende. Falas, eso no es una tienda, es una coartada. Y Pacholeny pidió objetos que se pierden o que se nivelan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 931.709,
+  "t1": 938.97,
+  "tipo": "video",
+  "texto": "Este se nivela contigo. Y el número uno, se pierde. Número dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 938.97,
+  "t1": 947.962,
+  "tipo": "video",
+  "texto": "El fantasma de las Ruinas de Kjenstag. En la Marca de Hjaal, al este de Morthal, hay unas ruinas con un sarcófago.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 947.962,
+  "t1": 957.343,
+  "tipo": "video",
+  "texto": "Si llegas de noche, entre las ocho y las cinco, un fantasma sale corriendo. No ataca: quiere que lo sigas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 957.343,
+  "t1": 965.373,
+  "tipo": "video",
+  "texto": "Te lleva a un túmulo sin marcar, junto al campamento de los Capas de la Tormenta, donde dos bandidos saquean una tumba:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 965.373,
+  "t1": 973.188,
+  "tipo": "video",
+  "texto": "un draugr momificado, un arma, una joya y un escudo. Pero si encuentras el túmulo antes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 973.188,
+  "t1": 982.605,
+  "tipo": "video",
+  "texto": "de día, y abres la trampilla, el fantasma ya no aparece. Y lo más oscuro: si matas al fantasma por el camino,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 982.605,
+  "t1": 992.318,
+  "tipo": "video",
+  "texto": "de sus cenizas sacas una armadura nórdica antigua completa. Un fantasma te pide ayuda, y la mejor recompensa es matarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 992.318,
+  "t1": 1000.327,
+  "tipo": "video",
+  "texto": "Skyrim, en una frase. Stampida pidió cosas perdibles de verdad, no solo difíciles de encontrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 1000.327,
+  "t1": 1008.43,
+  "tipo": "video",
+  "texto": "Stampida, este fantasma es las dos. Y tu lista queda apuntada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1008.43,
+  "t1": 1017.914,
+  "tipo": "video",
+  "texto": "Y el número uno. La Hoja del juramento de Bolar. En Falkreath, al norte de la ciudad, está la Gruta del Hombre Hinchado:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1017.914,
+  "t1": 1025.534,
+  "tipo": "video",
+  "texto": "un valle escondido con una estatua de Talos al fondo. A sus pies, una katana akaviri, y una nota:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1025.534,
+  "t1": 1033.704,
+  "tipo": "video",
+  "texto": "el Escrito de Bolar. «Quien lea esto debe saber que yo, Acilius Bolar, último de los Cuchillas",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1033.704,
+  "t1": 1042.324,
+  "tipo": "video",
+  "texto": "superviviente al ataque al templo del Soberano de las Nubes, me he refugiado aquí… Los Thalmor han venido a por mí…",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1042.324,
+  "t1": 1051.365,
+  "tipo": "video",
+  "texto": "Si eres digno, toma mi espada y haz tú lo mismo». El templo del Soberano de las Nubes es el mismo que visitaste en Oblivion.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1051.365,
+  "t1": 1059.755,
+  "tipo": "video",
+  "texto": "Bolar sobrevivió a su caída, y se escondió aquí, junto a Talos. La espada vale más de mil monedas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1059.755,
+  "t1": 1067.789,
+  "tipo": "video",
+  "texto": "Cada golpe quita veinticinco de aguante, y espanta a los enemigos más débiles durante treinta segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1067.789,
+  "t1": 1076.59,
+  "tipo": "video",
+  "texto": "El problema: casi todos llegan a esta gruta por Emboscada nocturna, la misión del daedra de la caza. Y durante esa misión,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1076.59,
+  "t1": 1085.259,
+  "tipo": "video",
+  "texto": "la gruta cambia entera, y la espada no está. Si ya empezaste la misión sin cogerla, solo queda matar a Sinding,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1085.259,
+  "t1": 1091.809,
+  "tipo": "video",
+  "texto": "y no volver a entrar en un mes del juego. Entonces la gruta vuelve a ser la de antes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1091.809,
+  "t1": 1102.926,
+  "tipo": "video",
+  "texto": "Bolar sobrevivió a la caída de su templo y a los Thalmor. Y medio Skyrim pasa por su gruta persiguiendo a un hombre lobo, sin mirar a la estatua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1102.926,
+  "t1": 1110.637,
+  "tipo": "video",
+  "texto": "Este es el top. De una choza con un botón en el sótano, a una espada que espera al pie de Talos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1110.637,
+  "t1": 1118.854,
+  "tipo": "video",
+  "texto": "¿Cuántos habías encontrado? ¿Y cuál vas a buscar primero? Déjalo en los comentarios, que yo los leo todos, uno por uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1118.854,
+  "t1": 1126.986,
+  "tipo": "video",
+  "texto": "Y Tito, que dice que faltan capítulos de crónicas: hoy fueron quince. Y casi todos acaban con un esqueleto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1126.986,
+  "t1": 1137.346,
+  "tipo": "video",
+  "texto": "Suscríbete, que vamos camino de diez mil. Y si te gustan los juegos que esconden lo mejor, Runa Caída, nuestro canal hermano, es todo Elden Ring.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1137.346,
+  "t1": 1145.625,
+  "tipo": "video",
+  "texto": "Ahí no te esconden un tesoro: te esconden el juego entero. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

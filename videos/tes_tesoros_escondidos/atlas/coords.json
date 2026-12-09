@@ -1,0 +1,297 @@
+{
+ "_fuente": "gamemap.uesp.net (worldId 1) → papel SR-map-Skyrim, afín local ponderada por las capitales",
+ "pinewatch": [
+  0.4769,
+  0.7352,
+  -9404,
+  -76357,
+  "Pinewatch"
+ ],
+ "helgen": [
+  0.5399,
+  0.7382,
+  18350,
+  -79481,
+  "Helgen"
+ ],
+ "gruta": [
+  0.4135,
+  0.6129,
+  -37647,
+  -36967,
+  "Bloated Man's Grotto"
+ ],
+ "cradle": [
+  0.2741,
+  0.6055,
+  -99713,
+  -33861,
+  "Cradle Stone Tower"
+ ],
+ "trolls": [
+  0.2406,
+  0.5936,
+  -114567,
+  -30008,
+  "Map Link (-114567, -30008)"
+ ],
+ "valthume": [
+  0.2398,
+  0.5972,
+  -114984,
+  -31215,
+  "Valthume"
+ ],
+ "brinehammer": [
+  0.4823,
+  0.1662,
+  -2369,
+  119364,
+  "Wreck Of The Brinehammer"
+ ],
+ "cofre13": [
+  0.4735,
+  0.1372,
+  -5500,
+  129370,
+  "Map Link (-5500, 129370)"
+ ],
+ "islote": [
+  0.8995,
+  0.2709,
+  188237,
+  83874,
+  "Map Link (188237, 83874)"
+ ],
+ "winterwar": [
+  0.862,
+  0.3269,
+  171429,
+  65473,
+  "Wreck of the Winter War"
+ ],
+ "lorenzo": [
+  0.6987,
+  0.5462,
+  92098,
+  -15248,
+  "Lucky Lorenz"
+ ],
+ "prision": [
+  0.7064,
+  0.547,
+  95682,
+  -15213,
+  "Abandoned Prison"
+ ],
+ "cofre9": [
+  0.9301,
+  0.8153,
+  191060,
+  -108810,
+  "Treasure Chest IX"
+ ],
+ "timon": [
+  0.9314,
+  0.817,
+  191591,
+  -109395,
+  "Broken Helm Hollow"
+ ],
+ "hags": [
+  0.2091,
+  0.2729,
+  -123923,
+  79920,
+  "Hag's End"
+ ],
+ "puente": [
+  0.2566,
+  0.2637,
+  -102148,
+  82900,
+  "Dragon Bridge"
+ ],
+ "laberinto": [
+  0.4623,
+  0.3758,
+  -16065,
+  42630,
+  "Shalidor's Maze"
+ ],
+ "labyrinthian": [
+  0.4569,
+  0.3773,
+  -18641,
+  42159,
+  "Labyrinthian"
+ ],
+ "mina": [
+  0.9415,
+  0.7621,
+  197183,
+  -90007,
+  "Lost Prospect Mine"
+ ],
+ "ironbind": [
+  0.6469,
+  0.3397,
+  70653,
+  57153,
+  "Ironbind Barrow"
+ ],
+ "pilares": [
+  0.4269,
+  0.5712,
+  -31790,
+  -24350,
+  "Map Link (-31790, -24350)"
+ ],
+ "sleeping": [
+  0.4097,
+  0.5537,
+  -39379,
+  -18164,
+  "Sleeping Tree Camp"
+ ],
+ "bleakcoast": [
+  0.808,
+  0.2438,
+  145834,
+  90932,
+  "Bleakcoast Cave"
+ ],
+ "mapa8": [
+  0.8234,
+  0.2583,
+  153133,
+  86738,
+  "Map Link (153133, 86738)"
+ ],
+ "llave8": [
+  0.2658,
+  0.284,
+  -98802,
+  75869,
+  "Map Link (-98802, 75869)"
+ ],
+ "cofre8": [
+  0.2646,
+  0.2692,
+  -98758,
+  80977,
+  "Map Link (-98758, 80977)"
+ ],
+ "kjenstag": [
+  0.4563,
+  0.2949,
+  -18316,
+  72237,
+  "Kjenstag Ruins"
+ ],
+ "tumulo2": [
+  0.481,
+  0.2784,
+  -5831,
+  78534,
+  "Map Link (-5831, 78534)"
+ ],
+ "campcapas": [
+  0.4691,
+  0.2615,
+  -10858,
+  84545,
+  "Hjaalmarch Stormcloak Camp"
+ ],
+ "riverwood": [
+  0.5482,
+  0.6219,
+  21941,
+  -44792,
+  "Riverwood"
+ ],
+ "rorikstead": [
+  0.3076,
+  0.4835,
+  -84302,
+  6952,
+  "Rorikstead"
+ ],
+ "ivarstead": [
+  0.6696,
+  0.6856,
+  76375,
+  -64263,
+  "Ivarstead"
+ ],
+ "karthwasten": [
+  0.1951,
+  0.3929,
+  -132748,
+  38549,
+  "Karthwasten"
+ ],
+ "solitude": [
+  0.331,
+  0.2001,
+  -64943,
+  104648,
+  "Solitude"
+ ],
+ "markarth": [
+  0.105,
+  0.49,
+  -174024,
+  5255,
+  "Markarth"
+ ],
+ "whiterun": [
+  0.5446,
+  0.4927,
+  19855,
+  -7423,
+  "Whiterun"
+ ],
+ "windhelm": [
+  0.7805,
+  0.4191,
+  135026,
+  35597,
+  "Windhelm"
+ ],
+ "riften": [
+  0.89,
+  0.78,
+  173415,
+  -96600,
+  "Riften"
+ ],
+ "falkreath": [
+  0.4301,
+  0.7696,
+  -30296,
+  -86284,
+  "Falkreath"
+ ],
+ "winterhold": [
+  0.7299,
+  0.2007,
+  109208,
+  102864,
+  "Winterhold"
+ ],
+ "dawnstar": [
+  0.5598,
+  0.2092,
+  30808,
+  106138,
+  "Dawnstar"
+ ],
+ "morthal": [
+  0.4178,
+  0.3099,
+  -38640,
+  66734,
+  "Morthal"
+ ]
+}

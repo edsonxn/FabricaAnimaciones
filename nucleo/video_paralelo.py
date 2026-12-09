@@ -280,7 +280,10 @@ def main(a):
     json.dump(dict(tramos=tramos, a_la_vez=n, min=round((time.time() - t0) / 60, 1)),
               open(os.path.join(sal, "_tramos.json"), "w"))
     for p in piezas:                                # las piezas ya están dentro del video completo
-        os.remove(p)
+        try:
+            os.remove(p)
+        except PermissionError:                     # 9-dic-2026: otro proceso la tenía abierta y tumbó `final`/`verificar` de la fila
+            print(f"  aviso: no se pudo borrar {os.path.basename(p)} (en uso); el video completo está bien, bórrala luego", flush=True)
 
 
 if __name__ == "__main__":

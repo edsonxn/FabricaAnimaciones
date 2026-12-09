@@ -1,0 +1,113 @@
+{
+ "pinewatch": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/b/b3/TESV_Pinewatch.png/revision/latest"
+ },
+ "rigel": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/0/0d/Rigel_Strong-Arm.png/revision/latest"
+ },
+ "molde_plata": "Curious Silver Mold",
+ "lingote_oro": "Gold Ingot",
+ "mena_ebano": "Ebony Ore (Skyrim)",
+ "misiva_padre": "Father's Missive",
+ "frofnir": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/0/09/FrofnirTrollsbane.png/revision/latest"
+ },
+ "azote_trols": "Trollsbane",
+ "trol": "Troll (Skyrim)",
+ "brinehammer": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/9/91/SkyrimWreckOfTheBrinehammer03.jpg/revision/latest"
+ },
+ "libro_sithis": "Sithis (Book)",
+ "dead_man": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/0/08/Dead_man%27s_treasure.png/revision/latest"
+ },
+ "guerra_invierno": "Wreck of The Winter War",
+ "libro_mendigo": "Beggar (Book)",
+ "choza_lorenzo": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/3/3f/Lucky_Lorenz%27s_Shack.png/revision/latest"
+ },
+ "mapa_ix": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/b/b9/Treasure_Map_09.png/revision/latest"
+ },
+ "doncella_argoniana": "The Lusty Argonian Maid",
+ "timon_roto": "Broken Helm Hollow (Skyrim)",
+ "hags_end": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/d/d3/TESV_Hag%27s_End.png/revision/latest"
+ },
+ "cuervo_sombrio": "Hagraven (Skyrim)",
+ "gracia_depredador": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/f/fb/Predators_grace.png/revision/latest"
+ },
+ "espina_sangrienta": "Bloodthorn",
+ "laberinto_shalidor": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/0/0a/Shalidor%27s_Maze.jpg/revision/latest"
+ },
+ "diadema_sabio": "Diadem of the Savant",
+ "dremora": "Dremora (Skyrim)",
+ "atronach": "Flame Atronach (Skyrim)",
+ "gran_gema": "Greater Soul Gem (Skyrim)",
+ "encantador": "Arcane Enchanter (Skyrim)",
+ "posibilidad_fugaz": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/8/84/LostProspectMineNew.jpg/revision/latest"
+ },
+ "diario_minero": "Miner's Journal (Skyrim)",
+ "veta_oro": "Gold Ore",
+ "cuaderna_hierro": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/f/fe/TESV_Ironbind_Barrow.png/revision/latest"
+ },
+ "gathrik": "Warlord Gathrik",
+ "hacha_alma": "Steel Battleaxe of Fiery Souls",
+ "ruinas_pilares": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/2/24/Puzzling_Pillar_Ruins.png/revision/latest"
+ },
+ "guardia": "Whiterun Guard",
+ "kagrumez": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/b/ba/Kagrumez.png/revision/latest"
+ },
+ "arco_destino": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/d/d7/Dwarven_black_bow_of_fate.png/revision/latest"
+ },
+ "raleth": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/e/e7/Raleth_Eldri.png/revision/latest"
+ },
+ "gema_resonancia": "Kagrumez Resonance Gem",
+ "centurion": "Dwarven Centurion (Skyrim)",
+ "templo_miraak": "Temple of Miraak",
+ "mapa_viii": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/8/87/Treasure_Map_8.png/revision/latest"
+ },
+ "horker": "Horker (Skyrim)",
+ "cazadores_horker": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/5/51/Horker_Hunters_Fail.png/revision/latest"
+ },
+ "puente_dragon": "Dragon Bridge",
+ "falas": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/4/45/Falas_Selvayn.png/revision/latest"
+ },
+ "arco_ciervo": "Glass Bow of the Stag Prince",
+ "hircine": "Hircine",
+ "puesto_ruinas": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/6/65/Ramshackle_Trading_Post.png/revision/latest"
+ },
+ "kjenstag": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/7/70/Kjenstag_ruins.jpg/revision/latest"
+ },
+ "tumulo_fantasma": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/3/3c/Ghost_Barrow.png/revision/latest"
+ },
+ "armadura_nordica": "Ancient Nord Armor",
+ "draugr": "Draugr (Skyrim)",
+ "bolar_talos": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/c/c8/Acilius_Bolar_Talos_Statue.png/revision/latest"
+ },
+ "hoja_juramento": "Bolar's Oathblade",
+ "escrito_bolar": "Bolar's Writ",
+ "gruta_hinchado": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/c/c1/Bloated_Man%27s_Grotto_Entrance.png/revision/latest"
+ },
+ "talos": "Talos",
+ "sinding": "Sinding",
+ "soberano_nubes": "Cloud Ruler Temple",
+ "thalmor": "Thalmor Justiciar (Skyrim)",
+ "bern": "Bern"
+}

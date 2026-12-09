@@ -79,6 +79,13 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   tira_tiempos(titulo, [(etiqueta, sub, [s], color)], tope, remate)   cada fila un grupo: los puntos caen y se apilan, rombo
                                                en la mediana; fila k en la marca k (modo listo vs modo rápido)
   creditos(titulo, total, por_min, sello, remate)   saldo que se vacía mientras el reloj de plática sube; sello SALDO AGOTADO
+  tes_tesoros_escondidos (9-dic-2026):
+  ficha_oculta(nombre, visibles, oculta, origen, sello)   la ficha que miente: un barrido rojo destapa la línea que el juego calla
+  diario(titulo, lineas, final)                página a mano con resaltador línea a línea; al final, corte de la mina: cascada,
+                                               flecha que la cruza y el nicho con el oro y el cráneo
+  bendicion(titulo, retrato, por, paso, ini, tope)   anillo por tramos alrededor del objeto + contador de presas con muescas
+  cerradura(titulo, gema, n, necesarias, pasos, arenas)   pedestal de n huecos que se llenan, arenas que se encienden, reja que se abre
+  cortina(titulo, antes, despues, rotulos, aspa)   niebla que cruza la foto y deja la otra versión del lugar (+ aspa donde estaba)
 """
 import math
 import os
@@ -3677,7 +3684,7 @@ def perdido(titulo, ruta, nombre, causa, evitar=None, sello="PERDIDO PARA SIEMPR
     return fn
 
 
-def bifurcacion(titulo, raiz, ramas, elige=0, sello="PERDIDO", remate=None, ancho=1700):
+def bifurcacion(titulo, raiz, ramas, elige=0, sello="PERDIDO", remate=None, ancho=1700, tacha_foto=False):
     """Dos caminos que salen de una decisión: arriba `raiz` (texto); abajo dos ramas [(ruta|None, nombre, [lo que da, …])].
     Marca 0: crecen las dos ramas y sus casillas; marca 1: la rama `elige` se enciende en oro y la otra se apaga a gris, se
     tacha y recibe el sello `sello`; remate = (texto, i_marca)."""
@@ -3723,7 +3730,10 @@ def bifurcacion(titulo, raiz, ramas, elige=0, sello="PERDIDO", remate=None, anch
                     _texto(d, (x0 + ir, yy), ln, fi, HUESO if not (dec and not elegida) else GRIS, "la", al)
                     yy += 40
             if dec and not elegida:
-                _tacha(d, x0 - 10, by, W + 20, RH, min(1.0, (dt - mk[1]) / .5))
+                if tacha_foto and ir:                          # solo la foto: el letrero se sigue leyendo
+                    _tacha(d, x0 - 6, by + 4, 202, 242, min(1.0, (dt - mk[1]) / .5))
+                else:
+                    _tacha(d, x0 - 10, by, W + 20, RH, min(1.0, (dt - mk[1]) / .5))
                 _sello(im, bx, by + RH + 70, sello, min(1.0, (dt - mk[1] - .3) / .8), tam=50)
             if dec and elegida:
                 _texto(d, (bx, by + RH + 70), "TU ELECCIÓN", fuente("Bold Condensed", 40), ORO, "mm", 255 * ud, track=4)
@@ -4175,5 +4185,306 @@ def nota(titulo, lineas, pie=None, ancho=1500):
                 d.rectangle([cx, y - 18, cx + 14, y + 18], fill=ORO + (220,))
         if pie:
             _texto(d, (M + ancho / 2, M + h - 40), pie, fp, GRIS, "mm", track=1)
+        return _salida(im, dt)
+    return fn
+
+
+# ------------------------------------------------------------------ tes_tesoros_escondidos (9-dic-2026, R48: 5 nuevas)
+_FMANO = "C:/Windows/Fonts/segoepr.ttf"
+
+
+def _mano(tam):
+    k = ("mano", tam)
+    if k not in _fc:
+        try:
+            _fc[k] = ImageFont.truetype(_FMANO, tam)
+        except OSError:
+            _fc[k] = fuente("Light Condensed", tam)
+    return _fc[k]
+
+
+def ficha_oculta(nombre, visibles, oculta, origen=None, sello="NO LO DICE", ancho=860):
+    """LA FICHA QUE MIENTE: ficha del inventario con sus líneas `visibles`; en la marca 0 un barrido rojo de arriba abajo
+    destapa la línea `oculta` (que el juego no enseña) en rojo sangre con un temblor; sello en la marca 1.
+    Primer uso: Espina sangrienta (atrapa almas y además drena salud)."""
+    fe, fo, fn_ = fuente("Condensed", 38), fuente("Bold Condensed", 42), fuente("SemiBold Condensed", 56)
+    h = (60 if origen else 20) + 96 + 40 + len(visibles) * 52 + 70 + 120
+
+    def fn(dt, dur, marcas):
+        m0, m1 = _mk(marcas, 0, .8), _mk(marcas, 1, 2.2)
+        im, M = _humo(ancho, h)
+        d = ImageDraw.Draw(im)
+        cx, y = M + ancho / 2, M + 30
+        if origen:
+            _texto(d, (cx, y + 16), origen.upper(), fuente("Condensed", 30), GRIS, "mm", track=4)
+            y += 48
+        _texto(d, (cx, y + 40), nombre.upper(), fn_, HUESO, "mm", track=3)
+        y += 92
+        separador(d, cx, y, ancho * .40)
+        y += 40
+        for ln in visibles:
+            _texto(d, (cx, y + 20), ln, fe, (205, 200, 190), "mm")
+            y += 52
+        yo = y + 34
+        u = _eo((dt - m0) / .9)                               # el barrido baja desde arriba
+        if dt < m0:                                           # antes: solo un hueco que parpadea, como si no hubiera nada
+            for k in range(3):
+                d.ellipse((cx - 30 + k * 30 - 4, yo - 4, cx - 30 + k * 30 + 4, yo + 4), fill=GRIS + (int(70 + 50 * math.sin(dt * 5 + k)),))
+        else:
+            ybar = M + 20 + u * (h - 40)
+            if u < 1:
+                capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                dc = ImageDraw.Draw(capa)
+                for j in range(26):
+                    dc.line((M + 30, ybar - j * 2, M + ancho - 30, ybar - j * 2), fill=SANGRE + (int(150 * (1 - j / 26)),), width=2)
+                im.alpha_composite(capa)
+            if ybar >= yo - 10:
+                v = _eo((dt - m0 - .9 * (yo - M - 20) / (h - 40)) / .35)
+                tx = cx + (6 * math.sin(dt * 60) * (1 - v) if v < 1 else 0)
+                _texto(d, (tx, yo), oculta.upper(), fo, SANGRE, "mm", 255 * max(.25, v), track=3)
+                ww = _ancho_track(d, oculta.upper(), fo, 3) / 2 + 30
+                d.line((cx - ww, yo + 30, cx + ww, yo + 30), fill=SANGRE + (int(200 * v),), width=3)
+        _sello(im, M + ancho - 170, M + h - 90, sello, _eo((dt - m1) / .3), tam=46)
+        return _salida(im, dt)
+    return fn
+
+
+def diario(titulo, lineas, final=None, ancho=1600):
+    """EL DIARIO QUE SE RESALTA: página de pergamino con `lineas` escritas a mano; la marca k pasa el resaltador por la
+    línea k. `final` = (texto, i_marca): la página se corre a la izquierda y aparece el corte de la mina: la cascada, una
+    flecha que la atraviesa y el nicho con el oro y el esqueleto. Primer uso: el Diario del minero (Hadrir y Bern)."""
+    n = len(lineas)
+    fm = _mano(46)
+    tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    PW = int(ancho * .56)
+    filas = [_partir(tmp, s, fm, PW - 120) for s in lineas]
+    AF = 66
+    h = max(600, 130 + sum(len(f) for f in filas) * AF + 40 * n + 60)
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        mf = marcas[final[1]] if final and final[1] < len(marcas) else 9e9
+        corre = _eo((dt - mf) / .8)
+        x0 = M + (ancho - PW) / 2 - (ancho - PW) / 2 * .92 * corre
+        y0 = M + 110
+        d.rounded_rectangle((x0, y0, x0 + PW, M + h - 30), 14, fill=(214, 196, 152, 255), outline=(150, 120, 80, 255), width=3)
+        ov = Image.new("RGBA", im.size, (0, 0, 0, 0))         # lo translúcido va en capa aparte (sin agujeros en el papel)
+        do = ImageDraw.Draw(ov)
+        for k in range(6):                                     # manchas del papel viejo
+            rx, ry = x0 + 40 + (k * 137) % (PW - 80), y0 + 30 + (k * 89) % (h - 200)
+            do.ellipse((rx, ry, rx + 46 + k * 9, ry + 22 + k * 5), fill=(170, 140, 90, 60))
+        y, txt = y0 + 40, []
+        for k, fl in enumerate(filas):
+            t = _mk(marcas, k, .5 + 1.2 * k)
+            u = _eo((dt - t) / .7)
+            for ln in fl:
+                w = d.textlength(ln, font=fm)
+                if u > 0:                                       # el resaltador pasa de izquierda a derecha
+                    do.rounded_rectangle((x0 + 56, y + 8, x0 + 60 + w * u, y + AF - 6), 8, fill=(250, 205, 60, 120))
+                txt.append((ln, y))
+                y += AF
+            y += 40
+        im.alpha_composite(ov)
+        d = ImageDraw.Draw(im)
+        for ln, yy in txt:
+            d.text((x0 + 60, yy), ln, font=fm, fill=(58, 40, 26, 255))
+        if corre > 0:                                          # el corte de la mina: cascada, flecha y nicho
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            d2 = ImageDraw.Draw(capa)
+            bx, by = M + ancho * .64, y0 + 10
+            bw, bh = ancho * .32, h - 160
+            d2.rounded_rectangle((bx, by, bx + bw, by + bh), 12, fill=(28, 26, 30, 255), outline=(150, 140, 120, 255), width=2)
+            cxw = bx + bw * .42
+            for j in range(9):                                 # agua que cae
+                xx = cxw - 40 + j * 10
+                pts = [(xx + 4 * math.sin((yy + dt * 260) / 18 + j), yy) for yy in range(int(by + 20), int(by + bh - 30), 8)]
+                d2.line(pts, fill=(118, 160, 205, 255), width=3)
+            nx, ny = bx + bw * .78, by + bh * .55               # el nicho
+            d2.rounded_rectangle((nx - 70, ny - 60, nx + 70, ny + 60), 20, fill=(10, 9, 10, 255))
+            for j, (gx, gy) in enumerate(((-34, 20), (0, 34), (34, 18))):
+                s = _pop(dt - mf - 1.1 - .15 * j, .3)
+                if s > 0:
+                    r = 14 * s
+                    d2.polygon([(nx + gx, ny + gy - r), (nx + gx + r, ny + gy), (nx + gx, ny + gy + r), (nx + gx - r, ny + gy)],
+                               fill=ORO + (255,))
+            s = _eo((dt - mf - 1.5) / .3)
+            if s > 0:                                          # el cráneo de Bern
+                d2.ellipse((nx - 22, ny - 46, nx + 22, ny - 6), fill=HUESO + (int(255 * s),))
+                d2.ellipse((nx - 12, ny - 32, nx - 4, ny - 24), fill=(10, 9, 10, 255))
+                d2.ellipse((nx + 4, ny - 32, nx + 12, ny - 24), fill=(10, 9, 10, 255))
+            v = _eo((dt - mf - .5) / .7)                       # la flecha atraviesa la cascada
+            if v > 0:
+                ax0, ay0 = bx + 30, ny
+                ax1 = ax0 + (nx - 80 - ax0) * v
+                d2.line((ax0, ay0, ax1, ay0), fill=ORO + (255,), width=6)
+                d2.polygon([(ax1 + 20, ay0), (ax1 - 6, ay0 - 16), (ax1 - 6, ay0 + 16)], fill=ORO + (255,))
+            if corre < 1:
+                capa.putalpha(capa.getchannel("A").point(lambda q: int(q * corre)))
+            im.alpha_composite(capa)
+            d = ImageDraw.Draw(im)
+            if dt >= mf + 1.8:
+                _texto(d, (bx + bw / 2, by + bh - 22), final[0].upper(), fuente("Bold Condensed", 40), ORO, "mm",
+                       255 * _eo((dt - mf - 1.8) / .3), track=3)
+        return _salida(im, dt)
+    return fn
+
+
+def bendicion(titulo, retrato, por=20, paso=5, ini=5, tope=25, etiqueta="Salud y aguante", contador="Animales cazados",
+              ancho=1500):
+    """EL ARCO QUE CRECE: el objeto al centro de un anillo de (tope-ini)/paso+1 tramos. Entre las marcas 0 y 1 el contador
+    sube de 0 a por·(tramos-1) con una muesca por presa; cada `por` presas se enciende un tramo y el bono sube de `paso` en
+    `paso` (+ini → +tope). Primer uso: el Arco de cristal del príncipe ciervo (Hircine)."""
+    nt = (tope - ini) // paso + 1
+    total = por * (nt - 1)
+    h = 760
+
+    def fn(dt, dur, marcas):
+        m0, m1 = _mk(marcas, 0, .6), _mk(marcas, 1, 4.0)
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        cx, cy, R = M + ancho * .30, M + 120 + 290, 230
+        u = max(0.0, min(1.0, (dt - m0) / max(.5, m1 - m0)))
+        presas = int(round(total * u ** 1.15))
+        tramos = 1 + presas // por
+        for k in range(nt):                                   # el anillo por tramos
+            a0 = -90 + k * 360 / nt + 3
+            a1 = a0 + 360 / nt - 6
+            on = k < tramos
+            col = ORO if on else (70, 66, 60)
+            d.arc((cx - R, cy - R, cx + R, cy + R), a0, a1, fill=col + (255,), width=26 if on else 16)
+        ob = _libre(retrato, 300, 300)
+        im.alpha_composite(ob, (int(cx - ob.width / 2), int(cy - ob.height / 2)))
+        d = ImageDraw.Draw(im)
+        bono = ini + paso * (tramos - 1)
+        s = _pop(dt - m0 - (tramos - 1) * (m1 - m0) / max(1, nt - 1) * .9, .35) if tramos > 1 else 1
+        _texto(d, (M + ancho * .72, M + 230), f"+{bono}", fuente("Bold Condensed", int(150 * max(.6, min(1.15, s)))), ORO, "mm")
+        _texto(d, (M + ancho * .72, M + 330), etiqueta.upper(), fuente("SemiBold Condensed", 40), HUESO, "mm", track=4)
+        separador(d, M + ancho * .72, M + 380, 220)
+        _texto(d, (M + ancho * .72, M + 430), contador.upper(), fuente("Condensed", 32), GRIS, "mm", track=4)
+        _texto(d, (M + ancho * .72, M + 500), f"{presas} / {total}", fuente("Bold Condensed", 70), BLANCO, "mm")
+        x0, y0 = M + ancho * .46, M + 570                    # palotes de cazador: grupos de 5, ocho grupos por fila
+        for g in range((total + 4) // 5):
+            gx, gy = x0 + (g % 8) * 86, y0 + (g // 8) * 62
+            for q in range(5):
+                p = g * 5 + q
+                if p >= total:
+                    break
+                col = ORO if p < presas else (60, 56, 52)
+                if q < 4:
+                    d.line((gx + q * 14, gy, gx + q * 14, gy + 42), fill=col + (255,), width=4)
+                else:                                          # el quinto cruza los cuatro
+                    d.line((gx - 6, gy + 34, gx + 48, gy + 8), fill=col + (255,), width=4)
+        return _salida(im, dt)
+    return fn
+
+
+def cerradura(titulo, gema, n=5, necesarias=4, pasos=(), arenas=3, remate=None, ancho=1600):
+    """CERRADURA DE 4 DE 5: pedestal con `n` huecos. pasos = [(cuántas, rótulo, i_marca)]: en cada marca entran esas gemas
+    (rebotan y se encienden) con su rótulo debajo; el hueco que sobra queda con «?». Marca len(pasos): `arenas` sellos que se
+    encienden uno a uno («ARENA 1…»); la marca siguiente abre la reja del fondo. Primer uso: las gemas de resonancia de Kagrumez."""
+    h = 720
+    np_ = len(pasos)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [9e9] * (np_ + 4)
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        cx, cy = M + ancho * .34, M + 420
+        d.polygon([(cx - 300, cy + 150), (cx + 300, cy + 150), (cx + 250, cy + 60), (cx - 250, cy + 60)], fill=(92, 80, 64, 255))
+        d.rectangle((cx - 250, cy - 10, cx + 250, cy + 60), fill=(122, 104, 80, 255))
+        huecos = [(cx - 200 + k * 100, cy + 25) for k in range(n)]
+        puestas, j = [], 0
+        for c, rot, i in pasos:
+            puestas += [(mk[i] + .18 * q, rot) for q in range(c)]
+        for k, (hx, hy) in enumerate(huecos):
+            d.ellipse((hx - 34, hy - 34, hx + 34, hy + 34), fill=(30, 26, 22, 255), outline=(170, 150, 110, 255), width=3)
+            if k < len(puestas) and dt >= puestas[k][0]:
+                s = _pop(dt - puestas[k][0], .3)
+                g = _libre(gema, int(52 * max(.3, s)), int(80 * max(.3, s)))
+                gl = int(90 + 60 * math.sin(dt * 3 + k))
+                d.ellipse((hx - 46, hy - 46, hx + 46, hy + 46), outline=(120, 220, 210, gl), width=6)
+                im.alpha_composite(g, (int(hx - g.width / 2), int(hy - g.height / 2 - 10 * (1 - min(1, s)))))
+                d = ImageDraw.Draw(im)
+            elif k >= necesarias:
+                _texto(d, (hx, hy), "?", fuente("Bold Condensed", 46), GRIS, "mm", 200)
+        for q, (c, rot, i) in enumerate(pasos):              # rótulos de dónde salen
+            if dt >= mk[i]:
+                _texto(d, (cx, M + 140 + q * 52), rot.upper(), fuente("SemiBold Condensed", 38), HUESO, "mm",
+                       255 * _eo((dt - mk[i]) / .4), track=3)
+        _texto(d, (cx, cy + 210), f"{min(len(puestas), sum(1 for t, _ in puestas if dt >= t))} / {necesarias}",
+               fuente("Bold Condensed", 56), ORO, "mm")
+        ma, mp = mk[np_], mk[np_ + 1]
+        rx = M + ancho * .74
+        for a in range(arenas):                                # las arenas, una a una
+            t = ma + a * .7
+            u = _eo((dt - t) / .4)
+            yy = M + 170 + a * 120
+            d.rounded_rectangle((rx - 170, yy, rx + 170, yy + 90), 16, fill=(24, 22, 20, 255),
+                                outline=(ORO if u > 0 else (90, 84, 76)) + (255,), width=3)
+            _texto(d, (rx, yy + 45), f"ARENA {a + 1}", fuente("SemiBold Condensed", 40), ORO if u > 0 else GRIS, "mm", 255, track=4)
+            if u > 0:
+                _palomita(d, rx + 120, yy + 45, 22, u)
+        v = _eo((dt - mp) / .9)                                # la reja se abre
+        gy = M + 560
+        d.rectangle((rx - 160, gy - 10, rx + 160, gy + 120), fill=(12, 11, 10, 255))
+        if v > 0:
+            d.rectangle((rx - 150, gy, rx + 150, gy + 110), fill=(250, 220, 140, int(160 * v)))
+        for b in range(7):                                     # los barrotes suben y se esconden en el dintel
+            bxb = rx - 150 + b * 50
+            yt, yb = max(gy - 10, gy - 120 * v), gy + 110 - 120 * v
+            if yb > yt + 2:
+                d.line((bxb, yt, bxb, yb), fill=(140, 126, 100, 255), width=8)
+        d.rectangle((rx - 160, gy - 22, rx + 160, gy - 8), fill=(70, 62, 50, 255))
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def cortina(titulo, antes, despues, rotulos, aspa=None, ancho=1600):
+    """DOS VERSIONES DEL MISMO LUGAR: foto `antes`; en la marca 0 una cortina de niebla cruza de izquierda a derecha y deja
+    la foto `despues` (más fría y oscura); el rótulo pasa de rotulos[0] a rotulos[1]. aspa = (x, y) relativo a la foto: en
+    la marca 1 un círculo rojo tachado donde estaba el objeto. Primer uso: la Gruta del Hombre Hinchado con y sin la espada."""
+    FW, FH = ancho - 120, int((ancho - 120) * 9 / 16)
+    h = FH + 200
+    k_ = ("cortina", antes, despues, FW, FH)
+    if k_ not in _bc:
+        def foto(r):
+            f = Image.open(r).convert("RGB")
+            esc = max(FW / f.width, FH / f.height)
+            f = f.resize((int(f.width * esc) + 1, int(f.height * esc) + 1), Image.LANCZOS)
+            return f.crop(((f.width - FW) // 2, (f.height - FH) // 2, (f.width - FW) // 2 + FW, (f.height - FH) // 2 + FH))
+        a_, b_ = foto(antes), foto(despues)
+        b_ = Image.fromarray((np.array(b_).astype(np.float32) * np.array([.78, .84, 1.0]) * .82).clip(0, 255).astype(np.uint8))
+        _bc[k_] = (a_, b_)
+    fa, fb = _bc[k_]
+    yy, xx = np.mgrid[0:FH, 0:FW]
+    ruido = (np.sin(yy / 23.0) * 22 + np.sin(yy / 7.0 + 1.3) * 9).astype(np.float32)
+
+    def fn(dt, dur, marcas):
+        m0, m1 = _mk(marcas, 0, .8), _mk(marcas, 1, 9e9)
+        im, M = _humo(ancho, h, titulo)
+        u = _eo((dt - m0) / 1.4)
+        borde = -80 + (FW + 160) * u
+        mez = np.clip((borde + ruido - xx) / 70.0, 0, 1)[..., None]
+        foto = (np.array(fa).astype(np.float32) * (1 - mez) + np.array(fb).astype(np.float32) * mez)
+        niebla = np.exp(-((xx - borde - ruido) / 46.0) ** 2)[..., None] * (0 < u < 1)
+        foto = foto * (1 - .7 * niebla) + 236 * .7 * niebla
+        fi = Image.fromarray(foto.clip(0, 255).astype(np.uint8)).convert("RGBA")
+        mask = Image.new("L", (FW, FH), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, FW - 1, FH - 1), 22, fill=255)
+        fi.putalpha(mask)
+        x0, y0 = M + 60, M + 100
+        im.alpha_composite(fi, (x0, y0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((x0 - 3, y0 - 3, x0 + FW + 3, y0 + FH + 3), 24, outline=HUESO + (200,), width=3)
+        r = rotulos[1] if u > .5 else rotulos[0]
+        _texto(d, (M + ancho / 2, y0 + FH + 52), r.upper(), fuente("Bold Condensed", 50), SANGRE if u > .5 else ORO, "mm", track=4)
+        if aspa and dt >= m1:
+            v = _eo((dt - m1) / .4)
+            ax, ay = x0 + aspa[0] * FW, y0 + aspa[1] * FH
+            d.ellipse((ax - 70, ay - 70, ax + 70, ay + 70), outline=SANGRE + (255,), width=int(10 * v) + 1)
+            if v > .5:
+                d.line((ax - 50, ay + 50, ax + 50, ay - 50), fill=SANGRE + (255,), width=10)
         return _salida(im, dt)
     return fn

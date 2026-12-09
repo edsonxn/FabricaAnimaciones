@@ -1,0 +1,86 @@
+[
+ {
+  "id": "at_gancho",
+  "de": 17.1,
+  "a": 36.5,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_gancho.mp4"
+ },
+ {
+  "id": "at_p15",
+  "de": 41.0,
+  "a": 49.6,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p15.mp4"
+ },
+ {
+  "id": "at_p14",
+  "de": 101.6,
+  "a": 110.6,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p14.mp4"
+ },
+ {
+  "id": "at_p13a",
+  "de": 185.1,
+  "a": 192.7,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p13a.mp4"
+ },
+ {
+  "id": "at_p13b",
+  "de": 199.7,
+  "a": 209.5,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p13b.mp4"
+ },
+ {
+  "id": "at_p12",
+  "de": 234.4,
+  "a": 251.9,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p12.mp4"
+ },
+ {
+  "id": "at_p11a",
+  "de": 287.0,
+  "a": 295.1,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p11a.mp4"
+ },
+ {
+  "id": "at_p11b",
+  "de": 308.2,
+  "a": 314.3,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p11b.mp4"
+ },
+ {
+  "id": "at_p10",
+  "de": 341.5,
+  "a": 354.6,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p10.mp4"
+ },
+ {
+  "id": "at_p9",
+  "de": 394.4,
+  "a": 404.6,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p9.mp4"
+ },
+ {
+  "id": "at_p8",
+  "de": 510.0,
+  "a": 518.5,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p8.mp4"
+ },
+ {
+  "id": "at_p7",
+  "de": 589.6,
+  "a": 602.0,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p7.mp4"
+ },
+ {
+  "id": "at_p6",
+  "de": 639.5,
+  "a": 653.3,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p6.mp4"
+ },
+ {
+  "id": "at_p5",
+  "de": 732.6,
+  "a": 746.5,
+  "mp4": "videos/tes_tesoros_escondidos/atlas/render/at_p5.mp4"
+ }
+]

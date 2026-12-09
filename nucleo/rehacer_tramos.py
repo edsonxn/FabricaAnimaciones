@@ -56,6 +56,16 @@ def main(a):
     t_ini = float(probe(["-select_streams", "v:0", "-show_entries", "stream=start_time"], fuente)[0])
     claves = sorted({round((float(t) - t_ini) * FPS) for t in
                      probe(["-select_streams", "v:0", "-skip_frame", "nokey", "-show_entries", "frame=pts_time"], fuente)})
+    # 9-dic-2026 (tes_tesoros_escondidos): video_paralelo corta el último tramo con int() y deja int(total·30) cuadros, uno
+    # menos que round(total·30) cuando total·30 termina en ≥ ,5 (1145,625 s → 34 368, no 34 369) y la unión fallaba por 1 cuadro.
+    # Manda la pista real: video_sin_audio = sus cuadros; MASTER = el IDR de la pantalla final que caiga en int() o round().
+    if fuente.endswith("video_sin_audio.mp4"):
+        ntot = cuadros(fuente)
+    else:                                                             # el IDR de la pantalla final puede venir con un hueco
+        fin = next((c for c in (int(round(total * FPS)), int(total * FPS)) if c in claves), None)   # de ¾ de cuadro en
+        if fin is not None:                                           # los pts (34 368,75 → «34 369»): cuento los paquetes
+            pts = [float(x) for x in probe(["-select_streams", "v:0", "-show_entries", "packet=pts_time"], fuente)]
+            ntot = sum(1 for p in pts if (p - t_ini) * FPS < fin - .5)
     claves = [k for k in claves if k < ntot] + [ntot]                 # el MASTER trae la pantalla final: su IDR = ntot
     rangos = []
     for de, hasta in sorted(pedidos):

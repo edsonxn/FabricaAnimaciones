@@ -2,6 +2,18 @@
 
 Datos: `canales/metricas/ideas/kuriox.md` (×mediana del canal).
 
+## FÓRMULA VIGENTE (8-dic-2026): la goma azul EXPLOTÓ 5 meses después
+- `BXen_8Px3-4` (4:06, 1-jul, Remotion plano: fondo amarillo, hoja blanca, mano cartoon, rótulos rojos con contorno
+  «¡NO INEFICAZ!»; miniatura «¡NO ES PARA TINTA! / LA VERDAD DE LA GOMA AZUL»): ~15 vistas/día hasta el 1-dic → 2-dic 1,1 k →
+  6-dic 26 k → 101 k en 48 h (8-dic) · 126,6 k total, +255 subs (el canal tenía ~120).
+- Tráfico 95,5 % Inicio (Funciones de exploración); impresiones 503 k, CTR 7 %. Externo: WhatsApp 48 %, burbuja.info.
+- Público: 87 % > 45 años (55-64 31 %, 65+ 34 %); TV 31 %; España 29 %, Argentina 11 %, México después.
+- Retención: 70 % hasta el 40 % del video, se cae en la 2.ª mitad (relativa 0,15 al final); comentarios: «terminé el video
+  sin saber para qué sirve» → la respuesta clara va pronto y cada objeto cierra su revelación.
+- Comentarios = nostalgia escolar («40 años después me entero», «estafado por mis padres», miga de pan, goma de migajón,
+  goma redonda con remache, franja blanca, Pelikan borra-pluma) → mina de temas.
+- Lección: objeto escolar/cotidiano nostálgico + «te han mentido» + respuesta visual; el público es 45+ en la tele y en Inicio.
+
 ## Lo que funciona
 - **Objeto cotidiano + «te han mentido / realmente»**: goma azul ×64 (53 % visto), modo incógnito ×21, cielo azul ×16, hielo blanco ×11.
 - **«¿Qué pasaría si…?» de escala planetaria**: el Sol apagado ×9,8 con 44 % visto (el mejor % de los largos). Referencia
@@ -19,3 +31,4 @@ Datos: `canales/metricas/ideas/kuriox.md` (×mediana del canal).
 
 ## Siguiente variable a probar
 - Otro «¿Qué pasaría si…» con objeto cotidiano dentro (p. ej. la gravedad 5 s, la Luna desaparece): mismo formato, otro tema.
+- 9-dic-2026 · `utiles_escolares` (8-O1D3ATjpM, 14:58, plano «goma» `mg_estuche` + clips reales, voz Marto): animación plana = cámara que respira en cada escena (sin ella, 341 s de cuadro quieto); medir retención contra los de acuarela.

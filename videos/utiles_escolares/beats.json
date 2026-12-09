@@ -1,0 +1,962 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 5.974,
+  "tipo": "video",
+  "texto": "La goma de dos colores. Toda la vida pensaste que la parte azul borraba tinta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-002",
+  "t0": 5.974,
+  "t1": 16.217,
+  "tipo": "video",
+  "texto": "Y hace unos días, miles de ustedes descubrieron con nosotros que no: lijaba el papel. Y en los comentarios llovieron confesiones de hojas rotas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.217,
+  "t1": 22.437,
+  "tipo": "video",
+  "texto": "Así que hoy vamos por el estuche entero: doce útiles escolares que tuviste en las manos durante años,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-004",
+  "t0": 22.437,
+  "t1": 28.588,
+  "tipo": "video",
+  "texto": "y que esconden algo que casi nadie te explicó. Un lápiz que nunca tuvo plomo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-005",
+  "t0": 28.588,
+  "t1": 37.15,
+  "tipo": "video",
+  "texto": "Un agujero en tu bolígrafo que existe para salvarte la vida. La mamá de una estrella de rock que se hizo millonaria con pintura blanca.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-006",
+  "t0": 37.15,
+  "t1": 46.03,
+  "tipo": "video",
+  "texto": "Y un monumento gigante a un inventor que no inventó lo que dice el monumento. Empecemos por el más famoso de todos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-007",
+  "t0": 46.03,
+  "t1": 54.25,
+  "tipo": "video",
+  "texto": "Mina de plomo. Así le decimos todavía, y así nos lo decían en la escuela: no muerdas el lápiz, que tiene plomo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-008",
+  "t0": 54.25,
+  "t1": 58.867,
+  "tipo": "video",
+  "texto": "Pues un lápiz nunca ha tenido plomo por dentro. Ni uno solo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-009",
+  "t0": 58.867,
+  "t1": 67.507,
+  "tipo": "video",
+  "texto": "A mediados del siglo dieciséis, en Borrowdale, al norte de Inglaterra, apareció un mineral negro, brillante y tan puro que",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-010",
+  "t0": 67.507,
+  "t1": 74.853,
+  "tipo": "video",
+  "texto": "se podía cortar en barritas y escribir con ellas. Lo vieron gris y que manchaba, y lo bautizaron como lo que parecía:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-011",
+  "t0": 74.853,
+  "t1": 83.496,
+  "tipo": "video",
+  "texto": "plomo negro. Era tan valioso que se usaba para los moldes de las balas de cañón, y la mina terminó vigilada por guardias.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-012",
+  "t0": 83.496,
+  "t1": 89.276,
+  "tipo": "video",
+  "texto": "Tuvieron que pasar más de doscientos años para que un químico, en 1779,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-013",
+  "t0": 89.276,
+  "t1": 97.265,
+  "tipo": "video",
+  "texto": "demostrara que esa cosa no era plomo. Era carbono. Diez años después le pusieron el nombre que tiene hoy:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-014",
+  "t0": 97.265,
+  "t1": 105.711,
+  "tipo": "video",
+  "texto": "grafito, de una palabra griega que significa escribir. O sea: es primo del diamante, no del plomo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-015",
+  "t0": 105.711,
+  "t1": 113.679,
+  "tipo": "video",
+  "texto": "Lo único que en algunos lápices viejos sí llevaba plomo era la pintura de afuera. Por dentro, siempre fue grafito con arcilla.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-016",
+  "t0": 113.679,
+  "t1": 120.196,
+  "tipo": "video",
+  "texto": "Así que quien te diga mina de plomo te está hablando desde el siglo dieciséis.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-017",
+  "t0": 120.196,
+  "t1": 127.046,
+  "tipo": "video",
+  "texto": "Y hablando de borrar: Ninguno, así firma, nos pregunta por aquella goma redonda, como una rueda,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-018",
+  "t0": 127.046,
+  "t1": 134.45,
+  "tipo": "video",
+  "texto": "con un remache de metal en el centro. Dice que nunca supo si se usaba con algún aparato. Pues tu intuición era buena:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-019",
+  "t0": 134.45,
+  "t1": 141.761,
+  "tipo": "video",
+  "texto": "sí había un aparato. La máquina de escribir. Esa rueda era una goma para máquina de escribir.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-020",
+  "t0": 141.761,
+  "t1": 149.852,
+  "tipo": "video",
+  "texto": "Era dura y algo abrasiva, porque tenía que quitar la tinta de la cinta, no el lápiz. Su forma de disco tenía un truco:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-021",
+  "t0": 149.852,
+  "t1": 157.825,
+  "tipo": "video",
+  "texto": "el filo delgado te dejaba borrar una sola letra sin tocar las de al lado. Y muchas traían en un extremo un cepillito.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-022",
+  "t0": 157.825,
+  "t1": 165.221,
+  "tipo": "video",
+  "texto": "¿Para qué? Para barrer las migajas de goma antes de que cayeran dentro de la máquina, entre las palancas de las letras.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-023",
+  "t0": 165.221,
+  "t1": 170.541,
+  "tipo": "video",
+  "texto": "Así que no estabas loco: era una herramienta de oficina que terminó en tu estuche.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-024",
+  "t0": 170.541,
+  "t1": 179.71,
+  "tipo": "video",
+  "texto": "Ninguno, una pregunta tan buena merece un nombre más grande. Ahora, ¿con qué borraba la gente antes de que existiera la goma?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-025",
+  "t0": 179.71,
+  "t1": 188.309,
+  "tipo": "video",
+  "texto": "Con pan. Migajón apretado entre los dedos y frotado sobre el papel. Durante siglos, así se borraba el grafito.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-026",
+  "t0": 188.309,
+  "t1": 194.429,
+  "tipo": "video",
+  "texto": "Miguelito nos escribió: quién no habrá borrado con miga de pan cuando se acababa la goma.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-027",
+  "t0": 194.429,
+  "t1": 203.252,
+  "tipo": "video",
+  "texto": "Miguelito, usabas tecnología del siglo dieciocho. Y funcionaba. Y a Francisco su mamá le enseñó a difuminar dibujos con migajón.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-028",
+  "t0": 203.252,
+  "t1": 209.311,
+  "tipo": "video",
+  "texto": "Francisco, tu mamá sabía de arte: así lo hacían los dibujantes desde hace siglos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-029",
+  "t0": 209.311,
+  "t1": 217.151,
+  "tipo": "video",
+  "texto": "El cambio llegó en 1770. Un científico inglés, Joseph Priestley, notó que un material que llegaba de América,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-030",
+  "t0": 217.151,
+  "t1": 224.818,
+  "tipo": "video",
+  "texto": "la goma elástica, quitaba las marcas de lápiz frotándolas. Por eso en inglés a la goma de borrar le dicen rubber:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-031",
+  "t0": 224.818,
+  "t1": 233.663,
+  "tipo": "video",
+  "texto": "literalmente, la que frota. Un fabricante de Londres empezó a venderla en cubitos, y se cuenta que descubrió el truco por accidente:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-032",
+  "t0": 233.663,
+  "t1": 239.291,
+  "tipo": "video",
+  "texto": "agarró un trozo de caucho creyendo que era su pan. Pero el caucho natural,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-033",
+  "t0": 239.291,
+  "t1": 247.108,
+  "tipo": "video",
+  "texto": "con calor, se ponía pegajoso, y con frío, duro como piedra. La solución llegó en 1839,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-034",
+  "t0": 247.108,
+  "t1": 253.688,
+  "tipo": "video",
+  "texto": "cuando Charles Goodyear descubrió que, cocinado con azufre, el caucho se volvía estable.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-035",
+  "t0": 253.688,
+  "t1": 261.095,
+  "tipo": "video",
+  "texto": "Sí, el apellido de las llantas, aunque esa empresa ni siquiera era suya. Y Drakonolus no está de acuerdo:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-036",
+  "t0": 261.095,
+  "t1": 270.978,
+  "tipo": "video",
+  "texto": "dice que la parte azul borra el lápiz mejor que la roja. Y tiene razón. Borrar con la parte azul funciona igual que quitar una mancha de la mesa con una lija:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-037",
+  "t0": 270.978,
+  "t1": 276.24,
+  "tipo": "video",
+  "texto": "la mancha sí se va. La mesa también.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-038",
+  "t0": 276.24,
+  "t1": 284.13,
+  "tipo": "video",
+  "texto": "Si estos datos te están gustando, suscríbete a Kuriox: aquí abrimos las cosas de todos los días para ver qué tienen dentro.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-039",
+  "t0": 284.13,
+  "t1": 290.83,
+  "tipo": "video",
+  "texto": "Y ahora sí, el borrador que borraba tinta de verdad. Más o menos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-040",
+  "t0": 290.83,
+  "t1": 296.869,
+  "tipo": "video",
+  "texto": "Tal vez lo tuviste: una pluma con dos puntas. Una blanca, y otra que escribía.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-041",
+  "t0": 296.869,
+  "t1": 306.404,
+  "tipo": "video",
+  "texto": "Pasabas la punta blanca sobre la tinta azul de la pluma fuente, y la palabra desaparecía como por arte de magia. Lo que había dentro era química.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-042",
+  "t0": 306.404,
+  "t1": 315.612,
+  "tipo": "video",
+  "texto": "Esa punta llevaba sulfito de sodio, que reacciona con el colorante de la tinta azul. Ese colorante solo se ve azul mientras su molécula está entera.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-043",
+  "t0": 315.612,
+  "t1": 322.312,
+  "tipo": "video",
+  "texto": "El sulfito le cambia la forma y se vuelve transparente. O sea: la tinta no se borraba.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-044",
+  "t0": 322.312,
+  "t1": 329.164,
+  "tipo": "video",
+  "texto": "Seguía ahí, invisible. Y la otra punta escribía con una tinta que el borrador ya no podía atacar:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-045",
+  "t0": 329.164,
+  "t1": 336.361,
+  "tipo": "video",
+  "texto": "con esa corregías encima. Y con la tinta aceitosa de un bolígrafo, al borrador le daba igual.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-046",
+  "t0": 336.361,
+  "t1": 343.853,
+  "tipo": "video",
+  "texto": "Ragveliz nos escribió: me siento estafado por mis padres, cuántas hojas rompí con esa goma azul.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-047",
+  "t0": 343.853,
+  "t1": 350.489,
+  "tipo": "video",
+  "texto": "Ragveliz, tu caso es sólido: te regañaban por usar mal algo que nadie te explicó.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-048",
+  "t0": 350.489,
+  "t1": 359.329,
+  "tipo": "video",
+  "texto": "Feth se enteró a los cincuenta y tres años, y lo explica: en aquellos tiempos te tomabas una foto y pasaban meses para verla.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-049",
+  "t0": 359.329,
+  "t1": 366.341,
+  "tipo": "video",
+  "texto": "Con ese ritmo, lo de la goma llegó puntual. Y Heromir terminó el video sin saber para qué sirve la parte azul.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-050",
+  "t0": 366.341,
+  "t1": 372.261,
+  "tipo": "video",
+  "texto": "Heromir, en una línea: para tinta, raspando la capa de arriba del papel.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-051",
+  "t0": 372.261,
+  "t1": 381.31,
+  "tipo": "video",
+  "texto": "Las hojas rotas de los comentarios son las pruebas. Ahora toma un bolígrafo de plástico transparente, de los de toda la vida.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-052",
+  "t0": 381.31,
+  "t1": 389.681,
+  "tipo": "video",
+  "texto": "Tiene dos agujeros que casi nadie mira. El primero está en la tapa. Y no es para que se seque la tinta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-053",
+  "t0": 389.681,
+  "t1": 398.092,
+  "tipo": "video",
+  "texto": "Es por seguridad. Si un niño se traga la tapa y se le atora en la garganta, ese agujero deja pasar el aire mientras llega la ayuda.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-054",
+  "t0": 398.092,
+  "t1": 403.075,
+  "tipo": "video",
+  "texto": "Hay hasta una norma internacional que lo pide. El segundo está en el cuerpo:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-055",
+  "t0": 403.075,
+  "t1": 410.258,
+  "tipo": "video",
+  "texto": "un agujerito diminuto a un lado. Ese sirve para que la presión del aire dentro y fuera sea la misma.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-056",
+  "t0": 410.258,
+  "t1": 417.422,
+  "tipo": "video",
+  "texto": "Sin él, la tinta no bajaría pareja, y con un cambio de presión, por ejemplo en un avión, podría salirse.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-057",
+  "t0": 417.422,
+  "t1": 427.63,
+  "tipo": "video",
+  "texto": "Así que, cuando mordías la tapa en clase, estabas mordiendo un dispositivo de seguridad. Por si alguien te pregunta qué hiciste hoy.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-058",
+  "t0": 427.63,
+  "t1": 433.958,
+  "tipo": "video",
+  "texto": "Volvamos al lápiz, porque tiene otro secreto. ¿Por qué casi todos son amarillos?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-059",
+  "t0": 433.958,
+  "t1": 441.638,
+  "tipo": "video",
+  "texto": "En 1890, una fábrica europea, Koh-i-Noor, lanzó un lápiz de lujo, hecho con su mejor grafito.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-060",
+  "t0": 441.638,
+  "t1": 449.406,
+  "tipo": "video",
+  "texto": "Y para que destacara, lo pintó de amarillo. El nombre lo tomaron de un diamante famoso. El color,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-061",
+  "t0": 449.406,
+  "t1": 457.033,
+  "tipo": "video",
+  "texto": "nadie sabe con certeza por qué. Unos dicen que era el amarillo de la bandera imperial de Austria, donde estaba la fábrica.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-062",
+  "t0": 457.033,
+  "t1": 464.428,
+  "tipo": "video",
+  "texto": "Otros, que recordaba a China, de donde se decía que venía el mejor grafito. Ninguna de las dos está comprobada.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-063",
+  "t0": 464.428,
+  "t1": 472.856,
+  "tipo": "video",
+  "texto": "Lo que sí pasó es que fue un éxito, y las demás fábricas lo copiaron: amarillo era decir mi lápiz es de los buenos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-064",
+  "t0": 472.856,
+  "t1": 480.43,
+  "tipo": "video",
+  "texto": "Así que tu lápiz amarillo de la tienda de la esquina va disfrazado de lujo desde hace más de un siglo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-065",
+  "t0": 480.43,
+  "t1": 487.243,
+  "tipo": "video",
+  "texto": "Ahora pasa al pizarrón. Ese palito blanco que en unos países se llama tiza y en México, gis.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-066",
+  "t0": 487.243,
+  "t1": 493.983,
+  "tipo": "video",
+  "texto": "La tiza de verdad es una roca. Está hecha de esqueletos microscópicos de algas marinas que se acumularon en",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-067",
+  "t0": 493.983,
+  "t1": 501.707,
+  "tipo": "video",
+  "texto": "el fondo del mar durante millones de años. Los acantilados blancos de Dover, en Inglaterra, son eso: tiza.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-068",
+  "t0": 501.707,
+  "t1": 510.316,
+  "tipo": "video",
+  "texto": "Pero el palito de tu salón, muchas veces, no es tiza. Es yeso. El mismo mineral de las paredes de tablaroca.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-069",
+  "t0": 510.316,
+  "t1": 514.876,
+  "tipo": "video",
+  "texto": "Y lo más curioso: en México lo dijimos siempre sin darnos cuenta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-070",
+  "t0": 514.876,
+  "t1": 523.867,
+  "tipo": "video",
+  "texto": "La palabra gis viene del latín gypsum. Que significa yeso. O sea, mientras medio mundo le dice tiza a algo",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-071",
+  "t0": 523.867,
+  "t1": 530.83,
+  "tipo": "video",
+  "texto": "que muchas veces es yeso, los mexicanos le dicen yeso. Y le atinan.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-072",
+  "t0": 530.83,
+  "t1": 540.252,
+  "tipo": "video",
+  "texto": "Y el pizarrón también tiene su trampa. Se llama pizarra porque los primeros eran de pizarra de verdad, una roca negra que se parte en láminas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-073",
+  "t0": 540.252,
+  "t1": 547.267,
+  "tipo": "video",
+  "texto": "En inglés le dicen blackboard: tablero negro. Pero, ¿de qué color era el de tu salón?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-074",
+  "t0": 547.267,
+  "t1": 554.007,
+  "tipo": "video",
+  "texto": "Verde. Desde los años treinta empezaron a fabricarse pizarrones de acero cubierto de esmalte de porcelana,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-075",
+  "t0": 554.007,
+  "t1": 560.218,
+  "tipo": "video",
+  "texto": "y el verde se puso de moda en los sesenta. ¿Por qué verde? Porque refleja menos la luz,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-076",
+  "t0": 560.218,
+  "t1": 568.167,
+  "tipo": "video",
+  "texto": "cansa menos la vista que el negro brillante, y el gis se lee igual de bien. Y aquí entra Teresa, que nos preguntó:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-077",
+  "t0": 568.167,
+  "t1": 576.952,
+  "tipo": "video",
+  "texto": "¿quién necesita que le digan lo que está a la vista y sucede siempre? Teresa, lo que está a la vista es un tablero negro que es verde,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-078",
+  "t0": 576.952,
+  "t1": 583.372,
+  "tipo": "video",
+  "texto": "de una roca que ya no lleva, donde se escribe con tiza que es yeso. Todo a la vista.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-079",
+  "t0": 583.372,
+  "t1": 592.416,
+  "tipo": "video",
+  "texto": "Nadie lo vio. Ahora abre la caja de colores. Si tuviste Crayola, tuviste un nombre en francés sin saberlo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-080",
+  "t0": 592.416,
+  "t1": 599.346,
+  "tipo": "video",
+  "texto": "En 1903, una empresa de Nueva York, Binney y Smith, sacó su primera caja de crayones de cera.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-081",
+  "t0": 599.346,
+  "t1": 605.657,
+  "tipo": "video",
+  "texto": "Y el nombre lo inventó Alice Binney, la esposa de uno de los dueños, que había sido maestra.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-082",
+  "t0": 605.657,
+  "t1": 613.24,
+  "tipo": "video",
+  "texto": "Juntó dos palabras francesas: craie, que es tiza, y ola, de oleaginosa: aceitosa.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-083",
+  "t0": 613.24,
+  "t1": 621.946,
+  "tipo": "video",
+  "texto": "Crayola significa, literalmente, tiza aceitosa. Y ni siquiera es tiza: es cera de parafina con pigmento.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-084",
+  "t0": 621.946,
+  "t1": 630.091,
+  "tipo": "video",
+  "texto": "Diego recuerda unas gomas con olor tan rico que daban ganas de masticarlas, y que en su salón muchas tenían mordidas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-085",
+  "t0": 630.091,
+  "t1": 637.251,
+  "tipo": "video",
+  "texto": "Diego, tu salón no era el único: si una goma huele a fresa, la mitad de los niños del mundo la va a morder.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-086",
+  "t0": 637.251,
+  "t1": 643.57,
+  "tipo": "video",
+  "texto": "Es casi una ley de la física. Si te tocó un pupitre de madera viejo,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-087",
+  "t0": 643.57,
+  "t1": 650.743,
+  "tipo": "video",
+  "texto": "tal vez tenía un agujero redondo en la esquina de arriba. Y no era para el vaso. Era para el tintero.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-088",
+  "t0": 650.743,
+  "t1": 658.139,
+  "tipo": "video",
+  "texto": "Antes del bolígrafo se escribía con plumilla, una punta de metal que había que mojar en tinta cada pocas palabras.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-089",
+  "t0": 658.139,
+  "t1": 665.738,
+  "tipo": "video",
+  "texto": "Por eso los pupitres de finales del siglo diecinueve venían con su agujero de fábrica, y un tintero de vidrio encajado ahí.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-090",
+  "t0": 665.738,
+  "t1": 674.613,
+  "tipo": "video",
+  "texto": "Con el bolígrafo, en los años cuarenta y cincuenta, los tinteros desaparecieron. Los pupitres viejos se quedaron con su agujero vacío.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-091",
+  "t0": 674.613,
+  "t1": 680.754,
+  "tipo": "video",
+  "texto": "Y de ahí la broma de las películas viejas: mojar en el tintero la trenza de la niña de adelante.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-092",
+  "t0": 680.754,
+  "t1": 688.764,
+  "tipo": "video",
+  "texto": "Hablando de armas escolares: EspejuelosRotos dice que la parte azul de la goma era para destrozar la hoja del examen, como protesta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-093",
+  "t0": 688.764,
+  "t1": 693.978,
+  "tipo": "video",
+  "texto": "Y Electricbassist asegura que con ella Superman se hacía la manicura.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-094",
+  "t0": 693.978,
+  "t1": 703.1,
+  "tipo": "video",
+  "texto": "Los dos tienen más sentido que el instructivo original. Y llegamos al corrector líquido. Ese frasquito blanco con su pincel.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-095",
+  "t0": 703.1,
+  "t1": 710.174,
+  "tipo": "video",
+  "texto": "Lo inventó una secretaria. Bette Nesmith Graham trabajaba en un banco de Dallas en los años cincuenta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-096",
+  "t0": 710.174,
+  "t1": 718.798,
+  "tipo": "video",
+  "texto": "Las máquinas eléctricas hacían letras tan nítidas que borrar dejaba la hoja hecha un desastre. Bette también pintaba. Y pensó:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-097",
+  "t0": 718.798,
+  "t1": 725.737,
+  "tipo": "video",
+  "texto": "los pintores no borran. Pintan encima. Así que puso pintura blanca a base de agua en un frasquito,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-098",
+  "t0": 725.737,
+  "t1": 733.556,
+  "tipo": "video",
+  "texto": "llevó un pincel a la oficina, y empezó a tapar sus errores a escondidas. Las otras secretarias le pidieron frasquitos,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-099",
+  "t0": 733.556,
+  "t1": 741.136,
+  "tipo": "video",
+  "texto": "y lo empezó a mezclar en su cocina y a embotellar en la cochera. En 1956 lo vendía como Mistake Out:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-100",
+  "t0": 741.136,
+  "t1": 745.537,
+  "tipo": "video",
+  "texto": "quita errores. Dos años después, Liquid Paper.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-101",
+  "t0": 745.537,
+  "t1": 757.62,
+  "tipo": "video",
+  "texto": "En 1979 le vendió la empresa a Gillette por cuarenta y siete millones y medio de dólares. Y el dato final: su hijo se llamaba Michael Nesmith.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-102",
+  "t0": 757.62,
+  "t1": 763.58,
+  "tipo": "video",
+  "texto": "Guitarrista de The Monkees, una de las bandas de moda de los sesenta. El hijo se hizo famoso cantando,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-103",
+  "t0": 763.58,
+  "t1": 770.35,
+  "tipo": "video",
+  "texto": "y la mamá se hizo millonaria tapando errores. Y dejamos el mejor para el final.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-104",
+  "t0": 770.35,
+  "t1": 778.177,
+  "tipo": "video",
+  "texto": "El clip. El de alambre doblado dos veces. Si buscas quién lo inventó, en muchos lugares te dirán lo mismo:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-105",
+  "t0": 778.177,
+  "t1": 784.88,
+  "tipo": "video",
+  "texto": "un noruego, Johan Vaaler. Y Noruega le hizo un monumento. En 1989,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-106",
+  "t0": 784.88,
+  "t1": 794.232,
+  "tipo": "video",
+  "texto": "en Sandvika, cerca de Oslo, levantaron un clip gigante de casi siete metros en su honor. Solo hay un problema.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-107",
+  "t0": 794.232,
+  "t1": 800.782,
+  "tipo": "video",
+  "texto": "Vaaler sí patentó un sujetapapeles en 1901, pero era otro diseño, sin el doble óvalo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-108",
+  "t0": 800.782,
+  "t1": 810.398,
+  "tipo": "video",
+  "texto": "Sujetaba peor, y casi nadie lo fabricó. El clip que tú conoces se llamaba Gem, ya se fabricaba en Gran Bretaña y nunca se patentó.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-109",
+  "t0": 810.398,
+  "t1": 816.214,
+  "tipo": "video",
+  "texto": "Nadie sabe bien quién lo inventó. ¿Y de dónde salió el mito? En la Segunda Guerra Mundial,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-110",
+  "t0": 816.214,
+  "t1": 823.574,
+  "tipo": "video",
+  "texto": "con Noruega ocupada por los nazis, los noruegos empezaron a llevar un clip en la solapa. Era una forma silenciosa de decir:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-111",
+  "t0": 823.574,
+  "t1": 832.581,
+  "tipo": "video",
+  "texto": "estamos unidos. Era una protesta que te podía meter en problemas. Y con los años, ese símbolo querido se volvió orgullo nacional:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-112",
+  "t0": 832.581,
+  "t1": 836.879,
+  "tipo": "video",
+  "texto": "el clip era noruego. Y aquí viene lo mejor.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-113",
+  "t0": 836.879,
+  "t1": 846.005,
+  "tipo": "video",
+  "texto": "Ese clip gigante de Sandvika, el monumento al inventor noruego, tiene la forma del clip Gem. El que él no inventó.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-114",
+  "t0": 846.005,
+  "t1": 854.231,
+  "tipo": "video",
+  "texto": "KBni nos reclamó los títulos de te han mentido, y preguntó si creemos que fue un complot de todos los humanos para engañarlo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-115",
+  "t0": 854.231,
+  "t1": 861.371,
+  "tipo": "video",
+  "texto": "KBni: de todos los humanos, no. De un país entero, con monumento de siete metros incluido,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-116",
+  "t0": 861.371,
+  "t1": 868.146,
+  "tipo": "video",
+  "texto": "ya ves que sí. Así que la próxima vez que abras un estuche, míralo bien:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-117",
+  "t0": 868.146,
+  "t1": 878.027,
+  "tipo": "video",
+  "texto": "un lápiz sin plomo, una goma que antes era pan, un bolígrafo con agujeros salvavidas, un gis de yeso y un clip con el monumento equivocado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-118",
+  "t0": 878.027,
+  "t1": 882.967,
+  "tipo": "video",
+  "texto": "Todos los comentarios se leen, y muchos de ustedes terminan dentro del video, como hoy.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-119",
+  "t0": 882.967,
+  "t1": 891.257,
+  "tipo": "video",
+  "texto": "Así que cuéntanos: ¿cuál de estos útiles usaste mal toda tu vida? Y si quieres más cosas de todos los días abiertas por dentro,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-120",
+  "t0": 891.257,
+  "t1": 898.2,
+  "tipo": "video",
+  "texto": "suscríbete a Kuriox. Nos vemos en el siguiente.",
+  "clip_s": 7
+ }
+]

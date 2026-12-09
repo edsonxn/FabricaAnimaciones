@@ -756,6 +756,9 @@ def _fuente(b, k, borrador, capa=None):
 
 
 PROGRESO = "salida/progreso_render.json"         # avance del render para el panel (nucleo/panel.py: info_render_secuencia)
+# 9-dic-2026: video_paralelo.py da a cada tramo su archivo (FAB_PROGRESO = salida/progreso_tramos/t<de>.json) y él escribe la
+# SUMA en progreso_render.json; antes los 4 tramos se pisaban este archivo y el panel enseñaba un solo tramo de 2:14
+PROGRESO = os.environ.get("FAB_PROGRESO") or PROGRESO
 
 
 def _progreso(datos, **cambios):

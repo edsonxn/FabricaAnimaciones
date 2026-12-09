@@ -706,6 +706,8 @@ def info_render_secuencia(car, tl, p, ahora=None):
     """Avance de un render del motor SECUENCIA con la misma forma que `calcular_render`, para la tarjeta «Render en vivo».
     secuencia.video dibuja de una sola pasada (sin segmentos en disco): el avance es el cuadro actual de su archivo de
     progreso; los cuadritos son tramos de 3 s del video (verde = dibujado, parpadea = el que dibuja ahora)."""
+    if isinstance(p.get("paralelo"), dict) and p["paralelo"].get("tramos"):
+        return info_render_paralelo(car, tl, p, ahora)
     ahora = ahora or time.time()
     fps = int(p.get("fps") or FPS)
     f0, f1 = int(p["f0"]), int(p["f1"])
@@ -752,6 +754,92 @@ def info_render_secuencia(car, tl, p, ahora=None):
         duracion=round(dur, 1), video_s=round(video_s, 1), mb=round(mb, 1), fase=fase,
         progreso=hechos_f / tot_f, beat=p.get("beat"), beat_i=p.get("beat_i"), nbeats=p.get("nbeats"),
         tramo=tramo, estado_sec=p.get("estado"), detalle=det,
+        ahora_en=[f["id"] for f in filas if f["estado"] == "en_curso"], escenas=filas, parcial=None, limite=None, edicion=None,
+        vivo=dict(ahora=ahora, eta_fin=eta_fin, esc_fin=esc_fin))
+
+
+def info_render_paralelo(car, tl, p, ahora=None):
+    """9-dic-2026: render de nucleo/video_paralelo.py (N tramos a la vez). Su progreso_render.json trae la SUMA y, en
+    `paralelo.tramos`, el avance de cada tramo (f0, f1, frame, estado, ini_est/vel_est = cuándo acaba). Se pinta el video
+    ENTERO: un cuadrito de 3 s es verde cuando todos sus cuadros ya están dibujados (pueden ser de dos tramos), parpadea
+    donde va cada tramo vivo; la hora de término es la de la cola completa (la calcula video_paralelo.Avance)."""
+    ahora = ahora or time.time()
+    par, fps = p["paralelo"], int(p.get("fps") or FPS)
+    F0, F1 = int(p["f0"]), int(p["f1"])
+    tot_f = max(1, F1 - F0)
+    trs = []
+    for t in par["tramos"]:
+        f0, f1 = int(t["f0"]), int(t["f1"])
+        fr = f1 if t.get("estado") in ("listo", "codificando") else min(f1, max(f0, int(t.get("frame") or f0)))
+        trs.append(dict(t, f0=f0, f1=f1, fr=fr))
+    vivos = [t for t in trs if t.get("estado") == "dibujando"]
+    hechos_f = sum(t["fr"] - t["f0"] for t in trs)
+
+    def hecho(a, b):                                  # ¿los cuadros a..b-1 ya están todos dibujados?
+        return all(t["fr"] >= min(b, t["f1"]) for t in trs if t["f0"] < b and t["f1"] > a)
+
+    def cursor(a, b):                                 # ¿algún tramo vivo dibuja ahora dentro de a..b-1?
+        return any(a <= t["fr"] < b for t in vivos)
+
+    def cuando(a, b):                                 # hora estimada en que a..b-1 queda dibujado; None sin ritmo medido
+        fins = []
+        for t in trs:
+            if t["f0"] < b and t["f1"] > a and t["fr"] < min(b, t["f1"]):
+                if not (t.get("ini_est") and t.get("vel_est")):
+                    return None
+                fins.append(float(t["ini_est"]) + (min(b, t["f1"]) - t["f0"]) / float(t["vel_est"]))
+        return max(fins) if fins else None
+
+    total = math.ceil(tot_f / TAM_SEG)
+    cel = []
+    for k in range(total):
+        a = F0 + k * TAM_SEG
+        b = min(F1, a + TAM_SEG)
+        cel.append("d" if hecho(a, b) else "f" if cursor(a, b) else "p")
+    fase = "uniendo" if p.get("estado") in ("codificando", "ambiente") else "dibujando"
+    escenas = [e for e in (tl.get("escenas") or []) if e["t1"] * fps > F0 and e["t0"] * fps < F1] or \
+              [dict(id="video", titulo="video completo", t0=F0 / fps, t1=F1 / fps)]
+    filas, esc_fin = [], {}
+    for i, e in enumerate(escenas):
+        i0, i1 = max(F0, int(round(e["t0"] * fps))), min(F1, int(round(e["t1"] * fps)))
+        k0 = (i0 - F0) // TAM_SEG
+        k1 = min(total, max(k0 + 1, -(-(i1 - F0) // TAM_SEG)))
+        celdas = "".join(cel[k0:k1])
+        estado = "lista" if hecho(i0, i1) else "en_curso" if cursor(i0, i1) else "parcial" if "d" in celdas else "pendiente"
+        if estado != "lista":
+            fin = cuando(i0, i1)
+            if fin:
+                esc_fin[e["id"]] = fin
+        nombre = e.get("titulo") or str(e["id"]).replace("_", " ")
+        filas.append(dict(id=e["id"], n=i + 1, nombre=nombre[:1].upper() + nombre[1:], t0=round(e["t0"], 2), t1=round(e["t1"], 2),
+                          k0=k0, k1=k1, celdas=celdas, hechos=celdas.count("d"), estado=estado, fluida=False, vieja=False))
+    mb = 0.0
+    for t in trs:
+        try:
+            mb += os.path.getsize(os.path.join(car, t.get("salida") or "")) / 1e6 if t.get("estado") != "pendiente" else 0.0
+        except OSError:
+            pass
+    t_ini = float(p.get("inicio") or ahora)
+    eta_fin = (ahora if fase == "uniendo" else None) or par.get("eta_fin")
+    video_s, dur = hechos_f / fps, tot_f / fps
+    listos = sum(t.get("estado") == "listo" for t in trs)
+    det = f"{mmss(video_s)}/{mmss(dur)} de video · " + (f"uniendo los {len(trs)} tramos en el mp4" if fase == "uniendo" else
+                                                         f"{len(vivos)} tramos a la vez ({listos}/{len(trs)} listos)")
+    if fase != "uniendo" and eta_fin:
+        det += f" · ~{mmss(max(0, eta_fin - ahora))} restantes · termina {time.strftime('%H:%M', time.localtime(eta_fin))}"
+    barra = []                                        # [inicio %, verde %, rayas %] de cada tramo, sobre el video entero
+    for t in trs:
+        x, ok = (t["f0"] - F0) / tot_f * 100, (t["fr"] - t["f0"]) / tot_f * 100
+        vu = min(TAM_SEG, t["f1"] - t["fr"]) / tot_f * 100 if t in vivos else 0.0
+        barra.append([round(x, 3), round(ok, 3), round(vu, 3)])
+    return dict(
+        motor="secuencia", t_ini=t_ini, total=total, hechos=cel.count("d"), reusados=0,
+        vuelo=[k for k, c in enumerate(cel) if c == "f"], procs=len(vivos), seg_s=None,
+        ritmo=round((float(p.get("ahora") or ahora) - t_ini) / video_s, 2) if video_s else None,
+        duracion=round(dur, 1), video_s=round(video_s, 1), mb=round(mb, 1), fase=fase,
+        progreso=hechos_f / tot_f, beat=None, beat_i=None, nbeats=None, tramo=None, estado_sec=p.get("estado"), detalle=det,
+        paralelo=dict(n=len(trs), listos=listos, activos=len(vivos), a_la_vez=par.get("a_la_vez"),
+                      largo=round(max(t["f1"] - t["f0"] for t in trs) / fps, 1), barra=barra),
         ahora_en=[f["id"] for f in filas if f["estado"] == "en_curso"], escenas=filas, parcial=None, limite=None, edicion=None,
         vivo=dict(ahora=ahora, eta_fin=eta_fin, esc_fin=esc_fin))
 

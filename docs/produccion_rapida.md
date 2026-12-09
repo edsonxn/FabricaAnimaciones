@@ -38,7 +38,9 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   rehace los tramos incompletos. Cada tramo es un `fab.py <v> video --tramo a-b` (cortes en segundos enteros = cuadros
   contiguos, mismo x264 crf 18) y los une con `concat -c copy` en
   `salida/video_sin_audio.mp4`. Mismos píxeles que el render de un proceso. Luego `ambiente` (si no se hizo) → `mezcla` →
-  `final` → `verificar` como siempre. Con < 4 GB libres por tramo, `--n 2`. Tiempo medido: ver §6. La cola automática (12 tramos en 4 procesos) ya corrió de punta a punta sola el 4-dic (wow_bandas_9dic, 29:29): 32,9 min, tramos de 6-17 min (el de 444-592 s, con Overgear, el más lento), unión y `LISTO` sin tocar nada.
+  `final` → `verificar` como siempre. Con < 4 GB libres por tramo, `--n 2`. Panel (9-dic): la tarjeta «Render en vivo»
+  enseña el video ENTERO con los 12 tramos y la hora de término de toda la cola (`docs/panel.md` § «Render en PARALELO»);
+  antes enseñaba un solo tramo de 2:14 porque los 4 procesos se pisaban el archivo de avance. Tiempo medido: ver §6. La cola automática (12 tramos en 4 procesos) ya corrió de punta a punta sola el 4-dic (wow_bandas_9dic, 29:29): 32,9 min, tramos de 6-17 min (el de 444-592 s, con Overgear, el más lento), unión y `LISTO` sin tocar nada.
 - **Pocos hilos por tramo o no gana nada (medido 3-dic).** La 1.ª prueba con 4 tramos SIN límite de hilos iba a 2-4
   cuadros/s por tramo (≈ 9 en total, PEOR que un solo proceso) con el 39 % del CPU en el núcleo del sistema: cada tramo
   abría OpenCV, numba y x264 con los 16 hilos. `video_paralelo.py` ahora pone `FAB_HILOS=1` (OpenCV/numba/BLAS) y

@@ -483,6 +483,20 @@ reescribió hace < 15 s (sirve también lanzado sin `fab.py`) y pinta la misma t
 por escena del timeline (sin «▶ Ver fluida»: cada cuadrito son 3 s de video). La etapa «Render» pasa a «en curso» con ese detalle
 aunque exista un MASTER previo. Código: `progreso_secuencia` e `info_render_secuencia` en `panel.py`, `renderHTML` (rama `sec`) en
 `panel.html`. Probado con `agotado_cortisol --tramo 0-10` y `0-40` (ETA estable a ±5 s).
+
+**Render en PARALELO en la tarjeta (9-dic-2026).** Con `nucleo/video_paralelo.py` (12 tramos, 4 a la vez) los 4 procesos
+escribían el MISMO `progreso_render.json` y se pisaban: la tarjeta enseñaba un tramo de 2:14 («0:19/2:14», «Escena 1/3») con
+SU hora de término, como si el render fuera solo eso. Ahora cada tramo escribe en `salida/progreso_tramos/t<de>.json` (variable
+`FAB_PROGRESO`, que `secuencia.PROGRESO` respeta; sin ella todo sigue igual, p. ej. un `video --tramo` suelto) y
+`video_paralelo.Avance` los SUMA cada 3 s en `progreso_render.json`: los campos de siempre (`frame` = cuadros dibujados en
+total, `f0`/`f1` = el video entero) + `paralelo` = {`a_la_vez`, `eta_fin`, `tramos`: [`de`, `a`, `f0`, `f1`, `frame`,
+`estado`, `ini_est`, `vel_est`, `fin_est`…]}. La hora de término simula la cola: los tramos vivos acaban a su ritmo medido y
+los pendientes entran en el primer hueco al ritmo medio de un proceso + su arranque. `info_render_paralelo` (panel.py) pinta el
+video ENTERO: barra con un bloque por tramo (verde = dibujado, rayas = dónde va cada uno, rayitas = cortes), chip «Tramos
+listos x/12 · 4 a la vez», todas las escenas (verde solo si TODOS sus cuadros están dibujados, aunque sean de dos tramos;
+`parcial` = tiene partes listas sin tramo vivo dentro) con su hora de «lista». Al unir: «uniendo los 12 tramos en el mp4…».
+Un panel arrancado antes de este cambio (sin `info_render_paralelo`) enseña la suma como una barra corrida desde el inicio
+(porcentaje y hora bien, escenas aproximadas) hasta que se reinicie. Probado con una simulación de 12 tramos (4 listos, 4 vivos).
 **«Efectos» del motor SECUENCIA** = `audio/fx.wav` (`fab.py <v> fx`, SFX de `PISTAS` de `efectos.py`): listo si existe (con el nº
 de `sfx/*.mp3`), «atención» si `efectos.py` es más nuevo que `fx.wav` y que el MASTER, pendiente si `efectos.py` tiene `PISTAS` y
 no hay `fx.wav`, y «no aplica» si sus `PISTAS` están vacías (los ejemplos comentados no cuentan). Los Plastitube viejos con

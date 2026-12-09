@@ -168,6 +168,7 @@ h1 small{display:block;font-size:12.5px;font-weight:500;color:var(--mut);letter-
 .rnd-bar i{position:absolute;top:0;bottom:0;transition:width .6s,left .6s}
 .rnd-bar .ok{left:0;background:var(--ok)}
 .rnd-bar .vu{background:repeating-linear-gradient(135deg,var(--run) 0 6px,color-mix(in srgb,var(--run) 55%,transparent) 6px 12px);opacity:.85}
+.rnd-bar b.corte{position:absolute;top:0;bottom:0;width:1px;background:rgba(255,255,255,.3)}
 .rnd-bar span{position:absolute;inset:0;display:grid;place-items:center;font-size:12.5px;font-weight:700;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65);font-variant-numeric:tabular-nums}
 .rnd-num{display:flex;flex-wrap:wrap;gap:6px}
 .rnd-num span{background:var(--panel2);border-radius:8px;padding:2px 9px;font-size:12px;color:var(--mut)}
@@ -459,8 +460,11 @@ function renderHTML(p){
   const sec=r.motor==="secuencia";                // motor SECUENCIA: una sola pasada, el avance es el cuadro actual (no hay segmentos)
   const pc=sec?r.progreso:r.total?r.hechos/r.total:0,pv=sec?Math.min(1,pc+r.vuelo.length/Math.max(1,r.total)):r.total?(r.hechos+r.vuelo.length)/r.total:0;
   const act=r.escenas.filter(e=>r.ahora_en.includes(e.id));
-  const ahora=sec&&r.fase==="uniendo"?(r.estado_sec==="ambiente"?"sacando el sonido ambiente de los clips…":"cerrando el mp4…")
+  const par=sec&&r.paralelo;                      // video_paralelo.py: N tramos a la vez sobre el video entero (9-dic)
+  const ahora=par&&r.fase==="uniendo"?`uniendo los ${par.n} tramos en el mp4…`
+    :sec&&r.fase==="uniendo"?(r.estado_sec==="ambiente"?"sacando el sonido ambiente de los clips…":"cerrando el mp4…")
     :r.fase==="uniendo"?"uniendo los segmentos en el video…"
+    :par&&act.length?`dibujando ${act.length} ${act.length>1?"escenas":"escena"} a la vez: ${act.map(e=>`${e.n} «${esc(e.nombre)}»`).join(" · ")}`
     :act.length?`dibujando ${act.length>1?"escenas":"escena"} ${act.map(e=>`${e.n}/${r.escenas.length} «${esc(e.nombre)}»`).join(" y ")}`
     :r.reusados?`retomando: salta los ${r.reusados} segmentos que ya estaban hechos y arranca los procesos… (puede tardar unos minutos)`:"preparando el render…";
   const listas=r.escenas.filter(e=>e.estado==="lista").length;
@@ -468,16 +472,18 @@ function renderHTML(p){
     `Transcurrido <b data-tk="el"></b>`,
     r.ritmo?`Ritmo <b>1 s de video cada ${r.ritmo.toFixed(1).replace(".",",")} s</b>`:"",
     sec&&r.beat?`Beat <b>${esc(r.beat)}</b> (${r.beat_i+1}/${r.nbeats})`:"",
-    sec&&r.tramo?`Tramo <b>${r.tramo[0]}–${r.tramo[1]} s</b>`:"",
+    par?`Tramos listos <b>${par.listos}/${par.n}</b> · <b>${par.activos}</b> a la vez`:sec&&r.tramo?`Tramo <b>${r.tramo[0]}–${r.tramo[1]} s</b>`:"",
     sec?"":r.seg_s?`Cada segmento ≈ <b>${Math.round(r.seg_s)} s</b> · <b>${r.procs}</b> a la vez`:r.vuelo.length?`<b>${r.vuelo.length}</b> segmentos dibujándose`:"",
     r.reusados?`<b>${r.reusados}</b> ya estaban hechos`:"",`En disco <b>${r.mb<1000?Math.round(r.mb)+" MB":(r.mb/1000).toFixed(2).replace(".",",")+" GB"}</b>`].filter(Boolean);
   return `<section class="rnd" data-n="${esc(p.nombre)}">
     <div class="rnd-cab"><b>Render en vivo</b><span class="rnd-ahora">${ahora}</span><span class="rnd-eta" data-tk="eta"></span></div>
-    <div class="rnd-bar" title="Verde: segmentos terminados · rayas: dibujándose ahora"><i class="ok" style="width:${(pc*100).toFixed(2)}%"></i><i class="vu" style="left:${(pc*100).toFixed(2)}%;width:${((pv-pc)*100).toFixed(2)}%"></i>
+    ${par?`<div class="rnd-bar" title="El video entero: verde = dibujado · rayas = dónde va cada tramo · rayitas = cortes entre tramos">${par.barra.map(([x,ok,vu],i)=>`${i?`<b class="corte" style="left:${x}%"></b>`:""}<i class="ok" style="left:${x}%;width:${ok}%"></i>${vu?`<i class="vu" style="left:${x+ok}%;width:${vu}%"></i>`:""}`).join("")}`
+    :`<div class="rnd-bar" title="Verde: segmentos terminados · rayas: dibujándose ahora"><i class="ok" style="width:${(pc*100).toFixed(2)}%"></i><i class="vu" style="left:${(pc*100).toFixed(2)}%;width:${((pv-pc)*100).toFixed(2)}%"></i>`}
       <span>${sec?`${mmss(r.video_s)}/${mmss(r.duracion)} de video`:`${r.hechos}/${r.total} segmentos`} · ${Math.round(pc*100)} %</span></div>
     <div class="rnd-num">${chips.map(c=>`<span>${c}</span>`).join("")}</div>
     <div class="rnd-esc" data-n="${esc(p.nombre)}">${r.escenas.map(e=>filaEsc(p,e,r.limite,r.edicion,sec)).join("")}</div>
-    <div class="rnd-ayuda">${sec?`Motor secuencia: dibuja el video de una sola pasada en <code>${esc(r.tramo?"salida/tramo_…mp4":"salida/video_sin_audio.mp4")}</code> (avance en <code>salida/progreso_render.json</code>). Cada cuadrito son 3 s de video (verde = dibujado, parpadea = dibujándose, tenue = pendiente).`:`<b>▶ Ver fluida</b> aparece cuando la escena está completa: abre el preview en ella y la monta en segundos con lo ya dibujado. Cada cuadrito es un segmento de 3 s (verde = listo, parpadea = dibujándose, tenue = pendiente).`}</div>
+    <div class="rnd-ayuda">${par?`Motor secuencia en paralelo (<code>nucleo/video_paralelo.py</code>): el video va en ${par.n} tramos de ≈ ${mmss(par.largo)}, ${par.a_la_vez} a la vez, y al final se unen sin recomprimir en <code>salida/video_sin_audio.mp4</code> (avance de cada tramo en <code>salida/progreso_tramos/</code>, la suma en <code>salida/progreso_render.json</code>). Cada cuadrito son 3 s de video (verde = dibujado, parpadea = donde va cada tramo, tenue = pendiente).`
+      :sec?`Motor secuencia: dibuja el video de una sola pasada en <code>${esc(r.tramo?"salida/tramo_…mp4":"salida/video_sin_audio.mp4")}</code> (avance en <code>salida/progreso_render.json</code>). Cada cuadrito son 3 s de video (verde = dibujado, parpadea = dibujándose, tenue = pendiente).`:`<b>▶ Ver fluida</b> aparece cuando la escena está completa: abre el preview en ella y la monta en segundos con lo ya dibujado. Cada cuadrito es un segmento de 3 s (verde = listo, parpadea = dibujándose, tenue = pendiente).`}</div>
   </section>`;
 }
 function tickRender(){

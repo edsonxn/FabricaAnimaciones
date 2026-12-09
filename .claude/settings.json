@@ -1,5 +1,5 @@
 {
-  "autoCompactWindow": 200000,
+  "autoCompactWindow": 350000,
   "permissions": {
     "allow": [
       "Bash(python fab.py *)",
@@ -38,6 +38,6 @@
     ]
   },
   "env": {
-    "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
+    "CLAUDE_CODE_SUBAGENT_MODEL": "opus"
   }
 }

@@ -24,7 +24,10 @@ import sys
 import time
 
 PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|todo|seleccionar)\b|tts_select|reescalar\.py|_voz\.py|[\\/]voz\.py"
-                    r"|whisper|videos[\\/][^\\/\s\"]+[\\/]montaje\.py|videos[\\/][^\\/\s\"]+[\\/]codigo[\\/]render\.py", re.I)
+                    r"|whisper|videos[\\/][^\\/\s\"]+[\\/]montaje\.py|videos[\\/][^\\/\s\"]+[\\/]codigo[\\/]render\.py"
+                    # 9-dic-2026 (dos videos a la vez, hook_candado_turno.py): también la CPU a tope y el Whisper de los chequeos
+                    r"|video_paralelo\.py|rehacer_tramos\.py|texto_clips\.py|idioma_voz\.py|ost_canto\.py|demucs|fab\.py\s+\S+\s+(verificar|chequeo|fx)\b(?!.*--seco)",
+                    re.I)
 COLA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "datos", "maquina", "cola")
 _ESTADO = os.path.join(COLA, f"turno_{os.getpid()}.json")
 

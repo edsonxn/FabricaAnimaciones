@@ -55,6 +55,11 @@ día de salida, 67 de 186 clips vetados). Paralelizar no arregla eso; RGC §R61 
 - Nada que dependa de un dato sin comprobar: un clip o una toma hechos sobre una frase que luego cambia = retrabajo
   (36 de plata, Azshara, Sables de hielo en oro_60).
 
+**Dos videos a la vez (9-dic, RGC §R65):** cada sesión lanza lo pesado dentro de `turno.py --yo <video>` (el hook
+`hook_candado_turno.py` bloquea lo que vaya fuera); la fila los turna por orden de llegada y la otra sesión trabaja
+mientras tanto los carriles API e hilo. Ejemplo Yermo + Tamriel con la voz hecha en ambos: el primero que pide
+`seleccionar` va; el segundo escribe efectos base, `_clips.py`/búsquedas y promesas hasta que le toca.
+
 ## 1. Dónde se va el tiempo (medido)
 
 | Paso | Tiempo | Quién trabaja | Nota |

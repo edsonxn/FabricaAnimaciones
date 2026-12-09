@@ -34,6 +34,16 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/nucleo/hook_candado_turno.py\"",
+            "timeout": 10
+          }
+        ]
       }
     ]
   },

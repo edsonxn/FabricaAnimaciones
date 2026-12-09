@@ -1,937 +1,791 @@
 {
- "scene-001": [
-  "epic mount 60",
-  "Stormwind mount vendor",
-  "Orgrimmar gameplay no commentary"
- ],
+ "scene-001": {
+  "url": "https://youtu.be/9meYfN9umAY",
+  "desde": 300
+ },
  "scene-002": [
-  "Stormwind riding trainer",
-  "Orgrimmar Meisio"
+  "Blasted Lands vulture Classic",
+  "Blasted Lands Classic gameplay"
  ],
  "scene-003": [
-  "Flask of Titans",
-  "Alchemy potions",
-  "raid consumables"
+  "Blasted Lands Classic Era no commentary",
+  "Blasted Lands vanilla WoW gameplay",
+  "Blasted Lands Classic questing"
  ],
  "scene-004": [
-  "Silithus no commentary",
-  "Kalimdor flight map",
-  "Winterspring Meisio"
+  "Classic gold farming level 60 no commentary",
+  "Classic farming loot gold 60"
  ],
  "scene-005": [
-  "Stormwind auction house",
-  "Orgrimmar no commentary"
+  "Classic flight path Kalimdor",
+  "Vanilla flight path Eastern Kingdoms"
  ],
  "scene-006": [
-  "Ironforge Meisio",
-  "Stormwind no commentary"
+  "Classic Era auction house Orgrimmar",
+  "Classic auction house browsing no commentary",
+  "Ironforge auction house vanilla"
  ],
- "scene-007": [
-  "Alchemy lab Classic",
-  "Undercity Meisio"
- ],
+ "scene-007": {
+  "url": "https://youtu.be/a5eAYFIJj68",
+  "desde": 300
+ },
  "scene-008": [
-  "Paladin Charger quest",
-  "Warlock Dreadsteed quest",
-  "Dire Maul no commentary"
+  "Ironforge Classic gameplay",
+  "Orgrimmar Classic gameplay"
  ],
  "scene-009": [
-  "Silithus Meisio",
-  "Silithus no commentary",
-  "Silithus gameplay"
+  "Classic herbalism route no commentary",
+  "Classic Era herb farm level 60 no commentary"
  ],
  "scene-010": [
-  "Silithus Meisio",
-  "Silithus no commentary"
+  "Classic Era skinning farm no commentary",
+  "Classic herbalism mining route no commentary",
+  "vanilla WoW gathering gameplay"
  ],
- "scene-011": [
-  "Silithus Meisio",
-  "Silithus ambience",
-  "Silithus gameplay"
- ],
+ "scene-011": {
+  "url": "https://youtu.be/tCwpCbnSWE4",
+  "desde": 100
+ },
  "scene-012": [
-  "Silithus hives",
-  "Silithus flight path",
-  "Silithus no commentary"
+  "Classic grinding level 60",
+  "Vanilla grinding mobs 60"
  ],
  "scene-013": [
-  "Cenarion Hold Silithus",
-  "Silithus vendor repair",
-  "Silithus no commentary"
+  "Classic dungeon reset instance",
+  "too many instances Classic"
  ],
  "scene-014": [
-  "Twilight cultists Silithus",
-  "Twilight Cultist farming",
-  "Silithus no commentary"
+  "Classic character creation",
+  "Vanilla character select"
  ],
- "scene-015": [
-  "Twilight Cultist Robe",
-  "Twilight Cultist drop",
-  "Runecloth drop"
- ],
+ "scene-015": {
+  "url": "https://youtu.be/X_tgFkh39wk",
+  "desde": 420
+ },
  "scene-016": [
-  "Twilight cultists Silithus",
-  "Silithus camp farming",
-  "Silithus no commentary"
+  "Frostsaber Winterspring Classic skinning",
+  "Winterspring Frostsaber cats Classic",
+  "Winterspring Classic gameplay"
  ],
- "scene-017": [
-  "Twilight camp Silithus",
-  "Silithus Twilight Hammer",
-  "Silithus gameplay"
- ],
+ "scene-017": {
+  "url": "https://youtu.be/1jUYcMlVqBU",
+  "desde": 600
+ },
  "scene-018": [
-  "Silithus no commentary",
-  "Silithus Meisio"
+  "Winterspring Frostsaber farm Classic",
+  "Winterspring skinning vanilla",
+  "Winterspring Classic no commentary"
  ],
- "scene-019": [
-  "Silithus mobs",
-  "Twilight cultists Silithus",
-  "Silithus no commentary"
- ],
+ "scene-019": {
+  "url": "https://youtu.be/X_tgFkh39wk",
+  "desde": 1300
+ },
  "scene-020": [
-  "Silithus Twilight",
-  "Silithus no commentary",
-  "Silithus Meisio"
+  "Everlook Classic WoW",
+  "Everlook Winterspring Classic",
+  "Everlook town vanilla"
  ],
  "scene-021": {
-  "url": "https://youtu.be/jh9MV2G0X_k",
-  "desde": 198.5
+  "url": "https://youtu.be/umTGT5fMYdY",
+  "desde": 300
  },
- "scene-022": [
-  "Twilight Avenger Silithus",
-  "Twilight Master Silithus",
-  "Silithus Twilight camp"
- ],
- "scene-023": [
-  "Twilight camp Silithus",
-  "Silithus Meisio"
- ],
- "scene-024": [
-  "Runecloth drop",
-  "Silithus Twilight camp",
-  "Runecloth farm"
- ],
- "scene-025": [
-  "Silithus Meisio",
-  "Silithus gameplay"
- ],
+ "scene-022": {
+  "url": "https://youtu.be/nmami7ZXZss",
+  "desde": 155
+ },
+ "scene-023": {
+  "url": "https://youtu.be/nmami7ZXZss",
+  "desde": 375
+ },
+ "scene-024": {
+  "url": "https://youtu.be/nmami7ZXZss",
+  "desde": 440
+ },
+ "scene-025": {
+  "url": "https://youtu.be/umTGT5fMYdY",
+  "desde": 800
+ },
  "scene-026": {
-  "url": "https://youtu.be/jh9MV2G0X_k",
-  "desde": 160
+  "url": "https://youtu.be/umTGT5fMYdY",
+  "desde": 2000
  },
- "scene-027": [
-  "Epic mount 60",
-  "Silithus gameplay",
-  "Mount riding 60"
- ],
- "scene-028": [
-  "Silithus Meisio",
-  "Silithus ambience",
-  "Silithus no commentary"
- ],
- "scene-029": [
-  "Stonelash Scorpid",
-  "Silithus scorpids",
-  "Silithus skinning"
- ],
- "scene-030": [
-  "Skinning scorpids Silithus",
-  "Skinning gameplay",
-  "Silithus no commentary"
- ],
- "scene-031": [
-  "Heavy Scorpid Scale",
-  "Scorpid skinning",
-  "Silithus skinning"
- ],
+ "scene-027": {
+  "url": "https://youtu.be/umTGT5fMYdY",
+  "desde": 1500
+ },
+ "scene-028": {
+  "url": "https://youtu.be/nmami7ZXZss",
+  "desde": 555
+ },
+ "scene-029": {
+  "url": "https://youtu.be/dPd-Pz8bsCw",
+  "desde": 60
+ },
+ "scene-030": {
+  "url": "https://youtu.be/8ya03mz-dNQ",
+  "desde": 100
+ },
+ "scene-031": {
+  "url": "https://youtu.be/Oo4HaY9xyGY",
+  "desde": 500
+ },
  "scene-032": [
-  "Silithus scorpids",
-  "Stonelash Scorpid",
-  "Silithus no commentary"
+  "Felwood herbalism Classic",
+  "Felwood herb route Vanilla"
  ],
- "scene-033": [
-  "Skinning Silithus",
-  "Silithus scorpids",
-  "Skinning gameplay"
- ],
+ "scene-033": {
+  "url": "https://youtu.be/g_bDII8Gofc",
+  "desde": 300
+ },
  "scene-034": [
-  "Silithus scorpid farm",
-  "Silithus no commentary"
+  "Plaguebloom herbalism Classic",
+  "Plaguebloom Felwood Classic"
  ],
- "scene-035": [
-  "Silithus Cenarion Hold",
-  "Silithus no commentary",
-  "Silithus Meisio"
- ],
+ "scene-035": {
+  "url": "https://youtu.be/fatrK8UuCh4",
+  "desde": 60
+ },
  "scene-036": [
-  "Un'Goro Crater",
-  "Un'Goro Crater Meisio",
-  "Un'Goro no commentary"
+  "Death Lotus WoW Forever",
+  "Hyjal herbalism WoW Forever",
+  "Death Lotus Hyjal Forever"
  ],
- "scene-037": [
-  "Armor repair",
-  "Repair vendor",
-  "Silithus no commentary"
- ],
- "scene-038": [
-  "Stormwind Meisio",
-  "Stormwind no commentary",
-  "Azeroth cinematic"
- ],
- "scene-039": [
-  "Orgrimmar Meisio",
-  "Orgrimmar no commentary",
-  "Azeroth no commentary"
- ],
+ "scene-037": {
+  "url": "https://youtu.be/dPd-Pz8bsCw",
+  "desde": 480
+ },
+ "scene-038": {
+  "url": "https://youtu.be/dPd-Pz8bsCw",
+  "desde": 620
+ },
+ "scene-039": {
+  "url": "https://youtu.be/Oo4HaY9xyGY",
+  "desde": 800
+ },
  "scene-040": [
-  "Orgrimmar Meisio",
-  "Stormwind Meisio"
+  "Classic dungeon wipe no commentary",
+  "Classic graveyard spirit healer corpse run",
+  "vanilla WoW corpse run"
  ],
  "scene-041": [
-  "Leveling 50 to 60",
-  "Burning Steppes no commentary",
-  "Azeroth no commentary"
+  "Molten Core Classic raid",
+  "Classic raid boss kill Molten Core"
  ],
  "scene-042": [
-  "Molten Core Meisio",
-  "Blackwing Lair Meisio"
+  "Classic warlock rotation raid",
+  "Classic warrior raid gameplay"
  ],
  "scene-043": [
-  "Raid wipe repair",
-  "Raid wipe",
-  "Onyxia raid"
+  "Classic talent tree level 60",
+  "Classic talents warrior guide"
  ],
  "scene-044": [
-  "Stormwind Meisio",
-  "Auction house Classic"
+  "Classic leveling 50 60",
+  "Vanilla leveling gameplay"
  ],
  "scene-045": [
-  "Elwynn Forest Meisio",
-  "Orgrimmar no commentary"
+  "Classic repair vendor gold no commentary",
+  "Classic Era warrior dungeon boss no commentary",
+  "Classic Era raid boss kill"
  ],
  "scene-046": [
-  "Stormwind Meisio",
-  "Orgrimmar Meisio",
-  "Azeroth no commentary"
+  "Classic mage rotation raid no commentary",
+  "Classic Era raid gameplay no commentary"
  ],
  "scene-047": [
-  "Un'Goro Crater Meisio",
-  "Un'Goro Crater no commentary",
-  "Un'Goro gameplay"
+  "Classic Onyxia raid",
+  "Classic raid group 40"
  ],
- "scene-048": [
-  "Un'Goro Crater Meisio",
-  "Un'Goro no commentary"
- ],
- "scene-049": [
-  "Devilsaur Un'Goro",
-  "Devilsaur skinning",
-  "Un'Goro Crater no commentary"
- ],
- "scene-050": [
-  "Devilsaur skinning",
-  "Devilsaur Un'Goro",
-  "Un'Goro Crater no commentary"
- ],
- "scene-051": [
-  "Devilsaur leather",
-  "Devilsaur Un'Goro",
-  "Un'Goro no commentary"
- ],
- "scene-052": [
-  "Un'Goro devilsaur",
-  "Devilsaur elite",
-  "Un'Goro Crater no commentary"
- ],
- "scene-053": [
-  "Devilsaur elite fight",
-  "Devilsaur Un'Goro",
-  "Spirit healer"
- ],
- "scene-054": [
-  "Marshal's Refuge",
-  "Marshal's Refuge Un'Goro",
-  "Un'Goro Crater no commentary"
- ],
+ "scene-048": {
+  "url": "https://youtu.be/c9aanvcveqM",
+  "desde": 260
+ },
+ "scene-049": {
+  "url": "https://youtu.be/c9aanvcveqM",
+  "desde": 330
+ },
+ "scene-050": {
+  "url": "https://youtu.be/c9aanvcveqM",
+  "desde": 560
+ },
+ "scene-051": {
+  "url": "https://youtu.be/c9aanvcveqM",
+  "desde": 650
+ },
+ "scene-052": {
+  "url": "https://youtu.be/c9aanvcveqM",
+  "desde": 760
+ },
+ "scene-053": {
+  "url": "https://youtu.be/c9aanvcveqM",
+  "desde": 880
+ },
+ "scene-054": {
+  "url": "https://youtu.be/c9aanvcveqM",
+  "desde": 1000
+ },
  "scene-055": [
-  "Un'Goro flight path",
-  "Marshal's Refuge",
-  "Un'Goro Crater Meisio"
+  "Classic Era auction house prices",
+  "Classic auction house selling no commentary"
  ],
  "scene-056": [
-  "Tortoise Thousand Needles",
-  "Thousand Needles no commentary",
-  "Thousand Needles Meisio"
+  "Essence of Water Classic auction house",
+  "fishing Eastern Plaguelands Classic Era"
  ],
- "scene-057": [
-  "Scorpid pet",
-  "Hunter pet scorpid",
-  "Thousand Needles no commentary"
- ],
+ "scene-057": {
+  "url": "https://youtu.be/7GwYJB_SaPc",
+  "desde": 300
+ },
  "scene-058": [
-  "Feralas Meisio",
-  "Feralas no commentary",
-  "Feralas gameplay"
+  "Maraudon solo 60 Classic",
+  "Maraudon Classic gameplay"
  ],
  "scene-059": [
-  "Satyr Feralas",
-  "Feralas Meisio",
-  "Feralas no commentary"
+  "Maraudon solo Classic",
+  "Maraudon Vanilla dungeon"
  ],
  "scene-060": [
-  "Feralas Meisio",
-  "Feralas no commentary",
-  "Feralas ambience"
+  "Scepter of Celebras Classic",
+  "Maraudon Celebras Classic",
+  "Maraudon portal shortcut Classic"
  ],
  "scene-061": [
-  "Dire Maul",
-  "Dire Maul entrance",
-  "Eldre'Thalas"
+  "Maraudon shadow priest Classic",
+  "Maraudon hunter solo Classic"
  ],
  "scene-062": [
-  "Dire Maul East warlock",
-  "Dire Maul East",
-  "Dire Maul"
+  "Maraudon Princess solo Classic no commentary",
+  "Maraudon farm Classic Era",
+  "Maraudon solo farm WoW Forever"
  ],
  "scene-063": [
-  "Dire Maul East satyrs",
-  "Dire Maul East",
-  "Dire Maul"
+  "Maraudon gold farm Forever",
+  "Maraudon gold farm Classic"
  ],
- "scene-064": [
-  "Dire Maul Meisio",
-  "Dire Maul no commentary"
- ],
+ "scene-064": {
+  "url": "https://youtu.be/cQD9LiVwigM",
+  "desde": 300
+ },
  "scene-065": [
-  "Dire Maul West Meisio",
-  "Dire Maul Meisio"
+  "Princess Theradras solo Classic",
+  "Maraudon Princess Forever"
  ],
- "scene-066": [
-  "Feralas Feathermoon Stronghold",
-  "Feralas no commentary",
-  "Dire Maul entrance"
- ],
- "scene-067": [
-  "Dire Maul dungeon",
-  "Dire Maul full run",
-  "Dire Maul"
- ],
+ "scene-066": {
+  "url": "https://youtu.be/IbrzU-zdfI0",
+  "desde": 400
+ },
+ "scene-067": {
+  "url": "https://youtu.be/umTGT5fMYdY",
+  "desde": 2400
+ },
  "scene-068": [
-  "Dire Maul dungeon",
-  "Dire Maul run",
-  "Dire Maul"
+  "Black Dragonscale farm Classic",
+  "Black Broodling Burning Steppes"
  ],
  "scene-069": [
-  "Immol'thar",
-  "Immol'thar Dire Maul",
-  "Dire Maul boss"
+  "Black Dragonkin Burning Steppes Classic",
+  "Black Wyrmkin Burning Steppes"
  ],
- "scene-070": [
-  "Blackrock Depths Meisio",
-  "Dire Maul Meisio"
- ],
+ "scene-070": {
+  "url": "https://youtu.be/TF2mWQeX5Po",
+  "desde": 600
+ },
  "scene-071": [
-  "Dire Maul North Gordok tribute",
-  "King Gordok",
-  "Dire Maul North"
+  "Burning Steppes skinning Classic",
+  "Burning Steppes dragonkin Vanilla"
  ],
  "scene-072": [
-  "Gordok tribute",
-  "Dire Maul North",
-  "Dire Maul"
+  "Burning Steppes Vanilla",
+  "Burning Steppes Classic grinding"
  ],
- "scene-073": [
-  "Booty Bay Meisio",
-  "Stranglethorn Vale Meisio"
- ],
- "scene-074": [
-  "Booty Bay",
-  "Booty Bay Meisio",
-  "Stranglethorn Vale"
- ],
- "scene-075": [
-  "Feralas Meisio",
-  "The Barrens Meisio",
-  "Stranglethorn Vale Meisio"
- ],
+ "scene-073": {
+  "url": "https://youtu.be/umTGT5fMYdY",
+  "desde": 3100
+ },
+ "scene-074": {
+  "url": "https://youtu.be/TF2mWQeX5Po",
+  "desde": 2000
+ },
+ "scene-075": {
+  "url": "https://youtu.be/Oe3Rcq8U6JA",
+  "desde": 30
+ },
  "scene-076": [
-  "Booty Bay no commentary",
-  "Booty Bay Meisio"
+  "Krol'dok WoW Forever",
+  "Krol'dok warrior Forever",
+  "Krol'dok dungeon"
  ],
- "scene-077": [
-  "Dire Maul dungeon",
-  "Dire Maul",
-  "Dire Maul North"
- ],
- "scene-078": [
-  "Booty Bay Meisio",
-  "Stranglethorn no commentary"
- ],
- "scene-079": [
-  "Stranglethorn Vale Meisio",
-  "Tanaris Meisio"
- ],
+ "scene-077": {
+  "url": "https://youtu.be/Oe3Rcq8U6JA",
+  "desde": 150
+ },
+ "scene-078": {
+  "url": "https://youtu.be/Oe3Rcq8U6JA",
+  "desde": 280
+ },
+ "scene-079": {
+  "url": "https://youtu.be/Oe3Rcq8U6JA",
+  "desde": 400
+ },
  "scene-080": [
-  "Quest log reset",
-  "Booty Bay",
-  "Stranglethorn Vale"
+  "Krol'dok dungeon WoW Forever",
+  "Krol'dok ogres Forever"
  ],
- "scene-081": [
-  "Orgrimmar Meisio",
-  "Stormwind Meisio",
-  "Azeroth no commentary"
- ],
+ "scene-081": {
+  "url": "https://youtu.be/Oe3Rcq8U6JA",
+  "desde": 220
+ },
  "scene-082": [
-  "Auction house",
-  "Orgrimmar no commentary",
-  "Azeroth Meisio"
+  "Krol'dok Forever gameplay",
+  "Krol'dok ogre dungeon Forever"
  ],
- "scene-083": [
-  "Stormwind no commentary",
-  "Ironforge Meisio",
-  "Azeroth Meisio"
- ],
+ "scene-083": {
+  "url": "https://youtu.be/zegIxRvV7Ew",
+  "desde": 300
+ },
  "scene-084": [
-  "Thunder Bluff Meisio",
-  "Orgrimmar no commentary",
-  "Azeroth Meisio"
+  "BRD pickpocket rogue Classic",
+  "Blackrock Depths pickpocket"
  ],
- "scene-085": [
-  "Darnassus Meisio",
-  "Undercity Meisio",
-  "Azeroth Meisio"
- ],
+ "scene-085": {
+  "url": "https://youtu.be/zegIxRvV7Ew",
+  "desde": 1100
+ },
  "scene-086": [
-  "Kalimdor flight",
-  "Teldrassil Meisio",
-  "Azeroth Meisio"
+  "Relic Coffer Blackrock Depths",
+  "BRD Relic Coffer Classic"
  ],
- "scene-087": [
-  "Winterspring Meisio",
-  "Winterspring no commentary",
-  "Winterspring gameplay"
- ],
+ "scene-087": {
+  "url": "https://youtu.be/zegIxRvV7Ew",
+  "desde": 2300
+ },
  "scene-088": [
-  "Everlook Winterspring",
-  "Winterspring Meisio",
-  "Winterspring no commentary"
+  "Blackrock Depths rogue stealth",
+  "BRD rogue solo Classic"
  ],
  "scene-089": [
-  "Frostsaber Winterspring",
-  "Winterspring no commentary",
-  "Winterspring Meisio"
+  "Classic rogue pick pocket Blackrock Depths",
+  "Classic rogue pickpocket farm no commentary",
+  "rogue pickpocketing BRD vanilla"
  ],
- "scene-090": [
-  "Winterspring Meisio",
-  "Winterspring no commentary"
- ],
- "scene-091": [
-  "Frostsaber leather",
-  "Frostsaber Winterspring",
-  "Winterspring no commentary"
- ],
+ "scene-090": {
+  "url": "https://youtu.be/zegIxRvV7Ew",
+  "desde": 1900
+ },
+ "scene-091": {
+  "url": "https://youtu.be/zegIxRvV7Ew",
+  "desde": 2700
+ },
  "scene-092": [
-  "Winterspring bear",
-  "Ice Thistle Yeti",
-  "Winterspring no commentary"
+  "BRD feral druid gold farm Classic",
+  "Blackrock Depths druid solo farm Classic",
+  "feral druid BRD solo vanilla"
  ],
  "scene-093": [
-  "Winterspring no commentary",
-  "Winterspring Meisio",
-  "Winterspring gameplay"
+  "Blackrock Depths druid solo Classic",
+  "druid solo BRD Classic Era",
+  "BRD feral druid gold farm Classic"
  ],
  "scene-094": [
-  "Everlook Winterspring",
-  "Winterspring Meisio",
-  "Winterspring no commentary"
+  "disenchanting Classic Era",
+  "Classic disenchant greens enchanting",
+  "vanilla WoW disenchanting items"
  ],
  "scene-095": [
-  "Winterspring vulture",
-  "Skinning gameplay",
-  "Winterspring no commentary"
+  "Classic disenchanting enchanting",
+  "Classic disenchant greens",
+  "Classic enchanting disenchant gold"
  ],
  "scene-096": [
-  "Winterspring Meisio",
-  "Winterspring Frostsaber"
+  "Blackrock Depths farm Classic no commentary",
+  "BRD Classic Era solo run",
+  "Blackrock Depths solo WoW Forever"
  ],
- "scene-097": [
-  "Winterspring no commentary",
-  "Everlook Meisio"
- ],
- "scene-098": [
-  "Winterfall furbolg",
-  "Winterfall Village",
-  "Winterspring no commentary"
- ],
- "scene-099": [
-  "Winterfall Firewater",
-  "Winterfall Furbolg",
-  "Winterspring no commentary"
- ],
- "scene-100": [
-  "Winterspring Meisio",
-  "Winterfall Firewater"
- ],
- "scene-101": [
-  "Winterfall Village",
-  "Winterfall furbolg",
-  "Winterspring no commentary"
- ],
+ "scene-097": {
+  "url": "https://youtu.be/TPJtbi9MENU",
+  "desde": 30
+ },
+ "scene-098": {
+  "url": "https://youtu.be/21kiq7y_jNI",
+  "desde": 200
+ },
+ "scene-099": {
+  "url": "https://youtu.be/TPJtbi9MENU",
+  "desde": 150
+ },
+ "scene-100": {
+  "url": "https://youtu.be/TPJtbi9MENU",
+  "desde": 280
+ },
+ "scene-101": {
+  "url": "https://youtu.be/21kiq7y_jNI",
+  "desde": 400
+ },
  "scene-102": [
-  "Winterfall furbolg camp",
-  "Everlook Winterspring",
-  "Winterspring Meisio"
+  "Dire Maul East warlock Classic",
+  "Dire Maul jump run warlock"
  ],
- "scene-103": [
-  "Everlook Winterspring",
-  "Mooncloth",
-  "Tailoring gameplay"
- ],
- "scene-104": [
-  "Stormwind tailoring trainer",
-  "Everlook Meisio"
- ],
+ "scene-103": {
+  "url": "https://youtu.be/TPJtbi9MENU",
+  "desde": 400
+ },
+ "scene-104": {
+  "url": "https://youtu.be/21kiq7y_jNI",
+  "desde": 600
+ },
  "scene-105": [
-  "Mooncloth",
-  "Tailoring gameplay",
-  "Everlook Winterspring"
+  "Dire Maul entrance Feralas Classic",
+  "Dire Maul Feralas Classic",
+  "Feralas Classic Dire Maul"
  ],
- "scene-106": [
-  "Alchemy transmute",
-  "Transmute Iron to Gold",
-  "Alchemy gameplay"
- ],
- "scene-107": [
-  "Alchemy Classic gameplay",
-  "Undercity Meisio"
- ],
- "scene-108": [
-  "Iron bars",
-  "Alchemy transmute",
-  "Gold bars"
- ],
+ "scene-106": {
+  "url": "https://youtu.be/g_bDII8Gofc",
+  "desde": 1500
+ },
+ "scene-107": {
+  "url": "https://youtu.be/g_bDII8Gofc",
+  "desde": 2200
+ },
+ "scene-108": {
+  "url": "https://youtu.be/g_bDII8Gofc",
+  "desde": 2900
+ },
  "scene-109": [
-  "Transmute Arcanite",
-  "Arcanite bar",
-  "Alchemy gameplay"
+  "Eastern Plaguelands thorium mining route Classic",
+  "Rich Thorium Vein mining Classic Era",
+  "thorium mining vanilla WoW"
  ],
  "scene-110": [
-  "Arcanite bar",
-  "Thorium bar",
-  "Alchemy transmute"
+  "Rich Thorium Eastern Plaguelands Classic mining",
+  "Arcane Crystal mining Classic",
+  "Eastern Plaguelands mining Classic Era"
  ],
  "scene-111": [
-  "Essence transmute",
-  "Alchemy gameplay",
-  "Winterspring Meisio"
+  "Eastern Plaguelands mining route Classic",
+  "Classic thorium mining route",
+  "Rich Thorium Vein farming Classic"
  ],
- "scene-112": [
-  "Eastern Plaguelands Meisio",
-  "Eastern Plaguelands no commentary",
-  "Eastern Plaguelands gameplay"
- ],
- "scene-113": [
-  "Zeppelin Undercity",
-  "Boat Menethil Harbor",
-  "Light's Hope Chapel"
- ],
+ "scene-112": {
+  "url": "https://youtu.be/7GwYJB_SaPc",
+  "desde": 500
+ },
+ "scene-113": {
+  "url": "https://youtu.be/g_bDII8Gofc",
+  "desde": 3300
+ },
  "scene-114": [
-  "Light's Hope Chapel",
-  "Eastern Plaguelands no commentary",
-  "Eastern Plaguelands Meisio"
+  "Eastern Plaguelands world PvP Classic",
+  "Classic world PvP gank Plaguelands",
+  "Classic world PvP"
  ],
  "scene-115": [
-  "Zul'Mashar",
-  "Zul'Mashar Eastern Plaguelands",
-  "Eastern Plaguelands no commentary"
+  "thorium vein mining Classic",
+  "Classic mining gameplay 60"
  ],
- "scene-116": [
-  "Mossflayer trolls",
-  "Zul'Mashar",
-  "Eastern Plaguelands no commentary"
- ],
+ "scene-116": {
+  "url": "https://youtu.be/X_tgFkh39wk",
+  "desde": 2100
+ },
  "scene-117": [
-  "Eastern Plaguelands Meisio",
-  "Zul'Gurub Meisio"
+  "Frostmaul Giants Winterspring Classic",
+  "Winterspring giants farm Classic",
+  "Frostmaul giant farming vanilla"
  ],
- "scene-118": [
-  "Tyr's Hand",
-  "Tyr's Hand Eastern Plaguelands",
-  "Eastern Plaguelands no commentary"
- ],
+ "scene-118": {
+  "url": "https://youtu.be/X_tgFkh39wk",
+  "desde": 2900
+ },
  "scene-119": [
-  "Eastern Plaguelands skinning",
-  "Skinning gameplay",
-  "Eastern Plaguelands no commentary"
+  "Winterspring giants farm Classic",
+  "Frostmaul giant farming vanilla",
+  "Frostmaul Giants Winterspring Classic"
  ],
  "scene-120": [
-  "Eastern Plaguelands beasts",
-  "Eastern Plaguelands no commentary",
-  "Skinning gameplay"
+  "Frostmaul Giant Classic",
+  "Winterspring giants Classic"
  ],
  "scene-121": [
-  "Silithus Meisio",
-  "Silithus no commentary"
+  "Frostmaul giant loot Classic",
+  "Winterspring giants Classic"
  ],
  "scene-122": [
-  "Eastern Plaguelands Meisio",
-  "Leveling gameplay no commentary",
-  "Eastern Plaguelands gameplay"
+  "Frostmaul giants Winterspring Vanilla",
+  "Winterspring quest Classic"
  ],
- "scene-123": [
-  "Eastern Plaguelands no commentary",
-  "Eastern Plaguelands ambience",
-  "Eastern Plaguelands Meisio"
- ],
+ "scene-123": {
+  "url": "https://youtu.be/1jUYcMlVqBU",
+  "desde": 1800
+ },
  "scene-124": [
-  "Burning Steppes Meisio",
-  "Redridge Mountains Meisio"
+  "Winterspring giants farm Classic",
+  "Frostmaul Giants Classic"
  ],
  "scene-125": [
-  "Stratholme",
-  "Stratholme gameplay",
-  "Stratholme dungeon"
+  "Zul'Mashar Eastern Plaguelands Classic",
+  "Mossflayer trolls Eastern Plaguelands Classic",
+  "Zul'Mashar farm vanilla"
  ],
  "scene-126": [
-  "Stratholme live side",
-  "Scarlet Crusade Stratholme",
-  "Stratholme dungeon"
+  "Mossflayer trolls Eastern Plaguelands Classic",
+  "Zul'Mashar farm vanilla",
+  "Zul'Mashar Eastern Plaguelands Classic"
  ],
  "scene-127": [
-  "Stratholme Meisio",
-  "Scarlet Monastery Meisio"
+  "Plaguebloom Eastern Plaguelands Classic herb",
+  "Eastern Plaguelands herbalism Classic",
+  "Plaguebloom herb farm vanilla"
  ],
  "scene-128": [
-  "Stratholme Meisio",
-  "Stratholme no commentary"
+  "Mossflayer trolls farm Classic",
+  "Zul'Mashar Classic gameplay"
  ],
  "scene-129": [
-  "Stratholme live",
-  "Timmy the Cruel",
-  "Stratholme dungeon"
+  "Zul'Mashar farm Classic",
+  "Eastern Plaguelands trolls farm Classic"
  ],
  "scene-130": [
-  "Dire Maul no commentary",
-  "Dire Maul Meisio"
+  "Zul'Mashar Mossflayer farm Classic",
+  "Eastern Plaguelands trolls farm Classic",
+  "Mossflayer trolls vanilla"
  ],
  "scene-131": [
-  "Light's Hope Chapel",
-  "Stratholme entrance",
-  "Eastern Plaguelands no commentary"
+  "Mossflayer Cannibal Classic",
+  "Mossflayer Scout Classic",
+  "Zul'Mashar Classic"
  ],
  "scene-132": [
-  "Stratholme undead side",
-  "Paladin Stratholme",
-  "Stratholme dungeon"
+  "Zul'Mashar Mossflayer Scout Classic",
+  "Zul'Mashar Classic farm",
+  "Eastern Plaguelands Zul'Mashar"
  ],
  "scene-133": [
-  "Stratholme Undead Meisio",
-  "Stratholme Meisio"
+  "Zul'Mashar ruins Eastern Plaguelands",
+  "Zul'Mashar Classic"
  ],
  "scene-134": [
-  "Paladin AoE Stratholme",
-  "Stratholme undead",
-  "Stratholme dungeon"
+  "Eastern Plaguelands Zul'Mashar",
+  "Mossflayer trolls Classic"
  ],
- "scene-135": [
-  "Stratholme Meisio",
-  "Stratholme no commentary"
- ],
+ "scene-135": {
+  "url": "https://youtu.be/DhacQGzXxhA",
+  "desde": 40
+ },
  "scene-136": [
-  "Stratholme dungeon",
-  "Dungeon repair",
-  "Stratholme undead"
+  "Mallet of Zul'Farrak Hinterlands Classic",
+  "Jintha'Alor Hinterlands Classic",
+  "Altar of Zul Hinterlands Classic"
  ],
  "scene-137": [
-  "Western Plaguelands Meisio",
-  "Western Plaguelands no commentary",
-  "Western Plaguelands gameplay"
+  "Hinterlands Vanilla gameplay",
+  "Hinterlands Classic"
  ],
- "scene-138": [
-  "Western Plaguelands Meisio",
-  "Hearthglen Meisio"
- ],
- "scene-139": [
-  "Hearthglen Scarlet",
-  "Scarlet Crusade Hearthglen",
-  "Hearthglen"
- ],
- "scene-140": [
-  "Hearthglen Scarlet Crusade",
-  "Western Plaguelands Meisio"
- ],
- "scene-141": [
-  "Hearthglen Scarlet",
-  "Hearthglen",
-  "Western Plaguelands Meisio"
- ],
- "scene-142": [
-  "Scarlet Crusade Hearthglen",
-  "Hearthglen",
-  "Western Plaguelands no commentary"
- ],
+ "scene-138": {
+  "url": "https://youtu.be/DhacQGzXxhA",
+  "desde": 250
+ },
+ "scene-139": {
+  "url": "https://youtu.be/DhacQGzXxhA",
+  "desde": 450
+ },
+ "scene-140": {
+  "url": "https://youtu.be/DhacQGzXxhA",
+  "desde": 650
+ },
+ "scene-141": {
+  "url": "https://youtu.be/DhacQGzXxhA",
+  "desde": 850
+ },
+ "scene-142": {
+  "url": "https://youtu.be/DhacQGzXxhA",
+  "desde": 1050
+ },
  "scene-143": [
-  "Chillwind Camp",
-  "Western Plaguelands no commentary",
-  "Western Plaguelands Meisio"
+  "Zul'Farrak solo farm Classic",
+  "Zul'Farrak rogue solo Classic"
  ],
  "scene-144": [
-  "Burning Steppes Meisio",
-  "Burning Steppes no commentary",
-  "Burning Steppes gameplay"
+  "Zul'Farrak Classic farm",
+  "Zul'Farrak solo level 60"
  ],
  "scene-145": [
-  "Burning Steppes Meisio",
-  "Blackrock Mountain",
-  "Burning Steppes no commentary"
+  "Zul'Farrak Classic gameplay",
+  "Zul'Farrak Gahz'rilla Classic"
  ],
- "scene-146": [
-  "Burning Steppes no commentary",
-  "Blackrock orcs",
-  "Burning Steppes Meisio"
- ],
- "scene-147": [
-  "Altar of Storms Burning Steppes",
-  "Blackrock Warlock",
-  "Burning Steppes no commentary"
- ],
+ "scene-146": {
+  "url": "https://youtu.be/nCjcKp9pkrk",
+  "desde": 60
+ },
+ "scene-147": {
+  "url": "https://youtu.be/nCjcKp9pkrk",
+  "desde": 300
+ },
  "scene-148": [
-  "Pillar of Ash Burning Steppes",
-  "Blackrock orcs",
-  "Burning Steppes no commentary"
+  "Dire Maul East solo farm Classic no commentary",
+  "Dire Maul East Lashers farm Classic",
+  "Dire Maul East shadow priest Classic"
  ],
- "scene-149": [
-  "Burning Steppes Blackrock orcs",
-  "Burning Steppes no commentary",
-  "Burning Steppes gameplay"
- ],
- "scene-150": [
-  "Burning Steppes Meisio",
-  "Burning Steppes no commentary"
- ],
- "scene-151": [
-  "Burning Steppes Meisio",
-  "Burning Steppes scorpids",
-  "Burning Steppes no commentary"
- ],
- "scene-152": [
-  "Blackrock Mountain",
-  "Blackrock Mountain Meisio",
-  "Burning Steppes no commentary"
- ],
- "scene-153": [
-  "Upper Blackrock Spire",
-  "Blackrock Depths",
-  "Blackrock Mountain"
- ],
- "scene-154": [
-  "Blackrock Spire Meisio",
-  "Blackrock Spire no commentary"
- ],
- "scene-155": [
-  "Dire Maul",
-  "Scholomance",
-  "Stratholme dungeon"
- ],
+ "scene-149": {
+  "url": "https://youtu.be/nCjcKp9pkrk",
+  "desde": 600
+ },
+ "scene-150": {
+  "url": "https://youtu.be/aCdunKp3fp8",
+  "desde": 700
+ },
+ "scene-151": {
+  "url": "https://youtu.be/nCjcKp9pkrk",
+  "desde": 900
+ },
+ "scene-152": {
+  "url": "https://youtu.be/aCdunKp3fp8",
+  "desde": 1200
+ },
+ "scene-153": {
+  "url": "https://youtu.be/aCdunKp3fp8",
+  "desde": 1450
+ },
+ "scene-154": {
+  "url": "https://youtu.be/nCjcKp9pkrk",
+  "desde": 1100
+ },
+ "scene-155": {
+  "url": "https://youtu.be/aCdunKp3fp8",
+  "desde": 1550
+ },
  "scene-156": [
-  "Blackrock Depths Meisio",
-  "Blackrock Spire Meisio"
+  "Classic Era grinding mobs gray loot",
+  "Classic grinding no commentary",
+  "vanilla WoW grinding mobs"
  ],
- "scene-157": [
-  "Blackrock Spire Meisio",
-  "Blackrock Depths no commentary"
- ],
+ "scene-157": {
+  "url": "https://youtu.be/cQD9LiVwigM",
+  "desde": 60
+ },
  "scene-158": [
-  "Blackrock Mountain Meisio",
-  "Blackrock Mountain",
-  "Burning Steppes Meisio"
+  "Dire Maul tribute run Classic",
+  "Dire Maul North tribute Classic"
  ],
  "scene-159": [
-  "Eastern Plaguelands Meisio",
-  "Burning Steppes Meisio"
+  "Devilsaur Un'Goro Classic skinning",
+  "Devilsaur Classic Un'Goro Crater",
+  "Devilsaur farming vanilla"
  ],
- "scene-160": [
-  "Orgrimmar Meisio",
-  "Stormwind Meisio"
- ],
+ "scene-160": {
+  "url": "https://youtu.be/IO8iKuChHoc",
+  "desde": 1200
+ },
  "scene-161": [
-  "Eastern Plaguelands Meisio",
-  "Western Plaguelands Meisio"
+  "Runecloth farming Classic Era no commentary",
+  "Classic runecloth farm",
+  "Classic dungeon group full run no commentary"
  ],
  "scene-162": [
-  "Enchanting formula",
-  "Tyr's Hand",
-  "Enchanting gameplay"
+  "Tyr's Hand Eastern Plaguelands Classic",
+  "Tyr's Hand Scarlet Crusade Classic farm",
+  "Tyr's Hand vanilla"
  ],
- "scene-163": [
-  "King Gordok",
-  "Gordok tribute",
-  "Dire Maul North"
- ],
+ "scene-163": {
+  "url": "https://youtu.be/oPvzzTAguPI",
+  "desde": 200
+ },
  "scene-164": [
-  "Air Elemental Silithus",
-  "Silithus elementals",
-  "Silithus no commentary"
+  "Firefin Snapper fishing Classic",
+  "Classic fishing gameplay"
  ],
  "scene-165": [
-  "Cyclone Warrior Silithus",
-  "Silithus elementals",
-  "Silithus no commentary"
+  "Firefin Snapper fishing Classic",
+  "Classic fishing Feralas coast",
+  "Classic fishing no commentary"
  ],
  "scene-166": [
-  "Wildvine herb",
-  "Herbalism Wildvine",
-  "Herbalism gameplay"
+  "Classic fishing relaxing no commentary",
+  "vanilla fishing coast Classic",
+  "Classic Era fishing gameplay"
  ],
  "scene-167": [
-  "Wildvine herb",
-  "Herbalism gameplay",
-  "Auction house"
+  "Classic fishing coast Westfall",
+  "Vanilla fishing gameplay"
  ],
  "scene-168": [
-  "Orgrimmar Meisio",
-  "Stormwind no commentary"
+  "Mooncloth Classic tailoring",
+  "Mooncloth moonwell Classic",
+  "Classic tailoring Mooncloth transmute"
  ],
  "scene-169": [
-  "Auction house",
-  "Orgrimmar no commentary",
-  "Stormwind no commentary"
+  "Mooncloth moonwell Classic",
+  "Everlook tailoring recipe Classic",
+  "Classic moonwell"
  ],
- "scene-170": [
-  "Fishing mithril chest",
-  "Fishing gameplay",
-  "Fishing no commentary"
- ],
- "scene-171": [
-  "Fishing Classic Meisio",
-  "Fishing no commentary"
- ],
+ "scene-170": {
+  "url": "https://youtu.be/tpKc-BjFbkk",
+  "desde": 280
+ },
+ "scene-171": {
+  "url": "https://youtu.be/8ya03mz-dNQ",
+  "desde": 300
+ },
  "scene-172": [
-  "Fishing Classic gameplay",
-  "Dun Morogh Meisio"
+  "Dire Maul tribute chest Classic",
+  "Dire Maul North tribute run Classic Era",
+  "Gordok tribute loot Classic"
  ],
  "scene-173": [
-  "Fishing no commentary",
-  "Fishing gameplay",
-  "Lake fishing"
+  "Dire Maul weekly quest Forever",
+  "Dire Maul Classic loot"
  ],
  "scene-174": [
-  "Blackwing Lair Meisio",
-  "Molten Core no commentary"
+  "Dire Maul East Classic",
+  "Dire Maul East solo Classic"
  ],
  "scene-175": [
-  "Alchemy Classic gameplay",
-  "Flask of Titans"
+  "riding trainer Classic 60",
+  "epic riding trainer Classic"
  ],
  "scene-176": [
-  "Juju Ember",
-  "Fire resistance potion",
-  "Onyxia raid"
+  "Classic riding trainer epic mount",
+  "Classic epic mount purchase",
+  "Classic epic mount 1000 gold"
  ],
- "scene-177": [
-  "Molten Core Meisio",
-  "Molten Core no commentary"
- ],
+ "scene-177": {
+  "url": "https://youtu.be/a5eAYFIJj68",
+  "desde": 900
+ },
  "scene-178": [
-  "Ahn'Qiraj Meisio",
-  "Blackwing Lair Meisio"
+  "epic mount riding Classic",
+  "Classic epic mount 100"
  ],
  "scene-179": [
-  "Black Lotus Classic",
-  "Plaguelands Meisio"
+  "Blasted Lands Classic",
+  "Blasted Lands Vanilla"
  ],
  "scene-180": [
-  "Un'Goro Crater Meisio",
-  "Alchemy Classic gameplay"
+  "Dire Maul East Classic warlock",
+  "Winterspring Classic gameplay"
  ],
  "scene-181": [
-  "Black Lotus",
-  "Alchemy flask",
-  "Herbalism gameplay"
+  "Classic flight path",
+  "Vanilla flight path Kalimdor"
  ],
  "scene-182": [
-  "Winterfall Firewater",
-  "Ghost Mushroom",
-  "Gromsblood"
+  "Ironforge Classic",
+  "Stormwind Classic gameplay"
  ],
  "scene-183": [
-  "Ghost Mushroom",
-  "Gromsblood",
-  "Herbalism gameplay"
+  "Classic leveling professions",
+  "Classic first aid cooking"
  ],
  "scene-184": [
-  "Gromsblood",
-  "Herbalism gameplay",
-  "Auction house"
+  "Classic dungeon group 5 man no commentary",
+  "Classic Era guild group gameplay",
+  "vanilla WoW group dungeon"
  ],
  "scene-185": [
-  "Sandworm Meat",
-  "Dredge Striker Silithus",
-  "Silithus no commentary"
+  "Classic guild Orgrimmar gathering",
+  "Classic guild meeting Ironforge",
+  "Classic Era guild raid gathering"
  ],
  "scene-186": [
-  "Auction house",
-  "Stormwind auction house",
-  "Orgrimmar no commentary"
- ],
- "scene-187": [
-  "Auction house",
-  "Stormwind auction house",
-  "Ironforge auction house"
- ],
- "scene-188": [
-  "Mister Graphed",
-  "Riverglades",
-  "Orgrimmar no commentary"
- ],
- "scene-189": [
-  "Riding trainer",
-  "Orgrimmar no commentary",
-  "Stormwind no commentary"
- ],
- "scene-190": [
-  "Epic mount 60",
-  "Orgrimmar no commentary",
-  "Stormwind no commentary"
- ],
- "scene-191": [
-  "Paladin charger",
-  "Warlock Felsteed",
-  "Paladin epic mount"
- ],
- "scene-192": [
-  "Stormwind Meisio",
-  "Orgrimmar no commentary"
- ],
- "scene-193": [
-  "Level 38 gameplay",
-  "Leveling no commentary",
-  "Stranglethorn Vale no commentary"
- ],
- "scene-194": [
-  "Orgrimmar Meisio",
-  "Stormwind Meisio"
- ],
- "scene-195": [
-  "Blackrock Mountain Meisio",
-  "Burning Steppes Meisio"
- ],
- "scene-196": [
-  "Orgrimmar Meisio",
-  "Stormwind Meisio"
- ],
- "scene-197": [
-  "Silithus Meisio",
-  "Winterspring Meisio",
-  "Eastern Plaguelands Meisio"
- ],
- "scene-198": [
-  "Raid wipe",
-  "Onyxia's Lair",
-  "Orgrimmar no commentary"
- ],
- "scene-199": [
-  "Orgrimmar Meisio",
-  "Stormwind no commentary"
+  "epic mount ride Classic",
+  "Classic mount sunset"
  ]
 }

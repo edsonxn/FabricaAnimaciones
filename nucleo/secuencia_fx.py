@@ -727,7 +727,8 @@ def hoja():
     n = cols * 5
     for h in range(0, len(minis), n):
         g = minis[h:h + n] + [np.zeros_like(minis[0])] * (-len(minis[h:h + n]) % cols)
-        ruta = f"previews/fx_{'tramo_' if os.environ.get('FAB_FX_TRAMO') else ''}{h // n + 1:02d}.jpg"
+        pref = os.environ.get("FAB_FX_HOJA") or ("fx_tramo_" if os.environ.get("FAB_FX_TRAMO") else "fx_")  # 9-dic: dos hojas a la vez sin pisarse
+        ruta = f"previews/{pref}{h // n + 1:02d}.jpg"
         cv2.imwrite(ruta, np.vstack([np.hstack(g[i:i + cols]) for i in range(0, len(g), cols)]))
         print(ruta)
     capa.lista()

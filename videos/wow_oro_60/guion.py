@@ -21,11 +21,11 @@ TOMAS POR BLOQUE (idea base; cada toma con ≥ 1 ★ propio):
             frente al 100 de hoy en dos columnas de monedas. ★ la balanza se inclina sola al decir «más del doble».
   regla   → mapa M de Azeroth se tiñe por la leyenda (oro, gris, rojo, verde) zona por zona; puerta de mazmorra con un
             contador 5/5 que se llena. ★ un enemigo mini «crece» un 20 % al decirlo.
-  p15     → Cuna del Invierno M, Vista Eterna; mini desollador + Sable de hielo; tooltips de Cuero encantado y E'ko.
+  p15     → Cuna del Invierno M, Roca Sable de Hielo al N de Vista Eterna (Wowhead 7431-7434, centro ≈ 53,16; pueblo ≈ 61,37); mini desollador + Sable de hielo; tooltips de Cuero Sable de Hielo, Pellejo basto y E'ko Sable de Hielo (9-dic: el Cuero encantado NO lo sueltan; solo se fabrica con Encantamiento).
   p14     → Estepas Ardientes M; cronómetro de 36 s sobre un Cola de fuego; medallón que se agrieta; tarjeta de Frander.
   p13     → tres losas (Frondavil, Peste del Este, Hyjal) con ruta verde de nodos; Loto de la muerte con sello «solo Forever».
   overgear→ fondo de marca Overgear; coach en ventana sobre el mapa; código CRONICAS10.
-  p12     → lago de la Peste del Este M; mini pescando; gráfica de precio de la esencia bajando (8 → 6).
+  p12     → costa de Azshara (9-dic: antes «lago de la Peste del Este», ERROR); mini pescando; gráfica de precio de la esencia bajando (8 → 6).
   p11     → Desolace M → plano de Maraudon; Cetro de Celebras abre el atajo (puerta que se abre); tarjeta Serolf.
   p10     → Estepas M (otro encuadre y otro recorrido que p14); escama Dragontina con el volumen diario como pila.
   p9      → mazmorra de ogros con sello «propia de Forever»; guerrero mini girando en Torbellino; tarjeta Orlis.
@@ -66,8 +66,14 @@ VOZ = dict(motor="elevenlabs", voice_id=VOZ_REMY_ELEVEN, modelo="eleven_v4_turbo
            referencia=r"C:\chatterbox_voices\RemyOriginal_applio.wav")
 
 FONETICA = {}   # ElevenLabs: escritura normal
-CER_MAX_POR_FRASE = {}    # 8-dic: guion rehecho; se llena tras `comprobar` solo con falsas alarmas revisadas a mano
-TAIL_MAX_POR_FRASE = {}
+# 9-dic: falsas alarmas comprobadas con Whisper large-v3 + glosario de nombres (CER 0 con glosario): desuello -> «de sueño»,
+# Krein -> Crane, Krol'dok -> Crawldog, Machacahielo -> Machacayelo, Frondavil, Hyjal, Pasku, Zé; números escritos en cifra
+# («4,5» = cuatro y medio, «2,90» = dos con noventa, «2.»/«3.» = Dos/Tres); homófonos E'ko/eco, As/haz, veta/beta, Valentine/Valentín.
+# p10_5: con el glosario largo seguía «de sueño alto»; regenerada, y con glosario corto («Desuello, desollador.») las dos tomas dicen «desuello alto».
+CER_MAX_POR_FRASE = {"p15_2": 0.02, "p14_0": 0.02, "p14_5": 0.02, "p13_0": 0.04, "p13_6": 0.02, "p10_0": 0.02, "p9_0": 0.04,
+                     "p6_4": 0.04, "p6_5": 0.03, "p5_5": 0.05, "p5_6": 0.02, "p4_0": 0.02, "p4_3": 0.15, "p4_4": 0.02,
+                     "p1_4": 0.03, "p1_5": 0.02, "p1_7": 0.02, "nopaga_8": 0.02, "p10_5": 0.02}
+TAIL_MAX_POR_FRASE = {"p12_6": 1.1}   # habla hasta el final («…cobra lo que queda»), transcripción completa
 
 SECUENCIA = dict(
     fuente="yt",
@@ -77,8 +83,41 @@ SECUENCIA = dict(
     fundido=0.35,
     ambiente=0.0,
     ambiente_por={},
-    recorte_por={},
-    yt=dict(sufijo="World of Warcraft", min_s=90, max_min=240, alto=1080, evitar_canales=[]),
+    recorte_por={"scene-008": .14, "scene-076": .16, "scene-120": .06,   # 9-dic: franjas de cine (detectores)
+                 "scene-048": .14, "scene-050": .14, "scene-051": .14, "scene-052": .14, "scene-053": .14, "scene-049": .14, "scene-054": .14},   # Blunc (Azshara) trae franjas
+    # clips SOLO del juego original o de Forever (R61): fuera expansiones, retail, SoD y servidores privados
+    # 9-dic: canales con cara de streamer, avatar o rótulos propios encima en TODO el video (revisión de las hojas de medios)
+    yt=dict(sufijo="World of Warcraft", min_s=90, max_min=240, alto=1080,
+            evitar_canales=["WiseWizard", "Pixel & Profit", "Frostadamus", "Xaryu", "Kaghoegaming", "Nightman", "The Noticer",
+                            "Classic Hardcore Moments", "Exploring World of Warcraft"],
+            evitar_palabras=["reaction", "react", "podcast", "tier list", "news", "shorts", "#shorts", "trailer reaction",
+                             "ai cine", "ai movie", "ai generated", "tbc", "burning crusade", "wotlk", "wrath", "lich king",
+                             "cataclysm", "mists of pandaria", "mop ", "legion", "draenor", "dragonflight", "war within",
+                             "shadowlands", "battle for azeroth", "retail", "season of discovery", " sod ", "sod phase",
+                             "turtle wow", "turtle-wow", "private server", "epoch", "ascension", "warmane", "anniversary realm",
+                             "7.3.5", "8.3", "10.2", "11.0"],
+            evitar_videos=["UY7emMTgW9Y", "kaZMF6pov04", "lI_h3CNRKY0", "jJJoiCH1m-k", "Ifd6qGnfG6M", "I1cRioLHEuY",
+                           "BRqokqe3Dy8", "SPbmki7Zmag", "ZnWtI-okG3c", "dS-N0wgjrvU", "sWtyLZuYTrM", "_qJu2YcL-Lk",
+                           "dVRlgNZ_UP8", "AgQbzEhXsNg", "5_HO3i_RXCI", "3MgHksRhxa8", "1LoRQAyIAjs", "4a4qKhSgtYg",
+                           "A4Drc852Rrg", "PMJ7MxcoEUI", "0fDnZbJHL-8", "U6m1bEeUCko", "Zn2TpdgTd5c", "9YN9WNBQHME",
+                           "Bru6cPTWEdY", "Topk2oH18XY", "cqVQt-oJX9E", "cgXz-VFU5do", "20qFJayDW4M",
+                           "y5B4vEk92Bw", "msvWmdrYCvg", "jh9MV2G0X_k",
+                           # 9-dic, revisión de hojas: cara de streamer, avatar, memes, rótulos ajenos, Azshara/Un'Goro en vez de
+                           # la Peste del Este, tráiler, retail
+                           "R4li-9fYRmo", "yT2XALHxIZs", "YkwrcidFZ68", "xa-dmkYMAZ0", "7GwYJB_SaPc", "jIfsa8xe8Fc", "I7yA4U9xcm0",
+                           "7jZheqeJgWA", "3aaQwvdaLNM", "uzSBpMd_xmI", "jJMjHiO83oQ", "1ECW058nqh8", "c9aanvcveqM", "TZdaTAXNO1E",
+                           "buMUOX_pZhA", "1wpA97AycA8", "981rRtoxESQ", "P2PUtKvewbY", "IzvzQL5-a-c", "QtOKTy3a_aQ", "tM0sXQw9GTs",
+                           "y1Bl2EE7nIU", "7x5cC6_KfO4", "sLF5tbVqUpg", "V0lKEIwjySo", "BjzXZkJ8RlU", "pghzLbaXHwM", "AiAlWAYNKIE",
+                           "xRM-fp9ovoA", "aCdunKp3fp8", "a6PlNhOEO_s", "MtPbU-Qi7rE", "1MbFYHCK1lM", "sQVU81yKZIs", "9meYfN9umAY",
+                           "gFYzgFCEdzE", "usIAQ-G8nic", "DqNidDpBCNI", "R-lKGQcJ3hk", "L0IYrYQadO8", "Er2Sj8vu3Yg", "LRsjplI0Oio",
+                           "yXJTeWkVIn0", "sbnjYrMg0-c", "tpKc-BjFbkk",
+                           # 9-dic, 2.ª revisión: retail, infografías, webcams, overlays de stream, tráiler, machinima, zona equivocada
+                           "6OYdS_tVQf0", "S36NBKFlTvQ", "tqx-WVgCCG8", "xCz6TLpjr-s", "JDCQRqhH5gs", "Ou85BCMk8I0", "797F2uFIBJE",
+                           "67l15QWRRgY", "KjOHddsuH4c", "BAs3fi51LR8", "kyNSAiPvK-w", "oH99ASPSARg", "6tHtt5Ng62Q", "-SOPEYgCDyQ",
+                           "pPy2Uroiwh4", "LsNUq9GBB_s", "PDgNRVrlVTc", "_Q_BS8i-icY", "nS2fylFpEoo", "mbjDey1w8dY", "Ttk60mc9fWU",
+                           "cs5v9-S4pq0", "Y3MpHgntYGs", "cg0QuHjuflo", "uahDBuph0u0", "QyB3bT2H1z4", "cfU7RWfUgSY", "JwmSr-4rmyk",
+                           "k1VmHdTK6ek", "GJXz32bFLmc", "DkuqasYBUJw", "8qN8VfqPerc", "EnKBsbY6MQ0", "B9De6Aq4aFs", "0vd0E01nCFE",
+                           "wQCkWW0smaY", "LzKuN2bquQk", "Ei_UvBe14h4", "VHc7snZEDHQ"]),  # 9-dic: paladín no-muerto (no vanilla), vuelo, grabación de Cataclysm
 )
 
 
@@ -104,9 +143,9 @@ ESCENAS = [
 
     # ---------- N.º 15: SABLES DE HIELO ----------
     {"id": "p15", "post": 1.5, "frases": [
-        "Número quince: los Sables de hielo de Cuna del Invierno, alrededor de Vista Eterna, de nivel cincuenta y cinco a sesenta. Trabajo de desollador.",
-        "Y aquí está el detalle que casi nadie mira: el Cuero de sable de hielo vale unos once de plata. Lo que paga es lo que cae de vez en cuando.",
-        "El Cuero encantado anda por un oro y sesenta de plata, y el E'ko de sable de hielo, por quince de plata.",
+        "Número quince: los Sables de hielo de Cuna del Invierno, al norte de Vista Eterna, de nivel cincuenta y cinco a sesenta. Trabajo de desollador.",
+        "Y aquí está el detalle que casi nadie mira: el Cuero Sable de Hielo vale entre doce y treinta y dos de plata, y solo lo piden cuatro recetas de peletería.",
+        "Y lo que cae de vez en cuando no salva la vuelta: el Pellejo basto, a cinco de plata, y el E'ko Sable de Hielo, a unos quince.",
         "Las guías reportan entre veintisiete y cuarenta de oro por hora. Con el cuero al precio de hoy, lo prudente es pensar en veinticinco o menos.",
         "Es el último de la lista, pero te deja en la puerta de Vista Eterna. Y a esa puerta volveremos más adelante, con algo mucho más grande.",
     ]},
@@ -115,7 +154,7 @@ ESCENAS = [
     {"id": "p14", "post": 1.5, "frases": [
         "Número catorce: los escorpiones Cola de fuego de las Estepas Ardientes, de nivel cincuenta y seis y cincuenta y siete. Piden desuello doscientos ochenta y cinco.",
         "Sueltan la Escama de escórpido gruesa, a unos dieciséis de plata, y la Sangre de escórpido resplandeciente, entre veinticinco y treinta y cinco de plata.",
-        "Quien lo cronometró tardaba unos treinta y seis segundos por escorpión, desuello incluido. Eso da entre veintisiete y cuarenta y uno de oro por hora, y la tendencia va a la baja.",
+        "Quien lo midió en Forever sacaba unos treinta y seis de plata por escorpión. Las guías dan entre veintisiete y cuarenta y uno de oro por hora, y va a la baja.",   # 9-dic: la fuente (Pixel & Profit) dice 36 de PLATA por muerte, no 36 segundos
         "Frander preguntó qué tiene que ver todo esto con la Navidad. [deadpan] Nada, Frander. Aquí no hay renos, hay escorpiones de fuego.",
         "Lo único navideño de este farmeo es abrir la bolsa esperando un regalo y encontrar escamas de dieciséis de plata.",
         "Sirve de paso si ya tienes desuello alto y andas por las Estepas por otra cosa. Y no te vayas lejos: más adelante volvemos a esta misma zona, con otra presa.",
@@ -148,7 +187,7 @@ ESCENAS = [
 
     # ---------- N.º 12: ESENCIA DE AGUA (pesca) ----------
     {"id": "p12", "post": 1.5, "frases": [
-        "Número doce: la Esencia de agua, pescando en las Tierras de la Peste del Este, con un personaje de nivel cincuenta y seis a cincuenta y ocho.",
+        "Número doce: la Esencia de agua, pescando en las aguas elementales de la costa de Azshara, al este de Vallefresno, en Kalimdor.",   # 9-dic: Blunc pesca en AZSHARA (minimapa de c9aanvcveqM; Wowhead: «Pescado en» solo Azshara), no en la Peste del Este
         "Aquí no matas a nadie: lanzas la caña en los bancos de la zona y, entre pescado y pescado, de vez en cuando sale un Globo de agua o una Esencia de agua.",
         "Quien lo midió en Forever sacó unos cincuenta de oro por hora, con mala suerte, cuando cada esencia se vendía a unos ocho de oro.",
         "Hoy la esencia anda entre cinco oros con sesenta de plata y seis de oro. Haz la cuenta: la misma hora ahora rinde entre treinta y cinco y cuarenta y cinco.",
@@ -224,7 +263,7 @@ ESCENAS = [
     # ---------- N.º 5: TORIO ENRIQUECIDO Y CRISTAL ARCANO ----------
     {"id": "p5", "post": 1.5, "frases": [
         "Número cinco: el torio enriquecido de las Tierras de la Peste del Este, con minería en doscientos setenta y cinco y un personaje de nivel cincuenta y siete a sesenta.",
-        "La ruta va por dos partes de la zona: el valle de los hongos, al oeste, y el claro venenoso, al este. Vas de veta en veta, y en medio matas lo que se cruce.",
+        "La ruta va por dos partes de la zona: el valle de los hongos, al oeste, y el claro venenoso, al este. Vas saltando de una veta a la siguiente, y por el camino matas todo lo que se te cruce.",
         "Lo curioso es que el mineral casi no paga: la Mena de torio anda por quince de plata. Lo que sostiene todo es el Cristal Arcano, que sale de esas vetas y se vende entre catorce y quince de oro.",
         "Sin minería, matando lo que hay por la zona, las guías hablan de unos cuarenta. Con minería, reportan de setenta a cien. Nosotros nos quedamos con setenta, la cifra prudente.",
         "Artemisa nos dejó tres consejos de quien ya farmeó en serio. Uno: no malvendas en la subasta.",
@@ -332,18 +371,20 @@ LYRIA = dict(
     escenas={},
     tramos=[   # OST de WoW (solo temas ya bajados en audio/wow): se ajusta con la timeline de `tiempo`; cada tramo <= 175 s
         (['gancho', 'regla'], 'Legends of Azeroth'),
-        (['p15', 'p14'], 'Baldíos'),
-        (['p13'], 'Bosque del Ocaso'),
+        (['p15'], 'Cuna del Invierno'),          # 9-dic: OST por ZONA del guion v2 (la del v1 no casaba)
+        (['p14'], 'Estepas Ardientes'),
+        (['p13'], 'Bosque del Ocaso'),           # Frondavil usa la música del bosque maldito (la misma del Bosque del Ocaso)
         (['overgear'], 'Posada'),
-        (['p12', 'p11'], 'Peste del Oeste'),
+        (['p12'], 'Peste del Oeste'),            # Peste del Este: mismo tema de las Tierras de la Peste
+        (['p11'], 'Baldíos'),                    # Desolace (Kalimdor árido)
         (['p10', 'p9'], 'Estepas Ardientes'),
         (['p8', 'p7'], 'Roca Negra'),
         (['p6'], 'Feralas'),
-        (['p5'], 'Humedales'),
+        (['p5'], 'Peste del Oeste'),
         (['p4'], 'Cuna del Invierno'),
-        (['p3'], 'Tuercespina'),
+        (['p3'], 'Peste del Oeste'),
         (['p2'], 'Tanaris'),
-        (['p1'], 'Garganta de Fuego'),
+        (['p1'], 'Feralas'),
         (['nopaga'], "Un'Goro"),
         (['extras', 'cuentas'], 'Trabalomas'),
         (['cierre'], 'Legends of Azeroth'),

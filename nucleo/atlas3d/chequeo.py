@@ -62,6 +62,12 @@ del video si hay `_lista.json`), lo que rompe el estilo de «Azeroth Mapped Out�
   + Tiempos fuera de la toma (p. ej. un `abre` que se quedó en segundos GLOBALES; ≥ 5e4 = centinela «nunca», solo
     aviso), claves de cámara incompletas o desordenadas y mapa original tapado (gris/oscuro > .5).
   Un `corte` justificado lleva `"motivo": "…"` en la capa; si es el ÚNICO corte del video baja a AVISO.
+ 13. MINIS QUIETOS (8-dic-2026, U21/R60): un `modelo` visible > 3 s sin actuar (anims, camina, golpes) = ERROR; el
+     mismo clip en bucle > 8 s sin andar = AVISO (R57). Exentos: `"posa": "motivo"` o `"fondo": true`.
+ 14. SOMBRAS + SSAO (8-dic-2026, U21): toma con 3D (modelo/mundo/diorama/gltf) sin `"ambientacion"` o con
+     `"sombra": false` = ERROR.
+ 15. REPARTO U21 del video (8-dic-2026): mapa 2D ≈ 60 % · minis ≈ 20 % · 3D grande ≤ 7 % · mesa ≈ 5 % del tiempo de
+     mapa; AVISO si los minis quedan < 12 % o > 40 %.
 
 Salida legible en español; código de salida 1 si hay algún ERROR (0 si solo hay AVISOS). `--json` = lista de mensajes.
 Al final imprime la lista de ★ de cada toma (para copiarla al aviso de render); `--estrellas` imprime solo esa lista
@@ -90,6 +96,7 @@ ATLAS_JS = os.path.join(AQUI, "atlas.js")
 # ----------------------------------------------------------------------------------------------- umbrales (ajustables)
 INCL_MIN, INCL_MAX = 45.0, 70.0      # 20-45° desde la vertical (referencia: MM 35-45°, ZM 20-30°)
 INCL_MIN_3D = 30.0                   # rasante permitido mientras hay 3D grande
+GIRO_MAX = 40.0                      # U20/§R59: el mapa nunca de lado ni de cabeza (tomas.py escribe ±35)
 INCL_HORIZONTE = 25.0                # por debajo: casi horizontal, se ve el borde/vacío → ERROR
 INCL_CENITAL = 80.0                  # por encima ≥ 2 s: plano cenital = «página web», sin maqueta → ERROR
 CAM_MIN_DUR = 1.0                    # s seguidos fuera de rango para avisar
@@ -531,6 +538,12 @@ def ch_camara(toma):
     if not toma.cam_ok or "corte" in toma.tipos:
         return                                            # el corte ya es ERROR; su cámara es de lado por fuerza
     curva = toma.d.get("curva") is not False
+    gir = [((camara_en(toma.cam, t, curva)["giro"] + 180) % 360) - 180 for t in toma.muestras]
+    gk = [((q["giro"] + 180) % 360) - 180 for q in toma.cam if _num(q.get("giro"))]
+    peor = max([abs(g) for g in gir + gk] or [0])
+    if peor > GIRO_MAX:                                   # U20 / RGC §R59 (8-dic-2026)
+        toma.msg("ERROR", None, f"mapa GIRADO {peor:.0f}° (máx ±{GIRO_MAX:g}°): el mapa va SIEMPRE en su orientación original, "
+                 f"norte arriba; girar un poco sí, de lado o de cabeza nunca (se confunde)")
     incl = {t: camara_en(toma.cam, t, curva)["incl"] for t in toma.muestras}
 
     def fuera(t):
@@ -985,6 +998,123 @@ def ch_encuadre(toma):
                      f"del cuadro y se pierde el contexto; aleja la cámara", meseta[-1])
 
 
+# (12) TODO lo que entra se VE en cuadro (8-dic-2026, RGC §R58 punto 9; el usuario: «verificar que los efectos y objetos,
+# textos etc. se vean en pantalla, porque muchas veces quedan fuera de cámara»). Cada capa con (u, v) se proyecta con la
+# cámara de la toma mientras está viva: textos y tarjetas con su caja completa, sellos/novas con su radio, modelos y
+# banderas con su alto. ERROR si el centro queda FUERA del cuadro ≥ 40 % de su vida o en toda su entrada; ERROR si la caja de
+# un texto/tarjeta queda CORTADA (margen 5 %) más de 0,5 s fuera de su entrada y salida; AVISO si el resto se corta > 1 s.
+MARGEN_CUADRO = .9                    # |x|,|y| normalizados (-1..1): 5 % del cuadro por lado
+SIN_PUNTO = {"mapa", "losa", "polvo", "luz", "ambiente", "niebla", "nieve", "arboles", "diorama", "ruta", "flecha",
+             "huellas", "luces", "zarpas", "peones", "fuego", "huevos"}
+TEXTOS = {"letrero", "tooltip"}
+TRANSITORIOS = {"sello"}             # viven `dur` (+ su desvanecido) si no traen t1
+
+
+def _caja_letrero(c):
+    """(alto, medio ancho) en coordenadas normalizadas de alto (fracción de 2) del rótulo de atlas.js (capaLetrero)."""
+    PX, SUB = 64, 36
+    texto, sub = str(c.get("texto") or ""), str(c.get("sub") or "")
+    # márgenes de cada estilo [izq, der, arriba, abajo] = MARGEN_LETRERO de atlas.js (8-dic-2026)
+    m = {"placa": (0, 0, 0, 22), "pergamino": (34, 34, 0, 0), "mision": (10, 10, 0, 0), "piedra": (8, 8, 6, 6),
+         "runa": (6, 6, 0, 0), "cinta": (64, 64, 0, 16), "cartel": (10, 54, 0, 0), "tinta": (6, 6, 8, 18),
+         "oro": (0, 0, 0, 0)}.get(c.get("estilo") or "placa", (0, 0, 0, 22))
+    h_px = PX * 1.15 + (SUB * 1.3 if sub else 0) + 30 + m[2] + m[3] + 8
+    w_px = max(len(texto) * .74 * PX, len(sub) * .6 * SUB) + 60 + m[0] + m[1] + 8
+    hf = (c.get("px") or 28) / 1080 * (h_px / PX)
+    return 2 * hf, hf * w_px / h_px
+
+
+def _puntos_capa(c, prof, cam):
+    """puntos (u, v, altura) que deben verse de la capa; para textos, None (se mide aparte)."""
+    u, v = c["u"], c["v"]
+    tipo = c.get("tipo")
+    dy = c.get("dy") if _num(c.get("dy")) else 0.0
+    g = math.radians(cam["giro"])
+    ru, rv = math.cos(g) / 100.0, -math.sin(g) / prof          # vector «derecha» de la cámara en (u, v)
+    if tipo in ("sello", "nova"):
+        r = float(c.get("radio") or 2)
+        return [(u + r / 100, v, 0), (u - r / 100, v, 0), (u, v + r / prof, 0), (u, v - r / prof, 0)]
+    if tipo == "lamina":
+        a = float(c.get("ancho") or 6) / 2
+        return [(u + a / 100, v + a / prof, dy), (u - a / 100, v - a / prof, dy), (u + a / 100, v - a / prof, dy), (u - a / 100, v + a / prof, dy)]
+    if tipo in ("modelo", "bandera"):
+        h = float(c.get("alto") or 3)
+        return [(u, v, dy), (u, v, dy + h), (u + ru * h * .4, v + rv * h * .4, dy + h * .5), (u - ru * h * .4, v - rv * h * .4, dy + h * .5)]
+    if tipo == "tooltip":
+        h = float(c.get("alto") or 3.6)
+        dy = c.get("dy") if _num(c.get("dy")) else 3.0
+        lin = [str(x[0]) for x in c.get("lineas") or [] if x] + [str(c.get("titulo") or "")]
+        w = h * max(1.0, max(len(x) for x in lin) * 23 / (76 + 62 + len(lin) * 62)) / 2
+        return [(u + ru * w, v + rv * w, dy), (u - ru * w, v - rv * w, dy), (u + ru * w, v + rv * w, dy + h), (u - ru * w, v - rv * w, dy + h)]
+    h = float(c.get("alto") or c.get("tam") or 0) if _num(c.get("alto") or c.get("tam")) else 0.0
+    return [(u, v, dy), (u, v, dy + h)] if h else [(u, v, dy)]
+
+
+def _vida(c, toma):
+    t0 = c.get("t0") if _num(c.get("t0")) else toma.de
+    if _num(c.get("t1")):
+        t1 = c["t1"]
+    elif c.get("tipo") in TRANSITORIOS and _num(c.get("dur")):
+        t1 = t0 + c["dur"] + .4
+    else:
+        t1 = toma.a
+    return max(t0, toma.de), min(t1, toma.a)
+
+
+def ch_fuera_de_cuadro(toma):
+    cams = camaras(toma)
+    mapas = [c for c in toma.capas if c.get("tipo") == "mapa"]
+    if not cams or not mapas:
+        return
+    dm = dims_textura(mapas[-1].get("textura"))
+    prof = 100.0 * dm[1] / dm[0] if dm and dm[0] else D_MAPA
+    aspecto = (toma.d.get("ancho") or 1920) / (toma.d.get("alto") or 1080)
+    for i, c in enumerate(toma.capas):
+        tipo = c.get("tipo")
+        if tipo in SIN_PUNTO or not (_num(c.get("u")) and _num(c.get("v"))):
+            continue
+        t0, t1 = _vida(c, toma)
+        vivos = [t for t in toma.muestras if t0 <= t <= t1 and t in cams and claves(c.get("op"), t, 1) > .3]
+        if len(vivos) * PASO < .3:
+            continue
+        entrada = [t for t in vivos if t < t0 + min(1.0, (t1 - t0) / 2)]
+        fuera, cortado = [], []
+        for t in vivos:
+            cam = cams[t]
+            if tipo == "letrero":
+                q = proyectar([(c["u"], c["v"], c.get("dy") if _num(c.get("dy")) else 3.0)], cam, prof, aspecto)
+                if not q:
+                    fuera.append(t); continue
+                x, y = q[0]
+                alto, medio = _caja_letrero(c)
+                medio_x = medio / aspecto
+                if abs(x) > 1 or abs(y) > 1:
+                    fuera.append(t)
+                if abs(x) + medio_x > MARGEN_CUADRO or y + alto > MARGEN_CUADRO or y < -MARGEN_CUADRO:
+                    cortado.append(t)
+                continue
+            pts = _puntos_capa(c, prof, cam)
+            q = proyectar(pts, cam, prof, aspecto)
+            cq = proyectar([pts[0]], cam, prof, aspecto)
+            if not cq or abs(cq[0][0]) > 1 or abs(cq[0][1]) > 1:
+                fuera.append(t)
+            if len(q) < len(pts) or any(abs(x) > MARGEN_CUADRO or abs(y) > MARGEN_CUADRO for x, y in q):
+                cortado.append(t)
+        nombre = f"{tipo} #{i}" + (f" «{c.get('texto') or c.get('titulo')}»" if c.get("texto") or c.get("titulo") else "")
+        vida = len(vivos)
+        if fuera and (len(fuera) >= .4 * vida or (entrada and all(t in fuera for t in entrada))):
+            toma.msg("ERROR", fuera[0], f"{nombre} queda FUERA de cuadro {len(fuera) / vida:.0%} de su vida"
+                     + (" y no se ve entrar" if entrada and all(t in fuera for t in entrada) else "")
+                     + ": muévelo a donde mira la cámara o lleva la cámara hacia él (R58-9)", fuera[-1])
+            continue
+        medio = [t for t in cortado if t0 + .45 <= t <= t1 - .4]
+        if tipo in TEXTOS and len(medio) * PASO > .5:
+            toma.msg("ERROR", medio[0], f"{nombre} sale CORTADO por el borde del cuadro {len(medio) * PASO:.1f} s (margen 5 %): "
+                     f"un texto cortado no se lee (R58-9)", medio[-1])
+        elif len(medio) * PASO > 1.0:
+            toma.msg("AVISO", medio[0], f"{nombre} se sale del cuadro {len(medio) * PASO:.1f} s (margen 5 %) (R58-9)", medio[-1])
+
+
 def ch_final_mapa(toma):
     """(11) la toma termina en el mapa 2D ORIGINAL opaco (U4: «al alejarse vuelve al mapa 2D ORIGINAL con su textura»)."""
     fin = toma.muestras[-1]
@@ -1000,7 +1130,137 @@ def ch_final_mapa(toma):
                  f"al alejarse vuelve al mapa 2D original con su textura (U4), haya o no 3D")
 
 
+# ---------------------------------------------------------------- U19/U21 (8-dic-2026): minis que actúan + sombras/SSAO
+MINI_QUIETO_ERROR = 3.0              # s con un mini visible sin hacer nada (U21: «los minis ACTÚAN, nunca posan»)
+MINI_BUCLE_AVISO = 8.0               # s del mismo clip en bucle sin andar (R57: «sin bucles feos»)
+RE_POSA = re.compile(r"stand|idle|reposo|ready|^0$", re.I)
+RE_MUERE = re.compile(r"death|dead|muer", re.I)
+TIPOS_SOMBRA = {"modelo", "mundo", "diorama"}
+RE_PERSONAJE = re.compile(r"/(creature|character|npc[^/]*)/", re.I)   # wow.export: criaturas, personajes y PNJ
+
+
+def es_mini(c):
+    """Un `modelo` que es un PERSONAJE (criatura, raza, PNJ) o que trae animación; la utilería (doodads, WMO) no."""
+    return c.get("tipo") == "modelo" and bool(RE_PERSONAJE.search(str(c.get("gltf", "")).replace("\\", "/"))
+                                              or any(k in c for k in ("anim", "anims", "camina", "golpes")))
+
+
+def _f(x, defecto):
+    return float(x) if _num(x) else defecto
+
+
+def ch_minis(toma):
+    """(13) U19/U21 · R57 (8-dic-2026, «minis que actúan, nunca posan»): un `modelo` visible más de 3 s seguidos sin
+    hacer nada = ERROR. Cuenta como actuar: entrar (1 s), un tramo de `anims` con clip que no sea de reposo (todo el
+    tramo; uno de reposo cuenta 0,8 s como gesto), andar (`camina` que cambia de lugar) y cada `golpes` (0,6 s). Un
+    `anim` único que no es de reposo actúa toda la toma, pero en bucle más de 8 s sin andar es AVISO. Tras un clip de
+    muerte el cuerpo ya no cuenta. Solo personajes (`es_mini`: criatura/raza/PNJ o con animación); la utilería no.
+    Exentos: capa con `"posa": "motivo"` o `"fondo": true` (adorno lejano)."""
+    for i, c in enumerate(toma.capas):
+        if not es_mini(c) or c.get("posa") or c.get("fondo"):
+            continue
+        a0 = max(toma.de, _f(c.get("t0"), toma.de))
+        a1 = min(toma.a, _f(c.get("t1"), toma.a))
+        if a1 - a0 <= MINI_QUIETO_ERROR:
+            continue
+        base = os.path.basename(str(c.get("gltf", "?")))
+        if es_claves(c.get("op")):                       # se desvanece: deja de contar cuando op < .3
+            vis = [s for s in toma.muestras if a0 <= s <= a1 and claves(c.get("op"), s, 1) >= .3]
+            if not vis:
+                continue
+            a0, a1 = vis[0], vis[-1]
+            if a1 - a0 <= MINI_QUIETO_ERROR:
+                continue
+        actua, fin = [(a0, a0 + 1.0)], a1
+        an = c.get("anims")
+        if isinstance(an, list) and an:
+            ts = sorted((q for q in an if isinstance(q, list) and q and _num(q[0])), key=lambda q: q[0])
+            for j, q in enumerate(ts):
+                nom = str(q[1]) if len(q) > 1 else "0"
+                sig = ts[j + 1][0] if j + 1 < len(ts) else a1
+                if RE_MUERE.search(nom):
+                    fin = min(fin, q[0] + 1.5)
+                    actua.append((q[0], q[0] + 1.5))
+                elif RE_POSA.search(nom):
+                    actua.append((q[0], q[0] + .8))
+                else:
+                    actua.append((q[0], sig))
+        else:
+            nom = str(c.get("anim", 0))
+            if not RE_POSA.search(nom):
+                actua.append((a0, a1))
+                if a1 - a0 > MINI_BUCLE_AVISO and not c.get("camina"):
+                    toma.msg("AVISO", a0, f"modelo #{i} ({base}) repite «{nom}» en bucle {a1 - a0:.1f} s sin andar: "
+                             "usa `anims` con varias acciones (Start→Loop→End, R57)", a1)
+        cam = c.get("camina")
+        if isinstance(cam, list):
+            for p, q in zip(cam, cam[1:]):
+                if isinstance(p, list) and isinstance(q, list) and len(p) == 3 and len(q) == 3 and p[1:] != q[1:]:
+                    actua.append((p[0], q[0]))
+        actua += [(tg, tg + .6) for tg in (c.get("golpes") or []) if _num(tg)]
+        actua.sort()
+        cursor = a0
+        for x, y in actua:
+            if x - cursor > MINI_QUIETO_ERROR and cursor < fin:
+                toma.msg("ERROR", cursor, f"modelo #{i} ({base}) QUIETO {min(x, fin) - cursor:.1f} s: los minis ACTÚAN la frase "
+                         "(golpean, hablan, cargan, caminan, caen), nunca posan (U21/R60; si es adorno lejano: \"fondo\": true)",
+                         min(x, fin))
+            cursor = max(cursor, y)
+        if fin - cursor > MINI_QUIETO_ERROR:
+            toma.msg("ERROR", cursor, f"modelo #{i} ({base}) QUIETO {fin - cursor:.1f} s al final: los minis ACTÚAN, nunca posan "
+                     "(U21/R60)", fin)
+
+
+def ch_ambientacion(toma):
+    """(14) U21/R60 (8-dic-2026, «tienen sombra y más ambientación»; «el SSAO que usaste creo que no va»): toda toma con
+    3D de verdad (`modelo`, `mundo`, `diorama`, o capa con `gltf`/`modelos`) lleva `"ambientacion"` (SSAO + bruma +
+    sol cálido) y no apaga la sombra (`"sombra": false`). La mesa (`escritorio`) trae sus propias sombras."""
+    if "escritorio" in toma.tipos:
+        return
+    con3d = [c for c in toma.capas if c.get("tipo") in TIPOS_SOMBRA or c.get("gltf") or c.get("modelos")]
+    if not con3d:
+        return
+    tipos = ", ".join(sorted({str(c.get("tipo")) for c in con3d}))
+    if not toma.d.get("ambientacion"):
+        toma.msg("ERROR", None, f"toma con 3D ({len(con3d)} capas: {tipos}) SIN «ambientacion»: sin SSAO ni bruma se ve plano "
+                 "(U21) → \"ambientacion\": true y sol bajo \"sol\": [-70, 34, -45]")
+    if toma.d.get("sombra") is False:
+        toma.msg("ERROR", None, "«sombra»: false en una toma con 3D: la referencia tiene sombras siempre (U21)")
+
+
 # ================================================================================================ chequeos del video
+def ch_reparto_video(tomas, duracion):
+    """(15) U21/R60: reparto del tiempo de las tomas de mapa (referencia: ≈ 60 % mapa 2D con placas · ≈ 20 % minis 3D
+    actuando · ≤ 7 % mundo 3D · ≈ 5 % mesa · el resto, clip en ventana). Minis = algún `modelo` visible sin 3D grande.
+    AVISO si los minis quedan por debajo del 12 % o por encima del 40 % del tiempo de mapa."""
+    seg_minis = seg_mapa = seg_mesa = seg_3d = 0.0
+    for t in tomas:
+        if t.aux:
+            continue
+        mods = [c for c in t.capas if es_mini(c)]
+        mesa = "escritorio" in t.tipos
+        for s in t.muestras[:-1]:
+            if t.grande.get(s):
+                seg_3d += PASO
+            elif mesa:
+                seg_mesa += PASO
+            elif any(_f(c.get("t0"), -1e9) <= s <= _f(c.get("t1"), 1e9) for c in mods):
+                seg_minis += PASO
+            else:
+                seg_mapa += PASO
+    total = seg_minis + seg_mapa + seg_mesa + seg_3d
+    if not total:
+        return []
+    p = lambda x: f"{x:.0f} s = {x / total:.0%}"
+    txt = (f"reparto U21 de las tomas de mapa ({total:.0f} s): mapa 2D {p(seg_mapa)} (≈ 60 %) · minis {p(seg_minis)} (≈ 20 %) · "
+           f"3D grande {p(seg_3d)} (≤ 7 %) · mesa {p(seg_mesa)} (≈ 5 %)")
+    if duracion:
+        txt += f" · tomas de mapa = {total / duracion:.0%} del video (el resto, clips y tarjetas)"
+    pm = seg_minis / total
+    nivel = "AVISO" if pm < .12 or pm > .40 else "INFO"
+    return [dict(toma="(video)", nivel=nivel, t=None, t2=None, texto=txt)]
+
+
 def firma(toma):
     """composición: tipos de capa (peso 1 + log2 n, sin el polvo automático) + trayectoria de cámara normalizada."""
     tipos = {t: 1 + math.log2(n) for t, n in toma.tipos.items() if t not in NO_COMPOSICION and t}
@@ -1359,7 +1619,10 @@ def main():
         ch_mapa_original(t)
         ch_teselas(t)
         ch_encuadre(t)
+        ch_fuera_de_cuadro(t)
         ch_final_mapa(t)
+        ch_minis(t)
+        ch_ambientacion(t)
     for t in previos:
         if not t.aux:
             t.seg_3d = 0
@@ -1373,7 +1636,7 @@ def main():
             for t in mostradas_e:
                 print(f"{t.nombre}: {' · '.join(t.estrellas) if t.estrellas else 'FALTA ★'}")
         return 1 if any(not t.estrellas for t in mostradas_e) else 0
-    video = ch_grande_video(tomas, duracion) + sueltos
+    video = ch_grande_video(tomas, duracion) + ch_reparto_video(tomas, duracion) + sueltos
     # corte justificado: un solo corte en el video con `motivo` baja a AVISO
     cortes = [t for t in tomas if t.tipos.get("corte")]
     if len(cortes) == 1 and any(c.get("tipo") == "corte" and isinstance(c.get("motivo"), str) and c["motivo"].strip()

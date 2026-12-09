@@ -272,6 +272,8 @@ html, body { width: 100%; height: 100%; background: #000; overflow: hidden; colo
 .ca .pie { padding: 10px 14px; font-size: 18px; line-height: 1.3; }
 .ca .pie b { display: block; font-size: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ca .pie span { color: var(--dim); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ca.aviso { border-color: rgba(255,190,60,.55); background: rgba(255,170,40,.08); }
+.ca.aviso.borrado { border-color: rgba(255,255,255,.18); background: rgba(255,255,255,.04); }
 .ca .pie .tx { white-space: normal; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; color: var(--dim); }
 .ca .tipo { position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,.7); border-radius: 10px; padding: 3px 10px; font-size: 16px; }
 .ca .pc { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,.7); border-radius: 10px; padding: 3px 10px; font-size: 16px; color: #2ee6a6; }
@@ -1027,9 +1029,10 @@ async function exVideo(v) {
 }
 function exTarjeta(it, i, v) {
   const sel = i === X.sel && X.foco === "i" ? " sel" : "";
-  if (it.t === "video") return `<div class="ca${sel}" data-i="${i}"><div class="im" data-src="${urlMini(it.video, "salida/miniatura.jpg", 400)}">${it.logo ? `<img src="${esc(it.logo)}" style="width:90px;height:90px;border-radius:50%;opacity:.5" alt="">` : "📁"}</div>
+  if (it.t === "video") return `<div class="ca${sel}" data-i="${i}"><div class="im"${it.mini ? ` data-src="${urlMini(it.video, it.mini, 400)}"` : ""}>${it.logo ? `<img src="${esc(it.logo)}" style="width:90px;height:90px;border-radius:50%;opacity:.5" alt="">` : "📁"}</div>
       ${it.obra ? `<div class="pc">${Math.round((it.progreso || 0) * 100)}%</div>` : ""}<div class="pie"><b>${esc(it.titulo)}</b><span>${esc(it.canal || (it.m ? "movido " + hace(it.m) : ""))}</span></div></div>`;
   const vid = v || it.video;
+  if (it.t === "x") return `<div class="ca aviso ${esc(it.estado || "")}${sel}" data-i="${i}"><div class="pie" style="min-height:150px"><b>${it.estado === "rehaciendo" ? "⏳" : it.estado === "borrado" ? "🗑️" : "🕓"} ${esc(it.n)}</b><div class="tx" style="-webkit-line-clamp:5">${esc(it.txt || "")}</div></div></div>`;
   if (it.t === "a") return `<div class="ca${sel}" data-i="${i}"><div class="pie" style="min-height:150px"><b>🎙️ ${esc(it.n)}</b><div class="tx">${esc(it.txt || "")}</div></div></div>`;
   return `<div class="ca${sel}" data-i="${i}"><div class="im" data-src="${urlMini(vid, it.r, 400)}">${TIPO_ICO[it.t] || ""}</div>${it.t === "v" ? `<div class="tipo">▶</div>` : ""}
     <div class="pie"><b>${esc(it.n)}</b><span>${esc(it.sub ? hace(it.m) + " · " + it.sub : hace(it.m))}</span></div></div>`;
@@ -1079,6 +1082,7 @@ function exCerrar() {
 let V = null;
 function verAbrir(i) {
   const lista = X.items, it = lista[i]; if (!it) return;
+  if (it.t === "x") { tic(); return; }   // tarjeta de aviso (p. ej. «MASTER en camino»): no se abre
   X.sel = i; const vid = X.modo === "video" ? X.video : it.video;
   const ver = $("#ver"); ver.querySelectorAll("video,img.full,.oido,.info").forEach(e => e.remove());
   ver.classList.add("on"); ver.classList.remove("quieto");
@@ -1103,7 +1107,8 @@ function verAbrir(i) {
 }
 function verPaso(d, solo) {
   if (!V) return;
-  const n = X.items.length, j = V.i + d;
+  const n = X.items.length; let j = V.i + d;
+  while (j >= 0 && j < n && X.items[j].t === "x") j += d;      // los avisos no se ven en el visor
   if (j < 0 || j >= n) { if (solo) { toast("Fin de la lista"); } else tic(); return; }
   if (V.media) V.media.pause();
   verAbrir(j); if (!solo) tic();

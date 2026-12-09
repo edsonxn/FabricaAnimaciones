@@ -107,6 +107,15 @@ def parsear_guion(ruta):
                         except Exception:
                             pass
                     datos[nodo.targets[0].id] = d
+    # 9-dic-2026 (mario64_eliminado salía como «Título del video»): TITULO de plantilla → encabezado del ESTADO.md
+    if str(datos.get("TITULO") or "").strip().lower() in ("", "título del video", "titulo del video"):
+        try:
+            with open(os.path.join(os.path.dirname(ruta), "ESTADO.md"), encoding="utf-8") as f:
+                h = re.sub(r"\s*[—-]+\s*ESTADO\s*$", "", f.readline().strip().lstrip("# ").strip())
+            if h and not h.startswith("<") and h.lower() not in ("título del video", "titulo del video"):
+                datos["TITULO"] = h
+        except OSError:
+            pass
     return datos
 
 

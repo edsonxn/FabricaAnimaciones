@@ -188,5 +188,13 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   (la ruta que el tablero ya deja pasar) y los archivos por `/v2/archivo`, `/v2/mini`, `/v2/oir` del panel. En el
   visor: ◀ ▶ anterior/siguiente · OK pausa · ▲▼ o ⏪⏩ 10 s · Atrás volver. Mientras se explora, el carrusel se pausa y
   calla la música.
+- **Explorador sin huecos (9-dic, 3.er pedido):** si `salida/` no tiene MASTER, la primera tarjeta dice por qué:
+  *en camino* (la Máquina lo rehace: paso, %, hora; el usuario abrió Fallout 4 entre las 16:49 y las 17:19, mientras `final`
+  lo rehacía, y no vio nada), *borrado del disco* (subido, con su id; `limpiar --publicados` borra los MASTER públicos) o
+  *sin MASTER todavía*; si existe `_video_previo.mp4` se puede ver como «MASTER anterior». Portada de cada video:
+  miniatura → otra imagen de salida → un cuadro del MASTER → la preview más reciente (antes, sin miniatura de Flow = 📁).
+  Título: si `guion.py` trae aún «Título del video», el panel y el carrusel usan el encabezado del `ESTADO.md`; y
+  `fab.py nuevo <v> --titulo "…"` lo escribe al crear (sin él, avisa). Ojo: ver el MASTER en la tele lo deja abierto y
+  `final` se niega a reemplazarlo (mensaje «El MASTER está abierto…»): salir del visor antes de rehacerlo.
 - **Instalar apps de la casa sin ADB (9-dic):** Puente TV 1.261209.1437 acepta `POST /actualizar?otra=1` con el APK de
   otra app; Android pide «Instalar» en la tele una vez. (ADB inalámbrico estaba «offline»: la tele olvidó la llave.)

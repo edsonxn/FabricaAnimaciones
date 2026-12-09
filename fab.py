@@ -355,12 +355,24 @@ def main():
         sys.exit(subprocess.run([sys.executable, os.path.join(NUCLEO, "limpiar_publicados.py"), *a[1:]], cwd=RAIZ, env=env).returncode)
     if a[0] == "nuevo":
         if len(a) < 2 or a[1].startswith("-"):   # 18-nov-2026: `nuevo --help` creaba videos/--help
-            sys.exit("Uso: python fab.py nuevo <video> [--secuencia | --yt]")
+            sys.exit('Uso: python fab.py nuevo <video> [--secuencia | --yt] [--titulo "Título provisional"]')
         destino = os.path.join(VIDEOS, a[1])
         if os.path.exists(destino):
             sys.exit(f"Ya existe {destino}")
         shutil.copytree(os.path.join(VIDEOS, "_plantilla_yt" if "--yt" in a else "_plantilla_secuencia" if "--secuencia" in a else "_plantilla"), destino,
                         ignore=shutil.ignore_patterns("__pycache__"))
+        # 9-dic-2026 (mario64_eliminado salió en el panel y el carrusel como «Título del video»): TITULO provisional AL CREAR
+        tit = a[a.index("--titulo") + 1].strip() if "--titulo" in a and a.index("--titulo") + 1 < len(a) else ""
+        if tit:
+            for arch, viejo, nuevo_ in (("guion.py", 'TITULO = "Título del video"', "TITULO = " + json.dumps(tit, ensure_ascii=False)),
+                                        ("ESTADO.md", "# <Título del video>", "# " + tit)):
+                ruta = os.path.join(destino, arch)
+                if os.path.exists(ruta):
+                    txt = open(ruta, encoding="utf-8").read()
+                    open(ruta, "w", encoding="utf-8").write(txt.replace(viejo, nuevo_, 1))
+        else:
+            print('OJO: sin --titulo el video sale como «Título del video» en el panel y en la tele hasta que pongas TITULO '
+                  'en guion.py: python fab.py nuevo <v> --yt --titulo "Título provisional"')
         pesados_a_e(a[1])
         asegurar_taller()
         print(f"Creado {destino}. Edita guion.py y ESTADO.md y luego: python fab.py {a[1]} todo")

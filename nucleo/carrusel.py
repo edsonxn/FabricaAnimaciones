@@ -325,13 +325,38 @@ def _canales():
     return _cacheado("canales", 120, leer)
 
 
+PLANTILLA_TITULO = {"", "título del video", "titulo del video"}
+
+
+def _titulo_real(v, t):
+    """9-dic-2026 (mario64_eliminado salió como «Título del video»): si guion.py aún trae el TITULO de la plantilla,
+       se usa el encabezado del ESTADO.md («# <título> — ESTADO»), que se escribe al crear el video."""
+    if str(t or "").strip().lower() not in PLANTILLA_TITULO and t != v:
+        return t
+    try:
+        with open(os.path.join(VIDEOS, v, "ESTADO.md"), encoding="utf-8") as f:
+            h = f.readline().strip()
+    except OSError:
+        return t or v
+    h = re.sub(r"\s*[—-]+\s*ESTADO\s*$", "", h.lstrip("# ").strip())
+    return h if h and not h.startswith("<") and h.lower() not in PLANTILLA_TITULO else (t or v)
+
+
 def _titulos(V2):
     def leer():
         try:
-            return {p["nombre"]: p.get("titulo") or p["nombre"] for p in V2.P.estado_cache(30)["proyectos"]}
+            return {p["nombre"]: _titulo_real(p["nombre"], p.get("titulo")) for p in V2.P.estado_cache(30)["proyectos"]}
         except Exception:
             return {}
     return _cacheado("titulos", 120, leer)
+
+
+def _obras_tituladas(obra):
+    """Las obras del panel con el título arreglado (ver _titulo_real)."""
+    obras = (obra or {}).get("obras") or []
+    for o in obras:
+        o["titulo"] = _titulo_real(o.get("video"), o.get("titulo"))
+    return obras
 
 
 def _masters_hoy():
@@ -574,7 +599,7 @@ def datos(V2):
     titulos = _titulos(V2)
     ses = _sesiones(maq) if isinstance(maq, dict) else []
     fila = _fila(maq) if isinstance(maq, dict) else {"trabajos": [], "cola": []}
-    obras = (obra or {}).get("obras") or []
+    obras = _obras_tituladas(obra)
     libres = (obra or {}).get("libres") or []
     masters = _masters_hoy()
     for m in masters:
@@ -790,14 +815,91 @@ def _tipo(n):
     return "v" if e in EXT_V else "i" if e in EXT_I else "a" if e in EXT_A else None
 
 
+def _portada(v):
+    """Imagen de la tarjeta del video (9-dic-2026: fo_commonwealth_despues salía como 📁 porque la miniatura de Flow aún
+       no existe): miniatura → otra imagen de salida/ → un cuadro del MASTER → la hoja/preview más reciente → None."""
+    car = os.path.join(VIDEOS, v)
+    sal = os.path.join(car, "salida")
+    try:
+        es = [e for e in os.scandir(sal) if e.is_file()]
+    except OSError:
+        es = []
+    imgs = sorted((e for e in es if _tipo(e.name) == "i" and e.stat().st_size > 5000),
+                  key=lambda e: (0 if e.name.lower().startswith("miniatura") else 1 if "mini" in e.name.lower() else 2, -e.stat().st_mtime))
+    if imgs:
+        return "salida/" + imgs[0].name
+    for e in es:
+        if e.name.endswith("_MASTER.mp4") and e.stat().st_size > 1_000_000:
+            return "salida/" + e.name
+    for sub in ("previews", "img", "pegatinas"):
+        try:
+            ps = [e for e in os.scandir(os.path.join(car, sub)) if e.is_file() and e.name.lower().endswith((".jpg", ".jpeg", ".png"))
+                  and e.stat().st_size > 20000 and not e.name.startswith(("com_", "_"))]
+        except OSError:
+            continue
+        if ps:
+            return sub + "/" + max(ps, key=lambda e: e.stat().st_mtime).name
+    return None
+
+
+def _ids_youtube():
+    """{video: id de YouTube} de canales/*.json → publicados (lo que ya se subió)."""
+    def leer():
+        out = {}
+        for ruta in glob.glob(os.path.join(os.path.dirname(VIDEOS), "canales", "*.json")):
+            try:
+                d = json.load(open(ruta, encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            for p in (d.get("publicados") or []) if isinstance(d, dict) else []:
+                if isinstance(p, dict) and p.get("video") and p.get("id"):
+                    out.setdefault(p["video"], p["id"])
+        return out
+    return _cacheado("ids_yt", 120, leer)
+
+
+def _master_falta(v, maq):
+    """Si salida/ no tiene MASTER, una tarjeta que diga por qué (9-dic-2026: el usuario abrió salida mientras la fábrica
+       rehacía el MASTER y no vio nada): se está rehaciendo (con su trabajo y hora) / está en YouTube pero se borró del
+       disco (limpiar --publicados) / aún no se renderiza."""
+    sal = os.path.join(VIDEOS, v, "salida")
+    try:
+        nombres = os.listdir(sal)
+    except OSError:
+        nombres = []
+    if any(n.endswith("_MASTER.mp4") and ".tmp" not in n for n in nombres):
+        return None
+    previo = next((n for n in nombres if n.endswith("_video_previo.mp4")), None)
+    trab = [t for t in ((maq or {}).get("trabajos") or []) if t.get("video") == v]
+    cola = [t for t in ((maq or {}).get("cola") or []) if t.get("video") == v]
+    if trab or previo or any(n.endswith(".tmp.mp4") for n in nombres):
+        t = (trab or [{}])[0]
+        eta = t.get("eta_fin")
+        txt = "La fábrica está rehaciendo el MASTER" + (f": {t.get('etiqueta')}" if t.get("etiqueta") else "") + \
+              (f" · {int(round((t.get('progreso') or 0) * 100))} %" if t.get("progreso") else "") + \
+              (f" · este paso acaba ≈ {dt.datetime.fromtimestamp(eta).strftime('%H:%M')}" if eta else "") + \
+              (f" · luego {len(cola)} en fila" if cola else "") + ". Vuelve a entrar cuando termine."
+        return dict(n="MASTER en camino", t="x", m=int(time.time()), txt=txt, estado="rehaciendo")
+    yid = _ids_youtube().get(v, "")
+    if yid:
+        return dict(n="MASTER borrado del disco", t="x", m=int(time.time()), estado="borrado",
+                    txt=f"Ya está en YouTube ({yid}); el MASTER se borró para liberar disco (limpiar --publicados). "
+                        "Se ve en YouTube o se rehace con `final`.")
+    if cola:
+        return dict(n="MASTER en la fila", t="x", m=int(time.time()), estado="fila",
+                    txt=f"Aún no hay MASTER: {len(cola)} trabajo(s) de este video esperan en la fila de la máquina.")
+    return dict(n="Sin MASTER todavía", t="x", m=int(time.time()), estado="sin",
+                txt="Este video aún no llega al render final.")
+
+
 def _lista_videos(V2):
     obra = _cacheado("obra", 30, V2.obra_datos) or {}
     titulos = _titulos(V2)
     out, vistos = [], set()
-    for o in obra.get("obras") or []:
+    for o in _obras_tituladas(obra):
         vistos.add(o["video"])
         out.append(dict(video=o["video"], titulo=_limpio(o.get("titulo")), canal=o.get("canal_nombre"), logo=o.get("logo"),
-                        progreso=o.get("progreso"), obra=True))
+                        progreso=o.get("progreso"), obra=True, mini=_portada(o["video"])))
     otros = []
     for n in os.listdir(VIDEOS):
         car = os.path.join(VIDEOS, n)
@@ -809,7 +911,7 @@ def _lista_videos(V2):
             continue
         otros.append((m, n))
     for m, n in sorted(otros, reverse=True)[:40]:
-        out.append(dict(video=n, titulo=_limpio(titulos.get(n) or n), m=int(m), obra=False))
+        out.append(dict(video=n, titulo=_limpio(titulos.get(n) or n), m=int(m), obra=False, mini=_portada(n)))
     return out
 
 
@@ -859,11 +961,24 @@ def _explorar(V2, v):
                and not os.path.splitext(i["n"])[1].lower() in (".mov",)]
         if its:
             grupos.append(dict(id=g["id"], nombre=g["nombre"], items=its))
+    try:
+        falta = _master_falta(v, _cacheado("maq", 8, lambda: V2._maquina().datos(0, False, False)))
+    except Exception:  # noqa: BLE001
+        falta = None
+    if falta:
+        sal = next((g for g in grupos if g["id"] == "salida"), None)
+        if sal is None:
+            grupos.append(dict(id="salida", nombre="salida", items=[]))
+            sal = grupos[-1]
+        previo = [n for n in (os.listdir(os.path.join(car, "salida")) if os.path.isdir(os.path.join(car, "salida")) else [])
+                  if n.endswith("_video_previo.mp4")]
+        sal["items"][:0] = [falta] + [dict(n="MASTER anterior (sin el audio nuevo)", r="salida/" + p, t="v",
+                                           m=int(os.path.getmtime(os.path.join(car, "salida", p)))) for p in previo]
     # lo que más se quiere ver, primero
     peso = lambda g: (0 if g["id"] == "salida" else 1 if g["id"].startswith("atlas") else 2 if g["id"] == "voz" else
                       3 if g["id"].startswith(("clips", "medios")) else 4 if g["id"].startswith("previews") else 5)
     grupos.sort(key=peso)
-    return dict(video=v, titulo=_limpio(_titulos(V2).get(v) or v), grupos=grupos)
+    return dict(video=v, titulo=_limpio(_titulo_real(v, _titulos(V2).get(v))), grupos=grupos)
 
 # ====================================================================== voz y costo
 def _gasto_reciente(seg=3600, prefijo="carrusel"):

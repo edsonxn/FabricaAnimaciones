@@ -260,7 +260,8 @@ def vigilar(con_puerta):
         if con_puerta and ahora - ult_puerta > 15 * 60:
             ult_puerta = ahora
             try:
-                r = subprocess.run([sys.executable, os.path.join(RAIZ, "fab.py"), "panel", "--remoto"], cwd=RAIZ,
+                # directo y no vía fab.py: con pythonw, fab.py deja a su hijo sin salida y truena (10-dic-2026)
+                r = subprocess.run([sys.executable, os.path.join(RAIZ, "nucleo", "panel_remoto.py")], cwd=RAIZ,
                                    capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300,
                                    creationflags=SIN_VENTANA, env=dict(os.environ, PYTHONIOENCODING="utf-8"))
                 lineas = [ln for ln in (r.stdout + r.stderr).splitlines() if ln.strip() and "k=" not in ln]

@@ -18,3 +18,13 @@ Spell the text exactly: "NINTENDO LO BORRÓ", "BORRADO" and "MARIO 64". No other
 ## 9-dic-2026: Flow la RECHAZÓ 4 veces («podría infringir nuestras políticas», 0 puntos cobrados)
 1-2) Nano Banana 2.1 con fondo + llave + artes oficiales de Big Boo y Mario (prompt de arriba y otro sin «Nintendo»); 3) solo dos capturas del juego; 4) Nano Banana 3, 16:9 1K, igual que 3. OJO: el proyecto nuevo arrancó en 1:1 (ponerlo en 16:9 ANTES del primer prompt).
 Provisional por código: `miniatura_provisional.py` → salida/miniatura.jpg. Reintentar Flow UNA vez el 10-dic antes de las 18:05 CDMX y cambiarla con `yt aplicar`; si vuelve a fallar, probar sin personajes (solo la casa embrujada + llave) o con miniaturas de i.ytimg.com como en oot_mitos_reales.
+
+## 9-dic-2026 (2.º intento, a pedido del usuario): 5.º rechazo
+Nano Banana 2.1, 16:9, ingrediente = miniatura de YouTube KVnhgyZN-wE (Yoshi y Mario en el tejado, captura limpia del juego): «podría infringir nuestras políticas» otra vez. El filtro de Flow ya no deja generar a los personajes de Nintendo (en oct-nov sí salían). NO se le da la vuelta quitando nombres para colar los personajes: es saltarse el filtro. Queda la PROVISIONAL por código (`miniatura_provisional.py`, ya aplicada en YouTube).
+
+## 9-dic-2026 (3.er intento, «genera una»): APROBADA por Flow SIN personajes → es la miniatura final
+Nano Banana 2.1 x2, 16:9, SIN ingredientes y sin personajes ni nombres de la saga (concepto distinto, no un disfraz):
+casa embrujada low-poly 1996, llave dorada pixelada borrándose, sello «BORRADO», puerta con cerradura vacía, «LO BORRARON» + píldora «1996».
+Pasó a la primera. Elegida la 1 (`miniatura_flow/flow_1.jpg`, texto más grande y más glitch) → `salida/miniatura.jpg` 1280x720,
+aplicada con `yt aplicar` (xglzQBhI0tI). La provisional PIL quedó en `salida/miniatura_provisional_pil.jpg`.
+Lección para Nintendo en Flow: el filtro tumba a los PERSONAJES; objetos/escenarios del juego sin personajes sí pasan.

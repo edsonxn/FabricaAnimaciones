@@ -1,9 +1,9 @@
-# Super Mario 64: 12 cosas que Nintendo ELIMINÓ — ESTADO
+﻿# Super Mario 64: 12 cosas que Nintendo ELIMINÓ — ESTADO
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: cronicas_gaming (ATRASADO 6 d el 9-dic) · hueco meta jue 10-dic 18:05 CDMX = 2026-12-11T00:05:00Z (o el primero libre tras el MASTER)
 - estilo: secuencia_yt + kit translúcido con la interfaz de Mario 64 (receta `videos/oot_mitos_reales/`) · voz Carlos Aguilar `8MeTTgXVwMEhRVfblXOj` · OST oficial de Mario 64 → doc: docs/estilo_secuencia_yt.md § Crónicas del gaming
 - etapa: ✅ SUBIDO privado y PROGRAMADO jue 10-dic 18:05 CDMX (2026-12-11T00:05Z) — https://youtu.be/xglzQBhI0tI (MASTER 10:12, −14 LUFS, verificar OK)
-- siguiente: miniatura de Flow (rechazó 4 veces el 9-dic; hoy va la PROVISIONAL de `miniatura_provisional.py`) → reintento UNO el 10-dic antes de las 18:05 y `yt aplicar` · medir a 7 días contra la hipótesis
+- siguiente: miniatura FINAL = Flow SIN personajes (llave «BORRADO» en la casa embrujada, `miniatura_flow/flow_1.jpg`, aplicada 9-dic 22:25; el filtro de Flow tumba personajes de Nintendo, no objetos) · medir a 7 días contra la hipótesis
 
 ## Por qué este video (9-dic, RGC §R45; ELEGIDO POR CLAUDE: el usuario salió y lo dejó a cargo, §R66)
 - Fórmula del 9-dic en `canales/formula/cronicas_gaming.md`: tema 1 ★. Nuestro «Lo que Nintendo ELIMINÓ del REMAKE» ×12,4 (formato) + Mario 64 ×1,5 (juego con público); fuera Snepy ×6,58/×4,53 (juego), Robe MITOS ×4,03 y Short Nachotaro «Nintendo BORRÓ esta estrella» ×3,5 (ángulo).

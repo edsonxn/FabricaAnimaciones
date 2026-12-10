@@ -197,7 +197,7 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   `fab.py nuevo <v> --titulo "…"` lo escribe al crear (sin él, avisa). Ojo: ver el MASTER en la tele lo deja abierto y
   `final` se niega a reemplazarlo (mensaje «El MASTER está abierto…»): salir del visor antes de rehacerlo.
 - **App del CELULAR (10-dic):** «Fábrica» (`com.puente.carrusel.cel`, `D:\PuenteTV\carrusel_cel`, APK
-  `D:\PuenteTV\CarruselCel.apk`, por Rayo o `fab.py cel instalar`): la misma página con `?movil=1` = tacto (deslizar ◀ ▶
+  `D:\PuenteTV\CarruselCel.apk`, por Rayo o `fab.py cel instalar`): **desde la v2 (10-dic, tarde) es NATIVA (Compose)**, porque la página dentro de una WebView se sentía lenta y con controles de tele: lee la misma API (`/api/v2/carrusel`, `?ver=videos|atlas|explorar`, `/voz`, `/config`, `/costo`); 4 pestañas (En vivo = carrusel que sigue al dedo con pestañas, ⏯ avance solo y 🔊 Profeta bajo pedido · Videos = buscador → carpetas → visor con zoom/video/voces y descarga · Atlas seguido · Ajustes compartidos con la tele); en horizontal riel lateral; si truena guarda el error y ofrece la versión web de antes (`WebActivity`, copia en `_web_v1/`). La v1 era la misma página con `?movil=1` = tacto (deslizar ◀ ▶
   giro, ▼ «Ir a…», ▲ ajustes, tocar = barra ☰ ⏯ 🔇 ⚙ ↩; explorador con toque y arrastre; visor: tocar pausa, deslizar
   cambia, bajar cierra), gira sola (10-dic: `fullUser`; parado el escenario pasa a 1080x1920 con `html.vert` y menos columnas por giro, explorador a 2), arranca CALLADA y no late (no silencia los avisos de la tele). Fuera de casa entra sola
   por `https://clicknbusiness.com.mx/carrusel/` (panel remoto: túnel ngrok + puerta; clave de `panel_remoto.json` metida en la

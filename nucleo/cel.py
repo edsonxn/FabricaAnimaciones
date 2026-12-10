@@ -91,6 +91,23 @@ def mdns():
     return out
 
 
+def puertos_abiertos(ip, desde=30000, hasta=50000):
+    """Puertos TCP abiertos de la IP (la depuración inalámbrica escucha en uno al azar de ~30000-50000). ~10 s."""
+    import concurrent.futures as cf
+    import socket
+
+    def prueba(p):
+        c = socket.socket(); c.settimeout(0.4)
+        try:
+            c.connect((ip, p)); return p
+        except OSError:
+            return None
+        finally:
+            c.close()
+    with cf.ThreadPoolExecutor(400) as ex:
+        return [p for p in ex.map(prueba, range(desde, hasta)) if p]
+
+
 def conectar(callado=False):
     """Serial del cel conectado, o None. Prueba: ya conectado → mDNS → última dirección → IP de Rayo con su último puerto."""
     ya = conectados()
@@ -114,6 +131,18 @@ def conectar(callado=False):
                 if not callado:
                     print(f"● conectado al cel: {serial}")
                 return serial
+    # 10-dic-2026: el POCO no siempre anuncia _adb-tls-connect por mDNS → se busca el puerto abierto en su IP
+    for ip in dict.fromkeys(x for x in (e.get("serial", "").split(":")[0], ip_rayo()) if x):
+        for puerto in puertos_abiertos(ip):
+            _, s = adb("connect", f"{ip}:{puerto}", tiempo=12)
+            if "connected" in s and "cannot" not in s:
+                time.sleep(1)
+                if conectados():
+                    serial = conectados()[0]
+                    guardar_estado(serial=serial, puerto=puerto, conectado=time.strftime("%Y-%m-%d %H:%M:%S"))
+                    if not callado:
+                        print(f"● conectado al cel: {serial} (puerto hallado buscando)")
+                    return serial
     if not callado:
         print("○ no encontré el cel. ¿Está en el wifi de la casa con «Depuración inalámbrica» encendida? "
               "(si nunca se vinculó: python fab.py cel vincular IP:PUERTO CODIGO; ver `python fab.py cel ayuda`)")
@@ -155,7 +184,7 @@ def espacio(serial):
     s, _ = diskstats(serial)
     tipos = [("Fotos", "Photos Size"), ("Videos", "Videos Size"), ("Audio", "Audio Size"), ("Descargas", "Downloads Size"),
              ("Apps (instaladas)", "App Size"), ("Datos de apps", "App Data Size"), ("Caché de apps", "App Cache Size"),
-             ("Sistema", "System Size"), ("Otros", "Other Size")]
+             ("Otros", "Other Size")]          # «System Size» de HyperOS sale mayor que el disco (528 GB en 512): no se enseña
     print("  por tipo:")
     for n, k in tipos:
         m = re.search(k + r": (\d+)", s)

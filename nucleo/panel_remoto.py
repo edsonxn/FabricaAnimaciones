@@ -56,7 +56,8 @@ ATAJOS = {"/m": "/v2/movil", "/movil": "/v2/movil", "/juego": "/v2/aldea", "/ald
 # sin clave: lo que el navegador pide sin cookie para instalar la app (manifest, iconos, service worker, three.js)
 PUBLICO = re.compile(r"^/v2/app/[A-Za-z0-9_.-]+\.(png|webmanifest|js|json)$")
 DOMINIO_EXTRAS = {"panel": "/m", "juego": "/juego", "vivo": "/v2/vivo",    # carpetas del dominio además de la principal -> ruta del túnel
-                  "envivo": "/envivo/movil", "maquina": "/maquina"}
+                  "envivo": "/envivo/movil", "maquina": "/maquina",
+                  "carrusel": "/v2/carrusel?movil=1"}           # 10-dic-2026: la app «Fábrica» del cel fuera de casa
 AMAYA = 8795                           # Estudio Amaya (nucleo/amaya/servidor.py): /amaya/… con la llave de Amaya o la de papá
 COOKIE_AMAYA = "fab_amaya"
 AMAYA_PUBLICO = {"/ping.png", "/manifest.webmanifest", "/icono-192.png", "/icono-512.png", "/sw.js"}

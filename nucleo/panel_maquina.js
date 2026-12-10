@@ -14,7 +14,7 @@ const REMOTO = !/^(127\.0\.0\.1|localhost|\[::1\])$/.test(location.hostname);   
 const TACTIL = matchMedia("(hover: none)").matches;
 const COL = {render: "#5b9dff", montaje: "#9d7bff", final: "#2fc78a", seleccion: "#ff6fae", voz: "#ff8a4c", idioma: "#3fc6e0",
   transcribir: "#30b8b0", ocr: "#e07bd0",tiempo: "#c9a93a", mezcla: "#e0a53a", verificar: "#6cc75a", miniatura: "#c77dff", comprimir: "#8299b3",
-  ia: "#ff4f7e", ffmpeg: "#7b88d8", render3d: "#22c49a", reescalar: "#b083ff", descarga: "#3fa9ff", subida: "#ff5f5f", otro: "#8e94bd", claude: "#d97757"};
+  ia: "#ff4f7e", ffmpeg: "#7b88d8", render3d: "#22c49a", reescalar: "#b083ff", descarga: "#3fa9ff", consulta: "#6fc3ff", subida: "#ff5f5f", otro: "#8e94bd", claude: "#d97757"};
 const col = t => COL[t] || COL.otro;
 const REC = {gpu: "GPU", cpu: "CPU", red: "Red", claude: "Claude"};
 const M = {d: null, serie: [], ultT: 0, hist: null, uso: [], histT: 0, vis: false, off: 0, val: {cpu: 0, gpu: 0, ram: 0, vram: 0},
@@ -616,12 +616,6 @@ vista.innerHTML = `<div class="mq">
       <div><div class="mq-mini-t"><span>Red</span></div><div class="mq-red" id="mq-red"></div></div>
     </div>
   </section>
-  <section class="caja mq-cl" style="margin-bottom:var(--mq-gap)"><h3>🤖 Sesiones de Claude <span class="n" id="mq-ncl">0</span>
-    <span class="m" id="mq-cl-res" style="text-transform:none;letter-spacing:0;font-weight:400"></span>
-    <span class="mq-cl-herr"><button data-cll="1" title="Ocultar del panel las sesiones sin nada pendiente tuyo (no trabajan, no te preguntan nada, no tienen pasos a medias ni trabajos lanzados). NO las cierra; si una se mueve, vuelve a salir sola">🧹 Limpiar</button><button data-clv="1" hidden title="Ver también las ocultas (atenuadas), para mostrarlas otra vez"></button></span>
-    <span class="mq-cl-modo" title="Detalladas: lo último que dijo, pensó y le pediste a cada sesión, su plan y lo que hace (clic en una tarjeta = ver todo) · Visual: un resumen sencillo de cada una, hecho por Claude cuando oprimes el botón"><button data-clm="compacta">Compactas</button><button data-clm="detallada">Detalladas</button><button data-clm="visual">✨ Visual</button></span></h3>
-    <div class="mq-cl-lista" id="mq-cl"></div><div class="mq-cl-quietas" id="mq-cl-q"></div><div class="mq-cl-vis" id="mq-cl-vis" hidden></div>
-    <div class="mq-nota">Cada sesión es un <b>claude.exe</b>: su CPU y RAM son las de sus procesos (bash, PowerShell, servidores). Lo que lanzó a la fábrica sale en «Lanzó» y se cuenta en «Trabajando ahora». <b>Contexto</b> = lo que la sesión carga en cada respuesta (más grande = más lenta y gasta más); <b>escribió</b> = tokens de salida del turno.</div></section>
   <section class="mq-rep">
     <div class="caja"><h3>¿Quién usa la CPU?</h3><div class="mq-barra" id="mq-rep-cpu"></div><div class="mq-ley" id="mq-ley-cpu"></div></div>
     <div class="caja"><h3>¿Quién usa la GPU?</h3><div class="mq-barra" id="mq-rep-gpu"></div><div class="mq-ley" id="mq-ley-gpu"></div></div>
@@ -631,6 +625,12 @@ vista.innerHTML = `<div class="mq">
     <section class="caja"><h3>En cola <span class="n" id="mq-nc">0</span></h3><div id="mq-fin"></div><div class="mq-lista mq-cinta" id="mq-cola"></div>
       <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan en cada lectura: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
   </div>
+  <section class="caja mq-cl" style="margin-bottom:var(--mq-gap)"><h3>🤖 Sesiones de Claude <span class="n" id="mq-ncl">0</span>
+    <span class="m" id="mq-cl-res" style="text-transform:none;letter-spacing:0;font-weight:400"></span>
+    <span class="mq-cl-herr"><button data-cll="1" title="Ocultar del panel las sesiones sin nada pendiente tuyo (no trabajan, no te preguntan nada, no tienen pasos a medias ni trabajos lanzados). NO las cierra; si una se mueve, vuelve a salir sola">🧹 Limpiar</button><button data-clt="1" title="Ocultar TODAS las sesiones que no están trabajando en este momento (aunque te esperen o tengan algo a medias). NO las cierra: en cuanto una vuelve a trabajar o escribe algo, sale sola otra vez">🧽 Limpiar todas</button><button data-clv="1" hidden title="Ver también las ocultas (atenuadas), para mostrarlas otra vez"></button></span>
+    <span class="mq-cl-modo" title="Detalladas: lo último que dijo, pensó y le pediste a cada sesión, su plan y lo que hace (clic en una tarjeta = ver todo) · Visual: un resumen sencillo de cada una, hecho por Claude cuando oprimes el botón"><button data-clm="compacta">Compactas</button><button data-clm="detallada">Detalladas</button><button data-clm="visual">✨ Visual</button></span></h3>
+    <div class="mq-cl-lista" id="mq-cl"></div><div class="mq-cl-quietas" id="mq-cl-q"></div><div class="mq-cl-vis" id="mq-cl-vis" hidden></div>
+    <div class="mq-nota">Cada sesión es un <b>claude.exe</b>: su CPU y RAM son las de sus procesos (bash, PowerShell, servidores). Lo que lanzó a la fábrica sale en «Lanzó» y se cuenta en «Trabajando ahora». <b>Contexto</b> = lo que la sesión carga en cada respuesta (más grande = más lenta y gasta más); <b>escribió</b> = tokens de salida del turno.</div></section>
   <section class="caja mq-tl" style="margin-bottom:var(--mq-gap)"><h3>Línea del tiempo <span class="m" style="text-transform:none;letter-spacing:0;font-weight:400">lo que corrió, lo que corre y lo que viene</span>
     <span class="zoom">${[1, 3, 8, 24].map(h => `<button data-mq-span="${h}" class="${h === M.span ? "on" : ""}">${h} h</button>`).join("")}</span></h3>
     <div class="mq-gantt" id="mq-gantt"></div></section>
@@ -1037,6 +1037,9 @@ function sesiones(d) {
   const nl = limpiables().length, bl = vista.querySelector("[data-cll]"), bv = vista.querySelector("[data-clv]");
   set(bl, null, nl ? `🧹 Limpiar ${nl}` : "🧹 Limpiar");
   bl.disabled = !nl;
+  const nt = todasQuietas().length, bt = vista.querySelector("[data-clt]");
+  set(bt, null, nt ? `🧽 Limpiar todas (${nt})` : "🧽 Limpiar todas");
+  bt.disabled = !nt;
   bv.hidden = !nOc;
   bv.classList.toggle("on", !!M.verOc);
   set(bv, null, M.verOc ? `🙈 Esconder ${nOc} ocultas` : `👁 ${nOc} oculta${nOc > 1 ? "s" : ""}`);
@@ -1151,6 +1154,14 @@ async function ocultarSes(ids, accion) {
 function limpiar() {
   const ls = limpiables();
   if (!ls.length) { aviso("No hay qué limpiar: las que se ven trabajan, te esperan o tienen algo a medias"); return; }
+  ocultarSes(ls.map(s => s.id), "ocultar");
+}
+// «🧽 Limpiar todas» (10-dic-2026, pedido del usuario): esconde todas las que no trabajan ahora; las activas se quedan y
+// las escondidas vuelven solas en cuanto trabajan o escriben algo (maquina._ocultas_aplicar)
+const todasQuietas = () => (M.d && M.d.claude || []).filter(s => !s.oculta && !busyDe(s));
+function limpiarTodas() {
+  const ls = todasQuietas();
+  if (!ls.length) { aviso("Todas las que se ven están trabajando: no hay qué esconder"); return; }
   ocultarSes(ls.map(s => s.id), "ocultar");
 }
 
@@ -1522,7 +1533,7 @@ function gantt() {
   const fin = Math.max(t + Math.max(900, span * 0.18), Math.min((d.fin_todo || 0) + 300, t + span));
   const t0 = t - span, t1 = fin, X = x => (x - t0) / (t1 - t0) * 100;
   const items = [];
-  const lane = (tipo, gpu, rec) => tipo === "claude" ? "claude" : rec === "red" || tipo === "subida" || tipo === "descarga" ? "red" : (rec === "gpu" || gpu >= 12 || ["voz", "seleccion", "idioma", "transcribir", "render3d", "reescalar", "ia"].includes(tipo) ? "gpu" : "cpu");
+  const lane = (tipo, gpu, rec) => tipo === "claude" ? "claude" : rec === "red" || tipo === "subida" || tipo === "descarga" || tipo === "consulta" ? "red" : (rec === "gpu" || gpu >= 12 || ["voz", "seleccion", "idioma", "transcribir", "render3d", "reescalar", "ia"].includes(tipo) ? "gpu" : "cpu");
   for (const r of (M.hist && M.hist.lista) || []) if (r.fin >= t0) items.push(r.tipo === "claude" ?
     // Claude leyendo y escribiendo (4-dic): un bloque por racha de respuestas de una sesión; «pensó» = solo tiempo de modelo
     {k: `h${r.ini}${r.tipo}${r.ses || ""}`, a: r.ini, b: r.fin, l: "claude", tipo: "claude", cls: "", v: r.sub || "", ico: "🤖", et: r.sub || "Claude", dur: r.dur,
@@ -1536,7 +1547,7 @@ function gantt() {
     txt: `🤖 ${s.nombre}`});
   for (const j of d.trabajos || []) items.push({k: `j${j.id}`, a: j.ini, b: Math.max(t, j.eta_fin || (t + 60)), l: lane(j.tipo, j.gpu, j.recurso), tipo: j.tipo, cls: "vivo",
     tip: `<b>${j.icono} ${esc(j.etiqueta)}</b>${j.video ? "<br>" + esc(j.video) : ""}<br><span class="m">desde ${hhmm(j.ini)} · lleva</span> <b>${reloj(t - j.ini)}</b>${j.eta_fin ? `<br><span class="m">termina ≈</span> <b>${hhmm(j.eta_fin)}</b>` : ""}`, txt: `${j.icono} ${j.etiqueta}${j.video ? " · " + j.video : ""}`});
-  for (const c of d.cola || []) items.push({k: `q${c.id}`, a: c.ini, b: c.fin, l: c.gpu ? "gpu" : (c.tipo === "subida" || c.tipo === "descarga" ? "red" : "cpu"), tipo: c.tipo, cls: "prev",
+  for (const c of d.cola || []) items.push({k: `q${c.id}`, a: c.ini, b: c.fin, l: c.gpu ? "gpu" : (c.tipo === "subida" || c.tipo === "descarga" || c.tipo === "consulta" ? "red" : "cpu"), tipo: c.tipo, cls: "prev",
     tip: `<b>${c.icono} ${esc(c.etiqueta)}</b> <span class="m">(en cola)</span>${c.video ? "<br>" + esc(c.video) : ""}<br><span class="m">≈ ${hhmm(c.ini)} – ${hhmm(c.fin)} · dura ≈</span> <b>${corto(c.dur)}</b>`, txt: `${c.icono} ${c.etiqueta}`});
   // lo ya terminado del mismo tipo y video, seguido (descargas, ffmpeg cortos…), va en UN bloque «×N»: si no, el carril se abre en decenas de filas
   const GAP = Math.max(120, span * 0.012), abiertos = new Map(), fusion = [];
@@ -1863,6 +1874,7 @@ vista.addEventListener("click", e => {
     return;
   }
   if (e.target.closest("[data-cll]")) { limpiar(); return; }
+  if (e.target.closest("[data-clt]")) { limpiarTodas(); return; }
   if (e.target.closest("[data-clv]")) { M.verOc = !M.verOc; if (M.d) sesiones(M.d); return; }
   const ocb = e.target.closest("[data-oc]");
   if (ocb) { const el = ocb.closest("[data-k]"); if (el) ocultarSes([el.dataset.k], ocb.dataset.oc === "m" ? "mostrar" : "ocultar"); return; }

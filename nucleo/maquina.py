@@ -65,7 +65,9 @@ CL_COLA_INICIAL = 6 * 2 ** 20          # la primera vez, del historial solo los 
 # (clave, etiqueta, icono, regex). Se busca primero en los HIJOS del trabajo (así `fab.py <v> todo` cambia de tipo
 # según la etapa que corre) y luego en el proceso raíz. El orden importa.
 TIPOS = (
-    ("subida", "Subida a YouTube", "📤", r"fab\.py\s+yt\s+(subir|aplicar|publicar)|\bupload"),
+    # 10-dic-2026: `yt-dlp --print …%(upload_date)s` salía como «Subida a YouTube»: las consultas sin bajar nada van aparte
+    ("consulta", "Consulta a YouTube (sin bajar)", "🔎", r"yt[-_]dlp\S*\s.*(--skip-download|--simulate|\s-s\s|ytsearch\d*:|--print\b|--dump-json|\s-j\s|--get-)"),
+    ("subida", "Subida a YouTube", "📤", r"fab\.py\s+yt\s+(subir|aplicar|publicar)|\bupload(?!_date)"),
     ("descarga", "Descarga de clips", "📥", r"yt[-_]dlp|fab\.py\s+\S+\s+(bajar|medios|fuentes|ingesta|busquedas)\b|descarg"),
     ("render3d", "Render 3D del Kit Atlas", "🗺️", r"atlas3d[\\/]+render|render3d|tactica3d|mesa3d|blender"),
     ("reescalar", "Reescalado (ESRGAN)", "🔍", r"reescalar|esrgan|upscal"),
@@ -103,19 +105,19 @@ SERVICIOS = [(re.compile(rx, re.I), n) for rx, n in (
     (r"monitor_server", "Monitor (CNB)"),
     (r"PuenteTV|tablero[\\/]+servidor", "Puente TV"),
     (r"puente_edson", "Puente (CNB)"),
-    (r"baileys|WhatsappBot", "Bot de WhatsApp"),
+    (r"baileys|WhatsappBot|wa_bridge|espejo_edson", "Bot de WhatsApp"),   # espejo_edson.js (10-dic): vive siempre, no es «trabajo»
     (r"amaya", "Estudio Amaya"),
     (r"\bmcp\b|modelcontextprotocol|server\.js|server\.mjs", "Servidor MCP"),
     (r"esperar_|vigia_wf|scratchpad|[\\/]Temp[\\/]", "Ayudante de una sesión de Claude"),
 )]
 # Lo que se usa mientras no hay historial (segundos, «a ojo»); en cuanto algo se mide una vez, manda lo medido.
-DEFECTO = dict(subida=300, descarga=180, render3d=600, reescalar=600, seleccion=600, voz=900, idioma=180, transcribir=240, ocr=300,
+DEFECTO = dict(consulta=15, subida=300, descarga=180, render3d=600, reescalar=600, seleccion=600, voz=900, idioma=180, transcribir=240, ocr=300,
                tiempo=60, final=600, montaje=1200, render=2400, mezcla=180, verificar=120, miniatura=120, comprimir=600,
                ia=600, ffmpeg=120, otro=300)
 POR_DURACION = {"render", "montaje", "final", "voz", "seleccion", "idioma", "transcribir", "mezcla", "verificar", "comprimir"}
 GPU_TIPOS = {"voz", "seleccion", "idioma", "transcribir", "render3d", "reescalar", "ia"}
-RED_TIPOS = {"subida", "descarga"}
-AGRUPAR = {"descarga", "ffmpeg", "otro", "comprimir", "subida", "miniatura"}    # muchos iguales a la vez: una sola tarjeta «×N»
+RED_TIPOS = {"subida", "descarga", "consulta"}
+AGRUPAR = {"consulta", "descarga", "ffmpeg", "otro", "comprimir", "subida", "miniatura"}    # muchos iguales a la vez: una sola tarjeta «×N»
 _PARCIAL = re.compile(r"--(tramo|hasta|rehacer|solo|desde)\s+(\S+)", re.I)
 
 

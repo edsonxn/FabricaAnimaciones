@@ -1,6 +1,328 @@
 # Fórmula de Crónicas del gaming (Nintendo/retro, SECUENCIA YT) — qué funciona y por qué
 _Documento vivo (procedimiento: `docs/que_funciona.md`; REGLA DE ORO de investigación: RGC §R45). La fórmula VIGENTE es la del
-26-nov-2026 (justo abajo); lo de más abajo es el histórico, en orden de fecha._
+9-dic-2026 (justo abajo); la del 8-dic, la del 26-nov y lo de más abajo es el histórico, en orden de fecha._
+
+## FÓRMULA VIGENTE — 10-dic-2026: EL CANAL SE ENFOCA EN ZELDA / OCARINA, VIDEOS DE ~10 MIN (decisión del usuario; RGC §R45)
+**Por qué (diagnóstico del mismo día, `cronicas_gaming_diagnostico_10dic.md`):** YouTube casi no reparte el canal: 39,1 mil
+impresiones en 28 días con CTR 1,7 % y 30,7 % visto, contra 373-740 mil, 4,4-6,5 % y 44-49 % de Expediente 141, Radio Yermo y
+Tamriel. Los 818 suscriptores vienen de Shorts-meme de 2025 (146 de 164 videos privados) y el canal salta de juego en juego (Banjo,
+Spyro, Pokémon, Mario, N64, Sonic.exe), así que YouTube no sabe a quién enseñarlo. Lo ÚNICO que despegó es Ocarina: ELIMINÓ del
+REMAKE ×12,4 (1 947, 42 % visto) y 12 MITOS ×8,0 (1 256, 45 %), los dos de ~10 min. Los canales que ganan son de UN juego o saga.
+Fuentes: Studio (alcance 28 d de 4 canales, 10-dic 13:10) · `ideas cronicas_gaming --actualizar` del 10-dic 19:30 UTC con
+**búsquedas nuevas de Zelda** (13; las 14 de Nintendo/retro quedan en git) · `yt comentarios` 10 días (0 nuevos).
+
+**El mundo abierto en Zelda (60 días; `canales/metricas/ideas/cronicas_gaming.md`):**
+- **El remake de Ocarina manda el nicho.** Largos: Nintendúo «25 Secretos INCREÍBLES… Remake» ×5,22 (477 k) · Nachotaro «el REMAKE de
+  Zelda te CASTIGA por saber demasiado» ×5,75 · Eme X «Completé al 100 % Ocarina… Mira Esto Antes» ×3,19 · A Dan in Time (EN)
+  «Remake Easter Eggs and Secrets» ×42,28 · Andy Cormier (EN) «Ocarina Myths DEBUNKED in OoT Remake» ×2,38.
+- **Shorts de Ocarina = millones:** Nintendúo ×5,39 (2,8 M) y ×4,88 (2,6 M) · Eme X «El PALO es el Mejor Arma» ×6,16 (1,27 M), «El
+  Cofre IMPOSIBLE» ×5,52 (1,14 M), «Este Truco HUMILLA a los Redead» ×4,46 · Andy Cormier, serie «Myth #N» ×33,3 / ×13,6 / ×4,6-4,7.
+  Es justo la audiencia que le falta al canal: Shorts del MISMO tema que los largos (no memes).
+- **Otros Zelda:** Wind Waker largo (TheSaveFiles, EN, ×4,08 / ×3,02) · A Link to the Past en Short (Daxnek, 35 subs, ×8,73) ·
+  lore largo de Ocarina (Central N «UNA HORA DE LORE» ×2,88). Mario 64 sigue fuerte fuera, pero con retos/mods/creepypasta: no es lo nuestro.
+- Candidatos a `competidores` (no aplicado): Andy Cormier (EN, mitos del remake), A Dan in Time (EN), KnightPohtaytoe (EN, Shorts).
+
+**Lo nuestro en Zelda (para no repetir, §R28):** `zelda_oot` (historia + 12 secretos, ×0,3), `majora_mask` (×2,0; puntos: Termina,
+canciones fuera del menú, Ben Drowned, micrófono, etapas del duelo…), `oot_remake_cambios` (15 cambios), `oot_remake_eliminado`
+(12: cuadros de Mario, Master Quest, glitches, granja del puente, búho…), `oot_remake_anadido` (12), `oot_mitos_reales` (12: pez,
+gallinas, Epona de niño, Ura Zelda, Trifuerza, rezo del Templo del Fuego…). Cada lista nueva se cruza punto por punto con estas.
+
+**La fórmula (lo que se hace a partir de hoy):**
+1. **Tema: SOLO Zelda.** Ocarina (original y remake) es el centro, uno de cada dos videos; el otro, otro Zelda con el MISMO ángulo
+   para ensanchar sin salirse (Majora, Wind Waker, A Link to the Past). Nada de Mario, Banjo, Pokémon ni Spyro en este canal.
+2. **Ángulo: VEREDICTO** con sello en cada punto (ELIMINÓ / BORRÓ / era REAL / FALSO). Nunca «su historia y…» (×0,3-0,5, pierden
+   > 73 % al 10 %).
+3. **Duración: 10-12 min, 10-12 puntos.** Nada de 24 min (en este canal se quedaron en 71-530 vistas).
+4. **Título:** 40-55 car., juego + número al inicio, 1-2 palabras en MAYÚSCULAS (`yt subir` lo revisa).
+5. **Miniatura (CTR 1,7 % = lo primero que se arregla):** UN protagonista u objeto grande + 2-3 palabras. **Flow ya no genera personajes
+   de Nintendo** (6 rechazos el 9-dic): fondo, objetos y texto en Flow (Nano Banana) + el arte oficial o una captura del juego pegada
+   por código (`mario64_eliminado/miniatura_flow/con_mario.py`). Prueba A/B de miniatura en Studio cuando él la apruebe.
+6. **Un Short por largo, del mismo tema** (P2, nunca hecho): el punto más fuerte del largo en ≤ 60 s, estilo «El Cofre IMPOSIBLE» /
+   «Myth #N», publicado 1-2 días después y enlazado al largo («Vídeo relacionado»). Es lo que rehace la audiencia con gente de Zelda.
+7. **Ritmo:** ciclo de 3 días a las 10:00 CDMX (prueba de hora del 9-dic); un video en producción siempre.
+8. **Cambios del canal que NO se aplican sin su OK:** descripción y palabras clave centradas en Zelda, banner, prueba A/B de
+   miniaturas, competidores nuevos en el json.
+
+**Los siguientes temas (orden de producción; cada uno con su candado de 10-12 puntos limpios: fuente, «¿lo sabía el jugador
+normal?» §R46 y cruce con la lista §R28 de arriba; si no salen limpios, baja a 8-10 o pasa al siguiente):**
+| # | Hueco | Título (car.) | Ref. nuestra | Ref. de fuera | Riesgo |
+|---|---|---|---|---|---|
+| 1 ★ | dom 13-dic 10:00 | **Ocarina of Time: 12 cosas que Nintendo BORRÓ** (44) — la beta de N64 (Space World 97, prototipos, datos sin usar, entrevistas); sello BORRADO / SOBREVIVIÓ / VOLVIÓ EN EL REMAKE | ELIMINÓ del remake ×12,4 (mismo ángulo, otra versión del juego) | Nintendúo 25 secretos ×5,22; Mario 64 ELIMINÓ de hoy = prueba del formato fuera de Zelda | Ura Zelda y el 64DD ya salieron (mitos #7, zelda_oot #4): fuera |
+| 2 | mié 16-dic | **12 MITOS del remake de Ocarina que son REALES** (45) — lo que se dice del remake, comprobado en el juego | 12 MITOS ×8,0 (45 % visto) | Andy Cormier «Myths DEBUNKED in OoT Remake» ×2,38 + Shorts «Myth #N» ×33; Nachotaro «te CASTIGA» ×5,75 | que el mito sea del remake y no del original (los del original ya se usaron) |
+| 3 | sáb 19-dic | **Majora's Mask: 12 cosas que Nintendo ELIMINÓ** (44) — beta de Majora («Zelda Gaiden»), datos sin usar | ELIMINÓ ×12,4 + Majora ×2,0 | lo eliminado de Zelda casi no está hecho en español largo | `majora_mask` ya contó Ben Drowned y el micrófono: fuera |
+| 4 | mar 22-dic | **¿Qué pasó con NAVI? Lo que Ocarina NUNCA contó** (46) — veredicto con fuentes (juego, Hyrule Historia, entrevistas) | Navi = búsqueda n.º 1 del canal sin video (49 en 90 d) | lore de Ocarina largo: Central N ×2,88 | sin teorías inventadas: solo lo que dicen las fuentes |
+| 5 | vie 25-dic | **Wind Waker: las MAZMORRAS que Nintendo ELIMINÓ** (46) | ELIMINÓ ×12,4 | TheSaveFiles Wind Waker ×4,08 / ×3,02 (EN) | 25-dic = Navidad: si los datos de los 4 primeros lo piden, se mueve |
+| 6 | lun 28-dic | **A Link to the Past: 12 secretos que IGNORASTE** (45) | N64 30 SECRETOS ×2,3 (formato lista) | Daxnek Short ALttP ×8,73; SNES secretos ×7,5-15,7 (Marvelous, EN) | «secretos» de verdad (§R46), no trucos de revista |
+Shorts: tras cada largo, su punto más fuerte (n.º 1 de la lista) en ≤ 60 s.
+
+**Cómo se mide (corte el 23-dic, tras los 4 primeros Zelda; Studio → alcance 28 días):** CTR del canal ≥ 3 % (hoy 1,7), % visto
+≥ 40 (hoy 30,7), impresiones a 7 días por video ≥ 2× las del 12 MITOS (sacar el dato de Studio el 11-dic) y ≥ 1 Short con ×3 sobre
+la mediana. Si no se cumple: prueba A/B de miniaturas obligatoria y valorar con él separar Zelda en un canal limpio sin la audiencia
+de Shorts-meme. La hipótesis de `mario64_eliminado` (≥ 471 vistas y ≥ 40 % visto a 7 días) se mide el 17-dic y es el último
+no-Zelda.
+
+## Evitar (10-dic-2026)
+- Cualquier juego que no sea Zelda en este canal (Mario 64 de hoy es el último).
+- Videos de 20+ min y el formato «su historia y N secretos».
+- Repetir puntos de los 6 Zelda ya hechos (lista de arriba), sobre todo Ura Zelda, cuadros de Mario, Master Quest y la granja del puente.
+- Pedirle a Flow personajes de Nintendo o disfrazarlos para colarlos: fondo/objeto en Flow + arte oficial por código.
+- Shorts de memes o de otros temas: solo Zelda, para no repetir la audiencia equivocada.
+
+## FÓRMULA ANTERIOR — investigación del 2026-12-09 (RGC §R45; corregida el mismo día tras revisión)
+Fuentes: `yt metricas cronicas_gaming 90` (`canales/metricas/cronicas_gaming_2026-12-09.json`, 9-dic 17:08), `ideas cronicas_gaming` del
+mismo día (`canales/metricas/ideas/cronicas_gaming.md` + `.json`, 9-dic 04:58 UTC; no se repitió `--actualizar`) + 8 búsquedas extra de
+solo lectura (Pokémon, GameCube, PS1, Game Boy, contenido cortado; 3 en inglés) **que NO se guardaron en disco** (lo que sale solo de ahí
+va marcado «sin archivo») + comprobaciones con `yt-dlp` del 9-dic (marcadas «yt-dlp 9-dic») + `yt comentarios` (21 días). Nexlev y vidIQ
+apagados: sin cifras de ahí. Sin impresiones ni CTR de miniatura (ninguna herramienta los da). Noticias: no aplica (canal retro, fuera de §R49).
+
+**Lo nuestro (818 subs; 90 días: 7 022 vistas, 267 s de media, 33,6 % visto; +10 subs netos; 17 largos > 7 días, mediana 157):**
+| video | × mediana | vistas | vistas/día | % visto | min | título (car.) | lectura |
+|---|---:|---:|---:|---:|---:|---|---|
+| Lo que Nintendo ELIMINÓ del REMAKE de Ocarina | **×12,4** | 1 947 | 64,9 | 42 | 9,8 | 53 | veredicto + Zelda + corto; retención casi plana (54 % al 10 %, 53 % al 20 %, 38 % al 90 %) |
+| 12 MITOS de Ocarina of Time que eran REALES | **×8,0** | 1 256 | 157 de media en 8 días (casi todo al principio) | **45** | 10,9 | 43 | mejor arranque de los videos con vistas (65 % al 10 %; solo OoT «su historia» lo supera, 68 %, con 52 vistas) |
+| Los 50 SECRETOS de Banjo-Tooie QUE IGNORASTE | ×3,3 | 528 | 48 | 37 | 24,8 | 44 | número grande al inicio, juego con público fiel |
+| Los 30 SECRETOS de la Nintendo 64 QUE IGNORASTE | ×2,3 | 354 | 25 | 31 | 24,3 | 47 | varios juegos de una consola: aguanta |
+| Majora / OoT REMAKE 15 CAMBIOS | ×2,0 / ×1,9 | 308 / 293 | 8 | 39-40 | 12-15 | 64 / 70 | Zelda sostiene aun con título largo |
+| AÑADIÓ en SECRETO al REMAKE | ×0,9 | 144 | 5,5 | 33 | 10,4 | 62 | «añadió» no vende |
+| Mario 64 / Pokémon / Spyro 2 «su historia y N secretos» | ×1,5 / ×0,5 / ×0,5 | 240 / 84 / 71 | 3,5-8,6 | **16 / 18 / 16** | 15-25 | 52-64 | pierden > 73 % al 10 %: el gancho no cumple la miniatura |
+| Rare / 10 Jiggies / Zelda OoT historia | ×0,6 / ×0,4 / ×0,3 | 93 / 62 / 52 | 1-3 | 31-47 | 11-18 | 37-66 | estudio, ranking de un juego, «su historia» |
+- **Ritmo de ahora (dos fotos, 8-dic 22:57 → 9-dic 17:08, ~18 h):** 12 MITOS +2 (1 254 → 1 256) y ELIMINÓ +0 (1 947): plano en TODO el
+  canal, no solo en un video (¿retraso de la API?). Volver a medir el 10-dic antes de concluir; las 157/día NO son el ritmo actual.
+- **Duración:** 10-12 min = mediana 293 vistas y 33-45 % visto (los dos ganadores 42-45 %); 15-18 min = 52-308 (mediana ≈ 88);
+  21-25 min = mediana ≈ 199 (71-528) y 16-37 %.
+- **Tráfico:** Inicio/feed 70,8 % (4 975 vistas; la API lo llama `SUBSCRIBER`), búsqueda 17,2 %, sugeridos 7,1 % (≈ 3,5× más minutos por
+  vista que Inicio, comparación relativa). **96 % de las vistas son de NO suscritos** (6 737 frente a 285). Manda el EMPAQUE en Inicio.
+- **Público:** hombres 25-34 62,9 % y 35-44 26,2 %; celular 4 179, PC 2 454, TV 320; México 1 687 (44 % visto), España 252, Chile 171, Colombia 108.
+- **Búsquedas sin video público:** Navi 49 (n.º 1 desde el 26-nov), «saria» 15, «suigi» 8. «doom en prueba de embarazo» 17 = Doom en el
+  chip de una prueba de embarazo: nada de Nintendo; como mucho idea de Short de curiosidad de hardware, no respaldo de un largo.
+- **Títulos:** los 4 mejores miden 43-53 car. con 1-2 palabras en MAYÚSCULAS; los 5 que pasan de 60 (Pokémon 64 car., AÑADIÓ 62,
+  15 CAMBIOS 70, Majora 64, OoT historia 66) están en ×0,3-2,0.
+- **Miniaturas (pista, sin CTR):** las dos ganadoras parecen captura del juego con UN protagonista; los perdedores son collages de renders
+  (excepción: 50 SECRETOS, collage y ×3,3).
+- **Ritmo de publicación:** último largo el 1-dic; 8 días sin publicar con ciclo de 3 y **ningún video del canal en producción.**
+
+**Registro de hipótesis:** 8-dic «Mario 64 ELIMINÓ ≥ ×3 (≥ 470 a 7 días) y ≥ 40 % visto» → **sin probar (el video no existe)**, sigue
+abierta. 6-nov P2 (un Short por largo) → pendiente: 0 Shorts desde el 13-oct. 6-nov P5 (republicar el lore viejo de Zelda: Navi, Saria)
+→ pendiente del visto bueno del usuario; seguimos perdiendo 64 búsquedas de Navi + Saria en 90 días. P1, P3 y 12 MITOS ya confirmadas.
+
+**El mundo abierto (60 días; × sobre la mediana de cada canal; vistas/día copiadas de `ideas/cronicas_gaming.md`):**
+| × | vistas | vistas/día | min | canal (subs) | video | enlace |
+|---:|---:|---:|---:|---|---|---|
+| ×15,67 | 141 299 | 4 858 | 19,5 | Marvelous Gamers (57,9 k) **EN** | 12 SNES Games With Secret Levels | https://youtu.be/e-d-ZMpMldw |
+| ×13,02 | 117 383 | 2 848 | 17,9 | Marvelous Gamers **EN** | 12 SNES Games With Secret Endings | https://youtu.be/hKP_Ey2uWjc |
+| ×9,83 | 88 608 | 3 834 | 20,5 | Marvelous Gamers **EN** | 12 SNES Secrets That Sound Fake | https://youtu.be/W89Lwqiq3f8 |
+| ×7,51 | 67 766 | ~2 030 (del `.json`, a la hora del informe) | 16,9 | Marvelous Gamers **EN** | 12 NES Games With Secret Bosses | https://youtu.be/mh0la4SXFc8 |
+| ×6,58 | 252 097 | 6 402 | 20,1 | Snepy (405 k) | SOBREVIVÍ a un APOCALIPSIS ZOMBIE en MARIO 64 (reto/mod) | https://youtu.be/_PoFdTm5qoc |
+| ×5,79 | 471 303 | 18 661 | 18,6 | Nintendúo (3,31 M) | 25 secretos Zelda OoT Remake | https://youtu.be/6BgDYnLX9L4 |
+| ×5,57 | 162 878 | 19 830 | 19,4 | Nachotaro (127 k) | el REMAKE de Zelda te CASTIGA | https://youtu.be/Wv6awAHHp0E |
+| ×4,53 | 173 722 | 14 079 | 29,8 | Snepy | MARIO 64 pero es un SHOOTER (mod) | https://youtu.be/fKm1ZJ5MbAM |
+| ×4,2 | 160 774 | 16 237 | 8,2 | Snepy | EL NUEVO TRUCO de MARIO 64 te CONVIERTE EN LUIGI (truco) | https://youtu.be/ouHKzEaN1Wc |
+| ×4,03 | 823 845 | 21 076 | 35,1 | Robe (228 k) | DESMENTÍ los MITOS más PERTURBADORES de MARIO 64 que son Reales (creepypasta) | https://youtu.be/-AKH-UTsMe4 |
+| ×2,68 | 68 036 | 6 239 | 19,4 | Jump Of Time (212 k) | 30 secretos Super Mario Kart | https://youtu.be/PVFfSZdEv4c |
+| ×2,64 | 539 932 | 21 539 | 25,4 | Robe | DESMENTÍ los MITOS más ESCALOFRIANTES de MARIO 64 que son Reales (creepypasta) | https://youtu.be/IhW_x73uE8k |
+| ×1,81 | 370 357 | 86 186 | 26,3 | Robe | MARIO 64 pero cada ESTRELLA hace a Mario más FUERTE (reto/mod) | https://youtu.be/1Fs7XXjI1W0 |
+- **Fuera de la ventana de 60 días, pero existen (yt-dlp 9-dic):** Jump Of Time «30 Secretos y Curiosidades ALUCINANTES de Nintendo
+  GameCube» (https://youtu.be/dd-PUIKywiw; 19-abr-2025, 134 393 vistas, 21,5 min; ≈ ×5 sobre su mediana deducida de 68 036/×2,68 ≈ 25 k,
+  pero son vistas de 20 meses: no se compara con los × de 60 días); La Caverna del Gamer «10 CURIOSIDADES sobre NINTENDO GAMECUBE que
+  DEBES SABER» (https://youtu.be/aCFT-1FnCSc; 201 547 vistas, 11,2 min) y «10 JOYAS OCULTAS de GAMECUBE» (62 919; juegos recomendados, no
+  secretos); OCN «Secretos del Nintendo GameCube (20 Aniversario)» (2021; citado en la revisión, sin medir). Robe «DESMENTÍ 64 MITOS de MARIO 64»
+  (https://youtu.be/aCDqcEF0nNg; 1 405 631 vistas, 34 min); Infinite Bits «Todo lo espeluznante que Nintendo eliminó en los juegos de
+  Mario» (https://youtu.be/-Mda_H1DSVQ; 1 522 739 vistas, 14,6 min; Mario en general, doblado al español). **Lost Pixels ES** (3 subs)
+  publicó HOY «15 Juegos de SNES con Niveles SECRETOS que Casi Nadie Encontró» (https://youtu.be/zjiOKHhmWZg; 0 vistas, 20 min): ya se
+  copia el formato de Marvelous en español. Antecedente del ángulo exacto, anotado en `mario64_secretos/ESTADO.md` (11-nov): Nachotaro
+  «Nintendo BORRÓ esta estrella de Mario 64» ×3,5.
+- **Shorts en canales chicos (replicables):** El Curioso (4,31 k) «el GameCube tenía 3 sonidos de arranque» 220 166 vistas (yt-dlp 9-dic;
+  publicado el 6-dic = 3 días, novedad que infla) y ×11 **sin archivo y sin mediana guardada** (https://youtu.be/QjTovOjxqkw; canal de
+  curiosidades generales, no retro); DuoPixel (1,17 k) «Así se termina X sin Y» ×29,5 (https://youtu.be/pQC0DyeMNlg), ×8,18, ×4,1, ×3,8;
+  Onaga (6,75 k) «¿Qué pasa si…?» ×3,37 DKC (https://youtu.be/M7aceUIMkZ0) y ×3,08 Mario 64 120 estrellas (https://youtu.be/LNEv-XKFjtU);
+  ElMaclovio (10,8 k) «X era una ESTAFA» de Pokémon ×3,19 (https://youtu.be/dbTc8R-2Qws), ×1,99, ×1,65; Moai con Pelo (1,37 k) ×20,28
+  (https://youtu.be/zACpFMtK43s).
+- **Señales de TEMA (≥ 2 canales):** (1) Ocarina Remake en 6 canales, pero con ~2 meses y el jugo tomado; (2) **Mario 64** en Robe, Snepy,
+  Nachotaro, Onaga, DuoPixel y Gaming Retro: el JUEGO con más vistas por día del nicho en español, **sobre todo con retos, mods y
+  creepypasta**, no con contenido cortado documental; (3) **secretos de SNES/NES** (Marvelous 4 de 4 ×7,5-15,7, **todo en inglés**: que
+  funcione en español se supone, no se ha medido; The Game Display ×1,99; en español Jump Of Time ×2,68 de Mario Kart y, desde hoy,
+  Lost Pixels ES); (4) **GameCube**: Shorts en español con señal MIXTA (Nachotaro ×5,9 «DE CABEZA», ×1,35 discos pequeños, ×0,71
+  Sunshine; El Curioso ×11 sin archivo; D8 ×20,6 **sin fuente: no se usa**) y largos en español que YA existen (Jump Of Time 134 k,
+  La Caverna 201 k), aunque nada nuevo en 60 días; (5) Pokémon 1.ª-2.ª gen. solo en Shorts (ElMaclovio, El Tío Rahim ×2,13).
+- **Señales de FORMATO:** Robe «DESMENTÍ los MITOS de X que son Reales» (×4,03 y ×2,64) = nuestro 12 MITOS (×8,0); Marvelous «12 juegos
+  con NIVEL / FINAL / JEFE secreto» (4 de 4 rompen la media; un secreto escondido por juego = encaja con §R46). **«ELIMINÓ» en Mario 64:
+  la señal de formato es SOLO nuestra** (×12,4 en Ocarina) más el Short de Nachotaro ×3,5; el contenido eliminado de Mario ya está muy
+  tratado en español (Robe 64 MITOS 1,4 M, Infinite Bits 1,5 M).
+- **Huecos en español:** lista de juegos de SNES con niveles secretos (se empieza a cubrir hoy: Lost Pixels ES, canal minúsculo; si se
+  elige, hacerlo pronto). GameCube en largo NO es hueco: existe, pero lleva meses sin nada nuevo.
+- **Competidores fijos** (5: Nintendúo, Nachotaro, Eme X, Robe, DuoPixel). Propuesta para `canales/cronicas_gaming.json` → `competidores`
+  (no aplicada aquí): Onaga Gaming Films UCjF56X_CFQBkhE63R79g8Hg, Snepy UCbUlae74Tt4GzCTokNWPU5g, ElMaclovio UCTE7m9wwxHbM0k_3rsG6WKQ,
+  Jump Of Time UCYgHCz_-zyHh_VAA-jW0fKw, Marvelous Gamers UCK787EfaFksQkG9W59V98bw (EN, vigía de SNES); y en `busquedas` Pokémon y
+  GameCube mejor redactadas («secretos pokemon que ignoraste» devolvió 1 resultado). Pendiente: guardar las búsquedas extra en
+  `canales/metricas/ideas/` (ids, vistas, mediana del canal) para que sus cifras se puedan comprobar.
+
+**Fórmula (el cruce; confirma la del 8-dic con dos matices):**
+1. **Tema:** donde hay señal fuera Y público nuestro. **Mario 64** tiene señal de TEMA fuera (≥ 6 canales, aunque con retos y mods) y
+   en casa ×1,5 con el envoltorio que falla; consolas/juegos Nintendo retro en formato «varios juegos» (N64 30 ×2,3 en casa; SNES
+   ×7,5-15,7 fuera, en inglés). Ocarina descansa. Un juego no se repite en < 1 mes salvo que el material sea nuevo y suficiente.
+2. **Ángulo:** VEREDICTO que el espectador quiere ver (ELIMINÓ / era REAL / ESCONDIDO), con sello en cada punto. Nunca «su historia y…».
+3. **Título:** 40-55 car., clave + número al inicio, 1-2 palabras en MAYÚSCULAS (los 4 mejores: 43-53). Nada que pase de 55.
+4. **Duración:** 10-12 min (mediana 293 y 42-45 % visto en los ganadores). 24 min solo con número grande y público fiel (Banjo).
+5. **Empaque primero** (70,8 % Inicio, 96 % no suscritos): miniatura Flow que parezca captura del juego con UN protagonista/objeto;
+   el gancho de 20 s paga la promesa de la miniatura (los «su historia» pierden > 73 % al 10 % justo por eso).
+6. **Ritmo:** 8 días parados con ciclo de 3: el siguiente largo entra a producción YA. Short por largo (P2) en formato «¿Qué pasa si…?»
+   o curiosidad de hardware; Navi/Saria se atienden con Short o republicación (P5), no con un 6.º largo de Ocarina.
+
+**Comentarios (§R18/§R50; `yt comentarios` 21 días: 4 en total, 0 nuevos desde el 8-dic, 0 likes, 0 quejas, 0 críticas):**
+- **A usar (agradecimientos con anécdota, como tarjeta dentro de un punto, sin anunciar la pausa):**
+  - @Cristopher-t4k4p (`Ugz7Qt6FtqPq6gcXZt54AaABAg`, 29-nov, bt_50_secretos): «Conocía muy pocos de estos secretos… Podrían traer más
+    secretos de los juegos de Rare». Remate: el pedido de Rare como broma amable a su favor (pedir tema NO es criticar, enm. 5-dic).
+  - @carlosodd23 (`UgycaqjGNTJnrHSRBGR4AaABAg`, 29-nov, bt_50_secretos): Klungo cambia sus acciones de jefe según la partida guardada.
+    Comprobar el dato en su fuente antes de que la voz lo afirme (regla de oro 9); él mismo dice «se que es bastante conocido» → aporta
+    poco como tarjeta: solo agradecimiento, nunca «secreto» de una lista (§R46).
+  - **Caducan HOY:** cumplen 10 días el 9-dic y `pegatina()` los rechaza desde el 10-dic (MAX_DIAS = 10; la pegatina exige que exista
+    `videos/<v>/`). O se hace `fab.py nuevo` y se sacan las 2 pegatinas HOY, o se dan por perdidos. Nada de forzar el candado mañana.
+- **Corregir / no usar:** @antilopezmexicanos (`Ugy4fND1hErSZ_gs7Ht4AaABAg`, 1-dic) ya agradecido TRES veces: `bt_jefes_ranking/guion.py:112`
+  («antilopezmexicanos»), `n64_secretos/guion.py:296` («Antilopez Mexicanos») y `bt_50_secretos/guion.py:164` («Antilope») → fuera (§R46;
+  la regla ya se rompió dos veces por este hueco). @jhunoadguerrero-ilusionista: 17 días y ya usado.
+- **Hueco del detector (mejora aparte, no se toca código en este paso):** `nucleo/comentarios.py` → `ya_usado` solo compara el autor con
+  «@usuario» (`_ARROBA`); buscar «el nombre sin @» tampoco atraparía «Antilopez Mexicanos» ni «Antilope». Propuesta: comparar normalizado
+  (minúsculas, sin espacios ni @, prefijo de ≥ 6 letras) contra el texto de los guion.py, y que `yt comentarios` liste también los
+  vigentes (≤ 10 días) con su ✗ (hoy solo imprime «NUEVOS: 0»).
+- **Balance:** 2 de ≥ 4 agradecimientos y 0 de 2-3 críticas: se ponen menos, nunca se inventan; tramo de comentarios corto, ≤ 25 s (§R50).
+
+**3 temas (cada uno cambia UNA variable respecto a su referencia nuestra):**
+1. ★ **Super Mario 64: lo que Nintendo ELIMINÓ** — recomendado **con candado** (prototipo, gigaleak/filtración de 2020, decompilación,
+   entrevistas; sello ELIMINADO / SOBREVIVIÓ / VOLVIÓ por punto). **Nuestro:** «Lo que Nintendo ELIMINÓ del REMAKE» ×12,4 (formato) +
+   Mario 64 ×1,5 (tema con público, envoltorio fallido). **Fuera:** señal de TEMA, no de ángulo: Mario 64 = el juego con más vistas por
+   día del nicho en español, sobre todo con retos y mods (Snepy ×6,58 / ×4,53 / ×4,2); para el ángulo, Robe MITOS ×4,03 / ×2,64 y el
+   Short de Nachotaro «Nintendo BORRÓ esta estrella» ×3,5; el contenido eliminado ya está muy tratado (Robe 64 MITOS 1,4 M, Infinite Bits
+   1,5 M). **Variable:** el juego (Ocarina → Mario 64), mismo ángulo y duración. **Duración:** 10-11 min. **Títulos:** «Super Mario 64:
+   12 cosas que Nintendo ELIMINÓ» (45) · «Mario 64: 12 secretos que Nintendo ELIMINÓ del juego» (52) · «Mario 64: 12 cosas que Nintendo
+   BORRÓ antes de salir» (52, solo si los 12 puestos son de prototipo; lo de decompilación sigue dentro del juego final).
+   **§R28 (lo que la voz YA dijo en `mario64_secretos`, 11-nov, hace 28 días):** Luigi del prototipo y de la filtración de 2020 (puesto
+   n.º 1), L is real, «So long King Bowser», enemigos borrados (Blargg, saltamontes, Bullies de hielo, Motos), Shoshinkai con 32 niveles
+   → 15, el primer prototipo y la voz de Mario → no se repiten (puente de una frase como mucho). **Siguen libres** (solo estaban en
+   `fuentes_guion.md`, la voz no los dijo): Wario Apparition, estrella 121 (mito) e interfaz/monedas de la beta. **§R46:** solo lo que el
+   jugador normal NO vio. **Candado antes de `nuevo`:** lista de 12-15 candidatos con fuente, cada uno con «¿lo sabía el jugador normal?»
+   y «¿salió en `mario64_secretos` o en Robe/Infinite Bits?». Si no salen 12 limpios, bajar a 8-10 puestos (título «Super Mario 64: 10
+   cosas que Nintendo ELIMINÓ», 45) o pasar al tema 2. Riesgo: lo central (Luigi, 2020) ya está gastado y el juego se repite en < 1 mes.
+2. **12 juegos de Super Nintendo con un NIVEL SECRETO** (un secreto escondido por juego, cada uno con clip del nivel). **Nuestro:** «30
+   SECRETOS de la Nintendo 64» ×2,3 (varios juegos de una consola) + los veredictos de 10-11 min. **Fuera:** Marvelous Gamers ×15,67 /
+   ×13,02 / ×9,83 / ×7,51 (inglés, canal mediano = replicable; en español solo Jump Of Time ×2,68 y, desde hoy, Lost Pixels ES con 0
+   vistas). Respaldo solo en inglés: en español se supone. **Variable:** la consola (N64 → SNES) con el formato «varios juegos» ya
+   probado. **Duración:** 12 min (no 24). **Títulos:** «12 juegos de Super Nintendo con NIVELES SECRETOS» (48) · «Super Nintendo: 12
+   juegos con un NIVEL SECRETO» (46) · «Super Nintendo: 12 NIVELES SECRETOS que nadie encontró» (54). **§R46:** cada nivel pasa el filtro
+   «¿lo sabía el jugador normal?»: fuera los que el propio juego señala o salían en la revista/guía oficial; dentro los que piden
+   código, ruta rara o se descubrieron años después (fuente por punto). Material fresco, sin choque con §R28. **Si se elige, pronto**
+   (el formato ya se está copiando en español). No es noticia.
+3. **GameCube: 12 secretos que Nintendo ESCONDIÓ** (hardware, menú, arranque, discos). **Nuestro:** N64 30 ×2,3 (consola entera).
+   **Fuera:** largos en español que ya existen y funcionaron (Jump Of Time 134 k, ≈ ×5 en 20 meses; La Caverna 201 k), nada nuevo en 60
+   días; Shorts con señal mixta (Nachotaro ×5,9 / ×1,35 / ×0,71; El Curioso ×11 sin archivo). **Variable:** la consola (N64 → GameCube),
+   mismo formato «consola entera». **Duración:** 10-12 min. **Títulos:** «GameCube: 12 secretos que Nintendo ESCONDIÓ» (43) · «GameCube: 12
+   cosas OCULTAS que casi nadie descubrió» (51) · «12 secretos ESCONDIDOS en el GameCube de Nintendo» (49). **§R46:** solo lo que pide un
+   truco o se supo por datamine/entrevista; **§R28:** `n64_secretos` ya tocó la GameCube de pasada (revisar sus puestos); además, revisar
+   los 30 de Jump Of Time y los 10 de La Caverna para no contar lo mismo que ellos. No es noticia.
+**Recomendado:** el 1, solo si pasa el candado de 12 limpios; si no, el 2 al frente (material fresco y formato con 4 de 4 fuera).
+
+**Hipótesis siguiente:** «Super Mario 64: 12 cosas que Nintendo ELIMINÓ» a 10-11 min supera ×3 la mediana (≥ 471 vistas a 7 días), con
+≥ 40 % visto y ≥ 70 % de las vistas desde Inicio (lo actual del canal; si se puede sacar de Analytics el % de Inicio de ELIMINÓ de
+Ocarina a 7 días, ese es el umbral). Si no llega con miniatura de captura y UN protagonista, el problema de Mario 64 no era el envoltorio
+sino el tema dentro del canal → el 2 (SNES) pasa al frente.
+
+## Evitar (9-dic-2026, suma a las listas del 8-dic y 26-nov)
+- Títulos de más de 55 caracteres: los 5 que pasan de 60 están en ×0,3-2,0.
+- Miniaturas collage de renders: las ganadoras parecen captura del juego con un solo protagonista (pista sin CTR).
+- «12 MITOS de Mario 64 que eran REALES»: Robe ya lo hizo (×4,03, ×2,64 y 64 MITOS con 1,4 M) y `mario64_secretos` gastó L is real (§R28/§R46).
+- Un segundo Mario 64 sin la lista de 12 candidatos limpios (relleno o roce con lo ya contado).
+- Un título de SNES que cambie de tema (niveles → finales): «final SECRETO» es otro video.
+- Un largo de Navi o Saria ahora: sería el 6.º de Ocarina antes de enero; esas búsquedas van a Short o republicación (P5).
+- Rare como tema de largo: `rare_auge_caida` ×0,6; el pedido de @Cristopher-t4k4p va como broma, no como tema.
+- Cifras de búsquedas que no se guardaron, como si fueran de archivo (D8 ×20,6).
+- Seguir sin publicar: 8 días parados.
+
+## FÓRMULA VIGENTE — investigación del 8-dic-2026 (RGC §R45)
+Fuentes: `yt metricas cronicas_gaming 90` (`canales/metricas/cronicas_gaming_2026-12-08.json`), `ideas --actualizar`
+(`canales/metricas/ideas/cronicas_gaming.md` + `.json`, 25 canales, 224 videos, ~1 451 de cuota), descripciones de 6 videos de
+fuera por la API y `yt comentarios`. Nexlev y vidIQ apagados (no se usaron). Hecho con renders corriendo: solo consultas.
+
+**Lo nuestro (17 largos con > 7 días, mediana 157 vistas; 818 subs; 89 % hombres 25-44; México 1 687 vistas, muy por delante de España 252):**
+| video | × mediana | vistas | % visto | min | lectura |
+|---|---:|---:|---:|---:|---|
+| Lo que Nintendo ELIMINÓ del REMAKE de Ocarina | ×12,4 | 1 947 | 42 | 9:47 | sigue arriba a 30 días |
+| 12 MITOS de Ocarina of Time que eran REALES | **×8,0** | 1 254 | **45** | 10:52 | en 8 días; mejor retención del canal (65 % al 10 %, 25 % al final) |
+| Los 50 SECRETOS de Banjo-Tooie QUE IGNORASTE | ×3,3 | 523 | 37 | 24:50 | NO fracasó: número grande al inicio, sin «su historia»; 9 min vistos de media |
+| Los 30 SECRETOS de la Nintendo 64 QUE IGNORASTE | ×2,3 | 354 | 31 | 24:20 | varios juegos de una consola: aguanta |
+| OoT REMAKE: 15 CAMBIOS / Majora: historia y 12 | ×1,9 / ×2,0 | 293 / 308 | 39 / 40 | 12-15 | Zelda sostiene |
+| Lo que Nintendo AÑADIÓ en SECRETO al REMAKE | ×0,9 | 144 | 33 | 10:25 | «secretos nuevos del remake» NO rinde (hipótesis ≥ ×3 fallida) |
+| Mario 64 / Pokémon / Spyro 2: «su historia y los N secretos» | ×1,5 / ×0,5 / ×0,5 | 240 / 84 / 71 | **16 / 18 / 16** | 15-25 | el envoltorio «su historia y…» es el que muere |
+- **Registro de la hipótesis del 26-nov:** `oot_mitos_reales` ≥ ×3 (≥ 380) → **1 254 a 8 días = ×8,0: CONFIRMADA.** «Mito verificado
+  con sello» entra a la fórmula. **Aviso de `bt_50_secretos` NO confirmado** (×3,3): «lista larga» no va a Evitar; lo que va es «su historia y».
+- **Distribución (corrige la lectura del 26-nov):** la fuente `SUBSCRIBER` de la API es «Funciones de exploración» (Inicio y feed),
+  NO suscriptores: 4 978 de 7 056 vistas (70 %) vienen de Inicio, y el **96 % de las vistas son de NO suscritos** (6 771 frente a 285).
+  El algoritmo SÍ empuja en Inicio: manda el empaque (miniatura + título). Búsqueda 17,5 %, sugeridos 7 %.
+- **Búsquedas que llegan sin video público:** «navi zelda» 33 + «navi ocarina of time» 15 + «zelda navi» 4 (= 52 de Navi), «saria» 16,
+  «doom en (una) prueba de embarazo» 18, «suigi» 8, «rareware» 5. Navi sigue siendo la búsqueda n.º 1 y nadie la atiende.
+- **Duración:** 10-11 min = 42-45 % visto en los dos ganadores; 24 min = 31-37 % pero 7,5-9 min vistos por persona (más tiempo de
+  visualización, menos vistas). Para multiplicar vistas manda 10-12 min.
+
+**El mundo abierto (60 días, español salvo aviso; × sobre la mediana de cada canal):**
+- **Mario 64 = el tema más caliente del nicho AHORA (señal de TEMA, 5 canales en 14 días):** Snepy «SOBREVIVÍ a un APOCALIPSIS ZOMBIE
+  en MARIO 64» ×6,6 (https://youtu.be/_PoFdTm5qoc), «…SHOOTER en PRIMERA PERSONA» ×4,5 (27-nov, https://youtu.be/fKm1ZJ5MbAM),
+  «EL NUEVO TRUCO de MARIO 64 te CONVIERTE EN LUIGI» ×4,2 (30-nov; un «ace» que manda directo a los créditos,
+  https://youtu.be/ouHKzEaN1Wc); Nachotaro Short «Super Mario 64 podía ATRAPARTE durante 2 AÑOS» ×7,1 (3-dic,
+  https://youtu.be/ztNpagDfack); Robe «DESMENTÍ los MITOS… de MARIO 64» ×4,0 y ×2,6 (https://youtu.be/-AKH-UTsMe4) y «cada ESTRELLA
+  hace a Mario más FUERTE» ×1,8 con 104 k/día (5-dic); Onaga «Mario 64: ¿Qué pasa si juntas las 120 ESTRELLAS?» ×3,1; DuoPixel
+  (1 170 subs) «sin agarrar ni una sola estrella» ×3,8 y «si dejas Mario 64 en el menú 2 años» ×2,4.
+- **La ola de Ocarina sigue (≥ 4 canales):** Nachotaro «¿Por qué el REMAKE de Zelda te CASTIGA por saber demasiado?» ×5,6 con 21,8 k/día
+  (1-dic; el remake juega con lo que el veterano ya sabe, https://youtu.be/Wv6awAHHp0E); Nintendúo «25 Secretos INCREÍBLES… Remake» ×5,8
+  y Short «EL FIN de una Leyenda en Ocarina of Time Remake» ×6,5 (2,5 M); Eme X Shorts del juego original ×4,5-6,2 (el palo, el cofre
+  imposible, ReDead, Biggoron); en inglés hChatNation «Nintendo Secretly Planned DLC for the OoT Remake» ×5,1 (datamine con etiquetas MQ)
+  y KnightPohtaytoe «Nintendo FINALLY Explained Granny in OoT Remake» ×3,2 (969 k; un personaje secundario aclarado).
+- **Varios juegos, un secreto cada uno (señal de FORMATO, solo en inglés = hueco en español):** Marvelous Gamers (57,9 k subs) «12 SNES
+  Games With Secret Levels…» ×15,7 (https://youtu.be/e-d-ZMpMldw), «…Secret Endings Almost Nobody Ever Saw» ×13,0
+  (https://youtu.be/hKP_Ey2uWjc), «12 SNES Secrets That Sound Fake…» ×9,8. En español, Jump Of Time «30 Secretos… Super Mario Kart» ×2,7.
+- **«ELIMINÓ» funciona también fuera:** Jump Of Time Short «La 3DS ORIGINAL incluía algo que Nintendo ELIMINÓ…» ×3,8.
+- **Shorts «¿Qué pasa si…?» (FORMATO en 2 canales chicos):** Onaga Gaming Films (6 750 subs) ×3,4 (DKC «BARRAL») y ×3,1 (Mario 64);
+  DuoPixel ×2,4. Curiosidades de hardware de Nachotaro (GameCube de cabeza ×5,9) = nuestra búsqueda «doom en prueba de embarazo».
+- Candidatos a competidor fijo (sección 3 del informe): Onaga Gaming Films, Jump Of Time, ElMaclovio (Shorts de Pokémon ×1,6-3,2).
+
+**Fórmula (el cruce):**
+1. **Tema:** Zelda y Mario 64 primero (los dos con señal en ≥ 4 canales). Ocarina ya lleva 5 videos en 6 semanas y su cantera de mitos
+   y secretos se gastó en `oot_mitos_reales`; toca Mario 64, que fuera arde y en casa solo falló por el envoltorio.
+2. **Ángulo:** un VEREDICTO que el espectador quiere ver: ¿lo ELIMINARON?, ¿el mito es REAL? (sello REAL / A MEDIAS / FALSO o
+   ELIMINADO / SOBREVIVIÓ / VOLVIÓ). Nunca «su historia y los N secretos», ni «lo que AÑADIÓ».
+3. **Título:** clave del juego + número al inicio, verbo fuerte en MAYÚSCULAS (ELIMINÓ, REALES, NUNCA), 40-55 caracteres.
+4. **Duración:** 10-12 min. Las listas de 24 min solo con número grande y un juego con público fiel (Banjo).
+5. **Empaque primero:** el 70 % entra por Inicio y el 96 % no está suscrito: miniatura Flow con el objeto «borrado/real» bien
+   visible; el gancho de 20 s responde la promesa de la miniatura.
+6. **Shorts (P2 sigue pendiente):** 1 por largo, formato «¿Qué pasa si…?» o curiosidad de hardware.
+
+**3 temas (cada uno cambia UNA variable):**
+1. ★ **«Super Mario 64: 12 cosas que Nintendo ELIMINÓ»** (45 car.): contenido de prototipo, filtración de 2020 y decompilación,
+   cada punto con sello. Nuestro: ELIMINÓ ×12,4 (formato) + Mario 64 ×1,5 (tema con público, envoltorio fallido). Fuera: Mario 64 en
+   5 canales en 14 días (Snepy ×4,2-6,6, Nachotaro ×7,1, Robe ×4,0, Onaga ×3,1, DuoPixel ×3,8). Variable: el juego.
+   OJO R28/R46: `mario64_secretos` ya contó Luigi del prototipo, enemigos borrados del código, interfaz de la beta, L is real,
+   Wario Apparition, «So long King Bowser» y estrella 121: no se repiten, o se tocan solo como puente en una frase.
+2. **«12 juegos de N64 con FINALES SECRETOS que nadie vio»** (51 car.): un secreto por juego. Nuestro: N64 30 secretos ×2,3.
+   Fuera: Marvelous Gamers ×13,0 / ×15,7 / ×9,8 (inglés, hueco en español). Variable: formato varios juegos a 12 min.
+   OJO: `n64_secretos` ya nombró GoldenEye, Perfect Dark y Star Fox; revisar sus puestos antes de elegir.
+3. **«Navi de Zelda: 9 secretos que Nintendo NUNCA explicó»** (52 car.): lore del personaje + beta. Nuestro: 52 búsquedas de Navi en
+   90 días sin video público + Zelda ×8-12. Fuera: solo KnightPohtaytoe ×3,2 (inglés): señal de fuera débil, apuesta a búsqueda.
+   Variable: tema = personaje.
+**Hipótesis siguiente:** el tema 1 a 10-12 min supera ×3 la mediana (≥ 470 vistas a 7 días) y ≥ 40 % visto, sobre todo por Inicio.
+
+**Comentarios (8-dic, `yt comentarios`: 5 en 21 días, 3 nuevos, 0 quejas, 0 sugerencias, 0 críticas):**
+- Utilizables (≤ 10 días, sin ✗): @Cristopher-t4k4p (29-nov, bt_50_secretos) «Excelente video… Conocía muy pocos de estos secretos…
+  Podrían traer más secretos de los juegos de Rare» = agradecimiento + pedido (Rare, broma amable a su favor); @carlosodd23 (29-nov,
+  bt_50_secretos) «dependiendo del archivo de guardado, las acciones que Klungo hace en sus batallas de jefe cambia» = aporte.
+  **Ojo: los del 29-nov cumplen 10 días el 9-dic; `yt comentario` los rechaza desde el 10-dic.**
+- Condicionado: @antilopezmexicanos (1-dic, oot_mitos_reales) «el sendero sin monstruos es un guiño a Zelda II» = aporte, pero YA fue
+  agradecido en `bt_jefes_ranking` (voz y pegatina) → R46: solo si el usuario lo pide. `yt comentarios` no lo marcó ✗ porque ese
+  guion lo nombra sin «@» (el detector de autores solo busca «@usuario»).
+- Fuera de ventana: @jhunoadguerrero-ilusionista (22-nov), @mau-azp (18-nov). No llega a 4 agradecimientos ni a 2-3 críticas: se ponen
+  menos, nunca se fabrican (R18).
+
+## Evitar (8-dic-2026, suma a la lista del 26-nov)
+- «X: su historia y los N secretos QUE IGNORASTE»: ×0,5-1,5 y 16-18 % visto (Mario 64, Pokémon, Spyro 2).
+- «Lo que Nintendo AÑADIÓ / secretos nuevos del remake»: ×0,9.
+- Un 6.º video largo de Ocarina antes de enero: sus mitos y secretos ya están contados (riesgo de reciclar, R28).
+- Repetir mitos o secretos que ya contó el video anterior del mismo juego (Mario 64 y Pokémon gastaron sus mitos clásicos).
 
 ## FÓRMULA VIGENTE — investigación del 26-nov-2026 (RGC §R45: lo nuestro × el mundo abierto)
 Fuentes: `yt metricas cronicas_gaming 90` (`canales/metricas/cronicas_gaming_2026-11-26.json`) y `ideas --actualizar` con

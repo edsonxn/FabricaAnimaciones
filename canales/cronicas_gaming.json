@@ -266,20 +266,19 @@
     "idioma": "es",
     "region": "MX",
     "busquedas": [
-      "secretos de videojuegos nintendo 64",
-      "curiosidades nintendo 64",
       "secretos zelda ocarina of time",
-      "mitos de mario 64",
-      "lo que nintendo eliminó",
-      "contenido cortado videojuegos",
-      "secretos que ignoraste videojuego",
-      "curiosidades pokemon rojo azul",
-      "historia de nintendo",
-      "lore de zelda explicado",
-      "juegos retro curiosidades",
-      "secretos super nintendo snes",
-      "curiosidades banjo kazooie",
-      "historia de rare videojuegos"
+      "zelda ocarina of time curiosidades",
+      "zelda majora's mask secretos",
+      "zelda lore explicado",
+      "zelda mitos",
+      "lo que nintendo eliminó de zelda",
+      "zelda contenido cortado beta",
+      "zelda link to the past secretos",
+      "zelda wind waker secretos",
+      "zelda twilight princess secretos",
+      "zelda breath of the wild secretos",
+      "zelda tears of the kingdom secretos",
+      "ocarina of time remake"
     ],
     "competidores": [
       "UCassa1LNXUUGx7RZ5bsZYpA",
@@ -310,8 +309,21 @@
       "secreto",
       "snes",
       "switch",
-      "zelda"
-    ]
+      "zelda",
+      "ocarina",
+      "majora",
+      "link",
+      "hyrule",
+      "ganon",
+      "navi",
+      "triforce",
+      "wind waker",
+      "twilight",
+      "tears",
+      "breath",
+      "sheik"
+    ],
+    "busquedas_anteriores_9dic": "Nintendo/retro general (14): ver git; 10-dic: el usuario enfoca el canal en Zelda/Ocarina"
   },
   "estado": "19-oct-2026: vuelve a Nintendo/retro con la fórmula SECUENCIA YT; primer video banjo_tooie. Antes: terror CRT (13-oct, sonic_exe) y, hasta el 13-oct, 146 videos de Nintendo/Zelda que pasaron a PRIVADO (respaldo canales/metricas/ocultados_cronicas_gaming_2026-10-13.json)",
   "retirados": [

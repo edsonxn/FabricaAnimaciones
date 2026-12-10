@@ -33,5 +33,5 @@ Lección para Nintendo en Flow: el filtro tumba a los PERSONAJES; objetos/escena
 Ingredientes = la miniatura de la llave ya aprobada + arte oficial SM64 de Mario (mario.wiki.gallery, CORS abierto desde Flow):
 «podría infringir nuestras políticas». Con Mario dentro NO genera, venga como venga.
 Final = fondo y textos de Nano Banana (`flow_1.jpg`) + el arte oficial de Mario pegado por `miniatura_flow/con_mario.py`
-(abajo a la izquierda, cortado a medio muslo, con halo dorado y sombra). Aplicada 9-dic ~22:45. Si la fila termina el
+(abajo a la izquierda, cortado a medio muslo, con halo dorado y sombra). Aplicada 9-dic ~22:45. Real-ESRGAN listo 22:29: Mario nítido, reaplicada.
 Real-ESRGAN (`src/mario_x4.png`), volver a correr `con_mario.py 1` y `yt aplicar` para que Mario salga más nítido.

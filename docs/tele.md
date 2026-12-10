@@ -199,7 +199,7 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
 - **App del CELULAR (10-dic):** «Fábrica» (`com.puente.carrusel.cel`, `D:\PuenteTV\carrusel_cel`, APK
   `D:\PuenteTV\CarruselCel.apk`, por Rayo o `fab.py cel instalar`): la misma página con `?movil=1` = tacto (deslizar ◀ ▶
   giro, ▼ «Ir a…», ▲ ajustes, tocar = barra ☰ ⏯ 🔇 ⚙ ↩; explorador con toque y arrastre; visor: tocar pausa, deslizar
-  cambia, bajar cierra), horizontal, arranca CALLADA y no late (no silencia los avisos de la tele). Fuera de casa entra sola
+  cambia, bajar cierra), gira sola (10-dic: `fullUser`; parado el escenario pasa a 1080x1920 con `html.vert` y menos columnas por giro, explorador a 2), arranca CALLADA y no late (no silencia los avisos de la tele). Fuera de casa entra sola
   por `https://clicknbusiness.com.mx/carrusel/` (panel remoto: túnel ngrok + puerta; clave de `panel_remoto.json` metida en la
   APK al compilar) y vuelve al wifi en cuanto la PC contesta. Vinculado el 10-dic (POCO rodin, Android 16): el puerto de
   conexión no siempre sale por mDNS → `cel conectar` lo busca en la IP (30000-50000). Instalar = tocar «Instalar» en el cel.

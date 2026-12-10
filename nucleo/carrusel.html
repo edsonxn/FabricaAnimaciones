@@ -308,6 +308,38 @@ html, body { width: 100%; height: 100%; background: #000; overflow: hidden; colo
 #menu .botones b { font-size: 28px; padding: 14px 34px; border-radius: 18px; background: rgba(255,255,255,.08); }
 #menu .botones b[data-m="guardar"] { background: var(--ac); color: #000; }
 html.movil, html.movil body { touch-action: none; overscroll-behavior: none; -webkit-user-select: none; user-select: none; }
+/* celular en VERTICAL (10-dic): escenario 1080x1920 y cada giro en menos columnas */
+html.vert #escena { width: 1080px; height: 1920px; }
+html.vert #arriba { left: 50px; right: 50px; top: 40px; }
+html.vert .punto.on { width: 54px; } html.vert #puntos { gap: 8px; }
+html.vert #giros { left: 50px; right: 50px; top: 150px; bottom: 170px; }
+html.vert #abajo { left: 50px; right: 50px; bottom: 60px; gap: 18px; }
+html.vert #estado { font-size: 16px; gap: 8px; } html.vert #estado .pill { padding: 6px 10px; }
+html.vert .titulo { font-size: 66px; }
+html.vert .stats { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+html.vert .stat { min-height: 330px; }
+html.vert .dos { grid-template-columns: 1fr; }
+html.vert .vid { grid-template-columns: 1fr; gap: 44px; align-content: center; }
+html.vert .galeria { grid-template-columns: repeat(2, 1fr); }
+html.vert .dias { grid-template-columns: repeat(4, 1fr); height: auto; grid-auto-rows: 600px; }
+html.vert .medidores { grid-template-columns: 1fr 1fr; }
+html.vert .med { min-height: 440px; }
+html.vert .chispa { grid-column: 1 / -1; min-height: 460px; }
+html.vert .lin .eje { margin-left: 0; }
+html.vert .lrow { flex-direction: column; gap: 10px; }
+html.vert .lrow .inf { width: auto; }
+html.vert #subt { max-width: 960px; bottom: 170px; font-size: 32px; }
+html.vert #resumen .txt { max-width: 940px; }
+html.vert #menu { left: 40px; right: 40px; width: auto; top: 120px; }
+html.vert #ir { width: 960px; }
+html.vert #ex { padding: 40px 50px; }
+html.vert #ex .cab { height: auto; flex-wrap: wrap; gap: 6px 20px; }
+html.vert #ex .cab h1 { max-width: 980px; font-size: 50px; }
+html.vert #ex .cab .ay { margin-left: 0; white-space: normal; }
+html.vert #ex .cuerpo { left: 50px; right: 50px; top: 190px; flex-direction: column; gap: 20px; }
+html.vert #ex .grupos { width: auto; height: 300px; flex: none; }
+html.vert #ver video, html.vert #ver img.full { max-width: 1080px; max-height: 1920px; }
+html.vert #ver .info { padding: 60px 50px 90px; }
 </style>
 </head>
 <body>
@@ -359,12 +391,23 @@ function ventana() {
   const h = Math.min(d.clientHeight || innerHeight, innerHeight || 1e9, v ? v.height : 1e9);
   return [w, h];
 }
+// 10-dic: en el celular (?movil=1) parado, el escenario pasa a 1080x1920 (html.vert) y los giros se vuelven a pintar
+let VERT = false;
+const colsEx = () => VERT ? 2 : 4;
 function escalar() {
   const [w, h] = ventana();
   if (!w || !h || (w === escW && h === escH)) return;
   escW = w; escH = h;
-  const s = Math.min(w / 1920, h / 1080);
-  $("#escena").style.transform = `translate(${(w - 1920 * s) / 2}px, ${(h - 1080 * s) / 2}px) scale(${s})`;
+  const vert = Q.get("movil") === "1" && h > w * 1.05;
+  if (vert !== VERT) {
+    VERT = vert; document.documentElement.classList.toggle("vert", VERT);
+    const el = document.querySelector(".giro:not(.sale):not(.sale-der)");
+    if (el) { el._html = null; try { refrescar(); } catch (e) { } }
+    try { if (X) { X.cols = colsEx(); exPintar(); } } catch (e) { }   // X aún no existe en el primer escalar()
+  }
+  const EW = VERT ? 1080 : 1920, EH = VERT ? 1920 : 1080;
+  const s = Math.min(w / EW, h / EH);
+  $("#escena").style.transform = `translate(${(w - EW * s) / 2}px, ${(h - EH * s) / 2}px) scale(${s})`;
 }
 addEventListener("resize", escalar); addEventListener("load", escalar); escalar();
 setInterval(escalar, 1000);
@@ -688,7 +731,7 @@ const PINTA = {
       </div>`;
   },
   sesiones(g) {
-    const ss = g.sesiones.slice(0, 8), cols = ss.length > 6 ? 4 : ss.length > 2 ? 3 : Math.max(1, ss.length);
+    const ss = g.sesiones.slice(0, 8), cols = VERT ? Math.min(2, Math.max(1, ss.length)) : ss.length > 6 ? 4 : ss.length > 2 ? 3 : Math.max(1, ss.length);
     const nb = ss.filter(s => s.estado === "busy").length;
     return `<div class="kicker ap">${ICONO.sesiones} ${nb} trabajando · ${g.sesiones.length} abiertas</div>
       <div class="titulo ap" style="--i:1">Sesiones de Claude</div>
@@ -1013,7 +1056,7 @@ let exPrevPausa = false;
 async function exAbrir(modo) {
   $("#ir").classList.remove("on");
   if (!X) { exPrevPausa = pausado; if (!pausado) pausar(true); if (vozActual) { vozActual.pause(); vozActual = null; hablando = false; $("#subt").classList.remove("on"); } }
-  X = { modo, sel: 0, items: [], cols: 4, grupos: [], gsel: 0, foco: "i", video: null, titulo: "" };
+  X = { modo, sel: 0, items: [], cols: colsEx(), grupos: [], gsel: 0, foco: "i", video: null, titulo: "" };
   musicaNivel();
   $("#ex").classList.add("on"); whoosh(1);
   $("#ex h1").textContent = "Cargando…"; $("#ex .ay").textContent = ""; $("#ex .cuerpo").innerHTML = "";
@@ -1021,16 +1064,16 @@ async function exAbrir(modo) {
     if (modo === "atlas") {
       const d = await (await fetch("/api/v2/carrusel?ver=atlas", { cache: "no-store" })).json();
       X.items = d.clips.map(c => ({ ...c, t: "v", sub: (d.titulos || {})[c.video] || c.video }));
-      X.titulo = "Clips del Atlas"; X.cols = 4;
+      X.titulo = "Clips del Atlas"; X.cols = colsEx();
     } else if (modo === "videos") {
       const d = await (await fetch("/api/v2/carrusel?ver=videos", { cache: "no-store" })).json();
-      X.items = d.videos.map(v => ({ ...v, t: "video" })); X.titulo = "Explorar un video"; X.cols = 4;
+      X.items = d.videos.map(v => ({ ...v, t: "video" })); X.titulo = "Explorar un video"; X.cols = colsEx();
     }
   } catch (e) { X.titulo = "La PC no contestó"; }
   exPintar();
 }
 async function exVideo(v) {
-  X = { modo: "video", sel: 0, items: [], cols: 4, grupos: [], gsel: 0, foco: "g", video: v.video, titulo: v.titulo, volver: X };
+  X = { modo: "video", sel: 0, items: [], cols: colsEx(), grupos: [], gsel: 0, foco: "g", video: v.video, titulo: v.titulo, volver: X };
   $("#ex h1").textContent = "Cargando " + v.titulo + "…"; $("#ex .cuerpo").innerHTML = "";
   try {
     const d = await (await fetch("/api/v2/carrusel?ver=explorar&video=" + encodeURIComponent(v.video), { cache: "no-store" })).json();

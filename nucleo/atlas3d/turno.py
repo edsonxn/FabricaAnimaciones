@@ -20,6 +20,10 @@ los python y un `verificar` arrancó ENCIMA del Blender de huanusco_diorama, con
 proceso hijo de OTRO turno.py en estado «corriendo» (su cmd.exe, Blender, ffmpeg…). Lo propio no cuenta: lo que lleve
 --yo en su línea o en la de un padre, y los padres de este turno. Los turnos en espera revisan cada 30 s (antes 10 s:
 con 11 en fila eran ~66 PowerShell por minuto, un núcleo entero solo preguntando).
+10-dic-2026, «sin excepciones» (el usuario): un turno de primer nivel ya NO se salta lo de su mismo --yo (solo sus
+padres); la excepción por --yo queda para los turnos anidados. Cada turno arranca además nucleo/atlas3d/guardian_gpu.py
+si no está vivo: congela (sin matar) todo trabajo de GPU que corra a la vez que el que llegó antes a la fila, también los
+de turno.py viejos que se formaron antes de estos cambios y lo que se lance sin turno.py.
 """
 import collections
 import json
@@ -73,12 +77,28 @@ def procesos(filtro="Name='python.exe'", nombre=False):
     return r
 
 
-def ocupado(yo, procs=None, todos=None):
+def ocupado(yo, procs=None, todos=None, anidado=False):
     """Lo que tiene la GPU y no es de este turno. procs = python vivos (pid, padre, línea); todos = TODOS los procesos
-    (pid, padre, ejecutable, línea), para Blender y los hijos de otros turnos (10-dic-2026)."""
+    (pid, padre, ejecutable, línea), para Blender y los hijos de otros turnos (10-dic-2026).
+    10-dic-2026, «sin excepciones»: un turno de primer nivel ya no se salta lo de su mismo video (--yo); solo lo propio
+    de verdad = sus padres. La excepción por --yo queda para un turno ANIDADO (dentro de un trabajo que ya tiene la
+    GPU), donde sus hermanos del mismo trabajo (p. ej. los obreros de video_paralelo) se trabarían esperándose."""
     procs = procesos() if procs is None else procs
-    o = [c for _, _, c in procs if PATRON.search(c) and "turno.py" not in c and not (yo and yo in c)]
-    return o + (gpu_extra(yo, todos) if todos is not None else [])
+    if todos is None:                                      # sin la lista completa: la regla de antes
+        return [c for _, _, c in procs if PATRON.search(c) and "turno.py" not in c and not (yo and yo in c)]
+    mios = _padres({p: (pp, n, c) for p, pp, n, c in todos}, os.getpid())
+    o = [c for p, _, c in procs if PATRON.search(c) and "turno.py" not in c and p not in mios
+         and not (anidado and yo and yo in c)]
+    return o + gpu_extra(yo, todos, anidado)
+
+
+def _padres(d, pid):
+    """pid y sus padres, del más cercano al más lejano, según {pid: (padre, ejecutable, línea)}."""
+    out, p = [], pid
+    while p and p in d and p not in out:
+        out.append(p)
+        p = d[p][0]
+    return out
 
 
 def _estados_cola():
@@ -100,34 +120,31 @@ def _estados_cola():
     return out
 
 
-def gpu_extra(yo, todos):
+def gpu_extra(yo, todos, anidado=False):
     """10-dic-2026: Blender corriendo (de quien sea) e hijos de OTRO turno en estado «corriendo» = GPU ocupada.
-    Lo propio no cuenta: este turno y sus padres, lo que lleve --yo en su línea o en la de un padre, y los hijos de un
-    turno con el mismo --yo (igual que la regla de siempre para los python)."""
+    Lo propio no cuenta: este turno y sus padres (y lo que cuelga de un turno padre). Lo del mismo --yo solo se salta
+    si este turno es ANIDADO (ver ocupado)."""
     d = {p: (pp, n, c) for p, pp, n, c in todos}
     hijos = collections.defaultdict(list)
     for p, (pp, _, _) in d.items():
         hijos[pp].append(p)
 
     def padres(pid):
-        out, p = [], pid
-        while p and p in d and p not in out:
-            out.append(p)
-            p = d[p][0]
-        return out
+        return _padres(d, pid)
 
     mios = set(padres(os.getpid()))
     cola = _estados_cola()
+    del_yo = bool(anidado and yo)
 
     def propio(pid):
-        """Es de este turno: él mismo es padre de este turno, lleva --yo en su línea, o el turno.py del que cuelga es un
-        padre de este turno o tiene el mismo --yo. Los padres lejanos (la app de Claude, explorer) NO cuentan: los
+        """Es de este turno: él mismo es padre de este turno, o el turno.py del que cuelga es un padre de este turno
+        (anidado: también lo del mismo --yo). Los padres lejanos (la app de Claude, explorer) NO cuentan: los
         comparten todos los procesos de la máquina."""
-        if pid in mios or (yo and yo in d[pid][2]):
+        if pid in mios or (del_yo and yo in d[pid][2]):
             return True
         for p in padres(pid)[1:]:
             if "turno.py" in d[p][2] and PYTHON_EXE.match(d[p][1]):
-                return p in mios or bool(yo and ((cola.get(p) or {}).get("yo") == yo or yo in d[p][2]))
+                return p in mios or (del_yo and ((cola.get(p) or {}).get("yo") == yo or yo in d[p][2]))
         return False
 
     out = []
@@ -138,7 +155,7 @@ def gpu_extra(yo, todos):
         if p in mios or "turno.py" not in c or not PYTHON_EXE.match(n):
             continue
         e = cola.get(p) or {}
-        if e.get("estado") != "corriendo" or (yo and e.get("yo") == yo):
+        if e.get("estado") != "corriendo" or (del_yo and e.get("yo") == yo):
             continue
         pila, vistos = list(hijos.get(p, [])), set()
         while pila:
@@ -206,7 +223,7 @@ def esperar(yo, fila=True):
             todos = None
         procs = ([(p, pp, c) for p, pp, n, c in todos if n.lower() == "python.exe"] if todos is not None
                  else procesos())
-        o = ocupado(yo, procs, todos)
+        o = ocupado(yo, procs, todos, anidado=not fila)
         antes = delante(procs) if fila and not o else []
         if o or antes:
             motivo = o[0] if o else "turno de {} (llegó {}, antes que este)".format(
@@ -236,6 +253,11 @@ if __name__ == "__main__":
     fila = not heredado()
     if not fila:
         print("  turno dentro de un trabajo que ya tiene la GPU: no hago cola por orden de llegada", flush=True)
+    try:                                                 # 10-dic-2026: el guardián congela al que se cuele (guardian_gpu.py)
+        import guardian_gpu
+        guardian_gpu.asegurar()
+    except Exception:                                    # noqa: BLE001  (sin guardián, la fila sigue igual)
+        pass
     try:
         for i, cmd in enumerate(a):
             anotar(actual=i, estado="esperando", desde_espera=time.time(), espera_a="")

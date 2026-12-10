@@ -14,7 +14,8 @@ Desde ahí la PC es de confianza. El puerto de conexión cambia cada vez que se 
 
   python fab.py cel                     estado: conectado o no, modelo, batería y espacio
   python fab.py cel conectar            lo busca y se conecta (mDNS → última IP conocida → IP de Rayo)
-  python fab.py cel vigilar             se queda reconectando cada 60 s (para arrancar con Windows; sin ventana: pythonw)
+  python fab.py cel vigilar [--con-puerta]   reconecta cada 60 s; --con-puerta además mantiene vivo el panel remoto
+                                        (arranca con Windows: Inicio → Fabrica_cel_remoto.vbs; registro nucleo/datos/cel/vigia.log)
   python fab.py cel vincular IP:PUERTO CODIGO     el emparejamiento (una vez; lo corre el usuario)
   python fab.py cel espacio             almacenamiento: total/libre, por tipo y las carpetas más pesadas de /sdcard
   python fab.py cel apps [N]            las N apps que más ocupan (app + datos + caché), de terceros y del sistema
@@ -41,12 +42,15 @@ ADB = os.path.join(os.environ.get("LOCALAPPDATA", ""), "Android", "Sdk", "platfo
 if not os.path.exists(ADB):
     ADB = "adb"
 RAYO_LOG = os.path.join(os.environ.get("APPDATA", ""), "Rayo", "log.txt")
+SIN_VENTANA = getattr(subprocess, "CREATE_NO_WINDOW", 0)   # con pythonw (arranque con Windows) no abre consolas
+VIGIA_LOG = os.path.join(DATOS, "vigia.log")
 
 
 def adb(*args, serial=None, tiempo=60):
     cmd = [ADB] + (["-s", serial] if serial else []) + list(args)
     try:
-        r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=tiempo)
+        r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=tiempo,
+                           creationflags=SIN_VENTANA)
         return r.returncode, (r.stdout or "") + (r.stderr or "")
     except subprocess.TimeoutExpired:
         return 1, "tardó demasiado"
@@ -108,7 +112,16 @@ def puertos_abiertos(ip, desde=30000, hasta=50000):
         return [p for p in ex.map(prueba, range(desde, hasta)) if p]
 
 
-def conectar(callado=False):
+def alcanzable(ip):
+    """¿El cel está en el wifi? (ping de medio segundo; evita barrer 20 mil puertos de una IP que no está)."""
+    try:
+        r = subprocess.run(["ping", "-n", "1", "-w", "600", ip], capture_output=True, timeout=5, creationflags=SIN_VENTANA)
+        return r.returncode == 0 and b"TTL=" in r.stdout.upper()
+    except (OSError, subprocess.TimeoutExpired):
+        return False
+
+
+def conectar(callado=False, barrer=True):
     """Serial del cel conectado, o None. Prueba: ya conectado → mDNS → última dirección → IP de Rayo con su último puerto."""
     ya = conectados()
     if ya:
@@ -132,7 +145,9 @@ def conectar(callado=False):
                     print(f"● conectado al cel: {serial}")
                 return serial
     # 10-dic-2026: el POCO no siempre anuncia _adb-tls-connect por mDNS → se busca el puerto abierto en su IP
-    for ip in dict.fromkeys(x for x in (e.get("serial", "").split(":")[0], ip_rayo()) if x):
+    for ip in dict.fromkeys(x for x in (e.get("serial", "").split(":")[0], ip_rayo()) if x and barrer):
+        if not alcanzable(ip):
+            continue
         for puerto in puertos_abiertos(ip):
             _, s = adb("connect", f"{ip}:{puerto}", tiempo=12)
             if "connected" in s and "cannot" not in s:
@@ -220,6 +235,50 @@ def apps(serial, n=30):
         print(f"  {gb(t):>9} {gb(a):>9} {gb(d):>9} {gb(c):>9}  {nom}{'' if nom in terceros else '   (sistema)'}")
 
 
+def vlog(*t):
+    os.makedirs(DATOS, exist_ok=True)
+    try:
+        if os.path.exists(VIGIA_LOG) and os.path.getsize(VIGIA_LOG) > 500_000:
+            os.replace(VIGIA_LOG, VIGIA_LOG + ".1")
+        with open(VIGIA_LOG, "a", encoding="utf-8") as f:
+            f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + " ".join(str(x) for x in t) + "\n")
+    except OSError:
+        pass
+
+
+def vigilar(con_puerta):
+    """Arranca con Windows (Inicio → Fabrica_cel_remoto.vbs, 10-dic-2026): cada 60 s reconecta el cel por adb wifi (el
+       barrido de puertos, si mDNS no lo anuncia, cada 5 min y solo si el cel contesta ping) y, con --con-puerta, cada
+       15 min corre `fab.py panel --remoto` (idempotente: reusa puerta y túnel vivos; si murieron los levanta y, si cambió
+       la URL de ngrok, resube clicknbusiness.com.mx/*), para que la app del cel funcione fuera de casa."""
+    vlog("vigía arrancó", "con puerta" if con_puerta else "")
+    if con_puerta:
+        time.sleep(60)                                  # que Windows y el panel terminen de arrancar
+    antes, ult_barrido, ult_puerta = None, 0.0, 0.0
+    while True:
+        ahora = time.time()
+        if con_puerta and ahora - ult_puerta > 15 * 60:
+            ult_puerta = ahora
+            try:
+                r = subprocess.run([sys.executable, os.path.join(RAIZ, "fab.py"), "panel", "--remoto"], cwd=RAIZ,
+                                   capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300,
+                                   creationflags=SIN_VENTANA, env=dict(os.environ, PYTHONIOENCODING="utf-8"))
+                lineas = [ln for ln in (r.stdout + r.stderr).splitlines() if ln.strip() and "k=" not in ln]
+                vlog("panel remoto:", r.returncode, (lineas or [""])[0][:120])
+            except Exception as e:  # noqa: BLE001 — el vigía no se cae
+                vlog("panel remoto falló:", e)
+        try:
+            barrer = ahora - ult_barrido > 5 * 60
+            if barrer and not conectados():
+                ult_barrido = ahora
+            s = conectar(callado=True, barrer=barrer)
+            if s != antes:
+                vlog("cel:", s or "desconectado"); antes = s
+        except Exception as e:  # noqa: BLE001
+            vlog("cel falló:", e)
+        time.sleep(60)
+
+
 def main():
     a = sys.argv[1:]
     q = a[0] if a else "estado"
@@ -235,13 +294,7 @@ def main():
             print("Vinculado. Ahora: python fab.py cel conectar")
         return
     if q == "vigilar":
-        print("vigilando el cel (reconecta cada 60 s; Ctrl+C para salir)")
-        while True:
-            try:
-                conectar(callado=True)
-            except Exception:  # noqa: BLE001 — el vigía no se cae
-                pass
-            time.sleep(60)
+        vigilar("--con-puerta" in a)
     serial = conectar(callado=(q != "conectar"))
     if not serial:
         if q != "conectar":

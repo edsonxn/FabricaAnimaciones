@@ -203,6 +203,10 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   por `https://clicknbusiness.com.mx/carrusel/` (panel remoto: túnel ngrok + puerta; clave de `panel_remoto.json` metida en la
   APK al compilar) y vuelve al wifi en cuanto la PC contesta. Vinculado el 10-dic (POCO rodin, Android 16): el puerto de
   conexión no siempre sale por mDNS → `cel conectar` lo busca en la IP (30000-50000). Instalar = tocar «Instalar» en el cel.
+  **Arranca con Windows** (10-dic, pedido del usuario): Inicio → `Fabrica_cel_remoto.vbs` = `pythonw nucleo/cel.py vigilar
+  --con-puerta`: reconecta el cel cada 60 s (barrido de puertos cada 5 min, solo si contesta ping) y cada 15 min corre
+  `fab.py panel --remoto` (reusa puerta y túnel; si murieron los levanta y resube el dominio). Registro
+  `nucleo/datos/cel/vigia.log`. Quitarlo = borrar el .vbs.
   El cel por adb wifi: `python fab.py cel` (estado · conectar · vigilar · vincular · espacio · apps · desinstalar --si ·
   cache --si · instalar · captura; detalle en `nucleo/cel.py`).
 - **Instalar apps de la casa sin ADB (9-dic):** Puente TV 1.261209.1437 acepta `POST /actualizar?otra=1` con el APK de

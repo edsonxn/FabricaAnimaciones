@@ -1,198 +1,249 @@
 {
- "canal_id": "UCDQNcXrbVHkxUBHTCDQnD9w",
- "nombre": "Expediente 141",
- "estilo": "Call of Duty en español (alta 2-nov-2026, objetivo: patrocinio de Overgear). Fórmula de Warcraft/Tamriel = motor SECUENCIA YT (gameplay por beat con yt-dlp) + pegatinas reales + fichas translúcidas con la interfaz de CoD + MG nuevos por guion + mapas reales con ruta + sonido original del juego + OST oficial. Ejes con datos: listas de lo ELIMINADO/secretos de Zombies, personajes y villanos explicados, recopilaciones largas «para dormir». Voz: Damián de ElevenLabs (BPwS5yO6aXvwg8auqNwS, biblioteca, eleven_v4_turbo con corchetes, tono de sargento), elegida por el usuario el 2-nov-2026. Ver canales/formula/cronicas_cod.md",
- "horario": {
-  "zona": "America/Mexico_City",
-  "hora_local": "13:00",
-  "utc": "19:00",
-  "ciclo_dias": 3,
-  "separacion_min_horas": 72,
-  "nota": "13:00 CDMX = 19:00 UTC (MX 13:00, CO 14:00, AR 16:00, ES 20:00 en invierno / 21:00 en verano): decisión del usuario del 11-nov-2026 para cubrir también a España a buena hora (antes 18:00 CDMX). Ciclo de 3 días. AJUSTABLE por Claude con datos: docs/publicacion.md § «Frecuencia y hora».",
-  "historial": [
-   {
-    "fecha": "2026-11-02",
-    "ciclo_dias": 3,
-    "hora_local": "18:00",
-    "motivo": "alta del canal; ritmo de arranque de 2 por semana por criterio, sin datos propios"
-   },
-   {
-    "fecha": "2026-11-11",
-    "ciclo_dias": 3,
+  "canal_id": "UCDQNcXrbVHkxUBHTCDQnD9w",
+  "nombre": "Expediente 141",
+  "estilo": "Call of Duty en español (alta 2-nov-2026, objetivo: patrocinio de Overgear). Fórmula de Warcraft/Tamriel = motor SECUENCIA YT (gameplay por beat con yt-dlp) + pegatinas reales + fichas translúcidas con la interfaz de CoD + MG nuevos por guion + mapas reales con ruta + sonido original del juego + OST oficial. Ejes con datos: listas de lo ELIMINADO/secretos de Zombies, personajes y villanos explicados, recopilaciones largas «para dormir». Voz: Damián de ElevenLabs (BPwS5yO6aXvwg8auqNwS, biblioteca, eleven_v4_turbo con corchetes, tono de sargento), elegida por el usuario el 2-nov-2026. Ver canales/formula/cronicas_cod.md",
+  "horario": {
+    "zona": "America/Mexico_City",
     "hora_local": "13:00",
-    "motivo": "el usuario: publicar a la 1 de la tarde (antes 18:00) para cubrir también al público de España a buena hora"
-   }
-  ]
- },
- "publicados": [
-  {
-   "video": "cod_mw4_secretos",
-   "id": "T95SAXHHl10",
-   "titulo": "Los 25 SECRETOS que Modern Warfare 4 te escondió",
-   "subido": "2026-11-03",
-   "programado_original": "2026-11-04T00:00:00Z",
-   "visibilidad": "public",
-   "publicado": "2026-11-03T20:29:14Z",
-   "estado": "publicado",
-   "nota": "salió antes de lo programado: el usuario lo publicó a mano el 3-nov 14:29 CDMX (estaba para las 18:00); la métrica usa la fecha real",
-   "formato": "lista de 25 secretos (cuenta regresiva), 16:59, SECUENCIA YT, voz Damián; gancho saturado de MG y pegatinas",
-   "reemplaza": "agTIwVlWD1I (versión del 2-nov con tramos vacíos; borrada de YouTube el 3-nov con el OK del usuario)"
+    "utc": "19:00",
+    "ciclo_dias": 3,
+    "separacion_min_horas": 72,
+    "nota": "13:00 CDMX = 19:00 UTC (MX 13:00, CO 14:00, AR 16:00, ES 20:00 en invierno / 21:00 en verano): decisión del usuario del 11-nov-2026 para cubrir también a España a buena hora (antes 18:00 CDMX). Ciclo de 3 días. AJUSTABLE por Claude con datos: docs/publicacion.md § «Frecuencia y hora».",
+    "historial": [
+      {
+        "fecha": "2026-11-02",
+        "ciclo_dias": 3,
+        "hora_local": "18:00",
+        "motivo": "alta del canal; ritmo de arranque de 2 por semana por criterio, sin datos propios"
+      },
+      {
+        "fecha": "2026-11-11",
+        "ciclo_dias": 3,
+        "hora_local": "13:00",
+        "motivo": "el usuario: publicar a la 1 de la tarde (antes 18:00) para cubrir también al público de España a buena hora"
+      }
+    ]
   },
-  {
-   "video": "cod_mandela",
-   "id": "XL3MZ4Oj7Ko",
-   "titulo": "Los 20 EFECTOS MANDELA más raros de Call of Duty",
-   "subido": "2026-11-03",
-   "visibilidad": "public",
-   "programado": "2026-11-07T00:00:00Z",
-   "formato": "lista de 20 efectos Mandela (cuenta regresiva), 14:20, SECUENCIA YT, voz Damián; misma fórmula que MW4 cambiando el tema",
-   "nota": "referencia Fellow ×41,6 (MUHIbSFqEyg); 7 sonidos nombrados audibles; miniatura Flow «EFECTO MANDELA / NUNCA PASÓ»",
-   "publicado": "2026-11-07T00:00:34Z",
-   "estado": "publicado"
+  "publicados": [
+    {
+      "video": "cod_mw4_secretos",
+      "id": "T95SAXHHl10",
+      "titulo": "Los 25 SECRETOS que Modern Warfare 4 te escondió",
+      "subido": "2026-11-03",
+      "programado_original": "2026-11-04T00:00:00Z",
+      "visibilidad": "public",
+      "publicado": "2026-11-03T20:29:14Z",
+      "estado": "publicado",
+      "nota": "salió antes de lo programado: el usuario lo publicó a mano el 3-nov 14:29 CDMX (estaba para las 18:00); la métrica usa la fecha real",
+      "formato": "lista de 25 secretos (cuenta regresiva), 16:59, SECUENCIA YT, voz Damián; gancho saturado de MG y pegatinas",
+      "reemplaza": "agTIwVlWD1I (versión del 2-nov con tramos vacíos; borrada de YouTube el 3-nov con el OK del usuario)",
+      "prueba": "arranque: lista de secretos de un solo juego (MW4), canal en 0"
+    },
+    {
+      "video": "cod_mandela",
+      "id": "XL3MZ4Oj7Ko",
+      "titulo": "Los 20 EFECTOS MANDELA más raros de Call of Duty",
+      "subido": "2026-11-03",
+      "visibilidad": "public",
+      "programado": "2026-11-07T00:00:00Z",
+      "formato": "lista de 20 efectos Mandela (cuenta regresiva), 14:20, SECUENCIA YT, voz Damián; misma fórmula que MW4 cambiando el tema",
+      "nota": "referencia Fellow ×41,6 (MUHIbSFqEyg); 7 sonidos nombrados audibles; miniatura Flow «EFECTO MANDELA / NUNCA PASÓ»",
+      "publicado": "2026-11-07T00:00:34Z",
+      "estado": "publicado",
+      "prueba": "tema: efectos Mandela de todo CoD (misma lista que MW4, cambia el tema)"
+    },
+    {
+      "video": "cod_misterios",
+      "id": "-4fHC9P5Hw0",
+      "titulo": "Los 30 MISTERIOS más raros de Call of Duty",
+      "visibilidad": "public",
+      "formato": "lista 30 misterios ~24 min (familia Mandela)",
+      "nota": "miniatura Flow «30 MISTERIOS / SIN RESOLVER» (hombre de traje de MW3 + cara de Alcatraz) aplicada el 10-nov; salió antes de lo programado: el usuario lo publicó a mano el 11-nov 15:51 CDMX (estaba para las 18:00); la métrica usa la fecha real",
+      "publicado": "2026-11-11T21:51:26Z",
+      "estado": "publicado",
+      "programado_original": "2026-11-12T00:00:00Z",
+      "prueba": "duración y largo de lista: 30 misterios en ~24 min (familia Mandela)"
+    },
+    {
+      "video": "cod_mandela2",
+      "id": "8xOoO4YwA2c",
+      "titulo": "Los 20 EFECTOS MANDELA de Call of Duty que TÚ recordaste (parte 2)",
+      "subido": "2026-11-14",
+      "visibilidad": "public",
+      "programado": "2026-11-14T22:00:00Z",
+      "estado": "programado",
+      "formato": "lista de 20 efectos Mandela (cuenta regresiva), 15:27, SECUENCIA YT, voz Damián; parte 2 de la serie: misma fórmula cambiando UNA variable (4 efectos mandados por la gente, con su comentario en pantalla)",
+      "nota": "miniatura Flow «EFECTO MANDELA 2 / NUNCA PASÓ» con Gaz in-game + M1911; medir a 7 días contra la parte 1 (XL3MZ4Oj7Ko)",
+      "publicado": "2026-11-14T22:00:10Z",
+      "prueba": "parte 2: 4 de los 20 efectos mandados por la gente («que TÚ recordaste»)"
+    },
+    {
+      "video": "cod_villanos",
+      "id": "d89Pw9AT4_o",
+      "titulo": "Cómo murió REALMENTE cada villano de Call of Duty",
+      "subido": "2026-11-17",
+      "visibilidad": "private",
+      "programado": "2026-11-18T19:00:00Z",
+      "estado": "programado",
+      "formato": "lista de 20 villanos (cuenta regresiva), 17:31, SECUENCIA YT, voz Damián; cambia el EJE respecto a Mandela (de secretos a personajes); 3 críticas con contraburla + 3 agradecimientos en pantalla",
+      "nota": "miniatura Flow «ASÍ MURIERON» con Makarov in-game + Shepherd tachado y sello MUERTE CONFIRMADA; medir a 7 días contra Mandela 1 y 2",
+      "prueba": "eje: personajes (villanos) en vez de secretos"
+    },
+    {
+      "video": "cod_mandela3",
+      "id": "zgg3JwjyAjg",
+      "titulo": "Los 20 EFECTOS MANDELA de Call of Duty, parte 3",
+      "subido": "2026-11-19",
+      "visibilidad": "private",
+      "programado": "2026-11-21T19:01:00Z",
+      "estado": "programado",
+      "formato": "lista de 20 efectos Mandela (cuenta regresiva), 16:35, SECUENCIA YT, voz Damián + PRUEBA DEL INTRUSO «Turbo» (voz H1 de ElevenLabs, cuenta 4) que le roba el micro en el n.º 12; 7 comentarios (agradecimientos + contraburlas a @jesuspachano3482 y @felixhd7436); citas de audio del juego (Reznov, «50 000», No Russian en inglés y japonés), arregladas: en la 1.ª versión no sonaban",
+      "nota": "sustituye al privado qCdZuB3iCs8 (borrado el 19-nov, mismo hueco); miniatura Flow «EFECTO MANDELA 3 / NUNCA PASÓ»; 19:01 por el candado de 72 h; no monetizado; LEER COMENTARIOS sobre Turbo hacia el 28-nov («QUE SE QUEDE» / «FUERA TURBO») para decidir si se queda; medir a 7 días contra Mandela 1 y 2",
+      "prueba": "parte 3 + intruso Turbo (voz H1) en el n.º 12"
+    },
+    {
+      "video": "cod_mandela_zombies",
+      "id": "2IMKj6fClXM",
+      "titulo": "Los 20 EFECTOS MANDELA de los Zombies de Call of Duty",
+      "subido": "2026-11-22",
+      "visibilidad": "private",
+      "programado": "2026-11-24T19:02:00Z",
+      "estado": "programado",
+      "formato": "lista de 20 efectos Mandela del modo Zombies (cuenta regresiva), 15:29, SECUENCIA YT, voz Damián; 2 efectos de espectadores (Ray Gun en Little Resistance de @SargentoCaboose, Thundergun en Numbers de @estebancastillo67532); 9 comentarios (5 agradecimientos + contraburlas a @eltiorandomml8930 y @ryuzakiletrasymas115); citas del juego (Nixon «Oh my God!», Nikolai «Some things are forgotten… for a reason!», voz al revés de las estatuas) + taladro de Verrückt; MG nuevos consola y golpes; OST de Zombies (Kevin Sherwood, Treyarch)",
+      "nota": "19:02 por el candado de 72 h tras mandela3 (19:01); miniatura Flow «ZOMBIES / NUNCA PASÓ» con las estatuas Shisa y la Ray Gun; no monetizado; medir a 7 días contra Mandela 1-3",
+      "prueba": "universo: efectos Mandela solo del modo Zombies"
+    },
+    {
+      "video": "cod_protagonistas",
+      "id": "MR77GouPeDo",
+      "titulo": "Cómo acabó REALMENTE cada protagonista de Call of Duty",
+      "subido": "2026-11-24",
+      "visibilidad": "private",
+      "programado": "2026-11-27T19:03:00Z",
+      "estado": "programado",
+      "formato": "cuenta regresiva de 20 protagonistas (Reyes → Price de MW4), 16:27, SECUENCIA YT, voz Damián plana; 7 citas originales (Shepherd «one less loose end», Reznov, Soap, Bell, Archer/Gaz, funeral de Soap, Price «Hold the line») comprobadas con Whisper en la mezcla; 6 comentarios (4 agradecimientos + contraburlas a @andreshico1220 y @HdadDelJubileoensuEsperanza) + voto de @v5x777 en el cierre; MG nuevos placa y servicio; OST oficial de 11 juegos",
+      "nota": "19:03 por el candado de 72 h (mandela_zombies salió a las 19:02:18); miniatura Flow «ASÍ / ACABARON» con Price K.I.A.; no monetizado; medir a 7 días contra «Cómo murió cada villano»",
+      "prueba": "eje personajes con protagonistas («Cómo acabó REALMENTE cada…»)"
+    },
+    {
+      "video": "cod_zombies_eliminado",
+      "id": "upGOacb9se8",
+      "titulo": "Las 20 cosas ELIMINADAS de los Zombies de Call of Duty",
+      "subido": "2026-11-29",
+      "visibilidad": "private",
+      "programado": "2026-11-30T19:04:00Z",
+      "estado": "programado",
+      "formato": "cuenta regresiva de 20 cosas cortadas de Zombies (Amm-O-Matic → DLC 5 de Black Ops 2), 14:44, SECUENCIA YT, voz Damián plana; 6 citas originales (Nikolai, jingle de Juggernog, Fire Sale de Samantha, JFK en Five, Kaboom/Instakill, Blundell sobre París) comprobadas con Whisper en la mezcla; 5 agradecimientos + 2 contraburlas (@elcatpan7221, @syphonfilterseductiongamep9304) + pregunta de @urielromero5532; MG nuevos borrado y carpeta; OST oficial de Zombies (Sherwood, Tuey)",
+      "nota": "variable cambiada respecto a Mandela Zombies: «lo que nunca llegaste a ver» (R46); miniatura Flow «ZOMBIES» + sello ELIMINADO + Torre Eiffel; no monetizado; medir a 7 días contra Mandela Zombies (7 773 vistas en ~5 d)",
+      "prueba": "ángulo dentro de Zombies: de «lo que recuerdas mal» a «lo que nunca llegaste a ver» (contenido cortado, R46)"
+    },
+    {
+      "video": "cod_villanos_zombies",
+      "id": "1D9elSkiUL8",
+      "titulo": "Los 20 VILLANOS de los Zombies de Call of Duty",
+      "subido": "2026-12-04",
+      "visibilidad": "private",
+      "programado": "2026-12-04T19:05:00Z",
+      "estado": "programado",
+      "formato": "cuenta regresiva de 20 villanos de Zombies y su final real (Zakhaev → Monty), 15:06, SECUENCIA YT + mg_cod + Kit Atlas 3D en 4 tomas con clips reales, voz Damián plana; 11 citas originales (Richtofen, Von List, Yuri, Modi, Avogadro, Brutus, Monty, Maxis, Zykov por la radio, Zykov, Peck «Oopsie») comprobadas con Whisper en la mezcla FINAL; corrección aceptada de la Thundergun (@ericlh2756, @wiztayloryt3148, @luisvilchez8248), contraburlas (@PedrodavidPerezdiaz, @rambostallone668), agradecimientos con remate (@AlexSaidd-f7b, @MalPortao, @mcfoxy8886, @DEPREDADOR.X, @bapprime_), queja justa de @nyzva; 6 animaciones nuevas R48 (misteriosa, bobina, remitente, rastreo, operador, sensor); OST oficial de Zombies",
+      "nota": "19:05 por el candado de 72 h (ELIMINADAS salió el 30-nov 19:04Z); miniatura Flow Monty con la bufanda + expediente de Peck «POR UNA PIZZA»; revisar-master con 27 hallazgos arreglados y re-render; el usuario vio el MASTER y lo aprobó («esta perfecto»); no monetizado; medir a 7 días contra «Las 20 cosas ELIMINADAS» y «cod_villanos» (campañas)",
+      "prueba": "cambia el universo del eje villanos: de las campañas (cod_villanos, 17-nov) a Zombies"
+    },
+    {
+      "video": "cod_bo3_cortado",
+      "id": "jw-mbSLdx34",
+      "titulo": "Los 20 secretos CORTADOS de Black Ops 3 Zombies",
+      "subido": "2026-12-09",
+      "visibilidad": "private",
+      "programado": "2026-12-10T19:06:00Z",
+      "estado": "programado",
+      "formato": "cuenta regresiva de 20 cosas cortadas de los Zombies de BO3 (documentos de diseño filtrados, versiones alfa y archivos del juego), 14:18, SECUENCIA YT + mg_cod con 4 MG nuevos (nota_dev, calendario, ensamblaje, afinidad), sin Kit Atlas; voz Damián; 3 citas (Dempsey «Mark 3», la gallina, el Siervo Apoticón) comprobadas con Whisper en la mezcla FINAL; 11 comentarios (2 críticas con burla); promo final a ELIMINADAS",
+      "nota": "subido 9-dic 22:3x con 2 días de atraso del ciclo (tocaba 7-dic); hueco 72 h ok"
+    }
+  ],
+  "ideas": {
+    "idioma": "es",
+    "region": "MX",
+    "busquedas": [
+      "secretos call of duty zombies",
+      "curiosidades call of duty",
+      "lore call of duty zombies explicado",
+      "easter eggs call of duty",
+      "black ops 7 secretos",
+      "historia de call of duty",
+      "que paso con price call of duty",
+      "contenido eliminado call of duty"
+    ],
+    "competidores": [
+      "UCC-lDoUkeQatuPdBzWURV7A",
+      "UCfZLWn1f5U4yeBFYzpXe_1A",
+      "UCD8Rqla16BQ2wqzQ_lG42ng",
+      "UC1UkMXr8lTHXdpKeE0ha83Q",
+      "UCffsCsXLSYObWFM8wf6vYSw",
+      "UCu5gJnomK940WaZw6eGsYhQ",
+      "UCXcqsCSJzyC4JSb-5ORzuOQ",
+      "UCl-7he6koqg0QaVtnVgtpxA",
+      "UCKZnBXFvfIArHTAgalmP7zg",
+      "UCqCGmUbohDzDWmGQ-u3IssQ",
+      "UCCuKxuH8z79Fdxso0EshInw",
+      "UC94Y9rSXP6XHUwCQvOmn47g"
+    ],
+    "dias": 60,
+    "min_vistas": 1000,
+    "filtro": [
+      "call of duty",
+      "cod",
+      "zombies",
+      "black ops",
+      "warzone",
+      "modern warfare",
+      "price",
+      "makarov",
+      "easter egg",
+      "secreto",
+      "curiosidad",
+      "historia",
+      "lore",
+      "eliminado"
+    ],
+    "competidores_nombres": {
+      "UCffsCsXLSYObWFM8wf6vYSw": "J. NARANJITO",
+      "UCu5gJnomK940WaZw6eGsYhQ": "Nith",
+      "UCXcqsCSJzyC4JSb-5ORzuOQ": "Sancruje",
+      "UCl-7he6koqg0QaVtnVgtpxA": "FrontClover",
+      "UCKZnBXFvfIArHTAgalmP7zg": "jarskate",
+      "UCqCGmUbohDzDWmGQ-u3IssQ": "El Gallagher",
+      "UCCuKxuH8z79Fdxso0EshInw": "zKarma",
+      "UC94Y9rSXP6XHUwCQvOmn47g": "MikelRid"
+    },
+    "competidores_nota": "3-dic-2026: el usuario aprobó sumar los competidores en español de la investigación R45 (Naranjito, Nith, Sancruje, FrontClover, jarskate, El Gallagher, zKarma, MikelRid)."
   },
-  {
-   "video": "cod_misterios",
-   "id": "-4fHC9P5Hw0",
-   "titulo": "Los 30 MISTERIOS más raros de Call of Duty",
-   "visibilidad": "public",
-   "formato": "lista 30 misterios ~24 min (familia Mandela)",
-   "nota": "miniatura Flow «30 MISTERIOS / SIN RESOLVER» (hombre de traje de MW3 + cara de Alcatraz) aplicada el 10-nov; salió antes de lo programado: el usuario lo publicó a mano el 11-nov 15:51 CDMX (estaba para las 18:00); la métrica usa la fecha real",
-   "publicado": "2026-11-11T21:51:26Z",
-   "estado": "publicado",
-   "programado_original": "2026-11-12T00:00:00Z"
-  },
-  {
-   "video": "cod_mandela2",
-   "id": "8xOoO4YwA2c",
-   "titulo": "Los 20 EFECTOS MANDELA de Call of Duty que TÚ recordaste (parte 2)",
-   "subido": "2026-11-14",
-   "visibilidad": "public",
-   "programado": "2026-11-14T22:00:00Z",
-   "estado": "programado",
-   "formato": "lista de 20 efectos Mandela (cuenta regresiva), 15:27, SECUENCIA YT, voz Damián; parte 2 de la serie: misma fórmula cambiando UNA variable (4 efectos mandados por la gente, con su comentario en pantalla)",
-   "nota": "miniatura Flow «EFECTO MANDELA 2 / NUNCA PASÓ» con Gaz in-game + M1911; medir a 7 días contra la parte 1 (XL3MZ4Oj7Ko)",
-   "publicado": "2026-11-14T22:00:10Z"
-  },
-  {
-   "video": "cod_villanos",
-   "id": "d89Pw9AT4_o",
-   "titulo": "Cómo murió REALMENTE cada villano de Call of Duty",
-   "subido": "2026-11-17",
-   "visibilidad": "private",
-   "programado": "2026-11-18T19:00:00Z",
-   "estado": "programado",
-   "formato": "lista de 20 villanos (cuenta regresiva), 17:31, SECUENCIA YT, voz Damián; cambia el EJE respecto a Mandela (de secretos a personajes); 3 críticas con contraburla + 3 agradecimientos en pantalla",
-   "nota": "miniatura Flow «ASÍ MURIERON» con Makarov in-game + Shepherd tachado y sello MUERTE CONFIRMADA; medir a 7 días contra Mandela 1 y 2"
-  },
-  {
-   "video": "cod_mandela3",
-   "id": "zgg3JwjyAjg",
-   "titulo": "Los 20 EFECTOS MANDELA de Call of Duty, parte 3",
-   "subido": "2026-11-19",
-   "visibilidad": "private",
-   "programado": "2026-11-21T19:01:00Z",
-   "estado": "programado",
-   "formato": "lista de 20 efectos Mandela (cuenta regresiva), 16:35, SECUENCIA YT, voz Damián + PRUEBA DEL INTRUSO «Turbo» (voz H1 de ElevenLabs, cuenta 4) que le roba el micro en el n.º 12; 7 comentarios (agradecimientos + contraburlas a @jesuspachano3482 y @felixhd7436); citas de audio del juego (Reznov, «50 000», No Russian en inglés y japonés), arregladas: en la 1.ª versión no sonaban",
-   "nota": "sustituye al privado qCdZuB3iCs8 (borrado el 19-nov, mismo hueco); miniatura Flow «EFECTO MANDELA 3 / NUNCA PASÓ»; 19:01 por el candado de 72 h; no monetizado; LEER COMENTARIOS sobre Turbo hacia el 28-nov («QUE SE QUEDE» / «FUERA TURBO») para decidir si se queda; medir a 7 días contra Mandela 1 y 2"
-  },
-  {
-   "video": "cod_mandela_zombies",
-   "id": "2IMKj6fClXM",
-   "titulo": "Los 20 EFECTOS MANDELA de los Zombies de Call of Duty",
-   "subido": "2026-11-22",
-   "visibilidad": "private",
-   "programado": "2026-11-24T19:02:00Z",
-   "estado": "programado",
-   "formato": "lista de 20 efectos Mandela del modo Zombies (cuenta regresiva), 15:29, SECUENCIA YT, voz Damián; 2 efectos de espectadores (Ray Gun en Little Resistance de @SargentoCaboose, Thundergun en Numbers de @estebancastillo67532); 9 comentarios (5 agradecimientos + contraburlas a @eltiorandomml8930 y @ryuzakiletrasymas115); citas del juego (Nixon «Oh my God!», Nikolai «Some things are forgotten… for a reason!», voz al revés de las estatuas) + taladro de Verrückt; MG nuevos consola y golpes; OST de Zombies (Kevin Sherwood, Treyarch)",
-   "nota": "19:02 por el candado de 72 h tras mandela3 (19:01); miniatura Flow «ZOMBIES / NUNCA PASÓ» con las estatuas Shisa y la Ray Gun; no monetizado; medir a 7 días contra Mandela 1-3"
-  },
-  {
-   "video": "cod_protagonistas",
-   "id": "MR77GouPeDo",
-   "titulo": "Cómo acabó REALMENTE cada protagonista de Call of Duty",
-   "subido": "2026-11-24",
-   "visibilidad": "private",
-   "programado": "2026-11-27T19:03:00Z",
-   "estado": "programado",
-   "formato": "cuenta regresiva de 20 protagonistas (Reyes → Price de MW4), 16:27, SECUENCIA YT, voz Damián plana; 7 citas originales (Shepherd «one less loose end», Reznov, Soap, Bell, Archer/Gaz, funeral de Soap, Price «Hold the line») comprobadas con Whisper en la mezcla; 6 comentarios (4 agradecimientos + contraburlas a @andreshico1220 y @HdadDelJubileoensuEsperanza) + voto de @v5x777 en el cierre; MG nuevos placa y servicio; OST oficial de 11 juegos",
-   "nota": "19:03 por el candado de 72 h (mandela_zombies salió a las 19:02:18); miniatura Flow «ASÍ / ACABARON» con Price K.I.A.; no monetizado; medir a 7 días contra «Cómo murió cada villano»"
-  },
-  {
-   "video": "cod_zombies_eliminado",
-   "id": "upGOacb9se8",
-   "titulo": "Las 20 cosas ELIMINADAS de los Zombies de Call of Duty",
-   "subido": "2026-11-29",
-   "visibilidad": "private",
-   "programado": "2026-11-30T19:04:00Z",
-   "estado": "programado",
-   "formato": "cuenta regresiva de 20 cosas cortadas de Zombies (Amm-O-Matic → DLC 5 de Black Ops 2), 14:44, SECUENCIA YT, voz Damián plana; 6 citas originales (Nikolai, jingle de Juggernog, Fire Sale de Samantha, JFK en Five, Kaboom/Instakill, Blundell sobre París) comprobadas con Whisper en la mezcla; 5 agradecimientos + 2 contraburlas (@elcatpan7221, @syphonfilterseductiongamep9304) + pregunta de @urielromero5532; MG nuevos borrado y carpeta; OST oficial de Zombies (Sherwood, Tuey)",
-   "nota": "variable cambiada respecto a Mandela Zombies: «lo que nunca llegaste a ver» (R46); miniatura Flow «ZOMBIES» + sello ELIMINADO + Torre Eiffel; no monetizado; medir a 7 días contra Mandela Zombies (7 773 vistas en ~5 d)"
+  "estado": "2-nov-2026: canal nuevo de Call of Duty, renombrado de «GTA IV DLSS 5» a «Expediente 141» (@Expediente141); banner, descripción, palabras clave, idioma es-419 y país MX aplicados; foto de perfil = canales/arte/expediente141/LOGO_800.jpg (la sube el usuario en Studio). 1.er video: cod_mw4_secretos.",
+  "descripcion": "Expediente 141: los archivos clasificados de Call of Duty, en español.\n\nSecretos que los desarrolladores escondieron a plena vista, contenido eliminado, easter eggs de Zombies, y la historia completa de Price, Soap, Ghost, Makarov y todos los que dispararon primero y preguntaron después. Cada video es una investigación: clips del juego, mapas reales y su música y sonidos originales.\n\nNuevo expediente cada semana. Suscríbete y activa la campana para no perderte ninguno.\n\nCanal de fans, sin relación oficial con Activision ni con los estudios de Call of Duty.",
+  "palabras_clave": [
+    "call of duty",
+    "call of duty en español",
+    "modern warfare 4",
+    "mw4",
+    "black ops 7",
+    "cod zombies",
+    "secretos call of duty",
+    "easter eggs call of duty",
+    "lore call of duty",
+    "capitan price",
+    "historia de call of duty",
+    "curiosidades videojuegos",
+    "expediente 141"
+  ],
+  "idioma": "es-419",
+  "pais": "MX",
+  "banner": "canales/arte/expediente141/BANNER_2560x1440.jpg",
+  "logo": "canales/arte/expediente141/LOGO_800.jpg",
+  "handle": "@Expediente141",
+  "voz": {
+    "motor": "elevenlabs",
+    "voice_id": "BPwS5yO6aXvwg8auqNwS",
+    "nombre": "Damián - Deep, Rich & Resonant",
+    "pruebas": "canales/voces_prueba/cod_mw4/"
   }
- ],
- "ideas": {
-  "idioma": "es",
-  "region": "MX",
-  "busquedas": [
-   "secretos call of duty zombies",
-   "curiosidades call of duty",
-   "lore call of duty zombies explicado",
-   "easter eggs call of duty",
-   "black ops 7 secretos",
-   "historia de call of duty",
-   "que paso con price call of duty",
-   "contenido eliminado call of duty"
-  ],
-  "competidores": [
-   "UCC-lDoUkeQatuPdBzWURV7A",
-   "UCfZLWn1f5U4yeBFYzpXe_1A",
-   "UCD8Rqla16BQ2wqzQ_lG42ng",
-   "UC1UkMXr8lTHXdpKeE0ha83Q"
-  ],
-  "dias": 60,
-  "min_vistas": 1000,
-  "filtro": [
-   "call of duty",
-   "cod",
-   "zombies",
-   "black ops",
-   "warzone",
-   "modern warfare",
-   "price",
-   "makarov",
-   "easter egg",
-   "secreto",
-   "curiosidad",
-   "historia",
-   "lore",
-   "eliminado"
-  ]
- },
- "estado": "2-nov-2026: canal nuevo de Call of Duty, renombrado de «GTA IV DLSS 5» a «Expediente 141» (@Expediente141); banner, descripción, palabras clave, idioma es-419 y país MX aplicados; foto de perfil = canales/arte/expediente141/LOGO_800.jpg (la sube el usuario en Studio). 1.er video: cod_mw4_secretos.",
- "descripcion": "Expediente 141: los archivos clasificados de Call of Duty, en español.\n\nSecretos que los desarrolladores escondieron a plena vista, contenido eliminado, easter eggs de Zombies, y la historia completa de Price, Soap, Ghost, Makarov y todos los que dispararon primero y preguntaron después. Cada video es una investigación: clips del juego, mapas reales y su música y sonidos originales.\n\nNuevo expediente cada semana. Suscríbete y activa la campana para no perderte ninguno.\n\nCanal de fans, sin relación oficial con Activision ni con los estudios de Call of Duty.",
- "palabras_clave": [
-  "call of duty",
-  "call of duty en español",
-  "modern warfare 4",
-  "mw4",
-  "black ops 7",
-  "cod zombies",
-  "secretos call of duty",
-  "easter eggs call of duty",
-  "lore call of duty",
-  "capitan price",
-  "historia de call of duty",
-  "curiosidades videojuegos",
-  "expediente 141"
- ],
- "idioma": "es-419",
- "pais": "MX",
- "banner": "canales/arte/expediente141/BANNER_2560x1440.jpg",
- "logo": "canales/arte/expediente141/LOGO_800.jpg",
- "handle": "@Expediente141",
- "voz": {
-  "motor": "elevenlabs",
-  "voice_id": "BPwS5yO6aXvwg8auqNwS",
-  "nombre": "Damián - Deep, Rich & Resonant",
-  "pruebas": "canales/voces_prueba/cod_mw4/"
- }
 }

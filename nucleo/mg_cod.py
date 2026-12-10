@@ -56,6 +56,15 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       franja «al otro lado»; camafeos con cara; interruptor del PROYECTOR; pasos aparece/entra/
                                       sale/queda/objeto/cruza/aviso/apaga/cara/rotulo/destella; modos vivo | registro |
                                       emergencia; el ÚNICO con apagón CRT + clic + «SEÑAL PERDIDA» (velo .65 a cuadro entero)
+  --- 9-dic-2026, cod_bo3_cortado (R48; hoja de prueba videos/cod_bo3_cortado/previews/anim_nueva_hoja.jpg):
+  nota_dev(titulo, lineas, dlc, resalta, sello) DOCUMENTO INTERNO FILTRADO rehecho: hoja de papel que sube, líneas a máquina
+                                      una por marca, MARCADOR amarillo en las `resalta`, sello rojo CORTADO en la marca n
+  calendario(total, cats, juego_final) CALENDARIO MAYA de piedra: anillo de gemas que se enciende por categoría (una por marca)
+                                      con contador; la última marca lo apaga con grietas y «EN EL JUEGO: 0»
+  ensamblaje(piezas, combustible)     EL TRAJE SE ARMA SOBRE TI: silueta en una estación con haz; casco/peto/brazo/hombro caen
+                                      del cielo uno por marca y encajan; barra de combustible; pastilla RECREACIÓN
+  afinidad(foto, nombres)             DOS ARMAS VIVAS: canto de apareamiento (ondas), ataque combinado (haces + estallido) y
+                                      LUTO (portador tachado a B/N, corazón gris que late)
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -3872,4 +3881,275 @@ def sensor(titulo, sujetos, pasos, sub=None, zona="ÉTER OSCURO", interruptor="P
                 r = 6
                 ImageDraw.Draw(out).ellipse((cx0 - r, cy0 - r, cx0 + r, cy0 + r), fill=(235, 255, 235, int(245 * (1 - (v - .64) / .36))))
         return _bgra(out, min(_eo(dt / .15), (dur - dt) / .35))
+    return fn
+
+
+# ------------------------------------------------------------------ 9-dic-2026, cod_bo3_cortado (R48: cuatro MG nuevos)
+_PAPEL, _TINTA, _MARCADOR = (234, 226, 204), (34, 32, 30), (255, 226, 64)
+
+
+def nota_dev(titulo, lineas, cabecera="NOTA DE DESARROLLO", dlc="", resalta=(), sello="CORTADO", w=980, giro=-1.6):
+    """DOCUMENTO INTERNO FILTRADO rehecho como MG propio (nunca la hoja ajena): hoja de papel que sube con sombra, cabecera
+    mecanografiada (`cabecera` · `dlc`), `titulo` y una línea por marca en máquina de escribir; las líneas de `resalta`
+    (índices) reciben una pasada de MARCADOR amarillo al aparecer; la marca n (tras la última línea) estampa `sello` rojo
+    (CORTADO | CAMBIADO | NUNCA SALIÓ …). Pastilla ámbar «DOCUMENTO INTERNO FILTRADO» siempre visible."""
+    fC = fuente("mb", 22)
+    fT = ajustar(titulo.upper(), "b", 60, w - 120, peso="Bold Condensed")
+    fL = fuente("mb", 36)
+    fP = fuente("mb", 22)
+    filas = []
+    for i, s in enumerate(lineas):
+        for j, p in enumerate(_parte(s, fL, w - 130, maxl=4)):
+            filas.append((i, p, j == 0))
+    h = 220 + 54 * len(filas) + 120
+    M = 90
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, len(lineas) + 1, t0=.6, paso=1.0)
+        W, H = w + 2 * M, h + 2 * M
+        hoja = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sh = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(sh).rectangle((M + 14, M + 18, M + w + 14, M + h + 18), fill=120)
+        hoja.putalpha(sh.filter(ImageFilter.GaussianBlur(14)))
+        hoja = Image.composite(Image.new("RGBA", (W, H), (0, 0, 0, 255)), Image.new("RGBA", (W, H), (0, 0, 0, 0)), hoja.getchannel("A"))
+        d = ImageDraw.Draw(hoja)
+        d.rectangle((M, M, M + w, M + h), fill=_PAPEL + (250,))
+        for k in range(M + 210, M + h - 40, 54):                       # renglones tenues
+            d.line([(M + 50, k + 30), (M + w - 40, k + 30)], fill=(160, 170, 190, 70), width=1)
+        d.line([(M + 40, M), (M + 40, M + h)], fill=(200, 90, 90, 90), width=2)   # margen rojo
+        cab = (cabecera + (" · " + dlc if dlc else "")).upper()
+        _txt(d, (M + 60, M + 48), cab[:int(max(0, (dt - .1) * 60))], fC, (90, 84, 76), "lm", 255, track=2)
+        d.line([(M + 60, M + 74), (M + w - 50, M + 74)], fill=(60, 56, 50, 200), width=2)
+        _txt(d, (M + 60, M + 136), titulo.upper()[:int(max(0, (dt - .25) * 40))], fT, _TINTA, "lm", 255)
+        y = M + 210
+        for i, p, primera in filas:
+            v = dt - mk[i]
+            if v >= 0:
+                n = int(v * 55)
+                if i in resalta and v > .1:
+                    u = _eo((v - .1) / .45)
+                    lx = _ancho(p, fL) * u
+                    d.rectangle((M + 56, y + 4, M + 64 + lx, y + 48), fill=_MARCADOR + (150,))
+                _txt(d, (M + 60, y + 26), p[:n], fL, _TINTA, "lm", 255)
+            y += 54
+        _pildora(d, M + w - 60, M + h - 44, "DOCUMENTO INTERNO FILTRADO", AMBAR, fP, 235, ancla="rm")
+        u = _eo(dt / .45)
+        out = hoja.rotate(giro * (1 + 1.5 * (1 - u)), center=(W / 2, H / 2), resample=Image.BICUBIC)
+        if sello:
+            _estampa(out, sello.upper(), W * .64, M + h * .52, dt - mk[len(lineas)], tam=96, giro=-12)
+        if u < 1:
+            capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            capa.alpha_composite(out, (0, int((1 - u) * 140)))
+            out = capa
+        return _bgra(out, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+def calendario(total=108, cats=3, juego_final=0, titulo="TABLERO DE DESAFÍOS", sub="SHADOWS OF EVIL · DISEÑO ORIGINAL", lado=720):
+    """CALENDARIO MAYA DE PIEDRA: disco tallado con `total` gemas en anillo repartidas en `cats` arcos; en la marca i se
+    enciende la categoría i (barrido gema a gema, cada una con su color) y el contador central sube; la marca `cats` apaga
+    todo a gris con grietas y el centro dice «EN EL JUEGO: `juego_final`» en rojo."""
+    cols = [(64, 214, 190), (246, 190, 52), (196, 92, 230), (120, 200, 255)]
+    fN = fuente("b", 120, "Bold Condensed")
+    fS = fuente("mb", 22)
+    fT = fuente("b", 40, "Bold Condensed")
+    M = 50
+    W, H = lado + 2 * M, lado + 2 * M + 110
+    cx, cy, R = W / 2, M + 90 + lado / 2, lado / 2 - 30
+    por = [total // cats + (1 if k < total % cats else 0) for k in range(cats)]
+    ini = [sum(por[:k]) for k in range(cats)]
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, cats + 1, t0=.6, paso=1.1)
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .35)
+        apag = dt >= mk[cats]
+        d.ellipse((cx - R - 26, cy - R - 26, cx + R + 26, cy + R + 26), fill=(72, 70, 64, int(235 * a)), outline=(30, 28, 26, int(255 * a)), width=6)
+        d.ellipse((cx - R + 40, cy - R + 40, cx + R - 40, cy + R - 40), fill=(58, 56, 52, int(235 * a)), outline=(30, 28, 26, int(255 * a)), width=4)
+        for k in range(24):                                            # glifos tallados del anillo interior
+            ang = k / 24 * 2 * math.pi
+            r1, r2 = R - 70, R - 110
+            d.line([(cx + r1 * math.cos(ang), cy + r1 * math.sin(ang)), (cx + r2 * math.cos(ang + .08), cy + r2 * math.sin(ang + .08))],
+                   fill=(36, 34, 30, int(200 * a)), width=4)
+        encendidas = 0
+        for g in range(total):
+            c = max(k for k in range(cats) if ini[k] <= g)
+            ang = -math.pi / 2 + g / total * 2 * math.pi
+            x, y = cx + R * math.cos(ang), cy + R * math.sin(ang)
+            v = dt - mk[c] - (g - ini[c]) * (.7 / por[c])
+            on = v >= 0 and not apag
+            s = 9
+            col = cols[c % len(cols)] if on else (110, 106, 98)
+            if on:
+                encendidas += 1
+                gl = Image.new("RGBA", (40, 40), (0, 0, 0, 0))
+                ImageDraw.Draw(gl).ellipse((8, 8, 32, 32), fill=col + (150,))
+                im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(5)), (int(x - 20), int(y - 20)))
+            d.polygon([(x, y - s), (x + s, y), (x, y + s), (x - s, y)], fill=col + (int(255 * a),), outline=(20, 20, 18, int(255 * a)))
+        if apag:                                                       # grietas al apagarse
+            v = dt - mk[cats]
+            rnd = np.random.default_rng(7)
+            for k in range(7):
+                ang = rnd.uniform(0, 2 * math.pi)
+                pts = [(cx, cy)]
+                r = 0
+                while r < R - 50:
+                    r += rnd.uniform(30, 70) * min(1, v / .5)
+                    ang += rnd.uniform(-.35, .35)
+                    pts.append((cx + r * math.cos(ang), cy + r * math.sin(ang)))
+                d.line(pts, fill=(18, 16, 14, 230), width=3)
+        _txt(d, (cx, M + 26), titulo, fT, BLANCO, "mm", 255 * a)
+        _txt(d, (cx, M + 64), sub, fS, AMBAR, "mm", 235 * a, track=2)
+        if apag:
+            _txt(d, (cx, cy - 26), "0", fN, ROJO, "mm", 255)
+            _txt(d, (cx, cy + 56), f"EN EL JUEGO: {juego_final}", fS, ROJO, "mm", 255, track=2)
+        else:
+            _txt(d, (cx, cy - 26), str(encendidas), fN, BLANCO, "mm", 255 * a)
+            _txt(d, (cx, cy + 56), f"DE {total} GEMAS", fS, HUESO, "mm", 235 * a, track=2)
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+def ensamblaje(piezas, titulo="TRAJE DE PODER", sub="SEGÚN LOS DOCUMENTOS · NUNCA SALIÓ", combustible="DIÉSEL", w=900, h=820):
+    """EL TRAJE SE ARMA SOBRE TI: silueta de soldado flotando sobre una estación con haz; en la marca i la pieza i
+    (casco | peto | brazo | hombro, en ese orden) cae del cielo con estela y encaja con destello y su nombre en píldora;
+    la marca n llena la barra de `combustible`. Pastilla «RECREACIÓN» siempre visible."""
+    fP = fuente("mb", 22)
+    fT = fuente("b", 46, "Bold Condensed")
+    M = 40
+    W, H = w + 2 * M, h + 2 * M
+    cx, base = W / 2, M + h - 120
+    METAL, FILO = (92, 104, 96), AMBAR
+    # (forma, caja final relativa al centro del cuerpo, etiqueta en x)
+    formas = [("casco", (-48, -330, 48, -238), 1), ("peto", (-92, -236, 92, -70), -1),
+              ("brazo", (104, -190, 176, -50), 1), ("hombro", (-156, -296, -62, -222), -1)]
+
+    def fn(dt, dur, marcas):
+        n = len(piezas)
+        mk = _llena(marcas, n + 1, t0=.6, paso=.9)
+        im, _ = _cristal(w, h, M=M, alfa=.55)
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        flota = 8 * math.sin(dt * 2.4)
+        by = base - 40 + flota
+        hz = Image.new("RGBA", (W, H), (0, 0, 0, 0))                     # haz de la estación
+        ImageDraw.Draw(hz).polygon([(cx - 140, base + 40), (cx + 140, base + 40), (cx + 60, M + 40), (cx - 60, M + 40)], fill=(120, 230, 255, 46))
+        im.alpha_composite(hz.filter(ImageFilter.GaussianBlur(18)))
+        d.ellipse((cx - 170, base + 20, cx + 170, base + 64), fill=(40, 60, 66, int(220 * a)), outline=(120, 230, 255, int(230 * a)), width=4)
+        sil = (180, 190, 186, int(150 * a))                             # silueta del soldado
+        d.ellipse((cx - 38, by - 320, cx + 38, by - 244), fill=sil)
+        d.polygon([(cx - 80, by - 236), (cx + 80, by - 236), (cx + 64, by - 70), (cx - 64, by - 70)], fill=sil)
+        d.line([(cx - 80, by - 226), (cx - 150, by - 90)], fill=sil, width=34)
+        d.line([(cx + 80, by - 226), (cx + 150, by - 90)], fill=sil, width=34)
+        d.line([(cx - 40, by - 72), (cx - 56, by + 30)], fill=sil, width=40)
+        d.line([(cx + 40, by - 72), (cx + 56, by + 30)], fill=sil, width=40)
+        for i, nombre in enumerate(piezas[:4]):
+            v = dt - mk[i]
+            if v < 0:
+                continue
+            forma, (x0, y0, x1, y1), lado = formas[i]
+            u = _eo(min(1, v / .45))
+            dy = (1 - u) * -(by + y0 + 200)
+            caja = (cx + x0, by + y0 + dy, cx + x1, by + y1 + dy)
+            if u < 1:                                                  # estela
+                d.rectangle((caja[0] + 10, caja[1] - 160, caja[2] - 10, caja[1]), fill=(246, 190, 52, 60))
+            if forma == "casco":
+                d.rounded_rectangle(caja, radius=30, fill=METAL + (255,), outline=FILO + (255,), width=4)
+                d.rectangle((caja[0] + 14, caja[1] + 36, caja[2] - 14, caja[1] + 52), fill=(120, 230, 255, 255))
+            elif forma == "peto":
+                d.polygon([(caja[0], caja[1]), (caja[2], caja[1]), (caja[2] - 18, caja[3]), (caja[0] + 18, caja[3])], fill=METAL + (255,), outline=FILO + (255,))
+                d.ellipse(((caja[0] + caja[2]) / 2 - 22, caja[1] + 50, (caja[0] + caja[2]) / 2 + 22, caja[1] + 94), fill=(120, 230, 255, 255))
+            elif forma == "brazo":
+                d.rounded_rectangle(caja, radius=16, fill=METAL + (255,), outline=FILO + (255,), width=4)
+                for k in range(3):
+                    d.line([(caja[0] + 20 + k * 26, caja[3]), (caja[0] + 20 + k * 26, caja[3] + 30)], fill=(120, 230, 255, 255), width=6)
+            else:
+                d.rectangle(caja, fill=METAL + (255,), outline=FILO + (255,), width=4)
+                for k in range(3):
+                    for j in range(2):
+                        d.ellipse((caja[0] + 12 + k * 28, caja[1] + 12 + j * 34, caja[0] + 34 + k * 28, caja[1] + 34 + j * 34), fill=(30, 30, 30, 255))
+            if .45 <= v < .75:                                         # destello al encajar
+                fl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                ImageDraw.Draw(fl).ellipse((caja[0] - 40, caja[1] - 40, caja[2] + 40, caja[3] + 40), fill=(255, 255, 230, int(200 * (1 - (v - .45) / .3))))
+                im.alpha_composite(fl.filter(ImageFilter.GaussianBlur(16)))
+            if v >= .45:
+                px = caja[2] + 30 if lado > 0 else caja[0] - 30
+                _pildora(d, px, (caja[1] + caja[3]) / 2, nombre.upper(), AMBAR, fP, 255 * _eo((v - .45) / .25), ancla="lm" if lado > 0 else "rm")
+        _txt(d, (M + 40, M + 46), titulo, fT, BLANCO, "lm", 255 * a)
+        _txt(d, (M + 40, M + 90), sub, fP, AMBAR, "lm", 235 * a, track=2)
+        _pildora(d, W - M - 30, M + 46, "RECREACIÓN", ROJO, fP, 240 * a, ancla="rm")
+        v = dt - mk[n]
+        bx0, bx1, byy = M + 60, W - M - 60, H - M - 40
+        d.rectangle((bx0, byy - 14, bx1, byy + 14), outline=HUESO + (int(200 * a),), width=2)
+        if v >= 0:
+            d.rectangle((bx0 + 4, byy - 10, bx0 + 4 + (bx1 - bx0 - 8) * _eo(v / 1.2), byy + 10), fill=AMBAR + (235,))
+        _txt(d, (bx0, byy - 34), combustible, fP, HUESO, "lm", 230 * a, track=2)
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+def afinidad(foto, nombres=("PORTADOR 1", "PORTADOR 2"), arma="SIERVO APOTICÓN", w=1400, h=560):
+    """DOS ARMAS VIVAS QUE SE BUSCAN: dos tarjetas (la misma `foto` del arma, una a cada lado, con su portador); marca 0 =
+    CANTO DE APAREAMIENTO (ondas que viajan de una a otra), marca 1 = ATAQUE COMBINADO (dos haces que se juntan en un
+    estallido violeta), marca 2 = el portador derecho cae (tarjeta a B/N con X) y el arma izquierda GUARDA LUTO (corazón gris
+    que late lento + sello). Pastilla «SEGÚN LOS DOCUMENTOS» siempre visible."""
+    VIO = (178, 96, 255)
+    lado = 300
+    img, img_bn = _retrato(foto, lado), _retrato(foto, lado, bn=True)
+    fP = fuente("mb", 30)   # 9-dic: 22 no se leía en el celular
+    fN = fuente("b", 40, "Bold Condensed")
+    M = 40
+    W, H = w + 2 * M, h + 2 * M
+    xs = (M + 60, W - M - 60 - lado)
+    y0 = M + 120
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 3, t0=.8, paso=1.4)
+        im, _ = _cristal(w, h, M=M, alfa=.6)
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        muerto = dt >= mk[2]
+        for k, x in enumerate(xs):
+            b = img_bn if (k == 1 and muerto) else img
+            c = b.copy()
+            c.putalpha(c.getchannel("A").point(lambda v: int(v * a)))
+            im.alpha_composite(c, (int(x), int(y0)))
+            d.rectangle((x - 2, y0 - 2, x + lado + 1, y0 + lado + 1), outline=(VIO if not (k == 1 and muerto) else GRIS) + (int(220 * a),), width=3)
+            _txt(d, (x + lado / 2, y0 + lado + 34), nombres[k], fP, HUESO, "mm", 235 * a, track=2)
+        cx0, cx1, cy = xs[0] + lado + 20, xs[1] - 20, y0 + lado / 2
+        v0 = dt - mk[0]
+        if 0 <= v0 and dt < mk[2]:                                     # canto: ondas que viajan
+            for k in range(5):
+                u = ((v0 * .6 + k / 5) % 1)
+                x = cx0 + (cx1 - cx0) * u
+                pts = [(x + j * 5, cy + 44 * math.sin((x + j * 5) / 18 + dt * 6) * math.sin(u * math.pi)) for j in range(-12, 13)]
+                d.line(pts, fill=VIO + (int(240 * math.sin(u * math.pi)),), width=6)
+            _txt(d, ((cx0 + cx1) / 2, y0 - 34), "CANTO DE APAREAMIENTO", fN, VIO, "mm", 255 * _eo(v0 / .3))
+        v1 = dt - mk[1]
+        if 0 <= v1 < 1.4:                                              # ataque combinado
+            u = _eo(min(1, v1 / .4))
+            mx = (cx0 + cx1) / 2
+            d.line([(cx0, cy + 60), (cx0 + (mx - cx0) * u, cy + 120)], fill=(240, 220, 255, 255), width=8)
+            d.line([(cx1, cy + 60), (cx1 - (cx1 - mx) * u, cy + 120)], fill=(240, 220, 255, 255), width=8)
+            if u >= 1:
+                r = 40 + 120 * _eo((v1 - .4) / .5)
+                fl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                ImageDraw.Draw(fl).ellipse((mx - r, cy + 120 - r, mx + r, cy + 120 + r), fill=VIO + (int(220 * max(0, 1 - (v1 - .4) / 1.0)),))
+                im.alpha_composite(fl.filter(ImageFilter.GaussianBlur(14)))
+                _txt(d, (mx, cy + 220), "ATAQUE COMBINADO", fP, BLANCO, "mm", 255 * max(0, 1 - (v1 - .9) / .5), track=2)
+        if muerto:
+            v2 = dt - mk[2]
+            x1 = xs[1]
+            u = _eo(min(1, v2 / .25))
+            d.line([(x1 + 20, y0 + 20), (x1 + 20 + (lado - 40) * u, y0 + 20 + (lado - 40) * u)], fill=ROJO + (255,), width=10)
+            d.line([(x1 + lado - 20, y0 + 20), (x1 + lado - 20 - (lado - 40) * u, y0 + 20 + (lado - 40) * u)], fill=ROJO + (255,), width=10)
+            lat = 1 + .08 * math.sin(v2 * 2.6)
+            hx, hy, s = xs[0] + lado / 2, y0 - 40, 34 * lat
+            d.polygon([(hx, hy + s), (hx - s * 1.1, hy - s * .1), (hx - s * .55, hy - s * .75), (hx, hy - s * .35),
+                       (hx + s * .55, hy - s * .75), (hx + s * 1.1, hy - s * .1)], fill=(150, 150, 156, 245))
+            _estampa(im, "LUTO", (cx0 + cx1) / 2, cy, v2 - .5, col=HUESO, tam=110, giro=-8)
+        _txt(d, (M + 40, M + 40), arma, fP, AMBAR, "lm", 235 * a, track=2)
+        _pildora(d, W - M - 30, M + 40, "SEGÚN LOS DOCUMENTOS", AMBAR, fP, 235 * a, ancla="rm")
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
     return fn

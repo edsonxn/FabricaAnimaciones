@@ -1,0 +1,802 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.395,
+  "tipo": "video",
+  "texto": "Esta arma está viva. Tiene nombre, y te habla. Y según los documentos internos de Treyarch, también iba a tener pareja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.395,
+  "t1": 17.485,
+  "tipo": "video",
+  "texto": "Si dos jugadores la llevaban, se llamaban con un canto de apareamiento. Y si uno moría, la otra guardaba luto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.485,
+  "t1": 25.295,
+  "tipo": "video",
+  "texto": "No es lo único. Una Caja Misteriosa que te tragaba. Un traje de combate que bajaba del cielo, pieza a pieza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.295,
+  "t1": 36.31,
+  "tipo": "video",
+  "texto": "Y una gallina, en el último mapa de la saga. Expediente ciento cuarenta y uno. Veinte secretos cortados de los Zombies de Black Ops 3.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 36.31,
+  "t1": 43.312,
+  "tipo": "video",
+  "texto": "Documentos de desarrollo filtrados, versiones alfa y archivos del juego. Nada de esto lo jugaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.312,
+  "t1": 51.19,
+  "tipo": "video",
+  "texto": "Empezamos en Morg City. Número veinte. La caja que te tragaba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.19,
+  "t1": 60.578,
+  "tipo": "video",
+  "texto": "En Shadows of Evil, la Caja Misteriosa iba a ser algo más que una tómbola. En el arte conceptual, la caja se abre como una boca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.578,
+  "t1": 68.728,
+  "tipo": "video",
+  "texto": "Y una nota de desarrollo lo explica: la caja podía comerse al jugador, y mandarlo diez segundos a una dimensión de bolsillo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.728,
+  "t1": 77.825,
+  "tipo": "video",
+  "texto": "Después, te escupía. En el juego final, la caja solo se traga tus novecientos cincuenta puntos. Como siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.825,
+  "t1": 88.526,
+  "tipo": "video",
+  "texto": "En el diecinueve, un calendario maya en plena Morg City. Un tablero de piedra con ciento ocho gemas, repartidas en tres categorías de desafíos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 88.526,
+  "t1": 93.866,
+  "tipo": "video",
+  "texto": "La recompensa: un deslizamiento que mataba de un golpe y soltaba una onda de choque.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 93.866,
+  "t1": 102.93,
+  "tipo": "video",
+  "texto": "Y se podía repetir, para ganar daño permanente. Ciento ocho gemas. Shadows of Evil salió con cero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.93,
+  "t1": 113.1,
+  "tipo": "video",
+  "texto": "Rhp escribió quince minutos después del último expediente: espero que no piense que soy un acosador. Soy el suscriptor trescientos treinta y seis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.1,
+  "t1": 120.33,
+  "tipo": "video",
+  "texto": "No lo pensábamos, Rhp. Ahora un poco. Y Daniel ya se vio todos los videos del canal,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.33,
+  "t1": 127.93,
+  "tipo": "video",
+  "texto": "desde Matamoros. Daniel, aquí tienes uno más. Sin excusas para dormir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.93,
+  "t1": 138.59,
+  "tipo": "video",
+  "texto": "Número dieciocho. Li'l Arnies en frascos. En el juego final, el Li'l Arnie es una granada: lo lanzas, y su pequeño monstruo hace el resto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.59,
+  "t1": 146.799,
+  "tipo": "video",
+  "texto": "En la nota de desarrollo, primero había que cazarlos, como en el juego de golpear topos, y guardarlos en un frasco de cristal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.799,
+  "t1": 153.339,
+  "tipo": "video",
+  "texto": "Al lanzarlo, el frasco se rompía y el Arnie se escapaba. A la ronda siguiente, a cazarlo otra vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.339,
+  "t1": 161.608,
+  "tipo": "video",
+  "texto": "Una granada con fecha de caducidad. En el diecisiete, un reencuentro que nunca pasó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 161.608,
+  "t1": 168.719,
+  "tipo": "video",
+  "texto": "La Ray Gun Mark Tres, el arma maravilla de Gorod Krovi, iba a volver en Revelations, el último mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 168.719,
+  "t1": 178.099,
+  "tipo": "video",
+  "texto": "No volvió. En Revelations están la Ray Gun y la Mark Dos. Pero Dempsey dejó grabado el saludo, para un arma que nunca iba a encontrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 178.099,
+  "t1": 188.372,
+  "tipo": "video",
+  "texto": "Escucha. Número dieciséis. Tres dificultades, y ropa por experiencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 188.372,
+  "t1": 197.435,
+  "tipo": "video",
+  "texto": "En la pre-alfa, el menú de Zombies tenía tres dificultades: Superviviente, Cazador y Exterminador. Y trajes para tus personajes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.435,
+  "t1": 206.597,
+  "tipo": "video",
+  "texto": "que se desbloqueaban con experiencia. En ese menú, Nero todavía se llamaba Blackstone. Black Ops 3 salió con una sola dificultad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 206.597,
+  "t1": 212.93,
+  "tipo": "video",
+  "texto": "Las dificultades volvieron en Black Ops 4. Los trajes, no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 212.93,
+  "t1": 222.419,
+  "tipo": "video",
+  "texto": "En el quince, munición que nunca llegó al Pack-a-Punch. Black Ops 3 salió con cinco municiones especiales: la de fuego, la de rayo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.419,
+  "t1": 231.458,
+  "tipo": "video",
+  "texto": "la de fuegos artificiales, la del muro de viento, y la que convierte a un zombi en tu aliado. En los documentos había más. Disco Inferno,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.458,
+  "t1": 240.257,
+  "tipo": "video",
+  "texto": "que ponía a bailar a los zombis. Dead Paint. Skymall. Y Honey Business: abejas. Abejas contra zombis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.257,
+  "t1": 249.197,
+  "tipo": "video",
+  "texto": "Lo único que quedó de ellas son unos archivos olvidados. Christian escribió que los videos del efecto, cito, Manuela,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.197,
+  "t1": 256.659,
+  "tipo": "video",
+  "texto": "fueron echos por gente que nunca jugó. Christian, Manuela es la vecina. El efecto se llama Mandela.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 256.659,
+  "t1": 267.866,
+  "tipo": "video",
+  "texto": "Y hechos lleva hache. Nosotros jugamos. Tú, al ahorcado. Y Luis dice que la miniatura del expediente anterior lo engañó, y que ya no va a mirar esa imagen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.866,
+  "t1": 275.43,
+  "tipo": "video",
+  "texto": "Luis, la Torre Eiffel de la miniatura salía en el puesto tres. Si te engañó, te fuiste en el cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.43,
+  "t1": 283.152,
+  "tipo": "video",
+  "texto": "Número catorce. El jardín asesino de Zetsubou No Shima. En la isla japonesa cultivas plantas con agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.152,
+  "t1": 291.382,
+  "tipo": "video",
+  "texto": "Pero los documentos describen una trampa: tanques de ciento quince líquido, aspersores sobre un jardín y, al activarla,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.382,
+  "t1": 300.308,
+  "tipo": "video",
+  "texto": "plantas carnívoras gigantes brotando del suelo. Se comían a los zombis. Y a ti, si te quedabas dentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.308,
+  "t1": 307.838,
+  "tipo": "video",
+  "texto": "Hoy el invernadero solo da plantas. Mucho más seguro. Mucho más aburrido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 307.838,
+  "t1": 317.0,
+  "tipo": "video",
+  "texto": "En el trece, botas para correr por las paredes. Der Eisendrache, el castillo. Los documentos hablan de unas botas absorbentes:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.0,
+  "t1": 323.818,
+  "tipo": "video",
+  "texto": "pisabas un charco de ciento quince, y podías correr por las paredes un rato, como en el multijugador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 323.818,
+  "t1": 334.655,
+  "tipo": "video",
+  "texto": "Y de caminos de escombros que se elevaban y se armaban solos, para abrir rutas nuevas. De eso quedó un puente roto, flotando junto al inicio. Míralo bien:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.655,
+  "t1": 341.853,
+  "tipo": "video",
+  "texto": "es el fantasma de un camino. Número doce. El Pack-a-Punch de Frankenstein.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 341.853,
+  "t1": 350.873,
+  "tipo": "video",
+  "texto": "En el castillo, el Pack-a-Punch se arma con los pilones de la tormenta. El plan original: juntar cinco piezas, una de ellas dentro del tranvía,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 350.873,
+  "t1": 360.758,
+  "tipo": "video",
+  "texto": "subir en elevador al tejado, y que un rayo despertara la máquina. Y el villano de ese castillo no iba a ser Groph. Iba a ser otro doctor:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 360.758,
+  "t1": 367.872,
+  "tipo": "video",
+  "texto": "Schuster. Groph se quedó con el papel. Y Schuster, ni con la radio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 367.872,
+  "t1": 376.492,
+  "tipo": "video",
+  "texto": "Flex añade que el cuarto pack de World at War no era solo París: el teatro acabó siendo Kino der Toten. Coincidimos, Flex:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 376.492,
+  "t1": 385.277,
+  "tipo": "video",
+  "texto": "tres mapas, un teatro, una costa y París. Y hoy, otra vez, el teatro tiene un secreto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.277,
+  "t1": 395.087,
+  "tipo": "video",
+  "texto": "En el once, una dimensión paralela en Revelations. Salas duplicadas. Lo que hacía un jugador en una, el otro lo veía como un fantasma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.087,
+  "t1": 403.064,
+  "tipo": "video",
+  "texto": "Y allí, los zombis iban diez rondas por delante. Los Apoticones del cielo también iban a tener macho y hembra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.064,
+  "t1": 412.042,
+  "tipo": "video",
+  "texto": "A la hembra la derribabas con un arpón, armado con piezas de cuatro islas, y luego cruzabas por su cuerda, como en una tirolesa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 412.042,
+  "t1": 420.43,
+  "tipo": "video",
+  "texto": "En el juego final, los Apoticones solo pasan volando. Y no son los únicos de esta lista que iban a tener género.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.43,
+  "t1": 429.178,
+  "tipo": "video",
+  "texto": "Número diez. Una trampa de crías de dragón. En Gorod Krovi, en Stalingrado, los dragones son de verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.178,
+  "t1": 438.907,
+  "tipo": "video",
+  "texto": "Y los documentos tenían una trampa: un faro que atraía a un enjambre de crías, que despedazaban todo a su paso, como pirañas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.907,
+  "t1": 446.015,
+  "tipo": "video",
+  "texto": "El fuego del dragón también iba a ser un recurso: munición de magma. Las crías nunca nacieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.015,
+  "t1": 454.11,
+  "tipo": "video",
+  "texto": "El dragón se quedó hijo único. John dice que estos videos le recuerdan su infancia con los Zombies,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 454.11,
+  "t1": 462.112,
+  "tipo": "video",
+  "texto": "y que son tremendas ediciones para un canal en desarrollo. Y Aron, que tarde o temprano se harán populares.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 462.112,
+  "t1": 470.43,
+  "tipo": "video",
+  "texto": "Aron, anotamos la profecía. Si se cumple, sales en el video del millón. Si no, en el de los mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 470.43,
+  "t1": 482.447,
+  "tipo": "video",
+  "texto": "En el nueve, la gallina de Revelations. En los archivos del último mapa hay un icono de una gallina, y una veintena de sonidos suyos: cacareos y aleteos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.447,
+  "t1": 488.557,
+  "tipo": "video",
+  "texto": "Iba a ser un cebo, como el de la araña de Zetsubou No Shima, mezclado con la gallina de Dead Ops Arcade.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 488.557,
+  "t1": 494.433,
+  "tipo": "video",
+  "texto": "En el gallinero del mapa hay dos huevos que solo se ven a través del portal de Kino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 494.433,
+  "t1": 506.596,
+  "tipo": "video",
+  "texto": "Y así cacareaba la gallina de los archivos. Número ocho. El escudo equivocado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 506.596,
+  "t1": 514.343,
+  "tipo": "video",
+  "texto": "En un tráiler y en las primeras partidas de Revelations aparecía el Escudo Cohete, el de Der Eisendrache.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 514.343,
+  "t1": 523.249,
+  "tipo": "video",
+  "texto": "En el juego final lo cambiaron por el Guard of Fafnir, el escudo de Gorod Krovi. Un mapa hecho con trozos de otros mapas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 523.249,
+  "t1": 533.14,
+  "tipo": "video",
+  "texto": "Y aun así, cambiaron el trozo. Titerito recuerda una campaña de zombis en Black Ops 3, que empieza con un helicóptero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.14,
+  "t1": 539.78,
+  "tipo": "video",
+  "texto": "Existe: se llama Nightmares, y salió en el juego. Por eso no está en esta lista, Titerito.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 539.78,
+  "t1": 549.085,
+  "tipo": "video",
+  "texto": "Aquí solo entra lo que nunca jugaste. En el siete, arañas que caían de los árboles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.085,
+  "t1": 558.414,
+  "tipo": "video",
+  "texto": "En Zetsubou No Shima, las arañas salen de agujeros. En los documentos, bajaban por su hilo desde las copas de los árboles y los tejados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 558.414,
+  "t1": 567.179,
+  "tipo": "video",
+  "texto": "Podían envolverte en un capullo. Y había huevos, y una araña madre con la marca de la viuda negra, rodeada de sus crías.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.179,
+  "t1": 572.93,
+  "tipo": "video",
+  "texto": "Si odias las arañas de esta isla, dale las gracias a quien recortó esto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 572.93,
+  "t1": 584.516,
+  "tipo": "video",
+  "texto": "Número seis. Los arcos de Der Eisendrache, en Revelations. Revelations recicla trozos de todos los mapas. Y en él está el soporte de los arcos del castillo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 584.516,
+  "t1": 591.699,
+  "tipo": "video",
+  "texto": "De adorno: no hace nada. Según los documentos, los cuatro arcos elementales iban a volver,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 591.699,
+  "t1": 602.93,
+  "tipo": "video",
+  "texto": "ganados en peleas contra minijefes, y usados contra el Hombre Sombra. Se quedó el soporte. Los arcos se perdieron en el viaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.93,
+  "t1": 609.47,
+  "tipo": "video",
+  "texto": "Emilio, nuevo en el canal, discrepa con los villanos: en Black Ops 2 la culpa no es solo de Maxis,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 609.47,
+  "t1": 615.817,
+  "tipo": "video",
+  "texto": "Richtofen también la tiene. Emilio, en los Zombies nadie es inocente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 615.817,
+  "t1": 626.377,
+  "tipo": "video",
+  "texto": "Y Dark asegura que todo buen zombero sabe que Cold War, Black Ops 6 y Black Ops 7 nunca debieron existir. Tranquilo, Dark. Hoy es Black Ops 3:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 626.377,
+  "t1": 635.15,
+  "tipo": "video",
+  "texto": "estás en zona segura. En el cinco, el teatro de Kino der Toten, pero a oscuras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 635.15,
+  "t1": 642.341,
+  "tipo": "video",
+  "texto": "En Revelations se iba a entrar por una grieta a una versión en sombras del teatro: la Arena Oscura.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 642.341,
+  "t1": 652.341,
+  "tipo": "video",
+  "texto": "Un jugador hacía desafíos de runas, de luz, fuego, electricidad, arma, sombra y sangre, mientras los demás lo ayudaban desde el mundo real.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 652.341,
+  "t1": 659.612,
+  "tipo": "video",
+  "texto": "Si tardaba, la arena se volvía mortal. Algo de su arte y sus efectos acabó en la pelea final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 659.612,
+  "t1": 667.034,
+  "tipo": "video",
+  "texto": "El resto, a oscuras. Número cuatro. Morg City por los tejados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 667.034,
+  "t1": 679.375,
+  "tipo": "video",
+  "texto": "En las maquetas, la ciudad de Shadows of Evil era más grande: tejados por donde caminar en dos barrios, canales jugables junto al inicio, y tres túneles de metro hasta el andén del Pack-a-Punch.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 679.375,
+  "t1": 687.799,
+  "tipo": "video",
+  "texto": "Una nota de desarrollo lo deja claro: esta sección está cortada; el jugador entrará por una puerta de portal oculto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.799,
+  "t1": 695.43,
+  "tipo": "video",
+  "texto": "Y quedó una pista: hay paredes invisibles justo donde la versión alfa tenía barreras de madera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 695.43,
+  "t1": 703.075,
+  "tipo": "video",
+  "texto": "En el tres, el Hombre Sombra gigante. En Revelations, al Hombre Sombra lo vences en una pelea corta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 703.075,
+  "t1": 711.45,
+  "tipo": "video",
+  "texto": "En los documentos de la gran pascua, eso era solo la primera fase. Después surgía una versión gigante junto a una isla,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 711.45,
+  "t1": 719.705,
+  "tipo": "video",
+  "texto": "saltando de isla en isla, lanzando lluvias de cohetes que tenías que desviar contra él, y soltando minijefes en cadena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 719.705,
+  "t1": 730.417,
+  "tipo": "video",
+  "texto": "La recompensa iba a ser un súper Pack-a-Punch del doctor Monty. Nada de eso salió. El final de toda la saga se quedó en la primera fase.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 730.417,
+  "t1": 738.07,
+  "tipo": "video",
+  "texto": "Número dos. Un traje de poder, en Stalingrado. En Gorod Krovi, los mechs rusos son enemigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 738.07,
+  "t1": 746.104,
+  "tipo": "video",
+  "texto": "En los documentos, el mech eras tú. Juntabas el casco, el peto, un cañón de rayos y un lanzamisiles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 746.104,
+  "t1": 754.866,
+  "tipo": "video",
+  "texto": "Te ponías en una estación, flotabas, y las piezas bajaban del cielo a armarse sobre ti, como la armadura de un superhéroe de cómic.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 754.866,
+  "t1": 763.366,
+  "tipo": "video",
+  "texto": "Funcionaba con diésel, tenía mejoras como un puñetazo cohete y un gancho, y era obligatorio para vencer al dragón. Lo recortaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.366,
+  "t1": 772.02,
+  "tipo": "video",
+  "texto": "Y te dejaron enfrente al que sí lo lleva puesto. Y el número uno. El arma que se enamoraba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 772.02,
+  "t1": 782.13,
+  "tipo": "video",
+  "texto": "El Siervo Apoticón, el arma maravilla de Shadows of Evil, es una criatura viva. En cada partida tiene un nombre distinto, y habla en su propio idioma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 782.13,
+  "t1": 790.43,
+  "tipo": "video",
+  "texto": "Así.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 790.43,
+  "t1": 796.99,
+  "tipo": "video",
+  "texto": "En los documentos iba mucho más lejos. Tenía género: dos, y un tercero, de atracción.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 796.99,
+  "t1": 807.243,
+  "tipo": "video",
+  "texto": "Si dos jugadores la llevaban, se llamaban con un canto de apareamiento, y combinaban sus ataques. Y si moría el otro portador, guardaba luto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 807.243,
+  "t1": 813.663,
+  "tipo": "video",
+  "texto": "La mejora era colgarla en un capullo, y darle el corazón de un Margwa. Y ese corazón está en el juego:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 813.663,
+  "t1": 825.434,
+  "tipo": "video",
+  "texto": "al final de la pascua aparece un corazón de Margwa muerto. Que no sirve para nada. Lleva ahí desde dos mil quince. Ahora ya sabes para quién era.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 825.434,
+  "t1": 831.734,
+  "tipo": "video",
+  "texto": "Expediente cerrado. Veinte cosas que Black Ops 3 planeó, y que nunca te dejó jugar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 831.734,
+  "t1": 841.664,
+  "tipo": "video",
+  "texto": "Y una pregunta. Operación Android dice que oyó a Samantha anunciar la Fire Sale en el Kino de Wii, jugando en un emulador. No encontramos ningún registro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 841.664,
+  "t1": 849.101,
+  "tipo": "video",
+  "texto": "Si alguien tiene el clip de la Wii, que lo mande. Todos los comentarios se leen, y los mejores salen en el siguiente expediente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 849.101,
+  "t1": 858.125,
+  "tipo": "video",
+  "texto": "Y en el canal tienes las veinte cosas eliminadas de los Zombies. Suscríbete. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

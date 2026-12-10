@@ -1526,6 +1526,10 @@ cara de quien lo dice + edición meme. Sin voz nueva; todo en `videos/tes_embry_
   cae al final del trozo, se recorta el trozo.
 - **Franja esmerilada** (desenfoque + 42 % de brillo) desde el nombre hasta el borde inferior de la ventana: tapa el «E Hablar <NPC>» y
   los subtítulos del juego, que si no chocan con el remate.
+   **Acomodo de Tamriel (9-dic-2026):** importar la pantalla final de `0PBe7kC5GBM` (15 tesoros): Suscribirse arriba-izq., Canal
+   arriba-der. (círculos x 41-341 / 1575-1875, y 137-437 en 1080p) y los 2 videos en su tamaño MÍNIMO (x 226-848 y 1056-1677,
+   y 469-820), Recomendado a la izquierda y Video anterior a la derecha. El clip `pantallas_finales/cronicas_tamriel.mp4` lleva
+   desde ese día los letreros en y 865-917 (antes 789-841: los videos los tapaban; respaldo `cronicas_tamriel_v1_letreros_altos.mp4`).
 - **Revisión:** hoja de 6 cuadros por momento (inicio, mitad, golpe +0,15, +0,7, mitad del zoom, final) ANTES del render; el zoom
   pequeño (alto de ventana 330-640 px del cuadro original) no perdona ±10 % de error en la posición.
 

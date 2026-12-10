@@ -41,5 +41,6 @@ Del kit, con cambios: legajo (carta del padre, nota del calcinado, Raleth, Escri
 
 - ★ Atlas (sesión atlas-tesoros): `equis_tesoro` (X de mapa del tesoro a pincel), `pilares_t6` (pilares con serpiente/ballena/águila que giran), pinos y choza de tinta; tabla completa de formas por toma en `atlas/formas_3d.md`.
 ## Lecciones de este video (solo lo no obvio)
+- **Clip de salida vs pantalla final (9-dic):** con 4 elementos (2 videos + suscribirse + canal) los videos de Studio no se achican más y tapaban los letreros del clip de Tamriel → letreros bajados 76 px en `pantallas_finales/cronicas_tamriel.mp4` (aplica desde el siguiente video; este ya salió con los viejos). Acomodo en `docs/estilo_secuencia_yt.md` § CANAL HERMANO, paso 5.
 - **Atlas entregado ≠ Atlas en el render (9-dic):** la sesión de tomas deja `atlas/_lista.json`; el hilo debe declararlas en `efectos.py` como FX `video` (bloque TOMAS). La cuota del chequeo salía OK igual; desde hoy `cuota.py` da ERROR si faltan. Mirar SIEMPRE un cuadro del MASTER dentro de una ventana Atlas.
 - ...

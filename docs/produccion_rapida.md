@@ -20,7 +20,7 @@ día de salida, 67 de 186 clips vetados). Paralelizar no arregla eso; RGC §R61 
 | **CPU / red** | `beats`, `busquedas`, `bajar -j 4`, `medios`, `texto_clips`, `fx --seco`, hojas, `_promesas.py`, `musica`/`sfx`/`ambiente`/`mezcla`, `video_paralelo --n 4` | en segundo plano con log, sin vigilar (§R56); `FAB_HILOS` si hay otro proceso pesado |
 | **API** | voz ElevenLabs, SFX, Flow (miniatura) | no usa la GPU: puede ir mientras la GPU trabaja |
 | **Hilo director (Claude)** | guion, efectos, MG nuevos, revisar hojas, `promesas.md`, publicación | nunca espera a la máquina: escribe lo siguiente mientras corre |
-| **Usuario** | visto bueno por Rayo (toma de prueba, avances, MASTER) | se le manda en tandas y se sigue trabajando mientras contesta |
+| **Usuario** | visto bueno por la tele/carrusel o el chat (toma de prueba, avances, MASTER); Rayo solo si él lo pide (§R67, 9-dic) | se le manda en tandas y se sigue trabajando mientras contesta |
 
 **Orden por fases (lo que va en paralelo dentro de cada una)**
 
@@ -38,12 +38,12 @@ día de salida, 67 de 186 clips vetados). Paralelizar no arregla eso; RGC §R61 
      §R61-22) → `bajar -j 4` → `medios` → `texto_clips`.
    - **Hilo:** `efectos.py` base + los ≥ 3 MG nuevos (con las cifras exactas de la voz) + `promesas.md` (sale del guion:
      copiar `videos/wow_bandas_9dic/_promesas.py` y `--md`).
-   - **Usuario:** visto bueno de la toma de prueba por Rayo (§R54).
+   - **Usuario:** visto bueno de la toma de prueba por la tele o el chat (§R54; Rayo solo si él lo pide, §R67).
 4. **Revisión de clips por ZONA ∥ siguientes tomas Atlas.** El hilo mira las hojas de `medios` (o UN subagente Opus si son
    > 10 hojas) mientras la GPU renderiza; lo vetado se re-baja de inmediato (`bajar … --rehacer -j 4`).
 5. **Efectos completos ∥ audio ∥ Atlas.** Hilo (o 1 subagente/sesión para una parte) escribe efectos; CPU corre `fx --seco`,
    `FAB_FX_FINAL=1 fx hoja`, `_promesas.py` (hojas), `musica`/`sfx`/`ambiente`/`mezcla`; la GPU sigue con las tomas.
-6. **MASTER.** Con TODAS las tomas listas: `chequeo` (0 ⛔) → `fx --sin-montaje` → `video_paralelo --n 4` → `final` →
+6. **MASTER.** Con TODAS las tomas listas: `chequeo` (0 ⛔) → `fx --sin-montaje` → `mezcla` (sin ella `final` cae: falta `audio/final.wav`; 9-dic, `mario64_eliminado`) → `video_paralelo --n 4` → `final` →
    `verificar` (+ `citas_audio.mp3` si la voz manda escuchar). **Mientras renderiza:** `youtube.json`, capítulos, miniatura
    en Flow, comentario fijado; y nadie abre el MASTER en VLC hasta que `final` termine (§R61-25).
 7. **Subir + programar + monetizar** (§R43, §R07): `yt subir` ya no sube sin promesas (`candados_entrega.py`).

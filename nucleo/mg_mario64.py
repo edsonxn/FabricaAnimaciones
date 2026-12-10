@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """MOTION GRAPHICS TRANSLÚCIDOS con la interfaz de SUPER MARIO 64 (Crónicas del gaming; primer uso `mario64_secretos`, 29-oct-2026).
 Regla del usuario del 22-oct: fichas translúcidas como las de Tamriel, pero con la interfaz de CADA juego. Aquí la de Mario 64:
   - el CUADRO DE DIÁLOGO del juego (los letreros y Toad): caja negra translúcida, texto blanco que se escribe letra a letra y el
@@ -20,7 +20,7 @@ import math
 import os
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import mg_majora as MJ
 from mg_majora import ajustar, caja, fuente
@@ -517,6 +517,245 @@ def bit(titulo="Un solo bit", w=1500, h=600, n=16, cual=7):
 
 
 # ------------------------------------------------------------------ prueba
+# ------------------------------------------------------------------ NUEVOS (mario64_eliminado, 9-dic-2026, §R48)
+_SELLOS = {   # estado -> (color de tinta, icono)
+    "BORRADO": ((226, 52, 46), "x"),
+    "QUEDA EN EL CÓDIGO": ((70, 140, 255), "cartucho"),
+    "VOLVIÓ": ((60, 200, 90), "flecha"),
+}
+
+
+def _icono_sello(d, cx, cy, r, tipo, col, a):
+    """Icono dentro del sello: estrella tachada (BORRADO), cartucho de N64 (QUEDA EN EL CÓDIGO), flecha circular (VOLVIÓ)."""
+    if tipo == "x":
+        pts = []
+        for k in range(10):
+            ang = -math.pi / 2 + k * math.pi / 5
+            rr = r if k % 2 == 0 else r * .45
+            pts.append((cx + math.cos(ang) * rr, cy + math.sin(ang) * rr))
+        d.polygon(pts, outline=col + (a,), width=6)
+        d.line([(cx - r, cy - r), (cx + r, cy + r)], fill=col + (a,), width=10)
+        d.line([(cx - r, cy + r), (cx + r, cy - r)], fill=col + (a,), width=10)
+    elif tipo == "cartucho":
+        w, h = r * 1.7, r * 1.5
+        d.rounded_rectangle((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), 10, outline=col + (a,), width=6)
+        d.rectangle((cx - w * .32, cy - h * .32, cx + w * .32, cy + h * .12), outline=col + (a,), width=4)
+        for i in range(5):
+            x = cx - w * .36 + i * w * .18
+            d.line([(x, cy + h * .3), (x, cy + h / 2)], fill=col + (a,), width=4)
+    else:
+        d.arc((cx - r, cy - r, cx + r, cy + r), 40, 320, fill=col + (a,), width=8)
+        ex, ey = cx + r * math.cos(math.radians(40)), cy + r * math.sin(math.radians(40))
+        d.polygon([(ex + 16, ey - 2), (ex - 12, ey - 6), (ex + 4, ey + 22)], fill=col + (a,))
+
+
+def sello(estado, sub=None):
+    """SELLO de veredicto de cada puesto (BORRADO / QUEDA EN EL CÓDIGO / VOLVIÓ): cae desde grande y girado, golpea (se
+    sacude y suelta un anillo de polvo de tinta), queda torcido -7°; tinta con textura gastada y doble filete; `sub` se
+    escribe debajo en una píldora de humo. Lo diferente al resto del kit: es un objeto físico que se ESTAMPA, no un cuadro."""
+    col, ico = _SELLOS[estado]
+    W, H = 900, 400
+    f = ajustar(estado, "d", 76, 500)
+    fs = ajustar(sub, "d", 34, 760) if sub else None
+    rng = np.random.default_rng(len(estado) * 7)
+    grano = Image.fromarray((rng.random((260, 760)) > .12).astype(np.uint8) * 255, "L").filter(ImageFilter.GaussianBlur(.6))
+    base = _capa(760, 260)
+    d = ImageDraw.Draw(base)
+    d.rounded_rectangle((6, 6, 754, 254), 34, outline=col + (255,), width=10)
+    d.rounded_rectangle((24, 24, 736, 236), 24, outline=col + (255,), width=4)
+    _icono_sello(d, 120, 130, 62, ico, col, 255)
+    d.text((468, 132), estado, font=f, fill=col + (255,), anchor="mm", stroke_width=2, stroke_fill=col + (255,))
+    al = np.array(base)[..., 3].astype(np.float32) * (np.array(grano, np.float32) / 255)
+    tinta = np.array(base)
+    tinta[..., 3] = al.astype(np.uint8)
+    tinta = Image.fromarray(tinta, "RGBA")
+
+    def fn(dt, dur, marcas):
+        im, _m = _humo(W - 92, H - 92, alfa=.42 * min(1.0, dt / .3), radio=60)
+        u = _eo(min(1.0, dt / .32))
+        esc = 2.3 - 1.3 * u
+        ang = -24 + 17 * u
+        if dt > .32:                                  # golpe: sacudida corta
+            g = max(0.0, 1 - (dt - .32) / .25)
+            esc *= 1 + .05 * g * math.sin((dt - .32) * 60)
+        s = tinta.resize((int(760 * esc * .95), int(260 * esc * .95)), Image.BICUBIC).rotate(ang, resample=Image.BICUBIC,
+                                                                                              expand=True)
+        a = min(1.0, dt / .12)
+        if s.width < W * 2:
+            cx, cy = W / 2, H * .40
+            sh = Image.new("RGBA", s.size, (0, 0, 0, 0))
+            sh.putalpha(s.getchannel("A").point(lambda v: int(v * .45)))
+            sh = sh.filter(ImageFilter.GaussianBlur(10))
+            sm = Image.new("RGBA", (W * 3, H * 3), (0, 0, 0, 0))
+            sm.alpha_composite(sh, (int(W * 1.5 - s.width / 2 + 8), int(H * 1.5 - s.height / 2 + 12)))
+            sm.alpha_composite(s, (int(W * 1.5 - s.width / 2), int(H * 1.5 - s.height / 2)))
+            im.alpha_composite(sm.crop((int(W * 1.5 - cx), int(H * 1.5 - cy), int(W * 1.5 - cx) + W, int(H * 1.5 - cy) + H)))
+        d2 = ImageDraw.Draw(im)
+        if .32 < dt < 1.0:                            # anillo de polvo de tinta
+            k = (dt - .32) / .68
+            r = 300 + 160 * k
+            for i in range(14):
+                ang2 = i * 2 * math.pi / 14 + .3
+                x, y = W / 2 + math.cos(ang2) * r, H * .40 + math.sin(ang2) * r * .45
+                rr = 9 * (1 - k)
+                d2.ellipse((x - rr, y - rr, x + rr, y + rr), fill=col + (int(200 * (1 - k)),))
+        if sub:
+            ua = _eo((dt - .55) / .4)
+            if ua > 0:
+                pw = int(min(W - 20, MJ._ancho(sub, fs) + 60))
+                d2.rounded_rectangle((W / 2 - pw / 2, H - 78, W / 2 + pw / 2, H - 18), 30, fill=(6, 4, 12, int(170 * ua)))
+                _txt(d2, (W / 2, H - 48), sub, fs, BLANCO, "mm", 255 * ua)
+        return _bgra(im, min(a, (dur - dt) / .4))
+    return fn
+
+
+def codigo(lineas, ruta="sm64/src", resalta=None, w=1180, vel=38):
+    """Lo que SOBREVIVIÓ en el cartucho: panel de humo con barra de pestaña (la ruta del archivo en amarillo moneda),
+    números de línea en gris y el código que se teclea línea a línea en monoespaciada (Consolas) con cursor que parpadea.
+    `resalta` = texto que, al aparecer, se enmarca con una caja dorada que late (el nombre interno que importa).
+    `lineas` = lista de str; marca k = empieza la línea k (si no hay marcas, se teclea seguido)."""
+    fm = ImageFont.truetype("C:/Windows/Fonts/consola.ttf", 40)
+    fr = ImageFont.truetype("C:/Windows/Fonts/consolab.ttf", 28)
+    fj = ImageFont.truetype("C:/Windows/Fonts/msgothic.ttc", 40)     # 9-dic: Consolas no trae japonés (salían cuadritos)
+    lh = 58
+    h = 96 + lh * len(lineas) + 30
+    base, M = _humo(w, h, alfa=.72, radio=18)
+    db = ImageDraw.Draw(base)
+    db.rounded_rectangle((M + 18, M + 16, M + 18 + min(w - 40, db.textlength(ruta, font=fr) + 60), M + 64), 12,
+                         fill=(30, 26, 40, 230))
+    db.text((M + 48, M + 40), ruta, font=fr, fill=AMARILLO + (255,), anchor="lm")
+    for i, c in enumerate((ROJO, AMARILLO, VERDE)):
+        db.ellipse((M + w - 110 + i * 32, M + 30, M + w - 92 + i * 32, M + 48), fill=c + (220,))
+
+    def fn(dt, dur, marcas):
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        y = M + 100
+        x0 = M + 96
+        quedan = None if marcas else max(0.0, (dt - .3) * vel)
+        cur = None
+        for k, ln in enumerate(lineas):
+            if marcas:
+                t0 = marcas[k] if k < len(marcas) else marcas[-1] + .8 * (k - len(marcas) + 1)
+                vis = max(0.0, (dt - t0) * vel)
+            else:
+                vis = quedan
+                quedan = max(0.0, quedan - len(ln) - 4)
+            if vis <= 0:
+                break
+            d.text((M + 70, y + lh / 2), str(k + 1), font=fm, fill=(120, 118, 130, 255), anchor="rm")
+            t = ln[:int(vis)]
+            fl = fj if any(ord(c) > 0x2E80 for c in ln) else fm
+            d.text((x0, y + lh / 2), t, font=fl, fill=(232, 232, 238, 255), anchor="lm")
+            if resalta and resalta in ln and vis >= ln.index(resalta) + len(resalta):
+                i0 = ln.index(resalta)
+                xa = x0 + d.textlength(ln[:i0], font=fl)
+                xb = xa + d.textlength(resalta, font=fl)
+                k2 = .6 + .4 * math.sin(dt * 5)
+                d.text((xa, y + lh / 2), resalta, font=fl, fill=AMARILLO + (255,), anchor="lm")
+                d.rounded_rectangle((xa - 8, y + 4, xb + 8, y + lh - 4), 8, outline=ORO + (int(255 * k2),), width=4)
+            cur = (x0 + d.textlength(t, font=fl) + 4, y)
+            y += lh
+        if cur and int(dt * 2.2) % 2 == 0:
+            d.rectangle((cur[0], cur[1] + 10, cur[0] + 16, cur[1] + lh - 10), fill=BLANCO + (230,))
+        return _salida(im, dt, dur)
+    return fn
+
+
+_LLAVE = ["................", "....######......", "...#oooooo#.....", "..#oo####oo#....", "..#o#....#o#....",
+          "..#oo####oo#....", "...#oooooo#.....", "....##oo##......", "......#o#.......", "......#oo#......",
+          "......#o#.......", "......#ooo#.....", "......#o#.......", "......#oo#......", ".......#........",
+          "................"]
+_U = ["................", "...##....##.....", "...##....##.....", "................", "..##......##....",
+      "..##......##....", "..##......##....", "..##......##....", "..##......##....", "..##......##....",
+      "..##......##....", "...##....##.....", "....######......", "................", "................",
+      "................"]
+
+
+def _pixeles(mapa, tam, col):
+    """Dibujo de 16x16 del HUD ampliado con NEAREST (como las texturas del marcador)."""
+    im = _capa(16, 16)
+    px = im.load()
+    for y, fila in enumerate(mapa):
+        for x, c in enumerate(fila):
+            if c == "#":
+                px[x, y] = (20, 14, 8, 255)
+            elif c == "o":
+                px[x, y] = col + (255,)
+    return im.resize((tam, tam), Image.NEAREST)
+
+
+def _contorno(mapa):
+    """Mapa de solo «#» → relleno «o» con borde «#» de 1 píxel alrededor (para que se lea sobre cualquier fondo)."""
+    m = [["o" if c == "#" else "." for c in f] for f in mapa]
+    out = [fila[:] for fila in m]
+    for y in range(16):
+        for x in range(16):
+            if m[y][x] == "." and any(0 <= y + j < 16 and 0 <= x + i < 16 and m[y + j][x + i] == "o"
+                                      for j in (-1, 0, 1) for i in (-1, 0, 1)):
+                out[y][x] = "#"
+    return ["".join(f) for f in out]
+
+
+def hud_llave(titulo="El ícono de la llave", w=1560, h=520):
+    """Las tres versiones de UNA textura del marcador, lado a lado: JAPÓN = la llave dorada (pixelada, 16×16), EUROPA = la
+    «Ü» alemana que la tapó, EE. UU. = un garabato de píxeles al azar que tiembla. Marca k = aparece la versión k; la
+    llave japonesa late con destellos; las otras dos se ensucian al entrar (barrido de estática). Etiquetas con bandera de
+    colores del logo. Nueva forma de contar «lo que quedó en cada región» sin texto largo."""
+    ft = ajustar(titulo.upper(), "d", 40, w - 120)
+    fl = fuente("d", 34)
+    T = 230
+    llave = _pixeles(_LLAVE, T, ORO)
+    u_ = _pixeles(_contorno(_U), T, (250, 250, 250))      # 9-dic: la Ü en BLANCO con borde (en negro no se veía sobre el clip)
+    rng = np.random.default_rng(64)
+
+    def basura(dt):
+        r = np.random.default_rng(int(dt * 12) + 7)
+        a = (r.random((16, 16)) > .55)
+        rgb = r.integers(60, 255, (16, 16, 3))
+        arr = np.zeros((16, 16, 4), np.uint8)
+        arr[..., :3] = rgb
+        arr[..., 3] = a * 255
+        return Image.fromarray(arr, "RGBA").resize((T, T), Image.NEAREST)
+
+    paneles = [("JAPÓN", lambda dt: llave), ("EUROPA", lambda dt: u_), ("EE. UU.", basura)]
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(w, h, alfa=.6, radio=30)
+        d = ImageDraw.Draw(im)
+        letras_logo(d, (M + w / 2, M + 50), titulo.upper(), ft, 255 * _eo(dt / .4))
+        MJ._filete(d, M + 220, M + w - 220, M + 96, 255 * _eo((dt - .2) / .4), color=ORO)
+        mk = marcas or [.3, 1.4, 2.5]
+        for k, (et, fig) in enumerate(paneles):
+            t0 = mk[k] if k < len(mk) else mk[-1] + 1.1 * (k - len(mk) + 1)
+            s = _reb((dt - t0) / .45)
+            if s <= .02:
+                continue
+            cx = M + w * (k + .5) / 3
+            cy = M + 270
+            d.rounded_rectangle((cx - 170, cy - 150, cx + 170, cy + 150), 22, outline=(255, 255, 255, int(70 * min(1, s))),
+                                width=3)
+            g = fig(dt)
+            if k == 0:
+                g = g.resize((int(T * (1 + .04 * math.sin(dt * 4))),) * 2, Image.NEAREST)
+            g = g.resize((max(2, int(g.width * s)), max(2, int(g.height * s))), Image.NEAREST)
+            if 0 < dt - t0 < .35 and k > 0:            # entrada con estática
+                arr = np.array(g)
+                n = rng.random(arr.shape[:2]) > .5
+                arr[n, 3] = (arr[n, 3] * .3).astype(np.uint8)
+                g = Image.fromarray(arr, "RGBA")
+            im.alpha_composite(g, (int(cx - g.width / 2), int(cy - g.height / 2)))
+            if k == 0:
+                _destellos(d, cx, cy, 150, dt, n=5, alfa=200 * min(1, s))
+            ua = _eo((dt - t0 - .2) / .3)
+            pw = MJ._ancho(et, fl) + 60
+            d.rounded_rectangle((cx - pw / 2, cy + 168, cx + pw / 2, cy + 222), 27, fill=(8, 6, 12, int(200 * ua)),
+                                outline=LOGO[k] + (int(255 * ua),), width=3)
+            _txt(d, (cx, cy + 196), et, fl, BLANCO, "mm", 255 * ua)
+        return _bgra(im, min(_eo(dt / .3), (dur - dt) / .4))
+    return fn
+
+
 def _hoja(fn, dur, marcas, ruta, n=6, fondo=None):
     cols = []
     for k in range(n):
@@ -556,3 +795,12 @@ if __name__ == "__main__":
               [.4, 2.4, 4.6], "previews/m64_botona.jpg")
         _hoja(bit(), 6.0, [.4, 2.4, 3.6], "previews/m64_bit.jpg")
         print("previews/m64_*.jpg")
+    if sys.argv[1:] == ["nuevos"]:
+        os.makedirs("previews", exist_ok=True)
+        _hoja(sello("BORRADO", "Miyamoto lo quitó en 1996"), 3.0, [], "previews/m64_sello_b.jpg")
+        _hoja(sello("QUEDA EN EL CÓDIGO", "La animación sigue en el cartucho"), 3.0, [], "previews/m64_sello_c.jpg")
+        _hoja(sello("VOLVIÓ"), 3.0, [], "previews/m64_sello_v.jpg")
+        _hoja(codigo(["e_plfire:", "    p_initialize(plfire)", "    p_sethitbox(100,300)", "    p_program(s_plfire)"],
+                     "sm64/objects/plfire", resalta="plfire"), 6.0, [.3, 1.2, 2.0, 2.8], "previews/m64_codigo.jpg")
+        _hoja(hud_llave(), 5.0, [.3, 1.6, 2.9], "previews/m64_llave.jpg")
+        print("previews/m64_sello_*.jpg · m64_codigo.jpg · m64_llave.jpg")

@@ -1,0 +1,570 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 10.89,
+  "tipo": "video",
+  "texto": "Dentro de cada cartucho japonés de Super Mario 64 hay una llave. Un dibujito escondido entre los íconos del marcador, que el juego nunca te enseña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 10.89,
+  "t1": 16.11,
+  "tipo": "video",
+  "texto": "En la versión europea, esa llave se convirtió en una letra que no se usa en ningún texto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.11,
+  "t1": 24.727,
+  "tipo": "video",
+  "texto": "Y en la americana quedó hecha un garabato. Nintendo la borró, pero se le olvidó tirar la basura. Y no es lo único.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 24.727,
+  "t1": 35.885,
+  "tipo": "video",
+  "texto": "Hoy te traigo 12 cosas que Nintendo eliminó de Super Mario 64, contadas por sus propios creadores, y por lo que sobrevivió dentro del código.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 35.885,
+  "t1": 43.095,
+  "tipo": "video",
+  "texto": "Cada una se lleva un sello. Borrado, si ya no queda nada. Queda en el código, si sobrevivió un pedazo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.095,
+  "t1": 50.215,
+  "tipo": "video",
+  "texto": "Y volvió, si Nintendo se arrepintió. Empezamos por un nivel que tuvo nombre antes que forma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.215,
+  "t1": 61.098,
+  "tipo": "video",
+  "texto": "Y terminamos con un personaje al que Nintendo despidió del juego, y luego subió al tejado. Número 12. El segundo volcán.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.098,
+  "t1": 67.553,
+  "tipo": "video",
+  "texto": "Rainbow Ride, el nivel de las alfombras voladoras sobre las nubes, no siempre fue de nubes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.553,
+  "t1": 77.726,
+  "tipo": "video",
+  "texto": "En el código, su carpeta y unas notas del castillo lo llaman fire bubble dos. Y en japonés, Lethal Lava Land se llama Fire Bubble Land.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.726,
+  "t1": 87.694,
+  "tipo": "video",
+  "texto": "O sea, el nivel más alto del juego iba a ser el segundo nivel de lava. Cambiaron el fuego por un arcoíris, y a las carpetas no les avisaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.694,
+  "t1": 94.708,
+  "tipo": "video",
+  "texto": "Queda en el código. En el 11, un nivel que no existe, pero tiene canción.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.708,
+  "t1": 103.608,
+  "tipo": "video",
+  "texto": "En los archivos del juego hay un nivel sin usar, el número 38. Es un octágono de arena, con un techo para colgarse, un espejo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.608,
+  "t1": 112.443,
+  "tipo": "video",
+  "texto": "y dos monedas que te teletransportan de una a otra. Su nombre en el código es Cave Dungeon, la mazmorra de la cueva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.443,
+  "t1": 120.853,
+  "tipo": "video",
+  "texto": "Y ese nombre sigue vivo en un lugar que todos escuchamos. En el disco oficial de la banda sonora, la música subterránea se llama así,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.853,
+  "t1": 128.612,
+  "tipo": "video",
+  "texto": "Cave Dungeon. El nivel se borró. Su música se quedó a trabajar en Hazy Maze Cave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.612,
+  "t1": 139.071,
+  "tipo": "video",
+  "texto": "Número 10. La máquina de peluches bajo el agua. En la lista de estrellas de la filtración, una estrella de Dire, Dire Docks no tiene coordenadas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 139.071,
+  "t1": 146.671,
+  "tipo": "video",
+  "texto": "Solo una nota, con el nombre que en Japón le dan a las máquinas de peluches, las de la garra que nunca agarra nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.671,
+  "t1": 152.18,
+  "tipo": "video",
+  "texto": "Y en el código hay un objeto acuático borrado, llamado U F O.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 152.18,
+  "t1": 165.721,
+  "tipo": "video",
+  "texto": "Puede que esa idea terminara en los postes que suben y bajan junto al submarino, los de las monedas rojas. Y en Jolly Roger Bay había cajas de Gorra de Metal en el fondo del mar, que no se podían abrir bajo el agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 165.721,
+  "t1": 173.511,
+  "tipo": "video",
+  "texto": "Borradas, con toda razón. En el 9, el cuadro que cambiaron de un país a otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 173.511,
+  "t1": 180.658,
+  "tipo": "video",
+  "texto": "En la versión japonesa, el cuadro de Jolly Roger Bay es agua con burbujas, y no tiene marco dorado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.658,
+  "t1": 191.338,
+  "tipo": "video",
+  "texto": "En Estados Unidos lo cambiaron por un barco hundido con marco. Y la razón está en el código. Ese cuadro de burbujas tiene el mismo nombre interno que Dire, Dire Docks.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 191.338,
+  "t1": 197.905,
+  "tipo": "video",
+  "texto": "Seguramente era de ese otro nivel. Y en Japón, la estrella del pilar de piedra estaba a la vista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.905,
+  "t1": 207.703,
+  "tipo": "video",
+  "texto": "En Occidente la metieron dentro de una caja. Super Mario 64 DS volvió a poner las burbujas. Volvió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.703,
+  "t1": 217.537,
+  "tipo": "video",
+  "texto": "En el video de los cincuenta secretos de Banjo-Tooie, alguien escribió que conocía muy pocos y que le sorprendieron, y pidió más secretos de los juegos de Rare.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 217.537,
+  "t1": 223.417,
+  "tipo": "video",
+  "texto": "Gracias. Y tranquilo, que con tantos videos de Banjo este canal ya es medio de Rare.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.417,
+  "t1": 232.534,
+  "tipo": "video",
+  "texto": "La otra mitad es de Nintendo, que hoy viene a dar explicaciones. Número 8. El minimapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.534,
+  "t1": 242.754,
+  "tipo": "video",
+  "texto": "En la feria de Nintendo de 1995, la demo de Super Mario 64 tenía un minimapa en la esquina de arriba, como el que tendría Ocarina of Time.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 242.754,
+  "t1": 249.828,
+  "tipo": "video",
+  "texto": "Se podía prender y apagar. Mario empezaba con dos vidas, no con cuatro. Y el marcador era plano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.828,
+  "t1": 257.448,
+  "tipo": "video",
+  "texto": "con dibujitos sencillos. Al final, Nintendo quitó el minimapa y lo cambió por la vista del nivel en la pausa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.448,
+  "t1": 267.535,
+  "tipo": "video",
+  "texto": "En 2004, Super Mario 64 DS lo puso en la pantalla de abajo. Volvió. En el 7, el pastel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.535,
+  "t1": 275.061,
+  "tipo": "video",
+  "texto": "Recuerdas la carta de Peach al empezar el juego. Ven al castillo, te hice un pastel. Entre los textos borrados del juego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.061,
+  "t1": 282.847,
+  "tipo": "video",
+  "texto": "justo entre The Secret Aquarium y Castle Secret Stars, queda un título en japonés. Pastel delicioso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 282.847,
+  "t1": 292.238,
+  "tipo": "video",
+  "texto": "Está asignado al mismo espacio que la pantalla final del pastel. Y ese espacio tiene su propio mapa de choques, como un nivel donde se camina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.238,
+  "t1": 302.403,
+  "tipo": "video",
+  "texto": "El pastel de Peach iba a ser un nivel extra. Y no es el único texto escondido. Otro dice que las estrellas de cien monedas te iban a sacar del nivel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 302.403,
+  "t1": 309.612,
+  "tipo": "video",
+  "texto": "Nos prometieron un pastel. Nos dieron una pantalla. Queda en el código. Número 6.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.612,
+  "t1": 319.629,
+  "tipo": "video",
+  "texto": "La pandilla de monos. En la entrevista de la guía oficial japonesa de 1996, Takashi Tezuka contó que había más monos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.629,
+  "t1": 327.557,
+  "tipo": "video",
+  "texto": "en más zonas, y que se podía perseguirlos. Miyamoto añadió que si había tres juntos, se burlaban de Mario.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.557,
+  "t1": 334.09,
+  "tipo": "video",
+  "texto": "Y Tezuka remató. Si Mario atrapaba a uno, podía tirarlo por un barranco muy alto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.09,
+  "t1": 344.778,
+  "tipo": "video",
+  "texto": "Dentro del juego sobrevive una animación sin usar. Ukiki saliendo volando. Su nombre interno es monky down. Hoy solo queda un mono que te roba la gorra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.778,
+  "t1": 352.988,
+  "tipo": "video",
+  "texto": "Y ya te cae mal así. Queda en el código. En el 5, la carrera contra el conejo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.988,
+  "t1": 361.389,
+  "tipo": "video",
+  "texto": "Esa carrera de Koopa el Rápido, la de la cima de la montaña, no iba a ser contra Koopa. Miyamoto lo contó en esa misma entrevista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.389,
+  "t1": 372.101,
+  "tipo": "video",
+  "texto": "La idea original era competir contra un conejo. Pero un conejo es tan rápido, que resultaba demasiado estresante. Y era más divertido perder contra una tortuga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 372.101,
+  "t1": 379.151,
+  "tipo": "video",
+  "texto": "Y había más. Al principio, Mario también podía lanzar al conejo. Con un mes más, dijo Miyamoto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.151,
+  "t1": 387.459,
+  "tipo": "video",
+  "texto": "le habrían puesto la animación de lanzarlo por las orejas. En el cartucho siguen el código y la animación de MIPS siendo lanzado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.459,
+  "t1": 396.355,
+  "tipo": "video",
+  "texto": "Queda en el código. Hablando de jefes que cambian. En ese mismo video de Banjo-Tooie, alguien escribió que las peleas",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.355,
+  "t1": 402.485,
+  "tipo": "video",
+  "texto": "contra Klungo cambian de una partida a otra. Y él mismo aclaró que es bastante conocido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 402.485,
+  "t1": 412.111,
+  "tipo": "video",
+  "texto": "Y sí. Klungo tiene tres pociones, una para crecer, otra para volverse invisible y otra para clonarse, y el orden te toca al azar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 412.111,
+  "t1": 421.161,
+  "tipo": "video",
+  "texto": "Gracias por el dato. Y por la honestidad, que en internet escasea. Número 4. Un nivel entero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.161,
+  "t1": 431.969,
+  "tipo": "video",
+  "texto": "En un video promocional japonés de 1995 se ve un castillo de piedra que no está en el juego. En el código se llama stage uno, castle.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 431.969,
+  "t1": 440.828,
+  "tipo": "video",
+  "texto": "Y hay una copia de ese nivel en otra carpeta, usada como nivel de prueba, con monedas sueltas y una estrella arriba de una plataforma azul.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 440.828,
+  "t1": 448.743,
+  "tipo": "video",
+  "texto": "Esa estrella se podría alcanzar, si funcionara un objeto que también borraron. El huevo de Hoot, el búho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.743,
+  "t1": 455.885,
+  "tipo": "video",
+  "texto": "Un nivel borrado, con una estrella que solo alcanzas con un huevo borrado. Queda en el código.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.885,
+  "t1": 466.558,
+  "tipo": "video",
+  "texto": "Número 3. Mario lanzaba fuego. En el código hay un ataque del jugador que nunca se usa. Se llama player fire.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 466.558,
+  "t1": 473.708,
+  "tipo": "video",
+  "texto": "Aparece trescientas unidades delante de Mario, y daña a todo lo que toca. Lo más parecido a una bola de fuego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 473.708,
+  "t1": 482.043,
+  "tipo": "video",
+  "texto": "como en los juegos de antes. Nadie sabe cómo se veía, porque se borró el dibujo. Solo quedó la parte que hace daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.043,
+  "t1": 491.339,
+  "tipo": "video",
+  "texto": "En Super Mario 64 nunca hubo flor de fuego. Pero el fuego llegó a programarse. Queda en el código.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 491.339,
+  "t1": 499.96,
+  "tipo": "video",
+  "texto": "Número 2. Las llaves de Boo. En los primeros videos del juego, al derrotar a un Big Boo, no salía una estrella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.96,
+  "t1": 510.029,
+  "tipo": "video",
+  "texto": "Salía una llave. Y había un contador de llaves. Según la cronología del desarrollo, las llaves se cancelaron en marzo de 1996,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 510.029,
+  "t1": 515.627,
+  "tipo": "video",
+  "texto": "tres meses antes de que saliera el juego. Hay dos versiones de la llave en el código.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.627,
+  "t1": 525.939,
+  "tipo": "video",
+  "texto": "Y en la casa embrujada hay un librero que se mueve para abrirte paso. Al restaurar la llave en el juego, todo apunta a que ese librero se abría con ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.939,
+  "t1": 534.629,
+  "tipo": "video",
+  "texto": "Y aquí vuelve el ícono del principio. En Japón sigue completo. En Europa lo taparon con una letra alemana. Y en América, con un garabato.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.629,
+  "t1": 541.503,
+  "tipo": "video",
+  "texto": "Sigue en tu cartucho. Y el número 1. El evento de Yoshi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.503,
+  "t1": 550.884,
+  "tipo": "video",
+  "texto": "Si sacas las 120 estrellas y subes al tejado del castillo, te espera Yoshi. Te da cien vidas y un salto especial. Y se va.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.884,
+  "t1": 558.819,
+  "tipo": "video",
+  "texto": "En la entrevista de 1996 le preguntaron a Miyamoto si alguna vez pensaron poner a Yoshi dentro de los niveles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 558.819,
+  "t1": 568.839,
+  "tipo": "video",
+  "texto": "Y respondió que sí. Que había un evento con Yoshi, que no les gustó cómo quedó, y que lo quitaron. Pero que sería un desperdicio no usar el modelo que ya habían hecho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 568.839,
+  "t1": 577.492,
+  "tipo": "video",
+  "texto": "Así que lo pusieron al final. En la filtración apareció un modelo más viejo de Yoshi, sin texturas, que podría ser de ese evento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 577.492,
+  "t1": 586.005,
+  "tipo": "video",
+  "texto": "Y el huevo sin usar que todos creían de Yoshi, en realidad era del búho. Así que ese Yoshi del tejado no es un premio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 586.005,
+  "t1": 593.501,
+  "tipo": "video",
+  "texto": "Es un personaje despedido, al que dejaron saludar en la salida. Borrado. Ahora te toca a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.501,
+  "t1": 604.12,
+  "tipo": "video",
+  "texto": "¿Cuál de estas 12 cosas te habría gustado jugar? Te leo en los comentarios. Si quieres más cosas que Nintendo borró, aquí tienes lo que eliminó del remake de Ocarina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 604.12,
+  "t1": 611.5909,
+  "tipo": "video",
+  "texto": "Suscríbete, que todavía quedan cartuchos por abrir. Nos vemos pronto.",
+  "clip_s": 8
+ }
+]

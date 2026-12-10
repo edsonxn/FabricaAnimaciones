@@ -196,5 +196,11 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   Título: si `guion.py` trae aún «Título del video», el panel y el carrusel usan el encabezado del `ESTADO.md`; y
   `fab.py nuevo <v> --titulo "…"` lo escribe al crear (sin él, avisa). Ojo: ver el MASTER en la tele lo deja abierto y
   `final` se niega a reemplazarlo (mensaje «El MASTER está abierto…»): salir del visor antes de rehacerlo.
+- **App del CELULAR (10-dic):** «Fábrica» (`com.puente.carrusel.cel`, `D:\PuenteTV\carrusel_cel`, APK
+  `D:\PuenteTV\CarruselCel.apk`, por Rayo o `fab.py cel instalar`): la misma página con `?movil=1` = tacto (deslizar ◀ ▶
+  giro, ▼ «Ir a…», ▲ ajustes, tocar = barra ☰ ⏯ 🔇 ⚙ ↩; explorador con toque y arrastre; visor: tocar pausa, deslizar
+  cambia, bajar cierra), horizontal, arranca CALLADA y no late (no silencia los avisos de la tele). Solo en el wifi de la casa.
+  El cel por adb wifi: `python fab.py cel` (estado · conectar · vigilar · vincular · espacio · apps · desinstalar --si ·
+  cache --si · instalar · captura; detalle en `nucleo/cel.py`).
 - **Instalar apps de la casa sin ADB (9-dic):** Puente TV 1.261209.1437 acepta `POST /actualizar?otra=1` con el APK de
   otra app; Android pide «Instalar» en la tele una vez. (ADB inalámbrico estaba «offline»: la tele olvidó la llave.)

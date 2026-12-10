@@ -108,6 +108,7 @@ python fab.py biblioteca sugerir <v> | usar <id> <v> <tramo> | sfx buscar <texto
 python fab.py yt canales | metricas <alias> 90 | videos <canal> | subir <v> <canal> private | aplicar | publicar | comentarios <canal>
 python fab.py tele … · envivo · amaya · compartir · panel --abrir | --remoto | --lienzo   (detalle: RGC §R42, docs/panel.md, docs/tele.md)
 python fab.py carrusel tele | cerrar | estado | config …   el carrusel de la tele (avance, fila, videos, Profeta narrando; avisos se guardan mientras se ve; docs/tele.md § Carrusel)
+python fab.py cel [conectar|espacio|apps|desinstalar <pkg> --si|cache --si|instalar <apk>|captura]   el POCO X7 por adb wifi (nucleo/cel.py; app «Fábrica» = carrusel en el cel)
 python fab.py asistente [--sin-tele] [--prueba]   el Profeta: asistente de voz en la tele (WO Mic + whisper + claude + ElevenLabs; docs/asistente_voz.md)
 ```
 Panel: NUNCA detenerlo ni matar los python; renders siempre con `fab.py`. Docs: `docs/flujo_produccion.md` · `voz.md` (ANTES de `voz`) · `apis.md` · `publicacion.md` · `sesiones.md` · `panel.md` · `estilo_*.md` (índice completo: RGC §R41).

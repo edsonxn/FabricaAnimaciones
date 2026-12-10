@@ -297,6 +297,17 @@ html, body { width: 100%; height: 100%; background: #000; overflow: hidden; colo
 #arranque { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 20px; }
 #arranque .t { font-size: 64px; font-weight: 800; letter-spacing: -.03em; }
 #arranque .s { font-size: 24px; color: var(--dim); letter-spacing: .2em; text-transform: uppercase; }
+/* app del celular (?movil=1): barra de botones y Guardar/Cancelar en ajustes */
+#tacto { position: fixed; left: 50%; bottom: 10px; transform: translate(-50%, 140%); z-index: 1000; display: flex; gap: 8px; padding: 6px 10px;
+  background: rgba(10,10,14,.78); border: 1px solid rgba(255,255,255,.14); border-radius: 999px; transition: transform .35s ease, opacity .35s; opacity: 0; }
+#tacto.on { transform: translate(-50%, 0); opacity: 1; }
+#tacto b { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; font-size: 22px; border-radius: 50%;
+  background: rgba(255,255,255,.07); cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+#tacto b:active { background: rgba(255,255,255,.25); }
+#menu .botones { display: flex; gap: 16px; justify-content: flex-end; margin-top: 18px; }
+#menu .botones b { font-size: 28px; padding: 14px 34px; border-radius: 18px; background: rgba(255,255,255,.08); }
+#menu .botones b[data-m="guardar"] { background: var(--ac); color: #000; }
+html.movil, html.movil body { touch-action: none; overscroll-behavior: none; -webkit-user-select: none; user-select: none; }
 </style>
 </head>
 <body>
@@ -1201,6 +1212,121 @@ addEventListener("pagehide", avisarSalida);
 window.carruselSalir = avisarSalida;
 
 cargar();
+
+// ====================================================================== tacto: la app del celular (?movil=1, 10-dic-2026)
+// El mismo carrusel que la tele, con los dedos: deslizar ◀ ▶ = giro anterior/siguiente, ▼ = «Ir a…», ▲ = ajustes,
+// tocar = enseña la barra de botones. En el explorador se toca la tarjeta o la carpeta y se arrastra para bajar; en el
+// visor, tocar = pausa, deslizar = anterior/siguiente, bajar = cerrar. Arranca CALLADO (la voz del Profeta cuesta):
+// 🔇 lo prende. No late como la tele: verlo en el cel no silencia los avisos de la tele.
+const MOVIL = Q.get("movil") === "1";
+if (MOVIL) {
+  mudo = true;
+  document.documentElement.classList.add("movil");
+  const bar = document.createElement("div"); bar.id = "tacto";
+  bar.innerHTML = `<b data-b="ir" title="Ir a…">☰</b><b data-b="pausa" title="Pausa">⏯</b><b data-b="son" title="Sonido">🔇</b><b data-b="ajustes" title="Ajustes">⚙</b><b data-b="atras" title="Atrás">↩</b>`;
+  document.body.appendChild(bar);
+  let barT = 0;
+  const barVer = () => { bar.classList.add("on"); clearTimeout(barT); barT = setTimeout(() => bar.classList.remove("on"), 5000); };
+  const sonIcono = () => { bar.querySelector('[data-b="son"]').textContent = mudo ? "🔇" : "🔊"; };
+  const cerrarTodo = () => { if (X) exCerrar(); $("#menu").classList.remove("on"); $("#ir").classList.remove("on"); };
+  bar.addEventListener("click", e => {
+    const b = e.target.closest("b"); if (!b || !D) return;
+    audio(); barVer();
+    const q = b.dataset.b;
+    if (q === "ir") { cerrarTodo(); irAbrir(); }
+    else if (q === "ajustes") { cerrarTodo(); menuAbrir(); }
+    else if (q === "pausa") { if (V) verTecla("ok"); else if (!X) pausar(!pausado); }
+    else if (q === "son") { mudo = !mudo; if (mudo && vozActual) vozActual.pause(); volumen(); musicaNivel(); estadoArmar(); sonIcono(); if (V && V.media) V.media.muted = false; }
+    else if (q === "atras") window.carruselTecla("atras");
+  });
+  setTimeout(barVer, 1500);
+
+  // ---- miniaturas del explorador: las que caen en pantalla (en la tele las pide la tecla; aquí, el dedo)
+  const exVisibles = () => {
+    const rej = $("#ex .rej"); if (!rej) return;
+    const r = rej.getBoundingClientRect(), alto = r.height || innerHeight;
+    $$("#ex .rej .ca .im[data-src]").forEach(im => {
+      const b = im.getBoundingClientRect();
+      if (b.bottom > r.top - alto && b.top < r.bottom + alto) {
+        im.style.backgroundImage = `url("${im.dataset.src}")`; im.removeAttribute("data-src");
+        if (X && X.modo !== "videos") im.textContent = "";
+      }
+    });
+  };
+  const pintarOrig = exPintar;
+  exPintar = function () { pintarOrig(); setTimeout(exVisibles, 50); };
+  // arrastrar la rejilla (va con transform, como en la tele) y la columna de carpetas (scrollTop)
+  const escala = () => { const m = /scale\(([\d.]+)\)/.exec($("#escena").style.transform || ""); return m ? +m[1] : 1; };
+  const arrastrar = (el, dy) => {
+    if (el.classList.contains("grupos")) { el.scrollTop -= dy / escala(); return; }
+    const inn = el.querySelector(".in"); if (!inn) return;
+    const cur = +((/translateY\((-?[\d.]+)px\)/.exec(inn.style.transform || "") || [0, 0])[1]);
+    const max = Math.max(0, inn.scrollHeight - el.clientHeight);
+    inn.style.transform = `translateY(${Math.max(-max, Math.min(0, cur + dy / escala()))}px)`;
+  };
+
+  // ---- gestos
+  let t0 = null, arr = null, movio = false;
+  addEventListener("touchstart", e => {
+    if (e.target.closest("#tacto")) return;
+    const p = e.touches[0]; t0 = { x: p.clientX, y: p.clientY, t: Date.now(), ly: p.clientY };
+    arr = X && !V ? e.target.closest("#ex .rej, #ex .grupos") : null; movio = false;
+    audio();
+  }, { passive: true });
+  addEventListener("touchmove", e => {
+    if (!t0) return;
+    const p = e.touches[0];
+    if (Math.abs(p.clientY - t0.y) > 8 || Math.abs(p.clientX - t0.x) > 8) movio = true;
+    if (arr) { arrastrar(arr, p.clientY - t0.ly); t0.ly = p.clientY; e.preventDefault(); }
+  }, { passive: false });
+  addEventListener("touchend", e => {
+    if (!t0 || !D) { t0 = null; return; }
+    const p = e.changedTouches[0], dx = p.clientX - t0.x, dy = p.clientY - t0.y, lado = Math.abs(dx) > Math.abs(dy);
+    const desliz = Math.max(Math.abs(dx), Math.abs(dy)) > 60 && Date.now() - t0.t < 800;
+    const blanco = e.target, ya = arr; t0 = null; arr = null;
+    if (ya) { if (movio) { exVisibles(); return; } }
+    e.preventDefault();
+    const k = !desliz ? null : lado ? (dx < 0 ? "der" : "izq") : (dy > 0 ? "aba" : "arr");
+    // visor
+    if (V) { if (!k) verTecla("ok"); else if (k === "aba") verTecla("atras"); else if (k === "der" || k === "izq") verTecla(k); return; }
+    // explorador
+    if (X) {
+      if (k === "izq") { exTecla("atras"); return; }      // deslizar a la derecha = volver
+      if (movio) return;
+      const gr = blanco.closest("#ex .grupos .gr");
+      if (gr) { exGrupo([...gr.parentNode.children].indexOf(gr)); X.foco = "i"; exPintar(); return; }
+      const ca = blanco.closest("#ex .rej .ca");
+      if (ca) { X.foco = "i"; X.sel = +ca.dataset.i; exTecla("ok"); }
+      return;
+    }
+    // «Ir a…»
+    if ($("#ir").classList.contains("on")) {
+      const op = blanco.closest("#ir .op");
+      if (op) { irSel = [...$$("#ir .op")].indexOf(op); window.carruselTecla("ok"); }
+      else $("#ir").classList.remove("on");
+      return;
+    }
+    // ajustes: tocar una fila la elige; ya elegida, mitad izquierda = ◀, derecha = ▶
+    if ($("#menu").classList.contains("on")) {
+      const bt = blanco.closest("#menu [data-m]");
+      if (bt) { menuCerrar(bt.dataset.m === "guardar"); return; }
+      const op = blanco.closest("#menu .op");
+      if (op) {
+        const i = [...$$("#menu .op")].indexOf(op);
+        if (i !== menuSel) { menuSel = i; tic(); menuPintar(); menuCosto(); }
+        else { const b = op.getBoundingClientRect(); menuCambiar(p.clientX > b.left + b.width / 2 ? 1 : -1); }
+      } else if (!blanco.closest("#menu")) menuCerrar(false);
+      return;
+    }
+    if ($("#resumen").classList.contains("on")) { cerrarResumen(); return; }
+    // el carrusel
+    if (k) window.carruselTecla(k); else barVer();
+  }, { passive: false });
+
+  // ajustes: botones Guardar / Cancelar (en la tele son OK y Atrás)
+  const menuOrig = menuPintar;
+  menuPintar = function () { menuOrig(); $("#menu").insertAdjacentHTML("beforeend", `<div class="botones"><b data-m="cancelar">Cancelar</b><b data-m="guardar">Guardar</b></div>`); };
+}
 </script>
 </body>
 </html>

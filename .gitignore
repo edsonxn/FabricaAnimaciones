@@ -129,3 +129,4 @@ videos/*/atlas/_dirigir/
 
 # carrusel de la tele: config, latido y avisos guardados (solo esta PC)
 nucleo/datos/carrusel/
+nucleo/datos/cel/

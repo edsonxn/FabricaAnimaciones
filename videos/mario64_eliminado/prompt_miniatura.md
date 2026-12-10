@@ -28,3 +28,10 @@ casa embrujada low-poly 1996, llave dorada pixelada borrándose, sello «BORRADO
 Pasó a la primera. Elegida la 1 (`miniatura_flow/flow_1.jpg`, texto más grande y más glitch) → `salida/miniatura.jpg` 1280x720,
 aplicada con `yt aplicar` (xglzQBhI0tI). La provisional PIL quedó en `salida/miniatura_provisional_pil.jpg`.
 Lección para Nintendo en Flow: el filtro tumba a los PERSONAJES; objetos/escenarios del juego sin personajes sí pasan.
+
+## 9-dic-2026 (4.º, «mejor pon a Mario» → «úsalo como ingrediente en Flow»): 6.º RECHAZO → Mario por código
+Ingredientes = la miniatura de la llave ya aprobada + arte oficial SM64 de Mario (mario.wiki.gallery, CORS abierto desde Flow):
+«podría infringir nuestras políticas». Con Mario dentro NO genera, venga como venga.
+Final = fondo y textos de Nano Banana (`flow_1.jpg`) + el arte oficial de Mario pegado por `miniatura_flow/con_mario.py`
+(abajo a la izquierda, cortado a medio muslo, con halo dorado y sombra). Aplicada 9-dic ~22:45. Si la fila termina el
+Real-ESRGAN (`src/mario_x4.png`), volver a correr `con_mario.py 1` y `yt aplicar` para que Mario salga más nítido.

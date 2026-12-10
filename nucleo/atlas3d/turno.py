@@ -15,7 +15,13 @@ viera la GPU libre: Radio Yermo, con su propio idioma_voz corriendo, se coló de
 una hora antes. Una cadena (video → final → verificar) conserva su lugar entre comandos porque su `inicio` no cambia.
 Un turno lanzado DENTRO de un proceso que ya tiene la GPU (un python de PATRON o otro turno.py entre sus padres) no
 hace cola: es parte de ese trabajo, y esperar a los de detrás lo trabaría para siempre.
+10-dic-2026 (el usuario): la GPU también cuenta como ocupada si corre `blender.exe` (de quien sea: antes solo se miraban
+los python y un `verificar` arrancó ENCIMA del Blender de huanusco_diorama, con la VRAM a 7,7 de 8 GB) o cualquier
+proceso hijo de OTRO turno.py en estado «corriendo» (su cmd.exe, Blender, ffmpeg…). Lo propio no cuenta: lo que lleve
+--yo en su línea o en la de un padre, y los padres de este turno. Los turnos en espera revisan cada 30 s (antes 10 s:
+con 11 en fila eran ~66 PowerShell por minuto, un núcleo entero solo preguntando).
 """
+import collections
 import json
 import os
 import re
@@ -28,6 +34,10 @@ PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|to
                     # 9-dic-2026 (dos videos a la vez, hook_candado_turno.py): también la CPU a tope y el Whisper de los chequeos
                     r"|video_paralelo\.py|rehacer_tramos\.py|texto_clips\.py|idioma_voz\.py|ost_canto\.py|demucs|fab\.py\s+\S+\s+(verificar|chequeo|fx)\b(?!.*--seco)",
                     re.I)
+GPU_EXE = re.compile(r"^blender(\.exe)?$", re.I)          # 10-dic-2026: ejecutables que SIEMPRE ocupan la GPU
+PYTHON_EXE = re.compile(r"^pythonw?(3(\.\d+)?)?(\.exe)?$", re.I)
+INOCUOS = re.compile(r"^conhost(\.exe)?$", re.I)           # la consola de un hijo no es trabajo
+ESPERA_S = 30                                              # cada cuánto revisa un turno en espera (antes 10 s)
 COLA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "datos", "maquina", "cola")
 _ESTADO = os.path.join(COLA, f"turno_{os.getpid()}.json")
 
@@ -63,9 +73,84 @@ def procesos(filtro="Name='python.exe'", nombre=False):
     return r
 
 
-def ocupado(yo, procs=None):
+def ocupado(yo, procs=None, todos=None):
+    """Lo que tiene la GPU y no es de este turno. procs = python vivos (pid, padre, línea); todos = TODOS los procesos
+    (pid, padre, ejecutable, línea), para Blender y los hijos de otros turnos (10-dic-2026)."""
     procs = procesos() if procs is None else procs
-    return [c for _, _, c in procs if PATRON.search(c) and "turno.py" not in c and not (yo and yo in c)]
+    o = [c for _, _, c in procs if PATRON.search(c) and "turno.py" not in c and not (yo and yo in c)]
+    return o + (gpu_extra(yo, todos) if todos is not None else [])
+
+
+def _estados_cola():
+    """{pid: datos} de los turnos anotados en la cola (vivos o no; quien llama decide)."""
+    out = {}
+    try:
+        nombres = os.listdir(COLA)
+    except OSError:
+        return out
+    for n in nombres:
+        m = re.match(r"^turno_(\d+)\.json$", n)
+        if not m:
+            continue
+        try:
+            with open(os.path.join(COLA, n), encoding="utf-8") as f:
+                out[int(m.group(1))] = json.load(f)
+        except (OSError, ValueError):
+            continue
+    return out
+
+
+def gpu_extra(yo, todos):
+    """10-dic-2026: Blender corriendo (de quien sea) e hijos de OTRO turno en estado «corriendo» = GPU ocupada.
+    Lo propio no cuenta: este turno y sus padres, lo que lleve --yo en su línea o en la de un padre, y los hijos de un
+    turno con el mismo --yo (igual que la regla de siempre para los python)."""
+    d = {p: (pp, n, c) for p, pp, n, c in todos}
+    hijos = collections.defaultdict(list)
+    for p, (pp, _, _) in d.items():
+        hijos[pp].append(p)
+
+    def padres(pid):
+        out, p = [], pid
+        while p and p in d and p not in out:
+            out.append(p)
+            p = d[p][0]
+        return out
+
+    mios = set(padres(os.getpid()))
+    cola = _estados_cola()
+
+    def propio(pid):
+        """Es de este turno: él mismo es padre de este turno, lleva --yo en su línea, o el turno.py del que cuelga es un
+        padre de este turno o tiene el mismo --yo. Los padres lejanos (la app de Claude, explorer) NO cuentan: los
+        comparten todos los procesos de la máquina."""
+        if pid in mios or (yo and yo in d[pid][2]):
+            return True
+        for p in padres(pid)[1:]:
+            if "turno.py" in d[p][2] and PYTHON_EXE.match(d[p][1]):
+                return p in mios or bool(yo and ((cola.get(p) or {}).get("yo") == yo or yo in d[p][2]))
+        return False
+
+    out = []
+    for p, (_, n, c) in d.items():                         # 1) Blender, lo lance quien lo lance
+        if GPU_EXE.match(n) and not propio(p):
+            out.append("blender: " + (c or n))
+    for p, (_, n, c) in d.items():                         # 2) hijos de otro turno que está corriendo
+        if p in mios or "turno.py" not in c or not PYTHON_EXE.match(n):
+            continue
+        e = cola.get(p) or {}
+        if e.get("estado") != "corriendo" or (yo and e.get("yo") == yo):
+            continue
+        pila, vistos = list(hijos.get(p, [])), set()
+        while pila:
+            h = pila.pop()
+            if h in vistos or h not in d:
+                continue
+            vistos.add(h)
+            if h not in mios and not INOCUOS.match(d[h][1]):
+                out.append("turno de {}: {}".format(e.get("yo") or "otra sesión", d[h][2] or d[h][1]))
+                break
+            pila.extend(hijos.get(h, []))
+    return out
 
 
 def delante(procs):
@@ -115,8 +200,13 @@ def heredado():
 def esperar(yo, fila=True):
     libres = 0
     while libres < 5:
-        procs = procesos()
-        o = ocupado(yo, procs)
+        try:                                             # 10-dic-2026: UNA consulta con todos los procesos por vuelta
+            todos = procesos("ProcessId > 0", nombre=True)
+        except Exception:                                # noqa: BLE001  (sin lista completa: como antes, solo python)
+            todos = None
+        procs = ([(p, pp, c) for p, pp, n, c in todos if n.lower() == "python.exe"] if todos is not None
+                 else procesos())
+        o = ocupado(yo, procs, todos)
         antes = delante(procs) if fila and not o else []
         if o or antes:
             motivo = o[0] if o else "turno de {} (llegó {}, antes que este)".format(
@@ -128,7 +218,7 @@ def esperar(yo, fila=True):
             if anotar.d.get("espera_a") != motivo[:300]:
                 anotar(espera_a=motivo[:300])
             libres = 0
-            time.sleep(10)
+            time.sleep(ESPERA_S)
         else:
             libres += 1
             time.sleep(3)

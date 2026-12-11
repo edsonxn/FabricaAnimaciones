@@ -1,0 +1,36 @@
+{{Infobox_Item
+| title       = Shabriri's Woe
+| image       = talisman_shabriris_woe.png
+| type        = Talisman
+| item_effect = Constantly attracts enemies' aggression
+| weight      = 0.6
+| sell_price  = 500
+|japanese=シャブリリの禍}}
+'''Shabriri's Woe''' is a [[talisman]] in {{ER}}.
+
+==Description==
+{{Description
+| EN_line1 = Disturbing likeness of a [[Human|man]] whose [[eyes]] have been gouged out.
+| EN_line2 = The corners of his mouth are upturned in an almost flirtatious manner.
+| EN_line3 = Constantly attracts [[enemies]]' aggression.
+| EN_line4 = It is said that the man, named [[Shabriri]], had his eyes gouged out as punishment for the [[The Guilty|crime]] of slander, and, with time, the blight of the [[Frenzied Flame|flame of frenzy]] came to dwell in the empty sockets.
+|JP_line1=目を潰された狂気の肖像
+媚びるような薄笑いを浮かべている|JP_line2=敵に狙われやすくなる|JP_line3=シャブリリという名のその男は
+讒言の罰として、人々に瞳を潰され
+やがてそこに、狂い火の病を宿したという}}
+
+==Acquisition==
+* Obtained from a corpse in [[Frenzied Flame Village]], in northeastern [[Liurnia of the Lakes]]. The corpse is found on the steps of a building.
+* Can be chosen as a starting gift when creating a new character.
+
+==Notes==
+* This talisman is useful for builds focused on tanking or drawing aggression away from allies in multiplayer scenarios.
+* This talisman makes the game more challenging.
+
+==See also==
+* [[Aged One's Exultation]]
+* [[Daedicar's Woe]]
+* [[Frenzied Flame Seal]]
+* [[Howl of Shabriri]]
+* [[Lamenting Visage]]
+{{Navbox Talismans}}

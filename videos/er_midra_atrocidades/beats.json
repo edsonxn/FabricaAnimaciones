@@ -1,0 +1,1210 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.269,
+  "tipo": "video",
+  "texto": "En lo más hondo del Reino de las Sombras hay un bosque tan oscuro que casi no ves tu propia mano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.269,
+  "t1": 17.277,
+  "tipo": "video",
+  "texto": "Y al fondo de ese bosque, una casa. Cuando cruzas la puerta, una voz te habla desde dentro. Te dice que te vayas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.277,
+  "t1": 24.657,
+  "tipo": "video",
+  "texto": "Te lo dice tres veces. Que te marches. Que no te acerques. Que la locura brota.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 24.657,
+  "t1": 32.584,
+  "tipo": "video",
+  "texto": "Y tú haces lo que hace todo el mundo en Elden Ring cuando alguien le pide que se vaya. Sigues caminando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 32.584,
+  "t1": 45.43,
+  "tipo": "video",
+  "texto": "Lo que había al final de esa casa no era un jefe esperándote. Era un hombre que llevaba una eternidad aguantando. Y lo que aguantaba salió cuando llegaste tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 45.43,
+  "t1": 51.44,
+  "tipo": "video",
+  "texto": "Hoy, cinco atrocidades de la historia de Midra, el Señor de la Llama Frenética.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.44,
+  "t1": 60.177,
+  "tipo": "video",
+  "texto": "Y desde ya te aviso: el que menos culpa tiene en esta lista es Midra. Las cometieron unos verdugos con cuernos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.177,
+  "t1": 70.977,
+  "tipo": "video",
+  "texto": "una esposa con una sola palabra y una llama que se come los ojos. Y alguien más, que en las cinco puso algo de su parte sin saberlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 70.977,
+  "t1": 77.967,
+  "tipo": "video",
+  "texto": "Lo vas a reconocer. Lleva tu equipo. Gomita nos contó que veía a su novio jugar Elden Ring,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.967,
+  "t1": 85.727,
+  "tipo": "video",
+  "texto": "que pensaba que era un juego de matar monstruos, y que ahora que conoce su historia le va a pedir que la deje jugar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.727,
+  "t1": 96.43,
+  "tipo": "video",
+  "texto": "Gomita, pídele el control. Y cuando llegues a esta casa y una voz te pida que te vayas, hazle caso. Vas a ser la primera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 96.43,
+  "t1": 101.91,
+  "tipo": "video",
+  "texto": "Y una corrección, que es justa. Raúl nos escribió que en el video de los lugares,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 101.91,
+  "t1": 112.12,
+  "tipo": "video",
+  "texto": "la Capilla de la Espera no estaba donde la marcamos. Tiene razón. La pusimos en el Primer paso, que es a donde te manda el juego cuando caes ante el primer jefe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.12,
+  "t1": 119.893,
+  "tipo": "video",
+  "texto": "La capilla está aparte. Gracias, Raúl. La de hoy la marcamos con lupa. Y Jesús nos pidió:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.893,
+  "t1": 128.643,
+  "tipo": "video",
+  "texto": "Profeta, lee mis comentarios, no me dejes como las plegarias ignoradas de las almas. Jesús, leído.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.643,
+  "t1": 137.538,
+  "tipo": "video",
+  "texto": "Y hoy te va a gustar, porque este video está lleno de almas que piden cosas. Ninguna pide con tu constancia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 137.538,
+  "t1": 145.69,
+  "tipo": "video",
+  "texto": "Empezamos en el bosque. Ese que todo el mundo cruzó agachado. Número cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.69,
+  "t1": 153.129,
+  "tipo": "video",
+  "texto": "Los ancianos que maduran ojos. Para llegar a la casa de Midra hay que cruzar el Bosque del abismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.129,
+  "t1": 162.564,
+  "tipo": "video",
+  "texto": "Y por él rondan unos viejos con báculo y la cabeza como un racimo de uvas. Los ancianos intocables.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.564,
+  "t1": 172.654,
+  "tipo": "video",
+  "texto": "Si te alcanzan, la locura te llena hasta matarte. Casi todo el mundo cruzó ese bosque igual: agachado, escondido entre los árboles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.654,
+  "t1": 180.327,
+  "tipo": "video",
+  "texto": "rezando para que no lo vieran. Y de todos los que rondan el bosque, uno solo lleva un talismán:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.327,
+  "t1": 187.557,
+  "tipo": "video",
+  "texto": "el que vaga más cerca de la Iglesia en ruinas, al sureste. La Exaltación del anciano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 187.557,
+  "t1": 197.867,
+  "tipo": "video",
+  "texto": "Su descripción dice que representa al anciano cuya cabeza se asemeja a un racimo de uvas maduras. Y luego cita lo que les dicen a ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.867,
+  "t1": 207.43,
+  "tipo": "video",
+  "texto": "Entrega tu locura a nuestro señor. Bendice a nuestros hermanos con uvas. Asegúrate de que maduren del todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.43,
+  "t1": 217.41,
+  "tipo": "video",
+  "texto": "Uvas. Y la uva que sueltan tiene nombre. Uva hinchada. Globo ocular de la llama frenética que se ha hinchado desde dentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 217.41,
+  "t1": 223.764,
+  "tipo": "video",
+  "texto": "Ostenta quemaduras de dactilograma: lo tocaron directamente los Tres Dedos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.764,
+  "t1": 231.614,
+  "tipo": "video",
+  "texto": "Que esas uvas son ojos ya lo vimos en el video del Sinluz. Lo nuevo es esto: aquí nadie las arranca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.614,
+  "t1": 240.897,
+  "tipo": "video",
+  "texto": "Las cuidan, como fruta, hasta que maduran del todo. Y luego las regalan. Y ahora, lo que te toca a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.897,
+  "t1": 251.698,
+  "tipo": "video",
+  "texto": "En la casa de Midra, detrás de un cuadro, hay un cadáver con una Página de diario arrancada. Escrita, dice, por una mano temblorosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 251.698,
+  "t1": 257.618,
+  "tipo": "video",
+  "texto": "Lo he tocado, pero solo una vez. Cuando me puso el bastón en la cara, se lo aparté.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.618,
+  "t1": 267.643,
+  "tipo": "video",
+  "texto": "Fue entonces cuando lo toqué. Al anciano intocable. Apartarle el bastón de la cara. Eso, en Elden Ring, tiene nombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.643,
+  "t1": 276.403,
+  "tipo": "video",
+  "texto": "Se llama parada. Y es la única forma de hacerle daño a un intocable. El que escribió esa página lo tocó una vez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 276.403,
+  "t1": 285.006,
+  "tipo": "video",
+  "texto": "y lo contó temblando. Tú no lo cuentas. Tú los paras, uno tras otro, y te llevas sus uvas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 285.006,
+  "t1": 290.998,
+  "tipo": "video",
+  "texto": "Ellos se pasan la vida cuidando que maduren. Y tú llegas a la cosecha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 290.998,
+  "t1": 301.398,
+  "tipo": "video",
+  "texto": "Jhonatan nos escribió que, al que no le guste la inteligencia artificial, puede buscar otros videos, que no somos el único canal de lore, y que sigamos adelante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.398,
+  "t1": 311.45,
+  "tipo": "video",
+  "texto": "Gracias, Jhonatan. Seguimos. Y tranquilo: aquí nadie le pide a nadie que se vaya. Eso, hoy, solo lo hace Midra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 311.45,
+  "t1": 318.43,
+  "tipo": "video",
+  "texto": "Y esa cosecha tiene un uso. Lo inventó alguien que ya no podía ver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.43,
+  "t1": 327.304,
+  "tipo": "video",
+  "texto": "Número cuatro. La servidumbre que se quedó ciega. Aquella casa al fondo del bosque es la Casa parroquial de Midra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.304,
+  "t1": 338.403,
+  "tipo": "video",
+  "texto": "Y una casa así tenía servidumbre. Uno de ellos era su artesano. Dejó tres manuales, y los tres empiezan con el mismo párrafo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 338.403,
+  "t1": 345.163,
+  "tipo": "video",
+  "texto": "Registro sobre las técnicas de creación de un artesano que servía a Midra, maestro de la casa parroquial,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.163,
+  "t1": 351.0,
+  "tipo": "video",
+  "texto": "y a Nanaya, su señora. La llama frenética le quemó los ojos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 351.0,
+  "t1": 359.72,
+  "tipo": "video",
+  "texto": "Casi todo el mundo abre esos manuales para ver qué frasco desbloquea. Nadie lee el párrafo de arriba. Y fíjate dónde están:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 359.72,
+  "t1": 370.637,
+  "tipo": "video",
+  "texto": "dos de los tres, en cadáveres tirados en el bosque, fuera de la casa. Solo el tercero se quedó dentro, en un cuarto oscuro lleno de ratas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.637,
+  "t1": 378.337,
+  "tipo": "video",
+  "texto": "El juego no dice cómo salieron. Solo que su dueño ya no veía. Y la casa sigue habitada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 378.337,
+  "t1": 388.037,
+  "tipo": "video",
+  "texto": "Sus muertos siguen dentro, lanzando la misma llama que lo dejó ciego. Y las primeras llamas que fabricas con sus manuales las recoges",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 388.037,
+  "t1": 396.43,
+  "tipo": "video",
+  "texto": "de un cadáver en un balcón de la casa, justo donde uno de esos muertos te la lanza a la cara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.43,
+  "t1": 404.1,
+  "tipo": "video",
+  "texto": "Lo que enseñan esos manuales es a fabricar fuego de locura. Uno de los objetos, la Llama frenética emergente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.1,
+  "t1": 413.222,
+  "tipo": "video",
+  "texto": "es una piedra espiritual quemada con esa llama. Y su descripción dice esto. Los espíritus son eternos y, aun así,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.222,
+  "t1": 421.188,
+  "tipo": "video",
+  "texto": "la llama frenética acaba derritiéndolos. No es de extrañar que los cornamentados prohíban su uso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.188,
+  "t1": 432.628,
+  "tipo": "video",
+  "texto": "Algo eterno, derretido. Por eso estaba prohibida. Y ahora, lo tuyo: para fabricarla con la técnica de un criado al que la llama le quemó los ojos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 432.628,
+  "t1": 438.761,
+  "tipo": "video",
+  "texto": "la receta te pide una piedra espiritual. Y una Uva hinchada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.761,
+  "t1": 447.771,
+  "tipo": "video",
+  "texto": "Un ojo. Para usar lo que inventó un ciego, tienes que poner tú un ojo. Y la Uva hinchada, dice su descripción,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 447.771,
+  "t1": 457.394,
+  "tipo": "video",
+  "texto": "es sumamente difícil de encontrar. No se encuentra. Se cosecha. Del racimo que cosechaste en el número cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.394,
+  "t1": 465.814,
+  "tipo": "video",
+  "texto": "Aldo nos escribió que está suscrito desde el primer video de atrocidades, que somos un buen ejemplo de cómo usar la inteligencia artificial,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 465.814,
+  "t1": 472.054,
+  "tipo": "video",
+  "texto": "y que espera el de Bayle el Temible. Gracias, Aldo. Bayle tendrá que resistir un poco más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.054,
+  "t1": 481.626,
+  "tipo": "video",
+  "texto": "Y hoy vas a ver lo que cuesta pedirle a alguien que resista. Y Alan nos dijo que siempre hay un albináurico involucrado en las historias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.626,
+  "t1": 491.246,
+  "tipo": "video",
+  "texto": "Alan, esta vez te equivocas de sospechoso. Hoy el que siempre está involucrado eres tú. Y para ver cómo entraste en este bosque,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 491.246,
+  "t1": 499.164,
+  "tipo": "video",
+  "texto": "hay que bajar a unas catacumbas. Número tres. La condena dorada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.164,
+  "t1": 508.604,
+  "tipo": "video",
+  "texto": "Para entrar en el Bosque del abismo hay que bajar a las Catacumbas de Luz Oscura. Al fondo te espera Jori, inquisidor anciano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.604,
+  "t1": 517.448,
+  "tipo": "video",
+  "texto": "El bosque estaba prohibido, y él guardaba el paso. Lo matas y pasas. Y un detalle que el juego no enseña:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 517.448,
+  "t1": 526.598,
+  "tipo": "video",
+  "texto": "en sus archivos quedó un recuerdo sin usar, el del inquisidor anciano. Jori iba a ser un jefe de recuerdo, como Midra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 526.598,
+  "t1": 533.164,
+  "tipo": "video",
+  "texto": "Lo dejaron fuera. Y se quedó guardando la puerta de un bosque que nadie debía cruzar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.164,
+  "t1": 542.804,
+  "tipo": "video",
+  "texto": "Su arma es la Lanza bastón con pinchos. Dice que las púas doradas de la punta simbolizan la tortura de la inquisición.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.804,
+  "t1": 552.348,
+  "tipo": "video",
+  "texto": "Púas: acuérdate de esa palabra, porque vuelve. Al llegar a la casa de Midra, lo primero que ves en la entrada es una fila de cuerpos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 552.348,
+  "t1": 561.589,
+  "tipo": "video",
+  "texto": "Decapitados. Con el cuello ensartado en púas doradas. Casi todo el mundo la cruza corriendo para llegar a la gracia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 561.589,
+  "t1": 569.049,
+  "tipo": "video",
+  "texto": "Púas doradas otra vez. Y los Arcos dorados, un encantamiento de los cornamentados, lo dicen claro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 569.049,
+  "t1": 576.43,
+  "tipo": "video",
+  "texto": "los arcos recuerdan a púas, un símbolo conocido de los interrogatorios coactivos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 576.43,
+  "t1": 584.541,
+  "tipo": "video",
+  "texto": "Los cornamentados no mataron a Midra. Hicieron algo peor. Lo cuenta el Espadón de Maldición.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 584.541,
+  "t1": 596.261,
+  "tipo": "video",
+  "texto": "Espadón dorado que, en una ocasión, perforó el cuerpo de Midra, maestro de la casa parroquial. Lo usaron los cornamentados en una maldición sin igual.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 596.261,
+  "t1": 603.794,
+  "tipo": "video",
+  "texto": "Las púas que perforan a la víctima desde el interior serpentean suavemente alrededor de la hoja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.794,
+  "t1": 610.394,
+  "tipo": "video",
+  "texto": "Desde el interior. Le clavaron una espada que abre púas por dentro, y lo dejaron vivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.394,
+  "t1": 619.814,
+  "tipo": "video",
+  "texto": "Por eso, cuando lo encuentras, tiene una estaca atravesándole el ojo y unas púas saliéndole del pecho como ramas de un árbol.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.814,
+  "t1": 627.194,
+  "tipo": "video",
+  "texto": "Y a las inquisidoras que hacían ese trabajo se les pagaba con monedas de cuerno. Lo dice el Cuerno dorado:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 627.194,
+  "t1": 638.874,
+  "tipo": "video",
+  "texto": "antaño se otorgaba a las inquisidoras como un honor. Torturar era un honor. Y en la biblioteca de la casa, arriba, todavía hay inquisidoras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 638.874,
+  "t1": 645.43,
+  "tipo": "video",
+  "texto": "Con sus candelabros. Como si el interrogatorio no hubiera terminado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.43,
+  "t1": 655.452,
+  "tipo": "video",
+  "texto": "En la casa hay un alma varada que les suplica a esos verdugos. Dice esto. Te lo ruego, para. ¿No he sufrido bastante?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.452,
+  "t1": 663.332,
+  "tipo": "video",
+  "texto": "¿No somos hermanos, del mismo linaje? Y aun así, solo nos das crueldad. Yo pregunto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 663.332,
+  "t1": 672.172,
+  "tipo": "video",
+  "texto": "¿qué crimen cometió el gran Midra? Hermanos. Del mismo linaje. Los que lo condenaron eran de su propio pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 672.172,
+  "t1": 681.333,
+  "tipo": "video",
+  "texto": "Y ni su propia gente sabe qué crimen cometió. No fueron los únicos. En ese mismo bosque te invade alguien con un guante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 681.333,
+  "t1": 687.123,
+  "tipo": "video",
+  "texto": "Lo matas, y el guante es tuyo. La Mano enloquecida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.123,
+  "t1": 701.056,
+  "tipo": "video",
+  "texto": "Guante cosido con la piel desollada de las víctimas de un terrible baño de sangre. Fabricado a partir del oscuro impulso de venganza de aquellos que fueron perseguidos como herejes por sus propios hermanos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 701.056,
+  "t1": 706.076,
+  "tipo": "video",
+  "texto": "Perseguidos por sus hermanos. Lo mismo que pregunta el alma de la casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 706.076,
+  "t1": 715.839,
+  "tipo": "video",
+  "texto": "Y ese guante, cosido con piel humana, acaba en tu mano. Como todo lo demás. Y ahora, lo que te toca a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 715.839,
+  "t1": 724.699,
+  "tipo": "video",
+  "texto": "Cuando derrotas a Midra, Enia te cambia su recuerdo por ese mismo espadón. Con su habilidad, Ensartado dorado:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 724.699,
+  "t1": 731.946,
+  "tipo": "video",
+  "texto": "saltas, ensartas al enemigo desde arriba, y las púas se abren para atormentarlo desde dentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 731.946,
+  "t1": 741.726,
+  "tipo": "video",
+  "texto": "Y la descripción termina con una frase. La imagen recuerda extrañamente a la Orden Dorada. Mataste al inquisidor para poder entrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 741.726,
+  "t1": 750.43,
+  "tipo": "video",
+  "texto": "Y sales de la casa con su instrumento de tortura en la mano. El nuevo inquisidor eres tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.43,
+  "t1": 759.85,
+  "tipo": "video",
+  "texto": "Antes del número dos: ya pasamos de mil seiscientos en el canal, y vamos por los dos mil. Midra tuvo que resistir una eternidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 759.85,
+  "t1": 765.908,
+  "tipo": "video",
+  "texto": "A ti te basta con un botón. Número dos. Resiste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 765.908,
+  "t1": 776.288,
+  "tipo": "video",
+  "texto": "Midra no vivía solo. Arriba, en un balcón del ala oeste de la casa, está Nanaya, la señora de la casa. Muerta en su silla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 776.288,
+  "t1": 783.087,
+  "tipo": "video",
+  "texto": "Y en los brazos acuna algo. A los dos los has visto mil veces sin saberlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 783.087,
+  "t1": 793.442,
+  "tipo": "video",
+  "texto": "Midra y Nanaya salen retratados en las pantallas de carga del juego. Los mirabas mientras esperabas a que cargara el mapa, sin saber quiénes eran.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 793.442,
+  "t1": 803.262,
+  "tipo": "video",
+  "texto": "Es una antorcha. La Antorcha de Nanaya. Su descripción dice que vincula una llama moribunda de frenesí a una pequeña columna vertebral.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 803.262,
+  "t1": 812.842,
+  "tipo": "video",
+  "texto": "Y sigue. En una tierra distante, de un pasado olvidado, nació un hombre incapaz de ser el Señor de la Llama Frenética.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 812.842,
+  "t1": 817.533,
+  "tipo": "video",
+  "texto": "Lo único que queda de él está al cuidado de Nanaya.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 817.533,
+  "t1": 827.773,
+  "tipo": "video",
+  "texto": "Una columna vertebral. Lo único que queda de un hombre que fracasó. De quién era, el juego no lo dice. Y tú se la quitas de los brazos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 827.773,
+  "t1": 836.17,
+  "tipo": "video",
+  "texto": "porque es un arma. Pero lo peor de Nanaya no es lo que acuna. Es lo que dijo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 836.17,
+  "t1": 844.322,
+  "tipo": "video",
+  "texto": "Está en el Recuerdo del Señor de la Llama Frenética, ese que casi todo el mundo cambia por un arma sin leerlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 844.322,
+  "t1": 851.905,
+  "tipo": "video",
+  "texto": "Mientras las púas doradas se le clavaban, Midra recordaba la súplica de Nanaya. Resiste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 851.905,
+  "t1": 862.255,
+  "tipo": "video",
+  "texto": "Resiste. Con una espada abriéndose por dentro. Y Midra resistió. En español, el texto solo dice que las púas se le clavaban.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 862.255,
+  "t1": 871.366,
+  "tipo": "video",
+  "texto": "En inglés dice más: agonía eterna. Y el texto inglés, y el japonés, terminan con una línea más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 871.366,
+  "t1": 878.651,
+  "tipo": "video",
+  "texto": "Una que en la versión española no aparece. La palabra era una maldición.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 878.651,
+  "t1": 888.031,
+  "tipo": "video",
+  "texto": "Si jugaste en español, nunca la leíste. Nanaya le pidió que aguantara. Y esa palabra fue su condena: aguantar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 888.031,
+  "t1": 896.826,
+  "tipo": "video",
+  "texto": "Por eso seguía ahí cuando llegaste. Y la antorcha que le quitaste tiene una habilidad. Llama frenética debilitante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 896.826,
+  "t1": 906.314,
+  "tipo": "video",
+  "texto": "Enloquece a todos los que quedan en su área. Incluido el que la usa. La empuñas, y la locura también te toca a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 906.314,
+  "t1": 913.914,
+  "tipo": "video",
+  "texto": "Rafael nos contó que se pone estos videos cuando se va la luz, y que al menos es mejor que vivir en las Tierras Intermedias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 913.914,
+  "t1": 920.532,
+  "tipo": "video",
+  "texto": "Rafael, confirmado. Y después de hoy, tampoco te recomiendo el Reino de las Sombras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 920.532,
+  "t1": 930.302,
+  "tipo": "video",
+  "texto": "Y Jotanovis nos dijo que le encanta este formato de lore con gameplay, mientras se pasa el juego por cuarta vez. Jotanovis, cuarta vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.302,
+  "t1": 937.452,
+  "tipo": "video",
+  "texto": "Cuando llegues a la casa de Midra, prueba algo que nunca has hecho: hazle caso, y vete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 937.452,
+  "t1": 948.38,
+  "tipo": "video",
+  "texto": "Porque el número uno es lo que pasa cuando no te vas. Número uno. Lo encendiste tú. La Casa parroquial de Midra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 948.38,
+  "t1": 956.56,
+  "tipo": "video",
+  "texto": "Libros quemados, muebles volcados, inquisidoras con candelabros en la biblioteca. Y desde que cruzas la puerta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 956.56,
+  "t1": 975.43,
+  "tipo": "video",
+  "texto": "una voz. La de Midra. Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 975.43,
+  "t1": 979.09,
+  "tipo": "video",
+  "texto": "Márchate. No te acerques. ¡No te acerques, te digo!",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 979.09,
+  "t1": 985.506,
+  "tipo": "video",
+  "texto": "La locura brota. Y un alma varada de la casa te da la bienvenida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 985.506,
+  "t1": 991.316,
+  "tipo": "video",
+  "texto": "Dice esto. Te saludo, invitado no deseado. Pero debo advertirte,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 991.316,
+  "t1": 1000.859,
+  "tipo": "video",
+  "texto": "ahora que entras: escucha las palabras de nuestro gran amo, Midra. No te acerques a la locura, o sucumbirás.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 1000.859,
+  "t1": 1008.375,
+  "tipo": "video",
+  "texto": "Tres avisos de Midra. Uno de su sirviente. Y tú sigues subiendo. Como todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1008.375,
+  "t1": 1016.921,
+  "tipo": "video",
+  "texto": "Arriba, en la Cámara de debate, te recibe con un grito. ¡El abismo de tu insensatez! Y ahí lo encuentras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1016.921,
+  "t1": 1025.381,
+  "tipo": "video",
+  "texto": "Encorvado, débil, con la estaca en la cabeza. Tan débil que se tambalea con nada. Le pegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1025.381,
+  "t1": 1029.172,
+  "tipo": "video",
+  "texto": "Y cuando ya no puede más, por fin habla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1029.172,
+  "t1": 1044.43,
+  "tipo": "video",
+  "texto": "Escúchalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1044.43,
+  "t1": 1052.397,
+  "tipo": "video",
+  "texto": "Basta. He resistido. Más que suficiente. Te pido que me perdones, mi querida Nanaya.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1052.397,
+  "t1": 1064.346,
+  "tipo": "video",
+  "texto": "Resistió. Por la palabra de Nanaya. Con las púas dentro. Y lo que por fin lo hizo rendirse no fue el dolor de una eternidad. Fuiste tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1064.346,
+  "t1": 1072.873,
+  "tipo": "video",
+  "texto": "Se arranca la estaca. Y lo que sale ya no es el sabio Midra. Es el Señor de la Llama Frenética.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1072.873,
+  "t1": 1078.223,
+  "tipo": "video",
+  "texto": "Su encantamiento, La llama frenética de Midra, dice a qué viene.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1078.223,
+  "t1": 1089.16,
+  "tipo": "video",
+  "texto": "El Señor de la Llama Frenética usará su tormento y desesperación, su aflicción, cada pecado y maldición. Y lo quemará todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1089.16,
+  "t1": 1098.415,
+  "tipo": "video",
+  "texto": "Pero termina así. Midra, al igual que otros antes que él, era muy débil para llegar a señor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1098.415,
+  "t1": 1107.363,
+  "tipo": "video",
+  "texto": "Muy débil. Por eso resistía. Mientras él aguantaba, con una espada dentro, esa llama no salía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1107.363,
+  "t1": 1114.403,
+  "tipo": "video",
+  "texto": "Te pidió tres veces que te fueras. Lo encontraste débil. Le pegaste hasta que no pudo más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1114.403,
+  "t1": 1122.775,
+  "tipo": "video",
+  "texto": "Y la llama que lo quemará todo nació delante de ti, porque tú no te fuiste. Y encima, a ti te pagan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1122.775,
+  "t1": 1131.086,
+  "tipo": "video",
+  "texto": "Cuatrocientas diez mil runas y su recuerdo. El que le cambias a Enia por el espadón con el que lo torturaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1131.086,
+  "t1": 1143.43,
+  "tipo": "video",
+  "texto": "Esa es la atrocidad número uno. Una casa que aguantó una eternidad para que una llama no saliera. Y un invitado no deseado que la encendió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1143.43,
+  "t1": 1148.95,
+  "tipo": "video",
+  "texto": "Esa es la lista. Unos ancianos que cuidan ojos, y tú cosechándolos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1148.95,
+  "t1": 1158.47,
+  "tipo": "video",
+  "texto": "Un artesano ciego, y tú poniendo el ojo para su receta. Un hombre ensartado por los suyos, y tú saliendo con el espadón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1158.47,
+  "t1": 1167.47,
+  "tipo": "video",
+  "texto": "Una esposa con una sola palabra, y tú quitándole lo que acunaba. Y una llama contenida una eternidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1167.47,
+  "t1": 1176.53,
+  "tipo": "video",
+  "texto": "Hasta que llegaste. La antorcha de Nanaya guarda lo que queda de un hombre que no pudo ser señor, en una tierra distante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1176.53,
+  "t1": 1182.9,
+  "tipo": "video",
+  "texto": "El encantamiento de Midra dice que él también fracasó, al igual que otros antes que él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1182.9,
+  "t1": 1190.879,
+  "tipo": "video",
+  "texto": "Otros antes. Y uno después. El que sale de esa casa con su recuerdo en el bolsillo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1190.879,
+  "t1": 1200.699,
+  "tipo": "video",
+  "texto": "Luiff nos escribió que no sabe si alguna vez volverá a sentir lo que sintió al jugar Elden Ring por primera vez. Luiff, puede que no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1200.699,
+  "t1": 1209.469,
+  "tipo": "video",
+  "texto": "Pero la próxima vez que una voz te pida que te vayas, vas a sentir algo nuevo. Culpa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1209.469,
+  "t1": 1219.129,
+  "tipo": "video",
+  "texto": "Y la votación. Bayle o Midra, preguntamos en el video de los lugares. Ganó Midra, con ocho personas pidiéndolo una y otra vez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1219.129,
+  "t1": 1226.354,
+  "tipo": "video",
+  "texto": "como quien suplica que alguien resista. Bayle queda primero en la fila. Y la fila sigue.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1226.354,
+  "t1": 1235.844,
+  "tipo": "video",
+  "texto": "Keiber pide las atrocidades de Rennala, y dice que ya perdió la cuenta de las veces. Ben, que dice que contamos esto como un profeta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1235.844,
+  "t1": 1243.874,
+  "tipo": "video",
+  "texto": "también la pide, porque su destino yace bajo su luna. Ben, buen ojo. No se lo digas a los intocables.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1243.874,
+  "t1": 1252.046,
+  "tipo": "video",
+  "texto": "Keiber, sigue contando: Rennala ya tiene dos devotos. Y Eddyson, en su quinto comentario, pide",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1252.046,
+  "t1": 1262.823,
+  "tipo": "video",
+  "texto": "a Vyke. Eddyson, cinco veces. Midra se rindió con menos. Cada comentario se lee, uno por uno, y con ellos se decide lo que viene.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1262.823,
+  "t1": 1269.703,
+  "tipo": "video",
+  "texto": "En el canal tienes las atrocidades de Márika, Radagon, Miquella, Malenia, Ranni, Melina,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1269.703,
+  "t1": 1280.083,
+  "tipo": "video",
+  "texto": "Radahn, Morgott, Mohg, Godrick, Godfrey, Rykard, Messmer, Maliketh, las tuyas, y los lugares que pisaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-149",
+  "t0": 1280.083,
+  "t1": 1287.658,
+  "tipo": "video",
+  "texto": "Suscríbete, que vamos por los dos mil. Y si te gustan los secretos que el juego no te cuenta, en Crónicas de Tamriel,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-150",
+  "t0": 1287.658,
+  "t1": 1295.545,
+  "tipo": "video",
+  "texto": "nuestro canal hermano, hacemos lo mismo con Skyrim. Te lo dejo aquí al final. Y la próxima vez que entres en esa casa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-151",
+  "t0": 1295.545,
+  "t1": 1304.25,
+  "tipo": "video",
+  "texto": "y una voz te pida que te marches. Márchate.",
+  "clip_s": 8
+ }
+]

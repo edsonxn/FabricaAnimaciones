@@ -1,0 +1,70 @@
+{{Objeto
+| titulo             = 
+| imagen             = Recuerdo del Señor de la Llama Frenética.png
+| leyenda            = 
+| tipo               = Herramienta
+| peso               = 
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste pc           = 
+| ranuras            = 
+| afinidad           = 
+| efecto objeto      = Libera el poder de su homónimo gracias a la Lectora de Dedos.
+| obtenido           = [[Midra, Señor de la Llama Frenética]]
+| precio compra      = 
+| precio venta       = 
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 
+| fe req             = 
+| arc req            = 
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+El '''{{PAGENAME}}''' es una herramienta consumible en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''.
+
+==Descripción==
+{{Descripción
+|ES=Recuerdo de Midra, Señor de la Llama Frenética, tallado en el Árbol Umbrío.
+
+El poder de su homónimo puede ser liberado por la Lectora de Dedos.<br />De forma alternativa, se puede utilizar para obtener una gran cantidad de runas.
+
+Mientras las púas doradas se le clavaban, Midra recordaba la súplica de Nanaya:
+
+"Resiste".
+|EN=Remembrance of Midra, Lord of Frenzied Flame, hewn into the Scadutree.
+
+The power of its namesake can be unlocked by the Finger Reader.<br />Alternatively, it can be used to gain a great bounty of runes.
+
+As the golden barbs inflicted eternal agony upon him, Midra held fast to Nanaya's entreaty:
+
+"Endure."
+
+The word was a curse.
+}}
+
+==Obtención==
+Recompensa por derrotar a [[Midra, Señor de la Llama Frenética]].
+
+==Uso==
+Puedes consumirlo para obtener 30.000 runas o intercambiarlo con la [[Lectora de Dedos Enia]] por el [[Espadón de Maldición]] o el encantamiento [[La llama frenética de Midra]].
+
+<gallery widths="125" position="center" captionalign="center" caption="Recompensas:">
+Espadón de Maldición.png|[[Espadón de Maldición]]
+La llama frenética de Midra.png|[[La llama frenética de Midra]]
+</gallery>
+
+[[Categoría:Herramientas (SotE)]]
+[[Categoría:Recuerdos (SotE)]]

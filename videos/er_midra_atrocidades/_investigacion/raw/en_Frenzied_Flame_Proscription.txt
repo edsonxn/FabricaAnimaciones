@@ -1,0 +1,97 @@
+{{Infobox Location
+ | type           = Grace
+ | title          = Frenzied Flame Proscription
+ | japanese       = 
+ | aka            = 
+ | image          = ER Entombed Nomads.png
+ | image2         = 
+ | caption        = 
+ | caption2       = 
+ | connection     = [[Cathedral of the Forsaken]]<br/>[[Deeproot Depths]]
+ | region         = [[Subterranean Shunning-Grounds]]
+ | location       = 
+ | bosses         = 
+ | owner          = [[Three Fingers]]
+}}
+{{Quote
+| citation = Nomadic Merchant's Finery
+| speaker  = 
+| text     = These merchants once thrived as the Great Caravan, but after being accused of heretical beliefs, their entire clan was rounded up and buried alive far underground. Then, they chanted a curse of despair, and summoned the flame of frenzy.
+}}
+
+The '''{{PAGENAME}}''' is a [[Sites of Grace|Site of Grace]] located within the [[Lands Between]] in {{ER}}.
+
+==Overview==
+The Frenzied Flame Proscription lies at the bottom of a [[catacombs]] in the [[Subterranean Shunning-Grounds]], deep below [[Leyndell, Royal Capital]]. This area can only be accessed after defeating [[Mohg, the Omen]] at the [[Cathedral of the Forsaken]]. The path is concealed by an illusory wall at the altar, leading downward. However, the route is [[seal]]ed off by [[Morgott, the Omen King]], accessible only after his defeat at the [[Elden Throne]].
+
+The area is filled with countless mummified [[Nomad]]s who play a haunting melody on their stringed instruments. The [[Great Caravan]] were immured here by [[Queen Marika the Eternal|Queen Marika]] after they were accused of harboring the [[Frenzied Flame]].<ref>[[Nomad Ashes]]</ref> In their despair, they summoned the [[Three Fingers]].<ref>[[Nomadic Merchant's Chapeau]]</ref>
+
+After navigating down the beams, jump to the bottom; the floor will collapse, delivering [[The Tarnished (Protagonist)|the Tarnished]] to the eponymous Site of Grace. An illusory wall opposite the Grace conceals a treasure chest containing a [[Rune Arc]]. A second illusory wall reveals a hidden path to the [[Deeproot Depths]] near the {{grace}} [[Root-Facing Cliffs]] Site of Grace.
+
+===Lord of Frenzied Flame===
+[[File:ER Concept Art Frenzied Flame Proscription.png|thumb|Frenzied Flame Proscription concept art]]
+{{Main|Lord of Frenzied Flame (ending)}}
+'''Warning''': Meeting the Three Fingers locks the player into the [[Lord of Frenzied Flame (ending)|"Lord of Frenzied Flame" ending]], an action that may only be reversed by using [[Miquella's Needle]]. 
+
+The smoldering stone door can be opened after the player unequips all [[Armor]], initiating a cutscene in which the [[Three Fingers]] bestow the power of [[Frenzied Flame]]. Interacting with the Three Fingers causes [[Melina]] to leave permanently, vowing to kill the [[The Tarnished (Protagonist)|player Tarnished]].<ref>[[Melina]]: ''"You...have inherited the frenzied flame. A pity. You are no longer fit. Our accord ends here. But remember... Should you rise, as the Lord of Chaos, I will kill you, as sure as night follows day. Such is my duty, for allowing you the strength of runes. Goodbye, my companion. Goodbye, Torrent..."''</ref> However, the player can bypass her sacrifice by using the Fingers' flame as kindling to awaken the [[Giants' Flame|Flame of Ruin]] at the [[Forge of the Giants]] and commit the [[Cardinal Sin]]. The player can still meet the Three Fingers if they have already used Melina to burn the [[Erdtree]]. The Three Fingers do not clasp the player again if they cheat [[fate]] by inserting [[Miquella's Needle]] at the [[Storm Beyond Time|storm beyond time]].
+
+If her questline has been advanced, [[Finger Maiden Hyetta]] will wait patiently on the side of the hall opposite the Site of Grace. She urges the Tarnished to seek an audience with the Three Fingers, whose sanctum lies beyond a large stone door that was partially melted by searing fingerprints.<ref>[[Lightseeker Hyetta]]: ''"Ah, so you're here as well, are you? ...I realised as we've talked. I'll be a Maiden, and you... Surely, a Lord. Go to the door ahead, after divesting yourself of your possessions. It will surely open, and the Three Fingers will welcome you. May the flame of chaos find purchase within you."''</ref> The door may only be opened once and only after unequipping all [[armor]]. After receiving the Flame of Frenzy, speak with Hyetta,<ref>[[Finger Maiden Hyetta]]: ''"Ahh, the flame of chaos has nestled within you. Could you please rest your hand upon me? Burn me with the flame, to make me your maiden..."''</ref> who can then interpret the words of the Fingers to their chosen [[Lord of Frenzied Flame]].<ref>[[Finger Maiden Hyetta]]: ''"Thank...thank you... I have touched them. The words of the Three Fingers. As your maiden, allow me to divine them."''</ref>
+
+==Characters==
+* [[Lightseeker Hyetta]] <small>(optional)</small>
+* [[Melina]]
+* [[Three Fingers]]
+
+===Enemies===
+* [[Nomad]]
+
+==Items==
+===Notable loot===
+<div style="columns: 0px 3;">
+* [[Fingerprint Stone Shield]]
+* [[Frenzied Flame Seal]]
+* [[Frenzied's Cookbook 2|Frenzied's Cookbook <nowiki>[2]</nowiki>]] 
+* [[Inescapable Frenzy]]
+* [[Nomadic Merchant's Chapeau]]
+* [[Nomadic Merchant's Finery]]
+* [[Nomadic Merchant's Trousers]]
+* [[Note: Miquella's Needle]]
+</div>
+
+===Minor loot===
+* [[Eye of Yelough]] x5
+* [[Golden Rune 11|Golden Rune <nowiki>[11]</nowiki>]]
+* [[Rune Arc]] x1 <small>(treasure chest behind illusory wall)</small>
+
+===Harvestables===
+* [[Yellow Ember]]
+
+==Notes==
+* There are no [[bosses]] at this location.
+* Once [[The Tarnished (Protagonist)|the Tarnished]] reaches the bottom, they can jump from the top of the dungeon without taking any fall damage.
+* The [[Unendurable Frenzy]] attack used by the Nomads can break the destructible objects that conceal the [[Nomadic Merchant's Set]], [[Eye of Yelough]], and [[Note: Miquella's Needle]].
+** Alternatively, stand beside the tents, quit, and reload the game to demolish the obstacle.
+* The Great Caravan may have been imprisoned for possessing the [[Fingerprint Stone Shield]].
+
+==Trivia==
+* {{cut}} In a [[Unused Content|cut]] version of [[Merchant Kalé]]'s questline, he actively searched for the Great Caravan.<ref>{{cut}} [[Merchant Kalé]]: ''"I hope you can join me at the Great Caravan, in fact. Who knows what wonders there might be to trade?"''</ref> His journey would have brought him to the Frenzied Flame Proscription,<ref>{{cut}} [[Merchant Kalé]]: ''"I can't imagine how it ended up there... But the well might just lead under the capital. To the spot indicated by the cryptogram from the letter. Seems like an odd place for the Great Caravan... But no amount of thinking will change anything. I'll be heading straight there, after some preparation."''</ref> where he expressed tremendous anger toward the people of the [[Erdtree]] for what they did to his ancestors.<ref>{{cut}} [[Merchant Kalé]]: ''"Did you see? What they did to my ancestors? The whole clan, buried alive. Sick. Maddened. Husks of themselves. Have you heard their moans? They're hardly human anymore. They think we worship the Three Fingers? That we called the maddening sickness down upon them? Well. If that's what they expect from us, then that's what they shall get from us! The world of grace and its people should have been content to see us sink between the cracks. But to have intruded upon our solace... Having broken us upon their whims... I'll never forgive any of you."''</ref> Kalé then attempted to become the Lord of Frenzied Flame.<ref>{{cut}} [[Merchant Kalé]]: ''"O Three Fingers, throw wide the door. Please, bestow unto me the yellow flame of chaos. A frenzied flame to melt away the curses, suffering, and despair. And the Order, entire. May chaos take the world. May chaos take the world."''</ref>
+** This questline may have been replaced with [[Lightseeker Hyetta]]'s, as both arrived at the {{PAGENAME}} after directing the player to seek the Three Fingers.<ref>{{cut}} [[Merchant Kalé]]: ''"The frenzied flame...burned me... I was not... a suitable home. Unknown warrior... You, who reached the Three Fingers' abyss... Tell the one... Who will become Lord... Divest yourself of everything, and head to the door. Divest yourself of everything... And pray to the Lord... To melt away the curses, suffering, and despair. And the Order, entire. May chaos...take the world."''</ref>
+
+==Gallery==
+{{image needed|door}}
+<gallery position=center spacing=small>
+ER Site of Grace Frenzied Flame Proscription.png|Frenzied Flame Proscription Site of Grace
+Merchant Kalé Full Questline Restored
+</gallery>
+
+==See also==
+* [[Church of Elleh]]
+* [[Dragonlord Placidusax (grace)]]
+* [[Fractured Marika]]
+
+==References==
+{{reflist|2}}
+{{Navbox Sites of Grace}}
+
+[[Category:Sites of Grace]]
+[[Category:Catacombs]]

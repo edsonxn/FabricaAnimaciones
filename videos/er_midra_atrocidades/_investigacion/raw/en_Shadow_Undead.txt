@@ -1,0 +1,275 @@
+{{Stub|}}{{Missing data|}}{{Infobox Enemy
+ | title                  = Shadow Undead
+ | aka                    = Shadow Commoner
+ | label                  = 
+ | label2                 = 
+ | image                  = SE Enemy Shadow Undead Storehouse Closeup.png
+ | image2                 = 
+ | caption                = 
+ | caption2               = 
+ | location               = [[Realm of Shadow]]
+ | hp                     = 
+ | runes                  = 
+ | drops                  = 
+ | poise                  = 30
+ | defense                = 
+ | damage_negation        = ----
+ | negation_standard      = -10
+ | negation_slash         = -10
+ | negation_strike        = -10
+ | negation_pierce        = -10
+ | negation_magic         = -20
+ | negation_fire          = -40
+ | negation_lightning     = -20
+ | negation_holy          = 0
+ | resistance             = ----
+ | resistance_poison      = 157–181
+ | resistance_scarlet_rot = 157–181
+ | resistance_blood_loss  = 210–242
+ | resistance_frostbite   = 210–242
+ | resistance_sleep       = 210–242
+ | resistance_madness     = immune
+ | resistance_death       = immune
+ | alluring               = 
+ | beastlure              = 
+ | bewitching             = 
+ | darkness               = 
+
+ | race                   = [[Hornsent]]
+}}
+{{Quote
+ | citation = 
+ | speaker  = Stranded Soul
+ | text     = Ev'ryone...burned to cinders...burned away. Put to the torch...by Messmer...and his lot. What did we do to deserve such a fate? We merely lived our lives... We lived in peace...
+}}
+
+'''{{PAGENAME}}''', also known as '''Shadow Dead''', '''Shadow Commoners''', and '''Hornsent''', are [[Enemies]] in {{SotE}}.
+
+==Background==
+<!-- Description of the enemy's appearance and lore. -->
+
+==Overview==
+* {{stat|stance}} [[Stance]]: 30
+
+===Variants===
+* Shadow Undead
+* Shadow Undead (Blade)
+* Shadow Undead (Blade) — [[Shadow Keep]]
+* Shadow Undead (Pot)
+* Shadow Undead (Healer)
+* Shadow Undead (Howler) — [[Midra's Manse]]
+* Shadow Undead (Incantation) — [[Specimen Storehouse]]
+* Shadow Undead (Prisoner) — [[Gaols]]
+* Shadow Undead (Surging Frenzied Flame) — [[Midra's Manse]]
+* Shadow Undead Grave Warden
+* Shadow Undead Priest (Fire) — [[Ancient Ruins of Rauh]]
+* Shadow Undead Priest (Pillar)
+* Shadow Undead Priest (Wind)
+* Shadow Undead Stone Thrower
+* Shadow Undead Stone Thrower (Blade)
+* [[Shadow Undead Manservant]]
+
+===Resistances===
+{{Resist table
+| standard     = -10
+| slash        = -10
+| strike       = -10
+| pierce       = -10
+| magic        = -20
+| fire         = -40
+| lightning    = -20
+| holy         = 0
+| poison       = 157–181
+| scarlet rot  = 157–181
+| blood loss   = 210–242
+| frostbite    = 210–242
+| sleep        = 210–242
+| madness      = immune
+}}
+
+* Shadow Undead variants at the [[Shadow Keep]] and [[Specimen Storehouse]] have {{dmg|fire}} '''0%''' [[Fire Damage Negation]].
+
+==Locations==
+{{Enemy table|start}}
+
+{{Enemy table|row
+| header = Shadow Undead
+}}
+{{Enemy table|row|zone = [[Gravesite Plain]] (south)|hp = 598|runes = 707}}
+{{Enemy table|row|zone = [[Cerulean Coast]]|hp = 823|runes = 760}}
+{{Enemy table|row|zone = [[Scadu Altus]]|hp = 852|runes = 795}}
+{{Enemy table|row|zone = [[Rauh Base]]|hp = 913|runes = 799}}
+{{Enemy table|row|zone = [[Ancient Ruins of Rauh]]|hp = 1,118|runes = 1,486}}
+
+{{Enemy table|row
+| header = Shadow Undead (Stone Thrower)
+}}
+{{Enemy table|row|zone = [[Gravesite Plain]] (south)|hp = 598|runes = 707}}
+{{Enemy table|row|zone = [[Cerulean Coast]]|hp = 823|runes = 760}}
+{{Enemy table|row|zone = [[Scadu Altus]]|hp = 852|runes = 795}}
+{{Enemy table|row|zone = [[Rauh Base]]|hp = 913|runes = 799}}
+{{Enemy table|row|zone = [[Jagged Peak]]|hp = 913|runes = 806}}
+{{Enemy table|row|zone = [[Midra's Manse]]|hp = 1,158|runes = 1,532}}
+
+{{Enemy table|row
+| header = Shadow Undead (Blade)
+}}
+{{Enemy table|row|zone = [[Gravesite Plain]] (south)|hp = 598|runes = 707}}
+{{Enemy table|row|zone = [[Belurat, Tower Settlement]]|hp = 666|runes = 735}}
+{{Enemy table|row|zone = [[Cerulean Coast]]|hp = 823|runes = 760}}
+{{Enemy table|row|zone = [[Scadu Altus]]|hp = 852|runes = 795}}
+{{Enemy table|row|zone = [[Rauh Base]]|hp = 913|runes = 799}}
+{{Enemy table|row|zone = [[Shadow Keep]]|hp = 973|runes = 1,314}}
+{{Enemy table|row|zone = [[Ancient Ruins of Rauh]]|hp = 1,118|runes = 1,486}}
+{{Enemy table|row|zone = [[Midra's Manse]]|hp = 1,158|runes = 1,532}}
+{{Enemy table|row|zone = [[Enir-Ilim]]|hp = 1,197|runes = 1,543}}
+
+{{Enemy table|row
+| header = Shadow Undead (Priest, Fire)
+}}
+{{Enemy table|row|zone = [[Ancient Ruins of Rauh]]|hp = 1,118|runes = 1,486}}
+
+{{Enemy table|row
+| header = Shadow Undead (Howler)
+}}
+{{Enemy table|row|zone = [[Midra's Manse]]|hp = 1,158|runes = 1,532}}
+
+{{Enemy table|row
+| header = Shadow Undead (Incantation, Healing)
+}}
+{{Enemy table|row|zone = [[Specimen Storehouse]]|hp = 1,041|runes = 1,429}}
+
+{{Enemy table|row
+| header = Shadow Undead (Incantation)
+}}
+{{Enemy table|row|zone = [[Specimen Storehouse]]|hp = 1,041|runes = 1,429}}
+
+{{Enemy table|row
+| header = Shadow Undead (Pot)
+}}
+{{Enemy table|row|zone = [[Belurat, Tower Settlement]]|hp = 666|runes = 735}}
+{{Enemy table|row|zone = [[Scadu Altus]]|hp = 852|runes = 795}}
+{{Enemy table|row|zone = [[Rauh Base]]|hp = 913|runes = 799}}
+{{Enemy table|row|zone = [[Ancient Ruins of Rauh]]|hp = 1,118|runes = 1,486}}
+
+{{Enemy table|row
+| header = Shadow Undead (Priest, Pillar)
+}}
+{{Enemy table|row|zone = [[Belurat, Tower Settlement]]|hp = 666|runes = 735}}
+{{Enemy table|row|zone = [[Enir-Ilim]]|hp = 1,197|runes = 1,543}}
+{{Enemy table|row|zone = [[Ancient Ruins of Rauh]]|hp = 1,118|runes = 1,486}}
+
+{{Enemy table|row
+| header = Shadow Undead (Priest, Staff)
+}}
+{{Enemy table|row|zone = [[Rauh Base]]|hp = 1,118|runes = 1,486}}
+
+{{Enemy table|row
+| header = Shadow Undead (Surging Frenzied Flame)
+}}
+{{Enemy table|row|zone = [[Midra's Manse]]|hp = 1,158|runes = 1,532}}
+
+{{Enemy table|row
+| header = Shadow Undead (Healer)
+}}
+{{Enemy table|row|zone = [[Gravesite Plain]] (south)|hp = 1,148|runes = 707}}
+{{Enemy table|row|zone = [[Scadu Altus]] ([[Recluses’ River]])|hp = 1,925|runes = 1,400}}
+
+{{Enemy table|row
+| header = Shadow Undead (Grave Warden)
+}}
+{{Enemy table|row|zone = [[Gravesite Plain]] (south)|hp = 598|runes = 707}}
+{{Enemy table|row|zone = [[Gravesite Plain]] (north)|hp = 731|runes = 742}}
+{{Enemy table|row|zone = [[Cerulean Coast]]|hp = 823|runes = 760}}
+{{Enemy table|row|zone = [[Rauh Base]]|hp = 913|runes = 799}}
+{{Enemy table|row|zone = [[Scadu Altus]]|hp = 1,004|runes = 1,400}}
+{{Enemy table|end}}
+
+<!--
+{{Enemy table|start}}
+{{Enemy table|row
+| zone  = 
+| hp    = 
+| runes = 
+}}
+{{Enemy table|row
+| header = 
+}}
+{{Enemy table|row
+| zone  = 
+| hp    = 
+| runes = 
+}}
+{{Enemy table|end}}-->
+
+==Drops==<!--
+{{Drops table|start}}
+{{Drops table|row
+| name      = 
+| drop rate = 
+| quantity  =
+| notes     =
+}}
+{{Drops table|row
+| header = 
+}}
+{{Drops table|row
+| name      = 
+| drop rate = 
+| quantity  =
+| notes     =
+}}
+{{Drops table|end}}-->
+
+
+==Moveset==
+* Each variant has its own moveset.<!--
+{| class="article-table mw-collapsible" style="min-width:50%;"
+! colspan="2" | Moveset
+
+|-
+| 
+| 
+
+|-
+| 
+| 
+
+|-
+| 
+| 
+
+|}-->
+
+==Notes==
+* 
+
+==Trivia==
+* Internal names: '''ShadowDeadWeapon''', '''ShadowDeadStaff''', '''ShadowDeadHands''', and '''ShadowDeadPot''' (IDs: 524000, 524010, 524020, 524030)
+
+==Gallery==
+{{Image needed|images of variants, concept art}}
+<gallery position=center spacing=small>
+SE Enemy Shadow Undead Blade.png|Shadow Undead (Blade)
+SE Enemy Shadow Undead Blade Stone.png|Shadow Undead Stone Thrower (Blade)
+SE Enemy Shadow Undead Storehouse.png|Shadow Undead (Incantation) at the [[Specimen Storehouse]]
+SE Enemy Shadow Undead Prisoner.png|Shadow Undead Prisoner
+SE Enemy Shadow Undead Prisoner01.png|Shadow Undead Prisoner
+SE Location Lamenter's Gaol10.png|Shadow Undead Prisoner at the [[Lamenter's Gaol]]
+</gallery>
+
+==See also==
+* [[Cemetery Shade]]
+* [[Commoner]]
+* [[Noble Sorcerer]]
+* [[Putrid Corpse]]
+* [[Shadow Stray]]
+* [[Shadow Undead Manservant]]
+* [[Wandering Noble]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+
+[[Category:Enemies]]
+[[Category:Hornsent]]

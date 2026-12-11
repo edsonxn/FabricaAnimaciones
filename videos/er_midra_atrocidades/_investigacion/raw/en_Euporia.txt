@@ -1,0 +1,57 @@
+{{Infobox Weapon
+  | title= Euporia
+  | japanese= エウポリア<br/>(Euporia)
+  | image= ER_Icon_Weapon_Euporia.png
+  | type= Twinblade
+  | attack_type= Standard/Pierce
+  | skills= [[Unique Skill: Euporia Vortex|Euporia Vortex]]
+  | fp_cost= 28
+  | weight= 8.5
+  | sell_price= 1000
+  | physical_power= 84
+  | magic_power= 0
+  | fire_power= 0
+  | lightning_power= 0
+  | holy_power= 100
+  | critical= 100
+  | physical_guarded= 32.0
+  | magic_guarded= 26.0
+  | fire_guarded= 26.0
+  | lightning_guarded= 26.0
+  | holy_guarded= 59.0
+  | guard_boost= 32
+  | str_scale= D
+  | dex_scale=D 
+  | int_scale= -
+  | fai_scale=D
+  | arc_scale=-
+  | str_req= 16
+  | dex_req=16 
+  | int_req=0
+  | fai_req=24
+  | arc_req=0
+  | effects= Gains Luster upon damaging an enemy, which increases the potency of its [[Skill]].
+}}
+
+'''Euporia'''  is a [[Twinblades|Twinblade]], a [[Melee Armament|melee armament]] {{in|se}}.
+
+== Description ==
+{{Description
+|EN_line1= Twinblade symbolizing abundance. The secret treasure of [[Enir-Ilim|the tower]].
+|EN_line2= Though the blades, fashioned from [[gold]]en shoots, are largely wilted and darkened, their luster can be restored by dealing damage to foes. However, damage dealt to [[Those Who Live in Death]] will have no such effect.
+|EN_line3= [[Unique Skill]]: [[Euporia Vortex]]
+|EN_line4= Using the power of the vortex, violently twirl the armament, dealing multiple [[slash]]es directly ahead. The greater the restored luster of the blades, the greater the power of this [[skill]]. However, use of this skill will fully consume the blades' luster.
+|JP_line1= 豊穣の象徴とされた両刃剣。塔の秘宝
+|JP_line2= 黄金の芽吹きの刃は、半ばが黒く萎れているが<br/>敵を傷付けるたびに輝きを取り戻す
+|JP_line3= ただし、死に生きる者たちだけは<br/>傷付けても輝きが戻ることはない
+|JP_line4= 専用戦技「エウポリアの渦」
+|JP_line5= 渦の力で武器全体を激しく回転させ<br/>そのまま、前方を連続で斬りつける戦技<br/>輝きを取り戻しているほど、威力が高まる<br/>戦技の使用により、その輝きは失われる
+}}
+
+== Acquisition ==
+This armament can be found in [[Belurat, Tower Settlement]]. However, reaching it can only be done through [[Enir-Ilim]]. On the stairs past the lightning-aspected [[Divine Beast Warrior]], jump off the path onto a lower staircase and then follow the ledges down until you reach a platform with a [[Fireproof Pickled Liver]]. Jump into the nearby window (sprinting is advised), and then go out to the balcony and follow the path to the right down the lifts, past the [[Inquisitor]]s and the [[Divine Beast Warrior]]. Euporia lies at the end of this path.
+
+==See Also==
+* {{cut}} [[Abundance and Decay Twinblade]]
+
+{{Navbox Weapons|melee}}

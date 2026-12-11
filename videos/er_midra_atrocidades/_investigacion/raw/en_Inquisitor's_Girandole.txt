@@ -1,0 +1,65 @@
+{{Infobox Weapon
+| title         = Inquisitor's Girandole
+| japanese      = 責問燭台<br/>(Sekimon Shokudai)
+| image         = ER Icon weapon Inquisitor's Girandole.png
+| type          = Spear
+| attack_type   = Pierce
+| skills        = [[Charge Forth]]
+| fp_cost       =16 
+| weight        = 7.5
+| buy_price     = 
+| sell_price    =100 
+
+| physical_power    = 102
+| magic_power       = 0
+| fire_power        = 66
+| lightning_power   = 0
+| holy_power        = 0
+| critical          = 100
+| physical_guarded  = 56
+| magic_guarded     = 28
+| fire_guarded      = 43
+| lightning_guarded = 28
+| holy_guarded      = 28
+| guard_boost       = 37
+| range             = 
+| sorcery_scaling   = 
+| incant_scaling    = 
+
+| str_scale     = D
+| dex_scale     = D
+| int_scale     = -
+| fai_scale     = D
+| arc_scale     = -
+| str_req       = 18
+| dex_req       = 15
+| int_req       =0 
+| fai_req       = 16
+| arc_req       =0 
+| effects       =Causes {{dmg|bleed}} [[blood loss]] buildup (50)
+}}
+
+The '''Inquisitor's Girandole''' is a [[Spears|Spear]], a [[Melee Armaments|melee armament]] {{in|er}}.
+
+== Description ==
+{{Description
+|EN_line1= Instrument of torture used on [[Wandering Noble|nobles]] behind the curtain at the [[Volcano Manor]] of [[Mt. Gelmir]].
+|EN_line2= Its numerous spikes [[pierce]] the flesh, then singe the wounds with [[Fire|flame]]. The smell of burnt [[blood]] induces despair in the victim. A candlestick conceived by a thorough mind.
+|JP_line1= ゲルミアの火山館、その隠された裏側で<br>貴族たちを傷めつけた責め具
+|JP_line2= 無数の刺が肌を傷付け、灯火がそれを焼き<br>血の焦げる匂いが絶望を確信させる<br>よく考えられた燭台である
+}}
+
+== Acquisition ==
+Received upon defeating the [[Abductor Virgin]] duo boss at the end of the [[Subterranean Inquisition Chamber]] of [[Volcano Manor]].
+
+==See Also==
+* [[Barbed Staff-Spear]]
+* [[Ghiza's Wheel]]
+* [[Golden Arcs]]
+* [[Greatsword of Damnation]]
+* [[Inquisitor Ashes]]
+* [[Serpent Flail]]
+
+{{Navbox Weapons|spear}}
+
+[[ru:Подсвечник инквизитора]]

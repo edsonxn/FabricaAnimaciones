@@ -1,0 +1,52 @@
+{
+ "T1_casa": [
+  [
+   11.23,
+   32.5,
+   "intro_0 + MG tres_avisos"
+  ],
+  [
+   42.78,
+   44.78,
+   "intro_2"
+  ]
+ ],
+ "T2_ancianos": [
+  [
+   154.13,
+   159.3,
+   "p5_1 intocable"
+  ],
+  [
+   169.3,
+   175.1,
+   "p5_2 agachado"
+  ]
+ ],
+ "T3_manuales": [
+  [
+   359.89,
+   365.0,
+   "p4_3 cadaver del manual"
+  ],
+  [
+   378.43,
+   383.61,
+   "p4_4 muertos de la casa"
+  ]
+ ],
+ "T4_jori": [
+  [
+   513.74,
+   517.32,
+   "p3_1 entrada al bosque"
+  ]
+ ],
+ "T5_fila": [
+  [
+   554.62,
+   556.96,
+   "p3_4 fila de ejecutados"
+  ]
+ ]
+}

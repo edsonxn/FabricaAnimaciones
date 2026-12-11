@@ -1,0 +1,53 @@
+{{Objeto
+| titulo             = 
+| imagen             = {{PAGENAME}}.png
+| leyenda            = 
+| tipo               = Encantamiento
+| peso               = 
+| tipo de daño       = 
+| cantidad max       = 
+| almacenado max     = 
+| coste pc           = 22
+| ranuras            = 2
+| afinidad           = 
+| efecto objeto      = Invoca la cabeza del Señor de la Llama Frenética para escupir una llama frenética.
+| obtenido           = 
+| precio compra      = 
+| precio venta       = 
+| manual             = 
+| necesario para     = 
+| objetos necesarios = 
+| potencia fisico    = 
+| potencia magia     = 
+| potencia fuego     = 
+| potencia rayo      = 
+| potencia sagrado   = 
+| critico            = 
+| int req            = 0
+| fe req             = 41
+| arc req            = 0
+| escalado fue       = 
+| escalado des       = 
+| escalado int       = 
+| escalado fe        = 
+| escalado arc       = 
+| efectos pasivos    = 
+}}
+'''{{PAGENAME}}''' es un encantamiento en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''.
+
+==Descripción==
+{{Descripción
+|ES=Encantamiento que alaba a Midra, Señor de la Llama Frenética.
+
+Invoca una aparición de la cabeza del señor, la cual escupe una llama frenética.<br />Este encantamiento se puede usar estando en movimiento. La aparición permanecerá mientras se mantenga la acción.
+
+El Señor de la Llama Frenética usará su tormento y desesperación, su aflicción, cada pecado y maldición. Y lo quemará todo.<br />Pero Midra, al igual que otros antes que él, era muy débil para llegar a señor.
+}}
+
+==Obtención==
+Intercambiando el [[Recuerdo del Señor de la Llama Frenética]] con la [[Lectora de Dedos Enia]].
+
+==Efecto==
+Invoca la cabeza del Señor de la Llama Frenética para escupir una llama frenética.
+
+[[Categoría:Encantamientos (SotE)]]

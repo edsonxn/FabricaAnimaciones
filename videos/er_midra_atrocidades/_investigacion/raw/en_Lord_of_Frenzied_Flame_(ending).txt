@@ -1,0 +1,43 @@
+{{Infobox Lore
+ | title = Lord of the Frenzied Flame
+ | image = ER Achievement-Trophy Lord of Frenzied Flame.png
+}}
+{{for|the character|Lord of Frenzied Flame|the boss|Midra, Lord of Frenzied Flame}}
+
+The '''Lord of Frenzied Flame''' is one of the possible [[endings]] in {{ER}}.
+
+==Overview==
+The "Lord of Frenzied Flame" ending is the legacy of [[Shabriri]], [[Finger Maiden Hyetta]], and the [[Three Fingers]]. As the [[Lord of Frenzied Flame]], the player shall burn away all that divides and distinguishes, allowing chaos to take the world.<ref>[[Shabriri]]: ''"Chosen Tarnished and would-be Lord, dare to tread the path of true rigor. Spare the poor girl, and singe your own flesh in her stead. If you are prepared to show resolve, and attain Lordship through righteous hardship, then heed the words of I, Shabriri."''</ref><ref>[[Shabriri]]: ''"Chosen Tarnished, and would-be Lord Descend into the depths, far below the Erdtree Capital. Seek audience with the Three Fingers, and the flame of frenzy. If you inherit the flame of frenzy, your flesh will serve as kindling, and the girl can be spared. ...setting you on the righteous path of lordship. The path of the Lord of Chaos. Burn the Erdtree to the ground, and incinerate all that divides and distinguishes. Ahh, may chaos take the world!"''</ref>
+
+'''Warning''': Progressing the "Lord of Frenzied Flame" ending locks the player out of other endings and causes [[Melina]] to cut ties with the player, vowing to kill them. The player can change to a different ending by inserting [[Miquella's Needle]] at [[Dragonlord Placidusax (grace)|storm beyond time]]; however, this action cannot be undone.
+
+==Walkthrough==
+The "Lord of Frenzied Flame" ending is achieved by inheriting the [[Frenzied Flame]] from the [[Three Fingers]] at the [[Frenzied Flame Proscription]] and finishing the game at [[Fractured Marika (grace)|Fractured Marika]] without using [[Miquella's Needle]] at [[Crumbling Farum Azula]].
+
+The smoldering stone door at the [[Frenzied Flame Proscription]] can be opened after the player unequips all [[Armor]]. Opening it initiates a cutscene in which the [[Three Fingers]] bestow the power of [[Frenzied Flame]]. Interacting with the Three Fingers causes [[Melina]] to leave permanently, vowing to kill the [[The Tarnished (Protagonist)|player Tarnished]].<ref>[[Melina]]: ''"You...have inherited the frenzied flame. A pity. You are no longer fit. Our accord ends here. But remember... Should you rise, as the Lord of Chaos, I will kill you, as sure as night follows day. Such is my duty, for allowing you the strength of runes. Goodbye, my companion. Goodbye, Torrent..."''</ref> However, the player can bypass her sacrifice by using the Fingers' flame as kindling to awaken the [[Giants' Flame|Flame of Ruin]] at the [[Forge of the Giants]] and commit the [[Cardinal Sin]]. The player can still meet the Three Fingers if they have already used Melina to burn the [[Erdtree]]. The Three Fingers do not clasp the player again if they cheat [[fate]] by inserting [[Miquella's Needle]] at the [[Storm Beyond Time|storm beyond time]].
+
+If her questline has been advanced, [[Finger Maiden Hyetta]] will wait patiently on the side of the hall opposite the Site of Grace. She urges the Tarnished to seek an audience with the Three Fingers, whose sanctum lies beyond a large stone door that was partially melted by searing fingerprints.<ref>[[Lightseeker Hyetta]]: ''"Ah, so you're here as well, are you? ...I realised as we've talked. I'll be a Maiden, and you... Surely, a Lord. Go to the door ahead, after divesting yourself of your possessions. It will surely open, and the Three Fingers will welcome you. May the flame of chaos find purchase within you."''</ref> The door may only be opened once and only after unequipping all [[armor]]. After receiving the Flame of Frenzy, speak with Hyetta,<ref>[[Finger Maiden Hyetta]]: ''"Ahh, the flame of chaos has nestled within you. Could you please rest your hand upon me? Burn me with the flame, to make me your maiden..."''</ref> who can then interpret the words of the Fingers to their chosen [[Lord of Frenzied Flame]].<ref>[[Finger Maiden Hyetta]]: ''"Thank...thank you... I have touched them. The words of the Three Fingers. As your maiden, allow me to divine them."''</ref>
+
+==Notes==
+* The "Lord of the Frenzied Flame" ending will unlock the [[Lord of Frenzied Flame (Achievement/Trophy)|Lord of Frenzied Flame]] [[Achievements and Trophies|achievement]].
+* Meeting [[Lightseeker Hyetta]] and completing her questline are optional steps for getting the "Lord of Frenzied Flame" ending. Her questline can still be started after interacting with the Three Fingers, though it proceeds as if the player has not yet received the Frenzied Flame.<ref>[[Lightseeker Hyetta]]: ''"Ah, so you're here as well, are you? ...I realised as we've talked. I'll be a Maiden, and you... Surely, a Lord. Go to the door ahead, after divesting yourself of your possessions. It will surely open, and the Three Fingers will welcome you. May the flame of chaos find purchase within you."''</ref> Choosing to "'''Touch Hyetta'''" on the forehead enables her to touch the words of the Fingers, incinerating her [[eye]]s.<ref>[[Lightseeker Hyetta]]: ''"Ahh, the flame of chaos has nestled within you. Could you please rest your hand upon me? Burn me with the flame, to make me your maiden..."''</ref> She relays them to the player and is then burned away by Frenzied Flame, leaving behind the [[Frenzied Flame Seal]].<ref>[[Frenzied Flame Seal]]: ''"Formless sacred seal bestowed by the maiden of the Three Fingers. Enhances incantations of the frenzied flame. This seal is the mark of the Lord of Frenzied Flame. Scales incantations using strength, dexterity, intelligence and faith all together."''</ref>
+* If the player spares [[Melina]] and selects the "Lord of Frenzied Flame" ending, Melina's left eye unseals and she gains power over [[Destined Death]], [[vow]]ing to stop the player in a secret cutscene. If the player sacrifices Melina before meeting the Three Fingers, however, they shall melt away all that divides and distinguishes.<ref>[[Finger Maiden Hyetta]]: ''"Those who gave me grapes howled without words. Saying they wished they were never born. Become their lord. Take their torment, despair. Their affliction. Every sin, every curse. And melt it all away. As the Lord of Chaos. No more fractures. No more birth..."''</ref>
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art Frenzied Flame Proscription.png|Frenzied Flame Proscription concept art
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon weapon Frenzied Flame Seal.png|[[Frenzied Flame Seal]]
+</gallery>
+
+==See Also==
+* [[Age of Order]]
+* [[Age of the Stars]]
+* [[Blessing of Despair]]
+
+==References==
+{{reflist|2}}
+
+[[Category:Ages]]
+[[Category:Elden Ring Endings]]

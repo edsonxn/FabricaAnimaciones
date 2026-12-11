@@ -1,0 +1,80 @@
+{{Infobox Weapon
+| title     	= Frenzied Flame Seal
+| japanese  	= 狂い火の聖印<br/>(Kurui Hi no Seiin)
+| image     	= ER Icon weapon Frenzied Flame Seal.png
+| type          = Sacred Seal
+| attack_type   = Strike
+| skills        =[[No Skill]]
+| fp_cost       = -
+| weight        = 0
+| buy_price     = -
+| sell_price    =100 
+
+| physical_power	= 25 
+| magic_power   	= 0
+| fire_power    	= 0
+| lightning_power   = 0
+| holy_power    	= 0
+| critical      	= 100
+| physical_guarded  = 25
+| magic_guarded 	= 15
+| fire_guarded  	= 15
+| lightning_guarded = 15
+| holy_guarded  	= 15
+| guard_boost   	= 15 
+| range         	= 
+| sorcery_scaling   = 
+| incant_scaling	= 135 
+
+| str_scale 	= E 
+| dex_scale 	= E 
+| int_scale 	= E 
+| fai_scale 	= D 
+| arc_scale 	= -
+| str_req   	= 0
+| dex_req   	= 0
+| int_req   	= 0
+| fai_req   	= 0
+| arc_req   	= 0
+| effects   	= Causes [[madness]] buildup (55) and enhances [[Frenzied Flame incantations]] by 20%
+}}
+
+The '''Frenzied Flame Seal''' is a [[Sacred Seals|sacred seal]] in {{ER}}. It enhances [[Frenzied Flame Incantations|Frenzied Flame incantations]] by 20%.
+
+Uniquely, it has no stat prerequisites, and scales simultaneously with [[Strength]], [[Dexterity]], [[Intelligence]], and [[Faith]].
+
+== Description ==
+{{Description
+| EN_line1 = Formless sacred seal bestowed by the [[Lightseeker Hyetta|maiden]] of the [[Three Fingers]]. Enhances [[incantations]] of the [[Frenzied Flame|frenzied flame]].
+| EN_line2 = This seal is the mark of the [[Lord of Frenzied Flame]]. Scales incantations using strength, dexterity, intelligence and faith all together.
+|JP_line1= 三本指の巫女が授ける、幻影の聖印<br>狂い火の祈祷を強化する
+|JP_line2= それは、狂い火の王たる証であり<br>筋力、技量、知力、信仰<br>そのすべてが祈祷を補正する
+}}
+
+== Acquisition ==
+Received upon completing [[Lightseeker Hyetta]]'s questline.
+
+==Effects==
+* Causes {{dmg|frenzy}} [[Madness]] buildup (55) and enhances [[Frenzied Flame incantations]] by 20%
+
+===Skill===
+* Fixed skill: [[No Skill]]
+
+==Upgrading==
+* 
+
+==Notes==
+* 
+
+==See Also==
+* [[Aged One's Exultation]]
+* [[Dragon Communion Seal]]
+* [[Giant's Seal]]
+* [[Godslayer's Seal]]
+* [[Greatsword of Damnation]]
+* [[Shabriri Grape]]
+
+{{Navbox Weapons|seal}}
+
+
+[[ru:Печать Яростного Пламени]]

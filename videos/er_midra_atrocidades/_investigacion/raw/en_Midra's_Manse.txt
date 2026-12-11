@@ -1,0 +1,105 @@
+{{Infobox Location
+ | title    = Midra's Manse
+ | image    = ER Location Midra's Manse Exterior.png
+ | image1   = 
+ | caption1 = 
+ | region   = [[Realm of Shadow]]
+ | type     = Legacy dungeon
+ | bosses   = [[Midra, Lord of Frenzied Flame]]
+}}
+{{Quote
+ | speaker  = Stranded Soul
+ | text     = But must I warn, as you venture in... Heed the words of our great master, Midra. "Approach not the madness—lest ye succumb."
+}}
+'''Midra's Manse''' is a [[Legacy Dungeons|legacy dungeon]] in {{SotE}}.
+
+==Overview==
+Midra's Manse is a sprawling manor hidden deep within the [[Abyssal Woods]] of the [[Realm of Shadow]]. It occupies the southeastern edge of the forest, positioned south of the {{grace}} [[Divided Falls]] [[Sites of Grace|Site of Grace]] and southwest of the {{grace}} [[Abyssal Woods (grace)|Abyssal Woods]] Site of Grace. A grim line of ten figures marks the entrance to Midra's Manse, each executed by decapitation and left with their necks impaled by gleaming golden barbs.<ref>[[Golden Arcs]]</ref>
+
+<!--==Background==-->
+Known as the sanctum of the great [[Sage Midra]], Midra's Manse is forbidden by the [[hornsent]].<ref>[[Map Abyss|Map: Abyss]]</ref> Midra’s dalliance with the [[Frenzied Flame]] led to the wrath of the hornsent [[Inquisitor]]s,<ref>[[Surging Frenzied Flame]]</ref> who descended upon the manor to vehemently purge its influence.<ref>[[Jori's Inquisition]]</ref><ref name="soul2">[[Stranded Souls|Stranded Soul]]: ''"I beg you stop. Haven't I taken enough? Are we not brethren, common in our line? And yet, you offer only cruelty... I ask; what crime did great Midra commit?"''</ref> Sage Midra was ultimately impaled with the [[Greatsword of Damnation]] and skewered upon the barbs of its [[Golden Crux]].<ref>[[Greatsword of Damnation]]</ref><ref>[[Golden Crux]]</ref>
+
+The maddening aura of the Frenzied Flame lingers heavily over the once-grand manse, now kept under guard by the hornsent inquisitors. Those who once served its halls are now afflicted with the Flame of Frenzy. Midra himself endures his punishment at the behest of his lady, [[Nanaya]],<ref>[[Remembrance of the Lord of Frenzied Flame]]</ref> and warns any who approach to turn back, lest they too be consumed by [[Madness]].<ref name="soul1">[[Stranded Souls|Stranded Soul]]: ''"I welcome you, O uninvited guest. But must I warn, as you venture in... Heed the words of our great master, Midra. 'Approach not the madness—lest ye succumb.'"''</ref><ref>[[Midra, Lord of Frenzied Flame|Sage Midra]]: ''"Leave now... Come no closer... No closer I say—the madness wells!"''</ref>
+
+==Locations==
+<!--* [[Midra's Manse]]
+-->
+===Sites of Grace===
+* [[Manse Hall]]
+* [[Midra's Library]]
+* [[Second Floor Chamber]]
+* [[Discussion Chamber]]
+<!--
+<gallery captionalign=center>
+[IMAGE FILE NAME]|[[Site of Grace Name]]
+</gallery>
+-->
+
+==Characters==
+* [[Nanaya]]<small><sup>†</sup></small>
+* [[Sage Midra]]
+* [[Stranded Souls]] x2<ref name="soul1"/><ref name="soul2"/>
+
+===Boss===
+* [[Midra, Lord of Frenzied Flame]]
+* [[Large Inquisitor]] <small>(unmarked boss)</small>
+
+===Enemies===
+* [[Giant Rat]]
+* [[Horned Warrior]]
+* [[Inquisitor]]
+* [[Shadow Undead]]
+
+==Notable loot==
+* [[Horned Warrior Set]]
+** [[Horned Warrior Helm]]
+** [[Horned Warrior Armor]]
+** [[Horned Warrior Gauntlets]]
+** [[Horned Warrior Greaves]]
+* [[Mad Craftsman's Cookbook 3|<nowiki>Mad Craftsman's Cookbook [3]</nowiki>]]
+* [[Nanaya's Torch]]
+* [[Remembrance of the Lord of Frenzied Flame]] <small>(defeat [[Midra, Lord of Frenzied Flame]])</small>
+* [[Revered Spirit Ash]] <small>(defeat Large Inquisitor)</small>
+* [[Torn Diary Page]]
+
+===Minor loot===
+* [[Golden Horn Tender]] x2
+* [[Shadow Realm Rune 6|<nowiki>Shadow Realm Rune [6]</nowiki>]] x1
+* [[Shadow Realm Rune 7|<nowiki>Shadow Realm Rune [7]</nowiki>]] x1
+* [[Surging Frenzied Flame]] x3
+* [[Swollen Grape]] x5
+* [[Thin Beast Bones]] x4
+
+<!--==Objects==
+* 
+-->
+==Notes==
+* Midra's Manse is a unique [[Landmarks|landmark]].
+
+==Gallery==
+{{image needed|interior}}
+<gallery position=center spacing=small>
+Shadow of the Erdtree promotional screenshot 11.jpg|[[Midra, Lord of Frenzied Flame|Sage Midra]], lord of the manse
+ER Character Nanaya.png|[[Nanaya]], lady of the manse
+ER Midra's Manse Corspes.png|Executed heretics in front of the manse
+
+MENU Load 00024.png|Midra's Manse [[loading screen]]
+MENU Load 00031.png|Midra and Nanaya [[Paintings (gallery)|paintings]] loading screen
+</gallery>
+
+==See also==
+* [[Belurat, Tower Settlement]]
+* [[Castle Ensis]]
+* [[Cathedral of the Forsaken]]
+* [[Shadow Keep]]
+* [[Frenzied Flame Proscription]]
+* [[Jori, Elder Inquisitor]]
+
+==References==
+{{reflist|2}}
+{{Navbox Locations|Realm of Shadow}}
+
+[[Category:Shadow of the Erdtree Locations]]
+[[Category:Subregions]]
+[[Category:Legacy Dungeons]]
+{{stub}}

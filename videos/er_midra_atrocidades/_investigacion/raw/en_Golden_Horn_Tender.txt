@@ -1,0 +1,48 @@
+{{Infobox Item
+ | type        = Tool
+ | sub_type    = Consumable
+ | title       = Golden Horn Tender
+ | japanese    = 黄金の角貨<br>(Ōgon no Tsunoga)
+ | image       = ER Icon Consumable Golden Horn Tender.png
+ | item_effect = Boosts [[rune]] acquisition for a time
+ | max_stored  = 999
+ | max_held    = 10
+ | sell_price  = 1,000
+ | str_scale   = 
+ | dex_scale   = 
+ | int_scale   = 
+ | fai_scale   = 
+ | arc_scale   = 
+ | obtained    = Defeat [[Inquisitor]]s
+}} 
+'''{{PAGENAME}}''' is a [[consumable tool]] in {{SotE}}.
+
+==Description==
+{{Description
+ | EN_line1 = Old currency used by [[hornsent]] made by coating [[Spiral Horn|spiral horns]] with [[gold]].
+ | EN_line2 = Boosts the amount of [[runes]] obtained from defeating enemies for a certain duration. Can also be sold for a high price.
+ | EN_line3 = Once bestowed upon [[inquisitor]]s as an honor.
+ | JP_line1 = 角人が使用した古い貨幣 巻き角を加工し、黄金の塗装を施したもの
+ | JP_line2 = 一定時間、敵を倒した時の取得ルーンが増える また高値で取引される
+ | JP_line3 = かつて、それは責問の名誉に与えられた
+}}
+
+==Effect==
+* Grants a [[buff]]: +40% [[runes]] gained for 180 seconds.
+
+==Acquisition== 
+* Looted [[Scadu Altus]], [[Ancient Ruins of Rauh]], [[Enir-Ilim]]
+* Dropped by [[Inquisitor]]s and [[Large Inquisitor]]s (x1, 4.00% chance)
+* Defeat certain pot-wielding [[Shadow Undead]] for the first time at [[Scadu Altus]], [[Ancient Ruins of Rauh]], and [[Belurat, Tower Settlement]].
+
+==Notes==
+* This item is consumed on use.
+* This item can be activated on ladders or while [[mounts|mounted]].
+* {{PAGENAME}} (+40%) is a more potent version of the [[Gold-Pickled Fowl Foot]] (+30%).
+* The buff is dispelled early if [[Silver Horn Tender]], Gold-Pickled Fowl Foot, or [[Silver-Pickled Fowl Foot]] are used.
+* While it does not work with Gold-Pickled Fowl Foot, it stacks additively with [[Gold Scarab]] and other means of boosting rune acquisition.
+
+==See also==
+{{Navbox Tools}}
+
+[[Category:Tools]]

@@ -1,0 +1,156 @@
+{{Infobox Enemy
+ | title                  = Large Inquisitor
+ | aka                    = 
+ | label                  = 
+ | label2                 = 
+ | image                  = SOTE Enemy Large Inquisitor.png
+ | image2                 = 
+ | caption                = 
+ | caption2               = 
+ | location               = 
+ | hp                     = 7,848&ndash;8,118
+ | runes                  = 8,383&ndash;8,446
+ | drops                  = [[Revered Spirit Ash]]<br/>[[Golden Horn Tender]]
+ | poise                  = 65
+ | defense                = 
+ | damage_negation        = ----
+ | negation_standard      = 10
+ | negation_slash         = -20
+ | negation_strike        = 25
+ | negation_pierce        = 0
+ | negation_magic         = 10
+ | negation_fire          = -20
+ | negation_lightning     = 10
+ | negation_holy          = 10
+ | resistance             = ----
+ | resistance_poison      = 319&ndash;322
+ | resistance_scarlet_rot = 319&ndash;322
+ | resistance_blood_loss  = 319&ndash;322
+ | resistance_frostbite   = 319&ndash;322
+ | resistance_sleep       = 319&ndash;322
+ | resistance_madness     = Immune
+ | resistance_death       = Immune
+ | alluring               = 
+ | beastlure              = 
+ | bewitching             = 
+ | darkness               = 
+}}
+{{Quote
+ | citation = Giant Golden Arc
+ | speaker  =
+ | text     = The arc resembles the barb, a known symbol of coercive questioning.
+}}
+
+'''Large Inquisitors''', also known as '''Fat Inquisitors''', are [[enemies]] in {{SotE}}.
+
+==Overview==
+<!-- Description of the enemy's appearance and lore. -->The Large Inquisitors are bulbous [[hornsent]] who hold golden barbed candlesticks and cast [[Spiral Incantations]].<ref>[[Golden Arcs]]</ref> They are usually accompanied by smaller [[Inquisitor]]s.
+
+==Variants==
+* Large Inquisitor
+* Large Inquisitor Spirit
+<!--<gallery>
+SOTE Enemy Large Inquisitor.png|Large Inquisitor
+SOTE Enemy Large Inquisitor Spirit.png|Large Inquisitor Spirit
+</gallery>
+-->
+
+==Locations==
+{{Enemy table|start}}
+{{Enemy table|row
+| zone  = [[Darklight Catacombs]]
+| hp    = 7,848
+| runes = 0
+}}
+{{Enemy table|row
+| zone  = [[Midra's Manse]]
+| hp    = 7,848
+| runes = 8,383
+}}
+{{Enemy table|row
+| zone  = [[Enir-Ilim]]
+| hp    = 8,118
+| runes = 8,446
+}}
+{{Enemy table|end}}
+
+==Drops==
+{{Drops table|start}}
+{{Drops table|row
+| name      = [[Golden Horn Tender]]
+| drop rate = 10.0
+| quantity  = 1
+| notes     =
+}}
+{{Drops table|row
+| name      = [[Revered Spirit Ash]]
+| drop rate = 100
+| quantity  = 1
+| notes     = 
+}}
+{{Drops table|end}}
+
+==Moveset==
+{| class="article-table mw-collapsible" style="min-width:50%;"
+! colspan="2" | Moveset
+
+|-
+| Belly Bump
+| Steps forward, thrusting its belly; similar to [[Noble Presence]].
+
+|-
+| Belly Flop
+| Jumps into the air and performs a belly flop.
+
+|-
+| Candlestick Strikes
+| Strikes with the candle three times.
+
+|-
+| Candlestick Thrust
+| Pulls its arm back and thrusts the candlestick forward. May chain into Candlestick Strikes.
+
+|-
+| Flamethrower
+| Blows a single stream of fire from the candlestick, scanning horizontally. Deals [[Fire damage]].
+
+|-
+| Flamethrower Arc
+| Blows a five streams of fire from the candlestick in an arc. Deals [[Fire damage]].
+
+|-
+| Spira
+| Casts the [[Spira]] Incantation centered on itself.
+
+|}
+
+==Notes==
+* [[Jori, Elder Inquisitor]] summons the Large Inquisitor Spirit. The [[spirits|spirit]] does not drop any items or runes upon defeat.
+
+==Trivia==
+* Internal name: '''GodManPriestsBig'''
+* {{cut}} A [[Remembrances|Remembrance]] for a Large Inquisitor and Jori, Elder Inquisitor was [[Unused Content|cut]] from the game. The Large Inquisitor is fully opaque in the artwork, implying this may have been a traditional duo boss fight at an earlier point in development.
+
+==Gallery==
+{{Image needed|}}
+<gallery>
+MENU Knowledge 00738.png|{{cut}} [[Remembrance]] for [[Jori, Elder Inquisitor]] and a Large Inquisitor
+ER Jori, Elder Inquisitor summon.png|Jori summons the Large Inquisitor Spirit
+</gallery>
+
+==See also==
+* [[Aging Untouchable]]
+* [[Godskin Noble]]
+* [[Horned Warrior]]
+* [[Inquisitor Ghiza]]
+* [[Sage of Enir-Ilim]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+
+[[Category:Enemies]]
+[[Category:Hornsent]]
+
+{{Stub|}}
+{{Missing data|}}

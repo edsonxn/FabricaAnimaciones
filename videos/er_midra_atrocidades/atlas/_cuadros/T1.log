@@ -1,0 +1,43 @@
+  espero GPU: turno de huanusco_diorama (llegó 12:03, antes que este)
+  espero GPU: turno de wow_raros_20_50 (llegó 12:01, antes que este)
+  espero GPU: python  fab.py wow_raros_20_50 video --rehacer 254-323
+  espero GPU: turno de wow_raros_20_50 (llegó 12:01, antes que este)
+  espero GPU: python  fab.py wow_raros_20_50 final
+  espero GPU: turno de wow_raros_20_50 (llegó 12:01, antes que este)
+  espero GPU: python  fab.py wow_raros_20_50 verificar
+  espero GPU: turno de huanusco_diorama (llegó 12:03, antes que este)
+  espero GPU: turno de mx_sin_efectivo (llegó 12:03, antes que este)
+  espero GPU: turno de huanusco_diorama (llegó 12:03, antes que este)
+  espero GPU: turno de mx_sin_efectivo (llegó 12:03, antes que este)
+  espero GPU: turno de wow_raros_20_50 (llegó 12:05, antes que este)
+>> 13:24:41 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T1_casa.json videos/er_midra_atrocidades/atlas/_cuadros/T1 --cuadros 0.5 4.6 6.9 9.2 10.6 17.0 19.9 23.6 30.6 31.6 35.0 38.6 41.6 42.5
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_00.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_04.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_06.90.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_09.20.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_10.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_17.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_19.90.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_23.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_30.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_31.60.jpg
+[navegador] error THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false
+
+Program Info Log: Fragment shader is not compiled.
+
+FRAGMENT
+
+ERROR: 0:63: '*' : wrong operand types - no operation '*' exists that takes a left-hand operand of type 'highp float' and a right operand of type 'const int' (or there is no acce
+[navegador] warning WebGL: INVALID_OPERATION: useProgram: program not valid
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_35.00.jpg
+[navegador] warning WebGL: INVALID_OPERATION: useProgram: program not valid
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_38.60.jpg
+[navegador] warning WebGL: INVALID_OPERATION: useProgram: program not valid
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_41.60.jpg
+[navegador] warning WebGL: INVALID_OPERATION: useProgram: program not valid
+videos/er_midra_atrocidades/atlas/_cuadros/T1\a3d_T1_casa_42.50.jpg
+LISTO 13:24:46

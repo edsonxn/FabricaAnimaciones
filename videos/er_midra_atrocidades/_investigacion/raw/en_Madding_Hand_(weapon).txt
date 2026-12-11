@@ -1,0 +1,72 @@
+{{Infobox Weapon
+| title     	= Madding Hand
+| japanese  	= 狂手<br/>(Kyōshu)
+| image     	= ER_Icon_Weapon_Madding_Hand.png
+| type      	= Fist
+| attack_type   = Strike
+| skills    	= [[Madding Spear-Hand Strike]]
+| fp_cost   	= 13
+| weight    	= 1
+| buy_price 	=
+| sell_price	= 200
+
+| physical_power	= 53
+| magic_power   	= 0
+| fire_power    	= 63
+| lightning_power   = 0
+| holy_power    	= 0
+| critical      	= 100
+| physical_guarded  = 20
+| magic_guarded 	= 15
+| fire_guarded  	= 42
+| lightning_guarded = 15
+| holy_guarded  	= 15
+| guard_boost   	= 19
+| range         	=
+| sorcery_scaling   =
+| incant_scaling	=
+
+| str_scale 	= D
+| dex_scale 	= E
+| int_scale 	= E
+| fai_scale 	= E
+| arc_scale 	= -
+| str_req   	= 8
+| dex_req   	= 8
+| int_req   	= 13
+| fai_req   	= 20
+| arc_req   	= 0
+| effects   	= Causes {{dmg|frenzy}} [[madness]] buildup (55)
+}}
+
+The '''Madding Hand''' is a [[Fists|Fist]], a [[Melee Armaments|melee armament]] {{in|se}}. It is a [[Paired Weapons|Paired Weapon]].
+
+== Description ==
+{{Description
+|EN_line1= A glove stitched together from the flayed skin of the victims of a butcherous bloodbath. Afflicts target with [[madness]]. Raises [[Attack Power|attack power]] when madness is triggered in the vicinity.
+
+|EN_line2= [[Forged]] of an unyielding, black impulse toward [[Vengeance|revenge]] fostered in those who were hunted down as heretics by their own [[Hornsent|brethren]], these are the weapons of the utterly downtrodden.
+
+|EN_line3= [[Unique Skill]]: [[Madding Spear-Hand Strike]]
+
+|EN_line4= Makes hand into the shape of a spear before unleashing a plunging stab that penetrates the body of the enemy. Afflicts foe with a large dose of madness.
+
+|JP_line1=幾つもの非業の遺体から生皮を剥ぎ<br>繋ぎ合わせた手袋。発狂の状態異常効果があり<br>周囲で発狂状態が発生すると、攻撃力が高まる
+
+|JP_line2=過酷な異端狩りを行った同胞たちへの<br>執拗な、暗い復讐心によって作られた<br>力なき者たちの武器
+
+|JP_line3= 専用戦技「発狂の貫手」
+
+|JP_line4= 指先を前に向けながら差し出し<br>敵の身体を、ずぶりと貫く戦技<br>大量の発狂を一気に蓄積する
+
+}}
+
+==Acquisition==
+Dropped by [[Madding Hand]] in the [[Abyssal Woods]].
+
+==See Also==
+* [[Falx]]
+* [[Grafted Blade Greatsword]]
+* [[Poisoned Hand]]
+
+{{Navbox Weapons|Fist}}

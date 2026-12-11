@@ -1,0 +1,58 @@
+{{Infobox Item
+  | type                        = Tool
+  | sub_type                    = Remembrance
+  | title                       = Remembrance of the Lord of Frenzied Flame
+  | japanese                    = 狂い火の王の追憶<br/> (Kurui Hi no Ō no Tsuioku)
+  | image                       = ER Icon Remembrance of the Lord of Frenzied Flame.png
+  | item_effect                 = Take the power of its namesake via [[Finger Reader Enia|Finger Reader]]
+  | obtained                    = Defeat [[Midra, Lord of Frenzied Flame]]
+  | sell_price                  = 30,000
+  | max_held                    = 99
+  | max_stored                  = 600
+  | trade                       = Yes
+}}
+
+The '''{{PAGENAME}}''' is a [[Remembrance]], a type of consumable [[Tool]] in {{ER}}.
+
+==Description==
+{{Description
+ | EN_line1 = Remembrance of [[Midra, Lord of Frenzied Flame|Midra, Lord of Frenzied Flame]], hewn into the [[Scadutree]].
+ | EN_line2 = The power of its namesake can be unlocked by the [[Finger Reader Enia|Finger Reader]].<br/>Alternatively, it can be used to gain a great bounty of [[runes]].
+ | EN_line3 = As the [[Golden Arcs|golden barbs]] inflicted eternal agony upon him, Midra held fast to [[Nanaya]]'s entreaty:
+ | EN_line4 = "Endure."
+ | EN_line5 = The word was a [[curse]].
+ | JP_line1 =影樹に刻まれた<br/>狂い火の王、ミドラーの追憶
+ | JP_line2 =指読みにより、主の力を得ることができる<br/>また、使用により莫大なルーンを得ることもできる
+ | JP_line3 =黄金の逆棘のもたらす、永遠の苦痛の中で<br/>ミドラーは、ナナヤの言葉に縋っていた
+ | JP_line4 =耐えてください
+|JP_line5=それは、呪いの言葉であった}}
+
+==Effects==
+* Consume to gain {{r}} 30,000 [[runes]]
+* Tradeable; speak with [[Finger Reader Enia]] at the [[Roundtable Hold]] and select "'''Receive power from remembrance'''" to gain either the [[Greatsword of Damnation]] or [[Midra's Flame of Frenzy]].
+<gallery position="center" spacing="small" widths="125" caption="Possible Rewards:">
+ER Icon Weapon Greatsword of Damnation.png|[[Greatsword of Damnation]]
+ER Icon Spell Midra's Flame of Frenzy.png|[[Midra's Flame of Frenzy]]
+</gallery>
+
+==Acquisition==
+'''Location''': [[Midra's Manse]]
+* The {{PAGENAME}} is obtained upon defeating [[Midra, Lord of Frenzied Flame]] at [[Midra's Manse]] in eastern [[Scadu Altus]].
+
+==Notes==
+* Once acquired, this Remembrance can be duplicated at any [[Remembrance Duplication Coffin]] in the [[Realm of Shadow]].
+* While Remembrances can be duplicated multiple times at different duplicators, they cannot be exchanged for additional copies of an item already obtained in the same playthrough.
+* Max held: 99
+* Max stored: 600
+* Sell value: {{r}} 30,000 [[runes]]
+
+==See also==
+* [[Frenzied Flame]]
+* [[Golden Arcs]]
+* [[Inquisitor]]
+* [[Nanaya's Torch]]
+* [[Unendurable Frenzy]]
+
+{{Navbox Tools}}
+
+[[Category:Remembrances]]

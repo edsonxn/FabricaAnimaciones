@@ -1,0 +1,47 @@
+{{Infobox Item
+ | type         = Info
+ | sub_type     = Letter
+ | title        = Torn Diary Page
+ | japanese     = 捨てられた日記
+ | image        = ER Icon Key Item Torn Diary Page.png
+ | item_effect  = Discarded page ripped from a diary
+ | obtained     = [[Midra's Manse]]
+ | max_held     = 1
+}}
+
+The '''Torn Diary Page''' is an [[Info Items|Info Item]] {{in|SotE}}.
+
+==Description==
+{{Description
+| EN_line1 = A discarded page ripped from a diary, bearing a passage written in a tremulous hand.
+| EN_line2 = "I touched him, but only once.
+| EN_line3 = When he thrust his staff in my face,<br/>I brushed it aside.
+| EN_line4 = It was then that I touched him.<br/>The [[Aging Untouchable|aging untouchable]]."
+
+| JP_line1 = 破り取られ、捨てられた日記のページに 震える文字が綴られている
+| JP_line2 = 俺は、一度だけ、やつに触れた
+| JP_line3 = やつの杖が、目の前に突き付けられたその時に<br/>それを払いのけた
+| JP_line4 = そして俺は、触れ得ざる翁に<br/>確かに触れたんだ
+}}
+
+==Use==
+Use the '''Torn Diary Page''' to read its full description.
+* The item hints that the attacks of the [[Aging Untouchable]]s can be [[Parrying|parried]], allowing the player to strike the otherwise invulnerable enemies.
+
+==Acquisition==
+'''Location''': [[Midra's Manse]]
+* The '''Torn Diary Page''' is found on a corpse in [[Midra's Manse]]. Strike the [[Paintings (gallery)|painting]] to the left of the {{grace}} [[Manse Hall]] Site of Grace to reveal an [[Illusory Wall|illusory wall]]. Enter the secret room and turn left to find this item.  
+
+==Notes==
+* This item cannot be sold, [[Chest (inventory)|stored]], or dropped.
+* Max held: 1
+
+==See Also==
+* [[Abyssal Woods]]
+* [[Aged One's Exultation]]
+* [[Frenzied Flame]]
+* [[Winter-Lantern Fly]]
+
+{{Navbox Info Items}}
+
+[[Category:Info Items]]

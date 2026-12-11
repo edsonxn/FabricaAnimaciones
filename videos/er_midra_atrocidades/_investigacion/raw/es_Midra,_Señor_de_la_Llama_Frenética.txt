@@ -1,0 +1,80 @@
+{{Jefe
+|titulo       = 
+|japones      = 
+|imagen       = Jefe Midra.png
+|alias        = 
+|rol          = 
+|raza         = 
+|localizacion = [[Bosque del abismo]],
+[[Casa parroquial de Midra]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = 
+|tipo         = LEYENDA
+|ps           = 47.171
+|runas        = 410.000
+|suelta       = [[Recuerdo del Señor de la Llama Frenética]]
+}}
+{{Cita|texto=Te pido que me perdones, mi querida Nanaya...|habla=Midra, Señor de la Llama Frenética}}
+'''{{PAGENAME}}''' es un jefe opcional en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''.
+
+==Trasfondo==
+Hace mucho tiempo, Midra intentó convertirse en Señor de la Llama Frenética, pero era demasiado débil y fracasó. Tanto el propio Midra como su séquito fueron torturados y condenados por los cornamentados, que entendían la Llama Frenética como una amenaza para sus objetivos espirituales. Permaneció en su casa parroquial en perpetuo sufrimiento a instancias de su amada Nanaya, atravesado por las espinas del [[Espadón de Maldición]], hasta que llegó [[El Sinluz (Protagonista)|El Sinluz]]. Al no poder persuadir al Sinluz y tras fallar al confrontarlo, Midra acaba por sucumbir a su dolor y se manifiesta como Señor de la Llama Frenética.
+
+==Información del jefe==
+===Localización===
+[[Bosque del abismo]]: Se encuentra al final de la mazmorra [[Casa parroquial de Midra]].
+*Lugar de Gracia más cercano: '''Cámara del segundo piso'''
+*Se pueden invocar espíritus contra este jefe
+*El multijugador está permitido contra este jefe
+
+===Combate===
+*Salud: '''47.171'''
+*Defensa: '''124'''
+*Posición: '''80'''
+*Queda vulnerable a un golpe crítico tras romper su posición o tras efectuar una parada
+*¿Se le puede efectuar una parada?: Sí, pero se requieren 3 paradas para romper su posición
+*Tipo de daño que inflige: Estándar, Perforación, Fuego
+*Efecto de estado que inflige: Locura
+*Suelta: 410.000 [[runas]], [[Recuerdo del Señor de la Llama Frenética]]
+
+===Resistencias===
+{{Resistencias2
+|posición = 80
+|veneno = 726
+|putrefacción roja = 726
+|hemorragia = 443
+|congelación = 443
+|sueño = ∞
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 20
+|golpe = 20
+|tajo = 0
+|perforación = 20
+|magia = 20
+|fuego = 40
+|rayo = 20
+|sagrado = 20
+}}
+
+==Diálogo==
+===Antes del combate===
+*''¡El abismo de tu insensatez!''
+
+===Introducción===
+*''Basta...''
+*''He resistido... más que suficiente...''
+*''Te pido que me perdones, mi querida Nanaya...''
+*''Aaaaah...''
+
+==Galería==
+<gallery widths="300" position="center" captionalign="center">
+Promocional 52.jpg|Imagen promocional
+</gallery>
+
+[[Categoría:Personajes (SotE)]]
+[[Categoría:Jefes (SotE)]]

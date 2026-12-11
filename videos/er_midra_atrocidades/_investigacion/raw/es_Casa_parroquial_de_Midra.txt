@@ -1,0 +1,21 @@
+{{Esbozo}}
+{{Región
+| titulo      = 
+| imagen      = Casa parroquial de Midra.jpg
+| fuente      = 
+| tipo        = Mazmorra
+Subregión
+| jefe        = [[Midra, Señor de la Llama Frenética]]
+| subareas    = 
+| mazmorra    = 
+}}
+La '''{{PAGENAME}}''' es una localización en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''. Es una subregión del [[Altiplano Sombrío]].
+
+==Lugares de Gracia==
+*Salón parroquial
+*Biblioteca de Midra
+*Cámara del segundo piso
+*Cámara de debate
+
+[[Categoría:Subregiones (SotE)]]
+[[Categoría:Localizaciones (SotE)]]

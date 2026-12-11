@@ -1,0 +1,96 @@
+{{stub}}
+{{Infobox Location
+ | type           = church shadow
+ | title          = Abandoned Church
+ | japanese       = 
+ | image          = SE Location Abandoned Church.png
+ | image1         = 
+ | image2         = 
+ | label          = 
+ | label1         = 
+ | label2         = 
+ | caption        = 
+ | caption1       = 
+ | caption2       = 
+ | region         = [[Abyssal Woods]]
+ | subregions     = 
+ | legacy-dungeon = 
+ | location       = 
+ | locations      = 
+ | graces         = 1
+ | map            = 
+ | map fragment   = 
+ | boss           = 
+ | bosses         = 
+ | owner          = [[Queen Marika]]
+ | notes          = 
+ | connection     = 
+}}
+{{Quote
+| citation = Frenzyflame Perfume Bottle
+| speaker  = 
+| text     = From time to time, perfumers set out on journeys to pursue new aromatics and flower gardens.
+}}
+
+The '''{{PAGENAME}}''' is a [[Locations|Location]] within the [[Realm of Shadow]] in {{SotE}}.
+
+==Overview==
+<!-- Detailed description of the location -->A ruined [[Churches|Church]] lies within the forbidden [[Abyssal Woods]], an area touched by the [[Frenzied Flame]]. Its pedestal bears no [[statue]].
+
+==[[Sites of Grace]]==
+<gallery position=center spacing=small>
+SE Grace Church Ruins.png|[[Church Ruins]]
+</gallery>
+
+==Encounters==
+No enemies spawn within the Abandoned Church, but several guard its perimeter:
+* [[Aging Untouchable]] <small>(no respawn)</small>
+* [[Madding Hand]] <small>(hostile NPC, no respawn)</small>
+* [[Inquisitor|Frenzied Inquisitors]]
+
+==Items==
+===Notable loot===
+<div style="columns: 0px 3;">
+* [[Frenzyflame Perfume Bottle]]
+* [[Madding Hand (weapon)|Madding Hand]]
+* [[Map Abyss|Map: Abyss]]
+* [[Scadutree Fragment]] x2
+</div>
+
+===Minor loot===
+<div style="columns: 0px 3;">
+* 
+</div>
+
+==Objects==
+* [[Guide Stele]]
+
+===Harvestables===
+<div style="columns: 0px 3;">
+* [[Winter-Lantern Fly]]
+</div>
+
+==Notes==
+* The Abandoned Church has the same architecture of the other churches of Marika in the Realm of Shadow but lacks her statue. <!---Three Fingers were located in Midra's Manse before being moved and sealed in the Frenzied Flame Proscription, events that predate Marika's betrayal of the Hornsent.--->
+
+==Gallery==
+<gallery position=center spacing=small>
+SE Location Abandoned Church01.png|Abandoned Church
+SE Location Abandoned Church02.png|Abandoned Church
+SE Location Abandoned Church03.png|Abandoned Church pedestal
+SE Grace Church Ruins01.png|Church Ruins site of grace
+SOTE Map Icon Church.png|Abandoned Church map icon
+</gallery>
+
+==See also==
+* [[Callu Baptismal Church]]
+* [[Church of Benediction]]
+* [[Church of Consolation]]
+* [[Church of the Crusade]]
+
+==References==
+{{reflist|2}}
+{{Navbox Locations|Realm of Shadow}}
+
+[[Category:Shadow of the Erdtree Locations]]
+[[Category:Churches]]

@@ -1,0 +1,6 @@
+casa_midra	https://static.wikia.nocookie.net/eldenring/images/f/f8/ER_Location_Midra%27s_Manse_Exterior.png/revision/latest?cb=20240701161643
+bosque_abismo	https://static.wikia.nocookie.net/eldenring/images/4/4d/SE_Location_Abyssal_Woods.png/revision/latest?cb=20251111030642
+catacumbas_luz_oscura	https://static.wikia.nocookie.net/eldenring/images/3/30/SOTE_Map_Icon_Catacombs.png/revision/latest?cb=20250330005224
+midra_jefe	https://static.wikia.nocookie.net/eldenring/images/9/9c/Shadow_of_the_Erdtree_promotional_screenshot_11.jpg/revision/latest?cb=20240221190128
+altiplano_sombrio	https://static.wikia.nocookie.net/eldenring/images/2/23/ER_Scadu_Altus.png/revision/latest?cb=20240812170043
+catacumbas_luz_oscura	https://static.wikia.nocookie.net/eldenring/images/3/30/SOTE_Map_Icon_Catacombs.png/revision/latest?cb=20250330005224

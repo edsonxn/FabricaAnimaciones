@@ -1,0 +1,84 @@
+{{Infobox Weapon
+| title     	= Nanaya's Torch
+| japanese  	= ナナヤの灯<br/>(Nanaya no Akashi)
+| image     	= ER Icon Weapon Nanaya's Torch.png
+| type      	= Torch
+| attack_type   = Strike
+| skills    	= [[Feeble Lord's Flame]]
+| fp_cost   	= 3/tick
+| weight    	= 3.5
+| buy_price 	= -
+| sell_price	= 500
+
+| physical_power	= 55
+| magic_power   	= 0
+| fire_power    	= 99
+| lightning_power   = 0
+| holy_power    	= 0
+| critical      	= 100
+| physical_guarded  = 25
+| magic_guarded 	= 18
+| fire_guarded  	= 30
+| lightning_guarded = 18
+| holy_guarded  	= 18
+| guard_boost   	= 20
+| range         	= 
+| sorcery_scaling   = 
+| incant_scaling	= 
+
+| str_scale 	= E
+| dex_scale 	= E 
+| int_scale 	= E
+| fai_scale 	= E
+| arc_scale 	= -
+| str_req   	= 10
+| dex_req   	= 10
+| int_req   	= 14
+| fai_req   	= 16
+| arc_req   	= 0
+| effects   	= Causes madness buildup (65)
+}}
+
+'''Nanaya's Torch''' is a [[Weapons|melee armament]] in {{SotE}}.
+
+==Description==
+{{Description
+ | EN_line1 = A [[Torches|torch]] made by attaching a dying [[Frenzied Flame|flame of frenzy]] to a small spinal column.
+ | EN_line2 = In a distant land, in an age long past, was born a man who failed to become the [[Lord of Frenzied Flame]]. All that remains of him is cradled gently by [[Nanaya]].
+ | EN_line3 = [[Unique Skill]]: [[Feeble Lord's Flame]]
+ | EN_line4 = Hold torch out in front and spit out frenzied flame. Afflicts those caught in its area of effect with [[madness]], along with the user themselves. The skill will continue for as long as the button is held down. Can be used while moving. 
+ | JP_line1 = 卑小な背骨の先に<br>消えかけの狂い火を灯した松明
+ | JP_line2 = 古い時代、遠い場所で生まれた<br>狂い火の王のなりそこない、そのなれの果ては<br>ナナヤにそっと抱かれていた
+ | JP_line3 = 専用戦技「弱き王の狂い火」
+ | JP_line4 = 松明を前方に掲げ、狂い火を撒き散らす戦技<br>周囲および使用者自身に発狂を蓄積する<br>長押ししている間は、ずっと継続し<br>足を止めずに使用できる
+}}
+
+==Effects==
+* Deals {{icon|strike|link=Strike}} 55 (134) [[Strike damage]], {{icon|fire|link=Fire}} 99 (242) [[Fire|Fire damage]], 12 (35/23) [[Stance]] damage and inflicts {{icon|madness|link=Madness}} 65 [[Madness]] buildup per hit.
+* Costs {{icon|stamina|link=Stamina}} 15 (22/14) [[Stamina]] per swing.
+
+==Skill===
+[[Feeble Lord's Flame]] deals {{icon|fire|link=Fire}} [[Fire|Fire damage]] and inflicts {{icon|madness|link=Madness}} Madness buildup in a circular stream or random arc.
+* Medium projectile range
+* Costs {{icon|fp|link=FP}} 3 [[FP]] per tick.
+* Costs {{icon|stamina|link=Stamina}} 10 [[Stamina]] per tick.
+* Deals 1 [[Stance]] damage per projectile on hit.
+* Inflicts [[Madness]] buildup on wielder and targets hit.
+
+==Acquisition==
+'''Location''': [[Midra's Manse]]
+* Nanaya's Torch is found in the arms of [[Nanaya]], who sits in a chair on the upper balcony in the western wing of Midra's Manse.
+
+==Notes==
+* Bolstering Material: [[Somber Smithing Stones]]
+* Bolstering cost: {{r}} 270
+* The spinal column may represent [[Midra, Lord of Frenzied Flame|Midra]]'s flame or that of another, nameless lord.
+
+==See also==
+* [[Beast-Repellent Torch]]
+* [[Sentry's Torch]]
+* [[St. Trina's Torch]]
+* [[Lamenting Visage]]
+
+{{missing data|PvP}}
+{{Navbox Weapons|Torches}}

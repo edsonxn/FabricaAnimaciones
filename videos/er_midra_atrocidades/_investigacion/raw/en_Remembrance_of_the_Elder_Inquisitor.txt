@@ -1,0 +1,57 @@
+{{Infobox Item
+  | type                        = Tool
+  | sub_type                    = Remembrance 
+  | title                       = Remembrance of the Elder Inquisitor
+  | japanese                    = <!--n/a ???-->
+  | image                       = MENU Knowledge 00738.png
+  | item_effect                 = <!--Take the power of its namesake via [[Finger Reader Enia|Finger Reader]]-->
+  | obtained                    = <!--Defeat -->{{cut}} [[Cut Content]]
+  | sell_price                  = -
+  | max_held                    = <!--n/a-->
+  | max_stored                  = <!--n/a-->
+  | trade                       = <!--n/a-->
+}}
+
+The <i>'''{{PAGENAME}}'''</i> is a [[Remembrance]], a type of consumable [[Tool]] that was {{cut}} [[Cut]] from {{SotE}}.
+
+==Description==
+<!--
+{{Description
+ | EN_line1 = Remembrance of NAME, hewn into the [[Erdtree]].
+ | EN_line2 = The power of its namesake can be unlocked by the [[Finger Reader Enia|Finger Reader]].<br/>Alternatively, it can be used to gain a great bounty of [[runes]].
+ | EN_line3 = 
+ | EN_line4 = 
+ | JP_line1 = 
+ | JP_line2 = 
+ | JP_line3 = 
+}}-->This item does not have a description.
+
+==Effects==
+<!--
+* Consume to gain {{r}} ??,000 [[runes]]
+* Tradeable; speak with [[Finger Reader Enia]] at the [[Roundtable Hold]] and select "'''Receive power from remembrance'''" to gain either the ITEM A or ITEM B.
+<gallery position="center" spacing="small" widths="125" caption="Possible Rewards:">
+
+</gallery>-->This item has no use or effects.
+
+==Acquisition==
+The {{PAGENAME}} is fully unobtainable.
+
+==Notes==
+* "{{PAGENAME}}" is a conjectural title for this item, which lacks an official English name.
+* This item was not fully implemented in the code. It lacks an item record; only the icon made it into the game.
+* It depicts [[Jori, Elder Inquisitor]] and a [[Large Inquisitor]].
+* Presumably traded to [[Finger Reader Enia]] at the [[Roundtable Hold]] in exchange for the [[Barbed Staff-Spear]] and one of the [[Spiral Incantations]], likely the [[Giant Golden Arc]] spell used by Large Inquisitors.
+
+==See also==
+* [[Golden Arcs]]
+* [[Remembrance of the Dancing Lion]]
+* [[Remembrance of the Saint of the Bud]]
+* [[Remembrance of the Shadow Sunflower]]
+* [[Sage of Enir-Ilim]]
+* [[Watchful Spirit]]
+
+{{Navbox Tools}}
+
+[[Category:Remembrances]]
+[[Category:Unused Content]]

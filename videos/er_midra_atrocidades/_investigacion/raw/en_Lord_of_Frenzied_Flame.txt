@@ -1,0 +1,107 @@
+{{for|the boss|Midra, Lord of Frenzied Flame|the ending|Lord of Frenzied Flame (ending)|the trophy|Lord of Frenzied Flame (Achievement/Trophy)}}
+{{Infobox Lore
+| title         = Lord of Frenzied Flame
+| japanese      = 狂い火の王<br/>''Kurui Hi no Ō''
+| image         = ER Custom Icon Lord of Frenzied Flame.png
+| image desc    = 
+| alias         = Lord of Chaos (混沌の王, ''Konton no Ō'')
+| type          = Title
+| role          = 
+| affiliation   = [[Three Fingers]]
+| followers     = [[Chaos Followers]]<br/>[[Lightseeker Hyetta]]<br/>[[Nanaya]]
+| ideology      = [[Frenzied Flame]]
+| members       = [[Midra, Lord of Frenzied Flame]]<br/>[[The Tarnished (Protagonist)|The Tarnished]] <small>(optional)</small>
+| founders      = [[Readerless Fingers]]<ref>[[Fingerprint Stone Shield]]</ref><br/>[[Shabriri]]<ref>[[Shabriri's Woe]]</ref>
+| founded       = 
+}}
+{{Quote|text=The Lord of Frenzied Flame is no lord at all. When the land they preside over is lifeless.|speaker= [[Melina]]|citation=warning the [[The Tarnished (Protagonist)|Tarnished]] over the wickedness of becoming a Lord of Chaos.}}
+The '''Lord of Frenzied Flame''' (狂い火の王, ''Kurui Hi no Ō''), also known as the '''Lord of Chaos''' (混沌の王, ''Konton no Ō''),<ref>[[Melina#Dialogue|Melina's Dialogue]]: ''You...have inherited the frenzied flame. A pity. You are no longer fit. Our accord ends here. But remember... Should you rise, as the Lord of Chaos, I will kill you, as sure as night follows day. Such is my duty, for allowing you the strength of runes. Goodbye, my companion.''</ref> is a status and title in the world of {{ER}}. It refers to the prophesied, messiah-like figure of the [[Frenzied Flame]] and its ailing [[Chaos Followers|followers]]. Promising them salvation from their torment, despair, their affliction, every sin, and every curse by melting it all away.<ref>[[Lightseeker Hyetta#Dialogue|Lightseeker Hyetta's Dialogue]]</ref>
+
+==Overview==
+A chosen few of those afflicted with the flame of frenzy are capable of transforming into the Lord after an apparent death, or a process of rebirth, it's not clear and it's left to speculation. The strength of its form can seemingly vary depending on its original host, with several having proven capable of becoming one. However, many of them were either too weak-willed or physically feeble to accomplish anything, causing them to be considered frauds and failures in the eyes of their followers.{{cite}}
+
+Similar to the power of its namesake, it has an uncanny ability to erase the original identity of its vessel. However, in the case of the Tarnished, it's unclear whether his identity is truly erased. Given his ability to subdue demigods and gods like the Elden Beast, it is plausible that he did not succumb to the Flame, but instead mastered it—fusing with it rather than being consumed. It can apparently emerge from its host even if they don't want it to<ref>Midra feared the power of the frenzied flame and his potential transformation into the Lord of Frenzied Flame. And so he endured an unspeakable amount of time in complete agony from his impalement all to avoid his transformation, until he could bear the pain no longer.</ref> and could even prompt them to abruptly die at a moment's notice to force their transformation into itself.<ref>In the Lord of Frenzied Flame [[Endings|ending]], the player suddenly keels over in pain when approaching fractured [[Marika]] and is completely unable to pick any other ending unless they've first suppressed the Frenzied Flames hold on them, through the use of [[Miquella's Needle]]. This is unlike all of the other endings, as the player can meet the requirements for all of them at the same time but is still given a choice of which ending they want.</ref> Either way, the constraints of the transformation are left open to interpretation within the lore.  
+
+Once a Lord of Frenzied Flame manifests, the head of the original host is replaced by a black hole with yellow flames spewing out of its core, apparently erasing any visible trace of the original host's identity. In the case of Midra, it moves his body around with mannerisms completely alien to not only the original host but even other [[Chaos Followers|chaos followers]] as well. Making gestures that suggest complete delight and overwhelming euphoria at the sight of its flames consuming everything in its path. An ironic contrast for something supposedly being born from unspeakable torment and despair. However, since Midra is regarded as a failed Lord, that might not fully apply to the Tarnished, or it may manifest differently—yet still in a similar way to Midra or other candidates, should they possess a stronger will. 
+
+While it is seen as a savior from the perspective of those stricken by [[madness]], it is a harbinger of insanity and death to everyone else. A menace to all life and the joys of living. 
+
+==List of Lords of Frenzied Flame==
+* [[Midra, Lord of Frenzied Flame|Sage Midra]] (failed lord because too weak)
+* [[The Tarnished (Protagonist)|The Tarnished]] <small>(if they have made contact with the [[Three Fingers]] and interacted with the [[Marika|fractured Marika]])</small>
+
+===Contenders===
+* [[Roundtable Knight Vyke]]
+* The lord who became [[Nanaya]]'s [[Nanaya's Torch|Torch]]
+
+==Notes==
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Concept Art Player Frenzy.png|Player body changes after touching the Three Fingers
+ER Concept Art Player Frenzy01.png|Player eye changes after touching the Three Fingers
+
+ER Boss Midra.png|[[Midra, Lord of Frenzied Flame]]
+ER Boss Midra, Lord of Frenzied Flame.png
+</gallery>
+
+<div class="mw-collapsible mw-open" style="width:100%">
+===Relevant Items===
+<div class="mw-collapsible-content">
+'''Several items related to or referencing the Lord of Chaos'''
+<Gallery widths="125">
+ER Icon Tool boluses clarifying.png|[[Clarifying Boluses]]
+ER Icon Tool Frenzyflame Stone.png|[[Frenzyflame Stone]]
+ER Icon Key Item Miquella's Needle.png|[[Miquella's Needle]]
+MENU Knowledge 00740.png|[[Remembrance of the Lord of Frenzied Flame]]
+ER Icon Ash Nomad Ashes.png|[[Nomad Ashes]]
+ER Icon material yellow ember.png|[[Yellow Ember]]
+ER Icon material eye of yelough.png|[[Eye of Yelough]]
+
+ER Icon Book frenzied's cookbook.png|[[Frenzied's Cookbook 1|Frenzied's<br> Cookbook 1]]|link=Frenzied Cookbook 1
+ER Icon Book frenzied's cookbook.png|[[Frenzied's Cookbook 2|Frenzied's<br> Cookbook 2]]|link=Frenzied Cookbook 2
+
+ER Icon Spell The Flame of Frenzy.png|[[The Flame of Frenzy]]
+ER Icon Spell Unendurable Frenzy.png|[[Unendurable Frenzy]]
+ER Icon Spell Frenzied Burst.png|[[Frenzied Burst]]
+ER Icon Spell Howl of Shabriri.png|[[Howl of Shabriri]]
+ER Icon Spell Inescapable Frenzy.png|[[Inescapable Frenzy]]
+
+ER Icon weapon Vyke's War Spear.png|[[Vyke's War Spear]]
+ER Icon weapon Frenzied Flame Seal.png|[[Frenzied Flame Seal]]
+ER Icon Weapon Nanaya's Torch.png|[[Nanaya's Torch]]
+
+ER Icon shield Flame Crest Wooden Shield.png|[[Flame Crest Wooden Shield]]
+ER Icon shield Fingerprint Stone Shield.png|[[Fingerprint Stone Shield]]
+
+ER Icon Armor Nomadic Merchant's Chapeau.png|[[Nomadic Merchant's Chapeau]]
+ER Icon Armor Fingerprint Helm.png|[[Fingerprint Helm]]
+ER Icon Armor Nomadic Merchant's Finery.png|[[Nomadic Merchant's Finery]]
+ER Icon Armor Nomadic Merchant's Finery (Altered).png|[[Nomadic Merchant's Finery (Altered)]]
+ER Icon Armor Fingerprint Armor.png|[[Fingerprint Armor]]
+ER Icon Armor Fingerprint Armor (Altered).png|[[Fingerprint Armor (Altered)]]
+ER Icon Armor Fingerprint Gauntlets.png|[[Fingerprint Gauntlets]]
+ER Icon Armor Nomadic Merchant's Trousers.png|[[Nomadic Merchant's Trousers]]
+ER Icon Armor Fingerprint Greaves.png|[[Fingerprint Greaves]]
+
+ER Icon Talisman Shabriri's Woe.png|[[Shabriri's Woe]]
+ER Icon Info feather white.png|[[Note: Frenzied Flame Village]]
+ER Icon Info feather tricolor.png|[[Note: The Lord of Frenzied Flame]]
+ER Icon Info feather white.png|[[Note: Miquella's Needle]]
+</gallery>
+</div>
+</div>
+
+==See Also==
+* [[Dreglord]]
+* [[Elden Lord]]
+* [[Lord of Blood]]
+* [[Lord of Night]]
+* [[Night Lord]]
+* [[Nightlord]]
+
+==References==
+{{Reflist|2}}
+
+[[Category:Concepts]]
+[[Category:Frenzied Flame]]

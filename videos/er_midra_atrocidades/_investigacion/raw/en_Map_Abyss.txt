@@ -1,0 +1,40 @@
+{{DISPLAYTITLE:Map: Abyss}}
+{{Infobox Item
+ | title         = Map: Abyss
+ | japanese      = 地図断片：奈落, ''Chizudanpen: [https://en.wikipedia.org/wiki/Naraka Naraku]''
+ | image         = ER Icon Map Abyss.png
+ | type          = Key Item
+ | sub_type      = Map
+ | item_effect   = Map of the [[Abyssal Woods|Abyss]] to the east of [[Gravesite Plain]]
+ | loot          = [[Abyssal Woods]]
+ | max_held      = 1
+}}
+
+'''Map: Abyss'''  (地図断片：奈落, ''Chizudanpen: [https://en.wikipedia.org/wiki/Naraka Naraku]'') is a [[Maps|Map Fragment]] in {{SotE}}.
+
+==Description==
+{{Description
+ | EN_line1 = Map of the [[Abyssal Woods|abyss]] at the east of the [[Gravesite Plain]].
+ | EN_line2 = A thick forest sprawls at the depths of the ravine that is untouched even by sunlight. Known as the sanctum of [[Sage Midra]], and is a region forbidden by the [[hornsent]].
+ | JP_line1 = 墓地平原の東にある、奈落の地図断片
+ | JP_line2 = 陽も射さぬ渓谷の底に、深い森が広がっている 賢者ミドラーの隠遁の地として知られたが 角人たちは、この場所を禁忌とした
+}}
+
+==Acquisition==
+'''Location''': [[Abyssal Woods]]
+* Map: Abyss is found in front of a [[Guide Stele]] near the [[Abandoned Church]] in the Abyssal Woods within the [[Realm of Shadow]].
+
+==Effects==
+Collecting Map: Abyss unlocks the ability to view the [[Abyssal Woods]] and [[Midra's Manse]] on the [[Realm of Shadow|Shadow Realm]] map.
+
+==Notes==
+* The benefits of Map: Abyss will carry over into {{NG+}}.
+* The runic symbols engraved on the Guide Stele will glow yellow until Map: Abyss has been collected.
+
+==See also==
+* [[Map Gravesite Plain|Map: Gravesite Plain]]
+* [[Map Rauh Ruins|Map: Rauh Ruins]]
+* [[Map Scadu Altus|Map: Scadu Altus]]
+* [[Map Southern Shore|Map: Southern Shore]]
+
+{{Navbox Maps}}

@@ -1,0 +1,89 @@
+{
+ "_tiempos": "global",
+ "T1_casa": [
+  [
+   2.349,
+   "marcador Reino de las Sombras"
+  ],
+  [
+   4.289,
+   "marcador Bosque del abismo"
+  ],
+  [
+   8.249,
+   "pegatina Casa parroquial"
+  ],
+  [
+   10.039,
+   "marcador Casa parroquial de Midra"
+  ],
+  [
+   33.944,
+   "marcador Casa parroquial de Midra"
+  ],
+  [
+   37.664,
+   "pegatina Midra"
+  ]
+ ],
+ "T2_ancianos": [
+  [
+   149.659,
+   "marcador Casa parroquial de Midra"
+  ],
+  [
+   152.019,
+   "marcador Bosque del abismo"
+  ],
+  [
+   179.557,
+   "marcador Exaltación del anciano"
+  ],
+  [
+   182.357,
+   "marcador Iglesia en ruinas"
+  ]
+ ],
+ "T3_manuales": [
+  [
+   359.08,
+   "marcador Manual 1"
+  ],
+  [
+   359.23,
+   "marcador Manual 2"
+  ],
+  [
+   365.05,
+   "marcador Manual 3"
+  ],
+  [
+   388.917,
+   "marcador Balcón de la casa"
+  ]
+ ],
+ "T4_jori": [
+  [
+   502.244,
+   "marcador Catacumbas de Luz Oscura"
+  ],
+  [
+   506.004,
+   "marcador Jori, inquisidor anciano"
+  ],
+  [
+   525.438,
+   "marcador Midra"
+  ]
+ ],
+ "T5_fila": [
+  [
+   549.838,
+   "marcador Entrada"
+  ],
+  [
+   559.038,
+   "marcador Salón de la casa parroquial"
+  ]
+ ]
+}

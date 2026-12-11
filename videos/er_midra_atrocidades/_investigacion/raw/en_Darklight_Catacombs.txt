@@ -1,0 +1,119 @@
+{{stub}}
+{{Infobox Location
+ | type           = catacombs shadow
+ | title          = Darklight Catacombs
+ | japanese       = 
+ | image          = SE Location Darklight Catacombs Ext.png
+ | image1         = SE Location Darklight Catacombs.png
+ | image2         = SOTE Map Icon Catacombs.png
+ | label          = 
+ | label1         = 
+ | label2         = 
+ | caption        = 
+ | caption1       = 
+ | caption2       = 
+ | region         = [[Scadu Altus]]
+ | subregions     = 
+ | legacy-dungeon = 
+ | location       = 
+ | locations      = 
+ | graces         = 2
+ | map            = 
+ | map fragment   = 
+ | boss           = [[Jori, Elder Inquisitor]]
+ | bosses         = 
+ | owner          = 
+ | notes          = 
+ | connection     = [[Abyssal Woods]]
+ | variation      = 
+}}
+{{Quote
+| citation = Bigmouth Imp Ashes
+| speaker  = 
+| text     = The spirit of this old imp, said to be fashioned after a dragon, has a big mouth that serves as a cannon and allows it to fire shells from the rear of the battlefield.
+}}
+
+'''{{PAGENAME}}''' is a [[Locations|Location]] within the [[Realm of Shadow]] in {{SotE}}.
+
+==Overview==
+<!-- Detailed description of the location -->The [[Abyssal Woods]] can only be reached by traveling through the pitch-black Darklight Catacombs on the [[Scadu Altus]].
+
+==[[Sites of Grace]]==
+<gallery position=center spacing=small>
+SE Grace Darklight Catacombs.png|[[Darklight Catacombs]]
+SE Grace Forsaken Graveyard.png|[[Forsaken Graveyard]]
+</gallery>
+
+==Encounters==
+===Enemies===
+<div style="columns: 0px 3;">
+* [[Bigmouth Imp]]
+* [[Catacombs Conjurer]]s
+* [[Imp#Giant Bigmouth|Giant Bigmouth Imp]] <small>(drops [[Great Ghost Glovewort]])</small>
+* [[Inquisitor|Inquisitor Spirit]] <small>(boss fight)</small>
+* [[Large Inquisitor|Large Inquisitor Spirit]] <small>(boss fight)</small>
+* [[Imp#Lion|Lion Imp (Forked-Tongue Hatchet)]]
+* [[Imp#Lion|Lion Imp (Lizard Greatsword)]]
+</div>
+
+===Boss===
+* [[Jori, Elder Inquisitor]]
+
+==Items==
+===Notable loot===
+<div style="columns: 0px 3;">
+* [[Barbed Staff-Spear]]
+* [[Bigmouth Imp Ashes]]
+* [[Death Knight Armor]]
+* [[Death Knight Gauntlets]]
+* [[Death Knight Greaves]]
+* [[Death Knight Helm]]
+* [[Great Ghost Glovewort]] <small>(defeat Giant Bigmouth Imp)</small>
+* [[Viridian Amber Medallion +3]]
+</div>
+
+===Minor loot===
+<div style="columns: 0px 3;">
+* [[Ghost Glovewort 2|Ghost Glovewort <nowiki>[2]</nowiki>]]
+* [[Ghost Glovewort 4|Ghost Glovewort <nowiki>[4]</nowiki>]]
+* [[Ghost Glovewort 5|Ghost Glovewort <nowiki>[5]</nowiki>]]
+* [[Ghost Glovewort 8|Ghost Glovewort <nowiki>[8]</nowiki>]]
+* [[Ghost Glovewort 9|Ghost Glovewort <nowiki>[9]</nowiki>]]
+* [[Grave Glovewort 1|Grave Glovewort <nowiki>[1]</nowiki>]]
+* [[Shadow Realm Rune 5|Shadow Realm Rune <nowiki>[5]</nowiki>]]
+</div>
+
+==Objects==
+* Loot the dead [[Death Knight]] to obtain the full [[Death Knight Set]].
+* x9 Ladders
+* x3 Levers
+* x4 Lifts
+
+===Harvestables===
+<div style="columns: 0px 3;">
+* [[Yellow Fulgurbloom]]
+</div>
+
+==Notes==
+* 
+
+==Trivia==
+*
+
+==Gallery==
+{{image needed|}}
+<gallery position=center spacing=small>
+SE Location Darklight Catacombs01.png|Darklight Catacombs
+</gallery>
+
+==See also==
+* [[Catacombs]]
+* [[Fog Rift Catacombs]]
+* [[Scorpion River Catacombs]]
+
+==References==
+{{reflist|2}}
+{{Navbox Locations|Realm of Shadow}}
+
+[[Category:Shadow of the Erdtree Locations]]
+[[Category:Catacombs]]

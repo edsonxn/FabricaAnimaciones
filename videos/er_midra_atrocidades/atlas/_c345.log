@@ -1,0 +1,75 @@
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python -I videos/fo_nv_enemigos/_ref/_oir.py videos/fo_nv_enemigos/_ref videos/fo_n
+  espero GPU: turno de fo_nv_enemigos (llegó 19:39, antes que este)
+  espero GPU: turno de fo_nv_enemigos (llegó 19:42, antes que este)
+  espero GPU: turno de fo_nv_enemigos (llegó 19:47, antes que este)
+  espero GPU: turno de asteroides_tocados (llegó 20:21, antes que este)
+  espero GPU: python  fab.py asteroides_tocados video --rehacer 0-8 88-106 220-226 250-259 287-291
+  espero GPU: turno de er_midra_atrocidades (llegó 20:28, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T2_ancianos.json videos/er_midra_atrocidades/atlas/render/T2_ancian
+  espero GPU: turno de er_midra_atrocidades: C:\WINDOWS\system32\cmd.exe /c "python videos/er_midra_atrocidades/atlas/hud.py T2_ancianos"
+  espero GPU: turno de er_midra_atrocidades (llegó 20:31, antes que este)
+  espero GPU: python  fab.py er_midra_atrocidades fx hoja
+  espero GPU: python  fab.py er_midra_atrocidades chequeo
+  espero GPU: turno de wow_raros_20_50 (llegó 20:31, antes que este)
+  espero GPU: turno de fo_nv_enemigos (llegó 20:36, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_nv_enemigos/atlas/tomas/T1_gancho.json videos/fo_nv_enemigos/atlas/render/T1_gancho.mp4
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_nv_enemigos/atlas/hud.py T1_gancho"
+  espero GPU: turno de fo_nv_enemigos (llegó 20:36, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_nv_enemigos/atlas/tomas/T2_guardian.json videos/fo_nv_enemigos/atlas/render/T2_guardian.mp4
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_nv_enemigos/atlas/hud.py T2_guardian"
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_nv_enemigos/atlas/tomas/T3_refugio34.json videos/fo_nv_enemigos/atlas/render/T3_refugio34.mp4
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_nv_enemigos/atlas/hud.py T3_refugio34"
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_nv_enemigos/atlas/tomas/T4_fireroot.json videos/fo_nv_enemigos/atlas/render/T4_fireroot.mp4
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_nv_enemigos/atlas/hud.py T4_fireroot"
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_nv_enemigos/atlas/tomas/T5_hormiguero.json videos/fo_nv_enemigos/atlas/render/T5_hormiguero.mp4
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_nv_enemigos/atlas/hud.py T5_hormiguero"
+  espero GPU: turno de fo_nv_enemigos (llegó 20:36, antes que este)
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_nv_enemigos/atlas/hud.py T6_agujero"
+  espero GPU: turno de fo_nv_enemigos (llegó 20:37, antes que este)
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python -X utf8 fab.py fo_nv_enemigos bajar"
+  espero GPU: turno de fo_nv_enemigos (llegó 20:37, antes que este)
+>> 21:52:23 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T3_manuales.json videos/er_midra_atrocidades/atlas/_cuadros/T3 --cuadros 2.5 4.2 6.3 8.6 14.0 18.0 20.6 23.5 26.3 34.5 37.6 42.7 43.4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_02.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_04.20.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_06.30.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_08.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_14.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_18.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_20.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_23.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_26.30.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_34.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_37.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_42.70.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T3\a3d_T3_manuales_43.40.jpg
+>> 21:52:45 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T4_jori.json videos/er_midra_atrocidades/atlas/_cuadros/T4 --cuadros 1.5 4.0 5.5 7.5 11.0 14.2 20.5 26.0 28.6 31.0 34.0
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_01.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_04.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_05.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_07.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_11.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_14.20.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_20.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_26.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_28.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_31.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T4\a3d_T4_jori_34.00.jpg
+>> 21:53:08 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T5_fila.json videos/er_midra_atrocidades/atlas/_cuadros/T5 --cuadros 1.5 4.8 6.3 11.0 14.5
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T5\a3d_T5_fila_01.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T5\a3d_T5_fila_04.80.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T5\a3d_T5_fila_06.30.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T5\a3d_T5_fila_11.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T5\a3d_T5_fila_14.50.jpg
+LISTO 21:53:16

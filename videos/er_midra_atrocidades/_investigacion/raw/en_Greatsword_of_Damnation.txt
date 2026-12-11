@@ -1,0 +1,63 @@
+{{Infobox Weapon
+| title         = Greatsword of Damnation
+| japanese      = 劫罰の大剣<br/>(Gōbatsu no Taiken)
+| image         = ER Icon Weapon Greatsword of Damnation.png
+| type          = Greatsword  
+| attack_type   = Standard/Pierce
+| skills        = [[Unique Skill: Golden Crux|Golden Crux]]
+| fp_cost       = 21 (10)
+| weight        = 8.0
+| buy_price     = 
+| sell_price    = 1000
+
+| physical_power    = 123
+| magic_power       = 0
+| fire_power        = 0
+| lightning_power   = 0
+| holy_power        = 79
+| critical          = 100
+| physical_guarded  = 58.0
+| magic_guarded     = 31.0
+| fire_guarded      = 3.0
+| lightning_guarded = 31.0
+| holy_guarded      = 42.0
+| guard_boost       = 39
+| incant_scaling    = 
+| range             = 
+| sorcery_scaling   = 
+
+| str_scale     = D 
+| dex_scale     = E 
+| int_scale     = -
+| fai_scale     = D 
+| arc_scale     = -
+| str_req       = 20 
+| dex_req       = 15 
+| int_req       = 0
+| fai_req       = 20 
+| arc_req       = 0
+| effects       = 
+}}
+
+The '''Greatsword of Damnation''' is a [[Greatswords|Greatsword]], a [[weapons|melee armament]] {{in|se}}.
+
+==Description==
+{{Description
+| EN_line1 = [[Gold]]en greatsword that once [[pierce]]d the body of [[Midra, Lord of Frenzied Flame|Midra]], master of the [[Midra's Manse|manse]]. Used by [[Hornsent (people)|hornsent]] in the execution of a damnation like no other.
+| EN_line2 = The [[Golden Arcs|barbs]] that pierce the victim from within wind gently around the blade.
+| EN_line3 = [[Unique Skill]]: [[Golden Crux]]
+| EN_line4 = Leap up and skewer foe from overhead. If successful, the weapon's barbs unfold to excruciate from within; else, additional barbs in the area. There is something of the [[Golden Order]] in the sight of those fixed upon this crux. 
+| JP_line1 = [[Midra's Manse|館]]の主[[Midra, Lord of Frenzied Flame|ミドラー]]を貫いていた黄金の大剣<br/>[[Hornsent (people)|角人]]たちが、最高の劫罰に用いたもの
+| JP_line2 = 犠牲者を内から貫く幾本もの[[Golden Arcs|逆棘]]は<br/>ゆるりと巻き取られている
+| JP_line3 = [[Unique Skill: Golden Crux|専用戦技「黄金の磔」]]
+| JP_line4 = 宙にふわりと飛び、頭上から突き下ろす戦技<br/>敵を貫いた時は、逆棘を開き内から酷く傷付け<br/>そうでない時は、追加入力で周囲に逆棘を展開する<br/>その敵を貫く様は、どこか[[Golden Order|黄金の律]]に似ている
+}}
+
+== Acquisition ==
+Trade the [[Remembrance of the Lord of Frenzied Flame]] with [[Finger Reader Enia]] in [[Roundtable Hold]].
+
+==See Also==
+* [[Falx]]
+* [[Golden Order Greatsword]]
+
+{{Navbox Weapons|melee}}

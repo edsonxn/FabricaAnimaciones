@@ -1,0 +1,28 @@
+{{Esbozo}}
+{{Región
+| titulo      = 
+| imagen      = Promocional 46.jpg
+| fuente      = 
+| tipo        = Subregión
+| jefe        = 
+| subareas    = 
+| mazmorra    = 
+}}
+{{Cita|texto=Un denso bosque se extiende por las profundidades del desfiladero, al cual ni siquiera llega la luz del sol. Conocido como el santuario del sabio Midra, es una región prohibida por los cornamentados.|habla=Mapa: Abismo}}
+El '''{{PAGENAME}}''' es una localización en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''. Es una subregión del [[Altiplano Sombrío]].
+
+==Mazmorras==
+*[[Casa parroquial de Midra]]
+
+==Puntos de interés==
+*[[Iglesia en ruinas]]
+
+==Lugares de Gracia==
+*Tumba de los Desamparados
+*Sendero boscoso
+*Iglesia en ruinas
+*Bosque del abismo
+*Bosque del abismo, cascada
+
+[[Categoría:Subregiones (SotE)]]
+[[Categoría:Localizaciones (SotE)]]

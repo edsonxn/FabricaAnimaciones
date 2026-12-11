@@ -1,0 +1,33 @@
+{{Infobox Item
+| title         = Inquisitor Ashes
+|image= ER Icon Ash Inquisitor Ashes.png
+|fp_cost= 93
+| japanese      = 責問官の遺灰<br/>(Sekimonkan no Ihai)
+|item_effect= Summons two [[inquisitor]] spirits
+|type=Ashes
+}}
+'''{{PAGENAME}}''' is an [[Ashes|ash]] in {{SotE}}.
+
+==Description==  
+{{Description  
+ | EN_line1 = Ashen remains in which [[spirits]] yet dwell. Use to summon the spirits of two [[hornsent]] inquisitors.  
+ | EN_line2 = The [[inquisitor]] hags wield [[Golden Arcs|barbed candlesticks]]. One of the inquisitors casts a [[Spiral Incantations|tower hex]] to heal [[HP]], while the hex of the other boosts her own [[Attack Power|attack power]].  
+ | EN_line3 = Inquisitions often perplexed the minds of the uninitiated, and so seniority was viewed as an asset.  
+ | JP_line1 = 霊魂の宿った遺灰<br/>角人の責問官の霊体を２体召喚する  
+ | JP_line2 = 逆棘の燭台を持つ、責問の老婆たちの霊体<br/>塔の呪術により、一方はＨＰを回復し<br/>もう一方は自身の攻撃力を高める  
+ | JP_line3 = 責問は、時に幼い心を迷わせる<br/>故にそれは、老いた者たちの役目だった  
+}}
+
+==Acquisition== 
+Found in a corpse at [[Enir-Ilim]], close to the [[Spiral Rise]] [[site of grace]].
+
+==See also==
+* [[Abyssal Woods]]
+* [[Large Inquisitor]]
+* [[Jori, Elder Inquisitor]]
+* [[Midra, Lord of Frenzied Flame]]
+
+{{Navbox Ashes}}
+[[Category:Ashes]]
+[[Category:Ashes-Shadow of the Erdtree]]
+[[ru:Прах инквизиторов]]

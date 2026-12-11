@@ -1,0 +1,54 @@
+{{Infobox_Item
+| title       = Golden Arcs
+| japanese    = 黄金の弧<br>(Ōgon no Ko)
+| image       = ER Icon Spell Golden Arcs.png
+| type        = Incantation
+| item_effect = Releases a procession of golden arcs with a swing of the arm
+| fp_cost     = 12
+| stamina_cost= 20
+| slots_used  = 1
+| int_req     = 0
+| fai_req     = 22
+| arc_req     = 0
+| buy_price   = 
+| obtained    = [[Moorth Ruins]]
+}}
+
+'''Golden Arcs''' is a [[Spells|spell]] in {{SotE}}. It's one of the [[Spiral Incantations]]. 
+
+==Description==
+{{Description
+|EN=Sorcery of the [[Inquisitor|inquisitors]] of the [[Enir-Ilim|tower]], wielded as an incantation of the spiral.
+
+A swing of the arm releases a procession of golden arcs. Charging enhances potency.
+
+The arcs resemble barbs, a known symbol of coercive questioning.
+
+|JP=[[Enir-Ilim|塔]]の[[Inquisitor|責門官たち]]の魔術<br>それを螺旋の祈祷として振るうもの
+
+腕を振り、黄金の弧を連続で放つ<br>タメ使用で強化される
+
+その弧は、責門の象徴たる逆棘の似姿である
+
+}}
+==Acquisition==
+'''Loot:''' [[Scadu Altus]]
+*Found in an already opened chest within the pit in [[Moorth Ruins]] in a shrine guarded by three [[Inquisitor]]s.
+
+==Effect==
+Send out 3 swift, small golden arcs with a sweep of the arm, each having [[Holy]] [[Attack Power]] equal to 80% of [[Incantation Scaling]] (equal to 240% of Incantation Scaling in total). 
+
+Charging the spell increases the Attack Power per arc to 95% of Incantation Scaling (285% of the same in total). 
+
+==Notes==
+* Costs 20 points of [[Stamina]] to cast. Charging increases the cost to 26 points. 
+* Deals 5 [[Stance]] damage per hit (15 in total). 
+* Attack Power is boosted by 20% per [[Spiraltree Seal]] held in an active hand (2 max).
+* Attack Power is boosted by 15% by the [[Godfrey Icon]] if charged.
+** Since charging the spell already increases Attack Power by 19%, wearing this talisman increases the Attack Power by a total of 37%. 
+* Since the Attack Power per arc is somewhat mediocre, the damage may be somewhat lower than expected. 
+* Surprisingly great Stance damage, especially if using the quicker uncharged casting. 
+
+==Trivia==
+* [[Game Version/1.13|Patch 1.13]]: Fixed a bug that caused the "Golden Arcs" Incantation to generate attacks slower when cast with the left hand.
+{{Navbox Spells}}

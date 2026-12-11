@@ -1,0 +1,28 @@
+{{Personaje
+|titulo       = 
+|japones      = 
+|imagen       = Tres Dedos.png
+|alias        = 
+|rol          = 
+|localizacion = [[Subsuelo de los marginados]]
+|estado       = 
+|parejas      = 
+|hijos        = 
+|parientes    = 
+|voz          = 
+}}
+Los '''Tres Dedos''' son una entidad misteriosa que actúa como vasallo de la llama frenética, el [[dioses exteriores|dios exterior]] del caos. Buscan imbuir a un anfitrión con la maldición de la llama frenética, para que pueda convertirse en el Señor de la Llama Frenética y destruir el mundo, devolviéndolo al estado primitivo de caos anterior a la llegada de la [[Voluntad Mayor]] a las [[Tierras Intermedias]].
+
+==Descripción==
+Como su nombre lo indica, los Tres Dedos son una entidad que aparece como una mano vagamente humanoide con tres miembros en forma de dedos, similar a los [[Dos Dedos]] de la [[Voluntad Mayor]]. Sin embargo, a diferencia de los primeros, los Tres Dedos parecen estar quemados y ardiendo lentamente, ya que encarnan la maldición de la llama frenética.
+
+==Localización==
+Se encuentran en la parte más profunda del [[Subsuelo de los marginados]], más allá de un camino oculto ubicado en la parte posterior de la '''Catedral de los Desamparados'''. En la '''Cámara de la llama frenética''' hay una puerta que solo puede abrirse si el jugador le quita toda la ropa a su personaje. Los Tres Dedos están detrás de la puerta, en una pequeña cámara.
+
+==Galería==
+<gallery widths="300" position="center" captionalign="center">
+Promocional 15.jpg|Imagen promocional
+</gallery>
+
+[[Categoría:Personajes]]
+[[Categoría:Trasfondo]]

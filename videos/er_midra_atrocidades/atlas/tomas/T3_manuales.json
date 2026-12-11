@@ -1,0 +1,450 @@
+{
+ "anclas": {
+  "m1": [
+   0.4684,
+   0.6406,
+   0.5
+  ],
+  "m2": [
+   0.5379,
+   0.6878,
+   0.5
+  ],
+  "m3": [
+   0.5126,
+   0.7245,
+   0.5
+  ],
+  "bal": [
+   0.5171,
+   0.7349,
+   1.4
+  ]
+ },
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   5.9,
+   8
+  ],
+  [
+   23.297,
+   8
+  ],
+  [
+   24.697,
+   15
+  ],
+  [
+   25.617,
+   15
+  ],
+  [
+   26.317,
+   8
+  ],
+  [
+   39.977,
+   9
+  ],
+  [
+   44.043,
+   9
+  ]
+ ],
+ "estrella": [
+  "«abre esos manuales para ver qué frasco desbloquea. Nadie lee el párrafo de arriba» → los tres manuales flotan sobre su sitio real y se abren: el frasco sale brillando y el párrafo de arriba se enciende en oro, sin que nadie lo mire → principio 1 (lo que la voz describe, dibujado)",
+  "«un cuarto oscuro lleno de ratas» → un charco de oscuridad se abre sobre el manual 3 y lo llenan ratas de ojos rojos que corretean → principio 2",
+  "«las primeras llamas que fabricas… te la lanza a la cara» → una llama brota sobre cada manual, vuela al balcón real y sale disparada contra la cámara: fogonazo → principio 4"
+ ],
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 44.043,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/er_midra_atrocidades/atlas/papel/sombras_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "libros_md3",
+   "estrella": true,
+   "tam": 3.4,
+   "alto": 3.4,
+   "t1": 21.737,
+   "libros": [
+    {
+     "u": 0.4684,
+     "v": 0.6406,
+     "t": 1.15
+    },
+    {
+     "u": 0.5379,
+     "v": 0.6878,
+     "t": 1.37
+    },
+    {
+     "u": 0.5126,
+     "v": 0.7245,
+     "t": 1.59
+    }
+   ],
+   "frasco": 3.13,
+   "sale": [
+    [
+     5.8,
+     0
+    ],
+    [
+     6.25,
+     1
+    ],
+    [
+     7.68,
+     1
+    ],
+    [
+     8.08,
+     0
+    ]
+   ],
+   "cae": 7.96,
+   "op": [
+    [
+     1.1,
+     0
+    ],
+    [
+     1.15,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "ratas_md3",
+   "estrella": true,
+   "u": 0.5126,
+   "v": 0.7245,
+   "radio": 2.0,
+   "n": 34,
+   "tam": 0.55,
+   "t0": 16.62,
+   "crece": 17.64,
+   "t1": 20.337
+  },
+  {
+   "tipo": "huellas",
+   "ruta": [
+    [
+     0.506,
+     0.716
+    ],
+    [
+     0.515,
+     0.706
+    ],
+    [
+     0.527,
+     0.697
+    ],
+    [
+     0.5379,
+     0.6878
+    ]
+   ],
+   "t0": 20.037,
+   "dur": 1.5,
+   "paso": 1.1,
+   "tam": 1.0,
+   "color": "#f3dfa6",
+   "op": [
+    [
+     19.987,
+     1
+    ],
+    [
+     21.837,
+     1
+    ],
+    [
+     23.297,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "huellas",
+   "ruta": [
+    [
+     0.506,
+     0.716
+    ],
+    [
+     0.497,
+     0.7
+    ],
+    [
+     0.486,
+     0.676
+    ],
+    [
+     0.476,
+     0.656
+    ],
+    [
+     0.4684,
+     0.6406
+    ]
+   ],
+   "t0": 20.287,
+   "dur": 1.6,
+   "paso": 1.1,
+   "tam": 1.0,
+   "color": "#f3dfa6",
+   "op": [
+    [
+     20.237,
+     1
+    ],
+    [
+     21.937,
+     1
+    ],
+    [
+     23.397,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "parpado_md3",
+   "cierra": [
+    [
+     23.197,
+     0
+    ],
+    [
+     24.597,
+     0.88
+    ],
+    [
+     25.517,
+     0.88
+    ],
+    [
+     26.167,
+     0
+    ]
+   ],
+   "t0": 23.197
+  },
+  {
+   "tipo": "llamas_md3",
+   "estrella": true,
+   "t0": 26.437,
+   "velas": [
+    [
+     0.5083,
+     0.7275
+    ],
+    [
+     0.51,
+     0.7241
+    ],
+    [
+     0.492,
+     0.7313
+    ],
+    [
+     0.5052,
+     0.7421
+    ],
+    [
+     0.5122,
+     0.7363
+    ],
+    [
+     0.5031,
+     0.7327
+    ],
+    [
+     0.5036,
+     0.7208
+    ],
+    [
+     0.516,
+     0.7233
+    ],
+    [
+     0.4882,
+     0.7242
+    ],
+    [
+     0.5126,
+     0.7245
+    ]
+   ],
+   "habitada": 26.537,
+   "de": [
+    [
+     0.4684,
+     0.6406
+    ],
+    [
+     0.5379,
+     0.6878
+    ],
+    [
+     0.5126,
+     0.7245
+    ]
+   ],
+   "balcon": [
+    0.5171,
+    0.7349
+   ],
+   "fabrica": 34.457,
+   "lanza": 42.167,
+   "vuelo": 0.9,
+   "fogonazo": 0.6
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.498,
+   "v": 0.684,
+   "dist": 46,
+   "incl": 55,
+   "giro": 0
+  },
+  {
+   "t": 1.9,
+   "u": 0.495,
+   "v": 0.684,
+   "dist": 40,
+   "incl": 54,
+   "giro": 0
+  },
+  {
+   "t": 5.9,
+   "u": 0.506,
+   "v": 0.697,
+   "dist": 36,
+   "incl": 52,
+   "giro": 3
+  },
+  {
+   "t": 8.16,
+   "u": 0.503,
+   "v": 0.69,
+   "dist": 46,
+   "incl": 58,
+   "giro": 0
+  },
+  {
+   "t": 9.17,
+   "u": 0.503,
+   "v": 0.69,
+   "dist": 46,
+   "incl": 58,
+   "giro": 0
+  },
+  {
+   "t": 14.28,
+   "u": 0.5,
+   "v": 0.694,
+   "dist": 44,
+   "incl": 58,
+   "giro": -3
+  },
+  {
+   "t": 15.12,
+   "u": 0.51,
+   "v": 0.718,
+   "dist": 26,
+   "incl": 60,
+   "giro": 5
+  },
+  {
+   "t": 18.24,
+   "u": 0.5126,
+   "v": 0.7245,
+   "dist": 15,
+   "incl": 64,
+   "giro": 8
+  },
+  {
+   "t": 20.337,
+   "u": 0.506,
+   "v": 0.698,
+   "dist": 34,
+   "incl": 58,
+   "giro": 2
+  },
+  {
+   "t": 24.397,
+   "u": 0.506,
+   "v": 0.704,
+   "dist": 30,
+   "incl": 58,
+   "giro": 0
+  },
+  {
+   "t": 26.537,
+   "u": 0.504,
+   "v": 0.728,
+   "dist": 21,
+   "incl": 57,
+   "giro": -6
+  },
+  {
+   "t": 27.71,
+   "u": 0.504,
+   "v": 0.728,
+   "dist": 20,
+   "incl": 57,
+   "giro": -6
+  },
+  {
+   "t": 32.89,
+   "u": 0.5,
+   "v": 0.696,
+   "dist": 44,
+   "incl": 55,
+   "giro": -2
+  },
+  {
+   "t": 36.737,
+   "u": 0.51,
+   "v": 0.722,
+   "dist": 28,
+   "incl": 55,
+   "giro": 3
+  },
+  {
+   "t": 39.977,
+   "u": 0.5171,
+   "v": 0.7349,
+   "dist": 16,
+   "incl": 48,
+   "giro": 8
+  },
+  {
+   "t": 44.043,
+   "u": 0.5171,
+   "v": 0.7349,
+   "dist": 14,
+   "incl": 47,
+   "giro": 9
+  }
+ ]
+}

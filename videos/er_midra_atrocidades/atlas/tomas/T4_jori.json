@@ -1,0 +1,259 @@
+{
+ "anclas": {
+  "cat": [
+   0.6052,
+   0.5936,
+   0.4
+  ],
+  "jor": [
+   0.6509,
+   0.6053,
+   0.6
+  ],
+  "mid": [
+   0.5122,
+   0.7363,
+   3.6
+  ]
+ },
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   3.46,
+   9
+  ],
+  [
+   7.22,
+   8
+  ],
+  [
+   26.254,
+   7
+  ],
+  [
+   29.584,
+   7
+  ]
+ ],
+ "estrella": [
+  "«hay que bajar a las Catacumbas de Luz Oscura» → el papel se abre en un pozo con escalera en espiral sobre su entrada real y una luz baja por ella → principio 1",
+  "«el bosque estaba prohibido, y él guardaba el paso. Lo matas» → una barrera de púas doradas brota en el paso y salta en pedazos al matarlo → principio 2",
+  "«un recuerdo sin usar… como Midra… lo dejaron fuera» → un recuerdo parpadea sobre Jori como archivo roto, un hilo lo une al de Midra y se deshace en ceniza → principio 4"
+ ],
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 29.584,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/er_midra_atrocidades/atlas/papel/sombras_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "descenso_md4",
+   "estrella": true,
+   "u": 0.6052,
+   "v": 0.5936,
+   "t0": 2.73,
+   "dur": 2.4,
+   "radio": 1.5,
+   "hondo": 7,
+   "t1": 7.82
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.6052,
+     0.5936
+    ],
+    [
+     0.618,
+     0.592
+    ],
+    [
+     0.632,
+     0.598
+    ],
+    [
+     0.643,
+     0.603
+    ],
+    [
+     0.6509,
+     0.6053
+    ]
+   ],
+   "t0": 6.05,
+   "dur": 1.4,
+   "color": "#bcd2ff",
+   "borde": "#2a1e10",
+   "ancho": 0.4,
+   "guion": 1.6,
+   "hueco": 0.7,
+   "punta": true,
+   "puntaColor": "rgba(255,235,180,1)",
+   "puntaColor2": "rgba(255,200,90,0)"
+  },
+  {
+   "tipo": "sello_md4",
+   "estrella": true,
+   "de": [
+    0.636,
+    0.613
+   ],
+   "a": [
+    0.665,
+    0.616
+   ],
+   "curva": 0.3,
+   "n": 13,
+   "alto": 2.6,
+   "t0": 10.6,
+   "dur": 1.1,
+   "rompe": 14.29
+  },
+  {
+   "tipo": "recuerdo_md4",
+   "estrella": true,
+   "tam": 3.0,
+   "alto": 3.2,
+   "orbes": [
+    {
+     "u": 0.6509,
+     "v": 0.6053,
+     "t": 19.854
+    },
+    {
+     "u": 0.5122,
+     "v": 0.7363,
+     "t": 25.214
+    }
+   ],
+   "glitch": [
+    20.874,
+    25.214
+   ],
+   "enlaza": 26.554,
+   "apaga": 28.114,
+   "sale": [
+    [
+     25.164,
+     0
+    ],
+    [
+     25.314,
+     1
+    ]
+   ],
+   "op": [
+    [
+     19.804,
+     0
+    ],
+    [
+     19.854,
+     1
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.59,
+   "v": 0.64,
+   "dist": 52,
+   "incl": 55,
+   "giro": 0
+  },
+  {
+   "t": 2.68,
+   "u": 0.6,
+   "v": 0.606,
+   "dist": 36,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 3.86,
+   "u": 0.6052,
+   "v": 0.5976,
+   "dist": 20,
+   "incl": 64,
+   "giro": -6
+  },
+  {
+   "t": 6.5,
+   "u": 0.628,
+   "v": 0.6,
+   "dist": 20,
+   "incl": 61,
+   "giro": 0
+  },
+  {
+   "t": 7.52,
+   "u": 0.6629,
+   "v": 0.6093,
+   "dist": 20,
+   "incl": 58,
+   "giro": 6
+  },
+  {
+   "t": 10.7,
+   "u": 0.65,
+   "v": 0.612,
+   "dist": 23,
+   "incl": 56,
+   "giro": 4
+  },
+  {
+   "t": 14.856,
+   "u": 0.65,
+   "v": 0.612,
+   "dist": 25,
+   "incl": 58,
+   "giro": 6
+  },
+  {
+   "t": 18.436,
+   "u": 0.6509,
+   "v": 0.6053,
+   "dist": 30,
+   "incl": 54,
+   "giro": -4
+  },
+  {
+   "t": 25.314,
+   "u": 0.585,
+   "v": 0.67,
+   "dist": 62,
+   "incl": 58,
+   "giro": -8
+  },
+  {
+   "t": 28.314,
+   "u": 0.6,
+   "v": 0.655,
+   "dist": 64,
+   "incl": 58,
+   "giro": -6
+  },
+  {
+   "t": 29.584,
+   "u": 0.612,
+   "v": 0.64,
+   "dist": 58,
+   "incl": 58,
+   "giro": -5
+  }
+ ]
+}

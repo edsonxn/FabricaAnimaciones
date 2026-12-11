@@ -1,0 +1,48 @@
+{{Jefe
+|titulo       = 
+|japones      = 
+|imagen       = {{PAGENAME}}.png
+|alias        = 
+|rol          = 
+|raza         = 
+|localizacion = [[Bosque del abismo]]
+|estado       = 
+|padres       = 
+|parejas      = 
+|hijos        = 
+|hermanos     = 
+|parientes    = 
+|voz          = 
+|tipo         = GRAN ENEMIGO
+|ps           = 30.506
+|runas        = 260.000
+|suelta       = [[Lanza bastón con pinchos]]
+}}
+'''{{PAGENAME}}''' es un jefe opcional en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''.
+
+==Información del jefe==
+===Localización===
+Se encuentra al inicio del [[Bosque del abismo]], tras salir de las [[Catacumbas de Luz Oscura]].
+
+===Resistencias===
+{{Resistencias2
+|posición = 80
+|veneno = 320
+|putrefacción roja = 320
+|hemorragia = 320
+|congelación = 320
+|sueño = 180
+|locura = ∞
+|necroplaga = ∞
+|-
+|estándar = 10
+|golpe = 10
+|tajo = -20
+|perforación = 0
+|magia = 10
+|fuego = -20
+|rayo = 10
+|sagrado = 10
+}}
+
+[[Categoría:Jefes (SotE)]]

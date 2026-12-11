@@ -1,0 +1,130 @@
+{{Infobox Enemy
+ | title                  = Aging Untouchable
+ | aka                    = Aged One
+ | label                  = 
+ | label2                 = 
+ | image                  = Shadow of the Erdtree promotional screenshot 5.jpg
+ | image2                 = 
+ | caption                = 
+ | caption2               = 
+ | location               = [[Abyssal Woods]]
+ | hp                     = 4,400
+ | runes                  = 4,449
+ | drops                  = [[Swollen Grape]]
+ | poise                  = 65
+ | defense                = 
+ | damage_negation        = ----
+ | negation_standard      = -20
+ | negation_strike        = -20
+ | negation_slash         = -20
+ | negation_pierce        = -20
+ | negation_magic         = 40
+ | negation_fire          = 40
+ | negation_lightning     = 40
+ | negation_holy          = 40
+ | resistance             = ----
+ | resistance_poison      = 319
+ | resistance_scarlet_rot = 319
+ | resistance_blood_loss  = 439
+ | resistance_frostbite   = 439
+ | resistance_sleep       = immune
+ | resistance_madness     = immune
+ | resistance_death       = immune
+ | alluring               = 
+ | beastlure              = 
+ | bewitching             = 
+ | darkness               = 
+}}
+{{quote
+ | citation = Torn Diary Page
+ | speaker  =
+ | text     = I touched him, but only once. When he thrust his staff in my face, I brushed it aside. It was then that I touched him. The aging untouchable.
+}}
+
+'''{{PAGENAME}}s''' are [[enemies]] in {{ER}}.
+
+==Overview==
+<!-- Description of the enemy's appearance and lore. -->
+
+==Locations==
+{{Enemy table|start}}
+{{Enemy table|row
+| zone  = [[Abyssal Woods]]
+| hp    = 4,400
+| runes = 4,449
+}}
+{{Enemy table|end}}
+
+==Drops==
+{{Drops table|start}}
+{{Drops table|row
+| name      = [[Aged One's Exultation]]
+| drop rate = 100
+| quantity  = 1
+| notes     = Specific one
+}}
+{{Drops table|row
+| name      = [[Swollen Grape]]
+| drop rate = 100
+| quantity  = 1
+| notes     =
+}}
+{{Drops table|end}}
+
+==Moveset==
+{| class="article-table mw-collapsible" style="min-width:50%;"
+! colspan="2" | Moveset
+
+|-
+| Blink
+| Teleports to its target in a puff of smoke
+
+|-
+| Stun
+| Strikes with its stick. This attack can be parried
+
+|-
+| Grab
+| Its head swells in size, inflicting [[Madness]] [[Status Effects|ailment]] buildup
+
+|-
+| Gaze
+| Passively inflicts Madness buildup to targets it can see
+
+|}
+
+==Notes==
+* Aging Untouchables are only vulnerable to [[Parry]].
+* They do not respawn once defeated.
+
+==Trivia==
+* Internal name: '''Houzuki''' (ID: 5280)
+* This enemy first appeared as the [[w:c:bloodborne:Winter Lantern|Winter Lantern]] in [[w:c:bloodborne:Bloodborne|''Bloodborne'']].
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Render Aging Untouchable.png|Aging Untouchable render
+ER Icon Talisman Aged One's Exultation.png|[[Aged One's Exultation]]
+ER Icon Crafting Material Swollen Grape.png|[[Swollen Grape]]
+ER Icon Crafting Material Winter-Lantern Fly.png|[[Winter-Lantern Fly]]
+</gallery>
+
+==See Also==
+* [[Inquisitor]]
+* [[Lamenter]]
+* [[Nomad]]
+* [[Nomadic Merchants|Nomadic Merchant]]
+* [[Sage Midra]]
+* [[Three Fingers]]
+
+===External Links===
+* Elden Ring Sound Design - Aging Untouchable ([https://youtu.be/P51NXJPhSOk YouTube])
+
+==References==
+{{reflist}}
+{{Navbox Enemies}}
+
+[[Category:Enemies]]
+[[Category:Frenzied Flame]]
+{{stub|}}
+{{missing data|}}

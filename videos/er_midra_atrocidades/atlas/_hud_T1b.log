@@ -1,0 +1,57 @@
+  espero GPU: python  -X utf8 fab.py fo_nv_enemigos seleccionar
+  espero GPU: turno de huanusco_diorama (llegó 14:15, antes que este)
+  espero GPU: turno de wow_raros_20_50 (llegó 14:34, antes que este)
+  espero GPU: python  fab.py wow_raros_20_50 video --rehacer 21-36
+  espero GPU: turno de wow_raros_20_50 (llegó 14:34, antes que este)
+  espero GPU: python  fab.py wow_raros_20_50 final
+  espero GPU: turno de wow_raros_20_50 (llegó 14:34, antes que este)
+  espero GPU: python  fab.py wow_raros_20_50 verificar
+  espero GPU: turno de fo_nv_enemigos (llegó 14:39, antes que este)
+  espero GPU: python  -X utf8 nucleo/idioma_voz.py fo_nv_enemigos
+  espero GPU: turno de huanusco_diorama (llegó 14:15, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 fab.py fo_nv_enemigos voz --solo p13_2 p3_1 p7_5
+  espero GPU: turno de huanusco_diorama (llegó 14:15, antes que este)
+  espero GPU: turno de mx_sin_efectivo (llegó 14:54, antes que este)
+  espero GPU: python  fab.py mx_sin_efectivo seleccionar
+  espero GPU: turno de mx_sin_efectivo (llegó 14:54, antes que este)
+  espero GPU: python  nucleo/idioma_voz.py mx_sin_efectivo
+  espero GPU: turno de asteroides_tocados (llegó 14:58, antes que este)
+  espero GPU: python  fab.py asteroides_tocados final
+  espero GPU: turno de fo_nv_enemigos (llegó 15:00, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_nv_enemigos/atlas/tomas/T1_gancho.json videos/fo_nv_enemigos/atlas/_prueba --cuadros 3.42 9.63 10
+  espero GPU: turno de fo_nv_enemigos (llegó 15:00, antes que este)
+  espero GPU: turno de mpm_ferrero (llegó 15:03, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_gancho.json videos/mpm_ferrero/atlas/_cuadros2/gancho --cuadros 1.2 3.2
+  espero GPU: turno de mpm_ferrero (llegó 15:03, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_alba.json videos/mpm_ferrero/atlas/_cuadros2/alba --cuadros 3.0 4.5 7.2 9
+  espero GPU: turno de mpm_ferrero (llegó 15:03, antes que este)
+  espero GPU: turno de mpm_ferrero (llegó 15:06, antes que este)
+  espero GPU: turno de asteroides_tocados (llegó 15:09, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/A_gancho.json videos/asteroides_tocados/atlas/tomas/A_gancho.mp4
+  espero GPU: turno de asteroides_tocados (llegó 15:09, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/C_ryugu.json videos/asteroides_tocados/atlas/tomas/C_ryugu.mp4
+  espero GPU: turno de asteroides_tocados (llegó 15:09, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/B_eros.json videos/asteroides_tocados/atlas/tomas/B_eros.mp4
+>> 18:45:33 python videos/er_midra_atrocidades/atlas/hud.py T1_casa
+T1_casa: 1342 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T1_casa.mp4
+  espero GPU: python  fab.py duet_explica seleccionar
+>> 18:49:44 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T2_ancianos.json videos/er_midra_atrocidades/atlas/_cuadros/T2 --cuadros 0.8 3.5 5.0 11.5 13.0 15.5 16.8 18.8 20.0 27.0 30.5 33.5 35.5 36.8
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_00.80.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_03.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_05.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_11.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_13.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_15.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_16.80.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_18.80.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_20.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_27.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_30.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_33.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_35.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T2\a3d_T2_ancianos_36.80.jpg
+LISTO 18:49:48

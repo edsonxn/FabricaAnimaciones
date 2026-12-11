@@ -1,0 +1,66 @@
+{{Infobox_Location|title=
+|image= Frenzy Vil.png
+|image1=Frenzy Vil 2.png
+|type=|region=[[Liurnia of the Lakes]]|location=|appearances=}}
+
+{{Quote 
+|citation=[[Note: Frenzied Flame Village]]
+|text=South of the Grand Lift of Dectus lies the Frenzied Flame Village, inhabited by the sick. Stay well away.
+}}
+
+'''Frenzied Flame Village''' is a [[Locations|location]] in {{ER}}.
+==Overview==
+A settlement in the north-eastern region of Liurnia. The village is beset by the Flame of Frenzy, which corrupts the villagers and Raya Lucaria soldiers alike.
+
+==Sites of Grace==
+<tabber>
+
+|-|
+Frenzied Flame Village Outskirts =
+{{Infobox Location
+|title =  Frenzied Flame Village Outskirts
+|image = Frenzied Flame Village Outskirts.png
+}}
+
+Found behind a rock past the [[Frenzy-Flaming Tower]]. The rock will cover you from madness. Follow the path to discover the [[Converted Fringe Tower]].
+
+
+</tabber>
+
+==Enemies==
+*[[Frenzied Commoner]]
+*[[Raya Lucaria Soldier]]
+*[[Miranda Blossom#Frenzied|Frenzied Miranda Blossom]]
+
+==Notable Loot==
+*[[Stonesword Key]]
+*[[Frenzied's Cookbook 1]]
+*[[Shabriri's Woe]]
+*[[Note: The Lord of Frenzied Flame]]
+==Crafting Materials==
+*[[Arteria Leaf]]
+*[[Crystal Bud]]
+*[[Erdleaf Flower]]
+*[[Eye of Yelough]]
+*[[Mushroom]]
+*[[Smoldering Butterfly]]
+*[[Yellow Ember]]
+
+==Gallery==
+<gallery position=center spacing=small>
+Frenzy Vil 3.png|Frenzied Flame Village
+</gallery>
+
+==See also==
+* [[Abyssal Woods]]
+* [[Ailing Village]]
+* [[Frenzied Flame Proscription]]
+* [[Midra's Manse]]
+
+==References==
+{{reflist|2}}
+{{Navbox Locations}}
+[[Category:Locations]]
+[[Category:Villages]]
+
+[[ru:Деревня Яростного Пламени]]

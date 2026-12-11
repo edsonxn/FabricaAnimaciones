@@ -1,0 +1,38 @@
+{{Infobox_Item
+| title       = Unendurable Frenzy
+| japanese    = 堪えきれぬ狂い火<br/>(Taekirenu Kurui Hi)
+| image       = ER Icon Spell Unendurable Frenzy.png
+| type        = Incantation
+| sub_type    = frenzy
+| item_effect = Emits violent burst of yellow [[Frenzied Flame|flame of frenzy]] from eyes
+| fp_cost     = 42
+| hp_cost     = 
+| slots_used  = 1
+| int_req     = 0
+| fai_req     = 31
+| arc_req     = 0
+| buy_price   = 
+| obtained    = [[Yelough Anix Ruins]]
+| max_held    = 99
+| max_stored  = 600
+}}
+'''Unendurable Frenzy''' is an [[incantation]] [[Spells|spell]] in {{ER}}. It is one of the [[Three Fingers Incantations]].
+
+==Description==
+{{Description
+| EN_line1 = Incantation originating from the maddening [[Three Fingers]].
+| EN_line2 = Causes the yellow [[Frenzied Flame|flame of frenzy]] to violently burst forth from the caster's eyes. Hold to continue channeling the flame. This incantation can be used while in motion.
+| EN_line3 = It is the [[Madness|maddening]] pain and unstoppable tears of those afflicted with the flame of frenzy brought into being.
+| JP_line1 = 狂える[[Three Fingers|三本指]]に由来する祈祷
+| JP_line2 = その瞳から、黄色い[[Frenzied Flame|狂い火]]を激しく迸らせる<br>長押している間、その迸りは続き<br>足を止めずに使用できる
+| JP_line3 = それは、狂い火で瞳が爛れた病み人たちの<br>堪えきれぬ落涙であり、狂的な痛みを伴う
+}}
+
+== Acquisition ==
+'''Loot:''' [[Consecrated Snowfield]]
+* Unendurable Frenzy is found in a treasure chest in the cellar of [[Yelough Anix Ruins]]. The cellar is located in a small, westernmost building in the southern clusters of the ruins, the ones closest to the [[Yelough Anix Tunnel]].
+
+==Notes==
+* Unendurable Frenzy is used by Frenzied [[Trolls]].
+{{Navbox Spells}}
+[[ru:Невыносимое безумие]]

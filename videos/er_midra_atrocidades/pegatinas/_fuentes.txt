@@ -1,0 +1,25 @@
+midra	copia de videos/er_marika_atrocidades/pegatinas/midra.png
+bayle	copia de videos/er_rykard_atrocidades/pegatinas/bayle.png
+exaltacion_anciano	https://static.wikia.nocookie.net/eldenring/images/7/7d/ER_Icon_Talisman_Aged_One%27s_Exultation.png/revision/latest?cb=20240624171317
+uva_hinchada	https://static.wikia.nocookie.net/eldenring/images/5/53/ER_Icon_Crafting_Material_Swollen_Grape.png/revision/latest?cb=20240624170355
+pagina_diario	https://static.wikia.nocookie.net/eldenring/images/9/93/ER_Icon_Info_Torn_Diary_Page.png/revision/latest?cb=20240804192530
+manual_artesano	https://static.wikia.nocookie.net/eldenring/images/d/dd/ER_Icon_Cookbook_Mad_Craftsman%27s_Cookbook.png/revision/latest?cb=20240804193459
+llama_emergente	https://static.wikia.nocookie.net/eldenring/images/3/31/ER_Icon_Tool_Surging_Frenzied_Flame.png/revision/latest?cb=20240624165753
+lanza_jori	https://static.wikia.nocookie.net/eldenring/images/8/8d/ER_Icon_Weapon_Barbed_Staff-Spear.png/revision/latest?cb=20240624172344
+arcos_dorados	https://static.wikia.nocookie.net/eldenring/images/7/7d/ER_Icon_Spell_Golden_Arcs.png/revision/latest?cb=20240804191853
+cuerno_dorado	https://static.wikia.nocookie.net/eldenring/images/d/d4/ER_Icon_Consumable_Golden_Horn_Tender.png/revision/latest?cb=20240825222520
+espadon_maldicion	https://static.wikia.nocookie.net/eldenring/images/c/c3/ER_Icon_Weapon_Greatsword_of_Damnation.png/revision/latest?cb=20240624170200
+mano_enloquecida	https://static.wikia.nocookie.net/eldenring/images/4/45/SE_Character_Face_Madding_Hand.png/revision/latest?cb=20251127054324
+antorcha_nanaya	https://static.wikia.nocookie.net/eldenring/images/5/52/ER_Icon_Weapon_Nanaya%27s_Torch.png/revision/latest?cb=20240624172358
+recuerdo_midra	https://static.wikia.nocookie.net/eldenring/images/7/7a/ER_Icon_Remembrance_of_the_Lord_of_Frenzied_Flame.png/revision/latest?cb=20240624165625
+llama_midra	https://static.wikia.nocookie.net/eldenring/images/2/2f/ER_Icon_Spell_Midra%27s_Flame_of_Frenzy.png/revision/latest?cb=20240804191854
+jori	https://static.wikia.nocookie.net/eldenring/images/6/69/ER_Boss_Jori%2C_Elder_Inquisitor.png/revision/latest?cb=20240812233203
+anciano_intocable	https://static.wikia.nocookie.net/eldenring/images/4/4d/Shadow_of_the_Erdtree_promotional_screenshot_5.jpg/revision/latest?cb=20240221190107
+nanaya	https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Character_Nanaya.png/revision/latest?cb=20240701160947
+enia	https://static.wikia.nocookie.net/eldenring/images/8/86/ER_NPC_Closeup_Enia.png/revision/latest?cb=20230712224635
+alma_varada	https://static.wikia.nocookie.net/eldenring/images/9/9c/Stranded_Soul_Dectus.png/revision/latest?cb=20230409111733
+rennala	https://static.wikia.nocookie.net/eldenring/images/f/f5/Queen_Rennala.webp/revision/latest?cb=20220228135516
+vyke	https://static.wikia.nocookie.net/eldenring/images/f/f5/Vyke_key_art.jpg/revision/latest?cb=20230409202755
+mano_enloquecida	https://static.wikia.nocookie.net/eldenring/images/4/43/ER_Icon_Weapon_Madding_Hand.png/revision/latest?cb=20240624172350
+exaltacion_anciano	https://static.wikia.nocookie.net/eldenring/images/7/7d/ER_Icon_Talisman_Aged_One%27s_Exultation.png/revision/latest?cb=20240624171317
+caras de la colección y lugares_capilla.png: copiadas de videos/er_lugares_pisaste (pegatinas/ y pantallas/capilla_espera.jpg)

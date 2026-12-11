@@ -1,0 +1,138 @@
+{{stub}}{{Infobox Location
+ | type           = Subregion
+ | title          = Abyssal Woods
+ | image          = SE Location Abyssal Woods.png
+ | image2         = 
+ | caption        = 
+ | caption2       = 
+ | ost            = ''Abyssal Woods''
+ | map fragment   = [[Map Abyss|Map: Abyss]]
+ | region         = [[Realm of Shadow]]
+ | legacy-dungeon = [[Midra's Manse]]
+ | connections    = [[Darklight Catacombs]]
+ | location       = 
+ | locations      = 
+ | graces         = 5
+ | boss           = [[Jori, Elder Inquisitor]]
+ | bosses         = 
+ | owner          = 
+}}
+{{for|the Greater Will's realm|Abyss}}
+{{Quote
+ |citation = Map Abyss
+ |text    = A thick forest sprawls at the depths of the ravine that is untouched even by sunlight. Known as the sanctum of Sage Midra, and is a region forbidden by the hornsent.
+}}
+
+The '''{{PAGENAME}}''' (奈落の森, ''[https://en.wikipedia.org/wiki/Naraka Naraku] no Mori'') is a [[subregion]] of the [[Realm of Shadow]] in {{SotE}}.
+
+==Overview==
+Below the rest of the Realm of Shadow, hidden under a sprawling canopy that blots out the light of the sky, a thick swampy woodland corrupted by [[Madness]]. The [[Inquisitor|Hornsent Inquisitor]]s stand guard against the horrors within, and the atmosphere is so harrowing that [[Torrent]] refuses to be summoned out of fear. [[Messages]] on the ground warn about beings lurking in the woods, creatures that cannot be touched and can kill one with a glance.
+
+The Abyssal Woods can only be accessed by navigating through [[Darklight Catacombs]] at the base of [[Recluses' River]] in [[Scadu Altus]].
+
+==Locations==
+===Dungeons===
+* [[Midra's Manse]]
+
+===Landmarks===
+* [[Abandoned Church]]
+<!--
+ER Abandoned Church.png|[[Abandoned Church]]|link=Abandoned Church
+-->
+===Sites of Grace===
+* {{grace}} [[Abyssal Woods (grace)|Abyssal Woods]]
+* {{grace}} [[Church Ruins]]
+* {{grace}} [[Divided Falls]]
+* {{grace}} [[Forsaken Graveyard]]
+* {{grace}} [[Woodland Trail]]
+
+==Encounters==
+===NPCs===
+* [[Madding Hand]]
+
+===Bosses===
+* [[Jori, Elder Inquisitor]]
+
+===Enemies===
+* [[Aging Untouchable]]
+* [[Goat|Frenzied Goat]]
+* [[Inquisitor|Frenzied Inquisitor]]
+* [[Rat|Frenzied Rat]]
+* [[Giant Rat|Giant Frenzied Rat]]
+
+==Notable loot==
+<div style="columns: 0px 2;">
+* [[Aged One's Exultation]]
+* [[Madding Hand (weapon)]]
+* [[Frenzyflame Perfume Bottle]]
+* [[Scadutree Fragment]] x3
+* [[Mad Craftsman's Cookbook 1|<nowiki>Mad Craftsman's Cookbook [1]</nowiki>]]
+* [[Mad Craftsman's Cookbook 2|<nowiki>Mad Craftsman's Cookbook [2]</nowiki>]]
+* [[Map Abyss|Map: Abyss]]
+</div>
+
+===Minor loot===
+<div style="columns: 0px 2;">
+* [[Clarifying Boluses]] x3
+* [[Ghost Glovewort 7|<nowiki>Ghost Glovewort [7]</nowiki>]]
+* [[Shadow Realm Rune 7|<nowiki>Shadow Realm Rune [7]</nowiki>]] x2
+* [[Smithing Stone 7|<nowiki>Smithing Stone [7]</nowiki>]]
+* [[Somber Smithing Stone 6|<nowiki>Somber Smithing Stone [6]</nowiki>]]
+* [[Somber Smithing Stone 7|<nowiki>Somber Smithing Stone [7]</nowiki>]]
+</div>
+
+===Harvestables===
+* [[Eye of Yelough]] x4
+* [[Winter-Lantern Fly]]
+
+==Notes==
+* There is a [[seal]]ed [[Spiritspring]] below and south of the [[Cathedral of Manus Metyr]].
+* This area features [[Ancient Bowers|ancient bowers]].
+
+==Gallery==
+<gallery position=center spacing=small>
+SE Location Abyssal Woods01.png|Abyssal Woods
+20240707221116_1.jpg|Abyssal Woods
+SE Location Abyssal Woods00.png|Abyssal Woods
+<!-- SE Location Abyssal Woods02.png|Abyssal Woods
+<!-- SE Location Abyssal Woods03.png|Abyssal Woods
+SE Location Abyssal Woods04.png|Abyssal Woods
+SE Location Abyssal Woods05.png|Abyssal Woods
+SE Location Abyssal Woods06.png|Abyssal Woods
+SE Location Abyssal Woods07.png|Abyssal Woods
+SE Location Abyssal Woods08.png|Abyssal Woods
+SE Location Abyssal Woods09.png|Abyssal Woods
+SE Location Abyssal Woods10.png|Abyssal Woods
+
+ER Enemy Hornsent Inquisitor02.png|Frenzied Inquisitors in the Abyssal Woods
+
+SE Location Forsaken Graveyard.png|Forsaken Graveyard
+SE Location Forsaken Graveyard01.png|Forsaken Graveyard
+SE Location Forsaken Graveyard02.png|Forsaken Graveyard
+SE Location Forsaken Graveyard03.png|Forsaken Graveyard
+
+SE Grace Forsaken Graveyard.png|Forsaken Graveyard grace
+SE Grace Forsaken Graveyard01.png|Forsaken Graveyard grace
+SE Grace Woodland Trail.png|Woodland Trail grace
+MENU Load 00024.png|[[Midra's Manse]] in Abyssal Woods [[loading screen]]
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon Map Abyss.png|[[Map Abyss|Map: Abyss]]
+</gallery>
+
+==See also==
+* [[Abandoned Ailing Village]]
+* [[Ancestral Woods]]
+* [[Consecrated Snowfield]]
+* [[Frenzied Flame Proscription]]
+* [[Frenzied Flame Village]]
+* [[Worshipper's Woods]]
+
+==References==
+{{reflist|2}}
+{{Navbox Locations|Realm of Shadow}}
+
+[[Category:Shadow of the Erdtree Locations]]
+[[Category:Subregions]]
+
+[[ru:Лес бездны]]

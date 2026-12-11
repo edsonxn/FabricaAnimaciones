@@ -1,0 +1,20 @@
+  espero GPU: turno de asteroides_tocados (llegó 14:15, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/A_gancho.json videos/asteroides_tocados/atlas/_cuadros/A --cuadros 0.
+  espero GPU: turno de asteroides_tocados (llegó 14:15, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/B_eros.json videos/asteroides_tocados/atlas/_cuadros/B --cuadros 1.0 
+  espero GPU: turno de asteroides_tocados (llegó 14:15, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/C_ryugu.json videos/asteroides_tocados/atlas/_cuadros/C --cuadros 0.5
+  espero GPU: turno de mpm_ferrero (llegó 14:15, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_gancho.json videos/mpm_ferrero/atlas/_cuadros/gancho --cuadros 0.3 1.2 2.
+  espero GPU: turno de mx_sin_efectivo (llegó 14:19, antes que este)
+  espero GPU: turno de wow_raros_20_50 (llegó 14:20, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/wow_raros_20_50/atlas/tomas/at_gancho.json videos/wow_raros_20_50/atlas/render/_3d/at_gancho.mp4
+  espero GPU: turno de wow_raros_20_50 (llegó 14:20, antes que este)
+>> 14:25:34 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T1_casa.json videos/er_midra_atrocidades/atlas/_cuadros/T1d --cuadros 35.5 37.5
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T1d\a3d_T1_casa_35.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1d\a3d_T1_casa_37.50.jpg
+LISTO 14:25:49

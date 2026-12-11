@@ -1,0 +1,40 @@
+{{DISPLAYTITLE:Mad Craftsman's Cookbook [3]}}
+{{Infobox Item
+ | title        = Mad Craftsman's Cookbook [3]
+ | image        = ER Icon Cookbook Mad Craftsman's Cookbook.png
+ | type         = Key Item
+ | sub_type     = Cookbook
+ | item_effect  = Expands [[crafting]] repertoire
+ | max_held     = 1
+ | required_for = [[Surging Frenzied Flame]]
+ | drop         = 
+ | loot         = 
+ | obtained     = [[Midra's Manse]]
+}}
+'''Mad Craftsman's Cookbook [3]''' is a [[Cookbooks|Cookbook]] in {{SotE}}.
+
+==Description==
+{{Description
+ | EN_line1 = A record of crafting techniques left by a [[Mad Craftsman|craftsman]] who served [[Midra]], master of the [[Midra's Manse|manse]], and [[Nanaya]], its lady. His eyes were burned by the [[Flame of Frenzy]].
+ | EN_line2 = Acquire the knowledge to [[crafting|craft]] the following:
+* [[Surging Frenzied Flame]]
+ | JP_line1 =
+}}
+
+==Acquisition==
+'''Location''': [[Midra's Manse]]
+* The Mad Craftsman's Cookbook [3] is located within Midra's Manse in the [[Abyssal Woods]].
+
+==Effects==
+Collecting Mad Craftsman's Cookbook [3] immediately unlocks the ability to [[crafting|craft]] the following [[items]]:
+* [[Surging Frenzied Flame]]
+
+==Notes==
+* The benefits of Mad Craftsman's Cookbook [3] will carry over into {{NG+}}.
+
+==Gallery==
+{{image needed|location}}
+<gallery>
+</gallery>
+
+{{Navbox Cookbooks}}

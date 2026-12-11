@@ -1,0 +1,624 @@
+{{Infobox empty
+| image = ER 1.00 Icon MENU Knowledge 00000.png
+}}
+
+{{cut}} '''Unused content''', including '''cut content''' and '''removed content''', refers to game files, quests, and other data not fully implemented in {{ER}} or {{SotE}}.
+
+==Overview==
+Unused content is typically discovered through hacking or datamining. It is often unfinished, deprecated, or removed for narrative or balance reasons. Some unused assets may be repurposed in future updates or games.
+
+All entries listed here are either inaccessible or no longer present in the game files.
+
+* '''Note''': Nameless items use <i>italicized</i> placeholder names, which are conjectural and unofficial.
+* '''Note''': Unused content is inaccessible through normal gameplay and may not be considered canonical.
+
+==Unused Characters==
+Several [[characters]], including [[NPCs]] and mentioned-only characters, were cut from the game.
+<div style="columns: 0px 2;">
+* {{cut}} [[Asimi, Eternal King]]
+* {{cut}} [[Asimi, Silver Tear]]
+* {{cut}} [[Bernahl's Finger Maiden]]
+* {{cut}} [[Crucible Knight Floh]]
+* {{cut}} [[Firefly]]
+* {{cut}} [[Gnarrl]]
+* {{cut}} [[Miranda]]
+* {{cut}} [[Puppet Master]]
+* {{cut}} [[Redeemer Guilbert]] – fights for vengeance on behalf of the weak. He was a [[Cooperators|cooperator]] and an [[invader]] in an earlier version of ''Elden Ring''. His storyline would have taken place in [[Limgrave]], [[Stormhill]], and [[Stormveil Castle]]; and intersected with [[Crucible Knight Ordovis]], [[Godrick the Grafted]], [[Starscourge Radahn]], [[Roundtable Knight Vyke]], [[Merchant Kalé]], and the [[Nomadic Merchants]]. Elements of his character were split amongst [[Bloody Finger Hunter Yura]], [[Witch-Hunter Jerren]], [[Hornsent (NPC)|Hornsent]], and [[Edgar the Revenger]].
+* {{cut}} [[Reeling Rico]] – an unused ''Elden Ring'' character with an ambitious unused questline involving dreams, alcohol, and [[St. Trina]]. This questline involved using [[St. Trina's Crystal Ball]] to harvest the [[Slumber Fog]] of various sleeping [[enemies]], which would be used to create [[Dreambrew]].<ref>Lance McDonald "Elden Ring Cut Content - Dream Collecting and Sleep Mist - Unseen NPC and Conversations" ([https://www.youtube.com/watch?v=2IT-DPhIxX8&ab_channel=LanceMcDonald YouTube]).</ref> Rico and the Dreambrew mechanic were likely removed when development on {{SotE}} began. It is presumed that elements of Rico's character were reworked into [[Thiollier]] and [[Thiollier's Concoction]].
+* {{cut}} [[Shanehaight]]
+</div>
+
+; Unused Names
+The following names do not display in-game:
+* [[Godwyn's Wet Nurse]] – the [[Finger Reader Crone]] at the [[Deeproot Depths]].
+* [[Keeper of Forbidden Lands]] – the Finger Reader Crone at the [[Grand Lift of Rold]].
+
+===Unused Questlines===
+Several [[characters]] had significant segments of their questline or dialogue cut from the game. For quest recreation videos, [[#Videos|jump to section]].
+<div style="columns: 0px 2;">
+* [[Finger Reader Crone]]
+* [[Gatekeeper Gostoc]]
+* [[Godfrey, First Elden Lord]]
+* [[Godrick the Grafted]]
+* [[Kenneth Haight]]
+* [[Malenia]]
+* [[Melina]]
+* [[Merchant Kalé]]
+* [[Miquella]]
+* [[Mohg, Lord of Blood]]
+* [[Morgott, the Omen King]]
+* [[Rennala, Queen of the Full Moon]]
+* [[Roundtable Knight Vyke]]
+* [[St. Trina]]
+* [[Wandering Noble]]
+* [[White Mask Varré]]
+</div>
+
+==Unused Enemies==
+* '''[[Burial Crow]]''': The crow was a special wildlife enemy that dropped the [[Burial Crow's Letter]], a key item that progressed [[Merchant Kalé]]'s cut "[[Great Caravan]]" questline.
+* '''[[Carrier Pigeon]]''': ??
+* '''[[Ancestral Follower Shaman|Rotten Ancestral Follower Shaman]]''': Followera afflicted with [[Scarlet Rot]]. These enemies were later added to the [[Rotted Woods]] in {{ERN}}.
+* '''[[Ancestral Follower Warrior|Rotten Ancestral Follower Warrior]]''': Followers afflicted with Scarlet Rot were present at the [[Grand Cloister]] in {{1.00}}, but were replaced with [[Kindred of Rot]]. These enemies were later added to the [[Rotted Woods]] in {{ERN}}.
+* '''c4610 [[Umibozu]]''': The only remnants of this enemy are its name and the materials associated with it, C[c4610]_Body, C[c4610]_Eye, C[c4610]_mouth, C[c4610]_seaweed, and C[c4610]_Tentacle; seemingly implying some sort of tentacled aquatic creature. Notably, the [[Basilisk]] enemy also uses seaweed as a material.
+
+==Unused Animations==
+* [[Astel]] has an unused animation where it descends from the sky and crashes into the ground, similar to [[Starscourge Radahn]]'s meteor attack, suggesting that an overworld encounter may have been planned during development.
+* [[Torrent]] has a few idle animations where he shakes his mane or grazes, as well as an unused kicking attack. 
+* The [[Two Fingers]] have several unused animations where they slam together, as well as a death animation.
+* [[Finger Reader Crone]]s and [[Finger Reader Enia]] have unused death animations.
+* Various enemies have unused attacks. Most notably, the [[Nomadic Merchants]] had music-based magic.
+
+==Unused Items==
+Unused content includes earlier iterations of existing icons and content that was ultimately removed. Some have proper names derived from game files, while others remain unnamed. Conversely, some content is present only in name or text form. Despite being unused, these objects still exist within the game files.{{verify}}
+
+The following table lists articles about items that were cut from the game:
+<dpl>
+category = Unused Content
+ordermethod=title
+uses = Template:Infobox Item
+include = {Infobox Item}:image, {Infobox Item}:image, {Infobox Item}:title, {Infobox Item}:item_effect
+format={| class="article-table mw-collapsible mw-collapsed" style="width:100%;"\n|+ colspan="3" | List of Articles about Cut Items\n|-\n! class="unsortable" width=10% | Icon !! width=25% | Name !! class="unsortable" width=50% | Effect ,,, \n|}
+secseparators =\n|-\n| align="center" | {{#if: , | [[File:,,|64x64px|link=%PAGE%]] | '' '' }} \n,| [[%PAGE%|,]] \n,| align="center" | , \n,| , \n,
+allowcachedresults = true
+</dpl>
+
+===[[Weapons]]===
+<div style="columns: 0px 3">
+* [[Abundance and Decay Twinblade]]
+* [[Abundance Twinblade]]
+* ''[[Blackflame Monk's Flameblade]]''
+* ''[[Blackflame Monk's Flamemace]]'' 
+* [[Blackflame Monk's Seal]]
+* [[Buckshot Crossbow]]
+* [[Burial Axe]]
+* [[Carian Troll Greatsword]]
+* [[Father Marika's Hammer]]
+* [[Heavy Erdtree Greatshield]]
+* [[Heavy Inseparable Sword]]
+* [[Heavy Sword of Milos]]
+* [[Heavy Varré's Bouquet]]
+* [[Heavy Watchdog's Crosier]]
+* [[Heretic's Hook]]
+* [[Holy Inferno Greatsword]]
+* [[Messmer Soldier's Heavy Axe]]
+* [[Occult Marika's Hammer]]
+* [[Sharktooth Curved Sword]]
+* [[Storm Arrow]]
+</div>
+<gallery position=center spacing=small widths=96>
+ER_Icon_weapon_10365.png|[[Abundance and Decay Twinblade]] <small>(released as [[Euporia]])</small>
+ER_Icon_weapon_10365.png|[[Abundance Twinblade]] <small>(released as [[Euporia]])</small>
+Blackflame Monk_s Seal - MENU_Knowledge_11245.png|11245 - [[Blackflame Monk's Seal]]
+Buckshot Crossbow -MENU_Knowledge_11127.png|11127 - [[Buckshot Crossbow]]
+Carian Troll Greatsword - MENU_Knowledge_10132.png|10132 - [[Carian Troll Greatsword]]
+ER_Icon_weapon_10923.png|10923 - ''[[Celebrant's Lantern]]'' (?)<ref>No official name. This weapon is a candle lantern carried by [[Dominula Dancer]]s who throw [[Fire Pot]]s and [[Oil Pot]]s.</ref>
+
+MENU Knowledge 12235.png|12235 - [[Heretic's Hook]] (?)
+ER_Icon_weapon_10725.png|10725 - [[Heretic's Hook]] (?)<ref>No official name. This weapon's design is similar to those wielded by the [[Godskin Apostles]]. It may be [[Heretic's Hook]].</ref>
+
+ER_Icon_weapon_Scavenger's_Curved_Sword_alt.png | [[Sharktooth Curved Sword]]
+
+ER_Icon_weapon_10050.png |10050 - [[Stone-Sheathed Sword]]
+ER_Icon_weapon_10055.png |10055 -  [[Sword of Light]]
+ER_Icon_weapon_10056.png |10056 -  [[Sword of Darkness]]
+</gallery>
+
+===[[Armor]]===
+<gallery position=center spacing=small widths=96>
+ER 1.00 Icon Armor Grass Hair Ornament.png|[[Grass Hair Ornament]]
+ER Icon Armor Deathbed Smalls.png|[[Deathbed Smalls]]
+
+ER Icon Armor Brave's Cord Circlet.png| [[Brave's Cord Circlet]]
+ER Icon Armor Brave's Leather Helm.png| [[Brave's Leather Helm]]
+ER Icon Armor Brave's Battlewear.png| [[Brave's Battlewear]]
+ER Icon Armor Brave's Battlewear (Altered).png| [[Brave's Battlewear (Altered)]]
+ER Icon Armor Brave's Bracer.png| [[Brave's Bracer]]
+ER Icon Armor Brave's Legwraps.png| [[Brave's Legwraps]]
+
+ER Icon Armor Millicent's Robe.png| [[Millicent's Robe]]
+ER Icon Armor Millicent's Tunic.png| [[Millicent's Tunic]]
+ER Icon Armor Millicent's Gloves.png| [[Millicent's Gloves]]
+ER Icon Armor Golden Prosthetic.png| [[Golden Prosthetic]]
+ER Icon Armor Millicent's Boots.png| [[Millicent's Boots]]
+
+ER Icon Armor Ragged Hat.png| [[Ragged Hat]]
+ER Icon Armor Ragged Hat (Altered).png| [[Ragged Hat (Altered)]]
+ER Icon Armor Ragged Armor.png| [[Ragged Armor]]
+ER Icon Armor Ragged Armor (Altered).png| [[Ragged Armor (Altered)]]
+ER Icon Armor Ragged Gloves.png| [[Ragged Gloves]]
+ER Icon Armor Ragged Loincloth.png| [[Ragged Loincloth]]
+
+ER Icon Armor 13580.png|13580 - ''[[Lordsworn Soldier Helmet]]'' (?)
+ER Icon Armor 13581.png|13581 - ''[[Lordsworn Soldier Surcoat]]'' (?)
+ER Icon Armor 13582.png|13582 - ''[[Lordsworn Soldier Gauntlets]]'' (?)
+ER Icon Armor 13583.png|13583 - ''[[Lordsworn Soldier Greaves]]'' (?)
+
+ER Icon Armor 13591.png|13591 - ''[[Mohgwyn Soldier Surcoat]]'' (?)
+
+ER Icon Armor 13630.png|13630 - ''[[Lordsworn Knight Helm]]'' (?)
+ER Icon Armor 13631.png|13631 - ''[[Lordsworn Knight Armor]]'' (?)
+ER Icon Armor 13641.png|13641 - ''[[Lordsworn Knight Armor (Altered)]]'' (?)
+ER Icon Armor 13632.png|13632 - ''[[Lordsworn Knight Gauntlets]]'' (?)
+ER Icon Armor 13633.png|13633 - ''[[Lordsworn Knight Greaves]]'' (?)
+</gallery>
+
+; '''[[Talismans]]'''
+<gallery position=center spacing=small widths=96>
+ER_Icon_Talisman_Entwining_Umbilical_Cord.png | [[Entwining Umbilical Cord]]
+</gallery>
+
+===[[Key Items]]===
+<gallery position=center spacing=small widths=96>
+ER Icon Key Item 3274.png | [[Asimi's Tear]]
+ER_Icon_Key_Item_3229.png | [[Asimi's Husk]]
+ER_Icon_Key_Item_3089.png | [[Burial Crow's Letter]]
+ER_Icon_Key_Item_3004.png | [[Haligtree Secret Medallion]]
+ER_Icon_Key_Item_Iji's_Confession.png | [[Iji's Confession]]
+ER_Icon_Key_Item_3065.png | [[Red Insignia]]
+ER_Icon_Key_Item_3005.png | 3005 - ''Red [[Academy Glintstone Key]]'' (?)
+ER_Icon_Key_Item_3011.png | 3011 - ''Golden Pot'' (?)
+ER_Icon_Key_Item_3051.png | 3051 - ''Malformed Finger'' (?)
+ER_Icon_Key_Item_3058.png | 3058 - ''[[Irina's Necklace]]''
+ER_Icon_Key_Item_3070.png | 3070 - ''Amber Potion'' (?)
+ER_Icon_Key_Item_3086.png | 3086 - ''Golden Braid Ring'' (?)
+ER_Icon_Key_Item_3099.png | 3099 - ''Beast Tablet'' (?)
+ER_Icon_Key_Item_3104.png | 3104 - ''Horn'' (?)
+ER_Icon_Key_Item_3147.png | 3147 - ''[[Bell Bearings|Bell Bearing]]''
+ER_Icon_Key_Item_3221.png | 3221 - ''Erdtree Amber'' (?)
+
+MENU Knowledge 03820.png|SOTE 3820 – ''Kindling'' (?)
+ER Icon Key Item Keep Wall Key.png|SOTE 3829 – [[Keep Wall Key]]
+</gallery>
+
+'''[[Spellbooks]]'''
+<gallery position=center spacing=small widths=96>
+ER Icon Book 00321.png | [[Erdtree Codex]]
+ER Icon Book 00320.png | [[Erdtree Prayerbook]]
+ER Icon Scroll 00314.png | [[Gelmirian Scroll]]
+ER Icon Book 00323.png | [[Golden Order Canon]]
+ER Icon Scroll 00312.png | [[Ranni's Scroll]]
+ER_Icon_Scroll_3091.png | [[Ranni's Scroll]] (Alternate glow)
+ER Icon Scroll 00313.png | [[Sellian Scroll]]
+</gallery>
+
+'''[[Cookbooks]]'''
+<gallery position=center spacing=small widths=96>
+ER_Icon_Book_00299.png | 299 - ''Nomadic Merchant's [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00300.png | 300 - ''Woodfolk [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00301.png | 301 - ''Heirloom [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00302.png | 302 - ''Poison Stone Miner's [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00303.png | 303 - ''Glintstone Miner's [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00304.png | 304 - ''Balance [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00305.png | 305 - ''Prattling Pate [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00306.png | 306 - ''Pefumer's [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00307.png | 307 - ''Patchwork [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00308.png | 308 - ''Green [[Cookbooks|Cookbook]]'' (?)
+ER_Icon_Book_00309.png | 309 - ''Jeweled [[Cookbooks|Cookbook]]'' (?)
+</gallery>
+
+===[[Spells]]===
+<gallery position=center spacing=small widths=96>
+ER_Icon_Spell_Unknown_1.png | [[Liturgy of Proper Death]]
+ER_Icon_Spell_06810.png | 6810 - Alternate [[Stone of Gurranq]]
+</gallery>
+
+===[[Info Items]]===
+<gallery position=center spacing=small widths=96>
+ER Icon Menu Short 03333.png | [[About Dense Fog of Sleep]]
+ER Icon Info About Multiplayer.png| [[About Multiplayer]]
+ER_Icon_Info_feather_blue.png | [[Note: Redeemers]]
+ER_Icon_Info_feather_orange.png |  Info item associated with [[Nomadic Merchants]]
+ER_Icon_Info_feather_green.png |  Info item associated with [[Nomadic Merchants]]
+ER_Icon_Info_feather_purple.png |  Info item associated with [[Nomadic Merchants]]
+</gallery>
+
+===[[Tools]]===
+<gallery position=center spacing=small widths=96>
+ER_Icon_Tool_Miranda's_Prayer.png | [[Miranda's Prayer]]
+ER_Icon_Tool_grease_drawstring_freezing.png | [[Drawstring Freezing Grease]]
+ER_Icon_Tool_grease_holy_water.png | [[Holy Water Grease]]
+ER-Fringefolk's Rune.png | [[Fringefolk's Rune]]
+ER Icon rune pauper's.png | [[Pauper's Rune]]
+ER_Icon_Tool_00012.png | 012 - ''Horn'' (?)
+ER_Icon_Tool_00088.png | 088 - ''Whetstone'' (?)
+ER_Icon_Tool_00089.png | 089 - ''Syrup'' (?)
+ER_Icon_Tool_00244.png | 244 - ''Bell'' (?)
+ER_Icon_Tool_00245.png | 245 - ''Erdtree Sap Necklace (empty)'' (?)
+ER_Icon_Tool_00246.png | 246 - ''Erdtree Sap Necklace'' (?)
+ER_Icon_Tool_00247.png | 247 - ''Erdtree Sap (top)'' (?)
+ER_Icon_Tool_00248.png | 248 - ''Erdtree Sap (bottom)'' (?)
+ER_Icon_Tool_00249.png | 249 - ''Haligtree Sap Necklace (empty)'' (?)
+ER_Icon_Tool_00250.png | 250 - ''Haligtree Sap Necklace'' (?)
+ER_Icon_Tool_00251.png | 251 - ''Haligtree Sap (center)'' (?)
+ER_Icon_Tool_00252.png | 252 - ''Haligtree Sap (right)'' (?)
+ER_Icon_Tool_00253.png | 253 - ''Haligtree Sap (left)'' (?)
+ER_Icon_Tool_00596.png | 596 - [[Deathsbane White Jerky]]
+ER_Icon_Tool_00609.png | 609 - [[Dreambrew]]
+ER_Icon_Tool_00610.png | 610 - [[Dreambrew]]
+ER_Icon_Tool_00620.png | 620 - [[Deathsbane Jerky]]
+
+ER Icon Tool Hefty Sacred Order Pot.png | SOTE 715 - ''[[Hefty Sacred Order Pot]]''
+ER Icon Tool Hefty Sleep Pot.png | SOTE 723 - ''[[Hefty Sleep Pot]]''
+MENU Knowledge 00738.png | SOTE 738 - ''[[Remembrance of the Elder Inquisitor]]''
+MENU Knowledge 00757.png | SOTE 757 - ''[[Midra's Visage]]'' (?)
+ER Icon Tool Roped Sleep Pot.png | SOTE 768 - ''[[Roped Sleep Pot]]''
+ER Icon Tool Rancor Pot (cut).png | SOTE 769 - ''[[Rancor Pot]]'' (variant)
+MENU Knowledge 00798.png | 798 - ''Erdtree Tear (blood)'' (?)
+MENU Knowledge 00793.png | 793 - ''Horn'' (?)
+</gallery>
+
+===[[Crafting Materials]]===
+<gallery position=center spacing=small widths=96>
+ER_Icon_material_00513.png | [[Hidden Plumage]]
+</gallery>
+
+===Others or Unspecified===
+<gallery position=center spacing=small widths=96>
+St. Trina s Crystal Ball - MENU Knowledge 00011.png | [[St. Trina's Crystal Ball]]
+Dream Mist - MENU Knowledge 01010.png | [[Dream Mist]]
+Lucent Baldachin s Blessing - MENU Knowledge 00448.png | [[Lucent Baldachin's Blessing]]
+MENU Knowledge 00802.png| SOTE 802 - ''Fragment'' (?)
+MENU Knowledge 01134.png| SOTE 1134 - ''Gas Stone?'' (?)
+</gallery>
+
+=== Unused Ashes of War Icons===
+; [[Ashes of War]] Icons 
+<gallery position=center spacing=small widths=96>
+MENU_Knowledge_08000.png
+MENU_Knowledge_08001.png
+MENU_Knowledge_08002.png
+MENU_Knowledge_08003.png
+MENU_Knowledge_08010.png
+MENU_Knowledge_08011.png
+MENU_Knowledge_08012.png
+MENU_Knowledge_08013.png
+MENU_Knowledge_08020.png
+MENU_Knowledge_08021.png
+MENU_Knowledge_08030.png|[[Ash of War: Storm Blade]]
+MENU_Knowledge_08031.png|[[Ash of War: Storm Assault]]
+MENU_Knowledge_08040.png|
+MENU_Knowledge_08041.png|
+MENU_Knowledge_08042.png|[[Ash of War: Spectral Lance]]
+MENU_Knowledge_08043.png|[[Ash of War: Prelate's Charge]]
+MENU_Knowledge_08050.png|
+MENU_Knowledge_08051.png|
+MENU_Knowledge_08052.png|[[Ash of War: Lightning Ram]]
+MENU_Knowledge_08060.png
+MENU_Knowledge_08061.png
+MENU_Knowledge_08062.png
+MENU_Knowledge_08070.png
+MENU_Knowledge_08071.png
+MENU_Knowledge_08080.png
+MENU_Knowledge_08081.png
+MENU_Knowledge_08082.png|[[Miquella's Ring of Light]]
+MENU_Knowledge_08090.png
+MENU_Knowledge_08091.png
+MENU_Knowledge_08100.png
+MENU_Knowledge_08101.png
+MENU_Knowledge_08110.png|[[Reduvia Blood Blade]]
+MENU_Knowledge_08120.png
+MENU_Knowledge_08121.png
+MENU_Knowledge_08130.png
+MENU_Knowledge_08131.png
+MENU_Knowledge_08140.png
+MENU_Knowledge_08141.png
+MENU_Knowledge_08150.png
+MENU_Knowledge_08160.png|[[Skill: Buckler Parry]]
+MENU_Knowledge_08170.png
+MENU_Knowledge_08180.png
+MENU_Knowledge_08190.png
+MENU_Knowledge_08200.png
+MENU_Knowledge_08201.png
+MENU_Knowledge_08202.png
+</gallery>
+
+=== Unused Dream Icons===
+Players would have collected the dreams of various [[enemies]] while they slept. The following are the item icons representing each enemy with [[sleep]] animations. (Note the Basilisk using its Dark Souls design).
+<div class="mw-collapsible mw-collapsed" style="width:100%;">
+'''Activated dreams:'''
+<div class="mw-collapsible-content">
+<gallery position=center spacing=small widths=96>
+MENU Knowledge 00358.png|[[Foot Soldier]]
+MENU_Knowledge_00359.png|[[Wolf]]
+MENU_Knowledge_00360.png|[[Omen]]
+MENU_Knowledge_00361.png|[[Exile Soldier]]
+MENU_Knowledge_00362.png|[[Banished Knight]]
+MENU_Knowledge_00363.png|[[Nomadic Merchant]]
+MENU_Knowledge_00364.png|[[Scaly Misbegotten]]
+MENU_Knowledge_00365.png|[[Commoner]]
+MENU_Knowledge_00366.png|[[Kaiden Sellsword]]
+MENU_Knowledge_00367.png|[[Giant Rat]]
+MENU_Knowledge_00368.png|[[Demi-Human]]
+MENU_Knowledge_00369.png|[[Fierce Demi-Human]]
+MENU_Knowledge_00370.png|[[Stray]]
+MENU_Knowledge_00371.png|[[Man-Bat]]
+MENU_Knowledge_00372.png|[[Stormhawk]]
+MENU_Knowledge_00373.png|[[Land Octopus]]
+MENU_Knowledge_00374.png|[[Elder Lion]]
+MENU_Knowledge_00375.png|[[Commoner]]
+MENU_Knowledge_00377.png|[[Pumpkin Head]]
+MENU_Knowledge_00378.png|[[Miner]]
+MENU_Knowledge_00379.png|[[Flying Dragon]]
+MENU_Knowledge_00380.png|[[Troll]]
+MENU_Knowledge_00381.png|[[Runebear]]
+
+MENU_Knowledge_03250.png|[[Gurranq, Beast Clergyman]]
+MENU_Knowledge_03258.png|[[Ranni the Witch]]
+MENU_Knowledge_03500.png|[[Crab]]
+MENU_Knowledge_03501.png|[[Miranda Blossom]]
+MENU_Knowledge_03502.png|[[Miranda Sprout]]
+MENU_Knowledge_03503.png|[[Eagle]]
+MENU_Knowledge_03504.png|[[Deer]]
+MENU_Knowledge_03505.png|[[Bear]]
+MENU_Knowledge_03506.png|[[Owl]]
+MENU_Knowledge_03507.png|[[Boar]]
+MENU_Knowledge_03508.png|[[Ram]]
+MENU_Knowledge_03509.png|[[Guillemot]]
+MENU_Knowledge_03510.png|[[Carrier Pigeon]]
+MENU_Knowledge_03511.png|[[Turtle]]
+MENU_Knowledge_03512.png|[[Springhare]]
+MENU_Knowledge_03513.png|[[Juvenile Scholar]]
+MENU_Knowledge_03514.png|[[Rot Larva]]
+MENU_Knowledge_03515.png|[[Dominula Dancer]]
+MENU_Knowledge_03516.png|[[Ancestral Follower Warrior]]
+MENU_Knowledge_03517.png|[[Misbegotten]]
+MENU_Knowledge_03518.png|[[Godskin Apostle]]
+MENU_Knowledge_03519.png|[[Godskin Noble]]
+MENU_Knowledge_03520.png|[[Oracle Envoy]]
+MENU_Knowledge_03521.png|[[Oracle Envoy|Large Oracle Envoy]]
+MENU_Knowledge_03522.png|[[Oracle Envoy|Giant Oracle Envoy]]
+MENU_Knowledge_03523.png|[[Erdtree Guardian]]
+MENU_Knowledge_03524.png|[[Putrid Corpse]]
+MENU_Knowledge_03525.png|[[Man-Serpent]]
+MENU_Knowledge_03526.png|[[Azula Beastman]]
+MENU_Knowledge_03527.png|[[Demi-Human Queen]]
+MENU_Knowledge_03528.png|[[Slug]]
+MENU_Knowledge_03529.png|[[Basilisk]]
+MENU_Knowledge_03530.png|[[Fingercreeper]]
+MENU_Knowledge_03531.png|[[Vulgar Militia]]
+MENU_Knowledge_03532.png|[[Starcaller]]
+MENU_Knowledge_03533.png|[[Guilty]]
+MENU_Knowledge_03534.png|[[Glintstone Miner]]
+MENU_Knowledge_03535.png|[[Giant Crayfish]]
+MENU_Knowledge_03536.png|[[Giant Dog]]
+MENU_Knowledge_03537.png|[[Giant Crow]]
+MENU_Knowledge_03538.png|[[Fallen Hawk Soldier]]
+</gallery>
+</div></div>
+
+<div class="mw-collapsible mw-collapsed" style="width:100%;">
+'''Deactivated dreams:'''
+<div class="mw-collapsible-content">
+<gallery position=center spacing=small widths=96>
+MENU_Knowledge_00650.png|[[Foot Soldier]]
+MENU_Knowledge_00651.png|[[Wolf]]
+MENU_Knowledge_00652.png|[[Omen]]
+MENU_Knowledge_00653.png|[[Exile Soldier]]
+MENU_Knowledge_00654.png|[[Banished Knight]]
+MENU_Knowledge_00655.png|[[Nomadic Merchant]]
+MENU_Knowledge_00656.png|[[Scaly Misbegotten]]
+MENU_Knowledge_00657.png|[[Commoner]]
+MENU_Knowledge_00658.png|[[Kaiden Sellsword]]
+MENU_Knowledge_00659.png|[[Giant Rat]]
+MENU_Knowledge_00660.png|[[Demi-Human]]
+MENU_Knowledge_00661.png|[[Fierce Demi-Human]]
+MENU_Knowledge_00662.png|[[Stray]]
+MENU_Knowledge_00663.png|[[Man-Bat]]
+MENU_Knowledge_00664.png|[[Stormhawk]]
+MENU_Knowledge_00665.png|[[Land Octopus]]
+MENU_Knowledge_00666.png|[[Elder Lion]]
+MENU_Knowledge_00667.png|[[Commoner]]
+
+MENU_Knowledge_00669.png|[[Pumpkin Head]]
+MENU_Knowledge_00670.png|[[Miner]]
+MENU_Knowledge_00671.png|[[Flying Dragon]]
+MENU_Knowledge_00672.png|[[Troll]]
+MENU_Knowledge_00673.png|[[Runebear]]
+
+MENU_Knowledge_03700.png|[[Crab]]
+MENU_Knowledge_03701.png|[[Miranda Blossom]]
+MENU_Knowledge_03702.png|[[Miranda Sprout]]
+MENU_Knowledge_03703.png|[[Eagle]]
+MENU_Knowledge_03704.png|[[Deer]]
+MENU_Knowledge_03705.png|[[Bear]]
+MENU_Knowledge_03706.png|[[Owl]]
+MENU_Knowledge_03707.png|[[Boar]]
+MENU_Knowledge_03708.png|[[Ram]]
+MENU_Knowledge_03709.png|[[Guillemot]]
+MENU_Knowledge_03710.png|[[Carrier Pigeon]]
+MENU_Knowledge_03711.png|[[Turtle]]
+MENU_Knowledge_03712.png|[[Springhare]]
+MENU_Knowledge_03713.png|[[Juvenile Scholar]]
+MENU_Knowledge_03714.png|[[Rot Larva]]
+MENU_Knowledge_03715.png|[[Dominula Dancer]]
+MENU_Knowledge_03716.png|[[Ancestral Follower Warrior]]
+MENU_Knowledge_03717.png|[[Misbegotten]]
+MENU_Knowledge_03718.png|[[Godskin Apostle]]
+MENU_Knowledge_03719.png|[[Godskin Noble]]
+MENU_Knowledge_03720.png|[[Oracle Envoy]]
+MENU_Knowledge_03721.png|[[Oracle Envoy|Large Oracle Envoy]]
+MENU_Knowledge_03722.png|[[Oracle Envoy|Giant Oracle Envoy]]
+MENU_Knowledge_03723.png|[[Erdtree Guardian]]
+MENU_Knowledge_03724.png|[[Putrid Corpse]]
+MENU_Knowledge_03725.png|[[Man-Serpent]]
+MENU_Knowledge_03726.png|[[Azula Beastman]]
+MENU_Knowledge_03727.png|[[Demi-Human Queen]]
+MENU_Knowledge_03728.png|[[Slug]]
+MENU_Knowledge_03729.png|[[Basilisk]]
+MENU_Knowledge_03730.png|[[Fingercreeper]]
+
+MENU_Knowledge_03732.png|[[Vulgar Militia]]
+MENU_Knowledge_03733.png|[[Glintstone Miner]]
+MENU_Knowledge_03734.png|[[Starcaller]]
+MENU_Knowledge_03735.png|[[Guilty]]
+MENU_Knowledge_03736.png|[[Giant Crayfish]]
+MENU_Knowledge_03737.png|[[Giant Dog]]
+MENU_Knowledge_03738.png|[[Giant Crow]]
+MENU_Knowledge_03739.png|[[Fallen Hawk Soldier]]
+</gallery>
+</div></div>
+
+==Version 1.00==
+{{main|Game Version/1.00}}
+[[Game Version/1.00|Version 1.00]] was markedly different from the final [[Game Versions|build]] of ''Elden Ring''. It is only accessible by installing and playing the disc version of the game without an internet connection.
+
+Numerous [[items]] featured different descriptions, several areas contained entirely different [[enemies]], and some character used alternate [[dialogue]] lines. Many [[unseen characters|unseen characters]] were removed from the game entirely, while others—such as the [[Gloam-Eyed Queen]]—were expanded upon in later updates. While much of this content supplements or clarifies the final version of the story, some elements contradict it. For this reason, aspects of Version 1.00 may no longer be considered canonical. For a comprehensive breakdown of these changes, see: Garrulous Goldmask, "[https://youtu.be/bNHZrJ5BIXE?si=zaDqsbJw41VLm7E0 All of the Cut Lore from Elden Ring's 1.00 Version]" (YouTube).
+
+Icons that appeared in the first public build but were altered or removed in subsequent updates are catalogued below:
+{{Transcludesection|article=Game Version/1.00|section=Icons|options=nointro}}
+
+== Closed Network Test ==
+{{main|Closed Network Test}}
+Icons that were present in the [[Elden Ring Closed Network Test|Closed Network Test]] but differ from those found in the final release of the game.
+
+; Spells
+<gallery position=center spacing=small widths=125>
+Oh, Flame! - MENU_Knowledge_06200_copy.png|[[Oh, Flame!]]
+Feast Upon Flame - MENU_Knowledge_06202_copy.png|[[Feast Upon Flame]]
+Rejection - MENU_Knowledge_06250_copy.png|[[Rejection]]
+Cure Poison - MENU_Knowledge_06057_copy.png|[[Cure Poison]]
+Heal - MENU_Knowledge_06301_copy.png|[[Heal]]
+Urgent Heal - MENU_Knowledge_06300_copy.png|[[Urgent Heal]]
+Litany of Proper Death - MENU_Knowledge_06256_copy.png|[[Litany of Proper Death]]
+The Flame of Frenzy - MENU_Knowledge_06095_copy.png|[[The Flame of Frenzy]]
+Beast Claw - MENU_Knowledge_06402_copy.png|[[Beast Claw]]
+Dragonfire - MENU_Knowledge_06080_copy.png|[[Dragonfire]]
+Greyoll_s Roar - MENU_Knowledge_06092_copy.png|[[Greyoll's Roar]]
+
+Briars of Sin - MENU_Knowledge_06046_copy.png|[[Briars of Sin (spell)|Briars of Sin]]
+Cannon of Haima - MENU_Knowledge_06017_copy.png|[[Cannon of Haima]]
+Carian Piercer - MENU_Knowledge_06052_copy.png|[[Carian Piercer]]
+Glintstone Arc - MENU_Knowledge_06014_copy.png|[[Glintstone Arc]]
+Glintstone Pebble - MENU_Knowledge_06000_copy.png|[[Glintstone Pebble]]
+Glintstone Stars - MENU_Knowledge_06010_copy.png|[[Glintstone Stars]]
+Magic Bubble - MENU_Knowledge_06607_copy.png|[[Magic Bubble]]
+Meteorite - MENU_Knowledge_06070_copy.png|[[Meteorite]]
+</gallery>
+
+; Equipment
+<gallery position=center spacing=small widths=125>
+Clawmark Seal - MENU_Knowledge_11244_copy.png|[[Clawmark Seal]]
+Finger Seal - MENU_Knowledge_11240_copy.png|[[Finger Seal]]
+</gallery>
+
+; Key items
+<gallery position=center spacing=small widths=125>
+MENU_Knowledge_51326_copy.png
+Mending Rune of Perfect Order - MENU_Knowledge_51339_copy.png|[[Mending Rune of Perfect Order]]
+Mending Rune of the Death-Prince - MENU_Knowledge_51340_copy.png|[[Mending Rune of the Death-Prince]]
+Mending Rune of the Fell Curse - MENU_Knowledge_51341_copy.png|[[Mending Rune of the Fell Curse]]
+Spirit Calling Bell - MENU_Knowledge_51312_copy.png|[[Spirit Calling Bell]]
+</gallery>
+
+; Tools
+<gallery position=center spacing=small widths=125>
+Finger Severer - MENU_Knowledge_00004_copy.png|[[Finger Severer]]
+Holy Water Pot - MENU_Knowledge_00032_copy.png|[[Holy Water Pot]]
+Sanctuary Stone - MENU_Knowledge_00091_copy.png|[[Sanctuary Stone]]
+Gravity Stone Chunk - MENU_Knowledge_00199_copy.png|[[Gravity Stone Chunk]]
+Scriptstone - MENU_Knowledge_00211_copy.png|[[Scriptstone]]
+MENU_Knowledge_00558_copy.png|[[Spectral Steed Whistle]]
+Phantom Bloody Finger - MENU_Knowledge_00634_copy.png|[[Phantom Bloody Finger]]
+
+Flask of Cerulean Tears - MENU_Knowledge_00020_copy.png|[[Flask of Cerulean Tears]]
+Flask of Cerulean Tears - MENU_Knowledge_00021_copy.png|[[Flask of Cerulean Tears]]
+Flask of Cerulean Tears - MENU_Knowledge_00022_copy.png|[[Flask of Cerulean Tears]]
+Flask of Crimson Tears - MENU_Knowledge_00016_copy.png|[[Flask of Crimson Tears]]
+Flask of Crimson Tears - MENU_Knowledge_00017_copy.png|[[Flask of Crimson Tears]]
+Flask of Crimson Tears - MENU_Knowledge_00018_copy.png|[[Flask of Crimson Tears]]
+Flask of Wondrous Physick - MENU_Knowledge_00024_copy.png|[[Flask of Wondrous Physick]]
+</gallery>
+
+; '''[[Skills]]'''
+<gallery position=center spacing=small widths=125>
+MENU_Knowledge_21042_copy.png|[[Godrick Knight]] emblem
+MENU_Knowledge_21014_copy.png
+MENU_Knowledge_21041_copy.png
+MENU_Knowledge_21028_copy.png
+MENU_Knowledge_21001_copy.png
+MENU_Knowledge_21033_copy.png
+MENU_Knowledge_21011_copy.png
+MENU_Knowledge_21054_copy.png|[[Unique Skill: Golden Retaliation]]
+
+MENU_Knowledge_21000_copy.png
+MENU_Knowledge_21017_copy.png
+MENU_Knowledge_21030_copy.png
+MENU_Knowledge_21045_copy.png|[[Ash of War: Kick]]
+MENU_Knowledge_21050_copy.png
+MENU_Knowledge_21055_copy.png
+MENU_Knowledge_21058_copy.png
+MENU_Knowledge_21062_copy.png|[[Ash of War: Giant Hunt]]<ref>The cut Giant Hunt icon featured the [[Serpent-Hunter]]</ref>
+</gallery>
+
+==Notes==
+* An early promotional image showed a [[Demi-Human Queen]] casting a blue version of [[Malenia]]'s [[Cleanrot]] [[Spell Sigils|spell sigil]] that was not included in the final build of the game.
+
+==Videos==
+This section features videos showcasing cut content, such as questlines removed from early versions of the game and later restored by content creators. Some material is visually or sequentially recreated using best approximations for illustrative purposes.
+
+<gallery position="center" spacing="small" widths="125">
+Asimi Questline Restored
+Bernahl’s Finger Maiden
+Big Heads in Elden Ring Restored in Game
+Can you make up the lyrics? -eldenring
+Dream Collecting and Sleep Mist
+Elden Ring - It barely still exists
+Elden Ring Archeology Series - Old Spirit Summon System
+Elden Ring Unused Aurora
+Finger Reader Crone Dragon Communion cut dialogue -eldenring
+Godfrey Cut Dialogue
+Godfrey Cut Dialogue -eldenring -shorts
+Goldmask Cut Dialogue - Elden Ring
+Guilbert and The Redeemers Cut Content
+Gurranq Cut Dialogue
+How Big are the Big Heads
+Melina and Torrent Alternate Cutscene Restored
+Merchant Kalé Full Questline Restored
+Mohg Cut Dialogue
+Morgott alternate cutscene -eldenring
+New Unused Maps in Elden Ring - Cut Content
+Radahn of the Scrawny Horse Cut Content -eldenring
+Radahn The Slayer of Giants and the secret of Nokron -eldenring -lore
+Rennala cut Spirit Summon Mechanic -eldenring
+Rune of Death Cutscene Unused Take - Elden Ring
+Sellen Dispel Curse Cut Dialogue - -eldenring -lore
+Shadow of the Erdtree Unused DLC Forge Map
+St Trina Frenzy Flame Dream Cut Questline
+St. Trina 4th Cutscene - Shadow of the Erdtree DLC-2
+The Mystery of the Missing Charred Minor Erdtree -eldenring
+Varré's cut questline - Roundtable Hold Summons
+Wild Horses in Elden Ring
+</gallery>
+
+==See also==
+* [[Game Versions]]
+* [[NPC Teams]]
+* [[Patch Notes]]
+
+==References==
+{{reflist}}
+
+{{missing data|several missing items. need to specify which items were deleted and when.}}
+[[Category:Unused Content| ]]
+
+[[ru:Вырезанный контент]]

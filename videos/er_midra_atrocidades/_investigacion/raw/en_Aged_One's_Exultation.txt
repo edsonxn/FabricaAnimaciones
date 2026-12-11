@@ -1,0 +1,41 @@
+{{Infobox_Item
+| title       = Aged One's Exultation
+| image       = ER Icon Talisman Aged One's Exultation.png
+| type        = Talisman
+| item_effect = Raises attack power when madness is triggered in the vicinity
+| weight      = 0.9
+| sell_price  = 500
+}}
+'''Aged One's Exultation''' is a [[talisman]] in {{SotE}}.
+
+==Description==
+{{Description
+| EN_line1 = A talisman depicting the exultation of the [[Aging Untouchable|aging untouchable]], whose head resembles a sprig of ripe [[Shabriri Grape|grapes]].
+| EN_line2 = Raises [[attack power]] when [[madness]] is triggered in the vicinity.
+| EN_line3 = "Gift your madness to our [[Lord of Frenzied Flame|Lord]]. Bless our brethren with grapes. Take care that they fully ripen."
+}}
+
+==Acquisition==
+* Aged One's Exultation is dropped by the [[Aging Untouchable]] found nearest to the [[Abandoned Church]] in the [[Abyssal Woods]]. The Aging Untouchable is only vulnerable after it has been parried.<ref>[[Torn Diary Page]]</ref>
+
+==Notes==
+* Aged One's Exultation increases attack power by +20% for 30 seconds when madness is triggered near the player.
+** This buff may be stacked with [[Black Dumpling]] and [[Madding Hand]] for a total of +41.9% attack power.
+** This buff is reduced to +12% in PvP.
+* It is highly effective against [[enemies]] that induce [[Madness]].
+* Pairs well with builds utilizing frenzy-inducing abilities or [[spells]].
+* The buff persists after removing the talisman.
+
+==See also==
+* [[Clarifying Horn Charm +2]]
+* [[Frenzied Flame Seal]]
+* [[Kindred of Rot's Exultation]]
+* [[Lord of Blood's Exultation]]
+* [[Shabriri's Woe]]
+
+{{Navbox Talismans}}
+
+==References==
+{{reflist}}
+
+[[Category:Shadow of the Erdtree Talismans]]

@@ -1,0 +1,37 @@
+{{Infobox Item
+|image=ER Icon Consumable Frenzied Flame Pot.png
+| japanese = 狂い火壺<br>(Kurui Hitsubo)
+|item_effect=
+|type=Tool
+|sub_type=pot
+|max_stored=
+| str_scale = 
+| dex_scale = 
+| int_scale = 
+| fai_scale = 
+| arc_scale = 
+|obtained=
+|required_items=
+}}
+'''{{PAGENAME}}''' is a tool in {{ER}}.
+
+==Description==
+{{Description
+|EN=
+Craftable item prepared using a cracked pot. A cocktail of materials is sealed inside.
+
+Throw at enemies to cause buildup of madness.
+
+The flame of frenzy burns the eyes, but tranquility follows in its wake. May this pot bring salvation to those it strikes.
+
+|JP=
+ヒビ壺を使った製作アイテムのひとつ 素材を混ぜ合わせ、壺に封じたもの
+
+敵に投げつけ、発狂を蓄積する
+
+狂い火は瞳を焼き、やがて安らぎをもたらす これは救いの壺である
+}}
+
+==Acquisition== 
+Crafted with [[Mad Craftsman's Cookbook (1)]].
+[[Category:Tools]]

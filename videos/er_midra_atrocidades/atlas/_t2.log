@@ -1,0 +1,73 @@
+  espero GPU: python  nucleo/idioma_voz.py duet_explica
+  espero GPU: turno de mpm_ferrero (llegó 16:30, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_turquia.json videos/mpm_ferrero/atlas/render/at_turquia.mp4
+  espero GPU: turno de mpm_ferrero (llegó 16:30, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_alba.json videos/mpm_ferrero/atlas/render/at_alba.mp4
+  espero GPU: turno de mpm_ferrero (llegó 16:30, antes que este)
+  espero GPU: turno de mpm_ferrero (llegó 18:43, antes que este)
+  espero GPU: python  fab.py mpm_ferrero fx
+  espero GPU: turno de er_midra_atrocidades: C:\WINDOWS\system32\cmd.exe /c "python C:/Users/jaire/AppData/Local/Temp/claude/s/678536966431/scratchpad/baj
+  espero GPU: turno de er_midra_atrocidades: C:\WINDOWS\system32\cmd.exe /c "python C:/Users/jaire/AppData/Local/Temp/claude/s/678536966431/scratchpad/baj
+  espero GPU: turno de mpm_ferrero (llegó 18:55, antes que este)
+  espero GPU: python  fab.py mpm_ferrero fx hoja
+  espero GPU: turno de wow_raros_20_50: C:\WINDOWS\system32\cmd.exe /c "python fab.py wow_raros_20_50 medios"
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_planta.json videos/mpm_ferrero/atlas/render/at_planta.mp4
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_alba.json videos/mpm_ferrero/atlas/render/at_alba.mp4
+  espero GPU: turno de mpm_ferrero (llegó 19:04, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_nv_enemigos seleccionar
+  espero GPU: python  -X utf8 nucleo/idioma_voz.py fo_nv_enemigos
+  espero GPU: turno de mpm_ferrero (llegó 19:04, antes que este)
+  espero GPU: turno de huanusco_diorama: C:\WINDOWS\system32\cmd.exe /c "python videos/huanusco_diorama/comp.py --video salida/huanusco_mudo.mp4 --proceso
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 fab.py fo_nv_enemigos voz --solo p7_5
+  espero GPU: turno de mpm_ferrero (llegó 19:04, antes que este)
+  espero GPU: python  fab.py mpm_ferrero chequeo
+  espero GPU: turno de mpm_ferrero (llegó 19:13, antes que este)
+  espero GPU: python  fab.py mpm_ferrero fx hoja
+  espero GPU: turno de mpm_ferrero (llegó 19:19, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_turquia.json C:/Users/jaire/AppData/Local/Temp/claude/s/280494350035/scra
+  espero GPU: turno de mpm_ferrero (llegó 19:24, antes que este)
+  espero GPU: python  fab.py asteroides_tocados verificar
+  espero GPU: turno de mpm_ferrero (llegó 19:24, antes que este)
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python -I videos/fo_nv_enemigos/_ref/_oir.py videos/fo_nv_enemigos/_ref videos/fo_n
+  espero GPU: turno de mpm_ferrero (llegó 19:24, antes que este)
+  espero GPU: turno de mpm_ferrero: C:\WINDOWS\system32\cmd.exe /c "python videos/mpm_ferrero/_promesas.py"
+  espero GPU: turno de mpm_ferrero (llegó 19:28, antes que este)
+  espero GPU: python  fab.py mpm_ferrero fx hoja
+  espero GPU: turno de mpm_ferrero (llegó 19:36, antes que este)
+  espero GPU: turno de asteroides_tocados (llegó 18:48, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_alba.json videos/mpm_ferrero/atlas/render/at_alba.mp4
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_gancho.json videos/mpm_ferrero/atlas/render/at_gancho.mp4
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_turquia.json videos/mpm_ferrero/atlas/render/at_turquia.mp4
+  espero GPU: turno de mpm_ferrero (llegó 19:41, antes que este)
+  espero GPU: python  fab.py mpm_ferrero video
+  espero GPU: turno de mpm_ferrero (llegó 20:04, antes que este)
+  espero GPU: python  fab.py mpm_ferrero final
+  espero GPU: python  fab.py mpm_ferrero verificar
+  espero GPU: turno de asteroides_tocados (llegó 18:48, antes que este)
+  espero GPU: python  nucleo/rehacer_tramos.py mpm_ferrero 167.7-175.8 337-350 928.2-936.87
+  espero GPU: python  fab.py mpm_ferrero verificar
+  espero GPU: turno de asteroides_tocados (llegó 18:48, antes que este)
+  espero GPU: python  fab.py mpm_ferrero final
+  espero GPU: python  fab.py mpm_ferrero verificar
+  espero GPU: turno de asteroides_tocados (llegó 18:48, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/C_ryugu.json videos/asteroides_tocados/atlas/_cuadros/C_ryugu_v2.mp4
+  espero GPU: turno de asteroides_tocados (llegó 18:48, antes que este)
+>> 20:20:59 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T2_ancianos.json videos/er_midra_atrocidades/atlas/render/T2_ancianos.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/1117 cuadros (2 s)
+  150/1117 cuadros (13 s)
+  300/1117 cuadros (24 s)
+  450/1117 cuadros (34 s)
+  600/1117 cuadros (42 s)
+  750/1117 cuadros (51 s)
+  900/1117 cuadros (60 s)
+  1050/1117 cuadros (69 s)
+videos/er_midra_atrocidades/atlas/render/T2_ancianos.mp4: 1117 cuadros en 74 s
+>> 20:22:32 python videos/er_midra_atrocidades/atlas/hud.py T2_ancianos
+T2_ancianos: 1117 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T2_ancianos.mp4
+>> 20:25:15 python videos/er_midra_atrocidades/atlas/hud.py T1_casa
+T1_casa: 1342 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T1_casa.mp4
+LISTO 20:28:13

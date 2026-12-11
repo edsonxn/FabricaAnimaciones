@@ -1,0 +1,264 @@
+{{Infobox Faction
+| title         = Hornsent
+| japanese      = 角人 (Tsunobito)
+| aka           = 
+| label         = 
+| label2        = 
+| label3        = 
+| label4        = 
+| label5        = 
+| image         = Hornsent Reliquary.png
+| image2        = 
+| image3        = 
+| image4        = 
+| image5        = 
+| image desc    = 
+| image desc2   = 
+| image desc3   = 
+| image desc4   = 
+| image desc5   = 
+| status        = Defeated
+| founded       = Before the [[Erdtree]]
+| dissolved     = [[Crusade]]
+| race          = 
+| type          = Clan, Culture
+| class         = 
+| ideology      = [[Spiral Incantations|Spiral]]<br/>[[Tangled Horns]]
+| religion      = [[Crucible]]
+| role          = 
+| founder       = 
+| leaders       = [[Hornsent Grandam]]
+| members       = 
+| divisions     = [[Curseblade]]s<br/>[[Horned Warrior|Horned warriors]]<br/>[[Hornsent Inquisitors|Inquisitors]]<br/>[[Sculpted Keeper|Sculpted keepers]]
+| allegiance    = [[Divine Beast]]
+| affiliation   = 
+| followers     = 
+| era           = Before the [[Erdtree]]
+| events        = [[Crusade]]
+| capital       = [[Enir-Ilim]]
+| hq            = 
+| location      = 
+| locations     = [[Belurat, Tower Settlement]]<br/>[[Church of the Bud]] <small>(formerly)</small><br/>[[Scorched Ruins]]
+| origin        = 
+| ancestors     = 
+| descendants   = 
+| predecessors  = 
+| successors    = 
+| ost           = Divine Beast Dancing Lion
+}}
+{{for|the character|Hornsent (NPC)}}
+{{Quote
+| citation = Clarifying Horn Charm +2
+| text = Horns are sublime artifacts to hornsent, and their presence confirms the belief that they are a chosen people. Only the repeated sprouting of fresh horns can create a tangled horn, which is viewed as an irrefutable symbol of primacy.
+}}<!--| speaker = Hornsent Grandam
+| text = Our lands were by thy kind set aflame, our tower by thy kind veiled in shadow. Thou cam'st, robbing us of all, spoiling all.-->
+
+The '''Hornsent''' (角人, ''Tsunobito'', lit. "Horned People") are a [[faction]] in {{SotE}}.
+
+==Overview==
+The Hornsent were a polytheistic, deeply ascetic people who associated the [[spiral]], the [[Crucible]], and their [[tangled horns]] with the [[Gods|divine]].<ref name="CrucibleFeather">''A talisman fashioned from thin feathers that embody the aspects of various creatures. Said to have grown on the human body long ago. Hornsent view the Crucible as sacred for the refinement wrought through its evolutionary gifts. Most prominently, their tangled horns.'' ([[Fine Crucible Feather Talisman]])</ref> They have lived in [[Belurat, Tower Settlement|Belurat]] and the [[Land of the Tower]] since times of old, and constructed the spiral tower, [[Enir-Ilim]].
+
+The Hornsent held a great knowledge about multiple [[Outer God]]s and seemingly integrated different divine powers into their culture. They were aware of the [[Formless Mother]]<ref>[[Outer God Heirloom]]</ref> and Shadow Undead at the [[Abandoned Ailing Village]] cast [[Swarm of Flies]], an incantation associated with the Formless Mother. They used Rot for purification rituals through [[Romina, Saint of the Bud]]<ref>[[Poleblade of the Bud]]</ref> and kept [[Gravebird]]s inside Belurat and Enir-Ilim, golems crafted as kindreds to the [[Deathbird]]s<ref>[[Gravebird Ashes]]</ref>. They were also aware of the [[Fell God]] of fire that was part of their legends<ref>[[Furnace Visage]]</ref>.<!-- 
+- talk about how they came after Rauh and the Rot god
+- talk about the spirals and the Scadutree.
+- talk about the horned warrior myth, divine beast warriors, lion dancer
+- inquisitors, lamenter, Midra, and frenzy flames--><!--
+
+
+loose references 
+
+<ref>''A giant mass of intermingling Crucible attributes. Reduces damage taken from critical hits and head shots and improves the effectiveness of rolling and backstepping, but also increases damage taken at all times. Rumored to have sprouted upon giants and is known as the "mother of Crucibles" in ancient tower lore.'' ([[Talisman of All Crucibles]])</ref>
+
+<ref>''Skill: Swift Slash. A skill passed down amongst hornsent swordsmen. Take a swift forward step to slice through foes. This sharp strike also fires off a shearing vacuum. Can be charged to increase the skill's power and the distance of the forward step.'' ([[Swift Slash]])</ref>
+
+<ref>''Scorpion simmered in a black soup. Traditional meal of the hornsent. Boosts physical damage negation temporarily and gradually restores HP. Once made with love by a certain elderly woman for the family table. Having long gone cold, this soup gives off a rank, sour smell.'' ([[Scorpion Stew]])</ref>
+
+<ref>''Scorpion simmered in a black soup. An exquisite dish chock-full of mouth-watering scorpion claws. Boosts physical damage negation temporarily and gradually restores a great amount of HP. The thoughts and feelings of the cook melt and blend into the stew, but those who can distinguish the taste of love are few and far between. "Partake, partake, until thou art sated."'' ([[Gourmet Scorpion Stew]])</ref>
+
+<ref>''Scorpion simmered in a black soup. Traditional meal of the hornsent. Boosts physical damage negation temporarily and gradually restores HP. Having long gone cold, this soup gives off a rank, sour smell.'' ([[Scorpion Stew]])</ref>
+
+<ref>''Scorpion simmered in a black soup. An exquisite dish chock-full of mouth-watering scorpion claws. Boosts physical damage negation temporarily and gradually restores a great amount of HP. The thoughts and feelings of the cook melt and blend into the stew, but those who can distinguish the taste of love are few and far between.'' ([[Gourmet Scorpion Stew]])</ref>
+
+<ref>''Old currency used by hornsent made by coating spiral horns with silver. Temporarily boosts item discovery. Can also be sold for a high price. These trinkets were once symbolic of society's upper echelons.'' ([[Silver Horn Tender]])</ref>
+
+<ref>''Old currency used by hornsent made by coating spiral horns with gold. Boosts the amount of runes obtained from defeating enemies for a certain duration. Can also be sold for a high price. Once bestowed upon inquisitors as an honor.'' ([[Golden Horn Tender]])</ref>
+
+<ref>''A Rauh Burrow inhabited by a sprite. Craftable item. Uses FP to release a sprite that slowly homes in on enemies. After a short time, the sprite fades away into glittering lights, causing a spiritual explosion on its passing. According to the records left by hornsent scholars, there were also contrivances known as "bondstones" that could manipulate the moment that the sprite vanishes.'' ([[Spritestone]])</ref>
+
+<ref>''Spiritgrave stone burned by frenzied flame. Craftable item. Uses FP to place a stone on the ground, where it spews frenzied flames. Spirits are eternal, and yet frenzied flame melts them away regardless. No wonder the hornsent forbid the flame's use.'' ([[Surging Frenzied Flame]])</ref>
+
+<ref>''An incantation of what is jokingly called "the bear communion." Channels the power of Rugalea, the great red bear. Transform oneself into a great red bear and emit a mighty roar. Charging increases potency. An incantation that is more akin to the divine invocation of the hornsent than it is to the Dragon Communion. Only through desperate battle with the feral wild can one discover a god unique to oneself.'' ([[Roar of Rugalea]])</ref>
+
+<ref>''Map of the Gravesite Plain. A somber plain covered in spiritgraves. The spiral tower of the hornsent lies to the northwest, and the entire expanse is marred by the harrowing ravages of war.'' ([[Map: Gravesite Plain]])</ref>
+
+<ref>''Map of the abyss at the east of the Gravesite Plain. A thick forest sprawls at the depths of the ravine that is untouched even by sunlight. Known as the sanctum of Sage Midra, and is a region forbidden by the hornsent.'' ([[Map: Abyss]])</ref>
+
+<ref>''The bell bearing of a hornsent herbalist who did not survive the war. Offer to the Twin Maiden Husks at the Roundtable Hold to gain access to the following items: Rada Fruit'' ([[Herbalist's Bell Bearing]])</ref>
+
+<ref>''The bell bearing of a hornsent mushroom-seller who did not survive the war. Offer to the Twin Maiden Husks at the Roundtable Hold to gain access to the following items: Mushroom, Redflesh Mushroom'' ([[Mushroom-Seller's Bell Bearing [1]]])</ref>
+
+<ref>''The bell bearing of a hornsent mushroom-seller who did not survive the war. Offer to the Twin Maiden Husks at the Roundtable Hold to gain access to the following items: Toxic Mushroom, Whiteflesh Mushroom'' ([[Mushroom-Seller's Bell Bearing [2]]])</ref>
+
+<ref>''The bell bearing of a hornsent greasemonger who did not survive the war. Offer to the Twin Maiden Husks at the Roundtable Hold to gain access to the following items: Root Resin, Knot Resin'' ([[Greasemonger's Bell Bearing]])</ref>
+
+<ref>''The bell bearing of a hornsent moldmonger who did not survive the war. Offer to the Twin Maiden Husks at the Roundtable Hold to gain access to the following items: Fly Mold'' ([[Moldmonger's Bell Bearing]])</ref>
+
+<ref>''The bell bearing of a hornsent string-seller who did not survive the war. Offer to the Twin Maiden Husks at the Roundtable Hold to gain access to the following items: String'' ([[String-Seller's Bell Bearing]])</ref>
+
+<ref>''A record of crafting techniques left by the hornsent academics who studied the ancient ruins of Rauh. Details techniques for working with sprites thought lost to antiquity. Acquire the knowledge to craft the following: Spritestone'' ([[Antiquity Scholar's Cookbook [2]]])</ref>
+
+<ref>''A splinter of the Scadutree that contains golden brilliance. Acquired at the Church of Marika and other places in the realm of shadow. Consume these at sites of grace to bolster your Scadutree Blessing. The Scadutree Blessing bolsters the bearer's ability to deal and negate damage but has no influence outside the realm of shadow. It is said that when the Scadutree crumbles from its core that it will scatter across the entire realm of shadow. The people of the Erdtree collect the splinters and use them in prayer.'' ([[Scadutree Fragment]])</ref>
+
+<ref>''Spirit ash of those who came before, infused with potent spirituality. Acquired from the corpses of hornsent and other objects that ritually decorate townships and villages across the realm of shadow. Consume these at sites of grace to bolster your Revered Spirit Ash Blessing. The Revered Spirit Ash Blessing bolsters both summoned spirits' and spectral steed's abilities to deal and negate damage but has no influence outside the realm of shadow. The withered corpses were called tutelary deities, and Revered Spirit Ash was said to quietly accumulate in the palms of their hands.'' ([[Revered Spirit Ash]])</ref>
+
+<ref>''A smaller imitation of the furnace golem's visage. Material used for crafting items. Exceedingly rare to find. A stone mask surrounded by curled horns, depicting the fell god of fire that haunts the sagas of the hornsent.'' ([[Furnace Visage]])</ref>
+
+<ref>''Ashen remains in which spirits yet dwell. Use to summon the spirit of Curseblade Meera. Attacks immediately after being summoned. Curseblades appear to dance when they spin their shimmering circular blades. These ascetics, who failed to become tutelary deities, were a scourge for those who attempted to invade the hornsent homeland. Long ago, before the land was overshadowed by invasion, this scourge was shunned, and the curseblades were imprisoned. It was during this confinement that Meera met Labirith, and upon her death, Labirith was plunged into a devastating darkness.'' ([[Curseblade Meera]])</ref>
+
+<ref>''Ashen remains in which spirits yet dwell. Use to summon the spirits of two hornsent inquisitors. The inquisitor hags wield barbed candlesticks. One of the inquisitors casts a tower hex to heal HP, while the hex of the other boosts her own attack power. Inquisitions often perplexed the minds of the uninitiated, and so seniority was viewed as an asset.'' ([[Inquisitor Ashes]])</ref>
+
+<ref>''Ashen remains in which spirits yet dwell. Use to summon the spirits of three man-flies. Two of the man-flies attack foes from the air, while the third spits poison from the rear. Afflicted hornsent eventually metamorphosed into a fly-like form. It was believed that the moment the transformation took place, they were relieved from their suffering.'' ([[Man-Fly Ashes]])</ref>
+
+<ref>''Golden greatsword that once pierced the body of Midra, master of the manse. Used by the hornsent in the execution of a damnation like no other. The barbs that pierce the victim from within wind gently around the blade.'' ([[Greatsword of Damnation]])</ref>
+
+<ref>''Curved swords with long, sickle-like blades. A pair of weapons made to be wielded in both hands. Forged by a hornsent in the name of revenge. "In vengeance for the flames, my blade I wield..."'' ([[Falx]])</ref>
+
+<ref>''A flail with coiled snakes for bludgeoning heads. Fire roars within the snakes' bodies, inflicting horrible burns. Some of Messmer's army used these flails to burn hornsent—to brand them with agony and fear.'' ([[Serpent Flail]])</ref>
+
+<ref>''Curved blade wielded with a backhand grip. A type of weapon wielded by hornsent for generations. The style of combat associated with this weapon is marked by spinning slashes and gouging thrust attacks.'' ([[Backhand Blade]])</ref>
+
+<ref>''A charm depicting the crazed, cavorting dance of the divine beast conducted at the tower festival. Raises potency of storms. Divine beasts are messengers of the heavens, and their rage mirrors the tumult of the skies, of which storms are the pinnacle.'' ([[Enraged Divine Beast]])</ref>
+
+<ref>''This Ash of War grants an armament the Cold affinity and the following skill: "Divine Beast Frost Stomp: A skill which imitates the wrath of the divine beast's dance. Lift a leg up high and stamp it down with great force. Sends a powerful wave of frost straight out along the ground. Can be charged to increase power and range." Usable on all melee armaments.'' ([[Ash of War: Divine Beast Frost Stomp]])</ref>
+
+<ref>''Sorcery of the inquisitors of the tower, wielded as an incantation of the spiral. A swing of the arm releases a procession of golden arcs. Charging enhances potency. The arcs resemble barbs, a known symbol of coercive questioning.'' ([[Golden Arcs]])</ref>
+
+<ref>''Sorcery of the inquisitors of the tower, wielded as an incantation of the spiral. A swing of the arm releases a giant golden arc. Charging enhances potency. The arc resembles the barb, a known symbol of coercive questioning.'' ([[Giant Golden Arc]])</ref>
+
+<ref>''Superior sorcery of the tower priests, wielded as an incantation of the spiral. Wrap one's arms together and hold them up to the heavens to summon a spiral of light that erupts at the enemy's feet. Column of light persists for as long as the button is pressed. The spiral is a normalized Crucible current that, one day, will form a column that stretches to the gods.'' ([[Spira]])</ref>
+
+<ref>''The tempest of the Dancing Lion, wielded as an incantation. A whirlwind-like twist of the body summons a storm, launching a tornado forward. Charging enhances potency. The majority of divine beasts were gored and hung upon Messmer's spears, then burned in his flame. Those who witnessed the deed likened it to a funeral pyre for the tower itself.'' ([[Divine Beast Tornado]])</ref>
+
+<ref>''A technique of the divine bird warriors, the very first of all horned warriors, wielded as an incantation. Spread the arms wide like wings to release a flurry of feathers. This incantation can be cast while in motion. Hold to continue releasing feathers. The divine bird warriors, and indeed this technique, are said to bear resemblance to the golden Crucible.'' ([[Divine Bird Feathers]])</ref>
+
+<ref>''Helm featuring a crown of sturdy tangled horns, allowing the wearer to invoke divinity. Attire of the horned warriors, keepers of the tower. Divine invocation bolsters the strength of the wearer, but causes the blessing of the Erdtree to become nauseating, reducing the restorative effect of drinking from a flask of sacred tears. Focus is also troubled by wearing this helm.'' ([[Horned Warrior Helm]])</ref>
+
+<ref>''Armor of the horned warriors, keepers of the tower. The ochre fabric is draped over a chest-piece made to resemble the unclothed form of a hero from older times.'' ([[Horned Warrior Armor]])</ref>
+
+<ref>''Gauntlets of the horned warriors, keepers of the tower, made from a thick metal.'' ([[Horned Warrior Gauntlets]])</ref>
+
+<ref>''Greaves of the horned warriors, keepers of the tower. Shaped to resemble the unclothed form of a hero from older times.'' ([[Horned Warrior Greaves]])</ref>
+
+
+
+--><!--
+===Divine Beast warriors===
+
+<ref>''A helm of tangled horn attached to a divine beast mask, allowing the wearer to invoke divinity. Worn by divine beast warriors; the chosen of the horned warriors. Divine invocation heightens intensity of the storm alongside strength and dexterity, but reduces the restorative effect of drinking from a flask of sacred tears. Focus is also troubled by wearing this helm.'' ([[Divine Beast Helm]])</ref>
+
+<ref>''Armor of feted horned warriors chosen to become divine beast warriors, adorned with a lion's pelt. Among the divine beast warriors, only those who truly excel at divine invocation become sculpted keepers, and are granted the honor of the lion dance.'' ([[Divine Beast Warrior Armor]])</ref>
+
+<ref>''A helm of tangled horn attached to a divine bird mask, allowing the wearer to invoke divinity. Worn by divine bird warriors; the very first of all horned warriors. Divine invocation heightens the power of divine bird feathers alongside strength and dexterity, but reduces the restorative effect of drinking from a flask of sacred tears. Focus is also troubled by wearing this helm.'' ([[Divine Bird Helm]])</ref>
+
+<ref>''Armor of divine bird warriors, the very first of all horned warriors, made from a golden metal. The golden-hued divine birds are known to be cruel, never taking to human companionship. Those who invoked their divinity were few and far between.'' ([[Divine Bird Warrior Armor]])</ref>
+
+<ref>''Gauntlets of divine bird warriors, the very first of all horned warriors, made from a golden metal. The golden-hued divine birds are known to be cruel, never taking to human companionship. Those who invoked their divinity were few and far between.'' ([[Divine Bird Warrior Gauntlets]])</ref>
+
+<ref>''Greaves of divine bird warriors, the very first of all horned warriors, made from a golden metal. The great, sharp talons increase the force generated by kicks.'' ([[Divine Bird Warrior Greaves]])</ref>
+
+<ref>''Ritual headwear in the form of a divine beast's head, used to perform the lion dance. Worn by the very finest of the sculpted keepers. Alas, it no longer responds to the old woman's earnest prayer. Divine invocation heightens intensity of the storm alongside strength and dexterity, but reduces the restorative effect of drinking from a flask of sacred tears. Focus is also troubled by wearing this headwear.'' ([[Divine Beast Head]])</ref>
+
+===Inquisitors===
+
+===Potentates===-->
+The hornsent butchered undesirables and stuffed them into [[jars]]. They conducted a divine ritual to [[rebirth]] the jar contents as better people.<ref>''Grotesque mask constructed from countless solidified caterpillars. A ritual implement of the greater potentates of Bonny Village. Used to ward off thoughts of impurity, doubt, temptation, and other wickednesses one is vulnerable to while absorbed in divine ritual.'' ([[Caterpillar Mask]])</ref><ref>''A greatjar which fits comfortably over the head when upturned. Attire of the shamans who perform their worship at gaols. Increases the power of thrown pots of all sizes. They offer their prayers to the innards of the greatjars, such that they might be reborn one day into sainthood. This is the cycle of death and rebirth, taken into the hands of mortal men.'' ([[Greatjar]])</ref><ref>''For pity's sake, your place is in the jar. Nigh-sainthood itself awaits you within. For shamans like you, this is your lot. Life were you accorded for this alone.'' (Ghost, Bonny Village.)</ref><ref>"Though the jars are brought to life by human flesh and blood, they are all rather kindly folk. Perhaps they were made to be better than their innards." [[Companion Jar]]</ref>
+
+===Downfall===
+[[Queen Marika]] betrayed hornsent.<ref>"The Erdtree is my peoples' enemy—By Marika long betray'd, set aflame." — Hornsent</ref><ref>"Take vengeance upon Messmer and his lot. They who betrayed us, aye, they who burned us..." — [[Hornsent Grandam]]</ref>. Their tower and its [[Gate of Divinity|Divine Gate]] was sealed by shadow<ref>"Kind Miquella seeks the tower sealed by shadow, and the Gate of Divinity found there."— [[Castle Cross Message]]</ref> and their lands hidden in the [[Realm of Shadow]]. The hornsent were later attacked by forces of the [[Erdtree]] led by [[Messmer]], son of Marika. His flame burned their armies and settlements.<ref>''A thin, blood-stained dagger. No longer fit for use. [...] Hornsent employed this to honorably end the suffering of a compatriot. After claiming numerous lives, the dagger is now broken, but has acquired a spectral aura.'' ([[Blade of Mercy]])</ref><ref>''The Black Knights were the primary force of Messmer's army. Second to their first Knight-Commander was Huw, a man with agile command of both twinblade techniques and the powers of the Crucible, and whose spirit in these ashes dwells. Though a champion of the divine beast hunt, he followed his father, Andreas, into rebellion against Messmer, and like his father, he too was imprisoned in an underground tomb. Messmer mourned the loss of a brother-in-arms.'' ([[Black Knight Captain Huw]])</ref> Those who survived bore a deep grudge or swore vengeance.<ref>''Ragged black cloth overlaid with braided cord. Attire of a vengeance-seeking hornsent. The braided cord ties together the vow of the revenger with the victims' grudges. It must never come undone. Enhances both watchful spirits and the vengeful spirits summoned by horned bairns.'' ([[Braided Cord Robe]])</ref><ref>''An entreaty received from the hornsent grandam. Summon a guardian spirit above the caster's head. [...] "Take vengeance upon Messmer and his lot. They who betrayed us, aye, they who burned us... Let them face in thy wrath their just deserts."'' ([[Watchful Spirit]])</ref>
+
+==List of Hornsent Characters==
+<div style="columns: 0px 2;">
+* [[Bloodfiends]] <small>(transformed)</small>
+* [[Curseblade]]
+* [[Curseblade Labirith]]
+* [[Curseblade Meera]]
+* [[Divine Beast Dancing Lion]] ([[Sculpted Keeper]])
+* [[Divine Beast Warrior]]
+* [[Divine Bird Warrior]]
+* [[Divine Bird Warrior Ornis]]
+* [[Greater Potentate]]
+* [[Horned Warrior]]
+* [[Hornsent (NPC)|Hornsent]] - one of [[Miquella's Followers]]
+* [[Hornsent Grandam]]
+* [[Inquisitor]]
+* [[Jori, Elder Inquisitor]]
+* [[Lamenter]]
+* [[Large Inquisitor]]
+* [[Madding Hand]]
+* [[Man-Fly|Man-Flies]] <small>(transformed)</small><!--
+* [[Sage Midra]] <small>(formerly)</small>-->
+* [[Sage of Enir-Ilim]]
+* [[Shadow Undead]]
+* [[Shadow Undead Manservant]]
+</div>
+
+==Hornsent Locations==
+<div style="columns: 0px 2;">
+* [[Abandoned Ailing Village]]
+* [[Ancient Ruins of Rauh]]
+* [[Belurat Gaol]]
+* [[Belurat, Tower Settlement]]
+* [[Bonny Gaol]]
+* [[Bonny Village]]
+* [[Church of the Bud]] <small>(formerly)</small>
+* [[Enir-Ilim]]
+* [[Forsaken Graveyard]]
+* [[Gate of Divinity]]<!--
+* [[Gravesite Plain]]-->
+* [[Lamenter's Gaol]]
+* [[Land of the Tower]]
+* [[Moorth Ruins]]
+* [[Prospect Town]] <small>(formerly)</small>
+* [[Ruins of Unte]] <small>(formerly)</small>
+* [[Scorched Ruins]]
+* [[Temple Town Ruins]]
+* [[Whipping Hut]]
+</div>
+
+==Trivia==
+* In the Japanese text of the game, it is said that the people within the jars are put there to be reborn as "good people" / "righteous people" (善き人). It lacks the religious connotations of the word "saint" or "sainthood" used in the English version. This applies to the following texts:
+***"''I swear'''—a living saint''' I'll surely be!''" [[Stranded Souls]] -> 天に誓う。'''善き人'''になる
+***"'''''Nigh-sainthood''' itself awaits you within.''" [[Stranded Souls]] -> そして、'''善き人'''になりなさい 
+***"''This is what becomes of the condemned, who get sliced up and stuffed into jars to become '''saints''' instead.''" [[Innard Meat]] -> '''善き人'''になるために 切り刻まれ、大壺に詰め込まれた罪人どもの なれの果てである
+***"''They offer their prayers to the innards of the greatjars, such that they might be reborn one day into '''sainthood.'''''" [[Greatjar]] -> その祈りは大壺の中身に捧げられる いつか、'''善き人'''として生まれ変わるように それは、人の手による輪廻である
+
+==Gallery==
+<gallery position=center spacing=small>
+SE Object Corpse Gaol.png|Hornsent corpse in a [[gaols|gaol]]
+SE Object Tutelary Deity.png|Headless tutelary deity mummy
+SE Misc Jar Bonny Village.png|Hornsent jar at Bonny Village
+SE Misc Spiral Pillar.png|Hornsent spiral pillar
+SE Misc Candle Barb.png|Inquisitor's lit candle barb at the [[Forsaken Graveyard]]
+ER Detailed Appearance Tattoo-Mark 25.png|Tangled horn [[Tattoos|tatoo]]
+
+SE Character Face Greater Potentate.png|[[Greater Potentate]]
+SE Character Face Hornsent.png|[[Hornsent (NPC)]]
+SE Character Face Madding Hand.png|[[Madding Hand]]
+SE Character Face Lamenter.png|[[Lamenter]]
+</gallery>
+
+==See also==
+* [[Ancestral Followers]]
+* [[Bloodfiends]]
+* [[Crucible Knights]]
+* [[Golden Lineage]]
+* [[Misbegotten]]
+* [[Nox]]
+* [[Numen]]
+
+==References==
+{{reflist|2}}
+
+[[Category:Lore]]
+[[Category:Factions]]
+[[Category:Hornsent| ]]

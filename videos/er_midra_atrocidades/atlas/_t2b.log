@@ -1,0 +1,35 @@
+  espero GPU: turno de er_midra_atrocidades (llegó 18:58, antes que este)
+  espero GPU: turno de er_midra_atrocidades (llegó 19:01, antes que este)
+  espero GPU: turno de er_midra_atrocidades: C:\WINDOWS\system32\cmd.exe /c "python C:/Users/jaire/AppData/Local/Temp/claude/s/678536966431/scratchpad/baj
+  espero GPU: turno de wow_raros_20_50 (llegó 19:03, antes que este)
+  espero GPU: turno de fo_nv_enemigos (llegó 19:13, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_nv_enemigos seleccionar
+  espero GPU: python  -X utf8 nucleo/idioma_voz.py fo_nv_enemigos
+  espero GPU: turno de mx_sin_efectivo (llegó 19:28, antes que este)
+  espero GPU: python  videos/mx_sin_efectivo/codigo/render.py reel
+  espero GPU: turno de mx_sin_efectivo (llegó 19:28, antes que este)
+  espero GPU: turno de mx_sin_efectivo: C:\WINDOWS\system32\cmd.exe /c "python videos/mx_sin_efectivo/codigo/verificar_master.py"
+  espero GPU: turno de fo_nv_enemigos (llegó 19:33, antes que este)
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python -I videos/fo_nv_enemigos/_ref/_oir.py videos/fo_nv_enemigos/_ref videos/fo_n
+  espero GPU: turno de fo_nv_enemigos (llegó 19:39, antes que este)
+  espero GPU: turno de fo_nv_enemigos (llegó 19:42, antes que este)
+  espero GPU: turno de fo_nv_enemigos (llegó 19:47, antes que este)
+  espero GPU: turno de asteroides_tocados (llegó 20:21, antes que este)
+  espero GPU: python  fab.py asteroides_tocados video --rehacer 0-8 88-106 220-226 250-259 287-291
+>> 21:12:02 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T2_ancianos.json videos/er_midra_atrocidades/atlas/render/T2_ancianos.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/1117 cuadros (2 s)
+  150/1117 cuadros (13 s)
+  300/1117 cuadros (23 s)
+  450/1117 cuadros (33 s)
+  600/1117 cuadros (42 s)
+  750/1117 cuadros (51 s)
+  900/1117 cuadros (61 s)
+  1050/1117 cuadros (70 s)
+videos/er_midra_atrocidades/atlas/render/T2_ancianos.mp4: 1117 cuadros en 76 s
+>> 21:13:37 python videos/er_midra_atrocidades/atlas/hud.py T2_ancianos
+T2_ancianos: 1117 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T2_ancianos.mp4
+LISTO 21:16:04

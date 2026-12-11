@@ -1,0 +1,73 @@
+{{Región
+| titulo      = 
+| imagen      = Altiplano Sombrío.png
+| fuente      = 
+| tipo        = Región
+| subareas    = [[Bosque del abismo]]
+[[Casa parroquial de Midra]]
+| mazmorra    = [[Fortaleza sombría]]
+}}
+{{Cita|texto=La meseta ocupada por el ejército de Messmer que observa con ansia al Árbol Umbrío al noreste, recibe su nombre de su equivalente en el reino del Árbol Áureo. En su centro se encuentra la Fortaleza Sombría.|habla=Mapa: Altiplano Sombrío}}
+El '''{{PAGENAME}}''' es una localización y una región en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''.
+
+==Subáreas==
+*[[Bosque del abismo]]
+*[[Casa parroquial de Midra]]
+
+==Mazmorras==
+*[[Prisión de Bonny]]
+*[[Catacumbas de Luz Oscura]]
+*[[Forja en ruinas de lluvia de estrellas pasada]]
+*[[Casa parroquial de Midra]]
+
+==Puntos de interés==
+*[[Ruinas de Moorth]]
+*[[Fuerte de la reprimenda]]
+*[[Iglesia de la Cruzada]]
+*[[Mausoleo septentrional sin nombre]]
+*[[Aldea ósea]]
+*[[Choza de latigazos]]
+*[[Catedral de Manus Metyr]]
+*[[Ruinas del Dedo de Miyr]]
+*[[Torre de Rabbath]]
+*[[Ruinas de Unte]]
+*[[Aldea de las moscas]]
+*[[Mausoleo oriental sin nombre]]
+*[[Iglesia en ruinas]]
+
+==Lugares de Gracia==
+===Altiplano Sombrío===
+*Cruz de Altasenda
+*Altiplano Sombrío, oeste
+*Ruinas de Moorth
+*Calzada de Moorth, sur
+*Fuerte de la reprimenda
+*Tras el Fuerte de la reprimenda
+*Cruz de Vista Sombría
+*Aldea ósea
+*Puente que lleva a la aldea
+*Distrito de la iglesia de Altasenda
+*Catedral de Manus Metyr
+*Terreno de nacimiento de dedos
+*Abrevadero del castillo
+*Curso alto del río de los ermitaños
+*Curso bajo del río de los ermitaños
+*Catacumbas de Luz Oscura
+*Prisión de Bonny
+*Forja en ruinas de lluvia de estrellas pasada
+
+===[[Bosque del abismo]]===
+*Tumba de los Desamparados
+*Sendero boscoso
+*Iglesia en ruinas
+*Bosque del abismo
+*Bosque del abismo, cascada
+
+===[[Casa parroquial de Midra]]===
+*Salón parroquial
+*Biblioteca de Midra
+*Cámara del segundo piso
+*Cámara de debate
+
+[[Categoría:Regiones (SotE)]]
+[[Categoría:Localizaciones (SotE)]]

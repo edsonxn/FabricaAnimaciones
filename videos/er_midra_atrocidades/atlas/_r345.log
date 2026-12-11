@@ -1,0 +1,56 @@
+  espero GPU: python  fab.py asteroides_tocados verificar
+  espero GPU: turno de wow_raros_20_50 (llegó 21:56, antes que este)
+  espero GPU: python  fab.py wow_raros_20_50 fx --sin-montaje
+  espero GPU: turno de wow_raros_20_50: C:\WINDOWS\system32\cmd.exe /c "python fab.py wow_raros_20_50 fx --sin-montaje && python fab.py wow_raros_20_50 me
+  espero GPU: python  fab.py wow_raros_20_50 video
+  espero GPU: "C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe" muestras_voz.py
+  espero GPU: "C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe" muestras_voz.py
+>> 08:55:51 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T3_manuales.json videos/er_midra_atrocidades/atlas/_cuadros/T3c --cuadros 24.6
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T3c\a3d_T3_manuales_24.60.jpg
+>> 08:56:13 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T3_manuales.json videos/er_midra_atrocidades/atlas/render/T3_manuales.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/1321 cuadros (2 s)
+  150/1321 cuadros (12 s)
+  300/1321 cuadros (23 s)
+  450/1321 cuadros (36 s)
+  600/1321 cuadros (46 s)
+  750/1321 cuadros (56 s)
+  900/1321 cuadros (66 s)
+  1050/1321 cuadros (77 s)
+  1200/1321 cuadros (89 s)
+videos/er_midra_atrocidades/atlas/render/T3_manuales.mp4: 1321 cuadros en 99 s
+>> 08:58:12 python videos/er_midra_atrocidades/atlas/hud.py T3_manuales
+T3_manuales: 1321 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T3_manuales.mp4
+>> 09:01:42 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T4_jori.json videos/er_midra_atrocidades/atlas/render/T4_jori.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/888 cuadros (2 s)
+  150/888 cuadros (11 s)
+  300/888 cuadros (20 s)
+  450/888 cuadros (29 s)
+  600/888 cuadros (38 s)
+  750/888 cuadros (50 s)
+videos/er_midra_atrocidades/atlas/render/T4_jori.mp4: 888 cuadros en 62 s
+>> 09:03:04 python videos/er_midra_atrocidades/atlas/hud.py T4_jori
+T4_jori: 888 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T4_jori.mp4
+>> 09:05:29 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T5_fila.json videos/er_midra_atrocidades/atlas/render/T5_fila.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/444 cuadros (2 s)
+  150/444 cuadros (12 s)
+  300/444 cuadros (19 s)
+videos/er_midra_atrocidades/atlas/render/T5_fila.mp4: 444 cuadros en 26 s
+>> 09:06:14 python videos/er_midra_atrocidades/atlas/hud.py T5_fila
+T5_fila: 444 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T5_fila.mp4
+LISTO 09:07:15

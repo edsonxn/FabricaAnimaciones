@@ -1,0 +1,332 @@
+{
+ "catacumbas_gracia": {
+  "uv": [
+   0.602,
+   0.5918
+  ],
+  "fx": [
+   0.5439,
+   0.5499
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "catacumbas": {
+  "uv": [
+   0.6052,
+   0.5936
+  ],
+  "fx": [
+   0.5453,
+   0.5509
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "jori": {
+  "uv": [
+   0.6509,
+   0.6053
+  ],
+  "fx": [
+   0.5655,
+   0.5572
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "cementerio_desamparados": {
+  "uv": [
+   0.6543,
+   0.6049
+  ],
+  "fx": [
+   0.567,
+   0.557
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "cascada_gracia": {
+  "uv": [
+   0.483,
+   0.6286
+  ],
+  "fx": [
+   0.4903,
+   0.5694
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "bosque_gracia": {
+  "uv": [
+   0.5858,
+   0.6504
+  ],
+  "fx": [
+   0.5358,
+   0.5812
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "sendero_gracia": {
+  "uv": [
+   0.6382,
+   0.6465
+  ],
+  "fx": [
+   0.5592,
+   0.5792
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "iglesia_ruinas": {
+  "uv": [
+   0.6949,
+   0.7066
+  ],
+  "fx": [
+   0.5836,
+   0.6114
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "iglesia_abandonada": {
+  "uv": [
+   0.7012,
+   0.7059
+  ],
+  "fx": [
+   0.5864,
+   0.611
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "mapa_abismo": {
+  "uv": [
+   0.6948,
+   0.7023
+  ],
+  "fx": [
+   0.5836,
+   0.6091
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "talisman_anciano": {
+  "uv": [
+   0.6283,
+   0.6881
+  ],
+  "fx": [
+   0.5542,
+   0.6014
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "mano_enloquecida": {
+  "uv": [
+   0.6573,
+   0.6684
+  ],
+  "fx": [
+   0.5674,
+   0.5909
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "salon_parroquial": {
+  "uv": [
+   0.5083,
+   0.7275
+  ],
+  "fx": [
+   0.5001,
+   0.6223
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "diario": {
+  "uv": [
+   0.51,
+   0.7241
+  ],
+  "fx": [
+   0.5009,
+   0.6205
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "nanaya": {
+  "uv": [
+   0.492,
+   0.7313
+  ],
+  "fx": [
+   0.4928,
+   0.6243
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "camara_debate": {
+  "uv": [
+   0.5052,
+   0.7421
+  ],
+  "fx": [
+   0.4985,
+   0.6301
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "midra_jefe": {
+  "uv": [
+   0.5122,
+   0.7363
+  ],
+  "fx": [
+   0.5017,
+   0.627
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "llama_emergente": {
+  "uv": [
+   0.5171,
+   0.7349
+  ],
+  "fx": [
+   0.5039,
+   0.6263
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "camara_2piso": {
+  "uv": [
+   0.5031,
+   0.7327
+  ],
+  "fx": [
+   0.4977,
+   0.6251
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "uva1": {
+  "uv": [
+   0.5036,
+   0.7208
+  ],
+  "fx": [
+   0.4981,
+   0.6187
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "uva2": {
+  "uv": [
+   0.516,
+   0.7233
+  ],
+  "fx": [
+   0.5036,
+   0.6201
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "uva3": {
+  "uv": [
+   0.4882,
+   0.7242
+  ],
+  "fx": [
+   0.4912,
+   0.6205
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "rio_ermitanos_frag": {
+  "uv": [
+   0.5729,
+   0.5666
+  ],
+  "fx": [
+   0.5313,
+   0.5364
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "llanura_tumbas": {
+  "uv": [
+   0.37,
+   0.74
+  ],
+  "fx": [
+   0.4383,
+   0.6288
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "ruinas_calcinadas": {
+  "uv": [
+   0.3914,
+   0.689
+  ],
+  "fx": [
+   0.4486,
+   0.6016
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "fragmento_bosque": {
+  "uv": [
+   0.5692,
+   0.6254
+  ],
+  "fx": [
+   0.5288,
+   0.5678
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "rio_ermitanos_alto": {
+  "uv": [
+   0.5469,
+   0.5075
+  ],
+  "fx": [
+   0.5206,
+   0.5048
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "manual1": {
+  "uv": [
+   0.4684,
+   0.6406
+  ],
+  "fx": [
+   0.5009,
+   0.6205
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "manual2": {
+  "uv": [
+   0.5379,
+   0.6878
+  ],
+  "fx": [
+   0.5009,
+   0.6205
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ },
+ "manual3": {
+  "uv": [
+   0.5126,
+   0.7245
+  ],
+  "fx": [
+   0.5009,
+   0.6205
+  ],
+  "fuente": "Fextralife ValnetMap SotE (marcador) + afin de 7 golems Fandom-Fextralife, resid <= .0045"
+ }
+}

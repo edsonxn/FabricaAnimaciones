@@ -1,0 +1,60 @@
+{{Infobox_Item
+| title       = Midra's Flame of Frenzy
+| japanese    = ミドラーの狂い火<br/>(Midorā no Kurui Hi)
+| image       = ER Icon Spell Midra's Flame of Frenzy.png
+| type        = Incantation
+| sub_type    = frenzy
+| item_effect = Summons [[Lord of Frenzied Flame]]'s head to spew [[Frenzied Flame|frenzied flame]]
+| fp_cost     = 22 (5)
+| hp_cost     = 
+| slots_used  = 2
+| int_req     = 0
+| fai_req     = 41
+| arc_req     = 0
+| buy_price   = 
+| obtained    = [[Remembrance of the Lord of Frenzied Flame]]
+| max_held    = 99
+| max_stored  = 600
+}}
+'''Midra's Flame of Frenzy''' is an [[incantation]] [[Spells|spell]] in {{SotE}}. It is one of the [[Three Fingers Incantations]].
+
+==Description==
+{{Description
+| EN_line1 = Incantation in praise of [[Midra, Lord of Frenzied Flame]].
+| EN_line2 = Summons an apparition of the Lord's head to spew [[Frenzied Flame|frenzied flame]]. This incantation can be used while in motion. The apparition will remain for as long as the input is held.
+| EN_line3 = The [[Lord of Frenzied Flame]] shall take their torment, despair. Their affliction. Every sin, every curse. All melted away. Yet Midra, like others before him, was too weak to become a [[Elden Lord|Lord]].
+| JP_line1 = [[Midra, Lord of Frenzied Flame|狂い火の王、ミドラー]]を賛える祈祷
+| JP_line2 = 王の頭の似姿を召喚し、[[Frenzied Flame|狂い火]]を撒き散らす<br>足を止めずに使用することができ<br>長押ししている間、似姿が消えることはない
+| JP_line3 = [[Lord of Frenzied Flame|狂い火の王]]は、焼き溶かす<br>苦痛、絶望、呪い。あらゆる罪と苦しみを<br>だがミドラーもまた、王としては弱すぎた
+}}
+
+==Acquisition==
+'''Trade:''' [[Remembrance of the Lord of Frenzied Flame]]
+* Exchange the Remembrance with [[Finger Reader Enia]] at [[Roundtable Hold]].
+** The remembrance is acquired by defeating [[Midra, Lord of Frenzied Flame]].
+** After the Remembrance is acquired, a [[Wandering Mausoleum]] or [[Remembrance Duplication Coffin]]s can be used to duplicate it. The spell can only be acquired once per new game cycle, regardless of how many remembrances are held.
+
+==Effect==
+Summons an orb of [[Frenzied Flame]] that shoots out bolts of flame in front of the caster, dealing [[Fire]] damage equal to 75% of [[Incantation Scaling]] and inflicting 30 [[Madness]] build-up per hit.
+
+The caster suffers 6 Madness build-up 7 times per second, and any enemy within 5 meters of the orb takes 10 Madness build-up 2.5 times per second.
+
+==Notes==
+* Inflicts a lot of [[Madness]] build-up on the caster, enough to fully inflict the status effect in less than 10 seconds, necessitating high amounts of [[Focus]] to use this spell effectively.
+* Madness build-up scales with the [[Arcane]]-scaling of the [[Dragon Communion Seal]].
+* Damage is boosted by 20% per [[Frenzied Flame Seal]] held in an active hand (2 max).
+* Very effective for keeping the damage boosts from [[Black Dumpling]], [[Aged One's Exultation]], and [[Madding Hand]] active during combat.
+* More effective when cast under foes that are large enough that the orb is summoned inside of them.
+* Drains [[FP]] much quicker when channeled than the additional cost of 5 would imply, as it drains 7 times per second (or 35 FP per seconds).
+* Can move when casting and can be cast while riding [[Torrent]].
+
+==Trivia==
+* The summoned orb is similar to the orb that replaces [[The Tarnished (Protagonist)|The Tarnished's]] head during the [[Endings#Lord of Frenzied Flame|Lord of Frenzied Flame]] ending.
+* [[Game Version/1.14|Patch 1.14]] increased attack speed, increased Frenzy status buildup range against enemies, decreased Frenzy status buildup when using this skill.
+** The self-[[Madness]] build-up was reduced from 7 build-up per tick to 6 build-up per tick.
+
+==See also==
+* [[Greatsword of Damnation]]
+* [[Nanaya's Torch]]
+* [[Unendurable Frenzy]], the other, generally stronger, channeled [[Three Fingers Incantations|Three Fingers Incantation]]
+{{Navbox Spells}}

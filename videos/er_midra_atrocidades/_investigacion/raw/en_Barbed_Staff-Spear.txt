@@ -1,0 +1,68 @@
+{{Infobox_Weapon
+| title         = Barbed Staff-Spear
+| japanese      = 逆棘の杖槍 <br>(Gyakkyoku no Jōsō)
+| image         = ER Icon Weapon Barbed Staff-Spear.png
+| type          = Great Spear
+| attack_type   = Standard/Pierce
+| skills        = [[Jori's Inquisition]]
+| fp_cost       = 6/tick
+| weight        = 7.5
+| buy_price     = 
+| sell_price    = 1000
+
+| physical_power    = 86
+| magic_power       = 0
+| fire_power        = 0
+| lightning_power   = 0
+| holy_power        = 86
+| critical          = 100
+| physical_guarded  = 42
+| magic_guarded     = 31
+| fire_guarded      = 31
+| lightning_guarded = 31
+| holy_guarded      = 45
+| guard_boost       = 37
+| incant_scaling    = 
+| range             = 
+| sorcery_scaling   = 
+
+| str_req       = 14
+| dex_req       = 18
+| int_req       = 0
+| fai_req       = 22
+| arc_req       = 0
+| str_scale = E
+| dex_scale = E
+| int_scale = -
+| fai_scale = C
+| arc_scale = -
+| effects       = 
+
+}}
+
+The '''{{PAGENAME}}''' is a [[Great Spears|Great Spear]], a [[Melee Armaments|melee armament]] {{in|er}}.
+
+==Description==
+{{Description
+ | EN_line1 =Greatstaff of [[Jori, Elder Inquisitor|Jori, elder inquisitor]]. The tip bristles with [[gold]]en [[Thorns|barbs]] symbolic of the [[Inquisitor|inquisition]]'s torture, allowing one to wield the staff as a greatspear.
+ | EN_line2 = Attacks deal [[Holy|holy damage]], and potency increases with [[faith]].
+ | EN_line3 = [[Unique Skill]]: [[Jori's Inquisition]]
+ | EN_line4 = Thrust the greatstaff into the air, firing off a succession of [[Golden Arcs|golden barb-like arcs]]. Holding the button down extends the barrage for a short duration.
+ | JP_line1 = 責問の古老、イオリの大杖<br>先端部に責問の象徴たる黄金の逆棘があり<br>大槍として振るうことができる
+ | JP_line2 = 聖属性の攻撃力を持ち<br>その威力は信仰により高められる
+ | JP_line3 = 専用戦技「イオリの責問」
+ | JP_line4 = 大杖を突きつけるように掲げ<br>逆棘の似姿たる黄金の弧を連続で放つ戦技<br>長押しにより、暫くの間放ち続ける
+}}
+
+==Acquisition==
+* Guaranteed drop from [[Jori, Elder Inquisitor]], found at the end of the [[Darklight Catacombs]].
+
+==Notes==
+*
+
+==See Also==
+* [[Ghiza's Wheel]]
+* [[Giant Golden Arc]]
+* [[Inquisitor's Girandole]]
+
+{{Navbox Weapons|melee}}

@@ -1,0 +1,156 @@
+{{Infobox Enemy
+ | title                  = Inquisitor
+ | aka                    = 
+ | label                  = 
+ | label2                 = 
+ | image                  = SOTE Enemy Inquisitor.png
+ | image2                 = ER Enemy Hornsent Inquisitor.png
+ | caption                = 
+ | caption2               = 
+ | location               = 
+ | hp                     = 1,219&ndash;2,438
+ | runes                  = 1,474&ndash;2,977
+ | drops                  = [[Golden Horn Tender]]
+ | poise                  = 65
+ | defense                = 
+ | damage_negation        = ----
+ | negation_standard      = 10
+ | negation_slash         = -20
+ | negation_strike        = 10
+ | negation_pierce        = 0
+ | negation_magic         = 10
+ | negation_fire          = -20
+ | negation_lightning     = 0
+ | negation_holy          = 0
+ | resistance             = ----
+ | resistance_poison      = 280-319
+ | resistance_scarlet_rot = 280-319
+ | resistance_blood_loss  = 280-319
+ | resistance_frostbite   = 280-319
+ | resistance_sleep       = 157-181
+ | resistance_madness     = Immune
+ | resistance_death       = Immune
+ | alluring               = 
+ | beastlure              = 
+ | bewitching             = 
+ | darkness               = 
+}}
+{{Quote
+ | citation = Golden Arcs
+ | speaker  =
+ | text     = The arcs resemble barbs, a known symbol of coercive questioning.
+}}
+
+'''Inquisitors''' are [[enemies]] in {{SotE}}.
+
+==Overview==
+<!-- Description of the enemy's appearance and lore. -->The [[hornsent]] Inquisitors cast [[Spiral Incantations]].
+
+==Variants==
+* Inquisitor (Candlestick)
+* Inquisitor (Crescent)
+* Frenzied Inquisitor (Candlestick)
+* Frenzied Inquisitor (Crescent)
+<!--<gallery>
+SOTE Enemy Inquisitor.png|Inquisitor (Candlestick)
+SOTE Enemy Inquisitor Crescent.png|Inquisitor (Crescent)
+</gallery>
+-->
+
+==Locations==
+{{Enemy table|start}}
+{{Enemy table|row
+| zone  = [[Gravesite Plain]] (South)
+| hp    = 1,219
+| runes = 1,474
+}}
+{{Enemy table|row
+| zone  = [[Scadu Altus]]
+| hp    = 1,735
+| runes = 1,658
+}}
+{{Enemy table|row
+| zone  = [[Ancient Ruins of Rauh]]
+| hp    = 2,276
+| runes = 2,866
+}}
+{{Enemy table|row
+| zone  = [[Abyssal Woods]]
+| hp    = 2,357
+| runes = 2,955
+}}
+{{Enemy table|row
+| zone  = [[Midra's Manse]]
+| hp    = 2,357
+| runes = 2,955
+}}
+{{Enemy table|row
+| zone  = [[Enir-Ilim]]
+| hp    = 2,438
+| runes = 2,977
+}}
+{{Enemy table|row
+| zone  = [[Darklight Catacombs]]
+| hp    = 790
+| runes = 0
+}}
+{{Enemy table|end}}
+
+==Drops==
+{{Drops table|start}}
+{{Drops table|row
+| name      = [[Golden Horn Tender]]
+| drop rate = 4.0
+| quantity  = 1
+| notes     =
+}}
+{{Drops table|end}}
+
+==Moveset==
+{| class="article-table mw-collapsible" style="min-width:50%;"
+! colspan="2" | Moveset
+
+|-
+| 
+| 
+
+|-
+| 
+| 
+
+|-
+| 
+| 
+
+|}
+
+==Notes==
+
+==Trivia==
+* Internal names: '''GodManPriestsCandle''', '''GodManPriestsPlate'''.
+
+==Gallery==
+{{Image needed|candlestick}}
+<gallery>
+ER Enemy Hornsent Inquisitor01.png
+ER Enemy Hornsent Inquisitor02.png
+ER Icon Ash Inquisitor Ashes.png|[[Inquisitor Ashes]]
+</gallery>
+
+==See also==
+* [[Aging Untouchable]]
+* [[Greatsword of Damnation]]
+* [[Horned Warrior]]
+* [[Inquisitor Ghiza]]
+* [[Large Inquisitor]]
+* [[Sage of Enir-Ilim]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+
+[[Category:Enemies]]
+[[Category:Hornsent]]
+
+{{Stub|}}
+{{Missing data|}}

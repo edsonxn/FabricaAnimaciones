@@ -1,0 +1,44 @@
+{{Infobox Item
+| title = Surging Frenzied Flame
+|image=ER Icon Tool Surging Frenzied Flame.png
+| japanese = 迸る狂い火<br>(Hotobashiru Kurui Hi)
+|item_effect=
+|type=Tool
+|max_stored=
+| str_scale = 
+| dex_scale = 
+| int_scale = 
+| fai_scale = 
+| arc_scale = 
+|obtained=
+|required_items=
+}}
+
+'''{{PAGENAME}}''' is a [[Tool]] in {{SotE}}.
+
+==Description==
+{{Description
+|EN_line1 = [[Spiritgrave Stone|Spiritgrave stone]] burned by [[Frenzied Flame|frenzied flame]]. [[Crafting|Craftable]] item.
+|EN_line2 = Uses [[FP]] to place a stone on the ground, where it spews frenzied flames.
+|EN_line3 = [[Spirits]] are eternal, and yet frenzied flame melts them away regardless. No wonder the [[hornsent]] forbid the flame's use.
+|JP=霊墓石を狂い火で燃やしたもの 製作可能なアイテムのひとつ
+
+ＦＰを消費して、地面に置き その場所で狂い火を撒き散らす
+
+狂い火は、霊すらを焼き溶かし 永遠であるはずのそれを、消し去るという 角人が狂い火を忌避する所以である
+}}
+
+==Acquisition== 
+Crafted with [[Mad Craftsman's Cookbook 3|<nowiki>Mad Craftsman's Cookbook [3]</nowiki>]].
+
+==Notes==
+* 
+
+==See Also==
+* [[Polter Stone]]
+* [[Sunwarmth Stone]]
+* [[Torrent]]
+
+{{Navbox Tools}}
+
+[[Category:Tools]]

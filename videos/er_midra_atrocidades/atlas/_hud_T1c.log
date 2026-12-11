@@ -1,0 +1,15 @@
+  espero GPU: python  -X utf8 fab.py fo_nv_enemigos chequeo
+  espero GPU: turno de fo_nv_enemigos (llegó 09:09, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_nv_enemigos fx hoja
+  espero GPU: turno de fo_nv_enemigos (llegó 09:09, antes que este)
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python -X utf8 videos/fo_nv_enemigos/_promesas.py"
+  espero GPU: turno de duet_explica (llegó 09:13, antes que este)
+  espero GPU: python  fab.py duet_explica video --rehacer 11.5-17
+  espero GPU: turno de fo_nv_enemigos (llegó 09:22, antes que este)
+  espero GPU: turno de fo_nv_enemigos: C:\WINDOWS\system32\cmd.exe /c "python -X utf8 fab.py fo_nv_enemigos bajar 2,3,5,6,7,8,12,13,14,15,18,19,20,21,22,2
+  espero GPU: turno de fo_nv_enemigos (llegó 09:22, antes que este)
+  espero GPU: turno de er_midra_atrocidades (llegó 09:32, antes que este)
+  espero GPU: python  fab.py er_midra_atrocidades fx --sin-montaje
+>> 10:00:15 python videos/er_midra_atrocidades/atlas/hud.py T1_casa
+T1_casa: 1342 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T1_casa.mp4
+LISTO 10:03:24

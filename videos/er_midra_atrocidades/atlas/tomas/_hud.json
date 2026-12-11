@@ -1,0 +1,237 @@
+{
+ "T1_casa": [
+  {
+   "tipo": "zona",
+   "t": 0.04899999999999999,
+   "texto": "Reino de las Sombras"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sombras",
+   "t0": 2.349,
+   "t1": 3.3489999999999998,
+   "titulo": "Reino de las Sombras",
+   "lado": "arriba",
+   "largo": 40,
+   "icono": "compass"
+  },
+  {
+   "tipo": "zona",
+   "t": 3.449,
+   "texto": "Bosque del abismo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gracia",
+   "t0": 4.289,
+   "t1": 6.289,
+   "titulo": "Bosque del abismo",
+   "sub": "lugar de gracia",
+   "icono": "site_of_grace",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 10.039,
+   "t1": 11.33,
+   "titulo": "Casa parroquial de Midra",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/casa_midra.png",
+   "slug": "casa_midra",
+   "xy": [
+    1470,
+    470
+   ],
+   "anc": "cm",
+   "t0": 8.248999999999999,
+   "t1": 11.33,
+   "tam": 540,
+   "giro": 2.5,
+   "titulo": "Casa parroquial"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 33.943999999999996,
+   "t1": 34.084,
+   "titulo": "Casa parroquial de Midra",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "midra",
+   "ruta": "atlas/fotos/midra_cara.png",
+   "ancla": "casa_cara",
+   "xy": [
+    330,
+    330
+   ],
+   "anc": "cm",
+   "t0": 37.664,
+   "t1": 41.934000000000005,
+   "tam": 300,
+   "giro": -3,
+   "titulo": "Midra"
+  }
+ ],
+ "T2_ancianos": [
+  {
+   "tipo": "zona",
+   "t": 148.739,
+   "texto": "Bosque del abismo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa2",
+   "t0": 149.659,
+   "t1": 151.71900000000002,
+   "titulo": "Casa parroquial de Midra",
+   "lado": "abajo",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bosque",
+   "t0": 152.019,
+   "t1": 154.23,
+   "titulo": "Bosque del abismo",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "anc5",
+   "t0": 179.55700000000002,
+   "t1": 182.15699999999998,
+   "titulo": "Exaltación del anciano",
+   "sub": "talismán",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "iglesia",
+   "t0": 182.357,
+   "t1": 185.987,
+   "titulo": "Iglesia en ruinas",
+   "icono": "church",
+   "lado": "arriba",
+   "largo": 50
+  }
+ ],
+ "T3_manuales": [
+  {
+   "tipo": "zona",
+   "t": 350.72,
+   "texto": "Casa parroquial de Midra"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "m1",
+   "t0": 359.08,
+   "t1": 359.99,
+   "titulo": "Manual 1",
+   "sub": "cadáver en el bosque",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "m2",
+   "t0": 359.23,
+   "t1": 359.99,
+   "titulo": "Manual 2",
+   "sub": "cadáver en el bosque",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "m3",
+   "t0": 365.04999999999995,
+   "t1": 370.857,
+   "titulo": "Manual 3",
+   "sub": "cuarto de las ratas",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bal",
+   "t0": 388.91700000000003,
+   "t1": 392.73699999999997,
+   "titulo": "Balcón de la casa",
+   "sub": "Llama frenética emergente",
+   "lado": "arriba",
+   "largo": 50
+  }
+ ],
+ "T4_jori": [
+  {
+   "tipo": "zona",
+   "t": 498.884,
+   "texto": "Bosque del abismo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cat",
+   "t0": 502.24399999999997,
+   "t1": 505.484,
+   "titulo": "Catacumbas de Luz Oscura",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "jor",
+   "t0": 506.00399999999996,
+   "t1": 509.48400000000004,
+   "titulo": "Jori, inquisidor anciano",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mid",
+   "t0": 525.438,
+   "t1": 527.5980000000001,
+   "titulo": "Midra",
+   "sub": "jefe de recuerdo",
+   "lado": "arriba",
+   "largo": 45
+  }
+ ],
+ "T5_fila": [
+  {
+   "tipo": "zona",
+   "t": 546.698,
+   "texto": "Casa parroquial de Midra"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ent",
+   "t0": 549.838,
+   "t1": 551.258,
+   "titulo": "Entrada",
+   "lado": "arriba",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gra",
+   "t0": 559.038,
+   "t1": 561.485,
+   "titulo": "Salón de la casa parroquial",
+   "sub": "gracia",
+   "lado": "arriba",
+   "largo": 45
+  }
+ ]
+}

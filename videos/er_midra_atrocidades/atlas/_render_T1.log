@@ -1,0 +1,35 @@
+  espero GPU: python  fab.py asteroides_tocados video
+  espero GPU: turno de mpm_ferrero (llegó 14:24, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_gancho.json videos/mpm_ferrero/atlas/_cuadros/gancho --cuadros 0.3 1.2 2.
+  espero GPU: turno de mpm_ferrero (llegó 14:24, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_alba.json videos/mpm_ferrero/atlas/_cuadros/alba --cuadros 1.5 3.0 4.5 6.
+  espero GPU: turno de mpm_ferrero (llegó 14:24, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_lourdes.json videos/mpm_ferrero/atlas/_cuadros/lourdes --cuadros 0.5 1.8 
+  espero GPU: turno de mpm_ferrero (llegó 14:24, antes que este)
+  espero GPU: turno de asteroides_tocados (llegó 14:24, antes que este)
+  espero GPU: turno de mpm_ferrero (llegó 14:24, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/mpm_ferrero/atlas/tomas/at_turquia.json videos/mpm_ferrero/atlas/_cuadros/turquia --cuadros 1.0 3.0 
+  espero GPU: turno de asteroides_tocados (llegó 14:24, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/A_gancho.json videos/asteroides_tocados/atlas/_cuadros/A --cuadros 4.
+  espero GPU: turno de asteroides_tocados (llegó 14:24, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/B_eros.json videos/asteroides_tocados/atlas/_cuadros/B --cuadros 12.5
+  espero GPU: turno de asteroides_tocados (llegó 14:24, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/asteroides_tocados/atlas/tomas/C_ryugu.json videos/asteroides_tocados/atlas/_cuadros/C --cuadros 0.5
+>> 15:04:03 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T1_casa.json videos/er_midra_atrocidades/atlas/render/T1_casa.mp4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+  0/1342 cuadros (3 s)
+  150/1342 cuadros (18 s)
+  300/1342 cuadros (29 s)
+  450/1342 cuadros (41 s)
+  600/1342 cuadros (53 s)
+  750/1342 cuadros (66 s)
+  900/1342 cuadros (79 s)
+  1050/1342 cuadros (91 s)
+  1200/1342 cuadros (101 s)
+videos/er_midra_atrocidades/atlas/render/T1_casa.mp4: 1342 cuadros en 112 s
+>> 15:06:19 python videos/er_midra_atrocidades/atlas/hud.py T1_casa
+T1_casa: 1342 cuadros → C:\FabricaAnimaciones\videos\er_midra_atrocidades\atlas\final\T1_casa.mp4
+LISTO 15:14:40

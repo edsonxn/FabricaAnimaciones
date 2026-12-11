@@ -1,0 +1,58 @@
+{{Infobox Character
+| title         = Nanaya
+| japanese      = 
+| image         = ER Character Nanaya.png
+| location      = [[Midra's Manse]]
+| type          = 
+| drops         = [[Nanaya's Torch]]
+| aka           = 
+| status        = Dead
+| classification= Lady
+| race          = 
+| role          = 
+| affiliation   = [[Frenzied Flame]]
+| predecessors  = 
+| partners      = [[Midra]]
+| children      = 
+}}
+{{Quote
+| citation = Nanaya's Torch
+| text     = In a distant land, in an age long past, was born a man who failed to become the Lord of Frenzied Flame. All that remains of him is cradled gently by Nanaya.
+}}
+
+'''{{PAGENAME}}''' was a [[Characters|character]] in {{ER}}<i>:</i> {{SotE}}.
+
+==Background==
+Nanaya was the lady of [[Midra]] and lived with him in his [[Midra's Manse]] during the golden age of the [[Hornsent]].<ref name="Mad Craftsman's Cookbook">[[Mad Craftsman's Cookbook 1|Mad Craftsman's Cookbook <nowiki>[1]</nowiki>]]: ''"A record of crafting techniques left by a craftsman who served Midra, master of the manse, and Nanaya, its lady. His eyes were burned by the Flame of Frenzy."''</ref> After Midra tried to become a [[Lord of Frenzied Flame]], the Hornsent found out and damned him because the [[Frenzied Flame]] was forbidden.<ref name="Surging Frenzied Flame">[[Surging Frenzied Flame]]: ''"Spiritgrave stone burned by frenzied flame. […] Spirits are eternal, and yet frenzied flame melts them away regardless. No wonder the hornsent forbid the flame's use."''</ref> The [[Inquisitor]]s broke into his house and used [[Golden Crux]] to impale him through the right eye with a [[Greatsword of Damnation]],<ref name="Greatsword of Damnation">[[Greatsword of Damnation]]: ''"Golden greatsword that once pierced the body of Midra, master of the manse. Used by hornsent in the execution of a damnation like no other. The barbs that pierce the victim from within wind gently around the blade."''</ref> which spread open like [[Golden Arcs]].<ref name="Golden Arcs">[[Golden Arcs]]: ''"Sorcery of the inquisitors of the tower, wielded as an incantation of the spiral. A swing of the arm releases a procession of golden arcs. The arcs resemble barbs, a known symbol of coercive questioning."''</ref> When her husband was in agony after failing, like many others before him,<ref name="Midra's Flame of Frenzy">[[Midra's Flame of Frenzy]]: ''"Incantation in praise of Midra, Lord of Frenzied Flame. Summons an apparition of the Lord's head to spew frenzied flame. […] The Lord of Frenzied Flame shall take their torment, despair. Their affliction. Every sin, every curse. All melted away. Yet Midra, like others before him, was too weak to become a Lord."''</ref> to become Lord, Nanaya cradled what remained of him and told him to "endure" and so he did for a great long while.<ref name="Remembrance of the Lord of Frenzied Flame">[[Remembrance of the Lord of Frenzied Flame]]: ''"Remembrance of Midra, Lord of Frenzied Flame, hewn into the Scadutree. […] As the golden barbs inflicted eternal agony upon him, Midra held fast to Nanaya's entreaty: 'Endure.' The word was a curse."''</ref><ref name="Nanaya's Torch">[[Nanaya's Torch]]: ''"A torch made by attaching a dying flame of frenzy to a small spinal column. In a distant land, in an age long past, was born a man who failed to become the Lord of Frenzied Flame. All that remains of him is cradled gently by Nanaya."''</ref><ref name="Feeble Lord's  Flame">[[Feeble Lord's Flame]]: ''"Hold torch out in front and spit out frenzied flame. Afflicts those caught in its area of effect with madness, along with the user themselves."''</ref> She passed away in a room across the hall, but it's unclear when or why. After she died, a [[The Tarnished (Protagonist)|Tarnished Champion]] came in and drove Midra to abandon her guidance and give into the Frenzy Flame.<ref name="Midra">[[Midra]]: ''"Enough... I have endured...more than enough... I ask you forgive me, dearest Nanaya..."''</ref>
+
+==Characteristics==
+She has an insidious smile in her painting. She is dressed in fine clothes but is unfortunately dead.
+
+==Location==
+Nanaya is dead in a chair in a room in [[Midra's Manse]] in the [[Abyssal Woods]] in the [[Realm of Shadow]] in the [[Lands Between]].
+
+==Notes==
+* Nanaya dropped a [[Nanaya's Torch]] which let her summon a [[Feeble Lord's Flame]] to spread [[Madness]].<ref name="Nanaya's Torch"/><ref name="Feeble Lord's Flame"/> This attack is a smaller version of [[Midra's Flame of Frenzy]].<ref name="Midra's Flame of Frenzy"/>
+* Some say Nanaya appears expectant in her painting with Midra based on the gesture she makes with her hand over her womb.<ref name="Nanaya's Torch"/>
+* Many Tarnished champions believe Nanaya's smile looks like [[Shabriri's Woe]], a starting item associated with [[Shabriri]],<ref name="Shabriri's Woe">[[Shabriri's Woe]]: ''"Disturbing likeness of a man whose eyes have been gouged out. The corners of his mouth are upturned in an almost flirtatious manner. It is said that the man, named Shabriri, had his eyes gouged out as punishment for the crime of slander, and, with time, the blight of the flame of frenzy came to dwell in the empty sockets."''</ref> the origin of the [[Shabriri Grape]]s.<ref name="Shabriri Grapes">[[Shabriri Grape]]: ''"A yellowing, oozing eyeball of the infirm. The surface is shriveled, and the inside is squishy, not unlike a large, overly-ripe grape. Give to the blind maiden to guide her to the distant light."''</ref>
+
+==Trivia==
+* [[wp:Nanaya|Nanaya]] was an ancient Mesopotamian goddess of love.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Render Nanaya.png|Nanaya
+ER Render Nanaya01.png|Nanaya
+ER Render Nanaya02.png|Nanaya
+
+ER Render Nanaya's Torch.png|Nanaya's Torch
+
+ER Icon Weapon Nanaya's Torch.png|[[Nanaya's Torch]]
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Navbox characters}}
+
+[[Category:Characters]]
+[[Category:Frenzied Flame]]

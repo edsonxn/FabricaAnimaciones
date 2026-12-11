@@ -1,0 +1,103 @@
+{{stub}}<!-- Delete Stub when the article is finished -->{{Infobox Boss
+| title         = Jori, Elder Inquisitor
+| japanese      = 責問の古老、イオリ<br>(Sekimon no Korō, Iori)
+| image         = ER Boss Jori, Elder Inquisitor.png
+| location      = [[Darklight Catacombs]]
+| ost           = 
+| voice         = 
+| aka           = 
+| status        = 
+| classification= 
+| race          = [[Hornsent]]
+| role          = [[Inquisitor]]
+| affiliation   = [[Enir-Ilim]]
+| partners      = 
+| children      = 
+| parents       = 
+| siblings      = 
+| relatives     = 
+| descendants   = 
+| ancestors     = 
+| hp            = 30,506
+| runes         = 260,000
+| drops         = [[Barbed Staff-Spear]]
+| type          = <!--enemy, great enemy, invader, demigod, god, legend-->
+| summon        = <!--list cooperators for this fight-->
+| defense       = 
+| poise         = 
+| parry         = yes (melee attacks)
+| crit          = yes
+| strong spot   = <!-- Spot (x0.5) -->
+| weak spot     = <!-- Spot (x2.5) -->
+| weakness      = 
+| dmg standard  = 
+| dmg strike    = 
+| dmg slash     = 
+| dmg pierce    = 
+| dmg magic     = 
+| dmg fire      = 
+| dmg lightning = 
+| dmg holy      = 
+| dmg poison    = 
+| dmg rot       = 
+| dmg bleed     = 
+| dmg frost     = 
+| dmg sleep     = 
+| dmg madness   = 
+| dmg death     = 
+| res standard  = 
+| res strike    = 
+| res slash     = 
+| res pierce    = 
+| res magic     = 
+| res fire      = 
+| res lightning = 
+| res holy      = 
+| res poison    = 
+| res rot       = 
+| res bleed     = 
+| res frost     = 
+| res sleep     = 
+| res madness   = 
+| res death     = 
+}}{{Quote|text=<!-- A meaningful quote. -->|speaker=<!-- '''{{PAGENAME}}''' -->|citation=}}
+'''{{PAGENAME}}''' is an optional [[boss]] in {{SotE}}, found at the bottom of the [[Darklight Catacombs]]. This is an optional boss, but he must be defeated to access the [[Abyssal Woods]].
+
+==Background==
+<!-- This is where the boss's lore and involvement in the story should go -->
+
+<!--
+==Appearance==
+ Describe them in detail -->
+
+<!--
+==Boss Fight==
+===Moveset===
+ TABLE TEMPLATE TBA -->
+<!--
+===Phase One===
+
+===Phase Two===
+-->
+
+==Notes==
+* Summons the [[spirits]] of [[Inquisitor]]s and a [[Large Inquisitor]].
+
+==Trivia==
+* Internal name: '''GodManPriestsStaff'''
+* {{cut}} A [[Remembrances|Remembrance]] for Jori, Elder Inquisitor was [[Unused Content|cut]] from the game. The Large Inquisitor is fully opaque in the artwork, implying this may have been a traditional duo boss fight at an earlier point in development.
+
+==Gallery==
+<gallery position="center" spacing=small>
+ER Jori, Elder Inquisitor summon.png|Jori summons the Large Inquisitor Spirit
+Jor, Elder Inquisitor close up.png | A close up of his head
+MENU Knowledge 00738.png|{{cut}} [[Remembrance]] for Jori, Elder Inquisitor and a Large Inquisitor
+</gallery>
+
+==References==
+{{reflist|2}}
+{{Navbox Bosses Shadow}}
+
+[[Category:Characters]]
+[[Category:Bosses]]
+[[Category:Hornsent]]

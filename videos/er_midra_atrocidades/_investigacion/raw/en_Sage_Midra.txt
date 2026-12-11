@@ -1,0 +1,93 @@
+{{Infobox Character
+|title          = Midra, Lord of Frenzied Flame
+|japanese       = 狂い火の王、ミドラー<br>(Kurui Hi no Ō, Midorā)
+|image          = Shadow of the Erdtree promotional screenshot 11.jpg
+|aka            = Sage Midra
+|role           = [[Lord of Frenzied Flame]]
+|location       = [[Midra's Manse]]
+|status         = Suppressed
+|classification = Lord
+|affiliation    = [[Three Fingers]]
+|allegiance     = [[Frenzied Flame]]
+|partners       = [[Nanaya]]
+|voice          = 
+}}
+{{quote|text=Enough... I have endured... more than enough... I ask you forgive me, dearest Nanaya... Ahhhhhh...|speaker=Sage Midra}}
+
+'''{{PAGENAME}}''', also known as '''Sage Midra''', is an optional [[boss]] {{in|SotE}}.
+
+==Overview==
+Long ago, the great Sage Midra attempted to become a [[Lord of Frenzied Flame]]. However, he was too weak and failed.<ref name="Midra'sFlame">''The Lord of Frenzied Flame shall take their torment, despair. Their affliction. Every sin, every curse. All melted away. Yet Midra, like others before him, was too weak to become a Lord.''<br />([[Midra's Flame of Frenzy]])</ref> Pierced by the branching thorns of the [[Greatsword of Damnation]], his power was suppressed by the [[Hornsent (people)|hornsent]].<ref name="">''Spiritgrave stone burned by frenzied flame. [...] Spirits are eternal, and yet frenzied flame melts them away regardless. No wonder the hornsent forbid the flame's use.''<br />([[Surging Frenzied Flame]])</ref><ref name="WhatCrime">[[Stranded Souls|Ghost]]: ''"I beg you stop. Haven't I taken enough? Are we not brethren, common in our line? And yet, you offer only cruelty... I ask; what crime did great Midra commit?"''</ref><ref name="Damnation">''Golden greatsword that once pierced the body of Midra, master of the manse. Used by the hornsent in the execution of a damnation like no other. The barbs that pierce the victim from within wind gently around the blade.''<br />([[Greatsword of Damnation]])</ref> [[Midra's Manse]] and the dark lands of the [[Abyssal Woods]] were forbidden by the Hornsent.<ref name="Map">''Map of the abyss at the east of the Gravesite Plain. A thick forest sprawls at the depths of the ravine that is untouched even by sunlight. Known as the sanctum of Sage Midra, and is a region forbidden by the hornsent.''<br />([[Map Abyss|Map: Abyss]])</ref> It is said the eyes of those who served the sage were burned by the [[Frenzied Flame]] of [[madness]].<ref name="Cookbook">''A record of crafting techniques left by a craftsman who served Midra, master of the manse, and Nanaya, its lady. His eyes were burned by the Flame of Frenzy.''<br />([[Mad Craftsman's Cookbook 1]])</ref><ref name="Succumb">[[Stranded Souls|Ghost]]: ''"I welcome you, O uninvited guest. But must I warn, as you venture in... Heed the words of our great master, Midra. "Approach not the madness—lest ye succumb."''</ref>  Midra lingered on in perpetual suffering at the behest of his beloved [[Nanaya]].<ref name="Remembrance">''As the golden barbs inflicted eternal agony upon him, Midra held fast to Nanaya's entreaty: "Endure." The word was a curse.''<br />([[Remembrance of the Lord of Frenzied Flame]])</ref><ref name="Nanaya's Torch">''A torch made by attaching a dying flame of frenzy to a small spinal column. In a distant land, in an age long past, was born a man who failed to become the Lord of Frenzied Flame. All that remains of him is cradled gently by Nanaya.''<br />([[Nanaya's Torch]])</ref>
+
+Eventually, [[The Tarnished (Protagonist)|a Tarnished Champion]] entered Midra's manse to explore and loot it. Midra repeatedly tried to warn the Tarnished to leave, but his pleas went unheeded. Upon the Tarnished coming upon Midra's chambers, Midra chastised the Tarnished for their foolishness before attacking them, only to be brutally beaten and subdued. Finally, Midra could endure his pain no more. He pulls the sword out through his head and decapitates himself. Then, he manifests as the Lord of Frenzied Flame. The branching arms of the sword coil tightly around its central needle.<ref name="Damnation" />
+
+==Appearance==
+A feeble man wearing a yellow or gold robe with a large clasp with green gems. A golden stake is driven through his [[eye]] that continues into his body. Its barbs emerge from his torso in the shape of an [[trees|evergreen]]. He unseals the Frenzied Flame by removing the rod through his eye, decapitating himself to reveal a gazing fireball of Frenzied Flame. The barbs coil around the weapon to form his sword.
+
+==Boss Fight==
+{{Infobox Boss
+|title     = Midra, Lord of Frenzied Flame
+|japanese  = 
+|image     = ER Boss Midra.png
+|location  = [[Midra's Manse]]
+|hp        = 47,171
+|runes     = 410,000
+|drops     = [[Remembrance of the Lord of Frenzied Flame]]
+|ost            = ''The Lord of Frenzied Flame''
+}}
+===Pre-Phase===
+* You fight the feeble Lord. He is easily staggered and has low health compared to his actual fight, but can still prove dangerous with a scream AoE or grab attack if not dealt with quickly.
+===Phase One===
+*He pulls his head off and gets a fireball head of Frenzied Flame. He deals [[madness]] and swings at the player with his Greatsword, often with a mix of quick or delayed attacks.
+
+===Phase Two===
+*When Midra's health drops to about 65%, he will rise up above you and drop down for a massive explosion. After that, Midra will retain his original strings of attacks and will gain new ones that more frequently utilize madness.
+
+==Dialogue==
+{{Transcludesection|article={{PAGENAME}}/dialogue|section=:1|options=nointro}}
+
+==Notes==
+*Midra's wounds have stitches.<ref>https://x.com/Zlofsky2nd/status/1815059969789813001</ref>
+* His brooch features green gems, indicating his need for [[Endurance]].
+* Though Midra was able to endure the [[Unendurable Frenzy]],<ref>[[Unendurable Frenzy]]</ref> he had not suffered enough to reach his fullest potential.<ref>[[Sage Midra]]: ''"Enough... I have endured... more than enough... I ask you forgive me, dearest Nanaya..."''</ref>
+
+==Trivia==
+* Internal name: '''KingOfChaos''' (IDs: 5050, 5051)
+* This boss is likely inspired by the "King in Yellow", a character created by Robert W. Chambers, appearing in his 1895 book of the same name as well as several short stories.
+
+==Gallery==
+<gallery position=center spacing=small>
+ER Enemy Sage Midra Enduring.png|Sage Midra (behind)
+ER Boss Midra, Lord of Frenzied Flame.png|Midra, Lord of Frenzied Flame
+
+ER Render Midra.png|Sage Midra
+ER Render Midra01.png|Sage Midra
+ER Render Midra03.png|Midra, Lord of Frenzied Flame
+ER Render Midra04.webp|Midra, Lord of Frenzied Flame
+ER Render Midra05.png|Midra, Lord of Frenzied Flame
+ER Render Midra06.png|Midra, Lord of Frenzied Flame
+ER Render Midra07.png|Midra's brooch
+ER Render Midra08.png|Greatsword of Damnation
+ER Render Midra09.png|Greatsword of Damnation
+ER Render Midra10.png|Greatsword of Damnation
+ER Render Midra11.png|Greatsword of Damnation
+ER Render Midra12.png|Greatsword of Damnation (dagger)
+ER Render Midra13.png|Greatsword of Damnation (dagger)
+</gallery>
+<gallery position=center spacing=small widths=125>
+ER Icon Remembrance of the Lord of Frenzied Flame.png|[[Remembrance of the Lord of Frenzied Flame]]
+ER Icon Weapon Greatsword of Damnation.png|[[Greatsword of Damnation]]
+ER Icon Spell Midra's Flame of Frenzy.png|[[Midra's Flame of Frenzy]]
+</gallery>
+
+==References==
+{{Reflist|2}}
+{{Missing data}}
+
+==Navigation==
+{{Navbox Bosses}}
+[[Category:Characters]]
+[[Category:Bosses]]
+[[Category:Remembrance bosses]]
+[[Category:Frenzied Flame]]
+[[Category:Hornsent]]

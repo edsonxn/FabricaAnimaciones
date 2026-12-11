@@ -1,0 +1,31 @@
+{{Infobox Item
+| title       = Swollen Grape
+| japanese    = 膨れたブドウ <br>(Fukureta Budou)
+| image       = ER Icon Crafting Material Swollen Grape.png
+| type        = Crafting Material
+| item_effect = Crafting
+| obtained    = Exceedingly rare to find
+| buy_price   = 
+| sell_price  = 100
+| max_held    = 999
+| max_stored  = 999
+| required_for = [[Surging Frenzied Flame]]
+}}'''Swollen Grape''' is a crafting material in [[Elden Ring: Shadow of the Erdtree]].
+
+{{Description
+|EN=An eyeball of the frenzied flame that has swollen from within.<br>Material used for crafting items.
+
+Exceedingly rare to find.
+
+Marked with fingerprint burns, proof of having being touched directly by the Three Fingers' embrace.
+
+|JP=内側から膨れ上がった、狂い火の瞳<br>アイテム製作に用いる素材のひとつ
+
+稀にしか見ることはできない
+
+三本指の抱擁を、直に受けた証として<br>指痕の火傷が刻まれている
+}}
+==Acquisition==
+*Found as loot and dropped by [[Aging Untouchable|Aging Untouchables]].
+
+{{Navbox Crafting Materials}}

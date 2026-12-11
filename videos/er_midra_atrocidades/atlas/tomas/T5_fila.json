@@ -1,0 +1,187 @@
+{
+ "anclas": {
+  "ent": [
+   0.506,
+   0.713,
+   0.5
+  ],
+  "gra": [
+   0.5083,
+   0.7275,
+   0.5
+  ]
+ },
+ "desenfoque": [
+  [
+   0.0,
+   8
+  ],
+  [
+   4.36,
+   9
+  ],
+  [
+   14.787,
+   9
+  ]
+ ],
+ "estrella": [
+  "«una fila de cuerpos. Decapitados. Con el cuello ensartado en púas doradas» → diez siluetas de rodillas se alzan frente a la entrada y una púa dorada les sube por el cuello, una tras otra, con su destello → principio 1"
+ ],
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 14.787,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/er_midra_atrocidades/atlas/papel/sombras_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.5858,
+     0.6504
+    ],
+    [
+     0.548,
+     0.676
+    ],
+    [
+     0.528,
+     0.694
+    ],
+    [
+     0.514,
+     0.706
+    ],
+    [
+     0.507,
+     0.711
+    ]
+   ],
+   "t0": 0.4,
+   "dur": 2.2,
+   "color": "#e9d6a0",
+   "borde": "#2a1e10",
+   "ancho": 0.4,
+   "guion": 1.6,
+   "hueco": 0.7,
+   "punta": true,
+   "puntaColor": "rgba(255,235,180,1)",
+   "puntaColor2": "rgba(255,200,90,0)"
+  },
+  {
+   "tipo": "picas_md4",
+   "estrella": true,
+   "de": [
+    0.4985,
+    0.7105
+   ],
+   "a": [
+    0.5155,
+    0.7092
+   ],
+   "n": 10,
+   "tam": 0.34,
+   "t0": 4.06,
+   "dur": 1.3,
+   "ensarta": 5.9
+  },
+  {
+   "tipo": "jugador_md1",
+   "ruta": [
+    [
+     10.362,
+     0.514,
+     0.705
+    ],
+    [
+     12.54,
+     0.507,
+     0.714
+    ],
+    [
+     13.66,
+     0.5083,
+     0.7275
+    ]
+   ],
+   "tam": 0.35,
+   "op": [
+    [
+     10.312,
+     0
+    ],
+    [
+     10.412,
+     1
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.528,
+   "v": 0.692,
+   "dist": 34,
+   "incl": 56,
+   "giro": -6
+  },
+  {
+   "t": 2.36,
+   "u": 0.51,
+   "v": 0.708,
+   "dist": 20,
+   "incl": 54,
+   "giro": -2
+  },
+  {
+   "t": 4.66,
+   "u": 0.507,
+   "v": 0.7105,
+   "dist": 7.5,
+   "incl": 46,
+   "giro": 0
+  },
+  {
+   "t": 6.3,
+   "u": 0.507,
+   "v": 0.7105,
+   "dist": 6.2,
+   "incl": 44,
+   "giro": 2
+  },
+  {
+   "t": 7.922,
+   "u": 0.507,
+   "v": 0.7105,
+   "dist": 6.2,
+   "incl": 44,
+   "giro": 2
+  },
+  {
+   "t": 10.262,
+   "u": 0.507,
+   "v": 0.716,
+   "dist": 6.0,
+   "incl": 50,
+   "giro": -2
+  },
+  {
+   "t": 14.787,
+   "u": 0.5083,
+   "v": 0.723,
+   "dist": 5.6,
+   "incl": 52,
+   "giro": -4
+  }
+ ]
+}

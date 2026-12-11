@@ -1,0 +1,108 @@
+{{stub}}[[File:ER Custom Icon Three Fingers.png|thumb]]
+{{Quote|text=It is not to be meddled with.<br>It is chaos, devouring life and thought unending.|speaker=Melina
+}}
+The '''Frenzied Flame''' (狂い火, ''Kurui Hi''), also called '''Yellow Flame of Frenzy''' (黄色い狂い火, ''Kiiroi Kurui Hi'')<ref>[[The Flame of Frenzy]]</ref><ref>[[Frenzied Burst]]</ref><ref>[[Inescapable Frenzy]]</ref><ref>[[Unendurable Frenzy]]</ref><ref>[[Vyke's War Spear]]</ref> and '''Yellow Flame of Chaos''' (混沌の黄色い火, ''Konton no Kiiroi Hi''),<ref>[[Merchant Kalé]]'s unused dialogue: ''"O Three Fingers, throw wide the door. Please, bestow unto me the yellow flame of chaos. A frenzied flame to melt away the curses, suffering and despair. And the Order, entire. May chaos take the world."''</ref> is a force that manifests in the eyes of those stricken by maddening grief and suffering. It is feared by many for its uncanny ability to destroy individuality, capable of melting away even eternal spirits. Those deeply stricken by its folly develop an insatiable need to spread its influence further, willingly seeking to infect others with it. These afflicted, known by some as [[Chaos Followers]], yearn for the arrival of their [[Lord of Frenzied Flame|lord]] so that they may incinerate all that divides and distinguishes.
+
+==Overview==
+One of the unique properties of the flame, destroying individuality, manifests mainly in its ability to seemingly brainwash those it has afflicted. Many afflicted repeat the same cries and phrases despite never having interacted with one another (the most notable of these phrases being ''"Melt it all away..."'' and ''"May chaos take the world!"'' repeated ad nauseam). Seemingly blending their minds into a single, hivemind-like state.
+
+A chosen few of those afflicted are capable of transforming into the [[Lord of Frenzied Flame]] after an apparent death, or some sort of transformation or rebirth process, it's not clearly stated and left to speculation. The strength of a lord can seemingly vary depending on who its original host was, with several individuals having proven capable of becoming one. However many of the afflicted were either too non-committal or physically feeble to accomplish anything, causing them to be considered frauds and failures in the eyes of their followers. Once a Lord of Frenzied Flame manifests, the head of the original host is replaced by a black hole with yellow flames spewing out of its core, completely erasing any trace of the original host's identity. However, if the Tarnished manages to inherit the flame, it's unclear whether his identity is truly erased. Given his ability to subdue demigods and gods like the Elden Beast, it is plausible that he did not succumb to the Flame, but instead mastered it—fusing with it rather than being consumed.
+
+The origins of the flame are unclear, as the flame itself is said to have made its first appearance in the empty eye sockets of [[Shabriri]], after his eyes were gouged out in punishment for slander. However, its incantations, the most powerful means that the flame manifests itself through, are also said to have come from the [[Three Fingers]]. It is also the clasp of Three Fingers that appoints a specific subject to become a Lord of Frenzied Flame.
+
+Even without direct influence of the Three Fingers, the flame is capable of appearing on its own in sites of great suffering, such as the [[Ninth Mt. Gelmir Campsite|ninth campsite]] of [[Mt. Gelmir]], where it has appeared in the eyes of [[Leyndell Soldier|Leyndell Soldiers]] suffering from the trauma of a particularly appalling battle. It has also appeared in the eyes of the surface-dwelling [[Nomadic Merchants]], and while they are unable to settle and are forced to move around the lands constantly, their relative freedom gives them enough comfort to endure only minor symptoms, allowing some of them to have fairly normal conversations with passersby. They utter the mantras of the Chaos Followers only when attacked or dying.
+
+Some have willingly pursued the Frenzied Flame in an attempt to use it as a powerful weapon, however every attempt to control the flame has ended in failure and left those who pursued it irreparably psychologically damaged. That said, even if the Tarnished chooses to purge himself from the Flame, he can still use the frenzy incantations in the pure form of a weapon, yet still susceptible to madness, however.  
+
+In a cruel twist of fate, the fear the world has for the flame has only supported its growth, as any attempt to quell it through the punishment and subjugation of its subjects has only intensified and worsened their symptoms, allowing the flame to fester more deeply into its hosts, becoming more powerful and widespread as their suffering increases. Primary example of this being the [[Golden Order|Golden Order's]] punishment of the [[Great Caravan]], after they were accused of heretical beliefs, and the [[Hornsent (people)|Hornsent's]] damnation of [[Midra, Lord of Frenzied Flame|Midra]] and his entourage, after their attempt of studying of the flame. Both events would eventually lead to the near-or-complete successful manifestation of the [[Lord of Frenzied Flame]]. 
+<!--==Known Patients==
+*[[Three Fingers]]
+*[[Shabriri]]
+*[[Lightseeker Hyetta]]
+*[[Roundtable Knight Vyke]]
+*The [[Player]]
+===Enemies===
+Certain non-tarnished enemies have been afflicted with the frenzied flame and thus transformed into inadvertent worshipers of the [[Three Fingers]] and the flame of frenzy. Many are defined by their burning, yellow eyes and their ability to cast Three Finger [[Incantations]] as well as the ability to be healed by [[Frenzyflame Stone|Frenzyflame Stones]].
+* [[Frenzied Rat]]
+* [[Frenzied Commoner]]
+* [[Frenzied Flame Foot Soldier]]
+* [[Frenzied Flame Soldier]]
+* [[Frenzied Flame Knight]]
+* [[Frenzied Troll]]
+* [[Frenzied Miranda Sprout]]
+* [[Frenzied Miranda Blossom]]
+* [[Nomad]]
+* [[Nomad Ashes]]
+-->
+
+==Trivia==
+* The flame's ability to blend minds together may have been more apparent in an earlier version of {{ER}}. As the brotherhood of [[Nomadic Merchants]] that can be encountered throughout the world would mention that they fear going to sleep, as while asleep, they would feel as if their minds would rapidly drift and switch between each other, leaving all of them bewildered and confused on who they really are when they wake up.
+
+==Gallery==
+<div class="mw-collapsible mw-open" style="width:100%">
+
+==Relevant Items==
+'''Items related to or referencing the Frenzied Flame'''
+<Gallery widths="125">
+ER Icon weapon Frenzied Flame Seal.png|[[Frenzied Flame Seal]]
+ER Icon Tool boluses clarifying.png|[[Clarifying Boluses]]
+ER Icon Tool Frenzyflame Stone.png|[[Frenzyflame Stone]]
+ER Icon Key Item Miquella's Needle.png|[[Miquella's Needle]]
+<!--ER Icon pot roped POTNAME.png|[[
+<!--ER Icon Tool TOOLNAME.png|[[
+<!--ER Icon Remembrance of the Starscourge.png|[[Remembrance of the Starscourge]]
+ER Icon Ash Nomad Ashes.png|[[Nomad Ashes]]
+ER Icon material yellow ember.png|[[Yellow Ember]]
+ER Icon material eye of yelough.png|[[Eye of Yelough]]
+
+ER Icon Book frenzied's cookbook.png|[[Frenzied's Cookbook 1|Frenzied's<br> Cookbook 1]]|link=Frenzied Cookbook 1
+ER Icon Book frenzied's cookbook.png|[[Frenzied's Cookbook 2|Frenzied's<br> Cookbook 2]]|link=Frenzied Cookbook 2
+
+ER Icon Spell The Flame of Frenzy.png|[[The Flame of Frenzy]]
+ER Icon Spell Unendurable Frenzy.png|[[Unendurable Frenzy]]
+ER Icon Spell Frenzied Burst.png|[[Frenzied Burst]]
+ER Icon Spell Howl of Shabriri.png|[[Howl of Shabriri]]
+ER Icon Spell Inescapable Frenzy.png|[[Inescapable Frenzy]]
+
+ER Icon weapon Vyke's War Spear.png|[[Vyke's War Spear]]
+
+ER Icon shield Flame Crest Wooden Shield.png|[[Flame Crest Wooden Shield]]
+ER Icon shield Fingerprint Stone Shield.png|[[Fingerprint Stone Shield]]
+
+ER Icon Armor Nomadic Merchant's Chapeau.png|[[Nomadic Merchant's Chapeau]]
+ER Icon Armor Fingerprint Helm.png|[[Fingerprint Helm]]
+ER Icon Armor Nomadic Merchant's Finery.png|[[Nomadic Merchant's Finery]]
+ER Icon Armor Nomadic Merchant's Finery (Altered).png|[[Nomadic Merchant's Finery (Altered)]]
+ER Icon Armor Fingerprint Armor.png|[[Fingerprint Armor]]
+ER Icon Armor Fingerprint Armor (Altered).png|[[Fingerprint Armor (Altered)]]
+ER Icon Armor Fingerprint Gauntlets.png|[[Fingerprint Gauntlets]]
+ER Icon Armor Nomadic Merchant's Trousers.png|[[Nomadic Merchant's Trousers]]
+ER Icon Armor Fingerprint Greaves.png|[[Fingerprint Greaves]]
+
+ER Icon Talisman Shabriri's Woe.png|[[Shabriri's Woe]]
+ER Icon Info feather white.png|[[Note: Frenzied Flame Village]]
+ER Icon Info feather tricolor.png|[[Note: The Lord of Frenzied Flame]]
+ER Icon Info feather white.png|[[Note: Miquella's Needle]]
+</gallery>
+</div>
+===Screenshots===
+<gallery>
+Eldenringailingvillage.jpeg|The [[Ailing Village]] of Callu. Home to several madness afflicted commoners.
+Frenzy Vil 2.png|The [[Frenzied Flame Village]]. An even larger settlement of ailing inhabitants.
+Frenzy Tower 5.png|Afflicted commoners manifesting the flame of frenzy through a collective chant of despair.
+Frenzy tower.png|The resulting flame.
+<!--Frenzy Tower 3.png|
+</gallery>
+
+==See Also==
+* [[Blackflame]]
+* [[Bloodflame]]
+* [[Ghostflame]]
+* [[Giants' Flame]]
+
+==References==
+{{Reflist|2}}
+
+[[Category:Concepts]]
+[[Category:Lore]]
+[[Category:Outer Gods]]

@@ -1,0 +1,53 @@
+{{Arma
+|nombre = 
+|imagen = {{PAGENAME}}.png
+|tipo de arma = Espadón
+|tipo de daño = Estándar/Perforación
+|Habilidad = Ensartado dorado
+|Consumo = 21 (- 10)
+|Mejora = 
+|Daño físico = 123
+|Protección contra daño físico = 58
+|Daño mágico = 0
+|Protección contra magia = 31
+|Daño por fuego = 0
+|Protección contra fuego = 31
+|Daño por rayo = 0
+|Protección contra rayo = 31
+|Daño sagrado = 79
+|Protección contra sagrado = 42
+|Golpe crítico = 100
+|Estabilidad = 39
+|Rango = 
+|Hechicería = 
+|Encantamiento = 
+|Bonus de fuerza = D
+|Bonus de destreza = E
+|Bonus de inteligencia = -
+|Bonus de fe = D
+|Bonus de arcano = -
+|Requisitos de fuerza = 20
+|Requisitos de destreza = 15
+|Requisitos de inteligencia = -
+|Requisitos de fe = 20
+|Requisitos de arcano = -
+|Efectos = 
+|Peso = 8.0
+|Venta = 
+|Compra = 
+}}
+El '''{{PAGENAME}}''' es un espadón en ''[[Elden Ring]]: [[Shadow of the Erdtree]]''.
+
+==Descripción==
+{{Descripción
+|ES=Espadón dorado que, en una ocasión, perforó el cuerpo de Midra, maestro de la casa parroquial. Lo usaron los cornamentados en una maldición sin igual.
+
+Las púas que perforan a la víctima desde el interior serpentean suavemente alrededor de la hoja.
+
+Habilidad única: Ensartado dorado<br />Da un salto antes de ensartar al enemigo desde arriba. Si tienes éxito, las púas del arma saldrán disparadas para atormentar al enemigo desde dentro; en caso contrario, vuelve a pulsar para lanzar las púas en el área. La imagen recuerda extrañamente a la Orden Dorada.
+}}
+
+==Obtención==
+Intercambiando el [[Recuerdo del Señor de la Llama Frenética]] con la [[Lectora de Dedos Enia]].
+
+[[Categoría:Espadones (SotE)]]

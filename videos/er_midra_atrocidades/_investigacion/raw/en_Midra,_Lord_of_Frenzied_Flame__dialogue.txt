@@ -1,0 +1,40 @@
+{{main|Sage Midra}}
+This is the dialogue page for [[Sage Midra]], a [[characters|character]] in {{SotE}}.
+<section begin=":1"/>
+{| class = "article-table centerheaders mw-collapsible mw-collapsed" style = "min-width:40%;"
+| style = "text-align:left; background-color:black; color:white;" | '''English Dialogue''' &nbsp;
+
+|-
+! <!--Section 10402-00-->Entering [[Midra's Manse]]
+|-
+| Leave now...
+|-
+| Come no closer...
+|-
+| No closer I say—the madness wells!
+
+|-
+! <!--Section 10403-00-->Approaching from [[Second Floor Chamber]]
+|-
+| Nyaaargh!
+
+|-
+! <!--Section 10404-00-->Entering the [[Discussion Chamber]]
+|-
+| The depths of your foolishness!
+
+|-
+! Cutscene after First Phase
+|-
+| Enough...
+|-
+| I have endured... more than enough...
+|-
+| I ask you forgive me, dearest Nanaya...
+|-
+| Ahhhhhh...
+|-
+| Ahh...
+|}<section end=":1"/>
+
+[[Category:Elden Ring dialogue]]

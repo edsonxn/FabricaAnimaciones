@@ -1,0 +1,17 @@
+  espero GPU: turno de mx_sin_efectivo (llegó 14:14, antes que este)
+  espero GPU: python  videos/mx_sin_efectivo/codigo/render.py reel
+  espero GPU: turno de huanusco_diorama (llegó 14:15, antes que este)
+  espero GPU: turno de wow_raros_20_50 (llegó 14:15, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/wow_raros_20_50/atlas/tomas/at_gancho_b.json videos/wow_raros_20_50/atlas/render/_3d/at_gancho_b.mp4
+>> 14:20:39 python nucleo/atlas3d/render.py videos/er_midra_atrocidades/atlas/tomas/T1_casa.json videos/er_midra_atrocidades/atlas/_cuadros/T1c --cuadros 34.6 35.5 37.0 42.2 42.6 43.4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-31): warning X35
+videos/er_midra_atrocidades/atlas/_cuadros/T1c\a3d_T1_casa_34.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1c\a3d_T1_casa_35.50.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1c\a3d_T1_casa_37.00.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1c\a3d_T1_casa_42.20.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1c\a3d_T1_casa_42.60.jpg
+videos/er_midra_atrocidades/atlas/_cuadros/T1c\a3d_T1_casa_43.40.jpg
+LISTO 14:20:49

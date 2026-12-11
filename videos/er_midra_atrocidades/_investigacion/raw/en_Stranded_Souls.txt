@@ -1,0 +1,447 @@
+{{Infobox Character
+| title         = Stranded Soul
+| japanese      = 
+| image         = Stranded Soul Dectus.png
+| location      = [[Lands Between]]
+| type          = 
+| voice         = 
+| aka           = 
+| status        = [[Spirit]]
+| classification= 
+}}
+{{Quote
+| citation = Church of the Eclipse
+| speaker  = Stranded Soul
+| text     = Ohh great sun! Frigid sun of Sol! Surrender yourself to the eclipse! Grant life to the soulless bones!
+}}
+
+The '''Stranded Souls''' are the [[spirits]] of nameless [[characters]] in {{ER}} and {{ER}}<i>:</i> {{SotE}}.
+
+==Overview==
+Stranded Souls can be found throughout the [[Lands Between]], offering short pieces of dialogue which serve to add context to the lore and story.  These spirits are translucent, and they take on a variety of appearances based on the inhabitants of the Lands Between, such as [[commoner]]s and [[Noble Sorcerer]]s.
+
+The Stranded Souls always face directly toward whatever it is they are speaking about.
+
+== Dialogue ==
+Each entry in this table is for a different Stranded Soul, with their location stated in the left column.
+{| class="mw-collapsible article-table"
+!Dialogue
+!Dialogue (Japanese)
+!Location
+|-
+|<p>Brave Tarnished. Take the plunge.</p><p>Of learning, and remembrance.</p><p>Recall the arts of war. And your warrior's blood.</p>
+|<p>…褪せ人よ。飛び降りるがよい</p><p>そして学び、思い出すがよい</p><p>戦う術を。自らが戦士であることを</p>
+|style="text-align:center"|[[File:ER NPC Closeup Stranded Soul Stranded Graveyard.png|200px]]<br>[[Stranded Graveyard]]
+|-
+|<p>A proper death means returning to the Erdtree.</p><p>Have patience. Until the time comes...and the roots call to you.</p>
+|<p>…正しい死とは、すなわち、黄金樹に還ることなり</p><p>待ちなさい。根が貴方を呼ぶ、そのときまで…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Stormfoot Catacombs.png|200px]]<br>[[Stormfoot Catacombs]]
+|-
+|<p>The mausoleum prowls. Cradling the soulless demigod.</p><p>O Marika, Queen Eternal. He is your unwanted child.</p>
+|<p>…霊廟がさまよっている。魂無きデミゴッドを抱いて</p><p>おお、永遠の女王マリカよ。貴女の、醜い落とし子を抱いて</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Church of Pilgrimage.png|200px]]<br>[[Church of Pilgrimage]]
+|-
+|<p>O Sapling! Sweet sapling of glorious gold.</p><p>Has your crystal teardrop ripened?</p>
+|<p>…子樹よ。ああ、偉大なる黄金の子樹よ</p><p>結晶の雫は、もう満ちただろうか？<p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Waypoint Ruins.png|200px]]<br><p>Limgrave, overlooking Mistwood</p>
+|-
+|<p>Unthinkable. Our hallowed resting place is violated.</p><p>To refuse the Erdtree's call to return, to live within Death... Sickening.</p>
+|<p>…なんということだ。我らの死地が穢れている</p><p>おぞましい。黄金樹に還るを拒み、死んでなお生きるなどと</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Deathtouched Catacombs.png|200px]]<br>Outside the Death-Touched Catacombs
+|-
+|<p>The demi-humans wax wroth, now their mother's been taken...</p><p>Where are you, Lord Kenneth?</p><p>The knight...bedeviled by blood.</p>
+|<p>…猛っている。母を攫われた亜人どもが</p><p>どこにいらっしゃいますか、ケネス様</p><p>あの騎士は、血に狂っています…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Fort Haight West.png|200px]]<br>Mistwood, near Fort Haight
+|-
+|<p>Please, help me. I'm of noble blood.</p><p>If those hideous mongrels eat me, I'll be forever marred...</p><p>Anything but that, please! Think of the disgrace!</p>
+|<p>…ああ、助けてくれ。俺は貴族なんだ</p><p>あいつらに、混ざりものどもに喰われたら、俺も永遠に…</p><p>ああ、それだけは嫌だ、穢さないでくれ！</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Castle Morne.png|200px]]<br>[[Castle Morne]]
+|-
+|<p>All I wanted was to fight. To fight, as a warrior, to the last...</p><p>So, why? Why, O guidance of grace, will this door not open?</p>
+|<p>…我が最期に、戦いを。戦士としての戦いを</p><p>祝福の導きよ、だのになぜ、この扉は開かぬのだ…</p>
+|style="text-align:center"|<!--[[File:ER NPC Stranded Soul Limgrave Colosseum.png|200px]]<br>-->Outside the [[Limgrave Colosseum]] <small><br>(Note: {{cut}} as of Patch 1.08 this ghost is no longer present)</small>
+|-
+|<p>Maiden, dear maiden, where are you?</p><p>Please, take my grapes.</p>
+|<p>巫女様、巫女様、どこにいらっしゃいますか？</p><p>どうか、私のブドウをお受け取り下さい</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Stormveil.png|200px]]<br>Stormveil Castle, past throne room
+|-
+|<p>Ohh, there it is, the tower!</p><p>Finally, I can return. To our home, bathed in rays of gold!</p>
+|<p>…おお、あれが、あの塔がそうなのか</p><p>やっと帰れるのか。黄金樹の麓、我が故郷に！</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Tombsward.png|200px]]<br>Weeping Peninsula, near the Fourth
+Church of Marika
+|-
+|<p>This village is done for.</p><p>Please, even if it's just you, old Albus, hide well and still your breath.</p>
+|<p>…この村は、もうおしまいじゃ</p><p>ああ、アルバス老。貴方だけでも、どうか、息を潜めて…<p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Albinauric Village.png|200px]]<br>[[Albinauric Village]]
+|-
+|<p>Ahh, Lord Vyke, it seems that you were no lord, after all.</p><p>Then where is he? Our true Lord, our Lord of Frenzied Flame.</p><p>We beg of you, incinerate all that divides and distinguishes.</p><p>Ahh, may chaos take the world!</p>
+|<p>…ああ、ヴァイク様、貴方は王ではなかったのですね</p><p>どこにおわす？我らの王、狂い火の王よ</p><p>我らを別け、隔てる全てを、焼き溶かしてくだされ</p><p>ああ、世に混沌のあらんことを！</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Frenzied Flame Village.png|200px]]<br>[[Frenzied Flame Village]]
+|-
+|<p>Ahh, the puppets...</p><p>The puppets besiege us...</p>
+|<p>…ああ、傀儡だ…</p><p>傀儡どもが、襲ってくる…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Liurnia Highway North.png|200px]]<br>[[Liurnia Highway North]]
+|-
+|<p>Raya Lucaria, hallowed hall dedicated to the study of magic.</p><p>Why shut your doors to me? Am I barred from donning the crown of stone?</p>
+|<p>…レアルカリア、尊大なる魔術の学び舎よ</p><p>なぜ、その門を閉ざす？私は、輝石頭を被れぬのか？</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Gate Town Bridge.png|200px]]<br>Near the Gate Town Bridge Site of Grace
+|-
+|<p>Ahh, Iji, forgive me.</p><p>These royal grounds were placed in our trust,</p><p>but we stood no chance.</p>
+|<p>…ああ、イジー様、申し訳ございません</p><p>この王家の地を、お預かり致しましたのに</p><p>私たちは、何もできませんでした…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Kingsrealm Ruins.png|200px]]<br>[[Kingsrealm Ruins]]
+|-
+|<p>O Celestial Globe, transmit to posterity. The wisdom of the moon and stars.</p><p>And obscure, forever, the transgressions of the princess.</p>
+|<p>…天球儀よ、後世に伝え給え。星と月の理を</p><p>そして、永遠に隠し給え。王女の罪を</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Carian Study Hall.png|200px]]<br>[[Carian Study Hall]]
+|-
+|<p>Lady Ranni, we have long awaited you.</p><p>I pray for your house's swift revival.</p><p>May the full moon shine upon Caria.</p>
+|<p>…ラニ様、ずっと、お待ちしておりました</p><p>どうか、王家の復興を</p><p>カーリアに、満月あれ…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Caria Manor.png|200px]]<br>[[Carian Manor]]
+|-
+|<p>Come out, one and all, from the darkness underground.</p><p>And let us offer unto the maiden our eyes.</p>
+|<p>…さあ皆、暗い地下から出ておいで</p><p>巫女様に、我らのブドウを差し上げよう</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Purified Ruins.png|200px]]<br>[[Purified Ruins]]
+|-
+|<p>Ahh, the poor fellow...gone perfectly mad.</p><p>Love...revenge...the frenzied flame melts it all away...</p>
+|<p>…ああ、あのお方は、狂っていなさる</p><p>愛も、復讐も、狂い火に焼き溶かされていなさる</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Revenger's Shack.png|200px]]<br>Near Revenger's Shack
+|-
+|<p>It's there, somewhere.</p><p>Another path, leading back to the foot of the Erdtree.</p><p>An ancient tunnel.</p>
+|<p>…きっと、どこかにあるはずだ</p><p>黄金樹の麓に戻る、もうひとつの道</p><p>…古い坑道が</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Grand Lift of Dectus.png|200px]]<br>[[Grand Lift of Dectus]]
+|-
+|<p>Eek... I hear a festive melody...</p><p>No, no, don't skin me...</p><p>My hide is filthy, I swear...</p>
+|<p>…ひぃ…、祝祭の歌が聞こえてくる…</p><p>…嫌だ、嫌だ…、剥がないでおくれ…</p><p>俺の皮は、穢れているぞ…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Windmill Village.png|200px]]<br>[[Dominula, Windmill Village]]
+|-
+|<p>Ohh, Erdtree, great Erdtree.</p><p>The Golden Order itself, unwavering, stretched to the sky.</p><p>Confer your guidance. To our Elden Lord.</p><p>To put this weary world to rights...</p>
+|<p>…おお、黄金樹、黄金樹よ</p><p>揺るぎなく聳える、黄金の律よ</p><p>どうか導き給え。我らの、エルデの王を</p><p>そして、世界に修復を…</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Altus Highway Junction.png|200px]]<br>Near Altus Highway Junction Site of Grace
+|-
+|<p>Lord Rykard...</p><p>If this putrid field of death is what your blasphemy would bring,</p><p>then I can no longer abide.</p><p>No one can.</p>
+|<p>…ライカード、我が主よ</p><p>これが、この穢れた戦場が、お前の望む冒涜ならば</p><p>私はもう、付いてゆけぬ</p><p>誰も、お前には付いてゆかぬぞ…</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Road of Iniquity.png|200px]]<br>Near the entrance to Volcano Manor
+|-
+|<p>House Marais is ruined...</p><p>Just deserts, for falling for that severed harpy.</p><p>No surprise that guilty cretin took the castle and our storied sword...</p>
+|<p>…マレー家は、もう終わりじゃ…</p><p>汚らわしい、欠け身の醜女などに心奪われるから</p><p>あのような咎人に、城と宝剣を奪われるのじゃ…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Shaded Castle.png|200px]]<br>[[Shaded Castle]]
+|-
+|<p>Eek...! The wretched fools...</p><p>They'll never find me.</p><p>Heh heh... I'll survive, I swear it.</p><p>I'll soon be back at the Volcano Manor.</p>
+|<p>ひ、ひひ…、愚かな連中よ…</p><p>お前たちに、見つけられるものか…</p><p>ひ、ひひ…、私だけは、生き延びてやる</p><p>火山館に戻ってやるのだ…</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Fort Laiedd.png|200px]]<br>[[Fort Laiedd]]
+|-
+|<p>Sublime, I tell you.</p><p>The very first flower of Aeonia bloomed on this very spot.</p><p>Malenia, may you blossom into a goddess.</p>
+|<p>…尊いことじゃ</p><p>エオニアの最初の花は、正にこの地で咲いたのじゃ</p><p>…マレニア様、貴女は女神になりなさるのじゃ</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Smouldering Wall.png|200px]]<br>East of Smouldering Wall Site of Grace
+|-
+|<p>Convene the festival of war.</p><p>Honor General Radahn, with a warrior's glory.</p><p>It's in your hands, Sir Jerren...</p>
+|<p>…祭りを、戦祭りを…</p><p>そしてラダーン将軍に、戦士の誉れを…</p><p>頼みましたぞ、ジェーレン殿…</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Fort Gael.png|200px]]<br>[[Fort Gael]]
+|-
+|<p>Let me see it, if only one last time.</p><p>Your splendid blade, dancing amongst the scarlet rot.</p>
+|<p>…どうか、もう一度だけ見せておくれ</p><p>朱い腐敗に舞い踊る、貴女の美しい剣を</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Swamp of Aeonia.png|200px]]<br>East of Aeonia Swamp Shore Site of Grace
+|-
+|<p>I'm dry, dry as a bone...</p><p>Fool dragon, surrender your strength.</p><p>Let me feast on your heart.</p>
+|<p>…渇く、渇くぞ…</p><p>…竜よ、お前たちの力を寄越せ</p><p>その心臓を、喰らわせろ…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Dragonbarrow.png|200px]]<br>Dragonbarrow, near Divine Tower of Caelid
+|-
+|<p>It's rotting.</p><p>Everything, rotting scarlet.</p><p>The very earth that Caelid rests upon, and Sellia, town of sorcery.</p><p>The end is nigh, for us all.</p>
+|<p>…腐っていく</p><p>何もかも、朱く腐っていく…</p><p>ケイリッドの地も、魔術街サリアも</p><p>もう、すべて終わりなのじゃ…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Rotview Balcony.png|200px]]<br>[[Rotview Balcony]]
+|-
+|<p>Ohh great sun! Frigid sun of Sol!</p><p>Surrender yourself to the eclipse!</p><p>Grant life to the soulless bones!</p>
+|<p>…おお太陽よ！ソールの冷たい太陽よ！</p><p>どうか、蝕まれ給え</p><p>魂無き骸に再誕をっ…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Church of the Eclipse.png|200px]]<br>Castle Sol, Church of the Eclipse
+|-
+|<p>Lord Miquella, forgive me.</p><p>The sun has not been swallowed. Our prayers were lacking.</p><p>Your comrade remains soulless...</p><p>I will never set my eyes upon it now...</p><p>Your divine Haligtree...</p>
+|<p>…申し訳ありませぬ、ミケラ様</p><p>まだ、太陽は蝕まれませぬ。我らの祈りが弱いばかりに</p><p>貴方の友は、魂無きままなのです…</p><p>…もう、見ることは叶わないでしょう</p><p>貴方の聖樹を</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Castle Sol Rooftop.png|200px]]<br>After Castle Sol Rooftop Site of Grace
+|-
+|<p>Show me the path, O gentle lights.</p><p>The promised path to the Haligtree!</p>
+|<p>…光よ、我に道を示したまえ</p><p>約束の聖樹への道を！</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Consecrated Snowfield.png|200px]]<br>Start of Consecrated Snowfield
+|-
+|<p>... Only... a little further now...</p><p>Show me the path, O gentle lights... the path to Elphael.</p>
+|<p>…ああ、きっと、あと少しだ</p><p>光よ、我に示したまえ…、エブレフェールへの道を…</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Inner Consecrated Snowfield.png|200px]]<br>West of the Consecrated Snowfield Catacombs
+|-
+|<p>Mohg, you rotten Omen. Your blood is cursed.</p><p>Give him back.</p><p>Give Lord Miquella back!</p><p>How dare you lay hands on such precious flesh!</p>
+|<p>…モーグ、呪われた血の忌み子めが</p><p>…返せっ</p><p>ミケラ様を、返せっ…</p><p>玉のお身体、お前ごときが触れてよいものか…</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Consecrated Snowfield Forest.png|200px]]<br>Consecrated Snowfield, pointing 
+towards the location of the teleporter
+
+leading to Mohgwyn Palace
+|-
+|<p>Lord of Blood, your eminence.</p><p>I beg you, grant me a seat at the table of the dynasty.</p><p>Long live the Mohgwyn Dynasty.</p><p>Long live! The Mohgwyn Dynasty!</p>
+|<p>…おお、偉大なる血の君主よ</p><p>どうか私めを、王朝の末席に加え給え</p><p>モーグウィン王朝、万歳</p><p>モーグウィン王朝、万歳っ！</p>
+|style="text-align:center"|[[File:ER NPC Stranded Soul Nokron.png|200px]]<br>Siofra River, after Mimic Tear
+|-
+|<p>Behold. The Erdtree yet stands.</p><p>Tall and unwavering, mindless of the scorch of the flame of ruin.</p><p>Hahah, Hahah...</p><p>Then, we are yet Golden Ones.</p>
+|<p>…見よ。黄金樹は、まだ立っている<</p><p>滅びの火に焼かれても、揺るがず聳えている</p><p>はは、ははは…</p><p>ならば、我らはまだ、黄金の民なのだ…</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Ashen Capital.png|200px]]<br>Near Leyndell, Capital of Ash Site of Grace
+|-
+|<p>He is returned! The Lord has returned at long last.</p><p>Our very first lord, to brandish the Elden Ring once more...</p>
+|<p>…帰還じゃ。待ちわびた、王の帰還じゃ</p><p>最初の王が、もう一度、エルデンリングを掲げるのじゃ…</p>
+| style="text-align:center"|[[File:ER NPC Stranded Soul Erdtree Sanctuary.png|200px]]<br>Near the Erdtree Sanctuary Site of Grace 
+after killing Sir Gideon Ofnir, the All-Knowing
+
+|}
+
+==Shadow of the Erdtree==
+Each entry in this table is for a different Stranded Soul, with their location stated in the left column.
+{| class="mw-collapsible article-table"
+!Dialogue
+!Dialogue (Japanese)
+!Location
+|-
+|O Bayle, tyrant drake, do your wounds yet ache?
+Is your fury still yet to crest its zenith?
+Hurry, hurry, and lay it all to waste!
+Lay waste to the proud, the conceited, each, ev'ry last one of that arrogant lot.
+|
+……
+…ベール、我が暴君よ。まだ傷は癒えぬのか
+お前の滾りは、まだ満ちていないのか
+はよう、はよう、壊しておくれ
+すべてを！思いあがった、尊大と傲慢を！
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+Oh, how it hurts...from very tip to toe...
+Aaah... Nnngh...
+Help me, I must ask... Am I human still?
+Is that the reason...I yet suffer so?
+|……
+…痛い。体中が、痛い…
+うう、ううう…
+…なあ、俺はまだ、人間かい？
+だから、こんなに苦しいのかい…？
+|[[File:ER Stranded Soul Ailing Village.png|200px]]<br>[[Abandoned Ailing Village]]
+
+|-
+|...
+Ev'ryone...burned to cinders...burned away.
+Put to the torch...by Messmer...and his lot.
+What did we do to deserve such a fate?
+We merely lived our lives... We lived in peace...
+|……
+…みんな、燃えちまった
+あのメスメルどもが、みんな燃やしちまった
+儂らが、何をしたって言うんだ
+ただ、生きていただけだろう…
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->Outside of the [[Scorched Ruins]] in [[Gravesite Plain]]
+
+|-
+|...
+Ah-hah, my theory is proven true!
+The finger creepers hail from these ruins.
+So now must I sound this one hanging bell,
+and sweetly cradled shall I come to be,
+at the bosom...of the exalted mother.
+|……
+…やはり、そうだったのか
+指たちは、あの遺跡から生まれたのだ
+…ああ、だとしたら。もし、あの吊り鐘を吹き鳴らせたら
+私も、抱いてもらえるだろうか
+美しい母の懐に
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+I know...
+All your resentment lingers yet...
+The raw stuff from which I shall surely forge
+a curse. Upon the dastard Messmer's head. Upon Marika's children each and all.
+|……
+…あたしには、分かるよ
+あんたたちの恨みは、ずっと残ってる
+そうして、あいつらを呪うのさ
+メスメルを。マリカの子らをね…
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->At the foot of a tree to the northeast of the [[Scorched Ruins]] in [[Gravesite Plain]]
+
+|-
+|...
+I was once told a coffin could convey... Its passenger upon a gentle cruise...
+To the velvet garden of deepest purple.
+Oh...to slumber in such a paradise...
+|……
+…かつて、石棺は流れ着いたという
+咲き誇る深紫、ビロードの花園に
+どうせなら、そんなところで眠りたいものじゃて…
+|[[File:ER Stranded Soul Ellac River Downstream.png|200px]]<br>[[Ellac River Downstream]] site of grace.
+
+|-
+|...
+O Marika...
+I beg...embrace your child...
+And give us a sign.
+How long must this holy war stretch on?
+|……
+…マリカ様
+貴方の子をお抱きください
+そして、どうかお示しください
+この聖戦は、いつ終わるのでしょうか？
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+By Grace, if e'er I see another rock...
+I shall find it, of this I have no doubt.
+The altar of the forge cannot be far...
+| ……
+…もう、石漁りは飽き飽きだ
+きっと、俺が見つけてみせる
+鍛冶の祭壇を…
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+For pity's sake, your place is in the jar.
+Nigh-sainthood itself awaits you within.
+For shamans like you, this is your lot.
+Life were you accorded for this alone.
+|……
+…さあ、大人しく壺に入りなさい
+そして、善き人になりなさい
+お前たちは、巫子なのだから
+そのために、生まれてきたのだから
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+| ...
+Stop... Avert your gaze from me!
+I beg, look away!
+Aaargh!
+|……
+…やめろ、俺を見るな…
+もう、見ないでくれ
+うわああああああっ！
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+No, such a thing is utterly inconceivable...
+We have not been abandoned.
+Messmer is the son of Queen Marika...
+Her Grace would never abandon her own flesh and blood...
+|……
+…そんなことは、あり得ない
+俺たちは、見棄てられてなどいない
+メスメル様は、マリカ様の息子
+見棄てられるはずがない…
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+O please, grant me the courage...
+To fly to your feet, my dearest...
+St. Trina...
+|……
+…ああ、勇気をください
+貴女の元に、跳ぶ勇気を
+トリーナ様…
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+Kindly Miquella...
+I see you've thrown away...
+Something you should not have. Under any circumstances.
+How will you salvation offer...to those who cannot be saved?
+When you could not even save your other self?
+|……
+…ミケラ様
+貴方は、棄ててしまわれたのですね
+決して、棄てるべきではないものを
+自らの半身ですら、救えぬ者が
+どうして、すべてを救えるでしょうか
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+O tower of ours, hidden in shadow. O lofty spiral piercing the heavens.
+Lead him safely unto greater Godhood.
+And in divinity grant our salvation.
+| ……
+…塔よ。影に隠された、我らの塔よ。螺旋よ
+あのお方を、神に導きたまえ
+…我らを救う神に
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+I welcome you, O uninvited guest.
+But must I warn, as you venture in... Heed the words of our great master, Midra.
+"Approach not the madness—lest ye succumb."
+|……
+…ようこそ、招かれざるお客様
+どうか、我が主ミドラーの警告を、お聞き入れください
+…狂気に、近付かぬことです
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+I beg you stop. Haven't I taken enough?
+Are we not brethren, common in our line?
+And yet, you offer only cruelty...
+I ask; what crime did great Midra commit?
+|……
+…やめてくれ。もう、たくさんだ
+俺たちは、同胞だろう…
+だのに、何故、こんな酷い仕打ちを…
+ミドラー様が、何をしたって言うんだ
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+
+|-
+|...
+Oh please. Not the jar... Anything but that!
+I promise. I won't ever do it again!
+I swear—a living saint I'll surely be!
+Please...you must forgive me. Forgive me, please.
+|……
+…嫌だ、壺は嫌だ
+もうしない。二度としない
+天に誓う。善き人になる
+だから、許してくれよ…
+|[[File:ER Stranded Soul Belurat Gaol.png|200px]]<br>[[Belurat Gaol]]
+
+|-
+|...
+Please, I can't stand the sound...
+I need no salvation.
+Please, stop, desist.
+Your wretched lamentation.
+| ……
+…やめてくれ、聞きたくない
+俺は、幸せでなくていい
+だから、もうやめてくれ
+その嘆きを
+|<!--[[File:ER NPC Stranded Soul.png|200px]]<br>-->
+|}<!--
+==Dialogue==
+{{Transcludesection|article={{PAGENAME}}/dialogue|section=:1|options=nointro}}
+-->
+
+==Trivia==
+*Localisation Notes
+**Rather than "unwanted child", the soulless demigod(s) of the mausoleum is referred to as Queen Marika's "ugly bastard" or "ugly spawn." (醜い落とし子, ''Minikui otoshi-ko''.)
+** The verb used to describe the sun not being "swallowed" in Castle Sol is 蝕まれませ (''Mushibama remase'') which can mean "to be eaten by worms", or more generally "to spoil, to undermine, to gnaw at."<ref>[https://jisho.org/search/%E8%9D%95%E3%81%BE%E3%82%8C%E3%81%BE%E3%81%9B Jisho]</ref> This may be a play on words, as 蝕ま (''Mushibama'') is written with kanji that also denotes an eclipse, 蝕.<ref>[https://jisho.org/search/%E8%9D%95%20%23kanji Jisho]</ref>
+*The souls outside the Limgrave Colosseum and the Divine Tower of Caelid both wear the cut [[Brave Set]]. The one in Caelid wears the altered version.
+
+==Gallery==
+<gallery align="center">
+Stranded frenzy soul.png|[[Frenzied Flame Village]]
+Stranded Soul.png|[[Liurnia of the Lakes]] road
+Stranded Soul Dectus.png|[[Grand Lift of Dectus]]
+ER NPC Stranded Soul (Stranded Graveyard) (9.16).png|[[Stranded Graveyard]]
+</gallery>
+
+==References==
+{{reflist|2}}
+{{image needed}}
+{{Navbox Characters}}
+[[Category:Characters]]
+[[Category:NPC]]
+[[Category:Spirits]]

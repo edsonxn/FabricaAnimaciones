@@ -1,0 +1,66 @@
+{{Infobox Weapon
+| title     	= Frenzyflame Perfume Bottle
+| japanese  	= 狂い火の調香瓶 <br/>(Kurui Hi no Chōkōbin)
+| image     	= ER_Icon_Weapon_Frenzyflame_Perfume_Bottle.png
+| type      	= Perfume Bottle
+| attack_type   = Standard
+| skills    	= [[Kick]]
+| fp_cost   	=0
+| weight    	=1
+| buy_price 	=
+| sell_price	=100
+
+| physical_power	=0
+| magic_power   	=0
+| fire_power    	=105
+| lightning_power   =0
+| holy_power    	=0
+| critical      	=100
+| physical_guarded  =23
+| magic_guarded 	=30
+| fire_guarded  	=60
+| lightning_guarded =32
+| holy_guarded  	=29
+| guard_boost   	=15
+| range         	=
+| sorcery_scaling   =
+| incant_scaling	=
+
+| str_scale 	=E
+| dex_scale 	=D
+| int_scale 	=E
+| fai_scale 	=E
+| arc_scale 	=-
+| str_req   	=3
+| dex_req   	=10
+| int_req   	=12
+| fai_req   	=12
+| arc_req   	=0
+| effects   	=Causes {{dmg|frenzy}} [[madness]] buildup (60)
+}}
+
+The '''Frenzyflame Perfume Bottle''' is a [[Perfume Bottles|Perfume Bottle]], a [[Melee Armaments|melee armament]] {{in|se}}.
+
+== Description ==
+{{Description
+|EN_line1=[[Perfume Bottle|Perfume bottle]] remade into a weapon by [[perfumer]]s of the [[Realm of Shadow|realm of shadow]].
+|EN_line2=Attacks release perfumed [[Miranda Powder|powder]], producing [[Frenzied Flame|frenzied flame]].
+|EN_line3=From time to time, perfumers set out on journeys to pursue new aromatics and [[flower]] gardens.
+|JP_line1=影の地の調香師たちの得物<br/>武器として調整された調香瓶
+|JP_line2=攻撃により香粉を散布し、狂い火を生じる
+|JP_line3=何処でも、調香師はふと旅に出る<br/>新しい香薬、そして花園を求めて
+}}
+
+==Acquisition==
+Found on a corpse inside the [[Abandoned Church]] in the southeastern [[Abyssal Woods]].
+
+==Notes==
+* 
+
+==See Also==
+* [[Callu Baptismal Church]]
+* [[Firespark Perfume Bottle]]
+* [[Miranda Blossom#Variants|Frenzied Miranda Blossom]]
+* [[Madding Hand (weapon)]]
+
+{{Navbox Weapons|perfume bottles}}

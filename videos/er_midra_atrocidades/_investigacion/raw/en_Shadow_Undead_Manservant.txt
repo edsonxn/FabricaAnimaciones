@@ -1,0 +1,140 @@
+{{Infobox Enemy
+ | title                  = Shadow Undead Manservant
+ | aka                    = 
+ | label                  = 
+ | label2                 = 
+ | image                  = SOTE Enemy Shadow Undead Manservant.png
+ | image2                 = 
+ | caption                = 
+ | caption2               = 
+ | location               = [[Belurat, Tower Settlement]]<br/>[[Rauh Base]]
+ | hp                     = 2,988–3,200
+ | runes                  = 2,246–2,441
+ | drops                  = [[Smithing Stones]]
+ | poise                  = 40
+ | defense                = 
+ | damage_negation        = ----
+ | negation_standard      = -10
+ | negation_slash         = -10
+ | negation_strike        = -10
+ | negation_pierce        = -10
+ | negation_magic         = -20
+ | negation_fire          = -40
+ | negation_lightning     = -20
+ | negation_holy          = 0
+ | resistance             = ----
+ | resistance_poison      = 284–296
+ | resistance_scarlet_rot = 284–296
+ | resistance_blood_loss  = 391–407
+ | resistance_frostbite   = 391–407
+ | resistance_sleep       = 282–296
+ | resistance_madness     = 
+ | resistance_death       = 
+ | alluring               = 
+ | beastlure              = 
+ | bewitching             = 
+ | darkness               = 
+}}
+{{Quote
+ | citation = Needle Knight Leda
+ | speaker  =
+ | text     = That aside, man is by nature a creature of conquest. And in this regard, the tower folk are no different. They were never saints. They just happened to be on the losing side of a war.
+}}
+
+'''Shadow Undead Manservants''' are [[enemies]] in {{SotE}}.
+
+==Overview==
+<!-- Description of the enemy's appearance and lore. -->Large Shadow Undead Manservants brandish [[Iron Cleaver]]s. These tall, hornless commoners wear simple robes and iron shackles. Even slaves were burned in [[Messmer the Impaler|Messmer]]'s [[Messmerfire|flame]].
+
+==Locations==
+{{Enemy table|start}}
+{{Enemy table|row
+| zone  = [[Rauh Base]]
+| hp    = 2,988
+| runes = 2,441
+}}
+{{Enemy table|row
+| zone  = [[Belurat, Tower Settlement]]
+| hp    = 3,200
+| runes = 2,246
+}}
+{{Enemy table|end}}
+
+==Drops==
+{{Drops table|start}}
+{{Drops table|row
+| name      = [[Smithing Stone 4|Smithing Stone <nowiki>[4]</nowiki>]]
+| drop rate = 6.0
+| quantity  = 1
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Smithing Stone 5|Smithing Stone <nowiki>[5]</nowiki>]]
+| drop rate = 7.2
+| quantity  = 1
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Smithing Stone 5|Smithing Stone <nowiki>[5]</nowiki>]]
+| drop rate = 7.2
+| quantity  = 2
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Smithing Stone 5|Smithing Stone <nowiki>[5]</nowiki>]]
+| drop rate = 0.6
+| quantity  = 4
+| notes     = 
+}}
+{{Drops table|row
+| name      = [[Smithing Stone 6|Smithing Stone <nowiki>[6]</nowiki>]]
+| drop rate = 6.0
+| quantity  = 1
+| notes     = 
+}}
+{{Drops table|end}}
+
+==Moveset==
+{| class="article-table mw-collapsible" style="min-width:50%;"
+! colspan="2" | Moveset
+
+|-
+| [[Iron Cleaver]]
+| Swings the cleaver.
+
+|-
+| Dash Attack
+| Dash attack.
+
+|-
+| Jump Attack
+| Jump attack.
+
+|}
+
+==Notes==
+* They do not drop their [[Iron Cleaver]].
+
+==Gallery==
+{{image needed|}}
+<gallery>
+<!--SOTE Enemy Shadow Undead Manservant01.png|Shadow Undead Manservant
+ER Icon weapon Iron Cleaver.png|Iron Cleaver
+</gallery>
+
+==See also==
+* [[Skeleton#Giant Skeleton|Giant Skeleton Executioner]]
+* [[Large Exile Soldier]]
+* [[Man-Fly]]
+* [[Misbegotten]]
+* [[Shadow Undead]]
+
+==References==
+{{Reflist|2}}
+{{Navbox Enemies}}
+
+[[Category:Enemies]]
+[[Category:Hornsent]]
+
+{{Stub|lore, overview, moveset}}
+{{Missing data|moveset}}

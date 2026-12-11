@@ -18,7 +18,7 @@
   python fab.py <video> catalogo                todos los íconos en el estilo del video -> previews/catalogo_iconos.png
   python fab.py <video> musica | sfx | mezcla   audio (música procedural, efectos, mezcla y máster)
   python fab.py <video> video [--procs 12]      render completo sin audio (reanuda: salta segmentos ya hechos)
-  python fab.py <video> video --rehacer 270-280 [545-550 ...]   re-renderiza solo esos tramos (s) y reempalma
+  python fab.py <video> video --rehacer 270-280 [545-550 ...]   re-renderiza solo esos tramos (s) y reempalma (secuencia: nucleo/rehacer_tramos.py)
   python fab.py <video> final                   MASTER.mp4 + subtítulos .srt (conserva segmentos/; FAB_WHATSAPP=1 añade 720p)
   python fab.py <video> verificar               QA final: Whisper sobre la mezcla, duración, desfase A/V, hoja de cuadros
   python fab.py <video> todo                    voz→seleccionar→tiempo→musica→sfx→mezcla→video→final
@@ -155,6 +155,14 @@ def correr(video, etapa, extra):
     if _re.search(r'^MOTOR\s*=\s*"secuencia"', open(os.path.join(carpeta, "guion.py"), encoding="utf-8").read(), _re.M):
         if etapa == "video":
             cmd = [sys.executable, "-m", "secuencia", "video"] + list(extra)
+            if "--rehacer" in extra:
+                # 10-dic-2026 (wow_raros_20_50): `video --rehacer` es del motor viejo (render.py + segmentos/); secuencia.video()
+                # se tragaba la opción y rehacía los 24 min (45 min de GPU con 7 turnos esperando). En secuencia el arreglo por
+                # tramos es rehacer_tramos.py: dibuja solo esos rangos y los empalma sin recomprimir lo demás.
+                _x = list(extra)
+                _x.remove("--rehacer")
+                cmd = [sys.executable, os.path.join(NUCLEO, "rehacer_tramos.py"), video] + _x
+                print(f"[{video}] motor secuencia: `video --rehacer` va a nucleo/rehacer_tramos.py {' '.join(_x)}", flush=True)
             if not extra and _re.search(r'fuente\s*=\s*"yt"', open(os.path.join(carpeta, "guion.py"), encoding="utf-8").read()):
                 subprocess.run([sys.executable, "-m", "chequeo_yt"], cwd=carpeta, env=env)   # solo avisa (30-oct-2026)
         elif etapa in ("comprobar", "escena", "prueba", "montaje"):

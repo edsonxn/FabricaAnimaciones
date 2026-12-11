@@ -772,7 +772,31 @@ def _progreso(datos, **cambios):
         pass
 
 
+_VIDEO_CON_VALOR = ("--tramo", "--hasta", "--salida", "--ancho", "--preset")
+_VIDEO_SOLAS = ("--borrador", "--con-audio")
+
+
+def _validar_video(args):
+    """10-dic-2026 (wow_raros_20_50): una opción desconocida se ignoraba y salía el render COMPLETO (`--rehacer` rehízo los
+    24 min). Ahora se detiene antes de tocar la GPU."""
+    i = 0
+    while i < len(args):
+        x = args[i]
+        if x in _VIDEO_CON_VALOR:
+            if i + 1 >= len(args):
+                raise SystemExit(f"secuencia video: {x} necesita un valor")
+            i += 2
+        elif x in _VIDEO_SOLAS:
+            i += 1
+        else:
+            pista = (" En secuencia los arreglos por tramos son `python nucleo/rehacer_tramos.py <v> a-b`"
+                     " (o `fab.py <v> video --rehacer a-b`, que lo manda ahí)." if x == "--rehacer" else "")
+            raise SystemExit(f"secuencia video: opción desconocida «{x}» (valen {', '.join(_VIDEO_CON_VALOR + _VIDEO_SOLAS)});"
+                             f" no renderizo nada.{pista}")
+
+
 def video(args):
+    _validar_video(args)
     import cv2
     # 3-dic-2026: en paralelo (nucleo/video_paralelo.py) cada tramo usa pocos hilos, como render.py (1 hilo por proceso):
     # sin esto, 4 tramos × (OpenCV + numba + x264 con todos los núcleos) pasaban el 39 % del tiempo en el núcleo del sistema

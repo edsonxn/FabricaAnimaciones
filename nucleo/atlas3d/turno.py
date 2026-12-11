@@ -97,7 +97,8 @@ def procesos(filtro="Name='python.exe'", nombre=False):
     out = subprocess.run(["powershell", "-NoProfile", "-Command",
                           f"Get-CimInstance Win32_Process -Filter \"{filtro}\" | ForEach-Object "
                           "{ [string]$_.ProcessId + [char]9 + [string]$_.ParentProcessId + [char]9 + $_.Name + [char]9 + $_.CommandLine }"],
-                         capture_output=True, text=True, encoding="utf-8", errors="replace").stdout
+                         capture_output=True, text=True, encoding="utf-8", errors="replace",
+                         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)).stdout   # 11-dic: desde pythonw (guardián) abría una ventana cada 8 s
     r = []
     for l in out.splitlines():
         p = l.split("\t", 3)

@@ -469,6 +469,87 @@ def _icono(d, tipo, cx, cy, s, col, a, t):
         d.rounded_rectangle((cx - s * .22, cy - s * .26, cx + s * .22, cy + s * .42), 12, outline=c, width=lw)
         d.rectangle((cx - s * .17, cy - s * .4, cx + s * .17, cy - s * .27), outline=c, width=lw)
         d.rectangle((cx - s * .22, cy - s * .02, cx + s * .22, cy + s * .2), outline=c, width=max(1, lw - 1))
+    # ---- bombón de avellana (mpm_ferrero, 10-dic-2026)
+    elif tipo == "avellana":       # avellana con su copete; criba que la mide (rebota)
+        yy = cy + s * .04 - abs(math.sin(t * 4)) * s * .08
+        d.ellipse((cx - s * .22, yy - s * .2, cx + s * .22, yy + s * .26), outline=c, width=lw)
+        d.polygon([(cx - s * .12, yy - s * .16), (cx, yy - s * .36), (cx + s * .12, yy - s * .16)], outline=c, width=lw)
+        d.line((cx - s * .4, cy + s * .38, cx + s * .4, cy + s * .38), fill=c, width=lw)
+        for k in range(5):
+            xx = cx - s * .32 + k * s * .16
+            d.line((xx, cy + s * .34, xx, cy + s * .42), fill=c, width=max(1, lw - 1))
+    elif tipo == "oblea":          # hoja con medias esferas (caja de huevos) vista de lado
+        d.line((cx - s * .42, cy - s * .06, cx + s * .42, cy - s * .06), fill=c, width=lw)
+        for k in range(4):
+            x0 = cx - s * .40 + k * s * .21
+            d.arc((x0, cy - s * .22, x0 + s * .18, cy + s * .12), 0, 180, fill=c, width=lw)
+        for k in range(4):
+            x0 = cx - s * .40 + k * s * .21 + s * .09
+            ph = (t * 1.5 + k * .25) % 1
+            d.ellipse((x0 - 4, cy - s * .32 - ph * 6, x0 + 4, cy - s * .24 - ph * 6), fill=col + (int(a * .8),))
+    elif tipo == "cierre":         # dos medias esferas que se juntan
+        g = s * .1 * (1 + math.sin(t * 3)) / 2
+        d.arc((cx - s * .24, cy - s * .24 - g, cx + s * .24, cy + s * .24 - g), 180, 360, fill=c, width=lw)
+        d.arc((cx - s * .24, cy - s * .24 + g, cx + s * .24, cy + s * .24 + g), 0, 180, fill=c, width=lw)
+        d.line((cx - s * .42, cy - g, cx - s * .24, cy - g), fill=c, width=lw)
+        d.line((cx + s * .24, cy + g, cx + s * .42, cy + g), fill=c, width=lw)
+    elif tipo == "cortina":        # bola bajo una cortina de chocolate que cae
+        d.rectangle((cx - s * .36, cy - s * .44, cx + s * .36, cy - s * .32), outline=c, width=lw)
+        for k in range(6):
+            xx = cx - s * .28 + k * s * .112
+            ph = (t * 1.4 + k * .17) % 1
+            d.line((xx, cy - s * .3, xx, cy - s * .3 + s * .3 * (.5 + .5 * ph)), fill=c, width=max(1, lw - 1))
+        d.ellipse((cx - s * .17, cy + s * .04, cx + s * .17, cy + s * .38), outline=c, width=lw)
+    elif tipo == "dorado":         # papel que envuelve una bola: cuadrado que gira y se cierra en copete
+        k = (1 + math.sin(t * 2)) / 2
+        d.ellipse((cx - s * .22, cy - s * .12, cx + s * .22, cy + s * .32), outline=c, width=lw)
+        for q in (-1, 1):
+            d.line((cx + q * s * .22, cy + s * .1, cx + q * s * (.3 - .2 * k), cy - s * (.12 + .18 * k)), fill=c, width=lw)
+        d.polygon([(cx - s * .1, cy - s * .14), (cx, cy - s * .38), (cx + s * .1, cy - s * .14)], outline=c, width=lw)
+    # ---- íconos de «lo que se sabe» (mpm_ferrero, 10-dic-2026)
+    elif tipo == "camara":         # cámara de fotos con flash que parpadea
+        d.rounded_rectangle((cx - s * .4, cy - s * .2, cx + s * .4, cy + s * .3), 8, outline=c, width=lw)
+        d.rectangle((cx - s * .14, cy - s * .3, cx + s * .1, cy - s * .2), outline=c, width=lw)
+        d.ellipse((cx - s * .16, cy - s * .1, cx + s * .16, cy + s * .22), outline=c, width=lw)
+        if (t * 1.2) % 1 < .15:
+            d.ellipse((cx + s * .24, cy - s * .16, cx + s * .34, cy - s * .06), fill=c)
+    elif tipo == "celular":        # teléfono con pantalla que se enciende
+        d.rounded_rectangle((cx - s * .2, cy - s * .4, cx + s * .2, cy + s * .4), 10, outline=c, width=lw)
+        k = (1 + math.sin(t * 3)) / 2
+        d.rectangle((cx - s * .13, cy - s * .3, cx + s * .13, cy + s * .24), fill=col + (int(a * (.15 + .35 * k)),))
+        d.ellipse((cx - 3, cy + s * .3, cx + 3, cy + s * .3 + 6), fill=c)
+    elif tipo == "libreta":        # libreta de espiral con renglones que se escriben
+        d.rectangle((cx - s * .28, cy - s * .38, cx + s * .28, cy + s * .4), outline=c, width=lw)
+        for k in range(5):
+            yy = cy - s * .38 + k * s * .18 + s * .06
+            d.arc((cx - s * .36, yy - 5, cx - s * .2, yy + 5), 90, 270, fill=c, width=max(1, lw - 1))
+        lleno = (t * .6) % 1
+        for k in range(4):
+            yy = cy - s * .2 + k * s * .15
+            d.line((cx - s * .16, yy, cx - s * .16 + s * .36 * min(1, max(0, lleno * 4 - k)), yy), fill=c, width=max(1, lw - 1))
+    elif tipo == "patente":        # hoja de patente con dibujo técnico y sello
+        d.rectangle((cx - s * .3, cy - s * .4, cx + s * .3, cy + s * .4), outline=c, width=lw)
+        d.arc((cx - s * .18, cy - s * .3, cx + s * .06, cy - s * .06), 0, 360, fill=c, width=max(1, lw - 1))
+        d.line((cx + s * .06, cy - s * .18, cx + s * .2, cy - s * .18), fill=c, width=max(1, lw - 1))
+        for k in range(3):
+            d.line((cx - s * .2, cy + s * .02 + k * s * .1, cx + s * .2, cy + s * .02 + k * s * .1), fill=c, width=max(1, lw - 1))
+        g = s * (.1 + .02 * math.sin(t * 3))
+        d.ellipse((cx + s * .12 - g, cy + s * .28 - g, cx + s * .12 + g, cy + s * .28 + g), outline=c, width=lw)
+    elif tipo == "personas":       # tres siluetas (plantilla de empleados)
+        for k, q in enumerate((-1, 0, 1)):
+            xx, yy = cx + q * s * .26, cy + (0 if q == 0 else s * .06) - abs(math.sin(t * 3 + k)) * 3
+            d.ellipse((xx - s * .09, yy - s * .3, xx + s * .09, yy - s * .12), outline=c, width=lw)
+            d.arc((xx - s * .15, yy - s * .08, xx + s * .15, yy + s * .4), 180, 360, fill=c, width=lw)
+    elif tipo == "planta":         # fábrica de dientes de sierra con chimenea que humea
+        d.rectangle((cx - s * .42, cy - s * .04, cx + s * .42, cy + s * .36), outline=c, width=lw)
+        for k in range(3):
+            x0 = cx - s * .42 + k * s * .28
+            d.line((x0, cy - s * .04, x0 + s * .14, cy - s * .22, x0 + s * .14, cy - s * .04), fill=c, width=lw)
+        d.rectangle((cx + s * .26, cy - s * .4, cx + s * .36, cy - s * .04), outline=c, width=lw)
+        ph = (t * .8) % 1
+        r = s * (.04 + .06 * ph)
+        d.ellipse((cx + s * .31 - r, cy - s * .48 - ph * s * .14 - r, cx + s * .31 + r, cy - s * .48 - ph * s * .14 + r),
+                  outline=col + (int(a * (1 - ph)),), width=max(1, lw - 1))
     else:                          # máquina genérica
         d.rectangle((cx - s * .38, cy - s * .3, cx + s * .38, cy + s * .3), outline=c, width=lw)
         d.line((cx - s * .38, cy, cx + s * .38, cy), fill=c, width=lw)
@@ -595,6 +676,11 @@ def plano(estaciones, activa=None, titulo="LÍNEA DE PRODUCCIÓN", sub=None, w=1
                 d.rounded_rectangle((px - 14, py - 20, px + 14, py + 28), 5, fill=(58, 34, 20, 255), outline=BLANCO + (255,), width=2)
                 d.rectangle((px - 12, py - 30, px + 12, py - 20), fill=(200, 30, 36, 255), outline=BLANCO + (255,))
                 d.rectangle((px - 13, py - 6, px + 13, py + 12), fill=HUESO + (255,) if "HUESO" in globals() else (214, 210, 196, 255))
+            elif pieza == "bombon":      # mpm_ferrero: bombón dorado sobre su capacillo café
+                py -= 4
+                d.polygon([(px - 17, py + 6), (px + 17, py + 6), (px + 13, py + 22), (px - 13, py + 22)], fill=(92, 50, 26, 255))
+                d.ellipse((px - 17, py - 24, px + 17, py + 10), fill=(236, 178, 52, 255), outline=BLANCO + (255,), width=2)
+                d.ellipse((px - 8, py - 18, px - 1, py - 11), fill=(255, 236, 160, 255))
             elif pieza == "grano":       # costal de grano verde
                 d.rounded_rectangle((px - 16, py - 20, px + 16, py + 22), 9, fill=(150, 120, 80, 255), outline=BLANCO + (255,), width=2)
             elif pieza == "botella":
@@ -941,6 +1027,209 @@ def linea_tiempo(titulo, hitos, w=1700, h=420):
             _txt(d, (cx, ycaja - 105), str(a), fa, col, "mm", 255 * k)
             _txt(d, (cx, ycaja - 40), t, ft[i], BLANCO, "mm", 255 * k)
         return _entrada(im, dt, dur)
+    return fn
+
+
+# ------------------------------------------------------------------ animaciones nuevas de mpm_ferrero (10-dic-2026, R48)
+_MESES = ["ENE", "FEB", "MAR", "ABR", "MAY", "JUN", "JUL", "AGO", "SEP", "OCT", "NOV", "DIC"]
+
+
+def calendario(reparto, altos=(9, 10, 11), pausa=(), pct_txt="6 DE CADA 10", nota=None, w=1560, h=470):
+    """N.º 39 CALENDARIO: 12 meses en fila; cada mes es una caja que se LLENA de oro hasta su parte de las ventas del año
+    (reparto = 12 valores en %). marcas[0] = se llenan todos; marcas[1] = los `altos` se iluminan y sale `pct_txt` sobre ellos;
+    marcas[2] (si hay `pausa`) = esos meses se tachan en rojo y un termómetro sube junto a ellos («PAUSA DE VERANO»)."""
+    fm = fuente("b", 34, "Bold Condensed")
+    fp = fuente("b", 56, "Bold Condensed")
+    fn_ = fuente("b", 26, "SemiBold Condensed")
+    vmax = max(reparto) or 1
+    paso = (w - 120) / 12
+    cw = paso - 16
+    alto_caja = h - 210
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.72)
+        d = ImageDraw.Draw(im)
+        t0 = marcas[0] if marcas else .3
+        t1 = marcas[1] if len(marcas) > 1 else t0 + 1.4
+        t2 = marcas[2] if len(marcas) > 2 else 1e9
+        yb = M + h - 70
+        for i in range(12):
+            x0 = M + 60 + paso * i + 8
+            k = _eo((dt - t0 - i * .06) / .6)
+            alto = alto_caja * reparto[i] / vmax * k
+            on = i in altos and dt >= t1
+            col = NARANJA if on else AMARILLO
+            d.rounded_rectangle((x0, yb - alto_caja, x0 + cw, yb), 8, fill=(26, 30, 34, 220), outline=(80, 86, 92, 255), width=2)
+            if alto > 14:                               # < 14 px: el redondeo (6) no cabe
+                d.rounded_rectangle((x0 + 5, yb - alto, x0 + cw - 5, yb - 5), 6, fill=col + (255,))
+                for k2 in range(3):                     # brillo de papel dorado
+                    yy = yb - alto + 10 + ((dt * 40 + k2 * 23 + i * 7) % max(12, alto - 16))
+                    d.line((x0 + 12, yy, x0 + cw - 12, yy - 4), fill=(255, 240, 180, 110), width=2)
+            _txt(d, (x0 + cw / 2, yb + 30), _MESES[i], fm, BLANCO if on else HUESO, "mm", 255 * _eo((dt - .1) / .4))
+            if i in pausa and dt >= t2:
+                kx = _eo((dt - t2 - (i - pausa[0]) * .18) / .3)
+                if kx > 0:
+                    pad = 10
+                    d.line((x0 + pad, yb - alto_caja + pad, x0 + pad + (cw - 2 * pad) * kx, yb - alto_caja + pad + (alto_caja - 2 * pad) * kx),
+                           fill=ROJO + (255,), width=9)
+                    d.line((x0 + cw - pad, yb - alto_caja + pad, x0 + cw - pad - (cw - 2 * pad) * kx,
+                            yb - alto_caja + pad + (alto_caja - 2 * pad) * kx), fill=ROJO + (255,), width=9)
+        if altos and dt >= t1:                           # llave sobre los meses altos + la cifra
+            ka = _eo((dt - t1) / .5)
+            xa = M + 60 + paso * min(altos) + 8
+            xb = M + 60 + paso * max(altos) + 8 + cw
+            ytop = yb - alto_caja - 18
+            d.line((xa, ytop, xb, ytop), fill=NARANJA + (int(255 * ka),), width=5)
+            for xx in (xa, xb):
+                d.line((xx, ytop, xx, ytop + 14), fill=NARANJA + (int(255 * ka),), width=5)
+            _txt(d, ((xa + xb) / 2, ytop - 44), pct_txt, fp, AMARILLO, "mm", 255 * ka, stroke=3)
+        if pausa and dt >= t2:                           # termómetro que sube junto a los meses tachados
+            kt = _eo((dt - t2) / 1.2)
+            xa = M + 60 + paso * min(pausa) + 8
+            xb = M + 60 + paso * max(pausa) + 8 + cw
+            ytop = yb - alto_caja - 18
+            tx = (xa + xb) / 2
+            d.rounded_rectangle((tx - 16, ytop - 120, tx + 16, ytop - 10), 16, fill=(240, 240, 240, 255), outline=ACERO + (255,), width=3)
+            d.ellipse((tx - 28, ytop - 26, tx + 28, ytop + 30), fill=ROJO + (255,), outline=ACERO + (255,), width=3)
+            d.rounded_rectangle((tx - 8, ytop - 20 - 92 * kt, tx + 8, ytop), 8, fill=ROJO + (255,))
+            _txt(d, (xa - 14, ytop - 70), "PAUSA DE VERANO", fn_, ROJO, "rm", 255 * kt, track=1)
+            if nota:
+                _txt(d, (xa - 14, ytop - 36), nota, fn_, HUESO, "rm", 230 * kt)
+        return _entrada(im, dt, dur)
+    return fn
+
+
+def piramide(filas=6, textos=(), w=1100, h=820):
+    """N.º 40 PIRÁMIDE: bombones dorados que se APILAN uno por uno (abajo → arriba) como la pirámide de Navidad.
+    textos = [(cifra, sub)] que entran con marcas[1], marcas[2]… arriba de la pirámide (la última en naranja, como sello).
+    marcas[0] = empieza a apilarse."""
+    fc = fuente("b", 78, "Bold Condensed")
+    fs = fuente("b", 30, "SemiBold Condensed")
+    r = min(52, (w - 160) / filas / 2)
+    bolas = []
+    for f in range(filas):
+        n = filas - f
+        for k in range(n):
+            bolas.append((w / 2 + (k - (n - 1) / 2) * 2 * r, h - 60 - r - f * r * 1.72))
+
+    def bola(d, x, y, a):
+        d.polygon([(x - r * .86, y + r * .45), (x + r * .86, y + r * .45), (x + r * .66, y + r * 1.02), (x - r * .66, y + r * 1.02)],
+                  fill=(92, 50, 26, a))
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(214, 150, 40, a), outline=(120, 76, 18, a), width=3)
+        d.ellipse((x - r * .82, y - r * .86, x + r * .66, y + r * .62), fill=(240, 186, 64, a))
+        d.ellipse((x - r * .48, y - r * .62, x - r * .1, y - r * .26), fill=(255, 238, 170, a))
+        d.line((x - r * .2, y - r * .95, x, y - r * 1.18), fill=(214, 150, 40, a), width=4)
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).ellipse((w / 2 - filas * r * 1.1, h - 70, w / 2 + filas * r * 1.1, h - 30), fill=(0, 0, 0, 120))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))
+        d = ImageDraw.Draw(im)
+        t0 = marcas[0] if marcas else .2
+        paso = min(.11, max(.04, ((marcas[1] if len(marcas) > 1 else t0 + 2.5) - t0) * .8 / len(bolas)))
+        for i, (x, y) in enumerate(bolas):
+            k = (dt - t0 - i * paso) / .35
+            if k <= 0:
+                continue
+            yy = y - 90 * (1 - _reb(k))
+            bola(d, x, yy, int(255 * _eo(k * 2)))
+        ytxt = h - 60 - filas * r * 1.72 - 40
+        for j, (cifra, sub) in enumerate(textos):
+            tj = marcas[j + 1] if j + 1 < len(marcas) else t0 + 3 + j * 2
+            k = _eo((dt - tj) / .4)
+            if k <= 0:
+                continue
+            ultimo = j == len(textos) - 1
+            # cada texto reemplaza al anterior (no se apilan): el anterior se desvanece cuando entra el siguiente
+            tn = marcas[j + 2] if j + 2 < len(marcas) else 1e9
+            k *= 1 - _eo((dt - tn) / .3)
+            if k <= 0:
+                continue
+            _txt(d, (w / 2, ytxt - 70 + 20 * (1 - k)), cifra, fc, NARANJA if ultimo else AMARILLO, "mm", 255 * k, stroke=4)
+            if sub:
+                _txt(d, (w / 2, ytxt - 10), sub, fs, BLANCO, "mm", 255 * k, stroke=2, track=1)
+        return _bgra(im, min(_eo(dt / .3), max(0.0, (dur - dt) / .35)))
+    return fn
+
+
+def patente(numero="PATENTE EP 1433384", w=1500, h=760, columnas=6):
+    """N.º 41 PATENTE: el DIBUJO técnico de la patente se construye a línea sobre papel (estilo de figura de patente):
+    marcas[0] FIG. 1 el molde: placa con huecos (se traza); marcas[1] FIG. 2 la hoja de barquillo de medias esferas sale del molde;
+    marcas[2] FIG. 3 una segunda hoja se voltea encima y cierra las esferas (caja de huevos); los números de referencia
+    10/12/14 se escriben como en una patente."""
+    fn_ = fuente("m", 26)
+    ff = fuente("mb", 34)
+    ft = fuente("mb", 26)
+    TINTA, PAPEL = (34, 30, 28), (244, 238, 224)
+    x0, x1 = 170, w - 170
+    paso = (x1 - x0) / columnas
+    rr = paso * .38
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rectangle((0, 0, w, h), fill=PAPEL + (245,))
+        d.rectangle((14, 14, w - 14, h - 14), outline=TINTA + (180,), width=2)
+        _txt(d, (40, 48), numero, ft, TINTA, "lm", 230)
+        _txt(d, (w - 40, 48), "HOJA 1/1", ft, TINTA, "rm", 160)
+        t0 = marcas[0] if marcas else .3
+        t1 = marcas[1] if len(marcas) > 1 else t0 + 2.2
+        t2 = marcas[2] if len(marcas) > 2 else t1 + 2.2
+        fig = 3 if dt >= t2 else 2 if dt >= t1 else 1
+        _txt(d, (w / 2, 48), f"FIG. {fig}", ff, TINTA, "mm", 255)
+        yb = h * .56                                   # línea de la placa / hoja
+        # FIG. 1: molde (placa gruesa con huecos semicirculares), se traza de izquierda a derecha
+        k0 = _eo((dt - t0) / 1.4)
+        xm = x0 + (x1 - x0) * k0
+        sube = 160 * _eo((dt - t1) / .9) if dt >= t1 else 0          # en FIG. 2 el molde baja y la hoja queda arriba
+        ym = yb + sube
+        d.line((x0 - 40, ym, min(xm, x1 + 40), ym), fill=TINTA + (255,), width=3)
+        d.line((x0 - 40, ym + rr + 50, min(xm, x1 + 40), ym + rr + 50), fill=TINTA + (255,), width=3)
+        for i in range(columnas):
+            cx = x0 + paso * (i + .5)
+            if cx - rr > xm:
+                break
+            d.arc((cx - rr, ym - rr, cx + rr, ym + rr), 0, 180, fill=TINTA + (255,), width=3)
+            for q in range(-3, 4):                    # rayado de corte del molde
+                xx = cx + q * rr * .3
+                d.line((xx - 8, ym + rr + 46, xx + 8, ym + rr + 6), fill=TINTA + (120,), width=1)
+        if k0 > .2:
+            _txt(d, (x1 + 70, ym + rr * .6), "10", fn_, TINTA, "mm", 255)
+            d.line((x1 + 54, ym + rr * .6, x1 - 10, ym + rr * .4), fill=TINTA + (200,), width=2)
+        # FIG. 2: hoja de barquillo de medias esferas (doble línea = espesor), queda en yb
+        if dt >= t1:
+            k1 = _eo((dt - t1) / .8)
+            a = int(255 * k1)
+            d.line((x0 - 30, yb - 6, x1 + 30, yb - 6), fill=TINTA + (a,), width=3)
+            for i in range(columnas):
+                cx = x0 + paso * (i + .5)
+                d.arc((cx - rr + 6, yb - rr - 6 + 6, cx + rr - 6, yb + rr - 12), 0, 180, fill=TINTA + (a,), width=3)
+                d.arc((cx - rr + 16, yb - rr + 4, cx + rr - 16, yb + rr - 22), 0, 180, fill=TINTA + (a,), width=2)
+            _txt(d, (x0 - 80, yb - 40), "12", fn_, TINTA, "mm", a)
+            d.line((x0 - 64, yb - 36, x0 - 20, yb - 10), fill=TINTA + (int(a * .8),), width=2)
+        # FIG. 3: segunda hoja que gira 180° sobre la bisagra de la derecha y cierra las esferas
+        if dt >= t2:
+            k2 = _eo((dt - t2) / 1.3)
+            ang = math.pi * (1 - k2)                   # 0 = cerrada encima
+            cx_b, cy_b = x1 + 30, yb - 6
+            for i in range(columnas):
+                c = x0 + paso * (i + .5)
+                dx = c - cx_b
+                # punto de la media esfera superior (espejo) rotado alrededor de la bisagra
+                pts = []
+                for s_ in range(0, 181, 12):
+                    th = math.radians(s_)
+                    px, py = dx + (rr - 6) * math.cos(th), -(rr - 6) * math.sin(th)     # arco hacia arriba (cerrada)
+                    qx = px * math.cos(ang) - py * math.sin(ang)
+                    qy = px * math.sin(ang) + py * math.cos(ang)
+                    pts.append((cx_b + qx, cy_b + qy))
+                d.line(pts, fill=TINTA + (255,), width=3)
+            lx = (x0 - 30 - cx_b)
+            d.line((cx_b, cy_b, cx_b + lx * math.cos(ang), cy_b + lx * math.sin(ang)), fill=TINTA + (255,), width=3)
+            if k2 > .9:
+                _txt(d, (x0 + paso * .5, yb - rr - 60), "14", fn_, TINTA, "mm", 255 * _eo((dt - t2 - 1.2) / .3))
+        return _bgra(im, min(_eo(dt / .35), max(0.0, (dur - dt) / .35)))
     return fn
 
 

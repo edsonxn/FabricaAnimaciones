@@ -1,0 +1,502 @@
+{
+ "scene-001": {
+  "url": "https://www.youtube.com/watch?v=d2bJC7_5QUs",
+  "desde": 1.0
+ },
+ "scene-002": {
+  "url": "https://www.youtube.com/watch?v=7O2ycOP_lZk",
+  "desde": 3.0
+ },
+ "scene-003": {
+  "url": "https://www.youtube.com/watch?v=LXXJWrN1Vw4",
+  "desde": 12.0
+ },
+ "scene-004": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 180.8
+ },
+ "scene-005": {
+  "url": "https://www.youtube.com/watch?v=RQLuhSd-i4Q",
+  "desde": 0.0
+ },
+ "scene-006": {
+  "url": "https://www.youtube.com/watch?v=RQLuhSd-i4Q",
+  "desde": 8.0
+ },
+ "scene-007": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 698.0
+ },
+ "scene-008": {
+  "url": "https://www.youtube.com/watch?v=5XfQPYGCEgo",
+  "desde": 22.0
+ },
+ "scene-009": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 0.0
+ },
+ "scene-010": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 119.6
+ },
+ "scene-011": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 109.7
+ },
+ "scene-012": {
+  "url": "https://www.youtube.com/watch?v=cvzb-wBMAj0",
+  "desde": 55.5
+ },
+ "scene-013": {
+  "url": "https://www.youtube.com/watch?v=RQLuhSd-i4Q",
+  "desde": 40.0
+ },
+ "scene-014": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 136.6
+ },
+ "scene-015": {
+  "url": "https://www.youtube.com/watch?v=WqpHT12kd-0",
+  "desde": 60.1
+ },
+ "scene-016": {
+  "url": "https://www.youtube.com/watch?v=WqpHT12kd-0",
+  "desde": 238.7
+ },
+ "scene-017": {
+  "url": "https://www.youtube.com/watch?v=j4c-KoAcDAk",
+  "desde": 3.5
+ },
+ "scene-018": {
+  "url": "https://www.youtube.com/watch?v=IzeO0E36RJw",
+  "desde": 154.0
+ },
+ "scene-019": {
+  "url": "https://www.youtube.com/watch?v=CU7jSjzbetQ",
+  "desde": 35.3
+ },
+ "scene-020": {
+  "url": "https://www.youtube.com/watch?v=5QnqONGrjIE",
+  "desde": 14.0
+ },
+ "scene-021": {
+  "url": "https://www.youtube.com/watch?v=p6_WWi1NeYc",
+  "desde": 90.0
+ },
+ "scene-022": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 162.0
+ },
+ "scene-023": {
+  "url": "https://www.youtube.com/watch?v=faiBYhUI7bM",
+  "desde": 3.4
+ },
+ "scene-024": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 46.8
+ },
+ "scene-025": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 307.0
+ },
+ "scene-026": {
+  "url": "https://www.youtube.com/watch?v=jZYQIb72XuE",
+  "desde": 16.0
+ },
+ "scene-027": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 357.7
+ },
+ "scene-028": [
+  "hazelnut roasting machine",
+  "roasted hazelnuts conveyor"
+ ],
+ "scene-029": [
+  "roasted hazelnuts close up",
+  "hazelnuts pile macro"
+ ],
+ "scene-030": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1522.5
+ },
+ "scene-031": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 242.1
+ },
+ "scene-032": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 289.6
+ },
+ "scene-033": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1190.4
+ },
+ "scene-034": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1443.9
+ },
+ "scene-035": {
+  "url": "https://www.youtube.com/watch?v=d2bJC7_5QUs",
+  "desde": 8.0
+ },
+ "scene-036": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1491.4
+ },
+ "scene-037": {
+  "url": "https://www.youtube.com/watch?v=sj9ddW_cBzg",
+  "desde": 7.0
+ },
+ "scene-038": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1454.3
+ },
+ "scene-039": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1468.0
+ },
+ "scene-040": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1530.2
+ },
+ "scene-041": {
+  "url": "https://www.youtube.com/watch?v=5QnqONGrjIE",
+  "desde": 0.0
+ },
+ "scene-042": {
+  "url": "https://www.youtube.com/watch?v=fcAyiS4sOzg",
+  "desde": 26.4
+ },
+ "scene-043": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1514.2
+ },
+ "scene-044": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 441.8
+ },
+ "scene-045": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1501.8
+ },
+ "scene-046": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 794.7
+ },
+ "scene-047": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 465.9
+ },
+ "scene-048": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 379.0
+ },
+ "scene-049": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1163.8
+ },
+ "scene-050": {
+  "url": "https://www.youtube.com/watch?v=5XfQPYGCEgo",
+  "desde": 6.0
+ },
+ "scene-051": {
+  "url": "https://www.youtube.com/watch?v=j4c-KoAcDAk",
+  "desde": 11.2
+ },
+ "scene-052": {
+  "url": "https://www.youtube.com/watch?v=V2RENGT6ASI",
+  "desde": 13.0
+ },
+ "scene-053": {
+  "url": "https://www.youtube.com/watch?v=RQLuhSd-i4Q",
+  "desde": 60.0
+ },
+ "scene-054": {
+  "url": "https://www.youtube.com/watch?v=7O2ycOP_lZk",
+  "desde": 18.0
+ },
+ "scene-055": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 205.9
+ },
+ "scene-056": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 454.2
+ },
+ "scene-057": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 337.4
+ },
+ "scene-058": {
+  "url": "https://www.youtube.com/watch?v=i-46J2c3nbw",
+  "desde": 1562.5
+ },
+ "scene-059": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 660.4
+ },
+ "scene-060": {
+  "url": "https://www.youtube.com/watch?v=p6_WWi1NeYc",
+  "desde": 2.0
+ },
+ "scene-061": {
+  "url": "https://www.youtube.com/watch?v=fcAyiS4sOzg",
+  "desde": 9.0
+ },
+ "scene-062": {
+  "url": "https://www.youtube.com/watch?v=_2ghJRKwqPc",
+  "desde": 2.0
+ },
+ "scene-063": {
+  "url": "https://www.youtube.com/watch?v=8Vrd7at8ngw",
+  "desde": 5.0
+ },
+ "scene-064": {
+  "url": "https://www.youtube.com/watch?v=5p9QQSEdHqE",
+  "desde": 0.0
+ },
+ "scene-065": {
+  "url": "https://www.youtube.com/watch?v=WqpHT12kd-0",
+  "desde": 123.0
+ },
+ "scene-066": {
+  "url": "https://www.youtube.com/watch?v=N-K48fIaSnQ",
+  "desde": 19.0
+ },
+ "scene-067": {
+  "url": "https://www.youtube.com/watch?v=hMlP_Moo0bE",
+  "desde": 0.0
+ },
+ "scene-068": {
+  "url": "https://www.youtube.com/watch?v=zs7gAxsfK5U",
+  "desde": 3.0
+ },
+ "scene-069": {
+  "url": "https://www.youtube.com/watch?v=LiLgVLqa3Cc",
+  "desde": 4.0
+ },
+ "scene-070": {
+  "url": "https://www.youtube.com/watch?v=1o6MMlD8QgM",
+  "desde": 1.0
+ },
+ "scene-071": {
+  "url": "https://www.youtube.com/watch?v=WqpHT12kd-0",
+  "desde": 244.0
+ },
+ "scene-072": {
+  "url": "https://www.youtube.com/watch?v=WAM9rPxI9lI",
+  "desde": 16.0
+ },
+ "scene-073": {
+  "url": "https://www.youtube.com/watch?v=imwmoS1UBSI",
+  "desde": 0.0
+ },
+ "scene-074": {
+  "url": "https://www.youtube.com/watch?v=buVuv99pKwA",
+  "desde": 30.0
+ },
+ "scene-075": {
+  "url": "https://www.youtube.com/watch?v=er8RKHGlcm4",
+  "desde": 69.0
+ },
+ "scene-076": {
+  "url": "https://www.youtube.com/watch?v=WAM9rPxI9lI",
+  "desde": 138.0
+ },
+ "scene-077": {
+  "url": "https://www.youtube.com/watch?v=WAM9rPxI9lI",
+  "desde": 70.0
+ },
+ "scene-078": {
+  "url": "https://www.youtube.com/watch?v=er8RKHGlcm4",
+  "desde": 10.0
+ },
+ "scene-079": {
+  "url": "https://www.youtube.com/watch?v=WVgpzNbHtCE",
+  "desde": 52.5
+ },
+ "scene-080": {
+  "url": "https://www.youtube.com/watch?v=fy-CBHGqAQM",
+  "desde": 5.0
+ },
+ "scene-081": {
+  "url": "https://www.youtube.com/watch?v=fy-CBHGqAQM",
+  "desde": 75.0
+ },
+ "scene-082": {
+  "url": "https://www.youtube.com/watch?v=WAM9rPxI9lI",
+  "desde": 177.0
+ },
+ "scene-083": {
+  "url": "https://www.youtube.com/watch?v=Hqi3CcxVP9Y",
+  "desde": 5.0
+ },
+ "scene-084": {
+  "url": "https://www.youtube.com/watch?v=-yFqGU3_xvE",
+  "desde": 18.0
+ },
+ "scene-085": [
+  "signing business contract close up",
+  "contract documents desk"
+ ],
+ "scene-086": [
+  "hazelnut sacks market trading",
+  "commodity price negotiation"
+ ],
+ "scene-087": [
+  "euro banknotes counting close up",
+  "euro money cash"
+ ],
+ "scene-088": {
+  "url": "https://www.youtube.com/watch?v=10h1-OgwpmU",
+  "desde": 98.0
+ },
+ "scene-089": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 795.0
+ },
+ "scene-090": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 88.0
+ },
+ "scene-091": {
+  "url": "https://www.youtube.com/watch?v=WqpHT12kd-0",
+  "desde": 25.0
+ },
+ "scene-092": {
+  "url": "https://www.youtube.com/watch?v=Zh8smL2ZgkU",
+  "desde": 10.0
+ },
+ "scene-093": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 124.0
+ },
+ "scene-094": {
+  "url": "https://www.youtube.com/watch?v=WqpHT12kd-0",
+  "desde": 163.0
+ },
+ "scene-095": {
+  "url": "https://www.youtube.com/watch?v=WqpHT12kd-0",
+  "desde": 193.0
+ },
+ "scene-096": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 366.0
+ },
+ "scene-097": {
+  "url": "https://www.youtube.com/watch?v=7UsXPu_nZRQ",
+  "desde": 0.0
+ },
+ "scene-098": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 837.0
+ },
+ "scene-099": {
+  "url": "https://www.youtube.com/watch?v=q-c_2DraH8w",
+  "desde": 1187.0
+ },
+ "scene-100": {
+  "url": "https://www.youtube.com/watch?v=q-c_2DraH8w",
+  "desde": 1215.2
+ },
+ "scene-101": {
+  "url": "https://www.youtube.com/watch?v=V83zGadGVBc",
+  "desde": 4.0
+ },
+ "scene-102": {
+  "url": "https://www.youtube.com/watch?v=kxATjL7h3Og",
+  "desde": 0.0
+ },
+ "scene-103": {
+  "url": "https://www.youtube.com/watch?v=sj9ddW_cBzg",
+  "desde": 6.5
+ },
+ "scene-104": {
+  "url": "https://www.youtube.com/watch?v=d2bJC7_5QUs",
+  "desde": 1.0
+ },
+ "scene-105": {
+  "url": "https://www.youtube.com/watch?v=hOGtIlLZ6IM",
+  "desde": 0.0
+ },
+ "scene-106": {
+  "url": "https://www.youtube.com/watch?v=7BRGj0DwYwA",
+  "desde": 156.0
+ },
+ "scene-107": {
+  "url": "https://www.youtube.com/watch?v=Hqi3CcxVP9Y",
+  "desde": 36.0
+ },
+ "scene-108": {
+  "url": "https://www.youtube.com/watch?v=CrK7RFidIxg",
+  "desde": 5.5
+ },
+ "scene-109": [
+  "China court trial hearing",
+  "Chinese courthouse exterior"
+ ],
+ "scene-110": [
+  "counterfeit gold wrapped chocolates",
+  "fake chocolate confectionery"
+ ],
+ "scene-111": [
+  "China police raid counterfeit factory",
+  "seized counterfeit goods warehouse"
+ ],
+ "scene-112": [
+  "Germany summer heatwave street",
+  "Germany supermarket aisle"
+ ],
+ "scene-113": {
+  "url": "https://www.youtube.com/watch?v=im3I-ZG3Jjk",
+  "desde": 21.0
+ },
+ "scene-114": {
+  "url": "https://www.youtube.com/watch?v=Zh8smL2ZgkU",
+  "desde": 169.0
+ },
+ "scene-115": {
+  "url": "https://www.youtube.com/watch?v=st0QIU91xig",
+  "desde": 147.0
+ },
+ "scene-116": {
+  "url": "https://www.youtube.com/watch?v=tHtTG9OwaMk",
+  "desde": 274.0
+ },
+ "scene-117": {
+  "url": "https://www.youtube.com/watch?v=SyOOtkqjk6k",
+  "desde": 1797.0
+ },
+ "scene-118": {
+  "url": "https://www.youtube.com/watch?v=_2ghJRKwqPc",
+  "desde": 1.0
+ },
+ "scene-119": {
+  "url": "https://www.youtube.com/watch?v=imwmoS1UBSI",
+  "desde": 1198.0
+ },
+ "scene-120": {
+  "url": "https://www.youtube.com/watch?v=7UxrymVAPrU",
+  "desde": 0.0
+ },
+ "scene-121": {
+  "url": "https://www.youtube.com/watch?v=EDc2yLzV2Jg",
+  "desde": 9.0
+ },
+ "scene-122": {
+  "url": "https://www.youtube.com/watch?v=TNl9diGdyPo",
+  "desde": 1035.0
+ },
+ "scene-123": {
+  "url": "https://www.youtube.com/watch?v=10h1-OgwpmU",
+  "desde": 16.0
+ },
+ "scene-124": {
+  "url": "https://www.youtube.com/watch?v=q-c_2DraH8w",
+  "desde": 41.0
+ },
+ "scene-125": {
+  "url": "https://www.youtube.com/watch?v=faiBYhUI7bM",
+  "desde": 0.0
+ }
+}

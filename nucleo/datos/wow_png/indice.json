@@ -1,4 +1,14 @@
 {
+ "aean swiftriver": {
+  "model": 4345,
+  "nombre": "Aean Swiftriver",
+  "npc": 5797
+ },
+ "arash-ethis": {
+  "model": 7569,
+  "nombre": "Arash-ethis",
+  "npc": 5349
+ },
  "archmage malin": {
   "model": 2968,
   "nombre": "Archmage Malin",
@@ -49,10 +59,25 @@
   "nombre": "Boyle",
   "npc": 4612
  },
+ "broken tooth": {
+  "model": 6082,
+  "nombre": "Broken Tooth",
+  "npc": 2850
+ },
  "brother paxton": {
   "model": 3253,
   "nombre": "Brother Paxton",
   "npc": 951
+ },
+ "creepthess": {
+  "model": 1091,
+  "nombre": "Creepthess",
+  "npc": 14279
+ },
+ "devilsaur": {
+  "model": 5239,
+  "nombre": "Devilsaur",
+  "npc": 6498
  },
  "donova snowden": {
   "model": 8949,
@@ -64,10 +89,25 @@
   "nombre": "Dungar Longdrink",
   "npc": 352
  },
+ "evie whirlbrew": {
+  "model": 10745,
+  "nombre": "Evie Whirlbrew",
+  "npc": 11188
+ },
  "flesh eater": {
   "model": 987,
   "nombre": "Flesh Eater",
   "npc": 3
+ },
+ "foreman rigger": {
+  "model": 4600,
+  "nombre": "Foreman Rigger",
+  "npc": 5931
+ },
+ "frostsaber huntress": {
+  "model": 11444,
+  "nombre": "Frostsaber Huntress",
+  "npc": 7433
  },
  "frostsaber stalker": {
   "model": 11445,
@@ -99,6 +139,16 @@
   "nombre": "Hakkari Priest",
   "npc": 11830
  },
+ "hannah bladeleaf": {
+  "model": 4348,
+  "nombre": "Hannah Bladeleaf",
+  "npc": 5799
+ },
+ "heartrazor": {
+  "model": 11011,
+  "nombre": "Heartrazor",
+  "npc": 5934
+ },
  "high priest venoxis": {
   "model": 15217,
   "nombre": "High Priest Venoxis",
@@ -113,6 +163,16 @@
   "model": 7006,
   "nombre": "High Tinker Mekkatorque",
   "npc": 7937
+ },
+ "humar the pridelord": {
+  "model": 4424,
+  "nombre": "Humar the Pridelord",
+  "npc": 5828
+ },
+ "ice claw bear": {
+  "model": 8840,
+  "nombre": "Ice Claw Bear",
+  "npc": 1196
  },
  "innkeeper farley": {
   "model": 1291,
@@ -129,6 +189,11 @@
   "nombre": "Ironforge Mountaineer",
   "npc": 727
  },
+ "jade": {
+  "model": 7975,
+  "nombre": "Jade",
+  "npc": 1063
+ },
  "king magni bronzebeard": {
   "model": 3597,
   "nombre": "King Magni Bronzebeard",
@@ -144,15 +209,45 @@
   "nombre": "Kul Tiras Sailor",
   "npc": 3128
  },
+ "lord angler": {
+  "model": 14257,
+  "nombre": "Lord Angler",
+  "npc": 14236
+ },
+ "lord captain wyrmak": {
+  "model": 7976,
+  "nombre": "Lord Captain Wyrmak",
+  "npc": 14445
+ },
  "lord maxwell tyrosus": {
   "model": 10469,
   "nombre": "Lord Maxwell Tyrosus",
   "npc": 11034
  },
+ "lupos": {
+  "model": 11412,
+  "nombre": "Lupos",
+  "npc": 521
+ },
+ "marcus bel": {
+  "model": 4347,
+  "nombre": "Marcus Bel",
+  "npc": 5800
+ },
  "marshal dughan": {
   "model": 1985,
   "nombre": "Marshal Dughan",
   "npc": 240
+ },
+ "mossflayer cannibal": {
+  "model": 10434,
+  "nombre": "Mossflayer Cannibal",
+  "npc": 8562
+ },
+ "mossflayer shadowhunter": {
+  "model": 10438,
+  "nombre": "Mossflayer Shadowhunter",
+  "npc": 8561
  },
  "mountain boar": {
   "model": 704,
@@ -169,10 +264,20 @@
   "nombre": "Murloc Forager",
   "npc": 46
  },
+ "narillasanz": {
+  "model": 6371,
+  "nombre": "Narillasanz",
+  "npc": 2447
+ },
  "ogre": {
   "model": 415,
   "nombre": "Ogre",
   "npc": 211
+ },
+ "old cliff jumper": {
+  "model": 11414,
+  "nombre": "Old Cliff Jumper",
+  "npc": 8211
  },
  "onyxia": {
   "model": 8570,
@@ -184,10 +289,20 @@
   "nombre": "Orgrimmar Grunt",
   "npc": 3296
  },
+ "pix xizzix": {
+  "model": 121329,
+  "nombre": "Pix Xizzix",
+  "npc": 227853
+ },
  "plague spreader": {
   "model": 519,
   "nombre": "Plague Spreader",
   "npc": 604
+ },
+ "qia": {
+  "model": 10746,
+  "nombre": "Qia",
+  "npc": 11189
  },
  "ragnaros": {
   "model": 11121,
@@ -219,15 +334,30 @@
   "nombre": "Sewer Beast",
   "npc": 3581
  },
+ "siege golem": {
+  "model": 13869,
+  "nombre": "Siege Golem",
+  "npc": 2749
+ },
  "skeletal warrior": {
   "model": 200,
   "nombre": "Skeletal Warrior",
   "npc": 48
  },
+ "soul of tanaris": {
+  "model": 2533,
+  "nombre": "Soul of Tanaris",
+  "npc": 8206
+ },
  "spirit healer": {
   "model": 5233,
   "nombre": "Spirit Healer",
   "npc": 6491
+ },
+ "stonelash scorpid": {
+  "model": 15383,
+  "nombre": "Stonelash Scorpid",
+  "npc": 11735
  },
  "stormwind city guard": {
   "model": 3167,
@@ -239,10 +369,30 @@
   "nombre": "Stranglethorn Tiger",
   "npc": 682
  },
+ "swiftmane": {
+  "model": 6084,
+  "nombre": "Swiftmane",
+  "npc": 5831
+ },
+ "takk the leaper": {
+  "model": 1337,
+  "nombre": "Takk the Leaper",
+  "npc": 5842
+ },
+ "taskmaster whipfang": {
+  "model": 487,
+  "nombre": "Taskmaster Whipfang",
+  "npc": 5932
+ },
  "thalgus thunderfist": {
   "model": 7120,
   "nombre": "Thalgus Thunderfist",
   "npc": 7976
+ },
+ "thora feathermoon": {
+  "model": 4346,
+  "nombre": "Thora Feathermoon",
+  "npc": 5798
  },
  "thrall": {
   "model": 4527,
@@ -258,6 +408,36 @@
   "model": 9477,
   "nombre": "Tirion Fordring",
   "npc": 1855
+ },
+ "twilight avenger": {
+  "model": 11811,
+  "nombre": "Twilight Avenger",
+  "npc": 11880
+ },
+ "twilight flamereaver": {
+  "model": 2896,
+  "nombre": "Twilight Flamereaver",
+  "npc": 15201
+ },
+ "warleader krazzilak": {
+  "model": 9023,
+  "nombre": "Warleader Krazzilak",
+  "npc": 8199
+ },
+ "wildspawn imp": {
+  "model": 911,
+  "nombre": "Wildspawn Imp",
+  "npc": 13276
+ },
+ "wildspawn satyr": {
+  "model": 11345,
+  "nombre": "Wildspawn Satyr",
+  "npc": 11451
+ },
+ "winterfall shaman": {
+  "model": 6830,
+  "nombre": "Winterfall Shaman",
+  "npc": 7439
  },
  "zulian tiger": {
   "model": 11031,

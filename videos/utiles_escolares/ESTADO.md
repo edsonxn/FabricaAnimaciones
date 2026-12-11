@@ -41,6 +41,7 @@
 ## Hecho
 - guion.py (15 escenas, fuentes en el docstring); pantalla final del video de la goma = «Último vídeo subido».
 
+- ⚠ ya publicado: solo si el usuario lo pide (10-dic, regla §R69 «cada ítem muestra lo que se narra»): auditoría beat por beat en `docs/auditoria_r69_10dic.md` § utiles_escolares: cambiar con `bajar <scene> --rehacer --url … --desde …` los beats donde no se ve el ítem nombrado.
 ## Falta
 - [x] voz · [ ] seleccionar → idioma_voz → tiempo
 - [ ] beats → busquedas → bajar → medios (mirar hojas) → texto_clips

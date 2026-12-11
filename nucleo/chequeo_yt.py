@@ -348,9 +348,12 @@ def texto_clips(carpeta):
     viejo = not os.path.exists(j) or os.path.getmtime(j) < max(os.path.getmtime(f) for f in clips)
     print("\n== 6. TEXTO QUEMADO EN LOS CLIPS (OCR) ==")
     if viejo:
-        print("  previews/texto_clips.json falta o es anterior a los clips: corriendo nucleo/texto_clips.py (varios minutos) …")
+        # 9-dic: texto_clips.py solo relee los clips nuevos o cambiados y escribe su avance («OCR k/n») por stderr, que aquí
+        # se deja pasar al log: antes salía todo de golpe al final y el panel parecía pegado (~40 min con 186 clips nuevos).
+        print("  previews/texto_clips.json falta o es anterior a los clips: OCR de los clips nuevos o cambiados …", flush=True)
         subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "texto_clips.py"),
-                        os.path.basename(carpeta), "-j", "4"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+                        os.path.basename(carpeta), "-j", "4"], stdout=subprocess.PIPE, text=True, encoding="utf-8",
+                       errors="replace")
     datos = json.load(open(j, encoding="utf-8")) if os.path.exists(j) else {}
     if datos:
         for k, hall in sorted(datos.items()):
@@ -370,6 +373,10 @@ def main():
         fuentes()
         return
     carpeta = os.getcwd()
+    try:   # 9-dic: el log (`> _chequeo.log`) se llena en vivo, no al final
+        sys.stdout.reconfigure(line_buffering=True)
+    except AttributeError:
+        pass
     densidad(carpeta)
     variedad(carpeta)
     narracion(carpeta)

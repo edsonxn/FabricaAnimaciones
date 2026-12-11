@@ -1,3 +1,227 @@
-{"_tiempos": "local",
- "pelea_devis": [[20.3, "rótulo «Devilsaurio muere.»"], [20.6, "rastreador: Devilsaurios abatidos 1"], [21.2, "barra de lanzamiento DESOLLAR"],
-                 [22.6, "barra de desollar a la mitad + polvo"], [24.4, "el cuero vuela al rastreador"], [25.9, "tooltip Cuero de devilsaurio"]]}
+{
+ "_tiempos": "global",
+ "at_p15": [
+  [
+   123.05,
+   "tarjeta N.º 15 + barra de capítulos"
+  ],
+  [
+   129.63,
+   "placa Sable de Hielo 55-60"
+  ],
+  [
+   131.79,
+   "chip DESUELLO"
+  ],
+  [
+   132.19,
+   "números de daño"
+  ],
+  [
+   133.49,
+   "placa a 0 + «muere»"
+  ],
+  [
+   134.21599999999998,
+   "lupa: el detalle"
+  ],
+  [
+   137.276,
+   "ventana de botín"
+  ],
+  [
+   145.542,
+   "destello de botín raro"
+  ],
+  [
+   139.076,
+   "botín vuela + contador 12 pl Horda"
+  ],
+  [
+   139.976,
+   "32 pl Alianza"
+  ],
+  [
+   142.496,
+   "abanico de 4 recetas"
+  ],
+  [
+   147.182,
+   "el hueco «?» se apaga"
+  ],
+  [
+   148.212,
+   "se destapa el Pellejo basto"
+  ],
+  [
+   154.072,
+   "etiqueta 15 pl"
+  ],
+  [
+   156.616,
+   "medidor 27-40 g/h"
+  ],
+  [
+   159.896,
+   "fila de subasta: precio de hoy"
+  ],
+  [
+   162.656,
+   "sello ≤ 25 g/h"
+  ],
+  [
+   176.3,
+   "barra de capítulos → 14"
+  ]
+ ],
+ "at_gancho": [
+  [
+   3.863,
+   "aura «Lobo marrón veloz» (arriba-der.)"
+  ],
+  [
+   11.277,
+   "roseta GUÍA PASADA · N.º 1"
+  ],
+  [
+   14.357,
+   "la molleja cae en la roseta"
+  ],
+  [
+   19.517000000000003,
+   "reloj de arena 41 de oro / hora"
+  ],
+  [
+   21.377,
+   "chat: Recibes botín: [Molleja de buitre]"
+  ]
+ ],
+ "at_gancho_b": [
+  [
+   23.14,
+   "columna de monedas Tierras Devastadas 41"
+  ],
+  [
+   23.41,
+   "columna EL MÁS FLOJO"
+  ],
+  [
+   24.83,
+   "línea de la cifra"
+  ],
+  [
+   25.51,
+   "≈ 41"
+  ],
+  [
+   26.97,
+   "N.º 1 La Masacre"
+  ],
+  [
+   27.93,
+   "la columna sube"
+  ],
+  [
+   28.85,
+   "rebasa la línea"
+  ],
+  [
+   30.35,
+   "MÁS DEL DOBLE"
+  ],
+  [
+   32.884,
+   "números 15 → 1 en las banderas"
+  ],
+  [
+   35.344,
+   "destello que sube de la 15 a la 1"
+  ],
+  [
+   38.344,
+   "anillo bajo cada bandera"
+  ],
+  [
+   39.704,
+   "íconos de clase y profesión"
+  ],
+  [
+   41.864,
+   "«?» la cifra"
+  ]
+ ],
+ "at_regla": [
+  [
+   67.23,
+   "la rosa del mapa se vuelve leyenda (anillo con 4 engastes)"
+  ],
+  [
+   68.87,
+   "gema ORO → hilo a Feralas"
+  ],
+  [
+   71.73,
+   "gema GRIS → hilo a Un'Goro"
+  ],
+  [
+   73.53,
+   "la leyenda se separa y se queda abajo a la izquierda"
+  ],
+  [
+   74.77,
+   "gema ROJA → hilo al explorador troll"
+  ],
+  [
+   76.19,
+   "gema VERDE → hilo a la Peste del Oeste"
+  ],
+  [
+   78.59,
+   "Lágrimas de Arthas"
+  ],
+  [
+   79.03,
+   "torio"
+  ],
+  [
+   79.59,
+   "cuero basto"
+  ],
+  [
+   81.039,
+   "dos pendones I y II caen"
+  ],
+  [
+   85.079,
+   "el pendón I se enciende"
+  ],
+  [
+   88.279,
+   "+20 % en rojo en cada golpe"
+  ],
+  [
+   90.459,
+   "Stratholme y Scholomance: remolino de mazmorra"
+  ],
+  [
+   91.339,
+   "50+"
+  ],
+  [
+   93.159,
+   "+10 %"
+  ],
+  [
+   97.287,
+   "ANTES DEL AJUSTE sobre el fantasma"
+  ],
+  [
+   98.787,
+   "HOY sobre el jugador"
+  ],
+  [
+   100.107,
+   "la distancia entre los dos"
+  ]
+ ]
+}

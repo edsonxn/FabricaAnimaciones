@@ -112,6 +112,20 @@ con los enlaces de los videos. El media kit usa ese mismo modelo y el contacto c
 código y % de Forever + fechas de noviembre, y ofrece Tamriel con las cifras y las mismas condiciones. El texto en inglés de abajo
 queda como respaldo por si se escribe a Arseny.
 
+## Ragnarok Yggdrasil (16-nov-2026) — propuesta ENVIADA
+Simon (yuyue23@corp.netease.com, correo masivo en copia oculta; pide WhatsApp) pidió tarifas para el lanzamiento del 3-dic
+(MMO + SLG; lo desarrolla Shanghai Dream Network y lo publica Gravity: NetEase no aparece, por eso se le preguntó si es
+agencia). **Decisión del usuario: SOLO integraciones de 30-60 s, nada de video dedicado ni directos** («a nuestro público
+no le gusta y nos afectaría»); a Warcraft no se le ofrece. Enviado con PDF ES + EN (`canales/patrocinio/propuesta_ragnarok/`,
+HTML editable + `a_ingles` hecho a mano): integración 300 US$ · 4 integraciones 1 100 US$ · 8 integraciones (todo
+diciembre) 2 000 US$; 50 % al firmar, 50 % al publicar la última; acceso al juego antes del 1-dic. **Piso para negociar:
+1 000 US$ (4) y 1 800 US$ (8).** Siguiente: esperar respuesta en el hilo «Colaboración con Ragnarok Yggdrasil».
+
+## WYD M / FirstG (7-dic-2026) — cotización ENVIADA
+- Contacto: marketing@firstg.co (FirstG Outsourcing; MMORPG de celular WYD M, LATAM). Hilo «WYD M Creator Program – Paid Partnership Opportunity» en cronicas.warcraft@gmail.com.
+- Se ofreció SOLO Tamriel (Warcraft lleno), con la tarifa de Warcraft/Overgear: 75 US$ por pieza + 20 US$ por cada 1 000 vistas a 30 días. Video ~20 min ≈ 275 US$ con 10k vistas; directo 1 h igual; combo 150 US$ + 20/1k; mensual = misma fórmula por pieza. Factura PayPal.
+- Condición de ellos: entrar a su Creator Support Program (puntos por compras del público). No se aceptó; solo «lo revisamos con las condiciones». Riesgos: pay to win, otro juego en canal de Skyrim (pieza aparte), base baja para video dedicado.
+
 ## Borrador viejo a Arseny (Overgear) — NO enviado, sustituido por el de Alice
 
 **Asunto:** Second channel for Overgear: Crónicas de Tamriel (Elder Scrolls, Spanish)

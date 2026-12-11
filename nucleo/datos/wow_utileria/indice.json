@@ -6156,6 +6156,13 @@
    "glb": "world/generic/passivedoodads/furniture/containers/crate03.glb"
   },
   {
+   "nombre": "darkportal01",
+   "bioma": "generic_passivedoodads",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/generic/passivedoodads/darkportals/darkportal01.glb"
+  },
+  {
    "nombre": "directionalmarker02",
    "bioma": "generic_passivedoodads",
    "tipo": "utileria",
@@ -10153,6 +10160,41 @@
    "glb": "world/lordaeron/silverpine/passivedoodads/shadowfanggates/shadowfanggate02.glb"
   },
   {
+   "nombre": "bush_blacklotus",
+   "bioma": "skillactivated",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/skillactivated/tradeskillnodes/bush_blacklotus.glb"
+  },
+  {
+   "nombre": "bush_dreamfoil",
+   "bioma": "skillactivated",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/skillactivated/tradeskillnodes/bush_dreamfoil.glb"
+  },
+  {
+   "nombre": "bush_mountainsilversage",
+   "bioma": "skillactivated",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/skillactivated/tradeskillnodes/bush_mountainsilversage.glb"
+  },
+  {
+   "nombre": "bush_plaguebloom",
+   "bioma": "skillactivated",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/skillactivated/tradeskillnodes/bush_plaguebloom.glb"
+  },
+  {
+   "nombre": "richthorium_miningnode_01",
+   "bioma": "skillactivated",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/skillactivated/tradeskillnodes/richthorium_miningnode_01.glb"
+  },
+  {
    "nombre": "tradeskill_forge_02",
    "bioma": "skillactivated",
    "tipo": "utileria",
@@ -10363,6 +10405,545 @@
    "glb": "world/kalimdor/stonetalon/passivedoodads/waterwheel/stonetalonwaterwheel.glb"
   },
   {
+   "nombre": "bootybaytree01",
+   "bioma": "stranglethorn",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/bootybaytree01.glb"
+  },
+  {
+   "nombre": "strangledeadtree01",
+   "bioma": "stranglethorn",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/strangledeadtrees/strangledeadtree01.glb"
+  },
+  {
+   "nombre": "strangledeadtreenovine",
+   "bioma": "stranglethorn",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/strangledeadtreenovine.glb"
+  },
+  {
+   "nombre": "stranglethorntree01",
+   "bioma": "stranglethorn",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/stranglethorntree01/stranglethorntree01.glb"
+  },
+  {
+   "nombre": "stranglethorntree02",
+   "bioma": "stranglethorn",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/stranglethorntree02/stranglethorntree02.glb"
+  },
+  {
+   "nombre": "stranglethorntree04",
+   "bioma": "stranglethorn",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/stranglethorntree04/stranglethorntree04.glb"
+  },
+  {
+   "nombre": "bootybay_seaweed_01",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/seaweed/bootybay_seaweed_01.glb"
+  },
+  {
+   "nombre": "bootybay_seaweed_02",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/seaweed/bootybay_seaweed_02.glb"
+  },
+  {
+   "nombre": "bootybay_seaweed_03",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/seaweed/bootybay_seaweed_03.glb"
+  },
+  {
+   "nombre": "bootybay_seaweed_04",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/seaweed/bootybay_seaweed_04.glb"
+  },
+  {
+   "nombre": "bootybay_seaweed_05",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/seaweed/bootybay_seaweed_05.glb"
+  },
+  {
+   "nombre": "strangleplant06",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/strangleplant06.glb"
+  },
+  {
+   "nombre": "strangleplant07",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/strangleplant07.glb"
+  },
+  {
+   "nombre": "strangleplant08",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/strangleplant08.glb"
+  },
+  {
+   "nombre": "strangleplant09",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/strangleplant09.glb"
+  },
+  {
+   "nombre": "strangleplant10",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/strangleplant10.glb"
+  },
+  {
+   "nombre": "stranglethorncliffrock01",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/rocks/stranglethorncliffrock01.glb"
+  },
+  {
+   "nombre": "stranglethorncliffrock02",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/rocks/stranglethorncliffrock02.glb"
+  },
+  {
+   "nombre": "stranglethorncliffrock03",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/rocks/stranglethorncliffrock03.glb"
+  },
+  {
+   "nombre": "stranglethornfern01",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornfern01.glb"
+  },
+  {
+   "nombre": "stranglethornfern02",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornfern02.glb"
+  },
+  {
+   "nombre": "stranglethornfern03",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornfern03.glb"
+  },
+  {
+   "nombre": "stranglethornfern04",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornfern04.glb"
+  },
+  {
+   "nombre": "stranglethornfern05",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornfern05.glb"
+  },
+  {
+   "nombre": "stranglethornfern06",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornfern06.glb"
+  },
+  {
+   "nombre": "stranglethornplant01",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornplant01.glb"
+  },
+  {
+   "nombre": "stranglethornplant02",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornplant02.glb"
+  },
+  {
+   "nombre": "stranglethornplant03",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornplant03.glb"
+  },
+  {
+   "nombre": "stranglethornplant04",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornplant04.glb"
+  },
+  {
+   "nombre": "stranglethornplant05",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/detail/stranglethornplant05.glb"
+  },
+  {
+   "nombre": "stranglethornroot01",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/stranglethornroot01.glb"
+  },
+  {
+   "nombre": "stranglethornroot02",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/stranglethornroot02.glb"
+  },
+  {
+   "nombre": "stranglethornroot03",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trees/stranglethornroot03.glb"
+  },
+  {
+   "nombre": "stranglethornruins01",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins01.glb"
+  },
+  {
+   "nombre": "stranglethornruins02",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins02.glb"
+  },
+  {
+   "nombre": "stranglethornruins03",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins03.glb"
+  },
+  {
+   "nombre": "stranglethornruins04",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins04.glb"
+  },
+  {
+   "nombre": "stranglethornruins05",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins05.glb"
+  },
+  {
+   "nombre": "stranglethornruins06",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins06.glb"
+  },
+  {
+   "nombre": "stranglethornruins07",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins07.glb"
+  },
+  {
+   "nombre": "stranglethornruins08",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins08.glb"
+  },
+  {
+   "nombre": "stranglethornruins09",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins09.glb"
+  },
+  {
+   "nombre": "stranglethornruins10",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins10.glb"
+  },
+  {
+   "nombre": "stranglethornruins11",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins11.glb"
+  },
+  {
+   "nombre": "stranglethornruins12",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins12.glb"
+  },
+  {
+   "nombre": "stranglethornruins13",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins13.glb"
+  },
+  {
+   "nombre": "stranglethornruins14",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins14.glb"
+  },
+  {
+   "nombre": "stranglethornruins15",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins15.glb"
+  },
+  {
+   "nombre": "stranglethornruins16",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins16.glb"
+  },
+  {
+   "nombre": "stranglethornruins17",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins17.glb"
+  },
+  {
+   "nombre": "stranglethornruins18",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins18.glb"
+  },
+  {
+   "nombre": "stranglethornruins19",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins19.glb"
+  },
+  {
+   "nombre": "stranglethornruins20",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins20.glb"
+  },
+  {
+   "nombre": "stranglethornruins21",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins21.glb"
+  },
+  {
+   "nombre": "stranglethornruins_pylon",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/ruins/stranglethornruins_pylon.glb"
+  },
+  {
+   "nombre": "stranglethorntikihead",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trollshrine/stranglethorntikihead.glb"
+  },
+  {
+   "nombre": "stranglethornwaterfall01",
+   "bioma": "stranglethorn",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/waterfall/stranglethornwaterfall01.glb"
+  },
+  {
+   "nombre": "bootybaypost",
+   "bioma": "stranglethorn",
+   "tipo": "cerca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/post/bootybaypost.glb"
+  },
+  {
+   "nombre": "diamondminewalllantern",
+   "bioma": "stranglethorn",
+   "tipo": "cerca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/diamondminewalllantern/diamondminewalllantern.glb"
+  },
+  {
+   "nombre": "trolldungeonbasinwall",
+   "bioma": "stranglethorn",
+   "tipo": "cerca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trolldungeonbasinwall/trolldungeonbasinwall.glb"
+  },
+  {
+   "nombre": "aquaductstone_corner1",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_corner1.glb"
+  },
+  {
+   "nombre": "aquaductstone_corner2",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_corner2.glb"
+  },
+  {
+   "nombre": "aquaductstone_longpillar",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_longpillar.glb"
+  },
+  {
+   "nombre": "aquaductstone_pillar1",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_pillar1.glb"
+  },
+  {
+   "nombre": "aquaductstone_pillar2",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_pillar2.glb"
+  },
+  {
+   "nombre": "aquaductstone_pillar3",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_pillar3.glb"
+  },
+  {
+   "nombre": "aquaductstone_short",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_short.glb"
+  },
+  {
+   "nombre": "aquaductstone_straight",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_straight.glb"
+  },
+  {
+   "nombre": "aquaductstone_straight6",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/aquaduct/aquaductstone_straight6.glb"
+  },
+  {
+   "nombre": "crystallizedhuman01",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/crystalcreatures/crystallizedhuman01.glb"
+  },
+  {
+   "nombre": "crystallizedhuman02",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/crystalcreatures/crystallizedhuman02.glb"
+  },
+  {
+   "nombre": "crystallizedhuman03",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/crystalcreatures/crystallizedhuman03.glb"
+  },
+  {
+   "nombre": "crystallizedtroll01",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/crystalcreatures/crystallizedtroll01.glb"
+  },
+  {
+   "nombre": "crystallizedtroll02",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/crystalcreatures/crystallizedtroll02.glb"
+  },
+  {
+   "nombre": "crystallizedtroll03",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/crystalcreatures/crystallizedtroll03.glb"
+  },
+  {
+   "nombre": "stonebridgelong",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/bridge/stonebridgelong.glb"
+  },
+  {
+   "nombre": "stonebridgeshort",
+   "bioma": "stranglethorn",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/bridge/stonebridgeshort.glb"
+  },
+  {
    "nombre": "cage01",
    "bioma": "stranglethorn",
    "tipo": "utileria",
@@ -10384,11 +10965,60 @@
    "glb": "world/azeroth/stranglethorn/activedoodads/cages/cage03.glb"
   },
   {
+   "nombre": "gemminecar01",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/gemminecar01/gemminecar01.glb"
+  },
+  {
    "nombre": "gemminecar02",
    "bioma": "stranglethorn",
    "tipo": "utileria",
    "obj": "world/azeroth/stranglethorn/passivedoodads/gemminecar02/gemminecar02.obj",
    "glb": "world/azeroth/stranglethorn/passivedoodads/gemminecar02/gemminecar02.glb"
+  },
+  {
+   "nombre": "gemminecar03",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/gemminecar02/gemminecar03.glb"
+  },
+  {
+   "nombre": "holyspringwell",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/holyspringwell/holyspringwell.glb"
+  },
+  {
+   "nombre": "jaguarstatue",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/bridge/jaguarstatue.glb"
+  },
+  {
+   "nombre": "mine_cart_anim01",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/mine_cart_anim01/mine_cart_anim01.glb"
+  },
+  {
+   "nombre": "overgrowth02",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/overgrowth02/overgrowth02.glb"
+  },
+  {
+   "nombre": "ropebridge",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/bridge/ropebridge.glb"
   },
   {
    "nombre": "sack01_01",
@@ -10398,11 +11028,60 @@
    "glb": "world/azeroth/stranglethorn/passivedoodads/sack01_01/sack01_01.glb"
   },
   {
+   "nombre": "serpentstatue02",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/serpentstatue02/serpentstatue02.glb"
+  },
+  {
+   "nombre": "strangle_giantwaterfall01",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/waterfall/strangle_giantwaterfall01.glb"
+  },
+  {
+   "nombre": "strangle_whirlpool01",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/whirlpools/strangle_whirlpool01.glb"
+  },
+  {
+   "nombre": "stranglechasmbridge",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/bridge/stranglechasmbridge.glb"
+  },
+  {
+   "nombre": "trolldrumsoundobj",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trolldrum/trolldrumsoundobj.glb"
+  },
+  {
    "nombre": "trolldungeondrum03",
    "bioma": "stranglethorn",
    "tipo": "utileria",
    "obj": "world/azeroth/stranglethorn/passivedoodads/trolldrum/trolldungeondrum03.obj",
    "glb": "world/azeroth/stranglethorn/passivedoodads/trolldrum/trolldungeondrum03.glb"
+  },
+  {
+   "nombre": "trolldungeondrum03_nocol",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trolldrum/trolldungeondrum03_nocol.glb"
+  },
+  {
+   "nombre": "trolldungeonfountain",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trolldungeonfountain/trolldungeonfountain.glb"
   },
   {
    "nombre": "trolldungeonpottery01",
@@ -10426,11 +11105,46 @@
    "glb": "world/azeroth/stranglethorn/passivedoodads/trolldungeonpottery/trolldungeonpottery03.glb"
   },
   {
+   "nombre": "trolldungeonring",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trolldungeonring/trolldungeonring.glb"
+  },
+  {
    "nombre": "trolldungeonsacks",
    "bioma": "stranglethorn",
    "tipo": "utileria",
    "obj": "world/azeroth/stranglethorn/passivedoodads/trolldungeonsacks/trolldungeonsacks.obj",
    "glb": "world/azeroth/stranglethorn/passivedoodads/trolldungeonsacks/trolldungeonsacks.glb"
+  },
+  {
+   "nombre": "trolldungeonserpentstatue",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trolldungeonserpentstatue/trolldungeonserpentstatue.glb"
+  },
+  {
+   "nombre": "trollruinsdrum01",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trolldrum/trollruinsdrum01.glb"
+  },
+  {
+   "nombre": "trollruinsgong03",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trollruinsgong/trollruinsgong03.glb"
+  },
+  {
+   "nombre": "trollshrine",
+   "bioma": "stranglethorn",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/stranglethorn/passivedoodads/trollshrine/trollshrine.glb"
   },
   {
    "nombre": "deathknight_gate01",
@@ -11357,6 +12071,27 @@
    "glb": "world/kalimdor/tanaris/passivedoodads/watertower/tanariswatertower_steel.glb"
   },
   {
+   "nombre": "blastedlands_twistedtree01",
+   "bioma": "theblastedlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/trees/blastedlands_twistedtree01.glb"
+  },
+  {
+   "nombre": "blastedlands_twistedtree02",
+   "bioma": "theblastedlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/trees/blastedlands_twistedtree02.glb"
+  },
+  {
+   "nombre": "blastedlands_twistedtree03",
+   "bioma": "theblastedlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/trees/blastedlands_twistedtree03.glb"
+  },
+  {
    "nombre": "blastedlandsashtree02",
    "bioma": "theblastedlands",
    "tipo": "arbol",
@@ -11397,6 +12132,13 @@
    "tipo": "arbol",
    "obj": "world/azeroth/theblastedlands/passivedoodads/bones/blastedlandsspine01.obj",
    "glb": "world/azeroth/theblastedlands/passivedoodads/bones/blastedlandsspine01.glb"
+  },
+  {
+   "nombre": "blastedlandstree01",
+   "bioma": "theblastedlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/trees/blastedlandstree01.glb"
   },
   {
    "nombre": "brokengatearch",
@@ -11462,6 +12204,41 @@
    "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/brokengatewood03.glb"
   },
   {
+   "nombre": "blastedlandsportalrock01",
+   "bioma": "theblastedlands",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/rocks/blastedlandsportalrock01.glb"
+  },
+  {
+   "nombre": "blastedlandsportalrock02",
+   "bioma": "theblastedlands",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/rocks/blastedlandsportalrock02.glb"
+  },
+  {
+   "nombre": "blastedlandsportalrock03",
+   "bioma": "theblastedlands",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/rocks/blastedlandsportalrock03.glb"
+  },
+  {
+   "nombre": "blastedlandsrock02",
+   "bioma": "theblastedlands",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/rocks/blastedlandsrock02.glb"
+  },
+  {
+   "nombre": "blastedlandsrock03",
+   "bioma": "theblastedlands",
+   "tipo": "roca",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/rocks/blastedlandsrock03.glb"
+  },
+  {
    "nombre": "blastedlandsblastedcow",
    "bioma": "theblastedlands",
    "tipo": "utileria",
@@ -11488,6 +12265,69 @@
    "tipo": "utileria",
    "obj": "world/azeroth/theblastedlands/passivedoodads/bones/blastedlandsbonepile03.obj",
    "glb": "world/azeroth/theblastedlands/passivedoodads/bones/blastedlandsbonepile03.glb"
+  },
+  {
+   "nombre": "blastedlandsportalruins01",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/blastedlandsportalruins01.glb"
+  },
+  {
+   "nombre": "blastedlandsportalruins02",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/blastedlandsportalruins02.glb"
+  },
+  {
+   "nombre": "blastedlandsportalruins03",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/blastedlandsportalruins03.glb"
+  },
+  {
+   "nombre": "blastedlandsroot01",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/roots/blastedlandsroot01.glb"
+  },
+  {
+   "nombre": "blastedlandsroot03",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/roots/blastedlandsroot03.glb"
+  },
+  {
+   "nombre": "blastedlandsruins01",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/blastedlandsruins01.glb"
+  },
+  {
+   "nombre": "blastedlandsruins02",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/blastedlandsruins02.glb"
+  },
+  {
+   "nombre": "blastedlandsruins03",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/blastedlandsruins03.glb"
+  },
+  {
+   "nombre": "blastedlandsruinstusk",
+   "bioma": "theblastedlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/azeroth/theblastedlands/passivedoodads/ruins/blastedlandsruinstusk.glb"
   },
   {
    "nombre": "blastedlandsskull01",
@@ -12918,6 +13758,104 @@
    "glb": "world/azeroth/westfall/passivedoodads/wreckedrowboat/wreckedrowboat.glb"
   },
   {
+   "nombre": "wetland_angledtree_01",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetland_angledtree_01.glb"
+  },
+  {
+   "nombre": "wetlandsnest01",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandsnest01.glb"
+  },
+  {
+   "nombre": "wetlandsnest02",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandsnest02.glb"
+  },
+  {
+   "nombre": "wetlandstree04",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandstree04.glb"
+  },
+  {
+   "nombre": "wetlandstreestump01",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandstreestump01.glb"
+  },
+  {
+   "nombre": "wetlandstreestump02",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandstreestump02.glb"
+  },
+  {
+   "nombre": "wetlandstreestump03",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandstreestump03.glb"
+  },
+  {
+   "nombre": "wetlandtree01",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandtree01.glb"
+  },
+  {
+   "nombre": "wetlandtree02",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandtree02.glb"
+  },
+  {
+   "nombre": "wetlandtree03",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandtree03.glb"
+  },
+  {
+   "nombre": "wetlandtree04",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandtree04.glb"
+  },
+  {
+   "nombre": "wetlandtree05",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandtree05.glb"
+  },
+  {
+   "nombre": "wetlandtree06",
+   "bioma": "wetlands",
+   "tipo": "arbol",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/trees/wetlandtree06.glb"
+  },
+  {
+   "nombre": "wetlandgrass01",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandgrass01.glb"
+  },
+  {
    "nombre": "wetlandgrass02",
    "bioma": "wetlands",
    "tipo": "arbusto",
@@ -12932,11 +13870,158 @@
    "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandgrass03.glb"
   },
   {
+   "nombre": "wetlandgrass04",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandgrass04.glb"
+  },
+  {
+   "nombre": "wetlandgrass05",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandgrass05.glb"
+  },
+  {
+   "nombre": "wetlandshrub01",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub01.glb"
+  },
+  {
+   "nombre": "wetlandshrub02",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub02.glb"
+  },
+  {
+   "nombre": "wetlandshrub03",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub03.glb"
+  },
+  {
+   "nombre": "wetlandshrub04",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub04.glb"
+  },
+  {
+   "nombre": "wetlandshrub05",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub05.glb"
+  },
+  {
+   "nombre": "wetlandshrub06",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub06.glb"
+  },
+  {
+   "nombre": "wetlandshrub07",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub07.glb"
+  },
+  {
+   "nombre": "wetlandshrub08",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub08.glb"
+  },
+  {
+   "nombre": "wetlandshrub09",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandshrub09.glb"
+  },
+  {
+   "nombre": "wetlandsshrub04",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandsshrub04.glb"
+  },
+  {
+   "nombre": "wetlandsshrub05",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandsshrub05.glb"
+  },
+  {
+   "nombre": "wetlandsshrub06",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandsshrub06.glb"
+  },
+  {
+   "nombre": "wetlandsshrub07",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandsshrub07.glb"
+  },
+  {
+   "nombre": "wetlandsshurb08",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandsshurb08.glb"
+  },
+  {
+   "nombre": "wetlandsshurb09",
+   "bioma": "wetlands",
+   "tipo": "arbusto",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bushes/wetlandsshurb09.glb"
+  },
+  {
+   "nombre": "dragonmawbanner",
+   "bioma": "wetlands",
+   "tipo": "cerca",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonmawgates/dragonmawbanner.glb"
+  },
+  {
+   "nombre": "dragonmawgate",
+   "bioma": "wetlands",
+   "tipo": "cerca",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonmawgates/dragonmawgate.glb"
+  },
+  {
+   "nombre": "dragonmawwall",
+   "bioma": "wetlands",
+   "tipo": "cerca",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonmawgates/dragonmawwall.glb"
+  },
+  {
    "nombre": "blackrockclanbanner01",
    "bioma": "wetlands",
    "tipo": "roca",
    "obj": "world/khazmodan/wetlands/passivedoodads/blackrockbanners/blackrockclanbanner01.obj",
    "glb": "world/khazmodan/wetlands/passivedoodads/blackrockbanners/blackrockclanbanner01.glb"
+  },
+  {
+   "nombre": "bridgebigwhite_fx",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/bridgebigwhite_fx.glb"
   },
   {
    "nombre": "dragonbonesbody",
@@ -12946,6 +14031,27 @@
    "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesbody.glb"
   },
   {
+   "nombre": "dragonbonesbody_nocollision",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesbody_nocollision.glb"
+  },
+  {
+   "nombre": "dragonbonesleftwing",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesleftwing.glb"
+  },
+  {
+   "nombre": "dragonbonesleftwing_nocollision",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesleftwing_nocollision.glb"
+  },
+  {
    "nombre": "dragonbonesrightwing",
    "bioma": "wetlands",
    "tipo": "utileria",
@@ -12953,11 +14059,102 @@
    "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesrightwing.glb"
   },
   {
+   "nombre": "dragonbonesrightwing_nocollision",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesrightwing_nocollision.glb"
+  },
+  {
    "nombre": "dragonbonesskull",
    "bioma": "wetlands",
    "tipo": "utileria",
    "obj": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesskull.obj",
    "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesskull.glb"
+  },
+  {
+   "nombre": "dragonbonesskull_nocollision",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragonbones/dragonbonesskull_nocollision.glb"
+  },
+  {
+   "nombre": "dragonegg01",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragoneggs/dragonegg01.glb"
+  },
+  {
+   "nombre": "dragonegg02",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dragoneggs/dragonegg02.glb"
+  },
+  {
+   "nombre": "dragontotem01",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/totem/dragontotem01.glb"
+  },
+  {
+   "nombre": "dragontotem02",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/totem/dragontotem02.glb"
+  },
+  {
+   "nombre": "dwarvebone01",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dwarfbones/dwarvebone01.glb"
+  },
+  {
+   "nombre": "dwarvebone02",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/dwarfbones/dwarvebone02.glb"
+  },
+  {
+   "nombre": "raptorbone01",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/raptorbones/raptorbone01.glb"
+  },
+  {
+   "nombre": "wetlandswagon01",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/wetlandswagons/wetlandswagon01.glb"
+  },
+  {
+   "nombre": "wetlandswagon02",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/wetlandswagons/wetlandswagon02.glb"
+  },
+  {
+   "nombre": "wetlandswagon03",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/wetlandswagons/wetlandswagon03.glb"
+  },
+  {
+   "nombre": "wetlandswagonnest",
+   "bioma": "wetlands",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/khazmodan/wetlands/passivedoodads/wetlandswagons/wetlandswagonnest.glb"
   },
   {
    "nombre": "newwinterspringmidtree01",
@@ -13196,6 +14393,13 @@
    "tipo": "utileria",
    "obj": "world/goober/g_crate01.obj",
    "glb": "world/goober/g_crate01.glb"
+  },
+  {
+   "nombre": "g_fishingbobber",
+   "bioma": "world",
+   "tipo": "utileria",
+   "obj": null,
+   "glb": "world/goober/g_fishingbobber.glb"
   },
   {
    "nombre": "g_water_buckets_01",

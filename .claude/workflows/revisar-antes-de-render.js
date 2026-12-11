@@ -1,16 +1,16 @@
 export const meta = {
   name: 'revisar-antes-de-render',
-  description: 'Revisión LIGERA antes del render del MASTER (4-dic): 3 lentes en Sonnet, solo lo que notaría el espectador (dato/imagen/clip equivocado, cara tapada, protagonista que no sale, sonido nombrado, comentario repetido); sin acabados ni papeleo',
+  description: 'Revisión LIGERA antes del render del MASTER (4-dic): 3 lentes en Opus, solo lo que notaría el espectador (dato/imagen/clip equivocado, cara tapada, protagonista que no sale, sonido nombrado, comentario repetido); sin acabados ni papeleo',
   whenToUse: 'APAGADO 4-dic-2026 (RGC §R52): NO lanzar por tu cuenta; solo si el usuario lo pide por nombre. En su lugar: `fab.py <v> chequeo` (con detectores de negro/congelado/franjas + hoja). Antes: Con efectos.py listo y antes de `fab.py <v> video`/`final`, cualquier canal; args = {video}',
   phases: [
-    { title: 'Lentes', detail: '3 revisiones en Sonnet; cada una comprueba su evidencia antes de reportar', model: 'sonnet' },
+    { title: 'Lentes', detail: '3 revisiones en Opus; cada una comprueba su evidencia antes de reportar', model: 'opus' },
   ],
 }
 
 // Uso: Workflow({scriptPath: 'C:/FabricaAnimaciones/.claude/workflows/revisar-antes-de-render.js', args: {video: 'wow_bandas_9dic'}})
 // Devuelve los hallazgos con su arreglo; el hilo principal arregla.
 // 4-dic-2026 (RGC §R52, decisión por consumo): antes eran 6 lentes + 6 verificadores en Opus (≈ 12 agentes, 45-55 min,
-// 40-66 hallazgos por video, más de la mitad acabados finos o papeleo). Ahora: 3 lentes en Sonnet, sin verificador aparte,
+// 40-66 hallazgos por video, más de la mitad acabados finos o papeleo). Ahora: 3 lentes en Opus, sin verificador aparte,
 // solo 'bloquea'/'importante' y como máximo 12 por lente.
 const A = args || {}
 if (!A.video) throw new Error('Falta args.video')
@@ -36,7 +36,7 @@ const LENTES = [
 phase('Lentes')
 const todo = (await parallel(LENTES.map(l => () =>
   agent(`Revisa el video desde esta lente. ${l.p}
-${BASE}`, { label: `lente:${l.k}`, phase: 'Lentes', schema: HALL, model: 'sonnet', effort: l.e })
+${BASE}`, { label: `lente:${l.k}`, phase: 'Lentes', schema: HALL, model: 'opus', effort: l.e })
     .then(r => ({ lente: l.k, confirmados: r ? r.hallazgos.slice(0, 12) : [], revisado: r ? r.revisado : 'falló' }))))).filter(Boolean)
 
 const conf = todo.flatMap(l => l.confirmados.map(h => ({ lente: l.lente, ...h })))

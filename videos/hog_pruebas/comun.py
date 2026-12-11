@@ -227,6 +227,9 @@ def recorte_fugu(ancho=900):
 
 
 # ---------- la persona ----------
+NCUAD = len(list((A / "fuente/cuadros").glob("c_*.jpg"))) or 10 ** 6
+
+
 def toma_de(i):
     for tm in TOMAS:
         if tm[0] <= i < tm[1]:
@@ -234,20 +237,64 @@ def toma_de(i):
     return TOMAS[-1]
 
 
+# En cada corte el reel original mete 3-5 cuadros de zoom borroso: ahí el mate falla (queda una cabecita
+# flotando) y la escala de la toma no vale. Se sostiene el último cuadro limpio de antes y el primero de después.
+_SIN_BARRIDO = {126: 125, 127: 125, 128: 125, 129: 132, 130: 132, 131: 132,
+                204: 203, 205: 203, 206: 203, 207: 210, 208: 210, 209: 210,
+                352: 351, 353: 351, 354: 356, 355: 356,
+                624: 623, 625: 623, 626: 623, 627: 630, 628: 630, 629: 630,
+                888: 887, 889: 887, 890: 887, 891: 887, 892: 895, 893: 895, 894: 895}
+LIM_EXTRA = {}                                    # cuadro → fila límite del mate (pegatinas del original que entran en la ventana)
+def _centros():
+    """Centro x de la cabeza por cuadro, suavizado dentro de cada toma (sigue los paneos sin temblar)."""
+    if not MED or not TOMAS:
+        return None
+    from scipy.ndimage import median_filter, uniform_filter1d
+    cx = np.array([m["cx"] for m in MED], np.float32)
+    for k, v in _SIN_BARRIDO.items():
+        if k < len(cx) and v < len(cx):
+            cx[k] = cx[v]
+    out = cx.copy()
+    for i0, i1, _, c, _ in TOMAS:
+        seg = cx[i0:min(i1, len(cx))]
+        if len(seg) < 5:
+            out[i0:i1] = c; continue
+        seg = np.clip(seg, c - 260, c + 260)
+        seg = uniform_filter1d(median_filter(seg, 15, mode="nearest"), 9, mode="nearest")
+        out[i0:i0 + len(seg)] = seg
+    return out
+
+
+_K_ABRE = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (31, 31))
+_K_VUELVE = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))
+
+
+CXS = None
+
+
 def persona(i, x_dst, y_dst, mult=1.0):
     """Cuadro i del chef colocado en un lienzo WxH: la coronilla va a (x_dst, y_dst).
     Devuelve rgb (H,W,3), alfa (H,W) y la fila de pantalla donde termina (se desvanece 60 px antes)."""
-    i = min(max(i, 0), N - 1)
+    i = min(max(i, 0), min(N, NCUAD) - 1)
+    i = _SIN_BARRIDO.get(i, i)
     rgb = cv2.imread(str(A / f"fuente/cuadros/c_{i + 1:04d}.jpg"))[..., ::-1].astype(np.float32) / 255
     a = cv2.imread(str(A / f"fuente/alfa_l/a_{i + 1:04d}.png"), cv2.IMREAD_GRAYSCALE).astype(np.float32) / 255
+    # sin espolones: las ramas con luces de la pared dejan rebabas delgadas pegadas al pelo
+    cuerpo = cv2.dilate(cv2.morphologyEx(a, cv2.MORPH_OPEN, _K_ABRE), _K_VUELVE)
+    a = np.minimum(a, cuerpo)
     _, _, s, cx, top = toma_de(i)
+    if CXS is not None and i < len(CXS):
+        cx = float(CXS[i])
     s *= mult
-    lim = 850 if 163 <= i <= 206 else 1100          # la molécula del original invade el pecho entre 5,5 y 6,85 s
+    lim = 850 if 163 <= i <= 206 else LIM_EXTRA.get(i, 1100)   # la molécula del original invade el pecho entre 5,5 y 6,85 s
     filas = np.arange(a.shape[0], dtype=np.float32)
     a = a * np.clip((lim - filas) / 70, 0, 1)[:, None]
     M = np.array([[s, 0, x_dst - s * cx], [0, s, y_dst - s * top]], np.float32)
     inter = cv2.INTER_LINEAR if s > 0.7 else cv2.INTER_AREA
     return (cv2.warpAffine(rgb, M, (W, H), flags=inter), cv2.warpAffine(a, M, (W, H), flags=inter), y_dst + s * (lim - top))
+
+
+CXS = _centros()
 
 
 # ---------- salida ----------
@@ -260,7 +307,8 @@ def a8(L):
     return (np.clip(L, 0, 1) * 255 + 0.5).astype(np.uint8)
 
 
-def principal(Clase, nombre):
+def principal(Clase, nombre, archivo=None, procesos=4):
+    archivo = archivo or f"prueba_{nombre}"
     (A / "salida").mkdir(exist_ok=True); (A / "previews").mkdir(exist_ok=True)
     c = sys.argv[1] if len(sys.argv) > 1 else "hoja"
     if c == "hoja":
@@ -282,7 +330,7 @@ def principal(Clase, nombre):
             p.stdin.write(a8(e.cuadro(i)).tobytes())
         p.stdin.close(); p.wait()
     elif c == "video":
-        n = 4
+        n = procesos
         ps = [subprocess.Popen([sys.executable, sys.argv[0], "parte", str(k), str(n)]) for k in range(n)]
         for p in ps:
             p.wait()
@@ -292,8 +340,8 @@ def principal(Clase, nombre):
         if not audio.exists():
             audio = A / "audio/voz_tramo.wav"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-i", str(audio), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                        "-shortest", "-movflags", "+faststart", str(A / f"salida/prueba_{nombre}.mp4")], check=True)
+                        "-shortest", "-movflags", "+faststart", str(A / f"salida/{archivo}.mp4")], check=True)
         for k in range(n):
             (A / f"salida/_{nombre}_p{k}.mp4").unlink()
         lista.unlink()
-        print("listo", A / f"salida/prueba_{nombre}.mp4")
+        print("listo", A / f"salida/{archivo}.mp4")

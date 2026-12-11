@@ -158,6 +158,14 @@ def main():
     voz = voz + fxv
 
     fx = cargar("audio/fx.wav") * 10 ** (config.MEZCLA.get("fx", -6.0) / 20)   # secuencia con efectos: SFX y ambientes de
+    # guion.MEZCLA["fx_bajo_voz"] = (dB, Hz): SFX y sonido de los clips SIEMPRE debajo del narrador (Radio Yermo, 2-dic-2026:
+    # «las bombas tapaban al Locutor»): pasa-altos a Hz (sin graves) y agachados dB con la envolvente de la voz (amb ya bajó 5)
+    if hay_voz and config.MEZCLA.get("fx_bajo_voz"):
+        _db, _hz = config.MEZCLA["fx_bajo_voz"]
+        _g = curva_ducking(guia, _db, anticipo=0.02)
+        fx = butter_hp(fx, _hz, 2) * _g
+        if np.abs(amb).max() > 1e-4:
+            amb = butter_hp(amb, _hz, 2) * curva_ducking(guia, max(0.0, _db - 5.0), anticipo=0.02)
     amb = amb + fx                               # ElevenLabs anclados a la voz; cada uno ya trae su volumen (efectos.py PISTAS)
 
     # jumpscares: audio/sustos.json = [[apagón, golpe], ...] (lo escribe el script de SFX del video). Del apagón al golpe TODO se

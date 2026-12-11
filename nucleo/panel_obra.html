@@ -102,7 +102,7 @@ const R = TELE ? RT : Math.min(1.5, window.devicePixelRatio || 1);
 const COL = ['#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4', '#008300', '#4a3aa7', '#e34948'];
 const TAU = Math.PI * 2;
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v, lerp = (a, b, t) => a + (b - a) * t;
-const cv = $('c'), ctx = cv.getContext('2d');
+const cv = $('c'), ctx = cv.getContext('2d', {alpha: false});   // opaco: ni Skia ni el compositor mezclan el lienzo con el fondo (fps en la tele, 19-nov-2026)
 let VW = 1, VH = 1, ZB = 1;
 function tam() {
   VW = innerWidth; VH = innerHeight; ZB = clamp(Math.min(VW / 1300, VH / 760), 0.55, 1.7);
@@ -140,6 +140,25 @@ function spr(c, n, x, y, s = 1, ax = 0.5, ay = 1) {
 }
 const ancho = (n, s = 1) => IMG[n] ? IMG[n].width * IMG[n]._k * s : 0;
 const alto = (n, s = 1) => IMG[n] ? IMG[n].height * IMG[n]._k * s : 0;
+// Carteles horneados (fps en la tele, 19-nov-2026): lo que solo cambia cuando cambia su texto (letreros, huecos por
+// llenar, cuentas de las pilas, nombre y barra de cada obra, tablero con su vistazo) se pinta UNA vez en un lienzo
+// aparte y cada cuadro es un solo drawImage. Se hornea a la escala de pantalla del escalón de arriba (×1.5 entre
+// escalones): nunca se amplía, así que no pierde nitidez; al cambiar mucho el zoom se vuelve a hornear.
+const ESC_H = [0.6, 0.9, 1.35, 2, 3, 4.5];
+let escAct = 1;                                                  // escalón del cuadro actual (lo fija dibujar)
+function escalon(s) { for (const e of ESC_H) if (e >= s * 0.98) return e; return ESC_H[ESC_H.length - 1]; }
+// obj guarda el lienzo en obj[ranura]; caja [x0, y0, w, h] en px del mundo relativos al ancla (x, y); pinta(g) dibuja
+// alrededor de (0, 0). k = multiplicador de escala (el tablero de la etapa 2 va deformado y más grande que su caja).
+function horneado(obj, ranura, clave, x, y, caja, pinta, k = 1) {
+  const e = escAct * k; let H = obj[ranura];
+  if (!H || H.k !== clave || H.e !== e) {
+    const c = H ? H.c : document.createElement('canvas');
+    c.width = Math.max(1, Math.ceil(caja[2] * e)); c.height = Math.max(1, Math.ceil(caja[3] * e));
+    const g = c.getContext('2d'); g.setTransform(e, 0, 0, e, -caja[0] * e, -caja[1] * e); pinta(g);
+    H = obj[ranura] = {k: clave, e, c};
+  }
+  ctx.drawImage(H.c, x + caja[0], y + caja[1], H.c.width / e, H.c.height / e);
+}
 function sombra(c, x, y, rx, ry, a = 0.24) { c.fillStyle = `rgba(0,0,0,${a})`; c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, TAU); c.fill(); }
 
 // ================================================================ sonido (WebAudio; en la tele solo con &son=1: la app «La obra», 19-nov-2026)
@@ -502,10 +521,12 @@ function dibPila(o, id) {
   const n = Math.min(m.total, o.vis[id] || 0), f = n / m.total, x = o.x + DEPM[id], y = o.y + 86;
   if (n > 0) { sombra(ctx, x + 4, y, 14 + 12 * f, 5 + 2 * f, .2); spr(ctx, m.sitio, x, y + 4, 0.12 + 0.2 * f); }
   if (cam.z < 0.75 * ZB) return;                                 // de lejos, solo las pilas
-  const c = ctx, txt = `${m.nombre} ${n}/${m.total}`;
-  c.font = 'bold 11px Georgia'; const w = c.measureText(txt).width + 10;
-  c.fillStyle = 'rgba(30,18,8,.78)'; c.fillRect(x - w / 2, y + 8, w, 15);
-  c.fillStyle = n >= m.total ? '#9af46e' : '#ffe9b8'; c.textAlign = 'center'; c.fillText(txt, x, y + 19);
+  const txt = `${m.nombre} ${n}/${m.total}`, ok = n >= m.total;
+  horneado(o.pilasH || (o.pilasH = {}), id, txt + ok, x, y, [-70, 7, 140, 17], c => {
+    c.font = 'bold 11px Georgia'; const w = Math.min(138, c.measureText(txt).width + 10);
+    c.fillStyle = 'rgba(30,18,8,.78)'; c.fillRect(-w / 2, 8, w, 15);
+    c.fillStyle = ok ? '#9af46e' : '#ffe9b8'; c.textAlign = 'center'; c.fillText(txt, 0, 19);
+  });
 }
 function cosa(n, x, y, s = 1) {
   return {x, y, n, s, dib() { const w = ancho(n, s); sombra(ctx, x + w * 0.1, y, w * 0.42, w * 0.13, .2); spr(ctx, n, x, y + 4, s); }};
@@ -533,7 +554,7 @@ function despejado(x, y) {
 function hornearSuelo(rr) {
   const gs = TELE ? Math.min(1, RT) : 1, W = MW * gs | 0, H = MH * gs | 0;
   const g = document.createElement('canvas'); g.width = W; g.height = H;
-  const c = g.getContext('2d'); c.scale(gs, gs);
+  const c = g.getContext('2d', {alpha: false}); c.scale(gs, gs);
   // pasto
   if (IMG.pasto) {
     const pat = c.createPattern(IMG.pasto, 'repeat');
@@ -859,7 +880,7 @@ function dibObra(o, t, parte = 'todo') {                        // parte: 'suelo
   let barraY;
   if (o.etapa === 2) {
     c.save(); c.translate(x0, y0); c.scale(w / 758, h / 800); c.transform(1.83, -0.91, 0, 1.42, 416, 172);
-    vistazo(c, o, 100, 100); c.strokeStyle = '#2a1a0c'; c.lineWidth = 2.5; c.strokeRect(0, 0, 100, 100);
+    horneado(o, 'vistH', vistClave(o), 0, 0, [-2, -2, 104, 104], g => { vistazo(g, o, 100, 100); g.strokeStyle = '#2a1a0c'; g.lineWidth = 2.5; g.strokeRect(0, 0, 100, 100); }, 2.6);
     c.restore();
     if (o.prog < 0.97 && !o.sin) andamio(c, x0, y0, w, h);
     if (Math.floor(t * 2.2) !== o.hum && !TELE || (TELE && Math.floor(t) !== o.hum)) { o.hum = TELE ? Math.floor(t) : Math.floor(t * 2.2); humo(x0 + 216 * w / 758, y0 + 112 * h / 800); }
@@ -869,13 +890,18 @@ function dibObra(o, t, parte = 'todo') {                        // parte: 'suelo
     c.strokeStyle = 'rgba(60,40,20,.75)'; c.lineWidth = 1.4;
     c.beginPath(); c.moveTo(cx - W / 2 + 6, cy + H / 2); c.lineTo(o.x - w * .38, o.y - 10); c.moveTo(cx + W / 2 - 6, cy + H / 2); c.lineTo(o.x + w * .38, o.y - 10); c.stroke();
     c.save(); c.translate(cx, cy); c.rotate(rot);
-    c.fillStyle = 'rgba(0,0,0,.25)'; c.fillRect(-W / 2 + 5, -H / 2 + 6, W, H);
-    c.fillStyle = '#6b4422'; c.fillRect(-W / 2, -H / 2, W, H); c.strokeStyle = '#2a1a0c'; c.lineWidth = 2; c.strokeRect(-W / 2, -H / 2, W, H);
-    c.translate(-W / 2 + 6, -H / 2 + 6); vistazo(c, o, W - 12, H - 12); c.restore();
+    horneado(o, 'vistH', vistClave(o), 0, 0, [-W / 2 - 2, -H / 2 - 2, W + 9, H + 10], g => {
+      g.fillStyle = 'rgba(0,0,0,.25)'; g.fillRect(-W / 2 + 5, -H / 2 + 6, W, H);
+      g.fillStyle = '#6b4422'; g.fillRect(-W / 2, -H / 2, W, H); g.strokeStyle = '#2a1a0c'; g.lineWidth = 2; g.strokeRect(-W / 2, -H / 2, W, H);
+      g.translate(-W / 2 + 6, -H / 2 + 6); vistazo(g, o, W - 12, H - 12);
+    });
+    c.restore();
     barraY = cy - H / 2 - 12;
   }
   if (!o.sin) barra(c, o, barraY);
 }
+// el vistazo solo cambia al pasar de imagen (fundido de 0.7 s cada 4 s, en 8 pasos) o cuando llega la imagen
+const vistClave = o => o.vi + '|' + o.prev + '|' + Math.round(clamp(o.vt / 0.7, 0, 1) * 8) + '|' + !!imgVist(o, o.vi) + !!(o.prev != null && imgVist(o, o.prev)) + o.vist.length;
 function andamio(c, x0, y0, w, h) {
   c.save(); c.strokeStyle = '#7a5530'; c.lineWidth = 3.2; c.lineCap = 'round';
   const xs = [0.06, 0.24, 0.42].map(f => x0 + w * f), top = y0 + h * 0.5, bot = y0 + h * 0.97;
@@ -885,32 +911,39 @@ function andamio(c, x0, y0, w, h) {
   c.lineWidth = 2; c.strokeStyle = '#6b4a26'; c.beginPath(); c.moveTo(xs[0], bot); c.lineTo(xs[1], top + 10); c.moveTo(xs[1], bot); c.lineTo(xs[2], top + 10); c.stroke();
   c.restore();
 }
-function barra(c, o, y) {
-  const W = 150, x = o.x - W / 2;
-  c.font = 'bold 14px Georgia'; c.textAlign = 'center';
-  const nom = o.d.canal_nombre || '', tw = Math.min(260, c.measureText(nom).width + 22);
-  c.fillStyle = 'rgba(30,18,8,.82)'; c.fillRect(o.x - tw / 2, y - 34, tw, 20);
-  c.fillStyle = o.col; c.fillRect(o.x - tw / 2, y - 34, 5, 20);
-  c.fillStyle = '#ffe9b8'; c.fillText(nom, o.x + 2, y - 19);
-  c.fillStyle = '#140c05'; c.fillRect(x - 2, y - 12, W + 4, 12);
-  c.fillStyle = '#3a2a14'; c.fillRect(x, y - 10, W, 8);
-  const g = c.createLinearGradient(0, y - 10, 0, y - 2); g.addColorStop(0, '#9af46e'); g.addColorStop(1, '#2c9a1c');
-  c.fillStyle = g; c.fillRect(x, y - 10, W * clamp(o.prog, 0, 1), 8);
+function barra(c, o, y) {                                         // nombre del canal y barra de avance (horneados)
+  const W = 150, nom = o.d.canal_nombre || '', p = clamp(o.prog, 0, 1);
+  horneado(o, 'barraH', nom + '|' + p.toFixed(3) + '|' + o.col, o.x, y, [-131, -35, 262, 35], c => {
+    c.font = 'bold 14px Georgia'; c.textAlign = 'center';
+    const tw = Math.min(260, c.measureText(nom).width + 22);
+    c.fillStyle = 'rgba(30,18,8,.82)'; c.fillRect(-tw / 2, -34, tw, 20);
+    c.fillStyle = o.col; c.fillRect(-tw / 2, -34, 5, 20);
+    c.fillStyle = '#ffe9b8'; c.fillText(recorta(c, nom, 240), 2, -19);
+    c.fillStyle = '#140c05'; c.fillRect(-W / 2 - 2, -12, W + 4, 12);
+    c.fillStyle = '#3a2a14'; c.fillRect(-W / 2, -10, W, 8);
+    const g = c.createLinearGradient(0, -10, 0, -2); g.addColorStop(0, '#9af46e'); g.addColorStop(1, '#2c9a1c');
+    c.fillStyle = g; c.fillRect(-W / 2, -10, W * p, 8);
+  });
 }
 function dibLetrero(L) {
-  const c = ctx;
-  sombra(c, L.x + 6, L.y, 30, 7, .25);
-  c.fillStyle = '#5a3a1c'; c.fillRect(L.x - 3, L.y - 62, 6, 62);
-  c.font = 'bold 15px Georgia'; const w = Math.max(...L.txt.map((s, i) => { c.font = (i ? '12px' : 'bold 15px') + ' Georgia'; return c.measureText(s).width; })) + 26;
-  c.fillStyle = '#c9a66a'; c.strokeStyle = '#3a2410'; c.lineWidth = 2;
-  c.fillRect(L.x - w / 2, L.y - 104, w, 46); c.strokeRect(L.x - w / 2, L.y - 104, w, 46);
-  c.textAlign = 'center'; c.fillStyle = '#2b1a0a';
-  c.font = 'bold 15px Georgia'; c.fillText(L.txt[0], L.x, L.y - 84); c.font = '12px Georgia'; c.fillText(L.txt[1], L.x, L.y - 67);
+  const clave = L.txt.join('|');
+  if (L.wk !== clave) { ctx.font = 'bold 15px Georgia'; const a = ctx.measureText(L.txt[0]).width; ctx.font = '12px Georgia'; L.w = Math.max(a, ctx.measureText(L.txt[1]).width) + 26; L.wk = clave; }
+  const w = L.w, bw = Math.max(w + 4, 80);
+  horneado(L, 'h', clave, L.x, L.y, [-bw / 2, -106, bw, 114], c => {
+    sombra(c, 6, 0, 30, 7, .25);
+    c.fillStyle = '#5a3a1c'; c.fillRect(-3, -62, 6, 62);
+    c.fillStyle = '#c9a66a'; c.strokeStyle = '#3a2410'; c.lineWidth = 2;
+    c.fillRect(-w / 2, -104, w, 46); c.strokeRect(-w / 2, -104, w, 46);
+    c.textAlign = 'center'; c.fillStyle = '#2b1a0a';
+    c.font = 'bold 15px Georgia'; c.fillText(L.txt[0], 0, -84); c.font = '12px Georgia'; c.fillText(L.txt[1], 0, -67);
+  });
 }
 const fcorta = iso => { try { return new Date(iso).toLocaleDateString('es-MX', {weekday: 'short', day: 'numeric', month: 'short'}); } catch (e) { return ''; } };
 const flarga = iso => { try { return new Date(iso).toLocaleString('es-MX', {weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit'}); } catch (e) { return ''; } };
-function dibLibre(L) {
-  const c = ctx, x = L.x, y = L.y;
+function dibLibre(L) {                                           // horneado: solo cambia si llega el logo o cambia el hueco
+  horneado(L, 'h', !!L.logo + '|' + L.d.canal_nombre + '|' + L.d.sale + '|' + L.d.atrasado, L.x, L.y, [-84, -110, 168, 158], c => pintaLibre(c, L, 0, 0));
+}
+function pintaLibre(c, L, x, y) {
   const es = [[x - 80, y], [x, y - 44], [x + 80, y], [x, y + 44]];
   c.strokeStyle = 'rgba(235,220,180,.85)'; c.lineWidth = 1.4; c.beginPath();
   es.forEach((p, i) => { i ? c.lineTo(p[0], p[1] - 11) : c.moveTo(p[0], p[1] - 11); }); c.closePath(); c.stroke();
@@ -1055,9 +1088,26 @@ function minimapa() {
 // ================================================================ bucle
 let raf = 0, tPrev = 0, pausado = false, oculto = false;
 const lista = [];
+// ?perf=1: costo por bloque en un recuadro (en la tele: `am start ... --es res "2&perf=1"`; 19-nov-2026)
+const SIN = new Set((Q.get('sin') || '').split(','));          // diagnóstico: ?sin=suelo,elipse,ald,spr,viva,otro,part,hud,mini
+const PERF = Q.get('perf') === '1' ? {acc: {}, n: 0, t0: 0, dts: [], nl: 0, kinds: {}} : null;
+const pnow = () => performance.now();
+function pAdd(k, v) { PERF.acc[k] = (PERF.acc[k] || 0) + v; }
+function pReport(ts) {
+  if (!PERF.t0) { PERF.t0 = ts; return; }
+  if (ts - PERF.t0 < 3000) return;
+  let d = $('perf'); if (!d) { d = document.createElement('pre'); d.id = 'perf'; d.style.cssText = 'position:absolute;right:8px;top:50px;z-index:99;margin:0;padding:6px 8px;background:rgba(0,0,0,.8);color:#9f9;font:13px/1.3 monospace'; document.body.appendChild(d); }
+  const n = PERF.n, ds = PERF.dts.sort((a, b) => a - b), q = f => ds[Math.min(ds.length - 1, ds.length * f | 0)].toFixed(1);
+  const L = [`fps ${(n * 1000 / (ts - PERF.t0)).toFixed(1)}  dt p50 ${q(.5)} p90 ${q(.9)} >20ms ${ds.filter(x => x > 20).length}/${n}`,
+    `lienzo ${cv.width}x${cv.height} z ${cam.z.toFixed(2)} lista ${(PERF.nl / n).toFixed(0)} ${Object.entries(PERF.kinds).map(([k, v]) => k + ' ' + (v / n).toFixed(0)).join(' ')}`];
+  for (const [k, v] of Object.entries(PERF.acc)) L.push(k.padEnd(9) + (v / n).toFixed(2) + ' ms');
+  d.textContent = L.join(String.fromCharCode(10));
+  PERF.acc = {}; PERF.n = 0; PERF.t0 = ts; PERF.dts = []; PERF.nl = 0; PERF.kinds = {};
+}
 function cuadro(ts) {
   raf = requestAnimationFrame(cuadro);
-  const t = ts / 1000, dt = tPrev ? clamp(t - tPrev, 0, 0.05) : 0.016; tPrev = t; RELOJ += dt;
+  const t = ts / 1000, dt = tPrev ? clamp(t - tPrev, 0, 0.05) : 0.016; if (PERF && tPrev) PERF.dts.push((t - tPrev) * 1000); tPrev = t; RELOJ += dt;
+  let p0 = PERF ? pnow() : 0;
   for (const a of ALD) actAld(a, dt, t);
   for (const tr of ARB) if (tr.sac > 0) tr.sac = Math.max(0, tr.sac - dt * 2.2);
   for (const o of OBRAS) {
@@ -1066,27 +1116,72 @@ function cuadro(ts) {
     if (o.vt > 4 && o.vist.length > 1) { o.prev = o.vi; o.vi = (o.vi + 1) % o.vist.length; o.vt = 0; imgVist(o, (o.vi + 1) % o.vist.length); }
   }
   actPart(dt); actCam(dt, ts);
+  if (PERF) { const p = pnow(); pAdd('act', p - p0); p0 = p; }
   dibujar(t);
-  if (ts - hudT > 500) { hudT = ts; hud(); }
-  if (ts - miniT > (TELE ? 500 : 200)) { miniT = ts; minimapa(); }
+  if (PERF) { const p = pnow(); pAdd('dibujar', p - p0); p0 = p; }
+  if (ts - hudT > 500 && !SIN.has('hud')) { hudT = ts; hud(); }
+  if (PERF) { const p = pnow(); pAdd('hud', p - p0); p0 = p; }
+  if (ts - miniT > (TELE ? 500 : 200) && !SIN.has('mini')) { miniT = ts; minimapa(); }
+  if (PERF) { pAdd('mini', pnow() - p0); PERF.n++; pReport(ts); }
 }
 function dibujar(t) {
-  const z = cam.z * R;
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#16210f'; ctx.fillRect(0, 0, cv.width, cv.height);
+  const z = cam.z * R; escAct = escalon(z);
   const hw = VW / (2 * cam.z), hh = VH / (2 * cam.z), L = cam.x - hw, T = cam.y - hh, Rr = cam.x + hw, B = cam.y + hh;
-  ctx.setTransform(z, 0, 0, z, -L * z, -T * z);
-  if (SUELO) {
+  ctx.setTransform(z, 0, 0, z, -L * z, -T * z); ctx.__ox = -L * z; ctx.__oy = -T * z;
+  ctx.fillStyle = '#16210f';                                     // fuera del mundo (arriba, bajo la barra): solo esa franja, no toda la pantalla
+  if (T < 0) ctx.fillRect(L - 1, T - 1, Rr - L + 2, -T + 1);
+  if (B > MH) ctx.fillRect(L - 1, MH, Rr - L + 2, B - MH + 1);
+  if (L < 0) ctx.fillRect(L - 1, T - 1, -L + 1, B - T + 2);
+  if (Rr > MW) ctx.fillRect(MW, T - 1, Rr - MW + 1, B - T + 2);
+  let p0 = PERF ? pnow() : 0; const pb = k => { if (PERF) { const p = pnow(); pAdd(' ' + k, p - p0); p0 = p; } };
+  if (SUELO && !SIN.has('suelo')) {
     const gs = SUELO.gs, sx = clamp(L, 0, MW), sy = clamp(T, 0, MH), ex = clamp(Rr, 0, MW), ey = clamp(B, 0, MH);
     if (ex > sx && ey > sy) ctx.drawImage(SUELO.c, sx * gs, sy * gs, (ex - sx) * gs, (ey - sy) * gs, sx, sy, ex - sx, ey - sy);
   }
+  pb('suelo');
   for (const o of OBRAS) if (!o.etapa && o.x > L - 260 && o.x < Rr + 260 && o.y > T - 60 && o.y < B + 260) dibObra(o, t, 'suelo');   // cimientos = suelo
+  pb('cimient');
   const io = obraInfo();                                         // elipse de selección (estilo RTS) bajo la obra que describe el panel
-  if (io && !io.sin) { ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 2 / cam.z + 1; ctx.setLineDash([10, 7]); ctx.lineDashOffset = -t * 12; ctx.beginPath(); ctx.ellipse(io.x, io.y - 35, 250, 112, 0, 0, TAU); ctx.stroke(); ctx.setLineDash([]); }
+  if (io && !io.sin && !SIN.has('elipse')) {
+    if (SIN.has('rayas')) { ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 2 / cam.z + 1; ctx.setLineDash([10, 7]); ctx.lineDashOffset = -t * 12; ctx.beginPath(); ctx.ellipse(io.x, io.y - 35, 250, 112, 0, 0, TAU); ctx.stroke(); ctx.setLineDash([]); }
+    else elipseSel(io.x, io.y - 35, t, z);
+  }
+  pb('elipse');
   lista.length = 0;
   for (const s of ESCENA) if (s.x > L - 330 && s.x < Rr + 330 && s.y > T - 70 && s.y < B + 460) lista.push(s);
   lista.sort((a, b) => a.y - b.y);
-  for (const s of lista) s.dib(t);
-  dibPart();
+  pb('orden');
+  if (PERF) {
+    PERF.nl += lista.length;
+    for (const s of lista) {
+      const k = s.tipo ? 'ald' : s.n ? 'spr' : s.k ? 'viva' : 'otro', q = pnow(); if (!SIN.has(k)) s.dib(t);
+      PERF.kinds[k] = (PERF.kinds[k] || 0) + 1; pAdd(' e.' + k, pnow() - q);
+    }
+    p0 = pnow();
+  } else for (const s of lista) s.dib(t);
+  if (!SIN.has('part')) dibPart();
+  pb('part');
+}
+// Elipse de selección punteada como rayitas sueltas (rectángulos girados: Skia los junta en una sola operación); el
+// setLineDash sobre una elipse obligaba a recortar y trazar la curva entera cada cuadro (fps en la tele, 19-nov-2026).
+const ELI = (() => {                                             // tabla longitud de arco → ángulo de la elipse 250×112
+  const N = 720, a = new Float32Array(N + 1); let L = 0;
+  for (let i = 1; i <= N; i++) { const t0 = (i - 1) / N * TAU, t1 = i / N * TAU; L += Math.hypot(250 * (Math.cos(t1) - Math.cos(t0)), 112 * (Math.sin(t1) - Math.sin(t0))); a[i] = L; }
+  return {a, L, N, n: Math.round(L / 17)};                       // raya 10 + hueco 7, como antes
+})();
+function elipseSel(cx, cy, t, z) {
+  const per = ELI.L / ELI.n, des = (t * 12) % per, gw = 2 / cam.z + 1, a = ELI.a;
+  ctx.fillStyle = 'rgba(255,255,255,.55)';
+  let j = 0;
+  for (let k = 0; k < ELI.n; k++) {
+    const sm = k * per + des + 5;                                  // centro de la raya
+    while (j < ELI.N && a[j + 1] < sm) j++;
+    const th = (j + (sm - a[j]) / ((a[j + 1] - a[j]) || 1)) / ELI.N * TAU, c = Math.cos(th), sn = Math.sin(th);
+    const tx = -250 * sn, ty = 112 * c, tl = Math.hypot(tx, ty), ux = tx / tl, uy = ty / tl;
+    ctx.setTransform(ux * z, uy * z, -uy * z, ux * z, (cx + 250 * c) * z + ctx.__ox, (cy + 112 * sn) * z + ctx.__oy);
+    ctx.fillRect(-5, -gw / 2, 10, gw);
+  }
+  ctx.setTransform(z, 0, 0, z, ctx.__ox, ctx.__oy);
 }
 function pausar() {
   const p = pausado || oculto;

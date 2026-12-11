@@ -365,6 +365,13 @@ def datos_panel(proyectos=None):
                      suscriptores=0, vistas_totales=0, videos_totales=0, avisos=["Sin estadísticas todavía: python fab.py canales --actualizar"],
                      dias=[], dias_s=[], videos=[], sin_datos=True)
         d["color"] = orden.index(alias) % 8
+        # Versión vieja de un video rehecho (`"visibilidad": "reemplazado"` en publicados): mientras el usuario no la borre en
+        # Studio, YouTube la sigue devolviendo programada y salía DOS veces en la línea de tiempo (el usuario, 26-nov-2026:
+        # wow_ruta_profesiones NPB46LhvBPw + MGJ5EV8bi1U)
+        fuera = {x["id"] for x in cfg.get("publicados", []) if x.get("id") and x.get("visibilidad") in ("reemplazado", "borrado")}
+        if fuera:
+            d["videos"] = [v for v in d.get("videos", []) if v.get("id") not in fuera]
+            cfg = dict(cfg, publicados=[x for x in cfg.get("publicados", []) if x.get("id") not in fuera])
         d["cal"] = calendario(d, cfg)
         # `"sin_seguimiento"` = canal que no estamos moviendo: fuera del calendario, sus estadísticas siguen (el usuario, 19-nov-2026)
         d["seguimiento"] = not cfg.get("sin_seguimiento")

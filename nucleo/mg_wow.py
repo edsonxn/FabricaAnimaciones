@@ -3523,3 +3523,829 @@ def balanza(titulo, izq, der, sello=None, ancho=1500):
             _sello(im, sello, cx, M + h / 2 + 40, dt - t[3], ORO_T, 44, ang=-7, ancho_max=ancho * .5)
         return _salida(im, dt)
     return fn
+
+
+# ============================ wow_oro_60 v2 (9-dic-2026): 6 animaciones nuevas (R48) ============================
+# Cada una con su MATERIAL propio (libro de cuentas, círculo rúnico, escalera de madera, pizarra con gis, cementerio de noche,
+# losa con relojes de arena) para no repetir la forma de presentar textos del panel azul (R58: nada se recicla en el video).
+# OJO: ImageDraw NO mezcla el alfa (escribe el color con su alfa): sobre papel opaco solo colores opacos; lo translúcido va en
+# capa aparte y se compone con alpha_composite.
+
+_MATC = {}
+TINTA_ROJA, TINTA_VERDE, TINTA_SUAVE = (168, 24, 20), (20, 120, 38), (104, 76, 52)
+GIS = (236, 236, 224)
+
+
+def _capa_texto(texto, f, color, pad=10):
+    """El texto en su propia capa RGBA ajustada (para escribirlo a pluma o a gis)."""
+    dd = ImageDraw.Draw(Image.new("L", (1, 1)))
+    l, t, r, b = dd.textbbox((0, 0), texto, font=f)
+    capa = Image.new("RGBA", (int(r - l) + 2 * pad, int(b - t) + 2 * pad), (0, 0, 0, 0))
+    ImageDraw.Draw(capa).text((pad - l, pad - t), texto, font=f, fill=tuple(color) + (255,))
+    return capa
+
+
+def _pluma(im, capa, cx, cy, u, dur=.55):
+    """Pega `capa` centrada en (cx, cy) descubriéndola de izquierda a derecha, como una pluma o un gis (u = s desde su marca)."""
+    if u <= 0:
+        return
+    corte = int(capa.width * _eo(u / dur))
+    if corte <= 0:
+        return
+    c = capa.copy()
+    m = Image.new("L", c.size, 0)
+    ImageDraw.Draw(m).rectangle((0, 0, corte, c.height), fill=255)
+    c.putalpha(Image.composite(c.getchannel("A"), Image.new("L", c.size, 0), m))
+    im.alpha_composite(c, (int(cx - c.width / 2), int(cy - c.height / 2)))
+
+
+def _ruido(w, h, sem, grano=10):
+    rng = np.random.default_rng(sem)
+    r = rng.normal(0, 1, (h // grano + 1, w // grano + 1))
+    return np.array(Image.fromarray(((r - r.min()) / np.ptp(r) * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)) / 255.
+
+
+def _lineas2(d, cx, cy, texto, f, ancho_max, color, alfa=255, ancla_sup=False):
+    """Nombre oficial completo en 1 o 2 renglones centrados (parte por el espacio más parejo; nunca se recorta el nombre).
+    ancla_sup=True: el 1.er renglón queda a la altura `cy` (alineado con los nombres de un renglón de la misma fila)."""
+    if d.textlength(texto, font=f) <= ancho_max or " " not in texto:
+        _texto(d, (cx, cy), texto, f, color, "mm", alfa)
+        return
+    pal = texto.split(" ")
+    k = min(range(1, len(pal)), key=lambda i: abs(d.textlength(" ".join(pal[:i]), font=f) - d.textlength(" ".join(pal[i:]), font=f)))
+    hl = f.size * .62
+    if ancla_sup:
+        cy += hl
+    _texto(d, (cx, cy - hl), " ".join(pal[:k]), f, color, "mm", alfa)
+    _texto(d, (cx, cy + hl), " ".join(pal[k:]), f, color, "mm", alfa)
+
+
+def _moneda(d, cx, cy, r, base):
+    """Moneda de canto (elipse con su grosor): base = color del metal."""
+    osc = tuple(int(c * .55) for c in base)
+    d.ellipse((cx - r, cy - r * .42 + 6, cx + r, cy + r * .42 + 6), fill=osc + (255,))
+    d.ellipse((cx - r, cy - r * .42, cx + r, cy + r * .42), fill=tuple(base) + (255,), outline=osc + (255,), width=2)
+    d.ellipse((cx - r * .55, cy - r * .2, cx + r * .1, cy + r * .05), fill=tuple(min(255, c + 40) for c in base) + (255,))
+
+
+COBRE, ORO_M = (190, 112, 58), (236, 190, 40)
+
+
+# ---------- 1 · tachones: libro de cuentas con el precio corregido a mano ----------
+def _pagina(w, h, lado):
+    """Hoja de libro de cuentas: lado 0 = izquierda (el lomo a su derecha), 1 = derecha."""
+    k = ("pag", w, h, lado)
+    if k not in _MATC:
+        rz = _ruido(w, h, 11 + lado)
+        yy, xx = np.mgrid[0:h, 0:w].astype(float)
+        lomo = (w - 1 - xx) if lado == 0 else xx
+        som = np.clip(1 - lomo / 110, 0, 1) ** 2
+        fuera = xx if lado == 0 else (w - 1 - xx)
+        osc = np.clip(1 - np.minimum(np.minimum(yy, h - 1 - yy), fuera) / 36, 0, 1) ** 2
+        a = np.zeros((h, w, 4), np.uint8)
+        a[..., 0] = np.clip(242 - 28 * rz - 95 * som - 55 * osc, 0, 255)
+        a[..., 1] = np.clip(228 - 32 * rz - 105 * som - 62 * osc, 0, 255)
+        a[..., 2] = np.clip(190 - 34 * rz - 105 * som - 62 * osc, 0, 255)
+        a[..., 3] = 255
+        im = Image.fromarray(a, "RGBA")
+        d = ImageDraw.Draw(im)
+        for y in range(118, h - 30, 58):            # renglones del libro (opacos: ImageDraw no mezcla)
+            d.line([(46, y), (w - 46, y)], fill=(206, 186, 150, 255), width=1)
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def _tapa(w, h):
+    k = ("tapa", w, h)
+    if k not in _MATC:
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, w - 1, h - 1), 24, fill=(86, 46, 22, 255), outline=(44, 22, 8, 255), width=4)
+        d.rounded_rectangle((12, 12, w - 13, h - 13), 18, outline=(150, 112, 40, 255), width=2)
+        d.rectangle((w // 2 - 16, 4, w // 2 + 16, h - 5), fill=(64, 32, 14, 255))     # lomo
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def _tachon(d, x0, x1, y, u, color, g=7):
+    """Dos rayas a mano (no paralelas) sobre una cifra; la segunda llega 0,22 s después."""
+    for k, (ya, yb, t0) in enumerate(((14, -12, 0), (-8, 10, .22))):
+        q = _eo((u - t0) / .3)
+        if q <= 0:
+            continue
+        xa, xe = x0 - 18, x1 + 18
+        d.line([(xa, y + ya), (xa + (xe - xa) * q, y + ya + (yb - ya) * q)], fill=tuple(color) + (255,), width=g - 2 * k)
+
+
+def _circulo_mano(d, cx, cy, rx, ry, u, color, g=5):
+    """Círculo a mano alzada (no cierra perfecto) que se traza en 0,6 s."""
+    q = _eo(u / .6)
+    if q <= 0:
+        return
+    a0, n = math.radians(-160), int(70 * q) + 2
+    pts = []
+    for i in range(n):
+        a = a0 + math.radians(395) * q * i / (n - 1)
+        r = 1 + .05 * math.sin(3 * a + .7) + .025 * (a - a0)
+        pts.append((cx + rx * r * math.cos(a), cy + ry * r * math.sin(a)))
+    d.line(pts, fill=tuple(color) + (255,), width=g, joint="curve")
+
+
+def tachones(titulo, ico, nombre, precio, gph, nota="con el precio de hoy", sello=None, ancho=1500):
+    """LIBRO DE CUENTAS abierto con la cifra corregida a mano (wow_oro_60 v2, n.º 2: el Fragmento radiante grande bajó).
+    precio = (viejo, nuevo) y gph = (viejo, nuevo), textos ya escritos («2,55 g»). marca 0: el libro se abre desde el lomo;
+    hoja izquierda con `ico`, `nombre` y el precio viejo; derecha con `titulo` y el oro por hora viejo · marca 1: tachón rojo a
+    mano sobre el precio y el nuevo escrito a pluma en rojo («hoy») · marca 2: tachón sobre el oro por hora, el nuevo en verde,
+    `nota` y un círculo a mano que lo rodea · marca 3: `sello` de goma cruzando el lomo."""
+    h = 640
+    pw, ph = (ancho - 64) // 2, h - 56
+
+    def fn(dt, dur, marcas):
+        t = [_mk(marcas, i, .3 + i * 1.8) for i in range(4)]
+        M = 26
+        im = Image.new("RGBA", (ancho + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle((M + 12, M + 22, M + ancho - 2, M + h + 14), 24, fill=(0, 0, 0, 185))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))
+        im.alpha_composite(_tapa(ancho, h), (M, M))
+        if dt < t[0]:
+            return _salida(im, dt)
+        ab = _eo((dt - t[0]) / .5)
+        fg = fuente("negra", 96)
+        for lado in (0, 1):
+            pg = _pagina(pw, ph, lado).copy()
+            d = ImageDraw.Draw(pg)
+            c = pw / 2
+            if lado == 0:
+                d.text((c, 62), nombre, font=_cabe("serif", 44, nombre, pw - 90), fill=TINTA + (255,), anchor="mm")
+                _pegar(pg, icono(ico, 100), c, 160, _pop(dt - t[0] - .25))
+                d.rectangle((c - 54, 106, c + 54, 214), outline=(128, 94, 30, 255), width=3)
+                d.text((c, 246), "en la subasta", font=fuente("serif", 30), fill=TINTA_SUAVE + (255,), anchor="mm")
+                d.text((c, 326), precio[0], font=fg, fill=TINTA + (255,), anchor="mm")
+                if dt >= t[1]:
+                    u = dt - t[1]
+                    wv = d.textlength(precio[0], font=fg)
+                    _tachon(d, c - wv / 2, c + wv / 2, 326, u, TINTA_ROJA)
+                    _pluma(pg, _capa_texto(precio[1], fg, TINTA_ROJA), c + 34, 448, u - .45)
+                    wn = d.textlength(precio[1], font=fg)
+                    _pluma(pg, _capa_texto("hoy", fuente("serif", 36), TINTA_ROJA), c + 34 - wn / 2 - 58, 460, u - .4, .3)
+            else:
+                d.text((c, 62), titulo, font=_cabe("serif", 44, titulo, pw - 90), fill=TINTA + (255,), anchor="mm")
+                fh = fuente("negra", 112)
+                d.text((c, 200), gph[0], font=fh, fill=TINTA + (255,), anchor="mm")
+                if dt >= t[2]:
+                    u = dt - t[2]
+                    wv = d.textlength(gph[0], font=fh)
+                    _tachon(d, c - wv / 2, c + wv / 2, 200, u, TINTA_ROJA, 9)
+                    _pluma(pg, _capa_texto(gph[1], fh, TINTA_VERDE), c, 356, u - .45)
+                    wn = d.textlength(gph[1], font=fh)
+                    _circulo_mano(d, c, 360, wn / 2 + 44, 74, u - 1.0, TINTA_VERDE, 6)
+                    _pluma(pg, _capa_texto(nota, fuente("serif", 30), TINTA_SUAVE), c, 462, u - 1.3, .5)
+            wv = max(2, int(pw * ab))
+            if wv < pw:
+                pg = pg.resize((wv, ph), Image.BILINEAR)
+            x = M + ancho / 2 - wv if lado == 0 else M + ancho / 2
+            im.alpha_composite(pg, (int(x), M + 28))
+        ImageDraw.Draw(im).line([(M + ancho / 2, M + 30), (M + ancho / 2, M + 26 + ph)], fill=(52, 30, 14, 255), width=3)
+        if sello and dt >= t[3]:
+            _sello(im, sello, M + ancho / 2, M + h - 52, dt - t[3], TINTA_ROJA, 46, ang=-5, ancho_max=ancho * .62)
+        return _salida(im, dt)
+    return fn
+
+
+# ---------- 2 · desencanta: del vendedor a la subasta por el círculo rúnico ----------
+def _fondo_arcano(w, h):
+    k = ("arcano", w, h)
+    if k not in _MATC:
+        M = 26
+        im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        ImageDraw.Draw(im).rounded_rectangle((M, M, M + w, M + h), 40, fill=(12, 6, 28, 215))
+        im = im.filter(ImageFilter.GaussianBlur(10))
+        _halo(im, M + w / 2, M + h / 2 - 10, 230, (110, 40, 190), .45)
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def _runas_circulo(r, ang):
+    """Círculo de desencantar (dos anillos con marcas que giran en sentidos opuestos)."""
+    s = 2 * r + 20
+    im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    c = s / 2
+    d.ellipse((c - r, c - r, c + r, c + r), outline=VIOLETA + (255,), width=4)
+    d.ellipse((c - r * .78, c - r * .78, c + r * .78, c + r * .78), outline=(200, 150, 255, 255), width=2)
+    for i in range(12):                                # runas: triángulos entre los dos anillos
+        a = math.radians(ang + i * 30)
+        p = [(c + r * .89 * math.cos(a + e), c + r * .89 * math.sin(a + e)) for e in (-.06, .06)]
+        p.append((c + r * .8 * math.cos(a), c + r * .8 * math.sin(a)))
+        d.polygon(p, fill=(220, 180, 255, 255))
+    for i in range(6):                                 # estrella interior que gira al revés
+        a1, a2 = math.radians(-ang * 1.4 + i * 60), math.radians(-ang * 1.4 + i * 60 + 120)
+        d.line([(c + r * .74 * math.cos(a1), c + r * .74 * math.sin(a1)), (c + r * .74 * math.cos(a2), c + r * .74 * math.sin(a2))],
+               fill=(170, 110, 240, 255), width=2)
+    return im
+
+
+def desencanta(ico_obj, rot_obj, productos, rot_barato, rot_caro, remate=None, ancho=1560):
+    """DEL VENDEDOR A LA SUBASTA (wow_oro_60 v2, n.º 7: la ruta del druida con Encantamiento). productos = [(ícono, nombre)].
+    marca 0: a la izquierda el objeto con su nombre, 2 monedas de cobre y `rot_barato` · marca 1: el objeto vuela al círculo
+    rúnico violeta, que se enciende, gira y suelta chispas · marca 2: brotan los productos a la derecha y sube una pila de
+    monedas de oro con `rot_caro` · marca 3: `remate` que se enciende arriba. SIN cifras: solo la comparación que dice la voz."""
+    h = 600
+
+    def fn(dt, dur, marcas):
+        t = [_mk(marcas, i, .3 + i * 1.5) for i in range(4)]
+        M = 26
+        im = _fondo_arcano(ancho, h).copy()
+        if dt < t[0]:
+            return _salida(im, dt)
+        xl, xc, xr, cy = M + 250, M + ancho / 2, M + ancho - 300, M + h / 2 - 20
+        yo, yn, yb, yr = cy - 40, cy + 46, cy + 196, cy + 236
+        # círculo rúnico: siempre girando; brilla al recibir el objeto
+        brillo = .3
+        if dt >= t[1]:
+            u = dt - t[1]
+            brillo = .3 + .7 * (_eo((u - .4) / .3) if u < 1.6 else max(0, 1 - (u - 1.6) / 1.2))
+        _halo(im, xc, cy, 170, VIOLETA, .25 + .5 * brillo)
+        _pegar(im, _runas_circulo(150, dt * 38), xc, cy, 1.0, .55 + .45 * brillo)
+        d = ImageDraw.Draw(im)
+        # lado del vendedor
+        a0 = _eo((dt - t[0]) / .3)
+        _texto(d, (xl, yn), rot_obj, _cabe("sans", 30, rot_obj, 400), BLANCO, "mm", 255 * a0)
+        for j in range(2):
+            _moneda(d, xl - 26 + 52 * j, yb, 22, COBRE)
+        _texto(d, (xl, yr), rot_barato, _cabe("sans", 30, rot_barato, 420), GRIS, "mm", 255 * a0)
+        u1 = dt - t[1] if dt >= t[1] else -1
+        if u1 < 0:
+            _ranura(im, xl, yo, 132, ico_obj, dt - t[0])
+        else:                                          # la casilla queda en gris: ese botín ya no va al vendedor
+            _ranura(im, xl, yo, 132, ico_obj, 9, (90, 90, 96), apagado=True)
+        if 0 <= u1 < 1.0:                                 # vuela en arco al centro y se deshace en luz
+            q = _eo(u1 / .7)
+            x = xl + (xc - xl) * q
+            y = yo + (cy - yo) * q - 120 * math.sin(math.pi * q)
+            _pegar(im, icono(ico_obj, 120), x, y, 1 - .5 * q, 1 if u1 < .7 else 1 - (u1 - .7) / .3)
+            if u1 > .6:
+                _halo(im, xc, cy, 60 + 120 * (u1 - .6), (255, 240, 255), 1 - (u1 - .6) / .4)
+        if 0 <= u1 < 2.2:                              # chispas violetas que salen del círculo
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            for i in range(30):
+                tv = u1 - .6 - (i % 6) * .08
+                if not 0 < tv < .9:
+                    continue
+                a = 2 * math.pi * i / 30 + .37 * (i % 5)
+                rr = 90 + 230 * _eo(tv / .9)
+                x, y = xc + rr * math.cos(a), cy + rr * .62 * math.sin(a)
+                s = 5 if i % 3 else 8
+                dc.ellipse((x - s, y - s, x + s, y + s), fill=((230, 200, 255) if i % 2 else VIOLETA) + (int(255 * (1 - tv / .9)),))
+            im.alpha_composite(capa)
+        # lado de la subasta
+        if dt >= t[2]:
+            u = dt - t[2]
+            n = len(productos)
+            for j, (ic, nom) in enumerate(productos):
+                tx = xr + (j - (n - 1) / 2) * (196 if n > 2 else 230)
+                q = _eo((u - j * .2) / .5)
+                if q <= 0:
+                    continue
+                _ranura(im, xc + (tx - xc) * q, cy + (yo - cy) * q, 124, ic, u - j * .2, VIOLETA)
+                _lineas2(ImageDraw.Draw(im), tx, yn, nom, fuente("sans", 24), 188 if n > 2 else 222, BLANCO, 255 * q, ancla_sup=True)
+            d = ImageDraw.Draw(im)
+            k = int(9 * _eo((u - .5) / .9)) if u > .5 else 0
+            for j in range(k):
+                _moneda(d, xr, yb - j * 11, 26, ORO_M)
+            _texto(d, (xr, yr), rot_caro, _cabe("sans", 30, rot_caro, 420), ORO_T, "mm", 255 * _eo((u - .5) / .3))
+        if remate and dt >= t[3]:
+            u = dt - t[3]
+            f = _cabe("negra", 54, remate, ancho - 200)
+            _halo(im, xc, M + 70, 120, VIOLETA, .6 * _eo(u / .4))
+            capa = _capa_texto(remate, f, ORO_T)
+            _pegar(im, capa, xc, M + 70 + 18 * (1 - _eo(u / .4)), .75 + .25 * _pop(u, .35), _eo(u / .25))
+        return _salida(im, dt)
+    return fn
+
+
+# ---------- 3 · escalafon: escalera de madera de la lista ----------
+def _escalera(ancho, h, n, titulo, cx, y0, paso):
+    k = ("escalera", ancho, h, n, titulo)
+    if k not in _MATC:
+        M = 26
+        im = Image.new("RGBA", (ancho + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dsh = ImageDraw.Draw(sh)
+        y1 = y0 + (n - 1) * paso
+        dsh.rectangle((cx - 132, y0 - 30, cx + 140, y1 + 40), fill=(0, 0, 0, 150))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
+        d = ImageDraw.Draw(im)
+        for k_ in range(n):                            # peldaños
+            y = y0 + k_ * paso
+            d.rectangle((cx - 116, y - 7, cx + 116, y + 7), fill=(132, 88, 44, 255), outline=(60, 36, 16, 255), width=2)
+            d.line([(cx - 112, y - 4), (cx + 112, y - 4)], fill=(176, 126, 70, 255), width=2)
+        for s in (-1, 1):                              # largueros
+            x = cx + s * 120
+            d.rectangle((x - 13, y0 - 40, x + 13, y1 + 34), fill=(112, 72, 36, 255), outline=(52, 30, 12, 255), width=3)
+            d.line([(x - 6, y0 - 36), (x - 6, y1 + 30)], fill=(160, 112, 60, 255), width=3)
+        for k_ in range(n):
+            _texto(d, (cx - 152, y0 + k_ * paso), f"N.º {k_ + 1}", fuente("sans", 26), BLANCO, "rm")
+        f = _cabe("serif", 38, titulo, 420)            # letrero de tabla arriba
+        tw = d.textlength(titulo, font=f)
+        d.rounded_rectangle((cx - tw / 2 - 30, M + 6, cx + tw / 2 + 30, M + 70), 8, fill=(96, 60, 28, 255), outline=(48, 26, 10, 255), width=3)
+        _texto(d, (cx, M + 38), titulo, f, ORO_T, "mm")
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def _etiqueta(im, texto, x, y, fondo, ang=0.0):
+    """Etiqueta de cartón colgada de un cordel (x, y = punto del cordel a la izquierda)."""
+    f = _cabe("sans", 28, texto, 300)
+    tw = int(ImageDraw.Draw(im).textlength(texto, font=f))
+    capa = Image.new("RGBA", (tw + 60, 56), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    d.rounded_rectangle((2, 2, capa.width - 3, capa.height - 3), 9, fill=tuple(fondo) + (255,), outline=(20, 14, 8, 255), width=2)
+    d.ellipse((12, 22, 24, 34), fill=(20, 14, 8, 255))
+    d.text((capa.width / 2 + 10, capa.height / 2), texto, font=f, fill=(255, 255, 255, 255), anchor="mm")
+    capa = capa.rotate(ang, expand=True, resample=Image.BICUBIC)
+    ImageDraw.Draw(im).line([(x - 34, y), (x + 18, y)], fill=(210, 190, 150, 255), width=2)
+    _pegar(im, capa, x + 18 + capa.width / 2, y, 1.0, 1.0)
+
+
+def escalafon(titulo, n, pos, ico, rot_abajo, rot_arriba, arriba=4, ancho=860):
+    """ESCALERA DE MADERA de la lista (wow_oro_60 v2, n.º 7: con o sin Encantamiento). n peldaños con su N.º (el 1 arriba).
+    marca 0: la escalera y la ficha `ico` con su número en el peldaño `pos` · marca 1: la ficha se suelta, cae hasta el fondo
+    (peldaño n), rebota, se apaga a gris y le cuelga la etiqueta `rot_abajo` · marca 2: sube con estela verde hasta el peldaño
+    `arriba`, recupera el color y empuja contra los de arriba (temblor + chispas, tachuelas 1..arriba-1 que brillan) con la
+    etiqueta `rot_arriba`."""
+    h = 900
+    M = 26
+    cx, y0 = M + ancho * .44, M + 140
+    paso = (h - 180) / (n - 1)
+    yk = lambda k: y0 + (k - 1) * paso
+    r = 38
+
+    def ficha(gris):
+        k = ("ficha", ico, pos, gris)
+        if k not in _MATC:
+            s = 2 * r + 30
+            f = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+            d = ImageDraw.Draw(f)
+            c = s / 2
+            d.ellipse((c - r, c - r, c + r, c + r), fill=(10, 10, 20, 255), outline=ORO + (255,), width=4)
+            ic = icono(ico, 2 * r - 14)
+            m = Image.new("L", ic.size, 0)
+            ImageDraw.Draw(m).ellipse((0, 0, ic.width - 1, ic.height - 1), fill=255)
+            f.paste(ic, (int(c - ic.width / 2), int(c - ic.height / 2)), m)
+            d = ImageDraw.Draw(f)
+            d.ellipse((c + r - 30, c - r - 8, c + r + 6, c - r + 28), fill=ORO_T + (255,), outline=(60, 40, 0, 255), width=2)
+            d.text((c + r - 12, c - r + 10), str(pos), font=fuente("negra", 24), fill=(30, 20, 0, 255), anchor="mm")
+            if gris:
+                g = f.convert("LA").convert("RGBA")
+                g.putalpha(f.getchannel("A"))
+                f = g
+            _MATC[k] = f
+        return _MATC[k]
+
+    def fn(dt, dur, marcas):
+        t = [_mk(marcas, i, .3 + i * 2.2) for i in range(3)]
+        im = _escalera(ancho, h, n, titulo, cx, y0, paso).copy()
+        if dt < t[0]:
+            return _salida(im, dt)
+        d = ImageDraw.Draw(im)
+        empuja = dt >= t[2] + .9
+        for k in range(1, arriba):                     # tachuelas de los de arriba
+            if empuja:
+                _halo(im, cx, yk(k), 26, ORO_T, .45 + .35 * abs(math.sin((dt - t[2]) * 6 + k)))
+            d = ImageDraw.Draw(im)
+            d.ellipse((cx - 11, yk(k) - 11, cx + 11, yk(k) + 11), fill=ORO + (255,), outline=(90, 64, 10, 255), width=2)
+        x, y, gris = cx, yk(pos) - 6, 0.0
+        if t[1] <= dt < t[2]:
+            u = dt - t[1]
+            q = min(1.0, (u / .8) ** 2)
+            y = yk(pos) - 6 + (yk(n) - yk(pos)) * q
+            if u > .8:
+                b = u - .8
+                y = yk(n) - 6 - 34 * math.exp(-5 * b) * abs(math.sin(9 * b))
+            gris = _eo((u - .3) / .6)
+            if u > .9:
+                b = u - .9
+                _etiqueta(im, rot_abajo, cx + 150, yk(n), (110, 26, 22), 7 * math.exp(-3 * b) * math.sin(6 * b))
+        elif dt >= t[2]:
+            u = dt - t[2]
+            q = _eo(u / .9)
+            y = yk(n) - 6 + (yk(arriba) - yk(n)) * q
+            gris = max(0.0, 1 - u / .5)
+            if u < 1.4:                                # estela verde
+                for j in range(8):
+                    qj = _eo(max(0, u - .04 * (j + 1)) / .9)
+                    yj = yk(n) - 6 + (yk(arriba) - yk(n)) * qj
+                    _halo(im, cx, yj, 30 - 3 * j, VERDE, .35 * (1 - j / 8) * (1 - max(0, u - .9) / .5))
+            if empuja:
+                b = u - .9
+                y = yk(arriba) - 6 - 9 * abs(math.sin(b * 7))
+                x = cx + 3 * math.sin(b * 45)
+                capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                dc = ImageDraw.Draw(capa)
+                for i in range(10):                    # chispas contra el peldaño de arriba
+                    tv = (b * 2.2 + i * .1) % 1
+                    a = math.pi + math.pi * (i / 9)
+                    xs, ys = cx + 70 * tv * math.cos(a), yk(arriba) - r - 4 + 40 * tv * math.sin(a)
+                    dc.ellipse((xs - 4, ys - 4, xs + 4, ys + 4), fill=ORO_T + (int(255 * (1 - tv)),))
+                im.alpha_composite(capa)
+                _etiqueta(im, rot_arriba, cx + 150, yk(arriba), (24, 110, 36), 0)
+        f0, f1 = ficha(False), ficha(True)
+        _pegar(im, f0, x, y, _pop(dt - t[0], .35), 1.0)
+        if gris > .01:
+            _pegar(im, f1, x, y, _pop(dt - t[0], .35), gris)
+        return _salida(im, dt)
+    return fn
+
+
+# ---------- 4 · pizarra: conteo de muertes a gis y el botín que cae ----------
+def _pizarra_fondo(w, h):
+    k = ("pizarra", w, h)
+    if k not in _MATC:
+        M = 26
+        im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((M + 10, M + 18, M + w, M + h + 10), fill=(0, 0, 0, 190))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+        rz = _ruido(w, h, 23, 6)
+        a = np.zeros((h, w, 4), np.uint8)
+        a[..., 0] = np.clip(38 + 14 * rz, 0, 255)
+        a[..., 1] = np.clip(46 + 14 * rz, 0, 255)
+        a[..., 2] = np.clip(42 + 12 * rz, 0, 255)
+        a[..., 3] = 255
+        im.paste(Image.fromarray(a, "RGBA"), (M, M))
+        man = Image.new("RGBA", im.size, (0, 0, 0, 0))   # manchas de gis borrado
+        dm = ImageDraw.Draw(man)
+        for (x, y, rx, ry) in ((.2, .3, 220, 60), (.7, .7, 260, 70), (.5, .15, 180, 40)):
+            dm.ellipse((M + w * x - rx, M + h * y - ry, M + w * x + rx, M + h * y + ry), fill=(230, 230, 220, 22))
+        im.alpha_composite(man.filter(ImageFilter.GaussianBlur(26)))
+        d = ImageDraw.Draw(im)
+        d.rectangle((M, M, M + w - 1, M + h - 1), outline=(112, 70, 34, 255), width=22)   # marco de madera
+        d.rectangle((M + 3, M + 3, M + w - 4, M + h - 4), outline=(150, 100, 52, 255), width=3)
+        d.rectangle((M + 20, M + 20, M + w - 21, M + h - 21), outline=(60, 36, 16, 255), width=2)
+        _MATC[k] = (im, Image.fromarray((150 + 105 * _ruido(w + 2 * M, h + 2 * M, 29, 3)).astype(np.uint8), "L"))
+    return _MATC[k]
+
+
+def pizarra_caidas(ico, nombre, total, caidas, rot_caidas, precio, cadena, ancho=1560):
+    """PIZARRA DE CAZADOR a gis (wow_oro_60 v2, n.º 4: el E'ko de los Machacahielo). marca 0: la pizarra con `ico` y `nombre` ·
+    marca 1: se tallan `total` muertes de cinco en cinco (3 s) y el contador corre; en cada muerte de `caidas` salta el ícono
+    con un círculo de gis (la última sale punteada y con «?» = «o una más») y al final se escribe `rot_caidas` · marca 2:
+    `precio` con su moneda · marca 3: `cadena` = (texto, n): n casillas de gis que se palomean."""
+    h = 600
+    M = 26
+    gw, gh, gx, gy = 100, 70, 116, 104
+    x0, y0 = M + 62, M + 150
+    xr = M + 640 + (ancho - 640) / 2
+
+    def fn(dt, dur, marcas):
+        t = [_mk(marcas, i, .3 + i * 1.8) for i in range(4)]
+        fondo, grano = _pizarra_fondo(ancho, h)
+        im = fondo.copy()
+        if dt < t[0]:
+            return _salida(im, dt)
+        gis = Image.new("RGBA", im.size, (0, 0, 0, 0))   # todo lo de gis en una capa con grano
+        dg = ImageDraw.Draw(gis)
+        _pluma(gis, _capa_texto(nombre, _cabe("serif", 40, nombre, ancho - 700), GIS), xr, M + 206, dt - t[0] - .2, .6)
+        k = 0
+        if dt >= t[1]:
+            k = min(total, int(total * (dt - t[1]) / 3.0) + 1)
+        for j in range(k):
+            g, m = divmod(j, 5)
+            ox, oy = x0 + (g % 5) * gx, y0 + (g // 5) * gy
+            jit = ((j * 37) % 7 - 3)
+            if m < 4:
+                dg.line([(ox + 14 + m * 22 + jit * .6, oy + 6), (ox + 12 + m * 22 - jit * .5, oy + gh - 4)], fill=GIS + (255,), width=5)
+            else:
+                dg.line([(ox + 2, oy + gh - 12), (ox + gw - 4, oy + 10)], fill=GIS + (255,), width=5)
+        for i, j in enumerate(caidas):
+            if j >= k:
+                continue
+            g = j // 5
+            cx_, cy_ = x0 + (g % 5) * gx + gw / 2, y0 + (g // 5) * gy - 14
+            u = (dt - t[1]) - 3.0 * j / total
+            ultima = i == len(caidas) - 1
+            _circulo_mano(dg, cx_, cy_, 28, 22, u, GIS, 3)
+            if ultima:
+                dg.text((cx_ + 34, cy_), "?", font=fuente("negra", 34), fill=GIS + (255,), anchor="lm")
+        _texto(dg, (xr, M + 262), f"derrotados: {k} / {total}", fuente("sans", 30), GIS, "mm", 255 * _eo((dt - t[1]) / .3) if dt >= t[1] else 0)
+        if dt >= t[1] + 3.0:
+            _pluma(gis, _capa_texto(rot_caidas, _cabe("negra", 56, rot_caidas, ancho - 720), (250, 228, 120)), xr, M + 328, dt - t[1] - 3.0, .6)
+        if dt >= t[2]:
+            u = dt - t[2]
+            _pluma(gis, _capa_texto(precio, fuente("serif", 46), GIS), xr + 30, M + 410, u, .5)
+        if dt >= t[3]:
+            u = dt - t[3]
+            _pluma(gis, _capa_texto(cadena[0], _cabe("serif", 34, cadena[0], ancho - 720), GIS), xr, M + 478, u, .6)
+            for i in range(cadena[1]):
+                bx = xr - (cadena[1] - 1) * 60 + i * 120
+                if u > .4 + i * .15:
+                    dg.rectangle((bx - 20, M + 520, bx + 20, M + 560), outline=GIS + (255,), width=4)
+                    _texto(dg, (bx + 34, M + 540), f"{i + 1}", fuente("sans", 26), GIS, "lm")
+                q = _eo((u - .9 - i * .45) / .25)
+                if q > 0:
+                    pa, pb, pc = (bx - 12, M + 540), (bx - 2, M + 552), (bx + 18, M + 522)
+                    pts = [pa, pb] if q < .5 else [pa, pb, (pb[0] + (pc[0] - pb[0]) * (q - .5) * 2, pb[1] + (pc[1] - pb[1]) * (q - .5) * 2)]
+                    dg.line(pts, fill=(140, 255, 120, 255), width=6)
+        gis.putalpha(Image.fromarray((np.array(gis.getchannel("A"), float) * np.array(grano, float) / 255).astype(np.uint8), "L"))
+        im.alpha_composite(gis)
+        # íconos encima del gis (el botín que cae)
+        _pegar(im, icono(ico, 96), xr, M + 120, _pop(dt - t[0], .4))
+        for i, j in enumerate(caidas):
+            if j >= k:
+                continue
+            g = j // 5
+            u = (dt - t[1]) - 3.0 * j / total
+            ultima = i == len(caidas) - 1
+            _pegar(im, icono(ico, 38), x0 + (g % 5) * gx + gw / 2, y0 + (g // 5) * gy - 14, _pop(u, .3), .45 if ultima else 1.0)
+        if dt >= t[2]:
+            d = ImageDraw.Draw(im)
+            f = fuente("serif", 46)
+            wp = d.textlength(precio, font=f)
+            _moneda(d, xr + 30 - wp / 2 - 44, M + 412, 22, ORO_M)
+        return _salida(im, dt)
+    return fn
+
+
+# ---------- 5 · cementerio: los farmeos que no pagan ----------
+def _noche(w, h, titulo):
+    k = ("noche", w, h, titulo)
+    if k not in _MATC:
+        M = 26
+        im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle((M + 8, M + 16, M + w - 4, M + h + 10), 20, fill=(0, 0, 0, 190))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+        cielo = Image.new("RGBA", (w, h))
+        dc = ImageDraw.Draw(cielo)
+        for y in range(h):
+            q = y / h
+            dc.line([(0, y), (w, y)], fill=(int(10 + 22 * q), int(12 + 20 * q), int(30 + 22 * q), 238))
+        rng = np.random.default_rng(5)
+        for _ in range(70):                            # estrellas
+            x, y = rng.uniform(0, w), rng.uniform(0, h * .55)
+            s = rng.choice([1, 1, 2])
+            dc.ellipse((x - s, y - s, x + s, y + s), fill=(220, 225, 255, 238))
+        m = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 18, fill=255)
+        im.paste(cielo, (M, M), m)
+        _halo(im, M + 130, M + 110, 70, (230, 230, 200), .55)          # luna
+        ImageDraw.Draw(im).ellipse((M + 92, M + 72, M + 168, M + 148), fill=(236, 234, 214, 255))
+        ImageDraw.Draw(im).ellipse((M + 112, M + 86, M + 130, M + 104), fill=(210, 208, 190, 255))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((M, M, M + w - 1, M + h - 1), 18, outline=(120, 124, 140, 255), width=3)
+        _texto(d, (M + w / 2, M + 46), titulo, fuente("serif", 40), (210, 214, 228), "mm")
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def _suelo(w, h, suelo):
+    k = ("suelo", w, h, suelo)
+    if k not in _MATC:
+        M = 26
+        im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((M + 2, suelo, M + w - 3, M + h - 3), 16, fill=(30, 28, 22, 255))
+        d.rectangle((M + 2, suelo, M + w - 3, suelo + 20), fill=(30, 28, 22, 255))
+        rng = np.random.default_rng(9)
+        for _ in range(140):                           # matas de pasto seco
+            x = rng.uniform(M + 10, M + w - 10)
+            for e in (-5, 0, 5):
+                d.line([(x, suelo + 4), (x + e, suelo - rng.uniform(6, 16))], fill=(56, 62, 40, 255), width=2)
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def _lapida(w, h, ico, nombre, epitafio):
+    k = ("lapida", w, h, ico, nombre, epitafio)
+    if k not in _MATC:
+        im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        m = Image.new("L", (w, h), 0)
+        dm = ImageDraw.Draw(m)
+        dm.ellipse((0, 0, w - 1, w * .7), fill=255)
+        dm.rectangle((0, w * .35, w - 1, h - 1), fill=255)
+        rz = _ruido(w, h, len(nombre) + 3, 5)
+        a = np.zeros((h, w, 4), np.uint8)
+        a[..., 0] = np.clip(112 + 36 * rz, 0, 255)
+        a[..., 1] = np.clip(114 + 36 * rz, 0, 255)
+        a[..., 2] = np.clip(122 + 34 * rz, 0, 255)
+        a[..., 3] = 255
+        im.paste(Image.fromarray(a, "RGBA"), (0, 0), m)
+        d = ImageDraw.Draw(im)
+        d.ellipse((10, 10, w - 11, w * .7 - 10), outline=(80, 82, 90, 255), width=3)
+        d.rectangle((10, w * .35, w - 11, h + 5), outline=(80, 82, 90, 255), width=3)
+        d.ellipse((13, 13, w - 14, w * .7 - 13), fill=None, outline=(80, 82, 90, 255), width=1)
+        d.line([(w * .78, h * .55), (w * .7, h * .66), (w * .76, h * .78), (w * .68, h * .9)], fill=(70, 72, 80, 255), width=2)  # grieta
+        ic = icono(ico, 84).convert("LA").convert("RGBA")
+        sombra = Image.new("RGBA", ic.size, (40, 40, 46, 255))
+        sombra.putalpha(ic.getchannel("A"))
+        im.alpha_composite(sombra, (int(w / 2 - 42 + 3), 34 + 3))
+        ic.putalpha(220)
+        im.alpha_composite(ic, (int(w / 2 - 42), 34))
+        d = ImageDraw.Draw(im)
+        fn_ = fuente("serif", 30)
+        if d.textlength(nombre, font=fn_) > w - 44 and " " in nombre:     # nombre oficial largo: 2 renglones, nunca letra chica
+            pal = nombre.split(" ")
+            k = min(range(1, len(pal)), key=lambda i: abs(d.textlength(" ".join(pal[:i]), font=fn_) - d.textlength(" ".join(pal[i:]), font=fn_)))
+            for i, ln in enumerate((" ".join(pal[:k]), " ".join(pal[k:]))):
+                d.text((w / 2, 140 + i * 32), ln, font=_cabe("serif", 30, ln, w - 44), fill=(34, 34, 40, 255), anchor="mm")
+            y_ep = 214
+        else:
+            d.text((w / 2, 152), nombre, font=fn_ if d.textlength(nombre, font=fn_) <= w - 44 else _cabe("serif", 30, nombre, w - 44),
+                   fill=(34, 34, 40, 255), anchor="mm")
+            y_ep = 200
+        for i, ln in enumerate(epitafio):
+            d.text((w / 2, y_ep + i * 36), ln, font=_cabe("sans", 26, ln, w - 44), fill=(40, 40, 46, 255), anchor="mm")
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def cementerio(titulo, lapidas, contador=None, ancho=1660):
+    """CEMENTERIO DE NOCHE de los farmeos que NO pagan (wow_oro_60 v2). lapidas = [(ícono, nombre, [epitafio...])]: la lápida k
+    sube de la tierra en la marca k (temblor y terrones) con su ícono grabado en gris y el epitafio · marca len(lapidas):
+    `contador` = (ícono, n, rótulo): sobre la última lápida llueven esas piezas y una cifra corre hasta n. Niebla que pasa."""
+    h = 640
+    n = len(lapidas)
+    M = 26
+    suelo = M + h - 70
+    lw, lh = int(min(320, (ancho - 80) / n - 40)), 330
+
+    def fn(dt, dur, marcas):
+        t = [_mk(marcas, i, .3 + i * 1.6) for i in range(n + 1)]
+        im = _noche(ancho, h, titulo).copy()
+        cxs = [M + 40 + (ancho - 80) * (k + .5) / n for k in range(n)]
+        if contador and dt >= t[n]:                    # lluvia de piezas detrás de la última lápida
+            u = dt - t[n]
+            for i in range(22):
+                tv = u - i * .11
+                if not 0 < tv < 1.1:
+                    continue
+                x = cxs[-1] + ((i * 67) % 260 - 130)
+                y = M + 120 + (suelo - M - 140) * min(1, (tv / 1.1) ** 2)
+                _pegar(im, icono(contador[0], 44), x, y, 1.0, 1 - max(0, tv - .9) / .2)
+        for k, (ic, nom, epi) in enumerate(lapidas):
+            if dt < t[k]:
+                continue
+            u = dt - t[k]
+            sube = _eo(u / .7)
+            vis = max(1, int(lh * sube))
+            lap = _lapida(lw, lh, ic, nom, tuple(epi)).crop((0, 0, lw, vis))
+            tem = 3 * math.sin(u * 50) * (1 - sube)
+            im.alpha_composite(lap, (int(cxs[k] - lw / 2 + tem), int(suelo - vis + 8)))
+            if u < 1.0:                                # terrones que saltan
+                capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                dc = ImageDraw.Draw(capa)
+                for i in range(12):
+                    a = math.pi * (i + .5) / 12
+                    x = cxs[k] + (lw / 2 + 30 * u) * math.cos(a) * (1 if i % 2 else -1)
+                    y = suelo - 60 * u * math.sin(a) + 160 * u * u
+                    dc.ellipse((x - 5, y - 4, x + 5, y + 4), fill=(70, 58, 40, int(255 * (1 - u))))
+                im.alpha_composite(capa)
+        im.alpha_composite(_suelo(ancho, h, suelo))
+        niebla = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dn = ImageDraw.Draw(niebla)
+        for i in range(5):
+            x = (M + (i * 380 + dt * 40) % (ancho + 400)) - 200
+            dn.ellipse((x - 220, suelo - 50, x + 220, suelo + 20), fill=(200, 205, 220, 34))
+        im.alpha_composite(niebla.filter(ImageFilter.GaussianBlur(22)))
+        if contador and dt >= t[n]:
+            u = dt - t[n]
+            d = ImageDraw.Draw(im)
+            v = int(contador[1] * _eo(u / 2.0))
+            _texto(d, (cxs[-1], M + 128), "≈ " + f"{v:,}".replace(",", " "), fuente("negra", 66), ORO_T, "mm", 255 * _eo(u / .3))
+            _texto(d, (cxs[-1], M + 184), contador[2], _cabe("sans", 28, contador[2], lw + 120), BLANCO, "mm", 255 * _eo((u - .2) / .3))
+        return _salida(im, dt)
+    return fn
+
+
+# ---------- 6 · relojes_arena: tres relojes que arrancan a la vez ----------
+def _losa(w, h, titulo, meta):
+    k = ("losa", w, h, titulo, meta)
+    if k not in _MATC:
+        M = 26
+        im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((M + 8, M + 16, M + w - 4, M + h + 10), fill=(0, 0, 0, 190))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+        rz = _ruido(w, h, 41, 7)
+        yy = np.arange(h)[:, None].repeat(w, 1) / h
+        a = np.zeros((h, w, 4), np.uint8)
+        a[..., 0] = np.clip(44 - 18 * yy + 16 * rz, 0, 255)
+        a[..., 1] = np.clip(40 - 18 * yy + 15 * rz, 0, 255)
+        a[..., 2] = np.clip(48 - 18 * yy + 16 * rz, 0, 255)
+        a[..., 3] = 240
+        im.paste(Image.fromarray(a, "RGBA"), (M, M))
+        d = ImageDraw.Draw(im)
+        for y in (M + 8, M + 16, M + h - 17, M + h - 9):   # filetes dorados arriba y abajo (sin marco completo)
+            d.line([(M + 30, y), (M + w - 30, y)], fill=ORO + (255,), width=2 if y in (M + 8, M + h - 9) else 1)
+        _texto(d, (M + w / 2, M + 54), titulo, _cabe("serif", 42, titulo, w - 120), ORO_T, "mm")
+        if meta:
+            f = fuente("sans", 30)
+            mw = d.textlength(meta, font=f)
+            _texto(d, (M + w / 2 + 22, M + 100), meta, f, BLANCO, "mm")
+            _moneda(d, M + w / 2 - mw / 2 - 18, M + 100, 18, ORO_M)
+        _MATC[k] = im
+    return _MATC[k]
+
+
+def _reloj_arena(im, cx, y0, H, W, q, arena, alfa=1.0):
+    """Reloj de arena con tapas de madera: q = fracción ya caída (0..1)."""
+    capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    tapa, cuello = 20, 8
+    yt, yb = y0 + tapa, y0 + H - tapa
+    hb = (yb - yt) / 2
+
+    def hw(s):                                         # media anchura: s = 0 en la tapa, 1 en el cuello
+        return cuello + (W / 2 - cuello) * math.cos(min(1, s) * math.pi / 2) ** .7
+    S = [i / 30 for i in range(31)]
+    izq = [(cx - hw(s), yt + s * hb) for s in S] + [(cx - hw(s), yb - s * hb) for s in reversed(S)]
+    vidrio = izq + [(2 * cx - x, y) for x, y in reversed(izq)]
+    d.polygon(vidrio, fill=(190, 215, 255, 40))
+    r = 1 - q
+    if r > .005:                                       # arena de arriba (pegada al cuello)
+        st = 1 - .88 * r
+        ss = [st + (1 - st) * i / 20 for i in range(21)]
+        lado = [(cx - hw(s), yt + s * hb) for s in ss]
+        d.polygon(lado + [(2 * cx - x, y) for x, y in reversed(lado)], fill=tuple(arena) + (255,))
+    if q > .005:                                       # montón de abajo
+        sb = .88 * q
+        ss = [sb * i / 20 for i in range(21)]
+        lado = [(cx - hw(s), yb - s * hb) for s in ss]
+        cima = yb - sb * hb - 14 * min(1, q * 3)
+        d.polygon(lado + [(cx, cima)] + [(2 * cx - x, y) for x, y in reversed(lado)], fill=tuple(arena) + (255,))
+        if q < .999:
+            d.line([(cx, yt + hb), (cx, cima)], fill=tuple(arena) + (255,), width=3)
+    d.line(vidrio + [vidrio[0]], fill=(210, 230, 255, 210), width=3)
+    for yy in (y0, y0 + H - tapa):                     # tapas y postes de madera
+        d.rounded_rectangle((cx - W / 2 - 18, yy, cx + W / 2 + 18, yy + tapa), 5, fill=(112, 72, 36, 255), outline=(52, 30, 12, 255), width=2)
+    for s in (-1, 1):
+        d.rectangle((cx + s * (W / 2 + 8) - 4, yt, cx + s * (W / 2 + 8) + 4, yb), fill=(96, 60, 28, 255))
+    if alfa < .99:
+        capa.putalpha(capa.getchannel("A").point(lambda v: int(v * alfa)))
+    im.alpha_composite(capa)
+
+
+def relojes_arena(titulo, relojes, meta=None, cinta=None, ancho=1560):
+    """TRES RELOJES DE ARENA que arrancan a la vez (wow_oro_60 v2, la cuenta final). relojes = [(rótulo, horas, color_arena)]
+    de menos a más horas. Las horas que corren salen de las MARCAS (así la arena va al ritmo de la voz): marca 0 arranca todo;
+    la marca k (k ≥ 1) es cuando termina el reloj k-1 y su cifra se clava «≈ N h» · marca len(relojes)+1: `cinta` dorada que
+    se desenrolla debajo."""
+    h = 660
+    n = len(relojes)
+    M = 26
+    W, H = 168, 290
+
+    def fn(dt, dur, marcas):
+        t = [_mk(marcas, i, .3 + i * 2.0) for i in range(n + 2)]
+        pts = [(t[0], 0.0)] + [(t[k + 1], float(relojes[k][1])) for k in range(n)]
+
+        def horas(x):
+            if x <= pts[0][0]:
+                return 0.0
+            for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
+                if x <= xb:
+                    return ya + (yb - ya) * (x - xa) / max(1e-6, xb - xa)
+            return pts[-1][1]
+        im = _losa(ancho, h, titulo, meta).copy()
+        hh = horas(dt)
+        for k, (rot, hk, col) in enumerate(relojes):
+            cx = M + ancho * (k + .5) / n
+            listo = dt >= t[k + 1]
+            if listo:
+                _halo(im, cx, M + 180 + H / 2, W * .8, col, .25 + .15 * math.sin((dt - t[k + 1]) * 5))
+            _reloj_arena(im, cx, M + 180, H, W, min(1.0, hh / hk), col, _eo((dt - t[0] + .3) / .4))
+            d = ImageDraw.Draw(im)
+            _texto(d, (cx, M + 150), rot, _cabe("sans", 30, rot, ancho / n - 30), col, "mm")
+            if not listo:
+                _texto(d, (cx, M + 516), f"{int(hh)} h", fuente("negra", 40), BLANCO, "mm", 255 if dt >= t[0] else 0)
+            else:
+                u = dt - t[k + 1]
+                _texto(d, (cx, M + 516), f"≈ {hk} h", fuente("negra", max(8, int(52 * _pop(u, .3)))), col, "mm")
+        if cinta and dt >= t[n + 1]:
+            u = dt - t[n + 1]
+            f = _cabe("negra", 38, cinta, ancho - 300)
+            tw = ImageDraw.Draw(im).textlength(cinta, font=f)
+            wf = tw + 120
+            wv = wf * _eo(u / .5)
+            cy, cx = M + h - 64, M + ancho / 2
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            for s in (-1, 1):                          # puntas con muesca
+                xe = cx + s * wv / 2
+                dc.polygon([(xe, cy - 30), (xe + s * 46, cy - 30), (xe + s * 30, cy), (xe + s * 46, cy + 30), (xe, cy + 30)], fill=(150, 112, 20, 255))
+            dc.rectangle((cx - wv / 2, cy - 32, cx + wv / 2, cy + 32), fill=ORO + (255,))
+            dc.line([(cx - wv / 2, cy - 24), (cx + wv / 2, cy - 24)], fill=(240, 210, 110, 255), width=2)
+            tc = Image.new("RGBA", capa.size, (0, 0, 0, 0))   # el texto se recorta con la cinta mientras se desenrolla
+            tx = _capa_texto(cinta, f, (48, 28, 6))
+            tc.alpha_composite(tx, (int(cx - tx.width / 2), int(cy - tx.height / 2)))
+            if wv < wf:
+                m = Image.new("L", capa.size, 0)
+                ImageDraw.Draw(m).rectangle((cx - wv / 2, cy - 40, cx + wv / 2, cy + 40), fill=255)
+                tc.putalpha(Image.composite(tc.getchannel("A"), Image.new("L", capa.size, 0), m))
+            capa.alpha_composite(tc)
+            im.alpha_composite(capa)
+        return _salida(im, dt)
+    return fn

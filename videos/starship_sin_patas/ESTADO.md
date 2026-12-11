@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. -->
 - canal: T Menos Cero (`t_menos_cero`) · 2.º video · hueco sáb 21-nov 17:37 CDMX (`canales --actualizar`) · una sesión directo al MASTER
 - estilo: LÍNEA 3D + VIDEO REAL de cada suceso + fotos en marcos de alambre · copiar `videos/starship_vuelo15/` · doc `docs/estilo_linea3d.md` (§ REGLA: más video real)
-- etapa: SUBIDO KinwPPlHKpg, programado sáb 21-nov 17:37 CDMX (2026-11-21T23:37:00Z) · MASTER 9:26 verificado (CER 0,19 %, desfase 0, sin cuadros negros) · en la tele
-- siguiente: medir a 7 días (28-nov); el usuario puede cambiar la miniatura por A/C1/C2 de `miniatura/propuestas/` (`yt aplicar starship_sin_patas t_menos_cero KinwPPlHKpg`); al aprobar: `limpiar`
+- etapa: PÚBLICO desde el lun 16-nov 10:59 CDMX (el usuario lo adelantó; estaba programado al 21-nov), KinwPPlHKpg · MASTER 9:26 verificado
+- siguiente: medir a 7 días (≈ 23-nov); al aprobar: `python fab.py starship_sin_patas limpiar`
 - NO tocar el texto del guion: las anclas `ww` dependen de él
 
 ## Hecho (14-nov-2026)

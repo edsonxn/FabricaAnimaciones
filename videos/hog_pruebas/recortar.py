@@ -14,7 +14,7 @@ SRC = AQUI / "fuente" / "fugu.mp4"
 CU = AQUI / "fuente" / "cuadros"
 AL = AQUI / "fuente" / "alfa"
 Y0, ALTO = 384, 1100          # filas del original 2560
-DUR = 20.7
+DUR = 46.7
 MODELO = "isnet-general-use"
 
 
@@ -51,6 +51,8 @@ def prueba():
 
 
 def mate(i, n):
+    import psutil
+    psutil.Process().nice(psutil.BELOW_NORMAL_PRIORITY_CLASS)       # no frenar renders de otras sesiones
     from rembg import new_session
     AL.mkdir(exist_ok=True)
     ses = new_session(MODELO)

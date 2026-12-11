@@ -78,6 +78,14 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   forja_enterrada(icono, clave, remate)          molde de un señor sin rasgos que se llena de plata, se congela y se entierra
   eclipse_fallido(pasos, quien, desde, ...)      sol helado que pierde el color con cada plegaria; el eclipse falla o no acaba
   mesa_peones(fase, ...)                         la Mesa Redonda en 2.5D como tablero de Gideon (fases avance/peones/recadero)
+  tres_avisos(avisos, tu, remate)                la puerta de la casa y tus huellas que no paran; cada aviso sale en rojo con su
+                                                 número; la puerta se abre y arde el ojo de la llama (er_midra_atrocidades, 10-dic)
+  receta_ciega(autor, nota, ingredientes, ...)   página quemada del manual con los ojos del autor quemados; a la receta le falta
+                                                 un ojo y cae en su casilla; el resultado se enciende
+  espadon_interior(icono, etapas, remate)        silueta atravesada por el espadón; las púas crecen DENTRO y luego salen como
+                                                 ramas; abajo late el pulso: sigue vivo
+  linea_perdida(versiones, falta, remate)        el mismo texto del juego en tres idiomas; la última línea que falta en la 1.ª
+                                                 columna late como hueco rojo y cae el sello «No aparece»
 """
 import math
 
@@ -7787,4 +7795,486 @@ def mesa_peones(fase="peones", jefe=("Sir Gideon Ofnir", "el Omnisciente", None,
         ui(im, M, cam, E)
         return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
 
+    return fn
+
+
+# ============================================================ er_midra_atrocidades (10-dic-2026) · R48: 3 formas nuevas
+LLAMA_F, LLAMA_F2 = (255, 206, 72), (255, 142, 36)     # amarillo de la llama frenética (ojo de los Tres Dedos)
+
+
+def _ojo_frenetico(im, cx, cy, r, a, t):
+    """Ojo de la llama frenética: halo amarillo, anillo y rayos que giran despacio (a = 0..1)."""
+    if a <= 0:
+        return
+    capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    dc = ImageDraw.Draw(capa)
+    for k in range(14):
+        ang = t * .35 + k * (2 * math.pi / 14)
+        r1 = r * (1.25 + .25 * math.sin(t * 3 + k))
+        r2 = r * (2.1 + .5 * math.sin(t * 2.3 + k * 1.7))
+        dc.line((cx + r1 * math.cos(ang), cy + r1 * math.sin(ang), cx + r2 * math.cos(ang), cy + r2 * math.sin(ang)),
+                fill=LLAMA_F2 + (int(200 * a),), width=7)
+    dc.ellipse((cx - r * 1.5, cy - r * 1.5, cx + r * 1.5, cy + r * 1.5), fill=LLAMA_F2 + (int(120 * a),))
+    dc.ellipse((cx - r, cy - r, cx + r, cy + r), fill=LLAMA_F + (int(255 * a),))
+    dc.ellipse((cx - r * .42, cy - r * .42, cx + r * .42, cy + r * .42), fill=(40, 20, 6, int(255 * a)))
+    im.alpha_composite(_brillo(capa, 22, 1.8))
+
+
+def tres_avisos(avisos=("Márchate", "No te acerques", "La locura brota"), tu="Tú", remate="Y tú sigues caminando",
+                titulo="Casa parroquial de Midra", w=1600, h=700):
+    """La puerta de la casa al fondo y tus huellas que avanzan SIN parar desde la izquierda. Marca i (< len(avisos)): un aviso
+    en rojo sale de la puerta con su número romano (onda roja; los anteriores se apagan a la mitad) y las huellas siguen.
+    Marca len(avisos): la puerta se abre y dentro arde el ojo de la llama frenética. Marca len+1: `remate`. Las huellas
+    llegan a la puerta justo en la marca de la puerta (si no hay marca, avanzan despacio y nunca llegan)."""
+    ftit, fav, fnum, ftu, fr = fuente("r", 38), fuente("i", 66), fuente("b", 44), fuente("b", 36), fuente("i", 54)
+    n = len(avisos)
+    ROM = ("I", "II", "III", "IV", "V")
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 3)
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + 70, M + 46), titulo.upper(), ftit, PERGAMINO, "lm", a0, track=5)
+        suelo = M + h * .80
+        for k, (tx, tw, th) in enumerate(((.07, 26, .78), (.16, 18, .66), (.28, 30, .84), (.39, 16, .60), (.52, 24, .74),
+                                         (.63, 20, .68))):   # troncos del Bosque del abismo
+            xx = M + w * tx
+            d.rectangle((xx - tw / 2, M + 40 + h * (1 - th) * .5, xx + tw / 2, suelo), fill=(38, 34, 28, int(a0)))
+            for r in range(3):
+                yb = M + 40 + h * (1 - th) * .5 + 60 + r * 70
+                d.line((xx, yb, xx + (1 if (k + r) % 2 else -1) * (60 + 20 * r), yb - 50), fill=(38, 34, 28, int(a0)), width=6)
+        d.line((M + 60, suelo, M + w - 60, suelo), fill=GRIS + (int(a0 * .5),), width=2)
+        # puerta (arco) a la derecha
+        px, pw_, ph = M + w * .82, 210, 330
+        x0, x1, y0 = px - pw_ / 2, px + pw_ / 2, suelo - ph
+        uo = _eo((dt - mk[n]) / .9)
+        d.rectangle((x0 - 26, y0 - 40, x1 + 26, suelo), fill=(22, 18, 14, int(a0)), outline=ORO_OSC + (int(a0),), width=3)
+        hueco = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dh = ImageDraw.Draw(hueco)
+        dh.rectangle((x0, y0 + pw_ / 2, x1, suelo), fill=(6, 5, 4, 255))
+        dh.pieslice((x0, y0, x1, y0 + pw_), 180, 360, fill=(6, 5, 4, 255))
+        if uo > 0:   # dentro arde la llama
+            _ojo_frenetico(hueco, px, suelo - ph * .45, 46 * (.4 + .6 * uo), uo, dt)
+            m = Image.new("L", im.size, 0)
+            dm = ImageDraw.Draw(m)
+            dm.rectangle((x0, y0 + pw_ / 2, x1, suelo), fill=255)
+            dm.pieslice((x0, y0, x1, y0 + pw_), 180, 360, fill=255)
+            hueco.putalpha(Image.fromarray(np.minimum(np.array(hueco.split()[3]), np.array(m))))
+        hueco.putalpha(Image.fromarray((np.array(hueco.split()[3]) * (a0 / 255)).astype(np.uint8)))
+        im.alpha_composite(hueco)
+        d = ImageDraw.Draw(im)
+        hoja = pw_ * (1 - .85 * uo)        # la hoja de la puerta se abre hacia dentro
+        d.polygon([(x0, y0 + pw_ / 2), (x0 + hoja, y0 + pw_ / 2 + 14 * uo), (x0 + hoja, suelo - 6 * uo), (x0, suelo)],
+                  fill=(58, 44, 30, int(a0)), outline=ORO_OSC + (int(a0),))
+        if uo > 0:
+            luz = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(luz).polygon([(x0, suelo), (x1, suelo), (x1 - 380, suelo + 70), (x0 - 520, suelo + 70)],
+                                        fill=LLAMA_F + (int(70 * uo),))
+            im.alpha_composite(luz.filter(ImageFilter.GaussianBlur(18)))
+            d = ImageDraw.Draw(im)
+        # huellas: llegan a la puerta en la marca de la puerta
+        xs, xe = M + 110, x0 - 70
+        paso = 62
+        nmax = int((xe - xs) / paso)
+        llega = mk[n] if mk[n] < 90 else dur * 3
+        prog = max(0.0, min(1.0, (dt - .3) / max(.5, llega - .3)))
+        k_vis = int(prog * nmax) + (1 if dt > .3 else 0)
+        for k in range(min(k_vis, nmax + 1)):
+            hx = xs + k * paso
+            hy = suelo - 26 + (12 if k % 2 else -12)
+            edad = (k_vis - k) / 8
+            al = int(a0 * max(.25, 1 - .12 * edad))
+            d.ellipse((hx - 22, hy - 11, hx + 22, hy + 11), fill=PERGAMINO + (al,))
+            d.ellipse((hx + 25, hy - 9, hx + 37, hy + 9), fill=PERGAMINO + (al,))
+        if k_vis > 0:
+            hx = xs + (min(k_vis, nmax + 1) - 1) * paso
+            _texto(d, (hx + 4, suelo - 78), tu, ftu, AMBAR, "mm", a0)
+            d.polygon([(hx - 8, suelo - 58), (hx + 16, suelo - 58), (hx + 4, suelo - 46)], fill=AMBAR + (int(a0),))
+        # avisos
+        for i, av in enumerate(avisos):
+            ui = _eo((dt - mk[i]) / .35)
+            if ui <= 0:
+                continue
+            nuevo = i == n - 1 or dt < mk[i + 1]
+            al = 255 * ui * (1 if nuevo else .5)
+            yy = M + 140 + i * 96
+            tb = 5 * math.sin(dt * 46) * max(0, 1 - (dt - mk[i]) / .45)
+            _texto(d, (M + w * .36 + tb, yy), ROM[i], fnum, ROJO, "rm", al)
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w * .38 + tb, yy), "«" + av + "»", fav, (226, 86, 64), "lm", al, sombra=False)
+            im.alpha_composite(_brillo(t2, 9, 1.3) if nuevo else t2)
+            d = ImageDraw.Draw(im)
+            uo2 = (dt - mk[i]) / 1.1
+            if 0 < uo2 < 1:
+                rr = 60 + 420 * uo2
+                d.ellipse((px - rr, suelo - ph * .5 - rr * .6, px + rr, suelo - ph * .5 + rr * .6),
+                          outline=ROJO + (int(150 * (1 - uo2)),), width=4)
+        ur = _eo((dt - mk[n + 1]) / .5)
+        if ur > 0 and remate:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w * .40, M + h - 36), remate, fr, AMBAR, "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.5))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def _pagina_quemada(w, h, semilla=7):
+    """Pergamino con los bordes quemados (polígono irregular + tizne hacia el borde)."""
+    rnd = np.random.RandomState(semilla)
+    pts = []
+    for lado in range(4):
+        for k in range(18):
+            u = k / 18
+            jit = rnd.uniform(0, 26)
+            if lado == 0:
+                pts.append((u * w, jit))
+            elif lado == 1:
+                pts.append((w - jit, u * h))
+            elif lado == 2:
+                pts.append((w - u * w, h - jit))
+            else:
+                pts.append((jit, h - u * h))
+    pag = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).polygon(pts, fill=255)
+    base = Image.new("RGBA", (w, h), (205, 188, 150, 255))
+    yy, xx = np.mgrid[0:h, 0:w]
+    dist = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)).astype(np.float32)
+    tizne = np.clip(1 - dist / 70, 0, 1) ** 1.6
+    ruido = rnd.uniform(.85, 1.0, (h // 8 + 1, w // 8 + 1))
+    ruido = np.kron(ruido, np.ones((8, 8)))[:h, :w]
+    a = np.array(base).astype(np.float32)
+    for c, ob in enumerate((38, 22, 12)):
+        a[..., c] = (a[..., c] * ruido) * (1 - tizne) + ob * tizne
+    pag = Image.fromarray(a.clip(0, 255).astype(np.uint8))
+    pag.putalpha(m.filter(ImageFilter.GaussianBlur(1.5)))
+    return pag
+
+
+def receta_ciega(autor="Un artesano que servía a Midra", nota="La llama frenética le quemó los ojos",
+                 ingredientes=(("Piedra espiritual", None), ("Uva hinchada", None)), resultado=("Llama frenética emergente", None),
+                 remate="Un ojo. Lo pones tú.", titulo="Manual del artesano enloquecido", w=1500, h=720):
+    """Página quemada del manual: arriba el autor con DOS agujeros quemados donde irían sus ojos. Marca 0: `nota` en carmín y
+    los agujeros arden. Marca 1: casilla 1 (primer ingrediente) se llena. Marca 2: casilla 2 vacía con el contorno de una
+    cuenca que late («falta un ojo»). Marca 3: el ojo (icono del 2.º ingrediente) cae en su casilla y parpadea. Marca 4: el
+    resultado (icono) se enciende con la llama. Marca 5: `remate`. Iconos = rutas PNG con alfa (None = dibujo esquemático)."""
+    ftit, fa, fn_, fi, fr, fq = fuente("b", 46), fuente("i", 40), fuente("i", 42), fuente("b", 36), fuente("i", 54), fuente("b", 56)
+    PW, PH = int(w * .90), int(h * .86)
+    pag = _pagina_quemada(PW, PH)
+    ics = [_icono(r, 150) if r else None for _, r in ingredientes]
+    icr = _icono(resultado[1], 190) if resultado[1] else None
+    TINTA = (58, 38, 22)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 7
+        im, M = _panel(w, h)
+        a0 = _eo(dt / .45)
+        ox, oy = int(M + (w - PW) / 2), int(M + (h - PH) / 2 + 8 * (1 - a0))
+        p = pag.copy()
+        dp = ImageDraw.Draw(p)
+        _texto(dp, (PW / 2, 56), titulo, ftit, TINTA, "mm", 255, sombra=False)
+        _texto(dp, (PW / 2, 104), autor, fa, (88, 62, 40), "mm", 255, sombra=False)
+        # los dos agujeros quemados (ojos) junto al autor
+        uq = _eo((dt - mk[0]) / .6)
+        for s in (-1, 1):
+            cx, cy, r = PW / 2 + s * 44, 160, 20 + 6 * uq
+            dp.ellipse((cx - r - 8, cy - r * .7 - 8, cx + r + 8, cy + r * .7 + 8), fill=(60, 32, 14, int(200 * (.4 + .6 * uq))))
+            dp.ellipse((cx - r, cy - r * .7, cx + r, cy + r * .7), fill=(10, 6, 4, 255))
+            if uq > 0:
+                dp.ellipse((cx - r - 3, cy - r * .7 - 3, cx + r + 3, cy + r * .7 + 3),
+                           outline=LLAMA_F2 + (int(230 * uq * (.7 + .3 * math.sin(dt * 7 + s))),), width=3)
+        if uq > 0:
+            _texto(dp, (PW / 2, 222), nota, fn_, ROJO, "mm", 255 * uq, sombra=False)
+        dp.line((80, 262, PW - 80, 262), fill=TINTA + (150,), width=2)
+        # receta: [1] + [2] = [resultado]
+        cy = 395
+        xs = (PW * .17, PW * .44, PW * .80)
+        _texto(dp, ((xs[0] + xs[1]) / 2, cy), "+", fq, TINTA, "mm", 255, sombra=False)
+        _texto(dp, ((xs[1] + xs[2]) / 2 - 20, cy), "=", fq, TINTA, "mm", 255, sombra=False)
+        for k, x in enumerate(xs):
+            dp.rounded_rectangle((x - 95, cy - 95, x + 95, cy + 95), 18, outline=TINTA + (190,), width=3,
+                                 fill=(180, 160, 122, 120))
+        im.alpha_composite(p, (ox, oy))
+        d = ImageDraw.Draw(im)
+        # ingrediente 1
+        u1 = _eo((dt - mk[1]) / .4)
+        if u1 > 0:
+            x, y = ox + xs[0], oy + cy
+            if ics[0] is not None:
+                im.alpha_composite(_con_alfa(ics[0], int(255 * u1)), (int(x - ics[0].width / 2), int(y - ics[0].height / 2)))
+            else:
+                d.polygon([(x - 50, y + 30), (x - 30, y - 45), (x + 25, y - 55), (x + 55, y + 5), (x + 20, y + 50)],
+                          fill=(150, 168, 190, int(255 * u1)), outline=(230, 240, 255, int(255 * u1)))
+            d = ImageDraw.Draw(im)
+            _texto(d, (x, y + 128), ingredientes[0][0], fi, TINTA, "mm", 255 * u1, sombra=False)
+        # ingrediente 2: cuenca vacía que late, luego cae el ojo
+        u2 = _eo((dt - mk[2]) / .35)
+        u3 = _eo((dt - mk[3]) / .55)
+        x, y = ox + xs[1], oy + cy
+        if u2 > 0:
+            pul = .5 + .5 * math.sin(dt * 6)
+            a_c = 255 * u2 * (1 - u3)
+            d.ellipse((x - 60, y - 42, x + 60, y + 42), outline=ROJO + (int(a_c * (.5 + .5 * pul)),), width=5)
+            d.ellipse((x - 18, y - 18, x + 18, y + 18), outline=ROJO + (int(a_c * .7),), width=3)
+            _texto(d, (x, y - 118), "falta un ojo", fn_, ROJO, "mm", a_c, sombra=False)
+            _texto(d, (x, y + 128), ingredientes[1][0], fi, TINTA, "mm", 255 * u2, sombra=False)
+        if u3 > 0:
+            yy = y - 260 * (1 - u3)
+            if ics[1] is not None:
+                im.alpha_composite(_con_alfa(ics[1], int(255 * min(1, u3 * 2))), (int(x - ics[1].width / 2), int(yy - ics[1].height / 2)))
+            else:
+                _ojo_frenetico(im, x, yy, 34, u3, dt)
+            d = ImageDraw.Draw(im)
+            if u3 >= 1:
+                parp = max(0, 1 - abs(((dt - mk[3]) % 2.2) - 1.1) / .08)   # parpadeo
+                if parp > 0:
+                    d.rectangle((x - 70, y - 50 * parp, x + 70, y + 50 * parp), fill=(18, 10, 6, int(200 * parp)))
+        # resultado
+        u4 = _eo((dt - mk[4]) / .6)
+        if u4 > 0:
+            x, y = ox + xs[2], oy + cy
+            halo = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(halo).ellipse((x - 120, y - 120, x + 120, y + 120), fill=LLAMA_F + (int(150 * u4),))
+            im.alpha_composite(halo.filter(ImageFilter.GaussianBlur(30)))
+            if icr is not None:
+                im.alpha_composite(_con_alfa(icr, int(255 * u4)), (int(x - icr.width / 2), int(y - icr.height / 2)))
+            else:
+                _ojo_frenetico(im, x, y, 40, u4, dt)
+            d = ImageDraw.Draw(im)
+            for k, lin in enumerate(_partir(d, resultado[0], fi, 300)[:2]):
+                _texto(d, (x, y + 122 + k * 38), lin, fi, TINTA, "mm", 255 * u4, sombra=False)
+        ur = _eo((dt - mk[5]) / .5)
+        if ur > 0 and remate:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w / 2, M + h - 30), remate, fr, AMBAR, "mm", 255 * ur, sombra=True)
+            im.alpha_composite(_brillo(t2, 10, 1.5))
+        return _bgra(im, min(a0, (dur - dt) / .4))
+    return fn
+
+
+def _ramas_puas(p0, p1, n=7, semilla=3):
+    """Ramas de púas a lo largo del segmento p0→p1: [(t_base, ángulo, largo, [sub-ramas (u, áng, largo)])]."""
+    rnd = np.random.RandomState(semilla)
+    out = []
+    ang0 = math.atan2(p1[1] - p0[1], p1[0] - p0[0])
+    for k in range(n):
+        t = .14 + .76 * k / max(1, n - 1) + rnd.uniform(-.03, .03)
+        lado = 1 if k % 2 else -1
+        ang = ang0 + lado * rnd.uniform(.55, 1.15)
+        lar = rnd.uniform(120, 210)
+        subs = [(rnd.uniform(.35, .75), ang + lado * rnd.uniform(-.7, .7), lar * rnd.uniform(.3, .5)) for _ in range(2)]
+        out.append((t, ang, lar, subs))
+    return out
+
+
+def espadon_interior(icono=None, etapas=("Lo atraviesa", "Las púas se abren dentro", "Salen como ramas", "Y lo dejan vivo"),
+                     remate="", titulo="Espadón de Maldición", w=1500, h=760):
+    """Silueta de un hombre encorvado. Marca 0: el espadón (icono con la empuñadura arriba a la derecha y la punta abajo a la
+    izquierda, como el del juego) baja en diagonal y lo atraviesa. Marca 1: desde la hoja crecen púas doradas que se quedan
+    DENTRO de la silueta. Marca 2: las púas salen del cuerpo como ramas de un árbol, con las puntas en carmín. Marca 3: la
+    estaca le cruza la cabeza y abajo late un pulso (sigue vivo). Una etiqueta de `etapas` por marca; marca 4: `remate`."""
+    ftit, fe, fr = fuente("r", 38), fuente("i", 42), fuente("i", 46)
+    L = 600
+    ic = _icono(icono, L) if icono else None
+    D = math.sqrt(.5)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 7
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + 70, M + 46), titulo.upper(), ftit, PERGAMINO, "lm", a0, track=5)
+        cx, cy = M + w * .33, M + h * .55
+        # silueta encorvada: cabeza baja, espalda curva, brazo colgando
+        sil = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ds = ImageDraw.Draw(sil)
+        C = (36, 30, 25, 255)
+        ds.ellipse((cx - 175, cy - 175, cx + 150, cy + 215), fill=C)
+        ds.ellipse((cx - 205, cy - 260, cx - 85, cy - 145), fill=C)
+        ds.polygon([(cx - 150, cy - 160), (cx - 105, cy - 200), (cx - 60, cy - 150)], fill=C)
+        ds.polygon([(cx + 90, cy - 120), (cx + 200, cy + 40), (cx + 170, cy + 210), (cx + 120, cy + 215), (cx + 135, cy + 40)], fill=C)
+        ds.rectangle((cx - 190, cy + 170, cx + 175, cy + 235), fill=C)
+        sil.putalpha(Image.fromarray((np.array(sil.split()[3]) * (a0 / 255)).astype(np.uint8)))
+        cont = sil.filter(ImageFilter.GaussianBlur(10))
+        cont = Image.fromarray((np.array(cont) * np.array([1, .9, .7, .9])).astype(np.uint8))
+        im.alpha_composite(cont)
+        im.alpha_composite(sil)
+        d = ImageDraw.Draw(im)
+        # la hoja baja en diagonal (de arriba a la derecha hacia abajo a la izquierda)
+        u0 = _eo((dt - mk[0]) / .45)
+        cfin = (cx + 70, cy - 70)
+        if u0 > 0:
+            off = 330 * (1 - u0)
+            c = (cfin[0] + off, cfin[1] - off)
+            if ic is not None:
+                im.alpha_composite(_con_alfa(ic, int(a0)), (int(c[0] - ic.width / 2), int(c[1] - ic.height / 2)))
+            else:
+                d.line((c[0] + L * D / 2, c[1] - L * D / 2, c[0] - L * D / 2, c[1] + L * D / 2), fill=ORO + (int(a0),), width=12)
+            d = ImageDraw.Draw(im)
+            if 0 <= dt - mk[0] < .5:
+                fl = 1 - (dt - mk[0]) / .5
+                d.ellipse((cx - 60 - 120 * (1 - fl), cy - 60 - 120 * (1 - fl), cx + 60 + 120 * (1 - fl), cy + 60 + 120 * (1 - fl)),
+                          outline=ORO + (int(220 * fl),), width=5)
+        # púas: dentro (marca 1) y fuera (marca 2), a lo largo de la hoja
+        u1, u2 = _eo((dt - mk[1]) / 1.2), _eo((dt - mk[2]) / 1.0)
+        if u1 > 0:
+            a_ = (cx + 125, cy - 125)
+            b_ = (cx - 150, cy + 150)
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            for t, ang, lar, subs in _ramas_puas(a_, b_, n=8):
+                bx, by = a_[0] + (b_[0] - a_[0]) * t, a_[1] + (b_[1] - a_[1]) * t
+                Lr = lar * (.45 * u1 + .65 * u2)
+                ex, ey = bx + Lr * math.cos(ang), by + Lr * math.sin(ang)
+                k2 = max(0.0, (u2 - .4) / .6)
+                col = tuple(int(ORO[c] * (1 - k2) + ROJO[c] * k2) for c in range(3))
+                dc.line((bx, by, ex, ey), fill=ORO + (255,), width=6)
+                dc.polygon([(ex + 12 * math.cos(ang), ey + 12 * math.sin(ang)), (ex + 7 * math.cos(ang + 1.6), ey + 7 * math.sin(ang + 1.6)),
+                            (ex + 7 * math.cos(ang - 1.6), ey + 7 * math.sin(ang - 1.6))], fill=col + (255,))
+                for su, sa, sl in subs:
+                    if u2 <= 0:
+                        continue
+                    sx, sy = bx + Lr * su * math.cos(ang), by + Lr * su * math.sin(ang)
+                    sL = sl * u2
+                    dc.line((sx, sy, sx + sL * math.cos(sa), sy + sL * math.sin(sa)), fill=col + (255,), width=4)
+            capa.putalpha(Image.fromarray((np.array(capa.split()[3]) * (a0 / 255)).astype(np.uint8)))
+            if u2 < 1:      # dentro: solo donde está la silueta hasta la marca 2
+                ms = np.array(sil.split()[3]).astype(np.float32) / 255
+                al = np.array(capa.split()[3]).astype(np.float32)
+                capa.putalpha(Image.fromarray((al * (ms + (1 - ms) * u2)).clip(0, 255).astype(np.uint8)))
+            im.alpha_composite(_brillo(capa, 8, 1.2))
+            d = ImageDraw.Draw(im)
+        # estaca en la cabeza y pulso: sigue vivo
+        u3 = _eo((dt - mk[3]) / .5)
+        if u3 > 0:
+            hx, hy = cx - 145, cy - 205
+            d.line((hx + 120, hy - 120 * u3 + 0, hx - 70, hy + 70), fill=(120, 96, 62, int(255 * u3)), width=13)
+            d.line((hx + 120, hy - 120 * u3, hx - 70, hy + 70), fill=(176, 146, 96, int(200 * u3)), width=4)
+            x0, x1, yb = M + 110, M + w * .60, M + h - 52
+            pts = []
+            for k in range(170):
+                x = x0 + (x1 - x0) * k / 169
+                fase = ((k / 169) * 3 - dt * .9) % 1
+                y = yb - (56 * math.exp(-((fase - .5) / .025) ** 2) - 20 * math.exp(-((fase - .56) / .02) ** 2))
+                pts.append((x, y))
+            d.line(pts, fill=AMBAR + (int(220 * u3),), width=4)
+        # etapas a la derecha
+        orden = sorted(range(len(etapas)), key=lambda j: mk[j])
+        for fila, i in enumerate(orden):
+            et = etapas[i]
+            ui = _eo((dt - mk[i]) / .4)
+            if ui <= 0:
+                continue
+            sig = [mk[j] for j in orden[fila + 1:]]
+            act = not sig or dt < min(sig)
+            col = AMBAR if act else GRIS
+            yy = M + 200 + fila * 100
+            d.line((M + w * .64, yy, M + w * .64 + 36 * ui, yy), fill=col + (int(255 * ui),), width=4)
+            _texto(d, (M + w * .64 + 52, yy), et, fe, col if act else PERGAMINO, "lm", 255 * ui * (1 if act else .6))
+        ur = _eo((dt - mk[4]) / .5)
+        if ur > 0 and remate:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w * .80, M + h - 60), remate, fr, AMBAR, "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.5))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def linea_perdida(versiones=(("Español", ("Mientras las púas doradas se le clavaban,", "Midra recordaba la súplica de Nanaya:", "«Resiste».")),
+                             ("English", ("As the golden barbs inflicted eternal agony upon him,", "Midra held fast to Nanaya's entreaty:",
+                                          "\"Endure.\"", "The word was a curse.")),
+                             ("日本語", ("黄金の逆棘のもたらす、永遠の苦痛の中で", "ミドラーは、ナナヤの言葉に縋っていた", "耐えてください",
+                                        "それは、呪いの言葉であった"))),
+                  falta="No aparece", remate="Si jugaste en español, nunca la leíste", titulo="El mismo Recuerdo, tres idiomas",
+                  w=1640, h=640):
+    """Tres columnas con el MISMO texto del juego en tres idiomas (la 1.ª es la versión que juega el espectador). Marca 0: se
+    escriben las columnas. Marca 1: la ÚLTIMA línea de las demás columnas se enciende en dorado y, en la 1.ª, en su lugar
+    late un hueco punteado rojo. Marca 2: cae el sello `falta` sobre el hueco. Marca 3: `remate`. Textos = copia literal del
+    juego (cita verificada, nada parafraseado)."""
+    ftit, fcab, fr = fuente("r", 38), fuente("b", 36), fuente("i", 48)
+    fsel = fuente("b", 46)
+    fjp = None
+    for nombre in ("YuGothM.ttc", "msgothic.ttc", "meiryo.ttc", "YuGothR.ttc"):
+        try:
+            fjp = ImageFont.truetype(nombre, 30)
+            break
+        except OSError:
+            continue
+    flin = fuente("r", 32)
+    n = len(versiones)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 5
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 44), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, w * .3, alfa=a0)
+        colw = (w - 120) / n
+        u1 = _eo((dt - mk[1]) / .5)
+        hueco = None
+        for c, (idioma, lineas) in enumerate(versiones):
+            x0 = M + 60 + c * colw
+            uc = _eo((dt - mk[0] - c * .5) / .6)
+            if uc <= 0:
+                continue
+            caja = (x0 + 12, M + 110, x0 + colw - 12, M + h - 110)
+            d.rounded_rectangle(caja, 16, fill=(24, 20, 15, int(220 * uc)), outline=(ORO if c == 0 else ORO_OSC) + (int(220 * uc),),
+                                width=3 if c == 0 else 2)
+            cjk = fjp is not None and any(ord(ch) > 0x3000 for ch in "".join(lineas))
+            fc = ImageFont.truetype(fjp.path, 34) if cjk else fcab
+            _texto(d, ((caja[0] + caja[2]) / 2, M + 146), idioma, fc, ORO if c == 0 else PERGAMINO, "mm", 255 * uc)
+            f = fjp if cjk else flin
+            y = M + 196
+            total = max(len(v[1]) for v in versiones)
+            for i in range(total):
+                es_ultima = i == total - 1
+                if i < len(lineas):
+                    if cjk:      # sin espacios: se parte por caracteres
+                        subs, cur = [], ""
+                        for ch in lineas[i]:
+                            if d.textlength(cur + ch, font=f) > colw - 60 and cur:
+                                subs.append(cur)
+                                cur = ch
+                            else:
+                                cur += ch
+                        subs.append(cur)
+                    else:
+                        subs = _partir(d, lineas[i], f, colw - 60)
+                    for sub in subs[:3]:
+                        col = PERGAMINO
+                        if es_ultima and c > 0 and u1 > 0:
+                            col = tuple(int(PERGAMINO[k] * (1 - u1) + AMBAR[k] * u1) for k in range(3))
+                        if es_ultima and c > 0 and u1 > 0:
+                            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                            _texto(ImageDraw.Draw(t2), ((caja[0] + caja[2]) / 2, y), sub, f, col, "mm", 255 * uc, sombra=False)
+                            im.alpha_composite(_brillo(t2, 8, 1.2 * u1))
+                            d = ImageDraw.Draw(im)
+                        else:
+                            _texto(d, ((caja[0] + caja[2]) / 2, y), sub, f, col, "mm", 255 * uc)
+                        y += f.size + 12
+                    y += 10
+                elif es_ultima and c == 0:
+                    hueco = ((caja[0] + 40, y - 10, caja[2] - 40, y + 44))
+        if hueco and u1 > 0:
+            pul = .55 + .45 * math.sin(dt * 6)
+            x0h, y0h, x1h, y1h = hueco
+            for k in range(int((x1h - x0h) / 22)):
+                xx = x0h + k * 22
+                d.line((xx, y0h, xx + 12, y0h), fill=ROJO + (int(230 * u1 * pul),), width=3)
+                d.line((xx, y1h, xx + 12, y1h), fill=ROJO + (int(230 * u1 * pul),), width=3)
+            d.line((x0h, y0h, x0h, y1h), fill=ROJO + (int(230 * u1 * pul),), width=3)
+            d.line((x1h, y0h, x1h, y1h), fill=ROJO + (int(230 * u1 * pul),), width=3)
+            u2 = _eo((dt - mk[2]) / .3)
+            if u2 > 0:
+                _sello_txt(im, (x0h + x1h) / 2, (y0h + y1h) / 2 + 10, falta.upper(), fsel, ROJO, 240 * u2, giro=-7,
+                           escala=1 + .8 * (1 - u2))
+                d = ImageDraw.Draw(im)
+        ur = _eo((dt - mk[3]) / .5)
+        if ur > 0 and remate:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w / 2, M + h - 44), remate, fr, AMBAR, "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.5))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
     return fn

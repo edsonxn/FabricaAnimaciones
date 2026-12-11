@@ -361,3 +361,22 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
 - **A/B de miniatura de `wow_ajustes_macros` (aXOdk80YkMc, 4-dic ~15:10 CDMX, a 6 h: 2,2 mil vistas, CTR 6,6 %, 8 de 10 en el canal):** solo miniatura, 3 opciones:
   «ACTÍVALO YA» (ventana de macro + Polimorfia, la original) · «VIENEN APAGADOS» (troll in-game + ventana de Opciones real con X rojas) ·
   «ANTES / VES EL DOBLE» (cámara pegada vs. lejana). Leer el informe ~11-dic (junto con la vigilancia de 7 días) y apuntar aquí cuál gana.
+
+## FÓRMULA VIGENTE (9-dic-2026) — siguiente video tras `wow_oro_60`: guía ÚTIL del 20 al 50 + lo RARO
+- **Lo nuestro (métricas 90 d + Studio de hoy, 9-dic 22:25):** el tramo 20-50 aplasta al 60: FARMEOS 30-50 31 781 (×6,51) frente a ORO al 60 3,6 mil en ~10 h
+  (CTR 8,2 %, 11,8 mil impresiones: la miniatura jala, el TEMA no da impresiones; 79,8 % exploración, búsqueda 5,9 %), BANDAS 4 748 y errores al 60 8 442.
+  ORO 42 021 · RUTA 1-60 41 663 · experiencia 18 467 · secretos 1-30 14 216 · ajustes 10 392 · profesiones 9 970. Canal 28 d: CTR 6,8 %, 274,7 mil vistas.
+  «12 objetos más RAROS de Vanilla» retiene 77 % a los 30 s (de los mejores arranques del canal). Público: 25-44 años 81 %, ES 36 %, no suscritos 85 %.
+- **Fuera (ideas --actualizar 9-dic + búsquedas yt-dlp):** Kadrath (español, 70,6 mil) hace SERIE de objetos y le funciona siempre: «ÍTEMS MÁS RAROS de
+  WoW Forever» 231 mil (×2,74) · «Ítems SECRETOS con EFECTOS ABSURDOS» 187 mil · «6 ítems con EFECTOS que NUNCA VISTE» 169 mil · «Recompensas GRATIS» 104 mil.
+  Rares: Uncas «RARESPAWNS Are INSANE In WoW Forever» 89 mil (25-oct) · Germrot «I ONLY Loot Rare Mobs» 15 mil · mascotas raras de cazador 211-437 mil (04AM,
+  Gladius). Leveleo 20-40: RampageWoW 163 mil, JirenTheRet 136 mil. Pesca: VezyRPG «I Just Fish» 1,29 M (×12,2) y Vuxxy corto 1,2 M.
+- **Hechos a verificar en el guion (pistas, no datos):** en Forever los raros dan más botín y suman piezas de conjunto a su tabla (PC Games; Method sobre la
+  charla de itemización de BlizzCon); LFCarry cuenta 330 raros en 38 zonas. Cada raro y su botín, de Wowhead Forever es-MX («Lo suelta»).
+- **Cruce:** el usuario (9-dic) pidió objetos/mobs raros y guías del 20 al 50; los datos le dan la razón. Une lo que nos funciona (guía útil con contador,
+  tramo 30-50, formato RUTA) con lo que despega fuera (objetos raros en español = serie probada; raros de Forever con botín nuevo).
+- **Recomendado:** «20 MOBS RAROS del 20 al 50 que DEBES cazar en WoW Forever» — cuenta regresiva por zona en orden de nivel; cada raro con su mapa original
+  e ícono de spawn, ficha (nivel, élite o no, tiempo de reaparición si la fuente lo da), tooltip Wowhead de su mejor botín y si es de conjunto; n.º 1 = el que
+  suelta lo más valioso. Gancho Atlas: la zona que sube con el raro patrullando. Alternativas: «15 OBJETOS RAROS del 20 al 50 en WoW Forever» (pisa a Kadrath;
+  nuestro ángulo = equipo que sirve mientras subes) · «12 lugares de PESCA que dan ORO en WoW Forever» (señal enorme en inglés, nada en español).
+- **Evitar:** el 60 como gancho (dos seguidos flojos), «secretos» sueltos sin premio, tier lists, Classic/retail en clips.

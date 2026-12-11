@@ -251,17 +251,87 @@ def hoja(L, cx, cy, w, h, ang=0.0, rayada=False, a=255, margen=False, col=PAPEL)
     return X
 
 
+def _suave(pts, n=6):
+    """Curva cerrada Catmull-Rom por los puntos (para siluetas orgánicas: dedos, palma, manga)."""
+    out, k = [], len(pts)
+    for i in range(k):
+        p0, p1, p2, p3 = pts[i - 1], pts[i], pts[(i + 1) % k], pts[(i + 2) % k]
+        for j in range(n):
+            t = j / n
+            t2, t3 = t * t, t * t * t
+            out.append(tuple(.5 * ((2 * p1[c]) + (-p0[c] + p2[c]) * t + (2 * p0[c] - 5 * p1[c] + 4 * p2[c] - p3[c]) * t2
+                                   + (-p0[c] + 3 * p1[c] - 3 * p2[c] + p3[c]) * t3) for c in (0, 1)))
+    return out
+
+
+def _encoge(pts, k=.88, dx=-4, dy=-6):
+    """La silueta encogida hacia su centro y corrida arriba-izquierda: la luz del sombreado plano, siempre DENTRO del contorno."""
+    cx = sum(p[0] for p in pts) / len(pts)
+    cy = sum(p[1] for p in pts) / len(pts)
+    return [(cx + (x - cx) * k + dx, cy + (y - cy) * k + dy) for x, y in pts]
+
+
+def _osc(col, k=40):
+    return tuple(max(0, c - k) for c in col)
+
+
+def _dedo(X, x, y, w, h, sombra=PIEL_OSC, pliegue=True):
+    """Dedo doblado visto de frente: cápsula con banda de sombra abajo (sombreado plano), brillo y pliegue del nudillo."""
+    r = h / 2
+    X.rr(x, y, w, h, r, fill=sombra, borde=None)
+    X.rr(x + 2, y - h * .14, w - 8, h * .7, r * .7, fill=PIEL, borde=None)
+    X.rr(x, y, w, h, r, fill=None, borde=TINTA, bw=4)
+    X.line([(x - w * .18, y - h * .30), (x + w * .06, y - h * .30)], (255, 226, 196), 3)     # brillo
+    if pliegue:
+        X.line(arco_pts(x - w * .5 + r * 1.15, y, r * .55, 120, 240, 8), PIEL_OSC, 3)       # pliegue del nudillo
+
+
 def mano(L, x, y, esc=1.0, ang=0.0, a=255, manga=AZUL, cierra=0.0):
-    """Mano de caricatura (puño con pulgar arriba, manga) cuyo punto de agarre está en (x, y); el brazo sale hacia abajo-derecha
-    con ang=0."""
-    X = Xf(L, x, y, esc, ang, a)
-    X.rr(70, 92, 96, 120, 20, fill=manga)                                  # manga
-    X.rr(70, 36, 92, 30, 10, fill=tuple(max(0, c - 40) for c in manga))   # puño de la manga
-    X.rr(18, 4, 120, 96, 40, fill=PIEL)                                   # palma
-    for i in range(4):                                                    # nudillos
-        X.circ(-34 + i * 4, -30 + i * 22, 18, fill=PIEL)
-    X.rr(-6 - 10 * cierra, -46, 70, 32, 16, fill=PIEL)                     # pulgar
-    X.line([(34, -14), (52, -4)], PIEL_OSC, 3)
+    """Mano de caricatura con manga. Con ang=0 el brazo sale hacia abajo-derecha.
+    cierra < .5 → PUÑO que agarra: (x, y) es el hueco del puño (el objeto se dibuja ANTES y queda bajo los dedos).
+    cierra ≥ .5 → mano que SEÑALA/APRIETA: (x, y) es la yema del índice.
+    11-dic-2026: rehecha (la de utiles_escolares eran bloques y círculos, heredada del video viejo; el usuario la pidió bien
+    dibujada): silueta con curvas, dedos con sombreado plano, uña, nudillos, muñeca y manga con puño y pliegues."""
+    X = Xf(L, x, y, esc * .62, ang - 32, a)
+    mc = _osc(manga, 45)
+
+    def brazo(y0):
+        X.poly(_suave([(-34, y0), (78, y0), (92, y0 + 210), (-46, y0 + 210)], 4), fill=manga, borde=TINTA, w=4)
+        X.line([(-10, y0 + 70), (18, y0 + 150)], mc, 4)                               # pliegues de la tela
+        X.line([(52, y0 + 60), (60, y0 + 120)], mc, 4)
+        X.rr(22, y0 + 6, 132, 40, 14, fill=mc, borde=TINTA, bw=4)                       # puño de la manga
+
+    if cierra < .5:
+        X.poly(_suave([(-2, 40), (44, 40), (48, 112), (-6, 112)], 4), fill=PIEL_OSC, borde=TINTA, w=4)   # muñeca
+        brazo(100)
+        palma = [(-30, -58), (40, -66), (84, -40), (90, 20), (70, 62), (20, 78), (-26, 62)]
+        X.poly(_suave(palma), fill=PIEL_OSC, borde=None)
+        X.poly(_suave(_encoge(palma)), fill=PIEL, borde=None)
+        X.poly(_suave(palma), fill=None, borde=TINTA, w=4)
+        X.line(arco_pts(58, 30, 26, 200, 290, 8), PIEL_OSC, 3)                         # tendón del dorso
+        for i, (dy, w_, h_) in enumerate([(-38, 84, 32), (-8, 86, 32), (22, 80, 30), (50, 66, 26)]):
+            _dedo(X, -28 + i * 3, dy, w_, h_)
+        pul = [(74, -24), (66, -58), (26, -78), (-26, -80), (-50, -66), (-42, -52), (-8, -54), (30, -46), (48, -20)]
+        X.poly(_suave(pul), fill=PIEL, borde=TINTA, w=4)                                # pulgar sobre el índice
+        X.line([(40, -64), (62, -40)], PIEL_OSC, 3)
+        X.rr(-30, -68, 26, 16, 7, fill=(255, 226, 214), borde=TINTA, bw=3)              # uña
+    else:
+        X.poly(_suave([(10, 190), (60, 190), (64, 262), (6, 262)], 4), fill=PIEL_OSC, borde=TINTA, w=4)
+        brazo(250)
+        palma = [(-44, 100), (40, 98), (84, 136), (84, 204), (56, 232), (0, 238), (-40, 214)]
+        X.poly(_suave(palma), fill=PIEL_OSC, borde=None)
+        X.poly(_suave(_encoge(palma)), fill=PIEL, borde=None)
+        X.poly(_suave(palma), fill=None, borde=TINTA, w=4)
+        X.rr(-22, 62, 40, 128, 20, fill=PIEL_OSC, borde=None)                             # índice estirado, en el BORDE
+        X.rr(-26, 58, 28, 120, 14, fill=PIEL, borde=None)                                # de la mano (☝; centrado se
+        X.rr(-22, 62, 40, 128, 20, fill=None, borde=TINTA, bw=4)                          # leía como seña grosera)
+        X.rr(-22, 14, 24, 20, 9, fill=(255, 226, 214), borde=TINTA, bw=3)                 # uña
+        X.line(arco_pts(-22, 76, 12, 200, 340, 8), PIEL_OSC, 3)                          # pliegues del índice
+        X.line(arco_pts(-22, 104, 12, 200, 340, 8), PIEL_OSC, 3)
+        for i, (dy, w_, h_) in enumerate([(134, 92, 32), (164, 88, 30), (192, 72, 26)]):
+            _dedo(X, 14 + i * 2, dy, w_, h_)
+        pul = [(84, 150), (70, 116), (40, 112), (18, 128), (24, 142), (46, 140), (60, 170)]
+        X.poly(_suave(pul), fill=PIEL, borde=TINTA, w=4)                                # pulgar cruzado
     return X
 
 

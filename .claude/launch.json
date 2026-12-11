@@ -115,6 +115,29 @@
       ],
       "port": 8790,
       "url": "http://127.0.0.1:8790"
+    },
+    {
+      "name": "profeta-prueba",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "fab.py",
+        "asistente",
+        "--prueba",
+        "--sin-tele",
+        "--no-abrir"
+      ],
+      "port": 8796
+    },
+    {
+      "name": "profeta",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "fab.py",
+        "asistente",
+        "--sin-tele",
+        "--no-abrir"
+      ],
+      "port": 8796
     }
   ]
 }

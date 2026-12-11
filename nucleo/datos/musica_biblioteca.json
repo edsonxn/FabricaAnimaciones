@@ -404,7 +404,26 @@
     "dinamica": 0.79
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_monster",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 8,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_ferrero",
+     "tramo": 8,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "arana_techo__lyria_tramo3_con_silencio": {
@@ -717,6 +736,12 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-10-22"
+    },
+    {
+     "video": "jch_poda_arboles",
+     "tramo": 1,
+     "desde": 44.0,
+     "fecha": "2026-12-01"
     }
    ],
    "catalogado": "2026-10-21"
@@ -843,6 +868,18 @@
      "tramo": 2,
      "desde": 0.0,
      "fecha": "2026-10-30"
+    },
+    {
+     "video": "asteroides_tocados",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    },
+    {
+     "video": "asteroides_tocados",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
     }
    ],
    "catalogado": "2026-10-21"
@@ -2388,6 +2425,18 @@
      "tramo": 2,
      "desde": 0.0,
      "fecha": "2026-11-06"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
     }
    ],
    "catalogado": "2026-10-21"
@@ -2468,6 +2517,12 @@
      "tramo": 3,
      "desde": 0.0,
      "fecha": "2026-11-06"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
     }
    ],
    "catalogado": "2026-10-21"
@@ -2997,7 +3052,26 @@
     "dinamica": 0.75
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_takis",
+     "tramo": 7,
+     "desde": 48.0,
+     "fecha": "2026-11-19"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 8,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "cinco_bichos__lyria_tramo3": {
@@ -3269,7 +3343,14 @@
     "dinamica": 0.82
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "jch_topes_54",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-12-03"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "doce_animales__lyria_tramo2": {
@@ -3879,6 +3960,12 @@
      "tramo": 3,
      "desde": 0.0,
      "fecha": "2026-11-09"
+    },
+    {
+     "video": "mpm_takis",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-19"
     }
    ],
    "catalogado": "2026-10-21"
@@ -3941,7 +4028,14 @@
     "dinamica": 0.96
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "duo30_preguntas",
+     "tramo": 1,
+     "desde": 9.0,
+     "fecha": "2026-11-25"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "duo_promo_60__lyria_2": {
@@ -4008,6 +4102,12 @@
      "tramo": 4,
      "desde": 0.0,
      "fecha": "2026-11-07"
+    },
+    {
+     "video": "duo30_ritmo",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
     }
    ],
    "catalogado": "2026-10-21"
@@ -4069,7 +4169,14 @@
     "dinamica": 0.85
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "duo30_lienzo",
+     "tramo": 1,
+     "desde": 38.0,
+     "fecha": "2026-11-25"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "duo_promo__lyria_2": {
@@ -4165,6 +4272,12 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-11-12"
+    },
+    {
+     "video": "duo30_preguntas",
+     "tramo": 1,
+     "desde": 59.6,
+     "fecha": "2026-11-25"
     }
    ],
    "catalogado": "2026-10-21"
@@ -4256,7 +4369,14 @@
     "dinamica": 0.91
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "starship_sin_patas",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "er_miquella_atrocidades__lyria_tramo1": {
@@ -4446,6 +4566,24 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-11-09"
+    },
+    {
+     "video": "starship_sin_patas",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
+    },
+    {
+     "video": "asteroides_tocados",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
     }
    ],
    "catalogado": "2026-10-21"
@@ -5873,7 +6011,14 @@
     "dinamica": 0.75
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "asteroides_tocados",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "estres_cuerpo__lyria_tramo5": {
@@ -6445,7 +6590,20 @@
     "dinamica": 0.77
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "asteroides_tocados",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    },
+    {
+     "video": "asteroides_tocados",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "frio_extremo__lyria_tramo3": {
@@ -6959,7 +7117,14 @@
     "dinamica": 0.75
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_ferrero",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "frio_extremo__lyria_tramo8": {
@@ -7748,7 +7913,14 @@
     "dinamica": 0.87
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_nescafe",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "guia_ieez_50__lyria_tramo1": {
@@ -8782,7 +8954,14 @@
     "dinamica": 0.87
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_takis",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-19"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "guia_ieez_50__lyria_tramo4": {
@@ -11543,6 +11722,30 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-11-13"
+    },
+    {
+     "video": "jch_carrera_donde_verla",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
+    },
+    {
+     "video": "mpm_ferrero",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    },
+    {
+     "video": "duet_explica",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
     }
    ],
    "catalogado": "2026-10-21"
@@ -11684,7 +11887,20 @@
     "dinamica": 0.96
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "asteroides_tocados",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    },
+    {
+     "video": "asteroides_tocados",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "nervio_vago__lyria_tramo1": {
@@ -12665,7 +12881,14 @@
     "dinamica": 0.97
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_ferrero",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "primer_foton__lyria_2": {
@@ -12743,6 +12966,12 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-10-23"
+    },
+    {
+     "video": "mpm_ferrero",
+     "tramo": 9,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
     }
    ],
    "catalogado": "2026-10-21"
@@ -13074,7 +13303,14 @@
     "dinamica": 0.89
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_takis",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-19"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "satoshi_nakamoto__lyria_tramo1": {
@@ -13157,7 +13393,20 @@
     "dinamica": 0.55
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_monster",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "satoshi_nakamoto__lyria_tramo3": {
@@ -13244,7 +13493,14 @@
     "dinamica": 0.65
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_nescafe",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "secreto_ia__lyria_tramo3": {
@@ -13411,7 +13667,20 @@
     "dinamica": 0.68
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_cocacola",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "satoshi_nakamoto__lyria_tramo5": {
@@ -13597,7 +13866,20 @@
     "dinamica": 0.95
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_monster",
+     "tramo": 8,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 9,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "short_pendientes__lyria_tramo1": {
@@ -13867,6 +14149,12 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-10-22"
+    },
+    {
+     "video": "mpm_nescafe",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
     }
    ],
    "catalogado": "2026-10-21"
@@ -14388,7 +14676,20 @@
     "dinamica": 0.87
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_monster",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "sociedad_1200__lyria_tramo3": {
@@ -17556,7 +17857,14 @@
     "dinamica": 0.54
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_monster",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    }
+   ],
    "catalogado": "2026-10-21"
   },
   "wow_clases_ocultas__lyria_tramo1": {
@@ -23790,7 +24098,14 @@
     "dinamica": 0.83
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "tramo": 8,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    }
+   ],
    "catalogado": "2026-10-22",
    "copias": []
   },
@@ -24127,7 +24442,14 @@
     "dinamica": 0.53
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "historia_jalisco__lyria_tramo1": {
@@ -24320,6 +24642,18 @@
      "tramo": 2,
      "desde": 0.0,
      "fecha": "2026-11-10"
+    },
+    {
+     "video": "mpm_nescafe",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    },
+    {
+     "video": "mx_sin_efectivo",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
     }
    ],
    "catalogado": "2026-10-22"
@@ -24530,7 +24864,14 @@
     "dinamica": 0.68
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_ferrero",
+     "tramo": 8,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "arana_amarilla__lyria_tramo2": {
@@ -25513,7 +25854,20 @@
     "dinamica": 0.72
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_takis",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-19"
+    },
+    {
+     "video": "historia_aztecas",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "historia_aguascalientes__lyria_tramo4": {
@@ -25592,7 +25946,20 @@
     "dinamica": 0.73
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    },
+    {
+     "video": "mpm_nescafe",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "historia_aguascalientes__lyria_tramo1": {
@@ -25695,7 +26062,14 @@
     "dinamica": 0.6
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "historia_aguascalientes__lyria_tramo6": {
@@ -25783,7 +26157,14 @@
     "dinamica": 0.5
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "historia_aguascalientes__lyria_tramo2": {
@@ -25888,7 +26269,14 @@
     "dinamica": 0.8
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "historia_aguascalientes__antes_lyria_tramo3": {
@@ -25967,7 +26355,14 @@
     "dinamica": 0.63
    },
    "variante": true,
-   "usos": [],
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-23"
+    }
+   ],
    "catalogado": "2026-10-22"
   },
   "arana_escusado_short__lyria_tramo1": {
@@ -28076,6 +28471,12 @@
      "tramo": 2,
      "desde": 0.0,
      "fecha": "2026-11-05"
+    },
+    {
+     "video": "mpm_ferrero",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
     }
    ],
    "catalogado": "2026-10-22"
@@ -28790,7 +29191,14 @@
     "dinamica": 0.72
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_ferrero",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-10-23"
   },
   "duelo_cuerpo__lyria_tramo3": {
@@ -29655,6 +30063,7 @@
    "usos": [],
    "catalogado": "2026-10-23",
    "copias": [
+    "C:\\FabricaAnimaciones\\videos\\chicle_dentro\\audio\\lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\chicle_dentro\\audio\\lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\chicle_dentro\\audio\\lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\chicle_dentro\\audio\\lyria_tramo2.mp3",
@@ -31477,7 +31886,14 @@
     "dinamica": 0.83
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "informe_fabrica",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-12-03"
+    }
+   ],
    "catalogado": "2026-10-23"
   },
   "sopa_instantanea__lyria_tramo5": {
@@ -31657,6 +32073,30 @@
      "tramo": 8,
      "desde": 0.0,
      "fecha": "2026-10-31"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "tl_pres",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
+    },
+    {
+     "video": "tl_pres",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
     }
    ],
    "catalogado": "2026-10-27"
@@ -31752,6 +32192,18 @@
      "tramo": 7,
      "desde": 0.0,
      "fecha": "2026-10-31"
+    },
+    {
+     "video": "lol_final_analisis",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
     }
    ],
    "catalogado": "2026-10-27"
@@ -31836,7 +32288,14 @@
     "dinamica": 0.8
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "lol_final_analisis",
+     "tramo": 9,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-10-27"
   },
   "lol_worlds_2026__lyria_tramo4": {
@@ -31930,6 +32389,24 @@
      "tramo": 4,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "starship_vuelo15",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
     }
    ],
    "catalogado": "2026-10-27"
@@ -32029,6 +32506,12 @@
      "tramo": 9,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
     }
    ],
    "catalogado": "2026-10-27"
@@ -32129,6 +32612,30 @@
      "tramo": 3,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "tl_josedeodo",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
+    },
+    {
+     "video": "lol_chovy_solo",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
     }
    ],
    "catalogado": "2026-10-27"
@@ -32349,6 +32856,18 @@
      "tramo": 10,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "starship_vuelo15",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "tl_josedeodo",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
     }
    ],
    "catalogado": "2026-10-27"
@@ -32423,6 +32942,12 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-10-30"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
     }
    ],
    "catalogado": "2026-10-27"
@@ -32497,7 +33022,20 @@
     "dinamica": 0.47
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "lol_final_analisis",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "mpm_takis",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-19"
+    }
+   ],
    "catalogado": "2026-10-27"
   },
   "lol_worlds_2026__lyria_tramo7": {
@@ -32590,6 +33128,12 @@
      "tramo": 5,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "starship_vuelo15",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
     }
    ],
    "catalogado": "2026-10-27"
@@ -34937,6 +35481,36 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-11-10"
+    },
+    {
+     "video": "starship_vuelo15",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "tl_josedeodo",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
+    },
+    {
+     "video": "lol_chovy_solo",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
     }
    ],
    "catalogado": "2026-10-28"
@@ -35089,7 +35663,14 @@
     "dinamica": 0.79
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "lol_final_analisis",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-10-28"
   },
   "ig_lyon_worlds__lyria_tramo5": {
@@ -35170,6 +35751,12 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-10-31"
+    },
+    {
+     "video": "starship_vuelo15",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
     }
    ],
    "catalogado": "2026-10-28"
@@ -35427,6 +36014,18 @@
      "tramo": 15,
      "desde": 0.0,
      "fecha": "2026-10-31"
+    },
+    {
+     "video": "jch_carrera_donde_verla",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "lol_chovy_solo",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
     }
    ],
    "catalogado": "2026-10-28"
@@ -35519,6 +36118,30 @@
      "tramo": 8,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "starship_vuelo15",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "tl_josedeodo",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
     }
    ],
    "catalogado": "2026-10-28"
@@ -35609,6 +36232,12 @@
      "tramo": 11,
      "desde": 0.0,
      "fecha": "2026-10-31"
+    },
+    {
+     "video": "lol_final_analisis",
+     "tramo": 8,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
     }
    ],
    "catalogado": "2026-10-28"
@@ -35780,6 +36409,12 @@
      "tramo": 2,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "mpm_cocacola",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-24"
     }
    ],
    "catalogado": "2026-10-28"
@@ -35855,7 +36490,14 @@
     "dinamica": 0.43
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "lol_final_analisis",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-10-28"
   },
   "cfo_kc_worlds__lyria_tramo8": {
@@ -36179,6 +36821,7 @@
    "catalogado": "2026-10-28",
    "copias": [
     "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo9.mp3",
+    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo9.mp3",
     "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo9.mp3"
    ]
   },
@@ -36275,7 +36918,9 @@
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo4.mp3",
     "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo3.mp3",
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo4.mp3",
-    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo3.mp3"
+    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo3.mp3",
+    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo3.mp3",
+    "C:\\FabricaAnimaciones\\videos\\t1_blg_caida\\audio\\lyria_tramo2.mp3"
    ]
   },
   "t1_koi_worlds__lyria_tramo3": {
@@ -36352,7 +36997,20 @@
     "dinamica": 0.68
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "starship_sin_patas",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    },
+    {
+     "video": "lol_final_analisis",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-10-28",
    "copias": [
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo5.mp3",
@@ -36371,7 +37029,10 @@
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo5.mp3",
     "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo4.mp3",
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo5.mp3",
-    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo4.mp3"
+    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo4.mp3",
+    "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo5.mp3",
+    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo4.mp3",
+    "C:\\FabricaAnimaciones\\videos\\t1_blg_caida\\audio\\lyria_tramo7.mp3"
    ]
   },
   "t1_koi_worlds__lyria_tramo6": {
@@ -36450,6 +37111,7 @@
    "usos": [],
    "catalogado": "2026-10-28",
    "copias": [
+    "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\_antes_lyria_tramo7.mp3",
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\_antes_lyria_tramo7.mp3",
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\_antes_lyria_tramo7.mp3",
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\_antes_lyria_tramo7.mp3",
@@ -36552,6 +37214,12 @@
      "tramo": 6,
      "desde": 0.0,
      "fecha": "2026-11-11"
+    },
+    {
+     "video": "starship_sin_patas",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
     }
    ],
    "catalogado": "2026-10-28",
@@ -36583,7 +37251,8 @@
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo7.mp3",
     "C:\\FabricaAnimaciones\\videos\\robotaller_mes1\\audio\\_antes_lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo7.mp3",
-    "C:\\FabricaAnimaciones\\videos\\robotaller_mes1\\audio\\_antes_lyria_tramo2.mp3"
+    "C:\\FabricaAnimaciones\\videos\\robotaller_mes1\\audio\\_antes_lyria_tramo2.mp3",
+    "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo7.mp3"
    ]
   },
   "t1_koi_worlds__lyria_tramo7": {
@@ -36689,6 +37358,8 @@
     "C:\\FabricaAnimaciones\\videos\\lol_semana2\\audio\\lyria_tramo13.mp3",
     "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo6.mp3",
     "C:\\FabricaAnimaciones\\videos\\lol_semana2\\audio\\lyria_tramo13.mp3",
+    "C:\\FabricaAnimaciones\\videos\\lol_semana2\\audio\\lyria_tramo13.mp3",
+    "C:\\FabricaAnimaciones\\videos\\cfo_kc_jugadas\\audio\\lyria_tramo6.mp3",
     "C:\\FabricaAnimaciones\\videos\\lol_semana2\\audio\\lyria_tramo13.mp3"
    ]
   },
@@ -37536,7 +38207,9 @@
    "catalogado": "2026-10-30",
    "copias": [
     "C:\\FabricaAnimaciones\\videos\\jch_carrera_moyahua\\audio\\_antes_lyria_tramo1.mp3",
-    "C:\\FabricaAnimaciones\\videos\\jch_carrera_moyahua\\audio\\_antes_lyria_tramo1.mp3"
+    "C:\\FabricaAnimaciones\\videos\\jch_carrera_moyahua\\audio\\_antes_lyria_tramo1.mp3",
+    "C:\\FabricaAnimaciones\\videos\\jch_carrera_moyahua\\audio\\_antes_lyria_tramo1.mp3",
+    "C:\\FabricaAnimaciones\\videos\\starship_vuelo15\\audio\\lyria_tramo2.mp3"
    ]
   },
   "cfo_kc_jugadas__lyria_tramo3": {
@@ -37613,7 +38286,10 @@
    },
    "variante": false,
    "usos": [],
-   "catalogado": "2026-10-30"
+   "catalogado": "2026-10-30",
+   "copias": [
+    "C:\\FabricaAnimaciones\\videos\\t1_blg_caida\\audio\\lyria_tramo3.mp3"
+   ]
   },
   "cfo_kc_jugadas__lyria_tramo2": {
    "id": "cfo_kc_jugadas__lyria_tramo2",
@@ -37692,6 +38368,12 @@
      "tramo": 2,
      "desde": 0.0,
      "fecha": "2026-10-31"
+    },
+    {
+     "video": "tl_josedeodo",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
     }
    ],
    "catalogado": "2026-10-30"
@@ -37768,7 +38450,11 @@
    },
    "variante": false,
    "usos": [],
-   "catalogado": "2026-10-30"
+   "catalogado": "2026-10-30",
+   "copias": [
+    "C:\\FabricaAnimaciones\\videos\\starship_vuelo15\\audio\\lyria_tramo3.mp3",
+    "C:\\FabricaAnimaciones\\videos\\t1_blg_caida\\audio\\lyria_tramo6.mp3"
+   ]
   },
   "cfo_kc_jugadas__antes_lyria_tramo8": {
    "id": "cfo_kc_jugadas__antes_lyria_tramo8",
@@ -37993,7 +38679,20 @@
     "dinamica": 0.81
    },
    "variante": true,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_monster",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    }
+   ],
    "catalogado": "2026-10-30"
   },
   "cfo_kc_jugadas__lyria_tramo8": {
@@ -38137,7 +38836,20 @@
     "dinamica": 0.6
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_monster",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    }
+   ],
    "catalogado": "2026-10-30"
   },
   "robotaller_mes1__lyria_tramo2": {
@@ -38341,6 +39053,12 @@
      "tramo": 1,
      "desde": 0.0,
      "fecha": "2026-11-10"
+    },
+    {
+     "video": "lol_final_analisis",
+     "tramo": 10,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
     }
    ],
    "catalogado": "2026-11-01"
@@ -38655,7 +39373,10 @@
    },
    "variante": false,
    "usos": [],
-   "catalogado": "2026-11-01"
+   "catalogado": "2026-11-01",
+   "copias": [
+    "C:\\FabricaAnimaciones\\videos\\jch_carrera_donde_verla\\audio\\lyria_tramo2.mp3"
+   ]
   },
   "lol_semana2__lyria_tramo12": {
    "id": "lol_semana2__lyria_tramo12",
@@ -38805,7 +39526,14 @@
     "dinamica": 0.65
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "lol_final_analisis",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-11-01"
   },
   "lol_semana2__lyria_tramo3": {
@@ -38880,7 +39608,14 @@
     "dinamica": 0.24
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "starship_sin_patas",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-11-01"
   },
   "lol_semana2__lyria_tramo4": {
@@ -38955,7 +39690,20 @@
     "dinamica": 0.65
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "t1_blg_caida",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    },
+    {
+     "video": "t1_blg_caida",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-17"
+    }
+   ],
    "catalogado": "2026-11-01"
   },
   "lol_semana2__lyria_tramo5": {
@@ -39101,7 +39849,14 @@
     "dinamica": 0.38
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "lol_final_analisis",
+     "tramo": 7,
+     "desde": 0.0,
+     "fecha": "2026-11-14"
+    }
+   ],
    "catalogado": "2026-11-01"
   },
   "lol_semana2__lyria_tramo7": {
@@ -39347,6 +40102,7 @@
    "usos": [],
    "catalogado": "2026-11-01",
    "copias": [
+    "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\lol_final_previa\\audio\\lyria_tramo2.mp3"
    ]
@@ -40205,7 +40961,14 @@
     "dinamica": 0.73
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_ferrero",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-11-04"
   },
   "sopa_short__lyria_tramo1": {
@@ -41767,6 +42530,18 @@
      "tramo": 4,
      "desde": 0.0,
      "fecha": "2026-11-07"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
+    },
+    {
+     "video": "mpm_monster",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-29"
     }
    ],
    "catalogado": "2026-11-04"
@@ -42415,6 +43190,7 @@
    ],
    "catalogado": "2026-11-05",
    "copias": [
+    "C:\\FabricaAnimaciones\\videos\\amaya_mate\\audio\\lyria_tramo1.mp3",
     "C:\\FabricaAnimaciones\\videos\\amaya_mate\\audio\\lyria_tramo1.mp3"
    ]
   },
@@ -44284,7 +45060,14 @@
     "dinamica": 0.72
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_nescafe",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    }
+   ],
    "catalogado": "2026-11-11"
   },
   "amaya_independencia__lyria_tramo3": {
@@ -44433,6 +45216,7 @@
    "usos": [],
    "catalogado": "2026-11-11",
    "copias": [
+    "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo4.mp3",
     "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo4.mp3",
     "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo4.mp3"
    ]
@@ -44633,6 +45417,7 @@
    "usos": [],
    "catalogado": "2026-11-11",
    "copias": [
+    "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo5.mp3",
     "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo5.mp3"
    ]
   },
@@ -44823,6 +45608,7 @@
    "usos": [],
    "catalogado": "2026-11-11",
    "copias": [
+    "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo2.mp3",
     "C:\\FabricaAnimaciones\\videos\\amaya_navidad\\audio\\lyria_tramo2.mp3"
    ]
@@ -45214,7 +46000,14 @@
     "dinamica": 0.38
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_ferrero",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-11-11"
   },
   "amaya_navidad__lyria_tramo1": {
@@ -45796,7 +46589,14 @@
     "dinamica": 0.65
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "lol_chovy_solo",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    }
+   ],
    "catalogado": "2026-11-11"
   },
   "lol_final_previa__lyria_tramo5": {
@@ -46161,7 +46961,14 @@
     "dinamica": 0.61
    },
    "variante": false,
-   "usos": [],
+   "usos": [
+    {
+     "video": "mpm_ferrero",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
    "catalogado": "2026-11-11"
   },
   "sextob_ciencias__lyria_tramo3": {
@@ -47907,7 +48714,3679 @@
    "variante": false,
    "usos": [],
    "catalogado": "2026-11-11"
+  },
+  "cohete_crs30__lyria_tramo1": {
+   "id": "cohete_crs30__lyria_tramo1",
+   "video": "cohete_crs30",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\cohete_crs30\\audio\\lyria_tramo1.mp3",
+   "archivo": "cohete_crs30__lyria_tramo1.mp3",
+   "md5": "730bd38474f5c215fba72ca2f6fd2a6a",
+   "canal": "",
+   "estilo_video": "documental",
+   "titulo_video": "Cómo vuela un Falcon 9: la misión CRS-30 etapa por etapa",
+   "tramo": 1,
+   "escenas": [
+    "gancho",
+    "despegue",
+    "maxq",
+    "meco",
+    "divide",
+    "regreso",
+    "aterrizaje",
+    "orbita",
+    "cierre"
+   ],
+   "estilo": "Cinematic space-launch underscore: deep pulsing analog synth bass, ticking countdown clock percussion, wide airy pads, minimal and precise like a rocket launch webcast, 100 BPM, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: mods_ia_fusion__lyria_1 (desde 0.0 s) — reutilizada el 2026-11-13\n\nModern dark electronic explainer underscore: punchy synthwave and glitch-hop, tight drums, pulsing bass arpeggios, digital textures, energetic and addictive, 120 BPM, instrumental only, no vocals.\ngancho: starts immediately with a punchy beat and a catchy synth stab, high energy hook\npuente: steady driving groove, curious and technical, arpeggios like data flowing, light percussion\nlimite: the beat drops out, dark tense bass hit and a rising sweep\nreescribir: the beat returns harder, glitchy and mechanical, building in layers\nverdad: half-time, more serious and thoughtful, sparse drums, warm pad\ncierre: big uplifting final build, full drums and bright synths, then a clean ending",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "acción",
+     "curioso",
+     "cálido",
+     "esperanza",
+     "oscuro",
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 71.75,
+    "rms_db": -15.5,
+    "tempo": 117.5,
+    "brillo_hz": 2167,
+    "energia": [
+     0.83,
+     0.92,
+     0.84,
+     0.92,
+     0.93,
+     0.99,
+     0.94,
+     0.98,
+     0.33,
+     0.2,
+     1.0,
+     0.97
+    ],
+    "huecos": [],
+    "dinamica": 0.8
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "mpm_takis",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-19"
+    },
+    {
+     "video": "asteroides_tocados",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-12-10"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "jch_gorditas__antes_lyria_tramo1": {
+   "id": "jch_gorditas__antes_lyria_tramo1",
+   "video": "jch_gorditas",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\jch_gorditas\\audio\\_antes_lyria_tramo1.mp3",
+   "archivo": "jch_gorditas__antes_lyria_tramo1.mp3",
+   "md5": "490ecf882268572e2413a80f526f4313",
+   "canal": "ninguno",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Viniste por la carrera… vas a volver por las gorditas",
+   "tramo": 1,
+   "escenas": [
+    "gancho",
+    "donde",
+    "gorditas",
+    "broma"
+   ],
+   "estilo": "Warm festive Mexican small-town underscore for a food and travel commercial: bright nylon guitars, light percussion, a touch of brass, inviting and joyful, instrumental only, no vocals, steady under narration.",
+   "prompt": "BIBLIOTECA: duo_promo__lyria_2 (desde 0.0 s) — reutilizada el 2026-11-12\n\nWarm modern feel-good pop for a couples app commercial: bright plucked guitar and ukulele, soft hand claps and finger snaps, warm synth pads, playful marimba and glockenspiel accents, romantic and cheerful, 105 BPM, instrumental only, no vocals.\ngancho: sparse and a little wistful, a lonely plucked guitar and a soft clock-like tick, waiting\napp: the beat kicks in with claps and a bright catchy hook, happy discovery\nbarra: building energy with a rising arpeggio, ends on a celebratory hit\ndetalle: tender and sweet, softer drums, warm pad and glockenspiel\najusta: light playful groove, curious and bouncy\ncierre: full joyful chorus, big warm ending and a clean final note",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [
+     "campanas",
+     "guitarra",
+     "marimba",
+     "metales",
+     "percusión",
+     "sintetizador",
+     "ukulele"
+    ],
+    "animo": [
+     "curioso",
+     "cálido",
+     "fiesta",
+     "juguetón",
+     "tierno",
+     "triste"
+    ],
+    "genero": [
+     "cinematográfico",
+     "folk mexicano"
+    ]
+   },
+   "medidas": {
+    "dur": 153.0,
+    "rms_db": -15.3,
+    "tempo": 103.4,
+    "brillo_hz": 1860,
+    "energia": [
+     0.22,
+     0.6,
+     0.94,
+     0.66,
+     0.69,
+     0.95,
+     1.0,
+     0.2,
+     0.46,
+     0.9,
+     0.82,
+     0.48
+    ],
+    "huecos": [],
+    "dinamica": 0.8
+   },
+   "variante": true,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "jch_gorditas__antes_lyria_tramo2": {
+   "id": "jch_gorditas__antes_lyria_tramo2",
+   "video": "jch_gorditas",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\jch_gorditas\\audio\\_antes_lyria_tramo2.mp3",
+   "archivo": "jch_gorditas__antes_lyria_tramo2.mp3",
+   "md5": "d87ec573cbc4d14bc2a3836d83a324ef",
+   "canal": "ninguno",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Viniste por la carrera… vas a volver por las gorditas",
+   "tramo": 2,
+   "escenas": [
+    "mas",
+    "caminar",
+    "consejos",
+    "local",
+    "cierre"
+   ],
+   "estilo": "Warm festive Mexican small-town underscore for a food and travel commercial: bright nylon guitars, light percussion, a touch of brass, inviting and joyful, instrumental only, no vocals, steady under narration.",
+   "prompt": "BIBLIOTECA: lego_carpintero__lyria_tramo5 (desde 0.0 s) — reutilizada el 2026-11-12\n\nWarm, handmade documentary score for a stop-motion story about a village carpenter who loses everything and invents a toy: wooden percussion, marimba, felt piano, pizzicato strings, a little accordion and celesta, clarinet and upright bass. Nordic, playful and human, never epic, never cliché. Total length: exactly 1:42 (102 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Begin very softly. End with a natural slow fade-out to silence.\n\n[0:00 - 0:45] Section 1: Intensity 6/10. Wide and joyful: a full playful orchestra-lite groove, colorful and proud.\n[0:45 - 1:17] Section 2: Intensity 6/10. Warm and sunny: flowing guitar and marimba, a festive everyday feeling.\n[1:17 - 1:42] Section 3: Intensity 4/10. Return to the opening piano figure, now warm and resolved, a small smile, then a calm ending.",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 45,
+     "intensidad": 6,
+     "desc": "Wide and joyful: a full playful orchestra-lite groove, colorful and proud."
+    },
+    {
+     "t0": 45,
+     "t1": 77,
+     "intensidad": 6,
+     "desc": "Warm and sunny: flowing guitar and marimba, a festive everyday feeling."
+    },
+    {
+     "t0": 77,
+     "t1": 102,
+     "intensidad": 4,
+     "desc": "Return to the opening piano figure, now warm and resolved, a small smile, then a calm ending."
+    }
+   ],
+   "intensidad": [
+    6,
+    6,
+    4
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "acordeón",
+     "campanas",
+     "contrabajo",
+     "cuerdas",
+     "guitarra",
+     "laúd",
+     "marimba",
+     "metales",
+     "percusión",
+     "piano",
+     "pizzicato"
+    ],
+    "animo": [
+     "calma",
+     "cálido",
+     "fiesta",
+     "juguetón"
+    ],
+    "genero": [
+     "cinematográfico",
+     "documental",
+     "fantasía medieval",
+     "folk mexicano"
+    ]
+   },
+   "medidas": {
+    "dur": 97.31,
+    "rms_db": -15.0,
+    "tempo": 117.5,
+    "brillo_hz": 849,
+    "energia": [
+     0.91,
+     0.99,
+     0.82,
+     0.84,
+     0.92,
+     0.97,
+     0.92,
+     0.92,
+     1.0,
+     0.95,
+     0.25,
+     0.09
+    ],
+    "huecos": [],
+    "dinamica": 0.91
+   },
+   "variante": true,
+   "usos": [],
+   "catalogado": "2026-11-18",
+   "copias": [
+    "C:\\FabricaAnimaciones\\videos\\jch_gorditas\\audio\\lyria_tramo2.mp3"
+   ]
+  },
+  "lol_final_analisis__lyria_tramo1": {
+   "id": "lol_final_analisis__lyria_tramo1",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo1.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo1.mp3",
+   "md5": "e1867dbf745c8c472b489ab89bc5cdd9",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 1,
+   "escenas": [
+    "gancho"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_worlds_2026__lyria_tramo10 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:45 (106 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Forward-looking anticipation, warm reflective pads, final big hit and ring out.\n\n[0:00 - 0:54] Section 1: Intensity 5/10. forward-looking anticipation, rising\n[0:54 - 1:27] Section 2: Intensity 4/10. reflective, warm synth pads\n[1:27 - 1:45] Section 3: Intensity 5/10. final big hit and ring out",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 54,
+     "intensidad": 5,
+     "desc": "forward-looking anticipation, rising"
+    },
+    {
+     "t0": 54,
+     "t1": 87,
+     "intensidad": 4,
+     "desc": "reflective, warm synth pads"
+    },
+    {
+     "t0": 87,
+     "t1": 105,
+     "intensidad": 5,
+     "desc": "final big hit and ring out"
+    }
+   ],
+   "intensidad": [
+    5,
+    4,
+    5
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "cálido",
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 51.0,
+    "rms_db": -14.7,
+    "tempo": 117.5,
+    "brillo_hz": 1606,
+    "energia": [
+     0.96,
+     0.93,
+     0.96,
+     0.92,
+     1.0,
+     0.94,
+     0.98,
+     0.92,
+     0.95,
+     0.93,
+     0.91,
+     0.64
+    ],
+    "huecos": [],
+    "dinamica": 0.36
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo10": {
+   "id": "lol_final_analisis__lyria_tramo10",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo10.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo10.mp3",
+   "md5": "269db5297ef51f08f2f8b30102d59af0",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 10,
+   "escenas": [
+    "mvp",
+    "pronosticos",
+    "cierre"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_semana2__lyria_tramo10 (desde 0.0 s) — reutilizada el 2026-11-14\n\nBIBLIOTECA: ig_lyon_worlds__lyria_tramo1 (desde 0.0 s) — reutilizada el 2026-10-31\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:22 (83 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Begin with an impact hit, driving pulse, then settle under the explanation.\n\n[0:00 - 0:45] Section 1: Intensity 7/10. cold open, dramatic hit then driving pulse, rivalry tension\n[0:45 - 1:22] Section 2: Intensity 4/10. steady informative groove, light arpeggios, stakes rising",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 45,
+     "intensidad": 7,
+     "desc": "cold open, dramatic hit then driving pulse, rivalry tension"
+    },
+    {
+     "t0": 45,
+     "t1": 82,
+     "intensidad": 4,
+     "desc": "steady informative groove, light arpeggios, stakes rising"
+    }
+   ],
+   "intensidad": [
+    7,
+    4
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "acción",
+     "frío",
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 58.09,
+    "rms_db": -14.9,
+    "tempo": 80.7,
+    "brillo_hz": 1830,
+    "energia": [
+     0.15,
+     0.27,
+     0.44,
+     0.79,
+     0.95,
+     0.92,
+     0.85,
+     1.0,
+     0.97,
+     0.85,
+     0.98,
+     0.71
+    ],
+    "huecos": [],
+    "dinamica": 0.85
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "lol_chovy_solo",
+     "tramo": 6,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo2": {
+   "id": "lol_final_analisis__lyria_tramo2",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo2.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo2.mp3",
+   "md5": "b5a374c6670c09a57c5b3d40e00d2b36",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 2,
+   "escenas": [
+    "coms_gracias",
+    "coms_criticas",
+    "final"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_semana2__lyria_tramo2 (desde 0.0 s) — reutilizada el 2026-11-14\n\nBIBLIOTECA: cfo_kc_jugadas__lyria_tramo2 (desde 0.0 s) — reutilizada el 2026-10-31\n\nBIBLIOTECA: lol_worlds_2026__lyria_tramo3 (desde 0.0 s) — reutilizada el 2026-10-29\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:21 (142 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Quiet minimal pulse for analysis, a big hit around the middle, then a lighter recap groove.\n\n[0:00 - 1:51] Section 1: Intensity 6/10. analysis bed: minimal pulse, ticking hi-hats, suspense, big hit near the end\n[1:51 - 2:21] Section 2: Intensity 5/10. upbeat recap groove",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 111,
+     "intensidad": 6,
+     "desc": "analysis bed: minimal pulse, ticking hi-hats, suspense, big hit near the end"
+    },
+    {
+     "t0": 111,
+     "t1": 141,
+     "intensidad": 5,
+     "desc": "upbeat recap groove"
+    }
+   ],
+   "intensidad": [
+    6,
+    5
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica",
+     "thriller"
+    ]
+   },
+   "medidas": {
+    "dur": 90.27,
+    "rms_db": -14.0,
+    "tempo": 117.5,
+    "brillo_hz": 1996,
+    "energia": [
+     0.44,
+     0.57,
+     0.81,
+     1.0,
+     0.67,
+     0.98,
+     0.96,
+     0.98,
+     0.64,
+     1.0,
+     0.94,
+     0.84
+    ],
+    "huecos": [],
+    "dinamica": 0.56
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo4": {
+   "id": "lol_final_analisis__lyria_tramo4",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo4.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo4.mp3",
+   "md5": "9ac6c8d7af9870fa2002605c291314fa",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 4,
+   "escenas": [
+    "g1_j2",
+    "g1_fin"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: ig_lyon_worlds__lyria_tramo2 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:42 (103 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Nostalgic triumphant brass, then a determined comeback groove.\n\n[0:00 - 0:56] Section 1: Intensity 5/10. nostalgic triumphant synth brass, championship memory\n[0:56 - 1:42] Section 2: Intensity 5/10. determined comeback groove",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 56,
+     "intensidad": 5,
+     "desc": "nostalgic triumphant synth brass, championship memory"
+    },
+    {
+     "t0": 56,
+     "t1": 102,
+     "intensidad": 5,
+     "desc": "determined comeback groove"
+    }
+   ],
+   "intensidad": [
+    5,
+    5
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "metales",
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "nostálgico",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 72.82,
+    "rms_db": -14.7,
+    "tempo": 117.5,
+    "brillo_hz": 2566,
+    "energia": [
+     0.76,
+     0.79,
+     0.77,
+     1.0,
+     0.98,
+     0.89,
+     0.91,
+     0.74,
+     0.54,
+     0.65,
+     0.92,
+     0.78
+    ],
+    "huecos": [],
+    "dinamica": 0.46
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo3": {
+   "id": "lol_final_analisis__lyria_tramo3",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo3.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo3.mp3",
+   "md5": "812984eb17a0ecf402cc037eaf91c781",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 3,
+   "escenas": [
+    "g1_draft",
+    "g1_ctx",
+    "g1_j1"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: cfo_kc_worlds__lyria_tramo5 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:53 (113 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Stadium chant energy on synths with big drums, then a rising underdog anthem.\n\n[0:00 - 0:50] Section 1: Intensity 7/10. French stadium chant energy on synths, big drums, fan-wall hype\n[0:50 - 1:53] Section 2: Intensity 6/10. rising underdog anthem",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 50,
+     "intensidad": 7,
+     "desc": "French stadium chant energy on synths, big drums, fan-wall hype"
+    },
+    {
+     "t0": 50,
+     "t1": 113,
+     "intensidad": 6,
+     "desc": "rising underdog anthem"
+    }
+   ],
+   "intensidad": [
+    7,
+    6
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "coro",
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 100.0,
+    "rms_db": -15.0,
+    "tempo": 123.0,
+    "brillo_hz": 2715,
+    "energia": [
+     0.56,
+     0.63,
+     0.57,
+     0.66,
+     0.91,
+     0.87,
+     0.92,
+     0.94,
+     0.98,
+     1.0,
+     0.96,
+     0.64
+    ],
+    "huecos": [],
+    "dinamica": 0.44
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "jch_gorditas__lyria_tramo1": {
+   "id": "jch_gorditas__lyria_tramo1",
+   "video": "jch_gorditas",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\jch_gorditas\\audio\\lyria_tramo1.mp3",
+   "archivo": "jch_gorditas__lyria_tramo1.mp3",
+   "md5": "0a2af11d1666750bd54634af433248e8",
+   "canal": "ninguno",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Viniste por la carrera… vas a volver por las gorditas",
+   "tramo": 1,
+   "escenas": [
+    "gancho",
+    "donde",
+    "gorditas",
+    "broma"
+   ],
+   "estilo": "Warm festive Mexican small-town underscore for a food and travel commercial: bright nylon guitars, light percussion, a touch of brass, inviting and joyful, instrumental only, no vocals, steady under narration.",
+   "prompt": "BIBLIOTECA: duo_promo__lyria_2 (desde 0.0 s) — reutilizada el 2026-11-12\n\nWarm modern feel-good pop for a couples app commercial: bright plucked guitar and ukulele, soft hand claps and finger snaps, warm synth pads, playful marimba and glockenspiel accents, romantic and cheerful, 105 BPM, instrumental only, no vocals.\ngancho: sparse and a little wistful, a lonely plucked guitar and a soft clock-like tick, waiting\napp: the beat kicks in with claps and a bright catchy hook, happy discovery\nbarra: building energy with a rising arpeggio, ends on a celebratory hit\ndetalle: tender and sweet, softer drums, warm pad and glockenspiel\najusta: light playful groove, curious and bouncy\ncierre: full joyful chorus, big warm ending and a clean final note",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [
+     "campanas",
+     "guitarra",
+     "marimba",
+     "metales",
+     "percusión",
+     "sintetizador",
+     "ukulele"
+    ],
+    "animo": [
+     "curioso",
+     "cálido",
+     "fiesta",
+     "juguetón",
+     "tierno",
+     "triste"
+    ],
+    "genero": [
+     "cinematográfico",
+     "folk mexicano"
+    ]
+   },
+   "medidas": {
+    "dur": 150.69,
+    "rms_db": -15.3,
+    "tempo": 103.4,
+    "brillo_hz": 1867,
+    "energia": [
+     0.22,
+     0.58,
+     0.93,
+     0.68,
+     0.67,
+     0.91,
+     1.0,
+     0.26,
+     0.37,
+     0.88,
+     0.9,
+     0.39
+    ],
+    "huecos": [],
+    "dinamica": 0.78
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo5": {
+   "id": "lol_final_analisis__lyria_tramo5",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo5.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo5.mp3",
+   "md5": "f0673c5863904793bf2a8d6c72016d12",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 5,
+   "escenas": [
+    "g2_draft",
+    "g2_ctx",
+    "g2_j2"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: t1_koi_worlds__lyria_tramo3 (desde 0.0 s) — reutilizada el 2026-11-14\n\nBIBLIOTECA: lol_worlds_2026__lyria_tramo4 (desde 0.0 s) — reutilizada el 2026-10-28\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:08 (129 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Anticipation, then analysis bed with rising tension and a triumphant swell near the end.\n\n[0:00 - 0:28] Section 1: Intensity 6/10. anticipation for a heavyweight clash, low brass synths\n[0:28 - 2:08] Section 2: Intensity 7/10. analysis bed with rising tension and a triumphant swell at the comeback",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 28,
+     "intensidad": 6,
+     "desc": "anticipation for a heavyweight clash, low brass synths"
+    },
+    {
+     "t0": 28,
+     "t1": 128,
+     "intensidad": 7,
+     "desc": "analysis bed with rising tension and a triumphant swell at the comeback"
+    }
+   ],
+   "intensidad": [
+    6,
+    7
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "metales",
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "emotivo",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 83.73,
+    "rms_db": -14.5,
+    "tempo": 117.5,
+    "brillo_hz": 2034,
+    "energia": [
+     0.31,
+     0.37,
+     0.83,
+     0.98,
+     0.96,
+     0.98,
+     0.95,
+     1.0,
+     0.99,
+     0.91,
+     1.0,
+     0.74
+    ],
+    "huecos": [],
+    "dinamica": 0.69
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo6": {
+   "id": "lol_final_analisis__lyria_tramo6",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo6.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo6.mp3",
+   "md5": "b5bcb1a107153141ffa9ab3f808d2feb",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 6,
+   "escenas": [
+    "g2_baron",
+    "g2_j1",
+    "g2_fin"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_worlds_2026__lyria_tramo9 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:34 (155 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Countdown energy growing step by step, then a confident ranking groove.\n\n[0:00 - 1:18] Section 1: Intensity 6/10. countdown energy, each step a little bigger\n[1:18 - 2:34] Section 2: Intensity 5/10. power ranking groove, confident",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 78,
+     "intensidad": 6,
+     "desc": "countdown energy, each step a little bigger"
+    },
+    {
+     "t0": 78,
+     "t1": 154,
+     "intensidad": 5,
+     "desc": "power ranking groove, confident"
+    }
+   ],
+   "intensidad": [
+    6,
+    5
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 90.27,
+    "rms_db": -15.0,
+    "tempo": 117.5,
+    "brillo_hz": 1774,
+    "energia": [
+     0.62,
+     0.56,
+     0.9,
+     0.97,
+     0.95,
+     1.0,
+     0.91,
+     0.98,
+     0.62,
+     0.6,
+     0.64,
+     0.8
+    ],
+    "huecos": [],
+    "dinamica": 0.44
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo8": {
+   "id": "lol_final_analisis__lyria_tramo8",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo8.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo8.mp3",
+   "md5": "bb24be9ae1e025ecf6940a35bf0df0f6",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 8,
+   "escenas": [
+    "g4_draft",
+    "g4_ctx",
+    "g4_j1"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: cfo_kc_worlds__lyria_tramo6 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:53 (113 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Tense analysis bed exploding into a triumphant swell, then a bright confident groove.\n\n[0:00 - 1:07] Section 1: Intensity 7/10. analysis bed, tense, then an explosive triumphant swell\n[1:07 - 1:29] Section 2: Intensity 3/10. slow-motion replay, suspended, then a reflective resolve\n[1:29 - 1:53] Section 3: Intensity 5/10. confident stat-card groove, brighter",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 67,
+     "intensidad": 7,
+     "desc": "analysis bed, tense, then an explosive triumphant swell"
+    },
+    {
+     "t0": 67,
+     "t1": 89,
+     "intensidad": 3,
+     "desc": "slow-motion replay, suspended, then a reflective resolve"
+    },
+    {
+     "t0": 89,
+     "t1": 113,
+     "intensidad": 5,
+     "desc": "confident stat-card groove, brighter"
+    }
+   ],
+   "intensidad": [
+    7,
+    3,
+    5
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "emotivo",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 96.82,
+    "rms_db": -14.5,
+    "tempo": 117.5,
+    "brillo_hz": 2025,
+    "energia": [
+     0.87,
+     0.88,
+     0.95,
+     0.87,
+     0.7,
+     0.98,
+     1.0,
+     0.95,
+     0.13,
+     0.21,
+     0.98,
+     0.78
+    ],
+    "huecos": [],
+    "dinamica": 0.87
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo7": {
+   "id": "lol_final_analisis__lyria_tramo7",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo7.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo7.mp3",
+   "md5": "388593d07d124cbec9eefbb8f2e10a8e",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 7,
+   "escenas": [
+    "g3_draft",
+    "g3_j2",
+    "g3_j1",
+    "g3_fin"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_semana2__lyria_tramo6 (desde 0.0 s) — reutilizada el 2026-11-14\n\nBIBLIOTECA: ig_lyon_worlds__lyria_tramo6 (desde 0.0 s) — reutilizada el 2026-10-31\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:38 (98 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Patient suspense building to a heroic explosive climax, then a triumphant afterglow.\n\n[0:00 - 1:38] Section 1: Intensity 8/10. analysis bed, patient suspense, heroic explosive climax",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 98,
+     "intensidad": 8,
+     "desc": "analysis bed, patient suspense, heroic explosive climax"
+    }
+   ],
+   "intensidad": [
+    8
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "emotivo",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica",
+     "thriller"
+    ]
+   },
+   "medidas": {
+    "dur": 142.64,
+    "rms_db": -14.9,
+    "tempo": 129.2,
+    "brillo_hz": 2717,
+    "energia": [
+     0.64,
+     0.81,
+     0.86,
+     0.71,
+     0.78,
+     0.91,
+     1.0,
+     0.94,
+     0.76,
+     0.79,
+     0.61,
+     0.61
+    ],
+    "huecos": [],
+    "dinamica": 0.39
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "lol_final_analisis__lyria_tramo9": {
+   "id": "lol_final_analisis__lyria_tramo9",
+   "video": "lol_final_analisis",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\lol_final_analisis\\audio\\lyria_tramo9.mp3",
+   "archivo": "lol_final_analisis__lyria_tramo9.mp3",
+   "md5": "f5aaf8a3e0274067e27ae1944afdd740",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "Gen.G vs BLG: la GRAN FINAL de la Worlds 2026, pausa por pausa",
+   "tramo": 9,
+   "escenas": [
+    "g4_j2",
+    "g4_fin",
+    "campeon"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_worlds_2026__lyria_tramo6 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:49 (109 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Surprise sting, heroic underdog swell, then a slower cool groove.\n\n[0:00 - 0:06] Section 1: Intensity 6/10. surprise sting\n[0:06 - 1:40] Section 2: Intensity 7/10. underdog anthem energy, heroic swell\n[1:40 - 1:49] Section 3: Intensity 5/10. veteran mystique, slower groove",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 6,
+     "intensidad": 6,
+     "desc": "surprise sting"
+    },
+    {
+     "t0": 6,
+     "t1": 100,
+     "intensidad": 7,
+     "desc": "underdog anthem energy, heroic swell"
+    },
+    {
+     "t0": 100,
+     "t1": 109,
+     "intensidad": 5,
+     "desc": "veteran mystique, slower groove"
+    }
+   ],
+   "intensidad": [
+    6,
+    7,
+    5
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "emotivo",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 92.45,
+    "rms_db": -14.2,
+    "tempo": 117.5,
+    "brillo_hz": 2231,
+    "energia": [
+     0.64,
+     0.92,
+     0.95,
+     0.96,
+     0.77,
+     1.0,
+     0.89,
+     0.54,
+     0.35,
+     0.87,
+     0.92,
+     0.52
+    ],
+    "huecos": [],
+    "dinamica": 0.65
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "starship_sin_patas__lyria_tramo2": {
+   "id": "starship_sin_patas__lyria_tramo2",
+   "video": "starship_sin_patas",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\starship_sin_patas\\audio\\lyria_tramo2.mp3",
+   "archivo": "starship_sin_patas__lyria_tramo2.mp3",
+   "md5": "bbf0957c4457be2ea837298026f82da3",
+   "canal": "t_menos_cero",
+   "estilo_video": "documental",
+   "titulo_video": "¿Por qué Starship NO tiene patas? La verdadera razón de los palillos",
+   "tramo": 2,
+   "escenas": [
+    "precio",
+    "prototipos"
+   ],
+   "estilo": "Cinematic space-engineering explainer underscore: deep pulsing analog synth bass, precise ticking percussion, wide airy pads, curious and confident like a rocket launch webcast, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: t1_koi_worlds__lyria_tramo2 (desde 0.0 s) — reutilizada el 2026-11-14\n\nBIBLIOTECA: lol_worlds_2026__lyria_tramo5 (desde 0.0 s) — reutilizada el 2026-10-28\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:50 (170 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Recap groove, build stakes, analysis bed exploding into a climax at the end.\n\n[0:00 - 0:52] Section 1: Intensity 5/10. bouncy recap groove\n[0:52 - 1:11] Section 2: Intensity 6/10. high stakes build-up\n[1:11 - 2:50] Section 3: Intensity 8/10. analysis bed, tension rising to an explosive climax",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 52,
+     "intensidad": 5,
+     "desc": "bouncy recap groove"
+    },
+    {
+     "t0": 52,
+     "t1": 71,
+     "intensidad": 6,
+     "desc": "high stakes build-up"
+    },
+    {
+     "t0": 71,
+     "t1": 170,
+     "intensidad": 8,
+     "desc": "analysis bed, tension rising to an explosive climax"
+    }
+   ],
+   "intensidad": [
+    5,
+    6,
+    8
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "curioso",
+     "emotivo",
+     "juguetón",
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 95.0,
+    "rms_db": -14.7,
+    "tempo": 123.0,
+    "brillo_hz": 2563,
+    "energia": [
+     0.74,
+     0.7,
+     0.97,
+     1.0,
+     0.97,
+     0.97,
+     0.77,
+     0.86,
+     0.72,
+     0.86,
+     0.72,
+     0.71
+    ],
+    "huecos": [],
+    "dinamica": 0.3
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "starship_33_motores",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-20"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "starship_sin_patas__lyria_tramo3": {
+   "id": "starship_sin_patas__lyria_tramo3",
+   "video": "starship_sin_patas",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\starship_sin_patas\\audio\\lyria_tramo3.mp3",
+   "archivo": "starship_sin_patas__lyria_tramo3.mp3",
+   "md5": "da4c643d299317824111598a8aca0145",
+   "canal": "t_menos_cero",
+   "estilo_video": "documental",
+   "titulo_video": "¿Por qué Starship NO tiene patas? La verdadera razón de los palillos",
+   "tramo": 3,
+   "escenas": [
+    "idea",
+    "torre"
+   ],
+   "estilo": "Cinematic space-engineering explainer underscore: deep pulsing analog synth bass, precise ticking percussion, wide airy pads, curious and confident like a rocket launch webcast, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: t1_koi_worlds__lyria_tramo3 (desde 0.0 s) — reutilizada el 2026-11-14\n\nBIBLIOTECA: lol_worlds_2026__lyria_tramo4 (desde 0.0 s) — reutilizada el 2026-10-28\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:08 (129 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Anticipation, then analysis bed with rising tension and a triumphant swell near the end.\n\n[0:00 - 0:28] Section 1: Intensity 6/10. anticipation for a heavyweight clash, low brass synths\n[0:28 - 2:08] Section 2: Intensity 7/10. analysis bed with rising tension and a triumphant swell at the comeback",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 28,
+     "intensidad": 6,
+     "desc": "anticipation for a heavyweight clash, low brass synths"
+    },
+    {
+     "t0": 28,
+     "t1": 128,
+     "intensidad": 7,
+     "desc": "analysis bed with rising tension and a triumphant swell at the comeback"
+    }
+   ],
+   "intensidad": [
+    6,
+    7
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "metales",
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "curioso",
+     "emotivo",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 95.0,
+    "rms_db": -14.3,
+    "tempo": 117.5,
+    "brillo_hz": 2105,
+    "energia": [
+     0.29,
+     0.37,
+     0.99,
+     0.9,
+     0.98,
+     0.93,
+     1.0,
+     0.91,
+     0.93,
+     0.94,
+     1.0,
+     0.83
+    ],
+    "huecos": [],
+    "dinamica": 0.71
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "starship_33_motores",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-20"
+    },
+    {
+     "video": "hera_dart_crater",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-26"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "starship_sin_patas__lyria_tramo5": {
+   "id": "starship_sin_patas__lyria_tramo5",
+   "video": "starship_sin_patas",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\starship_sin_patas\\audio\\lyria_tramo5.mp3",
+   "archivo": "starship_sin_patas__lyria_tramo5.mp3",
+   "md5": "913e5ca6ccaba469e001861257052f18",
+   "canal": "t_menos_cero",
+   "estilo_video": "documental",
+   "titulo_video": "¿Por qué Starship NO tiene patas? La verdadera razón de los palillos",
+   "tramo": 5,
+   "escenas": [
+    "nave",
+    "contras",
+    "cuentas",
+    "cierre"
+   ],
+   "estilo": "Cinematic space-engineering explainer underscore: deep pulsing analog synth bass, precise ticking percussion, wide airy pads, curious and confident like a rocket launch webcast, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: dos_lunas__lyria_tramo2 (desde 0.0 s) — reutilizada el 2026-11-14\n\nWonder-filled, curious yet slightly tense space-documentary score for a fast-paced animated science video: shimmering celesta and glockenspiel, soft analog synth pads, light pulsing pizzicato, a gentle deep bass, tiny sparkling synth arpeggios; modern, playful, cosmic. Keeps moving, with short stingers at changes. Melodies low and sparse so a narrator can speak over it. Instrumental only. Total length: exactly 1:57 (118 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Continue the same theme and instrumentation, growing steadily in tension and energy. End on a large swelling cinematic chord.\n\n[0:00 - 0:39] Section 1: Intensity 7/10. Building tension: surging bass swells like waves, rising strings, rhythmic urgency.\n[0:39 - 1:05] Section 2: Intensity 7/10. Deep rumbling low drones, hot pulsing synth, volcanic tension, sparse metallic hits.\n[1:05 - 1:57] Section 3: Intensity 8/10. Dramatic descent: falling arpeggios, growing dread, a huge cinematic swell, then glittering ring-like shimmer.",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 39,
+     "intensidad": 7,
+     "desc": "Building tension: surging bass swells like waves, rising strings, rhythmic urgency."
+    },
+    {
+     "t0": 39,
+     "t1": 65,
+     "intensidad": 7,
+     "desc": "Deep rumbling low drones, hot pulsing synth, volcanic tension, sparse metallic hits."
+    },
+    {
+     "t0": 65,
+     "t1": 117,
+     "intensidad": 8,
+     "desc": "Dramatic descent: falling arpeggios, growing dread, a huge cinematic swell, then glittering ring-like shimmer."
+    }
+   ],
+   "intensidad": [
+    7,
+    7,
+    8
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "campanas",
+     "cuerdas",
+     "drone",
+     "percusión",
+     "pizzicato",
+     "sintetizador"
+    ],
+    "animo": [
+     "curioso",
+     "emotivo",
+     "juguetón",
+     "tenso",
+     "terror",
+     "tierno"
+    ],
+    "genero": [
+     "ciencia ficción",
+     "cinematográfico",
+     "documental"
+    ]
+   },
+   "medidas": {
+    "dur": 162.0,
+    "rms_db": -15.3,
+    "tempo": 117.5,
+    "brillo_hz": 1478,
+    "energia": [
+     0.21,
+     0.38,
+     0.51,
+     1.0,
+     1.0,
+     0.89,
+     0.95,
+     0.63,
+     0.16,
+     0.35,
+     0.49,
+     0.79
+    ],
+    "huecos": [],
+    "dinamica": 0.84
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "starship_33_motores",
+     "tramo": 5,
+     "desde": 0.0,
+     "fecha": "2026-11-20"
+    },
+    {
+     "video": "hera_dart_crater",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-26"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "starship_vuelo15__lyria_tramo1": {
+   "id": "starship_vuelo15__lyria_tramo1",
+   "video": "starship_vuelo15",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\starship_vuelo15\\audio\\lyria_tramo1.mp3",
+   "archivo": "starship_vuelo15__lyria_tramo1.mp3",
+   "md5": "2f194792f55db38320bee6d4b21759fc",
+   "canal": "t_menos_cero",
+   "estilo_video": "documental",
+   "titulo_video": "Starship atrapó su nave al volver del ESPACIO: el vuelo 15 explicado en 3D",
+   "tramo": 1,
+   "escenas": [
+    "gancho",
+    "presenta",
+    "plan"
+   ],
+   "estilo": "Cinematic space-launch underscore: deep pulsing analog synth bass, ticking countdown percussion, wide airy pads, minimal and precise like a rocket launch webcast, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: lol_worlds_2026__lyria_tramo7 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:41 (161 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Confident analysis pulse with a climax, then darker serious drums.\n\n[0:00 - 1:31] Section 1: Intensity 7/10. analysis bed, cool confident pulse, climax\n[1:31 - 2:41] Section 2: Intensity 6/10. elimination day, darker serious drums",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 91,
+     "intensidad": 7,
+     "desc": "analysis bed, cool confident pulse, climax"
+    },
+    {
+     "t0": 91,
+     "t1": 161,
+     "intensidad": 6,
+     "desc": "elimination day, darker serious drums"
+    }
+   ],
+   "intensidad": [
+    7,
+    6
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "emotivo",
+     "oscuro",
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 132.0,
+    "rms_db": -14.5,
+    "tempo": 63.0,
+    "brillo_hz": 2295,
+    "energia": [
+     0.71,
+     0.84,
+     0.63,
+     1.0,
+     0.98,
+     0.78,
+     0.88,
+     0.79,
+     0.71,
+     0.93,
+     0.97,
+     0.79
+    ],
+    "huecos": [],
+    "dinamica": 0.37
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "starship_33_motores",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-20"
+    },
+    {
+     "video": "starship_33_motores",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-20"
+    },
+    {
+     "video": "hera_dart_crater",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-26"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "starship_vuelo15__lyria_tramo4": {
+   "id": "starship_vuelo15__lyria_tramo4",
+   "video": "starship_vuelo15",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\starship_vuelo15\\audio\\lyria_tramo4.mp3",
+   "archivo": "starship_vuelo15__lyria_tramo4.mp3",
+   "md5": "5cb35322aabbb675ebc67208f8ea13d8",
+   "canal": "t_menos_cero",
+   "estilo_video": "documental",
+   "titulo_video": "Starship atrapó su nave al volver del ESPACIO: el vuelo 15 explicado en 3D",
+   "tramo": 4,
+   "escenas": [
+    "starlink",
+    "vueltas"
+   ],
+   "estilo": "Cinematic space-launch underscore: deep pulsing analog synth bass, ticking countdown percussion, wide airy pads, minimal and precise like a rocket launch webcast, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: lol_worlds_2026__lyria_tramo8 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:17 (137 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Patient tension, a bittersweet final hit, then a light curious groove.\n\n[0:00 - 1:44] Section 1: Intensity 7/10. analysis bed, patient tension, a final bittersweet hit\n[1:44 - 2:17] Section 2: Intensity 4/10. light curious groove",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 104,
+     "intensidad": 7,
+     "desc": "analysis bed, patient tension, a final bittersweet hit"
+    },
+    {
+     "t0": 104,
+     "t1": 137,
+     "intensidad": 4,
+     "desc": "light curious groove"
+    }
+   ],
+   "intensidad": [
+    7,
+    4
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "curioso",
+     "tenso",
+     "tierno"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 81.0,
+    "rms_db": -14.6,
+    "tempo": 117.5,
+    "brillo_hz": 1801,
+    "energia": [
+     0.97,
+     0.99,
+     0.93,
+     1.0,
+     0.83,
+     0.32,
+     0.31,
+     0.73,
+     0.81,
+     0.79,
+     0.77,
+     0.61
+    ],
+    "huecos": [],
+    "dinamica": 0.69
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "starship_vuelo15__lyria_tramo5": {
+   "id": "starship_vuelo15__lyria_tramo5",
+   "video": "starship_vuelo15",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\starship_vuelo15\\audio\\lyria_tramo5.mp3",
+   "archivo": "starship_vuelo15__lyria_tramo5.mp3",
+   "md5": "686079ce5cea263bc25e10038bc036d5",
+   "canal": "t_menos_cero",
+   "estilo_video": "documental",
+   "titulo_video": "Starship atrapó su nave al volver del ESPACIO: el vuelo 15 explicado en 3D",
+   "tramo": 5,
+   "escenas": [
+    "reentrada",
+    "llegada",
+    "lenta"
+   ],
+   "estilo": "Cinematic space-launch underscore: deep pulsing analog synth bass, ticking countdown percussion, wide airy pads, minimal and precise like a rocket launch webcast, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: ig_lyon_worlds__lyria_tramo5 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:04 (124 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Rising underdog energy, then a tense analysis bed with a triumphant swell.\n\n[0:00 - 0:45] Section 1: Intensity 6/10. rising underdog anthem energy\n[0:45 - 2:04] Section 2: Intensity 7/10. analysis bed, tense, then a triumphant swell",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 45,
+     "intensidad": 6,
+     "desc": "rising underdog anthem energy"
+    },
+    {
+     "t0": 45,
+     "t1": 124,
+     "intensidad": 7,
+     "desc": "analysis bed, tense, then a triumphant swell"
+    }
+   ],
+   "intensidad": [
+    6,
+    7
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "emotivo",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 121.73,
+    "rms_db": -14.6,
+    "tempo": 123.0,
+    "brillo_hz": 1923,
+    "energia": [
+     0.69,
+     0.69,
+     0.73,
+     0.85,
+     0.83,
+     0.71,
+     0.72,
+     0.83,
+     0.62,
+     1.0,
+     0.99,
+     0.38
+    ],
+    "huecos": [],
+    "dinamica": 0.62
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "starship_33_motores",
+     "tramo": 4,
+     "desde": 0.0,
+     "fecha": "2026-11-20"
+    },
+    {
+     "video": "hera_dart_crater",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-26"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "starship_vuelo15__lyria_tramo6": {
+   "id": "starship_vuelo15__lyria_tramo6",
+   "video": "starship_vuelo15",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\starship_vuelo15\\audio\\lyria_tramo6.mp3",
+   "archivo": "starship_vuelo15__lyria_tramo6.mp3",
+   "md5": "7ad300ef6c224f6230c220c428a4566c",
+   "canal": "t_menos_cero",
+   "estilo_video": "documental",
+   "titulo_video": "Starship atrapó su nave al volver del ESPACIO: el vuelo 15 explicado en 3D",
+   "tramo": 6,
+   "escenas": [
+    "importa",
+    "sigue",
+    "cifras",
+    "cierre"
+   ],
+   "estilo": "Cinematic space-launch underscore: deep pulsing analog synth bass, ticking countdown percussion, wide airy pads, minimal and precise like a rocket launch webcast, instrumental only, no vocals.",
+   "prompt": "BIBLIOTECA: lol_worlds_2026__lyria_tramo4 (desde 0.0 s) — reutilizada el 2026-11-14\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:08 (129 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Anticipation, then analysis bed with rising tension and a triumphant swell near the end.\n\n[0:00 - 0:28] Section 1: Intensity 6/10. anticipation for a heavyweight clash, low brass synths\n[0:28 - 2:08] Section 2: Intensity 7/10. analysis bed with rising tension and a triumphant swell at the comeback",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 28,
+     "intensidad": 6,
+     "desc": "anticipation for a heavyweight clash, low brass synths"
+    },
+    {
+     "t0": 28,
+     "t1": 128,
+     "intensidad": 7,
+     "desc": "analysis bed with rising tension and a triumphant swell at the comeback"
+    }
+   ],
+   "intensidad": [
+    6,
+    7
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "metales",
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "emotivo",
+     "tenso",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 116.5,
+    "rms_db": -14.2,
+    "tempo": 117.5,
+    "brillo_hz": 2191,
+    "energia": [
+     0.32,
+     0.53,
+     0.9,
+     0.9,
+     0.88,
+     0.93,
+     0.85,
+     0.92,
+     0.93,
+     0.94,
+     1.0,
+     0.67
+    ],
+    "huecos": [],
+    "dinamica": 0.68
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "starship_33_motores",
+     "tramo": 3,
+     "desde": 0.0,
+     "fecha": "2026-11-20"
+    },
+    {
+     "video": "hera_dart_crater",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-26"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "t1_blg_caida__lyria_tramo1": {
+   "id": "t1_blg_caida__lyria_tramo1",
+   "video": "t1_blg_caida",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\t1_blg_caida\\audio\\lyria_tramo1.mp3",
+   "archivo": "t1_blg_caida__lyria_tramo1.mp3",
+   "md5": "c966daa2cfc73308c383db51893d5abe",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "La VERDADERA razón por la que cayó T1",
+   "tramo": 1,
+   "escenas": [
+    "gancho",
+    "serie"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: ig_lyon_worlds__lyria_tramo1 (desde 0.0 s) — reutilizada el 2026-11-17\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:22 (83 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Begin with an impact hit, driving pulse, then settle under the explanation.\n\n[0:00 - 0:45] Section 1: Intensity 7/10. cold open, dramatic hit then driving pulse, rivalry tension\n[0:45 - 1:22] Section 2: Intensity 4/10. steady informative groove, light arpeggios, stakes rising",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 45,
+     "intensidad": 7,
+     "desc": "cold open, dramatic hit then driving pulse, rivalry tension"
+    },
+    {
+     "t0": 45,
+     "t1": 82,
+     "intensidad": 4,
+     "desc": "steady informative groove, light arpeggios, stakes rising"
+    }
+   ],
+   "intensidad": [
+    7,
+    4
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "acción",
+     "frío",
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 66.27,
+    "rms_db": -14.7,
+    "tempo": 117.5,
+    "brillo_hz": 1864,
+    "energia": [
+     0.14,
+     0.34,
+     0.51,
+     0.91,
+     0.9,
+     0.88,
+     0.96,
+     0.96,
+     0.83,
+     1.0,
+     1.0,
+     0.72
+    ],
+    "huecos": [],
+    "dinamica": 0.86
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "lol_chovy_solo",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    },
+    {
+     "video": "mpm_nescafe",
+     "tramo": 1,
+     "desde": 0.0,
+     "fecha": "2026-11-30"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "t1_blg_caida__lyria_tramo4": {
+   "id": "t1_blg_caida__lyria_tramo4",
+   "video": "t1_blg_caida",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\t1_blg_caida\\audio\\lyria_tramo4.mp3",
+   "archivo": "t1_blg_caida__lyria_tramo4.mp3",
+   "md5": "1f17480095c21922bf51f7f0b28cbf1b",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "La VERDADERA razón por la que cayó T1",
+   "tramo": 4,
+   "escenas": [
+    "dragones",
+    "g2"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_semana2__lyria_tramo4 (desde 0.0 s) — reutilizada el 2026-11-17\n\nBIBLIOTECA: cfo_kc_worlds__lyria_tramo4 (desde 0.0 s) — reutilizada el 2026-10-31\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 1:38 (98 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Uneasy analysis tension that suddenly collapses, then a sober afterglow.\n\n[0:00 - 1:16] Section 1: Intensity 6/10. analysis bed, uneasy tension, a sudden collapse\n[1:16 - 1:38] Section 2: Intensity 3/10. slow-motion replay, suspended, then a reflective resolve",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 76,
+     "intensidad": 6,
+     "desc": "analysis bed, uneasy tension, a sudden collapse"
+    },
+    {
+     "t0": 76,
+     "t1": 98,
+     "intensidad": 3,
+     "desc": "slow-motion replay, suspended, then a reflective resolve"
+    }
+   ],
+   "intensidad": [
+    6,
+    3
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica"
+    ]
+   },
+   "medidas": {
+    "dur": 94.64,
+    "rms_db": -14.4,
+    "tempo": 89.1,
+    "brillo_hz": 1553,
+    "energia": [
+     0.99,
+     0.92,
+     1.0,
+     0.93,
+     0.45,
+     0.34,
+     0.37,
+     0.38,
+     0.77,
+     0.79,
+     0.85,
+     0.66
+    ],
+    "huecos": [],
+    "dinamica": 0.66
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "tl_josedeodo",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "t1_blg_caida__lyria_tramo5": {
+   "id": "t1_blg_caida__lyria_tramo5",
+   "video": "t1_blg_caida",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\t1_blg_caida\\audio\\lyria_tramo5.mp3",
+   "archivo": "t1_blg_caida__lyria_tramo5.mp3",
+   "md5": "ee7ce8223866f8fe8a39c2be3a53ef90",
+   "canal": "",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "La VERDADERA razón por la que cayó T1",
+   "tramo": 5,
+   "escenas": [
+    "g3r",
+    "g3"
+   ],
+   "estilo": "Modern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration.",
+   "prompt": "BIBLIOTECA: lol_worlds_2026__lyria_tramo3 (desde 0.0 s) — reutilizada el 2026-11-17\n\nModern esports broadcast analysis score: tight electronic drums, pulsing synth bass, glassy arpeggios, stadium-sized hits and tension risers, instrumental only, no vocals, energetic but unobtrusive under narration. Total length: exactly 2:21 (142 seconds). Instrumental only, no vocals, no singing, no spoken words. It must leave room for a narrator: keep the middle frequencies calm, no lead melody competing with speech. Quiet minimal pulse for analysis, a big hit around the middle, then a lighter recap groove.\n\n[0:00 - 1:51] Section 1: Intensity 6/10. analysis bed: minimal pulse, ticking hi-hats, suspense, big hit near the end\n[1:51 - 2:21] Section 2: Intensity 5/10. upbeat recap groove",
+   "secciones": [
+    {
+     "t0": 0,
+     "t1": 111,
+     "intensidad": 6,
+     "desc": "analysis bed: minimal pulse, ticking hi-hats, suspense, big hit near the end"
+    },
+    {
+     "t0": 111,
+     "t1": 141,
+     "intensidad": 5,
+     "desc": "upbeat recap groove"
+    }
+   ],
+   "intensidad": [
+    6,
+    5
+   ],
+   "etiquetas": {
+    "instrumentos": [
+     "percusión",
+     "sintetizador"
+    ],
+    "animo": [
+     "tenso"
+    ],
+    "genero": [
+     "cinematográfico",
+     "electrónica",
+     "thriller"
+    ]
+   },
+   "medidas": {
+    "dur": 92.45,
+    "rms_db": -13.9,
+    "tempo": 117.5,
+    "brillo_hz": 1998,
+    "energia": [
+     0.46,
+     0.56,
+     0.83,
+     0.96,
+     0.73,
+     0.99,
+     0.95,
+     0.97,
+     0.66,
+     1.0,
+     0.98,
+     0.83
+    ],
+    "huecos": [],
+    "dinamica": 0.54
+   },
+   "variante": false,
+   "usos": [
+    {
+     "video": "tl_pres",
+     "tramo": 2,
+     "desde": 0.0,
+     "fecha": "2026-11-25"
+    }
+   ],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo14": {
+   "id": "wow_forever_experiencia__lyria_tramo14",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo14.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo14.mp3",
+   "md5": "9fbf3398b314bc7d2cbe918bb77e090a",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 14,
+   "escenas": [
+    "c04"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nVentormenta",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 46.0,
+    "rms_db": -23.5,
+    "tempo": 117.5,
+    "brillo_hz": 1479,
+    "energia": [
+     0.88,
+     1.0,
+     0.94,
+     0.7,
+     0.53,
+     0.42,
+     0.53,
+     0.47,
+     0.42,
+     0.48,
+     0.6,
+     0.49
+    ],
+    "huecos": [],
+    "dinamica": 0.58
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo13": {
+   "id": "wow_forever_experiencia__lyria_tramo13",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo13.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo13.mp3",
+   "md5": "56f035d3cdd576dfb17a47b5ca723ec4",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 13,
+   "escenas": [
+    "c05"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nBaldíos",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 46.0,
+    "rms_db": -20.3,
+    "tempo": 95.7,
+    "brillo_hz": 824,
+    "energia": [
+     0.16,
+     0.17,
+     1.0,
+     0.77,
+     0.83,
+     0.71,
+     0.66,
+     0.66,
+     0.62,
+     0.39,
+     0.91,
+     0.68
+    ],
+    "huecos": [],
+    "dinamica": 0.84
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo15": {
+   "id": "wow_forever_experiencia__lyria_tramo15",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo15.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo15.mp3",
+   "md5": "8177c01eff3cb25627acf2cd1470eabc",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 15,
+   "escenas": [
+    "c03",
+    "c02"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nElwynn",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 86.0,
+    "rms_db": -26.3,
+    "tempo": 117.5,
+    "brillo_hz": 1187,
+    "energia": [
+     1.0,
+     0.7,
+     0.19,
+     0.97,
+     0.6,
+     0.41,
+     0.32,
+     0.65,
+     0.77,
+     0.54,
+     0.42,
+     0.23
+    ],
+    "huecos": [],
+    "dinamica": 0.81
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo10": {
+   "id": "wow_forever_experiencia__lyria_tramo10",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo10.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo10.mp3",
+   "md5": "4f5c8d259d2d2014f8d3ce06054fed23",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 10,
+   "escenas": [
+    "c12",
+    "c11",
+    "gracias2"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nTeldrassil",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 113.5,
+    "rms_db": -24.0,
+    "tempo": 152.0,
+    "brillo_hz": 780,
+    "energia": [
+     0.34,
+     0.52,
+     0.46,
+     0.83,
+     1.0,
+     0.96,
+     0.46,
+     0.38,
+     0.99,
+     0.9,
+     0.94,
+     0.73
+    ],
+    "huecos": [],
+    "dinamica": 0.66
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo16": {
+   "id": "wow_forever_experiencia__lyria_tramo16",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo16.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo16.mp3",
+   "md5": "8066311d940b895881302dafb36f17ea",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 16,
+   "escenas": [
+    "c01",
+    "cierre"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nVentormenta",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 109.13,
+    "rms_db": -26.0,
+    "tempo": 80.7,
+    "brillo_hz": 1019,
+    "energia": [
+     0.44,
+     0.35,
+     1.0,
+     0.86,
+     0.88,
+     0.63,
+     0.74,
+     0.72,
+     0.45,
+     0.59,
+     0.61,
+     0.59
+    ],
+    "huecos": [],
+    "dinamica": 0.65
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo11": {
+   "id": "wow_forever_experiencia__lyria_tramo11",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo11.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo11.mp3",
+   "md5": "2d723ab44cabf533967340d58e0e5652",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 11,
+   "escenas": [
+    "c10",
+    "c09",
+    "c08"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nDurotar",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 136.0,
+    "rms_db": -25.9,
+    "tempo": 161.5,
+    "brillo_hz": 1018,
+    "energia": [
+     0.64,
+     0.83,
+     0.36,
+     0.47,
+     0.84,
+     0.78,
+     0.86,
+     0.44,
+     1.0,
+     0.76,
+     0.56,
+     0.61
+    ],
+    "huecos": [],
+    "dinamica": 0.64
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo12": {
+   "id": "wow_forever_experiencia__lyria_tramo12",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo12.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo12.mp3",
+   "md5": "573150fbd93861d81052861729a821e0",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 12,
+   "escenas": [
+    "c07",
+    "c06",
+    "burla2"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nDun Morogh",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 123.5,
+    "rms_db": -23.9,
+    "tempo": 112.3,
+    "brillo_hz": 845,
+    "energia": [
+     0.41,
+     0.29,
+     1.0,
+     0.84,
+     0.46,
+     0.62,
+     0.81,
+     0.55,
+     0.49,
+     0.91,
+     0.9,
+     0.61
+    ],
+    "huecos": [],
+    "dinamica": 0.71
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo1": {
+   "id": "wow_forever_experiencia__lyria_tramo1",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo1.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo1.mp3",
+   "md5": "382e3f99ba3ab3a72d9f5c4bb1f2d3d0",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 1,
+   "escenas": [
+    "intro",
+    "friccion"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nElwynn",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 158.5,
+    "rms_db": -24.5,
+    "tempo": 112.3,
+    "brillo_hz": 1177,
+    "energia": [
+     0.21,
+     0.98,
+     0.48,
+     1.0,
+     0.69,
+     0.5,
+     0.44,
+     0.34,
+     0.6,
+     0.36,
+     0.25,
+     0.99
+    ],
+    "huecos": [],
+    "dinamica": 0.79
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo3": {
+   "id": "wow_forever_experiencia__lyria_tramo3",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo3.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo3.mp3",
+   "md5": "819c070830a384158559bf33757aabbb",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 3,
+   "escenas": [
+    "burla0",
+    "c27",
+    "c27b",
+    "burla1"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nTirisfal",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 128.5,
+    "rms_db": -23.5,
+    "tempo": 136.0,
+    "brillo_hz": 814,
+    "energia": [
+     0.42,
+     0.68,
+     1.0,
+     0.79,
+     0.36,
+     0.32,
+     0.43,
+     0.52,
+     0.28,
+     0.26,
+     0.17,
+     0.29
+    ],
+    "huecos": [],
+    "dinamica": 0.83
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo2": {
+   "id": "wow_forever_experiencia__lyria_tramo2",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo2.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo2.mp3",
+   "md5": "2ce6a8036734b2a13c81044750f1503b",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 2,
+   "escenas": [
+    "c30",
+    "c29",
+    "c28"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nDun Morogh",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 156.0,
+    "rms_db": -24.1,
+    "tempo": 68.0,
+    "brillo_hz": 1343,
+    "energia": [
+     0.45,
+     0.8,
+     0.73,
+     0.35,
+     0.13,
+     0.2,
+     0.57,
+     0.43,
+     0.08,
+     0.66,
+     1.0,
+     0.79
+    ],
+    "huecos": [],
+    "dinamica": 0.92
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo7": {
+   "id": "wow_forever_experiencia__lyria_tramo7",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo7.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo7.mp3",
+   "md5": "1f664ea393fe5a94b88a412438f64d6f",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 7,
+   "escenas": [
+    "c18",
+    "c17"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nPosada",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "triste",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 93.5,
+    "rms_db": -24.6,
+    "tempo": 184.6,
+    "brillo_hz": 1331,
+    "energia": [
+     0.4,
+     0.73,
+     0.87,
+     0.89,
+     0.77,
+     0.15,
+     0.69,
+     0.84,
+     0.9,
+     0.92,
+     1.0,
+     0.4
+    ],
+    "huecos": [],
+    "dinamica": 0.85
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo8": {
+   "id": "wow_forever_experiencia__lyria_tramo8",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo8.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo8.mp3",
+   "md5": "59b3780228ff34372bc6c2855847a04c",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 8,
+   "escenas": [
+    "c16",
+    "c15"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nClaro de la Luna",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 98.5,
+    "rms_db": -24.4,
+    "tempo": 143.6,
+    "brillo_hz": 1033,
+    "energia": [
+     0.62,
+     1.0,
+     0.98,
+     0.46,
+     0.52,
+     0.54,
+     0.51,
+     0.35,
+     0.63,
+     0.55,
+     0.6,
+     0.49
+    ],
+    "huecos": [],
+    "dinamica": 0.65
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo9": {
+   "id": "wow_forever_experiencia__lyria_tramo9",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo9.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo9.mp3",
+   "md5": "e2612b8adfd50a83f41914bfacb1277a",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 9,
+   "escenas": [
+    "c14",
+    "c13"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nOcaso",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 106.0,
+    "rms_db": -26.8,
+    "tempo": 117.5,
+    "brillo_hz": 610,
+    "energia": [
+     0.55,
+     1.0,
+     0.96,
+     0.49,
+     0.55,
+     0.58,
+     0.8,
+     0.35,
+     0.49,
+     0.6,
+     0.55,
+     0.59
+    ],
+    "huecos": [],
+    "dinamica": 0.65
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo5": {
+   "id": "wow_forever_experiencia__lyria_tramo5",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo5.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo5.mp3",
+   "md5": "cea59bc0ae1d570b56972a0a0726b9ac",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 5,
+   "escenas": [
+    "c23",
+    "c22",
+    "c21"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nDurotar",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 148.5,
+    "rms_db": -25.1,
+    "tempo": 95.7,
+    "brillo_hz": 1006,
+    "energia": [
+     0.65,
+     0.47,
+     0.75,
+     0.41,
+     0.65,
+     0.59,
+     0.42,
+     0.46,
+     1.0,
+     0.47,
+     0.51,
+     0.48
+    ],
+    "huecos": [],
+    "dinamica": 0.59
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo4": {
+   "id": "wow_forever_experiencia__lyria_tramo4",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo4.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo4.mp3",
+   "md5": "cc327c67550f05fa43fbedc9e968708f",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 4,
+   "escenas": [
+    "c26",
+    "c25",
+    "c24"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nElwynn",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 153.5,
+    "rms_db": -24.3,
+    "tempo": 129.2,
+    "brillo_hz": 1128,
+    "energia": [
+     0.5,
+     1.0,
+     0.64,
+     0.49,
+     0.44,
+     0.32,
+     0.6,
+     0.39,
+     0.2,
+     0.95,
+     0.49,
+     0.95
+    ],
+    "huecos": [],
+    "dinamica": 0.8
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_forever_experiencia__lyria_tramo6": {
+   "id": "wow_forever_experiencia__lyria_tramo6",
+   "video": "wow_forever_experiencia",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_forever_experiencia\\audio\\lyria_tramo6.wav",
+   "archivo": "wow_forever_experiencia__lyria_tramo6.mp3",
+   "md5": "0e174b673858dcba54e396be9cfc5ac8",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 cosas para vivir la experiencia REAL de WoW Forever (sin correr al 60)",
+   "tramo": 6,
+   "escenas": [
+    "gracias1",
+    "c20",
+    "c19"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nBaldíos",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 148.5,
+    "rms_db": -25.5,
+    "tempo": 143.6,
+    "brillo_hz": 1372,
+    "energia": [
+     0.28,
+     0.23,
+     0.24,
+     0.64,
+     1.0,
+     0.75,
+     0.34,
+     0.53,
+     0.94,
+     0.37,
+     0.35,
+     0.18
+    ],
+    "huecos": [],
+    "dinamica": 0.82
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo1": {
+   "id": "wow_oro_forever__lyria_tramo1",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo1.wav",
+   "archivo": "wow_oro_forever__lyria_tramo1.mp3",
+   "md5": "c27ca37bb76ade25de795fff21c47145",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 1,
+   "escenas": [
+    "intro",
+    "c30"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nVentormenta",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 131.0,
+    "rms_db": -24.8,
+    "tempo": 80.7,
+    "brillo_hz": 1269,
+    "energia": [
+     1.0,
+     0.63,
+     0.49,
+     0.54,
+     0.37,
+     0.26,
+     0.76,
+     0.64,
+     0.53,
+     0.52,
+     0.51,
+     0.38
+    ],
+    "huecos": [],
+    "dinamica": 0.74
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo11": {
+   "id": "wow_oro_forever__lyria_tramo11",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo11.wav",
+   "archivo": "wow_oro_forever__lyria_tramo11.mp3",
+   "md5": "35ac06d4b9310ec3b1c8dc851700411a",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 11,
+   "escenas": [
+    "c09",
+    "c08"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nFeralas",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 101.0,
+    "rms_db": -23.3,
+    "tempo": 136.0,
+    "brillo_hz": 1339,
+    "energia": [
+     0.26,
+     0.52,
+     0.49,
+     0.46,
+     0.47,
+     0.38,
+     0.37,
+     0.22,
+     0.18,
+     0.15,
+     1.0,
+     0.83
+    ],
+    "huecos": [],
+    "dinamica": 0.85
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo10": {
+   "id": "wow_oro_forever__lyria_tramo10",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo10.wav",
+   "archivo": "wow_oro_forever__lyria_tramo10.mp3",
+   "md5": "e5e9a18a19b051023aaa7861df300cc7",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 10,
+   "escenas": [
+    "c11",
+    "gracias2",
+    "c10"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nTanaris",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 126.0,
+    "rms_db": -25.1,
+    "tempo": 172.3,
+    "brillo_hz": 912,
+    "energia": [
+     0.54,
+     1.0,
+     0.77,
+     0.36,
+     0.45,
+     0.5,
+     0.79,
+     0.47,
+     0.41,
+     0.39,
+     0.13,
+     0.71
+    ],
+    "huecos": [],
+    "dinamica": 0.87
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo14": {
+   "id": "wow_oro_forever__lyria_tramo14",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo14.wav",
+   "archivo": "wow_oro_forever__lyria_tramo14.mp3",
+   "md5": "610378bcff0ce0e66e6485dcf4fd4ded",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 14,
+   "escenas": [
+    "c03",
+    "c02"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nCuna del Invierno",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 96.0,
+    "rms_db": -23.2,
+    "tempo": 123.0,
+    "brillo_hz": 1128,
+    "energia": [
+     0.66,
+     1.0,
+     0.48,
+     0.33,
+     0.35,
+     0.38,
+     0.31,
+     0.16,
+     0.34,
+     0.49,
+     0.41,
+     0.25
+    ],
+    "huecos": [],
+    "dinamica": 0.84
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo13": {
+   "id": "wow_oro_forever__lyria_tramo13",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo13.wav",
+   "archivo": "wow_oro_forever__lyria_tramo13.mp3",
+   "md5": "3e9299a32ef5c5e05927650673d2eab7",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 13,
+   "escenas": [
+    "c05",
+    "c04"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nRoca Negra",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 116.0,
+    "rms_db": -22.9,
+    "tempo": 66.3,
+    "brillo_hz": 509,
+    "energia": [
+     0.89,
+     0.85,
+     1.0,
+     0.87,
+     0.93,
+     0.86,
+     0.79,
+     0.38,
+     0.81,
+     0.87,
+     0.81,
+     0.95
+    ],
+    "huecos": [],
+    "dinamica": 0.62
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo12": {
+   "id": "wow_oro_forever__lyria_tramo12",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo12.wav",
+   "archivo": "wow_oro_forever__lyria_tramo12.mp3",
+   "md5": "cd9dc8e452dbf2a412cd4fccafa8bdec",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 12,
+   "escenas": [
+    "c07",
+    "c06",
+    "burla2"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nLegends of Azeroth",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 131.0,
+    "rms_db": -22.5,
+    "tempo": 172.3,
+    "brillo_hz": 1179,
+    "energia": [
+     0.99,
+     1.0,
+     0.9,
+     0.75,
+     0.79,
+     0.87,
+     0.76,
+     0.46,
+     0.48,
+     0.69,
+     0.75,
+     0.9
+    ],
+    "huecos": [],
+    "dinamica": 0.54
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo15": {
+   "id": "wow_oro_forever__lyria_tramo15",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo15.wav",
+   "archivo": "wow_oro_forever__lyria_tramo15.mp3",
+   "md5": "50a9bb7ad6de1916c0614b4d4f987764",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 15,
+   "escenas": [
+    "c01",
+    "cierre"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nVentormenta",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 116.0,
+    "rms_db": -25.5,
+    "tempo": 80.7,
+    "brillo_hz": 828,
+    "energia": [
+     0.53,
+     0.58,
+     0.51,
+     0.52,
+     0.51,
+     0.51,
+     0.59,
+     0.83,
+     1.0,
+     0.55,
+     0.7,
+     0.66
+    ],
+    "huecos": [],
+    "dinamica": 0.49
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo2": {
+   "id": "wow_oro_forever__lyria_tramo2",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo2.wav",
+   "archivo": "wow_oro_forever__lyria_tramo2.mp3",
+   "md5": "2ddde244818198aba96b06c5d32878a6",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 2,
+   "escenas": [
+    "c29",
+    "c28",
+    "burla0"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nElwynn",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 123.5,
+    "rms_db": -24.5,
+    "tempo": 129.2,
+    "brillo_hz": 1181,
+    "energia": [
+     0.21,
+     0.7,
+     0.76,
+     0.52,
+     1.0,
+     0.72,
+     0.31,
+     0.7,
+     0.38,
+     0.29,
+     0.59,
+     0.47
+    ],
+    "huecos": [],
+    "dinamica": 0.79
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo3": {
+   "id": "wow_oro_forever__lyria_tramo3",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo3.wav",
+   "archivo": "wow_oro_forever__lyria_tramo3.mp3",
+   "md5": "6fb9058a39b4aaf046bd28a64faf8faf",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 3,
+   "escenas": [
+    "c27",
+    "c26"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nDurotar",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 113.5,
+    "rms_db": -24.6,
+    "tempo": 161.5,
+    "brillo_hz": 1047,
+    "energia": [
+     0.68,
+     0.44,
+     0.5,
+     0.79,
+     0.44,
+     0.41,
+     0.75,
+     0.44,
+     0.42,
+     0.41,
+     0.64,
+     1.0
+    ],
+    "huecos": [],
+    "dinamica": 0.59
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo4": {
+   "id": "wow_oro_forever__lyria_tramo4",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo4.wav",
+   "archivo": "wow_oro_forever__lyria_tramo4.mp3",
+   "md5": "788f5e23fb8770303edfef4cc0641af1",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 4,
+   "escenas": [
+    "c25",
+    "c24"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nBaldíos",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 113.5,
+    "rms_db": -24.7,
+    "tempo": 143.6,
+    "brillo_hz": 1229,
+    "energia": [
+     0.22,
+     0.21,
+     0.15,
+     0.23,
+     0.31,
+     1.0,
+     0.79,
+     0.47,
+     0.28,
+     0.53,
+     0.27,
+     0.89
+    ],
+    "huecos": [],
+    "dinamica": 0.85
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo6": {
+   "id": "wow_oro_forever__lyria_tramo6",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo6.wav",
+   "archivo": "wow_oro_forever__lyria_tramo6.mp3",
+   "md5": "c15248904229e5a8a9cd6b0b763f778b",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 6,
+   "escenas": [
+    "gracias1",
+    "c20",
+    "c19"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nPosada",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "triste",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 126.0,
+    "rms_db": -24.6,
+    "tempo": 184.6,
+    "brillo_hz": 1317,
+    "energia": [
+     0.52,
+     0.82,
+     0.9,
+     0.62,
+     0.4,
+     0.89,
+     0.94,
+     1.0,
+     0.47,
+     0.65,
+     0.84,
+     0.89
+    ],
+    "huecos": [],
+    "dinamica": 0.6
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo9": {
+   "id": "wow_oro_forever__lyria_tramo9",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo9.wav",
+   "archivo": "wow_oro_forever__lyria_tramo9.mp3",
+   "md5": "1d198f1f75e6e4a71d59c66c22b0e06c",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 9,
+   "escenas": [
+    "c13",
+    "c12"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nMil Agujas",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 93.5,
+    "rms_db": -25.0,
+    "tempo": 123.0,
+    "brillo_hz": 1096,
+    "energia": [
+     0.67,
+     1.0,
+     0.99,
+     0.56,
+     0.21,
+     0.5,
+     0.51,
+     0.22,
+     0.89,
+     0.77,
+     0.35,
+     0.5
+    ],
+    "huecos": [],
+    "dinamica": 0.79
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo5": {
+   "id": "wow_oro_forever__lyria_tramo5",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo5.wav",
+   "archivo": "wow_oro_forever__lyria_tramo5.mp3",
+   "md5": "925c95e18308f641c683eb598ea1b275",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 5,
+   "escenas": [
+    "c23",
+    "c22",
+    "c21"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nForjaz",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 156.0,
+    "rms_db": -24.1,
+    "tempo": 123.0,
+    "brillo_hz": 1177,
+    "energia": [
+     0.61,
+     0.63,
+     0.55,
+     1.0,
+     0.95,
+     0.83,
+     0.49,
+     0.44,
+     0.59,
+     0.81,
+     0.36,
+     0.44
+    ],
+    "huecos": [],
+    "dinamica": 0.64
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo7": {
+   "id": "wow_oro_forever__lyria_tramo7",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo7.wav",
+   "archivo": "wow_oro_forever__lyria_tramo7.mp3",
+   "md5": "7fde8d3fac970f4f0d4dc009953cfe9a",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 7,
+   "escenas": [
+    "c18",
+    "c17",
+    "burla1"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nOrgrimmar",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "oscuro",
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 138.5,
+    "rms_db": -23.1,
+    "tempo": 129.2,
+    "brillo_hz": 639,
+    "energia": [
+     0.62,
+     0.55,
+     0.09,
+     0.29,
+     0.36,
+     0.38,
+     0.32,
+     0.19,
+     0.64,
+     1.0,
+     0.95,
+     0.87
+    ],
+    "huecos": [],
+    "dinamica": 0.91
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
+  },
+  "wow_oro_forever__lyria_tramo8": {
+   "id": "wow_oro_forever__lyria_tramo8",
+   "video": "wow_oro_forever",
+   "archivo_origen": "C:\\FabricaAnimaciones\\videos\\wow_oro_forever\\audio\\lyria_tramo8.wav",
+   "archivo": "wow_oro_forever__lyria_tramo8.mp3",
+   "md5": "9d641400e141e89357ee87d49c455eb2",
+   "canal": "cronicas_warcraft",
+   "estilo_video": "secuencia_yt",
+   "titulo_video": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
+   "tramo": 8,
+   "escenas": [
+    "c16",
+    "c15",
+    "c14"
+   ],
+   "estilo": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
+   "prompt": "Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.\nTuercespina",
+   "secciones": [],
+   "intensidad": [],
+   "etiquetas": {
+    "instrumentos": [],
+    "animo": [
+     "épico"
+    ],
+    "genero": [
+     "cinematográfico",
+     "fantasía medieval"
+    ]
+   },
+   "medidas": {
+    "dur": 133.5,
+    "rms_db": -23.5,
+    "tempo": 136.0,
+    "brillo_hz": 961,
+    "energia": [
+     1.0,
+     0.94,
+     0.42,
+     0.44,
+     0.43,
+     0.48,
+     0.52,
+     0.2,
+     0.42,
+     0.58,
+     0.47,
+     0.41
+    ],
+    "huecos": [],
+    "dinamica": 0.8
+   },
+   "variante": false,
+   "usos": [],
+   "catalogado": "2026-11-18"
   }
  },
- "actualizado": "2026-11-11 15:28"
+ "actualizado": "2026-11-18 08:45"
 }

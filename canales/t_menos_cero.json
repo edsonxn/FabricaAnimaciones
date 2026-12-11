@@ -7,9 +7,9 @@
     "zona": "America/Mexico_City",
     "hora_local": "13:00",
     "utc": "19:00",
-    "ciclo_dias": 5,
+    "ciclo_dias": 10,
     "separacion_min_horas": 48,
-    "nota": "Desde el 19-nov-2026: cada 5 días (lo cambió el usuario en el panel). Las noticias de lanzamiento salen cuanto antes tras el vuelo. AJUSTABLE por Claude con datos.",
+    "nota": "Desde el 29-nov-2026: cada 10 días (Claude (R05, aprobado por el usuario 29-nov-2026): 33 vistas en 28 d con 4 videos; se espacia para dar GPU a los canales que traen vistas hasta que despegue). Volver a acercar el ciclo cuando un video pase de ~500 vistas a 7 días. Desde el 19-nov-2026: cada 5 días (lo cambió el usuario en el panel). Las noticias de lanzamiento salen cuanto antes tras el vuelo. AJUSTABLE por Claude con datos.",
     "historial": [
       {
         "fecha": "2026-11-14",
@@ -28,6 +28,12 @@
         "ciclo_dias": 5,
         "hora_local": "13:00",
         "motivo": "el usuario lo cambió a cada 5 días"
+      },
+      {
+        "fecha": "2026-11-29",
+        "ciclo_dias": 10,
+        "hora_local": "13:00",
+        "motivo": "Claude (R05, aprobado por el usuario 29-nov-2026): 33 vistas en 28 d con 4 videos; se espacia para dar GPU a los canales que traen vistas hasta que despegue"
       }
     ]
   },
@@ -64,6 +70,13 @@
       "titulo": "La NASA chocó contra un asteroide: este es el CRÁTER",
       "programado": "2026-11-27T19:00:00Z",
       "formato": "noticia explicada en 3D (línea 3D) con video real de cada suceso, fotos oficiales de la ESA del 25-nov y marcos de alambre, 9:37"
+    },
+    {
+      "video": "asteroides_tocados",
+      "id": "qx41XwUyoUI",
+      "titulo": "6 asteroides que hemos TOCADO y lo que escondían",
+      "programado": "2026-12-13T19:00:00Z",
+      "formato": "lista explicada en 3D (línea 3D) con video real de cada toque + 3 tomas Kit Atlas 3D de diorama en el espacio (5 %), 9:59"
     }
   ],
   "ideas": {

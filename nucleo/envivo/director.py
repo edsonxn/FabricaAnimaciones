@@ -72,7 +72,7 @@ def _claude():
     return shutil.which("claude") or shutil.which("claude.cmd") or "claude"
 
 
-def escribir(cfg, tema, historial, catalogo, transicion_de=None, modelo="sonnet", n_frases=6, carpeta=None, vigente=None,
+def escribir(cfg, tema, historial, catalogo, transicion_de=None, modelo="opus", n_frases=6, carpeta=None, vigente=None,
              enfoque=None, paralelo=(), comentarios=(), formato=None):
     trans = ""
     pedido_por = ()

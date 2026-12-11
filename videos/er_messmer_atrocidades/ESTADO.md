@@ -42,4 +42,5 @@
 - 24-nov (UNA sesión, «buenos días»): investigación → guion → voz → clips → efectos → render → MASTER → subida → monetización. Para seguir: «continúa el video messmer».
 
 ## Falta
+- [ ] **sáb 28-nov 12:00 CDMX (48 h): medir.** ≥ 4 500 vistas = normal (Godfrey 4 683, Morgott 4 465); < 3 300 = caída como Rykard → Studio «Probar y comparar» con las 3 miniaturas: `salida/miniatura.jpg` (actual) · `salida/miniatura_B_tu.jpg` («LA LLEVASTE TÚ») · `salida/miniatura_C_dioses.jpg` («DIOSES EMPALADOS»); títulos alternativos en youtube.json. Diagnóstico: `canales/formula/runa_caida.md` § DIAGNÓSTICO (26-nov).
 - [ ] `limpiar` al aprobar (segmentos/ y tramos en salida/)

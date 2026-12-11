@@ -31,10 +31,14 @@ import subprocess
 import sys
 import threading
 import time
+import time
 
 import secuencia as S
 
-DEF_YT = dict(sufijo="", min_s=90, max_min=240, alto=1080, candidatos=12, margen=0.12, evitar_canales=[],
+# fecha_min: "AAAAMMDD", nada subido antes (WoW Classic: "20190515")
+# evitar_videos: ids de YouTube vetados (otra versión del juego, servidor privado…): nunca entran por búsqueda
+# (wow_oro_60, 9-dic-2026: un clip de TBC/Turtle WoW colado en un video de la versión original).
+DEF_YT = dict(sufijo="", min_s=90, max_min=240, alto=1080, candidatos=12, margen=0.12, evitar_canales=[], evitar_videos=[],
               evitar_palabras=["reaction", "react", "podcast", "tier list", "news", "shorts", "#shorts", "trailer reaction",
                               "ai cine", "ai movie", "ai generated", "pinkfong", "baby shark", "nursery", "infantiles"],
               separacion=6, oscuro=0.07, quieto=0.012)
@@ -136,13 +140,47 @@ def _buscar(q, y, fu):
     return out
 
 
+_FECHAS_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "datos", "yt_fechas.json")
+_fechas = None
+
+
+def _fecha(vid):
+    """AAAAMMDD de subida (caché en datos/yt_fechas.json; la búsqueda --flat-playlist no la trae). "" si no se pudo."""
+    global _fechas
+    with _lock:
+        if _fechas is None:
+            try:
+                _fechas = json.load(open(_FECHAS_JSON, encoding="utf-8"))
+            except (OSError, ValueError):
+                _fechas = {}
+        if vid in _fechas:
+            return _fechas[vid]
+    r = subprocess.run(["yt-dlp", "--skip-download", "--print", "%(upload_date)s", "--no-warnings", f"https://youtu.be/{vid}"]
+                       + _cookies(), capture_output=True, text=True, encoding="utf-8", errors="replace", env=ENV, timeout=60)
+    f = (r.stdout.strip().splitlines() or [""])[-1]
+    f = f if re.fullmatch(r"\d{8}", f) else ""
+    with _lock:
+        _fechas[vid] = f
+        json.dump(_fechas, open(_FECHAS_JSON, "w", encoding="utf-8"), indent=0)
+    return f
+
+
 def _apto(v, y):
     t = (v["titulo"] + " " + v["canal"]).lower()
     if not v["id"] or v["dur"] < y["min_s"] or v["dur"] > y["max_min"] * 60:
         return False
+    if v["id"] in y.get("evitar_videos", []):
+        return False
     if any(p.lower() in t for p in y["evitar_palabras"]):
         return False
-    return not any(c.lower() == v["canal"].lower() for c in y["evitar_canales"])
+    if any(c.lower() == v["canal"].lower() for c in y["evitar_canales"]):
+        return False
+    # 10-dic-2026 (wow_raros_20_50: 23 de 169 clips eran servidores privados de 2017-2019 con «Classic» en el título):
+    # fecha_min = "AAAAMMDD": nada subido antes (p. ej. WoW Classic → "20190515", inicio de la beta). Sin fecha → fuera.
+    if y.get("fecha_min"):
+        f = _fecha(v["id"])
+        return bool(f) and f >= y["fecha_min"]
+    return True
 
 
 def _tramo(v, beat_id, L, y, usados):
@@ -180,7 +218,9 @@ def _bajar_tramo(vid, desde, L, y, destino, tmpdir, audio=False):
             os.makedirs(tmpdir, exist_ok=True)
             break
     url = f"https://www.youtube.com/watch?v={vid}"
-    v1, v2 = f"bv*[height<={y['alto']}][height>=720][vcodec^=avc1]", f"bv*[height<={y['alto']}][height>=720]"
+    # 11-dic (§R69: clip feo del ítem correcto > clip bonito de otro): FAB_MIN_ALTO=360 deja bajar un `--url` fijado de 360-480p
+    mn = int(os.environ.get("FAB_MIN_ALTO", "720"))
+    v1, v2 = f"bv*[height<={y['alto']}][height>={mn}][vcodec^=avc1]", f"bv*[height<={y['alto']}][height>={mn}]"
     fmt = f"{v1}+ba/{v2}+ba" if audio else f"{v1}/{v2}"
     r = subprocess.run(["yt-dlp", url, "-f", fmt, "--download-sections", f"*{desde:.1f}-{desde + L + 1.5:.1f}",
                         "-o", os.path.join(tmpdir, "c.%(ext)s"), "--no-warnings", "--no-playlist", "--quiet"] + _cookies(),
@@ -294,7 +334,14 @@ def _uno(b, entrada, y, fu, usados_global, forzar_q=None, forzar_url=None, forza
                     malo = _juzgar(destino, y)
                     if malo:
                         motivos.append(f"{v['id']} {malo}")
-                        os.remove(destino)
+                        for _ in range(10):   # 11-dic: otro proceso (panel/visor) puede tenerlo abierto un instante
+                            try:
+                                os.remove(destino)
+                                break
+                            except PermissionError:
+                                time.sleep(1)
+                        else:
+                            os.replace(destino, destino + f".malo{int(time.time())}")
                         continue
                     reg = dict(video=v["id"], desde=desde, titulo=v["titulo"], canal=v["canal"], q=qq)
                     break

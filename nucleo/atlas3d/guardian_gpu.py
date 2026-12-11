@@ -127,13 +127,33 @@ def foto():
     for r in list(raices):
         if any(a in raices for a in padres(r)):
             del raices[r]
+    # 11-dic-2026: Git bash (MSYS) pierde la cadena de padres: un turno corre `bash x.sh`, que lanza `bash y.sh` →
+    # render.py, y el bash intermedio muere; el render queda «sin turno» y el guardián lo congelaba mientras su propio
+    # turno lo esperaba (tes_dialogos_cambian, 2 h atorado). Si la cadena está ROTA (un padre que ya no existe) y la línea
+    # nombra el --yo de un turno que está «corriendo», es parte de ese turno, no un trabajo aparte.
+    def cadena_rota(p):
+        ps = padres(p)
+        ult = ps[-1] if ps else p
+        return bool(d[ult][0]) and d[ult][0] not in d
+    corriendo = {}                                         # yo -> raíz (hijo del turno) que lo corre
+    for r, t in raices.items():
+        e = cola.get(t) or {}
+        if t and e.get("estado") == "corriendo" and e.get("yo"):
+            corriendo.setdefault(e["yo"], r)
+    extra = defaultdict(list)
+    for r in [r for r, t in raices.items() if not t]:
+        c = d[r][2] or ""
+        dueno = next((raiz for yo_, raiz in corriendo.items() if re.search(rf"\b{re.escape(yo_)}\b", c)), None)
+        if dueno is not None and cadena_rota(r):
+            extra[dueno].extend(arbol(r))
+            del raices[r]
     out = {}
     for r, t in raices.items():
         ct = creado(r)
         if ct is None:
             continue
         e = cola.get(t) or {}
-        out[r] = dict(pids=arbol(r), arranque=ct, inicio_fila=e.get("inicio") or ct,
+        out[r] = dict(pids=arbol(r) + extra.get(r, []), arranque=ct, inicio_fila=e.get("inicio") or ct,
                       yo=e.get("yo") or "", desc=(d[r][2] or d[r][1])[:200])
     return out
 
@@ -156,7 +176,12 @@ def vuelta(st, seco=False):
     for k in list(cong):                                   # congelados que ya no existen (o el pid es de otro)
         r = int(k)
         if r not in trab or abs(trab[r]["arranque"] - cong[k]["arranque"]) > 1:
-            log(f"se fue el congelado {cong[k]['yo'] or r}: {cong[k]['desc'][:90]}")
+            de = next((x for x in trab if r in trab[x]["pids"]), None)
+            if de is not None and not seco:                # 11-dic: ahora es parte de otro trabajo → descongelarlo
+                n = suspender(cong[k].get("pids", []), False)
+                log(f"SUELTO {cong[k]['yo'] or r} (pid {r}, {n} procesos): es parte del turno de {trab[de]['yo'] or de}")
+            else:
+                log(f"se fue el congelado {cong[k]['yo'] or r}: {cong[k]['desc'][:90]}")
             del cong[k]
     activos = sorted((r for r in trab if str(r) not in cong), key=lambda r: trab[r]["arranque"])
     acciones = []

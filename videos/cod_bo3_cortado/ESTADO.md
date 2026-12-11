@@ -40,6 +40,7 @@
 - `C.afinidad` — dos Siervos: canto de apareamiento, ataque combinado, luto (p01b; foto = el Siervo).
 - Música: 7 pistas oficiales de BO3 Zombies nuevas en el canal (`audio/ost/_catalogo.txt`, bajadas).
 
+- ⚠ ya programado: solo si el usuario lo pide (10-dic, regla §R69 «cada ítem muestra lo que se narra»): auditoría beat por beat en `docs/auditoria_r69_10dic.md` § cod_bo3_cortado: cambiar con `bajar <scene> --rehacer --url … --desde …` los beats donde no se ve el ítem nombrado.
 ## Falta
 - [x] investigación · [x] guion · [x] voz · [x] beats/clips · [x] MG/pegatinas (4 nuevas) · [x] sonido/mezcla · [x] render · [x] miniatura Flow · [x] subida
 

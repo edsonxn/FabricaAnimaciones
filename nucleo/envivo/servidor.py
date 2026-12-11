@@ -113,7 +113,7 @@ class Directo:
             self.encendido = "arrancando"
             self.cv.notify_all()
         try:
-            if modelo in ("sonnet", "haiku"):
+            if modelo in ("opus", "sonnet", "haiku"):
                 self.modelo = modelo
             if voz_nombre:
                 clave = self._clave_voz(voz_nombre)
@@ -1225,7 +1225,7 @@ def main():
     ap = argparse.ArgumentParser(description="EN VIVO: directo generado y editado en tiempo real")
     ap.add_argument("canal", nargs="?", default="cronicas_tamriel", choices=sorted(CANALES))
     ap.add_argument("--tema", default=None)
-    ap.add_argument("--modelo", default="sonnet", help="sonnet (por defecto: mejor lore y sarcasmo, 12-17 s por bloque) | haiku (respaldo)")
+    ap.add_argument("--modelo", default="opus", help="opus (por defecto desde el 8-dic: nunca sonnet) | haiku (respaldo rápido)")
     ap.add_argument("--voz", default="Raul", help="voz OneCore de Windows: Raul, Sabina (es-MX), Pablo, Helena, Laura (es-ES) "
                                                   "| chatterbox:<voz de C:\\chatterbox_voices> (GPU, la del canal: chatterbox:Sarcastica)")
     ap.add_argument("--velocidad", type=int, default=1, help="-10..10")

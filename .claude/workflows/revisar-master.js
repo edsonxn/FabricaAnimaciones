@@ -1,15 +1,15 @@
 export const meta = {
   name: 'revisar-master',
-  description: 'Revisión LIGERA del MASTER antes de subir (4-dic): 3 lentes en Sonnet: negros/congelados/barras/cosas ajenas detectados con ffmpeg, citas y sonidos nombrados con Whisper sobre la mezcla FINAL (+ citas_audio.mp3), y datos de publicación',
+  description: 'Revisión LIGERA del MASTER antes de subir (4-dic): 3 lentes en Opus: negros/congelados/barras/cosas ajenas detectados con ffmpeg, citas y sonidos nombrados con Whisper sobre la mezcla FINAL (+ citas_audio.mp3), y datos de publicación',
   whenToUse: 'APAGADO 4-dic-2026 (RGC §R52): NO lanzar por tu cuenta; solo si el usuario lo pide por nombre. En su lugar: `fab.py <v> verificar` (corre detectores --master + hoja) y la revisión final del hilo en esfuerzo extra. Antes: args = {video, parte?}. parte "adelantado" = audio + publicación, en cuanto hay mezcla (audio/final.wav) y MIENTRAS se renderiza; parte "imagen" = solo imagen, al salir el MASTER; sin parte = las tres tras `final` + `verificar`',
   phases: [
-    { title: 'Lentes', detail: 'imagen · audio · publicación, en Sonnet; cada una comprueba su evidencia', model: 'sonnet' },
+    { title: 'Lentes', detail: 'imagen · audio · publicación, en Opus; cada una comprueba su evidencia', model: 'opus' },
   ],
 }
 
 // Uso: Workflow({scriptPath: 'C:/FabricaAnimaciones/.claude/workflows/revisar-master.js', args: {video: 'wow_bandas_9dic'}})
 // 4-dic-2026 (RGC §R52, decisión por consumo): antes 3 lentes + 3 verificadores en Opus (27-85 min). Ahora 3 lentes en
-// Sonnet sin verificador aparte; la imagen arranca con detectores de ffmpeg y no repite la revisión de promesas (ya se hizo
+// Opus (8-dic: nunca Sonnet) sin verificador aparte; la imagen arranca con detectores de ffmpeg y no repite la revisión de promesas (ya se hizo
 // antes del render); solo 'bloquea'/'importante', máximo 12 por lente.
 // 4-dic (tiempo): audio y publicación no necesitan el MASTER → se adelantan durante el render; tras el MASTER solo queda
 // la imagen (≈ 1/3 del flujo) en el camino a la subida.
@@ -41,7 +41,7 @@ log(`Parte: ${PARTE} → ${LENTES.map(l => l.k).join(', ')}`)
 phase('Lentes')
 const todo = (await parallel(LENTES.map(l => () =>
   agent(`Revisa el MASTER desde esta lente. ${l.p}
-${BASE}`, { label: `lente:${l.k}`, phase: 'Lentes', schema: HALL, model: 'sonnet', effort: l.e })
+${BASE}`, { label: `lente:${l.k}`, phase: 'Lentes', schema: HALL, model: 'opus', effort: l.e })
     .then(r => ({ lente: l.k, confirmados: r ? r.hallazgos.slice(0, 12) : [], revisado: r ? r.revisado : 'falló', archivos: r ? r.archivos : '' }))))).filter(Boolean)
 
 const conf = todo.flatMap(l => l.confirmados.map(h => ({ lente: l.lente, ...h })))

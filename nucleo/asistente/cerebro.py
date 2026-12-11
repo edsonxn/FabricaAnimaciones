@@ -370,7 +370,7 @@ class Corteza:
 class Investigador:
     """Encargos en paralelo (máx. 2 a la vez). al_terminar(n, encargo, resultado_dict|None, segundos, error)."""
 
-    def __init__(self, modelo="sonnet", al_terminar=None, al_estado=None, maximo=2):
+    def __init__(self, modelo="opus", al_terminar=None, al_estado=None, maximo=2):
         self.modelo = modelo
         self.al_terminar = al_terminar
         self.al_estado = al_estado or (lambda t: None)

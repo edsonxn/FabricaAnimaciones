@@ -35,6 +35,7 @@ la de arriba se queda: BOCW 051). Lee `SECUENCIA["recorte_por"]` de guion.py: el
 con los lados que ya tuviera (logos) conservados.
 
     python nucleo/texto_clips.py <v> [-j 4] [--clips 12,15] [--cada 0.5]   OCR + filtro → previews/texto_clips.json (+ _cajas.json)
+                                                               (9-dic: solo lee los clips nuevos o cambiados; `--de-nuevo` = todos)
     python nucleo/texto_clips.py <v> --refiltrar               re-filtra las cajas guardadas sin volver a pasar el OCR
     python nucleo/texto_clips.py <v> --sin-recorte             no mira el recorte_por de guion.py (todo lo hallado cuenta)
     python nucleo/texto_clips.py <v> --todo                    como antes: TODO el texto, HUD incluido
@@ -299,7 +300,24 @@ def clip(ruta, cada=1.0):
         # (BOCW .169/.169, Terminus .056/.056); una sola abajo es suelo oscuro (BO4 013: 0/.056) y > 30 % es de noche
         fa, fb = [sorted(x[k] for x in franjas)[len(franjas) // 2] for k in (0, 1)]
         info["franjas"] = [fa, fb] if FRANJA_MIN <= min(fa, fb) and max(fa, fb) <= .3 and abs(fa - fb) <= .03 else [0, 0]
+    info["mtime"] = os.path.getmtime(ruta)   # 9-dic: para saltarlo la próxima vez si el clip no cambió
     return os.path.basename(ruta)[:-4], info
+
+
+def _al_dia(info, ruta, t_cajas, cada):
+    """¿Las cajas guardadas de este clip siguen valiendo? Mismo `cada`, con franjas medidas y el clip sin cambiar desde que se
+    leyó (`mtime` guardado; las cajas de antes del 9-dic no lo traen: valen si el clip es anterior al archivo de cajas)."""
+    if not info or info.get("cada", 1.0) != cada or "franjas" not in info:
+        return False
+    m = os.path.getmtime(ruta)
+    return abs(info["mtime"] - m) < 1e-3 if "mtime" in info else m < t_cajas
+
+
+def _guarda(cajas, ruta):
+    tmp = ruta + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(cajas, f, ensure_ascii=False)
+    os.replace(tmp, ruta)
 
 
 def main():
@@ -320,15 +338,29 @@ def main():
         if "--clips" in a:
             quiero = {f"scene-{int(x):03d}.mp4" for x in a[a.index("--clips") + 1].split(",")}
             clips = [c for c in clips if c in quiero]
-        try:  # con --clips se conservan las cajas del resto de clips
-            cajas = json.load(open(ruta_cajas, encoding="utf-8")) if "--clips" in a else {}
+        try:  # se conservan las cajas de los clips que no se vuelven a leer
+            cajas = json.load(open(ruta_cajas, encoding="utf-8"))
+            t_cajas = os.path.getmtime(ruta_cajas)
         except (OSError, ValueError):
-            cajas = {}
-        with ProcessPoolExecutor(j) as ex:
-            for nombre, info in ex.map(functools.partial(clip, cada=cada), [os.path.join(med, c) for c in clips]):
-                cajas[nombre] = info
+            cajas, t_cajas = {}, 0
+        if "--clips" not in a:
+            # 9-dic-2026 (wow_oro_60: el `chequeo` §6 tardó ~40 min releyendo los 186 clips tras rehacer unos cuantos): sin --clips
+            # solo se leen los clips nuevos o cambiados; `--de-nuevo` = todos. Las cajas de clips que ya no están se tiran.
+            cajas = {k: i for k, i in cajas.items() if k + ".mp4" in clips}
+            if "--de-nuevo" not in a:
+                clips = [c for c in clips if not _al_dia(cajas.get(c[:-4]), os.path.join(med, c), t_cajas, cada)]
+        for c in clips:   # lo que se relee pierde sus cajas viejas: un guardado parcial nunca las da por buenas
+            cajas.pop(c[:-4], None)
         os.makedirs(prev, exist_ok=True)
-        json.dump(cajas, open(ruta_cajas, "w", encoding="utf-8"), ensure_ascii=False)
+        print(f"OCR: {len(clips)} clips por leer ({len(cajas)} ya leídos y sin cambios)", file=sys.stderr, flush=True)
+        with ProcessPoolExecutor(j) as ex:
+            for k, (nombre, info) in enumerate(ex.map(functools.partial(clip, cada=cada),
+                                                      [os.path.join(med, c) for c in clips]), 1):
+                cajas[nombre] = info
+                print(f"  OCR {k}/{len(clips)} {nombre}", file=sys.stderr, flush=True)
+                if k % 10 == 0:   # guardado parcial: si se corta, lo leído no se pierde
+                    _guarda(cajas, ruta_cajas)
+        _guarda(cajas, ruta_cajas)
     sal = os.path.join(prev, "texto_clips.json")
     if todo:
         res = {k: h for k in sorted(cajas) for h in [filtrar(cajas[k], True)] if h}

@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: cronicas_tamriel · Short vertical (#Shorts, no cuenta para el hueco)
 - estilo: COMPILACIÓN vertical de gameplay propio (Jugando Skyrim con IA / Mantella) + zoom a la cara del NPC + edición meme · sin voz nueva
-- etapa: SUBIDO y programado (vie 20-nov 19:30 CDMX), aVWHrbiiXl4
-- siguiente: cuando sea público, «Vídeo relacionado» = jG9LnSPKxPw en Studio; medir a 7 días (≈ 27-nov)
+- etapa: BORRADO de YouTube (aVWHrbiiXl4 ya no existe al 17-nov; lo quitó el usuario en Studio) · MASTER local intacto
+- siguiente: NINGUNO. El usuario lo borró a propósito y se queda fuera (17-nov-2026); no resubir.
 
 ## Sesiones
 - alias: short de Embry, short de los mejores momentos de Skyrim con IA

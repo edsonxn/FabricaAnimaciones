@@ -38,7 +38,15 @@
    "md5": "d0ab22e08caa9dd39164c002bd10e971",
    "prompt": "Deck of playing cards being shuffled and riffled quickly",
    "dur": 2.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "baraja",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "agotado_cortisol__cajon": {
    "id": "agotado_cortisol__cajon",
@@ -254,7 +262,15 @@
    "md5": "bc74c68dfa9fd2ec54333560681508b0",
    "prompt": "Giant iron weight slamming onto a wooden stage, deep thud and wood creak, cartoon",
    "dur": 3.0,
-   "canal": "cronicas_gaming"
+   "canal": "cronicas_gaming",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "golpe_mesa",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo__aparece": {
    "id": "duo_promo__aparece",
@@ -264,7 +280,15 @@
    "md5": "d594b0b4654034236f13f5fa7a09ef90",
    "prompt": "Very soft UI swish of cards appearing, light and subtle",
    "dur": 0.6,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "cinta",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo__aviso": {
    "id": "duo_promo__aviso",
@@ -284,7 +308,15 @@
    "md5": "712a31d482aca55211b582cdf504cfb7",
    "prompt": "Soft bubbly chat message pop, friendly mobile messenger notification blip, very short, clean",
    "dur": 0.48,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "informe_fabrica",
+     "canal": "",
+     "nombre": "burbuja_1",
+     "fecha": "2026-12-03"
+    }
+   ]
   },
   "duo_promo__burbuja_b": {
    "id": "duo_promo__burbuja_b",
@@ -304,7 +336,15 @@
    "md5": "eb6c22b906c003723617c87f2d6f5c89",
    "prompt": "Satisfying bright UI checkmark ding, task completed, mobile app, short",
    "dur": 0.68,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "informe_fabrica",
+     "canal": "",
+     "nombre": "listo",
+     "fecha": "2026-12-03"
+    }
+   ]
   },
   "duo_promo__check_2": {
    "id": "duo_promo__check_2",
@@ -344,7 +384,21 @@
    "md5": "b1739f920b2f094557c5a4de3fd8cdf5",
    "prompt": "Cute soft heart pop, warm bubbly UI like sound, short",
    "dur": 0.6,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "pupila",
+     "fecha": "2026-11-30"
+    },
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "corazon",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo__final": {
    "id": "duo_promo__final",
@@ -412,7 +466,15 @@
    "md5": "3891d6c822c611174868c87852e64b0b",
    "prompt": "Soft UI tab switch click, smooth, short",
    "dur": 0.48,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "fichas",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo__remolino": {
    "id": "duo_promo__remolino",
@@ -452,7 +514,15 @@
    "md5": "45a808903a4db2f802233dfa5febd8e8",
    "prompt": "Ceramic tea mug gently set on a wooden table with a soft clink",
    "dur": 0.68,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "plato1",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo__tic": {
    "id": "duo_promo__tic",
@@ -462,7 +532,15 @@
    "md5": "64f21d6269d339639c8f95a26420ce57",
    "prompt": "Fast soft clock ticking, gentle, close",
    "dur": 1.2,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "reloj",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo__toque": {
    "id": "duo_promo__toque",
@@ -546,7 +624,15 @@
    "md5": "b4706d17bf94742f5852e06d1ff4d9e1",
    "prompt": "Wooden toy block dropping onto a stack, solid soft clack",
    "dur": 0.48,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "letras",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo_60__boton": {
    "id": "duo_promo_60__boton",
@@ -579,6 +665,18 @@
      "canal": "cronopapel",
      "nombre": "brillo_1",
      "fecha": "2026-10-22"
+    },
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "brillo",
+     "fecha": "2026-11-30"
+    },
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "destello",
+     "fecha": "2026-12-10"
     }
    ]
   },
@@ -734,7 +832,15 @@
    "md5": "689f700ffc987a2969ed405fb0ebce08",
    "prompt": "Magical time lapse swirl, wind and twinkling chimes rising and falling",
    "dur": 1.28,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "tiempo",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo_60__ding": {
    "id": "duo_promo_60__ding",
@@ -881,6 +987,12 @@
      "canal": "cronopapel",
      "nombre": "escribir_2",
      "fecha": "2026-10-22"
+    },
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "trazo",
+     "fecha": "2026-12-10"
     }
    ]
   },
@@ -1000,7 +1112,15 @@
    "md5": "90cc1d47c18e10f6597948fade4c62bc",
    "prompt": "Light paper-like swish of a screen sliding sideways, mobile app, short",
    "dur": 0.48,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "cortina1",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo_60__pestana": {
    "id": "duo_promo_60__pestana",
@@ -1030,7 +1150,15 @@
    "md5": "972a3f3ad07b0ebfe95fd7bda507a44a",
    "prompt": "Ceramic plate set down gently on a table with a fork clink",
    "dur": 0.6,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "plato2",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo_60__pop_a": {
    "id": "duo_promo_60__pop_a",
@@ -1047,6 +1175,12 @@
      "canal": "ninguno",
      "nombre": "pop_a",
      "fecha": "2026-10-22"
+    },
+    {
+     "video": "informe_fabrica",
+     "canal": "",
+     "nombre": "pop_1",
+     "fecha": "2026-12-03"
     }
    ]
   },
@@ -1146,7 +1280,15 @@
    "md5": "5d88274fb9bfbcedbe4af7664f307bd7",
    "prompt": "Soft phone keyboard typing four taps",
    "dur": 0.6,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "teclea",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "duo_promo_60__tictac": {
    "id": "duo_promo_60__tictac",
@@ -1156,7 +1298,15 @@
    "md5": "8311eccadf87fdced26c11f7d7f1dfe9",
    "prompt": "Fast soft clock ticking speeding up, time passing, gentle",
    "dur": 1.6,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "jch_poda_arboles",
+     "canal": "ninguno",
+     "nombre": "tictac",
+     "fecha": "2026-12-01"
+    }
+   ]
   },
   "duo_promo_60__toque": {
    "id": "duo_promo_60__toque",
@@ -1338,7 +1488,15 @@
    "md5": "42f504903d62af2d42a332bfa1cad0bc",
    "prompt": "Splash of cold water in a bowl with ice cubes clinking",
    "dur": 3.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "hielo",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "estres_cuerpo__alarma": {
    "id": "estres_cuerpo__alarma",
@@ -1428,7 +1586,15 @@
    "md5": "126e52df0c91adba0505ac470d753975",
    "prompt": "Single water drop falling from a glass dropper, clean plink",
    "dur": 1.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "jch_topes_54",
+     "canal": "ninguno",
+     "nombre": "gota",
+     "fecha": "2026-12-03"
+    }
+   ]
   },
   "estres_cuerpo__jadeo": {
    "id": "estres_cuerpo__jadeo",
@@ -1654,7 +1820,15 @@
    "md5": "776c19861a26e060f9cd6a22bbc8f879",
    "prompt": "Brisk footsteps walking quickly on a wooden floor, a few seconds",
    "dur": 4.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "pasos",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "freno_enojo__tension": {
    "id": "freno_enojo__tension",
@@ -1754,7 +1928,21 @@
    "md5": "2a692663597aff886ff041363f474b45",
    "prompt": "A flock of doves bursting out and flying away, loud wing flapping, close",
    "dur": 3.0,
-   "canal": ""
+   "canal": "",
+   "usos": [
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "despegue",
+     "fecha": "2026-11-30"
+    },
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "palomas",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "got_joffrey__subida": {
    "id": "got_joffrey__subida",
@@ -1831,6 +2019,12 @@
      "canal": "edsonxn",
      "nombre": "boing",
      "fecha": "2026-11-05"
+    },
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "duda",
+     "fecha": "2026-12-10"
     }
    ]
   },
@@ -1852,7 +2046,15 @@
    "md5": "3a6c082be64ab3f0b7363e7279dfab8b",
    "prompt": "Cartoon rope stretching and creaking then a boing spring",
    "dur": 2.0,
-   "canal": ""
+   "canal": "",
+   "usos": [
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "cable",
+     "fecha": "2026-11-30"
+    }
+   ]
   },
   "guason_fumado__dun_dun": {
    "id": "guason_fumado__dun_dun",
@@ -2059,6 +2261,12 @@
      "canal": "cronicas_tamriel",
      "nombre": "bruh",
      "fecha": "2026-11-17"
+    },
+    {
+     "video": "cel_emus",
+     "canal": "",
+     "nombre": "trombon",
+     "fecha": "2026-11-27"
     }
    ]
   },
@@ -2208,7 +2416,15 @@
    "md5": "a8bd0771701bf765a2e2b799e99e353e",
    "prompt": "A rooster crowing at dawn in the countryside, slightly distant",
    "dur": 4.0,
-   "canal": "ninguno"
+   "canal": "ninguno",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "gallo",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "la_sena__grillos": {
    "id": "la_sena__grillos",
@@ -2258,7 +2474,15 @@
    "md5": "a82a6f8fe0f0688d482d932ffd35700e",
    "prompt": "Peaceful small town evening ambience: distant birds, children playing far away, a faraway rooster, soft breeze",
    "dur": 16.0,
-   "canal": "ninguno"
+   "canal": "ninguno",
+   "usos": [
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "tarde",
+     "fecha": "2026-11-30"
+    }
+   ]
   },
   "la_sena__troca": {
    "id": "la_sena__troca",
@@ -3069,6 +3293,18 @@
      "canal": "t_menos_cero",
      "nombre": "sello_1",
      "fecha": "2026-11-20"
+    },
+    {
+     "video": "wow_raros_20_50",
+     "canal": "cronicas_warcraft",
+     "nombre": "sello",
+     "fecha": "2026-12-10"
+    },
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "sello",
+     "fecha": "2026-12-10"
     }
    ]
   },
@@ -3292,7 +3528,15 @@
    "md5": "84d1e224201996b97d8308ebeb8ab8ee",
    "prompt": "Handful of gold coins pouring into a leather pouch, medieval fantasy",
    "dur": 2.0,
-   "canal": "cronicas_tamriel"
+   "canal": "cronicas_tamriel",
+   "usos": [
+    {
+     "video": "wow_raros_20_50",
+     "canal": "cronicas_warcraft",
+     "nombre": "monedas",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "tes_exploits_rotos__olla": {
    "id": "tes_exploits_rotos__olla",
@@ -3362,7 +3606,15 @@
    "md5": "08fb82c522cd8858f18d5772c9180bd0",
    "prompt": "Heavy iron chain link snapping and breaking, metallic clank",
    "dur": 2.0,
-   "canal": "cronicas_tamriel"
+   "canal": "cronicas_tamriel",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "cadena",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "tes_misiones_nunca__cerrojo": {
    "id": "tes_misiones_nunca__cerrojo",
@@ -3405,6 +3657,12 @@
      "canal": "cronicas_gaming",
      "nombre": "sello",
      "fecha": "2026-10-23"
+    },
+    {
+     "video": "hera_dart_crater",
+     "canal": "t_menos_cero",
+     "nombre": "sello_2",
+     "fecha": "2026-11-26"
     }
    ]
   },
@@ -3712,7 +3970,15 @@
    "md5": "d7dda0692bd989fcc1cd4e4361c28573",
    "prompt": "Comic heavy body thud into dry grass with a puff of dust",
    "dur": 2.0,
-   "canal": "sin"
+   "canal": "sin",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "caballazo",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "wow_estofado_poniente__jabali": {
    "id": "wow_estofado_poniente__jabali",
@@ -3792,7 +4058,15 @@
    "md5": "3589146fdcc043efc9e7893a885a9505",
    "prompt": "Hot spring bubbling softly in a snowy forest, gentle steam hiss, cold wind",
    "dur": 10.0,
-   "canal": "cronicas_warcraft"
+   "canal": "cronicas_warcraft",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "vapor",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "wow_tres_noches__almas": {
    "id": "wow_tres_noches__almas",
@@ -3860,7 +4134,15 @@
    "md5": "bee088098e6bd50657a58f3e9284eda5",
    "prompt": "Wooden crate lid pried open with a creak and a sickly hiss of gas escaping",
    "dur": 2.0,
-   "canal": "cronicas_warcraft"
+   "canal": "cronicas_warcraft",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "techo",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "wow_tres_noches__caja_musica": {
    "id": "wow_tres_noches__caja_musica",
@@ -3940,7 +4222,15 @@
    "md5": "84918962a2e4c713c1ed4324cc51d295",
    "prompt": "Rushing whoosh of passing through a magic portal, wind and arcane shimmer",
    "dur": 1.48,
-   "canal": "cronicas_warcraft"
+   "canal": "cronicas_warcraft",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "brillo",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "wow_tres_noches__cuervos": {
    "id": "wow_tres_noches__cuervos",
@@ -4008,7 +4298,15 @@
    "md5": "10d2c76c936b302caa1cbdf6c9aa7dc8",
    "prompt": "Sickly poison gas hissing and bubbling, wet and toxic",
    "dur": 2.48,
-   "canal": "cronicas_warcraft"
+   "canal": "cronicas_warcraft",
+   "usos": [
+    {
+     "video": "asteroides_tocados",
+     "canal": "t_menos_cero",
+     "nombre": "gas",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "wow_tres_noches__globo": {
    "id": "wow_tres_noches__globo",
@@ -4078,7 +4376,15 @@
    "md5": "b66da6f01e0d8056e2d9de91791507d7",
    "prompt": "Stone tombstones sinking into the ground, low rumble and grinding, short",
    "dur": 1.6,
-   "canal": "cronicas_warcraft"
+   "canal": "cronicas_warcraft",
+   "usos": [
+    {
+     "video": "jch_topes_54",
+     "canal": "ninguno",
+     "nombre": "hundir",
+     "fecha": "2026-12-03"
+    }
+   ]
   },
   "wow_tres_noches__jaula": {
    "id": "wow_tres_noches__jaula",
@@ -4158,7 +4464,15 @@
    "md5": "fe6165f98d2cbe6d1950c3f012b2091f",
    "prompt": "Many gold coins spilling and scattering across cobblestones",
    "dur": 2.0,
-   "canal": "cronicas_warcraft"
+   "canal": "cronicas_warcraft",
+   "usos": [
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "tesoro",
+     "fecha": "2026-11-30"
+    }
+   ]
   },
   "wow_tres_noches__mordisco": {
    "id": "wow_tres_noches__mordisco",
@@ -4255,6 +4569,12 @@
      "canal": "bitacora_perdida",
      "nombre": "pluma_papel",
      "fecha": "2026-11-04"
+    },
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "pluma",
+     "fecha": "2026-12-10"
     }
    ]
   },
@@ -4366,7 +4686,15 @@
    "md5": "0bfd7b163c41ecb438af5c13aed58e70",
    "prompt": "Three slow deep tribal war drum hits in a jungle temple, reverberant",
    "dur": 3.0,
-   "canal": "cronicas_warcraft"
+   "canal": "cronicas_warcraft",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "cacique",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "wow_tres_noches__teclado": {
    "id": "wow_tres_noches__teclado",
@@ -4754,7 +5082,15 @@
    "md5": "d6bffca7fad3504aa54e20973340ecde",
    "prompt": "",
    "dur": 0.6,
-   "canal": "cronopapel"
+   "canal": "cronopapel",
+   "usos": [
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "clink",
+     "fecha": "2026-11-30"
+    }
+   ]
   },
   "historia_aguascalientes__crece_1": {
    "id": "historia_aguascalientes__crece_1",
@@ -5132,7 +5468,15 @@
    "md5": "219d637dc40ee7139cdb74181b752a37",
    "prompt": "Gentle cartoon underwater bubbles rising, soft bloops",
    "dur": 2.0,
-   "canal": "wild_next_door"
+   "canal": "wild_next_door",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "pops_casas",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "arana_escusado__despierta_esc": {
    "id": "arana_escusado__despierta_esc",
@@ -5352,7 +5696,15 @@
    "md5": "8111bd674b1a6c439436a026f3de8504",
    "prompt": "Long hissing aerosol bug spray can blast, comic",
    "dur": 3.0,
-   "canal": "wild_next_door"
+   "canal": "wild_next_door",
+   "usos": [
+    {
+     "video": "campana_dc_topes_parejos",
+     "canal": "",
+     "nombre": "pintura",
+     "fecha": "2026-11-28"
+    }
+   ]
   },
   "hormigas_cocina_short__esponja_short_hor": {
    "id": "hormigas_cocina_short__esponja_short_hor",
@@ -5840,7 +6192,15 @@
    "md5": "20ac44d9618b2d732010b02bd763a12c",
    "prompt": "",
    "dur": 0.6,
-   "canal": "cronopapel"
+   "canal": "cronopapel",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "pin",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "tequisquiapan__pop_3": {
    "id": "tequisquiapan__pop_3",
@@ -5968,7 +6328,15 @@
    "md5": "86fcd3df28d11cb457cb6fc9653038da",
    "prompt": "Single soft distant church bell toll at dusk, long gentle decay",
    "dur": 4.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "prueba_aves_conscientes",
+     "canal": "",
+     "nombre": "campana",
+     "fecha": "2026-11-30"
+    }
+   ]
   },
   "duelo_cuerpo__engranes": {
    "id": "duelo_cuerpo__engranes",
@@ -6186,7 +6554,15 @@
    "md5": "80ae3396e02ae97e976b18c469acf0e1",
    "prompt": "Gentle stream of water trickling over smooth stones, close and calm",
    "dur": 4.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "rio",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "despertar_3am__cafe_manana": {
    "id": "despertar_3am__cafe_manana",
@@ -6196,7 +6572,15 @@
    "md5": "5bf2f375a3e06e2a0771139a4d6eeed9",
    "prompt": "Morning kitchen, coffee poured into a ceramic cup, birds chirping outside",
    "dur": 3.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "manana",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "despertar_3am__canon": {
    "id": "despertar_3am__canon",
@@ -6206,7 +6590,15 @@
    "md5": "d9e9cae50c4e189647c82d251d44ce4e",
    "prompt": "Cold wind blowing across a deep empty canyon at night, hollow and lonely",
    "dur": 4.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "viento",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "despertar_3am__chimenea": {
    "id": "despertar_3am__chimenea",
@@ -6246,7 +6638,15 @@
    "md5": "51a49ad603a2eec98e23f2ddb64c8ab5",
    "prompt": "Cat purring softly while asleep, close and gentle",
    "dur": 3.0,
-   "canal": "cuerpo_en_neon"
+   "canal": "cuerpo_en_neon",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "gato",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "despertar_3am__grillos": {
    "id": "despertar_3am__grillos",
@@ -6456,7 +6856,15 @@
    "md5": "64ee67a842013e7b7e240b5d044bd564",
    "prompt": "A heavy wax seal stamp slammed onto old parchment, sharp thud with a paper rustle",
    "dur": 2.0,
-   "canal": "runa_caida"
+   "canal": "runa_caida",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "cera",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "heredera_cap2__campana": {
    "id": "heredera_cap2__campana",
@@ -6496,7 +6904,15 @@
    "md5": "5805928c86eba1bfcfa8fe5cf4a888cb",
    "prompt": "A distant rolling thunder at night over the countryside, low and ominous",
    "dur": 5.0,
-   "canal": "p"
+   "canal": "p",
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "canal": "cronopapel",
+     "nombre": "trueno",
+     "fecha": "2026-11-23"
+    }
+   ]
   },
   "heredera_cap2__viento": {
    "id": "heredera_cap2__viento",
@@ -6596,7 +7012,15 @@
    "md5": "53da2bb4ed65084e2975fb92d85c84a1",
    "prompt": "A sheet of paper being crumpled angrily in a fist, close",
    "dur": 1.48,
-   "canal": "p"
+   "canal": "p",
+   "usos": [
+    {
+     "video": "historia_aztecas",
+     "canal": "cronopapel",
+     "nombre": "papel_1",
+     "fecha": "2026-11-23"
+    }
+   ]
   },
   "novela_altar__sting": {
    "id": "novela_altar__sting",
@@ -6863,6 +7287,12 @@
      "canal": "t_menos_cero",
      "nombre": "sello_1",
      "fecha": "2026-11-14"
+    },
+    {
+     "video": "historia_aztecas",
+     "canal": "cronopapel",
+     "nombre": "sello_1",
+     "fecha": "2026-11-23"
     }
    ]
   },
@@ -6874,7 +7304,15 @@
    "md5": "a70b96e2b06db5b4d0fb8970827f9bb1",
    "prompt": "Swarm of cartoon bees buzzing around a honey hive, playful 90s platformer",
    "dur": 3.0,
-   "canal": "cronicas_gaming"
+   "canal": "cronicas_gaming",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "abejas",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "er_melina_atrocidades__cadenas": {
    "id": "er_melina_atrocidades__cadenas",
@@ -7062,7 +7500,15 @@
    "md5": "d7a217574a048d828921e1809fc7df86",
    "prompt": "A volley of heavy spears whooshing and thudding into armor, then a deep gravitational hum, dark fantasy",
    "dur": 3.0,
-   "canal": "runa_caida"
+   "canal": "runa_caida",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "flechas",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "bt_mundos_ranking__bt_correcto": {
    "id": "bt_mundos_ranking__bt_correcto",
@@ -7372,7 +7818,15 @@
    "md5": "ab3e39320fcebb88d43c8f21b80387ce",
    "prompt": "Fast whip pan whoosh, airy and short, no reverb",
    "dur": 1.0,
-   "canal": "edsonxn"
+   "canal": "edsonxn",
+   "usos": [
+    {
+     "video": "cel_emus",
+     "canal": "",
+     "nombre": "whoosh_1",
+     "fecha": "2026-11-27"
+    }
+   ]
   },
   "robotaller_mes1__latigo2": {
    "id": "robotaller_mes1__latigo2",
@@ -7412,7 +7866,15 @@
    "md5": "b7ba3a9c96aa4bcaba1191718db32c2d",
    "prompt": "",
    "dur": 2.0,
-   "canal": "edsonxn"
+   "canal": "edsonxn",
+   "usos": [
+    {
+     "video": "jch_topes_54",
+     "canal": "ninguno",
+     "nombre": "monitor",
+     "fecha": "2026-12-03"
+    }
+   ]
   },
   "robotaller_mes1__sube": {
    "id": "robotaller_mes1__sube",
@@ -7442,7 +7904,15 @@
    "md5": "382ab813daf6c2264435600dfa582ab3",
    "prompt": "Quick zoom-in whoosh rising in pitch, short digital swell",
    "dur": 1.0,
-   "canal": "edsonxn"
+   "canal": "edsonxn",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "lupa",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "robotaller_mes1__zum2": {
    "id": "robotaller_mes1__zum2",
@@ -8282,7 +8752,21 @@
    "md5": "dcc3f08ba677404150da393220a3e638",
    "prompt": "Cartoon computer error honk, two short low beeps, dry",
    "dur": 1.0,
-   "canal": "edsonxn"
+   "canal": "edsonxn",
+   "usos": [
+    {
+     "video": "informe_fabrica",
+     "canal": "",
+     "nombre": "error",
+     "fecha": "2026-12-03"
+    },
+    {
+     "video": "mx_sin_efectivo",
+     "canal": "ninguno",
+     "nombre": "error",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "robotaller_n64__fanfarria": {
    "id": "robotaller_n64__fanfarria",
@@ -8382,7 +8866,15 @@
    "md5": "e9e7d4057c3f6f449fc73eb5ae099393",
    "prompt": "Fast burst of typing on a laptop keyboard, eight quick keystrokes, close and dry",
    "dur": 2.0,
-   "canal": "edsonxn"
+   "canal": "edsonxn",
+   "usos": [
+    {
+     "video": "informe_fabrica",
+     "canal": "",
+     "nombre": "teclas",
+     "fecha": "2026-12-03"
+    }
+   ]
   },
   "wow_objetos_secretos_forever__mision_aceptada": {
    "id": "wow_objetos_secretos_forever__mision_aceptada",
@@ -10052,7 +10544,15 @@
    "md5": "16fa637b6847cb9574b1fa29eea16a9e",
    "prompt": "Small Mexican town church bell ringing twice in the distance, outdoor",
    "dur": 3.0,
-   "canal": "ninguno"
+   "canal": "ninguno",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "campana",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "jch_gorditas__cruje": {
    "id": "jch_gorditas__cruje",
@@ -10072,7 +10572,15 @@
    "md5": "1455de1f4e81fb33e54167409cceebed",
    "prompt": "Old mechanical counter flipping numbers quickly, short ratchet clicks",
    "dur": 1.48,
-   "canal": "ninguno"
+   "canal": "ninguno",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "altimetro",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "jch_gorditas__fritura": {
    "id": "jch_gorditas__fritura",
@@ -10139,6 +10647,12 @@
      "canal": "t_menos_cero",
      "nombre": "sello_2",
      "fecha": "2026-11-14"
+    },
+    {
+     "video": "historia_aztecas",
+     "canal": "cronopapel",
+     "nombre": "sello_2",
+     "fecha": "2026-11-23"
     }
    ]
   },
@@ -11488,7 +12002,15 @@
    "md5": "3ba9ac65be9015a5b25d984ffd9c000b",
    "prompt": "Crackling brush fire flames, short",
    "dur": 2.0,
-   "canal": ""
+   "canal": "",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "fogata",
+     "fecha": "2026-12-10"
+    }
+   ]
   },
   "jchn_261119_pino_azul__nj_golpe": {
    "id": "jchn_261119_pino_azul__nj_golpe",
@@ -11518,7 +12040,15 @@
    "md5": "c8275e9a9676d66eb7eaa91ca0982527",
    "prompt": "Rubber stamp slammed hard on paper on a wooden desk, single thud",
    "dur": 1.2,
-   "canal": ""
+   "canal": "",
+   "usos": [
+    {
+     "video": "hera_dart_crater",
+     "canal": "t_menos_cero",
+     "nombre": "sello_1",
+     "fecha": "2026-11-26"
+    }
+   ]
   },
   "jchn_261119_pino_azul__nj_tension": {
    "id": "jchn_261119_pino_azul__nj_tension",
@@ -11608,7 +12138,15 @@
    "md5": "38d124fd9624f73fb1d1be830d78fab1",
    "prompt": "Rubber stamp hitting paper hard, single thud",
    "dur": 1.0,
-   "canal": "mil_por_minuto"
+   "canal": "mil_por_minuto",
+   "usos": [
+    {
+     "video": "jch_poda_arboles",
+     "canal": "ninguno",
+     "nombre": "sello_2",
+     "fecha": "2026-12-01"
+    }
+   ]
   },
   "starship_33_motores__alarma": {
    "id": "starship_33_motores__alarma",
@@ -11869,7 +12407,2667 @@
    "prompt": "Old 1950s tube radio tuning static crackle, brief swing music fragment through static, no vocals",
    "dur": 2.0,
    "canal": "cronicas_tamriel"
+  },
+  "cod_mandela_zombies__s_dentista": {
+   "id": "cod_mandela_zombies__s_dentista",
+   "video": "cod_mandela_zombies",
+   "nombre": "s_dentista",
+   "archivo": "cod_mandela_zombies__s_dentista.mp3",
+   "md5": "da4bcf2194ea0f349d74e2240474a47c",
+   "prompt": "",
+   "dur": 4.2,
+   "canal": "cronicas_cod"
+  },
+  "cod_mandela_zombies__s_nikolai": {
+   "id": "cod_mandela_zombies__s_nikolai",
+   "video": "cod_mandela_zombies",
+   "nombre": "s_nikolai",
+   "archivo": "cod_mandela_zombies__s_nikolai.mp3",
+   "md5": "f4138241868bdc6e417e03cf688bb04d",
+   "prompt": "",
+   "dur": 5.9,
+   "canal": "cronicas_cod"
+  },
+  "cod_mandela_zombies__s_nixon": {
+   "id": "cod_mandela_zombies__s_nixon",
+   "video": "cod_mandela_zombies",
+   "nombre": "s_nixon",
+   "archivo": "cod_mandela_zombies__s_nixon.mp3",
+   "md5": "6488c76e6b7114079a6ea448a956b24e",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronicas_cod"
+  },
+  "cod_mandela_zombies__s_raygun": {
+   "id": "cod_mandela_zombies__s_raygun",
+   "video": "cod_mandela_zombies",
+   "nombre": "s_raygun",
+   "archivo": "cod_mandela_zombies__s_raygun.mp3",
+   "md5": "2b36f5cc54bc1f2271044cfbe12257ea",
+   "prompt": "",
+   "dur": 3.5,
+   "canal": "cronicas_cod"
+  },
+  "cod_protagonistas__s_bell": {
+   "id": "cod_protagonistas__s_bell",
+   "video": "cod_protagonistas",
+   "nombre": "s_bell",
+   "archivo": "cod_protagonistas__s_bell.mp3",
+   "md5": "f14ff5f222b89f79da17abd1ac1a3cc2",
+   "prompt": "",
+   "dur": 1.9,
+   "canal": "cronicas_cod"
+  },
+  "cod_protagonistas__s_gaz": {
+   "id": "cod_protagonistas__s_gaz",
+   "video": "cod_protagonistas",
+   "nombre": "s_gaz",
+   "archivo": "cod_protagonistas__s_gaz.mp3",
+   "md5": "2afbdedc1021545603e86ae5c35e03fc",
+   "prompt": "",
+   "dur": 3.6,
+   "canal": "cronicas_cod"
+  },
+  "cod_protagonistas__s_loose": {
+   "id": "cod_protagonistas__s_loose",
+   "video": "cod_protagonistas",
+   "nombre": "s_loose",
+   "archivo": "cod_protagonistas__s_loose.mp3",
+   "md5": "ce02d4e6c91515b6cd8cda106f54daf5",
+   "prompt": "",
+   "dur": 2.5,
+   "canal": "cronicas_cod"
+  },
+  "cod_protagonistas__s_price": {
+   "id": "cod_protagonistas__s_price",
+   "video": "cod_protagonistas",
+   "nombre": "s_price",
+   "archivo": "cod_protagonistas__s_price.mp3",
+   "md5": "069fb1ef84a91f47ae78405ee70c544c",
+   "prompt": "",
+   "dur": 7.4,
+   "canal": "cronicas_cod"
+  },
+  "cod_protagonistas__s_reznov": {
+   "id": "cod_protagonistas__s_reznov",
+   "video": "cod_protagonistas",
+   "nombre": "s_reznov",
+   "archivo": "cod_protagonistas__s_reznov.mp3",
+   "md5": "14543e2b3faa67ed8c906ca39eb60847",
+   "prompt": "",
+   "dur": 2.7,
+   "canal": "cronicas_cod"
+  },
+  "cod_protagonistas__s_soap": {
+   "id": "cod_protagonistas__s_soap",
+   "video": "cod_protagonistas",
+   "nombre": "s_soap",
+   "archivo": "cod_protagonistas__s_soap.mp3",
+   "md5": "994159a304eb3e47eb71b38f94e1bc69",
+   "prompt": "",
+   "dur": 4.8,
+   "canal": "cronicas_cod"
+  },
+  "cod_protagonistas__s_soap23": {
+   "id": "cod_protagonistas__s_soap23",
+   "video": "cod_protagonistas",
+   "nombre": "s_soap23",
+   "archivo": "cod_protagonistas__s_soap23.mp3",
+   "md5": "3963cb895a4ddd234c6f02f2a366d29b",
+   "prompt": "",
+   "dur": 3.9,
+   "canal": "cronicas_cod"
+  },
+  "duo30_lienzo__agua": {
+   "id": "duo30_lienzo__agua",
+   "video": "duo30_lienzo",
+   "nombre": "agua",
+   "archivo": "duo30_lienzo__agua.mp3",
+   "md5": "53c85b69a2819ea748ce6e608a65e9c7",
+   "prompt": "Swimming pool water filling with a gentle splash and bubbles, cartoon game, short",
+   "dur": 1.0,
+   "canal": "sin"
+  },
+  "duo30_lienzo__arrastre": {
+   "id": "duo30_lienzo__arrastre",
+   "video": "duo30_lienzo",
+   "nombre": "arrastre",
+   "archivo": "duo30_lienzo__arrastre.mp3",
+   "md5": "b302d4efab7ed07e962d2b7bf77d072f",
+   "prompt": "Soft airy drag and drop swoosh in a cozy mobile building game, light",
+   "dur": 0.68,
+   "canal": "sin"
+  },
+  "duo30_lienzo__borrar": {
+   "id": "duo30_lienzo__borrar",
+   "video": "duo30_lienzo",
+   "nombre": "borrar",
+   "archivo": "duo30_lienzo__borrar.mp3",
+   "md5": "78f73680451a925a96f0c431866723b1",
+   "prompt": "Soft whoosh wipe clearing a drawing, airy eraser swish, clean",
+   "dur": 0.68,
+   "canal": "sin"
+  },
+  "duo30_lienzo__clavo": {
+   "id": "duo30_lienzo__clavo",
+   "video": "duo30_lienzo",
+   "nombre": "clavo",
+   "archivo": "duo30_lienzo__clavo.mp3",
+   "md5": "d8cfac1f13831b368bf521c486b5c9a2",
+   "prompt": "Picture frame hung on a nail, light wooden knock and a small wobble rattle",
+   "dur": 0.68,
+   "canal": "sin"
+  },
+  "duo30_lienzo__columpio": {
+   "id": "duo30_lienzo__columpio",
+   "video": "duo30_lienzo",
+   "nombre": "columpio",
+   "archivo": "duo30_lienzo__columpio.mp3",
+   "md5": "cb9ed2cc702bf6dec091f25751e00cf7",
+   "prompt": "Wooden swing set gently creaking back and forth in a garden, cute, short",
+   "dur": 1.0,
+   "canal": "sin"
+  },
+  "duo30_lienzo__madera": {
+   "id": "duo30_lienzo__madera",
+   "video": "duo30_lienzo",
+   "nombre": "madera",
+   "archivo": "duo30_lienzo__madera.mp3",
+   "md5": "969f1037b32b39d36d055a56ad8e2c41",
+   "prompt": "Wooden garden planter box extending, soft wooden clacks sliding into place, cozy game",
+   "dur": 0.8,
+   "canal": "sin"
+  },
+  "duo30_lienzo__pincel_a": {
+   "id": "duo30_lienzo__pincel_a",
+   "video": "duo30_lienzo",
+   "nombre": "pincel_a",
+   "archivo": "duo30_lienzo__pincel_a.mp3",
+   "md5": "5583c3e2fc6b19b3e46c8900d42229e5",
+   "prompt": "Soft paint brush stroke on canvas, gentle wet bristle swish, short",
+   "dur": 0.8,
+   "canal": "sin"
+  },
+  "duo30_lienzo__pincel_b": {
+   "id": "duo30_lienzo__pincel_b",
+   "video": "duo30_lienzo",
+   "nombre": "pincel_b",
+   "archivo": "duo30_lienzo__pincel_b.mp3",
+   "md5": "1213bc574ac096c5b2beb27d26485725",
+   "prompt": "Quick light brush swipe painting on paper, soft bristles, short",
+   "dur": 0.6,
+   "canal": "sin"
+  },
+  "duo30_lienzo__pincel_c": {
+   "id": "duo30_lienzo__pincel_c",
+   "video": "duo30_lienzo",
+   "nombre": "pincel_c",
+   "archivo": "duo30_lienzo__pincel_c.mp3",
+   "md5": "f8f098a7b3f933c2db1b7c50ca735d44",
+   "prompt": "Tiny soft paint dab on canvas, brush tap, short",
+   "dur": 0.48,
+   "canal": "sin"
+  },
+  "duo30_lienzo__rayon": {
+   "id": "duo30_lienzo__rayon",
+   "video": "duo30_lienzo",
+   "nombre": "rayon",
+   "archivo": "duo30_lienzo__rayon.mp3",
+   "md5": "4426e698b15a24b31bb126cf8c22c173",
+   "prompt": "Fast frustrated scribbling with a marker on paper, scratchy zigzag",
+   "dur": 0.8,
+   "canal": "sin"
+  },
+  "duo30_preguntas__candado": {
+   "id": "duo30_preguntas__candado",
+   "video": "duo30_preguntas",
+   "nombre": "candado",
+   "archivo": "duo30_preguntas__candado.mp3",
+   "md5": "589efe5d0ebdf6e38dbe622fc4ffa387",
+   "prompt": "Small padlock clicking shut, crisp metallic click, close, short",
+   "dur": 0.48,
+   "canal": "sin"
+  },
+  "duo30_preguntas__check_a": {
+   "id": "duo30_preguntas__check_a",
+   "video": "duo30_preguntas",
+   "nombre": "check_a",
+   "archivo": "duo30_preguntas__check_a.mp3",
+   "md5": "2d9d037d20ca7732989344e163c4c796",
+   "prompt": "Satisfying soft check mark tick, phone app, light pop, short",
+   "dur": 0.48,
+   "canal": "sin"
+  },
+  "duo30_preguntas__check_b": {
+   "id": "duo30_preguntas__check_b",
+   "video": "duo30_preguntas",
+   "nombre": "check_b",
+   "archivo": "duo30_preguntas__check_b.mp3",
+   "md5": "6e307011abd00fe46ca3c346b5749942",
+   "prompt": "Soft round UI select tick, gentle click with tiny chime, short",
+   "dur": 0.48,
+   "canal": "sin"
+  },
+  "duo30_preguntas__grieta": {
+   "id": "duo30_preguntas__grieta",
+   "video": "duo30_preguntas",
+   "nombre": "grieta",
+   "archivo": "duo30_preguntas__grieta.mp3",
+   "md5": "ea9cb1f417732a299cb9668da86b19de",
+   "prompt": "Small glass crack and a comic deflating slide-whistle down, playful fail, short",
+   "dur": 1.0,
+   "canal": "sin"
+  },
+  "duo30_preguntas__llenado": {
+   "id": "duo30_preguntas__llenado",
+   "video": "duo30_preguntas",
+   "nombre": "llenado",
+   "archivo": "duo30_preguntas__llenado.mp3",
+   "md5": "5893dbb365259ad2065a6019f770d8a4",
+   "prompt": "Smooth rising progress bar fill, ascending soft synth sweep ending in a tiny confident ding, UI",
+   "dur": 1.2,
+   "canal": "sin"
+  },
+  "duo30_preguntas__pregunta": {
+   "id": "duo30_preguntas__pregunta",
+   "video": "duo30_preguntas",
+   "nombre": "pregunta",
+   "archivo": "duo30_preguntas__pregunta.mp3",
+   "md5": "95762ff20ff9e79d1913265b37f84cb0",
+   "prompt": "Playful curious cartoon question sting, a rising two-note 'hmm?' on marimba with a soft pluck, cute",
+   "dur": 1.0,
+   "canal": "sin"
+  },
+  "duo30_preguntas__revela": {
+   "id": "duo30_preguntas__revela",
+   "video": "duo30_preguntas",
+   "nombre": "revela",
+   "archivo": "duo30_preguntas__revela.mp3",
+   "md5": "d5569de45543e863aa76d489f49bc135",
+   "prompt": "Magical reveal chime, bright ascending bells and soft whoosh, two results flipping open, joyful",
+   "dur": 1.36,
+   "canal": "sin"
+  },
+  "duo30_ritmo__borrar": {
+   "id": "duo30_ritmo__borrar",
+   "video": "duo30_ritmo",
+   "nombre": "borrar",
+   "archivo": "duo30_ritmo__borrar.mp3",
+   "md5": "cc53b0a34cbe8d500af9b826cafedb89",
+   "prompt": "Phone keyboard backspace deleting text, quick soft repeated taps, short",
+   "dur": 0.8,
+   "canal": "sin"
+  },
+  "duo30_ritmo__golpe": {
+   "id": "duo30_ritmo__golpe",
+   "video": "duo30_ritmo",
+   "nombre": "golpe",
+   "archivo": "duo30_ritmo__golpe.mp3",
+   "md5": "514e0906280a6ee7704589ff647889aa",
+   "prompt": "Soft dull low thud, like a short awkward silence hit, muted bass bump, subtle",
+   "dur": 0.6,
+   "canal": "sin"
+  },
+  "duo30_ritmo__sobre": {
+   "id": "duo30_ritmo__sobre",
+   "video": "duo30_ritmo",
+   "nombre": "sobre",
+   "archivo": "duo30_ritmo__sobre.mp3",
+   "md5": "16c5a5feafa26071427f943bd71e1cf5",
+   "prompt": "Paper envelope fluttering through the air with a light magical whoosh and tiny sparkle, short",
+   "dur": 1.0,
+   "canal": "sin"
+  },
+  "er_messmer_atrocidades__s_cornamentado": {
+   "id": "er_messmer_atrocidades__s_cornamentado",
+   "video": "er_messmer_atrocidades",
+   "nombre": "s_cornamentado",
+   "archivo": "er_messmer_atrocidades__s_cornamentado.mp3",
+   "md5": "44dbf49c1eee266a7c3c43a5d2204a6a",
+   "prompt": "",
+   "dur": 7.79,
+   "canal": "runa_caida"
+  },
+  "er_messmer_atrocidades__s_despojados": {
+   "id": "er_messmer_atrocidades__s_despojados",
+   "video": "er_messmer_atrocidades",
+   "nombre": "s_despojados",
+   "archivo": "er_messmer_atrocidades__s_despojados.mp3",
+   "md5": "bafde99cb48bcf779108eb7077c7a868",
+   "prompt": "",
+   "dur": 11.4,
+   "canal": "runa_caida"
+  },
+  "er_messmer_atrocidades__s_madre_sanciona": {
+   "id": "er_messmer_atrocidades__s_madre_sanciona",
+   "video": "er_messmer_atrocidades",
+   "nombre": "s_madre_sanciona",
+   "archivo": "er_messmer_atrocidades__s_madre_sanciona.mp3",
+   "md5": "f30c652a0d1d4a9b2a9a07a118dc221e",
+   "prompt": "",
+   "dur": 8.5,
+   "canal": "runa_caida"
+  },
+  "er_messmer_atrocidades__s_maldicion": {
+   "id": "er_messmer_atrocidades__s_maldicion",
+   "video": "er_messmer_atrocidades",
+   "nombre": "s_maldicion",
+   "archivo": "er_messmer_atrocidades__s_maldicion.mp3",
+   "md5": "93222d9bbde81f8f4f7b7599463f7c10",
+   "prompt": "",
+   "dur": 7.7,
+   "canal": "runa_caida"
+  },
+  "er_rykard_atrocidades__s_rya": {
+   "id": "er_rykard_atrocidades__s_rya",
+   "video": "er_rykard_atrocidades",
+   "nombre": "s_rya",
+   "archivo": "er_rykard_atrocidades__s_rya.mp3",
+   "md5": "3bdf27f079cf637ac1460f8eaca9507b",
+   "prompt": "",
+   "dur": 2.5,
+   "canal": "runa_caida"
+  },
+  "er_rykard_atrocidades__s_rya_largo": {
+   "id": "er_rykard_atrocidades__s_rya_largo",
+   "video": "er_rykard_atrocidades",
+   "nombre": "s_rya_largo",
+   "archivo": "er_rykard_atrocidades__s_rya_largo.mp3",
+   "md5": "d8ffcf256ebefbcf121a35fb144dd6ec",
+   "prompt": "",
+   "dur": 6.25,
+   "canal": "runa_caida"
+  },
+  "er_rykard_atrocidades__s_rykard": {
+   "id": "er_rykard_atrocidades__s_rykard",
+   "video": "er_rykard_atrocidades",
+   "nombre": "s_rykard",
+   "archivo": "er_rykard_atrocidades__s_rykard.mp3",
+   "md5": "d65afc1befefe3bb0a1c122121f187a1",
+   "prompt": "",
+   "dur": 9.42,
+   "canal": "runa_caida"
+  },
+  "er_rykard_atrocidades__s_rykard_rapido": {
+   "id": "er_rykard_atrocidades__s_rykard_rapido",
+   "video": "er_rykard_atrocidades",
+   "nombre": "s_rykard_rapido",
+   "archivo": "er_rykard_atrocidades__s_rykard_rapido.mp3",
+   "md5": "13ce957628200394ddd690d745e61a0b",
+   "prompt": "",
+   "dur": 7.42,
+   "canal": "runa_caida"
+  },
+  "er_rykard_atrocidades__s_serpiente": {
+   "id": "er_rykard_atrocidades__s_serpiente",
+   "video": "er_rykard_atrocidades",
+   "nombre": "s_serpiente",
+   "archivo": "er_rykard_atrocidades__s_serpiente.mp3",
+   "md5": "62b2edf81bed414455f6baf003d84081",
+   "prompt": "",
+   "dur": 9.67,
+   "canal": "runa_caida"
+  },
+  "er_rykard_atrocidades__s_serpiente_rapido": {
+   "id": "er_rykard_atrocidades__s_serpiente_rapido",
+   "video": "er_rykard_atrocidades",
+   "nombre": "s_serpiente_rapido",
+   "archivo": "er_rykard_atrocidades__s_serpiente_rapido.mp3",
+   "md5": "50aa707ca415f28badc83c26482cadc0",
+   "prompt": "",
+   "dur": 6.4,
+   "canal": "runa_caida"
+  },
+  "hera_dart_crater__alarma": {
+   "id": "hera_dart_crater__alarma",
+   "video": "hera_dart_crater",
+   "nombre": "alarma",
+   "archivo": "hera_dart_crater__alarma.mp3",
+   "md5": "c3f61864eb1a15d14cc85dd6ca718b4b",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__cristales": {
+   "id": "hera_dart_crater__cristales",
+   "video": "hera_dart_crater",
+   "nombre": "cristales",
+   "archivo": "hera_dart_crater__cristales.mp3",
+   "md5": "620a4ea87a5f42d28ff832f350d523c6",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__despliegue": {
+   "id": "hera_dart_crater__despliegue",
+   "video": "hera_dart_crater",
+   "nombre": "despliegue",
+   "archivo": "hera_dart_crater__despliegue.mp3",
+   "md5": "472906abdb509ab173f947fa25b0b6ee",
+   "prompt": "",
+   "dur": 1.76,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__foto_1": {
+   "id": "hera_dart_crater__foto_1",
+   "video": "hera_dart_crater",
+   "nombre": "foto_1",
+   "archivo": "hera_dart_crater__foto_1.mp3",
+   "md5": "bddf57574aa69cd5e4ceeaca89419c78",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__foto_2": {
+   "id": "hera_dart_crater__foto_2",
+   "video": "hera_dart_crater",
+   "nombre": "foto_2",
+   "archivo": "hera_dart_crater__foto_2.mp3",
+   "md5": "bbacf674e29189438aa84c678b9d7959",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__foto_3": {
+   "id": "hera_dart_crater__foto_3",
+   "video": "hera_dart_crater",
+   "nombre": "foto_3",
+   "archivo": "hera_dart_crater__foto_3.mp3",
+   "md5": "b77db52d8e0cab1be0daea60c41952fe",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__hud_1": {
+   "id": "hera_dart_crater__hud_1",
+   "video": "hera_dart_crater",
+   "nombre": "hud_1",
+   "archivo": "hera_dart_crater__hud_1.mp3",
+   "md5": "d1091894a59d475e095a62dd43b0f679",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__hud_2": {
+   "id": "hera_dart_crater__hud_2",
+   "video": "hera_dart_crater",
+   "nombre": "hud_2",
+   "archivo": "hera_dart_crater__hud_2.mp3",
+   "md5": "84114a26b063780a13982a7bd2417eaf",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__hud_3": {
+   "id": "hera_dart_crater__hud_3",
+   "video": "hera_dart_crater",
+   "nombre": "hud_3",
+   "archivo": "hera_dart_crater__hud_3.mp3",
+   "md5": "7a4774a60f0d77095953f549ceb471f6",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__hud_4": {
+   "id": "hera_dart_crater__hud_4",
+   "video": "hera_dart_crater",
+   "nombre": "hud_4",
+   "archivo": "hera_dart_crater__hud_4.mp3",
+   "md5": "95e08dcf0c08b12e98053acddf2c301d",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__impacto": {
+   "id": "hera_dart_crater__impacto",
+   "video": "hera_dart_crater",
+   "nombre": "impacto",
+   "archivo": "hera_dart_crater__impacto.mp3",
+   "md5": "dcb573439ca21332f7e5aa500b1abe49",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__pulso_1": {
+   "id": "hera_dart_crater__pulso_1",
+   "video": "hera_dart_crater",
+   "nombre": "pulso_1",
+   "archivo": "hera_dart_crater__pulso_1.mp3",
+   "md5": "7d1cda26bcc259b196f01c1f8a4ca25d",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__pulso_2": {
+   "id": "hera_dart_crater__pulso_2",
+   "video": "hera_dart_crater",
+   "nombre": "pulso_2",
+   "archivo": "hera_dart_crater__pulso_2.mp3",
+   "md5": "e8e6ee0f24810b30f2a00306a3d44385",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__radar": {
+   "id": "hera_dart_crater__radar",
+   "video": "hera_dart_crater",
+   "nombre": "radar",
+   "archivo": "hera_dart_crater__radar.mp3",
+   "md5": "416b44aacf7d2dcb5a4f53638f481b3a",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__rocas": {
+   "id": "hera_dart_crater__rocas",
+   "video": "hera_dart_crater",
+   "nombre": "rocas",
+   "archivo": "hera_dart_crater__rocas.mp3",
+   "md5": "daad9c51d1660948b2aa1af3c1aa39d1",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__rugido": {
+   "id": "hera_dart_crater__rugido",
+   "video": "hera_dart_crater",
+   "nombre": "rugido",
+   "archivo": "hera_dart_crater__rugido.mp3",
+   "md5": "ae37c86fbb19a93a68bb5f40b762b190",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__senal": {
+   "id": "hera_dart_crater__senal",
+   "video": "hera_dart_crater",
+   "nombre": "senal",
+   "archivo": "hera_dart_crater__senal.mp3",
+   "md5": "f7b002fd189e4031d785599c501c9b42",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__tic_1": {
+   "id": "hera_dart_crater__tic_1",
+   "video": "hera_dart_crater",
+   "nombre": "tic_1",
+   "archivo": "hera_dart_crater__tic_1.mp3",
+   "md5": "7941f69a9167bcdede40efa32ad6e062",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__tic_2": {
+   "id": "hera_dart_crater__tic_2",
+   "video": "hera_dart_crater",
+   "nombre": "tic_2",
+   "archivo": "hera_dart_crater__tic_2.mp3",
+   "md5": "106b86e068bd68f1c947fe88201ce82a",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__tic_3": {
+   "id": "hera_dart_crater__tic_3",
+   "video": "hera_dart_crater",
+   "nombre": "tic_3",
+   "archivo": "hera_dart_crater__tic_3.mp3",
+   "md5": "70a91172ed4fc79a1e4ff2349732ed6f",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__whoosh_1": {
+   "id": "hera_dart_crater__whoosh_1",
+   "video": "hera_dart_crater",
+   "nombre": "whoosh_1",
+   "archivo": "hera_dart_crater__whoosh_1.mp3",
+   "md5": "7fa162c908e8e3102b0eca81bc5c2462",
+   "prompt": "",
+   "dur": 1.28,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__whoosh_2": {
+   "id": "hera_dart_crater__whoosh_2",
+   "video": "hera_dart_crater",
+   "nombre": "whoosh_2",
+   "archivo": "hera_dart_crater__whoosh_2.mp3",
+   "md5": "a8c10874d89321d1d43413e9ba7a64d5",
+   "prompt": "",
+   "dur": 1.28,
+   "canal": "t_menos_cero"
+  },
+  "hera_dart_crater__whoosh_3": {
+   "id": "hera_dart_crater__whoosh_3",
+   "video": "hera_dart_crater",
+   "nombre": "whoosh_3",
+   "archivo": "hera_dart_crater__whoosh_3.mp3",
+   "md5": "521f43babee10fd36959ce11cae50f14",
+   "prompt": "",
+   "dur": 1.28,
+   "canal": "t_menos_cero"
+  },
+  "historia_aztecas__agua_lago": {
+   "id": "historia_aztecas__agua_lago",
+   "video": "historia_aztecas",
+   "nombre": "agua_lago",
+   "archivo": "historia_aztecas__agua_lago.mp3",
+   "md5": "d04d254e54b0e7b3866753490c3f6f03",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__aguila": {
+   "id": "historia_aztecas__aguila",
+   "video": "historia_aztecas",
+   "nombre": "aguila",
+   "archivo": "historia_aztecas__aguila.mp3",
+   "md5": "6412353522a97d9658734cde8af66272",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__aullido": {
+   "id": "historia_aztecas__aullido",
+   "video": "historia_aztecas",
+   "nombre": "aullido",
+   "archivo": "historia_aztecas__aullido.mp3",
+   "md5": "8f5af001b77d1fb2a9411291394defc4",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__barco_hunde": {
+   "id": "historia_aztecas__barco_hunde",
+   "video": "historia_aztecas",
+   "nombre": "barco_hunde",
+   "archivo": "historia_aztecas__barco_hunde.mp3",
+   "md5": "0dc4a9ff3fd4d976150bc5d2ff14f726",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__batalla_1": {
+   "id": "historia_aztecas__batalla_1",
+   "video": "historia_aztecas",
+   "nombre": "batalla_1",
+   "archivo": "historia_aztecas__batalla_1.mp3",
+   "md5": "a659d876d4573df81b13c2dd8f9e5759",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__batalla_2": {
+   "id": "historia_aztecas__batalla_2",
+   "video": "historia_aztecas",
+   "nombre": "batalla_2",
+   "archivo": "historia_aztecas__batalla_2.mp3",
+   "md5": "de060fc5253528f9b2c8237f3c05069d",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__brillo_1": {
+   "id": "historia_aztecas__brillo_1",
+   "video": "historia_aztecas",
+   "nombre": "brillo_1",
+   "archivo": "historia_aztecas__brillo_1.mp3",
+   "md5": "ae306b04228a9ca579072375524174f7",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__brillo_2": {
+   "id": "historia_aztecas__brillo_2",
+   "video": "historia_aztecas",
+   "nombre": "brillo_2",
+   "archivo": "historia_aztecas__brillo_2.mp3",
+   "md5": "f71d84b4ce04e52ee34f990fc775b585",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__campana": {
+   "id": "historia_aztecas__campana",
+   "video": "historia_aztecas",
+   "nombre": "campana",
+   "archivo": "historia_aztecas__campana.mp3",
+   "md5": "4a3abe79236311464ec5759eef0d67b4",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__canonazo": {
+   "id": "historia_aztecas__canonazo",
+   "video": "historia_aztecas",
+   "nombre": "canonazo",
+   "archivo": "historia_aztecas__canonazo.mp3",
+   "md5": "53d99f35d281247a0cd195b81f8bd76f",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__caracol_1": {
+   "id": "historia_aztecas__caracol_1",
+   "video": "historia_aztecas",
+   "nombre": "caracol_1",
+   "archivo": "historia_aztecas__caracol_1.mp3",
+   "md5": "4eda34aa4876de25ccde8cd1ff82f130",
+   "prompt": "",
+   "dur": 2.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__caracol_2": {
+   "id": "historia_aztecas__caracol_2",
+   "video": "historia_aztecas",
+   "nombre": "caracol_2",
+   "archivo": "historia_aztecas__caracol_2.mp3",
+   "md5": "71dfc25d1416ffb2aa075366d9e365d1",
+   "prompt": "",
+   "dur": 2.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__cascabel": {
+   "id": "historia_aztecas__cascabel",
+   "video": "historia_aztecas",
+   "nombre": "cascabel",
+   "archivo": "historia_aztecas__cascabel.mp3",
+   "md5": "2afde7038a1b6836e06d87b8b5db8f0e",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__cincel": {
+   "id": "historia_aztecas__cincel",
+   "video": "historia_aztecas",
+   "nombre": "cincel",
+   "archivo": "historia_aztecas__cincel.mp3",
+   "md5": "39ae037981e6ca96b0bca6373185e4c2",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__ciudad": {
+   "id": "historia_aztecas__ciudad",
+   "video": "historia_aztecas",
+   "nombre": "ciudad",
+   "archivo": "historia_aztecas__ciudad.mp3",
+   "md5": "abbbced7eb6fffe7894e66d11c36017a",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__cometa": {
+   "id": "historia_aztecas__cometa",
+   "video": "historia_aztecas",
+   "nombre": "cometa",
+   "archivo": "historia_aztecas__cometa.mp3",
+   "md5": "c0cc4f8a9ba558093f4471cc65e44734",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__crece_1": {
+   "id": "historia_aztecas__crece_1",
+   "video": "historia_aztecas",
+   "nombre": "crece_1",
+   "archivo": "historia_aztecas__crece_1.mp3",
+   "md5": "6934efb29995ac3fee16246f6b754e73",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__crece_2": {
+   "id": "historia_aztecas__crece_2",
+   "video": "historia_aztecas",
+   "nombre": "crece_2",
+   "archivo": "historia_aztecas__crece_2.mp3",
+   "md5": "1e42eb27cce7ca680b715443c1ab2ef2",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__crece_3": {
+   "id": "historia_aztecas__crece_3",
+   "video": "historia_aztecas",
+   "nombre": "crece_3",
+   "archivo": "historia_aztecas__crece_3.mp3",
+   "md5": "fb70d25d951124e3fa84cb8651a99ca7",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__escribir_1": {
+   "id": "historia_aztecas__escribir_1",
+   "video": "historia_aztecas",
+   "nombre": "escribir_1",
+   "archivo": "historia_aztecas__escribir_1.mp3",
+   "md5": "f263a061265e39cad1c082da8bbe9558",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__escribir_2": {
+   "id": "historia_aztecas__escribir_2",
+   "video": "historia_aztecas",
+   "nombre": "escribir_2",
+   "archivo": "historia_aztecas__escribir_2.mp3",
+   "md5": "89ac5d986a73c7e7628dad114f97918f",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__escribir_3": {
+   "id": "historia_aztecas__escribir_3",
+   "video": "historia_aztecas",
+   "nombre": "escribir_3",
+   "archivo": "historia_aztecas__escribir_3.mp3",
+   "md5": "5f8380d7464f7cd2f3c08769f0827b9c",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__fanfarria_1": {
+   "id": "historia_aztecas__fanfarria_1",
+   "video": "historia_aztecas",
+   "nombre": "fanfarria_1",
+   "archivo": "historia_aztecas__fanfarria_1.mp3",
+   "md5": "0a86045a8ba44dbf36ab9ac9c71bbc3e",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__fanfarria_2": {
+   "id": "historia_aztecas__fanfarria_2",
+   "video": "historia_aztecas",
+   "nombre": "fanfarria_2",
+   "archivo": "historia_aztecas__fanfarria_2.mp3",
+   "md5": "feb1bc22178058a45f98e9bc5ba35e81",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__flauta_1": {
+   "id": "historia_aztecas__flauta_1",
+   "video": "historia_aztecas",
+   "nombre": "flauta_1",
+   "archivo": "historia_aztecas__flauta_1.mp3",
+   "md5": "f63bc95e1deb5f25ebd22074c853e5b7",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__flauta_2": {
+   "id": "historia_aztecas__flauta_2",
+   "video": "historia_aztecas",
+   "nombre": "flauta_2",
+   "archivo": "historia_aztecas__flauta_2.mp3",
+   "md5": "de75da6d165888aa1f70e669d07c500c",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__flecha": {
+   "id": "historia_aztecas__flecha",
+   "video": "historia_aztecas",
+   "nombre": "flecha",
+   "archivo": "historia_aztecas__flecha.mp3",
+   "md5": "d711dbcd4e5f77e7183a6db296532531",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__fuego": {
+   "id": "historia_aztecas__fuego",
+   "video": "historia_aztecas",
+   "nombre": "fuego",
+   "archivo": "historia_aztecas__fuego.mp3",
+   "md5": "023e97405c1fae27e8566a497b1b0a82",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__galope_1": {
+   "id": "historia_aztecas__galope_1",
+   "video": "historia_aztecas",
+   "nombre": "galope_1",
+   "archivo": "historia_aztecas__galope_1.mp3",
+   "md5": "2684adaea35f0e8e3e846dcadb8ac912",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__galope_2": {
+   "id": "historia_aztecas__galope_2",
+   "video": "historia_aztecas",
+   "nombre": "galope_2",
+   "archivo": "historia_aztecas__galope_2.mp3",
+   "md5": "ad899bbf9a12c0ab0437e42e4c732c68",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__gemido_perro_1": {
+   "id": "historia_aztecas__gemido_perro_1",
+   "video": "historia_aztecas",
+   "nombre": "gemido_perro_1",
+   "archivo": "historia_aztecas__gemido_perro_1.mp3",
+   "md5": "9fcda6f8c8013993d4bb1034bc8f01aa",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__gemido_perro_2": {
+   "id": "historia_aztecas__gemido_perro_2",
+   "video": "historia_aztecas",
+   "nombre": "gemido_perro_2",
+   "archivo": "historia_aztecas__gemido_perro_2.mp3",
+   "md5": "4b96cb70181cab46a6a6fe5b1c55e587",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__golpe_suave_1": {
+   "id": "historia_aztecas__golpe_suave_1",
+   "video": "historia_aztecas",
+   "nombre": "golpe_suave_1",
+   "archivo": "historia_aztecas__golpe_suave_1.mp3",
+   "md5": "f1d6afcf8fc0f1b5da2aeb61debf061b",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__golpe_suave_2": {
+   "id": "historia_aztecas__golpe_suave_2",
+   "video": "historia_aztecas",
+   "nombre": "golpe_suave_2",
+   "archivo": "historia_aztecas__golpe_suave_2.mp3",
+   "md5": "69626e1fb0d98d4e102c5cee0cc722b9",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__golpe_suave_3": {
+   "id": "historia_aztecas__golpe_suave_3",
+   "video": "historia_aztecas",
+   "nombre": "golpe_suave_3",
+   "archivo": "historia_aztecas__golpe_suave_3.mp3",
+   "md5": "7a1526d11c088aff160bdfda934ebe4f",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__guajolote": {
+   "id": "historia_aztecas__guajolote",
+   "video": "historia_aztecas",
+   "nombre": "guajolote",
+   "archivo": "historia_aztecas__guajolote.mp3",
+   "md5": "81163d2b8329666796e4b0e1a7af7c66",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__impacto_1": {
+   "id": "historia_aztecas__impacto_1",
+   "video": "historia_aztecas",
+   "nombre": "impacto_1",
+   "archivo": "historia_aztecas__impacto_1.mp3",
+   "md5": "991e9792cab63328e0abd69ae325b720",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__impacto_2": {
+   "id": "historia_aztecas__impacto_2",
+   "video": "historia_aztecas",
+   "nombre": "impacto_2",
+   "archivo": "historia_aztecas__impacto_2.mp3",
+   "md5": "9393bd53117abbbd8f1c1a8ae799d332",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__inundacion": {
+   "id": "historia_aztecas__inundacion",
+   "video": "historia_aztecas",
+   "nombre": "inundacion",
+   "archivo": "historia_aztecas__inundacion.mp3",
+   "md5": "f193fd4de496788de7c2a24d6bcb3237",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__jaguar": {
+   "id": "historia_aztecas__jaguar",
+   "video": "historia_aztecas",
+   "nombre": "jaguar",
+   "archivo": "historia_aztecas__jaguar.mp3",
+   "md5": "745d7939a8ffa496fe0d5ff98495a46e",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__ladrido_1": {
+   "id": "historia_aztecas__ladrido_1",
+   "video": "historia_aztecas",
+   "nombre": "ladrido_1",
+   "archivo": "historia_aztecas__ladrido_1.mp3",
+   "md5": "d28d240cf58d92e07cf1dc5309373b25",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__ladrido_2": {
+   "id": "historia_aztecas__ladrido_2",
+   "video": "historia_aztecas",
+   "nombre": "ladrido_2",
+   "archivo": "historia_aztecas__ladrido_2.mp3",
+   "md5": "8fe98e905264e2a7ba9b288ff3c72abe",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__ladrido_3": {
+   "id": "historia_aztecas__ladrido_3",
+   "video": "historia_aztecas",
+   "nombre": "ladrido_3",
+   "archivo": "historia_aztecas__ladrido_3.mp3",
+   "md5": "39de904f44aec846f87c5e60caac9679",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__llanto": {
+   "id": "historia_aztecas__llanto",
+   "video": "historia_aztecas",
+   "nombre": "llanto",
+   "archivo": "historia_aztecas__llanto.mp3",
+   "md5": "04492d5c062e6558c22cf1372e26f1e8",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__monedas": {
+   "id": "historia_aztecas__monedas",
+   "video": "historia_aztecas",
+   "nombre": "monedas",
+   "archivo": "historia_aztecas__monedas.mp3",
+   "md5": "8cccb01a58522cdf7928d8ee351ba2a3",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__multitud": {
+   "id": "historia_aztecas__multitud",
+   "video": "historia_aztecas",
+   "nombre": "multitud",
+   "archivo": "historia_aztecas__multitud.mp3",
+   "md5": "59789a486cf786445290eda19a941b2a",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__ola": {
+   "id": "historia_aztecas__ola",
+   "video": "historia_aztecas",
+   "nombre": "ola",
+   "archivo": "historia_aztecas__ola.mp3",
+   "md5": "5688b8768a72aa1c0bf90dabb9a66c6a",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__papel_2": {
+   "id": "historia_aztecas__papel_2",
+   "video": "historia_aztecas",
+   "nombre": "papel_2",
+   "archivo": "historia_aztecas__papel_2.mp3",
+   "md5": "a6ca3b738ecba466d1232a0b38e824bd",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pasos_1": {
+   "id": "historia_aztecas__pasos_1",
+   "video": "historia_aztecas",
+   "nombre": "pasos_1",
+   "archivo": "historia_aztecas__pasos_1.mp3",
+   "md5": "020488d4b83db65c913607cbee8fae46",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pasos_2": {
+   "id": "historia_aztecas__pasos_2",
+   "video": "historia_aztecas",
+   "nombre": "pasos_2",
+   "archivo": "historia_aztecas__pasos_2.mp3",
+   "md5": "8ff773283889e8096bc1a48b41218b1b",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__patos": {
+   "id": "historia_aztecas__patos",
+   "video": "historia_aztecas",
+   "nombre": "patos",
+   "archivo": "historia_aztecas__patos.mp3",
+   "md5": "8ea6c4197551e76ae4e63c536ea40231",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__piedra": {
+   "id": "historia_aztecas__piedra",
+   "video": "historia_aztecas",
+   "nombre": "piedra",
+   "archivo": "historia_aztecas__piedra.mp3",
+   "md5": "857357605bdb24775061c7732761d306",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pluck_1": {
+   "id": "historia_aztecas__pluck_1",
+   "video": "historia_aztecas",
+   "nombre": "pluck_1",
+   "archivo": "historia_aztecas__pluck_1.mp3",
+   "md5": "5d6d6204fe14bb986048730b5bff4e11",
+   "prompt": "",
+   "dur": 0.68,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pluck_2": {
+   "id": "historia_aztecas__pluck_2",
+   "video": "historia_aztecas",
+   "nombre": "pluck_2",
+   "archivo": "historia_aztecas__pluck_2.mp3",
+   "md5": "b49c34665b39b5c71f7e7acc564183b7",
+   "prompt": "",
+   "dur": 0.68,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pluck_3": {
+   "id": "historia_aztecas__pluck_3",
+   "video": "historia_aztecas",
+   "nombre": "pluck_3",
+   "archivo": "historia_aztecas__pluck_3.mp3",
+   "md5": "82f4062e52e2d413a9f09af6bbac7366",
+   "prompt": "",
+   "dur": 0.68,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pop_1": {
+   "id": "historia_aztecas__pop_1",
+   "video": "historia_aztecas",
+   "nombre": "pop_1",
+   "archivo": "historia_aztecas__pop_1.mp3",
+   "md5": "19cdd285c4049e1aa932093bf0e9ce65",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pop_2": {
+   "id": "historia_aztecas__pop_2",
+   "video": "historia_aztecas",
+   "nombre": "pop_2",
+   "archivo": "historia_aztecas__pop_2.mp3",
+   "md5": "e04369880b4cd078be398d4d25723837",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pop_3": {
+   "id": "historia_aztecas__pop_3",
+   "video": "historia_aztecas",
+   "nombre": "pop_3",
+   "archivo": "historia_aztecas__pop_3.mp3",
+   "md5": "753418fe04d8ce93c641b188644dafdb",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__pop_4": {
+   "id": "historia_aztecas__pop_4",
+   "video": "historia_aztecas",
+   "nombre": "pop_4",
+   "archivo": "historia_aztecas__pop_4.mp3",
+   "md5": "06483c37224cd6b9cb332bd6e3b3372d",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__remo_1": {
+   "id": "historia_aztecas__remo_1",
+   "video": "historia_aztecas",
+   "nombre": "remo_1",
+   "archivo": "historia_aztecas__remo_1.mp3",
+   "md5": "e049ccae3830b7d4dc84cb5822de9b5a",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__remo_2": {
+   "id": "historia_aztecas__remo_2",
+   "video": "historia_aztecas",
+   "nombre": "remo_2",
+   "archivo": "historia_aztecas__remo_2.mp3",
+   "md5": "61fe3c7cc9a78f92f776979438e692cd",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__remo_3": {
+   "id": "historia_aztecas__remo_3",
+   "video": "historia_aztecas",
+   "nombre": "remo_3",
+   "archivo": "historia_aztecas__remo_3.mp3",
+   "md5": "20d45cb5be6c48ef6bb37a1d209b8d4a",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__tambor_1": {
+   "id": "historia_aztecas__tambor_1",
+   "video": "historia_aztecas",
+   "nombre": "tambor_1",
+   "archivo": "historia_aztecas__tambor_1.mp3",
+   "md5": "17a900b3e7a64f851770a7fb7a09d454",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__tambor_2": {
+   "id": "historia_aztecas__tambor_2",
+   "video": "historia_aztecas",
+   "nombre": "tambor_2",
+   "archivo": "historia_aztecas__tambor_2.mp3",
+   "md5": "cc607d62a66733e858ea416e93ad19a2",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__tos": {
+   "id": "historia_aztecas__tos",
+   "video": "historia_aztecas",
+   "nombre": "tos",
+   "archivo": "historia_aztecas__tos.mp3",
+   "md5": "e6d83a3f4fbe23492fb174117a143686",
+   "prompt": "",
+   "dur": 2.48,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__trajinera": {
+   "id": "historia_aztecas__trajinera",
+   "video": "historia_aztecas",
+   "nombre": "trajinera",
+   "archivo": "historia_aztecas__trajinera.mp3",
+   "md5": "5f8c8e081927b595113cc1d4297edf31",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__viento_frio": {
+   "id": "historia_aztecas__viento_frio",
+   "video": "historia_aztecas",
+   "nombre": "viento_frio",
+   "archivo": "historia_aztecas__viento_frio.mp3",
+   "md5": "c5700955903cd4e1d020a8751ff62a0e",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__whoosh_1": {
+   "id": "historia_aztecas__whoosh_1",
+   "video": "historia_aztecas",
+   "nombre": "whoosh_1",
+   "archivo": "historia_aztecas__whoosh_1.mp3",
+   "md5": "f543d0baa8ceeeb4d51151c91cca8a65",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__whoosh_2": {
+   "id": "historia_aztecas__whoosh_2",
+   "video": "historia_aztecas",
+   "nombre": "whoosh_2",
+   "archivo": "historia_aztecas__whoosh_2.mp3",
+   "md5": "0eeaa198aeedc30840272cc05ab39684",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": "cronopapel"
+  },
+  "historia_aztecas__whoosh_3": {
+   "id": "historia_aztecas__whoosh_3",
+   "video": "historia_aztecas",
+   "nombre": "whoosh_3",
+   "archivo": "historia_aztecas__whoosh_3.mp3",
+   "md5": "cbcfe8297bb9ec03b1bb19f054096ba6",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": "cronopapel"
+  },
+  "mpm_cocacola__caja": {
+   "id": "mpm_cocacola__caja",
+   "video": "mpm_cocacola",
+   "nombre": "caja",
+   "archivo": "mpm_cocacola__caja.mp3",
+   "md5": "0c8787d04d5b41f9f18c000739d530e1",
+   "prompt": "Cash register ka-ching, bright and short",
+   "dur": 2.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_cocacola__destapar": {
+   "id": "mpm_cocacola__destapar",
+   "video": "mpm_cocacola",
+   "nombre": "destapar",
+   "archivo": "mpm_cocacola__destapar.mp3",
+   "md5": "8e23686f1d67eae3aad1207d690939a9",
+   "prompt": "Opening a glass soda bottle: metal cap pops off, then a crisp carbonation fizz hiss, close and clean",
+   "dur": 3.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_cocacola__gas": {
+   "id": "mpm_cocacola__gas",
+   "video": "mpm_cocacola",
+   "nombre": "gas",
+   "archivo": "mpm_cocacola__gas.mp3",
+   "md5": "6bb1f8e6f695c1ea17f278dccd8386a5",
+   "prompt": "Soda being poured into a glass, fizzing carbonation bubbles, close",
+   "dur": 4.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_cocacola__golpe_metal": {
+   "id": "mpm_cocacola__golpe_metal",
+   "video": "mpm_cocacola",
+   "nombre": "golpe_metal",
+   "archivo": "mpm_cocacola__golpe_metal.mp3",
+   "md5": "acac88f5cfb4fcc826ad83f0fe7069cd",
+   "prompt": "Heavy industrial metal clank, a factory press stamping once, short",
+   "dur": 2.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_cocacola__maquina": {
+   "id": "mpm_cocacola__maquina",
+   "video": "mpm_cocacola",
+   "nombre": "maquina",
+   "archivo": "mpm_cocacola__maquina.mp3",
+   "md5": "6bf390da5a3822734522999166a54f8b",
+   "prompt": "Bottling plant ambience, glass bottles clinking on conveyor belts and machines humming, steady loop",
+   "dur": 10.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_cocacola__sello": {
+   "id": "mpm_cocacola__sello",
+   "video": "mpm_cocacola",
+   "nombre": "sello",
+   "archivo": "mpm_cocacola__sello.mp3",
+   "md5": "c6744d418cc5caf70b96b44ceeddcff3",
+   "prompt": "Rubber stamp hitting paper hard, single thud",
+   "dur": 1.0,
+   "canal": "mil_por_minuto",
+   "usos": [
+    {
+     "video": "jch_poda_arboles",
+     "canal": "ninguno",
+     "nombre": "sello_1",
+     "fecha": "2026-12-01"
+    }
+   ]
+  },
+  "tes_pierdes_siempre__trueno": {
+   "id": "tes_pierdes_siempre__trueno",
+   "video": "tes_pierdes_siempre",
+   "nombre": "trueno",
+   "archivo": "tes_pierdes_siempre__trueno.mp3",
+   "md5": "57511085ddf16e6a5493b2c7a57c730f",
+   "prompt": "",
+   "dur": 3.2,
+   "canal": "cronicas_tamriel"
+  },
+  "campana_dc_basura__bolsa_1": {
+   "id": "campana_dc_basura__bolsa_1",
+   "video": "campana_dc_basura",
+   "nombre": "bolsa_1",
+   "archivo": "campana_dc_basura__bolsa_1.mp3",
+   "md5": "bfedd4f6445a2e674817de9d02ee9c91",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": ""
+  },
+  "campana_dc_basura__bolsa_2": {
+   "id": "campana_dc_basura__bolsa_2",
+   "video": "campana_dc_basura",
+   "nombre": "bolsa_2",
+   "archivo": "campana_dc_basura__bolsa_2.mp3",
+   "md5": "98716e49c0e3283c837e841489f113c9",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": ""
+  },
+  "campana_dc_basura__bolsa_3": {
+   "id": "campana_dc_basura__bolsa_3",
+   "video": "campana_dc_basura",
+   "nombre": "bolsa_3",
+   "archivo": "campana_dc_basura__bolsa_3.mp3",
+   "md5": "b08f7c5c8f1a1f62168cc9b1d0c6aeae",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": ""
+  },
+  "campana_dc_basura__bolsa_rio": {
+   "id": "campana_dc_basura__bolsa_rio",
+   "video": "campana_dc_basura",
+   "nombre": "bolsa_rio",
+   "archivo": "campana_dc_basura__bolsa_rio.mp3",
+   "md5": "ac6d2eac74904b2008f6f1468002ae8d",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": ""
+  },
+  "campana_dc_basura__camion_compacta": {
+   "id": "campana_dc_basura__camion_compacta",
+   "video": "campana_dc_basura",
+   "nombre": "camion_compacta",
+   "archivo": "campana_dc_basura__camion_compacta.mp3",
+   "md5": "5d8b0d45496488b00f8573358c3a547d",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": ""
+  },
+  "campana_dc_basura__camion_llega": {
+   "id": "campana_dc_basura__camion_llega",
+   "video": "campana_dc_basura",
+   "nombre": "camion_llega",
+   "archivo": "campana_dc_basura__camion_llega.mp3",
+   "md5": "d08bb3a436fcd979333a2ff0457e1256",
+   "prompt": "",
+   "dur": 5.0,
+   "canal": ""
+  },
+  "campana_dc_basura__camion_se_va": {
+   "id": "campana_dc_basura__camion_se_va",
+   "video": "campana_dc_basura",
+   "nombre": "camion_se_va",
+   "archivo": "campana_dc_basura__camion_se_va.mp3",
+   "md5": "903c667c1ae4bb1b103656989186934e",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": ""
+  },
+  "campana_dc_basura__moscas": {
+   "id": "campana_dc_basura__moscas",
+   "video": "campana_dc_basura",
+   "nombre": "moscas",
+   "archivo": "campana_dc_basura__moscas.mp3",
+   "md5": "d3660e1ea7be6b8a5372a1c259e108d9",
+   "prompt": "",
+   "dur": 6.0,
+   "canal": ""
+  },
+  "campana_dc_basura__perros": {
+   "id": "campana_dc_basura__perros",
+   "video": "campana_dc_basura",
+   "nombre": "perros",
+   "archivo": "campana_dc_basura__perros.mp3",
+   "md5": "2a4ee2dcb231fa219a33730a059ef60e",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": ""
+  },
+  "campana_dc_basura__rio": {
+   "id": "campana_dc_basura__rio",
+   "video": "campana_dc_basura",
+   "nombre": "rio",
+   "archivo": "campana_dc_basura__rio.mp3",
+   "md5": "334cece9b2c35584a28be8ed04225ea9",
+   "prompt": "",
+   "dur": 8.0,
+   "canal": ""
+  },
+  "campana_dc_basura__topadora": {
+   "id": "campana_dc_basura__topadora",
+   "video": "campana_dc_basura",
+   "nombre": "topadora",
+   "archivo": "campana_dc_basura__topadora.mp3",
+   "md5": "d4da556ff2e4bffc4cbf4e57198b255f",
+   "prompt": "",
+   "dur": 5.0,
+   "canal": ""
+  },
+  "campana_dc_topes_parejos__carro_pasa_1": {
+   "id": "campana_dc_topes_parejos__carro_pasa_1",
+   "video": "campana_dc_topes_parejos",
+   "nombre": "carro_pasa_1",
+   "archivo": "campana_dc_topes_parejos__carro_pasa_1.mp3",
+   "md5": "830ab1f16791e11a9ff1e4e87f5c371d",
+   "prompt": "",
+   "dur": 2.48,
+   "canal": ""
+  },
+  "campana_dc_topes_parejos__carro_pasa_2": {
+   "id": "campana_dc_topes_parejos__carro_pasa_2",
+   "video": "campana_dc_topes_parejos",
+   "nombre": "carro_pasa_2",
+   "archivo": "campana_dc_topes_parejos__carro_pasa_2.mp3",
+   "md5": "be04eddc9f57af92f93977d941830096",
+   "prompt": "",
+   "dur": 2.48,
+   "canal": ""
+  },
+  "campana_dc_topes_parejos__obturador": {
+   "id": "campana_dc_topes_parejos__obturador",
+   "video": "campana_dc_topes_parejos",
+   "nombre": "obturador",
+   "archivo": "campana_dc_topes_parejos__obturador.mp3",
+   "md5": "ffceb9ca71e6e9975e0857e0ace56314",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": ""
+  },
+  "campana_dc_topes_parejos__rec": {
+   "id": "campana_dc_topes_parejos__rec",
+   "video": "campana_dc_topes_parejos",
+   "nombre": "rec",
+   "archivo": "campana_dc_topes_parejos__rec.mp3",
+   "md5": "c6b076db502002dcd2d159ebba5f3baf",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": ""
+  },
+  "campana_dc_topes_parejos__tope_pum": {
+   "id": "campana_dc_topes_parejos__tope_pum",
+   "video": "campana_dc_topes_parejos",
+   "nombre": "tope_pum",
+   "archivo": "campana_dc_topes_parejos__tope_pum.mp3",
+   "md5": "04ac92e695c932f363d7eb90cdeed5f9",
+   "prompt": "",
+   "dur": 1.6,
+   "canal": ""
+  },
+  "campana_dc_topes_parejos__tope_suave": {
+   "id": "campana_dc_topes_parejos__tope_suave",
+   "video": "campana_dc_topes_parejos",
+   "nombre": "tope_suave",
+   "archivo": "campana_dc_topes_parejos__tope_suave.mp3",
+   "md5": "1af55cb239914bb9e2e7b7a89302a660",
+   "prompt": "",
+   "dur": 1.6,
+   "canal": ""
+  },
+  "cel_emus__ametralladora": {
+   "id": "cel_emus__ametralladora",
+   "video": "cel_emus",
+   "nombre": "ametralladora",
+   "archivo": "cel_emus__ametralladora.mp3",
+   "md5": "2b4fdd2b2fc10afccd6c9eba6023ee1f",
+   "prompt": "",
+   "dur": 1.6,
+   "canal": ""
+  },
+  "cel_emus__atasco": {
+   "id": "cel_emus__atasco",
+   "video": "cel_emus",
+   "nombre": "atasco",
+   "archivo": "cel_emus__atasco.mp3",
+   "md5": "2bbf15d9fb1af3fd8b1698f4bae26166",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": ""
+  },
+  "cel_emus__camion": {
+   "id": "cel_emus__camion",
+   "video": "cel_emus",
+   "nombre": "camion",
+   "archivo": "cel_emus__camion.mp3",
+   "md5": "02f90b7ab20e3869df1ba4113dcfd9c8",
+   "prompt": "",
+   "dur": 2.48,
+   "canal": ""
+  },
+  "cel_emus__emu": {
+   "id": "cel_emus__emu",
+   "video": "cel_emus",
+   "nombre": "emu",
+   "archivo": "cel_emus__emu.mp3",
+   "md5": "7aa67b649b0e39f65649007ebd0f0e19",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": ""
+  },
+  "cel_emus__fanfarria": {
+   "id": "cel_emus__fanfarria",
+   "video": "cel_emus",
+   "nombre": "fanfarria",
+   "archivo": "cel_emus__fanfarria.mp3",
+   "md5": "cb44f225e4c735fe4404ee6acbe6f442",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": ""
+  },
+  "cel_emus__manada": {
+   "id": "cel_emus__manada",
+   "video": "cel_emus",
+   "nombre": "manada",
+   "archivo": "cel_emus__manada.mp3",
+   "md5": "2aac78275a0e31204a2231e6b2e6c2a0",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": ""
+  },
+  "cel_emus__whoosh_2": {
+   "id": "cel_emus__whoosh_2",
+   "video": "cel_emus",
+   "nombre": "whoosh_2",
+   "archivo": "cel_emus__whoosh_2.mp3",
+   "md5": "614012a484f1111574bcf0f98aad8537",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": ""
+  },
+  "cel_emus__whoosh_3": {
+   "id": "cel_emus__whoosh_3",
+   "video": "cel_emus",
+   "nombre": "whoosh_3",
+   "archivo": "cel_emus__whoosh_3.mp3",
+   "md5": "3e2e546340bf4bdc13aef4677e6a4989",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": ""
+  },
+  "cod_zombies_eliminado__s_blundell": {
+   "id": "cod_zombies_eliminado__s_blundell",
+   "video": "cod_zombies_eliminado",
+   "nombre": "s_blundell",
+   "archivo": "cod_zombies_eliminado__s_blundell.mp3",
+   "md5": "91357579a650ed61f78f37a1a40d74ac",
+   "prompt": "",
+   "dur": 8.0,
+   "canal": "cronicas_cod"
+  },
+  "cod_zombies_eliminado__s_firesale": {
+   "id": "cod_zombies_eliminado__s_firesale",
+   "video": "cod_zombies_eliminado",
+   "nombre": "s_firesale",
+   "archivo": "cod_zombies_eliminado__s_firesale.mp3",
+   "md5": "d7c6e0e3fe2694d2d617ae5bff379700",
+   "prompt": "",
+   "dur": 13.4,
+   "canal": "cronicas_cod"
+  },
+  "cod_zombies_eliminado__s_firesale_jingle": {
+   "id": "cod_zombies_eliminado__s_firesale_jingle",
+   "video": "cod_zombies_eliminado",
+   "nombre": "s_firesale_jingle",
+   "archivo": "cod_zombies_eliminado__s_firesale_jingle.mp3",
+   "md5": "4283c4b792aaa20ffaebd54729347c99",
+   "prompt": "",
+   "dur": 2.6,
+   "canal": "cronicas_cod"
+  },
+  "cod_zombies_eliminado__s_jfk": {
+   "id": "cod_zombies_eliminado__s_jfk",
+   "video": "cod_zombies_eliminado",
+   "nombre": "s_jfk",
+   "archivo": "cod_zombies_eliminado__s_jfk.mp3",
+   "md5": "ad97df6895bdf7878445f18f811130a0",
+   "prompt": "",
+   "dur": 7.8,
+   "canal": "cronicas_cod"
+  },
+  "cod_zombies_eliminado__s_jugg": {
+   "id": "cod_zombies_eliminado__s_jugg",
+   "video": "cod_zombies_eliminado",
+   "nombre": "s_jugg",
+   "archivo": "cod_zombies_eliminado__s_jugg.mp3",
+   "md5": "61190f0c5a8d6358324c4070ec52ba57",
+   "prompt": "",
+   "dur": 6.8,
+   "canal": "cronicas_cod"
+  },
+  "cod_zombies_eliminado__s_kaboom": {
+   "id": "cod_zombies_eliminado__s_kaboom",
+   "video": "cod_zombies_eliminado",
+   "nombre": "s_kaboom",
+   "archivo": "cod_zombies_eliminado__s_kaboom.mp3",
+   "md5": "0fec3820ae2d96b4bb6b034b660268a7",
+   "prompt": "",
+   "dur": 5.3,
+   "canal": "cronicas_cod"
+  },
+  "cod_zombies_eliminado__s_nikolai": {
+   "id": "cod_zombies_eliminado__s_nikolai",
+   "video": "cod_zombies_eliminado",
+   "nombre": "s_nikolai",
+   "archivo": "cod_zombies_eliminado__s_nikolai.mp3",
+   "md5": "4625dd6095b39ecde1acbd99b902c247",
+   "prompt": "",
+   "dur": 3.7,
+   "canal": "cronicas_cod"
+  },
+  "er_maliketh_atrocidades__s_enganaste": {
+   "id": "er_maliketh_atrocidades__s_enganaste",
+   "video": "er_maliketh_atrocidades",
+   "nombre": "s_enganaste",
+   "archivo": "er_maliketh_atrocidades__s_enganaste.mp3",
+   "md5": "46b3f30edfcb29e52bdb6ed1d0eab1ae",
+   "prompt": "",
+   "dur": 15.2,
+   "canal": "runa_caida"
+  },
+  "er_maliketh_atrocidades__s_espada": {
+   "id": "er_maliketh_atrocidades__s_espada",
+   "video": "er_maliketh_atrocidades",
+   "nombre": "s_espada",
+   "archivo": "er_maliketh_atrocidades__s_espada.mp3",
+   "md5": "b52b6e21a0ee2428b8c26e77ab44dc00",
+   "prompt": "",
+   "dur": 4.6,
+   "canal": "runa_caida"
+  },
+  "er_maliketh_atrocidades__s_necio": {
+   "id": "er_maliketh_atrocidades__s_necio",
+   "video": "er_maliketh_atrocidades",
+   "nombre": "s_necio",
+   "archivo": "er_maliketh_atrocidades__s_necio.mp3",
+   "md5": "29faa7fecad9ddffc26a209ba3aa6e84",
+   "prompt": "",
+   "dur": 7.9,
+   "canal": "runa_caida"
+  },
+  "er_maliketh_atrocidades__s_perdon": {
+   "id": "er_maliketh_atrocidades__s_perdon",
+   "video": "er_maliketh_atrocidades",
+   "nombre": "s_perdon",
+   "archivo": "er_maliketh_atrocidades__s_perdon.mp3",
+   "md5": "379c0fa4684ff163defed6ba76263e0b",
+   "prompt": "",
+   "dur": 11.3,
+   "canal": "runa_caida"
+  },
+  "er_maliketh_atrocidades__s_recortado": {
+   "id": "er_maliketh_atrocidades__s_recortado",
+   "video": "er_maliketh_atrocidades",
+   "nombre": "s_recortado",
+   "archivo": "er_maliketh_atrocidades__s_recortado.mp3",
+   "md5": "dcb5241e8f82f5adc2fa9682de87c0a5",
+   "prompt": "",
+   "dur": 13.8,
+   "canal": "runa_caida"
+  },
+  "jch_poda_arboles__atardecer": {
+   "id": "jch_poda_arboles__atardecer",
+   "video": "jch_poda_arboles",
+   "nombre": "atardecer",
+   "archivo": "jch_poda_arboles__atardecer.mp3",
+   "md5": "eb49c67d292d2452acd3bccb6d01d7d8",
+   "prompt": "",
+   "dur": 8.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__brotar": {
+   "id": "jch_poda_arboles__brotar",
+   "video": "jch_poda_arboles",
+   "nombre": "brotar",
+   "archivo": "jch_poda_arboles__brotar.mp3",
+   "md5": "f2d20808e5c5c3e4d3fcbd3acb7d98bb",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__cae_rama_1": {
+   "id": "jch_poda_arboles__cae_rama_1",
+   "video": "jch_poda_arboles",
+   "nombre": "cae_rama_1",
+   "archivo": "jch_poda_arboles__cae_rama_1.mp3",
+   "md5": "17f0df4c7976c9859a4da35413de0b7c",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__cae_rama_2": {
+   "id": "jch_poda_arboles__cae_rama_2",
+   "video": "jch_poda_arboles",
+   "nombre": "cae_rama_2",
+   "archivo": "jch_poda_arboles__cae_rama_2.mp3",
+   "md5": "f492d487e8f1c0260a02c543dff5091e",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__calle": {
+   "id": "jch_poda_arboles__calle",
+   "video": "jch_poda_arboles",
+   "nombre": "calle",
+   "archivo": "jch_poda_arboles__calle.mp3",
+   "md5": "2d0944a9c740b5115326bcc0f523df3e",
+   "prompt": "",
+   "dur": 12.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__chasquido": {
+   "id": "jch_poda_arboles__chasquido",
+   "video": "jch_poda_arboles",
+   "nombre": "chasquido",
+   "archivo": "jch_poda_arboles__chasquido.mp3",
+   "md5": "a4f03d19a5e2ccd35f8ac2e28bcb957b",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__chicharras": {
+   "id": "jch_poda_arboles__chicharras",
+   "video": "jch_poda_arboles",
+   "nombre": "chicharras",
+   "archivo": "jch_poda_arboles__chicharras.mp3",
+   "md5": "c46debdab95b23db083b570af4e7face",
+   "prompt": "",
+   "dur": 5.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__crujido_1": {
+   "id": "jch_poda_arboles__crujido_1",
+   "video": "jch_poda_arboles",
+   "nombre": "crujido_1",
+   "archivo": "jch_poda_arboles__crujido_1.mp3",
+   "md5": "c97a47e144b7c6dd99c754e98b738d22",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__crujido_2": {
+   "id": "jch_poda_arboles__crujido_2",
+   "video": "jch_poda_arboles",
+   "nombre": "crujido_2",
+   "archivo": "jch_poda_arboles__crujido_2.mp3",
+   "md5": "80aad42e794cc359585a5afc05df175d",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__hongos": {
+   "id": "jch_poda_arboles__hongos",
+   "video": "jch_poda_arboles",
+   "nombre": "hongos",
+   "archivo": "jch_poda_arboles__hongos.mp3",
+   "md5": "2c3bd33c7cb467519894d63b90e97bc9",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__monedas": {
+   "id": "jch_poda_arboles__monedas",
+   "video": "jch_poda_arboles",
+   "nombre": "monedas",
+   "archivo": "jch_poda_arboles__monedas.mp3",
+   "md5": "b8241146c1013c7d5aa0a514273ae755",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__motosierra_1": {
+   "id": "jch_poda_arboles__motosierra_1",
+   "video": "jch_poda_arboles",
+   "nombre": "motosierra_1",
+   "archivo": "jch_poda_arboles__motosierra_1.mp3",
+   "md5": "08ed352a7ad9fdef24e5a058e0102ccd",
+   "prompt": "",
+   "dur": 2.4,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__motosierra_2": {
+   "id": "jch_poda_arboles__motosierra_2",
+   "video": "jch_poda_arboles",
+   "nombre": "motosierra_2",
+   "archivo": "jch_poda_arboles__motosierra_2.mp3",
+   "md5": "2f97a58169164c52edb18c9cc8c0bdd9",
+   "prompt": "",
+   "dur": 2.4,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__pop_1": {
+   "id": "jch_poda_arboles__pop_1",
+   "video": "jch_poda_arboles",
+   "nombre": "pop_1",
+   "archivo": "jch_poda_arboles__pop_1.mp3",
+   "md5": "700c0f6623519e555cdf66dde350b1ef",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__pop_2": {
+   "id": "jch_poda_arboles__pop_2",
+   "video": "jch_poda_arboles",
+   "nombre": "pop_2",
+   "archivo": "jch_poda_arboles__pop_2.mp3",
+   "md5": "548c9dcd210702290eb2bdc48b574b5a",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__pop_3": {
+   "id": "jch_poda_arboles__pop_3",
+   "video": "jch_poda_arboles",
+   "nombre": "pop_3",
+   "archivo": "jch_poda_arboles__pop_3.mp3",
+   "md5": "fdd3895e2c00a2e213df01b3dff19745",
+   "prompt": "",
+   "dur": 0.48,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__rebobinar": {
+   "id": "jch_poda_arboles__rebobinar",
+   "video": "jch_poda_arboles",
+   "nombre": "rebobinar",
+   "archivo": "jch_poda_arboles__rebobinar.mp3",
+   "md5": "52a2c1f499cea584fde83f11bbeb0e7a",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__serrucho": {
+   "id": "jch_poda_arboles__serrucho",
+   "video": "jch_poda_arboles",
+   "nombre": "serrucho",
+   "archivo": "jch_poda_arboles__serrucho.mp3",
+   "md5": "f65aec3c46ed411f2eddd9daa4b288a0",
+   "prompt": "",
+   "dur": 1.76,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__viento": {
+   "id": "jch_poda_arboles__viento",
+   "video": "jch_poda_arboles",
+   "nombre": "viento",
+   "archivo": "jch_poda_arboles__viento.mp3",
+   "md5": "9817f58bad8a1a89f8630be7a7550307",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "ninguno"
+  },
+  "jch_poda_arboles__zumbido": {
+   "id": "jch_poda_arboles__zumbido",
+   "video": "jch_poda_arboles",
+   "nombre": "zumbido",
+   "archivo": "jch_poda_arboles__zumbido.mp3",
+   "md5": "a0ddc9d082956560b5fa04c01c34bb33",
+   "prompt": "",
+   "dur": 3.0,
+   "canal": "ninguno"
+  },
+  "jchn_261129_dengue__nj_bolsa": {
+   "id": "jchn_261129_dengue__nj_bolsa",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_bolsa",
+   "archivo": "jchn_261129_dengue__nj_bolsa.mp3",
+   "md5": "f71427a753685624cadf493b0c0f4a38",
+   "prompt": "Rubber tire tossed into a plastic garbage bag, thud and plastic rustle",
+   "dur": 1.2,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_cama_papel": {
+   "id": "jchn_261129_dengue__nj_cama_papel",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_cama_papel",
+   "archivo": "jchn_261129_dengue__nj_cama_papel.mp3",
+   "md5": "bd82b944d1bf55750bc1f2c45792366c",
+   "prompt": "Gentle warm instrumental background music, soft marimba and plucked pizzicato strings with light glockenspiel, curious and hopeful, informative news feature mood, steady tempo, seamless loop",
+   "dur": 22.0,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_contador": {
+   "id": "jchn_261129_dengue__nj_contador",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_contador",
+   "archivo": "jchn_261129_dengue__nj_contador.mp3",
+   "md5": "9423a0a7977ffe2a7dee954712caa51a",
+   "prompt": "Fast soft mechanical counter ticking, numbers rolling, short",
+   "dur": 1.2,
+   "canal": "p",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "contador",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "jchn_261129_dengue__nj_espuma": {
+   "id": "jchn_261129_dengue__nj_espuma",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_espuma",
+   "archivo": "jchn_261129_dengue__nj_espuma.mp3",
+   "md5": "afb1c153c1b97944bb02562146ccce57",
+   "prompt": "Scrubbing a plastic bowl with soapy water and a brush, foamy bubbles, short",
+   "dur": 1.48,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_golpe": {
+   "id": "jchn_261129_dengue__nj_golpe",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_golpe",
+   "archivo": "jchn_261129_dengue__nj_golpe.mp3",
+   "md5": "5f7fedfff7a5de3f40b9ab57872676b6",
+   "prompt": "Deep soft cinematic boom hit, short warm low impact",
+   "dur": 2.0,
+   "canal": "p",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "retumbe",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "jchn_261129_dengue__nj_grillos": {
+   "id": "jchn_261129_dengue__nj_grillos",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_grillos",
+   "archivo": "jchn_261129_dengue__nj_grillos.mp3",
+   "md5": "808858050ad2f80671887e95abbdcf0b",
+   "prompt": "Calm night ambience in a small Mexican town, crickets, faint distant dog, soft",
+   "dur": 6.0,
+   "canal": "p",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "grillos",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "jchn_261129_dengue__nj_hojas": {
+   "id": "jchn_261129_dengue__nj_hojas",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_hojas",
+   "archivo": "jchn_261129_dengue__nj_hojas.mp3",
+   "md5": "e76ca10add835275dcf8beeb528d03f9",
+   "prompt": "Many sheets of paper flipping and fluttering in a quick cascade, paper cards turning over on a table, crisp",
+   "dur": 3.0,
+   "canal": "p",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "hojas",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "jchn_261129_dengue__nj_mosco": {
+   "id": "jchn_261129_dengue__nj_mosco",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_mosco",
+   "archivo": "jchn_261129_dengue__nj_mosco.mp3",
+   "md5": "03b8d619ba883abcd65bd9e002b3596c",
+   "prompt": "Close mosquito buzzing flying around, high pitched whine, realistic",
+   "dur": 4.0,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_pagina": {
+   "id": "jchn_261129_dengue__nj_pagina",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_pagina",
+   "archivo": "jchn_261129_dengue__nj_pagina.mp3",
+   "md5": "307885335a7df1188917b3ce4decc25c",
+   "prompt": "Single large book page turning, crisp paper whoosh",
+   "dur": 1.2,
+   "canal": "p",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "libro",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "jchn_261129_dengue__nj_pasos": {
+   "id": "jchn_261129_dengue__nj_pasos",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_pasos",
+   "archivo": "jchn_261129_dengue__nj_pasos.mp3",
+   "md5": "047185bd0e06c266b42d15580c724248",
+   "prompt": "Two people walking on a cobblestone street, footsteps, calm, outdoors",
+   "dur": 4.0,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_perro": {
+   "id": "jchn_261129_dengue__nj_perro",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_perro",
+   "archivo": "jchn_261129_dengue__nj_perro.mp3",
+   "md5": "08a68c9eeabc0f3806e07009e84fb218",
+   "prompt": "A single friendly small dog bark, short, realistic",
+   "dur": 1.0,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_plato": {
+   "id": "jchn_261129_dengue__nj_plato",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_plato",
+   "archivo": "jchn_261129_dengue__nj_plato.mp3",
+   "md5": "38f3809ab0c4aedc54636085015f052a",
+   "prompt": "Small ceramic plate flipped over on a tiled floor, light clink and water splash",
+   "dur": 1.0,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_pop_papel": {
+   "id": "jchn_261129_dengue__nj_pop_papel",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_pop_papel",
+   "archivo": "jchn_261129_dengue__nj_pop_papel.mp3",
+   "md5": "d7425c0eb50d582253a66632a3449973",
+   "prompt": "Small soft paper pop-up card snapping open, light cardboard flick",
+   "dur": 0.6,
+   "canal": "p"
+  },
+  "jchn_261129_dengue__nj_tapa": {
+   "id": "jchn_261129_dengue__nj_tapa",
+   "video": "jchn_261129_dengue",
+   "nombre": "nj_tapa",
+   "archivo": "jchn_261129_dengue__nj_tapa.mp3",
+   "md5": "61cf470acdc6b152dd78dad64db51633",
+   "prompt": "Plastic bucket lid snapped shut, single click",
+   "dur": 0.68,
+   "canal": "p"
+  },
+  "mpm_monster__abrir_lata": {
+   "id": "mpm_monster__abrir_lata",
+   "video": "mpm_monster",
+   "nombre": "abrir_lata",
+   "archivo": "mpm_monster__abrir_lata.mp3",
+   "md5": "e970af67ddafdf5974a9e3d6c716be87",
+   "prompt": "Opening an aluminum soda can: sharp metal pop of the tab, then a crisp carbonation hiss, close and clean",
+   "dur": 3.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_monster__caja": {
+   "id": "mpm_monster__caja",
+   "video": "mpm_monster",
+   "nombre": "caja",
+   "archivo": "mpm_monster__caja.mp3",
+   "md5": "ea50c621921a2bde68d5941cecb9fff7",
+   "prompt": "Cash register ka-ching, bright and short",
+   "dur": 2.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_monster__golpe_metal": {
+   "id": "mpm_monster__golpe_metal",
+   "video": "mpm_monster",
+   "nombre": "golpe_metal",
+   "archivo": "mpm_monster__golpe_metal.mp3",
+   "md5": "d6fde96a5af34e9860d2d4e2404932b9",
+   "prompt": "Heavy industrial metal clank, a factory press stamping once, short",
+   "dur": 2.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_monster__latido": {
+   "id": "mpm_monster__latido",
+   "video": "mpm_monster",
+   "nombre": "latido",
+   "archivo": "mpm_monster__latido.mp3",
+   "md5": "63e77af225673b530331236165273a13",
+   "prompt": "Two slow heartbeats, deep and clean, medical",
+   "dur": 2.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_monster__maquina": {
+   "id": "mpm_monster__maquina",
+   "video": "mpm_monster",
+   "nombre": "maquina",
+   "archivo": "mpm_monster__maquina.mp3",
+   "md5": "0ea10898e80f2f456de418a360aef0ca",
+   "prompt": "Canning plant ambience, aluminum cans rattling on conveyor belts and machines humming, steady loop",
+   "dur": 10.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_monster__sello": {
+   "id": "mpm_monster__sello",
+   "video": "mpm_monster",
+   "nombre": "sello",
+   "archivo": "mpm_monster__sello.mp3",
+   "md5": "0a43ee2d6583f4128f2954f83aa7ace7",
+   "prompt": "Rubber stamp hitting paper hard, single thud",
+   "dur": 1.0,
+   "canal": "mil_por_minuto",
+   "usos": [
+    {
+     "video": "jch_topes_54",
+     "canal": "ninguno",
+     "nombre": "sello_1",
+     "fecha": "2026-12-03"
+    },
+    {
+     "video": "asteroides_tocados",
+     "canal": "t_menos_cero",
+     "nombre": "sello_1",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "mpm_monster__servir": {
+   "id": "mpm_monster__servir",
+   "video": "mpm_monster",
+   "nombre": "servir",
+   "archivo": "mpm_monster__servir.mp3",
+   "md5": "cc17b11bfa498d348e682794f824166a",
+   "prompt": "Energy drink poured from a can into a glass, fizzing carbonation bubbles, close",
+   "dur": 4.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_nescafe__balanza": {
+   "id": "mpm_nescafe__balanza",
+   "video": "mpm_nescafe",
+   "nombre": "balanza",
+   "archivo": "mpm_nescafe__balanza.mp3",
+   "md5": "1f57d6c1fc892b854356c889eccee92f",
+   "prompt": "Old metal balance scale tipping with a creak and a soft clank as the pans settle",
+   "dur": 3.0,
+   "canal": "mil_por_minuto",
+   "usos": [
+    {
+     "video": "huanusco_diorama",
+     "canal": "",
+     "nombre": "balanza",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "mpm_nescafe__caja": {
+   "id": "mpm_nescafe__caja",
+   "video": "mpm_nescafe",
+   "nombre": "caja",
+   "archivo": "mpm_nescafe__caja.mp3",
+   "md5": "a4e5b61c22f9c2950db909c1e0aac2a1",
+   "prompt": "Cash register ka-ching, bright and short",
+   "dur": 2.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_nescafe__golpe_metal": {
+   "id": "mpm_nescafe__golpe_metal",
+   "video": "mpm_nescafe",
+   "nombre": "golpe_metal",
+   "archivo": "mpm_nescafe__golpe_metal.mp3",
+   "md5": "e307590b0e3d81b4a09afdd04c5faced",
+   "prompt": "Heavy industrial metal clank, a factory machine stamping once, short",
+   "dur": 2.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_nescafe__planta": {
+   "id": "mpm_nescafe__planta",
+   "video": "mpm_nescafe",
+   "nombre": "planta",
+   "archivo": "mpm_nescafe__planta.mp3",
+   "md5": "5f132e2a4d449e0fa2084746caca78a3",
+   "prompt": "Coffee factory ambience: big roasting drums rumbling, steam hissing, conveyor belts and machines humming, steady loop",
+   "dur": 10.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_nescafe__sello": {
+   "id": "mpm_nescafe__sello",
+   "video": "mpm_nescafe",
+   "nombre": "sello",
+   "archivo": "mpm_nescafe__sello.mp3",
+   "md5": "8179b336d923b20e923604684139f4cb",
+   "prompt": "Rubber stamp hitting paper hard, single thud",
+   "dur": 1.0,
+   "canal": "mil_por_minuto",
+   "usos": [
+    {
+     "video": "jch_topes_54",
+     "canal": "ninguno",
+     "nombre": "sello_2",
+     "fecha": "2026-12-03"
+    },
+    {
+     "video": "wow_raros_20_50",
+     "canal": "cronicas_warcraft",
+     "nombre": "sello",
+     "fecha": "2026-12-10"
+    },
+    {
+     "video": "asteroides_tocados",
+     "canal": "t_menos_cero",
+     "nombre": "sello_2",
+     "fecha": "2026-12-10"
+    }
+   ]
+  },
+  "mpm_nescafe__ticket": {
+   "id": "mpm_nescafe__ticket",
+   "video": "mpm_nescafe",
+   "nombre": "ticket",
+   "archivo": "mpm_nescafe__ticket.mp3",
+   "md5": "ff401d7d1f5692d36ebacdd4edb7010b",
+   "prompt": "Thermal receipt printer printing a long supermarket ticket, fast buzzing, then paper tear",
+   "dur": 5.0,
+   "canal": "mil_por_minuto"
+  },
+  "mpm_nescafe__tostado": {
+   "id": "mpm_nescafe__tostado",
+   "video": "mpm_nescafe",
+   "nombre": "tostado",
+   "archivo": "mpm_nescafe__tostado.mp3",
+   "md5": "6635f034b67109edd0a3146560f11d8d",
+   "prompt": "Coffee beans tumbling and crackling inside a hot rotating roasting drum, close",
+   "dur": 5.0,
+   "canal": "mil_por_minuto"
+  },
+  "prueba_aves_conscientes__aterriza": {
+   "id": "prueba_aves_conscientes__aterriza",
+   "video": "prueba_aves_conscientes",
+   "nombre": "aterriza",
+   "archivo": "prueba_aves_conscientes__aterriza.mp3",
+   "md5": "dd1b27b5c15b917e5907128b7b4cbd8b",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_agacha": {
+   "id": "prueba_aves_conscientes__c_agacha",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_agacha",
+   "archivo": "prueba_aves_conscientes__c_agacha.wav",
+   "md5": "07db3969f651a60de13ecdcde03b86ce",
+   "prompt": "",
+   "dur": 0.16,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_boing": {
+   "id": "prueba_aves_conscientes__c_boing",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_boing",
+   "archivo": "prueba_aves_conscientes__c_boing.wav",
+   "md5": "6dbc3e18d7c182e43160c57d5e7445ad",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_bonus": {
+   "id": "prueba_aves_conscientes__c_bonus",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_bonus",
+   "archivo": "prueba_aves_conscientes__c_bonus.wav",
+   "md5": "cba4aa9f0933b32128d6fca046ba152c",
+   "prompt": "",
+   "dur": 1.13,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_cien": {
+   "id": "prueba_aves_conscientes__c_cien",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_cien",
+   "archivo": "prueba_aves_conscientes__c_cien.wav",
+   "md5": "1dcfbcc4c296894ba3894c51dcde7801",
+   "prompt": "",
+   "dur": 0.24,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_inicio": {
+   "id": "prueba_aves_conscientes__c_inicio",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_inicio",
+   "archivo": "prueba_aves_conscientes__c_inicio.wav",
+   "md5": "34141f6be8e6663572e3c561a40beaa0",
+   "prompt": "",
+   "dur": 0.96,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_moneda": {
+   "id": "prueba_aves_conscientes__c_moneda",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_moneda",
+   "archivo": "prueba_aves_conscientes__c_moneda.wav",
+   "md5": "963555c8e2290f0e621563854081f952",
+   "prompt": "",
+   "dur": 0.38,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_motor": {
+   "id": "prueba_aves_conscientes__c_motor",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_motor",
+   "archivo": "prueba_aves_conscientes__c_motor.wav",
+   "md5": "906fa9b109422b06191f92dd0f78abeb",
+   "prompt": "",
+   "dur": 1.6,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_musica": {
+   "id": "prueba_aves_conscientes__c_musica",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_musica",
+   "archivo": "prueba_aves_conscientes__c_musica.wav",
+   "md5": "a246cfef8299e860e75e7fd95e5e9cbb",
+   "prompt": "",
+   "dur": 10.2,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_pico": {
+   "id": "prueba_aves_conscientes__c_pico",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_pico",
+   "archivo": "prueba_aves_conscientes__c_pico.wav",
+   "md5": "fb0e9b6c248a536a5f79ad3bc75a0909",
+   "prompt": "",
+   "dur": 0.05,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_pierde": {
+   "id": "prueba_aves_conscientes__c_pierde",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_pierde",
+   "archivo": "prueba_aves_conscientes__c_pierde.wav",
+   "md5": "da4c1e11f88ed855c93a6a4b91e73fd0",
+   "prompt": "",
+   "dur": 1.74,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_plaf": {
+   "id": "prueba_aves_conscientes__c_plaf",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_plaf",
+   "archivo": "prueba_aves_conscientes__c_plaf.wav",
+   "md5": "7edebcf7744c0c6130164e5dca330a94",
+   "prompt": "",
+   "dur": 0.45,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_power": {
+   "id": "prueba_aves_conscientes__c_power",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_power",
+   "archivo": "prueba_aves_conscientes__c_power.wav",
+   "md5": "07a39646b9d039a4d5e944d5293f2a74",
+   "prompt": "",
+   "dur": 0.36,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_salto": {
+   "id": "prueba_aves_conscientes__c_salto",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_salto",
+   "archivo": "prueba_aves_conscientes__c_salto.wav",
+   "md5": "cc4658387c8a1fe6e90dfce06bb728f4",
+   "prompt": "",
+   "dur": 0.2,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__c_victoria": {
+   "id": "prueba_aves_conscientes__c_victoria",
+   "video": "prueba_aves_conscientes",
+   "nombre": "c_victoria",
+   "archivo": "prueba_aves_conscientes__c_victoria.wav",
+   "md5": "27b3c7bc3012eb20d9ad4db95cb4061e",
+   "prompt": "",
+   "dur": 1.58,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__caida": {
+   "id": "prueba_aves_conscientes__caida",
+   "video": "prueba_aves_conscientes",
+   "nombre": "caida",
+   "archivo": "prueba_aves_conscientes__caida.mp3",
+   "md5": "743d0564628eaecef6d9ef4174af3ba5",
+   "prompt": "",
+   "dur": 0.8,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__coo_1": {
+   "id": "prueba_aves_conscientes__coo_1",
+   "video": "prueba_aves_conscientes",
+   "nombre": "coo_1",
+   "archivo": "prueba_aves_conscientes__coo_1.mp3",
+   "md5": "5ac4f483dc149a24b14e4ed6da225390",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__coo_2": {
+   "id": "prueba_aves_conscientes__coo_2",
+   "video": "prueba_aves_conscientes",
+   "nombre": "coo_2",
+   "archivo": "prueba_aves_conscientes__coo_2.mp3",
+   "md5": "21d887be9e8b4f6cd53742364e16728e",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__coo_feliz": {
+   "id": "prueba_aves_conscientes__coo_feliz",
+   "video": "prueba_aves_conscientes",
+   "nombre": "coo_feliz",
+   "archivo": "prueba_aves_conscientes__coo_feliz.mp3",
+   "md5": "1710f2696b5446e8db43f0a25ce75950",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__graznido": {
+   "id": "prueba_aves_conscientes__graznido",
+   "video": "prueba_aves_conscientes",
+   "nombre": "graznido",
+   "archivo": "prueba_aves_conscientes__graznido.mp3",
+   "md5": "6ea19c120e56b280abc101205646f3d3",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__nino": {
+   "id": "prueba_aves_conscientes__nino",
+   "video": "prueba_aves_conscientes",
+   "nombre": "nino",
+   "archivo": "prueba_aves_conscientes__nino.mp3",
+   "md5": "5e54a9a8d006f88c1d056b675171c77a",
+   "prompt": "",
+   "dur": 1.6,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__parvada_llega": {
+   "id": "prueba_aves_conscientes__parvada_llega",
+   "video": "prueba_aves_conscientes",
+   "nombre": "parvada_llega",
+   "archivo": "prueba_aves_conscientes__parvada_llega.mp3",
+   "md5": "556f801d7914b92024b1c65b712ce0ce",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__pasos": {
+   "id": "prueba_aves_conscientes__pasos",
+   "video": "prueba_aves_conscientes",
+   "nombre": "pasos",
+   "archivo": "prueba_aves_conscientes__pasos.mp3",
+   "md5": "1b19992f219e171a8dfb1c0903ad4344",
+   "prompt": "",
+   "dur": 4.0,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__patitas": {
+   "id": "prueba_aves_conscientes__patitas",
+   "video": "prueba_aves_conscientes",
+   "nombre": "patitas",
+   "archivo": "prueba_aves_conscientes__patitas.mp3",
+   "md5": "76effca46fd2867c4cecef5737c1dc2f",
+   "prompt": "",
+   "dur": 1.48,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__picoteo": {
+   "id": "prueba_aves_conscientes__picoteo",
+   "video": "prueba_aves_conscientes",
+   "nombre": "picoteo",
+   "archivo": "prueba_aves_conscientes__picoteo.mp3",
+   "md5": "060f448aa9930f000a9b1f9f0ca51ae4",
+   "prompt": "",
+   "dur": 2.0,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__pisoton": {
+   "id": "prueba_aves_conscientes__pisoton",
+   "video": "prueba_aves_conscientes",
+   "nombre": "pisoton",
+   "archivo": "prueba_aves_conscientes__pisoton.mp3",
+   "md5": "a5d65410715ec43ad9c437aebc090d84",
+   "prompt": "",
+   "dur": 1.2,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__pluma": {
+   "id": "prueba_aves_conscientes__pluma",
+   "video": "prueba_aves_conscientes",
+   "nombre": "pluma",
+   "archivo": "prueba_aves_conscientes__pluma.mp3",
+   "md5": "88afe8c96f591db98fbc8a08904423ed",
+   "prompt": "",
+   "dur": 0.6,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__tic_ojo": {
+   "id": "prueba_aves_conscientes__tic_ojo",
+   "video": "prueba_aves_conscientes",
+   "nombre": "tic_ojo",
+   "archivo": "prueba_aves_conscientes__tic_ojo.mp3",
+   "md5": "e739aa8cb70a8f436b6c2f480ae2128e",
+   "prompt": "",
+   "dur": 1.0,
+   "canal": ""
+  },
+  "prueba_aves_conscientes__zanate": {
+   "id": "prueba_aves_conscientes__zanate",
+   "video": "prueba_aves_conscientes",
+   "nombre": "zanate",
+   "archivo": "prueba_aves_conscientes__zanate.mp3",
+   "md5": "3cb79234aa930464bbe4282fd6762656",
+   "prompt": "",
+   "dur": 2.48,
+   "canal": ""
+  },
+  "wow_ajustes_macros__err_ira_alcance": {
+   "id": "wow_ajustes_macros__err_ira_alcance",
+   "video": "wow_ajustes_macros",
+   "nombre": "err_ira_alcance",
+   "archivo": "wow_ajustes_macros__err_ira_alcance.mp3",
+   "md5": "ac5496d6170262607252dd999ab688de",
+   "prompt": "",
+   "dur": 5.2,
+   "canal": "cronicas_warcraft"
+  },
+  "wow_ajustes_macros__err_ira_es": {
+   "id": "wow_ajustes_macros__err_ira_es",
+   "video": "wow_ajustes_macros",
+   "nombre": "err_ira_es",
+   "archivo": "wow_ajustes_macros__err_ira_es.mp3",
+   "md5": "f79c42f492ed5a4a4c7afb3ebc2eacb4",
+   "prompt": "",
+   "dur": 5.4,
+   "canal": "cronicas_warcraft"
   }
  },
- "actualizado": "2026-11-20 08:09"
+ "actualizado": "2026-12-01 09:35"
 }

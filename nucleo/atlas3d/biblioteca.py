@@ -10,8 +10,9 @@ procedurales cuando hay un modelo de wow.export del bioma: esta biblioteca los i
     python nucleo/atlas3d/biblioteca.py biomas               # resumen: bioma → árboles/arbustos/rocas/utilería
 
 Desde un tomas.py:
-    from nucleo.atlas3d.biblioteca import modelos
+    from nucleo.atlas3d.biblioteca import modelos, poblado
     dict(tipo="arboles", modelos=modelos("ungoro", "arbol"), poligono=..., huecos=..., n=60, alto=2.4)
+    capas += poblado("ungoro", poligono, huecos=[...], semilla=7, crecer=[t, t + 1.5])   # zona en foco DENSA (8-dic)
 
 Biomas = carpeta de zona de wow.export (`world/azeroth/elwynn` → «elwynn», `world/kalimdor/ungoro` → «ungoro»);
 lo genérico del continente o de una raza queda como «kalimdor_generic», «generic_orc», etc.
@@ -116,6 +117,51 @@ def modelos(bioma, tipo="arbol", incluir=None, excluir=None):
     if not out:
         raise SystemExit(f"[biblioteca] no hay {tipos} del bioma {biomas} en GLB: exporta con wow.export y "
                          f"`python nucleo/atlas3d/biblioteca.py convertir {biomas[0]}` (nunca de otro bioma, U16)")
+    return out
+
+
+UTIL_FIJA = r"footprint|bubble|puddle|tar|archway|gate|portal|geyser|corpse|banner|flag|sign|statue|pylon"
+
+
+def _area(pol):
+    return abs(sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(pol, pol[1:] + pol[:1]))) / 2
+
+
+def poblado(bioma, poligono, huecos=(), densidad=1.0, semilla=1, crecer=None, op=None, prof=None, quitar=(),
+            alto_arbol=1.9, utileria=None):
+    """Capas `arboles` DENSAS con modelos del juego para una zona (8-dic-2026, el usuario sobre la referencia
+    itdCdQPT9ug: «tienen sombra y más ambientación… además de que tienen muchos más elementos»).
+
+    Reparte por área: árboles (≈ 7000 por unidad uv², 60-420), arbustos (×0,6), rocas (×0,3) y utilería (×0,08) del MISMO
+    bioma (nunca de otro, U16). `quitar` = tipos que el bioma no tiene o no quieres; `utileria` = regex para elegir la utilería
+    (p. ej. «crate|barrel|bone»). `crecer`/`op` como cualquier capa; `semilla` distinta en cada toma (no reciclar el bosque).
+    Devuelve una lista de capas para sumar a `capas`.
+    """
+    a = _area(list(poligono)) * (prof / 100 if prof else 1)
+    def encoge(h, k):                      # los huecos (donde pasa la acción) se encogen para lo bajo: arbustos/rocas
+        cu, cv = sum(p[0] for p in h) / len(h), sum(p[1] for p in h) / len(h)
+        return [[cu + (p[0] - cu) * k, cv + (p[1] - cv) * k] for p in h]
+    base = max(60, min(420, round(7000 * a * densidad)))
+    plan = [("arbol", base, alto_arbol, None), ("arbusto", round(base * .6), alto_arbol * .32, None),
+            ("roca", round(base * .3), alto_arbol * .38, None), ("utileria", max(4, round(base * .08)), alto_arbol * .3, utileria)]
+    out = []
+    for i, (tipo, n, alto, inc) in enumerate(plan):
+        if tipo in quitar:
+            continue
+        try:     # utilería suelta: nada que se mida mal a lo alto (huellas, charcos de brea) ni hitos únicos (arcos, géiseres)
+            ms = modelos(bioma, tipo, incluir=inc, excluir=None if inc else UTIL_FIJA if tipo == "utileria" else None)
+        except SystemExit:
+            continue                       # el bioma no trae ese tipo: se omite, nunca se rellena con otro bioma
+        c = dict(tipo="arboles", modelos=ms, poligono=[list(p) for p in poligono], n=n, alto=alto, semilla=semilla * 31 + i)
+        if huecos:
+            k = {"arbol": 1.0, "arbusto": .55, "roca": .5, "utileria": .35}[tipo]
+            c["huecos"] = [encoge([list(p) for p in h], k) for h in huecos]
+        if crecer:
+            d = crecer[1] - crecer[0]
+            c["crecer"] = [crecer[0] + i * d * .12, crecer[1] + i * d * .12]
+        if op is not None:
+            c["op"] = op
+        out.append(c)
     return out
 
 

@@ -96,3 +96,17 @@ Grupo musical Los Duos (tecladista y dos voces, Aguascalientes / Juchipila): ver
   tomas se eligen por (video, segundo).
 - Ecualizador sobre canciones completas (muy comprimidas): normalizar cada banda entre sus percentiles 8 y 99.
 - Anton no trae «»: títulos sin comillas. El «♪» tampoco: notas dibujadas aparte (`duos.nota`, Segoe UI Symbol).
+
+## 8. Comerciales de 30 s para estados / Facebook / TikTok (`videos/duo30_lienzo/`, 25-nov-2026)
+Tres hermanos en paralelo (duo30_preguntas, duo30_ritmo, duo30_lienzo), cada uno una función distinta. Notas de `duo30_lienzo`:
+- **30 s exactos:** 11 frases ≈ 27 s de voz ya es el tope; márgenes `pre/post` de 0,05 y `BPM = 1920` (cuantiza a 0,125 s, no
+  a 0,5) para no pasarse; con `post` 0,05 la transición `continua` de 0,5 s choca con el fin de voz → `TRANSICIONES` de 0,1.
+- Corchetes que alargan: `[laughs]`/`[chuckles]` suman ~0,7 s cada uno; en 30 s mejor `[playfully]`.
+- **Lienzo blanco + bloom:** `acabado` hace brillar el papel blanco; bajar `bloom` (0,35) mientras haya algo blanco grande.
+- Plus Jakarta Sans tampoco trae «✕» ni «↶»: dibujarlos (`piezas.equis`, `piezas.deshacer`).
+- Pintura reutilizable: trazos en px del canvas (360x258) con `mapa(u, v)` → el MISMO gato se dibuja en la ventana, en la pared
+  isométrica y en el cuadro del cierre (`pintura.py`). La cuenta de monedas vive en una función global (`piezas.monedas(t)`)
+  para que los números cuadren entre escenas (1 XP = 1 🪙, precios reales de HM_ITEMS).
+- Lyria respondió **HTTP 402** (AI Studio sin pago) → música de la biblioteca con `--desde` para que el final natural de la
+  pieza caiga en el cierre; `lyria_tramos.py armar` pide `tramos`: más simple copiar el tramo a `audio/lyria_1.mp3` + `lyria.py --usar 1`.
+- `final` hace la copia WhatsApp en 1280x720 (horizontal): para vertical, ffmpeg `scale=720:1280` aparte (3,5 MB en 30 s).

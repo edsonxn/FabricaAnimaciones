@@ -596,9 +596,11 @@ function cuenta(t) {
   const txt = d ? `${d} d${h ? ' ' + h + ' h' : ''}` : h ? `${h} h${mi && h < 6 ? ' ' + mi + ' min' : ''}` : `${Math.max(1, mi)} min`;
   return m >= 0 ? 'en ' + txt : 'hace ' + txt;
 }
+// La línea de tiempo deja fuera los canales `"sin_seguimiento"` (el usuario, 26-nov-2026: «quita a Gaia, por ahora no la contamos ahí»)
+function tlCanales() { return activos().filter(c => c.seguimiento !== false); }
 function videosTl() {
   const ahora = Date.now(), desde = ahora - 3 * DIA, vs = [], vistos = new Set();
-  activos().forEach(c => {
+  tlCanales().forEach(c => {
     const add = (v, short) => { const t = Date.parse(v.fecha); if (vistos.has(v.id) || !(t >= desde)) return; vistos.add(v.id); vs.push({c, v, t, short}); };
     c.videos.forEach(v => { if (v.fecha && (v.estado === 'programado' || v.estado === 'public')) add(v, !!v.short || /#shorts/i.test(v.titulo)); });
     (c.cal?.programados || []).forEach(v => add(v, !!v.short));    // lo registrado en publicados que YouTube aún no devolvió
@@ -607,7 +609,7 @@ function videosTl() {
 }
 function obrasTl() {                                        // videos en producción con el hueco donde saldrían (estadisticas.py)
   const vs = [];
-  activos().forEach(c => {
+  tlCanales().forEach(c => {
     (c.prod || []).forEach(p => { const t = Date.parse(p.sale); if (t) vs.push({c, p, t, hueco: true}); });
     (c.libres || []).forEach(h => { const t = Date.parse(h.sale); if (t) vs.push({c, p: {...h, titulo: 'Falta un video de ' + c.nombre}, t, hueco: true, libre: true}); });
   });

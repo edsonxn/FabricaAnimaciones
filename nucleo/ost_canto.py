@@ -50,6 +50,6 @@ if __name__ == "__main__":
     v = sys.argv[1]
     carpeta = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "videos", v)
     ost = os.path.join(carpeta, "audio", "ost")
-    r = medir(ost, os.path.join(r"E:\FabricaAnimaciones\_tmp_demucs", v))
+    r = medir(ost, os.path.join(os.environ.get("FAB_DEMUCS_TMP", r"E:\FabricaAnimaciones\_tmp_demucs"), v))   # FAB_DEMUCS_TMP: si E: va lleno
     json.dump(r, open(os.path.join(ost, "_canto.json"), "w", encoding="utf-8"), indent=1)
     print("audio/ost/_canto.json listo")

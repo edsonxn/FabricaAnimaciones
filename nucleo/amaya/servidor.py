@@ -53,7 +53,7 @@ CONFIG_DEF = {
               "diviértete creando. Estoy orgulloso de ti. — Papá"),
     "limites": {"mensajes_dia": 120, "videos_dia": 2, "pruebas_voz_dia": 12, "audios_por_video": 5},
     "avisar_a_papa": True,
-    "modelo_guia": "sonnet",
+    "modelo_guia": "opus",   # 8-dic: nunca sonnet
     "modelo_produccion": "",
     # 10-nov-2026 (el usuario): un solo estilo y una sola voz, los del canal de Amaya; nada de pestañas Estilos/Voces
     "canal": {"alias": "canal_amaya", "nombre": "Amaya Vibes", "voz": "9Godp7dNohUvXk6qp0gS", "voz_nombre": "Regina"},
@@ -419,7 +419,7 @@ def correr_guia(m):
                 bloques.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
                                                              "data": base64.b64encode(b.getvalue()).decode()}})
     entrada = json.dumps({"type": "user", "message": {"role": "user", "content": bloques}}, ensure_ascii=False) + "\n"
-    cmd = [claude_exe(), "-p", "--model", cfg.get("modelo_guia") or "sonnet", "--system-prompt-file", sp,
+    cmd = [claude_exe(), "-p", "--model", cfg.get("modelo_guia") or "opus", "--system-prompt-file", sp,
            "--system-prompt-snapshot", "off", "--setting-sources", "", "--strict-mcp-config", "--mcp-config", mcp,
            "--tools", "", "--input-format", "stream-json", "--output-format", "stream-json", "--verbose",
            "--include-partial-messages"]

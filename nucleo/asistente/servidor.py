@@ -1047,7 +1047,7 @@ def main():
     ap.add_argument("--sin-mic", action="store_true", help="solo escrito (desde /control)")
     ap.add_argument("--sin-corte", action="store_true", help="sordo del todo mientras habla (sin «Profeta» para callarlo)")
     ap.add_argument("--modelo", default="haiku", help="modelo de la corteza (haiku = rápido)")
-    ap.add_argument("--investigador", default="sonnet", help="modelo de los encargos")
+    ap.add_argument("--investigador", default="opus", help="modelo de los encargos (8-dic: nunca sonnet)")
     ap.add_argument("--hilos", type=int, default=2, help="máximo de hilos de Claude Code trabajando a la vez")
     ap.add_argument("--sin-tele", action="store_true", help="no mandar la pantalla a la tele")
     ap.add_argument("--no-abrir", action="store_true", help="no abrir el navegador de la PC")

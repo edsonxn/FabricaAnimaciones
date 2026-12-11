@@ -627,7 +627,7 @@ class Ficha:
         self.rod = rodillo(alto)
         self.rod_sh = sombra(self.rod, 6, 0.5)
         self.rub = rubrica(min(520, ancho - 220), 14)
-        self.etqs = [texto(e, 58, seed=12 + i) if e else None for i, e in enumerate(etiquetas)]
+        self.etqs = [_texto_cabe(e, 58, 188, 30, seed=12 + i) if e else None for i, e in enumerate(etiquetas)]   # sin encimarse (2-dic)
         self.igual = texto('=', 110, seed=13)
         cum = [0]
         for v in valores:

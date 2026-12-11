@@ -23,6 +23,7 @@
   críticas con burla (blanco = su lógica): @rinakawaii4023 Ugy0ar1W8T1QAZ2ONKN4AaABAg (3-dic, «canal de 💩… ni un miligramo de criterio») · @edatronash1903 UgzVVN7bJ0ObOS4Xmbh4AaABAg (2-dic, «te equivocaste» con el encantamiento: VERIFICAR en UESP antes; @DarganLord27 dijo lo mismo, se contesta UNA vez) · @juanpexlou2581 UgyPscOlWJmSo0uGa_F4AaABAg (2-dic, «Cansa tanta IA»; no repetir la respuesta de siempre)
   pedidos (broma amable a su favor): @titomedeii7435 UgzxmXUCwMJYIUJxuRt4AaABAg («faltan capítulos de crónicas») · @StampidaSao UgyfngBaahGLRCr3UOt4AaABAg (misiones perdibles) · @pacholenycocusulew3631 (recompensas que se nivelan)
 
+- ⚠ ya subido: solo si el usuario lo pide (10-dic, regla §R69 «cada ítem muestra lo que se narra»): auditoría beat por beat en `docs/auditoria_r69_10dic.md` § tes_tesoros_escondidos: cambiar con `bajar <scene> --rehacer --url … --desde …` los beats donde no se ve el ítem nombrado.
 ## Falta
 - [x] guion · voz 119/119 · idioma · tiempo · 133 clips · OST · SFX · 14 tomas Atlas (14 %, al inicio) · ≥ 3 animaciones nuevas · promesas 44/44 · chequeo · hoja · miniatura Flow
 - [x] MASTER (19:25, 9-dic 16:27) + `verificar` (CER 0,6 %, desfase 21 ms, promesas y citas OK; avisos aceptados: fundido a la pantalla final, acertijo de Kagrumez sobre fondo oscuro, marco de la pantalla final)

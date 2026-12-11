@@ -213,6 +213,21 @@
     ]
    ],
    "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (3-dic)"
+  },
+  "devastadas": {
+   "rect": [
+    [
+     38568,
+     24480
+    ],
+    [
+     41784,
+     26624
+    ]
+   ],
+   "score": 1.0,
+   "mapa": "mapas/devastadas_4k.jpg",
+   "fuente": "places kind=zone de nether.wowhead.com/forever/data/world-map (9-dic)"
   }
  },
  "losas": {
@@ -401,6 +416,20 @@
      "mapa": "estepas",
      "px": 53820,
      "en_su_mapa": 0.945
+    }
+   }
+  },
+  "devastadas_sur": {
+   "archivo": "atlas/papel/devastadas_sur_losas.jpg",
+   "tam": [
+    4096,
+    2304
+   ],
+   "zonas": {
+    "devastadas": {
+     "mapa": "devastadas",
+     "px": 795358,
+     "en_su_mapa": 0.998
     }
    }
   }

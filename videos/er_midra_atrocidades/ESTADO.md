@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: runa_caida · hueco sáb 12-dic-2026 12:00 CDMX (2026-12-12T18:00:00Z); si el expediente o el Atlas no llegan el 11-dic → mar 15-dic 18:00Z (y comentarios desde el 5-dic)
 - estilo: secuencia_yt (Elden Ring, Profeta PLANO) → docs/estilo_secuencia_yt.md § Runa · molde: `videos/er_lugares_pisaste/` (guion.py/efectos.py; la plantilla copiada es la de Flow y NO sirve)
-- etapa: ✅ SUBIDO y PROGRAMADO → https://youtu.be/Z9ilcee2BRg (privado, sáb 12-dic 12:00 CDMX) · Studio hecho: monetización + mid-roll, miniaturas EN/PT/AR, A/B, pantalla final
-- siguiente: nada de producción · tras publicarse: métricas a 48 h (`yt metricas runa_caida`) y ver quién gana la A/B · pendiente del usuario: los 7 competidores y oír `previews/idioma_revision.mp3`
+- etapa: ✅ SUBIDO y PROGRAMADO → https://youtu.be/Z9ilcee2BRg (privado; 11-dic: el usuario lo ADELANTÓ a HOY vie 11-dic 13:00 CDMX = 2026-12-11T19:00:00Z, `yt publicar … --programar`) · Studio hecho: monetización + mid-roll, miniaturas EN/PT/AR, A/B, pantalla final
+- siguiente: nada de producción · tras publicarse: métricas a 48 h (`yt metricas runa_caida`) y ver quién gana la A/B · (11-dic: competidores fijados, commit 2ab16a3; idioma: el usuario acepta la comprobación de Claude, no hace falta que lo oiga)
 
 ## Sesiones
 - alias: «Midra», «video de Midra», «Midra y la Llama» · «continúa el video midra»
@@ -80,7 +80,7 @@
 - ⚠ ANTES DE SUBIR (10-dic, regla §R69 «cada ítem muestra lo que se narra»): auditoría beat por beat en `docs/auditoria_r69_10dic.md` § er_midra_atrocidades: cambiar con `bajar <scene> --rehacer --url … --desde …` los beats donde no se ve el ítem nombrado.
 ## Falta
 - [x] dossier → guion → voz → tiempo → youtube.json · OST · pegatinas · plan_frases + clips · Atlas (≤ 15 %, Tierra Sombría a construir) + chequeo 0 ERROR · ≥ 3 animaciones nuevas (§R48) · promesas.md · efectos + chequeo · render (turno.py) · final · verificar · citas · miniaturas Flow · subir + programar + monetizar + pantalla final · panel/publicados/BITACORA · avisar
-- [ ] pendiente del usuario: permiso para fijar 7 competidores en canales/runa_caida.json
+- [x] 11-dic: 7 competidores fijados en canales/runa_caida.json con su OK (2ab16a3)
 
 ## Animaciones nuevas (§R48, ≥ 3)
 - `tres_avisos` (mg_er): la puerta de la casa, tus huellas que no paran y los avisos que se apilan; el ojo frenético asoma al abrir · gancho intro_1 + callback p1d_1 con otro título/remate

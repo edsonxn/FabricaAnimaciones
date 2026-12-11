@@ -100,9 +100,33 @@ polémica de Riot con los mods de skins (comprobar la noticia antes de usarla).
 3. KOI sin españoles: Supa y Myrwn fuera, Carzzy y BrokenBlade dentro (Sheep, por fuentes); Melzhet «le dije a KOI que me echaran»
    (Al Lío 71 mil, 24-nov; TOAD 40 mil). Demanda probada en español, pero ya lo tocan los podcasts.
 
+## Revisión del 8-dic-2026 (Studio en Chrome, 28 días = 10-nov → 7-dic)
+92,2 mil vistas · 3,5 mil h · +184 subs (1.626) · 956 MXN · CTR 6,1 % sobre 346 mil impresiones · duración media 6:27 ·
+**87,6 % de las vistas vienen de la página de inicio** (búsqueda 5 %) · audiencia: 69 % nueva, 30 % ocasional, **0 % habitual**.
+Retención a los 30 s: T1 caída 78 %, previa final 77 %, ElMillor 76 %, Worlds TODO 74 %, fichajes 73 %.
+
+| Video (quién) | Pub. | Vistas | MXN (total) | MXN/mil |
+|---|---|---|---|---|
+| CAOS EN LOS FICHAJES (Fábrica) | 17-nov | 22.737 | 320,83 | 14,1 |
+| CHOVY perdió la final y Gen.G lo dejó SOLO (Fábrica, ganó el A/B) | 30-nov | 12.481 | 50,18 | 4,0 |
+| La VERDADERA razón por la que cayó T1 (Fábrica) | 19-nov | 11.122 | 109,08 | 9,8 |
+| T1 SE ROMPE POR DENTRO… REKKLES (hermano) | 3-dic | 8.050 | 88,82 | 11,0 |
+| ¿DÓNDE CAYÓ DORAN? (Fábrica) | 24-nov | 1.385 | 7,90 | 5,7 |
+| ¿Culpa de JOSEDEODO? (Fábrica) | 26-nov | 1.048 | 5,81 | 5,5 |
+| ¿LATAM es INFERIOR a EUW? Coscu gana €10,000… (hermano) | 6-dic | 575 | 2,37 | — |
+| ¡FAKER Y CAPS JUNTOS EN T1…! Red Bull (hermano) | 7-dic | 318 (CTR 1 % en 20 h) | — | — |
+
+Lectura: el personaje/polémica sigue ganando (Chovy 12,5 mil = 2.º del mes); el análisis de UN jugador sin drama sigue muerto
+(Josedeodo 1 mil). Chovy rindió poco en dinero (4 MXN/mil): mirar países de su audiencia antes de concluir.
+**Lo que explota HOY en español (yt-dlp, esta semana):** pelea COSCU vs ELMILLOR por el «nerf a LATAM» en la ElmiilloR Invitational Cup
+— Hagamos Tendencia 414 mil (7-dic, canal de 328 mil subs), «Un pokito de Elmillor» 243 mil (5-dic), comunicado de Team Latam 203 mil
+(7-dic, canal de 949 subs ×214), Shur 26 mil (8-dic), Donilool 95 mil (4-dic). Fuentes del hecho: solo posts de @SoloQChallenge
+(showmatch ElmiilloR 1-2 LATAM, «Coscu anuncia que LATAM abandona»); nada oficial: verificar en los VOD antes del guion.
+El de nuestro canal del 6-dic tocó el torneo ANTES de la pelea y con título de apuestas: 575 vistas.
+
 ## Videos con esta fórmula (anotar vistas a 48 h y 7 días)
 | Fecha | Video | Variable | 48 h | 7 d |
 |---|---|---|---|---|
 | (borrado 25-nov) | ¿Culpa de JOSEDEODO? Revisé sus 7 partidas (rbKmPGQ9x4M) — se rehace sin cortes | veta latina + tesis con datos | | |
 | jue 26-nov 18:00 | ¿Culpa de JOSEDEODO? Revisé sus 7 partidas (OAqFkuVfQx8, v2 12:42) | veta latina + tesis con datos + jugadas SIN cortes (plan 3D, órbita, flechas parabólicas, rutas) | | 933 a 4 d (10 likes, 2 coment.) ✗ |
-| lun 30-nov 18:00 | CHOVY se quedó SOLO: 8 Mundiales y cero títulos (Hj8hPMxTjEw, 8:32) | personaje + noticia de 4-6 días (R49) · documental polémico mg_docu_lol + VOD · juicio «tú decides» · A/B título+miniatura | | |
+| lun 30-nov 18:00 | CHOVY se quedó SOLO: 8 Mundiales y cero títulos (Hj8hPMxTjEw, 8:32) | personaje + noticia de 4-6 días (R49) · documental polémico mg_docu_lol + VOD · juicio «tú decides» · A/B título+miniatura | | 12.481 a 8 d (ganó «CHOVY perdió la final y Gen.G lo dejó SOLO») ✓ |

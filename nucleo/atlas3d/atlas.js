@@ -9651,6 +9651,8 @@ function capaLacreT8(c) {
       else if (c.tipo === 'hongo_cw') capaHongoCw(c);
       else if (c.tipo === 'puestos_cw') capaPuestosCw(c);
       else if (c.tipo === 'obuses_cw') capaObusesCw(c);
+      else if (c.tipo === 'rumor_dlg') await capaRumorDlg(c);
+      else if (c.tipo === 'retratos_dlg') await capaRetratosDlg(c);
     }
     for (const c of escritorios) await capaEscritorio(c);
     for (const [id, [u, v, dy]] of Object.entries(E.anclas || {})) anclasDef[id] = () => P(u, v, dy || 0);
@@ -11484,6 +11486,171 @@ function capaPicasMd4(c) {
         const fl = Math.exp(-Math.max(t - c.ensarta - e.f * dur * .8 - .3, 0) * 3);
         e.br.position.set(e.p.x, e.p.y + tam * 1.12 + L, e.p.z); e.br.scale.setScalar(tam * (.5 + 1.1 * fl)); e.br.material.opacity = op * (.45 + .55 * fl);
       }
+    }
+  });
+}
+
+// ======================================================================= tes_dialogos_cambian (Crónicas de Tamriel, 11-dic-2026)
+// RUMOR_DLG («lo que hiciste se COMENTA»: la voz cuenta que los PNJ de Skyrim hablan de tus actos): desde el sitio del
+// hecho salen ONDAS DE TINTA que corren por el papel; cuando el frente llega a cada pueblo, ahí brota un GLOBO DE DIÁLOGO al
+// estilo del menú de diálogo de Skyrim (caja oscura translúcida, filete hueso, letra condensada clara; con `retrato`, la cara
+// del PNJ en un círculo a la izquierda). El globo flota, mira a la cámara y escribe profundidad (nítido con el desenfoque).
+// Campos: origen [u, v], t0 (local: sale la primera onda), vel (16 unidades/s del frente; el mapa mide 100), ondas (3),
+// cada (.45 s entre ondas), alcance (90 unidades: donde se apagan), color ('#4a2412'), ancho (.35), dy (.05),
+// puntos [{u, v, texto, sub?, retrato?, t? (local; si no, cuando llega el frente), dura? (s), alto? (1.7), dyG? (1.6),
+//          lado? ('izq': el globo se abre a la IZQUIERDA del punto, para los del borde este)}],
+// alto (1.7), dyG (1.6: altura del pie del globo), t1 (todo se va en .4 s), op (claves), quedan (true: los globos siguen hasta t1;
+// número = segundos que dura cada uno), ancla (prefijo: ancla<i> = la punta de cada globo).
+const _texRumor = {};
+async function texturaRumorDlg(p) {
+  const clave = (p.texto || '') + '|' + (p.sub || '') + '|' + (p.retrato || '') + '|' + (p.lado || '');
+  if (_texRumor[clave]) return _texRumor[clave];
+  let img = null;
+  if (p.retrato) { img = new Image(); img.crossOrigin = 'anonymous'; img.src = p.retrato;
+    try { await img.decode(); } catch (e) { console.warn('[rumor_dlg] sin ' + p.retrato); img = null; } }
+  const FAM = '"Bahnschrift SemiCondensed", "Bahnschrift", "Arial Narrow", sans-serif';
+  const cv = document.createElement('canvas'), g = cv.getContext('2d');
+  const R = img ? 120 : 0, PAD = 44, ANCHO_TXT = 760;
+  g.font = `600 64px ${FAM}`;
+  const palabras = (p.texto || '').split(' '), lineas = []; let lin = '';
+  for (const w of palabras) { const prueba = lin ? lin + ' ' + w : w;
+    if (g.measureText(prueba).width > ANCHO_TXT && lin) { lineas.push(lin); lin = w; } else lin = prueba; }
+  if (lin) lineas.push(lin);
+  const wTxt = Math.max(...lineas.map(l => (g.font = `600 64px ${FAM}`, g.measureText(l).width)),
+    p.sub ? (g.font = `500 40px ${FAM}`, g.measureText(p.sub).width) : 0);
+  const W = Math.ceil(PAD * 2 + (img ? R * 2 + 36 : 0) + wTxt), Hc = Math.max(img ? R * 2 + PAD * 1.4 : 0, PAD * 2 + lineas.length * 74 + (p.sub ? 50 : 0));
+  const COLA = 70; cv.width = W + 16; cv.height = Math.ceil(Hc + COLA + 16);
+  g.lineJoin = 'round';
+  const x0 = 8, y0 = 8, x1 = W + 8, y1 = Hc + 8, r = 34, cx = p.lado === 'izq' ? x1 - Math.min(150, W * .3) - 40 : x0 + Math.min(150, W * .3);
+  g.beginPath(); g.moveTo(x0 + r, y0); g.arcTo(x1, y0, x1, y1, r); g.arcTo(x1, y1, x0, y1, r);
+  if (p.lado === 'izq') { g.lineTo(cx + 36, y1); g.lineTo(cx + 50, y1 + COLA); g.lineTo(cx - 6, y1); }   // cola a la derecha
+  else { g.lineTo(cx + 46, y1); g.lineTo(cx - 10, y1 + COLA); g.lineTo(cx + 4, y1); }
+  g.arcTo(x0, y1, x0, y0, r); g.arcTo(x0, y0, x1, y0, r); g.closePath();
+  const fondo = g.createLinearGradient(0, y0, 0, y1); fondo.addColorStop(0, 'rgba(18,16,14,.93)'); fondo.addColorStop(1, 'rgba(6,5,4,.9)');
+  g.fillStyle = fondo; g.fill(); g.lineWidth = 6; g.strokeStyle = 'rgba(226,214,186,.95)'; g.stroke();
+  let tx = x0 + PAD;
+  if (img) {
+    const ccx = x0 + PAD + R, ccy = (y0 + y1) / 2;
+    g.save(); g.beginPath(); g.arc(ccx, ccy, R, 0, Math.PI * 2); g.clip();
+    const s = Math.max(2 * R / img.width, 2 * R / img.height), iw = img.width * s, ih = img.height * s;
+    g.drawImage(img, ccx - iw / 2, ccy - R, iw, ih);                     // recorte desde ARRIBA: se ve la cara (R44)
+    g.restore(); g.lineWidth = 6; g.strokeStyle = 'rgba(226,214,186,.95)'; g.beginPath(); g.arc(ccx, ccy, R, 0, Math.PI * 2); g.stroke();
+    tx += R * 2 + 36;
+  }
+  g.textBaseline = 'middle'; g.textAlign = 'left';
+  const alto = lineas.length * 74 + (p.sub ? 50 : 0); let ty = (y0 + y1) / 2 - alto / 2 + 37;
+  g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 6;
+  g.font = `600 64px ${FAM}`; g.fillStyle = '#f1eadb';
+  for (const l of lineas) { g.fillText(l, tx, ty); ty += 74; }
+  if (p.sub) { g.font = `500 40px ${FAM}`; g.fillStyle = '#b9a77f'; g.fillText(p.sub, tx, ty - 14); }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  _texRumor[clave] = { tex: t, asp: cv.width / cv.height, k: cv.height / 240 };   // k: misma letra en todos los globos
+  return _texRumor[clave];
+}
+async function capaRumorDlg(c) {
+  const [ou, ov] = c.origen || [.5, .5], vel = c.vel || 16, N = c.ondas ?? 3, cada = c.cada ?? .45, ALC = c.alcance || 90;
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, AN = c.ancho || .35, col = c.color || '#4a2412';
+  const ondas = [];
+  for (let i = 0; i < N; i++) {
+    const m = new THREE.Mesh(new THREE.RingGeometry(1 - .5 * AN / 10, 1, 128),
+      new THREE.MeshBasicMaterial({ color: col, transparent: true, depthWrite: false, side: THREE.DoubleSide }));
+    m.rotation.x = -Math.PI / 2; m.renderOrder = 6; m.frustumCulled = false; m.visible = false; scene.add(m); ondas.push(m);
+  }
+  const ptos = [];
+  for (const [i, p] of (c.puntos || []).entries()) {
+    const { tex, asp, k: kAlto } = await texturaRumorDlg(p);
+    const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: true, alphaTest: .08 });
+    const sp = new THREE.Sprite(mat); sp.center.set(p.lado === 'izq' ? .83 : .17, 0); sp.renderOrder = 12; sp.visible = false; scene.add(sp);
+    const d = Math.hypot((p.u - ou) * MAPA, (p.v - ov) * D), tl = p.t ?? (t0 + d / vel), alto = (p.alto || c.alto || 1.7) * kAlto;
+    if (c.ancla) anclasDef[c.ancla + i] = () => sp.position.clone().add(new THREE.Vector3(0, alto, 0));
+    ptos.push({ p, sp, mat, tl, alto, asp });
+  }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4));
+    const o = P(ou, ov, c.dy ?? .05);
+    ondas.forEach((m, i) => {
+      const ti = t0 + i * cada, rad = (t - ti) * vel;
+      const vis = env > .01 && t >= ti && rad > .05 && rad < ALC;
+      m.visible = vis; if (!vis) return;
+      m.position.copy(o); m.position.y = o.y + .01 + i * .002;
+      m.scale.setScalar(rad);
+      m.material.opacity = env * .8 * (1 - rad / ALC) * clamp(rad / 1.5);
+      m.geometry.dispose(); m.geometry = new THREE.RingGeometry(Math.max(rad - AN * (1 + rad / 30), .01) / rad, 1, 128);
+    });
+    for (const q of ptos) {
+      const dura = q.p.dura ?? (typeof c.quedan === 'number' ? c.quedan : 1e9), fin = Math.min(t1, q.tl + dura);
+      const sal = 1 - suave((t - (fin - .3)) / .3);
+      const vis = env > .01 && t >= q.tl && sal > .01; q.sp.visible = vis; if (!vis) continue;
+      const s = q.alto * Math.max(rebote((t - q.tl) / .5), .001) * (.7 + .3 * sal);
+      q.sp.scale.set(s * q.asp, s, 1);
+      q.sp.position.copy(P(q.p.u, q.p.v, (q.p.dyG ?? c.dyG ?? 1.6) + Math.sin((t - q.tl) * 2.1) * .06));
+      q.mat.opacity = env * sal * clamp((t - q.tl) / .12);
+    }
+  });
+}
+
+// RETRATOS_DLG (11-dic-2026, tes_dialogos_cambian at_gancho; pieza que faltaba en U21: «medallón que CAMBIA DE ESTADO»):
+// medallones de PIE sobre el mapa (Sprite: miran siempre a la cámara) con la CARA del personaje en un círculo con aro hueso y
+// su nombre en una placa oscura debajo. Entran con rebote y flotan; `gris` (claves 0-1) los apaga a blanco y negro en su
+// sitio («al que mataste»), `tacha` (t local) les cruza un tajo rojo. Una sola capa lleva a todo el reparto de la toma.
+// c: figuras [{u, v, imagen, nombre, t0, t1, gris (claves), tacha (t), alto (3), dy (1.2)}], alto, dy, op (claves),
+// aro ('#e2d6ba'), ancla (prefijo: ancla<i> = encima de cada medallón).
+const _texRetrato = {};
+async function texturasRetratoDlg(f) {
+  const clave = f.imagen + '|' + (f.nombre || '');
+  if (_texRetrato[clave]) return _texRetrato[clave];
+  const img = new Image(); img.crossOrigin = 'anonymous'; img.src = f.imagen;
+  try { await img.decode(); } catch (e) { console.warn('[retratos_dlg] sin ' + f.imagen); }
+  const FAM = '"Bahnschrift SemiCondensed", "Bahnschrift", "Arial Narrow", sans-serif';
+  const hazla = gris => {
+    const cv = document.createElement('canvas'); cv.width = 512; cv.height = 640; const g = cv.getContext('2d');
+    const R = 220, cx = 256, cy = 240;
+    g.save(); g.beginPath(); g.arc(cx, cy, R, 0, Math.PI * 2); g.clip();
+    if (gris) g.filter = 'grayscale(1) brightness(.78) contrast(1.05)';
+    if (img.width) { const s = Math.max(2 * R / img.width, 2 * R / img.height); g.drawImage(img, cx - img.width * s / 2, cy - R, img.width * s, img.height * s); }
+    g.restore(); g.filter = 'none';
+    g.lineWidth = 16; g.strokeStyle = gris ? '#8d877b' : '#e2d6ba'; g.beginPath(); g.arc(cx, cy, R, 0, Math.PI * 2); g.stroke();
+    g.lineWidth = 4; g.strokeStyle = 'rgba(20,14,8,.9)'; g.beginPath(); g.arc(cx, cy, R + 10, 0, Math.PI * 2); g.stroke();
+    if (f.nombre) {
+      g.font = `600 58px ${FAM}`; const w = Math.min(500, g.measureText(f.nombre).width + 60);
+      g.fillStyle = 'rgba(10,8,6,.92)'; g.beginPath(); g.roundRect(cx - w / 2, 498, w, 84, 16); g.fill();
+      g.lineWidth = 4; g.strokeStyle = gris ? '#8d877b' : '#e2d6ba'; g.stroke();
+      g.fillStyle = gris ? '#bdb6a8' : '#f1eadb'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(f.nombre, cx, 541);
+    }
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+  };
+  _texRetrato[clave] = { color: hazla(false), gris: hazla(true) };
+  return _texRetrato[clave];
+}
+async function capaRetratosDlg(c) {
+  const figs = [];
+  for (const [i, f] of (c.figuras || []).entries()) {
+    const tx = await texturasRetratoDlg(f), alto = f.alto || c.alto || 3;
+    const mk = (map, orden) => { const m = new THREE.SpriteMaterial({ map, transparent: true, depthWrite: orden === 13, alphaTest: .05 });
+      const sp = new THREE.Sprite(m); sp.center.set(.5, 0); sp.renderOrder = orden; sp.visible = false; scene.add(sp); return sp; };
+    const a = mk(tx.color, 13), b = mk(tx.gris, 14);
+    let tajo = null;
+    if (f.tacha != null) {
+      tajo = new THREE.Sprite(new THREE.SpriteMaterial({ map: (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 256;
+        const g = cv.getContext('2d'); g.strokeStyle = '#a3180c'; g.lineCap = 'round'; g.lineWidth = 26;
+        g.beginPath(); g.moveTo(40, 52); g.lineTo(216, 204); g.stroke(); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; })(),
+        transparent: true, depthWrite: false })); tajo.center.set(.5, 0); tajo.renderOrder = 15; tajo.visible = false; scene.add(tajo);
+    }
+    if (c.ancla) anclasDef[c.ancla + i] = () => a.position.clone().add(new THREE.Vector3(0, alto * 1.25, 0));
+    figs.push({ f, a, b, tajo, alto });
+  }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1);
+    for (const q of figs) {
+      const t0 = q.f.t0 ?? 0, t1 = q.f.t1 ?? 1e9, sal = 1 - suave((t - (t1 - .35)) / .35);
+      const vis = env > .01 && t >= t0 && sal > .01;
+      q.a.visible = q.b.visible = vis; if (q.tajo) q.tajo.visible = false; if (!vis) continue;
+      const s = q.alto * Math.max(rebote((t - t0) / .55), .001) * (.75 + .25 * sal), pos = P(q.f.u, q.f.v, (q.f.dy ?? c.dy ?? 1.2) + Math.sin((t - t0) * 2) * .08);
+      for (const sp of [q.a, q.b]) { sp.scale.set(s * .8, s, 1); sp.position.copy(pos); }
+      const kg = claves(q.f.gris, t, 0);
+      q.a.material.opacity = env * sal * clamp((t - t0) / .12); q.b.material.opacity = env * sal * kg; q.b.visible = kg > .01;
+      if (q.tajo && t >= q.f.tacha) { const k = suave((t - q.f.tacha) / .25); q.tajo.visible = true;
+        q.tajo.scale.set(s * .8 * k, s * .8 * k, 1); q.tajo.position.copy(pos).add(new THREE.Vector3(0, s * .12, 0)); q.tajo.material.opacity = env * sal; }
     }
   });
 }

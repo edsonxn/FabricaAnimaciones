@@ -15,7 +15,8 @@ Nada se da por bueno de memoria (§R04-9).
 - [x] Comentarios (§R18, §R46, §R50): ≥ 4 agradecimientos con remate, 2-3 críticas que ridiculizan la LÓGICA, ninguno usado antes (`fab.py yt repetidos wow_oro_60`), ≤ 10 días, tarjeta dentro del punto, sin «antes de seguir», ≤ 25 s, ninguno junto a Overgear, «todos se leen» solo en el cierre.
 - [x] Overgear tras el 1.er punto fuerte (min ~4-5): enlace /9, CRONICAS10, nada contra comprar oro, texto atemporal.
 - [x] Pedir suscripción; cuenta de palabras ~4 000 (≈ 24 min).
-- [ ] `python nucleo/idioma_voz.py wow_oro_60` tras `seleccionar` (§R21).
+- [x] `python nucleo/idioma_voz.py wow_oro_60` tras `seleccionar` (§R21). 9-dic: p5_1 sonaba a inglés → reescrita y regenerada; OK todas en es.
+- [x] Botín de cada farmeo cotejado con su tabla real (9-dic): los Sables de hielo NO sueltan Cuero encantado (se fabrica con Encantamiento) → p15 reescrita con Cuero Sable de Hielo / Pellejo basto / E'ko Sable de Hielo (tabla 7431); voz regenerada solo en p15_1/p15_2.
 
 ## B. Tomas Atlas (paso 5) — R58 / R59 / R60 / U13-U21
 - [ ] Docstring de `atlas/tomas.py` con el reparto en segundos por modo de cada bloque: ≈ 60 % mapa 2D con placas/ventanas · ≈ 20 % minis 3D actuando · ≤ 7 % mundo 3D (1-2 veces cada 5 min) · ≈ 5 % mesa (U21).
@@ -43,7 +44,7 @@ Nada se da por bueno de memoria (§R04-9).
 - [ ] Toda toma: `python nucleo/atlas3d/chequeo.py videos/wow_oro_60/atlas/tomas` con 0 ERROR + hoja de cuadros mirada por mí Y mandada por Rayo antes de renderizar.
 
 ## C. Antes del render del MASTER
-- [ ] Clips SOLO del juego original/Forever: nada de Burning Crusade, WotLK ni retail (6-dic: «pusiste escenas de una mazmorra de Burning Crusade»); hoja de clips mirada.
+- [ ] Clips SOLO del juego original/Forever: nada de Burning Crusade, WotLK ni retail (6-dic: «pusiste escenas de una mazmorra de Burning Crusade»); hoja de clips mirada. 9-dic: candado `evitar_videos` (32 ids) + `evitar_palabras` con expansiones y servidores privados; cada tramo FIJO comprobado por título/versión con yt-dlp.
 - [ ] Promesas visuales: lo que dice la voz se ve en ese momento (`promesas.md` + `previews/promesas_NN.jpg`) (§R33).
 - [ ] `FAB_FX_FINAL=1 fab.py wow_oro_60 fx hoja`: cada animación en su cuadro final, mandada por Rayo.
 - [ ] `fab.py wow_oro_60 chequeo` (detectores de negro/congelado/franjas + hoja).

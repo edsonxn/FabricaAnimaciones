@@ -2,7 +2,7 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: radio_yermo (6.º largo; canal ATRASADO: sin video desde el 5-dic) · hueco = el primero libre en cuanto Warcraft suelte la GPU (ciclo 3 d, 12:00 CDMX)
 - estilo: secuencia_yt + Kit Atlas 3D Pip-Boy (mapa ORIGINAL de la Commonwealth) + clips reales de FO4/serie (yt-dlp) · kit `nucleo/mg_fo.py` · voz el Profeta + filtro radio modo B · OST oficial de Fallout 4 → docs: `docs/estilo_atlas3d.md` §9 · `docs/estilo_secuencia_yt.md` § Radio Yermo · receta `videos/fo_mojave_despues/`
-- etapa: ✔ MASTER y SUBIDO (TAmqYluDugA, programado 10-dic 12:01 CDMX) · falta miniatura (Flow, la hace el usuario) y pantalla final en Studio
+- etapa: ✔ MASTER y SUBIDO (TAmqYluDugA, programado 10-dic 12:01 CDMX) · miniatura aplicada 10-dic (salida/miniatura.jpg) · falta pantalla final en Studio
 - siguiente: aplicar revisiones (FIJOS/recorte_por, pegatinas malas, `pegatinas/_caras.json`) → `armar_musica_ost.py` → huecos con `fx --seco` → `FAB_FX_FINAL=1 fx hoja` → promesas → chequeo → MASTER
 
 ## Sesiones («continúa el video fo_commonwealth_despues» retoma aquí · protocolo docs/sesiones.md)
@@ -50,5 +50,6 @@
 - ★ `hermanos` (c4-c5): dos fichas enlazadas McDonough ↔ Hancock (una se revela synth) y Nick ↔ DiMA (prototipos), y una onda de voz común Nick/DiMA/Codsworth.
 - reserva: terminal del 111 que teclea «Occupant Status: Not Applicable» sobre la cápsula vacía (c2); lupa que encuentra el ícono de Acadia en el tablero del vertibird y lo calza con el del juego (c7).
 
+- ⚠ ya subido: solo si el usuario lo pide (10-dic, regla §R69 «cada ítem muestra lo que se narra»): auditoría beat por beat en `docs/auditoria_r69_10dic.md` § fo_commonwealth_despues: cambiar con `bajar <scene> --rehacer --url … --desde …` los beats donde no se ve el ítem nombrado.
 ## Falta
 - [ ] guion.py · voz · `_busquedas`/banco de clips · OST + canto · Atlas (≤ 30 %, una toma de prueba con su OK) · efectos · promesas · chequeo · fx hoja · render · verificar · citas Whisper · miniatura Flow · subir y programar · BITACORA

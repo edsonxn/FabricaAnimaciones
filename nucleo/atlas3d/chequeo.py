@@ -599,6 +599,20 @@ def eventos(toma, kit=None):
             ev.append((c["t0"], f"entra {tipo}"))
         if _num(c.get("abre")):
             ev.append((c["abre"], f"{tipo} se abre"))
+        # piezas con su propio instante (marcas de equis_tesoro, iconos, puntos de rumor_dlg…): cada una ENTRA (11-dic)
+        for k in ("marcas", "iconos", "puntos"):
+            for q in c.get(k) or []:
+                if isinstance(q, dict) and _num(q.get("t")):
+                    ev.append((q["t"], f"entra {tipo} ({k})"))
+        for q in c.get("figuras") or []:                  # retratos_dlg: cada medallón entra y cambia de estado
+            if isinstance(q, dict) and _num(q.get("t0")):
+                ev.append((q["t0"], f"entra {tipo} (figura)"))
+                ev += [(t, f"{tipo}: figura a gris") for t in subidas(q.get("gris"), .3, .5)]
+        if tipo == "rumor_dlg" and _num(c.get("t0")) and isinstance(c.get("origen"), list):
+            ou, ov = c["origen"][:2]; vel = c.get("vel") or 16      # el globo brota cuando llega el frente (atlas.js)
+            for q in c.get("puntos") or []:
+                if isinstance(q, dict) and not _num(q.get("t")) and _num(q.get("u")):
+                    ev.append((c["t0"] + math.hypot((q["u"] - ou) * 100, (q["v"] - ov) * 75) / vel, "brota globo rumor_dlg"))
         if isinstance(c.get("crecer"), list) and c["crecer"] and _num(c["crecer"][0]):
             ev.append((c["crecer"][0], f"{tipo} crece"))
         cam = c.get("camina")
@@ -654,6 +668,10 @@ def ch_huecos(toma, kit=None):
     """(2) más de 4 s sin nada nuevo que ENTRE en el cuadro (AVISO); más de 6 s, ERROR. Sin excepción por tener anclas:
     la capa 2D cuenta solo si está en `_eventos2d.json`. Un ★ lento que se mueve todo el hueco lo baja a AVISO."""
     ev = eventos(toma, kit)
+    # VENTANAS de clip real (U13, atlas/tomas/_ventanas.json; 9-dic fo_commonwealth_despues): dentro la toma no está en
+    # pantalla (se ve el clip), así que su borde cuenta como cambio de cuadro y lo de dentro no se mide.
+    vent = getattr(toma, "vent", [])
+    ev = sorted(ev + [(a, "sale al clip real (ventana)") for a, _ in vent] + [(b, "vuelve del clip real") for _, b in vent])
     puntos = [(toma.de, "inicio de la toma")] + ev + [(toma.a, "fin de la toma")]
     anclas = bool(toma.d.get("anclas") or toma.d.get("anclasXYZ") or any(c.get("ancla") for c in toma.capas))
     pista = (" · si la capa 2D anclada mete algo aquí, anótalo en `_eventos2d.json` para que cuente"
@@ -661,7 +679,7 @@ def ch_huecos(toma, kit=None):
     lentas = [(i, c) for i, c in enumerate(toma.capas) if c.get("estrella")]
     for (t1, q1), (t2, q2) in zip(puntos, puntos[1:]):
         h = t2 - t1
-        if h <= HUECO_AVISO:
+        if h <= HUECO_AVISO or any(va - .05 <= t1 and t2 <= vb + .05 for va, vb in vent):
             continue
         sostiene = next((f"{c.get('tipo')} #{i}" for i, c in lentas
                          if cubierto(tramos_activos(c, toma.a), t1, t2) >= ESTRELLA_LENTA), None)
@@ -1017,7 +1035,7 @@ def _caja_letrero(c):
     # márgenes de cada estilo [izq, der, arriba, abajo] = MARGEN_LETRERO de atlas.js (8-dic-2026)
     m = {"placa": (0, 0, 0, 22), "pergamino": (34, 34, 0, 0), "mision": (10, 10, 0, 0), "piedra": (8, 8, 6, 6),
          "runa": (6, 6, 0, 0), "cinta": (64, 64, 0, 16), "cartel": (10, 54, 0, 0), "tinta": (6, 6, 8, 18),
-         "oro": (0, 0, 0, 0)}.get(c.get("estilo") or "placa", (0, 0, 0, 22))
+         "oro": (0, 0, 0, 0), "planta": (0, 0, 0, 0)}.get(c.get("estilo") or "placa", (0, 0, 0, 22))
     h_px = PX * 1.15 + (SUB * 1.3 if sub else 0) + 30 + m[2] + m[3] + 8
     w_px = max(len(texto) * .74 * PX, len(sub) * .6 * SUB) + 60 + m[0] + m[1] + 8
     hf = (c.get("px") or 28) / 1080 * (h_px / PX)
@@ -1514,6 +1532,15 @@ def cargar(carpeta, todas, avisos):
         tomas.append(Toma(f, d, g[0] if isinstance(g, list) and g and _num(g[0]) else None))
     tomas.sort(key=lambda t: (t.g0 is None, t.g0 or 0, [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", t.nombre)]))
     cargar_eventos2d(base, tomas, avisos)
+    vp = os.path.join(base, "_ventanas.json")
+    if os.path.exists(vp):
+        try:
+            V = leer_json(vp)
+        except ValueError:
+            V = {}
+        for t in tomas:
+            if t.g0 is not None and isinstance(V.get(t.nombre), list):
+                t.vent = [(float(w[0]) - t.g0, float(w[1]) - t.g0) for w in V[t.nombre] if isinstance(w, list) and len(w) >= 2]
     return tomas, saltadas
 
 

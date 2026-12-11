@@ -808,6 +808,7 @@ def _cabe(txt, tam, ancho, minimo=18, **kw):
     while s.w - 2 * s.pad > ancho and tam > minimo:
         tam -= 2
         s = texto(txt, tam, **kw)
+    s.tam = tam
     return s
 
 
@@ -886,7 +887,8 @@ class Ficha:
         pegar_spr(tab, car, P + self.cx_num, P + self.y_eng)
         self.tab = tab
         self.iconos = [icono_redondo_img(r, self.d_eng - 28) for r in iconos]
-        self.etqs = [_cabe(e, 46, 220, 26) if e else None for e in etiquetas]
+        tam_e = min([_cabe(e, 46, 220, 26).tam for e in etiquetas if e] or [46])   # todas del mismo tamaño (2-dic)
+        self.etqs = [texto(e, tam_e) if e else None for e in etiquetas]
         self.igual = texto('=', 110)
         self.esq = [(20, 20), (w - 20, 20), (20, h - 20), (w - 20, h - 20)]
         self.CW, self.CH = tab.w + 380, tab.h + 340

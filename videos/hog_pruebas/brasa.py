@@ -161,12 +161,14 @@ class Brasa:
         if op <= 0:
             return 0.0
         p = suave(rampa(t, 7.62, 1.25))
-        for cx, alto, etq, t0 in ((300, 70, "CIANURO", 7.1), (760, 70 + 640 * p ** 1.6, "FUGU", 7.3)):
+        for cx, alto, etq, t0 in ((300, 70, "CIANURO", 7.1), (760, 70 + 500 * p ** 1.6, "FUGU", 7.3)):
             alto = int(alto * sale(rampa(t, t0, 0.3)))
             if alto < 4:
                 continue
             x0, y0 = cx - 120, 900 - alto
             n = desplaza(s.f1, cx, t * 300)[:alto, :240]
+            if n.shape[0] < alto:                                   # la columna del fugu crece más que la textura
+                n = np.vstack([n, n[::-1]])[:alto]
             g = np.linspace(1, 0.25, alto, dtype=np.float32)[:, None]
             col = calor(np.clip(0.30 + 0.5 * g * (0.55 + 0.9 * n), 0, 1))
             m = np.ones((alto, 240), np.float32); m[:, :5] = m[:, -5:] = 0.4
@@ -249,7 +251,7 @@ class Brasa:
         Y = 985
         for txt, tam, t0, t1 in (("JAPÓN", 150, 1.06, 2.35), ("RULETA RUSA", 150, 2.7, 4.05), ("TETRODOTOXINA", 122, 5.56, 6.8),
                                  ("NO EXISTE", 96, 10.2, 11.65), ("1975", 330, 12.06, 13.05), ("TEATRO KABUKI", 124, 14.04, 14.9),
-                                 ("4 HÍGADOS", 150, 17.68, 19.0), ("LA PARTE MÁS VENENOSA", 96, 19.48, 21)):
+                                 ("4 HÍGADOS", 150, 17.68, 19.0), ("LA PARTE MÁS VENENOSA", 84, 19.48, 21)):
             cy = 520 if txt == "1975" else 835 if txt == "NO EXISTE" else Y
             sac += marca(L, txt, tam, 540, cy, t, t0, t1)
         sac += marca(L, "ANTÍDOTO", 170, 540, 975, t, 10.88, 11.65)
@@ -261,7 +263,7 @@ class Brasa:
             m = (m * op)[..., None]
             L[915:1045] = L[915:1045] * (1 - m) + m * np.array([1.0, 0.86, 0.5], np.float32)
         marca(L, "KIOTO, JAPÓN", 70, 540, 760, t, 12.3, 13.05, fuente=F_BAHN, esp=10)
-        sac += marca(L, "BANDŌ MITSUGORŌ", 118, 540, 955, t, 14.98, 16.35, fuente=F_BAHN, esp=3)
+        sac += marca(L, "BANDŌ MITSUGORŌ", 98, 540, 958, t, 14.98, 16.35, fuente=F_BAHN, esp=3)
         marca(L, "TESORO NACIONAL VIVIENTE", 50, 540, 1050, t, 15.35, 16.35, fuente=F_BAHN, esp=8)
         L *= s.vin
         if sac > 0.02:

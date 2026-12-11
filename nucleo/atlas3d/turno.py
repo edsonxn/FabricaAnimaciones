@@ -24,6 +24,10 @@ con 11 en fila eran ~66 PowerShell por minuto, un núcleo entero solo preguntand
 padres); la excepción por --yo queda para los turnos anidados. Cada turno arranca además nucleo/atlas3d/guardian_gpu.py
 si no está vivo: congela (sin matar) todo trabajo de GPU que corra a la vez que el que llegó antes a la fila, también los
 de turno.py viejos que se formaron antes de estos cambios y lo que se lance sin turno.py.
+10-dic-2026, PRIORIDAD (el usuario: «si es el más urgente por publicar, adelántalo»): nucleo/datos/maquina/prioridad.json
+= {"<video>": {"hasta": "<ISO>", "motivo": "…"}}. Mientras no venza `hasta`, los turnos de ese video van delante de
+todos los demás en la fila (entre prioritarios, orden de llegada) y el guardián le da la GPU a él. No mata ni interrumpe
+lo que ya corre: solo ordena lo que espera. Los turno.py viejos no lo leen; si uno arranca a la vez, el guardián lo congela.
 """
 import collections
 import json
@@ -44,6 +48,32 @@ INOCUOS = re.compile(r"^conhost(\.exe)?$", re.I)           # la consola de un hi
 ESPERA_S = 30                                              # cada cuánto revisa un turno en espera (antes 10 s)
 COLA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "datos", "maquina", "cola")
 _ESTADO = os.path.join(COLA, f"turno_{os.getpid()}.json")
+PRIORIDAD = os.path.join(os.path.dirname(COLA), "prioridad.json")
+
+
+def prioritarios():
+    """Videos con prioridad vigente en la fila (prioridad.json; `hasta` vencido = ya no cuenta)."""
+    import datetime as dt
+    try:
+        with open(PRIORIDAD, encoding="utf-8") as f:
+            d = json.load(f)
+    except (OSError, ValueError):
+        return set()
+    out = set()
+    ahora = time.time()
+    for v, e in (d.items() if isinstance(d, dict) else []):
+        try:
+            hasta = dt.datetime.fromisoformat(str((e or {}).get("hasta", "")).replace("Z", "+00:00")).timestamp()
+        except ValueError:
+            hasta = ahora + 1                               # sin fecha válida: vigente hasta que se borre
+        if hasta > ahora:
+            out.add(v)
+    return out
+
+
+def rango(yo, prio=None):
+    """0 = video prioritario, 1 = el resto (para ordenar la fila)."""
+    return 0 if yo and yo in (prioritarios() if prio is None else prio) else 1
 
 
 def anotar(**k):
@@ -173,7 +203,8 @@ def gpu_extra(yo, todos, anidado=False):
 def delante(procs):
     """Turnos vivos que llegaron antes que este y siguen esperando (orden de llegada), del más antiguo al más nuevo."""
     vivos = {p for p, _, c in procs if "turno.py" in c}
-    mio = (anotar.d.get("inicio") or 0, os.getpid())
+    prio = prioritarios()
+    mio = (rango(anotar.d.get("yo"), prio), anotar.d.get("inicio") or 0, os.getpid())
     out = []
     try:
         nombres = os.listdir(COLA)
@@ -190,9 +221,9 @@ def delante(procs):
         except (OSError, ValueError):
             continue
         ini = d.get("inicio")
-        if d.get("estado") == "esperando" and isinstance(ini, (int, float)) and (ini, pid) < mio:
+        if d.get("estado") == "esperando" and isinstance(ini, (int, float)) and (rango(d.get("yo"), prio), ini, pid) < mio:
             out.append(dict(d, pid=pid))
-    return sorted(out, key=lambda d: (d["inicio"], d["pid"]))
+    return sorted(out, key=lambda d: (rango(d.get("yo"), prio), d["inicio"], d["pid"]))
 
 
 def heredado():

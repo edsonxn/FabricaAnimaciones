@@ -161,7 +161,8 @@ def vuelta(st, seco=False):
     activos = sorted((r for r in trab if str(r) not in cong), key=lambda r: trab[r]["arranque"])
     acciones = []
     if trab:                                               # la GPU es del que llegó ANTES a la fila; los demás, congelados
-        dueno = min(trab, key=lambda r: (trab[r]["inicio_fila"], trab[r]["arranque"]))
+        prio = turno.prioritarios()                        # 10-dic: video con prioridad (prioridad.json) primero
+        dueno = min(trab, key=lambda r: (turno.rango(trab[r]["yo"], prio), trab[r]["inicio_fila"], trab[r]["arranque"]))
         acciones = [("congelar", r) for r in activos if r != dueno]
         if str(dueno) in cong:
             acciones.append(("soltar", dueno))

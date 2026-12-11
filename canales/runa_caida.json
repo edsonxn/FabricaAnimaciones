@@ -243,7 +243,25 @@
    "elden ring lore",
    "elden ring nightreign"
   ],
-  "competidores": [],
+  "competidores": [
+   "UCnG9ggQaVKTgyusnCo3uCOg",
+   "UColGwpS2VY6X0H5kyVqGhNw",
+   "UCLUsWXwhF7DzZa2Tgkry90Q",
+   "UCOKmfqIHeWp_9lpJ2EoLQFQ",
+   "UCYTCWD17ZwQUjcYqg9O4F_g",
+   "UC0AryWvQ0RPR5KRh1BLLVfA",
+   "UCA7-KUzOQF-qk46knmCnCmg"
+  ],
+  "competidores_nombres": {
+   "UCnG9ggQaVKTgyusnCo3uCOg": "Stelazios",
+   "UColGwpS2VY6X0H5kyVqGhNw": "RE: Niten",
+   "UCLUsWXwhF7DzZa2Tgkry90Q": "Vendyr Español",
+   "UCOKmfqIHeWp_9lpJ2EoLQFQ": "Souls Frequency",
+   "UCYTCWD17ZwQUjcYqg9O4F_g": "Crónicas del Sinluz",
+   "UC0AryWvQ0RPR5KRh1BLLVfA": "Zanoth",
+   "UCA7-KUzOQF-qk46knmCnCmg": "Powerbazinga TV"
+  },
+  "competidores_nota": "11-dic-2026: el usuario aprobó fijar los 7 competidores en español de la investigación R45 de er_midra_atrocidades (canales/formula/runa_caida.md).",
   "dias": 60,
   "min_vistas": 2000,
   "filtro": [

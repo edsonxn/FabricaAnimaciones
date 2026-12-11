@@ -149,6 +149,16 @@
    "programado": "2026-12-10T18:01:00Z",
    "formato": "«qué pasó después» por capítulos (21:04), destino de la Commonwealth según la serie T1-T2; voz Profeta con radio; Kit Atlas Pip-Boy 12 tomas (13 %); 4 MG nuevas (visiones, palabras_prohibidas, matriz_finales, hermanos); OST FO4 sin canto; 3 pausas con cita (Stephen Russell, Radio Libertad, tema FO4)",
    "nota": "6.º largo. Receta fo_mojave_despues. Miniatura pendiente (Flow bloqueó la extensión: la hace el usuario) → yt aplicar."
+  },
+  {
+   "video": "fo_nv_enemigos",
+   "id": "bFfLK_NG_7o",
+   "titulo": "15 ENEMIGOS ocultos de New Vegas que casi nadie vio",
+   "subido": "2026-12-11",
+   "visibilidad": "private",
+   "programado": "2026-12-13T18:02:00Z",
+   "formato": "lista 15→1 (16:39) de enemigos ocultos de FNV (Yermo Salvaje, DLC, sin marcador); voz Profeta con radio; Kit Atlas Pip-Boy 6 tomas (13 %); 4 MG nuevas (tamanos, interruptor, brujula, ramas); OST FNV sin canto; 116 clips revisados beat por beat",
+   "nota": "7.º largo. Receta fo_mojave_despues. Miniatura ES/EN en Flow (Nano Banana 3). Pendiente: miniatura EN en Studio > Idiomas y pantalla final. Monetización del canal en revisión (solicitada 11-dic)."
   }
  ],
  "ideas": {
@@ -219,5 +229,10 @@
   "filtro": "modo B de nucleo/fx_radio.py: el saludo, los remates y la despedida salen por la radio del Yermo (radio + sintonía); los datos, con el narrador cerca del micrófono (tinte)",
   "elegida": "2026-11-17, el usuario («opción profeta B») tras oír 6 locutores y el Profeta en A/B/C",
   "muestras": "videos/_muestras_voz_fallout/voces_radio_yermo_brianB_profetaABC.mp4"
+ },
+ "monetizacion": {
+  "estado": "solicitada",
+  "fecha": "2026-12-10",
+  "nota": "el usuario mandó hoy la solicitud del YPP; en revisión. Hasta la respuesta: nada de contenido reutilizado sin transformar (clips sin marca de agua/facecam/voz de otro creador, narración y MG propios en todo el video). Al aprobarse: \"monetizado\": true y flujo §R07 (mid-roll) en cada subida."
  }
 }

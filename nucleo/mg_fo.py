@@ -34,6 +34,10 @@ Letra: Bahnschrift condensada (el juego usa una sans condensada parecida); termi
   palabras_prohibidas(palabras, objetos) (9-dic) terminal que escanea N episodios: cada palabra = 0, sello NUNCA DICHO + inventario
   matriz_finales(filas, columnas, valores, quedan)  (9-dic) tabla final × pregunta con ✓/✗; tacha las filas que no encajan
   hermanos(a, b, enlace, revela, onda)  (9-dic) dos fichas enlazadas; una se revela SYNTH (glitch) y/o una onda de voz común
+  tamanos(titulo, figuras, nota)        (10-dic) criaturas recortadas a escala sobre una regla; la normal en silueta verde, cota «×2»
+  interruptor(con, sin, rasgo)          (10-dic) casilla del rasgo YERMO SALVAJE que se marca y enciende CON / tacha SIN
+  brujula(conocidas, oculta)            (10-dic) barra de brújula del HUD que gira; donde no hay marcador late un «?» rojo
+  ramas(origen, opciones)               (10-dic) árbol de consecuencias: una decisión y sus ramas con foto (vivas / apagadas)
   (3-dic) antes_despues(…, alfa=.93) sobre cielo blanco; objetivo con panel .70 y aviso con sombra oscura difusa (se leían mal sobre fondo claro)
 Entrada de cada panel = ENCENDIDO DE CRT (franja que se abre en vertical con parpadeo de fósforo); salida con apagón corto.
 Probar SIEMPRE con una hoja de cuadros (`_prueba_mg.py` del video) y en `FAB_FX_FINAL=1 fab.py <v> fx hoja` antes del render.
@@ -1392,6 +1396,264 @@ def hermanos(a, b, enlace, revela=None, onda=None, titulo="REGISTRO FAMILIAR", w
                 pts.append((x, yl + 50 + amp * env * math.sin(i * .21 - g * 14) * (0.6 + .4 * math.sin(i * .05 + g * 3))))
             d.line(pts, fill=BLANCO + (230,), width=3)
             _txt(d, ((la + lb) / 2, yl + 110), onda.upper(), fe, BLANCO, "mm", 255 * min(1.0, g / .4))
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+# ================================================================== (10-dic, fo_nv_enemigos) 4 animaciones NUEVAS (R48)
+def _recorte(ruta, alto, verde=0.0):
+    """Pegatina recortada (PNG con alfa) escalada a `alto` px; `verde` = tinte de fósforo (silueta «normal»)."""
+    im = Image.open(ruta).convert("RGBA")
+    bb = im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
+    if bb:
+        im = im.crop(bb)
+    w = max(1, int(im.width * alto / max(1, im.height)))
+    im = im.resize((w, int(alto)), Image.LANCZOS)
+    if verde > 0:
+        g = im.convert("L")
+        t = Image.merge("RGB", (g.point(lambda v: int(v * VERDE[0] / 255)), g, g.point(lambda v: int(v * VERDE[2] / 255))))
+        t.putalpha(im.getchannel("A"))
+        im = Image.blend(im, t, verde)
+    return im
+
+
+def tamanos(titulo, figuras, nota=None, cab="ESCALA DEL YERMO", w=1360, h=640):
+    """(10-dic) COMPARADOR DE TAMAÑO: las criaturas (pegatinas recortadas) paradas sobre una regla graduada, a escala.
+    `figuras` = [(ruta, escala 0-1 del alto máximo, etiqueta, tinte)] (tinte=True → silueta verde «la normal»); entran una por
+    marca creciendo desde el suelo; la más alta deja una cota vertical con `nota` («×2», «1,5-2×»)."""
+    fc = fuente("b", 30, "Bold Condensed")
+    ft = ajustar(titulo.upper(), "b", 50, w - 160, peso="Bold Condensed")
+    fe = fuente("b", 40, "Bold Condensed")
+    fno = fuente("b", 64, "Bold Condensed")
+    alto_max = h - 260
+    imgs = [_recorte(r, alto_max * esc, .85 if tin else 0.0) for r, esc, _, tin in figuras]
+    n = len(figuras)
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        _txt(d, (x0 + 14, M + 82), titulo.upper(), ft, VERDE, "lm", 255 * _eo((dt - .1) / .3))
+        ys = M + h - 70                                         # suelo
+        xr = x0 + 50                                            # regla a la izquierda
+        u = _eo((dt - .2) / .5)
+        d.line([(xr, ys), (xr, ys - alto_max * u)], fill=VERDE + (255,), width=3)
+        for k in range(11):
+            yk = ys - alto_max * k / 10
+            if yk < ys - alto_max * u - 1:
+                break
+            d.line([(xr - (16 if k % 5 == 0 else 8), yk), (xr, yk)], fill=VERDE + (230,), width=2)
+        d.line([(xr, ys), (xr + (x1 - xr - 20) * u, ys)], fill=VERDE + (255,), width=3)
+        zona = (x1 - xr - 80) / n
+        for i, (img, (_, esc, lab, tin)) in enumerate(zip(imgs, figuras)):
+            t_i = _marca_t(marcas, i, .6 + i * .9)
+            k = _eo((dt - t_i) / .55)
+            if k <= 0:
+                continue
+            cx = xr + 60 + zona * (i + .5)
+            sc = .82 + .18 * k if k < 1 else 1.0
+            fw, fh = max(1, int(img.width * sc)), max(1, int(img.height * k))
+            p = img.resize((fw, fh), Image.LANCZOS)
+            sombra = Image.new("RGBA", (fw + 40, 26), (0, 0, 0, 0))
+            ImageDraw.Draw(sombra).ellipse((0, 0, fw + 40, 26), fill=(0, 0, 0, int(120 * k)))
+            im.alpha_composite(sombra, (int(cx - fw / 2 - 20), int(ys - 13)))
+            im.alpha_composite(p, (int(cx - fw / 2), int(ys - fh)))
+            _txt(d, (cx, ys + 30), lab.upper(), fe, VERDE if not tin else VERDE_T, "mm", 255 * k)
+        if nota:
+            t_n = _marca_t(marcas, n, .6 + n * .9)
+            k = _eo((dt - t_n) / .4)
+            if k > 0:
+                i_max = max(range(n), key=lambda i: figuras[i][1])
+                hm = alto_max * figuras[i_max][1]
+                xc = xr + 60 + zona * (i_max + .5) + imgs[i_max].width / 2 + 34
+                xc = min(xc, x1 - 60)
+                d.line([(xc, ys), (xc, ys - hm * k)], fill=BLANCO + (240,), width=4)
+                for yy in (ys, ys - hm * k):
+                    d.line([(xc - 14, yy), (xc + 14, yy)], fill=BLANCO + (240,), width=4)
+                tw = _ancho(nota, fno) / 2 + 18
+                cy = ys - hm * k / 2
+                cxn = min(xc + tw + 12, x1 - tw)
+                d.rectangle((cxn - tw, cy - 40, cxn + tw, cy + 40), fill=VERDE + (int(235 * k),))
+                d.text((cxn, cy + 2), nota, font=fno, fill=OSCURO + (int(255 * k),), anchor="mm")
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def interruptor(con, sin, rasgo="YERMO SALVAJE", sub="Wild Wasteland", enciende=True, titulo="RASGOS", w=1300):
+    """(10-dic) EL INTERRUPTOR DEL RASGO: la fila del rasgo en la pantalla de creación con su casilla y, debajo, dos
+    columnas: CON EL RASGO / SIN EL RASGO. Con `enciende` la casilla se marca ✓ en la 1.ª marca y la columna CON se enciende
+    renglón por renglón (marcas siguientes) mientras SIN se apaga y se tacha; con enciende=False ocurre al revés."""
+    fc = fuente("b", 30, "Bold Condensed")
+    fr = fuente("b", 54, "Bold Condensed")
+    fs = fuente("b", 28)
+    fh = fuente("b", 30, "Bold Condensed")
+    fi = fuente("b", 34)
+    filas = max(len(con), len(sin))
+    h = 250 + 60 * filas + 40
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, titulo, fc, 255, _eo(dt / .45))
+        t_on = _marca_t(marcas, 0, .9)
+        on = dt >= t_on
+        estado = on if enciende else not on
+        yb, bh = M + 66, 86
+        k0 = _eo((dt - .15) / .4)
+        d.rectangle((x0, yb, x0 + (x1 - x0) * k0, yb + bh), fill=VERDE + (int(225 * k0),))
+        cx, cy = x0 + 50, yb + bh / 2
+        d.rectangle((cx - 20, cy - 20, cx + 20, cy + 20), outline=OSCURO + (255,), width=5)
+        if estado:
+            pul = 1.0 + .25 * max(0.0, 1 - (dt - t_on) / .3) if on else 1.0
+            d.line([(cx - 13 * pul, cy), (cx - 3, cy + 12 * pul), (cx + 16 * pul, cy - 15 * pul)], fill=OSCURO + (255,), width=7)
+        if k0 > .5:
+            d.text((x0 + 96, cy - 4), rasgo, font=fr, fill=OSCURO + (255,), anchor="lm")
+            d.text((x1 - 24, cy), sub, font=fs, fill=OSCURO + (230,), anchor="rm")
+        cols = [("CON EL RASGO", con, True), ("SIN EL RASGO", sin, False)]
+        cw = (x1 - x0 - 40) / 2
+        for j, (cab_c, items, es_con) in enumerate(cols):
+            xc = x0 + j * (cw + 40)
+            viva = estado == es_con
+            yh = yb + bh + 44
+            col = VERDE if viva else APAGADO
+            _txt(d, (xc + 6, yh), cab_c, fh, col, "lm", 255 * _eo((dt - .4) / .3))
+            d.line([(xc, yh + 24), (xc + cw, yh + 24)], fill=col + (200,), width=2)
+            for i, s in enumerate(items):
+                t_i = _marca_t(marcas, 1 + i, t_on + .35 + .45 * i) if viva and on else .55 + .12 * i
+                if viva and not on:
+                    t_i = .55 + .12 * i
+                k = _eo((dt - t_i) / .3)
+                if k <= 0:
+                    continue
+                yi = yh + 62 + i * 60
+                _txt(d, (xc + 36, yi), s, fi, (BLANCO if viva else APAGADO), "lm", 255 * k)
+                d.rectangle((xc + 8, yi - 7, xc + 22, yi + 7), fill=(VERDE if viva else APAGADO) + (int(255 * k),))
+                if not viva and on and dt > t_on:
+                    u = _eo((dt - t_on - .1 - .08 * i) / .35)
+                    if u > 0:
+                        tw = _ancho(s, fi)
+                        d.line([(xc + 30, yi), (xc + 36 + tw * u, yi)], fill=ROJO + (230,), width=4)
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def brujula(conocidas, oculta, rumbo_de=0, rumbo_a=None, texto="SIN MARCADOR", w=1500):
+    """(10-dic) BRÚJULA DEL HUD sin marcador: la barra de brújula de New Vegas (N, NE, E…) que gira de `rumbo_de` a
+    `rumbo_a`; los lugares `conocidas` = [(rumbo°, nombre)] llevan su marcador ▼ y nombre; en la 1.ª marca, donde está
+    `oculta` = (rumbo°, nombre) aparece un «?» que late en rojo con `texto` (no sale en el Pip-Boy)."""
+    fl = fuente("b", 56, "Bold Condensed")
+    fm = fuente("b", 40, "Bold Condensed")
+    fq = fuente("b", 74, "Bold Condensed")
+    ft = fuente("b", 42, "Bold Condensed")
+    h = 300   # 11-dic: letra legible en el celular (antes 230 / 26-40 px)
+    ra = oculta[0] if rumbo_a is None else rumbo_a
+    cards = [(0, "N"), (45, "NE"), (90, "E"), (135, "SE"), (180, "S"), (225, "SO"), (270, "O"), (315, "NO")]
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.66)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 30, M + w - 30
+        xm = (x0 + x1) / 2
+        t_q = _marca_t(marcas, 0, dur * .45)
+        rumbo = rumbo_de + (ra - rumbo_de) * _eo((dt - .3) / max(.4, t_q - .4))
+        px = (x1 - x0) / 160.0                                  # 160° visibles
+        yb = M + 170
+        a0 = _eo(dt / .3)
+        d.line([(x0, yb), (x1, yb)], fill=VERDE + (int(230 * a0),), width=3)
+        for g in range(-90, 91, 5):
+            ang = round(rumbo) + g - (round(rumbo) % 5)
+            x = xm + (ang - rumbo) * px
+            if x0 < x < x1:
+                d.line([(x, yb), (x, yb - (16 if ang % 45 == 0 else 8))], fill=VERDE + (int(200 * a0),), width=2)
+        for ang, c in cards:
+            dif = (ang - rumbo + 180) % 360 - 180
+            x = xm + dif * px
+            if x0 + 20 < x < x1 - 20:
+                _txt(d, (x, yb + 50), c, fl, VERDE, "mm", 255 * a0)
+        for ang, nom in conocidas:
+            dif = (ang - rumbo + 180) % 360 - 180
+            x = xm + dif * px
+            if x0 + 30 < x < x1 - 30:
+                d.polygon([(x - 12, yb - 54), (x + 12, yb - 54), (x, yb - 30)], fill=VERDE + (int(255 * a0),))
+                _txt(d, (x, yb - 92), nom.upper(), fm, VERDE_T, "mm", 230 * a0)
+        if dt > t_q:
+            dif = (oculta[0] - rumbo + 180) % 360 - 180
+            x = xm + dif * px
+            k = _eo((dt - t_q) / .25)
+            lat = .5 + .5 * math.sin((dt - t_q) * 8)
+            col = ROJO
+            d.ellipse((x - 46 * k, yb - 50 - 46 * k, x + 46 * k, yb - 50 + 46 * k), outline=col + (int(255 * k),), width=4)
+            d.ellipse((x - (60 + 18 * lat) * k, yb - 50 - (60 + 18 * lat) * k, x + (60 + 18 * lat) * k,
+                       yb - 50 + (60 + 18 * lat) * k), outline=col + (int(110 * k),), width=2)
+            _txt(d, (x, yb - 50), "?", fq, col, "mm", 255 * k)
+            t2 = _marca_t(marcas, 1, t_q + .7)
+            k2 = _eo((dt - t2) / .3)
+            if k2 > 0:
+                s = f"{oculta[1].upper()}  ·  {texto}"
+                tw = _ancho(s, ft) / 2 + 20
+                xx = min(max(x, x0 + tw), x1 - tw)
+                d.rectangle((xx - tw, M + 4, xx + tw, M + 56), fill=ROJO + (int(225 * k2),))
+                d.text((xx, M + 30), s, font=ft, fill=(20, 4, 2, int(255 * k2)), anchor="mm")
+        return _crt(im, dt, dur)
+    return fn
+
+
+def ramas(origen, opciones, cab="DECISIÓN FINAL", w=1500):
+    """(10-dic) ÁRBOL DE CONSECUENCIAS: el nodo `origen` arriba y sus ramas abajo; cada rama = (etiqueta, destino, ruta_foto
+    o None, viva) se dibuja con una línea que baja (una por marca); las `viva`=False quedan apagadas con «NADA»."""
+    fc = fuente("b", 30, "Bold Condensed")
+    fo = ajustar(origen.upper(), "b", 46, w * .6, peso="Bold Condensed")
+    fe = fuente("b", 38, "Bold Condensed")
+    fd = fuente("b", 38)
+    n = len(opciones)
+    fw_, fh_ = 250, 200
+    h = 640
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        xm = (x0 + x1) / 2
+        k0 = _eo((dt - .15) / .35)
+        tw = _ancho(origen.upper(), fo) / 2 + 26
+        yo = M + 100
+        d.rectangle((xm - tw * k0, yo - 34, xm + tw * k0, yo + 34), fill=VERDE + (int(235 * k0),))
+        if k0 > .6:
+            d.text((xm, yo + 2), origen.upper(), font=fo, fill=OSCURO + (255,), anchor="mm")
+        paso = (x1 - x0) / n
+        for i, (lab, dest, foto, viva) in enumerate(opciones):
+            t_i = _marca_t(marcas, i, .7 + i * .8)
+            k = _eo((dt - t_i) / .5)
+            if k <= 0:
+                continue
+            xc = x0 + paso * (i + .5)
+            col = VERDE if viva else APAGADO
+            ya, yb_ = yo + 34, M + 210
+            xa = xm + (xc - xm) * min(1, k * 1.6)
+            d.line([(xm, ya), (xm, ya + 20), (xa, ya + 20), (xa, ya + 20 + (yb_ - ya - 20) * k)], fill=col + (255,), width=4)
+            if k < .5:
+                continue
+            k2 = _eo((k - .5) / .5)
+            _txt(d, (xc, yb_ + 26), lab.upper(), fe, col, "mm", 255 * k2)
+            yf = yb_ + 64
+            if foto:
+                ph = _foto(foto, fw_, fh_)
+                if not viva:
+                    ph = Image.blend(ph, Image.new("RGBA", ph.size, (10, 30, 12, 255)), .6)
+                ph.putalpha(Image.eval(ph.getchannel("A"), lambda v: int(v * k2)))
+                im.alpha_composite(ph, (int(xc - fw_ / 2), int(yf)))
+                d.rectangle((xc - fw_ / 2, yf, xc + fw_ / 2, yf + fh_), outline=col + (int(255 * k2),), width=3)
+                yd = yf + fh_ + 32
+            else:
+                yd = yf + 40
+            for j, ln in enumerate(_partir(dest, fd, paso - 30)[:2]):
+                _txt(d, (xc, yd + j * 36), ln, fd, BLANCO if viva else APAGADO, "mm", 255 * k2)
         _pie(d, x0, M + h - 10, x1, 220)
         return _crt(im, dt, dur)
     return fn

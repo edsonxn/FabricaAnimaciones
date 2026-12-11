@@ -52,5 +52,48 @@
       "en-US",
       "pt-BR"
     ]
+  },
+  "3eZypEU_MiY": {
+    "video": "wow_raros_20_50",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-11",
+      "pt-BR": "2026-12-11",
+      "ar": "2026-12-11"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_en.jpg",
+      "ar": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "20 RAROS del 20 al 50 que DEBES cazar en WoW Forever",
+    "fecha": "2026-12-12T15:00:00Z"
+  },
+  "Z9ilcee2BRg": {
+    "video": "er_midra_atrocidades",
+    "canal": "runa_caida",
+    "hechas": {
+      "en-US": "2026-12-11",
+      "pt-BR": "2026-12-11",
+      "ar": "2026-12-11"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": []
+  },
+  "bFfLK_NG_7o": {
+    "video": "fo_nv_enemigos",
+    "canal": "radio_yermo",
+    "hechas": {
+      "en": "2026-12-11"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": []
   }
 }

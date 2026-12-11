@@ -1,0 +1,930 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.462,
+  "tipo": "video",
+  "texto": "Buenos días, Mojave. Aquí Radio Yermo, transmitiendo desde la antena de Black Mountain, con el volumen bajo para no despertar a nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.462,
+  "t1": 20.377,
+  "tipo": "video",
+  "texto": "En New Vegas hay un coronel de la RNC con una cabeza de oso disecada en la armadura. Y solo existe si tú le lanzas misiles nucleares a la RNC.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 20.377,
+  "t1": 26.777,
+  "tipo": "video",
+  "texto": "En una colina del norte hay tres alienígenas. El capitán lleva un bláster alienígena,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.777,
+  "t1": 34.136,
+  "tipo": "video",
+  "texto": "y no sabe usarlo. Y en un cañón de Utah vive un oso en llamas que se multiplica cuando le disparas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.136,
+  "t1": 44.279,
+  "tipo": "video",
+  "texto": "El director del juego dijo que no todo lo que ves de ese oso es real. Hoy, quince enemigos ocultos de New Vegas y sus expansiones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 44.279,
+  "t1": 50.43,
+  "tipo": "video",
+  "texto": "Ninguno repetido de nuestra primera lista, y casi nadie los vio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.43,
+  "t1": 60.617,
+  "tipo": "video",
+  "texto": "Número quince. El rey acechador del lago. En Guardian Peak, junto al lago Mead, hay unas cuevas que no pertenecen a ninguna misión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.617,
+  "t1": 70.102,
+  "tipo": "video",
+  "texto": "Casi nadie las recorre hasta el final. Al fondo, en una sala llena de nidos de huevos, está el rey de los acechadores del lago.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 70.102,
+  "t1": 77.705,
+  "tipo": "video",
+  "texto": "Nivel dieciocho, trescientos puntos de vida y setenta de daño por golpe. Y tiene un detalle raro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.705,
+  "t1": 84.99,
+  "tipo": "video",
+  "texto": "cuando lo matas, los demás acechadores de la cueva entran en frenesí y se atacan entre ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 84.99,
+  "t1": 92.93,
+  "tipo": "video",
+  "texto": "Muere el rey, y la corte se pelea por el trono. Lo más humano que vas a ver en el Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 92.93,
+  "t1": 103.705,
+  "tipo": "video",
+  "texto": "Número catorce. La Supervisora del Refugio treinta y cuatro. El Refugio treinta y cuatro, al suroeste de la Base Nellis, está inundado de radiación,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.705,
+  "t1": 113.386,
+  "tipo": "video",
+  "texto": "y casi nadie lo recorre entero. En el despacho del supervisor, sobre una plataforma con dos torretas debajo, te espera ella:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.386,
+  "t1": 120.064,
+  "tipo": "video",
+  "texto": "una necrófaga salvaje de color naranja, mezcla de resplandeciente y segador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.064,
+  "t1": 131.946,
+  "tipo": "video",
+  "texto": "Tiene novecientos puntos de vida, más que cualquier otro necrófago del Mojave. Lanza explosiones de radiación, y por cada diez rads que absorbe, se cura un punto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 131.946,
+  "t1": 140.43,
+  "tipo": "video",
+  "texto": "Doscientos años después, sigue en su despacho. Nadie en el Mojave se toma tan en serio su trabajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 140.43,
+  "t1": 145.671,
+  "tipo": "video",
+  "texto": "Número trece. El geco de fuego legendario. Al sur del mapa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.671,
+  "t1": 153.233,
+  "tipo": "video",
+  "texto": "cerca de la mina Searchlight East, está la caverna Fire Root. Ninguna misión te lleva ahí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.233,
+  "t1": 164.173,
+  "tipo": "video",
+  "texto": "Dentro vive uno de los cinco legendarios del juego: un geco de fuego que mide el doble que los normales. Nivel veinticinco, trescientos ochenta y cinco puntos de vida,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.173,
+  "t1": 173.446,
+  "tipo": "video",
+  "texto": "y un mordisco de ciento quince. Escupe fuego, y si lo matas, ocho de cada diez veces suelta su piel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 173.446,
+  "t1": 180.944,
+  "tipo": "video",
+  "texto": "En la misma cueva hay escondido un gnomo de jardín malvado. Antoine nos dejó su reseña de Fallout cuatro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.944,
+  "t1": 188.694,
+  "tipo": "video",
+  "texto": "tres emojis de asco. En un video de Fallout cuatro, que abrió él solito. Eso no es odio, Antoine.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 188.694,
+  "t1": 197.93,
+  "tipo": "video",
+  "texto": "Eso es una relación tóxica. El geco es el jefe de la cueva. Pero el gnomo es el que da miedo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.93,
+  "t1": 207.602,
+  "tipo": "video",
+  "texto": "Número doce. Los roedores de tamaño poco corriente. Solo existen si al crear tu personaje elegiste el rasgo Yermo Salvaje,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.602,
+  "t1": 212.845,
+  "tipo": "video",
+  "texto": "Wild Wasteland en inglés. Sin él, nunca los vas a ver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 212.845,
+  "t1": 222.705,
+  "tipo": "video",
+  "texto": "Viven en la cueva Broc Flower y en las alcantarillas de New Vegas: ratas gigantes de una vez y media a dos veces más grandes. Nivel doce,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.705,
+  "t1": 231.194,
+  "tipo": "video",
+  "texto": "ciento veinticinco puntos de vida, y un mordisco de cincuenta. Son un homenaje a la película La princesa prometida,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.194,
+  "t1": 242.116,
+  "tipo": "video",
+  "texto": "donde unas ratas enormes atacan en el pantano de fuego. Kris nos contó que acaba de comprar Fallout tres y New Vegas, y que siempre había querido jugarlos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 242.116,
+  "t1": 250.846,
+  "tipo": "video",
+  "texto": "Kris, cuando crees a tu mensajero, marca Yermo Salvaje. Ya sabes lo que te espera en las alcantarillas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 250.846,
+  "t1": 257.93,
+  "tipo": "video",
+  "texto": "El Yermo ya tenía ratas gigantes. A alguien en el estudio le parecieron pequeñas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.93,
+  "t1": 269.107,
+  "tipo": "video",
+  "texto": "Número once. La hormiga gigante reina. Al sur del campamento McCarran, a pocos minutos de la Franja, hay una granja en ruinas con un hormiguero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 269.107,
+  "t1": 274.225,
+  "tipo": "video",
+  "texto": "Casi nadie entra. Abajo vive la única reina del juego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 274.225,
+  "t1": 286.447,
+  "tipo": "video",
+  "texto": "la criatura más grande de todo el Mojave. Nivel diecisiete, cuatrocientos cincuenta puntos de vida, y un aliento de fuego que te sigue quemando cinco segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 286.447,
+  "t1": 292.361,
+  "tipo": "video",
+  "texto": "Y suelta algo que ningún otro bicho tiene: feromonas de hormiga reina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.361,
+  "t1": 301.901,
+  "tipo": "video",
+  "texto": "TITANEX escribió que es una belleza ver un canal que hace contenido de calidad, y lo firmó con un emoji de cigarrillo. TITANEX, gracias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.901,
+  "t1": 310.781,
+  "tipo": "video",
+  "texto": "Ese cigarrillo va directo a la colección del sanguinario mítico. La criatura más grande del Mojave vive debajo de una granja,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 310.781,
+  "t1": 317.93,
+  "tipo": "video",
+  "texto": "a un paseo de los casinos. El mercado inmobiliario del Yermo no tiene lógica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.93,
+  "t1": 323.871,
+  "tipo": "video",
+  "texto": "Número diez. El Espécimen setenta y tres, en Old World Blues.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 323.871,
+  "t1": 334.528,
+  "tipo": "video",
+  "texto": "En Big MT, al fondo del laboratorio de empalme de ADN Pepsinae Z catorce, detrás de unas puertas dobles, hay un cazador encerrado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.528,
+  "t1": 346.296,
+  "tipo": "video",
+  "texto": "En nuestra primera lista contamos el cazador legendario, con cuatrocientos puntos de vida. Este tiene seiscientos setenta y cinco. Nivel cincuenta, y más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 346.296,
+  "t1": 351.896,
+  "tipo": "video",
+  "texto": "Al lado guarda una mejora para el autodoc, el implante M cinco. Y si lo matas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 351.896,
+  "t1": 358.956,
+  "tipo": "video",
+  "texto": "suelta la pieza con el nombre más largo del Yermo: un oscilador triradial de valencia atómica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 358.956,
+  "t1": 369.416,
+  "tipo": "video",
+  "texto": "De esa primera lista, Clfontana nos corrigió que el Red Death de Far Harbor no es una misión oculta. Clfontana, nadie dijo misión oculta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 369.416,
+  "t1": 377.369,
+  "tipo": "video",
+  "texto": "Dijimos enemigo oculto. Y lo escondimos tan bien, que lo escuchaste y aun así te lo perdiste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 377.369,
+  "t1": 387.93,
+  "tipo": "video",
+  "texto": "Los científicos de Big MT crearon al cazador perfecto, y lo dejaron detrás de una puerta. Es lo único sensato que hicieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.93,
+  "t1": 396.602,
+  "tipo": "video",
+  "texto": "Número nueve. La reina excarvadora, en Lonesome Road. En la Divisoria, al noroeste de la torre Sunstone,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.602,
+  "t1": 405.634,
+  "tipo": "video",
+  "texto": "está la Cueva del Abaddon. Mucha gente nunca terminó esta expansión, y todavía menos entró a esa cueva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 405.634,
+  "t1": 414.205,
+  "tipo": "video",
+  "texto": "Ahí vive la única reina de los excarvadores. Nivel cuarenta y cinco y cuatrocientos setenta y cinco puntos de vida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 414.205,
+  "t1": 422.652,
+  "tipo": "video",
+  "texto": "Pero lo que asusta es el golpe: ciento setenta y cinco de daño. Suficiente para matar a un sanguinario.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.652,
+  "t1": 430.43,
+  "tipo": "video",
+  "texto": "Abaddon es el nombre del ángel del abismo en la Biblia. Nadie puede decir que no avisaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.43,
+  "t1": 439.224,
+  "tipo": "video",
+  "texto": "Número ocho. El acechador nocturno legendario. En Bloodborne Cave, entre las rocas rojas al este del búnker",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.224,
+  "t1": 447.178,
+  "tipo": "video",
+  "texto": "de la Hermandad del Acero, al fondo de la cueva, junto a una hoguera, hay una llave. Y lo hay a él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 447.178,
+  "t1": 458.168,
+  "tipo": "video",
+  "texto": "Es el legendario con menos vida del juego, doscientos cincuenta puntos. Pero muerde a cien, y su veneno te debilita durante un minuto entero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 458.168,
+  "t1": 466.222,
+  "tipo": "video",
+  "texto": "Y tiene algo que ningún otro legendario: si tienes la ventaja Amigo de los animales, no te ataca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 466.222,
+  "t1": 475.43,
+  "tipo": "video",
+  "texto": "El legendario más peligroso del norte, y basta con caerle bien. Ojalá funcionara igual con la Legión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 475.43,
+  "t1": 480.4,
+  "tipo": "video",
+  "texto": "Número siete. La Mutascorpius reina, y su nido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 480.4,
+  "t1": 490.31,
+  "tipo": "video",
+  "texto": "Al sur de la parada de Nipton Road, en el lecho seco, hay un agujero en el suelo que no aparece en tu Pip-Boy. Ni marcador, ni nombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.31,
+  "t1": 499.35,
+  "tipo": "video",
+  "texto": "Es una madriguera, y abajo vive una mutascorpius reina, más grande que un Corvega. Solo hay dos en todo el Mojave:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.35,
+  "t1": 506.992,
+  "tipo": "video",
+  "texto": "esta, y otra que sale en el parque de bomberos de Searchlight durante una misión. Y ahora lo gracioso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 506.992,
+  "t1": 516.482,
+  "tipo": "video",
+  "texto": "Tanto tamaño, y es de nivel nueve, con doscientos puntos de vida. Eso sí, su picadura te envenena diez segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 516.482,
+  "t1": 524.962,
+  "tipo": "video",
+  "texto": "Hablando de escorpiones. Joel nos escribió que los mutascorpios albinos de la primera lista no deberían contar como raros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.962,
+  "t1": 534.332,
+  "tipo": "video",
+  "texto": "Joel, tienes razón a medias: a nivel alto salen por todas partes, si compraste Broken Steel. Sin esa expansión hay cero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.332,
+  "t1": 542.053,
+  "tipo": "video",
+  "texto": "Y en New Vegas, también cero. Raro no es, Joel. Exclusivo, sí. Como tu razón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.053,
+  "t1": 552.525,
+  "tipo": "video",
+  "texto": "que sí la tienes, pero solo si pagas la expansión. Número seis. Ironbelly, en Old World Blues.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 552.525,
+  "t1": 561.397,
+  "tipo": "video",
+  "texto": "En la estación meteorológica X diecisiete de Big MT hay un Señor Agallas con nombre propio, que nadie te anuncia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 561.397,
+  "t1": 569.771,
+  "tipo": "video",
+  "texto": "Nivel cincuenta, seiscientos setenta y cinco puntos de vida, un lanzallamas en un brazo y una pistola de plasma en el otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 569.771,
+  "t1": 578.555,
+  "tipo": "video",
+  "texto": "Y es el único enemigo del juego que siempre suelta un arma rarísima: cinco hachas arrojadizas de inversión protónica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 578.555,
+  "t1": 584.355,
+  "tipo": "video",
+  "texto": "Bruno dijo que, para ser un canal nuevo, este video sí se escucha bien. Gracias, Bruno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 584.355,
+  "t1": 593.547,
+  "tipo": "video",
+  "texto": "Ironbelly también se escucha muy bien. Justo antes de prenderte fuego. Un robot militar que guarda hachas para lanzarlas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.547,
+  "t1": 603.345,
+  "tipo": "video",
+  "texto": "En Big MT ni las armas tienen sentido. Número cinco. El arnés de lesiones maestro del Y diecisiete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.345,
+  "t1": 613.081,
+  "tipo": "video",
+  "texto": "En el centro de investigación X doce de Big MT, los pisos de abajo solo se abren con una mejora que consigues en otro laboratorio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 613.081,
+  "t1": 621.371,
+  "tipo": "video",
+  "texto": "Abajo camina un cadáver de antes de la guerra: el señor Harris, metido en un arnés médico que se mueve solo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 621.371,
+  "t1": 629.992,
+  "tipo": "video",
+  "texto": "Harris se atragantó con una semilla de calabaza. El arnés tomó el control de su cuerpo, y atacó a sus compañeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 629.992,
+  "t1": 636.222,
+  "tipo": "video",
+  "texto": "El que venía a detenerlo traía la pistola ciberperro K nueve mil, la que dispara ladridos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.222,
+  "t1": 646.315,
+  "tipo": "video",
+  "texto": "Se resbaló, y la soltó. Ahora la lleva el cadáver. Lo mató una semilla de calabaza, y lo resucitó su equipo médico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 646.315,
+  "t1": 656.392,
+  "tipo": "video",
+  "texto": "Big MT, en resumen. Interrumpimos la transmisión. Esta radio ya tiene mil seiscientos oyentes suscritos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 656.392,
+  "t1": 662.292,
+  "tipo": "video",
+  "texto": "Y aun así, de cada cien personas que la escuchan, noventa y siete no lo están.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.292,
+  "t1": 671.263,
+  "tipo": "video",
+  "texto": "Si te sirve, un botón. Quedan cuatro, y el número uno no es de este planeta. Número cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 671.263,
+  "t1": 680.587,
+  "tipo": "video",
+  "texto": "Las atracadoras de Maud. Otra vez, solo con Yermo Salvaje. La primera vez que sales de Cerulean Robotics,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.587,
+  "t1": 688.991,
+  "tipo": "video",
+  "texto": "en Freeside, te asaltan tres abuelitas. Con vestidos rosas de primavera, rodillos de amasar y navajas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 688.991,
+  "t1": 695.512,
+  "tipo": "video",
+  "texto": "Se llaman la malvada Maud, la rencorosa Ruth y la colérica Ida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 695.512,
+  "t1": 704.476,
+  "tipo": "video",
+  "texto": "Llevan encima chapas de los atracos anteriores. Y en los archivos del juego hay una cuarta abuela que recortaron: Catty Clara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 704.476,
+  "t1": 714.709,
+  "tipo": "video",
+  "texto": "Son un homenaje a un sketch de Monty Python, Hell's Grannies, las abuelas del infierno. Darwin nos defendió de los que se quejan de la voz de esta radio:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 714.709,
+  "t1": 721.959,
+  "tipo": "video",
+  "texto": "dice que el locutor de Radio New Vegas también era una inteligencia artificial. Y tiene razón: Mr.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.959,
+  "t1": 732.65,
+  "tipo": "video",
+  "texto": "New Vegas es una inteligencia artificial que creó el señor House. Gracias por la defensa, Darwin. En el Mojave, la radio nunca necesitó pulso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.65,
+  "t1": 740.43,
+  "tipo": "video",
+  "texto": "Sobreviviste a la Legión, a los cazadores y a los sanguinarios. Y te asalta una abuela con un rodillo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 740.43,
+  "t1": 750.419,
+  "tipo": "video",
+  "texto": "Número tres. El fantasma de Ella, en Honest Hearts. Mekate nos reclamó en la primera lista que faltó uno muy destacado:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.419,
+  "t1": 756.561,
+  "tipo": "video",
+  "texto": "un oso yao guai envuelto en llamas. Tenía razón. Aquí está.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 756.561,
+  "t1": 766.381,
+  "tipo": "video",
+  "texto": "En el cañón Zion, en la cueva Ghost Den, vive un yao guai que la tribu de los Sorrows teme. Solo lo enfrentas en una misión secundaria,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 766.381,
+  "t1": 775.147,
+  "tipo": "video",
+  "texto": "Rito de iniciación, después de beber un té de datura sagrada. Nivel treinta y cinco, quinientos cincuenta puntos de vida,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 775.147,
+  "t1": 781.388,
+  "tipo": "video",
+  "texto": "el cuerpo envuelto en llamas, y cuando le disparas, se divide en varias copias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 781.388,
+  "t1": 791.526,
+  "tipo": "video",
+  "texto": "La leyenda dice que una niña de los Sorrows murió en esa cueva antes de recibir su nombre, y la tribu cree que la niña y el oso son uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 791.526,
+  "t1": 800.406,
+  "tipo": "video",
+  "texto": "Josh Sawyer, el director del juego, lo explicó algo así: el oso es real, pero todo lo que ves del oso, puede que no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 800.406,
+  "t1": 808.415,
+  "tipo": "video",
+  "texto": "Las llamas y las copias serían cosa de la datura. Mekate, tenías razón: el oso existe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 808.415,
+  "t1": 817.77,
+  "tipo": "video",
+  "texto": "Lo del fuego ya es cosa tuya y del té. Número dos. El coronel Royez, en Lonesome Road.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 817.77,
+  "t1": 825.813,
+  "tipo": "video",
+  "texto": "Al final de la expansión, Ulises te deja elegir: lanzar los misiles nucleares de la Divisoria, o no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 825.813,
+  "t1": 834.933,
+  "tipo": "video",
+  "texto": "Si los lanzas contra la RNC, en Long quince, entre los restos de tres vertibirds estrellados, aparece el coronel Royez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 834.933,
+  "t1": 844.155,
+  "tipo": "video",
+  "texto": "convertido en hombre marcado, con toda su unidad. Nivel cincuenta, setecientos noventa puntos de vida, un lanzaplasma,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 844.155,
+  "t1": 853.495,
+  "tipo": "video",
+  "texto": "y una servoarmadura única, la Sierra Abrasada, con una cabeza de oso disecada. Y se regenera con la radiación del cráter.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 853.495,
+  "t1": 860.495,
+  "tipo": "video",
+  "texto": "Y si los lanzas contra la Legión, su gemelo aparece en Dry Wells: el centurión Gaius Magnus,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 860.495,
+  "t1": 868.089,
+  "tipo": "video",
+  "texto": "con la armadura de la Tribu ochenta y siete. Dos jefes que solo existen si tú cometes un crimen de guerra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 868.089,
+  "t1": 876.925,
+  "tipo": "video",
+  "texto": "El Mojave sabe premiar las malas decisiones. Número uno. Los alienígenas del Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 876.925,
+  "t1": 884.915,
+  "tipo": "video",
+  "texto": "Con el rasgo Yermo Salvaje, al norte de la granja Horowitz, en una colina, hay un platillo volador estrellado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 884.915,
+  "t1": 896.543,
+  "tipo": "video",
+  "texto": "Es igual a las naves de Mothership Zeta, la expansión de Fallout tres. Al lado esperan tres alienígenas. Dos de nivel quince, con rifles láser de triple haz,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 896.543,
+  "t1": 901.962,
+  "tipo": "video",
+  "texto": "y su capitán, de nivel veinte y cuatrocientos puntos de vida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 901.962,
+  "t1": 912.107,
+  "tipo": "video",
+  "texto": "El capitán lleva un bláster alienígena y más de cien células de energía alienígena. Y no lo usa. Te dispara con una pistola láser.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 912.107,
+  "t1": 920.727,
+  "tipo": "video",
+  "texto": "Son los únicos alienígenas del juego. No hablan, y no hacen ruido al caminar. Si matas al capitán sin que te vean,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 920.727,
+  "t1": 930.825,
+  "tipo": "video",
+  "texto": "los otros dos se quedan mirándote, en silencio. Y aquí está la trampa: sin el rasgo, en esa misma colina hay cuatro mercenarios,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.825,
+  "t1": 939.805,
+  "tipo": "video",
+  "texto": "y uno lleva un rifle Gauss único, el YCS ciento ochenta y seis. O los alienígenas, o el rifle.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 939.805,
+  "t1": 950.452,
+  "tipo": "video",
+  "texto": "Nunca las dos cosas. Cruzaron la galaxia con el arma más poderosa del universo, y pelean con la pistola de repuesto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 950.452,
+  "t1": 955.292,
+  "tipo": "video",
+  "texto": "Esos son los quince. Ahora dime en los comentarios cuántos encontraste tú,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 955.292,
+  "t1": 964.246,
+  "tipo": "video",
+  "texto": "y si jugaste con Yermo Salvaje o sin él. DRIVER nos escribió que viene de tierras lejanas, llamadas Crónicas de Tamriel,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 964.246,
+  "t1": 972.416,
+  "tipo": "video",
+  "texto": "para ser un nuevo oyente de la radio. Bienvenido, DRIVER. Y el camino es de ida y vuelta: si lo tuyo es Skyrim,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 972.416,
+  "t1": 979.795,
+  "tipo": "video",
+  "texto": "en Crónicas de Tamriel contamos lo que el juego no te dice. Allá también hay osos, pero no arden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 979.795,
+  "t1": 991.075,
+  "tipo": "video",
+  "texto": "Todos los comentarios se leen, y los mejores salen en la próxima transmisión. Esto fue Radio Yermo. Suscríbete, elige Yermo Salvaje por lo menos una vez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 991.075,
+  "t1": 998.75,
+  "tipo": "video",
+  "texto": "y recuerda: si una abuelita te sonríe en Freeside, corre.",
+  "clip_s": 8
+ }
+]

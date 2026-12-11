@@ -1,0 +1,479 @@
+{
+ "sol": [
+  -70,
+  34,
+  -45
+ ],
+ "ambientacion": {
+  "tinte": [
+   1.03,
+   0.99,
+   0.9
+  ],
+  "bruma": 0.2,
+  "brumaColor": "#7d7a58"
+ },
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   0.66,
+   6
+  ],
+  [
+   4.38,
+   7
+  ],
+  [
+   5.1,
+   6
+  ]
+ ],
+ "focoRango": 0.2,
+ "estrella": [
+  "«no podía soltar su botín» → una jaula de hierro brota del suelo y encierra las cajas de botín de Mosh'gra → principio 2",
+  "«dragón» → dos ojos de fuego se abren en la boca de la cueva de Escaldaron → principio 1"
+ ],
+ "anclas": {
+  "cueva": [
+   0.304,
+   0.722,
+   1.2
+  ],
+  "botin": [
+   0.622,
+   0.358,
+   1.0
+  ],
+  "mosh": [
+   0.622,
+   0.358,
+   2.6
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 8.699,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_raros_20_50/atlas/papel/claros_limpio.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "falda": "#100c08",
+   "gris": 0.2
+  },
+  {
+   "tipo": "arboles",
+   "puntos": [
+    [
+     0.289,
+     0.716,
+     0.9,
+     20
+    ],
+    [
+     0.318,
+     0.7145,
+     1.0,
+     200
+    ],
+    [
+     0.302,
+     0.7025,
+     1.2,
+     95
+    ],
+    [
+     0.313,
+     0.701,
+     0.7,
+     300
+    ]
+   ],
+   "semilla": 41,
+   "medida": "mayor",
+   "crecer": [
+    0.21,
+    0.91
+   ],
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/rocks/redridgerock01.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/rocks/redridgerock02.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/rocks/redridgerock03.glb"
+   ],
+   "op": [
+    [
+     0.16,
+     0
+    ],
+    [
+     0.31,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "puntos": [
+    [
+     0.272,
+     0.698,
+     1.5,
+     0
+    ],
+    [
+     0.333,
+     0.6905,
+     1.7,
+     70
+    ],
+    [
+     0.278,
+     0.746,
+     1.3,
+     140
+    ]
+   ],
+   "semilla": 42,
+   "crecer": [
+    0.36,
+    1.11
+   ],
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy01.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy02.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy03.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy04.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreemid01.glb"
+   ],
+   "op": [
+    [
+     0.21,
+     0
+    ],
+    [
+     0.41,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "puntos": [
+    [
+     0.284,
+     0.7355,
+     0.45,
+     10
+    ],
+    [
+     0.326,
+     0.7325,
+     0.5,
+     160
+    ],
+    [
+     0.314,
+     0.746,
+     0.4,
+     250
+    ]
+   ],
+   "semilla": 43,
+   "crecer": [
+    0.46,
+    1.21
+   ],
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/bush/redridgebush01.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/bush/redridgebush02.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/bush/redridgebush03.glb"
+   ],
+   "op": [
+    [
+     0.31,
+     0
+    ],
+    [
+     0.51,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "guardian",
+   "u": 0.304,
+   "v": 0.722,
+   "dy": 0.7,
+   "ancho": 2.0,
+   "t0": 0.61,
+   "t": 1.7,
+   "t1": 4.18,
+   "color": "#ff5a1e",
+   "luz": 8
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.66,
+   "dur": 1.0,
+   "u": 0.304,
+   "v": 0.722,
+   "radio": 0.01,
+   "n": 30,
+   "tam": 1.1,
+   "vel": 1.0,
+   "sube": 1.2,
+   "vida": 1.2,
+   "color": "#ff8a4a",
+   "op": 0.6,
+   "semilla": 44
+  },
+  {
+   "tipo": "aviso_mision",
+   "u": 0.304,
+   "v": 0.722,
+   "dy": 1.9,
+   "alto": 2.0,
+   "glifo": "!",
+   "t0": 2.42,
+   "t1": 4.38,
+   "ancla": "mision"
+  },
+  {
+   "tipo": "arboles",
+   "puntos": [
+    [
+     0.6175,
+     0.3595,
+     0.85,
+     15
+    ],
+    [
+     0.627,
+     0.3557,
+     0.75,
+     300
+    ],
+    [
+     0.622,
+     0.349,
+     0.65,
+     80
+    ]
+   ],
+   "semilla": 51,
+   "medida": "mayor",
+   "crecer": [
+    4.28,
+    4.88
+   ],
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/barrelsandcrates/orccrate01.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/barrelsandcrates/orccrate02.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/barrelsandcrates/orccrate03.glb"
+   ],
+   "op": [
+    [
+     4.23,
+     0
+    ],
+    [
+     4.38,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "puntos": [
+    [
+     0.6,
+     0.34,
+     0.9,
+     40
+    ],
+    [
+     0.645,
+     0.343,
+     0.8,
+     210
+    ],
+    [
+     0.64,
+     0.379,
+     0.6,
+     120
+    ],
+    [
+     0.603,
+     0.3775,
+     0.7,
+     330
+    ]
+   ],
+   "semilla": 52,
+   "medida": "mayor",
+   "crecer": [
+    4.48,
+    5.18
+   ],
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/jars/jarorc01.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/jars/jarorc02.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/jars/jarorc03.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/jars/jarorc04.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/jars/jarorc05.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/jars/jarorc06.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/barrelsandcrates/orcbarrel01.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/weapons/orcspear01.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/weapons/orcspear02.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/weapons/orcspear03.glb",
+    "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/meatracks/rawmeatrack01.glb"
+   ],
+   "op": [
+    [
+     4.38,
+     0
+    ],
+    [
+     4.58,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jaula",
+   "u": 0.622,
+   "v": 0.358,
+   "radio": 1.35,
+   "alto": 2.3,
+   "barras": 14,
+   "color": "#55504a",
+   "brillo": "#ff3b2a",
+   "intensidad": [
+    [
+     6.52,
+     0
+    ],
+    [
+     7.32,
+     1
+    ],
+    [
+     8.1,
+     1
+    ],
+    [
+     8.4,
+     1.6
+    ]
+   ],
+   "t0": 6.42,
+   "dur": 1.1,
+   "estrella": "«no podía soltar su botín» → una jaula de hierro brota del suelo y encierra las cajas de botín de Mosh'gra → principio 2"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 6.47,
+   "dur": 1.0,
+   "u": 0.622,
+   "v": 0.358,
+   "radio": 0.014,
+   "n": 40,
+   "tam": 1.3,
+   "vel": 1.3,
+   "sube": 1.0,
+   "vida": 1.1,
+   "color": "#b89a74",
+   "op": 0.8,
+   "semilla": 53
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.4,
+   "v": 0.62,
+   "dist": 64,
+   "incl": 61,
+   "giro": -6
+  },
+  {
+   "t": 0.45,
+   "u": 0.37,
+   "v": 0.66,
+   "dist": 52,
+   "incl": 59,
+   "giro": -5
+  },
+  {
+   "t": 0.76,
+   "u": 0.355,
+   "v": 0.7,
+   "dist": 34,
+   "incl": 55,
+   "giro": -4
+  },
+  {
+   "t": 3.12,
+   "u": 0.35,
+   "v": 0.705,
+   "dist": 30,
+   "incl": 53,
+   "giro": -2
+  },
+  {
+   "t": 3.88,
+   "u": 0.36,
+   "v": 0.69,
+   "dist": 33,
+   "incl": 55,
+   "giro": 0
+  },
+  {
+   "t": 4.38,
+   "u": 0.48,
+   "v": 0.53,
+   "dist": 58,
+   "incl": 62,
+   "giro": 3
+  },
+  {
+   "t": 4.9,
+   "u": 0.6,
+   "v": 0.385,
+   "dist": 32,
+   "incl": 56,
+   "giro": 5
+  },
+  {
+   "t": 6.52,
+   "u": 0.61,
+   "v": 0.375,
+   "dist": 27,
+   "incl": 53,
+   "giro": 7
+  },
+  {
+   "t": 8.1,
+   "u": 0.612,
+   "v": 0.372,
+   "dist": 25,
+   "incl": 52,
+   "giro": 9
+  },
+  {
+   "t": 8.699,
+   "u": 0.613,
+   "v": 0.371,
+   "dist": 24,
+   "incl": 52,
+   "giro": 10
+  }
+ ]
+}

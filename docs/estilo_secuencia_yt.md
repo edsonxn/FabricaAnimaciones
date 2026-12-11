@@ -192,6 +192,9 @@ bicicleta del Refugio 88 (5 % de probabilidad de electrocutarse) iba con pegatin
    completa en el segundo en que la voz lo cuenta; la pegatina va ENCIMA o después, nunca en lugar de la escena.
 4. **Comprobación:** cada fila de `escenas.md` con su cuadro del MASTER (hoja `previews/escenas_NN.jpg`) antes de entregar.
 
+### CADA ÍTEM MUESTRA LO QUE SE NARRA, AUNQUE EL CLIP SEA FEO (el usuario, 10-dic-2026, TODOS los canales) → RGC §R69
+En listas (raros, jefes, secretos, objetos) cada beat del ítem lleva un clip donde SE VE ese ítem: varios tramos de su video (aunque sea 360p con interfaz) valen más que clips bonitos de su zona. En `busquedas.json`, para cada beat del ítem, `{"url", "desde"}` con el segundo en que aparece; las búsquedas de zona solo para frases que hablan de la zona. En la hoja de `medios`: «¿se ve al que se nombra?» beat por beat.
+
 ### TODO LO QUE SE NOMBRA SE MUESTRA, CON VIDEO DE PREFERENCIA (el usuario, 10-nov-2026, TODOS los canales; OBLIGATORIO en secretos y huevos de pascua)
 «Siempre lo que hables se tiene que mostrar con imágenes o videos de preferencia, sobre todo objetos, personajes o locaciones.
 En secretos y huevos de pascua nos tenemos que apoyar con videos e imágenes obligatoriamente.» Fallos en `wow_secretos_primeros_niveles`:
@@ -1121,6 +1124,7 @@ helper `mapa()` en `videos/_plantilla_yt/efectos.py` (en videos viejos, copiarlo
 - **Al alargar una cita, mirar la COLA** (`previews/citas_cola.jpg`): el tramo nuevo puede llegar al disparo. Aquí no: Al-Asad sigue sentado al final del beat.
 - **Promesas: medir el SEGUNDO de cada una con el timeline** (`ancla()` sobre `timeline.json`) y sacar 5 cuadros desde ahí; la hoja con el «s» aproximado de `promesas.md` dio 6 falsos ✓. Fallaban porque el clip era de la misión correcta pero del MOMENTO equivocado (Endgame en la tormenta en vez de la cascada, Dust to Dust en el helicóptero en vez del cristal, One Shot One Kill en la huida en vez de la mira). Arreglo: bajar 360p del video fuente, hoja cada 3-5 s y `bajar N --url … --desde` al segundo exacto. Si el momento trae algo que no se enseña (el cuerpo colgado de Makarov), recorte con ffmpeg a la zona que sí (el encendedor).
 - **MG nuevos de `mg_cod`:** `C.acta` (acta de defunción con foto, causa, filas y sello por estado) y `C.bajas` (tablero de villanos por saga que se van tachando). El helper `acta()` de `efectos.py` calcula sus marcas desde su ancla (una fila cada 0,45 s), así el sello nunca cae fuera del tramo; el acta empieza en una frase POSTERIOR a la de la ficha/espejo anterior para no encimarse (hoja final: acta de Irons sobre «Artificial»).
+- **MG nuevos de `mg_cod` (3-dic-2026, `cod_villanos_zombies`, R48):** `C.misteriosa` (la Caja Misteriosa reparte finales: ruleta de siluetas y la tarjeta de cada villano cae en su marca; efectos Éter / chip / tentáculo / bufanda), `C.bobina` (bobina de cine + frasco de almas; `modo="banda"` en y≈.80), `C.remitente` (carta en bolsa de pruebas: la firma se tacha y aparece el autor real; RECREACIÓN siempre visible), `C.rastreo` (trayectorias Luna ⇄ Tierra con testigo «● AL AIRE», rebobinado VHS y cierre en minimapa sobre el clip), `C.operador` (de restos a operador jugable: escuadras sobre el cuadro real, sello de ARCHIVO, fundición, menú OPERADORES y barra de jefe) y `C.sensor` (sensor de latidos con portal en 4 apariciones vivo / registro / apagón / emergencia; el ÚNICO con apagón CRT + clic + «SEÑAL PERDIDA»). Catálogo en la cabecera de `nucleo/mg_cod.py`; hojas en `videos/cod_villanos_zombies/previews/anim_nueva_*.jpg`; pruebas en `videos/cod_villanos_zombies/_prueba_anim_nuevas.py`. Lección: a 640 px las letras de < 26 px no se leen; los paneles a cuadro entero miden ≥ 1200 px de ancho y los camafeos ≥ 120 px.
 
 ## SONIDO ORIGINAL del juego (el usuario, 26-oct-2026: Warcraft, Tamriel, Runa Caída y Crónicas del gaming)
 «Cuando sea necesario mete sonidos de Zelda original y música… cuando salen partes donde conviene escuchar la música, o los gritos
@@ -1342,6 +1346,25 @@ de Link y SFX de Zelda; aplica esas reglas también en Tamriel, Warcraft o Runa 
   Títulos de `puesto` > ~22 letras se salen de la banda. Render 3 677 s (61 min) para 20:47. `_bordes.py` da MemoryError en 21 min con
   poca RAM libre (saltado). **Tele** (6-nov): la app cortó la subida (`ConnectionResetError` 10054) con el MASTER de 1,5 GB (al 50 %) Y con
   una copia 720p de 423 MB, 3 intentos: no es el tamaño, es Puente TV (revisar la app/espacio de la tele).
+- **`er_lugares_pisaste` (4-dic-2026, flujo `animaciones-nuevas`, R48):** 5 MG nuevos en `mg_er` (sección al final; prueba
+  `videos/er_lugares_pisaste/_prueba_anim_nuevas.py` → `previews/anim_nueva_*.jpg`, y `_prueba_mg.py` → `previews/mg_prueba_hoja.jpg`):
+  `tomos(libros)` (torre de tomos con el lomo a cámara, GROSOR = segundos reales de cada video de `canales/metricas/`, regla en
+  minutos con «ligeramente» en la 1.ª rayita, HUD «15 videos · 5 h 29 min»; la cámara se aleja, la torre rompe el panel y se
+  vuelca; 6 marcas), `molino(pruebas, modo)` (el molino real de Dominula, aspas de celosía, a contraluz del Árbol Áureo; cada
+  prueba cuelga de un aspa; cambio de foco al Árbol y «toleraba» enfría la aldea; `modo="avance"` = 2 marcas para el gancho;
+  sin captura fiable del alma, ruta None + gesto «tiembla» = alma genérica por código, nunca la de otra alma, R32),
+  `forja_enterrada(icono)` (molde en corte de un señor SIN rasgos que llena de plata la lágrima mimética; la columna de luz lo
+  congela, la tierra lo entierra en Nokron y el techo se pinta de cielo con estrellas MATE que se agrietan; 6 marcas),
+  `eclipse_fallido(pasos, quien, desde, destinatario, arma)` (sol frío con corona de púas sobre el Castillo de Sól; el eclipse se
+  mide por el COLOR que pierde, nunca lo tapa; una acción por marca: sol/frio/muerde/avanza/huesos/chispa/alma/falla/apaga/
+  sin_alma/arma/bucle/texto; un mismo MG en tres tramos A/B/C con `desde=` para que el B arranque donde quedó el A) y
+  `mesa_peones(fase)` (la Mesa Redonda en 2.5D como tablero de Gideon: la Gracia es la ÚNICA luz y cada pieza echa sombra, el
+  MATERIAL dice el papel —hierro = sus peones, marfil = víctimas, bronce = Nepheli, ceniza = Tú—, Gideon juega con un dedo de
+  guantelete y su cara en el medallón de la silla; fases `avance` (gancho), `peones` y `recadero`, que cierra con TU pieza
+  pasando de ceniza a hierro). **Lecciones:** `_CamMesa` deforma texturas cenitales con `cv2.warpPerspective` (suelo a Z=-260,
+  tapado por el canto); todo lo que quede con zc < 60-80 (detrás de la cámara) se salta o truena con `ArrayMemoryError`; la luz
+  de la Gracia SUMA (aditiva) para no tapar las piezas; caché del panel, de las piezas giradas y fundido solo en el recuadro
+  dibujado bajan la mesa de 0,55 a ~0,4 s por cuadro. Las caras (R44) van con `(cx, cy, zoom[, brillo])` de `_encuadre`.
 
 ## Radio Yermo con este motor (Fallout; alta del canal 17-nov-2026; horario = el de Tamriel desde el 2.º video)
 - **La MISMA receta que Crónicas de Tamriel, todo igual, con Fallout** (el usuario, 17-nov-2026): listas con cuenta regresiva,
@@ -1419,6 +1442,17 @@ Que el público se sienta tomado en cuenta. Tres momentos:
 2c. **Comentarios que CRITICAN: contestar a su nivel, con burla disfrazada (el usuario, 30-oct-2026; los 4 canales):** además de
    los de agradecimiento, «uno que otro» crítico: ~~1 por video, 2 como mucho~~ → **REGLA DEL 11-NOV-2026 (el usuario): MÍNIMO 2-3 críticas por video en todos los canales de juegos (Warcraft, Tamriel, Runa, CoD, Gaming), con sarcasmo y contraburla inteligente («hay que papearlos»): cita textual, una concesión falsa («tienes toda la razón…») y un remate que le da la vuelta con un dato o una comparación absurda; repartidas por el video (una cerca del inicio, otra a la mitad, otra hacia el final).** La meta es que
    quien lo vea se ría y **se sienta de nuestro equipo**.
+   - **SUBE EL TONO (el usuario, 4-dic-2026, TODOS los canales):** «las críticas respóndelas con más sarcasmo o ironía, la idea
+     es dejar en ridículo al que critica y que a los demás espectadores les dé gracia, incluso puedes ser ácido si es necesario».
+     Ya no basta la burla disfrazada: el que critica QUEDA EN RIDÍCULO delante del público, con ironía visible y, si hace falta,
+     ácida. Recursos: tomarle la palabra al pie de la letra hasta el absurdo, el elogio envenenado con dientes, devolverle su
+     propia frase como si fuera la prueba en su contra, el dato que lo deja sin piso dicho con calma de notario, comparar su
+     argumento con algo ridículo del propio juego (un chiste de Elden Ring en Runa, de Azeroth en Warcraft…), y un remate seco
+     que se pueda citar en los comentarios. La voz sigue CALMADA (el ácido dicho sin enojo da más risa; si suena a pleito,
+     perdimos). El blanco es quien critica como AUTOR DE ESE COMENTARIO (su lógica, sus palabras, su ortografía, su seguridad
+     sin pruebas, su contradicción); los «Límites» de abajo siguen (nada de físico, origen, familia, groserías ni menores, ni
+     pedir que vayan a contestarle: es lo que YouTube cuenta como acoso y pone en riesgo la monetización). Una queja JUSTA sigue
+     sin burla: se corrige.
    - **Tono:** por fuera amable, agradecido, casi servicial; la burla va por debajo y nunca se declara. Sirven el elogio
      envenenado, el sarcasmo seco, darle la razón hasta el absurdo y agradecerle lo que no quiso decir. La voz lo suelta con
      calma, sin enojo: si suena a pleito, perdimos. Cada canal con su voz y su lenguaje (un chiste de Elden Ring en Runa, etc.).
@@ -1429,7 +1463,7 @@ Que el público se sienta tomado en cuenta. Tres momentos:
    - **Cómo sale:** tarjeta real `yt comentario` → `com_<id>` (`peg(...)`, 4-6 s), la voz la lee (o la resume) y remata en una o dos
      frases; un silencio corto antes del remate ayuda. Va en una pausa natural, nunca en plena revelación de un puesto. Queda
      anotado en la línea «Comentarios» del `ESTADO.md` y se le menciona al usuario al avisar del MASTER, para que lo vea.
-   - **Límites:** se burla del COMENTARIO, no de la persona: nada de insultos ni groserías, físico, familia, origen, religión,
+   - **Límites:** se burla del COMENTARIO, no de la persona (desde el 4-dic: de quien lo escribió EN CUANTO AUTOR de ese comentario, ver «SUBE EL TONO»): nada de insultos ni groserías, físico, familia, origen, religión,
      identidad ni inteligencia a secas. Nada contra quien parezca menor de edad. Sin pedir a la gente que vaya a contestarle
      (YouTube sanciona el acoso dirigido). No repetir a la misma persona. Si al leerlo da lástima el otro, se pasó: bajarlo. El
      texto del comentario sigue sin inventarse ni retocarse, y la guasa nunca puede mentir sobre si la voz es IA (punto 3).
@@ -1495,6 +1529,10 @@ la recomendación va donde ya no le quita nada a Tamriel: el final.
    + el LOGO del canal (`canales/arte/radio_yermo/LOGO_800.jpg`) como camafeo, o la miniatura del video más reciente de Radio Yermo.
 5. **Pantalla final de YouTube (Studio, navegador, en la MISMA visita que la monetización):** elemento **«Canal» = Radio Yermo** (o
    «Video» = su video más reciente) en los últimos 5-20 s, al lado del video siguiente de Tamriel. La API no lo expone.
+   **Acomodo de Tamriel (9-dic-2026):** importar la pantalla final de `0PBe7kC5GBM` (15 tesoros): Suscribirse arriba-izq., Canal
+   arriba-der. (círculos x 41-341 / 1575-1875, y 137-437 en 1080p) y los 2 videos en su tamaño MÍNIMO (x 226-848 y 1056-1677,
+   y 469-820), Recomendado a la izquierda y Video anterior a la derecha. El clip `pantallas_finales/cronicas_tamriel.mp4` lleva
+   desde ese día los letreros en y 865-917 (antes 789-841: los videos los tapaban; respaldo `cronicas_tamriel_v1_letreros_altos.mp4`).
 6. **Descripción, automático:** `promo_canal` de `canales/cronicas_tamriel.json` → `yt subir`/`yt aplicar` ponen tras el primer
    párrafo «¿Te gusta Fallout? Visita Radio Yermo…» con el enlace. No escribirlo en `youtube.json`. Se queda siempre (no cuesta).
 7. **Extras sin costo para Tamriel:** comentario fijado o publicación de comunidad en Tamriel cuando un video de Radio Yermo
@@ -1526,10 +1564,6 @@ cara de quien lo dice + edición meme. Sin voz nueva; todo en `videos/tes_embry_
   cae al final del trozo, se recorta el trozo.
 - **Franja esmerilada** (desenfoque + 42 % de brillo) desde el nombre hasta el borde inferior de la ventana: tapa el «E Hablar <NPC>» y
   los subtítulos del juego, que si no chocan con el remate.
-   **Acomodo de Tamriel (9-dic-2026):** importar la pantalla final de `0PBe7kC5GBM` (15 tesoros): Suscribirse arriba-izq., Canal
-   arriba-der. (círculos x 41-341 / 1575-1875, y 137-437 en 1080p) y los 2 videos en su tamaño MÍNIMO (x 226-848 y 1056-1677,
-   y 469-820), Recomendado a la izquierda y Video anterior a la derecha. El clip `pantallas_finales/cronicas_tamriel.mp4` lleva
-   desde ese día los letreros en y 865-917 (antes 789-841: los videos los tapaban; respaldo `cronicas_tamriel_v1_letreros_altos.mp4`).
 - **Revisión:** hoja de 6 cuadros por momento (inicio, mitad, golpe +0,15, +0,7, mitad del zoom, final) ANTES del render; el zoom
   pequeño (alto de ventana 330-640 px del cuadro original) no perdona ±10 % de error en la posición.
 

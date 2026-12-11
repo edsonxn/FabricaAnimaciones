@@ -1,0 +1,62 @@
+{
+ "at_gancho": [
+  [
+   22.501,
+   "tooltip del conjunto La bendición de Kalimdor (0/3)"
+  ],
+  [
+   25.000999999999998,
+   "ícono de la capa de Takk vuela al tooltip (1/3)"
+  ],
+  [
+   25.160999999999998,
+   "ícono del sello de Velocrín (2/3)"
+  ],
+  [
+   25.320999999999998,
+   "ícono de la marca de Humar (3/3)"
+  ],
+  [
+   25.601,
+   "bono (2) en verde"
+  ],
+  [
+   26.401,
+   "barrido A → B"
+  ]
+ ],
+ "at_gancho_b": [
+  [
+   26.401,
+   "barrido A → B"
+  ],
+  [
+   27.161,
+   "placa CLAROS DEL RÍO · zona nueva"
+  ],
+  [
+   27.421,
+   "ventana con el clip de Escaldaron"
+  ],
+  [
+   28.201,
+   "ícono Cabeza de Escaldaron"
+  ],
+  [
+   29.521,
+   "línea «Este objeto inicia una misión»"
+  ],
+  [
+   31.401,
+   "medallón con la cara de Mosh'gra"
+  ],
+  [
+   32.401,
+   "mensaje de error rojo"
+  ],
+  [
+   34.501,
+   "ventana de botín vacía"
+  ]
+ ]
+}

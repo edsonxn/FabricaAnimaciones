@@ -211,7 +211,8 @@ def informe(carpeta, es_master=False, j=4):
     if h:
         print(f"  → hoja con un cuadro por aviso: {os.path.relpath(h, RAIZ)} (mírala: una imagen basta para decidir)")
     print("  ⚠ Mirar el cuadro antes de decidir: un fundido a negro buscado, una pausa o un plano quieto a propósito valen. "
-          + ("Arreglar con `video --rehacer a-b` o `rehacer_tramos.py`." if es_master
+          + ("Arreglar con `fab.py <v> video --rehacer a-b` (en secuencia lo hace `nucleo/rehacer_tramos.py <v> a-b`: solo ese tramo"
+                " desde el MASTER) dentro de turno.py, y luego `final`." if es_master
              else "Clip malo → `bajar N --rehacer` (otro tramo u otra fuente) o recorte_por; así no se re-renderiza después."))
 
 

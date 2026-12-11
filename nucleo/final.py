@@ -169,8 +169,12 @@ def main():
             print("segmentos/ borrados; el MASTER conserva el video")
         else:
             mb = sum(os.path.getsize(os.path.join("segmentos", x)) for x in os.listdir("segmentos")) / 1e6
-            print(f"segmentos/ conservados ({mb:.0f} MB) para arreglos por tramos (`video --rehacer t0-t1`); "
-                  f"bórralos con `python fab.py <video> limpiar` cuando el video esté aprobado")
+            if mb < 1:                                 # 10-dic-2026: motor secuencia (segmentos/ vacío): el arreglo por tramos parte del MASTER
+                print("arreglos por tramos: `python nucleo/rehacer_tramos.py <video> t0-t1` (o `fab.py <video> video --rehacer t0-t1`, "
+                      "que lo manda ahí) dentro de turno.py; parte de este MASTER y no rehace el video entero")
+            else:
+                print(f"segmentos/ conservados ({mb:.0f} MB) para arreglos por tramos (`video --rehacer t0-t1`); "
+                      f"bórralos con `python fab.py <video> limpiar` cuando el video esté aprobado")
 
 
 if __name__ == "__main__":

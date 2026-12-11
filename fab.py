@@ -345,6 +345,8 @@ def main():
         rc = subprocess.run([sys.executable, os.path.join(NUCLEO, "estadisticas.py"), "calendario", *a[1:]], cwd=RAIZ, env=env).returncode
         # REGLA DE ORO (17-nov-2026): monetización + mid-roll de cada video subido a un canal monetizado
         subprocess.run([sys.executable, os.path.join(NUCLEO, "youtube.py"), "monetizacion"], cwd=RAIZ, env=env)
+        # §R70 (11-dic-2026): miniatura en CADA idioma al que se traduce (también los que YouTube dobla solo al publicar)
+        subprocess.run([sys.executable, os.path.join(NUCLEO, "youtube.py"), "miniaturas_idioma"], cwd=RAIZ, env=env)
         sys.exit(rc)
     if a[0] == "buenosdias":
         env = dict(os.environ, PYTHONIOENCODING="utf-8")

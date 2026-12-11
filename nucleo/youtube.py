@@ -20,6 +20,7 @@ Uso (desde C:\\FabricaAnimaciones):
                                                   país y banner (el nombre y la foto de perfil solo se cambian en Studio)
   python fab.py yt aplicar <video> <canal> <id>   aplica videos/<video>/youtube.json a un video ya subido
   python fab.py yt subir <video> <canal> [private|unlisted|public] [--publicar 2026-10-01T15:00:00Z]
+  python fab.py yt miniaturas_idioma [--sin-api] | miniatura_idioma <id> [idioma …]   miniatura de cada idioma traducido (§R70 11-dic) | marcar hecha
   python fab.py yt monetizacion | monetizado <id>   pendientes de monetización en Studio (REGLA DE ORO 17-nov) | marcar uno hecho
   python fab.py yt publicar <canal> <id> [public|unlisted|private] [--programar 2026-10-01T15:00:00Z]
 """
@@ -281,6 +282,18 @@ def _meta(carpeta):
     return m
 
 
+def _alias(cid):
+    return next((os.path.basename(p)[:-5] for p in glob.glob(os.path.join(CANALES, "*.json"))
+                 if isinstance(_leer(p), dict) and _leer(p).get("canal_id") == cid), cid)
+
+
+def _leer(p):
+    try:
+        return json.load(open(p, encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
 def _cfg_canal(cid):
     return next((c for c in (json.load(open(p, encoding="utf-8")) for p in glob.glob(os.path.join(CANALES, "*.json")))
                  if isinstance(c, dict) and c.get("canal_id") == cid), {})
@@ -321,6 +334,123 @@ def monetizacion(marcar=None):
     for x in lista:
         print(f"  - {x['canal']}: {x['video']} → https://studio.youtube.com/video/{x['id']}/monetization  (subido {x['subido']})")
     print("  al terminar cada uno: python fab.py yt monetizado <id>")
+
+
+MINI_IDIOMA = os.path.join(CANALES, "miniaturas_idioma.json")
+
+
+def _mini_reg():
+    try:
+        return json.load(open(MINI_IDIOMA, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _mini_guardar(reg):
+    json.dump(reg, open(MINI_IDIOMA, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+
+def _base(lang):
+    return (lang or "").split("-")[0].lower()
+
+
+RETRO_DESDE = "2026-12-11"   # §R70-miniaturas: lo publicado antes queda como retro opcional, no como pendiente
+
+
+def idiomas_canal(alias):
+    """Idiomas a los que YouTube traduce/dobla los videos de este canal (códigos EXACTOS de `localizations` vistos en sus
+    videos recientes; los guarda `yt miniaturas_idioma`). Sin datos: inglés (§R70)."""
+    return _mini_reg().get("_canales", {}).get(alias) or ["en"]
+
+
+def _mini_pendiente(vid, canal, carpeta, idiomas_m):
+    """§R70 (el usuario, 11-dic-2026): cada idioma al que se traduce el video lleva SU miniatura. La API no la acepta, así que
+    `yt subir/aplicar` la apuntan aquí y `fab.py canales` / `yt miniaturas_idioma` la recuerdan hasta marcarla hecha."""
+    reg = _mini_reg()
+    e = reg.setdefault(vid, {"video": "", "canal": canal, "hechas": {}, "archivos": {}})
+    e["video"] = os.path.basename(os.path.normpath(carpeta)) if carpeta else e.get("video", "")
+    e["canal"] = canal
+    for k, v in (idiomas_m or {}).items():
+        if v.get("miniatura"):
+            e["archivos"][k] = v["miniatura"]
+        if k not in e["hechas"] and k not in e.setdefault("pendientes", []):
+            e["pendientes"].append(k)
+    _mini_guardar(reg)
+
+
+def miniaturas_idioma(marcar=None, langs=None, revisar=True, dias=14):
+    """Sin argumento: revisa con la API los videos PROGRAMADOS y los publicados en los últimos `dias` de todos los canales.
+    Cada idioma de `localizations` (los de youtube.json y los que YouTube pone solo al publicar: doblaje automático a
+    en-US, pt-BR, ar…; en Studio son filas aparte con la columna Miniatura vacía) sin miniatura marcada = PENDIENTE.
+    Con <id> [idioma …]: los da por hechos (comprobados en Studio tras recargar)."""
+    reg = _mini_reg()
+    if marcar:
+        e = reg.setdefault(marcar, {"video": "", "canal": "", "hechas": {}, "archivos": {}})
+        hoy = time.strftime("%Y-%m-%d")
+        for lg in (langs or list(e.get("pendientes", []))):
+            e["hechas"][lg] = hoy
+            e["pendientes"] = [x for x in e.get("pendientes", []) if x != lg]
+        _mini_guardar(reg)
+        print(f"miniatura por idioma de {marcar}: hechas {sorted(e['hechas'])}; pendientes {e.get('pendientes', [])}")
+        return
+    retro = []
+    if revisar:
+        limite = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - dias * 86400))
+        canales_l = {}
+        for cid in ids_con_token():
+            al = _alias(cid)
+            try:
+                up = api(cid, "GET", "/channels", params=dict(part="contentDetails", id=cid))["items"][0]
+                pl = up["contentDetails"]["relatedPlaylists"]["uploads"]
+                ids = [i["contentDetails"]["videoId"] for i in api(cid, "GET", "/playlistItems", params=dict(
+                    part="contentDetails", playlistId=pl, maxResults=15)).get("items", [])]
+                vs = api(cid, "GET", "/videos", params=dict(part="snippet,status,contentDetails,localizations",
+                                                            id=",".join(ids))).get("items", []) if ids else []
+            except (RuntimeError, SystemExit, KeyError, IndexError):
+                continue
+            for v in vs:
+                st, sn = v["status"], v["snippet"]
+                vivo = bool(st.get("publishAt")) or (st["privacyStatus"] == "public" and sn.get("publishedAt", "") >= limite)
+                if not vivo or "#shorts" in sn["title"].lower() or not re.search(r"\d+M|\d+H", v["contentDetails"].get("duration", "")):
+                    continue     # solo largos: Studio no deja miniatura por idioma en Shorts
+                orig = _base(sn.get("defaultLanguage") or "es")
+                langs_v = sorted(k for k in (v.get("localizations") or {}) if _base(k) != orig)
+                if st["privacyStatus"] == "public":
+                    c = canales_l.setdefault(al, {"_n": 0})
+                    c["_n"] += 1
+                    for k in langs_v:
+                        c[k] = c.get(k, 0) + 1
+                fecha = st.get("publishAt") or sn.get("publishedAt") or ""
+                if fecha < RETRO_DESDE:
+                    retro.append((al, v["id"], len(langs_v)))
+                    continue
+                e = reg.setdefault(v["id"], {"video": "", "canal": al, "hechas": {}, "archivos": {}})
+                e["canal"], e["titulo"], e["fecha"] = al, sn["title"], fecha
+                e["pendientes"] = sorted((set(e.get("pendientes", [])) | set(langs_v)) - set(e["hechas"]))
+                if langs_v:
+                    e.pop("sin_traduccion", None)
+                else:
+                    e["sin_traduccion"] = True     # ni título traducido: falta `idiomas` en youtube.json (§R70)
+        # idioma del canal = el que sale en ≥ la mitad de sus largos públicos recientes (id/ru a veces «no se pudo procesar»)
+        reg["_canales"] = {**reg.get("_canales", {}), **{
+            al: sorted(k for k, n in c.items() if k != "_n" and n * 2 >= c["_n"]) for al, c in canales_l.items()
+            if any(k != "_n" for k in c)}}
+        _mini_guardar(reg)
+    pend = {k: e for k, e in reg.items() if not k.startswith("_") and (e.get("pendientes") or e.get("sin_traduccion"))}
+    if retro:
+        print(f"(retro opcional: {len(retro)} largos publicados antes del {RETRO_DESDE} sin miniatura por idioma; no cuentan)")
+    if not pend:
+        print("Miniaturas por idioma: sin pendientes.")
+        return
+    print(f"⚠ MINIATURA POR IDIOMA PENDIENTE EN STUDIO ({len(pend)}) — §R70: cada idioma al que se traduce lleva su miniatura")
+    for vid, e in sorted(pend.items(), key=lambda x: x[1].get("fecha") or ""):
+        que = ("SIN TRADUCCIÓN (falta \"idiomas\" en youtube.json → yt aplicar)" if not e.get("pendientes")
+               else ", ".join(f"{lg} ({e.get('archivos', {}).get(lg) or e.get('archivos', {}).get(_base(lg)) or 'sin archivo: Flow con el texto traducido o, si no tiene texto, la misma'})"
+                              for lg in e["pendientes"]))
+        print(f"  - {e.get('canal')}: {e.get('video') or e.get('titulo', '')[:50]} [{(e.get('fecha') or '')[:16]}] → {que}"
+              f"\n      https://studio.youtube.com/video/{vid}/translations")
+    print("  al terminar (comprobado tras recargar: en la tabla sale vi_lc/<id>/mqdefault_<idioma>.jpg): "
+          "python fab.py yt miniatura_idioma <id> [idioma …]")
 
 
 def _con_campana(m, cid):
@@ -367,8 +497,33 @@ def promocion_pagada(cid, vid, m):
         print("promoción pagada: marcada")
 
 
+def idiomas(cid, vid, carpeta, m):
+    """§R70 (el usuario, 10-dic-2026, TODOS los canales): título y descripción en otros idiomas, empezando por inglés.
+    youtube.json: "idiomas": {"en": {"titulo": "...", "descripcion": "...", "miniatura": "salida/miniatura_en.jpg"}}.
+    Título/descripción van por la API (localizations, no piden pista de audio); la miniatura por idioma la API no la
+    acepta: se sube en Studio > Contenido > video > Idiomas > <idioma> > Miniatura > Añadir (solo videos largos)."""
+    loc = {k: dict(title=v["titulo"], description=v.get("descripcion", "")) for k, v in (m.get("idiomas") or {}).items()
+           if v.get("titulo")}   # un idioma solo con "miniatura" (título lo traduce YouTube) no va a la API
+    if not m.get("idiomas"):
+        print("idiomas: youtube.json sin \"idiomas\" (§R70: al menos inglés)")
+        return
+    for k, v in loc.items():
+        if len(v["title"]) > 100 or len(v["description"].encode("utf-8")) > 5000:
+            raise SystemExit(f"idiomas[{k}]: título > 100 caracteres o descripción > 5000 bytes")
+    if loc:
+        api(cid, "PUT", "/videos", params=dict(part="localizations"), json=dict(id=vid, localizations=loc))
+    print("idiomas aplicados (título y descripción):", ", ".join(sorted(loc)))
+    _mini_pendiente(vid, _alias(cid), carpeta, m["idiomas"])
+    falta = [k for k, v in m["idiomas"].items() if not v.get("miniatura") or not os.path.isfile(os.path.join(carpeta, v["miniatura"]))]
+    if falta:
+        print("  ⛔ idiomas SIN archivo de miniatura (§R70, 11-dic):", ", ".join(falta))
+    print("  ⚠ miniatura por idioma = Studio > Idiomas > pulsar el NOMBRE del idioma > Miniatura > Añadir (pendiente en "
+          "canales/miniaturas_idioma.json hasta `yt miniatura_idioma " + vid + "`)")
+
+
 def miniatura_y_subtitulos(cid, vid, carpeta, m):
     promocion_pagada(cid, vid, m)
+    idiomas(cid, vid, carpeta, m)
     if m.get("miniatura") and not os.path.isfile(os.path.join(carpeta, m["miniatura"])):
         print("miniatura NO aplicada: todavía no existe", m["miniatura"], "(se pone luego con 'yt aplicar')")
     elif m.get("miniatura"):
@@ -586,7 +741,8 @@ def subir(carpeta, cid, privacidad="private", publicar=None, forzar=False):
     m = _con_campana(_meta(carpeta), cid)
     if "#shorts" not in m["titulo"].lower() and os.path.exists(os.path.join(carpeta, "guion.py")):
         import candados_entrega   # 9-dic-2026 (RGC §R61-23): wow_oro_60 se subió sin promesas.md ni citas_audio.mp3
-        if candados_entrega.informe(carpeta):
+        if candados_entrega.informe(carpeta, ("promesas", "citas", "idiomas"),   # idiomas: §R70, 11-dic-2026
+                                    requeridos=idiomas_canal(_alias(cid))):
             if not forzar:
                 raise SystemExit("No subo: faltan las comprobaciones de arriba (regla de oro). Hazlas, o `--forzar` "
                                  "solo si el usuario lo decide.")
@@ -649,7 +805,13 @@ def subir(carpeta, cid, privacidad="private", publicar=None, forzar=False):
           "refrescó solo)")
     # lo que la API no hace se hace en Studio con el navegador integrado (el usuario, 21-oct-2026; docs/publicacion.md)
     cfg = _cfg_canal(cid)
-    pend =(["«Vídeo relacionado» = su largo (cuando el largo ya sea público)"] if "#shorts" in m["titulo"].lower() else []) + (
+    if m.get("idiomas") and "#shorts" not in m["titulo"].lower():
+        pend_idi = [f"MINIATURA POR IDIOMA (§R70, 11-dic): {', '.join(m['idiomas'])} en https://studio.youtube.com/video/{vid}/translations "
+                    f"(pulsar el nombre del idioma > Miniatura > Añadir > Actualizar; recargar y comprobar); al terminar: "
+                    f"python fab.py yt miniatura_idioma {vid}"]
+    else:
+        pend_idi = []
+    pend = pend_idi + (["«Vídeo relacionado» = su largo (cuando el largo ya sea público)"] if "#shorts" in m["titulo"].lower() else []) + (
         ["MONETIZACIÓN (REGLA DE ORO, 17-nov-2026): Anuncios ACTIVADO + casilla de anuncios MID-ROLL marcada (pre/mid/post) "
          "+ cuestionario de idoneidad → Guardar; al terminar: python fab.py yt monetizado " + vid] if cfg.get("monetizado") else [])
     if cfg.get("monetizado"):
@@ -696,6 +858,10 @@ def main():
         monetizacion(a[1])
     elif cmd == "monetizacion":        # lista los videos subidos con la monetización aún pendiente en Studio
         monetizacion()
+    elif cmd == "miniatura_idioma":    # §R70 11-dic-2026: da por hecha la miniatura de uno o varios idiomas (comprobada en Studio)
+        miniaturas_idioma(a[1], a[2:] or None)
+    elif cmd == "miniaturas_idioma":   # revisa con la API programados + publicados ≤ 14 d y lista lo pendiente
+        miniaturas_idioma(revisar="--sin-api" not in a)
     elif cmd == "subir":
         pub = a[a.index("--publicar") + 1] if "--publicar" in a else None
         priv = next((x for x in a[3:] if x in ("private", "unlisted", "public")), "private")

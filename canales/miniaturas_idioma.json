@@ -1,0 +1,56 @@
+{
+  "JOooXb09wpE": {
+    "video": "mpm_ferrero",
+    "canal": "mil_por_minuto",
+    "hechas": {
+      "en": "2026-12-11"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Así se FABRICA el Ferrero Rocher que regalas en NAVIDAD",
+    "fecha": "2026-12-11T21:00:00Z"
+  },
+  "qx41XwUyoUI": {
+    "video": "asteroides_tocados",
+    "canal": "t_menos_cero",
+    "hechas": {
+      "en": "2026-12-11"
+    },
+    "archivos": {
+      "en": "miniatura/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "6 asteroides que hemos TOCADO y lo que escondían",
+    "fecha": "2026-12-13T19:00:00Z"
+  },
+  "_canales": {
+    "kuriox": [
+      "ar",
+      "en-US",
+      "pt-BR",
+      "ru"
+    ],
+    "cronicas_gaming": [
+      "ar",
+      "en-US",
+      "pt-BR"
+    ],
+    "runa_caida": [
+      "ar",
+      "en-US",
+      "pt-BR"
+    ],
+    "cronicas_tamriel": [
+      "ar",
+      "en-US",
+      "pt-BR"
+    ],
+    "cronicas_warcraft": [
+      "ar",
+      "en-US",
+      "pt-BR"
+    ]
+  }
+}

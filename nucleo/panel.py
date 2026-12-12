@@ -1197,23 +1197,44 @@ def _medio(car, sid):
     return None
 
 
+def _indice_medios(car):
+    """{sid: (ruta, mtime)} de medios/ en UNA lectura de carpeta (12-dic-2026): antes eran hasta 7 os.path.isfile + 2
+       getmtime por beat (131 mil llamadas, ~11 s por escaneo con 273 videos, gran parte en E:) y el vigilante pedía un
+       escaneo cada 3 s: el panel se ahogaba en ~2 días. Respeta el orden de EXT_MEDIO, como _medio()."""
+    prio = {e: i for i, e in enumerate(EXT_MEDIO)}
+    idx = {}
+    try:
+        with os.scandir(os.path.join(car, "medios")) as it:
+            for e in it:
+                sid, ext = os.path.splitext(e.name)
+                ext = ext.lower()
+                if ext not in prio or not e.is_file():
+                    continue
+                if sid not in idx or prio[ext] < idx[sid][2]:
+                    idx[sid] = (e.path, e.stat().st_mtime, prio[ext])
+    except OSError:
+        pass
+    return {k: (v[0], v[1]) for k, v in idx.items()}
+
+
 def secuencia_info(car, tl_t):
     """Avance de un video del motor secuencia: beats, prompts y medios de Flow (con ritmo y hora estimada de término)."""
     beats = leer_json(os.path.join(car, "beats.json"), []) or []
     prompts = leer_json(os.path.join(car, "prompts.json"), {}) or {}
     bt = mt(os.path.join(car, "beats.json"))
+    idx = _indice_medios(car) if beats else {}
     lista, tiempos, falt_v, falt_i = [], [], 0, 0
     for b in beats:
-        r = _medio(car, b["id"])
+        r, rt = idx.get(b["id"], (None, 0.0))
         esv = b.get("tipo") == "video"
         if r:
-            tiempos.append(mt(r))
+            tiempos.append(rt)
         elif esv:
             falt_v += 1
         else:
             falt_i += 1
         lista.append(dict(id=b["id"], t0=b["t0"], t1=b["t1"], tipo=b.get("tipo", "imagen"), texto=b.get("texto", ""),
-                          medio=(os.path.splitext(r)[1].lower() if r else None), mt=int(mt(r)) if r else 0,
+                          medio=(os.path.splitext(r)[1].lower() if r else None), mt=int(rt) if r else 0,
                           prompt=bool(str(prompts.get(b["id"], "")).strip())))
     ahora = time.time()
     ultimo = max(tiempos) if tiempos else 0.0
@@ -2052,7 +2073,7 @@ def main():
     threading.Thread(target=_refrescar_sistema, daemon=True).start()
     if not a.sin_voz:
         LOC = AV.Locutor()
-        AV.Vigilante(estado_cache, LOC).start()
+        AV.Vigilante(lambda: estado_cache(20.0), LOC).start()   # 12-dic-2026: con 2 s (y paso cada 3 s) escaneaba sin parar y ahogaba el panel
         print("Avisos por voz activos (config: panel_config.json)", flush=True)
     if a.abrir:
         import webbrowser

@@ -1,6 +1,7 @@
 # Kuriox — fórmula (14-oct-2026, al producir «¿Qué pasaría si el OXÍGENO desapareciera 5 segundos?»)
 
 > **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Lo viral son SHORTS (224 mil vistas/28 d, goma azul) y sus horas NO cuentan: 958 h válidas de 4 000, 571 subs (6-dic). El largo de útiles escolares: 722 impresiones, CTR 1,2 %, 60 % por pantallas finales. → Cada Short viral con «Vídeo relacionado» a un largo del MISMO tema; largos de 10-12 min con lista y número; miniatura con A/B desde el día 1. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+> **CORRECCIÓN 12-dic-2026 08:30 (Studio > Ingresos, datos al 7-dic):** la goma viral `BXen_8Px3-4` dura 4:06 = video LARGO, no Short (los Shorts no pasan de 3:00; en Studio tiene pantalla final y tarjetas, no «Vídeo relacionado»): SUS HORAS SÍ CUENTAN. Studio marca **1 828 h válidas en 365 días** (no 958) y solo **5,9 mil vistas de Shorts válidas en 90 días**; ningún Short de Kuriox pasa de ~2,5 mil vistas (34 Shorts), así que no hubo Shorts que enlazar. Hecho en su lugar: tarjeta de video en BXen a los 1:30 → útiles escolares. El +102 k del 8 al 11-dic aún no sale en Ingresos (corte al 7-dic): mirar las horas otra vez la semana que viene.
 
 
 Datos: `canales/metricas/ideas/kuriox.md` (×mediana del canal).

@@ -35,3 +35,15 @@ Ingredientes = la miniatura de la llave ya aprobada + arte oficial SM64 de Mario
 Final = fondo y textos de Nano Banana (`flow_1.jpg`) + el arte oficial de Mario pegado por `miniatura_flow/con_mario.py`
 (abajo a la izquierda, cortado a medio muslo, con halo dorado y sombra). Aplicada 9-dic ~22:45. Real-ESRGAN listo 22:29: Mario nítido, reaplicada.
 Real-ESRGAN (`src/mario_x4.png`), volver a correr `con_mario.py 1` y `yt aplicar` para que Mario salga más nítido.
+
+## 12-dic-2026: prueba A/B (CTR 1,0 %) — 3 miniaturas NUEVAS sin personajes, aprobadas por Flow a la primera
+Nano Banana 2.1, razonamiento Alto, x2, 16:9, sin ingredientes; proyecto Flow «dic 12 - 07:37». Ninguna nombra la saga.
+Base común: «YouTube thumbnail, 16:9, that looks like a real screenshot of a 1996 Nintendo 64 3D platformer game: low-poly geometry,
+blurry bilinear textures, bright saturated colors… No characters, no people, no logos. Spell exactly …; no other text».
+1. `miniatura_ab/ab_1_pastel.jpg`: pastel gigante low-poly flotando como nivel, plataformas, moneda, marco dorado de cuadro, bordes
+   en píxeles, sello «BORRADO», texto «ERA UN NIVEL» (#7 del video).
+2. `miniatura_ab/ab_2_codigo.jpg`: castillo blanco de techos rojos con la mitad derecha deshecha en malla verde y código hexadecimal,
+   sello «BORRADO», texto «EN EL CÓDIGO» (completa al título «Mario 64 escondía…»).
+3. `miniatura_ab/ab_3_fuego.jpg`: bola de fuego low-poly volando hacia la cámara en el patio del castillo, sello «BORRADO»,
+   texto «TENÍA FUEGO» (#3 del video).
+Subidas a Studio > Experimentos A/B > Solo miniatura (las 3 nuevas; la de la llave fuera).

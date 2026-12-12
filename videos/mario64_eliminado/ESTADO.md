@@ -3,7 +3,7 @@
 - canal: cronicas_gaming (ATRASADO 6 d el 9-dic) · hueco meta jue 10-dic 10:00 CDMX (antes 18:05; el usuario la cambió el 9-dic 22:55) = 2026-12-11T00:05:00Z (o el primero libre tras el MASTER)
 - estilo: secuencia_yt + kit translúcido con la interfaz de Mario 64 (receta `videos/oot_mitos_reales/`) · voz Carlos Aguilar `8MeTTgXVwMEhRVfblXOj` · OST oficial de Mario 64 → doc: docs/estilo_secuencia_yt.md § Crónicas del gaming
 - etapa: ✅ SUBIDO privado y PROGRAMADO jue 10-dic 10:00 CDMX (antes 18:05; el usuario la cambió el 9-dic 22:55) (2026-12-11T00:05Z) — https://youtu.be/xglzQBhI0tI (MASTER 10:12, −14 LUFS, verificar OK)
-- siguiente: miniatura FINAL = fondo y textos de Flow (llave «BORRADO») + Mario oficial pegado por código (`miniatura_flow/con_mario.py`; Flow rechazó a Mario 6 veces, también como ingrediente), aplicada 9-dic ~22:45 · medir a 7 días contra la hipótesis
+- siguiente: A/B de miniatura corriendo desde el 12-dic (ver En curso) · antes: miniatura FINAL = fondo y textos de Flow (llave «BORRADO») + Mario oficial pegado por código (`miniatura_flow/con_mario.py`; Flow rechazó a Mario 6 veces, también como ingrediente), aplicada 9-dic ~22:45 · medir a 7 días contra la hipótesis
 
 ## Por qué este video (9-dic, RGC §R45; ELEGIDO POR CLAUDE: el usuario salió y lo dejó a cargo, §R66)
 - Fórmula del 9-dic en `canales/formula/cronicas_gaming.md`: tema 1 ★. Nuestro «Lo que Nintendo ELIMINÓ del REMAKE» ×12,4 (formato) + Mario 64 ×1,5 (juego con público); fuera Snepy ×6,58/×4,53 (juego), Robe MITOS ×4,03 y Short Nachotaro «Nintendo BORRÓ esta estrella» ×3,5 (ángulo).
@@ -26,6 +26,7 @@
 - UNA sesión directo al MASTER (R03), en el hilo del 9-dic.
 
 ## En curso (checkpoint; docs/sesiones.md §6)
+- 12-dic 07:50 ✔ EMPAQUE NUEVO (CTR 1,0 % con 6,6 mil impresiones y 141 vistas a 2 días): título → «Mario 64 escondía 12 cosas que NUNCA viste» (42 c, §R08) y prueba A/B de Studio «Solo miniatura» EN CURSO con 3 de Flow SIN personajes (el filtro sigue tumbando a Mario): `miniatura_ab/ab_1_pastel.jpg` «ERA UN NIVEL», `ab_2_codigo.jpg` castillo «EN EL CÓDIGO», `ab_3_fuego.jpg` «TENÍA FUEGO» (prompts en prompt_miniatura.md § 12-dic). La de la llave con Mario quedó fuera de la prueba. Idiomas: solo audio doblado (en-US/pt-BR/ar publicados, id/ru fallidos); ninguna miniatura por idioma subida → pendiente §R70 cuando gane una (llevan texto: versión por idioma en Flow). Revisar el resultado del A/B en ~2 semanas en Studio > Experimentos A/B.
 - 9-dic 21:00 ◐ voz 75/75 (com2_1 partida en dos: 14 s = tope) · idioma OK · tiempo 10:12 · 71 beats · plan_clips.py por FRASE
   (+ POR_BEAT tras mirar `previews/medios_*.jpg`: 12 clips cambiados por texto ajeno, iQue/64DD, conejo, Koopa, §R28) ·
   71/71 clips · OST `audio/musica.wav` · efectos.py 109 FX (0 anclas rotas, sin huecos > 8 s) · promesas.md 60 ✔ mirado

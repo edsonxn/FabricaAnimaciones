@@ -38,8 +38,11 @@ gallinas, Epona de niño, Ura Zelda, Trifuerza, rezo del Templo del Fuego…). C
 3. **Duración: 10-12 min, 10-12 puntos.** Nada de 24 min (en este canal se quedaron en 71-530 vistas).
 4. **Título:** 40-55 car., juego + número al inicio, 1-2 palabras en MAYÚSCULAS (`yt subir` lo revisa).
 5. **Miniatura (CTR 1,7 % = lo primero que se arregla):** UN protagonista u objeto grande + 2-3 palabras. **Flow ya no genera personajes
-   de Nintendo** (6 rechazos el 9-dic): fondo, objetos y texto en Flow (Nano Banana) + el arte oficial o una captura del juego pegada
-   por código (`mario64_eliminado/miniatura_flow/con_mario.py`). Prueba A/B de miniatura en Studio cuando él la apruebe.
+   de Nintendo** (6 rechazos el 9-dic; Link 4 de 4 rechazos el 12-dic, también como ingrediente). **12-dic, el usuario: «salen feas»
+   → PROHIBIDO pegar personajes con PIL** (la receta vieja de `con_mario.py` queda retirada). Receta vigente: escena ENTERA en Flow
+   (Nano Banana 3) con un OBJETO protagonista del juego que Flow sí acepta (cartucho dorado, arma, nave, ítem icónico), ingrediente =
+   captura del juego SIN personajes, sello + 2-3 palabras escritas por Nano Banana; idiomas con «Editar» sobre esa misma imagen
+   (ejemplo: `videos/oot_borro/prompt_miniatura.md`). Prueba A/B de miniatura en Studio cuando él la apruebe.
 6. **Un Short por largo, del mismo tema** (P2, nunca hecho): el punto más fuerte del largo en ≤ 60 s, estilo «El Cofre IMPOSIBLE» /
    «Myth #N», publicado 1-2 días después y enlazado al largo («Vídeo relacionado»). Es lo que rehace la audiencia con gente de Zelda.
 7. **Ritmo:** ciclo de 3 días a las 10:00 CDMX (prueba de hora del 9-dic); un video en producción siempre.

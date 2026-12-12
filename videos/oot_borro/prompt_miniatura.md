@@ -1,4 +1,20 @@
 # Miniatura de «12 cosas que Nintendo BORRÓ de Ocarina of Time» (Flow, 12-dic-2026)
+
+## v2 VIGENTE (12-dic, tras «salen feas»): escena ENTERA en Flow, sin PIL
+- El pegado de Link con PIL se veía a pegatina → RETIRADO (respaldo en `salida/_v1_pegado/`). Flow sigue rechazando a Link
+  hasta como ingrediente (4 de 4), así que el protagonista es un OBJETO: el cartucho.
+- Modelo: Nano Banana 3 x2, 16:9, 0 puntos. Ingrediente: `miniatura_ing/ing_arwing.jpg` (cuadro de scene-061 a 7 s).
+- Prompt: cartucho dorado de N64 con la trifuerza, agrietado sobre un pedestal de piedra en el bosque de casas-árbol al atardecer;
+  el Arwing (@ingrediente) sale del cartucho deshaciéndose en píxeles rojos y negros; sello rojo «BORRADO»; arriba «LO BORRARON»
+  amarillo grueso con contorno 3D; sin personajes.
+- Idiomas: sobre la imagen B, «Editar» → «Replace only the text. The big yellow lettering at the top becomes "…" … The red rubber
+  stamp text becomes "…" … Keep everything else exactly identical.» EN THEY DELETED IT/DELETED · PT APAGARAM ISSO/APAGADO ·
+  AR حذفوها/محذوف · ID MEREKA MENGHAPUSNYA/DIHAPUS · RU ОНИ ЭТО УДАЛИЛИ/УДАЛЕНО. Crudos `miniatura_ing/flow2_*.jpg`.
+- Descarga: `performance.clearResourceTimings()` → Descargar → 1K → última entrada `flow-content` de
+  `performance.getEntriesByType('resource')` → curl.
+- Subidas: ES por API (thumbnails/set) y las 5 por idioma en Studio > Idiomas (Eliminar → Añadir → Actualizar), comprobadas.
+
+## v1 (retirada): fondo Flow + Link pegado con PIL
 **Hallazgo:** Flow (Nano Banana 3 y 2.1) RECHAZA con «intereses de proveedores de contenido de terceros» cualquier
 petición con Link (captura con Link + Arwing como ingrediente, o solo texto describiendo al chico elfo de verde). Sin
 personaje sí genera. Receta usada: Flow hace FONDO + TEXTO + SELLO (texto escrito por Nano Banana, regla del 6-nov) y el

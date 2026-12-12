@@ -206,7 +206,7 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   **Arranca con Windows** (10-dic, pedido del usuario): Inicio → `Fabrica_cel_remoto.vbs` = `pythonw nucleo/cel.py vigilar
   --con-puerta`: reconecta el cel cada 60 s (barrido de puertos cada 5 min, solo si contesta ping) y cada 15 min corre
   `fab.py panel --remoto` (reusa puerta y túnel; si murieron los levanta y resube el dominio). Registro
-  `nucleo/datos/cel/vigia.log`. Quitarlo = borrar el .vbs.
+  `nucleo/datos/cel/vigia.log`. Quitarlo = borrar el .vbs. **Guardián del panel (12-dic):** cada 60 s pide la portada de 127.0.0.1:8765 (20 s de plazo); 3 fallos seguidos (caído o ahogado: ese día llevaba 2 días con el puerto abierto, 26 s la portada y > 90 s el carrusel) → cierra SOLO el `panel.py` de ese puerto y lo relanza con pythonw (`cel.reiniciar_panel`).
   El cel por adb wifi: `python fab.py cel` (estado · conectar · vigilar · vincular · espacio · apps · desinstalar --si ·
   cache --si · instalar · captura; detalle en `nucleo/cel.py`).
 - **Instalar apps de la casa sin ADB (9-dic):** Puente TV 1.261209.1437 acepta `POST /actualizar?otra=1` con el APK de

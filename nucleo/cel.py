@@ -246,6 +246,53 @@ def vlog(*t):
         pass
 
 
+PANEL_PUERTO = 8765
+PANEL_LOG = os.path.join(RAIZ, "panel_salida.log")
+
+
+def panel_contesta(tiempo=20):
+    """True si el panel sirve la portada en `tiempo` s. Solo mirar el puerto no basta: el 12-dic-2026 el panel llevaba
+       2 días prendido, con el puerto abierto pero ahogado (26 s la portada, > 90 s el carrusel) y el cel se rendía."""
+    import urllib.request
+    try:
+        with urllib.request.urlopen(f"http://127.0.0.1:{PANEL_PUERTO}/", timeout=tiempo) as r:
+            return r.status == 200
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def reiniciar_panel(motivo=""):
+    """Cierra SOLO el panel.py que tiene el puerto 8765 (nunca otros python) y lo relanza desacoplado con pythonw."""
+    import psutil
+    for c in psutil.net_connections(kind="tcp"):
+        if c.laddr and c.laddr.port == PANEL_PUERTO and c.status == psutil.CONN_LISTEN and c.pid:
+            try:
+                p = psutil.Process(c.pid)
+                if "panel.py" in " ".join(p.cmdline()):
+                    p.kill(); p.wait(10)
+                    vlog("panel: cerré el atorado", c.pid, motivo)
+                else:
+                    vlog("panel: el puerto lo tiene otro programa, no lo toco", c.pid); return False
+            except Exception as e:  # noqa: BLE001
+                vlog("panel: no pude cerrarlo", c.pid, e)
+    exe = sys.executable.replace("python.exe", "pythonw.exe")
+    with open(PANEL_LOG, "ab") as f:
+        flags = getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0) \
+            | getattr(subprocess, "CREATE_BREAKAWAY_FROM_JOB", 0)
+        try:
+            subprocess.Popen([exe, os.path.join(RAIZ, "nucleo", "panel.py"), "--puerto", str(PANEL_PUERTO)], cwd=RAIZ,
+                             stdout=f, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, creationflags=flags, close_fds=True)
+        except OSError:
+            subprocess.Popen([exe, os.path.join(RAIZ, "nucleo", "panel.py"), "--puerto", str(PANEL_PUERTO)], cwd=RAIZ,
+                             stdout=f, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                             creationflags=flags & ~getattr(subprocess, "CREATE_BREAKAWAY_FROM_JOB", 0), close_fds=True)
+    for _ in range(60):
+        time.sleep(1)
+        if panel_contesta(5):
+            vlog("panel: relanzado y contesta"); return True
+    vlog("panel: relanzado pero aún no contesta"); return False
+
+
 def vigilar(con_puerta):
     """Arranca con Windows (Inicio → Fabrica_cel_remoto.vbs, 10-dic-2026): cada 60 s reconecta el cel por adb wifi (el
        barrido de puertos, si mDNS no lo anuncia, cada 5 min y solo si el cel contesta ping) y, con --con-puerta, cada
@@ -255,8 +302,21 @@ def vigilar(con_puerta):
     if con_puerta:
         time.sleep(60)                                  # que Windows y el panel terminen de arrancar
     antes, ult_barrido, ult_puerta = None, 0.0, 0.0
+    fallos_panel = 0
     while True:
         ahora = time.time()
+        if con_puerta:                                  # guardián del panel (12-dic-2026): caído o ahogado → se reinicia
+            try:
+                if panel_contesta():
+                    fallos_panel = 0
+                else:
+                    fallos_panel += 1
+                    vlog("panel no contesta", f"({fallos_panel}/3)")
+                    if fallos_panel >= 3:               # ~3 min seguidos sin contestar (no por un pico de un render)
+                        reiniciar_panel(f"{fallos_panel} chequeos sin respuesta")
+                        fallos_panel = 0
+            except Exception as e:  # noqa: BLE001
+                vlog("guardián del panel falló:", e)
         if con_puerta and ahora - ult_puerta > 15 * 60:
             ult_puerta = ahora
             try:

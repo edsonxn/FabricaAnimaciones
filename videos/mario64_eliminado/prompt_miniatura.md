@@ -47,3 +47,15 @@ blurry bilinear textures, bright saturated colors… No characters, no people, n
 3. `miniatura_ab/ab_3_fuego.jpg`: bola de fuego low-poly volando hacia la cámara en el patio del castillo, sello «BORRADO»,
    texto «TENÍA FUEGO» (#3 del video).
 Subidas a Studio > Experimentos A/B > Solo miniatura (las 3 nuevas; la de la llave fuera).
+
+## 12-dic-2026 (tarde): v2 VIGENTE — escena ENTERA en Flow, sin PIL (el usuario: «salen feas»)
+- Retirada la de Mario pegado con PIL (`salida/_v1_pegado/miniatura_con_mario.jpg`) y BORRADO el experimento A/B de las 3 planas
+  (pastel/código/fuego; llevaba horas, sin datos). Misma receta que oot_borro: un OBJETO protagonista que Flow acepta.
+- Nano Banana 3 x2, 16:9, sin ingredientes, proyecto Flow «dic 12 - 07:33». Prompt: salón de la mansión embrujada de noche, luz
+  de luna morada, velas flotando, telarañas; cartucho dorado con estrella amarilla agrietado sobre pedestal de madera; la llave
+  dorada sale del cartucho deshaciéndose en píxeles rojos y negros; sello «BORRADO»; píldora «1996»; sin personajes ni fantasmas.
+- El título «LO BORRARON» la dejaba gemela de oot_borro → «Editar»: «SIGUE AHÍ» (la llave sigue en el cartucho = gancho del video).
+- Idiomas con «Editar» encadenado: EN IT'S STILL THERE/DELETED · PT AINDA ESTÁ LÁ/APAGADO · AR ما زال هناك/محذوف ·
+  ID MASIH ADA/DIHAPUS · RU ОНО ВСЁ ЕЩЁ ТАМ/УДАЛЕНО. Crudos `miniatura_v2/flow_*.jpg`; salida/miniatura*.jpg 1280x720.
+- Subidas en Studio (principal + 5 idiomas), comprobadas al recargar. ID y RU no tenían título (doblaje falló): se les puso
+  «Super Mario 64: 12 hal yang DIHAPUS Nintendo» y «Super Mario 64: 12 вещей, которые Nintendo УДАЛИЛА».

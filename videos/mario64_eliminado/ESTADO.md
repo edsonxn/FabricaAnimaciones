@@ -45,3 +45,4 @@
 - 9-dic 18:10 ✔ OST oficial: 21 pistas en audio/ost (`bajar_ost.py`; fuera las «Remastered» de Church of Kondo) · ayudantes copiados de mario64_secretos y oot_mitos_reales (armar_musica_ost.py aún con las SECCIONES viejas).
 - 9-dic 17:45 ◐ `nuevo --yt` ✔ · pegatinas de los 2 comentarios ✔ · subagente Opus: 15 candidatos con fuente + material visual (respuesta al hilo).
 - ⚠ ya subido: solo si el usuario lo pide (10-dic, regla §R69 «cada ítem muestra lo que se narra»): auditoría beat por beat en `docs/auditoria_r69_10dic.md` § mario64_eliminado: cambiar con `bajar <scene> --rehacer --url … --desde …` los beats donde no se ve el ítem nombrado.
+- 12-dic ✔ Miniatura REHECHA entera en Flow («SIGUE AHÍ», cartucho + llave pixelándose) + en/pt/ar/id/ru en Studio; A/B de las 3 planas borrado (sin datos). Ver prompt_miniatura.md.

@@ -1,5 +1,8 @@
 # T Menos Cero (`t_menos_cero`) — fórmula
 
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Realidad (6-dic): 2 subs y 7 h; último público 227 vistas (CTR 4,2 %, 2:44 de media), Starship 4 vistas. Monetizar en 2 videos es imposible. → EXPERIMENTO de 2 videos largos (15+ min) de temas espaciales MASIVOS con empaque de Radio Yermo (lista con número + palabra fuerte, «qué pasó DESPUÉS»). Si ninguno pasa de 5 mil vistas en 14 días → se PAUSA el canal y sus recursos van a Expediente 141 y Kuriox. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
+
 ## FÓRMULA VIGENTE — investigación del 2026-12-10 (R45; siguiente video del canal; corregida el mismo 10-dic tras revisión)
 Fuentes: `yt metricas t_menos_cero 90` (`canales/metricas/t_menos_cero_2026-12-10.json`, UNA sola foto de datos para toda la tabla), `ideas t_menos_cero` del 10-dic 13:23 UTC (1 151 de cuota; `canales/metricas/ideas/t_menos_cero.md`/`.json`), búsquedas gratis con yt-dlp («esta semana») y descripciones de NASASpaceflight / What about it!? / El Próximo Framework, `yt comentarios` (21 y 60 días), notas sobre Shiyan-33 que citan a Reuters (Defense Post, Korea Times, NewSpace Economy, 4-5 dic). NexLev y vidIQ apagados en producción: sin datos de ellos. YouTube devolvió «internal error» en suscritos; edad/género sin datos. Canal de 26 días, 2 subs, 278 vistas de por vida (estadística del canal): **pistas, no conclusiones**.
 

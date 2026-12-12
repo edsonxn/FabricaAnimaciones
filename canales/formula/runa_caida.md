@@ -1,5 +1,8 @@
 # Fórmula — Runa Caída (`runa_caida`, Elden Ring, lore)
 
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Midra (11-dic): 7,0 % CTR y 11:10 de media = sano, pero el canal vive 88-92 % del inicio y ~0 % de búsqueda: el techo lo pone el tamaño del personaje (Midra = secundario del DLC). → Solo personajes GRANDES (Malenia, Miquella, Radahn, Márika, Sinluz) con «QUE IGNORASTE»; secundarios solo dentro de otro video. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
+
 ## FÓRMULA VIGENTE — investigación del 2026-12-09, corregida tras la revisión (RGC §R45; «hagamos video para runa caida»)
 > **ATLAS = GANCHO, MÁX. 30 % (el usuario, 9-dic-2026; RGC §R64):** el Kit Atlas ocupa como máximo el 30 % del video y va cargado al INICIO: una toma en el primer minuto (gancho), ≥ 60 % de sus segundos en el primer 35 % del video y NADA de Atlas en el último 30 % (ahí ya queda poca gente: clips reales + MG). Manda sobre cualquier % de Atlas anterior de esta fórmula. Lo revisan solos `fab.py <v> chequeo`, `fab.py <v> mapa` y `nucleo/atlas3d/chequeo.py`.
 

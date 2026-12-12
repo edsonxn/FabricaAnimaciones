@@ -1,4 +1,7 @@
 # Fórmula de Crónicas del gaming (Nintendo/retro, SECUENCIA YT) — qué funciona y por qué
+
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Mario 64 (10-dic): 6,6 mil impresiones y CTR 1,0 % (141 vistas); 818 subs pero 96 h vistas en 28 días = la audiencia vieja ya no responde. → Miniatura y título se prueban con «Probar y comparar» desde el día 1; más Zelda (mitos de Ocarina = 1 261, el mejor), menos Banjo/Spyro (75-158); evitar temas donde YouTube nos pone al lado de gigantes en inglés. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
 _Documento vivo (procedimiento: `docs/que_funciona.md`; REGLA DE ORO de investigación: RGC §R45). La fórmula VIGENTE es la del
 9-dic-2026 (justo abajo); la del 8-dic, la del 26-nov y lo de más abajo es el histórico, en orden de fecha._
 

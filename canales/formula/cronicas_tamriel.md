@@ -1,5 +1,8 @@
 # Fórmula — Crónicas de Tamriel
 
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Último (15 tesoros, 10-dic): CTR 6,5 % y 52 % visto (= «15 cosas que PIERDES») pero 38 % menos impresiones: el video fuera de formato (IA en Skyrim, 4,3 mil) cortó la racha y «tesoros» se pisa con «40 secretos». → CERO videos fuera de formato; secretos de algo CONCRETO (una misión, un DLC, una facción), no listas genéricas que se repiten. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
+
 **SIN SHORTS EN TAMRIEL (el usuario, 18-nov-2026: «en Tamriel no debería haber short»; ya había borrado `tes_embry_short` el 17-nov):** no se proponen, producen ni suben Shorts para este canal; solo largos. Las propuestas viejas de «+ Short vertical» de abajo quedan anuladas.
 
 ## Actualización 11-dic-2026 (R45 vigente: fórmula del 8-dic, 3 días; sin `ideas --actualizar`)

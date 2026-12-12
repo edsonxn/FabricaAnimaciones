@@ -1,5 +1,8 @@
 # Fórmula — Crónicas de Warcraft
 
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Último (oro_60, 9-dic) con CTR 7,7 % y 36 % visto pero ~2,7× menos impresiones que «oro 30-50»: 3.er video de oro en 10 días + salió el día de las bandas. → PAUSA DE ORO ~2 semanas; volver a guías que se BUSCAN (ruta 1-60 = 42 mil, motor de búsqueda); no estrenar el día de un parche/evento grande. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
+
 ## Conclusión del 13-oct-2026 (informe `canales/metricas/ideas/cronicas_warcraft.md`)
 - **Lo propio:** 470 largos, mediana 5 217 vistas. Lo que rompió la media son historias de jugadores (Kungen ×50,4,
   Angwe ×16,9; ambas de hace > 570 días). El lore puro de personajes anda en ×0,1 (Azshara, Alleria).

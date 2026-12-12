@@ -1,5 +1,8 @@
 # Kuriox — fórmula (14-oct-2026, al producir «¿Qué pasaría si el OXÍGENO desapareciera 5 segundos?»)
 
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Lo viral son SHORTS (224 mil vistas/28 d, goma azul) y sus horas NO cuentan: 958 h válidas de 4 000, 571 subs (6-dic). El largo de útiles escolares: 722 impresiones, CTR 1,2 %, 60 % por pantallas finales. → Cada Short viral con «Vídeo relacionado» a un largo del MISMO tema; largos de 10-12 min con lista y número; miniatura con A/B desde el día 1. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
+
 Datos: `canales/metricas/ideas/kuriox.md` (×mediana del canal).
 
 ## FÓRMULA VIGENTE — investigación del 2026-12-11 (corregida el mismo día tras revisión)

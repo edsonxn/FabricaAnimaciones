@@ -1,5 +1,8 @@
 # Fórmula — Mil por Minuto (`mil_por_minuto`, cómo se fabrican las cosas)
 
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Ferrero (11-dic) se publicó bien (público 15:00, sin restricción, no «para niños», sin reclamos); 3 impresiones en 6 h porque el canal tiene 6 subs y 68 h: arranca por sugeridos en 1-3 días. → No juzgar un video antes de 48 h; seguir con marcas en POLÉMICA y logo de la marca en la miniatura. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
+
 ## Alta del 19-nov-2026 (canal nuevo, 0 subs; creado por Claude bajo la cuenta de Google de Edsonxn)
 - **Pedido del usuario:** «un canal tipo de cómo se fabrican las cosas… apuntar a un público más general, más grande, no limitarnos
   al público de un juego… las mismas fórmulas aplicadas a ese contenido… bien editado». Claude decide todo (nombre, logo, banner, estilo,

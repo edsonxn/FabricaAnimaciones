@@ -1,5 +1,8 @@
 # Fórmula — Crónicas de Call of Duty (`cronicas_cod`)
 
+> **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** META = SUSCRIPTORES: 420 de 1 000 con 3 040 de 4 000 h (las horas salen solas, +3,5 mil/28 d). Gana ~6 subs por mil vistas (Radio Yermo ~10). → Zombies con la fórmula que pegó (Mandela Zombies 23,5 mil/108 mil impresiones; ELIMINADAS 6,3 mil); pedir suscripción con la META («faltan N para los 1 000») a la mitad y al cierre + comentario fijado; pantalla final al Mandela Zombies (2IMKj6fClXM). La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
+
+
 ## FÓRMULA VIGENTE — investigación del 2026-12-09 (RGC §R45: lo nuestro × el mundo abierto; corregida el mismo día)
 > **ATLAS CASI FUERA (el usuario, 9-dic-2026; RGC §R64):** el Kit Atlas no encaja con Expediente 141: como máximo el 10 % del video y SOLO al inicio (todo dentro del primer 30 %); el resto, clips reales + MG del canal. Lo revisan solos `fab.py <v> chequeo`, `fab.py <v> mapa` y `nucleo/atlas3d/chequeo.py`.
 

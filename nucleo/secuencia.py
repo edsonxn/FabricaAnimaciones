@@ -516,8 +516,9 @@ class Imagen:
 class Clip:
     """Clip de video de Flow ajustado a la duración del beat (0,6x–1,6x); si aún sobra beat, congela el último cuadro."""
 
-    def __init__(self, ruta, b, k):
+    def __init__(self, ruta, b, k, cam=None):
         import cv2
+        self.cam = cam                               # 12-dic (oot_borro): CAMARA también en clips quietos (foto grabada) → acercamiento lento
         self.cap = cv2.VideoCapture(ruta)
         self.fps = self.cap.get(cv2.CAP_PROP_FPS) or 24.0
         self.n = int(self.cap.get(cv2.CAP_PROP_FRAME_COUNT))
@@ -553,6 +554,15 @@ class Clip:
         f = _cubrir(f, W, H)
         if f.shape[1] != W:
             f = cv2.resize(f, (W, H), interpolation=cv2.INTER_AREA if f.shape[1] > W else cv2.INTER_LANCZOS4)
+        if self.cam:                                 # misma cámara dirigida que Imagen: a=(zoom, cx, cy) → b=(zoom, cx, cy), suave
+            import numpy as np
+            e = max(0.0, min(1.0, (t - self.t0) / self.dur))
+            e = e * e * (3 - 2 * e)
+            (z0, x0, y0), (z1, x1, y1) = self.cam["a"], self.cam["b"]
+            z = max(1.0, z0 + (z1 - z0) * e)
+            dx, dy = -(x0 + (x1 - x0) * e) * (z - 1) * W / 2, -(y0 + (y1 - y0) * e) * (z - 1) * H / 2
+            M = np.float32([[z, 0, W / 2 - z * W / 2 + dx], [0, z, H / 2 - z * H / 2 + dy]])
+            f = cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         return f
 
 
@@ -752,7 +762,8 @@ def _fuente(b, k, borrador, capa=None):
         if borrador:
             return Falta(b)
         raise SystemExit(f"Falta el medio de {b['id']} (medios/{b['id']}.jpg|.mp4). Usa --borrador para armar con tarjetas.")
-    return Clip(r, b, k) if r.lower().endswith(EXT_VIDEO) else Imagen(r, b, k, capa.camaras.get(b["id"]) if capa else None)
+    cam = capa.camaras.get(b["id"]) if capa else None
+    return Clip(r, b, k, cam) if r.lower().endswith(EXT_VIDEO) else Imagen(r, b, k, cam)
 
 
 PROGRESO = "salida/progreso_render.json"         # avance del render para el panel (nucleo/panel.py: info_render_secuencia)

@@ -136,5 +136,24 @@
       "ar": "salida/miniatura_ar.jpg"
     },
     "pendientes": []
+  },
+  "dlIdB5aN7Mg": {
+    "video": "oot_borro",
+    "canal": "cronicas_gaming",
+    "hechas": {
+      "en-US": "2026-12-12",
+      "pt-BR": "2026-12-12",
+      "ar": "2026-12-12",
+      "id": "2026-12-12",
+      "ru": "2026-12-12"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": []
   }
 }

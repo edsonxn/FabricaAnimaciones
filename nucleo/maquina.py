@@ -108,6 +108,10 @@ SERVICIOS = [(re.compile(rx, re.I), n) for rx, n in (
     (r"baileys|WhatsappBot|wa_bridge|espejo_edson", "Bot de WhatsApp"),   # espejo_edson.js (10-dic): vive siempre, no es «trabajo»
     (r"amaya", "Estudio Amaya"),
     (r"\bmcp\b|modelcontextprotocol|server\.js|server\.mjs", "Servidor MCP"),
+    # 12-dic-2026: salían en «trabajando ahora» con «tarda más de lo normal +27 h» y no son trabajo atorado
+    (r"gdigrab|CursoFabrica", "Grabadora del curso (pantalla)"),   # ffmpeg de grabar.py vigilar: graba el escritorio hasta 30 h
+    (r"cel\.py\s+vigilar", "Vigía del celular"),
+    (r"enviar_lote", "Envío por lotes (CNB)"),
     (r"esperar_|vigia_wf|scratchpad|[\\/]Temp[\\/]", "Ayudante de una sesión de Claude"),
 )]
 # Lo que se usa mientras no hay historial (segundos, «a ojo»); en cuanto algo se mide una vez, manda lo medido.
@@ -1602,6 +1606,12 @@ def _paso_dentro(st):
             turnos.append(dict(base_j, yo=yo, comandos=args, archivo=tturnos.get(r)))
             continue
         serv = _servicio(cmd_r) if base[r] != "blender" else None
+        # 12-dic-2026: la grabadora del curso cuelga de un receptor.py del scratchpad (raíz = «Ayudante») y su ffmpeg pesado la
+        # volvía «Codificación +27 h»: si un hijo es un servicio conocido más concreto, manda ese.
+        if serv in (None, "Ayudante de una sesión de Claude") and base[r] != "blender":
+            s_h = _servicio(texto_h)
+            if s_h in ("Grabadora del curso (pantalla)", "Vigía del celular", "Envío por lotes (CNB)"):
+                serv = s_h
         tipo = _clasificar(texto_h, cmd_r)
         # Un ayudante de una sesión de Claude (script del scratchpad) que de verdad trabaja ES un trabajo (4-dic-2026: el OCR
         # del MASTER de otra sesión, con 4 hijos de multiprocessing, se comía la CPU y la vista decía «nada trabajando»).

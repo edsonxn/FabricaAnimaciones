@@ -1,0 +1,818 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.907,
+  "tipo": "video",
+  "texto": "En dos mil once, más de cinco millones de personas vieron este video: cómo escapar de Kino der Toten en la ronda cincuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.907,
+  "t1": 17.077,
+  "tipo": "video",
+  "texto": "Hoy vas a ver cómo terminaba. Un teléfono rojo que suena en una base soviética. Un perro astronauta en la Luna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.077,
+  "t1": 24.95,
+  "tipo": "video",
+  "texto": "Y una ronda en la que los zombis vuelven a morir de un tiro. Expediente ciento cuarenta y uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 24.95,
+  "t1": 33.12,
+  "tipo": "video",
+  "texto": "Veinte mitos de los Zombies que todos nos creímos, en el patio, en los foros y en YouTube. Unos eran mentira.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.12,
+  "t1": 44.313,
+  "tipo": "video",
+  "texto": "Otros, para sorpresa de todos, eran verdad. Empezamos en Buried. Número veinte. La bomba que abría Buried gratis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 44.313,
+  "t1": 52.736,
+  "tipo": "video",
+  "texto": "El truco sonaba a mentira de patio: saca todo del banco, abre todas las puertas, y luego explota la Time Bomb.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 52.736,
+  "t1": 58.456,
+  "tipo": "video",
+  "texto": "La Time Bomb te regresa a la ronda en que la plantaste: tus armas, tus perks y tus puntos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 58.456,
+  "t1": 68.099,
+  "tipo": "video",
+  "texto": "Y si esos puntos salieron del banco, vuelven al banco. Lo que no regresa es lo que abriste. Las puertas y las barreras se quedan abiertas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.099,
+  "t1": 78.737,
+  "tipo": "video",
+  "texto": "Era verdad: el pueblo entero, gratis. Primer mito, y ya salió cierto. En el diecinueve, el cerdo del Pentágono.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 78.737,
+  "t1": 85.847,
+  "tipo": "video",
+  "texto": "En la sala inicial de Five cuelga un cerdo vivo de una grúa. Y en el patio se decía que, si lo matabas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.847,
+  "t1": 93.377,
+  "tipo": "video",
+  "texto": "el mapa se enfurecía: más zombis, y más rápidos. Se puede matar. Y no cambia nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 93.377,
+  "t1": 101.438,
+  "tipo": "video",
+  "texto": "Misma ronda, mismo ritmo, los mismos zombis con bata de laboratorio. El cerdo solo es parte de una sala de pruebas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 101.438,
+  "t1": 112.08,
+  "tipo": "video",
+  "texto": "Lo único que se enfurece, es el cerdo. Miu escribió en el último expediente: algún día apareceré en un video por comentar rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.08,
+  "t1": 120.378,
+  "tipo": "video",
+  "texto": "Miu, hoy es ese día. Y para que conste: no fuiste el más rápido. Te elegimos por la fe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.378,
+  "t1": 129.635,
+  "tipo": "video",
+  "texto": "Número dieciocho. El mono en la ventana. Si tirabas una Monkey Bomb dentro de una barricada, la ronda siguiente te regalaba un Max Ammo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.635,
+  "t1": 136.492,
+  "tipo": "video",
+  "texto": "Eso juraban en todos los foros. Los potenciadores no se fijan en el mono. Salen de un ciclo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.492,
+  "t1": 145.549,
+  "tipo": "video",
+  "texto": "cada uno entra en una lista, y hasta que no salen todos, no vuelve a empezar. Lanzas el mono en la ventana de Shi No Numa, pasa la ronda,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.549,
+  "t1": 152.93,
+  "tipo": "video",
+  "texto": "y ningún Max Ammo. El mono, como siempre, solo vino a tocar los platillos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 152.93,
+  "t1": 162.13,
+  "tipo": "video",
+  "texto": "En el diecisiete, la nevera de la granja. En la casa de la granja de TranZit hay una nevera. El rumor: le tiras una granada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.13,
+  "t1": 170.241,
+  "tipo": "video",
+  "texto": "metes tu arma, y sale mejorada, como en el Pack-a-Punch. Falso. Pero lo que hace es casi igual de raro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.241,
+  "t1": 178.371,
+  "tipo": "video",
+  "texto": "guarda tu arma para la siguiente partida. Y te la puedes llevar a otro mapa: de TranZit a Die Rise, o a Buried.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 178.371,
+  "t1": 187.93,
+  "tipo": "video",
+  "texto": "Y justo las armas con Pack-a-Punch, no se pueden guardar. La nevera que iba a mejorar armas, odia las armas mejoradas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 187.93,
+  "t1": 196.433,
+  "tipo": "video",
+  "texto": "Número dieciséis. La ruta B del autobús. En la estación de TranZit, el cartel de rutas tiene una A y una B.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.433,
+  "t1": 205.412,
+  "tipo": "video",
+  "texto": "Y media comunidad buscó la forma de que el autobús tomara la segunda. No hay segunda. El autobús repite el mismo circuito para siempre:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 205.412,
+  "t1": 212.974,
+  "tipo": "video",
+  "texto": "la estación, el restaurante, la granja, la central eléctrica y el pueblo. Y vuelta a empezar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 212.974,
+  "t1": 224.37,
+  "tipo": "video",
+  "texto": "La ruta B era decorado. Como el conductor: un robot que nunca te dejó elegir. En el quince, un recuerdo que nos mandó un espectador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 224.37,
+  "t1": 231.81,
+  "tipo": "video",
+  "texto": "Eldelosbonais escribe que, en el game over de Buried, los zombis se reían. Y que años después volvió a jugar,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.81,
+  "t1": 239.389,
+  "tipo": "video",
+  "texto": "y ya no se reían. Buscamos las grabaciones más viejas del tema de Buried, subidas en dos mil trece.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 239.389,
+  "t1": 248.801,
+  "tipo": "video",
+  "texto": "Ninguna tiene risa. La risa estaba en los primeros mapas de Black Ops 2, como TranZit, y desde Die Rise los game over ya no la llevan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.801,
+  "t1": 256.561,
+  "tipo": "video",
+  "texto": "Las versiones de Buried con risas que circulan son ediciones de fans, de años después. No te la quitaron en un parche.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 256.561,
+  "t1": 264.663,
+  "tipo": "video",
+  "texto": "Tu memoria la trajo de TranZit. Número catorce. Double Tap, el doble de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 264.663,
+  "t1": 275.517,
+  "tipo": "video",
+  "texto": "Doble tiro, doble daño. Por eso nadie jugaba sin ella. El Double Tap original solo sube la cadencia: dispara un treinta y tres por ciento más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.517,
+  "t1": 283.389,
+  "tipo": "video",
+  "texto": "El daño, igual. Y vacía el cargador antes. El que de verdad duplica las balas es Double Tap dos punto cero,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.389,
+  "t1": 292.8,
+  "tipo": "video",
+  "texto": "que llegó con Black Ops 2. Y en Black Ops 6 volvió a ser solo cadencia. Doce años después, otra vez el mito.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.8,
+  "t1": 297.607,
+  "tipo": "video",
+  "texto": "En el trece, la perk del tiro a la cabeza. Deadshot Daiquiri.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 297.607,
+  "t1": 310.8,
+  "tipo": "video",
+  "texto": "Todo el mundo pensaba que multiplicaba el daño de los disparos a la cabeza. No sube el daño. Reduce la dispersión, quita el balanceo al apuntar, y mueve el apuntado automático del pecho a la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 310.8,
+  "t1": 316.19,
+  "tipo": "video",
+  "texto": "Por eso, en la versión de PC de Black Ops 1, donde con ratón no hay apuntado automático,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 316.19,
+  "t1": 322.93,
+  "tipo": "video",
+  "texto": "costaba mil puntos en vez de mil quinientos. El propio juego te hacía descuento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 322.93,
+  "t1": 335.49,
+  "tipo": "video",
+  "texto": "Número doce. No recojas el Max Ammo, que el juego te lo guarda. Si lo dejabas desaparecer, decían, el juego te lo devolvía más tarde, cuando de verdad lo necesitaras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.49,
+  "t1": 342.63,
+  "tipo": "video",
+  "texto": "Los potenciadores cuentan en cuanto aparecen, no cuando los recoges. Parpadean a los veinte segundos, y a los treinta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.63,
+  "t1": 349.49,
+  "tipo": "video",
+  "texto": "adiós. Si no lo coges, lo pierdes. Hubo veteranos que se lo creyeron hasta Black Ops 3.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 349.49,
+  "t1": 359.332,
+  "tipo": "video",
+  "texto": "El Max Ammo no se guarda. Se va, como tu racha. En el once, la escalera de Kino der Toten.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 359.332,
+  "t1": 368.435,
+  "tipo": "video",
+  "texto": "Junto al escenario del teatro hay una escalera que no se puede subir. Y arriba, contaban, esperaba una Wunderwaffe secreta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 368.435,
+  "t1": 376.084,
+  "tipo": "video",
+  "texto": "Hubo quien voló hasta arriba con trucos de consola. La pasarela está vacía: ni Wunderwaffe, ni nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 376.084,
+  "t1": 386.352,
+  "tipo": "video",
+  "texto": "La escalera no lleva a ninguna parte. Como las discusiones del patio sobre ella. Viride escribió que era el suscriptor trescientos setenta y tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.352,
+  "t1": 395.306,
+  "tipo": "video",
+  "texto": "Hoy el expediente tiene cuatrocientos veintiuno. Para monetizar el canal hacen falta mil. Faltan unos quinientos ochenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.306,
+  "t1": 402.93,
+  "tipo": "video",
+  "texto": "Si ya te creíste alguno de estos mitos, el botón de suscribirte es de lo poco que funciona a la primera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 402.93,
+  "t1": 408.61,
+  "tipo": "video",
+  "texto": "Número diez. Una máquina de PhD Flopper, en el mapa de Die Rise.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 408.61,
+  "t1": 418.202,
+  "tipo": "video",
+  "texto": "Desde el ascensor del inicio de Die Rise se ve una máquina de PhD Flopper, al fondo de un pasillo. Y todos buscaban la forma de llegar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 418.202,
+  "t1": 426.879,
+  "tipo": "video",
+  "texto": "Hubo videos enteros intentando arreglar ese ascensor para alcanzarla. Todos terminaban igual: se ve, pero no se compra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 426.879,
+  "t1": 436.904,
+  "tipo": "video",
+  "texto": "Lleva ahí desde dos mil trece. Tan cerca, que duele. En el nueve, el mensaje oculto de los mapas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 436.904,
+  "t1": 445.127,
+  "tipo": "video",
+  "texto": "Las iniciales de los cuatro packs de mapas de Black Ops 1, puestas en fila, forman la palabra FEAR. Miedo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 445.127,
+  "t1": 454.387,
+  "tipo": "video",
+  "texto": "Y con la última letra de los mapas de Black Ops 2 salía TEDD: TranZit, Die Rise, Mob of the Dead y Buried. Faltaba una Y.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 454.387,
+  "t1": 462.146,
+  "tipo": "video",
+  "texto": "Témele al osito. Y todos esperaban un último mapa terminado en Y. El último mapa fue Origins.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 462.146,
+  "t1": 470.43,
+  "tipo": "video",
+  "texto": "Termina en S. Fear Tedds. El osito no daba miedo. Daba una errata.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 470.43,
+  "t1": 480.375,
+  "tipo": "video",
+  "texto": "Número ocho. Las armas fantasma de Der Riese. En World at War, la lista de armas de Der Riese incluía dos que nadie encontraba:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 480.375,
+  "t1": 487.36,
+  "tipo": "video",
+  "texto": "el Type 99 y una escopeta recortada. Se decía que salían al terminar la trampa de moscas:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 487.36,
+  "t1": 494.805,
+  "tipo": "video",
+  "texto": "disparar al panel con un arma mejorada, y buscar ositos por el mapa. Lo único que da, es un logro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 494.805,
+  "t1": 504.045,
+  "tipo": "video",
+  "texto": "El Type 99 nunca estuvo. En los archivos quedó su nombre mejorado, The Eviscerator, que solo aparece si fuerzas el arma por consola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 504.045,
+  "t1": 514.56,
+  "tipo": "video",
+  "texto": "Miles de tardes, buscando un arma que solo existía en un archivo. Ricardo dice que nunca hay que olvidar lo bueno que fue Black Ops 3,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 514.56,
+  "t1": 523.08,
+  "tipo": "video",
+  "texto": "y que el canal va a crecer mucho. Y IJN lo encontró por casualidad, y no se cree que tenga tan poco tiempo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 523.08,
+  "t1": 528.9,
+  "tipo": "video",
+  "texto": "Ricardo, lo de crecer está en tus manos, y en las de quinientos ochenta más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 528.9,
+  "t1": 539.475,
+  "tipo": "video",
+  "texto": "IJN, esa casualidad se llama algoritmo. De nada. En el siete, la escopeta que se convertía en Ray Gun.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 539.475,
+  "t1": 547.441,
+  "tipo": "video",
+  "texto": "En Black Ops 2 corría un truco: compras la Olympia de la pared, y te sale una Ray Gun. Sonaba a mentira de primo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 547.441,
+  "t1": 558.527,
+  "tipo": "video",
+  "texto": "Era verdad. Es una mejora oculta de TranZit, Die Rise y Buried. Matas cinco zombis seguidos sin tiros a la cabeza, sin cuchillo y sin reparar barreras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 558.527,
+  "t1": 565.947,
+  "tipo": "video",
+  "texto": "Y si nunca has pasado de la ronda diez en un mapa de Black Ops 2, la Olympia de la pared te da una Ray Gun, por el mismo precio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 565.947,
+  "t1": 572.8,
+  "tipo": "video",
+  "texto": "Al llegar a la diez, se pierde. Los primos tenían razón. Por una vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 572.8,
+  "t1": 580.807,
+  "tipo": "video",
+  "texto": "Número seis. Los rituales de la caja. Dispararle al signo de interrogación. Acuchillarla cuatro veces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 580.807,
+  "t1": 589.193,
+  "tipo": "video",
+  "texto": "Girar, tirarse al suelo. Hubo videos de millones prometiendo la Ray Gun cada vez. La caja no mira lo que haces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 589.193,
+  "t1": 599.513,
+  "tipo": "video",
+  "texto": "Pero sí tiene reglas que casi nadie sabía: el osito nunca sale en los tres primeros usos de la caja en un sitio. Del cuarto al séptimo hay un quince por ciento,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 599.513,
+  "t1": 607.31,
+  "tipo": "video",
+  "texto": "luego un treinta, y luego la mitad. Y en Shi No Numa, la Ray Gun no puede salir hasta que la caja se mueve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 607.31,
+  "t1": 616.66,
+  "tipo": "video",
+  "texto": "Todo ese ritual, para una máquina que solo sabe contar hasta tres. David se alegra de que la comunidad de Black Ops 3 siga viva,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 616.66,
+  "t1": 623.66,
+  "tipo": "video",
+  "texto": "como en sus tiempos de preparatoria. Y Lis es nueva en el canal, y dice que le voló la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 623.66,
+  "t1": 635.43,
+  "tipo": "video",
+  "texto": "David, sigue viva, y se queja igual que en la prepa. Lis, bienvenida: aquí las cabezas vuelan. Con Deadshot, ya sabes que no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 635.43,
+  "t1": 643.232,
+  "tipo": "video",
+  "texto": "En el cinco, el perro de la Luna. En Moon se decía que, si hacías algo, aparecía un perro astronauta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 643.232,
+  "t1": 650.361,
+  "tipo": "video",
+  "texto": "En Black Ops 1 nadie lo vio jamás, y se dio por falso. Pero en la versión de Moon de Black Ops 3,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 650.361,
+  "t1": 658.903,
+  "tipo": "video",
+  "texto": "matas a un perro infernal en el Área 51, disparas a todos los ositos de la caja, y aparece el perro del espacio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 658.903,
+  "t1": 666.587,
+  "tipo": "video",
+  "texto": "El bulo se volvió pascua. Tardó años, pero llegó a la Luna. Número cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 666.587,
+  "t1": 676.143,
+  "tipo": "video",
+  "texto": "Alguien encerrado en el búnker de Nuketown. En Nuketown Zombies hay una escotilla de búnker que no se abre. Si la acuchillas, se oye a alguien dentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 676.143,
+  "t1": 683.699,
+  "tipo": "video",
+  "texto": "La comunidad dijo que era Marlton, el de TranZit, y que algún día se podría entrar. La voz era de Marlton.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 683.699,
+  "t1": 693.335,
+  "tipo": "video",
+  "texto": "Y la escotilla tardó seis años en abrirse: en Alpha Omega, de Black Ops 4, se baja al búnker, y a Marlton se le oye ahí dentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 693.335,
+  "t1": 701.38,
+  "tipo": "video",
+  "texto": "Seis años encerrado. Ni en Alcatraz. En el tres, los teléfonos de Ascension.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 701.38,
+  "t1": 710.422,
+  "tipo": "video",
+  "texto": "Mucha gente recuerda a medias un teléfono rojo en la base soviética, donde se oía algo. Otros lo daban por inventado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 710.422,
+  "t1": 721.072,
+  "tipo": "video",
+  "texto": "Es verdad. Hay tres teléfonos rojos que suenan cada pocos minutos. Si contestas, oyes a los personajes de Five, desde el Pentágono, en plena partida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.072,
+  "t1": 728.312,
+  "tipo": "video",
+  "texto": "Y en la versión de Black Ops 3, las llamadas cambian: ahora se oye a los Ultimis, atrapados en Call of the Dead.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.312,
+  "t1": 735.378,
+  "tipo": "video",
+  "texto": "La línea roja de la Guerra Fría, convertida en el contestador de los Zombies.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 735.378,
+  "t1": 745.735,
+  "tipo": "video",
+  "texto": "Número dos. La salida secreta de Kino der Toten. Enero de dos mil once. Se sube un video: la ronda cincuenta de Kino, con la salida secreta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 745.735,
+  "t1": 753.712,
+  "tipo": "video",
+  "texto": "Hoy tiene más de cinco millones de vistas. Llega a la ronda cincuenta, se mete en el fuego, y aparece la salida:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 753.712,
+  "t1": 762.609,
+  "tipo": "video",
+  "texto": "Game Over. Sobreviviste cincuenta rondas. Ningún mapa de aquella época tenía salida. Pero Treyarch la hizo real:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 762.609,
+  "t1": 769.569,
+  "tipo": "video",
+  "texto": "en Black Ops Cold War existe la extracción, y en Die Maschine, desde la ronda diez, un helicóptero te saca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 769.569,
+  "t1": 780.96,
+  "tipo": "video",
+  "texto": "Cinco millones esperando un helicóptero. Llegó nueve años tarde. Y el número uno. La ronda en la que los zombis vuelven a morir de un tiro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 780.96,
+  "t1": 788.4,
+  "tipo": "video",
+  "texto": "En los foros se decía que, más allá de la ronda ciento sesenta, había rondas en las que todo moría de un disparo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 788.4,
+  "t1": 796.83,
+  "tipo": "video",
+  "texto": "Sonaba a cuento. Es verdad, y por un error de código. La vida de los zombis crece un diez por ciento cada ronda,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 796.83,
+  "t1": 805.3,
+  "tipo": "video",
+  "texto": "desde la décima. En la ronda ochenta y tres ya pasa del millón. En la ciento sesenta y dos, de dos mil millones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 805.3,
+  "t1": 813.69,
+  "tipo": "video",
+  "texto": "En la ciento sesenta y tres se pasa del tope: dos mil ciento cuarenta y siete millones. El número se vuelve negativo, y el juego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 813.69,
+  "t1": 820.414,
+  "tipo": "video",
+  "texto": "que no acepta zombis con vida negativa, los saca con la vida de la ronda uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 820.414,
+  "t1": 830.474,
+  "tipo": "video",
+  "texto": "Black Ops 2 y 3 lo taparon poniendo un tope en la ronda ciento sesenta y dos. Y Black Ops 4 lo devolvió en modo Hardcore, con efectos aún más raros:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 830.474,
+  "t1": 838.547,
+  "tipo": "video",
+  "texto": "con vida negativa, la bomba nuclear ya no los mata. El mito más loco de la lista era verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 838.547,
+  "t1": 849.304,
+  "tipo": "video",
+  "texto": "Ciento sesenta y tres rondas, para que el juego se rinda antes que tú. Expediente cerrado. Veinte mitos: unos eran mentira, y unos cuantos, verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 849.304,
+  "t1": 856.284,
+  "tipo": "video",
+  "texto": "Viride fue el trescientos setenta y tres. Para llegar a los mil y monetizar el expediente faltan unos quinientos ochenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 856.284,
+  "t1": 862.884,
+  "tipo": "video",
+  "texto": "Si te suscribes, deja tu número en los comentarios: todos se leen, y los mejores salen en el siguiente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 862.884,
+  "t1": 873.125,
+  "tipo": "video",
+  "texto": "Y si quieres más recuerdos que nunca pasaron, aquí tienes los veinte efectos Mandela de los Zombies. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

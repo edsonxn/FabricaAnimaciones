@@ -65,6 +65,15 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       del cielo uno por marca y encajan; barra de combustible; pastilla RECREACIÓN
   afinidad(foto, nombres)             DOS ARMAS VIVAS: canto de apareamiento (ondas), ataque combinado (haces + estallido) y
                                       LUTO (portador tachado a B/N, corazón gris que late)
+  --- 12-dic-2026, cod_mitos_zombies (R48):
+  poligrafo(afirmacion, veredicto)    POLÍGRAFO DEL MITO: el mito se escribe arriba; tira de papel que corre con 3 plumillas;
+                                      marca 1 = pico rojo con sacudida; marca 2 = sello FALSO | CIERTO | A MEDIAS
+  rumor(versiones, remate)            EL RUMOR DE BOCA EN BOCA: globos (emisor, texto) en zigzag, cada uno más grande y torcido,
+                                      líneas discontinuas, contador «VECES CONTADO»; la marca n estampa MITO
+  pruebas(titulo, intentos, exitos)   BANCO DE PRUEBAS: rejilla de casillas ✗/✓ que se llena a toda prisa, contadores
+                                      INTENTOS/ÉXITOS; marca 1 = «RESULTADO: x DE n» + nota
+  meta_subs(actual, meta, boton)      META DE SUSCRIPTORES: barra que se llena con contador, «FALTAN N» latiendo en ámbar y
+                                      botón SUSCRIBIRSE que se pulsa en la marca 1 (+1)
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -4152,4 +4161,258 @@ def afinidad(foto, nombres=("PORTADOR 1", "PORTADOR 2"), arma="SIERVO APOTICÓN"
         _txt(d, (M + 40, M + 40), arma, fP, AMBAR, "lm", 235 * a, track=2)
         _pildora(d, W - M - 30, M + 40, "SEGÚN LOS DOCUMENTOS", AMBAR, fP, 235 * a, ancla="rm")
         return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+# ------------------------------------------------------------------ 12-dic-2026, cod_mitos_zombies (R48)
+def poligrafo(afirmacion, veredicto="FALSO", titulo="PRUEBA DEL POLÍGRAFO", sub="EXPEDIENTE 141 · MITO A PRUEBA", w=1240, h=560):
+    """POLÍGRAFO DEL MITO: arriba la `afirmacion` (el mito, entre comillas) se escribe en monoespaciada; abajo una tira de papel
+    milimetrado corre de derecha a izquierda con tres plumillas (pulso, respiración, sudor). Marca 0 = plumillas tranquilas;
+    marca 1 = PICO: las trazas se disparan y se vuelven rojas con sacudida del panel; marca 2 = sello del `veredicto`
+    (FALSO rojo | CIERTO verde | A MEDIAS ámbar) sobre la tira."""
+    fC = fuente("mb", 22)
+    fT = fuente("b", 40, "Bold Condensed")
+    fA, lsA, lhA = caja("«" + afirmacion + "»", "mb", 34, w - 120, max_lineas=3, minimo=20)
+    fE = fuente("mb", 18)
+    base, M = _cristal(w, h)
+    col_v = {"FALSO": ROJO, "CIERTO": VERDE, "VERDAD": VERDE}.get(veredicto.upper(), AMBAR)
+    ty0, ty1 = M + 120 + lhA * len(lsA) + 20, M + h - 40       # tira de papel
+    canales = [("PULSO", (60, 200, 120)), ("RESPIRACIÓN", (70, 150, 230)), ("SUDOR", (200, 120, 60))]
+    rng = np.random.default_rng(141)
+    ruido = rng.normal(0, 1, (3, 4000))
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 3, t0=.6, paso=1.2)
+        sac = 6 * math.sin(dt * 60) * max(0.0, 1 - (dt - mk[1]) / .5) if mk[1] <= dt < mk[1] + .5 else 0
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 36), sub, fC, AMBAR, "lm", 255 * a, track=2)
+        _txt(d, (M + w - 44, M + 36), titulo, fT, BLANCO, "rm", 255 * a)
+        n = max(0.0, (dt - .3) * 45)
+        y = M + 96
+        for ln in lsA:
+            _txt(d, (M + 60, y + lhA / 2), ln[:int(n)], fA, BLANCO, "lm", 255)
+            n -= len(ln)
+            y += lhA
+        d.rectangle((M + 40, ty0, M + w - 40, ty1), fill=(236, 232, 218, int(235 * a)))
+        for gx in range(int(M + 40 - (dt * 160) % 40), int(M + w - 40), 40):       # cuadrícula que corre
+            if gx > M + 40:
+                d.line([(gx, ty0), (gx, ty1)], fill=(200, 150, 150, int(110 * a)), width=1)
+        for gy in range(int(ty0), int(ty1), 28):
+            d.line([(M + 40, gy), (M + w - 40, gy)], fill=(200, 150, 150, int(90 * a)), width=1)
+        xp = M + w * .78                                           # plumillas fijas; el papel corre a la izquierda
+        alto = (ty1 - ty0) / 3
+        pico = _eo((dt - mk[1]) / .35) if dt >= mk[1] else 0.0
+        for c, (nom, col) in enumerate(canales):
+            yc = ty0 + alto * (c + .5)
+            pts = []
+            for px in range(int(M + 44), int(xp), 3):
+                tpx = dt - (xp - px) / 160                       # instante en que esa x pasó por la plumilla
+                if tpx < .3:
+                    continue
+                amp = 6 + 3 * c
+                k = int((tpx * 60 + c * 777) % 3999)
+                v = math.sin(tpx * (6 + 2.5 * c)) * amp + ruido[c, k] * 2.5
+                if tpx >= mk[1]:
+                    u = min(1.0, (tpx - mk[1]) / .25)
+                    v += u * (alto * .42) * math.sin(tpx * (31 + 7 * c)) + ruido[c, (k * 7) % 3999] * 10 * u
+                pts.append((px, yc + max(-alto * .48, min(alto * .48, v))))
+            colc = tuple(int(col[j] + (ROJO[j] - col[j]) * pico) for j in range(3))
+            if len(pts) > 1:
+                d.line(pts, fill=colc + (int(255 * a),), width=3)
+                d.line([(xp, pts[-1][1]), (xp + 46, yc - alto * .3)], fill=(40, 40, 40, int(255 * a)), width=3)
+            _txt(d, (M + w - 50, yc), nom, fE, (40, 38, 34), "rm", 230 * a, track=1)
+        if dt >= mk[1]:
+            _pildora(d, M + 60, ty0 + 26, "PICO DETECTADO", ROJO, fuente("mb", 24), 255 * _eo((dt - mk[1]) / .2))
+        out = im
+        if sac:
+            out = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            out.alpha_composite(im, (int(sac), 0))
+        _estampa(out, veredicto.upper(), M + w * .45, (ty0 + ty1) / 2, dt - mk[2], col=col_v, tam=110, giro=-9)
+        return _salida(out, dt, dur)
+    return fn
+
+
+def rumor(versiones, titulo="ASÍ CRECIÓ EL RUMOR", remate="MITO", w=1640, h=640):
+    """EL RUMOR DE BOCA EN BOCA: `versiones` = [(emisor, texto)] (p. ej. («FORO · 2009», «…»)); cada versión entra como
+    globo de diálogo en zigzag (una por marca), unido al anterior por una línea discontinua que se dibuja, y cada globo es
+    más grande y más torcido que el anterior (el rumor engorda). Contador «VECES CONTADO» que sube. La marca n estampa
+    `remate` rojo sobre el último globo."""
+    n = len(versiones)
+    fE = fuente("mb", 20)
+    fT = fuente("b", 42, "Bold Condensed")
+    fN = fuente("b", 60, "Bold Condensed")
+    base, M = _cristal(w, h)
+    pos = []
+    for i in range(n):
+        x = M + 60 + (w - 520) * (i / max(1, n - 1))
+        y = M + 150 + (h - 330) * (0 if i % 2 == 0 else 1)
+        pos.append((x, y))
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n + 1, t0=.5, paso=.9)
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 44), titulo, fT, BLANCO, "lm", 255 * a)
+        vistos = sum(1 for i in range(n) if dt >= mk[i])
+        cont = int(10 ** (1 + 4.2 * vistos / max(1, n))) if vistos else 0
+        _txt(d, (M + w - 44, M + 34), "VECES CONTADO", fE, AMBAR, "rm", 255 * a, track=2)
+        _txt(d, (M + w - 44, M + 80), f"{cont:,}".replace(",", " "), fN, AMBAR, "rm", 255 * a)
+        for i, (emisor, texto) in enumerate(versiones):
+            v = dt - mk[i]
+            if v < 0:
+                continue
+            x, y = pos[i]
+            esc = 1 + .16 * i
+            fG, ls, lh = caja(texto, "b", int(28 * esc), int(340 * esc), max_lineas=4, minimo=16, peso="SemiBold Condensed")
+            bw = max(_ancho(l, fG) for l in ls) + 44
+            bh = lh * len(ls) + 40
+            u = _reb(v / .35)
+            x = min(x, M + w - bw - 90)
+            if i > 0:                                              # línea discontinua desde el anterior
+                px, py = pos[i - 1]
+                k = min(1.0, v / .4)
+                px = min(px, M + w - 500)
+                x0, y0 = px + 150, py + 60
+                x1, y1 = x0 + (x + 40 - x0) * k, y0 + (y + 20 - y0) * k
+                seg = 14
+                L = math.hypot(x1 - x0, y1 - y0)
+                for s in range(0, int(L), seg * 2):
+                    t0, t1 = s / max(1, L), min(1, (s + seg) / max(1, L))
+                    d.line([(x0 + (x1 - x0) * t0, y0 + (y1 - y0) * t0), (x0 + (x1 - x0) * t1, y0 + (y1 - y0) * t1)],
+                           fill=AMBAR + (200,), width=3)
+            g = Image.new("RGBA", (int(bw + 40), int(bh + 60)), (0, 0, 0, 0))
+            dg = ImageDraw.Draw(g)
+            ultimo = i == n - 1
+            borde = ROJO if (ultimo and dt >= mk[n]) else BLANCO
+            dg.rounded_rectangle((10, 10, 10 + bw, 10 + bh), radius=22, fill=(16, 18, 20, 225), outline=borde + (255,), width=3)
+            dg.polygon([(40, 8 + bh), (70, 8 + bh), (30, 10 + bh + 34)], fill=(16, 18, 20, 225))
+            dg.line([(40, 10 + bh), (30, 10 + bh + 34), (70, 10 + bh)], fill=borde + (255,), width=3)
+            yy = 30 + lh / 2
+            for l in ls:
+                _txt(dg, (32, yy), l, fG, HUESO, "lm", 255)
+                yy += lh
+            g = g.rotate((-1) ** i * (1.5 + 1.2 * i), expand=True, resample=Image.BICUBIC)
+            if u < 1:
+                g = g.resize((max(2, int(g.width * u)), max(2, int(g.height * u))), Image.BICUBIC)
+            im.alpha_composite(g, (int(x), int(y)))
+            _txt(d, (x + 14, y - 14), emisor, fE, AMBAR, "lm", 255 * min(1, v / .3), track=2)
+        if n:
+            x, y = pos[-1]
+            _estampa(im, remate, min(x + 210, M + w - 260), y + 150, dt - mk[n], tam=96, giro=-10)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def pruebas(titulo, intentos=100, exitos=0, prueba="", nota=None, w=1100, cols=20):
+    """BANCO DE PRUEBAS: rejilla de `intentos` casillas que se llenan a toda prisa (✗ roja = falló, ✓ verde = funcionó,
+    las `exitos` primeras al azar); contadores INTENTOS y ÉXITOS a la derecha; marca 0 = arranca la tanda; marca 1 = cierre
+    «RESULTADO: exitos DE intentos» (rojo si 0) y `nota`. `prueba` = qué se probó (línea ámbar bajo el título)."""
+    filas = math.ceil(intentos / cols)
+    lado = int((w - 420) / cols)
+    gh = filas * lado
+    h = 150 + gh + 110
+    fT = ajustar(titulo.upper(), "b", 46, w - 100, peso="Bold Condensed")
+    fP = fuente("mb", 22)
+    fN = fuente("b", 64, "Bold Condensed")
+    fE = fuente("mb", 20)
+    base, M = _cristal(w, h)
+    rng = np.random.default_rng(7)
+    buenos = set(rng.choice(intentos, size=min(exitos, intentos), replace=False).tolist()) if exitos else set()
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.5, paso=2.2)
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 50), titulo.upper(), fT, BLANCO, "lm", 255 * a)
+        if prueba:
+            _txt(d, (M + 44, M + 100), prueba.upper()[:int(max(0, (dt - .2) * 60))], fP, AMBAR, "lm", 255, track=1)
+        gx0, gy0 = M + 44, M + 140
+        dur_t = max(.6, (mk[1] - mk[0]) * .9)
+        hechos = int(intentos * min(1.0, max(0.0, (dt - mk[0]) / dur_t))) if dt >= mk[0] else 0
+        ok = 0
+        for k in range(intentos):
+            r, c = divmod(k, cols)
+            x, y = gx0 + c * lado, gy0 + r * lado
+            d.rectangle((x + 2, y + 2, x + lado - 3, y + lado - 3), outline=(120, 126, 130, int(160 * a)), width=1)
+            if k < hechos:
+                s = lado * .26
+                cx, cy = x + lado / 2, y + lado / 2
+                if k in buenos:
+                    ok += 1
+                    d.line([(cx - s, cy), (cx - s * .2, cy + s * .8), (cx + s, cy - s * .8)], fill=VERDE + (255,), width=3)
+                else:
+                    d.line([(cx - s, cy - s), (cx + s, cy + s)], fill=ROJO + (255,), width=3)
+                    d.line([(cx - s, cy + s), (cx + s, cy - s)], fill=ROJO + (255,), width=3)
+        xr = M + w - 44
+        _txt(d, (xr, gy0 + 10), "INTENTOS", fE, HUESO, "rm", 255 * a, track=2)
+        _txt(d, (xr, gy0 + 62), str(hechos), fN, BLANCO, "rm", 255 * a)
+        _txt(d, (xr, gy0 + 130), "ÉXITOS", fE, HUESO, "rm", 255 * a, track=2)
+        _txt(d, (xr, gy0 + 182), str(ok), fN, VERDE if ok else ROJO, "rm", 255 * a)
+        v = dt - mk[1]
+        if v >= 0:
+            col = ROJO if exitos == 0 else (AMBAR if exitos < intentos / 2 else VERDE)
+            _pildora(d, M + 44, M + h - 50, f"RESULTADO: {exitos} DE {intentos}", col, fuente("mb", 26), 255 * _eo(v / .25))
+            if nota:
+                _txt(d, (M + w - 44, M + h - 50), nota.upper(), fE, HUESO, "rm", 255 * _eo((v - .2) / .3), track=1)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def meta_subs(actual, meta=1000, titulo="OBJETIVO DEL EXPEDIENTE", sub="SUSCRIPTORES PARA MONETIZAR", boton=True, w=1300, h=380):
+    """META DE SUSCRIPTORES (barra táctica): la barra se llena de 0 a `actual` con contador; el tramo que falta hasta `meta`
+    late en ámbar con «FALTAN N»; marcas de 250 en 250. Si `boton`, en la marca 1 un botón SUSCRIBIRSE se pulsa (destello,
+    cambia a SUSCRITO gris) y el contador sube +1. Marca 0 = empieza a llenarse."""
+    fT = fuente("b", 44, "Bold Condensed")
+    fS = fuente("mb", 22)
+    fN = fuente("b", 72, "Bold Condensed")
+    fE = fuente("mb", 18)
+    fB = fuente("b", 30, "Bold Condensed")
+    base, M = _cristal(w, h)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.4, paso=1.6)
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 44), titulo, fT, BLANCO, "lm", 255 * a)
+        _txt(d, (M + 44, M + 88), sub, fS, AMBAR, "lm", 255 * a, track=2)
+        pulsado = boton and dt >= mk[1]
+        val = int(actual * _eo(min(1.0, max(0.0, (dt - mk[0]) / 1.1)))) + (1 if pulsado else 0)
+        _txt(d, (M + w - 44, M + 66), f"{val} / {meta:,}".replace(",", " "), fN, BLANCO, "rm", 255 * a)
+        bx0, bx1, by0, by1 = M + 44, M + w - 44, M + 150, M + 200
+        d.rectangle((bx0, by0, bx1, by1), outline=(200, 204, 206, int(200 * a)), width=2, fill=(0, 0, 0, int(90 * a)))
+        xa = bx0 + (bx1 - bx0) * val / meta
+        if dt > mk[0] + 1.1:                                       # lo que falta, latiendo
+            lat = .35 + .35 * (1 + math.sin(dt * 6)) / 2
+            d.rectangle((xa, by0 + 3, bx1 - 3, by1 - 3), fill=AMBAR + (int(110 * lat),))
+            _txt(d, ((xa + bx1) / 2, (by0 + by1) / 2), f"FALTAN {meta - val}", fB, BLANCO, "mm", 255)
+        d.rectangle((bx0 + 3, by0 + 3, max(bx0 + 3, xa), by1 - 3), fill=VERDE + (int(220 * a),))
+        for k in range(0, meta + 1, meta // 4):
+            x = bx0 + (bx1 - bx0) * k / meta
+            d.line([(x, by1 + 4), (x, by1 + 16)], fill=HUESO + (int(220 * a),), width=2)
+            _txt(d, (x, by1 + 32), f"{k:,}".replace(",", " "), fE, HUESO, "mm", 220 * a)
+        if boton:
+            cx, cy = M + w - 170, M + h - 44
+            v = dt - mk[1]
+            if v >= 0:
+                fl = max(0.0, 1 - v / .4)
+                col, txt = (GRIS, "SUSCRITO") if v > .15 else (ROJO, "SUSCRIBIRSE")
+                s = 1 - .12 * math.sin(min(1.0, v / .15) * math.pi)
+            else:
+                fl, col, txt, s = 0.0, ROJO, "SUSCRIBIRSE", 1.0
+            bw2, bh2 = 240 * s, 52 * s
+            d.rounded_rectangle((cx - bw2 / 2, cy - bh2 / 2, cx + bw2 / 2, cy + bh2 / 2), radius=10, fill=col + (int(240 * a),))
+            _txt(d, (cx, cy), txt, fB, BLANCO, "mm", 255 * a)
+            if fl:
+                d.ellipse((cx - 150 * (1 - fl) - 30, cy - 150 * (1 - fl) - 30, cx + 150 * (1 - fl) + 30, cy + 150 * (1 - fl) + 30),
+                          outline=BLANCO + (int(200 * fl),), width=4)
+        return _salida(im, dt, dur)
     return fn

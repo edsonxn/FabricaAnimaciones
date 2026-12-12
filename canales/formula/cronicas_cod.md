@@ -3,6 +3,17 @@
 > **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** META = SUSCRIPTORES: 420 de 1 000 con 3 040 de 4 000 h (las horas salen solas, +3,5 mil/28 d). Gana ~6 subs por mil vistas (Radio Yermo ~10). → Zombies con la fórmula que pegó (Mandela Zombies 23,5 mil/108 mil impresiones; ELIMINADAS 6,3 mil); pedir suscripción con la META («faltan N para los 1 000») a la mitad y al cierre + comentario fijado; pantalla final al Mandela Zombies (2IMKj6fClXM). La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
 
 
+## Nota 12-dic-2026 (la fórmula del 9-dic sigue; `yt metricas cronicas_cod 90` del 12-dic, `ideas` del 9-dic aún vigente < 7 días)
+- Canal: 421 subs (Studio 6-dic: 420/1 000 y 3 040/4 000 h → el muro para monetizar son SUSCRIPTORES; gana ~6 subs/1 000 vistas).
+  BO3 cortado (jw-mbSLdx34): 1 998 vistas a ~1,8 d (lectura H-9dic a los 7 d, ≈17-dic). Análisis Studio 11-dic (sesión madre): CTR 6,2 %
+  y 7:32 de media del último = bien; el tema BO3 es más chico que Mandela Zombies.
+- Decisión del usuario (12-dic): Zombies con la fórmula de Mandela Zombies + ELIMINADAS; nada de personajes. Ángulo elegido con datos:
+  **MITOS que todos creímos** (= «lo que recuerdas mal», el que más gana, sin «parte 2»). Fuera: ttzach123 «I Busted 40 Myths» 153 k ·
+  MrTLexify «Busting 40… Myths» 300 k · The Rabbit Hole «35 OG Zombies Myths We ALL Believed» 39 k (8,4 k subs) · JuggerWicho (ES)
+  «Top 5 teorías falsas» 298 k (viejo) · TEHnewREGO (ES) solo cortos → sin largo reciente en español. Video `cod_mitos_zombies`.
+- En cada video desde ahora: la meta de suscripción con cifra («faltan ~580 para los mil») a la mitad y al cierre, sin anunciar pausa,
+  + comentario fijado con la meta; pantalla final al mejor video (Mandela Zombies).
+
 ## FÓRMULA VIGENTE — investigación del 2026-12-09 (RGC §R45: lo nuestro × el mundo abierto; corregida el mismo día)
 > **ATLAS CASI FUERA (el usuario, 9-dic-2026; RGC §R64):** el Kit Atlas no encaja con Expediente 141: como máximo el 10 % del video y SOLO al inicio (todo dentro del primer 30 %); el resto, clips reales + MG del canal. Lo revisan solos `fab.py <v> chequeo`, `fab.py <v> mapa` y `nucleo/atlas3d/chequeo.py`.
 

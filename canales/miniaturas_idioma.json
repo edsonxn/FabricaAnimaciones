@@ -71,7 +71,7 @@
     },
     "pendientes": [],
     "titulo": "20 RAROS del 20 al 50 que DEBES cazar en WoW Forever",
-    "fecha": "2026-12-12T15:00:00Z"
+    "fecha": "2026-12-12T15:00:07Z"
   },
   "Z9ilcee2BRg": {
     "video": "er_midra_atrocidades",
@@ -135,7 +135,9 @@
       "pt-BR": "salida/miniatura_pt.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "Los 20 DIÁLOGOS de Skyrim que cambian por lo que HICISTE",
+    "fecha": "2026-12-13T18:00:00Z"
   },
   "dlIdB5aN7Mg": {
     "video": "oot_borro",
@@ -154,6 +156,21 @@
       "id": "salida/miniatura_id.jpg",
       "ru": "salida/miniatura_ru.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "12 cosas que Nintendo BORRÓ de Ocarina of Time",
+    "fecha": "2026-12-13T16:01:00Z"
+  },
+  "KG1vEAJ9RE8": {
+    "video": "cod_mitos_zombies",
+    "canal": "cronicas_cod",
+    "hechas": {
+      "en": "2026-12-12"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Los 20 MITOS de los Zombies de Call of Duty",
+    "fecha": "2026-12-13T19:07:00Z"
   }
 }

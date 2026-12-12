@@ -1,0 +1,71 @@
+{
+ "emperador": {
+  "archivo": "TESV_Emperor.png"
+ },
+ "penitus": {
+  "archivo": "Penitus_Oculatus.jpg"
+ },
+ "guardia_soledad": "Solitude Guard",
+ "hadvar": "Hadvar",
+ "helgen": {
+  "archivo": "Helgen1.jpg"
+ },
+ "brynjolf": "Brynjolf",
+ "vulwulf": "Vulwulf Snow-Shod",
+ "abeja_aguijon": "The Bee and Barb",
+ "aela": {
+  "archivo": "Aela4.jpg"
+ },
+ "jorrvaskr": "Jorrvaskr",
+ "kodlak": "Kodlak Whitemane",
+ "farkas": "Farkas",
+ "vilkas": "Vilkas",
+ "nazeem": "Nazeem",
+ "isran": "Isran",
+ "fuerte_alba": "Fort Dawnguard",
+ "falion": {
+  "archivo": "Falion_Skyrim.jpg"
+ },
+ "harkon": "Harkon",
+ "castillo_volkihar": "Castle Volkihar",
+ "serana": "Serana",
+ "heimskr": "Heimskr",
+ "muiri": "Muiri",
+ "alain": "Alain Dufont",
+ "aegisbane": "Aegisbane",
+ "delvin": {
+  "archivo": "Delvin_Mallory.png"
+ },
+ "astrid": {
+  "archivo": "Astrid.png"
+ },
+ "santuario_lucero": "Dawnstar Sanctuary",
+ "maven": "Maven Black-Briar",
+ "neloth": "Neloth",
+ "talvas": "Talvas Fathryon",
+ "baston_magnus": "Staff of Magnus",
+ "tel_mithryn": "Tel Mithryn",
+ "templo_mara": "Temple of Mara (Skyrim)",
+ "ghorbash": "Ghorbash the Iron Hand",
+ "grelod": "Grelod the Kind",
+ "constance": "Constance Michel",
+ "orfanato": "Honorhall Orphanage",
+ "tsun": "Tsun",
+ "sala_valor": "Hall of Valor",
+ "sovngarde": {
+  "archivo": "Sovngarde.png"
+ },
+ "galmar": "Galmar Stone-Fist",
+ "ulfric": "Ulfric Stormcloak",
+ "alduin": "Alduin",
+ "rigel": {
+  "url": "https://static.wikia.nocookie.net/elderscrolls/images/0/0d/Rigel_Strong-Arm.png/revision/latest"
+ },
+ "sovngarde_niebla": {
+  "archivo": "SovngardeFog.jpg"
+ },
+ "guardia_ventalia": "Windhelm Guard",
+ "guardia_lucero": {
+  "archivo": "Dawnstar_Guard.jpeg"
+ }
+}

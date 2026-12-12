@@ -86,6 +86,12 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   bendicion(titulo, retrato, por, paso, ini, tope)   anillo por tramos alrededor del objeto + contador de presas con muescas
   cerradura(titulo, gema, n, necesarias, pasos, arenas)   pedestal de n huecos que se llenan, arenas que se encienden, reja que se abre
   cortina(titulo, antes, despues, rotulos, aspa)   niebla que cruza la foto y deja la otra versión del lugar (+ aspa donde estaba)
+  tes_dialogos_cambian (11-dic-2026):
+  dialogo(npc, retrato, linea, condicion, opciones, elegida)   caja de diálogo: pastilla roja «SI …», frase letra a letra y menú
+                                               de respuestas con la barra de oro en la elegida
+  selector(titulo, [(etiqueta, frase, i)], retrato, nota)   pastillas de variante (raza, oro, voz): la activa en oro y su frase
+  pasaporte(titulo, retrato, nombre, antes, despues, campos, sello)   salvoconducto: colmillos, raza tachada, la nueva a mano, sello
+  curriculum(titulo, retrato, [(mérito, i)], rechazo, remate)   solicitud palomeada; la fila rechazada se tacha, la hoja se raja + sello
 """
 import math
 import os
@@ -4486,5 +4492,198 @@ def cortina(titulo, antes, despues, rotulos, aspa=None, ancho=1600):
             d.ellipse((ax - 70, ay - 70, ax + 70, ay + 70), outline=SANGRE + (255,), width=int(10 * v) + 1)
             if v > .5:
                 d.line((ax - 50, ay + 50, ax + 50, ay - 50), fill=SANGRE + (255,), width=10)
+        return _salida(im, dt)
+    return fn
+
+
+# ------------------------------------------------------------------ tes_dialogos_cambian (11-dic-2026): 4 MG NUEVOS (R48)
+def _chip(d, x, y, texto, f, color, a, lleno=False):
+    """Pastilla con texto (condición / variante). Devuelve su ancho."""
+    w = _ancho_track(d, texto, f, 3) + 48
+    if lleno:
+        d.rounded_rectangle((x, y, x + w, y + 58), 29, fill=tuple(color) + (int(a * .9),))
+        _texto(d, (x + w / 2, y + 30), texto, f, (12, 10, 8), "mm", a, track=3)
+    else:
+        d.rounded_rectangle((x, y, x + w, y + 58), 29, outline=tuple(color) + (int(a),), width=3)
+        _texto(d, (x + w / 2, y + 30), texto, f, color, "mm", a, track=3)
+    return w
+
+
+def dialogo(npc, retrato, linea, condicion=None, opciones=None, elegida=0, ancho=1560):
+    """La caja de diálogo con su CONDICIÓN: medallón y nombre del PNJ; la pastilla roja «SI …» cae en la marca 0; la frase se escribe
+    letra a letra desde la marca 1 (0 si no hay condición); `opciones` = el menú de respuestas del juego, que aparece en la marca 2
+    y una barra de oro se posa en `elegida` (p. ej. «Estoy casado. (Mentira)»)."""
+    D = 210
+    fl = fuente("Light Condensed", 50)
+    tmp = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
+    ln = _partir(tmp, "«" + linea + "»", fl, ancho - D - 170)
+    no = len(opciones or [])
+    h = max(D + 150, 150 + 62 * len(ln)) + (40 + 66 * no if no else 20)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 6
+        i_lin = 1 if condicion else 0
+        im, M = _humo(ancho, h)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        _pega(im, _redondo(retrato, D), M + 50, M + 60, a0)
+        d.ellipse((M + 46, M + 56, M + 54 + D, M + 64 + D), outline=ORO + (int(230 * a0),), width=4)
+        x = M + D + 100
+        _texto(d, (x, M + 70), npc.upper(), fuente("SemiBold Condensed", 46), ORO, "la", 255 * a0, track=5)
+        if condicion and dt >= mk[0]:
+            s = _pop(dt - mk[0], .35)
+            fc = fuente("Bold Condensed", max(8, int(34 * s)))
+            wc = _ancho_track(d, condicion.upper(), fuente("Bold Condensed", 34), 3) + 48
+            _chip(d, M + ancho - 40 - wc, M + 52, condicion.upper(), fc, SANGRE, 255, lleno=True)
+        if dt >= mk[i_lin]:
+            txt = "\n".join(ln)
+            n = int(len(txt) * min(1.0, (dt - mk[i_lin]) / max(.8, .028 * len(txt))))
+            vis, k = txt[:n], 0
+            for j, l in enumerate(ln):
+                parte = vis[k:k + len(l)]
+                k += len(l) + 1
+                if parte:
+                    _texto(d, (x, M + 150 + 62 * j), parte, fl, HUESO, "la")
+        if no and dt >= mk[2]:
+            y0 = M + max(D + 120, 130 + 62 * len(ln)) + 20
+            fo = fuente("Condensed", 40)
+            for q, op in enumerate(opciones):
+                aq = _eo((dt - mk[2] - .12 * q) / .3)
+                y = y0 + 66 * q
+                if q == elegida:
+                    u = _eo((dt - mk[2] - .12 * no - .3) / .45)
+                    if u > 0:
+                        d.rectangle((x - 20, y - 6, x - 20 + (ancho - D - 180) * u, y + 50), fill=ORO + (int(70 * u),))
+                        d.polygon([(x - 44, y + 8), (x - 26, y + 22), (x - 44, y + 36)], fill=ORO + (int(255 * u),))
+                _texto(d, (x, y), op, fo, HUESO if q == elegida else GRIS, "la", 255 * aq)
+        return _salida(im, dt)
+    return fn
+
+
+def selector(titulo, variantes, retrato=None, nota=None, ancho=1700):
+    """La MISMA pregunta, distinta frase según quién eres: fila de pastillas (raza, oro, voz…); en la marca de cada variante su
+    pastilla se llena de oro y la frase de abajo se cambia con un barrido. variantes = [(etiqueta, frase, i_marca)] ·
+    nota = (texto, i_marca) en rojo debajo."""
+    D = 170
+    fq = fuente("Light Condensed", 48)
+    tmp = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
+    xq = 60 + (D + 50 if retrato else 0)
+    nl = max(len(_partir(tmp, "«" + f + "»", fq, ancho - xq - 60)) for _, f, _ in variantes)
+    h = 250 + 60 * nl + (80 if nota else 20)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 12
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        fc = fuente("SemiBold Condensed", 32)
+        anchos = [_ancho_track(d, e.upper(), fc, 3) + 48 for e, _, _ in variantes]
+        sep = 16
+        x = M + (ancho - sum(anchos) - sep * (len(anchos) - 1)) / 2
+        activa = max([k for k, (_, _, i) in enumerate(variantes) if dt >= mk[i]] or [-1])
+        for k, (e, _, i) in enumerate(variantes):
+            _chip(d, x, M + 112, e.upper(), fc, ORO if k == activa else GRIS, 255 * a0, lleno=(k == activa))
+            x += anchos[k] + sep
+        if retrato:
+            _pega(im, _redondo(retrato, D), M + 50, M + 200, a0)
+        if activa >= 0:
+            e, frase, i = variantes[activa]
+            u = _eo((dt - mk[i]) / .45)
+            lns = _partir(d, "«" + frase + "»", fq, ancho - xq - 60)
+            for j, l in enumerate(lns):
+                _texto(d, (M + xq + 30 * (1 - u), M + 210 + 60 * j), l, fq, HUESO, "la", 255 * u)
+        if nota and dt >= mk[nota[1]]:
+            s = _pop(dt - mk[nota[1]], .35)
+            _texto(d, (M + ancho / 2, M + h - 50), nota[0].upper(), fuente("Bold Condensed", max(8, int(44 * s))), SANGRE, "mm", track=3)
+        return _salida(im, dt)
+    return fn
+
+
+def pasaporte(titulo, retrato, nombre, antes, despues, campos=(), sello="NO RECONOCIDO", ancho=1240):
+    """Salvoconducto de pergamino: foto, nombre y RAZA: `antes` (marca 0). Marca 1: dos marcas de colmillo y la raza se tacha en
+    rojo; encima, escrita a mano, `despues`. Marca 2: sello rojo (el PNJ ya no te reconoce)."""
+    h = 620
+    PAP, TINTA = (226, 210, 174), (58, 44, 30)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 4
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        x0, y0, x1, y1 = M + 50, M + 120, M + ancho - 50, M + h - 40
+        d.rounded_rectangle((x0, y0, x1, y1), 18, fill=PAP + (int(250 * a0),), outline=(150, 120, 80, int(255 * a0)), width=4)
+        d.rounded_rectangle((x0 + 12, y0 + 12, x1 - 12, y1 - 12), 12, outline=(170, 140, 96, int(200 * a0)), width=2)
+        RW, RH = 270, 340
+        _pega(im, _retrato(retrato, RW, RH), x0 + 40, y0 + 50, a0)
+        xt = x0 + RW + 90
+        fe, fv = fuente("SemiBold Condensed", 28), fuente("SemiBold Condensed", 50)
+        filas = [("NOMBRE", nombre)] + list(campos) + [("RAZA", antes)]
+        for j, (et, v) in enumerate(filas):
+            y = y0 + 50 + 105 * j
+            _texto(d, (xt, y), et, fe, (120, 90, 60), "la", 255 * a0, track=4)
+            _texto(d, (xt, y + 32), v.upper(), fv, TINTA, "la", 255 * a0, track=2)
+        yr = y0 + 50 + 105 * (len(filas) - 1) + 32
+        wr = _ancho_track(d, antes.upper(), fv, 2)
+        if dt >= mk[1]:
+            u = _eo((dt - mk[1]) / .5)
+            for cx in (x0 + 40 + RW * .40, x0 + 40 + RW * .62):        # colmillos sobre el cuello de la foto
+                cy = y0 + 50 + RH * .78
+                d.ellipse((cx - 9, cy - 9, cx + 9, cy + 9), fill=SANGRE + (int(255 * u),))
+                d.line((cx, cy + 8, cx, cy + 8 + 40 * u), fill=SANGRE + (int(220 * u),), width=5)
+            d.line((xt - 10, yr + 30, xt - 10 + (wr + 20) * u, yr + 30), fill=SANGRE + (255,), width=9)
+            if u > .6:
+                v = _eo((dt - mk[1] - .3) / .5)
+                f2 = fuente("Bold Condensed", 56)
+                _texto(d, (xt + wr + 40, yr - 8), despues.upper(), f2, SANGRE, "la", 255 * v, track=2)
+        if dt >= mk[2]:
+            _sello(im, x1 - 230, y1 - 90, sello, min(1.0, (dt - mk[2]) / .6), tam=54, giro=-10)
+        return _salida(im, dt)
+    return fn
+
+
+def curriculum(titulo, retrato, filas, rechazo=None, remate=None, ancho=1500):
+    """La solicitud al puente: retrato del portero a la izquierda y una hoja con los méritos que se van palomeando (fila k en su marca).
+    rechazo = (indice_fila, sello, i_marca): esa fila se tacha, la hoja se raja en diagonal y cae el sello."""
+    n = len(filas)
+    h = 150 + 92 * n + (130 if remate else 30)
+    PAP, TINTA = (230, 220, 196), (50, 40, 30)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        RW, RH = 300, min(380, h - 200)
+        _pega(im, _retrato(retrato, RW, RH), M + 40, M + 120, a0)
+        x0, y0, x1 = M + RW + 90, M + 112, M + ancho - 50
+        y1 = y0 + 40 + 92 * n
+        rota = rechazo and dt >= mk[rechazo[2]]
+        ur = _eo((dt - mk[rechazo[2]]) / .5) if rota else 0
+        d.rectangle((x0, y0, x1, y1), fill=PAP + (int(245 * a0),))
+        f = fuente("SemiBold Condensed", 40)
+        for k, (txt, i) in enumerate(filas):
+            y = y0 + 30 + 92 * k
+            ak = _eo((dt - mk[i]) / .35)
+            if ak <= 0:
+                continue
+            d.rectangle((x0 + 30, y + 6, x0 + 76, y + 52), outline=TINTA + (int(255 * ak),), width=3)
+            _texto(d, (x0 + 100, y + 8), txt, f, TINTA, "la", 255 * ak)
+            if rechazo and k == rechazo[0]:
+                if rota:
+                    wt = _ancho_track(d, txt, f, 0)
+                    d.line((x0 + 96, y + 32, x0 + 96 + (wt + 12) * ur, y + 32), fill=SANGRE + (255,), width=8)
+            else:
+                _palomita(d, x0 + 34, y + 2, 46, _eo((dt - mk[i] - .2) / .4), color=(40, 110, 50), ancho=8)
+        if rota:                                                    # la hoja se raja: grieta oscura en zigzag
+            pts, yy = [], y0
+            xm = x0 + (x1 - x0) * .62
+            while yy < y1:
+                pts.append((xm + (18 if len(pts) % 2 else -18), yy))
+                yy += 34
+            pts = pts[:max(2, int(len(pts) * ur))]
+            d.line(pts, fill=(10, 8, 8, 255), width=7)
+            _sello(im, x0 + (x1 - x0) * .56, y0 + (y1 - y0) * .55, rechazo[1].upper(), min(1.0, (dt - mk[rechazo[2]] - .25) / .6),
+                   tam=58, giro=-9)
+        _remate(d, M, ancho, h, remate, dt, mk)
         return _salida(im, dt)
     return fn

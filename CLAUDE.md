@@ -108,7 +108,7 @@ python fab.py estado [v] | continuar [texto] | canales [--actualizar] | ideas [<
 python fab.py <v> voz | seleccionar | tiempo | comprobar | musica | sfx | mezcla | video | final | verificar | todo | chequeo | mapa
 python fab.py <v> montaje | escena <id> t1 t2 | video --hasta <s> | --rehacer 270-280 | fx [--seco|hoja] | limpiar
 python fab.py biblioteca sugerir <v> | usar <id> <v> <tramo> | sfx buscar <texto>
-python fab.py yt canales | metricas <alias> 90 | videos <canal> | subir <v> <canal> private | aplicar | publicar | comentarios <canal>
+python fab.py yt canales | metricas <alias> 90 | ingresos [dias] | videos <canal> | subir <v> <canal> private | aplicar | publicar | comentarios <canal>
 python fab.py tele … · envivo · amaya · compartir · panel --abrir | --remoto | --lienzo   (detalle: RGC §R42, docs/panel.md, docs/tele.md)
 python fab.py carrusel tele | cerrar | estado | config …   el carrusel de la tele (avance, fila, videos, Profeta narrando; avisos se guardan mientras se ve; docs/tele.md § Carrusel)
 python fab.py cel [conectar|espacio|apps|desinstalar <pkg> --si|cache --si|instalar <apk>|captura]   el POCO X7 por adb wifi (nucleo/cel.py; app «Fábrica» = carrusel en el cel)

@@ -14,6 +14,8 @@ Uso (desde C:\\FabricaAnimaciones):
   python fab.py yt canales                        canales conectados y su estado
   python fab.py yt videos <canal>                 últimos videos del canal (incluye privados/borradores)
   python fab.py yt metricas <canal> [dias]        radiografía del canal (Analytics) -> canales/metricas/*.json
+  python fab.py yt ingresos [dias]                dinero de TODOS los canales monetizados (28 d, por mes, top videos)
+                                                  -> canales/metricas/ingresos_<fecha>.json (permiso monetario, 12-dic)
   python fab.py yt comentarios <canal> [dias]     comentarios recientes y sin contestar -> canales/comentarios/<alias>.json
   python fab.py yt comentario <video> <canal> <id>  tarjeta del comentario REAL como pegatina (videos/<v>/pegatinas/com_<id>.png)
   python fab.py yt canal <canal>                  aplica canales/<canal>.json: descripción, palabras clave, idioma,
@@ -43,7 +45,10 @@ TOKENS = os.path.join(CANALES, "tokens")
 EXTERNOS = ["C:/googleimagenes", os.path.expanduser("~/OneDrive/Documents/RemoGravity")]
 SCOPES = ["https://www.googleapis.com/auth/youtube", "https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/yt-analytics.readonly",
-          "https://www.googleapis.com/auth/youtube.force-ssl"]      # force-ssl: necesario para subir subtítulos
+          "https://www.googleapis.com/auth/youtube.force-ssl",      # force-ssl: necesario para subir subtítulos
+          "https://www.googleapis.com/auth/yt-analytics-monetary.readonly",   # ingresos en MXN (12-dic-2026)
+          "https://www.googleapis.com/auth/youtube.channel-memberships.creator"]   # lista de miembros del canal
+PERMISO_INGRESOS = "yt-analytics-monetary.readonly"
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 
@@ -607,6 +612,8 @@ def metricas(cid, alias=None, dias=28):
                              sort="-views", maxResults=10)
     out["edad_genero"] = _reporte(cid, desde, hasta, metrics="viewerPercentage", dimensions="ageGroup,gender")
     out["suscritos"] = _reporte(cid, desde, hasta, metrics="views,averageViewPercentage", dimensions="subscribedStatus")
+    if tiene_permiso_ingresos(cid):
+        out["ingresos"] = ingresos_canal(cid, dias)
     # por video: datos públicos (Data API) + analytics y curva de retención de cada uno
     pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     items = api(cid, "GET", "/playlistItems", params=dict(part="contentDetails", playlistId=pl, maxResults=15)).get("items", [])
@@ -637,6 +644,8 @@ def metricas(cid, alias=None, dias=28):
         filas = out[nombre]
         print(f"-- {nombre}: " + ("sin datos (canal pequeño o sin vistas en la ventana)" if not filas else
                                   "; ".join(" ".join(str(x) for x in f.values()) for f in filas[:10])))
+    if out.get("ingresos"):
+        _imprimir_ingresos(out["canal"], out["ingresos"])
     for v in out["videos"]:
         a = v.get("analytics", {})
         print(f"-- {v['estado']:8s} {v['titulo'][:55]:55s} vistas={v['stats'].get('viewCount', '-')} "
@@ -646,6 +655,100 @@ def metricas(cid, alias=None, dias=28):
             print("     retención (fracción del video: audiencia relativa):", v["retencion"])
     print("guardado:", os.path.relpath(ruta, RAIZ))
     return out
+
+
+def tiene_permiso_ingresos(cid):
+    """¿El token del canal trae el permiso monetario? (solo dice sí/no; no muestra el token)."""
+    try:
+        return PERMISO_INGRESOS in (json.load(open(ruta_token(cid), encoding="utf-8")).get("scope") or "")
+    except (OSError, ValueError, SystemExit):
+        return False
+
+
+def ingresos_canal(cid, dias=28):
+    """Ingresos estimados en MXN (Analytics monetario): totales de la ventana, por mes (12 meses) y top videos.
+    Los datos llegan con 2-3 días de retraso, igual que en Studio."""
+    import datetime as dt
+    hoy = dt.date.today()
+    desde = (hoy - dt.timedelta(days=dias)).isoformat()
+    met = "estimatedRevenue,estimatedAdRevenue,grossRevenue,cpm,playbackBasedCpm,monetizedPlaybacks,adImpressions,views"
+    out = dict(moneda="MXN", ventana_dias=dias)
+    out["ventana"] = _reporte(cid, desde, hoy.isoformat(), metrics=met, currency="MXN")
+    fin = (hoy.replace(day=1) - dt.timedelta(days=1)).replace(day=1)   # «month» pide día 1 en inicio Y fin (= hasta el mes pasado)
+    ini = (fin - dt.timedelta(days=335)).replace(day=1)
+    out["por_mes"] = _reporte(cid, ini.isoformat(), fin.isoformat(), metrics="estimatedRevenue,views",
+                              dimensions="month", sort="month", currency="MXN")
+    out["mes_en_curso"] = _reporte(cid, hoy.replace(day=1).isoformat(), hoy.isoformat(),
+                                   metrics="estimatedRevenue,views", currency="MXN")
+    out["top_videos"] = _reporte(cid, desde, hoy.isoformat(), metrics="estimatedRevenue,views",
+                                 dimensions="video", sort="-estimatedRevenue", maxResults=10, currency="MXN")
+    v = (out["ventana"] or [{}])[0]
+    if v.get("estimatedRevenue") is not None and v.get("views"):
+        out["mxn_por_mil_vistas"] = round(v["estimatedRevenue"] / v["views"] * 1000, 2)
+    return out
+
+
+def _imprimir_ingresos(nombre, ing):
+    v = (ing.get("ventana") or [{}])[0]
+    if "error" in v:
+        print(f"-- ingresos {nombre}: {v['error']}")
+        return
+    print(f"-- ingresos {ing['ventana_dias']} d: {v.get('estimatedRevenue', 0):,.2f} MXN  "
+          f"(anuncios {v.get('estimatedAdRevenue', 0):,.2f} · {ing.get('mxn_por_mil_vistas', '-')} MXN por mil vistas · "
+          f"RPM reproducciones monetizadas {v.get('playbackBasedCpm', '-')})")
+    meses = [m for m in ing.get("por_mes", []) if "error" not in m and m.get("estimatedRevenue")]
+    if meses:
+        cur = (ing.get("mes_en_curso") or [{}])[0].get("estimatedRevenue")
+        print("   por mes: " + " · ".join(f"{m['month']} {m['estimatedRevenue']:,.0f}" for m in meses)
+              + (f" · en curso {cur:,.0f}" if cur else ""))
+
+
+def ingresos(dias=28):
+    """Dinero de todos los canales con token y permiso monetario: tabla, total y ritmo mensual.
+    Guarda canales/metricas/ingresos_<fecha>.json para comparar con el tiempo."""
+    import datetime as dt
+    filas, sin_permiso = [], []
+    for ruta in sorted(glob.glob(os.path.join(CANALES, "*.json"))):
+        try:
+            c = json.load(open(ruta, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if not isinstance(c, dict) or not str(c.get("canal_id", "")).startswith("UC"):
+            continue
+        cid, alias = c["canal_id"], os.path.basename(ruta)[:-5]
+        if not tiene_permiso_ingresos(cid):
+            if c.get("monetizado"):
+                sin_permiso.append(alias)
+            continue
+        ing = ingresos_canal(cid, dias)
+        v = (ing.get("ventana") or [{}])[0]
+        if "error" in v:
+            print(f"{alias}: {v['error']}")
+            continue
+        filas.append(dict(alias=alias, nombre=c.get("nombre", alias), **ing))
+    total = sum((f["ventana"] or [{}])[0].get("estimatedRevenue", 0) or 0 for f in filas)
+    print(f"== Ingresos estimados, últimos {dias} días (MXN, brutos, sin patrocinios)")
+    for f in sorted(filas, key=lambda f: -((f["ventana"] or [{}])[0].get("estimatedRevenue", 0) or 0)):
+        v = (f["ventana"] or [{}])[0]
+        if not v.get("estimatedRevenue"):
+            continue
+        print(f"  {f['nombre'][:24]:24s} {v['estimatedRevenue']:>10,.2f}   vistas {v.get('views', 0):>9,}   "
+              f"{f.get('mxn_por_mil_vistas', '-'):>6} MXN/mil")
+        meses = [m for m in f.get("por_mes", []) if "error" not in m and m.get("estimatedRevenue")][-3:]
+        cur = (f.get("mes_en_curso") or [{}])[0].get("estimatedRevenue")
+        if meses or cur:
+            print("      " + " · ".join([f"{m['month']} {m['estimatedRevenue']:,.0f}" for m in meses]
+                                         + ([f"mes en curso {cur:,.0f}"] if cur else [])))
+    print(f"  {'TOTAL':24s} {total:>10,.2f}   ≈ {total / dias * 30:,.0f} MXN al mes a este ritmo "
+          "(Analytics llega con 2-3 días de retraso frente a Studio)")
+    if sin_permiso:
+        print("Sin permiso de ingresos (reconectar con 'python fab.py yt conectar'):", ", ".join(sin_permiso))
+    os.makedirs(os.path.join(CANALES, "metricas"), exist_ok=True)
+    ruta = os.path.join(CANALES, "metricas", f"ingresos_{dt.date.today().isoformat()}.json")
+    json.dump(dict(fecha=dt.date.today().isoformat(), dias=dias, total_mxn=round(total, 2), canales=filas),
+              open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("guardado:", os.path.relpath(ruta, RAIZ))
+    return filas
 
 
 def _separacion_h(cid):
@@ -850,6 +953,8 @@ def main():
         aplicar(os.path.join(RAIZ, "videos", a[1]), resolver_canal(a[2]), a[3])
     elif cmd == "metricas":
         metricas(resolver_canal(a[1]), a[1] if not a[1].startswith("UC") else None, int(a[2]) if len(a) > 2 else 28)
+    elif cmd == "ingresos":            # 12-dic-2026: dinero de todos los canales monetizados (permiso monetario)
+        ingresos(int(a[1]) if len(a) > 1 else 28)
     elif cmd == "publicar":
         pub = a[a.index("--programar") + 1] if "--programar" in a else None
         priv = next((x for x in a[3:] if x in ("private", "unlisted", "public")), "public")

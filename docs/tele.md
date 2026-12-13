@@ -196,6 +196,10 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   Título: si `guion.py` trae aún «Título del video», el panel y el carrusel usan el encabezado del `ESTADO.md`; y
   `fab.py nuevo <v> --titulo "…"` lo escribe al crear (sin él, avisa). Ojo: ver el MASTER en la tele lo deja abierto y
   `final` se niega a reemplazarlo (mensaje «El MASTER está abierto…»): salir del visor antes de rehacerlo.
+- **Proyectos sin canal (13-dic, el usuario: «agrega el proyecto al carrusel»):** `nucleo/datos/carrusel/proyectos.json` =
+  `[{video, titulo, canal, progreso 0-1, etapa, vistazos: [globs dentro de la carpeta]}]` → un giro «video» más (después de
+  los de obra) y primero en *Explorar un video*; `panel_v2._car` acepta esas carpetas aunque no tengan `guion.py`, para que
+  `/v2/mini|archivo` sirvan sus cuadros. Primero: `_ref_forsaken` (estudio del Kit Atlas). Quitarlo = sacarlo de la lista.
 - **App del CELULAR (10-dic):** «Fábrica» (`com.puente.carrusel.cel`, `D:\PuenteTV\carrusel_cel`, APK
   `D:\PuenteTV\CarruselCel.apk`, por Rayo o `fab.py cel instalar`): **desde la v2 (10-dic, tarde) es NATIVA (Compose)**, porque la página dentro de una WebView se sentía lenta y con controles de tele: lee la misma API (`/api/v2/carrusel`, `?ver=videos|atlas|explorar`, `/voz`, `/config`, `/costo`); 4 pestañas (En vivo = carrusel que sigue al dedo con pestañas, ⏯ avance solo y 🔊 Profeta bajo pedido · Videos = buscador → carpetas → visor con zoom/video/voces y descarga · Atlas seguido · Ajustes compartidos con la tele); en horizontal riel lateral; si truena guarda el error y ofrece la versión web de antes (`WebActivity`, copia en `_web_v1/`). La v1 era la misma página con `?movil=1` = tacto (deslizar ◀ ▶
   giro, ▼ «Ir a…», ▲ ajustes, tocar = barra ☰ ⏯ 🔇 ⚙ ↩; explorador con toque y arrastre; visor: tocar pausa, deslizar

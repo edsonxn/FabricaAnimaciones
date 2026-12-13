@@ -826,6 +826,11 @@ Los primeros 25 s de «How the Forsaken Built a Kingdom» (Azeroth Mapped Out) r
   `paredK` (las paredes empinadas = roca café aunque el resto siga siendo mapa). `mirada.chispa` (false o colores) quita el
   destello blanco del rayo; el humo verde de la base es una `niebla` local. Cámara del rayo: a la altura de la meseta
   mirando ARRIBA (`incl −2…−5`, `y` ≈ meseta + 3,5, `dist` 21-26, fov 35): necrópolis entera arriba, lago en franja abajo.
+- **Rayo con partículas (13-dic, 4.ª ronda):** `mirada` acepta `nucleo` (hilo caliente del centro), `particulas`
+  ({n, radio, vel, tam}: chispas que bajan girando pegadas al rayo; radio ≈ 2,6 × ancho para que salgan del halo, tam 1,5:
+  más grandes se vuelven nube con el desenfoque) y `anillos` (ondas que bajan). `luz` acepta `u, v, dy` (pegada al mapa):
+  bajo la necrópolis (dist 6) le enciende la panza verde; sobre la ciudad dist ≤ 4,5 (con 9 tiñó de verde los cerros y el
+  lago). Ceniza = `nieve` gris de tam ≥ .24 (a .13 no se ve con el desenfoque).
 - Lo que NO pudimos igualar: el continente en 3D sigue siendo un mosaico de mapas M de zona clásicos (la ref. usa el de
   Retail, en inglés). La necrópolis es `g_necropolis` (en Forever no existe el WMO de Naxxramas).
 

@@ -538,7 +538,15 @@ def _car(nombre):
     if not nombre or nombre in (".", "..") or any(c in nombre for c in "/\\:"):
         return None
     enlace = os.path.join(P.VIDEOS, nombre)
-    return os.path.realpath(enlace) if os.path.isfile(os.path.join(enlace, "guion.py")) else None
+    if os.path.isfile(os.path.join(enlace, "guion.py")):
+        return os.path.realpath(enlace)
+    try:                     # 13-dic: los estudios sin guion que el carrusel muestra (nucleo/datos/carrusel/proyectos.json)
+        extra = json.load(open(os.path.join(AQUI, "datos", "carrusel", "proyectos.json"), encoding="utf-8"))
+        if any(p.get("video") == nombre for p in extra) and os.path.isdir(enlace):
+            return os.path.realpath(enlace)
+    except (OSError, ValueError):
+        pass
+    return None
 
 
 def _real(nombre, rel):

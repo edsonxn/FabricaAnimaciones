@@ -136,8 +136,17 @@ c.append(dict(tipo="niebla", poligono=caja(.30, .14, .60, .30), n=14, tam=9, alt
 # --- P6: el rayo verde de la necrópolis a la ciudad; motas verdes que caen; P8 el estallido
 c.append(dict(tipo="mirada", de=[NAXX_UV[0], NAXX_UV[1] + .002], a=[CIU[0], CIU[1]], dyDe=3.5, dyA=.8, t0=tRayo,
               dur=.35, t1=tVuelta - .2, color="#8dff6a", ancho=.34, chispa=["rgba(170,255,140,1)", "rgba(90,255,60,0)"], chispaTam=.9,
+              nucleo="#f0ffe0", particulas=dict(n=220, radio=2.6, vel=.8, tam=1.5), anillos=3, semilla=19,
               estrella="«a beam of sickly light» → el rayo verde baja de la necrópolis a la ciudad"))
-c.append(dict(tipo="nieve", poligono=disco(*CIU, 3.5), n=220, tam=.3, alto=6, vel=1.2, deriva=.3, color="#9dff7a",
+# 4.ª ronda (enriquecer): la panza de la necrópolis brilla verde y tiñe la ciudad; ceniza que flota sobre Tirisfal
+c.append(dict(tipo="luz", u=NAXX_UV[0], v=NAXX_UV[1], dy=[[tSube, 4.4], [tLleno, 2.9], [tVuelta, 2.9]], color="#6dff3a", dist=6, decae=1.6,
+              intensidad=[[tSube + .3, 0], [tLleno, 25], [tRayo, 30], [tRayo + .3, 55], [tVuelta, 55], [tVuelta + .3, 0]],
+              halo="rgba(190,255,150,.95)", halo2="rgba(70,255,40,0)", haloTam=4.6, haloMax=120))
+c.append(dict(tipo="luz", u=CIU[0], v=CIU[1], dy=1.6, color="#8dff6a", dist=4.5, decae=1.8,
+              intensidad=[[tRayo, 0], [tRayo + .3, 16], [tEst, 16], [tEst + .2, 60], [tEst + 1.0, 20], [tVuelta, 20], [tVuelta + .3, 0]]))
+c.append(dict(tipo="nieve", poligono=caja(.33, .17, .56, .30), n=650, tam=.24, alto=8, vel=.22, deriva=.35, color="#d6dcc4",
+              t0=tSube + .4, t1=tVuelta, semilla=44))
+c.append(dict(tipo="nieve", poligono=disco(*CIU, 3.5), n=220, tam=.42, alto=6, vel=1.2, deriva=.3, color="#9dff7a",
               t0=tRayo + .2, t1=tVuelta, semilla=21))
 c.append(dict(tipo="niebla", poligono=caja(CIU[0] - .045, CIU[1] - .03, CIU[0] + .045, CIU[1] + .03), n=10, tam=3.2, alto=2.6,
               color="#9fe08a", deriva=[.0015, .0004], op=[[tRayo + .5, 0], [tTarj, .35], [tEst, .35], [tEst + .5, .8],

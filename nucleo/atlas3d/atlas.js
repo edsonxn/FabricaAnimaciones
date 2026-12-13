@@ -790,13 +790,50 @@ function capaMirada(c) {
     blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
   chispa.renderOrder = 9; scene.add(chispa);
   const t0 = c.t0 || 0, dur = c.dur || .8, an = c.ancho || .12;
+  // 13-dic (_ref_forsaken, 4.ª ronda): `nucleo` (color del hilo caliente del centro), `particulas` (n chispas que bajan
+  // girando pegadas al rayo; número o {n, color, radio, vel, tam}) y `anillos` (n ondas que bajan por el rayo).
+  let nuc = null;
+  if (c.nucleo) { nuc = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: c.nucleo, transparent: true, depthWrite: false,
+    blending: THREE.AdditiveBlending })); nuc.renderOrder = 9; scene.add(nuc); }
+  const PC = typeof c.particulas === 'number' ? { n: c.particulas } : (c.particulas || null), parts = [], rr = rnd(c.semilla || 77);
+  if (PC) {
+    const mp = texturaRadial(PC.color || 'rgba(215,255,190,1)', 'rgba(110,255,70,0)');
+    for (let i = 0; i < (PC.n || 90); i++) {
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: mp, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
+      sp.renderOrder = 10; scene.add(sp);
+      parts.push({ sp, s0: rr(), a: rr() * 6.28, r: (.35 + rr() * 1.1) * (PC.radio || 1), v: (.18 + rr() * .3) * (PC.vel || 1),
+        w: (rr() < .5 ? -1 : 1) * (1.5 + rr() * 2.5), f: rr() * 6.28, z: (.5 + rr() * .9) * (PC.tam || 1), sube: rr() < .3 });
+    }
+  }
+  const ans = [];
+  for (let i = 0; i < (c.anillos || 0); i++) {
+    const q = new THREE.Mesh(new THREE.RingGeometry(.7, 1, 48), new THREE.MeshBasicMaterial({ color: c.color || '#fff2c8', transparent: true,
+      depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide })); q.renderOrder = 8; scene.add(q); ans.push(q);
+  }
+  const _d = new THREE.Vector3(), _u = new THREE.Vector3(), _w = new THREE.Vector3(), _p = new THREE.Vector3();
   actualizables.push(t => {
     const op = claves(c.op, t, 1) * (c.t1 !== undefined ? 1 - suave((t - c.t1) / .4) : 1), k = suave((t - t0) / dur);
     const vis = k > .001 && op > .01;
-    m.visible = hal.visible = vis; chispa.visible = vis && c.chispa !== false; if (!vis) return;
+    m.visible = hal.visible = vis; chispa.visible = vis && c.chispa !== false;
+    if (!vis) { if (nuc) nuc.visible = false; parts.forEach(x => { x.sp.visible = false; }); ans.forEach(q => { q.visible = false; }); return; }
     const A = P(c.de[0], c.de[1], c.dyDe ?? 6), B = A.clone().lerp(P(c.a[0], c.a[1], c.dyA ?? .6), k), L = A.distanceTo(B) || .01;
     for (const [q, w, o] of [[m, an, .9], [hal, an * 3.5, .25]]) { q.position.copy(A); q.lookAt(B); q.scale.set(w, w, L); q.material.opacity = op * o; }
     chispa.position.copy(B); chispa.scale.setScalar((c.chispaTam || 1.6) * (1 + .19 * Math.sin(t * 9)) * (k > .98 ? 1.4 : 1)); chispa.material.opacity = op;
+    if (nuc) { nuc.visible = true; nuc.position.copy(A); nuc.lookAt(B); nuc.scale.set(an * .3, an * .3, L); nuc.material.opacity = op * (.85 + .15 * Math.sin(t * 13)); }
+    if (!parts.length && !ans.length) return;
+    _d.subVectors(B, A).normalize(); _u.set(1, 0, 0).cross(_d); if (_u.lengthSq() < .01) _u.set(0, 0, 1).cross(_d); _u.normalize(); _w.crossVectors(_d, _u);
+    const b0 = t - t0;
+    for (const x of parts) {
+      let s1 = (x.s0 + b0 * x.v) % 1; if (x.sube) s1 = 1 - s1;
+      const vis1 = s1 < k; x.sp.visible = vis1; if (!vis1) continue;
+      const a = x.a + b0 * x.w, r = an * x.r * (1 + .7 * s1 * s1);                 // se abren al llegar abajo
+      _p.copy(A).lerp(B, s1).addScaledVector(_u, Math.cos(a) * r).addScaledVector(_w, Math.sin(a) * r);
+      x.sp.position.copy(_p); const tw = .55 + .45 * Math.sin(t * 7 + x.f);
+      x.sp.scale.setScalar(an * .42 * x.z * (.6 + .4 * tw)); x.sp.material.opacity = op * tw * Math.min(1, s1 * 8, (1 - s1) * 6 + .2);
+    }
+    ans.forEach((q, i) => { const s1 = ((b0 * .55 + i / ans.length) % 1); q.visible = s1 < k;
+      q.position.copy(A).lerp(B, s1); q.lookAt(_p.copy(q.position).add(_d)); q.scale.setScalar(an * (1.6 + 1.4 * s1));
+      q.material.opacity = op * .45 * Math.sin(Math.PI * s1); });
   });
 }
 // VENTISCA (2-dic-2026, videos/_atlas_tamriel: «tras una ventisca que solo se abre con la Voz»): remolino de copos que gira
@@ -1634,8 +1671,12 @@ function capaLuz(c) {                    // luz puntual de color con intensidad 
       depthWrite: false, transparent: true }));
     halo.position.copy(l.position); scene.add(halo);
   }
+  // 13-dic: `u, v, dy` (claves) = la luz va pegada al mapa en vez de `xyz` (p. ej. bajo la necrópolis que flota); `halo2` = color del borde
+  if (halo && c.halo2) halo.material.map = texturaRadial(c.halo, c.halo2);
   actualizables.push(t => {
     const k = claves(c.intensidad, t, 40);
+    if (c.u != null) { l.position.copy(P(c.u, c.v, claves(c.dy, t, 2))); if (halo) halo.position.copy(l.position); }
+    l.visible = k > .01; if (halo) halo.visible = l.visible;
     l.intensity = k * (1 + .06 * Math.sin(t * 5));
     if (halo) { halo.scale.setScalar((c.haloTam || 18) * (1 + .05 * Math.sin(t * 3))); halo.material.opacity = clamp(k / (c.haloMax || 80)); }
   });

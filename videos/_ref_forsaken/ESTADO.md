@@ -28,3 +28,6 @@ Hallazgos en `docs/estilo_atlas3d.md` §8.15.
   debajo → `sinSotano`/`nivel`/`estiraY` en el motor; meseta de la planta con frente en acantilado de roca (`paredK`); rayo
   sin destello blanco + humo verde; cámara a ras mirando arriba; título en FRIZQT; papel en vez de franja negra; necrópolis
   mini sobre el medallón. ✔ Render completo + `lado_a_lado.mp4` 16:12.
+- 13-dic (4.ª ronda, «partículas en el rayo verde + enriquecer»): rayo con núcleo, 220 chispas que bajan girando y 3 anillos;
+  luz verde bajo la necrópolis (panza encendida) y sobre la ciudad (golpe en el estallido); ceniza flotando; motas verdes
+  más grandes. Proyecto agregado al carrusel (`nucleo/datos/carrusel/proyectos.json`). ✔ `lado_a_lado.mp4` 17:44, por Rayo.

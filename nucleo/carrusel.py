@@ -56,6 +56,7 @@ CRED_POR_CHAR = 0.20       # cuentas Starter (turbo)
 
 GIROS = ("hoy", "sesiones", "fila", "lineas", "videos", "hechos", "calendario", "claude", "avisos")
 HISTORIAL = os.path.join(AQUI, "datos", "maquina", "historial.jsonl")   # lo escribe maquina.py: un renglón por trabajo terminado
+PROYECTOS = os.path.join(DATOS, "proyectos.json")                     # 13-dic: estudios sin canal (p. ej. _ref_forsaken)
 AVANCE = os.path.join(DATOS, "avance.jsonl")                            # % de cada video cada 10 min (para medir su ritmo)
 DEFECTO = {
     "giro_seg": 15,             # cuánto dura cada giro
@@ -591,6 +592,29 @@ def _con_voz(g, texto, origen):
     return g
 
 
+def proyectos():
+    """Proyectos que no son de ningún canal pero salen en el carrusel como un video en obra (13-dic-2026, el usuario:
+       «agrega el proyecto al carrusel» = el estudio _ref_forsaken del Kit Atlas). `proyectos.json` = [{video, titulo,
+       canal, progreso (0-1), etapa, vistazos: [globs relativos a la carpeta del video]}]."""
+    out = []
+    for p in _leer(PROYECTOS, []) or []:
+        v = p.get("video") or ""
+        car = os.path.join(VIDEOS, v)
+        if not re.fullmatch(r"[\w-]+", v) or not os.path.isdir(car):
+            continue
+        fs = []
+        for g in p.get("vistazos") or []:
+            fs += [f for f in glob.glob(os.path.join(car, g)) if _tipo(f) in ("i", "v")]
+        fs = sorted(set(fs), key=lambda f: -os.path.getmtime(f))[:10]
+        from urllib.parse import quote
+        vis = [f"/v2/mini/{quote(v)}/{quote(os.path.relpath(f, car).replace(os.sep, '/'))}?w=480" for f in fs]
+        out.append(dict(video=v, titulo=p.get("titulo") or v, canal_nombre=p.get("canal") or "Estudio", logo=p.get("logo"),
+                        color=p.get("color", 0), progreso=float(p.get("progreso") or 0), etapa_n=p.get("etapa") or "",
+                        sale=None, atrasado=False, vistazos=vis, materiales=[], extra=True,
+                        mini=os.path.relpath(fs[0], car).replace(os.sep, "/") if fs else None))
+    return out
+
+
 def datos(V2):
     """Todos los giros (cada uno con su texto para el Profeta) + config + costo estimado."""
     c = config()
@@ -635,6 +659,11 @@ def datos(V2):
                                        logo=o.get("logo"), color=o.get("color"), progreso=o.get("progreso"), etapa=o.get("etapa_n"),
                                        sale=ts, sale_txt=_fecha_txt(ts) if ts else None, atrasado=o.get("atrasado"),
                                        vistazos=(o.get("vistazos") or [])[:8], materiales=o.get("materiales") or []),
+                                  _texto_video(o), "carrusel_giro"))
+        for o in proyectos():
+            giros.append(_con_voz(dict(id="video:" + o["video"], tipo="video", titulo=_limpio(o["titulo"]), canal=o["canal_nombre"],
+                                       logo=o.get("logo"), color=o.get("color"), progreso=o["progreso"], etapa=o["etapa_n"],
+                                       sale=None, sale_txt=None, atrasado=False, vistazos=o["vistazos"][:8], materiales=[]),
                                   _texto_video(o), "carrusel_giro"))
     if on.get("hechos"):
         giros.append(_con_voz(dict(id="hechos", tipo="hechos", titulo="Lo que salió hoy", masters=masters[:6], subidos=subidos[:6]),
@@ -900,6 +929,11 @@ def _lista_videos(V2):
         vistos.add(o["video"])
         out.append(dict(video=o["video"], titulo=_limpio(o.get("titulo")), canal=o.get("canal_nombre"), logo=o.get("logo"),
                         progreso=o.get("progreso"), obra=True, mini=_portada(o["video"])))
+    for o in proyectos():
+        if o["video"] not in vistos:
+            vistos.add(o["video"])
+            out.append(dict(video=o["video"], titulo=_limpio(o["titulo"]), canal=o["canal_nombre"], logo=o.get("logo"),
+                            progreso=o["progreso"], obra=True, mini=o.get("mini")))
     otros = []
     for n in os.listdir(VIDEOS):
         car = os.path.join(VIDEOS, n)

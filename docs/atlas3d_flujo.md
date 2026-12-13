@@ -97,6 +97,13 @@ Cada archivo bajado deja una línea en `mapas/_fuentes.txt` (archivo, URL, tama�
 - `wow.zamimg.com/images/wow/classicplus/maps/<idioma>/original/<id>.jpg`, con los ids de continente de `docs/estilo_secuencia_yt.md`: **-3** Reinos del Este (eses, 1024x683), **-6** Kalimdor (no existe en eses: enus, 1022x668), **-1** el mundo. Los ids positivos 3 y 4 son ZONAS, no continentes.
 - En `wow_bandas_9dic`: `atlas/papel/kalimdor_original.jpg` (Forever enus) y `reinos_este_original.jpg` (eses) → `reescalar.py` → `kalimdor_4k.jpg` y `reinos_este_4k.jpg`. Con eso trabaja `papel.py` (§3).
 
+- **El mapa de los 2 continentes (el de la mesa de «Azeroth Mapped Out»), 13-dic:** `videos/_kit_atlas3d/mapas/mundo/`.
+  Base = el mundo de Classic `classic/maps/eses/original/-1.jpg` (`mundo_original.jpg`; en inglés: `interface/worldmap/world/world1-12.blp`
+  por wago.tools) → `reescalar.py` → `mundo_4k_base.jpg`. `armar_mundo.py` borra sus rótulos, registra la silueta de cada
+  continente (Otsu sobre la saturación + ECC afín, IoU ≈ .86) y pega encima `kalimdor_4k.jpg` y `reinos_este_4k.jpg` con
+  sus rótulos enteros → **`azeroth_mundo_4k.jpg`** (+ `.json` con las afines y `_armar_hoja.jpg`). Es el MISMO montaje que
+  usa la referencia; úsalo de papel en cualquier toma del mundo entero.
+
 ### 2.3 Recortes de teselas del mapa mundial (el lienzo común)
 Todas las coordenadas de un video viven en UN lienzo: el del mapa mundial de Wowhead Forever. Así un mismo punto sirve para el papel, la losa, el relieve y las rutas.
 - **Configuración y manifiesto:** `https://nether.wowhead.com/forever/data/world-map` (`classicplus.config` + `classicplus.manifest`).

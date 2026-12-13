@@ -90,6 +90,10 @@ def cuadro(t):
     else:
         k = (t - B0) / (A1 - B0)
         f = cv2.addWeighted(VA.cuadro(int(round(t * FPS))), 1 - k, VB.cuadro(int(round((t - B0) * FPS))), k, 0)
+    # P2: el zoom de la mesa al continente va con un desenfoque de PANTALLA COMPLETA (no de profundidad), como la ref.
+    sg = float(np.interp(t, [1.25, 1.6, 2.0, 2.6, 2.85, 3.05], [0, 5, 9, 12, 6, 0]))
+    if sg > .3:
+        f = cv2.GaussianBlur(f, (0, 0), sg * f.shape[1] / 1920)
     img = rgba(f)
     capa2d(img, t)
     return cv2.cvtColor(np.asarray(img.convert("RGB")), cv2.COLOR_RGB2BGR)

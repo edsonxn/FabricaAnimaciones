@@ -20,3 +20,7 @@ Hallazgos en `docs/estilo_atlas3d.md` §8.15.
 
 ## Sesiones
 - 13-dic: desglose, material, tomas A/B, retratos, montaje 2D, lado a lado.
+- 13-dic (2.ª ronda, pedido del usuario: terreno de la fortaleza, desenfoque, «el mapa de los 2 continentes», subida al 3D
+  igualita): mapa del mundo = montaje de Classic + mapas M (`_kit_atlas3d/mapas/mundo/azeroth_mundo_4k.jpg`), mesa con tono
+  sepia y desenfoque de pantalla en el zoom, Tirisfal en meseta con acantilado al lago y ciudad al filo, arbolitos densos,
+  cámara a ras con la necrópolis entera. ◐ Render completo A+B + `montaje2d.py` en turno (log `atlas/render/_3d.log`).

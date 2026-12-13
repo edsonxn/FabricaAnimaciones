@@ -78,10 +78,13 @@ NJ = json.load(open(os.path.join(AQUI, "mapas", "norte_8k.json"), encoding="utf-
 POL_TIR = NJ["poligonos"]["tirisfal"]
 CAJA = [0.16, 0.10, 0.70, 0.62]                     # la del `preparar.py diorama` (lord_*)
 UC = [.44, .378]                                    # ruinas de Lordaeron dibujadas en el mapa (= meseta del _alt)
-NAXX_UV = [.445, .366]                              # la necrópolis flota al N de la ciudad, como en P5
+CIU = [.422, .426]                                  # la ciudad 3D va donde estaba el letrero (al filo del acantilado, P5)
+NAXX_UV = [.423, .414]                              # la necrópolis flota encima y un poco detrás de la ciudad, como en P5
+NORTE_SIN = f"{R}/atlas/mapas/norte_8k_sin.jpg"     # el mapa sin el letrero ni el punto rojo (diorama/hacer_alt2.py)
 CIUDAD = f"{R}/atlas/modelos/lordaeron_ligera.glb"
 NECRO = f"{R}/atlas/modelos/g_necropolis.glb"
-PINOS = modelos("tirisfalglade", "arbol", incluir="canopytree|gladetree01")
+COPAS = modelos("tirisfalglade", "arbol", incluir="canopytree")
+PINOS = modelos("tirisfalglade", "arbol", incluir="gladetree01")
 ARBUSTOS = modelos("tirisfalglade", "arbusto", incluir="bush")
 
 # ------------------------------------------------------------------------------------------------ tiempos (ref.)
@@ -96,42 +99,47 @@ c = [dict(tipo="mapa", textura=NORTE, segs=64, relieve=0, falda="#0d0b08", gris=
 
 # --- P4-P9: el MISMO mapa sube en diorama (en el suelo se sigue leyendo «Isla de Fenris»)
 REL = [[tSube, 0], [tSube + .3, .3], [tSube + .7, .75], [tLleno, 1], [tVuelta, 1], [tMapa, 0]]
-c.append(dict(tipo="diorama", caja=CAJA, textura=NORTE, altura=f"{R}/atlas/diorama/lord_alt.png",
-              pintura=f"{R}/atlas/diorama/lord_pin.png", alto=4, zocalo=.25, estratos=1.6,
-              relieve=REL, pinturaK=[[tSube, 0], [tLleno, .35], [tVuelta, .35], [tMapa - .1, 0]],
-              op=[[tSube - .05, 0], [tSube, 1], [tMapa + .05, 1], [tMapa + .1, 0]]))
+# relieve 2 (hacer_alt2.py): solo Tirisfal sube; lo verde = meseta baja, la orilla = acantilado, montes suaves; el lago y lo de
+# fuera se quedan planos con sus letras. El letrero se desvanece mientras sube (op del diorama sin letrero 0 → 1).
+c.append(dict(tipo="diorama", caja=CAJA, textura=NORTE_SIN, altura=f"{R}/atlas/diorama/lord_alt2.png",
+              pintura=f"{R}/atlas/diorama/lord_pin.png", alto=4.5, zocalo=0, estratos=1.3, roca="#5b3f27", suavizar=1.0,
+              relieve=REL, pinturaK=[[tSube, 0], [tLleno, .6], [tVuelta, .6], [tMapa - .1, 0]],
+              op=[[tSube - .05, 0], [tSube + .5, 1], [tMapa + .05, 1], [tMapa + .1, 0]]))
 c.append(polvo(tSube + .1, 1.0, area=caja(.33, .28, .56, .48), n=60, trozos=0, tam=1.6, vel=1.3, sube=1.4,
                color="#9aa38a", op=.45, semilla=7))
 # pinos y arbustos DEL JUEGO (Claros de Tirisfal) que brotan con el relieve: bosques densos y oscuros como en P5
-HUECOS = [disco(*UC, 4.2), caja(.415, .18, .50, .30)]     # la meseta y el lago de Brill
+HUECOS = [disco(*CIU, 4.6), caja(.415, .18, .50, .30)]    # el rellano de la ciudad y el lago de Brill
 FUERA = [[tVuelta + .05, 1], [tMapa - .2, 0]]
-c.append(dict(tipo="arboles", poligono=POL_TIR, huecos=HUECOS, n=1100, modelos=PINOS, alto=1.35, semilla=11,
+# P4: miles de arbolitos de copa redonda (los de Tirisfal) que brotan como puntos y crecen; pinos oscuros salpicados
+c.append(dict(tipo="arboles", poligono=POL_TIR, huecos=HUECOS, n=2600, modelos=COPAS, alto=.75, semilla=11,
               crecer=[tSube, tLleno], op=[[tSube - .05, 0], [tSube + .1, 1], *FUERA]))
-c.append(dict(tipo="arboles", poligono=POL_TIR, huecos=HUECOS, n=200, modelos=ARBUSTOS, alto=.55, semilla=12,
+c.append(dict(tipo="arboles", poligono=POL_TIR, huecos=HUECOS, n=500, modelos=PINOS, alto=1.0, semilla=13,
+              crecer=[tSube + .1, tLleno], op=[[tSube, 0], [tSube + .15, 1], *FUERA]))
+c.append(dict(tipo="arboles", poligono=POL_TIR, huecos=HUECOS, n=350, modelos=ARBUSTOS, alto=.4, semilla=12,
               crecer=[tSube + .2, tLleno + .2], op=[[tSube + .1, 0], [tSube + .3, 1], *FUERA]))
 # la ciudad de Lordaeron (WMO real, solo su superficie) sube de su meseta
-c.append(dict(tipo="modelo", gltf=CIUDAD, u=UC[0], v=UC[1], ancho=10, giro=0, t0=tSube + .2, t1=tVuelta + .3,
+c.append(dict(tipo="modelo", gltf=CIUDAD, u=CIU[0], v=CIU[1], ancho=9, giro=0, t0=tSube + .15, t1=tVuelta + .3,
               entra="sube", mancha=False, op=[[tSube + .2, 1], [tVuelta, 1], [tVuelta + .3, 0]], ancla="ciudad"))
 # la necrópolis: aparece translúcida y se solidifica; flota; al volver al mapa se encoge a MINI y sigue sobre Entrañas
-c.append(dict(tipo="modelo", gltf=NECRO, u=NAXX_UV[0], v=NAXX_UV[1], alto=5.0, giro=-20, t0=tSube, t1=tSylv + .4,
-              vuela=[.18, 1.1], dy=[[tSube, 5.5], [tLleno, 3.6], [tVuelta, 3.6], [tMapa, 2.6]],
+c.append(dict(tipo="modelo", gltf=NECRO, u=NAXX_UV[0], v=NAXX_UV[1], alto=4.6, giro=-20, t0=tSube, t1=tSylv + .4,
+              vuela=[.18, 1.1], dy=[[tSube, 5.0], [tLleno, 3.4], [tVuelta, 3.4], [tMapa, 2.6]],
               zoom=[[tVuelta, 1], [tMapa, .6]], op=[[tSube, 0], [tSube + .4, .35], [tLleno, 1], [tSylv, 1], [tSylv + .3, 0]],
               mancha=1.2, ancla="naxx", estrella="«a flying fortress of the dead» → la necrópolis aparece translúcida y se "
                                                   "solidifica sobre las ruinas"))
 # --- cielo nublado gris-verde y bruma ligera mientras dura el 3D (P5: el suelo se ve claro, la bruma solo al fondo)
-c.append(dict(tipo="ambiente", cielo=dict(arriba="#262f2b", abajo="#7d8a7a",
-                                           op=[[tSube + .1, 0], [tSube + .7, 1], [tVuelta, 1], [tMapa - .25, 0]]),
-              niebla=dict(color="#77857a", densidad=[[tSube, 0], [tLleno, .011], [tVuelta, .011], [tMapa, 0]])))
+c.append(dict(tipo="ambiente", cielo=dict(arriba="#1f2724", abajo="#5d6a5e",
+                                           op=[[4.4, 0], [tLleno, 1], [tVuelta, 1], [tMapa - .25, 0]]),
+              niebla=dict(color="#5f6b60", densidad=[[tSube, 0], [tLleno, .016], [tVuelta, .016], [tMapa, 0]])))
 c.append(dict(tipo="niebla", poligono=caja(.30, .14, .60, .30), n=14, tam=9, alto=4.5, color="#a9b8a6", deriva=[.002, .0006],
               op=[[tSube + .4, 0], [tLleno, .25], [tVuelta, .25], [tMapa - .3, 0]], semilla=5))
 # --- P6: el rayo verde de la necrópolis a la ciudad; motas verdes que caen; P8 el estallido
-c.append(dict(tipo="mirada", de=[NAXX_UV[0], NAXX_UV[1] + .002], a=[UC[0], UC[1]], dyDe=3.7, dyA=.8, t0=tRayo,
+c.append(dict(tipo="mirada", de=[NAXX_UV[0], NAXX_UV[1] + .002], a=[CIU[0], CIU[1]], dyDe=3.5, dyA=.8, t0=tRayo,
               dur=.35, t1=tVuelta - .2, color="#8dff6a", ancho=.28,
               estrella="«a beam of sickly light» → el rayo verde baja de la necrópolis a la ciudad"))
-c.append(dict(tipo="nieve", poligono=disco(*UC, 3.5), n=220, tam=.3, alto=6, vel=1.2, deriva=.3, color="#9dff7a",
+c.append(dict(tipo="nieve", poligono=disco(*CIU, 3.5), n=220, tam=.3, alto=6, vel=1.2, deriva=.3, color="#9dff7a",
               t0=tRayo + .2, t1=tVuelta, semilla=21))
-c.append(dict(tipo="nova", u=UC[0], v=UC[1], radio=5.0, t0=tEst, t1=tEst + .9, cada=.45, color="#7dff4a", dy=1.3))
-c.append(polvo(tEst, 1.0, u=UC[0], v=UC[1], radio=.03, n=70, trozos=0, tam=2.6, vel=2.0, sube=2.2, vida=1.0,
+c.append(dict(tipo="nova", u=CIU[0], v=CIU[1], radio=5.0, t0=tEst, t1=tEst + .9, cada=.45, color="#7dff4a", dy=1.3))
+c.append(polvo(tEst, 1.0, u=CIU[0], v=CIU[1], radio=.03, n=70, trozos=0, tam=2.6, vel=2.0, sube=2.2, vida=1.0,
                color="#86d66a", op=.8, semilla=31))
 
 # ------------------------------------------------------------------------------------------------ cámara
@@ -140,18 +148,21 @@ c.append(polvo(tEst, 1.0, u=UC[0], v=UC[1], radio=.03, n=70, trozos=0, tam=2.6, 
 # (Estudio: se calca la referencia aunque `chequeo.py` pida incl ≥ 25 sin inmersión.)
 cam = [dict(t=B0, u=.45, v=.36, dist=80, incl=50, giro=-3),                      # llega del zoom con desenfoque (P2)
        dict(t=3.0, u=.44, v=.36, dist=52, incl=44, giro=-2),
-       dict(t=tSube, u=.44, v=.37, dist=47, incl=40, giro=0),                     # P3: deriva lenta sobre Tirisfal
-       dict(t=tSube + .55, u=.44, v=.38, y=3.6, dist=28, incl=18, giro=1),        # P4: baja con el relieve
-       dict(t=tLleno, u=.44, v=.378, y=4.6, dist=23, incl=9, giro=2),             # P5: horizonte bajo, la meseta al frente
-       dict(t=tEst, u=.44, v=.378, y=4.6, dist=21, incl=9, giro=4),               # P6-P8: empuje lento
-       dict(t=tVuelta, u=.44, v=.378, y=4.0, dist=22, incl=14, giro=4),
+       dict(t=tSube, u=.435, v=.385, dist=47, incl=40, giro=0),                   # P3: deriva lenta sobre Tirisfal
+       dict(t=4.15, u=.428, v=.395, y=.5, dist=42, incl=35, giro=0),              # P4: brotan los árboles; empieza a bajar
+       dict(t=4.4, u=.424, v=.408, y=1.1, dist=38, incl=31, giro=1),
+       dict(t=4.65, u=.422, v=.414, y=1.6, dist=32, incl=21, giro=1),
+       dict(t=tLleno, u=.422, v=.424, y=2.5, dist=23, incl=7, giro=2),            # P5: el lago delante, la ciudad al filo
+       dict(t=5.3, u=.422, v=.424, y=3.0, dist=19, incl=5, giro=2),               # P6: casi a ras, la ciudad grande
+       dict(t=tEst, u=.422, v=.424, y=3.2, dist=16.5, incl=4, giro=3),              # P6-P8: empuje lento
+       dict(t=tVuelta, u=.422, v=.42, y=2.2, dist=24, incl=14, giro=3),
        dict(t=tMapa, u=.442, v=.385, dist=30, incl=56, giro=2),                   # P9: sube y deshace el giro
        dict(t=17.0, u=.444, v=.387, dist=28.5, incl=57, giro=0),                  # P10-P11: deriva
        dict(t=tSale, u=.448, v=.386, dist=27.5, incl=58, giro=-2),                # P12
        dict(t=B1, u=.50, v=.36, dist=44, incl=60, giro=-5)]                       # P13: sale con desenfoque
 toma("B", B0, B1, c, cam, sol=[-50, 45, -40],
-     desenfoque=[[B0, 16], [3.0, 6], [tSube, 5], [tLleno, 6], [tVuelta, 6], [tMapa, 7], [tSale, 7], [B1, 16]],
-     focoRango=.2, estrella=["«a flying fortress of the dead» → la necrópolis aparece translúcida y se solidifica sobre las ruinas",
+     desenfoque=[[B0, 16], [3.0, 6], [tSube, 6], [4.4, 9], [tLleno, 11], [tVuelta, 11], [tMapa, 7], [tSale, 7], [B1, 16]],
+     focoRango=.14, estrella=["«a flying fortress of the dead» → la necrópolis aparece translúcida y se solidifica sobre las ruinas",
                              "«a beam of sickly light» → el rayo verde baja de la necrópolis a la ciudad"],
      anclas=dict(undercity=[*UC, .3], letrero_uc=[.437, .40, .2], naxx_mapa=[*NAXX_UV, 3.6]))
 
@@ -159,22 +170,24 @@ toma("B", B0, B1, c, cam, sol=[-50, 45, -40],
 # P1: el mapa del mundo clásico como pergamino sobre la mesa de madera, velas arriba a los lados, cartas y libro en los bordes,
 # luz de vela y viñeta; la cámara a ~35° avanza lento. P2 (1,5-2,7): zoom rápido al norte de los Reinos del Este con
 # desenfoque fuerte; empalma con B (que arranca en 2,5 también borrosa).
-# Papel: mundo_mesa.jpg = mundo_ruta_base_orla.jpg (wow_16dic) recortado al encuadre de la referencia. Tirisfal ≈ (.68, .245).
+# Papel: el MAPA DEL MUNDO del kit (13-dic) = el mismo de la referencia: mundo de Classic + mapas M de Kalimdor y los Reinos
+# del Este pegados encima (videos/_kit_atlas3d/mapas/mundo/armar_mundo.py). Tirisfal ≈ (.70, .258).
 WXU = "/videos/_kit_atlas3d/wx/utileria/"
-TIR_MUNDO = [.68, .245]
+TIR_MUNDO = [.70, .258]
 capasA = [dict(tipo="escritorio", semilla=5, vineta=.6, utileria=[
               dict(gltf=WXU + "generalbookstackshort01.glb", respaldo="libro", u=-.075, v=.42, giro=80, alto=5),
               dict(gltf=WXU + "generalbookstacktall01.glb", respaldo="libro", u=1.08, v=.30, giro=200, alto=9),
               dict(gltf=WXU + "bottle01.glb", respaldo="botella", u=1.06, v=.80, alto=12),
               dict(gltf=WXU + "goblet02.glb", respaldo="copa", u=.80, v=1.08, giro=30, alto=6.5),
               dict(tipo="tintero", u=-.05, v=1.06, alto=5)]),
-          dict(tipo="mapa", textura=f"{R}/atlas/mapas/mundo_mesa.jpg", segs=160, relieve=0, falda=False),
+          dict(tipo="mapa", textura="/videos/_kit_atlas3d/mapas/mundo/azeroth_mundo_4k.jpg", segs=160, relieve=0, falda=False,
+               gris=.15, tinte="#e0b070", tinteK=.22),          # papel más sepia y menos saturado, como en la ref.
           dict(tipo="vela", gltf=WXU + "generalcandelabra01.glb", u=-.04, v=-.07, alto=14, intensidad=240),
           dict(tipo="vela", u=1.03, v=-.08, escala=2.6, intensidad=200),
           dict(tipo="vela", u=-.02, v=1.07, escala=1.6, intensidad=90)]
-camA = [dict(t=0.0, u=.50, v=.56, dist=104, incl=36, giro=0),
-        dict(t=1.25, u=.50, v=.54, dist=97, incl=38, giro=0),
-        dict(t=1.9, u=.50, v=.42, dist=60, incl=46, giro=-1),          # P2: pasa sobre el centro del mar (el Maelstrom en la ref.)
+camA = [dict(t=0.0, u=.50, v=.55, dist=93, incl=36, giro=0),
+        dict(t=1.25, u=.50, v=.53, dist=87, incl=38, giro=0),
+        dict(t=1.9, u=.60, v=.44, dist=40, incl=44, giro=-1),          # P2: entre la Vorágine y los Reinos del Este (ref. 2,0)
         dict(t=2.8, u=TIR_MUNDO[0], v=TIR_MUNDO[1], dist=14, incl=50, giro=-3)]
 toma("A", 0.0, 2.8, capasA, camA, fondo="#120d08", sol=[-60, 90, 40], noche=[[0, .25], [1.25, .25], [2.4, .05]],
      desenfoque=[[0, 3], [1.25, 4], [1.6, 12], [2.2, 16], [2.8, 18]])

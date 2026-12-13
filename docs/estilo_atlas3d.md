@@ -808,9 +808,19 @@ Los primeros 25 s de «How the Forsaken Built a Kingdom» (Azeroth Mapped Out) r
   `medallon_lugar` (aro que gira + placa), `fila_retratos` (+ hueco punteado tachado en rojo), `cita_placa`.
 - Retratos de PNJ para medallones: toma `retratos` (modelo `giro -90` de frente, cámara `incl 4`, `y` = altura de la cara,
   `dist 1`) → recorte cuadrado → `caras/`.
-- Lo que NO pudimos igualar: el mapa continental MODERNO (la referencia usa el de Retail con letras en inglés; el nuestro es
-  un mosaico de mapas M de zona clásicos, con costuras en los bordes de zona) y el Maelstrom dibujado en el mapa del mundo
-  (el clásico no lo tiene). La necrópolis es `g_necropolis` (en Forever no existe el WMO de Naxxramas).
+- **El mapa de los 2 continentes de la mesa (13-dic) NO es un archivo:** es el mundo de Classic (Vorágine, barco,
+  dragones) con los mapas M de Kalimdor y los Reinos del Este pegados encima (zonas de color y fronteras). Ya está en el kit:
+  `videos/_kit_atlas3d/mapas/mundo/azeroth_mundo_4k.jpg` (lo arma `armar_mundo.py`, §2.2 de `atlas3d_flujo.md`); Tirisfal
+  ≈ (.70, .258). Para la mesa: `gris .15`, `tinte #e0b070`, `tinteK .22` (sepia de la ref.) y desenfoque de PANTALLA
+  completa en el zoom al continente (montaje2d, σ 0→12→0 entre 1,25 y 3,05 s), no solo el de profundidad.
+- **La subida al 3D (13-dic, comparada cuadro a cuadro):** solo se levanta la ZONA (máscara del polígono dilatada hasta caer
+  en el agua → la orilla del lago queda en acantilado) como meseta baja (`alto 4,5`, colinas a 0,55); el lago y lo de fuera
+  se quedan planos con sus letras; miles de arbolitos chicos (copas n 2600 + pinos 500, alto ≤ 1) y no pocos grandes; la
+  ciudad en el letrero de la zona, AL FILO del acantilado; `pinturaK .6` para que el acantilado sea roca y no mapa; cámara
+  que baja de `incl 40` a `4` con el lago delante y termina con la necrópolis entera en el tercio de arriba (`y 3`,
+  `dist 16-19`: más cerca se corta); cielo y niebla verde gris oscuro (`#1f2724`/`#5d6a5e`, niebla `#5f6b60`).
+- Lo que NO pudimos igualar: el continente en 3D sigue siendo un mosaico de mapas M de zona clásicos (la ref. usa el de
+  Retail, en inglés). La necrópolis es `g_necropolis` (en Forever no existe el WMO de Naxxramas).
 
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:

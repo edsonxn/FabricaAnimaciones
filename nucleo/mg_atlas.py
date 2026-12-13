@@ -30,6 +30,44 @@ _fc = {}
 
 
 # ------------------------------------------------------------------ utilidades
+# 13-dic-2026: Cinzel no trae «→» y salía un cuadro vacío en los datos de wow_16dic («100 % → 150 %»). Todo texto que se dibuje
+# o se mida con una fuente sin ese glifo cambia el carácter por su suplente (» ›), en cualquier kit que use estas fuentes.
+_SUPLENTES = {"\u2192": "\u00bb", "\u25b8": "\u203a"}
+_cmaps = {}
+
+
+def _suplir(f, s):
+    if not isinstance(s, str) or not any(c in s for c in _SUPLENTES):
+        return s
+    ruta = getattr(f, "path", None)
+    if not ruta:
+        return s
+    if ruta not in _cmaps:
+        try:
+            from fontTools.ttLib import TTFont
+            _cmaps[ruta] = set(TTFont(ruta).getBestCmap())
+        except Exception:
+            _cmaps[ruta] = None
+    cm = _cmaps[ruta]
+    if cm is None:
+        return s
+    for c, r in _SUPLENTES.items():
+        if ord(c) not in cm:
+            s = s.replace(c, r)
+    return s
+
+
+if not getattr(ImageDraw.ImageDraw, "_suplentes", False):
+    _txt0, _tbb0, _tl0 = ImageDraw.ImageDraw.text, ImageDraw.ImageDraw.textbbox, ImageDraw.ImageDraw.textlength
+    _gbb0, _gl0 = ImageFont.FreeTypeFont.getbbox, ImageFont.FreeTypeFont.getlength
+    ImageDraw.ImageDraw.text = lambda self, xy, text, fill=None, font=None, *a, **k: _txt0(self, xy, _suplir(font, text), fill, font, *a, **k)
+    ImageDraw.ImageDraw.textbbox = lambda self, xy, text, font=None, *a, **k: _tbb0(self, xy, _suplir(font, text), font, *a, **k)
+    ImageDraw.ImageDraw.textlength = lambda self, text, font=None, *a, **k: _tl0(self, _suplir(font, text), font, *a, **k)
+    ImageFont.FreeTypeFont.getbbox = lambda self, text, *a, **k: _gbb0(self, _suplir(self, text), *a, **k)
+    ImageFont.FreeTypeFont.getlength = lambda self, text, *a, **k: _gl0(self, _suplir(self, text), *a, **k)
+    ImageDraw.ImageDraw._suplentes = True
+
+
 def fuente(nombre, tam, peso="Bold"):
     k = (nombre, tam, peso)
     if k not in _fc:
@@ -378,31 +416,41 @@ def tooltip(img, t, x, y, icono_img, nombre, lineas, dur=5.0, calidad=(255, 255,
         pegar(img, s2, x + 108 - m2, y - 10 - m2 + (1 - kk) * 14, a * kk)
 
 
+def _legible(color, lum_min=.62):
+    """aclara un color hasta que se lea sobre placa oscura (luminancia relativa ≥ lum_min); gris/rojo/verde oscuros se perdían."""
+    c = np.array(color[:3], dtype=np.float32)
+    for _ in range(12):
+        if (.2126 * c[0] + .7152 * c[1] + .0722 * c[2]) / 255 >= lum_min:
+            break
+        c = c + (255 - c) * .18
+    return tuple(int(v) for v in c)
+
+
 def sello(img, t, xy, texto="NEGADA", dur=4.0, color=(178, 30, 24), giro=-12, tam=1.0):
-    """sello de tinta que se estampa: baja grande, golpea (sacudida) y queda con textura de tinta gastada."""
+    """sello que se estampa: baja grande, golpea (sacudida) y queda.
+    13-dic-2026 (el usuario, MASTER de wow_16dic: «esos textos grises o verdes rara vez se alcanzan a leer, se pierden con el fondo»):
+    antes era tinta translúcida y gastada SIN fondo; ahora lleva PLACA oscura opaca, borde del color, letra aclarada con contorno negro
+    y sin desgaste sobre la letra → se lee sobre cualquier clip (RGC §R72)."""
     a = env(t, dur, .08, .4)
     if a <= 0 or xy is None:
         return
     f = fuente("cinzel", int(52 * tam), "Black")
-    tw = texto_ancho(f, texto) + int(50 * tam)
-    th = int(84 * tam)
+    tw = texto_ancho(f, texto) + int(64 * tam)
+    th = int(92 * tam)
+    viva = _legible(color)
     s = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
     d = ImageDraw.Draw(s)
-    d.rounded_rectangle((3, 3, tw - 4, th - 4), radius=8, outline=color + (255,), width=int(6 * tam))
-    d.rounded_rectangle((12, 12, tw - 13, th - 13), radius=5, outline=color + (255,), width=2)
-    d.text(((tw - texto_ancho(f, texto)) / 2, th / 2 - 34 * tam), texto, font=f, fill=color + (255,))
-    rng = np.random.default_rng(len(texto))
-    gasto = (rng.random((th, tw)) > .18).astype(np.uint8) * 255
-    gasto = cv2.GaussianBlur(gasto, (0, 0), .8)
-    al = np.asarray(s.getchannel("A")).astype(np.float32) * (gasto / 255.)
-    s.putalpha(Image.fromarray(al.astype(np.uint8)))
+    d.rounded_rectangle((3, 3, tw - 4, th - 4), radius=10, fill=(16, 12, 9, 232), outline=viva + (255,), width=int(6 * tam))
+    d.rounded_rectangle((13, 13, tw - 14, th - 14), radius=6, outline=viva + (200,), width=2)
+    d.text(((tw - texto_ancho(f, texto)) / 2, th / 2 - 36 * tam), texto, font=f, fill=viva + (255,),
+           stroke_width=max(2, int(3 * tam)), stroke_fill=(0, 0, 0, 255))
     s = s.rotate(giro, resample=Image.BICUBIC, expand=True)
     k = clamp(t / .18)
     esc = 2.4 - 1.4 * k ** 2
     x, y = xy
     if 0.18 <= t < .4:
         x += math.sin(t * 90) * 4 * (1 - (t - .18) / .22)
-    pegar(img, s, x, y, a * (.35 + .65 * k), esc, centro=True)
+    pegar(img, s, x, y, a * (.55 + .45 * k), esc, centro=True)
 
 
 def esquematico(img, t, titulo, sub, dur=1e9):
@@ -1078,11 +1126,14 @@ def icono_dato(img, t, xy, icono, texto, dur=3.0, tam=78, lado="der"):
     pegar(img, ic, xy[0], xy[1], a, max(.05, k), centro=True)
     at = a * suave((t - .1) / .25)
     if at > .01:
-        f = fuente("cinzel", 28, "Black")
-        p = Image.new("RGBA", (texto_ancho(f, texto) + 20, 44), (0, 0, 0, 0))
-        ImageDraw.Draw(p).text((10, 4), texto, font=f, fill=(255, 244, 214, 255), stroke_width=3, stroke_fill=(20, 14, 8, 255))
+        f = fuente("cinzel", 30, "Black")
+        # 13-dic-2026 (RGC §R72): placa oscura opaca detrás del texto; solo con contorno se perdía sobre clips cargados
+        p = Image.new("RGBA", (texto_ancho(f, texto) + 34, 52), (0, 0, 0, 0))
+        dp = ImageDraw.Draw(p)
+        dp.rounded_rectangle((0, 0, p.width - 1, p.height - 1), radius=9, fill=(16, 12, 9, 228), outline=ORO + (230,), width=2)
+        dp.text((17, 6), texto, font=f, fill=(255, 244, 214, 255), stroke_width=2, stroke_fill=(0, 0, 0, 255))
         dx = tam * .6 + 6 if lado == "der" else -(tam * .6 + 6 + p.width)
-        pegar(img, p, xy[0] + dx - (1 - suave((t - .1) / .25)) * 14 * (1 if lado == "der" else -1), xy[1] - 22, at)
+        pegar(img, p, xy[0] + dx - (1 - suave((t - .1) / .25)) * 14 * (1 if lado == "der" else -1), xy[1] - 26, at)
 
 
 def comparador(img, t, antes, despues, etiquetas=("ANTES", "DESPUÉS"), caja=(560, 150, 1300, 732), sostener=2.0):

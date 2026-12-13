@@ -234,6 +234,15 @@ def otro_juego():
         print(f"  ⚠ {k} {v}: {t[:80]}")
     if a_mano:
         print("  a mano: " + " ".join(k[6:] for k in a_mano))
+    # 13-dic-2026 (RGC §R71): `evitar_*` solo filtra búsquedas nuevas; un clip YA bajado de un video/canal vetado sigue en el video
+    yt = ((getattr(guion, "SECUENCIA", {}) or {}).get("yt") or {})
+    ev_v = set(yt.get("evitar_videos", []))
+    ev_c = {c.lower() for c in yt.get("evitar_canales", [])}
+    vetados = [k for k in sorted(fuentes) if k in beats and isinstance(fuentes[k], dict)
+               and (fuentes[k].get("video") in ev_v or (fuentes[k].get("canal") or "").lower() in ev_c)]
+    if vetados:
+        print(f"  ⛔ {len(vetados)} clips siguen saliendo de un video/canal VETADO (BLOQUEA LA ENTREGA): " + " ".join(k[6:] for k in vetados)
+              + " → dales otra fuente en busquedas.json y `bajar N --rehacer`")
 
 
 def sonidos():
@@ -403,8 +412,8 @@ def main():
         print(f"(no pude revisar comentarios repetidos: {e})")
     try:   # 9-dic-2026 (RGC §R61-23): en wow_oro_60 no hubo promesas.md y el MASTER salió igual
         import candados_entrega
-        if candados_entrega.informe(carpeta, que=("promesas",)):
-            print("  ⛔ NO RENDERIZAR el MASTER hasta tener promesas.md + su hoja (no se salta con prisa)")
+        if candados_entrega.informe(carpeta, que=("promesas", "atlas")):   # atlas: piso/techo §R64, 13-dic-2026
+            print("  ⛔ NO RENDERIZAR el MASTER hasta tener promesas.md + su hoja y el Atlas dentro de su cuota (no se salta con prisa)")
     except Exception as e:
         print(f"(no pude revisar los candados de entrega: {e})")
     print("Lista completa de capas: docs/estilo_secuencia_yt.md § LISTA DE CONTROL")

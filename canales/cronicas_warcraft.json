@@ -374,6 +374,18 @@
       "voz": "Remy Eleven",
       "patrocinio": "Overgear, código CRONICAS10, promoción pagada",
       "nota": "11-dic-2026: subido por API, programado sáb 12-dic 09:00 CDMX; miniatura Flow propuesta 4 (Humar, la eligió el usuario); idiomas en-US/pt-BR/ar con título, descripción y miniatura (Studio, comprobado al recargar); anuncios ACTIVADOS + mid-roll + cuestionario (Violencia 1.ª) guardado → «Comprobando»; yt monetizado hecho."
+    },
+    {
+      "video": "wow_16dic",
+      "id": "PllCbjC-1nM",
+      "titulo": "15 TRUCOS para subir del 30 al 50 RÁPIDO en WoW Forever",
+      "visibilidad": "private",
+      "programado": "2026-12-16T15:00:00Z",
+      "subido": "2026-12-13T16:40:00-06:00",
+      "formato": "top 15 trucos nivel 30-50 · 21:10 · secuencia_yt solo gameplay (§R71) + 12 tomas Atlas 3D (21 %, §R64) + MG con placa legible (§R72) + 8 comentarios · OST de WoW",
+      "voz": "el Profeta (ElevenLabs, cuenta 4)",
+      "patrocinio": "Overgear 5.ª y última integración (coaching), /CRONICAS/10, código CRONICAS10, promoción pagada",
+      "nota": "13-dic-2026: MASTER v3 tras las correcciones del usuario (clips sin tarjetas/caras de otros canales, sellos legibles, sskilld «dos palabras», orco del gancho); subido por API, programado mié 16-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Pendiente Studio: miniaturas por idioma, monetización mid-roll, A/B miniatura_b."
     }
   ],
   "ideas": {

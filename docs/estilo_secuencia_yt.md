@@ -4,6 +4,26 @@ Creado el 13-oct-2026 en la mudanza desde `C:\googleimagenes` (`docs/migracion_g
 Motor: `nucleo/secuencia_yt.py` (fuente de medios) + `nucleo/secuencia.py` (beats y armado de siempre).
 
 ## REGLA DE ORO Y LISTA DE CONTROL (el usuario, 30-oct-2026; leer ANTES de escribir `efectos.py`)
+> **REGLA 13-dic-2026 (el usuario, viendo el MASTER de `wow_16dic`; TODOS los canales) · LOS CLIPS SON GAMEPLAY PURO Y LO QUE SE DICE SE COMPRUEBA.** RGC §R71.
+> (1) **Nada de tarjetas ni animaciones de otros canales** (min 14:54: tarjeta «Quest Log · Ancient Gurubashi Idol · STEPS» de otro youtuber sobre el mapa):
+> del clip de YouTube solo entra el juego; vale el HUD propio (barras, minimapa, bolsas, diario de misiones, diálogo de PNJ, tooltip nativo). Fuera
+> infografías, fichas dibujadas, listas/tablas animadas, carteles de capítulo, caricaturas, mascotas, subtítulos, logos y anuncios. Los datos los ponen
+> NUESTRAS animaciones, en español. (2) **Nunca la CARA de otro youtuber** (min 15:41: Burnout Dad hablando a cámara, 2 veces), ni en esquina ni a
+> cuadro entero. (3) **Nada de la información que explica el OTRO video** (min 16:45: rótulo «Scarlet Commander Mograine · Level 42. Tank him away
+> from your healer» y «Footage: Bulwark gameplay» de Bulwark): sus rótulos, consejos y guías en inglés no son nuestra narración aunque el tema se
+> parezca. (4) **Vetar un canal = purgar YA sus clips fijados:** `evitar_canales`/`evitar_videos` solo filtran búsquedas NUEVAS; los beats fijados a
+> mano en `busquedas.json` siguen ahí (en `wow_16dic` quedaron 14, entre ellos el de Burnout Dad). Tras vetar, cruzar `fuentes.json` contra las
+> listas y rehacer los que caigan. (5) **Revisar cada clip en 3 cuadros** (0,5 s, mitad, final) antes de `fx`: dos revisiones de UN cuadro dejaron
+> pasar ~40 clips así. Canales «explicadores» (videos hechos con diapositivas/tarjetas) → `evitar_canales` desde la investigación; preferir
+> gameplay largo «no commentary». (6) **Lo que la voz afirma de un comentario se cuenta en su texto real** (min 17:02: «Buen video» son DOS palabras
+> y la voz dijo «tres palabras, y las tres ciertas»): número de palabras, letras, emojis, fecha, todo contra el comentario cotejado. (7) **Kit
+> Atlas: el modelo que pelea MIRA a su blanco** toda la pelea (en el gancho el orco estaba de espaldas al bicho); en la revisión de cuadros de una
+> toma, mirar hacia dónde mira cada personaje.
+> (8) **TODO SE LEE SOBRE CUALQUIER FONDO (RGC §R72):** el sello gris «LOS QUE NO HEMOS JUGADO» se perdía en una pelea; nada de texto
+> translúcido, gastado o en gris/verde/rojo oscuro directo sobre el clip: placa opaca o contorno negro grueso, letra clara. Arreglado en
+> `mg_atlas.sello` e `icono_dato`; en la hoja final (640×360) cada texto se lee o no pasa. (9) **Glifos que la fuente no trae** (Cinzel sin
+> «→» = cuadro vacío): `mg_atlas._SUPLENTES` los cambia solo; en otro kit, comprobar con fontTools antes de usar flechas o símbolos.
+
 > **REGLA 10 · LO QUE LA VOZ MANDA ESCUCHAR SE OYE (el usuario, 19-nov-2026, TODOS los canales):** en `cod_mandela3` ninguna cita de audio original se oía (elevador de No Russian original y japonés, y otras), aunque estaban en `PISTAS`. Tras `mezcla`/`final` y ANTES de subir: cada tramo que la voz manda escuchar se extrae de la MEZCLA FINAL, se pasa por Whisper y se mide contra la música; música agachada o en silencio, sin voz encima. Todas juntas en `previews/citas_audio.mp3` para oírlas. Detalle: RGC §R04 (10) y §R17.
 
 > **REGLA 9 · SIN PRISAS (el usuario, 12-nov-2026):** el video queda bien DESDE EL INICIO. Nada de coordenadas, nombres, rutas ni fotos de memoria o «para salir del paso»: cada dato visual con su fuente comprobada, y la hoja final mirada cuadro por cuadro (cada marcador de cada mapa) ANTES del render. Si se acerca el corte de contexto, checkpoint y la pieza la hace bien la sesión siguiente; improvisar y arreglar después (re-render, resubida, voz) cuesta más tokens. Caso: `wow_forever_experiencia` (mapas en el mar, ruta inventada, Mina de los Ecos, «Montañas Crestagrana», voz en inglés).

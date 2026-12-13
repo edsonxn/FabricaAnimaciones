@@ -1,0 +1,370 @@
+{
+ "_nota": "12-dic: clips por escena (investigación §3, ids comprobados con yt-dlp el 12-dic; todos de WoW Forever salvo el de Preach 2019). [id, segundo de inicio]. R69: cada truco muestra SU cosa (mazmorra, hechizo, PNJ, misión). Evitar competidores en español (Khylen WoW, Darryus). Búsquedas de respaldo por escena.",
+ "gancho": {
+  "fijos": [
+   [
+    "GMal7M01l84",
+    74
+   ],
+   [
+    "HoazE-TvmsQ",
+    877
+   ],
+   [
+    "S3q9m_jz8WM",
+    203
+   ]
+  ],
+  "buscar": [
+   "WoW Forever dungeon group gameplay",
+   "WoW Forever Scarlet Monastery run"
+  ]
+ },
+ "p15": {
+  "fijos": [
+   [
+    "vEAP0vMeDGI",
+    60
+   ],
+   [
+    "2E25EUOtI6s",
+    14
+   ]
+  ],
+  "buscar": [
+   "WoW Forever group elite quest",
+   "WoW Forever quest turn in"
+  ]
+ },
+ "p14": {
+  "fijos": [
+   [
+    "U6qeuvoursQ",
+    30
+   ],
+   [
+    "Fa-m_rCbNyo",
+    60
+   ]
+  ],
+  "buscar": [
+   "WoW Forever alchemy elixir",
+   "WoW Forever elixir of the"
+  ]
+ },
+ "p13": {
+  "fijos": [
+   [
+    "drGoKHQ7iGM",
+    45
+   ],
+   [
+    "WN6yXXOm6bE",
+    60
+   ]
+  ],
+  "buscar": [
+   "WoW Forever warlock drain life",
+   "WoW Forever warlock leveling 30"
+  ]
+ },
+ "overgear": {
+  "fijos": [],
+  "buscar": []
+ },
+ "p12": {
+  "fijos": [
+   [
+    "vningyPuHYk",
+    33
+   ],
+   [
+    "hluNnUw8Ui4",
+    30
+   ],
+   [
+    "gLKbHGs6mSw",
+    60
+   ]
+  ],
+  "buscar": [
+   "WoW Forever first aid bandage",
+   "WoW Forever heavy mageweave bandage"
+  ]
+ },
+ "p11": {
+  "fijos": [
+   [
+    "ZquXUhh9cnQ",
+    50
+   ],
+   [
+    "ZquXUhh9cnQ",
+    358
+   ],
+   [
+    "QFWSGilSdAs",
+    120
+   ]
+  ],
+  "buscar": [
+   "WoW Forever priest power word",
+   "WoW Forever shadow priest leveling"
+  ]
+ },
+ "p10": {
+  "fijos": [
+   [
+    "qSUlpPsKmpY",
+    0
+   ],
+   [
+    "qSUlpPsKmpY",
+    360
+   ],
+   [
+    "75S8_45CTpc",
+    130
+   ],
+   [
+    "BSJEt1MlucY",
+    30
+   ]
+  ],
+  "buscar": [
+   "WoW Forever legacy perks",
+   "WoW Forever campfire camp"
+  ]
+ },
+ "p9": {
+  "fijos": [
+   [
+    "iIgyiCA3vlU",
+    151
+   ],
+   [
+    "iIgyiCA3vlU",
+    354
+   ],
+   [
+    "iIgyiCA3vlU",
+    379
+   ],
+   [
+    "Rw6HrO7bUR4",
+    120
+   ]
+  ],
+  "buscar": [
+   "WoW Forever warrior mortal strike",
+   "WoW Forever arms warrior"
+  ]
+ },
+ "p8": {
+  "fijos": [
+   [
+    "vningyPuHYk",
+    95
+   ],
+   [
+    "ZmH7Mmm56b0",
+    120
+   ]
+  ],
+  "buscar": [
+   "WoW Forever stamina health change",
+   "WoW Forever gameplay level 40"
+  ]
+ },
+ "p7": {
+  "fijos": [
+   [
+    "dKQQABVhGXw",
+    170
+   ],
+   [
+    "SX_jFHQGHMo",
+    20
+   ],
+   [
+    "fu8c6C6bPkY",
+    60
+   ]
+  ],
+  "buscar": [
+   "WoW Forever frost mage ice",
+   "WoW Forever frost mage aoe"
+  ]
+ },
+ "p6": {
+  "fijos": [
+   [
+    "b-nbY7KpBmE",
+    0
+   ],
+   [
+    "2E25EUOtI6s",
+    129
+   ],
+   [
+    "heJsemraX9Y",
+    16
+   ]
+  ],
+  "buscar": [
+   "WoW Forever dungeon reset",
+   "WoW Forever Scarlet Monastery armory"
+  ]
+ },
+ "p5": {
+  "fijos": [
+   [
+    "DgKyfm6hAG8",
+    0
+   ],
+   [
+    "DgKyfm6hAG8",
+    116
+   ],
+   [
+    "ptyhu1dDpRc",
+    28
+   ],
+   [
+    "ptyhu1dDpRc",
+    69
+   ],
+   [
+    "lKF7CpD8IPg",
+    0
+   ],
+   [
+    "bS6XKVQeszY",
+    396
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Dalaran dungeon quest",
+   "WoW Forever Zul'Farrak Zum'rah"
+  ]
+ },
+ "p4": {
+  "fijos": [
+   [
+    "S3q9m_jz8WM",
+    203
+   ],
+   [
+    "pi7zzPHK55w",
+    30
+   ],
+   [
+    "GMal7M01l84",
+    120
+   ]
+  ],
+  "buscar": [
+   "WoW Forever level 60 boost",
+   "WoW Forever dungeon xp hotfix"
+  ]
+ },
+ "p3": {
+  "fijos": [
+   [
+    "75S8_45CTpc",
+    18
+   ],
+   [
+    "75S8_45CTpc",
+    54
+   ],
+   [
+    "LYWqDuKxm9c",
+    156
+   ],
+   [
+    "1DN_T3zL84U",
+    60
+   ]
+  ],
+  "buscar": [
+   "WoW Forever rested xp inn",
+   "WoW Forever cozy sleeping bag"
+  ]
+ },
+ "p2": {
+  "fijos": [
+   [
+    "EReyy7QCRPM",
+    0
+   ],
+   [
+    "HmsBzSMGlKM",
+    0
+   ],
+   [
+    "knrbouuAzJk",
+    29
+   ],
+   [
+    "ACr-eMIB9V0",
+    0
+   ]
+  ],
+  "buscar": [
+   "WoW Forever first mount level",
+   "WoW Forever riding trainer"
+  ]
+ },
+ "p1": {
+  "fijos": [
+   [
+    "GMal7M01l84",
+    1737
+   ],
+   [
+    "OfU2VxWCSo8",
+    1164
+   ],
+   [
+    "OfU2VxWCSo8",
+    2484
+   ],
+   [
+    "TSBBPmBl4ac",
+    229
+   ],
+   [
+    "fjX1zAheWNA",
+    300
+   ],
+   [
+    "HoazE-TvmsQ",
+    877
+   ],
+   [
+    "QnfMyK5g6nE",
+    133
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Zul'Farrak full run",
+   "WoW Forever Uldaman run"
+  ]
+ },
+ "cierre": {
+  "fijos": [
+   [
+    "GMal7M01l84",
+    4482
+   ],
+   [
+    "HoazE-TvmsQ",
+    1000
+   ]
+  ],
+  "buscar": [
+   "WoW Forever leveling gameplay"
+  ]
+ }
+}

@@ -306,6 +306,8 @@ def _uno(b, entrada, y, fu, usados_global, forzar_q=None, forzar_url=None, forza
         url = forzar_url or (entrada.get("url") if isinstance(entrada, dict) else None)
         if url:
             vid = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", url).group(1)
+            if vid in y.get("evitar_videos", []):   # 13-dic-2026 (RGC §R71): vetar un video también vale para los beats fijados a mano
+                return b["id"], f"FALLÓ fijo {vid}: está en evitar_videos (vetado); dale otra fuente"
             desde = float(forzar_desde if forzar_desde is not None else (entrada.get("desde", 30) if isinstance(entrada, dict) else 30))
             err = _bajar_tramo(vid, desde, L, y, destino, tmpdir, audio=_con_audio(b["id"]))
             if err:

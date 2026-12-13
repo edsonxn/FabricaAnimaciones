@@ -1,0 +1,22 @@
+# _ref_forsaken — ESTUDIO (no se publica)
+Recrear «al milímetro» los primeros 25 s de IA6dEQpchy8 (Azeroth Mapped Out, «How the Forsaken Built a Kingdom») para medir si
+el Kit Atlas llega a esa calidad. Pedido del usuario 13-dic-2026. Canal de referencia: Crónicas de Warcraft.
+
+## Resultado (13-dic, 11:28)
+✔ `atlas/render/lado_a_lado.mp4` (referencia | kit, 25 s, audio original) y `atlas/render/ref_forsaken.mp4` (1080p).
+Igualado: planos, tiempos, diorama del mismo mapa con pinos del juego, ciudad en meseta, necrópolis que se encoge a mini,
+rayo, tarjetas-clip con punteada, medallón con placa, fila de retratos tachada, tarjeta de Sylvanas y cita.
+No igualado: mapa continental moderno (usamos mosaico de mapas M clásicos, con costuras), Maelstrom del mapa del mundo,
+la mesa más oscura y cálida de la ref., el resplandor verde del rayo (el nuestro es más débil) y la ciudad algo plana.
+Hallazgos en `docs/estilo_atlas3d.md` §8.15.
+
+## Material
+- Desglose y cuadros de la referencia: `canales/arte/cronicas_warcraft/ref_IA6dEQpchy8/` (`desglose_0-25.md`, clips/).
+- Mapa: `atlas/mapas/norte_8k.jpg` (mosaico de mapas M de zona clásicos ×4 sobre el continente); diorama `atlas/diorama/lord_*`
+  (caja 0.16,0.10,0.70,0.62; meseta de la ciudad pintada a mano en `lord_alt.png`).
+- Modelos: `atlas/modelos/lordaeron_ligera.glb` (superficie del WMO de Entrañas, texturas a 256 px), `g_necropolis.glb`
+  (en Forever no hay WMO de Naxxramas: la necrópolis del juego tiene su misma silueta).
+- Piezas 2D nuevas: `nucleo/mg_atlas_ref.py` (titulo_zona, tarjeta_clip, medallon_lugar, fila_retratos, cita_placa).
+
+## Sesiones
+- 13-dic: desglose, material, tomas A/B, retratos, montaje 2D, lado a lado.

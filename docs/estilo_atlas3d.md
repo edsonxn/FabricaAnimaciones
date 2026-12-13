@@ -789,6 +789,29 @@ Lista completa, con el cómo, en `referencia_plaguelands_itdCdQPT9ug.md` §2-§3
 - **Gancho:** el video abre con la MEJOR toma del kit (pelea de farmeo con relieve o inmersión), luego mezcla (R61-7).
 - **≥ 50 % Atlas** cuando el usuario lo pida: se mide sumando segundos de tomas contra la duración tras `tiempo`; el 60 % de mapa 2D con placas cuenta.
 
+### 8.15 Estudio «al milímetro» de IA6dEQpchy8 (13-dic-2026) — `videos/_ref_forsaken/`
+Los primeros 25 s de «How the Forsaken Built a Kingdom» (Azeroth Mapped Out) recreados con el kit; comparación en
+`videos/_ref_forsaken/atlas/render/lado_a_lado.mp4`. Lo aprendido:
+- **El «mundo 3D» de la referencia es el MISMO mapa M levantado en diorama** (en el relieve se lee «Fenris Isle»), a cuadro
+  completo, con cámara CASI RASANTE (incl ≈ 9-12°, mirada a la altura de la meseta: `y` en la cámara), cielo nublado
+  (`ambiente.cielo`), bruma ligera (`niebla.densidad` ≈ .011; con .022 todo se vuelve leche) y bosque denso de pinos DEL
+  JUEGO (`arboles` con `modelos`, n ≈ 1100). La ciudad va sobre una MESETA pintada a mano en el `_alt.png` (disco plano más
+  alto que los cerros que la rodean; con los cerros más altos que la meseta, tapan la ciudad).
+- **Escala animable ya existe:** `zoom` (claves) en la capa `modelo` = la necrópolis grande que vuelve al mapa en mini
+  (`zoom` 1 → .6 + `dy` que baja). No hace falta capa nueva.
+- **`op` del modelo NO desvanece un WMO grande** (la ciudad seguía entera con op 0): cortar con `t1` bajo el polvo/rayo.
+- Tiempos medidos (4 c/s): mesa 0-1,25 · zoom con desenfoque 1,25-2,75 · mapa con título 3,0 · brota el 3D 3,9 (mundo
+  lleno 4,9) · rayo 5,25 · tarjeta-clip 6,2 · estallido 9,4 · vuelta al mapa 10,2-10,9 · medallón 10,5 / placa 12,2 ·
+  fila de retratos 17,0 / tachado 18,7 · tarjeta de personaje 20,0 · cita 21,0 · salida 24,5. **Medir a 4 c/s, no a 2:**
+  la primera tabla a 2 c/s salió ~2 s tarde.
+- Piezas 2D nuevas en `nucleo/mg_atlas_ref.py`: `titulo_zona`, `tarjeta_clip` (clip con punteada a un ancla 3D),
+  `medallon_lugar` (aro que gira + placa), `fila_retratos` (+ hueco punteado tachado en rojo), `cita_placa`.
+- Retratos de PNJ para medallones: toma `retratos` (modelo `giro -90` de frente, cámara `incl 4`, `y` = altura de la cara,
+  `dist 1`) → recorte cuadrado → `caras/`.
+- Lo que NO pudimos igualar: el mapa continental MODERNO (la referencia usa el de Retail con letras en inglés; el nuestro es
+  un mosaico de mapas M de zona clásicos, con costuras en los bordes de zona) y el Maelstrom dibujado en el mapa del mundo
+  (el clásico no lo tiene). La necrópolis es `g_necropolis` (en Forever no existe el WMO de Naxxramas).
+
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:
 - papel el 90 % del tiempo;

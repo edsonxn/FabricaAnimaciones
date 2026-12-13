@@ -37,7 +37,9 @@ import subprocess
 import sys
 import time
 
-PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|todo|seleccionar)\b|tts_select|reescalar\.py|_voz\.py|[\\/]voz\.py"
+# 13-dic-2026 (el usuario): `(?<!revisar)_voz\.py` = los revisar_voz.py NO ocupan la GPU (los de videos/ solo leen JSON;
+# el del curso, D:\CursoFabrica, corre Whisper con device="cpu") y su nombre trababa la fila del Atlas.
+PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|todo|seleccionar)\b|tts_select|reescalar\.py|(?<!revisar)_voz\.py|[\\/]voz\.py"
                     r"|whisper|videos[\\/][^\\/\s\"]+[\\/]montaje\.py|videos[\\/][^\\/\s\"]+[\\/]codigo[\\/]render\.py"
                     # 9-dic-2026 (dos videos a la vez, hook_candado_turno.py): también la CPU a tope y el Whisper de los chequeos
                     r"|video_paralelo\.py|rehacer_tramos\.py|texto_clips\.py|idioma_voz\.py|ost_canto\.py|demucs|fab\.py\s+\S+\s+(verificar|chequeo|fx)\b(?!.*--seco)",

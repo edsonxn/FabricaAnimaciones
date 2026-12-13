@@ -73,7 +73,9 @@ TIPOS = (
     ("reescalar", "Reescalado (ESRGAN)", "🔍", r"reescalar|esrgan|upscal"),
     ("seleccion", "Selección de voz", "🎧", r"tts_select|fab\.py\s+\S+\s+seleccionar\b"),
     ("idioma", "Revisión de idioma (Whisper)", "🌐", r"idioma_voz"),
-    ("voz", "Generación de voz", "🎙️", r"tts_gen|chatterbox|applio|\brvc\b|fab\.py\s+\S+\s+voz\b|_voz\.py|[\\/]voz\.py"),
+    # 13-dic-2026: `revisar_voz.py` (curso y videos/) salía como «Generación de voz»: solo compara tomas con el texto
+    ("revvoz", "Revisión de voz (Whisper, CPU)", "🎧", r"revisar_voz\.py"),
+    ("voz", "Generación de voz", "🎙️", r"tts_gen|chatterbox|applio|\brvc\b|fab\.py\s+\S+\s+voz\b|(?<!revisar)_voz\.py|[\\/]voz\.py"),
     ("transcribir", "Transcripción (Whisper)", "📝", r"whisper|transcrib|citas_audio"),
     ("ocr", "Lectura de texto (OCR)", "🔎", r"\bocr|_ocr|ocr_|tesseract|easyocr|paddleocr|rapidocr"),
     ("tiempo", "Línea de tiempo", "⏱️", r"linea_tiempo|fab\.py\s+\S+\s+tiempo\b"),

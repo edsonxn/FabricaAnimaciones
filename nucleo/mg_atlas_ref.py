@@ -30,17 +30,21 @@ def _texto_sombra(capa, xy, s, f, color=BLANCO, alfa=1.0, r=3, op=.85):
     ImageDraw.Draw(capa).text(xy, s, font=f, fill=color + (int(255 * alfa),))
 
 
-def titulo_zona(img, t, titulo, sub="", dur=3.0, y=52):
-    """Título de zona centrado arriba. Entra con fundido + 6 px de subida en 0,4 s; sale con fundido en 0,5 s."""
+def titulo_zona(img, t, titulo, sub="", dur=3.0, y=104, letra="friz"):
+    """Título de zona centrado arriba, como el aviso de zona del juego (FRIZQT, mayúsculas y minúsculas; 13-dic: calcado de
+    IA6dEQpchy8 3,5-5,0 s). Entra con fundido + 6 px de subida en 0,4 s; sale con fundido en 0,5 s."""
     a = env(t, dur, .4, .5)
     if a <= 0:
         return
-    fT, fS = fuente("cinzel", 50, "Bold"), fuente("cinzel", 30, "Regular")
-    capa = Image.new("RGBA", (W, 170), (0, 0, 0, 0))
+    if letra == "friz":
+        fT, fS = fuente("friz", 64), fuente("friz", 40)
+    else:
+        fT, fS = fuente("cinzel", 50, "Bold"), fuente("cinzel", 30, "Regular")
+    capa = Image.new("RGBA", (W, 190), (0, 0, 0, 0))
     dy = (1 - suave(t / .4)) * 6
-    _texto_sombra(capa, ((W - texto_ancho(fT, titulo)) / 2, 8 + dy), titulo, fT, alfa=1.0, r=4)
+    _texto_sombra(capa, ((W - texto_ancho(fT, titulo)) / 2, 8 + dy), titulo, fT, alfa=1.0, r=5)
     if sub:
-        _texto_sombra(capa, ((W - texto_ancho(fS, sub)) / 2, 72 + dy), sub, fS, color=(236, 232, 222), r=3)
+        _texto_sombra(capa, ((W - texto_ancho(fS, sub)) / 2, 86 + dy), sub, fS, color=(236, 232, 222), r=4)
     pegar(img, capa, 0, y, a)
 
 

@@ -60,7 +60,7 @@ def P(t, i):
 
 
 def capa2d(img, t):
-    G.titulo_zona(img, t - 3.0, "Claros de Tirisfal", "Ruinas de Lordaeron", dur=1.7)
+    G.titulo_zona(img, t - 3.1, "Claros de Tirisfal", "Ruinas de Lordaeron", dur=2.0)
     # P7 tarjeta-clip de la necrópolis con su punteada al modelo
     if 6.2 <= t <= 10.6:
         G.tarjeta_clip(img, t - 6.2, rgba(CL_NAXX.cuadro(int((t - 6.2 + 9.6) * FPS))), "Naxxramas", "Reino Renegado · Acto III",
@@ -68,7 +68,7 @@ def capa2d(img, t):
     # P9-P12 medallón de Entrañas sobre su letrero; placa en 12,2; se encoge y se va con Sylvanas
     uc = P(t, "letrero_uc")
     if uc:
-        uc = (uc[0], uc[1] - 60)
+        uc = (uc[0], uc[1] + 6)            # ref.: el medallón va justo DEBAJO de la necrópolis mini, sobre el letrero
     G.medallon_lugar(img, t - 10.5, uc, UC_IMG, "Entrañas" if t < 20.0 else "", "construida por los muertos, para los muertos",
                      dur=10.3, d=170, placa_t=1.7, salida=(9.6, 10.2))
     # P11 fila de renegados + hueco tachado

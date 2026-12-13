@@ -395,7 +395,7 @@ async function capaDiorama(c) {
   const mat = materialMapa(tex, { tinte: c.tinte });
   const u = Object.assign(mat.userData.u, { uK: { value: 0 }, uPin: { value: texP }, uAg: { value: texA || texP }, uHayAg: { value: texA ? 1 : 0 }, uCaja: { value: new THREE.Vector4(u0, v0, u1, v1) },
     uRoca: { value: new THREE.Color(c.roca || '#7a5234') }, uAgua: { value: new THREE.Color(c.agua || '#3f7fb4') },
-    uFreq: { value: c.estratos || 1.6 }, uTiempo: { value: 0 } });
+    uFreq: { value: c.estratos || 1.6 }, uTiempo: { value: 0 }, uParedK: { value: 0 } });
   const prev = mat.onBeforeCompile;
   mat.onBeforeCompile = sh => {
     prev(sh); Object.assign(sh.uniforms, u);
@@ -404,26 +404,27 @@ async function capaDiorama(c) {
       .replace('#include <project_vertex>', `#include <project_vertex>
       vMask = aMask; vWP = (modelMatrix * vec4(transformed, 1.)).xyz; vWN = normalize(mat3(modelMatrix) * objectNormal);`);
     sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
-      uniform float uK, uFreq, uTiempo, uHayAg; uniform sampler2D uPin, uAg; uniform vec4 uCaja; uniform vec3 uRoca, uAgua;
+      uniform float uK, uFreq, uTiempo, uHayAg, uParedK; uniform sampler2D uPin, uAg; uniform vec4 uCaja; uniform vec3 uRoca, uAgua;
       varying float vMask; varying vec3 vWP; varying vec3 vWN;`)
       .replace('#include <map_fragment>', `#include <map_fragment>
       if (vMask < .004) discard;
-      if (uK > .001) {
+      if (uK > .001 || uParedK > .001) {
         vec2 pq = vec2((vMapUv.x - uCaja.x) / (uCaja.z - uCaja.x), 1. - ((1. - vMapUv.y) - uCaja.y) / (uCaja.w - uCaja.y));
         vec4 pin = texture2D(uPin, pq); pin.a = uHayAg * texture2D(uAg, pq).r;
         vec3 nn = normalize(vWN); float pend = 1. - nn.y;
         float ru = rq(vWP.xz * 1.9) * .7 + rq(vWP.xz * 5.3) * .3;
         float b = fract(vWP.y * uFreq + ru * .45);                       // ESTRATOS: franjas horizontales con ruido
         float franja = smoothstep(.0, .1, b) * (1. - smoothstep(.45, .6, b));
-        vec3 roca = mix(pin.rgb, uRoca, .55) * (.8 + .2 * franja) * (.88 + .24 * rq(vWP.xz * 7. + vWP.y * 4.));
+        vec3 roca = mix(pin.rgb, uRoca, mix(.55, .9, uParedK)) * (.8 + .2 * franja) * (.88 + .24 * rq(vWP.xz * 7. + vWP.y * 4.));
         roca *= mix(1., .82, smoothstep(.55, .9, pend));                 // las paredes más empinadas, más oscuras
         roca = mix(roca, roca * vec3(1.18, 1.05, .82), smoothstep(.75, 1., fract(vWP.y * uFreq * .5)));   // vetas ocre
-        float kR = smoothstep(.34, .62, pend);
+        float kR = smoothstep(mix(.34, .14, uParedK), mix(.62, .36, uParedK), pend);
         vec3 col = mix(pin.rgb * (.94 + .12 * rq(vWP.xz * 3.)), roca, kR);
         float ag = smoothstep(.3, .75, pin.a) * (1. - kR);
         vec3 agua = uAgua * (.85 + .3 * rq(vWP.xz * 2.5 + vec2(uTiempo * .25, 0.))) + vec3(.06, .08, .1) * smoothstep(.55, .95, rq(vWP.xz * 9. + uTiempo * .4));
         col = mix(col, agua, ag);
-        diffuseColor.rgb = mix(diffuseColor.rgb, col, uK * smoothstep(.0, .3, vMask));
+        // paredK (13-dic): las paredes empinadas se vuelven ROCA aunque el resto siga siendo el mapa (acantilado café de la ref.)
+        diffuseColor.rgb = mix(diffuseColor.rgb, col, max(uK, kR * uParedK) * smoothstep(.0, .3, vMask));
       }`);
   };
   const malla = new THREE.Mesh(geo, mat); malla.castShadow = true; malla.receiveShadow = true; malla.renderOrder = 1;
@@ -468,7 +469,7 @@ async function capaDiorama(c) {
   let ultimo = -1;
   actualizables.push(t => {
     const k = clamp(claves(c.relieve, t, 0));
-    u.uK.value = clamp(claves(c.pinturaK, t, k)); u.uTiempo.value = t;
+    u.uK.value = clamp(claves(c.pinturaK, t, k)); u.uParedK.value = clamp(claves(c.paredK, t, 0) * k); u.uTiempo.value = t;
     if (Math.abs(k - ultimo) > 1e-4) {
       kRel = c.sueloSuave ? suave(k) : k; verSuelo++;   // sueloSuave (3-dic, K7 wow_bandas_9dic): lo de encima sigue a la malla al subir
       for (let i = 0; i < pos.count; i++) pos.setY(i, hv[i] * suave(k) + .002);
@@ -783,17 +784,19 @@ function capaMirada(c) {
   const mk = o => { const q = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: c.color || '#fff2c8', transparent: true,
     depthWrite: false, blending: THREE.AdditiveBlending, opacity: o })); scene.add(q); return q; };
   const m = mk(.9), hal = mk(.25); m.renderOrder = 8; hal.renderOrder = 7;
-  const chispa = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,244,210,1)', 'rgba(255,220,150,0)'),
+  // `chispa`: false = sin destello donde toca; [interior, borde] = sus colores (13-dic: el rayo verde de la necrópolis)
+  const ch = Array.isArray(c.chispa) ? c.chispa : ['rgba(255,244,210,1)', 'rgba(255,220,150,0)'];
+  const chispa = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial(ch[0], ch[1]),
     blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
   chispa.renderOrder = 9; scene.add(chispa);
   const t0 = c.t0 || 0, dur = c.dur || .8, an = c.ancho || .12;
   actualizables.push(t => {
     const op = claves(c.op, t, 1) * (c.t1 !== undefined ? 1 - suave((t - c.t1) / .4) : 1), k = suave((t - t0) / dur);
     const vis = k > .001 && op > .01;
-    m.visible = hal.visible = chispa.visible = vis; if (!vis) return;
+    m.visible = hal.visible = vis; chispa.visible = vis && c.chispa !== false; if (!vis) return;
     const A = P(c.de[0], c.de[1], c.dyDe ?? 6), B = A.clone().lerp(P(c.a[0], c.a[1], c.dyA ?? .6), k), L = A.distanceTo(B) || .01;
     for (const [q, w, o] of [[m, an, .9], [hal, an * 3.5, .25]]) { q.position.copy(A); q.lookAt(B); q.scale.set(w, w, L); q.material.opacity = op * o; }
-    chispa.position.copy(B); chispa.scale.setScalar((1.6 + .3 * Math.sin(t * 9)) * (k > .98 ? 1.4 : 1)); chispa.material.opacity = op;
+    chispa.position.copy(B); chispa.scale.setScalar((c.chispaTam || 1.6) * (1 + .19 * Math.sin(t * 9)) * (k > .98 ? 1.4 : 1)); chispa.material.opacity = op;
   });
 }
 // VENTISCA (2-dic-2026, videos/_atlas_tamriel: «tras una ventisca que solo se abre con la Voz»): remolino de copos que gira
@@ -1060,6 +1063,15 @@ async function capaModelo(c) {
   const g = await cacheGltf[c.gltf];
   const obj = SkeletonUtils.clone(g.scene);
   colgarAdjuntos(obj, c);
+  // `sinSotano` (unidades del modelo): quita las mallas que quedan ENTERAS por debajo de esa altura (el WMO de Lordaeron trae
+  // Entrañas debajo: sin esto la ciudad se apoya en su sótano y flota ~2 u sobre el suelo). `nivel` = la altura del modelo
+  // que va al ras del suelo (por defecto, su punto más bajo). 13-dic-2026, estudio _ref_forsaken.
+  if (c.sinSotano != null) {
+    const fuera = [];
+    obj.updateMatrixWorld(true);
+    obj.traverse(o => { if (o.isMesh && new THREE.Box3().setFromObject(o).max.y < c.sinSotano) fuera.push(o); });
+    for (const o of fuera) o.parent && o.parent.remove(o);
+  }
   // tamaño: altura del modelo normalizada a `alto` unidades (si se pide)
   const caja = new THREE.Box3().setFromObject(obj), alto0 = caja.max.y - caja.min.y || 1;
   // edificios (WMO): `ancho` = lado mayor de la planta en unidades del mapa, y se centran en su planta
@@ -1085,7 +1097,7 @@ async function capaModelo(c) {
       if (c.brillo) ms.forEach(m => { if (m.emissive) { m.emissive = new THREE.Color(c.brillo); m.emissiveIntensity = c.brilloK || .35; } });
     }
   });
-  const raiz = new THREE.Group(); raiz.add(obj); obj.scale.setScalar(esc); obj.position.y = -caja.min.y * esc + (c.hunde ? -c.hunde : 0);
+  const raiz = new THREE.Group(); raiz.add(obj); obj.scale.setScalar(esc); if (c.estiraY) obj.scale.y *= c.estiraY; /* estiraY (13-dic): exagera la altura de un WMO chato */ obj.position.y = -(c.nivel ?? caja.min.y) * esc * (c.estiraY || 1) + (c.hunde ? -c.hunde : 0);
   if (c.ancho || c.centrar) { obj.position.x = -(caja.min.x + caja.max.x) / 2 * esc; obj.position.z = -(caja.min.z + caja.max.z) / 2 * esc; }
   const altoFinal = c.ancho ? alto0 * esc : (c.alto || alto0 * esc);
   scene.add(raiz);
@@ -9653,6 +9665,11 @@ function capaLacreT8(c) {
       else if (c.tipo === 'obuses_cw') capaObusesCw(c);
       else if (c.tipo === 'rumor_dlg') await capaRumorDlg(c);
       else if (c.tipo === 'retratos_dlg') await capaRetratosDlg(c);
+      else if (c.tipo === 'anillo_razas') await capaAnilloRazas(c);
+      else if (c.tipo === 'monedas_dlg') await capaMonedasDlg(c);
+      else if (c.tipo === 'pasaporte_dlg') capaPasaporteDlg(c);
+      else if (c.tipo === 'circulo_lobo') await capaCirculoLobo(c);
+      else if (c.tipo === 'cara_cita') await capaCaraCita(c);
     }
     for (const c of escritorios) await capaEscritorio(c);
     for (const [id, [u, v, dy]] of Object.entries(E.anclas || {})) anclasDef[id] = () => P(u, v, dy || 0);
@@ -11652,5 +11669,214 @@ async function capaRetratosDlg(c) {
       if (q.tajo && t >= q.f.tacha) { const k = suave((t - q.f.tacha) / .25); q.tajo.visible = true;
         q.tajo.scale.set(s * .8 * k, s * .8 * k, 1); q.tajo.position.copy(pos).add(new THREE.Vector3(0, s * .12, 0)); q.tajo.material.opacity = env * sal; }
     }
+  });
+}
+
+// ---- tes_dialogos_cambian, tomas p20-p15 (11-dic-2026): cinco animaciones nuevas (R48) que comparten dos ayudas ----
+const _FAMDLG = '"Bahnschrift SemiCondensed", "Bahnschrift", "Arial Narrow", sans-serif';
+function _placaDlg(texto, o = {}) {            // placa de texto oscura con aro hueso → {tex, asp}
+  const cv = document.createElement('canvas'), g = cv.getContext('2d'), px = o.px || 64;
+  g.font = `${o.peso || 600} ${px}px ${_FAMDLG}`;
+  const w = Math.ceil(g.measureText(texto).width + px * 1.2), h = Math.ceil(px * 1.6);
+  cv.width = w + 12; cv.height = h + 12;
+  g.fillStyle = o.fondo || 'rgba(12,10,8,.93)'; g.beginPath(); g.roundRect(6, 6, w, h, h * .28); g.fill();
+  g.lineWidth = o.borde ? 9 : 5; g.strokeStyle = o.borde || 'rgba(226,214,186,.95)'; g.stroke();
+  g.font = `${o.peso || 600} ${px}px ${_FAMDLG}`; g.fillStyle = o.color || '#f1eadb'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(texto, cv.width / 2, cv.height / 2 + px * .04);
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  return { tex: t, asp: cv.width / cv.height };
+}
+function _spriteDlg(tex, orden = 13, cx = .5, cy = 0) {
+  const m = new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, alphaTest: .03 });
+  const s = new THREE.Sprite(m); s.center.set(cx, cy); s.renderOrder = orden; s.visible = false; s.frustumCulled = false; scene.add(s); return s;
+}
+
+// ANILLO_RAZAS (p20 «su frase cambia con tu raza; hay diez»): las N razas brotan una a una como placas en un ANILLO que gira
+// despacio alrededor de un punto (Helgen), con la cara del que habla en el centro; `marcas` encienden una placa (crece, aro de
+// color, las demás se apagan) mientras la voz cita la frase de esa raza.
+// c: centro [u,v], radio (unidades de mundo, 7), dy (1.4), alto (1.3), items [{texto, t}], marcas [{i, t0, t1, color}],
+// cara {imagen, nombre, t0, alto (4), dy}, gira (rad/s, .08), op (claves), t1.
+async function capaAnilloRazas(c) {
+  const [cu, cv] = c.centro || [.5, .5], R = c.radio || 7, t1 = c.t1 ?? 1e9, alto = c.alto || 1.3;
+  const items = [];
+  for (const it of c.items || []) {
+    const a = _placaDlg(it.texto), b = _placaDlg(it.texto, { borde: '#ffd27a', color: '#fff4d6' });
+    items.push({ it, a: _spriteDlg(a.tex, 13), b: _spriteDlg(b.tex, 14), asp: a.asp });
+  }
+  const aro = new THREE.Mesh(new THREE.RingGeometry(R - .06, R + .06, 160),
+    new THREE.MeshBasicMaterial({ color: '#3a2412', transparent: true, depthWrite: false, side: THREE.DoubleSide }));
+  aro.rotation.x = -Math.PI / 2; aro.renderOrder = 6; aro.visible = false; scene.add(aro);
+  let cara = null;
+  if (c.cara) { const tx = await texturasRetratoDlg(c.cara); cara = _spriteDlg(tx.color, 15); }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .45));
+    const o = P(cu, cv, 0), N = items.length, rot = (t - (items[0]?.it.t ?? 0)) * (c.gira ?? .08);
+    aro.visible = env > .01 && t >= (items[0]?.it.t ?? 0); aro.position.copy(o); aro.position.y += .03;
+    aro.material.opacity = env * .55 * clamp((t - (items[0]?.it.t ?? 0)) / .6);
+    const activas = (c.marcas || []).filter(m => t >= m.t0 && t < m.t1);
+    items.forEach((q, i) => {
+      const ti = q.it.t ?? 0, vis = env > .01 && t >= ti; q.a.visible = q.b.visible = vis; if (!vis) return;
+      const ang = i / N * Math.PI * 2 + rot, mk = activas.find(m => m.i === i);
+      const kOn = mk ? suave((t - mk.t0) / .35) : 0, dim = activas.length && !mk ? .4 : 1;
+      const s = alto * Math.max(rebote((t - ti) / .5), .001) * (1 + .7 * kOn);
+      const pos = new THREE.Vector3(o.x + Math.cos(ang) * R, o.y + (c.dy ?? 1.4) + kOn * 1.2, o.z + Math.sin(ang) * R * .82);
+      for (const sp of [q.a, q.b]) { sp.scale.set(s * q.asp, s, 1); sp.position.copy(pos); }
+      q.a.material.opacity = env * dim * clamp((t - ti) / .15); q.b.material.opacity = env * kOn; q.b.visible = kOn > .01;
+    });
+    if (cara) { const t0 = c.cara.t0 ?? 0, vis = env > .01 && t >= t0; cara.visible = vis;
+      if (vis) { const s = (c.cara.alto || 4) * Math.max(rebote((t - t0) / .55), .001); cara.scale.set(s * .8, s, 1);
+        cara.position.copy(P(cu, cv, (c.cara.dy ?? 1) + Math.sin((t - t0) * 2) * .08)); cara.material.opacity = env; } }
+  });
+}
+
+// MONEDAS_DLG (p19 «lo que te dice depende de cuánto oro llevas»): una pila de monedas de oro 3D que sube con el contador,
+// una RAYA roja translúcida a la altura del umbral (500) y el número encima; si la cuenta baja, las monedas de arriba saltan
+// fuera. Al lado, la cara del que cuenta. c: u, v, dy (0), n (monedas a valorMax, 26), valorMax (650), umbral (500),
+// cuenta (claves [[t, valor]]), radio (.9), grosor (.16), cara {imagen, nombre, du, dv, alto, t0}, t0, t1, op.
+async function capaMonedasDlg(c) {
+  const n = c.n || 26, vmax = c.valorMax || 650, R = c.radio || .9, H = c.grosor || .16, t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9;
+  const geo = new THREE.CylinderGeometry(R, R, H * .92, 40);
+  const mat = new THREE.MeshStandardMaterial({ color: '#d9aa3c', metalness: .75, roughness: .32, emissive: '#3a2604', transparent: true });
+  const monedas = Array.from({ length: n }, () => { const m = new THREE.Mesh(geo, mat); m.visible = false; m.renderOrder = 9; scene.add(m); return m; });
+  const kU = Math.round((c.umbral ?? 500) / vmax * n);
+  const raya = new THREE.Mesh(new THREE.CylinderGeometry(R * 2.1, R * 2.1, .05, 48, 1, true),
+    new THREE.MeshBasicMaterial({ color: '#c2261a', transparent: true, depthWrite: false, side: THREE.DoubleSide }));
+  raya.renderOrder = 10; raya.visible = false; scene.add(raya);
+  const et = _placaDlg(String(c.umbral ?? 500), { borde: '#c2261a', color: '#ffd9d0', px: 56 }), spU = _spriteDlg(et.tex, 13, 0, .5);
+  const cvN = document.createElement('canvas'); cvN.width = 360; cvN.height = 130; const gN = cvN.getContext('2d');
+  const texN = new THREE.CanvasTexture(cvN); texN.colorSpace = THREE.SRGBColorSpace; const spN = _spriteDlg(texN, 14);
+  let ultimo = null;
+  let cara = null; if (c.cara) { const tx = await texturasRetratoDlg(c.cara); cara = _spriteDlg(tx.color, 15); }
+  const sem = i => { const x = Math.sin(i * 91.7) * 43758.5; return x - Math.floor(x); };
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = env > .01 && t >= t0;
+    const val = claves(c.cuenta, t, 0), k = val / vmax * n, base = P(c.u, c.v, c.dy ?? 0);
+    monedas.forEach((m, i) => {
+      const dentro = clamp(k - i), sale = clamp(i - k + 1) * (i < k + 1 ? 0 : 1);
+      m.visible = vis && (dentro > .02 || (i < (c._pico || 0) && false));
+      if (!m.visible) return;
+      const caida = 1 - dentro;
+      m.position.set(base.x + (sem(i) - .5) * .14 + caida * (sem(i + 7) - .5) * 4, base.y + H * (i + .5) + caida * 2.5, base.z + (sem(i + 3) - .5) * .14);
+      m.rotation.set(caida * 2, sem(i) * 6, caida * 1.3); mat.opacity = env;
+    });
+    const yU = base.y + H * kU;
+    raya.visible = vis; raya.position.set(base.x, yU, base.z); raya.material.opacity = env * .6 * clamp((t - t0) / .5);
+    spU.visible = vis; spU.scale.set(.9 * et.asp, .9, 1); spU.position.set(base.x + R * 2.3, yU, base.z); spU.material.opacity = env;
+    const txt = Math.round(val).toString();
+    if (txt !== ultimo) { ultimo = txt; gN.clearRect(0, 0, 360, 130); gN.font = `700 104px ${_FAMDLG}`; gN.textAlign = 'center'; gN.textBaseline = 'middle';
+      gN.lineWidth = 12; gN.strokeStyle = 'rgba(10,8,6,.95)'; gN.strokeText(txt, 180, 68); gN.fillStyle = val >= (c.umbral ?? 500) ? '#ffe08a' : '#f1eadb'; gN.fillText(txt, 180, 68); texN.needsUpdate = true; }
+    spN.visible = vis; spN.scale.set(1.5 * 360 / 130, 1.5, 1); spN.position.set(base.x, base.y + H * Math.max(k, kU) + .5, base.z); spN.material.opacity = env;
+    if (cara) { const tc = c.cara.t0 ?? t0, vc = vis && t >= tc; cara.visible = vc;
+      if (vc) { const s = (c.cara.alto || 3.6) * Math.max(rebote((t - tc) / .55), .001); cara.scale.set(s * .8, s, 1);
+        cara.position.copy(P(c.u + (c.cara.du ?? -.03), c.v + (c.cara.dv ?? 0), .6)); cara.material.opacity = env; } }
+  });
+}
+
+// PASAPORTE_DLG (p18 «el vampirismo cuenta como una raza aparte»): una cédula de pergamino de pie sobre el mapa con la RAZA en
+// grande y un sello verde; en `mordida` dos marcas de colmillo la perforan, la raza se tacha y un sello rojo «VAMPIRO» cae
+// de golpe (la cédula da un respingo). c: u, v, dy (1), alto (4), raza, sello, t0, mordida, t1, op, titulo.
+function _cedulaDlg(c, mordida) {
+  const cv = document.createElement('canvas'); cv.width = 900; cv.height = 600; const g = cv.getContext('2d');
+  g.fillStyle = '#e8d9b4'; g.beginPath(); g.roundRect(10, 10, 880, 580, 26); g.fill(); g.lineWidth = 10; g.strokeStyle = '#3b2814'; g.stroke();
+  g.lineWidth = 3; g.strokeRect(36, 36, 828, 528);
+  g.fillStyle = '#3b2814'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = `700 52px ${_FAMDLG}`; g.fillText(c.titulo || 'CÉDULA DE SKYRIM', 450, 98);
+  g.font = `500 40px ${_FAMDLG}`; g.fillText('RAZA', 450, 190);
+  g.font = `800 132px ${_FAMDLG}`; g.fillStyle = mordida ? '#6f5a3e' : '#1d2e1a'; g.fillText(c.raza || 'NÓRDICO', 450, 300);
+  if (!mordida) { g.save(); g.translate(720, 470); g.rotate(-.2); g.lineWidth = 9; g.strokeStyle = '#2f6b2a'; g.fillStyle = '#2f6b2a';
+    g.beginPath(); g.arc(0, 0, 82, 0, 7); g.stroke(); g.font = `700 34px ${_FAMDLG}`; g.fillText('SKYRIM', 0, -12); g.fillText('✔', 0, 30); g.restore(); }
+  else {
+    g.lineWidth = 16; g.strokeStyle = '#a3180c'; g.lineCap = 'round'; g.beginPath(); g.moveTo(150, 306); g.lineTo(750, 296); g.stroke();
+    g.save(); g.translate(460, 470); g.rotate(-.12); g.lineWidth = 12; g.strokeStyle = '#b01c10'; g.fillStyle = '#b01c10';
+    g.strokeRect(-230, -62, 460, 124); g.font = `800 92px ${_FAMDLG}`; g.fillText(c.sello || 'VAMPIRO', 0, 6); g.restore();
+    for (const x of [120, 196]) { g.fillStyle = '#5a0904'; g.beginPath(); g.ellipse(x, 140, 15, 22, 0, 0, 7); g.fill();
+      g.strokeStyle = 'rgba(120,10,6,.7)'; g.lineWidth = 6; g.beginPath(); g.moveTo(x, 160); g.lineTo(x + 3, 205); g.stroke(); }
+  }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+function capaPasaporteDlg(c) {
+  const a = _spriteDlg(_cedulaDlg(c, false), 13), b = _spriteDlg(_cedulaDlg(c, true), 14);
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, tm = c.mordida ?? 1e9, alto = c.alto || 4;
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = env > .01 && t >= t0;
+    a.visible = b.visible = vis; if (!vis) return;
+    const km = clamp((t - tm) / .12), golpe = t >= tm ? Math.exp(-(t - tm) * 7) * Math.sin((t - tm) * 40) * .08 : 0;
+    const s = alto * Math.max(rebote((t - t0) / .55), .001) * (1 + golpe);
+    for (const sp of [a, b]) { sp.scale.set(s * 1.5, s, 1); sp.position.copy(P(c.u, c.v, (c.dy ?? 1) + Math.sin((t - t0) * 1.7) * .06)); sp.material.rotation = golpe * .6; }
+    a.material.opacity = env * (1 - km * .999); b.material.opacity = env * km; b.visible = km > .001;
+  });
+}
+
+// CIRCULO_LOBO (p17 «el Círculo son hombres lobo»): las caras del Círculo entran una a una sobre un ANILLO de piedra que sube
+// alrededor de Jorrvaskr; `cura` (t) pone a cada una una placa verde «CURA»; `garra` (t) le cruza tres zarpazos rojos y la
+// agranda (la que no quiere curarse); `lunas` (t) hace salir Masser y Secunda al fondo. c: u, v, radio (3.2), dy (.9),
+// alto (3.4), figuras [{imagen, nombre, t0, cura?, garra?}], lunas (t), lunaPos [du, dv, alto] ([0, -.07, 9]), t1, op.
+async function capaCirculoLobo(c) {
+  const R = c.radio || 3.2, t1 = c.t1 ?? 1e9;
+  const anillo = new THREE.Mesh(new THREE.TorusGeometry(R, .22, 12, 96), new THREE.MeshStandardMaterial({ color: '#6c665c', roughness: .9, transparent: true }));
+  anillo.rotation.x = -Math.PI / 2; anillo.visible = false; scene.add(anillo);
+  const figs = [];
+  const cura = _placaDlg('CURA', { borde: '#5fbf5a', color: '#dff7d8', px: 54 });
+  const garra = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 256; const g = cv.getContext('2d');
+    g.strokeStyle = '#b3170b'; g.lineCap = 'round'; g.lineWidth = 18;
+    for (const d of [-60, 0, 60]) { g.beginPath(); g.moveTo(70 + d, 30); g.quadraticCurveTo(128 + d, 128, 150 + d, 226); g.stroke(); }
+    const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+  for (const f of c.figuras || []) {
+    const tx = await texturasRetratoDlg(f);
+    figs.push({ f, sp: _spriteDlg(tx.color, 13), cu: f.cura != null ? _spriteDlg(cura.tex, 14, .5, 1) : null, ga: f.garra != null ? _spriteDlg(garra, 15) : null });
+  }
+  const luna = (col, r) => { const cv = document.createElement('canvas'); cv.width = cv.height = 256; const g = cv.getContext('2d');
+    const gr = g.createRadialGradient(128, 128, 20, 128, 128, 128); gr.addColorStop(0, col); gr.addColorStop(.62, col); gr.addColorStop(.7, 'rgba(255,240,220,.35)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(0, 0, 256, 256); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return { sp: _spriteDlg(t, 3, .5, .5), r }; };
+  const lunas = [luna('#d9654a', 5.5), luna('#e9e4ee', 2.6)];
+  const t00 = Math.min(...figs.map(q => q.f.t0 ?? 0));
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .45)), o = P(c.u, c.v, 0), vis0 = env > .01 && t >= t00 - .3;
+    anillo.visible = vis0; anillo.position.set(o.x, o.y + .25 * suave((t - t00 + .3) / .8) - .1, o.z); anillo.material.opacity = env;
+    figs.forEach((q, i) => {
+      const t0 = q.f.t0 ?? 0, vis = env > .01 && t >= t0; q.sp.visible = vis; if (q.cu) q.cu.visible = false; if (q.ga) q.ga.visible = false; if (!vis) return;
+      const ang = i / figs.length * Math.PI * 2 - Math.PI / 2 + (t - t00) * .05;
+      const kg = q.f.garra != null ? suave((t - q.f.garra) / .3) : 0;
+      const s = (q.f.alto || c.alto || 3.4) * Math.max(rebote((t - t0) / .55), .001) * (1 + .35 * kg);
+      const pos = new THREE.Vector3(o.x + Math.cos(ang) * R, o.y + (c.dy ?? .9) + Math.sin((t - t0) * 2) * .08, o.z + Math.sin(ang) * R * .85);
+      q.sp.scale.set(s * .8, s, 1); q.sp.position.copy(pos); q.sp.material.opacity = env;
+      if (q.cu && t >= q.f.cura) { const k = rebote((t - q.f.cura) / .45); q.cu.visible = true; q.cu.scale.set(.85 * cura.asp * k, .85 * k, 1);
+        q.cu.position.copy(pos).add(new THREE.Vector3(0, -.05, 0)); q.cu.material.opacity = env; }
+      if (q.ga && kg > .01) { q.ga.visible = true; q.ga.scale.set(s * .7 * kg, s * .7 * kg, 1); q.ga.position.copy(pos).add(new THREE.Vector3(0, s * .18, 0)); q.ga.material.opacity = env; }
+    });
+    const [du, dv, al] = c.lunaPos || [0, -.07, 9];
+    lunas.forEach((l, i) => { const tl = (c.lunas ?? 1e9) + i * .5, k = suave((t - tl) / 1.4); l.sp.visible = env > .01 && k > .01;
+      if (!l.sp.visible) return; l.sp.scale.set(l.r, l.r, 1);
+      l.sp.position.copy(P(c.u + du + i * .045, c.v + dv - i * .01, al * (.55 + .45 * k) + i * 1.8)); l.sp.material.opacity = env * k; });
+  });
+}
+
+// CARA_CITA (p16, p15: el que habla deja su frase escrita): medallón con la cara que entra de pie y, debajo, una cinta oscura
+// donde la cita se ESCRIBE letra a letra (máquina de escribir) mientras la voz la dice; el medallón late en cada palabra.
+// c: u, v, imagen, nombre, cita, t0, tc (empieza a escribir), vel (letras/s, 16), t1, alto (3.6), dy (1.2), ancho (letras por
+// línea, 30), op.
+async function capaCaraCita(c) {
+  const tx = await texturasRetratoDlg(c), sp = _spriteDlg(tx.color, 13);
+  const cv = document.createElement('canvas'); cv.width = 1100; cv.height = 300; const g = cv.getContext('2d');
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8; const cinta = _spriteDlg(tex, 14, .5, 1);
+  const palabras = (c.cita || '').split(' '), lineas = []; let lin = '';
+  for (const w of palabras) { if ((lin + ' ' + w).trim().length > (c.ancho || 30) && lin) { lineas.push(lin); lin = w; } else lin = (lin + ' ' + w).trim(); }
+  if (lin) lineas.push(lin);
+  const total = lineas.join('\n'); let ultimo = -1;
+  const t0 = c.t0 ?? 0, tc = c.tc ?? t0 + .6, t1 = c.t1 ?? 1e9, vel = c.vel || 16;
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = env > .01 && t >= t0;
+    sp.visible = cinta.visible = vis; if (!vis) return;
+    const nL = clamp(Math.floor((t - tc) * vel), 0, total.length), late = nL < total.length && nL > 0 && total[nL - 1] === ' ' ? .04 : 0;
+    const s = (c.alto || 3.6) * Math.max(rebote((t - t0) / .55), .001) * (1 + late);
+    const pos = P(c.u, c.v, (c.dy ?? 1.2) + Math.sin((t - t0) * 2) * .07);
+    sp.scale.set(s * .8, s, 1); sp.position.copy(pos); sp.material.opacity = env;
+    if (nL !== ultimo) { ultimo = nL; g.clearRect(0, 0, 1100, 300);
+      const vis2 = total.slice(0, nL).split('\n'), nlin = lineas.length, h = 40 + nlin * 74;
+      g.fillStyle = 'rgba(12,10,8,.93)'; g.beginPath(); g.roundRect(6, 6, 1088, h, 26); g.fill(); g.lineWidth = 5; g.strokeStyle = 'rgba(226,214,186,.95)'; g.stroke();
+      g.font = `italic 600 60px ${_FAMDLG}`; g.fillStyle = '#f1eadb'; g.textAlign = 'left'; g.textBaseline = 'middle';
+      vis2.forEach((l, i) => g.fillText((i === 0 ? '«' : '') + l + (nL >= total.length && i === vis2.length - 1 ? '»' : ''), 36, 6 + 20 + 37 + i * 74));
+      tex.needsUpdate = true; }
+    const cs = s * .62; cinta.scale.set(cs * 1100 / 300, cs, 1); cinta.position.copy(pos); cinta.material.opacity = env * clamp((t - tc + .2) / .25);
   });
 }

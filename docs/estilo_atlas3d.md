@@ -819,6 +819,13 @@ Los primeros 25 s de «How the Forsaken Built a Kingdom» (Azeroth Mapped Out) r
   ciudad en el letrero de la zona, AL FILO del acantilado; `pinturaK .6` para que el acantilado sea roca y no mapa; cámara
   que baja de `incl 40` a `4` con el lago delante y termina con la necrópolis entera en el tercio de arriba (`y 3`,
   `dist 16-19`: más cerca se corta); cielo y niebla verde gris oscuro (`#1f2724`/`#5d6a5e`, niebla `#5f6b60`).
+- **Ciudad que FLOTA (13-dic, 3.ª ronda): `lordaeron_ligera.glb` trae Entrañas debajo** (y −148…−60): el motor la apoyaba en
+  su sótano y la ciudad quedaba ~2 u sobre el suelo. Motor nuevo: `modelo.sinSotano` (quita las mallas enteras bajo esa y),
+  `nivel` (la y del modelo que va al ras) y `estiraY` (WMO chato → ×2 como en la ref.). La ciudad va en una meseta de su
+  planta (`diorama/hacer_alt2.py` busca la orilla y la corre al N hasta que su frente caiga en el lago) y el diorama tiene
+  `paredK` (las paredes empinadas = roca café aunque el resto siga siendo mapa). `mirada.chispa` (false o colores) quita el
+  destello blanco del rayo; el humo verde de la base es una `niebla` local. Cámara del rayo: a la altura de la meseta
+  mirando ARRIBA (`incl −2…−5`, `y` ≈ meseta + 3,5, `dist` 21-26, fov 35): necrópolis entera arriba, lago en franja abajo.
 - Lo que NO pudimos igualar: el continente en 3D sigue siendo un mosaico de mapas M de zona clásicos (la ref. usa el de
   Retail, en inglés). La necrópolis es `g_necropolis` (en Forever no existe el WMO de Naxxramas).
 

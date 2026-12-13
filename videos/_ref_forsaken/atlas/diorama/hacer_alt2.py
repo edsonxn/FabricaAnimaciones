@@ -21,6 +21,7 @@ DW, DH = 2048, 1443
 CIUDAD = (.422, .424)                      # centro del letrero = donde va la ciudad
 LETRERO = (.379, .413, .466, .441)         # u0, v0, u1, v1 del letrero «ENTRAÑAS»
 PUNTO = (.4237, .3768, .003)              # el punto rojo pintado sobre las ruinas
+CIU_PLANTA = (6.3, 8.6)                    # planta de lordaeron_ligera sin sótano con ancho 8,6 (u del mapa)
 
 
 def a_px(u, v):
@@ -77,8 +78,24 @@ def main():
     disco_viejo = ((xx - 1062) ** 2 + (yy - 771) ** 2) < 170 ** 2
     viejo[disco_viejo] = 0
     mont = cv2.GaussianBlur(viejo, (0, 0), 7)
-    rell = np.exp(-(((xx - cx) / 165) ** 2 + ((yy - cy) / 80) ** 2) ** 2)    # rellano plano de la ciudad
+    # 13-dic (3.ª ronda): la ciudad va SOBRE la meseta y su frente cae en ACANTILADO directo al lago (ref. 5,2-9,5 s).
+    # Planta de la ciudad sin sótano (ancho CIU_ANCHO = su lado mayor, N-S): 5,4 x 7,4 u. Se busca la orilla del lago al sur
+    # del letrero y la ciudad se corre al norte hasta que su frente quede justo en la orilla.
+    pxu, pxv = DW / ((CAJA[2] - CAJA[0]) * 100), DH / ((CAJA[3] - CAJA[1]) * 66.7)
+    mx, my = CIU_PLANTA[0] / 2 * pxu, CIU_PLANTA[1] / 2 * pxv
+    col = agua[:, int(cx - mx * .5):int(cx + mx * .5)].mean(1)
+    fila = int(cy - 200)
+    while fila < DH - 1 and col[fila] < .5:
+        fila += 1
+    cy = fila - my - 6
+    rell = (((np.abs(xx - cx) / (mx + 18)) ** 3 + (np.abs(yy - cy) / (my + 16)) ** 3) < 1).astype(np.float32)
+    rell = cv2.GaussianBlur(rell, (0, 0), 12)
+    frente = (yy > cy + my - 4) & (np.abs(xx - cx) < mx + 30)          # del frente de la ciudad al sur: agua → pared
     mont = mont * (1 - rell)
+    uc, vc = CAJA[0] + cx / DW * (CAJA[2] - CAJA[0]), CAJA[1] + cy / DH * (CAJA[3] - CAJA[1])
+    json.dump(dict(ciu=[round(uc, 4), round(vc, 4)], orilla_v=round(CAJA[1] + fila / DH * (CAJA[3] - CAJA[1]), 4),
+                   _nota="la escribe hacer_alt2.py; la lee tomas.py"), open(os.path.join(AQ, "ciudad.json"), "w"))
+    print("ciudad", uc, vc)
     # solo Tirisfal (y sus montes de borde) sube
     pol = json.load(open(os.path.join(R, "mapas", "norte_8k.json"), encoding="utf-8"))["poligonos"]["tirisfal"]
     zm = np.zeros((DH, DW), np.uint8)
@@ -87,7 +104,9 @@ def main():
     zona = cv2.GaussianBlur(zm.astype(np.float32), (0, 0), 30)
     tierra_s = cv2.GaussianBlur(tierra.astype(np.float32), (0, 0), 1.4)            # acantilado: casi vertical
     h = zona * (tierra_s * .30 + mont * tierra * .55)
-    h = np.maximum(h, rell * tierra_s * .30 * zona)
+    meseta = rell * .32
+    h = np.maximum(h * (1 - rell), meseta)
+    h[frente & (agua > 0)] = 0                                                       # el lago, sin rampa: pared vertical
     cv2.imwrite(os.path.join(AQ, "lord_alt2.png"), np.clip(h * 255, 0, 255).astype(np.uint8))
     hoja = np.hstack([cv2.resize(crop, (768, 541)), cv2.cvtColor(cv2.resize((h * 255).astype(np.uint8), (768, 541)), cv2.COLOR_GRAY2BGR)])
     cv2.circle(hoja, (int(cx * 768 / DW) + 768, int(cy * 541 / DH)), 6, (0, 0, 255), 2)

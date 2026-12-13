@@ -24,3 +24,7 @@ Hallazgos en `docs/estilo_atlas3d.md` §8.15.
   igualita): mapa del mundo = montaje de Classic + mapas M (`_kit_atlas3d/mapas/mundo/azeroth_mundo_4k.jpg`), mesa con tono
   sepia y desenfoque de pantalla en el zoom, Tirisfal en meseta con acantilado al lago y ciudad al filo, arbolitos densos,
   cámara a ras con la necrópolis entera. ◐ Render completo A+B + `montaje2d.py` en turno (log `atlas/render/_3d.log`).
+- 13-dic (3.ª ronda, «la ciudad está despegada del suelo»): 24 cuadros comparados 3,6-14 s. Causa: el WMO traía Entrañas
+  debajo → `sinSotano`/`nivel`/`estiraY` en el motor; meseta de la planta con frente en acantilado de roca (`paredK`); rayo
+  sin destello blanco + humo verde; cámara a ras mirando arriba; título en FRIZQT; papel en vez de franja negra; necrópolis
+  mini sobre el medallón. ✔ Render completo + `lado_a_lado.mp4` 16:12.

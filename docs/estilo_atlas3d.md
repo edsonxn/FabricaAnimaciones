@@ -834,6 +834,39 @@ Los primeros 25 s de «How the Forsaken Built a Kingdom» (Azeroth Mapped Out) r
 - Lo que NO pudimos igualar: el continente en 3D sigue siendo un mosaico de mapas M de zona clásicos (la ref. usa el de
   Retail, en inglés). La necrópolis es `g_necropolis` (en Forever no existe el WMO de Naxxramas).
 
+### 8.16 PISO DE CALIDAD DEL KIT = la receta de `_ref_forsaken` (13-dic-2026, TODOS los canales con Atlas; RGC §R73)
+El usuario, tras la 4.ª ronda: «ahora sí me gustó… documéntalo para que lo agregues al kit. Para futuros videos, ya hacer esa
+calidad con esos efectos y todo… se aplica para los otros canales también». Esa escena es el PISO: ninguna toma 3D sale con
+menos capas que ella. Se copia la RECETA (qué ingredientes lleva una toma), nunca la escena (§R58: cada frase su animación).
+Código de referencia: `videos/_ref_forsaken/atlas/tomas.py` (toma B) + `montaje2d.py`; resultado `render/lado_a_lado.mp4`.
+
+| # | Ingrediente | Cómo (kit) | Warcraft | Fallout (Pip-Boy, §9) | Skyrim (pergamino, §10) |
+|---|---|---|---|---|---|
+| 1 | Entrada desde el mundo | mesa con velas + mapa del mundo en papel, zoom con desenfoque de PANTALLA (σ 0→12→0) | `azeroth_mundo_4k.jpg` sepia | terminal / Pip-Boy con el mapa del Yermo | pergamino de Skyrim sobre la mesa |
+| 2 | Título de la zona | `mg_atlas_ref.titulo_zona` en la letra del juego, mayúsc. y minúsc. | FRIZQT | Monofonto | Futura Condensed / Sovngarde |
+| 3 | Brota SOLO la zona | diorama con máscara dilatada a la orilla, meseta baja, `paredK 1` (acantilado de roca), lo de fuera plano con sus letras | sí | mapa verde levantado, paredes en roca oscura | pergamino levantado, roca gris/nieve |
+| 4 | Vegetación densa | miles de árboles chicos del juego (`arboles` con `modelos`, n 2500-3500, alto ≤ 1) | pinos/copas | árboles secos, matorral | pinos nevados |
+| 5 | Edificio real APOYADO | `modelo` con `sinSotano` / `nivel` / `estiraY`, al filo del terreno; nunca flotando (comprobar en cuadro de prueba) | WMO de wow.export | modelo extraído del juego (§8.17) | modelo extraído del juego (§8.17) |
+| 6 | Cámara | baja de `incl 40` a ras y mira ARRIBA (`incl −2…−5`, `y` = meseta + 3,5, fov 35); lo importante entero en el tercio de arriba | | | |
+| 7 | Atmósfera | `ambiente` cielo + niebla del tono de la zona, `niebla` local, ceniza (`nieve` gris tam ≥ .24) | verde gris | verde fósforo / polvo | nieve real |
+| 8 | Efecto con CAPAS (nunca una sola) | `mirada` con `nucleo` + `particulas` + `anillos` + `chispa` de color; humo local; `nova` + `polvo` en el golpe | rayo vil | radiación / láser | grito / magia |
+| 9 | Luz que toca el terreno | `luz` con `u, v, dy` (dist ≤ 6 bajo el objeto, ≤ 4,5 sobre la ciudad; más = tiñe cerros y agua) | | | |
+| 10 | 2D encima, en español | `tarjeta_clip` (clip real con punteada al ancla 3D), `medallon_lugar`, `fila_retratos`, `cita_placa` (§R72: se leen) | | | |
+| 11 | Vuelta al mapa SIN corte | el modelo se encoge a mini (`zoom`) sobre el medallón del lugar | | | |
+| 12 | Revisión | cuadros de prueba antes del render; hoja a 4 c/s; lado a lado si hay referencia | | | |
+
+### 8.17 Modelos 3D de Fallout y Skyrim (13-dic-2026; el usuario: «para Yermo y Tamriel… conseguir modelos 3D del juego»)
+Los juegos de Bethesda guardan los modelos como `.nif` dentro de archivos `.bsa`/`.ba2` en `Data/`. Instalados en esta PC:
+**Skyrim SE** (`D:/SteamLibrary/steamapps/common/Skyrim Special Edition/Data`, `Skyrim - Meshes0/1.bsa`, `Textures0-7.bsa`) y
+**Fallout New Vegas** (`C:/Program Files (x86)/Steam/steamapps/common/Fallout New Vegas/Data`, `Fallout - Meshes.bsa`,
+`Textures/Textures2.bsa` + DLC). **Fallout 4 NO está instalado** (haría falta para videos de la Commonwealth).
+Ruta (equivalente a wow.export): (1) sacar `.nif` + `.dds` del `.bsa` (BSA Browser / B.A.E., o un extractor propio en
+Python: BSA v104 de NV = zlib; v105 de Skyrim SE = LZ4) → (2) Blender 4.2 (ya instalado) + add-on **PyNifly** (Skyrim SE,
+FO4, FO76 y NV/FO3; con Blender 4.2 la v19.4 o anterior; NV menos fiable) en modo sin ventana (`blender -b --python`) →
+(3) exportar `.glb` a `videos/_kit_atlas3d/modelos_tes|fo/` con texturas PNG (DDS BC7 de Skyrim SE → `texconv`). Terreno
+real (opcional): alturas de la worldspace con xEdit/xLODGen en vez de pintar el `_alt.png` a mano. Estado: SIN montar
+(falta el permiso del usuario para bajar PyNifly y texconv); prueba propuesta: un edificio de cada juego.
+
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:
 - papel el 90 % del tiempo;

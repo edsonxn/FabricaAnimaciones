@@ -988,3 +988,9 @@ El usuario: aprovechar la función de YouTube de subir miniaturas (y título) en
 - Glifos: una fuente sin el carácter dibuja un cuadro vacío (Cinzel no trae «→»: salieron cuadros en 10 datos de `wow_16dic`). `mg_atlas` ya cambia solo los glifos que faltan por su suplente (`_SUPLENTES`, «→» → «»») en todo texto que dibuje o mida con PIL.
 - Revisión: en `FAB_FX_FINAL=1 fab.py <v> fx hoja`, cada texto y elemento se tiene que leer a 640×360 (el tamaño de la hoja ≈ un celular). Si cuesta leerlo ahí, no pasa.
 
+### R73 · PISO DE CALIDAD DEL KIT ATLAS = LA RECETA DE `_ref_forsaken` (13-dic-2026, TODOS los canales con Atlas)
+- **El usuario, tras ver la 4.ª ronda del estudio que recrea los primeros 25 s de IA6dEQpchy8 (Azeroth Mapped Out):** «ahora sí me gustó y parece que lo hiciste bien. Documéntalo para que lo agregues al kit. Para futuros videos, pues ya hacer esa calidad con esos efectos y todo… ese mismo kit se aplica para los otros canales también».
+- Toda toma 3D del Kit Atlas (Warcraft, Radio Yermo, Tamriel, Runa, Expediente 141…) lleva como mínimo los ingredientes de la tabla de `docs/estilo_atlas3d.md` §8.16: entrada desde el mundo con desenfoque, título de zona en la letra del juego, solo la zona brota en meseta con acantilado de roca, vegetación densa del juego, edificio real APOYADO (nunca flotando), cámara que baja a ras y mira arriba, atmósfera (cielo, niebla, ceniza), efectos con varias capas (núcleo, partículas, anillos, humo, luz que toca el terreno), piezas 2D en español que se leen y vuelta al mapa sin corte.
+- Se copia la receta, nunca la escena: §R58 (cada frase una animación nueva) y §R64 (cuota 20-30 %, al inicio) siguen.
+- Cada juego la traduce con su material (§8.16, columnas Fallout/Skyrim); modelos de Fallout y Skyrim: §8.17.
+

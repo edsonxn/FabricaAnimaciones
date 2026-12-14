@@ -152,14 +152,16 @@ c.append(dict(tipo="modelo", gltf=MT + "whiterun_afueras.glb", **ciudad, t0=tSub
 # --- el dragón: entra del oeste, se detiene sobre el llano mirando al fuego, escupe, y se va sobre Dragonsreach al NE
 VUELO_IN = [[tDrag, HOVER[0] - .055, HOVER[1] - .03], [tDrag + 1.2, HOVER[0] - .025, HOVER[1] - .016],
             [tHover, HOVER[0], HOVER[1]], [tHover + .2, HOVER[0] + .0008, HOVER[1] + .0010]]
-c.append(dict(tipo="modelo", gltf=MT + "dragon.glb", u=HOVER[0], v=HOVER[1], alto=.85, camina=VUELO_IN, frente=180,
-              dy=[[tDrag, 3.2], [tHover, 2.0]], vuela=[.06, 2.4], t0=tDrag, t1=tVuela, mancha=.9,
+# dragon_aleteo.glb (13-dic, pedido del usuario): aletea con su esqueleto real (bethesda/aleteo_dragon.py, 1,2 s por aletazo,
+# el cuerpo ya sube y baja dentro del clip) → `vuela` solo deriva lento; al irse aletea más rápido (vel 1,35)
+c.append(dict(tipo="modelo", gltf=MT + "dragon_aleteo.glb", u=HOVER[0], v=HOVER[1], alto=.85, camina=VUELO_IN, frente=180,
+              dy=[[tDrag, 3.2], [tHover, 2.0]], vuela=[.025, 1.3], vel=1, t0=tDrag, t1=tVuela, mancha=.9,
               op=[[tDrag, 0], [tDrag + .4, 1]], ancla="dragon",
               estrella="«Yol Toor Shul» → el dragón se detiene sobre el llano y escupe fuego"))
 VUELO_OUT = [[tVuela, HOVER[0] + .0008, HOVER[1] + .001], [tVuela + 1.0, HOVER[0] + .02, HOVER[1] - .004],
              [tVuela + 2.4, DR[0], DR[1] - .004], [tVuela + 4.2, DR[0] + .05, DR[1] - .05]]
-c.append(dict(tipo="modelo", gltf=MT + "dragon.glb", u=HOVER[0], v=HOVER[1], alto=.85, camina=VUELO_OUT, frente=180,
-              dy=[[tVuela, 2.0], [tVuela + 2.4, Y_DR + 1.0], [tVuela + 4.2, 3.4]], vuela=[.05, 2.4], t0=tVuela,
+c.append(dict(tipo="modelo", gltf=MT + "dragon_aleteo.glb", u=HOVER[0], v=HOVER[1], alto=.85, camina=VUELO_OUT, frente=180,
+              dy=[[tVuela, 2.0], [tVuela + 2.4, Y_DR + 1.0], [tVuela + 4.2, 3.4]], vuela=[.02, 1.3], vel=1.35, t0=tVuela,
               t1=tVuela + 4.3, mancha=.9, op=[[tVuela + 3.6, 1], [tVuela + 4.2, 0]]))
 # --- ★ el fuego en CAPAS: rayo con núcleo + chispas que caen girando + anillos; humo; nova y polvo; luz naranja en el pasto
 c.append(dict(tipo="mirada", de=[HOVER[0] + .0035, HOVER[1] + .0010], a=FUEGO, dyDe=1.95, dyA=.5, t0=tFuego, dur=.4,

@@ -42,13 +42,19 @@ for item in NIFS:
         piv.location = (x, y, z)
         piv.rotation_euler = (0, 0, math.radians(rz))
 
+# NIF_ANIMAR=<script.py> (13-dic): el modelo conserva su esqueleto y el script le hornea un clip (aleteo_dragon.py);
+# el .glb sale con piel y animación (el motor la reproduce con AnimationMixer: `anim`/`vel` de la capa modelo).
+ANIMAR = os.environ.get("NIF_ANIMAR")
+if ANIMAR:
+    exec(compile(open(ANIMAR, encoding="utf-8").read(), ANIMAR, "exec"), {"bpy": bpy, "__name__": "animar"})
+
 # fuera lo que no es malla visible: colisiones (bhk*), marcadores, mallas de editor, sombras/LOD
 MALO = ("bhk", "collision", "editormarker", "marker", "_lod", "shadow", "occlusion", "portal", "roombound")
 for o in list(bpy.data.objects):
     n = o.name.lower()
     if o.type == "MESH" and (any(m in n for m in MALO) or not o.data.polygons or o.display_type in ("WIRE", "BOUNDS")):
         bpy.data.objects.remove(o, do_unlink=True)
-    elif o.type in ("LIGHT", "CAMERA", "ARMATURE"):
+    elif o.type in ("LIGHT", "CAMERA") or (o.type == "ARMATURE" and not ANIMAR):
         bpy.data.objects.remove(o, do_unlink=True)
 
 mallas = [o for o in bpy.data.objects if o.type == "MESH"]
@@ -107,7 +113,8 @@ for m in list(bpy.data.materials):
 
 os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
 bpy.ops.object.select_all(action="SELECT")
-bpy.ops.export_scene.gltf(filepath=SALIDA, export_format="GLB", use_selection=False, export_apply=True,
-                          export_image_format="JPEG", export_jpeg_quality=88, export_animations=False, export_skins=False,
+bpy.ops.export_scene.gltf(filepath=SALIDA, export_format="GLB", use_selection=False, export_apply=not ANIMAR,
+                          export_image_format="JPEG", export_jpeg_quality=88, export_animations=bool(ANIMAR),
+                          export_skins=bool(ANIMAR),
                           export_morph=False, export_lights=False, export_cameras=False)
 print("GLB", SALIDA, os.path.getsize(SALIDA), flush=True)

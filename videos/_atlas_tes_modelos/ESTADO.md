@@ -4,7 +4,8 @@ una prueba de ambos juegos, digamos de 30 segundos»). Gemela: `videos/_atlas_fo
 
 ## En curso
 ✔ 13-dic 19:21 — `atlas/render/atlas_tes_modelos.mp4` (30 s, 1080p, audio del juego). Mandado al celular por Rayo.
-Falta solo su visto bueno.
+13-dic noche: visto bueno del usuario con UNA corrección: «el dragón no tiene animación de vuelo» → `dragon_aleteo.glb`
+(esqueleto real + aleteo por código, `bethesda/aleteo_dragon.py`); B y montaje rehechos y mandados por Rayo.
 
 ## Guion visual (~30 s, sin voz)
 - 0-2,8 mesa con utilería DE SKYRIM (libros, jarra, copa, candelabro y vela de cuerno, todo .glb del juego) + mapa de papel

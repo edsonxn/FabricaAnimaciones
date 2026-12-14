@@ -896,6 +896,16 @@ Trampas medidas:
 - Alfa: con el enlace directo textura→Alpha, el exportador glTF de Blender 4.2 saca BLEND (translúcido y mal ordenado) →
   nodos «menor que .5» + «1 − x» = MASK. Y PyNifly marca como alfa casi todo material de NV (319 de 330), cuando en NV el
   alfa de la difusa suele ser el brillo: la verdad es la `NiAlphaProperty` de cada forma (`nif.ALFA`, → `_alfa_nif`).
+- **Criaturas que vuelan ALETEAN, nunca planean tiesas** (13-dic, corrección del usuario a la demo de Skyrim). Las animaciones
+  del juego (`Skyrim - Animations.bsa` → `meshes/actors/dragon/animations/mtidle_hover.hkx`) son Havok 2010 de **64 bits**
+  (SE) y el `hkxcmd.exe` que trae PyNifly solo lee las de 32 (LE): `EXPORTKF` no saca nada → aleteo por código con el
+  esqueleto REAL: `NIF_ANIMAR=nucleo/atlas3d/bethesda/aleteo_dragon.py NIF_OPACO=1 python -I -X utf8
+  nucleo/atlas3d/bethesda/modelo.py tes dragon_aleteo "meshes/actors/dragon/character assets/dragon.nif"` → `.glb` con piel
+  y clip «aleteo» (1,2 s exactos, se repite sin salto). PyNifly trae los huesos de la piel SIN jerarquía: la cadena se arma
+  con cinemática directa (hombro → codo → muñeca → dedos, cada uno con retraso de fase: el ala ondula), el cuerpo sube en el
+  golpe hacia abajo, la cola y el cuello se mecen. El `.nif` descansa con las alas en V: centro +2°, hombro ±28°, codo 12,
+  muñeca 8 (con ±40/24/18 tocaba el suelo). En la toma: `vel` 1 en estático y 1,35 al irse; `vuela` solo deriva lento
+  (el sube y baja ya va en el clip). Para Fallout u otra criatura de Skyrim: otro script como `aleteo_dragon.py`.
 
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:

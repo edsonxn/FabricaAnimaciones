@@ -1072,6 +1072,21 @@ Pedido: «1 de prueba para un canal nuevo de Minecraft, con su estilo voxel obvi
 narración como si fuera el inicio de 1 video». Tema: el creeper nació de un error en el modelo del cerdo (minecraft.wiki,
 Creeper › Development; mecha de 1,5 s = 30 ticks, › Behavior). Voz David (`qRUgOhnxGASxirG4fKjv`, cuenta 4).
 
+### 11.0 Decisiones del canal (14-dic-2026, el usuario)
+- **Canal en INGLÉS:** la ayuda de YouTube («Use automatic dubbing», support.google.com/youtube/answer/15569972) dobla un video
+  en inglés a 20 idiomas (español, portugués, francés, alemán, italiano, hindi e indonesio con entonación expresiva) y uno en
+  español solo a 3 (inglés, portugués, árabe). Escritura y nombres = versión inglesa del juego.
+- **Voz = Alex - Upbeat, Energetic and Clear** `yl2ZDV1MzN4HbQJbMihG` (biblioteca pública, americana, joven), `eleven_v4_turbo`,
+  `language_code="en"`. Muestras comparadas: `videos/_muestras_voz_mc_en/` (Brian, Michael C. Vincent, James, Russell).
+- **Sin música de C418 ni de Lena Raine** (excepción a §R19 «canales de juegos = OST»): un video con contenido reclamado por
+  derechos NO se dobla, y la OST de Minecraft es de sus compositores. Música propia sin reclamos (Lyria, piano/ambiente en el
+  espíritu del juego, o la Biblioteca de audio de YouTube); los SFX del juego sí.
+- **Competencia medida (14-dic, búsqueda en YouTube, cuadros de sus videos más vistos):** nadie hace el formato «mapa que se
+  levanta en 3D». Casi todos son captura del juego con rótulos (Skip the Tutorial, Prism, Sipover «the entire history of
+  minecraft, i guess» 38 M, Crescendex, Wifies 4,3 M subs), motion graphics de documental (neo «How Minecraft Was Made»,
+  The Game Theorists) o cámara con la cara (EYstreem). Los más cercanos usan modelos 3D renderizados: **Block Facts**
+  (1,8 M subs, escenas 3D con los modelos del juego) y **Flatlife** (bloque 3D + clips con su fuente).
+
 ### 11.1 La receta §8.16 traducida a Minecraft
 | Ingrediente de `_ref_forsaken` | En Minecraft |
 |---|---|

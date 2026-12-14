@@ -42,3 +42,10 @@ Música C418 «Minecraft» (`music_game_minecraft.wav`); `random_fuse` (siseo), 
 
 ## Sesiones
 - 13-dic: sesión hija de la madre del día (Atlas). «continúa el video _atlas_minecraft».
+
+## Decisiones del 14-dic (el usuario)
+- El canal será en INGLÉS (doblaje automático de YouTube: inglés → 20 idiomas; español → 3).
+- Voz elegida: **Alex** `yl2ZDV1MzN4HbQJbMihG` (de 5 muestras en `videos/_muestras_voz_mc_en/`).
+- Música: nada de C418/Lena Raine (un reclamo apaga el doblaje); música propia sin reclamos + SFX del juego.
+- Competencia y detalle: `docs/estilo_atlas3d.md` §11.0.
+

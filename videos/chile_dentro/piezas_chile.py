@@ -37,8 +37,9 @@ ROJO = rgb("e0453a")
 
 # ------------------------------------------------------------ mano
 def mano(im, x, y, ang, s, t, cierra=0.0, lado=1, seed=7000, antes=None, abre_pulgar=0.0):
-    """Muñeca en (x, y); la mano apunta hacia `ang` (rad, 0 = derecha). cierra 0 = abierta, 1 = puño; los dedos se cierran
-    en cascada (índice primero). lado = +1 / −1 voltea el pulgar (mano derecha/izquierda vista de frente)."""
+    """Mano de CARICATURA (15-dic, pedido del usuario: «más sencilla, sin dedos, solo el pulgar»): un mitón redondo + pulgar.
+    Muñeca en (x, y), apunta hacia `ang`. cierra 0 = mitón estirado, 1 = puño redondo (se acorta y engorda: aplastar/estirar).
+    `antes` pinta lo que sostiene ENTRE el mitón y el pulgar (el pulgar queda por delante: así se ve que lo agarra)."""
     c, si = math.cos(ang), math.sin(ang)
 
     def T(p):
@@ -46,44 +47,26 @@ def mano(im, x, y, ang, s, t, cierra=0.0, lado=1, seed=7000, antes=None, abre_pu
         p[:, 1] *= lado
         return np.stack([x + s * (p[:, 0] * c - p[:, 1] * si), y + s * (p[:, 0] * si + p[:, 1] * c)], 1).astype(np.float32)
 
-    a_ = min(s, 2.6) * 0.8                                        # tinta fina aunque la mano sea grande
-    # palma: más ancha en los nudillos que en la muñeca, nudillos en arco suave
-    palma = curva([(-4, -10), (12, -14), (27, -15.5), (31, -6), (31.5, 4), (28, 14), (14, 15), (-4, 10)], 6, True)
-    forma(im, T(palma), PIEL, t, seed, tinta=2.6 * a_, sombra=(PIEL_OSC, 0, 5 * lado, 0.45))
+    a_ = min(s, 2.6) * 0.8
+    u = min(1.0, max(0.0, cierra))
+    L = 40 - 12 * u                       # largo del mitón (se acorta al cerrar)
+    A = 14 + 3 * u                        # medio ancho (engorda al cerrar)
+    mit = curva([(-3, -9), (6, -A), (L * 0.55, -A - 1), (L - 4, -A * 0.75), (L + 1, -2), (L - 3, A * 0.7),
+                 (L * 0.55, A * 0.95), (6, A * 0.8), (-3, 9)], 8, True)
+    forma(im, T(mit), PIEL, t, seed, tinta=2.6 * a_, sombra=(PIEL_OSC, 0, 6 * lado, 0.45),
+          luz=(BLANCO, -3, -5, 0.18))
+    if u > 0.3:                           # pliegue del puño (una sola curva, de caricatura)
+        linea(im, T(curva([(L - 9, -A * 0.55), (L - 5, 0), (L - 9, A * 0.5)], 5)), 1.6 * a_, seed=seed + 40, t=t,
+              alfa=0.6 * min(1, (u - 0.3) * 3))
     if antes is not None:
         antes(im)
-    # dedos: índice, medio, anular, meñique; 3 falanges (0.45/0.32/0.23) que se doblan en cascada hacia la palma
-    base_y = (-11.2, -3.8, 3.6, 10.6)
-    largo = (30, 33, 31, 24)
-    ancho = (7.6, 8.0, 7.6, 6.6)
-    for k in range(4):
-        u = min(1.0, max(0.0, cierra * 1.3 - k * 0.1))          # índice primero
-        p = np.array([29.5 + (0.8 if k in (1, 2) else 0), base_y[k]], np.float32)
-        a = (k - 1.5) * 0.07
-        pts = [p.copy()]
-        for j, f in enumerate((0.45, 0.32, 0.23)):
-            a += u * (0.95, 1.25, 1.05)[j]
-            p = p + largo[k] * f * np.array([math.cos(a), math.sin(a)], np.float32)
-            pts.append(p.copy())
-        forma(im, T(cinta(pts, ancho[k], ancho[k] * 0.88)), PIEL, t, seed + 10 + k, tinta=2.2 * a_,
-              sombra=(PIEL_OSC, 0, 2.5, 0.3))
-        if u < 0.35:                                              # uña sutil, sin tinta
-            q, r = pts[-1], pts[-2]
-            dd = (q - r) / (np.linalg.norm(q - r) + 1e-6)
-            c0 = q - dd * 3.0
-            forma(im, T(elipse(c0[0], c0[1], 3.0, 2.4, math.atan2(dd[1], dd[0]))), rgb("f9e3d2"), t, seed + 20 + k,
-                  tinta=0, amp=0.3)
-    # pulgar: nace del costado de la palma cerca de la muñeca, dos falanges, apunta adelante-afuera; al cerrar cruza por delante
-    u = min(1.0, cierra)
-    b0 = np.array([4, 9], np.float32)
-    a = 0.75 - 0.95 * u - 0.35 * abre_pulgar
-    p1 = b0 + 15 * np.array([math.cos(a), math.sin(a)], np.float32)
-    a2 = a - 0.25 - 0.9 * u
-    p2 = p1 + 13 * np.array([math.cos(a2), math.sin(a2)], np.float32)
-    forma(im, T(cinta([b0, p1, p2], 11.5, 7.6)), PIEL, t, seed + 30, tinta=2.3 * a_, sombra=(PIEL_OSC, 0, 2.5, 0.3))
-    if cierra < 0.4:                                               # pliegue de la palma
-        linea(im, T(curva([(6, 6), (14, 0), (22, -7)], 5)), 1.2 * a_, seed=seed + 40, t=t, alfa=0.45)
-    return dict(palma=T([(22, 0)])[0], punta=T([(56, -4)])[0])
+    # pulgar: salchicha redonda que nace del costado; abierto apunta afuera, cerrado se acuesta sobre el objeto
+    b0 = np.array([7, A * 0.55], np.float32)
+    a = 1.05 - 1.15 * u - 0.4 * abre_pulgar
+    p1 = b0 + 17 * np.array([math.cos(a), math.sin(a)], np.float32)
+    forma(im, T(cinta([b0, (b0 + p1) / 2, p1], 12.5, 10.5)), PIEL, t, seed + 30, tinta=2.3 * a_,
+          sombra=(PIEL_OSC, 0, 2.5, 0.3))
+    return dict(palma=T([(L * 0.55, 0)])[0], punta=T([(L + 12, -2)])[0])
 
 
 def brazo_ik(im, hombro, objetivo, l1, l2, ancho, t, col_manga, seed=7100, codo_lado=1, tinta=3.6):

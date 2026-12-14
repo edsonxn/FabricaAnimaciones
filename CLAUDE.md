@@ -46,6 +46,7 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 - **Cada imagen por IDENTIDAD, no por nombre (6-nov):** contra la infobox; hoja `previews/pegatinas_check.jpg` mirada a mano. → RGC §R32
 - **Personaje en tarjeta = SE LE VE LA CARA (25-nov, regla importante):** recorte desde arriba o `caras/`, nunca el pecho; mirarlo en `fx hoja`. **Mapas de juegos = mapa ORIGINAL con ícono en cada punto (25-nov).** → RGC §R44
 - **Lo que no existe → Flow como captura real (5-nov):** ingredientes reales y estilo del juego; beta = «BETA / RECREACIÓN»; también para enriquecer. → RGC §R36
+- **Imágenes de Flow = NANO BANANA 3 (14-dic, TODOS los canales):** toda imagen de Flow (miniaturas, pegatinas, logos, banners, fotogramas) con el modelo Nano Banana 3, ya no 2/2.1/Lite; Flow con la cuenta Edsonxn en el navegador integrado de la app. → RGC §R76
 - **Prompts de Flow (27-nov, TODOS los proyectos):** Omni 1.2 a 360p (1 pto/s) y reescalar gratis; ingredientes RENOMBRADOS y citados con `@nombre` diciendo su papel; bloques `[0-3s]`, diálogo entre comillas, `SFX:`/`No music`/«Do not add subtitles»; consistencia = Ampliar (mismo plano) o Guardar cuadro → Fotogramas (otro plano) + mismas referencias de cara/vestuario. → RGC §R47 · `docs/flow_prompts.md`
 - **Mapas reales con ruta + SFX del mismo juego (23/29-oct):** ≥ mitad de puestos en listas de misiones; coordenadas UESP. → RGC §R30 · **Fotos en el mapa (23-oct):** foto real de lo nombrado junto a su marcador. → RGC §R31
 - **Rigor (30-sep):** cuadro cada ~3 s; lista de bloqueos; densidad ≥ 3 planos; al crear un estilo, actualizar doc, esta tabla, `api_kz` y galería. → RGC §R27 · `docs/estilo_kurzgesagt.md` § «ERRORES»
@@ -97,6 +98,7 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 | Radio Yermo (`radio_yermo`) §C18 | Fallout = receta de Tamriel, Profeta con filtro de radio (17-nov) | `tes_secretos_40/` | `formula/radio_yermo.md` |
 | Amaya Vibes (`canal_amaya`) §C19 | Scrapbook coquette, voz Regina (10-nov; no subir sin su OK) | `amaya_navidad/` | `estilo_scrapbook_coquette.md` |
 | Mil por Minuto (`mil_por_minuto`) §C20 | Cómo se fabrican las marcas + el negocio, SECUENCIA YT + plano de la línea y contador, voz Brian C (19-nov) | `tes_secretos_40/` | `formula/mil_por_minuto.md` |
+| **Mapped in Blocks** (`mapped_in_blocks`, EN) §C22 | Minecraft en INGLÉS: historia y secretos con el Kit Atlas VOXEL (mapa que se levanta en bloques), voz Alex, SIN música C418/Lena Raine (el reclamo apaga el doblaje a 20 idiomas) (14-dic) | `_atlas_minecraft/` | `estilo_atlas3d.md` §11 |
 | **Campaña Daniel Cervantes** (proyecto, NO canal; `campana_dc_*`) §C21 | Demos verticales 90 s de propuestas para Juchipila: maqueta de arcilla 3D del valle real + datos con fuente; voz CLONADA de Daniel en 1.ª persona (cuenta 4, v4 sobria); sin seguridad ni nóminas; nada se publica sin OK; entrega por Rayo (27-nov) | `campana_dc_agua/` | `campana_daniel_cervantes.md` |
 
 (Docs en `docs/`, ejemplos en `videos/`, fórmulas en `canales/formula/`.)

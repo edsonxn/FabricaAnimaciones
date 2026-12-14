@@ -10,7 +10,7 @@ Marcas: **[OF]** fuente oficial · **[COM]** comunidad · **[PROBADO]** comproba
 - Omni 1.2: **1 punto/s a 360p**, 3 puntos/s a 720p, hasta 10 s por toma; **reescalar a 1080p = 0 puntos** (hasta 10 s) [OF]
   https://support.google.com/flow/answer/16526234 → siempre **360p** y reescalar el que sirva [OF] (blog Labs).
 - Ampliar (Extend) cuesta lo mismo por segundo añadido (10 s = 10 pts) [OF][PROBADO].
-- Imágenes Nano Banana 2.1 = 0 puntos [PROBADO]. Probar barato (imagen o 360p) antes de gastar.
+- **Imágenes = Nano Banana 3 en todo (14-dic-2026, §R76)** (antes: Nano Banana 2.1 = 0 puntos [PROBADO]). Probar barato (imagen o 360p) antes de gastar.
 
 ## 1. Ingredientes: subir, NOMBRAR y citar con @ [PROBADO]
 1. Subir: pegar con Ctrl+V en el campo del prompt (Chrome) — cada imagen queda en el proyecto como «image.png».

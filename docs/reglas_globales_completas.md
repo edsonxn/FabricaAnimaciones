@@ -1008,3 +1008,22 @@ El usuario: aprovechar la función de YouTube de subir miniaturas (y título) en
 - **ENMIENDA 14-dic-2026 (mismo día), el usuario:** «quiero que hagamos el estilo como hicimos del video del cachalote… es el mismo que ya usaba el canal de Kuriox en los Shorts». El estilo del canal es la **ACUARELA PINTADA A MANO POR CÓDIGO** (`docs/estilo_acuarela_pincel.md`, copiar de `videos/chicle_dentro/` en horizontal o `ballena_estomago/` en vertical) con TODA la vara de calidad de arriba (manos, movimiento, efectos en capas, tira de movimiento antes del render). El motor `toon.py` queda como alternativa, no como estilo del canal. Piezas nuevas de calidad: `videos/chile_dentro/piezas_chile.py` (`mano()` con 4 dedos de 3 falanges en cascada y pulgar, `brazo_ik()` para que la mano TOQUE lo que agarra, `llamas()` en 3 capas + chispas) y `_tira.py` (tira de movimiento). Prueba de 30 s: `videos/chile_dentro/` (gancho de «¿Qué pasa DENTRO de ti si comes el chile MÁS picante?»).
 - **ENMIENDA 15-dic-2026, el usuario (tras ver la prueba):** «la mano se ve medio rara… incluso cuando agarra el objeto… cambiarla por una más sencilla, sin dedos, tal vez nada más con el pulgar, de caricatura». La mano del canal es un **MITÓN + PULGAR** (`piezas_chile.mano()`), no una mano con dedos; lo demás de la prueba le gustó («en general está buena la animación»).
 
+### R76 · IMÁGENES DE FLOW = NANO BANANA 3 (14-dic-2026, TODOS los canales y proyectos)
+El usuario (14-dic-2026, al crear el canal Mapped in Blocks): «documenta que todo lo de imágenes de Flow que necesitemos las hagamos
+con Nano Banana 3 en todos los canales». Toda imagen que se genere en Flow (miniaturas y sus versiones por idioma, pegatinas,
+fichas, fondos, logos y banners de canal, fotogramas de partida para video, recreaciones) se hace con el modelo **Nano Banana 3**
+(selector de modelo del cuadro de texto de Flow > Imagen). Ya no Nano Banana 2 / 2.1 / Lite, aunque salgan a 0 puntos.
+- Antes de generar, comprobar en el chip del cuadro que diga «Nano Banana 3»; si el proyecto arrancó con otro, cambiarlo.
+- Flow se usa con la cuenta del usuario (Edsonxn, jairedson5@gmail.com): está abierta en el NAVEGADOR INTEGRADO de la app
+  (`mcp__Claude_Browser__*`). El Chrome con la extensión puede estar en otra cuenta de Google (la de trabajo): ahí no.
+- Si Nano Banana 3 pide puntos o no aparece, decírselo al usuario antes de usar otro modelo.
+- Video sigue con su regla (§R47: Omni a 360p y reescalar).
+
+### C22 · Mapped in Blocks (`mapped_in_blocks`, @MappedInBlocks, UCYdsblE68lfD6yA2EJ0eUhw) — alta 14-dic-2026
+Canal en INGLÉS (el usuario, 14-dic: más público y el doblaje automático de YouTube lleva el inglés a 20 idiomas, el español a 3)
+de historia, secretos y origen de las cosas de Minecraft. Motor = Kit Atlas en VOXEL con material del juego (demo
+`videos/_atlas_minecraft/`, `docs/estilo_atlas3d.md` §11): el mapa que brota bloque a bloque, la escena dirigida frase por frase,
+interfaz del juego en 2D. Voz Alex `yl2ZDV1MzN4HbQJbMihG`. Música: NADA de C418/Lena Raine (excepción a §R19): un reclamo de
+derechos deja el video sin doblaje automático; música propia sin reclamos + SFX del juego. Nombres y textos de la versión inglesa
+del juego. Descripción con aviso «Not an official Minecraft product…». Arte del canal con Flow (Nano Banana 3, §R76) en
+`canales/arte/mapped_in_blocks/`. Creado por Claude bajo la cuenta de Edsonxn; verificación por SMS y `yt conectar` = el usuario.

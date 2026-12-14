@@ -1,0 +1,24 @@
+{
+  "canal_id": "UCYdsblE68lfD6yA2EJ0eUhw",
+  "nombre": "Mapped in Blocks",
+  "handle": "@MappedInBlocks",
+  "idioma": "en",
+  "estilo": "Canal en INGLÉS (alta 14-dic-2026, bajo la cuenta de Google de Edsonxn) de historia, secretos y origen de las cosas de Minecraft con el Kit Atlas en VOXEL: el mapa que se levanta en bloques y la escena dirigida frase por frase (demo videos/_atlas_minecraft, docs/estilo_atlas3d.md §11). Voz Alex yl2ZDV1MzN4HbQJbMihG (ElevenLabs, eleven_v4_turbo, language_code en). SIN música de C418/Lena Raine (un reclamo apaga el doblaje automático a 20 idiomas): música propia sin reclamos + SFX del juego. Nombres y textos de la versión inglesa del juego. Competencia: Block Facts, Flatlife, Skip the Tutorial, Sipover (estilo_atlas3d §11.0).",
+  "horario": {
+    "zona": "America/Mexico_City",
+    "hora_local": null,
+    "utc": null,
+    "ciclo_dias": null,
+    "nota": "Sin decidir: canal nuevo sin datos; público objetivo en inglés (EE. UU.) + doblaje automático."
+  },
+  "publicados": [],
+  "alta": {
+    "fecha": "2026-12-14",
+    "cuenta": "Edsonxn (jairedson5@gmail.com), cuenta de marca",
+    "pais": "MX",
+    "para_ninos": false,
+    "arte": "canales/arte/mapped_in_blocks/ (Flow, Nano Banana 3: banner = mapa de pergamino que se levanta en bloques con el título; logo = bloque de pasto con mapa y alfiler)",
+    "palabras_clave": "minecraft history, secrets, facts, lore, mobs, creeper origin, explained, old versions, removed features, documentary",
+    "pendiente": "verificar por SMS (el usuario) y python fab.py yt conectar → idioma del canal en (en) por API"
+  }
+}

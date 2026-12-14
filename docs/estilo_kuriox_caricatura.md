@@ -1,4 +1,4 @@
-# Kuriox · «Caricatura 2D pro» (desde el 14-dic-2026, RGC §R75)
+# Kuriox · Acuarela del cachalote con vara de calidad (14-dic-2026, RGC §R75 + enmienda)
 
 _Pedido del usuario (14-dic-2026): «hay errores de animación, hay que cambiar el estilo: que sea igual 2D caricatura, pero bien hecho, con buenas animaciones, buenos efectos… algunas están mal hechas, sobre todo las manos, y el movimiento de algunas cosas no está bien hecho». Visto en `utiles_escolares` (9-dic) y `cocina_oculta` (13-dic), hechos con los kits planos `nucleo/mg_estuche.py` y `nucleo/mg_cocina.py`._
 
@@ -11,18 +11,19 @@ _Pedido del usuario (14-dic-2026): «hay errores de animación, hay que cambiar 
 | Paleta cálida de `mg_estuche` (azul/rojo goma, papel crema) | Efectos de una sola capa (un destello plano y ya) |
 | ≥ 3 animaciones nuevas por video (§R48) | `mano()` de `mg_estuche.py` — RETIRADA, no se reutiliza |
 
-## Motor
-- **`nucleo/toon.py`** (el de `gato_cobarde`, `docs/estilo_cartoon90.md`): cada cuadro se redibuja; formas elásticas (`blob`, `tubo`, `eje_curvo`) que se estiran y aplastan con volumen; trazo de tinta de grosor variable re-trazado a 12 dibujos/s (`FPS_DIB`) con el movimiento a 30 fps; sombra de celda de 2 tonos (`sombra_celda`); cámara con capas y paralaje; `final()` = luz + grano + viñeta + bloom.
-- Curvas de tiempo: `Pista` (claves con anticipación/rebote/muelle), `muelle`, `lag` (acción superpuesta), `pulso`, `rebote`, `tiembla`. Prohibido mover nada con `lerp` lineal pelón.
-- Formato horizontal 1920×1080 para los largos (toon nació vertical: comprobar `W, H` de `motor` antes de la primera escena y fijar el formato del video).
-- Las piezas propias del canal van en `nucleo/toon_kuriox.py` (manos, objetos cotidianos, efectos); `mg_estuche`/`mg_cocina` solo se usan como paleta y referencia de diseño de tarjetas, no como acabado.
+## Motor (ENMIENDA del mismo 14-dic: el usuario eligió la acuarela del cachalote)
+- **Kit `acuarela.py`** (`docs/estilo_acuarela_pincel.md`): papel, lavados con borde húmedo, tinta que hierve a 12 fps, chibi, transición = la acuarela se desborda. Copiar de `videos/chicle_dentro/` (largo horizontal) o `videos/ballena_estomago/` (Short vertical).
+- **Piezas de calidad** (nacieron en la prueba `videos/chile_dentro/`, cópialas): `piezas_chile.mano()` (palma, 4 dedos con 3 falanges que se cierran en cascada, pulgar del lado correcto, `antes=` pinta lo que sostiene ENTRE la palma y los dedos), `brazo_ik()` (dos huesos: la mano LLEGA al objeto), `llamas()` (3 capas + brillo + chispas). La mano bolita de `personajes_ia.nina` se tapa con la mesa o se reemplaza por `brazo_ik` + `mano`.
+- Movimiento por claves con anticipación, arco (`- arco·sin(πu)`) y `e_back` al llegar (ver `CLAVES` y `_mano_abanico` en `chile_dentro/plano_a.py`: la muñeca guía, el giro llega tarde, los dedos más tarde aún).
+- Alternativa (no es el estilo del canal): `nucleo/toon.py` (`docs/estilo_cartoon90.md`).
+- Tira de movimiento: `python _tira.py <nombre> t0 t1 [n]` → `previews/movimiento_<nombre>.jpg`.
 
 ## Los 12 principios, cómo se aplican aquí (lista de control)
 1. **Aplastar y estirar** — todo lo que cae, golpea o arranca se deforma conservando el área.
 2. **Anticipación** — antes de cada acción grande, un contra-movimiento de 4-8 cuadros.
 3. **Puesta en escena** — una acción a la vez en foco; el resto quieto o desenfocado.
-4. **Pose a pose** con claves en `Pista`; nada de interpolar posiciones a mano.
-5. **Acción continuada y superpuesta** — puntas, cordones, tapas, gotas y dedos llegan después del cuerpo (`lag`).
+4. **Pose a pose** con claves (lista de poses con tiempo, ángulo, cierre y arco); nada de mover con `lerp` lineal pelón.
+5. **Acción continuada y superpuesta** — puntas, cordones, tapas, gotas y dedos llegan después del cuerpo (retraso de fase).
 6. **Entrar y salir suave** — `e_inout`/`e_back`; arranques y frenos nunca secos (salvo un golpe a propósito).
 7. **Arcos** — manos, objetos lanzados y cabezas viajan en curva (`bezier2/3`), no en línea recta.
 8. **Acción secundaria** — parpadeo, respiración, polvo al aterrizar, temblor de impacto.
@@ -47,5 +48,5 @@ Cada efecto importante lleva al menos 3 de: núcleo brillante + halo (`luz_radia
 3. Si una mano o un movimiento se ve torpe, se rehace ANTES de seguir; la torpeza de una referencia no se copia.
 4. `python fab.py <v> chequeo` (incluye el candado de comentarios §R74).
 
-## Primer video del estilo
-Antes de producir: construir `nucleo/toon_kuriox.py` con la mano (7 poses) y 2-3 objetos de prueba, renderizar una prueba de 10 s y pedir su visto bueno por la tele (§R25) antes de hacer el video entero (como la toma de prueba del Kit Atlas, §R54).
+## Prueba del estilo
+`videos/chile_dentro/` (14-dic-2026, 28,6 s, horizontal): gancho de «¿Qué pasa DENTRO de ti si comes el chile MÁS picante?». Si gusta, es el inicio del largo.

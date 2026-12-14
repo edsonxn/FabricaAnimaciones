@@ -1,0 +1,173 @@
+{
+ "fondo": "#120d08",
+ "sol": [
+  -50,
+  80,
+  40
+ ],
+ "noche": [
+  [
+   0,
+   0.55
+  ],
+  [
+   1.25,
+   0.55
+  ],
+  [
+   2.4,
+   0.15
+  ]
+ ],
+ "desenfoque": [
+  [
+   0,
+   3
+  ],
+  [
+   1.25,
+   4
+  ],
+  [
+   1.6,
+   12
+  ],
+  [
+   2.2,
+   16
+  ],
+  [
+   2.8,
+   18
+  ]
+ ],
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 2.8,
+ "capas": [
+  {
+   "tipo": "voxel",
+   "datos": "/videos/_atlas_minecraft/atlas/voxel/mesa.json",
+   "id": "mesa",
+   "origen": [
+    -75,
+    -25.05,
+    -75
+   ],
+   "bloque": 25
+  },
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_minecraft/atlas/voxel/mapa_antes.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "particulas_mc",
+   "mundo": "mesa",
+   "grupos": [
+    {
+     "clase": "llama",
+     "fuentes": [
+      [
+       0.5,
+       1.72,
+       5.5
+      ]
+     ],
+     "t0": -1,
+     "t1": 3.0,
+     "cada": 0.16,
+     "semilla": 1
+    },
+    {
+     "clase": "llama",
+     "fuentes": [
+      [
+       5.5,
+       1.72,
+       0.5
+      ]
+     ],
+     "t0": -1,
+     "t1": 3.0,
+     "cada": 0.16,
+     "semilla": 2
+    }
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -62.5,
+    22.45,
+    62.5
+   ],
+   "color": "#ffb860",
+   "dist": 220,
+   "decae": 1.1,
+   "intensidad": 900
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    62.5,
+    22.45,
+    -62.5
+   ],
+   "color": "#ffb860",
+   "dist": 220,
+   "decae": 1.1,
+   "intensidad": 900
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    87.5,
+    9.95,
+    87.5
+   ],
+   "color": "#ffd090",
+   "dist": 160,
+   "decae": 1.1,
+   "intensidad": 500
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.56,
+   "dist": 118,
+   "incl": 34,
+   "giro": -4
+  },
+  {
+   "t": 1.25,
+   "u": 0.505,
+   "v": 0.54,
+   "dist": 108,
+   "incl": 37,
+   "giro": -3
+  },
+  {
+   "t": 1.9,
+   "u": 0.5,
+   "v": 0.52,
+   "dist": 55,
+   "incl": 45,
+   "giro": -2
+  },
+  {
+   "t": 2.8,
+   "u": 0.48169,
+   "v": 0.5039,
+   "dist": 18,
+   "incl": 52,
+   "giro": -3
+  }
+ ]
+}

@@ -4587,7 +4587,7 @@ function ajustarSol() {
 window.cuadro = t => {
   ultimoT = t;
   for (const f of actualizables) f(t);
-  luces(t); camaraEn(t); ajustarSol();
+  luces(t); camaraEn(t); for (const f of posCamara) f(t); ajustarSol();
   renderDOF(t);
   const a = {};
   for (const [id, fn] of Object.entries(anclasDef)) {
@@ -9711,6 +9711,14 @@ function capaLacreT8(c) {
       else if (c.tipo === 'pasaporte_dlg') capaPasaporteDlg(c);
       else if (c.tipo === 'circulo_lobo') await capaCirculoLobo(c);
       else if (c.tipo === 'cara_cita') await capaCaraCita(c);
+      else if (c.tipo === 'voxel') await capaVoxel(c);                      // MINECRAFT (13-dic, §11)
+      else if (c.tipo === 'ente_mc') await capaEnteMC(c);
+      else if (c.tipo === 'item_mc') await capaItemMC(c);
+      else if (c.tipo === 'particulas_mc') await capaParticulasMC(c);
+      else if (c.tipo === 'vuelan_mc') await capaVuelanMC(c);
+      else if (c.tipo === 'cielo_mc') await capaCieloMC(c);
+      else if (c.tipo === 'calco_mc') await capaCalcoMC(c);
+      else if (c.tipo === 'temblor_mc') capaTemblorMC(c);
     }
     for (const c of escritorios) await capaEscritorio(c);
     for (const [id, [u, v, dy]] of Object.entries(E.anclas || {})) anclasDef[id] = () => P(u, v, dy || 0);
@@ -11919,5 +11927,507 @@ async function capaCaraCita(c) {
       vis2.forEach((l, i) => g.fillText((i === 0 ? '«' : '') + l + (nL >= total.length && i === vis2.length - 1 ? '»' : ''), 36, 6 + 20 + 37 + i * 74));
       tex.needsUpdate = true; }
     const cs = s * .62; cinta.scale.set(cs * 1100 / 300, cs, 1); cinta.position.copy(pos); cinta.material.opacity = env * clamp((t - tc + .2) / .25);
+  });
+}
+
+// ======================================================================= MINECRAFT (13-dic-2026, demo videos/_atlas_minecraft)
+// Kit Atlas en VOXEL con material DEL JUEGO (estilo_atlas3d §11). Todo en coordenadas de BLOQUE (x este, y arriba, z sur);
+// la capa «voxel» fija dónde cae el bloque (0, 0, 0) en el mundo (por defecto, el rincón del mapa lleno que pinta
+// nucleo/atlas3d/minecraft/mapa.py) y las demás capas MC la usan (MCW). Texturas siempre «nearest» (pixel del juego).
+//   voxel       malla de nucleo/atlas3d/minecraft/bloques.py: sube del papel por grupos, «pop» bloque a bloque, cráter
+//               (la animación va en la GPU: atributos aT/aH/aC). c.datos = json; c.hunde = t en que vuelve al papel.
+//   ente_mc     criatura con el modelo de cajas del juego (creeper, cerdo, «cerdo de pie» = el modelo fallido) y su
+//               textura: camina, mira, mecha (se hincha y parpadea), morfo cerdo→creeper con disolución por texel.
+//   item_mc     objeto del juego extruido de su PNG de 16 px (como se ve en la mano o tirado en el suelo).
+//   particulas_mc  explosión (explosion_0-15), humo (generic_7→0), llamas de antorcha, hojas que caen, brillo,
+//               trozos de bloque y bloques que salen volando (con su textura) y quedan como objetos tirados.
+//   cielo_mc    sol cuadrado y nubes del juego.   calco_mc  plano con otra textura sobre el mapa (el mapa «después»).
+//   temblor_mc  sacudida de cámara (posCamara, después de camaraEn).
+const posCamara = [];
+const MCW = {};
+const MC_TEX = '/videos/_kit_atlas3d/modelos_mc/textures/';
+const _mcTexCache = {};
+async function texMC(url, mip = false) {
+  const k = url + mip; if (_mcTexCache[k]) return _mcTexCache[k];
+  const t = await new THREE.TextureLoader().loadAsync(url);
+  t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter;
+  t.minFilter = mip ? THREE.LinearMipmapLinearFilter : THREE.NearestFilter; t.generateMipmaps = mip; t.anisotropy = mip ? 8 : 1;
+  _mcTexCache[k] = t; return t;
+}
+function BW(w, x, y, z) { return new THREE.Vector3(w.X0 + x * w.b, w.Y0 + y * w.b, w.Z0 + z * w.b); }
+function alturaMC(w, x, z, despues = false) {   // superficie (y del primer bloque libre) en la columna
+  const A = despues && w.J && w.J.alturas_despues ? w.J.alturas_despues : w.alturas; if (!A) return 0;
+  const i = Math.min(Math.max(Math.floor(x), 0), w.N - 1), j = Math.min(Math.max(Math.floor(z), 0), w.N - 1);
+  return A[j * w.N + i];
+}
+const MC_PARS = `
+attribute vec4 aT; attribute vec2 aH; attribute vec3 aC;
+uniform float uT, uDR, uDP, uHr, uSink, uSinkK, uRise0;
+float mcRebote(float x) { x = clamp(x, 0., 1.); return x >= 1. ? 1. : 1. - cos(x * 4.712389) * exp(-x * 4.5) * (1. - x); }
+float mcBack(float x) { x = clamp(x, 0., 1.); float s = 1.9; return 1. + (s + 1.) * pow(x - 1., 3.) + s * pow(x - 1., 2.); }`;
+const MC_VERT = `
+{
+  float t = uT; bool muere = false;
+  float s = clamp((t - aT.x) / uDR, 0., 1.);
+  float off = -(1. - mcRebote(s)) * uHr;
+  if (s <= 0.) muere = true;
+  float tS = uSink + (aT.x - uRise0) * uSinkK;
+  float k = clamp((t - tS) / uDR, 0., 1.); off -= k * k * (3. - 2. * k) * uHr; if (k >= 1.) muere = true;
+  if (aT.y > -1e8) { float p = clamp((t - aT.y) / uDP, 0., 1.); if (p <= 0.) muere = true; transformed = aC + (transformed - aC) * mcBack(p); }
+  if (t >= aT.z) muere = true;
+  if (t >= aH.x && t < aH.y) muere = true;
+  transformed.y += off;
+  if (muere) transformed = vec3(0., -1e4, 0.);
+}`;
+function inyectaMC(mat, U) {
+  mat.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, U);
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\n' + MC_PARS)
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\n' + MC_VERT);
+  };
+  mat.customProgramCacheKey = () => 'mcvoxel';
+}
+async function capaVoxel(c) {
+  const J = await (await fetch(c.datos)).json();
+  const base = c.datos.slice(0, c.datos.lastIndexOf('/') + 1);
+  const buf = await (await fetch(base + J.bin)).arrayBuffer();
+  const atlas = await texMC(base + J.atlas, true);
+  const m = J.mapa || {};
+  const b = c.bloque ?? m.bloque ?? 1;
+  const w = { b, X0: c.origen ? c.origen[0] : (m.u0 - .5) * MAPA, Y0: c.origen ? c.origen[1] : (c.y0 ?? .002),
+              Z0: c.origen ? c.origen[2] : (m.v0 - .5) * D, J, N: J.n || 128, alturas: J.alturas, atlasTex: atlas, cel: J.celda,
+              tiles: J.tiles, base };
+  MCW[c.id || 'zona'] = w;
+  const U = { uT: { value: 0 }, uDR: { value: J.DR }, uDP: { value: J.DP }, uHr: { value: c.hondo ?? 18 },
+              uSink: { value: c.hunde ?? 1e9 }, uSinkK: { value: c.hundeK ?? .35 }, uRise0: { value: c.sube0 ?? 0 } };
+  const raiz = new THREE.Group(); raiz.position.set(w.X0, w.Y0, w.Z0); raiz.scale.setScalar(b); scene.add(raiz);
+  for (const [clase, d] of Object.entries(J.mallas)) {
+    const g = new THREE.BufferGeometry();
+    const F = k => new Float32Array(buf, d[k][0], d[k][1]);
+    g.setAttribute('position', new THREE.BufferAttribute(F('pos'), 3));
+    g.setAttribute('normal', new THREE.BufferAttribute(F('nor'), 3));
+    g.setAttribute('uv', new THREE.BufferAttribute(F('uv'), 2));
+    const col = F('col'); for (let i = 0; i < col.length; i++) col[i] = Math.pow(col[i], 2.2);   // tinte y sombra del juego (sRGB) → lineal
+    g.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    g.setAttribute('aT', new THREE.BufferAttribute(F('t'), 4));
+    g.setAttribute('aH', new THREE.BufferAttribute(F('h'), 2));
+    g.setAttribute('aC', new THREE.BufferAttribute(F('c'), 3));
+    g.setIndex(new THREE.BufferAttribute(new Uint32Array(buf, d.idx[0], d.idx[1]), 1));
+    const agua = clase === 'agua';
+    // el agua del juego casi no recibe sombra de cara: sin luz (Basic) se ve el azul del bioma como en el juego
+    const mat = new (agua ? THREE.MeshBasicMaterial : THREE.MeshLambertMaterial)({ map: atlas, vertexColors: true,
+      alphaTest: agua ? 0 : .5, transparent: agua, opacity: agua ? .9 : 1, depthWrite: !agua,
+      side: clase === 'planta' ? THREE.DoubleSide : THREE.FrontSide });
+    inyectaMC(mat, U);
+    const malla = new THREE.Mesh(g, mat); malla.frustumCulled = false; malla.castShadow = !agua; malla.receiveShadow = true;
+    if (!agua) {
+      const dm = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: atlas, alphaTest: .5,
+        side: clase === 'planta' ? THREE.DoubleSide : THREE.FrontSide });
+      inyectaMC(dm, U); dm.customProgramCacheKey = () => 'mcvoxeldepth'; malla.customDepthMaterial = dm;
+    }
+    if (agua) malla.renderOrder = 5;
+    raiz.add(malla);
+  }
+  actualizables.push(t => { U.uT.value = t; raiz.visible = claves(c.op, t, 1) > .01; });
+}
+
+// ---------------------------------------------------------------- criaturas (modelo de cajas del juego)
+// caja con el UV del juego (texOffs u, v; w, h, d en píxeles); frente = +z, derecha de la criatura = -x
+function cajaMC(w, h, d, u, v, tw, th, ox = 0, oy = 0, oz = 0) {
+  const g = new THREE.BoxGeometry(w, h, d);
+  const R = [[u + d + w, v + d, d, h], [u, v + d, d, h], [u + d, v, w, d], [u + d + w, v, w, d], [u + d, v + d, w, h], [u + 2 * d + w, v + d, w, h]];
+  const uv = g.attributes.uv;
+  for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) {
+    const i = f * 4 + k, [rx, ry, rw, rh] = R[f];
+    uv.setXY(i, (rx + uv.getX(i) * rw) / tw, 1 - (ry + (1 - uv.getY(i)) * rh) / th);
+  }
+  g.translate(ox, oy, oz);
+  return g;
+}
+// definiciones en píxeles del MUNDO (y hacia arriba desde los pies, frente +z), traducidas de los modelos de Java
+const MODELOS_MC = {
+  creeper: { tex: 'entity/creeper/creeper.png', tw: 64, th: 32, partes: [
+    { id: 'cabeza', piv: [0, 18, 0], caja: [8, 8, 8, 0, 0, 0, 4, 0] },
+    { id: 'cuerpo', piv: [0, 12, 0], caja: [8, 12, 4, 16, 16, 0, 0, 0] },
+    { id: 'p0', piv: [-2, 6, -4], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 0 },
+    { id: 'p1', piv: [2, 6, -4], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 1 },
+    { id: 'p2', piv: [-2, 6, 4], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 1 },
+    { id: 'p3', piv: [2, 6, 4], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 0 }] },
+  cerdo: { tex: 'entity/pig/temperate_pig.png', tw: 64, th: 64, partes: [
+    { id: 'cabeza', piv: [0, 12, 6], caja: [8, 8, 8, 0, 0, 0, 0, 4] },
+    { id: 'hocico', padre: 'cabeza', piv: [0, 0, 0], caja: [4, 3, 1, 16, 16, 0, -1.5, 8.5] },
+    { id: 'cuerpo', piv: [0, 13, -2], caja: [10, 16, 8, 28, 8, 0, 2, 3], rx: Math.PI / 2 },
+    { id: 'p0', piv: [-3, 6, -7], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 0 },
+    { id: 'p1', piv: [3, 6, -7], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 1 },
+    { id: 'p2', piv: [-3, 6, 5], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 1 },
+    { id: 'p3', piv: [3, 6, 5], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 0 }] },
+};
+async function modeloMC(nombre, matExtra = {}) {
+  const M = MODELOS_MC[nombre];
+  const tex = await texMC(MC_TEX + M.tex);
+  const mat = new THREE.MeshLambertMaterial({ map: tex, alphaTest: .1, ...matExtra });
+  const raiz = new THREE.Group(), partes = {};
+  for (const p of M.partes) {
+    const [w, h, d, u, v, ox, oy, oz] = p.caja;
+    const g = new THREE.Group(); g.position.set(...p.piv);
+    const m = new THREE.Mesh(cajaMC(w, h, d, u, v, M.tw, M.th, ox, oy, oz), mat); m.castShadow = true; m.receiveShadow = true;
+    g.add(m); if (p.rx) g.rotation.x = p.rx;
+    (p.padre ? partes[p.padre] : raiz).add(g); partes[p.id] = g; g.userData = { ...p, base: g.position.clone() };
+  }
+  return { raiz, partes, mat, tex };
+}
+function sombraBlob(tam) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(tam, tam), new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, opacity: .55 }));
+  texMC(MC_TEX + 'misc/shadow.png').then(t => { m.material.map = t; m.material.needsUpdate = true; });
+  m.rotation.x = -Math.PI / 2; m.renderOrder = 2; return m;
+}
+// disolución por TEXEL (el pixel del juego): uDis 0→1; `entra` = la que aparece (las dos van en el mismo morfo)
+function disolverMC(mat, U, entra, tw, th) {
+  mat.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, U);
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float uDis, uBlanco;')
+      .replace('#include <map_fragment>', `#include <map_fragment>
+        { vec2 tx = floor(vMapUv * vec2(${tw}., ${th}.)); float n = fract(sin(dot(tx, vec2(12.9898, 78.233))) * 43758.5453);
+          ${entra ? 'if (n >= uDis) discard;' : 'if (n < uDis) discard;'}
+          float borde = ${entra ? 'step(uDis - .08, n)' : 'step(n, uDis + .08)'} * step(.001, uDis) * step(uDis, .999);
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.55, 1., .45), borde * .8);
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(1.), uBlanco); }`);
+  };
+  mat.customProgramCacheKey = () => 'mcdis' + (entra ? 1 : 0) + tw;
+}
+function camino(k, t) {                 // [[t, x, z], ...] → [x, z, rumbo (rad, 0 = +z), velocidad (bloques/s)]
+  if (!k || !k.length) return null;
+  if (t <= k[0][0]) return [k[0][1], k[0][2], null, 0];
+  for (let i = 0; i < k.length - 1; i++) {
+    const [ta, xa, za] = k[i], [tb, xb, zb] = k[i + 1];
+    if (t <= tb) { const s = (t - ta) / Math.max(tb - ta, 1e-6), e = suave(s);
+      const dx = xb - xa, dz = zb - za, L = Math.hypot(dx, dz);
+      const vel = L / Math.max(tb - ta, 1e-6) * 6 * s * (1 - s);
+      return [xa + dx * e, za + dz * e, L > 1e-4 ? Math.atan2(dx, dz) : null, L > 0 ? vel : 0]; }
+  }
+  const u = k[k.length - 1]; return [u[1], u[2], null, 0];
+}
+// ente_mc: modelo 'creeper' | 'cerdo' | 'morfo' (cerdo → de pie → creeper). camina [[t, x, z]], rumbo (grados, 0 = sur/+z),
+// mira: {t0, t1, xyz?: 'camara'} (la cabeza sigue a la cámara), mecha: [t0, t1] (se hincha y parpadea; en t1 desaparece),
+// morfo: {pie: [t0, t1] (el cuerpo gira de tumbado a de pie), dis: [t0, t1] (disolución al creeper)}, t0/t1, ancla.
+async function capaEnteMC(c) {
+  const w = MCW[c.mundo || 'zona'] || { b: c.bloque || 1, X0: 0, Y0: 0, Z0: 0 };
+  const esc = w.b / 16 * (c.escala || 1);
+  const grupo = new THREE.Group(); scene.add(grupo);
+  const morfo = c.modelo === 'morfo';
+  const A = await modeloMC(morfo ? 'cerdo' : c.modelo);
+  A.raiz.scale.setScalar(esc); grupo.add(A.raiz);
+  let B = null;
+  const U = { uDis: { value: 0 }, uBlanco: { value: 0 } }, UB = { uDis: { value: 0 }, uBlanco: { value: 0 } };
+  if (morfo) {
+    B = await modeloMC('creeper'); B.raiz.scale.setScalar(esc); grupo.add(B.raiz);
+    disolverMC(A.mat, U, false, 64, 64); disolverMC(B.mat, UB, true, 64, 32);
+  } else disolverMC(A.mat, UB, true, MODELOS_MC[c.modelo].tw, MODELOS_MC[c.modelo].th);
+  const blob = sombraBlob(14 * esc); grupo.add(blob);
+  let rumbo = (c.rumbo || 0) * Math.PI / 180, fase = 0, ultT = null, pos = new THREE.Vector3();
+  const altoCab = morfo ? 28 : (c.modelo === 'creeper' ? 22 : 12);
+  if (c.ancla) anclasDef[c.ancla] = () => grupo.visible ? grupo.position.clone().add(new THREE.Vector3(0, altoCab * esc * 1.25, 0)) : null;
+  if (c.anclaPies) anclasDef[c.anclaPies] = () => grupo.visible ? grupo.position.clone() : null;
+  const pata = (P, k, amp) => { for (const id of ['p0', 'p1', 'p2', 'p3']) { const g = P.partes[id]; if (g) g.rotation.x = (g.userData.pierna ? 1 : -1) * Math.sin(k) * amp; } };
+  actualizables.push(t => {
+    const vis = t >= (c.t0 ?? -1e9) && t < (c.t1 ?? 1e9);
+    grupo.visible = vis; if (!vis) return;
+    const cp = camino(c.camina, t) || [c.x, c.z, null, 0];
+    const dt = ultT === null ? 0 : Math.max(0, Math.min(t - ultT, .1)); ultT = t;
+    // gira hacia donde camina en ~0,3 s (sin salto); `giraDesde` = cuándo empieza a voltear antes de caminar
+    let objetivoR = cp[2];
+    if (objetivoR === null && c.camina && c.giraDesde !== undefined && t >= c.giraDesde && t <= c.camina[0][0]) {
+      const [, xa, za] = c.camina[0], [, xb, zb] = c.camina[1]; objetivoR = Math.atan2(xb - xa, zb - za); }
+    if (objetivoR !== null) { const d = Math.atan2(Math.sin(objetivoR - rumbo), Math.cos(objetivoR - rumbo));
+      rumbo += ultT !== null && dt > 0 ? d * Math.min(1, dt * 9) : d; }
+    fase += cp[3] * dt * 2.6;
+    const y = c.y ?? alturaMC(w, cp[0], cp[1]);
+    // aparece con «pop» (como un bloque) si trae `aparece`
+    const ap = c.aparece !== undefined ? rebote((t - c.aparece) / .35) : 1;
+    grupo.position.copy(BW(w, cp[0], y, cp[1])); grupo.rotation.y = rumbo; grupo.scale.setScalar(Math.max(ap, .0001));
+    blob.position.y = .02 * w.b;
+    const amp = Math.min(cp[3] / 1.5, 1) * .9;
+    pata(A, fase, amp); if (B) pata(B, fase, amp);
+    // la cabeza mira a la cámara (la IA del modelo «miraba al jugador»)
+    if (c.mira && t >= c.mira[0] && t <= c.mira[1]) {
+      for (const P of [A, B]) { if (!P) continue; const cab = P.partes.cabeza; if (!cab) continue;
+        const l = cab.getWorldPosition(new THREE.Vector3()); camaraAhora(t);
+        const d = camera.position.clone().sub(l); const yaw = Math.atan2(d.x, d.z) - rumbo;
+        const yy = Math.atan2(Math.sin(yaw), Math.cos(yaw));
+        const k = suave((t - c.mira[0]) / .5) * (1 - suave((t - c.mira[1] + .5) / .5));
+        cab.rotation.y = clamp(yy, -1.1, 1.1) * k; cab.rotation.x = -clamp(Math.atan2(d.y, Math.hypot(d.x, d.z)), -.6, .6) * k; }
+    }
+    // morfo: el cuerpo del cerdo gira de tumbado (π/2) a de pie (0); la cabeza sube encima; las patas se juntan debajo
+    if (morfo) {
+      const m = c.morfo, s = suave5((t - m.pie[0]) / (m.pie[1] - m.pie[0]));
+      const P = A.partes;
+      P.cuerpo.rotation.x = Math.PI / 2 * (1 - s);
+      P.cuerpo.position.set(0, 13 - s, -2);                       // de pie: el cuerpo va de 6 a 22, sobre las patas
+      P.cabeza.position.set(0, 12 + 14 * s, 6 - 9 * s);           // la cabeza termina encima del cuerpo
+      for (const [id, z0, z1] of [['p0', -7, -1], ['p1', -7, -1], ['p2', 5, 3], ['p3', 5, 3]]) P[id].position.z = z0 + (z1 - z0) * s;
+      const dsk = clamp((t - m.dis[0]) / (m.dis[1] - m.dis[0]));
+      U.uDis.value = dsk; UB.uDis.value = dsk; B.raiz.visible = dsk > 0; A.raiz.visible = dsk < 1;
+    } else UB.uDis.value = 1;
+    // mecha (Java): progreso f; escala (1 + f⁴·0,4)·g en x/z y (1 + f⁴·0,1)/g en y, g = 1 + sin(100 f)·f·0,01;
+    // destello blanco: con int(f·10) par no hay; si no, clamp(f, .5, 1)
+    let sx = 1, sy = 1, blanco = 0;
+    if (c.mecha && t >= c.mecha[0]) {
+      let f = clamp((t - c.mecha[0]) / (c.mecha[1] - c.mecha[0]));
+      const g = 1 + Math.sin(f * 100) * f * .01; const f4 = f * f * f * f;
+      sx = (1 + f4 * .4) * g; sy = (1 + f4 * .1) / g;
+      blanco = (Math.floor(f * 10) % 2 === 0) ? 0 : clamp(f, .5, 1) * .7;
+    }
+    const R = B || A; R.raiz.scale.set(esc * sx, esc * sy, esc * sx);
+    (B ? UB : UB).uBlanco.value = blanco;
+  });
+}
+
+// ---------------------------------------------------------------- objetos extruidos (16 px → cubitos de 1/16)
+async function geoItemMC(url) {
+  const im = await cargarImg(url);
+  const cv = document.createElement('canvas'); cv.width = im.width; cv.height = im.height;
+  const g = cv.getContext('2d'); g.drawImage(im, 0, 0); const px = g.getImageData(0, 0, im.width, im.height).data;
+  const N = im.width, pos = [], nor = [], col = [];
+  const op = (x, y) => x >= 0 && y >= 0 && x < N && y < N && px[(y * N + x) * 4 + 3] > 20;
+  const cc = new THREE.Color();
+  const quad = (a, b2, c2, d2, n, k) => { for (const p of [a, b2, c2, a, c2, d2]) { pos.push(...p); nor.push(...n); col.push(cc.r * k, cc.g * k, cc.b * k); } };
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    if (!op(x, y)) continue;
+    const i = (y * N + x) * 4; cc.setRGB(px[i] / 255, px[i + 1] / 255, px[i + 2] / 255, THREE.SRGBColorSpace);
+    const x0 = x / N - .5, x1 = (x + 1) / N - .5, y0 = .5 - (y + 1) / N, y1 = .5 - y / N, z0 = -.5 / N, z1 = .5 / N;
+    quad([x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1], [0, 0, 1], 1);
+    quad([x1, y0, z0], [x0, y0, z0], [x0, y1, z0], [x1, y1, z0], [0, 0, -1], .8);
+    if (!op(x - 1, y)) quad([x0, y0, z0], [x0, y0, z1], [x0, y1, z1], [x0, y1, z0], [-1, 0, 0], .7);
+    if (!op(x + 1, y)) quad([x1, y0, z1], [x1, y0, z0], [x1, y1, z0], [x1, y1, z1], [1, 0, 0], .7);
+    if (!op(x, y - 1)) quad([x0, y1, z1], [x1, y1, z1], [x1, y1, z0], [x0, y1, z0], [0, 1, 0], .9);
+    if (!op(x, y + 1)) quad([x0, y0, z0], [x1, y0, z0], [x1, y0, z1], [x0, y0, z1], [0, -1, 0], .6);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geo.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+  geo.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  return geo;
+}
+// item_mc: png (relativo a textures/), en [x, y, z] de bloque (o xyz del mundo), tam (bloques), giro [rx, ry, rz] grados,
+// flota (como tirado: gira y sube y baja), aparece (t, pop), op (claves)
+async function capaItemMC(c) {
+  const w = MCW[c.mundo || 'zona'];
+  const m = new THREE.Mesh(await geoItemMC(MC_TEX + c.png), new THREE.MeshLambertMaterial({ vertexColors: true }));
+  m.castShadow = true; m.receiveShadow = true;
+  const g = new THREE.Group(); g.add(m); scene.add(g);
+  const tam = (c.tam || 1) * (w ? w.b : 1);
+  const [rx, ry, rz] = (c.giro || [0, 0, 0]).map(a => a * Math.PI / 180);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1); g.visible = op > .01; if (!g.visible) return;
+    const p = c.xyz ? new THREE.Vector3(...c.xyz) : BW(w, ...c.en);
+    const ap = c.aparece !== undefined ? rebote((t - c.aparece) / .35) : 1;
+    if (c.flota) { p.y += (Math.sin(t * 2.2 + (c.fase || 0)) * .08 + .12) * tam; }
+    g.position.copy(p); g.scale.setScalar(Math.max(tam * ap, 1e-4));
+    g.rotation.set(rx, ry + (c.flota ? t * 1.2 + (c.fase || 0) : 0), rz);
+  });
+}
+
+// ---------------------------------------------------------------- partículas del juego (Points con atlas de cuadros)
+const MC_PART = { explosion: [...Array(16).keys()].map(i => `particle/explosion_${i}.png`),
+  humo: [...Array(8).keys()].map(i => `particle/generic_${7 - i}.png`), llama: ['particle/flame.png'],
+  hoja: [...Array(12).keys()].map(i => `particle/leaf_${i}.png`), brillo: [...Array(8).keys()].map(i => `particle/glitter_${i}.png`),
+  luciernaga: ['particle/firefly.png'] };
+async function atlasParticulas() {
+  if (MCW._part) return MCW._part;
+  const lista = Object.values(MC_PART).flat(), CEL = 32, COLS = 16;
+  const cv = document.createElement('canvas'); cv.width = CEL * COLS; cv.height = CEL * Math.ceil(lista.length / COLS);
+  const g = cv.getContext('2d'); g.imageSmoothingEnabled = false;
+  const idx = {};
+  for (let i = 0; i < lista.length; i++) {
+    const im = await cargarImg(MC_TEX + lista[i]); const k = Math.floor(CEL / im.width) * im.width;
+    g.drawImage(im, (i % COLS) * CEL + (CEL - k) / 2, Math.floor(i / COLS) * CEL + (CEL - k) / 2, k, k); idx[lista[i]] = i;
+  }
+  const tex = new THREE.CanvasTexture(cv); tex.magFilter = THREE.NearestFilter; tex.minFilter = THREE.NearestFilter;
+  tex.generateMipmaps = false; tex.colorSpace = THREE.SRGBColorSpace;
+  MCW._part = { tex, idx, cols: COLS, filas: Math.ceil(lista.length / COLS) };
+  return MCW._part;
+}
+// cada partícula: t0, vida, p0 (mundo), v (mundo/s), g (gravedad), arrastre, tam0, tam1, cuadros (lista), color, alfa
+function capaParticulasMC_(c, A, lista, aditivo) {
+  const n = lista.length;
+  const geo = new THREE.BufferGeometry();
+  const P = new Float32Array(n * 3), S = new Float32Array(n), F = new Float32Array(n), AL = new Float32Array(n), CO = new Float32Array(n * 3);
+  geo.setAttribute('position', new THREE.BufferAttribute(P, 3)); geo.setAttribute('aTam', new THREE.BufferAttribute(S, 1));
+  geo.setAttribute('aCuadro', new THREE.BufferAttribute(F, 1)); geo.setAttribute('aAlfa', new THREE.BufferAttribute(AL, 1));
+  geo.setAttribute('aColor', new THREE.BufferAttribute(CO, 3));
+  const mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: aditivo ? THREE.AdditiveBlending : THREE.NormalBlending,
+    uniforms: { uTex: { value: A.tex }, uCols: { value: A.cols }, uFilas: { value: A.filas }, uEsc: { value: H / 2 / Math.tan(17.5 * Math.PI / 180) } },
+    vertexShader: `attribute float aTam, aCuadro, aAlfa; attribute vec3 aColor; uniform float uEsc; varying float vC, vA; varying vec3 vCol;
+      void main() { vec4 mv = modelViewMatrix * vec4(position, 1.); gl_Position = projectionMatrix * mv;
+        gl_PointSize = aAlfa > 0. ? aTam * uEsc / max(-mv.z, .01) : 0.; vC = aCuadro; vA = aAlfa; vCol = aColor; }`,
+    fragmentShader: `uniform sampler2D uTex; uniform float uCols, uFilas; varying float vC, vA; varying vec3 vCol;
+      void main() { vec2 q = vec2(gl_PointCoord.x, gl_PointCoord.y); vec2 cel = vec2(mod(vC, uCols), floor(vC / uCols));
+        vec4 tx = texture2D(uTex, vec2((cel.x + q.x) / uCols, 1. - (cel.y + q.y) / uFilas));
+        if (tx.a < .1) discard; gl_FragColor = vec4(tx.rgb * vCol, tx.a * vA);
+        #include <colorspace_fragment>
+      }` });
+  const pts = new THREE.Points(geo, mat); pts.frustumCulled = false; pts.renderOrder = 8; scene.add(pts);
+  actualizables.push(t => {
+    for (let i = 0; i < n; i++) {
+      const q = lista[i], tau = t - q.t0, s = tau / q.vida;
+      if (s < 0 || s >= 1) { AL[i] = 0; S[i] = 0; continue; }
+      const dr = q.arrastre || 0, e = dr ? (1 - Math.exp(-dr * tau)) / dr : tau;
+      P[i * 3] = q.p[0] + q.v[0] * e; P[i * 3 + 1] = q.p[1] + q.v[1] * e - .5 * (q.g || 0) * tau * tau; P[i * 3 + 2] = q.p[2] + q.v[2] * e;
+      S[i] = q.tam0 + (q.tam1 - q.tam0) * s;
+      F[i] = q.cuadros[Math.min(q.cuadros.length - 1, Math.floor(s * q.cuadros.length))];
+      AL[i] = (q.alfa ?? 1) * (q.fundir ? Math.min(1, (1 - s) * 3) : 1);
+      CO[i * 3] = q.color[0]; CO[i * 3 + 1] = q.color[1]; CO[i * 3 + 2] = q.color[2];
+    }
+    for (const k of ['position', 'aTam', 'aCuadro', 'aAlfa', 'aColor']) geo.attributes[k].needsUpdate = true;
+  });
+}
+// grupos: [{clase: 'explosion'|'humo'|'llama'|'hoja'|'brillo'|'luciernaga', t0, dur, n, centro [x,y,z] bloque, radio,
+//           fuentes [[x,y,z]...] (llamas), area [x0,z0,x1,z1,y] (hojas/luciérnagas), color, semilla}]
+async function capaParticulasMC(c) {
+  const w = MCW[c.mundo || 'zona'], A = await atlasParticulas(), b = w.b;
+  const lista = [], adit = [];
+  const cu = nombre => MC_PART[nombre].map(f => A.idx[f]);
+  for (const G of c.grupos) {
+    const r = rnd(G.semilla || 7), col = G.color;
+    if (G.clase === 'explosion') {        // explosion_emitter: bolas grises que se abren y se apagan (16 cuadros)
+      for (let i = 0; i < (G.n || 18); i++) {
+        const a = r() * 6.283, e = Math.acos(2 * r() - 1), rr = (G.radio || 2.4) * Math.cbrt(r());
+        const p = BW(w, G.centro[0] + rr * Math.sin(e) * Math.cos(a), G.centro[1] + rr * Math.cos(e) * .6 + .6, G.centro[2] + rr * Math.sin(e) * Math.sin(a));
+        const k = .55 + r() * .45;
+        lista.push({ t0: G.t0 + r() * (G.dur || .25), vida: .35 + r() * .35, p: p.toArray(), v: [0, .4 * b, 0], tam0: (2.2 + r() * 2.2) * b,
+          tam1: (2.6 + r() * 2.4) * b, cuadros: cu('explosion'), color: [k, k, k] });
+      }
+    } else if (G.clase === 'humo') {      // poof/humo: generic 7→0, sube y se abre
+      for (let i = 0; i < (G.n || 40); i++) {
+        const a = r() * 6.283, rr = (G.radio || 2) * Math.sqrt(r());
+        const p = BW(w, G.centro[0] + rr * Math.cos(a), G.centro[1] + r() * (G.alto || 1.5), G.centro[2] + rr * Math.sin(a));
+        const k = (G.gris ?? .25) + r() * .15, vel = (G.vel ?? 1.2) * b;
+        lista.push({ t0: G.t0 + r() * (G.dur || .4), vida: (G.vida || 1.6) * (.6 + r() * .8), p: p.toArray(),
+          v: [Math.cos(a) * vel * (G.abre ?? .8), vel * (1 + r()), Math.sin(a) * vel * (G.abre ?? .8)], arrastre: 1.4,
+          tam0: (G.tam || 1) * (.5 + r() * .5) * b, tam1: (G.tam || 1) * (1.2 + r()) * b, cuadros: cu('humo'), color: col || [k, k, k], fundir: true, alfa: G.alfa ?? .9 });
+      }
+    } else if (G.clase === 'llama') {     // antorchas: una llamita y humo cada `cada` s en la punta
+      for (const f of G.fuentes) for (let tt = G.t0; tt < G.t1; tt += (G.cada || .22) * (.6 + r() * .8)) {
+        const p = BW(w, f[0] + (r() - .5) * .08, f[1], f[2] + (r() - .5) * .08);
+        lista.push({ t0: tt, vida: .5 + r() * .3, p: p.toArray(), v: [0, .35 * b, 0], tam0: .16 * b, tam1: .06 * b, cuadros: cu('llama'), color: [1, 1, 1] });
+        if (r() < .35) lista.push({ t0: tt + .2, vida: 1 + r() * .6, p: p.clone().add(new THREE.Vector3(0, .15 * b, 0)).toArray(),
+          v: [(r() - .5) * .1 * b, .5 * b, (r() - .5) * .1 * b], tam0: .1 * b, tam1: .18 * b, cuadros: cu('humo'), color: [.3, .3, .3], fundir: true, alfa: .8 });
+      }
+    } else if (G.clase === 'hoja' || G.clase === 'luciernaga') {
+      const [x0, z0, x1, z1, y] = G.area;
+      for (let i = 0; i < (G.n || 60); i++) {
+        const x = x0 + r() * (x1 - x0), z = z0 + r() * (z1 - z0), hoja = G.clase === 'hoja';
+        const y0 = (G.desde ? (alturaMC(w, x, z) + G.desde) : y) + r() * (G.altoR || 2);
+        const tt = G.t0 + r() * (G.t1 - G.t0);
+        lista.push({ t0: tt, vida: hoja ? 2.5 + r() * 2 : 2 + r() * 2, p: BW(w, x, y0, z).toArray(),
+          v: hoja ? [(r() - .3) * .6 * b, -.6 * b, (r() - .5) * .4 * b] : [(r() - .5) * .3 * b, (r() - .3) * .2 * b, (r() - .5) * .3 * b],
+          tam0: (hoja ? .13 : .1) * b, tam1: (hoja ? .13 : .1) * b, cuadros: hoja ? [cu('hoja')[Math.floor(r() * 12)]] : cu('luciernaga'),
+          color: col || (hoja ? [.47, .67, .25] : [1, 1, 1]), fundir: true, alfa: 1 });
+        if (!hoja) adit.push(lista.pop());
+      }
+    } else if (G.clase === 'brillo') {
+      for (let i = 0; i < (G.n || 50); i++) {
+        const a = r() * 6.283, rr = (G.radio || 1) * Math.sqrt(r());
+        const p = BW(w, G.centro[0] + rr * Math.cos(a), G.centro[1] + r() * (G.alto || 2), G.centro[2] + rr * Math.sin(a));
+        adit.push({ t0: G.t0 + r() * (G.dur || .8), vida: .6 + r() * .6, p: p.toArray(), v: [0, .5 * b, 0], tam0: .25 * b, tam1: .1 * b,
+          cuadros: cu('brillo'), color: col || [.6, 1, .5], fundir: true });
+      }
+    }
+  }
+  if (lista.length) capaParticulasMC_(c, A, lista, false);
+  if (adit.length) capaParticulasMC_(c, A, adit, true);
+}
+
+// ---------------------------------------------------------------- bloques que vuelan + trozos (explosión), con su textura
+// datos = json de la zona (explosion.bloques/caras); t0; cuantos 'enteros' (fracción que sale como bloque entero), el resto
+// como objeto tirado (cubito de 1/4 que cae, rebota y se queda flotando y girando) + trozos (partículas de bloque).
+async function capaVuelanMC(c) {
+  const w = MCW[c.mundo || 'zona'], J = w.J, X = J.explosion, r = rnd(c.semilla || 31), b = w.b;
+  const [CEL, PAD, AW, AH] = w.cel;
+  const tile = nombre => { const i = w.tiles[nombre]; if (i === undefined) return [0, 0]; return [((i % 32) * CEL + PAD) / AW, 1 - ((Math.floor(i / 32)) * CEL + PAD + 16) / AH]; };
+  const piezas = [];
+  for (const [x, y, z, n] of X.bloques) {
+    const f = X.caras[n] || {}; const lado = f.north || f.south || f.east || f.up || Object.values(f)[0]; if (!lado) continue;
+    const arriba = f.up || lado, abajo = f.down || lado;
+    const d = new THREE.Vector3(x + .5 - X.centro[0], y + .5 - X.centro[1], z + .5 - X.centro[2]);
+    const L = Math.max(d.length(), .3); d.divideScalar(L);
+    const entero = r() < (c.enteros ?? .3);
+    const v = 4 + r() * 7;
+    piezas.push({ x: x + .5, y: y + .5, z: z + .5, vx: d.x * v + (r() - .5) * 2, vy: Math.abs(d.y) * v + 5 + r() * 6, vz: d.z * v + (r() - .5) * 2,
+      tam: entero ? .9 + r() * .1 : .25, entero, giro: [r() * 9 - 4.5, r() * 9 - 4.5, r() * 9 - 4.5], lado: tile(lado), arriba: tile(arriba), abajo: tile(abajo),
+      suelo: alturaMC(w, x, z, true), vida: entero ? 1.2 + r() * .8 : 99 });
+    for (let k = 0; k < 5; k++) piezas.push({ x: x + .5 + (r() - .5) * .6, y: y + .5, z: z + .5 + (r() - .5) * .6, vx: d.x * 5 * r() + (r() - .5) * 4,
+      vy: 2 + r() * 6, vz: d.z * 5 * r() + (r() - .5) * 4, tam: .12 + r() * .06, entero: true, giro: [r() * 12, r() * 12, r() * 12],
+      lado: tile(lado), arriba: tile(lado), abajo: tile(lado), suelo: -99, vida: .5 + r() * .7, trozo: true });
+  }
+  const n = piezas.length;
+  const geo = new THREE.BoxGeometry(1, 1, 1);
+  const cara = new Float32Array(24); for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) cara[f * 4 + k] = f === 2 ? 1 : (f === 3 ? 2 : 0);
+  geo.setAttribute('aCara', new THREE.BufferAttribute(cara, 1));
+  const TL = new Float32Array(n * 2), TA = new Float32Array(n * 2), TB = new Float32Array(n * 2), TS = new Float32Array(n);
+  piezas.forEach((p, i) => { TL.set(p.lado, i * 2); TA.set(p.arriba, i * 2); TB.set(p.abajo, i * 2); TS[i] = p.trozo ? .25 : 1; });
+  geo.setAttribute('aTL', new THREE.InstancedBufferAttribute(TL, 2)); geo.setAttribute('aTA', new THREE.InstancedBufferAttribute(TA, 2));
+  geo.setAttribute('aTB', new THREE.InstancedBufferAttribute(TB, 2)); geo.setAttribute('aTS', new THREE.InstancedBufferAttribute(TS, 1));
+  const mat = new THREE.MeshLambertMaterial({ map: w.atlasTex, alphaTest: .5 });
+  mat.onBeforeCompile = sh => {
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nattribute float aCara, aTS; attribute vec2 aTL, aTA, aTB;')
+      .replace('#include <uv_vertex>', `#include <uv_vertex>
+        vec2 o = aCara > 1.5 ? aTB : (aCara > .5 ? aTA : aTL);
+        vMapUv = o + (vec2(.5) + (uv - vec2(.5)) * aTS) * vec2(16. / ${AW}., 16. / ${AH}.);`);
+  };
+  mat.customProgramCacheKey = () => 'mcvuelan';
+  const im = new THREE.InstancedMesh(geo, mat, n); im.castShadow = true; im.receiveShadow = true; im.frustumCulled = false; scene.add(im);
+  const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), Eu = new THREE.Euler(), S = new THREE.Vector3(), Pp = new THREE.Vector3();
+  const G = 32;
+  actualizables.push(t => {
+    const tau = t - X.t, fin = claves(c.op, t, 1);
+    for (let i = 0; i < n; i++) {
+      const p = piezas[i];
+      if (tau < 0 || tau > p.vida || fin < .01) { M4.makeScale(0, 0, 0); im.setMatrixAt(i, M4); continue; }
+      let x = p.x + p.vx * tau, y = p.y + p.vy * tau - .5 * G * tau * tau, z = p.z + p.vz * tau, rot = tau;
+      if (!p.entero) {                     // objeto tirado: cae, se queda en el suelo flotando y girando (como en el juego)
+        const tSuelo = (p.vy + Math.sqrt(p.vy * p.vy + 2 * G * Math.max(p.y - p.suelo - .25, 0))) / G;
+        if (tau > tSuelo) { const tl = tSuelo; x = p.x + p.vx * tl; z = p.z + p.vz * tl; y = p.suelo + .2 + Math.sin(t * 2.2 + i) * .08; rot = tl; }
+      }
+      const s = p.tam * (p.entero && !p.trozo ? 1 - suave((tau - p.vida + .25) / .25) : 1) * (p.trozo ? 1 - tau / p.vida : 1);
+      Pp.copy(BW(w, x, y, z)); Eu.set(p.giro[0] * rot, p.giro[1] * rot + (p.entero ? 0 : t * 1.2), p.giro[2] * rot); Q.setFromEuler(Eu);
+      S.setScalar(Math.max(s, 0) * b * fin); M4.compose(Pp, Q, S); im.setMatrixAt(i, M4);
+    }
+    im.instanceMatrix.needsUpdate = true;
+  });
+}
+
+// ---------------------------------------------------------------- cielo del juego: sol cuadrado + nubes
+async function capaCieloMC(c) {
+  const sol = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: await texMC(MC_TEX + 'environment/sun.png'),
+    blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, fog: false }));
+  sol.renderOrder = -90; scene.add(sol);
+  const nt = await texMC(MC_TEX + 'environment/clouds.png'); nt.wrapS = nt.wrapT = THREE.RepeatWrapping;
+  const nm = new THREE.MeshBasicMaterial({ map: nt, transparent: true, opacity: .8, depthWrite: false, alphaTest: .5, fog: true, side: THREE.DoubleSide });
+  const nubes = new THREE.Mesh(new THREE.PlaneGeometry(c.nubesTam || 900, c.nubesTam || 900), nm); nubes.rotation.x = -Math.PI / 2;
+  nubes.position.y = c.nubesY || 40; scene.add(nubes);
+  nt.repeat.set((c.nubesTam || 900) / ((c.pixel || 7.3) * 256), (c.nubesTam || 900) / ((c.pixel || 7.3) * 256));
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1); sol.visible = nubes.visible = op > .01; if (!sol.visible) return;
+    camaraAhora(t);
+    const [sx, sy, sz] = c.dir || E.sol || [-40, 70, -30]; const d = new THREE.Vector3(sx, sy, sz).normalize();
+    sol.position.copy(camera.position).addScaledVector(d, 700); sol.lookAt(camera.position); sol.scale.setScalar(c.solTam || 90);
+    sol.material.opacity = op;
+    nt.offset.x = t * (c.viento || .002); nm.opacity = .8 * op;
+  });
+}
+async function capaCalcoMC(c) {
+  const tex = await new THREE.TextureLoader().loadAsync(c.textura); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 16;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(MAPA, D), new THREE.MeshLambertMaterial({ map: tex, transparent: true, depthWrite: false }));
+  m.rotation.x = -Math.PI / 2; m.position.y = c.dy ?? .004; m.receiveShadow = true; m.renderOrder = 1; scene.add(m);
+  actualizables.push(t => { const op = claves(c.op, t, 0); m.visible = op > .01; m.material.opacity = op; });
+}
+function capaTemblorMC(c) {
+  const r = rnd(c.semilla || 3), fases = [...Array(6)].map(() => r() * 6.28);
+  posCamara.push(t => {
+    const s = (t - c.t0) / c.dur; if (s < 0 || s > 1) return;
+    const a = (c.amp || .4) * Math.pow(1 - s, 2);
+    camera.position.x += a * Math.sin(t * 47 + fases[0]) * .6; camera.position.y += a * Math.sin(t * 53 + fases[1]);
+    camera.rotation.z += a * .03 * Math.sin(t * 41 + fases[2]);
   });
 }

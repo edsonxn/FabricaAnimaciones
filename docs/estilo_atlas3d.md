@@ -1065,3 +1065,44 @@ Archivos:
 - Comprobar la cámara rasante sin `brillo`.
 
 Tiempo medido: las 7 tomas (116 s de 3D) se renderizaron en ~6 min (~12 cuadros/s).
+
+## 11. ADAPTACIÓN A OTRO JUEGO: MINECRAFT (VOXEL CON MATERIAL DEL JUEGO) — demo `videos/_atlas_minecraft/` (13-dic-2026)
+
+Pedido: «1 de prueba para un canal nuevo de Minecraft, con su estilo voxel obviamente y objetos del Minecraft… 30 segundos con
+narración como si fuera el inicio de 1 video». Tema: el creeper nació de un error en el modelo del cerdo (minecraft.wiki,
+Creeper › Development; mecha de 1,5 s = 30 ticks, › Behavior). Voz David (`qRUgOhnxGASxirG4fKjv`, cuenta 4).
+
+### 11.1 La receta §8.16 traducida a Minecraft
+| Ingrediente de `_ref_forsaken` | En Minecraft |
+|---|---|
+| mapa ORIGINAL del juego | el MAPA del juego (objeto «mapa lleno»): `minecraft/mapa.py` lo pinta con los colores MapColor y el sombreado por el vecino norte, sobre `map_background.png`; lo transparente del papel deja ver tablones de roble |
+| entrada desde la mesa | toma A: el mapa sobre un piso de tablones GIGANTE (1 bloque = 25 del mundo) con antorchas que echan llama, librero, mesa de trabajo, barril y farol, todo bloques reales (`mesa.py`) |
+| solo la zona brota con acantilado | la llanura (radio ~33 bloques, borde irregular) SUBE del papel por grupos con rebote y cada bloque hace «pop»; los estratos (lecho de roca, pizarra profunda, piedra con menas, tierra) son el acantilado |
+| edificio apoyado | casas de aldea de la llanura armadas con bloques reales (cimiento de piedra labrada, troncos, tablones, vidrio, puerta, escaleras de tejado, antorchas de pared), pozo, huerto con canal de agua, faroles |
+| cámara a ras mirando arriba | contrapicado al creeper («así nació el creeper»): giro 32, incl −8 |
+| atmósfera | tarde dorada (`ambientacion` sol 1,35 / relleno .5), cielo con degradado, sol cuadrado y nubes del juego (`cielo_mc`, 1 texel = 12 bloques), niebla suave, hojas que caen, luciérnagas en el estanque, llamas de antorcha |
+| efecto en capas | la EXPLOSIÓN: bolas `explosion_0-15` en dos olas, humo `generic_7→0`, luz con halo, temblor, bloques enteros que vuelan con su textura y caen como OBJETOS TIRADOS (flotan y giran), trozos, y el cráter real en la malla y en el mapa |
+| 2D legible | la INTERFAZ DEL JUEGO con su letra bitmap (`minecraft/letra.py`): /title «Llanura», barra de objetos, tooltip, aviso «¡Progreso realizado!», barra de jefe, subtítulos del juego; textos oficiales de `lang/es_mx.json` |
+| vuelta sin corte | «Minecraft» → la zona se hunde en el papel y el mapa queda con el cráter (`calco_mc` con el mapa «después») + medallón del creeper recortado de la toma |
+
+### 11.2 Piezas nuevas (código)
+- `nucleo/atlas3d/minecraft/extraer.py` — copia del `client.jar` instalado (texturas, modelos, blockstates, fuentes, idiomas,
+  sonidos del índice) a `videos/_kit_atlas3d/modelos_mc/` (fuera de git). Correr con `python -X utf8`.
+- `minecraft/bloques.py` — modelos y blockstates del juego (padres, variantes, multipart, rotaciones), atlas 1024² con borde
+  envuelto, tinte de bioma del colormap, cullface con VENTANAS de ocultación (una cara se oculta solo mientras su vecino
+  existe), AO por vértice, agua sintética (el juego no trae modelo). `Mundo.guarda()` → json + .bin + atlas.
+- `minecraft/construir.py` — terreno, roble, abedul, casa, pozo, huerto, farol. `minecraft/mapa.py` — el mapa del juego.
+- `atlas.js` §MINECRAFT — capas `voxel` (animación en la GPU: atributos aT/aH/aC), `ente_mc` (cerdo, creeper y el MORFO
+  cerdo → de pie → creeper con disolución por texel; camina, gira, mira a cámara, mecha de Java), `item_mc`, `particulas_mc`,
+  `vuelan_mc`, `cielo_mc`, `calco_mc`, `temblor_mc` (`posCamara`).
+
+### 11.3 Trampas (cada una costó una vuelta)
+- **Los colores por vértice del juego van en sRGB:** sin pasarlos a lineal (`pow 2,2` al cargar) el pasto sale gris oliva.
+- **El agua con luz Lambert y sol bajo se ve gris:** el agua va sin luz (`MeshBasicMaterial`) con el azul del bioma.
+- **Cámara a ras entre matas = pantalla tapada de hierba:** el pasillo del personaje y de la cámara se deja sin `short_grass`.
+- **`alturas` cuenta aleros de tejado:** el personaje junto a una casa lleva `y` fija, no la altura de la columna.
+- **Nubes a `nubesY` 26 con la cámara arriba tapan el mapa:** el cielo entra solo cuando la cámara ya bajó.
+- **La luz del estallido a 80 quema el cuadro:** 30 con halo 4; la cámara retrocede a ~9,5 bloques en el BUM.
+- **Glifos bitmap:** el primero de la lista de proveedores gana; ancho = última columna con alfa + 1; espacio = 4.
+
+Tiempo medido: B (27,4 s) = 822 cuadros en 42 s; A en ~10 s.

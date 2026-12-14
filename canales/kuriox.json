@@ -231,5 +231,16 @@
       "curios"
     ]
   },
-  "reactivado": "11-dic-2026: el usuario lo regresa a canal ACTIVO (calendario, pendientes y reportes) tras la goma azul (126 k) y porque pronto entra a monetización; estuvo «sin_seguimiento» del 19-nov al 11-dic"
+  "reactivado": "11-dic-2026: el usuario lo regresa a canal ACTIVO (calendario, pendientes y reportes) tras la goma azul (126 k) y porque pronto entra a monetización; estuvo «sin_seguimiento» del 19-nov al 11-dic",
+  "estilo": {
+    "desde": "2026-12-14",
+    "nombre": "Caricatura 2D pro",
+    "doc": "docs/estilo_kuriox_caricatura.md",
+    "motor": "nucleo/toon.py (+ nucleo/toon_kuriox.py)",
+    "regla": "RGC §R75",
+    "retirados": [
+      "nucleo/mg_estuche.py (acabado y mano)",
+      "nucleo/mg_cocina.py (acabado)"
+    ]
+  }
 }

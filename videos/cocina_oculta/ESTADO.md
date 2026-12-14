@@ -45,3 +45,6 @@
 
 ## Lecciones (solo lo no obvio)
 - 11-dic: la `mano()` vieja de mg_estuche eran bloques; rehecha con siluetas Catmull-Rom (`_suave`), sombreado plano dentro del contorno (`_encoge`) y dedos con pliegue. La mano que señala con el índice CENTRADO se leía como seña grosera: el índice va en el borde (☝).
+
+## Lección 14-dic-2026 (§R74)
+- 5 de 8 tarjetas de comentarios salieron CRUZADAS en el video publicado (la voz dice «Mario nos preguntó» y sale la de Fernando; Fernando↔Mario, El Impostor→Miguel, Miguel→Rubén, Rubén→El Impostor). Los ids se pegaron en orden sin cotejar autor. Desde hoy lo frena `candados_entrega.comentarios` (chequeo/verificar/yt subir).

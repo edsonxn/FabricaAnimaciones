@@ -413,7 +413,7 @@ Al «buenos días»: `python fab.py buenosdias` y propones el plan del día (can
 
 | Canal (alias) | Estilo | Copiar de | Doc |
 |---|---|---|---|
-| Kuriox (`kuriox`) | Kurzgesagt con mascota **Kuri**; Shorts verticales; muy dinámico · variante **acuarela pintada a mano por código** (4-nov-2026: papel, lavados con borde húmedo, tinta que hierve a 12 fps, chibi, SFX sintetizados) | `sol_apagado_8min/`, `historia_60/` · acuarela: `ballena_estomago/` | `docs/estilo_kurzgesagt.md` · `docs/estilo_acuarela_pincel.md` |
+| Kuriox (`kuriox`) | **DESDE EL 14-dic-2026: CARICATURA 2D PRO** (§R75, `docs/estilo_kuriox_caricatura.md`: motor `nucleo/toon.py`, 12 principios de animación, manos bien construidas, efectos en capas; los kits planos `mg_estuche`/`mg_cocina` quedan retirados como acabado) · antes: Kurzgesagt con mascota **Kuri**; Shorts verticales; muy dinámico · variante **acuarela pintada a mano por código** (4-nov-2026: papel, lavados con borde húmedo, tinta que hierve a 12 fps, chibi, SFX sintetizados) | `sol_apagado_8min/`, `historia_60/` · acuarela: `ballena_estomago/` | `docs/estilo_kurzgesagt.md` · `docs/estilo_acuarela_pincel.md` |
 
 ### C05 · Canal Edsonxn
 
@@ -994,3 +994,14 @@ El usuario: aprovechar la función de YouTube de subir miniaturas (y título) en
 - Se copia la receta, nunca la escena: §R58 (cada frase una animación nueva) y §R64 (cuota 20-30 %, al inicio) siguen.
 - Cada juego la traduce con su material (§8.16, columnas Fallout/Skyrim); modelos de Fallout y Skyrim: §8.17.
 
+
+### R74 · LA TARJETA DEL COMENTARIO ES LA QUE LEE LA VOZ (14-dic-2026, TODOS los canales)
+- **El usuario, tras ver `cocina_oculta` (Kuriox, publicado 13-dic):** se equivocó al mostrar algunos comentarios: la voz nombraba y dictaba un comentario y en pantalla salía la imagen de OTRO. Medido: 5 de 8 tarjetas cruzadas (la voz dice «Mario nos preguntó» y sale la de @FernandoRamirez-sg9ll; Fernando↔Mario, «El Impostor» → la de Miguel, «Miguel» → la de Rubén, «Rubén» → la de El Impostor). Causa: los ids `com_<id>` se pegaron en `efectos.py` a mano, en orden, sin cotejar el autor.
+- Regla: mientras la voz nombra o lee un comentario, la tarjeta en pantalla es la de ESE comentario (mismo autor, mismo texto). Al escribir `efectos.py`, cada `com_<id>` se copia del id que el guion trae junto a ese nombre (docstring de `guion.py`), nunca de una lista en orden; el ancla de la línea (lo que dice la voz) lleva el NOMBRE del autor.
+- Candado automático: `nucleo/candados_entrega.py` → `comentarios()` (lo corren `fab.py <v> chequeo`, `verificar` y `yt subir`): coteja el nombre del ancla con el autor de cada id en `canales/comentarios/*.json`; nombre de otro autor del video = ERROR «TARJETA CRUZADA» y `yt subir` no sube; ancla sin nombre = aviso para mirarlo en `fx hoja`. Además, en la hoja de `fx` se mira cada tarjeta contra la frase que suena.
+
+### R75 · KURIOX = CARICATURA 2D BIEN HECHA: ANIMACIÓN Y MANOS DE CALIDAD (14-dic-2026, canal Kuriox)
+- **El usuario:** en Kuriox hay errores de animación; cambiar el estilo: igual 2D caricatura, pero bien hecho, con buenas animaciones y buenos efectos; algunas están mal hechas, sobre todo las MANOS, y el movimiento de algunas cosas no está bien hecho (visto en `utiles_escolares` y `cocina_oculta`, kits planos `mg_estuche`/`mg_cocina`).
+- Estilo nuevo del canal: **«Caricatura 2D pro»**, doc `docs/estilo_kuriox_caricatura.md`. Se conserva la fórmula (objetos cotidianos, secuencia YT con clips reales, voz Marto, comentarios con burla) y la paleta; cambia el acabado: motor `nucleo/toon.py` (formas elásticas con volumen, trazo de tinta, sombra de celda) con los 12 principios de animación aplicados, en vez de figuras planas que se deslizan rígidas.
+- Lo que no pasa: manos burdas (palma y dedos mal proporcionados, dedos como palitos, pulgar del lado equivocado, manos que cambian de tamaño), movimientos lineales sin aceleración, piezas que se deslizan o giran como recorte rígido, cosas que aparecen sin anticipación ni asentamiento, contactos que flotan (la mano que agarra no toca el objeto), efectos de una sola capa.
+- Revisión obligatoria antes del render: hoja `fx hoja` con cada pieza dibujada en GRANDE + una tira de 6 cuadros de cada movimiento principal (`previews/movimiento_*.jpg`); si una mano o un movimiento se ve torpe, se rehace antes de seguir. Copia de referencia: el estilo, nunca la torpeza (memoria «dibujos bien hechos», 9-dic).

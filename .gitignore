@@ -130,3 +130,8 @@ videos/*/atlas/_dirigir/
 # carrusel de la tele: config, latido y avisos guardados (solo esta PC)
 nucleo/datos/carrusel/
 nucleo/datos/cel/
+
+# Kit Atlas §8.17: modelos y texturas sacados de Skyrim / Fallout (material del juego, nunca a git)
+videos/_kit_atlas3d/bethesda_crudo/
+videos/_kit_atlas3d/modelos_tes/
+videos/_kit_atlas3d/modelos_fo/

@@ -1,0 +1,4 @@
+{"land": ["videos/_kit_atlas3d/bethesda_crudo/tes/whiterun_tamriel.json", "videos/_kit_atlas3d/bethesda_crudo/tes/whiterun_refs.json"], "centro": [27297, -3488],
+ "uv": [0.5555, 0.5142], "k": 0.000219, "D": 75, "radio": 13500, "caja_m": 18000, "exag": 1.3, "zocalo": 0.35,
+ "salida": "videos/_atlas_tes_modelos/atlas/diorama/carrera", "px": 768, "semilla": 7, "ruido": 0.16,
+ "paleta": {"pasto": "#8d8a57", "tierra": "#7a6a4c", "roca": "#76736c", "nieve": "#e8ecf0", "nieve_z": 6000}}

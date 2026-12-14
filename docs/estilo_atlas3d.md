@@ -864,8 +864,38 @@ Ruta (equivalente a wow.export): (1) sacar `.nif` + `.dds` del `.bsa` (BSA Brows
 Python: BSA v104 de NV = zlib; v105 de Skyrim SE = LZ4) → (2) Blender 4.2 (ya instalado) + add-on **PyNifly** (Skyrim SE,
 FO4, FO76 y NV/FO3; con Blender 4.2 la v19.4 o anterior; NV menos fiable) en modo sin ventana (`blender -b --python`) →
 (3) exportar `.glb` a `videos/_kit_atlas3d/modelos_tes|fo/` con texturas PNG (DDS BC7 de Skyrim SE → `texconv`). Terreno
-real (opcional): alturas de la worldspace con xEdit/xLODGen en vez de pintar el `_alt.png` a mano. Estado: SIN montar
-(falta el permiso del usuario para bajar PyNifly y texconv); prueba propuesta: un edificio de cada juego.
+real (opcional): alturas de la worldspace con xEdit/xLODGen en vez de pintar el `_alt.png` a mano.
+
+**Estado (13-dic-2026, noche): MONTADO y probado en dos demos de 30 s** — `videos/_atlas_tes_modelos/` (Carrera Blanca + dragón)
+y `videos/_atlas_fo_modelos/` (el Strip + láseres del Lucky 38). Resultado: `atlas/render/atlas_tes_modelos.mp4` y
+`atlas/render/atlas_fo_modelos.mp4` (30 s, 1080p, audio oficial). Todo propio, en `nucleo/atlas3d/bethesda/`:
+| Pieza | Qué hace |
+|---|---|
+| `bsa.py` | extractor BSA v104 (NV, zlib) y v105 (Skyrim SE, LZ4 frame); bandera 0x100 = nombre embebido; `lista/busca/saca` |
+| `esm.py` | lee el `.esm`: `mundos`, `marcadores` y `saca <juego> <Mundo> salida.json --caja …` = refs (modelo, pos, giro, escala) + LAND (alturas VHGT y color VCLR de cada celda) |
+| `terreno.py` | diorama con el RELIEVE REAL del juego: `_alt/_pin/_agua.png` + polígono + `.json` con `escala/estiraY/nivel_centro` para que ciudad y terreno casen |
+| `ciudad.py` (+ `ciudad_blender.py`) | arma una ciudad ENTERA en su sitio real: cada `.nif` una vez y copias enlazadas por ref; texturas a 512 (sin eso, 144 MB) |
+| `modelo.py` (+ `nif_a_glb_blender.py`) | piezas sueltas (árboles, rocas, utilería, dragón) → `.glb`; `NIF_OPACO=1` para lo que no lleva recorte alfa |
+| `nif.py` | lector propio del NIF 20.2.0.7 (FO3/NV): **PyNifly 19.4 importa la malla de NV pero NO sus texturas**; esto le pone la difusa a cada forma |
+Herramientas: PyNifly 19.4 en `C:/Herramientas/pynifly_v19.4/` (se carga sin instalar: `sys.path` + `register()`).
+**texconv NO hizo falta**: Pillow 12 decodifica DDS BC1-BC7 a PNG. Modelos, renders y `bethesda_crudo/` fuera de git (son del juego).
+Uso de la ciudad en el motor: `u,v` = uv del centro, `escala` = k del terreno, `estiraY` = exag, `nivel` = `nivel_centro`.
+Trampas medidas:
+- **Relieve y ciudad ×1,3 como máximo**: con ×2,5 los edificios también se estiran y Carrera Blanca se vuelve una aguja.
+- Lo que cae fuera del polígono del diorama FLOTA sobre el papel: la caja de la ciudad/afueras ≤ radio − ~2 500 u.
+- Los mundos interiores (`TheStripWorldNew`) tienen coordenadas LOCALES y otra escala (el Strip del Yermo mide 0,41 del
+  detallado): para cuadrar con el terreno se usa la versión del mundo grande (`lucky38_wl`, `nv_thetops-wl`…).
+- Los `.esm` instalados están en ESPAÑOL: los nombres de marcadores de NV salen en español (calibración del mapa por
+  nombres, `afin_mojave.json`); los de Skyrim son cadenas localizadas (ids): los nombres se toman de la versión española.
+- NV: algunos registros comprimidos fallan la suma zlib → respaldo «inflate» crudo. `python -I` ignora `PYTHONUTF8`: `-X utf8`.
+- Un `.nif` suelto puede ser solo una parte (`dragonsreach.nif` = techos; `lucky38.nif` del Strip = la base de 872 u): para
+  el medallón se recorta la propia toma; la torre entera es `lucky38_wl` (9 772 u).
+- Material WindowGlow / glow / fx sin difusa → fuera (MALO). Audio oficial: los `.xwm` de Skyrim los lee ffmpeg tal cual.
+- NV: el Strip del Yermo trae cúpulas de «contaminación lumínica», cilindros de brillo del Lucky 38 e «imposters» (carteles
+  planos para lejos): son mallas translúcidas GIGANTES que blanquean todo → `--quita …,lightpollution,lightswl,lightsclose,imposter,decal,glows`.
+- Alfa: con el enlace directo textura→Alpha, el exportador glTF de Blender 4.2 saca BLEND (translúcido y mal ordenado) →
+  nodos «menor que .5» + «1 − x» = MASK. Y PyNifly marca como alfa casi todo material de NV (319 de 330), cuando en NV el
+  alfa de la difusa suele ser el brillo: la verdad es la `NiAlphaProperty` de cada forma (`nif.ALFA`, → `_alfa_nif`).
 
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:

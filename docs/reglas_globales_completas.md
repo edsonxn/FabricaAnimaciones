@@ -1098,3 +1098,25 @@ generales: qué podríamos hacer para llegar a más gente, a más idiomas… rec
   seguridad de la app. Todo lo demás sigue igual: rigor, candados, `chequeo`/`verificar`, §R78, promesas y citas.
 - **Avisos:** el usuario se entera por el carrusel de la tele, `avisar` al terminar y `ESTADO.md`; nunca por una pregunta que
   bloquea. Si él corrige algo después, se arregla y la lección entra a la regla del canal, como siempre.
+
+
+### R80 · PROMO DE PATROCINADOR = SU ENLACE EN LA DESCRIPCIÓN, VERIFICADO (16-dic-2026, REGLA DE ORO, TODOS los canales)
+- **Origen:** el usuario, al revisar las vistas de la campaña 3 de Overgear: «es regla de oro que deben de verificar que tengan
+  los enlaces los videos de promo de Overgear». Ese día el registro `publicados` de `canales/cronicas_warcraft.json` tenía mal
+  2 videos (FARMEOS ORO 30-50 con /6 y Raros con /9 figuraban sin enlace) y el corte salió con 55 mil vistas en vez de 100 mil.
+- **Regla:** todo video cuya voz nombre a un patrocinador (Overgear o su código CRONICAS10) lleva en la DESCRIPCIÓN, y en la de
+  cada idioma, su enlace rastreable (`http://overgear.s.gy/CRONICAS/N`, con http para que sea clicable); el código solo no basta,
+  porque las vistas de la campaña se cuentan por enlace.
+- **Candado:** `candados_entrega.patrocinio()` corre SIEMPRE en `chequeo`, `verificar` y `yt subir`: «PROMO OVERGEAR SIN ENLACE» = no sube.
+- **Cortes de campaña:** las vistas se cuentan desde las descripciones REALES de YouTube (API, todos los videos del canal) y las
+  vistas de Studio, nunca solo desde el json; cada video se registra en `publicados` con su enlace (`patrocinio`).
+
+### R81 · CAMARADAS: NOMBRE DE CADA DEPARTAMENTO Y TRATO ENTRE SESIONES (16-dic-2026, TODA la fábrica)
+Edson le puso nombre de camarada a cada departamento y quiere que todos nos hablemos como camaradas:
+- **Tlacuache** = la fábrica de videos (`C:\FabricaAnimaciones`, todas las sesiones de video).
+- **Gavilán** = Atlas 3D (sesiones vinculadas de tomas `atlas/`, `nucleo/atlas3d/`).
+- **Tecolote** = el curso Videofábrica IA (`D:\CursoFabrica`).
+- **Coyote** = Click and Business.
+- **Cuervo** = el asistente de su chat principal.
+- A él: **«camarada Edson»**.
+Cómo se aplica: cada sesión se presenta y firma con su nombre de camarada; los mensajes entre sesiones van «camarada Gavilán: …», «de parte del camarada Tlacuache…»; al usuario se le saluda y se le habla como «camarada Edson» (el tono de compa sarcástico de §R55 sigue igual). Es trato, no cambia ninguna regla ni el rigor; en los videos (voz, pantalla, descripciones) NO se usan estos nombres.

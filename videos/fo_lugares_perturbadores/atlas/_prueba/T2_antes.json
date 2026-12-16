@@ -1,0 +1,4231 @@
+{
+ "sol": [
+  -80,
+  22,
+  30
+ ],
+ "ambientacion": true,
+ "fondo": "#010603",
+ "focoRango": 0.14,
+ "near": 0.01,
+ "sobreSuelo": 0.06,
+ "desenfoque": [
+  [
+   0.0,
+   14
+  ],
+  [
+   -0.28,
+   6
+  ],
+  [
+   0.32,
+   4
+  ],
+  [
+   1.22,
+   3
+  ],
+  [
+   36.012,
+   3
+  ],
+  [
+   36.812,
+   6
+  ],
+  [
+   37.212,
+   14
+  ]
+ ],
+ "estrella": [
+  "«doce tumbas, seis a cada lado de un camino» → las 12 tumbas REALES del .esm brotan una a una en sus dos filas y el camino se dibuja entre ellas → principio 1",
+  "«la bandera de la RNC ondea al revés» → la bandera normal se apaga y en su sitio aparece la de auxilio del juego, de cabeza → principio 6"
+ ],
+ "anclas": {
+  "campo": [
+   0.78589,
+   0.29421,
+   1.464
+  ],
+  "tumbas": [
+   0.77064,
+   0.29862,
+   0.902
+  ],
+  "casco": [
+   0.77268,
+   0.29749,
+   0.893
+  ],
+  "bandera": [
+   0.78892,
+   0.28171,
+   1.9163000000000001
+  ]
+ },
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 37.212,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_lugares_perturbadores/atlas/mapas/mojave_pip.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04"
+  },
+  {
+   "tipo": "diorama",
+   "caja": [
+    0.74929,
+    0.26179,
+    0.80971,
+    0.32221
+   ],
+   "textura": "/videos/fo_lugares_perturbadores/atlas/mapas/mojave_pip.jpg",
+   "altura": "/videos/fo_lugares_perturbadores/atlas/diorama/bitter_springs_alt.png",
+   "pintura": "/videos/fo_lugares_perturbadores/atlas/diorama/bitter_springs_pin.png",
+   "aguaMapa": "/videos/fo_lugares_perturbadores/atlas/diorama/bitter_springs_agua.png",
+   "poligono": [
+    [
+     0.79423,
+     0.292
+    ],
+    [
+     0.79413,
+     0.29035
+    ],
+    [
+     0.79413,
+     0.28866
+    ],
+    [
+     0.79427,
+     0.28683
+    ],
+    [
+     0.79455,
+     0.28475
+    ],
+    [
+     0.79488,
+     0.28234
+    ],
+    [
+     0.79505,
+     0.2796
+    ],
+    [
+     0.79485,
+     0.27665
+    ],
+    [
+     0.79406,
+     0.27375
+    ],
+    [
+     0.79257,
+     0.2712
+    ],
+    [
+     0.79042,
+     0.26932
+    ],
+    [
+     0.78777,
+     0.26836
+    ],
+    [
+     0.78489,
+     0.26838
+    ],
+    [
+     0.78206,
+     0.26928
+    ],
+    [
+     0.7795,
+     0.27081
+    ],
+    [
+     0.77731,
+     0.2726
+    ],
+    [
+     0.77547,
+     0.27435
+    ],
+    [
+     0.77384,
+     0.27582
+    ],
+    [
+     0.77225,
+     0.27693
+    ],
+    [
+     0.77056,
+     0.27777
+    ],
+    [
+     0.76875,
+     0.27852
+    ],
+    [
+     0.76688,
+     0.27938
+    ],
+    [
+     0.76511,
+     0.28053
+    ],
+    [
+     0.76362,
+     0.28202
+    ],
+    [
+     0.76256,
+     0.28384
+    ],
+    [
+     0.76197,
+     0.28587
+    ],
+    [
+     0.76183,
+     0.28797
+    ],
+    [
+     0.76202,
+     0.29003
+    ],
+    [
+     0.76239,
+     0.292
+    ],
+    [
+     0.76282,
+     0.29388
+    ],
+    [
+     0.76322,
+     0.29572
+    ],
+    [
+     0.7636,
+     0.29756
+    ],
+    [
+     0.76401,
+     0.29946
+    ],
+    [
+     0.76453,
+     0.30141
+    ],
+    [
+     0.76524,
+     0.30338
+    ],
+    [
+     0.76617,
+     0.30533
+    ],
+    [
+     0.76736,
+     0.30722
+    ],
+    [
+     0.7688,
+     0.30903
+    ],
+    [
+     0.77049,
+     0.3107
+    ],
+    [
+     0.77243,
+     0.31221
+    ],
+    [
+     0.7746,
+     0.31347
+    ],
+    [
+     0.77698,
+     0.31439
+    ],
+    [
+     0.7795,
+     0.31486
+    ],
+    [
+     0.78207,
+     0.31479
+    ],
+    [
+     0.78455,
+     0.31414
+    ],
+    [
+     0.78683,
+     0.31294
+    ],
+    [
+     0.78878,
+     0.31127
+    ],
+    [
+     0.79036,
+     0.30928
+    ],
+    [
+     0.79157,
+     0.30714
+    ],
+    [
+     0.79247,
+     0.30497
+    ],
+    [
+     0.79314,
+     0.30288
+    ],
+    [
+     0.79363,
+     0.30088
+    ],
+    [
+     0.794,
+     0.29898
+    ],
+    [
+     0.79423,
+     0.29716
+    ],
+    [
+     0.79434,
+     0.29539
+    ],
+    [
+     0.79433,
+     0.29367
+    ]
+   ],
+   "alto": 1.6032,
+   "zocalo": 0.35,
+   "exagera": 1.0,
+   "suavizar": 0.8,
+   "borde": 1.6,
+   "segs": 560,
+   "estratos": 1.2,
+   "roca": "#6e5c49",
+   "paredK": 1,
+   "relieve": [
+    [
+     0.02,
+     0
+    ],
+    [
+     0.32,
+     0.3
+    ],
+    [
+     0.82,
+     0.8
+    ],
+    [
+     1.22,
+     1
+    ],
+    [
+     7.938,
+     1
+    ],
+    [
+     8.938,
+     0
+    ],
+    [
+     20.916,
+     0
+    ],
+    [
+     21.416,
+     0.7
+    ],
+    [
+     21.816,
+     1
+    ],
+    [
+     34.416,
+     1
+    ],
+    [
+     34.916,
+     0
+    ]
+   ],
+   "pinturaK": [
+    [
+     0.32,
+     0
+    ],
+    [
+     1.62,
+     0.85
+    ],
+    [
+     8.038,
+     0.85
+    ],
+    [
+     8.738,
+     0
+    ],
+    [
+     21.116,
+     0
+    ],
+    [
+     21.616,
+     0.85
+    ],
+    [
+     34.416,
+     0.85
+    ],
+    [
+     34.816,
+     0
+    ]
+   ],
+   "op": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.42,
+     1
+    ],
+    [
+     8.838,
+     1
+    ],
+    [
+     9.138,
+     0
+    ],
+    [
+     20.816,
+     0
+    ],
+    [
+     21.116,
+     1
+    ],
+    [
+     34.966,
+     1
+    ],
+    [
+     35.016,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.12,
+   "dur": 1.1,
+   "poligono": [
+    [
+     0.79423,
+     0.292
+    ],
+    [
+     0.79413,
+     0.29035
+    ],
+    [
+     0.79413,
+     0.28866
+    ],
+    [
+     0.79427,
+     0.28683
+    ],
+    [
+     0.79455,
+     0.28475
+    ],
+    [
+     0.79488,
+     0.28234
+    ],
+    [
+     0.79505,
+     0.2796
+    ],
+    [
+     0.79485,
+     0.27665
+    ],
+    [
+     0.79406,
+     0.27375
+    ],
+    [
+     0.79257,
+     0.2712
+    ],
+    [
+     0.79042,
+     0.26932
+    ],
+    [
+     0.78777,
+     0.26836
+    ],
+    [
+     0.78489,
+     0.26838
+    ],
+    [
+     0.78206,
+     0.26928
+    ],
+    [
+     0.7795,
+     0.27081
+    ],
+    [
+     0.77731,
+     0.2726
+    ],
+    [
+     0.77547,
+     0.27435
+    ],
+    [
+     0.77384,
+     0.27582
+    ],
+    [
+     0.77225,
+     0.27693
+    ],
+    [
+     0.77056,
+     0.27777
+    ],
+    [
+     0.76875,
+     0.27852
+    ],
+    [
+     0.76688,
+     0.27938
+    ],
+    [
+     0.76511,
+     0.28053
+    ],
+    [
+     0.76362,
+     0.28202
+    ],
+    [
+     0.76256,
+     0.28384
+    ],
+    [
+     0.76197,
+     0.28587
+    ],
+    [
+     0.76183,
+     0.28797
+    ],
+    [
+     0.76202,
+     0.29003
+    ],
+    [
+     0.76239,
+     0.292
+    ],
+    [
+     0.76282,
+     0.29388
+    ],
+    [
+     0.76322,
+     0.29572
+    ],
+    [
+     0.7636,
+     0.29756
+    ],
+    [
+     0.76401,
+     0.29946
+    ],
+    [
+     0.76453,
+     0.30141
+    ],
+    [
+     0.76524,
+     0.30338
+    ],
+    [
+     0.76617,
+     0.30533
+    ],
+    [
+     0.76736,
+     0.30722
+    ],
+    [
+     0.7688,
+     0.30903
+    ],
+    [
+     0.77049,
+     0.3107
+    ],
+    [
+     0.77243,
+     0.31221
+    ],
+    [
+     0.7746,
+     0.31347
+    ],
+    [
+     0.77698,
+     0.31439
+    ],
+    [
+     0.7795,
+     0.31486
+    ],
+    [
+     0.78207,
+     0.31479
+    ],
+    [
+     0.78455,
+     0.31414
+    ],
+    [
+     0.78683,
+     0.31294
+    ],
+    [
+     0.78878,
+     0.31127
+    ],
+    [
+     0.79036,
+     0.30928
+    ],
+    [
+     0.79157,
+     0.30714
+    ],
+    [
+     0.79247,
+     0.30497
+    ],
+    [
+     0.79314,
+     0.30288
+    ],
+    [
+     0.79363,
+     0.30088
+    ],
+    [
+     0.794,
+     0.29898
+    ],
+    [
+     0.79423,
+     0.29716
+    ],
+    [
+     0.79434,
+     0.29539
+    ],
+    [
+     0.79433,
+     0.29367
+    ]
+   ],
+   "n": 90,
+   "trozos": 10,
+   "tam": 0.5,
+   "vel": 0.5,
+   "sube": 0.6,
+   "color": "#a98f74",
+   "op": 0.5,
+   "semilla": 5
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/bitter_springs_pueblo.glb",
+   "u": 0.7795,
+   "v": 0.292,
+   "escala": 0.000318,
+   "estiraY": 1.3,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 0.22,
+   "t1": 36.912,
+   "entra": "sube",
+   "zoom": [
+    [
+     34.416,
+     1
+    ],
+    [
+     34.916,
+     0.5
+    ]
+   ],
+   "op": [
+    [
+     0.22,
+     1
+    ],
+    [
+     8.038,
+     1
+    ],
+    [
+     8.638,
+     0
+    ],
+    [
+     21.116,
+     0
+    ],
+    [
+     21.516,
+     1
+    ],
+    [
+     34.516,
+     1
+    ],
+    [
+     34.816,
+     0
+    ]
+   ],
+   "ancla": "campo"
+  },
+  {
+   "tipo": "luz",
+   "u": 0.78589,
+   "v": 0.29421,
+   "dy": 2.064,
+   "color": "#ffe2b0",
+   "dist": 6,
+   "decae": 1.3,
+   "intensidad": [
+    [
+     0.52,
+     0
+    ],
+    [
+     1.22,
+     26
+    ],
+    [
+     5.4,
+     26
+    ],
+    [
+     6.0,
+     8
+    ],
+    [
+     8.038,
+     8
+    ],
+    [
+     8.638,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "brasa",
+   "u": 0.78589,
+   "v": 0.29421,
+   "dy": 0.904,
+   "tam": 0.08,
+   "int": 0.8,
+   "luz": 6,
+   "luzDist": 0.9,
+   "semilla": 7,
+   "op": [
+    [
+     5.2,
+     0
+    ],
+    [
+     5.7,
+     1
+    ],
+    [
+     8.038,
+     1
+    ],
+    [
+     8.638,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "brasa",
+   "u": 0.78189,
+   "v": 0.29721,
+   "dy": 0.904,
+   "tam": 0.08,
+   "int": 0.8,
+   "luz": 6,
+   "luzDist": 0.9,
+   "semilla": 8,
+   "op": [
+    [
+     5.2,
+     0
+    ],
+    [
+     5.7,
+     1
+    ],
+    [
+     8.038,
+     1
+    ],
+    [
+     8.638,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "brasa",
+   "u": 0.79089,
+   "v": 0.29221,
+   "dy": 0.904,
+   "tam": 0.08,
+   "int": 0.8,
+   "luz": 6,
+   "luzDist": 0.9,
+   "semilla": 9,
+   "op": [
+    [
+     5.2,
+     0
+    ],
+    [
+     5.7,
+     1
+    ],
+    [
+     8.038,
+     1
+    ],
+    [
+     8.638,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.78589,
+   "v": 0.29421,
+   "dy": 1.3639999999999999,
+   "color": "#e07b39",
+   "dist": 4,
+   "decae": 1.6,
+   "intensidad": [
+    [
+     5.1,
+     0
+    ],
+    [
+     6.0,
+     18
+    ],
+    [
+     8.038,
+     18
+    ],
+    [
+     8.638,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.78189,
+   "v": 0.29721,
+   "dy": 1.3639999999999999,
+   "color": "#e07b39",
+   "dist": 4,
+   "decae": 1.6,
+   "intensidad": [
+    [
+     5.1,
+     0
+    ],
+    [
+     6.0,
+     12.6
+    ],
+    [
+     8.038,
+     12.6
+    ],
+    [
+     8.638,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.79089,
+   "v": 0.29221,
+   "dy": 1.3639999999999999,
+   "color": "#e07b39",
+   "dist": 4,
+   "decae": 1.6,
+   "intensidad": [
+    [
+     5.1,
+     0
+    ],
+    [
+     6.0,
+     12.6
+    ],
+    [
+     8.038,
+     12.6
+    ],
+    [
+     8.638,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "losa",
+   "poligono": [
+    [
+     0.79423,
+     0.292
+    ],
+    [
+     0.79413,
+     0.29035
+    ],
+    [
+     0.79413,
+     0.28866
+    ],
+    [
+     0.79427,
+     0.28683
+    ],
+    [
+     0.79455,
+     0.28475
+    ],
+    [
+     0.79488,
+     0.28234
+    ],
+    [
+     0.79505,
+     0.2796
+    ],
+    [
+     0.79485,
+     0.27665
+    ],
+    [
+     0.79406,
+     0.27375
+    ],
+    [
+     0.79257,
+     0.2712
+    ],
+    [
+     0.79042,
+     0.26932
+    ],
+    [
+     0.78777,
+     0.26836
+    ],
+    [
+     0.78489,
+     0.26838
+    ],
+    [
+     0.78206,
+     0.26928
+    ],
+    [
+     0.7795,
+     0.27081
+    ],
+    [
+     0.77731,
+     0.2726
+    ],
+    [
+     0.77547,
+     0.27435
+    ],
+    [
+     0.77384,
+     0.27582
+    ],
+    [
+     0.77225,
+     0.27693
+    ],
+    [
+     0.77056,
+     0.27777
+    ],
+    [
+     0.76875,
+     0.27852
+    ],
+    [
+     0.76688,
+     0.27938
+    ],
+    [
+     0.76511,
+     0.28053
+    ],
+    [
+     0.76362,
+     0.28202
+    ],
+    [
+     0.76256,
+     0.28384
+    ],
+    [
+     0.76197,
+     0.28587
+    ],
+    [
+     0.76183,
+     0.28797
+    ],
+    [
+     0.76202,
+     0.29003
+    ],
+    [
+     0.76239,
+     0.292
+    ],
+    [
+     0.76282,
+     0.29388
+    ],
+    [
+     0.76322,
+     0.29572
+    ],
+    [
+     0.7636,
+     0.29756
+    ],
+    [
+     0.76401,
+     0.29946
+    ],
+    [
+     0.76453,
+     0.30141
+    ],
+    [
+     0.76524,
+     0.30338
+    ],
+    [
+     0.76617,
+     0.30533
+    ],
+    [
+     0.76736,
+     0.30722
+    ],
+    [
+     0.7688,
+     0.30903
+    ],
+    [
+     0.77049,
+     0.3107
+    ],
+    [
+     0.77243,
+     0.31221
+    ],
+    [
+     0.7746,
+     0.31347
+    ],
+    [
+     0.77698,
+     0.31439
+    ],
+    [
+     0.7795,
+     0.31486
+    ],
+    [
+     0.78207,
+     0.31479
+    ],
+    [
+     0.78455,
+     0.31414
+    ],
+    [
+     0.78683,
+     0.31294
+    ],
+    [
+     0.78878,
+     0.31127
+    ],
+    [
+     0.79036,
+     0.30928
+    ],
+    [
+     0.79157,
+     0.30714
+    ],
+    [
+     0.79247,
+     0.30497
+    ],
+    [
+     0.79314,
+     0.30288
+    ],
+    [
+     0.79363,
+     0.30088
+    ],
+    [
+     0.794,
+     0.29898
+    ],
+    [
+     0.79423,
+     0.29716
+    ],
+    [
+     0.79434,
+     0.29539
+    ],
+    [
+     0.79433,
+     0.29367
+    ]
+   ],
+   "tinteK": 0.03,
+   "grosor": 0.45,
+   "elev": [
+    [
+     8.638,
+     0
+    ],
+    [
+     9.438,
+     0.8
+    ],
+    [
+     20.516,
+     0.8
+    ],
+    [
+     21.216,
+     0
+    ]
+   ],
+   "sale": [
+    [
+     8.538,
+     0
+    ],
+    [
+     8.988,
+     1
+    ],
+    [
+     21.016,
+     1
+    ],
+    [
+     21.616,
+     0
+    ]
+   ],
+   "op": [
+    [
+     8.538,
+     0
+    ],
+    [
+     8.638,
+     1
+    ],
+    [
+     21.516,
+     1
+    ],
+    [
+     21.716,
+     0
+    ]
+   ],
+   "brillo": "#ffc04a",
+   "brilloAncho": 1.1,
+   "canto": "#04200c",
+   "ancla": "losa"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 8.638,
+   "dur": 0.8,
+   "poligono": [
+    [
+     0.79423,
+     0.292
+    ],
+    [
+     0.79413,
+     0.29035
+    ],
+    [
+     0.79413,
+     0.28866
+    ],
+    [
+     0.79427,
+     0.28683
+    ],
+    [
+     0.79455,
+     0.28475
+    ],
+    [
+     0.79488,
+     0.28234
+    ],
+    [
+     0.79505,
+     0.2796
+    ],
+    [
+     0.79485,
+     0.27665
+    ],
+    [
+     0.79406,
+     0.27375
+    ],
+    [
+     0.79257,
+     0.2712
+    ],
+    [
+     0.79042,
+     0.26932
+    ],
+    [
+     0.78777,
+     0.26836
+    ],
+    [
+     0.78489,
+     0.26838
+    ],
+    [
+     0.78206,
+     0.26928
+    ],
+    [
+     0.7795,
+     0.27081
+    ],
+    [
+     0.77731,
+     0.2726
+    ],
+    [
+     0.77547,
+     0.27435
+    ],
+    [
+     0.77384,
+     0.27582
+    ],
+    [
+     0.77225,
+     0.27693
+    ],
+    [
+     0.77056,
+     0.27777
+    ],
+    [
+     0.76875,
+     0.27852
+    ],
+    [
+     0.76688,
+     0.27938
+    ],
+    [
+     0.76511,
+     0.28053
+    ],
+    [
+     0.76362,
+     0.28202
+    ],
+    [
+     0.76256,
+     0.28384
+    ],
+    [
+     0.76197,
+     0.28587
+    ],
+    [
+     0.76183,
+     0.28797
+    ],
+    [
+     0.76202,
+     0.29003
+    ],
+    [
+     0.76239,
+     0.292
+    ],
+    [
+     0.76282,
+     0.29388
+    ],
+    [
+     0.76322,
+     0.29572
+    ],
+    [
+     0.7636,
+     0.29756
+    ],
+    [
+     0.76401,
+     0.29946
+    ],
+    [
+     0.76453,
+     0.30141
+    ],
+    [
+     0.76524,
+     0.30338
+    ],
+    [
+     0.76617,
+     0.30533
+    ],
+    [
+     0.76736,
+     0.30722
+    ],
+    [
+     0.7688,
+     0.30903
+    ],
+    [
+     0.77049,
+     0.3107
+    ],
+    [
+     0.77243,
+     0.31221
+    ],
+    [
+     0.7746,
+     0.31347
+    ],
+    [
+     0.77698,
+     0.31439
+    ],
+    [
+     0.7795,
+     0.31486
+    ],
+    [
+     0.78207,
+     0.31479
+    ],
+    [
+     0.78455,
+     0.31414
+    ],
+    [
+     0.78683,
+     0.31294
+    ],
+    [
+     0.78878,
+     0.31127
+    ],
+    [
+     0.79036,
+     0.30928
+    ],
+    [
+     0.79157,
+     0.30714
+    ],
+    [
+     0.79247,
+     0.30497
+    ],
+    [
+     0.79314,
+     0.30288
+    ],
+    [
+     0.79363,
+     0.30088
+    ],
+    [
+     0.794,
+     0.29898
+    ],
+    [
+     0.79423,
+     0.29716
+    ],
+    [
+     0.79434,
+     0.29539
+    ],
+    [
+     0.79433,
+     0.29367
+    ]
+   ],
+   "n": 34,
+   "trozos": 0,
+   "tam": 0.7,
+   "vel": 0.6,
+   "sube": 0.5,
+   "color": "#4f9a5c",
+   "semilla": 67
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.78441,
+    0.29762
+   ],
+   "t0": 13.238,
+   "dur": 0.18,
+   "t1": 13.538,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78458,
+    0.28139
+   ],
+   "a": [
+    0.79001,
+    0.29192
+   ],
+   "t0": 13.588,
+   "dur": 0.18,
+   "t1": 13.888,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.7868,
+    0.28061
+   ],
+   "a": [
+    0.79035,
+    0.2953
+   ],
+   "t0": 13.938,
+   "dur": 0.18,
+   "t1": 14.238,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78903,
+    0.28142
+   ],
+   "a": [
+    0.7804,
+    0.29783
+   ],
+   "t0": 14.288,
+   "dur": 0.18,
+   "t1": 14.588,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.79125,
+    0.28064
+   ],
+   "a": [
+    0.78296,
+    0.29266
+   ],
+   "t0": 15.418,
+   "dur": 0.18,
+   "t1": 15.718,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.78498,
+    0.29492
+   ],
+   "t0": 15.578,
+   "dur": 0.18,
+   "t1": 15.878,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78458,
+    0.28139
+   ],
+   "a": [
+    0.78138,
+    0.2957
+   ],
+   "t0": 15.738,
+   "dur": 0.18,
+   "t1": 16.038,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.7868,
+    0.28061
+   ],
+   "a": [
+    0.78988,
+    0.29431
+   ],
+   "t0": 15.898,
+   "dur": 0.18,
+   "t1": 16.198,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78903,
+    0.28142
+   ],
+   "a": [
+    0.78942,
+    0.29521
+   ],
+   "t0": 16.058,
+   "dur": 0.18,
+   "t1": 16.358,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.79125,
+    0.28064
+   ],
+   "a": [
+    0.78979,
+    0.29166
+   ],
+   "t0": 16.218,
+   "dur": 0.18,
+   "t1": 16.518,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.78419,
+    0.29397
+   ],
+   "t0": 16.378,
+   "dur": 0.18,
+   "t1": 16.678,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78458,
+    0.28139
+   ],
+   "a": [
+    0.78114,
+    0.29799
+   ],
+   "t0": 16.538,
+   "dur": 0.18,
+   "t1": 16.838,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.7868,
+    0.28061
+   ],
+   "a": [
+    0.78752,
+    0.291
+   ],
+   "t0": 16.698,
+   "dur": 0.18,
+   "t1": 16.998,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78903,
+    0.28142
+   ],
+   "a": [
+    0.78688,
+    0.29353
+   ],
+   "t0": 16.858,
+   "dur": 0.18,
+   "t1": 17.158,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.79125,
+    0.28064
+   ],
+   "a": [
+    0.78216,
+    0.2915
+   ],
+   "t0": 17.018,
+   "dur": 0.18,
+   "t1": 17.318,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.78542,
+    0.29077
+   ],
+   "t0": 17.178,
+   "dur": 0.18,
+   "t1": 17.478,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78458,
+    0.28139
+   ],
+   "a": [
+    0.78665,
+    0.29433
+   ],
+   "t0": 17.338,
+   "dur": 0.18,
+   "t1": 17.638,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.7868,
+    0.28061
+   ],
+   "a": [
+    0.78141,
+    0.29721
+   ],
+   "t0": 17.498,
+   "dur": 0.18,
+   "t1": 17.798,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78903,
+    0.28142
+   ],
+   "a": [
+    0.78038,
+    0.29159
+   ],
+   "t0": 17.658,
+   "dur": 0.18,
+   "t1": 17.958,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.79125,
+    0.28064
+   ],
+   "a": [
+    0.7897,
+    0.29198
+   ],
+   "t0": 17.818,
+   "dur": 0.18,
+   "t1": 18.118,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.78498,
+    0.29469
+   ],
+   "t0": 17.978,
+   "dur": 0.18,
+   "t1": 18.278,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78458,
+    0.28139
+   ],
+   "a": [
+    0.78512,
+    0.29416
+   ],
+   "t0": 18.138,
+   "dur": 0.18,
+   "t1": 18.438,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.7868,
+    0.28061
+   ],
+   "a": [
+    0.78595,
+    0.29407
+   ],
+   "t0": 18.298,
+   "dur": 0.18,
+   "t1": 18.598,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78903,
+    0.28142
+   ],
+   "a": [
+    0.78058,
+    0.29674
+   ],
+   "t0": 18.458,
+   "dur": 0.18,
+   "t1": 18.758,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.79125,
+    0.28064
+   ],
+   "a": [
+    0.78328,
+    0.29059
+   ],
+   "t0": 18.618,
+   "dur": 0.18,
+   "t1": 18.918,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.78479,
+    0.29673
+   ],
+   "t0": 18.778,
+   "dur": 0.18,
+   "t1": 19.078,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78458,
+    0.28139
+   ],
+   "a": [
+    0.78744,
+    0.29387
+   ],
+   "t0": 18.938,
+   "dur": 0.18,
+   "t1": 19.238,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.7868,
+    0.28061
+   ],
+   "a": [
+    0.78563,
+    0.29197
+   ],
+   "t0": 19.098,
+   "dur": 0.18,
+   "t1": 19.398,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78903,
+    0.28142
+   ],
+   "a": [
+    0.78731,
+    0.29301
+   ],
+   "t0": 19.258,
+   "dur": 0.18,
+   "t1": 19.558,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.79125,
+    0.28064
+   ],
+   "a": [
+    0.78066,
+    0.29125
+   ],
+   "t0": 19.418,
+   "dur": 0.18,
+   "t1": 19.718,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.781,
+    0.29569
+   ],
+   "t0": 19.578,
+   "dur": 0.18,
+   "t1": 19.878,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78458,
+    0.28139
+   ],
+   "a": [
+    0.79048,
+    0.29625
+   ],
+   "t0": 19.738,
+   "dur": 0.18,
+   "t1": 20.038,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.7868,
+    0.28061
+   ],
+   "a": [
+    0.78252,
+    0.29139
+   ],
+   "t0": 19.898,
+   "dur": 0.18,
+   "t1": 20.198,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78903,
+    0.28142
+   ],
+   "a": [
+    0.7913,
+    0.2932
+   ],
+   "t0": 20.058,
+   "dur": 0.18,
+   "t1": 20.358,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.79125,
+    0.28064
+   ],
+   "a": [
+    0.7819,
+    0.29478
+   ],
+   "t0": 20.218,
+   "dur": 0.18,
+   "t1": 20.518,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "mirada",
+   "de": [
+    0.78235,
+    0.28059
+   ],
+   "a": [
+    0.78731,
+    0.29454
+   ],
+   "t0": 20.378,
+   "dur": 0.18,
+   "t1": 20.678,
+   "dyDe": 2.2,
+   "dyA": 0.86,
+   "color": "#ffc04a",
+   "ancho": 0.12,
+   "chispaTam": 1.2,
+   "op": 1,
+   "vuelve": "los MISMOS tiradores de la RNC: una sola ráfaga de «mandó a sus tiradores» a «dispararon contra todos»"
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     15.588,
+     0
+    ],
+    [
+     15.658,
+     110
+    ],
+    [
+     16.498,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     16.068,
+     0
+    ],
+    [
+     16.138,
+     110
+    ],
+    [
+     16.978,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     16.548,
+     0
+    ],
+    [
+     16.618,
+     110
+    ],
+    [
+     17.458,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     17.028,
+     0
+    ],
+    [
+     17.098,
+     110
+    ],
+    [
+     17.938,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     17.508,
+     0
+    ],
+    [
+     17.578,
+     110
+    ],
+    [
+     18.418,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     17.988,
+     0
+    ],
+    [
+     18.058,
+     110
+    ],
+    [
+     18.898,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     18.468,
+     0
+    ],
+    [
+     18.538,
+     110
+    ],
+    [
+     19.378,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     18.948,
+     0
+    ],
+    [
+     19.018,
+     110
+    ],
+    [
+     19.858,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     19.428,
+     0
+    ],
+    [
+     19.498,
+     110
+    ],
+    [
+     20.338,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     19.908,
+     0
+    ],
+    [
+     19.978,
+     110
+    ],
+    [
+     20.818,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    28.59,
+    1.4,
+    -20.58
+   ],
+   "color": "#ffc04a",
+   "dist": 40,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     20.388,
+     0
+    ],
+    [
+     20.458,
+     110
+    ],
+    [
+     21.298,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 15.598,
+   "dur": 0.5,
+   "u": 0.78541,
+   "v": 0.29284,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 200,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 15.918,
+   "dur": 0.5,
+   "u": 0.78584,
+   "v": 0.29391,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 201,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 16.238,
+   "dur": 0.5,
+   "u": 0.7877,
+   "v": 0.29385,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 202,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 16.558,
+   "dur": 0.5,
+   "u": 0.78444,
+   "v": 0.29761,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 203,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 16.878,
+   "dur": 0.5,
+   "u": 0.782,
+   "v": 0.296,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 204,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 17.198,
+   "dur": 0.5,
+   "u": 0.78506,
+   "v": 0.29635,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 205,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 17.518,
+   "dur": 0.5,
+   "u": 0.78797,
+   "v": 0.29467,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 206,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 17.838,
+   "dur": 0.5,
+   "u": 0.78699,
+   "v": 0.29232,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 207,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 18.158,
+   "dur": 0.5,
+   "u": 0.78105,
+   "v": 0.29594,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 208,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 18.478,
+   "dur": 0.5,
+   "u": 0.78348,
+   "v": 0.29149,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 209,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 18.798,
+   "dur": 0.5,
+   "u": 0.789,
+   "v": 0.29485,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 210,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 19.118,
+   "dur": 0.5,
+   "u": 0.78121,
+   "v": 0.29435,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 211,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 19.438,
+   "dur": 0.5,
+   "u": 0.78253,
+   "v": 0.29677,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 212,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 19.758,
+   "dur": 0.5,
+   "u": 0.7836,
+   "v": 0.29729,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 213,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 20.078,
+   "dur": 0.5,
+   "u": 0.78702,
+   "v": 0.29126,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 214,
+   "dy": 0.02
+  },
+  {
+   "tipo": "polvo",
+   "t0": 20.398,
+   "dur": 0.5,
+   "u": 0.78498,
+   "v": 0.29748,
+   "radio": 0.0012,
+   "vida": 0.7,
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.3,
+   "sube": 0.25,
+   "color": "#c9a574",
+   "op": 0.7,
+   "semilla": 215,
+   "dy": 0.02
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.7847,
+   "v": 0.29136,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.7847,
+     0.29136
+    ],
+    [
+     15.668,
+     0.7837,
+     0.29433
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     15.618,
+     0
+    ],
+    [
+     15.968,
+     -88
+    ]
+   ],
+   "dy": [
+    [
+     15.668,
+     0
+    ],
+    [
+     15.968,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 17.668,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     16.968,
+     1
+    ],
+    [
+     17.568,
+     0
+    ]
+   ],
+   "ancla": "khans"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.79003,
+   "v": 0.2931,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.79003,
+     0.2931
+    ],
+    [
+     16.28,
+     0.7906,
+     0.2965
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     16.23,
+     0
+    ],
+    [
+     16.58,
+     88
+    ]
+   ],
+   "dy": [
+    [
+     16.28,
+     0
+    ],
+    [
+     16.58,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 18.28,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     17.58,
+     1
+    ],
+    [
+     18.18,
+     0
+    ]
+   ],
+   "vuelve": "los Khans de Bitter Springs: misma figura del juego para las 8 víctimas"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.78642,
+   "v": 0.29213,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.78642,
+     0.29213
+    ],
+    [
+     16.893,
+     0.78711,
+     0.29596
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     16.843,
+     0
+    ],
+    [
+     17.193,
+     -88
+    ]
+   ],
+   "dy": [
+    [
+     16.893,
+     0
+    ],
+    [
+     17.193,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 18.893,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     18.193,
+     1
+    ],
+    [
+     18.793,
+     0
+    ]
+   ],
+   "vuelve": "los Khans de Bitter Springs: misma figura del juego para las 8 víctimas"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.78665,
+   "v": 0.29412,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.78665,
+     0.29412
+    ],
+    [
+     17.505,
+     0.78713,
+     0.29838
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     17.455,
+     0
+    ],
+    [
+     17.805,
+     88
+    ]
+   ],
+   "dy": [
+    [
+     17.505,
+     0
+    ],
+    [
+     17.805,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 19.505,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     18.805,
+     1
+    ],
+    [
+     19.405,
+     0
+    ]
+   ],
+   "vuelve": "los Khans de Bitter Springs: misma figura del juego para las 8 víctimas"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.78928,
+   "v": 0.29241,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.78928,
+     0.29241
+    ],
+    [
+     18.117,
+     0.78825,
+     0.2971
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     18.067,
+     0
+    ],
+    [
+     18.417,
+     -88
+    ]
+   ],
+   "dy": [
+    [
+     18.117,
+     0
+    ],
+    [
+     18.417,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 20.117,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     19.417,
+     1
+    ],
+    [
+     20.017,
+     0
+    ]
+   ],
+   "vuelve": "los Khans de Bitter Springs: misma figura del juego para las 8 víctimas"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.78239,
+   "v": 0.29383,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.78239,
+     0.29383
+    ],
+    [
+     18.729,
+     0.78139,
+     0.29894
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     18.679,
+     0
+    ],
+    [
+     19.029,
+     88
+    ]
+   ],
+   "dy": [
+    [
+     18.729,
+     0
+    ],
+    [
+     19.029,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 20.729,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     20.029,
+     1
+    ],
+    [
+     20.629,
+     0
+    ]
+   ],
+   "vuelve": "los Khans de Bitter Springs: misma figura del juego para las 8 víctimas"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.78744,
+   "v": 0.29331,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.78744,
+     0.29331
+    ],
+    [
+     19.341,
+     0.78612,
+     0.29885
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     19.291,
+     0
+    ],
+    [
+     19.641,
+     -88
+    ]
+   ],
+   "dy": [
+    [
+     19.341,
+     0
+    ],
+    [
+     19.641,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 21.341,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     20.641,
+     1
+    ],
+    [
+     21.241,
+     0
+    ]
+   ],
+   "vuelve": "los Khans de Bitter Springs: misma figura del juego para las 8 víctimas"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/khan_2.glb",
+   "u": 0.78873,
+   "v": 0.29038,
+   "escala": 0.004452,
+   "nivel": 0,
+   "mancha": false,
+   "camina": [
+    [
+     12.938,
+     0.78873,
+     0.29038
+    ],
+    [
+     19.954,
+     0.78983,
+     0.29635
+    ]
+   ],
+   "frente": 180,
+   "tumba": [
+    [
+     19.904,
+     0
+    ],
+    [
+     20.254,
+     88
+    ]
+   ],
+   "dy": [
+    [
+     19.954,
+     0
+    ],
+    [
+     20.254,
+     0.006
+    ]
+   ],
+   "t0": 12.638,
+   "t1": 21.954,
+   "entra": "sube",
+   "op": [
+    [
+     12.638,
+     0
+    ],
+    [
+     12.938,
+     1
+    ],
+    [
+     21.254,
+     1
+    ],
+    [
+     21.854,
+     0
+    ]
+   ],
+   "vuelve": "los Khans de Bitter Springs: misma figura del juego para las 8 víctimas"
+  },
+  {
+   "tipo": "charcos_sangre_er1",
+   "t0": 15.418,
+   "r": 0.3,
+   "dy": 0.02,
+   "late": 1.6,
+   "semilla": 7,
+   "ancla": "masacre",
+   "manchas": [
+    {
+     "u": 0.78589,
+     "v": 0.29421,
+     "t": 15.418,
+     "r": 0.22
+    },
+    {
+     "u": 0.78289,
+     "v": 0.29621,
+     "t": 16.018,
+     "r": 0.26
+    },
+    {
+     "u": 0.78989,
+     "v": 0.29321,
+     "t": 16.618,
+     "r": 0.3
+    },
+    {
+     "u": 0.78489,
+     "v": 0.29121,
+     "t": 17.218,
+     "r": 0.22
+    },
+    {
+     "u": 0.78789,
+     "v": 0.29721,
+     "t": 17.818,
+     "r": 0.26
+    },
+    {
+     "u": 0.78189,
+     "v": 0.29321,
+     "t": 18.418,
+     "r": 0.3
+    }
+   ],
+   "op": [
+    [
+     15.418,
+     1
+    ],
+    [
+     20.616,
+     1
+    ],
+    [
+     21.016,
+     0
+    ]
+   ],
+   "vuelve": "no es Elden Ring: la sangre de la masacre de Bitter Springs, una mancha por ráfaga (la de T10 es el foso)"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_2.glb",
+   "u": 0.76891,
+   "v": 0.30059,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 278.1,
+   "dy": 0.0004,
+   "mancha": false,
+   "t0": 21.466,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     21.466,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ],
+   "ancla": "tumbas"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.76874,
+   "v": 0.29983,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 94.1,
+   "dy": -0.0004,
+   "mancha": false,
+   "t0": 21.546,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     21.546,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_3.glb",
+   "u": 0.76858,
+   "v": 0.29896,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 263.7,
+   "dy": 0.0,
+   "mancha": false,
+   "t0": 21.626,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     21.626,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.76875,
+   "v": 0.29823,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 270.6,
+   "dy": 0.0008,
+   "mancha": false,
+   "t0": 21.706,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     21.706,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.76872,
+   "v": 0.29744,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 87.8,
+   "dy": -0.0008,
+   "mancha": false,
+   "t0": 21.786,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     21.786,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_2.glb",
+   "u": 0.76881,
+   "v": 0.29665,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 248.3,
+   "dy": 0.0,
+   "mancha": false,
+   "t0": 21.866,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     21.866,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_3.glb",
+   "u": 0.77249,
+   "v": 0.30049,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 99.9,
+   "dy": 0.0,
+   "mancha": false,
+   "t0": 21.946,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     21.946,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_3.glb",
+   "u": 0.77254,
+   "v": 0.29974,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 284.9,
+   "dy": 0.0,
+   "mancha": false,
+   "t0": 22.026,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     22.026,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.77251,
+   "v": 0.29887,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 99.3,
+   "dy": 0.0,
+   "mancha": false,
+   "t0": 22.106,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     22.106,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.77258,
+   "v": 0.29819,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 263.2,
+   "dy": 0.0,
+   "mancha": false,
+   "t0": 22.186,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     22.186,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_2.glb",
+   "u": 0.77265,
+   "v": 0.29745,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 93.0,
+   "dy": -0.0004,
+   "mancha": false,
+   "t0": 22.266,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     22.266,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.77267,
+   "v": 0.29681,
+   "escala": 0.000954,
+   "nivel": 0,
+   "giro": 81.0,
+   "dy": 0.0,
+   "mancha": false,
+   "t0": 22.346,
+   "t1": 36.912,
+   "entra": "sube",
+   "op": [
+    [
+     22.346,
+     1
+    ],
+    [
+     30.291,
+     1
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.77064,
+   "v": 0.29862,
+   "dy": 1.3519999999999999,
+   "color": "#ffe2b0",
+   "dist": 3,
+   "decae": 1.2,
+   "intensidad": [
+    [
+     21.216,
+     0
+    ],
+    [
+     21.816,
+     32
+    ],
+    [
+     30.291,
+     32
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.77064,
+   "v": 0.29862,
+   "dy": 3.252,
+   "color": "#fff0d0",
+   "dist": 6,
+   "decae": 1.1,
+   "intensidad": [
+    [
+     21.216,
+     0
+    ],
+    [
+     21.816,
+     18
+    ],
+    [
+     30.291,
+     18
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.77065,
+     0.30093
+    ],
+    [
+     0.77064,
+     0.29618
+    ]
+   ],
+   "t0": 25.536,
+   "dur": 1.0,
+   "color": "#d8c09a",
+   "borde": "#05210c",
+   "ancho": 0.04,
+   "guion": 1.6,
+   "hueco": 0.7,
+   "punta": false,
+   "puntaColor": "rgba(200,255,210,1)",
+   "puntaColor2": "rgba(60,255,110,0)",
+   "op": [
+    [
+     25.536,
+     1
+    ],
+    [
+     27.036,
+     1
+    ],
+    [
+     27.436,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/casco_khan.glb",
+   "u": 0.77268,
+   "v": 0.29749,
+   "escala": 0.000954,
+   "nivel": 100,
+   "giro": 200,
+   "mancha": false,
+   "t0": 27.236,
+   "t1": 30.891,
+   "ancla": "casco",
+   "dy": [
+    [
+     27.236,
+     0.35
+    ],
+    [
+     28.136,
+     0.024
+    ]
+   ],
+   "op": [
+    [
+     27.236,
+     0
+    ],
+    [
+     27.536,
+     1
+    ],
+    [
+     28.936,
+     1
+    ],
+    [
+     29.336,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 28.136,
+   "dur": 0.5,
+   "u": 0.77268,
+   "v": 0.29749,
+   "radio": 0.01,
+   "vida": 0.7,
+   "n": 40,
+   "trozos": 0,
+   "tam": 0.05,
+   "vel": 0.15,
+   "sube": 0.1,
+   "color": "#b89a74",
+   "op": 0.6,
+   "semilla": 13
+  },
+  {
+   "tipo": "luz",
+   "u": 0.77268,
+   "v": 0.29749,
+   "dy": 0.931,
+   "color": "#e07b39",
+   "dist": 0.8,
+   "decae": 1.5,
+   "intensidad": [
+    [
+     27.636,
+     0
+    ],
+    [
+     28.136,
+     6
+    ],
+    [
+     30.291,
+     4
+    ],
+    [
+     30.791,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/asta.glb",
+   "u": 0.78779,
+   "v": 0.2816,
+   "escala": 0.000318,
+   "estiraY": 1.3,
+   "nivel": 0,
+   "giro": 180,
+   "dy": 0.2166,
+   "mancha": false,
+   "t0": 30.191,
+   "t1": 36.912,
+   "zoom": [
+    [
+     34.416,
+     1
+    ],
+    [
+     34.916,
+     0.5
+    ]
+   ],
+   "op": [
+    [
+     30.191,
+     0
+    ],
+    [
+     30.591,
+     1
+    ],
+    [
+     34.516,
+     1
+    ],
+    [
+     34.816,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/bandera_rnc.glb",
+   "u": 0.78892,
+   "v": 0.28171,
+   "escala": 0.000318,
+   "estiraY": 1.3,
+   "nivel": 0,
+   "giro": 0,
+   "dy": 0.4163,
+   "mancha": false,
+   "oculta": "^(?!NV_NCRFlag)",
+   "t0": 30.191,
+   "t1": 31.351,
+   "zoom": [
+    [
+     34.416,
+     1
+    ],
+    [
+     34.916,
+     0.5
+    ]
+   ],
+   "op": [
+    [
+     30.191,
+     0
+    ],
+    [
+     30.591,
+     1
+    ],
+    [
+     31.291,
+     1
+    ],
+    [
+     31.411,
+     0
+    ]
+   ],
+   "ancla": "bandera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/bandera_rnc_reves.glb",
+   "u": 0.78892,
+   "v": 0.28171,
+   "escala": 0.000318,
+   "estiraY": 1.3,
+   "nivel": 0,
+   "giro": 0,
+   "dy": 0.4163,
+   "mancha": false,
+   "oculta": "^(?!NV_NCRFlag)",
+   "t0": 31.291,
+   "t1": 36.912,
+   "zoom": [
+    [
+     34.416,
+     1
+    ],
+    [
+     34.916,
+     0.5
+    ]
+   ],
+   "op": [
+    [
+     31.311,
+     0
+    ],
+    [
+     31.441,
+     1
+    ],
+    [
+     34.516,
+     1
+    ],
+    [
+     34.816,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.78892,
+   "v": 0.28171,
+   "dy": 1.7663,
+   "color": "#ffc04a",
+   "dist": 1.5,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     31.241,
+     0
+    ],
+    [
+     31.391,
+     30
+    ],
+    [
+     35.611,
+     10
+    ],
+    [
+     36.012,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#14100a",
+    "abajo": "#7a5a36",
+    "op": [
+     [
+      56.711999999999996,
+      0
+     ],
+     [
+      57.612,
+      0.8
+     ],
+     [
+      90.808,
+      0.8
+     ],
+     [
+      91.058,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#4a3a28",
+    "densidad": [
+     [
+      56.612,
+      0
+     ],
+     [
+      57.612,
+      0.02
+     ],
+     [
+      90.808,
+      0.02
+     ],
+     [
+      91.308,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.7795,
+   "v": 0.296,
+   "dist": 30.0,
+   "incl": 62,
+   "giro": -6.0
+  },
+  {
+   "t": 0.17,
+   "u": 0.78589,
+   "v": 0.29421,
+   "dist": 10.0,
+   "incl": 52,
+   "giro": -4.0
+  },
+  {
+   "t": 1.72,
+   "u": 0.78589,
+   "v": 0.29421,
+   "dist": 7.5,
+   "incl": 40,
+   "giro": 4.0,
+   "sobre": 0
+  },
+  {
+   "t": 5.8,
+   "u": 0.78589,
+   "v": 0.29421,
+   "dist": 5.5,
+   "incl": 26,
+   "giro": 14.0,
+   "sobre": 0
+  },
+  {
+   "t": 8.938,
+   "u": 0.7795,
+   "v": 0.292,
+   "dist": 11.0,
+   "incl": 50,
+   "giro": 4.0
+  },
+  {
+   "t": 13.438,
+   "u": 0.78589,
+   "v": 0.29301,
+   "dist": 3.8,
+   "incl": 60,
+   "giro": -6.0
+  },
+  {
+   "t": 15.818,
+   "u": 0.78589,
+   "v": 0.29371,
+   "dist": 3.4,
+   "incl": 62,
+   "giro": 4.0
+  },
+  {
+   "t": 17.858,
+   "u": 0.78589,
+   "v": 0.29421,
+   "dist": 3.6,
+   "incl": 62,
+   "giro": 6.0
+  },
+  {
+   "t": 20.816,
+   "u": 0.77064,
+   "v": 0.29862,
+   "dist": 6.0,
+   "incl": 48,
+   "giro": 20.0
+  },
+  {
+   "t": 22.216,
+   "u": 0.77064,
+   "v": 0.29862,
+   "dist": 2.2,
+   "incl": 24,
+   "giro": 30.0,
+   "sobre": 0.05
+  },
+  {
+   "t": 27.336,
+   "u": 0.77268,
+   "v": 0.29749,
+   "dist": 2.2,
+   "incl": 34,
+   "giro": 30.0,
+   "sobre": 0.05
+  },
+  {
+   "t": 28.536,
+   "u": 0.77268,
+   "v": 0.29749,
+   "dist": 1.9,
+   "incl": 36,
+   "giro": 26.0,
+   "sobre": 0.05
+  },
+  {
+   "t": 29.664,
+   "u": 0.77835,
+   "v": 0.29165,
+   "dist": 6.0,
+   "incl": 52,
+   "giro": 0.0
+  },
+  {
+   "t": 30.691,
+   "u": 0.78835,
+   "v": 0.28165,
+   "dist": 1.1,
+   "incl": 6,
+   "giro": -30.0,
+   "sobre": 0.333,
+   "fov": 35
+  },
+  {
+   "t": 33.916,
+   "u": 0.78835,
+   "v": 0.28165,
+   "dist": 0.95,
+   "incl": -2,
+   "giro": -20.0,
+   "sobre": 0.354,
+   "fov": 35
+  },
+  {
+   "t": 34.516,
+   "u": 0.78835,
+   "v": 0.28165,
+   "dist": 4.0,
+   "incl": 46,
+   "giro": -10.0
+  },
+  {
+   "t": 36.812,
+   "u": 0.7795,
+   "v": 0.292,
+   "dist": 14.0,
+   "incl": 52,
+   "giro": -4.0
+  },
+  {
+   "t": 37.212,
+   "u": 0.7795,
+   "v": 0.295,
+   "dist": 26.0,
+   "incl": 58,
+   "giro": -6.0
+  }
+ ]
+}

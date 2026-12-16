@@ -23,7 +23,7 @@
     },
     "pendientes": [],
     "titulo": "6 asteroides que hemos TOCADO y lo que escondían",
-    "fecha": "2026-12-13T19:00:00Z"
+    "fecha": "2026-12-13T19:00:31Z"
   },
   "_canales": {
     "kuriox": [
@@ -54,7 +54,14 @@
       "en-US",
       "pt-BR"
     ],
-    "mil_por_minuto": []
+    "mil_por_minuto": [
+      "en"
+    ],
+    "cronicas_cod": [],
+    "t_menos_cero": [
+      "en"
+    ],
+    "radio_yermo": []
   },
   "3eZypEU_MiY": {
     "video": "wow_raros_20_50",
@@ -101,7 +108,7 @@
     },
     "pendientes": [],
     "titulo": "15 ENEMIGOS ocultos de New Vegas que casi nadie vio",
-    "fecha": "2026-12-13T18:02:00Z"
+    "fecha": "2026-12-13T18:02:05Z"
   },
   "RVJOHxVJ3Vk": {
     "video": "cocina_oculta",
@@ -120,7 +127,7 @@
     },
     "pendientes": [],
     "titulo": "10 cosas de tu COCINA y para qué sirven REALMENTE",
-    "fecha": "2026-12-13T20:00:00Z"
+    "fecha": "2026-12-13T20:00:19Z"
   },
   "a7o0junj0rM": {
     "video": "tes_dialogos_cambian",
@@ -137,7 +144,7 @@
     },
     "pendientes": [],
     "titulo": "Los 20 DIÁLOGOS de Skyrim que cambian por lo que HICISTE",
-    "fecha": "2026-12-13T18:00:00Z"
+    "fecha": "2026-12-13T18:00:07Z"
   },
   "dlIdB5aN7Mg": {
     "video": "oot_borro",
@@ -158,7 +165,7 @@
     },
     "pendientes": [],
     "titulo": "12 cosas que Nintendo BORRÓ de Ocarina of Time",
-    "fecha": "2026-12-13T16:01:00Z"
+    "fecha": "2026-12-13T16:01:20Z"
   },
   "KG1vEAJ9RE8": {
     "video": "cod_mitos_zombies",
@@ -171,12 +178,64 @@
     },
     "pendientes": [],
     "titulo": "Los 20 MITOS de los Zombies de Call of Duty",
-    "fecha": "2026-12-13T19:07:00Z"
+    "fecha": "2026-12-13T19:07:12Z"
   },
   "xglzQBhI0tI": {
     "video": "",
     "canal": "",
     "hechas": {},
     "archivos": {}
+  },
+  "PllCbjC-1nM": {
+    "video": "wow_16dic",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-13",
+      "pt-BR": "2026-12-13",
+      "ar": "2026-12-13",
+      "id": "2026-12-15",
+      "ru": "2026-12-15"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [],
+    "titulo": "15 TRUCOS para subir del 30 al 50 RÁPIDO en WoW Forever",
+    "fecha": "2026-12-16T15:00:00Z"
+  },
+  "rcPwVvpoLAs": {
+    "video": "mc_herobrine",
+    "canal": "mapped_in_blocks",
+    "hechas": {
+      "es": "2026-12-15"
+    },
+    "archivos": {
+      "es": "salida/miniatura_es.jpg"
+    },
+    "pendientes": []
+  },
+  "1QC6hfh2y0s": {
+    "video": "mc_herobrine",
+    "canal": "mapped_in_blocks",
+    "hechas": {},
+    "archivos": {
+      "es": "salida/miniatura_es.jpg"
+    },
+    "pendientes": [
+      "es"
+    ]
+  },
+  "tNMfJUquE0k": {
+    "video": "fo_lugares_perturbadores",
+    "canal": "radio_yermo",
+    "hechas": {
+      "en": "2026-12-15"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": []
   }
 }

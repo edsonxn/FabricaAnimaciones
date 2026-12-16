@@ -1,0 +1,553 @@
+{
+ "_tiempos": "global",
+ "T1": [
+  [
+   8.267,
+   "marcador CASINO SIERRA MADRE"
+  ],
+  [
+   9.127,
+   "pegatina FREDERICK SINCLAIR"
+  ],
+  [
+   11.407,
+   "pegatina VERA KEYES"
+  ],
+  [
+   16.707,
+   "marcador ASCENSOR: SOLO BAJA"
+  ]
+ ],
+ "T10": [
+  [
+   632.917,
+   "sello DERROTA"
+  ],
+  [
+   634.917,
+   "marcador LA LEGIÓN VUELVE"
+  ],
+  [
+   635.677,
+   "marcador FORTIFICATION HILL"
+  ],
+  [
+   638.657,
+   "aviso CAMPOS DE TIENDAS ROJAS"
+  ],
+  [
+   641.606,
+   "marcador LA ÚNICA ENTRADA"
+  ],
+  [
+   645.424,
+   "marcador LA ARENA"
+  ],
+  [
+   648.364,
+   "ficha_vats PELEA A MUERTE"
+  ],
+  [
+   648.464,
+   "ficha_vats ESCLAVOS"
+  ],
+  [
+   651.064,
+   "ficha_vats SOLDADOS RNC CAPTURADOS"
+  ],
+  [
+   652.644,
+   "ficha_vats golpe"
+  ],
+  [
+   653.744,
+   "aviso PARA DIVERTIR A LOS LEGIONARIOS"
+  ],
+  [
+   657.473,
+   "marcador SOLDADO DE LA RNC"
+  ]
+ ],
+ "T11": [
+  [
+   689.583,
+   "marcador CASINO SIERRA MADRE"
+  ],
+  [
+   691.913,
+   "marcador SU VILLA"
+  ],
+  [
+   692.673,
+   "marcador SU CASINO"
+  ],
+  [
+   694.353,
+   "marcador EN EL SÓTANO"
+  ],
+  [
+   696.813,
+   "sello CASI IMPOSIBLE"
+  ],
+  [
+   699.613,
+   "marcador SU REFUGIO"
+  ],
+  [
+   700.953,
+   "marcador EL FIN DEL MUNDO"
+  ],
+  [
+   702.193,
+   "marcador VERA KEYES"
+  ],
+  [
+   707.244,
+   "aviso PLANEABA ROBARLE SU FORTUNA"
+  ],
+  [
+   708.664,
+   "aviso CON DEAN DOMINO"
+  ],
+  [
+   711.124,
+   "sello DESCUBIERTOS"
+  ],
+  [
+   712.747,
+   "terminal SIERRA MADRE · SEGURIDAD"
+  ],
+  [
+   716.867,
+   "terminal línea HOLOGRAMAS: REPROGRAMADOS"
+  ],
+  [
+   718.867,
+   "terminal línea RESCATE: DENEGADO"
+  ],
+  [
+   719.267,
+   "marcador NINGÚN RESCATE"
+  ],
+  [
+   721.947,
+   "aviso VERA CONFIESA · ÉL QUIERE DESHACERLO"
+  ],
+  [
+   725.747,
+   "sello YA ERA TARDE"
+  ],
+  [
+   726.347,
+   "marcador SU TERMINAL"
+  ],
+  [
+   726.867,
+   "terminal SINCLAIR · NOTA PERSONAL"
+  ],
+  [
+   727.533,
+   "terminal línea NI LA VOZ DE VERA LA ABRIRÁ"
+  ]
+ ],
+ "T2": [
+  [
+   57.412,
+   "marcador CAMPO DE REFUGIADOS"
+  ],
+  [
+   61.992,
+   "sello GRANDES KHANS"
+  ],
+  [
+   64.43,
+   "contador SOLDADOS DE LA RNC MUERTOS"
+  ],
+  [
+   69.53,
+   "aviso LLEGAN LOS TIRADORES DE LA RNC"
+  ],
+  [
+   73.75,
+   "aviso GUERREROS · NIÑOS · ANCIANOS"
+  ],
+  [
+   78.948,
+   "marcador 12 TUMBAS"
+  ],
+  [
+   84.528,
+   "marcador CASCO KHAN"
+  ],
+  [
+   87.983,
+   "marcador AL REVÉS = AUXILIO"
+  ]
+ ],
+ "T3": [
+  [
+   110.334,
+   "marcador ESTACIÓN RANGER CHARLIE"
+  ],
+  [
+   111.534,
+   "marcador CARAVANAS APILADAS"
+  ],
+  [
+   115.874,
+   "marcador TE SALUDAN"
+  ],
+  [
+   121.102,
+   "sello TODOS MUERTOS"
+  ],
+  [
+   122.642,
+   "marcador LA LEGIÓN"
+  ],
+  [
+   128.402,
+   "marcador MINA FRAG"
+  ],
+  [
+   132.411,
+   "marcador CABLE"
+  ],
+  [
+   133.031,
+   "marcador ESCOPETA"
+  ],
+  [
+   136.111,
+   "marcador 2 EXTINTORES VIEJOS"
+  ],
+  [
+   138.511,
+   "marcador MINA DE CHAPA"
+  ],
+  [
+   140.42,
+   "marcador LA RADIO"
+  ],
+  [
+   141.08,
+   "terminal HOLOCINTA · RADIO DE CHARLIE"
+  ],
+  [
+   143.26,
+   "terminal línea LA MASACRE ES NUESTRA"
+  ],
+  [
+   145.46,
+   "terminal línea REHÉN: SE LO LLEVAMOS"
+  ]
+ ],
+ "T4": [
+  [
+   181.289,
+   "marcador BLACK MOUNTAIN"
+  ],
+  [
+   185.039,
+   "aviso VIGILABA SATÉLITES DE CHINA"
+  ],
+  [
+   188.179,
+   "marcador SUPERMUTANTES DE MARCUS"
+  ],
+  [
+   193.843,
+   "pegatina TABITHA"
+  ],
+  [
+   195.083,
+   "marcador TABITHA"
+  ],
+  [
+   197.003,
+   "sello PROFETA"
+  ],
+  [
+   198.563,
+   "aviso MARCUS SE LLEVA A LA MITAD A JACOBSTOWN"
+  ],
+  [
+   203.942,
+   "marcador LA FORTALEZA"
+  ],
+  [
+   207.762,
+   "sello ESTADO DE"
+  ],
+  [
+   211.302,
+   "aviso ¿HUMANO? SE LE MATA NADA MÁS VERLO"
+  ],
+  [
+   215.225,
+   "marcador LA ANTENA"
+  ],
+  [
+   218.385,
+   "marcador RADIO UTOBITHA"
+  ]
+ ],
+ "T5": [
+  [
+   264.063,
+   "marcador ULTRA-LUXE"
+  ],
+  [
+   269.553,
+   "marcador TRAJES BLANCOS · MÁSCARAS"
+  ],
+  [
+   271.233,
+   "sello SIN RESERVACIÓN"
+  ],
+  [
+   275.282,
+   "marcador SOCIEDAD DEL GUANTE BLANCO"
+  ],
+  [
+   280.382,
+   "marcador SEÑOR HOUSE"
+  ],
+  [
+   281.802,
+   "aviso DEJAN DE COMER GENTE"
+  ],
+  [
+   284.322,
+   "marcador SU TRIBU DE ANTES"
+  ],
+  [
+   288.185,
+   "aviso SU CREADOR: «INSPIRADOS EN LAS VEGAS»"
+  ],
+  [
+   291.545,
+   "aviso LAS VEGAS, EN EL FONDO"
+  ],
+  [
+   293.525,
+   "marcador UN DEPREDADOR"
+  ]
+ ],
+ "T6": [
+  [
+   335.375,
+   "anio 2077"
+  ],
+  [
+   339.015,
+   "marcador CONVOY NUCLEAR"
+  ],
+  [
+   343.635,
+   "marcador CUARTEL DE BOMBEROS"
+  ],
+  [
+   346.795,
+   "marcador LOS CONTENEDORES"
+  ],
+  [
+   348.075,
+   "contador AHÍ SE QUEDARON"
+  ],
+  [
+   350.288,
+   "anio 2281"
+  ],
+  [
+   352.008,
+   "marcador BASE DE LA RNC"
+  ],
+  [
+   355.808,
+   "aviso UN HUECO EN LAS PATRULLAS"
+  ],
+  [
+   357.748,
+   "marcador LEGIONARIOS DE VULPES INCULTA"
+  ],
+  [
+   361.228,
+   "marcador ABREN LOS CONTENEDORES"
+  ],
+  [
+   364.17,
+   "sello MUERTOS"
+  ],
+  [
+   368.59,
+   "marcador SOLDADOS NECRÓFAGOS"
+  ],
+  [
+   369.67,
+   "aviso O MUERTOS POR LA RADIACIÓN"
+  ]
+ ],
+ "T7": [
+  [
+   415.996,
+   "marcador ARENA + SALIVA + PEGAMENTO"
+  ],
+  [
+   419.556,
+   "aviso ACCIDENTES"
+  ],
+  [
+   422.276,
+   "marcador INFORMES MÉDICOS"
+  ],
+  [
+   424.987,
+   "aviso ALGO QUE EL DUEÑO NO SABÍA"
+  ],
+  [
+   430.987,
+   "marcador BIG MT"
+  ],
+  [
+   433.847,
+   "marcador CAMPO DE PRUEBAS"
+  ],
+  [
+   436.867,
+   "sello COBAYAS"
+  ],
+  [
+   438.673,
+   "aviso VENTILACIÓN BARATA: SE ATASCA"
+  ],
+  [
+   439.673,
+   "marcador NUBE ROJA"
+  ],
+  [
+   443.073,
+   "marcador NUBE ROJA"
+  ],
+  [
+   447.193,
+   "marcador TRAJES SIN PROBAR"
+  ],
+  [
+   449.933,
+   "aviso EL POLVO CORROE LOS CIERRES"
+  ],
+  [
+   452.633,
+   "sello SELLADOS"
+  ],
+  [
+   455.753,
+   "aviso LOS CORTARON CON CUCHILLOS DE CARNE"
+  ]
+ ],
+ "T8": [
+  [
+   479.027,
+   "marcador SILOS NUCLEARES"
+  ],
+  [
+   481.547,
+   "aviso EL SUELO TEMBLABA SEGUIDO"
+  ],
+  [
+   483.756,
+   "marcador EJÉRCITO × BIG MT"
+  ],
+  [
+   488.196,
+   "marcador CONTROL DEL CLIMA"
+  ],
+  [
+   490.896,
+   "aviso LA GENTE DE LA ZONA: COBAYAS"
+  ],
+  [
+   496.109,
+   "marcador OBREROS QUE PROTESTABAN"
+  ],
+  [
+   502.545,
+   "marcador UN MENSAJERO"
+  ],
+  [
+   505.105,
+   "aviso DENTRO: LOS CÓDIGOS DE LANZAMIENTO"
+  ],
+  [
+   508.105,
+   "marcador ESTALLAN EN SUS SILOS"
+  ],
+  [
+   511.265,
+   "sello COMUNIDAD"
+  ],
+  [
+   513.625,
+   "marcador ESE MENSAJERO"
+  ]
+ ],
+ "T9": [
+  [
+   552.97,
+   "marcador LAS CRUCES"
+  ],
+  [
+   555.41,
+   "marcador PUEBLO QUEMADO"
+  ],
+  [
+   559.7,
+   "sello VENDIDO"
+  ],
+  [
+   561.271,
+   "marcador JOSEPH B. STEYN"
+  ],
+  [
+   564.931,
+   "aviso DE NOCHE: SOLDADOS DE LA RNC"
+  ],
+  [
+   567.171,
+   "aviso DE DÍA: POWDER GANGERS"
+  ],
+  [
+   572.391,
+   "marcador 8 000 CHAPAS"
+  ],
+  [
+   572.971,
+   "marcador TODOS A LA VEZ"
+  ],
+  [
+   575.151,
+   "tachon "
+  ],
+  [
+   576.641,
+   "tachon VULPES INCULTA"
+  ],
+  [
+   579.452,
+   "aviso UN ESCONDITE PARA HUIR AL OESTE"
+  ],
+  [
+   583.492,
+   "marcador STEYN"
+  ],
+  [
+   585.832,
+   "marcador LA PILA DE NEUMÁTICOS"
+  ],
+  [
+   587.752,
+   "sello QUEMADO VIVO"
+  ]
+ ]
+}

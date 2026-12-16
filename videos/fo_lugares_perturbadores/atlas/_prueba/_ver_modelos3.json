@@ -1,0 +1,90 @@
+{
+ "ancho": 1280,
+ "alto": 720,
+ "de": 0,
+ "a": 1,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_lugares_perturbadores/atlas/mapas/mojave_pip.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04",
+   "gris": 0.9
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/bandera_rnc.glb",
+   "u": 0.5,
+   "v": 0.5,
+   "alto": 1.2,
+   "mancha": false,
+   "oculta": "^(Bip01|[BMT]Tail|RootBone)",
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     0.49,
+     1
+    ],
+    [
+     0.5,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/bandera_rnc_reves.glb",
+   "u": 0.5,
+   "v": 0.5,
+   "alto": 1.2,
+   "mancha": false,
+   "oculta": "^(Bip01|[BMT]Tail|RootBone)",
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     0.51,
+     1
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 0.6,
+   "dist": 3.0,
+   "incl": 8,
+   "giro": 0
+  },
+  {
+   "t": 1,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 0.6,
+   "dist": 3.0,
+   "incl": 8,
+   "giro": 0
+  }
+ ],
+ "fondo": "#1d1a16",
+ "sol": [
+  -30,
+  40,
+  60
+ ],
+ "desenfoque": 0
+}

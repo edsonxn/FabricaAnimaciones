@@ -17,6 +17,12 @@ import zlib
 SK = "D:/SteamLibrary/steamapps/common/Skyrim Special Edition/Data/Skyrim.esm"
 NV = "C:/Program Files (x86)/Steam/steamapps/common/Fallout New Vegas/Data/FalloutNV.esm"
 ESM = {"tes": SK, "fo": NV}
+# DLC de New Vegas (15-dic-2026): sus REFR apuntan a bases del juego (índice 00 = FalloutNV.esm) y a las suyas (01); los
+# modelos se leen de los dos (el maestro primero). fo_dm = Sierra Madre · fo_hh = Zion · fo_owb = Big MT · fo_lr = la Divisoria
+_NVD = os.path.dirname(NV) + "/"
+for _k, _f in (("fo_dm", "DeadMoney"), ("fo_hh", "HonestHearts"), ("fo_owb", "OldWorldBlues"), ("fo_lr", "LonesomeRoad")):
+    ESM[_k] = _NVD + _f + ".esm"
+MAESTRO = {k: "fo" for k in ("fo_dm", "fo_hh", "fo_owb", "fo_lr")}
 CON_MODELO = {b"STAT", b"MSTT", b"ACTI", b"TREE", b"FURN", b"DOOR", b"CONT", b"FLOR", b"MISC", b"LIGH", b"SCOL",
               b"PWAT", b"TACT", b"MOVS", b"ADDN", b"IDLM", b"BOOK", b"WEAP", b"ARMO", b"ALCH", b"INGR", b"KEYM", b"NOTE",
               b"CCRD", b"CHIP", b"IMOD", b"AMMO"}
@@ -201,6 +207,8 @@ def main(a):
     caja = [float(v) for v in a[a.index("--caja") + 1:a.index("--caja") + 5]] if "--caja" in a else None
     filtro = a[a.index("--filtro") + 1].split(",") if "--filtro" in a else None
     mods = L.modelos()
+    if a[1] in MAESTRO:                                   # DLC: bases del juego + las propias (las propias ganan)
+        mods = {**Lector(MAESTRO[a[1]]).modelos(), **mods}
     refs, lands = L.saca(mundo, caja)
     out = []
     for base, x, y, z, rx, ry, rz, esc in refs:

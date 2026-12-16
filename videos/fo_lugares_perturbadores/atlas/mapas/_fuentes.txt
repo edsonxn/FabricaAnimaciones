@@ -1,0 +1,30 @@
+Fuentes de los mapas del Kit Atlas (fo_nv_enemigos, 10-dic-2026). Todos = mapa ORIGINAL del Pip-Boy del juego (fondo del
+mapa interactivo de la wiki, sin marcadores de la wiki pintados), teñido con la rampa de fósforo de mg_fo (pipboy.py).
+
+mojave_original.png  · Map:FNV World Map (fallout.fandom.com), archivo «Wasteland nv 1024 no map.png», a 2048 px · copiado
+                       de videos/fo_mojave_despues/mapas/ (3-dic) → mojave_6k.jpg (×3 ESRGAN, reescalar.py) → mojave_pip.jpg
+lugares.json         · 191 marcadores de Map:FNV World Map (_marcadores_wiki.json), u,v = px/1024 · hoja _ver_lugares.jpg MIRADA
+                       10-dic: cada punto cae sobre su ícono del mapa.
+../atlas/dlc/        · mapas de los DLC, bajados el 10-dic con la API de la wiki (prop=revisions de Map:… → mapImage → imageinfo):
+  sierra_madre_original.png · Map:FNVDM World Map  · «Wasteland madre 1024 no map.png»  (Dead Money)       · 7 marcadores
+  zion_original.png         · Map:FNVHH World Map  · «Wasteland zion 1024 no map.png»   (Honest Hearts)    · 51 marcadores
+  divisoria_original.png    · Map:FNVLR World Map  · «Wasteland divide 1024 no map.png» (Lonesome Road)    · 25 marcadores
+  big_mt_original.png       · Map:FNVOWB World Map · «Wasteland bigmt 1024 no map.png»  (Old World Blues)  · 35 marcadores
+  marcadores en atlas/dlc/_marcadores_wiki.json (pos = px/1024) · hoja atlas/dlc/_ver_dlc_640.jpg MIRADA 10-dic: caen en su sitio.
+  Se llevan a 4K (reescalar.py, por turno) y se tiñen SOLO los que pida el guion.
+
+LUGARES SIN MARCADOR (10-dic, medidos; nada a ojo):
+  scorpion_burrow  [0.380, 0.910] · Pip-Boy del clip youtube nOp9hPARgbY @235 (Ray Dhimitri): la flecha del jugador en la madriguera,
+                   pasada a u,v con la afín de 3 íconos del mismo cuadro (Mojave Outpost, Nipton Road pit stop, Crescent Canyon west;
+                   comprobación con Morning Star cavern: error 0,005). Wiki: «south of the Nipton Road pit stop, in the dry lake bed».
+  mercenary_camp   [0.422, 0.139] · celda Wilderness (-11,34) (wiki Mercenary camp) con u = .5569 + .01227·x, v = .5751 − .01284·y,
+                   ajustada con 5 sitios de celda conocida (Ant mound exacto, Camp Searchlight trailer park, Little Rock camp, Ringo's
+                   caravan, River bank alcove; residuo ≤ .02). Cuadra con la wiki: «north of the Horowitz farmstead» [.411,.168] y al
+                   este del rancho Brooks [.368,.127].
+  zion (Ghost Den) · mapa del DLC (atlas/dlc/zion_original.png), marcador «Ghost Den» [704, 341]/1024 = [0.688, 0.333].
+
+--- fo_lugares_perturbadores (15-dic-2026, sesión Atlas): copiados de fo_nv_enemigos/mapas (Mojave), fo_nv_enemigos/atlas/dlc
+(→ ../dlc), _atlas_yermo/mapas/yc_pip.jpg (FO3, ver sus fuentes), fo_commonwealth_despues/mapas (FO4: commonwealth_pip.jpg,
+lugares.json → cw_lugares.json), _kit_atlas3d/bethesda_crudo/fo (marcadores_nv.json del FalloutNV.esm en español + afin_mojave.json).
+yc_lugares.json = 175 marcadores de Map:FO3 World Map (API de fallout.fandom), u,v = px/1634 · ⚠ la wiki los pone en REJILLA de
+~31,5 px (±1 %): afinar con el mapa antes de usar; refugios afinados en videos/fo_yermo_capital/mapas/_coords.json.

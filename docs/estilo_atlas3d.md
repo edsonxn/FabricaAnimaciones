@@ -855,6 +855,8 @@ Código de referencia: `videos/_ref_forsaken/atlas/tomas.py` (toma B) + `montaje
 | 11 | Vuelta al mapa SIN corte | el modelo se encoge a mini (`zoom`) sobre el medallón del lugar | | | |
 | 12 | Revisión | cuadros de prueba antes del render; hoja a 4 c/s; lado a lado si hay referencia | | | |
 
+> 15-dic-2026: `chequeo.py` deja el rasante del ingrediente 6 en AVISO («rasante §R73») si ese tramo lleva 3D grande y la toma tiene `ambiente` con cielo o niebla; sin eso sigue siendo ERROR. Comprobar en `--cuadros` que no se ve el borde ni el vacío.
+
 ### 8.17 Modelos 3D de Fallout y Skyrim (13-dic-2026; el usuario: «para Yermo y Tamriel… conseguir modelos 3D del juego»)
 Los juegos de Bethesda guardan los modelos como `.nif` dentro de archivos `.bsa`/`.ba2` en `Data/`. Instalados en esta PC:
 **Skyrim SE** (`D:/SteamLibrary/steamapps/common/Skyrim Special Edition/Data`, `Skyrim - Meshes0/1.bsa`, `Textures0-7.bsa`) y
@@ -906,6 +908,58 @@ Trampas medidas:
   golpe hacia abajo, la cola y el cuello se mecen. El `.nif` descansa con las alas en V: centro +2°, hombro ±28°, codo 12,
   muñeca 8 (con ±40/24/18 tocaba el suelo). En la toma: `vel` 1 en estático y 1,35 al irse; `vuela` solo deriva lento
   (el sube y baja ya va en el clip). Para Fallout u otra criatura de Skyrim: otro script como `aleteo_dragon.py`.
+
+**Lecciones del primer video completo con modelos del juego: `fo_lugares_perturbadores` (15-dic-2026, Radio Yermo, 11 tomas,
+399 s = 22 %).** Código: `videos/fo_lugares_perturbadores/atlas/` (`tomas.py`, `pueblos.py`, `hud.py`, `estilo_comun.json`).
+- **Pueblos ENTEROS del `.esm` en su sitio** (`atlas/pueblos.py refs → terreno → ciudad`): cada lugar = relieve real (LAND) +
+  ciudad armada con sus refs. En la toma, un modelo del juego se apoya con **`nivel=0`** (el 0 del modelo = el suelo del juego,
+  no su punto más bajo: sin esto las cruces, astas y tumbas se hunden o flotan) y `escala` = la `escala` del diorama × el factor.
+- **DLC con su propio mundo y su propio mapa del Pip-Boy:** las coordenadas NO se cuadran con el afín del Mojave. Afín propio
+  por mínimos cuadrados con marcadores del `.esm` del DLC contra el mapa del Pip-Boy: `dlc/afin_sierra_madre.json` (5 pares,
+  residuo ≤ 5 px/1024) y `dlc/afin_divisoria.json` (7 pares). Ojo: Hopeville está en `NVDLC04Road01World`, NO en el mundo de
+  la Divisoria (el lugar que se nombra puede vivir en otro mundo del mismo DLC).
+- **Las cosas «que todos ven» salen de las REFS, no a ojo:** las cruces de Nipton = las refs `architecture/thefort/nv_crucifix*.nif`
+  de `bethesda_crudo/fo/nipton_wl.json` (10 en el pueblo; la de −35 184 queda fuera de cuadro) con su posición y giro (`giro = -grados(rz) % 360`). Con `nivel=0` y sus coordenadas
+  reales caen exactamente donde las trae el pueblo después: el relevo cruces → pueblo no salta.
+- **`oculta` (regex) en `modelo`:** las banderas y la tela de Bethesda traen los huesos como cajas sin textura (`Bip01`,
+  `*Tail*`, `RootBone`): `oculta` es un regex de nombres de malla que se quitan en el motor; en la bandera de la RNC se usó al revés,
+  dejando solo la tela: `oculta="^(?!NV_NCRFlag)"`.
+- **`sobre` en la clave de cámara** (`dict(cam(...), sobre=.05)`): altura de la cámara = suelo del diorama en (u, v) + `sobre`.
+  Es la cámara a ras (§8.16) sin adivinar la `y`: así se ven las 12 tumbas o la bandera a la altura de una persona.
+- **Chequeo con utilería a escala REAL:** un `modelo` con `escala` y sin `alto` medía «3 u» y daba FUERA de cuadro con la
+  cámara a 1 u → `chequeo.py` ahora mide el alto del `.glb` (`_alto_glb`, de los accesores POSITION) × escala × estiraY.
+  También revisa el primer tiempo de `camina` (un modelo que camina antes de g0 = clave en hora global).
+- **Hora local en `toma()`:** toda lista de tiempos nueva de una capa hay que sumarla a `loc` (lo que faltó: `tenso` de
+  `hilo_rojo_t8`, `manchas[].t` de `charcos_sangre_er1`). Y cada capa usa SU nombre: **`exodo_cw` usa `t0`, no `t`** → con `t=`
+  la fila de obreros de T8 salía en el segundo 0 de la toma y en su frase no había nada. Ante una capa «invisible», mirar
+  primero el nombre de su clave de tiempo.
+- **Colores que el renderizador no apaga:** el ayuntamiento de Nipton salía amarillo neón; no era la luz, era la difusa →
+  copia `nipton_pueblo_mate.glb` con el `baseColorFactor` de sus 7 materiales ×~0,6 (los modelos no tienen saturación en
+  atlas.js; si se regenera el `.glb`, rehacer la copia).
+- **Partículas legibles:** `polvo` con `trozos=0` (los trozos eran rocas gigantes junto a modelos chicos); `exodo_cw` con
+  `tam` .8 (con 1,8 la fila de obreros se fundía en una mancha); `charcos_sangre_er1` cada ráfaga = la masacre «en movimiento».
+- **Arranque de la toma = algo de la frase en ≤ 1 s** (director, 15-dic, §R58): 2-4 s de mapa vacío con la voz hablando
+  no pasa. La zona brota a g0 + .7-.95 con el desenfoque encima, o lo que nombra la frase entra antes (el camión del convoy,
+  las cruces). Promesa con hora: el objeto ya está EN PIE cuando la voz dice su nombre (medir en el MP4 final, no en la hoja).
+- **HUD (`atlas/hud.py`):** capa `tachon` (dato falso tachado → el real) y **`estilo_comun.json`** = paleta, cámara
+  (`dist_k`, `incl_suma`, `giro_k`, `ritmo`), HUD (`escala_texto`, `placa`, `mayusculas`) y `rotulos` para cambiar las 11 tomas
+  de un golpe cuando el usuario conteste la toma de prueba (permite hacer T2-T11 sin esperar el visto bueno de T1).
+- **Fila:** `hud.py` imprime «→» y en la consola cp1252 truena (`UnicodeEncodeError`) y tumba la fila de `turno.py` →
+  todo comando de la fila con `python -X utf8`. Ritmo medido: render ~1 min de GPU por toma de 40 s + HUD ~3-4 min.
+- **Actores de Bethesda (15-dic, ronda de promesas 2 de `fo_lugares_perturbadores`):** miran a −Z y vienen en pose de bind
+  (brazos abiertos) → `camina` con `frente=180`; campo nuevo **`tumba`** en `atlas.js` (cabeceo en grados con claves: 90 = de
+  bruces, −90 = de espaldas, ±62 = a rastras, 14 = embestida). Actor COMPUESTO en `sacar_modelos.py` = traje + cabeza (+ casco):
+  `headhuman.nif` y el casco de la Legión YA traen su altura (con `@0,0,113` salían al doble); solo `trooperhelm` (RNC) va
+  `@0,0,113,0`. `greatkhan_v1` no importa («Import of nif failed») → `greatkhan_v3` (`khan_2`). Figura humana ≈ 130 u →
+  escala del diorama **×13-14** (≈ un peón); a ×6 eran motas. Actor quieto > 3 s = ERROR de chequeo → que se funda al acabar.
+- **Marcador FANTASMA (15-dic, 20 en una sola tanda):** el ancla con la altura de `alto_dio(...) + x` se calcula para la losa
+  vista de lejos; con la cámara a ras (dist 1-4) queda ENCIMA del cuadro y `hud.py` no dibuja nada, sin error. Lo que se
+  pone a `nivel=0` está en el terreno real → el ancla va baja (0,03-0,65). Medir, no adivinar: `atlas/_alturas.py <T…>`
+  (prueba alturas 0-4 con las cámaras de la toma, dentro de `turno.py`) y rehacer solo `render/<T>.anclas.json` con
+  `atlas/_anclas.py <T…>` (usa `window.soloAnclas(t)` de `atlas.js`: escena + cámara SIN pintar, ~4 s por toma) → `hud.py`;
+  el 3D no se re-renderiza. Si ningún punto entra en cuadro durante el marcador (columna que sale, destino que la cámara no
+  visita) → `aviso` fijo arriba. Comprobar SIEMPRE en el MP4 final que cada marcador aparece (anclas con bandera 1 y dentro
+  de 0-1920 × 0-1080 durante ≥ 70 % de su tramo).
 
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:

@@ -32,6 +32,12 @@ JUEGOS = {
     "fo": dict(carpeta="modelos_fo", mallas=[NV + "Fallout - Meshes.bsa", NV + "Update.bsa"],
                texturas=[NV + "Fallout - Textures.bsa", NV + "Fallout - Textures2.bsa", NV + "Update.bsa"]),
 }
+# DLC de NV (15-dic-2026, fo_lugares_perturbadores): Dead Money (Sierra Madre), Honest Hearts (Zion), Old World Blues (Big MT),
+# Lonesome Road (Divisoria) y packs traen mallas Y texturas en su «- Main.bsa»; van al final (el último gana si se repite ruta).
+_DLC_NV = [NV + f"{d} - Main.bsa" for d in ("DeadMoney", "HonestHearts", "OldWorldBlues", "LonesomeRoad", "GunRunnersArsenal",
+                                            "CaravanPack", "ClassicPack", "MercenaryPack", "TribalPack")]
+JUEGOS["fo"]["mallas"] += _DLC_NV
+JUEGOS["fo"]["texturas"] += _DLC_NV
 TOPE = 1024
 RE_TEX = re.compile(rb"[A-Za-z0-9_ \\/.\-]{4,}?\.dds", re.I)
 

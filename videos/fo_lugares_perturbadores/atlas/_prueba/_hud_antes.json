@@ -1,0 +1,1367 @@
+{
+ "T1": [
+  {
+   "tipo": "zona",
+   "t": 6.566999999999999,
+   "texto": "SIERRA MADRE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casino",
+   "t0": 8.267000000000001,
+   "t1": 13.887,
+   "titulo": "CASINO SIERRA MADRE",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "t1_sinclair",
+   "xy": [
+    330,
+    330
+   ],
+   "t0": 9.127,
+   "t1": 12.707,
+   "tam": 250,
+   "giro": -5,
+   "titulo": "FREDERICK SINCLAIR"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "t1_vera",
+   "xy": [
+    1590,
+    360
+   ],
+   "t0": 11.407,
+   "t1": 15.387,
+   "tam": 270,
+   "giro": 4,
+   "titulo": "VERA KEYES"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ascensor",
+   "t0": 16.707,
+   "t1": 18.571,
+   "titulo": "ASCENSOR: SOLO BAJA",
+   "color": "#ffc04a",
+   "lado": "abajo"
+  }
+ ],
+ "T10": [
+  {
+   "tipo": "zona",
+   "t": 630.4970000000001,
+   "texto": "FORTIFICATION HILL"
+  },
+  {
+   "tipo": "sello",
+   "t0": 632.917,
+   "t1": 634.4169999999999,
+   "l1": "DERROTA",
+   "l2": "1.ª BATALLA DE LA PRESA HOOVER",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pendon",
+   "t0": 634.9169999999999,
+   "t1": 634.877,
+   "titulo": "LA LEGIÓN VUELVE",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cerco",
+   "t0": 635.677,
+   "t1": 638.557,
+   "titulo": "FORTIFICATION HILL",
+   "sub": "FORTALEZA DE CHAPA",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 638.657,
+   "t1": 641.206,
+   "texto": "CAMPOS DE TIENDAS ROJAS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "barca",
+   "t0": 641.606,
+   "t1": 643.924,
+   "titulo": "LA ÚNICA ENTRADA",
+   "sub": "BALSA DE COTTONWOOD COVE",
+   "color": "#58d6ff",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "foso",
+   "t0": 645.424,
+   "t1": 648.264,
+   "titulo": "LA ARENA",
+   "sub": "FOSO DE CHATARRA",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "ficha_vats",
+   "ancla": "foso",
+   "t0": 648.364,
+   "t1": 654.644,
+   "titulo": "PELEA A MUERTE",
+   "datos": [
+    [
+     648.464,
+     "ESCLAVOS",
+     1,
+     1
+    ],
+    [
+     651.064,
+     "SOLDADOS RNC CAPTURADOS",
+     1,
+     1
+    ]
+   ],
+   "golpe": 652.644
+  },
+  {
+   "tipo": "aviso",
+   "t0": 653.744,
+   "t1": 656.433,
+   "texto": "PARA DIVERTIR A LOS LEGIONARIOS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cruz",
+   "t0": 657.4730000000001,
+   "t1": 661.153,
+   "titulo": "SOLDADO DE LA RNC",
+   "sub": "CRUCIFICADO",
+   "color": "#c0302a",
+   "lado": "arriba"
+  }
+ ],
+ "T11": [
+  {
+   "tipo": "zona",
+   "t": 689.433,
+   "texto": "CASINO SIERRA MADRE · LA CÁMARA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casino",
+   "t0": 689.583,
+   "t1": 691.6129999999999,
+   "titulo": "CASINO SIERRA MADRE",
+   "sub": "DE FREDERICK SINCLAIR",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "villa",
+   "t0": 691.913,
+   "t1": 692.3729999999999,
+   "titulo": "SU VILLA",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casino",
+   "t0": 692.673,
+   "t1": 694.153,
+   "titulo": "SU CASINO",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "boveda",
+   "t0": 694.3530000000001,
+   "t1": 696.6129999999999,
+   "titulo": "EN EL SÓTANO",
+   "sub": "CÁMARA ACORAZADA",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 696.813,
+   "t1": 699.1129999999999,
+   "l1": "CASI IMPOSIBLE",
+   "l2": "DE ABRIR",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "refugio",
+   "t0": 699.6129999999999,
+   "t1": 700.7529999999999,
+   "titulo": "SU REFUGIO",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hongo",
+   "t0": 700.953,
+   "t1": 702.093,
+   "titulo": "EL FIN DEL MUNDO",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "refugio",
+   "t0": 702.193,
+   "t1": 706.084,
+   "titulo": "VERA KEYES",
+   "sub": "LA CANTANTE",
+   "color": "#ff5fa2",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 707.244,
+   "t1": 708.564,
+   "texto": "PLANEABA ROBARLE SU FORTUNA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 708.664,
+   "t1": 710.924,
+   "texto": "CON DEAN DOMINO",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 711.124,
+   "t1": 712.747,
+   "l1": "DESCUBIERTOS",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "terminal",
+   "t0": 712.747,
+   "t1": 721.847,
+   "titulo": "SIERRA MADRE · SEGURIDAD",
+   "xy": [
+    1180,
+    260
+   ],
+   "ancho": 640,
+   "lineas": [
+    [
+     712.847,
+     "ASCENSOR: SOLO BAJA"
+    ],
+    [
+     716.867,
+     "HOLOGRAMAS: REPROGRAMADOS"
+    ],
+    [
+     718.867,
+     "RESCATE: DENEGADO"
+    ]
+   ],
+   "rojo": 2,
+   "color_orden": "#c0302a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rescate",
+   "t0": 719.267,
+   "t1": 721.947,
+   "titulo": "NINGÚN RESCATE",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 721.947,
+   "t1": 725.7470000000001,
+   "texto": "VERA CONFIESA · ÉL QUIERE DESHACERLO",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 725.7470000000001,
+   "t1": 726.7669999999999,
+   "l1": "YA ERA TARDE",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "terminal",
+   "t0": 726.347,
+   "t1": 728.1669999999999,
+   "titulo": "SU TERMINAL",
+   "sub": "FREDERICK SINCLAIR",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "terminal",
+   "t0": 726.867,
+   "t1": 728.1669999999999,
+   "titulo": "SINCLAIR · NOTA PERSONAL",
+   "xy": [
+    1240,
+    330
+   ],
+   "ancho": 620,
+   "lineas": [
+    [
+     726.967,
+     "LA PUERTA ESTÁ SELLADA"
+    ],
+    [
+     727.533,
+     "NI LA VOZ DE VERA LA ABRIRÁ"
+    ]
+   ],
+   "rojo": 1,
+   "color_orden": "#c0302a"
+  }
+ ],
+ "T2": [
+  {
+   "tipo": "zona",
+   "t": 56.392,
+   "texto": "BITTER SPRINGS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "campo",
+   "t0": 57.412,
+   "t1": 61.592,
+   "titulo": "CAMPO DE REFUGIADOS",
+   "sub": "RNC",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "sello",
+   "t0": 61.992000000000004,
+   "t1": 64.13000000000001,
+   "l1": "GRANDES KHANS",
+   "l2": "SU HOGAR",
+   "color": "#e07b39",
+   "xy": [
+    1480,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "losa",
+   "t0": 69.53,
+   "t1": 71.61,
+   "titulo": "TIRADORES DE LA RNC",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "contador",
+   "t0": 64.43,
+   "t1": 69.43,
+   "de": 0,
+   "a": 4,
+   "etiqueta": "SOLDADOS DE LA RNC MUERTOS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 73.75,
+   "t1": 77.408,
+   "texto": "GUERREROS · NIÑOS · ANCIANOS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tumbas",
+   "t0": 78.94800000000001,
+   "t1": 83.72800000000001,
+   "titulo": "12 TUMBAS",
+   "sub": "6 Y 6",
+   "color": "#e07b39"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casco",
+   "t0": 84.528,
+   "t1": 86.783,
+   "titulo": "CASCO KHAN",
+   "color": "#e07b39",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bandera",
+   "t0": 87.983,
+   "t1": 92.404,
+   "titulo": "AL REVÉS = AUXILIO",
+   "color": "#ffc04a",
+   "lado": "abajo"
+  }
+ ],
+ "T3": [
+  {
+   "tipo": "zona",
+   "t": 106.97399999999999,
+   "texto": "ESTACIÓN RANGER CHARLIE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "base",
+   "t0": 110.33399999999999,
+   "t1": 111.23400000000001,
+   "titulo": "ESTACIÓN RANGER CHARLIE",
+   "sub": "RNC",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "caravanas",
+   "t0": 111.534,
+   "t1": 115.374,
+   "titulo": "CARAVANAS APILADAS",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rangers",
+   "t0": 115.874,
+   "t1": 120.602,
+   "titulo": "TE SALUDAN",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 121.102,
+   "t1": 122.242,
+   "l1": "TODOS MUERTOS",
+   "l2": "",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "legion",
+   "t0": 122.642,
+   "t1": 122.83399999999999,
+   "titulo": "LA LEGIÓN",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mina",
+   "t0": 128.402,
+   "t1": 129.391,
+   "titulo": "MINA FRAG",
+   "sub": "BAJO DOS CADÁVERES",
+   "color": "#c0302a",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cable",
+   "t0": 132.411,
+   "t1": 132.931,
+   "titulo": "CABLE",
+   "color": "#c0302a",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "escopeta",
+   "t0": 133.031,
+   "t1": 135.61100000000002,
+   "titulo": "ESCOPETA",
+   "sub": "BAJO LAS LITERAS",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "extintores",
+   "t0": 136.11100000000002,
+   "t1": 138.11100000000002,
+   "titulo": "2 EXTINTORES VIEJOS",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "chapa",
+   "t0": 138.511,
+   "t1": 140.02,
+   "titulo": "MINA DE CHAPA",
+   "color": "#c0302a",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "radio",
+   "t0": 140.42,
+   "t1": 141.78,
+   "titulo": "LA RADIO",
+   "color": "#7dff8a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "terminal",
+   "t0": 141.08,
+   "t1": 147.09099999999998,
+   "titulo": "HOLOCINTA · RADIO DE CHARLIE",
+   "xy": [
+    1180,
+    260
+   ],
+   "ancho": 640,
+   "lineas": [
+    [
+     142.66,
+     "FIRMA: LA LEGIÓN"
+    ],
+    [
+     143.26000000000002,
+     "LA MASACRE ES NUESTRA"
+    ],
+    [
+     145.46,
+     "REHÉN: SE LO LLEVAMOS"
+    ]
+   ],
+   "rojo": 2,
+   "color_orden": "#c0302a"
+  }
+ ],
+ "T4": [
+  {
+   "tipo": "zona",
+   "t": 181.13899999999998,
+   "texto": "BLACK MOUNTAIN"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "estacion",
+   "t0": 181.289,
+   "t1": 186.439,
+   "titulo": "BLACK MOUNTAIN",
+   "sub": "ESTACIÓN MILITAR · ANTES DE LA GUERRA",
+   "color": "#58d6ff"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 185.039,
+   "t1": 187.87900000000002,
+   "texto": "VIGILABA SATÉLITES DE CHINA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "estacion",
+   "t0": 188.179,
+   "t1": 193.643,
+   "titulo": "SUPERMUTANTES DE MARCUS",
+   "color": "#9dff3a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tabitha",
+   "t0": 195.083,
+   "t1": 198.06300000000002,
+   "titulo": "TABITHA",
+   "sub": "NIGHTKIN INESTABLE",
+   "color": "#ff5fa2",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "t4_tabitha_cara",
+   "xy": [
+    330,
+    400
+   ],
+   "t0": 193.84300000000002,
+   "t1": 197.803,
+   "tam": 270,
+   "giro": -4,
+   "titulo": "TABITHA"
+  },
+  {
+   "tipo": "sello",
+   "t0": 197.003,
+   "t1": 198.06300000000002,
+   "l1": "PROFETA",
+   "l2": "",
+   "color": "#ff5fa2",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "marcus",
+   "t0": 198.56300000000002,
+   "t1": 203.442,
+   "titulo": "MARCUS → JACOBSTOWN",
+   "color": "#9dff3a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "antena",
+   "t0": 203.942,
+   "t1": 206.002,
+   "titulo": "LA FORTALEZA",
+   "color": "#ff5fa2",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 207.762,
+   "t1": 209.68200000000002,
+   "l1": "ESTADO DE",
+   "l2": "UTOBITHA",
+   "color": "#ff5fa2",
+   "xy": [
+    1440,
+    320
+   ],
+   "giro": -5
+  },
+  {
+   "tipo": "aviso",
+   "t0": 211.302,
+   "t1": 214.92499999999998,
+   "texto": "¿HUMANO? SE LE MATA NADA MÁS VERLO",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "antena",
+   "t0": 215.225,
+   "t1": 218.285,
+   "titulo": "LA ANTENA",
+   "sub": "LO MÁS PERTURBADOR",
+   "color": "#ff5fa2",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "antena",
+   "t0": 218.385,
+   "t1": 222.249,
+   "titulo": "RADIO UTOBITHA",
+   "sub": "POR MEDIO MOJAVE",
+   "color": "#ff5fa2",
+   "lado": "arriba"
+  }
+ ],
+ "T5": [
+  {
+   "tipo": "zona",
+   "t": 263.913,
+   "texto": "ULTRA-LUXE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ultra",
+   "t0": 264.063,
+   "t1": 267.613,
+   "titulo": "ULTRA-LUXE",
+   "sub": "EL CASINO MÁS ELEGANTE DEL STRIP",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mascara",
+   "t0": 269.553,
+   "t1": 270.533,
+   "titulo": "TRAJES BLANCOS · MÁSCARAS",
+   "color": "#f4f0ff",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 271.233,
+   "t1": 274.782,
+   "l1": "SIN RESERVACIÓN",
+   "l2": "NO ENTRAS",
+   "color": "#ffc04a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "guante",
+   "t0": 275.282,
+   "t1": 277.342,
+   "titulo": "SOCIEDAD DEL GUANTE BLANCO",
+   "color": "#f4f0ff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "house",
+   "t0": 280.382,
+   "t1": 281.60200000000003,
+   "titulo": "SEÑOR HOUSE",
+   "sub": "LUCKY 38",
+   "color": "#58d6ff",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 281.802,
+   "t1": 283.822,
+   "texto": "DEJAN DE COMER GENTE",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "contrato",
+   "t0": 284.322,
+   "t1": 287.885,
+   "titulo": "SU TRIBU DE ANTES",
+   "sub": "SECRETO",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 288.185,
+   "t1": 291.34499999999997,
+   "texto": "SU CREADOR: «INSPIRADOS EN LAS VEGAS»",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 291.54499999999996,
+   "t1": 292.925,
+   "texto": "LAS VEGAS, EN EL FONDO",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "strip",
+   "t0": 293.525,
+   "t1": 296.245,
+   "titulo": "UN DEPREDADOR",
+   "sub": "DETRÁS DEL LUJO",
+   "color": "#c0302a"
+  }
+ ],
+ "T6": [
+  {
+   "tipo": "zona",
+   "t": 334.115,
+   "texto": "CAMPAMENTO SEARCHLIGHT"
+  },
+  {
+   "tipo": "anio",
+   "t": 335.375,
+   "valor": 2077
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "convoy",
+   "t0": 339.015,
+   "t1": 342.275,
+   "titulo": "CONVOY NUCLEAR",
+   "sub": "DESDE SAN ONOFRE",
+   "color": "#9dff3a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pueblo",
+   "t0": 343.635,
+   "t1": 346.195,
+   "titulo": "CUARTEL DE BOMBEROS",
+   "sub": "SEARCHLIGHT",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "contenedores",
+   "t0": 346.795,
+   "t1": 348.075,
+   "titulo": "LOS CONTENEDORES",
+   "color": "#9dff3a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "contador",
+   "t0": 348.075,
+   "t1": 350.188,
+   "de": 2077,
+   "a": 2281,
+   "etiqueta": "AHÍ SE QUEDARON",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "anio",
+   "t": 350.288,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pueblo",
+   "t0": 352.008,
+   "t1": 355.40799999999996,
+   "titulo": "BASE DE LA RNC",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 355.808,
+   "t1": 357.348,
+   "texto": "UN HUECO EN LAS PATRULLAS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "legion",
+   "t0": 357.748,
+   "t1": 360.928,
+   "titulo": "LEGIONARIOS DE VULPES INCULTA",
+   "color": "#c0302a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "barriles",
+   "t0": 361.228,
+   "t1": 363.97,
+   "titulo": "ABREN LOS CONTENEDORES",
+   "color": "#9dff3a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 364.17,
+   "t1": 367.13,
+   "l1": "MUERTOS",
+   "l2": "AL INSTANTE",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "necro",
+   "t0": 368.59,
+   "t1": 369.57,
+   "titulo": "SOLDADOS NECRÓFAGOS",
+   "sub": "RNC",
+   "color": "#9dff3a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 369.67,
+   "t1": 371.69,
+   "texto": "O MUERTOS POR LA RADIACIÓN",
+   "xy": [
+    960,
+    190
+   ]
+  }
+ ],
+ "T7": [
+  {
+   "tipo": "zona",
+   "t": 414.416,
+   "texto": "VILLA DE LA SIERRA MADRE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "villa",
+   "t0": 415.996,
+   "t1": 419.356,
+   "titulo": "ARENA + SALIVA + PEGAMENTO",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 419.556,
+   "t1": 421.216,
+   "texto": "ACCIDENTES",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "villa",
+   "t0": 422.27599999999995,
+   "t1": 424.78700000000003,
+   "titulo": "INFORMES MÉDICOS",
+   "sub": "DESTRUIDOS",
+   "color": "#c0302a",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 424.987,
+   "t1": 428.40700000000004,
+   "texto": "ALGO QUE EL DUEÑO NO SABÍA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bigmt",
+   "t0": 430.98699999999997,
+   "t1": 433.34700000000004,
+   "titulo": "BIG MT",
+   "sub": "SU TECNOLOGÍA",
+   "color": "#58d6ff",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "jaula",
+   "t0": 433.84700000000004,
+   "t1": 436.66700000000003,
+   "titulo": "CAMPO DE PRUEBAS",
+   "color": "#58d6ff",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 436.867,
+   "t1": 438.573,
+   "l1": "COBAYAS",
+   "l2": "SUS TRABAJADORES",
+   "color": "#58d6ff",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "aviso",
+   "t0": 438.673,
+   "t1": 441.433,
+   "texto": "VENTILACIÓN BARATA: SE ATASCA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "vent",
+   "t0": 439.673,
+   "t1": 442.973,
+   "titulo": "NUBE ROJA",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "vent",
+   "t0": 443.07300000000004,
+   "t1": 446.59299999999996,
+   "titulo": "NUBE ROJA",
+   "sub": "TÓXICO EXPERIMENTAL DE BIG MT",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "trajes",
+   "t0": 447.193,
+   "t1": 449.733,
+   "titulo": "TRAJES SIN PROBAR",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 449.933,
+   "t1": 452.53299999999996,
+   "texto": "EL POLVO CORROE LOS CIERRES",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 452.633,
+   "t1": 455.653,
+   "l1": "SELLADOS",
+   "l2": "ADENTRO",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "aviso",
+   "t0": 455.753,
+   "t1": 457.87000000000006,
+   "texto": "LOS CORTARON CON CUCHILLOS DE CARNE",
+   "xy": [
+    960,
+    190
+   ]
+  }
+ ],
+ "T8": [
+  {
+   "tipo": "zona",
+   "t": 477.007,
+   "texto": "HOPEVILLE · LA DIVISORIA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "silo",
+   "t0": 479.027,
+   "t1": 481.34700000000004,
+   "titulo": "SILOS NUCLEARES",
+   "color": "#9dff3a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 481.547,
+   "t1": 483.556,
+   "texto": "EL SUELO TEMBLABA SEGUIDO",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bigmt",
+   "t0": 483.756,
+   "t1": 486.916,
+   "titulo": "EJÉRCITO × BIG MT",
+   "sub": "UN TRATO",
+   "color": "#58d6ff",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "clima",
+   "t0": 488.19599999999997,
+   "t1": 490.796,
+   "titulo": "CONTROL DEL CLIMA",
+   "sub": "CAMPO DE PRUEBAS",
+   "color": "#58d6ff",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 490.896,
+   "t1": 494.029,
+   "texto": "LA GENTE DE LA ZONA: COBAYAS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bigmt",
+   "t0": 496.109,
+   "t1": 499.665,
+   "titulo": "OBREROS QUE PROTESTABAN",
+   "sub": "SUJETOS DE PRUEBA",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mensajero",
+   "t0": 502.54499999999996,
+   "t1": 504.90500000000003,
+   "titulo": "UN MENSAJERO",
+   "sub": "ENTREGA UN PAQUETE",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 505.105,
+   "t1": 507.125,
+   "texto": "DENTRO: LOS CÓDIGOS DE LANZAMIENTO",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "agujero",
+   "t0": 508.10499999999996,
+   "t1": 510.505,
+   "titulo": "ESTALLAN EN SUS SILOS",
+   "sub": "SELLADOS",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 511.265,
+   "t1": 513.425,
+   "l1": "COMUNIDAD",
+   "l2": "BORRADA",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mensajero",
+   "t0": 513.625,
+   "t1": 516.502,
+   "titulo": "ESE MENSAJERO",
+   "sub": "ERAS TÚ",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  }
+ ],
+ "T9": [
+  {
+   "tipo": "zona",
+   "t": 552.82,
+   "texto": "NIPTON"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cruces",
+   "t0": 552.97,
+   "t1": 555.26,
+   "titulo": "LAS CRUCES",
+   "sub": "NIPTON",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "humo",
+   "t0": 555.41,
+   "t1": 557.62,
+   "titulo": "PUEBLO QUEMADO",
+   "sub": "POR LA LEGIÓN",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 559.7,
+   "t1": 560.971,
+   "l1": "VENDIDO",
+   "l2": "POR SU ALCALDE",
+   "color": "#ffc04a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pueblo",
+   "t0": 561.2710000000001,
+   "t1": 564.8309999999999,
+   "titulo": "JOSEPH B. STEYN",
+   "sub": "ALCALDE",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 564.9309999999999,
+   "t1": 567.0709999999999,
+   "texto": "DE NOCHE: SOLDADOS DE LA RNC",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 567.1709999999999,
+   "t1": 569.731,
+   "texto": "DE DÍA: POWDER GANGERS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "chapas",
+   "t0": 572.391,
+   "t1": 572.6709999999999,
+   "titulo": "8 000 CHAPAS",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "vecinos",
+   "t0": 572.971,
+   "t1": 575.251,
+   "titulo": "TODOS A LA VEZ",
+   "color": "#ffc04a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "tachon",
+   "t0": 575.1510000000001,
+   "t1": 579.252,
+   "falso": "SEÑOR FOX",
+   "sub": "EL COMPRADOR",
+   "real": "VULPES INCULTA",
+   "tacha": 576.2909999999999,
+   "color": "#c0302a",
+   "xy": [
+    960,
+    260
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 579.452,
+   "t1": 582.572,
+   "texto": "UN ESCONDITE PARA HUIR AL OESTE",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "steyn",
+   "t0": 583.492,
+   "t1": 585.732,
+   "titulo": "STEYN",
+   "sub": "A RASTRAS",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pila",
+   "t0": 585.832,
+   "t1": 587.702,
+   "titulo": "LA PILA DE NEUMÁTICOS",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 587.752,
+   "t1": 589.692,
+   "l1": "QUEMADO VIVO",
+   "l2": "EN LA PILA DE NEUMÁTICOS",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  }
+ ]
+}

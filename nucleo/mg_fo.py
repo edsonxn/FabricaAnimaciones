@@ -1657,3 +1657,234 @@ def ramas(origen, opciones, cab="DECISIÓN FINAL", w=1500):
         _pie(d, x0, M + h - 10, x1, 220)
         return _crt(im, dt, dur)
     return fn
+
+
+# ================================================================== NUEVAS (fo_lugares_perturbadores, 15-dic-2026; R48)
+def _sello(d_im, texto, cx, cy, k, color=ROJO, tam=58, giro=-9):
+    """Sello de goma que CAE: entra grande (×1,7) y se asienta con un temblor; `k` 0-1 = avance desde el golpe."""
+    if k <= 0:
+        return
+    f = fuente("b", tam, "Bold Condensed")
+    tw = int(_ancho(texto, f)) + 44
+    th = tam + 34
+    s = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    ds = ImageDraw.Draw(s)
+    ds.rectangle((3, 3, tw - 4, th - 4), outline=color + (255,), width=6)
+    ds.text((tw / 2, th / 2 + 2), texto, font=f, fill=color + (255,), anchor="mm")
+    esc = 1.0 + .7 * (1 - _eo(k / .35))
+    s = s.resize((max(2, int(tw * esc)), max(2, int(th * esc))), Image.BICUBIC).rotate(giro, expand=True, resample=Image.BICUBIC)
+    a = np.array(s)
+    a[..., 3] = (a[..., 3] * min(1.0, k / .12) * .92).astype(np.uint8)
+    s = Image.fromarray(a)
+    tb = int(round(4 * math.sin(k * 60) * max(0.0, 1 - k / .5))) if k > .35 else 0
+    d_im.alpha_composite(s, (int(cx - s.width / 2 + tb), int(cy - s.height / 2)))
+
+
+def expediente(titulo, sujetos, censura=(), cab="ARCHIVO DE SUJETOS", w=1320):
+    """(15-dic) EXPEDIENTE CON SELLOS: fichas de sujetos (código, descripción, veredicto) que se teclean una por marca y, al
+    terminar cada una, su veredicto CAE como sello de goma rojo (DESECHADO / ELIMINADA). `censura` = índices cuya
+    descripción se tapa con una barra negra que barre de izquierda a derecha («[CENSURADO POR EL DIRECTOR]»)."""
+    fc = fuente("b", 30, "Bold Condensed")
+    ft = ajustar(titulo.upper(), "b", 44, w - 120, peso="Bold Condensed")
+    fk = fuente("mb", 36)
+    fd = fuente("m", 30)
+    fila = 96
+    h = 150 + fila * len(sujetos) + 30
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        _txt(d, (x0 + 10, M + 84), titulo.upper(), ft, BLANCO, "lm", 255 * _eo((dt - .2) / .3))
+        for i, (cod, desc, ver) in enumerate(sujetos):
+            t_i = _marca_t(marcas, i, .6 + 1.1 * i)
+            if dt < t_i:
+                continue
+            y = M + 140 + i * fila
+            d.line([(x0, y + fila - 14), (x1, y + fila - 14)], fill=APAGADO + (160,), width=2)
+            _txt(d, (x0 + 10, y + 30), cod, fk, VERDE, "lm", 255)
+            vis = int((dt - t_i) * 60)
+            xd = x0 + 10 + _ancho(cod, fk) + 30
+            _txt(d, (xd, y + 30), desc[:vis], fd, VERDE_T, "lm", 255)
+            if i in censura:
+                u = _eo((dt - t_i - .5) / .45)
+                if u > 0:
+                    xr = xd + (x1 - 300 - xd) * u
+                    d.rectangle((xd - 6, y + 10, xr, y + 52), fill=(0, 0, 0, 245))
+                    if u >= 1:
+                        _txt(d, ((xd + xr) / 2, y + 31), "[CENSURADO POR EL DIRECTOR]", fuente("mb", 24), ROJO, "mm", 255,
+                             brillo=False)
+            t_s = t_i + max(.45, len(desc) / 60) + .15
+            if ver and dt >= t_s:
+                _sello(im, ver, x1 - 150, y + 32, min(1.0, (dt - t_s) / .9), tam=44, giro=-7 + 5 * (i % 2))
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def test_safe(preguntas, resultado="SINTÉTICO PROBABLE", barra=.87, cab="TEST S.A.F.E. · COVENANT", w=1300):
+    """(15-dic) EL TEST DE LA PUERTA: preguntas con opciones A/B/C; en cada marca se escribe una pregunta y el cursor elige
+    una opción (la fila se llena de fósforo). Tras la última, la barra PROBABILIDAD se llena hasta `barra` en rojo y
+    `resultado` cae como sello. `preguntas` = [(texto, [opciones], elegida)]."""
+    fc = fuente("b", 30, "Bold Condensed")
+    fq = fuente("b", 36, "Bold Condensed")
+    fo = fuente("b", 30)
+    fb = fuente("b", 28, "Bold Condensed")
+    alto_q = [56 + 46 * len(o) + 20 for _, o, _ in preguntas]
+    h = 90 + sum(alto_q) + 130
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        y = M + 76
+        fin = .6
+        for i, (q, ops, eleg) in enumerate(preguntas):
+            t_i = _marca_t(marcas, i, .6 + 1.6 * i)
+            if dt >= t_i:
+                vis = int((dt - t_i) * 55)
+                _txt(d, (x0 + 10, y + 22), f"{i + 1}. " + q[:vis], fq, BLANCO, "lm", 255)
+                t_e = t_i + len(q) / 55 + .45
+                for j, o in enumerate(ops):
+                    k = _eo((dt - t_i - .25 - .1 * j) / .25)
+                    if k <= 0:
+                        continue
+                    yo = y + 66 + j * 46
+                    sel = j == eleg and dt >= t_e
+                    if sel:
+                        u = _eo((dt - t_e) / .25)
+                        d.rectangle((x0 + 30, yo - 20, x0 + 30 + (x1 - x0 - 60) * u, yo + 20), fill=VERDE + (230,))
+                    _txt(d, (x0 + 46, yo), f"{'ABC'[j]})  {o}", fo, OSCURO if sel else VERDE_T, "lm", 255 * k, brillo=not sel)
+                fin = t_e + .5
+            y += alto_q[i]
+        t_b = _marca_t(marcas, len(preguntas), fin)
+        if dt >= t_b and dt >= .6 + 1.6 * (len(preguntas) - 1):
+            u = _eo((dt - t_b) / 1.1)
+            _txt(d, (x0 + 10, y + 24), "PROBABILIDAD DE SINTÉTICO", fb, VERDE, "lm", 255)
+            bx0, bx1 = x0 + 340, x1 - 20
+            d.rectangle((bx0, y + 8, bx1, y + 40), outline=VERDE + (255,), width=3)
+            d.rectangle((bx0 + 4, y + 12, bx0 + 4 + (bx1 - bx0 - 8) * barra * u, y + 36), fill=ROJO + (235,))
+            _txt(d, (bx1 - 10, y + 24), f"{int(barra * 100 * u)} %", fb, BLANCO, "rm", 255)
+            if u >= 1:
+                _sello(im, resultado, (x0 + x1) / 2, y + 86, min(1.0, (dt - t_b - 1.1) / .9), tam=50)
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def informe(titulo, barras, nota=None, cab="INFORME TRIMESTRAL", w=1300):
+    """(15-dic) INFORME DE VENTAS de una empresa de antes de la guerra: barras horizontales que crecen una por marca desde la
+    línea base del año anterior (gris) hasta la nueva (fósforo), con la cifra «+24 %» que rueda al lado. `barras` =
+    [(etiqueta, antes 0-1, despues 0-1, texto_cifra)]. `nota` = línea al pie subrayada en rojo."""
+    fc = fuente("b", 30, "Bold Condensed")
+    ft = ajustar(titulo.upper(), "b", 42, w - 120, peso="Bold Condensed")
+    fe = fuente("b", 32)
+    fn_ = fuente("mb", 44)
+    fno = ajustar(nota or "", "b", 34, w - 100, peso="Bold Condensed")
+    fila = 110
+    h = 150 + fila * len(barras) + (80 if nota else 20)
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        _txt(d, (x0 + 10, M + 82), titulo.upper(), ft, BLANCO, "lm", 255 * _eo((dt - .2) / .3))
+        bx0, bx1 = x0 + 20, x1 - 220
+        fin = .6
+        for i, (et, a, b, cifra) in enumerate(barras):
+            t_i = _marca_t(marcas, i, .7 + 1.2 * i)
+            y = M + 140 + i * fila
+            k = _eo((dt - .4 - .1 * i) / .3)
+            _txt(d, (bx0, y + 14), et, fe, VERDE_T, "lm", 255 * k)
+            d.rectangle((bx0, y + 38, bx0 + (bx1 - bx0) * a * k, y + 74), fill=APAGADO + (int(170 * k),))
+            if dt >= t_i:
+                u = _eo((dt - t_i) / .9)
+                xa = bx0 + (bx1 - bx0) * a
+                xb = xa + (bx1 - bx0) * (b - a) * u
+                d.rectangle((xa, y + 38, xb, y + 74), fill=VERDE + (240,))
+                d.polygon([(xb + 4, y + 30), (xb + 26, y + 56), (xb + 4, y + 82)], fill=VERDE + (240,))
+                _txt(d, (bx1 + 40, y + 56), cifra, fn_, BLANCO if u < 1 else VERDE, "lm", 255 * min(1.0, u * 2))
+                fin = t_i + 1.0
+        if nota:
+            t_n = _marca_t(marcas, len(barras), fin + .3)
+            if dt >= t_n:
+                vis = nota[:int((dt - t_n) * 50)]
+                yn = M + h - 52
+                _txt(d, (x0 + 10, yn), vis, fno, BLANCO, "lm", 255)
+                if len(vis) == len(nota):
+                    u = _eo((dt - t_n - len(nota) / 50) / .4)
+                    d.line([(x0 + 10, yn + 24), (x0 + 10 + _ancho(nota, fno) * u, yn + 24)], fill=ROJO + (240,), width=5)
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def hilo(nodos, titulo="EL CÍRCULO", cierra=True, sello=None, w=1500, h=760):
+    """(15-dic) TABLERO DE PISTAS en el Pip-Boy: fotos reales (enmarcadas en fósforo, con su etiqueta) que aparecen una por
+    marca y un hilo ROJO que va de la anterior a la nueva, tenso y con un pequeño vaivén; con `cierra` el último tramo vuelve
+    a la primera y late el círculo. `nodos` = [(ruta_png, etiqueta, sub, (fx, fy))] con fx, fy en 0-1 del panel.
+    `sello` = texto que cae al cerrarse."""
+    fc = fuente("b", 30, "Bold Condensed")
+    fe = fuente("b", 32, "Bold Condensed")
+    fs = fuente("b", 24)
+    fotos = []
+    for ruta, et, sub, _p in nodos:
+        try:
+            f = Image.open(ruta).convert("RGBA")
+            f.thumbnail((300, 210), Image.LANCZOS)
+        except Exception:
+            f = Image.new("RGBA", (280, 190), FONDO + (255,))
+        fotos.append(f)
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 20, M + w - 20
+        _cabecera(d, x0, M + 18, x1, titulo.upper(), fc, 255, _eo(dt / .45))
+        pts = [(M + 60 + (w - 120) * fx, M + 90 + (h - 170) * fy) for *_r, (fx, fy) in nodos]
+        tiempos = [_marca_t(marcas, i, .5 + 1.2 * i) for i in range(len(nodos))]
+        # hilos (debajo de las fotos)
+        tramos = [(i - 1, i, tiempos[i]) for i in range(1, len(nodos))]
+        if cierra:
+            tramos.append((len(nodos) - 1, 0, _marca_t(marcas, len(nodos), tiempos[-1] + 1.0)))
+        for a, b, t in tramos:
+            if dt < t:
+                continue
+            u = _eo((dt - t) / .7)
+            (xa, ya), (xb, yb) = pts[a], pts[b]
+            xm, ym = xa + (xb - xa) * u, ya + (yb - ya) * u
+            sag = 18 * math.sin(dt * 2.3 + a) * (1 - u * .6)
+            n = 16
+            lin = [(xa + (xm - xa) * s / n, ya + (ym - ya) * s / n + sag * math.sin(math.pi * s / n)) for s in range(n + 1)]
+            d.line(lin, fill=(170, 20, 20, 255), width=7)
+            d.line(lin, fill=(240, 60, 50, 255), width=3)
+        for i, ((ruta, et, sub, _p), f) in enumerate(zip(nodos, fotos)):
+            if dt < tiempos[i]:
+                continue
+            k = _eo((dt - tiempos[i]) / .35)
+            fx_, fy_ = pts[i]
+            fw, fh = f.size
+            esc = .6 + .4 * k
+            ff = f.resize((max(2, int(fw * esc)), max(2, int(fh * esc))), Image.BICUBIC)
+            px, py = int(fx_ - ff.width / 2), int(fy_ - ff.height / 2)
+            d.rectangle((px - 6, py - 6, px + ff.width + 6, py + ff.height + 6), fill=FONDO + (240,), outline=VERDE + (255,),
+                        width=3)
+            a = np.array(ff)
+            a[..., 3] = (a[..., 3] * k).astype(np.uint8)
+            im.alpha_composite(Image.fromarray(a), (px, py))
+            d.ellipse((fx_ - 11, py - 17, fx_ + 11, py + 5), fill=(220, 40, 35, 255), outline=(90, 0, 0, 255), width=2)
+            _txt(d, (fx_, py + ff.height + 30), et, fe, BLANCO, "mm", 255 * k)
+            if sub:
+                _txt(d, (fx_, py + ff.height + 62), sub, fs, VERDE_T, "mm", 255 * k)
+        if cierra and sello:
+            t_c = _marca_t(marcas, len(nodos), tiempos[-1] + 1.0) + .8
+            if dt >= t_c:
+                cx = sum(p[0] for p in pts) / len(pts)
+                cy = sum(p[1] for p in pts) / len(pts)
+                _sello(im, sello, cx, cy, min(1.0, (dt - t_c) / .9), tam=56, giro=-6)
+        _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn

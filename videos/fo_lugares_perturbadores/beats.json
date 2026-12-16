@@ -1,0 +1,1722 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 6.847,
+  "tipo": "video",
+  "texto": "Buenos días, Yermo. Aquí Radio Yermo, y hoy la transmisión viene con advertencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 6.847,
+  "t1": 18.752,
+  "tipo": "video",
+  "texto": "En New Vegas hay un casino que un millonario construyó para salvar a la mujer que amaba. Cuando descubrió que ella lo traicionaba, hizo que el ascensor solo pudiera bajar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.752,
+  "t1": 27.153,
+  "tipo": "video",
+  "texto": "En Fallout tres hay un pueblito muy amable, donde los viajeros entran a cenar, y no vuelven a salir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 27.153,
+  "t1": 34.503,
+  "tipo": "video",
+  "texto": "Y en Fallout cuatro hay un pueblo con un test de personalidad en la puerta. Y si tus respuestas no le gustan a ese pueblo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.503,
+  "t1": 42.345,
+  "tipo": "video",
+  "texto": "la siguiente parada es una alcantarilla. Hoy, los veinticinco lugares más perturbadores de Fallout.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.345,
+  "t1": 52.93,
+  "tipo": "video",
+  "texto": "Nada de refugios: esos ya tuvieron su propio programa. Y casi todo está escondido en terminales y cintas que casi nadie lee.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 52.93,
+  "t1": 59.762,
+  "tipo": "video",
+  "texto": "Número veinticinco. Bitter Springs. Hoy es un campo de refugiados de la RNC.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.762,
+  "t1": 70.12,
+  "tipo": "video",
+  "texto": "Pero aquí vivía una tribu de los Grandes Khans. Murieron cuatro soldados de la RNC, y la RNC mandó a sus tiradores.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 70.12,
+  "t1": 77.408,
+  "tipo": "video",
+  "texto": "Por mala información, dispararon contra todos: guerreros, niños y ancianos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.408,
+  "t1": 86.923,
+  "tipo": "video",
+  "texto": "Al suroeste del campo hay doce tumbas, seis a cada lado de un camino, una con un casco de púas de los Khans encima.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.923,
+  "t1": 92.646,
+  "tipo": "video",
+  "texto": "Y la bandera de la RNC ondea al revés: la señal de auxilio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 92.646,
+  "t1": 102.93,
+  "tipo": "video",
+  "texto": "La RNC levantó un campo de refugiados encima de los refugiados que ella misma hizo. Eso sí es aprovechar el terreno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.93,
+  "t1": 113.634,
+  "tipo": "video",
+  "texto": "Número veinticuatro. La estación de rangers Charlie. Es una base de la RNC al suroeste de Novac, fortificada con caravanas apiladas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.634,
+  "t1": 121.522,
+  "tipo": "video",
+  "texto": "La primera vez que pasas, los rangers te saludan. Si vuelves después de ciertas misiones, están todos muertos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.522,
+  "t1": 129.351,
+  "tipo": "video",
+  "texto": "La Legión entró, los mató, y debajo de dos cadáveres de la primera sala escondió una mina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.351,
+  "t1": 139.82,
+  "tipo": "video",
+  "texto": "En el dormitorio dejó otra trampa: un cable, una escopeta bajo las literas apuntando a dos extintores viejos, y una mina de chapa delante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 139.82,
+  "t1": 147.04,
+  "tipo": "video",
+  "texto": "Y en la radio dejó una cinta: la Legión firma la masacre y avisa que se llevó a un rehén.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.04,
+  "t1": 155.556,
+  "tipo": "video",
+  "texto": "Y una vez que se activa la misión, no hay forma de salvarlos. Jorge nos contó que fue a Quarry Junction en nivel cinco o seis,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 155.556,
+  "t1": 160.816,
+  "tipo": "video",
+  "texto": "con un rifle de caza, y que le costó, pero acabó con ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 160.816,
+  "t1": 171.66,
+  "tipo": "video",
+  "texto": "Jorge, los rangers de Charlie tenían caravanas blindadas y no duraron ni una misión. A ti te deberían dar la base. La Legión no deja prisioneros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.66,
+  "t1": 181.419,
+  "tipo": "video",
+  "texto": "Deja minas, y una cinta para que sepas a quién darle las gracias. Número veintitrés. Black Mountain.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.419,
+  "t1": 189.479,
+  "tipo": "video",
+  "texto": "Antes de la guerra era una estación militar que vigilaba los satélites de China. Después llegaron los supermutantes de Marcus,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.479,
+  "t1": 197.663,
+  "tipo": "video",
+  "texto": "buscando un refugio para los suyos. Con los años, una nightkin inestable, Tabitha, se proclamó profeta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.663,
+  "t1": 206.782,
+  "tipo": "video",
+  "texto": "y Marcus se fue para no partir a su gente en dos. Tabitha convirtió la antena en una fortaleza, fundó su propio país,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 206.782,
+  "t1": 214.605,
+  "tipo": "video",
+  "texto": "el Estado de Utobitha, y dio una orden: a cualquier humano se le mata nada más verlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.605,
+  "t1": 222.401,
+  "tipo": "video",
+  "texto": "Y usa la antena para lo más perturbador de todo: transmite su propio programa de radio por medio Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.401,
+  "t1": 232.021,
+  "tipo": "video",
+  "texto": "Raul, un mecánico necrófago, subió a ver por qué se cortaba su radio favorita. Lo capturaron, y ahora repara robots para Tabitha,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.021,
+  "t1": 241.813,
+  "tipo": "video",
+  "texto": "amenazado de ejecución todos los días. ELYISUS nos saluda desde Jacobstown, y dice que somos su nuevo canal favorito de Fallout.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.813,
+  "t1": 251.625,
+  "tipo": "video",
+  "texto": "Gracias, ELYISUS. Jacobstown es justo el pueblo que fundó Marcus al irse de esta montaña: tú vives en el final feliz de esta historia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 251.625,
+  "t1": 256.745,
+  "tipo": "video",
+  "texto": "Una emisora en lo alto de una montaña, que mata a sus oyentes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 256.745,
+  "t1": 267.693,
+  "tipo": "video",
+  "texto": "Nosotros solo te quitamos el sueño. Número veintidós. El Ultra-Luxe. Es el casino más elegante del Strip de New Vegas:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.693,
+  "t1": 274.342,
+  "tipo": "video",
+  "texto": "trajes blancos, máscaras, y un restaurante donde no entras sin reservación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 274.342,
+  "t1": 283.062,
+  "tipo": "video",
+  "texto": "Lo dirige la Sociedad del Guante Blanco, una antigua tribu que firmó un contrato con el señor House. Ellos dejaban de comer gente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.062,
+  "t1": 292.345,
+  "tipo": "video",
+  "texto": "y él nunca revelaba cómo se llamaba su tribu antes. Su creador dijo que estaban inspirados en lo que es Las Vegas en el fondo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.345,
+  "t1": 300.187,
+  "tipo": "video",
+  "texto": "un depredador escondido detrás del lujo. En una misión opcional, uno de los miembros, Mortimer,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.187,
+  "t1": 311.19,
+  "tipo": "video",
+  "texto": "planea servir carne humana en el banquete de la Sociedad. Y ya mandó secuestrar al donante. Federico nos llamó Señor New Vegas, y se suscribió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 311.19,
+  "t1": 318.11,
+  "tipo": "video",
+  "texto": "Gracias, Federico, el ascenso se acepta. Pero Mister New Vegas te cuenta lo bonito del Strip.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.11,
+  "t1": 326.883,
+  "tipo": "video",
+  "texto": "Nosotros, lo que sirven en el Ultra-Luxe. Es el restaurante más caro de todo el Mojave, y su menú prometió no incluirte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 326.883,
+  "t1": 334.395,
+  "tipo": "video",
+  "texto": "Por contrato. Número veintiuno. El Campamento Searchlight.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.395,
+  "t1": 345.255,
+  "tipo": "video",
+  "texto": "El día que cayeron las bombas, la policía de Searchlight desvió un convoy de residuos nucleares que venía de San Onofre, y lo guardó en el cuartel de bomberos del pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.255,
+  "t1": 350.168,
+  "tipo": "video",
+  "texto": "Ahí se quedaron los contenedores, más de doscientos años.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 350.168,
+  "t1": 363.31,
+  "tipo": "video",
+  "texto": "Siglos después, la RNC convirtió el pueblo en base. Y aprovechando un hueco en las patrullas, unos legionarios de Vulpes Inculta entraron al cuartel y abrieron los contenedores.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 363.31,
+  "t1": 371.891,
+  "tipo": "video",
+  "texto": "Los legionarios murieron al instante, y casi todos los soldados se volvieron necrófagos o murieron por la radiación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 371.891,
+  "t1": 379.112,
+  "tipo": "video",
+  "texto": "Hoy las calles están llenas de soldados de la RNC necrófagos, que todavía llevan el uniforme.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.112,
+  "t1": 385.872,
+  "tipo": "video",
+  "texto": "Emanuel nos escribió que no hay nada mejor que sintonizar Radio Yermo en el trabajo. Gracias, Emanuel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.872,
+  "t1": 397.93,
+  "tipo": "video",
+  "texto": "Solo te pido que tu trabajo no sea en un cuartel de bomberos de Searchlight. La Legión no tiene armas nucleares. Pero sabe dónde las dejó la policía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 397.93,
+  "t1": 405.092,
+  "tipo": "video",
+  "texto": "Número veinte. La Villa de la Sierra Madre. Era la ciudad de los empleados de un casino de lujo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 405.092,
+  "t1": 414.696,
+  "tipo": "video",
+  "texto": "Pero el contratista, un tal señor Yesterday, estafaba al dueño: materiales baratos y cero medidas de seguridad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 414.696,
+  "t1": 424.207,
+  "tipo": "video",
+  "texto": "Los edificios eran de arena pegada con saliva y pegamento, y cuando hubo accidentes, los jefes destruyeron los informes médicos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 424.207,
+  "t1": 429.347,
+  "tipo": "video",
+  "texto": "Y había algo peor que el dueño no sabía. A cambio de su tecnología,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.347,
+  "t1": 438.233,
+  "tipo": "video",
+  "texto": "los ejecutivos de Big MT usaron la Sierra Madre como campo de pruebas, y a sus trabajadores como cobayas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.233,
+  "t1": 446.173,
+  "tipo": "video",
+  "texto": "Cuando la ventilación barata se atascó, salió una nube roja: un tóxico experimental de Big MT.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.173,
+  "t1": 457.712,
+  "tipo": "video",
+  "texto": "Les dieron trajes que nadie había probado, el polvo corroyó los cierres, y los hombres quedaron sellados adentro. Salieron cortándolos con cuchillos de carne.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.712,
+  "t1": 463.958,
+  "tipo": "video",
+  "texto": "De esos trajes y de esa nube sale la gente fantasma que te persigue por la Villa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 463.958,
+  "t1": 472.93,
+  "tipo": "video",
+  "texto": "Una ciudad de lujo hecha de arena, saliva y cobayas. Lo único que sobraba en la Villa eran los cuchillos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.93,
+  "t1": 483.536,
+  "tipo": "video",
+  "texto": "Número diecinueve. Hopeville, en la Divisoria. Era un pueblo rodeado de silos nucleares, sobre un terreno que temblaba seguido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 483.536,
+  "t1": 490.126,
+  "tipo": "video",
+  "texto": "El Ejército hizo un trato con Big MT: usar Hopeville como campo de pruebas del control del clima.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.126,
+  "t1": 499.745,
+  "tipo": "video",
+  "texto": "Y a la gente de la zona, como cobayas. Y a los obreros que protestaban, los mandaban a Big MT como sujetos de prueba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.745,
+  "t1": 506.665,
+  "tipo": "video",
+  "texto": "Siglos después, un mensajero entregó un paquete en Hopeville. Llevaba los códigos de lanzamiento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 506.665,
+  "t1": 516.419,
+  "tipo": "video",
+  "texto": "Los misiles estallaron dentro de sus silos sellados, y los temblores borraron la comunidad entera. Ese mensajero eras tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 516.419,
+  "t1": 525.722,
+  "tipo": "video",
+  "texto": "Hoy la Divisoria es un cañón de tormentas que les arrancan la piel a los hombres marcados. Lo rojo que ves en ellos es músculo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.722,
+  "t1": 533.452,
+  "tipo": "video",
+  "texto": "Ranger de desierto nos contó que los que más le costaron fueron el coronel Royez y Gaius Magnus, los dos de este cañón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.452,
+  "t1": 542.999,
+  "tipo": "video",
+  "texto": "y que lo volvería a hacer. Ranger, la Divisoria es el lugar más castigado del Mojave, y tú quieres volver de vacaciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.999,
+  "t1": 550.23,
+  "tipo": "video",
+  "texto": "Un pueblo que se llamaba Esperanza. Y lo borró un paquete que tú entregaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.23,
+  "t1": 560.831,
+  "tipo": "video",
+  "texto": "Número dieciocho. Nipton. Todos ven las cruces y el pueblo quemado por la Legión. Casi nadie sabe que el pueblo lo vendieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 560.831,
+  "t1": 569.011,
+  "tipo": "video",
+  "texto": "El alcalde, Joseph B. Steyn, servía a los soldados de la RNC de noche, y a los Powder Gangers de día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 569.011,
+  "t1": 578.372,
+  "tipo": "video",
+  "texto": "Un tal señor Fox le ofreció ocho mil chapas por reunirlos a todos a la vez. El señor Fox era Vulpes Inculta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 578.372,
+  "t1": 585.452,
+  "tipo": "video",
+  "texto": "Steyn tenía un escondite listo para huir hacia el oeste. La Legión lo sacó a rastras con todos los demás,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.452,
+  "t1": 593.222,
+  "tipo": "video",
+  "texto": "y lo quemó vivo en la pila de neumáticos. Luego vino la lotería: a unos los decapitaron,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.222,
+  "t1": 603.472,
+  "tipo": "video",
+  "texto": "a otros los crucificaron, a otros los esclavizaron, y al segundo lugar, Boxcars, le rompieron las piernas a martillazos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.472,
+  "t1": 611.822,
+  "tipo": "video",
+  "texto": "Vulpes te dice que nadie se resistió. Pero en el pueblo hay al menos cinco legionarios muertos, y armas junto a los vecinos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 611.822,
+  "t1": 618.002,
+  "tipo": "video",
+  "texto": "Así que el pueblo de Nipton sí se defendió. Vendió su pueblo por ocho mil chapas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 618.002,
+  "t1": 626.642,
+  "tipo": "video",
+  "texto": "Y la Legión le pagó con lo único que no se puede gastar: un lugar en la pila de neumáticos. Número diecisiete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 626.642,
+  "t1": 637.297,
+  "tipo": "video",
+  "texto": "El Fuerte de César, en Fortification Hill. Tras perderlo en la primera batalla de la presa Hoover, la Legión volvió y levantó una fortaleza de chapa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 637.297,
+  "t1": 643.784,
+  "tipo": "video",
+  "texto": "con campos de tiendas rojas. Solo se llega en la balsa de Cottonwood Cove.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 643.784,
+  "t1": 656.073,
+  "tipo": "video",
+  "texto": "En el centro del campamento hay una arena: un foso de chatarra donde esclavos y soldados capturados de la RNC pelean a muerte, para divertir a los legionarios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 656.073,
+  "t1": 660.951,
+  "tipo": "video",
+  "texto": "Y entre las tiendas hay un soldado de la RNC crucificado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 660.951,
+  "t1": 673.121,
+  "tipo": "video",
+  "texto": "Y lo más perturbador no se ve. Debajo de esa misma colina, en la vieja estación meteorológica, el señor House escondió en secreto un búnker lleno de securitrones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 673.121,
+  "t1": 679.73,
+  "tipo": "video",
+  "texto": "El líder de la Legión vive encima del ejército que puede acabar con él, y no lo sabe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 679.73,
+  "t1": 689.713,
+  "tipo": "video",
+  "texto": "Conquistó medio continente, y no se le ocurrió revisar el sótano. Número dieciséis. El casino Sierra Madre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.713,
+  "t1": 698.653,
+  "tipo": "video",
+  "texto": "Frederick Sinclair construyó una villa, un casino y, en el sótano, una cámara acorazada casi imposible de abrir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 698.653,
+  "t1": 706.024,
+  "tipo": "video",
+  "texto": "Era su refugio para sobrevivir al fin del mundo con la mujer que amaba, la cantante Vera Keyes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 706.024,
+  "t1": 712.347,
+  "tipo": "video",
+  "texto": "Pero Vera planeaba robarle su fortuna con Dean Domino, y Sinclair lo descubrió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 712.347,
+  "t1": 722.927,
+  "tipo": "video",
+  "texto": "Hizo que el ascensor de la cámara solo pudiera bajar, y reprogramó los hologramas para que nunca llegara ningún rescate. Después Vera le confesó todo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 722.927,
+  "t1": 730.923,
+  "tipo": "video",
+  "texto": "y él quiso deshacerlo. Ya era tarde. En su terminal dejó escrito: la puerta está sellada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 730.923,
+  "t1": 738.879,
+  "tipo": "video",
+  "texto": "ni la voz de Vera la abrirá. La noche de la gala alzaré mi copa y susurraré: Fortunato.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 738.879,
+  "t1": 748.446,
+  "tipo": "video",
+  "texto": "Fortunato es el hombre al que emparedan vivo en un cuento de Edgar Allan Poe. Construyó el lugar perfecto para sobrevivir al fin del mundo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 748.446,
+  "t1": 757.178,
+  "tipo": "video",
+  "texto": "y lo usó para que nadie sobreviviera. Número quince. El laboratorio de experimentos de la nave nodriza",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 757.178,
+  "t1": 766.279,
+  "tipo": "video",
+  "texto": "Zeta, en Fallout tres. En la nave hay veinticinco grabaciones de humanos abducidos. La más antigua es de Andrew Endicott,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 766.279,
+  "t1": 773.052,
+  "tipo": "video",
+  "texto": "secuestrado en Salem en mil seiscientos noventa y siete, y se le oye entre descargas eléctricas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-215",
+  "t0": 773.052,
+  "t1": 783.052,
+  "tipo": "video",
+  "texto": "(grabación de Endicott: suena sola)",
+  "clip_s": 12
+ },
+ {
+  "id": "scene-091",
+  "t0": 783.052,
+  "t1": 792.112,
+  "tipo": "video",
+  "texto": "En otra, una niña, Sally, pregunta dónde están su mamá y su papá. En otra, alguien dice que no siente las piernas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 792.112,
+  "t1": 802.342,
+  "tipo": "video",
+  "texto": "y pregunta qué le hicieron a Frank, entre gruñidos. Las abominaciones que te atacan dentro de la nave son híbridos de humano y alienígena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 802.342,
+  "t1": 809.362,
+  "tipo": "video",
+  "texto": "En el laboratorio hay dos sobre mesas de operaciones, y a una le falta una pierna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 809.362,
+  "t1": 818.661,
+  "tipo": "video",
+  "texto": "Y en el laboratorio de criogenia diseccionan vivos a los abducidos congelados. Casi seiscientos años secuestrando humanos para estudiarlos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 818.661,
+  "t1": 827.473,
+  "tipo": "video",
+  "texto": "Y siguen sin entender por qué gritamos. Número catorce. The Pitt, en las ruinas de Pittsburgh.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 827.473,
+  "t1": 837.943,
+  "tipo": "video",
+  "texto": "Ahí hay esclavos con collares, trabajando en una acería para unos asaltantes. Lo que el juego no te cuenta de frente es quién la arrasó primero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 837.943,
+  "t1": 847.283,
+  "tipo": "video",
+  "texto": "Hacia dos mil doscientos cincuenta y cinco, una expedición de la Hermandad del Acero casi exterminó a la población para llevarse su tecnología.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 847.283,
+  "t1": 852.375,
+  "tipo": "video",
+  "texto": "Los de ahí la llaman la Plaga. La ordenó Owyn Lyons,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 852.375,
+  "t1": 862.565,
+  "tipo": "video",
+  "texto": "el mismo Elder Lyons de Fallout tres, cuando todavía era paladín estelar. Y Ashur, el jefe de The Pitt, era un iniciado de esa expedición,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 862.565,
+  "t1": 870.868,
+  "tipo": "video",
+  "texto": "al que la Hermandad dejó atrás. Ahí, uno de cada cinco habitantes termina convertido en trog. Y según Sandra,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 870.868,
+  "t1": 876.827,
+  "tipo": "video",
+  "texto": "de la gente de Ashur, casi todos los niños que nacen ahí degeneran en semanas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 876.827,
+  "t1": 888.931,
+  "tipo": "video",
+  "texto": "Los héroes de la Hermandad saquearon The Pitt antes que los esclavistas. Los esclavistas, por lo menos, se quedaron. Número trece. La Torre Tenpenny.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 888.931,
+  "t1": 899.293,
+  "tipo": "video",
+  "texto": "Una torre de lujo al oeste de Washington, donde los ricos del Yermo Capital viven protegidos, y donde a los necrófagos no los dejan entrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 899.293,
+  "t1": 903.813,
+  "tipo": "video",
+  "texto": "Afuera, un necrófago, Roy Phillips, quiere entrar a la fuerza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 903.813,
+  "t1": 915.115,
+  "tipo": "video",
+  "texto": "Y si eres paciente y convences a todos de vivir juntos, la misión termina con el final más pacífico del juego: humanos y necrófagos, compartiendo la torre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 915.115,
+  "t1": 919.656,
+  "tipo": "video",
+  "texto": "Vuelve unos días después. Los humanos ya no están.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 919.656,
+  "t1": 932.197,
+  "tipo": "video",
+  "texto": "Según los nuevos vecinos, hubo un desacuerdo, y Roy decidió sacar la basura. Los humanos están en el sótano: masacrados, saqueados y desnudos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 932.197,
+  "t1": 940.43,
+  "tipo": "video",
+  "texto": "El acuerdo de paz más exitoso del Yermo Capital. Duró exactamente lo que tardaste en irte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 940.43,
+  "t1": 946.736,
+  "tipo": "video",
+  "texto": "Número doce. El sótano quemado de una casa en ruinas, en Point Lookout.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 946.736,
+  "t1": 955.977,
+  "tipo": "video",
+  "texto": "Debajo hay una cueva que rompe tumbas: los ataúdes salen de las paredes, y hay tótems hechos con restos humanos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 955.977,
+  "t1": 964.083,
+  "tipo": "video",
+  "texto": "Al fondo, sobre un altar, está el Krivbeknih, un libro, metido en un cuenco de sangre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 964.083,
+  "t1": 973.333,
+  "tipo": "video",
+  "texto": "Junto al libro hay un cuerpo mutilado, rodeado de estimulantes. No eran para curarlo: lo mantuvieron vivo lo más posible,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 973.333,
+  "t1": 983.415,
+  "tipo": "video",
+  "texto": "mientras lo torturaban hasta la muerte. Ahí abajo se oyen unos susurros. Son los mismos que se oyen en otro lugar de esta lista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-214",
+  "t0": 983.415,
+  "t1": 990.915,
+  "tipo": "video",
+  "texto": "(susurros: suenan solos)",
+  "clip_s": 9
+ },
+ {
+  "id": "scene-114",
+  "t0": 990.915,
+  "t1": 999.62,
+  "tipo": "video",
+  "texto": "Y si le das el libro a Obadiah Blackhall, lo encuentras rezando en un altar bajo su casa, junto al vecino que acaba de decapitar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 999.62,
+  "t1": 1007.93,
+  "tipo": "video",
+  "texto": "Le pusieron estimulantes para que durara más. Es la única vez que un estimulante empeora las cosas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 1007.93,
+  "t1": 1015.85,
+  "tipo": "video",
+  "texto": "Número once. El pueblito de Andale, en el Yermo Capital. Está al sur, sin marcador en el mapa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 1015.85,
+  "t1": 1024.778,
+  "tipo": "video",
+  "texto": "con casitas limpias y vecinos amables, como de mil novecientos cincuenta, donde los vecinos siempre te invitan a quedarte a comer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1024.778,
+  "t1": 1033.848,
+  "tipo": "video",
+  "texto": "Son cuatro familias que sobrevivieron a la guerra en refugios caseros. Cuando se acabó la comida, empezaron a cazar viajeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1033.848,
+  "t1": 1041.658,
+  "tipo": "video",
+  "texto": "Lo justifican con su propia versión del cristianismo y del amor a la familia. Nadie se casa fuera de las cuatro familias,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1041.658,
+  "t1": 1049.157,
+  "tipo": "video",
+  "texto": "así que después de doscientos años todos son parientes, y cada boda queda más cerca de casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1049.157,
+  "t1": 1055.819,
+  "tipo": "video",
+  "texto": "El viejo Harris te lo dice de frente: la gente entra aquí, y no vuelve a salir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1055.819,
+  "t1": 1067.299,
+  "tipo": "video",
+  "texto": "Mike volvió a ponerse el mono del refugio para recorrer el Yermo Capital con Albóndiga. Gracias, Mike. Un consejo: si pasas por Andale, Albóndiga se queda afuera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1067.299,
+  "t1": 1075.43,
+  "tipo": "video",
+  "texto": "Por su seguridad. Doscientos años de recetas familiares. Y todas llevan visitantes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1075.43,
+  "t1": 1085.051,
+  "tipo": "video",
+  "texto": "Número diez. El Edificio Dunwich. Era la oficina de una empresa de taladros, Dunwich Borers. Recuerda ese nombre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1085.051,
+  "t1": 1092.291,
+  "tipo": "video",
+  "texto": "Un dictáfono grabó ahí, el día de las bombas, solo un zumbido grave, hasta apagarse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1092.291,
+  "t1": 1102.026,
+  "tipo": "video",
+  "texto": "Y en dos mil ciento treinta y cuatro, otro registro en el mismo edificio: por Dios, sangraron tanto, pero lo mantuve limpio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1102.026,
+  "t1": 1111.388,
+  "tipo": "video",
+  "texto": "Un mes después: mi piel, apenas me queda. Ya soy uno de ellos. Ug-Qualtoth ha vuelto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1111.388,
+  "t1": 1117.358,
+  "tipo": "video",
+  "texto": "Adentro hay pasos encima de ti, sin nadie, y puertas que se abren solas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1117.358,
+  "t1": 1126.845,
+  "tipo": "video",
+  "texto": "Y junto a un obelisco, una voz repite un nombre: Alhazred, el autor del Necronomicón en los cuentos de Lovecraft.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1126.845,
+  "t1": 1134.845,
+  "tipo": "video",
+  "texto": "Odyn tiene miles de horas en todos los Fallout, y dice que aun así se sigue sorprendiendo. Gracias, Odyn.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1134.845,
+  "t1": 1144.421,
+  "tipo": "video",
+  "texto": "Apuesto a que nunca pusiste a sonar la grabación de dos mil ciento treinta y cuatro. El edificio grabó el fin del mundo, y luego siguió grabando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1144.421,
+  "t1": 1152.77,
+  "tipo": "video",
+  "texto": "Ojalá se hubiera quedado sin pilas. Número nueve. La Mansión Croup, en Fallout cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1152.77,
+  "t1": 1162.754,
+  "tipo": "video",
+  "texto": "Una mansión en Nahant, llena de necrófagos salvajes. Casi todos disparan y se van, pero la historia está en un terminal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1162.754,
+  "t1": 1168.194,
+  "tipo": "video",
+  "texto": "Su dueño, Theodore Croup, escribió en febrero de dos mil setenta y ocho:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1168.194,
+  "t1": 1179.377,
+  "tipo": "video",
+  "texto": "encerré al resto de la familia en el sótano y escondí la llave. No pude matarlos. Son monstruos, pero ahí dentro está mi tía Belinda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1179.377,
+  "t1": 1187.937,
+  "tipo": "video",
+  "texto": "La familia debía una fortuna, y él había rezado por algo que borrara la deuda. Llegaron las bombas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1187.937,
+  "t1": 1197.201,
+  "tipo": "video",
+  "texto": "Él se volvió necrófago, pero conservó la cabeza, y decidió que, sin deuda, la familia volvería a la cima.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1197.201,
+  "t1": 1206.942,
+  "tipo": "video",
+  "texto": "Su última entrada: cientos de años, y no me puedo morir. Quizá mi primo James ya distingue un tenedor de ensalada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1206.942,
+  "t1": 1212.222,
+  "tipo": "video",
+  "texto": "Marco nos ve a la una de la mañana, y no se duerme hasta terminar el video.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1212.222,
+  "t1": 1222.926,
+  "tipo": "video",
+  "texto": "Marco, el señor Croup lleva doscientos años sin poder morirse y sigue en la lección del tenedor. Tú, por lo menos, ya vas en el número nueve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1222.926,
+  "t1": 1230.43,
+  "tipo": "video",
+  "texto": "Pidió algo que borrara la deuda, y el universo se lo concedió. Con intereses.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1230.43,
+  "t1": 1238.849,
+  "tipo": "video",
+  "texto": "Número ocho. La Galería Pickman. En el North End de Boston hay una galería de arte. Su artista,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1238.849,
+  "t1": 1246.325,
+  "tipo": "video",
+  "texto": "Pickman, es un asesino en serie de asaltantes, y pinta las caras de horror de sus víctimas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1246.325,
+  "t1": 1257.373,
+  "tipo": "video",
+  "texto": "Los cuadros son doce, y están pintados con sangre. En el sótano, delante del cuadro de un ojo enorme, todavía hay una lata llena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1257.373,
+  "t1": 1265.401,
+  "tipo": "video",
+  "texto": "Eligió la casa porque debajo hay túneles de contrabando. Ahí abajo expone esculturas hechas con cadáveres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1265.401,
+  "t1": 1275.078,
+  "tipo": "video",
+  "texto": "En cada cuerpo deja una tarjeta de visita, burlándose. Por eso la banda de asaltantes que encuentras adentro vino a vengarse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1275.078,
+  "t1": 1281.638,
+  "tipo": "video",
+  "texto": "Es un homenaje a un cuento de Lovecraft, El modelo de Pickman, donde el pintor tampoco inventaba nada:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1281.638,
+  "t1": 1290.43,
+  "tipo": "video",
+  "texto": "pintaba del natural. Un artista que trabaja con materiales locales. Muy locales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-149",
+  "t0": 1290.43,
+  "t1": 1298.882,
+  "tipo": "video",
+  "texto": "Número siete. La Mansión Misteriosa Grandchester, en Nuka-World. Es una atracción de terror para turistas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-150",
+  "t0": 1298.882,
+  "t1": 1306.621,
+  "tipo": "video",
+  "texto": "Pero la historia que cuenta el recorrido no es de mentira. Lucy Grandchester, la hija de la familia,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-151",
+  "t0": 1306.621,
+  "t1": 1319.304,
+  "tipo": "video",
+  "texto": "supuestamente fue poseída y asesinó a sus padres. La internaron, escapó, y poco después de cumplir dieciocho años apareció muerta en el ático de la casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-152",
+  "t0": 1319.304,
+  "t1": 1327.794,
+  "tipo": "video",
+  "texto": "Las placas cuentan que la policía se llevó de su cuarto cuchillos, huesos de animales y un diario en clave que nadie descifró.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-153",
+  "t0": 1327.794,
+  "t1": 1333.724,
+  "tipo": "video",
+  "texto": "Y hay puertas que se abren a paredes lisas, para confundir a los espíritus.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-154",
+  "t0": 1333.724,
+  "t1": 1343.032,
+  "tipo": "video",
+  "texto": "Y en el sótano, detrás de una puerta cerrada, hay seis cadáveres de comerciantes. Esos no son parte del recorrido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-155",
+  "t0": 1343.032,
+  "t1": 1350.772,
+  "tipo": "video",
+  "texto": "Zeonic nos corrigió: dice que exageramos con Nuka-World, porque aunque Preston te odie, te sigue dando misiones,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-156",
+  "t0": 1350.772,
+  "t1": 1360.572,
+  "tipo": "video",
+  "texto": "y admite que eso lo hace parecer bipolar. Zeonic, tu defensa es que el líder de los Minutemen te desprecia y aun así te manda a otro asentamiento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-157",
+  "t0": 1360.572,
+  "t1": 1368.116,
+  "tipo": "video",
+  "texto": "Eso no desmiente nada. Eso es Preston. La única atracción de Nuka-World donde la historia de",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-158",
+  "t0": 1368.116,
+  "t1": 1376.266,
+  "tipo": "video",
+  "texto": "terror es lo más tranquilo del recorrido. Número seis. Med-Tek Research.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-159",
+  "t0": 1376.266,
+  "t1": 1383.356,
+  "tipo": "video",
+  "texto": "Cuando el director recibió el aviso del ataque nuclear, cerró el edificio para que no escapara ningún patógeno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-160",
+  "t0": 1383.356,
+  "t1": 1395.154,
+  "tipo": "video",
+  "texto": "Y el protocolo autorizaba fuerza letal contra cualquiera que intentara salir. Bueno, contra casi cualquiera. En el terminal aparece otra orden activada:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-161",
+  "t0": 1395.154,
+  "t1": 1404.33,
+  "tipo": "video",
+  "texto": "procedimiento de evacuación de ejecutivos. En los sótanos había una prisión enorme, con docenas de sujetos de prueba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-162",
+  "t0": 1404.33,
+  "t1": 1412.826,
+  "tipo": "video",
+  "texto": "Solo escapó uno. Y en los informes de ventas: Mentats, veinticuatro por ciento más en distritos escolares.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-163",
+  "t0": 1412.826,
+  "t1": 1418.862,
+  "tipo": "video",
+  "texto": "Y el costo de conseguir sujetos de prueba había subido treinta y seis por ciento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-164",
+  "t0": 1418.862,
+  "t1": 1427.93,
+  "tipo": "video",
+  "texto": "Vendía drogas en las escuelas y encerró a sus empleados para salvar a los jefes. Lo raro es que no le dieran un premio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-165",
+  "t0": 1427.93,
+  "t1": 1436.761,
+  "tipo": "video",
+  "texto": "Interrumpimos la transmisión. Esta radio ya pasó los dos mil oyentes suscritos. Si llegaste hasta aquí después de veinte lugares así,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-166",
+  "t0": 1436.761,
+  "t1": 1447.93,
+  "tipo": "video",
+  "texto": "suscribirte es lo menos perturbador que vas a hacer hoy. Quedan cinco, y el número uno junta dos juegos en un mismo agujero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-167",
+  "t0": 1447.93,
+  "t1": 1457.03,
+  "tipo": "video",
+  "texto": "Número cinco. Covenant. Un pueblo amurallado, con casas que parecen de antes de la guerra y vecinos sonrientes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-168",
+  "t0": 1457.03,
+  "t1": 1462.963,
+  "tipo": "video",
+  "texto": "Para entrar, tienes que responder un test. El test SAFE. Oficialmente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-169",
+  "t0": 1462.963,
+  "t1": 1472.923,
+  "tipo": "video",
+  "texto": "es para no dejar pasar a indeseables. En realidad, busca sintéticos del Instituto. Y tú no lo puedes reprobar, aunque quieras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-170",
+  "t0": 1472.923,
+  "t1": 1480.403,
+  "tipo": "video",
+  "texto": "A los visitantes que el test marca como probables sintéticos, los secuestran y los bajan a unas alcantarillas cercanas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-171",
+  "t0": 1480.403,
+  "t1": 1488.884,
+  "tipo": "video",
+  "texto": "el Complejo. Ahí los interrogan, los torturan y los matan, para comprobar si el test acertó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-172",
+  "t0": 1488.884,
+  "t1": 1496.874,
+  "tipo": "video",
+  "texto": "Y el test falla. Por cada sintético que encuentra, señala a cuatro o cinco personas que no lo son.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-173",
+  "t0": 1496.874,
+  "t1": 1505.3,
+  "tipo": "video",
+  "texto": "Las cosas de los secuestrados las vende la tienda del pueblo, con precios bajos a propósito, para atraer a más viajeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-174",
+  "t0": 1505.3,
+  "t1": 1514.09,
+  "tipo": "video",
+  "texto": "Drackmack nos escribió que, curiosamente, no ha cometido ni uno solo de los errores que contamos. Drackmack, en Covenant",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-175",
+  "t0": 1514.09,
+  "t1": 1522.381,
+  "tipo": "video",
+  "texto": "alguien que contesta todo perfecto es justo lo que bajan a la alcantarilla. Ve practicando cómo equivocarte un poquito.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-176",
+  "t0": 1522.381,
+  "t1": 1530.413,
+  "tipo": "video",
+  "texto": "Es el pueblo más limpio de toda la Commonwealth. Claro, porque todo lo sucio lo guardan en la alcantarilla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-177",
+  "t0": 1530.413,
+  "t1": 1537.864,
+  "tipo": "video",
+  "texto": "Número cuatro. HalluciGen. Una empresa de Boston que probaba sus productos con voluntarios humanos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-178",
+  "t0": 1537.864,
+  "t1": 1550.718,
+  "tipo": "video",
+  "texto": "El procedimiento de ingreso pide que llenen los formularios del doce A al doce H. ¿Y para qué hacen falta tantos formularios? Para dar tiempo a que hagan efecto los sedantes del agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-179",
+  "t0": 1550.718,
+  "t1": 1557.678,
+  "tipo": "video",
+  "texto": "En la agenda de un jefe: doce y media, revisión del protocolo de sujetos humanos con el Comité de Ética.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-180",
+  "t0": 1557.678,
+  "t1": 1567.203,
+  "tipo": "video",
+  "texto": "Y entre paréntesis: ¿ofrecer agua? En la prueba de un producto, tres de tres sujetos recibieron dosis letales de radiación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-181",
+  "t0": 1567.203,
+  "t1": 1577.76,
+  "tipo": "video",
+  "texto": "Y después de cada prueba: llevar a los invitados importantes a una presentación de marketing, y limpiar del laboratorio sujetos, sangre y fluidos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-182",
+  "t0": 1577.76,
+  "t1": 1585.439,
+  "tipo": "video",
+  "texto": "Doscientos años después, una fuga de su gas hace que los Gunners que se metieron ahí se maten entre ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-183",
+  "t0": 1585.439,
+  "t1": 1592.93,
+  "tipo": "video",
+  "texto": "Sedaban hasta al Comité de Ética. Hay que reconocerles algo: eran muy constantes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-184",
+  "t0": 1592.93,
+  "t1": 1598.054,
+  "tipo": "video",
+  "texto": "Número tres. El laboratorio de FEV del Instituto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-185",
+  "t0": 1598.054,
+  "t1": 1609.039,
+  "tipo": "video",
+  "texto": "De este laboratorio sale la mayoría de los supermutantes de la Commonwealth. Padre siguió con el proyecto, aunque llevaba más de diez años sin dar resultados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-186",
+  "t0": 1609.039,
+  "t1": 1618.139,
+  "tipo": "video",
+  "texto": "Las fichas de los sujetos están en un terminal. CM ciento cincuenta y uno: desechado. CM ciento cincuenta y tres:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-187",
+  "t0": 1618.139,
+  "t1": 1627.159,
+  "tipo": "video",
+  "texto": "marcado, desechado. CF ciento noventa y nueve, una mujer de veintitantos: crecimiento excesivo, agresividad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-188",
+  "t0": 1627.159,
+  "t1": 1634.877,
+  "tipo": "video",
+  "texto": "Eliminada. Dos sujetos murieron sin querer en algo que llaman el Incidente Cinco. La orden:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-189",
+  "t0": 1634.877,
+  "t1": 1645.098,
+  "tipo": "video",
+  "texto": "borrar sus datos de los informes. Virgil, uno de los científicos, dejó escrito: siempre lo mismo, ¿por qué insistimos?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-190",
+  "t0": 1645.098,
+  "t1": 1652.047,
+  "tipo": "video",
+  "texto": "Y su última entrada la censuró el director. El Instituto dice que construye el futuro de la humanidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-191",
+  "t0": 1652.047,
+  "t1": 1661.621,
+  "tipo": "video",
+  "texto": "Y cuando el experimento no le sale, lo tira a la Commonwealth. Número dos. La guarida del Mecanista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-192",
+  "t0": 1661.621,
+  "t1": 1669.761,
+  "tipo": "video",
+  "texto": "Debajo de un centro de ventas de RobCo hay una instalación que hicieron juntos RobCo, General Atomics y el Ejército.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-193",
+  "t0": 1669.761,
+  "t1": 1677.8,
+  "tipo": "video",
+  "texto": "Era una prisión. A los presos les extirpaban el cerebro, les borraban la memoria y los metían en robots.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-194",
+  "t0": 1677.8,
+  "t1": 1686.527,
+  "tipo": "video",
+  "texto": "Los cerebrobots. Los presos venían de cárceles civiles, y un militar escribió sobre el bloque de celdas:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-195",
+  "t0": 1686.527,
+  "t1": 1695.597,
+  "tipo": "video",
+  "texto": "no tienen ni idea de lo que les va a pasar. Los extractores funcionaban día y noche, durante semanas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-196",
+  "t0": 1695.597,
+  "t1": 1704.537,
+  "tipo": "video",
+  "texto": "En el terminal de extracción, un técnico cuenta que era el cumpleaños de un compañero, Halsti. Agarraron uno de los cerebros extraídos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-197",
+  "t0": 1704.537,
+  "t1": 1710.27,
+  "tipo": "video",
+  "texto": "lo cubrieron de betún de pastel... y la cara que puso al morderlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-198",
+  "t0": 1710.27,
+  "t1": 1720.716,
+  "tipo": "video",
+  "texto": "Un empleado de limpieza dijo que llevar los restos al horno le parecía mal. El técnico respondió que a él no le molestaba. Doscientos años después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-199",
+  "t0": 1720.716,
+  "t1": 1729.15,
+  "tipo": "video",
+  "texto": "los cerebrobots siguen trabajando. Y ninguno se acuerda de su cumpleaños. Número uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-200",
+  "t0": 1729.15,
+  "t1": 1736.755,
+  "tipo": "video",
+  "texto": "Dunwich Borers. ¿Te acuerdas del Edificio Dunwich, el número diez? Era la oficina de esta empresa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-201",
+  "t0": 1736.755,
+  "t1": 1745.11,
+  "tipo": "video",
+  "texto": "Y esta es su cantera, en Fallout cuatro. La empresa decía que sacaba mármol. No buscaba piedra:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-202",
+  "t0": 1745.11,
+  "t1": 1755.07,
+  "tipo": "video",
+  "texto": "cavaba para llegar a un templo antiguo, de dioses olvidados. Y sus cuatro jefes de estación muy probablemente fueron sacrificados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-203",
+  "t0": 1755.07,
+  "t1": 1764.144,
+  "tipo": "video",
+  "texto": "Siguen ahí abajo, convertidos en necrófagos. En los terminales: barandillas pendientes después de varias caídas mortales,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-204",
+  "t0": 1764.144,
+  "t1": 1775.05,
+  "tipo": "video",
+  "texto": "y una nota de la empresa para el día de campo de las familias: si traen niños, vigílenlos cerca del borde, para no repetir el incidente del año pasado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-205",
+  "t0": 1775.05,
+  "t1": 1780.55,
+  "tipo": "video",
+  "texto": "Al abrir una puerta tienes una visión: un culto, alrededor de un altar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-206",
+  "t0": 1780.55,
+  "t1": 1788.375,
+  "tipo": "video",
+  "texto": "En los archivos del juego, el hombre del altar se llama el Carnicero. Y aquí se cierra el círculo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-207",
+  "t0": 1788.375,
+  "t1": 1799.155,
+  "tipo": "video",
+  "texto": "el libro de Point Lookout se destruye en el obelisco del Edificio Dunwich, la oficina de esta cantera. Dos juegos, tres lugares, y la misma empresa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-208",
+  "t0": 1799.155,
+  "t1": 1808.16,
+  "tipo": "video",
+  "texto": "excavando hacia lo mismo. El día de campo de la empresa tenía una sola regla: vigilar a los niños cerca del borde.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-209",
+  "t0": 1808.16,
+  "t1": 1814.571,
+  "tipo": "video",
+  "texto": "Lo que había en el fondo, eso nadie lo vigiló. Esos son los veinticinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-210",
+  "t0": 1814.571,
+  "t1": 1821.991,
+  "tipo": "video",
+  "texto": "Ahora cuéntame en los comentarios cuál de estos lugares pasaste de largo, sin saber lo que había adentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-211",
+  "t0": 1821.991,
+  "t1": 1833.891,
+  "tipo": "video",
+  "texto": "Y si te gustan los lugares que esconden algo debajo, en Crónicas de Tamriel bajamos a lo que Skyrim no te cuenta. Allá también hay libros que es mejor no abrir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-212",
+  "t0": 1833.891,
+  "t1": 1841.031,
+  "tipo": "video",
+  "texto": "Todos los comentarios se leen, y los mejores salen en la próxima transmisión. Esto fue Radio Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-213",
+  "t0": 1841.031,
+  "t1": 1850.0,
+  "tipo": "video",
+  "texto": "Suscríbete, y si una familia muy amable de Andale te invita a cenar, di que ya comiste.",
+  "clip_s": 8
+ }
+]

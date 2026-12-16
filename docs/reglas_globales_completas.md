@@ -1027,3 +1027,74 @@ interfaz del juego en 2D. Voz Alex `yl2ZDV1MzN4HbQJbMihG`. Música: NADA de C418
 derechos deja el video sin doblaje automático; música propia sin reclamos + SFX del juego. Nombres y textos de la versión inglesa
 del juego. Descripción con aviso «Not an official Minecraft product…». Arte del canal con Flow (Nano Banana 3, §R76) en
 `canales/arte/mapped_in_blocks/`. Creado por Claude bajo la cuenta de Edsonxn; verificación por SMS y `yt conectar` = el usuario.
+**Enmienda 15-dic-2026 (el usuario, excepción a §R64):** «mínimo el 50 % del video tiene que ser de tomas Atlas 3D» (minutos
+antes había dicho «35 %, nunca menos de 30 %»; lo reemplazó). En este canal el voxel ES el formato: piso 50 %, sin techo y
+sin el «nada en el último 30 %» (`cuota.py`: `LIMITES`/`PISO` de `mapped_in_blocks`). Costo medido (§R64 6): ≈ 35-40 s de
+Atlas por hora de dirección → por eso los videos del canal van de 8-10 min, no de 15.
+
+### R77 · ANÁLISIS SEMANAL DE CADA CANAL PRINCIPAL: RETENCIÓN + MEJORAS GENERALES (16-dic-2026, canales principales)
+El usuario (16-dic-2026): «al menos una vez a la semana hay que hacer un análisis de los videos subidos, los últimos, para analizar
+bien en qué momentos hay retención, qué está funcionando, por qué se va la gente, por qué se queda… un análisis completo para
+documentarlo en cada canal y para ir mejorando los tiempos de retención. Y que también en ese día de revisión, promover mejoras
+generales: qué podríamos hacer para llegar a más gente, a más idiomas… recomendaciones que tú en tu investigación encuentres».
+- **Canales:** los principales, en el orden de prioridad del usuario: Warcraft · Radio Yermo · Tamriel · Runa · Expediente 141 ·
+  Crónicas del gaming · Kuriox (lista `PRINCIPALES` de `nucleo/buenosdias.py`; se suma un canal cuando él lo diga).
+- **Frecuencia:** cada canal, al menos cada 7 días. `fab.py buenosdias` avisa en «--- Análisis semanal ---» qué canal está vencido
+  (mira la fecha del último `canales/analisis/<alias>/AAAA-MM-DD.md`). Se hace en un bloque, sin frenar un video que esté por salir.
+- **Qué lleva el análisis (por canal, los últimos 3-5 videos públicos con ≥ 48 h):**
+  1. Curva de retención completa (`python nucleo/ret_comentarios.py <alias>` = 100 puntos; `yt metricas <alias> 28` = 10 puntos +
+     CTR/impresiones/tráfico/país) contra la curva típica del canal.
+  2. Cada CAÍDA y cada TRAMO QUE AGUANTA cruzados con el `timeline.json`/`efectos.py` del video: qué decía la voz y qué se veía en
+     ese segundo → POR QUÉ se va la gente y POR QUÉ se queda (gancho 0-10 %, bisagras entre puestos, comentarios, promos, Atlas,
+     cierre). Solo hipótesis con dato; n pequeño = confianza baja, dicho.
+  3. Qué funciona: títulos, miniaturas y A/B (Studio), duración, temas, formato; subs por 1 000 vistas.
+  4. **Mejoras generales** investigadas (no de memoria): llegar a más gente (CTR, Inicio/sugeridos/búsqueda, horarios, Shorts que
+     empujen al largo, colaboraciones/promo cruzada §R06), más idiomas (doblaje automático, títulos/miniaturas por idioma §R70,
+     métricas por país e idioma de audio), y lo que hagan los canales de fuera que despegan (§R45).
+- **Dónde queda:** `canales/analisis/<alias>/AAAA-MM-DD.md` (el análisis completo) + 3-6 viñetas en `canales/formula/<alias>.md`
+  § «LECCIONES DE RETENCIÓN (análisis semanal)» con fecha; el siguiente video del canal aplica ≤ 3 cambios concretos y su ESTADO.md
+  los nombra. Las mejoras que tocan a varios canales o cuestan dinero/cuota se le proponen al usuario en una línea con el dato.
+- **Costo (aviso al crear la regla):** `investigar-video` de Runa gastó ≈ 1,07 M de tokens de subagentes en un canal. El análisis
+  semanal NO repite esa investigación: los datos los saca un script (barato) y Claude lee solo el resumen; `investigar-video` lee
+  después este análisis en vez de recalcular la retención.
+
+
+
+### R78 · REVISIÓN DE CADA TOMA 3D ANTES DE RENDERIZAR (16-dic-2026, TODOS los canales con Kit Atlas)
+- **Origen:** el usuario, viendo `fo_lugares_perturbadores` (Radio Yermo) ya subido: «hay que documentar como regla que alguien tiene
+  que analizar que la escena se vea bien antes de renderizar la escena». Fallos que vio: cámara que mira demasiado abajo (cartel de
+  House cortado y bajo la barra del Pip-Boy; cuerpos de Bitter Springs cortados), camión de Searchlight avanzando de reversa,
+  cuerpos en pose T cayendo de cabeza «medio rotos», bandera NCR flotando separada del poste, Tabitha vista a plomo desde arriba
+  en pose T (parece sin cabeza ni manos). Nada de eso lo detectan `chequeo.py` ni `repetidos.py`.
+- **Qué se hace:** antes del render de CADA toma (también tras cambiarla), sacar cuadros sueltos:
+  `python nucleo/atlas3d/render.py <toma.json> <carpeta> --cuadros <t…>` cada ~2 s + en cada ancla de la voz (dentro de `turno.py`),
+  armarlos en una hoja 640×360 por cuadro y MIRARLA con esta lista (cada punto, en cada cuadro):
+  1. **Encuadre:** lo que nombra la voz en ese segundo está DENTRO del cuadro, entero, y nada importante bajo el HUD (franja de arriba
+     ~8 % y de abajo ~8 %); si el sujeto está arriba, la cámara se levanta o mira más arriba; nada de media pantalla de mapa vacío.
+  2. **Orientación:** vehículos y criaturas que se mueven avanzan DE FRENTE (el morro hacia donde van); quien pelea mira a su blanco.
+  3. **Poses:** ningún personaje en pose T/de reposo; muertos = tendidos en el suelo con pose de cadáver; vivos = de pie/animados.
+  4. **Ángulo de personajes:** nunca a plomo desde arriba; de 3/4 a ras para que se vean cabeza, cara y manos.
+  5. **Uniones:** banderas, letreros, lámparas, cuerdas y utilería unidos a su soporte (sin flotar ni atravesarlo).
+  6. **Malla y textura:** sin piezas sueltas, estiradas, negras/moradas o huecos.
+- **Quién:** el hilo o la sesión Atlas que dirige la toma la mira; si la dirigió un subagente o la sesión Atlas, el hilo la mira
+  también (ojos frescos). Queda una línea «revisión pre-render ✔ Tn» en `ESTADO.md` con la ruta de la hoja; sin ella la toma no
+  entra al render final. Un fallo visto después en el MASTER = volver a revisar la lista en TODAS las tomas de ese video.
+- Detalle técnico y trucos: `docs/estilo_atlas3d.md` §8.18.
+
+### R79 · SIN VISTO BUENO DEL USUARIO: LAS SESIONES DECIDEN Y ANOTAN (16-dic-2026, TODA la fábrica)
+- **El usuario (16-dic):** ya no hace falta su visto bueno en los videos; confía en los agentes que trabajan en ellos. Ningún
+  video se detiene esperando su OK; si algo queda dudoso, la sesión decide lo mejor y lo anota.
+- **Qué cambia:** ninguna pieza de un video (guion, tema, toma Atlas de prueba, hojas, efectos, MASTER, miniatura, subida
+  programada) queda «esperando visto bueno». La sesión elige con datos (fórmula del canal, métricas, reglas del RGC, lo que
+  pasó en videos anteriores) y sigue. La línea de la decisión va en `ESTADO.md` § «Decisiones sin el usuario» del video:
+  `- AAAA-MM-DD HH:MM · <qué estaba dudoso> → <qué se eligió> · <por qué, con el dato>`.
+- **Lo que enmienda:** §R54 (3) (la toma Atlas de prueba ya no espera su OK: la sesión la revisa con §R78 y sigue) · §R67
+  («los vistos buenos siguen» → ya no hay vistos buenos de video) · §R25 (`tele preguntar … --esperar` ya no frena un video:
+  si se usa, es aviso; sin respuesta, decide la sesión) · §R26 (avisar al terminar, sin esperar respuesta) · tabla §C05 de
+  Edsonxn («primeros 5 videos con su visto bueno expreso») · cualquier «pendiente: visto bueno de …» en un `ESTADO.md`.
+- **Lo que NO cambia (no son vistos buenos de calidad sino permisos de otra clase):** borrar o despublicar para siempre un
+  video ya subido (irreversible: se pregunta) · contenido de otra persona que necesita SU permiso (campaña de Daniel
+  Cervantes §C21, chats de WhatsApp §R68, Amaya §C19) · gastar dinero, APIs de pago o cuentas nuevas · las reglas de
+  seguridad de la app. Todo lo demás sigue igual: rigor, candados, `chequeo`/`verificar`, §R78, promesas y citas.
+- **Avisos:** el usuario se entera por el carrusel de la tele, `avisar` al terminar y `ESTADO.md`; nunca por una pregunta que
+  bloquea. Si él corrige algo después, se arregla y la lección entra a la regla del canal, como siempre.

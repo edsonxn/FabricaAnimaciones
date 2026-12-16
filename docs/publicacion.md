@@ -109,6 +109,7 @@ integrado y gestiona todos los canales. Tras cada `yt subir`, en Studio:
   de Skyrim/WoW (21-oct, salió «Adecuado para anuncios»): Violencia = 1.ª opción (violencia de gameplay sin editar, sangre mínima),
   Contenido desagradable = 1.ª (con contexto), Temas delicados = 1.ª (mención breve/ficción); el resto sin marcar → Enviar →
   Guardar (sí deja guardar aunque avise de la versión SD; queda «Comprobando»).
+  **Cuestionario NUEVO (16-dic-2026, `tes_recompensas_nunca`):** las opciones cambiaron (Violencia ya no tiene «gameplay sin editar»: 1.ª = policía, 2.ª = cadáveres/violencia explícita de videojuego en miniatura o al inicio). Gameplay normal de Skyrim/WoW sin gore ni violencia en miniatura/inicio = casilla «Nada de lo anterior» al final → «Adecuado para anuncios» → Enviar → Guardar (se activa aunque la SD siga procesando).
   **Cuidado al marcar (23-oct-2026, `wow_objetos_raros`):** al desplegar una sección el diálogo se desplaza y el clic cae en OTRA
   (se marcó por error «Contenido para adultos»; se canceló sin enviar). Marcar por JS: cada `[role=radiogroup]` se identifica por el
   texto de su 1.ª opción (Violencia = «Se muestran intervenciones de la policía…», Desagradable = «Contenido ligera o moderadamente

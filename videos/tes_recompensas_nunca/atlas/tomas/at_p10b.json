@@ -1,0 +1,163 @@
+{
+ "desenfoque": [
+  [
+   -0.0,
+   7
+  ],
+  [
+   0.7,
+   3
+  ],
+  [
+   11.573,
+   3
+  ]
+ ],
+ "focoRango": 0.24,
+ "estrella": "«se fijan cuando aparece el cadáver» → círculo de runas de Apocrypha con haz bajo el reloj, y la aguja se clava en el 60 → sello (otro papel) → principio 2",
+ "sol": [
+  -40,
+  70,
+  -30
+ ],
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 11.573,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": [
+    [
+     -0.0,
+     0.22
+    ],
+    [
+     11.573,
+     0.2
+    ]
+   ]
+  },
+  {
+   "tipo": "reloj_tramos",
+   "u": 0.885,
+   "v": 0.245,
+   "dy": 0.3,
+   "radio": 6.0,
+   "t0": -0.0,
+   "t1": 12.573,
+   "sectores": [
+    {
+     "texto": "HASTA 44",
+     "sub": "TRAMO 1",
+     "t": 0.1,
+     "color": "#6e7f8c"
+    },
+    {
+     "texto": "45-59",
+     "sub": "TRAMO 2",
+     "t": 5.6,
+     "color": "#b0892e"
+    },
+    {
+     "texto": "60+",
+     "sub": "LA BUENA",
+     "t": 6.96,
+     "color": "#7a3fb0"
+    }
+   ],
+   "fija": [
+    2,
+    10.47
+   ],
+   "vuelve": "el reloj de at_p10 vuelve: la voz retoma esos tres tramos y aquí la aguja se clava en el 60"
+  },
+  {
+   "tipo": "sello",
+   "u": 0.885,
+   "v": 0.245,
+   "radio": 8.0,
+   "color": "#b98aff",
+   "t0": 3.43,
+   "dur": 0.8,
+   "gira": 3,
+   "haz": 7,
+   "dy": 0.25,
+   "semilla": 7,
+   "op": [
+    [
+     3.38,
+     0
+    ],
+    [
+     3.68,
+     1
+    ],
+    [
+     11.573,
+     1
+    ]
+   ],
+   "estrella": "«se fijan cuando aparece el cadáver de Miraak» → un círculo de runas de Apocrypha se enciende con su haz alrededor del reloj: el instante que fija → sello (pieza del kit en otro papel) → principio 2"
+  },
+  {
+   "tipo": "letrero",
+   "texto": "SE FIJAN AL APARECER SU CADÁVER",
+   "estilo": "runa",
+   "entrada": "sube",
+   "u": 0.885,
+   "v": 0.3,
+   "dy": 2.0,
+   "t0": 3.48,
+   "t1": 8.74,
+   "px": 56
+  },
+  {
+   "tipo": "letrero",
+   "texto": "PELEA FINAL: NIVEL 60",
+   "estilo": "runa",
+   "entrada": "sube",
+   "u": 0.885,
+   "v": 0.3,
+   "dy": 2.0,
+   "t0": 8.94,
+   "t1": 12.573,
+   "px": 60
+  }
+ ],
+ "camara": [
+  {
+   "t": -0.0,
+   "u": 0.875,
+   "v": 0.265,
+   "sobre": 2.5,
+   "dist": 36,
+   "incl": 58,
+   "giro": 30
+  },
+  {
+   "t": 5.7,
+   "u": 0.885,
+   "v": 0.26,
+   "sobre": 2.5,
+   "dist": 30,
+   "incl": 54,
+   "giro": 22
+  },
+  {
+   "t": 11.573,
+   "u": 0.889,
+   "v": 0.257,
+   "sobre": 2.5,
+   "dist": 26,
+   "incl": 50,
+   "giro": 14
+  }
+ ]
+}

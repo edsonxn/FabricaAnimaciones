@@ -1,0 +1,906 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.08,
+  "tipo": "video",
+  "texto": "Si entraste en la casa de Mercer Frey antes del nivel once, tu Desgarradora gélida congela con cinco puntos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.08,
+  "t1": 18.431,
+  "tipo": "video",
+  "texto": "Quien esperó al cuarenta y seis congela con treinta. Seis veces más. Para siempre. Skyrim tiene recompensas que se quedan con el nivel que tenías el día que las tocaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.431,
+  "t1": 26.558,
+  "tipo": "video",
+  "texto": "Y el juego no te avisa nunca. Hoy, quince recompensas de Skyrim que nunca debes tomar pronto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.558,
+  "t1": 33.95,
+  "tipo": "video",
+  "texto": "cuándo se fijan, qué pierdes, y a qué nivel conviene ir por ellas. Y quédate hasta el número uno:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.95,
+  "t1": 43.665,
+  "tipo": "video",
+  "texto": "hay una misión del Colegio de Magos que te arruina dos armas que todavía ni has visto. Número quince. El Amuleto de la articulación:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.665,
+  "t1": 51.232,
+  "tipo": "video",
+  "texto": "la trampa al revés. Cuando llegas a jefe del Gremio de Ladrones, Brynjolf te regala este amuleto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.232,
+  "t1": 60.696,
+  "tipo": "video",
+  "texto": "Hay siete versiones: la peor mejora el habla un cinco por ciento; la mejor, un treinta y cinco. Y aquí no manda tu nivel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.696,
+  "t1": 68.451,
+  "tipo": "video",
+  "texto": "Es puro azar, igual de probable a nivel diez que a nivel ochenta. Así que esperar no sirve de nada:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.451,
+  "t1": 77.9,
+  "tipo": "video",
+  "texto": "guarda la partida justo antes de hablar con Brynjolf, y si te toca la mala, carga y vuelve a hablarle. Un amuleto para convencer a la gente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.9,
+  "t1": 86.43,
+  "tipo": "video",
+  "texto": "Que se consigue cargando la partida hasta convencer al juego. Número catorce. Las armas de thane.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.43,
+  "t1": 95.58,
+  "tipo": "video",
+  "texto": "Cada jarl que te nombra thane te regala un arma con el nombre de su comarca: la Hoja de Falkreath, la de Haafingar, la del Pálido,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.58,
+  "t1": 102.65,
+  "tipo": "video",
+  "texto": "la de Hibernalia. No son armas fijas: el material y el encantamiento salen según tu nivel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.65,
+  "t1": 113.05,
+  "tipo": "video",
+  "texto": "A nivel bajo, hierro con un encantamiento flojito. Muy arriba, ébano o daédrica. Y la de la Grieta, directamente, nunca llega:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.05,
+  "t1": 120.478,
+  "tipo": "video",
+  "texto": "el juego te da un arma cualquiera, sin nombre. Te hacen thane en Riften, y te pagan en negro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.478,
+  "t1": 128.818,
+  "tipo": "video",
+  "texto": "Hugo nos preguntó por qué no lo marcamos en el mapa del juego. Hugo, aquí tienes las nueve comarcas, cada una con su arma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.818,
+  "t1": 136.929,
+  "tipo": "video",
+  "texto": "Menos la que se perdió por el camino en Riften. Número trece. El Hacha de Carrera Blanca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.929,
+  "t1": 147.314,
+  "tipo": "video",
+  "texto": "Es de las primeras recompensas del juego: después de tu primer dragón, Balgruuf te nombra thane y te la regala. Pero el hacha también va por tu nivel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.314,
+  "t1": 155.79,
+  "tipo": "video",
+  "texto": "A esa altura del juego, lo normal es hierro o acero: lo daédrico no aparece hasta el nivel cuarenta y siete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 155.79,
+  "t1": 166.02,
+  "tipo": "video",
+  "texto": "El truco: Balgruuf ya lleva el hacha encima. Róbale antes de ir a la Atalaya, mira cuál te va a tocar, y si no te gusta, carga la partida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 166.02,
+  "t1": 172.27,
+  "tipo": "video",
+  "texto": "Robarle al jarl en su propio salón, para ver qué te va a regalar. Muy de thane.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.27,
+  "t1": 180.89,
+  "tipo": "video",
+  "texto": "Charly se va a comprar Skyrim estas navidades, para Xbox trescientos sesenta. Su primera vez, y sin tiempo para mil horas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.89,
+  "t1": 190.42,
+  "tipo": "video",
+  "texto": "Charly, regalo de bienvenida: cuando Balgruuf te nombre thane, ya sabes a quién mirarle los bolsillos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 190.42,
+  "t1": 198.636,
+  "tipo": "video",
+  "texto": "Número doce. El Escudo de Soledad. En Soledad, Falk Barba de Fuego te encarga despertar y volver a",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 198.636,
+  "t1": 204.732,
+  "tipo": "video",
+  "texto": "dormir a la Reina Loba, en el Palacio Azul. Al terminar, te da el escudo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 204.732,
+  "t1": 215.38,
+  "tipo": "video",
+  "texto": "A nivel bajo, diez por ciento de resistencia a la magia. A partir del nivel cuarenta, treinta. El triple. Y entre el treinta y dos y el treinta y nueve,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.38,
+  "t1": 223.996,
+  "tipo": "video",
+  "texto": "el escudo es idéntico al del tramo anterior. Si llegas en ese tramo, esperar no te dio nada. Lo escondido:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.996,
+  "t1": 233.064,
+  "tipo": "video",
+  "texto": "la carta de Falk no llega cuando quieres. Después de El hombre que lloró lobo, tienes que subir un nivel fuera de Soledad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 233.064,
+  "t1": 241.41,
+  "tipo": "video",
+  "texto": "El juego te obliga a subir de nivel antes de darte el escudo. Lo justo para que siga siendo poco. Número once.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.41,
+  "t1": 249.072,
+  "tipo": "video",
+  "texto": "El Azote de dragones. Está en la armería del Templo de Refugio Celestial, encima de una mesa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.072,
+  "t1": 258.975,
+  "tipo": "video",
+  "texto": "Y aquí no eliges cuándo: la historia principal te lleva al templo en El muro de Alduin. La katana se fija la primera vez que entras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.975,
+  "t1": 267.455,
+  "tipo": "video",
+  "texto": "Contra dragones, veinte puntos extra antes del nivel diecinueve. Cuarenta desde el cuarenta y seis. Contra todo lo demás,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.455,
+  "t1": 276.764,
+  "tipo": "video",
+  "texto": "diez de descarga, en cualquier nivel. Si la quieres buena, la única forma es pausar la historia principal antes del muro de Alduin,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 276.764,
+  "t1": 284.736,
+  "tipo": "video",
+  "texto": "y subir de nivel por tu cuenta. El juego te da la espada contra dragones justo cuando empiezas a matar dragones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 284.736,
+  "t1": 294.43,
+  "tipo": "video",
+  "texto": "Y justo cuando todavía no tienes nivel para merecerla. Sara nos escribió: «¿En serio alguien hace algo mal?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 294.43,
+  "t1": 302.98,
+  "tipo": "video",
+  "texto": "Pensé desde hace quince años todo esto era súper obvio». Sara, quince años, y todo obvio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 302.98,
+  "t1": 311.08,
+  "tipo": "video",
+  "texto": "Entonces, una pregunta fácil: ¿a qué nivel entraste en la casa de Mercer Frey? Si no te acuerdas, tu Desgarradora sí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 311.08,
+  "t1": 318.703,
+  "tipo": "video",
+  "texto": "Se quedó con ese número. Lo obvio, a veces, congela con cinco puntos. Número diez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.703,
+  "t1": 328.62,
+  "tipo": "video",
+  "texto": "La espada y la máscara de Miraak. Al final de Dragonborn, matas a Miraak en Apocrypha. Su espada y su máscara son niveladas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.62,
+  "t1": 336.736,
+  "tipo": "video",
+  "texto": "con tres tramos: hasta el cuarenta y cuatro, del cuarenta y cinco al cincuenta y nueve, y del sesenta en adelante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 336.736,
+  "t1": 347.104,
+  "tipo": "video",
+  "texto": "La máscara es la única de sacerdote dragón que cambia con tu nivel. Y te toca ligera o pesada, según cuál de las dos habilidades tengas más alta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 347.104,
+  "t1": 354.114,
+  "tipo": "video",
+  "texto": "Y el dato que salva partidas: se fijan cuando aparece el cadáver de Miraak. Puedes hacer todo Dragonborn,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 354.114,
+  "t1": 361.934,
+  "tipo": "video",
+  "texto": "todo, y dejar solo la pelea final para el nivel sesenta. Miraak lleva siglos esperando en Apocrypha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.934,
+  "t1": 372.731,
+  "tipo": "video",
+  "texto": "Unos niveles más, no le van a importar. Número nueve. El Filo Lívido. Está en la Cripta del Páramo Gélido, en el Pálido:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 372.731,
+  "t1": 378.513,
+  "tipo": "video",
+  "texto": "es la espada de la misión La Dama Pálida. Por debajo del nivel seis:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 378.513,
+  "t1": 390.435,
+  "tipo": "video",
+  "texto": "cinco puntos de escarcha, y asusta a enemigos de hasta nivel cinco. Desde el veintisiete: veinticinco de escarcha, y asusta hasta el nivel dieciséis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 390.435,
+  "t1": 396.975,
+  "tipo": "video",
+  "texto": "Y lo que casi nadie sabe es que, si la vuelves a dejar en su pedestal, se recarga gratis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.975,
+  "t1": 407.93,
+  "tipo": "video",
+  "texto": "Para siempre. La única espada de Skyrim con cargador incluido. Lo malo es que el cargador está al fondo de una cripta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 407.93,
+  "t1": 414.601,
+  "tipo": "video",
+  "texto": "Número ocho. La Hoja de Ruiseñor. Te la da Karliah en Respuestas difíciles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 414.601,
+  "t1": 421.636,
+  "tipo": "video",
+  "texto": "la misión del Gremio en Hibernalia. Y se fija ahí, en el momento en que te la da.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.636,
+  "t1": 430.796,
+  "tipo": "video",
+  "texto": "A nivel bajo, absorbe cinco de salud y cinco de aguante por golpe, y la carga da para diecisiete golpes. En su tramo alto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.796,
+  "t1": 440.478,
+  "tipo": "video",
+  "texto": "veinticinco y veinticinco, y cincuenta y cuatro golpes. En este canal ya contamos que la versión del cuarenta y seis te la juega en la forja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 440.478,
+  "t1": 450.218,
+  "tipo": "video",
+  "texto": "Así que aquí, la meta es el treinta y seis. Vexxjess ya va por el nivel setenta y seis, y quiere llegar al ochenta para el Guerrero de ébano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 450.218,
+  "t1": 456.198,
+  "tipo": "video",
+  "texto": "Vexxjess, a ese nivel, todo lo de esta lista te sale en su mejor versión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.198,
+  "t1": 464.006,
+  "tipo": "video",
+  "texto": "Menos esta, que te sale en la de la trampa. Número siete. La armadura de Ruiseñor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 464.006,
+  "t1": 473.406,
+  "tipo": "video",
+  "texto": "Coraza, guantes, capucha y botas. La armadura es la misma en todos los niveles: lo que cambia son los encantamientos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 473.406,
+  "t1": 483.431,
+  "tipo": "video",
+  "texto": "Resistencia a la escarcha, de quince a cincuenta. La ganzúa, de quince a veinticinco por ciento. Y aquí el momento es traicionero:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 483.431,
+  "t1": 492.153,
+  "tipo": "video",
+  "texto": "el set se fija al empezar La vuelta del triunvirato, no cuando te lo pones. Llega al máximo en el nivel treinta y dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.153,
+  "t1": 501.293,
+  "tipo": "video",
+  "texto": "Y las botas: a nivel bajo valen doscientas noventa y cinco monedas. En el tramo alto, cinco mil cuatrocientas treinta y cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 501.293,
+  "t1": 508.764,
+  "tipo": "video",
+  "texto": "Dieciocho veces más. Más que todo el resto del set junto. Jesús volvió a Skyrim por el canal,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.764,
+  "t1": 518.804,
+  "tipo": "video",
+  "texto": "en modo supervivencia, y aprendió por las malas a querer la armadura ligera. Jesús, esta es ligera, y abriga contra la escarcha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 518.804,
+  "t1": 527.65,
+  "tipo": "video",
+  "texto": "En supervivencia, eso es un abrigo. Fernando dice que es una pena que todo sea IA, y nos pide:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 527.65,
+  "t1": 537.22,
+  "tipo": "video",
+  "texto": "«métele amor, métele voz». Fernando, métele voz. A un video. Que lleva casi nueve minutos hablándote.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 537.22,
+  "t1": 542.74,
+  "tipo": "video",
+  "texto": "Lo del amor lo apunto. Lo de la voz, ya lo estás oyendo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.74,
+  "t1": 552.55,
+  "tipo": "video",
+  "texto": "Un momento. Somos siete mil ochocientos, camino de diez mil. Y de cada siete personas que ven esto, seis no están suscritas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 552.55,
+  "t1": 562.764,
+  "tipo": "video",
+  "texto": "Suscribirte no se nivela: vale lo mismo a nivel uno que a nivel ochenta. Es la única recompensa de esta lista que conviene tomar pronto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 562.764,
+  "t1": 568.784,
+  "tipo": "video",
+  "texto": "Número seis. El Arco de Ruiseñor. Es el final del Gremio de Ladrones:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 568.784,
+  "t1": 577.619,
+  "tipo": "video",
+  "texto": "en Irkngthand, Karliah te lo da al terminar Percepción ciega. Y se fija en ese momento. Antes del nivel diecinueve:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 577.619,
+  "t1": 589.099,
+  "tipo": "video",
+  "texto": "doce de daño, diez de escarcha y cinco de descarga. Desde el cuarenta y seis: diecinueve de daño, treinta de escarcha y quince de descarga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 589.099,
+  "t1": 595.899,
+  "tipo": "video",
+  "texto": "Y lo que casi nadie nota: para el juego, no es un arco silencioso. Suena como uno normal,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 595.899,
+  "t1": 603.762,
+  "tipo": "video",
+  "texto": "y te delata cuando disparas a escondidas. El arco del gremio del sigilo. Y hace ruido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.762,
+  "t1": 612.922,
+  "tipo": "video",
+  "texto": "Fafebb nos escribe desde Brasil: dice que nuestro trabajo llegó hasta allí. Obrigado, Fafebb. Que un canal de Skyrim en español llegue",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 612.922,
+  "t1": 621.84,
+  "tipo": "video",
+  "texto": "a Brasil sin hacer ruido ya es más sigilo que el de este arco. Número cinco. El Arco negro de Gauldur.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 621.84,
+  "t1": 631.737,
+  "tipo": "video",
+  "texto": "Se lo quitas a Sigdis Gauldurson, en la Sala de Geirmund, en el lago Geir, en la Grieta. El hermano que se multiplica en clones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 631.737,
+  "t1": 638.197,
+  "tipo": "video",
+  "texto": "Antes del nivel doce: ocho de daño, y diez de drenar magia. Desde el treinta y seis:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 638.197,
+  "t1": 647.217,
+  "tipo": "video",
+  "texto": "catorce de daño, y treinta de drenar magia. Y el daño ya salta a catorce en el nivel diecinueve. Y aquí viene lo raro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 647.217,
+  "t1": 655.887,
+  "tipo": "video",
+  "texto": "el arco no se fija cuando lo recoges, ni cuando entras en la sala. Se fija la primera vez que el juego genera la mazmorra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.887,
+  "t1": 663.944,
+  "tipo": "video",
+  "texto": "Y eso lo provoca algo que no tiene nada que ver. Lo verás en el número uno. Sigdis se multiplica en clones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 663.944,
+  "t1": 674.289,
+  "tipo": "video",
+  "texto": "Y su arco, en versiones. Número cuatro. El Aro de mago. Es la recompensa más temprana de esta lista:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 674.289,
+  "t1": 682.743,
+  "tipo": "video",
+  "texto": "te lo da Savos Aren en el Colegio de Hibernalia, en Buenas intenciones, una de las primeras misiones del colegio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 682.743,
+  "t1": 690.323,
+  "tipo": "video",
+  "texto": "Sube cada cinco niveles: del uno al cuatro, veinte puntos de magia. A partir del veinticinco, setenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 690.323,
+  "t1": 697.675,
+  "tipo": "video",
+  "texto": "Tres veces y media más. Y el mago que va directo al colegio lo recibe con muy poco nivel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.675,
+  "t1": 707.878,
+  "tipo": "video",
+  "texto": "Justo cuando más falta le hace la magia, le toca la peor versión. El colegio de magos premia a sus alumnos nuevos con un aro de alumno nuevo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 707.878,
+  "t1": 714.42,
+  "tipo": "video",
+  "texto": "Para siempre. Número tres. La Desgarradora gélida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 714.42,
+  "t1": 725.2,
+  "tipo": "video",
+  "texto": "La espada de cristal de Mercer Frey, en una vitrina de la Hacienda Bosque de la Grieta, en Riften. Y aquí está la trampa: no se fija cuando la coges.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 725.2,
+  "t1": 734.55,
+  "tipo": "video",
+  "texto": "Se fija la primera vez que entras en la casa. Si entras a nivel doce, y vuelves a nivel veintisiete, te llevas la de nivel doce.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 734.55,
+  "t1": 743.761,
+  "tipo": "video",
+  "texto": "Cinco puntos de escarcha antes del once, treinta desde el cuarenta y seis. Y la carga, de catorce usos a cuarenta y uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 743.761,
+  "t1": 753.506,
+  "tipo": "video",
+  "texto": "Y ese truco famoso, saltar al tejado desde el templo de Mara para robarla antes de tiempo, a nivel bajo te condena a la versión débil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 753.506,
+  "t1": 761.109,
+  "tipo": "video",
+  "texto": "Mercer Frey le robó todo al gremio. Y su espada te sigue robando a ti, desde el día que le pisaste la casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 761.109,
+  "t1": 768.029,
+  "tipo": "video",
+  "texto": "José se bajó Skyrim al terminar Oblivion: un bretón de nivel uno, recién salido de la primera cueva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 768.029,
+  "t1": 776.519,
+  "tipo": "video",
+  "texto": "José, en Oblivion la Desgarradora ya cambiaba con el nivel, y en Skyrim sigue igual. Así que a la casa de Mercer,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 776.519,
+  "t1": 784.471,
+  "tipo": "video",
+  "texto": "cuanto más tarde, mejor. Número dos. La Espada negra de Gauldur.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 784.471,
+  "t1": 792.189,
+  "tipo": "video",
+  "texto": "Se la quitas a Mikrul Gauldurson en Folgunthur, en la Marca de Hjaal, durante Leyenda prohibida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.189,
+  "t1": 801.51,
+  "tipo": "video",
+  "texto": "Antes del nivel doce, absorbe cinco puntos de salud por golpe. Desde el treinta y seis, veinticinco. Cinco veces más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 801.51,
+  "t1": 811.08,
+  "tipo": "video",
+  "texto": "Y un truco: al final de la misión, en la Roca de la Cuenca, los espíritus de los hermanos vuelven a pelear. Si los saqueas antes de que desaparezcan,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 811.08,
+  "t1": 819.847,
+  "tipo": "video",
+  "texto": "te llevas otra espada negra y otro arco negro. Dos de cada. Dos espadas de nivel bajo siguen siendo de nivel bajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 819.847,
+  "t1": 830.228,
+  "tipo": "video",
+  "texto": "Pero dobles. Y el número uno. Saarthal: la misión que te arruina dos armas que no has visto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 830.228,
+  "t1": 837.668,
+  "tipo": "video",
+  "texto": "Las armas de los Gauldur no se fijan al recogerlas. Se fijan la primera vez que el juego genera sus mazmorras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 837.668,
+  "t1": 846.802,
+  "tipo": "video",
+  "texto": "Y las cuatro se generan a la vez: Folgunthur, la Sala de Geirmund, la Roca de la Cuenca, y Saarthal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 846.802,
+  "t1": 855.064,
+  "tipo": "video",
+  "texto": "Basta con leer el libro Leyendas perdidas de Skyrim, o con acercarte a una de ellas. A Saarthal, por ejemplo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 855.064,
+  "t1": 865.078,
+  "tipo": "video",
+  "texto": "Y Saarthal es la segunda misión del Colegio de Hibernalia: En las entrañas de Saarthal. El colegio te manda ahí casi nada más llegar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 865.078,
+  "t1": 872.718,
+  "tipo": "video",
+  "texto": "Entras al colegio a nivel ocho, vas a Saarthal, y la Espada negra y el Arco negro se quedan en su versión de nivel ocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 872.718,
+  "t1": 879.989,
+  "tipo": "video",
+  "texto": "Sin que hayas oído hablar de Gauldur en tu vida. Y al volver, Savos Aren te da el aro de alumno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 879.989,
+  "t1": 889.287,
+  "tipo": "video",
+  "texto": "El Colegio de Hibernalia te cobra tres recompensas en una tarde, y encima te da las gracias. Este es el top.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 889.287,
+  "t1": 897.998,
+  "tipo": "video",
+  "texto": "Del amuleto de Brynjolf a la tumba de Saarthal: quince recompensas que se quedan con el nivel que tenías el día que las tocaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 897.998,
+  "t1": 907.938,
+  "tipo": "video",
+  "texto": "Para tu próxima partida: pausa el Gremio de Ladrones antes de Respuestas difíciles hasta el nivel cuarenta y seis, y no pises Saarthal antes del treinta y seis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 907.938,
+  "t1": 913.329,
+  "tipo": "video",
+  "texto": "Con eso, casi toda esta lista te sale al máximo. Y ojo con los falsos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 913.329,
+  "t1": 922.829,
+  "tipo": "video",
+  "texto": "la Hoja de ébano y la Hoja del juramento de Bolar no cambian con tu nivel. Y el Bastón de Miraak tiene tres versiones con el mismo efecto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 922.829,
+  "t1": 932.729,
+  "tipo": "video",
+  "texto": "esperar al nivel sesenta solo te sube el precio. Y las armas lunares del Campamento de las Lunas Silenciosas sí se nivelan, pero vuelven a aparecer:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 932.729,
+  "t1": 941.489,
+  "tipo": "video",
+  "texto": "esas, cógelas cuando quieras. ¿Cuál de estas tomaste demasiado pronto? Déjalo en los comentarios, que yo los leo todos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 941.489,
+  "t1": 949.069,
+  "tipo": "video",
+  "texto": "uno por uno. Eumir pregunta por el video de los mejores esposos, y Darian pide videos de mods.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 949.069,
+  "t1": 959.509,
+  "tipo": "video",
+  "texto": "Apuntados los dos. Los esposos, por cierto, no se nivelan: te los quedas como vienen. Suscríbete, que vamos camino de diez mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 959.509,
+  "t1": 967.189,
+  "tipo": "video",
+  "texto": "Y si te gustan los juegos donde todo depende de cuándo llegas, Runa Caída, nuestro canal hermano, es todo Elden Ring.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 967.189,
+  "t1": 975.625,
+  "tipo": "video",
+  "texto": "Ahí el único que se nivela eres tú, a base de morir. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

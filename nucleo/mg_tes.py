@@ -3849,6 +3849,8 @@ def multiplicador(titulo, base, filas, unidad="DE DAÑO", remate=None, ancho=150
                 desde, actual, t_ult = actual, mult, mk[i]
         u = _eo((dt - t_ult) / .9) if t_ult is not None else 1.0
         v = base * (desde + (actual - desde) * u)
+        if float(base).is_integer() and all(float(f[1]).is_integer() for f in filas):
+            v = int(round(v))                  # contador entero mientras sube: «23,899» se leía como miles (16-dic-2026)
         sh = 0
         if t_ult is not None and 0.9 < dt - t_ult < 1.25:
             sh = int(10 * math.sin((dt - t_ult) * 80) * (1.25 - (dt - t_ult)) / .35)
@@ -4684,6 +4686,227 @@ def curriculum(titulo, retrato, filas, rechazo=None, remate=None, ancho=1500):
             d.line(pts, fill=(10, 8, 8, 255), width=7)
             _sello(im, x0 + (x1 - x0) * .56, y0 + (y1 - y0) * .55, rechazo[1].upper(), min(1.0, (dt - mk[rechazo[2]] - .25) / .6),
                    tam=58, giro=-9)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+# ================================================================== tes_recompensas_nunca (16-dic-2026): 3 MG nuevos (R48)
+HIELO = (150, 212, 255)
+
+
+def _candado(d, cx, cy, s, color, a):
+    """Candado simple (cuerpo + arco) centrado en (cx, cy), alto ≈ s."""
+    a = int(a)
+    w = s * .78
+    d.arc((cx - w * .32, cy - s * .55, cx + w * .32, cy + s * .05), 180, 360, fill=color + (a,), width=max(3, int(s * .1)))
+    d.line([(cx - w * .32, cy - s * .25), (cx - w * .32, cy - s * .02)], fill=color + (a,), width=max(3, int(s * .1)))
+    d.line([(cx + w * .32, cy - s * .25), (cx + w * .32, cy - s * .02)], fill=color + (a,), width=max(3, int(s * .1)))
+    d.rounded_rectangle((cx - w / 2, cy - s * .05, cx + w / 2, cy + s * .45), int(s * .08), fill=color + (a,))
+    d.ellipse((cx - s * .07, cy + s * .1, cx + s * .07, cy + s * .24), fill=(12, 14, 20, a))
+
+
+def _escarcha(im, caja, u, semilla=3):
+    """Capa de hielo sobre caja (x0, y0, x1, y1): velo azul + grietas que crecen con u (0..1)."""
+    if u <= 0:
+        return
+    x0, y0, x1, y1 = [int(v) for v in caja]
+    capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    d.rounded_rectangle((x0, y0, x1, y1), 16, fill=HIELO + (int(45 * u),), outline=HIELO + (int(235 * u),), width=4)
+    rnd = np.random.RandomState(semilla)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    for k in range(6):
+        ang = rnd.uniform(0, 2 * math.pi)
+        largo = rnd.uniform(.35, .55) * min(x1 - x0, y1 - y0) * u
+        px, py = cx + rnd.uniform(-20, 20), cy + rnd.uniform(-20, 20)
+        pts = [(px, py)]
+        for j in range(4):
+            ang += rnd.uniform(-.5, .5)
+            px += math.cos(ang) * largo / 4
+            py += math.sin(ang) * largo / 4
+            pts.append((max(x0, min(x1, px)), max(y0, min(y1, py))))
+        d.line(pts, fill=(235, 248, 255, int(130 * u)), width=2)
+    im.alpha_composite(capa)
+
+
+def congelado(titulo, objeto, nombre, nivel_ini, nivel_fija, nivel_fin, valor_de, valor_max, unidad="", remate=None,
+              ancho=1560):
+    """★ NUEVO (tes_recompensas_nunca): el nivel SIGUE y el objeto SE QUEDA. Izquierda: contador «TU NIVEL»; derecha: el objeto con su
+    número. valor_de(nivel) -> valor del objeto a ese nivel. Marcas: 0 entra (nivel_ini) · 1 el contador sube hasta nivel_fija y el
+    objeto lo sigue · 2 SE CONGELA (hielo + candado «SE FIJA EN NIVEL N») · 3 el nivel sigue hasta nivel_fin y el objeto no se mueve ·
+    4 aparece en fantasma lo que pudo ser (valor_max) · remate=(texto, i_marca)."""
+    h = 720
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        if dt < mk[1]:
+            niv = nivel_ini
+        elif dt < mk[2]:
+            niv = nivel_ini + (nivel_fija - nivel_ini) * _eo((dt - mk[1]) / max(.3, mk[2] - mk[1] - .2))
+        elif dt < mk[3]:
+            niv = nivel_fija
+        else:
+            niv = nivel_fija + (nivel_fin - nivel_fija) * _eo((dt - mk[3]) / max(.3, min(2.4, mk[4] - mk[3] - .1)))
+        niv = int(round(niv))
+        fijo = dt >= mk[2]
+        val = valor_de(nivel_fija if fijo else niv)
+        # --- contador de nivel (izquierda)
+        cx = M + ancho * .24
+        _texto(d, (cx, M + 170), "TU NIVEL", fuente("SemiBold Condensed", 40), GRIS, "mm", track=6)
+        _texto(d, (cx, M + 330), str(niv), fuente("Bold Condensed", 220), BLANCO, "mm")
+        if dt >= mk[3]:
+            u = _eo((dt - mk[3]) / .4)
+            _texto(d, (cx, M + 475), "SIGUE SUBIENDO", fuente("SemiBold Condensed", 36), ORO, "mm", 255 * u, track=4)
+            d.polygon([(cx - 22, M + 520), (cx + 22, M + 520), (cx, M + 498)], fill=ORO + (int(255 * u),))
+        # --- flecha central
+        d.line([(M + ancho * .42, M + 330), (M + ancho * .52, M + 330)], fill=HUESO + (160,), width=4)
+        d.polygon([(M + ancho * .52, M + 316), (M + ancho * .52, M + 344), (M + ancho * .545, M + 330)], fill=HUESO + (160,))
+        # --- el objeto (derecha)
+        bx0, by0, bx1, by1 = M + ancho * .57, M + 165, M + ancho - 70, M + 525
+        ic = _icono(objeto, int(bx1 - bx0), 220)
+        im.alpha_composite(ic, (int(bx0), int(by0)))
+        _texto(d, ((bx0 + bx1) / 2, by0 + 260), f"+{_num(val)}{unidad}", fuente("Bold Condensed", 96),
+               HIELO if fijo else BLANCO, "mm")
+        _texto(d, ((bx0 + bx1) / 2, by0 + 338), nombre.upper(), fuente("SemiBold Condensed", 34), HUESO, "mm", track=3)
+        if fijo:
+            u = _eo((dt - mk[2]) / .6)
+            _escarcha(im, (bx0 - 10, by0 - 10, bx1 + 10, by0 + 300), u)
+            d = ImageDraw.Draw(im)
+            s = _pop(dt - mk[2], .4)
+            _candado(d, bx1 - 30, by0 + 10, 70 * s, HIELO, 255)
+            _texto(d, ((bx0 + bx1) / 2, by0 - 40), f"SE FIJA EN NIVEL {nivel_fija}", fuente("Bold Condensed", max(8, int(40 * s))),
+                   HIELO, "mm", track=3)
+        if dt >= mk[4]:
+            u = _eo((dt - mk[4]) / .5)
+            _texto(d, ((bx0 + bx1) / 2, by1 + 50), f"PODÍA SER +{_num(valor_max)}{unidad}", fuente("Bold Condensed", 46), HUESO, "mm",
+                   255 * u, track=3)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def fijacion(titulo, pasos, recoges, fija, objeto=None, remate=None, ancho=1700):
+    """★ NUEVO (tes_recompensas_nunca): DÓNDE se fija de verdad. pasos = etapas de la misión (texto) en una línea de tiempo que se
+    dibujan entre las marcas 0 y 1; marca 2: chincheta gris «LO RECOGES» en el paso `recoges` (donde todos creen); marca 3: chincheta
+    de hielo «SE FIJA AQUÍ» en el paso `fija`, con flecha que salta de una a otra. objeto = png que viaja colgado de la segunda.
+    remate=(texto, i_marca)."""
+    n = len(pasos)
+    h = 640
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        x0, x1, y = M + 120, M + ancho - 120, M + 400
+        t0, t1 = mk[0], (mk[1] if mk[1] < 99 else mk[0] + 2.0)
+        u_lin = _eo((dt - t0) / max(.4, t1 - t0))
+        d.line([(x0, y), (x0 + (x1 - x0) * u_lin, y)], fill=HUESO + (200,), width=4)
+        xs = [x0 + (x1 - x0) * i / max(1, n - 1) for i in range(n)]
+        f = fuente("SemiBold Condensed", 30)
+        for i, p in enumerate(pasos):
+            ti = t0 + (t1 - t0) * i / max(1, n - 1)
+            if dt < ti:
+                continue
+            u = _eo((dt - ti) / .35)
+            d.ellipse((xs[i] - 14, y - 14, xs[i] + 14, y + 14), fill=(30, 28, 26, 255), outline=HUESO + (int(255 * u),), width=4)
+            lns = _partir(d, p.upper(), f, (x1 - x0) / max(1, n - 1) + 30)[:3]
+            for j, ln in enumerate(lns):
+                _texto(d, (xs[i], y + 52 + 36 * j), ln, f, HUESO, "mm", 255 * u, track=2)
+
+        def chincheta(x, color, txt, tt):
+            s = _pop(dt - tt, .4)
+            d.line([(x, y - 20), (x, y - 20 - 120 * s)], fill=color + (255,), width=5)
+            d.ellipse((x - 22 * s, y - 160 * s - 22 * s, x + 22 * s, y - 160 * s + 22 * s), fill=color + (255,))
+            _texto(d, (x, y - 215 * s), txt, fuente("Bold Condensed", max(8, int(40 * s))), color, "mm", track=3)
+
+        if dt >= mk[2]:
+            chincheta(xs[recoges], GRIS, "LO RECOGES", mk[2])
+        if dt >= mk[3]:
+            chincheta(xs[fija], HIELO, "SE FIJA AQUÍ", mk[3])
+            u = _eo((dt - mk[3]) / .6)
+            xa, xb = xs[recoges], xs[recoges] + (xs[fija] - xs[recoges]) * u
+            yy = y - 120
+            for k in range(24):
+                if k % 2:
+                    continue
+                q0, q1 = k / 24, (k + 1) / 24
+                d.line([(xa + (xb - xa) * q0, yy - math.sin(q0 * math.pi) * 60), (xa + (xb - xa) * q1, yy - math.sin(q1 * math.pi) * 60)],
+                       fill=HIELO + (220,), width=4)
+            if u >= 1:
+                _candado(d, xs[fija] + 50, y - 168, 50, HIELO, 255)
+            if objeto:
+                ob = _libre(objeto, 150, 150)
+                im.alpha_composite(ob, (int(xs[fija] + 80), int(y - 120 - ob.height / 2)))
+                d = ImageDraw.Draw(im)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def cascada(titulo, disparadores, mazmorras, armas, sello="SE GENERAN A LA VEZ", remate=None, ancho=1760):
+    """★ NUEVO (tes_recompensas_nunca): un disparador que no tiene nada que ver lo fija TODO. disparadores = [texto] a la izquierda,
+    uno por marca (0..k-1); marca k: un rayo recorre a las mazmorras = [(nombre, png)] y se encienden las cuatro A LA VEZ con el
+    sello; marca k+1: de las mazmorras salen líneas a las armas = [(nombre, png, i_mazmorra)] que se congelan con candado.
+    remate=(texto, i_marca)."""
+    h = 900
+    k = len(disparadores)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 12
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        f = fuente("SemiBold Condensed", 34)
+        xl, xm, xr = M + 70, M + ancho * .40, M + ancho * .78
+        ys = [M + 260 + 160 * i for i in range(k)]
+        for i, txt in enumerate(disparadores):
+            if dt < mk[i]:
+                continue
+            u = _eo((dt - mk[i]) / .35)
+            activo = i == max(j for j in range(k) if dt >= mk[j]) and dt < mk[k]
+            col = ORO if activo or dt >= mk[k] else HUESO
+            lns = _partir(d, txt.upper(), f, ancho * .26)[:2]
+            d.rounded_rectangle((xl, ys[i] - 50, xl + ancho * .28, ys[i] + 50), 18, fill=(24, 22, 20, int(235 * u)),
+                                outline=col + (int(255 * u),), width=4 if activo else 2)
+            for j, ln in enumerate(lns):
+                _texto(d, (xl + ancho * .14, ys[i] - 17 * (len(lns) - 1) + 34 * j), ln, f, col, "mm", 255 * u, track=2)
+            if i < k - 1:
+                _texto(d, (xl + ancho * .14, ys[i] + 75), "O", fuente("Bold Condensed", 30), GRIS, "mm", 200 * u)
+        nm = len(mazmorras)
+        my = [M + 245 + (h - 455) * j / max(1, nm - 1) for j in range(nm)]
+        if dt >= mk[k]:
+            u = _eo((dt - mk[k]) / .5)
+            xa = xl + ancho * .28
+            for j in range(nm):
+                d.line([(xa, M + h / 2), (xa + (xm - 40 - xa) * u, M + h / 2 + (my[j] - M - h / 2) * u)], fill=ORO + (int(220 * u),), width=4)
+            for j, (nom, png) in enumerate(mazmorras):
+                s = _pop(dt - mk[k] - .25, .4)
+                if s <= .02:
+                    continue
+                w, hh = int(300 * s), int(150 * s)
+                ic = _retrato(png, max(2, w), max(2, hh))
+                im.alpha_composite(ic, (int(xm), int(my[j] - hh / 2)))
+                d = ImageDraw.Draw(im)
+                d.rounded_rectangle((xm - 3, my[j] - hh / 2 - 3, xm + w + 3, my[j] + hh / 2 + 3), 10, outline=ORO + (255,), width=4)
+                _texto(d, (xm + w + 24, my[j]), nom.upper(), fuente("Bold Condensed", 34), BLANCO, "lm", 255 * min(1, s), track=2)
+            fl = .6 + .4 * math.sin((dt - mk[k]) * 6)
+            _texto(d, (xm + 150, M + 140), sello, fuente("Bold Condensed", 42), ORO, "mm", 255 * fl * u, track=4)
+        if dt >= mk[k + 1]:
+            u = _eo((dt - mk[k + 1]) / .6)
+            ay = [M + 300 + 300 * i for i in range(len(armas))]
+            for i, (nom, png, jm) in enumerate(armas):
+                x0, y0 = xm + 600, my[jm]
+                x1 = xr + 60
+                d.line([(x0, y0), (x0 + (x1 - x0) * u, y0 + (ay[i] - y0) * u)], fill=HIELO + (int(230 * u),), width=4)
+                if u >= .95:
+                    ic = _icono(png, 320, 170)
+                    im.alpha_composite(ic, (int(x1), int(ay[i] - 85)))
+                    _escarcha(im, (x1, ay[i] - 85, x1 + 320, ay[i] + 85), .45 * _eo((dt - mk[k + 1] - .6) / .5), semilla=7 + i)
+                    d = ImageDraw.Draw(im)
+                    _candado(d, x1 + 300, ay[i] - 84, 54, HIELO, 255)
+                    _texto(d, (x1 + 160, ay[i] + 118), nom.upper(), fuente("Bold Condensed", 32), HIELO, "mm", track=2)
         _remate(d, M, ancho, h, remate, dt, mk)
         return _salida(im, dt)
     return fn

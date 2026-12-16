@@ -1,0 +1,74 @@
+[
+ {
+  "id": "at_gancho",
+  "de": 0.0,
+  "a": 14.281,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_gancho.mp4"
+ },
+ {
+  "id": "at_intro2",
+  "de": 21.768,
+  "a": 39.85,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_intro2.mp4"
+ },
+ {
+  "id": "at_p15",
+  "de": 48.032,
+  "a": 66.123,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p15.mp4"
+ },
+ {
+  "id": "at_p14",
+  "de": 111.86,
+  "a": 131.769,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p14.mp4"
+ },
+ {
+  "id": "at_p13",
+  "de": 136.999,
+  "a": 156.311,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p13.mp4"
+ },
+ {
+  "id": "at_p12",
+  "de": 202.856,
+  "a": 222.86,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p12.mp4"
+ },
+ {
+  "id": "at_p11",
+  "de": 251.532,
+  "a": 271.022,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p11.mp4"
+ },
+ {
+  "id": "at_p10",
+  "de": 322.22,
+  "a": 340.8,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p10.mp4"
+ },
+ {
+  "id": "at_p10b",
+  "de": 347.124,
+  "a": 358.697,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p10b.mp4"
+ },
+ {
+  "id": "at_p9",
+  "de": 378.733,
+  "a": 398.73,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p9.mp4"
+ },
+ {
+  "id": "at_p7",
+  "de": 488.811,
+  "a": 506.753,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p7.mp4"
+ },
+ {
+  "id": "at_p5",
+  "de": 631.657,
+  "a": 646.037,
+  "mp4": "videos/tes_recompensas_nunca/atlas/render/at_p5.mp4"
+ }
+]

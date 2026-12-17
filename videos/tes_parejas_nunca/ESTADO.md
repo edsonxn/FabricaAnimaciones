@@ -3,7 +3,7 @@
 - canal: cronicas_tamriel · meta: **sáb 19-dic 12:00 CDMX (2026-12-19T18:00:00Z)** (ciclo 3 d tras recompensas del mié 16-dic) · ~17 min
 - estilo: secuencia_yt de Tamriel (gameplay Skyrim por beat + MG `nucleo/mg_tes.py` + pegatinas) + KIT ATLAS 3D 20-30 % al inicio (§R64, receta `_ref_forsaken` §R73, modelos del juego §8.17) + CLIPS REALES de cada pareja (§R69) · voz SOLO el Profeta · OST oficial de Skyrim sin canto → docs: estilo_secuencia_yt.md § Tamriel · estilo_atlas3d.md
 - etapa: **SUBIDO** https://youtu.be/UUJjjRX7ef0 · privado, se publica sáb 19-dic 12:02 CDMX (18:02Z) · monetización activada
-- siguiente: Studio → casilla MID-ROLL (cuando procese la SD) + `yt monetizado UUJjjRX7ef0`; miniaturas en-US/pt-BR/ar en Idiomas + `yt miniatura_idioma UUJjjRX7ef0` (la subida de archivo por el navegador espera la aprobación del usuario en la app)
+- siguiente: nada: CERRADO. Mid-roll ✔ y miniaturas en-US/pt-BR/ar ✔ en Studio (17-dic, las hizo el hilo principal; `yt monetizado` y `yt miniatura_idioma` con 0 pendientes)
 
 ## Sesiones (una sesión, directo al MASTER · «continúa el video tes_parejas_nunca» retoma aquí)
 - 17-dic: arranque en sesión lateral (Tlacuache) a pedido de la sesión principal; Warcraft `wow_hardcore_reglas` corre en paralelo → todo lo pesado en `turno.py --yo tes_parejas_nunca`.

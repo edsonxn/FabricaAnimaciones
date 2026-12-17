@@ -81,7 +81,16 @@ def foto():
     todos = turno.procesos("ProcessId > 0", nombre=True)
     d = {p: (pp, n, c) for p, pp, n, c in todos}
     hijos = defaultdict(list)
-    for p, (pp, _, _) in d.items():
+    for p, (pp, n, c) in list(d.items()):
+        # 17-dic-2026 (tes_parejas_nunca): PID RECICLADO. Windows reusa el número de un padre muerto: espejo_guardia.py
+        # (de las 10:07) quedó «hijo» del turno de wow_hardcore_reglas (pid 2732, de las 20:34); como era más viejo, el
+        # guardián lo hizo dueño de la GPU y congeló 10 h el render P6 y todo lo de la fila. Un hijo que nació ANTES que
+        # su «padre» no es su hijo: queda huérfano.
+        if pp in d:
+            cp, cpp = creado(p), creado(pp)
+            if cp and cpp and cp + 1 < cpp:
+                d[p] = (0, n, c)
+                continue
         hijos[pp].append(p)
     yo = set()
     p = os.getpid()

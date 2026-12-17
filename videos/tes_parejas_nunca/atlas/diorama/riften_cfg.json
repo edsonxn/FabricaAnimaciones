@@ -1,0 +1,41 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/riften_tamriel.json"
+ ],
+ "agua_z": 10624,
+ "agua_semilla": [
+  [
+   164000,
+   -96400
+  ],
+  [
+   168000,
+   -92000
+  ]
+ ],
+ "centro": [
+  173600,
+  -96400
+ ],
+ "uv": [
+  0.877,
+  0.787
+ ],
+ "k": 0.000219,
+ "D": 75,
+ "radio": 6200,
+ "caja_m": 9000,
+ "exag": 1.3,
+ "zocalo": 0.35,
+ "salida": "videos/tes_recompensas_nunca/atlas/diorama/riften",
+ "px": 768,
+ "semilla": 7,
+ "ruido": 0.16,
+ "paleta": {
+  "pasto": "#8f7840",
+  "tierra": "#6e5a3c",
+  "roca": "#6f6a62",
+  "nieve": "#e8ecf0",
+  "nieve_z": 16500
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.8,
+   3
+  ],
+  [
+   14.06,
+   3
+  ]
+ ],
+ "focoRango": 0.2,
+ "ambientacion": true,
+ "sol": [
+  -60,
+  30,
+  -50
+ ],
+ "estrella": "«te deja la vista verde durante horas» → velo verde en ondas sobre el mapa; caballo, vaca y perro se relevan en tu lado → velo_verde (capa nueva) → principio 2",
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 14.06,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": [
+    [
+     0.0,
+     0.22
+    ],
+    [
+     14.06,
+     0.2
+    ]
+   ]
+  },
+  {
+   "tipo": "cara_medalla",
+   "u": 0.8247,
+   "v": 0.2562,
+   "dy": 2.0,
+   "alto": 9.0,
+   "imagen": "/videos/tes_parejas_nunca/atlas/img/brelyna_cara.png",
+   "nombre": "BRELYNA MARYON",
+   "aro": "#e2b54a",
+   "t0": 0.6,
+   "t1": 14.56
+  },
+  {
+   "tipo": "letrero",
+   "texto": "PRÁCTICA DE HECHIZOS",
+   "estilo": "tinta",
+   "entrada": "escribe",
+   "u": 0.7347,
+   "v": 0.3262,
+   "dy": 1.2,
+   "t0": 3.32,
+   "t1": 6.88,
+   "px": 54
+  },
+  {
+   "tipo": "velo_verde",
+   "u": 0.7147,
+   "v": 0.2212,
+   "dy": 0.2,
+   "radio": 16,
+   "t0": 6.83,
+   "crece": 1.1,
+   "pulsos": [
+    9.22,
+    10.96
+   ],
+   "t1": 15.06,
+   "estrella": "«te deja la vista verde durante horas» → un velo verde de hechizo se derrama en ondas sobre el mapa y lo tiñe → velo_verde (capa nueva) → principio 2"
+  },
+  {
+   "tipo": "letrero",
+   "texto": "VISTA VERDE · HORAS",
+   "estilo": "mision",
+   "entrada": "zoom",
+   "u": 0.7347,
+   "v": 0.3262,
+   "dy": 1.2,
+   "t0": 7.08,
+   "t1": 15.06,
+   "px": 58
+  },
+  {
+   "tipo": "cara_medalla",
+   "u": 0.6447,
+   "v": 0.2862,
+   "dy": 2.4,
+   "alto": 9.0,
+   "imagen": "/videos/tes_parejas_nunca/atlas/img/caballo.png",
+   "nombre": "CABALLO",
+   "aro": "#3cff6a",
+   "t0": 10.96,
+   "t1": 12.01
+  },
+  {
+   "tipo": "cara_medalla",
+   "u": 0.6447,
+   "v": 0.2862,
+   "dy": 2.4,
+   "alto": 9.0,
+   "imagen": "/videos/tes_parejas_nunca/atlas/img/vaca.png",
+   "nombre": "VACA",
+   "aro": "#3cff6a",
+   "t0": 11.96,
+   "t1": 12.91
+  },
+  {
+   "tipo": "cara_medalla",
+   "u": 0.6447,
+   "v": 0.2862,
+   "dy": 2.4,
+   "alto": 9.0,
+   "imagen": "/videos/tes_parejas_nunca/atlas/img/perro.png",
+   "nombre": "PERRO",
+   "aro": "#3cff6a",
+   "t0": 12.86,
+   "t1": 14.51
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.7347,
+   "v": 0.2462,
+   "dist": 50,
+   "incl": 54,
+   "giro": -18
+  },
+  {
+   "t": 3.42,
+   "u": 0.7347,
+   "v": 0.2462,
+   "dist": 44,
+   "incl": 52,
+   "giro": -4
+  },
+  {
+   "t": 10.76,
+   "u": 0.7347,
+   "v": 0.2462,
+   "dist": 42,
+   "incl": 50,
+   "giro": 8
+  },
+  {
+   "t": 14.06,
+   "u": 0.7347,
+   "v": 0.2462,
+   "dist": 41,
+   "incl": 50,
+   "giro": 12
+  }
+ ]
+}

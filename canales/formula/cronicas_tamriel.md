@@ -5,6 +5,21 @@
 
 **SIN SHORTS EN TAMRIEL (el usuario, 18-nov-2026: «en Tamriel no debería haber short»; ya había borrado `tes_embry_short` el 17-nov):** no se proponen, producen ni suben Shorts para este canal; solo largos. Las propuestas viejas de «+ Short vertical» de abajo quedan anuladas.
 
+## LECCIONES DE RETENCIÓN (análisis semanal §R77)
+**17-dic-2026** (`canales/analisis/cronicas_tamriel/2026-12-17.md`; 5 videos, n pequeño):
+- Gancho 24-36 pp/min en 30 s; con Atlas en el segundo 0 (diálogos) 0,79 a 30 s; con 17 s de gameplay + promesa y el Atlas a los 17 s (tesoros) 0,834, el mejor → Atlas del gancho a los ~20 s.
+- El primer puesto (1:00-2:10) es de los 5 peores minutos en 4 de 5 → el más visual y corto, remate en ≤ 40 s, sin contexto ni instrucciones.
+- Comentarios: tarjeta suelta dentro del punto ×0,32 su alrededor, crítica con burla ×0,73, GRACIAS en bloque ×1,55; bloques de 3-5 nombres = el peor tramo de su minuto.
+- Aguantan los remates de una línea («Skyrim, en una frase»); echan las citas largas y las instrucciones repetidas («Cómo hacerlo bien:» ×20).
+- Tomas Atlas del principio de 8-10 s pegadas una tras otra pierden 2-3 pp/min más que su alrededor; a mitad de video el Atlas no hunde.
+- Brasil (pt-BR) es el país que más retiene (52,5 %); España 4 pp menos que México.
+
+## FÓRMULA VIGENTE — 17-dic-2026 (RGC §R45; ideas del 16-dic, métricas 90/28 d del 17-dic, 27 comentarios nuevos)
+- 28 d: 160,0 mil vistas · 48,0 % visto · +859 netos (5,4 por 1 000 vistas) · 7 860 subs. Advertencia a hoy: NUNCA 28,9 mil · PIERDES 23,2 mil · builds 21,1 mil · HACES MAL 17,0 mil; descubrimiento (tesoros 7,7 mil, diálogos 6,0 mil) retiene ≈ 50 % pero con menos impresiones; recompensas NUNCA 4,8 mil en ~1 d.
+- Fuera (60 d): builds (Longbrow ×12,9 / ×8,2), «lo haces MAL» con tema concreto (SmackerUnknown «Fighting Draugr WRONG» ×3,1, «Wasting Perk Points» ×2,2), curiosidades de PERSONAJES (Skyrimloji «How OLD are these characters» ×3,0, Vault Boy NPC ×5,5 / ×2,4).
+- **Elegido (17-dic, sin el usuario, §R79): «15 PAREJAS de Skyrim con las que NUNCA debes casarte»** (52 car.) → `videos/tes_parejas_nunca/`, para el sáb 19-dic 12:00. Polaridad NUNCA (el motor) × tema nuevo y concreto (el matrimonio, nunca tocado) × pedido repetido de esposos (@cesarurena189 11-dic, @eumirponcedeleonalcaraz4585 16-dic) × personajes (Skyrimloji/Vault Boy). Cada pareja vive en un sitio → Atlas natural.
+- Fila: builds 2 (sin repetir las 10 de `tes_builds_rotas`; 277 búsquedas «build»), tops de hechizos (pedido), voces por raza (pedido).
+
 ## Actualización 11-dic-2026 (R45 vigente: fórmula del 8-dic, 3 días; sin `ideas --actualizar`)
 Datos: `yt metricas cronicas_tamriel 90` → `canales/metricas/cronicas_tamriel_2026-12-11.json`; `yt comentarios` (33 nuevos desde el 8-dic).
 - 90 d: 324 802 vistas · 46,5 % visto · 7 690 subs (+100 en 3 d). Búsquedas iguales («skyrim» 2 156, bloque IA/Mantella ~730, builds 227, serana 71).

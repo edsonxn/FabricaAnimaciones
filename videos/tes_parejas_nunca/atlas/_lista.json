@@ -1,0 +1,74 @@
+[
+ {
+  "id": "at_gancho",
+  "de": 16.56,
+  "a": 36.46,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_gancho.mp4"
+ },
+ {
+  "id": "at_p15",
+  "de": 83.192,
+  "a": 102.293,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p15.mp4"
+ },
+ {
+  "id": "at_p14",
+  "de": 118.797,
+  "a": 132.857,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p14.mp4"
+ },
+ {
+  "id": "at_p13",
+  "de": 183.075,
+  "a": 202.975,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p13.mp4"
+ },
+ {
+  "id": "at_p12",
+  "de": 229.982,
+  "a": 248.345,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p12.mp4"
+ },
+ {
+  "id": "at_p11",
+  "de": 280.632,
+  "a": 300.366,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p11.mp4"
+ },
+ {
+  "id": "at_p11b",
+  "de": 309.13,
+  "a": 321.151,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p11b.mp4"
+ },
+ {
+  "id": "at_p10",
+  "de": 342.383,
+  "a": 362.283,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p10.mp4"
+ },
+ {
+  "id": "at_p9",
+  "de": 388.62,
+  "a": 399.29,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p9.mp4"
+ },
+ {
+  "id": "at_p8",
+  "de": 457.395,
+  "a": 472.878,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p8.mp4"
+ },
+ {
+  "id": "at_p7",
+  "de": 495.675,
+  "a": 507.616,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p7.mp4"
+ },
+ {
+  "id": "at_p6",
+  "de": 552.735,
+  "a": 565.532,
+  "mp4": "videos/tes_parejas_nunca/atlas/render/at_p6.mp4"
+ }
+]

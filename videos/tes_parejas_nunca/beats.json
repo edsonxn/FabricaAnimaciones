@@ -1,0 +1,874 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.148,
+  "tipo": "video",
+  "texto": "En Skyrim no existe el divorcio. Y si tu pareja muere, no te puedes volver a casar. Nunca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.148,
+  "t1": 15.896,
+  "tipo": "video",
+  "texto": "El código para una segunda boda está dentro del juego. Lo escribieron, y nunca lo conectaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 15.896,
+  "t1": 26.8,
+  "tipo": "video",
+  "texto": "Así que con quién te casas es la decisión más permanente de toda tu partida. Hoy, quince parejas de Skyrim con las que nunca debes casarte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.8,
+  "t1": 37.723,
+  "tipo": "video",
+  "texto": "Y al final, la única que sí. Y quédate hasta el número uno: solo se casa contigo si antes matas a alguien por ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 37.723,
+  "t1": 42.803,
+  "tipo": "video",
+  "texto": "Todo empieza en Riften. Maramal, el sacerdote del templo de Mara,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.803,
+  "t1": 51.72,
+  "tipo": "video",
+  "texto": "te vende el amuleto por doscientas monedas. Y aunque lo encuentres en otro sitio, nadie se casa contigo hasta que hablas con él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.72,
+  "t1": 60.4,
+  "tipo": "video",
+  "texto": "Lo que ganas: tu pareja abre una tienda que te da cien monedas al día, te cocina una vez al día, y si duermes a su lado,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.4,
+  "t1": 68.977,
+  "tipo": "video",
+  "texto": "aprendes un quince por ciento más rápido durante ocho horas. Y si tu pareja muere, te llega una carta con su herencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.977,
+  "t1": 76.494,
+  "tipo": "video",
+  "texto": "Con el impuesto del jarl ya cobrado. Apréndete esas tres cosas: tienda, comida y cama.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.494,
+  "t1": 85.902,
+  "tipo": "video",
+  "texto": "Porque la mitad de esta lista te las quita. Número quince. Onmund. El mago nórdico del Colegio de Hibernalia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.902,
+  "t1": 95.473,
+  "tipo": "video",
+  "texto": "Le recuperas su amuleto, y se enamora. El problema: ya casado, cada vez que llegas a casa te saluda con lo mismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.473,
+  "t1": 102.385,
+  "tipo": "video",
+  "texto": "«No debimos perturbar Saarthal». Y lo repite cada pocos minutos. Para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.385,
+  "t1": 109.545,
+  "tipo": "video",
+  "texto": "Nicolás nos cuenta que ya hizo Saarthal, y que ya no tiene arreglo. Nicolás, Onmund tampoco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 109.545,
+  "t1": 120.337,
+  "tipo": "video",
+  "texto": "Él también estuvo ahí, y te lo va a recordar el resto de tu vida. Número catorce. Brelyna Maryon. También del Colegio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.337,
+  "t1": 127.517,
+  "tipo": "video",
+  "texto": "Para enamorarla, la dejas practicar hechizos contigo. El primero te deja la vista verde durante horas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.517,
+  "t1": 139.779,
+  "tipo": "video",
+  "texto": "Y si insistes, te convierte en caballo, en vaca y en perro. Y ya casada, cada vez que la despides, te dice que vuelve al Colegio. Aunque viva en tu casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 139.779,
+  "t1": 145.731,
+  "tipo": "video",
+  "texto": "Y hasta que no terminas El Ojo de Magnus, te sigue hablando como si fuera tu compañera de clase.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.731,
+  "t1": 154.721,
+  "tipo": "video",
+  "texto": "La relación empezó contigo convertido en vaca. Y ella ni siquiera se queda. Ander dice que tomó demasiado rápido las armas del Colegio,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.721,
+  "t1": 164.121,
+  "tipo": "video",
+  "texto": "y que no volverá a cometer ese error. Ander, del Colegio también salen parejas. Y con esta, el error no se arregla esperando:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.121,
+  "t1": 171.05,
+  "tipo": "video",
+  "texto": "se arregla siendo vaca. Número trece. Sondas Drenim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.05,
+  "t1": 181.455,
+  "tipo": "video",
+  "texto": "Un elfo oscuro del Cruce de Agua Oscura, en la Marca Oriental. Le entregas una carta a Quinto Navale en Ventalia, y ya puedes casarte con él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.455,
+  "t1": 189.255,
+  "tipo": "video",
+  "texto": "Lo que no te dicen: Sondas cuida de Hrefna, una niña del pueblo. Y la niña lo busca donde esté.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.255,
+  "t1": 196.26,
+  "tipo": "video",
+  "texto": "Así que te casas, y de vez en cuando aparece una niña en tu casa. Que no adoptaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.26,
+  "t1": 206.665,
+  "tipo": "video",
+  "texto": "Y Sondas habla de un amigo elfo llamado Meieran. Que no existe en ninguna parte del juego. Abraham estaba jugando a Morrowind cuando pensó en esto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 206.665,
+  "t1": 217.93,
+  "tipo": "video",
+  "texto": "y nos pregunta si hay más casos así. Abraham, hay quince. Y este viene de tu Morrowind, con hijastra y con un amigo imaginario.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 217.93,
+  "t1": 222.32,
+  "tipo": "video",
+  "texto": "Número doce. Angrenor Antaño Honrado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.32,
+  "t1": 232.622,
+  "tipo": "video",
+  "texto": "Es el único mendigo de Skyrim con el que te puedes casar, en Ventalia. Le das una moneda, y ya te quiere. La boda más barata del juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.622,
+  "t1": 238.353,
+  "tipo": "video",
+  "texto": "Pero ya casado, te sigue pidiendo limosna. En tu propia casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 238.353,
+  "t1": 248.495,
+  "tipo": "video",
+  "texto": "Y después de Inocencia perdida, lleva encima la llave de la casa Aretino, porque iba a mudarse ahí. Esa parte del guion se quedó a medias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.495,
+  "t1": 260.43,
+  "tipo": "video",
+  "texto": "Y su herida de guerra cambia según el día: unas veces le atravesaron el pecho, y otras, la espalda. Lo único que no cambia es la mano extendida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 260.43,
+  "t1": 266.421,
+  "tipo": "video",
+  "texto": "Roberto nos dejó su crítica en tres palabras: «Basura de IA».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.421,
+  "t1": 277.93,
+  "tipo": "video",
+  "texto": "Roberto, Angrenor también te pide con tres palabras. Pero por lo menos da las gracias. Y por una moneda, hasta se casa contigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 277.93,
+  "t1": 283.232,
+  "tipo": "video",
+  "texto": "Número once. Ysolda. La chica del mercado de Carrera Blanca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.232,
+  "t1": 293.744,
+  "tipo": "video",
+  "texto": "Le llevas un colmillo de mamut, y está lista para casarse. Lo que casi nadie sabe: Ysolda trafica savia de Árbol Somnoliento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 293.744,
+  "t1": 300.428,
+  "tipo": "video",
+  "texto": "Si encuentras muerto a su proveedor, te la compra a ciento cincuenta monedas cada una.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.428,
+  "t1": 309.21,
+  "tipo": "video",
+  "texto": "Y si la llevas a vivir contigo, después de la batalla por Carrera Blanca vuelve sola a su casa. Y la tienes que mudar otra vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.21,
+  "t1": 321.213,
+  "tipo": "video",
+  "texto": "Y si ya es tu esposa, en Una noche inolvidable te sigue recordando el anillo que le compraste. Para casarte con otra. Con Moira, que resulta ser una bruja medio pájaro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 321.213,
+  "t1": 328.953,
+  "tipo": "video",
+  "texto": "José lleva jugando desde que le regalaron la Xbox trescientos sesenta, y dice que todavía no sabía muchas cosas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.953,
+  "t1": 337.93,
+  "tipo": "video",
+  "texto": "José, en todos esos años, la chica dulce del mercado vendía droga. Bienvenido al canal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 337.93,
+  "t1": 345.056,
+  "tipo": "video",
+  "texto": "Número diez. Mjoll la leona. La guerrera de Riften. Le traes su espada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.056,
+  "t1": 353.606,
+  "tipo": "video",
+  "texto": "la Cercenadora sombría, y ya puedes casarte con ella. Pero no te casas con una persona: te casas con dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 353.606,
+  "t1": 362.543,
+  "tipo": "video",
+  "texto": "Aerin, el que la rescató, la sigue a todas partes. Y si te la llevas a tu casa, Aerin se muda también.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 362.543,
+  "t1": 371.863,
+  "tipo": "video",
+  "texto": "Y esa casa que ella tiene en Riften, en realidad, es la casa de Aerin. Él te entrega a la novia, y después se queda a cenar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 371.863,
+  "t1": 379.059,
+  "tipo": "video",
+  "texto": "Todas las noches. Racing escribe que después de tantas horas uno cree que ya lo sabe todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.059,
+  "t1": 388.7,
+  "tipo": "video",
+  "texto": "Racing, ¿sabías que con Mjoll el paquete trae acompañante? Número nueve. Camila Valerio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 388.7,
+  "t1": 396.34,
+  "tipo": "video",
+  "texto": "La de Cauce Boscoso, la primera que conoce casi todo el mundo. Le recuperas la garra dorada a su hermano Lucano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.34,
+  "t1": 406.519,
+  "tipo": "video",
+  "texto": "y ya puedes pedirle matrimonio. Viene con dos exnovios: Faendal y Sven. Y los dos la siguen visitando en tu casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 406.519,
+  "t1": 413.759,
+  "tipo": "video",
+  "texto": "Si te quedas a vivir en Cauce Boscoso, puede no abrir nunca su tienda. Adiós a las cien monedas al día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.759,
+  "t1": 422.059,
+  "tipo": "video",
+  "texto": "Y si matas a Lucano para que ella herede el negocio, ya no se casa contigo. Y si tienes una casa construida de Hearthfire,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.059,
+  "t1": 432.871,
+  "tipo": "video",
+  "texto": "puede negarse a mudarse. Y después ya no se lo puedes volver a pedir. Mario es nuevo en Skyrim, y dice que es un juego hermoso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 432.871,
+  "t1": 438.711,
+  "tipo": "video",
+  "texto": "Mario, Camila va a ser de las primeras personas que conozcas. Es hermosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.711,
+  "t1": 445.762,
+  "tipo": "video",
+  "texto": "Pero lee este número dos veces. Número ocho. Anwen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 445.762,
+  "t1": 457.475,
+  "tipo": "video",
+  "texto": "Sacerdotisa del templo de Dibella, la diosa del amor, en Markarth. Te casas con ella después de El corazón de Dibella. Y con su compañera Orla pasa lo mismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.475,
+  "t1": 464.619,
+  "tipo": "video",
+  "texto": "Le pides que se mude, y puede quedarse en el templo para siempre. Y en el templo no hay camas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 464.619,
+  "t1": 472.99,
+  "tipo": "video",
+  "texto": "Te casas con la sacerdotisa de la diosa del amor. Y nunca puedes dormir a su lado. Adiós al quince por ciento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.99,
+  "t1": 485.43,
+  "tipo": "video",
+  "texto": "Y en el mismo templo trabaja Senna, la que en Una noche inolvidable te cuenta que entraste borracho, balbuceando algo sobre una boda. O sobre una cabra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 485.43,
+  "t1": 492.741,
+  "tipo": "video",
+  "texto": "Número siete. Benor. El guardia de Morthal. Le apuestas cien monedas a puñetazos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.741,
+  "t1": 501.555,
+  "tipo": "video",
+  "texto": "le ganas, y te respeta. Presume de ser un luchador increíble. Pero su casa es el cuartel de la guardia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 501.555,
+  "t1": 507.837,
+  "tipo": "video",
+  "texto": "Y en el cuartel no tiene llave para entrar, ni una cama libre para él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.837,
+  "t1": 515.43,
+  "tipo": "video",
+  "texto": "Le ganaste a golpes, te casaste, y vives con alguien que no tiene ni dónde dormir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.43,
+  "t1": 525.461,
+  "tipo": "video",
+  "texto": "Crimson dice que la IA la aguanta, pero que respondemos los comentarios con ella, y que encima los metemos en un puesto que no tiene nada que ver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.461,
+  "t1": 537.93,
+  "tipo": "video",
+  "texto": "Crimson, tu comentario es del video anterior, y no tiene nada que ver con Benor. Y aquí está. Por cierto, Benor tampoco tiene nada que ver con su casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 537.93,
+  "t1": 543.145,
+  "tipo": "video",
+  "texto": "Número seis. Jordis la Espadachina. Tu edecán en Soledad,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 543.145,
+  "t1": 552.815,
+  "tipo": "video",
+  "texto": "la de la Mansión Espira Orgullosa. Ya vive contigo. Ya te protege. Casarse parece lo más fácil del mundo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 552.815,
+  "t1": 560.985,
+  "tipo": "video",
+  "texto": "Y es la trampa: con tu propia edecán, el bono de dormir juntos se rompe. Decirle que vivan en tu casa no sirve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 560.985,
+  "t1": 571.642,
+  "tipo": "video",
+  "texto": "Tienes que elegir su casa. Que es la misma casa. Y si adoptaste niños con Hearthfire, la opción de vivir en su casa ni siquiera aparece.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 571.642,
+  "t1": 577.93,
+  "tipo": "video",
+  "texto": "Te casas con tu guardaespaldas, y el juego no sabe de quién es la mansión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 577.93,
+  "t1": 588.512,
+  "tipo": "video",
+  "texto": "Número cinco. Uthgerd la Indómita. En La yegua abanderada, en Carrera Blanca. Le ganas a puñetazos, y te sigue.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 588.512,
+  "t1": 594.372,
+  "tipo": "video",
+  "texto": "Nunca duerme en su propia casa, así que el bono de dormir juntos ahí es imposible.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 594.372,
+  "t1": 603.835,
+  "tipo": "video",
+  "texto": "Y si cometes un crimen en Carrera Blanca, o estás cerca cuando muere un vecino en un ataque de dragón, puede atacarte al entrar a la posada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.835,
+  "t1": 611.147,
+  "tipo": "video",
+  "texto": "Y como seguidora, a veces desaparece. Y mientras tanto, no puedes llevar a nadie más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 611.147,
+  "t1": 621.078,
+  "tipo": "video",
+  "texto": "Lo bueno: su casa es de las primeras casas gratis del juego. Lo malo: ella no duerme ahí. Te ganó el corazón a golpes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 621.078,
+  "t1": 628.72,
+  "tipo": "video",
+  "texto": "Y te sigue ganando a golpes. Un momento. Somos siete mil ochocientos sesenta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 628.72,
+  "t1": 637.971,
+  "tipo": "video",
+  "texto": "camino de diez mil. Y de cada siete personas que ven esto, seis no están suscritas. Suscribirte es como casarte en Skyrim,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 637.971,
+  "t1": 645.901,
+  "tipo": "video",
+  "texto": "pero sin trampa: si te arrepientes, sí te puedes ir. Número cuatro. Revyn Sadri.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.901,
+  "t1": 655.381,
+  "tipo": "video",
+  "texto": "El dueño de Artículos Usados de Sadri, en Ventalia. Para enamorarlo, tienes que entrar en su tienda y esconderle el anillo robado de Viola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.381,
+  "t1": 663.423,
+  "tipo": "video",
+  "texto": "Sí: un delito. Y es él o Viola. Si le plantas el anillo, Viola ya no se casa contigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 663.423,
+  "t1": 672.758,
+  "tipo": "video",
+  "texto": "Y si le cuentas la verdad a Viola, Revyn tampoco. Ya casado, puede dejar de venderte cosas, y de entrenarte en Elocuencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 672.758,
+  "t1": 681.278,
+  "tipo": "video",
+  "texto": "Y su tienda a veces está cerrada con llave en horario: si entras, es allanamiento. Y aunque viva contigo en otra casa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 681.278,
+  "t1": 689.878,
+  "tipo": "video",
+  "texto": "te sigue hablando como si estuviera detrás del mostrador. El entrenador de Elocuencia te convenció de cometer un delito para enamorarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.878,
+  "t1": 698.356,
+  "tipo": "video",
+  "texto": "Es buenísimo en lo suyo. Número tres. Vilkas. Compañero de Jorrvaskr, en Carrera Blanca,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 698.356,
+  "t1": 705.595,
+  "tipo": "video",
+  "texto": "y entrenador maestro de mandobles. Terminas la historia de los Compañeros, y te puedes casar con él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.595,
+  "t1": 716.96,
+  "tipo": "video",
+  "texto": "Vilkas es hombre lobo. Y aun así, si te transformas en hombre lobo cerca de él, puede atacarte. Y si vives en su casa, no puedes dormir en su cama.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 716.96,
+  "t1": 723.623,
+  "tipo": "video",
+  "texto": "Y si tienes una recompensa, te persigue como un guardia. Aunque ya la hayas pagado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 723.623,
+  "t1": 731.303,
+  "tipo": "video",
+  "texto": "Carlos dice que ser hombre lobo es lo mejor de Skyrim, y que no se cura por el miserable bono de dormir con su esposa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 731.303,
+  "t1": 740.43,
+  "tipo": "video",
+  "texto": "Carlos, con Vilkas tienes las dos cosas resueltas: la cama no la puedes usar, y al primer aullido te ataca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 740.43,
+  "t1": 750.022,
+  "tipo": "video",
+  "texto": "Número dos. Taarie. La sastra de Ropajes Radiantes, en Soledad. Es la única alta elfa con la que te puedes casar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.022,
+  "t1": 757.874,
+  "tipo": "video",
+  "texto": "Te pide que luzcas su ropa ante la jarl Elisif. Pero en el juego base, hacerle el favor no basta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 757.874,
+  "t1": 766.369,
+  "tipo": "video",
+  "texto": "Para casarte, necesitas la ventaja de Inversor, Elocuencia setenta, y quinientas monedas para su tienda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 766.369,
+  "t1": 776.388,
+  "tipo": "video",
+  "texto": "Y si antes invertiste con su hermana gemela, Endarie, que comparte la tienda, ya no puedes invertir con Taarie. Y nunca se casa contigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 776.388,
+  "t1": 783.45,
+  "tipo": "video",
+  "texto": "Las dos gemelas tienen exactamente la misma cara. Y las dos te critican la ropa al saludarte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 783.45,
+  "t1": 795.93,
+  "tipo": "video",
+  "texto": "Y si te casas, esas quinientas monedas se pierden: van a un cofre de la tienda que ella deja de usar el día de la boda. Pagaste la dote. Al cofre equivocado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 795.93,
+  "t1": 801.408,
+  "tipo": "video",
+  "texto": "Y el número uno. Muiri. Trabaja en la tienda de pociones de Markarth.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 801.408,
+  "t1": 811.438,
+  "tipo": "video",
+  "texto": "Y es la cliente de una misión de la Hermandad Oscura: El lamento nunca llega. Te pide matar a Alain, el estafador que la engañó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 811.438,
+  "t1": 819.078,
+  "tipo": "video",
+  "texto": "Y hay un objetivo extra: matar también a Nilsine Escudo Quebrado, en Ventalia. Solo si haces el extra,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 819.078,
+  "t1": 828.276,
+  "tipo": "video",
+  "texto": "Muiri se casa contigo. Nilsine era la única hija que le quedaba a Tova. La otra la mató el Carnicero de Ventalia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 828.276,
+  "t1": 834.717,
+  "tipo": "video",
+  "texto": "Tova no lo supera. La encuentras en su cuarto, con una carta de despedida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 834.717,
+  "t1": 844.55,
+  "tipo": "video",
+  "texto": "Y si no habías empezado Sangre y hielo, la misión del Carnicero, puede quedarse imposible de empezar. Y te quedas sin su recompensa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 844.55,
+  "t1": 854.89,
+  "tipo": "video",
+  "texto": "Aunque hay otra ruta para casarte con ella: destruir la Hermandad Oscura, esperar a que muera Bothela, la dueña de la tienda, e invertir con Muiri.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 854.89,
+  "t1": 861.63,
+  "tipo": "video",
+  "texto": "Pero si esa muerte la provocas tú, Muiri te quiere menos. Hasta que la muerte nos separe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 861.63,
+  "t1": 871.637,
+  "tipo": "video",
+  "texto": "La de otros. Y una última trampa, para todas: si tu pareja vive en una casa construida de Hearthfire,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 871.637,
+  "t1": 880.55,
+  "tipo": "video",
+  "texto": "unos bandidos la pueden secuestrar. Y piden cinco mil monedas de rescate. ¿Y con quién sí? Con Farkas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 880.55,
+  "t1": 888.99,
+  "tipo": "video",
+  "texto": "Farkas debía dejar de ser inmortal al terminar los Compañeros, y el juego nunca lo cambia. No se puede morir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 888.99,
+  "t1": 897.05,
+  "tipo": "video",
+  "texto": "Y si tu pareja no puede morir, nunca te quedas viudo para siempre. Es entrenador maestro de armadura pesada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 897.05,
+  "t1": 905.307,
+  "tipo": "video",
+  "texto": "Y como es tu seguidor, el oro que le pagas por entrenarte vuelve a su inventario. Se lo pides, y te lo devuelve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 905.307,
+  "t1": 914.559,
+  "tipo": "video",
+  "texto": "Un guerrero inmortal, que te entrena gratis. Su único defecto: le tiene miedo a las arañas. Nos pidieron este video en los comentarios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 914.559,
+  "t1": 922.859,
+  "tipo": "video",
+  "texto": "¿Con quién te casaste tú, y de qué te arrepientes? Déjalo abajo, que yo los leo todos, uno por uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 922.859,
+  "t1": 931.029,
+  "tipo": "video",
+  "texto": "Suscríbete, que vamos camino de diez mil. Y si te gusta que el mundo se acabe y la gente siga eligiendo mal a su pareja,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 931.029,
+  "t1": 940.0,
+  "tipo": "video",
+  "texto": "Radio Yermo, nuestro canal hermano, es todo Fallout. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

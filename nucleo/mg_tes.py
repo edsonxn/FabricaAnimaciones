@@ -92,6 +92,12 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   selector(titulo, [(etiqueta, frase, i)], retrato, nota)   pastillas de variante (raza, oro, voz): la activa en oro y su frase
   pasaporte(titulo, retrato, nombre, antes, despues, campos, sello)   salvoconducto: colmillos, raza tachada, la nueva a mano, sello
   curriculum(titulo, retrato, [(mérito, i)], rechazo, remate)   solicitud palomeada; la fila rechazada se tacha, la hoja se raja + sello
+  tes_parejas_nunca (17-dic-2026):
+  votos(titulo, retrato, nombre, [(k, nota, i)], remate)   medallón de la pareja + tarjetas TIENDA/COMIDA/CAMA; la perdida se
+                                               apaga, raya roja, candado y nota (la regla visual que se repite por puesto)
+  triangulo(titulo, centro, nombre, [(ruta, nombre, rótulo, i, rojo)], corazon_roto=i)   TÚ ♥ pareja --- los que vienen en el
+                                               paquete (Aerin, exnovios, Viola), rótulo en placa; el corazón puede partirse
+  dote(titulo, [(ruta, concepto, precio, i, rojo)], total=(texto, i))   recibo de boda que se desenrolla; TOTAL con sello
 """
 import math
 import os
@@ -4907,6 +4913,219 @@ def cascada(titulo, disparadores, mazmorras, armas, sello="SE GENERAN A LA VEZ",
                     d = ImageDraw.Draw(im)
                     _candado(d, x1 + 300, ay[i] - 84, 54, HIELO, 255)
                     _texto(d, (x1 + 160, ay[i] + 118), nom.upper(), fuente("Bold Condensed", 32), HIELO, "mm", track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+# ================================================================== tes_parejas_nunca (17-dic-2026): 3 MG nuevos (R48)
+ROSA = (226, 96, 118)
+
+
+def _corazon(d, cx, cy, s, color, a, roto=0.0):
+    """Corazón de ancho ≈ 2s centrado en (cx, cy); roto 0..1 = se parte en dos mitades que se separan."""
+    a = int(max(0, min(255, a)))
+    if a <= 0:
+        return
+    pts = []
+    for k in range(64):
+        t = 2 * math.pi * k / 64
+        x = 16 * math.sin(t) ** 3
+        y = -(13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t))
+        pts.append((x * s / 16, y * s / 16))
+    if roto <= 0:
+        d.polygon([(cx + x, cy + y) for x, y in pts], fill=tuple(color) + (a,), outline=(40, 10, 14, a))
+        return
+    sep = 14 * roto * s / 40
+    for lado in (-1, 1):
+        mitad = [(x, y) for x, y in pts if x * lado >= -0.01]
+        mitad = sorted(mitad, key=lambda p: math.atan2(p[1], p[0] * lado))
+        zz = [(0, -s * .32), (lado * s * .12, -s * .05), (-lado * s * .06, s * .2), (0, s * .62)]
+        poly = mitad + zz[::-1] if lado > 0 else zz + mitad
+        ang = math.radians(10 * roto * lado)
+        rot = [(x * math.cos(ang) - y * math.sin(ang), x * math.sin(ang) + y * math.cos(ang)) for x, y in poly]
+        d.polygon([(cx + lado * sep + x, cy + 6 * roto + y) for x, y in rot], fill=tuple(color) + (a,), outline=(40, 10, 14, a))
+
+
+def _icono_voto(d, k, cx, cy, s, a, color=ORO):
+    """0 = tienda (pila de monedas) · 1 = comida (cuenco humeante) · 2 = cama (cabecera y almohada)."""
+    a = int(a)
+    if k == 0:
+        for j in range(3):
+            _monedas(d, cx - s * .45 + j * s * .45, cy + s * .55, 2 + j, a, r=int(s * .26))
+    elif k == 1:
+        d.chord((cx - s * .7, cy - s * .35, cx + s * .7, cy + s * .75), 0, 180, fill=tuple(color) + (a,), outline=(90, 66, 22, a), width=3)
+        d.rectangle((cx - s * .78, cy + s * .14, cx + s * .78, cy + s * .22), fill=(90, 66, 22, a))
+        for j in (-1, 0, 1):                                        # vapor
+            x = cx + j * s * .3
+            d.line([(x, cy - s * .05), (x - s * .1, cy - s * .3), (x + s * .08, cy - s * .55), (x - s * .05, cy - s * .8)],
+                   fill=HUESO + (int(a * .8),), width=4, joint="curve")
+    else:
+        d.rectangle((cx - s * .85, cy - s * .55, cx - s * .7, cy + s * .6), fill=(120, 86, 40, a))       # cabecera
+        d.rectangle((cx - s * .7, cy + s * .05, cx + s * .85, cy + s * .35), fill=tuple(color) + (a,))   # colchón
+        d.rectangle((cx + s * .72, cy + s * .2, cx + s * .85, cy + s * .6), fill=(120, 86, 40, a))
+        d.rounded_rectangle((cx - s * .65, cy - s * .2, cx - s * .2, cy + s * .05), 8, fill=HUESO + (a,))  # almohada
+        d.rectangle((cx - s * .15, cy - s * .08, cx + s * .85, cy + s * .08), fill=(150, 60, 60, a))      # cobija
+
+
+def votos(titulo, retrato, nombre, pierde=(), remate=None, ancho=1640,
+          votos_=(("TIENDA", "100 monedas al día"), ("COMIDA", "1 al día, casera"), ("CAMA", "+15 % de experiencia, 8 h"))):
+    """«Los tres votos» de cada pareja: medallón con el nombre y tres tarjetas (tienda, comida, cama) que entran en las marcas 0-2.
+    pierde = [(k, nota, i_marca)]: esa tarjeta se apaga a gris, le cae un candado rojo y la nota sale debajo en rojo.
+    La misma regla visual en varios puestos (con su pareja y sus pérdidas): el espectador cuenta lo que le quitan."""
+    h = 520 + (90 if remate else 0)
+    D = 250
+    cw, ch, gap = 330, 330, 34
+    pierde = list(pierde)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        mx, my = M + 50, M + 130
+        _pega(im, _redondo(retrato, D), mx, my, a0)
+        d.ellipse((mx - 5, my - 5, mx + D + 5, my + D + 5), outline=ROSA + (int(255 * a0),), width=5)
+        _corazon(d, mx + D - 30, my + D - 30, 34, ROSA, 255 * _pop(dt - .3, .4) if dt > .3 else 0)
+        _texto(d, (mx + D / 2, my + D + 44), nombre.upper(), fuente("Bold Condensed", 46), HUESO, "mm", 255 * a0, track=2)
+        x0 = mx + D + 70
+        for k, (cab, sub) in enumerate(votos_):
+            ak = _eo((dt - mk[k]) / .35) if k < 3 else 0
+            if ak <= 0:
+                continue
+            x = x0 + k * (cw + gap)
+            y = my - 10 + 40 * (1 - ak)
+            pk = next((p for p in pierde if p[0] == k), None)
+            up = _eo((dt - mk[pk[2]]) / .45) if pk and dt >= mk[pk[2]] else 0
+            fondo = tuple(int(c * (1 - up) + g * up) for c, g in zip((58, 44, 30), (34, 34, 36)))
+            borde = tuple(int(c * (1 - up) + g * up) for c, g in zip(ORO, (90, 90, 92)))
+            d.rounded_rectangle((x, y, x + cw, y + ch), 22, fill=fondo + (int(240 * ak),), outline=borde + (int(255 * ak),), width=4)
+            gris = tuple(int(c * (1 - up) + 110 * up) for c in ORO)
+            _icono_voto(d, k, x + cw / 2, y + 120, 92, 255 * ak * (1 - .55 * up), gris)
+            _texto(d, (x + cw / 2, y + 232), cab, fuente("Bold Condensed", 50), HUESO if up < .5 else GRIS, "mm", 255 * ak, track=3)
+            _texto(d, (x + cw / 2, y + 284), sub, fuente("SemiBold Condensed", 30), HUESO if up < .5 else GRIS, "mm", 230 * ak)
+            if up > 0:
+                d.line((x + 24, y + ch - 24, x + 24 + (cw - 48) * up, y + 24 + (ch - 48) * (1 - up)), fill=SANGRE + (255,), width=10)
+                s = 1 + .8 * (1 - _eo((dt - mk[pk[2]]) / .3))
+                _candado(d, x + cw - 46, y + 46, int(62 * s), SANGRE, 255 * min(1, up * 2))
+                nota = pk[1]
+                f = fuente("Bold Condensed", 34)
+                for j, ln in enumerate(_partir(d, nota.upper(), f, cw + 10)[:2]):
+                    _texto(d, (x + cw / 2, y + ch + 34 + j * 38), ln, f, (255, 120, 104), "mm", 255 * up)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def triangulo(titulo, centro, nombre, lados, corazon_roto=None, remate=None, ancho=1700, alto=None):
+    """Triángulo amoroso: TÚ (silueta dorada) a la izquierda, la pareja al centro unida por un corazón, y los que vienen «en el
+    paquete» a la derecha (cada uno con su línea punteada y su rótulo). lados = [(ruta, nombre, rótulo, i_marca, rojo)].
+    corazon_roto = i_marca: el corazón del centro se parte (Revyn: si se lo cuentas a Viola, ya no se casa contigo)."""
+    h = alto or (600 + (90 if remate else 0) + max(0, len(lados) - 1) * 280)
+    D, d2 = 260, 190
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        cy = M + 130 + (h - 130 - (90 if remate else 0)) / 2 - 20
+        tx, px = M + 220, M + ancho * .5                              # tú y la pareja
+        # tú: silueta dorada en medallón
+        d.ellipse((tx - 110, cy - 110, tx + 110, cy + 110), fill=(40, 32, 22, int(240 * a0)), outline=ORO + (int(255 * a0),), width=5)
+        d.ellipse((tx - 38, cy - 78, tx + 38, cy - 2), fill=ORO + (int(255 * a0),))
+        d.pieslice((tx - 82, cy + 4, tx + 82, cy + 160), 180, 360, fill=ORO + (int(255 * a0),))
+        _texto(d, (tx, cy + 150), "TÚ", fuente("Bold Condensed", 48), ORO, "mm", 255 * a0, track=4)
+        # pareja
+        _pega(im, _redondo(centro, D), px - D / 2, cy - D / 2, a0)
+        d.ellipse((px - D / 2 - 5, cy - D / 2 - 5, px + D / 2 + 5, cy + D / 2 + 5), outline=ROSA + (int(255 * a0),), width=5)
+        _texto(d, (px, cy + D / 2 + 44), nombre.upper(), fuente("Bold Condensed", 46), HUESO, "mm", 255 * a0, track=2)
+        # lazo tú-pareja con corazón
+        ul = _eo((dt - .3) / .5)
+        x1 = tx + 116 + (px - D / 2 - 10 - tx - 116) * ul
+        d.line((tx + 116, cy, x1, cy), fill=ROSA + (230,), width=8)
+        roto = _eo((dt - mk[corazon_roto]) / .5) if corazon_roto is not None and dt >= mk[corazon_roto] else 0
+        _corazon(d, (tx + px) / 2 - 40, cy - 4, 46, ROSA if roto < .5 else (150, 60, 70), 255 * _pop(dt - .6, .4) if dt > .6 else 0, roto)
+        # los del paquete
+        n = len(lados)
+        for j, (ruta, nom, rot, i, rojo) in enumerate(lados):
+            aj = _eo((dt - mk[i]) / .4)
+            if aj <= 0:
+                continue
+            yj = cy + (j - (n - 1) / 2) * (d2 + 90) if n > 1 else cy
+            xj = M + ancho - 70 - d2 / 2 - 30 * (1 - aj)
+            col = SANGRE if rojo else HUESO
+            # línea punteada de la pareja al extra
+            xa, ya, xb, yb = px + D / 2 + 8, cy, xj - d2 / 2 - 8, yj
+            seg = 22
+            L = math.hypot(xb - xa, yb - ya)
+            for s0 in range(0, int(L * aj), seg * 2):
+                u0, u1 = s0 / L, min(L * aj, s0 + seg) / L
+                d.line((xa + (xb - xa) * u0, ya + (yb - ya) * u0, xa + (xb - xa) * u1, ya + (yb - ya) * u1), fill=col + (230,), width=6)
+            _pega(im, _redondo(ruta, d2), xj - d2 / 2, yj - d2 / 2, aj)
+            d.ellipse((xj - d2 / 2 - 4, yj - d2 / 2 - 4, xj + d2 / 2 + 4, yj + d2 / 2 + 4), outline=col + (int(255 * aj),), width=4)
+            _texto(d, (xj, yj + d2 / 2 + 30), nom.upper(), fuente("Bold Condensed", 36), HUESO, "mm", 255 * aj, track=2)
+            # rótulo en placa opaca sobre la línea
+            f = fuente("Bold Condensed", 32)
+            mxl, myl = (xa + xb) / 2, (ya + yb) / 2 - 34
+            w = _ancho_track(d, rot.upper(), f, 2) + 34
+            d.rounded_rectangle((mxl - w / 2, myl - 24, mxl + w / 2, myl + 24), 10, fill=(col if rojo else (58, 44, 30)) + (int(240 * aj),))
+            _texto(d, (mxl, myl), rot.upper(), f, BLANCO if rojo else ORO, "mm", 255 * aj, track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def dote(titulo, filas, total=None, remate=None, ancho=1180):
+    """El recibo de la boda: un ticket de papel que se desenrolla hacia abajo; cada fila (retrato chico, concepto, precio) se
+    imprime en su marca, la última puede ir en rojo; al final TOTAL con sello. filas = [(ruta|None, concepto, precio, i, rojo)];
+    total = (texto, i_marca). El precio puede ser «1 moneda», «500 + Inversor» o «una vida»."""
+    n = len(filas)
+    fh = 112
+    h = 200 + fh * n + (120 if total else 20) + (100 if remate else 0)
+    PAP, TINTA = (236, 228, 206), (44, 34, 26)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 140, M + ancho - 140
+        y0 = M + 108
+        vis = [k for k, f_ in enumerate(filas) if dt >= mk[f_[3]]]
+        hasta = y0 + 40 + fh * (len(vis))
+        if total and dt >= mk[total[1]]:
+            hasta += 110
+        yb = y0 + 30 + (hasta - y0 - 30) * _eo(dt / .5) if dt < .5 else hasta
+        # papel con borde dentado abajo
+        d.rectangle((x0, y0, x1, yb), fill=PAP + (250,))
+        for x in range(int(x0), int(x1), 24):
+            d.polygon([(x, yb), (x + 12, yb + 14), (x + 24, yb)], fill=PAP + (250,))
+        _texto(d, ((x0 + x1) / 2, y0 + 22), "· · · RECIBO DE BODA · · ·", fuente("SemiBold Condensed", 28), TINTA, "mm", 255, track=3)
+        for j, k in enumerate(vis):
+            ruta, con, pre, i, rojo = filas[k]
+            ak = _eo((dt - mk[i]) / .3)
+            y = y0 + 48 + fh * j
+            col = SANGRE if rojo else TINTA
+            if ruta:
+                r = _retrato(ruta, 86, 86)
+                _pega(im, r, x0 + 26, y + 6, ak)
+            tx = x0 + (130 if ruta else 30)
+            f = fuente("SemiBold Condensed", 40)
+            _texto(d, (tx, y + 50), con, f, col, "lm", 255 * ak)
+            fp = fuente("Bold Condensed", 46)
+            _texto(d, (x1 - 30, y + 50), pre.upper(), fp, col, "rm", 255 * ak)
+            wc = d.textlength(con, font=f)
+            wp = d.textlength(pre.upper(), font=fp)
+            for x in range(int(tx + wc + 16), int(x1 - 46 - wp), 14):           # puntitos de relleno
+                d.ellipse((x, y + 52, x + 4, y + 56), fill=TINTA + (int(150 * ak),))
+            if j < len(vis) - 1:
+                d.line((x0 + 20, y + fh - 6, x1 - 20, y + fh - 6), fill=TINTA + (60,), width=2)
+        if total and dt >= mk[total[1]]:
+            yt = y0 + 48 + fh * len(vis) + 20
+            d.line((x0 + 20, yt - 12, x1 - 20, yt - 12), fill=TINTA + (200,), width=4)
+            u = _eo((dt - mk[total[1]]) / .3)
+            _texto(d, (x0 + 30, yt + 36), "TOTAL", fuente("Bold Condensed", 50), TINTA, "lm", 255 * u, track=3)
+            _sello(im, x1 - 200, yt + 38, total[0].upper(), min(1.0, (dt - mk[total[1]]) / .6), tam=46, giro=-8)
         _remate(d, M, ancho, h, remate, dt, mk)
         return _salida(im, dt)
     return fn

@@ -1,0 +1,786 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.311,
+  "tipo": "video",
+  "texto": "En Origins caminan tres robots gigantes. Pero fuera del mapa, entre la niebla, hay un cuarto. Tirado en el suelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.311,
+  "t1": 17.583,
+  "tipo": "video",
+  "texto": "Nadie sabe quién lo derribó. Una pantalla que marca ochocientos cuarenta y siete punto cero uno. Un dibujo que pregunta:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.583,
+  "t1": 25.43,
+  "tipo": "video",
+  "texto": "¿quién demonios eres? Y una ciudad entera en blanco y negro, que nadie sabe devolver al color.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.43,
+  "t1": 36.88,
+  "tipo": "video",
+  "texto": "En septiembre de dos mil veintiséis cayeron los últimos cifrados confirmados de los Zombies. El de The Giant llevaba tres mil novecientos cincuenta y ocho días sin romperse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 36.88,
+  "t1": 42.68,
+  "tipo": "video",
+  "texto": "Así que ya no queda nada por resolver. Error. Expediente ciento cuarenta y uno:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.68,
+  "t1": 50.43,
+  "tipo": "video",
+  "texto": "veinte misterios que siguen ahí, en el juego, a la vista. Y que NADIE ha resuelto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.43,
+  "t1": 59.332,
+  "tipo": "video",
+  "texto": "Número veinte. El zombi verde de Black Ops 7. En algunas rondas especiales, un zombi que estaba dormido, o comiendo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.332,
+  "t1": 67.121,
+  "tipo": "video",
+  "texto": "despierta envuelto en un brillo y un humo verdes. Y empieza a correr un temporizador de treinta segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.121,
+  "t1": 77.933,
+  "tipo": "video",
+  "texto": "Lo han matado con todo tipo de armas. Lo han perseguido por el mapa. Lo han dejado vivir hasta el final. Cuando el reloj llega a cero, no pasa nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.933,
+  "t1": 86.294,
+  "tipo": "video",
+  "texto": "Treyarch no lo ha explicado. El zombi, tampoco. En el diecinueve, las pantallas de Five.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.294,
+  "t1": 96.895,
+  "tipo": "video",
+  "texto": "En la sala de guerra del Pentágono, si apagas a la fuerza la luz del mapa, las pantallas rojas muestran una cifra: ochocientos cuarenta y siete punto cero uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 96.895,
+  "t1": 103.337,
+  "tipo": "video",
+  "texto": "Se ha probado como coordenada, como fecha y como frecuencia de radio. Ninguna encaja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.337,
+  "t1": 110.43,
+  "tipo": "video",
+  "texto": "Dieciséis años después, es el número más visto, y menos entendido, del Pentágono.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 110.43,
+  "t1": 122.113,
+  "tipo": "video",
+  "texto": "Número dieciocho. El panel vacío de The Final Reich. En los Zombies de la Segunda Guerra Mundial, las piezas del arma Tesla se esconden detrás de paneles en las paredes de Mittelburg.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 122.113,
+  "t1": 126.857,
+  "tipo": "video",
+  "texto": "En la plaza del pueblo hay uno igual. Y no tiene nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 126.857,
+  "t1": 135.27,
+  "tipo": "video",
+  "texto": "Un jugador le preguntó a un desarrollador si ese panel escondía algo. Contestó que no le iba a arruinar el hallazgo a la comunidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 135.27,
+  "t1": 145.155,
+  "tipo": "video",
+  "texto": "Nueve años después, el hallazgo sigue sin arruinarse. En el diecisiete, la película que nadie ha podido proyectar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.155,
+  "t1": 157.24,
+  "tipo": "video",
+  "texto": "En el último mapa de Black Ops 3, Revelations, flota un pedazo del viejo Kino der Toten. Su proyector y su pantalla tienen animación y efectos preparados en los archivos del juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 157.24,
+  "t1": 164.685,
+  "tipo": "video",
+  "texto": "Pero justo delante del proyector, dos árboles tapan el haz de luz. Y nadie ha encontrado lo que lo enciende.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.685,
+  "t1": 170.43,
+  "tipo": "video",
+  "texto": "Treyarch construyó un cine, y le plantó un bosque enfrente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.43,
+  "t1": 180.78,
+  "tipo": "video",
+  "texto": "Diego llegó al canal por casualidad, y dice que se quedó enganchado por la voz seductora del locutor. Gracias, Diego. Haré como que no me sonrojé.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.78,
+  "t1": 189.649,
+  "tipo": "video",
+  "texto": "Los locutores no se sonrojan. Número dieciséis. La moneda de Blood of the Dead.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.649,
+  "t1": 199.468,
+  "tipo": "video",
+  "texto": "En Black Ops 4, dentro de la máquina Brew de Blood of the Dead, hay una moneda. La misma máquina sale en Classified, y ahí no hay moneda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 199.468,
+  "t1": 209.368,
+  "tipo": "video",
+  "texto": "Además, en la pasarela salen entre ocho y diez brazos que se pueden golpear. Un probador del juego llegó a confirmar que había una misión secundaria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 209.368,
+  "t1": 214.308,
+  "tipo": "video",
+  "texto": "Nadie ha hecho que la moneda sirva para algo, ni ha dado con el orden de los brazos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.308,
+  "t1": 224.835,
+  "tipo": "video",
+  "texto": "Una moneda en una prisión, y nadie sabe en qué gastarla. En el quince, el blanco y negro de Shadows of Evil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 224.835,
+  "t1": 232.035,
+  "tipo": "video",
+  "texto": "Detrás del ring de boxeo de Morg City hay una pared con fotos de boxeadores. Le disparas a una, la recoges del suelo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.035,
+  "t1": 242.765,
+  "tipo": "video",
+  "texto": "y la ciudad entera se vuelve en blanco y negro. Los textos del juego hablan de una forma de quitarlo. En nueve años, nadie la ha encontrado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 242.765,
+  "t1": 250.189,
+  "tipo": "video",
+  "texto": "Shadows of Evil ya era cine negro. Ahora es cine negro para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 250.189,
+  "t1": 258.993,
+  "tipo": "video",
+  "texto": "Número catorce. La máquina de Pruebas de Cold War. En Black Ops Cold War, la máquina de Pruebas va pasando por una serie de pantallas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.993,
+  "t1": 266.966,
+  "tipo": "video",
+  "texto": "Y una parte de la comunidad cree que, entre ellas, hay un cifrado. Pero nadie ha podido confirmar ni siquiera eso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.966,
+  "t1": 274.856,
+  "tipo": "video",
+  "texto": "Si es un cifrado, es el último que queda en los Zombies. Si no lo es, es una pantalla de carga muy sospechosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 274.856,
+  "t1": 284.44,
+  "tipo": "video",
+  "texto": "El primer misterio de la lista en el que no se sabe ni cuál es la pregunta. En el trece, los dos secretos del desarrollador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 284.44,
+  "t1": 290.94,
+  "tipo": "video",
+  "texto": "Un desarrollador de los Zombies de Infinite Warfare contó que escondió dos Easter eggs que nadie ha encontrado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 290.94,
+  "t1": 301.429,
+  "tipo": "video",
+  "texto": "Uno en el mapa ochentero del campamento en el bosque, y otro en el de la bestia del más allá. Dijo que eran cortos, de uno o dos pasos, y caprichosos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.429,
+  "t1": 309.499,
+  "tipo": "video",
+  "texto": "El mensaje donde lo contó ya no existe. La comunidad ha resuelto Easter eggs de veinte pasos. Estos tienen dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.499,
+  "t1": 316.04,
+  "tipo": "video",
+  "texto": "Y siguen ganando. Número doce. La estantería rota.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 316.04,
+  "t1": 324.928,
+  "tipo": "video",
+  "texto": "En Town, de Black Ops 2, hay una estantería rota. Si cuentas cuántas veces aparece en un mapa tan pequeño, son diez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 324.928,
+  "t1": 335.016,
+  "tipo": "video",
+  "texto": "Y la misma estantería, rota igual, sale en los juegos de Zombies de Treyarch desde World at War, en dos mil ocho, hasta Black Ops 4, en dos mil dieciocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.016,
+  "t1": 342.763,
+  "tipo": "video",
+  "texto": "Diez años con el mismo mueble roto. O es pereza, o es una firma. Treyarch nunca lo aclaró.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.763,
+  "t1": 352.346,
+  "tipo": "video",
+  "texto": "En el once, las armas que están en el juego, y que nadie puede tener. En los archivos de los Zombies de la Segunda Guerra Mundial hay una Tesla mejorada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.346,
+  "t1": 360.449,
+  "tipo": "video",
+  "texto": "con el nombre de ACAC, y una versión más potente de la Bloodthirst. Ninguna de las dos se puede conseguir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 360.449,
+  "t1": 369.992,
+  "tipo": "video",
+  "texto": "Y en la mesa del Tesla, de todas sus luces, la del arma base es la única que está apagada. Nueve años de jugadores mirando un foco apagado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 369.992,
+  "t1": 376.89,
+  "tipo": "video",
+  "texto": "Ni así se enciende. Javole se suscribió, y fue el número cuatrocientos cuarenta y uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 376.89,
+  "t1": 385.42,
+  "tipo": "video",
+  "texto": "Trapito fue el quinientos uno, el día que, según él, el algoritmo le sonrió. E Iván, el quinientos veinte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.42,
+  "t1": 395.14,
+  "tipo": "video",
+  "texto": "El algoritmo no sonríe, Trapito. Pero hoy el expediente va por quinientos treinta y dos. Para monetizar hacen falta mil: faltan unos cuatrocientos setenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.14,
+  "t1": 404.04,
+  "tipo": "video",
+  "texto": "Ese misterio, sí lo podemos resolver. Número diez. El castillo que sobra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.04,
+  "t1": 413.73,
+  "tipo": "video",
+  "texto": "Todos los Easter eggs oficiales de Der Eisendrache están resueltos. Y aun así, el castillo está lleno de pistas que no llevan a ninguna parte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.73,
+  "t1": 423.09,
+  "tipo": "video",
+  "texto": "Tres espadas y una ballesta, con números romanos del uno al tres. Cabezas de ciervo en la biblioteca, y una de ellas es una calavera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 423.09,
+  "t1": 429.9,
+  "tipo": "video",
+  "texto": "Cuervos que miran a la izquierda y a la derecha. Y números del uno al cuatro en el reloj de la torre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.9,
+  "t1": 437.93,
+  "tipo": "video",
+  "texto": "O es un acertijo que nadie ha visto, o es la decoración más sospechosa de Black Ops 3.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 437.93,
+  "t1": 445.43,
+  "tipo": "video",
+  "texto": "En el nueve, los locutores ocultos de Revelations. Cada vez que sale un potenciador, una voz lo anuncia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 445.43,
+  "t1": 454.073,
+  "tipo": "video",
+  "texto": "En los archivos de Revelations hay dos voces más, grabadas para anunciarlos: la del doctor Monty, y la del Hombre Sombra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 454.073,
+  "t1": 462.93,
+  "tipo": "video",
+  "texto": "Están terminadas. Y nada en el mapa las activa. Dos locutores con contrato, y sin turno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 462.93,
+  "t1": 472.78,
+  "tipo": "video",
+  "texto": "barF0G dice que los videos son adictivos, que se suscribió para apoyar, y que el canal se vería mejor si se llamara Expediente ciento quince.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.78,
+  "t1": 482.93,
+  "tipo": "video",
+  "texto": "Lo pensamos. Pero el ciento quince vuelve loco a quien lo toca. El ciento cuarenta y uno, solo a quien lo edita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.93,
+  "t1": 489.81,
+  "tipo": "video",
+  "texto": "Número ocho. La torre del reloj de Mittelburg. En lo alto de la torre hay cuatro bobinas Tesla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 489.81,
+  "t1": 499.369,
+  "tipo": "video",
+  "texto": "En el pueblo, cuatro casas con una teja de cobre cada una. Y tres candelabros: en la juguetería, en la torre y en el pararrayos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.369,
+  "t1": 507.809,
+  "tipo": "video",
+  "texto": "Nada de eso se enciende. Un responsable de Sledgehammer llegó a hablar de una posible versión del director, con lo que se cortó del mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.809,
+  "t1": 517.93,
+  "tipo": "video",
+  "texto": "Nunca salió. Los Zombies de la Segunda Guerra Mundial nunca tuvieron un gran Easter egg final. Las bobinas siguen esperando la corriente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 517.93,
+  "t1": 524.802,
+  "tipo": "video",
+  "texto": "En el siete, la mujer de ceniza. Durante el Easter egg de Paradox Junction, el mapa de Black Ops 7,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.802,
+  "t1": 534.713,
+  "tipo": "video",
+  "texto": "una figura de mujer, de rodillas y hecha de ceniza, guarda la tiza mágica. Al acercarte, se deshace. Sin un solo sonido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.713,
+  "t1": 542.665,
+  "tipo": "video",
+  "texto": "La teoría más popular dice que era lo que quedaba de Samantha Maxis. Pero nadie la nombra en el juego, ni en la intel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.665,
+  "t1": 551.645,
+  "tipo": "video",
+  "texto": "Treyarch no dice quién era. Y ella, ya no puede. Número seis. Los dibujos de la Comadreja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 551.645,
+  "t1": 558.425,
+  "tipo": "video",
+  "texto": "Albert Arlington, la Comadreja, dibujaba. En su celda de Blood of the Dead hay un retrato de Richtofen,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 558.425,
+  "t1": 566.262,
+  "tipo": "video",
+  "texto": "el de los Ultimis, con una frase en inglés que pregunta: ¿quién demonios eres? En su historia, nunca lo había visto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 566.262,
+  "t1": 577.93,
+  "tipo": "video",
+  "texto": "Y ya en Mob of the Dead nombraba a Nikolai, sin conocerlo. Ni el Kronorium sabe cuándo los conoció. La Comadreja, sí. Y no lo cuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 577.93,
+  "t1": 584.43,
+  "tipo": "video",
+  "texto": "Spiterman cuenta que él y su hermano llegaron a la ronda cuarenta de Black Ops 3, a punto del ritual final,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 584.43,
+  "t1": 592.641,
+  "tipo": "video",
+  "texto": "y el juego se reinició solo. A un amigo de su hermano le pasó lo mismo, y lo grabó. Pero el video se le borró.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 592.641,
+  "t1": 600.43,
+  "tipo": "video",
+  "texto": "Spiterman, bienvenido a los misterios sin resolver: la única prueba siempre se borra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 600.43,
+  "t1": 609.356,
+  "tipo": "video",
+  "texto": "En el cinco, Arthur, el gigante de Buried. En Buried vive un gigante, Arthur, que obedece a quien le da caramelos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 609.356,
+  "t1": 617.703,
+  "tipo": "video",
+  "texto": "Puede cambiar un potenciador por otro, convertir un Max Ammo en un Insta-Kill, y hacer que la caja misteriosa vuelva a girar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 617.703,
+  "t1": 627.719,
+  "tipo": "video",
+  "texto": "El Kronorium, la historia oficial de los Zombies, solo dice de él que fue sirviente de un rey. De dónde salió, y cómo le hace trampa a la caja,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 627.719,
+  "t1": 636.915,
+  "tipo": "video",
+  "texto": "nadie lo sabe. Con caramelos, por lo visto, basta. Número cuatro. Los soldados muertos de Shangri-La.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.915,
+  "t1": 644.355,
+  "tipo": "video",
+  "texto": "En el templo de Shangri-La hay cadáveres de soldados del Grupo novecientos treinta y cinco. Una mina de Elemento ciento quince.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 644.355,
+  "t1": 656.557,
+  "tipo": "video",
+  "texto": "Cápsulas de zombis, como las de Kino. Y una caja con escritura asiática. El Kronorium no dice ni una palabra de qué hizo el Grupo novecientos treinta y cinco en ese templo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 656.557,
+  "t1": 662.397,
+  "tipo": "video",
+  "texto": "Una expedición entera muerta en la selva, y ni un informe. Para ser científicos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.397,
+  "t1": 670.43,
+  "tipo": "video",
+  "texto": "documentaban fatal. MxReMex recuerda que en Verrückt",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 670.43,
+  "t1": 680.12,
+  "tipo": "video",
+  "texto": "mucha gente se asustaba con los sonidos de las cabinas donde guardaban los cuerpos. Es un manicomio, MxReMex.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.12,
+  "t1": 689.192,
+  "tipo": "video",
+  "texto": "Lo raro sería que las cabinas estuvieran calladas. En el tres, lo que hay detrás de la puerta de Kino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.192,
+  "t1": 696.212,
+  "tipo": "video",
+  "texto": "Solo en la versión de Zombies Chronicles, si te acercas a una puerta marrón del teatro, se oye a alguien al otro lado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 696.212,
+  "t1": 705.393,
+  "tipo": "video",
+  "texto": "Mueve cosas. Y susurra. Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.393,
+  "t1": 713.061,
+  "tipo": "video",
+  "texto": "La teoría más popular dice que es otro Maxis. Nadie lo ha confirmado. Y la puerta no se abre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 713.061,
+  "t1": 721.29,
+  "tipo": "video",
+  "texto": "En el teatro más famoso de los Zombies, el que más trabaja es el único que no sale en pantalla. Número dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.29,
+  "t1": 730.76,
+  "tipo": "video",
+  "texto": "El canto de la Luna. Junto a la grieta del exterior de Moon se oye un sonido grave, y largo. Como el canto de una ballena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 730.76,
+  "t1": 737.93,
+  "tipo": "video",
+  "texto": "Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 737.93,
+  "t1": 748.396,
+  "tipo": "video",
+  "texto": "En el vacío no debería oírse nada. Y ese sonido no estaba en el Moon original de dos mil once: apareció en la versión de Zombies Chronicles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 748.396,
+  "t1": 756.696,
+  "tipo": "video",
+  "texto": "La teoría más popular habla de un Apoticón. Treyarch nunca lo explicó. En el espacio nadie puede oírte gritar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 756.696,
+  "t1": 764.405,
+  "tipo": "video",
+  "texto": "Cantar, por lo visto, sí. Y el número uno. El cuarto robot de Origins.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 764.405,
+  "t1": 773.075,
+  "tipo": "video",
+  "texto": "Origins tiene tres robots gigantes en marcha: Freya, Odin y Thor. Pero fuera del mapa, a la derecha del camino de Thor,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 773.075,
+  "t1": 780.948,
+  "tipo": "video",
+  "texto": "entre la niebla, hay un cuarto. Derribado. Según los planes del Grupo novecientos treinta y cinco, eran cuatro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 780.948,
+  "t1": 790.252,
+  "tipo": "video",
+  "texto": "Odin, Freya, Thor, y Tyr. Y Tyr reaparece, años después, en Black Ops 7, en el mapa de Totenreich.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 790.252,
+  "t1": 798.312,
+  "tipo": "video",
+  "texto": "Pero ningún mapa, ninguna intel, ni el Kronorium, dice quién tiró al cuarto robot de Origins, ni cuál de los cuatro es.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 798.312,
+  "t1": 808.201,
+  "tipo": "video",
+  "texto": "Un robot gigante en el suelo, y nadie pregunta quién lo empujó. Nosotros, sí. Expediente abierto. Veinte misterios,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 808.201,
+  "t1": 816.411,
+  "tipo": "video",
+  "texto": "y ninguna respuesta. Ashley jura que en Kino había un jefe secreto, si disparabas a las cajas eléctricas en cierto orden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 816.411,
+  "t1": 824.951,
+  "tipo": "video",
+  "texto": "Si alguien tiene la prueba, ese es el misterio veintiuno. Del cuatrocientos cuarenta y uno al quinientos treinta y dos en cuatro días.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 824.951,
+  "t1": 834.191,
+  "tipo": "video",
+  "texto": "Para monetizar el expediente faltan unos cuatrocientos setenta. Si te suscribes, deja tu número en los comentarios: los mejores salen en el siguiente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 834.191,
+  "t1": 842.5,
+  "tipo": "video",
+  "texto": "Y si quieres más, aquí tienes los veinte efectos Mandela de los Zombies. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

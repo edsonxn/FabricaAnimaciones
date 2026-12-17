@@ -4416,3 +4416,202 @@ def meta_subs(actual, meta=1000, titulo="OBJETIVO DEL EXPEDIENTE", sub="SUSCRIPT
                           outline=BLANCO + (int(200 * fl),), width=4)
         return _salida(im, dt, dur)
     return fn
+
+
+# ------------------------------------------------------------------ 17-dic-2026 (cod_sin_resolver, §R48): misterios abiertos
+def abierto(titulo, desde, hasta=2026, sub="EXPEDIENTE ABIERTO", datos=(), sello="SIN RESOLVER", w=1240, h=None):
+    """EXPEDIENTE ABIERTO: carpeta con pestaña y `titulo`; una línea de tiempo de `desde` a `hasta` se llena año a año con
+    un contador grande «AÑOS SIN RESOLVER» que rueda de 0 a hasta-desde; `datos` = hasta 3 líneas cortas («PISTAS: 4»,
+    «RESPUESTAS: 0») que se escriben bajo la línea. Marca 0 = arranca la cuenta; marca 1 = cae el `sello` (rojo) y el
+    contador se queda latiendo."""
+    fT = ajustar(titulo.upper(), "b", 48, w - 420, peso="Bold Condensed")
+    fS = fuente("mb", 22)
+    fN = fuente("b", 120, "Bold Condensed")
+    fE = fuente("mb", 20)
+    fD = fuente("mb", 26)
+    h = h or (290 + 44 * max(1, len(datos[:3])))
+    base, M = _cristal(w, h, alfa=.86)   # §R72: casi opaco, se lee sobre nieve y fuego
+    dpes = ImageDraw.Draw(base)                                          # pestaña de carpeta
+    dpes.polygon([(M + 30, M + 4), (M + 300, M + 4), (M + 330, M + 34), (M + 30, M + 34)], fill=(120, 92, 44, 200))
+    n_anos = max(1, hasta - desde)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.5, paso=2.0)
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 19), sub, fuente("mb", 18), BLANCO, "lm", 255 * a, track=2)
+        _txt(d, (M + 44, M + 80), titulo.upper(), fT, BLANCO, "lm", 255 * a)
+        u = _eo(min(1.0, max(0.0, (dt - mk[0]) / max(.8, (mk[1] - mk[0]) * .85))))
+        n = int(round(n_anos * u))
+        x0, x1, yl = M + 60, M + w - 60, M + 210
+        d.line([(x0, yl), (x1, yl)], fill=GRIS + (int(200 * a),), width=3)
+        xa = x0 + (x1 - x0) * u
+        d.line([(x0, yl), (xa, yl)], fill=AMBAR + (255,), width=7)
+        paso = max(1, n_anos // 12)
+        for k in range(0, n_anos + 1, paso):
+            x = x0 + (x1 - x0) * k / n_anos
+            on = k <= n
+            d.line([(x, yl - 12), (x, yl + 12)], fill=(AMBAR if on else GRIS) + (int(255 * a),), width=2)
+            if k in (0, n_anos) or (k // paso) % 2 == 0:
+                _txt(d, (x, yl + 34), str(desde + k), fE, HUESO if on else GRIS, "mm", 230 * a)
+        if n_anos % paso:
+            _txt(d, (x1, yl + 34), str(hasta), fE, HUESO if n >= n_anos else GRIS, "mm", 230 * a)
+        d.ellipse((xa - 10, yl - 10, xa + 10, yl + 10), fill=BLANCO + (255,))
+        lat = 1.0 if dt < mk[1] else .75 + .25 * (1 + math.sin(dt * 5)) / 2
+        _txt(d, (M + w - 60, M + 80), str(n), fN, ROJO if dt >= mk[1] else BLANCO, "rm", 255 * a * lat)
+        _txt(d, (M + w - 60, M + 150), "AÑOS SIN RESOLVER", fE, AMBAR, "rm", 255 * a, track=2)
+        y = yl + 90
+        for k, ln in enumerate(list(datos)[:3]):
+            vis = int(max(0, (dt - mk[0] - .4 - k * .5) * 40))
+            _txt(d, (M + 60, y), ln.upper()[:vis], fD, BLANCO, "lm", 255)
+            y += 44
+        _estampa(im, sello, M + w - 250, M + h - 70, dt - mk[1], ROJO, 58, giro=-7)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def corcho(pistas, centro="?", titulo="TABLERO DE PISTAS", sub="NADIE HA UNIDO LAS PIEZAS", w=1500, h=760):
+    """TABLERO DE CORCHO: corcho procedural; cada pista (texto corto) es una nota de papel clavada que entra en su marca
+    (marca k = pista k) alrededor de una tarjeta central con `centro` (un «?» por defecto); al clavarse, un hilo rojo se
+    tiende de la nota a la tarjeta central con una curva que se tensa. Tras la última marca, la tarjeta central late y
+    aparece el `sub` en ámbar. Las notas giran un poco cada una (determinista)."""
+    fT = fuente("b", 46, "Bold Condensed")
+    fS = fuente("mb", 22)
+    fC = fuente("b", 150, "Bold Condensed")
+    base, M = _cristal(w, h, alfa=.0)
+    rng = np.random.default_rng(115)
+    ruido = (rng.random((h // 4 + 1, w // 4 + 1)) * 60).astype(np.uint8)
+    cor = np.zeros((h, w, 4), np.uint8)
+    r = np.kron(ruido, np.ones((4, 4), np.uint8))[:h, :w]
+    cor[..., 0], cor[..., 1], cor[..., 2], cor[..., 3] = 130 + r // 2, 92 + r // 3, 52 + r // 4, 240
+    tabla = Image.fromarray(cor, "RGBA")
+    dm = ImageDraw.Draw(tabla)
+    dm.rectangle((0, 0, w - 1, h - 1), outline=(70, 46, 22, 255), width=14)
+    base.alpha_composite(tabla, (M, M))
+    cx, cy = M + w / 2, M + h / 2 + 30
+    n = len(pistas)
+    pos = []
+    for k in range(n):
+        ang = -math.pi / 2 + 2 * math.pi * (k + .5) / max(1, n)
+        pos.append((cx + math.cos(ang) * w * .36, cy + math.sin(ang) * h * .32, float(rng.uniform(-6, 6))))
+    fN = fuente("b", 30, "Bold Condensed")
+
+    def nota(txt, giro):
+        f, ls, lh = caja(txt.upper(), "b", 30, 270, max_lineas=3, minimo=18, peso="Bold Condensed")
+        nw, nh = 310, int(40 + lh * len(ls))
+        p = Image.new("RGBA", (nw + 20, nh + 20), (0, 0, 0, 0))
+        dp = ImageDraw.Draw(p)
+        dp.rectangle((14, 14, nw + 14, nh + 14), fill=(0, 0, 0, 90))
+        dp.rectangle((6, 6, nw + 6, nh + 6), fill=(242, 236, 214, 255))
+        yy = 26
+        for ln in ls:
+            _txt(dp, (nw / 2 + 6, yy + lh / 2), ln, f, (30, 30, 30), "mm", 255)
+            yy += lh
+        return p.rotate(giro, expand=True, resample=Image.BICUBIC)
+    notas = [nota(t, g) for t, (_, _, g) in zip(pistas, pos)]
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n, t0=.6, paso=.9)
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        _txt(d, (M + 40, M + 44), titulo, fT, BLANCO, "lm", 255 * a)
+        for k in range(n):                                               # hilos primero (debajo de las notas)
+            v = dt - mk[k]
+            if v < 0:
+                continue
+            x, y, _ = pos[k]
+            u = _eo(min(1.0, v / .45))
+            flo = 40 * (1 - u)                                           # el hilo cuelga y se tensa
+            pts = _bezier((x, y - 20), (x + (cx - x) * .3, y + flo + 30), (cx - (cx - x) * .3, cy + flo + 30), (cx, cy - 90))
+            pts = pts[:max(2, int(len(pts) * min(1.0, v / .3)))]
+            d.line(pts, fill=(200, 30, 30, 255), width=4)
+        lat = .5 + .5 * (1 + math.sin(dt * 5)) / 2 if dt > mk[-1] + .4 else 1.0
+        tw, th = 260, 300                                                # tarjeta central
+        d.rectangle((cx - tw / 2 + 8, cy - th / 2 + 8, cx + tw / 2 + 8, cy + th / 2 + 8), fill=(0, 0, 0, 110))
+        d.rectangle((cx - tw / 2, cy - th / 2, cx + tw / 2, cy + th / 2), fill=(250, 246, 230, int(255 * a)))
+        _txt(d, (cx, cy + 6), centro, fC, ROJO, "mm", 255 * a * lat)
+        d.ellipse((cx - 11, cy - th / 2 - 4, cx + 11, cy - th / 2 + 18), fill=(200, 30, 30, int(255 * a)))
+        for k in range(n):
+            v = dt - mk[k]
+            if v < 0:
+                continue
+            x, y, _ = pos[k]
+            s = 1.25 - .25 * _eo(v / .2)
+            p = notas[k]
+            if s != 1:
+                p = p.resize((int(p.width * s), int(p.height * s)), Image.BICUBIC)
+            im.alpha_composite(p, (int(x - p.width / 2), int(y - p.height / 2)))
+            d.ellipse((x - 10, y - p.height / 2 + 4, x + 10, y - p.height / 2 + 24), fill=(200, 30, 30, 255))
+        if dt > mk[-1] + .4 and sub:
+            _txt(d, (M + w - 40, M + h - 40), sub.upper(), fS, AMBAR, "rm", 255 * _eo((dt - mk[-1] - .4) / .3), track=2)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def cifrado_roto(cifrado, metodos=("CÉSAR", "VIGENÈRE", "ATBASH", "SUSTITUCIÓN"), titulo="CIFRADO SIN ROMPER",
+                 sub=None, w=1300, h=None):
+    """CIFRADO SIN ROMPER: el texto `cifrado` (tal cual sale en el juego) llena una rejilla monoespaciada en verde fósforo;
+    una banda de escaneo baja por la rejilla; en cada marca k se prueba `metodos[k]`: abajo sale una fila «PROBANDO …»
+    con una salida de letras basura que se baraja y termina en ✗ roja (contador INTENTOS sube). Tras la última, píldora
+    roja «0 % DESCIFRADO» y el texto cifrado parpadea. `sub` = juego/mapa en ámbar."""
+    fT = fuente("b", 46, "Bold Condensed")
+    fS = fuente("mb", 22)
+    fG = fuente("mb", 34)
+    fE = fuente("mb", 24)
+    cols = 26
+    txt = "".join(ch for ch in cifrado.upper() if not ch.isspace())
+    filas = [txt[i:i + cols] for i in range(0, len(txt), cols)][:6]
+    h = h or (120 + len(filas) * 46 + 190)
+    base, M = _cristal(w, h, alfa=.86)   # §R72: casi opaco, se lee sobre nieve y fuego
+    gy0 = M + 120
+    lh = 46
+    gx0 = M + (w - cols * 34) / 2
+    rng = np.random.default_rng(9)
+    alfab = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+    n = len(metodos)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n, t0=.8, paso=1.0)
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 50), titulo, fT, BLANCO, "lm", 255 * a)
+        if sub:
+            _txt(d, (M + w - 44, M + 50), sub.upper(), fS, AMBAR, "rm", 255 * a, track=2)
+        fin = dt > mk[-1] + .7
+        par = .45 + .55 * (1 + math.sin(dt * 9)) / 2 if fin else 1.0
+        vis = int(max(0, (dt - .2) * 90))
+        for r, fila in enumerate(filas):
+            for c, ch in enumerate(fila):
+                k = r * cols + c
+                if k >= vis:
+                    break
+                _txt(d, (gx0 + c * 34 + 17, gy0 + r * lh), ch, fG, VERDE, "mm", 255 * par)
+        yb = gy0 - 20 + ((dt * 140) % max(1, len(filas) * lh + 20))
+        d.rectangle((M + 30, yb, M + w - 30, yb + 6), fill=VERDE + (60,))
+        yp = gy0 + len(filas) * lh + 24
+        hechos = 0
+        for k, met in enumerate(metodos):
+            v = dt - mk[k]
+            if v < 0:
+                break
+            hechos += 1
+            if k < n - 1 and dt >= mk[k + 1]:
+                continue                                                 # solo se ve el intento en curso
+            basura = "".join(alfab[int(x)] for x in rng.integers(0, 36, 16)) if v < .6 else \
+                "".join(alfab[(ord(ch) * 7 + k * 5) % 36] for ch in (txt + "X" * 16)[:16])
+            _txt(d, (M + 60, yp), f"PROBANDO {met}:", fE, HUESO, "lm", 255)
+            _txt(d, (M + 60 + _ancho(f"PROBANDO {met}:  ", fE), yp), basura, fE, BLANCO, "lm", 255)
+            if v >= .6:
+                xx, s = M + w - 200, 14
+                d.line([(xx - s, yp - s), (xx + s, yp + s)], fill=ROJO + (255,), width=5)
+                d.line([(xx - s, yp + s), (xx + s, yp - s)], fill=ROJO + (255,), width=5)
+        _txt(d, (M + w - 44, yp + 60), f"INTENTOS: {hechos}", fE, HUESO, "rm", 255 * a, track=2)
+        if fin:
+            _estampa(im, "0 % DESCIFRADO", M + 400, yp + 80, dt - mk[-1] - .7, ROJO, 40, giro=-4)
+        return _salida(im, dt, dur)
+    return fn

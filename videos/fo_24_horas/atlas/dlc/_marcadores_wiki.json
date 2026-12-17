@@ -1,0 +1,1002 @@
+{
+"sierra_madre": {
+"mapa": "Map:FNVDM World Map",
+"archivo": "Wasteland madre 1024 no map.png",
+"url": "https://static.wikia.nocookie.net/fallout/images/2/2e/Wasteland_madre_1024_no_map.png/revision/latest?cb=20220728103127",
+"tam": [
+1024,
+1024
+],
+"bounds": null,
+"origin": "top-left",
+"coordinateOrder": "xy",
+"markers": [
+{
+"t": "Medical district",
+"pos": [
+439.46686450744,
+548.47068965205
+],
+"cat": "8"
+},
+{
+"t": "Puesta del Sol",
+"pos": [
+340.82546853192,
+510.28692346797
+],
+"cat": "8"
+},
+{
+"t": "Villa police station",
+"pos": [
+252.79067427419,
+724.1867247769
+],
+"cat": "1"
+},
+{
+"t": "Sierra Madre Resort & Casino",
+"pos": [
+498.51028073652,
+501.09453531255
+],
+"cat": "1"
+},
+{
+"t": "Abandoned BoS bunker",
+"pos": [
+495.68185361177,
+612.11029995884
+],
+"cat": "10"
+},
+{
+"t": "Residential district",
+"pos": [
+599.2729970556,
+593.72552364799
+],
+"cat": "8"
+},
+{
+"t": "Salida del Sol",
+"pos": [
+704.2783540618,
+566.8554659629
+],
+"cat": "8"
+}
+]
+},
+"zion": {
+"mapa": "Map:FNVHH World Map",
+"archivo": "Wasteland zion 1024 no map.png",
+"url": "https://static.wikia.nocookie.net/fallout/images/b/ba/Wasteland_zion_1024_no_map.png/revision/latest?cb=20220728104527",
+"tam": [
+1024,
+1024
+],
+"bounds": null,
+"origin": "top-left",
+"coordinateOrder": "xy",
+"markers": [
+{
+"t": "Angel Cave",
+"pos": [
+795.4987787533294,
+779.5053722889522
+],
+"cat": "2"
+},
+{
+"t": "Bighorn Bluff",
+"pos": [
+353.4959604917814,
+686.5095314803991
+],
+"cat": "5"
+},
+{
+"t": "Crossroad Cavern",
+"pos": [
+628.9988726953809,
+204.50571888823947
+],
+"cat": "2"
+},
+{
+"t": "Cueva Guarache",
+"pos": [
+538.4968999122972,
+418.00311939358517
+],
+"cat": "2"
+},
+{
+"t": "Fallen Rock Cave",
+"pos": [
+794.9977453907617,
+708.0041591914469
+],
+"cat": "2"
+},
+{
+"t": "Glass Chime Cave",
+"pos": [
+615.9986848112777,
+177.0041591914469
+],
+"cat": "2"
+},
+{
+"t": "Half Mouse Cave",
+"pos": [
+662.4974635646071,
+155.7544191409122
+],
+"cat": "2"
+},
+{
+"t": "Morning Glory Cave",
+"pos": [
+433.4997181738452,
+483.00485239002126
+],
+"cat": "2"
+},
+{
+"t": "Southern Passage",
+"pos": [
+384.4952089553686,
+884.7492201516037
+],
+"cat": "2"
+},
+{
+"t": "Pine Creek Tunnel",
+"pos": [
+826.9983090430713,
+628.5053722889522
+],
+"cat": "2"
+},
+{
+"t": "Stone Bones Cave",
+"pos": [
+598.4961483758846,
+164.0051989893086
+],
+"cat": "2"
+},
+{
+"t": "Sweet Flower Cave",
+"pos": [
+574.2486378402518,
+225.99688060641483
+],
+"cat": "2"
+},
+{
+"t": "Two Skies Cave",
+"pos": [
+519.9966180861427,
+679.0062387871703
+],
+"cat": "2"
+},
+{
+"t": "White Bird's Cave",
+"pos": [
+648.7506106233353,
+200.50571888823947
+],
+"cat": "2"
+},
+{
+"t": "Yao Guai Cave (Honest Hearts)",
+"pos": [
+703.496712028194,
+528.7094314596163
+],
+"cat": "2"
+},
+{
+"t": "North Fork Bridge",
+"pos": [
+484.31158283300965,
+495.0860094820189
+],
+"cat": "3"
+},
+{
+"t": "The Bend Bridge",
+"pos": [
+407.49765144871014,
+627.5057188882395
+],
+"cat": "3"
+},
+{
+"t": "Ant Burrow",
+"pos": [
+599.9971817384521,
+642.5077984839629
+],
+"cat": "5"
+},
+{
+"t": "Caterpillar's Mound",
+"pos": [
+548,
+310
+],
+"cat": "5"
+},
+{
+"t": "Crashed Scout Bus",
+"pos": [
+616.9975575066584,
+744.5057188882395
+],
+"cat": "5"
+},
+{
+"t": "Court Fork Overlook",
+"pos": [
+416.49765144871003,
+577.0062387871703
+],
+"cat": "5"
+},
+{
+"t": "Dagger's Point",
+"pos": [
+445.4978393328132,
+630.0058921878831
+],
+"cat": "5"
+},
+{
+"t": "Eastern Virgin",
+"pos": [
+691.4985908692261,
+716.5071052853884
+],
+"cat": "5"
+},
+{
+"t": "Red Gate",
+"pos": [
+420.49877875332925,
+698.0058921878831
+],
+"cat": "5"
+},
+{
+"t": "Sun Sentinels",
+"pos": [
+619.4997181738452,
+475.00727858503205
+],
+"cat": "5"
+},
+{
+"t": "The Aerie",
+"pos": [
+531,
+544
+],
+"cat": "5"
+},
+{
+"t": "The Spine",
+"pos": [
+521.4980272169164,
+727.0031193935852
+],
+"cat": "5"
+},
+{
+"t": "Three Marys",
+"pos": [
+332.49765144871014,
+761.7530327437634
+],
+"cat": "5"
+},
+{
+"t": "Virgin River",
+"pos": [
+480.9979332748649,
+667.505025689665
+],
+"cat": "5"
+},
+{
+"t": "Burial Mounds",
+"pos": [
+758.9964302020394,
+523.0083183828938
+],
+"cat": "7"
+},
+{
+"t": "East Fork Bridge",
+"pos": [
+668.4982151010197,
+561.0055455885959
+],
+"cat": "8"
+},
+{
+"t": "General Store",
+"pos": [
+453.9984969271745,
+424.5084916825373
+],
+"cat": "8"
+},
+{
+"t": "Old Rockville Bridge",
+"pos": [
+565.4985908692261,
+676.5053722889522
+],
+"cat": "8"
+},
+{
+"t": "Ranger Substation Eagle",
+"pos": [
+348.49689991229735,
+634.5057188882395
+],
+"cat": "8"
+},
+{
+"t": "Ranger Substation Osprey",
+"pos": [
+512.9979332748649,
+383.505025689665
+],
+"cat": "8"
+},
+{
+"t": "Ranger substation Peregrine",
+"pos": [
+623.4972756805038,
+690.5053722889522
+],
+"cat": "8"
+},
+{
+"t": "Zion Fishing Lodge",
+"pos": [
+692.4963362599876,
+473.00623878717033
+],
+"cat": "8"
+},
+{
+"t": "Zion Ranger Station",
+"pos": [
+450.99830904307123,
+392.0058921878831
+],
+"cat": "8"
+},
+{
+"t": "Zion Valley Welcome Booth",
+"pos": [
+686.4953968394718,
+765.0006931985745
+],
+"cat": "8"
+},
+{
+"t": "Clear Water Docks",
+"pos": [
+750.4980272169165,
+421.5067586861012
+],
+"cat": "10"
+},
+{
+"t": "Dead Horses camp",
+"pos": [
+795.4989666374324,
+762.0083183828938
+],
+"cat": "10"
+},
+{
+"t": "Red Rapids Docks",
+"pos": [
+434,
+725
+],
+"cat": "10"
+},
+{
+"t": "Sorrows Camp",
+"pos": [
+584.4974635646068,
+212.00277279429793
+],
+"cat": "10"
+},
+{
+"t": "Vault 22 dwellers' guard camp",
+"pos": [
+733.7251549189294,
+332.2214024037752
+],
+"cat": "10"
+},
+{
+"t": "Wind Wall Docks",
+"pos": [
+726.9988726953809,
+480.5077984839629
+],
+"cat": "10"
+},
+{
+"t": "North Fork Campground",
+"pos": [
+538,
+487
+],
+"cat": "11"
+},
+{
+"t": "Patriarchs' Campground",
+"pos": [
+428.4980272169165,
+524.5053722889522
+],
+"cat": "11"
+},
+{
+"t": "Sorrows Fork Campground",
+"pos": [
+613.9949271292138,
+392.00970478004274
+],
+"cat": "11"
+},
+{
+"t": "Virgin Fork Campground",
+"pos": [
+640.9964302020394,
+636.0034659928724
+],
+"cat": "11"
+},
+{
+"t": "Ghost Den",
+"pos": [
+704.3511102446864,
+341.0057287654623
+],
+"cat": "5"
+},
+{
+"t": "Three Marys Cavern",
+"pos": [
+303.1934041121465,
+737.0387374089605
+],
+"cat": "2"
+}
+]
+},
+"divisoria": {
+"mapa": "Map:FNVLR World Map",
+"archivo": "Wasteland divide 1024 no map.png",
+"url": "https://static.wikia.nocookie.net/fallout/images/f/f0/Wasteland_divide_1024_no_map.png/revision/latest?cb=20220728110234",
+"tam": [
+1024,
+1024
+],
+"bounds": null,
+"origin": "top-left",
+"coordinateOrder": "xy",
+"markers": [
+{
+"t": "Boxwood Hotel roof",
+"pos": [
+326.47333333333,
+323.99333333332993
+],
+"cat": "1"
+},
+{
+"t": "Sunstone Tower roof",
+"pos": [
+670.56666666667,
+347.18000000000006
+],
+"cat": "1"
+},
+{
+"t": "Third Street Municipal Building",
+"pos": [
+572.28666666667,
+390.17333333333
+],
+"cat": "1"
+},
+{
+"t": "Wastewater treatment plant",
+"pos": [
+311.87333333333,
+380.02
+],
+"cat": "1"
+},
+{
+"t": "Cave of the Abaddon",
+"pos": [
+569.25333333333,
+293.65333333333
+],
+"cat": "2"
+},
+{
+"t": "Waste disposal station",
+"pos": [
+262.46666666667,
+345.68000000000006
+],
+"cat": "2"
+},
+{
+"t": "High Road",
+"pos": [
+387.46666666667,
+566.30666666667
+],
+"cat": "3"
+},
+{
+"t": "Junction 7 rest stop",
+"pos": [
+626.4208152801713,
+637.3679220613578
+],
+"cat": "3"
+},
+{
+"t": "Ruined highway interchange",
+"pos": [
+552.72,
+547.01333333333
+],
+"cat": "3"
+},
+{
+"t": "The Crow's Nest",
+"pos": [
+498.98666666667,
+522.05333333333
+],
+"cat": "3"
+},
+{
+"t": "Pass to canyon wreckage",
+"pos": [
+988.62666666667,
+699.42666666667
+],
+"cat": "5"
+},
+{
+"t": "Path to the Courier's Mile",
+"pos": [
+110.9,
+604.21333333333
+],
+"cat": "5"
+},
+{
+"t": "Ashton silo control station",
+"pos": [
+717.14666666667,
+519.34666666667
+],
+"cat": "6"
+},
+{
+"t": "Hopeville Missile Base",
+"pos": [
+172.13333333333,
+555.01333333333
+],
+"cat": "6"
+},
+{
+"t": "Hopeville Missile Base Headquarters",
+"pos": [
+186.02666666667,
+505.17333333333
+],
+"cat": "6"
+},
+{
+"t": "Hopeville Missile Base - Loading station",
+"pos": [
+191.7,
+608.45333333333
+],
+"cat": "6"
+},
+{
+"t": "Hopeville silo bunker entrance",
+"pos": [
+916.53333333333,
+625.57333333333
+],
+"cat": "6"
+},
+{
+"t": "Hopeville silo bunker entrance",
+"pos": [
+112.72666666667,
+576.11333333333
+],
+"cat": "6"
+},
+{
+"t": "Hopeville Missile Base",
+"pos": [
+227.16,
+571.25333333333
+],
+"cat": "6"
+},
+{
+"t": "Ulysses' Temple",
+"pos": [
+228.50666666667,
+376.86666666666997
+],
+"cat": "6"
+},
+{
+"t": "Collapsed overpass tunnel",
+"pos": [
+325.94,
+542.24
+],
+"cat": "8"
+},
+{
+"t": "Marked men supply outpost",
+"pos": [
+305.78666666667,
+617.16
+],
+"cat": "9"
+},
+{
+"t": "Marked men guard outpost",
+"pos": [
+257.29333333333,
+620.74666666667
+],
+"cat": "10"
+},
+{
+"t": "Marked men base",
+"pos": [
+288.06666666667,
+541.94666666667
+],
+"cat": "10"
+},
+{
+"t": "Marked men camp",
+"pos": [
+238.98666666667,
+542.08666666667
+],
+"cat": "10"
+}
+]
+},
+"big_mt": {
+"mapa": "Map:FNVOWB World Map",
+"archivo": "Wasteland bigmt 1024 no map.png",
+"url": "https://static.wikia.nocookie.net/fallout/images/1/1c/Wasteland_bigmt_1024_no_map.png/revision/latest?cb=20220728105012",
+"tam": [
+1024,
+1024
+],
+"bounds": null,
+"origin": "top-left",
+"coordinateOrder": "xy",
+"markers": [
+{
+"t": "Signal Hills transmitter",
+"pos": [
+444,
+283
+],
+"cat": "1"
+},
+{
+"t": "X-22 botanical garden",
+"pos": [
+445.9979332748649,
+159.5084916825374
+],
+"cat": "1"
+},
+{
+"t": "Y-17 medical facility",
+"pos": [
+773.4957726076782,
+785.5001732996436
+],
+"cat": "1"
+},
+{
+"t": "Magnetohydraulics complex",
+"pos": [
+583.4978393328132,
+277.50641208681395
+],
+"cat": "2"
+},
+{
+"t": "Mysterious cave",
+"pos": [
+731.9988726953809,
+222.0051989893086
+],
+"cat": "2"
+},
+{
+"t": "The Cuckoo's Nest",
+"pos": [
+390.49689991229735,
+822.506412086814
+],
+"cat": "2"
+},
+{
+"t": "Ulysses' Point",
+"pos": [
+567.4999060579484,
+784.0020795957234
+],
+"cat": "2"
+},
+{
+"t": "Forbidden Zone",
+"pos": [
+644.4978393328133,
+158.50537228895223
+],
+"cat": "4"
+},
+{
+"t": "Saturnite alloy research facility",
+"pos": [
+294.9998121158968,
+680.734759745083
+],
+"cat": "4"
+},
+{
+"t": "Securitron de-construction plant",
+"pos": [
+852.4974635646068,
+379.00727858503205
+],
+"cat": "4"
+},
+{
+"t": "X-8 research center",
+"pos": [
+861.4989666374324,
+693.5074518846757
+],
+"cat": "6"
+},
+{
+"t": "X-17 meteorological station",
+"pos": [
+365.4982151010197,
+219.0051989893086
+],
+"cat": "4"
+},
+{
+"t": "Z-38 lightwave dynamics research",
+"pos": [
+131.99962423179363,
+683.0076251843193
+],
+"cat": "4"
+},
+{
+"t": "Z-43 innovative toxins plant",
+"pos": [
+242.49840298512288,
+598.505025689665
+],
+"cat": "4"
+},
+{
+"t": "Construction site",
+"pos": [
+246.4999060579484,
+210.5067586861012
+],
+"cat": "5"
+},
+{
+"t": "X-66 Hexcrete archipelago",
+"pos": [
+124.9302607293689,
+587.0264081057887
+],
+"cat": "5"
+},
+{
+"t": "Big MT east tunnel",
+"pos": [
+929.4980272169165,
+559.505025689665
+],
+"cat": "14"
+},
+{
+"t": "Big MT north tunnel",
+"pos": [
+701.9979332748649,
+156.50953148039912
+],
+"cat": "14"
+},
+{
+"t": "Big MT west tunnel",
+"pos": [
+178.36276534356793,
+449.1470372778582
+],
+"cat": "14"
+},
+{
+"t": "Loading station",
+"pos": [
+767.995115013317,
+311.5067586861012
+],
+"cat": "14"
+},
+{
+"t": "Hazmat testing ground",
+"pos": [
+729.9983090430713,
+522.5043324910905
+],
+"cat": "6"
+},
+{
+"t": "The Sink",
+"pos": [
+550.0416400988834,
+522.2732040528944
+],
+"cat": "6"
+},
+{
+"t": "The Think Tank",
+"pos": [
+550.4980272169165,
+582.0048523900214
+],
+"cat": "6"
+},
+{
+"t": "Waste disintegration platform",
+"pos": [
+742.6444463113334,
+351.0292941660398
+],
+"cat": "6"
+},
+{
+"t": "X-13 research facility",
+"pos": [
+84.87907821881069,
+535.8543891417511
+],
+"cat": "4"
+},
+{
+"t": "X-2 transmitter antenna array",
+"pos": [
+519.9977453907616,
+919.0051989893086
+],
+"cat": "6"
+},
+{
+"t": "X-7a \"Left Field\" artillery launch",
+"pos": [
+229,
+803
+],
+"cat": "6"
+},
+{
+"t": "Y-0 research center",
+"pos": [
+537.4952089553686,
+118.00554558859585
+],
+"cat": "6"
+},
+{
+"t": "Z-14 Pepsinae DNA splicing lab",
+"pos": [
+873.4982151010197,
+481.0051989893086
+],
+"cat": "6"
+},
+{
+"t": "Z-9 Crotalus DNA preservation lab",
+"pos": [
+778.4972756805038,
+577.0003465992872
+],
+"cat": "6"
+},
+{
+"t": "X-7b \"Boom Town\" target zone",
+"pos": [
+771.4970877964005,
+684.0038125921596
+],
+"cat": "8"
+},
+{
+"t": "Higgs Village",
+"pos": [
+621.4980272169164,
+859.5012130975053
+],
+"cat": "9"
+},
+{
+"t": "X-12 research center",
+"pos": [
+441.2053769121859,
+577.7860694921305
+],
+"cat": "9"
+},
+{
+"t": "Elijah's Watch",
+"pos": [
+801.9966180861426,
+244.00866498218102
+],
+"cat": "10"
+},
+{
+"t": "Little Yangtze",
+"pos": [
+302.4982151010197,
+350.50537228895223
+],
+"cat": "10"
+}
+]
+}
+}

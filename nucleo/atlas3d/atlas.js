@@ -1103,6 +1103,13 @@ async function capaModelo(c) {
   // `sinSotano` (unidades del modelo): quita las mallas que quedan ENTERAS por debajo de esa altura (el WMO de Lordaeron trae
   // Entrañas debajo: sin esto la ciudad se apoya en su sótano y flota ~2 u sobre el suelo). `nivel` = la altura del modelo
   // que va al ras del suelo (por defecto, su punto más bajo). 13-dic-2026, estudio _ref_forsaken.
+  // `oculta` (15-dic-2026, fo_lugares_perturbadores): regex de nombres de malla que NO se ven (las banderas de Bethesda traen
+  // los huesos de la tela como cajas sin textura: Bip01, *Tail*, RootBone…)
+  if (c.oculta) {
+    const re = new RegExp(c.oculta, 'i'), fuera = [];
+    obj.traverse(o => { if (o.isMesh && re.test(o.name)) fuera.push(o); });
+    for (const o of fuera) o.parent && o.parent.remove(o);
+  }
   if (c.sinSotano != null) {
     const fuera = [];
     obj.updateMatrixWorld(true);
@@ -1186,6 +1193,9 @@ async function capaModelo(c) {
       // Antes y después de caminar se queda con el rumbo del primer/último tramo (no gira de golpe al detenerse).
       raiz.rotation.y = Math.atan2((k[i + 1][1] - k[i][1]) * MAPA, (k[i + 1][2] - k[i][2]) * D) + (c.frente ?? -90) * Math.PI / 180;
     } else raiz.rotation.y = (c.giro || 0) * Math.PI / 180;
+    // `tumba` (15-dic-2026, fo_lugares_perturbadores): claves [[t, grados]] de cabeceo sobre el eje X LOCAL (tras el rumbo):
+    // los actores de Bethesda miran a -Z del .glb → 90 = cae de bruces, -90 = de espaldas (figuras que caen o van a rastras).
+    if (c.tumba) { raiz.rotation.order = 'YXZ'; raiz.rotation.x = -claves(c.tumba, t, 0) * Math.PI / 180; }
     const ent = c.entra === 'sube' ? suave5((t - t0) / .7) : c.entra === 'cae' ? suave5((t - t0) / .5) : 1;
     const base = c.xyz ? new THREE.Vector3(...c.xyz) : P(u, v, claves(c.dy, t, 0));
     if (c.vuela) base.y += Math.sin((t - t0) * (c.vuela[1] || 2.2) + (c.fase || 0)) * c.vuela[0];
@@ -2269,6 +2279,428 @@ async function capaLamina(c) {
     g.position.copy(P(c.u, c.v, (c.dy ?? .3) + extra + alto * (1 - s * s) + bote));   // cae acelerando (+ escalón de la pila)
     g.rotation.set((1 - s) * .55, giro + (1 - s) * 1.3, (1 - s) * -.25);
     for (const m of [cara.material, marco.material]) { m.transparent = op < .999; m.opacity = op; }
+  });
+}
+
+// ====================================================================== CAPAS _by (16-dic-2026, er_bayle_atrocidades)
+// Formas NUEVAS para «5 atrocidades de Bayle el Temible» (Runa Caída). Ninguna existía en el kit ni en Lugares/Midra.
+// CABALLO_BY («ni tu caballo quiere ENTRAR» al Bosque del abismo; en el juego Torrentera se niega a salir de puro miedo):
+// figura recortada de pie (`imagen`, sprite que mira a cámara y se voltea según hacia dónde corre en pantalla) que galopa
+// de `de` a `borde` (t0 → tPara), se ENCABRITA en el borde (gira hacia atrás, onda azul de miedo en el suelo), da media
+// vuelta en tHuye y se deshace en chispas azules mientras huye (hasta t1). Sombra de mancha bajo los cascos.
+// Campos: imagen, de [u,v], borde [u,v], t0, tPara, tHuye, t1, alto (2.4), dy (.05), color ('#9fd0ff'), op.
+function capaCaballoBy(c) {
+  const ld = new THREE.TextureLoader(), alto = c.alto || 2.4, col = new THREE.Color(c.color || '#9fd0ff');
+  const g = new THREE.Group(); scene.add(g);
+  const mat = new THREE.SpriteMaterial({ transparent: true, depthWrite: false, opacity: 0 });
+  const spr = new THREE.Sprite(mat); spr.center.set(.5, 0); spr.renderOrder = 12; g.add(spr);
+  let texN = null, texF = null, asp = 1;
+  ld.load(c.imagen, t => { t.colorSpace = THREE.SRGBColorSpace; texN = t; asp = t.image.width / t.image.height;
+    texF = t.clone(); texF.wrapS = THREE.RepeatWrapping; texF.repeat.x = -1; texF.offset.x = 1; texF.needsUpdate = true; mat.map = texN; mat.needsUpdate = true; });
+  const sombra = new THREE.Mesh(new THREE.CircleGeometry(1, 32).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: 0, depthWrite: false }));
+  sombra.renderOrder = 6; g.add(sombra);
+  const onda = new THREE.Mesh(new THREE.RingGeometry(.9, 1, 64).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+  onda.renderOrder = 7; g.add(onda);
+  const NP = 90, r = rnd(c.semilla || 5), pd = [];
+  for (let i = 0; i < NP; i++) pd.push([(r() - .5) * .8, r() * 1.0, (r() - .5) * .8, .6 + r() * 1.4, r() * 6.28]);
+  const pg = new THREE.BufferGeometry(), pp = new Float32Array(NP * 3); pg.setAttribute('position', new THREE.BufferAttribute(pp, 3));
+  const pm = new THREE.PointsMaterial({ color: col, size: .22, map: texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'),
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 });
+  const pts = new THREE.Points(pg, pm); pts.frustumCulled = false; pts.renderOrder = 13; g.add(pts);
+  const A = c.de, B = c.borde, t0 = c.t0, tP = c.tPara, tH = c.tHuye, t1 = c.t1;
+  const posEn = t => {                                    // u, v y fase de galope
+    if (t < tP) { const k = suave((t - t0) / (tP - t0)) * .25 + clamp((t - t0) / (tP - t0)) * .75; return [A[0] + (B[0] - A[0]) * k, A[1] + (B[1] - A[1]) * k, 1]; }
+    if (t < tH) return [B[0], B[1], 0];
+    const k = clamp((t - tH) / (t1 - tH)) * .55; return [B[0] + (A[0] - B[0]) * k, B[1] + (A[1] - B[1]) * k, 1];
+  };
+  const v3 = new THREE.Vector3(), v4 = new THREE.Vector3();
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), vis = t >= t0 - .05 && t <= t1 + .4 && op > .01; g.visible = vis; if (!vis) return;
+    const [u, v, corre] = posEn(t), base = P(u, v, c.dy ?? .05);
+    const ent = clamp((t - t0) / .35), sale = t > tH ? clamp((t - tH) / (t1 - tH)) : 0;
+    const salto = corre ? Math.abs(Math.sin(t * 11)) * .22 : 0;
+    spr.position.set(base.x, base.y + salto, base.z);
+    // hacia dónde corre EN PANTALLA: proyecta un paso adelante y compara la x
+    const [u2, v2] = posEn(t + .05); v3.copy(P(u, v, 0)).project(camera); v4.copy(P(u2, v2, 0)).project(camera);
+    const mira = t < tH ? (B[0] - A[0]) : (A[0] - B[0]);
+    const izq = Math.abs(v4.x - v3.x) > 1e-5 ? v4.x < v3.x : mira < 0;
+    if (texN) mat.map = izq ? texN : texF;              // la imagen mira a la izquierda
+    const encab = t >= tP && t < tH + .25 ? Math.sin(clamp((t - tP) / .35) * Math.PI * .5) * (1 - clamp((t - tH) / .25)) : 0;
+    mat.rotation = (izq ? -1 : 1) * encab * .42;
+    spr.scale.set(alto * asp, alto, 1);
+    mat.opacity = op * ent * (1 - sale);
+    sombra.position.set(base.x, base.y + .02, base.z); sombra.scale.setScalar(alto * .35 * (1 - salto)); sombra.material.opacity = .35 * op * ent * (1 - sale);
+    const e = (t - tP) / 1.1; onda.visible = e > 0 && e < 1;
+    if (onda.visible) { onda.position.set(B[0] * 0 + base.x, base.y + .05, base.z); onda.scale.setScalar(.6 + e * 3.2); onda.material.opacity = (1 - e) * .8 * op; }
+    // se deshace en chispas al huir
+    pm.opacity = sale > 0 ? Math.sin(sale * Math.PI) * op : 0;
+    for (let i = 0; i < NP; i++) { const q = pd[i], s = sale * q[3];
+      pp[i * 3] = base.x + q[0] * alto * asp * .6 + Math.sin(q[4] + t * 3) * s * .6; pp[i * 3 + 1] = base.y + q[1] * alto + s * 1.6; pp[i * 3 + 2] = base.z + q[2] + Math.cos(q[4] + t * 2) * s * .6; }
+    pg.attributes.position.needsUpdate = true;
+  });
+}
+
+// FIEL_BY (★ «Está REZANDO»): la oración del alma varada hecha visible. Del techo de la choza suben ANILLOS de letra (el texto
+// de su rezo escrito en círculo, letra de libro antiguo) que se abren y se apagan uno tras otro y giran lento; debajo, una
+// llama fría azul (el fantasma) que late. En `rojo` (local) los anillos que nacen pasan de azul a rojo (le reza a un DRAGÓN).
+// Campos: u, v, dy (.6), t0, t1, cada (1.05 s), radio (1.6), sube (3.2), texto, color ('#a9d4ff'), rojo (t), colorRojo, op.
+function capaFielBy(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, cada = c.cada || 1.05, R = c.radio || 1.6, sube = c.sube || 3.2;
+  const txt = c.texto || 'OH, BAYLE, DRAGÓN TIRANO · DATE PRISA · ARRÁSALO TODO · ';
+  const hazTex = colTxt => { const cv = document.createElement('canvas'); cv.width = cv.height = 1024; const g = cv.getContext('2d');
+    g.translate(512, 512); g.font = `600 58px 'EB Garamond', Garamond, Georgia, serif`; g.fillStyle = colTxt; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.shadowColor = colTxt; g.shadowBlur = 14;
+    const letras = [...(txt + txt)], n = letras.length;
+    letras.forEach((L, i) => { g.save(); g.rotate(i / n * Math.PI * 2); g.fillText(L, 0, -430); g.restore(); });
+    g.beginPath(); g.arc(0, 0, 470, 0, 6.2832); g.lineWidth = 4; g.strokeStyle = colTxt; g.globalAlpha = .55; g.stroke();
+    g.beginPath(); g.arc(0, 0, 385, 0, 6.2832); g.lineWidth = 2; g.stroke();
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; return tx; };
+  const texA = hazTex('#d8ecff'), texR = hazTex('#ffb0a0');
+  const colA = new THREE.Color(c.color || '#a9d4ff'), colR = new THREE.Color(c.colorRojo || '#ff3b2a');
+  const N = Math.min(40, Math.ceil(Math.max(0, Math.min(t1, 120) - t0) / cada) + 1), anillos = [];
+  for (let i = 0; i < N; i++) {
+    const tn = t0 + i * cada, rojo = c.rojo !== undefined && tn >= c.rojo;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: rojo ? texR : texA,
+      color: rojo ? colR : colA, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, opacity: 0 }));
+    m.renderOrder = 12; scene.add(m); anillos.push({ m, tn, gi: i * .7 });
+  }
+  const llama = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(200,230,255,1)', 'rgba(80,140,255,0)'),
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+  llama.center.set(.5, .2); llama.renderOrder = 11; scene.add(llama);
+  const luz = new THREE.PointLight(colA, 0, 10, 1.6); scene.add(luz);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), base = P(c.u, c.v, c.dy ?? .6), vida = cada * 3.2;
+    const fin = 1 - clamp((t - t1) / .6), ent = clamp((t - t0) / .5), k = op * ent * fin;
+    const rojoK = c.rojo !== undefined ? clamp((t - c.rojo) / .8) : 0;
+    llama.visible = k > .01; luz.visible = llama.visible;
+    llama.position.copy(base); const lat = .85 + .15 * Math.sin(t * 5.3) + .06 * Math.sin(t * 13.1);
+    llama.scale.set(1.1 * lat, 2.2 * lat, 1); llama.material.opacity = .75 * k; llama.material.color.copy(colA).lerp(colR, rojoK);
+    luz.position.copy(base).y += 1; luz.intensity = 22 * k * lat; luz.color.copy(colA).lerp(colR, rojoK);
+    for (const a of anillos) { const e = (t - a.tn) / vida, vis = e > 0 && e < 1 && a.tn <= t1 && k > .01; a.m.visible = vis; if (!vis) continue;
+      a.m.position.set(base.x, base.y + .3 + sube * suave(e), base.z); const s = R * (.7 + e * 1.1) * 2; a.m.scale.set(s, 1, s);
+      a.m.rotation.y = a.gi + t * .35; a.m.material.opacity = Math.sin(e * Math.PI) * .95 * k; }
+  });
+}
+
+// ORACION_BY («Le reza a un DRAGÓN… que se dé PRISA… vive LEJOS de ahí, al SURESTE»): la oración viaja. Un hilo de luz nace
+// en `de` (la choza), sube en arco sobre el mapa y cruza hasta `a` (la cima), con cabeza brillante y estela que se apaga
+// detrás; su color va de `color` a `color2` según avanza. `avance` = claves 0-1 (permite acelerar en «prisa»). La MISMA
+// fórmula de la curva está en tomas.py (_oracion_uv) para que la cámara siga la cabeza. Al llegar (avance 1) estalla.
+// Campos: de [u,v], a [u,v], avance (claves), alto (7), curva (.18: desvío lateral del arco, fracción del largo), dyA (.8),
+// dyB (4), estela (.35), ancho (.16), color ('#a9d4ff'), color2 ('#ff3b2a'), op.
+function capaOracionBy(c) {
+  const A = c.de, B = c.a, alto = c.alto ?? 7, cu = c.curva ?? .18, N = 160;
+  const du = B[0] - A[0], dv = B[1] - A[1], Cc = [(A[0] + B[0]) / 2 - dv * cu, (A[1] + B[1]) / 2 + du * cu];
+  const uvEn = s => [(1 - s) * (1 - s) * A[0] + 2 * (1 - s) * s * Cc[0] + s * s * B[0], (1 - s) * (1 - s) * A[1] + 2 * (1 - s) * s * Cc[1] + s * s * B[1]];
+  const pts = [];
+  for (let i = 0; i <= N; i++) { const s = i / N, [u, v] = uvEn(s); pts.push(P(u, v, (c.dyA ?? .8) * (1 - s) + (c.dyB ?? 4) * s + alto * 4 * s * (1 - s))); }
+  const curva = new THREE.CatmullRomCurve3(pts);
+  const U = { uS: { value: 0 }, uE: { value: c.estela ?? .35 }, uOp: { value: 0 }, uC1: { value: new THREE.Color(c.color || '#a9d4ff') },
+    uC2: { value: new THREE.Color(c.color2 || '#ff3b2a') }, uT: { value: 0 } };
+  const hazMat = (k) => new THREE.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: 'varying vec2 vU; void main(){ vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+    fragmentShader: `uniform float uS, uE, uOp, uT; uniform vec3 uC1, uC2; varying vec2 vU;
+      void main(){ float x = vU.x; if (x > uS) discard; float d = (uS - x) / uE; if (d > 1.) discard;
+        float a = pow(1. - d, 1.6) * (.75 + .25 * sin(x * 160. - uT * 18.));
+        vec3 col = mix(uC1, uC2, smoothstep(.25, .85, x)); col = mix(col, vec3(1.), ${k > .5 ? '.55' : '.0'} * (1. - d));
+        gl_FragColor = vec4(col, a * uOp * ${k.toFixed(2)}); }` });
+  const nucleo = new THREE.Mesh(new THREE.TubeGeometry(curva, 600, (c.ancho || .16) * .35, 8, false), hazMat(1));
+  const funda = new THREE.Mesh(new THREE.TubeGeometry(curva, 600, (c.ancho || .16) * 1.6, 8, false), hazMat(.35));
+  nucleo.renderOrder = 15; funda.renderOrder = 14; nucleo.frustumCulled = funda.frustumCulled = false; scene.add(funda, nucleo);
+  const cabeza = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'), transparent: true,
+    depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, opacity: 0 })); cabeza.renderOrder = 16; scene.add(cabeza);
+  const luz = new THREE.PointLight('#ffffff', 0, 14, 1.5); scene.add(luz);
+  const fin = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,200,180,1)', 'rgba(255,40,20,0)'), transparent: true,
+    depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 })); fin.renderOrder = 16; scene.add(fin);
+  const tLlega = Array.isArray(c.avance) ? ((c.avance.find(q => q[1] >= 1) || [1e9])[0]) : 1e9;   // determinista (cuadros sueltos)
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), s = clamp(claves(c.avance, t, 0)); U.uS.value = s; U.uOp.value = op * (s > 0 ? 1 : 0); U.uT.value = t;
+    const p = curva.getPointAt(Math.min(s, .9999)), col = U.uC1.value.clone().lerp(U.uC2.value, clamp((s - .25) / .6));
+    cabeza.visible = s > 0 && s < 1; cabeza.position.copy(p); cabeza.scale.setScalar(.55 + .1 * Math.sin(t * 20)); cabeza.material.opacity = op; cabeza.material.color.copy(col).lerp(new THREE.Color('#fff'), .4);
+    luz.position.copy(p); luz.color.copy(col); luz.intensity = s > 0 && s < 1 ? 30 * op : 0;
+    const e = (t - tLlega) / .9; fin.visible = e >= 0 && e < 1;
+    if (fin.visible) { fin.position.copy(curva.getPointAt(1)); fin.scale.setScalar(2 + e * 8); fin.material.opacity = (1 - e) * op; }
+    if (s >= 1) U.uOp.value = op * clamp(1 - (t - tLlega) / .8);
+  });
+}
+
+// MAGMA_BY («la cima de una montaña de MAGMA»): el cráter de Bayle se llena de magma vivo. Disco de lava con celdas de costra
+// que se mueven y se abren (ruido en el shader), borde incandescente, burbujas que revientan, calor que ondula hacia arriba
+// (sprites de bruma roja) y luz naranja que pinta las paredes del cráter. `k` (claves 0-1) = cuánto se llena (sube de nivel
+// y se enciende). Sigue el suelo del diorama cada cuadro (el cráter sube con el relieve).
+// Campos: u, v, radio (3), dy (claves o número: altura del nivel sobre el suelo del centro, .4), k, color ('#ff5a14'), op.
+function capaMagmaBy(c) {
+  const R = c.radio || 3, col = new THREE.Color(c.color || '#ff5a14');
+  const U = { uT: { value: 0 }, uK: { value: 0 }, uC: { value: col } };
+  const disco = new THREE.Mesh(new THREE.CircleGeometry(R, 96).rotateX(-Math.PI / 2), new THREE.ShaderMaterial({ uniforms: U, transparent: true,
+    depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2,
+    vertexShader: 'varying vec2 vP; void main(){ vP = position.xz; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+    fragmentShader: `uniform float uT, uK; uniform vec3 uC; varying vec2 vP;
+      vec2 h2(vec2 p){ p = vec2(dot(p, vec2(127.1, 311.7)), dot(p, vec2(269.5, 183.3))); return fract(sin(p) * 43758.5453); }
+      float cel(vec2 p){ vec2 i = floor(p), f = fract(p); float d = 9.;
+        for (int y = -1; y <= 1; y++) for (int x = -1; x <= 1; x++) { vec2 g = vec2(x, y), o = h2(i + g);
+          o = .5 + .45 * sin(uT * .6 + 6.28 * o); d = min(d, length(g + o - f)); } return d; }
+      void main(){ float r = length(vP) / ${R.toFixed(3)}; if (r > 1.) discard;
+        vec2 q = vP * 1.6 + vec2(uT * .08, -uT * .05); float c1 = cel(q), c2 = cel(q * 2.3 + 3.1);
+        float grieta = smoothstep(.10, .0, c1 - .02) + .5 * smoothstep(.12, .0, c2 - .03);
+        float calor = .55 + .45 * sin(uT * 2. + c1 * 9.);
+        vec3 costra = vec3(.10, .03, .02) * (1. - c1 * .5), lava = mix(uC, vec3(1., .86, .35), grieta * .7);
+        vec3 col = mix(costra, lava, clamp(grieta * 1.4 + (1. - smoothstep(.0, .5, c1)) * .25 * calor, 0., 1.));
+        col += uC * smoothstep(.75, 1., r) * .8;            // borde incandescente contra la pared
+        gl_FragColor = vec4(col * (.4 + 1.2 * uK), smoothstep(1., .93, r) * clamp(uK * 1.6, 0., 1.)); }` }));
+  disco.renderOrder = 8; disco.frustumCulled = false; scene.add(disco);
+  const texB = texturaRadial('rgba(255,210,120,1)', 'rgba(255,60,10,0)'), r = rnd(c.semilla || 17), burb = [];
+  for (let i = 0; i < 14; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: texB, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+    s.renderOrder = 9; scene.add(s); const a = r() * 6.28, rr = Math.sqrt(r()) * R * .8; burb.push({ s, x: Math.cos(a) * rr, z: Math.sin(a) * rr, f: r() * 5, p: 1.2 + r() * 1.6 }); }
+  const texH = texturaRadial('rgba(255,90,40,.55)', 'rgba(120,10,0,0)'), bruma = [];
+  for (let i = 0; i < 8; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: texH, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+    s.renderOrder = 10; scene.add(s); bruma.push({ s, f: i / 8, x: (r() - .5) * R, z: (r() - .5) * R }); }
+  const luz = new THREE.PointLight(col, 0, R * 5, 1.5); scene.add(luz);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), k = clamp(claves(c.k, t, 0)) * op, vis = k > .01; disco.visible = vis; luz.visible = vis;
+    U.uT.value = t; U.uK.value = k;
+    const base = P(c.u, c.v, claves(c.dy ?? .4, t, .4) * (.4 + .6 * k)); disco.position.copy(base);
+    luz.position.copy(base).y += 1.5; luz.intensity = 70 * k * (.85 + .15 * Math.sin(t * 3.7));
+    for (const b of burb) { const e = ((t + b.f) % b.p) / b.p; b.s.visible = vis && e < .5;
+      if (b.s.visible) { b.s.position.set(base.x + b.x, base.y + .05 + e * .3, base.z + b.z); b.s.scale.setScalar(.2 + e * .9); b.s.material.opacity = Math.sin(e * 2 * Math.PI) * k; } }
+    for (const h of bruma) { const e = (t * .25 + h.f) % 1; h.s.visible = vis;
+      h.s.position.set(base.x + h.x, base.y + .4 + e * R * 1.4, base.z + h.z); h.s.scale.setScalar(R * (.7 + e)); h.s.material.opacity = Math.sin(e * Math.PI) * .5 * k; }
+  });
+}
+
+// RAYO_BY (16-dic, er_bayle_atrocidades, gancho: el rayo rojo de Bayle el Temible cae en la cumbre del Pico escarpado):
+// relámpago 3D QUEBRADO que baja del cielo a (u, v) en cada tiempo de `golpes` (local). Cada golpe es otro trazo (semilla
+// distinta): tubo blanco de núcleo + funda roja aditiva + 3-6 ramas que se apagan antes; en el impacto: fogonazo, onda que
+// barre el suelo (anillo que se abre y se desvanece), luz roja que pinta la ladera y pavesas que suben. Entre golpes, un
+// resplandor rojo bajo queda latiendo en la cumbre (`brasa`). Forma nueva: ningún video tiene relámpago (mirada = recto).
+// Campos: u, v, dy (.2), golpes ([t…], local), alto (34), ancho (.32), color ('#ff2a1a'), nucleo ('#fff4ea'), ramas (4),
+// dur (.42 s por golpe), onda (radio final, 6), brasa (true), particulas (160), semilla (7), op.
+function capaRayoBy(c) {
+  const golpes = c.golpes || [0], alto = c.alto || 34, W = c.ancho || .32, DUR = c.dur || .42;
+  const base = new THREE.Vector3(), col = new THREE.Color(c.color || '#ff2a1a'), nuc = new THREE.Color(c.nucleo || '#fff4ea');
+  const g = new THREE.Group(); scene.add(g);   // todo en local: el grupo sigue al suelo del diorama cada cuadro
+  const trazo = (r, x0, y0, z0, x1, y1, z1, n, quiebre) => {
+    const pts = [new THREE.Vector3(x0, y0, z0)];
+    for (let i = 1; i < n; i++) { const k = i / n;
+      pts.push(new THREE.Vector3(x0 + (x1 - x0) * k + (r() - .5) * quiebre, y0 + (y1 - y0) * k + (r() - .5) * quiebre * .25, z0 + (z1 - z0) * k + (r() - .5) * quiebre)); }
+    pts.push(new THREE.Vector3(x1, y1, z1)); return pts;
+  };
+  const tubo = (pts, rad, mat) => { const cp = new THREE.CurvePath();
+    for (let i = 1; i < pts.length; i++) cp.add(new THREE.LineCurve3(pts[i - 1], pts[i]));
+    const m = new THREE.Mesh(new THREE.TubeGeometry(cp, pts.length * 3, rad, 6, false), mat); m.frustumCulled = false; return m; };
+  const matN = () => new THREE.MeshBasicMaterial({ color: nuc, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
+  const matF = () => new THREE.MeshBasicMaterial({ color: col, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
+  const bolts = golpes.map((tg, k) => {
+    const r = rnd((c.semilla || 7) * 31 + k * 977), gb = new THREE.Group(); g.add(gb);
+    const x0 = (r() - .5) * alto * .35, z0 = (r() - .5) * alto * .35, y0 = alto;
+    const tronco = trazo(r, x0, y0, z0, 0, 0, 0, 14, alto * .12);
+    const piezas = [];
+    const pon = (pts, w, dueño) => { const n = tubo(pts, w * .38, matN()), f = tubo(pts, w, matF()), h = tubo(pts, w * 3.2, matF());
+      n.renderOrder = 16; f.renderOrder = 15; h.renderOrder = 14; gb.add(h, f, n); piezas.push({ n, f, h, dueño }); };
+    pon(tronco, W, 0);
+    const nr = (c.ramas ?? 4) + Math.floor(r() * 3);
+    for (let i = 0; i < nr; i++) {
+      const a = tronco[2 + Math.floor(r() * (tronco.length - 5))], ang = r() * 6.283, lg = alto * (.12 + r() * .18);
+      pon(trazo(r, a.x, a.y, a.z, a.x + Math.cos(ang) * lg * .7, a.y - lg, a.z + Math.sin(ang) * lg * .7, 6, lg * .3), W * .45, 1);
+    }
+    return { tg, gb, piezas };
+  });
+  // fogonazo + onda en el suelo + luz + brasa
+  const texF = texturaRadial('rgba(255,235,225,1)', 'rgba(255,40,20,0)'), texB = texturaRadial('rgba(255,70,40,1)', 'rgba(120,0,0,0)');
+  const spr = (tex, o) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: false, transparent: true }));
+    s.renderOrder = o; g.add(s); return s; };
+  const flash = spr(texF, 17), brasa = spr(texB, 14);
+  const onda = new THREE.Mesh(new THREE.RingGeometry(.86, 1, 96).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+  onda.position.set(0, .15, 0); onda.renderOrder = 13; g.add(onda);
+  const luz = new THREE.PointLight(col, 0, (c.onda || 6) * 4.5, 1.4); luz.position.set(0, 2.5, 0); g.add(luz);
+  // pavesas: nacen en cada golpe y suben en espiral suelta
+  const NP = c.particulas ?? 160, rp = rnd((c.semilla || 7) + 5), pa = [];
+  for (let i = 0; i < NP; i++) pa.push({ k: Math.floor(rp() * golpes.length), a: rp() * 6.283, r: .3 + rp() * 2.4, v: 1.5 + rp() * 3.5, vida: 1.2 + rp() * 1.6, tam: .5 + rp() });
+  const pg = new THREE.BufferGeometry(), pp = new Float32Array(NP * 3), pal = new Float32Array(NP);
+  pg.setAttribute('position', new THREE.BufferAttribute(pp, 3)); pg.setAttribute('al', new THREE.BufferAttribute(pal, 1));
+  const pm = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    uniforms: { uCol: { value: new THREE.Color('#ff7a3a') }, uOp: { value: 1 } },
+    vertexShader: 'attribute float al; varying float vA; void main(){ vA = al; vec4 mv = modelViewMatrix * vec4(position, 1.); gl_PointSize = 520. / -mv.z; gl_Position = projectionMatrix * mv; }',
+    fragmentShader: 'uniform vec3 uCol; uniform float uOp; varying float vA; void main(){ float d = length(gl_PointCoord - .5); if (d > .5) discard; gl_FragColor = vec4(mix(vec3(1.,.95,.8), uCol, d * 2.), (1. - d * 2.) * vA * uOp); }' });
+  const puntos = new THREE.Points(pg, pm); puntos.frustumCulled = false; puntos.renderOrder = 18; g.add(puntos);
+  const R1 = c.onda || 6;
+  actualizables.push(t => {
+    g.position.copy(P(c.u, c.v, claves(c.dy ?? .2, t, .2)));
+    const op = claves(c.op, t, 1);
+    let pico = 0;                                  // el golpe más fuerte en este cuadro (para luz, fogonazo y onda)
+    let ondaS = 0, ondaA = 0;
+    for (const b of bolts) {
+      const e = (t - b.tg) / DUR, vis = e >= 0 && e < 1 && op > .01; b.gb.visible = vis;
+      if (e >= 0 && e < 2.2) { const a = Math.max(0, 1 - e / 2.2); if (a > ondaA) { ondaA = a; ondaS = e / 2.2; } }
+      if (!vis) continue;
+      const parpa = e < .12 ? e / .12 : (1 - e) * (.65 + .35 * Math.sin(t * 90 + b.tg * 13));   // entra de golpe, tiembla al irse
+      pico = Math.max(pico, parpa);
+      for (const q of b.piezas) { const k = q.dueño ? clamp(1 - e * 1.6) : 1;
+        q.n.material.opacity = parpa * k * op; q.f.material.opacity = parpa * k * op * .8; q.h.material.opacity = parpa * k * op * .18; }
+    }
+    flash.material.opacity = Math.min(pico, .8) * op; flash.scale.setScalar(5 + pico * 7); flash.position.y = 1.2;   // 16-dic: a 8+14 quemaba el cuadro
+    onda.material.opacity = ondaA * .8 * op; onda.scale.setScalar(.5 + R1 * (1 - Math.pow(1 - ondaS, 3)));
+    const lat = (c.brasa ?? true) && t > golpes[0] ? .35 + .15 * Math.sin(t * 3.1) + .08 * Math.sin(t * 7.7) : 0;
+    luz.intensity = (pico * 260 + lat * 40) * op;
+    brasa.material.opacity = lat * op; brasa.scale.setScalar(5 + lat * 3);
+    for (let i = 0; i < NP; i++) { const q = pa[i], s = t - golpes[q.k] - .05;
+      if (s < 0 || s > q.vida) { pal[i] = 0; pp[i * 3 + 1] = -999; continue; }
+      const k = s / q.vida, rr = q.r * (1 + k * 1.5), aa = q.a + s * 1.3;
+      pp[i * 3] = Math.cos(aa) * rr; pp[i * 3 + 1] = .3 + q.v * s - .4 * s * s; pp[i * 3 + 2] = Math.sin(aa) * rr;
+      pal[i] = (1 - k) * q.tam; }
+    pg.attributes.position.needsUpdate = true; pg.attributes.al.needsUpdate = true; pm.uniforms.uOp.value = op;
+  });
+}
+
+// TORMENTA FUERA DEL TIEMPO (tormenta_by, 16-dic-2026, er_bayle_atrocidades T3: Farum Azula). Remolino de nubes en
+// espiral (3 brazos) sobre el punto u,v que gira y en `invierte` se frena y gira AL REVÉS («fuera del tiempo»); relámpagos
+// blanco-azules en `rayos`; `huida` = luz dorada que sube del centro y se va al cielo (el dios que huyó); intruso rojo
+// (Bayle): llega en espiral de fuera (tIn → orbita el borde), se lanza al centro en tAtaca (golpe rojo: anillo + luz), vuelve
+// al borde y en tHuyeI sale disparado hacia `salida` (grados) fuera del cuadro hasta tFin. Todo determinista (solo depende de t).
+// Campos: u, v, radio (en u, .045), alto (3), k (claves 0-1), vel (.9), invierte, rayos [t…], huida, tIn, tAtaca, tHuyeI,
+// tFin, entra (grados de llegada), salida (grados), color ('#d8d2c6'), op, semilla.
+function capaTormentaBy(c) {
+  const r = rnd(c.semilla || 19), R = (c.radio || .045) * MAPA, H = c.alto || 3, g = new THREE.Group(); scene.add(g);
+  const N = 1400, dat = [];
+  for (let i = 0; i < N; i++) {
+    const hq = c.hueco ?? .18, rr = hq + Math.pow(r(), .7) * (1.13 - hq), brazo = (i % 3) * 2.094;
+    dat.push([brazo + 2.4 * Math.log(rr) + (r() - .5) * .9, rr, (r() - .3) * H * (.4 + rr * .6), r()]);
+  }
+  const mkPts = (n0, n1, tam, col) => {
+    const geo = new THREE.BufferGeometry(), pos = new Float32Array((n1 - n0) * 3); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const m = new THREE.PointsMaterial({ color: col, size: tam, map: texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'),
+      transparent: true, depthWrite: false, opacity: 0 });
+    const p = new THREE.Points(geo, m); p.frustumCulled = false; p.renderOrder = 9; g.add(p); return { geo, pos, m, n0, n1 };
+  };
+  const nubes = [mkPts(0, 900, 2.6, c.color || '#d8d2c6'), mkPts(900, N, 1.1, '#f4efe4')];
+  const tI = c.invierte ?? 1e9, vel = c.vel || .9;
+  const fase = t => { let s = 0; const dt = 1 / 30; for (let x = 0; x < t; x += dt) s += dt * (1 - 2 * suave((x - tI) / 1.4)); return s; };
+  // relámpagos
+  const rayos = (c.rayos || []).map((tr, j) => {
+    const a = r() * 6.28, rr = .5 + r() * .5, pts = [], n = 9;
+    for (let i = 0; i <= n; i++) { const k = i / n; pts.push(new THREE.Vector3(Math.cos(a) * R * rr * (1 - k * .8) + (r() - .5) * R * .12,
+      H * 1.1 * (1 - k) + .4, Math.sin(a) * R * rr * (1 - k * .8) + (r() - .5) * R * .12)); }
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: '#dfeaff', transparent: true,
+      opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false })); ln.renderOrder = 14; g.add(ln); return [tr, ln];
+  });
+  const luz = new THREE.PointLight('#cfe0ff', 0, R * 4, 1.4); luz.position.set(0, H * 1.2, 0); g.add(luz);
+  // sprites: intruso rojo con estela y luz dorada del dios
+  const spr = (col, tam) => { const m = new THREE.SpriteMaterial({ map: texturaRadial(col, 'rgba(0,0,0,0)'), transparent: true, opacity: 0,
+    depthWrite: false, blending: THREE.AdditiveBlending }); const s = new THREE.Sprite(m); s.scale.set(tam, tam, 1); s.renderOrder = 15; g.add(s); return s; };
+  const roj = spr('rgba(255,70,40,1)', 2.2), oro = spr('rgba(255,220,130,1)', 3.0);
+  const NE = 26, estela = [], ESTO = [];
+  for (let i = 0; i < NE; i++) { estela.push(spr('rgba(255,90,50,1)', 1.6 * (1 - i / NE) + .2)); ESTO.push(spr('rgba(255,225,150,1)', 2.2 * (1 - i / NE) + .2)); }
+  const anillo = new THREE.Mesh(new THREE.RingGeometry(.9, 1, 64).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#ff3a1a',
+    transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide })); anillo.renderOrder = 8; g.add(anillo);
+  const luzR = new THREE.PointLight('#ff4a20', 0, R * 5, 1.3); g.add(luzR);
+  const aE = (c.entra ?? 220) * Math.PI / 180, aS = (c.salida ?? 230) * Math.PI / 180;
+  const tIn = c.tIn ?? 1e9, tA = c.tAtaca ?? 1e9, tH = c.tHuyeI ?? 1e9, tF = c.tFin ?? tH + 1.5;
+  const intruso = t => {                                   // → [x, y, z, visible]
+    if (t < tIn) return null;
+    const orb = (tt, rad) => { const a = aE + (tt - tIn) * .9; return [Math.cos(a) * rad, H * .7, Math.sin(a) * rad]; };
+    if (t < tIn + 2) { const k = suave((t - tIn) / 2); return orb(t, R * (3.2 - 2.0 * k)); }
+    if (t < tA - .5 || t > tH + 0 && false) return orb(t, R * 1.2);
+    if (t < tA) { const k = suave((t - (tA - .5)) / .5), o = orb(t, R * 1.2 * (1 - k)); o[1] = H * (.7 - .4 * k); return o; }
+    if (t < tA + .8) { const k = suave((t - tA) / .8); return orb(t, R * 1.2 * k); }
+    if (t < tH) return orb(t, R * 1.2);
+    if (t < tF) { const k = Math.pow(clamp((t - tH) / (tF - tH)), 1.6), o0 = orb(tH, R * 1.2);
+      return [o0[0] + Math.cos(aS) * R * 9 * k, H * (.7 + 1.5 * k), o0[2] + Math.sin(aS) * R * 9 * k]; }
+    return null;
+  };
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), K = claves(c.k, t, 1) * op; g.visible = op > .01; if (!g.visible) return;
+    g.position.copy(P(c.u, c.v, .3));
+    const f = fase(t);
+    nubes.forEach(nb => {
+      for (let i = nb.n0; i < nb.n1; i++) { const [a0, rr, h, q] = dat[i], a = a0 + f * vel / (.25 + rr), j = (i - nb.n0) * 3;
+        nb.pos[j] = Math.cos(a) * R * rr; nb.pos[j + 1] = h + Math.sin(f * 2 + q * 6.28) * .15; nb.pos[j + 2] = Math.sin(a) * R * rr; }
+      nb.geo.attributes.position.needsUpdate = true; nb.m.opacity = K * (nb.n0 ? .55 : .32) * (c.densidad ?? 1);
+    });
+    let flash = 0;
+    rayos.forEach(([tr, ln]) => { const d = t - tr, v = d >= 0 && d < .35 ? (1 - d / .35) * (d < .05 || (d > .12 && d < .18) ? 1 : .55) : 0;
+      ln.material.opacity = v * op; flash = Math.max(flash, v); });
+    luz.intensity = flash * 120 * op;
+    // dios que huye
+    const dh = t - (c.huida ?? 1e9);
+    if (dh >= 0 && dh < 3.2) { const k = suave(dh / 2.6), y = .5 + k * 40; oro.position.set(0, y, 0); oro.material.opacity = op * (1 - clamp((dh - 2.2) / 1)) ;
+      ESTO.forEach((s, i) => { const kk = suave(Math.max(0, dh - i * .04) / 2.6); s.position.set(0, .5 + kk * 40, 0); s.material.opacity = oro.material.opacity * (1 - i / NE) * .6; });
+    } else { oro.material.opacity = 0; ESTO.forEach(s => s.material.opacity = 0); }
+    // intruso
+    const p = intruso(t), fin = t > tF ? 0 : 1;
+    if (p) { roj.position.set(...p); roj.material.opacity = op * clamp((t - tIn) / .4) * (t > tH ? 1 - clamp((t - tH) / (tF - tH)) * .6 : 1) * fin;
+      estela.forEach((s, i) => { const q = intruso(t - (i + 1) * .035); if (q) { s.position.set(...q); s.material.opacity = roj.material.opacity * (1 - i / NE) * .55; } else s.material.opacity = 0; });
+    } else { roj.material.opacity = 0; estela.forEach(s => s.material.opacity = 0); }
+    const da = t - tA;
+    if (da >= 0 && da < 1.4) { const k = da / 1.4; anillo.scale.setScalar(R * (.2 + 2.2 * k)); anillo.material.opacity = op * (1 - k) * .9;
+      luzR.intensity = op * 90 * Math.max(0, 1 - da / .9); luzR.position.set(0, H * .5, 0); }
+    else { anillo.material.opacity = 0; luzR.intensity = 0; }
+  });
+}
+
+// PISADAS QUE SUBEN (huellas_by, 16-dic-2026, er_bayle T5: «escala el pico»). Huellas alternas (izq/der) que se van
+// imprimiendo a lo largo de `puntos` [[u,v]…] entre t0 y t0+dur, con una cabeza de luz que las va dejando; cada huella brilla
+// al nacer y se queda tenue. Campos: puntos, t0, dur, paso (.0035 en u), tam (.45), color ('#9fd0ff'), dy (.08), op.
+function capaHuellasBy(c) {
+  const pts = c.puntos.map(([u, v]) => new THREE.Vector2(u, v)), L = [];
+  let tot = 0; for (let i = 1; i < pts.length; i++) { tot += pts[i].distanceTo(pts[i - 1]); L.push(tot); }
+  const en = s => { let i = 0; while (i < L.length - 1 && L[i] < s) i++; const a = i ? L[i - 1] : 0, k = (s - a) / Math.max(L[i] - a, 1e-9);
+    const A = pts[i], B = pts[i + 1]; return [A.x + (B.x - A.x) * k, A.y + (B.y - A.y) * k, Math.atan2(B.y - A.y, (B.x - A.x))]; };
+  const paso = c.paso || .0035, n = Math.max(2, Math.floor(tot / paso)), tam = c.tam || .45, col = c.color || '#9fd0ff';
+  const tex = texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'), g = new THREE.Group(); scene.add(g);
+  const hs = [];
+  for (let i = 0; i < n; i++) {
+    const m = new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending });
+    const sp = new THREE.Sprite(m); sp.scale.set(tam * .55, tam, 1); sp.renderOrder = 12; g.add(sp);
+    const [u, v, a] = en((i + .5) * paso), lado = (i % 2 ? 1 : -1) * paso * .28;
+    hs.push([sp, u - Math.sin(a) * lado, v + Math.cos(a) * lado, (i + .5) / n]);
+  }
+  const cab = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, opacity: 0, depthWrite: false,
+    blending: THREE.AdditiveBlending })); cab.scale.set(tam * 3, tam * 3, 1); cab.renderOrder = 13; g.add(cab);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), k = clamp((t - c.t0) / c.dur); g.visible = op > .01 && t >= c.t0 - .1; if (!g.visible) return;
+    hs.forEach(([sp, u, v, q]) => { const d = (k - q) * c.dur; sp.position.copy(P(u, v, c.dy ?? .08));
+      sp.material.opacity = d < 0 ? 0 : op * (.45 + .55 * Math.exp(-d * 2.5)); });
+    const [u, v] = en(Math.min(k, .9999) * tot); cab.position.copy(P(u, v, (c.dy ?? .08) + .2));
+    cab.material.opacity = op * (k < 1 ? .9 : Math.max(0, 1 - (t - c.t0 - c.dur) / .6));
+  });
+}
+
+// SACRIFICIO (sacrificio_by, 16-dic-2026, er_bayle T6: «Bayle y su linaje han servido de sacrificio»). Chispas rojas que
+// nacen repartidas en `poligono` (o en un anillo `radio` alrededor de `destino`) entre t0 y t1 y viajan en arco hasta el
+// `destino` en `viaje` s; el destino acumula un resplandor rojo que crece con cada llegada (luz + sprite). Determinista.
+// Campos: destino [u,v], poligono | radio, n (60), t0, t1, viaje (1.6), alto (4), color ('#ff3a1a'), dy (.3), op, semilla.
+function capaSacrificioBy(c) {
+  const r = rnd(c.semilla || 29), n = c.n || 60, Dn = c.destino, ori = [];
+  if (c.poligono) {
+    const [u0, v0, u1, v1] = c.poligono.reduce((b, [u, v]) => [Math.min(b[0], u), Math.min(b[1], v), Math.max(b[2], u), Math.max(b[3], v)], [1, 1, 0, 0]);
+    let it = 0; while (ori.length < n && it++ < n * 60) { const u = u0 + r() * (u1 - u0), v = v0 + r() * (v1 - v0); if (dentro(c.poligono, u, v)) ori.push([u, v]); }
+  } else for (let i = 0; i < n; i++) { const a = r() * 6.28, rr = (c.radio || .08) * (.4 + .6 * Math.sqrt(r())); ori.push([Dn[0] + Math.cos(a) * rr, Dn[1] + Math.sin(a) * rr * 1.2]); }
+  const tex = texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'), col = c.color || '#ff3a1a', g = new THREE.Group(); scene.add(g);
+  const viaje = c.viaje || 1.6, H = c.alto || 4, NE = 6;
+  const ch = ori.map((o, i) => { const ts = c.t0 + (c.t1 - c.t0) * (i / Math.max(ori.length - 1, 1)) + (r() - .5) * .25, sp = [];
+    for (let j = 0; j < NE; j++) { const m = new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, opacity: 0, depthWrite: false,
+      blending: THREE.AdditiveBlending }); const s = new THREE.Sprite(m); const z = .9 * (1 - j / NE) + .15; s.scale.set(z, z, 1); s.renderOrder = 13; g.add(s); sp.push(s); }
+    return [o, ts, sp]; });
+  const brillo = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, opacity: 0, depthWrite: false,
+    blending: THREE.AdditiveBlending })); brillo.renderOrder = 14; g.add(brillo);
+  const luz = new THREE.PointLight(col, 0, 30, 1.4); g.add(luz);
+  const A = new THREE.Vector3(), B = new THREE.Vector3();
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1); g.visible = op > .01; if (!g.visible) return;
+    B.copy(P(Dn[0], Dn[1], c.dy ?? .3)); let llegadas = 0;
+    ch.forEach(([o, ts, sp]) => {
+      A.copy(P(o[0], o[1], c.dy ?? .3));
+      sp.forEach((s, j) => { const k = (t - ts - j * .045) / viaje;
+        if (k < 0 || k > 1) { s.material.opacity = 0; return; }
+        const e = suave(k); s.position.lerpVectors(A, B, e); s.position.y += Math.sin(Math.PI * e) * H;
+        s.material.opacity = op * (1 - j / NE) * (k < .1 ? k / .1 : 1); });
+      if (t > ts + viaje) llegadas++;
+    });
+    const q = llegadas / ch.length; brillo.position.copy(B); brillo.scale.setScalar(1 + q * 5 + Math.sin(t * 9) * .2 * q);
+    brillo.material.opacity = op * Math.min(1, q * 1.4) * .8; luz.position.copy(B); luz.position.y += 2; luz.intensity = op * q * 140;
   });
 }
 
@@ -4599,6 +5031,21 @@ window.cuadro = t => {
   return Q.get('png') ? renderer.domElement.toDataURL('image/png') : renderer.domElement.toDataURL('image/jpeg', .94);
 };
 window.anclas = () => ultimasAnclas;
+// 15-dic (fo_lugares_perturbadores): las anclas SIN pintar el cuadro (escena + cámara del instante t, sin renderDOF) para
+// rehacer <toma>.anclas.json tras mover la altura de un marcador sin re-renderizar el 3D (atlas/_anclas.py del video).
+window.soloAnclas = t => {
+  ultimoT = t;
+  for (const f of actualizables) f(t);
+  luces(t); camaraEn(t); for (const f of posCamara) f(t);
+  camera.updateMatrixWorld();
+  const a = {};
+  for (const [id, fn] of Object.entries(anclasDef)) {
+    const p = fn(); if (!p) continue;
+    const v = p.clone().project(camera);
+    a[id] = [Math.round((v.x * .5 + .5) * W), Math.round((.5 - v.y * .5) * H), v.z < 1 && Math.abs(v.x) < 1.2 && Math.abs(v.y) < 1.2 ? 1 : 0];
+  }
+  return a;
+};
 
 // ====== wow_bandas_9dic K9 (diseñado el 2-dic, integrado el 3-dic): capas nuevas del kit
 // ------------------------------------------------------------------ VUELO y OBJETO (K9 de wow_bandas_9dic, 2-dic-2026)
@@ -9674,6 +10121,14 @@ function capaLacreT8(c) {
       else if (c.tipo === 'picas_md4') capaPicasMd4(c);
       else if (c.tipo === 'frenesi_md1') capaFrenesiMd1(c);
       else if (c.tipo === 'niebla_jefe_md1') capaNieblaJefeMd1(c);
+      else if (c.tipo === 'tormenta_by') capaTormentaBy(c);
+      else if (c.tipo === 'huellas_by') capaHuellasBy(c);
+      else if (c.tipo === 'sacrificio_by') capaSacrificioBy(c);
+      else if (c.tipo === 'rayo_by') capaRayoBy(c);
+      else if (c.tipo === 'caballo_by') capaCaballoBy(c);
+      else if (c.tipo === 'fiel_by') capaFielBy(c);
+      else if (c.tipo === 'oracion_by') capaOracionBy(c);
+      else if (c.tipo === 'magma_by') capaMagmaBy(c);
       else if (c.tipo === 'estela_ast') capaEstelaAst(c);
       else if (c.tipo === 'toque_ast') capaToqueAst(c);
       else if (c.tipo === 'sombra_nave_ast') capaSombraNaveAst(c);
@@ -9697,6 +10152,14 @@ function capaLacreT8(c) {
       else if (c.tipo === 'lacre_t8') capaLacreT8(c);
       else if (c.tipo === 'equis_tesoro') capaEquisTesoro(c);
       else if (c.tipo === 'pilares_t6') capaPilaresT6(c);
+      else if (c.tipo === 'ascensor_sm') capaAscensorSM(c);                // fo_lugares_perturbadores T1 (15-dic)
+      else if (c.tipo === 'destellos_horizonte') capaDestellosHorizonte(c);   // fo_24_horas T1 (17-dic)
+      else if (c.tipo === 'lluvia_viento') capaLluviaViento(c);          // fo_24_horas T3 (17-dic)
+      else if (c.tipo === 'sombra_nuclear') capaSombraNuclear(c);        // fo_24_horas T4 (17-dic)
+      else if (c.tipo === 'linternas') capaLinternas(c);                  // fo_24_horas T6 (17-dic)
+      else if (c.tipo === 'paracaidas') capaParacaidas(c);                // fo_24_horas T6 (17-dic)
+      else if (c.tipo === 'geiger') capaGeiger(c);                        // fo_24_horas T7 (17-dic)
+      else if (c.tipo === 'onda_sombra') capaOndaSombra(c);                  // fo_24_horas T2 (17-dic)
       else if (c.tipo === 'senal_radio_cw') await capaSenalRadioCw(c);
       else if (c.tipo === 'fichas_pie_cw') capaFichasPieCw(c);
       else if (c.tipo === 'escarcha_cw') capaEscarchaCw(c);
@@ -9711,6 +10174,22 @@ function capaLacreT8(c) {
       else if (c.tipo === 'pasaporte_dlg') capaPasaporteDlg(c);
       else if (c.tipo === 'circulo_lobo') await capaCirculoLobo(c);
       else if (c.tipo === 'cara_cita') await capaCaraCita(c);
+      else if (c.tipo === 'contador_hielo') capaContadorHielo(c);               // tes_recompensas_nunca gancho (16-dic)
+      else if (c.tipo === 'armeria_comarcas') await capaArmeriaComarcas(c);
+      else if (c.tipo === 'escalera_niveles') await capaEscaleraNiveles(c);
+      else if (c.tipo === 'cara_medalla') await capaCaraMedalla(c);
+      else if (c.tipo === 'tragaperras') capaTragaperras(c);
+      else if (c.tipo === 'etiquetas_nivel') capaEtiquetasNivel(c);
+      else if (c.tipo === 'tramos_gemelos') capaTramosGemelos(c);
+      else if (c.tipo === 'colmillo_medidor') capaColmilloMedidor(c);
+      else if (c.tipo === 'reloj_tramos') capaRelojTramos(c);
+      else if (c.tipo === 'pedestal_recarga') await capaPedestalRecarga(c);
+      else if (c.tipo === 'balanza_monedas') await capaBalanzaMonedas(c);
+      else if (c.tipo === 'clones_arco') await capaClonesArco(c);
+      else if (c.tipo === 'lazo_mara') capaLazoMara(c);                       // tes_parejas_nunca gancho (17-dic)
+      else if (c.tipo === 'eco_bucle') capaEcoBucle(c);                       // tes_parejas_nunca p15
+      else if (c.tipo === 'velo_verde') capaVeloVerde(c);                     // tes_parejas_nunca p14
+      else if (c.tipo === 'goteo_monedas') capaGoteoMonedas(c);               // tes_parejas_nunca p12
       else if (c.tipo === 'voxel') await capaVoxel(c);                      // MINECRAFT (13-dic, §11)
       else if (c.tipo === 'ente_mc') await capaEnteMC(c);
       else if (c.tipo === 'item_mc') await capaItemMC(c);
@@ -9719,6 +10198,8 @@ function capaLacreT8(c) {
       else if (c.tipo === 'cielo_mc') await capaCieloMC(c);
       else if (c.tipo === 'calco_mc') await capaCalcoMC(c);
       else if (c.tipo === 'temblor_mc') capaTemblorMC(c);
+      else if (c.tipo === 'destellos_mc') capaDestellosMC(c);
+      else if (c.tipo === 'cuadro_mc') await capaCuadroMC(c);
     }
     for (const c of escritorios) await capaEscritorio(c);
     for (const [id, [u, v, dy]] of Object.entries(E.anclas || {})) anclasDef[id] = () => P(u, v, dy || 0);
@@ -12062,6 +12543,44 @@ const MODELOS_MC = {
     { id: 'p2', piv: [-3, 6, 5], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 1 },
     { id: 'p3', piv: [3, 6, 5], caja: [4, 6, 4, 0, 16, 0, -3, 0], pierna: 0 }] },
 };
+// JUGADOR (15-dic-2026, mc_herobrine): PlayerModel de Java con piel ancha 64×64 (capa interior + exterior inflada: gorro 0,5,
+// chaqueta/mangas/pantalón 0,25). p0/p1 = piernas, p2/p3 = brazos (se balancean al revés que la pierna de su lado).
+// 'herobrine' = la misma piel de Steve + ojos BLANCOS que brillan (planos sin luz en la cara + halo aditivo; `c.ojos`).
+const PARTES_JUGADOR = [
+  { id: 'cabeza', piv: [0, 24, 0], caja: [8, 8, 8, 0, 0, 0, 4, 0] },
+  { id: 'gorro', padre: 'cabeza', piv: [0, 0, 0], caja: [8, 8, 8, 32, 0, 0, 4, 0], infla: .5 },
+  { id: 'cuerpo', piv: [0, 18, 0], caja: [8, 12, 4, 16, 16, 0, 0, 0] },
+  { id: 'chaqueta', padre: 'cuerpo', piv: [0, 0, 0], caja: [8, 12, 4, 16, 32, 0, 0, 0], infla: .25 },
+  { id: 'p0', piv: [-1.9, 12, 0], caja: [4, 12, 4, 0, 16, 0, -6, 0], pierna: 0 },
+  { id: 'p0b', padre: 'p0', piv: [0, 0, 0], caja: [4, 12, 4, 0, 32, 0, -6, 0], infla: .25 },
+  { id: 'p1', piv: [1.9, 12, 0], caja: [4, 12, 4, 16, 48, 0, -6, 0], pierna: 1 },
+  { id: 'p1b', padre: 'p1', piv: [0, 0, 0], caja: [4, 12, 4, 0, 48, 0, -6, 0], infla: .25 },
+  { id: 'p2', piv: [-5, 22, 0], caja: [4, 12, 4, 40, 16, -1, -4, 0], pierna: 1, brazo: 1 },
+  { id: 'p2b', padre: 'p2', piv: [0, 0, 0], caja: [4, 12, 4, 40, 32, -1, -4, 0], infla: .25 },
+  { id: 'p3', piv: [5, 22, 0], caja: [4, 12, 4, 32, 48, 1, -4, 0], pierna: 0, brazo: 1 },
+  { id: 'p3b', padre: 'p3', piv: [0, 0, 0], caja: [4, 12, 4, 48, 48, 1, -4, 0], infla: .25 }];
+MODELOS_MC.steve = { tex: 'entity/player/wide/steve.png', tw: 64, th: 64, partes: PARTES_JUGADOR, alto: 32 };
+MODELOS_MC.herobrine = { ...MODELOS_MC.steve, ojos: true };
+function texHalo() {
+  if (texHalo.t) return texHalo.t;
+  const cv = document.createElement('canvas'); cv.width = cv.height = 64; const g = cv.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.25, 'rgba(235,245,255,.55)'); gr.addColorStop(1, 'rgba(200,220,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); texHalo.t = new THREE.CanvasTexture(cv); return texHalo.t;
+}
+// ojos de Herobrine en la cara (+z) de la cabeza: columnas 9-10 y 13-14, fila 12 de la piel → x ±2, y 3,5 (en px del modelo)
+function ojosHerobrine(cabeza) {
+  const U = { brillo: 1, halo: 1 }, mats = [];
+  for (const x of [-2, 2]) {
+    const m = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, depthWrite: false });
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(2, 1), m); pl.position.set(x, 3.5, 4.6); pl.renderOrder = 6; cabeza.add(pl);
+    const sm = new THREE.SpriteMaterial({ map: texHalo(), blending: THREE.AdditiveBlending, transparent: true, depthWrite: false });
+    const sp = new THREE.Sprite(sm); sp.position.set(x, 3.5, 5.2); sp.scale.set(5, 5, 1); sp.renderOrder = 7; cabeza.add(sp);
+    mats.push([m, sm, sp]);
+  }
+  return v => { for (const [m, sm, sp] of mats) { m.opacity = clamp(v * 1.5); sm.opacity = clamp(v) * .5;
+    sp.scale.setScalar(1.6 + 1.1 * v); } };   // halo chico: a 2,4 m de la cara no debe tapar la cara (prueba T1, 15-dic)
+}
 async function modeloMC(nombre, matExtra = {}) {
   const M = MODELOS_MC[nombre];
   const tex = await texMC(MC_TEX + M.tex);
@@ -12070,7 +12589,10 @@ async function modeloMC(nombre, matExtra = {}) {
   for (const p of M.partes) {
     const [w, h, d, u, v, ox, oy, oz] = p.caja;
     const g = new THREE.Group(); g.position.set(...p.piv);
-    const m = new THREE.Mesh(cajaMC(w, h, d, u, v, M.tw, M.th, ox, oy, oz), mat); m.castShadow = true; m.receiveShadow = true;
+    let geo;
+    if (p.infla) { geo = cajaMC(w, h, d, u, v, M.tw, M.th); geo.scale((w + 2 * p.infla) / w, (h + 2 * p.infla) / h, (d + 2 * p.infla) / d);
+      geo.translate(ox, oy, oz); } else geo = cajaMC(w, h, d, u, v, M.tw, M.th, ox, oy, oz);
+    const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.receiveShadow = true;
     g.add(m); if (p.rx) g.rotation.x = p.rx;
     (p.padre ? partes[p.padre] : raiz).add(g); partes[p.id] = g; g.userData = { ...p, base: g.position.clone() };
   }
@@ -12125,7 +12647,9 @@ async function capaEnteMC(c) {
   } else disolverMC(A.mat, UB, true, MODELOS_MC[c.modelo].tw, MODELOS_MC[c.modelo].th);
   const blob = sombraBlob(14 * esc); grupo.add(blob);
   let rumbo = (c.rumbo || 0) * Math.PI / 180, fase = 0, ultT = null, pos = new THREE.Vector3();
-  const altoCab = morfo ? 28 : (c.modelo === 'creeper' ? 22 : 12);
+  const altoCab = morfo ? 28 : (MODELOS_MC[c.modelo].alto || (c.modelo === 'creeper' ? 22 : 12));
+  // ojos: número fijo o claves [[t, v], ...] (0 = apagados, 1 = brillo normal, >1 = destello)
+  const ojos = MODELOS_MC[c.modelo] && MODELOS_MC[c.modelo].ojos ? ojosHerobrine(A.partes.cabeza) : null;
   if (c.ancla) anclasDef[c.ancla] = () => grupo.visible ? grupo.position.clone().add(new THREE.Vector3(0, altoCab * esc * 1.25, 0)) : null;
   if (c.anclaPies) anclasDef[c.anclaPies] = () => grupo.visible ? grupo.position.clone() : null;
   const pata = (P, k, amp) => { for (const id of ['p0', 'p1', 'p2', 'p3']) { const g = P.partes[id]; if (g) g.rotation.x = (g.userData.pierna ? 1 : -1) * Math.sin(k) * amp; } };
@@ -12146,6 +12670,7 @@ async function capaEnteMC(c) {
     const ap = c.aparece !== undefined ? rebote((t - c.aparece) / .35) : 1;
     grupo.position.copy(BW(w, cp[0], y, cp[1])); grupo.rotation.y = rumbo; grupo.scale.setScalar(Math.max(ap, .0001));
     blob.position.y = .02 * w.b;
+    if (ojos) ojos(typeof c.ojos === 'number' ? c.ojos : (c.ojos ? claves(c.ojos, t, 1) : 1));
     const amp = Math.min(cp[3] / 1.5, 1) * .9;
     pata(A, fase, amp); if (B) pata(B, fase, amp);
     // la cabeza mira a la cámara (la IA del modelo «miraba al jugador»)
@@ -12167,7 +12692,12 @@ async function capaEnteMC(c) {
       for (const [id, z0, z1] of [['p0', -7, -1], ['p1', -7, -1], ['p2', 5, 3], ['p3', 5, 3]]) P[id].position.z = z0 + (z1 - z0) * s;
       const dsk = clamp((t - m.dis[0]) / (m.dis[1] - m.dis[0]));
       U.uDis.value = dsk; UB.uDis.value = dsk; B.raiz.visible = dsk > 0; A.raiz.visible = dsk < 1;
-    } else UB.uDis.value = 1;
+    } else {   // disuelve: [t0, t1] se deshace texel a texel (mc_herobrine: Herobrine se esfuma); materializa: [t0, t1] al revés
+      let v = 1;
+      if (c.materializa) v = clamp((t - c.materializa[0]) / (c.materializa[1] - c.materializa[0]));
+      if (c.disuelve) v = Math.min(v, 1 - clamp((t - c.disuelve[0]) / (c.disuelve[1] - c.disuelve[0])));
+      UB.uDis.value = v; A.raiz.visible = v > 0;
+    }
     // mecha (Java): progreso f; escala (1 + f⁴·0,4)·g en x/z y (1 + f⁴·0,1)/g en y, g = 1 + sin(100 f)·f·0,01;
     // destello blanco: con int(f·10) par no hay; si no, clamp(f, .5, 1)
     let sx = 1, sy = 1, blanco = 0;
@@ -12178,7 +12708,86 @@ async function capaEnteMC(c) {
       blanco = (Math.floor(f * 10) % 2 === 0) ? 0 : clamp(f, .5, 1) * .7;
     }
     const R = B || A; R.raiz.scale.set(esc * sx, esc * sy, esc * sx);
+    // aplana [t0, t1] (mc_herobrine «That Herobrine was a PAINTING»): el cuerpo pierde el fondo hasta quedar de papel
+    if (c.aplana) { const k = suave(clamp((t - c.aplana[0]) / (c.aplana[1] - c.aplana[0]))); R.raiz.scale.z *= 1 - .97 * k; }
     (B ? UB : UB).uBlanco.value = blanco;
+  });
+}
+
+// ---------------------------------------------------------------- mc_herobrine (15-dic-2026)
+// destellos_mc (★ «a pair of WHITE PIXELS in the dark»): puntos blancos del tamaño de un texel (1/16 de bloque) con halo,
+// que parpadean al azar como el bug de las juntas entre bloques (MC-1794) y, en `fijo`, se quedan quietos como un par de
+// ojos. puntos: [{en: [x, y, z] bloque, par: true (dos, separados `sep` bloques en x, o en z con eje: 'z'), op: claves,
+// parpadeo: veces/s, fijo: t, tam: texeles, halo: ×, fase, atraviesa: se ve a través de los bloques}]
+function capaDestellosMC(c) {
+  const w = MCW[c.mundo || 'zona'];
+  const items = [];
+  for (const p of c.puntos) {
+    const offs = p.par ? [-(p.sep ?? .25) / 2, (p.sep ?? .25) / 2] : [0];
+    for (const o of offs) {
+      const m = new THREE.Sprite(new THREE.SpriteMaterial({ color: 0xffffff, transparent: true, depthWrite: false,
+        depthTest: !p.atraviesa }));
+      const h = new THREE.Sprite(new THREE.SpriteMaterial({ map: texHalo(), blending: THREE.AdditiveBlending, transparent: true,
+        depthWrite: false, depthTest: !p.atraviesa }));
+      m.renderOrder = 8; h.renderOrder = 8; scene.add(m); scene.add(h); items.push({ p, o, m, h });
+    }
+  }
+  actualizables.push(t => {
+    for (const it of items) {
+      const p = it.p, ez = p.eje === 'z';
+      const pos = BW(w, p.en[0] + (ez ? 0 : it.o), p.en[1], p.en[2] + (ez ? it.o : 0));
+      it.m.position.copy(pos); it.h.position.copy(pos);
+      let v = claves(p.op ?? 1, t, 0);
+      if (p.parpadeo && (p.fijo === undefined || t < p.fijo)) {
+        const k = Math.floor(t * p.parpadeo + (p.fase || 0) * 7 + (p.par ? 0 : it.o * 31));
+        const q = Math.sin(k * 12.9898 + (p.fase || 0) * 78.233) * 43758.5453;
+        v *= q - Math.floor(q) > .5 ? 1 : 0;
+      }
+      const s = (p.tam || 1) / 16 * w.b;
+      it.m.scale.setScalar(s); it.m.material.opacity = clamp(v);
+      it.h.scale.setScalar(s * (p.halo ?? 7)); it.h.material.opacity = clamp(v) * .45;
+      it.m.visible = it.h.visible = v > .01;
+    }
+  });
+}
+// cuadro_mc (★ «That Herobrine was a PAINTING»): el cuadro de 1×2 bloques que Copeland retexturizó: la figura de frente
+// sacada de la piel de Steve (cabeza, torso, brazos y piernas + capa exterior) con los ojos blancos, fondo transparente;
+// por detrás el reverso de los cuadros del juego. en: [x, y, z] (pie del cuadro, centro del bloque), cara: grados (0 = mira
+// a +z), op, gira: claves de grados (se abre como una puerta y enseña que es de papel), aparece (pop).
+async function capaCuadroMC(c) {
+  const w = MCW[c.mundo || 'zona'];
+  const skin = await cargarImg(MC_TEX + 'entity/player/wide/steve.png');
+  // 15-dic (mc_herobrine v2): con fondo transparente se leía como «otro Herobrine», no como CUADRO: lienzo oscuro con
+  // degradado de cueva + marco de madera de 2 px, como los cuadros del juego
+  const cv = document.createElement('canvas'); cv.width = 20; cv.height = 36; const g = cv.getContext('2d');
+  g.imageSmoothingEnabled = false;
+  g.fillStyle = '#5a3b1e'; g.fillRect(0, 0, 20, 36); g.fillStyle = '#7a5530'; g.fillRect(1, 1, 18, 34);
+  for (let y = 2; y < 34; y++) { const k = Math.round(26 + y * .9); g.fillStyle = `rgb(${k},${k + 2},${k + 8})`; g.fillRect(2, y, 16, 1); }
+  const pega = (sx, sy, sw, sh, dx, dy) => g.drawImage(skin, sx, sy, sw, sh, dx + 2, dy + 2, sw, sh);
+  for (const capa of [[[8, 8, 8, 8, 4, 0], [20, 20, 8, 12, 4, 8], [44, 20, 4, 12, 0, 8], [36, 52, 4, 12, 12, 8],
+                       [4, 20, 4, 12, 4, 20], [20, 52, 4, 12, 8, 20]],
+                      [[40, 8, 8, 8, 4, 0], [20, 36, 8, 12, 4, 8], [44, 36, 4, 12, 0, 8], [52, 52, 4, 12, 12, 8],
+                       [4, 36, 4, 12, 4, 20], [4, 52, 4, 12, 8, 20]]]) for (const r of capa) pega(...r);
+  g.fillStyle = '#ffffff'; g.fillRect(7, 6, 2, 1); g.fillRect(11, 6, 2, 1);
+  const tx = new THREE.CanvasTexture(cv); tx.magFilter = THREE.NearestFilter; tx.minFilter = THREE.NearestFilter;
+  tx.colorSpace = THREE.SRGBColorSpace;
+  const dorso = await texMC(MC_TEX + 'painting/back.png');
+  const grupo = new THREE.Group(), bisagra = new THREE.Group(); scene.add(grupo); grupo.add(bisagra);
+  const frente = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 2), new THREE.MeshLambertMaterial({ map: tx }));
+  frente.position.set(.5, 1, .01); bisagra.add(frente);
+  const atras = new THREE.Mesh(new THREE.PlaneGeometry(1, 2), new THREE.MeshLambertMaterial({ map: dorso }));
+  atras.position.set(.5, 1, -.01); atras.rotation.y = Math.PI; bisagra.add(atras);
+  bisagra.position.x = -.5; frente.castShadow = atras.castShadow = true;
+  const ojos = [];
+  for (const x of [-.11, .11]) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: texHalo(), blending: THREE.AdditiveBlending,
+    transparent: true, depthWrite: false })); sp.position.set(.5 + x, 1.64, .05); sp.scale.setScalar(.3); bisagra.add(sp); ojos.push(sp); }
+  actualizables.push(t => {
+    const op = claves(c.op ?? 1, t, 1); grupo.visible = op > .01; if (!grupo.visible) return;
+    const ap = c.aparece !== undefined ? rebote((t - c.aparece) / .35) : 1;
+    grupo.position.copy(BW(w, c.en[0], c.en[1], c.en[2])); grupo.scale.setScalar(w.b * Math.max(ap, 1e-4));
+    grupo.rotation.y = (c.cara || 0) * Math.PI / 180;
+    bisagra.rotation.y = -claves(c.gira ?? 0, t, 0) * Math.PI / 180;
+    for (const sp of ojos) sp.material.opacity = claves(c.ojos ?? 1, t, 1) * .8;
   });
 }
 
@@ -12429,5 +13038,1236 @@ function capaTemblorMC(c) {
     const a = (c.amp || .4) * Math.pow(1 - s, 2);
     camera.position.x += a * Math.sin(t * 47 + fases[0]) * .6; camera.position.y += a * Math.sin(t * 53 + fases[1]);
     camera.rotation.z += a * .03 * Math.sin(t * 41 + fases[2]);
+  });
+}
+
+// ONDA_SOMBRA (17-dic-2026, fo_24_horas T2: «la montaña nos protegió de la explosión, pero hay demasiada radiación»): la ONDA
+// EXPANSIVA de una explosión lejana barre el mapa como un muro de luz (cilindro abierto que crece desde el origen; el relieve lo
+// tapa donde es más alto) y, al llegar a la montaña-refugio, se PARTE: detrás queda una cuña sin onda (la sombra que protegió a
+// la estación), que se pinta de verde tenue «a salvo»; en `tRad` la cuña se llena de manchas de radiación que entran por los
+// bordes (la protección no sirvió contra la lluvia radiactiva). Nada del kit hacía la sombra de la onda.
+// c: u, v (origen), refugio [u, v] (la montaña), t0, dur (2.2 s: hasta rmax), rmax (40 u), alto (1.6 u del muro), cuna (30°),
+//    color ('#ffcf8a'), colorSalvo ('#7dffb0'), colorRad ('#9dff3a'), tRad, op (claves), semilla (5), ancla (en la cuña)
+function capaOndaSombra(c) {
+  const O = P(c.u, c.v, 0), Rf = P(c.refugio[0], c.refugio[1], 0); O.y = 0;
+  const dx = Rf.x - O.x, dz = Rf.z - O.z, dR = Math.hypot(dx, dz), phi = Math.atan2(dx, dz);
+  const w = (c.cuna ?? 30) * Math.PI / 180, rmax = c.rmax || 40, dur = c.dur || 2.2, alto = c.alto || 1.6;
+  const col = new THREE.Color(c.color || '#ffcf8a');
+  const mat = () => new THREE.MeshBasicMaterial({ color: col, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+  const lleno = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 1, 128, 1, true), mat());
+  const partido = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 1, 128, 1, true, phi + w / 2, 2 * Math.PI - w), mat());
+  for (const m of [lleno, partido]) { m.geometry.translate(0, .5, 0); m.position.copy(O); m.renderOrder = 9; scene.add(m); }
+  const suelo_ = new THREE.Mesh(new THREE.RingGeometry(.92, 1, 128), mat()); suelo_.rotation.x = -Math.PI / 2; suelo_.position.copy(O).setY(.15);
+  suelo_.renderOrder = 8; scene.add(suelo_);
+  // la cuña protegida (sector de anillo desde la montaña hasta rmax)
+  const sect = new THREE.Mesh(new THREE.RingGeometry(dR, rmax, 64, 1, phi - Math.PI / 2 - w / 2, w), new THREE.MeshBasicMaterial({
+    color: c.colorSalvo || '#7dffb0', transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+  sect.rotation.x = -Math.PI / 2; sect.position.copy(O).setY(.35); sect.renderOrder = 7; scene.add(sect);
+  // manchas de radiación que entran por los bordes de la cuña
+  const r = rnd(c.semilla || 5), rad = texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'), manchas = [];
+  for (let i = 0; i < 46; i++) {
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: rad, color: c.colorRad || '#9dff3a', transparent: true,
+      blending: THREE.AdditiveBlending, depthWrite: false }));
+    const lado = r() < .5 ? -1 : 1, rr = dR + r() * (rmax - dR) * .7, ini = phi + lado * (w / 2 + .12), fin = phi + lado * (r() * w / 2);
+    s.renderOrder = 10; scene.add(s); manchas.push({ s, rr, ini, fin, d: r() * 1.4, tam: .8 + r() * 1.6 });
+  }
+  if (c.ancla) anclasDef[c.ancla] = () => new THREE.Vector3(O.x + Math.sin(phi) * (dR + 4), 1.2, O.z + Math.cos(phi) * (dR + 4));
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), e = t - (c.t0 ?? 0), k = _sat(e / dur), R_ = .5 + (rmax - .5) * (1 - Math.pow(1 - k, 1.6));
+    const vivo = e > 0 && e < dur + .8 && op > .01, fade = op * (1 - _sat((e - dur) / .8));
+    lleno.visible = vivo && R_ < dR; partido.visible = vivo && R_ >= dR; suelo_.visible = vivo;
+    for (const m of [lleno, partido]) { m.scale.set(R_, alto * (1 - .5 * k), R_); m.material.opacity = .55 * fade; }
+    suelo_.scale.setScalar(R_); suelo_.material.opacity = .7 * fade;
+    const salvo = R_ >= dR && e > 0 && op > .01; sect.visible = salvo;
+    const tr = (c.tRad ?? 1e9) - (c.t0 ?? 0);
+    if (salvo) { sect.scale.set(1, 1, 1); sect.material.opacity = op * .13 * _sat((R_ - dR) / 4) * (1 - .8 * _sat((e - tr) / 1.6)); }
+    for (const m of manchas) {
+      const em = e - tr - m.d; m.s.visible = em > 0 && op > .01; if (!m.s.visible) continue;
+      const kk = _sat(em / 1.8), a = m.ini + (m.fin - m.ini) * (1 - Math.pow(1 - kk, 2));
+      m.s.position.set(O.x + Math.sin(a) * m.rr, .6 + .3 * Math.sin(t * 2 + m.d * 5), O.z + Math.cos(a) * m.rr);
+      m.s.scale.setScalar(m.tam * (.5 + .9 * kk)); m.s.material.opacity = op * .5 * _sat(em / .4) * (.75 + .25 * Math.sin(t * 5 + m.d * 9));
+    }
+  });
+}
+
+// DESTELLOS_HORIZONTE (17-dic-2026, fo_24_horas T1 gancho: «En los siete minutos siguientes contó doce destellos más. Y con cada
+// uno, dieciocho segundos después, temblaba el suelo»): desde un punto del mapa (el que mira), N destellos nucleares ESTALLAN
+// detrás del horizonte en el rumbo dado (abanico ±abre): bola blanca cegadora que sube y se pone naranja, domo de luz que
+// queda brillando en el cielo, y una luz puntual lejana que barre el relieve de sombras largas; `retardo` s después de cada uno
+// la cámara tiembla y una ola de polvo rueda por el suelo hacia el que mira (el «dieciocho segundos después», comprimido).
+// No es el hongo (hongo_cw) ni un misil que cae (misil_nv): aquí nunca se ve la bomba, solo la luz detrás de la montaña.
+// c: u, v (el que mira), rumbo (grados en el plano del mapa: 0 = +v (sur), 90 = +u (este)), dist (24 u), abre (±22°), alto
+//    (5: altura del centro de la bola), tiempos [t…] (uno por destello), retardo (1.1 s), tam (5), color ('#ffd9a0'),
+//    amp (temblor, .35), polvo (true), op (claves), semilla (7), encima (false: true = sin recorte contra el suelo)
+function capaDestellosHorizonte(c) {
+  const r = rnd(c.semilla || 7), T = c.tiempos || [], ret = c.retardo ?? 1.1, dist = c.dist || 24, tam = c.tam || 5;
+  const O = P(c.u, c.v, 0), col = new THREE.Color(c.color || '#ffd9a0');
+  const rad = texturaRadial('rgba(255,255,248,1)', 'rgba(255,190,110,0)'), nube = texturaNube(c.semilla || 7);
+  const D = T.map((t, i) => {
+    const ang = ((c.rumbo || 0) + (r() * 2 - 1) * (c.abre ?? 22)) * Math.PI / 180, dd = dist * (.85 + r() * .35);
+    const pos = new THREE.Vector3(O.x + Math.sin(ang) * dd, (c.alto ?? 5) * (.7 + r() * .6), O.z + Math.cos(ang) * dd);
+    const dT = !c.encima;                         // encima: true = las luces no se recortan contra el suelo (mapa plano)
+    const bola = new THREE.Sprite(new THREE.SpriteMaterial({ map: rad, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: dT, fog: false }));
+    bola.renderOrder = 12; bola.position.copy(pos); scene.add(bola);
+    const domo = new THREE.Sprite(new THREE.SpriteMaterial({ map: rad, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: dT, fog: false, color: '#ff8a3a' }));
+    domo.renderOrder = 11; domo.center.set(.5, .5); domo.position.copy(pos).setY(c.encima ? pos.y * .55 : .02); if (!c.encima) domo.center.set(.5, .02); scene.add(domo);
+    const humo = new THREE.Sprite(new THREE.SpriteMaterial({ map: nube, transparent: true, depthWrite: false, depthTest: dT, fog: false, color: '#c98a5a' }));
+    humo.renderOrder = 10; humo.position.copy(pos); scene.add(humo);
+    const luz = new THREE.PointLight(col, 0, dist * 3, .6); luz.position.copy(pos).setY(pos.y + 4); scene.add(luz);
+    // ola de polvo: anillo de nubes que nace en el destello y rueda hacia el que mira
+    const ola = []; if (c.polvo !== false) for (let k = 0; k < 14; k++) {
+      const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: nube, transparent: true, depthWrite: false, color: '#a88a6a' }));
+      s.renderOrder = 9; scene.add(s); ola.push({ s, a: (k / 13 - .5) * 1.1, j: r() });
+    }
+    return { t, pos, bola, domo, humo, luz, ola, ang, k: .75 + r() * .5 };
+  });
+  for (const d of D) posCamara.push(tt => {          // el temblor llega `ret` s después de su destello
+    const s = (tt - d.t - ret) / .9; if (s < 0 || s > 1) return;
+    const a = (c.amp ?? .35) * d.k * Math.pow(1 - s, 2);
+    camera.position.x += a * Math.sin(tt * 47 + d.ang) * .6; camera.position.y += a * Math.sin(tt * 53 + d.k);
+    camera.rotation.z += a * .03 * Math.sin(tt * 41 + d.ang);
+  });
+  actualizables.push(tt => {
+    const op = claves(c.op, tt, 1);
+    for (const d of D) {
+      const e = tt - d.t, vis = e > 0 && op > .01;
+      d.bola.visible = d.domo.visible = d.humo.visible = vis;
+      if (!vis) { d.luz.intensity = 0; for (const o of d.ola) o.s.visible = false; continue; }
+      const sube = 1 - Math.exp(-e / .6);
+      d.bola.position.y = d.pos.y + tam * .5 * sube;
+      d.bola.scale.setScalar(tam * (.4 + 1.8 * _sat(e / .12)) * d.k);
+      d.bola.material.opacity = op * (Math.exp(-e / .35) * .95 + .25 * Math.exp(-e / 4));
+      d.bola.material.color.setRGB(1, .55 + .45 * Math.exp(-e / .5), .25 + .75 * Math.exp(-e / .3));
+      d.domo.scale.set(tam * 5 * d.k * (.6 + .4 * sube), tam * 2.4 * d.k * (.6 + .4 * sube), 1);
+      d.domo.material.opacity = op * (.55 * _sat(e / .25)) * (.35 + .65 * Math.exp(-e / 3));
+      d.humo.position.y = d.pos.y + tam * .9 * sube; d.humo.scale.setScalar(tam * (1 + 1.4 * sube) * d.k);
+      d.humo.material.opacity = op * .45 * _sat((e - .4) / 1.2) * Math.exp(-e / 9);
+      d.luz.intensity = (c.luz ?? 2600) * d.k * (Math.exp(-e / .25) + .05 * Math.exp(-e / 3));
+      const eo = e - ret + .3;                       // la ola de polvo llega con el temblor
+      for (const o of d.ola) {
+        const kk = _sat(eo / 1.2); o.s.visible = eo > 0 && eo < 2.6;
+        if (!o.s.visible) continue;
+        o.s.position.lerpVectors(d.pos.clone().setY(.6), O.clone().setY(.6 + o.j * .6), kk * .85);
+        o.s.position.x += Math.cos(d.ang) * o.a * 6; o.s.position.z -= Math.sin(d.ang) * o.a * 6;
+        o.s.scale.setScalar(2.2 + 2.5 * kk + o.j);
+        o.s.material.opacity = op * .35 * _sat(eo / .3) * (1 - _sat((eo - 1.6) / 1));
+      }
+    }
+  });
+}
+
+// LLUVIA_VIENTO (17-dic-2026, fo_24_horas T3: «Después, el viento trajo la lluvia radiactiva de todas las bombas que estallaron
+// alrededor. Los que celebraban murieron igual»). Desde cada `fuentes` [u, v] (las bombas de alrededor) sale una NUBE verde de
+// ceniza que el viento arrastra por el mapa hasta la ciudad (u, v) en `viaje` s; al llegar, LLUEVE: trazos verdes que caen
+// sesgados por el viento dentro de `radio`, y el suelo se tiñe de verde desde el centro. No es velo_verde (hechizo que se
+// derrama) ni radiacion_nv (líquido en una losa): aquí la amenaza VIAJA por el aire y llega tarde.
+// c: u, v, radio (6), fuentes [[u, v]…], t0 (salen las nubes), viaje (3), t1 (deja de llover), color ('#9dff3a'),
+//    alto (4: altura de las nubes), gotas (700), op (claves), semilla (9), ancla
+function capaLluviaViento(c) {
+  const r = rnd(c.semilla || 9), O = P(c.u, c.v, 0), R = c.radio || 6, alto = c.alto || 4, viaje = c.viaje || 3;
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? t0 + viaje + 6, col = new THREE.Color(c.color || '#9dff3a'), nube = texturaNube(c.semilla || 9);
+  const F = (c.fuentes || []).map(f => P(f[0], f[1], 0));
+  let vx = 0, vz = 0; for (const f of F) { vx += O.x - f.x; vz += O.z - f.z; }
+  const vn = Math.hypot(vx, vz) || 1; vx /= vn; vz /= vn;                     // el viento medio (hacia la ciudad)
+  const nubes = [];
+  F.forEach((f, i) => { for (let k = 0; k < 7; k++) {
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: nube, transparent: true, depthWrite: false, color: k % 2 ? '#7fae5a' : '#a8c86a' }));
+    s.renderOrder = 10; scene.add(s);
+    nubes.push({ s, f, d: i * .25 + r() * .4, ox: (r() - .5) * 2.5, oz: (r() - .5) * 2.5, oy: r() * 1.2, tam: 1.6 + r() * 1.8 });
+  } });
+  const N = c.gotas || 700, pos = new Float32Array(N * 6), G = [];
+  for (let i = 0; i < N; i++) { const a = r() * Math.PI * 2, rr = Math.sqrt(r()) * R; G.push({ x: Math.sin(a) * rr, z: Math.cos(a) * rr, f: r(), v: .7 + r() * .6 }); }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const lluvia = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color: col, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+  lluvia.renderOrder = 11; lluvia.frustumCulled = false; scene.add(lluvia);
+  const suelo = new THREE.Mesh(new THREE.CircleGeometry(1, 64), new THREE.MeshBasicMaterial({ map: texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'),
+    color: col, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+  suelo.rotation.x = -Math.PI / 2; suelo.position.copy(O).setY(.12); suelo.renderOrder = 8; scene.add(suelo);
+  const luz = new THREE.PointLight(col, 0, R * 3, 1.2); luz.position.copy(O).setY(alto); scene.add(luz);
+  if (c.ancla) anclasDef[c.ancla] = () => new THREE.Vector3(O.x, alto * .6, O.z);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), e = t - t0;
+    for (const n of nubes) {
+      const k = _sat((e - n.d) / viaje), kk = 1 - Math.pow(1 - k, 2), vis = e > n.d && op > .01 && t < t1 + 1.5;
+      n.s.visible = vis; if (!vis) continue;
+      n.s.position.set(n.f.x + (O.x - n.f.x) * kk + n.ox * (1 + k), alto + n.oy + Math.sin(t * .8 + n.d * 7) * .2, n.f.z + (O.z - n.f.z) * kk + n.oz * (1 + k));
+      n.s.scale.setScalar(n.tam * (1 + 1.3 * k));
+      n.s.material.opacity = op * .55 * _sat((e - n.d) / .5) * (1 - _sat((t - t1) / 1.5));
+    }
+    const ll = e - viaje * .75, fin = 1 - _sat((t - t1) / 1.2), il = _sat(ll / 1) * fin * op;
+    lluvia.visible = il > .01; luz.intensity = 14 * il;
+    if (lluvia.visible) {
+      const sx = vx * .9, sz = vz * .9, L = .55;
+      for (let i = 0; i < N; i++) {
+        const g = G[i], y = alto - ((t * g.v * 2.4 + g.f * alto) % alto), dx = sx * (alto - y) / alto, dz = sz * (alto - y) / alto;
+        const x = O.x + g.x + dx, z = O.z + g.z + dz;
+        pos.set([x, y, z, x - sx * L / alto, y + L, z - sz * L / alto], i * 6);
+      }
+      geo.attributes.position.needsUpdate = true; lluvia.material.opacity = .75 * il;
+    }
+    const ks = _sat(ll / 3); suelo.visible = ks > 0 && op > .01;
+    suelo.scale.setScalar(.3 + R * 1.25 * ks); suelo.material.opacity = .45 * ks * fin * op + .2 * ks * op * (1 - fin);
+  });
+}
+
+// SOMBRA_NUCLEAR (17-dic-2026, fo_24_horas T4: «Hubo un destello… y encontró la sombra de su padre marcada en el concreto»). En `t`
+// el suelo alrededor de (u, v) se BLANQUEA de golpe (disco cegador que se apaga a concreto pálido y queda así) y, mientras el
+// blanco baja, aparece SOBRE el suelo la silueta oscura de una persona con el brazo tendido (ayudando a alguien), donde estaba:
+// la luz no llegó al concreto que tapaba su cuerpo. La figura del juego (capa modelo aparte) se apaga en `t`. No es una mancha
+// (mancha_t8) ni un charco: es una silueta humana nítida con bordes que se difuminan, y el halo blanqueado alrededor.
+// c: u, v, t, tam (1.4: alto de la silueta en unidades), giro (grados), radio (3.5: disco blanqueado), color ('#0b0a08'),
+//    blanco ('#fff6e2'), op (claves), ancla
+function capaSombraNuclear(c) {
+  const O = P(c.u, c.v, 0), tam = c.tam || 1.4, R = c.radio || 3.5, t = c.t ?? 0;
+  const cv = document.createElement('canvas'); cv.width = 256; cv.height = 512; const g = cv.getContext('2d');
+  g.filter = 'blur(5px)'; g.fillStyle = '#fff';
+  const elip = (x, y, rx, ry, a = 0) => { g.beginPath(); g.ellipse(x, y, rx, ry, a, 0, Math.PI * 2); g.fill(); };
+  elip(128, 70, 30, 36);                                   // cabeza
+  elip(128, 190, 46, 92);                                  // torso
+  elip(104, 360, 20, 100, .08); elip(152, 360, 20, 100, -.12);   // piernas
+  elip(86, 170, 15, 70, .5);                               // brazo pegado
+  g.save(); g.translate(170, 140); g.rotate(-1.05); elip(0, 70, 15, 78); g.restore();   // brazo tendido (ayudaba)
+  const tex = new THREE.CanvasTexture(cv);
+  const sil = new THREE.Mesh(new THREE.PlaneGeometry(tam * .5, tam), new THREE.MeshBasicMaterial({ map: tex, color: c.color || '#0b0a08',
+    transparent: true, depthWrite: false, blending: THREE.NormalBlending }));
+  sil.material.alphaMap = tex; sil.material.map = null;
+  sil.rotation.x = -Math.PI / 2; sil.rotation.z = (c.giro || 0) * Math.PI / 180; sil.position.copy(O).setY(.16);
+  sil.position.x += Math.sin((c.giro || 0) * Math.PI / 180) * tam * .5; sil.position.z += Math.cos((c.giro || 0) * Math.PI / 180) * tam * .5;
+  sil.renderOrder = 9; scene.add(sil);
+  const disco = new THREE.Mesh(new THREE.CircleGeometry(1, 64), new THREE.MeshBasicMaterial({ map: texturaRadial('rgba(255,255,255,1)', 'rgba(255,255,255,0)'),
+    color: c.blanco || '#fff6e2', transparent: true, depthWrite: false }));
+  disco.rotation.x = -Math.PI / 2; disco.position.copy(O).setY(.13); disco.renderOrder = 8; scene.add(disco);
+  const luz = new THREE.PointLight(c.blanco || '#fff6e2', 0, R * 6, 1.1); luz.position.copy(O).setY(3); scene.add(luz);
+  if (c.ancla) anclasDef[c.ancla] = () => new THREE.Vector3(sil.position.x, .4, sil.position.z);
+  actualizables.push(tt => {
+    const op = claves(c.op, tt, 1), e = tt - t, vis = e > 0 && op > .01;
+    disco.visible = sil.visible = vis; luz.intensity = vis ? 900 * Math.exp(-e / .25) * op : 0; if (!vis) return;
+    disco.scale.setScalar(R * (.6 + .4 * _sat(e / .15)));
+    disco.material.opacity = op * (.95 * Math.exp(-e / .5) + .32);
+    sil.material.opacity = op * .92 * _sat((e - .25) / 1.2);
+  });
+}
+
+// LINTERNAS (17-dic-2026, fo_24_horas T6: «media escuela primaria estaba de excursión. Ochenta y dos niños. Ya recogían para irse,
+// cuando la cueva tembló y se fue la luz»). `n` lucecitas cálidas (las linternas de los niños) aparecen escalonadas dentro de un
+// círculo (u, v, radio) desde `t0` y se mueven poco (inquietas); en `t_recoge` echan a andar hacia la salida `salida` [u, v]; en
+// `t_tiembla` tiemblan y parpadean; en `t_apaga` se apagan TODAS en cascada (0,6 s) y queda una brasa roja que se desvanece.
+// No son `luces` (puntos fijos a lo largo de una ruta): aquí cada luz es una persona que se mueve, y se apagan juntas.
+// c: u, v, radio (2.2), n (82), t0, t_recoge, t_tiembla, t_apaga, salida [u, v], color ('#ffd27a'), dy (.25), op, semilla, ancla
+function capaLinternas(c) {
+  const r = rnd(c.semilla || 82), O = P(c.u, c.v, 0), R = c.radio || 2.2, N = c.n || 82, S = c.salida ? P(c.salida[0], c.salida[1], 0) : O;
+  const tex = texturaRadial('rgba(255,244,214,1)', 'rgba(255,170,60,0)'), col = new THREE.Color(c.color || '#ffd27a');
+  const L = [];
+  for (let i = 0; i < N; i++) {
+    const a = r() * Math.PI * 2, rr = Math.sqrt(r()) * R;
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, color: col, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+    s.renderOrder = 11; scene.add(s);
+    L.push({ s, x: O.x + Math.cos(a) * rr, z: O.z + Math.sin(a) * rr, d: (i / N) * 1.4 + r() * .2, ph: r() * 40, v: .6 + r() * .6, k: r() });
+  }
+  const luz = new THREE.PointLight(col, 0, R * 4, 1.3); luz.position.copy(O).setY(1.2); scene.add(luz);
+  if (c.ancla) anclasDef[c.ancla] = () => new THREE.Vector3(O.x, .5, O.z);
+  const tR = c.t_recoge ?? 1e9, tT = c.t_tiembla ?? 1e9, tA = c.t_apaga ?? 1e9, dy = c.dy ?? .25;
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1); let vivas = 0;
+    for (const l of L) {
+      const e = t - (c.t0 ?? 0) - l.d; l.s.visible = e > 0 && op > .01; if (!l.s.visible) continue;
+      const anda = _sat((t - tR) / 6) * l.v * .55;
+      let x = l.x + (S.x - l.x) * anda + Math.sin(t * 1.3 + l.ph) * .08, z = l.z + (S.z - l.z) * anda + Math.cos(t * 1.1 + l.ph) * .08;
+      const tb = t > tT ? Math.exp(-(t - tT) / 1.4) : 0;
+      x += tb * .12 * Math.sin(t * 43 + l.ph); z += tb * .12 * Math.cos(t * 39 + l.ph);
+      l.s.position.set(x, dy + .04 * Math.sin(t * 3 + l.ph), z);
+      const ap = _sat((t - tA - l.k * .6) / .12), parp = t > tT && t < tA ? (.55 + .45 * Math.sin(t * 31 + l.ph * 3)) : 1;
+      const brasa = ap > 0 ? .25 * Math.exp(-(t - tA - l.k * .6) / .8) : 0;
+      l.s.material.color.copy(col).lerp(new THREE.Color('#ff3a10'), ap);
+      l.s.material.opacity = op * (_sat(e / .3) * (1 - ap) * parp + brasa);
+      l.s.scale.setScalar((c.tam || .32) * (1 - ap * .5)); vivas += 1 - ap;
+    }
+    luz.intensity = 10 * op * vivas / N;
+  });
+}
+
+// PARACAIDAS (17-dic-2026, fo_24_horas T6: «Su paracaídas sigue colgado de un árbol»). Un paracaídas militar (casquete de franjas
+// blancas y naranjas, cuerdas al arnés vacío) CAE del cielo desde `t0` y se ENGANCHA en la copa del árbol (u, v): el casquete se
+// deshincha y queda colgado, meciéndose con el viento; el arnés vacío cuelga y gira despacio. El árbol va aparte (capa modelo).
+// c: u, v, alto (copa del árbol, 1.2), tam (1: radio del casquete), t0, cae (1.6 s), de [du, dv] (de dónde baja), op, ancla
+function capaParacaidas(c) {
+  const O = P(c.u, c.v, 0), tam = c.tam || 1, H = c.alto ?? 1.2, cae = c.cae || 1.6, t0 = c.t0 ?? 0;
+  const de = c.de || [-.01, -.02], A = new THREE.Vector3((c.u + de[0] - .5) * MAPA, H + 9, (c.v + de[1] - .5) * D);
+  const cv = document.createElement('canvas'); cv.width = 256; cv.height = 64; const g = cv.getContext('2d');
+  for (let i = 0; i < 16; i++) { g.fillStyle = i % 2 ? '#f2efe6' : '#e2672a'; g.fillRect(i * 16, 0, 16, 64); }
+  const casq = new THREE.Mesh(new THREE.SphereGeometry(tam, 32, 12, 0, Math.PI * 2, 0, Math.PI / 2.3),
+    new THREE.MeshStandardMaterial({ map: new THREE.CanvasTexture(cv), side: THREE.DoubleSide, roughness: .9 }));
+  const grupo = new THREE.Group(); grupo.add(casq);
+  const arnes = new THREE.Mesh(new THREE.BoxGeometry(tam * .22, tam * .3, tam * .12), new THREE.MeshStandardMaterial({ color: '#4a4a36', roughness: 1 }));
+  arnes.position.y = -tam * 1.5; grupo.add(arnes);
+  const pc = new Float32Array(16 * 6), lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.BufferAttribute(pc, 3));
+  for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2, x = Math.cos(a) * tam * .93, z = Math.sin(a) * tam * .93;
+    pc.set([x, tam * .18, z, 0, -tam * 1.38, 0], i * 6); }
+  grupo.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: '#d8d4c4', transparent: true, opacity: .8 })));
+  scene.add(grupo);
+  const B = new THREE.Vector3(O.x, H, O.z);
+  if (c.ancla) anclasDef[c.ancla] = () => grupo.position.clone().setY(grupo.position.y + tam * .3);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), e = t - t0; grupo.visible = e > 0 && op > .01; if (!grupo.visible) return;
+    const k = _sat(e / cae), kk = k * k * (3 - 2 * k);
+    grupo.position.lerpVectors(A, B, kk);
+    const desh = _sat((e - cae) / .9);                                       // enganchado: el casquete se deshincha y cae de lado
+    casq.scale.set(1 + .15 * desh, 1 - .55 * desh, 1 - .25 * desh);
+    grupo.rotation.z = (1 - kk) * .15 * Math.sin(t * 2) + desh * (.55 + .08 * Math.sin(t * 1.4));
+    grupo.rotation.x = desh * .12 * Math.sin(t * 1.1 + 1);
+    arnes.rotation.y = t * .5;
+    for (const m of [casq.material]) { m.transparent = op < 1; m.opacity = op; }
+  });
+}
+
+// GEIGER (17-dic-2026, fo_24_horas T7: «el contador Geiger empezó a saltar… Al día diez, el Geiger marcaba letal a cuatro metros y
+// medio de la entrada»). Desde la boca (u, v) salen ANILLOS por el suelo, uno por «clic»: su ritmo sube según `ritmo` [[t, clics/s]…]
+// y su color pasa de verde a rojo con `peligro` [[t, 0-1]…]; en `t_letal` se dibuja el CÍRCULO LETAL (radio `letal`) que late en
+// rojo con su borde punteado, y queda; cada clic da un parpadeo de luz. No es una nova (una sola onda) ni un radar (brazo que gira).
+// c: u, v, ritmo, peligro, t0, t1, t_letal, letal (1.2), radio (3: hasta dónde llega cada anillo), dy (.1), op (claves), ancla
+function capaGeiger(c) {
+  const O = P(c.u, c.v, 0), Rm = c.radio || 3, t0 = c.t0 ?? 0, t1 = c.t1 ?? t0 + 10, dy = c.dy ?? .1;
+  const verde = new THREE.Color('#7dff6a'), rojo = new THREE.Color('#ff3a2a');
+  const mat = () => new THREE.MeshBasicMaterial({ color: verde.clone(), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+  const anillos = []; for (let i = 0; i < 24; i++) { const m = new THREE.Mesh(new THREE.RingGeometry(.9, 1, 64), mat());
+    m.rotation.x = -Math.PI / 2; m.position.copy(O).setY(dy); m.renderOrder = 9; m.visible = false; scene.add(m); anillos.push(m); }
+  // tiempos de cada clic: integrar el ritmo
+  const clics = []; { let t = t0; while (t < t1 && clics.length < 400) { const r_ = Math.max(.3, claves(c.ritmo, t, 1)); clics.push(t); t += 1 / r_; } }
+  const zona = new THREE.Mesh(new THREE.CircleGeometry(c.letal || 1.2, 64), new THREE.MeshBasicMaterial({ color: rojo, transparent: true,
+    blending: THREE.AdditiveBlending, depthWrite: false }));
+  zona.rotation.x = -Math.PI / 2; zona.position.copy(O).setY(dy - .02); zona.renderOrder = 8; scene.add(zona);
+  const pts = []; for (let i = 0; i <= 96; i++) { const a = i / 96 * Math.PI * 2; pts.push(new THREE.Vector3(Math.cos(a) * (c.letal || 1.2), 0, Math.sin(a) * (c.letal || 1.2))); }
+  const borde = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({ color: rojo, dashSize: .12, gapSize: .08, transparent: true }));
+  borde.computeLineDistances(); borde.position.copy(O).setY(dy + .01); borde.renderOrder = 10; scene.add(borde);
+  const luz = new THREE.PointLight(verde, 0, Rm * 3, 1.4); luz.position.copy(O).setY(.8); scene.add(luz);
+  if (c.ancla) anclasDef[c.ancla] = () => new THREE.Vector3(O.x, .4, O.z);
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), pel = claves(c.peligro, t, 0), col = verde.clone().lerp(rojo, pel);
+    let k = 0, ult = -1e9;
+    for (const tc of clics) { if (tc <= t) ult = tc; }
+    const vivos = clics.filter(tc => tc <= t && t - tc < .9).slice(-anillos.length);
+    anillos.forEach((m, i) => { const tc = vivos[i]; m.visible = tc !== undefined && op > .01; if (!m.visible) return;
+      const e = (t - tc) / .9; m.scale.setScalar(.2 + Rm * e); m.material.color.copy(col); m.material.opacity = op * .7 * (1 - e); });
+    luz.color.copy(col); luz.intensity = op * 14 * Math.exp(-(t - ult) / .08);
+    const kl = _sat((t - (c.t_letal ?? 1e9)) / .6), late = .7 + .3 * Math.sin(t * 6);
+    zona.visible = borde.visible = kl > 0 && op > .01;
+    zona.scale.setScalar(kl); zona.material.opacity = op * .22 * kl * late; borde.scale.setScalar(kl); borde.material.opacity = op * kl;
+  });
+}
+
+// ASCENSOR DEL SIERRA MADRE (15-dic-2026, fo_lugares_perturbadores T1 gancho: «hizo que el ascensor solo pudiera bajar»).
+// Pozo de ascensor HOLOGRÁFICO de pie sobre el casino real: cuatro aristas de luz que crecen del suelo, paredes de cristal
+// tenue y `pisos` marcos que se encienden al paso de la cabina y quedan a media luz detrás; la CABINA (caja con núcleo blanco,
+// halo y luz que pinta el casino) cae acelerando desde arriba y se mete BAJO TIERRA (el suelo la tapa: no hay vuelta);
+// chispas que suben de sus esquinas al frenar contra nada; arriba un ▲ ROJO que parpadea y se TACHA (subir: prohibido) y en
+// la cara de la cabina un ▼ dorado que late. Al cruzar el suelo, destello (la toma pone su nova/luz). Nada del kit hacía esto.
+// c: u, v, dy (base sobre el suelo, .05), alto (9 u), bajo (3 u bajo tierra), lado (1.6 u), pisos (7), color ('#ffd27a'),
+//    colorNo ('#c0302a'), t0 (el pozo crece en .7 s), tNo (▲ rojo: 2 parpadeos y la tacha), tBaja (la cabina arranca), dur
+//    (2.4 s de caída), t1, op (claves), ancla
+function capaAscensorSM(c) {
+  const col = new THREE.Color(c.color || '#ffd27a'), colNo = new THREE.Color(c.colorNo || '#c0302a');
+  const A = c.alto || 9, B = c.bajo || 3, S = c.lado || 1.6, n = c.pisos || 7, h = S / 2;
+  const grupo = new THREE.Group(); grupo.visible = false; scene.add(grupo);
+  const aditivo = (o = 1) => new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: o, blending: THREE.AdditiveBlending, depthWrite: false });
+  // aristas (cilindros finos con el pie en 0) y paredes de cristal
+  const aristas = [[-h, -h], [h, -h], [h, h], [-h, h]].map(([x, z]) => {
+    const g = new THREE.CylinderGeometry(.045, .045, 1, 8, 1, true); g.translate(0, .5, 0);
+    const m = new THREE.Mesh(g, aditivo(.95)); m.position.set(x, 0, z); m.renderOrder = 8; grupo.add(m); return m; });
+  const paredG = new THREE.BoxGeometry(S, 1, S); paredG.translate(0, .5, 0);
+  const pared = new THREE.Mesh(paredG, new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .07, blending: THREE.AdditiveBlending,
+    depthWrite: false, side: THREE.DoubleSide })); pared.renderOrder = 7; grupo.add(pared);
+  // marcos de los pisos
+  const marcoG = new THREE.EdgesGeometry(new THREE.BoxGeometry(S * 1.12, .02, S * 1.12));
+  const pisos = []; for (let i = 0; i < n; i++) {
+    const m = new THREE.LineSegments(marcoG, new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+    const y = A * (i + .5) / n; m.position.y = y; m.userData.y = y; m.renderOrder = 8; grupo.add(m); pisos.push(m); }
+  // cabina: caja + núcleo + halo + luz
+  const cab = new THREE.Group(); grupo.add(cab);
+  const caja = new THREE.Mesh(new THREE.BoxGeometry(S * .82, S * .62, S * .82), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .55,
+    blending: THREE.AdditiveBlending, depthWrite: false })); cab.add(caja);
+  const filo = new THREE.LineSegments(new THREE.EdgesGeometry(caja.geometry), new THREE.LineBasicMaterial({ color: '#fff6dc', transparent: true, opacity: 1 }));
+  cab.add(filo);
+  const nucleo = new THREE.Mesh(new THREE.BoxGeometry(S * .4, S * .3, S * .4), new THREE.MeshBasicMaterial({ color: '#fffaf0' })); cab.add(nucleo);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,230,170,1)', 'rgba(255,170,60,0)'), transparent: true,
+    blending: THREE.AdditiveBlending, depthWrite: false })); halo.scale.setScalar(S * 3.2); cab.add(halo);
+  const luz = new THREE.PointLight(col, 0, A * 1.6, 1.4); cab.add(luz);
+  // flechas (triángulos planos que miran a la cámara): ▲ rojo arriba con su tacha, ▼ dorado en la cabina
+  const tri = (abajo) => { const s = new THREE.Shape(); const k = abajo ? -1 : 1;
+    s.moveTo(0, .5 * k); s.lineTo(.5, -.4 * k); s.lineTo(.2, -.4 * k); s.lineTo(.2, -.4 * k); s.lineTo(-.5, -.4 * k); s.closePath(); return new THREE.ShapeGeometry(s); };
+  const arriba = new THREE.Group(); arriba.position.y = A + S * .55; grupo.add(arriba);
+  const triNo = new THREE.Mesh(tri(false), new THREE.MeshBasicMaterial({ color: colNo, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide }));
+  triNo.scale.setScalar(S * 1.1); arriba.add(triNo);
+  const tacha = new THREE.Mesh(new THREE.PlaneGeometry(1, .14), new THREE.MeshBasicMaterial({ color: '#ffe9e4', transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide }));
+  tacha.rotation.z = -.7; arriba.add(tacha);
+  const triSi = new THREE.Mesh(tri(true), new THREE.MeshBasicMaterial({ color: '#2a1a00', transparent: true, opacity: .9, depthWrite: false, side: THREE.DoubleSide }));
+  triSi.scale.setScalar(S * .36); triSi.position.y = 0; cab.add(triSi);
+  // chispas que suben desde las esquinas de la cabina
+  const NC = c.chispas || 220, pos = new Float32Array(NC * 3), r = rnd(c.semilla || 31), sem = [];
+  for (let i = 0; i < NC; i++) sem.push([r(), r(), r(), r()]);
+  const chG = new THREE.BufferGeometry(); chG.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const chispas = new THREE.Points(chG, new THREE.PointsMaterial({ color: '#ffe2a0', size: .09, transparent: true, opacity: .95,
+    blending: THREE.AdditiveBlending, depthWrite: false })); chispas.frustumCulled = false; grupo.add(chispas);
+  const t0 = c.t0 || 0, t1 = c.t1 ?? 1e9, tB = c.tBaja ?? t0 + 1, dur = c.dur || 2.4, tNo = c.tNo ?? t0 + .5;
+  const yCab = t => { const s = clamp((t - tB) / dur); return A - S * .4 - (A - S * .4 + B) * s * s; };   // cae acelerando
+  if (c.ancla) anclasDef[c.ancla] = () => grupo.position.clone().add(new THREE.Vector3(0, A + S * 1.8, 0));
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), vis = t >= t0 && t <= t1 && op > .01; grupo.visible = vis; if (!vis) { luz.intensity = 0; return; }
+    grupo.position.copy(P(c.u, c.v, c.dy ?? .05));
+    const crece = suave5((t - t0) / .7), alto = Math.max(A * crece, .01);
+    aristas.forEach(m => { m.scale.y = alto; m.material.opacity = .95 * op; });
+    pared.scale.y = alto; pared.material.opacity = .07 * op;
+    const yc = yCab(t), cae = t >= tB;
+    cab.position.y = cae ? yc : A - S * .4; cab.visible = crece > .95;
+    const s = clamp((t - tB) / dur), vel = cae ? 2 * s : 0;              // velocidad relativa (0 → 2)
+    caja.material.opacity = .55 * op; filo.material.opacity = op; halo.material.opacity = op * (.8 + .2 * Math.sin(t * 9));
+    luz.intensity = op * (18 + 22 * vel);
+    pisos.forEach(m => { const y = m.userData.y; const ya = y < alto ? 1 : 0;
+      const paso = cae && yc < y ? 1 : 0, cerca = Math.exp(-Math.pow((yc - y) / .5, 2));
+      m.material.opacity = op * ya * Math.min(1, .22 + .35 * paso + 1.4 * cerca * (cae ? 1 : 0)); });
+    // ▲ rojo: dos parpadeos y la tacha; luego se queda apagado a medias
+    const dn = t - tNo, kNo = dn < 0 ? 0 : dn < 1.1 ? (Math.sin(dn * Math.PI * 3.6) > -.2 ? 1 : .25) : Math.max(.35, 1 - (dn - 1.1) * .5);
+    triNo.material.opacity = op * kNo * crece; tacha.scale.set(S * 1.5 * suave((dn - .75) / .3), S * .9, 1);
+    tacha.material.opacity = op * (dn > .75 ? Math.min(kNo + .3, 1) : 0);
+    arriba.quaternion.copy(camera.quaternion); triSi.quaternion.copy(camera.quaternion).premultiply(cab.quaternion.clone().invert());
+    triSi.material.opacity = .9 * op * (.6 + .4 * Math.sin(t * 11));
+    triSi.position.copy(camera.position).sub(cab.getWorldPosition(new THREE.Vector3())).normalize().multiplyScalar(S * .5);   // por delante del núcleo
+    // chispas: nacen en las esquinas de la cabina y suben (más rápido cuanto más rápido cae)
+    for (let i = 0; i < NC; i++) {
+      const [a, b, q, w] = sem[i], vida = .55 + .5 * w, edad = ((t * (1 + vel) + a * 7) % vida) / vida;
+      const ex = (b < .5 ? -1 : 1) * h * .9, ez = (q < .5 ? -1 : 1) * h * .9;
+      const sube = cae ? edad * (1.2 + 2.2 * vel) : -9;
+      pos[i * 3] = ex + (a - .5) * .25 * edad; pos[i * 3 + 1] = (cae ? yc + S * .3 : -99) + sube; pos[i * 3 + 2] = ez + (w - .5) * .25 * edad;
+      if (pos[i * 3 + 1] > alto) pos[i * 3 + 1] = -99;
+    }
+    chG.attributes.position.needsUpdate = true; chispas.material.opacity = op * .95;
+  });
+}
+
+// CONTADOR_HIELO (tes_recompensas_nunca, gancho 16-dic-2026: «el objeto se queda FIJO al nivel en que lo recibes»): dos
+// placas de nivel de pie sobre el objeto. La de la izquierda («TU NIVEL», oro) cuenta con `tuyo` [[t, nivel]]; la de la
+// derecha (`nombre`, p. ej. «ESCALOFRÍO») muestra `fijo` y en `congela` la ESCARCHA la cubre (ramas de cristal que crecen
+// desde los bordes en ~1 s, número a azul hielo) con un estallido de esquirlas de hielo 3D que caen; en `grieta` sale debajo
+// «PARA SIEMPRE» agrietado. Mientras tu nivel sigue subiendo, el suyo ya no se mueve.
+// c: u, v, dy (.6), alto (.55), sep (separación en unidades de mundo, 1.1), tuyo, fijo, nombre, etiqueta («TU NIVEL»),
+//    congela (t), grieta (t), lema («PARA SIEMPRE»), fantasma ([texto, t]: franja de oro con lo que tendrías al nivel alto),
+//    t0, t1, op, n (esquirlas, 140), semilla.
+function _ramasHielo(semilla) {
+  let s = semilla || 7; const r = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+  const ramas = [];
+  const brota = (x, y, ang, largo, nivel, d0) => {
+    const x1 = x + Math.cos(ang) * largo, y1 = y + Math.sin(ang) * largo;
+    ramas.push({ x, y, x1, y1, d0, d1: d0 + largo, ancho: Math.max(1.2, 6 - nivel * 1.6) });
+    if (nivel < 3) for (let k = 0; k < 2 + (r() < .5); k++) brota(x + (x1 - x) * (.35 + r() * .5), y + (y1 - y) * (.35 + r() * .5),
+      ang + (r() < .5 ? -1 : 1) * (.5 + r() * .5), largo * (.42 + r() * .2), nivel + 1, d0 + largo * .5);
+  };
+  for (let i = 0; i < 16; i++) {                                         // semillas en los 4 bordes, hacia dentro
+    const lado = i % 4, f = r();
+    const [x, y, a] = lado === 0 ? [f * 600, 0, Math.PI / 2] : lado === 1 ? [600, f * 420, Math.PI] : lado === 2 ? [f * 600, 420, -Math.PI / 2] : [0, f * 420, 0];
+    brota(x, y, a + (r() - .5) * .9, 90 + r() * 110, 0, 0);
+  }
+  return ramas;
+}
+function _placaNivelHielo(g, o) {      // dibuja una placa de nivel (600×420): rótulo arriba, número grande; k = escarcha 0..1
+  const { rotulo, num, k, oro, ramas, lema, kl, fant, kf } = o;
+  g.clearRect(0, 0, 600, 600);
+  g.fillStyle = 'rgba(12,10,8,.94)'; g.beginPath(); g.roundRect(8, 8, 584, 404, 44); g.fill();
+  g.lineWidth = 12; g.strokeStyle = oro ? '#e2b54a' : `rgb(${226 - 90 * k | 0},${214 + 20 * k | 0},${186 + 69 * k | 0})`; g.stroke();
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = `800 78px ${_FAMDLG}`; g.fillStyle = oro ? '#ffe7a6' : '#f1eadb'; g.fillText(rotulo, 300, 84);
+  g.font = `800 220px ${_FAMDLG}`; g.lineWidth = 16; g.strokeStyle = 'rgba(6,5,4,.95)'; g.strokeText(String(num), 300, 262);
+  g.fillStyle = oro ? '#ffd35a' : (k > .02 ? `rgb(${241 - 110 * k | 0},${234 - 10 * k | 0},${219 + 36 * k | 0})` : '#f1eadb'); g.fillText(String(num), 300, 262);
+  if (k > 0 && ramas) {                                                  // escarcha: ramas que crecen desde el borde
+    g.save(); g.beginPath(); g.roundRect(8, 8, 584, 404, 44); g.clip();
+    g.fillStyle = `rgba(190,228,255,${.22 * k})`; g.fillRect(0, 0, 600, 420);
+    const lim = k * 260;
+    for (const b of ramas) {
+      if (b.d0 > lim) continue; const f = Math.min(1, (lim - b.d0) / (b.d1 - b.d0));
+      g.strokeStyle = 'rgba(235,248,255,.6)'; g.lineWidth = b.ancho; g.lineCap = 'round';
+      g.beginPath(); g.moveTo(b.x, b.y); g.lineTo(b.x + (b.x1 - b.x) * f, b.y + (b.y1 - b.y) * f); g.stroke();
+    }
+    g.restore();
+    const yn = 262 - 24 * (kl || 0);                                     // con el sello, el número sube para que no lo tape (16-dic)
+    g.font = `800 220px ${_FAMDLG}`; g.lineWidth = 24; g.strokeStyle = 'rgba(6,14,24,1)'; g.strokeText(String(num), 300, yn);   // el número SIEMPRE legible (§R72)
+    g.fillStyle = '#e8f7ff'; g.fillText(String(num), 300, yn);
+  }
+  if (kl > 0) {                                                          // «PARA SIEMPRE»: sello de hielo cruzado sobre la placa
+    // 16-dic (§R72): placa 100 % opaca, borde claro grueso, letra blanca con contorno negro; va abajo y casi recta para no tapar el número
+    g.save(); g.globalAlpha = Math.min(1, kl * 1.6); g.translate(300, 362); g.rotate(-.06); g.scale(1.25 - .25 * kl, 1.25 - .25 * kl);
+    g.fillStyle = '#06121e'; g.beginPath(); g.roundRect(-272, -46, 544, 92, 18); g.fill();
+    g.lineWidth = 10; g.strokeStyle = '#d6f0ff'; g.stroke();
+    g.font = `800 70px ${_FAMDLG}`; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.lineWidth = 10; g.strokeStyle = '#000'; g.strokeText(lema, 0, 4); g.fillStyle = '#ffffff'; g.fillText(lema, 0, 4);
+    g.restore();
+  }
+  if (kf > 0 && fant) {                                                  // lo que tendrías al nivel alto, en oro (fantasma)
+    g.globalAlpha = kf; g.fillStyle = 'rgba(40,28,6,.95)'; g.beginPath(); g.roundRect(14, 436, 572, 158, 30); g.fill();
+    g.lineWidth = 8; g.strokeStyle = '#e2b54a'; g.stroke();
+    g.font = `800 104px ${_FAMDLG}`; const px = Math.min(104, 104 * 540 / g.measureText(fant).width); g.font = `800 ${px | 0}px ${_FAMDLG}`;
+    g.fillStyle = '#ffd35a'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(fant, 300, 518); g.globalAlpha = 1;
+  }
+}
+
+function capaContadorHielo(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, tc = c.congela ?? 1e9, tg = c.grieta ?? 1e9, alto = c.alto || .55, sep = c.sep ?? 1.1;
+  const mk = () => { const cv = document.createElement('canvas'); cv.width = 600; cv.height = 600; const tx = new THREE.CanvasTexture(cv);
+    tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; return { cv, g: cv.getContext('2d'), tx, sp: null, firma: '' }; };
+  const A = mk(), B = mk(); A.sp = _spriteDlg(A.tx, 16, .5, 0); B.sp = _spriteDlg(B.tx, 16, .5, 0);
+  A.sp.material.depthTest = B.sp.material.depthTest = false;                // las placas nunca quedan detrás de un tejado
+  A.sp.material.fog = B.sp.material.fog = false;                            // ni las lava la niebla (§R72: opacas)
+  const ramas = _ramasHielo(c.semilla || 7);
+  const N = c.n || 140, pos = new Float32Array(N * 3), geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const esq = new THREE.Points(geo, new THREE.PointsMaterial({ color: '#d8f1ff', size: alto * .09, transparent: true, depthWrite: false,
+    blending: THREE.AdditiveBlending })); esq.frustumCulled = false; esq.renderOrder = 17; esq.visible = false; scene.add(esq);
+  let sm = (c.semilla || 7) * 13; const rnd = () => { sm = (sm * 16807) % 2147483647; return sm / 2147483647; };
+  const V = Array.from({ length: N }, () => [(rnd() - .5) * 2.2, .6 + rnd() * 1.6, (rnd() - .5) * 2.2, .5 + rnd() * .7]);
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = env > .01 && t >= t0;
+    A.sp.visible = B.sp.visible = vis; esq.visible = vis && t >= tc && t < tc + 1.6;
+    if (!vis) return;
+    const base = P(c.u, c.v, c.dy ?? .6), s = alto * Math.max(rebote((t - t0) / .55), .001);
+    const yo = Math.round(claves(c.tuyo, t, 1)), k = Math.round(clamp((t - tc) / 1.0) * 30) / 30, kl = Math.round(clamp((t - tg) / .35) * 20) / 20;
+    const kf = Math.round(clamp((t - (c.fantasma?.[1] ?? 1e9)) / .35) * 20) / 20;
+    const fa = `${yo}`, fb = `${k}|${kl}|${kf}`;
+    if (fa !== A.firma) { A.firma = fa; _placaNivelHielo(A.g, { rotulo: c.etiqueta || 'TU NIVEL', num: yo, k: 0, oro: true, kl: 0 }); A.tx.needsUpdate = true; }
+    if (fb !== B.firma) { B.firma = fb; _placaNivelHielo(B.g, { rotulo: c.nombre || 'EL OBJETO', num: c.fijo ?? 1, k, ramas, lema: c.lema || 'PARA SIEMPRE', kl, fant: c.fantasma?.[0], kf }); B.tx.needsUpdate = true; }
+    const lado = new THREE.Vector3(1, 0, 0).applyQuaternion(camera.quaternion).setY(0).normalize().multiplyScalar(sep / 2);
+    const temb = t >= tc && t < tc + .5 ? Math.sin((t - tc) * 70) * .02 * (1 - (t - tc) / .5) : 0;
+    A.sp.scale.set(s * 1.25, s * 1.25, 1); A.sp.position.copy(base).sub(lado);
+    B.sp.scale.set(s * 1.25, s * 1.25, 1); B.sp.position.copy(base).add(lado); B.sp.position.x += temb;
+    A.sp.material.opacity = B.sp.material.opacity = env;
+    if (esq.visible) {                                                   // esquirlas: salen de la placa del objeto y caen
+      const e = t - tc, cen = B.sp.position;
+      V.forEach((q, i) => { const tt = e * q[3] * 1.4;
+        pos[i * 3] = cen.x + q[0] * tt * alto; pos[i * 3 + 1] = cen.y + alto * .7 + (q[1] * tt - 2.2 * tt * tt) * alto; pos[i * 3 + 2] = cen.z + q[2] * tt * alto; });
+      geo.attributes.position.needsUpdate = true; esq.material.opacity = env * (1 - clamp((e - .9) / .7));
+    }
+  });
+}
+
+// ---- utilidades de las ★ de tes_recompensas_nunca (16-dic-2026) ----
+async function _armaGLB(ruta, escala, oculta, negro, dePie = true) {   // clon de un .glb del juego a escala; `oculta` = regex de mallas
+  if (!cacheGltf[ruta]) cacheGltf[ruta] = new GLTFLoader().loadAsync(ruta);   // las armas de Bethesda vienen ACOSTADAS (+Z): dePie las levanta
+  const g = await cacheGltf[ruta], o = g.scene.clone(true), re = oculta ? new RegExp(oculta) : null;
+  if (dePie) { o.rotation.x = dePie === -1 ? -Math.PI / 2 : Math.PI / 2; o.updateMatrixWorld(true); }   // +π/2 = punta arriba (= tumba -90 de capaModelo); -1 = al revés
+  o.traverse(m => { if (!m.isMesh) return; if (re && re.test(m.name)) m.visible = false;
+    m.material = (Array.isArray(m.material) ? m.material : [m.material]).map(x => { const y = x.clone();
+      if (negro) { y.color = new THREE.Color('#0c0a08'); y.map = null; y.transparent = true; y.opacity = .85; } return y; });
+    if (m.material.length === 1) m.material = m.material[0]; m.castShadow = true; });
+  const caja = new THREE.Box3().setFromObject(o), raiz = new THREE.Group(), c = caja.getCenter(new THREE.Vector3());
+  o.position.set(-c.x, -caja.min.y, -c.z); raiz.add(o); raiz.scale.setScalar(escala); raiz.visible = false; scene.add(raiz);
+  return { raiz, alto: (caja.max.y - caja.min.y) * escala };
+}
+function _matsOp(obj, op) {
+  obj.traverse(m => { if (m.isMesh) (Array.isArray(m.material) ? m.material : [m.material]).forEach(x => {
+    if (x.userData.op0 === undefined) x.userData.op0 = x.opacity; x.transparent = true; x.opacity = x.userData.op0 * op; }); });
+}
+
+// ARMERIA_COMARCAS (p14 «las nueve comarcas, cada una con su arma. Menos la que se perdió»): en el centro de cada comarca
+// brota un PEDESTAL de piedra y cae sobre él el arma REAL del juego (de pie, girando despacio) con su nombre en una placa;
+// la comarca `vacio` recibe el pedestal y una silueta NEGRA de arma con «?» y la placa roja «SIN NOMBRE» (la que nunca llega).
+// c: items [{u, v, t, nombre, gltf, escala, oculta, vacio}], alto (placa, 2.6), pedestal (radio, 1.1), t1, op
+async function capaArmeriaComarcas(c) {
+  const t1 = c.t1 ?? 1e9, R = c.pedestal || 1.1, AP = c.alto || 2.6;
+  const piedra = new THREE.MeshStandardMaterial({ color: '#7a7266', roughness: .92 }), canto = new THREE.MeshStandardMaterial({ color: '#3a342c', roughness: .9 });
+  const its = [];
+  for (const it of c.items) {
+    const ped = new THREE.Group(), T = it.tam || 1, R = (c.pedestal || 1.1) * T;
+    const cil = new THREE.Mesh(new THREE.CylinderGeometry(R * .82, R, R * .7, 28), piedra); cil.position.y = R * .35; cil.castShadow = cil.receiveShadow = true;
+    const aro = new THREE.Mesh(new THREE.CylinderGeometry(R * .9, R * .9, R * .1, 28), canto); aro.position.y = R * .72;
+    ped.add(cil, aro); ped.visible = false; scene.add(ped);
+    const arma = it.gltf ? await _armaGLB(it.gltf, (it.escala || .05) * T, it.oculta, !!it.vacio, it.acostada ? false : it.invierte ? -1 : true) : null;
+    if (arma && !it.vacio && c.brillo !== 0) arma.raiz.traverse(m => { if (m.isMesh) (Array.isArray(m.material) ? m.material : [m.material]).forEach(x => {
+      if (x.emissive) { x.emissive.set('#ffffff'); x.emissiveMap = x.map || null; x.emissiveIntensity = c.brillo ?? .4; } }); });
+    const pl = _placaDlg(it.nombre || '', { px: 64, peso: 700, borde: it.vacio ? '#d23a2a' : '#e2b54a', color: it.vacio ? '#ffb4a8' : '#fff1c9' });
+    const sp = _spriteDlg(pl.tex, 15, .5, 0); sp.material.depthTest = false; sp.material.fog = false;
+    let q = null;
+    if (it.vacio) { const pq = _placaDlg('?', { px: 120, peso: 800, borde: '#d23a2a', color: '#ffffff', fondo: 'rgba(20,6,4,.94)' });
+      q = _spriteDlg(pq.tex, 16, .5, .5); q.material.depthTest = false; q.material.fog = false; q.userData.asp = pq.asp; }
+    its.push({ it, ped, arma, sp, asp: pl.asp, q, R, AP: AP * T });
+  }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .45));
+    for (const o of its) {
+      const e = t - o.it.t, vis = e >= 0 && env > .01;
+      o.ped.visible = o.sp.visible = vis; if (o.arma) o.arma.raiz.visible = vis; if (o.q) o.q.visible = vis;
+      if (!vis) continue;
+      const base = P(o.it.u, o.it.v, c.dy ?? 0), sube = suave5(e / .45), R = o.R, AP = o.AP;
+      o.ped.position.copy(base); o.ped.scale.set(1, Math.max(sube, .001), 1);
+      const top = base.clone(); top.y += R * .77 * sube;
+      if (o.arma) { const cae = rebote((e - .25) / .6); o.arma.raiz.position.copy(top); o.arma.raiz.position.y += (1 - cae) * 5;
+        o.arma.raiz.rotation.y = (o.it.giro || 0) * Math.PI / 180 + t * .5; _matsOp(o.arma.raiz, env * (e > .25 ? 1 : 0)); }
+      const ha = o.arma ? o.arma.alto : R, kp = rebote((e - .45) / .5);
+      const RT = o.it.rotulo ?? 1;   // `rotulo` (16-dic): tamaño del nombre aparte del de `tam` (arma grande, letrero normal)
+      o.sp.position.copy(top); o.sp.position.y += ha + .35; o.sp.scale.set(AP * RT * o.asp * .42 * kp + 1e-3, AP * RT * .42 * kp + 1e-3, 1);
+      o.sp.material.opacity = env;
+      if (o.q) { o.q.position.copy(top); o.q.position.y += ha * .55; const k = (.9 + .1 * Math.sin(t * 6)) * kp;
+        o.q.scale.set(AP * .5 * o.q.userData.asp * k + 1e-3, AP * .5 * k + 1e-3, 1); o.q.material.opacity = env; }
+    }
+  });
+}
+
+// ESCALERA_NIVELES (p13 «hierro 1 … daédrico 47»): una escalera de bloques de piedra sube peldaño a peldaño; en cada uno, el
+// arma REAL de ese material y su nivel grabado; una ficha de oro «TU NIVEL» salta de peldaño en peldaño y SE PARA en el que te
+// toca (los de arriba se apagan); el último peldaño, en ROJO (`rojo`): ahí no llegas todavía.
+// c: u, v, giro (rumbo de la escalera, grados), paso (ancho de peldaño, .32), subida (.07), dy, escala (arma), oculta,
+//    items [{nivel, gltf, t, nombre}], ficha {texto, para (índice), t0, t1}, rojo (índice), t1, op
+async function capaEscaleraNiveles(c) {
+  const t1 = c.t1 ?? 1e9, pa = c.paso || .32, su = c.subida || .07, gi = (c.giro || 0) * Math.PI / 180;
+  const dir = new THREE.Vector3(Math.cos(gi), 0, -Math.sin(gi)), lado = new THREE.Vector3(Math.sin(gi), 0, Math.cos(gi));
+  const pas = [];
+  for (let i = 0; i < c.items.length; i++) {
+    const it = c.items[i], h = su * (i + 1), roj = i === c.rojo;
+    const blo = new THREE.Mesh(new THREE.BoxGeometry(pa * .94, h, pa * .94), new THREE.MeshStandardMaterial({ color: roj ? '#7a2a22' : '#8a8172', roughness: .9,
+      emissive: new THREE.Color(roj ? '#ff3a20' : '#000000'), emissiveIntensity: roj ? .35 : 0, transparent: true }));
+    blo.castShadow = blo.receiveShadow = true; blo.visible = false; scene.add(blo);
+    const arma = it.gltf ? await _armaGLB(it.gltf, c.escala || .005, c.oculta, false, it.invierte ?? c.invierte ? -1 : true) : null;
+    if (arma && c.brillo !== 0) arma.raiz.traverse(m => { if (m.isMesh) (Array.isArray(m.material) ? m.material : [m.material]).forEach(x => {
+      if (x.emissive) { x.emissive.set('#ffffff'); x.emissiveMap = x.map || null; x.emissiveIntensity = c.brillo ?? .45; } }); });
+    const pl = _placaDlg(`NV ${it.nivel}`, { px: 64, peso: 800, borde: roj ? '#ff5a40' : '#e2d6ba', color: roj ? '#ffd0c4' : '#f1eadb' });
+    const sp = _spriteDlg(pl.tex, 15, .5, 1); sp.material.depthTest = false; sp.material.fog = false;
+    pas.push({ it, h, blo, arma, sp, asp: pl.asp, roj });
+  }
+  const f = c.ficha, pf = f ? _placaDlg(f.texto || 'TU NIVEL', { px: 64, peso: 800, borde: '#e2b54a', color: '#ffd35a', fondo: 'rgba(40,28,6,.95)' }) : null;
+  const ficha = pf ? _spriteDlg(pf.tex, 17, .5, 0) : null; if (ficha) { ficha.material.depthTest = false; ficha.material.fog = false; }
+  const pos = i => P(c.u, c.v, c.dy ?? 0).add(dir.clone().multiplyScalar((i - (pas.length - 1) / 2) * pa));
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .45));
+    const parado = f && t >= f.t1, ip = f ? Math.min(f.para, Math.max(0, Math.floor((t - f.t0) / Math.max((f.t1 - f.t0) / (f.para + 1), .05)))) : -1;
+    for (let i = 0; i < pas.length; i++) {
+      const o = pas[i], e = t - o.it.t, vis = e >= 0 && env > .01;
+      o.blo.visible = o.sp.visible = vis; if (o.arma) o.arma.raiz.visible = vis; if (!vis) continue;
+      const k = suave5(e / .4), b = pos(i);
+      const apaga = parado && i > f.para && !o.roj ? .35 : 1;
+      o.blo.scale.set(1, Math.max(k, .001), 1); o.blo.position.copy(b); o.blo.position.y += o.h * k / 2;
+      o.blo.material.opacity = env; o.blo.material.color.set(o.roj ? '#7a2a22' : apaga < 1 ? '#4c4740' : '#8a8172');
+      if (o.roj) o.blo.material.emissiveIntensity = .25 + .25 * Math.sin(t * 6);
+      const top = b.clone(); top.y += o.h * k;
+      if (o.arma) { const ca = rebote((e - .2) / .5); o.arma.raiz.position.copy(top); o.arma.raiz.position.y += (1 - ca) * .6;
+        o.arma.raiz.rotation.y = t * .6 + i; _matsOp(o.arma.raiz, env * (e > .2 ? 1 : 0) * (apaga < 1 ? .45 : 1)); }
+      const hs = pa * .55 * rebote((e - .3) / .4); o.sp.position.copy(b).add(lado.clone().multiplyScalar(pa * .6)); o.sp.position.y += o.h * k * .5 + hs * .5;
+      o.sp.scale.set(hs * o.asp + 1e-3, hs + 1e-3, 1); o.sp.material.opacity = env * (apaga < 1 ? .55 : 1);
+    }
+    if (ficha) {
+      const vis = t >= f.t0 && env > .01; ficha.visible = vis;
+      if (vis) {
+        const dur = (f.t1 - f.t0) / (f.para + 1), s = parado ? 1 : clamp(((t - f.t0) % dur) / dur);
+        const a = pos(Math.max(ip - (parado ? 0 : 1), 0)), b = pos(ip), hA = pas[Math.max(ip - (parado ? 0 : 1), 0)].h, hB = pas[ip].h;
+        const p = a.clone().lerp(b, suave(s)); p.y += hA + (hB - hA) * suave(s) + Math.sin(Math.PI * s) * pa * .9 * (parado ? 0 : 1);
+        const ar = pas[ip].arma ? pas[ip].arma.alto : 0;
+        ficha.position.copy(p); ficha.position.y += ar + pa * .25; const hf = pa * .7;
+        ficha.scale.set(hf * pf.asp, hf, 1); ficha.material.opacity = env;
+      }
+    }
+  });
+}
+
+// CARA_MEDALLA (tes_recompensas_nunca, apoyo §R44): la CARA de quien la voz nombra en un medallón redondo de pie sobre su
+// lugar (aro de color + su nombre debajo); sale con un giro de moneda y siempre mira a cámara. La firma va por `imagen`.
+// c: u, v, dy (1), alto (1.6), imagen, nombre, aro ('#e2b54a'), t0, t1, op
+async function capaCaraMedalla(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, A = c.alto || 1.6;
+  const img = await new Promise(res => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = () => res(null); i.src = c.imagen; });
+  const cv = document.createElement('canvas'); cv.width = 512; cv.height = 640; const g = cv.getContext('2d');
+  g.save(); g.beginPath(); g.arc(256, 256, 236, 0, 6.2832); g.clip(); g.fillStyle = '#111'; g.fillRect(0, 0, 512, 512);
+  if (img) g.drawImage(img, 20, 20, 472, 472); g.restore();
+  g.lineWidth = 22; g.strokeStyle = c.aro || '#e2b54a'; g.beginPath(); g.arc(256, 256, 238, 0, 6.2832); g.stroke();
+  g.lineWidth = 5; g.strokeStyle = 'rgba(10,8,6,.9)'; g.beginPath(); g.arc(256, 256, 250, 0, 6.2832); g.stroke();
+  if (c.nombre) { g.font = `800 64px ${_FAMDLG}`; const w = Math.min(500, g.measureText(c.nombre).width + 48);
+    g.fillStyle = 'rgba(12,10,8,.95)'; g.beginPath(); g.roundRect(256 - w / 2, 528, w, 96, 22); g.fill();
+    g.lineWidth = 6; g.strokeStyle = c.aro || '#e2b54a'; g.stroke(); g.fillStyle = '#f6eedd'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    const px = Math.min(64, 64 * 460 / g.measureText(c.nombre).width); g.font = `800 ${px | 0}px ${_FAMDLG}`; g.fillText(c.nombre, 256, 578); }
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
+  const sp = _spriteDlg(tx, 16, .5, 0); sp.material.depthTest = false; sp.material.fog = false;
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .35)), vis = t >= t0 && env > .01; sp.visible = vis; if (!vis) return;
+    const k = rebote((t - t0) / .55), giro = Math.cos(clamp((t - t0) / .45) * Math.PI * 2) ;   // giro de moneda al salir
+    sp.position.copy(P(c.u, c.v, claves(c.dy, t, 1)));
+    sp.scale.set(A * .8 * Math.max(Math.abs(giro), .08) * k + 1e-3, A * k + 1e-3, 1); sp.material.opacity = env;
+  });
+}
+
+// ---- más ★ de tes_recompensas_nunca (16-dic-2026): lienzos que miran a cámara (texto opaco §R72) + modelos REALES ----
+function _lienzoRN(w, h) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
+  const sp = _spriteDlg(tx, 16, .5, 0); sp.material.depthTest = false; sp.material.fog = false;
+  return { cv, g: cv.getContext('2d'), tx, sp, firma: null };
+}
+function _cajaRN(g, x, y, w, h, r, fondo, borde, ancho) {
+  g.fillStyle = fondo; g.beginPath(); g.roundRect(x, y, w, h, r); g.fill(); if (borde) { g.lineWidth = ancho || 8; g.strokeStyle = borde; g.stroke(); }
+}
+function _textoRN(g, s, x, y, px, color, peso = 800, max = 1e9) {
+  g.font = `${peso} ${px}px ${_FAMDLG}`; const w = g.measureText(s).width; if (w > max) g.font = `${peso} ${px * max / w | 0}px ${_FAMDLG}`;
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = px * .14; g.strokeStyle = 'rgba(6,5,4,.95)'; g.strokeText(s, x, y);
+  g.fillStyle = color; g.fillText(s, x, y);
+}
+
+// TRAGAPERRAS (p15 «siete versiones… puro azar, igual a nivel diez que a ochenta»): un rodillo de máquina tragaperras con las
+// 7 versiones (5 % … 35 %) gira sobre el lugar; `paradas` [[t, i]] lo frena en una casilla (rojo si es la peor, oro si es la
+// mejor); `rapido` [[t0, t1]] lo hace girar a lo loco; `marcas` [{texto, t}] = fichas bajo el rodillo («NV 10: 1 DE 7»…).
+// c: u, v, dy (2), alto (4), valores ['5 %', …], titulo, paradas, rapido, marcas, t0, t1, op
+function capaTragaperras(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, A = c.alto || 4, V = c.valores || [], N = V.length;
+  const L = _lienzoRN(640, 760), par = (c.paradas || []).slice().sort((a, b) => a[0] - b[0]);
+  const pos = t => {                                 // posición del rodillo (en casillas, continua)
+    let p = 0, tA = t0, iA = 0;
+    for (const [tp, ip] of par) { if (t < tp) { const d = tp - tA, s = clamp((t - tA) / d), vueltas = N * 2;
+        const rap = (c.rapido || []).some(([a, b]) => t >= a && t <= b) ? 3 : 1;
+        return iA + (ip - iA + vueltas * rap) * (1 - Math.pow(1 - s, 3)); } iA = ip; tA = tp; }
+    const rap = (c.rapido || []).find(([a, b]) => t >= a && t <= b);
+    return rap ? iA + (t - rap[0]) * 9 : iA;
+  };
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = t >= t0 && env > .01; L.sp.visible = vis; if (!vis) return;
+    const p = pos(t), fir = `${(p * 8 | 0)}|${(c.marcas || []).filter(m => t >= m.t).length}`;
+    if (fir !== L.firma) {
+      L.firma = fir; const g = L.g; g.clearRect(0, 0, 640, 760);
+      _cajaRN(g, 20, 20, 600, 560, 50, 'rgba(18,12,8,.96)', '#e2b54a', 12);
+      _textoRN(g, c.titulo || '', 320, 82, 58, '#ffe7a6', 800, 540);
+      g.save(); g.beginPath(); g.roundRect(70, 130, 500, 410, 28); g.clip(); g.fillStyle = '#f3ead6'; g.fillRect(70, 130, 500, 410);
+      const fr = p - Math.floor(p), i0 = Math.floor(p);
+      for (let k = -2; k <= 2; k++) {
+        const i = ((i0 + k) % N + N) % N, y = 335 + (k - fr) * 150, cerca = Math.max(0, 1 - Math.abs(k - fr) / 1.1);
+        const col = i === 0 ? '#b3261e' : i === N - 1 ? '#a8770c' : '#2a2118';
+        _textoRN(g, V[i], 320, y, 96 + 40 * cerca, col);
+      }
+      const gr = g.createLinearGradient(0, 130, 0, 540); gr.addColorStop(0, 'rgba(20,14,8,.85)'); gr.addColorStop(.3, 'rgba(20,14,8,0)');
+      gr.addColorStop(.7, 'rgba(20,14,8,0)'); gr.addColorStop(1, 'rgba(20,14,8,.85)'); g.fillStyle = gr; g.fillRect(70, 130, 500, 410); g.restore();
+      g.lineWidth = 8; g.strokeStyle = '#e2b54a'; g.strokeRect(70, 262, 500, 146);
+      const ms = (c.marcas || []).filter(m => t >= m.t);
+      ms.forEach((m, j) => { const x = ms.length === 1 ? 320 : 170 + j * 300; _cajaRN(g, x - 140, 610, 280, 110, 24, 'rgba(18,12,8,.96)', '#e2d6ba', 6);
+        _textoRN(g, m.texto, x, 665, 50, '#f6eedd', 800, 250); });
+      L.tx.needsUpdate = true;
+    }
+    const k = rebote((t - t0) / .6); L.sp.position.copy(P(c.u, c.v, claves(c.dy, t, 2)));
+    L.sp.scale.set(A * 640 / 760 * k + 1e-3, A * k + 1e-3, 1); L.sp.material.opacity = env;
+  });
+}
+
+// ETIQUETAS_NIVEL (intro «quince recompensas… a qué nivel conviene ir por ellas»): cuenta atrás de 15 ETIQUETAS colgadas de un
+// hilo sobre su lugar (15 → 1, se balancean al caer); muestran «?» y en `revela` se voltean y enseñan el NIVEL al que conviene ir.
+// c: items [{u, v, num, nivel, t}], revela (t), alto (2.2), largo (hilo, 2.4), t1, op
+function capaEtiquetasNivel(c) {
+  const t1 = c.t1 ?? 1e9, A = c.alto || 2.2, HL = c.largo || 2.4;
+  const its = c.items.map((it, j) => {
+    const L = _lienzoRN(360, 420), hilo = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]),
+      new THREE.LineBasicMaterial({ color: '#2a1a0e', transparent: true, depthTest: false })); hilo.renderOrder = 15; scene.add(hilo);
+    L.sp.center.set(.5, 1); return { it, L, hilo, ph: j * 1.7 };
+  });
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4));
+    for (const o of its) {
+      const e = t - o.it.t, vis = e >= 0 && env > .01; o.L.sp.visible = o.hilo.visible = vis; if (!vis) continue;
+      const vr = c.revela != null && o.it.nivel != null ? clamp((t - c.revela - (15 - o.it.num) * .04) / .35) : 0, lado = vr < .5 ? 0 : 1, fir = `${lado}`;
+      if (fir !== o.L.firma) { o.L.firma = fir; const g = o.L.g; g.clearRect(0, 0, 360, 420);
+        g.fillStyle = lado ? 'rgba(14,40,22,.96)' : 'rgba(18,12,8,.96)'; g.beginPath(); g.moveTo(180, 8); g.lineTo(340, 90); g.lineTo(340, 400);
+        g.lineTo(20, 400); g.lineTo(20, 90); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = lado ? '#8fe08a' : '#e2b54a'; g.stroke();
+        g.fillStyle = '#d8cdb4'; g.beginPath(); g.arc(180, 70, 18, 0, 6.2832); g.fill();
+        _textoRN(g, `N.º ${o.it.num}`, 180, 150, 64, '#ffe7a6');
+        if (lado) { _textoRN(g, 'VE AL', 180, 232, 52, '#d6f5d0'); _textoRN(g, `NV ${o.it.nivel}`, 180, 320, 96, '#b8ff9e', 800, 300); }
+        else _textoRN(g, '?', 180, 290, 170, '#f6eedd');
+        o.L.tx.needsUpdate = true; }
+      const base = P(o.it.u, o.it.v, 0), cae = rebote(e / .5), arriba = base.clone(); arriba.y += HL + A;
+      const bal = Math.sin(t * 2.2 + o.ph) * .12 * Math.exp(-e * .6) + Math.sin(e * 9) * .25 * Math.exp(-e * 3);
+      const col = arriba.clone().add(new THREE.Vector3(Math.sin(bal) * HL, -Math.cos(bal) * HL * cae, 0));
+      o.hilo.geometry.setFromPoints([arriba, col]); o.hilo.material.opacity = env;
+      const fl = Math.abs(Math.cos(vr * Math.PI));      // volteo
+      o.L.sp.position.copy(col); o.L.sp.scale.set(A * 360 / 420 * Math.max(fl, .06) * cae + 1e-3, A * cae + 1e-3, 1); o.L.sp.material.opacity = env;
+    }
+  });
+}
+
+// TRAMOS_GEMELOS (p12 «del 32 al 39 el escudo es idéntico al del tramo anterior»): COLUMNAS de piedra de pie sobre el lugar,
+// una por tramo de nivel, alto = el valor (rótulo arriba, tramo abajo); suben una a una; en `funde` las dos `gemelas` se
+// juntan en UNA columna doble con «=» y la placa `lema`; `oro` [i, t] enciende una en oro («el triple»).
+// c: u, v, giro, paso (1.6), escala (alto por unidad de valor, .14), items [{tramo, valor, texto, t}], gemelas [i, j], funde,
+//    lema, oro [i, t], t1, op
+function capaTramosGemelos(c) {
+  const t1 = c.t1 ?? 1e9, pa = c.paso || 1.6, es = c.escala || .14, gi = (c.giro || 0) * Math.PI / 180, N = c.items.length;
+  const dir = new THREE.Vector3(Math.cos(gi), 0, -Math.sin(gi));
+  const cols = c.items.map((it, i) => {
+    const h = Math.max(it.valor * es, .05), m = new THREE.Mesh(new THREE.BoxGeometry(pa * .7, 1, pa * .7),
+      new THREE.MeshStandardMaterial({ color: '#8d8476', roughness: .85, emissive: new THREE.Color('#ffb02e'), emissiveIntensity: 0, transparent: true }));
+    m.castShadow = m.receiveShadow = true; m.visible = false; scene.add(m);
+    const arr = _lienzoRN(420, 200), ab = _lienzoRN(420, 170); ab.sp.center.set(.5, 1);
+    _cajaRN(arr.g, 10, 10, 400, 180, 30, 'rgba(18,12,8,.96)', '#e2d6ba', 7); _textoRN(arr.g, it.texto || '', 210, 102, 104, '#f6eedd', 800, 380); arr.tx.needsUpdate = true;
+    _cajaRN(ab.g, 10, 10, 400, 150, 26, 'rgba(18,12,8,.9)', null); _textoRN(ab.g, `NV ${it.tramo}`, 210, 86, 84, '#e8dcc0', 800, 380); ab.tx.needsUpdate = true;
+    return { it, i, h, m, arr, ab };
+  });
+  const ig = _lienzoRN(560, 220); _cajaRN(ig.g, 10, 10, 540, 200, 36, 'rgba(10,22,34,.96)', '#a9dcff', 9);
+  _textoRN(ig.g, `= ${c.lema || 'IDÉNTICOS'}`, 280, 112, 96, '#e4f5ff', 800, 500); ig.tx.needsUpdate = true;
+  const [ga, gb] = c.gemelas || [-1, -1], tf = c.funde ?? 1e9;
+  // al fundirse, las dos etiquetas de abajo se encimaban («NV 2 NV 32-39»): se apagan y sale UNA con el rango unido (16-dic)
+  const abG = ga >= 0 ? _lienzoRN(420, 170) : null;
+  if (abG) { abG.sp.center.set(.5, 1); _cajaRN(abG.g, 10, 10, 400, 150, 26, 'rgba(10,22,34,.96)', '#a9dcff', 6);
+    _textoRN(abG.g, `NV ${String(c.items[ga].tramo).split('-')[0]}-${String(c.items[gb].tramo).split('-').pop()}`, 210, 86, 84, '#e4f5ff', 800, 380); abG.tx.needsUpdate = true; }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), kf = suave5((t - tf) / .6);
+    for (const o of cols) {
+      const e = t - o.it.t, vis = e >= 0 && env > .01; o.m.visible = o.arr.sp.visible = o.ab.sp.visible = vis; if (!vis) continue;
+      let x = (o.i - (N - 1) / 2) * pa;
+      if (o.i === ga) x += kf * pa * .32; if (o.i === gb) x -= kf * pa * .32;
+      const b = P(c.u, c.v, c.dy ?? 0).add(dir.clone().multiplyScalar(x)), k = suave5(e / .5), h = o.h * k;
+      o.m.scale.set(1, Math.max(h, .001), 1); o.m.position.copy(b); o.m.position.y += h / 2; o.m.material.opacity = env;
+      const gem = (o.i === ga || o.i === gb) && kf > .01, ko = c.oro && o.i === c.oro[0] ? suave((t - c.oro[1]) / .4) : 0;
+      o.m.material.color.set(gem ? '#7fb4d6' : '#8d8476'); o.m.material.emissive.set(gem ? '#5ab8ff' : '#ffb02e');
+      o.m.material.emissiveIntensity = gem ? .35 * kf : .55 * ko;
+      const ka = rebote((e - .35) / .4), hs = pa * .42;
+      o.arr.sp.position.copy(b); o.arr.sp.position.y += h + .12; o.arr.sp.scale.set(hs * 2.1 * ka + 1e-3, hs * ka + 1e-3, 1);
+      o.arr.sp.material.opacity = env * (gem && o.i === gb ? 1 - kf : 1);
+      o.ab.sp.position.copy(b); o.ab.sp.position.y -= .05; o.ab.sp.scale.set(hs * 2.1 * k + 1e-3, hs * .85 * k + 1e-3, 1);
+      o.ab.sp.material.opacity = env * (abG && (o.i === ga || o.i === gb) ? 1 - kf : 1); if (abG && (o.i === ga || o.i === gb) && kf > .99) o.ab.sp.visible = false;
+    }
+    if (abG) { const vg = kf > .01 && env > .01; abG.sp.visible = vg;
+      if (vg) { const m = cols[ga].m.position.clone().lerp(cols[gb].m.position, .5); m.y = cols[ga].m.position.y - cols[ga].m.scale.y / 2 - .05;
+        const hs = pa * .42; abG.sp.position.copy(m); abG.sp.scale.set(hs * 2.1 + 1e-3, hs * .85 + 1e-3, 1); abG.sp.material.opacity = env * kf; } }
+    const vis = kf > .01 && env > .01 && ga >= 0; ig.sp.visible = vis;
+    if (vis) { const a = cols[ga], b = cols[gb], m = a.m.position.clone().lerp(b.m.position, .5); m.y = Math.max(a.h, b.h) + .12 + pa * .55;
+      ig.sp.position.copy(m); const s = pa * .6 * rebote((t - tf - .3) / .5); ig.sp.scale.set(s * 560 / 220 + 1e-3, s + 1e-3, 1); ig.sp.material.opacity = env; }
+  });
+}
+
+// COLMILLO_MEDIDOR (p11 «contra dragones, veinte… antes del 19. Cuarenta desde el 46. Diez de descarga en cualquier nivel»): un
+// COLMILLO de dragón de pie hace de medidor: se llena de rojo hasta `llena` [[t, valor]] (escala 0-`max`); `fantasma` [valor, t,
+// texto] marca en oro hasta dónde llegaría; `fijo` [texto, t] = placa azul de lo que no cambia (descarga).
+// c: u, v, dy (0), alto (6), max (40), titulo, llena, fantasma, marcas [{valor, texto}], fijo, t0, t1, op
+function capaColmilloMedidor(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, A = c.alto || 6, MX = c.max || 40, L = _lienzoRN(520, 900);
+  const forma = (g) => { g.beginPath(); g.moveTo(130, 170); g.quadraticCurveTo(260, 120, 390, 170); g.quadraticCurveTo(372, 520, 268, 860);
+    g.quadraticCurveTo(250, 870, 236, 840); g.quadraticCurveTo(150, 520, 130, 170); g.closePath(); };
+  const yDe = v => 830 - (v / MX) * 640;
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = t >= t0 && env > .01; L.sp.visible = vis; if (!vis) return;
+    const val = claves(c.llena, t, 0), kf = c.fantasma ? suave((t - c.fantasma[1]) / .5) : 0, kx = c.fijo ? suave((t - c.fijo[1]) / .4) : 0;
+    const fir = `${val.toFixed(1)}|${kf.toFixed(2)}|${kx.toFixed(2)}`;
+    if (fir !== L.firma) { L.firma = fir; const g = L.g; g.clearRect(0, 0, 520, 900);
+      _cajaRN(g, 20, 14, 480, 104, 26, 'rgba(18,12,8,.96)', '#e2d6ba', 6); _textoRN(g, c.titulo || '', 260, 68, 58, '#f6eedd', 800, 440);
+      forma(g); g.fillStyle = 'rgba(236,226,204,.95)'; g.fill();
+      g.save(); forma(g); g.clip();
+      if (kf > 0) { g.fillStyle = `rgba(255,200,60,${.55 * kf})`; g.fillRect(0, yDe(c.fantasma[0]), 520, 900); }
+      const gr = g.createLinearGradient(0, 860, 0, yDe(val)); gr.addColorStop(0, '#7a0e08'); gr.addColorStop(1, '#e0321e');
+      g.fillStyle = gr; g.fillRect(0, yDe(val), 520, 900); g.restore();
+      forma(g); g.lineWidth = 12; g.strokeStyle = '#2a1a0e'; g.stroke();
+      for (const m of c.marcas || []) { const y = yDe(m.valor); g.strokeStyle = '#2a1a0e'; g.lineWidth = 6; g.beginPath(); g.moveTo(120, y); g.lineTo(400, y); g.stroke(); }
+      if (val > .5) _textoRN(g, `+${Math.round(val)}`, 260, Math.min(yDe(val) + 70, 800), 110, '#fff3e6');
+      if (kf > 0) { g.globalAlpha = kf; _cajaRN(g, 20, yDe(c.fantasma[0]) - 140, 480, 96, 22, 'rgba(40,28,6,.96)', '#e2b54a', 7);
+        _textoRN(g, c.fantasma[2] || '', 260, yDe(c.fantasma[0]) - 92, 58, '#ffd35a', 800, 440); g.globalAlpha = 1; }
+      L.tx.needsUpdate = true; }
+    const k = rebote((t - t0) / .6); L.sp.position.copy(P(c.u, c.v, claves(c.dy, t, 0)));
+    L.sp.scale.set(A * 520 / 900 * k + 1e-3, A * k + 1e-3, 1); L.sp.material.opacity = env;
+    if (c.fijo) { if (!L.fx) { L.fx = _lienzoRN(560, 150); _cajaRN(L.fx.g, 10, 10, 540, 130, 28, 'rgba(10,22,34,.96)', '#7fc8ff', 8);
+        _textoRN(L.fx.g, c.fijo[0], 280, 76, 66, '#dff2ff', 800, 500); L.fx.tx.needsUpdate = true; }
+      L.fx.sp.visible = kx > .01; L.fx.sp.position.copy(L.sp.position); L.fx.sp.position.y -= A * .2;
+      const s = A * .2 * rebote((t - c.fijo[1]) / .5); L.fx.sp.scale.set(s * 560 / 150 + 1e-3, s + 1e-3, 1); L.fx.sp.material.opacity = env; }
+  });
+}
+
+// RELOJ_TRAMOS (p10 «tres tramos: hasta el 44, del 45 al 59 y del 60 en adelante»): una ESFERA de reloj de piedra tumbada sobre
+// el mapa con N sectores; cada sector se enciende en su `t` con su rótulo; la aguja barre hasta el sector y en `fija` se clava
+// con un golpe (el cadáver de Miraak). c: u, v, dy (.3), radio (4), sectores [{texto, sub, t, color}], fija [i, t], t0, t1, op
+function capaRelojTramos(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, R = c.radio || 4, S = c.sectores || [], n = S.length;
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1024; const g = cv.getContext('2d');
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
+  const disco = new THREE.Mesh(new THREE.CircleGeometry(R, 72).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: tx, transparent: true, roughness: .8 }));
+  disco.receiveShadow = true; disco.visible = false; scene.add(disco);
+  const canto = new THREE.Mesh(new THREE.CylinderGeometry(R * 1.04, R * 1.08, R * .12, 72, 1, true), new THREE.MeshStandardMaterial({ color: '#4a4036', roughness: .9, transparent: true }));
+  canto.visible = false; scene.add(canto);
+  const aguja = new THREE.Mesh(new THREE.ConeGeometry(R * .07, R * .9, 4).rotateZ(-Math.PI / 2).translate(R * .45, 0, 0),
+    new THREE.MeshStandardMaterial({ color: '#1a120a', metalness: .4, roughness: .4, transparent: true })); aguja.castShadow = true; aguja.visible = false; scene.add(aguja);
+  let firma = '';
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = t >= t0 && env > .01;
+    disco.visible = canto.visible = aguja.visible = vis; if (!vis) return;
+    const on = S.map(s => clamp((t - s.t) / .35)), fj = c.fija ? clamp((t - c.fija[1]) / .25) : 0, fir = on.map(x => x.toFixed(2)).join() + fj.toFixed(2);
+    if (fir !== firma) { firma = fir; g.clearRect(0, 0, 1024, 1024);
+      g.fillStyle = '#e9dfc8'; g.beginPath(); g.arc(512, 512, 500, 0, 6.2832); g.fill();
+      for (let i = 0; i < n; i++) { const a0 = -Math.PI / 2 + i * 6.2832 / n, a1 = a0 + 6.2832 / n;
+        g.fillStyle = S[i].color || ['#6e7f8c', '#b0892e', '#a32a1c'][i % 3]; g.globalAlpha = .15 + .8 * on[i];
+        g.beginPath(); g.moveTo(512, 512); g.arc(512, 512, 470, a0, a1); g.closePath(); g.fill(); g.globalAlpha = 1;
+        g.strokeStyle = '#2a1a0e'; g.lineWidth = 10; g.beginPath(); g.moveTo(512, 512); g.lineTo(512 + 500 * Math.cos(a0), 512 + 500 * Math.sin(a0)); g.stroke();
+        const am = (a0 + a1) / 2, x = 512 + 300 * Math.cos(am), y = 512 + 300 * Math.sin(am);
+        if (on[i] > .05) { g.globalAlpha = on[i]; _textoRN(g, S[i].texto, x, y - 30, 92, '#fff8ea', 800, 330); if (S[i].sub) _textoRN(g, S[i].sub, x, y + 56, 56, '#fff1c9', 800, 330); g.globalAlpha = 1; } }
+      g.strokeStyle = '#2a1a0e'; g.lineWidth = 16; g.beginPath(); g.arc(512, 512, 496, 0, 6.2832); g.stroke();
+      g.fillStyle = '#2a1a0e'; g.beginPath(); g.arc(512, 512, 40, 0, 6.2832); g.fill(); tx.needsUpdate = true; }
+    const b = P(c.u, c.v, c.dy ?? .3), k = rebote((t - t0) / .6);
+    disco.position.copy(b); disco.scale.setScalar(Math.max(k, .001)); canto.position.copy(b); canto.position.y -= R * .06; canto.scale.setScalar(Math.max(k, .001));
+    disco.material.opacity = canto.material.opacity = aguja.material.opacity = env;
+    let ia = 0; S.forEach((s, i) => { if (t >= s.t) ia = i; });
+    const objetivo = -(-Math.PI / 2 + (ia + .5) * 6.2832 / n), golpe = fj > 0 && fj < 1 ? Math.sin(fj * Math.PI) * .12 : 0;
+    aguja.userData.a = aguja.userData.a === undefined ? objetivo : aguja.userData.a + (objetivo - aguja.userData.a) * .12;
+    aguja.position.copy(b); aguja.position.y += .08 + golpe; aguja.rotation.set(0, aguja.userData.a, 0); aguja.scale.setScalar(Math.max(k, .001));
+  });
+}
+
+// PEDESTAL_RECARGA (p9 «si la vuelves a dejar en su pedestal, se recarga gratis. Para siempre»): el arma REAL flota sobre un
+// altar de piedra con un ANILLO DE CARGA tumbado alrededor; en `gasta` [[t, nivel 0-1]] el anillo se vacía (golpes: chispas de
+// escarcha) y en `recarga` el arma baja al altar, el anillo se llena de golpe con un destello y aparece la placa `lema`.
+// `fichas` [{texto, t, lado: -1|1}] = placas de los tramos a cada lado. c: u, v, dy, radio (1.2), gltf, escala, oculta, color,
+// gasta, recarga, lema, fichas, t0, t1, op
+async function capaPedestalRecarga(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, R = c.radio || 1.2, col = new THREE.Color(c.color || '#9fe0ff');
+  const piedra = new THREE.MeshStandardMaterial({ color: '#7d766a', roughness: .9, transparent: true });
+  const alt = new THREE.Group();
+  const b1 = new THREE.Mesh(new THREE.BoxGeometry(R * 1.5, R * .35, R * 1.5), piedra), b2 = new THREE.Mesh(new THREE.BoxGeometry(R * 1.1, R * .35, R * 1.1), piedra);
+  b1.position.y = R * .175; b2.position.y = R * .525; [b1, b2].forEach(m => { m.castShadow = m.receiveShadow = true; }); alt.add(b1, b2); alt.visible = false; scene.add(alt);
+  const arma = c.gltf ? await _armaGLB(c.gltf, c.escala || .01, c.oculta, false) : null;
+  const anillo = new THREE.Mesh(new THREE.RingGeometry(R * 1.15, R * 1.45, 96, 1, 0, 6.2832).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, side: THREE.DoubleSide, depthWrite: false }));
+  const fondo = new THREE.Mesh(new THREE.RingGeometry(R * 1.15, R * 1.45, 96).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: '#10161c', transparent: true, opacity: .7, side: THREE.DoubleSide, depthWrite: false }));
+  anillo.renderOrder = 12; fondo.renderOrder = 11; scene.add(anillo, fondo);
+  const luz = new THREE.PointLight(col, 0, R * 6, 1.5); scene.add(luz);
+  const N = 160, geo = new THREE.BufferGeometry(), pos = new Float32Array(N * 3); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const chis = new THREE.Points(geo, new THREE.PointsMaterial({ color: col, size: R * .09, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+  chis.frustumCulled = false; scene.add(chis); const sem = Array.from({ length: N }, (_, i) => [Math.sin(i * 12.9) * 43758 % 1, Math.sin(i * 78.2) * 12345 % 1, Math.sin(i * 3.7) * 9871 % 1].map(Math.abs));
+  const lema = c.lema ? _placaDlg(c.lema, { px: 70, peso: 800, borde: '#9fe0ff', color: '#e8f8ff', fondo: 'rgba(8,20,30,.95)' }) : null;
+  const spL = lema ? _spriteDlg(lema.tex, 16, .5, 0) : null; if (spL) { spL.material.depthTest = false; spL.material.fog = false; }
+  const fichas = (c.fichas || []).map(f => { const p = _placaDlg(f.texto, { px: 60, peso: 800, borde: '#e2d6ba', color: '#f6eedd' });
+    const sp = _spriteDlg(p.tex, 15, .5, .5); sp.material.depthTest = false; sp.material.fog = false; return { f, sp, asp: p.asp }; });
+  const tr = c.recarga ?? 1e9;
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), vis = t >= t0 && env > .01;
+    alt.visible = anillo.visible = fondo.visible = chis.visible = vis; if (arma) arma.raiz.visible = vis; if (!vis) { luz.intensity = 0; fichas.forEach(o => o.sp.visible = false); if (spL) spL.visible = false; return; }
+    const b = P(c.u, c.v, claves(c.dy, t, 0)), k = suave5((t - t0) / .5);
+    alt.position.copy(b); alt.scale.set(1, Math.max(k, .001), 1); piedra.opacity = env;
+    const kr = suave5((t - tr) / .6), carga = t < tr ? claves(c.gasta, t, 1) : Math.min(1, claves(c.gasta, tr, 1) + (1 - claves(c.gasta, tr, 1)) * suave((t - tr - .3) / .35));
+    anillo.geometry.dispose(); anillo.geometry = new THREE.RingGeometry(R * 1.15, R * 1.45, 96, 1, Math.PI / 2, Math.max(carga, .001) * 6.2832).rotateX(-Math.PI / 2);
+    anillo.position.copy(b); anillo.position.y += .03; fondo.position.copy(anillo.position); fondo.position.y -= .005;
+    const fl = t > tr + .3 ? Math.exp(-(t - tr - .3) * 2.5) : 0; anillo.material.opacity = env * (.85 + .15 * Math.sin(t * 5)); fondo.material.opacity = .7 * env;
+    anillo.material.color.copy(col).lerp(new THREE.Color('#ff5a40'), carga < .35 ? 1 - carga / .35 : 0);
+    if (arma) { const top = b.clone(); top.y += R * .7 * k + (1 - kr) * (R * .9 + Math.sin(t * 2) * R * .08);
+      arma.raiz.position.copy(top); arma.raiz.rotation.y = t * .5; _matsOp(arma.raiz, env); }
+    luz.position.copy(b); luz.position.y += R * 1.6; luz.intensity = env * (6 + 40 * fl + 8 * carga);
+    for (let i = 0; i < N; i++) { const q = sem[i], a = q[0] * 6.2832, life = ((t * (.4 + q[1] * .6) + q[2]) % 1);
+      const r = R * (1.3 + .1 * Math.sin(a * 3)) * (1 - fl * .5 * life); pos[i * 3] = b.x + Math.cos(a) * r; pos[i * 3 + 1] = b.y + .05 + life * R * (1.2 + 2 * fl); pos[i * 3 + 2] = b.z + Math.sin(a) * r; }
+    geo.attributes.position.needsUpdate = true; chis.material.opacity = env * (.25 + .6 * carga + .8 * fl);
+    if (spL) { spL.visible = t >= tr + .3; const kl = rebote((t - tr - .3) / .5), h = R * .65; spL.position.copy(b); spL.position.y += R * (c.alturaLema ?? 2.2);
+      spL.scale.set(h * lema.asp * kl + 1e-3, h * kl + 1e-3, 1); spL.material.opacity = env; }
+    for (const o of fichas) { o.sp.visible = t >= o.f.t; if (!o.sp.visible) continue; const kf = rebote((t - o.f.t) / .45), h = R * .5;
+      o.sp.position.copy(b); o.sp.position.x += (o.f.lado || 1) * R * (c.separa ?? 2.2); o.sp.position.y += R * (c.alturaFichas ?? 1.1) + (o.f.alto || 0);
+      o.sp.scale.set(h * o.asp * kf + 1e-3, h * kf + 1e-3, 1); o.sp.material.opacity = env * (o.f.t1 && t > o.f.t1 ? .4 : 1); }
+  });
+}
+
+// BALANZA_MONEDAS (p7 «las botas: 295 monedas a nivel bajo… 5434 en el tramo alto, dieciocho veces más»): una BALANZA de
+// hierro de pie sobre el lugar; en cada platillo cae una torre de monedas de oro (alto ∝ valor) con su cifra; la balanza se
+// inclina del lado pesado; `veces` [texto, t] = sello grande entre los platillos. Los objetos REALES (`gltf`) cuelgan encima.
+// c: u, v, dy, ancho (3), lados [{valor, texto, t, gltf, escala}] (2), escalaMoneda, veces, t1, op
+async function capaBalanzaMonedas(c) {
+  const t1 = c.t1 ?? 1e9, W = c.ancho || 3, L = c.lados || [], mx = Math.max(...L.map(x => x.valor));
+  const hierro = new THREE.MeshStandardMaterial({ color: '#3b3630', metalness: .6, roughness: .45, transparent: true });
+  const oro = new THREE.MeshStandardMaterial({ color: '#e8b440', metalness: .85, roughness: .3, emissive: new THREE.Color('#5a3a00'), emissiveIntensity: .4, transparent: true });
+  const raiz = new THREE.Group(); raiz.visible = false; scene.add(raiz);
+  const poste = new THREE.Mesh(new THREE.CylinderGeometry(W * .03, W * .06, W * .9, 12), hierro); poste.position.y = W * .45; raiz.add(poste);
+  const pie = new THREE.Mesh(new THREE.CylinderGeometry(W * .22, W * .26, W * .06, 24), hierro); pie.position.y = W * .03; raiz.add(pie);
+  const brazo = new THREE.Group(); brazo.position.y = W * .9; raiz.add(brazo);
+  const barra = new THREE.Mesh(new THREE.BoxGeometry(W, W * .035, W * .035), hierro); brazo.add(barra);
+  const platos = L.map((l, i) => { const g = new THREE.Group(); scene.add(g); g.visible = false;
+    const pl = new THREE.Mesh(new THREE.CylinderGeometry(W * .2, W * .16, W * .03, 28), hierro); g.add(pl);
+    const cad = new THREE.Mesh(new THREE.CylinderGeometry(W * .006, W * .006, W * .4, 6), hierro); cad.position.y = W * .2; g.add(cad);
+    const hMax = W * .9, h = Math.max(l.valor / mx * hMax, W * .025);
+    const torre = new THREE.Mesh(new THREE.CylinderGeometry(W * .13, W * .13, 1, 32), oro); torre.castShadow = true; g.add(torre);
+    const p = _placaDlg(l.texto, { px: 72, peso: 800, borde: '#e2b54a', color: '#ffe7a6', fondo: 'rgba(30,20,6,.95)' });
+    const sp = _spriteDlg(p.tex, 16, .5, 0); sp.material.depthTest = false; sp.material.fog = false; sp.visible = false;
+    return { l, g, torre, h, sp, asp: p.asp, arma: null, i };
+  });
+  for (const o of platos) if (o.l.gltf) o.arma = await _armaGLB(o.l.gltf, o.l.escala || .01, null, false, false);
+  const ve = c.veces ? _placaDlg(c.veces[0], { px: 110, peso: 800, borde: '#ffd35a', color: '#fff3c4', fondo: 'rgba(110,20,10,.96)' }) : null;
+  const spV = ve ? _spriteDlg(ve.tex, 17, .5, .5) : null; if (spV) { spV.material.depthTest = false; spV.material.fog = false; }
+  const gir = ((c.giro || 0) * Math.PI) / 180;
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), t0 = Math.min(...L.map(x => x.t)) - .6, vis = t >= t0 && env > .01;
+    raiz.visible = vis; platos.forEach(o => { o.g.visible = vis; o.sp.visible = vis && t >= o.l.t; if (o.arma) o.arma.raiz.visible = vis; }); if (spV) spV.visible = vis && t >= c.veces[1];
+    if (!vis) return;
+    const b = P(c.u, c.v, claves(c.dy, t, 0)), k = rebote((t - t0) / .6); raiz.position.copy(b); raiz.rotation.y = gir; raiz.scale.setScalar(Math.max(k, .001));
+    [hierro, oro].forEach(m => m.opacity = env);
+    let peso = 0; platos.forEach(o => { peso += (o.i ? 1 : -1) * o.h / (W * .9) * suave((t - o.l.t) / .8); });
+    const ang = clamp(peso, -1, 1) * .28 + Math.sin(t * 2.2) * .015 * Math.exp(-Math.max(t - t0, 0) * .2); brazo.rotation.z = -ang;
+    for (const o of platos) {
+      const s = o.i ? 1 : -1, x = s * W * .5, ext = new THREE.Vector3(x * Math.cos(ang), W * .9 - x * Math.sin(ang), 0).applyAxisAngle(new THREE.Vector3(0, 1, 0), gir);
+      o.g.position.copy(b).add(ext.multiplyScalar(k)); o.g.position.y -= W * .4 * k; o.g.scale.setScalar(Math.max(k, .001));
+      const e = t - o.l.t, kh = e < 0 ? 0 : suave5(e / .7), h = o.h * kh;
+      o.torre.visible = h > .001; o.torre.scale.set(1, Math.max(h, .001) / k, 1); o.torre.position.y = W * .015 + h / 2 / k;
+      const kp = rebote((e - .4) / .5), hp = W * .17; o.sp.position.copy(o.g.position); o.sp.position.y += W * .04 + h + W * .08;
+      o.sp.scale.set(hp * o.asp * kp + 1e-3, hp * kp + 1e-3, 1); o.sp.material.opacity = env;
+      if (o.arma) { o.arma.raiz.position.copy(o.sp.position); o.arma.raiz.position.y += hp * 1.3; o.arma.raiz.rotation.y = t * .6; _matsOp(o.arma.raiz, env); }
+    }
+    if (spV) { const kv = rebote((t - c.veces[1]) / .5), h = W * .3; spV.position.copy(b); spV.position.y += W * 1.35; spV.scale.set(h * ve.asp * kv + 1e-3, h * kv + 1e-3, 1); spV.material.opacity = env; }
+  });
+}
+
+// CLONES_ARCO (p5 «Sigdis se multiplica en clones; y su arco, en versiones»): el arco REAL de pie sobre su lugar se DESDOBLA en
+// N copias fantasmales que se abren en abanico (estela azul), una por tramo de nivel, cada una con su ficha (tramo + cifras);
+// `marca` [i, t] = la que te toca brilla en oro; `salto` [i, t, texto] = sello rojo sobre otra (el daño que salta).
+// c: u, v, dy, radio (abanico, 2.2), gltf, escala, oculta, items [{tramo, texto, t}], marca, salto, t0, t1, op
+async function capaClonesArco(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, R = c.radio || 2.2, N = c.items.length;
+  const cls = [];
+  for (let i = 0; i < N; i++) { const a = await _armaGLB(c.gltf, c.escala || .01, c.oculta, false);
+    a.raiz.traverse(m => { if (m.isMesh) (Array.isArray(m.material) ? m.material : [m.material]).forEach(x => { if (x.emissive) { x.emissive.set('#6fc8ff'); x.emissiveIntensity = .0; } }); });
+    const it = c.items[i], p = _placaDlg(it.texto, { px: 58, peso: 800, borde: '#9fd8ff', color: '#eef8ff', fondo: 'rgba(8,16,28,.95)' });
+    const sp = _spriteDlg(p.tex, 15, .5, 1); sp.material.depthTest = false; sp.material.fog = false;
+    const tp = _placaDlg(`NV ${it.tramo}`, { px: 60, peso: 800, borde: '#e2d6ba', color: '#f6eedd' }); const st = _spriteDlg(tp.tex, 15, .5, 0); st.material.depthTest = false; st.material.fog = false;
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(170,225,255,1)', 'rgba(60,150,255,0)'), color: '#ffffff', transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+    halo.renderOrder = 9; scene.add(halo);
+    cls.push({ it, a, sp, asp: p.asp, st, aspT: tp.asp, halo }); }
+  const sx = c.salto ? _placaDlg(c.salto[2] || '', { px: 64, peso: 800, borde: '#ff7a5a', color: '#ffe0d6', fondo: 'rgba(110,20,10,.96)' }) : null;
+  const spS = sx ? _spriteDlg(sx.tex, 17, .5, .5) : null; if (spS) { spS.material.depthTest = false; spS.material.fog = false; }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4));
+    const b = P(c.u, c.v, claves(c.dy, t, 0));
+    cls.forEach((o, i) => {
+      const e = t - (i ? o.it.t : t0), vis = e >= 0 && env > .01; o.a.raiz.visible = o.sp.visible = o.st.visible = o.halo.visible = vis; if (!vis) return;
+      const ab = suave5((t - (cls[1] ? cls[i ? i : 1].it.t : 1e9)) / .7), ang = ((i - (N - 1) / 2) / Math.max(N - 1, 1)) * 2.2;
+      const p = b.clone(); p.x += Math.sin(ang) * R * ab; p.z += -Math.cos(ang) * R * .35 * ab;
+      o.a.raiz.position.copy(p); o.a.raiz.rotation.y = Math.sin(t * .8 + i) * .5;
+      const mk = c.marca && c.marca[0] === i ? suave((t - c.marca[1]) / .4) : 0;
+      o.a.raiz.traverse(m => { if (m.isMesh) (Array.isArray(m.material) ? m.material : [m.material]).forEach(x => { if (x.emissive) { x.emissive.set(mk > 0 ? '#ffc040' : '#6fc8ff'); x.emissiveIntensity = i ? .55 * (1 - ab) + .25 + .4 * mk : .2 + .4 * mk; } }); });
+      _matsOp(o.a.raiz, env * (i ? .55 + .45 * ab : 1));
+      o.halo.position.copy(p); o.halo.position.y += o.a.alto * .5; const hh = o.a.alto * 1.25 * (.9 + .1 * Math.sin(t * 3 + i));
+      o.halo.scale.set(hh * .7, hh, 1); o.halo.material.opacity = env * (.4 + .35 * (c.marca && c.marca[0] === i ? 1 : 0)); if (c.marca && c.marca[0] === i && t >= c.marca[1]) o.halo.material.color.set('#ffc040');
+      const kp = rebote((e - .4) / .45), h = R * (c.tamFicha || .16), alt = c.alterna && i % 2 ? h * 2.45 : 0; o.sp.position.copy(p); o.sp.position.y -= .06 + alt; o.sp.scale.set(h * o.asp * kp + 1e-3, h * kp + 1e-3, 1); o.sp.material.opacity = env;
+      o.st.position.copy(p); o.st.position.y -= .06 + h * 1.15 + alt; o.st.scale.set(h * .9 * o.aspT * kp + 1e-3, h * .9 * kp + 1e-3, 1); o.st.material.opacity = env;
+    });
+    if (spS) { const o = cls[c.salto[0]], vis = t >= c.salto[1] && env > .01 && o.a.raiz.visible; spS.visible = vis;
+      if (vis) { const k = rebote((t - c.salto[1]) / .45), h = R * .2; spS.position.copy(o.a.raiz.position); spS.position.y += o.a.alto * .55;
+        spS.scale.set(h * sx.asp * k + 1e-3, h * k + 1e-3, 1); spS.material.opacity = env; } }
+  });
+}
+
+// ======================================================================= tes_parejas_nunca (Crónicas de Tamriel, 17-dic-2026)
+// LAZO DE MARA (lazo_mara, gancho: «te lo pones y cada candidato de Skyrim queda atado a ti… quince esconden una trampa»).
+// El lazo de manos de las bodas nórdicas: un CORDÓN TRENZADO de dos hebras (oro y hueso) sale de `de` (el amuleto) y se
+// tiende en arco hasta cada destino (su `t`, `dur`), con un destello en la punta y un nudo que destella al llegar. En `rompe`
+// (solo los que llevan trampa) una ola ROJA corre desde el destino hasta el punto de `corte`, la trenza se ABRE (las hebras se
+// separan), y en rompe + .45 REVIENTA: chispas y fogonazo; la mitad de tu lado se recoge hacia el amuleto y se apaga, la del
+// destino cae lacia, roja, junto a su pueblo, y ahí queda una BRASA roja que late (la trampa, en su sitio). Los que no rompen
+// siguen dorados. `grosor` admite claves: al alejarse la cámara el cordón engorda para seguir leyéndose.
+// c: de [u, v, dy] · items [{u, v, dy (.15), t, rompe?, corte? (.62)}] · dur (1.0) · arco (.22 del largo, tope 9) ·
+//    grosor (claves, .05) · paso (largo de una vuelta de la trenza, en grosores: 11) · colores ['#f2c552', '#f4ead2'] ·
+//    rojo ('#c3241b') · brasa (true) · t1 · op (claves) · semilla
+function capaLazoMara(c) {
+  const de = c.de || [.5, .5, 0], its = c.items || [], dur = c.dur || 1.0, t1 = c.t1 ?? 1e9, arcoK = c.arco ?? .22;
+  const cols = c.colores || [], colA = new THREE.Color(cols[0] || '#f2c552'), colB = new THREE.Color(cols[1] || '#f4ead2');
+  const rojo = new THREE.Color(c.rojo || '#c3241b'), gris = new THREE.Color('#6d6458'), PASO = c.paso || 11, N = 520, NR = 6;
+  const r = rnd(c.semilla || 17);
+  const matH = () => new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .42, metalness: .35, emissive: '#3a2a08',
+    emissiveIntensity: .55, transparent: true });
+  const tubo = () => { const m = new THREE.Mesh(new THREE.BufferGeometry(), matH()); m.castShadow = true; m.frustumCulled = false;
+    m.visible = false; m.renderOrder = 6; scene.add(m); return m; };
+  const texH = texturaRadial('rgba(255,236,170,1)', 'rgba(255,190,60,0)'), texR = texturaRadial('rgba(255,120,90,1)', 'rgba(200,20,10,0)');
+  const spr = (tx, orden = 9) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, blending: THREE.AdditiveBlending,
+    depthWrite: false, transparent: true })); s.visible = false; s.renderOrder = orden; scene.add(s); return s; };
+  const L = its.map((it, i) => {
+    const NC = 44, pos = new Float32Array(NC * 3), geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const chis = new THREE.Points(geo, new THREE.PointsMaterial({ color: '#ffd27a', size: .1, transparent: true, depthWrite: false,
+      blending: THREE.AdditiveBlending })); chis.frustumCulled = false; chis.visible = false; chis.renderOrder = 10; scene.add(chis);
+    const vel = Array.from({ length: NC }, () => [(r() - .5) * 2, r() * 1.6 + .2, (r() - .5) * 2, .6 + r() * .6]);
+    return { it, h: [tubo(), tubo(), tubo(), tubo()], halo: (() => { const m = new THREE.Mesh(new THREE.BufferGeometry(),
+        new THREE.MeshBasicMaterial({ color: '#ffd77a', transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+        m.frustumCulled = false; m.visible = false; m.renderOrder = 5; scene.add(m); return m; })(),
+      punta: spr(texH), nudo: spr(texH), flash: spr(texR, 11), brasa: spr(texR, 8), chis, pos, vel, fase: r() * 6.28 };
+  });
+  const UP = new THREE.Vector3(0, 1, 0), tg = new THREE.Vector3(), nn = new THREE.Vector3(), bn = new THREE.Vector3();
+  // arco base del cordón i en el instante t: s ∈ [0, 1] (0 = amuleto, 1 = destino)
+  const base = (A, B, H) => s => new THREE.Vector3().lerpVectors(A, B, s).addScaledVector(UP, H * 4 * s * (1 - s));
+  const sMuestra = i => Math.pow(i / (N - 1), 1.7);                    // más muestras cerca del amuleto (el primer plano)
+  function hebra(m, pts, colsV, g) {
+    if (pts.length < 2) { m.visible = false; return; }
+    const curva = new THREE.CatmullRomCurve3(pts, false, 'centripetal'), seg = Math.min(900, pts.length * 2);
+    const geo = new THREE.TubeGeometry(curva, seg, g, NR, false), nV = geo.attributes.position.count, cc = new Float32Array(nV * 3);
+    for (let i = 0; i <= seg; i++) { const q = colsV[Math.min(colsV.length - 1, Math.round(i / seg * (colsV.length - 1)))];
+      for (let j = 0; j <= NR; j++) { const k = (i * (NR + 1) + j) * 3; cc[k] = q.r; cc[k + 1] = q.g; cc[k + 2] = q.b; } }
+    geo.setAttribute('color', new THREE.BufferAttribute(cc, 3));
+    m.geometry.dispose(); m.geometry = geo; m.visible = true;
+  }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4)), g = claves(c.grosor, t, .05);
+    for (const o of L) {
+      const it = o.it, f = suave((t - it.t) / dur), vis = env > .01 && f > .002;
+      o.h.forEach(m => { m.visible = false; }); o.halo.visible = o.punta.visible = o.nudo.visible = o.flash.visible = false;
+      o.brasa.visible = o.chis.visible = false;
+      if (!vis) continue;
+      const A = P(de[0], de[1], de[2] ?? 0), B = P(it.u, it.v, it.dy ?? .15);
+      const Lh = Math.hypot(B.x - A.x, B.z - A.z), H = Math.min(9, arcoK * Lh), bz = base(A, B, H), LL = Math.hypot(Lh, B.y - A.y) + H;
+      const sc = it.corte ?? .62, tr = it.rompe ?? 1e9, tS = tr + .45;
+      const ola = clamp((t - tr) / .42), abre = suave((t - tr) / .45), ks = suave((t - tS) / .6), roto = t >= tS;
+      const sf = 1 - ola * (1 - sc);                                         // frente de la ola roja (de 1 hacia sc)
+      const rH0 = g * 1.05, pasoU = PASO * g;
+      const color = (s, k) => {                                              // color de la hebra k en s
+        const base0 = k ? colB : colA;
+        if (t < tr) return base0;
+        let q = base0.clone();
+        if (s >= sf) q.lerp(rojo, clamp((s - sf) / .03 + .4));
+        if (roto && s < sc) q = base0.clone().lerp(gris, ks);
+        return q;
+      };
+      const offs = (p, s, ds, k, extra) => {                                // la trenza: dos hebras girando sobre el arco
+        tg.subVectors(bz(Math.min(1, s + ds)), bz(Math.max(0, s - ds))).normalize();
+        nn.crossVectors(tg, UP); if (nn.lengthSq() < 1e-8) nn.set(1, 0, 0); nn.normalize(); bn.crossVectors(nn, tg).normalize();
+        const th = 2 * Math.PI * (s * LL) / Math.max(pasoU, 1e-4) + k * Math.PI + o.fase, rr = rH0 * (1 + extra);
+        return p.addScaledVector(nn, Math.cos(th) * rr).addScaledVector(bn, Math.sin(th) * rr);
+      };
+      const deshila = s => abre * 2.6 * Math.exp(-(((s - sc) / .06) ** 2));   // la trenza se abre junto al corte
+      if (!roto) {
+        for (let k = 0; k < 2; k++) {
+          const pts = [], cv = [];
+          for (let i = 0; i < N; i++) { const s = sMuestra(i) * f; pts.push(offs(bz(s), s, .002, k, deshila(s))); cv.push(color(s, k)); }
+          hebra(o.h[k], pts, cv, g * .95);
+        }
+        const hp = []; for (let i = 0; i < 120; i++) hp.push(bz(f * i / 119));
+        o.halo.geometry.dispose(); o.halo.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(hp), 240, g * 2.7, 6, false);
+        o.halo.visible = true; o.halo.material.opacity = env * .16 * (1 - ola);
+        if (f < .999) { o.punta.visible = true; o.punta.position.copy(bz(f)); o.punta.scale.setScalar(g * 26); o.punta.material.opacity = env; }
+        const dl = t - (it.t + dur);
+        if (dl > 0 && dl < .7) { o.nudo.visible = true; o.nudo.position.copy(B); o.nudo.scale.setScalar(g * 34 * (1 - .4 * dl));
+          o.nudo.material.opacity = env * (1 - dl / .7); }
+      } else {
+        const sL = sc * (1 - ks);                                           // tu mitad se recoge hacia el amuleto
+        for (let k = 0; k < 2; k++) {
+          if (sL > .004) { const pts = [], cv = [];
+            for (let i = 0; i < N; i++) { const s = sMuestra(i) * sL; pts.push(offs(bz(s), s, .002, k, deshila(s) * (1 - ks) + 1.8 * ((s / sL) ** 6))); cv.push(color(s, k)); }
+            hebra(o.h[k], pts, cv, g * .95); o.h[k].material.opacity = env * (1 - ks * .6); }
+          const pts = [], cv = [], M = 160;                                 // la mitad del destino cae lacia junto al pueblo
+          for (let i = 0; i < M; i++) {
+            const q = i / (M - 1), s = sc + (1 - sc) * q;
+            const caido = new THREE.Vector3().lerpVectors(B, A, (1 - q) * .07 * Math.min(1, 40 / Math.max(Lh, 1)) );
+            caido.y = B.y - (it.dy ?? .15) + g * 1.2 + .25 * g * Math.sin(q * 9 + o.fase);
+            const p = bz(s).lerp(caido, ks * (1 - q ** 4));
+            pts.push(offs(p, s, .002, k, 1.8 * ((1 - q) ** 6))); cv.push(color(s, k));
+          }
+          hebra(o.h[2 + k], pts, cv, g * .95);
+        }
+        const e = t - tS;
+        if (e < 1.0) {                                                      // chispas y fogonazo en el corte
+          const C0 = bz(sc); o.chis.visible = true;
+          o.vel.forEach((q, i) => { const tt = e * q[3]; o.pos[i * 3] = C0.x + q[0] * tt * g * 30; o.pos[i * 3 + 1] = C0.y + (q[1] * tt - 1.6 * tt * tt) * g * 30;
+            o.pos[i * 3 + 2] = C0.z + q[2] * tt * g * 30; });
+          o.chis.geometry.attributes.position.needsUpdate = true; o.chis.material.size = g * 2.2; o.chis.material.opacity = env * (1 - e);
+          if (e < .35) { o.flash.visible = true; o.flash.position.copy(C0); o.flash.scale.setScalar(g * 60 * (.4 + e * 2)); o.flash.material.opacity = env * (1 - e / .35); }
+        }
+        if (c.brasa !== false) { o.brasa.visible = true; o.brasa.position.copy(B).addScaledVector(UP, g * 1.5);
+          o.brasa.scale.setScalar(g * 22 * (1 + .18 * Math.sin(t * 5 + o.fase))); o.brasa.material.opacity = env * clamp((t - tS) / .5) * .9; }
+      }
+    }
+  });
+}
+
+// ECO_BUCLE (tes_parejas_nunca p15 «te saluda con lo mismo… y lo repite cada pocos minutos. Para siempre»): la MISMA placa de
+// diálogo sale una y otra vez de un punto (tu casa / el que habla), cada copia sube en ESPIRAL alrededor de una columna y se queda
+// flotando cada vez más tenue: el disco rayado hecho torre. Cada `cada` s sale otra; con `rapido` [[ta, tb]] sale más seguido.
+// c: u, v, dy (1), texto, t0, cada (1.1), n (14), radio (1.4), paso (.55 de altura por copia), vueltas por copia (.32), alto (.9),
+//    color/borde de la placa (los de _placaDlg), rapido [[ta, tb, cada]], t1, op (claves)
+function capaEcoBucle(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, N = c.n || 14, R = c.radio || 1.4, paso = c.paso || .55, alto = c.alto || .9;
+  const base = P(c.u ?? .5, c.v ?? .5, c.dy ?? 1);
+  const A = _placaDlg(c.texto || '…', { borde: c.borde || '#9fd3ff', color: c.color || '#eaf4ff', px: 60 });
+  // instantes de salida: cada `cada`, más seguido dentro de `rapido`
+  const salidas = []; let t = t0;
+  while (salidas.length < N && t < t1) {
+    salidas.push(t);
+    const r = (c.rapido || []).find(q => t >= q[0] && t < q[1]);
+    t += r ? (r[2] || .45) : (c.cada || 1.1);
+  }
+  const S = salidas.map(() => { const s = _spriteDlg(A.tex, 13, .5, .5); s.material = s.material.clone(); return s; });
+  actualizables.push(tt => {
+    const env = claves(c.op, tt, 1) * (1 - suave((tt - t1) / .4));
+    salidas.forEach((ts, i) => {
+      const s = S[i], e = tt - ts;
+      if (e < 0 || env < .01) { s.visible = false; return; }
+      const k = suave(e / .8), viejo = salidas.filter(x => x <= tt).length - 1 - i;   // cuántas salieron después
+      const ang = i * (c.vueltas ?? .32) * 6.283 + k * .9, h = i * paso * k + .2;
+      s.position.set(base.x + Math.cos(ang) * R * k, base.y + h, base.z + Math.sin(ang) * R * k);
+      const esc = alto * (e < .25 ? rebote(e / .25) : 1);
+      s.scale.set(esc * A.asp, esc, 1);
+      s.material.opacity = env * Math.max(.22, 1 - viejo * .09);
+      s.visible = true;
+    });
+  });
+}
+
+// VELO_VERDE (tes_parejas_nunca p14 «el primero te deja la vista verde durante horas»): un velo VERDE de hechizo se derrama sobre
+// el mapa desde un punto, en ondas, y tiñe todo lo que toca (como la vista del jugador); `pulsos` = instantes en que vuelve a
+// latir (otro intento de hechizo). c: u, v, dy (.15), radio (12), t0, crece (1.2 s), color ('#3cff6a'), pulsos [t…], t1, op
+function capaVeloVerde(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, R = c.radio || 12, col = c.color || '#3cff6a';
+  const cv = document.createElement('canvas'); cv.width = cv.height = 256; const g = cv.getContext('2d');
+  const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128);
+  gr.addColorStop(0, 'rgba(255,255,255,.95)'); gr.addColorStop(.62, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
+  const tx = new THREE.CanvasTexture(cv);
+  const geo = new THREE.CircleGeometry(1, 96); geo.rotateX(-Math.PI / 2);
+  const velo = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tx, color: col, transparent: true, depthWrite: false,
+    blending: THREE.AdditiveBlending }));
+  velo.renderOrder = 7; velo.visible = false; scene.add(velo);
+  const anillos = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.RingGeometry(.94, 1, 128).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: col, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+    m.renderOrder = 8; m.visible = false; scene.add(m); return m; });
+  const chispas = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({ color: '#b8ffc8', size: .18, transparent: true,
+    depthWrite: false, blending: THREE.AdditiveBlending }));
+  const NC = 160, pos = new Float32Array(NC * 3), r = rnd(c.semilla || 5), sem = Array.from({ length: NC }, () => [r() * 6.283, Math.sqrt(r()), r()]);
+  chispas.geometry.setAttribute('position', new THREE.BufferAttribute(pos, 3)); chispas.frustumCulled = false; chispas.renderOrder = 9; scene.add(chispas);
+  const ondas = [t0, ...(c.pulsos || [])];
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .5)), O = P(c.u ?? .5, c.v ?? .5, c.dy ?? .15);
+    const k = suave5((t - t0) / (c.crece || 1.2)), vis = env > .01 && t >= t0;
+    velo.visible = chispas.visible = vis;
+    if (!vis) { anillos.forEach(a => { a.visible = false; }); return; }
+    const lat = ondas.reduce((m, q) => Math.max(m, t >= q ? Math.exp(-(t - q) * 2.2) : 0), 0);
+    velo.position.copy(O); velo.scale.setScalar(Math.max(.01, R * k * (1 + .04 * Math.sin(t * 2.1))));
+    velo.material.opacity = env * (.34 + .3 * lat);
+    anillos.forEach((a, i) => {
+      const q = ondas.filter(x => x <= t).pop(), e = (t - q) - i * .35;
+      a.visible = e > 0 && e < 1.6; if (!a.visible) return;
+      a.position.copy(O).y += .02; a.scale.setScalar(R * (.15 + .95 * suave(e / 1.6)) * Math.max(k, .3));
+      a.material.opacity = env * (1 - e / 1.6) * .85;
+    });
+    sem.forEach((s, i) => { const rr = s[1] * R * k, h = ((t * .4 + s[2]) % 1);
+      pos[i * 3] = O.x + Math.cos(s[0] + t * .15) * rr; pos[i * 3 + 1] = O.y + h * 1.6; pos[i * 3 + 2] = O.z + Math.sin(s[0] + t * .15) * rr; });
+    chispas.geometry.attributes.position.needsUpdate = true; chispas.material.opacity = env * .8;
+  });
+}
+
+// GOTEO_MONEDAS (tes_parejas_nunca p12 «ya casado, te sigue pidiendo limosna. En tu propia casa»): monedas de oro saltan una a
+// una en arco de `de` (tu bolsa / tu casa) a `a` (la mano del mendigo), cada `cada` s, girando, y en `a` estalla un «−1» rojo;
+// el contador `cuenta` acumula. c: de [u,v,dy], a [u,v,dy], t0, cada (.55), n (12), arco (1.6), tam (.35), cuenta (true),
+// texto ('−1'), t1, op
+function capaGoteoMonedas(c) {
+  const t0 = c.t0 ?? 0, t1 = c.t1 ?? 1e9, N = c.n || 12, cada = c.cada || .55, dur = c.dur || .8, tam = c.tam || .35;
+  const geo = new THREE.CylinderGeometry(1, 1, .16, 28);
+  const mat = new THREE.MeshStandardMaterial({ color: '#e8b64a', metalness: .85, roughness: .28, emissive: '#5a3a08', emissiveIntensity: .5 });
+  const M = Array.from({ length: N }, () => { const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.visible = false; scene.add(m); return m; });
+  const menos = _placaDlg(c.texto || '−1', { fondo: 'rgba(0,0,0,0)', borde: 'rgba(0,0,0,0)', color: '#ff4a3a', px: 90, peso: 800 });
+  const R = Array.from({ length: N }, () => { const s = _spriteDlg(menos.tex, 14, .5, 0); s.material = s.material.clone(); return s; });
+  let cont = null;
+  if (c.cuenta !== false) { cont = { s: _spriteDlg(_placaDlg('LIMOSNAS: 0').tex, 15, .5, 0), n: -1 }; }
+  actualizables.push(t => {
+    const env = claves(c.op, t, 1) * (1 - suave((t - t1) / .4));
+    const A = P(...(c.de || [.5, .5, .5])), B = P(...(c.a || [.52, .5, .5])), H = c.arco || 1.6;
+    let llegadas = 0;
+    for (let i = 0; i < N; i++) {
+      const ts = t0 + i * cada, e = (t - ts) / dur, m = M[i], rs = R[i];
+      m.visible = env > .01 && e >= 0 && e < 1;
+      if (e >= 1) llegadas++;
+      if (m.visible) {
+        const p = new THREE.Vector3().lerpVectors(A, B, e); p.y += H * 4 * e * (1 - e);
+        m.position.copy(p); m.scale.setScalar(tam); m.rotation.set(e * 9 + i, e * 4, Math.PI / 2 * .6);
+      }
+      const er = t - (ts + dur);
+      rs.visible = env > .01 && er >= 0 && er < .7;
+      if (rs.visible) { rs.position.copy(B).y += .25 + er * 1.2; const s = tam * 2.2; rs.scale.set(s * menos.asp, s, 1); rs.material.opacity = env * (1 - er / .7); }
+    }
+    if (cont) {
+      if (llegadas !== cont.n) {
+        cont.n = llegadas; const pl = _placaDlg(`LIMOSNAS: ${llegadas}`, { borde: '#ff7a5a' });
+        cont.s.material.map.dispose(); cont.s.material.map = pl.tex; cont.s.material.needsUpdate = true; cont.asp = pl.asp;
+      }
+      cont.s.visible = env > .01 && t >= t0;
+      if (cont.s.visible) { cont.s.position.lerpVectors(A, B, .5).y += H * 1.05 + tam * 1.5;   // sobre el arco, sin tapar a nadie
+        const s = tam * 2.4; cont.s.scale.set(s * (cont.asp || 4), s, 1); cont.s.material.opacity = env; }
+    }
   });
 }

@@ -1,0 +1,437 @@
+{
+ "_tiempos": "global",
+ "T1": [
+  [
+   6.813,
+   "anio 23-OCT-2077"
+  ],
+  [
+   11.073,
+   "marcador RANDALL CLARK"
+  ],
+  [
+   14.573,
+   "marcador CARRETERA DE UTAH"
+  ],
+  [
+   19.673,
+   "aviso PULSO ELECTROMAGNÉTICO"
+  ],
+  [
+   21.933,
+   "marcador EL AUTO DE AL LADO"
+  ],
+  [
+   23.711,
+   "reticula "
+  ],
+  [
+   26.631,
+   "marcador MIRA AL SUR"
+  ],
+  [
+   30.311,
+   "aviso 7 MINUTOS"
+  ],
+  [
+   32.131,
+   "contador DESTELLOS"
+  ],
+  [
+   32.64,
+   "contador DESTELLOS"
+  ],
+  [
+   33.149,
+   "contador DESTELLOS"
+  ],
+  [
+   33.658,
+   "contador DESTELLOS"
+  ],
+  [
+   34.167,
+   "contador DESTELLOS"
+  ],
+  [
+   34.676,
+   "contador DESTELLOS"
+  ],
+  [
+   35.186,
+   "contador DESTELLOS"
+  ],
+  [
+   35.471,
+   "aviso +18 s"
+  ],
+  [
+   35.695,
+   "contador DESTELLOS"
+  ],
+  [
+   36.204,
+   "contador DESTELLOS"
+  ],
+  [
+   36.713,
+   "contador DESTELLOS"
+  ],
+  [
+   37.222,
+   "contador DESTELLOS"
+  ],
+  [
+   37.731,
+   "contador DESTELLOS"
+  ],
+  [
+   37.931,
+   "sello TEMBLOR"
+  ],
+  [
+   41.289,
+   "marcador 5 DÍAS A PIE"
+  ],
+  [
+   42.749,
+   "marcador CUEVA DE ROCA CAÍDA"
+  ]
+ ],
+ "T2": [
+  [
+   116.375,
+   "anio 23-OCT-2077 · 09:47"
+  ],
+  [
+   119.475,
+   "marcador BLACK MOUNTAIN"
+  ],
+  [
+   122.275,
+   "terminal ROBCO TERMLINK · REGISTRO DEL PERSONAL"
+  ],
+  [
+   128.295,
+   "terminal línea LANZAMIENTOS POR TODAS PARTES."
+  ],
+  [
+   130.875,
+   "terminal línea PRIMER IMPACTO EN 2 MIN."
+  ],
+  [
+   132.295,
+   "contador SEGUNDOS PARA EL IMPACTO"
+  ],
+  [
+   137.418,
+   "terminal ROBCO TERMLINK · REGISTRO SIGUIENTE"
+  ],
+  [
+   139.698,
+   "terminal línea LA MONTAÑA NOS PROTEGIÓ."
+  ],
+  [
+   142.078,
+   "marcador A SALVO"
+  ],
+  [
+   142.978,
+   "terminal línea DEMASIADA RADIACIÓN"
+  ],
+  [
+   145.358,
+   "terminal línea NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+  ],
+  [
+   146.998,
+   "sello FIN DEL"
+  ]
+ ],
+ "T3": [
+  [
+   148.203,
+   "anio 23-OCT-2077"
+  ],
+  [
+   149.163,
+   "marcador BASE AÉREA NELLIS"
+  ],
+  [
+   150.543,
+   "marcador CAZA"
+  ],
+  [
+   151.103,
+   "marcador BOMBARDERO"
+  ],
+  [
+   153.503,
+   "contador REGRESARON"
+  ],
+  [
+   158.883,
+   "marcador CLARK FIELD"
+  ],
+  [
+   168.454,
+   "aviso DEFENSAS DE LA CIUDAD"
+  ],
+  [
+   171.694,
+   "marcador A CELEBRAR"
+  ],
+  [
+   175.622,
+   "aviso LLUVIA RADIACTIVA"
+  ],
+  [
+   181.242,
+   "marcador LOS QUE CELEBRABAN"
+  ],
+  [
+   182.002,
+   "sello MURIERON"
+  ]
+ ],
+ "T4": [
+  [
+   224.885,
+   "anio 23-OCT-2077"
+  ],
+  [
+   225.425,
+   "marcador EL PADRE DE CAROL"
+  ],
+  [
+   228.525,
+   "marcador REFUGIO"
+  ],
+  [
+   234.265,
+   "marcador SU SOMBRA"
+  ],
+  [
+   237.785,
+   "contador SEMANAS ARDIENDO"
+  ],
+  [
+   241.903,
+   "marcador FORT BANNISTER"
+  ],
+  [
+   247.163,
+   "contador IMPACTOS DIRECTOS"
+  ],
+  [
+   251.083,
+   "marcador CRÁTER"
+  ],
+  [
+   252.633,
+   "marcador GERMANTOWN"
+  ],
+  [
+   259.893,
+   "aviso A LAS ENFERMERAS"
+  ],
+  [
+   263.793,
+   "terminal ROBCO TERMLINK · UNIDAD SANITARIA"
+  ],
+  [
+   268.213,
+   "terminal línea ALCANZARON WASHINGTON."
+  ],
+  [
+   270.393,
+   "terminal línea MÁS BOMBAS."
+  ]
+ ],
+ "T5": [
+  [
+   343.734,
+   "anio 23-OCT-2077"
+  ],
+  [
+   345.974,
+   "tachon "
+  ],
+  [
+   351.084,
+   "tachon DIAMOND CITY"
+  ],
+  [
+   356.651,
+   "marcador VUELO 1665"
+  ],
+  [
+   361.911,
+   "brujula "
+  ],
+  [
+   366.72,
+   "marcador CONCORD"
+  ],
+  [
+   372.38,
+   "aviso PULSO ELECTROMAGNÉTICO"
+  ],
+  [
+   376.46,
+   "contador AÑO"
+  ],
+  [
+   380.04,
+   "marcador TU PRIMERA SERVOARMADURA"
+  ],
+  [
+   381.977,
+   "contador DÍA"
+  ],
+  [
+   389.977,
+   "marcador 4 MUERTOS"
+  ],
+  [
+   396.877,
+   "aviso «SI ESE CONCEPTO"
+  ]
+ ],
+ "T6": [
+  [
+   271.45,
+   "anio 23-OCT-2077"
+  ],
+  [
+   275.13,
+   "marcador CAVERNAS DE LAMPLIGHT"
+  ],
+  [
+   279.19,
+   "contador NIÑOS"
+  ],
+  [
+   281.85,
+   "marcador RECOGEN PARA IRSE"
+  ],
+  [
+   285.75,
+   "aviso SIN LUZ"
+  ],
+  [
+   286.931,
+   "marcador EL MAESTRO SALE"
+  ],
+  [
+   291.331,
+   "sello «NUBES»"
+  ],
+  [
+   297.688,
+   "aviso PILOTO DE LA MARINA"
+  ],
+  [
+   301.548,
+   "contador COMBUSTIBLE %"
+  ],
+  [
+   303.048,
+   "contador VISIBILIDAD %"
+  ],
+  [
+   304.668,
+   "terminal CAJA NEGRA · ARMADA"
+  ]
+ ],
+ "T7": [
+  [
+   698.955,
+   "anio OCT-NOV 2077"
+  ],
+  [
+   699.355,
+   "contador DÍA"
+  ],
+  [
+   700.575,
+   "marcador RANDALL CLARK"
+  ],
+  [
+   705.895,
+   "marcador CARTA A SU ESPOSA"
+  ],
+  [
+   706.375,
+   "aviso SU ESPOSA Y SU HIJO"
+  ],
+  [
+   710.609,
+   "aviso LA CONFESIÓN"
+  ],
+  [
+   713.789,
+   "marcador LOS DOS ANCIANOS"
+  ],
+  [
+   717.109,
+   "aviso «VOY POR AYUDA»"
+  ],
+  [
+   720.849,
+   "aviso LES AHORRÓ"
+  ],
+  [
+   723.509,
+   "sello UNA SOLA"
+  ],
+  [
+   727.75,
+   "marcador EL EQUIPO DE LOS GEÓLOGOS"
+  ],
+  [
+   729.07,
+   "aviso SE FUERON"
+  ],
+  [
+   733.91,
+   "aviso «TENÍAN FAMILIAS"
+  ],
+  [
+   736.415,
+   "contador DÍA"
+  ],
+  [
+   737.775,
+   "aviso LLUVIA NEGRA"
+  ],
+  [
+   743.115,
+   "marcador AGUA DEL FONDO"
+  ],
+  [
+   748.8,
+   "cota 4,5 m · LETAL"
+  ],
+  [
+   753.1,
+   "aviso O BAJA LA RADIACIÓN"
+  ],
+  [
+   757.46,
+   "sello O NUNCA"
+  ],
+  [
+   761.806,
+   "marcador NACIÓN NAVAJO"
+  ],
+  [
+   765.186,
+   "mezcla "
+  ],
+  [
+   774.526,
+   "aviso INGLÉS · NAVAJO · ALEMÁN"
+  ]
+ ]
+}

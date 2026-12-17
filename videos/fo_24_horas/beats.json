@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.093,
+  "tipo": "video",
+  "texto": "Buenos días, Yermo. Aquí Radio Yermo, y hoy la transmisión empieza con un reloj.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.093,
+  "t1": 16.833,
+  "tipo": "video",
+  "texto": "El veintitrés de octubre de dos mil setenta y siete, un soldado llamado Randall Clark volvía de acampar por una carretera de Utah, a una hora de su casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.833,
+  "t1": 25.651,
+  "tipo": "video",
+  "texto": "De pronto, el motor de su camión se murió. Y el del auto de al lado, también. Supo enseguida lo que era.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.651,
+  "t1": 33.891,
+  "tipo": "video",
+  "texto": "Miraba hacia el sur, y eso le salvó los ojos. En los siete minutos siguientes contó doce destellos más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.891,
+  "t1": 43.349,
+  "tipo": "video",
+  "texto": "Y con cada uno, dieciocho segundos después, temblaba el suelo. Randall sobrevivió. Y escribió un diario,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.349,
+  "t1": 50.506,
+  "tipo": "video",
+  "texto": "día por día, desde una cueva. Hoy ponemos el reloj en cero y lo dejamos correr:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.506,
+  "t1": 62.786,
+  "tipo": "video",
+  "texto": "los primeros cien días después de la Gran Guerra, contados por los que estaban ahí. Casi todo sale de terminales y cintas que casi nadie lee.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 62.786,
+  "t1": 69.418,
+  "tipo": "video",
+  "texto": "Capítulo uno. Minuto cero. En Fallout cuatro, en una instalación secreta de Boston,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.418,
+  "t1": 75.649,
+  "tipo": "video",
+  "texto": "hay una terminal militar que guardó esa mañana completa, minuto a minuto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 75.649,
+  "t1": 87.619,
+  "tipo": "video",
+  "texto": "Pasada la medianoche, la Flota del Pacífico reporta tres objetos sumergidos sin identificar frente a California. A las tres y media, aviones a gran altura sobre el estrecho de Bering.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.619,
+  "t1": 94.972,
+  "tipo": "video",
+  "texto": "Posiblemente chinos. A las nueve y trece, cuatro lanzamientos probables: DEFCON dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.972,
+  "t1": 104.424,
+  "tipo": "video",
+  "texto": "Cuatro minutos después, misiles en el aire: DEFCON uno. A las nueve y veintiséis, la Casa Blanca autoriza la respuesta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.424,
+  "t1": 112.824,
+  "tipo": "video",
+  "texto": "A las nueve y cuarenta y dos, primer impacto confirmado. Y a las nueve y cuarenta y siete, la terminal ya solo escribe dos palabras,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.824,
+  "t1": 120.255,
+  "tipo": "video",
+  "texto": "una y otra vez: fuera de línea. Mientras, en el Mojave, en la estación de Black Mountain,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.255,
+  "t1": 130.315,
+  "tipo": "video",
+  "texto": "alguien del personal escribía su registro, más o menos así: Dios mío, está pasando de verdad. Lanzamientos por todas partes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 130.315,
+  "t1": 137.498,
+  "tipo": "video",
+  "texto": "La computadora dice que faltan dos minutos para el primer impacto. El registro siguiente casi no se lee:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 137.498,
+  "t1": 148.483,
+  "tipo": "video",
+  "texto": "apenas puedo escribir; la montaña nos protegió de la explosión, pero hay demasiada radiación. Y la última letra se repite, hasta que se acaba la nota.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 148.483,
+  "t1": 155.503,
+  "tipo": "video",
+  "texto": "Desde la base Nellis despegaron cazas y bombarderos para responder al ataque. Ninguno volvió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 155.503,
+  "t1": 164.394,
+  "tipo": "video",
+  "texto": "Varias ojivas cayeron sobre la base, y Clark Field, con su planta de energía, quedó convertido en una fuga radiactiva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.394,
+  "t1": 174.222,
+  "tipo": "video",
+  "texto": "Y en Las Vegas pasó algo peor. Las defensas de la ciudad derribaron casi todo lo que venía, y la gente salió a las calles a celebrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 174.222,
+  "t1": 180.752,
+  "tipo": "video",
+  "texto": "Después, el viento trajo la lluvia radiactiva de todas las bombas que estallaron alrededor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.752,
+  "t1": 189.733,
+  "tipo": "video",
+  "texto": "Los que celebraban murieron igual. BloodPoP nos escribió que cada vez que camina por el Mojave, lleva esta emisora puesta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.733,
+  "t1": 199.325,
+  "tipo": "video",
+  "texto": "Gracias por la compañía, BloodPoP. Y si un día oyes sirenas en el Strip, quédate adentro: festejar es lo que menos sobrevive.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 199.325,
+  "t1": 207.93,
+  "tipo": "video",
+  "texto": "Cinco minutos. Eso duró la mañana más larga de la historia. Y el reloj apenas marca cero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.93,
+  "t1": 216.208,
+  "tipo": "video",
+  "texto": "Capítulo dos. La primera hora, en la capital. En Washington tuvieron un lujo que la costa oeste no tuvo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 216.208,
+  "t1": 225.165,
+  "tipo": "video",
+  "texto": "un aviso. Lo cuenta Carol, una necrófaga de Fallout tres: se enteraron cuando California ya no estaba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 225.165,
+  "t1": 232.905,
+  "tipo": "video",
+  "texto": "Su padre se detuvo a ayudar a una familia a entrar al refugio. Hubo un destello. Carol despertó horas después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.905,
+  "t1": 241.783,
+  "tipo": "video",
+  "texto": "y encontró la sombra de su padre marcada en el concreto. La ciudad ardió durante semanas, quizá meses.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.783,
+  "t1": 252.393,
+  "tipo": "video",
+  "texto": "Fort Bannister era uno de los blancos más importantes de la zona. Recibió varios impactos directos, y su superficie quedó convertida en un cráter.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 252.393,
+  "t1": 259.253,
+  "tipo": "video",
+  "texto": "En Germantown, una unidad sanitaria había sido movilizada la tarde anterior, por amenaza de ataque chino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 259.253,
+  "t1": 268.093,
+  "tipo": "video",
+  "texto": "A las enfermeras no se lo dijeron, para que no desertaran. El registro siguiente dice: esto no puede haber pasado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 268.093,
+  "t1": 275.99,
+  "tipo": "video",
+  "texto": "Alcanzaron Washington. Más bombas. Y cerca de ahí, en unas cavernas turísticas llamadas Lamplight,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.99,
+  "t1": 286.711,
+  "tipo": "video",
+  "texto": "media escuela primaria estaba de excursión. Ochenta y dos niños. Ya recogían para irse, cuando la cueva tembló y se fue la luz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 286.711,
+  "t1": 292.701,
+  "tipo": "video",
+  "texto": "Un maestro salió a ver qué pasaba, y volvió con una sola palabra: nubes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.701,
+  "t1": 301.268,
+  "tipo": "video",
+  "texto": "Nubes en forma de hongo. Y sobre Point Lookout, un piloto de la Marina reportaba destellos en el horizonte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.268,
+  "t1": 309.098,
+  "tipo": "video",
+  "texto": "Sin combustible, sin visibilidad. Su caja negra dice, más o menos: estoy ciego aquí afuera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.098,
+  "t1": 318.094,
+  "tipo": "video",
+  "texto": "Su paracaídas sigue colgado de un árbol. Ochenta y dos niños en una cueva, un piloto ciego y una sombra en la pared.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.094,
+  "t1": 327.153,
+  "tipo": "video",
+  "texto": "Y el reloj apenas marca la primera hora. Capítulo tres. La primera semana, en Boston.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.153,
+  "t1": 336.173,
+  "tipo": "video",
+  "texto": "En Boston, casi nadie hizo caso a las sirenas. En una empacadora de pescado del puerto, la Mahkra, alguien escribió algo así:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 336.173,
+  "t1": 344.014,
+  "tipo": "video",
+  "texto": "todos oyen las sirenas, ¿verdad? No nos dejan salir. Y Dave, si subes, tráeme una Nuka-Cola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.014,
+  "t1": 353.731,
+  "tipo": "video",
+  "texto": "Esa misma tarde, en el estadio Fenway, se iba a jugar el séptimo partido de la Serie Mundial. Hoy, ahí está Diamond City.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 353.731,
+  "t1": 361.651,
+  "tipo": "video",
+  "texto": "Los aviones caían del cielo. La caja negra del vuelo mil seiscientos sesenta y cinco se corta en una frase:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.651,
+  "t1": 370.26,
+  "tipo": "video",
+  "texto": "¿qué demonios es eso? Una luz, desde el norte. En Concord, un vertibird del ejército se estrelló contra el",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.26,
+  "t1": 378.78,
+  "tipo": "video",
+  "texto": "techo del Museo de la Libertad por el pulso electromagnético. Sí: el mismo techo donde, doscientos diez años después,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 378.78,
+  "t1": 386.657,
+  "tipo": "video",
+  "texto": "encuentras tu primera servoarmadura. El copiloto murió en el choque, y el piloto, al día siguiente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.657,
+  "t1": 396.197,
+  "tipo": "video",
+  "texto": "Al segundo día, unos sobrevivientes asustados mataron a tiros a dos soldados más. Otro huyó, y el sargento desertó rumbo a Boston.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.197,
+  "t1": 403.708,
+  "tipo": "video",
+  "texto": "Si ese concepto, escribió, todavía existe. Ese mismo día dos, en la casa Cabot,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.708,
+  "t1": 413.638,
+  "tipo": "video",
+  "texto": "un empleado decidió que la mansión ahora era suya, y echó a la hija y a la madre. La hija, Emogene, lo mató.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.638,
+  "t1": 421.417,
+  "tipo": "video",
+  "texto": "Semanas después escribió que era lo más divertido que había vivido. Al séptimo día, en el Club Boylston,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.417,
+  "t1": 430.137,
+  "tipo": "video",
+  "texto": "los socios más ricos de Boston brindaron con vino envenenado. El brindis, algo así: por el mundo que fue.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.137,
+  "t1": 438.058,
+  "tipo": "video",
+  "texto": "La humanidad no volverá a ver algo igual. Y en Nuka-World, los empleados de Kiddie Kingdom tenían un plan:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.058,
+  "t1": 446.811,
+  "tipo": "video",
+  "texto": "se encerraron en los túneles con los visitantes que salvaron de la estampida, y a la semana derrumbaron la entrada al resto del parque.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.811,
+  "t1": 459.084,
+  "tipo": "video",
+  "texto": "Darkestein quiere un mod de Fallout cuatro con esta emisora y su locutor. Gracias, Darkestein: la radio se apunta. Solo prométenos que nunca la vas a sintonizar en el Club Boylston.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 459.084,
+  "t1": 467.93,
+  "tipo": "video",
+  "texto": "Una semana. Eso tardó Boston en pasar de pedir refrescos por la escalera, a brindar con veneno en su club más caro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 467.93,
+  "t1": 472.928,
+  "tipo": "video",
+  "texto": "Capítulo cuatro. El búnker del Whitespring. En los Apalaches,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.928,
+  "t1": 483.368,
+  "tipo": "video",
+  "texto": "bajo el hotel Whitespring, había un búnker para el gobierno. El presidente de la Cámara nunca llegó, el secretario del Interior murió en la enfermería,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 483.368,
+  "t1": 491.003,
+  "tipo": "video",
+  "texto": "y el mando pasó al secretario del Tesoro. Al segundo día, a los congresistas que no estaban en una lista,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 491.003,
+  "t1": 498.493,
+  "tipo": "video",
+  "texto": "una voz les dijo algo así: damas y caballeros, el Enclave les agradece su servicio a este país.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 498.493,
+  "t1": 507.781,
+  "tipo": "video",
+  "texto": "Y después, la ráfaga. Durante cuarenta y ocho horas mandaron el código cifrado a Raven Rock y a la plataforma Poseidon,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.781,
+  "t1": 515.389,
+  "tipo": "video",
+  "texto": "y nadie les contestó nunca, porque no podían hacerlo, o porque no querían hacerlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.389,
+  "t1": 525.909,
+  "tipo": "video",
+  "texto": "Al séptimo día murió el secretario del Tesoro, al parecer por radiación. Un tal Thomas Eckhart tomó el mando según las reglas de sucesión,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.909,
+  "t1": 535.127,
+  "tipo": "video",
+  "texto": "y se deshizo de los que se oponían. Arriba, en el hotel, el empleado más antiguo quedó como subgerente en funciones,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 535.127,
+  "t1": 541.097,
+  "tipo": "video",
+  "texto": "reprogramó a los robots para que solo lo obedecieran a él, y selló las puertas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.097,
+  "t1": 548.732,
+  "tipo": "video",
+  "texto": "Los ejecutivos que tramaban algo se volvieron unos caballeros, en cuanto vieron que los robots le hacían caso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 548.732,
+  "t1": 559.532,
+  "tipo": "video",
+  "texto": "Lil nos contó que, casi al final de New Vegas, la Legión lo buscaba hasta en el baño. Gracias por escribir, Lil. Y alégrate: en el búnker del Whitespring,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 559.532,
+  "t1": 567.988,
+  "tipo": "video",
+  "texto": "a los que buscaban no les daban ni tiempo de ir al baño. Una semana después del fin del mundo, el gobierno ya tenía una lista,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.988,
+  "t1": 576.783,
+  "tipo": "video",
+  "texto": "un búnker, y un jefe que nadie votó. Capítulo cinco. El éxodo de Maxson.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 576.783,
+  "t1": 583.403,
+  "tipo": "video",
+  "texto": "En California, en la base militar Mariposa, el capitán Roger Maxson ya había desertado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 583.403,
+  "t1": 592.704,
+  "tipo": "video",
+  "texto": "Días antes descubrió los experimentos del ejército, ejecutó a los científicos, y metió a las familias de sus soldados en la base.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 592.704,
+  "t1": 603.164,
+  "tipo": "video",
+  "texto": "El día de las bombas escribió en su diario, más o menos: no puedo creer que al fin lo hicieron. Le estábamos sacando la verdad a un científico,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.164,
+  "t1": 610.807,
+  "tipo": "video",
+  "texto": "cuando perdimos todo contacto. Al segundo día, un sargento salió con servoarmadura a medir el aire.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.807,
+  "t1": 619.847,
+  "tipo": "video",
+  "texto": "La radiación aún no llegaba. Si se hubiera contaminado, lo habrían exiliado: no tenían cómo descontaminarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.847,
+  "t1": 630.552,
+  "tipo": "video",
+  "texto": "Al tercer día, Maxson convenció a sus hombres de enterrar a los científicos. Y escribió: Dios mío, ¿en qué me he convertido?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 630.552,
+  "t1": 635.992,
+  "tipo": "video",
+  "texto": "Al cuarto día salieron rumbo a un viejo búnker del gobierno, en Lost Hills.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 635.992,
+  "t1": 646.825,
+  "tipo": "video",
+  "texto": "Ahí nacería la Hermandad del Acero. Pero no todos llegaron. Un grupo se separó para saquear los laboratorios de West Tek, en el Resplandor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 646.825,
+  "t1": 655.145,
+  "tipo": "video",
+  "texto": "Su disco dice: llegamos tras veinte días de infierno. A uno lo hizo tiras la seguridad, que seguía viva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.145,
+  "t1": 662.639,
+  "tipo": "video",
+  "texto": "Otro se fue balbuceando, y se llevó toda la medicina antirradiación. Gatobosshunter nos corrigió:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.639,
+  "t1": 671.039,
+  "tipo": "video",
+  "texto": "dice que un flashback de la serie muestra la Prydwen antes de la guerra. Los flashbacks muestran dirigibles de antes de la guerra, sí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 671.039,
+  "t1": 680.199,
+  "tipo": "video",
+  "texto": "La Prydwen, no. Y en la primera temporada el casco dice Prydwen, con letras bastante grandes. Donde sí tiene razón:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.199,
+  "t1": 688.002,
+  "tipo": "video",
+  "texto": "ningún final de Fallout cuatro es oficial. Y la serie lo dejó así a propósito. Así nació la Hermandad del Acero:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 688.002,
+  "t1": 699.235,
+  "tipo": "video",
+  "texto": "con un desertor, un diario, y unas tumbas que nadie quería cavar. Capítulo seis. La cueva de Zion.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 699.235,
+  "t1": 703.575,
+  "tipo": "video",
+  "texto": "Randall Clark llegó a Zion a pie, cinco días después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 703.575,
+  "t1": 712.889,
+  "tipo": "video",
+  "texto": "Al sexto día le escribió una carta a su esposa, que murió con su hijo en el primer destello. Ahí confiesa lo que pasó en la carretera:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 712.889,
+  "t1": 724.75,
+  "tipo": "video",
+  "texto": "los dos ancianos del auto de al lado quedaron ciegos. Los sentó contra el auto, les dijo que iba por ayuda, y les ahorró lo que venía. Con una sola bala.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 724.75,
+  "t1": 732.59,
+  "tipo": "video",
+  "texto": "Se refugió en una cueva que había usado un equipo de geólogos. Se fueron al caer las bombas, y dejaron todo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.59,
+  "t1": 742.295,
+  "tipo": "video",
+  "texto": "Randall supone que tenían familias a las que volver. Al octavo día cayó lluvia negra, y el contador Geiger empezó a saltar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 742.295,
+  "t1": 747.3,
+  "tipo": "video",
+  "texto": "Aun así, embotelló agua del fondo de la cueva. Al día diez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 747.3,
+  "t1": 759.926,
+  "tipo": "video",
+  "texto": "el Geiger marcaba letal a cuatro metros y medio de la entrada. Él mismo hizo la cuenta: o baja la radiación antes de que se acabe el agua, o nunca sale de esa cueva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 759.926,
+  "t1": 766.826,
+  "tipo": "video",
+  "texto": "Y no muy lejos, en la nación navajo, el día de las bombas se quedó varado un grupo de turistas extranjeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 766.826,
+  "t1": 775.986,
+  "tipo": "video",
+  "texto": "Se mezclaron con los navajos, y de ahí salió una tribu: los Caballos Muertos de Honest Hearts. Por eso su idioma mezcla inglés,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 775.986,
+  "t1": 783.263,
+  "tipo": "video",
+  "texto": "navajo, y alemán. Diez días en Zion: un soldado contando su agua gota a gota,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 783.263,
+  "t1": 792.074,
+  "tipo": "video",
+  "texto": "y unos turistas que nunca volvieron del viaje. Capítulo siete. El refugio que no sabía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.074,
+  "t1": 800.274,
+  "tipo": "video",
+  "texto": "En los Apalaches, Vault-Tec tenía una universidad, con un refugio de simulación para la tesis de un estudiante supervisor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 800.274,
+  "t1": 807.796,
+  "tipo": "video",
+  "texto": "Un experimento: nada era de verdad. Al tercer día, un morador murió de un infarto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 807.796,
+  "t1": 819.699,
+  "tipo": "video",
+  "texto": "La autopsia culpó a la pasta experimental que el supervisor les daba de comer: tapaba las arterias. Al sexto día, solo quedaban dos días de raciones normales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 819.699,
+  "t1": 826.219,
+  "tipo": "video",
+  "texto": "Al octavo día, el supervisor decidió cancelar el experimento, y pidió ayuda afuera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 826.219,
+  "t1": 833.518,
+  "tipo": "video",
+  "texto": "Nadie contestó. Él no sabía que había habido una guerra. Los moradores creyeron que mentía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 833.518,
+  "t1": 843.796,
+  "tipo": "video",
+  "texto": "Al décimo día intentaron asaltar su oficina, y murieron frente a las cerraduras con temporizador. Un refugio de mentira, para una tesis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 843.796,
+  "t1": 851.546,
+  "tipo": "video",
+  "texto": "Y aun así terminó como uno de verdad. Capítulo ocho. El rancho Hidalgo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 851.546,
+  "t1": 860.028,
+  "tipo": "video",
+  "texto": "En New Vegas, el mecánico necrófago Raul te cuenta su vida, si se gana tu confianza. Él estaba en México.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 860.028,
+  "t1": 867.668,
+  "tipo": "video",
+  "texto": "Unos días después de que la Ciudad de México quedara vaporizada, empezaron a llegar refugiados al rancho de su familia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 867.668,
+  "t1": 879.19,
+  "tipo": "video",
+  "texto": "Su padre empezó a rechazarlos, y la cosa se puso violenta. Esa noche, unas dos docenas de personas atrancaron las puertas y quemaron la casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 879.19,
+  "t1": 889.468,
+  "tipo": "video",
+  "texto": "Murieron sus padres, su abuela, dos hermanos y dos hermanas. Solo escaparon él y su hermanita Rafaela, por una ventana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 889.468,
+  "t1": 896.438,
+  "tipo": "video",
+  "texto": "Después, entre las ruinas de la ciudad, Raul se puso un traje de vaquero de una tienda de disfraces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 896.438,
+  "t1": 903.65,
+  "tipo": "video",
+  "texto": "Y así nació el fantasma vaquero. Gabriel nos escribió que, hace dieciséis años,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 903.65,
+  "t1": 911.89,
+  "tipo": "video",
+  "texto": "New Vegas lo ayudó a salir de una depresión muy fuerte, y que agradece que haya sido un juego y no otra cosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 911.89,
+  "t1": 920.589,
+  "tipo": "video",
+  "texto": "Gracias por contarlo, Gabriel. Como Raul, saliste de entre las ruinas. Y esta emisora sigue al aire para ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 920.589,
+  "t1": 930.266,
+  "tipo": "video",
+  "texto": "Doscientos años después, Raul sigue reparando cosas en el Mojave. Lo único que nunca pudo reparar fue ese rancho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.266,
+  "t1": 940.882,
+  "tipo": "video",
+  "texto": "Capítulo nueve. Los niños de Lamplight. En las cavernas de Lamplight, al cuarto día, una niña salió a explorar y no volvió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 940.882,
+  "t1": 949.979,
+  "tipo": "video",
+  "texto": "Un adulto salió a buscarla, y tampoco. Al mes, un niño de diez años llamado Jason escribió en su diario:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 949.979,
+  "t1": 956.079,
+  "tipo": "video",
+  "texto": "hace un mes vino una guerra grande y todo se destruyó, menos nosotros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 956.079,
+  "t1": 963.919,
+  "tipo": "video",
+  "texto": "La maestra salió a buscar ayuda y no volvió. Ahora solo quedamos los niños. Nadie más quiere mandar,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 963.919,
+  "t1": 972.62,
+  "tipo": "video",
+  "texto": "así que voy a intentarlo yo. A los dos meses escribió algo peor. En las cavernas había una puerta de refugio:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 972.62,
+  "t1": 981.24,
+  "tipo": "video",
+  "texto": "la del Refugio ochenta y siete. Todos los días la golpeaban. Oían gente del otro lado. Y una vez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 981.24,
+  "t1": 989.609,
+  "tipo": "video",
+  "texto": "alguien les contestó que ellos ya estaban muertos. Ochenta y dos niños tocando a una puerta. Y del otro lado,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 989.609,
+  "t1": 999.207,
+  "tipo": "video",
+  "texto": "alguien que prefirió no abrir. Capítulo diez. Los gemelos de Reeb. En el puerto de Reeb, en la Commonwealth,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 999.207,
+  "t1": 1007.647,
+  "tipo": "video",
+  "texto": "dos gemelos llegaron a los diez días para arreglar un bote y huir. Uno de ellos, Eugene, quería ir hacia el sur,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1007.647,
+  "t1": 1014.922,
+  "tipo": "video",
+  "texto": "y su hermano Malcolm quería ir hacia el norte. Y Eugene odiaba cómo sorbía el café su hermano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1014.922,
+  "t1": 1025.903,
+  "tipo": "video",
+  "texto": "El doce de diciembre, Eugene escribió que Malcolm había sorbido su café por última vez, y que le tenía una sorpresa de cumpleaños con el robot de seguridad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1025.903,
+  "t1": 1033.303,
+  "tipo": "video",
+  "texto": "El diecisiete, Malcolm escribió: mañana es nuestro cumpleaños. Eugene quiere enterrar el hacha,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1033.303,
+  "t1": 1041.091,
+  "tipo": "video",
+  "texto": "y yo se la voy a enterrar en la espalda. El dieciocho cumplieron años. Y los dos murieron,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1041.091,
+  "t1": 1050.354,
+  "tipo": "video",
+  "texto": "cada uno por la trampa del otro. Sobrevivieron a la bomba. No sobrevivieron a una taza de café.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1050.354,
+  "t1": 1060.003,
+  "tipo": "video",
+  "texto": "Capítulo once. Navidad bajo tierra. En el Refugio ciento once, el personal de seguridad pasó la Navidad solo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1060.003,
+  "t1": 1068.103,
+  "tipo": "video",
+  "texto": "El mejor regalo fue un pastelito Fancy Lads no tan rancio. Los científicos y el supervisor no vinieron a la fiesta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1068.103,
+  "t1": 1077.412,
+  "tipo": "video",
+  "texto": "y un guardia escribió: ¿nos están ocultando algo? Faltan pocos meses para la señal de que todo está despejado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1077.412,
+  "t1": 1085.732,
+  "tipo": "video",
+  "texto": "Justo arriba de ese refugio, doscientos diez años después, Atajate convirtió Sanctuary en un próspero punto de comercio,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1085.732,
+  "t1": 1095.973,
+  "tipo": "video",
+  "texto": "y puso su base en la gasolinera de al lado. Buen reporte, Atajate. Ese guardia del ciento once habría cambiado su pastelito por tu Navidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1095.973,
+  "t1": 1100.413,
+  "tipo": "video",
+  "texto": "Hyugadani tenía entendido que en los Refugios sesenta y ocho y sesenta y nueve,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1100.413,
+  "t1": 1112.793,
+  "tipo": "video",
+  "texto": "el único hombre acabó de esclavo de las mujeres, y la única mujer de reina de los hombres. De esos dos refugios solo se sabe cuántos hombres y cuántas mujeres metieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1112.793,
+  "t1": 1118.693,
+  "tipo": "video",
+  "texto": "Ningún juego cuenta cómo terminaron. Ese final no viene de Vault-Tec, Hyugadani.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1118.693,
+  "t1": 1128.19,
+  "tipo": "video",
+  "texto": "Viene de un foro. Y en los foros, los experimentos son todavía peores. En el Whitespring, el subgerente hizo inventario:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1128.19,
+  "t1": 1138.45,
+  "tipo": "video",
+  "texto": "comida para años, quizá una década. Y como la promoción de Nuka-Cola seguía activa, los robots le entregaban las corcholatas que juntaban.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1138.45,
+  "t1": 1146.387,
+  "tipo": "video",
+  "texto": "Él las repartía entre los huéspedes para comprar. Lo llamó, algo así, un sistema de racionamiento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1146.387,
+  "t1": 1153.507,
+  "tipo": "video",
+  "texto": "Diefem nos contó que él juega de buena gente, y no necesita corcholatas: paga todo con agua purificada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1153.507,
+  "t1": 1163.497,
+  "tipo": "video",
+  "texto": "Buena idea, Diefem. El subgerente del Whitespring inventó un sistema de racionamiento con tapitas. Tú inventaste uno que además quita la sed.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1163.497,
+  "t1": 1170.437,
+  "tipo": "video",
+  "texto": "Y al día siguiente de Navidad, bajo ese mismo hotel, el Enclave de Eckhart tomó su decisión:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1170.437,
+  "t1": 1179.057,
+  "tipo": "video",
+  "texto": "seguir la guerra total contra China, con el sistema automático de lanzamiento de los Apalaches. Feliz Navidad, Yermo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1179.057,
+  "t1": 1190.553,
+  "tipo": "video",
+  "texto": "pastelitos rancios abajo, corcholatas arriba, y más misiles en el sótano. Capítulo doce. Año nuevo, monstruos nuevos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1190.553,
+  "t1": 1198.716,
+  "tipo": "video",
+  "texto": "El primer invierno fue el más frío en un siglo. En los Apalaches, la nieve no se derritió hasta julio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1198.716,
+  "t1": 1205.676,
+  "tipo": "video",
+  "texto": "El tres de enero, a las diez y cuarenta y dos de la mañana, una terminal de West Tek lanzó un informe especial:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1205.676,
+  "t1": 1215.216,
+  "tipo": "video",
+  "texto": "el sujeto de prueba AM cincuenta y dos rompió la contención. Extremadamente peligroso. Matar o recapturar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1215.216,
+  "t1": 1221.619,
+  "tipo": "video",
+  "texto": "Era el snallygaster. Y el veintiséis de enero, en Lamplight, un diario celebra:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1221.619,
+  "t1": 1233.679,
+  "tipo": "video",
+  "texto": "llevamos tres meses, y algunos dicen que somos como una ciudad nueva. Una ciudad de niños, que hoy se llama Little Lamplight, y que gobiernan ellos solos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-144",
+  "t0": 1233.679,
+  "t1": 1240.082,
+  "tipo": "video",
+  "texto": "Votaron en secreto. Al día siguiente le dirían a Jason que era el primer alcalde.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-145",
+  "t0": 1240.082,
+  "t1": 1247.73,
+  "tipo": "video",
+  "texto": "En noventa y cinco días, los adultos fundaron un Enclave. Los niños, una democracia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-146",
+  "t0": 1247.73,
+  "t1": 1256.255,
+  "tipo": "video",
+  "texto": "Interrumpimos la transmisión. Esta emisora ya pasó los dos mil doscientos oyentes suscritos. Miguel Ángel lo dijo mejor que nosotros:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-147",
+  "t0": 1256.255,
+  "t1": 1265.515,
+  "tipo": "video",
+  "texto": "se tenía que suscribir, porque no podía ver esta joya gratis. Gracias, Miguel Ángel. La señal es gratis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-148",
+  "t0": 1265.515,
+  "t1": 1275.361,
+  "tipo": "video",
+  "texto": "Suscribirse es lo que mantiene la antena encendida. Si llegaste hasta el día noventa y cinco, solo falta uno: el de Randall.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-149",
+  "t0": 1275.361,
+  "t1": 1284.581,
+  "tipo": "video",
+  "texto": "Volvamos a Zion. El primero de enero, Randall escribió: dos meses en la cueva, y afuera sigue siendo letal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-150",
+  "t0": 1284.581,
+  "t1": 1291.581,
+  "tipo": "video",
+  "texto": "No lo entiendo: en el ejército decían que la lluvia radiactiva se limpia en dos a cuatro semanas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-151",
+  "t0": 1291.581,
+  "t1": 1300.361,
+  "tipo": "video",
+  "texto": "Le quedaba agua para menos de un mes. Secaba la humedad de las paredes, y exprimía la camisa en botellas. Y escribió:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-152",
+  "t0": 1300.361,
+  "t1": 1308.381,
+  "tipo": "video",
+  "texto": "gracias, geólogos. A los diez días, dos días de viento fuerte, y la radiación bajó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-153",
+  "t0": 1308.381,
+  "t1": 1314.341,
+  "tipo": "video",
+  "texto": "El quince se asomó, y vio nieve. Una nieve que brillaba verde.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-154",
+  "t0": 1314.341,
+  "t1": 1324.321,
+  "tipo": "video",
+  "texto": "El veintiocho, la radiación por fin le dejó salir un rato, y el arroyo de la cueva ya se podía beber, con medicina antirradiación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-155",
+  "t0": 1324.321,
+  "t1": 1334.691,
+  "tipo": "video",
+  "texto": "Y el treinta de enero de dos mil setenta y ocho, el día noventa y nueve, salió de la cueva, miró alrededor, y escribió una sola línea:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-156",
+  "t0": 1334.691,
+  "t1": 1342.561,
+  "tipo": "video",
+  "texto": "no hay nada vivo allá afuera. Se equivocaba. Ese mismo invierno había niños votando a su alcalde,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-157",
+  "t0": 1342.561,
+  "t1": 1350.841,
+  "tipo": "video",
+  "texto": "un hotel pagando con corcholatas, y una Hermandad naciendo en un búnker. Randall no podía saberlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-158",
+  "t0": 1350.841,
+  "t1": 1359.481,
+  "tipo": "video",
+  "texto": "¿Y tú, qué habrías hecho en esos cien días? ¿Abrir la puerta, o cerrarla como el Refugio ochenta y siete? Dímelo en los comentarios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-159",
+  "t0": 1359.481,
+  "t1": 1370.178,
+  "tipo": "video",
+  "texto": "Todos se leen, y los mejores salen en la próxima transmisión. Y si lo tuyo es Skyrim, en Crónicas de Tamriel contamos lo que el juego no te dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-160",
+  "t0": 1370.178,
+  "t1": 1379.018,
+  "tipo": "video",
+  "texto": "Allá el fin del mundo lo trae un dragón, y tampoco avisa. Esto fue Radio Yermo. El reloj sigue corriendo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-161",
+  "t0": 1379.018,
+  "t1": 1386.25,
+  "tipo": "video",
+  "texto": "Suscríbete, y si oyes sirenas, no salgas a celebrar.",
+  "clip_s": 8
+ }
+]

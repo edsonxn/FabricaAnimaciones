@@ -1,0 +1,3426 @@
+{
+"vault_111": {
+"t": "Vault 111",
+"uv": [
+0.2,
+0.0713
+],
+"cat": "Vault"
+},
+"sanctuary_hills": {
+"t": "Sanctuary Hills",
+"uv": [
+0.2327,
+0.0876
+],
+"cat": "Sanctuary Hills"
+},
+"red_rocket_truck_stop": {
+"t": "Red Rocket truck stop",
+"uv": [
+0.2747,
+0.116
+],
+"cat": "Filling Station"
+},
+"ranger_cabin": {
+"t": "Ranger cabin",
+"uv": [
+0.2036,
+0.1479
+],
+"cat": "Encampment"
+},
+"wicked_shipping_fleet_lockup": {
+"t": "Wicked Shipping Fleet Lockup",
+"uv": [
+0.2188,
+0.1763
+],
+"cat": "Factory + Industrial Shacks"
+},
+"abernathy_farm": {
+"t": "Abernathy farm",
+"uv": [
+0.2478,
+0.1648
+],
+"cat": "Farm"
+},
+"concord": {
+"t": "Concord",
+"uv": [
+0.3105,
+0.1453
+],
+"cat": "Town Ruins"
+},
+"museum_of_freedom": {
+"t": "Museum of Freedom",
+"uv": [
+0.3228,
+0.1545
+],
+"cat": "Monument"
+},
+"robotics_disposal_ground": {
+"t": "Robotics disposal ground",
+"uv": [
+0.3351,
+0.0416
+],
+"cat": "Junkyard"
+},
+"usaf_satellite_station_olivia": {
+"t": "USAF satellite station Olivia",
+"uv": [
+0.3838,
+0.0681
+],
+"cat": "Satellite"
+},
+"thicket_excavations": {
+"t": "Thicket Excavations",
+"uv": [
+0.3679,
+0.1072
+],
+"cat": "Quarry"
+},
+"gorski_cabin": {
+"t": "Gorski cabin",
+"uv": [
+0.2971,
+0.199
+],
+"cat": "Encampment"
+},
+"drumlin_diner": {
+"t": "Drumlin Diner",
+"uv": [
+0.3469,
+0.2097
+],
+"cat": "Low-rise"
+},
+"starlight_drive_in": {
+"t": "Starlight Drive In",
+"uv": [
+0.3909,
+0.2024
+],
+"cat": "Drive-in"
+},
+"bedford_station": {
+"t": "Bedford Station",
+"uv": [
+0.426,
+0.1553
+],
+"cat": "Railroad"
+},
+"wildwood_cemetery": {
+"t": "Wildwood Cemetery",
+"uv": [
+0.4954,
+0.1646
+],
+"cat": "Graveyard"
+},
+"tenpines_bluff": {
+"t": "Tenpines Bluff",
+"uv": [
+0.4546,
+0.084
+],
+"cat": "Farm"
+},
+"outpost_zimonja": {
+"t": "Outpost Zimonja",
+"uv": [
+0.4977,
+0.0413
+],
+"cat": "Radio Tower"
+},
+"skylanes_flight_1981": {
+"t": "Skylanes Flight 1981",
+"uv": [
+0.5195,
+0.1174
+],
+"cat": "Airfield"
+},
+"radio_tower_3sm_u81": {
+"t": "Radio tower 3SM-U81",
+"uv": [
+0.5917,
+0.0852
+],
+"cat": "Radio Tower"
+},
+"general_atomics_galleria": {
+"t": "General Atomics galleria",
+"uv": [
+0.5608,
+0.1096
+],
+"cat": "Office"
+},
+"lake_quannapowitt": {
+"t": "Lake Quannapowitt",
+"uv": [
+0.5554,
+0.0674
+],
+"cat": "Pond/Lake"
+},
+"dark_hollow_pond": {
+"t": "Dark Hollow Pond",
+"uv": [
+0.573,
+0.136
+],
+"cat": "Pond/Lake"
+},
+"old_corner_bookstore": {
+"t": "Old Corner Bookstore",
+"uv": [
+0.6171,
+0.4425
+],
+"cat": "Office"
+},
+"mass_fusion_containment_shed": {
+"t": "Mass Fusion containment shed",
+"uv": [
+0.613,
+0.1255
+],
+"cat": "Factory + Industrial Shacks"
+},
+"recon_bunker_theta": {
+"t": "Recon bunker Theta",
+"uv": [
+0.6133,
+0.0334
+],
+"cat": "Bunker"
+},
+"old_gullet_sinkhole": {
+"t": "Old Gullet sinkhole",
+"uv": [
+0.6201,
+0.1609
+],
+"cat": "Pond/Lake"
+},
+"breakheart_banks": {
+"t": "Breakheart Banks",
+"uv": [
+0.6748,
+0.1267
+],
+"cat": "Farm"
+},
+"malden_center": {
+"t": "Malden Center",
+"uv": [
+0.5947,
+0.1951
+],
+"cat": "Metro"
+},
+"medford_memorial_hospital": {
+"t": "Medford Memorial Hospital",
+"uv": [
+0.5796,
+0.1929
+],
+"cat": "Hospital"
+},
+"slocum_s_joe_corporate_hq": {
+"t": "Slocum's Joe Corporate HQ",
+"uv": [
+0.6023,
+0.2036
+],
+"cat": "Urban Ruins"
+},
+"malden_middle_school": {
+"t": "Malden Middle School",
+"uv": [
+0.61,
+0.1877
+],
+"cat": "School"
+},
+"med_tek_research": {
+"t": "Med-Tek research",
+"uv": [
+0.6252,
+0.2126
+],
+"cat": "Hospital"
+},
+"greentop_nursery": {
+"t": "Greentop Nursery",
+"uv": [
+0.6494,
+0.165
+],
+"cat": "Farm"
+},
+"lynn_woods": {
+"t": "Lynn Woods",
+"uv": [
+0.6985,
+0.0747
+],
+"cat": "Settlement"
+},
+"listening_post_bravo": {
+"t": "Listening Post Bravo",
+"uv": [
+0.6821,
+0.1824
+],
+"cat": "Bunker"
+},
+"parsons_creamery": {
+"t": "Parsons Creamery",
+"uv": [
+0.7261,
+0.0427
+],
+"cat": "Factory + Industrial Shacks"
+},
+"parsons_state_insane_asylum": {
+"t": "Parsons State Insane Asylum",
+"uv": [
+0.7371,
+0.0901
+],
+"cat": "Hospital"
+},
+"the_slog": {
+"t": "The Slog",
+"uv": [
+0.7349,
+0.1558
+],
+"cat": "Farm"
+},
+"saugus_ironworks": {
+"t": "Saugus Ironworks",
+"uv": [
+0.7458,
+0.198
+],
+"cat": "Factory + Industrial Shacks"
+},
+"finch_farm": {
+"t": "Finch farm",
+"uv": [
+0.7466,
+0.2397
+],
+"cat": "Farm"
+},
+"reeb_marina": {
+"t": "Reeb Marina",
+"uv": [
+0.7578,
+0.2756
+],
+"cat": "Pier"
+},
+"gibson_point_pier": {
+"t": "Gibson Point Pier",
+"uv": [
+0.7856,
+0.2598
+],
+"cat": "Pier"
+},
+"revere_satellite_array": {
+"t": "Revere satellite array",
+"uv": [
+0.7354,
+0.2791
+],
+"cat": "Satellite"
+},
+"revere_beach_station": {
+"t": "Revere Beach station",
+"uv": [
+0.7561,
+0.3062
+],
+"cat": "Metro"
+},
+"national_guard_training_yard": {
+"t": "National Guard training yard",
+"uv": [
+0.6865,
+0.2681
+],
+"cat": "Military Base"
+},
+"county_crossing": {
+"t": "County Crossing",
+"uv": [
+0.6841,
+0.302
+],
+"cat": "Farm"
+},
+"relay_tower_0mc_810": {
+"t": "Relay tower 0MC-810",
+"uv": [
+0.6367,
+0.2736
+],
+"cat": "Radio Tower"
+},
+"taffington_boathouse": {
+"t": "Taffington boathouse",
+"uv": [
+0.5632,
+0.2478
+],
+"cat": "Office"
+},
+"west_everett_estates": {
+"t": "West Everett Estates",
+"uv": [
+0.5896,
+0.2756
+],
+"cat": "Town Ruins"
+},
+"poseidon_energy_turbine_18_f": {
+"t": "Poseidon Energy Turbine #18-F",
+"uv": [
+0.5787,
+0.3047
+],
+"cat": "Factory + Industrial Shacks"
+},
+"irish_pride_industries_shipyard": {
+"t": "Irish Pride Industries shipyard",
+"uv": [
+0.6079,
+0.3186
+],
+"cat": "Irish Pride"
+},
+"tucker_memorial_bridge": {
+"t": "Tucker Memorial Bridge",
+"uv": [
+0.5439,
+0.2981
+],
+"cat": "Car"
+},
+"coastal_cottage": {
+"t": "Coastal cottage",
+"uv": [
+0.801,
+0.0828
+],
+"cat": "Town Ruins"
+},
+"mahkra_fishpacking": {
+"t": "Mahkra Fishpacking",
+"uv": [
+0.8547,
+0.0461
+],
+"cat": "Factory + Industrial Shacks"
+},
+"rook_family_house": {
+"t": "Rook family house",
+"uv": [
+0.8965,
+0.0945
+],
+"cat": "Town Ruins"
+},
+"salem": {
+"t": "Salem",
+"uv": [
+0.8914,
+0.1152
+],
+"cat": "Office"
+},
+"sandy_coves_convalescent_home": {
+"t": "Sandy Coves Convalescent Home",
+"uv": [
+0.877,
+0.1196
+],
+"cat": "Hospital"
+},
+"museum_of_witchcraft": {
+"t": "Museum of Witchcraft",
+"uv": [
+0.8574,
+0.1406
+],
+"cat": "Salem"
+},
+"crater_house": {
+"t": "Crater house",
+"uv": [
+0.8804,
+0.1553
+],
+"cat": "Radioactive Area"
+},
+"hugo_s_hole": {
+"t": "Hugo's Hole",
+"uv": [
+0.8145,
+0.1455
+],
+"cat": "Radioactive Area"
+},
+"dunwich_borers": {
+"t": "Dunwich Borers",
+"uv": [
+0.7925,
+0.1531
+],
+"cat": "Quarry"
+},
+"kingsport_lighthouse": {
+"t": "Kingsport Lighthouse",
+"uv": [
+0.8762,
+0.1909
+],
+"cat": "Pier"
+},
+"longneck_lukowski_s_cannery": {
+"t": "Longneck Lukowski's Cannery",
+"uv": [
+0.8411,
+0.2107
+],
+"cat": "Factory + Industrial Shacks"
+},
+"lynn_pier_parking": {
+"t": "Lynn Pier parking",
+"uv": [
+0.7981,
+0.2268
+],
+"cat": "Low-rise"
+},
+"hub_city_auto_wreckers": {
+"t": "Hub City Auto Wreckers",
+"uv": [
+0.7708,
+0.2024
+],
+"cat": "Junkyard"
+},
+"libertalia": {
+"t": "Libertalia",
+"uv": [
+0.8386,
+0.3496
+],
+"cat": "Libertalia"
+},
+"nahant_wharf": {
+"t": "Nahant Wharf",
+"uv": [
+0.8486,
+0.3196
+],
+"cat": "Pier"
+},
+"nahant_sherrif_s_department": {
+"t": "Nahant Sherrif's Department",
+"uv": [
+0.8525,
+0.3101
+],
+"cat": "Police Station"
+},
+"croup_manor": {
+"t": "Croup Manor",
+"uv": [
+0.8838,
+0.2803
+],
+"cat": "Town Ruins"
+},
+"nahant_chapel": {
+"t": "Nahant Chapel",
+"uv": [
+0.9199,
+0.293
+],
+"cat": "Church"
+},
+"nahant_oceanological_society": {
+"t": "Nahant Oceanological Society",
+"uv": [
+0.9375,
+0.3235
+],
+"cat": "Pier"
+},
+"rotten_landfill": {
+"t": "Rotten landfill",
+"uv": [
+0.4529,
+0.1826
+],
+"cat": "Junkyard"
+},
+"lexington": {
+"t": "Lexington",
+"uv": [
+0.4131,
+0.2659
+],
+"cat": "City"
+},
+"super_duper_mart": {
+"t": "Super Duper Mart",
+"uv": [
+0.4067,
+0.2559
+],
+"cat": "Urban Ruins"
+},
+"lexington_apartments": {
+"t": "Lexington apartments",
+"uv": [
+0.4324,
+0.2793
+],
+"cat": "City"
+},
+"corvega_assembly_plant": {
+"t": "Corvega assembly plant",
+"uv": [
+0.405,
+0.2997
+],
+"cat": "Factory + Industrial Shacks"
+},
+"mystic_pines": {
+"t": "Mystic Pines",
+"uv": [
+0.4465,
+0.2451
+],
+"cat": "Town Ruins"
+},
+"covenant": {
+"t": "Covenant",
+"uv": [
+0.5078,
+0.2417
+],
+"cat": "Settlement"
+},
+"jalbert_brothers_disposal": {
+"t": "Jalbert Brothers Disposal",
+"uv": [
+0.3613,
+0.3208
+],
+"cat": "Junkyard"
+},
+"graygarden": {
+"t": "Graygarden",
+"uv": [
+0.3564,
+0.3503
+],
+"cat": "Farm"
+},
+"rocky_narrows_park": {
+"t": "Rocky Narrows Park",
+"uv": [
+0.3271,
+0.3171
+],
+"cat": "Camper"
+},
+"arcjet_systems": {
+"t": "ArcJet Systems",
+"uv": [
+0.2827,
+0.344
+],
+"cat": "Factory + Industrial Shacks"
+},
+"federal_ration_stockpile": {
+"t": "Federal ration stockpile",
+"uv": [
+0.22,
+0.3313
+],
+"cat": "Bunker"
+},
+"lonely_chapel": {
+"t": "Lonely chapel",
+"uv": [
+0.1941,
+0.3091
+],
+"cat": "Church"
+},
+"sunshine_tidings_co_op": {
+"t": "Sunshine Tidings co-op",
+"uv": [
+0.2104,
+0.2751
+],
+"cat": "Settlement"
+},
+"walden_pond": {
+"t": "Walden Pond",
+"uv": [
+0.2766,
+0.2524
+],
+"cat": "Pond/Lake"
+},
+"wreck_of_the_uss_riptide": {
+"t": "Wreck of the USS Riptide",
+"uv": [
+0.4719,
+0.4572
+],
+"cat": "Shipwreck"
+},
+"c_i_t_ruins": {
+"t": "C.I.T. ruins",
+"uv": [
+0.4744,
+0.4307
+],
+"cat": "Office"
+},
+"the_institute": {
+"t": "The Institute",
+"uv": [
+0.4749,
+0.4092
+],
+"cat": "Institute"
+},
+"cambridge_polymer_labs": {
+"t": "Cambridge Polymer Labs",
+"uv": [
+0.4351,
+0.4299
+],
+"cat": "Factory + Industrial Shacks"
+},
+"fraternal_post_115": {
+"t": "Fraternal post 115",
+"uv": [
+0.4374,
+0.4075
+],
+"cat": "Monument"
+},
+"cambridge_police_station": {
+"t": "Cambridge Police Station",
+"uv": [
+0.4277,
+0.3794
+],
+"cat": "Police Station"
+},
+"college_square": {
+"t": "College Square",
+"uv": [
+0.4258,
+0.365
+],
+"cat": "Urban Ruins"
+},
+"collegiate_administration_building": {
+"t": "Collegiate administration building",
+"uv": [
+0.4536,
+0.3599
+],
+"cat": "Skyscraper"
+},
+"cambridge_campus_diner": {
+"t": "Cambridge campus diner",
+"uv": [
+0.4529,
+0.3894
+],
+"cat": "Office"
+},
+"campus_law_offices": {
+"t": "Campus law offices",
+"uv": [
+0.4617,
+0.3972
+],
+"cat": "Urban Ruins"
+},
+"kendall_hospital": {
+"t": "Kendall Hospital",
+"uv": [
+0.48,
+0.3806
+],
+"cat": "Hospital"
+},
+"mass_gravel_sand": {
+"t": "Mass Gravel & Sand",
+"uv": [
+0.4636,
+0.3167
+],
+"cat": "Quarry"
+},
+"wattz_consumer_electronics": {
+"t": "Wattz Consumer Electronics",
+"uv": [
+0.5144,
+0.3336
+],
+"cat": "Office"
+},
+"cambridge_crater": {
+"t": "Cambridge crater",
+"uv": [
+0.531,
+0.3918
+],
+"cat": "Urban Ruins"
+},
+"greenetech_genetics": {
+"t": "Greenetech Genetics",
+"uv": [
+0.5286,
+0.418
+],
+"cat": "Skyscraper"
+},
+"monsignor_plaza": {
+"t": "Monsignor Plaza",
+"uv": [
+0.5559,
+0.3884
+],
+"cat": "City"
+},
+"ticonderoga": {
+"t": "Ticonderoga",
+"uv": [
+0.5544,
+0.4121
+],
+"cat": "Skyscraper"
+},
+"badtfl_regional_office": {
+"t": "BADTFL regional office",
+"uv": [
+0.5774,
+0.343
+],
+"cat": "Low-rise"
+},
+"bunker_hill": {
+"t": "Bunker Hill",
+"uv": [
+0.6064,
+0.3665
+],
+"cat": "Bunker Hill"
+},
+"uss_constitution": {
+"t": "USS Constitution",
+"uv": [
+0.6399,
+0.3704
+],
+"cat": "USS Constitution"
+},
+"the_castle": {
+"t": "The Castle",
+"uv": [
+0.72,
+0.5947
+],
+"cat": "Castle"
+},
+"general_atomics_factory": {
+"t": "General Atomics Factory",
+"uv": [
+0.6826,
+0.5549
+],
+"cat": "Factory + Industrial Shacks"
+},
+"four_leaf_fishpacking_plant": {
+"t": "Four Leaf fishpacking plant",
+"uv": [
+0.6641,
+0.5403
+],
+"cat": "Irish Pride"
+},
+"gwinnett_brewery": {
+"t": "Gwinnett Brewery",
+"uv": [
+0.6594,
+0.5779
+],
+"cat": "Factory + Industrial Shacks"
+},
+"the_gwinnett_restaurant": {
+"t": "The Gwinnett Restaurant",
+"uv": [
+0.6626,
+0.5928
+],
+"cat": "Office"
+},
+"south_boston_high_school": {
+"t": "South Boston High School",
+"uv": [
+0.6577,
+0.6089
+],
+"cat": "School"
+},
+"university_point": {
+"t": "University Point",
+"uv": [
+0.6272,
+0.637
+],
+"cat": "School"
+},
+"south_boston_police_department": {
+"t": "South Boston Police Department",
+"uv": [
+0.6377,
+0.5796
+],
+"cat": "Police Station"
+},
+"andrew_station": {
+"t": "Andrew station",
+"uv": [
+0.6211,
+0.5806
+],
+"cat": "Metro"
+},
+"south_boston_military_checkpoint": {
+"t": "South Boston military checkpoint",
+"uv": [
+0.5928,
+0.5925
+],
+"cat": "Military Base"
+},
+"big_john_s_salvage": {
+"t": "Big John's Salvage",
+"uv": [
+0.5559,
+0.5863
+],
+"cat": "Junkyard"
+},
+"boston_police_rationing_site": {
+"t": "Boston Police rationing site",
+"uv": [
+0.4758,
+0.5652
+],
+"cat": "Railroad"
+},
+"hardware_town": {
+"t": "Hardware Town",
+"uv": [
+0.4497,
+0.551
+],
+"cat": "Town Ruins"
+},
+"mass_pike_tunnel_east": {
+"t": "Mass Pike Tunnel east",
+"uv": [
+0.5177,
+0.542
+],
+"cat": "Settlement"
+},
+"chestnut_hillock_reservoir": {
+"t": "Chestnut Hillock Reservoir",
+"uv": [
+0.4302,
+0.5125
+],
+"cat": "Pond/Lake"
+},
+"vault_81": {
+"t": "Vault 81",
+"uv": [
+0.3953,
+0.5066
+],
+"cat": "Vault"
+},
+"relay_tower_1dl_109": {
+"t": "Relay tower 1DL-109",
+"uv": [
+0.3443,
+0.4644
+],
+"cat": "Radio Tower"
+},
+"oberland_station": {
+"t": "Oberland station",
+"uv": [
+0.363,
+0.4387
+],
+"cat": "Farm"
+},
+"beantown_brewery": {
+"t": "Beantown Brewery",
+"uv": [
+0.3782,
+0.4036
+],
+"cat": "Industrial Dome"
+},
+"diamond_city": {
+"t": "Diamond City",
+"uv": [
+0.4714,
+0.5305
+],
+"cat": "Diamond City"
+},
+"diamond_city_market": {
+"t": "Diamond City market",
+"uv": [
+0.4802,
+0.5222
+],
+"cat": "Settlement"
+},
+"fens_street_sewer": {
+"t": "Fens Street sewer",
+"uv": [
+0.4651,
+0.5203
+],
+"cat": "Sewer"
+},
+"parkview_apartments": {
+"t": "Parkview Apartments",
+"uv": [
+0.4548,
+0.5286
+],
+"cat": "City"
+},
+"hangman_s_alley": {
+"t": "Hangman's Alley",
+"uv": [
+0.4597,
+0.4888
+],
+"cat": "Urban Ruins"
+},
+"east_boston_police_station": {
+"t": "East Boston police station",
+"uv": [
+0.6863,
+0.3818
+],
+"cat": "Police Station"
+},
+"east_boston_preparatory_school": {
+"t": "East Boston Preparatory School",
+"uv": [
+0.7112,
+0.373
+],
+"cat": "School"
+},
+"easy_city_downs": {
+"t": "Easy City Downs",
+"uv": [
+0.7441,
+0.3713
+],
+"cat": "Encampment"
+},
+"nordhagen_beach": {
+"t": "Nordhagen Beach",
+"uv": [
+0.7805,
+0.408
+],
+"cat": "Farm"
+},
+"fort_strong": {
+"t": "Fort Strong",
+"uv": [
+0.8293,
+0.4836
+],
+"cat": "Military Base"
+},
+"boston_airport": {
+"t": "Boston Airport",
+"uv": [
+0.7217,
+0.4287
+],
+"cat": "Airfield"
+},
+"the_prydwen": {
+"t": "The Prydwen",
+"uv": [
+0.7344,
+0.4507
+],
+"cat": "Prydwen"
+},
+"yangtze": {
+"t": "Yangtze",
+"uv": [
+0.696,
+0.5027
+],
+"cat": "Submarine"
+},
+"custom_house_tower": {
+"t": "Custom House Tower",
+"uv": [
+0.6619,
+0.4602
+],
+"cat": "Custom House"
+},
+"old_north_church": {
+"t": "Old North Church",
+"uv": [
+0.6489,
+0.4172
+],
+"cat": "Church"
+},
+"railroad_hq": {
+"t": "Railroad HQ",
+"uv": [
+0.6609,
+0.4233
+],
+"cat": "Railroad (Faction)"
+},
+"pickman_gallery": {
+"t": "Pickman Gallery",
+"uv": [
+0.6355,
+0.4084
+],
+"cat": "Office"
+},
+"cabot_house": {
+"t": "Cabot House",
+"uv": [
+0.6079,
+0.4128
+],
+"cat": "Office"
+},
+"boston_bugle_building": {
+"t": "Boston Bugle building",
+"uv": [
+0.6062,
+0.4351
+],
+"cat": "Skyscraper"
+},
+"mass_fusion_building": {
+"t": "Mass Fusion building",
+"uv": [
+0.6082,
+0.4482
+],
+"cat": "Skyscraper"
+},
+"haymarket_mall": {
+"t": "Haymarket Mall",
+"uv": [
+0.6188,
+0.4313
+],
+"cat": "Urban Ruins"
+},
+"garden_terrace": {
+"t": "Garden terrace",
+"uv": [
+0.6306,
+0.4348
+],
+"cat": "Skyscraper"
+},
+"faneuil_hall": {
+"t": "Faneuil Hall",
+"uv": [
+0.6389,
+0.4419
+],
+"cat": "Faneuil Hall"
+},
+"postal_square": {
+"t": "Postal Square",
+"uv": [
+0.6396,
+0.4763
+],
+"cat": "Urban Ruins"
+},
+"the_shamrock_taphouse": {
+"t": "The Shamrock Taphouse",
+"uv": [
+0.6582,
+0.4878
+],
+"cat": "Office"
+},
+"harbormaster_hotel": {
+"t": "Harbormaster Hotel",
+"uv": [
+0.6462,
+0.5007
+],
+"cat": "Urban Ruins"
+},
+"fallen_skybridge": {
+"t": "Fallen skybridge",
+"uv": [
+0.6194,
+0.4802
+],
+"cat": "Elevated Highway"
+},
+"goodneighbor": {
+"t": "Goodneighbor",
+"uv": [
+0.6174,
+0.4634
+],
+"cat": "Goodneighbor"
+},
+"old_granary_burying_ground": {
+"t": "Old Granary burying ground",
+"uv": [
+0.5974,
+0.4692
+],
+"cat": "Graveyard"
+},
+"massachusetts_state_house": {
+"t": "Massachusetts State House",
+"uv": [
+0.5864,
+0.4684
+],
+"cat": "Monument"
+},
+"vault_tec_regional_hq": {
+"t": "Vault-Tec Regional HQ",
+"uv": [
+0.5847,
+0.457
+],
+"cat": "Skyscraper"
+},
+"charles_view_amphitheater": {
+"t": "Charles View Amphitheater",
+"uv": [
+0.5638,
+0.4512
+],
+"cat": "Office"
+},
+"hallucigen_inc": {
+"t": "HalluciGen, Inc.",
+"uv": [
+0.5605,
+0.472
+],
+"cat": "Encampment"
+},
+"hubris_comics": {
+"t": "Hubris Comics",
+"uv": [
+0.5649,
+0.4949
+],
+"cat": "Office"
+},
+"swan_s_pond": {
+"t": "Swan's Pond",
+"uv": [
+0.5801,
+0.485
+],
+"cat": "Swan Pond"
+},
+"boston_common": {
+"t": "Boston Common",
+"uv": [
+0.5874,
+0.4839
+],
+"cat": "Landmark"
+},
+"park_street_station": {
+"t": "Park Street station",
+"uv": [
+0.5955,
+0.4785
+],
+"cat": "Metro"
+},
+"vault_114": {
+"t": "Vault 114",
+"uv": [
+0.572,
+0.4817
+],
+"cat": "Vault"
+},
+"boylston_club": {
+"t": "Boylston Club",
+"uv": [
+0.5825,
+0.501
+],
+"cat": "Office"
+},
+"combat_zone": {
+"t": "Combat Zone",
+"uv": [
+0.5879,
+0.5071
+],
+"cat": "Settlement"
+},
+"medical_center_metro": {
+"t": "Medical Center metro",
+"uv": [
+0.5964,
+0.5232
+],
+"cat": "Metro"
+},
+"mass_bay_medical_center": {
+"t": "Mass Bay Medical Center",
+"uv": [
+0.6116,
+0.5183
+],
+"cat": "Hospital"
+},
+"hester_s_consumer_robotics": {
+"t": "Hester's Consumer Robotics",
+"uv": [
+0.6208,
+0.5288
+],
+"cat": "Office"
+},
+"d_b_technical_high_school": {
+"t": "D.B. Technical High School",
+"uv": [
+0.5884,
+0.5376
+],
+"cat": "School"
+},
+"wilson_atomatoys_corporate_hq": {
+"t": "Wilson Atomatoys corporate HQ",
+"uv": [
+0.5626,
+0.5258
+],
+"cat": "Low-rise"
+},
+"trinity_tower": {
+"t": "Trinity Tower",
+"uv": [
+0.5522,
+0.5142
+],
+"cat": "Skyscraper"
+},
+"trinity_plaza": {
+"t": "Trinity Plaza",
+"uv": [
+0.5437,
+0.5063
+],
+"cat": "Church"
+},
+"boston_public_library": {
+"t": "Boston Public Library",
+"uv": [
+0.5247,
+0.5054
+],
+"cat": "Monument"
+},
+"police_precinct_8": {
+"t": "Police Precinct 8",
+"uv": [
+0.5098,
+0.5044
+],
+"cat": "Police Station"
+},
+"mass_pike_tunnel_west": {
+"t": "Mass Pike Tunnel west",
+"uv": [
+0.426,
+0.5405
+],
+"cat": "Settlement"
+},
+"dartmouth_professional_building": {
+"t": "Dartmouth Professional Building",
+"uv": [
+0.5444,
+0.5366
+],
+"cat": "City"
+},
+"layton_towers": {
+"t": "Layton Towers",
+"uv": [
+0.5312,
+0.5342
+],
+"cat": "Skyscraper"
+},
+"back_street_apparel": {
+"t": "Back Street Apparel",
+"uv": [
+0.498,
+0.4756
+],
+"cat": "Browstone"
+},
+"nh_m_freight_depot": {
+"t": "NH&M Freight Depot",
+"uv": [
+0.5168,
+0.5659
+],
+"cat": "Railroad"
+},
+"jamaica_plain": {
+"t": "Jamaica Plain",
+"uv": [
+0.5754,
+0.6602
+],
+"cat": "Town Ruins"
+},
+"shaw_high_school": {
+"t": "Shaw High School",
+"uv": [
+0.5256,
+0.658
+],
+"cat": "School"
+},
+"west_roxbury_station": {
+"t": "West Roxbury station",
+"uv": [
+0.5083,
+0.6558
+],
+"cat": "Metro"
+},
+"fallon_s_department_store": {
+"t": "Fallon's department store",
+"uv": [
+0.4891,
+0.6539
+],
+"cat": "Office"
+},
+"milton_general_hospital": {
+"t": "Milton General Hospital",
+"uv": [
+0.5081,
+0.6387
+],
+"cat": "Hospital"
+},
+"fairline_hill_estates": {
+"t": "Fairline Hill Estates",
+"uv": [
+0.4858,
+0.6162
+],
+"cat": "Town Ruins"
+},
+"relay_tower_0sc_527": {
+"t": "Relay tower 0SC-527",
+"uv": [
+0.5218,
+0.6047
+],
+"cat": "Radio Tower"
+},
+"fort_hagen": {
+"t": "Fort Hagen",
+"uv": [
+0.2053,
+0.439
+],
+"cat": "Military Base"
+},
+"fort_hagen_filling_station": {
+"t": "Fort Hagen filling station",
+"uv": [
+0.2083,
+0.4229
+],
+"cat": "Filling Station"
+},
+"relay_tower_0bb_915": {
+"t": "Relay tower 0BB-915",
+"uv": [
+0.1933,
+0.4019
+],
+"cat": "Radio Tower"
+},
+"nuka_world_transit_center": {
+"t": "Nuka-World transit center",
+"uv": [
+0.1172,
+0.3384
+],
+"cat": "Monorail"
+},
+"fort_hagen_satellite_array": {
+"t": "Fort Hagen satellite array",
+"uv": [
+0.1614,
+0.4304
+],
+"cat": "Satellite"
+},
+"greater_mass_blood_clinic": {
+"t": "Greater Mass Blood Clinic",
+"uv": [
+0.2063,
+0.4639
+],
+"cat": "Hospital"
+},
+"boston_mayoral_shelter": {
+"t": "Boston Mayoral Shelter",
+"uv": [
+0.1555,
+0.4758
+],
+"cat": "Bunker"
+},
+"fiddler_s_green_trailer_estates": {
+"t": "Fiddler's Green Trailer Estates",
+"uv": [
+0.2471,
+0.4192
+],
+"cat": "Camper"
+},
+"weston_water_treatment_plant": {
+"t": "Weston water treatment plant",
+"uv": [
+0.3069,
+0.428
+],
+"cat": "Industrial Dome"
+},
+"forest_grove_marsh": {
+"t": "Forest Grove marsh",
+"uv": [
+0.3081,
+0.4907
+],
+"cat": "Town Ruins"
+},
+"mass_pike_interchange": {
+"t": "Mass Pike Interchange",
+"uv": [
+0.2769,
+0.5505
+],
+"cat": "Elevated Highway"
+},
+"poseidon_reservoir": {
+"t": "Poseidon reservoir",
+"uv": [
+0.2083,
+0.5502
+],
+"cat": "Factory + Industrial Shacks"
+},
+"roadside_pines_motel": {
+"t": "Roadside Pines Motel",
+"uv": [
+0.2,
+0.5737
+],
+"cat": "Low-rise"
+},
+"natick_banks": {
+"t": "Natick Banks",
+"uv": [
+0.2097,
+0.5989
+],
+"cat": "Town Ruins"
+},
+"natick_police_department": {
+"t": "Natick Police Department",
+"uv": [
+0.2185,
+0.5999
+],
+"cat": "Police Station"
+},
+"lake_cochituate": {
+"t": "Lake Cochituate",
+"uv": [
+0.2397,
+0.5879
+],
+"cat": "Pond/Lake"
+},
+"mass_fusion_disposal_site": {
+"t": "Mass Fusion disposal site",
+"uv": [
+0.2705,
+0.6257
+],
+"cat": "Radioactive Area"
+},
+"electrical_hobbyist_s_club": {
+"t": "Electrical Hobbyist's Club",
+"uv": [
+0.3201,
+0.6245
+],
+"cat": "Factory + Industrial Shacks"
+},
+"westing_estate": {
+"t": "Westing Estate",
+"uv": [
+0.3601,
+0.5845
+],
+"cat": "Pond/Lake"
+},
+"coast_guard_pier": {
+"t": "Coast Guard pier",
+"uv": [
+0.4116,
+0.6135
+],
+"cat": "Military Base"
+},
+"wrvr_broadcast_station": {
+"t": "WRVR Broadcast Station",
+"uv": [
+0.3877,
+0.6353
+],
+"cat": "Radio Tower"
+},
+"robotics_pioneer_park": {
+"t": "Robotics Pioneer Park",
+"uv": [
+0.3501,
+0.6787
+],
+"cat": "Forested"
+},
+"scrap_palace": {
+"t": "Scrap palace",
+"uv": [
+0.371,
+0.701
+],
+"cat": "Junkyard"
+},
+"egret_tours_marina": {
+"t": "Egret Tours Marina",
+"uv": [
+0.4216,
+0.655
+],
+"cat": "Pier"
+},
+"cutler_bend": {
+"t": "Cutler Bend",
+"uv": [
+0.4335,
+0.7002
+],
+"cat": "Shipwreck"
+},
+"somerville_place": {
+"t": "Somerville Place",
+"uv": [
+0.4014,
+0.7673
+],
+"cat": "Farm"
+},
+"gunners_plaza": {
+"t": "Gunners Plaza",
+"uv": [
+0.4845,
+0.7163
+],
+"cat": "Radio Tower"
+},
+"suffolk_county_charter_school": {
+"t": "Suffolk County Charter School",
+"uv": [
+0.5496,
+0.7402
+],
+"cat": "School"
+},
+"hyde_park": {
+"t": "Hyde Park",
+"uv": [
+0.564,
+0.7061
+],
+"cat": "Town Ruins"
+},
+"murkwater_construction_site": {
+"t": "Murkwater construction site",
+"uv": [
+0.5581,
+0.7795
+],
+"cat": "Pond/Lake"
+},
+"neponset_park": {
+"t": "Neponset Park",
+"uv": [
+0.6201,
+0.6951
+],
+"cat": "Pond/Lake"
+},
+"vault_88": {
+"t": "Vault 88",
+"uv": [
+0.5874,
+0.7319
+],
+"cat": "Vault"
+},
+"wilson_atomatoys_factory": {
+"t": "Wilson Atomatoys factory",
+"uv": [
+0.6099,
+0.7666
+],
+"cat": "Factory + Industrial Shacks"
+},
+"quincy_police_station": {
+"t": "Quincy police station",
+"uv": [
+0.65,
+0.7576
+],
+"cat": "Police Station"
+},
+"peabody_house": {
+"t": "Peabody house",
+"uv": [
+0.6687,
+0.7722
+],
+"cat": "Encampment"
+},
+"poseidon_energy": {
+"t": "Poseidon Energy",
+"uv": [
+0.6973,
+0.7612
+],
+"cat": "Factory + Industrial Shacks"
+},
+"wreck_of_the_fms_northern_star": {
+"t": "Wreck of the FMS Northern Star",
+"uv": [
+0.7683,
+0.738
+],
+"cat": "Shipwreck"
+},
+"warwick_homestead": {
+"t": "Warwick homestead",
+"uv": [
+0.7551,
+0.7039
+],
+"cat": "Farm"
+},
+"quincy_quarries": {
+"t": "Quincy Quarries",
+"uv": [
+0.593,
+0.7253
+],
+"cat": "Quarry"
+},
+"quincy_ruins": {
+"t": "Quincy Ruins",
+"uv": [
+0.6404,
+0.7422
+],
+"cat": "Settlement"
+},
+"spectacle_island": {
+"t": "Spectacle Island",
+"uv": [
+0.8223,
+0.6433
+],
+"cat": "Landmark"
+},
+"atom_cats_garage": {
+"t": "Atom Cats garage",
+"uv": [
+0.6826,
+0.6858
+],
+"cat": "Junkyard"
+},
+"edge_of_the_glowing_sea": {
+"t": "Edge of the Glowing Sea",
+"uv": [
+0.3257,
+0.7161
+],
+"cat": "Landmark"
+},
+"decayed_reactor_site": {
+"t": "Decayed reactor site",
+"uv": [
+0.0957,
+0.7981
+],
+"cat": "Industrial Dome"
+},
+"federal_surveillance_center_k_21b": {
+"t": "Federal Surveillance Center K-21B",
+"uv": [
+0.1421,
+0.7363
+],
+"cat": "Encampment"
+},
+"vault_95": {
+"t": "Vault 95",
+"uv": [
+0.3525,
+0.7561
+],
+"cat": "Vault"
+},
+"federal_supply_cache_84ne": {
+"t": "Federal supply cache 84NE",
+"uv": [
+0.1912,
+0.7017
+],
+"cat": "Bunker"
+},
+"relay_tower_0db_521": {
+"t": "Relay tower 0DB-521",
+"uv": [
+0.3348,
+0.8406
+],
+"cat": "Radio Tower"
+},
+"atlantic_offices": {
+"t": "Atlantic Offices",
+"uv": [
+0.1794,
+0.7798
+],
+"cat": "Skyscraper"
+},
+"hopesmarch_pentecostal_church": {
+"t": "Hopesmarch Pentecostal Church",
+"uv": [
+0.3105,
+0.8042
+],
+"cat": "Church"
+},
+"capsized_factory": {
+"t": "Capsized factory",
+"uv": [
+0.2168,
+0.7881
+],
+"cat": "Factory + Industrial Shacks"
+},
+"vertibird_wreckage": {
+"t": "Vertibird wreckage",
+"uv": [
+0.3037,
+0.8315
+],
+"cat": "Airfield"
+},
+"skylanes_flight_1665": {
+"t": "Skylanes Flight 1665",
+"uv": [
+0.2944,
+0.8889
+],
+"cat": "Airfield"
+},
+"super_duper_mart_cave": {
+"t": "Super-Duper Mart Cave",
+"uv": [
+0.2667,
+0.864
+],
+"cat": "Cave"
+},
+"cave_glowing_sea": {
+"t": "Cave (Glowing Sea)",
+"uv": [
+0.252,
+0.7617
+],
+"cat": "Cave"
+},
+"o_neill_family_manufacturing": {
+"t": "O'Neill Family Manufacturing",
+"uv": [
+0.2424,
+0.9124
+],
+"cat": "Factory + Industrial Shacks"
+},
+"sentinel_site": {
+"t": "Sentinel site",
+"uv": [
+0.2368,
+0.9536
+],
+"cat": "Sentinel Site"
+},
+"rocky_cave": {
+"t": "Rocky cave",
+"uv": [
+0.0983,
+0.9381
+],
+"cat": "Cave"
+},
+"decrepit_factory": {
+"t": "Decrepit factory",
+"uv": [
+0.1262,
+0.8787
+],
+"cat": "Factory + Industrial Shacks"
+},
+"crater_of_atom": {
+"t": "Crater of Atom",
+"uv": [
+0.1606,
+0.8572
+],
+"cat": "Radioactive Area"
+},
+"forgotten_church": {
+"t": "Forgotten church",
+"uv": [
+0.0808,
+0.7502
+],
+"cat": "Church"
+},
+"waypoint_echo": {
+"t": "Waypoint Echo",
+"uv": [
+0.3401,
+0.728
+],
+"cat": "Military Base"
+},
+"nakano_residence": {
+"t": "Nakano residence",
+"uv": [
+0.8401,
+0.0204
+],
+"cat": "Settlement"
+},
+"robco_sales_service_center": {
+"t": "RobCo Sales & Service Center",
+"uv": [
+0.699,
+0.4087
+],
+"cat": "Office"
+},
+"home_plate": {
+"t": "Home Plate",
+"uv": [
+0.4748,
+0.5198
+],
+"cat": "Settlement"
+},
+"the_mechanist_s_lair": {
+"t": "The Mechanist's lair",
+"uv": [
+0.6978,
+0.356
+],
+"cat": "Mechanist"
+},
+"vault_75": {
+"t": "Vault 75",
+"uv": [
+0.6102,
+0.1798
+],
+"cat": "Vault"
+},
+"water_filtration_caps_stash": {
+"t": "Water filtration caps stash",
+"uv": [
+0.3069,
+0.0842
+],
+"cat": "Unmarked"
+},
+"the_switchboard": {
+"t": "The Switchboard",
+"uv": [
+0.354,
+0.2517
+],
+"cat": "Unmarked"
+},
+"car_tree_camp": {
+"t": "Car tree camp",
+"uv": [
+0.6333,
+0.0486
+],
+"cat": "Unmarked"
+},
+"compound": {
+"t": "Compound",
+"uv": [
+0.4683,
+0.2405
+],
+"cat": "Unmarked"
+},
+"malden_drainage": {
+"t": "Malden drainage",
+"uv": [
+0.5662,
+0.22
+],
+"cat": "Unmarked"
+},
+"arcjet_engine_transport": {
+"t": "ArcJet engine transport",
+"uv": [
+0.2517,
+0.4617
+],
+"cat": "Unmarked"
+},
+"coastal_hideout": {
+"t": "Coastal hideout",
+"uv": [
+0.8174,
+0.0713
+],
+"cat": "Unmarked"
+},
+"shanty_store": {
+"t": "Shanty store",
+"uv": [
+0.8118,
+0.113
+],
+"cat": "Unmarked"
+},
+"vitale_pumphouse": {
+"t": "Vitale pumphouse",
+"uv": [
+0.7686,
+0.2302
+],
+"cat": "Unmarked"
+},
+"nahant_bar_and_restaurant": {
+"t": "Nahant Bar and Restaurant",
+"uv": [
+0.9065,
+0.3069
+],
+"cat": "Unmarked"
+},
+"natick_power_station": {
+"t": "Natick power station",
+"uv": [
+0.1523,
+0.6062
+],
+"cat": "Unmarked"
+},
+"hillside_home": {
+"t": "Hillside home",
+"uv": [
+0.1754,
+0.5719
+],
+"cat": "Unmarked"
+},
+"splintered_statue": {
+"t": "Splintered statue",
+"uv": [
+0.4128,
+0.7281
+],
+"cat": "Unmarked"
+},
+"red_rocket": {
+"t": "Red Rocket",
+"uv": [
+0.5027,
+0.5493
+],
+"cat": "Unmarked"
+},
+"red_rocket_big_john_s_salvage": {
+"t": "Red Rocket (Big John's Salvage)",
+"uv": [
+0.5785,
+0.5682
+],
+"cat": "Unmarked"
+},
+"sniper_s_hideout": {
+"t": "Sniper's hideout",
+"uv": [
+0.4435,
+0.7839
+],
+"cat": "Unmarked"
+},
+"red_rocket_college_square": {
+"t": "Red Rocket (College Square)",
+"uv": [
+0.4344,
+0.3496
+],
+"cat": "Unmarked"
+},
+"union_s_hope_cathedral": {
+"t": "Union's Hope Cathedral",
+"uv": [
+0.4783,
+0.3558
+],
+"cat": "Unmarked"
+},
+"plumber_s_secret": {
+"t": "Plumber's Secret",
+"uv": [
+0.4941,
+0.3483
+],
+"cat": "Unmarked"
+},
+"red_rocket_cambridge": {
+"t": "Red Rocket (Cambridge)",
+"uv": [
+0.4923,
+0.3704
+],
+"cat": "Unmarked"
+},
+"prospect_hill": {
+"t": "Prospect Hill",
+"uv": [
+0.5303,
+0.3616
+],
+"cat": "Unmarked"
+},
+"mass_chemical": {
+"t": "Mass Chemical",
+"uv": [
+0.558,
+0.3621
+],
+"cat": "Unmarked"
+},
+"kendall_parking": {
+"t": "Kendall Parking",
+"uv": [
+0.5392,
+0.4005
+],
+"cat": "Unmarked"
+},
+"science_center_gift_shop": {
+"t": "Science Center gift shop",
+"uv": [
+0.5657,
+0.4001
+],
+"cat": "Unmarked"
+},
+"drug_den": {
+"t": "Drug den",
+"uv": [
+0.6293,
+0.3524
+],
+"cat": "Unmarked"
+},
+"abandoned_house": {
+"t": "Abandoned house",
+"uv": [
+0.6117,
+0.3782
+],
+"cat": "Unmarked"
+},
+"charlestown_laundry": {
+"t": "Charlestown Laundry",
+"uv": [
+0.6223,
+0.3716
+],
+"cat": "Unmarked"
+},
+"bridgeway_trust": {
+"t": "Bridgeway Trust",
+"uv": [
+0.5039,
+0.4806
+],
+"cat": "Unmarked"
+},
+"anna_s_cafe": {
+"t": "Anna's Cafe",
+"uv": [
+0.4841,
+0.4897
+],
+"cat": "Unmarked"
+},
+"footbridge": {
+"t": "Footbridge",
+"uv": [
+0.5359,
+0.4666
+],
+"cat": "Unmarked"
+},
+"holy_mission_congregation": {
+"t": "Holy Mission Congregation",
+"uv": [
+0.5179,
+0.4808
+],
+"cat": "Unmarked"
+},
+"barricade_and_rooftops": {
+"t": "Barricade and rooftops",
+"uv": [
+0.5322,
+0.4761
+],
+"cat": "Unmarked"
+},
+"marlborough_house": {
+"t": "Marlborough house",
+"uv": [
+0.5482,
+0.4751
+],
+"cat": "Unmarked"
+},
+"commonwealth_avenue": {
+"t": "Commonwealth Avenue",
+"uv": [
+0.5396,
+0.4813
+],
+"cat": "Unmarked"
+},
+"warren_theater": {
+"t": "Warren Theater",
+"uv": [
+0.5779,
+0.5161
+],
+"cat": "Unmarked"
+},
+"shenley_s_oyster_bar": {
+"t": "Shenley's Oyster Bar",
+"uv": [
+0.5598,
+0.4836
+],
+"cat": "Unmarked"
+},
+"north_end_graveyard": {
+"t": "North End graveyard",
+"uv": [
+0.6274,
+0.4059
+],
+"cat": "Unmarked"
+},
+"pizza_parlor": {
+"t": "Pizza parlor",
+"uv": [
+0.6428,
+0.3948
+],
+"cat": "Unmarked"
+},
+"mean_pastries": {
+"t": "Mean Pastries",
+"uv": [
+0.6313,
+0.4159
+],
+"cat": "Unmarked"
+},
+"wharfside_cottage": {
+"t": "Wharfside cottage",
+"uv": [
+0.6534,
+0.4004
+],
+"cat": "Unmarked"
+},
+"paul_revere_house": {
+"t": "Paul Revere House",
+"uv": [
+0.6559,
+0.4186
+],
+"cat": "Unmarked"
+},
+"prost_bar": {
+"t": "Prost Bar",
+"uv": [
+0.5709,
+0.4746
+],
+"cat": "Unmarked"
+},
+"baxter_building": {
+"t": "Baxter building",
+"uv": [
+0.6442,
+0.428
+],
+"cat": "Unmarked"
+},
+"commonwealth_bank": {
+"t": "Commonwealth Bank",
+"uv": [
+0.6298,
+0.4436
+],
+"cat": "Unmarked"
+},
+"railroad_hideout": {
+"t": "Railroad hideout",
+"uv": [
+0.6465,
+0.4551
+],
+"cat": "Unmarked"
+},
+"35_court": {
+"t": "35 Court",
+"uv": [
+0.6491,
+0.4628
+],
+"cat": "Unmarked"
+},
+"water_street_apartments": {
+"t": "Water Street apartments",
+"uv": [
+0.604,
+0.4662
+],
+"cat": "Unmarked"
+},
+"hub_360": {
+"t": "Hub 360",
+"uv": [
+0.6248,
+0.4904
+],
+"cat": "Unmarked"
+},
+"pearwood_residences": {
+"t": "Pearwood Residences",
+"uv": [
+0.5906,
+0.4611
+],
+"cat": "Unmarked"
+},
+"ticker_tape_lounge": {
+"t": "Ticker Tape Lounge",
+"uv": [
+0.6204,
+0.5013
+],
+"cat": "Unmarked"
+},
+"bus_and_apartment_wreckage": {
+"t": "Bus and apartment wreckage",
+"uv": [
+0.6173,
+0.5638
+],
+"cat": "Unmarked"
+},
+"joe_s_spuckies_sandwich_shop": {
+"t": "Joe's Spuckies sandwich shop",
+"uv": [
+0.6241,
+0.5635
+],
+"cat": "Unmarked"
+},
+"factory": {
+"t": "Factory",
+"uv": [
+0.6399,
+0.5519
+],
+"cat": "Unmarked"
+},
+"hawthorne_estate": {
+"t": "Hawthorne Estate",
+"uv": [
+0.6212,
+0.6022
+],
+"cat": "Unmarked"
+},
+"dorchester_heights_monument": {
+"t": "Dorchester Heights Monument",
+"uv": [
+0.65,
+0.5989
+],
+"cat": "Unmarked"
+},
+"south_boston_church": {
+"t": "South Boston Church",
+"uv": [
+0.6705,
+0.5959
+],
+"cat": "Unmarked"
+},
+"l_street_bathhouse": {
+"t": "L Street bathhouse",
+"uv": [
+0.6592,
+0.6166
+],
+"cat": "Unmarked"
+},
+"settler_campsite": {
+"t": "Settler campsite",
+"uv": [
+0.1818,
+0.6183
+],
+"cat": "Unmarked"
+},
+"parking_garage": {
+"t": "Parking garage",
+"uv": [
+0.2605,
+0.8287
+],
+"cat": "Unmarked"
+},
+"boxing_gym": {
+"t": "Boxing gym",
+"uv": [
+0.6415,
+0.4121
+],
+"cat": "Unmarked"
+},
+"hoarder_s_apartment": {
+"t": "Hoarder's apartment",
+"uv": [
+0.6167,
+0.4055
+],
+"cat": "Unmarked"
+},
+"mean_pastries_2": {
+"t": "Mean Pastries",
+"uv": [
+0.6287,
+0.4092
+],
+"cat": "Unmarked"
+},
+"paul_revere_monument": {
+"t": "Paul Revere Monument",
+"uv": [
+0.6483,
+0.411
+],
+"cat": "Unmarked"
+},
+"valenti_station": {
+"t": "Valenti station",
+"uv": [
+0.6479,
+0.4235
+],
+"cat": "Unmarked"
+},
+"red_rocket_natick_banks": {
+"t": "Red Rocket (Natick Banks)",
+"uv": [
+0.2092,
+0.6096
+],
+"cat": "Unmarked"
+},
+"red_rocket_nahant": {
+"t": "Red Rocket (Nahant)",
+"uv": [
+0.8508,
+0.2908
+],
+"cat": "Unmarked"
+},
+"ruined_clinic": {
+"t": "Ruined clinic",
+"uv": [
+0.6142,
+0.2356
+],
+"cat": "Unmarked"
+},
+"malden_police_station": {
+"t": "Malden police station",
+"uv": [
+0.6002,
+0.1976
+],
+"cat": "Unmarked"
+},
+"garage_alcove": {
+"t": "Garage alcove",
+"uv": [
+0.6151,
+0.203
+],
+"cat": "Unmarked"
+},
+"slocum_s_joe_lexington": {
+"t": "Slocum's Joe (Lexington)",
+"uv": [
+0.3962,
+0.262
+],
+"cat": "Unmarked"
+},
+"red_rocket_lexington": {
+"t": "Red Rocket (Lexington)",
+"uv": [
+0.3948,
+0.2701
+],
+"cat": "Unmarked"
+},
+"lexington_pharmacy": {
+"t": "Lexington Pharmacy",
+"uv": [
+0.4368,
+0.2812
+],
+"cat": "Unmarked"
+},
+"lexington_bank": {
+"t": "Lexington Bank",
+"uv": [
+0.4129,
+0.2622
+],
+"cat": "Unmarked"
+},
+"faded_glory_laundromat": {
+"t": " Faded Glory laundromat",
+"uv": [
+0.3999,
+0.2654
+],
+"cat": "Unmarked"
+},
+"red_rocket_glowing_sea": {
+"t": "Red Rocket (Glowing Sea)",
+"uv": [
+0.2344,
+0.748
+],
+"cat": "Unmarked"
+},
+"wright_s_inn_concord": {
+"t": "Wright's Inn (Concord)",
+"uv": [
+0.3135,
+0.1406
+],
+"cat": "Unmarked"
+},
+"workhouse": {
+"t": "Workhouse",
+"uv": [
+0.3185,
+0.1367
+],
+"cat": "Unmarked"
+},
+"walden_drugs": {
+"t": "Walden Drugs",
+"uv": [
+0.3106,
+0.1432
+],
+"cat": "Unmarked"
+},
+"pinelli_s_bakery": {
+"t": "Pinelli's Bakery",
+"uv": [
+0.3071,
+0.1442
+],
+"cat": "Unmarked"
+},
+"northwest_house": {
+"t": "Northwest house",
+"uv": [
+0.2894,
+0.1248
+],
+"cat": "Unmarked"
+},
+"municipal_plutonium_well": {
+"t": " Municipal plutonium well",
+"uv": [
+0.3135,
+0.1503
+],
+"cat": "Unmarked"
+},
+"hardware_store": {
+"t": "Hardware store",
+"uv": [
+0.3246,
+0.1518
+],
+"cat": "Unmarked"
+},
+"fallon_s": {
+"t": "Fallon's",
+"uv": [
+0.3047,
+0.1418
+],
+"cat": "Unmarked"
+},
+"concord_speakeasy": {
+"t": "Concord Speakeasy",
+"uv": [
+0.3197,
+0.145
+],
+"cat": "Unmarked"
+},
+"concord_savings_and_loan": {
+"t": "Concord Savings and Loan",
+"uv": [
+0.3193,
+0.1322
+],
+"cat": "Unmarked"
+},
+"concord_civic_access": {
+"t": "Concord Civic Access",
+"uv": [
+0.3104,
+0.1393
+],
+"cat": "Unmarked"
+},
+"concord_church": {
+"t": "Concord Church",
+"uv": [
+0.3239,
+0.162
+],
+"cat": "Unmarked"
+},
+"weatherby_savings_loan": {
+"t": " Weatherby Savings & Loan",
+"uv": [
+0.6453,
+0.369
+],
+"cat": "Urban Ruins"
+},
+"pinelli_s_bakery_2": {
+"t": "Pinelli's Bakery",
+"uv": [
+0.5703,
+0.1072
+],
+"cat": "Unmarked"
+},
+"madden_s_gym": {
+"t": "Madden's Gym",
+"uv": [
+0.5532,
+0.1091
+],
+"cat": "Unmarked"
+},
+"general_atomics_outlet": {
+"t": "General Atomics outlet",
+"uv": [
+0.5544,
+0.1008
+],
+"cat": "Unmarked"
+},
+"handy_eats": {
+"t": "Handy Eats",
+"uv": [
+0.5591,
+0.0991
+],
+"cat": "Unmarked"
+},
+"fallon_s_2": {
+"t": "Fallon's",
+"uv": [
+0.5504,
+0.3875
+],
+"cat": "Unmarked"
+},
+"back_alley_bowling": {
+"t": "Back Alley Bowling",
+"uv": [
+0.563,
+0.1006
+],
+"cat": "Unmarked"
+},
+"fort_hagen_command_center": {
+"t": "Fort Hagen Command Center",
+"uv": [
+0.2052,
+0.4354
+],
+"cat": "Unmarked"
+},
+"fort_hagen_hangar": {
+"t": "Fort Hagen hangar",
+"uv": [
+0.1624,
+0.4326
+],
+"cat": "Satellite"
+},
+"pinnacle_highrise": {
+"t": "Pinnacle Highrise",
+"uv": [
+0.6157,
+0.4785
+],
+"cat": "Unmarked"
+},
+"joe_s_spuckies": {
+"t": "Joe's Spuckies",
+"uv": [
+0.6458,
+0.4846
+],
+"cat": "Unmarked"
+},
+"congress_street_garage": {
+"t": " Congress Street garage",
+"uv": [
+0.6344,
+0.4513
+],
+"cat": "Unmarked"
+},
+"broken_monorail": {
+"t": "Broken monorail",
+"uv": [
+0.6252,
+0.4274
+],
+"cat": "Unmarked"
+},
+"drumlin_diner_2": {
+"t": "Drumlin Diner",
+"uv": [
+0.8885,
+0.121
+],
+"cat": "Unmarked"
+},
+"boston_airport_ruins": {
+"t": "Boston Airport ruins",
+"uv": [
+0.7088,
+0.4345
+],
+"cat": "Encampment"
+},
+"wright_s_inn": {
+"t": "Wright's Inn",
+"uv": [
+0.5491,
+0.4132
+],
+"cat": "Unmarked"
+},
+"walden_drugs_2": {
+"t": "Walden Drugs",
+"uv": [
+0.4432,
+0.3209
+],
+"cat": "Unmarked"
+},
+"raider_platforms": {
+"t": "Raider platforms",
+"uv": [
+0.5001,
+0.3992
+],
+"cat": "Unmarked"
+},
+"longfellow_bridge": {
+"t": "Longfellow Bridge",
+"uv": [
+0.5668,
+0.4277
+],
+"cat": "Unmarked"
+},
+"ivy_league_bridge": {
+"t": "Ivy League Bridge",
+"uv": [
+0.505,
+0.4507
+],
+"cat": "Unmarked"
+},
+"east_c_i_t_raider_camp": {
+"t": "East C.I.T. raider camp",
+"uv": [
+0.5096,
+0.42
+],
+"cat": "Unmarked"
+},
+"camp_kendall": {
+"t": "Camp Kendall",
+"uv": [
+0.5483,
+0.4224
+],
+"cat": "Unmarked"
+},
+"cambridge_raider_base": {
+"t": "Cambridge raider base",
+"uv": [
+0.496,
+0.3607
+],
+"cat": "Unmarked"
+},
+"cambridge_hardware_store": {
+"t": "Cambridge hardware store",
+"uv": [
+0.5053,
+0.3516
+],
+"cat": "Unmarked"
+},
+"cambridge_construction_site": {
+"t": "Cambridge construction site",
+"uv": [
+0.5688,
+0.3744
+],
+"cat": "Unmarked"
+},
+"cambridge_church": {
+"t": "Cambridge church",
+"uv": [
+0.5519,
+0.3466
+],
+"cat": "Unmarked"
+},
+"cambridge_academic_center": {
+"t": "Cambridge Academic Center",
+"uv": [
+0.4475,
+0.3853
+],
+"cat": "Unmarked"
+},
+"columbus_park": {
+"t": "Columbus Park",
+"uv": [
+0.6655,
+0.4401
+],
+"cat": "Unmarked"
+},
+"long_wharf": {
+"t": "Long Wharf",
+"uv": [
+0.6848,
+0.4515
+],
+"cat": "Unmarked"
+},
+"beacon_hill_apartments": {
+"t": "Beacon Hill apartments",
+"uv": [
+0.5819,
+0.4322
+],
+"cat": "Unmarked"
+},
+"lil_gentry_playground": {
+"t": "Lil' Gentry playground",
+"uv": [
+0.5933,
+0.4442
+],
+"cat": "Unmarked"
+},
+"trinity_church": {
+"t": "Trinity Church",
+"uv": [
+0.5552,
+0.4982
+],
+"cat": "Unmarked"
+},
+"jimbo_s_tower": {
+"t": "Jimbo's Tower",
+"uv": [
+0.5738,
+0.5009
+],
+"cat": "Unmarked"
+},
+"copley_station": {
+"t": "Copley Station",
+"uv": [
+0.5258,
+0.4966
+],
+"cat": "Unmarked"
+},
+"fentons_food_stuffs": {
+"t": "Fentons Food Stuffs",
+"uv": [
+0.6584,
+0.7498
+],
+"cat": "Unmarked"
+},
+"guns_guns_guns": {
+"t": "Guns Guns Guns",
+"uv": [
+0.6541,
+0.7448
+],
+"cat": "Unmarked"
+},
+"quincy_pharmacy": {
+"t": "Quincy pharmacy",
+"uv": [
+0.6595,
+0.7563
+],
+"cat": "Unmarked"
+},
+"the_hole_in_the_wall": {
+"t": "The Hole in the Wall",
+"uv": [
+0.663,
+0.7524
+],
+"cat": "Unmarked"
+},
+"quincy_church": {
+"t": "Quincy church",
+"uv": [
+0.6473,
+0.7432
+],
+"cat": "Unmarked"
+},
+"quincy_diner": {
+"t": "Quincy diner",
+"uv": [
+0.6508,
+0.7472
+],
+"cat": "Unmarked"
+},
+"quincy_apartments": {
+"t": "Quincy apartments",
+"uv": [
+0.6543,
+0.7518
+],
+"cat": "Unmarked"
+},
+"red_rocket_2": {
+"t": "Red Rocket",
+"uv": [
+0.631,
+0.7395
+],
+"cat": "Unmarked"
+},
+"sole_survivor_s_house": {
+"t": "Sole Survivor's house",
+"uv": [
+0.2446,
+0.0736
+],
+"cat": "Unmarked"
+},
+"root_cellar": {
+"t": "Root cellar",
+"uv": [
+0.2558,
+0.0693
+],
+"cat": "Unmarked"
+},
+"old_north_bridge": {
+"t": "Old North Bridge",
+"uv": [
+0.2517,
+0.1054
+],
+"cat": "Unmarked"
+},
+"misty_lake": {
+"t": "Misty Lake",
+"uv": [
+0.2985,
+0.0673
+],
+"cat": "Unmarked"
+},
+"minutemen_monument": {
+"t": "Minutemen Monument",
+"uv": [
+0.266,
+0.1064
+],
+"cat": "Unmarked"
+},
+"south_boston_church_2": {
+"t": "South Boston Church",
+"uv": [
+0.6758,
+0.5977
+],
+"cat": "Unmarked"
+},
+"sleepwalker_s_place": {
+"t": "Sleepwalker's place",
+"uv": [
+0.6145,
+0.5803
+],
+"cat": "Unmarked"
+},
+"marowski_s_chem_lab": {
+"t": "Marowski's chem lab",
+"uv": [
+0.6602,
+0.5417
+],
+"cat": "Unmarked"
+},
+"union_man_s_circle": {
+"t": "Union Man's Circle",
+"uv": [
+0.6305,
+0.5942
+],
+"cat": "Unmarked"
+},
+"sullivan_s": {
+"t": "Sullivan's",
+"uv": [
+0.7092,
+0.5833
+],
+"cat": "Unmarked"
+},
+"brookline_building": {
+"t": "Brookline building",
+"uv": [
+0.4678,
+0.4976
+],
+"cat": "Unmarked"
+},
+"evans_way_cul_de_sac": {
+"t": "Evans Way Cul-de-Sac",
+"uv": [
+0.5002,
+0.5339
+],
+"cat": "Unmarked"
+},
+"founder_s_triangle": {
+"t": "Founder's Triangle",
+"uv": [
+0.4563,
+0.5081
+],
+"cat": "Unmarked"
+},
+"flagon_tunnel": {
+"t": "Flagon Tunnel",
+"uv": [
+0.4729,
+0.4912
+],
+"cat": "Unmarked"
+},
+"fens_way_station": {
+"t": "Fens Way station",
+"uv": [
+0.4567,
+0.4958
+],
+"cat": "Unmarked"
+},
+"fens_cafe": {
+"t": "Fens Cafe",
+"uv": [
+0.4573,
+0.5013
+],
+"cat": "Unmarked"
+},
+"south_fens_tower": {
+"t": "South Fens Tower",
+"uv": [
+0.4858,
+0.5348
+],
+"cat": "Unmarked"
+},
+"raider_back_alley_camp": {
+"t": "Raider back-alley camp",
+"uv": [
+0.4958,
+0.4869
+],
+"cat": "Unmarked"
+},
+"hidden_diner": {
+"t": "Hidden diner",
+"uv": [
+0.4956,
+0.5269
+],
+"cat": "Unmarked"
+},
+"freeway_pileup": {
+"t": "Freeway pileup",
+"uv": [
+0.5807,
+0.543
+],
+"cat": "Unmarked"
+},
+"slocum_s_joe": {
+"t": "Slocum's Joe",
+"uv": [
+0.6087,
+0.5196
+],
+"cat": "Unmarked"
+},
+"university_point_pharmacy": {
+"t": "University Point Pharmacy",
+"uv": [
+0.6116,
+0.6437
+],
+"cat": "Unmarked"
+},
+"university_credit_union": {
+"t": "University Credit Union",
+"uv": [
+0.6244,
+0.6387
+],
+"cat": "Unmarked"
+},
+"sedgwick_hall": {
+"t": "Sedgwick Hall",
+"uv": [
+0.6405,
+0.6328
+],
+"cat": "Unmarked"
+},
+"milton_parking_garage": {
+"t": "Milton parking garage",
+"uv": [
+0.4956,
+0.6368
+],
+"cat": "Unmarked"
+},
+"perception_bobblehead": {
+"t": "Perception bobblehead",
+"uv": [
+0.326,
+0.1396
+],
+"cat": "Bobbleheads"
+},
+"science_bobblehead": {
+"t": "Science bobblehead",
+"uv": [
+0.6144,
+0.1858
+],
+"cat": "Bobbleheads"
+},
+"charisma_bobblehead": {
+"t": "Charisma bobblehead",
+"uv": [
+0.7368,
+0.0846
+],
+"cat": "Bobbleheads"
+},
+"explosive_bobblehead": {
+"t": "Explosive bobblehead",
+"uv": [
+0.7407,
+0.1964
+],
+"cat": "Bobbleheads"
+},
+"sneak_bobblehead": {
+"t": "Sneak bobblehead",
+"uv": [
+0.7877,
+0.1542
+],
+"cat": "Bobbleheads"
+},
+"barter_bobblehead": {
+"t": "Barter bobblehead",
+"uv": [
+0.8588,
+0.2026
+],
+"cat": "Bobbleheads"
+},
+"repair_bobblehead": {
+"t": "Repair bobblehead",
+"uv": [
+0.4099,
+0.297
+],
+"cat": "Bobbleheads"
+},
+"energy_weapons_bobblehead": {
+"t": "Energy weapons bobblehead",
+"uv": [
+0.1981,
+0.4384
+],
+"cat": "Bobbleheads"
+},
+"medicine_bobblehead": {
+"t": "Medicine bobblehead",
+"uv": [
+0.398,
+0.5006
+],
+"cat": "Bobbleheads"
+},
+"intelligence_bobblehead": {
+"t": "Intelligence bobblehead",
+"uv": [
+0.5218,
+0.4994
+],
+"cat": "Bobbleheads"
+},
+"melee_bobblehead": {
+"t": "Melee bobblehead",
+"uv": [
+0.5542,
+0.5068
+],
+"cat": "Bobbleheads"
+},
+"speech_bobblehead": {
+"t": "Speech bobblehead",
+"uv": [
+0.5995,
+0.479
+],
+"cat": "Bobbleheads"
+},
+"strength_bobblehead": {
+"t": "Strength bobblehead",
+"uv": [
+0.6104,
+0.4421
+],
+"cat": "Bobbleheads"
+},
+"lock_picking_bobblehead": {
+"t": "Lock picking bobblehead",
+"uv": [
+0.6358,
+0.3994
+],
+"cat": "Bobbleheads"
+},
+"big_guns_bobblehead": {
+"t": "Big guns bobblehead",
+"uv": [
+0.3561,
+0.7497
+],
+"cat": "Bobbleheads"
+},
+"small_guns_bobblehead": {
+"t": "Small guns bobblehead",
+"uv": [
+0.4847,
+0.7084
+],
+"cat": "Bobbleheads"
+},
+"unarmed_bobblehead": {
+"t": "Unarmed bobblehead",
+"uv": [
+0.6831,
+0.6796
+],
+"cat": "Bobbleheads"
+},
+"endurance_bobblehead": {
+"t": "Endurance bobblehead",
+"uv": [
+0.6915,
+0.76
+],
+"cat": "Bobbleheads"
+},
+"agility_bobblehead": {
+"t": "Agility bobblehead",
+"uv": [
+0.7687,
+0.7304
+],
+"cat": "Bobbleheads"
+},
+"luck_bobblehead": {
+"t": "Luck bobblehead",
+"uv": [
+0.8229,
+0.6364
+],
+"cat": "Bobbleheads"
+}
+}

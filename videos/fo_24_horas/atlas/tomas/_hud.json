@@ -1,0 +1,1086 @@
+{
+ "T1": [
+  {
+   "tipo": "zona",
+   "t": 6.813,
+   "texto": "UTAH · ZION"
+  },
+  {
+   "tipo": "anio",
+   "t": 6.813,
+   "valor": "23-OCT-2077"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "camion",
+   "t0": 11.073,
+   "t1": 17.273,
+   "titulo": "RANDALL CLARK",
+   "sub": "SOLDADO DE PERMISO"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 19.673,
+   "t1": 26.531,
+   "texto": "PULSO ELECTROMAGNÉTICO",
+   "sub": "MOTORES APAGADOS",
+   "xy": [
+    960,
+    170
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "auto",
+   "t0": 21.933,
+   "t1": 26.531,
+   "titulo": "EL AUTO DE AL LADO",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "camion",
+   "t0": 14.573,
+   "t1": 17.872999999999998,
+   "titulo": "CARRETERA DE UTAH",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "reticula",
+   "t0": 23.711,
+   "t1": 30.311
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "randall",
+   "t0": 26.631,
+   "t1": 32.431,
+   "titulo": "MIRA AL SUR",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 30.311,
+   "t1": 32.931,
+   "texto": "7 MINUTOS",
+   "sub": "MIRANDO AL SUR",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 32.131,
+   "t1": 32.64,
+   "de": 0,
+   "a": 1,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 32.64,
+   "t1": 33.149,
+   "de": 1,
+   "a": 2,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 33.149,
+   "t1": 33.658,
+   "de": 2,
+   "a": 3,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 33.658,
+   "t1": 34.167,
+   "de": 3,
+   "a": 4,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 34.167,
+   "t1": 34.676,
+   "de": 4,
+   "a": 5,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 34.676,
+   "t1": 35.186,
+   "de": 5,
+   "a": 6,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 35.186,
+   "t1": 35.695,
+   "de": 6,
+   "a": 7,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 35.695,
+   "t1": 36.204,
+   "de": 7,
+   "a": 8,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 36.204,
+   "t1": 36.713,
+   "de": 8,
+   "a": 9,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 36.713,
+   "t1": 37.222,
+   "de": 9,
+   "a": 10,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 37.222,
+   "t1": 37.731,
+   "de": 10,
+   "a": 11,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 37.731,
+   "t1": 40.089,
+   "de": 11,
+   "a": 12,
+   "etiqueta": "DESTELLOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 35.471,
+   "t1": 38.631,
+   "texto": "+18 s",
+   "sub": "LUZ PRIMERO · TEMBLOR DESPUÉS",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 37.931,
+   "t1": 40.089,
+   "l1": "TEMBLOR",
+   "l2": "×12",
+   "color": "#ffb347",
+   "xy": [
+    300,
+    820
+   ],
+   "giro": -8
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "randall",
+   "t0": 41.289,
+   "t1": 42.649,
+   "titulo": "5 DÍAS A PIE",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "diario",
+   "t0": 42.749,
+   "t1": 46.629000000000005,
+   "titulo": "CUEVA DE ROCA CAÍDA",
+   "sub": "EL DIARIO DE RANDALL"
+  }
+ ],
+ "T2": [
+  {
+   "tipo": "zona",
+   "t": 116.375,
+   "texto": "MOJAVE · BLACK MOUNTAIN"
+  },
+  {
+   "tipo": "anio",
+   "t": 116.375,
+   "valor": "23-OCT-2077 · 09:47"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bm",
+   "t0": 119.475,
+   "t1": 121.175,
+   "titulo": "BLACK MOUNTAIN",
+   "sub": "ESTACIÓN DE RADAR"
+  },
+  {
+   "tipo": "terminal",
+   "t0": 122.275,
+   "t1": 137.418,
+   "xy": [
+    80,
+    610
+   ],
+   "ancho": 860,
+   "titulo": "ROBCO TERMLINK · REGISTRO DEL PERSONAL",
+   "lineas": [
+    [
+     124.975,
+     "DIOS MÍO, ESTÁ PASANDO DE VERDAD."
+    ],
+    [
+     128.295,
+     "LANZAMIENTOS POR TODAS PARTES."
+    ],
+    [
+     130.875,
+     "PRIMER IMPACTO EN 2 MIN."
+    ]
+   ],
+   "rojo": 2
+  },
+  {
+   "tipo": "contador",
+   "t0": 132.29500000000002,
+   "t1": 133.73499999999999,
+   "de": 120,
+   "a": 0,
+   "etiqueta": "SEGUNDOS PARA EL IMPACTO",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sombra",
+   "t0": 142.078,
+   "t1": 143.278,
+   "titulo": "A SALVO",
+   "sub": "LA SOMBRA DE LA MONTAÑA",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "terminal",
+   "t0": 137.418,
+   "t1": 147.298,
+   "xy": [
+    80,
+    610
+   ],
+   "ancho": 860,
+   "titulo": "ROBCO TERMLINK · REGISTRO SIGUIENTE",
+   "lineas": [
+    [
+     137.618,
+     "APENAS PUEDO ESCRIBIR."
+    ],
+    [
+     139.698,
+     "LA MONTAÑA NOS PROTEGIÓ."
+    ],
+    [
+     142.97799999999998,
+     "DEMASIADA RADIACIÓN"
+    ],
+    [
+     145.35799999999998,
+     "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+    ]
+   ],
+   "rojo": 3,
+   "color_orden": "#ff6a4a"
+  },
+  {
+   "tipo": "sello",
+   "t0": 146.99800000000002,
+   "t1": 148.591,
+   "l1": "FIN DEL",
+   "l2": "REGISTRO",
+   "color": "#c0302a",
+   "xy": [
+    1500,
+    820
+   ],
+   "giro": -8
+  }
+ ],
+ "T3": [
+  {
+   "tipo": "zona",
+   "t": 148.203,
+   "texto": "MOJAVE · NELLIS"
+  },
+  {
+   "tipo": "anio",
+   "t": 148.203,
+   "valor": "23-OCT-2077"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nellis",
+   "t0": 149.163,
+   "t1": 150.243,
+   "titulo": "BASE AÉREA NELLIS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "caza",
+   "t0": 150.543,
+   "t1": 150.90300000000002,
+   "titulo": "CAZA",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bombardero",
+   "t0": 151.103,
+   "t1": 153.603,
+   "titulo": "BOMBARDERO",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "contador",
+   "t0": 153.503,
+   "t1": 156.343,
+   "de": 2,
+   "a": 0,
+   "etiqueta": "REGRESARON",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "clark",
+   "t0": 158.88299999999998,
+   "t1": 164.554,
+   "titulo": "CLARK FIELD",
+   "sub": "PLANTA DE ENERGÍA · FUGA RADIACTIVA"
+  },
+  {
+   "tipo": "zona",
+   "t": 164.854,
+   "texto": "MOJAVE · LAS VEGAS"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 168.454,
+   "t1": 171.494,
+   "texto": "DEFENSAS DE LA CIUDAD",
+   "sub": "DERRIBAN CASI TODO",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gente",
+   "t0": 171.694,
+   "t1": 175.222,
+   "titulo": "A CELEBRAR",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 175.62199999999999,
+   "t1": 181.442,
+   "texto": "LLUVIA RADIACTIVA",
+   "sub": "DE TODAS LAS BOMBAS DE ALREDEDOR",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gente",
+   "t0": 181.24200000000002,
+   "t1": 181.90200000000002,
+   "titulo": "LOS QUE CELEBRABAN",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "sello",
+   "t0": 182.002,
+   "t1": 185.002,
+   "l1": "MURIERON",
+   "l2": "IGUAL",
+   "color": "#c0302a",
+   "xy": [
+    300,
+    820
+   ],
+   "giro": -8
+  }
+ ],
+ "T4": [
+  {
+   "tipo": "zona",
+   "t": 224.885,
+   "texto": "YERMO CAPITAL · WASHINGTON"
+  },
+  {
+   "tipo": "anio",
+   "t": 224.885,
+   "valor": "23-OCT-2077"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "padre",
+   "t0": 225.425,
+   "t1": 230.04500000000002,
+   "titulo": "EL PADRE DE CAROL",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "refugio",
+   "t0": 228.525,
+   "t1": 230.04500000000002,
+   "titulo": "REFUGIO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sombra",
+   "t0": 234.26500000000001,
+   "t1": 237.685,
+   "titulo": "SU SOMBRA",
+   "sub": "MARCADA EN EL CONCRETO",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "contador",
+   "t0": 237.78500000000003,
+   "t1": 241.60299999999998,
+   "de": 0,
+   "a": 12,
+   "etiqueta": "SEMANAS ARDIENDO",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "fort",
+   "t0": 241.903,
+   "t1": 249.103,
+   "titulo": "FORT BANNISTER",
+   "sub": "BLANCO PRIORITARIO"
+  },
+  {
+   "tipo": "contador",
+   "t0": 247.163,
+   "t1": 249.303,
+   "de": 0,
+   "a": 3,
+   "etiqueta": "IMPACTOS DIRECTOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "crater",
+   "t0": 251.083,
+   "t1": 252.233,
+   "titulo": "CRÁTER",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "germantown",
+   "t0": 252.633,
+   "t1": 259.793,
+   "titulo": "GERMANTOWN",
+   "sub": "UNIDAD SANITARIA"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 259.893,
+   "t1": 263.693,
+   "texto": "A LAS ENFERMERAS",
+   "sub": "NO SE LO DIJERON",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "t0": 263.79299999999995,
+   "t1": 271.773,
+   "xy": [
+    80,
+    610
+   ],
+   "ancho": 760,
+   "titulo": "ROBCO TERMLINK · UNIDAD SANITARIA",
+   "lineas": [
+    [
+     266.173,
+     "ESTO NO PUEDE HABER PASADO."
+    ],
+    [
+     268.213,
+     "ALCANZARON WASHINGTON."
+    ],
+    [
+     270.39300000000003,
+     "MÁS BOMBAS."
+    ]
+   ],
+   "rojo": 2
+  }
+ ],
+ "T5": [
+  {
+   "tipo": "zona",
+   "t": 343.73400000000004,
+   "texto": "COMMONWEALTH · BOSTON"
+  },
+  {
+   "tipo": "anio",
+   "t": 343.73400000000004,
+   "valor": "23-OCT-2077"
+  },
+  {
+   "tipo": "tachon",
+   "t0": 345.974,
+   "t1": 353.771,
+   "falso": "ESTADIO FENWAY",
+   "sub": "SERIE MUNDIAL · JUEGO 7",
+   "tacha": 350.734,
+   "real": "DIAMOND CITY",
+   "color": "#ffd38a",
+   "xy": [
+    1500,
+    300
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "f65",
+   "t0": 356.651,
+   "t1": 363.951,
+   "titulo": "VUELO 1665",
+   "sub": "«¿QUÉ DEMONIOS ES ESO?»"
+  },
+  {
+   "tipo": "brujula",
+   "t0": 361.911,
+   "t1": 366.52000000000004,
+   "de": 200,
+   "a": 0,
+   "t_giro": 363.851,
+   "marca": "N",
+   "xy": [
+    960,
+    940
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "museo",
+   "t0": 366.72,
+   "t1": 367.7,
+   "titulo": "CONCORD",
+   "sub": "MUSEO DE LA LIBERTAD"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 372.38,
+   "t1": 375.48,
+   "texto": "PULSO ELECTROMAGNÉTICO",
+   "sub": "EL VERTIBIRD SE ESTRELLA",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 376.46000000000004,
+   "t1": 381.877,
+   "de": 2077,
+   "a": 2287,
+   "etiqueta": "AÑO",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "vertibird",
+   "t0": 380.03999999999996,
+   "t1": 381.97700000000003,
+   "titulo": "TU PRIMERA SERVOARMADURA",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "contador",
+   "t0": 381.97700000000003,
+   "t1": 392.777,
+   "de": 1,
+   "a": 2,
+   "etiqueta": "DÍA",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "museo",
+   "t0": 389.977,
+   "t1": 392.67699999999996,
+   "titulo": "4 MUERTOS",
+   "sub": "COPILOTO · PILOTO · 2 SOLDADOS",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 396.877,
+   "t1": 401.99699999999996,
+   "texto": "«SI ESE CONCEPTO",
+   "sub": "TODAVÍA EXISTE»",
+   "xy": [
+    1640,
+    330
+   ]
+  }
+ ],
+ "T6": [
+  {
+   "tipo": "zona",
+   "t": 271.45000000000005,
+   "texto": "YERMO CAPITAL · LAMPLIGHT"
+  },
+  {
+   "tipo": "anio",
+   "t": 271.45000000000005,
+   "valor": "23-OCT-2077"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lamplight",
+   "t0": 275.13,
+   "t1": 279.19,
+   "titulo": "CAVERNAS DE LAMPLIGHT",
+   "sub": "EXCURSIÓN ESCOLAR"
+  },
+  {
+   "tipo": "contador",
+   "t0": 279.19,
+   "t1": 284.23,
+   "de": 0,
+   "a": 82,
+   "etiqueta": "NIÑOS",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ninos",
+   "t0": 281.84999999999997,
+   "t1": 284.13,
+   "titulo": "RECOGEN PARA IRSE",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 285.75,
+   "t1": 286.931,
+   "texto": "SIN LUZ",
+   "sub": "LA CUEVA TEMBLÓ",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ninos",
+   "t0": 286.931,
+   "t1": 291.231,
+   "titulo": "EL MAESTRO SALE",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "sello",
+   "t0": 291.33099999999996,
+   "t1": 292.611,
+   "l1": "«NUBES»",
+   "l2": "UNA SOLA PALABRA",
+   "color": "#ffb347",
+   "xy": [
+    1450,
+    820
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "zona",
+   "t": 296.288,
+   "texto": "RUMBO A POINT LOOKOUT"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 297.688,
+   "t1": 301.548,
+   "texto": "PILOTO DE LA MARINA",
+   "sub": "DESTELLOS EN EL HORIZONTE",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 301.548,
+   "t1": 303.148,
+   "de": 12,
+   "a": 0,
+   "etiqueta": "COMBUSTIBLE %",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 303.048,
+   "t1": 304.868,
+   "de": 100,
+   "a": 0,
+   "etiqueta": "VISIBILIDAD %",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "terminal",
+   "t0": 304.668,
+   "t1": 309.988,
+   "xy": [
+    80,
+    650
+   ],
+   "ancho": 760,
+   "titulo": "CAJA NEGRA · ARMADA",
+   "lineas": [
+    [
+     307.428,
+     "ESTOY CIEGO AQUÍ AFUERA."
+    ]
+   ],
+   "rojo": 0,
+   "color_orden": "#9fe8ff"
+  }
+ ],
+ "T7": [
+  {
+   "tipo": "zona",
+   "t": 698.955,
+   "texto": "UTAH · ZION"
+  },
+  {
+   "tipo": "anio",
+   "t": 698.955,
+   "valor": "OCT-NOV 2077"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "randall",
+   "t0": 700.5749999999999,
+   "t1": 702.995,
+   "titulo": "RANDALL CLARK",
+   "sub": "A PIE HASTA ZION",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 706.375,
+   "t1": 710.5089999999999,
+   "texto": "SU ESPOSA Y SU HIJO",
+   "sub": "EN EL PRIMER DESTELLO",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 710.6089999999999,
+   "t1": 713.5889999999999,
+   "texto": "LA CONFESIÓN",
+   "sub": "LO QUE PASÓ EN LA CARRETERA",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 717.1089999999999,
+   "t1": 720.7489999999999,
+   "texto": "«VOY POR AYUDA»",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 720.8489999999999,
+   "t1": 723.409,
+   "texto": "LES AHORRÓ",
+   "sub": "LO QUE VENÍA",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 699.355,
+   "t1": 704.495,
+   "de": 1,
+   "a": 6,
+   "etiqueta": "DÍA",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "carta",
+   "t0": 705.895,
+   "t1": 710.6089999999999,
+   "titulo": "CARTA A SU ESPOSA",
+   "sub": "DÍA 6"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "auto",
+   "t0": 713.789,
+   "t1": 723.409,
+   "titulo": "LOS DOS ANCIANOS",
+   "sub": "CIEGOS",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "sello",
+   "t0": 723.509,
+   "t1": 725.4300000000001,
+   "l1": "UNA SOLA",
+   "l2": "BALA",
+   "color": "#c0302a",
+   "xy": [
+    1500,
+    820
+   ],
+   "giro": -8
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "carta",
+   "t0": 727.75,
+   "t1": 737.5749999999999,
+   "titulo": "EL EQUIPO DE LOS GEÓLOGOS",
+   "sub": "LO DEJARON TODO"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 729.0699999999999,
+   "t1": 733.8100000000001,
+   "texto": "SE FUERON",
+   "sub": "AL CAER LAS BOMBAS",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 733.9100000000001,
+   "t1": 736.315,
+   "texto": "«TENÍAN FAMILIAS",
+   "sub": "A LAS QUE VOLVER»",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 736.415,
+   "t1": 747.06,
+   "de": 8,
+   "a": 10,
+   "etiqueta": "DÍA",
+   "xy": [
+    1640,
+    200
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 737.775,
+   "t1": 739.875,
+   "texto": "LLUVIA NEGRA",
+   "sub": "DÍA 8",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "geiger",
+   "t0": 743.115,
+   "t1": 748.5999999999999,
+   "titulo": "AGUA DEL FONDO",
+   "sub": "EMBOTELLADA",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "cota",
+   "t0": 748.8,
+   "t1": 753.2,
+   "de": "geiger",
+   "a": "letal",
+   "texto": "4,5 m · LETAL",
+   "color": "#ff5a3a"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 753.1,
+   "t1": 757.3599999999999,
+   "texto": "O BAJA LA RADIACIÓN",
+   "sub": "ANTES DE QUE SE ACABE EL AGUA",
+   "xy": [
+    1640,
+    330
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 757.4599999999999,
+   "t1": 761.606,
+   "l1": "O NUNCA",
+   "l2": "SALE",
+   "color": "#c0302a",
+   "xy": [
+    1500,
+    820
+   ],
+   "giro": -8
+  },
+  {
+   "tipo": "zona",
+   "t": 761.806,
+   "texto": "ZION · NACIÓN NAVAJO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cabm",
+   "t0": 761.806,
+   "t1": 765.086,
+   "titulo": "NACIÓN NAVAJO",
+   "sub": "TURISTAS VARADOS"
+  },
+  {
+   "tipo": "mezcla",
+   "t0": 765.1859999999999,
+   "t1": 774.3259999999999,
+   "a": "TURISTAS EXTRANJEROS",
+   "b": "NAVAJOS",
+   "t_a": 765.386,
+   "t_b": 767.426,
+   "resultado": "CABALLOS MUERTOS",
+   "sobre": "cabm",
+   "color": "#ffd38a"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 774.526,
+   "t1": 779.2579999999999,
+   "texto": "INGLÉS · NAVAJO · ALEMÁN",
+   "sub": "SU IDIOMA",
+   "xy": [
+    1640,
+    330
+   ]
+  }
+ ]
+}

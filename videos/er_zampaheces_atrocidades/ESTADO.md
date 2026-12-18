@@ -3,7 +3,7 @@
 - canal: runa_caida · meta: dom 20-dic-2026 12:00 CDMX (2026-12-20T18:00Z; el canal se queda sin video ese día)
 - estilo: secuencia_yt + Kit Atlas 3D 20-30 % → docs/estilo_secuencia_yt.md § Runa · docs/estilo_atlas3d.md · ejemplo: videos/er_bayle_atrocidades/
 - etapa: ✅ SUBIDO https://youtu.be/sg9Nw1s9pek privado, programado dom 20-dic 12:00 CDMX · anuncios ACTIVADOS + cuestionario «Adecuado»
-- siguiente: MID-ROLL en Studio cuando termine la SD → `fab.py yt monetizado sg9Nw1s9pek` · PANTALLA FINAL en Studio (el «Importar de un vídeo» salió vacío el 18-dic: reintentar desde Bayle 1g8L3U0duI0)
+- siguiente: nada en Studio (anuncios + MID-ROLL + pantalla final + idiomas + A/B listos) · métricas a 48 h tras publicarse (dom 20-dic) y ganador del A/B de miniatura
 
 ## Sesiones (plan de tramos · «continúa el video er_zampaheces_atrocidades» retoma aquí · protocolo docs/sesiones.md)
 - alias: «el del Zampaheces», «el de Runa», «er_zampaheces_atrocidades»
@@ -41,6 +41,8 @@
 - ✅ 18-dic ~11:00: MASTER 20:50 (1250 s con pantalla final; −14,1 LUFS; voz/fondo 13,7 dB) · verificar OK (congelados = pantalla final; «franjas» 1083-1091 = escena oscura de la runa) · scene-127 con recorte_por (subtítulo «No... I am... the Dung Eater») y tramo 1081-1098 rehecho · `_citas_mezcla.py` → previews/citas_audio.mp3: 5 citas oídas en la mezcla final; el «¡Gracias por ver el video!» de Whisper en p1b_2 = alucinación (la cola real dice «brillante de todos, en japonés…») · SUBIDO sg9Nw1s9pek · runa_caida.json + BITACORA · panel refrescado.
 
 - ✅ 18-dic ~11:40 (con Edson): miniaturas por idioma en Studio (en-US, pt-BR, ru, ar, id) → `yt miniatura_idioma` 0 pendientes · A/B «Solo miniatura» A «TÚ LO SOLTASTE» vs B «TÚ ERES ÉL» GUARDADO (arranca al salir público) · pantalla final pendiente (importar no listó videos).
+
+- ✅ 18-dic ~12:00: PANTALLA FINAL armada a mano en Studio (importar no listaba videos): «Último vídeo subido» en el marco VIDEO RECIENTE y «Mejor opción para el usuario» en RECOMENDADO PARA TI, tamaño mínimo (x 261-888 / 1038-1665, y 230-587 en 1080p) y SUSCRIBIRSE sobre el logo de la runa (x 515-811, y 619-915); 20:30-20:50. Los videos quedan 30 px más arriba que el centro del marco porque Studio no deja el círculo de suscripción más abajo de y 915 ni pegado a los videos. · MID-ROLL ✅ marcado (SD lista) → `yt monetizado`.
 
 ## Hecho
 - 18-dic: carpeta (`nuevo --secuencia --yt runa_caida`), sesión Atlas abierta.

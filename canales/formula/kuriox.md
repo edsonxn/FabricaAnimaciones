@@ -6,6 +6,14 @@
 
 Datos: `canales/metricas/ideas/kuriox.md` (×mediana del canal).
 
+## LECCIONES DE RETENCIÓN (análisis semanal §R77) — 18-dic-2026 (`canales/analisis/kuriox/2026-12-18.md`; goma n alta, el resto 270-390 vistas = confianza baja)
+- **La goma azul es el 99 % del canal en 28 d** (313 k vistas, 543 subs, Inicio 96 %); Inicio NO lleva ese público a los nuevos: les llega por la PANTALLA FINAL de la goma (útiles 40 %, chicle 59 %). → la tarjeta y la pantalla final de la goma apuntan siempre al video nuevo más afín.
+- **Anunciar una lista («diez cosas…», «doce útiles…») es el peor tramo del video** (20-24 pp/min a los 0:26-0:49); a 30 s las listas quedan en 0,41-0,49 contra 0,72-0,86 de una sola pregunta.
+- **4-6 min de UNA pregunta = 44-58 % visto; 10-15 min de lista = 20-29 %.**
+- **Tras el gancho, el MECANISMO con imagen** (chaira, tapa del BIC, esófago/estómago): gana gente. **Reglas o datos de enciclopedia** entre gancho y mecanismo echan (oxígeno «dos formas de jugar» 29 pp/min; Sol «99 % de la masa…» 51).
+- **Tarjetas de comentario con remate dentro del punto aguantan; pegadas a la bisagra «ahora abre…» echan** (Fernando/chaira 12 pp/min).
+- Medir en Studio el filtro «pista de audio» de la goma antes de invertir más en idiomas.
+
 ## FÓRMULA VIGENTE — investigación del 2026-12-11 (corregida el mismo día tras revisión)
 Fuentes: `yt metricas kuriox 90` → `canales/metricas/kuriox_2026-12-11.json` · `fab.py ideas kuriox --actualizar` (el de fuera era
 del 8-oct) → `canales/metricas/ideas/kuriox.{md,json}` · `yt comentarios kuriox` → `canales/comentarios/kuriox.json` (110 en 21 días:

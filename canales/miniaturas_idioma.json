@@ -61,7 +61,9 @@
     "t_menos_cero": [
       "en"
     ],
-    "radio_yermo": []
+    "radio_yermo": [
+      "en"
+    ]
   },
   "3eZypEU_MiY": {
     "video": "wow_raros_20_50",
@@ -203,7 +205,7 @@
     },
     "pendientes": [],
     "titulo": "15 TRUCOS para subir del 30 al 50 RÁPIDO en WoW Forever",
-    "fecha": "2026-12-16T15:00:00Z"
+    "fecha": "2026-12-16T15:00:03Z"
   },
   "rcPwVvpoLAs": {
     "video": "mc_herobrine",
@@ -219,13 +221,15 @@
   "1QC6hfh2y0s": {
     "video": "mc_herobrine",
     "canal": "mapped_in_blocks",
-    "hechas": {},
+    "hechas": {
+      "es": "2026-12-16"
+    },
     "archivos": {
       "es": "salida/miniatura_es.jpg"
     },
-    "pendientes": [
-      "es"
-    ]
+    "pendientes": [],
+    "titulo": "Herobrine Was Removed 33 Times. He Never EXISTED",
+    "fecha": "2026-12-18T15:00:00Z"
   },
   "tNMfJUquE0k": {
     "video": "fo_lugares_perturbadores",
@@ -235,6 +239,159 @@
     },
     "archivos": {
       "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Los 25 lugares más PERTURBADORES de Fallout",
+    "fecha": "2026-12-17T18:00:00Z"
+  },
+  "1L6rFFaTdPQ": {
+    "video": "tes_recompensas_nunca",
+    "canal": "cronicas_tamriel",
+    "hechas": {
+      "en-US": "2026-12-16",
+      "pt-BR": "2026-12-16",
+      "ar": "2026-12-16"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [],
+    "titulo": "15 recompensas de Skyrim que NUNCA debes tomar pronto",
+    "fecha": "2026-12-16T18:01:23Z"
+  },
+  "J_DqD2N1UB8": {
+    "video": "fo_lugares_perturbadores",
+    "canal": "radio_yermo",
+    "hechas": {
+      "en": "2026-12-17"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Los 25 lugares más PERTURBADORES de Fallout",
+    "fecha": "2026-12-17T18:00:28Z"
+  },
+  "1g8L3U0duI0": {
+    "video": "er_bayle_atrocidades",
+    "canal": "runa_caida",
+    "hechas": {
+      "en-US": "2026-12-17",
+      "pt-BR": "2026-12-17",
+      "ar": "2026-12-17",
+      "id": "2026-12-18",
+      "ru": "2026-12-18"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [],
+    "titulo": "5 atrocidades de Bayle que TÚ vengaste sin saberlo",
+    "fecha": "2026-12-17T18:00:38Z"
+  },
+  "84cjibR6U-w": {
+    "video": "wow_hardcore_reglas",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-17",
+      "pt-BR": "2026-12-17",
+      "ar": "2026-12-17"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [],
+    "titulo": "15 REGLAS para SOBREVIVIR al Hardcore de WoW Forever",
+    "fecha": "2026-12-21T15:00:00Z"
+  },
+  "UUJjjRX7ef0": {
+    "video": "tes_parejas_nunca",
+    "canal": "cronicas_tamriel",
+    "hechas": {
+      "ar": "2026-12-17",
+      "en-US": "2026-12-17",
+      "pt-BR": "2026-12-17"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [],
+    "titulo": "15 PAREJAS de Skyrim con las que NUNCA debes casarte",
+    "fecha": "2026-12-19T18:02:00Z"
+  },
+  "oQZD_IQVgAI": {
+    "video": "cod_sin_resolver",
+    "canal": "cronicas_cod",
+    "hechas": {
+      "en": "2026-12-17"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Los 20 misterios de los Zombies que NADIE ha resuelto",
+    "fecha": "2026-12-18T19:00:00Z"
+  },
+  "QSi07-6-8rU": {
+    "video": "fo_24_horas",
+    "canal": "radio_yermo",
+    "hechas": {
+      "en": "2026-12-18",
+      "pt-BR": "2026-12-18",
+      "ar": "2026-12-18"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Fallout: los primeros 100 DÍAS después de la GUERRA",
+    "fecha": "2026-12-20T18:05:00Z"
+  },
+  "l6UyI2pFVv4": {
+    "video": "borratintas",
+    "canal": "kuriox",
+    "hechas": {
+      "en-US": "2026-12-18",
+      "pt-BR": "2026-12-18",
+      "ru": "2026-12-18",
+      "ar": "2026-12-18"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt-BR.jpg",
+      "ru": "salida/miniatura_ru.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": []
+  },
+  "sg9Nw1s9pek": {
+    "video": "er_zampaheces_atrocidades",
+    "canal": "runa_caida",
+    "hechas": {
+      "en-US": "2026-12-18",
+      "pt-BR": "2026-12-18",
+      "ar": "2026-12-18",
+      "id": "2026-12-18",
+      "ru": "2026-12-18"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
     },
     "pendientes": []
   }

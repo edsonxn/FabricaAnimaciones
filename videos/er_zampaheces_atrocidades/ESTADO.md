@@ -3,7 +3,7 @@
 - canal: runa_caida · meta: dom 20-dic-2026 12:00 CDMX (2026-12-20T18:00Z; el canal se queda sin video ese día)
 - estilo: secuencia_yt + Kit Atlas 3D 20-30 % → docs/estilo_secuencia_yt.md § Runa · docs/estilo_atlas3d.md · ejemplo: videos/er_bayle_atrocidades/
 - etapa: ✅ SUBIDO https://youtu.be/sg9Nw1s9pek privado, programado dom 20-dic 12:00 CDMX · anuncios ACTIVADOS + cuestionario «Adecuado»
-- siguiente: MID-ROLL en Studio cuando termine la SD → `fab.py yt monetizado sg9Nw1s9pek` · miniaturas por idioma (en-US/pt-BR/ar/id/ru) con su clic, en tanda con las 4 de Kuriox → `yt miniatura_idioma sg9Nw1s9pek` · B en «Probar y comparar»
+- siguiente: MID-ROLL en Studio cuando termine la SD → `fab.py yt monetizado sg9Nw1s9pek` · PANTALLA FINAL en Studio (el «Importar de un vídeo» salió vacío el 18-dic: reintentar desde Bayle 1g8L3U0duI0)
 
 ## Sesiones (plan de tramos · «continúa el video er_zampaheces_atrocidades» retoma aquí · protocolo docs/sesiones.md)
 - alias: «el del Zampaheces», «el de Runa», «er_zampaheces_atrocidades»
@@ -39,6 +39,8 @@
 - ◐ 18-dic tarde: revisión de hojas (subagente: 51/70 promesas) → clips 037 (@335,5), 048 (@164), 126↔127 intercambiados, 134 = bM0oTLh2PfM@336 (rayos de la Guía de la Gracia) · 12 tarjetas `foto` con capturas reales a un lado de las tomas Atlas (horca, cuarto, semilla, Mesa, puerta de Gideon, biblioteca, Volcán, Elphael ×2, Mansión fortificada, Subsuelo, cuarto vacío) · `huele` abajo (tapaba la cabecera de T3) · camafeo Miquella con cara · mg_er: firma_sillas en 2 líneas + suelo .69, subrótulos de tregua_rota/ritual_cinco/dos_muertes más grandes y claros · promesas 45/62/37 = la tarjeta entra en la palabra (OK) · leves sin tocar: pisadas ovaladas de T7, Morgott algo oscuro · ⏳ MASTER en turno (`_master.log`: fx --sin-montaje → mezcla → video → final → verificar).
 
 - ✅ 18-dic ~11:00: MASTER 20:50 (1250 s con pantalla final; −14,1 LUFS; voz/fondo 13,7 dB) · verificar OK (congelados = pantalla final; «franjas» 1083-1091 = escena oscura de la runa) · scene-127 con recorte_por (subtítulo «No... I am... the Dung Eater») y tramo 1081-1098 rehecho · `_citas_mezcla.py` → previews/citas_audio.mp3: 5 citas oídas en la mezcla final; el «¡Gracias por ver el video!» de Whisper en p1b_2 = alucinación (la cola real dice «brillante de todos, en japonés…») · SUBIDO sg9Nw1s9pek · runa_caida.json + BITACORA · panel refrescado.
+
+- ✅ 18-dic ~11:40 (con Edson): miniaturas por idioma en Studio (en-US, pt-BR, ru, ar, id) → `yt miniatura_idioma` 0 pendientes · A/B «Solo miniatura» A «TÚ LO SOLTASTE» vs B «TÚ ERES ÉL» GUARDADO (arranca al salir público) · pantalla final pendiente (importar no listó videos).
 
 ## Hecho
 - 18-dic: carpeta (`nuevo --secuencia --yt runa_caida`), sesión Atlas abierta.

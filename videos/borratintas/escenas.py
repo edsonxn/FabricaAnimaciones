@@ -1,17 +1,41 @@
 # -*- coding: utf-8 -*-
-"""Motor SECUENCIA: aquí no se dibuja nada (el video lo arma nucleo/secuencia.py con los medios de Flow).
-Este archivo solo existe para la etapa `sfx`, que pide los efectos de cada escena: por defecto, ninguno.
-Para poner un efecto en un momento de la narración, añade eventos a SFX[id_de_escena]:
-    SFX = {"gancho": [dict(t=3.2, nombre="suspiro", vol=0.6, pan=0.0)]}      (t = segundo global del video)
-"""
-import guion
+"""El BORRATINTAS nunca borró tu tinta — largo horizontal en ACUARELA PINTADA A MANO POR CÓDIGO (kit acuarela.py).
+Un solo plano secuencia: `Mundo` dibuja el cuadro entero en función del tiempo global; cada plano_*.py cubre un tramo.
+    plano_a salón · plano_b cuaderno (respuesta) · plano_c química · plano_d puntas · plano_e historia · plano_f mitos · plano_g cierre"""
+import importlib
 
-SFX = {}
+from escena_base import Escena, TL
+
+PLANOS = []
+for nombre in ("plano_a", "plano_b", "plano_c", "plano_d", "plano_e", "plano_f", "plano_g"):
+    try:
+        PLANOS.append(importlib.import_module(nombre))
+    except ModuleNotFoundError as e:
+        if e.name != nombre:
+            raise
+PLANOS.sort(key=lambda m: getattr(m, "T_INI", 0.0))
 
 
-class _Bloque:
-    def __init__(self, e, i):
-        self.sfx = list(SFX.get(e["id"], []))
+TRANS = 0.8      # cada plano entra sobre el anterior como acuarela que se desborda
 
 
-CLASES = {e["id"]: _Bloque for e in guion.ESCENAS}
+def cuadro(t):
+    from acuarela import H, W, pr, terminar
+    from comun import desborde
+    i = 0
+    for k, p in enumerate(PLANOS):
+        if t >= getattr(p, "T_INI", 0.0):
+            i = k
+    m = PLANOS[i]
+    t0 = getattr(m, "T_INI", 0.0)
+    if i > 0 and t < t0 + TRANS and getattr(m, "DESBORDE", True):
+        return terminar(desborde(PLANOS[i - 1].cuadro_crudo(t), m.cuadro_crudo(t), pr(t, t0, t0 + TRANS), W / 2, H / 2), t)
+    return m.cuadro(t)
+
+
+class Mundo(Escena):
+    def render(self, lz, t):
+        return cuadro(t)
+
+
+CLASES = {e["id"]: Mundo for e in TL["escenas"]}

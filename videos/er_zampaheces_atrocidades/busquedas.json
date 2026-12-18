@@ -1,0 +1,735 @@
+{
+ "scene-001": {
+  "url": "https://youtu.be/Jr9Do1Cy8DU",
+  "desde": 30,
+  "_frase": "intro_0"
+ },
+ "scene-002": {
+  "url": "https://youtu.be/Jr9Do1Cy8DU",
+  "desde": 170,
+  "_frase": "intro_0"
+ },
+ "scene-003": {
+  "url": "https://youtu.be/DU1_1r3_Bqw",
+  "desde": 18,
+  "_frase": "intro_1"
+ },
+ "scene-004": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 2,
+  "_frase": "intro_1"
+ },
+ "scene-005": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 30,
+  "_frase": "intro_2"
+ },
+ "scene-006": {
+  "url": "https://youtu.be/RE73qpesBr8",
+  "desde": 322,
+  "_frase": "introb_0"
+ },
+ "scene-007": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 316,
+  "_frase": "introb_1"
+ },
+ "scene-008": {
+  "url": "https://youtu.be/EXkgbPOHKYA",
+  "desde": 52,
+  "_frase": "introb_1"
+ },
+ "scene-009": {
+  "url": "https://youtu.be/DU1_1r3_Bqw",
+  "desde": 36,
+  "_frase": "introb_2"
+ },
+ "scene-010": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 136,
+  "_frase": "introb_2"
+ },
+ "scene-011": {
+  "url": "https://youtu.be/gym23_DMc0w",
+  "desde": 72,
+  "_frase": "introc_0"
+ },
+ "scene-012": {
+  "url": "https://youtu.be/lQE8TsVov68",
+  "desde": 150,
+  "_frase": "p5_1"
+ },
+ "scene-013": {
+  "url": "https://youtu.be/lQE8TsVov68",
+  "desde": 180,
+  "_frase": "p5_1"
+ },
+ "scene-014": {
+  "url": "https://youtu.be/DU1_1r3_Bqw",
+  "desde": 4,
+  "_frase": "p5_2"
+ },
+ "scene-015": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 36,
+  "_frase": "p5_2"
+ },
+ "scene-016": {
+  "url": "https://youtu.be/DU1_1r3_Bqw",
+  "desde": 54,
+  "_frase": "p5_3"
+ },
+ "scene-017": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 52,
+  "_frase": "p5_3"
+ },
+ "scene-018": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 16,
+  "_frase": "p5_4"
+ },
+ "scene-019": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 30,
+  "_frase": "p5_4"
+ },
+ "scene-020": {
+  "url": "https://youtu.be/qI05sZUfkOg",
+  "desde": 130,
+  "_frase": "p5_5"
+ },
+ "scene-021": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 44,
+  "_frase": "p5_6"
+ },
+ "scene-022": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 166,
+  "_frase": "p5_6"
+ },
+ "scene-023": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 96,
+  "_frase": "p5_7"
+ },
+ "scene-024": {
+  "url": "https://youtu.be/gym23_DMc0w",
+  "desde": 112,
+  "_frase": "p5_7"
+ },
+ "scene-025": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 180,
+  "_frase": "p5b_0"
+ },
+ "scene-026": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 66,
+  "_frase": "p5b_0"
+ },
+ "scene-027": {
+  "url": "https://youtu.be/lQE8TsVov68",
+  "desde": 225,
+  "_frase": "p5b_1"
+ },
+ "scene-028": {
+  "url": "https://youtu.be/tcRY0hvtgw8",
+  "desde": 18,
+  "_frase": "p5b_1"
+ },
+ "scene-029": {
+  "url": "https://youtu.be/XrUwBCG1osM",
+  "desde": 6,
+  "_frase": "p5b_2"
+ },
+ "scene-030": {
+  "url": "https://youtu.be/XrUwBCG1osM",
+  "desde": 22,
+  "_frase": "p5b_2"
+ },
+ "scene-031": {
+  "url": "https://youtu.be/tcRY0hvtgw8",
+  "desde": 44,
+  "_frase": "p5b_3"
+ },
+ "scene-032": {
+  "url": "https://youtu.be/tcRY0hvtgw8",
+  "desde": 62,
+  "_frase": "p5b_4"
+ },
+ "scene-033": {
+  "url": "https://youtu.be/lQE8TsVov68",
+  "desde": 241,
+  "_frase": "p5b_4"
+ },
+ "scene-034": {
+  "url": "https://youtu.be/tcRY0hvtgw8",
+  "desde": 76,
+  "_frase": "p5b_4"
+ },
+ "scene-035": {
+  "url": "https://youtu.be/qI05sZUfkOg",
+  "desde": 24,
+  "_frase": "p4_1"
+ },
+ "scene-036": {
+  "url": "https://youtu.be/KlapvuwgmTM",
+  "desde": 24,
+  "_frase": "p4_1"
+ },
+ "scene-037": {
+  "url": "https://youtu.be/1S-b0dNWr8o",
+  "desde": 330,
+  "_frase": "p4_2",
+  "_mano": "18-dic revisión promesas: desde 335,5 → cadáver sentado + Maldición dentro de la ventana T4 (310,3-314,5); de +7,7 hay gráfico del youtuber pero queda BAJO el Atlas"
+ },
+ "scene-038": {
+  "url": "https://youtu.be/KlapvuwgmTM",
+  "desde": 148,
+  "_frase": "p4_3"
+ },
+ "scene-039": {
+  "url": "https://youtu.be/1S-b0dNWr8o",
+  "desde": 440,
+  "_frase": "p4_3"
+ },
+ "scene-040": {
+  "url": "https://youtu.be/8y8FVb9izjk",
+  "desde": 112,
+  "_frase": "p4_4"
+ },
+ "scene-041": {
+  "url": "https://youtu.be/KlapvuwgmTM",
+  "desde": 162,
+  "_frase": "p4_4"
+ },
+ "scene-042": {
+  "url": "https://youtu.be/dPTs7bb3keE",
+  "desde": 756,
+  "_frase": "p4_5"
+ },
+ "scene-043": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 585,
+  "_frase": "p4_6"
+ },
+ "scene-044": {
+  "url": "https://youtu.be/QjakOuLJlpw",
+  "desde": 160,
+  "_frase": "p4_6"
+ },
+ "scene-045": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 599,
+  "_frase": "p4_6"
+ },
+ "scene-046": {
+  "url": "https://youtu.be/Ui0cv0-m9Tw",
+  "desde": 30,
+  "_frase": "p4b_0"
+ },
+ "scene-047": {
+  "url": "https://youtu.be/Ui0cv0-m9Tw",
+  "desde": 156,
+  "_frase": "p4b_1"
+ },
+ "scene-048": {
+  "url": "https://youtu.be/1S-b0dNWr8o",
+  "desde": 160,
+  "_frase": "p4b_1",
+  "_mano": "18-dic: desde 164 → cadáver atado visible en la ventana T5 (≈409,8-411)"
+ },
+ "scene-049": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 150,
+  "_frase": "p4b_2"
+ },
+ "scene-050": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 164,
+  "_frase": "p4b_2"
+ },
+ "scene-051": {
+  "url": "https://youtu.be/1S-b0dNWr8o",
+  "desde": 372,
+  "_frase": "p4b_3"
+ },
+ "scene-052": {
+  "url": "https://youtu.be/dPTs7bb3keE",
+  "desde": 710,
+  "_frase": "p4b_3"
+ },
+ "scene-053": {
+  "url": "https://youtu.be/KlapvuwgmTM",
+  "desde": 84,
+  "_frase": "p4b_4"
+ },
+ "scene-054": {
+  "url": "https://youtu.be/KlapvuwgmTM",
+  "desde": 98,
+  "_frase": "p4b_4"
+ },
+ "scene-055": {
+  "url": "https://youtu.be/1S-b0dNWr8o",
+  "desde": 204,
+  "_frase": "p4b_5"
+ },
+ "scene-056": {
+  "url": "https://youtu.be/1S-b0dNWr8o",
+  "desde": 218,
+  "_frase": "p4b_5"
+ },
+ "scene-057": {
+  "url": "https://youtu.be/QjakOuLJlpw",
+  "desde": 676,
+  "_frase": "p3_1"
+ },
+ "scene-058": {
+  "url": "https://youtu.be/QjakOuLJlpw",
+  "desde": 520,
+  "_frase": "p3_1"
+ },
+ "scene-059": {
+  "url": "https://youtu.be/RE73qpesBr8",
+  "desde": 255,
+  "_frase": "p3_1"
+ },
+ "scene-060": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 312,
+  "_frase": "p3_2"
+ },
+ "scene-061": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 332,
+  "_frase": "p3_3",
+  "_mano": true,
+  "_nota": "R71 18-dic: otra toma de la celda (061/064/065 eran el mismo plano oscuro de Stratek)"
+ },
+ "scene-062": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 346,
+  "_frase": "p3_4"
+ },
+ "scene-063": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 360,
+  "_frase": "p3_4"
+ },
+ "scene-064": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 118,
+  "_frase": "p3_5"
+ },
+ "scene-065": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 132,
+  "_frase": "p3_6"
+ },
+ "scene-066": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 340,
+  "_frase": "p3_6"
+ },
+ "scene-067": {
+  "url": "https://youtu.be/RE73qpesBr8",
+  "desde": 340,
+  "_frase": "p3b_0"
+ },
+ "scene-068": {
+  "url": "https://youtu.be/HmRTNqqbdm8",
+  "desde": 10,
+  "_frase": "p3b_1"
+ },
+ "scene-069": {
+  "url": "https://youtu.be/XrUwBCG1osM",
+  "desde": 48,
+  "_frase": "p3b_1"
+ },
+ "scene-070": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 374.6,
+  "_frase": "p3b_2",
+  "_mano": true,
+  "_nota": "R71 18-dic: tramo limpio 374,6-383 (rótulos azules antes y después) estirado ×1,15 a mano con ffmpeg; NO volver a bajar"
+ },
+ "scene-071": {
+  "url": "https://youtu.be/RE73qpesBr8",
+  "desde": 433,
+  "_frase": "p3b_3"
+ },
+ "scene-072": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 630,
+  "_frase": "p3b_4"
+ },
+ "scene-073": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 660,
+  "_frase": "p3b_4"
+ },
+ "scene-074": {
+  "url": "https://youtu.be/RE73qpesBr8",
+  "desde": 492,
+  "_frase": "p3b_4"
+ },
+ "scene-075": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 606,
+  "_frase": "p3b_5"
+ },
+ "scene-076": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 462,
+  "_frase": "p3b_5"
+ },
+ "scene-077": {
+  "url": "https://youtu.be/LfWB-veFC6M",
+  "desde": 3,
+  "_frase": "p3b_5",
+  "_mano": true,
+  "_nota": "R71 18-dic: descripción de la Espada de Milos en el menú; el 620 era el cierre «Thanks for watching»"
+ },
+ "scene-078": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 482,
+  "_frase": "p3c_0"
+ },
+ "scene-079": {
+  "url": "https://youtu.be/dPTs7bb3keE",
+  "desde": 478,
+  "_frase": "p3c_0"
+ },
+ "scene-080": {
+  "url": "https://youtu.be/RE73qpesBr8",
+  "desde": 372,
+  "_frase": "p3c_1"
+ },
+ "scene-081": {
+  "url": "https://youtu.be/vk-B3BvNtYE",
+  "desde": 388,
+  "_frase": "p3c_1"
+ },
+ "scene-082": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 340,
+  "_frase": "p3c_2"
+ },
+ "scene-083": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 105,
+  "_frase": "p2_1"
+ },
+ "scene-084": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 60,
+  "_frase": "p2_1"
+ },
+ "scene-085": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 180,
+  "_frase": "p2_1"
+ },
+ "scene-086": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 355,
+  "_frase": "p2_2"
+ },
+ "scene-087": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 192,
+  "_frase": "p2_3"
+ },
+ "scene-088": {
+  "url": "https://youtu.be/dPTs7bb3keE",
+  "desde": 300,
+  "_frase": "p2_3"
+ },
+ "scene-089": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 220,
+  "_frase": "p2_4"
+ },
+ "scene-090": {
+  "url": "https://youtu.be/dPTs7bb3keE",
+  "desde": 318,
+  "_frase": "p2_4"
+ },
+ "scene-091": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 234,
+  "_frase": "p2_4"
+ },
+ "scene-092": {
+  "url": "https://youtu.be/dPTs7bb3keE",
+  "desde": 332,
+  "_frase": "p2_5"
+ },
+ "scene-093": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 250,
+  "_frase": "p2b_0"
+ },
+ "scene-094": {
+  "url": "https://youtu.be/KYPEkMo4O2I",
+  "desde": 95,
+  "_frase": "p2b_0",
+  "_mano": true,
+  "_nota": "R69 18-dic: Trasno avisa en el foso; el 264 ya era Trasno atado (spoiler y repetido con 096)"
+ },
+ "scene-095": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 509,
+  "_frase": "p2b_1"
+ },
+ "scene-096": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 264,
+  "_frase": "p2b_2"
+ },
+ "scene-097": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 524,
+  "_frase": "p2b_2"
+ },
+ "scene-098": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 280,
+  "_frase": "p2b_3"
+ },
+ "scene-099": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 538,
+  "_frase": "p2b_4"
+ },
+ "scene-100": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 552,
+  "_frase": "p2b_4"
+ },
+ "scene-101": {
+  "url": "https://youtu.be/dPTs7bb3keE",
+  "desde": 462,
+  "_frase": "p2b_5"
+ },
+ "scene-102": {
+  "url": "https://youtu.be/J6DKrhkFPkE",
+  "desde": 293,
+  "_frase": "p2b_5"
+ },
+ "scene-103": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 100,
+  "_frase": "p2c_0"
+ },
+ "scene-104": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 250,
+  "_frase": "p2c_0"
+ },
+ "scene-105": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 742,
+  "_frase": "p2c_1"
+ },
+ "scene-106": {
+  "url": "https://youtu.be/0nfl7YdCNyM",
+  "desde": 120,
+  "_frase": "p2c_2"
+ },
+ "scene-107": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 200,
+  "_frase": "p2c_2"
+ },
+ "scene-108": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 580,
+  "_frase": "p1_1"
+ },
+ "scene-109": {
+  "url": "https://youtu.be/i168uutG3MQ",
+  "desde": 594,
+  "_frase": "p1_1"
+ },
+ "scene-110": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 168,
+  "_frase": "p1_2"
+ },
+ "scene-111": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 526.0,
+  "_frase": "p1_2",
+  "_mano": true
+ },
+ "scene-112": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 182,
+  "_frase": "p1_2"
+ },
+ "scene-113": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 184,
+  "_frase": "p1_3"
+ },
+ "scene-114": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 198,
+  "_frase": "p1_4"
+ },
+ "scene-115": {
+  "url": "https://youtu.be/gym23_DMc0w",
+  "desde": 186,
+  "_frase": "p1_4"
+ },
+ "scene-116": {
+  "url": "https://youtu.be/gym23_DMc0w",
+  "desde": 356,
+  "_frase": "p1_5"
+ },
+ "scene-117": {
+  "url": "https://youtu.be/EXkgbPOHKYA",
+  "desde": 84,
+  "_frase": "p1_5"
+ },
+ "scene-118": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 800,
+  "_frase": "p1_6"
+ },
+ "scene-119": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 262,
+  "_frase": "p1_7"
+ },
+ "scene-120": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 830,
+  "_frase": "p1_7"
+ },
+ "scene-121": {
+  "url": "https://youtu.be/9aU45-MH2wE",
+  "desde": 975,
+  "_frase": "cierre_0"
+ },
+ "scene-122": {
+  "url": "https://youtu.be/2GDpNm9gAT4",
+  "desde": 600,
+  "_frase": "cierre_0"
+ },
+ "scene-123": {
+  "url": "https://youtu.be/9aU45-MH2wE",
+  "desde": 989,
+  "_frase": "cierre_0"
+ },
+ "scene-124": {
+  "url": "https://youtu.be/9aU45-MH2wE",
+  "desde": 450,
+  "_frase": "cierre_1"
+ },
+ "scene-125": {
+  "url": "https://youtu.be/2GDpNm9gAT4",
+  "desde": 300,
+  "_frase": "cierre_1"
+ },
+ "scene-126": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 382,
+  "_frase": "p1b_0",
+  "_mano": "18-dic: intercambiado con 127 → muere en la silla justo en «muere en la silla»"
+ },
+ "scene-127": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 878,
+  "_frase": "p1b_0",
+  "_mano": "18-dic: intercambiado con 126 → aviso de la Runa en «te deja la Runa reparadora»"
+ },
+ "scene-128": {
+  "url": "https://youtu.be/bw8DGGl7pdw",
+  "desde": 6,
+  "_frase": "p1b_1"
+ },
+ "scene-129": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 942,
+  "_frase": "p1b_1",
+  "_mano": true
+ },
+ "scene-130": {
+  "url": "https://youtu.be/cEw6iMyL0pc",
+  "desde": 222,
+  "_frase": "p1b_2"
+ },
+ "scene-131": {
+  "url": "https://youtu.be/gym23_DMc0w",
+  "desde": 150,
+  "_frase": "p1b_2"
+ },
+ "scene-132": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 570,
+  "_frase": "p1b_2"
+ },
+ "scene-133": {
+  "url": "https://youtu.be/Jr9Do1Cy8DU",
+  "desde": 196,
+  "_frase": "p1b_3"
+ },
+ "scene-134": {
+  "url": "https://youtu.be/bw8DGGl7pdw",
+  "desde": 84,
+  "_frase": "p1b_3",
+  "_mano": "18-dic: bM0oTLh2PfM@336 (TheGuideofAmon, sin comentarios) → rayos dorados de la Guía de la Gracia + tutorial del juego"
+ },
+ "scene-135": {
+  "url": "https://youtu.be/EXkgbPOHKYA",
+  "desde": 132,
+  "_frase": "p1b_4"
+ },
+ "scene-136": {
+  "url": "https://youtu.be/gym23_DMc0w",
+  "desde": 404,
+  "_frase": "p1b_4"
+ },
+ "scene-137": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 906,
+  "_frase": "p1b_5"
+ },
+ "scene-138": {
+  "url": "https://youtu.be/LfWB-veFC6M",
+  "desde": 170,
+  "_frase": "p1b_5",
+  "_mano": true,
+  "_nota": "R71 18-dic: armadura de augurio puesta, sin el logo DPJ"
+ },
+ "scene-139": {
+  "url": "https://youtu.be/XrUwBCG1osM",
+  "desde": 80,
+  "_frase": "p1b_6"
+ },
+ "scene-140": {
+  "url": "https://youtu.be/XrUwBCG1osM",
+  "desde": 87.0,
+  "_frase": "p1b_6",
+  "_mano": true
+ },
+ "scene-141": {
+  "url": "https://youtu.be/WDSHsCNNYSk",
+  "desde": 1250,
+  "_frase": "p1b_7"
+ },
+ "scene-142": {
+  "url": "https://youtu.be/gym23_DMc0w",
+  "desde": 370,
+  "_frase": "p1b_8"
+ },
+ "scene-143": {
+  "url": "https://youtu.be/E5d9g9hIeFU",
+  "desde": 640,
+  "_frase": "p1b_8"
+ }
+}

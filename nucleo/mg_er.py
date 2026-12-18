@@ -86,6 +86,13 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
                                                  ramas; abajo late el pulso: sigue vivo
   linea_perdida(versiones, falta, remate)        el mismo texto del juego en tres idiomas; la última línea que falta en la 1.ª
                                                  columna late como hueco rojo y cae el sello «No aparece»
+  precio_traicion(izq, der, remate)              dos probetas de runas que suben hasta la cifra REAL de cada jefe; la razón
+                                                 «×1,75» y el remate en carmín (er_bayle_atrocidades, 16-dic-2026)
+  flores_caidos(n, lema, recoge)                 silueta del pico con magma; guerreros que suben y caen y donde caen brota una
+                                                 Flor cálida; «Tú» sube y las arranca (contador n/n)
+  encargo(eslabones, remate, sello)              cadena de manos (retratos) por la que viaja una brasa; sello «SÍ» sobre «Tú»
+  algun_dia(cita, repite, remate, icono)         el Corazón (ícono real) late en un anillo de brasas que se apaga línea a línea
+                                                 de la cita y se queda en UN segmento temblando: nunca llega a cero
 """
 import math
 
@@ -114,8 +121,31 @@ def _eo(u):
     return 1 - (1 - u) ** 3
 
 
+def _es_cjk(c):
+    """16-dic-2026 (er_bayle: «暴君» salía en cuadritos, §R72): Garamond no trae kanji/kana."""
+    o = ord(c)
+    return 0x3000 <= o <= 0x30FF or 0x3400 <= o <= 0x9FFF or 0xFF00 <= o <= 0xFFEF
+
+
+_fcjk = {}
+
+
+def _fuente_cjk(f):
+    """Suplente con kanji del mismo tamaño que `f` (Yu Gothic → MS Gothic → Meiryo)."""
+    t = getattr(f, "size", 40)
+    if t not in _fcjk:
+        _fcjk[t] = f
+        for nombre in ("YuGothM.ttc", "msgothic.ttc", "meiryo.ttc"):
+            try:
+                _fcjk[t] = ImageFont.truetype(nombre, int(t * .9))
+                break
+            except OSError:
+                continue
+    return _fcjk[t]
+
+
 def _ancho(d, s, f, track):
-    return sum(d.textlength(c, font=f) for c in s) + track * (len(s) - 1)
+    return sum(d.textlength(c, font=_fuente_cjk(f) if _es_cjk(c) else f) for c in s) + track * (len(s) - 1)
 
 
 def _texto(d, xy, s, f, color, ancla="la", alfa=255, track=0, sombra=True):
@@ -130,10 +160,11 @@ def _texto(d, xy, s, f, color, ancla="la", alfa=255, track=0, sombra=True):
     w = _ancho(d, s, f, track)
     x = xy[0] - (w / 2 if ancla[0] == "m" else w if ancla[0] == "r" else 0)
     for c in s:
+        fc = _fuente_cjk(f) if _es_cjk(c) else f
         if sombra:
-            d.text((x + 2, xy[1] + 2), c, font=f, fill=(0, 0, 0, int(a * .85)), anchor="l" + ancla[1])
-        d.text((x, xy[1]), c, font=f, fill=tuple(color) + (a,), anchor="l" + ancla[1])
-        x += d.textlength(c, font=f) + track
+            d.text((x + 2, xy[1] + 2), c, font=fc, fill=(0, 0, 0, int(a * .85)), anchor="l" + ancla[1])
+        d.text((x, xy[1]), c, font=fc, fill=tuple(color) + (a,), anchor="l" + ancla[1])
+        x += d.textlength(c, font=fc) + track
 
 
 def _brillo(im, radio=10, fuerza=1.0):
@@ -4146,7 +4177,7 @@ def dos_muertes(izq=("Si nunca le diste raíces", "«¿Para matar a quién?»", 
     ftit = _ajustar(tmp, titulo.upper(), "b", 40, w - 200, 1)[0]
     fco = _ajustar(tmp, max(izq[0], der[0], key=len).upper(), "b", 36, half - 40, 1)[0]
     fci = [_ajustar(tmp, s[1], "i", 48, half - 40, 2) for s in (izq, der)]
-    fle = fuente("i", 32)
+    fle = fuente("i", 40)   # 18-dic §R72: antes 32 y gris, ilegible en la hoja 640
     fre = _ajustar(tmp, remate, "b", 42, w - 200, 1)[0]
 
     def fn(dt, dur, marcas):
@@ -4159,13 +4190,13 @@ def dos_muertes(izq=("Si nunca le diste raíces", "«¿Para matar a quién?»", 
             uk = _eo((dt - mk[k]) / .5)
             if uk <= 0:
                 continue
-            aten = 1 - .45 * _eo((dt - mk[1]) / .6) if k == 0 else 1
+            aten = 1 - .25 * _eo((dt - mk[1]) / .6) if k == 0 else 1
             cx = M + w / 4 + k * w / 2
-            col = (150, 170, 200) if k == 0 else ORO
+            col = (176, 198, 230) if k == 0 else ORO
             _texto(d, (cx, M + 150), s[0].upper(), fco, col, "mm", 255 * uk * aten, track=3)
             for j, ln in enumerate(ls):
                 _texto(d, (cx, M + 270 + j * f_.size * 1.12 - (len(ls) - 1) * f_.size * .55), ln, f_, PERGAMINO, "mm", 255 * uk * aten)
-            _texto(d, (cx, M + 400), s[2], fle, (190, 182, 166), "mm", 255 * _eo((dt - mk[k] - .6) / .5) * aten)
+            _texto(d, (cx, M + 404), s[2], fle, (240, 228, 205), "mm", 255 * _eo((dt - mk[k] - .6) / .5) * aten)
         ur = _eo((dt - mk[2]) / .5)
         if ur > 0:
             d.line((M + w / 4, M + 450, M + w / 4 + (w / 2) * ur, M + 450), fill=ORO + (220,), width=3)
@@ -8276,5 +8307,731 @@ def linea_perdida(versiones=(("Español", ("Mientras las púas doradas se le cla
             t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
             _texto(ImageDraw.Draw(t2), (M + w / 2, M + h - 44), remate, fr, AMBAR, "mm", 255 * ur, sombra=False)
             im.alpha_composite(_brillo(t2, 10, 1.5))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+# ================================================================== er_bayle_atrocidades (16-dic-2026): 4 MG NUEVOS (§R48)
+MAGMA, MAGMA2, RAYO_R = (255, 112, 40), (196, 46, 22), (236, 60, 52)
+
+
+def _num_es(n):
+    """280000 -> «280 000» (separador de miles con espacio fino, como en los menús del juego en español)."""
+    return f"{int(n):,}".replace(",", " ")
+
+
+def _runa(d, cx, cy, r, color, a):
+    """Glifo de runa (rombo con la marca de Elden) para las pilas del precio."""
+    d.polygon([(cx, cy - r), (cx + r * .62, cy), (cx, cy + r), (cx - r * .62, cy)], outline=color + (int(a),), width=3)
+    d.line((cx, cy - r * .55, cx, cy + r * .55), fill=color + (int(a),), width=2)
+    d.arc((cx - r * .35, cy - r * .45, cx + r * .35, cy + r * .25), 200, 340, fill=color + (int(a),), width=2)
+
+
+def precio_traicion(izq=("Placidusax", "El rey traicionado", 280000, None), der=("Bayle", "El traidor", 490000, None),
+                    remate="El traidor vale casi el doble", titulo="Runas al morir", w=1500, h=780):
+    """Dos columnas de runas que suben como mercurio dentro de una probeta de piedra; cada una con su retrato redondo y su
+    contador que corre hasta la cifra REAL (de la ficha del jefe). Marca 0: sube la del rey. Marca 1: sube la del traidor y
+    rebasa (onda roja). Marca 2: entre las dos aparece la razón «×1,75» y el `remate` en carmín. Sin marcas: todo a 1 s."""
+    ftit, fnom, fsub, fnum, frz, fr = fuente("r", 36), fuente("b", 46), fuente("i", 30), fuente("b", 58), fuente("b", 84), \
+        fuente("i", 50)
+    tope = max(izq[2], der[2])
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 4
+        if not marcas:
+            mk = [.4, 1.8, 3.4, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 50), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 82, 380, ORO, a0)
+        base, alto_max = M + h - 110, h - 370
+        for k, (nom, sub, val, ic) in enumerate((izq, der)):
+            cx = M + w * (.27 if k == 0 else .73)
+            u = _eo((dt - mk[k]) / 1.6)
+            # 16-dic (er_bayle, promesa 30): las DOS columnas con su nombre desde que entra el panel (antes la del traidor
+            # salía vacía y sin etiqueta hasta su marca) y sin «0 runas»: la cifra aparece cuando empieza a subir.
+            vis = a0 / 255
+            col = ORO if k == 0 else RAYO_R
+            # probeta de piedra
+            pw = 150
+            d.rounded_rectangle((cx - pw / 2 - 10, base - alto_max - 14, cx + pw / 2 + 10, base + 10), 26,
+                                fill=(20, 18, 15, int(220 * vis)), outline=ORO_OSC + (int(255 * vis),), width=3)
+            hh = alto_max * (val / tope) * u
+            if hh > 2:
+                capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                dc = ImageDraw.Draw(capa)
+                dc.rounded_rectangle((cx - pw / 2, base - hh, cx + pw / 2, base), 18, fill=col + (int(200 * vis),))
+                for j in range(int(hh // 46)):               # runas que flotan dentro de la columna
+                    yy = base - 26 - j * 46 + 6 * math.sin(dt * 2.4 + j)
+                    _runa(dc, cx + 30 * math.sin(j * 1.7), yy, 14, (255, 240, 200), 170 * vis)
+                im.alpha_composite(_brillo(capa, 14, 1.2))
+                d = ImageDraw.Draw(im)
+            # retrato y nombre arriba
+            ry = M + 160
+            if ic:
+                cara = _icono_suave(ic, 120)
+                if cara is not None:
+                    m = Image.new("L", (120, 120), 0)
+                    ImageDraw.Draw(m).ellipse((0, 0, 119, 119), fill=255)
+                    c = Image.new("RGBA", (120, 120), (0, 0, 0, 0))
+                    c.alpha_composite(cara, ((120 - cara.width) // 2, (120 - cara.height) // 2))
+                    c.putalpha(Image.fromarray((np.minimum(np.array(c.split()[3]), np.array(m)) * vis).astype(np.uint8)))
+                    im.alpha_composite(c, (int(cx - 60 - 170), int(ry - 60)))
+                    d = ImageDraw.Draw(im)
+                    d.ellipse((cx - 232, ry - 62, cx - 108, ry + 62), outline=col + (int(255 * vis),), width=3)
+            _texto(d, (cx - 90, ry - 18), nom, fnom, col, "lm", 255 * vis)
+            _texto(d, (cx - 90, ry + 26), sub, fsub, PERGAMINO, "lm", 230 * vis)
+            # contador
+            _texto(d, (cx, base + 52), _num_es(round(val * u / 1000) * 1000 if u < 1 else val) + " runas", fnum,
+                   PERGAMINO if k == 0 else (255, 210, 190), "mm", 255 * vis * _eo((dt - mk[k]) / .3))
+            if k == 1 and 0 < (dt - mk[1] - 1.5) < 1.0:     # rebasa: onda roja
+                uo = (dt - mk[1] - 1.5)
+                rr = 80 + 300 * uo
+                d.ellipse((cx - rr, base - hh - rr * .4, cx + rr, base - hh + rr * .4), outline=RAYO_R + (int(200 * (1 - uo)),),
+                          width=4)
+        ur = _eo((dt - mk[2]) / .5)
+        if ur > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dt2 = ImageDraw.Draw(t2)
+            razon = der[2] / izq[2]
+            _texto(dt2, (M + w / 2, M + h * .50), "×" + f"{razon:.2f}".replace(".", ","), frz, (240, 90, 70), "mm", 255 * ur,
+                   sombra=False)
+            for j, ln in enumerate(_partir(dt2, remate, fr, 560)):
+                _texto(dt2, (M + w / 2, M + h * .50 + 90 + j * 56), ln, fr, (226, 86, 64), "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 12, 1.5))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def _pico(w, h, M, semilla=11):
+    """Silueta del pico escarpado (dentada, con la cima humeante) y el sendero en zigzag que sube; devuelve (poligono, ruta)."""
+    rng = np.random.default_rng(semilla)
+    base = M + h * .92
+    xs = np.linspace(M + 40, M + w - 40, 26)
+    cima_x = M + w * .62
+    ys = []
+    for x in xs:
+        u = 1 - abs(x - cima_x) / (w * .55)
+        ys.append(base - max(0.0, u) ** 1.15 * h * .72 - rng.uniform(0, 26) * (u > 0))
+    poli = [(xs[0], base)] + list(zip(xs, ys)) + [(xs[-1], base)]
+    ruta = [(M + w * .10, base - 10), (M + w * .30, base - h * .16), (M + w * .20, base - h * .30), (M + w * .42, base - h * .42),
+            (M + w * .34, base - h * .55), (M + w * .56, base - h * .66), (cima_x, base - h * .72)]
+    return poli, ruta
+
+
+def _punto_ruta(ruta, u):
+    segs = [math.dist(ruta[i], ruta[i + 1]) for i in range(len(ruta) - 1)]
+    L = sum(segs) * max(0.0, min(1.0, u))
+    for i, s in enumerate(segs):
+        if L <= s:
+            k = L / s if s else 0
+            return ruta[i][0] + (ruta[i + 1][0] - ruta[i][0]) * k, ruta[i][1] + (ruta[i + 1][1] - ruta[i][1]) * k
+        L -= s
+    return ruta[-1]
+
+
+def _flor_calida(d, cx, cy, r, a, t, fase=0.0):
+    """Flor cálida de dragón dibujada: cinco pétalos naranja-magma con el centro que late."""
+    for k in range(5):
+        ang = fase + k * 2 * math.pi / 5 + .08 * math.sin(t * 2 + k)
+        px, py = cx + math.cos(ang) * r * .62, cy + math.sin(ang) * r * .62
+        d.ellipse((px - r * .52, py - r * .38, px + r * .52, py + r * .38), fill=MAGMA + (int(a * .9),))
+    late = .5 + .5 * math.sin(t * 5 + fase * 3)
+    d.ellipse((cx - r * .32, cy - r * .32, cx + r * .32, cy + r * .32), fill=(255, 226, 150, int(a * (.7 + .3 * late))))
+
+
+def flores_caidos(n=6, titulo="Pico escarpado", flor="Flor cálida de dragón", lema="Cada flor, un guerrero que no volvió",
+                  tu="Tú", recoge="Y tú las arrancas para cocinar", w=1600, h=760, semilla=11):
+    """La silueta del pico con la cima echando humo de magma. Marcas 0..n-1: un guerrero (silueta con lanza) sube por el
+    sendero, cae y donde cae brota una Flor cálida que late. Marca n: `lema` en carmín. Marca n+1: «Tú» sube el sendero y cada
+    flor que alcanza se arranca (vuela hacia la bolsa con un destello) y `recoge` aparece abajo."""
+    ftit, fsub, fl, ftu = fuente("r", 36), fuente("i", 30), fuente("i", 52), fuente("b", 34)
+    poli, ruta = _pico(w, h, 50, semilla)
+    paradas = [(.15 + .75 * k / max(1, n - 1)) for k in range(n)]
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 3)
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        cielo = Image.new("RGBA", im.size, (0, 0, 0, 0))                 # resplandor del magma tras la cima
+        cx, cy = ruta[-1]
+        ImageDraw.Draw(cielo).ellipse((cx - 300, cy - 200, cx + 300, cy + 160), fill=MAGMA2 + (int(90 * a0 / 255),))
+        im.alpha_composite(cielo.filter(ImageFilter.GaussianBlur(60)))
+        d = ImageDraw.Draw(im)
+        d.polygon(poli, fill=(30, 22, 18, int(a0)), outline=ORO_OSC + (int(a0 * .7),))
+        for k in range(14):                                               # humo de la cima
+            u = ((dt * .25 + k / 14) % 1)
+            d.ellipse((cx - 30 - 60 * u + 20 * math.sin(k), cy - 20 - 260 * u - 30, cx + 30 + 60 * u + 20 * math.sin(k),
+                       cy - 20 - 260 * u + 30), fill=(60, 50, 46, int(a0 * .35 * (1 - u))))
+        for i in range(len(ruta) - 1):                                    # sendero punteado
+            for s in np.linspace(0, 1, 9, endpoint=False):
+                x = ruta[i][0] + (ruta[i + 1][0] - ruta[i][0]) * s
+                y = ruta[i][1] + (ruta[i + 1][1] - ruta[i][1]) * s
+                d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=PERGAMINO + (int(a0 * .45),))
+        _texto(d, (M + 70, M + 50), titulo.upper(), ftit, PERGAMINO, "lm", a0, track=5)
+        _texto(d, (M + 70, M + 92), flor, fsub, MAGMA, "lm", a0 * .9)
+        # tú (marca n+1): sube y arranca
+        ut = max(0.0, min(1.0, (dt - mk[n + 1]) / max(1.0, dur - mk[n + 1] - .8))) if dt > mk[n + 1] else -1
+        cosechadas = 0
+        for k, p in enumerate(paradas):
+            u = (dt - mk[k])
+            if u <= 0:
+                continue
+            fx, fy = _punto_ruta(ruta, p)
+            if u < 1.2:                                                   # el guerrero sube y cae
+                sub = _eo(u / .7)
+                gx, gy = _punto_ruta(ruta, max(0.0, p - .08 + .08 * sub))
+                caida = max(0.0, (u - .7) / .5)
+                ang = caida * 1.4
+                al = a0 * (1 - .6 * caida)
+                hx, hy = gx + 26 * math.sin(ang), gy - 52 * math.cos(ang)
+                d.line((gx, gy, hx, hy), fill=GRIS + (int(al),), width=7)
+                d.ellipse((hx - 9, hy - 9, hx + 9, hy + 9), fill=GRIS + (int(al),))
+                d.line((hx - 20, hy + 6, hx + 30, hy - 40), fill=GRIS + (int(al),), width=3)
+            if u > .9:
+                br = _eo((u - .9) / .5)
+                if ut >= 0 and ut >= p:                                     # arrancada
+                    cosechadas += 1
+                    v = _eo((ut - p) * 6)
+                    if v < 1:
+                        tx, ty = _punto_ruta(ruta, ut)
+                        x, y = fx + (tx - fx) * v, fy + (ty - fy) * v - 60 * math.sin(v * math.pi)
+                        _flor_calida(d, x, y, 18 * (1 - .5 * v), a0 * (1 - v), dt, k)
+                    continue
+                capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                _flor_calida(ImageDraw.Draw(capa), fx, fy - 6, 24 * br, a0, dt, k)
+                im.alpha_composite(_brillo(capa, 10, 1.3))
+                d = ImageDraw.Draw(im)
+        if ut >= 0:
+            tx, ty = _punto_ruta(ruta, ut)
+            d.polygon([(tx - 10, ty - 64), (tx + 10, ty - 64), (tx, ty - 50)], fill=AMBAR + (int(a0),))
+            _texto(d, (tx, ty - 86), tu, ftu, AMBAR, "mm", a0)
+            d.ellipse((tx - 9, ty - 40, tx + 9, ty - 22), fill=AMBAR + (int(a0),))
+            d.line((tx, ty - 22, tx, ty), fill=AMBAR + (int(a0),), width=6)
+            _texto(d, (M + w - 70, M + 50), f"{cosechadas} / {n}", fuente("b", 44), MAGMA, "rm", a0)
+            uu = _eo((dt - mk[n + 1] - .6) / .5)
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w / 2, M + h - 34), recoge, fl, AMBAR, "mm", 255 * uu, sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.4))
+        else:
+            ul = _eo((dt - mk[n]) / .5)
+            if ul > 0:
+                t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                _texto(ImageDraw.Draw(t2), (M + w / 2, M + h - 34), lema, fl, (226, 86, 64), "mm", 255 * ul, sombra=False)
+                im.alpha_composite(_brillo(t2, 10, 1.4))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def encargo(eslabones, remate="Y tú le dices que sí", sello="SÍ", titulo="El encargo", w=1700, h=640):
+    """Cadena de un ENCARGO que pasa de mano en mano: nodos en fila (nombre, papel, retrato opcional, color) unidos por una
+    senda; una brasa (el corazón que se pide) viaja de un nodo al siguiente en cada marca y el nodo que la recibe se enciende.
+    El nodo «Tú» (el penúltimo) late en ámbar; el último es el blanco (rojo). Marca len(eslabones): el sello `sello` cae
+    sobre «Tú» y sale `remate`. eslabones = [(nombre, papel, ruta_png|None, color)]."""
+    n = len(eslabones)
+    ftit, fnom, fpap, fse, fr = fuente("r", 36), fuente("b", 42), fuente("i", 28), fuente("b", 70), fuente("i", 50)
+    caras = [(_icono_suave(e[2], 150) if e[2] else None) for e in eslabones]
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 2)
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 48), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, 340, ORO, a0)
+        ys = M + h * .56
+        xs = [M + w * (.12 + .76 * k / max(1, n - 1)) for k in range(n)]
+        for k in range(n - 1):                                            # senda
+            d.line((xs[k] + 90, ys, xs[k + 1] - 90, ys), fill=ORO_OSC + (int(a0 * .6),), width=3)
+            d.polygon([(xs[k + 1] - 90, ys), (xs[k + 1] - 106, ys - 9), (xs[k + 1] - 106, ys + 9)], fill=ORO_OSC + (int(a0 * .6),))
+        for k, (nom, pap, _, col) in enumerate(eslabones):
+            enc = _eo((dt - (mk[k - 1] + .9 if k else mk[0] - .2)) / .4) if k else _eo((dt - mk[0]) / .4)
+            vis = a0 / 255
+            c = tuple(int(GRIS[i] + (col[i] - GRIS[i]) * enc) for i in range(3))
+            if k == n - 2 and enc > 0:                                    # «Tú» late
+                c = tuple(int(c[i] * (.85 + .15 * math.sin(dt * 5))) for i in range(3))
+            r = 80
+            d.ellipse((xs[k] - r, ys - r, xs[k] + r, ys + r), fill=(16, 14, 12, int(230 * vis)), outline=c + (int(255 * vis),),
+                      width=4)
+            if caras[k] is not None:
+                m = Image.new("L", (2 * r - 10, 2 * r - 10), 0)
+                ImageDraw.Draw(m).ellipse((0, 0, 2 * r - 11, 2 * r - 11), fill=255)
+                cc = Image.new("RGBA", m.size, (0, 0, 0, 0))
+                cz = caras[k]
+                cc.alpha_composite(cz, ((m.width - cz.width) // 2, max(0, (m.height - cz.height) // 2)))
+                cc.putalpha(Image.fromarray((np.minimum(np.array(cc.split()[3]), np.array(m)) * vis * (.45 + .55 * enc))
+                                            .astype(np.uint8)))
+                im.alpha_composite(cc, (int(xs[k] - r + 5), int(ys - r + 5)))
+                d = ImageDraw.Draw(im)
+            else:
+                _texto(d, (xs[k], ys), nom[:1], fuente("b", 90), c, "mm", 255 * vis)
+            _texto(d, (xs[k], ys + r + 38), nom, fnom, c, "mm", 255 * vis)
+            for j, ln in enumerate(_partir(d, pap, fpap, 300)):
+                _texto(d, (xs[k], ys + r + 80 + j * 32), ln, fpap, PERGAMINO, "mm", 220 * vis)
+        for k in range(n - 1):                                            # la brasa viaja
+            u = (dt - mk[k]) / .9
+            if 0 < u < 1:
+                bx = xs[k] + 90 + (xs[k + 1] - 90 - xs[k] - 90) * _eo(u)
+                by = ys - 30 * math.sin(u * math.pi)
+                capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                dc = ImageDraw.Draw(capa)
+                dc.ellipse((bx - 16, by - 16, bx + 16, by + 16), fill=MAGMA + (255,))
+                for s in range(6):
+                    ux = bx - 14 * s - 6
+                    dc.ellipse((ux - 6 + s, by - 6 + s, ux + 6 - s, by + 6 - s), fill=MAGMA2 + (int(200 - 30 * s),))
+                im.alpha_composite(_brillo(capa, 12, 1.6))
+                d = ImageDraw.Draw(im)
+        us = (dt - mk[n - 1])
+        if us > 0:
+            k = n - 2
+            esc = 2.2 - 1.2 * _eo(us / .35)
+            al = 255 * _eo(us / .2)
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            f = fuente("b", int(70 * esc))
+            sy = ys - 150
+            dc.ellipse((xs[k] - 56 * esc, sy - 56 * esc, xs[k] + 56 * esc, sy + 56 * esc), outline=ROJO + (int(al),), width=6)
+            _texto(dc, (xs[k], sy), sello, fuente("b", int(56 * esc)), (226, 86, 64), "mm", al, sombra=False)
+            im.alpha_composite(_brillo(capa, 10, 1.4))
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w / 2, M + h - 34), remate, fr, AMBAR, "mm", 255 * _eo((us - .4) / .5), sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.4))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def _corazon_bayle(cx, cy, s, t, latido, a, fuego=0.0):
+    """El corazón biauricular de Bayle por código: dos aurículas, piedras como cuernos y el licor rojo que brilla dentro.
+    `fuego` (0-1) = la llama de su interior que sube. Devuelve una capa RGBA del tamaño (cx*2, cy*2)."""
+    W, H = int(cx * 2), int(cy * 2)
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    k = s * (1 + .06 * latido)
+    for lado in (-1, 1):                                                  # dos aurículas
+        d.ellipse((cx + lado * .32 * k - .42 * k, cy - .55 * k, cx + lado * .32 * k + .42 * k, cy + .25 * k),
+                  fill=(120, 20, 18, int(a)))
+    d.polygon([(cx - .74 * k, cy - .1 * k), (cx + .74 * k, cy - .1 * k), (cx, cy + .95 * k)], fill=(120, 20, 18, int(a)))
+    nucleo = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(nucleo).ellipse((cx - .45 * k, cy - .3 * k, cx + .45 * k, cy + .5 * k),
+                                   fill=(255, 60 + int(60 * latido), 40, int(a * (.55 + .45 * latido))))
+    capa.alpha_composite(nucleo.filter(ImageFilter.GaussianBlur(k * .12)))
+    d = ImageDraw.Draw(capa)
+    for j, (px, py, ang) in enumerate(((-.5, -.5, -2.2), (-.15, -.62, -1.7), (.2, -.6, -1.4), (.55, -.42, -.9), (-.62, .05, -2.8),
+                                       (.66, .08, -.3))):                # piedras como cuernos
+        bx, by = cx + px * k, cy + py * k
+        lx, ly = bx + math.cos(ang) * .3 * k, by + math.sin(ang) * .3 * k
+        d.polygon([(bx - .06 * k, by), (bx + .06 * k, by), (lx, ly)], fill=(70, 60, 52, int(a)), outline=(30, 24, 20, int(a)))
+    if fuego > 0:
+        for j in range(18):
+            u = (t * .9 + j / 18) % 1
+            fx = cx + (j % 6 - 2.5) * .16 * k + .05 * k * math.sin(t * 6 + j)
+            fy = cy + .3 * k - u * k * (.6 + 1.4 * fuego)
+            r = .12 * k * (1 - u) * fuego
+            d.ellipse((fx - r, fy - r * 1.4, fx + r, fy + r * 1.4), fill=(255, 150 + int(80 * u), 40, int(a * (1 - u) * .9)))
+    return capa
+
+
+def algun_dia(cita=("Algún día, el fuego de su interior", "consumirá el cuerpo y el alma", "del que lo devorase."),
+              repite="Algún día.", remate="Sigue esperando", titulo="Corazón de Bayle", aro="Sigue resistiéndose a la subyugación",
+              icono=None, w=1500, h=760):
+    """El corazón de Bayle late en el centro dentro de un anillo de 12 segmentos (una cuenta atrás de brasas). Marcas
+    0..len(cita)-1: cada línea de la cita (del objeto) se escribe a la derecha; con cada una se apagan segmentos del anillo y
+    el fuego interior sube. Marca len(cita): `repite` en carmín grande; el anillo llega a UN segmento y se queda temblando
+    (nunca llega a cero). Marca len+1: `remate`. Sin marcas: reparte en la duración."""
+    ftit, fsub, fc, frep, fr = fuente("r", 36), fuente("i", 28), fuente("i", 44), fuente("b", 88), fuente("i", 48)
+    n = len(cita)
+    SEG = 12
+    ico = _icono_suave(icono, 300) if icono else None
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 2) if marcas else [.4 + k * (dur - 2) / (n + 2) for k in range(n + 2)] + [99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + 70, M + 50), titulo.upper(), ftit, PERGAMINO, "lm", a0, track=5)
+        _texto(d, (M + 70, M + 90), aro, fsub, ORO, "lm", a0 * .9)
+        cx, cy, R = M + w * .28, M + h * .55, 230
+        hechas = sum(1 for k in range(n) if dt > mk[k])
+        fin = dt > mk[n]
+        vivos = 1 if fin else max(1, SEG - round((SEG - 1) * hechas / max(1, n)))
+        latido = max(0.0, math.sin(dt * 2 * math.pi * 1.1)) ** 6
+        for s in range(SEG):                                              # anillo de brasas
+            a1 = -90 + s * 360 / SEG + 3
+            a2 = a1 + 360 / SEG - 6
+            vivo = s < vivos
+            col = MAGMA if vivo else (52, 40, 34)
+            al = a0 * (1 if vivo else .7)
+            if vivo and fin and s == 0:                                   # el último tiembla
+                al = a0 * (.6 + .4 * abs(math.sin(dt * 9)))
+            d.arc((cx - R, cy - R, cx + R, cy + R), a1, a2, fill=col + (int(al),), width=18)
+        fuego = min(1.0, hechas / max(1, n) + (.3 if fin else 0))
+        if ico is None:
+            im.alpha_composite(_pegado(im.size, _corazon_bayle(cx, cy, 150, dt, latido, a0, fuego)))
+        else:                                                             # el ícono REAL del objeto, latiendo
+            halo = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            rr = 150 + 30 * latido + 40 * fuego
+            ImageDraw.Draw(halo).ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=MAGMA2 + (int(a0 * (.35 + .35 * latido)),))
+            im.alpha_composite(halo.filter(ImageFilter.GaussianBlur(40)))
+            k = 1 + .07 * latido
+            ic = ico.resize((int(ico.width * k), int(ico.height * k)), Image.LANCZOS)
+            im.alpha_composite(_con_alfa(ic, int(a0)), (int(cx - ic.width / 2), int(cy - ic.height / 2)))
+            if fuego > 0:                                                 # el fuego de su interior sube
+                fl = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                df = ImageDraw.Draw(fl)
+                for j in range(26):
+                    u = (dt * .8 + j / 26) % 1
+                    fx = cx + 110 * math.sin(j * 2.3) * (1 - u) + 14 * math.sin(dt * 5 + j)
+                    fy = cy + 60 - u * (180 + 160 * fuego)
+                    r = 16 * (1 - u) * fuego
+                    df.ellipse((fx - r, fy - r * 1.6, fx + r, fy + r * 1.6), fill=(255, 150 + int(90 * u), 50, int(a0 * (1 - u) * .45)))
+                im.alpha_composite(_brillo(fl.filter(ImageFilter.GaussianBlur(7)), 14, 1.0))
+        d = ImageDraw.Draw(im)
+        x0 = M + w * .55
+        for k, ln in enumerate(cita):
+            u = _eo((dt - mk[k]) / .5)
+            if u <= 0:
+                continue
+            vis = int(len(ln) * min(1.0, (dt - mk[k]) / 1.0))
+            _texto(d, (x0, M + 220 + k * 70), ln[:vis], fc, PERGAMINO, "lm", 255 * u)
+        ur = _eo((dt - mk[n]) / .4)
+        if ur > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            tb = 4 * math.sin(dt * 40) * max(0, 1 - (dt - mk[n]) / .5)
+            _texto(ImageDraw.Draw(t2), (x0 + tb, M + 220 + n * 70 + 70), repite, frep, (230, 70, 56), "lm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 14, 1.6))
+        um = _eo((dt - mk[n + 1]) / .5)
+        if um > 0 and remate:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (x0, M + h - 50), remate, fr, AMBAR, "lm", 255 * um, sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.4))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def _pegado(tam, capa):
+    """Ajusta una capa RGBA al tamaño `tam` (recorta o rellena con transparente) y le da brillo."""
+    out = Image.new("RGBA", tam, (0, 0, 0, 0))
+    out.alpha_composite(capa.crop((0, 0, min(tam[0], capa.width), min(tam[1], capa.height))))
+    return _brillo(out, 18, 1.1)
+
+
+# ================================================================ er_zampaheces_atrocidades (18-dic-2026): 3 MG NUEVOS (R48)
+CARNE = (122, 30, 34)          # rojo seco del fantasma del Zampaheces en la Mesa Redonda
+
+
+def _silla(d, cx, suelo, esc, color, a, ancho=3):
+    """Silla de madera vista de 3/4 (respaldo alto, asiento, cuatro patas); devuelve (x, y) del asiento."""
+    s = esc
+    ya = suelo - 120 * s
+    c = tuple(color) + (int(a),)
+    d.line([(cx - 60 * s, ya), (cx + 46 * s, ya)], fill=c, width=int(ancho * 2))              # asiento
+    d.line([(cx - 60 * s, ya + 8 * s), (cx - 74 * s, ya - 10 * s)], fill=c, width=ancho)
+    for x0, x1 in ((cx - 56 * s, cx - 60 * s), (cx + 42 * s, cx + 46 * s), (cx - 30 * s, cx - 28 * s), (cx + 22 * s, cx + 26 * s)):
+        d.line([(x0, ya), (x1, suelo)], fill=c, width=ancho)                                   # patas
+    d.line([(cx - 58 * s, ya), (cx - 66 * s, ya - 150 * s)], fill=c, width=int(ancho * 1.6))  # respaldo
+    d.line([(cx - 20 * s, ya), (cx - 26 * s, ya - 150 * s)], fill=c, width=int(ancho * 1.6))
+    for k in range(3):
+        yy = ya - (44 + 40 * k) * s
+        d.line([(cx - 63 * s + k * 1.2 * s, yy), (cx - 23 * s + k * 1.2 * s, yy)], fill=c, width=ancho)
+    return cx - 10 * s, ya
+
+
+def _sentado(d, sx, sy, esc, color, a, caida=0.0):
+    """Silueta sentada y vencida (cabeza caída `caida` 0-1) sobre el asiento (sx, sy)."""
+    s = esc
+    c = tuple(color) + (int(a),)
+    cab = (sx - 30 * s + 18 * s * caida, sy - 128 * s + 34 * s * caida)
+    d.polygon([(sx - 52 * s, sy - 8 * s), (sx - 46 * s, sy - 104 * s), (sx - 14 * s, sy - 112 * s), (sx + 4 * s, sy - 60 * s),
+               (sx + 10 * s, sy - 6 * s)], fill=c)                                              # torso
+    d.ellipse((cab[0] - 20 * s, cab[1] - 22 * s, cab[0] + 20 * s, cab[1] + 22 * s), fill=c)   # cabeza
+    d.polygon([(sx - 10 * s, sy - 14 * s), (sx + 62 * s, sy - 12 * s), (sx + 64 * s, sy + 4 * s), (sx - 8 * s, sy + 6 * s)], fill=c)
+    d.polygon([(sx + 50 * s, sy - 10 * s), (sx + 66 * s, sy - 8 * s), (sx + 70 * s, sy + 112 * s), (sx + 54 * s, sy + 112 * s)], fill=c)
+    d.polygon([(sx - 40 * s, sy - 96 * s), (sx - 22 * s, sy - 92 * s), (sx - 4 * s, sy - 30 * s + 40 * s * caida),
+               (sx - 18 * s, sy - 26 * s + 40 * s * caida)], fill=c)                           # brazo colgando
+
+
+def _cuerdas(d, sx, sy, esc, u, a, color=(170, 150, 112)):
+    """Vueltas de cuerda que se van cerrando alrededor del torso y las piernas (u 0-1)."""
+    s = esc
+    for k in range(4):
+        uk = _eo(u * 4 - k)
+        if uk <= 0:
+            continue
+        yy = sy - (86 - 22 * k) * s if k < 3 else sy + 60 * s
+        x0, x1 = (sx - 62 * s, sx + 16 * s) if k < 3 else (sx + 40 * s, sx + 80 * s)
+        d.arc((x0, yy - 10 * s, x0 + (x1 - x0) * uk, yy + 10 * s), 0, 360, fill=tuple(color) + (int(a * uk),), width=max(2, int(4 * s)))
+
+
+def _semillero(d, cx, cy, r, a, t, fase=0.0):
+    """Maldición del semillero dibujada: un nudo carmesí de bultos que late con un halo de brasas."""
+    late = .5 + .5 * math.sin(t * 4 + fase)
+    for k in range(9):
+        ang = fase + k * 2 * math.pi / 9
+        rr = r * (.45 + .16 * math.sin(k * 2.3 + t * 1.5))
+        px, py = cx + math.cos(ang) * rr, cy + math.sin(ang) * rr
+        q = r * (.30 + .06 * math.sin(k))
+        d.ellipse((px - q, py - q, px + q, py + q), fill=(150 + int(40 * late), 26, 30, int(a * .92)))
+    d.ellipse((cx - r * .34, cy - r * .34, cx + r * .34, cy + r * .34), fill=(236, 80, 64, int(a * (.6 + .4 * late))))
+    for k in range(6):
+        ang = k * 1.05 + t * .7
+        px, py = cx + math.cos(ang) * r * .62, cy + math.sin(ang) * r * .62
+        d.ellipse((px - 4, py - 4, px + 4, py + 4), fill=(255, 196, 140, int(a * .8)))
+
+
+def tregua_rota(icono=None, objeto=None, titulo="La paz de la Mesa Redonda", cadena="Tregua", sub_cadena="Lo único que te salva",
+                tu="Tú", sub_tu="con algo en la bolsa", remate="Un respiro breve", w=1500, h=720):
+    """p5 de er_zampaheces: el fantasma rojo sentado en su cuarto dentro de un ANILLO DE ESLABONES dorados (la paz de la Mesa
+    Redonda) que gira despacio. Marca 0: el anillo se enciende y su rótulo «Tregua · lo único que te salva». Marca 1: entra
+    «Tú» por la derecha con la Maldición del semillero latiendo en la bolsa. Marca 2: el fantasma la huele (se yergue, ojos
+    encendidos) y los eslabones del lado de «Tú» se agrietan en rojo uno a uno. Marca 3: el anillo estalla (los eslabones
+    salen volando) y cae el `remate` en carmín. `icono` = retrato del Zampaheces (círculo), `objeto` = ícono de la maldición."""
+    ftit, fcad, fsub, ftu, fr = fuente("r", 38), fuente("b", 60), fuente("i", 42), fuente("b", 50), fuente("i", 58)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 5
+        if not marcas:
+            mk = [.4, 1.6, 2.8, 4.2, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 48), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, 380, ORO, a0)
+        cx, cy, R = M + w * .42, M + h * .50, 280
+        u0, u1, u2, u3 = (_eo((dt - mk[k]) / .7) for k in range(4))
+        # fantasma sentado en el centro del anillo (silla + silueta carmín; se yergue al oler la maldición)
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dc = ImageDraw.Draw(capa)
+        sx, sy = _silla(dc, cx + 14, cy + 190, 1.3, (90, 70, 50), a0 * .9)
+        _sentado(dc, sx, sy, 1.3, CARNE, a0, caida=1 - u2)
+        if u2 > 0:
+            for ox in (-36, -20):
+                ex, ey = sx + ox * 1.3 + 24, sy - 128 * 1.3 + 8
+                dc.ellipse((ex - 4, ey - 3, ex + 4, ey + 3), fill=(255, 120, 90, int(255 * u2)))
+        im.alpha_composite(_brillo(capa, 16, 1.2 + .6 * u2))
+        d = ImageDraw.Draw(im)
+        if icono:
+            ic = _icono_suave(icono, 120)
+            if ic is not None:
+                m = Image.new("L", (120, 120), 0)
+                ImageDraw.Draw(m).ellipse((0, 0, 119, 119), fill=255)
+                c = Image.new("RGBA", (120, 120), (0, 0, 0, 0))
+                c.alpha_composite(ic, ((120 - ic.width) // 2, (120 - ic.height) // 2))
+                c.putalpha(Image.fromarray((np.minimum(np.array(c.split()[3]), np.array(m)) * (a0 / 255)).astype(np.uint8)))
+                im.alpha_composite(c, (int(M + 60), int(M + h - 190)))
+                d = ImageDraw.Draw(im)
+                d.ellipse((M + 58, M + h - 192, M + 182, M + h - 68), outline=CARNE + (int(a0),), width=3)
+                _texto(d, (M + 200, M + h - 150), "Zampaheces", fuente("b", 40), (226, 96, 84), "lm", a0)
+                _texto(d, (M + 200, M + h - 104), "no puede tocarte", fsub, PERGAMINO, "lm", a0 * (1 - u3))
+        # anillo de eslabones
+        n = 22
+        rot = dt * .12
+        for k in range(n):
+            ang = rot + k * 2 * math.pi / n
+            lx, ly = cx + math.cos(ang) * R, cy + math.sin(ang) * R * .9
+            lado_tu = math.cos(ang) > .2
+            orden = (math.sin(ang) + 1) / 2                  # se agrietan de arriba abajo por el lado de «Tú»
+            roto = lado_tu and u2 > orden * .9
+            col = RAYO_R if roto else ORO
+            if u3 > 0:                                       # estalla: cada eslabón sale despedido hacia fuera
+                lx += math.cos(ang) * 320 * u3 + math.sin(k * 7.1) * 40 * u3
+                ly += math.sin(ang) * 260 * u3 + 180 * u3 * u3
+            al = a0 * max(.25, u0) * (1 - u3)
+            if al <= 2:
+                continue
+            ex, ey = 26, 14
+            tg = ang + math.pi / 2
+            pts = [(lx + math.cos(tg) * ex * s1 - math.sin(tg) * ey * s2, ly + math.sin(tg) * ex * s1 + math.cos(tg) * ey * s2)
+                   for s1, s2 in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+            d.line(pts + [pts[0]], fill=col + (int(al),), width=5 if not roto else 4, joint="curve")
+            if roto and u3 <= 0:
+                d.line([(lx - 8, ly - 10), (lx + 4, ly + 2), (lx - 2, ly + 12)], fill=(255, 210, 190, int(al)), width=2)
+        if u0 > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            d2 = ImageDraw.Draw(t2)
+            _texto(d2, (cx, cy + R * .9 + 44), cadena.upper(), fcad, ORO, "mm", 255 * u0 * (1 - u3), track=8, sombra=False)
+            _texto(d2, (cx, cy + R * .9 + 92), sub_cadena, fsub, PERGAMINO, "mm", 255 * u0 * (1 - u3), sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.3))
+            d = ImageDraw.Draw(im)
+        # «Tú» entra por la derecha con la maldición latiendo
+        if u1 > 0:
+            tx = M + w * (1.02 - .22 * u1)
+            ty = cy + 10
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            dc.ellipse((tx - 34, ty - 150, tx + 34, ty - 82), fill=PERGAMINO + (int(230 * u1),))
+            dc.polygon([(tx - 50, ty - 70), (tx + 50, ty - 70), (tx + 64, ty + 120), (tx - 64, ty + 120)],
+                       fill=PERGAMINO + (int(200 * u1),))
+            if objeto:
+                ob = _icono_suave(objeto, 96)
+                if ob is not None:
+                    pul = 1 + .08 * math.sin(dt * 6)
+                    ob = ob.resize((int(ob.width * pul), int(ob.height * pul)), Image.LANCZOS)
+                    capa.alpha_composite(ob, (int(tx - 120 - ob.width / 2), int(ty + 10 - ob.height / 2)))
+            else:
+                _semillero(dc, tx - 120, ty + 10, 40, 255 * u1, dt)
+            im.alpha_composite(_brillo(capa, 12, 1.1))
+            d = ImageDraw.Draw(im)
+            _texto(d, (tx, ty + 160), tu, ftu, PERGAMINO, "mm", 255 * u1)
+            _texto(d, (tx, ty + 206), sub_tu, fsub, PERGAMINO, "mm", 230 * u1)
+            if u2 > 0:                                       # el olor: ondas rojas del objeto al fantasma
+                for j in range(3):
+                    f = ((dt * .8 + j / 3) % 1)
+                    px = tx - 120 + (cx - (tx - 120)) * f
+                    d.arc((px - 30, ty - 40 - 30 * f, px + 30, ty + 40 - 30 * f), 120, 240,
+                          fill=RAYO_R + (int(200 * u2 * (1 - f)),), width=3)
+        if u3 > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w * .74, M + h * .22), remate, fr, (230, 80, 64), "mm", 255 * u3, sombra=False)
+            im.alpha_composite(_brillo(t2, 14, 1.5))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def firma_sillas(sitios, remate="No es un decorado: es una firma", titulo="Dónde dejas cada maldición", w=1700, h=700):
+    """p4 de er_zampaheces: una fila de SILLAS que aparecen una por marca, cada una con un cadáver sentado (las cuerdas se
+    cierran si `atado`) y la Maldición del semillero latiendo en el pecho; debajo, el lugar REAL y su detalle.
+    sitios = [(lugar, detalle, atado)]. Marca n (tras la última silla): una pluma traza una FIRMA cursiva que une las sillas
+    por los respaldos y cae el `remate`."""
+    ftit, fl, fd, fr = fuente("r", 38), fuente("b", 38), fuente("i", 36), fuente("i", 56)
+    n = len(sitios)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 2)
+        if not marcas:
+            mk = [.4 + 1.0 * k for k in range(n)] + [.4 + 1.0 * n, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 48), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, 420, ORO, a0)
+        suelo = M + h * .69   # 18-dic: deja sitio entre el detalle (2 líneas) y el remate
+        xs = [M + w * (k + .5) / n + 40 for k in range(n)]
+        respaldos = []
+        for k, (lugar, detalle, atado) in enumerate(sitios):
+            u = _eo((dt - mk[k]) / .6)
+            respaldos.append((xs[k] - 90, suelo - 120 * 1.25 - 150 * 1.25))
+            if u <= 0:
+                continue
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            sx, sy = _silla(dc, xs[k], suelo, 1.25, (150, 120, 80), 255 * u)
+            _sentado(dc, sx, sy, 1.25, (70, 62, 54), 255 * u, caida=1.0)
+            if atado:
+                _cuerdas(dc, sx, sy, 1.25, _eo((dt - mk[k] - .3) / .9), 255 * u)
+            ub = _eo((dt - mk[k] - .6) / .5)
+            if ub > 0:
+                _semillero(dc, sx - 30, sy - 82, 34 * ub, 255 * ub, dt, fase=k)
+            im.alpha_composite(_brillo(capa, 10, 1.0))
+            d = ImageDraw.Draw(im)
+            # 18-dic: 5 sillas en 1700 px = 340 px cada una → el lugar largo va en DOS líneas (antes se pegaban los nombres)
+            pal = lugar.split()
+            if d.textlength(lugar, font=fl) > 300 and len(pal) > 1:
+                cut = min(range(1, len(pal)), key=lambda c: abs(len(" ".join(pal[:c])) - len(" ".join(pal[c:]))))
+                lineas = [" ".join(pal[:cut]), " ".join(pal[cut:])]
+            else:
+                lineas = [lugar]
+            for q, ln in enumerate(lineas):
+                _texto(d, (xs[k], suelo + 46 + 42 * q), ln, fl, PERGAMINO, "mm", 255 * u)
+            _texto(d, (xs[k], suelo + 46 + 42 * len(lineas) + 6), detalle, fd, (240, 160, 140) if atado else PERGAMINO, "mm", 245 * u)
+        # la firma: curva cursiva que une los respaldos y cierra con un rasgo
+        uf = max(0.0, min(1.0, (dt - mk[n]) / 1.6))
+        if uf > 0:
+            pts = []
+            for k in range(n):
+                x, y = respaldos[k]
+                pts += [(x - 40, y + 30), (x, y - 20), (x + 60, y + 50)]
+            pts += [(pts[-1][0] + 120, pts[-1][1] - 60)]
+            fino = []
+            for i in range(len(pts) - 1):
+                (x0, y0), (x1, y1) = pts[i], pts[i + 1]
+                for j in range(12):
+                    t_ = j / 12
+                    fino.append((x0 + (x1 - x0) * t_, y0 + (y1 - y0) * t_ + 10 * math.sin((i * 12 + j) * .5)))
+            k_hasta = max(2, int(len(fino) * uf))
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(capa).line(fino[:k_hasta], fill=RAYO_R + (240,), width=6, joint="curve")
+            im.alpha_composite(_brillo(capa, 12, 1.4))
+            d = ImageDraw.Draw(im)
+        ur = _eo((dt - mk[n] - 1.4) / .5)
+        if ur > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w / 2, M + h - 26), remate, fr, (230, 80, 64), "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 12, 1.4))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def ritual_cinco(n=5, quien=("Él", "no puede hacerlo solo"), tu=("Tú", "lo haces por él"), titulo="Profana mi carne",
+                 remate="«Tú eres, de hecho, yo»", w=1600, h=760):
+    """p1 de er_zampaheces: el cuerpo del Zampaheces sentado y atado en el centro, con `n` huecos en corona a su alrededor.
+    Marcas 0..n-1: entra una Maldición del semillero en cada hueco, un contador «k / n» y unas venas rojas trepan por la
+    silueta. Marca n: los huecos se unen en un ANILLO maldito y la silueta se desdobla: queda «Él» a la izquierda y «Tú» a la
+    derecha con un «=» entre ambos. Marca n+1: el `remate`."""
+    ftit, fnum, fn_, fs, fr = fuente("r", 38), fuente("b", 70), fuente("b", 48), fuente("i", 40), fuente("i", 58)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 3)
+        if not marcas:
+            mk = [.5 + .8 * k for k in range(n)] + [.5 + .8 * n, 1.8 + .8 * n, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 48), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, 380, ORO, a0)
+        ud = _eo((dt - mk[n]) / 1.0)                       # desdoble
+        cx, cy = M + w / 2, M + h * .56
+        llenos = sum(1 for k in range(n) if dt >= mk[k])
+        for lado, (nom, sub) in ((-1, quien), (1, tu)):
+            if lado == 1 and ud <= 0:
+                continue
+            x = cx + lado * 330 * ud
+            col = CARNE if lado == -1 else _mezcla(PERGAMINO, CARNE, .55 * ud)
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            sx, sy = _silla(dc, x + 14, cy + 150, 1.25, (120, 94, 62), a0)
+            _sentado(dc, sx, sy, 1.25, col, a0 * (ud if lado == 1 else 1), caida=.6)
+            if lado == -1:
+                _cuerdas(dc, sx, sy, 1.25, 1.0, a0)
+            # venas: una por maldición, del pecho hacia fuera
+            for k in range(llenos):
+                rnd = np.random.default_rng(k * 7 + (lado + 2))
+                px, py = sx - 30, sy - 76
+                for _ in range(6):
+                    qx, qy = px + rnd.uniform(-22, 22), py + rnd.uniform(-26, 14)
+                    dc.line([(px, py), (qx, qy)], fill=(214, 44, 44, int(a0 * (ud if lado == 1 else 1))), width=3)
+                    px, py = qx, qy
+            im.alpha_composite(_brillo(capa, 12, 1.2))
+            d = ImageDraw.Draw(im)
+            if ud > 0:
+                _texto(d, (x, cy + 196), nom, fn_, PERGAMINO if lado == 1 else (226, 96, 84), "mm", 255 * ud)
+                _texto(d, (x, cy + 238), sub, fs, PERGAMINO, "mm", 230 * ud)
+        if ud > .3:
+            _texto(d, (cx, cy - 10), "=", fuente("b", 120), (230, 80, 64), "mm", 255 * _eo((ud - .3) / .7))
+        # corona de huecos (se desvanece al desdoblarse, el anillo queda arriba)
+        Rr, cyr = 300 * (1 - .35 * ud), cy - 110 - 60 * ud
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dc = ImageDraw.Draw(capa)
+        huecos = []
+        for k in range(n):
+            ang = -math.pi / 2 + (k - (n - 1) / 2) * (math.pi * .9 / max(1, n - 1)) * (1 + ud) / 1
+            hx, hy = cx + math.cos(ang) * Rr, cyr + math.sin(ang) * Rr * .55
+            huecos.append((hx, hy))
+            dc.ellipse((hx - 34, hy - 34, hx + 34, hy + 34), outline=ORO_OSC + (int(a0),), width=3)
+            u = _eo((dt - mk[k]) / .5)
+            if u > 0:
+                _semillero(dc, hx, hy - 40 * (1 - u), 30, 255 * u, dt, fase=k)
+        if ud > 0:
+            dc.line(huecos + [huecos[0]] if n > 2 else huecos, fill=RAYO_R + (int(220 * ud),), width=5, joint="curve")
+        im.alpha_composite(_brillo(capa, 12, 1.3))
+        d = ImageDraw.Draw(im)
+        if llenos and ud < 1:
+            _texto(d, (M + 120, M + 150), f"{llenos} / {n}", fnum, (236, 80, 64), "lm", 255 * (1 - ud))
+        ur = _eo((dt - mk[n + 1]) / .5)
+        if ur > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (cx, M + h - 40), remate, fr, (230, 80, 64), "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 14, 1.5))
         return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
     return fn

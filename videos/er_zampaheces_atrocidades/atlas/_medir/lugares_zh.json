@@ -1,0 +1,100 @@
+{
+ "leyndell": {
+  "uv": [
+   0.445,
+   0.383
+  ],
+  "fuente": "⚠ [OJO] centro del anillo de murallas en ti_mundo_8k (hoja _medir/leyndell_zoom.jpg)"
+ },
+ "foso_exterior": {
+  "uv": [
+   0.428,
+   0.3505
+  ],
+  "fuente": "⚠ [OJO] franja de agua FUERA del anillo, por la muralla norte (raw/en_Blackguard_Big_Boggart: «outer moat along the northern wall… Capital Outskirts, due west from the Capital Rampart Site of Grace»); 1.ª invasión «middle of the moat»"
+ },
+ "foso_noreste": {
+  "uv": [
+   0.446,
+   0.3495
+  ],
+  "fuente": "⚠ [OJO] mismo foso norte, hacia el NE (2.ª invasión «lake northeast of Leyndell»)"
+ },
+ "plaza_pozo": {
+  "uv": [
+   0.4535,
+   0.3895
+  ],
+  "fuente": "⚠ [OJO] plaza redonda del centro (Fextralife: Avenue Balcony → escaleras → pozo al N del centro de la plaza = entrada al Subsuelo)"
+ },
+ "arbol_aureo": {
+  "uv": [
+   0.495,
+   0.415
+  ],
+  "fuente": "⚠ [OJO] tronco del Árbol Áureo pintado en el mapa"
+ },
+ "lago_capital": {
+  "uv": [
+   0.427,
+   0.373
+  ],
+  "fuente": "⚠ [OJO] el lago grande DENTRO del anillo (no es el Foso exterior)"
+ },
+ "altus": {
+  "uv": [
+   0.35,
+   0.33
+  ],
+  "fuente": "⚠ [OJO] meseta de Altus, junto al Árbol Áureo menor (.346,.305) en _medir/altus.jpg; el cuarto de la Mesa abre al llegar a Altus"
+ },
+ "mansion_volcan": {
+  "uv": [
+   0.245,
+   0.288
+  ],
+  "fuente": "⚠ [OJO] complejo de edificios en la ladera N del Monte Gelmir (_medir/gelmir.jpg); ruta inferida (Fextralife: Volcano Manor, Mt. Gelmir)"
+ },
+ "elphael": {
+  "uv": [
+   0.583,
+   0.122
+  ],
+  "fuente": "⚠ [OJO] base sur de la isla del Árbol Hierático (_medir/haligtree.jpg); Elphael = 2.ª parte del Haligtree. Usar como ZONA"
+ },
+ "mansion_fortificada": {
+  "uv": [
+   0.425,
+   0.392
+  ],
+  "fuente": "⚠ [OJO] lado oeste del anillo de Leyndell (West Capital Rampart; la página de Fextralife dio 404). Usar como ZONA"
+ },
+ "muralla_este": {
+  "uv": [
+   0.472,
+   0.372
+  ],
+  "fuente": "⚠ [OJO] East Capital Rampart, lado E del anillo. Usar como ZONA"
+ },
+ "alcoba_reina": {
+  "uv": [
+   0.487,
+   0.405
+  ],
+  "fuente": "⚠ [OJO] junto a la base del Árbol Áureo (Queen's Bedchamber, sala del trono de Morgott). Usar como ZONA"
+ },
+ "raya_lucaria": {
+  "uv": [
+   0.195,
+   0.53
+  ],
+  "fuente": "⚠ [OJO] academia amurallada sobre el lago (_medir/liurnia_s.jpg)"
+ },
+ "cabana_marisquero": {
+  "uv": [
+   0.215,
+   0.6
+  ],
+  "fuente": "⚠ [OJO] «southern half of the lake», al SO de la Villa de la Academia (ruinas sumergidas .215-.24,.555-.57) (_medir/liurnia_s.jpg). Usar como ZONA, no alfiler fino"
+ }
+}

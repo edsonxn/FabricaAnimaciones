@@ -1,0 +1,49 @@
+{
+ "T1_gancho": [
+  [
+   26.93,
+   30.66,
+   "intro_1: el esp\u00edritu del Zampaheces en su cuarto de la Mesa Redonda, entre cad\u00e1veres"
+  ],
+  [
+   46.49,
+   48.87,
+   "introb_0: una invasi\u00f3n del Zampaheces (el asesino)"
+  ]
+ ],
+ "T2_puerta": [],
+ "T3_bajo": [],
+ "T4_firma": [
+  [
+   310.33,
+   314.48,
+   "p4_2: un cad\u00e1ver de la Maldici\u00f3n del semillero sentado (y atado) en su silla"
+  ]
+ ],
+ "T5_copia": [
+  [
+   407.9,
+   414.47,
+   "p4b_1: el cad\u00e1ver atado a la silla al final de la biblioteca de la Mansi\u00f3n fortificada"
+  ],
+  [
+   434.09,
+   442.91,
+   "p4b_3: los dos cad\u00e1veres con la Maldici\u00f3n en Elphael"
+  ]
+ ],
+ "T6_celda": [
+  [
+   506.12,
+   511.6,
+   "p3_2: el cuerpo del Zampaheces en su celda d\u00e1ndose cabezazos contra la pared"
+  ]
+ ],
+ "T7_trasno": [
+  [
+   720.15,
+   727.42,
+   "p2_1: Trasno Terrible (el Granuja) en la Caba\u00f1a del marisquero"
+  ]
+ ]
+}

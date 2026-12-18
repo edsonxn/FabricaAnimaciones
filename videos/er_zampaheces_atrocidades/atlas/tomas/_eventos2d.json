@@ -1,0 +1,237 @@
+{
+ "_tiempos": "global",
+ "T1_gancho": [
+  [
+   16.25,
+   "mensaje "
+  ],
+  [
+   23.33,
+   "marcador Zampaheces"
+  ],
+  [
+   34.741,
+   "marcador La paz de la Mesa Redonda"
+  ],
+  [
+   38.262,
+   "pegatina Llave de la prisión"
+  ],
+  [
+   42.268,
+   "aviso Cinco atrocidades"
+  ],
+  [
+   43.088,
+   "marcador Leyndell"
+  ],
+  [
+   43.588,
+   "marcador Monte Gelmir"
+  ],
+  [
+   44.088,
+   "marcador Árbol Hierático"
+  ],
+  [
+   51.968,
+   "marcador Árbol Áureo"
+  ],
+  [
+   55.728,
+   "marcador Alguien más"
+  ],
+  [
+   60.348,
+   "marcador Le llevó lo que pedía"
+  ],
+  [
+   62.668,
+   "pegatina Tú"
+  ]
+ ],
+ "T2_puerta": [
+  [
+   100.795,
+   "marcador Duermes"
+  ],
+  [
+   101.595,
+   "marcador Compras"
+  ],
+  [
+   102.495,
+   "marcador Mejoras tus armas"
+  ],
+  [
+   108.075,
+   "marcador Junto al estudio de Gideon"
+  ],
+  [
+   111.995,
+   "marcador Lugar de gracia"
+  ]
+ ],
+ "T3_bajo": [
+  [
+   180.393,
+   "pegatina Maldición del semillero"
+  ],
+  [
+   184.593,
+   "marcador Leyndell"
+  ],
+  [
+   188.313,
+   "marcador El pozo"
+  ],
+  [
+   190.313,
+   "marcador Prisión de las alcantarillas"
+  ]
+ ],
+ "T4_firma": [
+  [
+   293.75,
+   "pegatina Más Maldiciones del semillero"
+  ],
+  [
+   300.75,
+   "marcador La capital"
+  ],
+  [
+   302.7,
+   "marcador Mansión del Volcán"
+  ],
+  [
+   304.03,
+   "marcador Elphael"
+  ],
+  [
+   305.87,
+   "marcador Árbol Hierático"
+  ],
+  [
+   315.695,
+   "marcador Sentado"
+  ],
+  [
+   327.42,
+   "marcador Los sienta. Los ata."
+  ]
+ ],
+ "T5_copia": [
+  [
+   385.19,
+   "aviso El detalle"
+  ],
+  [
+   388.21,
+   "marcador Mesa Redonda"
+  ],
+  [
+   392.41,
+   "marcador Mansión fortificada"
+  ],
+  [
+   397.03,
+   "mensaje "
+  ],
+  [
+   399.21,
+   "marcador El mismo trazado"
+  ],
+  [
+   402.897,
+   "marcador La biblioteca"
+  ],
+  [
+   406.077,
+   "marcador Su cuarto"
+  ],
+  [
+   414.57,
+   "marcador Un muerto atado"
+  ],
+  [
+   417.645,
+   "marcador Él, sentado"
+  ],
+  [
+   421.125,
+   "marcador En el mundo real"
+  ],
+  [
+   426.025,
+   "mensaje "
+  ],
+  [
+   432.534,
+   "marcador Refugio de los marginados"
+  ],
+  [
+   443.01,
+   "marcador Dos Maldiciones más"
+  ]
+ ],
+ "T6_celda": [
+  [
+   494.83,
+   "marcador Flores que te duermen"
+  ],
+  [
+   497.15,
+   "marcador Augurios encerrados"
+  ],
+  [
+   502.05,
+   "marcador La mano gigante enterrada"
+  ],
+  [
+   504.81,
+   "marcador La celda"
+  ],
+  [
+   511.7,
+   "marcador Su cuerpo"
+  ]
+ ],
+ "T7_trasno": [
+  [
+   707.207,
+   "marcador Cabaña del marisquero"
+  ],
+  [
+   709.047,
+   "pegatina Máscara de hierro"
+  ],
+  [
+   712.267,
+   "pegatina Gambones cocidos"
+  ],
+  [
+   713.547,
+   "pegatina Cangrejos cocidos"
+  ],
+  [
+   716.287,
+   "aviso Trasno Terrible"
+  ],
+  [
+   727.52,
+   "marcador Se muda"
+  ],
+  [
+   733.716,
+   "marcador Foso de la muralla"
+  ],
+  [
+   735.816,
+   "marcador Sigue vendiendo marisco"
+  ],
+  [
+   738.416,
+   "mensaje "
+  ]
+ ]
+}

@@ -1,0 +1,669 @@
+{
+ "T1_gancho": [
+  {
+   "tipo": "zona",
+   "t": 12.92,
+   "texto": "Las Tierras Intermedias"
+  },
+  {
+   "tipo": "mensaje",
+   "t0": 16.25,
+   "t1": 21.13,
+   "lineas": [
+    "El repugnante"
+   ],
+   "xy": [
+    960,
+    300
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 26.06,
+   "texto": "Mesa Redonda"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "espiritu",
+   "t0": 23.330000000000002,
+   "t1": 26.93,
+   "titulo": "Zampaheces",
+   "sub": "espíritu",
+   "lado": "arriba",
+   "largo": 60,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "espiritu",
+   "t0": 34.741,
+   "t1": 38.312,
+   "titulo": "La paz de la Mesa Redonda",
+   "icono": "table_of_lost_grace",
+   "lado": "abajo",
+   "largo": 55
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/llave_prision.png",
+   "xy": [
+    1480,
+    420
+   ],
+   "anc": "cm",
+   "t0": 38.262,
+   "t1": 41.271,
+   "tam": 250,
+   "giro": 4,
+   "titulo": "Llave de la prisión"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 42.268,
+   "t1": 44.288000000000004,
+   "texto": "Cinco atrocidades",
+   "sub": "del Zampaheces"
+  },
+  {
+   "tipo": "zona",
+   "t": 42.688,
+   "texto": "Las Tierras Intermedias"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "leyndell",
+   "t0": 43.088,
+   "t1": 46.49,
+   "titulo": "Leyndell",
+   "icono": "royal_capital",
+   "lado": "abajo",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gelmir",
+   "t0": 43.588,
+   "t1": 46.49,
+   "titulo": "Monte Gelmir",
+   "icono": "volcano_manor",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "halig",
+   "t0": 44.088,
+   "t1": 46.49,
+   "titulo": "Árbol Hierático",
+   "icono": "haligtree",
+   "lado": "abajo",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "arbol",
+   "t0": 51.968,
+   "t1": 54.587999999999994,
+   "titulo": "Árbol Áureo",
+   "sub": "a casa",
+   "lado": "abajo",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "puerta1",
+   "t0": 55.728,
+   "t1": 59.248,
+   "titulo": "Alguien más",
+   "sub": "le abrió la puerta",
+   "lado": "arriba",
+   "largo": 50,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "espiritu",
+   "t0": 60.348,
+   "t1": 62.668000000000006,
+   "titulo": "Le llevó lo que pedía",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/titere_zampaheces.png",
+   "xy": [
+    1450,
+    470
+   ],
+   "anc": "cm",
+   "t0": 62.668000000000006,
+   "t1": 68.444,
+   "tam": 300,
+   "giro": 3,
+   "titulo": "Tú"
+  }
+ ],
+ "T2_puerta": [
+  {
+   "tipo": "zona",
+   "t": 97.27499999999999,
+   "texto": "Mesa Redonda"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cama",
+   "t0": 100.795,
+   "t1": 104.735,
+   "titulo": "Duermes",
+   "icono": "site_of_grace",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tienda",
+   "t0": 101.595,
+   "t1": 104.735,
+   "titulo": "Compras",
+   "icono": "npc",
+   "lado": "abajo",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "forja",
+   "t0": 102.495,
+   "t1": 104.735,
+   "titulo": "Mejoras tus armas",
+   "icono": "forge_of_the_giants",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "puerta",
+   "t0": 108.075,
+   "t1": 110.555,
+   "titulo": "Junto al estudio de Gideon",
+   "sub": "cerrada",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "zona",
+   "t": 112.515,
+   "texto": "Meseta Altus"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gracia",
+   "t0": 111.99499999999999,
+   "t1": 113.175,
+   "titulo": "Lugar de gracia",
+   "icono": "site_of_grace",
+   "lado": "arriba",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 114.375,
+   "texto": "Mesa Redonda"
+  }
+ ],
+ "T3_bajo": [
+  {
+   "tipo": "zona",
+   "t": 179.673,
+   "texto": "Las Tierras Intermedias"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/semilla_maldicion.png",
+   "xy": [
+    430,
+    430
+   ],
+   "anc": "cm",
+   "t0": 180.393,
+   "t1": 183.893,
+   "tam": 240,
+   "giro": -4,
+   "titulo": "Maldición del semillero"
+  },
+  {
+   "tipo": "zona",
+   "t": 183.69299999999998,
+   "texto": "Leyndell, capital real"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "capital",
+   "t0": 184.59300000000002,
+   "t1": 187.91299999999998,
+   "titulo": "Leyndell",
+   "icono": "royal_capital",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pozo",
+   "t0": 188.31300000000002,
+   "t1": 189.73299999999998,
+   "titulo": "El pozo",
+   "sub": "por ahí se baja",
+   "lado": "abajo",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rejilla",
+   "t0": 190.313,
+   "t1": 194.046,
+   "titulo": "Prisión de las alcantarillas",
+   "icono": "subterranean_shunning_grounds",
+   "lado": "arriba",
+   "largo": 70,
+   "color": "#c0392b"
+  }
+ ],
+ "T4_firma": [
+  {
+   "tipo": "zona",
+   "t": 291.41,
+   "texto": "Las Tierras Intermedias"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/semilla_maldicion.png",
+   "xy": [
+    1500,
+    420
+   ],
+   "anc": "cm",
+   "t0": 293.75,
+   "t1": 297.85,
+   "tam": 210,
+   "giro": 5,
+   "titulo": "Más Maldiciones del semillero"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cap",
+   "t0": 300.75,
+   "t1": 302.65,
+   "titulo": "La capital",
+   "icono": "royal_capital",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "silla0",
+   "t0": 302.7,
+   "t1": 303.93,
+   "titulo": "Mansión del Volcán",
+   "icono": "volcano_manor",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "elf",
+   "t0": 304.03000000000003,
+   "t1": 307.535,
+   "titulo": "Elphael",
+   "icono": "elphael",
+   "lado": "abajo",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "halig4",
+   "t0": 305.87,
+   "t1": 309.495,
+   "titulo": "Árbol Hierático",
+   "icono": "haligtree",
+   "lado": "arriba",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "silla1",
+   "t0": 315.695,
+   "t1": 320.99,
+   "titulo": "Sentado",
+   "sub": "y atado",
+   "lado": "arriba",
+   "largo": 45,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "zona",
+   "t": 322.33,
+   "texto": "La firma"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "silla0",
+   "t0": 327.42,
+   "t1": 333.04999999999995,
+   "titulo": "Los sienta. Los ata.",
+   "lado": "arriba",
+   "largo": 45,
+   "color": "#c0392b"
+  }
+ ],
+ "T5_copia": [
+  {
+   "tipo": "aviso",
+   "t0": 385.19,
+   "t1": 388.11,
+   "texto": "El detalle",
+   "sub": "que casi nadie vio"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "copia",
+   "t0": 388.21000000000004,
+   "t1": 392.31,
+   "titulo": "Mesa Redonda",
+   "icono": "table_of_lost_grace",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "planta",
+   "t0": 392.41,
+   "t1": 397.23,
+   "titulo": "Mansión fortificada",
+   "sub": "Leyndell",
+   "icono": "royal_capital",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "mensaje",
+   "t0": 397.03000000000003,
+   "t1": 399.11,
+   "lineas": [
+    "Las mismas salas"
+   ],
+   "xy": [
+    960,
+    300
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "copia",
+   "t0": 399.21000000000004,
+   "t1": 402.997,
+   "titulo": "El mismo trazado",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "planta",
+   "t0": 402.897,
+   "t1": 405.97700000000003,
+   "titulo": "La biblioteca",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "copia",
+   "t0": 406.077,
+   "t1": 407.9,
+   "titulo": "Su cuarto",
+   "lado": "arriba",
+   "largo": 40,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "planta",
+   "t0": 414.57000000000005,
+   "t1": 417.545,
+   "titulo": "Un muerto atado",
+   "sub": "al final de la biblioteca",
+   "lado": "arriba",
+   "largo": 45,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "copia",
+   "t0": 417.64500000000004,
+   "t1": 427.994,
+   "titulo": "Él, sentado",
+   "sub": "en la copia del cuarto",
+   "lado": "abajo",
+   "largo": 45,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "planta",
+   "t0": 421.125,
+   "t1": 426.025,
+   "titulo": "En el mundo real",
+   "sub": "el muerto atado",
+   "lado": "abajo",
+   "largo": 45,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "mensaje",
+   "t0": 426.025,
+   "t1": 427.894,
+   "lineas": [
+    "Como si no se hubiera movido nunca"
+   ],
+   "xy": [
+    960,
+    300
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 428.694,
+   "texto": "Elphael, Árbol Hierático"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "elphael5",
+   "t0": 432.534,
+   "t1": 434.09,
+   "titulo": "Refugio de los marginados",
+   "icono": "elphael",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "elphael5",
+   "t0": 443.01000000000005,
+   "t1": 448.221,
+   "titulo": "Dos Maldiciones más",
+   "lado": "arriba",
+   "largo": 55,
+   "color": "#c0392b"
+  }
+ ],
+ "T6_celda": [
+  {
+   "tipo": "zona",
+   "t": 488.34999999999997,
+   "texto": "Leyndell, capital real"
+  },
+  {
+   "tipo": "zona",
+   "t": 491.05,
+   "texto": "Subsuelo de los marginados"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "fondo",
+   "t0": 494.83,
+   "t1": 497.05,
+   "titulo": "Flores que te duermen",
+   "lado": "arriba",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "fondo",
+   "t0": 497.15000000000003,
+   "t1": 500.69,
+   "titulo": "Augurios encerrados",
+   "lado": "arriba",
+   "largo": 40,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "fondo",
+   "t0": 502.04999999999995,
+   "t1": 504.31,
+   "titulo": "La mano gigante enterrada",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "celda",
+   "t0": 504.81,
+   "t1": 506.12,
+   "titulo": "La celda",
+   "lado": "arriba",
+   "largo": 40,
+   "color": "#c0392b"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "celda",
+   "t0": 511.70000000000005,
+   "t1": 514.722,
+   "titulo": "Su cuerpo",
+   "sub": "el de verdad",
+   "lado": "arriba",
+   "largo": 40,
+   "color": "#c0392b"
+  }
+ ],
+ "T7_trasno": [
+  {
+   "tipo": "zona",
+   "t": 705.727,
+   "texto": "Liurnia de los Lagos"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cabana",
+   "t0": 707.207,
+   "t1": 709.0469999999999,
+   "titulo": "Cabaña del marisquero",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "pegatinas/trasno.png",
+   "xy": [
+    1450,
+    480
+   ],
+   "anc": "cm",
+   "t0": 709.0469999999999,
+   "t1": 719.487,
+   "tam": 330,
+   "giro": 3,
+   "titulo": "Máscara de hierro"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "pegatinas/gambones.png",
+   "xy": [
+    470,
+    470
+   ],
+   "anc": "cm",
+   "t0": 712.2669999999999,
+   "t1": 716.187,
+   "tam": 230,
+   "giro": -5,
+   "titulo": "Gambones cocidos"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "pegatinas/cangrejos.png",
+   "xy": [
+    520,
+    760
+   ],
+   "anc": "cm",
+   "t0": 713.5469999999999,
+   "t1": 716.187,
+   "tam": 210,
+   "giro": 4,
+   "titulo": "Cangrejos cocidos"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 716.2869999999999,
+   "t1": 720.15,
+   "texto": "Trasno Terrible",
+   "sub": "el Granuja"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cabana",
+   "t0": 727.52,
+   "t1": 731.636,
+   "titulo": "Se muda",
+   "lado": "arriba",
+   "largo": 45
+  },
+  {
+   "tipo": "zona",
+   "t": 731.636,
+   "texto": "Afueras de la capital"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "foso",
+   "t0": 733.716,
+   "t1": 735.616,
+   "titulo": "Foso de la muralla",
+   "sub": "Leyndell",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "olla",
+   "t0": 735.8159999999999,
+   "t1": 738.216,
+   "titulo": "Sigue vendiendo marisco",
+   "lado": "arriba",
+   "largo": 40
+  },
+  {
+   "tipo": "mensaje",
+   "t0": 738.416,
+   "t1": 742.553,
+   "lineas": [
+    "Algo que no le contó a nadie"
+   ],
+   "xy": [
+    960,
+    300
+   ]
+  }
+ ]
+}

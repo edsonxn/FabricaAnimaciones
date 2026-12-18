@@ -1,0 +1,1146 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.25,
+  "tipo": "video",
+  "texto": "Lo viste en el primer minuto del juego. Antes de crear a tu personaje. Antes de elegir tu clase.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.25,
+  "t1": 17.99,
+  "tipo": "video",
+  "texto": "Un hombre colgado de una cadena, a contraluz, en una horca. La cinemática lo presenta con dos palabras: el repugnante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.99,
+  "t1": 25.49,
+  "tipo": "video",
+  "texto": "Y casi nadie se acuerda de él, porque la siguiente vez que lo ves está sentado en el suelo de un cuarto cerrado,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.49,
+  "t1": 34.132,
+  "tipo": "video",
+  "texto": "en la Mesa Redonda, rodeado de cadáveres. Y no te ataca. No puede. Hay algo que lo detiene.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.132,
+  "t1": 42.248,
+  "tipo": "video",
+  "texto": "Y ese algo que lo detiene, al final del camino, se lo quitas tú con tus propias manos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.248,
+  "t1": 54.508,
+  "tipo": "video",
+  "texto": "Hoy, cinco atrocidades del Zampaheces. El asesino que no se conforma con matar: siembra algo en los cadáveres para que sus almas nunca vuelvan a casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 54.508,
+  "t1": 60.468,
+  "tipo": "video",
+  "texto": "Y en las cinco hay alguien más. Alguien que le abrió la puerta, le llevó lo que pedía,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.468,
+  "t1": 68.264,
+  "tipo": "video",
+  "texto": "y acabó haciendo con sus propias manos lo que él no podía hacer. Lleva tu equipo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.264,
+  "t1": 78.824,
+  "tipo": "video",
+  "texto": "En el video de Bayle dijimos que el Zampaheces estaba a un solo pedido de entrar. Y José Manuel lo mandó al día siguiente, con cinco caritas llorando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 78.824,
+  "t1": 87.186,
+  "tipo": "video",
+  "texto": "José Manuel, el pedido que faltaba fue el tuyo. Lo que pase a partir de aquí también es culpa tuya.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.186,
+  "t1": 94.49,
+  "tipo": "video",
+  "texto": "Empezamos donde empieza todo. En el único sitio donde estaba quieto. Número cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.49,
+  "t1": 103.975,
+  "tipo": "video",
+  "texto": "La tregua que rompiste. La Mesa Redonda es el refugio de los Sinluz. Ahí duermes, compras, mejoras tus armas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.975,
+  "t1": 114.405,
+  "tipo": "video",
+  "texto": "Y al fondo, junto al estudio de Gideon, hay una puerta que no se abre. Se abre sola cuando tocas un lugar de gracia en la Meseta Altus.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 114.405,
+  "t1": 120.305,
+  "tipo": "video",
+  "texto": "Detrás hay una biblioteca. Y al fondo de la biblioteca, cadáveres apilados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.305,
+  "t1": 129.551,
+  "tipo": "video",
+  "texto": "Encima de ellos, un fantasma rojo, sentado en el suelo. La primera vez te desprecia y te pide que te vayas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.551,
+  "t1": 138.671,
+  "tipo": "video",
+  "texto": "Casi todo el mundo se va. Pero si le hablas otra vez, te explica por qué no te ha matado ya. Te pedí que no me molestaras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.671,
+  "t1": 145.916,
+  "tipo": "video",
+  "texto": "Da gracias a la paz de la Mesa Redonda. Es lo único que te salva de la muerte y de la profanación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.916,
+  "t1": 153.806,
+  "tipo": "video",
+  "texto": "Lo único. En la Mesa Redonda no se pelea. Esa es la regla. Y el Zampaheces la respeta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.806,
+  "t1": 163.321,
+  "tipo": "video",
+  "texto": "no por respeto, sino porque no le queda otra. Está ahí atrapado, como un perro atado en la puerta de una casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.321,
+  "t1": 172.241,
+  "tipo": "video",
+  "texto": "Y entonces llegas tú. Con algo en la bolsa que recogiste de un cadáver, sin saber qué era. Una Maldición del semillero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.241,
+  "t1": 179.773,
+  "tipo": "video",
+  "texto": "Y en cuanto entras, la huele. Espera. Has sentido la maldición. La huelo en ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 179.773,
+  "t1": 188.793,
+  "tipo": "video",
+  "texto": "Mi semillero está maduro y esperando. Ha sido un respiro muy breve, eso tengo que decirlo. Ahora ve y libera mi carne.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 188.793,
+  "t1": 200.006,
+  "tipo": "video",
+  "texto": "Está encerrada en la prisión de las alcantarillas, bajo la capital. Un respiro breve. Para él, la paz de la Mesa Redonda era una pausa en su trabajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 200.006,
+  "t1": 207.43,
+  "tipo": "video",
+  "texto": "Y la pausa la terminaste tú, con un objeto que ni siquiera habías leído.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.43,
+  "t1": 214.51,
+  "tipo": "video",
+  "texto": "Te da una llave. La Llave de la prisión de las alcantarillas. Su descripción empieza con una palabra:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.51,
+  "t1": 225.408,
+  "tipo": "video",
+  "texto": "asquerosa. Asquerosa llave recibida del Zampaheces. Abre la puerta de la prisión que parece haber en las alcantarillas del subsuelo de Leyndell.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 225.408,
+  "t1": 231.288,
+  "tipo": "video",
+  "texto": "Y aquí viene lo que casi nadie escuchó. En la misma Mesa Redonda está Roderika,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.288,
+  "t1": 240.461,
+  "tipo": "video",
+  "texto": "la chica que sobrevivió al taller de injertos de Godrick. Si eliges la opción de contarle algo, te dice que lo oye desde allí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.461,
+  "t1": 248.701,
+  "tipo": "video",
+  "texto": "Oigo los aullidos de los espíritus que temen una maldición. Tanto sufrimiento, infligido a quién sabe cuántas almas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.701,
+  "t1": 258.664,
+  "tipo": "video",
+  "texto": "Ni siquiera el injerto causó algo así. Deberías mantenerte alejado. Lo dice ella. La que vio cómo injertaban a sus compañeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.664,
+  "t1": 266.635,
+  "tipo": "video",
+  "texto": "Para Roderika, lo que hay detrás de esa puerta es peor que eso. Y te dijo que te alejaras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.635,
+  "t1": 276.095,
+  "tipo": "video",
+  "texto": "Brian nos escribió que le encanta cuando contestamos a la gente con cosas del juego, y que como no va leyendo cada objeto, aquí se entera del lore.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 276.095,
+  "t1": 283.475,
+  "tipo": "video",
+  "texto": "Brian, esta es para ti: Roderika te lo dijo en voz alta, sin que tuvieras que leer nada. Y aun así,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.475,
+  "t1": 291.49,
+  "tipo": "video",
+  "texto": "casi todos nos guardamos la llave. Número cuatro. La firma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.49,
+  "t1": 301.35,
+  "tipo": "video",
+  "texto": "Para seguir con su historia necesitas más Maldiciones del semillero. Y el juego te las va dejando en cadáveres, repartidos por el mapa. En la capital.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.35,
+  "t1": 309.705,
+  "tipo": "video",
+  "texto": "En la Mansión del Volcán. En Elphael, el tutor del Árbol Hierático. Las recoges como quien recoge runas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.705,
+  "t1": 319.65,
+  "tipo": "video",
+  "texto": "Pero fíjate en cómo están esos cadáveres. Casi todos están sentados en una silla. Y algunos, atados a ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.65,
+  "t1": 327.05,
+  "tipo": "video",
+  "texto": "No es un decorado al azar. Es una firma. El Zampaheces no deja los cuerpos tirados donde caen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.05,
+  "t1": 332.904,
+  "tipo": "video",
+  "texto": "Los sienta. Los ata. Y luego hace su trabajo con calma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 332.904,
+  "t1": 346.044,
+  "tipo": "video",
+  "texto": "La descripción de la Maldición lo cuenta en español sin rodeos. Maldición aparecida en un cuerpo eliminado y profanado por el Zampaheces. Se trata de una plaga que afecta a los cuernos de los augurios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 346.044,
+  "t1": 351.919,
+  "tipo": "video",
+  "texto": "El Zampaheces cultiva la maldición del semillero en los cadáveres. Cultiva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 351.919,
+  "t1": 360.729,
+  "tipo": "video",
+  "texto": "No dice que los mata. Dice que los cultiva. Para él un cadáver es tierra, y la maldición es lo que siembra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 360.729,
+  "t1": 370.574,
+  "tipo": "video",
+  "texto": "Por eso se llama semillero. Hasta su nombre lo delata. En japonés se llama el abominable comeheces. Y esa palabra,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.574,
+  "t1": 378.214,
+  "tipo": "video",
+  "texto": "abominable, comparte su primer carácter con el nombre de los augurios, los nacidos malditos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 378.214,
+  "t1": 387.41,
+  "tipo": "video",
+  "texto": "Desde el nombre, el juego ya lo pone del lado de los que quiere fabricar. Ahora, el detalle que casi nadie vio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.41,
+  "t1": 396.21,
+  "tipo": "video",
+  "texto": "La Mesa Redonda no es un edificio cualquiera. Es una copia de la Mansión fortificada de Leyndell, la que cruzas en la capital.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.21,
+  "t1": 404.077,
+  "tipo": "video",
+  "texto": "Las mismas salas, el mismo trazado. Y si en la Mansión fortificada vas hasta el final de la biblioteca,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.077,
+  "t1": 415.225,
+  "tipo": "video",
+  "texto": "justo en la sala que equivale a su cuarto en la Mesa Redonda, encuentras un cadáver. Atado a una silla. Con una Maldición del semillero encima.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 415.225,
+  "t1": 421.745,
+  "tipo": "video",
+  "texto": "El fantasma de la Mesa Redonda está sentado en la copia de una habitación donde, en el mundo real,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.745,
+  "t1": 429.434,
+  "tipo": "video",
+  "texto": "dejó un muerto atado. Como si no se hubiera movido nunca. Y hay dos más en Elphael.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.434,
+  "t1": 439.294,
+  "tipo": "video",
+  "texto": "El Árbol Hierático de Miquella fue el refugio de los marginados, de los que nadie quería. Esas dos maldiciones están ahí lo liberes o no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.294,
+  "t1": 448.177,
+  "tipo": "video",
+  "texto": "Es decir, ya había pasado por ahí antes de conocerte. Fue a matar al único sitio que acogía a los repudiados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.177,
+  "t1": 456.297,
+  "tipo": "video",
+  "texto": "Y tú las recoges. Las cinco. Porque la misión lo pide. Le quitas a cada muerto lo que él le sembró,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.297,
+  "t1": 461.453,
+  "tipo": "video",
+  "texto": "y se lo llevas de vuelta, como quien devuelve la cosecha al granjero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 461.453,
+  "t1": 474.313,
+  "tipo": "video",
+  "texto": "Rich nos escribió desde Brasil que está aprendiendo español con estos videos, y que le impresionó el guion y la narración. Rich, muchas gracias. Y aquí va la palabra del día:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 474.313,
+  "t1": 483.205,
+  "tipo": "video",
+  "texto": "semillero. Un lugar donde se siembra algo para que crezca. Ojalá la aprendas con un ejemplo mejor que este.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 483.205,
+  "t1": 490.18,
+  "tipo": "video",
+  "texto": "Número tres. Sal de tu cárcel. Con la llave en la mano bajas a las alcantarillas de Leyndell,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.18,
+  "t1": 500.23,
+  "tipo": "video",
+  "texto": "al Subsuelo de los marginados. Un laberinto de túneles, flores que te duermen y augurios encerrados que nadie quiere ver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 500.23,
+  "t1": 507.492,
+  "tipo": "video",
+  "texto": "Al fondo, pasada una mano gigante enterrada, hay una celda. Dentro está su cuerpo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.492,
+  "t1": 516.526,
+  "tipo": "video",
+  "texto": "El de verdad. Dándose cabezazos contra la pared. Y en cuanto te acercas, grita. ¡Sácame! ¡Sácame de aquí!",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 516.526,
+  "t1": 524.486,
+  "tipo": "video",
+  "texto": "¡Tengo que comer más! ¡Profanar más! Todo lo que te importa. Por generaciones. ¡Soy el Zampaheces!",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.486,
+  "t1": 533.895,
+  "tipo": "video",
+  "texto": "El azote de los vivos. Hasta aquí no hay nada que no sepas ya: es un loco encerrado en una celda. Pero el juego te da a elegir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.895,
+  "t1": 541.935,
+  "tipo": "video",
+  "texto": "Y la opción de liberarlo no se llama abrir la puerta. Se llama, literalmente, sal de tu cárcel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.935,
+  "t1": 549.307,
+  "tipo": "video",
+  "texto": "Y si la eliges, antes de salir, te explica lo que va a hacer. Con calma. Sin gritar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.307,
+  "t1": 559.007,
+  "tipo": "video",
+  "texto": "Ya llevo aquí bastante tiempo. Volveré a matar. Y profanaré cada cadáver con cuidado. Para asegurarme de que, cuando renazcan,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 559.007,
+  "t1": 567.43,
+  "tipo": "video",
+  "texto": "estén malditos. Ellos, y sus hijos, y los hijos de sus hijos, por siempre jamás.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.43,
+  "t1": 573.665,
+  "tipo": "video",
+  "texto": "Te lo dijo. Antes de salir, te leyó su plan. Y tú le abriste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 573.665,
+  "t1": 586.425,
+  "tipo": "video",
+  "texto": "Cuando vuelves a la Mesa Redonda, el cuarto está vacío. Y Roderika se ha dado cuenta. Ya no oigo las voces de los espíritus. El Zampaheces debe de haberse ido de la Mesa Redonda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 586.425,
+  "t1": 592.649,
+  "tipo": "video",
+  "texto": "Solo rezo para que no pase nada malo. En su sitio ha dejado un mensaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 592.649,
+  "t1": 602.113,
+  "tipo": "video",
+  "texto": "Te profanaré a ti después. Ven al foso de la muralla. Y lo peor no es eso. Después de liberarlo, su señal de invocación",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.113,
+  "t1": 612.868,
+  "tipo": "video",
+  "texto": "aparece en dos de las peleas más importantes del juego. Contra Mohg, en la Catedral de los Desamparados. Y contra Morgott, en la Alcoba de la reina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 612.868,
+  "t1": 617.248,
+  "tipo": "video",
+  "texto": "Puedes llamarlo y puedes pelear a su lado, como si fuera uno más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 617.248,
+  "t1": 628.828,
+  "tipo": "video",
+  "texto": "Contra Morgott, el rey de los augurios, que pasó la vida protegiendo el Árbol Áureo, tienes al asesino que quiere que todos nazcan malditos cubriéndote la espalda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 628.828,
+  "t1": 636.183,
+  "tipo": "video",
+  "texto": "Y el juego no te recuerda a quién estás llamando. Si lo matas cuando te invade, te deja su espada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.183,
+  "t1": 645.133,
+  "tipo": "video",
+  "texto": "La Espada de Milos, hecha con la columna de un gigante. Su descripción dice que Milos era pequeño para ser un gigante,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.133,
+  "t1": 651.683,
+  "tipo": "video",
+  "texto": "por lo que se consideraba que estaba mancillado y que era terriblemente grotesco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 651.683,
+  "t1": 661.35,
+  "tipo": "video",
+  "texto": "Hasta su arma está hecha de alguien a quien los demás despreciaron. Okami nos escribió que Millicent solo tiene una atrocidad:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 661.35,
+  "t1": 669.15,
+  "tipo": "video",
+  "texto": "invadirnos mientras intentamos no morir en el pantano. Okami, el Zampaheces también invade.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 669.15,
+  "t1": 680.664,
+  "tipo": "video",
+  "texto": "Pero él tiene la decencia de avisarte por escrito, y de decirte dónde. Y César nos escribió: Runa caída, eres mi fan, mándame un saludo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.664,
+  "t1": 687.704,
+  "tipo": "video",
+  "texto": "César, el orden es al revés. Los fans piden saludos. Los que los mandan son a los que admiran.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.704,
+  "t1": 695.759,
+  "tipo": "video",
+  "texto": "Pero no queremos que quedes mal. Un saludo, César. De parte de tu fan. Y ahora, el foso de la muralla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 695.759,
+  "t1": 705.807,
+  "tipo": "video",
+  "texto": "Porque ahí te espera alguien a quien seguramente le compraste la cena. Número dos. El que vendía gambones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.807,
+  "t1": 715.247,
+  "tipo": "video",
+  "texto": "En Liurnia, en la Cabaña del marisquero, hay un tipo grandote con una máscara de hierro. Te vende Gambones cocidos y Cangrejos cocidos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 715.247,
+  "t1": 723.687,
+  "tipo": "video",
+  "texto": "Le dicen el Granuja, y su nombre es Trasno Terrible. Es un ladrón, un preso, un tramposo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 723.687,
+  "t1": 730.816,
+  "tipo": "video",
+  "texto": "Y es de los personajes más queridos del juego. Si le compras gambones, Trasno se muda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 730.816,
+  "t1": 739.016,
+  "tipo": "video",
+  "texto": "Termina en las Afueras de la capital, junto al foso de la muralla de Leyndell. Ahí sigue vendiendo su marisco. Y si le preguntas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 739.016,
+  "t1": 748.222,
+  "tipo": "video",
+  "texto": "te cuenta algo que no le contó a nadie. ¿Has oído hablar del Zampaheces? Es un loco. Va a por todos. Los maldice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 748.222,
+  "t1": 756.322,
+  "tipo": "video",
+  "texto": "Si lo ves, mantente bien lejos. Estuve en la misma cárcel que él. Es un monstruo dejado de la mano de los dioses.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 756.322,
+  "t1": 763.638,
+  "tipo": "video",
+  "texto": "No un matón de poca monta como yo. Y luego sigue. Mata a la gente y maldice sus almas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.638,
+  "t1": 774.028,
+  "tipo": "video",
+  "texto": "Les hace de todo a los cadáveres, para que sigan malditos para siempre. Nunca he visto nada más asqueroso. Y nunca he tenido más miedo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 774.028,
+  "t1": 780.78,
+  "tipo": "video",
+  "texto": "Me quedé clavado en el sitio. Mientras le hacía todo eso a mi amigo. Trasno lo vio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 780.78,
+  "t1": 792.43,
+  "tipo": "video",
+  "texto": "Vio al Zampaheces profanar a un amigo suyo en la cárcel, y no pudo moverse. Y te lo cuenta para que tú no cometas el mismo error.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.43,
+  "t1": 801.73,
+  "tipo": "video",
+  "texto": "Si ya lo habías liberado, Trasno lo sabe, y te lo dice asustado: lo he vuelto a ver aquí, y he visto lo que les hace a los cuerpos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 801.73,
+  "t1": 808.657,
+  "tipo": "video",
+  "texto": "Era él, sin duda. Ese monstruo anda rondando por aquí. Te vas. Descansas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 808.657,
+  "t1": 817.871,
+  "tipo": "video",
+  "texto": "Vuelves. Y Trasno está atado a una silla. La misma silla. La misma firma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 817.871,
+  "t1": 824.831,
+  "tipo": "video",
+  "texto": "El hombre que te vendía la cena, profanado, a la orilla del foso. Y todavía habla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 824.831,
+  "t1": 835.016,
+  "tipo": "video",
+  "texto": "Bien merecido me lo tengo. Un final apropiado para un desgraciado con grandes ideas. Ayúdame, amigo. No quiero que me maldigan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 835.016,
+  "t1": 842.072,
+  "tipo": "video",
+  "texto": "Déjame morir. No quiero vivir así. Por favor. En japonés la frase es otra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 842.072,
+  "t1": 851.132,
+  "tipo": "video",
+  "texto": "Trasno no dice que no quiere vivir así. Dice: morir está bien, pero esta vez quiero nacer como es debido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 851.132,
+  "t1": 858.297,
+  "tipo": "video",
+  "texto": "Un ladrón que sabe que va a renacer, y lo único que pide es nacer limpio la próxima vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 858.297,
+  "t1": 870.837,
+  "tipo": "video",
+  "texto": "De su cuerpo sale una Maldición del semillero. Y su máscara, la Máscara de hierro de granuja, dice que lo volvió mucho más amenazante, y que le ayudó a conseguir lo que quería.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 870.837,
+  "t1": 877.284,
+  "tipo": "video",
+  "texto": "No obstante, también es un reflejo de su vacío. Ahora cuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 877.284,
+  "t1": 886.574,
+  "tipo": "video",
+  "texto": "Trasno se mudó al foso porque tú le compraste gambones. Si no se los compras hasta acabar con el Zampaheces, Trasno sobrevive.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 886.574,
+  "t1": 892.944,
+  "tipo": "video",
+  "texto": "El Zampaheces salió porque tú le abriste la celda, después de que Trasno te pidiera que te alejaras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 892.944,
+  "t1": 905.568,
+  "tipo": "video",
+  "texto": "Y la maldición que sale de su cuerpo, ¿a quién se la llevas? Al Zampaheces. Es una de las cinco que necesitas. Le das el alma de tu amigo al hombre que lo mató.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 905.568,
+  "t1": 911.088,
+  "tipo": "video",
+  "texto": "Scarlet nos escribió: al fin, gracias Profeta, Gran Runa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 911.088,
+  "t1": 921.43,
+  "tipo": "video",
+  "texto": "Scarlet, gracias a ti. Y que conste: a ti el Profeta te da las gracias. A Trasno solo le dimos gambones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 921.43,
+  "t1": 929.25,
+  "tipo": "video",
+  "texto": "Número uno. Tú eres el Zampaheces. Después de lo de Trasno, el Zampaheces te invade ahí mismo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 929.25,
+  "t1": 938.871,
+  "tipo": "video",
+  "texto": "en el foso. Y si lo vences, vuelve a la Mesa Redonda, a su cuarto. Ya no te desprecia. Ahora te mira distinto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 938.871,
+  "t1": 945.591,
+  "tipo": "video",
+  "texto": "Ahí estás. Rechazaste mi bendición. Aunque la maldición se agita dentro de ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 945.591,
+  "t1": 954.571,
+  "tipo": "video",
+  "texto": "Nadie lo había conseguido antes. ¿Cómo?, pensé. Y entonces lo entendí. Que tú eres, de hecho, yo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 954.571,
+  "t1": 962.573,
+  "tipo": "video",
+  "texto": "Y yo soy el Zampaheces. Es mi carne la que debe recibir la bendición. Tú eres yo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 962.573,
+  "t1": 972.619,
+  "tipo": "video",
+  "texto": "Para él no eres un enemigo que lo venció. Eres el único que puede terminar su trabajo. Y te pide algo. Dame tu bendición.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 972.619,
+  "t1": 979.929,
+  "tipo": "video",
+  "texto": "Profana mi carne con la maldición del semillero. Una y otra vez. Hasta que esté hecho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 979.929,
+  "t1": 989.421,
+  "tipo": "video",
+  "texto": "Hasta que se forme un anillo maldito que algún día profane la Orden misma. Vuelves a la celda. Su cuerpo ya no se da cabezazos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 989.421,
+  "t1": 998.181,
+  "tipo": "video",
+  "texto": "Ahora está sentado. Atado a una silla. Como Trasno. Como los cadáveres de la capital. Como su firma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 998.181,
+  "t1": 1006.742,
+  "tipo": "video",
+  "texto": "Y la única opción que te da el juego es usar la maldición del semillero. Una vez. Sales. Vuelves a entrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1006.742,
+  "t1": 1015.802,
+  "tipo": "video",
+  "texto": "Otra vez. Cinco veces. Lo que él les hizo a incontables cadáveres, ahora lo haces tú con el suyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1015.802,
+  "t1": 1024.369,
+  "tipo": "video",
+  "texto": "Él no puede hacerlo solo. Por eso te necesitaba. Carlos nos escribió que cada vez que juega arrasa con todo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1024.369,
+  "t1": 1030.589,
+  "tipo": "video",
+  "texto": "que en este juego no hay inocentes. Carlos, tienes razón. Y en este video,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1030.589,
+  "t1": 1040.07,
+  "tipo": "video",
+  "texto": "el menos inocente de todos lleva tu nombre. Antes de la última parte, la fila. José Luis espera a Parches,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1040.07,
+  "t1": 1050.61,
+  "tipo": "video",
+  "texto": "y quiere que sea el mejor de todos. Demoledor nos recuerda que nos faltan las atrocidades de Sellen. Y Wolf espera atrocidades en Bloodborne.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1050.61,
+  "t1": 1058.22,
+  "tipo": "video",
+  "texto": "Wolf, aquí no hay sangre de Yharnam, pero lo apuntamos con cariño. Dinos en los comentarios quién va ahora:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1058.22,
+  "t1": 1066.3,
+  "tipo": "video",
+  "texto": "Parches, Sellen o Rennala. Cada comentario se lee, uno por uno, y con ellos se decide lo que viene.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1066.3,
+  "t1": 1077.412,
+  "tipo": "video",
+  "texto": "Y si este video te hizo mirar distinto a la Mesa Redonda, suscríbete. Estamos en mil novecientos. Faltan cien para los dos mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1077.412,
+  "t1": 1082.112,
+  "tipo": "video",
+  "texto": "Ahora sí. Cuando terminas, el Zampaheces muere en la silla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1082.112,
+  "t1": 1091.629,
+  "tipo": "video",
+  "texto": "Y te deja la Runa reparadora de la Maldición de los Caídos. Su descripción termina con una línea que casi nadie leyó hasta el final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1091.629,
+  "t1": 1100.509,
+  "tipo": "video",
+  "texto": "Si la Orden se profana al completo, la profanación ya no será tal, y por cada maldición habrá una bendición maldita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1100.509,
+  "t1": 1109.324,
+  "tipo": "video",
+  "texto": "Si todo está maldito, nada lo está, y ese era su plan desde el principio. Y ya te había hecho las cuentas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1109.324,
+  "t1": 1116.384,
+  "tipo": "video",
+  "texto": "He matado a incontables. Y he profanado a incontables. Pronto darán fruto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1116.384,
+  "t1": 1127.224,
+  "tipo": "video",
+  "texto": "Cientos renacerán malditos, y tendrán miles de hijos malditos, que tendrán decenas de miles más. Y algunos nacerán como yo, y matarán,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1127.224,
+  "t1": 1137.384,
+  "tipo": "video",
+  "texto": "y profanarán, y bendecirán en mi lugar. Necios podridos. Mi destino era el más grande, el más brillante de todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1137.384,
+  "t1": 1142.924,
+  "tipo": "video",
+  "texto": "En japonés, esa última palabra no es destino. Es guía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1142.924,
+  "t1": 1153.121,
+  "tipo": "video",
+  "texto": "La misma palabra de la Guía de la Gracia, la luz dorada que te señala el camino durante todo el juego. Él también se sentía guiado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1153.121,
+  "t1": 1162.481,
+  "tipo": "video",
+  "texto": "Al recargar, junto a su cuerpo, está su armadura. El Casco de augurio dice que recuerda a un augurio con los cuernos cortados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1162.481,
+  "t1": 1169.661,
+  "tipo": "video",
+  "texto": "El corazón de un augurio atrapado en un cuerpo humano. No podría haber una existencia más cruel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1169.661,
+  "t1": 1178.321,
+  "tipo": "video",
+  "texto": "¿Qué importa, pues, si la maldición puede con todo? Y la Armadura de augurio lleva un medallón en forma de sol.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-138",
+  "t0": 1178.321,
+  "t1": 1184.981,
+  "tipo": "video",
+  "texto": "Representa tanto a la guía que vio en su momento como al Círculo al que esta un día conducirá.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-139",
+  "t0": 1184.981,
+  "t1": 1196.348,
+  "tipo": "video",
+  "texto": "El Círculo al que conduce es el que reparas tú, con su runa. Y en la Mesa Redonda, Roderika ya no oye las voces. Pero algo es distinto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-140",
+  "t0": 1196.348,
+  "t1": 1204.088,
+  "tipo": "video",
+  "texto": "Casi estoy segura de que los espíritus han escapado de su encierro. ¿Tuviste tú algo que ver?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-141",
+  "t0": 1204.088,
+  "t1": 1214.228,
+  "tipo": "video",
+  "texto": "Si te gustan los secretos que el juego no te cuenta, en Crónicas de Tamriel, nuestro canal hermano, hacemos lo mismo con Skyrim. Te lo dejo aquí al final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-142",
+  "t0": 1214.228,
+  "t1": 1220.508,
+  "tipo": "video",
+  "texto": "Tú le abriste la celda. Tú le llevaste las maldiciones. Tú las usaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-143",
+  "t0": 1220.508,
+  "t1": 1230.0,
+  "tipo": "video",
+  "texto": "Y él lo dijo antes que nadie. Tú eres, de hecho, yo.",
+  "clip_s": 8
+ }
+]

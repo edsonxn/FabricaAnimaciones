@@ -17,6 +17,8 @@ Fichas translúcidas: el clip sigue debajo (regla de canal de la Secuencia YT).
   barras(titulo, filas, unidad)     barras horizontales que crecen (comparar marcas, países, años); una por marca
   ingredientes(lista, resalta)      etiqueta de ingredientes que se escribe; los índices de `resalta` se marcan en naranja
   linea_tiempo(titulo, hitos)       años sobre una banda transportadora; un hito por marca
+  receta_vaso(capas) / ojo_mito() / hogares(fraccion, cifra)   N.º 42-44 (mpm_colgate): vaso que se llena por capas,
+                                    el cuadrito del tubo (mito → sensor), casitas que se encienden
 Probar SIEMPRE con una hoja de cuadros (`hoja()`) antes de `fx`.
 """
 import math
@@ -550,6 +552,49 @@ def _icono(d, tipo, cx, cy, s, col, a, t):
         r = s * (.04 + .06 * ph)
         d.ellipse((cx + s * .31 - r, cy - s * .48 - ph * s * .14 - r, cx + s * .31 + r, cy - s * .48 - ph * s * .14 + r),
                   outline=col + (int(a * (1 - ph)),), width=max(1, lw - 1))
+    # ---- pasta de dientes (mpm_colgate, 18-dic-2026)
+    elif tipo == "bascula":        # báscula con plato que baja y aguja que sube
+        k = (1 + math.sin(t * 2.2)) / 2
+        yy = cy - s * .26 + k * s * .05
+        d.line((cx - s * .3, yy, cx + s * .3, yy), fill=c, width=lw)
+        d.line((cx, yy, cx, cy + s * .04), fill=c, width=lw)
+        d.rectangle((cx - s * .36, cy + s * .04, cx + s * .36, cy + s * .4), outline=c, width=lw)
+        a2 = math.pi * (1.15 + .5 * k)
+        d.line((cx, cy + s * .3, cx + s * .2 * math.cos(a2), cy + s * .3 + s * .2 * math.sin(a2)), fill=c, width=max(1, lw - 1))
+    elif tipo == "vacio":          # tanque mezclador con aspas y burbujas que SALEN por arriba (vacío)
+        d.rounded_rectangle((cx - s * .3, cy - s * .26, cx + s * .3, cy + s * .4), 14, outline=c, width=lw)
+        d.line((cx, cy - s * .42, cx, cy + s * .2), fill=c, width=lw)
+        g = t * 3
+        for q in (0, math.pi):
+            d.line((cx, cy + s * .14, cx + s * .2 * math.cos(g + q), cy + s * .14 + s * .05 * math.sin(g + q)), fill=c, width=lw)
+        for k in range(3):
+            ph = (t * .9 + k / 3) % 1
+            xx = cx + (k - 1) * s * .12
+            r = s * .035
+            yy = cy - s * .1 - ph * s * .44
+            d.ellipse((xx - r, yy - r, xx + r, yy + r), outline=col + (int(a * (1 - ph)),), width=max(1, lw - 1))
+    elif tipo == "tubo":           # tubo de pasta: cuerpo, hombro y tapa
+        d.polygon([(cx - s * .2, cy - s * .18), (cx + s * .2, cy - s * .18), (cx + s * .2, cy + s * .26), (cx + s * .24, cy + s * .4),
+                   (cx - s * .24, cy + s * .4), (cx - s * .2, cy + s * .26)], outline=c, width=lw)
+        d.polygon([(cx - s * .2, cy - s * .18), (cx - s * .07, cy - s * .3), (cx + s * .07, cy - s * .3), (cx + s * .2, cy - s * .18)], outline=c, width=lw)
+        d.rectangle((cx - s * .08, cy - s * .42, cx + s * .08, cy - s * .3), outline=c, width=lw)
+        k = (t * .8) % 1
+        d.line((cx - s * .14, cy + s * (.2 - .3 * k), cx + s * .14, cy + s * (.2 - .3 * k)), fill=col + (int(a * .6),), width=max(1, lw - 1))
+    elif tipo == "cuadrito":       # el cuadrito de color del tubo y el ojo eléctrico que lo lee (destella)
+        d.rectangle((cx - s * .36, cy - s * .1, cx + s * .36, cy + s * .34), outline=c, width=lw)
+        d.rectangle((cx + s * .2, cy + s * .2, cx + s * .32, cy + s * .3), fill=c)
+        d.ellipse((cx - s * .1, cy - s * .42, cx + s * .1, cy - s * .26), outline=c, width=lw)
+        if (t * 1.4) % 1 < .5:
+            d.line((cx, cy - s * .26, cx + s * .26, cy + s * .22), fill=col + (int(a * .8),), width=max(1, lw - 1))
+    elif tipo == "sellado":        # dos mordazas calientes que aprietan la cola del tubo
+        g = s * .08 * (1 + math.sin(t * 3)) / 2
+        d.rectangle((cx - s * .16, cy - s * .4, cx + s * .16, cy + s * .1), outline=c, width=lw)
+        for q in (-1, 1):
+            x0 = cx + q * (s * .2 + g)
+            d.rectangle((min(x0, x0 + q * s * .16), cy + s * .06, max(x0, x0 + q * s * .16), cy + s * .3), outline=c, width=lw)
+        for k in range(3):
+            yy = cy + s * .14 + k * s * .06
+            d.line((cx - s * .16, yy, cx + s * .16, yy), fill=c, width=max(1, lw - 1))
     else:                          # máquina genérica
         d.rectangle((cx - s * .38, cy - s * .3, cx + s * .38, cy + s * .3), outline=c, width=lw)
         d.line((cx - s * .38, cy, cx + s * .38, cy), fill=c, width=lw)
@@ -681,6 +726,12 @@ def plano(estaciones, activa=None, titulo="LÍNEA DE PRODUCCIÓN", sub=None, w=1
                 d.polygon([(px - 17, py + 6), (px + 17, py + 6), (px + 13, py + 22), (px - 13, py + 22)], fill=(92, 50, 26, 255))
                 d.ellipse((px - 17, py - 24, px + 17, py + 10), fill=(236, 178, 52, 255), outline=BLANCO + (255,), width=2)
                 d.ellipse((px - 8, py - 18, px - 1, py - 11), fill=(255, 236, 160, 255))
+            elif pieza == "tubo":        # mpm_colgate: tubo blanco con banda roja, tapa al frente
+                py -= 4
+                d.polygon([(px - 26, py - 11), (px + 14, py - 11), (px + 22, py - 5), (px + 22, py + 5), (px + 14, py + 11),
+                           (px - 26, py + 11)], fill=(236, 236, 240, 255), outline=BLANCO + (255,))
+                d.rectangle((px - 26, py - 11, px - 8, py + 11), fill=(210, 30, 40, 255))
+                d.rectangle((px + 22, py - 6, px + 30, py + 6), fill=(240, 240, 244, 255), outline=(150, 150, 160, 255))
             elif pieza == "grano":       # costal de grano verde
                 d.rounded_rectangle((px - 16, py - 20, px + 16, py + 22), 9, fill=(150, 120, 80, 255), outline=BLANCO + (255,), width=2)
             elif pieza == "botella":
@@ -1230,6 +1281,180 @@ def patente(numero="PATENTE EP 1433384", w=1500, h=760, columnas=6):
             if k2 > .9:
                 _txt(d, (x0 + paso * .5, yb - rr - 60), "14", fn_, TINTA, "mm", 255 * _eo((dt - t2 - 1.2) / .3))
         return _bgra(im, min(_eo(dt / .35), max(0.0, (dur - dt) / .35)))
+    return fn
+
+
+# ------------------------------------------------------------------ animaciones 42-44 (mpm_colgate, 18-dic-2026)
+def receta_vaso(capas, titulo="LA RECETA", nota=None, w=1120, h=820):
+    """N.º 42 RECETA EN EL VASO: un vaso de laboratorio se LLENA por capas, una por marca de la voz; cada capa cae como un
+    chorro desde arriba y se asienta con su altura proporcional al %; a la derecha, su nombre y su % (la última, en naranja).
+    capas = [(nombre, pct, (r, g, b))] de abajo hacia arriba (pct puede ser None = «poquito»: capa delgada sin número)."""
+    ft = fuente("b", 46, "Bold Condensed")
+    fn_ = fuente("b", 34, "SemiBold Condensed")
+    fp = fuente("b", 44, "Bold Condensed")
+    fno = fuente("b", 24, "SemiBold Condensed")
+    vx0, vx1, vy0, vy1 = 110, 520, 150, h - 90           # interior del vaso
+    alto = vy1 - vy0
+    _alt = lambda p: (p[0] if isinstance(p, tuple) else p) or 1.5   # pct = (alto, "texto") → rango de la fuente («20-50 %»)
+    tot = sum(_alt(p) for _, p, _ in capas)
+    hs = [alto * .92 * _alt(p) / tot for _, p, _ in capas]
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.74)
+        d = ImageDraw.Draw(im)
+        _txt(d, (M + w / 2, M + 54), titulo, ft, AMARILLO, "mm", 255 * _eo(dt / .4), stroke=2, track=2)
+        X0, X1, Y0, Y1 = M + vx0, M + vx1, M + vy0, M + vy1
+        y = Y1
+        for i, (nom, pct, col) in enumerate(capas):
+            ti = marcas[i] if i < len(marcas) else .4 + i * .9
+            k = _eo((dt - ti - .35) / .55)               # la capa sube después de que el chorro llega
+            hh = hs[i] * k
+            if dt > ti and k < 1:                         # chorro que cae
+                kc = _eo((dt - ti) / .35)
+                xc = (X0 + X1) / 2 + (i % 3 - 1) * 60
+                d.rounded_rectangle((xc - 16, Y0 - 90, xc + 16, Y0 - 90 + (y - hh - (Y0 - 90)) * kc), 14, fill=col + (235,))
+            if hh > 2:
+                d.rectangle((X0 + 6, y - hh, X1 - 6, y), fill=col + (255,))
+                d.line((X0 + 6, y - hh, X1 - 6, y - hh), fill=tuple(min(255, c + 40) for c in col) + (255,), width=4)
+            if k > .05:
+                ultimo = i == len(capas) - 1
+                ym = y - hs[i] / 2
+                d.line((X1 + 14, ym, X1 + 70, ym), fill=HUESO + (int(220 * k),), width=3)
+                txt = pct[1] if isinstance(pct, tuple) else (_num(pct, 0 if pct >= 10 else 1) + " %") if pct else "un poquito"
+                _txt(d, (X1 + 84, ym - 18), txt, fp, NARANJA if ultimo else AMARILLO, "lm", 255 * k, stroke=2)
+                _txt(d, (X1 + 84, ym + 22), nom, fn_, BLANCO, "lm", 255 * k)
+            y -= hs[i] * k
+        # el vaso (vidrio) encima de las capas: contorno grueso y marcas de medida
+        d.line((X0, Y0 - 30, X0, Y1), fill=(220, 235, 245, 230), width=7)
+        d.line((X1, Y0 - 30, X1, Y1), fill=(220, 235, 245, 230), width=7)
+        d.line((X0, Y1, X1, Y1), fill=(220, 235, 245, 230), width=7)
+        d.line((X1, Y0 - 30, X1 + 26, Y0 - 52), fill=(220, 235, 245, 230), width=7)
+        for j in range(1, 6):
+            yy = Y1 - alto * j / 6
+            d.line((X0 + 8, yy, X0 + 40, yy), fill=(220, 235, 245, 170), width=3)
+        d.rectangle((X0 + 14, Y0, X0 + 26, Y1 - 20), fill=(255, 255, 255, 50))
+        if nota:
+            _txt(d, (M + w / 2, M + h - 30), nota, fno, GRIS, "mm", 230 * _eo((dt - .4) / .4))
+        return _entrada(im, dt, dur)
+    return fn
+
+
+def ojo_mito(colores=(("VERDE", (40, 170, 70)), ("AZUL", (40, 90, 220)), ("ROJO", (220, 40, 40)), ("NEGRO", (20, 20, 20))),
+             mitos=("NATURAL", "NATURAL + MEDICINA", "NATURAL + QUÍMICOS", "PURO QUÍMICO"), verdad="PARA EL SENSOR DE LA MÁQUINA",
+             w=1640, h=560):
+    """N.º 43 EL CUADRITO (mito): cuatro colas de tubo con su cuadrito de color. marcas[0] = bajo cada una sale lo que dice el
+    mito (tarjetas que se escriben); marcas[1] = sello rojo «FALSO» que golpea; marcas[2] = un rayo de sensor barre los cuadritos
+    (cada uno destella al pasar) y las tarjetas cambian a `verdad`."""
+    fm = fuente("b", 30, "Bold Condensed")
+    fv = fuente("b", 40, "Bold Condensed")
+    fs = fuente("i", 120)
+    n = len(colores)
+    paso = (w - 160) / n
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.74)
+        d = ImageDraw.Draw(im)
+        t0 = marcas[0] if marcas else .4
+        t1 = marcas[1] if len(marcas) > 1 else t0 + 2.4
+        t2 = marcas[2] if len(marcas) > 2 else t1 + 1.6
+        ks = _eo((dt - t2) / 1.2) if dt > t2 else 0.0        # barrido del sensor 0..1
+        for i, (nom, col) in enumerate(colores):
+            cx = M + 80 + paso * (i + .5)
+            k = _eo((dt - .1 - i * .12) / .4)
+            # cola del tubo: engargolado con estrías + cuerpo rojo
+            yt = M + 60 + 30 * (1 - k)
+            d.rounded_rectangle((cx - 120, yt, cx + 120, yt + 220), 10, fill=(236, 234, 228, int(255 * k)), outline=(120, 120, 120, int(255 * k)), width=3)
+            for s_ in range(6):
+                d.line((cx - 112, yt + 10 + s_ * 7, cx + 112, yt + 10 + s_ * 7), fill=(160, 160, 160, int(255 * k)), width=2)
+            d.rectangle((cx - 120, yt + 150, cx + 120, yt + 220), fill=(200, 24, 24, int(255 * k)))
+            xq = cx + 60
+            d.rectangle((xq - 26, yt + 70, xq + 26, yt + 122), fill=col + (int(255 * k),), outline=(255, 255, 255, int(200 * k)), width=2)
+            xs = M + 60 + (w - 120) * ks                      # destello cuando el rayo pasa por el cuadrito
+            if 0 < ks and abs(xs - xq) < 60:
+                d.rectangle((xq - 40, yt + 56, xq + 40, yt + 136), outline=VERDE + (255,), width=6)
+            # tarjeta: mito → verdad
+            km = _eo((dt - t0 - i * .25) / .4)
+            yc = M + h - 150
+            if km > 0:
+                es_verdad = ks > 0 and xs > xq
+                d.rounded_rectangle((cx - paso / 2 + 14, yc, cx + paso / 2 - 14, yc + 96), 10,
+                                    fill=((20, 60, 34) if es_verdad else (26, 30, 34)) + (int(235 * km),),
+                                    outline=(VERDE if es_verdad else (80, 86, 92)) + (int(255 * km),), width=3)
+                _txt(d, (cx, yc + 30), nom, fm, col if nom != "NEGRO" else HUESO, "mm", 255 * km, stroke=2)
+                txt = ajustar("SENSOR" if es_verdad else mitos[i], "b", 40, paso - 50, peso="Bold Condensed")
+                _txt(d, (cx, yc + 68), "SENSOR" if es_verdad else mitos[i], txt, BLANCO, "mm", 255 * km)
+        if dt > t1 and ks < 1:                                 # sello FALSO
+            kf = _reb((dt - t1) / .35) * (1 - _eo((dt - max(t1 + .6, t2 - .35)) / .3))   # se apaga ANTES del barrido
+            if kf > 0:
+                sello = Image.new("RGBA", (760, 220), (0, 0, 0, 0))
+                ds_ = ImageDraw.Draw(sello)
+                ds_.rounded_rectangle((8, 8, 752, 212), 18, outline=ROJO + (255,), width=12)
+                _txt(ds_, (380, 116), "FALSO", fs, ROJO, "mm", 255)
+                sello = sello.rotate(-9, expand=True, resample=Image.BICUBIC)
+                s2 = sello.resize((max(1, int(sello.width * (1.8 - .8 * min(1, kf)))), max(1, int(sello.height * (1.8 - .8 * min(1, kf))))))
+                s2 = _bgra_pil(s2, min(1.0, kf))
+                im.alpha_composite(s2, (int(M + w / 2 - s2.width / 2), int(M + h / 2 - s2.height / 2 - 60)))
+        if ks > 0:                                             # rayo del sensor
+            xs = M + 60 + (w - 120) * ks
+            d = ImageDraw.Draw(im)
+            d.line((xs, M + 40, xs, M + 300), fill=ROJO + (230,), width=6)
+            d.line((xs, M + 40, xs, M + 300), fill=(255, 200, 200, 255), width=2)
+            if ks >= 1:
+                _txt(d, (M + w / 2, M + 30), verdad, fv, VERDE, "mm", 255 * _eo((dt - t2 - 1.2) / .3), stroke=3, track=1)
+        return _entrada(im, dt, dur)
+    return fn
+
+
+def _bgra_pil(im, alfa):
+    if alfa >= 1:
+        return im
+    a = np.asarray(im).copy()
+    a[..., 3] = (a[..., 3] * max(0.0, alfa)).astype(np.uint8)
+    return Image.fromarray(a, "RGBA")
+
+
+def hogares(fraccion, cifra_txt, sub=None, cols=10, filas=5, w=1500, h=760, semilla=3):
+    """N.º 44 HOGARES: una cuadrícula de casitas (cols × filas) se ENCIENDE una por una en orden al azar hasta `fraccion`
+    (ventanas amarillas + un tubito rojo en la puerta); con marcas[1] sale `cifra_txt` gigante y `sub` debajo.
+    marcas[0] = empiezan a encenderse."""
+    import random as _r
+    fc = fuente("b", 110, "Bold Condensed")
+    fs = fuente("b", 36, "SemiBold Condensed")
+    n = cols * filas
+    orden = list(range(n))
+    _r.Random(semilla).shuffle(orden)
+    on = set(orden[:int(round(n * fraccion))])
+    rank = {c: i for i, c in enumerate(o for o in orden if o in on)}
+    cw = (w - 120) / cols
+    ch = (h - 300) / filas
+
+    def casa(d, x, y, s, prendida, a):
+        cuerpo = (250, 214, 90) if prendida else (70, 76, 84)
+        d.polygon([(x - s * .5, y - s * .1), (x, y - s * .55), (x + s * .5, y - s * .1)], fill=((200, 40, 40) if prendida else (90, 96, 104)) + (a,))
+        d.rectangle((x - s * .38, y - s * .12, x + s * .38, y + s * .42), fill=cuerpo + (a,))
+        d.rectangle((x - s * .26, y + .02 * s, x - s * .08, y + s * .18), fill=(40, 44, 50, a))
+        d.rectangle((x + s * .08, y + .02 * s, x + s * .26, y + s * .18), fill=(40, 44, 50, a))
+        if prendida:
+            d.rounded_rectangle((x - s * .07, y + s * .24, x + s * .07, y + s * .42), 3, fill=(230, 30, 30, a))
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.74)
+        d = ImageDraw.Draw(im)
+        t0 = marcas[0] if marcas else .3
+        t1 = marcas[1] if len(marcas) > 1 else t0 + 2.2
+        paso_t = min(.06, max(.012, (t1 - t0 - .3) / max(1, len(on))))
+        s = min(cw, ch) * .82
+        for c in range(n):
+            x = M + 60 + cw * (c % cols + .5)
+            y = M + 70 + ch * (c // cols + .5)
+            prendida = c in on and dt >= t0 + rank[c] * paso_t
+            casa(d, x, y, s, prendida, int(255 * _eo((dt - .05 * (c % cols)) / .4)))
+        kc = _eo((dt - t1) / .4)
+        if kc > 0:
+            _txt(d, (M + w / 2, M + h - 150 + 20 * (1 - kc)), cifra_txt, fc, AMARILLO, "mm", 255 * kc, stroke=4)
+            if sub:
+                _txt(d, (M + w / 2, M + h - 62), sub, fs, BLANCO, "mm", 255 * kc, stroke=2, track=1)
+        return _entrada(im, dt, dur)
     return fn
 
 

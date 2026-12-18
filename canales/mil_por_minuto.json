@@ -79,6 +79,20 @@
       "publicar": "2026-12-11T21:00:00Z",
       "formato": "cómo se fabrica + negocio (15:37), secuencia YT con contador de Rocher de esquina, plano de la línea (12 estaciones), 3D de arcilla del bombón (7 tomas, bombon3d.py), Kit Atlas en DIORAMA (5 tomas, 7 %), animaciones nuevas 38-41 (capas, calendario, pirámide, patente) + íconos nuevos, voz Brian C",
       "nota": "5.º video del canal. Programado vie 11-dic 15:00 CDMX (pedido del usuario: el canal llevaba 5 días sin publicar). Gancho de curiosidad: 6 de cada 10 Rocher se venden en oct-dic + pausa de verano + planta sin cámaras. Título y descripción en inglés por API (§R70); miniatura EN («HOW IT'S MADE», Flow) pendiente en Studio > Idiomas. No monetizado. Comentario de @argomcia6405 (caduca 13-dic) dentro."
+    },
+    {
+      "video": "mpm_colgate",
+      "id": "TRhfTj7eWR4",
+      "titulo": "Así se FABRICA Colgate: 9,000 millones de tubos al año",
+      "subido": "2026-12-18",
+      "subido_hora": "2026-12-18T21:45:00Z",
+      "visibilidad": "private",
+      "publicar": "2026-12-19T21:00:00Z",
+      "formato": "cómo se fabrica + negocio (13:56), secuencia YT con contador de tubos de esquina, plano de la línea (12 estaciones), 5 tomas 3D de arcilla (rayas, llenado, sensor del cuadrito, mezcla al vacío, tubo), animaciones nuevas receta_vaso, hogares, ojo_mito; metraje: Morristown (TNECD), Colgate oficial, noticieros, CNN Aquafresh y máquinas Norden/IWK/Kalix/AISA/ACE con placa «no es Colgate»",
+      "prueba": "categoría no comestible",
+      "idiomas": [
+        "en"
+      ]
     }
   ],
   "ideas": {

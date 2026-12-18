@@ -1,0 +1,890 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.495,
+  "tipo": "video",
+  "texto": "Aprietas el tubo, y sale una tira perfecta: blanca, con rayas de color, todas derechitas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.495,
+  "t1": 14.603,
+  "tipo": "video",
+  "texto": "Y alguna vez te preguntaste cómo le meten las rayas. Lo lógico sería pensar que el tubo tiene compartimentos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-003",
+  "t0": 14.603,
+  "t1": 22.092,
+  "tipo": "video",
+  "texto": "Uno para cada color. Pues no. Si lo cortas a lo largo, adentro hay un solo hueco.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-004",
+  "t0": 22.092,
+  "t1": 32.965,
+  "tipo": "video",
+  "texto": "Ese es apenas el primer truco. El tubo también se llena al revés, por la parte de abajo. Y el cuadrito de color que tiene en la punta no significa lo que te contaron.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-005",
+  "t0": 32.965,
+  "t1": 40.421,
+  "tipo": "video",
+  "texto": "Y todo esto pasa a una escala absurda: esta marca fabrica unos nueve mil millones de tubos al año.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-006",
+  "t0": 40.421,
+  "t1": 47.969,
+  "tipo": "video",
+  "texto": "Hoy entramos a ver cómo se hace la pasta Colgate. Y el negocio que hay detrás de algo que usas dos veces al día.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-007",
+  "t0": 47.969,
+  "t1": 55.257,
+  "tipo": "video",
+  "texto": "Y mira la esquina: ese contador son los tubos que esta empresa ha fabricado desde que empezó este video.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-008",
+  "t0": 55.257,
+  "t1": 59.249,
+  "tipo": "video",
+  "texto": "Todo empieza en Nueva York, en 1806.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-009",
+  "t0": 59.249,
+  "t1": 68.539,
+  "tipo": "video",
+  "texto": "Un joven, William Colgate, abre un negocio en una calle del sur de Manhattan. No vende pasta de dientes. Vende jabón y velas.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-010",
+  "t0": 68.539,
+  "t1": 76.006,
+  "tipo": "video",
+  "texto": "Años después, también almidón. Durante más de sesenta años, Colgate fue una empresa de jabón.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-011",
+  "t0": 76.006,
+  "t1": 82.486,
+  "tipo": "video",
+  "texto": "La primera pasta llega hasta 1873. Y no venía en tubo: venía en un frasco,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-012",
+  "t0": 82.486,
+  "t1": 89.258,
+  "tipo": "video",
+  "texto": "de esos que se quedaban abiertos en el baño. En 1896 llega la idea que lo cambió todo:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-013",
+  "t0": 89.258,
+  "t1": 96.908,
+  "tipo": "video",
+  "texto": "la pasta en tubo plegable. Colgate no inventó el tubo; un dentista de Connecticut ya lo usaba unos años antes.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-014",
+  "t0": 96.908,
+  "t1": 106.275,
+  "tipo": "video",
+  "texto": "Pero Colgate fue quien lo llevó a todas las casas. Y aquellos primeros tubos eran de metal. De estaño, y luego de plomo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-015",
+  "t0": 106.275,
+  "t1": 111.885,
+  "tipo": "video",
+  "texto": "En 1928 se une con otra jabonera famosa, la del jabón Palmolive.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-016",
+  "t0": 111.885,
+  "t1": 120.535,
+  "tipo": "video",
+  "texto": "De ahí sale el nombre que hoy ves en la caja: Colgate-Palmolive. Y dos años después empieza a cotizar en la bolsa de Nueva York.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-017",
+  "t0": 120.535,
+  "t1": 126.97,
+  "tipo": "video",
+  "texto": "Hoy es una de las empresas más antiguas de esa bolsa. Antes de entrar a la planta:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-018",
+  "t0": 126.97,
+  "t1": 135.27,
+  "tipo": "video",
+  "texto": "casi nadie de los que ven Mil por Minuto está suscrito. Si te gusta saber cómo se hace lo que compras, suscríbete. Es gratis,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-019",
+  "t0": 135.27,
+  "t1": 142.572,
+  "tipo": "video",
+  "texto": "y nos ayuda a abrir la siguiente fábrica. Ahora sí. Cofia, bata y zapatos de seguridad.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-020",
+  "t0": 142.572,
+  "t1": 148.667,
+  "tipo": "video",
+  "texto": "Vamos a la línea. Estación uno: los ingredientes.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-021",
+  "t0": 148.667,
+  "t1": 156.904,
+  "tipo": "video",
+  "texto": "Llegan como polvos y como líquidos, en tolvas de acero que se mueven por toda la planta. Y aquí viene la primera sorpresa.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-022",
+  "t0": 156.904,
+  "t1": 165.058,
+  "tipo": "video",
+  "texto": "Si lees la etiqueta de una Colgate Triple Acción, el ingrediente número uno no es el flúor. Es agua.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-023",
+  "t0": 165.058,
+  "t1": 174.485,
+  "tipo": "video",
+  "texto": "El número dos es carbonato de calcio. Básicamente, piedra caliza molida muy fina. Es lo que pule el diente sin rayar el esmalte.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-024",
+  "t0": 174.485,
+  "t1": 180.255,
+  "tipo": "video",
+  "texto": "Estación dos: el pesado. Cada ingrediente se pesa antes de entrar al tanque,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-025",
+  "t0": 180.255,
+  "t1": 187.069,
+  "tipo": "video",
+  "texto": "porque una receta así no se hace al tanteo. Estación tres: la base líquida.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-026",
+  "t0": 187.069,
+  "t1": 198.319,
+  "tipo": "video",
+  "texto": "Primero va el agua, junto con sorbitol o glicerina. Esos dos están ahí para algo muy simple: que la pasta no se seque ni se ponga dura dentro del tubo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-027",
+  "t0": 198.319,
+  "t1": 204.079,
+  "tipo": "video",
+  "texto": "Estación cuatro: el espesante. Es una goma, de celulosa o xantana,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-028",
+  "t0": 204.079,
+  "t1": 209.932,
+  "tipo": "video",
+  "texto": "y es la que hace que la pasta salga del tubo en una tira y se quede quieta sobre el cepillo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-029",
+  "t0": 209.932,
+  "t1": 219.308,
+  "tipo": "video",
+  "texto": "Pero tiene mala fama en la planta: si entra de golpe, se hace grumos que ninguna paleta deshace. Por eso se mezcla primero aparte.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-030",
+  "t0": 219.308,
+  "t1": 225.798,
+  "tipo": "video",
+  "texto": "Estación cinco: los activos. Aquí entra el flúor, que es el que de verdad cuida el diente,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-031",
+  "t0": 225.798,
+  "t1": 233.606,
+  "tipo": "video",
+  "texto": "y la sacarina, que la endulza sin azúcar. Estación seis: el abrasivo, el polvo que pule.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-032",
+  "t0": 233.606,
+  "t1": 240.534,
+  "tipo": "video",
+  "texto": "Entra después, poco a poco, porque cuesta mojarlo y tiende a hacer bolas. Estación siete:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-033",
+  "t0": 240.534,
+  "t1": 247.916,
+  "tipo": "video",
+  "texto": "la mezcla. Y aquí hay un detalle que casi nadie conoce: se mezcla al vacío.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-034",
+  "t0": 247.916,
+  "t1": 255.816,
+  "tipo": "video",
+  "texto": "Todos los polvos traen aire. Si lo dejas adentro, la pasta se llena de burbujas. Así que se le saca el aire al tanque,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-035",
+  "t0": 255.816,
+  "t1": 264.517,
+  "tipo": "video",
+  "texto": "y las burbujas suben y desaparecen. Al final, con la paleta girando despacio, entran el sabor a menta y el detergente.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-036",
+  "t0": 264.517,
+  "t1": 270.157,
+  "tipo": "video",
+  "texto": "Sí, detergente. Es el que hace la espuma. Va al último y despacio,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-037",
+  "t0": 270.157,
+  "t1": 278.796,
+  "tipo": "video",
+  "texto": "para que no se haga una montaña de espuma dentro del tanque. Pregunta rápida, y la respuesta va al final.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-038",
+  "t0": 278.796,
+  "t1": 285.336,
+  "tipo": "video",
+  "texto": "¿Cuántos tubos de pasta de dientes se venden en el mundo cada año? ¿A, dos mil millones?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-039",
+  "t0": 285.336,
+  "t1": 295.43,
+  "tipo": "video",
+  "texto": "¿B, veinte mil millones? ¿O C, doscientos mil millones? Déjala en los comentarios antes de que te la diga.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-040",
+  "t0": 295.43,
+  "t1": 302.099,
+  "tipo": "video",
+  "texto": "Ahora sí: las rayas. Cada color se prepara en su propio tanque, con su propio colorante.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-041",
+  "t0": 302.099,
+  "t1": 305.939,
+  "tipo": "video",
+  "texto": "Y se mantienen separados hasta el último momento.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-042",
+  "t0": 305.939,
+  "t1": 315.929,
+  "tipo": "video",
+  "texto": "El primer truco para rayar la pasta lo patentó un inventor estadounidense en 1955. Era un tubito escondido dentro de la boquilla.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-043",
+  "t0": 315.929,
+  "t1": 323.629,
+  "tipo": "video",
+  "texto": "Primero se cargaba el color junto a la boca del tubo, y luego la pasta blanca. Al apretar, la blanca pasaba por el tubito",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-044",
+  "t0": 323.629,
+  "t1": 332.784,
+  "tipo": "video",
+  "texto": "y empujaba la de color por unos canales, y la pintaba por fuera justo al salir. La propia Colgate patentó su versión en 1990:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-045",
+  "t0": 332.784,
+  "t1": 337.662,
+  "tipo": "video",
+  "texto": "un cono dentro de la boquilla, con ranuras para dos colores.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-046",
+  "t0": 337.662,
+  "t1": 345.868,
+  "tipo": "video",
+  "texto": "Pero hoy, según la empresa, ya no usa nada de eso. Ni tubitos, ni compartimentos, ni trucos en la tapa.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-047",
+  "t0": 345.868,
+  "t1": 355.203,
+  "tipo": "video",
+  "texto": "Lo que hace es más simple y más elegante: llena el tubo con los colores a la vez, acomodados como rebanadas de pizza vistas desde arriba.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-048",
+  "t0": 355.203,
+  "t1": 360.883,
+  "tipo": "video",
+  "texto": "¿Y por qué no se revuelven? Porque la pasta es tan espesa que no fluye como un líquido:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-049",
+  "t0": 360.883,
+  "t1": 370.461,
+  "tipo": "video",
+  "texto": "avanza en bloque. Lo que está pegado a la pared sale pegado a la pared. Por eso, cuando aprietas, las rayas salen por fuera, en su lugar.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-050",
+  "t0": 370.461,
+  "t1": 376.8,
+  "tipo": "video",
+  "texto": "Parece que se van a mezclar. Pero no. En una planta de otra marca de pasta con rayas,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-051",
+  "t0": 376.8,
+  "t1": 384.155,
+  "tipo": "video",
+  "texto": "en Inglaterra, llenan tubos transparentes de prueba solo para revisar que los colores queden acomodados a lo largo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-052",
+  "t0": 384.155,
+  "t1": 391.845,
+  "tipo": "video",
+  "texto": "Y si aprietas el tubo hasta el último gramo, al final sí sale todo revuelto, medio gris. Ya lo habías visto.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-053",
+  "t0": 391.845,
+  "t1": 399.7,
+  "tipo": "video",
+  "texto": "Ahora sabes por qué. Volvamos a la línea. Estación ocho: el tubo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-054",
+  "t0": 399.7,
+  "t1": 405.86,
+  "tipo": "video",
+  "texto": "El tubo clásico se hace de una lámina con capas de plástico y una capa delgadísima de aluminio.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-055",
+  "t0": 405.86,
+  "t1": 413.831,
+  "tipo": "video",
+  "texto": "Se imprime, se enrolla en un cilindro y se suelda la orilla. Y ese tubo llega a la llenadora ya con la tapa puesta.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-056",
+  "t0": 413.831,
+  "t1": 419.336,
+  "tipo": "video",
+  "texto": "Con el fondo abierto. Estación nueve: el cuadrito.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-057",
+  "t0": 419.336,
+  "t1": 429.756,
+  "tipo": "video",
+  "texto": "Cada tubo gira en su lugar hasta que un sensor de luz encuentra ese cuadrito de color impreso en la orilla. Así la máquina sabe exactamente dónde cortar y sellar,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-058",
+  "t0": 429.756,
+  "t1": 436.956,
+  "tipo": "video",
+  "texto": "y que el sello quede derecho con el dibujo. Si el sensor no lo encuentra, el tubo se va para afuera.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-059",
+  "t0": 436.956,
+  "t1": 442.976,
+  "tipo": "video",
+  "texto": "Estación diez: el llenado. Los tubos van de cabeza, con la tapa hacia abajo,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-060",
+  "t0": 442.976,
+  "t1": 449.676,
+  "tipo": "video",
+  "texto": "y una boquilla los llena desde arriba, por el extremo abierto. Por eso te dije que se llenan al revés:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-061",
+  "t0": 449.676,
+  "t1": 458.456,
+  "tipo": "video",
+  "texto": "la parte plana que aprietas al final del tubo es lo último que se hace en la fábrica. Estación once: el sellado.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-062",
+  "t0": 458.456,
+  "t1": 467.107,
+  "tipo": "video",
+  "texto": "Aire caliente derrite la orilla, unas mordazas la aplastan, y en ese mismo sello queda grabado el código del lote.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-063",
+  "t0": 467.107,
+  "t1": 474.457,
+  "tipo": "video",
+  "texto": "Estación doce: la caja. Cada tubo entra a su caja de cartón, las cajas a otras cajas,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-064",
+  "t0": 474.457,
+  "t1": 480.747,
+  "tipo": "video",
+  "texto": "y un robot las acomoda en tarimas. Una de las plantas de la marca está en Morristown, Tennessee.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-065",
+  "t0": 480.747,
+  "t1": 490.334,
+  "tipo": "video",
+  "texto": "Su gobierno dice que ahí se hacen miles de libras de pasta por hora, suficiente para surtir a toda Norteamérica.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-066",
+  "t0": 490.334,
+  "t1": 496.803,
+  "tipo": "video",
+  "texto": "Ahora, la escala. Nueve mil millones de tubos al año, solo de esta marca.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-067",
+  "t0": 496.803,
+  "t1": 506.371,
+  "tipo": "video",
+  "texto": "Son unos diecisiete mil tubos por minuto. Con ese ritmo, este canal tendría que cambiarse el nombre a Diecisiete Mil por Minuto.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-068",
+  "t0": 506.371,
+  "t1": 512.031,
+  "tipo": "video",
+  "texto": "Y de todo el dinero que se gasta en pasta de dientes en el planeta, alrededor de cuarenta y uno de",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-069",
+  "t0": 512.031,
+  "t1": 519.409,
+  "tipo": "video",
+  "texto": "cada cien dólares terminan en esta empresa. En 2018, una consultora que mide lo que hay en las alacenas de",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-070",
+  "t0": 519.409,
+  "t1": 526.586,
+  "tipo": "video",
+  "texto": "todo el mundo la puso como la segunda marca más elegida del planeta. Solo detrás de Coca-Cola.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-071",
+  "t0": 526.586,
+  "t1": 534.812,
+  "tipo": "video",
+  "texto": "Y con un dato que ninguna otra tenía: estaba en seis de cada diez hogares del mundo. Desde entonces bajó un lugar:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-072",
+  "t0": 534.812,
+  "t1": 542.93,
+  "tipo": "video",
+  "texto": "en el ranking de 2025, un detergente la pasó. Pero sigue en el podio.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-073",
+  "t0": 542.93,
+  "t1": 552.458,
+  "tipo": "video",
+  "texto": "Ahora, el dinero. En 2025, Colgate-Palmolive vendió veinte mil trescientos ochenta y dos millones de dólares.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-074",
+  "t0": 552.458,
+  "t1": 557.158,
+  "tipo": "video",
+  "texto": "Casi la mitad de eso, cuarenta y cuatro de cada cien, sale de la boca:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-075",
+  "t0": 557.158,
+  "t1": 562.471,
+  "tipo": "video",
+  "texto": "pasta, cepillos y enjuague. Y aquí va un dato que casi nadie sabe:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-076",
+  "t0": 562.471,
+  "t1": 572.131,
+  "tipo": "video",
+  "texto": "la segunda parte más grande del negocio no es el jabón. Es comida para perro y gato. La empresa es dueña de la marca Hill's,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-077",
+  "t0": 572.131,
+  "t1": 579.205,
+  "tipo": "video",
+  "texto": "que vendió más de cuatro mil seiscientos millones de dólares. Lo más interesante es el margen.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-078",
+  "t0": 579.205,
+  "t1": 585.458,
+  "tipo": "video",
+  "texto": "De cada cien dólares que vende, unos sesenta le quedan después de pagar lo que cuesta fabricar.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-079",
+  "t0": 585.458,
+  "t1": 595.608,
+  "tipo": "video",
+  "texto": "Ojo: de ahí todavía tiene que pagar publicidad, sueldos e impuestos. Pero da una idea de cuánto vale una marca que todo el mundo reconoce.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-080",
+  "t0": 595.608,
+  "t1": 604.813,
+  "tipo": "video",
+  "texto": "Su gran rival es Crest, de Procter and Gamble, que en todo el cuidado de la boca dice tener casi treinta de cada cien dólares del mundo.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-081",
+  "t0": 604.813,
+  "t1": 609.603,
+  "tipo": "video",
+  "texto": "¿Y en Latinoamérica? Vendió casi cuatro mil ochocientos millones de dólares.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-082",
+  "t0": 609.603,
+  "t1": 619.062,
+  "tipo": "video",
+  "texto": "Y el país que más empujó ese crecimiento fue México. Porque en México, esta marca es casi de la familia.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-083",
+  "t0": 619.062,
+  "t1": 622.828,
+  "tipo": "video",
+  "texto": "En 2026 cumplió cien años en el país.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-084",
+  "t0": 622.828,
+  "t1": 634.253,
+  "tipo": "video",
+  "texto": "Y la propia empresa dice que su planta de Guanajuato es la más grande que tiene en el mundo. En San José Iturbide, Guanajuato, también tiene su centro de distribución más grande del planeta:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-085",
+  "t0": 634.253,
+  "t1": 640.439,
+  "tipo": "video",
+  "texto": "cien mil metros cuadrados, por donde sale la mitad de todo lo que vende en México.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-086",
+  "t0": 640.439,
+  "t1": 648.155,
+  "tipo": "video",
+  "texto": "De México incluso sale pasta para Estados Unidos. Y en muchas casas de México a la pasta ni siquiera se le dice pasta:",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-087",
+  "t0": 648.155,
+  "t1": 653.941,
+  "tipo": "video",
+  "texto": "se le dice la Colgate, aunque sea de otra marca. En 1988,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-088",
+  "t0": 653.941,
+  "t1": 661.707,
+  "tipo": "video",
+  "texto": "uno de sus comerciales en México lo protagonizó nada menos que Hugo Sánchez. Y también ha tenido sus sustos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-089",
+  "t0": 661.707,
+  "t1": 670.547,
+  "tipo": "video",
+  "texto": "En agosto de 2025, la autoridad sanitaria de México pidió retirar una sola presentación, la Colgate Total Clean Mint,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-090",
+  "t0": 670.547,
+  "t1": 677.139,
+  "tipo": "video",
+  "texto": "por quejas de irritación en encías y boca. La empresa defendió que su producto es seguro. En Uruguay,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-091",
+  "t0": 677.139,
+  "t1": 685.43,
+  "tipo": "video",
+  "texto": "su gobierno atribuyó los casos a un saborizante nuevo. El resto de las pastas de la marca no entró en ese aviso.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-092",
+  "t0": 685.43,
+  "t1": 692.677,
+  "tipo": "video",
+  "texto": "Ahora, los mitos. Vamos a separarlos con datos. Primero, el famoso cuadrito.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-093",
+  "t0": 692.677,
+  "t1": 700.137,
+  "tipo": "video",
+  "texto": "En internet circula que el verde significa natural, el azul natural con medicina, el rojo natural con",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-094",
+  "t0": 700.137,
+  "t1": 707.633,
+  "tipo": "video",
+  "texto": "químicos y el negro puro químico. Falso. Es la marca para el sensor de la máquina, la que vimos en la línea.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-095",
+  "t0": 707.633,
+  "t1": 716.524,
+  "tipo": "video",
+  "texto": "La propia empresa lo explica, y lo de los colores es un rumor viejo. Segundo: ¿las rayas van en compartimentos separados?",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-096",
+  "t0": 716.524,
+  "t1": 721.875,
+  "tipo": "video",
+  "texto": "Hoy, no. Un solo hueco, y la física hace el resto.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-097",
+  "t0": 721.875,
+  "t1": 729.595,
+  "tipo": "video",
+  "texto": "Tercero: ¿por qué el jugo de naranja sabe horrible después de lavarte los dientes? Por el detergente de la espuma.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-098",
+  "t0": 729.595,
+  "t1": 738.221,
+  "tipo": "video",
+  "texto": "Apaga por un rato lo dulce en tu lengua y deja pasar lo amargo. Esta sí es cierta, y la explica la misma marca.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-099",
+  "t0": 738.221,
+  "t1": 745.541,
+  "tipo": "video",
+  "texto": "Cuarto: ¿ocho de cada diez dentistas recomiendan Colgate? En Reino Unido, en 2007,",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-100",
+  "t0": 745.541,
+  "t1": 754.225,
+  "tipo": "video",
+  "texto": "le prohibieron ese anuncio: en la encuesta los dentistas podían elegir varias marcas, y otra salió casi igual de recomendada.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-101",
+  "t0": 754.225,
+  "t1": 761.136,
+  "tipo": "video",
+  "texto": "Y el famoso cuatro de cada cinco dentistas ni siquiera es de pasta. Es de unos chicles sin azúcar.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-102",
+  "t0": 761.136,
+  "t1": 767.736,
+  "tipo": "video",
+  "texto": "Quinto: en los años cincuenta, los anuncios presumían un escudo invisible llamado Gardol.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-103",
+  "t0": 767.736,
+  "t1": 773.537,
+  "tipo": "video",
+  "texto": "Sonaba a ciencia ficción. Era, otra vez, un tipo de detergente.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-104",
+  "t0": 773.537,
+  "t1": 785.394,
+  "tipo": "video",
+  "texto": "Y sexto: en la Segunda Guerra Mundial, en Estados Unidos, para comprar pasta tenías que entregar el tubo viejo. El metal hacía falta para la guerra.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-105",
+  "t0": 785.394,
+  "t1": 790.894,
+  "tipo": "video",
+  "texto": "Así que la próxima vez que aprietes el tubo, piensa en todo lo que pasó para llegar ahí.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-106",
+  "t0": 790.894,
+  "t1": 798.125,
+  "tipo": "video",
+  "texto": "Agua y piedra caliza molida. Un tanque al que le sacan el aire. Colores acomodados como rebanadas de pizza.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-107",
+  "t0": 798.125,
+  "t1": 805.354,
+  "tipo": "video",
+  "texto": "Un tubo que se llena de cabeza. Y un cuadrito que solo existe para que una máquina sepa dónde cortar.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-108",
+  "t0": 805.354,
+  "t1": 812.274,
+  "tipo": "video",
+  "texto": "La respuesta de la trivia: la B. En el mundo se venden unos veinte mil millones de tubos al año.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-109",
+  "t0": 812.274,
+  "t1": 823.154,
+  "tipo": "video",
+  "texto": "Y casi la mitad salen de esta sola marca. Y el contador de la esquina: mientras veías este video, esta empresa fabricó más de doscientos mil tubos.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-110",
+  "t0": 823.154,
+  "t1": 827.234,
+  "tipo": "video",
+  "texto": "Si quieres que entremos a la fábrica de otra marca, dime cuál en los comentarios.",
+  "clip_s": 7
+ },
+ {
+  "id": "scene-111",
+  "t0": 827.234,
+  "t1": 835.625,
+  "tipo": "video",
+  "texto": "Y suscríbete a Mil por Minuto: aquí desarmamos lo que compras todos los días.",
+  "clip_s": 7
+ }
+]

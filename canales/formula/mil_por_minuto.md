@@ -71,7 +71,34 @@
 - **Protegido en `nucleo/filtro_canal.py`** como Tamriel/Radio Yermo (prefijo de videos `mpm_`). Sin promo cruzada hasta que tenga ≥ 2 públicos.
 - **Frecuencia y hora:** ciclo 4 días, **15:00 CDMX** desde el 25-nov-2026 (antes 18:37; el usuario pidió más temprano). TV 77 %, MX 100 %, sugeridos 90 %: salir 3-4 h antes del pico de TV de la noche. Revisar con «Horas de actividad» de Studio cuando haya datos.
 
-## FÓRMULA VIGENTE — investigación del 2026-12-10 (R45; corregida el mismo día tras revisión)
+## FÓRMULA VIGENTE — investigación del 2026-12-18 (R45; para `mpm_colgate`)
+**Fuentes:** `yt metricas mil_por_minuto 90` (`canales/metricas/mil_por_minuto_2026-12-18.json`) + `ideas mil_por_minuto --actualizar` (18-dic 18:18 UTC, 25 de 349 canales, ~1 352 de cuota; `canales/metricas/ideas/mil_por_minuto.md`) + `yt comentarios` (21 d: 0 nuevos) + yt-dlp (metraje).
+
+**Lo nuestro (90 d):** 9 subs, 1 640 vistas, 9 397 min, 420 s de media, 47,9 % visto. Tráfico: sugeridos 72 % de vistas y 93 % del tiempo; suscripciones 20 %; búsqueda 4 %. TV 55 %, MX 52 %.
+| video | vistas | % visto | dur. media | variable que probaba | ret. 10 % → final |
+|---|---:|---:|---:|---|---|
+| Takis (cifra) | 839 | 43,2 | 367 s | — (base) | 0,66 → 0,25 |
+| Coca-Cola (cifra) | 421 | **55,2** | 493 s | — (base) | **0,72 → 0,44** |
+| Monster (curiosidad «lo que hay DENTRO») | 314 | 49,9 | 496 s | gancho de curiosidad | 0,66 → 0,37 |
+| Nescafé (noticia/pleito) | 168 | 43,5 | 307 s | noticia caliente | 0,62 → 0,27 |
+| **Ferrero (temporada navideña) — 7 d** | **13** | **23,5** | 220 s | temporada + Atlas diorama en el gancho | sin curva |
+- **Ferrero = el peor arranque del canal** (13 vistas a 7 días; Monster llevaba 49 a 4,6 d). Cambió DOS cosas a la vez (temporada y Atlas diorama en el gancho; §R79: se anota, no se repite). Las dos pruebas «de empaque» (noticia, temporada) quedaron bajo la base; la de curiosidad (Monster) quedó cerca de Coca-Cola.
+- **Lo que sostiene:** la forma Takis/Coca-Cola (marca cotidiana + «Así se FABRICA» + cifra/dato + proceso con firma). Coca-Cola retiene mejor que todos (0,44 al final).
+
+**Fuera (60 d, español, × sobre su mediana):** Nivea ×1 750 (Lo que Comes, 7 mil subs, https://youtu.be/UgVhKM1o5D4) · Nescafé ×519 (Fábricas del Mundo) · Coca-Cola ×341 (Lo que Comes) · Timberland ×304 / Levi's ×239 (Fábrica Secreta) · azúcar ×234 · Takis ×145 · Ferrero ×111 (Mundo Fábricas: el tema SÍ jala fuera; lo nuestro falló en el empaque) · **Colgate ×65 (El Mundo del Reciclaje, 8,8 mil subs, https://youtu.be/AsS2VSgrH3g)** · Maruchan ×83 · Dove ×35 · Tang ×34.
+- **Señal de TEMA que se repite (≥ 3 canales): cuidado personal/casa NO comestible** (Nivea ×1 750, Colgate ×65, Dove ×35; antes Vicks ×2 290, Roma ×18) — **sigue sin probarse aquí** (la hipótesis del 10-dic se cambió por Ferrero).
+- **Formato:** sin cambio: el título-pregunta gana y pierde en el mismo canal; los ×100+ van de 10 a 23 min.
+
+**Fórmula vigente (18-dic):** = la del 10-dic, regresando a la base de Takis/Coca-Cola: marca cotidiana + «Así se FABRICA…» con la marca y UN dato con fuente + miniatura con el producto gigante y UNA palabra/cifra + curiosidad visual en el primer 10 % (la pregunta que todos se hicieron de niños) + proceso con nuestra firma (3D arcilla, plano, contador) + el negocio como CAPA a mitad + mitos con fuente; **14-16 min**; 15:00 CDMX. **Sin Atlas** (no es canal de mapas; Ferrero lo metió en el gancho y no se puede separar su efecto). **UNA variable: categoría NO comestible de cuidado personal.**
+**Evitar:** temporada como gancho (Ferrero) · noticia como gancho (Nescafé, en pausa hasta 28-dic) · Takis/Nescafé otra vez · cifras sin fuente · copiar título/cifra de competidor · cambiar más de una variable.
+**Comentarios:** 0 nuevos en 21 días (el único, @argomcia6405, ya se usó en Ferrero y caducó) → **sin agradecimientos ni críticas** (nunca inventar, §R18); pedir comentarios con una pregunta en el cierre.
+
+**3 temas (18-dic):**
+1. **Colgate (pasta dental)** ← ELEGIDO. Fuera: Colgate ×65 (El Mundo del Reciclaje) + categoría en 3 canales (Nivea ×1 750, Dove ×35) · nuestro: Coca-Cola ×1,17 y 55 % visto (marca cotidiana global con «secreto» de fábrica) + Monster (curiosidad «¿cómo meten…?»). En México «Colgate» = sinónimo de pasta de dientes (público MX 52 %). Gancho de curiosidad visual: **¿cómo le meten las RAYAS?** Metraje real: TNECD Morristown (planta de EE. UU., `YEM5eG7w8pc`), canal oficial Colgate-Palmolive (`q6d-lT-sa2Y`), CNN (`k3p7R280caw`); el resto de yt-dlp son canales de IA/reciclados (no se usan). **Variable:** no comestible. 14-16 min.
+2. **Nivea Creme (lata azul)** — fuera ×1 750 (pero ×0,6 y ×1,46 en otros 2 canales) · metraje: «Nivea Factory Development Film» (Katchlight) + poco oficial. Reserva.
+3. **Vicks VapoRub** — fuera ×2 290 (fuera de ventana) · metraje casi todo IA/reciclado y mitos médicos delicados. Reserva.
+
+## (historial) FÓRMULA del 2026-12-10 — reemplazada por la del 2026-12-18 (R45; corregida el mismo día tras revisión)
 **Fuentes:** `yt metricas mil_por_minuto 90` (`canales/metricas/mil_por_minuto_2026-12-10.json`) + panel (`canales/metricas/panel/mil_por_minuto.json`, ventana «últimos 7 d» = `p.7`) + `ideas mil_por_minuto` (`canales/metricas/ideas/mil_por_minuto.json`, 13:22 UTC, 25 de 325 canales, 1 352 de cuota) + yt-dlp (sin cuota) + `yt comentarios` (21 d). Nexlev/vidIQ apagados (producción): sin outliers ni keywords de ahí. **Sin datos por API:** CTR, impresiones y BÚSQUEDAS que nos encuentran (`busquedas: []` por 4.ª foto seguida; 29 vistas por búsqueda sin términos → solo Studio → Alcance, a mano). Lista de suscritos: «An internal error has occurred».
 
 **Lo nuestro (90 d):** 4 subs, 1 105 vistas, 5 853 min, duración media 394 s, 46,3 % visto. Mediana de los 3 maduros = 276 vistas (= Coca-Cola, así que su ×1 es por definición).

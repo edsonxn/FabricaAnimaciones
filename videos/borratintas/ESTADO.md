@@ -38,3 +38,4 @@
 - 18-dic: sin monetización: `canales/kuriox.json` no lleva `"monetizado": true` (651/1 000 subs).
 - 18-dic: hueco = hoy vie 18-dic 20:00 UTC (horario mié/jue/vie 14:00 CDMX; el canal iba atrasado desde el 17-dic).
 - ✅ 18-dic ~11:40: miniaturas por idioma en Studio (en-US, pt-BR, ru, ar) → `yt miniatura_idioma l6UyI2pFVv4` 0 pendientes. OJO: Studio añadió doblaje automático a INDONESIO sin miniatura (no hay miniatura_id.jpg): falta hacerla en Flow si se quiere §R70 completo.
+- ✅ 18-dic ~11:25: miniatura INDONESIO en Flow (Nano Banana 3, ES como ingrediente, «TAK PERNAH TERHAPUS» / «MASIH DI SANA», bien a la primera) → salida/miniatura_id.jpg 1280x720 → subida en Studio > Idiomas > Indonesio; 5/5 idiomas con miniatura.

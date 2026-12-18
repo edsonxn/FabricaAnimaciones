@@ -4,3 +4,4 @@ Proyecto Flow: «dic 18 - 07:59». Ingrediente: previews/ing_nina.png (cuadro 6,
 - Traducciones (§R70; Kuriox se dobla a ar, en-US, pt-BR, ru): la ES como ingrediente + «Recreate the reference thumbnail exactly … Only replace the text»:
   en-US «NEVER ERASED IT» / «STILL THERE» · pt-BR «NUNCA APAGOU» / «AINDA ESTÁ AÍ» · ru «НИЧЕГО НЕ СТЁР» / «ОНО ВСЁ ЕЩЁ ТАМ» · ar «لم تُمحَ أبدًا» / «ما زالت هناك». 4/4 bien a la primera.
 Salida: salida/miniatura.jpg, miniatura_en.jpg, miniatura_pt-BR.jpg, miniatura_ru.jpg, miniatura_ar.jpg (1280x720).
+- id (18-dic, Studio lo dobló solo a indonesio): misma receta → «TAK PERNAH TERHAPUS» / «MASIH DI SANA». Bien a la primera. salida/miniatura_id.jpg.

@@ -21,6 +21,14 @@ filete) y añade lo propio de un video «antes / ahora»:
   tienda(items, precio, cartera)     estante con artículos girando, precio en rojo, cartera; «¿Comprar? Sí» → NO TE ALCANZA, ×N
   piedras(piedras, medallas)         piedras espirituales que se apagan, la Puerta del Tiempo se cierra, medallas las recargan
   sello(...)                         + BORRADO / SOBREVIVIÓ / VOLVIÓ EN EL REMAKE
+  --- navi_secretos (18-dic-2026, §R48) ---
+  kokiri_lejos(ninos)                hadas sobre el bosque a oscuras; al acercarse aparece cada Kokiri; el último sin hada (Link)
+  navi_nombre()                      «SISTEMA DE NAVEGACIÓN DE HADAS» tecleado → N-A-V-I saltan y forman NAVI; boceto de niña
+                                     hada → bola de luz con alas
+  fijar_colores(items)               Navi vuela a cada objetivo, se tiñe de su color del código (RGB) con corchetes de fijar;
+                                     al final el jefe y el Keese unidos por «=» (MISMO AMARILLO)
+  audicion()                         casillas «ACTOR ?» con su onda; la elegida se enciende, se voltean (N64 · 1998) y dos
+                                     ondas 1998/2026 se encima
 Probar SIEMPRE con una hoja de cuadros (marcas simuladas) antes de `fx`.
 """
 import math
@@ -1117,5 +1125,270 @@ def piedras(piedras_png, medallas_png, titulo="El plan de 1997", w=1400, h=700, 
         if T[4] is not None:
             _txt(d, (cx0, Mg + h - 40), abierta, fm, VERDE, "mm", 255 * _eo((T[4] - .4) / .3), track=3, borde=3)
         im = Image.alpha_composite(base, im)
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+# ================================================================== navi_secretos (18-dic-2026): animaciones NUEVAS (§R48)
+def _navi(capa, d, x, y, t, col=(190, 230, 255), esc=1.0, a=255):
+    """Navi dibujada como en el juego: bola de luz (blanca por dentro, `col` por fuera) con cuatro alas que aletean y un halo."""
+    if a <= 2:
+        return
+    _pega(capa, _halo(int(46 * esc), col), x, y, a / 255)
+    aw = (16 + 7 * abs(math.sin(t * 26))) * esc
+    for sx in (-1, 1):
+        for dy, k in ((-1, 1.0), (1, .7)):
+            x0 = x + sx * 4 * esc
+            x1 = x + sx * (aw * k + 6 * esc)
+            y0, y1 = y + dy * 2 * esc, y + dy * (12 * k) * esc
+            d.ellipse((min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1)), fill=_claro(col, .55) + (int(a * .65),))
+    r = 9 * esc
+    d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, int(a)))
+
+
+def kokiri_lejos(ninos, titulo="El truco del Bosque Kokiri", sin_hada="LINK", w=1560, h=620, etiqueta="LÍMITE DE LA N64"):
+    """El truco de distancia de la N64: una fila de HADAS sobre el bosque a oscuras (lo único que se ve de lejos). Marca 0: la
+    cámara «se acerca» y bajo cada hada aparece su niño Kokiri (PNG real), uno tras otro. El último hueco no tiene hada: sale
+    `sin_hada` con un «?» y, en la marca 1, la etiqueta roja «SIN HADA» = así nació la historia. `ninos` = [(png, NOMBRE)];
+    el último de la lista es el que NO tiene hada (Link)."""
+    n = len(ninos)
+    base, Mg = _humo(w, h, alfa=.62)
+    lado = min(250, int(w / n * .72))
+    ims = [_icono(p, lado) for p, _ in ninos]
+    ft, fn_, fl = fuente("d", 36), fuente("d", 28), fuente("d", 26)
+    cols = [(190, 230, 255), (255, 200, 230), (200, 255, 200), (255, 240, 170), (210, 200, 255), (255, 220, 190)]
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", base.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .35)
+        _txt(d, (Mg + w / 2, Mg + 44), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 160, Mg + w - 160, Mg + 80, a0)
+        lw = M._ancho(etiqueta, fl) + 40
+        fl_a = 210 + 45 * math.sin(dt * 9)
+        d.rounded_rectangle((Mg + w - 30 - lw, Mg + 104, Mg + w - 30, Mg + 140), 8, outline=(235, 70, 60, int(fl_a * a0 / 255)), width=3)
+        _txt(d, (Mg + w - 30 - lw / 2, Mg + 123), etiqueta, fl, (235, 90, 80), "mm", fl_a * a0 / 255, track=1)
+        mk = list(marcas)
+        cerca = mk[0] if mk else 1e9
+        fin = len(mk) > 1 and dt >= mk[1]
+        piso = Mg + h - 70
+        for k, (p, nom) in enumerate(ninos):
+            cx = Mg + w * (k + .5) / n
+            ultimo = k == n - 1
+            hy = piso - lado - 40 + 8 * math.sin(dt * 2.2 + k)
+            if not ultimo:                                   # el hada: lo único que se ve de lejos
+                _navi(im, d, cx + 10 * math.sin(dt * 1.7 + k * 2), hy, dt + k, cols[k % len(cols)], 1.6, a0)
+            u = _eo((dt - cerca - k * .35) / .5)            # al acercarse aparece el niño, de uno en uno
+            if u > 0:
+                _pega(im, ims[k], cx, piso - lado / 2 + 10, u, .9 + .1 * u)
+                _txt(d, (cx, piso + 30), nom.upper(), fn_, CREMA if not ultimo else AMARILLO, "mm", 255 * u, track=2, borde=2)
+            if ultimo:
+                q = .5 + .5 * math.sin(dt * 5)
+                _txt(d, (cx, hy), "?", fuente("d", 70), GRIS, "mm", a0 * (.6 + .4 * q), borde=2)
+                if fin:
+                    uf = _eo((dt - mk[1]) / .4)
+                    _txt(d, (cx, hy + 60), "SIN HADA", fuente("d", 40), (235, 70, 60), "mm", 255 * uf, track=2, borde=3)
+        im = Image.alpha_composite(base, im)
+        k_ = _reb(dt / .45)
+        if k_ < .999:
+            im = M.G._escala(im, k_)
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+def navi_nombre(largo="SISTEMA DE NAVEGACIÓN DE HADAS", letras=(11, 12, 13, 18), corto="NAVI", w=1500, h=560,
+                quiso="QUERÍA: UNA NIÑA HADA", dio="LA N64 LE DIO: UNA BOLA DE LUZ CON ALAS"):
+    """El nombre técnico se TECLEA; en la marca 0 las letras de `letras` (índices dentro de `largo`) se iluminan, saltan y se
+    juntan en `corto` mientras el resto se desvanece. Marca 1: a la izquierda el boceto de la «niña hada» (línea punteada) se
+    encoge y se convierte, a la derecha, en Navi como bola de luz con alas (con sus dos rótulos)."""
+    base, Mg = _humo(w, h, alfa=.62)
+    fL, fC, fr = fuente("d", 52), fuente("d", 150), fuente("d", 30)
+    xs = []
+    x = 0.0
+    for ch in largo:                                        # posición de cada letra (con track)
+        xs.append(x)
+        x += M._ancho(ch, fL) + 6
+    tw = x
+    x0 = Mg + (w - tw) / 2
+    yL = Mg + 120
+    cw = [M._ancho(c, fC) + 10 for c in corto]
+    cx0 = Mg + w / 2 - sum(cw) / 2
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", base.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        mk = list(marcas)
+        t0 = mk[0] if mk else 1e9
+        t1 = mk[1] if len(mk) > 1 else 1e9
+        vis = int(max(0, dt - .2) * 22)
+        u = _eo((dt - t0) / .8)
+        sube = _eo((dt - t1) / .5)
+        for i, ch in enumerate(largo[:vis]):
+            if i in letras:
+                j = list(letras).index(i)
+                xa, ya = x0 + xs[i], yL
+                xb, yb = cx0 + sum(cw[:j]), Mg + 270
+                xx = xa + (xb - xa) * u
+                yy = ya + (yb - ya) * u - 60 * math.sin(math.pi * u)
+                f = fuente("d", int(52 + (150 - 52) * u))
+                yy -= 150 * .6 * sube
+                _txt(d, (xx, yy), ch if u < .5 else corto[j], f, _claro(AMARILLO, .2 * (1 - u)), "lm", 255, borde=3)
+            else:
+                _txt(d, (x0 + xs[i], yL), ch, fL, CREMA, "lm", 255 * (1 - .9 * u), borde=2)
+        if vis < len(largo) and int(dt * 3) % 2 == 0:
+            d.rectangle((x0 + (xs[vis] if vis < len(xs) else tw), yL - 26, x0 + (xs[vis] if vis < len(xs) else tw) + 18, yL + 26),
+                        fill=CREMA + (200,))
+        if sube > 0:                                        # boceto de niña hada -> bola de luz con alas
+            ys = Mg + h - 150
+            xa, xb = Mg + w * .28, Mg + w * .72
+            k = _eo((dt - t1 - .6) / .9)
+            ab = 255 * sube * (1 - .7 * k)
+            S = 2.0                                         # boceto de niña hada (línea punteada), a escala
+            px, py, r = xa, ys - 90, 22 * S
+            for q in range(0, 360, 20):
+                d.arc((px - r, py - r, px + r, py + r), q, q + 10, fill=CREMA + (int(ab),), width=4)
+            d.line((xa - 40 * S, ys + 50, xa, ys - 90 + r, xa + 40 * S, ys + 50, xa - 40 * S, ys + 50), fill=CREMA + (int(ab),), width=4)
+            for sx in (-1, 1):
+                e0, e1 = sorted((xa + sx * 26 * S, xa + sx * 72 * S))
+                d.ellipse((e0, ys - 56, e1, ys + 4), outline=CREMA + (int(ab),), width=3)
+            _txt(d, (xa, ys + 92), quiso, fr, CREMA, "mm", ab, track=1, borde=2)
+            if k > 0:
+                xx = xa + (xb - xa) * k
+                _navi(im, d, xx, ys - 40, dt, (150, 200, 255), 2.6, 255 * k)
+                _txt(d, (xb, ys + 92), dio, fr, AMARILLO, "mm", 255 * _eo((dt - t1 - 1.4) / .4), track=1, borde=2)
+        im = Image.alpha_composite(base, im)
+        k_ = _reb(dt / .45)
+        if k_ < .999:
+            im = M.G._escala(im, k_)
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+def fijar_colores(items, titulo="Los colores de Navi, en el código", remate="MISMO AMARILLO", w=1620, h=620):
+    """La tabla REAL del código: `items` = [(png, NOMBRE, CATEGORÍA, (r, g, b))]. La marca k: Navi vuela hasta el objetivo k, se
+    TIÑE de su color, salen los cuatro corchetes de fijar girando y debajo la categoría + «R G B». Marca len(items): los que
+    comparten color (los dos amarillos: jefe y Keese) se unen con un «=» y sale `remate`."""
+    n = len(items)
+    base, Mg = _humo(w, h, alfa=.6)
+    lado = min(190, int(w / n * .6))
+    ims = [_icono(it[0], lado) for it in items]
+    ft, fnm, fc, fr = fuente("d", 36), fuente("d", 32), fuente("d", 24), fuente("d", 48)
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", base.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .35)
+        _txt(d, (Mg + w / 2, Mg + 44), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 160, Mg + w - 160, Mg + 80, a0)
+        mk = list(marcas)
+        cy = Mg + 260
+        activo = max([k for k in range(n) if len(mk) > k and dt >= mk[k]], default=-1)
+        for k, (p, nom, cat, rgb) in enumerate(items):
+            cx = Mg + w * (k + .5) / n
+            on = len(mk) > k and dt >= mk[k]
+            t = dt - mk[k] if on else 0
+            _pega(im, ims[k], cx, cy, (a0 / 255) * (1 if on else .45), _reb(t / .4) if on else .9)
+            if on:
+                ua = _eo(t / .35)
+                r = lado * .62 + 10 * math.sin(t * 4)
+                for q in range(4):                          # corchetes de fijar que giran
+                    ang = t * 1.6 + q * math.pi / 2
+                    bx, by = cx + r * math.cos(ang), cy + r * math.sin(ang)
+                    d.line((bx, by, bx - 22 * math.cos(ang + .6), by - 22 * math.sin(ang + .6)), fill=tuple(rgb) + (int(240 * ua),), width=6)
+                    d.line((bx, by, bx - 22 * math.cos(ang - .6), by - 22 * math.sin(ang - .6)), fill=tuple(rgb) + (int(240 * ua),), width=6)
+                _txt(d, (cx, cy + lado * .62 + 40), nom.upper(), fnm, _claro(tuple(rgb), .35), "mm", 255 * ua, track=1, borde=2)
+                _txt(d, (cx, cy + lado * .62 + 80), cat.upper(), fc, CREMA, "mm", 255 * ua, track=1)
+                _txt(d, (cx, cy + lado * .62 + 112), "R %d  G %d  B %d" % tuple(rgb), fc, GRIS, "mm", 255 * ua, track=1)
+        if activo >= 0:                                     # Navi revolotea encima del último fijado, con su color
+            k = activo
+            t = dt - mk[k]
+            cx = Mg + w * (k + .5) / n
+            px = Mg + w * (max(0, k - 1) + .5) / n if k else Mg + 60
+            u = _eo(t / .6)
+            _navi(im, d, px + (cx - px) * u, cy - lado * .75 - 30 * math.sin(math.pi * u) + 6 * math.sin(dt * 5), dt,
+                  tuple(items[k][3]), 1.2, a0)
+        if len(mk) > n and dt >= mk[n]:
+            u = _eo((dt - mk[n]) / .5)
+            am = [k for k, it in enumerate(items) if tuple(it[3]) == tuple(items[0][3])]
+            if len(am) >= 2:
+                xa, xb = Mg + w * (am[0] + .5) / n, Mg + w * (am[1] + .5) / n
+                yy = cy - lado * .5 - 40
+                d.line((xa, yy, xa + (xb - xa) * u, yy), fill=tuple(items[0][3]) + (230,), width=6)
+                _txt(d, ((xa + xb) / 2, yy - 4), "=", fuente("d", 90), tuple(items[0][3]), "mm", 255 * u, borde=3)
+            _txt(d, (Mg + w / 2, Mg + h - 44), remate, fr, tuple(items[0][3]), "mm", 255 * u, track=3, borde=3)
+        im = Image.alpha_composite(base, im)
+        k_ = _reb(dt / .45)
+        if k_ < .999:
+            im = M.G._escala(im, k_)
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+def audicion(n=4, elegido=2, titulo="Audición a ciegas", rotulo="N64 · 1998", remate="NADIE LO VIO VENIR",
+             w=1500, h=600, anos=("1998", "2026")):
+    """Audición A CIEGAS: `n` casillas boca abajo («ACTOR ?») con su onda de voz que late. Marca 0: la `elegido` se enciende
+    (palomita verde). Marca 1: TODAS se voltean (giro en X) y la elegida enseña `rotulo` en amarillo. Marca 2: abajo, dos ondas
+    (1998 y 2026) que se acercan hasta encimarse = la misma voz; sale `remate`."""
+    base, Mg = _humo(w, h, alfa=.62)
+    ft, fa, fr, fy = fuente("d", 36), fuente("d", 34), fuente("d", 44), fuente("d", 26)
+    cw, ch = min(280, int(w / n * .78)), 170
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", base.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .35)
+        _txt(d, (Mg + w / 2, Mg + 44), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 160, Mg + w - 160, Mg + 80, a0)
+        mk = list(marcas)
+        t0 = mk[0] if mk else 1e9
+        t1 = mk[1] if len(mk) > 1 else 1e9
+        t2 = mk[2] if len(mk) > 2 else 1e9
+        cy = Mg + 215
+        for k in range(n):
+            cx = Mg + w * (k + .5) / n
+            sel = k == elegido and dt >= t0
+            g = min(1.0, max(0.0, (dt - t1 - k * .12) / .45))  # 0..1 giro
+            sx = abs(math.cos(math.pi * g))
+            cara = g > .5
+            col = AMARILLO if sel else CREMA
+            ww = cw * max(.04, sx)
+            d.rounded_rectangle((cx - ww / 2, cy - ch / 2, cx + ww / 2, cy + ch / 2), 18, fill=(10, 8, 20, 170),
+                                outline=col + (int(a0 * (1 if sel else .6)),), width=5 if sel else 3)
+            if sx > .3:
+                if not cara:
+                    _txt(d, (cx, cy - 40), "ACTOR ?", fa, col, "mm", a0 * sx, track=2)
+                    for b in range(7):
+                        amp = 6 + (18 * abs(math.sin(dt * 6 + b * 1.1 + k)) if sel else 8 * abs(math.sin(dt * 2 + b + k)))
+                        x = cx - 60 + b * 20
+                        d.rounded_rectangle((x, cy + 30 - amp, x + 9, cy + 30 + amp), 4, fill=col + (int(a0 * sx),))
+                else:
+                    if k == elegido:
+                        _txt(d, (cx, cy), rotulo, fa, AMARILLO, "mm", 255 * sx, track=2, borde=2)
+                    else:
+                        _txt(d, (cx, cy), "NUEVO", fa, GRIS, "mm", 200 * sx, track=2)
+            if sel and not cara:
+                bx, by = cx + cw / 2 - 18, cy - ch / 2 + 18
+                d.ellipse((bx - 20, by - 20, bx + 20, by + 20), fill=VERDE + (int(255 * _eo((dt - t0) / .3)),))
+                d.line((bx - 9, by, bx - 2, by + 8, bx + 10, by - 8), fill=(255, 255, 255, 255), width=4)
+        if dt >= t2:
+            u = _eo((dt - t2) / 1.2)
+            yy = Mg + h - 140
+            sep = 70 * (1 - u)
+            for j, (an, col) in enumerate(zip(anos, ((120, 200, 255), AMARILLO))):
+                y = yy - sep + 2 * sep * j
+                pts = []
+                for i in range(90):
+                    x = Mg + 200 + i * (w - 400) / 89
+                    env = math.sin(math.pi * i / 89)
+                    v = env * 34 * (math.sin(i * .55 + dt * 4) * .6 + math.sin(i * 1.7 + 1.3) * .4)
+                    pts.append((x, y + v))
+                d.line(pts, fill=col + (int(220 * min(1, (dt - t2) / .4)),), width=4)
+                _txt(d, (Mg + 150, y), an, fy, col, "mm", 255 * min(1, (dt - t2) / .4), track=1, borde=2)
+            if u > .9:
+                _txt(d, (Mg + w / 2, Mg + h - 50), remate, fr, AMARILLO, "mm", 255 * _eo((dt - t2 - 1.1) / .4), track=3, borde=3)
+        im = Image.alpha_composite(base, im)
+        k_ = _reb(dt / .45)
+        if k_ < .999:
+            im = M.G._escala(im, k_)
         return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
     return fn

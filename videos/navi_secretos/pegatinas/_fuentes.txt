@@ -1,0 +1,13 @@
+cofre_oot	File:OoT Treasure Chest Model.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/3/33/OoT_Treasure_Chest_Model.png/revision/latest?cb=20240228150455
+tael	File:MM Tael Artwork.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/c/c5/MM_Tael_Artwork.png/revision/latest?cb=20141211232422
+ganon	File:OoT Ganon Artwork.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/4/4f/OoT_Ganon_Artwork.png/revision/latest?cb=20240303182033
+arbol_deku	File:OoT Great Deku Tree Artwork.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/6/67/OoT_Great_Deku_Tree_Artwork.png/revision/latest?cb=20200211093454
+retono	File:OoT Deku Tree Sprout Model.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/0/06/OoT_Deku_Tree_Sprout_Model.png/revision/latest?cb=20090114005900
+fsa	File:FSA Artwork.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/d/d1/FSA_Artwork.png/revision/latest?cb=20200211222908
+link_adulto	File:OoT Link Artwork.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/2/29/OoT_Link_Artwork.png/revision/latest?cb=20120304192937
+bombers	File:MM Bombers' Notebook Model.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/7/76/MM_Bombers%27_Notebook_Model.png/revision/latest?cb=20100920042637
+taya_mm	File:MM Tatl Artwork.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/9/94/MM_Tatl_Artwork.png/revision/latest?cb=20141211232413
+keese	File:OoT Keese Model.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/f/f6/OoT_Keese_Model.png/revision/latest?cb=20090113014728
+rey_dodongo	File:OoT King Dodongo Artwork.png	https://static.wikia.nocookie.net/zelda_gamepedia_en/images/1/10/OoT_King_Dodongo_Artwork.png/revision/latest?cb=20240303185227
+tetra: https://static.wikia.nocookie.net/zelda_gamepedia_en/images/7/7d/TWW_Tetra_Artwork.png/revision/latest?cb=20130831054442
+bombers_mm: https://static.wikia.nocookie.net/zelda_gamepedia_en/images/c/c8/MM_Bombers_Artwork.png/revision/latest?cb=20141208234715

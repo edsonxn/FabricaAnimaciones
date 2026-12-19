@@ -1,0 +1,466 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 10.62,
+  "tipo": "video",
+  "texto": "Esta hada te gritó «¡Hey! ¡Escucha!» durante todo Ocarina of Time. Y su propio creador quería borrarla del juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 10.62,
+  "t1": 21.953,
+  "tipo": "video",
+  "texto": "Veintiocho años después, Nintendo buscó voces para el remake a ciegas, sin ver los nombres. Y sin saberlo, volvió a elegir a alguien de 1998.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 21.953,
+  "t1": 30.43,
+  "tipo": "video",
+  "texto": "Y eso ni siquiera es lo más raro que esconde Navi. Empecemos por el bosque donde la conociste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 30.43,
+  "t1": 34.973,
+  "tipo": "video",
+  "texto": "Número 10. Las hadas del Bosque Kokiri fueron un truco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.973,
+  "t1": 44.873,
+  "tipo": "video",
+  "texto": "La Nintendo 64 no podía con muchos personajes a la vez. Así que a cada niño Kokiri le pusieron un hada, una lucecita que se ve desde lejos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 44.873,
+  "t1": 54.063,
+  "tipo": "video",
+  "texto": "El niño aparece cuando te acercas. De lejos, solo ves su hada. Y de ese truco salió la historia. Si todos los niños tienen hada,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 54.063,
+  "t1": 61.681,
+  "tipo": "video",
+  "texto": "el protagonista es el único que no. Así nació el Link sin hada del principio. Hasta su nombre salió de la oficina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.681,
+  "t1": 71.033,
+  "tipo": "video",
+  "texto": "El que diseñó el sistema para fijar enemigos lo llamó Sistema de Navegación de Hadas. Un compañero lo resumió al instante: Navi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 71.033,
+  "t1": 78.876,
+  "tipo": "video",
+  "texto": "Él quería una niña hada preciosa. La consola le dio una bola de luz con alas. Y Link ni siquiera es Kokiri.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 78.876,
+  "t1": 88.824,
+  "tipo": "video",
+  "texto": "El Retoño del Árbol Deku te cuenta que su madre, una hylian herida en una guerra, lo dejó de bebé en el bosque. El niño sin hada no era un Kokiri raro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 88.824,
+  "t1": 96.084,
+  "tipo": "video",
+  "texto": "Era un hylian adoptado. Real. En el 9, el color de Navi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 96.084,
+  "t1": 104.872,
+  "tipo": "video",
+  "texto": "Cuando fijas algo, Navi cambia de color. Y dentro del código del juego, la tabla es cortísima. Amarillo para los enemigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.872,
+  "t1": 113.443,
+  "tipo": "video",
+  "texto": "Azul para la gente con la que puedes hablar. Y verde para todo lo demás. Puertas, cofres, interruptores.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.443,
+  "t1": 120.862,
+  "tipo": "video",
+  "texto": "Y los jefes no tienen color propio. El Rey Dodongo brilla exactamente del mismo amarillo que un Keese.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.862,
+  "t1": 133.422,
+  "tipo": "video",
+  "texto": "Para Navi, el jefe de una mazmorra y un murciélago son el mismo trámite. Real. Número 8. El juego de Navi en el que Navi no sale.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 133.422,
+  "t1": 140.162,
+  "tipo": "video",
+  "texto": "En Japón y Corea, Four Swords Adventures de GameCube traía un modo extra llamado Navi Trackers.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 140.162,
+  "t1": 148.472,
+  "tipo": "video",
+  "texto": "Conectabas varios Game Boy Advance, y era una búsqueda del tesoro. Y la que narra todo, con voz completa, es Tetra,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 148.472,
+  "t1": 157.772,
+  "tipo": "video",
+  "texto": "la pirata de Wind Waker. Al principio el modo hasta se llamaba Tetra's Trackers. Lo de Navi viene de navegador, igual que el hada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 157.772,
+  "t1": 164.066,
+  "tipo": "video",
+  "texto": "Pero el hada no aparece por ningún lado. Real.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.066,
+  "t1": 176.102,
+  "tipo": "video",
+  "texto": "En el 7, la teoría de que Taya es Navi. En Majora's Mask tu hada es Taya. Y en internet se repite que es Navi con otro nombre, o Navi sin memoria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 176.102,
+  "t1": 183.106,
+  "tipo": "video",
+  "texto": "Pero Taya tiene un hermano, Tael. Y ya andaba con el Skull Kid antes de que Link llegara a Termina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 183.106,
+  "t1": 191.54,
+  "tipo": "video",
+  "texto": "Y lo mejor está en Ciudad Reloj. Los niños de la banda de los Bombers la conocen por su nombre, y te preguntan qué hace Taya contigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 191.54,
+  "t1": 200.461,
+  "tipo": "video",
+  "texto": "Taya tiene familia, amigos, y mala fama en su barrio. Navi no. Falso. Número 6.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 200.461,
+  "t1": 209.568,
+  "tipo": "video",
+  "texto": "La pelea donde Navi te deja solo. En lo alto del Castillo de Ganon, contra Ganondorf, Navi te avisa que no puede acercarse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 209.568,
+  "t1": 216.034,
+  "tipo": "video",
+  "texto": "Que las ondas de oscuridad no la dejan. Y eso cambia la pelea más de lo que parece.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 216.034,
+  "t1": 227.221,
+  "tipo": "video",
+  "texto": "En Ocarina, fijar a un enemigo depende del hada. Sin Navi, no hay a quién fijar. Y en cuanto llega la pelea contra Ganon, la bestia, vuelve como si nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 227.221,
+  "t1": 235.118,
+  "tipo": "video",
+  "texto": "«Esta vez peleamos juntos». Real. En el 5, el hombre que quería borrarla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 235.118,
+  "t1": 245.953,
+  "tipo": "video",
+  "texto": "Shigeru Miyamoto. En una entrevista de 1999 dijo que el sistema de consejos de Navi era el punto más débil de todo el juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 245.953,
+  "t1": 254.207,
+  "tipo": "video",
+  "texto": "Y que la dejaron tonta a propósito. Él la quería quitar entera, pero sin ella el juego habría sido todavía menos amable.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 254.207,
+  "t1": 263.385,
+  "tipo": "video",
+  "texto": "O sea, cada «¡Hey! ¡Escucha!» que te desesperó estaba diseñado para desesperarte un poquito menos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 263.385,
+  "t1": 270.439,
+  "tipo": "video",
+  "texto": "Años después, Eiji Aonuma la defendió. Dijo que viajar solo es solitario y aburrido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 270.439,
+  "t1": 279.373,
+  "tipo": "video",
+  "texto": "Y hablando de saber cuándo hablar. Gastón Berjano nos dejó esto en el video de Spyro 2. «Qué buen video, te felicito».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 279.373,
+  "t1": 289.521,
+  "tipo": "video",
+  "texto": "Gastón, gracias. Cinco palabras, y ninguna fue «¡Hey! ¡Escucha!». Lo de Miyamoto, real.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 289.521,
+  "t1": 299.21,
+  "tipo": "video",
+  "texto": "Número 4. Lo que Navi te iba a decir, y nunca oíste. Dentro del cartucho hay frases de Navi que el juego jamás te enseña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 299.21,
+  "t1": 305.39,
+  "tipo": "video",
+  "texto": "En el Templo de las Sombras, antes de la barca, había un aviso. «Si vas a subir, cuidado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 305.39,
+  "t1": 314.262,
+  "tipo": "video",
+  "texto": "Se ve muy vieja. ¿Quién sabe cuándo se hundirá?» Y se hunde. Tu hada lo sabía, y nunca te lo dijo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 314.262,
+  "t1": 325.746,
+  "tipo": "video",
+  "texto": "En la Caverna de Hielo, la pista de una sala quedó tapada por una escalera que pusieron encima. Y en el Templo del Fuego, el punto que la activa quedó un poquito demasiado alto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 325.746,
+  "t1": 331.462,
+  "tipo": "video",
+  "texto": "Y hay una frase que nadie sabe dónde iba. «Link, ¿qué tanto estás mirando?»",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 331.462,
+  "t1": 338.612,
+  "tipo": "video",
+  "texto": "Navi hablaba de más, y aun así se quedó callada justo donde servía. Real.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 338.612,
+  "t1": 349.931,
+  "tipo": "video",
+  "texto": "En el 3, la despedida que nadie explicó. Al final de Ocarina, Zelda te regresa a tu infancia. Y en el Templo del Tiempo, Navi sale volando por la ventana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 349.931,
+  "t1": 355.72,
+  "tipo": "video",
+  "texto": "Nintendo nunca explicó por qué. Lo único que se sabe viene de Majora's Mask.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 355.72,
+  "t1": 364.72,
+  "tipo": "video",
+  "texto": "Su prólogo cuenta que Link se fue en un viaje secreto y personal, buscando a un amigo querido. Ese amigo era Navi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 364.72,
+  "t1": 375.058,
+  "tipo": "video",
+  "texto": "La historia oficial de Zelda dice que Link vagó meses buscándola, hasta perderse en el bosque que lleva a Termina. ¿Y la encontró? Ningún juego lo dice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 375.058,
+  "t1": 384.328,
+  "tipo": "video",
+  "texto": "Es un cabo suelto que Nintendo dejó abierto hace veintiséis años. Que la buscó, real. Que la encontró, nadie lo sabe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 384.328,
+  "t1": 391.251,
+  "tipo": "video",
+  "texto": "A medias. Número 2. Navi estaba celosa de Zelda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 391.251,
+  "t1": 401.191,
+  "tipo": "video",
+  "texto": "En 1997, a Miyamoto le preguntaron si Link tenía novia. Y contestó que Navi estaba celosa de Zelda. Que dentro de la historia,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 401.191,
+  "t1": 410.233,
+  "tipo": "video",
+  "texto": "Navi sentía algo por Link. Y en el manga oficial de Ocarina, cuando se despiden, Navi se lo dice. «Link, te quiero».",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 410.233,
+  "t1": 417.274,
+  "tipo": "video",
+  "texto": "Ahora vuelve a ver la escena del jardín del castillo, cuando conoces a Zelda, con Navi dando vueltas encima de ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 417.274,
+  "t1": 428.471,
+  "tipo": "video",
+  "texto": "El juego nunca lo dice en voz alta. El creador, sí. A medias. Y el número 1. La voz que volvió sin que nadie lo supiera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 428.471,
+  "t1": 434.271,
+  "tipo": "video",
+  "texto": "Para el remake de Switch 2, Nintendo hizo las audiciones de las voces japonesas a ciegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 434.271,
+  "t1": 443.705,
+  "tipo": "video",
+  "texto": "Escuchaban sin saber quién era cada actor. Y cuando vieron los nombres, uno de los elegidos había hecho el mismo personaje en la Nintendo 64.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 443.705,
+  "t1": 454.363,
+  "tipo": "video",
+  "texto": "Aonuma contó que nadie lo vio venir. En esa misma charla dijeron que el «¡Escucha!» de Navi era de lo que absolutamente no querían cambiar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 454.363,
+  "t1": 461.263,
+  "tipo": "video",
+  "texto": "Nintendo nunca dijo de qué personaje se trataba. Pero los fans compararon las voces, y apuntan a una sola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 461.263,
+  "t1": 467.916,
+  "tipo": "video",
+  "texto": "Kaori Mizuhashi, la de los gritos de Navi en 1998.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 467.916,
+  "t1": 476.327,
+  "tipo": "video",
+  "texto": "Que una voz de 1998 volvió, real. Que sea Navi, Nintendo no lo ha confirmado. A medias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 476.327,
+  "t1": 488.291,
+  "tipo": "video",
+  "texto": "Pero si es ella, después de veintiocho años, Navi por fin regresó. Ahora te toca a ti. ¿Navi era insoportable, o la extrañaste en Majora's Mask?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 488.291,
+  "t1": 496.299,
+  "tipo": "video",
+  "texto": "Te leo en los comentarios. Y si quieres más de Ocarina, aquí tienes los 12 mitos del recreo que resultaron ser reales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 496.299,
+  "t1": 503.8636,
+  "tipo": "video",
+  "texto": "Suscríbete, que Hyrule todavía esconde muchas cosas. Nos vemos pronto.",
+  "clip_s": 8
+ }
+]

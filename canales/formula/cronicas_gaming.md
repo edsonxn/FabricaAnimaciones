@@ -5,7 +5,36 @@
 _Documento vivo (procedimiento: `docs/que_funciona.md`; REGLA DE ORO de investigación: RGC §R45). La fórmula VIGENTE es la del
 9-dic-2026 (justo abajo); la del 8-dic, la del 26-nov y lo de más abajo es el histórico, en orden de fecha._
 
-## FÓRMULA VIGENTE — 10-dic-2026: EL CANAL SE ENFOCA EN ZELDA / OCARINA, VIDEOS DE ~10 MIN (decisión del usuario; RGC §R45)
+## FÓRMULA VIGENTE — 18-dic-2026 (RGC §R45 + análisis semanal §R77 `canales/analisis/cronicas_gaming/2026-12-18.md`)
+**Fuentes:** `yt metricas cronicas_gaming 90` (`canales/metricas/cronicas_gaming_2026-12-18.json`) · `ideas cronicas_gaming --actualizar`
+(18-dic 18:09 UTC) · curvas de 100 puntos × timeline de 6 Zelda/Mario · `yt comentarios` (3 nuevos, 2 ya usados; 0 críticas).
+**Lo nuestro:** ELIMINÓ del REMAKE ×10,3 (1 948, 42 %) · 12 MITOS ×6,7 (1 265, **45 %**, 0,65 al minuto = mejor arranque) · BORRÓ
+(13-dic) 633 en 5 días pero **27 % visto** (gancho técnico + n.º 12 «mujer sin nombre» que nadie reconoce) · Mario 64 ELIMINÓ 245
+(37 %): la hipótesis del 8-dic (≥ 471 y ≥ 40 %) **NO se cumplió** → Mario queda fuera, como decía la del 10-dic.
+**El agujero común (5 de 6 videos):** el bloque «contexto» de 0:25-0:48 (reglas de los sellos, ventas, precio) = el peor tramo de toda la
+curva (20-47 pp/min).
+**El mundo abierto (60 d):** mitos mandan: Robe «DESMENTÍ los MITOS… de MARIO 64 que son Reales» ×3,9 (883 k) y ×2,6 (584 k), Andy
+Cormier «Ocarina Myths DEBUNKED in OoT Remake» ×2,3 · pregunta única con «¿Por qué…?»: Nachotaro «¿Por qué el REMAKE te CASTIGA…?»
+×7,8 (194 k) · remake: Nintendúo 25 secretos ×5,4 (505 k), Eme X ×16,2 (189 k), A Dan in Time ×42 (EN).
+**Búsqueda sin video nuestro:** «navi zelda» 24 + «navi ocarina of time» 9 = n.º 1 del canal (90 d), «saria» 8.
+
+**La fórmula (cambia sobre la del 10-dic; lo demás sigue):**
+1. Tema Zelda con algo que el jugador CONOCE + veredicto (REAL / FALSO / A MEDIAS); nada de listas de beta con personajes desconocidos.
+2. **Sin bloque de contexto:** gancho (imagen + «tú lo viste») → primer punto en la frase siguiente; el sello se explica sobre la
+   primera imagen con sello. Nada de precio, ventas ni versiones en el primer minuto.
+3. Primer y último punto, los más reconocibles; tarjetas de comentario dentro de un punto, con remate, nunca en la bisagra.
+4. ~10 min, 10-12 puntos; título con la palabra que la gente BUSCA al inicio.
+
+**Los 3 temas (18-dic):**
+| # | Título (car.) | Ref. nuestra | Ref. de fuera | Decisión |
+|---|---|---|---|---|
+| 1 ★ | **NAVI: 10 secretos que Zelda NUNCA te contó** (41) — veredicto por punto | búsqueda n.º 1 sin video (33 en 90 d) + 12 MITOS ×6,7 | Nachotaro «¿Por qué…?» ×7,8; lore largo de Ocarina Central N ×2,9 | **ELEGIDO** (`videos/navi_secretos/`): trae búsqueda, personaje que todos conocen |
+| 2 | 12 MITOS del REMAKE de Ocarina que son REALES (45) | 12 MITOS ×6,7 | Andy Cormier ×2,3; Robe ×3,9 | siguiente; mitos del original que no salieron en `oot_mitos_reales`, probados en el remake |
+| 3 | SARIA: lo que Ocarina NUNCA te contó (37) | «saria» 8 búsquedas | mismo que 1 | si Navi pasa de ×3 a 7 días |
+
+**Hipótesis a medir (25-dic):** Navi ≥ 570 vistas (×3) a 7 días con ≥ 40 % visto y ≥ 0,60 al minuto; búsqueda ≥ 20 % de sus vistas.
+
+## FÓRMULA ANTERIOR — 10-dic-2026: EL CANAL SE ENFOCA EN ZELDA / OCARINA, VIDEOS DE ~10 MIN (decisión del usuario; RGC §R45)
 **Por qué (diagnóstico del mismo día, `cronicas_gaming_diagnostico_10dic.md`):** YouTube casi no reparte el canal: 39,1 mil
 impresiones en 28 días con CTR 1,7 % y 30,7 % visto, contra 373-740 mil, 4,4-6,5 % y 44-49 % de Expediente 141, Radio Yermo y
 Tamriel. Los 818 suscriptores vienen de Shorts-meme de 2025 (146 de 164 videos privados) y el canal salta de juego en juego (Banjo,

@@ -961,6 +961,79 @@ Trampas medidas:
   visita) → `aviso` fijo arriba. Comprobar SIEMPRE en el MP4 final que cada marcador aparece (anclas con bandera 1 y dentro
   de 0-1920 × 0-1080 durante ≥ 70 % de su tramo).
 
+### 8.18 REVISIÓN PRE-RENDER de cada toma (16-dic-2026; RGC §R78)
+Fallos que salieron hasta el MASTER subido de `fo_lugares_perturbadores` y que ningún candado ve: cámara mirando demasiado abajo
+(sujeto cortado arriba o bajo la barra EST/INV/DATOS/MAPA/RADIO), camión de reversa, cuerpos en pose T cayendo de cabeza,
+bandera despegada del mástil, nightkin visto a plomo (sin cabeza ni manos a la vista). Antes de cada render:
+`python nucleo/atlas3d/render.py <toma.json> <carpeta> --cuadros 0 2 4 … <anclas>` → hoja → lista de §R78 (encuadre con margen
+de HUD, orientación de lo que se mueve, poses, ángulo 3/4 a ras para personajes, uniones de utilería, malla). Reglas prácticas:
+el punto al que mira la cámara = centro del SUJETO (no el suelo bajo él); un modelo que avanza se orienta por su vector de
+velocidad, no por un yaw fijo (wow.export mira a +X, Bethesda a +Y: comprobar el frente en el primer cuadro); cadáveres = pose
+de muerto del juego o tendidos (rot X 90°) sobre el suelo, nunca el modelo de reposo; utilería colgante comparte el punto de anclaje
+de su soporte.
+
+### 8.19 VEHÍCULOS Y AVIONES (18-dic-2026; el usuario en `fo_24_horas`: «vehículos y aviones MAL en cada escena»)
+El MASTER ya estaba subido y hubo que re-renderizar 5 tomas y subir otro video (YouTube no deja cambiar el archivo). Nada de esto
+lo veía `chequeo.py`; solo la hoja. Antes de poner un vehículo o avión en CUALQUIER toma:
+1. **Medir el frente del .glb, nunca suponerlo.** `capaModelo`: `rotation.y = atan2(du·MAPA, dv·D) + frente`; frente +Z → 0,
+   −Z → 180, −X → 90, +X → −90. Medidos (Bethesda, `videos/_kit_atlas3d/modelos_fo/`): `camion_randall` y `auto_ancianos` −X → 90;
+   `caza` (dlc04fighterjet, el de Point Lookout) −Z → 180; `bombardero` (b29_damagestatic) +Z → 0; `avion_comercial`
+   (nv_mccomplane01) −Z → 180; `avioneta` (nvsmallpropplane01) +Z → 0; `vertibird_navarro` (ENTERO y sano) +Z → 0;
+   `vertibird_suelo` +Z; `vertibird_vuelo` sale chico y de lado (no usar). Uno nuevo: escena de prueba de 1 cuadro con el modelo
+   rodando hacia el este (`atlas/_prueba/veh/`) antes de meterlo en la toma. Con `frente` mal, los aviones vuelan DE LADO.
+2. **`tumba` depende de hacia dónde mira la nariz:** nariz en −Z → tumba > 0 = nariz ABAJO; nariz en +Z → tumba > 0 = ARRIBA.
+3. **No poner `nivel=0` a vehículos.** El `nivel` por defecto (`caja.min.y`) los apoya; `nivel=0` entierra los que traen el
+   origen en el centro (car02 va de y −59 a 52 → medio auto bajo el mapa = «mancha oscura»). Siempre `mancha` (≈ 1,6-1,9) para la
+   sombra de contacto: con sol rasante sin ella parecen flotar.
+4. **Sobre la carretera DIBUJADA, no en la coordenada del .esm.** Las del juego caían ~1,2 u al sur del trazo del Pip-Boy:
+   medir la carretera en la textura del mapa (lista de puntos, `carr(u, lado)`) y poner cada vehículo en su carril.
+5. **Separación real:** dos vehículos juntos ≥ su ancho + margen y nunca a menos de su LARGO en la misma línea (el auto quedó
+   DENTRO del camión: 0,6 u de separación para un camión de 1,7 u). Mirar que no se tapen desde la cámara de esa toma.
+6. **Lo que vuela se mueve por `camina` + `dy` (ayudante `vuelo()` de `fo_24_horas/atlas/tomas.py`)** y su nariz sigue el
+   rumbo sola; al despegar, `dy` POR ENCIMA de la losa (la losa sube a .6: un avión a .55 iba enterrado). Estela = `estela_ast`
+   clara (es aditiva: un color oscuro no se ve). Desde el 18-dic la estela se dibuja por TIEMPO (`aT` en atlas.js): antes, con
+   un avión que rueda lento y luego acelera, la estela salía POR DELANTE del avión.
+7. **Nada de láminas ni puntos de luz en lugar del vehículo:** si la voz nombra un avión/vertibird, se ve el MODELO entero
+   (el «vertibird» era una foto y el «avión» de T6 era la cabeza de luz de la ruta). Rutas que acompañan a un modelo: finas
+   (`ancho .05`) y `punta=False` (la punta se leía como un globo o una «barrita»).
+8. **Que se vea:** a dist 70 un avión de escala .0014 no existe; los que caen nacen DENTRO del encuadre (h 8, no 15) y la
+   cámara a ≤ 30. `chequeo.py` avisa «FUERA de cuadro» (R58-9): no ignorarlo.
+9. **Vehículo parado o estrellado que la voz necesita quieto** (motor muerto, chatarra, vertibird caído): `posa="motivo"`; un
+   vehículo que rueda frena con curva (`rodar()`: velocidad constante y frenada suave), nunca se planta en seco.
+10. **Modelos distintos entre tomas** (`repetidos.py`: firma = asset): el mismo avión en dos tomas es reciclaje salvo `vuelve`
+    (el MISMO objeto). Buscar variantes en el .bsa: `python nucleo/atlas3d/bethesda/modelo.py fo busca "meshes/vehicles/*"`.
+Hoja §8.18 de cada toma con vehículos: de frente o 3/4, apoyado, dentro de cuadro, nariz al rumbo, sin otro vehículo encima.
+11. **Sombra que lo pega al suelo (19-dic; Tlacuache: «una sombra a varios metros se lee igual que flotando»):** con sol bajo la
+    sombra del motor cae lejos del vehículo. Lo que VUELA lleva `sombraSuelo` (altura del suelo; en `vuelo()` = `sombra=(suelo, tamaño)`):
+    la `mancha` se queda en el suelo bajo el avión, chica y tenue arriba y oscura al bajar, y así se lee que cae o aterriza y DÓNDE.
+    Lo que está PARADO o estrellado lleva `mancha` grande (≥ su ancho) pegada debajo; si la toma es de choques, subir el sol
+    (`sol=[20,75,-45]` en T5 de fo_24_horas) para que las sombras sean cortas.
+    Opciones de `capaModelo` (19-dic; TODAS opcionales: un modelo que no las pide se dibuja idéntico a antes, el motor lo comparten
+    otros videos): `sombraSol:false` = el modelo no proyecta sombra del sol (sobre una losa elevada caía en el mapa de abajo, lejos);
+    `manchaNegra:true` = mancha de contacto casi negra y dibujada DESPUÉS del mapa y la losa (`renderOrder 6`: con el orden de siempre
+    el mapa transparente la tapaba y no se veía); `manchaForma:[x, z]` = mancha alargada en los ejes del .glb que gira con el
+    vehículo; `sombraSuelo` = mancha en el suelo bajo lo que vuela (se apaga a más de ~4,5 u de altura). En fo_24_horas `toma()` pone
+    `sombraSol:false` + `manchaNegra:true` por defecto en todo modelo.
+12. **Personas de Bethesda SIEMPRE con `adjuntos="tal cual"`** (cabeza y manos son nifs aparte; sin eso salió Randall SIN cabeza y la
+    cabeza del anciano en el cofre del auto). Tamaño de persona junto a un auto ≈ la mitad de su largo (`.006` con autos a `.0028`).
+    Esqueletos y cadáveres del .bsa vienen en pose T: posar ropa + cabeza + manos con `pose_kf.py` (`deathpose1.kf` = sentado contra la
+    pared; `floorsleepdynamicidle.kf` = tendido; `deathpose2.kf` NO sirve).
+13. **Comentario `# …` a mitad de una llamada se traga el resto de la línea** (pasó 4 veces en fo_24_horas: colchón, radio, barril y
+    ventisca salieron TODA la toma porque su `t0`/`t1` quedó dentro del comentario). El comentario va en su propia línea.
+
+### 8.20 Objetos PLANOS y piezas nuevas de `tes_builds_trampa` (19-dic-2026; Gavilán)
+1. **Armas, libros, engranajes, flechas y guanteletes se miden con `ancho` (lado mayor), NUNCA con `alto`**: `alto` normaliza la
+   altura Y, que en un objeto acostado es su GROSOR → salían 5-25 veces más grandes (arco ligado de 55 u = «cortina morada» que tapaba
+   media toma; hacha de 26 u, guantelete de 7 u). Antes de poner un modelo nuevo, mirar su caja (Y contra planta). `oculta` va ANTES de
+   medir: quitar carcaj (`Quiver|Arrow1`), sangre (`Blood|^Scb`), llamas del arco ligado (`Refraction|Flames`) y rayos de las piedras.
+2. Modelos de Skyrim que NO sirven tal cual (rejilla `tes_builds_trampa/atlas/rev/hoja_prueba_objetos3/4.jpg`): `dlc02/.../dlc2blackbook01`
+   = caja gris sin textura (usar el de `clutter/books/book02/`); `archerytarget` del trípode = sin disco (usar `archerytarget01.nif`);
+   `chatarra_enana` parece piedra; hacha de batalla orca = palo (la de una mano `orcishhandaxe` sí se lee de pie).
+3. Lo que la voz nombra y NO tiene modelo verificable (Armadura de Ahzidal) → ventana de clip real (U13) en vez de letrero sobre papel vacío.
+4. Opciones NUEVAS de capas (solo actúan si la pieza las pide; sin ellas todo se ve igual que antes): `grito_onda` → `viaje` (fracción del
+   camino que recorre cada palabra, def. 1), `alzaPal` (cuánto sube sobre la onda, def. 1), `relevo` (cada palabra se apaga al salir la
+   siguiente); `barra_aguante` → `muerde=0` (sin tramo rojo: «no gasta aguante» no puede verse como gasto).
+
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:
 - papel el 90 % del tiempo;
@@ -1175,3 +1248,41 @@ Creeper › Development; mecha de 1,5 s = 30 ticks, › Behavior). Voz David (`q
 - **Glifos bitmap:** el primero de la lista de proveedores gana; ancho = última columna con alfa + 1; espacio = 4.
 
 Tiempo medido: B (27,4 s) = 822 cuadros en 42 s; A en ~10 s.
+
+## 12. ADAPTACIÓN A OTRO JUEGO: ELDEN RING (Runa Caída) — base común en `videos/_kit_atlas3d/mapas/er/` (16-dic-2026)
+Videos previos con el kit (sus FORMAS no se repiten, §R58): `er_lugares_pisaste` (8 tomas, 4-dic) y `er_midra_atrocidades`
+(5 tomas, 170 s = 13 %, 10-dic; antes del piso del 20 %). Mecanismo para copiar: `tomas.py` (F/E/W, `toma()` con paso a local,
+CONTRATO DEL HUD) + `hud.py` (capa 2D con `mg_er`) de `er_midra_atrocidades/atlas/`; diorama con `er_lugares_pisaste/atlas/preparar_er.py`.
+
+### 12.1 Material común (no depende del tema)
+| Archivo | Qué es |
+|---|---|
+| `ti_mundo_8k.jpg` (8192×7745) | papel de las Tierras Intermedias = pantalla de la tecla M, pergaminos de región en inglés (se quedan; los nombres en español van en 2D) |
+| `ti_rios_8k.jpg` | ríos subterráneos en el MISMO marco u,v que `ti_mundo_8k` |
+| `sombras_8k.jpg` (6730×8192) | papel de la Tierra Sombría (DLC) |
+| `lugares_ti.json` · `lugares_sombras.json` | u,v MEDIDOS (18 + Midra); cada lugar nuevo se mide sobre el mapa y se suma aquí con su fuente |
+| `iconos/` (65) | íconos ORIGINALES del mapa (stormveil, raya_lucaria, site_of_grace, table_of_lost_grace…) para el marcador de cada punto (U8) |
+| `estilo_er.json` | paleta de `mg_er`, `ambiente` por región (cielo, niebla, partículas), cámara y HUD |
+Los JPG son enlaces duros a los de los videos previos (no ocupan disco de más). `_kit_atlas3d/mapas/` no se versiona.
+
+### 12.2 La receta §8.16 traducida a Elden Ring
+| # | Ingrediente | En Elden Ring |
+|---|---|---|
+| 1 | Entrada desde el mundo | la MESA DE LA GRACIA PERDIDA (Mesa Redonda): `escritorio` con velas y el papel TI sepia encima, zoom con desenfoque de PANTALLA; al DLC se entra por el capullo de Mohg (la mano que toca el capullo → `sombras_8k`) |
+| 2 | Título de la zona | el letrero de «lugar descubierto» del juego: serif clara centrada con filete fino (Garamond de `mg_er`, GARA.TTF), mayúsculas y minúsculas, con placa (§R72) |
+| 3 | Brota SOLO la zona | diorama de `preparar_er.py` (mar = b* bajo de Lab, costa en acantilado: las Tierras Intermedias salen del mar en paredes, que es su forma real); suavizar el `_alt` (cierre 31-41 px + σ 12-24) o sale un bosque de agujas; `paredK 1` roca gris |
+| 4 | Vegetación densa | sin modelos del juego (12.3): el bosque procedural del diorama con el color del bioma (dorado en Altus, gris azul en Liurnia, rojo seco en Caelid), n 2500-3500, alto ≤ 1 |
+| 5 | Edificio APOYADO | sin modelos del juego (12.3): `lamina` de pie con la CAPTURA real (o Flow «como captura», §R36) recortada con rembg, `nivel` en el suelo del diorama; el hito de escala heroica = el Árbol Áureo con `arbol_mundo` en oro (una vez por video) |
+| 6 | Cámara | baja de `incl 40` a ras y mira ARRIBA (`incl −2…−5`, `y` = meseta + 3,5, fov 35) con `ambiente`; lo nombrado entero en el tercio de arriba |
+| 7 | Atmósfera | `ambiente` de `estilo_er.json` por región (Caelid escarlata, Altus dorado, Liurnia niebla azul, Sombras gris violáceo); ceniza = `nieve` gris tam ≥ .24 |
+| 8 | Efecto con CAPAS | gracia dorada, podredumbre escarlata, Llama Frenética, magia lunar o sangre: `mirada` con `nucleo` + `particulas` + `anillos` + `chispa` del color, humo local, `nova` + `polvo` en el golpe (cada efecto una vez por video) |
+| 9 | Luz que toca el terreno | `luz` con `u, v, dy` del color del efecto (dist ≤ 6) |
+| 10 | 2D en español | `hud.py` + `mg_er` (ficha de objeto del juego = la prueba; mensaje del suelo; «ENEMIGO ABATIDO») + `mg_atlas_ref` (`tarjeta_clip`, `medallon_lugar`, `fila_retratos`) — todo con placa |
+| 11 | Vuelta SIN corte | la lámina/el hito se encoge (`zoom`) hasta el ícono ORIGINAL del mapa en su punto |
+| 12 | Revisión | `--cuadros` en las palabras clave + hoja a 4 c/s ≤ 640 px; `chequeo.py --canal runa_caida` y `repetidos.py` en 0 ERROR |
+
+### 12.3 Hueco conocido: NO hay modelos 3D de Elden Ring
+El juego no está instalado en esta PC (`D:/SteamLibrary` = Skyrim SE, Oblivion, HL2; `C:/…/Steam` = Fallout NV), así que no hay
+nada que extraer y `pedido_exports.py` (wow.export) no aplica. Ruta si el usuario la quiere: instalar Elden Ring + DLC (≈ 60 GB) →
+UXM/WitchyBND para desempaquetar `.dcx`/`.flver` → Blender + importador FLVER → `.glb` a `_kit_atlas3d/modelos_er/` (mismo
+contrato que `modelos_tes|fo`). Mientras tanto: láminas con captura real, íconos del mapa y el diorama del mapa pintado.

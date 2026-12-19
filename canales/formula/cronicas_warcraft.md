@@ -3,6 +3,251 @@
 > **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Último (oro_60, 9-dic) con CTR 7,7 % y 36 % visto pero ~2,7× menos impresiones que «oro 30-50»: 3.er video de oro en 10 días + salió el día de las bandas. → PAUSA DE ORO ~2 semanas; volver a guías que se BUSCAN (ruta 1-60 = 42 mil, motor de búsqueda); no estrenar el día de un parche/evento grande. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
 
 
+## LECCIONES DE RETENCIÓN (análisis semanal) — 16-dic-2026 (`canales/analisis/cronicas_warcraft/2026-12-16.md`, n = 5)
+- Overgear se ADELANTA (peor minuto y, desde el código, el mejor): costo neto 2-4 pp; si vuelve una campaña, entrada ≤ 40 s.
+- Gancho: Atlas como PRIMERA imagen = peor arranque (oro_60 0,70 a 30 s); primero gameplay + promesa con cifra, Atlas a los 20-30 s.
+- «Reglas / cómo leer el mapa» antes del puesto 1 = entre los 5 peores minutos en 4 de 5 videos: ≤ 10 s y dentro del puesto 1.
+- Comentarios de una frase DENTRO del puesto retienen (−4 a −10 pp/min); «Y otro comentario…» en bloque echa (+8).
+- Enumerar materiales/precios en voz cansa (+3 a +5): tabla en pantalla, voz con UNA cifra.
+- Manda el tema y el empaque, no la curva: Raros tiene la mejor curva desde la mitad y las menos vistas.
+
+## FÓRMULA VIGENTE — investigación del 2026-12-16 (siguiente video tras «15 TRUCOS 30-50», PllCbjC-1nM) — corregida el 16-dic tras revisión
+> Manda sobre todo lo de abajo (la del 12-dic queda como historial). Fuentes: `yt metricas cronicas_warcraft 90` (`canales/metricas/cronicas_warcraft_2026-12-16.json`), panel de estadísticas del canal (`estadisticas`, actualizado 16-dic 07:27), `ideas` sección 1 sin `--actualizar` (datos de fuera del json del 9-dic 22:24; el informe .md es del 16-dic), 13 búsquedas propias en español con la API (60 d y 3 d; ~1 450 unidades), yt-dlp de competidores (16-dic), `canales/comentarios/cronicas_warcraft.json` (147 comentarios, 26-nov a 16-dic) y noticias oficiales de Blizzard leídas hoy. Nexlev y vidIQ apagados (§R56). Sin CTR ni impresiones nuevos (solo Studio).
+> **Mediana propia DEPURADA:** 4 748 vistas (314 largos únicos con ≥ 7 días, panel del 16-dic). La de `ideas` (4 879, «523 largos») cuenta filas repetidas (Kungen ×3, Angwe ×2; `publicados` repite `wow_oro_60` y `wow_ruta_profesiones` y trae `fecha: None`). Los × de abajo usan 4 748. `competidores` sigue vacío en la ficha (0 de ≥ 5): ver «Hipótesis siguiente».
+> **El usuario no trajo tema** → 3 temas (§R45 paso 5, §R11). Overgear /CRONICAS/10 fue la última integración pactada (16-dic): el siguiente va SIN campaña salvo aviso nuevo.
+
+### Lo nuestro (× = vistas ÷ 4 748)
+| Video | Edad | Vistas (fuente) | × | % visto | Min | Eje |
+|---|---:|---:|---:|---:|---:|---|
+| La RUTA del 1 al 60, zona por zona (23-nov) | 23 d | 44 092 (métricas 16-dic) | ×9,3 | 28 | 23,8 | TIEMPO / búsqueda |
+| 30 trucos para NUNCA quedarte sin ORO (20-nov) | 26 d | 43 148 (métricas 16-dic) | ×9,1 | 41 | 29,7 | ORO |
+| 15 FARMEOS de ORO del 30 al 50 (1-dic) | 15 d | 36 441 (métricas 16-dic) | ×7,7 | 32 | 25,4 | ORO 30-50 |
+| 20 ERRORES del 30 al 60 (11-nov, xuFNyR7ntHU) | 35 d | 30 598 (panel 16-dic) | ×6,4 | 40 | 26,0 | TIEMPO / guía |
+| 10 cosas la primera semana (1-nov, 9QOPj_6twws) | 45 d | 25 713 (panel 16-dic) | ×5,4 | 48 | 15,0 | novato |
+| ORO al 60 (9-dic) | 7 d | 16 205 (métricas 16-dic) | ×3,4 | 34 | 27,1 | 60 + 3.er oro en 10 d |
+| 30 AJUSTES y MACROS (4-dic) | 12 d | 12 130 | ×2,6 | 35,5 | 27,6 | configuración |
+| 20 RAROS del 20 al 50 (12-dic) | 4 d | 8 256 | ×1,7 | 44 | 24,5 | coleccionar sin premio |
+| Las 3 BANDAS (7-dic) | 9 d | 5 120 | ×1,1 | 43 | 27,1 | noticia del día / 60 |
+| 15 TRUCOS 30-50 RÁPIDO (16-dic) | horas | 1 879 | — | — | 21,2 | prueba de la fórmula del 12-dic |
+| Kungen / Angwe (jugadores reales, histórico) | > 630 d | 274 674 / 89 255 (panel) | ×57,9 / ×18,8 | | | personas reales |
+- **Gana:** guía ÚTIL para quien ya juega, con ORO o TIEMPO y número + promesa concreta (×6-9). **Falla:** el 60 como gancho, la noticia del día de un parche ya cubierto, coleccionar sin premio, lore puro (×0,1-0,7).
+- **Cuello = impresiones, no CTR (7-7,7 %)** — fuente: DIAGNÓSTICO del 12-dic en este archivo (Studio): desde el 1-dic ningún largo pasa de 4,4 mil el día 1 (ajustes 4,1 · bandas 3,3 · oro_60 4,4 en 12 h · profesiones 4,4) contra 7,5-12,7 mil en noviembre. Causa probable (hipótesis, se mide el 23-dic): cadencia (4 largos en 9 días) + oro repetido. **Día de la semana:** en 30 d el CANAL hace 9,4 mil vistas en sábado contra 14,0 mil en martes (−33 %; Studio, 12-dic): son vistas totales del canal por día, no el día 1 de un video, y mezclan días de estreno: señal débil, no regla.
+- **Público y tráfico (90 d):** 663 527 vistas, 38,9 % visto, 543 s de media; no suscritos 85,7 %; hombres 25-44 = 81,4 %; España 181 mil (35,7 % visto), México con el mejor % (44,4 %). Exploración 58,2 %, búsqueda 24,5 % (~1,5 min por vista), sugeridos 9,7 % (~16 min por vista).
+- **Búsquedas sin video nuestro:** «paladin wow» 245 (métricas 16-dic; era 265 al 12-dic) y «wow paladin» 234 (al 12-dic; ya no sale el 16-dic), «picaro wow» 225 (al 9-dic), «wow chaman» 89; «guia leveo wow forever» 111 + «guia de leveo wow forever» 70 = 181 en 15 d (métricas del 5-dic; el «177 en 28 d» no tiene archivo: sin comprobar). Las de «película completa» (1 045) no se pueden servir. «guerrero»: SIN medir.
+- **Duración:** no predice el éxito; rango sensato 21-27 min (duración media de vista 8-13 min en 21-33 min).
+- **Retención (n = 5):** 30 s = 0,70-0,82; meseta de 5 a 12 min; el cierre pierde 5-14 pp/min. Ver «LECCIONES DE RETENCIÓN» arriba.
+
+### Lo de fuera (× sobre la mediana de SU canal; yt-dlp 16-dic)
+**≤ 3 días (§R49)**
+| Video | Canal | × | Vistas / edad | Min | Señal |
+|---|---|---:|---|---:|---|
+| [This is why people quit WoW Forever..](https://youtu.be/EE1TzFApLnY) | Asmongold (EN, gigante) | ×0,72 | 954 mil / 1,2 d | 26 | abandono / endgame |
+| [Blizzard Is "Overhauling" What Players Grind For](https://youtu.be/Ks4Hulri7-w) | The Comeback Kids (EN, 132 k) | ×11,43 | 174 mil / 1,1 d | 20 | abandono / endgame |
+| [Many Guilds already Quit WoW Forever Raids](https://youtu.be/at7BRxZOhww) | SavixPlaylist (EN) | ×1,72 | 131 mil / 1 d | 2,9 (175 s: Short de ≤ 3 min o largo corto, sin confirmar) | abandono de bandas |
+| [Winter Veil is BREAKING Leveling and Raids](https://youtu.be/-wo9BSbNeVU) | NOHITJEROME (EN, 64,8 k) | ×1,29 | 207 mil / 1,0 d | 8 | Festival de Invierno |
+| [Complete Guide to Winter Veil in WoW Forever](https://youtu.be/5QCnfdPpDMo) | MrGM (EN) | — | 192 mil / 1,3 d | — | Festival de Invierno (guía) |
+| [Opening 1000 Fishing Trunks](https://youtu.be/iOjKnG2SPC4) | VezyRPG (EN) | ×2,12 | 304 mil / 1,3 d | 23,6 | pesca (ya tuvo ×12,18) |
+| [Hardcore Isn't Possible in WoW Forever](https://youtu.be/dz3FZ_470OQ) | Sodapoppin (EN, 1,13 M) | ×0,99 (mediana de sus 30 últimos: 164 mil) | 162 649 / subido 15-dic, ANTES del anuncio | 11,6 | opinión escéptica sobre Hardcore; NO es reacción al anuncio ni prueba de que «jala» |
+| [¿Está BLIZZARD cometiendo el MISMO ERROR de SIEMPRE?](https://youtu.be/bf67AiAkXN8) | Jabo (ES) | ×1,14 | 48,6 mil / 1 d | 13,5 | opinión hotfix/bandas |
+| [WoW Forever tiene un problema con el loot](https://youtu.be/CHbwmwVOzMw) | Kadrath (ES) | ×0,79 | 66 479 / 2 d (~33 mil/día) | 21 | opinión botín |
+| [Did you know this in WoW Forever?](https://youtu.be/3co9n4HgYG4) | HamSanner (EN, 7,5 k) | ×31,29 | 389 mil | 0,6 | short de dato |
+
+**Hardcore de Forever: lo que ya existe (búsquedas yt-dlp del 16-dic: «wow forever hardcore guia» y «wow forever hardcore español», top 8 de cada una)**
+| Video | Canal | × | Vistas / fecha | Min | Qué es |
+|---|---|---:|---|---:|---|
+| [«Go Again!» Forever Hardcore Panel, BlizzCon 2026](https://youtu.be/Gzo6t7xmK0Q) | World of Warcraft (oficial) | ×0,89 (mediana largos 226 547) | 201 697 / 15-sep | 35,7 | presentación del modo (hace 3 meses) |
+| [Hardcore Is About to Change in WoW Forever](https://youtu.be/llrkg2xM5Yk) | Sodapoppin (EN) | ×0,48 | 78 656 / 17-sep | 25 | opinión |
+| [WOW FOREVER HARDCORE? ¿SACARÁN ARENAS?…](https://youtu.be/BHoVq2hLC1U) | Baltha (ES, 16,7 k) | — | 4 274 / 15-sep | 11,5 | opinión del anuncio de BlizzCon |
+| [WoW Forever Hardcore ya tiene fecha… y algunas cosas que NO permitirá](https://youtu.be/Ensq00tQf9k) | Raeven (ES, es-US, 145 k) | ×0,05 a horas (mediana 32 mil) | 1 528 / 16-dic | 14,7 | anuncio de la fecha (no guía) |
+| [Hardcore Is Coming… One Life, Is the Game Ready?](https://youtu.be/aqzpwuyEBTU) · [#171](https://youtu.be/zlngd2upelU) | Azeroth Moments (audio en-US, título traducido) | — | 6 321 / 1-dic · 7 696 / 6-dic | 8-17 | opinión |
+| [GUÍA DEFINITIVA para WoW HARDCORE en 2026](https://youtu.be/AYPT3wyLb9c) | xenulias (ES, 35,8 k) | ×0,67 (mediana 18 mil) | 12 138 / 7-feb-2025 | 19,5 | guía de Classic Hardcore, NO de Forever |
+| [25 HUGE Tips For Getting Into Hardcore Classic WoW](https://youtu.be/usJNkw62W4s) | WillE (EN, 198 k) | — | 501 450 / 7-abr-2023 | 16,8 | el formato «N consejos de Hardcore» ya probó en Classic |
+- **Lectura honesta:** el modo se conoce desde la BlizzCon (15-sep); hoy solo es nueva la FECHA (4-feb). Fuera, Hardcore de Forever NO está despegando (×0,5-1). En español hay opinión y anuncio (Baltha 4,3 mil, Raeven 1,5 mil, Azeroth Moments), pero **ninguna GUÍA de supervivencia de Forever Hardcore**: el hueco es la guía, no el tema.
+
+**Español, 60 días (canales chicos = replicable)**
+| Video | Canal | × | Vistas | Min | Señal |
+|---|---|---:|---:|---:|---|
+| [¿Qué diferencias hay entre WoW Forever y WoW Classic?](https://youtu.be/URNGZ8dIQ5w) | DSFIVE (1,4 k) | ×56,48 | 98,2 mil (29-oct) | 12 | comparativa |
+| [LOS MEJORES ADDONS para Forever (+30)](https://youtu.be/ZqqaJeXEPsU) | xenulias (35,8 k) | ×30,82 | 167 mil | 42 | lanzamiento (ya hecho por nosotros) |
+| [Toda la Historia de WoW en 20 minutos](https://youtu.be/WMpuXIC5blE) | Don Huevo (6,8 k) | ×7,09 | 86 mil | 21 | historia (→ Gaia) |
+| [¿QUÉ CLASES VAN A CAMBIAR?](https://youtu.be/O9edjLfCLTI) | Jabo | ×3,35 | 142 mil | 13,2 | clases |
+| [¿Quién Manda en Azeroth AHORA MISMO? Las 43 Zonas](https://youtu.be/gmhlwj0mfSo) | Don Huevo | ×3,07 | 37 mil | 27 | mapa / zonas (encaja con Atlas) |
+| [Los ÍTEMS MÁS RAROS de WoW Forever son una LOCURA](https://youtu.be/hp3fBzapcUs) | Kadrath (71,3 k) | ×2,86 | 237 mil | 21,5 | ítems raros |
+| [Lo que MÁS ORO deja en la subasta](https://youtu.be/9LseD_yFF9c) | Kadrath | ×2,62 | 218 mil | 25 | oro |
+| [TIER 0.5 ¿MERECE la pena?](https://youtu.be/cpCa4w9yBw0) | Jabo | ×2,10 | 89 mil | 15 | Tier 0.5 (Killaks EN ×11,12) |
+| [ERROR DEL XOKAS EN LA PRIMERA RAID](https://youtu.be/ZG8dSmipUN4) | lilgonsi (2,95 k) | ×34,0 | 343 mil | short | momento viral |
+| [Getting Started in WoW Forever: DO NOT Play Before Watching This](https://youtu.be/CZMl2dvuP-M) | Todo Warcraft | — | 120 784 (17-sep) | — | novato / antes de jugar |
+
+**Noticias oficiales (Blizzard; hoy 16-dic)**
+- **Edad 0 = solo la FECHA — [Modo HARDCORE de WoW Forever sale el 4-feb](https://worldofwarcraft.blizzard.com/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4)** (15:00 PST, todas las regiones). El modo se presentó en la BlizzCon del 15-sep (panel arriba). Confirmado en la página: muerte permanente (el fantasma puede pasarse a otro modo), PvP solo con /pvp, mazmorras con bloqueo de 24 h para quien no es 60, duelo a muerte /makgora (nivel ≥ 19, ≤ 5 niveles de diferencia, trofeo «String of Ears»), modo Self-Found (sin correo, subasta ni comercio), títulos «the Undying» y «the Lone Survivor» al 60, PTR abierto, sin costo extra; los puntos de Legacy de otros modos no valen en Hardcore. **SIN confirmar (no usar hasta citar la frase literal de la página o del PTR):** «Legacy aparte con 12 puntos exclusivos», «sin campos de batalla» y la lista exacta de lo que no resucita (Reencarnación, Piedra de alma). La página dice «December 16th» sin año: lo confirman el orden de noticias y los videos de fuera del 15-16 dic.
+- **Edad 1 — [Hotfixes del 15-dic](https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-15-2026):** guerrero (Golpe mortal 100 → 150 %, Golpe de lanza genera 15 de ira y 15 s, Enfurecer rehecho, Voluntad de hierro 3 puntos), sanadores (paladín, sacerdote, chamán), −15 % de vida a enemigos que no son jefes en Barrow Deeps y en **Hyjal Summit** (Wild Spirits −25 %). Hyjal Summit en Forever SÍ tiene fuente oficial (este hotfix y el del 10-dic). **Ya cubierto en español** (Jabo 48 mil, Muchamiel 27 mil, AlterTime 8 mil): solo como DATO.
+- **Festival de Invierno:** la [noticia oficial](https://worldofwarcraft.blizzard.com/news/24315750) es de retail. Para Forever NO hay post oficial; terceros que leen el calendario del cliente dan **15-dic a 2-ene** ([Gfinity](https://www.gfinityesports.com/article/world-of-warcraft-forever-feast-of-winter-veil-dates-quests-rewards), [Kami-Labs](https://kami-labs.fr/en/wow-forever/voile-d-hiver-wow-forever/), [games.gg](https://games.gg/world-of-warcraft/guides/world-of-warcraft-forever-winter-veil-2026-dates-quests-recipes/); discrepan en la hora de inicio). Si es así, ya está en marcha y se comprueba en el juego o en Wowhead.
+- «Forever se vuelve Retail» (Champe 92 mil, Azeroth Moments 81 mil, Nekrage 64 mil, Jabo 48 mil): quemado en español y contra el tono del canal. Sin fuente oficial, NO usar: el «exploit de oro» y que Hyjal Summit sea una «raid nueva» (el hotfix no lo dice; viene de un directo de Xokas).
+
+### La fórmula del cruce
+**GUÍA ÚTIL de algo NUEVO que el jugador va a BUSCAR durante semanas, con número + promesa concreta, del tramo que ya juega, y el dato fresco dentro.**
+- **El cruce de hoy = HARDCORE de WoW Forever como GUÍA DE SUPERVIVENCIA** (no como noticia): (1) hay fecha oficial nueva (16-dic) y en español no existe NINGUNA guía de supervivencia de Forever Hardcore (solo opinión/anuncio, ≤ 7,7 mil); (2) es una guía útil que promete TIEMPO (no perder 40 horas de personaje), el eje que nos da ×6-9; (3) la búsqueda dura 50 días hasta el 4-feb → largo plazo como la RUTA, no un pico de un día como BANDAS; (4) cumple la PAUSA DE ORO y deja fuera el 60 como gancho (Hardcore es del 1 al 60); (5) el formato «N consejos de Hardcore» ya probó en Classic (WillE 501 mil). **Riesgo declarado:** fuera, Hardcore de Forever hoy rinde ×0,5-1; la apuesta es nuestro eje de guía + el hueco en español, no un tema que ya esté despegando.
+- **Duración:** 21-25 min. **Estreno: vie 18-dic 09:00 CDMX** (48 h tras PllCbjC-1nM ≥ `separacion_min_horas` 44) si el MASTER está listo; **tope sáb 19-dic 09:00** (`ciclo_dias` 3 de la ficha). Decidido bajo §R79: §R49 pide salir cuanto antes, y Jabo, Kadrath o Muchamiel (cubrieron el hotfix en 1 día) pueden cerrar el hueco de la guía el 17-18; el −33 % del sábado es señal débil frente a eso. No se cambia el ciclo de la ficha. Vigilancia diaria hasta el estreno: `yt-dlp "ytsearch10:wow forever hardcore guia"` y «… español»; si sale una guía en español, adelantar lo que se pueda y diferenciar el ángulo.
+- **Sin venta de «noticia»:** ni «edad 0» ni la fecha en título/gancho (guion atemporal, §R61); se vende como guía para cuando salga.
+- **Gancho (lecciones 16-dic):** gameplay de muerte real + promesa con cifra en los primeros 5 s; Atlas a los 20-30 s; «reglas» ≤ 10 s dentro del puesto 1; comentarios de una frase dentro de su punto; tablas en pantalla, voz con UNA cifra.
+
+### Evitar
+- El 60 como gancho (bandas, oro_60, errores 60 = ×1-3); la palabra ORO/FARMEO en título y miniatura hasta ~26-dic.
+- Venderlo como «secretos» (§R46): es una guía.
+- Fecha en el título («4 de febrero»): guion atemporal (§R61); la fecha solo en voz/pantalla.
+- Inventar las reglas: TODO dato de Hardcore sale de la [página oficial](https://worldofwarcraft.blizzard.com/news/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4) o del PTR con la frase literal (hoy sin confirmar: «12 puntos exclusivos», «sin campos de batalla», lista de resurrecciones); consejos de Classic Hardcore solo si siguen valiendo con estas reglas.
+- Tier list / «mejor clase para Hardcore» como eje (rinde ×0,8-1,5 tras el lanzamiento); la clase entra por consejo concreto, no por ranking.
+- Exploits, cifras de vendedores de oro, «Hyjal Summit raid nueva» e «isla pirata» sin fuente oficial; clips de Classic Era/retail cuando el dato es de Forever (§R61; si hacen falta muertes de Hardcore antes del 4-feb, del PTR de Forever).
+- Polémica «Forever se vuelve Retail» como tema principal (quemada en español).
+- Repetir lo de RUTA 1-60, ERRORES 30-60 y «15 TRUCOS 30-50» (también en el título: nada de «ERRORES» ni «trucos… para subir»); cruzar el guion con esos tres antes de la voz.
+
+### Comentarios (ventana §R18 ≤ 10 días: estreno vie 18-dic → del 8-dic en adelante; si se va al sáb 19 → del 9-dic. Revisado con `comentarios.ya_usado`/`usos()` + grep en videos/wow_*: ninguno usado)
+- **Corregir EN el video:** farmeo n.º 4 de «ORO al 60» (Gigantes Machacahielo, Cuna del Invierno). Lo señalan dos: @edgarescalante8552 (`Ugz2x-GWBF_qWuO8to14AaABAg`, 16-dic: «El farmeo nr4 dónde está?? Si esos gigantes son elites nivel 60?») y @danielfranco2652 (`UgyYdDeOyP-Q_9D03Op4AaABAg`, 15-dic). Se cita a UNO solo, con su texto real. Dijimos «setenta de oro por hora, medidos y sin trucos» sin decir que son élite. **Antes de la voz, confirmar en Wowhead Forever que son élite**; si lo son, se corrige con honestidad y encaja con Hardcore («en Hardcore, ese farmeo te mata»).
+- **Críticas con burla (2-3; voz calmada, blanco = su lógica):**
+  - @Maironqt (`Ugxi-k2Lw9baH24ONOl4AaABAg`, 13-dic, ♥1) «datos inflados… solo es un compilado de farmeos y rutas» → se queja de que un video de farmeos y rutas sea un compilado de farmeos y rutas + corrección real: cada cifra con sus condiciones. **Ojo:** tiene `respuestas: 1` (`contestado: false` en nuestro registro): mirar en Studio quién le respondió antes de usarlo, para no contestarle dos veces.
+  - @Binchilling575 (`UgwMjG7iWOMWBHFdz-94AaABAg`, 14-dic) «háganse un mago y súbanlo al 60, se van a Monasterio Escarlata, fin» → su guía de una línea contra un video de 15 farmeos (y en Hardcore, su mago muere en el Monasterio).
+  - @AmirSch (`UgwceqD41KiayHsUQAx4AaABAg`, 11-dic) solo si cabe un guiño a Warcraft 2. Si una crítica es en parte razonable (el n.º 4), se corrige sin burla.
+- **Agradecimientos (≥ 4, tarjeta dentro de su punto, con remate, §R50):**
+  - @Tu.gnomo.favorito (`UgzfeaAq_fXt4uNmRNN4AaABAg`, 14-dic): se ahorró 1-2 días con el supervisor; guerrero gnomo tanque → punto de mazmorras en Hardcore (un metro de tanque entre tú y la muerte).
+  - @shukenzeleider (`Ugy18BRABolyX834gaJ4AaABAg`, 16-dic): le gustan las animaciones del mapa → al entrar el Atlas («esta va por ti»).
+  - @mrckq (`UgykF4q5vaHALsm0qBF4AaABAg`, 14-dic): midió centauros de Magram a nivel 35, ~3 de oro por hora → su cifra tal cual, como suya; contesta de paso a «datos inflados».
+  - @javierfuentesrodriguez7045 (`Ugx49E7siBwDjkfU2r94AaABAg`, 14-dic): dejó la carrera a la montura del 40 por subir pesca → cambió un caballo por un pez.
+  - Reserva: @ValentinCabreraDelgado (`UgyDYtCJ_uWgwbXlLYB4AaABAg`, 15-dic, cazador alianza); @joset0 (15-dic) solo tras verificar en Wowhead. **Entran SOLO con estreno el 18-dic:** @ELWATACHI (`UgynKxTTp5A6m9JO1VF4AaABAg`, 8-dic, en la RUTA: «Ruben, esta parada es tuya») y @alvarosolis7187 (`Ugy9VLjmkI5KA4V1lRd4AaABAg`, 10-dic, pide guía de bandas: broma amable a su favor, no crítica, §R18 5-dic). Con estreno el 19, @ELWATACHI queda fuera.
+- **No usar:** quejas de la voz IA. En 21 días: **4 quejas claras** (@italocurbelo5541, @bad.3lood, @lordsolux, @VillStutz) **+ 1 preferencia suave** (@Jesusro95) **+ 2 que acusan a las RESPUESTAS de ser IA, no a la voz** (@españoleitorT1000, @luisitoblanch4277) → se reportan al usuario con esa cuenta exacta. Tampoco @davidvidallimpias1549 (insulta) ni autores ya citados (@Jesusro95, @srperiss, @TH3satogames, @Lunatic_WP, @danielicazatorres1438 y los de la lista del 12-dic).
+- **Sugerencias para otros videos:** @TodoBeisbol y @ronaldcruz1931 (La Masacre) → próximo de oro tras la pausa · @Rykant y @Mati_i_am → un errores/ajustes · Maiev y «la historia más trágica» → Gaia Eterna.
+- Correr `fab.py yt repetidos <v>` antes de `voz`.
+
+### Hipótesis siguiente
+- **23-dic (sigue en pie, con matiz):** «15 TRUCOS 30-50» ≥ 20 mil (×4), CTR ≥ 7 % y ≥ 6 mil el día 1 → el eje tiempo/guía vive; ≤ ×2 con buen CTR → el cuello es la cadencia. Ojo: estrenar Hardcore a las 48 h mete ruido en esa lectura; comparar también su día 1 contra los 7,5-12,7 mil de noviembre.
+- **Hardcore (medir a 7 días):** ≥ ×4 (≥ 19 mil) y búsquedas «hardcore wow forever» / «wow forever hardcore» en el top 10 de tráfico de búsqueda → serie de Hardcore hasta el 4-feb (clase por clase para Hardcore). Si queda ≤ ×2: el anuncio sin juego aún no jala en español y se espera al 4-feb.
+- **Tras la pausa de oro (≥ 26-dic):** PESCA en Forever con datos (cofres, rarezas, oro por hora con condiciones) = hueco en español (VezyRPG ×12,18 y ×2,12), y responde a «datos inflados» con método.
+- **A/B de la miniatura de Raros:** leer ~19-dic en Studio.
+- **Competidores fijos (§R45 pide ≥ 5; hoy 0) — DECIDIDO bajo §R79, pendiente de escribir en la ficha en la sesión de producción:** Kadrath (UC0ldS_HgPtmNTAnV_TQC0xA), Jabo (UCwrjwx7zpAHjqpTcfy0KcAQ), El Diario de Karlana (UC4-P74VdPfTltnbFyYOlT1g), Kodda (UCsB19Yb3VXuOSstHhcuQw7A), Don Huevo de Azeroth (UCvi4QUpPf8WPNgNfffaspKg), xenulias (UCQJ4OxLPYeiTiTMLUhHWHcw); búsquedas fijas en español: «wow forever español», «wow forever guia», «wow forever oro», «wow forever hardcore», «historia de warcraft».
+- **Medir con la API cuando haya cuota:** «guerrero wow forever» y «paladin wow forever» (hoy sin medir guerrero).
+- **Herramienta:** `yt comentarios --completo` (fecha, texto entero y ✗ en UTF-8) y depurar filas repetidas en `ideas` sección 1 (y `fecha: None` en `publicados`).
+
+### Los 3 temas (16-dic, corregidos)
+**A. ★ HARDCORE de WoW Forever: guía de supervivencia (recomendado)** — fecha oficial del 16-dic; el modo se conoce desde la BlizzCon (15-sep); en español solo opinión/anuncio y ninguna guía.
+- **Nuestra:** RUTA 1-60 ×9,3 (44 092, 23 d) y 20 ERRORES 30-60 ×6,4 (30 598, 35 d): guía que ahorra TIEMPO. **Fuera:** formato probado en Classic (WillE «25 HUGE Tips… Hardcore Classic» 501 mil); en Forever: panel BlizzCon 201 697 (×0,89, sep), Sodapoppin 162 649 (×0,99, 15-dic, opinión previa al anuncio); en español Baltha 4 274 (sep) y Raeven 1 528 (16-dic, anuncio, ×0,05 a horas): ninguna guía.
+- **Variable que cambia:** el MOTIVO de la guía (de «subir más rápido» a «no morir»); el formato (lista de N claves con número, 21-25 min) se queda.
+- **Duración:** 21-25 min. **Estreno:** vie 18-dic 09:00 CDMX (tope sáb 19).
+- **Títulos:** «15 REGLAS para SOBREVIVIR al Hardcore de WoW Forever» (52) · «15 claves para NO MORIR en el Hardcore de WoW Forever» (53) · «15 consejos para NO MORIR en WoW Forever Hardcore» (49). Todos con el número al inicio, `revisar_titulo` sin avisos.
+- §R46: no es lista de secretos y no se vende como tal.
+
+**B. GUÍA de PALADÍN en WoW Forever (del 1 al 60)** — la clase con búsqueda MEDIDA; el hotfix del 15-dic (sanadores, paladín incluido) entra solo como dato. Guía atemporal.
+- **Nuestra:** «paladin wow» 245 (16-dic) + «wow paladin» 234 (12-dic) sin video nuestro de clase; 20 ERRORES 30-60 ×6,4 y RUTA ×9,3 (formato guía por tramos). **Fuera:** guías de UNA clase en español ×4,4 de mediana en el barrido del 25-nov (NowYouPlay paladín ×16,17, Cras WarSages cazador ×14,56; dato de hace 21 días, enlaces en la fórmula del 25-nov); Jabo «¿QUÉ CLASES VAN A CAMBIAR?» ×3,35.
+- **Variable que cambia:** de guía de TODOS a guía de UNA clase (mismo formato lista útil del 1 al 60 por tramos).
+- **Duración:** 21-25 min.
+- **Títulos:** «15 claves del PALADÍN del 1 al 60 en WoW Forever» (48) · alternativa A/B con la palabra clave primero: «PALADÍN en WoW Forever: 15 claves del 1 al 60» (45). Nada de «trucos… para subir» (clonaría PllCbjC-1nM).
+- **Riesgo:** la oferta de guías de paladín en español está llena (yt-dlp 12-dic: Pitytv ×3, Kunen 36 mil, NowYouPlay 36 mil, Phobyac 51 mil, Don Huevo 68 y 20 mil); la ventaja es que la demanda SÍ está medida y ya llega a nuestro canal. Alternativa con hueco de oferta pero demanda sin medir: CAZADOR cuerpo a cuerpo (en español solo Don Huevo, 2 091; en inglés We Ding Again 191 mil, DCX 54 mil; yt-dlp 12-dic).
+- El GUERRERO queda descartado como clase de B hasta medir «guerrero wow forever»: su gancho (hotfix) ya está quemado en español (Jabo 48 mil, Muchamiel 27 mil, AlterTime 8 mil) y las cifras en inglés citadas antes (Sonii 74 mil, rudley 21 mil, Azeroth Moments 27,6 mil, no tienen enlace guardado: sin comprobar.
+
+**C. 20 DIFERENCIAS entre WoW Forever y WoW Classic** — sustituye al Festival de Invierno (sin confirmación oficial hoy). Atemporal.
+- **Nuestra:** «10 cosas la primera semana» ×5,4 (25 713, 45 d) y RUTA ×9,3: guía para el jugador que llega a Forever. **Fuera:** DSFIVE «¿Qué diferencias hay entre WoW Forever y WoW Classic?» ×56,48 (98 mil, 29-oct, canal de 1,4 k); Todo Warcraft «Getting Started… DO NOT Play Before Watching This» 120 mil (sep).
+- **Variable que cambia:** de una guía de tramo de nivel a una comparativa con datos (cada diferencia con su fuente de Wowhead/Blizzard y su consecuencia práctica).
+- **Duración:** 18-22 min.
+- **Títulos:** «20 DIFERENCIAS entre WoW Forever y WoW Classic» (46) · «15 cambios de WoW Forever que Classic NO tenía» (46).
+- §R46: es comparativa, no «secretos». Riesgo: DSFIVE ya lo hizo hace 48 días; el ángulo nuestro = diferencias que cambian cómo juegas (y Hardcore como cierre).
+- **Reserva (no cuenta como tema hasta confirmarlo):** Festival de Invierno en Forever. Si se comprueba hoy en el juego o en Wowhead que corre del 15-dic al 2-ene, con estreno el 18-dic quedan ~15 días de evento (con el 19, ~14). Títulos: «12 cosas del FESTIVAL de Invierno en WoW Forever» (48) · «12 REGALOS del Festival de Invierno en WoW Forever» (50). Cuidar la PAUSA DE ORO.
+
+**DECISIÓN DEL USUARIO (16-dic):** A (Hardcore) → `wow_hardcore_reglas`, estreno **lun 21-dic 09:00 CDMX** (él lo eligió tras ver que el sábado rinde −33 %; manda sobre el «vie 18» de abajo). Comentarios: ventana ≤ 10 días = del 11-dic en adelante.
+**Recomendación:** A (Hardcore), vie 18-dic 09:00 CDMX (tope sáb 19). B (paladín) como siguiente, o «PALADÍN en Hardcore» si A rinde. C como comodín atemporal.
+
+## FÓRMULA ANTERIOR (historial) — investigación del 2026-12-12 (video del mié 16-dic, 5.ª y última integración Overgear /CRONICAS/10, coaching) — corregida el 12-dic tras revisión
+> (Historial: la reemplaza la FÓRMULA VIGENTE del 16-dic.) Fuentes: métricas 90 d (`canales/metricas/cronicas_warcraft_2026-12-12.json`), `ideas` sección 1 (informe regenerado el 12-dic 19:08; **los datos de fuera del json son del 9-dic 22:24**), Studio anotado en este archivo, 173 comentarios de 21 d, foros de Blizzard del 8 al 12-dic (leídos el 12-dic) y yt-dlp en español e inglés (12-dic). Nexlev y vidIQ apagados (§R56).
+> **Aviso de datos:** la sección 1 de `ideas` repite filas (Kungen 3 veces, Angwe 2) y `publicados` del json del canal repite `wow_oro_60` y `wow_ruta_profesiones`: los «516 largos, mediana 5 080» están SIN depurar, así que los × propios son orientativos. Cada × propio lleva su edad al 12-dic.
+> **El usuario NO trajo tema** (su mensaje: «revisa qué tema podría generar más vistas y empecemos a fabricar el video») → van 3 temas (§R45 paso 5, §R11). Fecha y enlace fijos por contrato: mié 16-dic, /CRONICAS/10; meta de la campaña ≥ 10 000 vistas por integración (punto 1.8: si no llega al 50 % de la mediana, se repite el enlace en otro video).
+
+### Lo nuestro (× = vistas ÷ 5 080, mediana sin depurar)
+| Video | Edad | Vistas | × | % visto | Min | Lectura |
+|---|---:|---:|---:|---:|---:|---|
+| RUTA 1-60 zona por zona (23-nov) | 19 d | 42 767 | ×8,4 | 28 | 23,8 | TIEMPO; motor de búsqueda |
+| 30 trucos ORO (20-nov) | 22 d | 42 504 | ×8,4 | 41 | 29,7 | ORO |
+| 15 FARMEOS ORO 30-50 (1-dic) | 11 d | 33 947 | ×6,7 | 32 | 25,4 | ORO del tramo 30-50 |
+| 20 ERRORES 30-60 (11-nov) | 31 d | 30 285 | ×6,0 | 40 | 25,9 | TIEMPO / guía |
+| 30 AJUSTES y MACROS (4-dic) | 8 d | 11 243 | ×2,2 | 35 | 27,6 | configuración |
+| ORO al 60 (9-dic) | 3 d | 10 704 | ×2,1 | 37,5 | 27,1 | 60 + 3.er video de oro en 10 d; **6 de sus 15 puntos ya son farmeo POR CLASE** (guerrero, pícaro ×2, druida, brujo, sacerdote) |
+| 9 clases de PEOR a mejor (7-oct, antes del lanzamiento) | 66 d | 9 000 | ×1,8 | | | precedente propio de «todas las clases» |
+| 3 BANDAS (7-dic) | 5 d | 4 992 | ×1,0 | 43 | 27,1 | 60 / bandas |
+| 20 RAROS 20-50 (12-dic) | 10 h | 2,6 mil | | 45 | 24,5 | CTR 7 %: faltan impresiones |
+- **Cuello:** desde el 1-dic ningún video pasa de 4,4 mil el día 1, contra 7,5-12,7 mil de los éxitos de noviembre. El CTR (7-7,7 %) y el % visto (43-45 %) están bien: faltan impresiones. La mejor curva (BANDAS, 68 % al 10 %) hizo ×1,0 y la peor (RUTA, 46 %) ×8,4: manda el tema, no la retención.
+- **Búsquedas que nos encuentran (cada una con su ventana, NO se suman):**
+  - 90 d al 12-dic: «wow forever» 4 909 · «paladin wow» 265 · «wow paladin» 234 · «farmear oro wow forever» 234 (ya la cubren FARMEOS y ORO). «paladin wow» baja en cada informe (273 el 2-dic, 268 el 9-dic, 265 hoy): es demanda vieja que se va saliendo de la ventana, ~3 al día.
+  - 90 d al 9-dic: «picaro wow» 225 (ya no sale entre las 15 primeras del 12-dic).
+  - 15 d al 5-dic: «guia leveo wow forever» 111 + «guia de leveo wow forever» 70 = 181 en 15 días (~12 al día, la búsqueda de GUÍA más viva).
+  - 30 d al 30-nov: «wow chaman» 89.
+  - «onyxia», «bandas», «hyjal» y «60» no salen en el top de ninguna ventana.
+- **Tráfico y público (90 d):** exploración 58,5 %, búsqueda 24,6 %, sugeridos 9,6 %; no suscritos 85,5 %; hombres 25-44 años 81,5 %. **España = 176 946 de 661 458 vistas (26,7 %)** con 35,6 % visto; México 44,5 % visto. Estrenar en martes rinde 14,0 mil contra 9,4 mil en sábado.
+
+### Lo de fuera (× sobre la mediana de cada canal; edades al 12-dic con la fecha de subida de yt-dlp)
+**Largos de 7 días o menos**
+| Video | Canal | × | Vistas / edad | Min | Señal |
+|---|---|---:|---|---:|---|
+| [1000gold in 1 day, DM East, Warlock](https://youtu.be/TPJtbi9MENU) | Cengo (EN, 928 subs, 8 largos) | ×15,83 | 114 mil / 6 d | 8,4 | oro de UNA clase, nivel 58-60; muestra débil |
+| [85g/hr Warrior, Zul'Farrak](https://youtu.be/cfU7RWfUgSY) | ATD (EN) | ×7,42 | 142 mil / 5 d | 25,4 | oro de UNA clase, nivel 44-54 |
+| [Did Blizzard Just SAVE Professions?](https://youtu.be/8haEixfkK7s) | Mobalytics (EN) | ×4,78 | 197 mil / 2 d | 10,0 | hotfix de profesiones |
+| [El drama con la población](https://youtu.be/Sn2a4oUo4Uc) | AlterTime (ES) | ×4,15 | 55 mil / 7 d | 10,1 | polémica |
+| [Melee Hunter Is Secretly The Best Way To Play](https://youtu.be/nxIwlOKK_yc) | We Ding Again (EN) | ×3,58 | 191 mil / 5 d | 11,3 | UNA clase (cazador cuerpo a cuerpo) |
+| [The Best Gold Farm I've Tested](https://youtu.be/9HzgUE12z2E) | NickTew (EN) | ×1,41 | 143 mil / 5 d | 13,1 | oro |
+| [Not 60 Yet? Leveling BUFFED](https://youtu.be/7UUDw-fMNHI) | NOHITJEROME (EN) | ×1,26 | 211 mil / 4 d | 17,3 | leveo sin 60 (su noticia es del 8-dic: el 16-dic tendrá 8 días) |
+
+**Referencias de 2 a 4 semanas (contexto, no frescas)**
+| Video | Canal | × | Vistas / edad | Min |
+|---|---|---:|---|---:|
+| [¿Qué clases van a cambiar?](https://youtu.be/O9edjLfCLTI) | Jabo (ES) | ×2,11 | 142 mil / 23 d | 13,2 |
+| [Lo que MÁS ORO deja en la subasta de WoW Forever](https://youtu.be/9LseD_yFF9c) | Kadrath (ES) | ×2,01 | 212 mil / 17 d | 25,1 |
+| [Así Puedes Hacerte RICO en WoW Forever](https://youtu.be/I6O2JYPS1rY) | Kadrath (ES) | ×1,74 | 183 mil / 13 d | 17,0 |
+
+- **Español (barrido del 25-nov, 17 días; sin competidores fijos):** guía de UNA clase es lo que rompe la media: NowYouPlay «Guía De Paladín 1-60» ×16,17 · Cras WarSages «CAZADOR… SUBIR de NIVEL» ×14,56 · Kunen «PALADÍN» ×7,71 · Phobyac «DRUIDA» ×6,57. **«Todas las clases» después del lanzamiento rinde poco:** Jabo «MEJOR SPEC para LEVEAR con CADA CLASE» ×1,47 · Kadrath «Las 9 Clases Explicadas» ×0,79 · lo nuestro ×1,8 (antes del lanzamiento, el «qué clase jugar» sí rendía: Muchamiel ×6,89, SouzaCarlos ×4,14). Leveo ×3,3 (Muchamiel 1-60 ×5,15, Khylen ×5,65).
+- **Guía de PALADÍN en español = mercado lleno** (yt-dlp, 12-dic): Pitytv (3 guías), Kunen 36 mil, Anton WoW, NowYouPlay 36 mil, Phobyac 51 mil, Danichu25, Don Huevo (68 mil y 20 mil). **Cazador CUERPO A CUERPO en español = casi vacío:** solo Don Huevo, 2 091 vistas; en inglés despega (We Ding Again 191 mil en 5 d, DCX 54 mil, Thotfull 53 mil, Darens 46 mil).
+- **Oro POR CLASE en español:** no aparece nadie más… salvo nosotros: `wow_oro_60` ya lo hizo en 6 de sus 15 puntos (×2,1). No es un hueco libre.
+- **Noticias (foros de Blizzard; hoy = 12-dic):**
+  - **12-dic, «Class Tuning Incoming»** (Kaivax, edad 0; §R49 cumple): «con el mantenimiento semanal de la semana que viene»; la fecha la confirman «en el post de hotfixes cuando esté activo» (título US: 15-dic; hilo EU: 16-dic). **Casi todo es de SANADOR:** paladín Sagrado (Choque Sagrado +100 %, Juramento de Luz, Destello de Luz, Iluminación, Vigilia de la Luz), sacerdote (Penitencia +100 %, Infusión de poder, Palabra de poder: escudo con Custodia de alma), chamán Restauración (Mareas Vivas 8 s, Purificación, Foco de marea, Tótem de marea de maná +25 %). Lo único que toca subir o farmear: **guerrero** (Golpe mortal 150 %, Enfurecer nuevo, Golpe de lanza genera 15 de ira). Sin cambios: mago, brujo, druida, cazador, pícaro.
+  - **11-dic, hotfix de LEVEO** («mejorar el leveo sin subir el poder al 60»): Barrera de hielo rangos 1-2 +20 %, Escudo de maná rangos 1-4 +20 %, Guardas de Fuego/Escarcha rangos 1-3 +30 %, Palabra de poder: escudo rangos 1-6 +30 %, Drenar vida rangos 1-4 +20 %; Alquimia más barata y elixires de 1 h. Edad 5 días el 16-dic → solo como dato dentro del video (§R49).
+  - 12-dic: rehacen el botín de Barrow Deeps e Hyjal el 14-dic. 10-dic: −25 % al daño cuerpo a cuerpo en bandas.
+  - **Reworks grandes de clase: ninguno anunciado.**
+  - [Class Tuning (US)](https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984) · [Class Tuning (EU)](https://eu.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-16-december/650314) · [Raid Items Update](https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823) · [Hotfixes 11-dic](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040)
+
+### La fórmula del cruce
+**GUÍA de TIEMPO del tramo 30-50 (lo que la PAUSA DE ORO pide: «guías que se BUSCAN»), con los cambios de leveo de diciembre dentro.**
+- **Por qué cruza:** lo propio que más rinde sin oro es TIEMPO (RUTA ×8,4 a 19 d, ERRORES 30-60 ×6,0 a 31 d); la búsqueda de guía más viva es «guia leveo» (~12 al día); fuera, el leveo sin 60 sigue jalando (NOHITJEROME 211 mil en 4 d); hay materia nueva y verificable (hotfix de leveo del 11-dic, guerrero del 15/16-dic). El coaching de Overgear encaja con «por qué tardas en matar».
+- **Descartado: farmeo de oro por clase.** Rompe la PAUSA DE ORO aprobada el 12-dic aunque el título no diga ORO («farmeo» es la palabra de los 2 videos de oro), repite `wow_oro_60` (6 de 15 puntos ya eran por clase, ×2,1, hace 3 días), sus señales de fuera son de nivel 44-60 (Cengo 58-60, ATD 44-54) y del 30 al 50 los farmeos son de zona y valen para cualquier clase (los 15 de `wow_oro_30_50`). Solo vuelve si el usuario levanta la pausa de forma explícita.
+- **Calendario:** mié 16-dic 09:00 CDMX (16:00 en España) se mantiene. Ese día entra en EU el ajuste de clases, pero no cuenta como «parche/evento grande» de la regla del 12-dic: es tuneo de sanadores en el mantenimiento semanal de EU, que es CADA miércoles, y no trae contenido. Si el usuario lo toma como parche, la alternativa es jue 17-dic 09:00, pero /10 está pactado con Overgear para el 16 (pedir OK a Alice). 4 días después de Raros (≥ 3 ✓).
+
+### Evitar
+- El 60 como gancho o como destino del título.
+- La palabra ORO o FARMEO en título y miniatura hasta ~26-dic (PAUSA DE ORO).
+- Repetir lo que ya dijeron RUTA 1-60 (zonas), ERRORES 30-60 y `wow_oro_30_50`: cruzar el guion con esos tres antes de la voz.
+- Tier lists, «mejor clase», «top DPS» (brief de Overgear §7) y «subir de nivel es aburrido» / «sáltate el grind» (también brief): se dice «subir mejor y más rápido», nunca «saltarse» nada.
+- Obligar a cada clase a tener «su noticia»: el ajuste del 15/16-dic solo donde aplica (guerrero) y como «previsto» hasta que Blizzard lo confirme en el post de hotfixes.
+- La entrada de Overgear de `wow_oro_60` («un coach mira tus talentos, tu rotación y tus errores»): esta vez otra entrada.
+- Clips de Classic o retail. Cifras de vendedores de oro. Fecha en el título (guion atemporal).
+
+### Comentarios (ventana §R18 para estrenar el 16-dic: del 6-dic en adelante; grep en videos/*/guion.py y ESTADO.md del 12-dic)
+- **YA USADOS, no tocar (§R46):** @ramsessepulveda7711 (mago), @capi9410 (montura 30/40) y @luisgerardovivancoanaya113 (guerrero) salieron en `wow_raros_20_50`; @johnnyreyes5639 está en el plan de Raros; @max-ig3tc y @SirSerolfGrind en `wow_oro_60`; @TH3satogames, @PsicRockoZombie, @Neuropsi1min y @Dwien-GG en Raros; @danielicazatorres1438 y @Jesusro95 en `wow_ajustes_macros`; @julsikakku5276 en `wow_ruta_profesiones`.
+- **Agradecimientos (≥ 4, cada uno con remate y como tarjeta dentro de un punto, §R50):**
+  - @poxe9768 (`UgzSiYP6C0fHF7T7DRt4AaABAg`, 7-dic) «Gracias por enseñarnos a los nuevos»: encaja con un truco de novato.
+  - @Tamurah1 (`UgwXKCq_Gt1A8frxRFp4AaABAg`, 12-dic) «Te quiero».
+  - @jonathan-perez-dj6843 (`UgxM1Kiya6RJHgejdVh4AaABAg`, 8-dic) «El mejor rogue fue Reckful»: en el truco del pícaro, con respeto.
+  - @EternalOracle23 (`UgwSx9F_KGyyNc-AucF4AaABAg`, 12-dic) pide la guía de los enfriamientos de profesión «cada 4 días»: pedido amable, broma a su favor.
+  - Reserva: @sskilld9620 (7-dic, «Buen video», genérico: solo con remate) · @alexramos-qg9bz (6-dic, cae justo en el día 10).
+- **Respuestas dentro de su punto:**
+  - @fermedroj (`UgxR8mvrFF397BlVSAd4AaABAg`, 10-dic): cazador cuerpo a cuerpo con desuello → truco de cazador del 30-50, no un farmeo.
+  - @Silverfog_01 (`UgzGoIhOLHCZxrsSQXd4AaABAg`, 10-dic, en portugués): contestarle en español con algo NUEVO de pícaro para subir; nada de robar bolsillos en Roca Negra (fue el n.º 8 de oro_60).
+- **Críticas con burla (se ponen las reales que haya; 2 es aceptable si no hay más):**
+  - @alexsaenz233 (`UgwfEz8ZQt1JG33G9y54AaABAg`, 12-dic) «hacer la rotación… es tan fácil como ver guías gratis»: entra con el coaching, con lógica NUEVA (prohibido reciclar «un brujo que no sabe su rotación tarda el doble», línea 258 de oro_60).
+  - @setgold1 (`UgxO35-pfXYQH11UG7h4AaABAg`, 11-dic) «la equitación vale 900»: en el punto de la montura del 40. ANTES verificar el precio en Wowhead Forever: si tenemos razón, burla ácida; si la tiene él, se corrige sin burla y quedan 1-2 críticas.
+- **No usar:** @AmirSch (Short de Warcraft 2, otro tema) · @elmilo071 (acusa a Overgear; tono neutral 30 días) · quejas de la voz IA (6 en 21 días + @Jesusro95): se reportan al usuario.
+- Correr `fab.py yt repetidos <v>` antes de `voz`.
+
+### Hipótesis siguiente
+- **A medir el 23-dic (7 días):** si la guía de tiempo pasa de ×4 (≥ 20 mil) con CTR ≥ 7 % y ≥ 6 mil el día 1, el cuello era el tema (oro repetido) y sigue el eje tiempo/guía; si se queda en ×2 o menos con buen CTR, el cuello es la cadencia (4 largos en 9 días) y se espacia a ≥ 4 días.
+- **Siguiente en la fila:** guía de UNA clase (paladín por búsquedas, o cazador cuerpo a cuerpo por hueco en español) — ver temas B y C de la propuesta del 12-dic.
+- **Mirar:** búsquedas «guia leveo», «subir de nivel wow forever», «paladin wow» y «cazador» en el informe de tráfico; impresiones del día 1 frente a Raros (A/B de Raros ~19-dic).
+- **Pendiente de ficha:** `competidores` vacío en `canales/cronicas_warcraft.json` (la regla pide ≥ 5). Se proponen Kadrath, Jabo, Muchamiel, AlterTime, Danichu25, Khylen, Kunen y NorgannonHH. No se edita sin el OK del usuario; con su OK, repetir el barrido en español (el actual es del 25-nov).
+
+# HISTORIAL (fórmulas anteriores, de la más vieja a la más nueva)
+
 ## Conclusión del 13-oct-2026 (informe `canales/metricas/ideas/cronicas_warcraft.md`)
 - **Lo propio:** 470 largos, mediana 5 217 vistas. Lo que rompió la media son historias de jugadores (Kungen ×50,4,
   Angwe ×16,9; ambas de hace > 570 días). El lore puro de personajes anda en ×0,1 (Azshara, Alleria).
@@ -195,9 +440,15 @@
   7 873 · /3 jugadores_rompieron 7 903 · /4 errores_forever 16 019 · /5 addons 3 019 + errores_30_60 12 687 + secretos_primeros_niveles
   7 624 (total real 80 251). clases_ocultas (/4) y pistas_futuro (/5) salieron con 2 y 0 vistas: no se cobran.
 - **Cerrado el 18/19-nov (correo de Alice):** integración APROBADA (`videos/overgear_promo_en_c3/`), contrato firmado, código
-  sigue **CRONICAS10**, factura 0009 recibida (fecha de pago pendiente). Enlaces (con http, si no YouTube no los hace clicables):
+  sigue **CRONICAS10**, factura 0009 recibida; **COBRADA** (el usuario, 16-dic-2026). Enlaces (con http, si no YouTube no los hace clicables):
   **25-nov http://overgear.s.gy/CRONICAS/6 · 29-nov /7 · 4-dic /8 · 9-dic /9 · 16-dic /10.** Punto 1.8 del contrato: si una
   integración no llega al 50 % de la mediana, se sube otro video con el MISMO enlace y se suman las vistas (confirmado por Alice).
+- **Corte de la campaña 3 al 16-dic (vistas de STUDIO; enlaces sacados de la DESCRIPCIÓN real de los 604 videos por API, no del json,
+  que tenía mal 2 videos):** /6 errores_60 8 751 + **FARMEOS ORO 30-50 36 474** · /7 profesiones 11 350 + bandas 5 120 · /8 ajustes
+  12 131 · /9 oro_60 16 206 + **Raros 8 288** · /10 trucos 30-50 1 927 (día 0) = **100 247** → 375 + 2 004,94 = **2 379,94 US$ ≈ 47 298 MXN**
+  (FIX 19,8737). Proyección a 30 días de cada video: 118-130 mil → 2 735-2 975 US$ ≈ 54 400-59 100 MXN. Meta ≥ 80 mil: CUMPLIDA.
+- **Corte rápido 18-dic (vistas por API, no Studio; IDs vivos: bandas = 4dUAERt6t44, oro_60 = R6p4eFZNHig):** /6 8 808 + 37 186 · /7 11 587 + 5 147 · /8 12 463 · /9 17 375 + 8 737 · /10 9 104 = **110 407** → 375 + 2 208,14 = **2 583,14 US$ ≈ 51 340 MXN** (FIX 19,8737). Acumulado Overgear en este repo: campaña 2 1 825 US$ (cobrada) + campaña 3 2 583 US$ = **≈ 4 408 US$**. Al tipo de PayPal (~18,50, dato del usuario 18-dic): campaña 3 ≈ 47 790 MXN · acumulado ≈ 81 550 MXN (antes de comisión de PayPal).
+- **Corte 19-dic tarde (vistas por API; enlaces de la DESCRIPCIÓN real de los 605 videos):** /6 8 823 + 37 610 · /7 11 786 (profesiones = MGJ5EV8bi1U) + 5 165 · /8 12 648 · /9 18 004 + 8 876 · /10 9 928 = **112 840** → 375 + 2 256,80 = **2 631,80 US$** (≈ 48 690 MXN al tipo de PayPal ~18,50; ≈ 52 300 MXN al FIX 19,87). Sube ~1 600 vistas/día y bajando; la ventana de 30 días se cierra del 25-dic (/6 errores_60) al 15-ene (/10).
 
 ## Conclusión del 15-nov-2026 — video de ~30 min de Forever
 - **Lo propio:** lo ÚTIL para quien ya juega sigue mandando: «20 ERRORES del 30 al 60» 10 720 en < 7 días (lo mejor de la etapa
@@ -383,3 +634,9 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
   suelta lo más valioso. Gancho Atlas: la zona que sube con el raro patrullando. Alternativas: «15 OBJETOS RAROS del 20 al 50 en WoW Forever» (pisa a Kadrath;
   nuestro ángulo = equipo que sirve mientras subes) · «12 lugares de PESCA que dan ORO en WoW Forever» (señal enorme en inglés, nada en español).
 - **Evitar:** el 60 como gancho (dos seguidos flojos), «secretos» sueltos sin premio, tier lists, Classic/retail en clips.
+
+## DIAGNÓSTICO (12-dic-2026, 19:00) — `wow_raros_20_50` (3eZypEU_MiY) arrancó flojo
+- **Studio a 9 h 58 min:** 2,6 mil vistas (habitual del canal a esa edad: 3,1-4,3 mil) · CTR 7 % (✓ igual o mejor que el canal, 6,7 %) · duración media 11:05 de 24:31 = 45 % (habitual 11:11-11:48 en videos de ~27 min = 41-43 %) · exploración 2,1 mil, sugeridos 272, búsqueda ≈ 0. Studio: «atrae a menos usuarios de lo habitual, pero el CTR es parecido».
+- **Lectura:** ni la miniatura ni el contenido fallan; YouTube le dio MENOS impresiones. Causas con dato: (1) **sábado**: 1.er estreno en sábado; últimos 30 d el canal hace 9,4 mil vistas en sábado contra 14,0 mil en martes (−33 %); (2) **cadencia**: 4.º video largo en 9 días (4, 7, 9, 12-dic) y ORO al 60 sigue comiendo exploración (3,5 mil en 48 h) con el MISMO público 20-50; (3) **tema sin premio en el empaque**: «raros» = coleccionar; los 3 éxitos (ORO, RUTA, FARMEOS 30-50: 7-12 mil el día 1) prometen oro/tiempo. La miniatura A (pantera + marco) no promete botín; la B («SIN MATARLO» + 3 objetos) sí. Detalle: el marco de unidad dice «1294 K» de vida para un nivel 23 (invento de Flow).
+- **Tendencia más grande:** desde el 1-dic NINGÚN video pasa de 4,4 mil el día 1 (ajustes 4,1 · bandas 3,3 · oro_60 4,4 en 12 h · profesiones 4,4) contra 7,5-12,7 mil de los éxitos de noviembre. Raros cae en la franja baja, no es un desplome aislado.
+- **A/B de miniatura EN CURSO (12-dic ~19:20, OK del usuario):** A vs `salida/miniatura_b.jpg`; mirar el ganador ~19-dic. Para los siguientes: estreno lun-mié 09:00, nunca sábado; ≥ 3 días entre videos; volver a ORO/RUTA con premio en el título y la miniatura.

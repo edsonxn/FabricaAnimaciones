@@ -934,10 +934,10 @@ def _lista_videos(V2):
             vistos.add(o["video"])
             out.append(dict(video=o["video"], titulo=_limpio(o["titulo"]), canal=o["canal_nombre"], logo=o.get("logo"),
                             progreso=o["progreso"], obra=True, mini=o.get("mini")))
-    otros = []
+    otros, ocultos = [], _ocultos()
     for n in os.listdir(VIDEOS):
         car = os.path.join(VIDEOS, n)
-        if n in vistos or n.startswith("_") or not os.path.isfile(os.path.join(car, "guion.py")):
+        if n in vistos or n.startswith("_") or n in ocultos or not os.path.isfile(os.path.join(car, "guion.py")):
             continue
         try:
             m = max(os.path.getmtime(os.path.join(car, x)) for x in ("ESTADO.md", "guion.py") if os.path.exists(os.path.join(car, x)))
@@ -949,9 +949,20 @@ def _lista_videos(V2):
     return out
 
 
+def _ocultos():
+    """18-dic (Edson): videos de prueba que ya no salen en el carrusel ni en la app del cel (Explorar y Clips del Atlas).
+    Lista en nucleo/datos/carrusel/ocultos.json; las carpetas que empiezan con «_» (estudios del kit) ya se saltan solas."""
+    try:
+        return set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "datos", "carrusel", "ocultos.json"), encoding="utf-8")))
+    except (OSError, ValueError):
+        return set()
+
+
 def _atlas(maximo=90):
-    out = []
+    out, ocultos = [], _ocultos()
     for n in os.listdir(VIDEOS):
+        if n.startswith("_") or n in ocultos:   # 18-dic (Edson): pruebas y estudios del kit (_ref_forsaken, _atlas_*) fuera del carrusel
+            continue
         for sub in ("atlas/render", "atlas/final"):
             car = os.path.join(VIDEOS, n, *sub.split("/"))
             try:

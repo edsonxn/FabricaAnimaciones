@@ -38,6 +38,8 @@ textos del respaldo por voz son genéricos («te lo dejo en la computadora», co
   (`RESPUESTA: Sí`) y pregunta cerrada desde la PC (código 3 en 3 s).
 - Respaldo cuando la tele no está = **bocinas de la PC**, no WhatsApp (confirmado por el usuario el 4-nov-2026).
 
+**17-dic-2026: avisos de la tele APAGADOS** (Edson: «apaga las notificaciones de render y profeta de la tele»): `nucleo/datos/tele.json` → `"espejo_avisar": false` = `fab.py avisar` no manda nada a la tele (ni carrusel ni mini Profeta; suena solo en las bocinas de la PC) y el Profeta (`acciones._avisos_tele()`) guarda sus avisos y no anuncia renders (salvo `urgente`). Volver a prenderlos = `true` (se lee en cada aviso, sin reiniciar).
+
 ## Niveles, bandeja, sala de revisión y tablero (4-nov-2026, tarde)
 Pedido del usuario: «controlar el nivel de notificaciones en la tele, por capas, y no molestar para ver una película»;
 «revisar los videos marcando momentos con el control»; «cuando no use la tele, la fábrica y CNB como protector».
@@ -200,6 +202,11 @@ quiera, controlando el gasto de ElevenLabs con un aproximado por hora; y que mie
   `[{video, titulo, canal, progreso 0-1, etapa, vistazos: [globs dentro de la carpeta]}]` → un giro «video» más (después de
   los de obra) y primero en *Explorar un video*; `panel_v2._car` acepta esas carpetas aunque no tengan `guion.py`, para que
   `/v2/mini|archivo` sirvan sus cuadros. Primero: `_ref_forsaken` (estudio del Kit Atlas). Quitarlo = sacarlo de la lista.
+- **Pruebas fuera (18-dic, el usuario: «hay videos que eran prueba… ya solo estorban»):** `proyectos.json` quedó vacío (los 4
+  estudios del Kit Atlas: `_ref_forsaken`, `_atlas_tes_modelos`, `_atlas_fo_modelos`, `_atlas_minecraft`; copia en
+  `proyectos_retirados_18dic.json`); *Clips del Atlas* salta las carpetas que empiezan con `_`; y
+  `nucleo/datos/carrusel/ocultos.json` = lista de videos que no salen ni en *Explorar* ni en *Clips del Atlas* (tele y cel;
+  hoy: `curso_cielo_azul`, la demo del curso). Esconder otro = añadir su carpeta a esa lista.
 - **App del CELULAR (10-dic):** «Fábrica» (`com.puente.carrusel.cel`, `D:\PuenteTV\carrusel_cel`, APK
   `D:\PuenteTV\CarruselCel.apk`, por Rayo o `fab.py cel instalar`): **desde la v2 (10-dic, tarde) es NATIVA (Compose)**, porque la página dentro de una WebView se sentía lenta y con controles de tele: lee la misma API (`/api/v2/carrusel`, `?ver=videos|atlas|explorar`, `/voz`, `/config`, `/costo`); 4 pestañas (En vivo = carrusel que sigue al dedo con pestañas, ⏯ avance solo y 🔊 Profeta bajo pedido · Videos = buscador → carpetas → visor con zoom/video/voces y descarga · Atlas seguido · Ajustes compartidos con la tele); en horizontal riel lateral; si truena guarda el error y ofrece la versión web de antes (`WebActivity`, copia en `_web_v1/`). La v1 era la misma página con `?movil=1` = tacto (deslizar ◀ ▶
   giro, ▼ «Ir a…», ▲ ajustes, tocar = barra ☰ ⏯ 🔇 ⚙ ↩; explorador con toque y arrastre; visor: tocar pausa, deslizar

@@ -32,7 +32,7 @@
 - Prueba en cuadros: `previews/_mg_nuevos.jpg` ✔ (signo «−» → «-», Bahnschrift no lo trae). Del kit vuelven con datos nuevos: `barras` (garras, ballesta, zarpazo) y `tope` (doble de la armadura máxima).
 
 ## En curso
-- ✔ 19-dic 15:20 · SUBIDO nH-O_i7GjeE (privado, programado mar 22-dic 12:03 CDMX = 2026-12-22T18:03Z). Monetización ACTIVADA + cuestionario «Nada de lo anterior» → «Adecuado para anuncios»; la casilla MID-ROLL espera a que YouTube procese la SD → volver a `studio.youtube.com/video/nH-O_i7GjeE/monetization` y luego `fab.py yt monetizado nH-O_i7GjeE`. Miniaturas en-US/pt-BR/ar: pendientes en `canales/miniaturas_idioma.json` (se suben con `file_upload` en Studio > Idiomas, un archivo por clic de Edson) → `yt miniatura_idioma nH-O_i7GjeE`.
+- ✔ 19-dic 15:20 · SUBIDO nH-O_i7GjeE (privado, programado mar 22-dic 12:03 CDMX = 2026-12-22T18:03Z). Monetización HECHA: anuncios activados + mid-roll marcado + cuestionario «Adecuado para anuncios»; `yt monetizado` corrido (0 pendientes). Miniaturas en-US/pt-BR/ar: pendientes en `canales/miniaturas_idioma.json` (se suben con `file_upload` en Studio > Idiomas, un archivo por clic de Edson) → `yt miniatura_idioma nH-O_i7GjeE`.
 - Decisión sin el usuario: en 054 (altar de Talos) la línea de Heimskr se transparenta ~1,5 s a través de la ficha (placa translúcida); se deja.
 
 ## Atlas 3D (Gavilán `tamriel-atlas`) — `atlas/tomas.py`, `atlas/PLAN.md`

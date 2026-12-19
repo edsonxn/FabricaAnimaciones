@@ -1,0 +1,50 @@
+[
+ {
+  "id": "at_gancho",
+  "de": 20.996,
+  "a": 44.696,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_gancho.mp4"
+ },
+ {
+  "id": "at_p10",
+  "de": 59.656,
+  "a": 87.916,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_p10.mp4"
+ },
+ {
+  "id": "at_p9",
+  "de": 113.675,
+  "a": 136.309,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_p9.mp4"
+ },
+ {
+  "id": "at_p8",
+  "de": 173.409,
+  "a": 202.891,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_p8.mp4"
+ },
+ {
+  "id": "at_p7",
+  "de": 232.397,
+  "a": 253.856,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_p7.mp4"
+ },
+ {
+  "id": "at_p6",
+  "de": 292.546,
+  "a": 314.097,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_p6.mp4"
+ },
+ {
+  "id": "at_p5a",
+  "de": 352.388,
+  "a": 370.106,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_p5a.mp4"
+ },
+ {
+  "id": "at_p5b",
+  "de": 386.601,
+  "a": 398.953,
+  "mp4": "videos/tes_builds_trampa/atlas/render/at_p5b.mp4"
+ }
+]

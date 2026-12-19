@@ -1,0 +1,64 @@
+  espero GPU: python  fab.py jch_ad_spacefood seleccionar
+  espero GPU: python  nucleo/idioma_voz.py jch_ad_spacefood
+  espero GPU: turno de tes_builds_trampa (llegó 08:56, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe fab.py jch_ad_frioteka voz
+  espero GPU: turno de cod_cambios_zombies (llegó 09:02, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies chequeo
+  espero GPU: turno de fo_24_horas: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_24_horas/atlas/_cuadros.py T1 T3 T5 T6 T7 --paso 2"
+  espero GPU: turno de tes_builds_trampa (llegó 09:03, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p10.json 
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "bash videos/tes_builds_trampa/atlas/render_lote.sh at_p10 at_p8 at_p7 at_p6"
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p8.json v
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p7.json v
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p6.json v
+>> 09:23:24 bash videos/tes_builds_trampa/atlas/rev_lote.sh at_gancho at_p9
+== at_gancho 09:23:24
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_01.91.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_03.56.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_05.22.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_06.88.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_08.54.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_10.19.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_11.85.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_13.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_15.16.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_16.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_18.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_20.14.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_21.79.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_23.45.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_gancho.jpg 15 cuadros
+== at_p9 09:23:30
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_01.83.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_03.41.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_04.99.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_06.57.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_08.16.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_09.74.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_11.32.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_12.90.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_14.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_16.06.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_17.64.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_19.22.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_20.80.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_22.38.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p9.jpg 15 cuadros
+== fin 09:23:36
+LISTO 09:23:36

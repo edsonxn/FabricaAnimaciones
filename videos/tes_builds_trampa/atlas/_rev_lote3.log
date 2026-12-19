@@ -1,0 +1,51 @@
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 4,39,42,44,46,49,61,62,66 --rehacer -j
+  espero GPU: turno de cod_cambios_zombies (llegó 22:04, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 18,31,89,103 --rehacer -j 1"
+  espero GPU: turno de cod_cambios_zombies (llegó 22:05, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 22:06, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python videos/tes_builds_trampa/atlas/sacar_modelos.py objetos daga_hierro flech
+  espero GPU: turno de tes_builds_trampa (llegó 22:10, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar"
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa medios"
+  espero GPU: turno de tes_builds_trampa (llegó 22:11, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p6.json v
+  espero GPU: turno de fo_24_horas (llegó 22:11, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 22:12, antes que este)
+>> 22:31:53 bash videos/tes_builds_trampa/atlas/rev_lote.sh at_gancho at_p5b
+== at_gancho 22:31:53
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_01.91.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_03.56.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_05.22.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_06.88.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_08.54.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_10.19.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_11.85.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_13.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_15.16.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_16.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_18.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_20.14.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_21.79.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_23.45.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_gancho.jpg 15 cuadros
+== at_p5b 22:31:58
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_01.94.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_03.64.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_05.33.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_07.02.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_08.72.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_10.41.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5b\a3d_at_p5b_12.10.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p5b.jpg 8 cuadros
+== fin 22:32:04
+LISTO 22:32:05

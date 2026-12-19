@@ -1,0 +1,18 @@
+  espero GPU: python  fab.py tes_builds_trampa seleccionar
+  espero GPU: python  nucleo/idioma_voz.py tes_builds_trampa
+  espero GPU: turno de tes_builds_trampa (llegó 22:00, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 22:00, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+  espero GPU: turno de tes_builds_trampa (llegó 22:01, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 22:02, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 22:04, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 4,39,42,44,46,49,61,62,66 --rehacer -j
+  espero GPU: turno de cod_cambios_zombies (llegó 22:04, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 18,31,89,103 --rehacer -j 1"
+  espero GPU: turno de cod_cambios_zombies (llegó 22:05, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies fx --seco"
+>> 22:17:18 python videos/tes_builds_trampa/atlas/sacar_modelos.py objetos daga_hierro flecha_hueso
+nucleo/atlas3d/bethesda/modelo.py tes daga_hierro â†’ 0 ['MAT IronDagger01:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\weapons\\iron\\IronDagger.png', 'MAT Material -> SIN TEXTURA', 'MAT Scb.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\weapons\\iron\\Ironscabbards.png', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\daga_hierro.glb 474832']
+nucleo/atlas3d/bethesda/modelo.py tes flecha_hueso â†’ 0 ['MAT Arrow:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\dlc01\\weapons\\dragonbone\\Arrow.png', 'MAT ArrowQuiver:1.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\dlc01\\weapons\\dragonbone\\Arrow.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\flecha_hueso.glb 260044']
+LISTO 22:17:24
+LISTO

@@ -1,0 +1,714 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.148,
+  "tipo": "video",
+  "texto": "En Skyrim hay un error de suma. Juntas dos ventajas de velocidad, y el juego las suma mal:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.148,
+  "t1": 15.001,
+  "tipo": "video",
+  "texto": "tus espadas van más rápido de lo que el propio juego permite. Hay un escudo que para entero el aliento de un dragón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 15.001,
+  "t1": 25.666,
+  "tipo": "video",
+  "texto": "Y un hombre lobo que se transforma envuelto en llamas, todas las veces que quiera. Hoy, diez builds de Skyrim tan rotas que parecen trampa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.666,
+  "t1": 35.451,
+  "tipo": "video",
+  "texto": "Sin mods y sin consola: todo está dentro del juego. Y cada una empieza en un lugar de Skyrim que casi nadie visita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 35.451,
+  "t1": 42.671,
+  "tipo": "video",
+  "texto": "Quédate hasta el número uno: es la bestia más fuerte del juego, y conserva cosas que, según el propio juego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.671,
+  "t1": 50.822,
+  "tipo": "video",
+  "texto": "no debería tener. Número diez. El gato boxeador. Un khajiita sin armas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.822,
+  "t1": 59.736,
+  "tipo": "video",
+  "texto": "El juego dice que sus garras pegan cuatro veces más que un puño humano. Mentira: pegan cinco veces y media.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.736,
+  "t1": 68.843,
+  "tipo": "video",
+  "texto": "Bajo Riften, en La Ratonera, un boxeador imperial lleva los Guantes del púgil: diez de daño extra en cada puñetazo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.843,
+  "t1": 78.703,
+  "tipo": "video",
+  "texto": "Con Puños de acero, el guantelete daédrico suma dieciocho más. Cincuenta por golpe, cien en sigilo. Y nadie te puede desarmar:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 78.703,
+  "t1": 88.011,
+  "tipo": "video",
+  "texto": "ni el grito de los draugr. Y un truco: con una daga en la mano izquierda, el puño derecho golpea a velocidad de daga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 88.011,
+  "t1": 94.411,
+  "tipo": "video",
+  "texto": "Eso sí: las ventajas de A una mano no sirven para los puños. Si las compraste para tu monje,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.411,
+  "t1": 103.229,
+  "tipo": "video",
+  "texto": "tiraste los puntos. Número nueve. El berserker. Un orco con hacha a dos manos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.229,
+  "t1": 112.475,
+  "tipo": "video",
+  "texto": "Su poder racial, la Ira del berserk: durante sesenta segundos haces el doble de daño y recibes la mitad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.475,
+  "t1": 119.535,
+  "tipo": "video",
+  "texto": "En Solstheim, en el Túmulo de Kolbjorn, hay un libro negro de Hermaeus Mora. Uno de sus secretos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.535,
+  "t1": 130.289,
+  "tipo": "video",
+  "texto": "treinta segundos en los que los ataques de poder no gastan aguante. Súmale Limpieza, el ataque de poder lateral que golpea a todos los que tienes alrededor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 130.289,
+  "t1": 138.328,
+  "tipo": "video",
+  "texto": "Medio minuto girando el hacha al doble de daño, y la barra verde ni se mueve. Y un error que nadie arregló:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.328,
+  "t1": 146.599,
+  "tipo": "video",
+  "texto": "con hacha orca, el sangrado de Desmembramiento dura ocho segundos. El doble que con cualquier otro material.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.599,
+  "t1": 156.329,
+  "tipo": "video",
+  "texto": "Mariano dice que casarse en Skyrim es perder el tiempo. Mariano, dormir junto a tu pareja te hace aprender un quince por ciento más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 156.329,
+  "t1": 163.965,
+  "tipo": "video",
+  "texto": "El que pierde el tiempo es el soltero. Número ocho. El arsenal de Oblivion.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.965,
+  "t1": 173.489,
+  "tipo": "video",
+  "texto": "Un bretón con Arco vinculado. Lo invocas de la nada, no pesa, y trae cien flechas que pegan lo mismo que las daédricas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 173.489,
+  "t1": 181.049,
+  "tipo": "video",
+  "texto": "El tomo está en la prisión del Fuerte Amol, en Paraje del Este. Dentro de un cubo, debajo de una linterna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.049,
+  "t1": 188.9,
+  "tipo": "video",
+  "texto": "Y lo cuidan cinco magos. Con Vinculación mística, cada disparo hace cuarenta y ocho. Al nivel uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 188.9,
+  "t1": 195.721,
+  "tipo": "video",
+  "texto": "Y funciona donde te quitan todo: en la cárcel, en la mina Cidhna, en la embajada thalmor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 195.721,
+  "t1": 208.898,
+  "tipo": "video",
+  "texto": "Y después de invocarlo, le puedes equipar flechas de hueso de dragón. El arco gratis las dispara igual. Y sin el parche no oficial, el arco espanta a los no muertos aunque no tengas la ventaja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 208.898,
+  "t1": 215.678,
+  "tipo": "video",
+  "texto": "Pokethor se ofreció a hacernos una lista de veinte roles para jugar Skyrim. Pokethor, gracias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.678,
+  "t1": 224.014,
+  "tipo": "video",
+  "texto": "Apunta este en tu lista: el preso armado. Número siete. El cazador del Alba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 224.014,
+  "t1": 232.477,
+  "tipo": "video",
+  "texto": "Con Dawnguard llegan las ballestas. Y la más básica ya pega diecinueve: lo mismo que un arco daédrico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.477,
+  "t1": 240.977,
+  "tipo": "video",
+  "texto": "En el Fuerte Guardia del Alba, al este de Riften, Sorine Jurard te pide piezas enanas. Repites su encargo seis veces,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.977,
+  "t1": 250.425,
+  "tipo": "video",
+  "texto": "y Gunmar te forja la ballesta enana mejorada. Cada virote ignora la mitad de la armadura del enemigo. Y con Disparo poderoso,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 250.425,
+  "t1": 260.825,
+  "tipo": "video",
+  "texto": "tres de cada cuatro lo tiran al suelo. Para aguantarla como si nada, un guerrero necesitaría el doble de la armadura máxima que sirve en el juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 260.825,
+  "t1": 268.245,
+  "tipo": "video",
+  "texto": "Davi nos escribe desde Brasil, en portugués, que en Guarda Pineda hay un molde de plata y una gema de la corona de",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 268.245,
+  "t1": 277.93,
+  "tipo": "video",
+  "texto": "Barenziah. Davi, gracias, de verdad. Y que conste: Brasil es el país que más se queda viendo estos videos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 277.93,
+  "t1": 283.67,
+  "tipo": "video",
+  "texto": "Número seis. El petrificador. Un alto elfo con Parálisis masiva,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.67,
+  "t1": 292.626,
+  "tipo": "video",
+  "texto": "el hechizo maestro de Alteración. Con la ventaja Estabilidad, toda la sala cae al suelo durante veintidós segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.626,
+  "t1": 301.146,
+  "tipo": "video",
+  "texto": "Y si te falta magia: la piedra ofidia, en una isla de hielo del Mar de los Fantasmas, al este del Colegio de Hibernalia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.146,
+  "t1": 311.151,
+  "tipo": "video",
+  "texto": "Una vez al día, paraliza a distancia. Y en Solstheim, la armadura de Ahzidal paraliza siete segundos a quien te golpee cuerpo a cuerpo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 311.151,
+  "t1": 319.838,
+  "tipo": "video",
+  "texto": "Cinco veces de cada cien. Lo que nadie te dijo: mientras se levantan, les puedes robar lo que sea.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.838,
+  "t1": 328.399,
+  "tipo": "video",
+  "texto": "Aunque tengas cero por ciento de probabilidad. Pero dragones, autómatas, fantasmas y esqueletos son inmunes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.399,
+  "t1": 335.939,
+  "tipo": "video",
+  "texto": "Medio Skyrim te mira y se ríe. Rey Martillo cuenta que, antes de hablar con el primer jarl,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.939,
+  "t1": 344.229,
+  "tipo": "video",
+  "texto": "ya va por encima de setenta. En modo supervivencia. Rey, a ese nivel el jarl no te da una misión:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.229,
+  "t1": 352.468,
+  "tipo": "video",
+  "texto": "te pide protección. Número cinco. El ejército del Sangre de Dragón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.468,
+  "t1": 363.715,
+  "tipo": "video",
+  "texto": "En la Vigilia de Saering, en Solstheim, está la primera palabra de Someter voluntad. Con las tres, doblegas a un dragón, y te montas en él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 363.715,
+  "t1": 370.064,
+  "tipo": "video",
+  "texto": "Y si no lo montas, no se va: se queda volando sobre ti, peleando a tu lado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.064,
+  "t1": 380.244,
+  "tipo": "video",
+  "texto": "Súmale a Durnehviir, el dragón no muerto, que a su vez invoca a tres guerreros espectrales. Y con Aspecto de dragón, al bajar de la mitad de salud,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 380.244,
+  "t1": 386.681,
+  "tipo": "video",
+  "texto": "aparece el espíritu de un antiguo Sangre de Dragón. Sin ocupar hueco de invocación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.681,
+  "t1": 398.811,
+  "tipo": "video",
+  "texto": "Y la piedra ritual, al este de Carrera Blanca, levanta a los muertos para que peleen por ti. Seis o siete aliados a la vez, sin una sola ventaja de Conjuración.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 398.811,
+  "t1": 404.52,
+  "tipo": "video",
+  "texto": "Su punto débil: si un draugr le grita a tu dragón, te caes al vacío.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.52,
+  "t1": 416.655,
+  "tipo": "video",
+  "texto": "Francisco dice que nos equivocamos con las gemas de alma. Y para demostrarlo, propone entrar en la sala de trucos y tomarse una poción de reforzar encantamiento de diez mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 416.655,
+  "t1": 421.915,
+  "tipo": "video",
+  "texto": "Francisco, eso no es una prueba: es la build número cero de este video.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.915,
+  "t1": 430.35,
+  "tipo": "video",
+  "texto": "Y al final avisa que luego lo va a probar él. Nos corrige con un experimento que todavía no hace.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.35,
+  "t1": 440.765,
+  "tipo": "video",
+  "texto": "Número cuatro. La voz. Los Barbas Grises meditan años entre grito y grito. Esta build espera dieciocho segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 440.765,
+  "t1": 448.265,
+  "tipo": "video",
+  "texto": "Tres cosas le restan un veinte por ciento cada una a la espera: el Amuleto de Talos, la bendición de Talos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.265,
+  "t1": 454.834,
+  "tipo": "video",
+  "texto": "y la tercera palabra de Aspecto de dragón. Juntas, sesenta por ciento menos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 454.834,
+  "t1": 463.247,
+  "tipo": "video",
+  "texto": "Y la bendición, en su descripción, dice cero por ciento. Es un error del texto: sí resta veinte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 463.247,
+  "t1": 471.34,
+  "tipo": "video",
+  "texto": "Y la máscara Morokei debía acelerar tus gritos. Un error se lo quitó, y en el juego base nunca lo hace.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 471.34,
+  "t1": 482.22,
+  "tipo": "video",
+  "texto": "En Laberintia, con las ocho máscaras de los sacerdotes dragón, viajas al pasado por Konahrik, la máscara dorada. Cuando tu salud baja del quince por ciento,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.22,
+  "t1": 492.021,
+  "tipo": "video",
+  "texto": "a veces explota, te envuelve en llamas y te cura. Y con un libro negro de Solstheim, tu Fus Ro Dah desintegra a los enemigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.021,
+  "t1": 499.97,
+  "tipo": "video",
+  "texto": "Cada dieciocho segundos. Un momento. Somos siete mil novecientos, camino de diez mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.97,
+  "t1": 508.587,
+  "tipo": "video",
+  "texto": "Y de cada siete personas que ven esto, seis no están suscritas. Arpegius volvió a jugar Skyrim por estos videos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.587,
+  "t1": 517.83,
+  "tipo": "video",
+  "texto": "y se suscribió. Sé como Arpegius: suscribirte no es trampa, y no lo arregla ningún parche.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 517.83,
+  "t1": 526.356,
+  "tipo": "video",
+  "texto": "Número tres. El muro. Un imperial con escudo. El Anulador de hechizos es la recompensa de Peryite:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 526.356,
+  "t1": 532.61,
+  "tipo": "video",
+  "texto": "lo ganas matando a Orchendor en Bthardamz, una ruina enana de El Confín.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 532.61,
+  "t1": 543.77,
+  "tipo": "video",
+  "texto": "Al bloquear, levanta una custodia de cincuenta puntos, sin gastar magia. Y el aliento de un dragón no es un golpe grande: son muchos golpes pequeños.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 543.77,
+  "t1": 551.571,
+  "tipo": "video",
+  "texto": "Por eso una custodia así lo para entero. Contra lo físico: armadura al tope y Piel de dragón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 551.571,
+  "t1": 559.511,
+  "tipo": "video",
+  "texto": "noventa y seis por ciento menos daño sin bloquear. Y si además bloqueas, de cada mil puntos de daño te entran seis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 559.511,
+  "t1": 566.28,
+  "tipo": "video",
+  "texto": "Y el Fus Ro Dah de los draugr choca contra tu custodia, y ni siquiera te mueve del sitio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 566.28,
+  "t1": 574.348,
+  "tipo": "video",
+  "texto": "Su punto débil: matas a la velocidad de una tortuga con escudo. Aquí lo que te mata es el aburrimiento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 574.348,
+  "t1": 585.848,
+  "tipo": "video",
+  "texto": "Xavier nos recuerda que con la corona etérea llevas dos piedras guardianas a la vez. Xavier, el muro te lo agradece: la del corcel, para que la armadura no pese,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.848,
+  "t1": 593.299,
+  "tipo": "video",
+  "texto": "y la de la dama, para curarte más rápido. Número dos. El torbellino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.299,
+  "t1": 601.135,
+  "tipo": "video",
+  "texto": "Un guardia rojo con dos espadas, y la ventaja Ráfaga doble: hasta un treinta y cinco por ciento más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 601.135,
+  "t1": 613.923,
+  "tipo": "video",
+  "texto": "En el Cráter del Diente de Dragón, en El Confín, junto a un dragón, está la primera palabra de Furia elemental: hasta un setenta por ciento más rápido durante quince segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 613.923,
+  "t1": 619.183,
+  "tipo": "video",
+  "texto": "Y aquí está la trampa: juntas las dos, y el juego suma mal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.183,
+  "t1": 631.167,
+  "tipo": "video",
+  "texto": "Deberías quedarte en el doble de velocidad. El juego te da el triple. Con el amuleto y la bendición de Talos, la Furia se recarga en dieciocho segundos y dura quince.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 631.167,
+  "t1": 636.013,
+  "tipo": "video",
+  "texto": "Tres segundos de pausa. Y el juego solo revisa tu mano izquierda:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.013,
+  "t1": 648.006,
+  "tipo": "video",
+  "texto": "la derecha puede ir encantada con fuego, y la Furia sigue funcionando. Virginia dice que no hagamos caso a lo que dicen de las voces, que a ella le encanta la del Profeta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 648.006,
+  "t1": 655.871,
+  "tipo": "video",
+  "texto": "Virginia, el Profeta te lo agradece. Y el Profeta no agradece casi nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.871,
+  "t1": 662.94,
+  "tipo": "video",
+  "texto": "Y el número uno. El lobo de Hircine. Al norte de Falkreath, en la Gruta del Hombre Hinchado,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.94,
+  "t1": 672.362,
+  "tipo": "video",
+  "texto": "termina la cacería de Hircine. Si te pones del lado de Sinding, te quedas su anillo: transformaciones ilimitadas al día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 672.362,
+  "t1": 679.171,
+  "tipo": "video",
+  "texto": "Y si primero salvas a Sinding, y después lo matas, te quedas también la Piel del salvador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 679.171,
+  "t1": 690.7,
+  "tipo": "video",
+  "texto": "Con todas las ventajas de la bestia, el zarpazo pasa de ochenta a ciento sesenta. Y con el Anillo de sed de sangre, de Solstheim, a doscientos cuarenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 690.7,
+  "t1": 697.2,
+  "tipo": "video",
+  "texto": "La forma dura dos minutos y medio. Cada cadáver que devoras le suma treinta segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.2,
+  "t1": 707.671,
+  "tipo": "video",
+  "texto": "Y con el anillo, cuando se acaba, te vuelves a transformar. Lo que nadie sabe: la bestia conserva lo que tenías encendido al transformarte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 707.671,
+  "t1": 715.603,
+  "tipo": "video",
+  "texto": "El manto de llamas. La Piel de ébano. La piedra del noble. Y el Aspecto de dragón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 715.603,
+  "t1": 721.783,
+  "tipo": "video",
+  "texto": "Un hombre lobo en llamas, con escamas de dragón, que se transforma cuantas veces quiere.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.783,
+  "t1": 731.77,
+  "tipo": "video",
+  "texto": "Y los crímenes que comete en esa forma no se le atribuyen. Y la ironía: el khajiita del número diez, aquí, pega menos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 731.77,
+  "t1": 740.873,
+  "tipo": "video",
+  "texto": "La bestia no tiene garras de khajiita. Ya habíamos hecho las diez builds más rotas. Estas son las que se quedaron fuera,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 740.873,
+  "t1": 750.134,
+  "tipo": "video",
+  "texto": "y varias son peores. ¿Cuál es tu build? ¿Y cuál de estas te parece trampa de verdad? Déjalo abajo, que yo los leo todos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.134,
+  "t1": 758.284,
+  "tipo": "video",
+  "texto": "uno por uno. Suscríbete, que vamos camino de diez mil. Y si te gusta que un juego te mate de formas creativas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.284,
+  "t1": 766.875,
+  "tipo": "video",
+  "texto": "Runa Caída, nuestro canal hermano, es todo Elden Ring. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

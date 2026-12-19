@@ -1,0 +1,573 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.8,
+   3
+  ],
+  [
+   12.352,
+   3
+  ]
+ ],
+ "focoRango": 0.2,
+ "ambientacion": true,
+ "sol": [
+  -40,
+  28,
+  15
+ ],
+ "noche": [
+  [
+   0.0,
+   0
+  ],
+  [
+   3.22,
+   0
+  ],
+  [
+   4.64,
+   0.45
+  ],
+  [
+   12.352,
+   0.45
+  ]
+ ],
+ "estrella": "«levanta a los muertos para que peleen por ti. Seis o siete aliados» → siete cráneos reales brotan del papel en corro alrededor de la piedra ritual, azules y espectrales → muertos que se alzan (modelos del juego) → principio 2",
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 12.352,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": [
+    [
+     0.0,
+     0.2
+    ],
+    [
+     3.22,
+     0.3
+    ]
+   ]
+  },
+  {
+   "tipo": "losa",
+   "poligono": [
+    [
+     0.6462,
+     0.5026
+    ],
+    [
+     0.64515,
+     0.51026
+    ],
+    [
+     0.64208,
+     0.51747
+    ],
+    [
+     0.63715,
+     0.52382
+    ],
+    [
+     0.63065,
+     0.52894
+    ],
+    [
+     0.62297,
+     0.53252
+    ],
+    [
+     0.61454,
+     0.53437
+    ],
+    [
+     0.60586,
+     0.53437
+    ],
+    [
+     0.59743,
+     0.53252
+    ],
+    [
+     0.58975,
+     0.52894
+    ],
+    [
+     0.58325,
+     0.52382
+    ],
+    [
+     0.57832,
+     0.51747
+    ],
+    [
+     0.57525,
+     0.51026
+    ],
+    [
+     0.5742,
+     0.5026
+    ],
+    [
+     0.57525,
+     0.49494
+    ],
+    [
+     0.57832,
+     0.48773
+    ],
+    [
+     0.58325,
+     0.48138
+    ],
+    [
+     0.58975,
+     0.47626
+    ],
+    [
+     0.59743,
+     0.47268
+    ],
+    [
+     0.60586,
+     0.47083
+    ],
+    [
+     0.61454,
+     0.47083
+    ],
+    [
+     0.62297,
+     0.47268
+    ],
+    [
+     0.63065,
+     0.47626
+    ],
+    [
+     0.63715,
+     0.48138
+    ],
+    [
+     0.64208,
+     0.48773
+    ],
+    [
+     0.64515,
+     0.49494
+    ]
+   ],
+   "tinteK": 0.03,
+   "grosor": 1.0,
+   "elev": [
+    [
+     0.2,
+     0
+    ],
+    [
+     1.0,
+     0.9
+    ],
+    [
+     12.052,
+     0.9
+    ],
+    [
+     12.352,
+     0.5
+    ]
+   ],
+   "sale": [
+    [
+     0.2,
+     0
+    ],
+    [
+     0.5,
+     1
+    ]
+   ],
+   "op": [
+    [
+     0.2,
+     0
+    ],
+    [
+     0.3,
+     1
+    ]
+   ],
+   "brillo": "#8fd3ff",
+   "brilloAncho": 2.2,
+   "canto": "#2b2116",
+   "centro": [
+    0.6102,
+    0.5026
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/piedra_ritual.glb",
+   "u": 0.6102,
+   "v": 0.5026,
+   "alto": 2.4,
+   "oculta": "Beam|Glow|Spikes|swirls|Wisps",
+   "nivel": 0,
+   "entra": "sube",
+   "t0": 0.16,
+   "t1": 13.352,
+   "giro": 10,
+   "opaco": true
+  },
+  {
+   "tipo": "letrero",
+   "texto": "PIEDRA RITUAL",
+   "sub": "al este de Carrera Blanca",
+   "estilo": "piedra",
+   "entrada": "desenrolla",
+   "u": 0.5952,
+   "v": 0.5476000000000001,
+   "dy": 0.5,
+   "t0": 0.36,
+   "t1": 6.5,
+   "px": 50
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.6171,
+   "v": 0.4793,
+   "ancho": 1.9,
+   "dy": 0.3,
+   "entra": "sube",
+   "t0": 3.22,
+   "t1": 13.352,
+   "giro": -21.2,
+   "opaco": true,
+   "brillo": "#7fd8ff",
+   "brilloK": 0.3,
+   "vuela": [
+    0.08,
+    1.8
+   ],
+   "fase": 0,
+   "mancha": 0.4
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.6283,
+   "v": 0.4952,
+   "ancho": 1.9,
+   "dy": 0.3,
+   "entra": "sube",
+   "t0": 3.44,
+   "t1": 13.352,
+   "giro": -72.7,
+   "opaco": true,
+   "brillo": "#7fd8ff",
+   "brilloK": 0.3,
+   "vuela": [
+    0.08,
+    1.8
+   ],
+   "fase": 1,
+   "mancha": 0.4
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.6259,
+   "v": 0.5166,
+   "ancho": 1.9,
+   "dy": 0.3,
+   "entra": "sube",
+   "t0": 3.66,
+   "t1": 13.352,
+   "giro": -124.1,
+   "opaco": true,
+   "brillo": "#7fd8ff",
+   "brilloK": 0.3,
+   "vuela": [
+    0.08,
+    1.8
+   ],
+   "fase": 2,
+   "mancha": 0.4
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.6117,
+   "v": 0.5275,
+   "ancho": 1.9,
+   "dy": 0.3,
+   "entra": "sube",
+   "t0": 3.88,
+   "t1": 13.352,
+   "giro": -175.5,
+   "opaco": true,
+   "brillo": "#7fd8ff",
+   "brilloK": 0.3,
+   "vuela": [
+    0.08,
+    1.8
+   ],
+   "fase": 3,
+   "mancha": 0.4
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.5963,
+   "v": 0.5197,
+   "ancho": 1.9,
+   "dy": 0.3,
+   "entra": "sube",
+   "t0": 4.1,
+   "t1": 13.352,
+   "giro": -227.0,
+   "opaco": true,
+   "brillo": "#7fd8ff",
+   "brilloK": 0.3,
+   "vuela": [
+    0.08,
+    1.8
+   ],
+   "fase": 4,
+   "mancha": 0.4
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.5914,
+   "v": 0.499,
+   "ancho": 1.9,
+   "dy": 0.3,
+   "entra": "sube",
+   "t0": 4.32,
+   "t1": 13.352,
+   "giro": -278.4,
+   "opaco": true,
+   "brillo": "#7fd8ff",
+   "brilloK": 0.3,
+   "vuela": [
+    0.08,
+    1.8
+   ],
+   "fase": 5,
+   "mancha": 0.4
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.6006,
+   "v": 0.481,
+   "ancho": 1.9,
+   "dy": 0.3,
+   "entra": "sube",
+   "t0": 4.54,
+   "t1": 13.352,
+   "giro": -329.8,
+   "opaco": true,
+   "brillo": "#7fd8ff",
+   "brilloK": 0.3,
+   "vuela": [
+    0.08,
+    1.8
+   ],
+   "fase": 6,
+   "mancha": 0.4
+  },
+  {
+   "tipo": "luz",
+   "u": 0.6102,
+   "v": 0.5026,
+   "dy": 1.0,
+   "color": "#7fd8ff",
+   "intensidad": [
+    [
+     3.12,
+     0
+    ],
+    [
+     4.24,
+     30
+    ],
+    [
+     12.352,
+     24
+    ]
+   ],
+   "dist": 6,
+   "decae": 1.6
+  },
+  {
+   "tipo": "polvo",
+   "t0": 3.22,
+   "dur": 1.6,
+   "poligono": [
+    [
+     0.6402,
+     0.5026
+    ],
+    [
+     0.63839,
+     0.51491
+    ],
+    [
+     0.63318,
+     0.52574
+    ],
+    [
+     0.6252,
+     0.53378
+    ],
+    [
+     0.61541,
+     0.53805
+    ],
+    [
+     0.60499,
+     0.53805
+    ],
+    [
+     0.5952,
+     0.53378
+    ],
+    [
+     0.58722,
+     0.52574
+    ],
+    [
+     0.58201,
+     0.51491
+    ],
+    [
+     0.5802,
+     0.5026
+    ],
+    [
+     0.58201,
+     0.49029
+    ],
+    [
+     0.58722,
+     0.47946
+    ],
+    [
+     0.5952,
+     0.47142
+    ],
+    [
+     0.60499,
+     0.46715
+    ],
+    [
+     0.61541,
+     0.46715
+    ],
+    [
+     0.6252,
+     0.47142
+    ],
+    [
+     0.63318,
+     0.47946
+    ],
+    [
+     0.63839,
+     0.49029
+    ]
+   ],
+   "n": 60,
+   "trozos": 0,
+   "tam": 0.6,
+   "vel": 0.5,
+   "sube": 1.6,
+   "color": "#bfefff",
+   "semilla": 91
+  },
+  {
+   "tipo": "letrero",
+   "texto": "6-7 ALIADOS",
+   "estilo": "runa",
+   "entrada": "gira",
+   "u": 0.6402,
+   "v": 0.5426000000000001,
+   "dy": 0.5,
+   "t0": 6.6,
+   "t1": 13.352,
+   "px": 54
+  },
+  {
+   "tipo": "letrero",
+   "texto": "0 VENTAJAS",
+   "sub": "de conjuración",
+   "estilo": "tinta",
+   "entrada": "sube",
+   "u": 0.5821999999999999,
+   "v": 0.5426000000000001,
+   "dy": 0.5,
+   "t0": 8.7,
+   "t1": 13.352,
+   "px": 46
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5640000000000001,
+   "v": 0.5650000000000001,
+   "dist": 30,
+   "incl": 52,
+   "giro": -20
+  },
+  {
+   "t": 0.76,
+   "u": 0.6042,
+   "v": 0.5326000000000001,
+   "dist": 20,
+   "incl": 48,
+   "giro": -12
+  },
+  {
+   "t": 4.24,
+   "u": 0.6102,
+   "v": 0.5186000000000001,
+   "dist": 15,
+   "incl": 45,
+   "giro": -4
+  },
+  {
+   "t": 7.28,
+   "u": 0.6142,
+   "v": 0.5186000000000001,
+   "dist": 16,
+   "incl": 46,
+   "giro": 4
+  },
+  {
+   "t": 12.352,
+   "u": 0.6142,
+   "v": 0.5206000000000001,
+   "dist": 18,
+   "incl": 48,
+   "giro": 10
+  }
+ ]
+}

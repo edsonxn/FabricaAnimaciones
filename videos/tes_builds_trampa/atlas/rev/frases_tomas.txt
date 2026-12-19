@@ -1,0 +1,18 @@
+intro_2 [21.2-30.1] Hoy, diez builds de Skyrim tan rotas que parecen trampa. Sin mods y sin consola: todo está dentro del juego.
+intro_3 [30.4-35.2] Y cada una empieza en un lugar de Skyrim que casi nadie visita.
+intro_4 [35.6-44.3] Quédate hasta el número uno: es la bestia más fuerte del juego, y conserva cosas que, según el propio juego, no debería tener.
+p10_2 [59.9-68.4] Bajo Riften, en La Ratonera, un boxeador imperial lleva los Guantes del púgil: diez de daño extra en cada puñetazo.
+p10_3 [69.0-81.0] Con Puños de acero, el guantelete daédrico suma dieciocho más. Cincuenta por golpe, cien en sigilo. Y nadie te puede desarmar: ni el grito de los draugr.
+p10_4 [81.5-87.6] Y un truco: con una daga en la mano izquierda, el puño derecho golpea a velocidad de daga.
+p9_2 [112.6-124.3] En Solstheim, en el Túmulo de Kolbjorn, hay un libro negro de Hermaeus Mora. Uno de sus secretos: treinta segundos en los que los ataques de poder no gastan aguante.
+p9_3 [124.6-136.0] Súmale Limpieza, el ataque de poder lateral que golpea a todos los que tienes alrededor. Medio minuto girando el hacha al doble de daño, y la barra verde ni se mueve.
+p8_2 [173.6-183.6] El tomo está en la prisión del Fuerte Amol, en Paraje del Este. Dentro de un cubo, debajo de una linterna. Y lo cuidan cinco magos.
+p8_3 [183.9-195.5] Con Vinculación mística, cada disparo hace cuarenta y ocho. Al nivel uno. Y funciona donde te quitan todo: en la cárcel, en la mina Cidhna, en la embajada thalmor.
+p8_4 [195.8-202.6] Y después de invocarlo, le puedes equipar flechas de hueso de dragón. El arco gratis las dispara igual.
+p7_2 [232.6-244.7] En el Fuerte Guardia del Alba, al este de Riften, Sorine Jurard te pide piezas enanas. Repites su encargo seis veces, y Gunmar te forja la ballesta enana mejorada.
+p7_3 [245.2-253.5] Cada virote ignora la mitad de la armadura del enemigo. Y con Disparo poderoso, tres de cada cuatro lo tiran al suelo.
+p6_2 [292.7-304.6] Y si te falta magia: la piedra ofidia, en una isla de hielo del Mar de los Fantasmas, al este del Colegio de Hibernalia. Una vez al día, paraliza a distancia.
+p6_3 [305.0-313.8] Y en Solstheim, la armadura de Ahzidal paraliza siete segundos a quien te golpee cuerpo a cuerpo. Cinco veces de cada cien.
+p5_1 [352.6-363.5] En la Vigilia de Saering, en Solstheim, está la primera palabra de Someter voluntad. Con las tres, doblegas a un dragón, y te montas en él.
+p5_2 [363.8-369.8] Y si no lo montas, no se va: se queda volando sobre ti, peleando a tu lado.
+p5_4 [386.8-398.6] Y la piedra ritual, al este de Carrera Blanca, levanta a los muertos para que peleen por ti. Seis o siete aliados a la vez, sin una sola ventaja de Conjuración.

@@ -1,0 +1,75 @@
+  espero GPU: python  fab.py jch_ad_spacefood seleccionar
+  espero GPU: python  nucleo/idioma_voz.py jch_ad_spacefood
+  espero GPU: python  fab.py jch_ad_frioteka seleccionar
+  espero GPU: python  nucleo/idioma_voz.py jch_ad_frioteka
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+  espero GPU: turno de tes_builds_trampa (llegó 09:35, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 09:35, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa medios"
+  espero GPU: turno de cod_cambios_zombies (llegó 09:35, antes que este)
+  espero GPU: python  nucleo/video_paralelo.py cod_cambios_zombies --n 4
+  espero GPU: turno de fo_24_horas (llegó 09:47, antes que este)
+  espero GPU: python  -X utf8 nucleo/atlas3d/render.py videos/fo_24_horas/atlas/tomas/T1.json videos/fo_24_horas/atlas/render/T1.mp4
+  espero GPU: turno de fo_24_horas (llegó 09:48, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 09:59, antes que este)
+  espero GPU: python  -X utf8 nucleo/atlas3d/render.py videos/fo_24_horas/atlas/tomas/T3.json videos/fo_24_horas/atlas/render/T3.mp4
+  espero GPU: turno de fo_24_horas (llegó 10:00, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 10:02, antes que este)
+  espero GPU: python  -X utf8 nucleo/atlas3d/render.py videos/fo_24_horas/atlas/tomas/T5.json videos/fo_24_horas/atlas/render/T5.mp4
+  espero GPU: python  -X utf8 nucleo/atlas3d/render.py videos/fo_24_horas/atlas/tomas/T6.json videos/fo_24_horas/atlas/render/T6.mp4
+  espero GPU: turno de fo_24_horas (llegó 10:05, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 09:35, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies final
+  espero GPU: turno de cod_cambios_zombies (llegó 09:35, antes que este)
+  espero GPU: python  -X utf8 nucleo/atlas3d/render.py videos/fo_24_horas/atlas/tomas/T7.json videos/fo_24_horas/atlas/render/T7.mp4
+  espero GPU: turno de fo_24_horas (llegó 10:10, antes que este)
+  espero GPU: turno de fo_24_horas: C:\WINDOWS\system32\cmd.exe /c "python -X utf8 videos/fo_24_horas/atlas/hud.py T1 T3 T5 T6 T7"
+  espero GPU: turno de fo_24_horas (llegó 10:27, antes que este)
+  espero GPU: turno de fo_24_horas: C:\WINDOWS\system32\cmd.exe /c "python -X utf8 videos/fo_24_horas/_promesas.py"
+  espero GPU: turno de fo_24_horas (llegó 10:28, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_24_horas fx --sin-montaje
+  espero GPU: python  -X utf8 fab.py fo_24_horas video
+  espero GPU: turno de fo_24_horas (llegó 10:48, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_24_horas final
+  espero GPU: turno de fo_24_horas (llegó 10:50, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_24_horas verificar
+  espero GPU: turno de cod_cambios_zombies (llegó 09:35, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies verificar
+  espero GPU: turno de fo_24_horas (llegó 10:55, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 09:36, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 10:59, antes que este)
+  espero GPU: python  -X utf8 nucleo/atlas3d/render.py videos/fo_24_horas/atlas/tomas/T7.json videos/fo_24_horas/atlas/render/T7.mp4
+  espero GPU: turno de fo_24_horas (llegó 11:01, antes que este)
+  espero GPU: turno de fo_24_horas: C:\WINDOWS\system32\cmd.exe /c "python -X utf8 videos/fo_24_horas/atlas/hud.py T7"
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe fab.py jch_ad_federico voz
+  espero GPU: turno de fo_24_horas (llegó 11:07, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 11:08, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_24_horas video --rehacer 730-760
+  espero GPU: turno de fo_24_horas (llegó 11:10, antes que este)
+  espero GPU: python  -X utf8 fab.py fo_24_horas final
+  espero GPU: python  -X utf8 fab.py fo_24_horas verificar
+>> 11:17:00 bash videos/tes_builds_trampa/atlas/rev_lote.sh at_gancho
+== at_gancho 11:17:00
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_01.91.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_03.56.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_05.22.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_06.88.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_08.54.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_10.19.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_11.85.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_13.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_15.16.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_16.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_18.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_20.14.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_21.79.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_23.45.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_gancho.jpg 15 cuadros
+== fin 11:17:06
+LISTO 11:17:06

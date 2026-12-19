@@ -1,0 +1,14 @@
+  espero GPU: python  nucleo/idioma_voz.py tes_builds_trampa
+  espero GPU: turno de fo_24_horas (llegó 21:49, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_24_horas/atlas/_prueba/veh/anc.json videos/fo_24_horas/atlas/_prueba/veh --cuadros 0.5,1.5
+  espero GPU: turno de tes_builds_trampa (llegó 21:50, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 21:53, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 21:54, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 21:55, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 18,19,31,50,61,85,88,89,95,103,106 --r
+>> 22:05:19 python videos/tes_builds_trampa/atlas/sacar_modelos.py objetos diana engranaje_enano chatarra_enana yunque
+nucleo/atlas3d/bethesda/modelo.py tes diana â†’ 0 ['MALLAS 1 sin_textura 0 vertices 655', 'MAT ArcheryTripod:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\clutter\\common\\ArcheryTarget01.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\diana.glb 81056']
+nucleo/atlas3d/bethesda/modelo.py tes engranaje_enano â†’ 0 ['MALLAS 1 sin_textura 0 vertices 50', 'MAT DwarvenGear:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\actors\\dwarvenspherecenturion\\DwarvenSphereCenturion.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\engranaje_enano.glb 194280']
+nucleo/atlas3d/bethesda/modelo.py tes chatarra_enana â†’ 0 ['MALLAS 1 sin_textura 0 vertices 66', 'MAT DwarvenScrap2:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\actors\\dwarvenspidercenturion\\DwarvenSpiderCenturion.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\chatarra_enana.glb 117452']
+nucleo/atlas3d/bethesda/modelo.py tes yunque â†’ 0 ['MALLAS 1 sin_textura 0 vertices 550', 'MAT BlacksmithAnvil01:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\clutter\\blacksmith\\BlacksmithAnvil01.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\yunque.glb 78080']
+LISTO 22:05:32

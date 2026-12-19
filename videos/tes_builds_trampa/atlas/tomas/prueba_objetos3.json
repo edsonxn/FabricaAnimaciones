@@ -1,0 +1,473 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 16,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false,
+   "gris": 0.6
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/libro_negro.glb",
+   "u": 0.12,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/guantelete_daedrico.glb",
+   "u": 0.22,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cubo.glb",
+   "u": 0.32,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/linterna.glb",
+   "u": 0.42000000000000004,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/tomo_conjuracion.glb",
+   "u": 0.52,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/hacha_batalla_orca.glb",
+   "u": 0.62,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/craneo.glb",
+   "u": 0.7200000000000001,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/diana.glb",
+   "u": 0.8200000000000001,
+   "v": 0.25,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/engranaje_enano.glb",
+   "u": 0.12,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/chatarra_enana.glb",
+   "u": 0.22,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/yunque.glb",
+   "u": 0.32,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/costillar.glb",
+   "u": 0.42000000000000004,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/daga_hierro.glb",
+   "u": 0.52,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/flecha_hueso.glb",
+   "u": 0.62,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/estatua_mago.glb",
+   "u": 0.7200000000000001,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/muro_palabras.glb",
+   "u": 0.8200000000000001,
+   "v": 0.4,
+   "ancho": 1.4,
+   "giro": 0,
+   "mancha": 1.2,
+   "opaco": true
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.01,
+   "u": 0.12,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 0.99,
+   "u": 0.12,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 1.01,
+   "u": 0.22,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 1.99,
+   "u": 0.22,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 2.01,
+   "u": 0.32,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 2.99,
+   "u": 0.32,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 3.01,
+   "u": 0.42000000000000004,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 3.99,
+   "u": 0.42000000000000004,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 4.01,
+   "u": 0.52,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 4.99,
+   "u": 0.52,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 5.01,
+   "u": 0.62,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 5.99,
+   "u": 0.62,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 6.01,
+   "u": 0.7200000000000001,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 6.99,
+   "u": 0.7200000000000001,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 7.01,
+   "u": 0.8200000000000001,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 7.99,
+   "u": 0.8200000000000001,
+   "v": 0.25,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 8.01,
+   "u": 0.12,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 8.99,
+   "u": 0.12,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 9.01,
+   "u": 0.22,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 9.99,
+   "u": 0.22,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 10.01,
+   "u": 0.32,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 10.99,
+   "u": 0.32,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 11.01,
+   "u": 0.42000000000000004,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 11.99,
+   "u": 0.42000000000000004,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 12.01,
+   "u": 0.52,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 12.99,
+   "u": 0.52,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 13.01,
+   "u": 0.62,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 13.99,
+   "u": 0.62,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 14.01,
+   "u": 0.7200000000000001,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 14.99,
+   "u": 0.7200000000000001,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 15.01,
+   "u": 0.8200000000000001,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  },
+  {
+   "t": 15.99,
+   "u": 0.8200000000000001,
+   "v": 0.4,
+   "dist": 5,
+   "incl": 55,
+   "giro": -10,
+   "y": 0.6
+  }
+ ],
+ "sol": [
+  -40,
+  70,
+  -30
+ ],
+ "desenfoque": 0,
+ "fondo": "#1d1a16"
+}

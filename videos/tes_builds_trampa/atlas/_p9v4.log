@@ -1,0 +1,32 @@
+  espero GPU: python  fab.py jch_ad_federico seleccionar
+  espero GPU: python  nucleo/idioma_voz.py jch_ad_federico
+  espero GPU: turno de jch_ad_spacefood (llegó 11:11, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 11:17, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_gancho.json videos/tes_builds_trampa/atlas/rev/_gancho_10 --cuadros
+  espero GPU: turno de tes_builds_trampa (llegó 11:18, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 11:27, antes que este)
+  espero GPU: python  nucleo/rehacer_tramos.py cod_cambios_zombies 601-609.4
+  espero GPU: turno de cod_cambios_zombies (llegó 11:27, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies final
+  espero GPU: turno de cod_cambios_zombies (llegó 11:27, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies verificar
+  espero GPU: turno de cod_cambios_zombies (llegó 11:28, antes que este)
+>> 11:39:15 python nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p9.json videos/tes_builds_trampa/atlas/rev/_p9_v4 --cuadros 1.0 6.0 8.5 14.5 17.0 19.2 22.4
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/_p9_v4\a3d_at_p9_01.00.jpg
+videos/tes_builds_trampa/atlas/rev/_p9_v4\a3d_at_p9_06.00.jpg
+videos/tes_builds_trampa/atlas/rev/_p9_v4\a3d_at_p9_08.50.jpg
+videos/tes_builds_trampa/atlas/rev/_p9_v4\a3d_at_p9_14.50.jpg
+videos/tes_builds_trampa/atlas/rev/_p9_v4\a3d_at_p9_17.00.jpg
+videos/tes_builds_trampa/atlas/rev/_p9_v4\a3d_at_p9_19.20.jpg
+videos/tes_builds_trampa/atlas/rev/_p9_v4\a3d_at_p9_22.40.jpg
+LISTO 11:39:21

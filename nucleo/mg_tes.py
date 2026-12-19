@@ -98,6 +98,15 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   triangulo(titulo, centro, nombre, [(ruta, nombre, rótulo, i, rojo)], corazon_roto=i)   TÚ ♥ pareja --- los que vienen en el
                                                paquete (Aerin, exnovios, Viola), rótulo en placa; el corazón puede partirse
   dote(titulo, [(ruta, concepto, precio, i, rojo)], total=(texto, i))   recibo de boda que se desenrolla; TOTAL con sello
+  tes_builds_trampa (18-dic-2026):
+  build(titulo, (ruta, raza), [(ruta, nombre, efecto, i)], total=(valor, unidad, i))   ficha de build: medallón de la raza,
+                                               ranuras de runas que giran unidas por vetas de oro, contador del daño final
+  suma_mal(titulo, [(etiqueta, sub, objetivo, i)], debe=(v, texto, i), da=(v, texto, i), sello)   velocímetro de velocidad de
+                                               ataque: la aguja se pasa de «lo justo» a la zona roja, tiembla y cae el sello
+  filtro(titulo, entrada, [(etiqueta, «-80 %», resultado, i)], unidad, remate)   lluvia de daño que cada reja corta; lo que
+                                               queda, en oro (de cada 1 000 te entran 6)
+  recarga(titulo, base, [(etiqueta, fracción, i)], ciclo=(dura, pausa, i))   anillo de recarga al que se le caen tajadas; con
+                                               ciclo, DURA (oro) / PAUSA (rojo) y manecilla que no para
 """
 import math
 import os
@@ -5127,5 +5136,293 @@ def dote(titulo, filas, total=None, remate=None, ancho=1180):
             _texto(d, (x0 + 30, yt + 36), "TOTAL", fuente("Bold Condensed", 50), TINTA, "lm", 255 * u, track=3)
             _sello(im, x1 - 200, yt + 38, total[0].upper(), min(1.0, (dt - mk[total[1]]) / .6), tam=46, giro=-8)
         _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+# ================================================================== tes_builds_trampa (18-dic-2026): 4 MG nuevos (R48)
+def _anillo_runas(d, cx, cy, r, a, giro=0.0, color=ORO, n=24):
+    """Anillo de runas: círculo fino + muescas que giran (marco de ranura de equipo)."""
+    a = int(max(0, min(255, a)))
+    if a <= 0:
+        return
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=tuple(color) + (a,), width=4)
+    d.ellipse((cx - r + 12, cy - r + 12, cx + r - 12, cy + r - 12), outline=tuple(color) + (int(a * .45),), width=2)
+    for k in range(n):
+        t = giro + 2 * math.pi * k / n
+        r0, r1 = r - 9, r - 3 if k % 3 else r + 6
+        d.line((cx + r0 * math.cos(t), cy + r0 * math.sin(t), cx + r1 * math.cos(t), cy + r1 * math.sin(t)),
+               fill=tuple(color) + (int(a * (.9 if k % 3 == 0 else .55)),), width=3)
+
+
+def _cifra(v, dec=0):
+    s = f"{v:,.{dec}f}".replace(",", " ").replace(".", ",")
+    return s
+
+
+def build(titulo, raza, piezas, total=None, remate=None, ancho=1700):
+    """La FICHA DE BUILD: medallón de la raza a la izquierda; cada pieza (piedra, hechizo, objeto) entra en su marca a una
+    ranura de runas que gira, unida al medallón por una veta de oro que se dibuja. total = (valor, unidad, i[, prefijo]):
+    contador grande que corre de 0 al valor (p. ej. 50 POR GOLPE). piezas = [(ruta, nombre, efecto, i)] (≤ 3)."""
+    n = len(piezas)
+    fila = 190
+    h = 150 + max(3, n) * fila + (130 if total else 20) + (90 if remate else 0)
+    D = 270
+    R = 76
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        y_top = M + 130
+        zona = max(3, n) * fila
+        mx, my = M + 70, y_top + zona / 2 - D / 2 - 20
+        ruta, nom = raza
+        _pega(im, _redondo(ruta, D), mx, my, a0)
+        _anillo_runas(d, mx + D / 2, my + D / 2, D / 2 + 10, 255 * a0, giro=dt * .25)
+        _texto(d, (mx + D / 2, my + D + 52), nom.upper(), fuente("Bold Condensed", 50), HUESO, "mm", 255 * a0, track=3)
+        sx = M + 70 + D + 260                                     # centro de las ranuras
+        for j, (rp, nombre, efecto, i) in enumerate(piezas):
+            if dt < mk[i]:
+                continue
+            u = _eo((dt - mk[i]) / .45)
+            cy = y_top + fila * j + fila / 2 + (zona - n * fila) / 2
+            # veta de oro medallón → ranura (curva) que se dibuja
+            p0 = (mx + D / 2 + (D / 2 + 14) * .9, my + D / 2 + (cy - my - D / 2) * .25)
+            p2 = (sx - R - 8, cy)
+            p1 = ((p0[0] + p2[0]) / 2, cy)
+            pts = _bez(p0, p1, p2)
+            k = max(2, int(len(pts) * u))
+            d.line(pts[:k], fill=ORO + (200,), width=5, joint="curve")
+            if k < len(pts):
+                x, y = pts[k - 1]
+                d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=(255, 236, 170, 255))
+            s = _pop(dt - mk[i], .45)
+            d.ellipse((sx - R, cy - R, sx + R, cy + R), fill=(28, 22, 16, int(235 * u)))
+            if rp and s > .05:
+                ob = _libre(rp, int(R * 1.55 * s), int(R * 1.55 * s))
+                _pega(im, ob, sx - ob.width / 2, cy - ob.height / 2, u)
+            _anillo_runas(d, sx, cy, R + 6, 255 * u, giro=-dt * .5 + j)
+            fx = sx + R + 40 + 30 * (1 - u)
+            _texto(d, (fx, cy - 26), nombre.upper(), fuente("Bold Condensed", 56), HUESO, "lm", 255 * u, track=2)
+            for q, ln in enumerate(_partir(d, efecto, fuente("SemiBold Condensed", 42), ancho - (fx - M) - 60)[:2]):
+                _texto(d, (fx, cy + 30 + q * 46), ln, fuente("SemiBold Condensed", 42), ORO, "lm", 235 * u)
+        if total and dt >= mk[total[2]]:
+            v, unidad, i = total[:3]
+            pre = total[3] if len(total) > 3 else ""
+            u = _eo((dt - mk[i]) / .9)
+            yt = y_top + zona + 62
+            separador(d, M + ancho / 2, yt - 52, ancho * .38, 255 * min(1, u * 2))
+            num = _cifra(v * u) if isinstance(v, (int, float)) else str(v)
+            f = fuente("Bold Condensed", int(84 * (1 + .25 * (1 - _eo((dt - mk[i] - .9) / .3))) if dt - mk[i] > .9 else 84))
+            txt = (pre + " " if pre else "") + num
+            wt = d.textlength(txt, font=f)
+            wu = d.textlength(" " + unidad.upper(), font=fuente("Bold Condensed", 48))
+            x0 = M + ancho / 2 - (wt + wu) / 2
+            _texto(d, (x0, yt), txt, f, ORO, "lm", 255 * min(1, u * 3))
+            _texto(d, (x0 + wt, yt + 8), " " + unidad.upper(), fuente("Bold Condensed", 48), HUESO, "lm", 255 * min(1, u * 3), track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def suma_mal(titulo, piezas, debe, da, sello="ERROR DEL JUEGO", vmax=3.5, remate=None, ancho=1600):
+    """EL ERROR DE SUMA: velocímetro de velocidad de ataque (×1 → ×vmax). Cada pieza [(etiqueta, sub, objetivo, i)] entra como
+    placa a la izquierda y la aguja sube con resorte a su objetivo; debe = (valor, texto, i): marca fantasma punteada «LO JUSTO»;
+    da = (valor, texto, i): la aguja se pasa de largo hasta la zona roja, el dial tiembla y cae el sello."""
+    h = 640 + (90 if remate else 0)
+    Rg = 300
+
+    def ang(v):                                       # ×1 a la izquierda (180°) → ×vmax a la derecha (360°)
+        return math.pi + math.pi * (v - 1) / (vmax - 1)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        cx, cy = M + ancho * .64, M + 140 + Rg + 40
+        tiembla = 0.0
+        if dt >= mk[da[2]]:
+            tiembla = 7 * math.exp(-3 * (dt - mk[da[2]])) * math.sin(55 * (dt - mk[da[2]]))
+        cx += tiembla
+        # zona roja (más allá de lo justo) y arco base
+        bb = (cx - Rg, cy - Rg, cx + Rg, cy + Rg)
+        d.arc(bb, 180, 360, fill=(70, 62, 52, int(255 * a0)), width=30)
+        ar = _eo((dt - mk[debe[2]]) / .5) if dt >= mk[debe[2]] else 0
+        if ar > 0:
+            d.arc(bb, math.degrees(ang(debe[0])), 360, fill=SANGRE + (int(200 * ar),), width=30)
+        for k in range(int((vmax - 1) / .25) + 1):    # rayitas cada ×0,25, número cada ×0,5
+            v = 1 + .25 * k
+            t = ang(v)
+            largo = 34 if k % 2 == 0 else 18
+            col = SANGRE if (ar > .5 and v > debe[0] + 1e-6) else HUESO
+            d.line((cx + (Rg - 22) * math.cos(t), cy + (Rg - 22) * math.sin(t),
+                    cx + (Rg - 22 - largo) * math.cos(t), cy + (Rg - 22 - largo) * math.sin(t)), fill=col + (int(255 * a0),), width=4)
+            if k % 2 == 0:
+                _texto(d, (cx + (Rg - 90) * math.cos(t), cy + (Rg - 90) * math.sin(t)), "×" + _cifra(v, 1 if v % 1 else 0),
+                       fuente("SemiBold Condensed", 34), col, "mm", 255 * a0)
+        # marca fantasma de lo justo
+        if ar > 0:
+            t = ang(debe[0])
+            for s0 in range(0, Rg + 40, 22):
+                r0, r1 = s0, min(Rg + 40, s0 + 12)
+                d.line((cx + r0 * math.cos(t), cy + r0 * math.sin(t), cx + r1 * math.cos(t), cy + r1 * math.sin(t)),
+                       fill=ORO + (int(230 * ar),), width=5)
+            fx, fy = cx + (Rg + 70) * math.cos(t), cy + (Rg + 70) * math.sin(t)
+            _texto(d, (fx, fy), debe[1].upper(), fuente("Bold Condensed", 40), ORO, "mm", 255 * ar, track=2)
+        # aguja: resorte hacia el último objetivo alcanzado
+        v, prev = 1.0, 1.0
+        objetivos = [(p[2], p[3]) for p in piezas] + [(da[0], da[2])]
+        for obj, i in objetivos:
+            if dt >= mk[i]:
+                v = prev + (obj - prev) * _pop(dt - mk[i], .7)
+                prev = obj
+        t = ang(max(1.0, min(vmax + .05, v)))
+        roja = dt >= mk[da[2]]
+        col = SANGRE if roja else ORO
+        d.line((cx - 34 * math.cos(t), cy - 34 * math.sin(t), cx + (Rg - 40) * math.cos(t), cy + (Rg - 40) * math.sin(t)),
+               fill=col + (int(255 * a0),), width=12)
+        d.ellipse((cx - 30, cy - 30, cx + 30, cy + 30), fill=(40, 32, 22, int(255 * a0)), outline=col + (int(255 * a0),), width=5)
+        lect = "×" + _cifra(max(1.0, v), 2)
+        _texto(d, (cx, cy + 82), lect, fuente("Bold Condensed", 96 if roja else 78), col, "mm", 255 * a0)
+        _texto(d, (cx, cy + 168), "VELOCIDAD DE ATAQUE", fuente("SemiBold Condensed", 30), GRIS, "mm", 255 * a0, track=4)
+        # placas de las piezas a la izquierda
+        for j, (et, sub, obj, i) in enumerate(piezas):
+            if dt < mk[i]:
+                continue
+            u = _eo((dt - mk[i]) / .4)
+            x, y = M + 50 - 40 * (1 - u), M + 170 + j * 150
+            d.rounded_rectangle((x, y, x + 420, y + 120), 16, fill=(58, 44, 30, int(240 * u)), outline=ORO + (int(255 * u),), width=3)
+            _texto(d, (x + 24, y + 40), et.upper(), fuente("Bold Condensed", 40), HUESO, "lm", 255 * u, track=2)
+            _texto(d, (x + 24, y + 88), sub, fuente("SemiBold Condensed", 34), ORO, "lm", 255 * u)
+            if j:
+                _texto(d, (x + 210, y - 16), "+", fuente("Bold Condensed", 52), ORO, "mm", 255 * u)
+        if roja:
+            _texto(d, (M + 260, M + 170 + len(piezas) * 150 + 40), da[1].upper(), fuente("Bold Condensed", 52), SANGRE, "mm",
+                   255 * _eo((dt - mk[da[2]]) / .3), track=2)
+            # 19-dic: fuera del arco (tapaba ×2,5/×3), abajo a la derecha de la lectura
+            _sello(im, cx + Rg * 1.13, cy + 100, sello.upper(), min(1.0, (dt - mk[da[2]] - .35) / .6) if dt - mk[da[2]] > .35 else 0,
+                   tam=42, giro=-10)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def filtro(titulo, entrada, capas, unidad="DE DAÑO", remate=None, ancho=1240):
+    """EL MURO: una lluvia de daño (puntos rojos) cae desde «entrada» y cada capa [(etiqueta, «−80 %», resultado, i)] es una reja
+    que entra en su marca y deja pasar solo lo que sobrevive (el número de debajo corre al resultado). Lo último que cae, en oro."""
+    n = len(capas)
+    fila = 150
+    h = 150 + 150 + n * fila + 40 + (90 if remate else 0)
+    NP = 90
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        cx = M + ancho * .36
+        y0 = M + 150
+        _texto(d, (cx, y0 + 30), _cifra(entrada), fuente("Bold Condensed", 84), SANGRE, "mm", 255 * a0)
+        _texto(d, (cx, y0 + 88), unidad.upper(), fuente("SemiBold Condensed", 30), GRIS, "mm", 255 * a0, track=4)
+        top, bot = y0 + 150, y0 + 150 + n * fila
+        activas = [k for k, c in enumerate(capas) if dt >= mk[c[3]]]
+        # gotas: cada una cae en bucle; se corta en la primera reja activa que no la deja pasar
+        for j in range(NP):
+            fase = (j * 0.6180339 % 1)
+            x = cx - 150 + (j * 97 % 300)
+            y = top - 40 + ((dt * 260 + fase * (bot - top + 80)) % (bot - top + 80))
+            vivo = True
+            for k in activas:
+                yk = top + k * fila + 20
+                deja = max(1, round(NP * capas[k][2] / entrada)) if capas[k][2] > 0 else 0
+                if y > yk and j >= deja:
+                    vivo = False
+                    break
+            if not vivo:
+                continue
+            ultimo = activas and j < max(1, round(NP * capas[activas[-1]][2] / entrada)) and y > top + activas[-1] * fila + 20
+            col = ORO if ultimo else SANGRE
+            d.ellipse((x - 6, y - 9, x + 6, y + 9), fill=col + (int(220 * a0),))
+        for k, (et, pct, res, i) in enumerate(capas):
+            if dt < mk[i]:
+                continue
+            u = _eo((dt - mk[i]) / .4)
+            yk = top + k * fila + 20
+            w = 380 * u
+            d.rectangle((cx - w, yk - 8, cx + w, yk + 8), fill=(120, 110, 96, int(255 * u)))
+            for x in range(int(cx - w), int(cx + w), 30):                 # barrotes de la reja
+                d.rectangle((x, yk - 22, x + 8, yk + 22), fill=(150, 140, 122, int(255 * u)))
+            _texto(d, (cx + 430, yk - 22), et.upper(), fuente("Bold Condensed", 38), HUESO, "lm", 255 * u, track=2)
+            _texto(d, (cx + 430, yk + 24), pct.replace("\u2212", "-"), fuente("Bold Condensed", 44), ORO, "lm", 255 * u)
+            un = _eo((dt - mk[i] - .3) / .8) if dt - mk[i] > .3 else 0
+            prev = capas[k - 1][2] if k else entrada
+            val = prev + (res - prev) * un
+            ult = k == n - 1
+            _texto(d, (cx, yk + 88), _cifra(val), fuente("Bold Condensed", 70 if ult else 56), ORO if ult else SANGRE, "mm", 255 * u)
+        _remate(d, M, ancho, h, remate, dt, mk, color=ORO)
+        return _salida(im, dt)
+    return fn
+
+
+def recarga(titulo, base, pasos=(), ciclo=None, unidad="S", remate=None, ancho=1400):
+    """LA ESPERA ENTRE GRITOS: anillo de recarga de `base` segundos. Cada paso [(etiqueta, fracción, i)] arranca su tajada del
+    final del anillo (se apaga a gris y se cae) y el número del centro baja. ciclo = (dura, pausa, i): en su marca el anillo se
+    parte en DURA (oro) y PAUSA (rojo) y una manecilla gira sin parar (la Furia que casi nunca se apaga)."""
+    h = 620 + (90 if remate else 0)
+    R = 220
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        cx, cy = M + 60 + R + 20, M + 150 + R + 10
+        bb = (cx - R, cy - R, cx + R, cy + R)
+        resto, val = 1.0, float(base)
+        caidas = []
+        for et, fr, i in pasos:
+            if dt >= mk[i]:
+                u = _eo((dt - mk[i]) / .6)
+                caidas.append((resto - fr, resto, u, dt - mk[i]))
+                resto -= fr * u
+                val -= base * fr * u
+        d.arc(bb, -90, 270, fill=(50, 44, 36, int(255 * a0)), width=36)
+        if ciclo and dt >= mk[ciclo[2]]:
+            du, pa, i = ciclo
+            u = _eo((dt - mk[i]) / .5)
+            tot = du + pa
+            fin_d = -90 + 360 * du / tot * u
+            d.arc(bb, -90, fin_d, fill=ORO + (255,), width=36)
+            if u > .3:
+                d.arc(bb, -90 + 360 * du / tot, 270, fill=SANGRE + (int(255 * min(1, (u - .3) * 2)),), width=36)
+            t = math.radians(-90 + (360 * ((dt - mk[i]) / tot * 3) % 360))   # manecilla (×3 de velocidad)
+            d.line((cx, cy, cx + (R - 30) * math.cos(t), cy + (R - 30) * math.sin(t)), fill=HUESO + (230,), width=6)
+            d.ellipse((cx - 14, cy - 14, cx + 14, cy + 14), fill=HUESO + (255,))
+            _texto(d, (cx + R + 60, cy - 60), f"DURA {du} {unidad}".upper(), fuente("Bold Condensed", 62), ORO, "lm", 255 * u, track=2)
+            _texto(d, (cx + R + 60, cy + 30), f"PAUSA {pa} {unidad}".upper(), fuente("Bold Condensed", 62), SANGRE, "lm", 255 * u, track=2)
+        else:
+            d.arc(bb, -90, -90 + 360 * resto, fill=ORO + (int(255 * a0),), width=36)
+            for f0, f1, u, tt in caidas:                                # tajadas que se caen
+                if u >= 1 and tt > 1.2:
+                    continue
+                cae = max(0.0, tt - .2) ** 2 * 900
+                off = (0, cae)
+                bb2 = (bb[0] + off[0], bb[1] + off[1], bb[2] + off[0], bb[3] + off[1])
+                al = int(255 * max(0, 1 - max(0, tt - .4) / .8))
+                d.arc(bb2, -90 + 360 * f0, -90 + 360 * f1, fill=(120, 116, 110, al), width=36)
+            _texto(d, (cx, cy - 10), _cifra(max(0, val)), fuente("Bold Condensed", 120), ORO if pasos and resto < .999 else HUESO, "mm", 255 * a0)
+            _texto(d, (cx, cy + 74), "SEGUNDOS", fuente("SemiBold Condensed", 32), GRIS, "mm", 255 * a0, track=5)
+            for j, (et, fr, i) in enumerate(pasos):
+                if dt < mk[i]:
+                    continue
+                u = _eo((dt - mk[i]) / .4)
+                x, y = cx + R + 70 + 30 * (1 - u), M + 170 + j * 118
+                d.rounded_rectangle((x, y, x + 150, y + 84), 14, fill=SANGRE + (int(235 * u),))
+                _texto(d, (x + 75, y + 42), "-" + _cifra(fr * 100) + " %", fuente("Bold Condensed", 46), BLANCO, "mm", 255 * u)
+                _texto(d, (x + 176, y + 42), et.upper(), fuente("Bold Condensed", 40), HUESO, "lm", 255 * u, track=2)
+        _remate(d, M, ancho, h, remate, dt, mk, color=ORO)
         return _salida(im, dt)
     return fn

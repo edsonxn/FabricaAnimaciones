@@ -1,0 +1,27 @@
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe fab.py jch_qc_pedir voz
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe fab.py jch_qc_antojos voz
+  espero GPU: turno de jch_ad_federico (llegó 12:09, antes que este)
+  espero GPU: python  fab.py jch_ad_federico seleccionar
+  espero GPU: python  nucleo/idioma_voz.py jch_ad_federico
+  espero GPU: turno de jch_ad_federico: C:\WINDOWS\system32\cmd.exe /c "python fab.py jch_ad_federico seleccionar && python nucleo/idioma_voz.py jch_ad_fe
+  espero GPU: turno de tes_builds_trampa (llegó 12:15, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 48 --q "Skyrim soul gem filling soul trap 
+>> 12:28:54 python nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p5a.json videos/tes_builds_trampa/atlas/rev/_p5a_muro --cuadros 5.0 14.1
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/_p5a_muro\a3d_at_p5a_05.00.jpg
+videos/tes_builds_trampa/atlas/rev/_p5a_muro\a3d_at_p5a_14.10.jpg
+LISTO 12:29:00
+  espero GPU: turno de jch_qc_pedir (llegó 12:24, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 12:28, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 44 --url https://www.youtube.com/watch?v=c
+>> 12:30:50 python nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p7.json videos/tes_builds_trampa/atlas/rev/_p7_letrero --cuadros 11.3 13.0
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/_p7_letrero\a3d_at_p7_11.30.jpg
+videos/tes_builds_trampa/atlas/rev/_p7_letrero\a3d_at_p7_13.00.jpg
+LISTO 12:30:56

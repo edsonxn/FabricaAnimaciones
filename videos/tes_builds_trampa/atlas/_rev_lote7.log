@@ -1,0 +1,31 @@
+  espero GPU: turno de tes_builds_trampa (llegó 08:43, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 30,54,56,63 --rehacer"
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa medios"
+  espero GPU: turno de tes_builds_trampa (llegó 08:43, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 08:43, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "yt-dlp -f "bv*[height<=1080][ext=mp4]/bv*[height<=1080]" --download-sections "
+  espero GPU: turno de tes_builds_trampa (llegó 08:44, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_gancho.js
+  espero GPU: turno de fo_24_horas (llegó 08:46, antes que este)
+  espero GPU: python  nucleo/atlas3d/render.py videos/fo_24_horas/atlas/tomas/T5.json C:/Users/jaire/AppData/Local/Temp/claude/s/397724993352/scratchpad/p
+>> 08:53:49 bash videos/tes_builds_trampa/atlas/rev_lote.sh at_p5a
+== at_p5a 08:53:49
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_01.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_03.38.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_04.95.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_06.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_08.08.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_09.64.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_11.21.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_12.77.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_14.34.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_15.90.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_17.47.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p5a.jpg 12 cuadros
+== fin 08:53:55
+LISTO 08:53:57

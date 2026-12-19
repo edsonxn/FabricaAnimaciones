@@ -1,0 +1,22 @@
+  espero GPU: turno de tes_builds_trampa (llegó 09:06, antes que este)
+  espero GPU: python  fab.py tes_builds_trampa chequeo
+  espero GPU: turno de tes_builds_trampa (llegó 09:06, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "cd videos/tes_builds_trampa && python _promesas.py"
+  espero GPU: turno de cod_cambios_zombies (llegó 09:17, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 87 --rehacer -j 1"
+>> 09:35:45 python -I nucleo/atlas3d/bethesda/modelo.py tes _prueba_libro meshes/clutter/books/book02/dlc2blackbook01.nif
+NIF dlc2blackbook01.nif 22 objetos
+MALLAS 10 sin_textura 1 vertices 1278
+MAT Base Page05.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\clutter\books\LargeBookPaper01.png
+MAT Base Page1.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\clutter\books\LargeBookPaper01.png
+MAT Base Page2.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\clutter\books\LargeBookPaper01.png
+MAT Base Page3.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\clutter\books\LargeBookPaper01.png
+MAT Base Page4.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\clutter\books\LargeBookPaper01.png
+MAT Book01:0.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\dlc02\clutter\books\BlackTomesHighRes01.png
+MAT Book01:1.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\clutter\books\LargeBookPaper01.png
+MAT Book01:3.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\clutter\books\LargeBookPaper01.png
+MAT Book01:6.Mat -> C:\FabricaAnimaciones\videos\_kit_atlas3d\bethesda_crudo\tes\textures\dlc02\dungeons\apocrypha\BlackTomesEmblem01.png
+MAT Material -> SIN TEXTURA
+MAT PageText.Mat -> SIN TEXTURA
+GLB C:\FabricaAnimaciones\videos\_kit_atlas3d\modelos_tes\_prueba_libro.glb 719720
+LISTO 09:35:54

@@ -1,0 +1,17 @@
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar -j 1"
+  espero GPU: turno de tes_builds_trampa (llegó 21:36, antes que este)
+  espero GPU: python  fab.py tes_builds_trampa seleccionar
+  espero GPU: turno de tes_builds_trampa (llegó 21:36, antes que este)
+  espero GPU: python  nucleo/idioma_voz.py tes_builds_trampa
+  espero GPU: turno de fo_24_horas (llegó 21:36, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+  espero GPU: turno de fo_24_horas (llegó 21:37, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 21:38, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_gancho.js
+>> 21:50:43 python videos/tes_builds_trampa/atlas/sacar_modelos.py objetos libro_negro guantelete_daedrico cubo linterna tomo_conjuracion
+nucleo/atlas3d/bethesda/modelo.py tes libro_negro â†’ 0 ['MAT LargestBook:3.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\clutter\\books\\Book01Paper.png', 'MAT LargestBook:4.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\dlc02\\clutter\\books\\BlackTomesEmblemLowRes01.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\libro_negro.glb 184496']
+nucleo/atlas3d/bethesda/modelo.py tes guantelete_daedrico â†’ 0 ['MALLAS 1 sin_textura 0 vertices 1712', 'MAT GlovesGO:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\armor\\daedric\\DaedricGloves.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\guantelete_daedrico.glb 153712']
+nucleo/atlas3d/bethesda/modelo.py tes cubo â†’ 0 ['MALLAS 1 sin_textura 0 vertices 690', 'MAT Bucket01:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\clutter\\Bucket01.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\cubo.glb 79048']
+nucleo/atlas3d/bethesda/modelo.py tes linterna â†’ 0 ['MAT CandleLanternWithCandle:11.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\clutter\\common\\LampGeneric01.png', 'MAT CandleLanternWithCandle:7.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\dungeons\\Candles01.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\linterna.glb 118456']
+nucleo/atlas3d/bethesda/modelo.py tes tomo_conjuracion â†’ 0 ['MAT Book01:6.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\clutter\\books\\LargeSpellTomeConjurationNoBack.png', 'MAT Material -> SIN TEXTURA', 'MAT PageText.Mat -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\tomo_conjuracion.glb 705224']
+LISTO 21:50:55

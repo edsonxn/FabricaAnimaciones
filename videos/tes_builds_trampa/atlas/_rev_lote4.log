@@ -1,0 +1,64 @@
+  espero GPU: turno de fo_24_horas (llegó 22:13, antes que este)
+  espero GPU: turno de fo_24_horas: C:\WINDOWS\system32\cmd.exe /c "python videos/fo_24_horas/atlas/_cuadros.py T6 --paso 2"
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+  espero GPU: turno de cod_cambios_zombies (llegó 22:15, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 4,49,66 --rehacer -j 1"
+  espero GPU: turno de cod_cambios_zombies (llegó 22:15, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 22:17, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 22:29, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa sfx"
+  espero GPU: turno de tes_builds_trampa (llegó 22:30, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 22:31, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 1,3,4,6,7,9,10,11,13,17,18,19,20,24,30,33,
+>> 08:29:02 bash videos/tes_builds_trampa/atlas/rev_lote.sh at_p10 at_p8
+== at_p10 08:29:02
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_01.88.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_03.52.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_05.15.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_06.78.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_08.41.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_10.05.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_11.68.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_13.31.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_14.95.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_16.58.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_18.21.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_19.85.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_21.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_23.11.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_24.74.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_26.38.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_28.01.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p10.jpg 18 cuadros
+== at_p8 08:29:11
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_01.86.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_03.47.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_05.08.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_06.69.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_08.30.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_09.91.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_11.52.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_13.13.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_14.74.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_16.35.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_17.96.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_19.57.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_21.18.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_22.79.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_24.40.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_26.01.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_27.62.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_29.23.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p8.jpg 19 cuadros
+== fin 08:29:19
+LISTO 08:29:21

@@ -1,0 +1,66 @@
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 1,3,4,6,7,9,10,11,13,17,18,19,20,24,30,33,
+  espero GPU: turno de tes_builds_trampa (llegó 22:32, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p8.json v
+  espero GPU: turno de fo_24_horas (llegó 22:32, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 22:33, antes que este)
+>> 08:31:01 bash videos/tes_builds_trampa/atlas/_lote_prueba4.sh
+nucleo/atlas3d/bethesda/modelo.py tes libro_negro2 â†’ 0 ['MAT Book01:6.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\dlc02\\dungeons\\apocrypha\\BlackTomesEmblem01.png', 'MAT Material -> SIN TEXTURA', 'MAT PageText.Mat -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\libro_negro2.glb 719720']
+nucleo/atlas3d/bethesda/modelo.py tes diana_disco â†’ 0 ['MALLAS 1 sin_textura 0 vertices 717', 'MAT ArcheryTarget:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\clutter\\common\\ArcheryTarget01.png', 'MAT Material -> SIN TEXTURA', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\diana_disco.glb 83516']
+hacha_batalla_orca {'ancho': 1.6} | hacha_batalla_orca {'ancho': 1.6, 'tumba': 90} | hacha_batalla_orca {'alto': 1.6, 'tumba': 90, 'giro': 90} | hacha_3_orco {'alto': 1.2} | flecha_hueso {'alto': 1.4} | flecha_hueso {'alto': 1.4, 'tumba': 90} | craneo {'alto': 0.8, 'giro': 180} | craneo {'alto': 0.8, 'giro': 0} | libro_negro2 {'ancho': 1.2} | libro_negro2 {'ancho': 1.2, 'tumba': -70} | diana_disco {'alto': 1.3} | diana_disco {'alto': 1.3, 'giro': 180} | libro4 {'ancho': 1.2} | daga_hierro {'alto': 1.1, 'tumba': 90}
+0.5 1.5 2.5 3.5 4.5 5.5 6.5 7.5 8.5 9.5 10.5 11.5 12.5 13.5
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_00.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_01.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_02.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_03.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_04.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_05.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_06.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_07.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_08.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_09.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_10.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_11.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_12.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos4\a3d_prueba_objetos4_13.50.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_prueba_objetos4.jpg 14 cuadros
+== at_p6 08:31:14
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_01.87.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_03.49.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_05.11.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_06.73.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_08.35.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_09.97.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_11.59.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_13.20.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_14.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_16.44.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_18.06.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_19.68.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_21.30.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p6.jpg 14 cuadros
+== at_p5a 08:31:20
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_01.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_03.38.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_04.95.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_06.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_08.08.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_09.64.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_11.21.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_12.77.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_14.34.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_15.90.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_17.47.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p5a.jpg 12 cuadros
+== fin 08:31:26
+LISTO 08:31:28

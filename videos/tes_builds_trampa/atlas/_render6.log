@@ -1,0 +1,21 @@
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_gancho.js
+  espero GPU: turno de cod_cambios_zombies (llegó 11:38, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 11:40, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p9.json v
+  espero GPU: turno de jch_ad_federico (llegó 11:40, antes que este)
+  espero GPU: turno de jch_ad_federico: C:\WINDOWS\system32\cmd.exe /c "python videos/_jch_anuncio/render.py jch_ad_federico --cuadros 16 && python videos
+  espero GPU: turno de tes_builds_trampa (llegó 11:41, antes que este)
+>> 11:54:54 bash videos/tes_builds_trampa/atlas/render_lote.sh at_p5a
+== at_p5a 11:54:54
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+  0/532 cuadros (2 s)
+  150/532 cuadros (13 s)
+  300/532 cuadros (24 s)
+  450/532 cuadros (34 s)
+videos/tes_builds_trampa/atlas/render/at_p5a.mp4: 532 cuadros en 40 s
+rev/hoja_at_p5a.jpg 12 cuadros
+== fin 11:55:48
+LISTO 11:55:49

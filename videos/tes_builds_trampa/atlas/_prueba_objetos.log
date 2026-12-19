@@ -1,0 +1,41 @@
+  espero GPU: turno de cod_cambios_zombies (llegó 21:12, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies seleccionar
+  espero GPU: python  nucleo/idioma_voz.py cod_cambios_zombies
+  espero GPU: turno de cod_cambios_zombies (llegó 21:12, antes que este)
+  espero GPU: turno de fo_24_horas (llegó 21:14, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+  espero GPU: turno de cod_cambios_zombies (llegó 21:15, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 nucleo/atlas3d/render.py videos/cod_cambios_zombies/atlas/tomas/T2
+>> 21:24:15 python -X utf8 nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/prueba_objetos.json videos/tes_builds_trampa/atlas/rev/prueba_objetos --cuadros 0.5 1.5 2.5 3.5 4.5 5.5 6.5 7.5 8.5 9.5 10.5 11.5 12.5 13.5 14.5 15.5 16.5 17.5 18.5 19.5 20.5 21.5 22.5 23.5 24.5 25.5 26.5 27.5 28.5 && python -X utf8 videos/tes_builds_trampa/atlas/hoja.py videos/tes_builds_trampa/atlas/rev/prueba_objetos videos/tes_builds_trampa/atlas/rev/hoja_prueba_objetos.jpg
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_00.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_01.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_02.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_03.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_04.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_05.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_06.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_07.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_08.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_09.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_10.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_11.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_12.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_13.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_14.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_15.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_16.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_17.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_18.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_19.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_20.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_21.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_22.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_23.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_24.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_25.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_26.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_27.50.jpg
+videos/tes_builds_trampa/atlas/rev/prueba_objetos\a3d_prueba_objetos_28.50.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_prueba_objetos.jpg 29 cuadros
+LISTO 21:24:21

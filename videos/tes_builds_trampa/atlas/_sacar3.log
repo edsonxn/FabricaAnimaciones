@@ -1,0 +1,10 @@
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies bajar 4,9,18,19,23,31,39,42,44,46,49,50,55,6
+  espero GPU: turno de tes_builds_trampa (llegó 21:46, antes que este)
+  espero GPU: python  fab.py tes_builds_trampa seleccionar
+  espero GPU: turno de tes_builds_trampa (llegó 21:46, antes que este)
+  espero GPU: python  nucleo/idioma_voz.py tes_builds_trampa
+  espero GPU: turno de fo_24_horas (llegó 21:49, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 21:50, antes que este)
+>> 22:01:21 python videos/tes_builds_trampa/atlas/sacar_modelos.py objetos hacha_batalla_orca
+nucleo/atlas3d/bethesda/modelo.py tes hacha_batalla_orca â†’ 0 ['MAT EdgeBlood04.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\blood\\BloodEdge01Add.png', 'MAT Material -> SIN TEXTURA', 'MAT OrcishBattleAxe:0.Mat -> C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\bethesda_crudo\\tes\\textures\\weapons\\orcish\\OrcishBattleAxe.png', 'GLB C:\\FabricaAnimaciones\\videos\\_kit_atlas3d\\modelos_tes\\hacha_batalla_orca.glb 336532']
+LISTO 22:01:25

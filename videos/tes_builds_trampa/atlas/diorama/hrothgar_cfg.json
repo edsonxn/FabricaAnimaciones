@@ -1,0 +1,32 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/hrothgar_tamriel.json"
+ ],
+ "agua_z": null,
+ "agua_semilla": null,
+ "centro": [
+  52071,
+  -36267
+ ],
+ "uv": [
+  0.6145,
+  0.596
+ ],
+ "k": 0.000219,
+ "D": 75,
+ "radio": 7000,
+ "caja_m": 9000,
+ "exag": 1.3,
+ "zocalo": 0.35,
+ "salida": "videos/tes_builds_trampa/atlas/diorama/hrothgar",
+ "px": 768,
+ "semilla": 7,
+ "ruido": 0.16,
+ "paleta": {
+  "pasto": "#80806e",
+  "tierra": "#66625a",
+  "roca": "#707074",
+  "nieve": "#eef2f6",
+  "nieve_z": 9000
+ }
+}

@@ -1,0 +1,27 @@
+  espero GPU: turno de fo_24_horas (llegó 08:46, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 08:47, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 08:49, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe fab.py jch_ad_spacefood voz
+  espero GPU: turno de tes_builds_trampa (llegó 08:49, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 08:50, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 63 --q "Skyrim Spellbreaker shield showcas
+  espero GPU: turno de tes_builds_trampa (llegó 08:50, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies fx --sin-montaje
+  espero GPU: turno de cod_cambios_zombies (llegó 08:50, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies mezcla"
+  espero GPU: python  fab.py cod_cambios_zombies fx hoja
+  espero GPU: turno de tes_builds_trampa (llegó 08:50, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p8.json v
+>> 09:01:58 bash videos/tes_builds_trampa/atlas/render_lote.sh at_p5b
+== at_p5b 09:01:58
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+  0/371 cuadros (2 s)
+  150/371 cuadros (15 s)
+  300/371 cuadros (25 s)
+videos/tes_builds_trampa/atlas/render/at_p5b.mp4: 371 cuadros en 31 s
+rev/hoja_at_p5b.jpg 12 cuadros
+== fin 09:02:36
+LISTO 09:02:36

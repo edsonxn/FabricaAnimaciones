@@ -1,0 +1,32 @@
+  espero GPU: turno de tes_builds_trampa (llegó 12:30, antes que este)
+  espero GPU: turno de jch_qc_pedir (llegó 12:30, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe fab.py jch_qc_pedir seleccionar
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/idioma_voz.py jch_qc_pedir
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe fab.py jch_qc_antojos seleccionar
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe nucleo/idioma_voz.py jch_qc_antojos
+>> 13:06:20 bash videos/tes_builds_trampa/atlas/render_lote.sh at_p7 at_p5a
+== at_p7 13:06:20
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+  0/644 cuadros (3 s)
+  150/644 cuadros (16 s)
+  300/644 cuadros (27 s)
+  450/644 cuadros (38 s)
+  600/644 cuadros (48 s)
+videos/tes_builds_trampa/atlas/render/at_p7.mp4: 644 cuadros en 52 s
+rev/hoja_at_p7.jpg 12 cuadros
+== at_p5a 13:07:21
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+  0/532 cuadros (3 s)
+  150/532 cuadros (16 s)
+  300/532 cuadros (28 s)
+  450/532 cuadros (39 s)
+videos/tes_builds_trampa/atlas/render/at_p5a.mp4: 532 cuadros en 47 s
+rev/hoja_at_p5a.jpg 12 cuadros
+== fin 13:08:18
+LISTO 13:08:20

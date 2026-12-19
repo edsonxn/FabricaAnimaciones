@@ -1,0 +1,144 @@
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 3,6,7,18,20,24,30,45,54,56,59,63,77,82,86 
+  espero GPU: turno de tes_builds_trampa (llegó 08:37, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 08:39, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies sfx"
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python fab.py cod_cambios_zombies mezcla"
+  espero GPU: turno de fo_24_horas (llegó 08:40, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+>> 08:46:39 bash videos/tes_builds_trampa/atlas/rev_lote.sh at_p10 at_p9 at_p8 at_p7 at_p6 at_p5a
+== at_p10 08:46:39
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_01.88.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_03.52.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_05.15.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_06.78.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_08.41.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_10.05.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_11.68.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_13.31.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_14.95.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_16.58.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_18.21.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_19.85.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_21.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_23.11.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_24.74.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_26.38.jpg
+videos/tes_builds_trampa/atlas/rev/at_p10\a3d_at_p10_28.01.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p10.jpg 18 cuadros
+== at_p9 08:46:45
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.Material: 'orden' is not a property of THREE.MeshBasicMaterial.
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_01.83.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_03.41.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_04.99.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_06.57.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_08.16.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_09.74.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_11.32.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_12.90.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_14.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_16.06.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_17.64.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_19.22.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_20.80.jpg
+videos/tes_builds_trampa/atlas/rev/at_p9\a3d_at_p9_22.38.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p9.jpg 15 cuadros
+== at_p8 08:46:51
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_01.86.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_03.47.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_05.08.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_06.69.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_08.30.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_09.91.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_11.52.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_13.13.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_14.74.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_16.35.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_17.96.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_19.57.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_21.18.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_22.79.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_24.40.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_26.01.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_27.62.jpg
+videos/tes_builds_trampa/atlas/rev/at_p8\a3d_at_p8_29.23.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p8.jpg 19 cuadros
+== at_p7 08:46:58
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_01.86.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_03.47.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_05.09.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_06.70.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_08.31.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_09.92.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_11.54.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_13.15.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_14.76.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_16.37.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_17.98.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_19.60.jpg
+videos/tes_builds_trampa/atlas/rev/at_p7\a3d_at_p7_21.21.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p7.jpg 14 cuadros
+== at_p6 08:47:04
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_01.87.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_03.49.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_05.11.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_06.73.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_08.35.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_09.97.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_11.59.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_13.20.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_14.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_16.44.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_18.06.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_19.68.jpg
+videos/tes_builds_trampa/atlas/rev/at_p6\a3d_at_p6_21.30.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p6.jpg 14 cuadros
+== at_p5a 08:47:10
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_01.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_03.38.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_04.95.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_06.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_08.08.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_09.64.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_11.21.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_12.77.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_14.34.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_15.90.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_17.47.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p5a.jpg 12 cuadros
+== fin 08:47:16
+LISTO 08:47:18

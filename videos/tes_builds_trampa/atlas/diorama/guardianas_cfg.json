@@ -1,0 +1,32 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/guardianas_tamriel.json"
+ ],
+ "agua_z": null,
+ "agua_semilla": null,
+ "centro": [
+  2807,
+  -59216
+ ],
+ "uv": [
+  0.5045,
+  0.6763
+ ],
+ "k": 0.000219,
+ "D": 75,
+ "radio": 3200,
+ "caja_m": 4200,
+ "exag": 1.3,
+ "zocalo": 0.35,
+ "salida": "videos/tes_builds_trampa/atlas/diorama/guardianas",
+ "px": 768,
+ "semilla": 7,
+ "ruido": 0.16,
+ "paleta": {
+  "pasto": "#7f7a46",
+  "tierra": "#655840",
+  "roca": "#76726a",
+  "nieve": "#e8ecf0",
+  "nieve_z": 30000
+ }
+}

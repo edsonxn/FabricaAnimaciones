@@ -1,0 +1,840 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.8,
+   3
+  ],
+  [
+   21.459,
+   3
+  ]
+ ],
+ "focoRango": 0.2,
+ "ambientacion": true,
+ "sol": [
+  -40,
+  30,
+  25
+ ],
+ "estrella": "«con Disparo poderoso, tres de cada cuatro lo tiran al suelo» → cuatro dianas de tiro reales en fila: un virote en cada una y caen tres, la cuarta aguanta → dianas que caen (modelos del juego) → principio 2",
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 21.459,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": [
+    [
+     0.0,
+     0.18
+    ],
+    [
+     12.928,
+     0.22
+    ]
+   ]
+  },
+  {
+   "tipo": "losa",
+   "poligono": [
+    [
+     0.93979,
+     0.80582
+    ],
+    [
+     0.93533,
+     0.81615
+    ],
+    [
+     0.92795,
+     0.82511
+    ],
+    [
+     0.91802,
+     0.83227
+    ],
+    [
+     0.90603,
+     0.83725
+    ],
+    [
+     0.89258,
+     0.83981
+    ],
+    [
+     0.87835,
+     0.83983
+    ],
+    [
+     0.86406,
+     0.8373
+    ],
+    [
+     0.85041,
+     0.83234
+    ],
+    [
+     0.8381,
+     0.82521
+    ],
+    [
+     0.82774,
+     0.81627
+    ],
+    [
+     0.81984,
+     0.80596
+    ],
+    [
+     0.81482,
+     0.7948
+    ],
+    [
+     0.81291,
+     0.78335
+    ],
+    [
+     0.81421,
+     0.77218
+    ],
+    [
+     0.81867,
+     0.76185
+    ],
+    [
+     0.82605,
+     0.75289
+    ],
+    [
+     0.83598,
+     0.74573
+    ],
+    [
+     0.84797,
+     0.74075
+    ],
+    [
+     0.86142,
+     0.73819
+    ],
+    [
+     0.87565,
+     0.73817
+    ],
+    [
+     0.88994,
+     0.7407
+    ],
+    [
+     0.90359,
+     0.74566
+    ],
+    [
+     0.9159,
+     0.75279
+    ],
+    [
+     0.92626,
+     0.76173
+    ],
+    [
+     0.93416,
+     0.77204
+    ],
+    [
+     0.93918,
+     0.7832
+    ],
+    [
+     0.94109,
+     0.79465
+    ]
+   ],
+   "tinteK": 0.03,
+   "grosor": 1.0,
+   "elev": [
+    [
+     0.2,
+     0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     12.328,
+     1.0
+    ],
+    [
+     13.128,
+     0.2
+    ],
+    [
+     21.459,
+     0.2
+    ]
+   ],
+   "sale": [
+    [
+     0.2,
+     0
+    ],
+    [
+     0.5,
+     1
+    ]
+   ],
+   "op": [
+    [
+     0.2,
+     0
+    ],
+    [
+     0.3,
+     1
+    ]
+   ],
+   "brillo": "#9fc4ff",
+   "brilloAncho": 2.0,
+   "canto": "#2b2116",
+   "centro": [
+    0.877,
+    0.789
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.3,
+   "dur": 0.8,
+   "poligono": [
+    [
+     0.93979,
+     0.80582
+    ],
+    [
+     0.93533,
+     0.81615
+    ],
+    [
+     0.92795,
+     0.82511
+    ],
+    [
+     0.91802,
+     0.83227
+    ],
+    [
+     0.90603,
+     0.83725
+    ],
+    [
+     0.89258,
+     0.83981
+    ],
+    [
+     0.87835,
+     0.83983
+    ],
+    [
+     0.86406,
+     0.8373
+    ],
+    [
+     0.85041,
+     0.83234
+    ],
+    [
+     0.8381,
+     0.82521
+    ],
+    [
+     0.82774,
+     0.81627
+    ],
+    [
+     0.81984,
+     0.80596
+    ],
+    [
+     0.81482,
+     0.7948
+    ],
+    [
+     0.81291,
+     0.78335
+    ],
+    [
+     0.81421,
+     0.77218
+    ],
+    [
+     0.81867,
+     0.76185
+    ],
+    [
+     0.82605,
+     0.75289
+    ],
+    [
+     0.83598,
+     0.74573
+    ],
+    [
+     0.84797,
+     0.74075
+    ],
+    [
+     0.86142,
+     0.73819
+    ],
+    [
+     0.87565,
+     0.73817
+    ],
+    [
+     0.88994,
+     0.7407
+    ],
+    [
+     0.90359,
+     0.74566
+    ],
+    [
+     0.9159,
+     0.75279
+    ],
+    [
+     0.92626,
+     0.76173
+    ],
+    [
+     0.93416,
+     0.77204
+    ],
+    [
+     0.93918,
+     0.7832
+    ],
+    [
+     0.94109,
+     0.79465
+    ]
+   ],
+   "n": 40,
+   "trozos": 10,
+   "tam": 1.2,
+   "vel": 1.2,
+   "sube": 1.1,
+   "semilla": 73
+  },
+  {
+   "tipo": "letrero",
+   "texto": "FUERTE GUARDIA DEL ALBA",
+   "sub": "al este de Riften",
+   "estilo": "cartel",
+   "entrada": "zoom",
+   "u": 0.892,
+   "v": 0.749,
+   "dy": 0.8,
+   "t0": 0.32,
+   "t1": 5.84,
+   "px": 50
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/escudo_guardia_alba.glb",
+   "u": 0.912,
+   "v": 0.784,
+   "escala": 0.03,
+   "dy": 1.0,
+   "tumba": -75,
+   "entra": "crece",
+   "t0": 0.42,
+   "t1": 22.459,
+   "giro": -20,
+   "vuela": [
+    0.08,
+    1.3
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/engranaje_enano.glb",
+   "u": 0.852,
+   "v": 0.792,
+   "ancho": 0.85,
+   "entra": "cae",
+   "brillo": "#d9a54a",
+   "brilloK": 0.15,
+   "t0": 5.84,
+   "t1": 22.459,
+   "giro": 0,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/engranaje_enano.glb",
+   "u": 0.861,
+   "v": 0.792,
+   "ancho": 0.85,
+   "entra": "cae",
+   "brillo": "#d9a54a",
+   "brilloK": 0.15,
+   "t0": 6.06,
+   "t1": 22.459,
+   "giro": 15,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/engranaje_enano.glb",
+   "u": 0.87,
+   "v": 0.792,
+   "ancho": 0.85,
+   "entra": "cae",
+   "brillo": "#d9a54a",
+   "brilloK": 0.15,
+   "t0": 6.28,
+   "t1": 22.459,
+   "giro": 30,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/engranaje_enano.glb",
+   "u": 0.879,
+   "v": 0.792,
+   "ancho": 0.85,
+   "entra": "cae",
+   "brillo": "#d9a54a",
+   "brilloK": 0.15,
+   "t0": 6.5,
+   "t1": 22.459,
+   "giro": 45,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/engranaje_enano.glb",
+   "u": 0.888,
+   "v": 0.792,
+   "ancho": 0.85,
+   "entra": "cae",
+   "brillo": "#d9a54a",
+   "brilloK": 0.15,
+   "t0": 6.72,
+   "t1": 22.459,
+   "giro": 60,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/engranaje_enano.glb",
+   "u": 0.897,
+   "v": 0.792,
+   "ancho": 0.85,
+   "entra": "cae",
+   "brillo": "#d9a54a",
+   "brilloK": 0.15,
+   "t0": 6.94,
+   "t1": 22.459,
+   "giro": 75,
+   "opaco": true
+  },
+  {
+   "tipo": "letrero",
+   "texto": "×6 ENCARGOS",
+   "estilo": "pergamino",
+   "entrada": "sube",
+   "u": 0.874,
+   "v": 0.8210000000000001,
+   "dy": 0.4,
+   "t0": 7.8,
+   "t1": 10.23,
+   "px": 52
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/yunque.glb",
+   "u": 0.882,
+   "v": 0.776,
+   "ancho": 1.1,
+   "entra": "sube",
+   "t0": 8.88,
+   "t1": 22.459,
+   "giro": -10,
+   "opaco": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.882,
+   "v": 0.776,
+   "dy": 1.0,
+   "color": "#ff8a2a",
+   "intensidad": [
+    [
+     9.66,
+     0
+    ],
+    [
+     9.81,
+     70
+    ],
+    [
+     10.06,
+     10
+    ],
+    [
+     10.21,
+     70
+    ],
+    [
+     10.46,
+     10
+    ],
+    [
+     10.38,
+     80
+    ],
+    [
+     11.88,
+     15
+    ]
+   ],
+   "dist": 5,
+   "decae": 1.6
+  },
+  {
+   "tipo": "polvo",
+   "t0": 9.76,
+   "dur": 0.5,
+   "poligono": [
+    [
+     0.887,
+     0.776
+    ],
+    [
+     0.88605,
+     0.77992
+    ],
+    [
+     0.88355,
+     0.78234
+    ],
+    [
+     0.88045,
+     0.78234
+    ],
+    [
+     0.87795,
+     0.77992
+    ],
+    [
+     0.877,
+     0.776
+    ],
+    [
+     0.87795,
+     0.77208
+    ],
+    [
+     0.88045,
+     0.76966
+    ],
+    [
+     0.88355,
+     0.76966
+    ],
+    [
+     0.88605,
+     0.77208
+    ]
+   ],
+   "n": 30,
+   "trozos": 0,
+   "tam": 0.5,
+   "vel": 2.2,
+   "sube": 1.6,
+   "color": "#ffb050",
+   "semilla": 75
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ballesta_enana.glb",
+   "u": 0.882,
+   "v": 0.782,
+   "escala": 0.022,
+   "dy": 0.6,
+   "entra": "crece",
+   "t0": 10.18,
+   "t1": 22.459,
+   "giro": [
+    [
+     10.18,
+     -40
+    ],
+    [
+     21.459,
+     40
+    ]
+   ],
+   "vuela": [
+    0.08,
+    1.4
+   ],
+   "mancha": false,
+   "opaco": true,
+   "brillo": "#ff6a1a",
+   "brilloK": 0.3
+  },
+  {
+   "tipo": "letrero",
+   "texto": "BALLESTA ENANA MEJORADA",
+   "estilo": "oro",
+   "entrada": "rebote",
+   "u": 0.868,
+   "v": 0.8320000000000001,
+   "dy": 0.5,
+   "t0": 10.48,
+   "t1": 14.228,
+   "px": 50
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/diana_disco.glb",
+   "u": 0.842,
+   "v": 0.814,
+   "alto": 2.1,
+   "entra": "sube",
+   "t0": 12.528,
+   "t1": 22.459,
+   "giro": 180,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/diana_disco.glb",
+   "u": 0.858,
+   "v": 0.81,
+   "alto": 2.1,
+   "entra": "sube",
+   "t0": 12.648,
+   "t1": 22.459,
+   "giro": 180,
+   "tumba": [
+    [
+     18.238,
+     0
+    ],
+    [
+     18.688,
+     84
+    ]
+   ],
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/diana_disco.glb",
+   "u": 0.874,
+   "v": 0.806,
+   "alto": 2.1,
+   "entra": "sube",
+   "t0": 12.768,
+   "t1": 22.459,
+   "giro": 180,
+   "tumba": [
+    [
+     18.538,
+     0
+    ],
+    [
+     18.988,
+     84
+    ]
+   ],
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/diana_disco.glb",
+   "u": 0.89,
+   "v": 0.802,
+   "alto": 2.1,
+   "entra": "sube",
+   "t0": 12.888,
+   "t1": 22.459,
+   "giro": 180,
+   "tumba": [
+    [
+     18.838,
+     0
+    ],
+    [
+     19.288,
+     84
+    ]
+   ],
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/virote_acero.glb",
+   "u": 0.842,
+   "v": 0.816,
+   "escala": 0.02,
+   "dy": 0.75,
+   "tumba": 90,
+   "entra": "escala",
+   "t0": 14.228,
+   "t1": 22.459,
+   "giro": 180,
+   "mancha": false,
+   "opaco": true,
+   "vuelve": "el mismo virote de la ballesta enana, uno por diana"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/virote_acero.glb",
+   "u": 0.858,
+   "v": 0.812,
+   "escala": 0.02,
+   "dy": 0.75,
+   "tumba": 90,
+   "entra": "escala",
+   "t0": 18.138,
+   "t1": 22.459,
+   "giro": 180,
+   "mancha": false,
+   "opaco": true,
+   "vuelve": "el mismo virote de la ballesta enana, uno por diana"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/virote_acero.glb",
+   "u": 0.874,
+   "v": 0.808,
+   "escala": 0.02,
+   "dy": 0.75,
+   "tumba": 90,
+   "entra": "escala",
+   "t0": 18.438,
+   "t1": 22.459,
+   "giro": 180,
+   "mancha": false,
+   "opaco": true,
+   "vuelve": "el mismo virote de la ballesta enana, uno por diana"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/virote_acero.glb",
+   "u": 0.89,
+   "v": 0.804,
+   "escala": 0.02,
+   "dy": 0.75,
+   "tumba": 90,
+   "entra": "escala",
+   "t0": 18.738,
+   "t1": 22.459,
+   "giro": 180,
+   "mancha": false,
+   "opaco": true,
+   "vuelve": "el mismo virote de la ballesta enana, uno por diana"
+  },
+  {
+   "tipo": "letrero",
+   "texto": "−50 % ARMADURA",
+   "estilo": "tinta",
+   "entrada": "escribe",
+   "u": 0.842,
+   "v": 0.849,
+   "dy": 0.4,
+   "t0": 14.808,
+   "t1": 17.988,
+   "px": 54
+  },
+  {
+   "tipo": "letrero",
+   "texto": "3 DE CADA 4, AL SUELO",
+   "estilo": "piedra",
+   "entrada": "gira",
+   "u": 0.866,
+   "v": 0.8500000000000001,
+   "dy": 0.4,
+   "t0": 18.038,
+   "t1": 22.459,
+   "px": 50
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.8420000000000001,
+   "v": 0.8340000000000001,
+   "dist": 34,
+   "incl": 52,
+   "giro": 26
+  },
+  {
+   "t": 3.16,
+   "u": 0.882,
+   "v": 0.794,
+   "dist": 22,
+   "incl": 48,
+   "giro": 18
+  },
+  {
+   "t": 5.84,
+   "u": 0.87,
+   "v": 0.796,
+   "dist": 17,
+   "incl": 46,
+   "giro": 12
+  },
+  {
+   "t": 10.38,
+   "u": 0.882,
+   "v": 0.788,
+   "dist": 14,
+   "incl": 44,
+   "giro": 6
+  },
+  {
+   "t": 12.928,
+   "u": 0.858,
+   "v": 0.8250000000000001,
+   "dist": 14.5,
+   "incl": 44,
+   "giro": 4
+  },
+  {
+   "t": 18.088,
+   "u": 0.864,
+   "v": 0.8260000000000001,
+   "dist": 14.5,
+   "incl": 52,
+   "giro": 2
+  },
+  {
+   "t": 21.459,
+   "u": 0.874,
+   "v": 0.8220000000000001,
+   "dist": 15,
+   "incl": 58,
+   "giro": 0
+  }
+ ]
+}

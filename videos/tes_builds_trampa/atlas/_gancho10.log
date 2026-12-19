@@ -1,0 +1,26 @@
+  espero GPU: turno de tes_builds_trampa (llegó 09:40, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 09:43, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 09:44, antes que este)
+  espero GPU: turno de cod_cambios_zombies (llegó 10:59, antes que este)
+  espero GPU: python  nucleo/rehacer_tramos.py cod_cambios_zombies 248.8-255.4 273.1-281.6 601-609.4
+  espero GPU: python  fab.py cod_cambios_zombies final
+  espero GPU: turno de cod_cambios_zombies (llegó 10:59, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies verificar
+  espero GPU: turno de cod_cambios_zombies (llegó 10:59, antes que este)
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python videos/cod_cambios_zombies/_citas_mezcla.py"
+  espero GPU: turno de jch_ad_federico (llegó 11:07, antes que este)
+  espero GPU: python  fab.py jch_ad_federico seleccionar
+  espero GPU: python  nucleo/idioma_voz.py jch_ad_federico
+  espero GPU: turno de jch_ad_spacefood (llegó 11:11, antes que este)
+  espero GPU: turno de jch_ad_spacefood: C:\WINDOWS\system32\cmd.exe /c "python videos/_jch_anuncio/render.py jch_ad_frioteka --cuadros 2 30 39 42 44.5 47
+>> 11:31:15 python nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_gancho.json videos/tes_builds_trampa/atlas/rev/_gancho_10 --cuadros 11.2 11.8 12.6 13.8 14.3
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/_gancho_10\a3d_at_gancho_11.20.jpg
+videos/tes_builds_trampa/atlas/rev/_gancho_10\a3d_at_gancho_11.80.jpg
+videos/tes_builds_trampa/atlas/rev/_gancho_10\a3d_at_gancho_12.60.jpg
+videos/tes_builds_trampa/atlas/rev/_gancho_10\a3d_at_gancho_13.80.jpg
+videos/tes_builds_trampa/atlas/rev/_gancho_10\a3d_at_gancho_14.30.jpg
+LISTO 11:31:19

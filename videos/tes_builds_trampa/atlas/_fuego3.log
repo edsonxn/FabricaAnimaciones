@@ -1,0 +1,21 @@
+  espero GPU: turno de cod_cambios_zombies (llegó 11:27, antes que este)
+  espero GPU: python  nucleo/rehacer_tramos.py cod_cambios_zombies 601-609.4
+  espero GPU: python  fab.py cod_cambios_zombies final
+  espero GPU: turno de cod_cambios_zombies (llegó 11:27, antes que este)
+  espero GPU: python  fab.py cod_cambios_zombies verificar
+  espero GPU: turno de cod_cambios_zombies: C:\WINDOWS\system32\cmd.exe /c "python videos/cod_cambios_zombies/_citas_mezcla.py"
+  espero GPU: turno de tes_builds_trampa (llegó 11:28, antes que este)
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "python fab.py tes_builds_trampa bajar 14 --q "Skyrim Untold Legends black book K
+  espero GPU: turno de jch_ad_federico (llegó 11:30, antes que este)
+  espero GPU: turno de jch_ad_spacefood (llegó 11:31, antes que este)
+  espero GPU: turno de jch_ad_spacefood: C:\WINDOWS\system32\cmd.exe /c "python videos/_jch_anuncio/render.py jch_ad_spacefood --cuadros 1.5 2.5 && python
+>> 11:45:39 python nucleo/atlas3d/render.py videos/tes_builds_trampa/atlas/tomas/at_p5a.json videos/tes_builds_trampa/atlas/rev/_p5a_fuego3 --cuadros 14.3 15.9 16.6 17.5
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/_p5a_fuego3\a3d_at_p5a_14.30.jpg
+videos/tes_builds_trampa/atlas/rev/_p5a_fuego3\a3d_at_p5a_15.90.jpg
+videos/tes_builds_trampa/atlas/rev/_p5a_fuego3\a3d_at_p5a_16.60.jpg
+videos/tes_builds_trampa/atlas/rev/_p5a_fuego3\a3d_at_p5a_17.50.jpg
+LISTO 11:45:49

@@ -1,0 +1,84 @@
+{
+ "guantes_pugil": "Gloves of the Pugilist",
+ "khajiit": {
+  "url": "https://images.uesp.net/3/33/SR-race-Khajiit_%28male%29.jpg"
+ },
+ "orco": {
+  "url": "https://images.uesp.net/thumb/b/b9/SR-race-Orc.jpg/733px-SR-race-Orc.jpg"
+ },
+ "libro_negro": "Black Books",
+ "kolbjorn": {
+  "url": "https://images.uesp.net/thumb/c/ca/SR-place-Kolbjorn_Barrow.jpg/800px-SR-place-Kolbjorn_Barrow.jpg"
+ },
+ "hermaeus": "Hermaeus Mora",
+ "arco_ligado": "Bound Bow (Skyrim)",
+ "fuerte_amol": "Fort Amol",
+ "breton": {
+  "url": "https://images.uesp.net/thumb/8/8f/SR-race-Breton.jpg/733px-SR-race-Breton.jpg"
+ },
+ "ballesta": "Enhanced Dwarven Crossbow",
+ "sorine": "Sorine Jurard",
+ "gunmar": "Gunmar",
+ "fuerte_alba": "Fort Dawnguard",
+ "piedra_ofidia": {
+  "url": "https://images.uesp.net/thumb/4/44/SR-place-Serpent_Stone.jpg/800px-SR-place-Serpent_Stone.jpg"
+ },
+ "alto_elfo": {
+  "url": "https://images.uesp.net/thumb/2/2d/SR-race-High_Elf.jpg/733px-SR-race-High_Elf.jpg"
+ },
+ "ahzidal": "Ahzidal's Armor of Retribution",
+ "vigilia": "Saering's Watch",
+ "durnehviir": "Durnehviir",
+ "piedra_ritual": {
+  "url": "https://images.uesp.net/thumb/0/0e/SR-place-Ritual_Stone.jpg/800px-SR-place-Ritual_Stone.jpg"
+ },
+ "amuleto_talos": "Amulet of Talos (Skyrim)",
+ "konahrik": "Konahrik",
+ "morokei": "Morokei (Mask)",
+ "anulador": {
+  "url": "https://images.uesp.net/thumb/0/04/SR-item-Spellbreaker.jpg/800px-SR-item-Spellbreaker.jpg"
+ },
+ "orchendor": "Orchendor",
+ "bthardamz": {
+  "url": "https://images.uesp.net/thumb/8/8d/SR-place-Bthardamz.jpg/800px-SR-place-Bthardamz.jpg"
+ },
+ "peryite": "Peryite",
+ "imperial": {
+  "url": "https://images.uesp.net/thumb/4/47/SR-race-Imperial.jpg/733px-SR-race-Imperial.jpg"
+ },
+ "guardia_rojo": {
+  "url": "https://images.uesp.net/thumb/7/7c/SR-race-Redguard.jpg/733px-SR-race-Redguard.jpg"
+ },
+ "crater": "Dragontooth Crater",
+ "anillo_hircine": "Ring of Hircine",
+ "sinding": "Sinding",
+ "hircine": "Hircine",
+ "gruta": "Bloated Man's Grotto",
+ "anillo_sed": "Ring of Bloodlust",
+ "piel_salvador": {
+  "url": "https://images.uesp.net/thumb/4/4c/SR-item-Savior%27s_Hide.jpg/800px-SR-item-Savior%27s_Hide.jpg"
+ },
+ "piedra_noble": {
+  "url": "https://images.uesp.net/thumb/7/70/SR-place-The_Lord_Stone_02.jpg/800px-SR-place-The_Lord_Stone_02.jpg"
+ },
+ "piedra_corcel": {
+  "url": "https://images.uesp.net/thumb/0/0e/SR-place-The_Steed_Stone.jpg/800px-SR-place-The_Steed_Stone.jpg"
+ },
+ "piedra_dama": {
+  "url": "https://images.uesp.net/thumb/d/da/SR-place-Lady_Stone.jpg/800px-SR-place-Lady_Stone.jpg"
+ },
+ "piedra_guerrero": {
+  "url": "https://images.uesp.net/4/40/SR-place-The_Warrior_Stone_%28active%29.jpg"
+ },
+ "corona_eterea": "Aetherial Crown",
+ "barbas_grises": "Greybeards",
+ "mina_cidhna": "Cidhna Mine",
+ "ratonera": "The Ratway",
+ "paralisis_masiva": "Mass Paralysis",
+ "furia_elemental": "Elemental Fury",
+ "someter_voluntad": "Bend Will",
+ "aspecto_dragon": {
+  "url": "https://images.uesp.net/thumb/b/b8/SR-spell-Dragon_Aspect.jpg/800px-SR-spell-Dragon_Aspect.jpg"
+ },
+ "piel_dragon": "Dragonhide"
+}

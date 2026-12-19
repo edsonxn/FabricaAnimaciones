@@ -1,0 +1,49 @@
+  espero GPU: python  fab.py tes_builds_trampa chequeo
+  espero GPU: turno de tes_builds_trampa: C:\WINDOWS\system32\cmd.exe /c "cd videos/tes_builds_trampa && python _promesas.py"
+  espero GPU: turno de cod_cambios_zombies (llegó 09:17, antes que este)
+  espero GPU: turno de tes_builds_trampa (llegó 09:23, antes que este)
+  espero GPU: blender: "C:/Program Files/Blender Foundation/Blender 4.2/blender.exe" -b --factory-startup --python C:\FabricaAnimaciones\nucleo\atlas3d\be
+  espero GPU: turno de fo_24_horas (llegó 09:24, antes que este)
+  espero GPU: C:\Users\jaire\AppData\Local\Programs\Python\Python310\python.exe -X utf8 C:\FabricaAnimaciones\nucleo\atlas3d\render.py C:\FabricaAnimacion
+>> 09:37:40 bash videos/tes_builds_trampa/atlas/rev_lote.sh at_gancho at_p5a
+== at_gancho 09:37:40
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_01.91.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_03.56.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_05.22.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_06.88.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_08.54.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_10.19.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_11.85.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_13.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_15.16.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_16.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_18.48.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_20.14.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_21.79.jpg
+videos/tes_builds_trampa/atlas/rev/at_gancho\a3d_at_gancho_23.45.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_gancho.jpg 15 cuadros
+== at_p5a 09:37:46
+[navegador] error Failed to load resource: the server responded with a status of 404 (File not found)
+[navegador] warning THREE.WebGLProgram: Program Info Log: (112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed
+(112,17-27): warning X35
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_00.25.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_01.82.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_03.38.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_04.95.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_06.51.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_08.08.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_09.64.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_11.21.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_12.77.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_14.34.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_15.90.jpg
+videos/tes_builds_trampa/atlas/rev/at_p5a\a3d_at_p5a_17.47.jpg
+videos/tes_builds_trampa/atlas/rev/hoja_at_p5a.jpg 12 cuadros
+== fin 09:37:52
+LISTO 09:37:52

@@ -59,3 +59,4 @@
 ## Cierre (regla del 12-oct-2026)
 - [ ] subido y PROGRAMADO en el hueco, miniaturas por idioma, monetización, registrado (`canales/cronicas_tamriel.json`, BITACORA)
 - [ ] hallazgos en el manual/estilo; commit solo de mis archivos
+- 19-dic-2026 · Miniaturas por idioma subidas en Studio (en-US, pt-BR, ar) y marcadas con `yt miniatura_idioma nH-O_i7GjeE`; 0 pendientes.

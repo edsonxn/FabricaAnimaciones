@@ -57,12 +57,17 @@
     "mil_por_minuto": [
       "en"
     ],
-    "cronicas_cod": [],
+    "cronicas_cod": [
+      "en"
+    ],
     "t_menos_cero": [
       "en"
     ],
     "radio_yermo": [
       "en"
+    ],
+    "mapped_in_blocks": [
+      "es"
     ]
   },
   "3eZypEU_MiY": {
@@ -229,7 +234,7 @@
     },
     "pendientes": [],
     "titulo": "Herobrine Was Removed 33 Times. He Never EXISTED",
-    "fecha": "2026-12-18T15:00:00Z"
+    "fecha": "2026-12-18T15:00:39Z"
   },
   "tNMfJUquE0k": {
     "video": "fo_lugares_perturbadores",
@@ -340,7 +345,7 @@
     },
     "pendientes": [],
     "titulo": "Los 20 misterios de los Zombies que NADIE ha resuelto",
-    "fecha": "2026-12-18T19:00:00Z"
+    "fecha": "2026-12-18T19:00:19Z"
   },
   "QSi07-6-8rU": {
     "video": "fo_24_horas",
@@ -375,7 +380,9 @@
       "ru": "salida/miniatura_ru.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "El BORRATINTAS nunca borró tu tinta: la verdad",
+    "fecha": "2026-12-18T20:00:09Z"
   },
   "sg9Nw1s9pek": {
     "video": "er_zampaheces_atrocidades",
@@ -393,6 +400,83 @@
       "ar": "salida/miniatura_ar.jpg",
       "id": "salida/miniatura_id.jpg",
       "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [],
+    "titulo": "5 atrocidades del Zampaheces que AYUDASTE a cometer",
+    "fecha": "2026-12-20T18:00:00Z"
+  },
+  "TRhfTj7eWR4": {
+    "video": "mpm_colgate",
+    "canal": "mil_por_minuto",
+    "hechas": {
+      "en": "2026-12-18"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Así se FABRICA Colgate: 9,000 millones de tubos al año",
+    "fecha": "2026-12-19T21:00:00Z"
+  },
+  "RGUmIxQ4hx8": {
+    "video": "navi_secretos",
+    "canal": "cronicas_gaming",
+    "hechas": {
+      "en-US": "2026-12-18",
+      "pt-BR": "2026-12-18",
+      "ar": "2026-12-18",
+      "id": "2026-12-18",
+      "ru": "2026-12-18"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [],
+    "titulo": "NAVI: 10 secretos que Zelda NUNCA te contó",
+    "fecha": "2026-12-19T16:00:00Z"
+  },
+  "yi7hdylKve4": {
+    "video": "fo_24_horas",
+    "canal": "radio_yermo",
+    "hechas": {
+      "en": "2026-12-19",
+      "pt-BR": "2026-12-19",
+      "ar": "2026-12-19"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": []
+  },
+  "lAzAQPLQ3iM": {
+    "video": "cod_cambios_zombies",
+    "canal": "cronicas_cod",
+    "hechas": {
+      "en": "2026-12-19"
+    },
+    "archivos": {
+      "en": "miniatura/miniatura_en.jpg"
+    },
+    "pendientes": []
+  },
+  "nH-O_i7GjeE": {
+    "video": "tes_builds_trampa",
+    "canal": "cronicas_tamriel",
+    "hechas": {
+      "en-US": "2026-12-19",
+      "pt-BR": "2026-12-19",
+      "ar": "2026-12-19"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
     },
     "pendientes": []
   }

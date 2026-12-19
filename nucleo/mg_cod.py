@@ -74,6 +74,14 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       INTENTOS/ÉXITOS; marca 1 = «RESULTADO: x DE n» + nota
   meta_subs(actual, meta, boton)      META DE SUSCRIPTORES: barra que se llena con contador, «FALTAN N» latiendo en ámbar y
                                       botón SUSCRIBIRSE que se pulsa en la marca 1 (+1)
+  --- 18-dic-2026, cod_cambios_zombies (R48):
+  comparador(antes, despues, ea, ed, titulo, circulos, cambio, foco_a, foco_d) ANTES · DESPUÉS: dos cuadros REALES del juego
+                                      con cortinilla que barre; marca 1 = cambio a la versión nueva; círculos rojos sobre lo que
+                                      cambió y píldora `cambio`; etiquetas de versión en cada lado
+  parche(juego, lineas, version, titulo, sello) NOTAS DEL PARCHE: hoja de changelog con versión a → b, líneas en diff
+                                      (− tachado rojo, + verde) una por marca y sello NADIE LO ANUNCIÓ
+  onda(audio_antes, desde, dura, ...) LO QUE SE OYE vs LO QUE CALLA: forma de onda real del audio citado que se dibuja, y la
+                                      versión muda como línea plana; para citas de audio (los personajes que hablan / callan)
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -491,7 +499,7 @@ def linea(titulo, hitos, w=1700, h=430):
             r = 14 * u
             d.ellipse((x - r, y - r, x + r, y + r), fill=col + (255,))
             _txt(d, (x, y - 58), str(anio), fa, col, "mm", 255 * _eo((dt - m) / .3))
-            _txt(d, (x, y + 46), juego.upper(), ajustar(juego.upper(), "mb", 24, paso - 20), GRIS, "mm", 255 * _eo((dt - m - .1) / .3))
+            _txt(d, (x, y + 46), juego.upper(), ajustar(juego.upper(), "mb", 24, paso - 20), BLANCO, "mm", 255 * _eo((dt - m - .1) / .3))
             if frase:
                 fff, ls, lh = caja(frase, "b", 30, paso - 30, 100, max_lineas=3, peso="SemiLight Condensed")
                 for k, l_ in enumerate(ls):
@@ -1967,7 +1975,7 @@ def _estampa(im, texto, cx, cy, v, col=ROJO, tam=64, giro=-6, sub=None, tam_sub=
     s = 1.6 - .6 * _eo(v / .18)
     sac = 3 * math.sin(v * 70) * max(0.0, 1 - v / .25) if v < .25 else 0
     f = fuente("b", max(8, int(tam * s)), "Bold Condensed")
-    tw = _ancho(texto, f) + tam * .9
+    tw = _ancho(texto, f) + tam * .9 + 3 * max(0, len(texto) - 1)   # 18-dic: el `track=3` también ocupa
     th = tam * s * 1.25
     al = 255 * _eo(v / .12)
     capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -3543,13 +3551,16 @@ def operador(nombre, foto, restos_cuadro, resto, ventana=(.352, .667, .302, .333
 
 
 # ------------------------------------------------------------------ C.sensor: sensor de latidos con portal
-def _pildora(d, x, y, texto, col, f, alfa=255, ancla="lm", marca=None):
-    """Píldora redondeada (relleno tenue, borde y texto del color). marca = 'ok' dibuja una palomita a la izquierda."""
+def _pildora(d, x, y, texto, col, f, alfa=255, ancla="lm", marca=None, fondo=None):
+    """Píldora redondeada (relleno tenue, borde y texto del color). marca = 'ok' dibuja una palomita a la izquierda.
+    fondo = (r, g, b, opacidad 0-1): base opaca debajo para que se lea sobre clips claros (19-dic, comparador sobre niebla)."""
     a = int(alfa)
     tw = _ancho(texto, f) + 28 + (26 if marca else 0)
     th = f.size + 16
     x0 = x if ancla[0] == "l" else (x - tw / 2 if ancla[0] == "m" else x - tw)
     y0 = y - th / 2
+    if fondo:
+        d.rounded_rectangle((x0, y0, x0 + tw, y0 + th), radius=th / 2, fill=tuple(fondo[:3]) + (int(a * fondo[3]),))
     d.rounded_rectangle((x0, y0, x0 + tw, y0 + th), radius=th / 2, fill=col + (int(a * .28),), outline=col + (int(a * .86),), width=2)
     tx = x0 + 14
     if marca == "ok":
@@ -4613,5 +4624,250 @@ def cifrado_roto(cifrado, metodos=("CÉSAR", "VIGENÈRE", "ATBASH", "SUSTITUCIÓ
         _txt(d, (M + w - 44, yp + 60), f"INTENTOS: {hechos}", fE, HUESO, "rm", 255 * a, track=2)
         if fin:
             _estampa(im, "0 % DESCIFRADO", M + 400, yp + 80, dt - mk[-1] - .7, ROJO, 40, giro=-4)
+        return _salida(im, dt, dur)
+    return fn
+
+
+# ------------------------------------------------------------------ 18-dic-2026 (cod_cambios_zombies, §R48): lo que CAMBIÓ entre versiones
+def _cubre(ruta, w, h, foco=(.5, .5)):
+    """Imagen recortada para CUBRIR w×h (sin franjas), centrada en `foco` (fracciones)."""
+    im = Image.open(ruta).convert("RGBA")
+    iw, ih = im.size
+    k = max(w / iw, h / ih)
+    im = im.resize((max(w, int(iw * k + .5)), max(h, int(ih * k + .5))), Image.LANCZOS)
+    x0 = int(min(max(0, im.width * foco[0] - w / 2), im.width - w))
+    y0 = int(min(max(0, im.height * foco[1] - h / 2), im.height - h))
+    return im.crop((x0, y0, x0 + w, y0 + h))
+
+
+def comparador(antes, despues, etq_antes, etq_despues, titulo="ANTES · DESPUÉS", circulos=(), cambio="CAMBIÓ",
+               foco_a=(.5, .5), foco_d=(.5, .5), w=1240, barrido=3.4):
+    """COMPARADOR CON CORTINILLA (dos versiones del MISMO sitio): cuadro real de la versión `antes` a la izquierda y de la
+    `despues` a la derecha, separados por una cortinilla blanca con asa ◄ ►. Marca 0 = la cortinilla barre de lado a lado
+    (va y viene, periodo `barrido` s) para enseñar las dos versiones enteras; marca 1 = se para al centro y se dibujan a mano
+    los `circulos` rojos [(x, y, r) en fracciones del cuadro] sobre lo que cambió + píldora `cambio`. Etiquetas de versión
+    arriba de cada lado (se apagan cuando su lado queda tapado). Imágenes: rutas a cuadros reales de cada versión."""
+    iw = w - 80
+    ih = int(iw * 9 / 16)
+    h = ih + 200
+    base, M = _cristal(w, h, alfa=.86)
+    ia = _cubre(antes, iw, ih, foco_a)
+    idp = _cubre(despues, iw, ih, foco_d)
+    fT = fuente("b", 44, "Bold Condensed")
+    fE = fuente("b", 38, "Bold Condensed")
+    fP = fuente("b", 42, "Bold Condensed")
+    x0, y0 = M + 40, M + 110
+
+    def pos(dt, mk):
+        if dt < mk[0]:
+            return 1.0                                            # solo «antes»
+        if dt < mk[1]:
+            v = dt - mk[0]
+            return .5 + .5 * math.cos(v * 2 * math.pi / barrido)    # 1 → 0 → 1 …
+        u = _eo((dt - mk[1]) / .45)
+        v = mk[1] - mk[0]
+        p1 = .5 + .5 * math.cos(v * 2 * math.pi / barrido)
+        return p1 + (.5 - p1) * u
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.6, paso=2.4)
+        im = base.copy()
+        a = _eo(dt / .3)
+        p = pos(dt, mk)
+        cx = int(iw * p)
+        cuadro = idp.copy()
+        if cx > 0:
+            cuadro.paste(ia.crop((0, 0, cx, ih)), (0, 0))
+        im.alpha_composite(_alfa(cuadro, a), (x0, y0))
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))      # lo translúcido va en capa aparte (no perfora el cristal)
+        d = ImageDraw.Draw(capa)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 56), titulo, fT, BLANCO, "lm", 255 * a)
+        d.rectangle((x0, y0, x0 + iw, y0 + ih), outline=BLANCO + (int(200 * a),), width=2)
+        # etiquetas de versión (cada una se apaga cuando su lado queda tapado)
+        aa = 255 * a * min(1.0, p * 4)
+        ad = 255 * a * min(1.0, (1 - p) * 4)
+        if aa > 8:
+            _pildora(d, x0 + 18, y0 + 40, etq_antes, AMBAR, fE, aa, fondo=(8, 8, 8, .82))
+        if ad > 8:
+            _pildora(d, x0 + iw - 18, y0 + 40, etq_despues, VERDE, fE, ad, ancla="rm", fondo=(8, 8, 8, .82))
+        # cortinilla con asa
+        if 0 < p < 1:
+            X = x0 + cx
+            d.rectangle((X - 3, y0, X + 3, y0 + ih), fill=BLANCO + (240,))
+            cy = y0 + ih / 2
+            d.ellipse((X - 30, cy - 30, X + 30, cy + 30), fill=(20, 22, 24, 230), outline=BLANCO + (255,), width=4)
+            d.polygon([(X - 22, cy), (X - 8, cy - 11), (X - 8, cy + 11)], fill=BLANCO + (255,))
+            d.polygon([(X + 22, cy), (X + 8, cy - 11), (X + 8, cy + 11)], fill=BLANCO + (255,))
+        # círculos rojos dibujados a mano sobre lo que cambió
+        v = dt - mk[1]
+        if v >= 0:
+            for k, (fx, fy, fr) in enumerate(circulos):
+                u = _eo((v - .25 * k) / .5)
+                if u <= 0:
+                    continue
+                X, Y, R = x0 + fx * iw, y0 + fy * ih, fr * iw
+                pts = [(X + R * 1.08 * math.cos(t), Y + R * .86 * math.sin(t))
+                       for t in np.linspace(-.6, -.6 + 2.15 * math.pi * u, 60)]
+                if len(pts) > 1:
+                    d.line(pts, fill=(0, 0, 0, 150), width=11)
+                    d.line(pts, fill=ROJO + (255,), width=7)
+            if cambio:
+                _pildora(d, x0 + iw / 2, y0 + ih + 48, cambio, ROJO, fP, 255 * _eo((v - .3) / .3), ancla="mm")
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def parche(juego, lineas, version=("1.00", "1.07"), titulo="NOTAS DEL PARCHE", sello="NADIE LO ANUNCIÓ", w=1320):
+    """NOTAS DEL PARCHE EN DIFF: terminal oscura con la cabecera `juego` y el número de versión que RUEDA de `version[0]` a
+    `version[1]` (dígitos tipo contador). `lineas` = [(signo, texto)]: «-» roja que se escribe y luego se TACHA, «+» verde que
+    se escribe, «=» gris (contexto). Una línea por marca, con número de línea en el margen. La marca n (tras la última línea)
+    estampa `sello` (ámbar). Sirve para cambios silenciosos entre versiones o parches."""
+    fT = fuente("b", 44, "Bold Condensed")
+    fS = fuente("mb", 22)
+    fL = fuente("mb", 38)
+    fV = fuente("b", 64, "Bold Condensed")
+    fN = fuente("mb", 22)
+    lh = 66
+    n = len(lineas)
+    h = 170 + n * lh + 120
+    base, M = _cristal(w, h, alfa=.96)   # 19-dic: a .9 el texto del clip (LOADING, TAP TO…) atravesaba la terminal
+    ancho_txt = w - 200
+    lineas = [(s, t if _ancho(t, fL) <= ancho_txt else t) for s, t in lineas]
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n + 1, t0=.9, paso=1.1)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))      # lo translúcido va en capa aparte (no perfora el cristal)
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 50), titulo, fT, BLANCO, "lm", 255 * a)
+        _txt(d, (M + 44, M + 96), juego.upper(), fS, AMBAR, "lm", 255 * a, track=2)
+        # versión que rueda
+        u = _eo(min(1.0, max(0.0, (dt - .2) / .9)))
+        va, vb = float(version[0]), float(version[1])
+        vv = va + (vb - va) * u
+        dec = len(version[1].split(".")[1]) if "." in version[1] else 0
+        _txt(d, (M + w - 44, M + 66), f"v{vv:.{dec}f}", fV, VERDE if u >= 1 else BLANCO, "rm", 255 * a)
+        y = M + 170
+        d.line([(M + 40, y - 18), (M + w - 40, y - 18)], fill=(255, 255, 255, int(60 * a)), width=1)
+        for k, (sg, tx) in enumerate(lineas):
+            v = dt - mk[k]
+            yc = y + k * lh + lh / 2
+            if v < 0:
+                break
+            col = {"-": ROJO, "+": VERDE}.get(sg, GRIS)
+            if sg in "+-":
+                d.rectangle((M + 40, yc - lh / 2 + 4, M + w - 40, yc + lh / 2 - 4), fill=col + (int(38 * _eo(v / .2)),))
+            _txt(d, (M + 76, yc), str(100 + 7 * k), fN, GRIS, "rm", 200)
+            _txt(d, (M + 96, yc), sg if sg in "+-" else " ", fL, col, "lm", 255)
+            vis = int(v * 55)
+            _txt(d, (M + 130, yc), tx[:vis], fL, BLANCO if sg != "=" else HUESO, "lm", 255)
+            if sg == "-" and v > len(tx) / 55 + .25:                    # se tacha
+                t = _eo((v - len(tx) / 55 - .25) / .3)
+                xe = M + 130 + _ancho(tx, fL) * t
+                d.line([(M + 126, yc + 2), (xe, yc + 2)], fill=ROJO + (255,), width=4)
+        im.alpha_composite(capa)
+        if dt >= mk[n] and sello:
+            _estampa(im, sello, M + w - 330, M + h - 66, dt - mk[n], AMBAR, 44, giro=-5)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def _envolvente(ruta, n=600, desde=0.0, dura=None):
+    """Envolvente (0-1) de un audio real con ffmpeg (8 kHz mono), n columnas; None si falla."""
+    import subprocess
+    try:
+        cmd = ["ffmpeg", "-v", "error", "-ss", str(desde)] + (["-t", str(dura)] if dura else []) + \
+              ["-i", ruta, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"]
+        raw = subprocess.run(cmd, capture_output=True, timeout=60).stdout
+        x = np.abs(np.frombuffer(raw, np.int16).astype(np.float32))
+        if len(x) < n:
+            return None
+        e = np.array([c.max() for c in np.array_split(x, n)])
+        return e / max(1.0, np.percentile(e, 98))
+    except Exception:
+        return None
+
+
+def onda(etq_antes, etq_despues, frase=None, audio_antes=None, audio_despues=None, desde=(0, 0), dura=None,
+         titulo="LA MISMA FRASE, DOS GRABACIONES", cambio="REGRABADA", w=1400):
+    """DOS GRABACIONES: dos pistas de onda una sobre otra (arriba `etq_antes` en ámbar, abajo `etq_despues` en verde),
+    calculadas del AUDIO REAL de cada versión si se dan `audio_antes/despues` (+ `desde` y `dura`), o de un patrón fijo.
+    Un cabezal blanco las recorre a la vez; `frase` (la línea que se dice) se escribe arriba entre comillas. Marca 0 = arranca
+    el cabezal; marca 1 = las zonas donde las dos ondas difieren se pintan de rojo entre las pistas con «≠» y píldora `cambio`."""
+    fT = fuente("b", 44, "Bold Condensed")
+    fE = fuente("b", 34, "Bold Condensed")
+    fQ = fuente("mb", 36)
+    fP = fuente("b", 42, "Bold Condensed")
+    fX = fuente("mb", 34)
+    N = 300
+    pist_h = 150
+    h = 130 + (60 if frase else 0) + 2 * pist_h + 70 + 90
+    base, M = _cristal(w, h, alfa=.88)
+    rng = np.random.default_rng(141)
+
+    def patron(semilla):
+        r = np.random.default_rng(semilla)
+        t = np.linspace(0, 1, N)
+        env = np.clip(.25 + .75 * np.abs(np.sin(t * math.pi * (5 + semilla % 3))) * (.6 + .4 * r.random(N)), 0, 1)
+        return env * (t > .04) * (t < .96)
+
+    ea = _envolvente(audio_antes, N, desde[0], dura) if audio_antes else None
+    ed = _envolvente(audio_despues, N, desde[1], dura) if audio_despues else None
+    ea = ea if ea is not None else patron(3)
+    ed = ed if ed is not None else patron(8)
+    dif = np.convolve(np.abs(ea - ed), np.ones(9) / 9, "same")
+    umbral = max(.18, np.percentile(dif, 70))
+    x0, x1 = M + 250, M + w - 44
+    ya = M + 130 + (60 if frase else 0) + pist_h / 2
+    yd = ya + pist_h + 70
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.5, paso=2.0)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))      # lo translúcido va en capa aparte (no perfora el cristal)
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 56), titulo, fT, BLANCO, "lm", 255 * a)
+        if frase:
+            vis = int(max(0, (dt - .2) * 50))
+            _txt(d, (M + 44, M + 120), ("«" + frase + "»")[:vis], fQ, HUESO, "lm", 255 * a)
+        cab = min(1.0, max(0.0, (dt - mk[0]) / max(.5, dur - mk[0] - .6))) if dt >= mk[0] else 0.0
+        marcar = dt >= mk[1]
+        um = _eo((dt - mk[1]) / .4) if marcar else 0
+        paso = (x1 - x0) / N
+        for (yc, env, col, etq) in ((ya, ea, AMBAR, etq_antes), (yd, ed, VERDE, etq_despues)):
+            d.rectangle((x0 - 6, yc - pist_h / 2, x1 + 6, yc + pist_h / 2), fill=(0, 0, 0, int(110 * a)))
+            _txt(d, (M + 44, yc), etq, fE, col, "lm", 255 * a)
+            for i in range(N):
+                x = x0 + i * paso
+                hh = max(2, env[i] * pist_h * .45)
+                rojo = marcar and dif[i] >= umbral
+                c = tuple(int(col[j] + (ROJO[j] - col[j]) * um) for j in range(3)) if rojo else col
+                al = 255 if (x - x0) / (x1 - x0) <= cab else 120
+                d.line([(x, yc - hh), (x, yc + hh)], fill=c + (int(al * a),), width=max(1, int(paso * .7)))
+        if marcar:                                                   # bandas rojas entre pistas
+            i = 0
+            while i < N:
+                if dif[i] >= umbral:
+                    j = i
+                    while j < N and dif[j] >= umbral:
+                        j += 1
+                    xa, xb = x0 + i * paso, x0 + j * paso
+                    d.rectangle((xa, ya + pist_h / 2 + 8, xb, yd - pist_h / 2 - 8), fill=ROJO + (int(150 * um),))
+                    if xb - xa > 30:
+                        _txt(d, ((xa + xb) / 2, (ya + yd) / 2), "≠", fX, BLANCO, "mm", 255 * um)
+                    i = j
+                else:
+                    i += 1
+            _pildora(d, M + w / 2, M + h - 52, cambio, ROJO, fP, 255 * um, ancla="mm")
+        if cab > 0:
+            X = x0 + (x1 - x0) * cab
+            d.line([(X, ya - pist_h / 2 - 10), (X, yd + pist_h / 2 + 10)], fill=BLANCO + (240,), width=3)
+        im.alpha_composite(capa)
         return _salida(im, dt, dur)
     return fn

@@ -1,0 +1,3 @@
+timeline: timeline.json
+T1: C:\FabricaAnimaciones\videos\cod_cambios_zombies\atlas\render\T1.mp4  dur=7.80 s  global 12.50-20.30
+T2: C:\FabricaAnimaciones\videos\cod_cambios_zombies\atlas\render\T2.mp4  dur=5.90 s  global 20.30-26.20

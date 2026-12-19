@@ -1,0 +1,84 @@
+{
+ "T1": [
+  {
+   "tipo": "foto",
+   "t0": 14.559999999999999,
+   "t1": 17.76,
+   "encoge": 17.21,
+   "ancla": "nacht",
+   "imagen": "mapas/nacht_waw_aereo_4k.jpg",
+   "recorte": [
+    0.02,
+    0,
+    0.87,
+    0.84
+   ],
+   "titulo": "NACHT DER UNTOTEN",
+   "sub": "WORLD AT WAR · 2008"
+  },
+  {
+   "tipo": "etiqueta",
+   "t0": 19.279999999999998,
+   "t1": 19.79,
+   "ancla": "tapa",
+   "titulo": "LA SUPERFICIE",
+   "sub": "Nacht, rehecho",
+   "color": "ambar",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "etiqueta",
+   "t0": 19.64,
+   "t1": 20.37,
+   "ancla": "maquina",
+   "titulo": "DIE MASCHINE",
+   "sub": "BLACK OPS COLD WAR · 2020",
+   "color": "morado",
+   "lado": "der"
+  },
+  {
+   "tipo": "fuente",
+   "t0": 12.8,
+   "t1": 20.1,
+   "texto": "MINIMAPAS: BLACK OPS COLD WAR · CAPTURA: WORLD AT WAR"
+  }
+ ],
+ "T2": [
+  {
+   "tipo": "etiqueta",
+   "t0": 21.5,
+   "t1": 23.099999999999998,
+   "ancla": "fabrica",
+   "titulo": "DER RIESE",
+   "sub": "WORLD AT WAR · 2009",
+   "color": "ambar",
+   "lado": "izq"
+  },
+  {
+   "tipo": "etiqueta",
+   "t0": 23.0,
+   "t1": 24.2,
+   "ancla": "fabrica",
+   "titulo": "THE GIANT",
+   "sub": "BLACK OPS III · 2015",
+   "color": "hielo",
+   "lado": "der"
+  },
+  {
+   "tipo": "etiqueta",
+   "t0": 25.23,
+   "t1": 26.099999999999998,
+   "ancla": "palanca",
+   "titulo": "PALANCA DE LA LUZ",
+   "sub": "aquí empezaba la caja",
+   "color": "rojo",
+   "lado": "izq"
+  },
+  {
+   "tipo": "fuente",
+   "t0": 20.7,
+   "t1": 26.0,
+   "texto": "PLANO: WORLD AT WAR · DER RIESE"
+  }
+ ]
+}

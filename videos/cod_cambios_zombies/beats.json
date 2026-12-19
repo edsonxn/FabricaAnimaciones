@@ -1,0 +1,858 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.677,
+  "tipo": "video",
+  "texto": "Fuera de Shi No Numa hay un meteorito gigante. En dos mil nueve era rojo. Hoy es azul.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.677,
+  "t1": 17.21,
+  "tipo": "video",
+  "texto": "Nadie te avisó. Y no es lo único. El primer mapa de la historia, el viejo búnker de Nacht der Untoten,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.21,
+  "t1": 26.22,
+  "tipo": "video",
+  "texto": "hoy no es más que la superficie de otro mapa. La fábrica de Der Riese amaneció con nieve, y su caja ya no te espera junto a la palanca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.22,
+  "t1": 33.977,
+  "tipo": "video",
+  "texto": "Y Alcatraz perdió su puente. Lo jugaste mil veces. Pero solo una versión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.977,
+  "t1": 42.93,
+  "tipo": "video",
+  "texto": "Expediente ciento cuarenta y uno: veinte cambios que nadie anunció, y el veinte está en la máquina que más has mirado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.93,
+  "t1": 53.534,
+  "tipo": "video",
+  "texto": "Número veinte. El letrero del Pack-a-Punch. En World at War, en Der Riese, las letras de la máquina van sobre cuadrados de colores vivos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 53.534,
+  "t1": 59.959,
+  "tipo": "video",
+  "texto": "Desde Black Ops, son rombos de colores desteñidos, en todas las versiones que vinieron después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.959,
+  "t1": 67.267,
+  "tipo": "video",
+  "texto": "Es lo que miras cada vez que esperas tu arma mejorada. Lo miraste cientos de veces, y nunca lo leíste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.267,
+  "t1": 75.848,
+  "tipo": "video",
+  "texto": "Y la máquina nació justo ahí, en Der Riese: en Nacht, Verrückt y Shi No Numa, en dos mil ocho, no existía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 75.848,
+  "t1": 87.288,
+  "tipo": "video",
+  "texto": "La máquina más famosa de los Zombies se cambió el logo. Y nadie firmó la queja. En el diecinueve, la oferta del primer mapa de todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.288,
+  "t1": 95.885,
+  "tipo": "video",
+  "texto": "En el Nacht de World at War, la pared del Thompson dice mil quinientos puntos. Lo compras, y te cobra mil doscientos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.885,
+  "t1": 102.48,
+  "tipo": "video",
+  "texto": "En la versión de Black Ops lo corrigieron: el letrero y el precio, por fin, dicen lo mismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.48,
+  "t1": 111.318,
+  "tipo": "video",
+  "texto": "En la ronda uno, cada tabla que ponías en una ventana te daba diez puntos. Esos trescientos de diferencia eran treinta tablas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 111.318,
+  "t1": 119.172,
+  "tipo": "video",
+  "texto": "Era el arma de la primera pared, la que casi todos compraban. Y casi nadie miraba cuánto le descontaban.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.172,
+  "t1": 127.93,
+  "tipo": "video",
+  "texto": "Trescientos puntos de descuento, en el primer mapa de la historia. La única oferta que los Zombies te han dado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.93,
+  "t1": 137.011,
+  "tipo": "video",
+  "texto": "Número dieciocho. El mono del iPhone. En consola, el mono se lanza lejos. En los Zombies para iPhone de dos mil nueve, no:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 137.011,
+  "t1": 145.793,
+  "tipo": "video",
+  "texto": "lo activas, y se te cae a los pies. Atrae también a los perros. Y si explota, te tumba aunque tengas Juggernog.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.793,
+  "t1": 153.937,
+  "tipo": "video",
+  "texto": "Y en el Nacht del iPhone, el armario de arriba no vendía lo de siempre: vendía un lanzallamas, por dos mil puntos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.937,
+  "t1": 163.958,
+  "tipo": "video",
+  "texto": "Y en el Shi No Numa del iPhone, la Wunderwaffe no salía de la caja: se ganaba cavando una tumba. Armando dice que siempre cena con estos videos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.958,
+  "t1": 170.372,
+  "tipo": "video",
+  "texto": "Buen provecho, Armando. Pero si el mono es de iPhone, aleja el plato.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 170.372,
+  "t1": 181.168,
+  "tipo": "video",
+  "texto": "En el diecisiete, el rifle equivocado de Verrückt. El manicomio está partido en dos: armas americanas de un lado, alemanas del otro. En el juego de dos mil ocho,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.168,
+  "t1": 190.399,
+  "tipo": "video",
+  "texto": "esa pared del lado americano vendía un rifle Springfield. En la versión de Black Ops, esa misma pared vende un Kar98k.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 190.399,
+  "t1": 198.176,
+  "tipo": "video",
+  "texto": "Un rifle de cerrojo por otro, en la primera pared. Y como casi nadie compra rifles de cerrojo, casi nadie lo vio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 198.176,
+  "t1": 205.289,
+  "tipo": "video",
+  "texto": "El lado americano, armado con un rifle alemán. En un manicomio, nadie lo cuestionó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 205.289,
+  "t1": 214.121,
+  "tipo": "video",
+  "texto": "Número dieciséis. El reloj de los potenciadores. En el Nacht de dos mil ocho, cuando agarrabas un Insta-Kill o un Doble Puntos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.121,
+  "t1": 225.701,
+  "tipo": "video",
+  "texto": "el juego te ponía un temporizador con los segundos que te quedaban. En Black Ops se lo quitaron. Solo queda el icono que parpadea. Te quitaron el reloj, para que corrieras más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 225.701,
+  "t1": 231.393,
+  "tipo": "video",
+  "texto": "Y en esa misma versión, la caja de Nacht empezó a dar la Thundergun y los monos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.393,
+  "t1": 241.973,
+  "tipo": "video",
+  "texto": "Zinedine ama cómo pronuncio los mapas en alemán, y recuerda un mapa que estiraba Nacht hacia el fondo. No lo soñaste: es Die Maschine, de Cold War.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 241.973,
+  "t1": 248.788,
+  "tipo": "video",
+  "texto": "Nacht es solo su superficie. En el quince, la Deadshot de los de PC.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.788,
+  "t1": 255.347,
+  "tipo": "video",
+  "texto": "En Black Ops, la Deadshot Daiquiri cuesta mil quinientos puntos en consola. En PC, mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 255.347,
+  "t1": 266.703,
+  "tipo": "video",
+  "texto": "En PC, la bebida no te ayudaba a apuntar, así que te la dejaban más barata. Si jugaste en PC, pagaste quinientos puntos menos, y nunca supiste por qué.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.703,
+  "t1": 273.102,
+  "tipo": "video",
+  "texto": "En Black Ops 2 y en Black Ops 3, volvió a costar mil quinientos en todas las plataformas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 273.102,
+  "t1": 281.597,
+  "tipo": "video",
+  "texto": "Lo único en los Zombies con descuento por no funcionar. Número catorce. Las neveras de Die Rise.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 281.597,
+  "t1": 292.106,
+  "tipo": "video",
+  "texto": "En TranZit, una nevera te guardaba un arma para la siguiente partida, y un banco te guardaba los puntos. Die Rise salió en dos mil trece sin ninguno de los dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.106,
+  "t1": 300.614,
+  "tipo": "video",
+  "texto": "Llegaron después, con un parche: el casillero es una nevera de la sala de la luz. Y el banco, son dos regaderas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.614,
+  "t1": 306.723,
+  "tipo": "video",
+  "texto": "Mientras tanto, los puntos que tenías ahorrados en el banco de TranZit no tenían a dónde ir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 306.723,
+  "t1": 317.223,
+  "tipo": "video",
+  "texto": "Y hablando de neveras: en los mitos dijimos que la de TranZit no guardaba armas con Pack-a-Punch. Azumi nos corrigió, y tiene razón: las mejoradas sí se guardan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.223,
+  "t1": 325.43,
+  "tipo": "video",
+  "texto": "Las que no entran son las armas maravilla. Gracias, Azumi. Hasta este expediente recibió su parche.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 325.43,
+  "t1": 335.16,
+  "tipo": "video",
+  "texto": "En el trece, el Nacht que se quedó callado. En el Nacht de Black Ops, los cuatro personajes hablan sin parar, con frases de Der Riese.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.16,
+  "t1": 342.93,
+  "tipo": "video",
+  "texto": "Escúchalos tú mismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.93,
+  "t1": 355.43,
+  "tipo": "video",
+  "texto": "En la versión de Black Ops 3 son los mismos cuatro. Y no dicen ni una palabra. Por fin, un Richtofen que no dice ni una sola palabra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 355.43,
+  "t1": 363.631,
+  "tipo": "video",
+  "texto": "Número doce. La bebida que desapareció. La PhD Flopper te protegía de tus propias explosiones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 363.631,
+  "t1": 370.571,
+  "tipo": "video",
+  "texto": "Estaba en Ascension, Shangri-La y Moon de Black Ops: te tirabas de panza, y explotabas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.571,
+  "t1": 378.551,
+  "tipo": "video",
+  "texto": "En sus versiones de Black Ops 3, la máquina ya no está. En su lugar está Widow's Wine, la de las telarañas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 378.551,
+  "t1": 386.049,
+  "tipo": "video",
+  "texto": "Widow's Wine también te protege, pero a su manera: si un zombi te toca, lo atrapa en una telaraña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.049,
+  "t1": 394.861,
+  "tipo": "video",
+  "texto": "Y Double Tap, de paso, se convirtió en Double Tap dos. Cambiaron la explosión por una telaraña. Del soldado kamikaze,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 394.861,
+  "t1": 403.167,
+  "tipo": "video",
+  "texto": "a la araña. En el once, el Pack-a-Punch de la Wii. En PlayStation, Xbox y PC,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.167,
+  "t1": 414.43,
+  "tipo": "video",
+  "texto": "el arma mejorada sale con su camuflaje de siempre. En la Wii, salía pintada de amarillo y azul. Y en el Kino de la Wii había un arma en la pared que ninguna otra consola tuvo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 414.43,
+  "t1": 420.149,
+  "tipo": "video",
+  "texto": "una AUG, junto a la trampa del escenario. Costaba mil doscientos puntos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.149,
+  "t1": 430.236,
+  "tipo": "video",
+  "texto": "y la máquina del Pack-a-Punch de la Wii tenía colores más chillones que en las demás consolas. Y la Thundergun de la Wii se podía recargar a medio cargador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.236,
+  "t1": 439.563,
+  "tipo": "video",
+  "texto": "La Wii no tenía los mejores gráficos. Pero tenía la AUG. Soloalaya preguntó si podía salir en el siguiente video.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.563,
+  "t1": 446.49,
+  "tipo": "video",
+  "texto": "Petición aprobada. Este cambio, por lo menos, sí lo anunciamos. Número diez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.49,
+  "t1": 455.233,
+  "tipo": "video",
+  "texto": "Alcatraz, sin puente. Mob of the Dead, en Black Ops 2, termina en el puente Golden Gate. Su remake de Black Ops 4,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.233,
+  "t1": 466.168,
+  "tipo": "video",
+  "texto": "Blood of the Dead, lo borró entero, y dejó solo medio tejado. Era el gran escape de Alcatraz, en la noche de año nuevo de mil novecientos treinta y tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 466.168,
+  "t1": 472.833,
+  "tipo": "video",
+  "texto": "Era el puente donde se decidía el final del Easter egg. En la versión nueva no queda ni rastro de él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.833,
+  "t1": 481.506,
+  "tipo": "video",
+  "texto": "Y la Mule Kick del muelle ya no está. El muelle está destruido. Y de vez en cuando, la grúa saca su máquina del agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.506,
+  "t1": 490.43,
+  "tipo": "video",
+  "texto": "A cambio, abrieron una entrada nueva a la sala del inicio. Ahí tienes tu tercera arma. En el fondo de la bahía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.43,
+  "t1": 498.32,
+  "tipo": "video",
+  "texto": "José fue el suscriptor quinientos sesenta y siete. Sorcia fue el quinientos sesenta, y pregunta si haremos tutoriales de los Easter eggs.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 498.32,
+  "t1": 505.31,
+  "tipo": "video",
+  "texto": "Y desde Honduras llegó el quinientos cincuenta y seis. Sorcia, el único tutorial que te debo es este:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 505.31,
+  "t1": 514.81,
+  "tipo": "video",
+  "texto": "para monetizar el expediente hacen falta mil, y vamos en quinientos setenta y siete. Faltan unos cuatrocientos veinte. Paso uno, el botón rojo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 514.81,
+  "t1": 523.965,
+  "tipo": "video",
+  "texto": "No hay paso dos. En el nueve, la fábrica con nieve. Der Riese, en World at War, no tenía nieve.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 523.965,
+  "t1": 532.907,
+  "tipo": "video",
+  "texto": "Su remake de Black Ops 3, The Giant, sí. Y la caja, que siempre empezaba junto a la palanca de la luz, ahora sale donde quiere.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 532.907,
+  "t1": 541.458,
+  "tipo": "video",
+  "texto": "En Xbox One, ni la nieve llegó a tiempo: The Giant estuvo sin nevar hasta un parche de febrero de dos mil dieciséis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.458,
+  "t1": 549.299,
+  "tipo": "video",
+  "texto": "El arreglo llegó el ocho de febrero, tres meses después del lanzamiento. Las bebidas cambian de sitio en cada partida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.299,
+  "t1": 559.99,
+  "tipo": "video",
+  "texto": "Y los zombis, ahora, tienen los ojos rojos. Es la misma fábrica, ladrillo por ladrillo. Por eso casi nadie miró dos veces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 559.99,
+  "t1": 565.43,
+  "tipo": "video",
+  "texto": "Un parche para que nevara. Hasta el invierno tuvo que actualizarse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 565.43,
+  "t1": 575.457,
+  "tipo": "video",
+  "texto": "Número ocho. El apocalipsis para un jugador. En el Moon de Black Ops, el gran plan de Richtofen pedía jugar en equipo, y cumplir requisitos previos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 575.457,
+  "t1": 584.062,
+  "tipo": "video",
+  "texto": "En la versión de Black Ops 3 se puede hacer solo, y sin requisitos. Y si lo juegas solo, siempre eres Richtofen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 584.062,
+  "t1": 593.189,
+  "tipo": "video",
+  "texto": "Por primera vez, el final más grande de la saga no dependía de que tus amigos se conectaran. Era el final de la primera gran historia de los Zombies:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.189,
+  "t1": 600.975,
+  "tipo": "video",
+  "texto": "la Tierra en llamas, vista desde la Luna. En dos mil once, para destruir la Tierra necesitabas tres amigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 600.975,
+  "t1": 609.431,
+  "tipo": "video",
+  "texto": "En dos mil diecisiete, bastabas tú. En el siete, el Pentágono cambió de ronda especial.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 609.431,
+  "t1": 619.193,
+  "tipo": "video",
+  "texto": "En Five, la ronda especial era la del ladrón del Pentágono, que te robaba el arma. Hace unos expedientes te dijimos que Five nunca tuvo perros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.193,
+  "t1": 627.213,
+  "tipo": "video",
+  "texto": "En su remake de Black Ops 4, Classified, el ladrón ya no está. Llegan los perros. Y el edificio creció:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 627.213,
+  "t1": 635.491,
+  "tipo": "video",
+  "texto": "archivos, oficinas, y una sala de servidores. Y las ventanas del laboratorio ya no se abren al dar la luz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 635.491,
+  "t1": 645.652,
+  "tipo": "video",
+  "texto": "Y no era el primer parche silencioso de Five: en el cuarto del Pack-a-Punch, una revista con el gorila de Dead Ops Arcade quedó tapada por otra, con el cohete de Ascension.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.652,
+  "t1": 652.93,
+  "tipo": "video",
+  "texto": "Siete años después, al Pentágono le llegaron los perros. Y al ladrón, el despido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 652.93,
+  "t1": 662.869,
+  "tipo": "video",
+  "texto": "Número seis. Call of the Dead, ya sin estrellas de cine. En el primer Black Ops, al mapa Call of the Dead lo juegan cuatro actores famosos de Hollywood,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.869,
+  "t1": 671.765,
+  "tipo": "video",
+  "texto": "con el zombi de George Romero de jefe. En la versión para celular de dos mil doce, los actores desaparecen, y juegas con los cuatro de siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 671.765,
+  "t1": 679.505,
+  "tipo": "video",
+  "texto": "Los cuatro de siempre: Dempsey, Nikolai, Takeo y Richtofen. Y el mapa también cambió un poco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 679.505,
+  "t1": 687.174,
+  "tipo": "video",
+  "texto": "Se llamó la versión del director. Y sin los actores, también desapareció su Easter egg. George sí se quedó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.174,
+  "t1": 697.287,
+  "tipo": "video",
+  "texto": "El presupuesto alcanzó para el zombi. Para los actores, no. En el cinco, el arma maravilla que te robaba la vida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.287,
+  "t1": 705.807,
+  "tipo": "video",
+  "texto": "En el Der Riese de World at War, si la descarga de tu propia Wunderwaffe te alcanzaba, un error te quitaba el efecto del Juggernog para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.807,
+  "t1": 715.039,
+  "tipo": "video",
+  "texto": "El icono seguía en pantalla. La vida extra, no. Y nadie lo notaba, porque el icono te decía que seguías protegido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 715.039,
+  "t1": 722.516,
+  "tipo": "video",
+  "texto": "En Black Ops lo arreglaron. Y de paso, la Wunderwaffe mejorada dejó sus circuitos rojos, y salió dorada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 722.516,
+  "t1": 728.873,
+  "tipo": "video",
+  "texto": "Mientras tanto, en World at War, morías de dos golpes, y le echabas la culpa a tu puntería.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.873,
+  "t1": 738.745,
+  "tipo": "video",
+  "texto": "Dos mil quinientos puntos de Juggernog, convertidos en una calcomanía. Número cuatro. El Kino del iPhone.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 738.745,
+  "t1": 748.782,
+  "tipo": "video",
+  "texto": "Black Ops Zombies para iPhone salió en dos mil once con Kino der Toten, y sin Ray Gun. La Ray Gun llegó dos meses después, con una actualización.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 748.782,
+  "t1": 756.56,
+  "tipo": "video",
+  "texto": "Con esa misma actualización llegaron también los monos, y la escopeta Spas doce. Y la actualización trajo algo más:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 756.56,
+  "t1": 763.257,
+  "tipo": "video",
+  "texto": "puntos que se compraban con dinero real, para abrir puertas, comprar bebidas, o revivir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.257,
+  "t1": 771.847,
+  "tipo": "video",
+  "texto": "En el iPhone, además, no había límite de bebidas. Y la Thundergun no mandaba a volar a los zombis: los hacía ceniza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 771.847,
+  "t1": 780.987,
+  "tipo": "video",
+  "texto": "El primer Zombies donde la ronda cien se pagaba en el banco. En el de verdad. En el tres, el meteorito del principio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 780.987,
+  "t1": 792.177,
+  "tipo": "video",
+  "texto": "Fuera de Shi No Numa, junto al camino al almacén, hay un meteorito gigante de Elemento ciento quince. Tanto en World at War como en el primer Black Ops, la piedra es roja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.177,
+  "t1": 797.697,
+  "tipo": "video",
+  "texto": "En la versión de Black Ops 3 es azul. Igual que el fragmento que sale en la intro de Origins:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 797.697,
+  "t1": 806.918,
+  "tipo": "video",
+  "texto": "el remake cambió la piedra para que encajara con la historia nueva. Cuatro años antes, Origins había enseñado el Elemento ciento quince en azul.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 806.918,
+  "t1": 815.225,
+  "tipo": "video",
+  "texto": "Y el meteorito de Shi No Numa se quedó del color equivocado. Cuando la historia no cuadra, se pinta la piedra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 815.225,
+  "t1": 822.676,
+  "tipo": "video",
+  "texto": "Número dos. Los Zombies del DS. Black Ops también salió en Nintendo DS. Y tenía Zombies.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 822.676,
+  "t1": 834.593,
+  "tipo": "video",
+  "texto": "Pero con cuatro mapas que no existen en ningún otro Call of Duty: una casa, un mirador, un templo y unas instalaciones. En consola, la partida empieza con la pistola de siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 834.593,
+  "t1": 841.876,
+  "tipo": "video",
+  "texto": "En el DS, con una Makarov, y nada más. Sin bebidas, sin Pack-a-Punch y sin armas maravilla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 841.876,
+  "t1": 850.736,
+  "tipo": "video",
+  "texto": "Empiezas con una Makarov, y los zombis te matan de un golpe, desde la ronda uno. Lo hizo otro estudio, con el mismo nombre en la caja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 850.736,
+  "t1": 859.019,
+  "tipo": "video",
+  "texto": "Y casi nadie lo jugó. El Zombies más difícil de la saga cabía en un bolsillo. Y el número uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 859.019,
+  "t1": 867.64,
+  "tipo": "video",
+  "texto": "El nombre del modo. La intro del primer mapa, en World at War, terminaba con el título del modo: Nazi Zombies.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 867.64,
+  "t1": 876.388,
+  "tipo": "video",
+  "texto": "Así se llamó en dos mil ocho. En la versión de Black Ops 3, de dos mil diecisiete, la misma intro dice: Call of Duty Zombies.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 876.388,
+  "t1": 882.409,
+  "tipo": "video",
+  "texto": "Y en los ocho mapas remasterizados se borraron la palabra, las banderas y los símbolos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 882.409,
+  "t1": 894.01,
+  "tipo": "video",
+  "texto": "En su lugar quedaron cruces de hierro y emblemas del ejército alemán. Y no era la primera vez: el Kino del iPhone ya había cambiado esos símbolos por águilas en dos mil once.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 894.01,
+  "t1": 901.031,
+  "tipo": "video",
+  "texto": "Solo se salvaron dos cosas: la ficha de misión de Verrückt, y la radio que la lee. Los zombis son los mismos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 901.031,
+  "t1": 912.134,
+  "tipo": "video",
+  "texto": "Solo les cambiaron el uniforme, y el apellido. Si quieres más, aquí tienes los veinte efectos Mandela de los Zombies. Y si te suscribes, deja tu número abajo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 912.134,
+  "t1": 919.375,
+  "tipo": "video",
+  "texto": "faltan unos cuatrocientos veinte. Expediente cerrado. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

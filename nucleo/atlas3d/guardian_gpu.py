@@ -18,6 +18,9 @@ Qué es «un trabajo de GPU»:
   python nucleo/atlas3d/guardian_gpu.py --estado   qué tiene congelado ahora
   python nucleo/atlas3d/guardian_gpu.py --soltar   descongela todo y sale (emergencia)
 
+ABRAZO MORTAL (19-dic): si el dueño de la GPU pasa 5 min sin gastar CPU mientras hay otros trabajos de GPU (congelados o
+por congelar), esos quedan exentos y se sueltan: el dueño los está esperando. Queda «ABRAZO MORTAL» en guardian.log.
+
 Estado en nucleo/datos/maquina/guardian.json (lo que está congelado) y bitácora en guardian.log.
 """
 import json
@@ -38,6 +41,8 @@ ESTADO = os.path.join(MAQ, "guardian.json")
 LOG = os.path.join(MAQ, "guardian.log")
 PIDF = os.path.join(MAQ, "guardian.pid")
 CADA_S = 8
+QUIETO_S = 300          # 19-dic: el dueño de la GPU que pasa 5 min sin gastar CPU está esperando a otro (abrazo mortal)
+QUIETO_CPU = 3.0        # segundos de CPU de todo su árbol en esa ventana que cuentan como «quieto»
 SONDEOS = re.compile(r"^(powershell|pwsh|conhost)(\.exe)?$", re.I)   # lo que un turno en espera lanza para mirar
 
 
@@ -179,6 +184,55 @@ def suspender(pids, congelar=True):
     return hechos
 
 
+def cpu_de(pids):
+    tot = 0.0
+    for p in pids:
+        try:
+            c = psutil.Process(p).cpu_times()
+            tot += c.user + c.system
+        except (psutil.Error, OSError):
+            pass
+    return tot
+
+
+def vigia_abrazo(st, trab, dueno, seco=False):
+    """19-dic-2026 (jch_qc_antojos, 30 min atorado; pedido del usuario: «mete un guardián también para esas cosas»).
+    ABRAZO MORTAL: el dueño de la GPU espera a un trabajo que el guardián le congeló (un script de su turno lanzó otro
+    video sin turno y luego se queda esperando el candado de voz que tiene ese congelado). Si el dueño pasa QUIETO_S sin
+    gastar CPU y hay otros trabajos de GPU, esos quedan EXENTOS (se descongelan y no se vuelven a congelar) mientras el
+    dueño siga siendo el mismo. Devuelve {str(pid): arranque} exentos."""
+    v = st.setdefault("vigia", {})
+    ex = st.setdefault("exentos", {})
+    ahora = time.time()
+    clave = f"{dueno}:{trab[dueno]['arranque']:.0f}"
+    cpu = cpu_de(trab[dueno]["pids"])
+    if v.get("dueno") != clave:                            # dueño nuevo: ventana nueva y nadie exento
+        v.clear()
+        v.update(dueno=clave, cpu=cpu, t=ahora)
+        ex.clear()
+    for k in [k for k in ex if int(k) not in trab or abs(trab[int(k)]["arranque"] - ex[k]) > 1]:
+        del ex[k]                                          # exentos que ya terminaron
+    otros = [r for r in trab if r != dueno and str(r) not in ex]
+    if v.get("abrazo") and otros and not seco:             # abrazo en curso: los pasos nuevos tampoco se congelan
+        for r in otros:
+            ex[str(r)] = trab[r]["arranque"]
+            log(f"ABRAZO sigue ({trab[dueno]['yo'] or dueno} quieto) → exento {trab[r]['yo'] or r}: {trab[r]['desc'][:100]}")
+        otros = []
+    if ahora - v["t"] >= QUIETO_S:
+        quieto = cpu - v["cpu"] < QUIETO_CPU
+        if not seco:
+            v["abrazo"] = quieto and (bool(otros) or bool(ex))
+        if quieto and otros:
+            for r in otros:
+                if not seco:
+                    ex[str(r)] = trab[r]["arranque"]
+                log(f"{'[seco] ' if seco else ''}ABRAZO MORTAL: {trab[dueno]['yo'] or dueno} lleva "
+                    f"{(ahora - v['t']) / 60:.0f} min sin gastar CPU ({cpu - v['cpu']:.1f} s) → exento "
+                    f"{trab[r]['yo'] or r}: {trab[r]['desc'][:100]}")
+        v.update(cpu=cpu, t=ahora)
+    return ex
+
+
 def vuelta(st, seco=False):
     trab = foto()
     cong = st["congelados"]
@@ -197,9 +251,11 @@ def vuelta(st, seco=False):
     if trab:                                               # la GPU es del que llegó ANTES a la fila; los demás, congelados
         prio = turno.prioritarios()                        # 10-dic: video con prioridad (prioridad.json) primero
         dueno = min(trab, key=lambda r: (turno.rango(trab[r]["yo"], prio), trab[r]["inicio_fila"], trab[r]["arranque"]))
-        acciones = [("congelar", r) for r in activos if r != dueno]
-        if str(dueno) in cong:
-            acciones.append(("soltar", dueno))
+        exentos = vigia_abrazo(st, trab, dueno, seco)
+        acciones = [("congelar", r) for r in activos if r != dueno and str(r) not in exentos]
+        for r in [dueno] + [int(k) for k in exentos]:
+            if str(r) in cong and r in trab:
+                acciones.append(("soltar", r))
     for acc, r in acciones:
         t = trab[r]
         quien = t["yo"] or "sin turno"

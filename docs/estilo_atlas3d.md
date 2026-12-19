@@ -54,7 +54,7 @@
 > → **Interfaz fija del video (una pieza que vive todo el video, no se recicla):** barra de capítulos arriba a la derecha que avanza, pestaña del capítulo arriba a la izquierda y la cintilla de fuente; cada actualización con una animación distinta (U19).
 > → **Transiciones siempre suaves y cada una distinta:** desenfoque + alejamiento, papel que se quema y deja salir el 3D, revelado radial, relevo de losas…; nunca corte seco entre tomas de mapa.
 > → **Densidad:** un elemento nuevo cada 2-3 s (cada 1-2 s en el primer minuto).
-> → **Acabado 3D:** sombras de contacto + SSAO (`ajustarSol()`, como la demo del cráter de arcilla) en TODA toma con modelos; se mira en la hoja antes de renderizar.
+> → **Acabado 3D:** sombras de contacto + SSAO (`ajustarSol()`, como la demo del cráter de arcilla) en TODA toma con modelos; se mira en la hoja antes de renderizar. Desde el 19-dic la caja de sombra sigue la HUELLA de la cámara y no se corta al alejar (§8.21).
 > → **Piezas que faltan en el kit (se construyen cuando la toma las pide y se suman a §8.13):** medallón que cambia de estado o de imagen · lista que se tacha · página escaneada con resaltado progresivo · documento que se minimiza a la esquina · zona que cambia de color · contorno de subzona · modelo que se derrumba · minis que corren siguiendo la ruta · puntos que se esparcen · portada u objeto-fuente de pie · cuadro 3D colgado en la escena · preguntas que se escriben una tras otra.
 > → **Diferencia con la referencia (decisión nuestra):** ellos repiten formatos (ventana de PNJ 3 veces, placa de capítulo 3, medallones muchas) cambiando contenido; nosotros NO (U19): cada aparición cambia de forma. Cuesta más tiempo por video y se asume.
 >
@@ -1033,6 +1033,26 @@ Hoja §8.18 de cada toma con vehículos: de frente o 3/4, apoyado, dentro de cua
 4. Opciones NUEVAS de capas (solo actúan si la pieza las pide; sin ellas todo se ve igual que antes): `grito_onda` → `viaje` (fracción del
    camino que recorre cada palabra, def. 1), `alzaPal` (cuánto sube sobre la onda, def. 1), `relevo` (cada palabra se apaga al salir la
    siguiente); `barra_aguante` → `muerde=0` (sin tramo rojo: «no gasta aguante» no puede verse como gasto).
+
+### 8.21 SOMBRAS QUE NO SE CORTAN AL ALEJAR: caja de sombra por HUELLA (19-dic-2026; el usuario: «cuando alejamos la cámara desaparecen»)
+- **Causa:** `ajustarSol()` (8-dic) ponía un CUADRADO de ±0,95 × dist (14-115 u) centrado donde el rayo del centro del cuadro toca
+  el suelo. En plano bajo o inclinado, lo que se ve al fondo cae fuera del cuadrado y ahí la sombra se corta en seco (las terrazas
+  de la colina del fondo, a pleno sol). Sin `ambientacion` quedaba la caja fija ±70 del arranque.
+- **Ahora (`ajustarSolHuella`, atlas.js, TODA toma):** cada cuadro, 17 rayos por el borde del cuadro + centro contra el suelo
+  (`y = 0`), con tope `lejos` = máx(80, 6 × dist) para los que miran al horizonte → HUELLA; se pasa al espacio del sol (marco fijo
+  al mundo, sol a 2000 u mirando al origen) y se RECORTA a las cajas de lo que proyecta sombra (mallas visibles con `castShadow`,
+  caja local cacheada; las InstancedMesh se recalculan si cambian sus instancias) → en planos lejanos cubre el mapa entero sin gastar
+  texeles en el vacío. near/far = lo que proyecta + el suelo bajo la caja (un receptor más allá de `far` three lo pinta iluminado).
+  Bordes a una rejilla del mundo (sin temblor con la cámara casi quieta). `shadow.bias` se reescala al rango near-far para que en el
+  mundo valga lo mismo que antes (sin sombras despegadas).
+- **Medido (19-dic):** `mc_herobrine` T7 a 9 s (dist 21, cámara baja mirando la colina): antes el fondo sin sombras, después con
+  ellas (`previews/atlas_sombra_huella_antes_despues.jpg`, arriba antes, abajo después); a 13,6 s (dist 3,7) y en las vistas de mapa
+  los cuadros son idénticos píxel a píxel; `tes_builds_trampa` at_p8 (Skyrim, dist 13-89) sin cambio visible. Hoja:
+  `previews/atlas_sombra_huella_hoja_mc.jpg`.
+- **Opciones:** `"sombra": "fija"` = la luz de antes del 19-dic, para RE-RENDERIZAR TRAMOS de tomas ya renderizadas sin que cambie
+  la luz a mitad del video · `"sombra": {"min": 6, "lejos": 120, "suelo": 0}` = media caja mínima, tope de lejanía, altura del suelo
+  (mundos voxel muy altos: `suelo` a la altura media del terreno) · `false` = sin ajuste (chequeo da ERROR en 3D).
+- **Revisar:** `render.py --cuadros` imprime `sombra=[ancho, alto, profundidad, dist]` de la caja en cada cuadro.
 
 ## 9. ADAPTACIÓN A OTRO JUEGO: FALLOUT (PIP-BOY) — demo `videos/_atlas_yermo/` (2-dic-2026)
 Demo de 2:15 para Radio Yermo, NO subida: «Fallout 3 nació de un mapa». La receta del kit se queda igual:

@@ -5672,8 +5672,78 @@ function capaAmbiente(c) {
 // a la distancia (±0,95 × dist, entre 14 y 115): a dist 30 la sombra es 4-8 veces más nítida. Con ambientación o E.sombra
 // ({min, max, k}); sin ellas, como antes (las tomas viejas no cambian si se re-renderiza un tramo).
 const _rcSol = new THREE.Raycaster(), _plSol = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), _fcSol = new THREE.Vector3(), _dSol = new THREE.Vector3();
+// SOMBRA POR HUELLA (19-dic, el usuario: «cuando alejamos la cámara [las sombras] desaparecen»): el cuadrado de ±0,95 × dist
+// (tope 115) no cubría lo que se ve del suelo con la cámara lejos o inclinada (sobre todo el fondo del cuadro) y ahí se cortaba la
+// sombra en seco. Ahora, cada cuadro: (1) rayos por el borde del cuadro (5 por lado + centro) contra el suelo, con tope de lejanía
+// (`lejos`, def. máx(80, 6 × dist)) para los que miran al horizonte = HUELLA; (2) se lleva al espacio de la luz (ortográfica, marco
+// FIJO al mundo: el sol en dir × 2000 mirando al origen) y se recorta a lo que proyecta sombra de verdad (cajas de las mallas
+// visibles con castShadow): fuera de ellas no hay sombra que pintar y así no se gastan texeles; (3) near/far con todo lo que
+// proyecta (lo alto que queda entre el sol y la huella cuenta); (4) bordes redondeados a una rejilla del mundo → si la cámara se mueve
+// poco la caja no cambia (sin temblor). De cerca la huella es chica = tan nítida como antes; de lejos cubre el mapa entero.
+// `E.sombra: 'fija'` = la luz de antes del 19-dic (cuadrado 8-dic con ambientación, ±70 fija sin ella): para re-renderizar tramos de
+// tomas viejas sin cambiarles la luz. `E.sombra: {min, lejos}` afina (media caja mínima, tope de lejanía); `false` = sin ajuste.
+const _camL = new THREE.OrthographicCamera(), _ptL = new THREE.Vector3(), _bxL = new THREE.Box3(), _bxW = new THREE.Box3(), _ndcL = [];
+for (let i = 0; i <= 4; i++) { const u = -1 + i / 2; _ndcL.push([u, -1], [u, 1], [-1, u], [1, u]); } _ndcL.push([0, 0]);
+function _cajaLocal(o) {   // caja local cacheada por malla; se rehace si cambia su geometría o sus instancias
+  const g = o.geometry; if (!g || !g.attributes || !g.attributes.position) return null;
+  const v = g.attributes.position.version + (o.isInstancedMesh ? o.instanceMatrix.version * 1e6 + o.count * 1e3 : 0) + (g.id * 1e-6);
+  if (o._sbV !== v || !o._sbB) {
+    if (o.isInstancedMesh) { if (o.count === 0) return null; o.computeBoundingBox(); o._sbB = o.boundingBox.clone(); }
+    else { g.computeBoundingBox(); o._sbB = g.boundingBox.clone(); if (o.isSkinnedMesh) o._sbB.expandByScalar(o._sbB.getSize(_ptL).length() * .25); }
+    o._sbV = v;
+  }
+  return o._sbB;
+}
+function ajustarSolHuella(S) {
+  camera.updateMatrixWorld();
+  const [sx, sy, sz] = E.sol || [-40, 70, -30]; _dSol.set(sx, sy, sz).normalize();
+  const D = 2000; sol.position.copy(_dSol).multiplyScalar(D); sol.target.position.set(0, 0, 0); sol.updateMatrixWorld(); sol.target.updateMatrixWorld();
+  _camL.position.copy(sol.position); _camL.lookAt(0, 0, 0); _camL.updateMatrixWorld(); const VL = _camL.matrixWorldInverse;
+  // (1) huella de la cámara en el suelo, en espacio de luz
+  const lejos = S.lejos ?? Math.max(80, 6 * distFoco), yS = S.suelo ?? 0; _plSol.constant = -yS;
+  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+  for (const [u, v] of _ndcL) {
+    _rcSol.setFromCamera({ x: u, y: v }, camera); const r = _rcSol.ray;
+    const hit = r.intersectPlane(_plSol, _ptL), dd = hit ? hit.distanceTo(r.origin) : Infinity;
+    if (!hit || dd > lejos) { r.at(lejos, _ptL); _ptL.y = yS; }
+    _ptL.applyMatrix4(VL); x0 = Math.min(x0, _ptL.x); x1 = Math.max(x1, _ptL.x); y0 = Math.min(y0, _ptL.y); y1 = Math.max(y1, _ptL.y);
+  }
+  // (2) lo que proyecta sombra, en espacio de luz
+  _bxL.makeEmpty();
+  scene.traverseVisible(o => {
+    if (!o.castShadow || !(o.isMesh || o.isInstancedMesh)) return; const b = _cajaLocal(o); if (!b || b.isEmpty()) return;
+    _bxW.copy(b).applyMatrix4(o.matrixWorld).applyMatrix4(VL); _bxL.union(_bxW);
+  });
+  const m = 2;
+  if (!_bxL.isEmpty()) { x0 = Math.max(x0, _bxL.min.x - m); x1 = Math.min(x1, _bxL.max.x + m); y0 = Math.max(y0, _bxL.min.y - m); y1 = Math.min(y1, _bxL.max.y + m); }
+  // media caja mínima (de cerca sigue nítida, nunca un punto)
+  const hMin = S.min ?? 6, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  if (!(x1 - x0 >= 2 * hMin)) { x0 = cx - hMin; x1 = cx + hMin; } if (!(y1 - y0 >= 2 * hMin)) { y0 = cy - hMin; y1 = cy + hMin; }
+  // (4) rejilla del mundo: la caja solo cambia a saltos (sin temblor con la cámara casi quieta)
+  const q = Math.pow(2, Math.ceil(Math.log2(Math.max(x1 - x0, y1 - y0) / 64)));
+  x0 = Math.floor(x0 / q) * q; x1 = Math.ceil(x1 / q) * q; y0 = Math.floor(y0 / q) * q; y1 = Math.ceil(y1 / q) * q;
+  // (3) profundidad: todo lo que proyecta + el suelo bajo la caja (un receptor más allá de far queda «fuera» del frustum y three
+  // lo pinta iluminado aunque tenga algo encima). El suelo es plano: su profundidad en cada esquina sale de una recta.
+  let zN = 1e9, zF = -1e9; const MW = _camL.matrixWorld;
+  for (const [x, y] of [[x0, y0], [x0, y1], [x1, y0], [x1, y1]]) {
+    const ya = _ptL.set(x, y, 0).applyMatrix4(MW).y, yb = _ptL.set(x, y, -1).applyMatrix4(MW).y;
+    const t = Math.abs(yb - ya) > 1e-6 ? (yS - ya) / (yb - ya) : D; zN = Math.min(zN, t); zF = Math.max(zF, t);
+  }
+  zN -= 20; zF += 20;
+  if (!_bxL.isEmpty()) { zN = Math.min(zN, -_bxL.max.z - 10); zF = Math.max(zF, -_bxL.min.z + 10); }
+  const sc = sol.shadow.camera, n = Math.max(1, zN);
+  // bias en profundidad normalizada: se reescala para que en el mundo valga lo mismo que con el rango de antes (1-340)
+  if (sol._biasMundo === undefined) sol._biasMundo = sol.shadow.bias * 339;
+  sol.shadow.bias = sol._biasMundo / Math.max(zF - n, 1);
+  if (sc.left !== x0 || sc.right !== x1 || sc.bottom !== y0 || sc.top !== y1 || sc.near !== n || sc.far !== zF) {
+    Object.assign(sc, { left: x0, right: x1, top: y1, bottom: y0, near: n, far: zF }); sc.updateProjectionMatrix();
+  }
+  window._sombraCaja = [x1 - x0, y1 - y0, zF - n, distFoco];   // para revisar: ancho y alto de la caja (u), rango de profundidad
+}
 function ajustarSol() {
-  if (!(E.ambientacion || E.sombra) || E.sombra === false || E._escritorio) return;
+  if (E.sombra === false || E._escritorio) return;
+  if (E.sombra !== 'fija') return ajustarSolHuella(typeof E.sombra === 'object' && E.sombra ? E.sombra : {});
+  if (!E.ambientacion) return;   // 'fija' sin ambientación = la caja ±70 del arranque, como antes
   camera.updateMatrixWorld(); _rcSol.setFromCamera({ x: 0, y: 0 }, camera);
   if (!_rcSol.ray.intersectPlane(_plSol, _fcSol)) _fcSol.set(camera.position.x, 0, camera.position.z);
   const S = typeof E.sombra === 'object' ? E.sombra : {};

@@ -68,7 +68,8 @@ def main():
                 d = pg.evaluate("t => window.cuadro(t)", t)
                 ruta = os.path.join(destino, f"a3d_{os.path.splitext(os.path.basename(toma))[0]}_{t:05.2f}.{'png' if png else 'jpg'}")
                 open(ruta, "wb").write(base64.b64decode(d.split(",", 1)[1]))
-                print(ruta)
+                caja = pg.evaluate("window._sombraCaja || null")      # caja de sombra (ancho, alto, profundidad, dist) para revisar
+                print(ruta, f"sombra={[round(x, 1) for x in caja]}" if caja else "")
             b.close(); s.shutdown(); return
         de, hasta = E.get("de", 0), E["a"]
         n = int(round((hasta - de) * fps))

@@ -316,6 +316,13 @@ En qué trabajan la CPU y la GPU, qué espera turno y cuánto tarda cada cosa, d
   `/v2/maquina.js`, servidos por `panel_v2.get`) · `nucleo/panel_maquina.js` (la vista; inyecta su propio CSS) · en
   `panel.html`: la tira `#maq-mini` (visible en todas las pestañas; clic = abre la pestaña) y la pestaña `#vista-maq`.
   **Sin reiniciar el panel:** `panel_v2` recarga `maquina.py` cuando cambia su fecha, y el `.js` se lee en cada carga.
+- **🙈 Ocultar trabajos (18-dic, el usuario: «quiero la opción de ocultar procesos como ese de guardián»):** cada tarjeta de
+  «Trabajando ahora» trae «🙈 Ocultar» (acción `ocultar_trab` en `/api/v2/maquina/accion`): solo esconde la tarjeta, el
+  proceso sigue igual. Lista en `nucleo/datos/maquina/maquina_trab_ocultos.json` ({id: etiqueta}; los agrupados por nombre,
+  como `guardian_gpu.py`, conservan su id aunque reinicien). Junto al título sale «👁 N ocultos» → los muestra otra vez
+  (`mostrar_trab` con `todos`). Ese día se ocultó el guardián y se cerró un `python -m tts_gen` HUÉRFANO de
+  `jch_qc_negocios` (suspendido desde las 9:15, padre muerto, el video ya tenía su MASTER): una tarjeta con horas de
+  «tarda más de lo normal» y 0 % de CPU/GPU = revisar si su proceso sigue vivo y de quién es antes de esperar.
 - **Medición:** un hilo (`maquina-monitor`) cada 2 s si alguien mira y 5 s si no. Un «trabajo» = proceso de la fábrica
   (python, ffmpeg, yt-dlp, node, blender, realesrgan) cuyo padre no lo es, más todos sus hijos; su tipo sale de la línea de
   comandos (`TIPOS`: voz, selección, idioma, Whisper, render, montaje, fx, mezcla, final, reescalado, descargas…) y el video

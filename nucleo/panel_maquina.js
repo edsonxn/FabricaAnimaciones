@@ -621,7 +621,7 @@ vista.innerHTML = `<div class="mq">
     <div class="caja"><h3>¿Quién usa la GPU?</h3><div class="mq-barra" id="mq-rep-gpu"></div><div class="mq-ley" id="mq-ley-gpu"></div></div>
   </section>
   <div class="mq-cols">
-    <section class="caja"><h3>Trabajando ahora <span class="n" id="mq-nt">0</span></h3><div class="mq-lista" id="mq-trab"></div></section>
+    <section class="caja"><h3>Trabajando ahora <span class="n" id="mq-nt">0</span> <button id="mq-toc" hidden title="Ver otra vez los trabajos ocultos" style="font-size:.7em;margin-left:.6em;background:none;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:1px 9px;cursor:pointer"></button></h3><div class="mq-lista" id="mq-trab"></div></section>
     <section class="caja"><h3>En cola <span class="n" id="mq-nc">0</span></h3><div id="mq-fin"></div><div class="mq-lista mq-cinta" id="mq-cola"></div>
       <div class="mq-nota">La cola sale de <b>turno.py</b> (comandos que esperan la GPU) y de <b>fab.py voz/seleccionar</b> esperando el candado de voz. Las horas se recalculan en cada lectura: «medido» = avance real; «≈» = lo que tardó lo mismo antes; «a ojo» = aún sin historial.</div></section>
   </div>
@@ -858,6 +858,10 @@ function reparto(k, d) {
 function trabajos(d) {
   const tr = d.trabajos || [];
   set($("mq-nt"), null, String(tr.length));
+  const toc = $("mq-toc"), noc = (d.trab_ocultos || []).length;   // 18-dic: trabajos escondidos con 🙈
+  if (toc) { toc.hidden = !noc; toc.textContent = `👁 ${noc} oculto${noc === 1 ? "" : "s"}`;
+    toc.title = "Mostrar otra vez: " + (d.trab_ocultos || []).map(x => x.etiqueta).join(", ");
+    if (!toc._on) { toc._on = 1; toc.addEventListener("click", () => { const b = document.createElement("button"); b.dataset.a = "mostrar_trab"; b.dataset.ids = "todos"; accionMq(b); }); } }
   const cont = $("mq-trab");
   let v = cont.querySelector(".mq-vacio");
   if (!tr.length && !v) { v = document.createElement("div"); v.className = "mq-vacio"; v.innerHTML = `<span class="z">😴</span><br>Nada de la fábrica corriendo ahora.`; }
@@ -1781,7 +1785,8 @@ function botones(j) {
   return `<button data-a="${j.prio ? "normal" : "prioridad"}" data-ids="${ids}" class="${j.prio ? "on" : ""}" title="${j.prio ? "Quitar la prioridad: todos vuelven a compartir por igual" :
     "Este trabajo va primero: sube su prioridad y baja la de los demás trabajos de la fábrica (el panel, las sesiones y tus programas no se tocan). Se quita sola cuando termina."}">${j.prio ? "⚡ Con prioridad · quitar" : "⚡ Darle prioridad"}</button>` +
     `<button data-a="${j.pausado ? "seguir" : "pausar"}" data-ids="${ids}" class="${j.pausado ? "on" : ""}" title="${j.pausado ? "Que siga trabajando donde se quedó" :
-    "Congela este trabajo (no gasta CPU ni GPU) para que otro termine antes; sigue ocupando su RAM y VRAM. Si tiene el turno de la GPU, los que esperan siguen esperando."}">${j.pausado ? "▶ Seguir" : "⏸ Pausar"}</button>`;
+    "Congela este trabajo (no gasta CPU ni GPU) para que otro termine antes; sigue ocupando su RAM y VRAM. Si tiene el turno de la GPU, los que esperan siguen esperando."}">${j.pausado ? "▶ Seguir" : "⏸ Pausar"}</button>` +
+    `<button data-a="ocultar_trab" data-ids="${esc(j.id)}" title="Esconde esta tarjeta de «Trabajando ahora» (el proceso sigue corriendo igual). Se vuelve a ver con 👁 junto al título.">🙈 Ocultar</button>`;
 }
 async function accionMq(b) {
   if (b.dataset.a === "pausar" && !confirm("¿Pausar este trabajo? Se congela donde va y sigue con ▶ Seguir.")) return;

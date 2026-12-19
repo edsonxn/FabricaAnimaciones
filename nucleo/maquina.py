@@ -873,6 +873,14 @@ def visual_estado():
 # Pedido del usuario: ocultar (NO cerrar) las sesiones sin nada pendiente suyo, a mano o con «🧹 Limpiar». Se guarda
 # {id: hora de su última actividad al ocultarla}; si la sesión trabaja otra vez o escribe algo nuevo, vuelve a salir sola.
 OCULTAS = os.path.join(DATOS, "maquina_ocultas.json")
+TRAB_OCULTOS = os.path.join(DATOS, "maquina_trab_ocultos.json")   # 18-dic (Edson): trabajos que no quiere ver (guardian_gpu…)
+
+
+def _trab_ocultos():
+    try:
+        return json.load(open(TRAB_OCULTOS, encoding="utf-8")) or {}
+    except (OSError, ValueError):
+        return {}
 
 
 def _ocultas(st):
@@ -1442,6 +1450,20 @@ def accion(acc, ids):
         for nm, nv in (("inicio_cpu", 0), ("inicio_gpu", 0), ("fin_cpu", 0), ("fin_gpu", 0), ("todo_listo", 0)):
             _sonar(nm, nv)
         return dict(ok=True, msg="Inicio CPU · inicio GPU · fin CPU · fin GPU · todo listo")
+    if acc in ("ocultar_trab", "mostrar_trab"):          # 18-dic: solo esconde la tarjeta; el proceso sigue igual
+        oc = _trab_ocultos()
+        if acc == "mostrar_trab" and ids == ["todos"]:
+            oc = {}
+        for i in ids:
+            if acc == "ocultar_trab":
+                ult = (st.get("resp") or (None, None, None))[2]
+                oc[i] = next((t["etiqueta"] for t in (ult or {}).get("trabajos", []) if t.get("id") == i), i)
+            else:
+                oc.pop(i, None)
+        os.makedirs(DATOS, exist_ok=True)
+        json.dump(oc, open(TRAB_OCULTOS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        st["resp"] = (None, None, None)
+        return dict(ok=True, msg="Oculto: no se ve en «Trabajando ahora» (sigue corriendo)" if acc == "ocultar_trab" else "Se ve otra vez")
     miem = st.get("miembros") or {}
     ids = [i for i in ids if i in miem] if acc != "normal" else ids
     if acc == "normal":
@@ -2185,10 +2207,13 @@ def datos(desde=0.0, hist=False, mini=False):
         t["en_turno"] = any(tt.get("_corre") == t["id"] for tt in u["turnos"])
     trabajos = _agrupar(trabajos)
     trabajos.sort(key=lambda t: (-(t["gpu"] + t["cpu"]), t["ini"]))
+    _oc = _trab_ocultos()
+    trab_ocultos = [dict(id=t["id"], etiqueta=t["etiqueta"], video=t.get("video")) for t in trabajos if t["id"] in _oc]
+    trabajos = [t for t in trabajos if t["id"] not in _oc]
     fin_todo = max([c["fin"] for c in cola] + [t["eta_fin"] or 0 for t in trabajos] + [0]) or None
     serie = [x for x in st["serie"] if x[0] > desde][-900:]
     d = dict(t=u["t"], ahora=ahora, ncpu=u["ncpu"], cpu=u["cpu"], ram=u["ram"], gpu=u["gpu"], vram_pct=u["vram_pct"],
-             trabajos=trabajos, cola=cola, fin_todo=fin_todo, serie=serie, error=st.get("error"),
+             trabajos=trabajos, trab_ocultos=trab_ocultos, cola=cola, fin_todo=fin_todo, serie=serie, error=st.get("error"),
              recientes=[dict(fin=r["fin"], tipo=r["tipo"]) for r in st["recientes"] if ahora - r["fin"] < 900])
     ss_todas = u.get("sesiones") or []
     ocultas = _ocultas_aplicar(st, ss_todas)

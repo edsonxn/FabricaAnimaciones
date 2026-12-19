@@ -767,7 +767,7 @@
   },
   {
    "tipo": "marcador",
-   "ancla": "ninos",
+   "ancla": "maestro",
    "t0": 286.931,
    "t1": 291.231,
    "titulo": "EL MAESTRO SALE",
@@ -955,7 +955,7 @@
    "tipo": "marcador",
    "ancla": "carta",
    "t0": 727.75,
-   "t1": 737.5749999999999,
+   "t1": 732.59,
    "titulo": "EL EQUIPO DE LOS GEÓLOGOS",
    "sub": "LO DEJARON TODO"
   },

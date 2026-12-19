@@ -347,7 +347,7 @@
    ],
    "brillo": "#7dff8a",
    "brilloAncho": 0.38,
-   "canto": "#04200c",
+   "canto": "#1a5a28",
    "ancla": "bm"
   },
   {
@@ -628,7 +628,9 @@
      0
     ]
    ],
-   "ancla": "terminal"
+   "ancla": "terminal",
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "luz",
@@ -1421,7 +1423,9 @@
      30.823,
      0
     ]
-   ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "modelo",
@@ -1453,7 +1457,9 @@
      30.823,
      0
     ]
-   ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "onda_sombra",

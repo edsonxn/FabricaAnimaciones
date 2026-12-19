@@ -161,6 +161,17 @@ PEDIDO = {
     "tienda_caballos_b": "meshes/nvdlc02/clutter/deadhorses/nvdlc02_deadhorsesleantohide_b.nif",
     "randall_pie": dict(nifs=_HUMANO("meshes/armor/combatarmor/m/outfitm.nif"), kf=_DE_PIE, esq=_ESQ_H),
     "caballo_muerto_pie": dict(nifs=_HUMANO("meshes/nvdlc02/armor/deadhorse/nvdlc02deadhorsestalking.nif"), kf=_DE_PIE, esq=_ESQ_H),
+    # 14.ª tanda (18-dic, revisor de T7): los dos ancianos ciegos, SENTADOS contra el auto (deathpose1 = sentado contra la pared;
+    # los esqueletos/cadáveres del juego salían en pose T). Ropa de diario de los 50 y cabeza vieja (headold)
+    "anciano_sentado": dict(nifs=["meshes/armor/1950stylecasual01/m/outfit.nif", "meshes/characters/head/headold.nif",
+                                  "meshes/characters/_male/lefthand.nif", "meshes/characters/_male/righthand.nif"],
+                            kf="meshes/characters/_male/idleanims/deathpose1.kf", esq=_ESQ_H),
+    "anciana_sentada": dict(nifs=["meshes/armor/1950stylecasual01/f/outfit.nif", "meshes/characters/head/headfemale.nif",
+                                  "meshes/characters/_male/femalelefthand.nif", "meshes/characters/_male/femalerighthand.nif"],
+                            kf="meshes/characters/_male/idleanims/deathpose2.kf", esq=_ESQ_H),   # NO: sale doblada de pie
+    "anciana_tendida": dict(nifs=["meshes/armor/1950stylecasual01/f/outfit.nif", "meshes/characters/head/headfemale.nif",
+                                  "meshes/characters/_male/femalelefthand.nif", "meshes/characters/_male/femalerighthand.nif"],
+                            kf=_MUERTE2, esq=_ESQ_H),     # tendida de lado, piernas dobladas, junto al auto
 }
 TANDA2 = ["letrero_hopeville", "nipton_ayuntamiento", "nipton_letrero_suerte", "tienda_cesar",
           "searchlight_bomberos", "cazador", "nido_cazador"]

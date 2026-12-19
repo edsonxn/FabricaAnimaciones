@@ -1076,10 +1076,22 @@ generales: qué podríamos hacer para llegar a más gente, a más idiomas… rec
   4. **Ángulo de personajes:** nunca a plomo desde arriba; de 3/4 a ras para que se vean cabeza, cara y manos.
   5. **Uniones:** banderas, letreros, lámparas, cuerdas y utilería unidos a su soporte (sin flotar ni atravesarlo).
   6. **Malla y textura:** sin piezas sueltas, estiradas, negras/moradas o huecos.
+  7. **Vehículos y aviones (18-dic-2026, `fo_24_horas`: «vehículos y aviones MAL en cada escena»):** frente MEDIDO del .glb, apoyados
+     (sin `nivel=0`, con `mancha`), sobre la carretera DIBUJADA del mapa, sin meterse uno en otro, aviones con la nariz al rumbo y su
+     estela detrás, el MODELO entero (nunca lámina ni punto de luz) y dentro de cuadro. Receta y orientaciones medidas:
+     `estilo_atlas3d.md` §8.19.
 - **Quién:** el hilo o la sesión Atlas que dirige la toma la mira; si la dirigió un subagente o la sesión Atlas, el hilo la mira
   también (ojos frescos). Queda una línea «revisión pre-render ✔ Tn» en `ESTADO.md` con la ruta de la hoja; sin ella la toma no
   entra al render final. Un fallo visto después en el MASTER = volver a revisar la lista en TODAS las tomas de ese video.
-- Detalle técnico y trucos: `docs/estilo_atlas3d.md` §8.18.
+- **REVISOR APARTE OBLIGATORIO (18-dic-2026; el usuario, tras los vehículos y aviones de `fo_24_horas`: «en general que no cometa
+  errores de Atlas, un agente debe revisar las escenas para confirmar que se vean bien»):** quien dirige una toma ya no se la
+  aprueba a sí mismo. Antes de CADA render de tomas Atlas (y tras cada ronda de cambios) un SUBAGENTE en Opus, sin el contexto del
+  director, mira las hojas y los cuadros a tamaño completo con `docs/revisor_atlas.md` (la lista de arriba + §8.19) y la frase de
+  la voz de cada momento, y devuelve por toma ✔ o la lista de fallos con segundo y arreglo propuesto. Se le da la hoja y el guion,
+  NUNCA la conclusión del director («ya revisé, solo confirma»). Uno solo por ronda para todas las tomas (cuota: §R56); es
+  excepción a «multiagente apagado» (§R52) porque él lo pidió. Lo que marque se arregla, se sacan cuadros otra vez y vuelve a
+  pasar por el revisor; «revisión pre-render ✔ Tn (revisor)» en `ESTADO.md` o no se renderiza.
+- Detalle técnico y trucos: `docs/estilo_atlas3d.md` §8.18-§8.19 · encargo del revisor: `docs/revisor_atlas.md`.
 
 ### R79 · SIN VISTO BUENO DEL USUARIO: LAS SESIONES DECIDEN Y ANOTAN (16-dic-2026, TODA la fábrica)
 - **El usuario (16-dic):** ya no hace falta su visto bueno en los videos; confía en los agentes que trabajan en ellos. Ningún

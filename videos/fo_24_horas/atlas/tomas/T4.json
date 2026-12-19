@@ -116,7 +116,9 @@
      4.96,
      0
     ]
-   ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "modelo",
@@ -159,7 +161,9 @@
      5.11,
      0
     ]
-   ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "modelo",
@@ -203,7 +207,9 @@
      0
     ]
    ],
-   "ancla": "padre"
+   "ancla": "padre",
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "sombra_nuclear",
@@ -501,7 +507,7 @@
    ],
    "brillo": "#7dff8a",
    "brilloAncho": 0.38,
-   "canto": "#04200c",
+   "canto": "#1a5a28",
    "ancla": "fort"
   },
   {
@@ -1009,7 +1015,7 @@
    ],
    "brillo": "#7dff8a",
    "brilloAncho": 0.38,
-   "canto": "#04200c",
+   "canto": "#1a5a28",
    "ancla": "germantown"
   },
   {
@@ -1202,7 +1208,9 @@
      46.888,
      1
     ]
-   ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "modelo",
@@ -1268,7 +1276,9 @@
      46.888,
      1
     ]
-   ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "modelo",
@@ -1334,7 +1344,9 @@
      46.888,
      1
     ]
-   ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
   },
   {
    "tipo": "flecha",

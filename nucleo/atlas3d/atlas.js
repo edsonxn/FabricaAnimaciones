@@ -11847,13 +11847,14 @@ function capaExodoCw(c) {
 
 // HONGO (T8_mar_cero: «la bomba estalló aquí, y el hongo se vio desde Sanctuary»): destello en el suelo, tallo de humo que
 // sube y un sombrero que se abre y se enrolla (bocanadas de nube), primero incandescente y luego ceniza de fósforo.
-// u, v, t0, alto (22), radio (7, del sombrero), caliente ('#fff1b8'), frio ('#5f8f66'), luz (2500), op, semilla.
+// u, v, t0, alto (22), radio (7, del sombrero), caliente ('#fff1b8'), frio ('#5f8f66'), luz (2500), op, semilla,
+// encima (false; true = sin prueba de profundidad: las bocanadas no se cortan en recto contra el papel; fo_armas_nunca 20-dic).
 function capaHongoCw(c) {
   const r = rnd(c.semilla || 77), alto = c.alto || 22, Rs = c.radio || 7, base = P(c.u, c.v, 0);
   const caliente = new THREE.Color(c.caliente || '#fff1b8'), frio = new THREE.Color(c.frio || '#5f8f66');
   const nube = texturaNube(c.semilla || 31), bocanadas = [];
   const pon = (tipo, i, nT) => {
-    const mat = new THREE.SpriteMaterial({ map: nube, transparent: true, depthWrite: false, color: caliente.clone() });
+    const mat = new THREE.SpriteMaterial({ map: nube, transparent: true, depthWrite: false, color: caliente.clone(), depthTest: !c.encima });
     const s = new THREE.Sprite(mat); s.renderOrder = 10; scene.add(s);
     bocanadas.push({ s, tipo, f: i / Math.max(1, nT - 1), a: r() * Math.PI * 2, j: r(), rot: (r() - .5) * 2 });
   };
@@ -11861,7 +11862,7 @@ function capaHongoCw(c) {
   for (let i = 0; i < 46; i++) pon('sombrero', i, 46);
   for (let i = 0; i < 14; i++) pon('falda', i, 14);
   const destello = new THREE.Sprite(new THREE.SpriteMaterial({ map: texturaRadial('rgba(255,255,235,1)', 'rgba(200,255,190,0)'),
-    transparent: true, blending: THREE.AdditiveBlending, depthWrite: false })); destello.renderOrder = 11; scene.add(destello);
+    transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: !c.encima })); destello.renderOrder = 11; scene.add(destello);
   const luz = new THREE.PointLight(c.caliente || '#fff1b8', 0, 90, 1.4); scene.add(luz);
   actualizables.push(t => {
     const k = t - (c.t0 || 0), op = claves(c.op, t, 1), vivo = k > 0 && op > .01;

@@ -1,0 +1,327 @@
+{
+ "_tiempos": "global",
+ "T1": [
+  [
+   40.734,
+   "marcador CAMPAMENTO SEARCHLIGHT"
+  ],
+  [
+   42.714,
+   "marcador IGLESIA"
+  ],
+  [
+   46.334,
+   "marcador 2 GECOS DORADOS"
+  ],
+  [
+   50.174,
+   "marcador GRANADA FRAG SAGRADA"
+  ],
+  [
+   50.174,
+   "pegatina LA CRUZ BLANCA"
+  ],
+  [
+   52.614,
+   "sello LAS ÚNICAS"
+  ],
+  [
+   58.271,
+   "aviso RASGO: YERMO SALVAJE"
+  ],
+  [
+   62.911,
+   "marcador 2 MINIBOMBAS NUCLEARES"
+  ],
+  [
+   66.631,
+   "aviso LO QUE TE PERDISTE"
+  ],
+  [
+   73.449,
+   "contador DE DAÑO · EXPLOSIÓN"
+  ],
+  [
+   77.329,
+   "aviso HOMENAJE"
+  ],
+  [
+   80.149,
+   "sello MONTY PYTHON"
+  ]
+ ],
+ "T2": [
+  [
+   96.294,
+   "anio 2277"
+  ],
+  [
+   98.514,
+   "marcador TÚ"
+  ],
+  [
+   101.234,
+   "marcador PLATILLO VOLADOR"
+  ],
+  [
+   104.894,
+   "aviso LLUEVEN PIEZAS"
+  ],
+  [
+   108.234,
+   "marcador LANZA DE FUEGO"
+  ],
+  [
+   109.114,
+   "contador CÉLULAS DE ENERGÍA ALIENÍGENA"
+  ],
+  [
+   114.677,
+   "aviso UNA SOLA VEZ POR PARTIDA"
+  ],
+  [
+   121.017,
+   "marcador ATORADA EN EL TANQUE DE AGUA"
+  ],
+  [
+   123.417,
+   "marcador CUALQUIER ENEMIGO"
+  ],
+  [
+   127.097,
+   "marcador ALBÓNDIGA"
+  ],
+  [
+   129.358,
+   "ficha_arma LANZA DE FUEGO"
+  ],
+  [
+   130.158,
+   "ficha_arma VARIANTE DEL"
+  ],
+  [
+   132.078,
+   "ficha_arma DAÑO"
+  ],
+  [
+   133.878,
+   "ficha_arma EFECTO"
+  ],
+  [
+   136.658,
+   "ficha_arma SE ROMPE IGUAL QUE"
+  ],
+  [
+   140.938,
+   "ficha_arma rompe"
+  ]
+ ],
+ "T3": [
+  [
+   166.991,
+   "anio 2281"
+  ],
+  [
+   167.911,
+   "marcador JACOBSTOWN"
+  ],
+  [
+   172.231,
+   "marcador LILY"
+  ],
+  [
+   172.891,
+   "pegatina LILY"
+  ],
+  [
+   177.852,
+   "pegatina LA ESPADA DE LILY"
+  ],
+  [
+   177.952,
+   "marcador ROTOR DE VERTIBIRD"
+  ],
+  [
+   179.072,
+   "aviso ATADO A UN PALO"
+  ],
+  [
+   184.992,
+   "marcador VERTIBIRD DERRIBADO"
+  ],
+  [
+   187.452,
+   "aviso KLAMATH"
+  ],
+  [
+   188.812,
+   "aviso LEO LE ENSEÑÓ A ARMARLA"
+  ],
+  [
+   191.413,
+   "marcador ENEMIGO"
+  ],
+  [
+   193.833,
+   "sello DE UN GOLPE"
+  ],
+  [
+   195.853,
+   "aviso NO SALE DE SU INVENTARIO"
+  ],
+  [
+   200.733,
+   "pegatina LILY"
+  ],
+  [
+   200.933,
+   "marcador CADÁVER: SIN ESPADA"
+  ],
+  [
+   202.433,
+   "sello SOLO EN"
+  ]
+ ],
+ "T4": [
+  [
+   227.131,
+   "anio 2277"
+  ],
+  [
+   228.571,
+   "marcador MEGATON"
+  ],
+  [
+   230.531,
+   "marcador MONUMENTO DE ANCHORAGE"
+  ],
+  [
+   231.571,
+   "aviso GUÍA DE SUPERVIVENCIA"
+  ],
+  [
+   237.031,
+   "marcador EL JUGUETE"
+  ],
+  [
+   239.431,
+   "marcador MIRELURKS"
+  ],
+  [
+   244.589,
+   "ficha_arma GRANADA SEÑUELO"
+  ],
+  [
+   246.169,
+   "ficha_arma POR FUERA"
+  ],
+  [
+   247.749,
+   "ficha_arma EXPLOTA"
+  ],
+  [
+   250.049,
+   "ficha_arma DAÑO"
+  ],
+  [
+   252.809,
+   "ficha_arma MIRELURKS"
+  ]
+ ],
+ "T5": [
+  [
+   281.646,
+   "anio 2281"
+  ],
+  [
+   283.506,
+   "marcador BASE AÉREA NELLIS"
+  ],
+  [
+   284.306,
+   "marcador BOOMERS"
+  ],
+  [
+   287.386,
+   "marcador CUALQUIERA QUE SE ACERQUE"
+  ],
+  [
+   289.586,
+   "sello A CAÑONAZOS"
+  ],
+  [
+   291.326,
+   "aviso DE DÍA Y DE NOCHE"
+  ],
+  [
+   293.646,
+   "marcador EL OBÚS"
+  ],
+  [
+   296.026,
+   "aviso EN LOS ARCHIVOS DEL JUEGO"
+  ],
+  [
+   302.886,
+   "marcador ARTILLERÍA DE NELLIS"
+  ],
+  [
+   304.786,
+   "marcador FAT MAN"
+  ],
+  [
+   306.006,
+   "aviso LA ÚNICA ARMA"
+  ],
+  [
+   310.098,
+   "sello ¿PARA QUÉ"
+  ],
+  [
+   312.138,
+   "aviso NO EXISTE EN EL MOJAVE"
+  ]
+ ],
+ "T6": [
+  [
+   341.748,
+   "anio 2277"
+  ],
+  [
+   344.348,
+   "marcador CUARTEL DE LOS REGULADORES"
+  ],
+  [
+   345.788,
+   "aviso UN RINCÓN OSCURO"
+  ],
+  [
+   348.348,
+   "pegatina SONORA CRUZ"
+  ],
+  [
+   350.108,
+   "sello LA JEFA"
+  ],
+  [
+   351.488,
+   "aviso PAGA POR CADA DEDO"
+  ],
+  [
+   357.579,
+   "marcador PISTOLA 10 MM"
+  ],
+  [
+   359.679,
+   "contador DAÑO POR DISPARO"
+  ],
+  [
+   362.219,
+   "sello NUNCA"
+  ],
+  [
+   364.539,
+   "aviso EMPIEZA EL TIROTEO"
+  ]
+ ]
+}

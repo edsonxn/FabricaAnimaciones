@@ -1,0 +1,793 @@
+{
+ "T1": [
+  {
+   "tipo": "zona",
+   "t": 39.254000000000005,
+   "texto": "MOJAVE · CAMPAMENTO SEARCHLIGHT"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pueblo",
+   "t0": 40.734,
+   "t1": 42.513999999999996,
+   "titulo": "CAMPAMENTO SEARCHLIGHT"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "iglesia",
+   "t0": 42.714,
+   "t1": 44.114,
+   "titulo": "IGLESIA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gecos",
+   "t0": 46.334,
+   "t1": 47.733999999999995,
+   "titulo": "2 GECOS DORADOS",
+   "color": "#ffd35a",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "granadas",
+   "t0": 50.174,
+   "t1": 52.413999999999994,
+   "titulo": "GRANADA FRAG SAGRADA",
+   "sub": "CRUZ BLANCA PINTADA"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "granada_cruz",
+   "titulo": "LA CRUZ BLANCA",
+   "t0": 50.174,
+   "t1": 52.413999999999994,
+   "xy": [
+    1580,
+    520
+   ],
+   "tam": 300,
+   "giro": 4
+  },
+  {
+   "tipo": "sello",
+   "t0": 52.614,
+   "t1": 58.071000000000005,
+   "l1": "LAS ÚNICAS",
+   "l2": "DE TODO EL JUEGO",
+   "color": "#e8ffe8",
+   "xy": [
+    1480,
+    300
+   ],
+   "giro": -7
+  },
+  {
+   "tipo": "aviso",
+   "t0": 58.271,
+   "t1": 60.411,
+   "texto": "RASGO: YERMO SALVAJE",
+   "sub": "SIN ÉL NO APARECEN",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "minibombas",
+   "t0": 62.910999999999994,
+   "t1": 66.431,
+   "titulo": "2 MINIBOMBAS NUCLEARES",
+   "color": "#9dff3a"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 66.631,
+   "t1": 68.089,
+   "texto": "LO QUE TE PERDISTE",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "contador",
+   "t0": 73.449,
+   "t1": 77.12899999999999,
+   "de": 0,
+   "a": 800,
+   "etiqueta": "DE DAÑO · EXPLOSIÓN",
+   "xy": [
+    1590,
+    220
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 77.329,
+   "t1": 80.149,
+   "texto": "HOMENAJE",
+   "sub": "SANTA GRANADA DE ANTIOQUÍA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 80.149,
+   "t1": 82.46600000000001,
+   "l1": "MONTY PYTHON",
+   "l2": "Y EL SANTO GRIAL",
+   "color": "#ffe9a8",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  }
+ ],
+ "T2": [
+  {
+   "tipo": "zona",
+   "t": 96.294,
+   "texto": "FALLOUT 3 · YERMO CAPITAL"
+  },
+  {
+   "tipo": "anio",
+   "t": 96.294,
+   "valor": 2277
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tu",
+   "t0": 98.514,
+   "t1": 100.53399999999999,
+   "titulo": "TÚ"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "platillo",
+   "t0": 101.234,
+   "t1": 102.53399999999999,
+   "titulo": "PLATILLO VOLADOR",
+   "color": "#9dff3a"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 104.894,
+   "t1": 107.93400000000001,
+   "texto": "LLUEVEN PIEZAS",
+   "sub": "DEL PLATILLO",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lanza",
+   "t0": 108.23400000000001,
+   "t1": 109.834,
+   "titulo": "LANZA DE FUEGO",
+   "color": "#ff9a4a"
+  },
+  {
+   "tipo": "contador",
+   "t0": 109.11399999999999,
+   "t1": 114.217,
+   "de": 0,
+   "a": 24,
+   "etiqueta": "CÉLULAS DE ENERGÍA ALIENÍGENA",
+   "xy": [
+    1480,
+    220
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 114.67699999999999,
+   "t1": 118.357,
+   "texto": "UNA SOLA VEZ POR PARTIDA",
+   "sub": "EN UN PUNTO AL AZAR",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lanza_tanque",
+   "t0": 121.017,
+   "t1": 122.557,
+   "titulo": "ATORADA EN EL TANQUE DE AGUA",
+   "largo": 150,
+   "sube": 34
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "enemigo",
+   "t0": 123.417,
+   "t1": 126.697,
+   "titulo": "CUALQUIER ENEMIGO",
+   "color": "#c0302a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "perro",
+   "t0": 127.097,
+   "t1": 129.158,
+   "titulo": "ALBÓNDIGA",
+   "sub": "¡BÚSCALA!",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "ficha_arma",
+   "t0": 129.358,
+   "t1": 143.665,
+   "titulo": "LANZA DE FUEGO",
+   "xy": [
+    1290,
+    190
+   ],
+   "rompe": 140.938,
+   "filas": [
+    [
+     130.158,
+     "VARIANTE DEL",
+     "BLÁSTER ALIENÍGENA",
+     null
+    ],
+    [
+     132.078,
+     "DAÑO",
+     "80 · BLÁSTER 100",
+     "#ffc04a"
+    ],
+    [
+     133.878,
+     "EFECTO",
+     "PRENDE FUEGO",
+     "#ff9a4a"
+    ],
+    [
+     136.658,
+     "SE ROMPE IGUAL QUE",
+     "EXPERIMENTAL MIRV",
+     null
+    ]
+   ],
+   "cnd": [
+    [
+     129.458,
+     1
+    ],
+    [
+     136.658,
+     0.7
+    ],
+    [
+     140.118,
+     0.45
+    ],
+    [
+     140.938,
+     0
+    ]
+   ],
+   "sello": "ROTA"
+  }
+ ],
+ "T3": [
+  {
+   "tipo": "zona",
+   "t": 166.99099999999999,
+   "texto": "MOJAVE · JACOBSTOWN"
+  },
+  {
+   "tipo": "anio",
+   "t": 166.99099999999999,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pueblo",
+   "t0": 167.911,
+   "t1": 169.991,
+   "titulo": "JACOBSTOWN",
+   "sub": "REFUGIO DE SUPERMUTANTES"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lily",
+   "t0": 172.231,
+   "t1": 176.71200000000002,
+   "titulo": "LILY",
+   "sub": "ABUELA NIGHTKIN · COMPAÑERA",
+   "color": "#bfe8ff"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c_lily",
+   "titulo": "LILY",
+   "t0": 172.89100000000002,
+   "t1": 177.452,
+   "xy": [
+    1500,
+    330
+   ],
+   "tam": 300,
+   "giro": -3
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "espada",
+   "t0": 177.952,
+   "t1": 178.972,
+   "titulo": "ROTOR DE VERTIBIRD",
+   "color": "#bfe8ff",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "a_lilyblade",
+   "titulo": "LA ESPADA DE LILY",
+   "t0": 177.852,
+   "t1": 181.052,
+   "xy": [
+    1500,
+    330
+   ],
+   "tam": 320,
+   "giro": 3
+  },
+  {
+   "tipo": "aviso",
+   "t0": 179.072,
+   "t1": 181.35199999999998,
+   "texto": "ATADO A UN PALO",
+   "sub": "CON CORREAS DE CUERO",
+   "xy": [
+    480,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "vertibird",
+   "t0": 184.992,
+   "t1": 187.452,
+   "titulo": "VERTIBIRD DERRIBADO",
+   "sub": "CERCA DE KLAMATH",
+   "color": "#ffc04a",
+   "lado": "arriba",
+   "largo": 130
+  },
+  {
+   "tipo": "aviso",
+   "t0": 187.452,
+   "t1": 188.71200000000002,
+   "texto": "KLAMATH",
+   "sub": "EL PUEBLO DE FALLOUT 2",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "aviso",
+   "t0": 188.812,
+   "t1": 190.813,
+   "texto": "LEO LE ENSEÑÓ A ARMARLA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "enemigo",
+   "t0": 191.413,
+   "t1": 193.633,
+   "titulo": "ENEMIGO",
+   "color": "#c0302a",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "sello",
+   "t0": 193.833,
+   "t1": 195.65300000000002,
+   "l1": "DE UN GOLPE",
+   "color": "#bfe8ff",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "aviso",
+   "t0": 195.853,
+   "t1": 199.133,
+   "texto": "NO SALE DE SU INVENTARIO",
+   "sub": "NI DE SU CADÁVER",
+   "xy": [
+    480,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lily3",
+   "t0": 200.933,
+   "t1": 202.333,
+   "titulo": "CADÁVER: SIN ESPADA",
+   "color": "#c0302a",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c_lily",
+   "titulo": "LILY",
+   "t0": 200.733,
+   "t1": 204.891,
+   "xy": [
+    380,
+    330
+   ],
+   "tam": 300,
+   "giro": -3
+  },
+  {
+   "tipo": "sello",
+   "t0": 202.433,
+   "t1": 205.932,
+   "l1": "SOLO EN",
+   "l2": "SUS MANOS",
+   "color": "#bfe8ff",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  }
+ ],
+ "T4": [
+  {
+   "tipo": "zona",
+   "t": 227.131,
+   "texto": "FALLOUT 3 · YERMO CAPITAL"
+  },
+  {
+   "tipo": "anio",
+   "t": 227.131,
+   "valor": 2277
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "megaton",
+   "t0": 228.571,
+   "t1": 230.51100000000002,
+   "titulo": "MEGATON",
+   "sub": "MOIRA BROWN · CRATERSIDE SUPPLY",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "anchorage",
+   "t0": 230.531,
+   "t1": 231.371,
+   "titulo": "MONUMENTO DE ANCHORAGE"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 231.571,
+   "t1": 236.631,
+   "texto": "GUÍA DE SUPERVIVENCIA",
+   "sub": "DEL YERMO · PRUEBA DE CAMPO",
+   "xy": [
+    520,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "granada",
+   "t0": 237.03099999999998,
+   "t1": 238.631,
+   "titulo": "EL JUGUETE",
+   "color": "#ff6ad5"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mirelurks",
+   "t0": 239.431,
+   "t1": 241.28900000000002,
+   "titulo": "MIRELURKS",
+   "sub": "ATRAÍDOS",
+   "color": "#c0302a",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "ficha_arma",
+   "t0": 244.589,
+   "t1": 254.606,
+   "titulo": "GRANADA SEÑUELO",
+   "xy": [
+    1290,
+    190
+   ],
+   "filas": [
+    [
+     246.169,
+     "POR FUERA",
+     "FRAG NORMAL",
+     null
+    ],
+    [
+     247.749,
+     "EXPLOTA",
+     "COMO UNA FRAG",
+     null
+    ],
+    [
+     250.049,
+     "DAÑO",
+     "0",
+     "#c0302a"
+    ],
+    [
+     252.809,
+     "MIRELURKS",
+     "LA IGNORAN",
+     "#ffc04a"
+    ]
+   ],
+   "sello": "INÚTIL"
+  }
+ ],
+ "T5": [
+  {
+   "tipo": "zona",
+   "t": 281.646,
+   "texto": "MOJAVE · BASE AÉREA NELLIS"
+  },
+  {
+   "tipo": "anio",
+   "t": 281.646,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pueblo",
+   "t0": 283.506,
+   "t1": 285.306,
+   "titulo": "BASE AÉREA NELLIS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "boomers",
+   "t0": 284.30600000000004,
+   "t1": 287.18600000000004,
+   "titulo": "BOOMERS",
+   "sub": "LA TRIBU DE NELLIS",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "viajero",
+   "t0": 287.386,
+   "t1": 289.386,
+   "titulo": "CUALQUIERA QUE SE ACERQUE",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "sello",
+   "t0": 289.586,
+   "t1": 291.226,
+   "l1": "A CAÑONAZOS",
+   "color": "#ffb347",
+   "xy": [
+    470,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "aviso",
+   "t0": 291.326,
+   "t1": 293.446,
+   "texto": "DE DÍA Y DE NOCHE",
+   "sub": "LA PUERTA TIENE GUARDIA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "obus",
+   "t0": 293.646,
+   "t1": 295.926,
+   "titulo": "EL OBÚS",
+   "sub": "EQUIPO DE ARTILLERÍA",
+   "color": "#c0302a"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 296.026,
+   "t1": 302.206,
+   "texto": "EN LOS ARCHIVOS DEL JUEGO",
+   "sub": "DISPARA LOS MISMOS PROYECTILES",
+   "xy": [
+    480,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mano",
+   "t0": 302.886,
+   "t1": 304.486,
+   "titulo": "ARTILLERÍA DE NELLIS",
+   "sub": "VERSIÓN DE MANO",
+   "color": "#ffb347"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "fatman",
+   "t0": 304.786,
+   "t1": 306.706,
+   "titulo": "FAT MAN",
+   "sub": "CASI IGUAL",
+   "lado": "abajo"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 306.006,
+   "t1": 309.898,
+   "texto": "LA ÚNICA ARMA",
+   "sub": "CON PROYECTILES DE ARTILLERÍA DE NELLIS",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 310.098,
+   "t1": 312.03799999999995,
+   "l1": "¿PARA QUÉ",
+   "l2": "LA HICIERON?",
+   "color": "#ffc04a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "aviso",
+   "t0": 312.138,
+   "t1": 315.17799999999994,
+   "texto": "NO EXISTE EN EL MOJAVE",
+   "sub": "SOLO SALE POR CONSOLA",
+   "xy": [
+    960,
+    190
+   ]
+  }
+ ],
+ "T6": [
+  {
+   "tipo": "zona",
+   "t": 341.74800000000005,
+   "texto": "FALLOUT 3 · YERMO CAPITAL"
+  },
+  {
+   "tipo": "anio",
+   "t": 341.74800000000005,
+   "valor": 2277
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cuartel",
+   "t0": 344.348,
+   "t1": 345.688,
+   "titulo": "CUARTEL DE LOS REGULADORES"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 345.788,
+   "t1": 348.248,
+   "texto": "UN RINCÓN OSCURO",
+   "sub": "DEL PISO DE ARRIBA",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "c_sonora",
+   "titulo": "SONORA CRUZ",
+   "t0": 348.34799999999996,
+   "t1": 351.288,
+   "xy": [
+    1500,
+    330
+   ],
+   "tam": 300,
+   "giro": -3
+  },
+  {
+   "tipo": "sello",
+   "t0": 350.108,
+   "t1": 351.288,
+   "l1": "LA JEFA",
+   "color": "#ffc04a",
+   "xy": [
+    1260,
+    520
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "aviso",
+   "t0": 351.488,
+   "t1": 355.739,
+   "texto": "PAGA POR CADA DEDO",
+   "sub": "DE LOS MALVADOS QUE MATES",
+   "xy": [
+    960,
+    190
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "pistola",
+   "t0": 357.579,
+   "t1": 359.67900000000003,
+   "titulo": "PISTOLA 10 MM",
+   "sub": "ÚNICA",
+   "color": "#ffc04a"
+  },
+  {
+   "tipo": "contador",
+   "t0": 359.67900000000003,
+   "t1": 362.019,
+   "de": 0,
+   "a": 100,
+   "etiqueta": "DAÑO POR DISPARO",
+   "xy": [
+    1480,
+    220
+   ]
+  },
+  {
+   "tipo": "sello",
+   "t0": 362.219,
+   "t1": 364.43899999999996,
+   "l1": "NUNCA",
+   "l2": "LA USA",
+   "color": "#c0302a",
+   "xy": [
+    1460,
+    300
+   ],
+   "giro": -6
+  },
+  {
+   "tipo": "aviso",
+   "t0": 364.539,
+   "t1": 367.79099999999994,
+   "texto": "EMPIEZA EL TIROTEO",
+   "sub": "Y SONORA HUYE",
+   "xy": [
+    960,
+    190
+   ]
+  }
+ ]
+}

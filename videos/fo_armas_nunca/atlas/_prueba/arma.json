@@ -1,0 +1,6 @@
+{"de":0,"a":6,"sol":[40,50,-70],"ambientacion":true,"fondo":"#010603","desenfoque":6,"focoRango":0.2,"ancho":1920,"alto":1080,
+ "estrella":["prueba de arma"],
+ "capas":[{"tipo":"mapa","textura":"/videos/fo_24_horas/atlas/mapas/mojave_pip.jpg","segs":64,"relieve":0,"orla":0,"falda":"#020a04"},
+  {"tipo":"modelo","gltf":"/videos/_kit_atlas3d/modelos_fo/arma_prueba_10mm.glb","u":0.5,"v":0.5,"ancho":3,"dy":1.2,
+   "giro":[[0,0],[6,360]],"mancha":1.2,"sombraSol":false,"manchaNegra":true}],
+ "camara":[{"t":0,"u":0.5,"v":0.5,"dist":9,"incl":58,"giro":0},{"t":6,"u":0.5,"v":0.5,"dist":8,"incl":56,"giro":4}]}

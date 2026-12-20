@@ -1,0 +1,1402 @@
+{
+"temple_of_the_union": {
+"t": "Temple of the Union",
+"uv": [
+0.8438,
+0.295
+],
+"cat": "Buildings"
+},
+"regulator_hq": {
+"t": "Regulator HQ",
+"uv": [
+0.7454,
+0.3732
+],
+"cat": "Buildings"
+},
+"gnr_building_plaza": {
+"t": "GNR building plaza",
+"uv": [
+0.8438,
+0.6866
+],
+"cat": "Buildings"
+},
+"vault_tec_headquarters": {
+"t": "Vault-Tec Headquarters",
+"uv": [
+0.9219,
+0.6673
+],
+"cat": "Buildings"
+},
+"our_lady_of_hope_hospital": {
+"t": "Our Lady of Hope Hospital",
+"uv": [
+0.8833,
+0.7068
+],
+"cat": "Buildings"
+},
+"the_statesman_hotel": {
+"t": "The Statesman Hotel",
+"uv": [
+0.9026,
+0.7068
+],
+"cat": "Buildings"
+},
+"mama_dolce_s": {
+"t": "Mama Dolce's",
+"uv": [
+0.7261,
+0.8042
+],
+"cat": "Buildings"
+},
+"the_national_archives": {
+"t": "The National Archives",
+"uv": [
+0.9026,
+0.7849
+],
+"cat": "Buildings"
+},
+"hubris_comics": {
+"t": "Hubris Comics",
+"uv": [
+0.7261,
+0.8833
+],
+"cat": "Buildings"
+},
+"arlington_library": {
+"t": "Arlington Library",
+"uv": [
+0.7454,
+0.9421
+],
+"cat": "Buildings"
+},
+"museum_authority_building": {
+"t": "Museum Authority Building",
+"uv": [
+0.8631,
+0.8042
+],
+"cat": "Buildings"
+},
+"hamilton_s_hideaway": {
+"t": "Hamilton's hideaway",
+"uv": [
+0.4513,
+0.4513
+],
+"cat": "Caves"
+},
+"yao_guai_tunnels": {
+"t": "Yao guai tunnels",
+"uv": [
+0.0395,
+0.6673
+],
+"cat": "Caves"
+},
+"cliffside_cavern": {
+"t": "Cliffside Cavern",
+"uv": [
+0.3925,
+0.9219
+],
+"cat": "Caves"
+},
+"train_tunnel": {
+"t": "Train Tunnel (TP)",
+"uv": [
+0.216,
+0.0018
+],
+"cat": "Caves"
+},
+"mdpl_21_power_station": {
+"t": "MDPL-21 Power Station",
+"uv": [
+0.3925,
+0.079
+],
+"cat": "Districts"
+},
+"broadcast_tower_lp8": {
+"t": "Broadcast Tower LP8",
+"uv": [
+0.5101,
+0.1186
+],
+"cat": "Districts"
+},
+"mason_dixon_salvage": {
+"t": "Mason Dixon Salvage",
+"uv": [
+0.3143,
+0.1967
+],
+"cat": "Districts"
+},
+"relay_tower_kx_b8_11": {
+"t": "Relay Tower KX-B8-11",
+"uv": [
+0.8833,
+0.1967
+],
+"cat": "Districts"
+},
+"wkml_broadcast_station": {
+"t": "WKML Broadcast Station",
+"uv": [
+0.2555,
+0.2362
+],
+"cat": "Districts"
+},
+"minefield": {
+"t": "Minefield",
+"uv": [
+0.6673,
+0.3336
+],
+"cat": "Districts"
+},
+"five_axles_rest_stop": {
+"t": "Five Axles Rest Stop",
+"uv": [
+0.1774,
+0.3925
+],
+"cat": "Districts"
+},
+"broadcast_tower_kt8": {
+"t": "Broadcast Tower KT8",
+"uv": [
+0.079,
+0.4127
+],
+"cat": "Districts"
+},
+"vapl_58_power_station": {
+"t": "VAPL-58 Power Station",
+"uv": [
+0.3143,
+0.5303
+],
+"cat": "Districts"
+},
+"bethesda_ruins": {
+"t": "Bethesda Ruins",
+"uv": [
+0.6866,
+0.5496
+],
+"cat": "Districts"
+},
+"dupont_northeast": {
+"t": "Dupont Northeast",
+"uv": [
+0.8244,
+0.6866
+],
+"cat": "Districts"
+},
+"chevy_chase_north": {
+"t": "Chevy Chase North",
+"uv": [
+0.8438,
+0.648
+],
+"cat": "Districts"
+},
+"friendship_heights": {
+"t": "Friendship Heights",
+"uv": [
+0.8631,
+0.648
+],
+"cat": "Districts"
+},
+"chevy_chase_east": {
+"t": "Chevy Chase East",
+"uv": [
+0.8631,
+0.6673
+],
+"cat": "Districts"
+},
+"vernon_square_station": {
+"t": "Vernon Square Station",
+"uv": [
+0.8833,
+0.6866
+],
+"cat": "Districts"
+},
+"vernon_square_north": {
+"t": "Vernon Square North",
+"uv": [
+0.9026,
+0.6673
+],
+"cat": "Districts"
+},
+"vernon_square_east": {
+"t": "Vernon Square East",
+"uv": [
+0.9026,
+0.6866
+],
+"cat": "Districts"
+},
+"takoma_park": {
+"t": "Takoma Park",
+"uv": [
+0.9614,
+0.6866
+],
+"cat": "Districts"
+},
+"dupont_west": {
+"t": "Dupont West",
+"uv": [
+0.7849,
+0.7068
+],
+"cat": "Districts"
+},
+"georgetown_west": {
+"t": "Georgetown West",
+"uv": [
+0.8042,
+0.7261
+],
+"cat": "Districts"
+},
+"tepid_sewers": {
+"t": "Tepid Sewers",
+"uv": [
+0.8042,
+0.7454
+],
+"cat": "Districts"
+},
+"dupont_east": {
+"t": "Dupont East",
+"uv": [
+0.8244,
+0.7068
+],
+"cat": "Districts"
+},
+"georgetown_north": {
+"t": "Georgetown North",
+"uv": [
+0.8244,
+0.7261
+],
+"cat": "Districts"
+},
+"georgetown_east": {
+"t": "Georgetown East",
+"uv": [
+0.8438,
+0.7454
+],
+"cat": "Districts"
+},
+"penn_ave_northwest": {
+"t": "Penn. Ave Northwest",
+"uv": [
+0.8631,
+0.7454
+],
+"cat": "Districts"
+},
+"penn_ave_north": {
+"t": "Penn. Ave North",
+"uv": [
+0.8833,
+0.7261
+],
+"cat": "Districts"
+},
+"penn_ave_south": {
+"t": "Penn. Ave South",
+"uv": [
+0.8833,
+0.7454
+],
+"cat": "Districts"
+},
+"penn_ave_east": {
+"t": "Penn. Ave East",
+"uv": [
+0.9026,
+0.7454
+],
+"cat": "Districts"
+},
+"georgetown_south": {
+"t": "Georgetown South",
+"uv": [
+0.8438,
+0.7656
+],
+"cat": "Districts"
+},
+"mall_northwest": {
+"t": "Mall Northwest",
+"uv": [
+0.8438,
+0.7849
+],
+"cat": "Districts"
+},
+"mall_southwest": {
+"t": "Mall Southwest",
+"uv": [
+0.8438,
+0.8042
+],
+"cat": "Districts"
+},
+"the_mall_northeast": {
+"t": "The Mall Northeast",
+"uv": [
+0.9026,
+0.7656
+],
+"cat": "Districts"
+},
+"seward_sq_northwest": {
+"t": "Seward Sq. Northwest",
+"uv": [
+0.9421,
+0.8042
+],
+"cat": "Districts"
+},
+"falls_church_north": {
+"t": "Falls Church North",
+"uv": [
+0.7068,
+0.8438
+],
+"cat": "Districts"
+},
+"falls_church_east": {
+"t": "Falls Church East",
+"uv": [
+0.7261,
+0.8438
+],
+"cat": "Districts"
+},
+"l_enfant_plaza": {
+"t": "L'Enfant Plaza",
+"uv": [
+0.8438,
+0.8244
+],
+"cat": "Districts"
+},
+"l_enfant_south": {
+"t": "L'Enfant South",
+"uv": [
+0.8833,
+0.8438
+],
+"cat": "Districts"
+},
+"seward_sq_southeast": {
+"t": "Seward Sq. Southeast",
+"uv": [
+0.9807,
+0.8244
+],
+"cat": "Districts"
+},
+"mason_district_south": {
+"t": "Mason District South",
+"uv": [
+0.7261,
+0.9026
+],
+"cat": "Districts"
+},
+"bailey_s_crossroads": {
+"t": "Bailey's Crossroads (OA)",
+"uv": [
+0.6673,
+0.8833
+],
+"cat": "Districts"
+},
+"outcast_outpost": {
+"t": "Outcast Outpost (OA)",
+"uv": [
+0.648,
+0.9026
+],
+"cat": "Districts"
+},
+"white_house_plaza": {
+"t": "White House Plaza (BS)",
+"uv": [
+0.8631,
+0.7261
+],
+"cat": "Districts"
+},
+"mdpl_05_power_station": {
+"t": "MDPL-05 Power Station",
+"uv": [
+0.0597,
+0.0983
+],
+"cat": "Factories"
+},
+"satcom_array_nn_03d": {
+"t": "SatCom Array NN-03d",
+"uv": [
+0.3336,
+0.0983
+],
+"cat": "Factories"
+},
+"montgomery_county_reservoir": {
+"t": "Montgomery County Reservoir",
+"uv": [
+0.4715,
+0.1572
+],
+"cat": "Factories"
+},
+"mdpl_16_power_station": {
+"t": "MDPL-16 Power Station",
+"uv": [
+0.9421,
+0.1186
+],
+"cat": "Factories"
+},
+"satcom_array_nw_07c": {
+"t": "SatCom Array NW-07c",
+"uv": [
+0.0395,
+0.1967
+],
+"cat": "Factories"
+},
+"broadcast_tower_kb5": {
+"t": "Broadcast Tower KB5",
+"uv": [
+0.1379,
+0.1967
+],
+"cat": "Factories"
+},
+"mdpl_mass_relay_station": {
+"t": "MDPL Mass Relay Station",
+"uv": [
+0.2748,
+0.3925
+],
+"cat": "Factories"
+},
+"robot_repair_center": {
+"t": "Robot Repair Center",
+"uv": [
+0.9219,
+0.4127
+],
+"cat": "Factories"
+},
+"jalbert_brothers_waste_disposal": {
+"t": "Jalbert Brothers Waste Disposal",
+"uv": [
+0.216,
+0.5303
+],
+"cat": "Factories"
+},
+"takoma_industrial": {
+"t": "Takoma Industrial",
+"uv": [
+0.9807,
+0.6673
+],
+"cat": "Factories"
+},
+"vapl_66_power_station": {
+"t": "VAPL-66 Power Station",
+"uv": [
+0.1379,
+0.8631
+],
+"cat": "Factories"
+},
+"robco_facility": {
+"t": "RobCo Facility",
+"uv": [
+0.3143,
+0.8833
+],
+"cat": "Factories"
+},
+"red_racer_factory": {
+"t": "Red Racer Factory",
+"uv": [
+0.6278,
+0.8833
+],
+"cat": "Factories"
+},
+"nuka_cola_plant": {
+"t": "Nuka-Cola Plant",
+"uv": [
+0.5689,
+0.9421
+],
+"cat": "Factories"
+},
+"mount_mabel_camp_ground": {
+"t": "Mount Mabel Camp Ground",
+"uv": [
+0.1774,
+0.2362
+],
+"cat": "Landmarks"
+},
+"drowned_devil_s_crossing": {
+"t": "Drowned Devil's Crossing",
+"uv": [
+0.3143,
+0.2362
+],
+"cat": "Landmarks"
+},
+"abandoned_car_fort": {
+"t": "Abandoned Car Fort",
+"uv": [
+0.1186,
+0.3143
+],
+"cat": "Landmarks"
+},
+"everglow_national_campground": {
+"t": "Everglow National Campground",
+"uv": [
+0.1572,
+0.4908
+],
+"cat": "Landmarks"
+},
+"f_scott_key_trail_campground": {
+"t": "F. Scott Key Trail & Campground",
+"uv": [
+0.0597,
+0.8833
+],
+"cat": "Landmarks"
+},
+"alien_crash_site_alien_homing_beacon": {
+"t": "Alien Crash Site/Alien Homing Beacon (MZ)",
+"uv": [
+0.648,
+0.1572
+],
+"cat": "Landmarks"
+},
+"northwest_seneca_station": {
+"t": "Northwest Seneca Station",
+"uv": [
+0.3925,
+0.4127
+],
+"cat": "Metro"
+},
+"meresti_trainyard": {
+"t": "Meresti Trainyard",
+"uv": [
+0.5689,
+0.4513
+],
+"cat": "Metro"
+},
+"jury_street_metro_station": {
+"t": "Jury Street Metro station",
+"uv": [
+0.3925,
+0.648
+],
+"cat": "Metro"
+},
+"farragut_west_metro_station": {
+"t": "Farragut West Metro Station",
+"uv": [
+0.7261,
+0.6673
+],
+"cat": "Metro"
+},
+"arlington_cemetery_north": {
+"t": "Arlington Cemetery North",
+"uv": [
+0.7261,
+0.7454
+],
+"cat": "Metro"
+},
+"platz_station": {
+"t": "Platz station",
+"uv": [
+0.7454,
+0.7454
+],
+"cat": "Metro"
+},
+"dupont_station": {
+"t": "Dupont Station",
+"uv": [
+0.8042,
+0.7068
+],
+"cat": "Metro"
+},
+"metro_central": {
+"t": "Metro Central",
+"uv": [
+0.9026,
+0.7261
+],
+"cat": "Metro"
+},
+"marigold_station": {
+"t": "Marigold Station",
+"uv": [
+0.6866,
+0.8042
+],
+"cat": "Metro"
+},
+"arlington_cemetery_south": {
+"t": "Arlington Cemetery South",
+"uv": [
+0.7068,
+0.8042
+],
+"cat": "Metro"
+},
+"seward_sq_north_metro": {
+"t": "Seward Sq. North Metro",
+"uv": [
+0.9614,
+0.8042
+],
+"cat": "Metro"
+},
+"falls_church_metro": {
+"t": "Falls Church Metro",
+"uv": [
+0.6866,
+0.8438
+],
+"cat": "Metro"
+},
+"irradiated_metro": {
+"t": "Irradiated Metro",
+"uv": [
+0.8438,
+0.8438
+],
+"cat": "Metro"
+},
+"warrington_station": {
+"t": "Warrington Station",
+"uv": [
+0.2362,
+0.9614
+],
+"cat": "Metro"
+},
+"flooded_metro": {
+"t": "Flooded Metro",
+"uv": [
+0.648,
+0.9421
+],
+"cat": "Metro"
+},
+"fort_constantine": {
+"t": "Fort Constantine",
+"uv": [
+0.2555,
+0.0597
+],
+"cat": "Military"
+},
+"wheaton_armory": {
+"t": "Wheaton Armory",
+"uv": [
+0.7656,
+0.4513
+],
+"cat": "Military"
+},
+"fort_bannister": {
+"t": "Fort Bannister",
+"uv": [
+0.2362,
+0.6085
+],
+"cat": "Military"
+},
+"national_guard_depot": {
+"t": "National Guard depot",
+"uv": [
+0.9421,
+0.648
+],
+"cat": "Military"
+},
+"ranger_compound": {
+"t": "Ranger Compound",
+"uv": [
+0.9807,
+0.8042
+],
+"cat": "Military"
+},
+"fort_independence": {
+"t": "Fort Independence",
+"uv": [
+0.4513,
+0.8438
+],
+"cat": "Military"
+},
+"chryslus_building": {
+"t": "Chryslus Building",
+"uv": [
+0.7454,
+0.6085
+],
+"cat": "Monument"
+},
+"super_duper_mart": {
+"t": "Super-Duper Mart (Fallout 3)",
+"uv": [
+0.6673,
+0.6866
+],
+"cat": "Monument"
+},
+"anchorage_memorial": {
+"t": "Anchorage Memorial",
+"uv": [
+0.7656,
+0.7261
+],
+"cat": "Monument"
+},
+"white_house": {
+"t": "White House",
+"uv": [
+0.8438,
+0.7261
+],
+"cat": "Monument"
+},
+"lincoln_memorial": {
+"t": "Lincoln Memorial",
+"uv": [
+0.8244,
+0.7849
+],
+"cat": "Monument"
+},
+"museum_of_history": {
+"t": "Museum of History",
+"uv": [
+0.8631,
+0.7656
+],
+"cat": "Monument"
+},
+"the_washington_monument": {
+"t": "The Washington Monument",
+"uv": [
+0.8631,
+0.7849
+],
+"cat": "Monument"
+},
+"museum_of_technology": {
+"t": "Museum of Technology",
+"uv": [
+0.9026,
+0.8042
+],
+"cat": "Monument"
+},
+"the_capitol_building": {
+"t": "The Capitol Building",
+"uv": [
+0.9219,
+0.7849
+],
+"cat": "Monument"
+},
+"the_citadel": {
+"t": "The Citadel",
+"uv": [
+0.7656,
+0.8631
+],
+"cat": "Monument"
+},
+"warrington_trainyard": {
+"t": "Warrington Trainyard",
+"uv": [
+0.1967,
+0.9219
+],
+"cat": "Monument"
+},
+"tenpenny_tower": {
+"t": "Tenpenny Tower",
+"uv": [
+0.2748,
+0.9219
+],
+"cat": "Monument"
+},
+"alexandria_arms": {
+"t": "Alexandria Arms",
+"uv": [
+0.7068,
+0.9219
+],
+"cat": "Monument"
+},
+"jefferson_memorial": {
+"t": "Jefferson Memorial",
+"uv": [
+0.8631,
+0.9421
+],
+"cat": "Monument"
+},
+"old_olney": {
+"t": "Old Olney",
+"uv": [
+0.7849,
+0.079
+],
+"cat": "Ruins"
+},
+"dickerson_tabernacle_chapel": {
+"t": "Dickerson Tabernacle Chapel",
+"uv": [
+0.216,
+0.216
+],
+"cat": "Ruins"
+},
+"reclining_groves_resort_homes": {
+"t": "Reclining Groves Resort Homes",
+"uv": [
+0.5303,
+0.216
+],
+"cat": "Ruins"
+},
+"greener_pastures_disposal_site": {
+"t": "Greener Pastures Disposal Site",
+"uv": [
+0.7068,
+0.1774
+],
+"cat": "Ruins"
+},
+"the_silver_lining_drive_in": {
+"t": "The Silver Lining Drive-In",
+"uv": [
+0.295,
+0.2555
+],
+"cat": "Ruins"
+},
+"faded_pomp_estates": {
+"t": "Faded Pomp Estates",
+"uv": [
+0.2748,
+0.295
+],
+"cat": "Ruins"
+},
+"roosevelt_academy": {
+"t": "Roosevelt Academy",
+"uv": [
+0.2748,
+0.3336
+],
+"cat": "Ruins"
+},
+"germantown_police_hq": {
+"t": "Germantown Police HQ",
+"uv": [
+0.5496,
+0.3336
+],
+"cat": "Ruins"
+},
+"rockbreaker_s_last_gas": {
+"t": "Rockbreaker's Last Gas",
+"uv": [
+0.1774,
+0.432
+],
+"cat": "Ruins"
+},
+"hallowed_moors_cemetery": {
+"t": "Hallowed Moors Cemetery",
+"uv": [
+0.5101,
+0.4127
+],
+"cat": "Ruins"
+},
+"fordham_flash_memorial_field": {
+"t": "Fordham Flash Memorial Field",
+"uv": [
+0.432,
+0.5101
+],
+"cat": "Ruins"
+},
+"moonbeam_outdoor_cinema": {
+"t": "Moonbeam Outdoor Cinema",
+"uv": [
+0.4513,
+0.4908
+],
+"cat": "Ruins"
+},
+"springvale_school": {
+"t": "Springvale School",
+"uv": [
+0.5689,
+0.6278
+],
+"cat": "Ruins"
+},
+"springvale": {
+"t": "Springvale",
+"uv": [
+0.5496,
+0.6673
+],
+"cat": "Ruins"
+},
+"smith_casey_s_garage": {
+"t": "Smith Casey's garage",
+"uv": [
+0.1572,
+0.7261
+],
+"cat": "Ruins"
+},
+"jocko_s_pop_gas_stop": {
+"t": "Jocko's Pop & Gas Stop",
+"uv": [
+0.1572,
+0.8244
+],
+"cat": "Ruins"
+},
+"dunwich_building": {
+"t": "Dunwich Building",
+"uv": [
+0.079,
+0.9219
+],
+"cat": "Ruins"
+},
+"the_overlook_drive_in": {
+"t": "The Overlook Drive-In",
+"uv": [
+0.432,
+0.9421
+],
+"cat": "Ruins"
+},
+"raven_rock": {
+"t": "Raven Rock",
+"uv": [
+0.0395,
+0.0395
+],
+"cat": "Large settlements"
+},
+"satcom_array_nw_05a": {
+"t": "SatCom Array NW-05a",
+"uv": [
+0.1572,
+0.0983
+],
+"cat": "Large settlements"
+},
+"the_republic_of_dave": {
+"t": "The Republic of Dave",
+"uv": [
+0.9614,
+0.0597
+],
+"cat": "Large settlements"
+},
+"deathclaw_sanctuary": {
+"t": "Deathclaw Sanctuary",
+"uv": [
+0.1572,
+0.1967
+],
+"cat": "Large settlements"
+},
+"mdpl_13_power_station": {
+"t": "MDPL-13 Power Station",
+"uv": [
+0.648,
+0.2555
+],
+"cat": "Large settlements"
+},
+"shalebridge": {
+"t": "Shalebridge",
+"uv": [
+0.079,
+0.3539
+],
+"cat": "Large settlements"
+},
+"antagonizer_s_lair": {
+"t": "AntAgonizer's Lair",
+"uv": [
+0.9219,
+0.3539
+],
+"cat": "Large settlements"
+},
+"agatha_s_house": {
+"t": "Agatha's House",
+"uv": [
+0.6085,
+0.432
+],
+"cat": "Large settlements"
+},
+"corvega_factory": {
+"t": "Corvega Factory",
+"uv": [
+0.9026,
+0.4908
+],
+"cat": "Large settlements"
+},
+"kaelyn_s_bed_breakfast": {
+"t": "Kaelyn's Bed & Breakfast",
+"uv": [
+0.4127,
+0.5496
+],
+"cat": "Large settlements"
+},
+"megaton": {
+"t": "Megaton",
+"uv": [
+0.5689,
+0.7068
+],
+"cat": "Large settlements"
+},
+"andale": {
+"t": "Andale",
+"uv": [
+0.5101,
+0.9219
+],
+"cat": "Large settlements"
+},
+"rockland_car_tunnel": {
+"t": "Rockland Car Tunnel (BS)",
+"uv": [
+0.0009,
+0.9614
+],
+"cat": "Large settlements"
+},
+"oasis": {
+"t": "Oasis",
+"uv": [
+0.5303,
+0.0395
+],
+"cat": "Medium settlements"
+},
+"clifftop_shacks": {
+"t": "Clifftop Shacks",
+"uv": [
+0.5892,
+0.079
+],
+"cat": "Medium settlements"
+},
+"chaste_acres_dairy_farm": {
+"t": "Chaste Acres Dairy Farm",
+"uv": [
+0.8833,
+0.1186
+],
+"cat": "Medium settlements"
+},
+"grisly_diner": {
+"t": "Grisly Diner",
+"uv": [
+0.8631,
+0.216
+],
+"cat": "Medium settlements"
+},
+"paradise_falls": {
+"t": "Paradise Falls",
+"uv": [
+0.4127,
+0.295
+],
+"cat": "Medium settlements"
+},
+"scrapyard": {
+"t": "Scrapyard",
+"uv": [
+0.6866,
+0.4127
+],
+"cat": "Medium settlements"
+},
+"charnel_house": {
+"t": "Charnel House",
+"uv": [
+0.1774,
+0.6673
+],
+"cat": "Medium settlements"
+},
+"fairfax_ruins": {
+"t": "Fairfax Ruins",
+"uv": [
+0.5101,
+0.8438
+],
+"cat": "Medium settlements"
+},
+"rivet_city": {
+"t": "Rivet City",
+"uv": [
+0.9614,
+0.9219
+],
+"cat": "Medium settlements"
+},
+"sniper_shack": {
+"t": "Sniper Shack",
+"uv": [
+0.1379,
+0.432
+],
+"cat": "Medium settlements"
+},
+"radio_tower": {
+"t": "Radio Tower (TP)",
+"uv": [
+0.3336,
+0.0018
+],
+"cat": "Medium settlements"
+},
+"holy_light_monastery": {
+"t": "Holy Light Monastery (BS)",
+"uv": [
+0.5689,
+0.6673
+],
+"cat": "Medium settlements"
+},
+"riverboat_landing": {
+"t": "Riverboat Landing (PL)",
+"uv": [
+0.8042,
+0.9816
+],
+"cat": "Medium settlements"
+},
+"canterbury_commons": {
+"t": "Canterbury Commons",
+"uv": [
+0.9219,
+0.3732
+],
+"cat": "Small settlements"
+},
+"arefu": {
+"t": "Arefu",
+"uv": [
+0.3732,
+0.4513
+],
+"cat": "Small settlements"
+},
+"big_town": {
+"t": "Big Town",
+"uv": [
+0.5101,
+0.5101
+],
+"cat": "Small settlements"
+},
+"little_lamplight": {
+"t": "Little Lamplight",
+"uv": [
+0.079,
+0.5496
+],
+"cat": "Small settlements"
+},
+"rock_creek_caverns": {
+"t": "Rock Creek Caverns",
+"uv": [
+0.9026,
+0.6278
+],
+"cat": "Small settlements"
+},
+"evergreen_mills": {
+"t": "Evergreen Mills",
+"uv": [
+0.2362,
+0.7261
+],
+"cat": "Small settlements"
+},
+"girdershade": {
+"t": "Girdershade",
+"uv": [
+0.079,
+0.8042
+],
+"cat": "Small settlements"
+},
+"grayditch": {
+"t": "Grayditch",
+"uv": [
+0.6866,
+0.7656
+],
+"cat": "Small settlements"
+},
+"dukov_s_place": {
+"t": "Dukov's Place",
+"uv": [
+0.8042,
+0.7656
+],
+"cat": "Small settlements"
+},
+"vapl_84_power_station": {
+"t": "VAPL-84 Power Station",
+"uv": [
+0.295,
+0.8244
+],
+"cat": "Small settlements"
+},
+"sewer_waystation": {
+"t": "Sewer Waystation",
+"uv": [
+0.6673,
+0.7454
+],
+"cat": "Sewers"
+},
+"wilhelm_s_wharf": {
+"t": "Wilhelm's Wharf",
+"uv": [
+0.7261,
+0.7261
+],
+"cat": "Sewers"
+},
+"anacostia_crossing": {
+"t": "Anacostia Crossing",
+"uv": [
+0.9614,
+0.9026
+],
+"cat": "Sewers"
+},
+"rockopolis": {
+"t": "Rockopolis",
+"uv": [
+0.0781,
+0.7261
+],
+"cat": "Unmarked"
+},
+"vault_92": {
+"t": "Vault 92",
+"uv": [
+0.7454,
+0.0597
+],
+"cat": "Vaults"
+},
+"vault_87": {
+"t": "Vault 87",
+"uv": [
+0.0395,
+0.4715
+],
+"cat": "Vaults"
+},
+"vault_108": {
+"t": "Vault 108",
+"uv": [
+0.9421,
+0.4715
+],
+"cat": "Vaults"
+},
+"vault_106": {
+"t": "Vault 106",
+"uv": [
+0.4127,
+0.5689
+],
+"cat": "Vaults"
+},
+"vault_101": {
+"t": "Vault 101",
+"uv": [
+0.5101,
+0.6673
+],
+"cat": "Vaults"
+}
+}

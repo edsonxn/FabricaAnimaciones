@@ -1,0 +1,932 @@
+[
+[
+"Casucha de Neil",
+-10420.6,
+12619.7
+],
+[
+"Monumento de Yangtze",
+-48738.0,
+3590.0
+],
+[
+"Pozo de Jimmy",
+18722.0,
+119005.7
+],
+[
+"Entrada oeste de Westside",
+-41709.9,
+112898.9
+],
+[
+"Entrada sur de Westside",
+-36503.2,
+107996.4
+],
+[
+"Entrada este a las ruinas de South Vegas",
+-34249.2,
+68452.5
+],
+[
+"Entrada oeste a las ruinas de South Vegas",
+-42777.2,
+72444.1
+],
+[
+"Mapa de Chance",
+-57504.0,
+63232.0
+],
+[
+"Cañón Red Rock",
+-78176.0,
+78448.0
+],
+[
+"Puerta este de Freeside",
+-9662.5,
+102897.5
+],
+[
+"Puesto de los seguidores",
+17106.2,
+51412.0
+],
+[
+"Campamento del legado",
+106368.0,
+18704.0
+],
+[
+"Campamento provisional Grandes Khan",
+-59776.0,
+24848.0
+],
+[
+"Caravanas Crimson",
+-4336.0,
+107792.0
+],
+[
+"Cueva de Nopah",
+-50209.1,
+56020.6
+],
+[
+"Hangares de Nellis",
+35606.6,
+145733.8
+],
+[
+"Paneles de Nellis",
+47988.0,
+149316.0
+],
+[
+"Edificio Basincreek",
+-22830.5,
+55034.8
+],
+[
+"Caverna Dead Wind",
+-13520.7,
+-58697.5
+],
+[
+"Paso de Primm",
+-18425.0,
+-51245.0
+],
+[
+"Rancho de ratas topo",
+4928.0,
+111888.0
+],
+[
+"Casucha de Raul",
+28688.0,
+103456.0
+],
+[
+"Búnker de los Remanentes",
+-77327.0,
+94496.0
+],
+[
+"Cueva Bloodborne",
+57943.3,
+98383.9
+],
+[
+"Autocine de Mojave",
+-35506.7,
+-106311.2
+],
+[
+"Refugio de los seguidores",
+-70196.8,
+122814.8
+],
+[
+"Restos de accidente en el cañón",
+-74804.3,
+-47762.5
+],
+[
+"Pasaje del norte",
+-21964.4,
+132455.6
+],
+[
+"Refugio de la Legión de César",
+-13134.0,
+-109851.7
+],
+[
+"Refugio de la Hermandad del Acero",
+46475.9,
+97521.8
+],
+[
+"Refugio ranger de la RNC",
+-3505.5,
+27229.2
+],
+[
+"Casucha de Fields",
+18869.4,
+120711.5
+],
+[
+"Mina de Silver Peak",
+-83400.6,
+108523.9
+],
+[
+"Mina de Ruby Hill",
+-79168.1,
+125964.0
+],
+[
+"Casucha de falsificación de chapas",
+53166.5,
+76775.1
+],
+[
+"Aldea tribal",
+-74027.1,
+30369.2
+],
+[
+"Plataforma del carroñero",
+59234.2,
+55198.6
+],
+[
+"Casucha digna de pescador",
+52032.4,
+64271.7
+],
+[
+"Estación de tren del cruce 15",
+-15289.9,
+30608.1
+],
+[
+"Rancho Brooks Tumbleweed",
+-60270.1,
+140867.9
+],
+[
+"Nido de rata topo",
+51216.0,
+6256.0
+],
+[
+"Vertedero tóxico",
+34544.0,
+-35024.0
+],
+[
+"Campamento de Viper de la autopista 95",
+20640.0,
+-49641.9
+],
+[
+"Cueva de Black Rock",
+10143.5,
+1627.4
+],
+[
+"Gasolinera Poseidon",
+-47856.0,
+69344.0
+],
+[
+"Finca de Horowitz",
+-46598.9,
+127850.2
+],
+[
+"El Dorado Gasolina y Mantenimiento",
+41022.9,
+370.9
+],
+[
+"Granja de viento de Nevada meridional",
+42728.1,
+-18608.1
+],
+[
+"Mina de oro del norte de Searchlight",
+36162.0,
+-85544.5
+],
+[
+"Mina de oro del este de Searchlight",
+39683.6,
+-101365.5
+],
+[
+"Búnker BoS abandonado",
+66006.9,
+-21924.0
+],
+[
+"Mina Lucky Jim",
+54138.7,
+-58976.1
+],
+[
+"Caníbal Johnson",
+17149.5,
+75573.6
+],
+[
+"Campamento prospector Cliffside",
+69089.4,
+-66999.9
+],
+[
+"Minas Coyote",
+40368.0,
+-80080.0
+],
+[
+"Cueva Walking Box",
+-13120.9,
+-71155.0
+],
+[
+"Casucha de Harper",
+-11056.0,
+-52160.0
+],
+[
+"Madriguera de coyote",
+-28904.0,
+-77392.0
+],
+[
+"Finca asaltada",
+4824.0,
+-93416.0
+],
+[
+"Campamento prospector Snyder",
+34096.0,
+-67664.0
+],
+[
+"Caverna de recuperación",
+49648.0,
+-110752.0
+],
+[
+"Salteador arruinado",
+28192.0,
+-59472.0
+],
+[
+"Alquiler de vacaciones Blue Paradise",
+76560.0,
+-107296.0
+],
+[
+"Campamento prospector Mesa Smith",
+60288.0,
+-104480.0
+],
+[
+"Granja de cría animal Matthews",
+7852.0,
+-105144.0
+],
+[
+"Nido de francotirador",
+50917.7,
+-89172.5
+],
+[
+"Antiguo emplazamiento de pruebas nucleares",
+-7243.5,
+-116850.7
+],
+[
+"Vertibird accidentado",
+5128.1,
+-122210.6
+],
+[
+"Contrabando de la cervecera",
+-51457.6,
+88665.7
+],
+[
+"Muelles de liebre",
+-40896.0,
+-72768.0
+],
+[
+"Parada en boxes de la carretera de Nipton",
+-52224.0,
+-94592.0
+],
+[
+"Casucha de Bradley",
+-24032.0,
+-112864.0
+],
+[
+"Campamento de las Montañas Mesquite",
+-82964.1,
+-82071.0
+],
+[
+"Cráter de Cottonwood",
+54128.0,
+-117952.0
+],
+[
+"La madriguera del prospector",
+-38928.0,
+-64864.0
+],
+[
+"C. Oeste banda Pólvora",
+-53753.3,
+-24407.6
+],
+[
+"C. Este banda Pólvora",
+-22399.0,
+-37172.2
+],
+[
+"C. Sur banda Pólvora",
+-38111.2,
+-37076.5
+],
+[
+"Camp. Norte banda de la Pólvora",
+-33717.2,
+-11282.4
+],
+[
+"Cueva Morning Star",
+-66464.0,
+-101312.0
+],
+[
+"Cráter de las Montañas Mesquite",
+-88160.0,
+-63176.0
+],
+[
+"Esta. patrulla de autop. Nevada",
+-64112.0,
+-73340.0
+],
+[
+"Circuito Ivanpah",
+-52608.0,
+-84240.0
+],
+[
+"Garganta de diablilla",
+101984.0,
+97536.0
+],
+[
+"Garganta de diablilla",
+-54654.4,
+-2016.3
+],
+[
+"Radio Lobo Solitario",
+-70803.1,
+-30100.2
+],
+[
+"Cueva de Goodsprings",
+-58630.0,
+-5567.0
+],
+[
+"Saltos en caída libre de Jean",
+-53166.3,
+-16942.9
+],
+[
+"Oficinas de Allied Technologies",
+-13740.5,
+52413.5
+],
+[
+"Crescent Canyon Este",
+-43898.6,
+-123307.7
+],
+[
+"Crescent Canyon Oeste",
+-64808.3,
+-109713.8
+],
+[
+"Área de descanso de la carretera de Nipton",
+-70720.0,
+-85936.0
+],
+[
+"Granja de cazador",
+-21050.8,
+38930.3
+],
+[
+"Finca Whittaker",
+-34838.6,
+39187.0
+],
+[
+"Cueva de Charleston",
+-112361.1,
+111117.6
+],
+[
+"Lago seco Ivanpah",
+-56745.9,
+-75079.0
+],
+[
+"Aeropuerto de Searchlight",
+33556.0,
+-116652.0
+],
+[
+"Plaza de North Vegas",
+-14890.9,
+114577.9
+],
+[
+"Guardian Peak",
+96058.0,
+71095.0
+],
+[
+"Bonnie Springs",
+-58222.8,
+39519.6
+],
+[
+"Puerta norte de Freeside",
+-9669.9,
+111810.2
+],
+[
+"Cottonwood Overlook",
+62699.0,
+-97604.0
+],
+[
+"Campamento de asalto de la legión",
+6492.0,
+-72454.0
+],
+[
+"El Thorn",
+-36524.0,
+106188.0
+],
+[
+"Bahía Callville",
+67204.2,
+68703.7
+],
+[
+"Presa Hoover",
+74712.0,
+24848.0
+],
+[
+"Área recreativa de Bitter Springs",
+69256.0,
+75936.0
+],
+[
+"El Fuerte",
+90975.0,
+45081.9
+],
+[
+"Cottonwood Cove",
+63127.0,
+-89233.0
+],
+[
+"Base ranger Foxtrot",
+-67956.0,
+91240.0
+],
+[
+"Estación Ranger Eco",
+53679.0,
+-71188.0
+],
+[
+"Estación ranger Delta",
+63781.5,
+3322.7
+],
+[
+"Estación Ranger Alpha",
+46272.0,
+41072.0
+],
+[
+"Estación Ranger Bravo",
+84096.0,
+92528.0
+],
+[
+"Casucha desierta",
+25454.0,
+43216.0
+],
+[
+"Campamento de Mountain Shadows",
+34720.0,
+46920.0
+],
+[
+"Cueva de flores de broquia",
+19936.0,
+-73392.0
+],
+[
+"Campamento Ulises.",
+-6816.0,
+-85920.0
+],
+[
+"Cueva del lago Mead",
+78320.0,
+55936.0
+],
+[
+"Cementerio de Goodsprings",
+-62219.3,
+12673.2
+],
+[
+"Oficina principal de Sunset Sarsaparilla",
+-37417.8,
+85151.1
+],
+[
+"Montículo de hormigas",
+-11687.3,
+47067.4
+],
+[
+"B-29 estrellado",
+76298.6,
+58934.9
+],
+[
+"Acero de Nueva Vegas",
+-30900.0,
+68288.0
+],
+[
+"Cantera Samson",
+-31712.0,
+50896.0
+],
+[
+"Área de descanso Grub n' Gulp",
+6893.6,
+59389.9
+],
+[
+"Fábrica de herramientas H&H",
+-19655.4,
+114345.9
+],
+[
+"Cisterna Sur",
+-24480.0,
+104784.0
+],
+[
+"Campamento McCarran",
+-19736.0,
+75896.0
+],
+[
+"Suites Monte Carlo",
+-38039.8,
+97184.5
+],
+[
+"Granjas de mediaría de la RNC",
+-9320.0,
+85176.0
+],
+[
+"Parque empresarial de Aerotech",
+-522.4,
+74941.0
+],
+[
+"Contrabandistas",
+-11920.0,
+99776.0
+],
+[
+"Estación de bombeo Oeste",
+-25680.0,
+65088.0
+],
+[
+"Clínica de New Vegas",
+1472.0,
+108176.0
+],
+[
+"Cadáver del ranger Morales",
+6634.2,
+43439.7
+],
+[
+"Motel El Rey",
+-23464.4,
+74436.1
+],
+[
+"Estación de bombeo Este",
+5683.1,
+86936.7
+],
+[
+"Cañada del escorpión",
+-3461.1,
+-13952.3
+],
+[
+"Campamento de los Grandes Khan",
+-49267.5,
+16769.1
+],
+[
+"Subestación de El Dorado",
+14240.7,
+15703.8
+],
+[
+"Dry Lake de El Dorado",
+31159.3,
+10965.1
+],
+[
+"Puesto de comercio 188",
+29675.4,
+31777.5
+],
+[
+"Sloan",
+-29580.2,
+7734.2
+],
+[
+"Terminal ferroviaria del Servicio de Emergencias",
+-28859.3,
+-52039.2
+],
+[
+"Autocine de California Sunset",
+-67587.5,
+-60038.3
+],
+[
+"Fuente de Goodsprings",
+-63497.8,
+-18021.8
+],
+[
+"Hidden Valley",
+-16405.0,
+-4864.0
+],
+[
+"Correccional de la RNC",
+-33224.6,
+-26213.2
+],
+[
+"Clark Field",
+32560.0,
+-48448.0
+],
+[
+"Novac",
+22204.9,
+-32624.3
+],
+[
+"Chatarrería de Gibson",
+24083.1,
+-19740.0
+],
+[
+"Base ranger Charlie",
+4817.0,
+-50100.5
+],
+[
+"Instalaciones de ensayos de REPCONN",
+-8472.0,
+-29784.0
+],
+[
+"Sede de REPCONN",
+1469.4,
+41853.7
+],
+[
+"Base aérea de Nellis",
+34322.0,
+125976.0
+],
+[
+"Black Mountain",
+3171.3,
+11634.0
+],
+[
+"Refugio 34",
+20332.0,
+82751.5
+],
+[
+"HELIOS 1",
+21998.0,
+-9950.1
+],
+[
+"Lago Las Vegas",
+28400.0,
+56544.0
+],
+[
+"Refugio 11",
+26260.0,
+21624.0
+],
+[
+"Parque ferroviario Gypsum",
+38616.0,
+84376.0
+],
+[
+"Campamento Searchlight",
+26318.8,
+-96652.2
+],
+[
+"Mina Techatticup",
+61056.0,
+-47460.0
+],
+[
+"Nelson",
+53312.0,
+-33632.0
+],
+[
+"Campamento Golf",
+31040.0,
+62864.0
+],
+[
+"Boulder City",
+51202.5,
+22127.3
+],
+[
+"Campamento Roca Beach",
+53808.0,
+38384.0
+],
+[
+"Campamento Forlorn Hope",
+59452.3,
+-11007.3
+],
+[
+"Bitter Springs",
+73323.1,
+88910.4
+],
+[
+"Campamento Guardian",
+92496.0,
+71608.0
+],
+[
+"Nipton",
+-32672.0,
+-93824.0
+],
+[
+"Quarry Junction",
+-35777.9,
+16256.3
+],
+[
+"Refugio 22",
+-63491.3,
+107405.2
+],
+[
+"Primm",
+-56752.0,
+-52992.0
+],
+[
+"Puesto de avanzada Mojave",
+-83001.0,
+-101871.0
+],
+[
+"Goodsprings",
+-70992.0,
+2560.0
+],
+[
+"Refugio 19",
+-43680.0,
+38208.0
+],
+[
+"Red Rock Canyon",
+-76022.0,
+67091.2
+],
+[
+"Parque estatal Spring Mt. Ranch",
+-72696.1,
+47051.6
+],
+[
+"Jacobstown",
+-108427.4,
+96469.8
+],
+[
+"Cerro de Coyote Tail",
+65711.6,
+81661.6
+],
+[
+"Cueva de suministros escondida",
+-22030.7,
+-78376.9
+],
+[
+"Caravana despedida de Durable Dunn",
+8062.0,
+95028.0
+],
+[
+"Caravana despedida de Griffin Wares",
+-54080.0,
+123312.0
+],
+[
+"Caravana despedida de Reed Imports",
+-3744.0,
+54336.0
+]
+]

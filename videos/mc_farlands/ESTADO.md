@@ -20,8 +20,8 @@
 - https://youtu.be/v6Upu2sHauc · privado → público **lun 21-dic 14:00 UTC (8:00 CDMX)**. Título y descripción ES por API, .srt, miniatura EN.
 - Studio: pantalla final (video Herobrine 1QC6hfh2y0s + suscribirse, 9:38-9:58) y tarjeta → Herobrine a las 9:40 (cierre_4) GUARDADAS. Canal sin monetizar: nada de anuncios.
 - 20-dic 10:58 ✔ DOBLAJE AL ESPAÑOL (pedido del usuario «Hazlo de una vez», vía Tlacuache; receta de mc_herobrine): `doblaje_es/` con `textos_es.json` (68 frases; «Tierras Lejanas» = nombre oficial en español), voz Alex es (cuenta 4, 2 049 créditos; 7 frases acortadas para caber, las viejas en `doblaje_es/voz/_v1/`), 26 con atempo ≤ 1,12, mezcla −14,01 LUFS / −1,11 dBTP, 598,12 s = el MASTER, `idioma_voz` OK 68/68. Archivo: `salida/farlands_audio_es.m4a` (AAC 100k, 8,0 MB).
-- **PENDIENTE (con el usuario):** pista de audio ES en Studio > v6Upu2sHauc > Idiomas > Español > Audio > Añadir > Seleccionar archivo (`salida/farlands_audio_es.m4a`, con `file_upload`: un clic suyo) > Publicar.
-- **PENDIENTE (con el usuario):** miniatura ES (`salida/miniatura_es.jpg`) en Studio > Idiomas con `file_upload` (un clic suyo) → `python fab.py yt miniatura_idioma v6Upu2sHauc`.
+- ✅ 20-dic ~11:05: pista de audio ES SUBIDA y publicada en Studio (Idiomas > Español > Audio, `salida/farlands_audio_es.m4a`, 598,1 s = MASTER; idioma_voz OK), con el clic del usuario en la PC.
+- ✅ 20-dic ~10:45: miniatura ES subida en Studio > Idiomas > Español; `yt miniatura_idioma v6Upu2sHauc` sin pendientes.
 
 ## Sesiones
 - 19-dic: sesión hija de Tlacuache: guion → voz → clips → efectos → Atlas (Gavilán, 9 tomas) → MASTER → subida. Para retomar: «continúa el video mc_farlands» (solo falta la miniatura ES).

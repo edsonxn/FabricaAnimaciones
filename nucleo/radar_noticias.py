@@ -7,7 +7,7 @@ picos de audiencia: si hay algo nuevo y lo bastante grande, se prioriza un video
 Pasos (docs/radar_noticias.md):
   python nucleo/radar_noticias.py recolectar      # sin tokens: radar.json + gráficas (canales/metricas/radar/AAAA-MM-DD/)
   (agente Opus: lee radar.json, comprueba en la web y escribe veredicto.json; prompt en docs/radar_noticias.md)
-  python nucleo/radar_noticias.py reporte [--rayo] # imágenes del reporte (álbum vertical) + reporte.md; --rayo lo manda al celular
+  python nucleo/radar_noticias.py reporte [--rayo] # láminas + PDF (SIEMPRE PDF) + reporte.md; --rayo manda el PDF al celular
 """
 import json, os, re, sys, subprocess, textwrap, time, datetime as dt, email.utils, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -280,8 +280,13 @@ def reporte(fecha=None):
         plt.close(f)
         rutas.append(p)
     _md(R, V, os.path.join(sal, f"radar_{R['fecha']}.md"))
-    print(f"{len(rutas)} láminas → {sal}")
-    return sal, rutas
+    # 19-dic-2026 (el usuario): el reporte SIEMPRE en PDF, para leerlo cómodo en el celular (una lámina por página)
+    from PIL import Image
+    ims = [Image.open(p).convert("RGB") for p in rutas]
+    pdf = os.path.join(sal, f"Radar_fabrica_{R['fecha']}.pdf")
+    ims[0].save(pdf, save_all=True, append_images=ims[1:], resolution=100.0)
+    print(f"{len(rutas)} láminas → {sal}\nPDF → {pdf}")
+    return pdf, rutas
 
 
 def _md(R, V, p):
@@ -296,9 +301,10 @@ def _md(R, V, p):
     open(p, "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 
-def rayo(sal):
-    subprocess.Popen([RAYO, sal], creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
-    print("Mandado por Rayo:", sal)
+def rayo(pdf):
+    """Manda SOLO el PDF (19-dic-2026, el usuario: siempre en PDF)."""
+    subprocess.Popen([RAYO, pdf], creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    print("Mandado por Rayo:", pdf)
 
 
 if __name__ == "__main__":

@@ -48,5 +48,6 @@ entrada ahí).
 > audiencia. No inventes cifras; si no se pudo comprobar, dilo. Sin Sonnet. Responde al final con las decisiones globales.
 
 ## Envío
+- **SIEMPRE en PDF (el usuario, 19-dic-2026: «para poderlo leer más cómodo»):** `reporte` arma `Radar_fabrica_AAAA-MM-DD.pdf` (una lámina por página) y `--rayo` manda SOLO el PDF. Las PNG quedan en la carpeta como respaldo.
 - Rayo: `python nucleo/radar_noticias.py reporte --rayo` (carpeta entera al POCO X7). El usuario pidió el reporte por Rayo o WhatsApp
   (19-dic-2026): esto es un pedido permanente para el radar, no para otros archivos (§R67 sigue para lo demás).

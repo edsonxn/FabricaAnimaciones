@@ -79,6 +79,7 @@ Photorealistic, natural phone-video look. Do not add subtitles, captions, on-scr
 - Contenido realista de personas reales en redes: rotular «Hecho con IA» (Meta/TikTok/YouTube lo piden).
 
 ## 5. Bajar sin ventanas (Chrome)
+**REGLA (el usuario, 19-dic-2026, reitera la del 23-oct): NINGUNA sesión abre la ventana «Guardar como» de Windows al bajar de Flow; se quedan atoradas en la computadora.** Nunca «Descargar» a secas en el navegador integrado: URL firmada (gancho de fetch o `read_network_requests`) + `curl`. Si una ventana quedó abierta, ciérrala antes de seguir.
 Gancho en `window.fetch` que guarda las URL `flow-content.google/video/<id>?…` + `HTMLAnchorElement.prototype.click` anulado →
 el botón de descarga del recurso dispara la URL → `fetch(url)` en la página y POST a un receptor local (ej.
 `videos/campana_dc_superdaniel/recibe.py`, puerto 18792 con `Access-Control-Allow-Private-Network`). El 8792 dio WinError 10013.

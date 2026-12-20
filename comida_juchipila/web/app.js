@@ -96,6 +96,37 @@ const SUERTE = new Map();
 const PESO_DEST = { "cenaduria-chenda": 3.5, "burguers-el-davis": 3.5 };
 const suerte = b => { if (!SUERTE.has(b.slug)) SUERTE.set(b.slug, -(Math.random() ** (1 / (PESO_DEST[b.slug] || 1)))); return SUERTE.get(b.slug); };
 
+
+// ---------- ¿abierto ahora? (20-dic, Edson) ----------
+// altas.json → horas = {lun:"18:00-23:00", mar:"…", …}; día que falta = cerrado; "?" = hora sin confirmar (8 a.m.-10 p.m.).
+// Sin «horas» no sabemos su horario: nunca se apaga. Hora de Juchipila = Centro de México (UTC-6, sin horario de verano).
+const DIAS_H = ["dom", "lun", "mar", "mie", "jue", "vie", "sab"];
+const NOM_DIA = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+const minH = (t, def) => { if (!t || t === "?") return def; const [h, m] = t.split(":").map(Number); return h * 60 + (m || 0); };
+function rangosDia(b, d) {
+  const t = b.horas && b.horas[DIAS_H[(d + 7) % 7]];
+  if (!t) return [];
+  return String(t).split(",").map(x => x.trim()).filter(Boolean).map(x => {
+    if (x === "?") return [480, 1320];
+    const [a, z] = x.split("-"); const i = minH(a, 480); let f = minH(z, 1320); if (f <= i) f += 1440;   // cruza la medianoche
+    return [i, f];
+  });
+}
+function relojJch() { const t = new Date(Date.now() - 6 * 3600e3); return { d: t.getUTCDay(), m: t.getUTCHours() * 60 + t.getUTCMinutes() }; }
+function fmtHora(m) { m %= 1440; const h = Math.floor(m / 60), mm = m % 60; return `${h % 12 || 12}${mm ? ":" + String(mm).padStart(2, "0") : ""} ${h < 12 ? "a.m." : "p.m."}`; }
+function estadoHoras(b) {
+  if (!b || !b.horas) return null;
+  const { d, m } = relojJch();
+  for (const [i, f] of rangosDia(b, d)) if (m >= i && m < f) return { abierto: true, txt: `Cierra ${f >= 1440 ? (f === 1440 ? "a medianoche" : fmtHora(f)) : fmtHora(f)}` };
+  for (const [i, f] of rangosDia(b, d - 1)) if (f > 1440 && m < f - 1440) return { abierto: true, txt: `Cierra ${fmtHora(f)}` };
+  for (let k = 0; k < 8; k++) {
+    const sig = rangosDia(b, d + k).map(r => r[0]).filter(i => k > 0 || i > m).sort((x, y) => x - y)[0];
+    if (sig != null) return { abierto: false, txt: `Abre ${k === 0 ? "hoy" : k === 1 ? "mañana" : "el " + NOM_DIA[(d + k) % 7]} ${fmtHora(sig)}` };
+  }
+  return { abierto: false, txt: "Sin días confirmados" };
+}
+const cerradoAhora = b => { const e = estadoHoras(b); return !!(e && !e.abierto); };
+
 // ---------- barra superior ----------
 addEventListener("scroll", () => $(".tope")?.classList.toggle("con-borde", scrollY > 8), { passive: true });
 
@@ -116,7 +147,9 @@ function tarjeta(b, i = 0) {
   const c = CAT[b.cat] || { e: "🍴", n: "Comida", color: "#7d6b5d", slug: "" };
   const mapa = b.lat ? `<a class="bt mapa" href="https://www.google.com/maps/search/?api=1&query=${b.lat},${b.lng}" target="_blank" rel="noopener" aria-label="Cómo llegar a ${esc(b.nombre)}">📍 <span class="tx">Cómo llegar</span></a>` : "";
   const ver = `<a class="bt ver" href="${R}negocio/${b.slug}/${b.menu ? "#menu" : ""}">${b.menu ? "Ver menú y pedir" : "Ver negocio"} <span class="fl">→</span></a>`;
+  const eh = estadoHoras(b);
   const sellos = [
+    eh ? `<span class="sello ${eh.abierto ? "abre" : "cerr"}">${eh.abierto ? "● Abierto" : "🌙 Cerrado"} · ${esc(eh.txt)}</span>` : "",
     b.destacado ? `<span class="sello top">★ Destacado</span>` : "",
     b.confirmado ? `<span class="sello ok">✔ Confirmado</span>` : "",
     b.domicilio === true ? `<span class="sello dom">🛵 ${b.envio === "gratis" ? "Envío gratis" : typeof b.envio === "number" ? "Envío $" + b.envio : String(b.envio || "").startsWith("desde") ? "Envío " + b.envio.replace("desde ", "desde $") : "A domicilio"}</span>` : "",
@@ -129,7 +162,7 @@ function tarjeta(b, i = 0) {
     ? `<a class="bt llama" href="tel:+52${b.tel}" aria-label="Llamar al ${fmt(b.tel)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span class="tx">${fmt(b.tel)}</span></a><a class="bt wa" href="https://wa.me/52${b.tel}?text=${encodeURIComponent("Hola, los encontré en ¿Qué comemos? Juchipila. ¿Me toman un pedido?")}" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.6 20.4l1.2-4.1A8.4 8.4 0 1 1 8 19.2z"/><path fill="currentColor" d="M9.1 7.6c.3-.4.8-.4 1 .1l.7 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.7c.5.2.5.7.1 1-.8.8-2 1-3 .6-2-.9-3.6-2.5-4.5-4.5-.5-1-.2-2.2.6-3z"/></svg><span class="tx">WhatsApp</span></a><span class="salto"></span>${mapa}${ver}`
     : `<a class="bt falta" href="${R}agrega-tu-negocio/?de=${encodeURIComponent(b.slug)}">¿Tienes su teléfono? Pásalo</a><span class="salto"></span>${mapa}${ver}`;
   const ft = b.foto ? RUTA(b.foto) : R + "assets/cats/" + b.cat + ".jpg";
-  return `<article class="tarj con-ft${b.destacado ? " dest" : ""}${b.marca ? " marca" : ""}" data-slug="${b.slug}"${b.marca ? ` data-letra="${esc(b.marca.letra || "")}" data-patron="${esc(b.marca.patron || "")}"` : ""} style="--i:${Math.min(i, 12)};--c:${c.color}${estiloMarca(b.marca)}"><i class="tarj-ft" aria-hidden="true" style="background-image:url('${ft}')"></i>
+  return `<article class="tarj con-ft${b.destacado ? " dest" : ""}${b.marca ? " marca" : ""}${eh && !eh.abierto ? " cerrado" : ""}" data-slug="${b.slug}"${b.marca ? ` data-letra="${esc(b.marca.letra || "")}" data-patron="${esc(b.marca.patron || "")}"` : ""} style="--i:${Math.min(i, 12)};--c:${c.color}${estiloMarca(b.marca)}"><i class="tarj-ft" aria-hidden="true" style="background-image:url('${ft}')"></i>
     ${b.logo ? `<div class="ico foto logo" aria-hidden="true" style="background-image:url(${RUTA(b.logo)})"></div>` : c.k && c.k !== "otros" ? `<div class="ico foto" aria-hidden="true" style="background-image:url(${R}assets/cats/ico/${c.k}.jpg)"></div>` : `<div class="ico" aria-hidden="true">${c.e}</div>`}
     <a class="nom" href="${R}negocio/${b.slug}/">${esc(b.nombre)} <span class="fl" aria-hidden="true">›</span></a>
     <div><div class="det">${esc(b.vende || c.n)}${b.dir ? " · " + esc(b.dir) : ""}</div><div class="sellos">${sellos}</div></div>
@@ -175,12 +208,12 @@ function pintarLista() {
   const caja = $("#lista");
   if (!caja || !D) return;
   const todos = D.negocios.filter(coincide);
-  let orden = todos.sort((a, b) => (b.destacado | 0) - (a.destacado | 0) || (a.estado === "reportado") - (b.estado === "reportado") || (b.domicilio ? 1 : 0) - (a.domicilio ? 1 : 0) || (!!b.tel) - (!!a.tel) || (b.confirmado | 0) - (a.confirmado | 0) || (b.puntaje || 3.5) - (a.puntaje || 3.5) || ((CAT[a.cat] || {}).grupo === "comer" ? 0 : 1) - ((CAT[b.cat] || {}).grupo === "comer" ? 0 : 1));
+  let orden = todos.sort((a, b) => cerradoAhora(a) - cerradoAhora(b) || (b.destacado | 0) - (a.destacado | 0) || (a.estado === "reportado") - (b.estado === "reportado") || (b.domicilio ? 1 : 0) - (a.domicilio ? 1 : 0) || (!!b.tel) - (!!a.tel) || (b.confirmado | 0) - (a.confirmado | 0) || (b.puntaje || 3.5) - (a.puntaje || 3.5) || ((CAT[a.cat] || {}).grupo === "comer" ? 0 : 1) - ((CAT[b.cat] || {}).grupo === "comer" ? 0 : 1));
   const conTel = orden.filter(b => b.tel).length;
   const c = CAT[filtro];
   const total = orden.length;
   const tres = !texto && filtro === "todos" && !verTodos && total > 3;
-  if (tres) orden = [...orden].sort((a, b) => (b.estado !== "reportado") - (a.estado !== "reportado") || (!!b.tel) - (!!a.tel) || suerte(a) - suerte(b)).slice(0, 3);
+  if (tres) orden = [...orden].sort((a, b) => cerradoAhora(a) - cerradoAhora(b) || (b.estado !== "reportado") - (a.estado !== "reportado") || (!!b.tel) - (!!a.tel) || suerte(a) - suerte(b)).slice(0, 3);
   $("#lista-h").textContent = texto ? `Resultados para «${$("#q").value.trim()}»` : c ? `${c.e} ${c.n}` : filtro === "domicilio" ? "🛵 A domicilio"
     : tres ? "⭐ Destacados de hoy" : "Todos los lugares";
   const resto = () => D.negocios.filter(b => !soloDom || b.domicilio === true).slice(0, 6).map(tarjeta).join("");
@@ -387,7 +420,7 @@ function abrirMapa() {
       const enfoque = QC.pagina === "negocio" ? D.negocios.find(b => b.slug === QC.slug) : null;
       caja.addEventListener("pointerdown", () => medir("mapa", { cat: filtro }), { once: true, passive: true });
       mapa = await crearMapa(caja, {
-        valle, negocios: D.negocios, categorias: D.categorias, raiz: R,
+        valle, negocios: D.negocios, categorias: D.categorias, raiz: R, cerrado: cerradoAhora,
         alTocar: b => abrirHoja(b), inicio: enfoque || VUELTA?.cam ? "foco" : "intro",
       });
       if (soloDom && !enfoque) mapa.filtrar(filtro, { dom: true, volar: false });
@@ -413,6 +446,7 @@ $("#zoom-menos")?.addEventListener("click", () => mapa && mapa.zoom(1.4));
 function ruleta(destacados) {
   const caja = $("#ruleta");
   if (!caja) return;
+  if (D && destacados.some(d => !cerradoAhora(D.negocios.find(x => x.slug === d.slug)))) destacados = destacados.filter(d => !cerradoAhora(D.negocios.find(x => x.slug === d.slug)));
   const tarjetas = destacados.map(d => {
     const b = D.negocios.find(x => x.slug === d.slug) || {};
     const media = d.video
@@ -700,6 +734,30 @@ const datos = fetch(`${R}assets/negocios.json`).then(r => r.json()).then(async d
   }
 });
 setTimeout(() => $(".telon")?.remove(), 1400);
+// 20-dic: en la ficha, letrero de abierto / cerrado ahora; y cada minuto se repinta si alguien abrió o cerró
+function letreroFicha() {
+  if (QC.pagina !== "negocio" || !D) return;
+  const b = D.negocios.find(x => x.slug === QC.slug), e = estadoHoras(b), cab = $(".ficha h1")?.parentElement;
+  if (!cab) return;
+  let s = $(".hora-ya", cab);
+  if (!e) { s?.remove(); return; }
+  if (!s) { s = document.createElement("span"); cab.append(s); }
+  s.className = "hora-ya " + (e.abierto ? "abre" : "cerr");
+  s.textContent = (e.abierto ? "● Abierto ahora · " : "🌙 Cerrado ahora · ") + e.txt;
+}
+datos.then(letreroFicha);
+let firmaHoras = "";
+setInterval(() => {
+  if (!D) return;
+  const f = D.negocios.map(b => (cerradoAhora(b) ? 1 : 0)).join("");
+  if (f === firmaHoras) return;
+  const primera = !firmaHoras; firmaHoras = f;
+  if (primera) return;
+  letreroFicha();
+  if ($("#lista") && !$("#lista").contains(document.activeElement)) pintarLista();
+  mapa?.horas?.();
+}, 60000);
+datos.then(() => { firmaHoras = D.negocios.map(b => (cerradoAhora(b) ? 1 : 0)).join(""); });
 
 
 // ---------- ruleta «¿No sabes qué comer?» ----------
@@ -751,7 +809,8 @@ setTimeout(() => $(".telon")?.remove(), 1400);
       if (k < 1) requestAnimationFrame(paso2);
       else {
         girando = false; bt.disabled = false; bt.textContent = "🎲 Otra vez";
-        const c = segs[elegido], lista = D.negocios.filter(b => b.cat === c.k && b.tel && b.estado !== "reportado");
+        const c = segs[elegido], lista0 = D.negocios.filter(b => b.cat === c.k && b.tel && b.estado !== "reportado");
+        const lista = lista0.filter(b => !cerradoAhora(b)).length ? lista0.filter(b => !cerradoAhora(b)) : lista0;   // 20-dic: no recomienda cerrados
         const b = lista[Math.floor(Math.random() * lista.length)];
         medir("cat", { cat: "suerte:" + c.k, slug: b?.slug });
         res.innerHTML = `<div class="suerte-dice">¡Hoy toca <b>${esc(c.e + " " + c.n.split(",")[0].toLowerCase())}</b>!</div>
@@ -953,7 +1012,8 @@ const revolver = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { con
 let RL = null;
 function reelsActivos() {
   const todos = (D?.negocios || []).filter(b => b.estado !== "reportado" && b.estado !== "baja" && (b.tel || b.video));   // 19-dic: La Frioteka (sin teléfono) también sale con su video
-  const dom = RL?.dom ? todos.filter(b => b.domicilio === true) : todos;
+  const dom0 = RL?.dom ? todos.filter(b => b.domicilio === true) : todos;
+  const dom = dom0.filter(b => !cerradoAhora(b)).length >= 2 ? dom0.filter(b => !cerradoAhora(b)) : dom0;   // 20-dic: Antojos no recomienda cerrados
   return dom.length ? dom : todos;
 }
 function vueltaReels(primera) {

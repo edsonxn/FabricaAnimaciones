@@ -947,3 +947,13 @@ html:active-view-transition-type(atras)::view-transition-old(root){z-index:2;box
 .rl-a:active{transform:scale(.88)}
 
 .dest-tarj:active,.cat:active,.ir-lista:active,.ir-reels:active{transform:scale(.96)}
+/* 20-dic: abierto / cerrado ahora (horas de altas.json) */
+.sello.abre{background:#dff3e4;color:#1f6b3a;font-weight:800}
+.sello.cerr{background:#e9e4de;color:#5c534b;font-weight:800}
+.tarj.cerrado{filter:grayscale(.85);opacity:.72}
+.tarj.cerrado:hover,.tarj.cerrado:focus-within{opacity:.9}
+.tarj.cerrado .tarj-ft{opacity:.35}
+.hora-ya{display:table;margin-top:8px;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:5px 12px;border-radius:999px;font-weight:800;font-size:13.5px}
+.hora-ya.abre{background:#dff3e4;color:#1f6b3a}
+.hora-ya.cerr{background:#3a322c;color:#f3e7d2}
+.tarj.en-hoja.cerrado{filter:none;opacity:1}.tarj.en-hoja.cerrado .tarj-ft{opacity:1}

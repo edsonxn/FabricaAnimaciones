@@ -487,7 +487,7 @@ def main():
     if not os.path.exists(os.path.join(A, "valle.json")):
         sys.exit("Falta assets/valle.json: corre exportar_valle.py")
     publicos = [{k: b.get(k) for k in ("slug", "nombre", "cat", "tel", "dir", "col", "lat", "lng", "x", "y", "vende", "domicilio",
-                                       "horario", "confirmado", "destacado", "envio", "calif", "n_res", "puntaje", "estado", "foto", "foto_credito", "video", "video_poster", "sucursales", "logo", "marca")}
+                                       "horario", "horas", "confirmado", "destacado", "envio", "calif", "n_res", "puntaje", "estado", "foto", "foto_credito", "video", "video_poster", "sucursales", "logo", "marca")}
                 | {"menu": bool(b.get("menu") or b.get("menu_fotos")),
                    "platos": " ".join(i["n"] for s in (b.get("menu") or []) for i in s.get("items", []))[:1500]} for b in NEG]
     json.dump(dict(actualizado=D["actualizado"], categorias=D["categorias"], negocios=publicos),

@@ -15,7 +15,7 @@ function decodificar(v, campo = "z", n = v.n) {
   return z;
 }
 
-export async function crearMapa(caja, { valle, negocios, categorias, alTocar, inicio = "intro", paseo = true, escalaPin = 1, interactivo = true, manual = false, raiz = "" }) {
+export async function crearMapa(caja, { valle, negocios, categorias, alTocar, inicio = "intro", paseo = true, escalaPin = 1, interactivo = true, manual = false, raiz = "", cerrado = null }) {
   const n = valle.n, M = valle.medio, paso = (2 * M) / (n - 1);
   const Z = decodificar(valle);
   // relieve FINO del pueblo (20 m, ±tm de la plaza) para que se lean cerros, subidas y lo bajo junto al río
@@ -996,12 +996,13 @@ export async function crearMapa(caja, { valle, negocios, categorias, alTocar, in
     const lugares = b.sucursales && b.sucursales.length ? b.sucursales : [b];   // un pin por sucursal
     lugares.forEach((L, i) => {
       if (L.x == null || L.y == null) return;
-      const mat = new THREE.SpriteMaterial({ map: b.logo ? texturaLogo(b, !b.tel) : textura(b.cat, !b.tel), sizeAttenuation: false, depthTest: false, transparent: true });
+      const gris = !b.tel || !!(cerrado && cerrado(b));        // 20-dic: cerrado ahora = pin gris (sigue tocándose)
+      const mat = new THREE.SpriteMaterial({ map: b.logo ? texturaLogo(b, gris) : textura(b.cat, gris), sizeAttenuation: false, depthTest: false, transparent: true });
       const sp = new THREE.Sprite(mat);
       sp.center.set(0.5, 0.06);
       sp.position.set(L.x, alto(L.x, L.y) + 4, -L.y);
-      sp.renderOrder = b.tel ? 3 : 2;
-      sp.userData = { b, suc: b.sucursales ? i : -1, x: L.x, y: L.y, base: (b.tel ? 0.058 : 0.036) * escalaPin * (b.logo ? 1.2 : 1), ahora: 0, meta: 0, retraso: 0 };
+      sp.renderOrder = b.tel && !gris ? 3 : 2;
+      sp.userData = { b, gris, suc: b.sucursales ? i : -1, x: L.x, y: L.y, base: (b.tel && !gris ? 0.058 : b.tel ? 0.046 : 0.036) * escalaPin * (b.logo ? 1.2 : 1), ahora: 0, meta: 0, retraso: 0 };
       sp.scale.setScalar(0.0001);
       escena.add(sp); pines.push(sp);
     });
@@ -1277,7 +1278,8 @@ export async function crearMapa(caja, { valle, negocios, categorias, alTocar, in
   let tour = null;
   const angCerca = (a, b) => { let d = b - a; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; return a + d; };
   function tourSiguiente() {
-    const cand = negocios.filter(b => b.x != null && b.tel && b.estado !== "reportado" && b !== tour.actual && (!tour.filtro || tour.filtro(b)));
+    const cand0 = negocios.filter(b => b.x != null && b.tel && b.estado !== "reportado" && b !== tour.actual && (!tour.filtro || tour.filtro(b)));
+    const cand = cerrado && cand0.some(b => !cerrado(b)) ? cand0.filter(b => !cerrado(b)) : cand0;   // 20-dic: el tour visita los abiertos
     if (!cand.length) { tourParar(); return; }
     const b = cand[Math.floor(Math.random() * cand.length)];
     const dist = Math.hypot(b.x - rig.tx, b.y - rig.ty);
@@ -1417,6 +1419,19 @@ export async function crearMapa(caja, { valle, negocios, categorias, alTocar, in
   return {
     filtrar: (k, o) => aplicar(k, o), enfocar, zoom, camara: rig, ir,
     fijar: v => { anim = null; Object.assign(rig, v); sucio = true; },
+    horas: () => {                                           // 20-dic: alguien abrió o cerró → repinta sus pines
+      if (!cerrado) return;
+      for (const p of pines) {
+        const b = p.userData.b, gris = !b.tel || !!cerrado(b);
+        if (gris === p.userData.gris) continue;
+        const viejo = p.userData.base;
+        p.userData.gris = gris; p.material.map = b.logo ? texturaLogo(b, gris) : textura(b.cat, gris); p.material.needsUpdate = true;
+        p.renderOrder = b.tel && !gris ? 3 : 2;
+        p.userData.base = (b.tel && !gris ? 0.058 : b.tel ? 0.046 : 0.036) * escalaPin * (b.logo ? 1.2 : 1);
+        if (p.userData.meta > 0) p.userData.meta *= p.userData.base / viejo;
+      }
+      sucio = true;
+    },
     pines, alto, renderer, escena, cam,
     pintar: (dt = 0) => { decoCuadro(dt || 1); colocar(); renderer.render(escena, cam); nombresCalles(); },
     tour: { iniciar: tourIniciar, parar: tourParar, activo: () => !!tour },

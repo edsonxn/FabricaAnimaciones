@@ -1,0 +1,2822 @@
+[
+ {
+  "nombre": "Gorditas Doña Raquel",
+  "cat": "gorditas",
+  "tel": "467 102 8167",
+  "dir": "Emiliano Zapata 119",
+  "col": "Enrique Estrada",
+  "lat": 21.4160584,
+  "lng": -103.1131014,
+  "vende": "Gorditas de queso, lomo de puerco y chorizo; tacos dorados y bolillo preparado",
+  "horario": "Todos los días de 8:30 a.m. a 9:30 p.m. (viernes hasta 10:30 p.m.)",
+  "domicilio": false,
+  "alta": "2026-12-17",
+  "fuente": "edson",
+  "confirmado": false,
+  "foto": "fotos/gorditas-dona-raquel.jpg",
+  "foto_credito": "Foto del negocio en Google Maps",
+  "nota": "18-dic: Edson confirma que NO lleva a domicilio (solo para recoger). Falta menú con precios.",
+  "igual_a": "gorditas-raquel",
+  "marca": {
+   "c1": "#B5562A",
+   "c2": "#3A1A0A",
+   "tinta": "#FFFFFF",
+   "acento": "#B5562A",
+   "letra": "AlfaSlab",
+   "patron": "picado",
+   "nota_marca": "sin logo: tono de sus gorditas doradas"
+  },
+  "horas": {
+   "lun": "08:30-21:30",
+   "mar": "08:30-21:30",
+   "mie": "08:30-21:30",
+   "jue": "08:30-21:30",
+   "vie": "08:30-22:30",
+   "sab": "08:30-21:30",
+   "dom": "08:30-21:30"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-18",
+  "fuente": "edson",
+  "confirmado": false,
+  "nombre": "Alitas «Bajo el Cielo»",
+  "cat": "alitas",
+  "tel": "33 1792 2935",
+  "dir": "Amado Nervo 28",
+  "col": "Centro",
+  "lat": 21.4155404,
+  "lng": -103.1182749,
+  "vende": "Alitas, boneless y botanas",
+  "horario": "Todos los días de 6 p.m. a 12 a.m. (martes cerrado)",
+  "nota": "18-dic: Edson les consume y sabe que llevan a domicilio. Menú con precios del 18-dic (foto que mandó Edson). Falta costo de envío.",
+  "menu": [
+   {
+    "seccion": "Alitas",
+    "items": [
+     {
+      "n": "Alitas 6 piezas",
+      "p": 100
+     },
+     {
+      "n": "Alitas 8 piezas",
+      "p": 130
+     },
+     {
+      "n": "Alitas 10 piezas",
+      "p": 150
+     },
+     {
+      "n": "Alitas 12 piezas",
+      "p": 170
+     },
+     {
+      "n": "Alitas 24 piezas",
+      "p": 300
+     }
+    ]
+   },
+   {
+    "seccion": "Boneless",
+    "items": [
+     {
+      "n": "Boneless 6 piezas",
+      "p": 110
+     },
+     {
+      "n": "Boneless 8 piezas",
+      "p": 135
+     },
+     {
+      "n": "Boneless 10 piezas",
+      "p": 155
+     },
+     {
+      "n": "Boneless 12 piezas",
+      "p": 175
+     },
+     {
+      "n": "Boneless 24 piezas",
+      "p": 315
+     }
+    ]
+   },
+   {
+    "seccion": "Hamburguesas",
+    "items": [
+     {
+      "n": "Hamburguesa de res",
+      "p": 100,
+      "d": "Jitomate, cebolla, lechuga, chiles curtidos"
+     },
+     {
+      "n": "Hamburguesa de pollo",
+      "p": 110,
+      "d": "Jitomate, cebolla, lechuga, chiles curtidos"
+     },
+     {
+      "n": "Hamburguesa de crunch",
+      "p": 120,
+      "d": "Jitomate, cebolla, lechuga, chiles curtidos, bañada en la salsa de tu preferencia"
+     },
+     {
+      "n": "Hamburguesa hawaiana",
+      "p": 140,
+      "d": "Jamón, tocino, piña, jitomate, cebolla, lechuga, chiles curtidos"
+     }
+    ]
+   },
+   {
+    "seccion": "Snack",
+    "items": [
+     {
+      "n": "4 tenders",
+      "p": 115
+     },
+     {
+      "n": "Dedos de queso",
+      "p": 70
+     },
+     {
+      "n": "Papa lisa",
+      "p": 50
+     },
+     {
+      "n": "Papa gajo",
+      "p": 65
+     },
+     {
+      "n": "Salchitacos (por pieza)",
+      "p": 10
+     },
+     {
+      "n": "Salchipulpos chicos",
+      "p": 50
+     },
+     {
+      "n": "Salchipulpos grandes",
+      "p": 70
+     },
+     {
+      "n": "Aros de cebolla",
+      "p": 60
+     }
+    ]
+   }
+  ],
+  "menu_nota": "Salsas: BBQ, tradicional, mango habanero, lemon pepper y parmesano. Todo ingrediente extra tiene costo adicional. Precios del menú que nos pasó el negocio; pueden cambiar.",
+  "menu_fotos": [
+   "fotos/alitas-bajo-el-cielo-menu-1.jpg"
+  ],
+  "marca": {
+   "c1": "#2E7FD1",
+   "c2": "#0D2A4A",
+   "tinta": "#FFFFFF",
+   "acento": "#2E7FD1",
+   "letra": "Oswald",
+   "patron": "estrellas",
+   "nota_marca": "sin logo: azul cielo por su nombre"
+  },
+  "horas": {
+   "lun": "18:00-24:00",
+   "mie": "18:00-24:00",
+   "jue": "18:00-24:00",
+   "vie": "18:00-24:00",
+   "sab": "18:00-24:00",
+   "dom": "18:00-24:00"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-18",
+  "fuente": "edson",
+  "confirmado": false,
+  "nombre": "Las Planchas",
+  "cat": "alitas",
+  "tel": "467 105 9930",
+  "dir": "Amado Nervo 12 (a un costado del Bodegón)",
+  "col": "Centro",
+  "lat": 21.4117427,
+  "lng": -103.1197115,
+  "vende": "Hamburguesas («la más famosa de Juchis»), alitas, tenders, boneless, ensaladas, tacos de barbacoa y asada, molletes y chilaquiles",
+  "horario": "De 9 a.m. a 4:30 p.m. (miércoles cerrado)",
+  "foto": "fotos/las-planchas.jpg",
+  "foto_credito": "Foto del negocio en Google Maps",
+  "igual_a": "las-planchas",
+  "nota": "18-dic: Edson les consume; Maps dice entrega a domicilio. Menú completo con precios del PDF que mandó Edson. Falta costo de envío.",
+  "menu": [
+   {
+    "seccion": "Desayunos (9 a.m. a 1 p.m.)",
+    "items": [
+     {
+      "n": "Desayuno amanecer",
+      "p": 145,
+      "d": "Dos huevos al gusto, 1 hot cake, papa hash brown y tocino"
+     },
+     {
+      "n": "Sándwich de pollo / jamón",
+      "p": 90
+     },
+     {
+      "n": "Sándwich de pollo crunchy",
+      "p": 95
+     },
+     {
+      "n": "Torta sureña",
+      "p": 105,
+      "d": "Milanesa de pollo, frijoles, chilaquiles con salsa a elegir, crema, queso fresco, cebolla asada y cilantro"
+     },
+     {
+      "n": "Tortiplancha",
+      "p": 90,
+      "d": "Barbacoa y carne asada"
+     },
+     {
+      "n": "Orden de quesabirrias y un consomé",
+      "p": 120,
+      "d": "4 piezas"
+     },
+     {
+      "n": "Bagel de pechuga de pavo con queso manchego",
+      "p": 90
+     },
+     {
+      "n": "Bagel de pollo con queso manchego",
+      "p": 90
+     },
+     {
+      "n": "Pan francés",
+      "p": 135,
+      "d": "Relleno de queso crema con arándanos y nuez, compota de frutos rojos y helado"
+     },
+     {
+      "n": "Molletes salados",
+      "p": 140,
+      "d": "2 piezas, con carne asada o barbacoa, pico de gallo y aguacate"
+     },
+     {
+      "n": "Molletes mixtos",
+      "p": 150
+     },
+     {
+      "n": "Hot cakes",
+      "p": 105,
+      "d": "2 piezas, con mantequilla, fruta y miel"
+     },
+     {
+      "n": "Extra hot cakes: Nutella",
+      "p": 20
+     },
+     {
+      "n": "Extra hot cakes: chocolate",
+      "p": 20
+     },
+     {
+      "n": "Extra hot cakes: mermelada",
+      "p": 20
+     },
+     {
+      "n": "Extra hot cakes: helado",
+      "p": 30
+     },
+     {
+      "n": "Chilaquiles",
+      "p": 100,
+      "d": "Salsa roja, verde o divorciados; con frijoles refritos con queso"
+     },
+     {
+      "n": "Chilaquiles especiales",
+      "p": 145,
+      "d": "Chile poblano relleno de chilaquiles, champiñones, tocino, frijoles y aguacate"
+     },
+     {
+      "n": "Agrega a tus chilaquiles: pollo",
+      "p": 35
+     },
+     {
+      "n": "Agrega a tus chilaquiles: carne asada",
+      "p": 35
+     },
+     {
+      "n": "Agrega a tus chilaquiles: guacamole",
+      "p": 30
+     },
+     {
+      "n": "Agrega a tus chilaquiles: huevo (2 pzas)",
+      "p": 35
+     },
+     {
+      "n": "Agrega a tus chilaquiles: arrachera",
+      "p": 65
+     },
+     {
+      "n": "Omelette sencillo",
+      "p": 105,
+      "d": "2 huevos con espinacas, frijoles o ensalada, pan y salsa de molcajete"
+     }
+    ]
+   },
+   {
+    "seccion": "Desayunos completos",
+    "items": [
+     {
+      "n": "Tri Plancha",
+      "p": 170,
+      "d": "Huevo al gusto + hot cakes de animalitos + chilaquiles + frijoles + café americano"
+     },
+     {
+      "n": "Omelette paradisíaco",
+      "p": 155,
+      "d": "3 huevos con carne asada, champiñones, queso, pimientos, espinacas, pico de gallo y aguacate"
+     },
+     {
+      "n": "Omelette mediterráneo",
+      "p": 190,
+      "d": "3 huevos con queso de cabra o crema y salmón, con ensalada griega"
+     },
+     {
+      "n": "Club Kids",
+      "p": 120,
+      "d": "Hot cakes de animalitos + fruta + chocomilk"
+     },
+     {
+      "n": "Omelette Alux",
+      "p": 155,
+      "d": "3 huevos sobre salsa roja con barbacoa de res, cebolla curtida y mozzarella"
+     },
+     {
+      "n": "Triada",
+      "p": 155,
+      "d": "Huevo al gusto o pollo crispy, pan francés con compota y tocino"
+     },
+     {
+      "n": "Plato caprichoso",
+      "p": 145,
+      "d": "Omelette cubierto con chilaquiles, queso, cebolla caramelizada y crema, con frijoles"
+     },
+     {
+      "n": "Waffles fresa o plátano + maple + mantequilla",
+      "p": 120
+     },
+     {
+      "n": "Waffles Nutella + plátano o fresa + mantequilla",
+      "p": 128
+     }
+    ]
+   },
+   {
+    "seccion": "Del mar",
+    "items": [
+     {
+      "n": "Camarones poblanos",
+      "p": 195,
+      "d": "Con arroz y vegetales"
+     },
+     {
+      "n": "Camarones a la diabla",
+      "p": 195,
+      "d": "Con arroz y vegetales"
+     },
+     {
+      "n": "Camarones al coco",
+      "p": 200,
+      "d": "Con arroz y vegetales"
+     },
+     {
+      "n": "Enchiladas verdes con fajitas de camarón",
+      "p": 195,
+      "d": "4 piezas, con arroz y ensalada"
+     },
+     {
+      "n": "Salmón en salsa poblana",
+      "p": 280,
+      "d": "280 g, con arroz y ensalada"
+     },
+     {
+      "n": "Salmón a la plancha o a la parrilla",
+      "p": 280,
+      "d": "280 g, con arroz y ensalada"
+     },
+     {
+      "n": "Salmón ennegrecido",
+      "p": 280,
+      "d": "280 g, con arroz y ensalada"
+     },
+     {
+      "n": "Pollo gratinado",
+      "p": 170,
+      "d": "Pechuga gratinada con queso, champiñones y tocino, yakimeshi y ensalada"
+     }
+    ]
+   },
+   {
+    "seccion": "Alitas y botanas",
+    "items": [
+     {
+      "n": "6 alitas",
+      "p": 120
+     },
+     {
+      "n": "12 alitas",
+      "p": 195
+     },
+     {
+      "n": "Tenders (250 g)",
+      "p": 120
+     },
+     {
+      "n": "Boneless (250 g)",
+      "p": 120
+     },
+     {
+      "n": "Aros de cebolla (6 piezas)",
+      "p": 65
+     },
+     {
+      "n": "Papas a la francesa",
+      "p": 55
+     },
+     {
+      "n": "Papas queso tocino",
+      "p": 95
+     }
+    ]
+   },
+   {
+    "seccion": "Hamburguesas (incluyen papas)",
+    "items": [
+     {
+      "n": "Hamburguesa Juchipila mi amor",
+      "p": 180,
+      "d": "150 g de arrachera, manchego, chiles güeros, cebolla caramelizada, lechuga y aguacate"
+     },
+     {
+      "n": "Clásica",
+      "p": 130
+     },
+     {
+      "n": "Master",
+      "p": 155,
+      "d": "Champiñones, tocino, cebolla y pimientos asados"
+     },
+     {
+      "n": "Pecadora",
+      "p": 165,
+      "d": "Doble queso, salchicha para asar, pimientos, aguacate"
+     },
+     {
+      "n": "La Famosa",
+      "p": 150,
+      "d": "Tocino, queso americano, aros de cebolla y salsa BBQ"
+     },
+     {
+      "n": "Hawaiana",
+      "p": 150,
+      "d": "Rellena de manchego, tocino, piña y salsa teriyaki"
+     },
+     {
+      "n": "Texana",
+      "p": 185,
+      "d": "Manchego, aderezo César, mermelada de tocino y cebolla crispy; con papas queso tocino"
+     },
+     {
+      "n": "Magna",
+      "p": 140,
+      "d": "Cheddar, tocino, pepinillos y aderezo especial"
+     },
+     {
+      "n": "Magna doble (300 g)",
+      "p": 190
+     },
+     {
+      "n": "De pollo a la plancha",
+      "p": 130
+     },
+     {
+      "n": "De pollo empanizado",
+      "p": 140
+     },
+     {
+      "n": "Pollo bañado en salsa (extra)",
+      "p": 10
+     }
+    ]
+   },
+   {
+    "seccion": "Carne y tacos",
+    "items": [
+     {
+      "n": "Fajitas de arrachera",
+      "p": 225,
+      "d": "Con frijoles o ensalada verde"
+     },
+     {
+      "n": "Fajitas de res",
+      "p": 190,
+      "d": "Con frijoles o ensalada verde"
+     },
+     {
+      "n": "Fajitas de pollo",
+      "p": 180,
+      "d": "Con frijoles o ensalada verde"
+     },
+     {
+      "n": "Orden de arrachera",
+      "p": 260,
+      "d": "Con cebolla asada, ejotes, verdura salteada y papas"
+     },
+     {
+      "n": "Guacamole extra",
+      "p": 30
+     },
+     {
+      "n": "Carne asada",
+      "p": 190,
+      "d": "Con frijoles, guacamole, salchicha, cebolla asada, tortillas y chile de molcajete"
+     },
+     {
+      "n": "Tacos de barbacoa con consomé (4 piezas)",
+      "p": 80
+     },
+     {
+      "n": "Tacos de barbacoa con consomé (5 piezas)",
+      "p": 100
+     }
+    ]
+   },
+   {
+    "seccion": "Ensaladas",
+    "items": [
+     {
+      "n": "Ensalada cítrica",
+      "p": 160
+     },
+     {
+      "n": "Ensalada búfalo",
+      "p": 125
+     },
+     {
+      "n": "Ensalada de verano",
+      "p": 160
+     },
+     {
+      "n": "Ensalada thai silvestre",
+      "p": 150
+     },
+     {
+      "n": "Ensalada thai",
+      "p": 125
+     },
+     {
+      "n": "Ensalada de salmón",
+      "p": 250
+     }
+    ]
+   },
+   {
+    "seccion": "Bebidas",
+    "items": [
+     {
+      "n": "Chocomilk",
+      "p": 45
+     },
+     {
+      "n": "Licuado",
+      "p": 65,
+      "d": "Plátano, avena, fresa o chocolate con coco"
+     },
+     {
+      "n": "Malteada",
+      "p": 75
+     },
+     {
+      "n": "Café frío",
+      "p": 65
+     },
+     {
+      "n": "Chocolate caliente",
+      "p": 45
+     },
+     {
+      "n": "Café americano",
+      "p": 40
+     },
+     {
+      "n": "Espresso",
+      "p": 30
+     },
+     {
+      "n": "Capuchino caliente",
+      "p": 45,
+      "d": "Vainilla francesa o moka"
+     },
+     {
+      "n": "Café de olla",
+      "p": 40
+     },
+     {
+      "n": "Frappé capuchino vainilla o moka",
+      "p": 65
+     },
+     {
+      "n": "Corona",
+      "p": 35
+     },
+     {
+      "n": "Victoria",
+      "p": 35
+     },
+     {
+      "n": "Michelada 1 litro",
+      "p": 95
+     },
+     {
+      "n": "Refresco",
+      "p": 30,
+      "d": "Coca, sabor o agua mineral"
+     },
+     {
+      "n": "Agua natural",
+      "p": 18
+     },
+     {
+      "n": "Agua de sabor",
+      "p": 40
+     },
+     {
+      "n": "Jugo de naranja",
+      "p": 35
+     },
+     {
+      "n": "Jugo verde",
+      "p": 40
+     },
+     {
+      "n": "Té caliente",
+      "p": 35
+     },
+     {
+      "n": "Té frío",
+      "p": 45
+     },
+     {
+      "n": "Smoothie emperador",
+      "p": 77,
+      "d": "Frambuesa, fresa, blueberries, granada y yogurt"
+     },
+     {
+      "n": "Smoothie de cacao",
+      "p": 77
+     }
+    ]
+   }
+  ],
+  "menu_pdf": "menus/las-planchas-menu.pdf",
+  "menu_nota": "Precios del menú oficial de Las Planchas (PDF). Postres: pregunta por ellos. Pedidos también al 467 952 5202. Pueden cambiar.",
+  "logo": "fotos/logo-las-planchas.png",
+  "marca": {
+   "c1": "#EC7606",
+   "c2": "#422101",
+   "tinta": "#141414",
+   "acento": "#422101",
+   "letra": "Anton",
+   "patron": "rayas"
+  },
+  "horas": {
+   "lun": "09:00-16:30",
+   "mar": "09:00-16:30",
+   "jue": "09:00-16:30",
+   "vie": "09:00-16:30",
+   "sab": "09:00-16:30",
+   "dom": "09:00-16:30"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-18",
+  "fuente": "comentario",
+  "confirmado": true,
+  "nombre": "Wings Tona",
+  "cat": "alitas",
+  "tel": "467 105 2288",
+  "dir": "Privada Nicolás Bravo 196 (privada entre el INE y el parque)",
+  "col": "Enrique Estrada",
+  "lat": 21.4143482,
+  "lng": -103.116545,
+  "vende": "Alitas, boneless, tenders, hamburguesas, papas, dedos de queso y aros de cebolla; churros y chocolate caliente; congelados. También hacen mandados: comida, medicina, verdura, abarrotes y pago de servicios",
+  "horario": "Miércoles a domingo de 2:30 a 9 p.m. (sujeto a cambios; pregunta el actual)",
+  "igual_a": "wing-tons",
+  "nota": "18-dic: alta de Edson; 18-dic 4:15 p.m. el negocio comentó en el reel (Tonatiuh Pelayo, su dueño): dirección, domicilio y mandados. Horario de su página WINGS TONA (flyer de dic). Video gratis en curso (2.º de 15). 19-dic ~9:10: Edson pasó su menú completo (alitas, boneless, crujientes, tender, burguer, extras, bebidas, congelados y tabla de envíos).",
+  "foto": "fotos/wings-tona.jpg",
+  "foto_credito": "Imagen de su página de Facebook",
+  "menu": [
+   {
+    "seccion": "Alitas",
+    "items": [
+     {
+      "n": "Alitas 6 piezas",
+      "p": 125,
+      "d": "Con tu salsa: puedes combinar 2 por orden"
+     },
+     {
+      "n": "Alitas 8 piezas",
+      "p": 155
+     },
+     {
+      "n": "Alitas 10 piezas",
+      "p": 195
+     },
+     {
+      "n": "Alitas 12 piezas",
+      "p": 215
+     }
+    ]
+   },
+   {
+    "seccion": "Boneless",
+    "items": [
+     {
+      "n": "Boneless 6 piezas",
+      "p": 115
+     },
+     {
+      "n": "Boneless 8 piezas",
+      "p": 145
+     },
+     {
+      "n": "Boneless 10 piezas",
+      "p": 175
+     },
+     {
+      "n": "Boneless 12 piezas",
+      "p": 205
+     }
+    ]
+   },
+   {
+    "seccion": "Alitas extra crujientes (pregunta por existencia)",
+    "items": [
+     {
+      "n": "Extra crujientes 6 piezas",
+      "p": 145
+     },
+     {
+      "n": "Extra crujientes 8 piezas",
+      "p": 195
+     },
+     {
+      "n": "Extra crujientes 10 piezas",
+      "p": 235
+     },
+     {
+      "n": "Extra crujientes 12 piezas",
+      "p": 275
+     },
+     {
+      "n": "Alita extra crujiente (pieza)",
+      "p": 25
+     }
+    ]
+   },
+   {
+    "seccion": "Tender",
+    "items": [
+     {
+      "n": "Tender (pieza)",
+      "p": 35,
+      "d": "Orden mínima de 4 piezas"
+     },
+     {
+      "n": "Salsa extra",
+      "p": 20,
+      "d": "Después de 2 salsas por orden"
+     }
+    ]
+   },
+   {
+    "seccion": "Burguer Tona (todas con papas)",
+    "items": [
+     {
+      "n": "Hamburguesa de res regular",
+      "p": 125,
+      "d": "Mayonesa, carne de res, queso amarillo, lechuga, jitomate, jalapeño y cebolla asada; aguacate y tocino si hay"
+     },
+     {
+      "n": "Hamburguesa de res bañada",
+      "p": 140,
+      "d": "La regular con la carne bañada en salsa para alitas (+$15)"
+     },
+     {
+      "n": "Hamburguesa doble carne",
+      "p": 160
+     },
+     {
+      "n": "Hamburguesa Mexicana",
+      "p": 160,
+      "d": "Con chorizo y tocino"
+     },
+     {
+      "n": "Hamburguesa Pollo KFC",
+      "p": 125,
+      "d": "Pechuga de pollo empanizada, queso amarillo, lechuga, jitomate, jalapeño y cebolla"
+     },
+     {
+      "n": "Pollo KFC doble",
+      "p": 160
+     },
+     {
+      "n": "Pollo KFC bañada en salsa",
+      "p": 140,
+      "d": "+$15"
+     }
+    ]
+   },
+   {
+    "seccion": "Papas con arrachera",
+    "items": [
+     {
+      "n": "Papas con arrachera",
+      "p": 165,
+      "d": "Papas bañadas en salsa de queso picosita con trozos de arrachera"
+     },
+     {
+      "n": "Agrega tocino",
+      "p": 15
+     },
+     {
+      "n": "Agrega chorizo",
+      "p": 15
+     }
+    ]
+   },
+   {
+    "seccion": "Extras (solo para acompañar; solos no tienen envío)",
+    "items": [
+     {
+      "n": "Orden de dedos de queso (6) con papas",
+      "p": 95
+     },
+     {
+      "n": "1 dedo de queso",
+      "p": 20
+     },
+     {
+      "n": "Orden de jalapeños (5)",
+      "p": 95
+     },
+     {
+      "n": "1 jalapeño",
+      "p": 20
+     },
+     {
+      "n": "Orden de aros de cebolla (7)",
+      "p": 95
+     },
+     {
+      "n": "1 aro de cebolla",
+      "p": 20
+     },
+     {
+      "n": "Orden de papas",
+      "p": 75
+     },
+     {
+      "n": "Porción de papas",
+      "p": 45
+     },
+     {
+      "n": "Orden de gajo",
+      "p": 75
+     },
+     {
+      "n": "Porción de gajo",
+      "p": 45
+     },
+     {
+      "n": "Orden de salchipapas",
+      "p": 95
+     },
+     {
+      "n": "1/2 orden de salchipapas",
+      "p": 55
+     },
+     {
+      "n": "Orden de rejilla (7)",
+      "p": 95
+     },
+     {
+      "n": "1 rejilla",
+      "p": 20
+     }
+    ]
+   },
+   {
+    "seccion": "Bebidas",
+    "items": [
+     {
+      "n": "Agua fresca grande",
+      "p": 35
+     },
+     {
+      "n": "Limonada mineral",
+      "p": 55
+     },
+     {
+      "n": "Refresco 600 ml",
+      "p": 29.9
+     }
+    ]
+   },
+   {
+    "seccion": "Churros y chocolate",
+    "items": [
+     {
+      "n": "Churros (orden)",
+      "p": 50,
+      "d": "A domicilio a partir de 2 órdenes"
+     },
+     {
+      "n": "Bañado de lechera o chocolate (extra)",
+      "p": 10
+     },
+     {
+      "n": "Chocolate calientito (vaso)",
+      "p": 20
+     },
+     {
+      "n": "Chocolate calientito (litro)",
+      "p": 70
+     },
+     {
+      "n": "Vasitos de lechera y chocolate",
+      "p": 15,
+      "d": "2 por $15"
+     }
+    ]
+   },
+   {
+    "seccion": "Congelados y crudos",
+    "items": [
+     {
+      "n": "1 kg arrachera marinada (corte grueso)",
+      "p": 195
+     },
+     {
+      "n": "1 kg alitas naturales",
+      "p": 115
+     },
+     {
+      "n": "1/2 kg tocino",
+      "p": 115
+     },
+     {
+      "n": "1 kg boneless",
+      "p": 195
+     },
+     {
+      "n": "1 kg tender",
+      "p": 195
+     },
+     {
+      "n": "1 kg dedos de queso",
+      "p": 195
+     },
+     {
+      "n": "1 kg papas",
+      "p": 95
+     }
+    ]
+   }
+  ],
+  "menu_nota": "Menú que pasó el negocio (19-dic-2026). Salsas: BBQ, Búfalo (tradicional), mango habanero, lemon pepper, parmesano y BBQ-Valentina (2 por orden; la extra $20). Envío: Juchipila (colonia, centro y Sanfra) $15; San José, San Sebas, Magisterial, Coca, CBTA, Salón Presidente, Sanfra del Mezquitón o de la Leobardo para arriba $25; Barrio Guadalupe, fraccionamientos, Fracc. del Sol, La Rinconada, La Purísima, Fracc. Mixtón, Mezquitera Norte y La Cantera $40; Remolino, Apozol (centro) y El Paisano $60; Amoxochitl, Contitlán, Guadalajarita y Caballerías $75. Solo sin lluvia (con lluvia +$25). Entregan afuera del domicilio, a la orilla de la calle. Los extras solos no tienen envío.",
+  "menu_fotos": [
+   "fotos/wings-tona-menu-1.jpg",
+   "fotos/wings-tona-menu-2.jpg",
+   "fotos/wings-tona-menu-3.jpg",
+   "fotos/wings-tona-menu-4.jpg",
+   "fotos/wings-tona-churros.jpg"
+  ],
+  "video": "videos/wings-tona.mp4",
+  "video_poster": "videos/wings-tona.jpg",
+  "logo": "fotos/logo-wings-tona.png",
+  "envio": "desde 15",
+  "salsas": "BBQ, Búfalo (tradicional), mango habanero, lemon pepper, parmesano y BBQ-Valentina; 2 por orden, la extra $20",
+  "marca": {
+   "c1": "#EA4E1E",
+   "c2": "#3D0A02",
+   "tinta": "#FFFFFF",
+   "acento": "#3D0A02",
+   "letra": "Anton",
+   "patron": "llamas"
+  },
+  "horas": {
+   "mie": "14:30-21:00",
+   "jue": "14:30-21:00",
+   "vie": "14:30-21:00",
+   "sab": "14:30-21:00",
+   "dom": "14:30-21:00"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-18",
+  "fuente": "edson",
+  "confirmado": false,
+  "nombre": "City Pizza & Burger",
+  "cat": "pizzas",
+  "tel": "467 952 2863",
+  "dir": "Zaragoza 4",
+  "col": "Centro",
+  "lat": 21.4109699,
+  "lng": -103.1175993,
+  "vende": "Pizzas, hamburguesas, pollo rostizado a la leña, alitas y boneless",
+  "horario": "Todos los días de 10 a.m. a 10 p.m.",
+  "web": "https://citypizzanburger.com",
+  "igual_a": "city-pizza",
+  "menu_nota": "Precios de su página citypizzanburger.com; pueden cambiar.",
+  "menu": [
+   {
+    "seccion": "Pizzas (Peperoni, Hawaiana, Mexicana, Italiana, Española, Vegetariana, Americana o al gusto)",
+    "items": [
+     {
+      "n": "Chica",
+      "p": 158
+     },
+     {
+      "n": "Mediana",
+      "p": 248
+     },
+     {
+      "n": "Grande",
+      "p": 289
+     },
+     {
+      "n": "Familiar",
+      "p": 319
+     },
+     {
+      "n": "Extra por especialidad",
+      "p": 10.0,
+      "d": "Especial +$10 · Carnes frías +$15 · Estrabaganza +$20 · Con todo +$25"
+     }
+    ]
+   },
+   {
+    "seccion": "Hamburguesas con papas",
+    "items": [
+     {
+      "n": "City Burger, Hawaiana, Mexicana, Clásica o de Pollo",
+      "p": 140
+     }
+    ]
+   },
+   {
+    "seccion": "Pollo",
+    "items": [
+     {
+      "n": "Pollo rostizado a la leña",
+      "p": 290
+     },
+     {
+      "n": "Medio pollo",
+      "p": 185
+     },
+     {
+      "n": "Pollo estilo KFC (2 pz)",
+      "p": 95
+     },
+     {
+      "n": "Orden de pollo",
+      "p": 85
+     },
+     {
+      "n": "Flautas",
+      "p": 75
+     }
+    ]
+   },
+   {
+    "seccion": "Alitas con papas (búfalo, mango habanero, adobadas, lemon pepper, BBQ, tamarindo habanero, ajo parmesano)",
+    "items": [
+     {
+      "n": "7 piezas",
+      "p": 145
+     },
+     {
+      "n": "10 piezas",
+      "p": 190
+     },
+     {
+      "n": "12 piezas",
+      "p": 220
+     },
+     {
+      "n": "14 piezas",
+      "p": 245
+     }
+    ]
+   },
+   {
+    "seccion": "Adicionales",
+    "items": [
+     {
+      "n": "Boneless",
+      "p": 155
+     },
+     {
+      "n": "Tenders",
+      "p": 155
+     },
+     {
+      "n": "Papas a la francesa",
+      "p": 70
+     },
+     {
+      "n": "Papas gajo",
+      "p": 85
+     },
+     {
+      "n": "Aros de cebolla",
+      "p": 140
+     },
+     {
+      "n": "Dedos de queso",
+      "p": 140
+     },
+     {
+      "n": "Nuggets",
+      "p": 135
+     }
+    ]
+   }
+  ],
+  "foto": "fotos/city-pizza-burger.jpg",
+  "foto_credito": "Imagen de su página citypizzanburger.com",
+  "logo": "fotos/logo-city-pizza-burger.png",
+  "marca": {
+   "c1": "#0A540A",
+   "c2": "#021702",
+   "tinta": "#FFFFFF",
+   "acento": "#0A540A",
+   "letra": "Oswald",
+   "patron": "puntos"
+  },
+  "horas": {
+   "lun": "10:00-22:00",
+   "mar": "10:00-22:00",
+   "mie": "10:00-22:00",
+   "jue": "10:00-22:00",
+   "vie": "10:00-22:00",
+   "sab": "10:00-22:00",
+   "dom": "10:00-22:00"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-18",
+  "fuente": "edson",
+  "confirmado": false,
+  "nombre": "Los Brody's Pizza",
+  "cat": "pizzas",
+  "tel": "467 102 2669",
+  "dir": "Amado Nervo 23",
+  "col": "Centro",
+  "lat": 21.4087356,
+  "lng": -103.1201893,
+  "vende": "Pizzas, alitas, boneless, hamburguesas y paquetes",
+  "horario": "Todos los días de 9 a.m. a 9 p.m.",
+  "foto": "fotos/los-brodys-pizza.jpg",
+  "foto_credito": "Foto del negocio en Google Maps",
+  "menu_fotos": [
+   "fotos/los-brodys-pizza-menu-1.jpg",
+   "fotos/los-brodys-pizza-menu-2.jpg"
+  ],
+  "menu": [
+   {
+    "seccion": "Pizzas",
+    "items": [
+     {
+      "n": "Combinada",
+      "p": 135,
+      "d": "Peperoni, jamón, chorizo"
+     },
+     {
+      "n": "Hawaiana",
+      "p": 135
+     },
+     {
+      "n": "La Italiana",
+      "p": 135
+     },
+     {
+      "n": "La Favorita",
+      "p": 135
+     },
+     {
+      "n": "Jala Pepe",
+      "p": 135,
+      "d": "Jalapeño, peperoni, tocino"
+     },
+     {
+      "n": "3 Carnes",
+      "p": 135
+     },
+     {
+      "n": "Ranchera",
+      "p": 145
+     },
+     {
+      "n": "Mexicana",
+      "p": 160
+     },
+     {
+      "n": "Texas",
+      "p": 160
+     },
+     {
+      "n": "Old West",
+      "p": 160
+     },
+     {
+      "n": "Brody's",
+      "p": 160
+     },
+     {
+      "n": "Inferno",
+      "p": 170
+     },
+     {
+      "n": "Orilla de queso",
+      "p": 220
+     },
+     {
+      "n": "Crusty Brody",
+      "p": 290,
+      "d": "Orilla de salchicha, 3 ingredientes al gusto"
+     }
+    ]
+   },
+   {
+    "seccion": "Paquetes",
+    "items": [
+     {
+      "n": "Paquete #1",
+      "p": 310,
+      "d": "Pizza grande 3 ing + 10 alitas + refresco 2 L"
+     },
+     {
+      "n": "Paquete #2",
+      "p": 300,
+      "d": "2 hamburguesas + 12 alitas + refresco 2.5 L"
+     },
+     {
+      "n": "Paquetellenes",
+      "p": 285,
+      "d": "2 pizzas grandes 3 ing + refresco 2 L"
+     },
+     {
+      "n": "Paquetón",
+      "p": 535,
+      "d": "2 pizzas grandes + 18 alitas + refresco 2 L"
+     },
+     {
+      "n": "Paquetejuste",
+      "p": 420,
+      "d": "4 hamburguesas + 12 alitas + refresco 2.5 L"
+     }
+    ]
+   },
+   {
+    "seccion": "Alitas (mango habanero, BBQ, hot BBQ, búfalo, lemon pepper, teriyaki, ajo parmesano, chipotle, salsa Brody's)",
+    "items": [
+     {
+      "n": "6 piezas",
+      "p": 85
+     },
+     {
+      "n": "12 piezas",
+      "p": 165
+     },
+     {
+      "n": "Boneless 6 piezas",
+      "p": 95
+     },
+     {
+      "n": "Boneless 12 piezas",
+      "p": 180
+     },
+     {
+      "n": "Tenders (por pieza)",
+      "p": 25
+     }
+    ]
+   },
+   {
+    "seccion": "Hamburguesas",
+    "items": [
+     {
+      "n": "De res",
+      "p": 60,
+      "d": "Con papas $110"
+     },
+     {
+      "n": "De pollo",
+      "p": 60,
+      "d": "Con papas $110"
+     },
+     {
+      "n": "Doble carne",
+      "p": 80,
+      "d": "Con papas $130"
+     },
+     {
+      "n": "Hawaiana",
+      "p": 80,
+      "d": "Con papas $130"
+     },
+     {
+      "n": "Queso, tocino y BBQ",
+      "p": 90,
+      "d": "Con papas $140"
+     }
+    ]
+   },
+   {
+    "seccion": "Papas y extras",
+    "items": [
+     {
+      "n": "Papas a la francesa",
+      "p": 50
+     },
+     {
+      "n": "Papas gajo",
+      "p": 60
+     },
+     {
+      "n": "Aros de cebolla chica",
+      "p": 60
+     },
+     {
+      "n": "Aros de cebolla grande",
+      "p": 120
+     },
+     {
+      "n": "Ingrediente extra",
+      "p": 25
+     },
+     {
+      "n": "Queso extra",
+      "p": 40
+     }
+    ]
+   }
+  ],
+  "marca": {
+   "c1": "#C9302C",
+   "c2": "#2A0D0C",
+   "tinta": "#FFFFFF",
+   "acento": "#C9302C",
+   "letra": "Anton",
+   "patron": "puntos",
+   "nota_marca": "sin logo: rojo pizzería"
+  },
+  "horas": {
+   "lun": "09:00-21:00",
+   "mar": "09:00-21:00",
+   "mie": "09:00-21:00",
+   "jue": "09:00-21:00",
+   "vie": "09:00-21:00",
+   "sab": "09:00-21:00",
+   "dom": "09:00-21:00"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-18",
+  "fuente": "edson",
+  "confirmado": false,
+  "nombre": "La Hoguera",
+  "cat": "cocinas",
+  "tel": "467 100 6338",
+  "dir": "Galeana 143",
+  "col": "Centro",
+  "lat": 21.4107564,
+  "lng": -103.1139787,
+  "vende": "Mariscos, cortes de carne, pastas, comida oriental y sushi, hamburguesas, alitas y bebidas",
+  "horario": "Jueves a domingo de 1 a 10 p.m.; lunes y martes de 2 a 10 p.m. (miércoles cerrado)",
+  "igual_a": "restaurante-la-hoguera",
+  "menu_fotos": [
+   "fotos/la-hoguera-menu-1.jpg",
+   "fotos/la-hoguera-menu-2.jpg",
+   "fotos/la-hoguera-menu-3.jpg",
+   "fotos/la-hoguera-menu-4.jpg",
+   "fotos/la-hoguera-menu-5.jpg",
+   "fotos/la-hoguera-menu-6.jpg",
+   "fotos/la-hoguera-menu-7.jpg",
+   "fotos/la-hoguera-menu-8.jpg",
+   "fotos/la-hoguera-menu-9.jpg"
+  ],
+  "menu_nota": "Precios de su carta en Google Maps; pueden cambiar.",
+  "menu": [
+   {
+    "seccion": "Mariscos",
+    "items": [
+     {
+      "n": "Torre de mariscos",
+      "p": 245
+     },
+     {
+      "n": "Coctel de camarón y pulpo",
+      "p": 195
+     },
+     {
+      "n": "Caldo de camarón y filete",
+      "p": 215
+     },
+     {
+      "n": "Camarones (diabla, empanizados, zarandeados, plancha, mojo de ajo, hawaianos o crema verde)",
+      "p": 195
+     },
+     {
+      "n": "Filete de pescado (varios estilos)",
+      "p": 145
+     },
+     {
+      "n": "Tostada de salmón",
+      "p": 185
+     },
+     {
+      "n": "Orden de aguachile",
+      "p": 185
+     },
+     {
+      "n": "Orden de ceviche",
+      "p": 125
+     },
+     {
+      "n": "Salmón a la miel o a la plancha",
+      "p": 225
+     }
+    ]
+   },
+   {
+    "seccion": "Cortes de carne",
+    "items": [
+     {
+      "n": "T-Bone ½ pulgada",
+      "p": 335
+     },
+     {
+      "n": "Rib Eye ½ pulgada",
+      "p": 345
+     },
+     {
+      "n": "New York ½ pulgada",
+      "p": 345
+     },
+     {
+      "n": "T-Bone premium",
+      "p": 530
+     },
+     {
+      "n": "Rib Eye premium",
+      "p": 545
+     }
+    ]
+   },
+   {
+    "seccion": "Pastas y oriental",
+    "items": [
+     {
+      "n": "Lasaña",
+      "p": 175
+     },
+     {
+      "n": "Pasta Alfredo",
+      "p": 215
+     },
+     {
+      "n": "Pollo teriyaki",
+      "p": 155
+     },
+     {
+      "n": "Ramen",
+      "p": 215
+     },
+     {
+      "n": "Sushi California",
+      "p": 120
+     },
+     {
+      "n": "Sushi Mar y Tierra",
+      "p": 175
+     }
+    ]
+   },
+   {
+    "seccion": "Hamburguesas, snacks y pizza",
+    "items": [
+     {
+      "n": "Hamburguesa (res, pescado, camarón o pollo)",
+      "p": 165
+     },
+     {
+      "n": "Hamburguesa mexicana o hawaiana",
+      "p": 185
+     },
+     {
+      "n": "Pizza individual",
+      "p": 125
+     },
+     {
+      "n": "6 alitas",
+      "p": 115
+     },
+     {
+      "n": "12 alitas",
+      "p": 210
+     },
+     {
+      "n": "12 boneless",
+      "p": 220
+     },
+     {
+      "n": "Papas a la francesa",
+      "p": 65
+     }
+    ]
+   },
+   {
+    "seccion": "Bebidas y postres",
+    "items": [
+     {
+      "n": "Refresco o agua",
+      "p": 35
+     },
+     {
+      "n": "Limonada",
+      "p": 40
+     },
+     {
+      "n": "Michelada 1 L",
+      "p": 135
+     },
+     {
+      "n": "Cerveza",
+      "p": 35
+     },
+     {
+      "n": "Brownie",
+      "p": 55
+     },
+     {
+      "n": "Helado",
+      "p": 45
+     }
+    ]
+   }
+  ],
+  "foto": "fotos/la-hoguera.jpg",
+  "foto_credito": "Foto del negocio en Google Maps",
+  "logo": "fotos/logo-la-hoguera.png",
+  "marca": {
+   "c1": "#FB9A06",
+   "c2": "#462B01",
+   "tinta": "#141414",
+   "acento": "#462B01",
+   "letra": "AlfaSlab",
+   "patron": "llamas"
+  },
+  "horas": {
+   "jue": "13:00-22:00",
+   "vie": "13:00-22:00",
+   "sab": "13:00-22:00",
+   "dom": "13:00-22:00",
+   "lun": "14:00-22:00",
+   "mar": "14:00-22:00"
+  }
+ },
+ {
+  "domicilio": true,
+  "envio": "gratis",
+  "alta": "2026-12-18",
+  "fuente": "comentario",
+  "confirmado": false,
+  "nombre": "Burguers El Davis",
+  "cat": "alitas",
+  "tel": "467 105 2596",
+  "dir": "Amado Nervo 165-B (sobre la carretera Guadalajara–Saltillo)",
+  "col": "Centro",
+  "lat": 21.4097872,
+  "lng": -103.119903,
+  "vende": "Hamburguesas, alitas, boneless, tenders, papas, hot dogs y ensaladas (opciones fit)",
+  "horario": "Lunes, martes y de jueves a sábado de 6:15 a 11 p.m.; domingo de 6 a 11 p.m. (miércoles cerrado)",
+  "foto": "fotos/burguers-el-davis.jpg",
+  "foto_credito": "Imagen de su página de Facebook",
+  "menu_fotos": [
+   "fotos/burguers-el-davis-menu-1.jpg",
+   "fotos/burguers-el-davis-menu-2.jpg"
+  ],
+  "menu": [
+   {
+    "seccion": "Hamburguesas",
+    "items": [
+     {
+      "n": "Clásica",
+      "p": 135,
+      "d": "Res 180 g o 250 g con queso y tocino · desde"
+     },
+     {
+      "n": "Hippy",
+      "p": 155,
+      "d": "Queso, champiñones y cebolla guisada · desde"
+     },
+     {
+      "n": "Hawaiana",
+      "p": 155,
+      "d": "Queso, jamón y piña · desde"
+     },
+     {
+      "n": "Mermelada de tocino",
+      "p": 155,
+      "d": "Miel de maple con tocino y queso · desde"
+     },
+     {
+      "n": "Crunchy",
+      "p": 155,
+      "d": "Queso, tocino y cebollitas crujientes · desde"
+     },
+     {
+      "n": "BBQ",
+      "p": 155,
+      "d": "Queso, tocino y aros de cebolla en BBQ · desde"
+     },
+     {
+      "n": "Crispy Chicken",
+      "p": 155,
+      "d": "Pollo empanizado con la salsa de tu elección · desde"
+     },
+     {
+      "n": "Ovni burger clásica",
+      "p": 155,
+      "d": "Sellada por el borde: res, 4 quesos, tocino y cebolla caramelizada"
+     },
+     {
+      "n": "Ovni crispy",
+      "p": 155,
+      "d": "Sellada por el borde: pollo empanizado y 4 quesos"
+     },
+     {
+      "n": "Slider",
+      "p": 45,
+      "d": "La más chica: pan, carne y queso; para niños · desde"
+     }
+    ]
+   },
+   {
+    "seccion": "Alitas y boneless",
+    "items": [
+     {
+      "n": "6 piezas",
+      "p": 110,
+      "d": "desde"
+     },
+     {
+      "n": "8 piezas",
+      "p": 140,
+      "d": "desde"
+     },
+     {
+      "n": "12 piezas",
+      "p": 200,
+      "d": "desde"
+     },
+     {
+      "n": "18 piezas",
+      "p": 285,
+      "d": "desde"
+     },
+     {
+      "n": "24 piezas",
+      "p": 360,
+      "d": "desde"
+     }
+    ]
+   },
+   {
+    "seccion": "Tenders",
+    "items": [
+     {
+      "n": "Tenders 250 g",
+      "p": 135
+     },
+     {
+      "n": "Tenders 500 g",
+      "p": 255
+     }
+    ]
+   },
+   {
+    "seccion": "Entradas",
+    "items": [
+     {
+      "n": "Papas a la francesa",
+      "p": 30,
+      "d": "Con lemon pepper · desde"
+     },
+     {
+      "n": "Papas gajo",
+      "p": 70
+     },
+     {
+      "n": "Papas chédar",
+      "p": 95,
+      "d": "Queso chédar y tocino"
+     },
+     {
+      "n": "Papas monchosas",
+      "p": 115,
+      "d": "Con boneless, ranch y tu salsa"
+     },
+     {
+      "n": "Salchipulpos",
+      "p": 75
+     },
+     {
+      "n": "Dedos de queso (6 pz)",
+      "p": 85
+     },
+     {
+      "n": "Banderilla",
+      "p": 45
+     },
+     {
+      "n": "Nuggets (6 pz)",
+      "p": 60
+     },
+     {
+      "n": "Aros de cebolla (10 pz)",
+      "p": 85
+     }
+    ]
+   },
+   {
+    "seccion": "Hot dogs",
+    "items": [
+     {
+      "n": "Hot dog clásico",
+      "p": 110,
+      "d": "25 cm, salchicha de res y pan artesanal"
+     },
+     {
+      "n": "Hot dog tocino",
+      "p": 125
+     },
+     {
+      "n": "Hot dog mermelada de tocino",
+      "p": 135
+     },
+     {
+      "n": "Big-Dog",
+      "p": 160,
+      "d": "Queso, tocino, champiñones y cebollas crujientes"
+     }
+    ]
+   },
+   {
+    "seccion": "Fit",
+    "items": [
+     {
+      "n": "Hamburguesa Free",
+      "p": 135,
+      "d": "Envuelta en lechuga en vez de pan"
+     },
+     {
+      "n": "Ensalada tipo César",
+      "p": 135,
+      "d": "Con pollo a tu elección"
+     },
+     {
+      "n": "Hamburguesa vegetariana",
+      "p": 135,
+      "d": "Torta de papa, calabaza y zanahoria"
+     }
+    ]
+   },
+   {
+    "seccion": "Bebidas y postres",
+    "items": [
+     {
+      "n": "Refresco Coca-Cola",
+      "p": 25
+     },
+     {
+      "n": "Arizona",
+      "p": 25
+     },
+     {
+      "n": "Agua fresca 1 L",
+      "p": 35
+     },
+     {
+      "n": "Soda italiana",
+      "p": 55,
+      "d": "desde"
+     },
+     {
+      "n": "Cerveza",
+      "p": 30
+     },
+     {
+      "n": "Ovni dulce",
+      "p": 55,
+      "d": "Postre"
+     },
+     {
+      "n": "Dip (ranch, salsa o aderezo especial)",
+      "p": 10
+     }
+    ]
+   }
+  ],
+  "menu_nota": "Precios de su menú en línea (maspedidos.menu/burgerseldavis); «desde» = precio del tamaño más chico. Pueden cambiar.",
+  "web": "https://maspedidos.menu/burgerseldavis",
+  "nota": "18-dic: alta por comentario en el reel de Edson (Juan Luis Alvarez Ortega): «Servicio a domicilio sin costo extra», desde $45. Teléfono, dirección y horario de Google Maps/Facebook/maspedidos. Primer negocio de los 15 videos gratis.",
+  "video": "videos/burguers-el-davis.mp4",
+  "video_poster": "videos/burguers-el-davis.jpg",
+  "logo": "fotos/logo-burguers-el-davis.png",
+  "marca": {
+   "c1": "#F7C600",
+   "c2": "#141414",
+   "tinta": "#141414",
+   "acento": "#141414",
+   "letra": "Anton",
+   "patron": "rayas"
+  },
+  "horas": {
+   "lun": "18:15-23:00",
+   "mar": "18:15-23:00",
+   "jue": "18:15-23:00",
+   "vie": "18:15-23:00",
+   "sab": "18:15-23:00",
+   "dom": "18:00-23:00"
+  }
+ },
+ {
+  "domicilio": true,
+  "envio": "gratis",
+  "alta": "2026-12-18",
+  "fuente": "comentario",
+  "confirmado": false,
+  "nombre": "Cenaduría Chenda",
+  "cat": "gorditas",
+  "tel": "467 107 3333",
+  "dir": "Callejón de los Jambados, esquina con Nicolás Bravo, frente a la tienda El Palo Verde",
+  "col": "Centro",
+  "lat": 21.41017,
+  "lng": -103.11762,
+  "vende": "Gorditas, tostadas, tacos y dobladas de carne, queso, chorizo, rajas, panela y requesón; tortas de lomo, chorizo y rajas",
+  "horario": "Lunes a sábado de 7 a 11 p.m.",
+  "foto": "fotos/cenaduria-chenda.jpg",
+  "foto_credito": "Imagen de su publicidad en Facebook",
+  "menu_fotos": [
+   "fotos/cenaduria-chenda-menu-precios.jpg",
+   "fotos/cenaduria-chenda-menu.jpg"
+  ],
+  "menu": [
+   {
+    "seccion": "Antojitos",
+    "items": [
+     {
+      "n": "Gordita",
+      "p": 17,
+      "d": "Carne, queso, chorizo, rajas, panela o requesón"
+     },
+     {
+      "n": "Tostada",
+      "p": 17,
+      "d": "Carne, queso, chorizo, rajas, panela o requesón"
+     },
+     {
+      "n": "Doblada",
+      "p": 30
+     },
+     {
+      "n": "Taco",
+      "p": 10,
+      "d": "De papa o de frijol"
+     }
+    ]
+   },
+   {
+    "seccion": "Tortas",
+    "items": [
+     {
+      "n": "Torta",
+      "p": 50,
+      "d": "De lomo, chorizo o rajas"
+     }
+    ]
+   }
+  ],
+  "menu_nota": "Precios de sus promociones publicadas en Facebook (sept-2026); los demás, pregúntalos por WhatsApp. Pueden cambiar.",
+  "nota": "18-dic: alta por comentario en el reel de Edson (Mike Gonzalez, foto de su menú): envío GRATIS a todo Juchipila y alrededores, L-S 7-11 pm. Sin dirección publicada (no está en Maps) → sin pin hasta que la pasen. 3.º de los 15 videos gratis. 19-dic: precios por nota de voz del dueño (gordita/tostada $17, tacos papa/frijol $10, tortas $50, dobladas $30); se quitan las promos de septiembre de su Face (sin confirmar si siguen).",
+  "video": "videos/cenaduria-chenda.mp4",
+  "video_poster": "videos/cenaduria-chenda.jpg",
+  "marca": {
+   "c1": "#C8372D",
+   "c2": "#1E2F5C",
+   "tinta": "#FFFFFF",
+   "acento": "#C8372D",
+   "letra": "AlfaSlab",
+   "patron": "picado"
+  },
+  "horas": {
+   "lun": "19:00-23:00",
+   "mar": "19:00-23:00",
+   "mie": "19:00-23:00",
+   "jue": "19:00-23:00",
+   "vie": "19:00-23:00",
+   "sab": "19:00-23:00"
+  }
+ },
+ {
+  "nombre": "La Frioteka",
+  "cat": "abarrotes",
+  "alta": "2026-12-18",
+  "fuente": "comentario",
+  "confirmado": false,
+  "tel": "",
+  "domicilio": false,
+  "dir": "Justo Sierra #16 (exterior del mercado) y Javier Mina #3",
+  "col": "Centro",
+  "sucursales": [
+   {
+    "n": "Sucursal del Mercado",
+    "dir": "Justo Sierra #16, local exterior del mercado",
+    "ref": "junto a la casa de cambio, frente a los taxis",
+    "lat": 21.4099368,
+    "lng": -103.1177424
+   },
+   {
+    "n": "Sucursal Javier Mina",
+    "dir": "Javier Mina #3",
+    "ref": "junto a la boutique de Hilda, frente a la tienda de desechables",
+    "lat": 21.4092958,
+    "lng": -103.1174626
+   }
+  ],
+  "vende": "Congelados: pescados y mariscos, camarón (10 variedades), pollo y empanizados, papas, cocina oriental, salsas y sazonadores",
+  "horario": "Todos los días de 8:30 a.m. a 7:00 p.m.",
+  "foto": "fotos/la-frioteka.jpg",
+  "foto_credito": "Imagen de su publicidad en Facebook",
+  "menu_fotos": [
+   "fotos/la-frioteka-oferta.jpg",
+   "fotos/la-frioteka-catalogo.jpg"
+  ],
+  "menu_nota": "Precios de su Súper Oferta publicada el 10 de diciembre de 2026 (cambian cada semana: pregunta al pedir).",
+  "menu": [
+   {
+    "seccion": "Súper Oferta",
+    "items": [
+     {
+      "n": "Camarón gigante con cabeza",
+      "p": 189,
+      "d": "por kg"
+     },
+     {
+      "n": "Camarón mediano",
+      "p": 148,
+      "d": "por kg"
+     },
+     {
+      "n": "Jaiba",
+      "p": 149,
+      "d": "por kg"
+     },
+     {
+      "n": "Salmón",
+      "p": 299,
+      "d": "por kg"
+     },
+     {
+      "n": "Surimi",
+      "p": 55
+     }
+    ]
+   },
+   {
+    "seccion": "Pescados y mariscos",
+    "items": [
+     {
+      "n": "Salmón, atún, tilapia, mojarra y pargo"
+     },
+     {
+      "n": "Jaiba, surimi, pulpo y calamar"
+     }
+    ]
+   },
+   {
+    "seccion": "Camarones",
+    "items": [
+     {
+      "n": "10 variedades",
+      "d": "Chico, mediano, grande, gigante, con cabeza, pelado y desvenado, cocido, empanizado, al coco, seco y en cubos"
+     }
+    ]
+   },
+   {
+    "seccion": "Pollo y empanizados",
+    "items": [
+     {
+      "n": "Nuggets, tenders, boneless y alitas"
+     },
+     {
+      "n": "Pechuga natural, picosita y estilo Kentucky"
+     }
+    ]
+   },
+   {
+    "seccion": "Papas y complementos",
+    "items": [
+     {
+      "n": "Papas lisas, onduladas, en gajo y rejilla"
+     }
+    ]
+   },
+   {
+    "seccion": "Cocina oriental",
+    "items": [
+     {
+      "n": "Ramen, fideos, arroz para sushi, algas, surimi y salsas orientales"
+     }
+    ]
+   },
+   {
+    "seccion": "Salsas, especias y sazonadores",
+    "items": [
+     {
+      "n": "Salsas orientales y picosas, condimentos y más"
+     }
+    ]
+   }
+  ],
+  "nota": "18-dic: comentó su flyer en el reel de Edson (5:27 pm); 2 sucursales con coordenadas de Google Maps; sin teléfono público (Face solo Messenger); domicilio sin confirmar.",
+  "logo": "fotos/logo-la-frioteka.png",
+  "marca": {
+   "c1": "#1F5FC4",
+   "c2": "#0A2463",
+   "tinta": "#FFFFFF",
+   "acento": "#1F5FC4",
+   "letra": "Anton",
+   "patron": "hielo"
+  },
+  "video": "videos/la-frioteka.mp4",
+  "video_poster": "videos/la-frioteka.jpg",
+  "horas": {
+   "lun": "08:30-19:00",
+   "mar": "08:30-19:00",
+   "mie": "08:30-19:00",
+   "jue": "08:30-19:00",
+   "vie": "08:30-19:00",
+   "sab": "08:30-19:00",
+   "dom": "08:30-19:00"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-19",
+  "fuente": "comentario",
+  "confirmado": true,
+  "nombre": "Spacefood Juchipila",
+  "cat": "alitas",
+  "tel": "467 107 2808",
+  "dir": "Plaza de la Mezquitera Sur, junto a las letras, a pie de carretera",
+  "col": "Mezquitera Sur",
+  "lat": 21.42648,
+  "lng": -103.10652,
+  "vende": "Alitas, boneless y tender con 9 salsas (Búfalo, BBQ clásica, miel y mostaza, a la naranja, chipotle BBQ, tamarindo, mango habanero, Yahualica o limón pimienta); hamburguesas con papas, hot dogs, papas, frappés y malteadas",
+  "horario": "",
+  "nota": "19-dic: comentó Hernan Rodriguez (su dueño, «atendido por Hernán Rodríguez del CBTa») en el reel el 18-dic 11:33 p.m.: Mezquitera Sur a un costado de las letras, 4671072808, servicio a domicilio. Precios y fotos de su perfil de FB «Spacefood Juchipila» (flyers nov-2026). Su flyer de martes trae otro WhatsApp: 467 107 1068. Pin: plaza de las letras de la Mezquitera Sur, a pie de carretera, arribita de Gorditas Rellenas Cande (21.426226,-103.1065392 en Maps); ubicación dada por Edson el 19-dic. 19-dic ~9:05: Edson pasó su menú completo (alitas, boneless, tender, hamburguesas, bebidas).",
+  "foto": "fotos/spacefood-juchipila.jpg",
+  "foto_credito": "Foto de su perfil de Facebook",
+  "logo": "fotos/logo-spacefood-juchipila.png",
+  "menu_fotos": [
+   "fotos/spacefood-juchipila-menu-pollo.jpg",
+   "fotos/spacefood-juchipila-menu-hamburguesas.jpg",
+   "fotos/spacefood-juchipila-menu-bebidas.jpg",
+   "fotos/spacefood-juchipila-martes.jpg",
+   "fotos/spacefood-juchipila-familiar.jpg",
+   "fotos/spacefood-juchipila-amigo.jpg"
+  ],
+  "menu": [
+   {
+    "seccion": "Alitas",
+    "items": [
+     {
+      "n": "Alitas 6 piezas",
+      "p": 110,
+      "d": "Jugosas y tiernas, con la salsa que elijas"
+     },
+     {
+      "n": "Alitas 8 piezas",
+      "p": 135
+     },
+     {
+      "n": "Alitas 10 piezas",
+      "p": 158
+     },
+     {
+      "n": "Alitas 12 piezas",
+      "p": 198
+     },
+     {
+      "n": "Alitas 24 piezas",
+      "p": 379
+     }
+    ]
+   },
+   {
+    "seccion": "Boneless",
+    "items": [
+     {
+      "n": "Boneless 6 piezas",
+      "p": 110,
+      "d": "Pieza de pollo empanizada"
+     },
+     {
+      "n": "Boneless 8 piezas",
+      "p": 130
+     },
+     {
+      "n": "Boneless 10 piezas",
+      "p": 158
+     },
+     {
+      "n": "Boneless 12 piezas",
+      "p": 198
+     }
+    ]
+   },
+   {
+    "seccion": "Tender",
+    "items": [
+     {
+      "n": "Tender 4 piezas",
+      "p": 120,
+      "d": "Tiras de pechuga empanizada"
+     },
+     {
+      "n": "Tender 6 piezas",
+      "p": 150
+     },
+     {
+      "n": "Tender 8 piezas",
+      "p": 180
+     },
+     {
+      "n": "Tender 10 piezas",
+      "p": 230
+     },
+     {
+      "n": "Tender 12 piezas",
+      "p": 280
+     }
+    ]
+   },
+   {
+    "seccion": "Hamburguesas (todas con papas)",
+    "items": [
+     {
+      "n": "Hamburguesa Clásica",
+      "p": 95,
+      "d": "Carne de res, queso americano, jitomate, cebolla, lechuga, mayonesa, ketchup y mostaza"
+     },
+     {
+      "n": "Hamburguesa Hawaiana",
+      "p": 120,
+      "d": "Carne de res, queso americano, piña, jamón o salchicha, aros de cebolla y bañada con salsa a elegir"
+     },
+     {
+      "n": "Hamburguesa Mexicana",
+      "p": 120,
+      "d": "Carne de res, chorizo, queso americano, salsa secreta, jitomate, cebolla, lechuga y cebolla frita"
+     },
+     {
+      "n": "Hamburguesa Bañada",
+      "p": 125,
+      "d": "Carne de res, queso americano o chédar, aros de cebolla y bañada con salsa a elegir"
+     },
+     {
+      "n": "Hamburguesa Doble",
+      "p": 140,
+      "d": "Doble carne de res o pollo, queso americano o chédar, tocino o chorizo, aros de cebolla y bañada con salsa a elegir"
+     }
+    ]
+   },
+   {
+    "seccion": "Promociones",
+    "items": [
+     {
+      "n": "Paquete amigo: 16 alitas",
+      "p": 200
+     },
+     {
+      "n": "Paquete familiar: 24 alitas",
+      "p": 300
+     },
+     {
+      "n": "Martes: 2 hamburguesas clásicas con papas",
+      "p": 160,
+      "d": "Promo de los martes"
+     },
+     {
+      "n": "Martes: 12 alitas con papas",
+      "p": 180,
+      "d": "Promo de los martes"
+     }
+    ]
+   },
+   {
+    "seccion": "Bebidas",
+    "items": [
+     {
+      "n": "Frappé",
+      "p": 65,
+      "d": "Moka, caramelo, oreo, chokie, mazapán, yogurt o vainilla"
+     },
+     {
+      "n": "Malteada",
+      "p": 70,
+      "d": "Vainilla, fresa o chocolate"
+     },
+     {
+      "n": "Refresco 600 ml",
+      "p": 25
+     },
+     {
+      "n": "Agua 1 litro",
+      "p": 20
+     }
+    ]
+   },
+   {
+    "seccion": "También tienen",
+    "items": [
+     {
+      "n": "Hot dogs"
+     },
+     {
+      "n": "Papas con salchicha"
+     },
+     {
+      "n": "Carnívoras"
+     }
+    ]
+   }
+  ],
+  "menu_nota": "Menú que mandó el negocio (19-dic-2026) y promociones de su Facebook; pueden cambiar.",
+  "salsas": "Búfalo, BBQ clásica, miel y mostaza, a la naranja, chipotle BBQ, tamarindo, mango habanero, Yahualica o limón pimienta",
+  "marca": {
+   "c1": "#FFC21A",
+   "c2": "#07070D",
+   "tinta": "#141414",
+   "acento": "#07070D",
+   "letra": "Orbitron",
+   "patron": "estrellas"
+  },
+  "video": "videos/spacefood-juchipila.mp4",
+  "video_poster": "videos/spacefood-juchipila.jpg"
+ },
+ {
+  "nombre": "Gorditas Rellenas Cande",
+  "cat": "gorditas",
+  "tel": "467 102 4216",
+  "dir": "Mezquitera Sur, junto a las letras (carretera Guadalajara–Saltillo)",
+  "col": "Mezquitera Sur",
+  "lat": 21.426226,
+  "lng": -103.1065392,
+  "vende": "Gorditas rellenas de carne de puerco, chicharrón, bistec a la mexicana, papas con carne molida, chilaquiles, frijoles, rajas con queso y huevo con chile; gorditas doradas de lomo, chorizo, queso, rajas y panela; dobladas, burritos, quesadillas, tacos de guisado, sopes, picadas, platos de guisado, café de olla y aguas frescas",
+  "domicilio": true,
+  "alta": "2026-12-19",
+  "fuente": "comentario",
+  "confirmado": false,
+  "nota": "19-dic: precios por WhatsApp (9:23): plato de guisados y frijoles $110, gorditas doradas $18, rellenas $28. Domicilio sin confirmar. 19-dic 10:47 por WhatsApp: «Para entrega de domicilio solo sábado y domingo».",
+  "menu": [
+   {
+    "seccion": "Gorditas",
+    "items": [
+     {
+      "n": "Gordita rellena",
+      "p": 28,
+      "d": "Chicharrón, bistec a la mexicana, papas con carne molida, chilaquiles, frijoles, rajas con queso o huevo con chile"
+     },
+     {
+      "n": "Gordita dorada",
+      "p": 18,
+      "d": "Lomo, chorizo, queso, rajas o panela"
+     }
+    ]
+   },
+   {
+    "seccion": "Platos",
+    "items": [
+     {
+      "n": "Plato de guisado con frijoles",
+      "p": 110
+     }
+    ]
+   }
+  ],
+  "horario": "A domicilio solo sábado y domingo",
+  "marca": {
+   "c1": "#D6336C",
+   "c2": "#3D0C20",
+   "tinta": "#FFFFFF",
+   "acento": "#D6336C",
+   "letra": "Pacifico",
+   "patron": "picado",
+   "nota_marca": "sin logo: rosa mexicano"
+  },
+  "video": "videos/gorditas-rellenas-cande.mp4",
+  "video_poster": "videos/gorditas-rellenas-cande.jpg"
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-19",
+  "fuente": "comentario",
+  "confirmado": true,
+  "nombre": "fe · Ensaladas y Emparedados",
+  "cat": "cocinas",
+  "tel": "467 102 0622",
+  "dir": "Jesús Quezada #116",
+  "col": "San Francisco",
+  "lat": 21.40395,
+  "lng": -103.1149,
+  "vende": "Miércoles: ensaladas y emparedados. Domingos desde la 1:30 p.m.: pasta tipo comida china, camarones cajún con elote y papa, y pollo agridulce con ajonjolí",
+  "horario": "Miércoles (ensaladas) y domingos desde la 1:30 p.m. (comida china)",
+  "nota": "19-dic: comentó Federico Rodríguez Muñoz en el reel (flyers: ensaladas miércoles, comida china domingos, reparto a domicilio). WhatsApp 19-dic: dirección Jesús Quezada #116 col. San Francisco (pin APROXIMADO a media calle, OSM way 442525949); precios: comida china y camarones $150 el platillo, ensaladas $100.",
+  "menu": [
+   {
+    "seccion": "Miércoles",
+    "items": [
+     {
+      "n": "Ensalada",
+      "p": 100
+     }
+    ]
+   },
+   {
+    "seccion": "Domingos (desde la 1:30 p.m.)",
+    "items": [
+     {
+      "n": "Pasta tipo comida china",
+      "p": 150,
+      "d": "Platillo"
+     },
+     {
+      "n": "Camarones cajún",
+      "p": 150,
+      "d": "Con elote y papa"
+     },
+     {
+      "n": "Pollo agridulce",
+      "p": 150,
+      "d": "Con ajonjolí"
+     }
+    ]
+   }
+  ],
+  "logo": "fotos/logo-ensaladas-y-comida-china-federico.png",
+  "foto": "fotos/ensaladas-y-comida-china-federico.jpg",
+  "foto_credito": "Foto de su flyer",
+  "marca": {
+   "c1": "#3F7D2A",
+   "c2": "#1F3D14",
+   "tinta": "#FFFFFF",
+   "acento": "#3F7D2A",
+   "letra": "Oswald",
+   "patron": "puntos"
+  },
+  "video": "videos/fe-ensaladas-y-emparedados.mp4",
+  "video_poster": "videos/fe-ensaladas-y-emparedados.jpg",
+  "horas": {
+   "mie": "?",
+   "dom": "13:30-?"
+  }
+ },
+ {
+  "domicilio": true,
+  "alta": "2026-12-19",
+  "fuente": "edson",
+  "confirmado": true,
+  "nombre": "Restaurante Las Delicias",
+  "cat": "cocinas",
+  "tel": "333 058 5177",
+  "dir": "Carretera Guadalajara–Zacatecas, Centro",
+  "col": "Centro",
+  "lat": 21.4054312,
+  "lng": -103.118001,
+  "vende": "Desayunos (chilaquiles con arrachera o pollo, huevos al gusto, guisados con huevo y frijoles), gorditas rellenas y fritas de varios guisados, tacos dorados, quesabirrias, tacos de arrachera, café de olla, aguas frescas y jugos naturales. Menú especial de fin de semana",
+  "horario": "",
+  "foto": "fotos/las-delicias.jpg",
+  "foto_credito": "Foto de su menú",
+  "menu_fotos": [
+   "fotos/restaurante-las-delicias-menu-precios.jpg",
+   "fotos/las-delicias-menu.jpg",
+   "fotos/las-delicias-menu-portada.jpg"
+  ],
+  "nota": "19-dic ~10:55: Edson pasó fotos de su menú y su ubicación (pin 21.4054312,-103.1180010, sobre la carretera junto a Gabachos Juchipila). Pedidos a domicilio 333-058-5177. 19-dic 17:45: precios de Edson: gordita frita $18, plato de guisado $60, gordita rellena $25 (Edson: «creo que están en 25»; confirmar).",
+  "menu": [
+   {
+    "seccion": "Desayunos",
+    "items": [
+     {
+      "n": "Chilaquiles con arrachera o pollo"
+     },
+     {
+      "n": "Huevos al gusto"
+     },
+     {
+      "n": "Guisados con huevo y frijoles"
+     }
+    ]
+   },
+   {
+    "seccion": "Gorditas rellenas y fritas",
+    "items": [
+     {
+      "n": "Gordita rellena",
+      "d": "Carne de puerco con nopales, chicharrón prensado, chilaquiles, frijoles con queso, guisado de papas, rajas o huevo en salsa roja",
+      "p": 25
+     },
+     {
+      "n": "Gordita frita",
+      "d": "De carne, chorizo o queso",
+      "p": 18
+     }
+    ]
+   },
+   {
+    "seccion": "Platos",
+    "items": [
+     {
+      "n": "Plato de guisado",
+      "p": 60
+     }
+    ]
+   },
+   {
+    "seccion": "Tacos",
+    "items": [
+     {
+      "n": "Tacos dorados"
+     },
+     {
+      "n": "Quesabirrias"
+     },
+     {
+      "n": "Tacos de arrachera"
+     }
+    ]
+   },
+   {
+    "seccion": "Bebidas",
+    "items": [
+     {
+      "n": "Café de olla"
+     },
+     {
+      "n": "Coca-Cola"
+     },
+     {
+      "n": "Aguas frescas"
+     },
+     {
+      "n": "Chocomilk"
+     },
+     {
+      "n": "Jugos naturales"
+     }
+    ]
+   }
+  ],
+  "marca": {
+   "c1": "#E8962E",
+   "c2": "#1B1B1B",
+   "tinta": "#141414",
+   "acento": "#1B1B1B",
+   "letra": "AlfaSlab",
+   "patron": "puntos"
+  }
+ },
+ {
+  "nombre": "Hamburguesas La Quinta",
+  "cat": "alitas",
+  "tel": "467 105 8725",
+  "dir": "Camino a La Prepa 6-A",
+  "col": "Centro",
+  "lat": 21.4054577,
+  "lng": -103.1185193,
+  "vende": "Hamburguesas, nuggets, pasta estilo chino, ensaladas y camarones (a la plancha, a la diabla, al ajo, BBQ…)",
+  "horario": "Sin confirmar",
+  "domicilio": false,
+  "alta": "2026-12-19",
+  "fuente": "edson",
+  "confirmado": false,
+  "foto": "fotos/hamburguesas-la-quinta-clasica.jpg",
+  "foto_credito": "Platillos recreados a partir de las fotos de su propio menú",
+  "menu_fotos": [
+   "fotos/hamburguesas-la-quinta-menu-precios.jpg",
+   "fotos/hamburguesas-la-quinta-menu-1.jpg"
+  ],
+  "menu": [
+   {
+    "seccion": "Hamburguesas",
+    "items": [
+     {
+      "n": "Normal",
+      "p": 110,
+      "d": "Con papas"
+     },
+     {
+      "n": "De pollo",
+      "p": 110
+     },
+     {
+      "n": "Con champiñones",
+      "p": 130
+     },
+     {
+      "n": "A la mexicana",
+      "p": 130
+     },
+     {
+      "n": "Hawaiana",
+      "p": 130
+     },
+     {
+      "n": "BBQ y tocino",
+      "p": 130
+     },
+     {
+      "n": "Doble y tocino",
+      "p": 180
+     },
+     {
+      "n": "Triple y tocino",
+      "p": 250
+     },
+     {
+      "n": "De camarón",
+      "p": 150
+     },
+     {
+      "n": "Nuggets de pollo",
+      "p": 110
+     }
+    ]
+   },
+   {
+    "seccion": "Pasta estilo chino",
+    "items": [
+     {
+      "n": "De camarón",
+      "p": 200
+     },
+     {
+      "n": "De pollo",
+      "p": 180
+     }
+    ]
+   },
+   {
+    "seccion": "Ensalada",
+    "items": [
+     {
+      "n": "De camarón",
+      "p": 200
+     },
+     {
+      "n": "De pollo",
+      "p": 180
+     }
+    ]
+   },
+   {
+    "seccion": "Camarones",
+    "items": [
+     {
+      "n": "A la plancha",
+      "p": 200
+     },
+     {
+      "n": "A la diabla",
+      "p": 200
+     },
+     {
+      "n": "Al ajo",
+      "p": 200
+     },
+     {
+      "n": "En BBQ",
+      "p": 200
+     },
+     {
+      "n": "Salsa macha y piña",
+      "p": 220
+     },
+     {
+      "n": "Salsa de cacahuate",
+      "p": 220
+     }
+    ]
+   }
+  ],
+  "menu_nota": "Precios de su menú impreso (foto del 19-dic). Pueden cambiar.",
+  "nota": "19-dic: alta pedida por Edson con su menú impreso, el pin de Maps (21.4054577,-103.1185193, Camino a La Prepa 6-A) y su teléfono. El menú impreso dice «The Burguer Grill»; Edson dice que se llama Hamburguesas La Quinta. Domicilio y horario sin confirmar.",
+  "igual_a": null,
+  "marca": {
+   "c1": "#2F6B2F",
+   "c2": "#1A0F0D",
+   "tinta": "#1A0F0D",
+   "acento": "#C8202F",
+   "letra": "Oswald",
+   "patron": "rayas"
+  },
+  "fotos": [
+   "fotos/hamburguesas-la-quinta-clasica.jpg",
+   "fotos/hamburguesas-la-quinta-mexicana.jpg",
+   "fotos/hamburguesas-la-quinta-triple.jpg",
+   "fotos/hamburguesas-la-quinta-camarones.jpg",
+   "fotos/hamburguesas-la-quinta-pasta-china.jpg",
+   "fotos/hamburguesas-la-quinta-ensalada-camaron.jpg"
+  ]
+ },
+ {
+  "nombre": "Gorditas Rellenas Male",
+  "cat": "gorditas",
+  "tel": "467 105 3541",
+  "dir": "Callejón de los Jambados, Centro",
+  "col": "Centro",
+  "lat": 21.41022,
+  "lng": -103.11789,
+  "vende": "Gorditas rellenas, gorditas fritas, gorditas picadas, tacos dorados, burritos, quesadillas, tortas y platillos de guisado",
+  "horario": "Todos los días de 8:00 am a 1:30 pm",
+  "domicilio": false,
+  "alta": "2026-12-20",
+  "fuente": "formulario",
+  "confirmado": true,
+  "foto": "fotos/gorditas-rellenas-male-puerco.jpg",
+  "foto_credito": "Foto del negocio",
+  "fotos": [
+   "fotos/gorditas-rellenas-male-puerco.jpg",
+   "fotos/gorditas-rellenas-male-fritas.jpg",
+   "fotos/gorditas-rellenas-male-nopales.jpg",
+   "fotos/gorditas-rellenas-male-tinga.jpg",
+   "fotos/gorditas-rellenas-male-plato.jpg",
+   "fotos/gorditas-rellenas-male-puesto.jpg"
+  ],
+  "menu": [
+   {
+    "seccion": "Gorditas",
+    "items": [
+     {
+      "n": "Gordita rellena",
+      "p": 30,
+      "d": "De los guisados del día: carne de puerco, nopales con carne, tinga…"
+     },
+     {
+      "n": "Gordita picada",
+      "p": 30
+     },
+     {
+      "n": "Gordita frita",
+      "d": "Pregunta precio"
+     }
+    ]
+   },
+   {
+    "seccion": "Tacos y más",
+    "items": [
+     {
+      "n": "Tacos dorados",
+      "p": 8,
+      "d": "Precio por pieza"
+     },
+     {
+      "n": "Burrito de carne con nopales",
+      "p": 30
+     },
+     {
+      "n": "Quesadillas"
+     },
+     {
+      "n": "Tortas"
+     }
+    ]
+   },
+   {
+    "seccion": "Platillos",
+    "items": [
+     {
+      "n": "Platillo de guisado",
+      "p": 90
+     }
+    ]
+   }
+  ],
+  "nota": "20-dic: se dio de alta sola por el formulario (19-dic 14:27, id 20261219142719-094485). Pin aproximado sobre el callejón (sin número). Fritas, quesadillas y tortas sin precio. Fotos fritas/plato/puesto = recreadas en Flow (Nano Banana 3) con la forma de las gorditas de Juchipila; las cazuelas son suyas.",
+  "marca": {
+   "c1": "#1F8A70",
+   "c2": "#123B32",
+   "tinta": "#FFFFFF",
+   "acento": "#F2A541",
+   "letra": "Pacifico",
+   "patron": "picado",
+   "nota_marca": "sin logo: verde jade con naranja"
+  },
+  "video": "videos/gorditas-rellenas-male.mp4",
+  "video_poster": "videos/gorditas-rellenas-male.jpg",
+  "menu_fotos": [
+   "fotos/gorditas-rellenas-male-menu-precios.jpg"
+  ],
+  "horas": {
+   "lun": "08:00-13:30",
+   "mar": "08:00-13:30",
+   "mie": "08:00-13:30",
+   "jue": "08:00-13:30",
+   "vie": "08:00-13:30",
+   "sab": "08:00-13:30",
+   "dom": "08:00-13:30"
+  }
+ },
+ {
+  "nombre": "Botanas y Tostadas Grupo Ponce",
+  "cat": "dulces",
+  "alta": "2026-12-20",
+  "fuente": "comentario",
+  "confirmado": false,
+  "tel": "467 103 7573",
+  "domicilio": null,
+  "dir": "Diego Zacatecas #12 (Primera de la Constitución)",
+  "col": "Centro",
+  "lat": 21.4107376,
+  "lng": -103.1168764,
+  "vende": "Botanas y tostadas: frituras, chicharrones, papas (Juchipapas), palomitas, cheetos y tostadas; por pieza, por bolsa o por kilo. También sucursal en Jalpa.",
+  "horario": "Lunes a domingo de 8:00 a.m. a 7:30 p.m.",
+  "foto": "fotos/botanas-ponce.jpg",
+  "foto_credito": "Foto de su producto (Google Maps / Grupo Ponce)",
+  "menu": [
+   {
+    "seccion": "Frituras y papas",
+    "items": [
+     {
+      "n": "Frituras tamaño escolar",
+      "p": 4
+     },
+     {
+      "n": "Bolsa individual",
+      "p": 14
+     },
+     {
+      "n": "Bolsa de 100 gramos",
+      "p": 21
+     },
+     {
+      "n": "Medio kilo de papas",
+      "p": 95
+     },
+     {
+      "n": "Bolsa jumbo",
+      "p": 150
+     }
+    ]
+   }
+  ],
+  "menu_nota": "Precios que nos pasó el negocio el 20 de diciembre; tienen más variedad de productos: pregunta al pedir.",
+  "nota": "18-dic: comentó Livier Sanchez Ponce en el reel. 20-dic 9:55: precios por WhatsApp. OJO: su página publicó el 10-dic que el WhatsApp 467 103 7573 fue hackeado; Livier lo dio el 18-dic y contesta normal. Otro número de la sucursal Juchipila en su flyer: 467 106 5338. Domicilio sin confirmar. Coordenadas de su ficha en Maps.",
+  "marca": {
+   "c1": "#B3261E",
+   "c2": "#3E2415",
+   "tinta": "#FFFFFF",
+   "acento": "#E0A526",
+   "letra": "Anton",
+   "patron": "picado",
+   "nota_marca": "colores de su logo Ponce's (café, rojo, dorado)"
+  },
+  "menu_fotos": [
+   "fotos/botanas-ponce-juchipapas.jpg"
+  ],
+  "horas": {
+   "lun": "08:00-19:30",
+   "mar": "08:00-19:30",
+   "mie": "08:00-19:30",
+   "jue": "08:00-19:30",
+   "vie": "08:00-19:30",
+   "sab": "08:00-19:30",
+   "dom": "08:00-19:30"
+  }
+ }
+]

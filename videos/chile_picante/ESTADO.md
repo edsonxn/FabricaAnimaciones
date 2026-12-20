@@ -3,7 +3,7 @@
 - canal: kuriox · largo horizontal ~5 min · meta: mar 22-dic 20:00 UTC (14:00 CDMX); si no llega con calidad, mié 23
 - estilo: acuarela del cachalote + vara §R75 (mano = MITÓN + pulgar) → docs/estilo_kuriox_caricatura.md · gancho = la prueba videos/chile_dentro/ (plano_a/b) · ejemplo largo: videos/borratintas/
 - etapa: ✅ SUBIDO privado y programado mar 22-dic 20:00 UTC (14:00 CDMX) → https://youtu.be/rTeJfSyj1ZE · MASTER salida/chile_picante_MASTER.mp4 (5:49, 282 MB) · verificar: CER 0, desfase 0 ms, sin negros/congelados/franjas · candados OK
-- siguiente: miniaturas por idioma en Studio (en-US, pt-BR, ru, ar; solo con file_upload, necesita su aprobación) → `yt miniatura_idioma rTeJfSyj1ZE` · tras publicarse, valorar apuntar la pantalla final del borratintas aquí
+- siguiente: nada pendiente de producción · 20-dic: miniaturas por idioma SUBIDAS en Studio (en-US, pt-BR, ru, ar + id: Studio dobló también al indonesio → `salida/miniatura_id.jpg` «BUKAN API / INI TIPUAN» hecha en Flow Nano Banana 3 desde la ES) y `yt miniatura_idioma` = 0 pendientes · tras publicarse (22-dic), valorar apuntar la pantalla final del borratintas aquí
 
 ## Sesiones
 - alias: «el chile», «el video del chile», «chile_picante»

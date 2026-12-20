@@ -48,6 +48,7 @@ entrada ahí).
 > audiencia. No inventes cifras; si no se pudo comprobar, dilo. Sin Sonnet. Responde al final con las decisiones globales.
 
 ## Envío
+- **ESTILO DE CADA CANAL, SIEMPRE (el usuario, 19-dic-2026):** cada página de canal lleva arriba el BANNER real del canal de fondo (recorte 4:1 fundido con la página), su avatar redondo con aro de su color, la píldora de la acción y el medidor de urgencia; la página entera en los tonos OSCUROS del canal (`TEMAS` en `radar_noticias.py`: fondo + acento) para leer cómodo. El arte se baja solo de YouTube (`radar_noticias.py arte`, queda en `canales/arte/<alias>/_radar_*.jpg`). Canal nuevo en el radar = agregar su par de colores en `TEMAS`.
 - **SIEMPRE en PDF (el usuario, 19-dic-2026: «para poderlo leer más cómodo»):** `reporte` arma `Radar_fabrica_AAAA-MM-DD.pdf` (una lámina por página) y `--rayo` manda SOLO el PDF. Las PNG quedan en la carpeta como respaldo.
 - Rayo: `python nucleo/radar_noticias.py reporte --rayo` (carpeta entera al POCO X7). El usuario pidió el reporte por Rayo o WhatsApp
   (19-dic-2026): esto es un pedido permanente para el radar, no para otros archivos (§R67 sigue para lo demás).

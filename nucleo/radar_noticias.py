@@ -7,6 +7,7 @@ picos de audiencia: si hay algo nuevo y lo bastante grande, se prioriza un video
 Pasos (docs/radar_noticias.md):
   python nucleo/radar_noticias.py recolectar      # sin tokens: radar.json + gráficas (canales/metricas/radar/AAAA-MM-DD/)
   (agente Opus: lee radar.json, comprueba en la web y escribe veredicto.json; prompt en docs/radar_noticias.md)
+  python nucleo/radar_noticias.py arte              # baja banner y avatar de cada canal (una vez; reporte lo hace solo si faltan)
   python nucleo/radar_noticias.py reporte [--rayo] # láminas + PDF (SIEMPRE PDF) + reporte.md; --rayo manda el PDF al celular
 """
 import json, os, re, sys, subprocess, textwrap, time, datetime as dt, email.utils, urllib.parse, urllib.request
@@ -163,6 +164,124 @@ def _ver(d):
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"global": {}, "canales": {}}
 
 
+# 19-dic-2026 (el usuario): cada página con el ESTILO de su canal = banner real del canal de fondo arriba, avatar, sus colores,
+# siempre en tonos oscuros para leer cómodo. fondo = color de la página; acento = barras y detalles; arte en canales/arte/<alias>/_radar_*.jpg
+# (se bajan solos de YouTube con `arte_canales()` si faltan).
+TEMAS = {
+    "cronicas_warcraft": ("#120d07", "#f2b544"), "radio_yermo": ("#04120a", "#45e07a"), "cronicas_tamriel": ("#14100a", "#dcbf85"),
+    "runa_caida": ("#110f09", "#d8a94a"), "cronicas_cod": ("#0f110c", "#d9c88f"), "cronicas_gaming": ("#120a1e", "#b98cff"),
+    "kuriox": ("#08111d", "#7cc6ff"), "mil_por_minuto": ("#130e08", "#fb8a2e"), "t_menos_cero": ("#05070c", "#c9d6ff"),
+    "mapped_in_blocks": ("#0b1309", "#8fd45a"),
+}
+
+
+def _mezcla(a, b, t):
+    a, b = [int(a[i:i + 2], 16) for i in (1, 3, 5)], [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(a, b))
+
+
+def arte_canales(forzar=False):
+    """Banner y avatar de cada canal desde YouTube (una vez; luego quedan en canales/arte/<alias>/)."""
+    import urllib.request
+    import youtube as yt
+    for c in cfg():
+        d = os.path.join(RAIZ, "canales", "arte", c["alias"])
+        if not forzar and os.path.exists(os.path.join(d, "_radar_banner.jpg")):
+            continue
+        os.makedirs(d, exist_ok=True)
+        try:
+            cid = _cid(c["alias"])
+            it = yt.api(_cid("kuriox"), "GET", "/channels", params=dict(part="snippet,brandingSettings", id=cid))["items"][0]
+            b = (it.get("brandingSettings", {}).get("image") or {}).get("bannerExternalUrl")
+            if b:
+                urllib.request.urlretrieve(b + "=w2120-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj", os.path.join(d, "_radar_banner.jpg"))
+            urllib.request.urlretrieve(it["snippet"]["thumbnails"]["high"]["url"], os.path.join(d, "_radar_avatar.jpg"))
+        except Exception as e:
+            print("  ⚠ arte de", c["alias"], e)
+
+
+def _img_arte(alias, nom):
+    from PIL import Image
+    p = os.path.join(RAIZ, "canales", "arte", alias, f"_radar_{nom}.jpg")
+    return Image.open(p).convert("RGB") if os.path.exists(p) else None
+
+
+def _cabecera(fig, c, v):
+    """Banner del canal (recorte 4:1 al centro) oscurecido y fundido con el fondo; avatar redondo con aro del acento;
+    píldora con la acción y medidor de urgencia. Devuelve la y donde empieza el contenido."""
+    import numpy as np
+    from PIL import Image, ImageDraw
+    fondo, acento = TEMAS.get(c["alias"], (FONDO, c["color"]))
+    hb = .2
+    ban = _img_arte(c["alias"], "banner")
+    if ban is not None:
+        w, h = ban.size
+        cw = min(w, int(h * 4))
+        x0 = {"kuriox": 0}.get(c["alias"], (w - cw) // 2)       # Kuriox lleva el nombre a la izquierda del banner
+        ban = ban.crop((x0, 0, x0 + cw, h)).resize((1080, 270), Image.LANCZOS)
+        a = np.asarray(ban).astype(float) / 255 * .82
+        fr = np.array([int(fondo[i:i + 2], 16) for i in (1, 3, 5)]) / 255
+        t = np.clip((np.arange(270) - 150) / 120, 0, 1)[:, None, None] ** 1.4     # fundido abajo
+        a = a * (1 - t) + fr * t
+        ax = fig.add_axes([0, 1 - hb, 1, hb])
+        ax.imshow(a, aspect="auto", interpolation="lanczos")
+        ax.axis("off")
+    else:
+        fig.patches.append(plt_rect(fig, 0, 1 - hb, 1, hb, _mezcla(fondo, acento, .25)))
+        fig.text(.06, 1 - hb / 2, c["nombre"].upper(), fontsize=30, fontweight="bold", va="center")
+    # avatar redondo montado sobre el borde del banner
+    av = _img_arte(c["alias"], "avatar")
+    if av is not None:
+        n = 300
+        av = av.resize((n, n), Image.LANCZOS).convert("RGBA")
+        m = Image.new("L", (n, n), 0)
+        ImageDraw.Draw(m).ellipse((10, 10, n - 10, n - 10), fill=255)
+        aro = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+        ImageDraw.Draw(aro).ellipse((0, 0, n - 1, n - 1), fill=acento)
+        aro.paste(av, (0, 0), m)
+        ax = fig.add_axes([.045, 1 - hb - .06, .12, .12 * W / H])
+        ax.imshow(np.asarray(aro))
+        ax.axis("off")
+    ac, col = ACC.get(v.get("accion", "nada"), ACC["nada"])
+    u = int(v.get("urgencia", 0) or 0)
+    x0, y0 = .19, 1 - hb - .028
+    fig.text(.19, y0, f"  {c['nombre'].upper()}  ", fontsize=21, fontweight="bold", va="center", color="#ffffff")
+    fig.text(.19, y0 - .042, f" {ac} ", fontsize=13, fontweight="bold", va="center", color="#ffffff",
+             bbox=dict(boxstyle="round,pad=.45", fc=col, ec="none"))
+    # medidor de urgencia: 10 segmentos con el acento del canal
+    for i in range(10):
+        fig.patches.append(plt_rect(fig, .62 + i * .03, y0 - .052, .024, .02, acento if i < u else _mezcla(fondo, "#ffffff", .12)))
+    fig.text(.94, y0 - .02, f"urgencia {u}/10", fontsize=12, color=_mezcla(acento, "#ffffff", .3), ha="right", va="center", fontweight="bold")
+    return 1 - hb - .1
+
+
+def _fila_avatares(fig, C, V, yc):
+    import numpy as np
+    from PIL import Image, ImageDraw
+    n, lado = len(C), .075
+    paso = .88 / n
+    for i, c in enumerate(C):
+        av = _img_arte(c["alias"], "avatar")
+        if av is None:
+            continue
+        col = ACC.get((V["canales"].get(c["alias"]) or {}).get("accion", "nada"), ACC["nada"])[1]
+        q = 240
+        av = av.resize((q, q), Image.LANCZOS)
+        m = Image.new("L", (q, q), 0)
+        ImageDraw.Draw(m).ellipse((12, 12, q - 12, q - 12), fill=255)
+        aro = Image.new("RGBA", (q, q), (0, 0, 0, 0))
+        ImageDraw.Draw(aro).ellipse((0, 0, q - 1, q - 1), fill=col)
+        aro.paste(av, (0, 0), m)
+        ax = fig.add_axes([.06 + i * paso, yc - lado * W / H / 2, lado, lado * W / H])
+        ax.imshow(np.asarray(aro))
+        ax.axis("off")
+
+
+def plt_rect(fig, x, y, w, h, color):
+    from matplotlib.patches import FancyBboxPatch
+    return FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=.004", transform=fig.transFigure, fc=color, ec="none", zorder=1)
+
+
 ACC = {"priorizar": ("PRIORIZAR VIDEO", "#ef4444"), "dato": ("DATO EN OTRO VIDEO", "#f59e0b"), "nada": ("SIN PICO", "#4b5563")}
 
 
@@ -187,8 +306,9 @@ def reporte(fecha=None):
     fig = plt.figure(figsize=(W, H), dpi=DPI)
     fig.text(.06, .955, "RADAR DE LA FÁBRICA", fontsize=30, fontweight="bold")
     fig.text(.06, .92, f"{ftxt} · noticias ≤ 3 días y videos ≤ 72 h por canal", fontsize=15, color=MUT)
+    _fila_avatares(fig, sorted(C, key=lambda c: -urg[c["alias"]]), V, .845)
     g = V.get("global") or {}
-    y = .875
+    y = .775
     fig.text(.06, y, "Qué haría hoy", fontsize=19, fontweight="bold", color="#fbbf24")
     y -= .035
     for i, dec in enumerate((g.get("decisiones") or ["(sin veredicto del agente: corre el paso 2 de docs/radar_noticias.md)"])[:4]):
@@ -233,44 +353,45 @@ def reporte(fecha=None):
     # 3) una lámina por canal: veredicto + videos + noticias
     for c in sorted(C, key=lambda c: -urg[c["alias"]]):
         v = V["canales"].get(c["alias"]) or {}
-        fig = plt.figure(figsize=(W, H), dpi=DPI)
-        fig.patches.append(plt.Rectangle((0, .935), 1, .065, transform=fig.transFigure, color=c["color"], zorder=-1))
-        fig.text(.06, .968, c["nombre"].upper(), fontsize=26, fontweight="bold", va="center", color="#0b0d17")
-        ac, col = ACC.get(v.get("accion", "nada"), ACC["nada"])
-        fig.text(.94, .968, f"{ac} · {v.get('urgencia', 0)}/10", fontsize=14, fontweight="bold", va="center", ha="right", color="#0b0d17")
-        y = .91
+        fondo, acento = TEMAS.get(c["alias"], (FONDO, c["color"]))
+        mut = _mezcla(acento, "#9ca3af", .55)
+        fig = plt.figure(figsize=(W, H), dpi=DPI, facecolor=fondo)
+        y = _cabecera(fig, c, v)
         if v:
             if v.get("tema"):
                 y -= .026 * _texto(fig, .06, y, v["tema"], 52, fontsize=18, fontweight="bold") + .008
             if v.get("fecha_hecho"):
                 e = v.get("edad_dias")
                 cu = f"faltan {-e} días" if isinstance(e, (int, float)) and e < 0 else f"hace {e} días" if isinstance(e, (int, float)) else ""
-                fig.text(.06, y, f"Hecho: {v['fecha_hecho']}  ·  {cu}", fontsize=12.5, color=MUT, va="top")
+                fig.text(.06, y, f"Hecho: {v['fecha_hecho']}  ·  {cu}", fontsize=12.5, color=mut, va="top")
                 y -= .03
             y -= .022 * _texto(fig, .06, y, v.get("por_que", ""), 78, fontsize=13) + .01
             if v.get("titulo_propuesto"):
-                y -= .024 * _texto(fig, .06, y, "Título: " + v["titulo_propuesto"], 70, fontsize=14, color="#fbbf24", fontweight="bold") + .01
+                y -= .024 * _texto(fig, .06, y, "Título: " + v["titulo_propuesto"], 70, fontsize=14, color=acento, fontweight="bold") + .01
         else:
             fig.text(.06, y, "Sin veredicto del agente todavía.", fontsize=14, color=MUT, va="top")
             y -= .04
         vids = [x for x in c["videos"] if not x["short"]][:6]
         if vids:
             alto = .045 * len(vids)
-            ax = fig.add_axes([.42, y - alto - .05, .5, alto])
-            ax.barh(range(len(vids))[::-1], [x["vph"] for x in vids], color=c["color"], height=.6)
+            ax = fig.add_axes([.42, y - alto - .05, .5, alto], facecolor=fondo)
+            ax.barh(range(len(vids))[::-1], [x["vph"] for x in vids], color=acento, height=.6)
+            ax.tick_params(colors=mut)
+            for sp in ax.spines.values():
+                sp.set_color(_mezcla(fondo, acento, .3))
             ax.set_yticks(range(len(vids))[::-1])
             ax.set_yticklabels([textwrap.shorten(_limpio(x["titulo"]) or "(título en otro alfabeto)", 44, placeholder="…") + f"\n{_limpio(x['canal'])[:30]} · {_fmt(x['vistas'])} en {int(x['horas'])} h" for x in vids], fontsize=9)
             ax.set_xlabel("vistas por hora")
-            ax.set_title("Lo que despega en YouTube (largos, 72 h)", loc="left", fontsize=13, color=TXT, x=-.7)
+            ax.set_title("Lo que despega en YouTube (largos, 72 h)", loc="left", fontsize=13, color=acento, x=-.7, fontweight="bold")
             for s in ("top", "right"):
                 ax.spines[s].set_visible(False)
             y = y - alto - .12
-        fig.text(.06, y, f"Noticias ({c['n_noticias']} en 3 días)", fontsize=14, fontweight="bold", va="top")
+        fig.text(.06, y, f"Noticias ({c['n_noticias']} en 3 días)", fontsize=14, fontweight="bold", va="top", color=acento)
         y -= .032
         for nn in c["noticias"][:8]:
             if y < .05:
                 break
-            y -= .021 * _texto(fig, .07, y, f"• {nn['titulo']}  ({nn['fuente']}, hace {int(nn['horas'])} h)", 92, fontsize=11) + .006
+            y -= .021 * _texto(fig, .07, y, f"• {nn['titulo']}  ({nn['fuente']}, hace {int(nn['horas'])} h)", 92, fontsize=11, color=_mezcla(TXT, acento, .12)) + .006
         pags.append(fig)
 
     rutas = []
@@ -311,7 +432,10 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if not a or a[0] == "recolectar":
         recolectar()
+    elif a[0] == "arte":
+        arte_canales("--forzar" in a)
     elif a[0] == "reporte":
+        arte_canales()
         f = next((x for x in a[1:] if re.fullmatch(r"\d{4}-\d\d-\d\d", x)), None)
         sal, _ = reporte(f)
         if "--rayo" in a:

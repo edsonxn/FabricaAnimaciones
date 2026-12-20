@@ -155,6 +155,46 @@ def carrusel():
         print(f"  No se pudo abrir ({str(e)[:120]}) → python fab.py carrusel tele")
 
 
+PRINCIPALES = ["cronicas_warcraft", "radio_yermo", "cronicas_tamriel", "runa_caida", "cronicas_cod", "cronicas_gaming", "kuriox"]
+
+
+def analisis_semanal():
+    """16-dic-2026 (el usuario, RGC §R77): cada canal principal lleva un análisis de retención + mejoras al menos cada 7 días.
+    Avisa qué canal está vencido mirando el último canales/analisis/<alias>/AAAA-MM-DD.md."""
+    print("\n--- Análisis semanal (RGC §R77) ---")
+    hoy = dt.date.today()
+    for alias in PRINCIPALES:
+        d = os.path.join(RAIZ, "canales", "analisis", alias)
+        fechas = sorted(f[:10] for f in (os.listdir(d) if os.path.isdir(d) else []) if f[:4].isdigit() and f.endswith(".md"))
+        if not fechas:
+            print(f"  {alias:18} NUNCA  ← toca análisis")
+            continue
+        dias = (hoy - dt.date.fromisoformat(fechas[-1])).days
+        print(f"  {alias:18} hace {dias} d ({fechas[-1]})" + ("  ← toca análisis" if dias >= 7 else ""))
+
+
+def radar():
+    """19-dic-2026 (el usuario): radar de noticias por canal para aprovechar los picos de audiencia (docs/radar_noticias.md).
+    Aquí solo la recolección sin tokens; el agente (Opus) y el reporte por Rayo los lanza el hilo de «buenos días»."""
+    print("\n--- Radar de noticias (docs/radar_noticias.md) ---")
+    d = os.path.join(RAIZ, "canales", "metricas", "radar", dt.date.today().isoformat())
+    if os.path.exists(os.path.join(d, "radar.json")):
+        print("  Ya recolectado hoy:", d)
+    else:
+        try:
+            r = subprocess.run([sys.executable, os.path.join(RAIZ, "nucleo", "radar_noticias.py"), "recolectar"], cwd=RAIZ,
+                               capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600,
+                               env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+            print("\n".join("  " + x for x in r.stdout.strip().splitlines()[-12:]))
+        except Exception as e:
+            print("  ⚠ radar no corrió:", e)
+            return
+    hecho = os.path.exists(os.path.join(d, "veredicto.json"))
+    print("  " + ("Veredicto listo → python nucleo/radar_noticias.py reporte --rayo" if hecho else
+                  "PASO 2: lanza UN agente Opus en segundo plano con el prompt de docs/radar_noticias.md (escribe veredicto.json);"
+                  " al terminar: python nucleo/radar_noticias.py reporte --rayo  (el reporte con gráficas le llega por Rayo)"))
+
+
 def main():
     a = sys.argv[1:]
     if a[:1] == ["juchipila"]:  # 19-nov-2026: «buenos días Juchipila» = tablero de la página Noticias de Juchipila
@@ -168,6 +208,9 @@ def main():
         anotar_feedback(a[1], a[2], " ".join(a[3:]))
     else:
         tablero([x for x in a if x == "--actualizar"])
+        analisis_semanal()
+        if "--sin-radar" not in a:
+            radar()
         if "--sin-carrusel" not in a:
             carrusel()
 

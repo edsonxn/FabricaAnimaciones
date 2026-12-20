@@ -16,6 +16,9 @@ El usuario arranca cada día con «buenos días». Claude propone el plan del d�
    - Una línea de tokens: ritmo ×N del sostenible y la recomendación.
 4. Pide el visto bueno con AskUserQuestion (plan recomendado primero) y arranca. Cada tramo de producción en **su propia sesión** («continúa el video X»), no en la de buenos días.
 
+- **Radar de noticias (19-dic-2026, el usuario):** `buenosdias` recolecta solo (sin tokens) las noticias ≤ 3 días y los picos de YouTube de 72 h de cada canal con producción; el hilo lanza UN agente Opus en segundo plano con el prompt de `docs/radar_noticias.md` (ventana ±3 días; anuncio especial = excepción) y al terminar `python nucleo/radar_noticias.py reporte --rayo` (láminas con gráficas al celular). En el plan: ≤ 2 líneas con la ola que aprovechar; «priorizar» con urgencia ≥ 7 adelanta ese video en el calendario. `--sin-radar` lo omite.
+- **Correo de patrocinios (18-dic-2026):** en cada «buenos días», revisar las bandejas de `docs/correo_patrocinios.md` (Overgear y ofertas nuevas) y contarlo en ≤ 3 líneas dentro del plan; nada se contesta sin que él lo vea.
+
 ## 2. Encuesta tras cada video que el usuario revisa
 Cuando el usuario ve un render (avance o MASTER), AskUserQuestion de 2-3 preguntas, nunca más:
 - **Veredicto:** aprobado / ajustes menores / rehacer partes / rehacer todo.

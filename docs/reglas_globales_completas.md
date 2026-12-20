@@ -469,7 +469,16 @@ Al «buenos días»: `python fab.py buenosdias` y propones el plan del día (can
 |---|---|---|---|
 | Gaia Eterna (`gaia_eterna`, @EternaGaia-MX, canal de la esposa del usuario; alta 29-oct-2026) | **Historias contadas de lore de WoW** (el formato de «Pamela»): pegatina Flow + pegatinas reales + **mapas reales con ruta** + **SFX del juego**; narradora = **su voz clonada** ElevenLabs `BwV6RplmLHPGm7QVf6II` (solo en la cuenta 2) + **voces de personajes** ElevenLabs con corchetes (`VOZ_POR_FRASE`); 40+ min; Lyria | `videos/wow_darrowshire/` · 1.º: `videos/gaia_crematoria/` | `docs/estilo_pegatina_flow.md` § 8 |
 
-### C14 · Canal Cuerpo en Neón
+### C14 · Canal Snap Theory (antes Cuerpo en Neón)
+
+**20-dic-2026 (el usuario: «convertir el de Cuerpo en Neón… borrarlo todo, nueva identidad, en inglés, canal de la NFL de análisis de jugada… el Atlas lo vamos a aprovechar en los análisis de jugada»):**
+| Canal (alias) | Estilo | Copiar de | Doc |
+|---|---|---|---|
+| **Snap Theory** (`snap_theory`, @SnapTheory3D, mismo canal UCAn3gnOyX2Ec0BhO99o0wGA; arte en `canales/arte/snap_theory/`) | NFL en INGLÉS: análisis de jugadas RECREADAS en 3D con el Kit Atlas (campo nocturno detallado, jugadores con número y posición, formaciones, flechas de rutas, la lectura de la defensa, cámara que congela y gira, partículas y SFX), noticias ≤ 3 días (§R49) y tendencias; identidad holograma cian (O = ofensiva) + naranja (X = defensa), lema «Every play, rebuilt in 3D»; voz ElevenLabs en inglés; doblaje automático ENCENDIDO | — | `canales/formula/snap_theory.md` · `docs/estilo_atlas3d.md` |
+- **Candados propios:** (1) CERO metraje de partidos/transmisiones de la NFL ni de sus canales: la NFL reclama con Content ID y un video reclamado NO se dobla (lección de Mapped in Blocks, §C22); excepción a §R71/§R69 (clips reales) y a la regla de «clips reales» del Kit Atlas: aquí la jugada recreada ES el clip. (2) Sin el escudo de la NFL ni logos de equipos en arte, miniaturas ni pantalla (marcas registradas); colores de equipo y nombres reales de jugadores/equipos sí, como comentario. (3) Descripción con aviso de canal independiente no afiliado. (4) Música propia sin reclamos.
+- Los 11 videos de Cuerpo en Neón quedaron PRIVADOS (no borrados); su config en `canales/respaldos/cuerpo_en_neon_hasta_2026-12-20.json`.
+
+**Antes (17-oct a 19-dic-2026):**
 
 | Canal (alias) | Estilo | Copiar de | Doc |
 |---|---|---|---|

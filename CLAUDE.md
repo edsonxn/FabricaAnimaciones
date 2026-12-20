@@ -99,7 +99,7 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 | Runa Caída (`runa_caida`) §C11 | SECUENCIA YT Elden Ring, Profeta PLANO (11-nov) | `er_radagon_atrocidades/` | `estilo_secuencia_yt.md` § Runa |
 | Crónicas de Tamriel (`cronicas_tamriel`) §C12 | SECUENCIA YT Skyrim, Profeta 8 de 10 (12-nov) | `tes_misiones_daedricas/` | `estilo_secuencia_yt.md` § Tamriel |
 | Gaia Eterna (`gaia_eterna`) §C13 | Historias de lore WoW, voz clonada de la narradora (29-oct) | `wow_darrowshire/` | `estilo_pegatina_flow.md` § 8 |
-| Cuerpo en Neón (`cuerpo_en_neon`) §C14 | Línea blanca + neón (17-oct) | `freno_enojo/` | `estilo_linea_neon.md` |
+| **Snap Theory** (`snap_theory`, EN; antes Cuerpo en Neón) §C14 | NFL en INGLÉS (20-dic): jugadas recreadas con el Kit Atlas 3D (campo, jugadores, rutas, partículas, SFX) + noticias; SIN metraje ni logos de la NFL (Content ID apaga el doblaje) | — (1.er video pendiente) | `formula/snap_theory.md` · `estilo_atlas3d.md` |
 | **Expediente 141** (`cronicas_cod`) §C15 | SECUENCIA YT CoD, voz Damián (2-nov) | `tes_secretos_40/` | `formula/cronicas_cod.md` |
 | Crónicas de LoL (sin json, Studio) §C16 | Análisis táctico + 3D, voz JC; skill `cronicas-lol` | `lol_semana2/` · `lol_worlds_2026/` | `estilo_analisis_tactico.md` |
 | T Menos Cero (`t_menos_cero`) §C17 | Línea 3D cohetes (14-nov) | `cohete_crs30/` | `estilo_linea3d.md` |

@@ -1,27 +1,95 @@
 {
   "canal_id": "UCAn3gnOyX2Ec0BhO99o0wGA",
-  "nombre": "Cuerpo en Neón",
-  "estilo": "LÍNEA BLANCA + NEÓN (secuencia Flow con efectos): grabado en línea blanca sobre negro con UN elemento en neón amarillo que palpita (FX neon), palabras clave gigantes al centro; psicología y fisiología de las emociones explicadas; voz ElevenLabs Alejandro Durán + Lyria ambiental. Doc: docs/estilo_linea_neon.md · ejemplo: videos/freno_enojo/",
+  "nombre": "Snap Theory",
+  "handle": "@SnapTheory3D",
+  "idioma": "en",
+  "estilo": "Canal en INGLÉS de la NFL (reconvertido de Cuerpo en Neón el 20-dic-2026): ANÁLISIS DE JUGADAS recreadas en 3D con el Kit Atlas (campo de noche detallado, jugadores con su número y posición, formaciones, flechas de rutas, lectura de la defensa, cámara que congela y gira, partículas y SFX), noticias y tendencias de la NFL. Identidad: holograma cian (ofensiva = O cian) + rutas naranja (defensa = X naranja) sobre pasto nocturno casi negro; lema «Every play, rebuilt in 3D». SIN metraje de la NFL ni de sus transmisiones (Content ID de la NFL bloquea y un reclamo apaga el doblaje automático); sin logos de la NFL ni de equipos en miniaturas/arte; nombres reales de jugadores sí (comentario). Voz en inglés de ElevenLabs (se elige en el primer video). Música propia sin reclamos.",
   "horario": {
     "zona": "America/Mexico_City",
-    "hora_local": "14:00",
-    "utc": "20:00",
-    "dias": [
-      "miércoles",
-      "jueves",
-      "viernes"
-    ],
-    "alternativa": "sábado o domingo 10:00 CDMX (16:00 UTC)",
-    "nota": "Canal nuevo (conectado el 17-oct-2026, 1 suscriptor): horario por defecto del protocolo hasta tener datos en Studio > Audiencia.",
+    "hora_local": "09:00",
+    "utc": "15:00",
+    "ciclo_dias": 3,
     "separacion_min_horas": 48,
-    "ciclo_dias": 2,
+    "nota": "20-dic-2026, sin datos: público de EE. UU.; las jugadas de la semana se buscan dom-mar, así que lunes/martes 10:00 ET (15:00 UTC) para el análisis del fin de semana y un atemporal entre semana. Revisar con Studio «Horas de actividad» tras 2-3 videos.",
     "historial": [
       {
-        "fecha": "2026-10-17",
-        "ciclo_dias": 2,
-        "hora_local": "14:00",
-        "motivo": "separacion_min_horas 96 -> 48 para cuadrar con el ciclo de 2 días que fijó el usuario (el freno de youtube.py bloqueaba el hueco del 19-oct); hora 14:00 CDMX sin cambio: canal nuevo sin datos de audiencia."
+        "fecha": "2026-12-20",
+        "hora_local": "09:00",
+        "motivo": "reconversión a Snap Theory; horario provisional sin datos"
       }
+    ]
+  },
+  "alta": {
+    "fecha": "2026-12-20",
+    "cuenta": "jairedson5 (cuenta de marca del canal; el mismo que fue Cuentas Pendientes y Cuerpo en Neón)",
+    "pais": "US",
+    "para_ninos": false,
+    "arte": "canales/arte/snap_theory/ (Flow, Nano Banana 3, proyecto «Snap Theory Football…» del 20-dic: banner = campo nocturno con formación en holograma, X naranja / O cian y título en la zona segura; logo = balón en malla holográfica cian con ruta naranja en órbita). Alternativas en flow/.",
+    "palabras_clave": [
+      "nfl",
+      "nfl breakdown",
+      "play breakdown",
+      "football explained",
+      "3d football",
+      "film breakdown",
+      "nfl news",
+      "super bowl",
+      "nfl playoffs",
+      "x's and o's",
+      "football strategy",
+      "nfl analysis"
+    ]
+  },
+  "descripcion": "Snap Theory rebuilds the biggest plays in American football in 3D. Every formation, route, blitz and coverage is frozen, rotated and explained, so you finally see WHY a play worked or why it blew up.\n\nWhat you get here:\n- Play breakdowns rebuilt in 3D, step by step, with routes, arrows and the defense's read\n- Trending NFL news and the stories behind the game\n- The legendary calls and trick plays everyone still argues about\n\nNew breakdowns every week through the playoffs and the road to Super Bowl LXI. Subscribe and turn on notifications so you never miss a snap.\n\nSnap Theory is an independent fan channel. It is not affiliated with, endorsed or sponsored by the NFL or any of its teams. All play animations are original 3D recreations made for commentary and education.",
+  "palabras_clave": [
+    "nfl",
+    "nfl breakdown",
+    "play breakdown",
+    "football explained",
+    "3d football",
+    "film breakdown",
+    "nfl news",
+    "super bowl",
+    "nfl playoffs",
+    "x's and o's",
+    "football strategy",
+    "nfl analysis"
+  ],
+  "pais": "US",
+  "ideas": {
+    "idioma": "en",
+    "region": "US",
+    "busquedas": [
+      "nfl play breakdown",
+      "football play explained",
+      "why this play worked nfl",
+      "nfl film breakdown",
+      "super bowl play explained",
+      "philly special explained",
+      "nfl trick plays explained",
+      "nfl coverage explained",
+      "nfl mvp race",
+      "nfl playoff picture"
+    ],
+    "competidores": [
+      "@BrettKollmann",
+      "@JTOSullivan",
+      "@ThatsGoodSports",
+      "@BaldysBreakdowns"
+    ],
+    "dias": 30,
+    "min_vistas": 10000,
+    "filtro": [
+      "nfl",
+      "football",
+      "quarterback",
+      "touchdown",
+      "super bowl",
+      "play",
+      "coverage",
+      "blitz",
+      "playoff",
+      "mvp"
     ]
   },
   "publicados": [
@@ -29,176 +97,146 @@
       "video": "freno_enojo",
       "id": "-zNE22UIjko",
       "titulo": "¿Por Qué LLORAS Cuando Te Enojas?",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-17",
       "formato": "línea blanca + neón, explicación fisiológica + 5 técnicas, 4:33, voz Alejandro Durán",
       "programado": "2026-10-17T20:00:00Z",
       "titulo_original": "Por Qué LLORAS Cuando Te Callas el Coraje (y Cómo Evitarlo en 5 Minutos)",
       "prueba_titulo": "2026-10-20: título corto (búsqueda literal); comparar vistas/impresiones a 7 días",
       "publicado": "2026-10-17",
-      "nota": "salió antes de lo programado (16:16 UTC en vez de 20:00 UTC del 17-oct)"
+      "nota": "salió antes de lo programado (16:16 UTC en vez de 20:00 UTC del 17-oct)",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "agotado_cortisol",
       "id": "fLmNcI235FU",
       "titulo": "¿Cansado Pero No Puedes Dormir?",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-17",
       "formato": "línea blanca + neón, explicación fisiológica + 5 técnicas, 5:11, voz Alejandro Durán, 7 clips + 59 imágenes",
       "prueba": "tema con señal fuera en 4 canales (cansado pero la mente no se apaga / cortisol)",
       "programado": "2026-10-19T20:00:00Z",
       "titulo_original": "Por Qué Estás AGOTADO Pero Tu Mente No Se Apaga de Noche (y Cómo Apagarla en 5 Minutos)",
       "prueba_titulo": "2026-10-20: título corto (búsqueda literal); comparar vistas/impresiones a 7 días",
-      "publicado": "2026-10-19"
+      "publicado": "2026-10-19",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "estres_cuerpo",
       "id": "rdzUobc1UAM",
       "titulo": "5 Cosas Que el ESTRÉS Le Hace a Tu Cuerpo Sin Que Te Des Cuenta (y Cómo Frenar Cada Una)",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-20",
       "formato": "línea blanca + neón, recopilatorio de 5 zonas del cuerpo con una técnica cada una, 13:22, voz Alejandro Durán, 7 clips + 145 imágenes",
       "prueba": "variable nueva pedida por el usuario: video LARGO (~13 min) que junta varios temas, frente a los de ~5 min de una emoción",
       "programado": "2026-10-21T20:02:00Z",
-      "publicado": "2026-10-21"
+      "publicado": "2026-10-21",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "short_suspiro",
       "id": "b6ekhWhnnFQ",
       "titulo": "Si lloras cuando te enojas, haz esto #Shorts",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-21",
       "formato": "Short vertical derivado de `freno_enojo`: una técnica (suspiro fisiológico), 0:52, imágenes del largo reencuadradas 9:16, voz Alejandro Durán (tomas del largo + gancho/cierre nuevos)",
       "publicado": "2026-10-21",
       "nota": "estaba programado para 2026-10-23T01:00:00Z; el usuario lo publicó a mano el 21-oct-2026",
       "short": true,
-      "largo": "freno_enojo"
+      "largo": "freno_enojo",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "short_dientes",
       "id": "za1GvddkcL8",
       "titulo": "¿Tus dientes se están tocando ahora mismo? #Shorts",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-21",
       "formato": "Short vertical derivado de `estres_cuerpo`: una técnica (posición de descanso de la quijada), 0:60, imágenes del largo reencuadradas 9:16, voz Alejandro Durán (tomas del largo + gancho/cierre nuevos)",
       "programado": "2026-10-25T01:00:00Z",
       "short": true,
       "largo": "estres_cuerpo",
-      "publicado": "2026-10-25T01:00:01Z"
+      "publicado": "2026-10-25T01:00:01Z",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "short_pendientes",
       "id": "NQAT0Sb-krM",
       "titulo": "¿Tu mente no se apaga de noche? Haz esto #Shorts",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-21",
       "formato": "Short vertical derivado de `agotado_cortisol`: una técnica (lista de pendientes en papel, Baylor 2018), 0:59, imágenes del largo reencuadradas 9:16, voz Alejandro Durán (tomas del largo + gancho/cierre nuevos)",
       "programado": "2026-10-27T01:00:00Z",
       "short": true,
       "largo": "agotado_cortisol",
-      "publicado": "2026-10-27T01:00:15Z"
+      "publicado": "2026-10-27T01:00:15Z",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "nervio_vago",
       "id": "NzMhKv8pl6w",
       "titulo": "¿Qué Es el NERVIO VAGO y Cómo Activarlo?",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-21",
       "programado": "2026-10-23T20:02:00Z",
       "formato": "línea blanca + neón, tema monográfico (nervio vago: anatomía, historia de Loewi, tono vagal, fallas, reflejo inflamatorio, mitos) + 5 técnicas, 9:53, voz Alejandro Durán, 7 clips + 113 imágenes",
       "prueba": "duración MEDIA (~10 min) de un solo tema con señal fuera (Rebelde-Mente ×4,43), frente a ~5 min y al recopilatorio de 13 min",
-      "publicado": "2026-10-23"
+      "publicado": "2026-10-23",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "duelo_cuerpo",
       "id": "Mb8umuTXxf4",
       "titulo": "¿Qué Le Pasa a Tu CUERPO Cuando Muere Alguien Que Amas?",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-23",
       "formato": "línea blanca + neón, fórmula nueva «¿Qué le pasa a tu CUERPO cuando…?», escalera de tiempo + 3 cosas para hoy, 5:52, voz Alejandro Durán, 9 clips + 65 imágenes",
       "prueba": "fórmula nueva del 22-oct (título-situación, 4-6 min, Short por largo) frente a los títulos-concepto de 10-13 min",
       "programado": "2026-10-25T20:05:00Z",
       "miniatura_b": "salida/miniatura_b.jpg",
-      "publicado": "2026-10-25T20:05:13Z"
+      "publicado": "2026-10-25T20:05:13Z",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "duelo_cuerpo_short",
       "id": "xw4uMsggHa4",
       "titulo": "¿Se puede romper un corazón de verdad? #Shorts",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-23",
       "formato": "Short vertical derivado de `duelo_cuerpo`: síndrome del corazón roto (takotsubo), 0:53, imágenes del largo reencuadradas 9:16, 4 tomas de voz del largo + gancho/cierre nuevos",
       "programado": "2026-10-29T01:05:00Z",
       "short": true,
       "largo": "duelo_cuerpo",
-      "publicado": "2026-10-29T01:05:05Z"
+      "publicado": "2026-10-29T01:05:05Z",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "despertar_3am",
       "id": "xnRw-_gBtMs",
       "titulo": "¿Por Qué Te DESPIERTAS a las 3 de la Mañana?",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-23",
       "formato": "línea blanca + neón, fórmula nueva con título «¿Por Qué Te…?», la noche hora por hora + 3 cosas para volver a dormir, 5:37, voz Alejandro Durán, 9 clips + 61 imágenes",
       "prueba": "tema con señal fuerte fuera (3 AM: drkhoob 4,4 M) dentro de la fórmula nueva; sustituye a corazon_roto",
       "programado": "2026-10-27T20:05:00Z",
       "miniatura_b": "salida/miniatura_b.jpg",
-      "publicado": "2026-10-27T20:05:36Z"
+      "publicado": "2026-10-27T20:05:36Z",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     },
     {
       "video": "despertar_3am_short",
       "id": "aJFzF3I0bBc",
       "titulo": "¿Por qué a las 3 de la mañana todo parece peor? #Shorts",
-      "visibilidad": "public",
+      "visibilidad": "private",
       "subido": "2026-10-23",
       "formato": "Short vertical derivado de `despertar_3am`: la mente después de medianoche (Tubbs 2022), 0:54, imágenes del largo reencuadradas 9:16, 5 tomas de voz del largo + gancho/cierre nuevos",
       "programado": "2026-10-31T01:05:00Z",
       "short": true,
       "largo": "despertar_3am",
-      "publicado": "2026-10-31T01:05:15Z"
+      "publicado": "2026-10-31T01:05:15Z",
+      "nota_snap": "20-dic-2026: pasado a privado al reconvertir el canal en Snap Theory (NFL, inglés)"
     }
   ],
-  "ideas": {
-    "idioma": "es",
-    "region": "MX",
-    "busquedas": [
-      "qué pasa en tu cuerpo cuando te enojas",
-      "nervio vago explicado",
-      "por qué lloramos cuando nos enojamos",
-      "cómo calmar la ansiedad en segundos ciencia",
-      "qué le pasa a tu cerebro cuando tienes miedo",
-      "por qué sentimos vergüenza ciencia",
-      "qué hace el cortisol en tu cuerpo",
-      "por qué te tiembla la voz cuando estás nervioso",
-      "qué pasa en tu cuerpo cuando estás triste",
-      "ataque de pánico qué pasa en el cuerpo"
-    ],
-    "competidores": [],
-    "dias": 120,
-    "min_vistas": 500,
-    "filtro": [
-      "cuerpo",
-      "cerebro",
-      "nervio",
-      "ansiedad",
-      "enojo",
-      "emocion",
-      "llorar",
-      "estrés",
-      "estres",
-      "miedo",
-      "vergüenza",
-      "verguenza",
-      "cortisol",
-      "pánico",
-      "panico",
-      "triste",
-      "nervios",
-      "celos",
-      "ansioso",
-      "dopamina"
-    ]
-  },
   "historial": [
     {
       "fecha": "2026-10-17",
@@ -207,8 +245,16 @@
     {
       "fecha": "2026-10-17",
       "nota": "Canal reconvertido de «Cuentas Pendientes» (historias de herencias) a «Cuerpo en Neón» (@cuerpoenneon): 5 videos viejos a privado por API; nombre, handle, icono, banner, descripción y palabras clave puestos por el usuario en Studio; idioma es por API."
+    },
+    {
+      "fecha": "2026-12-20",
+      "nota": "Canal reconvertido de «Cuerpo en Neón» (@cuerpoenneon, psicología/fisiología en español) a «Snap Theory» (@SnapTheory3D, NFL en INGLÉS con jugadas en 3D) por pedido del usuario: los 11 videos de Neón a PRIVADO por API (no borrados); nombre, identificador, logo, banner y descripción en inglés puestos por Claude en Studio; idioma/país/palabras clave por API. Config vieja en canales/respaldos/cuerpo_en_neon_hasta_2026-12-20.json."
     }
   ],
-  "handle": "@cuerpoenneon",
-  "sin_seguimiento": "19-nov-2026: el usuario — canal que no estamos moviendo; fuera del calendario (sus estadísticas siguen)"
+  "antes": {
+    "alias": "cuerpo_en_neon",
+    "nombre": "Cuerpo en Neón",
+    "handle": "@cuerpoenneon",
+    "sin_seguimiento": "19-nov-2026: el usuario — canal que no estamos moviendo; fuera del calendario (sus estadísticas siguen)"
+  }
 }

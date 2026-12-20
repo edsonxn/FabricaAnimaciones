@@ -9035,3 +9035,383 @@ def ritual_cinco(n=5, quien=("Él", "no puede hacerlo solo"), tu=("Tú", "lo hac
             im.alpha_composite(_brillo(t2, 14, 1.5))
         return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
     return fn
+
+
+# ================================================================ er_rennala_atrocidades (19-dic-2026): 4 MG NUEVOS (R48)
+CIAN_LUNA = (120, 196, 255)     # azul de la Luna Llena de Rennala
+PLATA = (206, 214, 226)
+
+
+def _cielo(im, M, w, h, arriba=(10, 16, 40), abajo=(24, 34, 70), a=255):
+    """Degradado nocturno dentro del panel (bordes redondeados como _panel)."""
+    g = np.zeros((h, w, 4), np.uint8)
+    t = np.linspace(0, 1, h)[:, None]
+    for c in range(3):
+        g[..., c] = (arriba[c] * (1 - t) + abajo[c] * t).astype(np.uint8)
+    g[..., 3] = int(a)
+    capa = Image.fromarray(g)
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 26, fill=255)
+    capa.putalpha(Image.fromarray(np.minimum(np.array(capa.split()[3]), np.array(m))))
+    im.alpha_composite(capa, (M, M))
+
+
+def _academia_silueta(d, x0, base, ancho, color, a, luz=0.0, luz_col=CIAN_LUNA):
+    """Silueta de la Academia: cuerpo ancho, torres con agujas y un domo; ventanas que se encienden con `luz` 0-1."""
+    c = tuple(color) + (int(a),)
+    s = ancho / 900.0
+    torres = [(.06, 210, 34), (.20, 300, 40), (.36, 250, 30), (.52, 380, 52), (.68, 270, 34), (.82, 330, 42), (.94, 200, 30)]
+    d.rectangle((x0, base - 120 * s, x0 + ancho, base), fill=c)
+    for fx, alto, an in torres:
+        cx = x0 + fx * ancho
+        d.rectangle((cx - an * s / 2, base - alto * s, cx + an * s / 2, base), fill=c)
+        d.polygon([(cx - an * s / 2 - 4, base - alto * s), (cx + an * s / 2 + 4, base - alto * s), (cx, base - (alto + 70) * s)], fill=c)
+    dx = x0 + .52 * ancho
+    d.pieslice((dx - 90 * s, base - 470 * s, dx + 90 * s, base - 290 * s), 180, 360, fill=c)
+    if luz > 0:
+        for k, (fx, alto, an) in enumerate(torres):
+            cx = x0 + fx * ancho
+            for j in range(3):
+                y = base - (alto - 40 - j * 52) * s
+                if y > base - 20:
+                    continue
+                u = _eo(luz * 3 - (k + j) * .25)
+                if u > 0:
+                    d.rectangle((cx - 5 * s, y - 12 * s, cx + 5 * s, y + 12 * s), fill=tuple(luz_col) + (int(a * u),))
+
+
+def _caballero(d, cx, base, esc, color, a, caida=0.0):
+    """Caballero cariano de pie (yelmo con cresta, capa, espada). `caida` 0-1 = se desploma hacia un lado."""
+    s = esc
+    c = tuple(color) + (int(a),)
+    if caida > 0:
+        base = base + 6 * s * caida
+    ang = caida * 1.25
+    def r(x, y):
+        return (cx + x * s * math.cos(ang) - y * s * math.sin(ang), base + x * s * math.sin(ang) + y * s * math.cos(ang))
+    d.polygon([r(-26, 0), r(26, 0), r(20, -90), r(-20, -90)], fill=c)                   # capa y piernas
+    d.polygon([r(-22, -88), r(22, -88), r(16, -126), r(-16, -126)], fill=c)            # torso
+    d.ellipse([r(-13, -150)[0] - 0, r(-13, -150)[1], r(13, -126)[0], r(13, -126)[1]], fill=c) if caida < .05 else \
+        d.polygon([r(-13, -126), r(13, -126), r(13, -150), r(-13, -150)], fill=c)     # yelmo
+    d.polygon([r(-3, -150), r(3, -150), r(10, -172), r(-2, -168)], fill=c)             # cresta
+    d.line([r(24, -110), r(44, -10)], fill=c, width=max(2, int(5 * s)))                # espada
+
+
+def luna_hechizo(titulo="Cómo llegó al poder", academia="La Academia", sub_academia="hechizada",
+                 caballeros=("Caballeros hechizados", "héroes mientras ella brillaba"), remate="No la eligieron: la luna la hechizó",
+                 w=1500, h=720):
+    """p5 de er_rennala: una LUNA LLENA sube sobre la silueta de la Academia de Raya Lucaria. Marca 0: la luna asoma y sube.
+    Marca 1: hilos azules bajan de la luna a cada torre y las ventanas se encienden («La Academia · hechizada»). Marca 2:
+    una fila de caballeros carianos se enciende en azul. Marca 3: la luna se vela y los caballeros se desploman, grises.
+    Marca 4: el `remate` en azul pálido. Con caballeros=None no hay fila de caballeros y el remate va en la marca 2."""
+    ftit, fl, fs, fr = fuente("r", 38), fuente("b", 50), fuente("i", 38), fuente("i", 52)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 6
+        if not marcas:
+            mk = [.3, 1.6, 2.8, 4.0, 5.0, 99]
+        im, M = _panel(w, h)
+        a0 = 255 * _eo(dt / .4)
+        _cielo(im, M, w, h, a=a0 * .92)
+        d = ImageDraw.Draw(im)
+        u0, u1, u2, u3, u4 = (_eo((dt - mk[k]) / .9) for k in range(5))
+        if caballeros is None:
+            u4, u2, u3 = u2, 0.0, 0.0
+        # estrellas
+        for k in range(70):
+            sx, sy = M + (k * 97.3) % w, M + 20 + (k * 53.1) % (h * .55)
+            tw = .5 + .5 * math.sin(dt * 2 + k)
+            d.point((sx, sy), fill=(230, 236, 255, int(a0 * .6 * tw)))
+        # la luna sube
+        lx, ly = M + w * .70, M + h * (.95 - .58 * u0)
+        R = 120
+        velo = .55 * u3
+        halo = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dh = ImageDraw.Draw(halo)
+        dh.ellipse((lx - R * 1.7, ly - R * 1.7, lx + R * 1.7, ly + R * 1.7), fill=CIAN_LUNA + (int(90 * u0 * (1 - velo)),))
+        im.alpha_composite(halo.filter(ImageFilter.GaussianBlur(40)))
+        d = ImageDraw.Draw(im)
+        if u0 > 0:
+            d.ellipse((lx - R, ly - R, lx + R, ly + R), fill=(214, 230, 255, int(a0 * u0 * (1 - velo))))
+            for (ox, oy, rr) in ((-40, -20, 26), (30, 30, 34), (-10, 50, 16), (46, -46, 18)):
+                d.ellipse((lx + ox - rr, ly + oy - rr, lx + ox + rr, ly + oy + rr), fill=(170, 196, 236, int(a0 * u0 * (1 - velo) * .8)))
+        # la Academia (silueta) con ventanas que se encienden
+        base = M + h * .80
+        ax0, aan = M + w * .05, w * .55
+        # hilos de la luna a las torres
+        if u1 > 0:
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            for k, fx in enumerate((.06, .20, .36, .52, .68, .82, .94)):
+                tx, ty = ax0 + fx * aan, base - (200 + 40 * (k % 3)) * aan / 900
+                uk = _eo(u1 * 2 - k * .14)
+                if uk <= 0:
+                    continue
+                px, py = lx + (tx - lx) * uk, ly + (ty - ly) * uk
+                dc.line([(lx, ly), (px, py)], fill=CIAN_LUNA + (int(150 * (1 - u3 * .7)),), width=2)
+            im.alpha_composite(_brillo(capa, 6, 1.4))
+            d = ImageDraw.Draw(im)
+        _academia_silueta(d, ax0, base, aan, (16, 20, 34), a0, luz=u1 * (1 - .6 * u3))
+        if u1 > 0:
+            _texto(d, (ax0 + aan / 2, base + 46), academia.upper(), fl, CIAN_LUNA, "mm", 255 * u1, track=5)
+            _texto(d, (ax0 + aan / 2, base + 92), sub_academia, fs, PERGAMINO, "mm", 255 * u1)
+        # caballeros a la derecha, bajo la luna
+        if u2 > 0 and caballeros:
+            for k in range(5):
+                kx = M + w * (.64 + k * .07)
+                col = tuple(int(CIAN_LUNA[c] * (1 - u3) + 90 * u3) for c in range(3))
+                _caballero(d, kx, base + 4, .95, col, 255 * _eo(u2 * 2 - k * .2), caida=_eo(u3 * 2 - k * .2) * .9)
+            _texto(d, (M + w * .78, base + 46), caballeros[0], fuente("b", 40), CIAN_LUNA if u3 < .5 else GRIS, "mm", 255 * u2)
+            _texto(d, (M + w * .78, base + 88), caballeros[1] if u3 < .5 else "cayeron con su casa", fs, PERGAMINO, "mm", 255 * u2)
+        _texto(d, (M + w / 2, M + 46), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, 380, ORO, a0)
+        if u4 > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w * .36, M + h * .24), remate, fr, (200, 224, 255), "mm", 255 * u4, sombra=False)
+            im.alpha_composite(_brillo(t2, 14, 1.5))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def _huevo_pts(cx, cy, a, b, k=.16, n=120):
+    """Contorno de huevo (más ancho abajo): radio horizontal que crece con y."""
+    pts = []
+    for i in range(n):
+        t = 2 * math.pi * i / n
+        y = math.sin(t)
+        x = math.cos(t) * (1 + k * y)
+        pts.append((cx + a * x, cy + b * y))
+    return pts
+
+
+def _huevo(im, cx, cy, a, b, alfa, brillo=1.0):
+    """Huevo de ámbar con degradado radial y reflejo; devuelve la máscara L del interior."""
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).polygon(_huevo_pts(cx, cy, a, b), fill=255)
+    yy, xx = np.mgrid[0:im.size[1], 0:im.size[0]]
+    r = np.sqrt(((xx - cx) / a) ** 2 + ((yy - cy + b * .25) / b) ** 2)
+    g = np.clip(1 - r * .75, 0, 1)
+    arr = np.zeros((im.size[1], im.size[0], 4), np.uint8)
+    arr[..., 0] = (120 + 135 * g * brillo).clip(0, 255)
+    arr[..., 1] = (60 + 120 * g * brillo).clip(0, 255)
+    arr[..., 2] = (14 + 40 * g * brillo).clip(0, 255)
+    arr[..., 3] = (np.array(m) * (alfa / 255) * .96).astype(np.uint8)
+    capa = Image.fromarray(arr)
+    halo = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(halo).polygon(_huevo_pts(cx, cy, a * 1.12, b * 1.1), fill=AMBAR + (int(alfa * .45),))
+    im.alpha_composite(halo.filter(ImageFilter.GaussianBlur(30)))
+    im.alpha_composite(capa)
+    d = ImageDraw.Draw(im)
+    d.ellipse((cx - a * .45, cy - b * .72, cx - a * .12, cy - b * .32), fill=(255, 240, 210, int(alfa * .28)))
+    return m
+
+
+def _feto(d, cx, cy, r, ang, color, a, ancho=None):
+    """Figura encogida (cabeza + espalda curva + rodillas), girada `ang`. Trazo de luz, sin detalle anatómico."""
+    ca, sa = math.cos(ang), math.sin(ang)
+    def p(x, y):
+        return (cx + (x * ca - y * sa) * r, cy + (x * sa + y * ca) * r)
+    c = tuple(color) + (int(a),)
+    w = ancho or max(3, int(r * .16))
+    espalda = [p(.55 * math.cos(t), .62 * math.sin(t)) for t in np.linspace(-2.3, 1.3, 24)]
+    d.line(espalda, fill=c, width=w, joint="curve")
+    hx, hy = p(.30, -.62)
+    d.ellipse((hx - r * .30, hy - r * .30, hx + r * .30, hy + r * .30), outline=c, width=max(2, w - 1))
+    kx, ky = p(.08, .40)
+    d.ellipse((kx - r * .22, ky - r * .18, kx + r * .22, ky + r * .18), outline=c, width=max(2, w - 1))
+    d.line([p(.18, -.20), p(.05, .22)], fill=c, width=max(2, w - 2))                    # brazos recogidos
+
+
+def huevo_interior(rotulo="RECREACIÓN · modelo en los archivos del juego", hallado="Hallado en 2022", tres="Tres eruditos juveniles",
+                   sub_tres="encogidos como fetos", final="En el juego final: solo mechones de su pelo", w=1500, h=760):
+    """p1b de er_rennala: el HUEVO DE ÁMBAR grande; una línea de escáner lo cruza (marca 0) y deja ver, como trazos de luz,
+    tres figuras encogidas dentro (recreación propia, nunca el render del dataminero: §R71). Marca 1: rótulos. Marca 2: las
+    figuras se apagan y quedan unos mechones de pelo flotando («en el juego final…»)."""
+    fr, fb, fs = fuente("r", 34), fuente("b", 52), fuente("b", 42)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 4
+        if not marcas:
+            mk = [.5, 2.4, 4.4, 99]
+        im, M = _panel(w, h)
+        a0 = 255 * _eo(dt / .5)
+        cx, cy, A, B = M + w * .36, M + h * .54, 190, 270
+        u0, u1, u2 = (_eo((dt - mk[k]) / 1.2) for k in range(3))
+        pulso = 1 + .05 * math.sin(dt * 2.2)
+        m = _huevo(im, cx, cy, A, B, a0, brillo=pulso)
+        # figuras dentro, solo donde ya pasó el escáner
+        if u0 > 0:
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(capa)
+            for (fx, fy, rr, ang) in ((-.32, -.30, 82, .4), (.30, -.05, 90, -2.6), (-.18, .40, 86, 1.9)):
+                _feto(dc, cx + fx * A, cy + fy * B, rr, ang + .05 * math.sin(dt * .8), (255, 236, 200), 235 * (1 - u2))
+            capa = _brillo(capa, 10, 1.3)
+            xs = cx - A * 1.2 + 2.4 * A * u0
+            corte = np.zeros((im.size[1], im.size[0]), np.uint8)
+            corte[:, :max(0, int(xs))] = 255
+            al = np.minimum(np.array(capa.split()[3]), np.minimum(np.array(m), corte))
+            capa.putalpha(Image.fromarray(al))
+            im.alpha_composite(capa)
+            d = ImageDraw.Draw(im)
+            if u0 < 1:
+                d.line([(xs, cy - B * 1.05), (xs, cy + B * 1.05)], fill=(255, 250, 230, int(220 * (1 - u0 * .3))), width=3)
+        d = ImageDraw.Draw(im)
+        # mechones de pelo que quedan
+        if u2 > 0:
+            for k in range(7):
+                x = cx - A * .4 + k * A * .13 + 6 * math.sin(dt + k)
+                y = cy + B * (.1 + .05 * math.sin(k * 2.1))
+                pts = [(x + 18 * math.sin(t * 3 + k + dt), y - t * 60) for t in np.linspace(0, 1, 10)]
+                d.line(pts, fill=(250, 226, 170, int(200 * u2)), width=2, joint="curve")
+        _texto(d, (M + 30, M + 40), rotulo, fr, (255, 214, 150), "la", a0)
+        tx = M + w * .70
+        sale = 1 - _eo((dt - mk[2]) / .45)              # 20-dic: el texto viejo se va ANTES de que entre el nuevo
+        if u1 > 0 and sale > 0:
+            _texto(d, (tx, M + h * .30), hallado, fs, PERGAMINO, "mm", 255 * u1 * sale)
+            _texto(d, (tx, M + h * .42), tres, fb, AMBAR, "mm", 255 * u1 * sale)
+            _texto(d, (tx, M + h * .52), sub_tres, fs, PERGAMINO, "mm", 255 * u1 * sale)
+        u2 = _eo((dt - mk[2] - .55) / .7)
+        if u2 > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            for i, linea in enumerate(final.split(": ")):
+                _texto(ImageDraw.Draw(t2), (tx, M + h * (.40 + .12 * i)), linea + (":" if i == 0 and ": " in final else ""),
+                       fb if i else fs, AMBAR if i else PERGAMINO, "mm", 255 * u2)
+            im.alpha_composite(_brillo(t2, 12, 1.3))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .5))
+    return fn
+
+
+def _lagrima_plata(d, cx, cy, r, t, a):
+    """Lágrima plateada: masa de plata que se deforma (contorno ondulado) con reflejo."""
+    pts = []
+    for i in range(40):
+        ang = 2 * math.pi * i / 40
+        rr = r * (1 + .12 * math.sin(ang * 3 + t * 3) + .07 * math.sin(ang * 5 - t * 2))
+        pts.append((cx + math.cos(ang) * rr, cy + math.sin(ang) * rr * .86))
+    d.polygon(pts, fill=PLATA + (int(a),))
+    d.ellipse((cx - r * .5, cy - r * .55, cx - r * .05, cy - r * .2), fill=(255, 255, 255, int(a * .7)))
+
+
+def precio_renacer(n=4, huevo="Huevo de ámbar", tu=("Tú", "cambias de arma"), contador="Renaceres",
+                   remate="Ella ni pregunta de dónde la sacaste", titulo="Lo que cuesta cada renacer", w=1600, h=700):
+    """p3b de er_rennala: a la izquierda una fila de LÁGRIMAS PLATEADAS vivas que se deforman; en cada marca una sale volando
+    al HUEVO DE ÁMBAR del centro, el huevo destella, la lágrima deja una lápida diminuta en su sitio y a la derecha «Tú»
+    reparte de nuevo sus barras de atributos; el contador «Renaceres» sube. Última marca: el `remate`."""
+    ftit, fb, fs, fn_ = fuente("r", 38), fuente("b", 46), fuente("i", 38), fuente("b", 64)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 3)
+        if not marcas:
+            mk = [.6 + 1.1 * k for k in range(n + 1)] + [99, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 46), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, 420, ORO, a0)
+        hx, hy = M + w * .50, M + h * .52
+        hechos = sum(1 for k in range(n) if dt > mk[k] + .8)
+        dest = max([_eo(1 - (dt - mk[k] - .8) / .5) for k in range(n) if dt > mk[k] + .8] + [0])
+        _huevo(im, hx, hy, 110, 150, a0, brillo=1 + .5 * dest)
+        d = ImageDraw.Draw(im)
+        _texto(d, (hx, hy + 196), huevo, fs, AMBAR, "mm", a0)
+        for k in range(n):
+            x0, y0 = M + 110 + (k % 2) * 150, M + 220 + (k // 2) * 220
+            uk = (dt - mk[k]) / .8
+            if uk < 0:
+                _lagrima_plata(d, x0, y0, 46, dt + k, a0)
+            elif uk < 1:
+                e = _eo(uk)
+                px, py = x0 + (hx - x0) * e, y0 + (hy - y0) * e - 120 * math.sin(math.pi * e)
+                _lagrima_plata(d, px, py, 46 * (1 - .7 * e), dt + k, a0 * (1 - .5 * e))
+            # lápida en su sitio
+            if uk > .5:
+                ul = _eo((uk - .5) * 2)
+                d.rounded_rectangle((x0 - 22, y0 - 10 - 30 * ul, x0 + 22, y0 + 34), 12, fill=(70, 76, 90, int(220 * ul)))
+                d.line([(x0, y0 - 2 - 18 * ul), (x0, y0 + 18)], fill=(150, 156, 170, int(220 * ul)), width=3)
+                d.line([(x0 - 9, y0 + 4 - 6 * ul), (x0 + 9, y0 + 4 - 6 * ul)], fill=(150, 156, 170, int(220 * ul)), width=3)
+        # tú y tus atributos, que se reparten en cada renacer
+        tx, ty = M + w * .80, M + h * .40
+        d.ellipse((tx - 30, ty - 120, tx + 30, ty - 60), fill=PERGAMINO + (int(a0 * .9),))
+        d.polygon([(tx - 44, ty - 52), (tx + 44, ty - 52), (tx + 56, ty + 90), (tx - 56, ty + 90)], fill=PERGAMINO + (int(a0 * .8),))
+        _texto(d, (tx, ty + 126), tu[0], fb, PERGAMINO, "mm", a0)
+        _texto(d, (tx, ty + 168), tu[1], fs, PERGAMINO, "mm", a0 * .9)
+        for j in range(5):
+            val = .35 + .5 * abs(math.sin(hechos * 1.7 + j * 2.3))
+            bx, by = tx + 90, ty - 110 + j * 40
+            d.rectangle((bx, by, bx + 150, by + 16), outline=GRIS + (int(a0 * .7),), width=2)
+            d.rectangle((bx + 2, by + 2, bx + 2 + 146 * val, by + 14), fill=AMBAR + (int(a0 * .85),))
+        _texto(d, (tx, M + h - 70), f"{contador}: {hechos}", fn_, AMBAR, "mm", a0)
+        ur = _eo((dt - mk[n]) / .6)
+        if ur > 0 and remate:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (M + w * .30, M + h - 60), remate, fuente("i", 48), (230, 236, 250), "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 12, 1.4))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def memoria_olvido(recuerdos=("Su nombre", "Su casa", "Su maestro", "Su primera vida"), ciclos=4, quien="Rennala",
+                   titulo="Renacer es como dormir", remate="Al despertar, solo está ella", w=1600, h=700):
+    """p1 de er_rennala: un PERGAMINO con los recuerdos de un erudito juvenil (líneas escritas) y un ojo encima. En cada
+    marca el ojo se cierra (dormir = renacer), una línea de recuerdo se borra en ceniza y el ojo se abre otra vez; contador
+    «Despertar N». Última marca: el pergamino queda en blanco salvo un nombre que se escribe solo: `quien`, y el `remate`."""
+    ftit, fl, fs, fq = fuente("r", 38), fuente("r", 46), fuente("i", 38), fuente("b", 72)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (ciclos + 3)
+        if not marcas:
+            mk = [.8 + 1.2 * k for k in range(ciclos + 1)] + [99, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _texto(d, (M + w / 2, M + 46), titulo.upper(), ftit, PERGAMINO, "mm", a0, track=6)
+        _filete(d, M + w / 2, M + 80, 420, ORO, a0)
+        # pergamino
+        px0, py0, px1, py1 = M + w * .14, M + 130, M + w * .58, M + h - 60
+        d.rounded_rectangle((px0, py0, px1, py1), 18, fill=(214, 198, 160, int(a0 * .95)))
+        d.rounded_rectangle((px0 + 10, py0 + 10, px1 - 10, py1 - 10), 14, outline=(150, 120, 70, int(a0)), width=2)
+        borrados = 0
+        for i, rec in enumerate(recuerdos):
+            y = py0 + 70 + i * 90
+            u = _eo((dt - mk[i] - .5) / .9) if i < ciclos else 0
+            if u >= 1:
+                borrados += 1
+                continue
+            col = (60, 42, 24)
+            _texto(d, (px0 + 60, y), rec, fl, col, "lm", a0 * (1 - u), sombra=False)
+            if u > 0:                                     # ceniza que se lleva la línea
+                for k in range(26):
+                    sx = px0 + 60 + (k * 37) % 360 + 60 * u
+                    sy = y - 70 * u * ((k % 5) / 5 + .4)
+                    d.ellipse((sx - 3, sy - 3, sx + 3, sy + 3), fill=(90, 80, 70, int(180 * (1 - u))))
+        uq = _eo((dt - mk[ciclos]) / .9)
+        if uq > 0:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), ((px0 + px1) / 2, (py0 + py1) / 2), quien, fq, (40, 80, 160), "mm", 255 * uq, sombra=False)
+            im.alpha_composite(_brillo(t2, 10, 1.2))
+            d = ImageDraw.Draw(im)
+        # el ojo: se cierra en cada marca y se abre
+        ex, ey, ew = M + w * .79, M + h * .40, 150
+        cierre = 0.0
+        for k in range(ciclos):
+            x = (dt - mk[k]) / .9
+            if 0 <= x <= 1:
+                cierre = max(cierre, math.sin(math.pi * x))
+        ab = 70 * (1 - cierre)
+        d.chord((ex - ew, ey - ab, ex + ew, ey + ab), 180, 360, fill=(235, 230, 220, int(a0)))
+        d.chord((ex - ew, ey - ab, ex + ew, ey + ab), 0, 180, fill=(235, 230, 220, int(a0)))
+        if ab > 8:
+            d.ellipse((ex - 34, ey - min(34, ab), ex + 34, ey + min(34, ab)), fill=(70, 110, 170, int(a0)))
+            d.ellipse((ex - 14, ey - min(14, ab), ex + 14, ey + min(14, ab)), fill=(10, 10, 14, int(a0)))
+        d.arc((ex - ew, ey - 72, ex + ew, ey + 72), 180, 360, fill=PERGAMINO + (int(a0),), width=4)
+        d.arc((ex - ew, ey - 72 + 2 * (72 - ab) * 0, ex + ew, ey + 72), 0, 180, fill=PERGAMINO + (int(a0 * .6),), width=3)
+        n = sum(1 for k in range(ciclos) if dt > mk[k] + .9)
+        _texto(d, (ex, ey + 140), "Duerme" if cierre > .5 else f"Despertar {n + 1}", fuente("b", 48),
+               AMBAR if cierre <= .5 else GRIS, "mm", a0)
+        ur = _eo((dt - mk[ciclos] - .6) / .6)
+        if ur > 0 and remate:
+            t2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            _texto(ImageDraw.Draw(t2), (ex, M + h - 70), remate, fuente("i", 50), (230, 236, 250), "mm", 255 * ur, sombra=False)
+            im.alpha_composite(_brillo(t2, 12, 1.4))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn

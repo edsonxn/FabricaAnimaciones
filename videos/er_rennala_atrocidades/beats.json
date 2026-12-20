@@ -1,0 +1,1098 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 10.31,
+  "tipo": "video",
+  "texto": "Le llevas una lágrima. Ella la recibe sin mirarte, abrazada a un huevo de ámbar, y con una voz de madre te promete que vas a renacer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 10.31,
+  "t1": 16.34,
+  "tipo": "video",
+  "texto": "Más hermoso. Una y otra vez. Casi todos lo hicimos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.34,
+  "t1": 25.46,
+  "tipo": "video",
+  "texto": "Para cambiar de arma, para arreglar los errores de la primera partida. Un menú, un número que sube y otro que baja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.46,
+  "t1": 34.19,
+  "tipo": "video",
+  "texto": "Y casi nadie se pregunta qué les pasó a los primeros que aceptaron lo mismo que tú. Uno de ellos acabó en un cementerio,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.19,
+  "t1": 45.43,
+  "tipo": "video",
+  "texto": "detrás de la casa de la reina. Y lo que dejó junto a las lápidas explica por qué los demás ya no se acuerdan de nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 45.43,
+  "t1": 50.6,
+  "tipo": "video",
+  "texto": "Hoy, cinco atrocidades de Rennala, Reina de la Luna Llena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.6,
+  "t1": 61.68,
+  "tipo": "video",
+  "texto": "La señora de la Academia de Raya Lucaria, en Liurnia de los Lagos. La que casi todos recuerdan como una madre triste, sentada entre sus libros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.68,
+  "t1": 69.24,
+  "tipo": "video",
+  "texto": "En el video del Zampaheces la pusimos a votación con Parches y con Sellen. Pero la reina ya iba primera en la fila,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.24,
+  "t1": 77.387,
+  "tipo": "video",
+  "texto": "con devotos que llevan semanas contando los días. Y Neky, en el de Bayle, nos dejó una orden muy clara:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.387,
+  "t1": 87.43,
+  "tipo": "video",
+  "texto": "ya lo vi, sube otro. Neky, aquí está el otro. Tienes unos veinte minutos antes de volver a escribirlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 87.43,
+  "t1": 96.43,
+  "tipo": "video",
+  "texto": "Empezamos por lo primero que hizo con su poder. Mirar al cielo, y quedarse con lo que vio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 96.43,
+  "t1": 101.015,
+  "tipo": "video",
+  "texto": "Número cinco. La reina que hechizó una escuela.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 101.015,
+  "t1": 113.435,
+  "tipo": "video",
+  "texto": "La Academia de Raya Lucaria es la escuela de hechiceros más importante de las Tierras Intermedias. Un castillo de piedra azul en medio de un lago, con una luna enorme detrás.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 113.435,
+  "t1": 123.201,
+  "tipo": "video",
+  "texto": "Entras con una llave robada, cruzas los tejados, peleas contra el lobo rojo, y al final de todo la encuentras a ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 123.201,
+  "t1": 128.801,
+  "tipo": "video",
+  "texto": "En la segunda fase del combate, Rennala se levanta gigante, flotando sobre un",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.801,
+  "t1": 136.957,
+  "tipo": "video",
+  "texto": "mar de estrellas, y te lanza una luna llena. Es el momento que todo el mundo recuerda de esta pelea.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.957,
+  "t1": 145.337,
+  "tipo": "video",
+  "texto": "Si la vences, su recuerdo se canjea por ese mismo hechizo, la Luna Llena de Rennala. Y su descripción cuenta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.337,
+  "t1": 154.693,
+  "tipo": "video",
+  "texto": "en una sola línea, cómo llegó al poder. La reina Rennala descubrió esta cautivadora luna cuando era joven y, más tarde,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.693,
+  "t1": 163.685,
+  "tipo": "video",
+  "texto": "acabó hechizando toda la Academia. Hechizando. No dice que la Academia la eligiera. Ni que la respetara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.685,
+  "t1": 172.155,
+  "tipo": "video",
+  "texto": "Dice que la luna la hechizó. Según la Reliquia de la astrónoma, que espera en lo alto de la Torre sagrada de Liurnia,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.155,
+  "t1": 181.448,
+  "tipo": "video",
+  "texto": "Rennala empezó como una joven astróloga que caminaba mirando el cielo. Y terminó al frente de la escuela entera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.448,
+  "t1": 189.868,
+  "tipo": "video",
+  "texto": "Y no la descubrió sola. En el Reino de las Sombras, el hechizo de su hermana pequeña, las Lunas gemelas de Rellana,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.868,
+  "t1": 196.408,
+  "tipo": "video",
+  "texto": "dice que de niñas las dos conocieron estas lunas, acurrucadas la una junto a la otra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.408,
+  "t1": 205.377,
+  "tipo": "video",
+  "texto": "Rellana se fue lejos, a servir en otra tierra. Rennala se quedó con la luna, y con todo lo que la luna le daba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 205.377,
+  "t1": 213.977,
+  "tipo": "video",
+  "texto": "Y no fue lo único que hechizó. Dentro de la Academia, cerca de la Iglesia del cuco, hay un cadáver con una armadura azul.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 213.977,
+  "t1": 220.915,
+  "tipo": "video",
+  "texto": "Casi todo el mundo lo saquea sin leer lo que se lleva. El Casco de caballero cariano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 220.915,
+  "t1": 233.125,
+  "tipo": "video",
+  "texto": "Casco de los caballeros hechizados que en su día sirvieron a la familia real cariana. Los caballeros hechizados, ungidos por la Reina de la Luna, fueron héroes dignos de los más altos honores,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 233.125,
+  "t1": 239.117,
+  "tipo": "video",
+  "texto": "pero cayeron en desgracia con el declive de la familia real. Caballeros hechizados.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 239.117,
+  "t1": 248.787,
+  "tipo": "video",
+  "texto": "Héroes mientras la reina brillaba. Y cuando su casa se vino abajo, cayeron con ella. Uno de ellos sigue ahí,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.787,
+  "t1": 257.722,
+  "tipo": "video",
+  "texto": "tirado dentro de la misma escuela que su reina tenía hechizada. Lo más revelador viene de su propia familia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.722,
+  "t1": 265.792,
+  "tipo": "video",
+  "texto": "Seluvis, el mago que sirve a Ranni en las Tres Hermanas, te vende un hechizo llamado Represalia de los Caria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 265.792,
+  "t1": 273.943,
+  "tipo": "video",
+  "texto": "Y su descripción confiesa algo que la reina nunca dijo en voz alta. Esta era la manera en la que, en secreto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 273.943,
+  "t1": 283.736,
+  "tipo": "video",
+  "texto": "la familia real cariana se preparaba contra la deslealtad en la Academia. La luna y las estrellas tomarían un día caminos diferentes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.736,
+  "t1": 293.976,
+  "tipo": "video",
+  "texto": "La familia real sabía que esa lealtad era prestada. Que la escuela que la luna había hechizado tarde o temprano se le iba a volver en contra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 293.976,
+  "t1": 300.197,
+  "tipo": "video",
+  "texto": "Y en vez de ganarse esa lealtad, preparó en secreto un hechizo para castigarla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.197,
+  "t1": 310.577,
+  "tipo": "video",
+  "texto": "Óscar Adrián nos propuso un tema que casi nadie toca, porque es de los más difíciles de armar: el lore de los sets de armaduras y de las armas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 310.577,
+  "t1": 319.117,
+  "tipo": "video",
+  "texto": "Óscar, mira lo que acabas de ver. Un casco tirado y un hechizo de tienda acaban de contar cómo una reina se quedó con una escuela.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.117,
+  "t1": 325.63,
+  "tipo": "video",
+  "texto": "Tu tema no va aparte. Es la mitad de este canal. Número cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 325.63,
+  "t1": 332.968,
+  "tipo": "video",
+  "texto": "El juramento que no se acaba con la muerte. En la segunda fase, Rennala no pelea sola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 332.968,
+  "t1": 343.788,
+  "tipo": "video",
+  "texto": "Agita el báculo y llama a sus espíritus. Una manada de lobos. Un caballero con cabeza de sabueso. Un dragón de piedra brillante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 343.788,
+  "t1": 348.866,
+  "tipo": "video",
+  "texto": "Y un trol gigante que aparece aplastando todo lo que pilla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 348.866,
+  "t1": 360.604,
+  "tipo": "video",
+  "texto": "Al llamar al trol, la reina grita una frase que casi nadie escucha en mitad de la pelea. En inglés dice: ven, gigante juramentado. Juramentado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 360.604,
+  "t1": 369.224,
+  "tipo": "video",
+  "texto": "El trol no está ahí porque quiera. Está porque juró. Y la Espada de caballero trol, que sueltan los trols fantasma",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 369.224,
+  "t1": 378.553,
+  "tipo": "video",
+  "texto": "que todavía patrullan Liurnia, explica de qué juramento se trata. Arma de los trols al servicio de la familia real cariana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 378.553,
+  "t1": 383.693,
+  "tipo": "video",
+  "texto": "Los trols fueron llamados al servicio cuando la reina invocó el juramento que hicieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 383.693,
+  "t1": 393.197,
+  "tipo": "video",
+  "texto": "Son tratados como auténticos caballeros de Caria y luchan como iguales junto a sus camaradas humanos. Como iguales. Suena bonito.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 393.197,
+  "t1": 403.487,
+  "tipo": "video",
+  "texto": "Pero esos trols los encuentras convertidos en espectros azules. En el camino a Los cuatro campanarios, al norte del lago. Y en la Mansión de los Caria,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.487,
+  "t1": 410.515,
+  "tipo": "video",
+  "texto": "la casa de la familia, plantados en el patio. Muertos, y todavía de guardia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 410.515,
+  "t1": 421.375,
+  "tipo": "video",
+  "texto": "En esa misma mansión, al final del camino, te espera Loretta, la caballero real, montada a caballo. Y también es un espectro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.375,
+  "t1": 427.973,
+  "tipo": "video",
+  "texto": "En la casa de la reina, hasta los guardianes de la puerta siguen sirviendo después de muertos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 427.973,
+  "t1": 436.853,
+  "tipo": "video",
+  "texto": "Y cuando la reina pelea contigo, ni siquiera los deja descansar. Los saca de donde estén para que te aplasten en su biblioteca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 436.853,
+  "t1": 446.84,
+  "tipo": "video",
+  "texto": "Un juramento hecho en vida que, para ella, no se termina nunca. Y lo peor no llegó al juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.84,
+  "t1": 454.56,
+  "tipo": "video",
+  "texto": "En los archivos de Elden Ring, la dataminera Zullie the Witch encontró un audio de Rennala que nunca se usó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 454.56,
+  "t1": 464.375,
+  "tipo": "video",
+  "texto": "Una invocación con nombre propio. Ven, Blaidd. Hijo mío. Blaidd. El lobo que sirve a Ranni.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 464.375,
+  "t1": 474.315,
+  "tipo": "video",
+  "texto": "Según Iji, el herrero gigante que la protege, Blaidd creció junto a Ranni como un hermano, con el visto bueno de la reina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 474.315,
+  "t1": 482.797,
+  "tipo": "video",
+  "texto": "Para Rennala, era un hijo más. Y en una versión del juego, la madre lo iba a sacar contra ti en mitad de su biblioteca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.797,
+  "t1": 489.377,
+  "tipo": "video",
+  "texto": "Lo que quedó en su lugar es ese caballero sabueso que aparece sin decir una sola palabra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 489.377,
+  "t1": 498.413,
+  "tipo": "video",
+  "texto": "Según Zullie, tiene toda la pinta de un reemplazo de última hora. Cilantro nos escribió que ya toca ver la historia de Blaidd.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 498.413,
+  "t1": 507.43,
+  "tipo": "video",
+  "texto": "Cilantro, aquí tienes un adelanto. Hasta su propia madre adoptiva lo tenía apuntado en la lista de invocaciones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.43,
+  "t1": 516.133,
+  "tipo": "video",
+  "texto": "Número tres. El precio del renacer. Después de la pelea, Rennala se queda sentada en el centro de la biblioteca,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 516.133,
+  "t1": 524.083,
+  "tipo": "video",
+  "texto": "abrazada a su huevo. Le hablas y te ofrece renacer: repartir de nuevo todos tus atributos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.083,
+  "t1": 531.102,
+  "tipo": "video",
+  "texto": "Para eso tienes que darle una Lágrima larvaria. Casi todo el mundo lo vive como un menú más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 531.102,
+  "t1": 541.642,
+  "tipo": "video",
+  "texto": "Pero lee lo que le estás entregando. Entrañas de una criatura mimética conocida como lágrima plateada. Es a la vez sustancia y organismo vivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 541.642,
+  "t1": 550.12,
+  "tipo": "video",
+  "texto": "Material requerido por el huevo ámbar acunado por Rennala, Reina de la Luna Llena, para usar el poder del renacimiento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.12,
+  "t1": 557.34,
+  "tipo": "video",
+  "texto": "Entrañas. No es una gema. No es un cristal. Es lo de dentro de un ser vivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 557.34,
+  "t1": 567.079,
+  "tipo": "video",
+  "texto": "Y el huevo lo requiere. Sin entrañas, no hay renacer. Las lágrimas plateadas viven en Nokron, la Ciudad Eterna,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.079,
+  "t1": 574.079,
+  "tipo": "video",
+  "texto": "bajo tierra. Son esas masas brillantes que se deforman y copian la forma del que tienen delante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 574.079,
+  "t1": 581.258,
+  "tipo": "video",
+  "texto": "Y la Vaina de lágrima plateada, la piel que dejan al mudar, cuenta qué son en realidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 581.258,
+  "t1": 593.318,
+  "tipo": "video",
+  "texto": "Al fondo de Nokron, una de ellas te espera en un charco de plata, y en cuanto entras se convierte en una copia exacta de ti. Tu armadura, tus armas, tus hechizos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.318,
+  "t1": 602.996,
+  "tipo": "video",
+  "texto": "Casi todo el mundo la recuerda como el jefe que te copia. Pocos se paran a pensar que es la misma criatura que le llevas a la reina en el bolsillo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.996,
+  "t1": 608.996,
+  "tipo": "video",
+  "texto": "La lágrima plateada se burla de la vida al renacer una y otra vez mediante la imitación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 608.996,
+  "t1": 619.491,
+  "tipo": "video",
+  "texto": "Puede que, algún día, renazca como señor. Unas criaturas que también renacen. Que sueñan con llegar a ser señores algún día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.491,
+  "t1": 627.43,
+  "tipo": "video",
+  "texto": "Y el huevo de la reina se alimenta de sus entrañas para que tú puedas cambiar de arma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 627.43,
+  "t1": 635.71,
+  "tipo": "video",
+  "texto": "¿Y quién se las lleva? Rennala no sale nunca de su biblioteca. Las lágrimas las cazas tú, por todo el mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 635.71,
+  "t1": 644.17,
+  "tipo": "video",
+  "texto": "En Necrolimbo, junto a la charca de Agheel, hay un noble paseando que, cuando lo golpeas, se convierte en un oso rúnico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 644.17,
+  "t1": 652.637,
+  "tipo": "video",
+  "texto": "Y al morir suelta una. En el Reino de las Sombras salen de noche, dentro de círculos de lápidas azules.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 652.637,
+  "t1": 661.956,
+  "tipo": "video",
+  "texto": "Y allí su descripción dice que viven una existencia fugaz. Ni carne ni espíritu, sino algo intermedio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 661.956,
+  "t1": 667.976,
+  "tipo": "video",
+  "texto": "Cada vez que reparte tus atributos, una de esas criaturas termina dentro del huevo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 667.976,
+  "t1": 677.242,
+  "tipo": "video",
+  "texto": "Y la reina ni siquiera te pregunta de dónde la sacaste. Alexander nos escribió que Ranni y Melina te usan las dos para sus ambiciones,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 677.242,
+  "t1": 687.812,
+  "tipo": "video",
+  "texto": "y que tú también las usas a ellas para tener más poder. Alexander, te faltó una en la lista. La madre de Ranni también te usa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.812,
+  "t1": 694.85,
+  "tipo": "video",
+  "texto": "Y encima te cobra por adelantado, en entrañas. Número dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 694.85,
+  "t1": 704.995,
+  "tipo": "video",
+  "texto": "Lápidas, o renacer. Cuando entras en la Gran Biblioteca, la pelea no empieza con un grito de guerra. Rennala flota en el centro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 704.995,
+  "t1": 713.682,
+  "tipo": "video",
+  "texto": "rodeada de alumnos, envuelta en una burbuja de luz. Y llama a alguien. Pero no te llama a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 713.682,
+  "t1": 720.562,
+  "tipo": "video",
+  "texto": "En inglés, la frase dice así. Te la traducimos. ¿Adónde huisteis, mis criaturas?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 720.562,
+  "t1": 728.888,
+  "tipo": "video",
+  "texto": "Salid de donde os escondéis. Aquí hay libros y luz de sobra. No tardéis. Salid, os digo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.888,
+  "t1": 738.608,
+  "tipo": "video",
+  "texto": "Y luego viene la línea que casi nadie oye, porque a esas alturas ya le está cayendo una lluvia de libros encima. ¿O preferís ser lápidas?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 738.608,
+  "t1": 747.254,
+  "tipo": "video",
+  "texto": "¿Para renacer mejor? Lápidas. Sus criaturas se le esconden. Y ella les da dos opciones:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 747.254,
+  "t1": 758.56,
+  "tipo": "video",
+  "texto": "salir, o morir para volver a nacer mejor hechas. La que todo el mundo recuerda como una madre rota amenaza con la tumba a los que huyen de ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.56,
+  "t1": 763.2,
+  "tipo": "video",
+  "texto": "Y ni derrotada deja de buscarlas. Si haces la misión de Sellen,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.2,
+  "t1": 774.26,
+  "tipo": "video",
+  "texto": "al final la ves escondida detrás de una estantería, todavía llamándolas en voz baja. No temáis a la oscuridad. Mi amado huevo está con nosotros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 774.26,
+  "t1": 779.73,
+  "tipo": "video",
+  "texto": "Salid, os lo ruego. Y a ti también te mete en la lista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 779.73,
+  "t1": 788.89,
+  "tipo": "video",
+  "texto": "La primera vez que renaces con ella, te despide así. Y si renacieras otra vez, serías aún más hermoso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 788.89,
+  "t1": 799.549,
+  "tipo": "video",
+  "texto": "Nacerás incontables veces, para siempre. Para siempre. No te ofrece una segunda oportunidad. Te ofrece no terminar nunca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 799.549,
+  "t1": 807.149,
+  "tipo": "video",
+  "texto": "Y si vuelves muchas veces, hasta te da las gracias. Gracias. Por nacer de mi amado huevo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 807.149,
+  "t1": 815.439,
+  "tipo": "video",
+  "texto": "una y otra vez. Lo que para ti es cambiar de build, para ella es otro hijo que vuelve a casa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 815.439,
+  "t1": 824.128,
+  "tipo": "video",
+  "texto": "Y tú vuelves. Cada vez que te equivocas de arma. Cass nos escribió que en Elden Ring nuestro personaje es",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 824.128,
+  "t1": 830.848,
+  "tipo": "video",
+  "texto": "una especie de terapeuta familiar, que aplica el método de los golpes para que todos liberen tensión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 830.848,
+  "t1": 843.43,
+  "tipo": "video",
+  "texto": "Cass, con Rennala la terapia sale al revés. Tú le das la sesión de golpes. Y luego la paciente es la que te rehace a ti, una y otra vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 843.43,
+  "t1": 849.974,
+  "tipo": "video",
+  "texto": "Número uno. Los que olvidan. Los alumnos que flotan alrededor de Rennala llevan",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 849.974,
+  "t1": 858.054,
+  "tipo": "video",
+  "texto": "túnica amarilla y una gorra puntiaguda. Casi todos los ven como un escudo que hay que romper para llegar a ella.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 858.054,
+  "t1": 869.629,
+  "tipo": "video",
+  "texto": "Su ropa se puede conseguir. Pero no se la quitas a ninguno de ellos. En la primera fase, Rennala está metida en una burbuja que no se rompe a golpes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 869.629,
+  "t1": 875.749,
+  "tipo": "video",
+  "texto": "Para tirarla tienes que buscar a los alumnos que brillan, y golpearlos uno por uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 875.749,
+  "t1": 882.674,
+  "tipo": "video",
+  "texto": "Los niños, literalmente, son su escudo. Y casi nadie se pregunta quiénes son.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 882.674,
+  "t1": 891.634,
+  "tipo": "video",
+  "texto": "Para tenerla hay que resolver un cuadro. En la Cabaña del artista, al este de Liurnia, hay una pintura llamada Resurrección.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 891.634,
+  "t1": 903.829,
+  "tipo": "video",
+  "texto": "Y su descripción explica qué pintaba ese artista. Se dice que este pintor captó los paisajes que los acogidos por el abrazo de la muerte ven en sus últimos momentos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 903.829,
+  "t1": 909.949,
+  "tipo": "video",
+  "texto": "Tanto el alma del pintor como los vestigios de los últimos momentos del muerto se pueden descubrir",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 909.949,
+  "t1": 919.201,
+  "tipo": "video",
+  "texto": "visitando el lugar representado en él, incluso a día de hoy. El lugar es un cementerio. Detrás de la Mansión de los Caria,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 919.201,
+  "t1": 930.015,
+  "tipo": "video",
+  "texto": "la casa de la reina, al que solo llegas después de vencer a Loretta. Te plantas donde se pintó el cuadro, y aparece un espíritu sentado entre las lápidas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.015,
+  "t1": 935.135,
+  "tipo": "video",
+  "texto": "Y junto a él quedan los vestigios del muerto. Una gorra amarilla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 935.135,
+  "t1": 942.571,
+  "tipo": "video",
+  "texto": "Una túnica. Y una Lágrima larvaria. La ropa de uno de los alumnos de Rennala.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 942.571,
+  "t1": 952.851,
+  "tipo": "video",
+  "texto": "La Túnica de erudito juvenil cuenta quién la llevaba. Túnica que llevan los jóvenes eruditos, los infantes que renacieron gracias al huevo ámbar",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 952.851,
+  "t1": 961.634,
+  "tipo": "video",
+  "texto": "de la Reina Rennala, quien presidía la Academia de Raya Lucaria. Infantes. No son alumnos. Son niños.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 961.634,
+  "t1": 969.264,
+  "tipo": "video",
+  "texto": "Y la descripción sigue. Sin embargo, su renacer no está carente de imperfecciones y, por tanto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 969.264,
+  "t1": 977.625,
+  "tipo": "video",
+  "texto": "repiten el proceso hasta llegar a tener una dependencia total y absoluta de él. Una dependencia total.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 977.625,
+  "t1": 988.155,
+  "tipo": "video",
+  "texto": "Renacen mal, vuelven a renacer, y no pueden parar. Y la última frase de la túnica es la más cruel de toda esta historia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 988.155,
+  "t1": 994.448,
+  "tipo": "video",
+  "texto": "Hay que leerla despacio. Para ellos, renacer es como dormir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 994.448,
+  "t1": 1004.55,
+  "tipo": "video",
+  "texto": "Y, con cada despertar, la memoria cae en el olvido. Cada vez que renacen, olvidan. Y por eso vuelven a ella,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1004.55,
+  "t1": 1015.906,
+  "tipo": "video",
+  "texto": "porque al despertar es lo único que tienen delante. Los niños que te tiran libros para protegerla no saben cuántas veces la han protegido antes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1015.906,
+  "t1": 1022.556,
+  "tipo": "video",
+  "texto": "Ahora junta las piezas. Uno de ellos acabó en un cementerio, detrás de la casa de la reina,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1022.556,
+  "t1": 1030.486,
+  "tipo": "video",
+  "texto": "con una Lágrima larvaria a su lado. Lo que sirve para renacer, junto a alguien que ya no renació.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1030.486,
+  "t1": 1041.43,
+  "tipo": "video",
+  "texto": "Y esa lágrima, ¿a quién se la llevas? A Rennala. Para renacer tú. Con la lágrima que dejó uno de sus niños.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1041.43,
+  "t1": 1046.61,
+  "tipo": "video",
+  "texto": "Antes de la última parte, la fila. Sellen y Parches siguen esperando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1046.61,
+  "t1": 1058.05,
+  "tipo": "video",
+  "texto": "Y Bloodseeker pide las atrocidades del papa tortuga. Bloodseeker, Miriel, el pastor de los votos, es de los pocos en Liurnia que no le ha hecho daño a nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1058.05,
+  "t1": 1063.94,
+  "tipo": "video",
+  "texto": "Pero lo vamos a investigar, por si acaso. Dinos en los comentarios quién va ahora:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1063.94,
+  "t1": 1074.2,
+  "tipo": "video",
+  "texto": "Sellen, Parches, o Rellana, la hermana de Rennala. Cada comentario se lee, uno por uno, y con ellos se decide lo que viene.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1074.2,
+  "t1": 1080.96,
+  "tipo": "video",
+  "texto": "Y si este video te hizo mirar distinto a ese huevo, suscríbete. Estamos a punto de llegar a los dos mil,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-127",
+  "t0": 1080.96,
+  "t1": 1088.885,
+  "tipo": "video",
+  "texto": "si no es que ya llegamos mientras ves esto. Ahora sí. El huevo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-128",
+  "t0": 1088.885,
+  "t1": 1098.505,
+  "tipo": "video",
+  "texto": "Ella lo abraza durante toda la pelea, y después, sentada en la biblioteca. Pero en los archivos del juego hay otra versión de ese huevo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-129",
+  "t0": 1098.505,
+  "t1": 1108.005,
+  "tipo": "video",
+  "texto": "La que se preparó para las cinemáticas. Zullie the Witch la abrió en dos mil veintidós. Y dentro había tres eruditos juveniles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-130",
+  "t0": 1108.005,
+  "t1": 1114.625,
+  "tipo": "video",
+  "texto": "del tamaño de un bebé, encogidos como fetos. Tres de sus niños.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-131",
+  "t0": 1114.625,
+  "t1": 1125.425,
+  "tipo": "video",
+  "texto": "Dentro del huevo que nunca suelta. No es una teoría de foro. Es un modelo que alguien en el estudio hizo, con sus manos y sus caras,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-132",
+  "t0": 1125.425,
+  "t1": 1134.097,
+  "tipo": "video",
+  "texto": "y lo metió dentro del huevo. Y luego decidió que nadie lo viera jugando. Ese modelo no llegó al juego final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-133",
+  "t0": 1134.097,
+  "t1": 1140.817,
+  "tipo": "video",
+  "texto": "Según la misma investigación, el huevo que ves en pantalla solo conserva unos mechones de su pelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-134",
+  "t0": 1140.817,
+  "t1": 1149.637,
+  "tipo": "video",
+  "texto": "El huevo que le das de comer con tus lágrimas es el mismo que los guardaba dentro. Si te gustan los secretos que el juego no te cuenta,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-135",
+  "t0": 1149.637,
+  "t1": 1158.257,
+  "tipo": "video",
+  "texto": "en Radio Yermo, nuestro canal hermano, hacemos lo mismo con Fallout. Te lo dejo aquí al final. Le llevaste las lágrimas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-136",
+  "t0": 1158.257,
+  "t1": 1167.937,
+  "tipo": "video",
+  "texto": "Aceptaste el abrazo. Y volviste, una y otra vez. Para ellos, renacer es como dormir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-137",
+  "t0": 1167.937,
+  "t1": 1176.0,
+  "tipo": "video",
+  "texto": "Y, con cada despertar, la memoria cae en el olvido.",
+  "clip_s": 8
+ }
+]

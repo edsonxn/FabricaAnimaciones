@@ -1,0 +1,718 @@
+{
+ "scene-001": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 96,
+  "_frase": "intro_0"
+ },
+ "scene-002": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 902,
+  "_frase": "intro_0"
+ },
+ "scene-003": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 486.5,
+  "_frase": "intro_1",
+  "_mano": "R71: menú Renacer, no editor de apariencia"
+ },
+ "scene-004": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 932,
+  "_frase": "intro_1"
+ },
+ "scene-005": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 87.5,
+  "_frase": "intro_2",
+  "_mano": "ventana T1 42,68-47,55: Rennala sentada (Stratek 96 s); BJZ traía rótulo «Academy of Raya Lucaria» 9 s"
+ },
+ "scene-006": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 98.7,
+  "_frase": "introb_0",
+  "_mano": "ventana T1: Rennala sentada sigue"
+ },
+ "scene-007": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 205,
+  "_frase": "introb_0"
+ },
+ "scene-008": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 2967,
+  "_frase": "introb_1"
+ },
+ "scene-009": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 2410,
+  "_frase": "introb_1"
+ },
+ "scene-010": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 3002,
+  "_frase": "introb_2"
+ },
+ "scene-011": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 1982,
+  "_frase": "introc_0"
+ },
+ "scene-012": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 14,
+  "_frase": "p5_0"
+ },
+ "scene-013": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 85,
+  "_frase": "p5_1"
+ },
+ "scene-014": {
+  "url": "https://youtu.be/5bpHUrRyKgs",
+  "desde": 16,
+  "_frase": "p5_1"
+ },
+ "scene-015": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 270.6,
+  "_frase": "p5_2",
+  "_mano": "R71 ventana T2: Rennala ante la luna"
+ },
+ "scene-016": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 294,
+  "_frase": "p5_2"
+ },
+ "scene-017": {
+  "url": "https://youtu.be/KYQrO85_wcg",
+  "desde": 70,
+  "_frase": "p5_3"
+ },
+ "scene-018": {
+  "url": "https://youtu.be/KYQrO85_wcg",
+  "desde": 2,
+  "_frase": "p5_4"
+ },
+ "scene-019": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 19.5,
+  "_frase": "p5_5",
+  "_mano": "R71: patio de Raya Lucaria"
+ },
+ "scene-020": {
+  "url": "https://youtu.be/x5miiy1yEn4",
+  "desde": 24,
+  "_frase": "p5_5",
+  "_mano": "R71: puente de la Torre sagrada"
+ },
+ "scene-021": {
+  "url": "https://youtu.be/TyVZh3UOB7g",
+  "desde": 23.7,
+  "_frase": "p5_5",
+  "_mano": "R71: sin negro final"
+ },
+ "scene-022": {
+  "url": "https://youtu.be/OcX40q3LhKk",
+  "desde": 74,
+  "_frase": "p5_6"
+ },
+ "scene-023": {
+  "url": "https://youtu.be/DPx6i_WCu50",
+  "desde": 4,
+  "_frase": "p5_6"
+ },
+ "scene-024": {
+  "url": "https://youtu.be/OcX40q3LhKk",
+  "desde": 88,
+  "_frase": "p5_6"
+ },
+ "scene-025": {
+  "url": "https://youtu.be/MKMlvJg7Cek",
+  "desde": 13,
+  "_frase": "p5_7",
+  "_mano": "20-dic: Iglesia del cuco en la Academia (no hay clip del cadáver bajable: Gamer Guru era otro lugar) + pegatina de la armadura"
+ },
+ "scene-026": {
+  "url": "https://youtu.be/MKMlvJg7Cek",
+  "desde": 40.5,
+  "_frase": "p5_7",
+  "_mano": "R71: cadáver + aviso del casco"
+ },
+ "scene-027": {
+  "url": "https://youtu.be/BD9-BnIaSto",
+  "desde": 47,
+  "_frase": "p5_8"
+ },
+ "scene-028": {
+  "url": "https://youtu.be/MKMlvJg7Cek",
+  "desde": 42,
+  "_frase": "p5_8"
+ },
+ "scene-029": {
+  "url": "https://youtu.be/B8uDLF_6c14",
+  "desde": 146,
+  "_frase": "p5_9",
+  "_mano": "R71 ventana T4: Bols, caballero cariano"
+ },
+ "scene-030": {
+  "url": "https://youtu.be/MKMlvJg7Cek",
+  "desde": 30,
+  "_frase": "p5_9"
+ },
+ "scene-031": {
+  "url": "https://youtu.be/j1JNTud0RFw",
+  "desde": 60,
+  "_frase": "p5b_0"
+ },
+ "scene-032": {
+  "url": "https://youtu.be/j1JNTud0RFw",
+  "desde": 74,
+  "_frase": "p5b_0"
+ },
+ "scene-033": {
+  "url": "https://youtu.be/j1JNTud0RFw",
+  "desde": 85,
+  "_frase": "p5b_1"
+ },
+ "scene-034": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 279,
+  "_frase": "p5b_2",
+  "_mano": "R71 ventana T5: Rennala con el huevo"
+ },
+ "scene-035": {
+  "url": "https://youtu.be/j1JNTud0RFw",
+  "desde": 26,
+  "_frase": "p5b_2"
+ },
+ "scene-036": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 386,
+  "_frase": "p5b_3"
+ },
+ "scene-037": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 2255,
+  "_frase": "p5b_3"
+ },
+ "scene-038": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 400,
+  "_frase": "p5b_3"
+ },
+ "scene-039": {
+  "url": "https://youtu.be/TUXV8WoRjbk",
+  "desde": 324,
+  "_frase": "p4_0"
+ },
+ "scene-040": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 388,
+  "_frase": "p4_1"
+ },
+ "scene-041": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 391.8,
+  "_frase": "p4_1",
+  "_mano": "R71: trol (no dragón)"
+ },
+ "scene-042": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 374,
+  "_frase": "p4_2"
+ },
+ "scene-043": {
+  "url": "https://youtu.be/TUXV8WoRjbk",
+  "desde": 364,
+  "_frase": "p4_3"
+ },
+ "scene-044": {
+  "url": "https://youtu.be/2FRgxbjdUpA",
+  "desde": 28,
+  "_frase": "p4_3"
+ },
+ "scene-045": {
+  "url": "https://youtu.be/TUXV8WoRjbk",
+  "desde": 422,
+  "_frase": "p4_4"
+ },
+ "scene-046": {
+  "url": "https://youtu.be/2FRgxbjdUpA",
+  "desde": 46,
+  "_frase": "p4_4"
+ },
+ "scene-047": {
+  "url": "https://youtu.be/2FRgxbjdUpA",
+  "desde": 5,
+  "_frase": "p4_5",
+  "_mano": "R71 ventana T6: trol espectral azul"
+ },
+ "scene-048": {
+  "url": "https://youtu.be/B8uDLF_6c14",
+  "desde": 147,
+  "_frase": "p4_5"
+ },
+ "scene-049": {
+  "url": "https://youtu.be/Ux9OBG8qAr8",
+  "desde": 9,
+  "_frase": "p4_6"
+ },
+ "scene-050": {
+  "url": "https://youtu.be/tNjZ1F6P-bA",
+  "desde": 25,
+  "_frase": "p4_6"
+ },
+ "scene-051": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 382.5,
+  "_frase": "p4_7",
+  "_mano": "R71 ventana T6: «Come, Oath-sworn giant!»"
+ },
+ "scene-052": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 366,
+  "_frase": "p4_7"
+ },
+ "scene-053": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 41,
+  "_frase": "p4b_0"
+ },
+ "scene-054": {
+  "url": "https://youtu.be/f31SfGmXkOY",
+  "desde": 336,
+  "_frase": "p4b_2",
+  "_mano": "R71: Blaidd (no Iji)"
+ },
+ "scene-055": {
+  "url": "https://youtu.be/8No7XP-cnWg",
+  "desde": 62,
+  "_frase": "p4b_2"
+ },
+ "scene-056": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 302,
+  "_frase": "p4b_3"
+ },
+ "scene-057": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 309,
+  "_frase": "p4b_3"
+ },
+ "scene-058": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 316,
+  "_frase": "p4b_3"
+ },
+ "scene-059": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 3042,
+  "_frase": "p4b_4"
+ },
+ "scene-060": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 111,
+  "_frase": "p3_1"
+ },
+ "scene-061": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 456,
+  "_frase": "p3_1"
+ },
+ "scene-062": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 125,
+  "_frase": "p3_1"
+ },
+ "scene-063": {
+  "url": "https://youtu.be/5JzpgCkbQhM",
+  "desde": 96,
+  "_frase": "p3_2"
+ },
+ "scene-064": {
+  "url": "https://youtu.be/5JzpgCkbQhM",
+  "desde": 96,
+  "_frase": "p3_2",
+  "_mano": "20-dic R71/promesas: George K. era partida en tailandés"
+ },
+ "scene-065": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 214,
+  "_frase": "p3_3"
+ },
+ "scene-066": {
+  "url": "https://youtu.be/-q0dUq59qkc",
+  "desde": 128,
+  "_frase": "p3_3"
+ },
+ "scene-067": {
+  "url": "https://youtu.be/YFkpSGbkGsU",
+  "desde": 636,
+  "_frase": "p3_4"
+ },
+ "scene-068": {
+  "url": "https://youtu.be/YFkpSGbkGsU",
+  "desde": 657,
+  "_frase": "p3_4"
+ },
+ "scene-069": {
+  "url": "https://youtu.be/86FnY3jtNoo",
+  "desde": 0,
+  "_frase": "p3_5"
+ },
+ "scene-070": {
+  "url": "https://youtu.be/UaykQCRnvRU",
+  "desde": 14,
+  "_frase": "p3_5"
+ },
+ "scene-071": {
+  "url": "https://youtu.be/x29vowW7pjg",
+  "desde": 4,
+  "_frase": "p3_6"
+ },
+ "scene-072": {
+  "url": "https://youtu.be/UaykQCRnvRU",
+  "desde": 56,
+  "_frase": "p3_7"
+ },
+ "scene-073": {
+  "url": "https://youtu.be/86FnY3jtNoo",
+  "desde": 20,
+  "_frase": "p3_7"
+ },
+ "scene-074": {
+  "url": "https://youtu.be/5JzpgCkbQhM",
+  "desde": 30,
+  "_frase": "p3b_0"
+ },
+ "scene-075": {
+  "url": "https://youtu.be/5JzpgCkbQhM",
+  "desde": 56,
+  "_frase": "p3b_0"
+ },
+ "scene-076": {
+  "url": "https://youtu.be/Lc1JreMdUlQ",
+  "desde": 46,
+  "_frase": "p3b_1"
+ },
+ "scene-077": {
+  "url": "https://youtu.be/Lc1JreMdUlQ",
+  "desde": 22,
+  "_frase": "p3b_1"
+ },
+ "scene-078": {
+  "url": "https://youtu.be/5JzpgCkbQhM",
+  "desde": 104,
+  "_frase": "p3b_2"
+ },
+ "scene-079": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 224,
+  "_frase": "p3b_3"
+ },
+ "scene-080": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 2566,
+  "_frase": "p3b_3"
+ },
+ "scene-081": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 236,
+  "_frase": "p3b_3",
+  "_mano": "20-dic R71/promesas: sin el letrero LOST GRACE encima del «Número dos»"
+ },
+ "scene-082": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 24,
+  "_frase": "p2_1"
+ },
+ "scene-083": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 132,
+  "_frase": "p2_1",
+  "_mano": "20-dic R71/promesas: Rennala en la burbuja con los alumnos (fase 1)"
+ },
+ "scene-084": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 13,
+  "_frase": "p2_2",
+  "_mano": "20-dic R71/promesas: fase 1: «Where did ye flee…» con Rennala en la burbuja (al empezar)"
+ },
+ "scene-085": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 108,
+  "_frase": "p2_2",
+  "_mano": "20-dic: el jugador entre los alumnos (1cB7@21 traía YOU DIED)"
+ },
+ "scene-086": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 98,
+  "_frase": "p2_3",
+  "_mano": "20-dic R71/promesas: lluvia de libros en la fase 1"
+ },
+ "scene-087": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 88,
+  "_frase": "p2_4"
+ },
+ "scene-088": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 117,
+  "_frase": "p2_4"
+ },
+ "scene-089": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 172,
+  "_frase": "p2_5"
+ },
+ "scene-090": {
+  "url": "https://youtu.be/8dmDlBfUSC4",
+  "desde": 2,
+  "_frase": "p2_5"
+ },
+ "scene-091": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 184,
+  "_frase": "p2_5",
+  "_mano": "R71: sin tarjeta «Unused dialogue»"
+ },
+ "scene-092": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 133,
+  "_frase": "p2b_0"
+ },
+ "scene-093": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 161,
+  "_frase": "p2b_1"
+ },
+ "scene-094": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 919,
+  "_frase": "p2b_1"
+ },
+ "scene-095": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 452,
+  "_frase": "p2b_2"
+ },
+ "scene-096": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 464.3,
+  "_frase": "p2b_2",
+  "_mano": "R71: no cruza el corte 475"
+ },
+ "scene-097": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 374,
+  "_frase": "p2b_3"
+ },
+ "scene-098": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 2914,
+  "_frase": "p2b_3"
+ },
+ "scene-099": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 22,
+  "_frase": "p1_1",
+  "_mano": "20-dic R71/promesas: erudito juvenil de cerca; BJZ@51.5 falla con ffmpeg"
+ },
+ "scene-100": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 484,
+  "_frase": "p1_1"
+ },
+ "scene-101": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 132,
+  "_frase": "p1_2"
+ },
+ "scene-102": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 108,
+  "_frase": "p1_2"
+ },
+ "scene-103": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 83,
+  "_frase": "p1_2"
+ },
+ "scene-104": {
+  "url": "https://youtu.be/cWQ1z8gYHyY",
+  "desde": 7,
+  "_frase": "p1_3",
+  "_mano": "20-dic R71/promesas: Cabaña del artista; George K. en tailandés"
+ },
+ "scene-105": {
+  "url": "https://youtu.be/9a9UeAapRPg",
+  "desde": 3,
+  "_frase": "p1_4"
+ },
+ "scene-106": {
+  "url": "https://youtu.be/9a9UeAapRPg",
+  "desde": 3,
+  "_frase": "p1_4",
+  "_mano": "20-dic R71/promesas: pintura Resurrección; George K. en tailandés"
+ },
+ "scene-107": {
+  "url": "https://youtu.be/9a9UeAapRPg",
+  "desde": 17,
+  "_frase": "p1_4"
+ },
+ "scene-108": {
+  "url": "https://youtu.be/9a9UeAapRPg",
+  "desde": 37,
+  "_frase": "p1_5",
+  "_mano": "20-dic R71/promesas: cementerio y espíritu del pintor; George K. en tailandés"
+ },
+ "scene-109": {
+  "url": "https://youtu.be/Pj9YhvqkRsw",
+  "desde": 63,
+  "_frase": "p1_6",
+  "_mano": "20-dic R71/promesas: set de erudito juvenil y Lágrima larvaria; George K. en tailandés"
+ },
+ "scene-110": {
+  "url": "https://youtu.be/Pj9YhvqkRsw",
+  "desde": 63,
+  "_frase": "p1_6"
+ },
+ "scene-111": {
+  "url": "https://youtu.be/KV__Ckg_jDg",
+  "desde": 29,
+  "_frase": "p1_7"
+ },
+ "scene-112": {
+  "url": "https://youtu.be/9a9UeAapRPg",
+  "desde": 48,
+  "_frase": "p1_7"
+ },
+ "scene-113": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 2,
+  "_frase": "p1_8"
+ },
+ "scene-114": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 88,
+  "_frase": "p1_8"
+ },
+ "scene-115": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 72,
+  "_frase": "p1_9"
+ },
+ "scene-116": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 2,
+  "_frase": "p1_10"
+ },
+ "scene-117": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 66,
+  "_frase": "p1_10"
+ },
+ "scene-118": {
+  "url": "https://youtu.be/BJZ_by-C5nc",
+  "desde": 112,
+  "_frase": "p1_11"
+ },
+ "scene-119": {
+  "url": "https://youtu.be/9a9UeAapRPg",
+  "desde": 16,
+  "_frase": "p1_12"
+ },
+ "scene-120": {
+  "url": "https://youtu.be/9a9UeAapRPg",
+  "desde": 16,
+  "_frase": "p1_12",
+  "_mano": "20-dic R71/promesas: cementerio de la Mansión; George K. en tailandés"
+ },
+ "scene-121": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 462,
+  "_frase": "p1_13"
+ },
+ "scene-122": {
+  "url": "https://youtu.be/WY80MzpJzDE",
+  "desde": 11,
+  "_frase": "cierre_0"
+ },
+ "scene-123": {
+  "url": "https://youtu.be/WY80MzpJzDE",
+  "desde": 282,
+  "_frase": "cierre_0"
+ },
+ "scene-124": {
+  "url": "https://youtu.be/WY80MzpJzDE",
+  "desde": 25,
+  "_frase": "cierre_0"
+ },
+ "scene-125": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 3214,
+  "_frase": "cierre_1"
+ },
+ "scene-126": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 2807,
+  "_frase": "cierre_1"
+ },
+ "scene-127": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 3228,
+  "_frase": "cierre_1"
+ },
+ "scene-128": {
+  "url": "https://youtu.be/TXKsBH51YNA",
+  "desde": 47,
+  "_frase": "p1b_0"
+ },
+ "scene-129": {
+  "url": "https://youtu.be/dDuKcvSQxyU",
+  "desde": 38,
+  "_frase": "p1b_1"
+ },
+ "scene-130": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 200,
+  "_frase": "p1b_1"
+ },
+ "scene-131": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 228,
+  "_frase": "p1b_2"
+ },
+ "scene-132": {
+  "url": "https://youtu.be/ZPpXjHH_xmM",
+  "desde": 504.5,
+  "_frase": "p1b_2",
+  "_mano": "R71: sin negro final"
+ },
+ "scene-133": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 244,
+  "_frase": "p1b_3"
+ },
+ "scene-134": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 269.5,
+  "_frase": "p1b_3",
+  "_mano": "R71: cara limpia, sin negro ni OHM"
+ },
+ "scene-135": {
+  "url": "https://youtu.be/C_0KzysMkCw",
+  "desde": 2988,
+  "_frase": "p1b_4"
+ },
+ "scene-136": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 148,
+  "_frase": "p1b_5"
+ },
+ "scene-137": {
+  "url": "https://youtu.be/1cB7q8OHAjg",
+  "desde": 258,
+  "_frase": "p1b_5"
+ }
+}

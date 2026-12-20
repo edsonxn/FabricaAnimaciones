@@ -1,0 +1,723 @@
+{
+ "sol": [
+  35,
+  50,
+  70
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 0.7,
+  "relleno": 0.6
+ },
+ "desenfoque": [
+  [
+   0,
+   16
+  ],
+  [
+   0.32,
+   8
+  ],
+  [
+   1.32,
+   3
+  ],
+  [
+   21.28,
+   3
+  ],
+  [
+   21.880000000000003,
+   7
+  ],
+  [
+   22.67,
+   15
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "anclas": {
+  "boton": [
+   0.49084,
+   0.78381,
+   8.2417
+  ],
+  "pared": [
+   0.35352,
+   0.29248,
+   30.5196
+  ],
+  "zona_mapa": [
+   0.5,
+   0.53662,
+   0.3
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 22.67,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/T10_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T10.json",
+   "id": "zona",
+   "hondo": 16,
+   "sube0": -100000000.0,
+   "hunde": 21.28,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     0.62,
+     "la plataforma brota con un bloque de piedra y su botón"
+    ],
+    [
+     1.86,
+     "el botón se cae: no hay botón"
+    ],
+    [
+     3.95,
+     "brota el bloque de comandos"
+    ],
+    [
+     6.803,
+     "brota el marco del portal"
+    ],
+    [
+     9.693,
+     "el portal se enciende"
+    ],
+    [
+     10.093,
+     "el mar de lava del Nether"
+    ],
+    [
+     9.863,
+     "brotan los trozos del End"
+    ],
+    [
+     21.28,
+     "vuelve al mapa"
+    ]
+   ],
+   "estrella": "«There's NO BUTTON for it in any menu» → un bloque de piedra brota con su botón, y el botón se cae → principio 3"
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T10w.json",
+   "id": "pared",
+   "hondo": 80,
+   "sube0": -100000000.0,
+   "hunde": 21.28,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     12.593,
+     "la pared del Nether sube de la lava"
+    ],
+    [
+     13.593,
+     "sigue subiendo, chunk a chunk"
+    ]
+   ],
+   "estrella": "«the broken walls RISE over a sea of LAVA» → la pared de las Far Lands, de netherrack, sube entera desde el mar de lava, chunk a chunk → principio 2"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "brillo",
+     "centro": [
+      65.5,
+      13.6,
+      110.5
+     ],
+     "radio": 0.7,
+     "alto": 1,
+     "t0": 4.2,
+     "dur": 0.5,
+     "n": 20,
+     "vida": 1,
+     "vel": 0.5,
+     "tam": 0.6,
+     "semilla": 5
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      62.5,
+      13.2,
+      111.2
+     ],
+     "radio": 0.3,
+     "alto": 0.3,
+     "t0": 1.86,
+     "dur": 0.1,
+     "n": 8,
+     "vida": 0.7,
+     "vel": 0.4,
+     "tam": 0.5,
+     "gris": 0.7,
+     "semilla": 6
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      44,
+      52,
+      34
+     ],
+     "radio": 13,
+     "alto": 6,
+     "t0": 17.23,
+     "dur": 1.0,
+     "n": 320,
+     "vida": 2.2,
+     "vel": 1.8,
+     "tam": 7,
+     "gris": 0.18,
+     "semilla": 7
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      18,
+      50,
+      32
+     ],
+     "t0": 20.13,
+     "n": 140,
+     "vel": 16,
+     "tamK": 7,
+     "semilla": 0,
+     "colores": [
+      [
+       1,
+       0.4,
+       0.2
+      ],
+      [
+       1,
+       0.8,
+       0.3
+      ],
+      [
+       0.9,
+       0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      40,
+      53,
+      35
+     ],
+     "t0": 20.33,
+     "n": 140,
+     "vel": 16,
+     "tamK": 7,
+     "semilla": 1,
+     "colores": [
+      [
+       1,
+       0.4,
+       0.2
+      ],
+      [
+       1,
+       0.8,
+       0.3
+      ],
+      [
+       0.9,
+       0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      62,
+      56,
+      38
+     ],
+     "t0": 20.53,
+     "n": 140,
+     "vel": 16,
+     "tamK": 7,
+     "semilla": 2,
+     "colores": [
+      [
+       1,
+       0.4,
+       0.2
+      ],
+      [
+       1,
+       0.8,
+       0.3
+      ],
+      [
+       0.9,
+       0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      18,
+      53,
+      32
+     ],
+     "t0": 20.69,
+     "n": 140,
+     "vel": 16,
+     "tamK": 7,
+     "semilla": 3,
+     "colores": [
+      [
+       1,
+       0.4,
+       0.2
+      ],
+      [
+       1,
+       0.8,
+       0.3
+      ],
+      [
+       0.9,
+       0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      40,
+      56,
+      35
+     ],
+     "t0": 20.89,
+     "n": 140,
+     "vel": 16,
+     "tamK": 7,
+     "semilla": 4,
+     "colores": [
+      [
+       1,
+       0.4,
+       0.2
+      ],
+      [
+       1,
+       0.8,
+       0.3
+      ],
+      [
+       0.9,
+       0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      62,
+      59,
+      38
+     ],
+     "t0": 21.09,
+     "n": 140,
+     "vel": 16,
+     "tamK": 7,
+     "semilla": 5,
+     "colores": [
+      [
+       1,
+       0.4,
+       0.2
+      ],
+      [
+       1,
+       0.8,
+       0.3
+      ],
+      [
+       0.9,
+       0.3,
+       1
+      ]
+     ],
+     "estrella": "«Mojang put them BACK on PURPOSE» → fuegos artificiales del juego sobre la pared del Nether → principio 4"
+    }
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.23145,
+   "v": 0.47559,
+   "dy": 7.3262,
+   "color": "#ff7a2a",
+   "dist": 40,
+   "decae": 1.2,
+   "intensidad": [
+    [
+     9.893,
+     0
+    ],
+    [
+     10.693000000000001,
+     3
+    ],
+    [
+     21.28,
+     3
+    ],
+    [
+     21.580000000000002,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.41455,
+   "v": 0.53662,
+   "dy": 7.3262,
+   "color": "#ff7a2a",
+   "dist": 40,
+   "decae": 1.2,
+   "intensidad": [
+    [
+     9.893,
+     0
+    ],
+    [
+     10.693000000000001,
+     3
+    ],
+    [
+     21.28,
+     3
+    ],
+    [
+     21.580000000000002,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.53662,
+   "v": 0.45117,
+   "dy": 7.3262,
+   "color": "#ff7a2a",
+   "dist": 40,
+   "decae": 1.2,
+   "intensidad": [
+    [
+     9.893,
+     0
+    ],
+    [
+     10.693000000000001,
+     3
+    ],
+    [
+     21.28,
+     3
+    ],
+    [
+     21.580000000000002,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.31689,
+   "v": 0.63428,
+   "dy": 7.3262,
+   "color": "#ff7a2a",
+   "dist": 40,
+   "decae": 1.2,
+   "intensidad": [
+    [
+     9.893,
+     0
+    ],
+    [
+     10.693000000000001,
+     3
+    ],
+    [
+     21.28,
+     3
+    ],
+    [
+     21.580000000000002,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.51221,
+   "v": 0.7655,
+   "dy": 9.4624,
+   "color": "#a24bff",
+   "dist": 8,
+   "decae": 1.4,
+   "intensidad": [
+    [
+     9.693,
+     0
+    ],
+    [
+     9.993,
+     2.5
+    ],
+    [
+     21.28,
+     2.5
+    ],
+    [
+     21.580000000000002,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#2a1416",
+    "abajo": "#6e3324",
+    "op": [
+     [
+      0.32,
+      0
+     ],
+     [
+      1.32,
+      1
+     ],
+     [
+      20.98,
+      1
+     ],
+     [
+      21.880000000000003,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#5c2a1c",
+    "densidad": [
+     [
+      0.32,
+      0
+     ],
+     [
+      1.32,
+      0.003
+     ],
+     [
+      9.893,
+      0.003
+     ],
+     [
+      10.893,
+      0.006
+     ],
+     [
+      21.28,
+      0.006
+     ],
+     [
+      22.080000000000002,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.53662,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 0.4,
+   "u": 0.5,
+   "v": 0.71973,
+   "dist": 70,
+   "incl": 46,
+   "giro": -6
+  },
+  {
+   "t": 0.62,
+   "u": 0.49084,
+   "v": 0.78381,
+   "y": 8.2417,
+   "dist": 4.883,
+   "incl": 18,
+   "giro": 10
+  },
+  {
+   "t": 2.32,
+   "u": 0.49084,
+   "v": 0.78381,
+   "y": 8.2417,
+   "dist": 3.662,
+   "incl": 14,
+   "giro": 8
+  },
+  {
+   "t": 3.18,
+   "u": 0.5,
+   "v": 0.78381,
+   "y": 8.5469,
+   "dist": 6.104,
+   "incl": 20,
+   "giro": 14
+  },
+  {
+   "t": 5.3,
+   "u": 0.50916,
+   "v": 0.78381,
+   "y": 8.4249,
+   "dist": 3.662,
+   "incl": 16,
+   "giro": 20
+  },
+  {
+   "t": 6.543,
+   "u": 0.5061,
+   "v": 0.77466,
+   "y": 9.1573,
+   "dist": 8.545,
+   "incl": 16,
+   "giro": 6
+  },
+  {
+   "t": 7.283,
+   "u": 0.51221,
+   "v": 0.7655,
+   "y": 9.4624,
+   "dist": 7.935,
+   "incl": 10,
+   "giro": -6
+  },
+  {
+   "t": 9.843,
+   "u": 0.51221,
+   "v": 0.7655,
+   "y": 9.4624,
+   "dist": 12.207,
+   "incl": 14,
+   "giro": 0
+  },
+  {
+   "t": 10.563,
+   "u": 0.75635,
+   "v": 0.35352,
+   "y": 18.3125,
+   "dist": 52.49,
+   "incl": 24,
+   "giro": 10
+  },
+  {
+   "t": 11.223,
+   "u": 0.74414,
+   "v": 0.35352,
+   "y": 18.3125,
+   "dist": 43.945,
+   "incl": 20,
+   "giro": 14
+  },
+  {
+   "t": 12.383,
+   "u": 0.36572,
+   "v": 0.48779,
+   "y": 13.4297,
+   "dist": 42.725,
+   "incl": 10,
+   "giro": -6
+  },
+  {
+   "t": 15.003,
+   "u": 0.36572,
+   "v": 0.41455,
+   "y": 18.3125,
+   "dist": 56.152,
+   "incl": 14,
+   "giro": -4
+  },
+  {
+   "t": 16.07,
+   "u": 0.35352,
+   "v": 0.35352,
+   "y": 28.0782,
+   "dist": 50.049,
+   "incl": 20,
+   "giro": -10
+  },
+  {
+   "t": 18.91,
+   "u": 0.41455,
+   "v": 0.37793,
+   "y": 29.2989,
+   "dist": 52.49,
+   "incl": 22,
+   "giro": 8
+  },
+  {
+   "t": 20.69,
+   "u": 0.41455,
+   "v": 0.41455,
+   "y": 28.0782,
+   "dist": 59.814,
+   "incl": 26,
+   "giro": 4
+  },
+  {
+   "t": 21.88,
+   "u": 0.5,
+   "v": 0.53662,
+   "dist": 86,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 22.67,
+   "u": 0.5,
+   "v": 0.53662,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  }
+ ]
+}

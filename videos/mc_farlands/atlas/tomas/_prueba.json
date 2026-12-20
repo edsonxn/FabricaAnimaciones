@@ -1,0 +1,148 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 10,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/_prueba_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/_prueba.json",
+   "id": "zona",
+   "hondo": 16,
+   "sube0": 0.3,
+   "hunde": 1000000000.0,
+   "hundeK": 0.35
+  },
+  {
+   "tipo": "cielo_mc",
+   "dir": [
+    35,
+    50,
+    70
+   ],
+   "solTam": 46,
+   "nubesY": 95,
+   "nubesTam": 900,
+   "pixel": 7.3,
+   "viento": 0.0012,
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     10,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#6f8fd0",
+    "abajo": "#c9d8e6",
+    "op": [
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      1
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#c4d2de",
+    "densidad": [
+     [
+      0,
+      0.004
+     ],
+     [
+      10,
+      0.004
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 6.1055,
+   "dist": 91.553,
+   "incl": 55,
+   "giro": -6
+  },
+  {
+   "t": 3.0,
+   "u": 0.51221,
+   "v": 0.71973,
+   "y": 8.5469,
+   "dist": 4.883,
+   "incl": 6,
+   "giro": 4
+  },
+  {
+   "t": 5.0,
+   "u": 0.51221,
+   "v": 0.48779,
+   "y": 18.3125,
+   "dist": 39.062,
+   "incl": 8,
+   "giro": -8
+  },
+  {
+   "t": 7.0,
+   "u": 0.29248,
+   "v": 0.35352,
+   "y": 18.3125,
+   "dist": 36.621,
+   "incl": 22,
+   "giro": 32
+  },
+  {
+   "t": 10.0,
+   "u": 0.5,
+   "v": 0.29248,
+   "y": 36.6231,
+   "dist": 67.139,
+   "incl": 50,
+   "giro": -10
+  }
+ ],
+ "sol": [
+  35,
+  50,
+  70
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 1.1,
+  "relleno": 0.6
+ },
+ "desenfoque": [
+  [
+   0,
+   6
+  ],
+  [
+   10,
+   6
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "dofSano": true,
+ "estrella": "prueba"
+}

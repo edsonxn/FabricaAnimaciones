@@ -1,0 +1,366 @@
+{
+ "sol": [
+  35,
+  50,
+  70
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 1.1,
+  "relleno": 0.6
+ },
+ "desenfoque": [
+  [
+   0,
+   16
+  ],
+  [
+   0.35,
+   8
+  ],
+  [
+   1.75,
+   4
+  ],
+  [
+   1.78,
+   3
+  ],
+  [
+   16.022,
+   3
+  ],
+  [
+   16.622,
+   7
+  ],
+  [
+   17.199,
+   15
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "anclas": {
+  "pared": [
+   0.5,
+   0.35352,
+   36.6231
+  ],
+  "zona_mapa": [
+   0.5,
+   0.54883,
+   0.3
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 17.199,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/T8a_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T8a.json",
+   "id": "zona",
+   "hondo": 16,
+   "sube0": 0.35,
+   "hunde": 16.022,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     1.35,
+     "la llanura de Beta y la pared brotan"
+    ],
+    [
+     4.42,
+     "los chunks viejos se van"
+    ]
+   ],
+   "estrella": "«In September 2011, BETA 1.8» → brota la llanura vieja de Beta con la pared de las Far Lands al norte → principio 1"
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T8n.json",
+   "id": "nuevo",
+   "hondo": 16,
+   "sube0": 4.42,
+   "hunde": 16.022,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     4.62,
+     "el terreno nuevo sube chunk a chunk"
+    ],
+    [
+     5.62,
+     "nieve, bosque y desierto"
+    ],
+    [
+     16.022,
+     "vuelve al mapa"
+    ]
+   ],
+   "estrella": "«a brand NEW TERRAIN GENERATOR» → cada chunk viejo se va y en su lugar sube uno nuevo de 1.8, con colinas, nieve, bosque y desierto → principio 2"
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T8w.json",
+   "id": "pared",
+   "hondo": 16,
+   "sube0": 0.35,
+   "mueve": {
+    "z": [
+     [
+      10.402,
+      0
+     ],
+     [
+      10.902,
+      -4
+     ],
+     [
+      11.802,
+      -60
+     ],
+     [
+      13.422,
+      -420
+     ]
+    ]
+   },
+   "op": [
+    [
+     13.222000000000001,
+     1
+    ],
+    [
+     13.422,
+     0
+    ]
+   ],
+   "_horneados": [
+    [
+     10.402,
+     "la pared se desliza al norte"
+    ],
+    [
+     11.802,
+     "se pierde en el horizonte"
+    ]
+   ],
+   "estrella": "«It PUSHED them about fifty-three quadrillion blocks AWAY» → la pared de las Far Lands, intacta, se desliza al norte hasta perderse en el horizonte → principio 4"
+  },
+  {
+   "tipo": "cielo_mc",
+   "dir": [
+    35,
+    50,
+    70
+   ],
+   "solTam": 46,
+   "nubesY": 95,
+   "nubesTam": 900,
+   "pixel": 7.3,
+   "viento": 0.0012,
+   "op": [
+    [
+     0.75,
+     0
+    ],
+    [
+     1.75,
+     1
+    ],
+    [
+     15.721999999999998,
+     1
+    ],
+    [
+     16.622,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#6f8fd0",
+    "abajo": "#c9d8e6",
+    "op": [
+     [
+      0.75,
+      0
+     ],
+     [
+      1.75,
+      1
+     ],
+     [
+      15.721999999999998,
+      1
+     ],
+     [
+      16.622,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#c4d2de",
+    "densidad": [
+     [
+      0.35,
+      0
+     ],
+     [
+      1.5499999999999998,
+      0.004
+     ],
+     [
+      10.902,
+      0.004
+     ],
+     [
+      12.001999999999999,
+      0.009
+     ],
+     [
+      14.022,
+      0.005
+     ],
+     [
+      16.022,
+      0.004
+     ],
+     [
+      16.822,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.54883,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 0.4,
+   "u": 0.5,
+   "v": 0.56104,
+   "dist": 70,
+   "incl": 46,
+   "giro": -6
+  },
+  {
+   "t": 1.78,
+   "u": 0.5,
+   "v": 0.47559,
+   "y": 7.9366,
+   "dist": 36.621,
+   "incl": 22,
+   "giro": 4
+  },
+  {
+   "t": 3.52,
+   "u": 0.5,
+   "v": 0.53662,
+   "y": 7.9366,
+   "dist": 20.752,
+   "incl": 14,
+   "giro": 10
+  },
+  {
+   "t": 4.52,
+   "u": 0.5,
+   "v": 0.62207,
+   "y": 7.9366,
+   "dist": 48.828,
+   "incl": 38,
+   "giro": -8
+  },
+  {
+   "t": 6.84,
+   "u": 0.5,
+   "v": 0.53662,
+   "y": 8.5469,
+   "dist": 42.725,
+   "incl": 30,
+   "giro": -4
+  },
+  {
+   "t": 7.742,
+   "u": 0.5,
+   "v": 0.35352,
+   "y": 18.3125,
+   "dist": 42.725,
+   "incl": 14,
+   "giro": 6
+  },
+  {
+   "t": 9.782,
+   "u": 0.5,
+   "v": 0.35352,
+   "y": 18.3125,
+   "dist": 36.621,
+   "incl": 10,
+   "giro": 10
+  },
+  {
+   "t": 11.662,
+   "u": 0.5,
+   "v": 0.29248,
+   "y": 18.3125,
+   "dist": 48.828,
+   "incl": 12,
+   "giro": 4
+  },
+  {
+   "t": 13.422,
+   "u": 0.5,
+   "v": 0.42676,
+   "y": 12.209,
+   "dist": 45.166,
+   "incl": 28,
+   "giro": -4
+  },
+  {
+   "t": 15.722,
+   "u": 0.5,
+   "v": 0.46338,
+   "y": 10.9883,
+   "dist": 40.283,
+   "incl": 32,
+   "giro": -8
+  },
+  {
+   "t": 16.622,
+   "u": 0.5,
+   "v": 0.54883,
+   "dist": 86,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 17.199,
+   "u": 0.5,
+   "v": 0.54883,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  }
+ ]
+}

@@ -1,0 +1,763 @@
+{
+ "sol": [
+  35,
+  50,
+  70
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 0.75,
+  "relleno": 0.7
+ },
+ "desenfoque": [
+  [
+   0,
+   16
+  ],
+  [
+   0.39,
+   8
+  ],
+  [
+   1.79,
+   4
+  ],
+  [
+   1.9,
+   3
+  ],
+  [
+   21.863,
+   3
+  ],
+  [
+   22.463,
+   7
+  ],
+  [
+   23.32,
+   15
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "anclas": {
+  "cima": [
+   0.36572,
+   0.44507,
+   45.7784
+  ],
+  "tunel": [
+   0.68311,
+   0.57324,
+   15.8711
+  ],
+  "zona_mapa": [
+   0.5,
+   0.51221,
+   0.3
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 23.32,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/T5_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T5.json",
+   "id": "zona",
+   "hondo": 18,
+   "sube0": 0.39,
+   "hunde": 21.863,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     1.5899999999999999,
+     "las Far Lands estiradas brotan del mapa"
+    ],
+    [
+     21.863,
+     "todo vuelve al mapa"
+    ]
+   ],
+   "estrella": "«Up on the WALL» → las Far Lands brotan del mapa, estiradas de norte a sur (desde arriba, a rayas) → principio 1"
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T5a.json",
+   "id": "arena",
+   "hondo": -14,
+   "sube0": 18.083,
+   "hunde": 21.563,
+   "hundeK": 0.6,
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     21.963,
+     1
+    ],
+    [
+     21.983,
+     0
+    ]
+   ],
+   "_horneados": [
+    [
+     18.083,
+     "la arena y la grava caen de los techos"
+    ],
+    [
+     19.383,
+     "siguen cayendo"
+    ],
+    [
+     20.683,
+     "montones en el piso"
+    ]
+   ],
+   "estrella": "«thousands of blocks of SAND and GRAVEL, all FALLING at the same time» → de todos los techos de los cañones cae arena y grava a la vez y se amontona → principio 3"
+  },
+  {
+   "tipo": "lluvia_mc",
+   "mundo": "zona",
+   "area": [
+    28,
+    36,
+    84,
+    92
+   ],
+   "y": [
+    44,
+    100
+   ],
+   "n": 12000,
+   "color": "#0b0c0f",
+   "op": [
+    [
+     1.12,
+     0
+    ],
+    [
+     1.62,
+     1
+    ],
+    [
+     8.636,
+     1
+    ],
+    [
+     9.136,
+     0
+    ]
+   ],
+   "semilla": 7,
+   "estrella": "«rain falls BLACK instead of blue» → la lluvia del juego cae negra sobre las Far Lands → principio 1"
+  },
+  {
+   "tipo": "lluvia_mc",
+   "mundo": "zona",
+   "area": [
+    34,
+    44,
+    84,
+    92
+   ],
+   "y": [
+    44,
+    96
+   ],
+   "n": 6000,
+   "nieve": true,
+   "vel": 1.8,
+   "op": [
+    [
+     8.636,
+     0
+    ],
+    [
+     9.136,
+     1
+    ],
+    [
+     11.236,
+     1
+    ],
+    [
+     11.836,
+     0
+    ]
+   ],
+   "semilla": 8,
+   "estrella": "«Snow never PILES UP» → cae nieve y el pasto sigue verde: nada se acumula → principio 3"
+  },
+  {
+   "tipo": "luz",
+   "u": 0.36877,
+   "v": 0.44812,
+   "dy": 45.7784,
+   "color": "#dfe6ff",
+   "dist": 140,
+   "decae": 0.6,
+   "intensidad": [
+    [
+     4.17,
+     0
+    ],
+    [
+     4.22,
+     14
+    ],
+    [
+     4.34,
+     0
+    ],
+    [
+     4.52,
+     0
+    ],
+    [
+     4.58,
+     10
+    ],
+    [
+     4.72,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.36877,
+   "v": 0.44812,
+   "dy": 67.751,
+   "color": "#dfe6ff",
+   "dist": 140,
+   "decae": 0.6,
+   "intensidad": [
+    [
+     4.17,
+     0
+    ],
+    [
+     4.22,
+     8.4
+    ],
+    [
+     4.34,
+     0
+    ],
+    [
+     4.52,
+     0
+    ],
+    [
+     4.58,
+     6.0
+    ],
+    [
+     4.72,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "particulas_mc",
+   "mundo": "zona",
+   "grupos": [
+    {
+     "clase": "humo",
+     "centro": [
+      42.5,
+      72.2,
+      55.5
+     ],
+     "radio": 0.5,
+     "alto": 0.6,
+     "t0": 4.27,
+     "dur": 0.1,
+     "n": 8,
+     "vida": 0.8,
+     "vel": 0.5,
+     "tam": 0.7,
+     "gris": 0.55,
+     "semilla": 3
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      42.5,
+      72.2,
+      55.5
+     ],
+     "radio": 0.4,
+     "alto": 0.5,
+     "t0": 7.38,
+     "dur": 0.1,
+     "n": 6,
+     "vida": 0.9,
+     "vel": 0.4,
+     "tam": 0.6,
+     "gris": 0.6,
+     "semilla": 4
+    }
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/flint_and_steel.png",
+   "en": [
+    42.5,
+    74.2,
+    55.5
+   ],
+   "tam": 2.2,
+   "flota": true,
+   "aparece": 7.3,
+   "op": [
+    [
+     7.2,
+     0
+    ],
+    [
+     7.3,
+     1
+    ],
+    [
+     8.235999999999999,
+     1
+    ],
+    [
+     8.636,
+     0
+    ]
+   ],
+   "estrella": "«It doesn't even start FIRES» → el pedernal del juego flota sobre la punta: nada arde → principio 1"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 93.27,
+   "z": 59.33,
+   "y": 22.38,
+   "rumbo": 73,
+   "nada": 0.25,
+   "fase": 2.289846137651522,
+   "aparece": 13.046,
+   "t0": 12.996,
+   "t1": 21.863,
+   "estrella": "«SQUID are everywhere» → calamares del juego aparecen nadando en todo el túnel inundado → principio 1",
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 97.97,
+   "z": 62.49,
+   "y": 22.07,
+   "rumbo": 235,
+   "nada": 0.25,
+   "fase": 4.143555918232107,
+   "aparece": 13.116,
+   "t0": 13.066,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 94.41,
+   "z": 65.72,
+   "y": 22.2,
+   "rumbo": 74,
+   "nada": 0.25,
+   "fase": 5.868242670896119,
+   "aparece": 13.186,
+   "t0": 13.136,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 92.31,
+   "z": 68.02,
+   "y": 21.81,
+   "rumbo": 295,
+   "nada": 0.25,
+   "fase": 4.912920767052482,
+   "aparece": 13.256,
+   "t0": 13.206,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 89.67,
+   "z": 71.47,
+   "y": 22.44,
+   "rumbo": 207,
+   "nada": 0.25,
+   "fase": 4.78725612949148,
+   "aparece": 13.326,
+   "t0": 13.276,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 89.79,
+   "z": 75.64,
+   "y": 22.85,
+   "rumbo": 338,
+   "nada": 0.25,
+   "fase": 3.053555498566209,
+   "aparece": 13.396,
+   "t0": 13.346,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 89.82,
+   "z": 79.09,
+   "y": 22.98,
+   "rumbo": 57,
+   "nada": 0.25,
+   "fase": 3.9651873896959393,
+   "aparece": 13.466,
+   "t0": 13.416,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 97.74,
+   "z": 82.16,
+   "y": 22.17,
+   "rumbo": 285,
+   "nada": 0.25,
+   "fase": 0.981144769913888,
+   "aparece": 13.536,
+   "t0": 13.486,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 95.27,
+   "z": 83.94,
+   "y": 21.29,
+   "rumbo": 42,
+   "nada": 0.25,
+   "fase": 2.4031121853339226,
+   "aparece": 13.606,
+   "t0": 13.556,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "calamar",
+   "x": 92.77,
+   "z": 87.75,
+   "y": 22.27,
+   "rumbo": 196,
+   "nada": 0.25,
+   "fase": 3.2468949718994367,
+   "aparece": 13.676,
+   "t0": 13.626,
+   "t1": 21.863,
+   "vuelve": "calamar: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "cielo_mc",
+   "dir": [
+    35,
+    50,
+    70
+   ],
+   "solTam": 46,
+   "nubesY": 95,
+   "nubesTam": 900,
+   "pixel": 7.3,
+   "viento": 0.0012,
+   "op": [
+    [
+     0.79,
+     0
+    ],
+    [
+     1.79,
+     0.35
+    ],
+    [
+     21.563,
+     0.35
+    ],
+    [
+     22.463,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#3e4552",
+    "abajo": "#8a919b",
+    "op": [
+     [
+      0.79,
+      0
+     ],
+     [
+      1.79,
+      1
+     ],
+     [
+      21.563,
+      1
+     ],
+     [
+      22.463,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#7d848e",
+    "densidad": [
+     [
+      0.39,
+      0
+     ],
+     [
+      1.5899999999999999,
+      0.006
+     ],
+     [
+      21.863,
+      0.006
+     ],
+     [
+      22.663,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.51221,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 0.44,
+   "u": 0.5,
+   "v": 0.51221,
+   "dist": 70,
+   "incl": 46,
+   "giro": -6
+  },
+  {
+   "t": 1.02,
+   "u": 0.42676,
+   "v": 0.51221,
+   "y": 30.5196,
+   "dist": 48.828,
+   "incl": 44,
+   "giro": -10
+  },
+  {
+   "t": 1.9,
+   "u": 0.41455,
+   "v": 0.47559,
+   "y": 31.7403,
+   "dist": 37.842,
+   "incl": 40,
+   "giro": 6
+  },
+  {
+   "t": 3.22,
+   "u": 0.40234,
+   "v": 0.46338,
+   "y": 31.7403,
+   "dist": 35.4,
+   "incl": 40,
+   "giro": 12
+  },
+  {
+   "t": 4.02,
+   "u": 0.36572,
+   "v": 0.44507,
+   "y": 43.337,
+   "dist": 31.738,
+   "incl": 40,
+   "giro": 16
+  },
+  {
+   "t": 6.14,
+   "u": 0.36572,
+   "v": 0.44507,
+   "y": 43.9473,
+   "dist": 24.414,
+   "incl": 40,
+   "giro": 20
+  },
+  {
+   "t": 7.94,
+   "u": 0.36572,
+   "v": 0.44507,
+   "y": 44.5577,
+   "dist": 12.207,
+   "incl": 36,
+   "giro": 18
+  },
+  {
+   "t": 9.656,
+   "u": 0.43896,
+   "v": 0.5,
+   "y": 40.2852,
+   "dist": 12.207,
+   "incl": 30,
+   "giro": -10
+  },
+  {
+   "t": 10.476,
+   "u": 0.46338,
+   "v": 0.53662,
+   "y": 37.8438,
+   "dist": 15.869,
+   "incl": 34,
+   "giro": -18
+  },
+  {
+   "t": 11.236,
+   "u": 0.68311,
+   "v": 0.69531,
+   "y": 18.3125,
+   "dist": 18.311,
+   "incl": 24,
+   "giro": -6
+  },
+  {
+   "t": 12.296,
+   "u": 0.68311,
+   "v": 0.63428,
+   "y": 14.9556,
+   "dist": 5.493,
+   "incl": 6,
+   "giro": -2
+  },
+  {
+   "t": 13.396,
+   "u": 0.68311,
+   "v": 0.57324,
+   "y": 14.5284,
+   "dist": 6.104,
+   "incl": 8,
+   "giro": 4
+  },
+  {
+   "t": 14.876,
+   "u": 0.68311,
+   "v": 0.51221,
+   "y": 14.5284,
+   "dist": 7.324,
+   "incl": 10,
+   "giro": -6
+  },
+  {
+   "t": 17.163,
+   "u": 0.53662,
+   "v": 0.51221,
+   "y": 20.754,
+   "dist": 51.27,
+   "incl": 20,
+   "giro": -8
+  },
+  {
+   "t": 17.983,
+   "u": 0.4054,
+   "v": 0.62207,
+   "y": 29.2989,
+   "dist": 9.766,
+   "incl": 6,
+   "giro": 0
+  },
+  {
+   "t": 20.123,
+   "u": 0.4054,
+   "v": 0.58545,
+   "y": 29.2989,
+   "dist": 7.935,
+   "incl": 5,
+   "giro": 0
+  },
+  {
+   "t": 20.663,
+   "u": 0.4054,
+   "v": 0.69531,
+   "y": 29.6041,
+   "dist": 15.869,
+   "incl": 8,
+   "giro": 0
+  },
+  {
+   "t": 21.413,
+   "u": 0.4054,
+   "v": 0.79297,
+   "y": 30.5196,
+   "dist": 18.311,
+   "incl": 14,
+   "giro": 0
+  },
+  {
+   "t": 21.713,
+   "u": 0.46338,
+   "v": 0.53662,
+   "y": 35.4024,
+   "dist": 37.842,
+   "incl": 50,
+   "giro": -6
+  },
+  {
+   "t": 22.463,
+   "u": 0.5,
+   "v": 0.51221,
+   "dist": 84,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 23.32,
+   "u": 0.5,
+   "v": 0.51221,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  }
+ ]
+}

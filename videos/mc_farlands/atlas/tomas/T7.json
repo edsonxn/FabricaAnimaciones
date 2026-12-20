@@ -1,0 +1,876 @@
+{
+ "sol": [
+  35,
+  50,
+  70
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 1.1,
+  "relleno": 0.6
+ },
+ "desenfoque": [
+  [
+   0,
+   16
+  ],
+  [
+   0.35,
+   8
+  ],
+  [
+   1.75,
+   4
+  ],
+  [
+   1.72,
+   3
+  ],
+  [
+   32.809,
+   3
+  ],
+  [
+   33.409,
+   7
+  ],
+  [
+   34.329,
+   15
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "noche": [
+  [
+   16.427999999999997,
+   0
+  ],
+  [
+   16.759,
+   0.9
+  ],
+  [
+   16.99,
+   0
+  ],
+  [
+   17.222,
+   0.9
+  ],
+  [
+   17.453,
+   0
+  ],
+  [
+   17.684,
+   0.9
+  ],
+  [
+   17.916,
+   0
+  ],
+  [
+   18.147,
+   0.9
+  ],
+  [
+   18.378,
+   0
+  ],
+  [
+   18.609,
+   0.9
+  ],
+  [
+   18.84,
+   0
+  ],
+  [
+   19.072,
+   0.9
+  ],
+  [
+   19.303,
+   0
+  ],
+  [
+   19.534,
+   0.9
+  ],
+  [
+   19.766,
+   0
+  ],
+  [
+   19.997,
+   0.9
+  ],
+  [
+   20.228,
+   0
+  ]
+ ],
+ "estrella": [
+  "«around EIGHT HUNDRED HOURS» → el día y la noche giran ocho veces y los retoños crecen hasta árboles mientras caminan (horneado) → principio 3",
+  "«episode after EPISODE» → un poste con antorcha brota cada 8 bloques, del este al oeste (horneado) → principio 2"
+ ],
+ "anclas": {
+  "steve": [
+   0.77771,
+   0.52014,
+   9.7676
+  ],
+  "wolfie": [
+   0.65564,
+   0.56409,
+   9.1573
+  ],
+  "zona_mapa": [
+   0.5,
+   0.51221,
+   0.3
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 34.329,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/T7_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T7.json",
+   "id": "zona",
+   "hondo": 16,
+   "sube0": 0.35,
+   "hunde": 32.809,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     1.5499999999999998,
+     "el mundo del let's play brota"
+    ],
+    [
+     1.22,
+     "la casa y el huerto"
+    ],
+    [
+     16.528,
+     "retoños"
+    ],
+    [
+     18.328,
+     "los retoños se vuelven árboles"
+    ],
+    [
+     23.909,
+     "un poste por episodio"
+    ],
+    [
+     25.209,
+     "postes hasta el oeste"
+    ],
+    [
+     32.809,
+     "vuelve al mapa"
+    ]
+   ],
+   "estrella": "«just a NORMAL let's play» → brota la casita con su huerto, el mundo de cualquier serie → principio 1"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 109.5,
+   "camina": [
+    [
+     0,
+     109.5,
+     63.4
+    ],
+    [
+     2.3200000000000003,
+     109.5,
+     63.4
+    ],
+    [
+     3.4200000000000004,
+     109.5,
+     67.2
+    ],
+    [
+     6.48,
+     109.5,
+     67.3
+    ],
+    [
+     7.08,
+     109.5,
+     70.5
+    ],
+    [
+     12.428,
+     92.5,
+     70.5
+    ],
+    [
+     14.288,
+     92.5,
+     70.5
+    ],
+    [
+     16.528,
+     84,
+     70.5
+    ],
+    [
+     20.228,
+     30,
+     70.5
+    ],
+    [
+     22.849,
+     24,
+     70.5
+    ],
+    [
+     29.449,
+     12.5,
+     70.5
+    ]
+   ],
+   "giraDesde": 6.180000000000001,
+   "t0": 2.2700000000000005,
+   "t1": 32.909,
+   "mira": [
+    4.7,
+    5.7
+   ],
+   "estrella": "«He would WALK WEST» → Steve sale de su casa por el camino hacia el oeste → principio 2",
+   "vuelve": "steve: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "lobo",
+   "x": 89.5,
+   "z": 74.5,
+   "rumbo": 20,
+   "t0": -1,
+   "t1": 13.688,
+   "mira": [
+    12.508000000000001,
+    13.688
+   ],
+   "vuelve": "lobo: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "lobo_manso",
+   "nombre": "Wolfie",
+   "nombreTam": 0.04,
+   "t0": 13.668000000000001,
+   "t1": 32.909,
+   "rumbo": 20,
+   "camina": [
+    [
+     13.688,
+     89.5,
+     74.5
+    ],
+    [
+     14.388,
+     89.5,
+     74.5
+    ],
+    [
+     14.888,
+     90.4,
+     69.2
+    ],
+    [
+     16.528,
+     82.2,
+     69.2
+    ],
+    [
+     20.228,
+     28.2,
+     69.2
+    ],
+    [
+     22.849,
+     22.2,
+     69.2
+    ],
+    [
+     29.449,
+     10.7,
+     69.2
+    ]
+   ],
+   "estrella": "«His wolf, WOLFIE» → el lobo salvaje se vuelve manso, con collar y su nombre encima → principio 3",
+   "vuelve": "lobo_manso: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/bone.png",
+   "en": [
+    90.8,
+    14.5,
+    74.0
+   ],
+   "tam": 2.0,
+   "flota": true,
+   "aparece": 13.008000000000001,
+   "op": [
+    [
+     12.908000000000001,
+     0
+    ],
+    [
+     13.008000000000001,
+     1
+    ],
+    [
+     13.588000000000001,
+     1
+    ],
+    [
+     13.788,
+     0
+    ]
+   ],
+   "estrella": "«His WOLF» → el hueso del juego para domarlo → principio 1"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "corazon",
+     "centro": [
+      88.3,
+      14,
+      74.9
+     ],
+     "radio": 1.0,
+     "t0": 13.588000000000001,
+     "dur": 0.7,
+     "n": 8,
+     "semilla": 5
+    }
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    17.26,
+    13.55,
+    70.2
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 27.349,
+   "op": [
+    [
+     27.299,
+     0
+    ],
+    [
+     27.349,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ],
+   "estrella": "«turned every STEP into MONEY for charity» → cada paso de Steve deja una pepita de oro en el camino → principio 1"
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    16.84,
+    13.55,
+    70.8
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 27.592,
+   "op": [
+    [
+     27.541999999999998,
+     0
+    ],
+    [
+     27.592,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    16.41,
+    13.55,
+    70.2
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 27.835,
+   "op": [
+    [
+     27.785,
+     0
+    ],
+    [
+     27.835,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    15.99,
+    13.55,
+    70.8
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 28.078,
+   "op": [
+    [
+     28.028,
+     0
+    ],
+    [
+     28.078,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    15.57,
+    13.55,
+    70.2
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 28.32,
+   "op": [
+    [
+     28.27,
+     0
+    ],
+    [
+     28.32,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    15.14,
+    13.55,
+    70.8
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 28.563,
+   "op": [
+    [
+     28.512999999999998,
+     0
+    ],
+    [
+     28.563,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    14.72,
+    13.55,
+    70.2
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 28.806,
+   "op": [
+    [
+     28.756,
+     0
+    ],
+    [
+     28.806,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/gold_nugget.png",
+   "en": [
+    14.3,
+    13.55,
+    70.8
+   ],
+   "tam": 1.8,
+   "flota": true,
+   "aparece": 29.049,
+   "op": [
+    [
+     28.999,
+     0
+    ],
+    [
+     29.049,
+     1
+    ],
+    [
+     32.608999999999995,
+     1
+    ],
+    [
+     32.809,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "cielo_mc",
+   "dir": [
+    35,
+    50,
+    70
+   ],
+   "solTam": 46,
+   "nubesY": 95,
+   "nubesTam": 900,
+   "pixel": 7.3,
+   "viento": 0.0012,
+   "op": [
+    [
+     0.75,
+     0
+    ],
+    [
+     1.75,
+     1
+    ],
+    [
+     32.509,
+     1
+    ],
+    [
+     33.409,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#6f8fd0",
+    "abajo": "#c9d8e6",
+    "op": [
+     [
+      0.75,
+      0
+     ],
+     [
+      1.75,
+      1
+     ],
+     [
+      32.509,
+      1
+     ],
+     [
+      33.409,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#c4d2de",
+    "densidad": [
+     [
+      0.35,
+      0
+     ],
+     [
+      1.5499999999999998,
+      0.004
+     ],
+     [
+      32.809,
+      0.004
+     ],
+     [
+      33.608999999999995,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.51221,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 0.4,
+   "u": 0.75635,
+   "v": 0.5,
+   "dist": 52,
+   "incl": 42,
+   "giro": -6
+  },
+  {
+   "t": 1.72,
+   "u": 0.77466,
+   "v": 0.5,
+   "y": 8.5469,
+   "dist": 12.207,
+   "incl": 18,
+   "giro": 14
+  },
+  {
+   "t": 3.66,
+   "u": 0.77771,
+   "v": 0.51526,
+   "y": 8.5469,
+   "dist": 5.493,
+   "incl": 12,
+   "giro": -12
+  },
+  {
+   "t": 5.3,
+   "u": 0.77771,
+   "v": 0.52014,
+   "y": 8.7911,
+   "dist": 3.967,
+   "incl": 6,
+   "giro": 18
+  },
+  {
+   "t": 6.74,
+   "u": 0.74414,
+   "v": 0.53662,
+   "y": 8.5469,
+   "dist": 13.428,
+   "incl": 28,
+   "giro": 30
+  },
+  {
+   "t": 8.58,
+   "u": 0.62207,
+   "v": 0.53662,
+   "y": 7.9366,
+   "dist": 36.621,
+   "incl": 30,
+   "giro": 20
+  },
+  {
+   "t": 10.9,
+   "u": 0.70836,
+   "v": 0.53967,
+   "y": 8.5469,
+   "dist": 7.324,
+   "incl": 10,
+   "giro": 26
+  },
+  {
+   "t": 11.668,
+   "u": 0.66174,
+   "v": 0.56104,
+   "y": 8.4249,
+   "dist": 6.714,
+   "incl": 18,
+   "giro": 14
+  },
+  {
+   "t": 13.888,
+   "u": 0.66174,
+   "v": 0.56104,
+   "y": 8.2417,
+   "dist": 5.188,
+   "incl": 12,
+   "giro": -6
+  },
+  {
+   "t": 15.788,
+   "u": 0.63428,
+   "v": 0.54272,
+   "y": 7.9366,
+   "dist": 12.207,
+   "incl": 20,
+   "giro": 24
+  },
+  {
+   "t": 18.268,
+   "u": 0.46338,
+   "v": 0.53662,
+   "y": 7.9366,
+   "dist": 39.062,
+   "incl": 34,
+   "giro": 10
+  },
+  {
+   "t": 20.228,
+   "u": 0.35352,
+   "v": 0.53662,
+   "y": 7.9366,
+   "dist": 36.621,
+   "incl": 30,
+   "giro": 4
+  },
+  {
+   "t": 22.068,
+   "u": 0.28027,
+   "v": 0.53967,
+   "y": 8.5469,
+   "dist": 12.207,
+   "incl": 48,
+   "giro": 20
+  },
+  {
+   "t": 23.909,
+   "u": 0.28027,
+   "v": 0.53662,
+   "y": 8.8521,
+   "dist": 18.311,
+   "incl": 64,
+   "giro": 20
+  },
+  {
+   "t": 26.809,
+   "u": 0.23145,
+   "v": 0.53662,
+   "y": 8.8521,
+   "dist": 15.869,
+   "incl": 38,
+   "giro": 24
+  },
+  {
+   "t": 27.349,
+   "u": 0.2019,
+   "v": 0.53967,
+   "y": 8.5469,
+   "dist": 6.714,
+   "incl": 16,
+   "giro": 22
+  },
+  {
+   "t": 29.449,
+   "u": 0.18992,
+   "v": 0.53967,
+   "y": 8.5469,
+   "dist": 7.935,
+   "incl": 20,
+   "giro": 16
+  },
+  {
+   "t": 31.789,
+   "u": 0.41455,
+   "v": 0.53662,
+   "y": 7.9366,
+   "dist": 54.932,
+   "incl": 40,
+   "giro": 6
+  },
+  {
+   "t": 33.409,
+   "u": 0.5,
+   "v": 0.51221,
+   "dist": 86,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 34.329,
+   "u": 0.5,
+   "v": 0.51221,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  }
+ ]
+}

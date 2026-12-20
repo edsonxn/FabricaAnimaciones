@@ -1,0 +1,565 @@
+{
+ "sol": [
+  35,
+  50,
+  70
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 1.1,
+  "relleno": 0.6
+ },
+ "desenfoque": [
+  [
+   0,
+   16
+  ],
+  [
+   0.44,
+   8
+  ],
+  [
+   1.8399999999999999,
+   4
+  ],
+  [
+   0.86,
+   3
+  ],
+  [
+   26.762,
+   3
+  ],
+  [
+   27.362000000000002,
+   7
+  ],
+  [
+   28.229,
+   15
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "noche": [
+  [
+   4.72,
+   0
+  ],
+  [
+   5.22,
+   0.93
+  ],
+  [
+   7.194,
+   0.93
+  ],
+  [
+   7.994,
+   0
+  ]
+ ],
+ "estrella": [
+  "«the LIGHT stops working» → se encienden antorchas y aun así todo se queda a oscuras (horneado) → principio 3",
+  "«The Nether is EIGHT TIMES smaller» → una alfombra de 8×8 parcelas del mundo normal se encoge a una sola parcela de netherrack (horneado) → principio 3",
+  "«takes you STRAIGHT to the Far Lands» → la cámara cruza el portal y del otro lado está la pared (horneado) → principio 4",
+  "«and the game CRASHES» → la pantalla tiembla y todo cae de golpe al mapa (horneado) → principio 4"
+ ],
+ "anclas": {
+  "steve": [
+   0.31689,
+   0.70752,
+   9.1573
+  ],
+  "farther": [
+   0.5,
+   0.35352,
+   30.5196
+  ],
+  "portal": [
+   0.77466,
+   0.76855,
+   11.5987
+  ],
+  "zona_mapa": [
+   0.59766,
+   0.62207,
+   0.3
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 28.229,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/T6_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T6.json",
+   "id": "zona",
+   "hondo": 16,
+   "sube0": 0.44,
+   "hunde": 26.762,
+   "hundeK": 0.01,
+   "_horneados": [
+    [
+     1.24,
+     "la llanura de 32 millones brota"
+    ],
+    [
+     4.42,
+     "antorchas"
+    ],
+    [
+     5.934,
+     "las Farther Lands brotan del centro"
+    ],
+    [
+     7.134,
+     "llegan a los lados"
+    ],
+    [
+     14.482,
+     "la alfombra del mundo normal: 8×8 parcelas"
+    ],
+    [
+     16.622,
+     "se encoge a una parcela de netherrack"
+    ],
+    [
+     17.562,
+     "el mar de lava del Nether"
+    ],
+    [
+     18.122,
+     "portal 1"
+    ],
+    [
+     22.682,
+     "portal 2"
+    ],
+    [
+     26.762,
+     "el juego truena: todo cae de golpe al mapa"
+    ]
+   ],
+   "estrella": "«one BILLION blocks out… even more STRETCHED» → una segunda pared con los rasgos tres veces más grandes brota del centro hacia los lados → principio 2"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 34.5,
+   "camina": [
+    [
+     0.44,
+     34.5,
+     116.5
+    ],
+    [
+     2.2399999999999998,
+     34.5,
+     98.5
+    ]
+   ],
+   "yk": [
+    [
+     2.34,
+     12
+    ],
+    [
+     2.59,
+     11.6
+    ],
+    [
+     3.6399999999999997,
+     -2
+    ]
+   ],
+   "t0": 0.39,
+   "t1": 3.7399999999999998,
+   "aparece": 0.44,
+   "estrella": "«blocks STOP EXISTING» → Steve cae a través del suelo: los bloques se ven pero ya no están → principio 3",
+   "vuelve": "steve: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "creeper",
+   "x": 46.5,
+   "z": 95.5,
+   "rumbo": -120,
+   "materializa": [
+    3.04,
+    3.46
+   ],
+   "disuelve": [
+    3.9,
+    4.4
+   ],
+   "t0": 2.99,
+   "t1": 4.5,
+   "estrella": "«NO MOBS spawn» → un creeper empieza a aparecer y se deshace antes de existir → principio 3",
+   "vuelve": "creeper: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "temblor_mc",
+   "t0": 25.912,
+   "dur": 0.9,
+   "amp": 0.9,
+   "semilla": 6
+  },
+  {
+   "tipo": "cartel_mc",
+   "en": [
+    60,
+    13,
+    50
+   ],
+   "tam": 7,
+   "giro": 0,
+   "aparece": 10.954,
+   "lineas": [
+    "",
+    "Farther Lands",
+    "",
+    ""
+   ],
+   "op": [
+    [
+     10.854000000000001,
+     0
+    ],
+    [
+     10.954,
+     1
+    ],
+    [
+     14.282,
+     1
+    ],
+    [
+     14.581999999999999,
+     0
+    ]
+   ],
+   "estrella": "«Players call it the FARTHER LANDS» → un letrero del juego brota al pie de la segunda pared → principio 1"
+  },
+  {
+   "tipo": "cielo_mc",
+   "dir": [
+    35,
+    50,
+    70
+   ],
+   "solTam": 46,
+   "nubesY": 95,
+   "nubesTam": 900,
+   "pixel": 7.3,
+   "viento": 0.0012,
+   "op": [
+    [
+     0.8400000000000001,
+     0
+    ],
+    [
+     1.8399999999999999,
+     1
+    ],
+    [
+     26.662,
+     1
+    ],
+    [
+     27.262,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#6f8fd0",
+    "abajo": "#c9d8e6",
+    "op": [
+     [
+      0.8400000000000001,
+      0
+     ],
+     [
+      1.8399999999999999,
+      1
+     ],
+     [
+      26.662,
+      1
+     ],
+     [
+      27.262,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#c4d2de",
+    "color2": "#5a1e14",
+    "mezcla": [
+     [
+      14.482,
+      0
+     ],
+     [
+      18.162000000000003,
+      0.8
+     ]
+    ],
+    "densidad": [
+     [
+      0.44,
+      0
+     ],
+     [
+      1.64,
+      0.004
+     ],
+     [
+      26.762,
+      0.004
+     ],
+     [
+      27.362000000000002,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.57324,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 0.64,
+   "u": 0.31689,
+   "v": 0.74414,
+   "dist": 60,
+   "incl": 40,
+   "giro": -6
+  },
+  {
+   "t": 1.38,
+   "u": 0.31995,
+   "v": 0.74414,
+   "y": 7.9366,
+   "dist": 8.545,
+   "incl": 14,
+   "giro": 10
+  },
+  {
+   "t": 2.34,
+   "u": 0.31995,
+   "v": 0.70752,
+   "y": 7.3262,
+   "dist": 5.493,
+   "incl": 18,
+   "giro": 14
+  },
+  {
+   "t": 3.04,
+   "u": 0.39319,
+   "v": 0.69226,
+   "y": 7.9366,
+   "dist": 3.967,
+   "incl": 12,
+   "giro": 22
+  },
+  {
+   "t": 4.14,
+   "u": 0.39014,
+   "v": 0.69531,
+   "y": 7.9366,
+   "dist": 4.883,
+   "incl": 14,
+   "giro": 26
+  },
+  {
+   "t": 4.72,
+   "u": 0.31689,
+   "v": 0.73193,
+   "y": 7.3262,
+   "dist": 20.752,
+   "incl": 26,
+   "giro": 8
+  },
+  {
+   "t": 6.02,
+   "u": 0.31689,
+   "v": 0.70752,
+   "y": 7.3262,
+   "dist": 18.311,
+   "incl": 30,
+   "giro": 4
+  },
+  {
+   "t": 6.874,
+   "u": 0.5,
+   "v": 0.41455,
+   "y": 18.3125,
+   "dist": 58.594,
+   "incl": 32,
+   "giro": 0
+  },
+  {
+   "t": 10.154,
+   "u": 0.5,
+   "v": 0.37793,
+   "y": 21.9747,
+   "dist": 58.594,
+   "incl": 22,
+   "giro": -6
+  },
+  {
+   "t": 10.954,
+   "u": 0.47559,
+   "v": 0.41455,
+   "y": 9.1573,
+   "dist": 18.311,
+   "incl": 12,
+   "giro": -6
+  },
+  {
+   "t": 12.874,
+   "u": 0.54883,
+   "v": 0.35352,
+   "y": 21.9747,
+   "dist": 42.725,
+   "incl": -8,
+   "giro": 10
+  },
+  {
+   "t": 14.582,
+   "u": 0.69531,
+   "v": 0.6709,
+   "y": 8.5469,
+   "dist": 42.725,
+   "incl": 44,
+   "giro": -6
+  },
+  {
+   "t": 16.122,
+   "u": 0.69531,
+   "v": 0.65869,
+   "y": 9.7676,
+   "dist": 42.725,
+   "incl": 58,
+   "giro": -6
+  },
+  {
+   "t": 17.322,
+   "u": 0.68311,
+   "v": 0.64648,
+   "y": 9.7676,
+   "dist": 46.387,
+   "incl": 58,
+   "giro": -6
+  },
+  {
+   "t": 17.712,
+   "u": 0.57324,
+   "v": 0.53662,
+   "y": 10.378,
+   "dist": 18.311,
+   "incl": 50,
+   "giro": -8
+  },
+  {
+   "t": 18.142,
+   "u": 0.57019,
+   "v": 0.53357,
+   "y": 10.378,
+   "dist": 17.09,
+   "incl": 48,
+   "giro": -8
+  },
+  {
+   "t": 18.522,
+   "u": 0.65259,
+   "v": 0.62207,
+   "y": 9.1573,
+   "dist": 18.311,
+   "incl": 12,
+   "giro": 12
+  },
+  {
+   "t": 19.642,
+   "u": 0.65259,
+   "v": 0.5,
+   "y": 9.1573,
+   "dist": 14.648,
+   "incl": 4,
+   "giro": 0
+  },
+  {
+   "t": 22.202,
+   "u": 0.65259,
+   "v": 0.23145,
+   "y": 21.9747,
+   "dist": 20.752,
+   "incl": -8,
+   "giro": 0
+  },
+  {
+   "t": 22.982,
+   "u": 0.77466,
+   "v": 0.76855,
+   "y": 9.1573,
+   "dist": 14.648,
+   "incl": 14,
+   "giro": -14
+  },
+  {
+   "t": 25.082,
+   "u": 0.77466,
+   "v": 0.76855,
+   "y": 9.1573,
+   "dist": 9.155,
+   "incl": 8,
+   "giro": -8
+  },
+  {
+   "t": 26.362,
+   "u": 0.77466,
+   "v": 0.76855,
+   "y": 9.1573,
+   "dist": 10.376,
+   "incl": 14,
+   "giro": -8
+  },
+  {
+   "t": 27.362,
+   "u": 0.59766,
+   "v": 0.62207,
+   "dist": 86,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 28.229,
+   "u": 0.59766,
+   "v": 0.62207,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  }
+ ]
+}

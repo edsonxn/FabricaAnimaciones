@@ -1269,6 +1269,32 @@ Creeper › Development; mecha de 1,5 s = 30 ticks, › Behavior). Voz David (`q
 
 Tiempo medido: B (27,4 s) = 822 cuadros en 42 s; A en ~10 s.
 
+### 11.4 Lo que sumó `mc_farlands` (Far Lands, 19-dic-2026; Gavilán)
+Mundos por toma en `videos/mc_farlands/atlas/mundos.py` (generador propio de Far Lands por densidad 3D con `ruido3`: columnas
+estiradas en un eje = la pared; `pared_lejana()`/`pon_pared()` = pared sin interior macizo) y tomas en `tomas.py` (un `def Tn()`
+por toma, cámara con `Toma.cam(t, x, z, y, dist, incl, giro)` y `Toma.alto(...)`, siempre norte arriba y giro ≤ 35°).
+- **Capa `voxel`:** `desfase` (s que se retrasa el reloj de la capa), `popAdelanto` (uPop0), `hondoHunde` (cuánto se hunde,
+  distinto de `hondo`, lo que sube), `mueve: {x|y|z: claves en bloques}` (la capa entera se desliza: la pared de T8a se va
+  53 cuatrillones al norte). `hondo` NEGATIVO = la capa CAE desde arriba (el Stack de T2).
+- **Piezas nuevas:** `lluvia_mc` (lluvia o `nieve` con su textura, `area`/`y`/`n`; la negra de las Far Lands = `color`
+  oscuro y n ≥ 10 000 en un área chica, si no, no se ve), `cartel_mc` (el letrero de roble con texto en la fuente del juego;
+  `revela` = una línea por palabra de la voz), `ente_mc` con `yk` (claves de altura: cae, sube), `nombre` (nametag del juego,
+  se ve a través de los bloques como en el juego), modelos `lobo`, `lobo_manso`, `calamar` (con `nada`/`fase`); partículas
+  `corazon` (domar) y `chispa` (fuegos artificiales del juego: `centro`, `t0`, `colores`); bloque `lava` en `bloques.py`.
+- **TRAMPA (costó 2 tomas): piezas «pop» en una capa con `hunde`.** Un bloque que solo brota con `pop` lleva `sube` =
+  −NUNCA/4; el hundimiento escalonado hacía `(aT.x − sube0)·hundeK` ≈ −1e7 y el bloque moría desde el segundo 0 (el muro
+  entero de T2 y la pared de T6 invisibles, sin error). Arreglado en `MC_VERT`: esas piezas se hunden en `hunde`, sin escalón.
+  Si un muro «no sale», probar la capa sola sin `hunde` antes de sospechar de la carga.
+- **TRAMPA: el .bin explota sin cullface.** Dos bloques vecinos solo se tapan si tienen el MISMO `sube`, `pop` y `fuera` (o
+  ambos `fuera` = NUNCA): un `sube` distinto por bloque deja todas las caras (T8a: 104 MB con 43 k bloques). Cuantizar los
+  tiempos por chunk (`x // 8 * 8`) o por grupo (`ZonaGrande`: la pared brota en bloques de 16×16) → 50 MB. `pon_pared()` quita
+  el interior macizo. Límite práctico ~150 MB por capa.
+- **Cámara en las Far Lands:** el terreno llega a y 70; con la mira en la cima y `dist` < 40 la cámara queda pegada a una
+  ladera (cuadro de pasto + cielo). Para leer los cañones a rayas: `dist` 50-80, `incl` 36-44. Al pie de una pared, nunca
+  `incl` negativa (la cámara se entierra: cuadro negro) y despejar árboles y cascadas del claro (`CLARO`, `SIN_CASC`).
+- **Revisión:** hoja de cuadros cada ~1,5 s (`render.py --cuadros`) + `chequeo.py` + `repetidos.py`; `_horneados` en cada capa
+  voxel para que `chequeo.py` vea lo que cambia dentro de la malla.
+
 ## 12. ADAPTACIÓN A OTRO JUEGO: ELDEN RING (Runa Caída) — base común en `videos/_kit_atlas3d/mapas/er/` (16-dic-2026)
 Videos previos con el kit (sus FORMAS no se repiten, §R58): `er_lugares_pisaste` (8 tomas, 4-dic) y `er_midra_atrocidades`
 (5 tomas, 170 s = 13 %, 10-dic; antes del piso del 20 %). Mecanismo para copiar: `tomas.py` (F/E/W, `toma()` con paso a local,

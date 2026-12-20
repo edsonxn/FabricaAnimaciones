@@ -1,0 +1,566 @@
+{
+ "sol": [
+  60,
+  14,
+  40
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 1.0,
+  "relleno": 0.6
+ },
+ "desenfoque": [
+  [
+   0,
+   16
+  ],
+  [
+   0.35,
+   8
+  ],
+  [
+   1.75,
+   4
+  ],
+  [
+   8.53,
+   4
+  ],
+  [
+   9.129999999999999,
+   7
+  ],
+  [
+   10.74,
+   15
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "anclas": {
+  "pared": [
+   0.3291,
+   0.56409,
+   24.4161
+  ],
+  "zona_mapa": [
+   0.56104,
+   0.56104,
+   0.3
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 10.74,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/T11_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T11.json",
+   "id": "zona",
+   "hondo": 16,
+   "sube0": 0.35,
+   "hunde": 8.53,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     1.35,
+     "el mundo carga hacia el oeste"
+    ],
+    [
+     2.75,
+     "llega al borde"
+    ],
+    [
+     4.1,
+     "la pared sube bloque a bloque"
+    ],
+    [
+     7.17,
+     "se prende la antorcha al pie"
+    ],
+    [
+     8.53,
+     "vuelve al mapa"
+    ]
+   ],
+   "estrella": "«the WALL is still STANDING» → la pared de las Far Lands sube bloque a bloque al final del camino, al atardecer → principio 2"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "brillo",
+     "centro": [
+      100.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 6.36,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 50,
+     "estrella": "«WAITING for the next one to WALK there» → pisadas de luz del juego recorren el camino vacío hasta la pared → principio 4"
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      96.5,
+      13.1,
+      75.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 6.492,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 51
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      92.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 6.624,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 52
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      88.5,
+      13.1,
+      75.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 6.756,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 53
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      84.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 6.888,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 54
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      80.5,
+      13.1,
+      75.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.02,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 55
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      76.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.152,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 56
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      72.5,
+      13.1,
+      75.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.284,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 57
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      68.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.416,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 58
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      64.5,
+      13.1,
+      75.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.548,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 59
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      60.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.68,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 60
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      56.5,
+      13.1,
+      75.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.812,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 61
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      52.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 7.944,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 62
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      48.5,
+      13.1,
+      75.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 8.076,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 63
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      44.5,
+      13.1,
+      74.0
+     ],
+     "radio": 0.35,
+     "alto": 0.3,
+     "t0": 8.208,
+     "dur": 0.3,
+     "n": 24,
+     "vida": 1.9,
+     "vel": 0.25,
+     "tamK": 6,
+     "semilla": 64
+    },
+    {
+     "clase": "luciernaga",
+     "area": [
+      42,
+      60,
+      90,
+      90,
+      0
+     ],
+     "desde": 1,
+     "altoR": 3,
+     "t0": 4.1,
+     "t1": 8.53,
+     "n": 60
+    }
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.36877,
+   "v": 0.57629,
+   "dy": 8.3638,
+   "color": "#ffb25a",
+   "dist": 9,
+   "decae": 1.5,
+   "intensidad": [
+    [
+     7.17,
+     0
+    ],
+    [
+     7.37,
+     2.4
+    ],
+    [
+     8.53,
+     2.4
+    ],
+    [
+     8.729999999999999,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "cielo_mc",
+   "dir": [
+    60,
+    14,
+    40
+   ],
+   "solTam": 60,
+   "nubesY": 95,
+   "nubesTam": 900,
+   "pixel": 7.3,
+   "viento": 0.0012,
+   "op": [
+    [
+     0.75,
+     0
+    ],
+    [
+     1.75,
+     1
+    ],
+    [
+     8.229999999999999,
+     1
+    ],
+    [
+     9.129999999999999,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#4b5a92",
+    "abajo": "#f2a35c",
+    "op": [
+     [
+      0.75,
+      0
+     ],
+     [
+      1.75,
+      1
+     ],
+     [
+      8.229999999999999,
+      1
+     ],
+     [
+      9.129999999999999,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#e6a874",
+    "densidad": [
+     [
+      0.35,
+      0
+     ],
+     [
+      1.5499999999999998,
+      0.004
+     ],
+     [
+      8.53,
+      0.004
+     ],
+     [
+      9.33,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.56104,
+   "v": 0.56104,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 0.4,
+   "u": 0.6709,
+   "v": 0.56104,
+   "dist": 70,
+   "incl": 46,
+   "giro": -6
+  },
+  {
+   "t": 0.82,
+   "u": 0.62207,
+   "v": 0.56409,
+   "y": 9.7676,
+   "dist": 39.062,
+   "incl": 26,
+   "giro": 20
+  },
+  {
+   "t": 3.56,
+   "u": 0.48779,
+   "v": 0.56409,
+   "y": 10.9883,
+   "dist": 43.945,
+   "incl": 24,
+   "giro": 26
+  },
+  {
+   "t": 4.2,
+   "u": 0.39014,
+   "v": 0.56409,
+   "y": 18.3125,
+   "dist": 46.387,
+   "incl": 20,
+   "giro": 30
+  },
+  {
+   "t": 5.44,
+   "u": 0.37793,
+   "v": 0.56409,
+   "y": 20.754,
+   "dist": 42.725,
+   "incl": 18,
+   "giro": 32
+  },
+  {
+   "t": 6.36,
+   "u": 0.63428,
+   "v": 0.56409,
+   "y": 9.1573,
+   "dist": 14.648,
+   "incl": 50,
+   "giro": 20
+  },
+  {
+   "t": 8.18,
+   "u": 0.45117,
+   "v": 0.56409,
+   "y": 10.378,
+   "dist": 19.531,
+   "incl": 40,
+   "giro": 26
+  },
+  {
+   "t": 9.13,
+   "u": 0.56104,
+   "v": 0.56104,
+   "dist": 86,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 10.74,
+   "u": 0.56104,
+   "v": 0.56104,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  }
+ ]
+}

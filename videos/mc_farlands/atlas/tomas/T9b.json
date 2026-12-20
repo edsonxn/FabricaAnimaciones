@@ -1,0 +1,687 @@
+{
+ "sol": [
+  35,
+  50,
+  70
+ ],
+ "fondo": "#2b2a26",
+ "ambientacion": {
+  "sol": 1.1,
+  "relleno": 0.6
+ },
+ "desenfoque": [
+  [
+   0,
+   16
+  ],
+  [
+   0.35,
+   8
+  ],
+  [
+   1.75,
+   4
+  ],
+  [
+   1.52,
+   3
+  ],
+  [
+   29.562,
+   3
+  ],
+  [
+   30.162000000000003,
+   7
+  ],
+  [
+   30.793,
+   15
+  ]
+ ],
+ "focoRango": 0.2,
+ "nearAuto": true,
+ "anclas": {
+  "steve": [
+   0.36267,
+   0.56409,
+   10.0728
+  ],
+  "zona_mapa": [
+   0.48779,
+   0.56104,
+   0.3
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 30.793,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_farlands/atlas/voxel/T9b_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_farlands/atlas/voxel/T9b.json",
+   "id": "zona",
+   "hondo": 16,
+   "sube0": 0.35,
+   "hunde": 29.562,
+   "hundeK": 0.2,
+   "_horneados": [
+    [
+     1.5499999999999998,
+     "brotan el camino y la pared al oeste"
+    ],
+    [
+     29.562,
+     "vuelve al mapa"
+    ]
+   ],
+   "estrella": "«Then, on Saturday, October 4th, 2025» → brota el final del camino con la pared de las Far Lands al oeste → principio 1"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 92,
+   "camina": [
+    [
+     0.85,
+     92,
+     74.5
+    ],
+    [
+     5.24,
+     41.6,
+     74.5
+    ],
+    [
+     11.38,
+     41.6,
+     74.5
+    ],
+    [
+     12.38,
+     39.9,
+     74.5
+    ]
+   ],
+   "yk": [
+    [
+     0,
+     13
+    ],
+    [
+     1,
+     13
+    ]
+   ],
+   "t0": 0.75,
+   "t1": 29.662000000000003,
+   "aparece": 0.85,
+   "mira": [
+    6.58,
+    10.36
+   ],
+   "estrella": "«He was STANDING on the Far Lands» → Steve se mete al pie de la pared: ya está dentro de las Far Lands → principio 2",
+   "vuelve": "steve: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "lobo_manso",
+   "nombre": "Wolfie",
+   "nombreTam": 0.04,
+   "x": 93,
+   "t0": 0.75,
+   "t1": 29.662000000000003,
+   "aparece": 0.95,
+   "camina": [
+    [
+     0.85,
+     93.6,
+     75.9
+    ],
+    [
+     5.44,
+     43.4,
+     75.9
+    ],
+    [
+     11.780000000000001,
+     43.4,
+     75.9
+    ],
+    [
+     12.68,
+     40.2,
+     75.6
+    ]
+   ],
+   "yk": [
+    [
+     0,
+     13
+    ],
+    [
+     1,
+     13
+    ]
+   ],
+   "vuelve": "lobo_manso: el protagonista que la voz vuelve a nombrar"
+  },
+  {
+   "tipo": "cartel_mc",
+   "en": [
+    45,
+    13,
+    78
+   ],
+   "tam": 1.5,
+   "giro": 0,
+   "aparece": 13.668,
+   "lineas": [
+    "Here Farlanders",
+    "first set foot",
+    "upon Far Lands!",
+    "October 4, 2025"
+   ],
+   "revela": [
+    15.308,
+    16.728,
+    17.628,
+    18.968
+   ],
+   "op": [
+    [
+     13.568,
+     0
+    ],
+    [
+     13.668,
+     1
+    ],
+    [
+     29.262,
+     1
+    ],
+    [
+     29.562,
+     0
+    ]
+   ],
+   "ancla": "cartel",
+   "estrella": "«A SIGN now marks the spot» → brota el letrero del juego con su texto real, legible → principio 1"
+  },
+  {
+   "tipo": "cielo_mc",
+   "dir": [
+    35,
+    50,
+    70
+   ],
+   "solTam": 46,
+   "nubesY": 95,
+   "nubesTam": 900,
+   "pixel": 7.3,
+   "viento": 0.0012,
+   "op": [
+    [
+     0.75,
+     0
+    ],
+    [
+     1.75,
+     1
+    ],
+    [
+     29.262,
+     1
+    ],
+    [
+     30.162000000000003,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#6f8fd0",
+    "abajo": "#e9c9a0",
+    "op": [
+     [
+      0.75,
+      0
+     ],
+     [
+      1.75,
+      1
+     ],
+     [
+      29.262,
+      1
+     ],
+     [
+      30.162000000000003,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#d9cbb8",
+    "densidad": [
+     [
+      0.35,
+      0
+     ],
+     [
+      1.5499999999999998,
+      0.004
+     ],
+     [
+      29.562,
+      0.004
+     ],
+     [
+      30.362000000000002,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "humo",
+     "centro": [
+      39.5,
+      57,
+      59
+     ],
+     "radio": 0.6,
+     "alto": 1.2,
+     "t0": 2.35,
+     "dur": 26.562,
+     "n": 60,
+     "vida": 1.4,
+     "vel": 0.4,
+     "tam": 1.1,
+     "gris": 0.85,
+     "alfa": 0.35,
+     "semilla": 20
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      39.5,
+      35,
+      111
+     ],
+     "radio": 0.6,
+     "alto": 1.2,
+     "t0": 2.35,
+     "dur": 26.562,
+     "n": 60,
+     "vida": 1.4,
+     "vel": 0.4,
+     "tam": 1.1,
+     "gris": 0.85,
+     "alfa": 0.35,
+     "semilla": 21
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      39.5,
+      16,
+      92
+     ],
+     "radio": 0.6,
+     "alto": 1.2,
+     "t0": 2.35,
+     "dur": 26.562,
+     "n": 60,
+     "vida": 1.4,
+     "vel": 0.4,
+     "tam": 1.1,
+     "gris": 0.85,
+     "alfa": 0.35,
+     "semilla": 22
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      39.5,
+      29,
+      41
+     ],
+     "radio": 0.6,
+     "alto": 1.2,
+     "t0": 2.35,
+     "dur": 26.562,
+     "n": 60,
+     "vida": 1.4,
+     "vel": 0.4,
+     "tam": 1.1,
+     "gris": 0.85,
+     "alfa": 0.35,
+     "semilla": 23
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      39.5,
+      45,
+      122
+     ],
+     "radio": 0.6,
+     "alto": 1.2,
+     "t0": 2.35,
+     "dur": 26.562,
+     "n": 60,
+     "vida": 1.4,
+     "vel": 0.4,
+     "tam": 1.1,
+     "gris": 0.85,
+     "alfa": 0.35,
+     "semilla": 24
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      39.5,
+      46,
+      24
+     ],
+     "radio": 0.6,
+     "alto": 1.2,
+     "t0": 2.35,
+     "dur": 26.562,
+     "n": 60,
+     "vida": 1.4,
+     "vel": 0.4,
+     "tam": 1.1,
+     "gris": 0.85,
+     "alfa": 0.35,
+     "semilla": 25
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      44,
+      40,
+      62
+     ],
+     "t0": 11.48,
+     "n": 70,
+     "vel": 8,
+     "semilla": 0,
+     "estrella": "«He was standing ON THE FAR LANDS» → estallan fuegos artificiales del juego sobre la pared → principio 4"
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      50,
+      45,
+      71
+     ],
+     "t0": 11.7,
+     "n": 70,
+     "vel": 8,
+     "semilla": 1
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      56,
+      50,
+      80
+     ],
+     "t0": 11.92,
+     "n": 70,
+     "vel": 8,
+     "semilla": 2
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      44,
+      42,
+      65
+     ],
+     "t0": 23.052,
+     "n": 70,
+     "vel": 8,
+     "semilla": 3
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      50,
+      47,
+      74
+     ],
+     "t0": 23.272,
+     "n": 70,
+     "vel": 8,
+     "semilla": 4
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      44,
+      44,
+      68
+     ],
+     "t0": 25.452,
+     "n": 70,
+     "vel": 8,
+     "semilla": 6
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      50,
+      49,
+      77
+     ],
+     "t0": 25.672,
+     "n": 70,
+     "vel": 8,
+     "semilla": 7
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      44,
+      46,
+      71
+     ],
+     "t0": 28.192,
+     "n": 70,
+     "vel": 8,
+     "semilla": 9
+    },
+    {
+     "clase": "chispa",
+     "centro": [
+      50,
+      51,
+      80
+     ],
+     "t0": 28.412,
+     "n": 70,
+     "vel": 8,
+     "semilla": 10
+    }
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.48779,
+   "v": 0.56104,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  },
+  {
+   "t": 0.4,
+   "u": 0.47559,
+   "v": 0.56104,
+   "dist": 66,
+   "incl": 44,
+   "giro": -6
+  },
+  {
+   "t": 1.52,
+   "u": 0.53662,
+   "v": 0.56409,
+   "y": 8.5469,
+   "dist": 24.414,
+   "incl": 18,
+   "giro": 24
+  },
+  {
+   "t": 4.52,
+   "u": 0.40234,
+   "v": 0.56409,
+   "y": 9.1573,
+   "dist": 14.648,
+   "incl": 18,
+   "giro": 18
+  },
+  {
+   "t": 5.24,
+   "u": 0.37183,
+   "v": 0.56409,
+   "y": 8.8521,
+   "dist": 9.155,
+   "incl": 22,
+   "giro": 24
+  },
+  {
+   "t": 10.36,
+   "u": 0.36877,
+   "v": 0.56409,
+   "y": 9.1573,
+   "dist": 7.324,
+   "incl": 20,
+   "giro": 28
+  },
+  {
+   "t": 11.48,
+   "u": 0.35657,
+   "v": 0.56409,
+   "y": 8.669,
+   "dist": 5.493,
+   "incl": 10,
+   "giro": 30
+  },
+  {
+   "t": 12.68,
+   "u": 0.35657,
+   "v": 0.56409,
+   "y": 8.7911,
+   "dist": 6.714,
+   "incl": 12,
+   "giro": 28
+  },
+  {
+   "t": 12.96,
+   "u": 0.36572,
+   "v": 0.56409,
+   "y": 15.8711,
+   "dist": 24.414,
+   "incl": 24,
+   "giro": 18
+  },
+  {
+   "t": 13.768,
+   "u": 0.38708,
+   "v": 0.5885,
+   "y": 8.669,
+   "dist": 5.493,
+   "incl": 10,
+   "giro": 10
+  },
+  {
+   "t": 15.408,
+   "u": 0.38708,
+   "v": 0.5885,
+   "y": 8.669,
+   "dist": 2.197,
+   "incl": 4,
+   "giro": 2
+  },
+  {
+   "t": 20.808,
+   "u": 0.38708,
+   "v": 0.5885,
+   "y": 8.669,
+   "dist": 2.075,
+   "incl": 3,
+   "giro": 2
+  },
+  {
+   "t": 23.052,
+   "u": 0.38708,
+   "v": 0.5885,
+   "y": 8.5469,
+   "dist": 10.986,
+   "incl": 46,
+   "giro": 10
+  },
+  {
+   "t": 23.552,
+   "u": 0.41455,
+   "v": 0.56409,
+   "y": 13.4297,
+   "dist": 26.855,
+   "incl": 26,
+   "giro": 20
+  },
+  {
+   "t": 26.292,
+   "u": 0.53662,
+   "v": 0.56409,
+   "y": 8.5469,
+   "dist": 42.725,
+   "incl": 30,
+   "giro": 12
+  },
+  {
+   "t": 28.972,
+   "u": 0.5,
+   "v": 0.56104,
+   "y": 8.5469,
+   "dist": 58.594,
+   "incl": 40,
+   "giro": 6
+  },
+  {
+   "t": 30.162,
+   "u": 0.48779,
+   "v": 0.56104,
+   "dist": 86,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 30.793,
+   "u": 0.48779,
+   "v": 0.56104,
+   "dist": 92,
+   "incl": 58,
+   "giro": -4
+  }
+ ]
+}

@@ -10949,6 +10949,8 @@ function capaLacreT8(c) {
       else if (c.tipo === 'voxel') await capaVoxel(c);                      // MINECRAFT (13-dic, §11)
       else if (c.tipo === 'ente_mc') await capaEnteMC(c);
       else if (c.tipo === 'item_mc') await capaItemMC(c);
+      else if (c.tipo === 'lluvia_mc') capaLluviaMC(c);
+      else if (c.tipo === 'cartel_mc') await capaCartelMC(c);
       else if (c.tipo === 'particulas_mc') await capaParticulasMC(c);
       else if (c.tipo === 'vuelan_mc') await capaVuelanMC(c);
       else if (c.tipo === 'cielo_mc') await capaCieloMC(c);
@@ -13186,6 +13188,8 @@ async function capaCaraCita(c) {
 //               trozos de bloque y bloques que salen volando (con su textura) y quedan como objetos tirados.
 //   cielo_mc    sol cuadrado y nubes del juego.   calco_mc  plano con otra textura sobre el mapa (el mapa «después»).
 //   temblor_mc  sacudida de cámara (posCamara, después de camaraEn).
+//   cartel_mc   el letrero de roble con texto en la fuente del juego.
+//   lluvia_mc   lluvia (de cualquier color: negra en las Far Lands) o nieve que cae en bucle dentro de un área.
 const posCamara = [];
 const MCW = {};
 const MC_TEX = '/videos/_kit_atlas3d/modelos_mc/textures/';
@@ -13205,7 +13209,7 @@ function alturaMC(w, x, z, despues = false) {   // superficie (y del primer bloq
 }
 const MC_PARS = `
 attribute vec4 aT; attribute vec2 aH; attribute vec3 aC;
-uniform float uT, uDR, uDP, uHr, uSink, uSinkK, uRise0;
+uniform float uT, uDR, uDP, uHr, uHs, uSink, uSinkK, uRise0, uPop0;
 float mcRebote(float x) { x = clamp(x, 0., 1.); return x >= 1. ? 1. : 1. - cos(x * 4.712389) * exp(-x * 4.5) * (1. - x); }
 float mcBack(float x) { x = clamp(x, 0., 1.); float s = 1.9; return 1. + (s + 1.) * pow(x - 1., 3.) + s * pow(x - 1., 2.); }`;
 const MC_VERT = `
@@ -13214,9 +13218,12 @@ const MC_VERT = `
   float s = clamp((t - aT.x) / uDR, 0., 1.);
   float off = -(1. - mcRebote(s)) * uHr;
   if (s <= 0.) muere = true;
-  float tS = uSink + (aT.x - uRise0) * uSinkK;
-  float k = clamp((t - tS) / uDR, 0., 1.); off -= k * k * (3. - 2. * k) * uHr; if (k >= 1.) muere = true;
-  if (aT.y > -1e8) { float p = clamp((t - aT.y) / uDP, 0., 1.); if (p <= 0.) muere = true; transformed = aC + (transformed - aC) * mcBack(p); }
+  // 19-dic (mc_farlands): las piezas que solo brotan («pop», aT.x = −NUNCA/4) se hunden con la capa en uSink, sin escalón;
+  // antes (aT.x − uRise0)·K daba −1e7 y morían desde el principio (muros de T2/T6 invisibles)
+  float r0 = uRise0 > -1e7 ? uRise0 : 0.;
+  float tS = uSink + (aT.x > -1e7 ? aT.x - r0 : 0.) * uSinkK;
+  float k = clamp((t - tS) / uDR, 0., 1.); off -= k * k * (3. - 2. * k) * uHs; if (k >= 1.) muere = true;
+  if (aT.y > -1e8) { float p = clamp((t + uPop0 - aT.y) / uDP, 0., 1.); if (p <= 0.) muere = true; transformed = aC + (transformed - aC) * mcBack(p); }
   if (t >= aT.z) muere = true;
   if (t >= aH.x && t < aH.y) muere = true;
   transformed.y += off;
@@ -13242,7 +13249,11 @@ async function capaVoxel(c) {
               tiles: J.tiles, base };
   MCW[c.id || 'zona'] = w;
   const U = { uT: { value: 0 }, uDR: { value: J.DR }, uDP: { value: J.DP }, uHr: { value: c.hondo ?? 18 },
-              uSink: { value: c.hunde ?? 1e9 }, uSinkK: { value: c.hundeK ?? .35 }, uRise0: { value: c.sube0 ?? 0 } };
+              uHs: { value: c.hondoHunde ?? c.hondo ?? 18 },   // 19-dic: cuánto se hunde (def. = hondo, como antes)
+              uSink: { value: c.hunde ?? 1e9 }, uSinkK: { value: c.hundeK ?? .35 }, uRise0: { value: c.sube0 ?? 0 },
+              // 19-dic (mc_farlands): popAdelanto adelanta el «pop» de cada bloque (1e6 = todo ya puesto: la capa brota solo
+              // por columnas con su `sube`); con `desfase` la misma malla vuelve a brotar más tarde de OTRA forma
+              uPop0: { value: c.popAdelanto ?? 0 } };
   const raiz = new THREE.Group(); raiz.position.set(w.X0, w.Y0, w.Z0); raiz.scale.setScalar(b); scene.add(raiz);
   for (const [clase, d] of Object.entries(J.mallas)) {
     const g = new THREE.BufferGeometry();
@@ -13271,7 +13282,11 @@ async function capaVoxel(c) {
     if (agua) malla.renderOrder = 5;
     raiz.add(malla);
   }
-  actualizables.push(t => { U.uT.value = t; raiz.visible = claves(c.op, t, 1) > .01; });
+  // `desfase` (19-dic, mc_farlands): la malla corre con t − desfase → la MISMA zona horneada vuelve a brotar más tarde (otra
+  // capa con los mismos `datos` y otro `id`), sin hornear otro mundo. Sin él, idéntico a antes.
+  actualizables.push(t => { U.uT.value = t - (c.desfase || 0); raiz.visible = claves(c.op, t, 1) > .01;
+    // mueve (19-dic, mc_farlands): {x, y, z: claves en BLOQUES} desplaza la malla entera (★ «PUSHED them away»: la pared se va)
+    if (c.mueve) raiz.position.set(w.X0 + claves(c.mueve.x, t, 0) * b, w.Y0 + claves(c.mueve.y, t, 0) * b, w.Z0 + claves(c.mueve.z, t, 0) * b); });
 }
 
 // ---------------------------------------------------------------- criaturas (modelo de cajas del juego)
@@ -13323,6 +13338,24 @@ const PARTES_JUGADOR = [
   { id: 'p3b', padre: 'p3', piv: [0, 0, 0], caja: [4, 12, 4, 48, 48, 1, -4, 0], infla: .25 }];
 MODELOS_MC.steve = { tex: 'entity/player/wide/steve.png', tw: 64, th: 64, partes: PARTES_JUGADOR, alto: 32 };
 MODELOS_MC.herobrine = { ...MODELOS_MC.steve, ojos: true };
+// LOBO (19-dic-2026, mc_farlands; Gavilán): WolfModel de Java (textura 64×32) traducido como los demás: piv = (x, 24 − y, −z),
+// centro de la caja = (cx, −cy, −cz), rx igual. Cabeza con orejas y hocico, lomo y melena girados 90°, cola inclinada 36°.
+// 'lobo' = salvaje (wolf.png); 'lobo_manso' = el perro (wolf_tame.png + wolf_collar.png teñido de rojo encima).
+const PARTES_LOBO = [
+  { id: 'cabeza', piv: [-1, 10.5, 7], caja: [6, 6, 4, 0, 0, 1, 0, 0] },
+  { id: 'oreja0', padre: 'cabeza', piv: [0, 0, 0], caja: [2, 2, 1, 16, 14, -1, 4, -.5] },
+  { id: 'oreja1', padre: 'cabeza', piv: [0, 0, 0], caja: [2, 2, 1, 16, 14, 3, 4, -.5] },
+  { id: 'hocico', padre: 'cabeza', piv: [0, 0, 0], caja: [3, 3, 4, 0, 10, 1, -1.5, 3] },
+  { id: 'cuerpo', piv: [0, 10, -2], caja: [6, 9, 6, 18, 14, 0, -2.5, 0], rx: Math.PI / 2 },
+  { id: 'melena', piv: [-1, 10, 3], caja: [8, 6, 7, 21, 0, 1, 0, -.5], rx: Math.PI / 2 },
+  { id: 'p0', piv: [-2.5, 8, -7], caja: [2, 8, 2, 0, 18, 1, -4, 0], pierna: 0 },
+  { id: 'p1', piv: [.5, 8, -7], caja: [2, 8, 2, 0, 18, 1, -4, 0], pierna: 1 },
+  { id: 'p2', piv: [-2.5, 8, 4], caja: [2, 8, 2, 0, 18, 1, -4, 0], pierna: 1 },
+  { id: 'p3', piv: [.5, 8, 4], caja: [2, 8, 2, 0, 18, 1, -4, 0], pierna: 0 },
+  { id: 'cola', piv: [-1, 12, -8], caja: [2, 8, 2, 9, 18, 1, -4, 0], rx: .6283 }];
+MODELOS_MC.lobo = { tex: 'entity/wolf/wolf.png', tw: 64, th: 32, partes: PARTES_LOBO, alto: 13.6 };
+MODELOS_MC.lobo_manso = { tex: 'entity/wolf/wolf_tame.png', collar: 'entity/wolf/wolf_collar.png', tw: 64, th: 32,
+  partes: PARTES_LOBO, alto: 13.6 };
 function texHalo() {
   if (texHalo.t) return texHalo.t;
   const cv = document.createElement('canvas'); cv.width = cv.height = 64; const g = cv.getContext('2d');
@@ -13343,9 +13376,26 @@ function ojosHerobrine(cabeza) {
   return v => { for (const [m, sm, sp] of mats) { m.opacity = clamp(v * 1.5); sm.opacity = clamp(v) * .5;
     sp.scale.setScalar(1.6 + 1.1 * v); } };   // halo chico: a 2,4 m de la cara no debe tapar la cara (prueba T1, 15-dic)
 }
+// CALAMAR (19-dic, mc_farlands): SquidModel de Java (64×32): cuerpo 12×16×12 y 8 tentáculos 2×18×2 en un anillo de radio 5
+// que cuelgan bajo el cuerpo; ente_mc los mece (`nada`: el calamar sube y baja en el agua).
+const PARTES_CALAMAR = [{ id: 'cuerpo', piv: [0, 16, 0], caja: [12, 16, 12, 0, 0, 0, 0, 0] },
+  ...[...Array(8).keys()].map(i => { const a = i * Math.PI / 4;
+    return { id: 't' + i, piv: [Math.cos(a) * 5, 9, -Math.sin(a) * 5], caja: [2, 18, 2, 48, 0, 0, -9, 0], ry: a + Math.PI / 2 }; })];
+MODELOS_MC.calamar = { tex: 'entity/squid/squid.png', tw: 64, th: 32, partes: PARTES_CALAMAR, alto: 24 };
 async function modeloMC(nombre, matExtra = {}) {
   const M = MODELOS_MC[nombre];
-  const tex = await texMC(MC_TEX + M.tex);
+  let tex = await texMC(MC_TEX + M.tex);
+  if (M.collar) {        // 19-dic (mc_farlands): el collar del juego encima de la piel, teñido (rojo por defecto, como al domarlo)
+    const col = await texMC(MC_TEX + M.collar), cv = document.createElement('canvas');
+    cv.width = M.tw; cv.height = M.th; const g = cv.getContext('2d'); g.imageSmoothingEnabled = false;
+    g.drawImage(tex.image, 0, 0);
+    const c2 = document.createElement('canvas'); c2.width = M.tw; c2.height = M.th; const h = c2.getContext('2d');
+    h.drawImage(col.image, 0, 0); h.globalCompositeOperation = 'multiply'; h.fillStyle = M.collarColor || '#b02e26';
+    h.fillRect(0, 0, M.tw, M.th); h.globalCompositeOperation = 'destination-in'; h.drawImage(col.image, 0, 0);
+    g.drawImage(c2, 0, 0);
+    tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.magFilter = THREE.NearestFilter;
+    tex.minFilter = THREE.NearestFilter;
+  }
   const mat = new THREE.MeshLambertMaterial({ map: tex, alphaTest: .1, ...matExtra });
   const raiz = new THREE.Group(), partes = {};
   for (const p of M.partes) {
@@ -13355,7 +13405,7 @@ async function modeloMC(nombre, matExtra = {}) {
     if (p.infla) { geo = cajaMC(w, h, d, u, v, M.tw, M.th); geo.scale((w + 2 * p.infla) / w, (h + 2 * p.infla) / h, (d + 2 * p.infla) / d);
       geo.translate(ox, oy, oz); } else geo = cajaMC(w, h, d, u, v, M.tw, M.th, ox, oy, oz);
     const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.receiveShadow = true;
-    g.add(m); if (p.rx) g.rotation.x = p.rx;
+    g.add(m); if (p.ry) { g.rotation.order = 'YXZ'; g.rotation.y = p.ry; } if (p.rx) g.rotation.x = p.rx;
     (p.padre ? partes[p.padre] : raiz).add(g); partes[p.id] = g; g.userData = { ...p, base: g.position.clone() };
   }
   return { raiz, partes, mat, tex };
@@ -13391,7 +13441,99 @@ function camino(k, t) {                 // [[t, x, z], ...] → [x, z, rumbo (ra
   }
   const u = k[k.length - 1]; return [u[1], u[2], null, 0];
 }
+// ---------------------------------------------------------------- texto con la FUENTE DEL JUEGO (mc_farlands, 19-dic-2026)
+// font/ascii.png del propio Minecraft: rejilla 16×16 de glifos de 8×8; el ancho de cada glifo = última columna con tinta + 1
+// (espacio = 4), como el juego. textoMC(lineas, {px: píxeles de pantalla por píxel de fuente, color, sombra, fondo, pad})
+// → canvas. Lo usan el nametag de ente_mc (`nombre`) y los carteles.
+let _fuenteMC = null;
+async function fuenteMC() {
+  if (_fuenteMC) return _fuenteMC;
+  const img = new Image(); img.src = MC_TEX + 'font/ascii.png'; await img.decode();
+  const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
+  const g = cv.getContext('2d'); g.drawImage(img, 0, 0);
+  const d = g.getImageData(0, 0, cv.width, cv.height).data, q = cv.width / 16, anchos = [];
+  for (let k = 0; k < 256; k++) {
+    const gx = (k % 16) * q, gy = Math.floor(k / 16) * q; let w = 0;
+    for (let x = q - 1; x >= 0 && !w; x--) for (let y = 0; y < q; y++) if (d[((gy + y) * cv.width + gx + x) * 4 + 3] > 20) { w = x + 1; break; }
+    anchos.push(k === 32 ? 4 : w + 1);
+  }
+  _fuenteMC = { img, q, anchos };
+  return _fuenteMC;
+}
+async function textoMC(lineas, o = {}) {
+  const F = await fuenteMC(), px = o.px || 6, pad = o.pad ?? 1, L = [].concat(lineas);
+  const ancho = s => [...s].reduce((a, ch) => a + F.anchos[Math.min(255, ch.charCodeAt(0))], 0) - 1;
+  const W = Math.max(...L.map(ancho)) + pad * 2, H = L.length * 9 - 1 + pad * 2;
+  const cv = document.createElement('canvas'); cv.width = W * px; cv.height = H * px;
+  const g = cv.getContext('2d'); g.imageSmoothingEnabled = false;
+  if (o.fondo) { g.fillStyle = o.fondo; g.fillRect(0, 0, cv.width, cv.height); }
+  // glifos blancos → tintados (y la sombra del juego: el mismo texto 1 px abajo-derecha a ¼ de brillo)
+  const tinta = (col) => { const c2 = document.createElement('canvas'); c2.width = F.img.width; c2.height = F.img.height;
+    const h = c2.getContext('2d'); h.drawImage(F.img, 0, 0); h.globalCompositeOperation = 'source-in'; h.fillStyle = col;
+    h.fillRect(0, 0, c2.width, c2.height); return c2; };
+  const pasadas = [];
+  if (o.sombra) pasadas.push([tinta(o.sombra), 1]);
+  pasadas.push([tinta(o.color || '#ffffff'), 0]);
+  for (const [src, off] of pasadas) L.forEach((s, i) => {
+    let x = pad + (o.centrado === false ? 0 : (W - pad * 2 - ancho(s)) / 2);
+    for (const ch of s) { const k = Math.min(255, ch.charCodeAt(0));
+      g.drawImage(src, (k % 16) * F.q, Math.floor(k / 16) * F.q, F.q, F.q, (x + off) * px, (pad + i * 9 + off) * px, F.q * px, F.q * px);
+      x += F.anchos[k]; }
+  });
+  cv._fuente = { W, H };
+  return cv;
+}
+// cartel_mc (19-dic, mc_farlands; Gavilán): el letrero de roble del juego con su texto en la fuente del juego (negro, centrado,
+// hasta 4 líneas de ~15 letras). en [x, y, z] = bloque donde va clavado el poste; tam (1 = tamaño real, 1 bloque de ancho),
+// giro (grados; 0 = el texto mira al sur), aparece (pop), op (claves), mundo. ★ «A SIGN now marks the spot».
+async function capaCartelMC(c) {
+  const w = MCW[c.mundo || 'zona'], b = w.b, k = (c.tam || 1) * b;
+  const tabla = (await texMC(MC_TEX + 'block/oak_planks.png')).image, palo = (await texMC(MC_TEX + 'block/oak_log.png')).image;
+  const S = 8, cv = document.createElement('canvas'); cv.width = 96 * S; cv.height = 48 * S;
+  const g = cv.getContext('2d'); g.imageSmoothingEnabled = false;
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) g.drawImage(tabla, i * 32 * S, j * 32 * S, 32 * S, 32 * S);
+  g.fillStyle = 'rgba(0,0,0,.18)'; g.fillRect(0, 0, cv.width, 2 * S); g.fillRect(0, cv.height - 2 * S, cv.width, 2 * S);
+  const base = g.getImageData(0, 0, cv.width, cv.height);
+  const tx = await textoMC(c.lineas, { px: S, pad: 0, color: c.color || '#000000' });
+  const x0 = (cv.width - tx.width) / 2, y0 = (cv.height - tx.height) / 2;
+  // revela: [t1, t2, …] cada línea aparece cuando la voz la lee (★ el letrero se «escribe»); sin revela, todo de una vez
+  const pinta = n => { g.putImageData(base, 0, 0); const h = n >= c.lineas.length ? tx.height : n * 9 * S;
+    if (h > 0) g.drawImage(tx, 0, 0, tx.width, h, x0, y0, tx.width, h); };
+  let nVis = -1;
+  pinta(c.revela ? 0 : c.lineas.length);
+  const frente = new THREE.CanvasTexture(cv); frente.colorSpace = THREE.SRGBColorSpace; frente.magFilter = THREE.NearestFilter;
+  frente.anisotropy = 8;
+  const tex = img => { const t = new THREE.Texture(img); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter;
+    t.needsUpdate = true; return t; };
+  const lado = new THREE.MeshLambertMaterial({ map: tex(tabla) }), fm = new THREE.MeshLambertMaterial({ map: frente });
+  const grupo = new THREE.Group();
+  const tab = new THREE.Mesh(new THREE.BoxGeometry(k, .5 * k, .083 * k), [lado, lado, lado, lado, fm, lado]);
+  tab.position.y = (.58 + .25) * k; tab.castShadow = true; tab.receiveShadow = true; grupo.add(tab);
+  const pal = new THREE.Mesh(new THREE.BoxGeometry(.083 * k, .58 * k, .083 * k), new THREE.MeshLambertMaterial({ map: tex(palo) }));
+  pal.position.y = .29 * k; pal.castShadow = true; grupo.add(pal);
+  grupo.position.copy(BW(w, c.en[0] + .5, c.en[1], c.en[2] + .5)); grupo.rotation.y = (c.giro || 0) * Math.PI / 180;
+  scene.add(grupo);
+  if (c.ancla) anclasDef[c.ancla] = () => grupo.visible ? tab.getWorldPosition(new THREE.Vector3()) : null;
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1), ap = c.aparece !== undefined ? rebote((t - c.aparece) / .35) : 1;
+    grupo.visible = op > .01 && ap > .001; grupo.scale.setScalar(Math.max(ap, .0001));
+    if (c.revela) { const n = c.revela.filter(x => t >= x).length; if (n !== nVis) { nVis = n; pinta(n); frente.needsUpdate = true; } }
+  });
+}
+// nametag del juego: texto blanco sobre placa negra translúcida, siempre de cara a la cámara; tam = bloques por píxel de fuente
+async function nametagMC(nombre, b, tam = .025) {
+  const cv = await textoMC(nombre, { px: 8, pad: 1, fondo: 'rgba(0,0,0,.5)' });
+  const tx = new THREE.CanvasTexture(cv); tx.magFilter = THREE.NearestFilter; tx.minFilter = THREE.LinearFilter;
+  tx.colorSpace = THREE.SRGBColorSpace;
+  // como en el juego, el nametag se ve a través de los bloques (no se corta contra la pared ni el pasto)
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, depthWrite: false, depthTest: false }));
+  s.scale.set(cv._fuente.W * tam * b, cv._fuente.H * tam * b, 1); s.renderOrder = 9;
+  return s;
+}
+
 // ente_mc: modelo 'creeper' | 'cerdo' | 'morfo' (cerdo → de pie → creeper). camina [[t, x, z]], rumbo (grados, 0 = sur/+z),
+// yk: [[t, y], …] altura en bloques animada (19-dic: Steve cae a través de los bloques que «dejan de existir»),
+// nombre: 'Wolfie' (nametag del juego encima; nombreTam: bloques por píxel de fuente, .025 = el del juego),
 // mira: {t0, t1, xyz?: 'camara'} (la cabeza sigue a la cámara), mecha: [t0, t1] (se hincha y parpadea; en t1 desaparece),
 // morfo: {pie: [t0, t1] (el cuerpo gira de tumbado a de pie), dis: [t0, t1] (disolución al creeper)}, t0/t1, ancla.
 async function capaEnteMC(c) {
@@ -13410,6 +13552,8 @@ async function capaEnteMC(c) {
   const blob = sombraBlob(14 * esc); grupo.add(blob);
   let rumbo = (c.rumbo || 0) * Math.PI / 180, fase = 0, ultT = null, pos = new THREE.Vector3();
   const altoCab = morfo ? 28 : (MODELOS_MC[c.modelo].alto || (c.modelo === 'creeper' ? 22 : 12));
+  if (c.nombre) { const tag = await nametagMC(c.nombre, w.b, c.nombreTam || .025);
+    tag.position.y = altoCab * esc + .5 * w.b + tag.scale.y / 2; grupo.add(tag); }
   // ojos: número fijo o claves [[t, v], ...] (0 = apagados, 1 = brillo normal, >1 = destello)
   const ojos = MODELOS_MC[c.modelo] && MODELOS_MC[c.modelo].ojos ? ojosHerobrine(A.partes.cabeza) : null;
   if (c.ancla) anclasDef[c.ancla] = () => grupo.visible ? grupo.position.clone().add(new THREE.Vector3(0, altoCab * esc * 1.25, 0)) : null;
@@ -13427,7 +13571,7 @@ async function capaEnteMC(c) {
     if (objetivoR !== null) { const d = Math.atan2(Math.sin(objetivoR - rumbo), Math.cos(objetivoR - rumbo));
       rumbo += ultT !== null && dt > 0 ? d * Math.min(1, dt * 9) : d; }
     fase += cp[3] * dt * 2.6;
-    const y = c.y ?? alturaMC(w, cp[0], cp[1]);
+    const y = c.yk ? claves(c.yk, t, 0) : (c.y ?? alturaMC(w, cp[0], cp[1]));   // yk: claves de altura (cae a través del suelo)
     // aparece con «pop» (como un bloque) si trae `aparece`
     const ap = c.aparece !== undefined ? rebote((t - c.aparece) / .35) : 1;
     grupo.position.copy(BW(w, cp[0], y, cp[1])); grupo.rotation.y = rumbo; grupo.scale.setScalar(Math.max(ap, .0001));
@@ -13435,6 +13579,11 @@ async function capaEnteMC(c) {
     if (ojos) ojos(typeof c.ojos === 'number' ? c.ojos : (c.ojos ? claves(c.ojos, t, 1) : 1));
     const amp = Math.min(cp[3] / 1.5, 1) * .9;
     pata(A, fase, amp); if (B) pata(B, fase, amp);
+    if (c.modelo === 'calamar') {     // tentáculos que se abren y se cierran (el «nado» del juego) y el cuerpo sube y baja
+      const ph = t * 2.4 + (c.fase || 0), ab = .25 + .45 * Math.max(0, Math.sin(ph));
+      for (let i = 0; i < 8; i++) A.partes['t' + i].rotation.x = ab;
+      if (c.nada) grupo.position.y += Math.sin(ph - .8) * c.nada * w.b;
+    }
     // la cabeza mira a la cámara (la IA del modelo «miraba al jugador»)
     if (c.mira && t >= c.mira[0] && t <= c.mira[1]) {
       for (const P of [A, B]) { if (!P) continue; const cab = P.partes.cabeza; if (!cab) continue;
@@ -13598,11 +13747,45 @@ async function capaItemMC(c) {
   });
 }
 
+// ---------------------------------------------------------------- lluvia_mc / nieve (mc_farlands, 19-dic-2026; Gavilán)
+// ★ «rain falls BLACK instead of blue» (el bug del Edge: la lluvia se pinta negra) y «snow never PILES UP». Gotas como trazos
+// verticales del tamaño del juego que caen en bucle dentro de un área de BLOQUES; con nieve: copos cuadrados que bajan
+// lentos y se mecen. {area: [x0, z0, x1, z1], y: [y0, y1], n, vel (bloques/s), largo (bloques), color, op (claves),
+// nieve: true, mundo, semilla}. Ninguna gota deja nada en el suelo (en las Far Lands la nieve nunca se acumula).
+function capaLluviaMC(c) {
+  const w = MCW[c.mundo || 'zona'], b = w.b, n = c.n || 2500, nieve = !!c.nieve;
+  const [x0, z0, x1, z1] = c.area, [y0, y1] = c.y || [0, 90], r = rnd(c.semilla || 5);
+  const cv = document.createElement('canvas'); cv.width = 16; cv.height = 64; const g = cv.getContext('2d');
+  if (nieve) { cv.height = 16; g.fillStyle = '#fff'; g.fillRect(4, 4, 8, 8); }
+  else { const gr = g.createLinearGradient(0, 0, 0, 64); gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(.35, 'rgba(255,255,255,1)');
+    gr.addColorStop(1, 'rgba(255,255,255,1)'); g.fillStyle = gr; g.fillRect(7, 0, 2, 64); }
+  const tx = new THREE.CanvasTexture(cv); tx.magFilter = THREE.NearestFilter;
+  const geo = new THREE.BufferGeometry(), P = new Float32Array(n * 3);
+  geo.setAttribute('position', new THREE.BufferAttribute(P, 3));
+  const mat = new THREE.PointsMaterial({ map: tx, color: new THREE.Color(c.color || (nieve ? '#ffffff' : '#101114')),
+    size: (c.largo || (nieve ? .22 : 1.2)) * b, sizeAttenuation: true, transparent: true, depthWrite: false, alphaTest: .05 });
+  const pts = new THREE.Points(geo, mat); pts.frustumCulled = false; pts.renderOrder = 7; scene.add(pts);
+  const D = [...Array(n)].map(() => [x0 + r() * (x1 - x0), z0 + r() * (z1 - z0), r(), .8 + r() * .4, r() * 6.28]);
+  const vel = c.vel || (nieve ? 1.6 : 22), H = y1 - y0;
+  actualizables.push(t => {
+    const op = claves(c.op, t, 1); pts.visible = op > .01; if (!pts.visible) return;
+    mat.opacity = op;
+    for (let i = 0; i < n; i++) {
+      const [x, z, f, k, a] = D[i];
+      const y = y1 - (((t * vel * k) / H + f) % 1) * H;
+      const dx = nieve ? Math.sin(t * 1.3 + a) * .6 : 0, dz = nieve ? Math.cos(t * 1.1 + a) * .4 : 0;
+      const v = BW(w, x + dx, y, z + dz); P[i * 3] = v.x; P[i * 3 + 1] = v.y; P[i * 3 + 2] = v.z;
+    }
+    geo.attributes.position.needsUpdate = true;
+  });
+}
+
 // ---------------------------------------------------------------- partículas del juego (Points con atlas de cuadros)
 const MC_PART = { explosion: [...Array(16).keys()].map(i => `particle/explosion_${i}.png`),
   humo: [...Array(8).keys()].map(i => `particle/generic_${7 - i}.png`), llama: ['particle/flame.png'],
   hoja: [...Array(12).keys()].map(i => `particle/leaf_${i}.png`), brillo: [...Array(8).keys()].map(i => `particle/glitter_${i}.png`),
-  luciernaga: ['particle/firefly.png'] };
+  luciernaga: ['particle/firefly.png'], corazon: ['particle/heart.png'],
+  chispa: [...Array(8).keys()].map(i => `particle/spark_${7 - i}.png`) };
 async function atlasParticulas() {
   if (MCW._part) return MCW._part;
   const lista = Object.values(MC_PART).flat(), CEL = 32, COLS = 16;
@@ -13652,7 +13835,7 @@ function capaParticulasMC_(c, A, lista, aditivo) {
     for (const k of ['position', 'aTam', 'aCuadro', 'aAlfa', 'aColor']) geo.attributes[k].needsUpdate = true;
   });
 }
-// grupos: [{clase: 'explosion'|'humo'|'llama'|'hoja'|'brillo'|'luciernaga', t0, dur, n, centro [x,y,z] bloque, radio,
+// grupos: [{clase: 'explosion'|'humo'|'llama'|'hoja'|'brillo'|'luciernaga'|'corazon', t0, dur, n, centro [x,y,z] bloque, radio,
 //           fuentes [[x,y,z]...] (llamas), area [x0,z0,x1,z1,y] (hojas/luciérnagas), color, semilla}]
 async function capaParticulasMC(c) {
   const w = MCW[c.mundo || 'zona'], A = await atlasParticulas(), b = w.b;
@@ -13696,12 +13879,27 @@ async function capaParticulasMC(c) {
           color: col || (hoja ? [.47, .67, .25] : [1, 1, 1]), fundir: true, alfa: 1 });
         if (!hoja) adit.push(lista.pop());
       }
+    } else if (G.clase === 'chispa') {    // 19-dic (mc_farlands): cohete de fuegos artificiales: estalla en una esfera de chispas
+      const cols = G.colores || [[1, .35, .3], [.4, .8, 1], [1, .85, .3], [.6, 1, .5]];
+      for (let i = 0; i < (G.n || 60); i++) {
+        const a = r() * 6.283, e = Math.acos(2 * r() - 1), v = (G.vel ?? 7) * b * (.8 + r() * .3);
+        const p = BW(w, ...G.centro);
+        adit.push({ t0: G.t0 + r() * .05, vida: 1.1 + r() * .6, p: p.toArray(),
+          v: [v * Math.sin(e) * Math.cos(a), v * Math.cos(e), v * Math.sin(e) * Math.sin(a)], arrastre: 2.2, g: 1.6 * b,
+          tam0: .5 * b * (G.tamK || 1), tam1: .2 * b * (G.tamK || 1), cuadros: cu('chispa'), color: cols[(G.semilla || 0) % cols.length], fundir: true });
+      }
+    } else if (G.clase === 'corazon') {   // 19-dic (mc_farlands): corazones del juego al domar un lobo: suben lentos y se apagan
+      for (let i = 0; i < (G.n || 7); i++) {
+        const p = BW(w, G.centro[0] + (r() - .5) * (G.radio || 1), G.centro[1] + r() * .6, G.centro[2] + (r() - .5) * (G.radio || 1));
+        lista.push({ t0: G.t0 + r() * (G.dur || .8), vida: .9 + r() * .4, p: p.toArray(), v: [0, .9 * b, 0], tam0: .55 * b,
+          tam1: .45 * b, cuadros: cu('corazon'), color: [1, 1, 1], fundir: true });
+      }
     } else if (G.clase === 'brillo') {
       for (let i = 0; i < (G.n || 50); i++) {
         const a = r() * 6.283, rr = (G.radio || 1) * Math.sqrt(r());
         const p = BW(w, G.centro[0] + rr * Math.cos(a), G.centro[1] + r() * (G.alto || 2), G.centro[2] + rr * Math.sin(a));
-        adit.push({ t0: G.t0 + r() * (G.dur || .8), vida: .6 + r() * .6, p: p.toArray(), v: [0, .5 * b, 0], tam0: .25 * b, tam1: .1 * b,
-          cuadros: cu('brillo'), color: col || [.6, 1, .5], fundir: true });
+        adit.push({ t0: G.t0 + r() * (G.dur || .8), vida: .6 + r() * .6, p: p.toArray(), v: [0, .5 * b, 0], tam0: .25 * b * (G.tamK || 1),
+          tam1: .1 * b * (G.tamK || 1), cuadros: cu('brillo'), color: col || [.6, 1, .5], fundir: true });
       }
     }
   }

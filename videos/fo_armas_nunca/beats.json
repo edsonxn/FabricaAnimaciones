@@ -1,0 +1,810 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.144,
+  "tipo": "video",
+  "texto": "Buenos días, Yermo. Aquí Radio Yermo, con la señal limpia y el arsenal cerrado con llave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.144,
+  "t1": 16.877,
+  "tipo": "video",
+  "texto": "Un programador de New Vegas se hizo un cuarto escondido dentro del juego, con un rifle que dispara ciento sesenta y ocho veces por segundo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.877,
+  "t1": 23.25,
+  "tipo": "video",
+  "texto": "Se le olvidó quitarlos. El cuarto, y el rifle. Y el rifle lleva su apellido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 23.25,
+  "t1": 35.224,
+  "tipo": "video",
+  "texto": "Hoy, quince armas de Fallout que el juego nunca quiso que tuvieras. La de ese programador es la número uno. Empezamos con una granada bendita.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 35.224,
+  "t1": 43.674,
+  "tipo": "video",
+  "texto": "Número quince. La granada fragmentación sagrada. En Campamento Searchlight, en New Vegas, hay una iglesia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.674,
+  "t1": 51.974,
+  "tipo": "video",
+  "texto": "En el sótano, vigiladas por dos gecos dorados, hay una caja con tres granadas que llevan una cruz blanca pintada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.974,
+  "t1": 60.391,
+  "tipo": "video",
+  "texto": "Son las únicas de todo el juego. Solo aparecen si al crear tu personaje elegiste el rasgo Yermo Salvaje.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.391,
+  "t1": 67.829,
+  "tipo": "video",
+  "texto": "Sin él, en esa caja encuentras dos minibombas nucleares, y te vas contento sin saber lo que te perdiste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.829,
+  "t1": 76.729,
+  "tipo": "video",
+  "texto": "Cuando la lanzas, no estalla como una granada. Estalla como una bomba atómica: ochocientos de daño de explosión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.729,
+  "t1": 86.236,
+  "tipo": "video",
+  "texto": "Es un homenaje a la Santa Granada de Antioquía de los Monty Python. Y con ciertas ventajas, aunque la lances lo más lejos que puedas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.236,
+  "t1": 92.93,
+  "tipo": "video",
+  "texto": "no escapas de tu propia explosión. Lo santo no quita lo radiactivo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 92.93,
+  "t1": 104.874,
+  "tipo": "video",
+  "texto": "Número catorce. La Lanza de fuego. En Fallout tres, mientras caminas por el Yermo Capital, un platillo volador puede estallar justo encima de tu cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.874,
+  "t1": 114.297,
+  "tipo": "video",
+  "texto": "Llueven piezas, y entre ellas caen la Lanza de fuego y veinticuatro células de energía alienígena, regadas por el suelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 114.297,
+  "t1": 119.937,
+  "tipo": "video",
+  "texto": "Pasa una sola vez por partida, en un punto al azar del mapa. El arma puede quedar",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.937,
+  "t1": 129.058,
+  "tipo": "video",
+  "texto": "atorada en lo alto de un tanque de agua, o la recoge cualquier enemigo que pase por ahí. Lo mejor es mandar a Albóndiga a buscarla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.058,
+  "t1": 135.648,
+  "tipo": "video",
+  "texto": "Es una variante del bláster alienígena: hace veinte de daño menos, pero prende fuego a lo que toca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 135.648,
+  "t1": 145.468,
+  "tipo": "video",
+  "texto": "Y junto al Experimental MIRV, es el arma que más rápido se rompe de todo el juego. Jair nos pidió un top de armas únicas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.468,
+  "t1": 154.793,
+  "tipo": "video",
+  "texto": "Jair, esta es tan única que cae del cielo una vez en la vida. Y casi siempre, en la cabeza de otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.793,
+  "t1": 162.93,
+  "tipo": "video",
+  "texto": "Un ovni revienta sobre tu cabeza, y lo que te llevas es un arma que se rompe. Así es el Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.93,
+  "t1": 172.291,
+  "tipo": "video",
+  "texto": "Número trece. La espada de vertibird de Lily. En Jacobstown, el refugio de los supermutantes en la montaña, vive Lily:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.291,
+  "t1": 181.672,
+  "tipo": "video",
+  "texto": "una abuela nightkin que se puede unir a ti como compañera. Su espada es el rotor de un vertibird, atado a un palo con correas de cuero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.672,
+  "t1": 188.262,
+  "tipo": "video",
+  "texto": "Si le preguntas, te cuenta que lo sacó de un vertibird derribado cerca de Klamath, el pueblo de Fallout dos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 188.262,
+  "t1": 196.573,
+  "tipo": "video",
+  "texto": "y que Leo le enseñó a armarla. Con ella, a veces tumba al enemigo de un golpe. Y no hay forma de quitársela:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 196.573,
+  "t1": 205.233,
+  "tipo": "video",
+  "texto": "no sale de su inventario, y si la matas, la espada no aparece en su cadáver. Solo existe en sus manos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 205.233,
+  "t1": 213.593,
+  "tipo": "video",
+  "texto": "Cristian nos pidió un video de objetos únicos de New Vegas. Este es tan único, Cristian, que ni matando a una abuela lo consigues.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 213.593,
+  "t1": 222.93,
+  "tipo": "video",
+  "texto": "Y créeme, no quieres intentarlo. La abuela del Mojave no presta su espada. Ni muerta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.93,
+  "t1": 231.291,
+  "tipo": "video",
+  "texto": "Número doce. La granada cebo para mirelurks. En Fallout tres, Moira Brown te manda al monumento de Anchorage",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.291,
+  "t1": 240.869,
+  "tipo": "video",
+  "texto": "a probar cosas para su Guía de supervivencia del Yermo. Y el juego le tenía preparado un juguete: una granada que atrae a los mirelurks.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.869,
+  "t1": 249.069,
+  "tipo": "video",
+  "texto": "Sigue en los archivos, y solo sale por consola. Por fuera es una granada de fragmentación normal, y explota como una.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.069,
+  "t1": 254.086,
+  "tipo": "video",
+  "texto": "Pero hace cero de daño. Y los mirelurks la ignoran.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 254.086,
+  "t1": 266.226,
+  "tipo": "video",
+  "texto": "MRskuuull quiere que en Fallout cinco podamos tener mutascorpios de mascota. Y una reina. Con esta granada, ni los mirelurks te hacen caso. Empieza por algo más pequeño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.226,
+  "t1": 273.395,
+  "tipo": "video",
+  "texto": "Una rata topo. El cebo perfecto: no atrae a nadie y no lastima a nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 273.395,
+  "t1": 281.926,
+  "tipo": "video",
+  "texto": "Igualito que mis primeras transmisiones de radio. Número once. La artillería de Nellis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 281.926,
+  "t1": 290.926,
+  "tipo": "video",
+  "texto": "En la base aérea de Nellis viven los Boomers, una tribu que recibe a todo el que se acerca de la misma forma: a cañonazos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 290.926,
+  "t1": 300.166,
+  "tipo": "video",
+  "texto": "La puerta la vigila de día y de noche un equipo con un obús. En los archivos del juego hay un arma que dispara esos mismos proyectiles:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.166,
+  "t1": 309.978,
+  "tipo": "video",
+  "texto": "la artillería de Nellis, en versión de mano. Es casi igual al Fat Man, y es la única arma que usa proyectiles de artillería de Nellis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.978,
+  "t1": 314.537,
+  "tipo": "video",
+  "texto": "Nadie sabe para qué la hicieron. Solo sale por consola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 314.537,
+  "t1": 325.787,
+  "tipo": "video",
+  "texto": "Dave nos escucha desde el Mojave mientras mata saqueadores, y promete dedicarnos el siguiente bandido. Dave, ahí va tu saludo. Y si los bandidos se ponen pesados,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 325.787,
+  "t1": 334.297,
+  "tipo": "video",
+  "texto": "ya sabes dónde hay un cañón sin dueño. Un cañón sin propósito, en un juego sobre una guerra sin propósito.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.297,
+  "t1": 342.028,
+  "tipo": "video",
+  "texto": "Por lo menos es honesto. Número diez. La pistola de Sonora Cruz.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.028,
+  "t1": 350.698,
+  "tipo": "video",
+  "texto": "En Fallout tres, en el cuartel de los Reguladores, en un rincón oscuro del piso de arriba, está Sonora Cruz, la jefa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 350.698,
+  "t1": 359.059,
+  "tipo": "video",
+  "texto": "Ella te paga por cada dedo de los malvados que mates en el Yermo. En la funda lleva una pistola de diez milímetros única,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 359.059,
+  "t1": 367.169,
+  "tipo": "video",
+  "texto": "que hace cien de daño por disparo. Y nunca la usa: en cuanto empieza un tiroteo, Sonora huye.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 367.169,
+  "t1": 376.947,
+  "tipo": "video",
+  "texto": "La única forma oficial de tenerla es la consola. Pero unos jugadores encontraron otra, sin trampas, con ayuda de Albóndiga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 376.947,
+  "t1": 386.325,
+  "tipo": "video",
+  "texto": "Paul nos escucha mientras recorre el Yermo con Albóndiga. Paul, aquí tienes una misión para él. Que te traiga la pistola de la jefa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 386.325,
+  "t1": 395.43,
+  "tipo": "video",
+  "texto": "La jefa de la ley en el Yermo, con la mejor pistola de la zona. Y lo único que hace con ella es correr.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.43,
+  "t1": 405.121,
+  "tipo": "video",
+  "texto": "Número nueve. El láser de Liberty Prime. En Fallout tres, el robot gigante de la Hermandad del Acero dispara rayos por los ojos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 405.121,
+  "t1": 409.672,
+  "tipo": "video",
+  "texto": "Y ese rayo está programado como un arma más del juego.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 409.672,
+  "t1": 420.745,
+  "tipo": "video",
+  "texto": "Se llama Liberty Laser, y vale nueve millones seiscientas setenta y cuatro mil chapas. Si lo sacas por consola, en tus manos es invisible:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.745,
+  "t1": 428.145,
+  "tipo": "video",
+  "texto": "disparas rayos con la mano vacía. Y en automático, cuando el robot solo dispara de uno en uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 428.145,
+  "t1": 435.251,
+  "tipo": "video",
+  "texto": "Nueve millones de chapas, y ni siquiera se ve. Como los impuestos de antes de la guerra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 435.251,
+  "t1": 448.925,
+  "tipo": "video",
+  "texto": "Número ocho. El prototipo del rifle del Ferrocarril. En Fallout cuatro, la primera vez que entras al cuartel del Ferrocarril, Tom el Chapuzas está probando su invento con un agente, Terry.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.925,
+  "t1": 456.725,
+  "tipo": "video",
+  "texto": "Ese prototipo solo existe durante la prueba. Si se lo robas a Terry antes de que se levante del suelo, es tuyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.725,
+  "t1": 462.325,
+  "tipo": "video",
+  "texto": "Si tardas, desaparece para siempre. ¿El premio? Uno de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 462.325,
+  "t1": 469.246,
+  "tipo": "video",
+  "texto": "Dispara más lento que el rifle normal, solo carga un clavo, y no acepta ninguna modificación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 469.246,
+  "t1": 481.423,
+  "tipo": "video",
+  "texto": "El arma más difícil de robar del Ferrocarril. Y la peor. El Ferrocarril tiene ese efecto. Número siete. El Wazer Wifle.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.423,
+  "t1": 488.143,
+  "tipo": "video",
+  "texto": "En Fallout cuatro, cuando ya terminaste la historia con cualquier facción, tu propio hijo, el niño sintético,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 488.143,
+  "t1": 497.982,
+  "tipo": "video",
+  "texto": "te pide tres favores. Y ninguno de los tres aparece en tu lista de misiones. El premio es un rifle láser que nunca hay que recargar:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 497.982,
+  "t1": 505.104,
+  "tipo": "video",
+  "texto": "el cargador no se acaba. Y no es la primera vez. En Fallout tres, en Little Lamplight,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 505.104,
+  "t1": 513.637,
+  "tipo": "video",
+  "texto": "el pueblo de los niños, Biwwy te vende un rifle láser con el mismo nombre por quinientas chapas. Son dos juegos distintos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 513.637,
+  "t1": 524.777,
+  "tipo": "video",
+  "texto": "con dos niños distintos, y la misma forma de no pronunciar la erre. Número seis. El AX noventa Fury.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.777,
+  "t1": 532.877,
+  "tipo": "video",
+  "texto": "La guía oficial impresa de Fallout cuatro menciona un rifle de plasma único: el AX noventa Fury.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 532.877,
+  "t1": 540.324,
+  "tipo": "video",
+  "texto": "Automático, treinta y seis cargas por cargador, y un cincuenta por ciento más de daño contra los supermutantes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 540.324,
+  "t1": 549.058,
+  "tipo": "video",
+  "texto": "Lo buscas en el juego, y no está. En ningún lugar. Solo existe en los archivos, y se saca por consola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.058,
+  "t1": 555.43,
+  "tipo": "video",
+  "texto": "Te vendieron el mapa del tesoro. Y el tesoro no venía en la caja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 555.43,
+  "t1": 565.723,
+  "tipo": "video",
+  "texto": "Número cinco. El revólver del Forastero Misterioso. Con la ventaja Forastero Misterioso, a veces, en pleno V.A.T.S.,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 565.723,
+  "t1": 571.897,
+  "tipo": "video",
+  "texto": "aparece un tipo de gabardina, remata a tu enemigo de un disparo, y se va.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 571.897,
+  "t1": 583.321,
+  "tipo": "video",
+  "texto": "Su revólver Mágnum cuarenta y cuatro hace nueve mil de daño por disparo, en Fallout tres y en New Vegas. Y en New Vegas, encima, el arma nunca se desgasta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 583.321,
+  "t1": 589.951,
+  "tipo": "video",
+  "texto": "Por consola lo puedes tener. Pero si se lo das a cualquier otro personaje, no hace nada de daño:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 589.951,
+  "t1": 598.135,
+  "tipo": "video",
+  "texto": "solo mata en la mano del Forastero. Y si lo sueltas, ya no lo puedes recoger. El juego no te deja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 598.135,
+  "t1": 607.456,
+  "tipo": "video",
+  "texto": "Hay armas que solo funcionan con gabardina. Número cuatro. Las armas de prueba de New Vegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 607.456,
+  "t1": 619.43,
+  "tipo": "video",
+  "texto": "Los que hicieron el juego tenían sus propias armas para probarlo. Y siguen en los archivos. La Debug MegaPistol parece la pistola de nueve milímetros más común del Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 619.43,
+  "t1": 625.599,
+  "tipo": "video",
+  "texto": "Hace nueve mil novecientos noventa y nueve de daño por bala. Y The Disintegrator:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 625.599,
+  "t1": 633.749,
+  "tipo": "video",
+  "texto": "un rifle láser con mil de daño por disparo, más de tres mil ochocientos de daño por segundo, y siempre crítico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 633.749,
+  "t1": 645.43,
+  "tipo": "video",
+  "texto": "Lo que toca, queda hecho un montón de ceniza. Así se prueba un juego: disparándole a todo, hasta que no quede nada que probar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.43,
+  "t1": 650.93,
+  "tipo": "video",
+  "texto": "Interrumpimos la transmisión. SergeantDornan propone que esta radio salude así:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 650.93,
+  "t1": 660.11,
+  "tipo": "video",
+  "texto": "Hola, Yermo, aquí su radio favorita. Para ser su favorita nos falta un detalle: de cada cien personas que la escuchan,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 660.11,
+  "t1": 670.43,
+  "tipo": "video",
+  "texto": "solo cuatro están suscritas. Si ya llevas doce armas con nosotros, la que sigue es gratis: el botón de suscribirte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 670.43,
+  "t1": 678.24,
+  "tipo": "video",
+  "texto": "Número tres. La baliza de seguimiento. En Fallout cuatro, en el muelle de detrás del Shamrock Taphouse,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 678.24,
+  "t1": 687.998,
+  "tipo": "video",
+  "texto": "un niño, Donny Kowalski, jura que hay un monstruo marino en el puerto. Que le vio el ojo asomarse del agua y mirar alrededor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.998,
+  "t1": 693.928,
+  "tipo": "video",
+  "texto": "El ojo es un periscopio cubierto de algas: el del Yangtze, un submarino chino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 693.928,
+  "t1": 705.003,
+  "tipo": "video",
+  "texto": "Si ayudas al capitán Zao a sacarlo de ahí, te regala tres balizas. Tiras una, y una ojiva nuclear del submarino cae justo donde aterrizó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.003,
+  "t1": 709.903,
+  "tipo": "video",
+  "texto": "Funciona aunque Zao esté muerto, funciona en Far Harbor y en Nuka-World.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 709.903,
+  "t1": 721.878,
+  "tipo": "video",
+  "texto": "Y si se la metes en el bolsillo a un enemigo, también funciona. Un niño vio un monstruo, nadie le creyó, y ahora tienes un submarino nuclear con servicio a domicilio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.878,
+  "t1": 728.868,
+  "tipo": "video",
+  "texto": "Escucha a los niños. Número dos. El cañón nuclear.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.868,
+  "t1": 737.663,
+  "tipo": "video",
+  "texto": "En los archivos de Fallout cuatro hay un cañón idéntico al Broadsider, el cañón de barco que te regalan los robots del Constitution.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 737.663,
+  "t1": 747.658,
+  "tipo": "video",
+  "texto": "Pero no dispara balas de cañón. Dispara misiles nucleares, de muy corto alcance. Dos mil trescientos cuarenta y nueve de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 747.658,
+  "t1": 754.627,
+  "tipo": "video",
+  "texto": "En el juego nunca se usó. Solo está en un cofre de una sala de pruebas, o en la consola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 754.627,
+  "t1": 762.93,
+  "tipo": "video",
+  "texto": "Un misil nuclear de muy corto alcance. Lo diseñaron para que el último en enterarse fueras tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 762.93,
+  "t1": 770.253,
+  "tipo": "video",
+  "texto": "Número uno. The Faderator, el rifle del programador. Jason Fader trabajó en New Vegas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 770.253,
+  "t1": 778.088,
+  "tipo": "video",
+  "texto": "Y para probar sus cosas, se hizo una sala escondida dentro del juego: el Mentats Test Level.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 778.088,
+  "t1": 789.008,
+  "tipo": "video",
+  "texto": "Un salón como de refugio, con ratas gigantes, mantis, ocho brahmanes cargadores de agua, y tres Powder Gangers que no pelean: solo huyen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 789.008,
+  "t1": 797.891,
+  "tipo": "video",
+  "texto": "Si intentas salir por cualquier puerta, el juego te regresa al principio. Y en las mesas, hasta seis copias de su rifle.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 797.891,
+  "t1": 805.631,
+  "tipo": "video",
+  "texto": "Por fuera es un rifle Gauss normal. Por dentro, ciento sesenta y ocho disparos por segundo, de tres en tres,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 805.631,
+  "t1": 813.651,
+  "tipo": "video",
+  "texto": "como una escopeta. Veinte mil ciento sesenta de daño por segundo. Y la munición nunca baja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 813.651,
+  "t1": 822.071,
+  "tipo": "video",
+  "texto": "Cada expansión grande de New Vegas trajo su propia copia, idéntica. Jason Fader se olvidó de quitar la sala.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 822.071,
+  "t1": 832.851,
+  "tipo": "video",
+  "texto": "Y se olvidó de quitar el rifle. Hay quien deja su firma en los créditos. Jason Fader la dejó en un rifle que no se acaba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 832.851,
+  "t1": 839.451,
+  "tipo": "video",
+  "texto": "Si alguna vez tuviste una de estas sin consola, eres más raro que ellas. Cuéntalo en los comentarios:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 839.451,
+  "t1": 848.691,
+  "tipo": "video",
+  "texto": "todos se leen, y los mejores salen en la próxima transmisión. Óscar nos escribió que le encantan estas transmisiones de Fallout y las de Skyrim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 848.691,
+  "t1": 856.951,
+  "tipo": "video",
+  "texto": "Las de Skyrim salen en Crónicas de Tamriel, nuestro canal hermano. Te lo dejo aquí al final. Esto fue Radio Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 856.951,
+  "t1": 865.625,
+  "tipo": "video",
+  "texto": "Suscríbete, y si encuentras una sala con brahmanes y ninguna salida, no toques nada.",
+  "clip_s": 8
+ }
+]

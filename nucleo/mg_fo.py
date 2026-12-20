@@ -38,6 +38,10 @@ Letra: Bahnschrift condensada (el juego usa una sans condensada parecida); termi
   interruptor(con, sin, rasgo)          (10-dic) casilla del rasgo YERMO SALVAJE que se marca y enciende CON / tacha SIN
   brujula(conocidas, oculta)            (10-dic) barra de brújula del HUD que gira; donde no hay marcador late un «?» rojo
   ramas(origen, opciones)               (10-dic) árbol de consecuencias: una decisión y sus ramas con foto (vivas / apagadas)
+  consola(lineas, sello, cab)           (19-dic) consola de comandos de Bethesda que teclea `player.additem …` y responde; sello SOLO CONSOLA
+  desborde(titulo, normal, raro)        (19-dic) FUERA DE ESCALA: barra del arma normal vs la rara que revienta la regla (×N)
+  cadencia(nombre, por_s, normal)       (19-dic) UN SEGUNDO A CÁMARA LENTA: cabezal que barre 1 s y marca cada disparo
+  ventana(titulo, accion, quien)        (19-dic) OPORTUNIDAD ÚNICA: ventana de tiempo que se cierra (éxito o DESAPARECIDO)
   (3-dic) antes_despues(…, alfa=.93) sobre cielo blanco; objetivo con panel .70 y aviso con sombra oscura difusa (se leían mal sobre fondo claro)
 Entrada de cada panel = ENCENDIDO DE CRT (franja que se abre en vertical con parpadeo de fósforo); salida con apagón corto.
 Probar SIEMPRE con una hoja de cuadros (`_prueba_mg.py` del video) y en `FAB_FX_FINAL=1 fab.py <v> fx hoja` antes del render.
@@ -1886,5 +1890,225 @@ def hilo(nodos, titulo="EL CÍRCULO", cierra=True, sello=None, w=1500, h=760):
                 cy = sum(p[1] for p in pts) / len(pts)
                 _sello(im, sello, cx, cy, min(1.0, (dt - t_c) / .9), tam=56, giro=-6)
         _pie(d, x0, M + h - 10, x1, 220)
+        return _crt(im, dt, dur)
+    return fn
+
+
+# ================================================================== (19-dic, fo_armas_nunca) 4 animaciones NUEVAS (§R48)
+_GRIS = (214, 218, 214)
+_GRIS_T = (150, 158, 150)
+
+
+def consola(lineas, sello=None, cab=None, w=1500, vel=34):
+    """CONSOLA DE DESARROLLO de Bethesda (la tecla º/~): franja negra translúcida que BAJA desde arriba, texto blanco en
+    Consolas, el comando se teclea en la línea de entrada «]» con cursor y, al dar Enter, sube al historial con su
+    respuesta en gris debajo. `lineas` = [(comando, respuesta)], uno por marca. `sello` (p. ej. «SOLO CONSOLA») cae al final
+    en rojo sobre la franja. Nada de verde: es la consola del motor, no el Pip-Boy."""
+    fm = fuente("m", 34)
+    fr = fuente("m", 30)
+    fc = fuente("b", 26, "Bold Condensed")
+    lh = 46
+    h = int(70 + lh * (2 * len(lineas) + 1) + 30)
+    M = 30
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rectangle((M, M, M + w, M + h), fill=(0, 0, 0, 196))
+        d.line([(M, M + h), (M + w, M + h)], fill=_GRIS + (230,), width=3)
+        if cab:
+            _txt(d, (M + 24, M + 30), cab, fc, _GRIS_T, "lm", 230)
+        # cuándo arranca cada comando y cuándo se «envía»
+        t_ini = [_marca_t(marcas, k, .45 + 2.2 * k) for k in range(len(lineas))]
+        hist = []
+        entrada, cur_t = "", 0.0
+        for k, (cmd, resp) in enumerate(lineas):
+            t0 = t_ini[k]
+            t_env = t0 + len(cmd) / vel + .35
+            if dt >= t_env:
+                hist.append(("] " + cmd, _GRIS))
+                if resp and dt >= t_env + .25:
+                    hist.append((resp, _GRIS_T))
+            elif dt >= t0:
+                entrada = cmd[:int((dt - t0) * vel)]
+        y_in = M + h - 46
+        y = y_in - lh
+        for s, col in reversed(hist):                         # el historial crece hacia arriba
+            if y < M + 54:
+                break
+            _txt(d, (M + 28, y), s, fm if col == _GRIS else fr, col, "lm", 255, brillo=False)
+            y -= lh
+        d.line([(M + 14, y_in - 26), (M + w - 14, y_in - 26)], fill=_GRIS_T + (90,), width=1)
+        s = "] " + entrada
+        _txt(d, (M + 28, y_in), s, fm, (255, 255, 255), "lm", 255, brillo=False)
+        if _cursor(dt):
+            xc = M + 28 + _ancho(s, fm) + 4
+            d.rectangle((xc, y_in - 17, xc + 18, y_in + 17), fill=(255, 255, 255, 230))
+        if sello:
+            t_s = _marca_t(marcas, len(lineas), t_ini[-1] + len(lineas[-1][0]) / vel + 1.0)
+            _sello(im, sello, M + w - 260, M + h / 2 + 6, (dt - t_s) / .9, tam=64, giro=-7)
+        u = _eo(dt / .35)                                     # baja desde arriba como la consola real
+        out = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        out.alpha_composite(im, (0, int(-(1 - u) * (h + M))))
+        q = dur - dt
+        return _bgra(out, min(1.0, q / .3) if q < .3 else 1.0)
+    return fn
+
+
+def desborde(titulo, normal, raro, unidad="DAÑO POR DISPARO", cab="COMPARADOR · INV", w=1300, escala=5.0):
+    """FUERA DE ESCALA: dos barras de daño sobre la misma regla. La normal (`normal` = (nombre, valor)) se llena a 1/`escala`
+    de la regla; la rara (`raro`) crece, llega al borde del panel, lo RAJA y se sale por la derecha con temblor mientras su
+    cifra rueda; cae el rótulo rojo «×N FUERA DE ESCALA». Marca 0 = barra normal, marca 1 = barra rara."""
+    fc = fuente("b", 30, "Bold Condensed")
+    ft = ajustar(titulo, "b", 50, w - 80, peso="Bold Condensed")
+    fn_ = fuente("b", 36)
+    fv = fuente("mb", 44)
+    fx = fuente("b", 46, "Bold Condensed")
+    h = 430
+    SAL = 300                                                 # lienzo extra a la derecha: por ahí se sale la barra
+    tope = normal[1] * escala
+    factor = raro[1] / max(1e-6, normal[1])
+
+    def fn(dt, dur, marcas):
+        base, M = _panel(w, h)
+        im = Image.new("RGBA", (base.width + SAL, base.height), (0, 0, 0, 0))
+        im.alpha_composite(base)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 24, M + w - 24
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        _txt(d, (x0 + 10, M + 84), titulo, ft, VERDE, "lm", 255 * _eo((dt - .1) / .3))
+        xb, xe = x0 + 10, x1 - 10                             # regla
+        L = xe - xb
+        for k in range(6):                                    # marcas de la regla
+            xx = xb + L * k / 5
+            d.line([(xx, M + h - 70), (xx, M + h - 56)], fill=APAGADO + (255,), width=2)
+        d.line([(xb, M + h - 63), (xe, M + h - 63)], fill=APAGADO + (255,), width=2)
+        filas = [(normal, _marca_t(marcas, 0, .45), False), (raro, _marca_t(marcas, 1, 1.3), True)]
+        for k, ((nom, val), t0, es_raro) in enumerate(filas):
+            y = M + 150 + k * 110
+            u = (dt - t0) / (1.6 if es_raro else .6)
+            if u <= 0:
+                continue
+            _txt(d, (xb, y), nom, fn_, VERDE_T if not es_raro else BLANCO, "lm", 255 * _eo(u * 3))
+            yb = y + 34
+            if not es_raro:
+                ln = L * (val / tope) * _eo(u)
+                d.rectangle((xb, yb, xb + ln, yb + 34), fill=VERDE + (235,))
+                _txt(d, (xb + ln + 14, yb + 17), f"{int(round(val * _eo(u))):,}".replace(",", " "), fv, VERDE, "lm", 255)
+                continue
+            k_v = min(1.0, u) ** 2.2                          # arranca lento y se dispara
+            v = val * k_v
+            ln = L * v / tope
+            tb = 0
+            if ln > L:                                        # se sale: tiembla y raja el borde
+                tb = int(5 * math.sin(dt * 70))
+                ln = L + (SAL + 60) * _eo((ln - L) / (L * 3))
+                xr = M + w
+                for j in range(5):
+                    yy = yb - 30 + j * 22
+                    d.line([(xr - 10 + (j % 2) * 18, yy), (xr + 8 - (j % 2) * 16, yy + 22)], fill=ROJO + (255,), width=4)
+            d.rectangle((xb, yb + tb, xb + ln, yb + 34 + tb), fill=ROJO + (240,))
+            d.rectangle((xb, yb + tb, xb + min(ln, L * normal[1] / tope), yb + 34 + tb), fill=VERDE + (235,))
+            sv = f"{int(round(v)):,}".replace(",", " ")
+            _txt(d, (min(xb + ln + 14, xe - _ancho(sv, fv)), yb - 26 + tb), sv, fv, BLANCO, "lm", 255)
+            if u > 1.05:
+                kx = _eo((u - 1.05) / .25)
+                sx = f"×{factor:,.0f}  FUERA DE ESCALA".replace(",", " ")
+                _txt(d, (xe, M + h - 26), sx, fx, ROJO, "rm", 255 * kx)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def cadencia(nombre, por_s, normal, titulo="UN SEGUNDO DE FUEGO", cab="CADENCIA", w=1400, barrido=1.8):
+    """UN SEGUNDO, A CÁMARA LENTA: regla de 0 a 1 s y un cabezal que la barre en `barrido` s. En la fila del arma normal
+    (`normal` = (nombre, disparos/s)) caen pocos casquillos; en la del arma rara caen `por_s` rayas tan juntas que se vuelven
+    una franja que vibra; los contadores suben al paso del cabezal. Marca 0 = arranca el barrido."""
+    fc = fuente("b", 30, "Bold Condensed")
+    ft = ajustar(titulo, "b", 48, w - 80, peso="Bold Condensed")
+    fn_ = fuente("b", 34)
+    fv = fuente("mb", 52)
+    h = 470
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 24, M + w - 24
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .45))
+        _txt(d, (x0 + 10, M + 82), titulo, ft, VERDE, "lm", 255 * _eo((dt - .1) / .3))
+        xb, xe = x0 + 10, x1 - 200
+        L = xe - xb
+        t0 = _marca_t(marcas, 0, .7)
+        p = max(0.0, min(1.0, (dt - t0) / barrido))
+        yr = M + h - 60
+        d.line([(xb, yr), (xe, yr)], fill=APAGADO + (255,), width=2)
+        for k in range(11):
+            d.line([(xb + L * k / 10, yr - (12 if k % 5 == 0 else 6)), (xb + L * k / 10, yr)], fill=APAGADO + (255,), width=2)
+        f_r = fuente("b", 24)
+        _txt(d, (xb, yr + 22), "0 s", f_r, APAGADO_LEE, "lm", 255)
+        _txt(d, (xe, yr + 22), "1 s", f_r, APAGADO_LEE, "rm", 255)
+        for k, (nom, n, col) in enumerate([(normal[0], normal[1], VERDE_T), (nombre, por_s, BLANCO)]):
+            y = M + 150 + k * 120
+            _txt(d, (xb, y), nom, fn_, col, "lm", 255 * _eo((dt - .2 - .15 * k) / .3))
+            yb = y + 30
+            d.rectangle((xb, yb, xe, yb + 50), outline=APAGADO + (200,), width=1)
+            vistos = int(n * p + 1e-6)
+            for j in range(vistos):
+                xx = xb + L * (j + .5) / n
+                if n > 40:
+                    jit = int(3 * math.sin(dt * 90 + j))
+                    d.line([(xx, yb + 4 + jit), (xx, yb + 46 + jit)], fill=VERDE + (255,), width=2)
+                else:
+                    d.rectangle((xx - 7, yb + 8, xx + 7, yb + 42), fill=VERDE_T + (255,))
+            sv = f"{vistos}"
+            _txt(d, (x1 - 20, yb + 25), sv, fv, BLANCO if (k == 1 and 0 < p < 1) else VERDE, "rm", 255 * _eo((dt - .3) / .3))
+        if 0 < p < 1:                                         # cabezal
+            xc = xb + L * p
+            d.line([(xc, M + 160), (xc, yr)], fill=BLANCO + (230,), width=3)
+        if p >= 1:
+            kx = _eo((dt - t0 - barrido) / .3)
+            _txt(d, (xe, M + 82), f"×{por_s / normal[1]:.0f}", fuente("b", 56, "Bold Condensed"), ROJO, "rm", 255 * kx)
+        return _crt(im, dt, dur)
+    return fn
+
+
+def ventana(titulo, accion, quien, exito=True, resultado=None, fallo="DESAPARECIDO", cab="OPORTUNIDAD ÚNICA", w=1100):
+    """VENTANA DE SEGUNDOS: el aviso de lo que se acaba («TERRY SE LEVANTA»), una barra que se VACÍA y el botón de acción
+    «[E] ROBAR» que late. Con `exito` el botón se pulsa en la marca 0 (se llena, la barra se congela y se teclea
+    `resultado`); sin él la barra llega a cero y cae el sello `fallo`. `quien` = a quién se le roba (línea de debajo)."""
+    fc = fuente("b", 28, "Bold Condensed")
+    ft = ajustar(titulo, "b", 50, w - 80, peso="Bold Condensed")
+    fq = ajustar(quien, "b", 32, w - 80)
+    fb = fuente("b", 42, "Bold Condensed")
+    fr = ajustar(resultado or "", "b", 34, w - 80)
+    h = 380
+
+    def fn(dt, dur, marcas):
+        im, M = _panel(w, h, alfa=.8)
+        d = ImageDraw.Draw(im)
+        x0, x1 = M + 22, M + w - 22
+        _cabecera(d, x0, M + 18, x1, cab, fc, 255, _eo(dt / .4), engrane=False)
+        _txt(d, (x0 + 10, M + 82), titulo, ft, VERDE, "lm", 255 * _eo((dt - .1) / .3))
+        _txt(d, (x0 + 10, M + 130), quien, fq, VERDE_T, "lm", 255 * _eo((dt - .25) / .3))
+        t_p = _marca_t(marcas, 0, dur * .55) if exito else 1e9
+        t_fin = dur * .78
+        tt = min(dt, t_p)
+        resto = max(0.0, 1 - max(0.0, tt - .3) / max(.1, t_fin - .3))
+        yb = M + 180
+        col = VERDE if resto > .35 else ROJO
+        d.rectangle((x0 + 10, yb, x1 - 10, yb + 34), outline=APAGADO + (255,), width=2)
+        d.rectangle((x0 + 12, yb + 2, x0 + 12 + (x1 - x0 - 24) * resto, yb + 32), fill=col + (235,))
+        pulsado = dt >= t_p
+        bw, bh = 300, 70
+        bx, by = (x0 + x1) / 2 - bw / 2, yb + 62
+        late = 1 + .06 * math.sin(dt * 12) if not pulsado else 1.0
+        bw2, bh2 = bw * late, bh * late
+        bx2, by2 = bx - (bw2 - bw) / 2, by - (bh2 - bh) / 2
+        d.rectangle((bx2, by2, bx2 + bw2, by2 + bh2), outline=VERDE + (255,), width=4,
+                    fill=(VERDE + (255,)) if pulsado else (10, 52, 16, 220))
+        _txt(d, (bx2 + bw2 / 2, by2 + bh2 / 2), accion, fb, OSCURO if pulsado else VERDE, "mm", 255, brillo=not pulsado)
+        if exito and pulsado and resultado:
+            _txt(d, (x0 + 10, M + h - 30), resultado[:int((dt - t_p - .2) * 50)], fr, BLANCO, "lm", 255)
+        if not exito:
+            _sello(im, fallo, (x0 + x1) / 2, yb + 96, (dt - t_fin) / .9, tam=70, giro=-6)
         return _crt(im, dt, dur)
     return fn

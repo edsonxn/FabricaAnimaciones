@@ -204,8 +204,11 @@ def _f(nombres, tam):
     return ImageFont.truetype(r, tam)
 
 
-def _hace(fecha):
+def _hace(fecha, en=False):
     d = (dt.date.today() - dt.date.fromisoformat(fecha)).days
+    if en:      # 19-dic-2026: canales en inglés (Mapped in Blocks, Wild Next Door) con la fecha como en YouTube en inglés
+        n, u = (0, "") if d < 1 else (d, "day") if d < 7 else (d // 7, "week") if d < 31 else (d // 30, "month")
+        return "today" if not n else f"{n} {u}{'s' if n > 1 else ''} ago"
     return "hoy" if d < 1 else f"hace {d} día{'s' if d > 1 else ''}" if d < 7 else f"hace {d // 7} semana{'s' if d >= 14 else ''}" \
         if d < 31 else f"hace {d // 30} mes{'es' if d >= 60 else ''}"
 
@@ -236,7 +239,7 @@ def _linea(d, x, y, texto, fuente, emo):
             x += d.textlength(t, font=fuente)
 
 
-def tarjeta(c, salida, ancho=1000, max_lineas=5):
+def tarjeta(c, salida, ancho=1000, max_lineas=5, en=False):
     """Tarjeta tipo comentario de YouTube (modo oscuro) con los datos REALES; PNG con transparencia."""
     nombre, cuerpo, meta = _f(("Roboto-Medium.ttf", "segoeuib.ttf"), 34), _f(("Roboto-Regular.ttf", "segoeui.ttf"), 38), \
         _f(("Roboto-Regular.ttf", "segoeui.ttf"), 30)
@@ -260,7 +263,7 @@ def tarjeta(c, salida, ancho=1000, max_lineas=5):
     im.paste(foto, (pad, pad), m)
     x = pad + av + 28
     d.text((x, pad - 2), c["autor"], font=nombre, fill=(241, 241, 241))
-    d.text((x + d.textlength(c["autor"], font=nombre) + 16, pad + 2), _hace(c["fecha"]), font=meta, fill=(170, 170, 170))
+    d.text((x + d.textlength(c["autor"], font=nombre) + 16, pad + 2), _hace(c["fecha"], en), font=meta, fill=(170, 170, 170))
     y = pad + 50
     emo = _f(("seguiemj.ttf",), 34)
     for ln in lineas:
@@ -299,5 +302,9 @@ def pegatina(video, canal, id_com):
         sys.exit(f"El comentario {id_com} ya se {marca}: no se repite. Elige otro.")
     if marca:
         print(f"⚠ {c['autor']}: {marca}")
-    sal = tarjeta(c, os.path.join(yt.RAIZ, "videos", video, "pegatinas", f"com_{id_com}.png"))
+    try:
+        en = json.load(open(os.path.join(yt.RAIZ, "canales", f"{_alias(cid)}.json"), encoding="utf-8")).get("idioma") == "en"
+    except (OSError, ValueError):
+        en = False
+    sal = tarjeta(c, os.path.join(yt.RAIZ, "videos", video, "pegatinas", f"com_{id_com}.png"), en=en)
     print(f"pegatina -> {sal}\n  en efectos.py: peg(<seg>, \"com_{id_com}\", \"\", tam=760, x=.30, y=.30)")

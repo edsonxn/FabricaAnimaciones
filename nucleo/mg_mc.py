@@ -656,3 +656,183 @@ if __name__ == "__main__":                                  # hoja de prueba: py
     out = os.path.join(os.path.dirname(AQUI), "videos", "mc_herobrine", "previews", "_mg_mc.jpg")
     hoja.save(out, quality=85)
     print(out)
+
+
+# ================================================================================================ mc_farlands (19-dic-2026)
+# Piezas nuevas (§R48): f3 (pantalla de depuración con coordenadas que corren y TIEMBLAN), splash (texto amarillo del menú
+# que late junto al logo), viaje (barra de 12,5 M de bloques: Steve + Wolfie avanzan y los hitos del temblor se encienden),
+# bits (entero de 32 bits en bloques: se llena y se ATORA en el techo), args_java (campo de argumentos de Java que se escribe).
+def _cara_steve(lado):
+    return textura("entity/player/wide/steve.png").crop((8, 8, 16, 16)).resize((lado, lado), Image.NEAREST)
+
+
+def _cara_lobo(lado):
+    return textura("entity/wolf/wolf_tame.png").crop((4, 4, 10, 10)).resize((lado, lado), Image.NEAREST)
+
+
+def _num(n):
+    return f"{int(n):,}"
+
+
+def f3(x_de, x_a, z=0.0, version="Minecraft Beta 1.7.3", dur_cuenta=2.5, temblor_desde=4096, esc=5, x0=24, y0=24):
+    """pantalla F3 de la Beta (arriba a la izq.): la X corre de x_de a x_a en dur_cuenta (desde la marca 0) y el texto
+    TIEMBLA a saltos con amplitud que se dobla con la distancia (como el jitter real: leve a 4 096, un bloque a 8 388 608)."""
+    cab = tx(f"{version} (60 fps, 0 chunk updates)", esc, BLANCO)
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .15, .3)
+        t0 = _m(marcas, 0, 0)
+        xv = x_de + (x_a - x_de) * suave((dt - t0) / dur_cuenta)
+        lineas = [cab, tx(f"x: {xv:,.5f}", esc, BLANCO), tx("y: 72.62000", esc, BLANCO), tx(f"z: {z:,.5f}", esc, BLANCO)]
+        p = Image.new("RGBA", (max(l.width for l in lineas) + 24, 12 + 11 * esc * len(lineas)), (0, 0, 0, 150))
+        for i, l in enumerate(lineas):
+            p.alpha_composite(l, (12, 6 + i * 11 * esc))
+        amp = 0
+        if abs(xv) > temblor_desde:
+            amp = min(24, max(0, (np.log2(abs(xv)) - np.log2(temblor_desde)) * 2.2))
+        q = int(dt * 12)                                   # salta 12 veces por segundo, a saltos (no suave)
+        rng = np.random.default_rng(q)
+        dx, dy = (rng.integers(-1, 2, 2) * amp).tolist() if amp else (0, 0)
+        pon(im, p, x0 + dx, y0 + dy, a, centro=False)
+        return bgra(im)
+    return fn
+
+
+def splash(texto, x=.5, y=.34, logo=True, esc=7):
+    """el menú principal: logo MINECRAFT y el texto amarillo de bienvenida girado −20° que LATE (como el juego)."""
+    lg = textura("gui/title/minecraft.png")
+    lg = lg.resize((lg.width * 7 // 8, lg.height * 7 // 8), Image.NEAREST)
+    s0 = halo(tx(texto, esc, AMARILLO), 6, .8).rotate(20, expand=True, resample=Image.NEAREST)
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .3, .4)
+        cx, cy = W * x, H * y
+        if logo:
+            pon(im, halo(lg, 10, .6) if False else lg, cx, cy, a)
+        t0 = _m(marcas, 0, .35)
+        e = (1.8 - abs(np.sin((dt - t0) * 2 * np.pi)) * .1) / 1.8 * suave((dt - t0) / .2) * 1.15
+        if e > .02:
+            p = s0.resize((max(1, int(s0.width * e)), max(1, int(s0.height * e))), Image.NEAREST)
+            px = min(cx + lg.width * .36, W - p.width / 2 - 30)     # 19-dic: un splash largo no se sale del cuadro
+            pon(im, p, px, min(cy + lg.height * .42, H - p.height / 2 - 30), a)
+        return bgra(im)
+    return fn
+
+
+def viaje(hitos, total=12550821, titulo_="FAR LANDS OR BUST", y=.70, x0=.08, x1=.92, esc=4, dur_paso=.8, inicio=0):
+    """barra de bloques de pasto de 0 a `total`; Steve + Wolfie avanzan hito por hito (uno por marca de la voz); cada hito =
+    (bloques, «etiqueta»); al pasar se enciende su bandera. El muro de las Far Lands (piedra con hoyos) espera al final."""
+    pasto, piedra = textura("block/grass_block_side.png"), textura("block/stone.png")
+    lado = 40
+    caras = (_cara_steve(84), _cara_lobo(70))
+    cab = placa_tx(titulo_, 5, AMARILLO)
+    muro = Image.new("RGBA", (lado * 2, lado * 5))
+    rng = np.random.default_rng(7)
+    for i in range(2):
+        for j in range(5):
+            muro.alpha_composite(piedra.resize((lado, lado), Image.NEAREST), (i * lado, j * lado))
+            if rng.random() < .35:
+                ImageDraw.Draw(muro).rectangle((i * lado + 8, j * lado + 10, i * lado + 30, j * lado + 28), fill=(10, 10, 14, 255))
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .3, .4)
+        X0, X1, Y = W * x0, W * x1, H * y
+        n = int((X1 - X0) // lado)
+        for i in range(n):
+            pon(im, pasto.resize((lado, lado), Image.NEAREST), X0 + i * lado, Y, a, centro=False)
+        pon(im, muro, X1 + 4, Y - muro.height + lado, a, centro=False)
+        pon(im, cab, (X0 + X1) / 2, Y - 250, a)
+        # avance: interpola entre hitos según las marcas
+        pos, k = inicio, 0
+        for i, (b, _) in enumerate(hitos):
+            tm = _m(marcas, i, .6 + i * 1.2)
+            if dt >= tm:
+                pos_prev = hitos[i - 1][0] if i else inicio
+                pos = pos_prev + (b - pos_prev) * suave((dt - tm) / dur_paso)
+                k = i + 1
+        fx_ = X0 + (X1 - X0) * pos / total
+        for i, (b, et) in enumerate(hitos):
+            hx = X0 + (X1 - X0) * b / total
+            on = i < k
+            d = ImageDraw.Draw(im)
+            d.rectangle((hx - 3, Y - 70, hx + 3, Y), fill=(255, 255, 85, int(255 * a)) if on else (90, 90, 90, int(200 * a)))
+            if on:
+                e_ = placa_tx(et, 4, AMARILLO)
+                pon(im, e_, hx, Y + lado + 30 + (i % 2) * 44, a * suave((dt - _m(marcas, i, 0)) / .3))
+        salto = abs(np.sin(dt * 9)) * 6
+        pon(im, caras[1], fx_ - 80, Y - 40 - salto, a)
+        pon(im, caras[0], fx_, Y - 50 - abs(np.sin(dt * 9 + 1.3)) * 6, a)
+        cnt = halo(tx(_num(pos) + " blocks", 5, BLANCO), 6, .8)
+        pon(im, cnt, (X0 + X1) / 2, Y - 170, a)
+        return bgra(im)
+    return fn
+
+
+def bits(n=32, y=.46, titulo_="32-BIT WHOLE NUMBER", dur_llenar=2.6, esc=4):
+    """el entero de 32 bits en bloques: el número sube y los bits se encienden (oro = 1, piedra = 0); al llegar a
+    2,147,483,647 los 31 bits quedan en oro, el número se ATORA y parpadea en rojo «MAX» (desde la marca 1)."""
+    oro, piedra, rojo = (textura(f"block/{b}.png") for b in ("gold_block", "stone", "redstone_block"))
+    lado = 48
+    cab = placa_tx(titulo_, 5, AMARILLO)
+    tope = 2 ** 31 - 1
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .3, .4)
+        t0, t_max = _m(marcas, 0, 0), _m(marcas, 1, None)
+        f = suave((dt - t0) / dur_llenar)
+        v = int(tope * f ** 3) if f < 1 else tope
+        ancho = n * lado
+        X0 = W / 2 - ancho / 2
+        for i in range(n):
+            bit = (v >> (n - 1 - i)) & 1 if i else 0                   # el primero = signo (siempre 0)
+            tex = rojo if i == 0 else (oro if bit else piedra)
+            pon(im, tex.resize((lado - 4, lado - 4), Image.NEAREST), X0 + i * lado, H * y, a, centro=False)
+        pon(im, cab, W / 2, H * y - 70, a)
+        roj = t_max is not None and dt >= t_max
+        col = ROJO if roj and int(dt * 4) % 2 == 0 else BLANCO
+        num = halo(tx(_num(v), 9, col), 8, .8)
+        pon(im, num, W / 2, H * y + lado + 90, a)
+        if roj:
+            s = halo(tx("MAX - IT STOPS GROWING", 5, ROJO), 6, .8)
+            pon(im, s, W / 2, H * y + lado + 180, a * suave((dt - t_max) / .25))
+        return bgra(im)
+    return fn
+
+
+def args_java(texto, titulo_="JVM ARGUMENTS", resalta="ENABLE_FARLANDS", x=.5, y=.40, esc=4, cps=28):
+    """campo de texto del lanzador: los argumentos de Java se escriben letra a letra (desde la marca 0) con cursor; al
+    terminar, la palabra `resalta` se pone amarilla."""
+    cab = tx(titulo_, esc + 1, AMARILLO)
+    w = max(1100, tx(texto, esc).width + 80)
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .3, .4)
+        t0 = _m(marcas, 0, .3)
+        k = int(clamp((dt - t0) * cps, 0, len(texto)))
+        p = panel(w, 190)
+        p.alpha_composite(cab, (30, 22))
+        campo = Image.new("RGBA", (w - 60, 70), (0, 0, 0, 255))
+        ImageDraw.Draw(campo).rectangle((0, 0, w - 61, 69), outline=(160, 160, 160, 255), width=3)
+        hecho = k >= len(texto)
+        if hecho and resalta in texto:
+            i = texto.index(resalta)
+            partes = [(texto[:i], BLANCO), (resalta, AMARILLO), (texto[i + len(resalta):], BLANCO)]
+        else:
+            partes = [(texto[:k], BLANCO)]
+        xx = 16
+        for s, c in partes:
+            if s:
+                t = tx(s, esc, c)
+                campo.alpha_composite(t, (xx, 22))
+                xx += t.width
+        if int(dt * 2.5) % 2 == 0:
+            campo.alpha_composite(tx("_", esc, BLANCO), (xx + 2, 22))
+        p.alpha_composite(campo, (30, 90))
+        pon(im, p, W * x, H * y, a)
+        return bgra(im)
+    return fn

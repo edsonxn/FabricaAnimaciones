@@ -6,12 +6,47 @@
   "estilo": "Canal en INGLÉS (alta 14-dic-2026, bajo la cuenta de Google de Edsonxn) de historia, secretos y origen de las cosas de Minecraft con el Kit Atlas en VOXEL: el mapa que se levanta en bloques y la escena dirigida frase por frase (demo videos/_atlas_minecraft, docs/estilo_atlas3d.md §11). Voz Alex yl2ZDV1MzN4HbQJbMihG (ElevenLabs, eleven_v4_turbo, language_code en). SIN música de C418/Lena Raine (un reclamo apaga el doblaje automático a 20 idiomas): música propia sin reclamos + SFX del juego. Nombres y textos de la versión inglesa del juego. Competencia: Block Facts, Flatlife, Skip the Tutorial, Sipover (estilo_atlas3d §11.0).",
   "horario": {
     "zona": "America/Mexico_City",
-    "hora_local": null,
-    "utc": null,
-    "ciclo_dias": null,
-    "nota": "Sin decidir: canal nuevo sin datos; público objetivo en inglés (EE. UU.) + doblaje automático."
+    "hora_local": "08:00",
+    "utc": "14:00",
+    "ciclo_dias": 3,
+    "nota": "15-dic-2026, sin datos propios: medidos los últimos largos de 6 competidores (API): picos 13-14 UTC (Flatlife sáb 13:00, Skip the Tutorial lun 14:03) y 01 UTC; días más usados sáb (24) y lun (21). 14:00 UTC = 8:00 CDMX / 9:00 ET / 15:00 Europa: mañana en EE. UU. y tarde en Europa para el doblaje a 20 idiomas; vacaciones escolares desde el 19-dic. Revisar con Studio «Horas de actividad» tras 2-3 videos.",
+    "historial": [
+      {
+        "fecha": "2026-12-15",
+        "hora_local": "08:00",
+        "motivo": "primer video; el usuario dejó la hora a Claude; 15-dic-2026, sin datos propios: medidos los últimos largos de 6 competidores (API): picos 13-14 UTC (Flatlife sáb 13:00, Skip the Tutorial lun 14:03) y 01 UTC; días más usados sáb (24) y lun (21). 14:00 UTC = 8:00 CDMX / 9:00 ET / 15:00 Europa: mañana en EE. UU. y tarde en Europa para el doblaje a 20 idiomas; vacaciones escolares desde el 19-dic. Revisar con Studio «Horas de actividad» tras 2-3 videos."
+      }
+    ]
   },
-  "publicados": [],
+  "publicados": [
+    {
+      "titulo": "Far Lands: Minecraft's BROKEN Edge Took 14 Years",
+      "id": "v6Upu2sHauc",
+      "programado": "2026-12-21T14:00:00Z",
+      "video": "mc_farlands",
+      "fecha": null,
+      "visibilidad": "private",
+      "formato": "9:58, SECUENCIA YT + Kit Atlas VOXEL 51 % (9 tomas, Gavilán), voz Alex; miniatura EN Flow (ES pendiente en Studio); subido 19-dic 20:40"
+    },
+    {
+      "titulo": "Herobrine Was Removed 33 Times. He Never EXISTED",
+      "id": "1QC6hfh2y0s",
+      "programado": "2026-12-19T14:00:00Z",
+      "video": "mc_herobrine",
+      "fecha": null,
+      "visibilidad": "private",
+      "formato": "v2 alargada (11:21.2, SECUENCIA YT + Kit Atlas VOXEL 54 %, voz Alex, streams reales de 2010); miniatura EN (ES pendiente en Studio)"
+    },
+    {
+      "titulo": "Herobrine Was Removed 33 Times. He Never EXISTED",
+      "id": "rcPwVvpoLAs",
+      "programado": null,
+      "video": "mc_herobrine",
+      "fecha": null,
+      "visibilidad": "private",
+      "formato": "v1 (7:18.8) REEMPLAZADO por la v2 1QC6hfh2y0s; privado sin fecha. 17-dic: Edson decidió NO borrarla, que se quede privada como registro; pero al consultarla por API (17-dic) ya NO existe en el canal (videos.list vacío con el token del dueño): alguien la quitó en Studio antes; no hay nada que poner en privado"
+    }
+  ],
   "alta": {
     "fecha": "2026-12-14",
     "cuenta": "Edsonxn (jairedson5@gmail.com), cuenta de marca",
@@ -19,6 +54,46 @@
     "para_ninos": false,
     "arte": "canales/arte/mapped_in_blocks/ (Flow, Nano Banana 3: banner = mapa de pergamino que se levanta en bloques con el título; logo = bloque de pasto con mapa y alfiler)",
     "palabras_clave": "minecraft history, secrets, facts, lore, mobs, creeper origin, explained, old versions, removed features, documentary",
-    "pendiente": "verificar por SMS (el usuario) y python fab.py yt conectar → idioma del canal en (en) por API"
+    "pendiente": "hecho 15-dic-2026: canal verificado por SMS (youtube.com/verify) y conectado por API"
+  },
+  "ideas": {
+    "idioma": "en",
+    "region": "US",
+    "busquedas": [
+      "minecraft history",
+      "minecraft secrets",
+      "minecraft facts you didn't know",
+      "removed minecraft features",
+      "minecraft mob origin",
+      "minecraft lore explained",
+      "minecraft myths",
+      "old minecraft versions",
+      "minecraft development history",
+      "minecraft mysteries"
+    ],
+    "competidores": [
+      "@BlockFacts",
+      "@Flatlife",
+      "@SkipTheTutorial",
+      "@Sipover",
+      "@Crescendex",
+      "@Wifies",
+      "@PrismMC",
+      "@EYstreem"
+    ],
+    "dias": 60,
+    "min_vistas": 5000,
+    "filtro": [
+      "minecraft",
+      "creeper",
+      "enderman",
+      "herobrine",
+      "notch",
+      "mojang",
+      "nether",
+      "villager",
+      "ender",
+      "block"
+    ]
   }
 }

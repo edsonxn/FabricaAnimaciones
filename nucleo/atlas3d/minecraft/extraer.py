@@ -17,14 +17,15 @@ MC = os.path.expandvars(r"%APPDATA%/.minecraft")
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 SAL = os.path.join(RAIZ, "videos", "_kit_atlas3d", "modelos_mc")
 CARPETAS = ("textures/block/", "textures/item/", "textures/entity/", "textures/particle/", "textures/map/", "textures/gui/",
-            "textures/font/", "textures/environment/", "textures/colormap/", "textures/misc/", "models/block/", "models/item/",
+            "textures/font/", "textures/painting/", "textures/environment/", "textures/colormap/", "textures/misc/", "models/block/", "models/item/",
             "font/", "blockstates/")
 SONIDOS = ("mob/creeper/", "random/explode", "random/fuse", "mob/pig/", "mob/villager/", "mob/cow/", "mob/sheep/", "mob/chicken/",
            "random/pop", "random/levelup", "random/orb", "ui/toast/", "block/grass/", "dig/grass", "dig/stone", "dig/wood",
            "dig/gravel", "step/grass", "step/stone", "step/wood", "ambient/weather/", "ambient/cave/", "block/campfire/",
            "music/game/", "music/menu/", "random/click", "item/book/", "block/wood/", "fire/", "liquid/water", "random/break",
            "entity/generic/explode", "mob/zombie/", "block/note_block/", "ui/button/", "random/bow", "block/stone/",
-           "block/gravel/", "entity/player/", "random/successful_hit", "mob/cat/")
+           "block/gravel/", "entity/player/", "random/successful_hit", "mob/cat/",
+           "mob/wolf/", "portal/", "liquid/lava", "step/sand", "dig/sand", "step/gravel", "mob/squid/", "block/sand/")   # mc_farlands 19-dic
 
 
 def jar():

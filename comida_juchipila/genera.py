@@ -490,7 +490,7 @@ def main():
                                        "horario", "horas", "confirmado", "destacado", "envio", "calif", "n_res", "puntaje", "estado", "foto", "foto_credito", "video", "video_poster", "sucursales", "logo", "marca")}
                 | {"menu": bool(b.get("menu") or b.get("menu_fotos")),
                    "platos": " ".join(i["n"] for s in (b.get("menu") or []) for i in s.get("items", []))[:1500]} for b in NEG]
-    json.dump(dict(actualizado=D["actualizado"], categorias=D["categorias"], negocios=publicos),
+    json.dump(dict(actualizado=D["actualizado"], generado=__import__("datetime").datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), categorias=D["categorias"], negocios=publicos),
               open(os.path.join(A, "negocios.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(DEST, open(os.path.join(A, "destacados.json"), "w", encoding="utf-8"), ensure_ascii=False)
     # menú de cada negocio para «reclama tu negocio» (el formulario se llena solo y el dueño corrige)

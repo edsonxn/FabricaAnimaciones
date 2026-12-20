@@ -1029,7 +1029,7 @@ function reelHTML(b, i) {
   const c = CAT[b.cat] || { e: "🍴", n: "Comida", color: "#7d6b5d" };
   const foto = b.foto ? RUTA(b.foto) : catFoto(b.cat);
   const fondo = b.video
-    ? (b.video_poster ? `<div class="rl-difu" style="background-image:url('${MEDIA(b.video_poster)}')"></div>` : "") + `<video class="rl-vid" data-src="${MEDIA(b.video)}" ${b.video_poster ? `poster="${MEDIA(b.video_poster)}"` : ""} muted loop playsinline preload="none"></video>`
+    ? (b.video_poster ? `<div class="rl-difu" style="background-image:url('${MEDIA(b.video_poster)}')"></div>` : "") + `<video class="rl-vid" data-src="${MEDIA(b.video)}" data-foto="${foto}" data-fbk="${catFoto(b.cat)}" ${b.video_poster ? `poster="${MEDIA(b.video_poster)}"` : ""} muted loop playsinline preload="none"></video>`
     : `<div class="rl-difu rl-difu-ft"></div><div class="rl-ft" data-bg="${foto}" data-fbk="${catFoto(b.cat)}"><i class="rl-mfoto" hidden></i></div>`;
   const envio = b.domicilio === true ? (b.envio === "gratis" ? "🛵 Envío gratis" : typeof b.envio === "number" ? `🛵 Envío $${b.envio}` : String(b.envio || "").startsWith("desde") ? "🛵 Envío " + b.envio.replace("desde ", "desde $") : "🛵 A domicilio") : "🏃 Pasas por él";
   const wa = `https://wa.me/52${b.tel}?text=${encodeURIComponent("Hola, los encontré en ¿Qué comemos? Juchipila. ¿Me toman un pedido?")}`;
@@ -1108,10 +1108,21 @@ function agregarVuelta(primera) {
   RL.pista.insertAdjacentHTML("beforeend", html);
   $$(".reel:not([data-obs])", RL.pista).forEach(s => { s.dataset.obs = 1; RL.obs.observe(s); });
 }
+// 20-dic: si el video no carga (sin internet o el servidor caído), el reel se queda con la foto del negocio en vez de
+// trabarse en negro con «Toca para oír».
+function videoFalla(s) {
+  const v = $("video", s); if (!v || !s.isConnected) return;
+  const ft = v.dataset.foto, fbk = v.dataset.fbk;
+  $$(".rl-difu, .rl-sonido, .rl-barra, .rl-son-tip, .rl-v", s).forEach(x => x.remove()); v.remove();
+  s.classList.remove("con-video", "pausa");
+  s.insertAdjacentHTML("afterbegin", `<div class="rl-difu rl-difu-ft"></div><div class="rl-ft" data-bg="${ft}" data-fbk="${fbk}"><i class="rl-mfoto" hidden></i></div>`);
+  delete s.dataset.listo; cargarMedios(s);
+  medir("reels_video_falla", { slug: s.dataset.slug });
+}
 function cargarMedios(s) {
   if (!s || s.dataset.listo) return;
   s.dataset.listo = 1;
-  const v = $("video", s); if (v && v.dataset.src) { v.src = v.dataset.src; v.preload = "auto"; }
+  const v = $("video", s); if (v && v.dataset.src) { v.onerror = () => videoFalla(s); v.src = v.dataset.src; v.preload = "auto"; }
   const f = $(".rl-ft", s);
   const dif = $(".rl-difu-ft", s);
   if (f) { const img = new Image(); img.onload = () => { f.style.backgroundImage = `url("${img.src}")`; f.classList.add("ok"); if (dif) dif.style.backgroundImage = `url("${img.src}")`; };
@@ -1168,7 +1179,8 @@ function activarReel(s) {
   if (v) {
     v.muted = !(RL.sonido && !RL.bloq); v.currentTime = 0;
     v.play().then(() => { if (!v.muted) ponerSonido(); })
-      .catch(() => { v.muted = true; if (RL.sonido) { RL.bloq = true; ponerSonido(); } v.play().catch(() => {}); })
+      .catch(e => { if (v.error || !v.isConnected || e?.name === "NotSupportedError") return;   // sin video: videoFalla pone la foto
+        v.muted = true; if (RL.sonido) { RL.bloq = true; ponerSonido(); } v.play().catch(() => {}); })
       .finally(() => setTimeout(() => RL.actual === s && tipSonido(s), 700));
     const barra = $(".rl-barra i", s);
     v.ontimeupdate = () => { if (v.duration) barra.style.transform = `scaleX(${v.currentTime / v.duration})`; };

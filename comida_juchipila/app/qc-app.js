@@ -149,7 +149,10 @@
     var empacado = function () { return fetchBase(local, opt).then(function (r) { return r.json(); }); };
     var elegir = function (d) {                         // la copia guardada vs. la empacada: gana la más nueva
       if (nombre !== "negocios" || !cache) return Promise.resolve(cache ? cache.d : null).then(function (x) { return x || empacado(); });
-      return empacado().then(function (e) { return (e.actualizado || "") > (cache.d.actualizado || "") ? e : cache.d; }, function () { return cache.d; });
+      // 20-dic: se compara la hora de generación (antes solo la fecha «actualizado», que casi no cambia: sin red ganaba
+      // una copia guardada vieja, sin los horarios de la 1.3.2, y ningún negocio salía cerrado).
+      var marca = function (x) { return (x && (x.generado || x.actualizado)) || ""; };
+      return empacado().then(function (e) { return marca(e) >= marca(cache.d) ? e : cache.d; }, function () { return cache.d; });
     };
     var p;
     if (cache && Date.now() - cache.t < 5 * 60 * 1000) {   // bajada hace menos de 5 min: al instante, y se renueva atrás

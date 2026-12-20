@@ -15,6 +15,15 @@
 - 19-dic: comentario de @Foxitee3 («You should use your real voice it would be better», id UgwDu-XTT9qqicLR67V4AaABAg) = la única crítica del canal → burla en el cierre (§R18); no hay agradecimientos posibles (1 comentario en total).
 - Cifras dudosas resueltas: dinero «more than half a million» (Guinness 478k abr-24 → sitio > 530k); 12,550,821 (lado positivo/F3 de Kurt); Beta 1.8 = sept-2011 (MCW, no el 12-sep del sitio de Kurt); 26.3 «solo Nether y End» (MCW; no se afirma el Overworld). Cita «they're a bug but I like them» NO existe → no se usa.
 
+## ✔ SUBIDO Y PROGRAMADO (19-dic 20:45)
+- MASTER `salida/mc_farlands_MASTER.mp4` (9:58, 1080p30). `verificar`: CER 0,42 %, desfase 0 ms, sin negros/congelados/franjas, candados OK. Render con `video_paralelo --n 4`: 8 min.
+- https://youtu.be/v6Upu2sHauc · privado → público **lun 21-dic 14:00 UTC (8:00 CDMX)**. Título y descripción ES por API, .srt, miniatura EN.
+- Studio: pantalla final (video Herobrine 1QC6hfh2y0s + suscribirse, 9:38-9:58) y tarjeta → Herobrine a las 9:40 (cierre_4) GUARDADAS. Canal sin monetizar: nada de anuncios.
+- **PENDIENTE (con el usuario):** miniatura ES (`salida/miniatura_es.jpg`) en Studio > Idiomas con `file_upload` (un clic suyo) → `python fab.py yt miniatura_idioma v6Upu2sHauc`.
+
+## Sesiones
+- 19-dic: sesión hija de Tlacuache: guion → voz → clips → efectos → Atlas (Gavilán, 9 tomas) → MASTER → subida. Para retomar: «continúa el video mc_farlands» (solo falta la miniatura ES).
+
 ## En curso (checkpoint)
 - ✔ 19-dic 20:10 (Gavilán): ATLAS COMPLETO: 9 mp4 en atlas/render/ (T1, T2, T5, T6, T7, T8a, T9b, T10, T11 ≈ 305 s = 51 %), todos con ✔ del revisor aparte, 0 negros; código en commit 352110b. Mejoras opcionales del revisor NO aplicadas (no bloquean): T2 ícono de barrera más grande y árboles desde 55,3; T6 creeper más grande, ranura del tablero, parcela chica a 17,5; T7 Wolfie tras un escalón a 13,4 y plano alto a 22-24; T9b etiqueta sobre la cara de Steve a 12,6; T10 fuegos tras un pilar y pared que no se deshace en «removed». Sin commit: chequeo.py y bloques.py (sus hunks están mezclados con los de mc_herobrine del 15-dic).
 - revisión pre-render ✔ T5 (revisor ronda 4b, 2026-12-19 20:06, hojas previews/_camara/T5h13_hoja1.jpg + T5h14_hoja1.jpg) → render atlas/render/T5.mp4

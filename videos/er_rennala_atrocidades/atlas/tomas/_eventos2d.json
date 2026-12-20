@@ -1,0 +1,219 @@
+{
+ "_tiempos": "global",
+ "T1_gancho": [
+  [
+   33.72,
+   "marcador Un cementerio"
+  ],
+  [
+   35.73,
+   "marcador Mansión de los Caria"
+  ],
+  [
+   38.19,
+   "marcador Lo que dejó"
+  ],
+  [
+   47.6,
+   "aviso Cinco atrocidades"
+  ],
+  [
+   49.65,
+   "marcador Reina de la Luna Llena"
+  ],
+  [
+   51.81,
+   "marcador Academia de Raya Lucaria"
+  ],
+  [
+   54.09,
+   "marcador Liurnia de los Lagos"
+  ],
+  [
+   58.41,
+   "marcador Rennala"
+  ],
+  [
+   62.25,
+   "marcador Raya Lucaria"
+  ]
+ ],
+ "T2_academia": [
+  [
+   101.655,
+   "marcador Academia de Raya Lucaria"
+  ],
+  [
+   114.495,
+   "marcador Llave de brillo de la Academia"
+  ],
+  [
+   121.555,
+   "marcador Rennala"
+  ],
+  [
+   138.297,
+   "pegatina Recuerdo de la Reina de la Luna Llena"
+  ],
+  [
+   141.517,
+   "pegatina Luna Llena de Rennala"
+  ],
+  [
+   148.23,
+   "marcador Gran Biblioteca"
+  ],
+  [
+   155.983,
+   "marcador Toda la Academia"
+  ]
+ ],
+ "T3_lunas": [
+  [
+   184.628,
+   "marcador Castillo de Ensis"
+  ],
+  [
+   189.74,
+   "pegatina Lunas gemelas de Rellana"
+  ],
+  [
+   193.488,
+   "marcador Rennala y Rellana"
+  ],
+  [
+   197.408,
+   "pegatina Rellana, caballero cariano"
+  ],
+  [
+   198.688,
+   "marcador Rellana se queda aquí"
+  ],
+  [
+   201.108,
+   "marcador Rennala"
+  ]
+ ],
+ "T4_caballeros": [
+  [
+   221.135,
+   "pegatina Casco cariano"
+  ],
+  [
+   224.275,
+   "marcador Mansión Caria"
+  ],
+  [
+   228.515,
+   "marcador Caballeros hechizados"
+  ],
+  [
+   230.935,
+   "marcador Héroes"
+  ],
+  [
+   235.255,
+   "marcador El declive"
+  ],
+  [
+   248.567,
+   "marcador Casco de caballero cariano"
+  ]
+ ],
+ "T5_represalia": [
+  [
+   257.222,
+   "marcador Mansión Caria"
+  ],
+  [
+   257.922,
+   "marcador Torre de Seluvis"
+  ],
+  [
+   260.702,
+   "marcador Torre de Ranni"
+  ],
+  [
+   273.823,
+   "marcador En secreto"
+  ],
+  [
+   277.943,
+   "marcador Academia de Raya Lucaria"
+  ],
+  [
+   282.203,
+   "marcador La luna"
+  ],
+  [
+   282.503,
+   "marcador Las estrellas"
+  ],
+  [
+   288.456,
+   "marcador La escuela hechizada"
+  ],
+  [
+   296.256,
+   "pegatina Represalia de los Caria"
+  ]
+ ],
+ "T6_juramento": [
+  [
+   364.104,
+   "marcador Juró"
+  ],
+  [
+   370.88,
+   "pegatina Espada de caballero trol"
+  ],
+  [
+   376.683,
+   "marcador Mansión Caria"
+  ],
+  [
+   379.583,
+   "marcador Llamados al servicio"
+  ],
+  [
+   383.163,
+   "marcador La reina invocó"
+  ],
+  [
+   388.023,
+   "marcador Como iguales"
+  ],
+  [
+   398.897,
+   "marcador Los cuatro campanarios"
+  ],
+  [
+   402.417,
+   "marcador Mansión Caria"
+  ],
+  [
+   405.897,
+   "marcador El patio de la Mansión"
+  ],
+  [
+   407.617,
+   "marcador Muertos"
+  ],
+  [
+   412.675,
+   "marcador Loretta"
+  ],
+  [
+   423.495,
+   "marcador Puerta de la Mansión"
+  ],
+  [
+   435.353,
+   "marcador Gran Biblioteca"
+  ],
+  [
+   441.193,
+   "marcador Un juramento"
+  ]
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "T1_gancho": [
+  [
+   42.68,
+   47.55,
+   "introb_0: \u00abHoy, cinco atrocidades de\u2026\u00bb: clip real de Rennala (Gran Biblioteca)"
+  ]
+ ],
+ "T2_academia": [
+  [
+   117.12,
+   119.72,
+   "p5_1: pelea contra el lobo rojo de Radagon en la Academia"
+  ],
+  [
+   123.22,
+   136.8,
+   "p5_2: Rennala fase 2, gigante sobre el mar de estrellas, lanza la Luna Llena"
+  ],
+  [
+   144.02,
+   148.03,
+   "p5_3: el hechizo Luna Llena de Rennala (lanzado por el jugador o su descripci\u00f3n)"
+  ]
+ ],
+ "T3_lunas": [
+  [
+   185.5,
+   189.64,
+   "p5_6: Rellana (Castillo de Ensis) lanza las Lunas gemelas"
+  ]
+ ],
+ "T4_caballeros": [
+  [
+   237.54,
+   246.79,
+   "p5_9: caballeros carianos / Mansi\u00f3n Caria (gameplay)"
+  ]
+ ],
+ "T5_represalia": [
+  [
+   262.11,
+   270.38,
+   "p5b_0: Seluvis en su torre / el hechizo Represalia de los Caria lanzado"
+  ],
+  [
+   283.76,
+   287.5,
+   "p5b_2: Rennala o la Academia de Raya Lucaria (gameplay)"
+  ]
+ ],
+ "T6_juramento": [
+  [
+   364.95,
+   370.78,
+   "p4_3: Espada de caballero trol / trols fantasma patrullando Liurnia"
+  ],
+  [
+   390.51,
+   397.88,
+   "p4_5: trols espectrales azules (Mansi\u00f3n Caria o camino de los Cuatro Campanarios)"
+  ],
+  [
+   413.41,
+   420.92,
+   "p4_6: Loretta, caballero real, espectro a caballo (Mansi\u00f3n Caria)"
+  ],
+  [
+   427.94,
+   432.55,
+   "p4_7: Rennala fase 2 invoca al trol"
+  ]
+ ]
+}

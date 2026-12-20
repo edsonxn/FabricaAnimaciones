@@ -1,0 +1,114 @@
+{
+ "raya_lucaria": {
+  "uv": [
+   0.195,
+   0.538
+  ],
+  "fuente": "⚠ [OJO] centro de la academia amurallada en la isla (scratch medir/academia.jpg); coincide con raya_lucaria .195,.53 de Zampaheces"
+ },
+ "gran_biblioteca": {
+  "uv": [
+   0.193,
+   0.528
+  ],
+  "fuente": "⚠ [OJO] sala radial del extremo NORTE de la academia (Fextralife: la Gran Biblioteca es el área final, arriba de la academia)"
+ },
+ "puerta_academia_norte": {
+  "uv": [
+   0.191,
+   0.517
+  ],
+  "fuente": "⚠ [OJO] puente largo que entra por el norte (Main Academy Gate)"
+ },
+ "puerta_academia_sur": {
+  "uv": [
+   0.205,
+   0.553
+  ],
+  "fuente": "⚠ [OJO] South Raya Lucaria Gate, borde sur de la isla"
+ },
+ "mansion_caria": {
+  "uv": [
+   0.2,
+   0.406
+  ],
+  "fuente": "⚠ [OJO] recinto amurallado de patios (medir/hermanas.jpg); Fextralife: «far to the north» de la masa oeste, puerta principal al SUR"
+ },
+ "mansion_caria_puerta": {
+  "uv": [
+   0.199,
+   0.424
+  ],
+  "fuente": "⚠ [OJO] lado sur del recinto (Main Caria Manor Gate)"
+ },
+ "tres_hermanas": {
+  "uv": [
+   0.174,
+   0.4
+  ],
+  "fuente": "⚠ [OJO] meseta blanca al OESTE de la mansión con tres torres redondas (Fextralife: Three Sisters al oeste de Caria Manor)"
+ },
+ "torre_ranni": {
+  "uv": [
+   0.166,
+   0.403
+  ],
+  "fuente": "⚠ [OJO] torre redonda del OESTE de la meseta (Fextralife: Ranni's Rise = «western» tower)"
+ },
+ "torre_renna": {
+  "uv": [
+   0.182,
+   0.384
+  ],
+  "fuente": "⚠ [OJO] torre redonda del NORTE (Fextralife: Renna's Rise = «northernmost»)"
+ },
+ "torre_seluvis": {
+  "uv": [
+   0.179,
+   0.416
+  ],
+  "fuente": "⚠ [OJO] torre redonda del SUR (Fextralife: Seluvis's Rise = «southwest»)"
+ },
+ "altar_luz_lunar": {
+  "uv": [
+   0.17,
+   0.656
+  ],
+  "fuente": "⚠ [OJO] círculos concéntricos al SO de la meseta alta del sur (medir/altar.jpg); Fextralife: plateau «high above in the southwest»"
+ },
+ "catedral_manus_celes": {
+  "uv": [
+   0.195,
+   0.632
+  ],
+  "fuente": "⚠ [OJO] la iglesia grande al norte de la meseta (Fextralife: al NE de la gracia del Altar)"
+ },
+ "finca_lunar": {
+  "uv": [
+   0.203,
+   0.647
+  ],
+  "fuente": "⚠ [OJO] ruinas al este de la gracia del Altar y al sur de la Catedral (Lunar Estate Ruins)"
+ },
+ "salon_estudio": {
+  "uv": [
+   0.29,
+   0.575
+  ],
+  "fuente": "⚠ [OJO] edificio octagonal al oeste del puente divino (Carian Study Hall: la estatua invertida abre el puente a la Torre divina)"
+ },
+ "torre_divina_liurnia": {
+  "uv": [
+   0.346,
+   0.563
+  ],
+  "fuente": "⚠ [OJO] torre redonda en la isla al este, al final del puente"
+ },
+ "cementerio_caria": {
+  "uv": [
+   0.184,
+   0.398
+  ],
+  "fuente": "⚠ [OJO] cementerio del cuadro «Resurrección»: tras Loretta, entre la Mansión de Caria y las Tres Hermanas (Fextralife: Resurrection Painting); medido a ojo en hermanas.jpg"
+ }
+}

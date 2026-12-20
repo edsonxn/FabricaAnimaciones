@@ -1,0 +1,598 @@
+{
+ "T1_gancho": [
+  {
+   "tipo": "zona",
+   "t": 35.33,
+   "texto": "Mansión de los Caria"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cem",
+   "t0": 33.72,
+   "t1": 35.33,
+   "titulo": "Un cementerio",
+   "sub": "detrás de la casa",
+   "lado": "arriba",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 35.73,
+   "t1": 37.15,
+   "titulo": "Mansión de los Caria",
+   "sub": "la casa de la reina",
+   "icono": "caria_manor",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cem",
+   "t0": 38.190000000000005,
+   "t1": 40.15,
+   "titulo": "Lo que dejó",
+   "lado": "abajo",
+   "largo": 45,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "aviso",
+   "t0": 47.6,
+   "t1": 51.36,
+   "texto": "Cinco atrocidades",
+   "sub": "de Rennala"
+  },
+  {
+   "tipo": "zona",
+   "t": 48.95,
+   "texto": "Liurnia de los Lagos"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "luna",
+   "t0": 49.65,
+   "t1": 51.51,
+   "titulo": "Reina de la Luna Llena",
+   "lado": "abajo",
+   "largo": 40,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "acad",
+   "t0": 51.81,
+   "t1": 53.69,
+   "titulo": "Academia de Raya Lucaria",
+   "icono": "raya_lucaria",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lago",
+   "t0": 54.089999999999996,
+   "t1": 57.71,
+   "titulo": "Liurnia de los Lagos",
+   "sub": "el lago",
+   "lado": "abajo",
+   "largo": 40,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "luna",
+   "t0": 58.410000000000004,
+   "t1": 60.949999999999996,
+   "titulo": "Rennala",
+   "sub": "la madre triste",
+   "lado": "abajo",
+   "largo": 40,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "acad",
+   "t0": 62.24999999999999,
+   "t1": 63.449999999999996,
+   "titulo": "Raya Lucaria",
+   "icono": "raya_lucaria",
+   "lado": "arriba",
+   "largo": 45
+  }
+ ],
+ "T2_academia": [
+  {
+   "tipo": "zona",
+   "t": 101.255,
+   "texto": "Academia de Raya Lucaria"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "acad",
+   "t0": 101.655,
+   "t1": 105.995,
+   "titulo": "Academia de Raya Lucaria",
+   "sub": "escuela de hechiceros",
+   "icono": "raya_lucaria",
+   "lado": "arriba",
+   "largo": 50
+  },
+  {
+   "tipo": "zona",
+   "t": 106.095,
+   "texto": "Las Tierras Intermedias"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "puerta",
+   "t0": 114.495,
+   "t1": 116.47500000000001,
+   "titulo": "Llave de brillo de la Academia",
+   "lado": "arriba",
+   "largo": 40,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "reina",
+   "t0": 121.555,
+   "t1": 123.22,
+   "titulo": "Rennala",
+   "sub": "Reina de la Luna Llena",
+   "lado": "arriba",
+   "largo": 40,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/recuerdo_rennala.png",
+   "xy": [
+    470,
+    470
+   ],
+   "anc": "cm",
+   "t0": 138.297,
+   "t1": 144.02,
+   "tam": 260,
+   "giro": -3,
+   "titulo": "Recuerdo de la Reina de la Luna Llena"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/luna_llena_icono.png",
+   "xy": [
+    800,
+    470
+   ],
+   "anc": "cm",
+   "t0": 141.517,
+   "t1": 144.02,
+   "tam": 260,
+   "giro": 3,
+   "titulo": "Luna Llena de Rennala"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bib",
+   "t0": 148.23,
+   "t1": 155.28300000000002,
+   "titulo": "Gran Biblioteca",
+   "sub": "donde reina",
+   "lado": "abajo",
+   "largo": 45
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "acad",
+   "t0": 155.983,
+   "t1": 158.04,
+   "titulo": "Toda la Academia",
+   "sub": "hechizada",
+   "lado": "abajo",
+   "largo": 50,
+   "color": "#96baff"
+  }
+ ],
+ "T3_lunas": [
+  {
+   "tipo": "zona",
+   "t": 183.928,
+   "texto": "Reino de las Sombras"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ensis",
+   "t0": 184.628,
+   "t1": 185.45,
+   "titulo": "Castillo de Ensis",
+   "icono": "castle_sol",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/lunas_gemelas_icono.png",
+   "xy": [
+    250,
+    420
+   ],
+   "anc": "cm",
+   "t0": 189.73999999999998,
+   "t1": 194.588,
+   "tam": 230,
+   "giro": -3,
+   "titulo": "Lunas gemelas de Rellana"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "par",
+   "t0": 193.488,
+   "t1": 197.30800000000002,
+   "titulo": "Rennala y Rellana",
+   "sub": "de niñas",
+   "lado": "arriba",
+   "largo": 35,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/rellana_carta.jpg",
+   "xy": [
+    250,
+    420
+   ],
+   "anc": "cm",
+   "t0": 197.40800000000002,
+   "t1": 199.40800000000002,
+   "tam": 230,
+   "giro": 2,
+   "titulo": "Rellana, caballero cariano"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ensis",
+   "t0": 198.688,
+   "t1": 200.208,
+   "titulo": "Rellana se queda aquí",
+   "sub": "al servicio de Messmer",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lunaB",
+   "t0": 201.108,
+   "t1": 202.68800000000002,
+   "titulo": "Rennala",
+   "sub": "se queda con la luna",
+   "lado": "arriba",
+   "largo": 30,
+   "color": "#96baff"
+  }
+ ],
+ "T4_caballeros": [
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/casco_cariano.png",
+   "xy": [
+    330,
+    600
+   ],
+   "anc": "cm",
+   "t0": 221.135,
+   "t1": 226.335,
+   "tam": 230,
+   "giro": 3,
+   "titulo": "Casco cariano"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 224.275,
+   "t1": 227.135,
+   "titulo": "Mansión Caria",
+   "sub": "la familia real cariana",
+   "icono": "caria_manor",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "guardia",
+   "t0": 228.515,
+   "t1": 230.435,
+   "titulo": "Caballeros hechizados",
+   "sub": "ungidos por la Reina",
+   "lado": "arriba",
+   "largo": 35,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "guardia",
+   "t0": 230.935,
+   "t1": 233.57500000000002,
+   "titulo": "Héroes",
+   "sub": "los más altos honores",
+   "lado": "arriba",
+   "largo": 35
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 235.255,
+   "t1": 237.54,
+   "titulo": "El declive",
+   "sub": "de la familia real",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "uno",
+   "t0": 248.56699999999998,
+   "t1": 250.48700000000002,
+   "titulo": "Casco de caballero cariano",
+   "sub": "tirado en la Academia",
+   "lado": "arriba",
+   "largo": 35
+  }
+ ],
+ "T5_represalia": [
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 257.222,
+   "t1": 258.12199999999996,
+   "titulo": "Mansión Caria",
+   "sub": "su propia familia",
+   "icono": "caria_manor",
+   "lado": "abajo",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "seluvis",
+   "t0": 257.92199999999997,
+   "t1": 262.11,
+   "titulo": "Torre de Seluvis",
+   "lado": "abajo",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ranni",
+   "t0": 260.702,
+   "t1": 262.11,
+   "titulo": "Torre de Ranni",
+   "lado": "arriba",
+   "largo": 30
+  },
+  {
+   "tipo": "zona",
+   "t": 261.342,
+   "texto": "Las Tres Hermanas"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "espadas",
+   "t0": 273.82300000000004,
+   "t1": 276.82300000000004,
+   "titulo": "En secreto",
+   "sub": "la familia real cariana",
+   "lado": "abajo",
+   "largo": 35,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "zona",
+   "t": 277.743,
+   "texto": "Liurnia de los Lagos"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "acad",
+   "t0": 277.943,
+   "t1": 279.84299999999996,
+   "titulo": "Academia de Raya Lucaria",
+   "sub": "la deslealtad",
+   "icono": "raya_lucaria",
+   "lado": "abajo",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lunaC",
+   "t0": 282.20300000000003,
+   "t1": 283.76,
+   "titulo": "La luna",
+   "lado": "abajo",
+   "largo": 25,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "estC",
+   "t0": 282.50300000000004,
+   "t1": 283.76,
+   "titulo": "Las estrellas",
+   "lado": "abajo",
+   "largo": 25
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "acad",
+   "t0": 288.45599999999996,
+   "t1": 293.536,
+   "titulo": "La escuela hechizada",
+   "sub": "lealtad prestada",
+   "lado": "abajo",
+   "largo": 55,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/represalia_icono.png",
+   "xy": [
+    250,
+    470
+   ],
+   "anc": "cm",
+   "t0": 296.256,
+   "t1": 300.716,
+   "tam": 230,
+   "giro": -3,
+   "titulo": "Represalia de los Caria"
+  }
+ ],
+ "T6_juramento": [
+  {
+   "tipo": "marcador",
+   "ancla": "trol",
+   "t0": 364.104,
+   "t1": 364.95,
+   "titulo": "Juró",
+   "sub": "por eso sigue aquí",
+   "lado": "arriba",
+   "largo": 30,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "pegatina",
+   "ruta": "atlas/fotos/espada_trol.png",
+   "xy": [
+    250,
+    470
+   ],
+   "anc": "cm",
+   "t0": 370.88,
+   "t1": 377.783,
+   "tam": 230,
+   "giro": -8,
+   "titulo": "Espada de caballero trol"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 376.68300000000005,
+   "t1": 379.38300000000004,
+   "titulo": "Mansión Caria",
+   "sub": "la familia real cariana",
+   "icono": "caria_manor",
+   "lado": "abajo",
+   "largo": 35
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "trol",
+   "t0": 379.583,
+   "t1": 382.26300000000003,
+   "titulo": "Llamados al servicio",
+   "lado": "abajo",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "trolB",
+   "t0": 383.163,
+   "t1": 385.303,
+   "titulo": "La reina invocó",
+   "sub": "el juramento",
+   "lado": "abajo",
+   "largo": 30,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cruce",
+   "t0": 388.023,
+   "t1": 390.51,
+   "titulo": "Como iguales",
+   "lado": "abajo",
+   "largo": 25
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "trolB",
+   "t0": 398.897,
+   "t1": 402.017,
+   "titulo": "Los cuatro campanarios",
+   "icono": "four_belfries",
+   "lado": "abajo",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 402.41700000000003,
+   "t1": 405.797,
+   "titulo": "Mansión Caria",
+   "sub": "la casa de la familia",
+   "icono": "caria_manor",
+   "lado": "abajo",
+   "largo": 120
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "trol",
+   "t0": 405.89700000000005,
+   "t1": 407.317,
+   "titulo": "El patio de la Mansión",
+   "lado": "arriba",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casa",
+   "t0": 407.617,
+   "t1": 412.475,
+   "titulo": "Muertos",
+   "sub": "y todavía de guardia",
+   "lado": "abajo",
+   "largo": 120,
+   "color": "#96baff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "loretta",
+   "t0": 412.675,
+   "t1": 413.41,
+   "titulo": "Loretta",
+   "sub": "caballero real",
+   "lado": "arriba",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "trolP",
+   "t0": 423.495,
+   "t1": 427.94,
+   "titulo": "Puerta de la Mansión",
+   "sub": "guardianes después de muertos",
+   "lado": "arriba",
+   "largo": 30
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bib",
+   "t0": 435.35299999999995,
+   "t1": 440.993,
+   "titulo": "Gran Biblioteca",
+   "sub": "donde te aplastan",
+   "lado": "abajo",
+   "largo": 35
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bib",
+   "t0": 441.19300000000004,
+   "t1": 443.493,
+   "titulo": "Un juramento",
+   "sub": "que no se termina nunca",
+   "lado": "abajo",
+   "largo": 35,
+   "color": "#96baff"
+  }
+ ]
+}

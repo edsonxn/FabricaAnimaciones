@@ -957,3 +957,26 @@ html:active-view-transition-type(atras)::view-transition-old(root){z-index:2;box
 .hora-ya.abre{background:#dff3e4;color:#1f6b3a}
 .hora-ya.cerr{background:#3a322c;color:#f3e7d2}
 .tarj.en-hoja.cerrado{filter:none;opacity:1}.tarj.en-hoja.cerrado .tarj-ft{opacity:1}
+
+/* 20-dic: botón de sonido de Antojos (encendido por defecto) + aviso animado las primeras veces */
+.rl-sonido{display:inline-flex;align-items:center;gap:6px;transition:transform .2s,background .2s}
+.rl-sonido .ic{font-size:16px;line-height:1}
+.rl-sonido .eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
+.rl-sonido .eq i{display:block;width:3px;height:100%;border-radius:2px;background:#ffd166;transform-origin:bottom;animation:rlEq .9s ease-in-out infinite}
+.rl-sonido .eq i:nth-child(2){animation-delay:-.3s}.rl-sonido .eq i:nth-child(3){animation-delay:-.6s}
+@keyframes rlEq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.reel:not(.activo) .rl-sonido .eq i,.reel.pausa .rl-sonido .eq i{animation-play-state:paused}
+.rl-sonido.bloq{background:#e8483b;animation:rlLate 1.2s ease-in-out infinite}
+.rl-sonido.llama{animation:rlLlama 1s ease-in-out 4}
+.rl-sonido.llama::after,.rl-sonido.bloq::after{content:"";position:absolute;inset:-4px;border-radius:999px;border:2px solid #ffd166;animation:rlAro 1.2s ease-out infinite;pointer-events:none}
+@keyframes rlLate{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes rlLlama{0%,100%{transform:scale(1) rotate(0)}20%{transform:scale(1.18) rotate(-6deg)}40%{transform:scale(1.18) rotate(6deg)}60%{transform:scale(1.1)}}
+@keyframes rlAro{0%{opacity:.95;transform:scale(1)}100%{opacity:0;transform:scale(1.55)}}
+.rl-son-tip{position:absolute;z-index:4;top:calc(64px + 46px + env(safe-area-inset-top));right:12px;max-width:210px;background:#fff8ea;color:#2a1a10;border-radius:16px;padding:10px 14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);display:grid;gap:2px;font-size:13px;line-height:1.25;transform-origin:calc(100% - 26px) -8px;animation:rlTip .55s cubic-bezier(.2,1.6,.4,1) both;pointer-events:none}
+.rl-son-tip b{font-size:15px}
+.rl-son-tip::before{content:"";position:absolute;top:-8px;right:22px;border:8px solid transparent;border-top:0;border-bottom-color:#fff8ea}
+.rl-son-tip.fuera{animation:rlTipFuera .35s ease-in both}
+@keyframes rlTip{0%{opacity:0;transform:translateY(-6px) scale(.4)}100%{opacity:1;transform:none}}
+@keyframes rlTipFuera{to{opacity:0;transform:translateY(-6px) scale(.85)}}
+@media (prefers-reduced-motion:reduce){.rl-sonido.llama,.rl-sonido.bloq,.rl-son-tip{animation:none}.rl-sonido .eq i{animation:none;transform:scaleY(.7)}}

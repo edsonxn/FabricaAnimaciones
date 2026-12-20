@@ -1036,7 +1036,7 @@ function reelHTML(b, i) {
   const ico = (svg, txt, extra = "") => `<span class="rl-ic" ${extra}>${svg}</span><small>${txt}</small>`;
   return `<section class="reel${b.video ? " con-video" : ""}" data-slug="${b.slug}" data-i="${i}" style="--c:${c.color || "#c8442a"}">
     ${fondo}<div class="rl-velo"></div>
-    ${b.video ? `<button class="rl-sonido" type="button" aria-label="Activar sonido">🔇 <span>Toca para oír</span></button><div class="rl-barra"><i></i></div>` : ""}
+    ${b.video ? `<button class="rl-sonido" type="button" aria-label="Sonido">${botonSonido()}</button><div class="rl-barra"><i></i></div>` : ""}
     <div class="rl-info">
       <span class="rl-cat">${c.e} ${esc(c.n.split(",")[0])}</span>${b.video ? `<span class="rl-cat rl-v">▶ Video</span>` : ""}
       <h2>${esc(b.nombre)}</h2>
@@ -1068,7 +1068,7 @@ function armarReels() {
     <div class="rl-flechas"><button type="button" data-d="-1" aria-label="Anterior">▲</button><button type="button" data-d="1" aria-label="Siguiente">▼</button></div>`;
   document.body.append(caja);
   const pista = $(".rl-pista", caja);
-  RL = { caja, pista, n: 0, dom: soloDom, sonido: false, vistos: new Set() };
+  RL = { caja, pista, n: 0, dom: soloDom, sonido: SONIDO_INI(), vistos: new Set() };
   $(".rl-dom", caja).classList.toggle("on", RL.dom); $(".rl-dom", caja).setAttribute("aria-pressed", RL.dom);
   const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > 0.6) activarReel(e.target); }), { root: pista, threshold: [0.6] });
   RL.obs = obs;
@@ -1085,7 +1085,13 @@ function armarReels() {
   $$(".rl-flechas button", caja).forEach(bt => bt.addEventListener("click", () => moverReel(+bt.dataset.d)));
   caja.addEventListener("click", ev => {
     const s = ev.target.closest(".reel"); if (!s) return;
-    if (ev.target.closest(".rl-sonido")) { RL.sonido = !RL.sonido; ponerSonido(); return; }
+    if (ev.target.closest(".rl-sonido")) {
+      RL.sonido = RL.bloq ? true : !RL.sonido; RL.bloq = false;            // bloqueado por el navegador → este toque lo prende
+      try { localStorage.setItem("qc-son", RL.sonido ? "1" : "0"); } catch {}
+      ponerSonido(); quitarTip(); medir("reels_sonido", { on: RL.sonido ? 1 : 0 });
+      const v = $("video", s); if (v && RL.sonido) v.play().catch(() => {});
+      return;
+    }
     if (ev.target.closest(".comparte")) { compartirReel(s.dataset.slug); return; }
     if (ev.target.closest(".rl-a")) { medir("reels_accion", { slug: s.dataset.slug, a: ev.target.closest(".rl-a").classList[1] }); return; }
     const v = $("video", s);                                        // tocar el video: pausa / sigue
@@ -1125,9 +1131,32 @@ function cargarMedios(s) {
     if (mf && fm) { mf.style.backgroundImage = `url("${RUTA(fm)}")`; mf.hidden = false; }
   });
 }
+// 20-dic (Edson): Antojos con SONIDO de entrada (se recuerda si alguien lo apaga) + aviso animado del botón las primeras veces.
+// Si el navegador no deja sonar sin tocar, el video sigue en silencio y el botón late con «Toca para oír».
+const SONIDO_INI = () => { try { return localStorage.getItem("qc-son") !== "0"; } catch { return true; } };
+function botonSonido() {
+  const on = RL ? RL.sonido && !RL.bloq : SONIDO_INI();
+  return on ? `<span class="ic">🔊</span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>` : `<span class="ic">🔇</span><span class="tx">Toca para oír</span>`;
+}
 function ponerSonido() {
-  $$(".reel video", RL.caja).forEach(v => { v.muted = !RL.sonido; });
-  $$(".rl-sonido", RL.caja).forEach(b => { b.innerHTML = RL.sonido ? "🔊" : "🔇 <span>Toca para oír</span>"; b.classList.toggle("on", RL.sonido); });
+  const on = RL.sonido && !RL.bloq;
+  $$(".reel video", RL.caja).forEach(v => { v.muted = !on; });
+  $$(".rl-sonido", RL.caja).forEach(b => { b.innerHTML = botonSonido(); b.classList.toggle("on", on); b.classList.toggle("bloq", !!RL.bloq);
+    b.setAttribute("aria-label", on ? "Silenciar" : "Activar sonido"); });
+}
+function quitarTip() { $$(".rl-son-tip", RL?.caja).forEach(t => { t.classList.add("fuera"); setTimeout(() => t.remove(), 400); }); }
+function tipSonido(s) {
+  let n = 0; try { n = +(localStorage.getItem("qc-son-tip") || 0); } catch {}
+  if ((n >= 3 && !(RL.bloq && !RL.tipBloq)) || $(".rl-son-tip", RL.caja)) return;
+  if (RL.bloq) RL.tipBloq = true;                                  // bloqueado: avisa una vez por visita
+  const bt = $(".rl-sonido", s); if (!bt) return;
+  try { localStorage.setItem("qc-son-tip", n + 1); } catch {}
+  const t = document.createElement("div");
+  t.className = "rl-son-tip"; t.setAttribute("role", "status");
+  t.innerHTML = RL.bloq ? `<b>🔇 Está en silencio</b><span>Toca aquí para oírlo</span>` : RL.sonido ? `<b>🔊 Con sonido</b><span>Toca aquí si quieres silenciarlo</span>` : `<b>🔇 Sin sonido</b><span>Toca aquí para oírlo</span>`;
+  s.append(t);
+  bt.classList.add("llama");
+  setTimeout(() => { bt.classList.remove("llama"); quitarTip(); }, 4800);
 }
 function activarReel(s) {
   if (RL.actual === s) return;
@@ -1137,7 +1166,10 @@ function activarReel(s) {
   cargarMedios(s); cargarMedios(s.nextElementSibling); cargarMedios(s.nextElementSibling?.nextElementSibling);
   const v = $("video", s);
   if (v) {
-    v.muted = !RL.sonido; v.currentTime = 0; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
+    v.muted = !(RL.sonido && !RL.bloq); v.currentTime = 0;
+    v.play().then(() => { if (!v.muted) ponerSonido(); })
+      .catch(() => { v.muted = true; if (RL.sonido) { RL.bloq = true; ponerSonido(); } v.play().catch(() => {}); })
+      .finally(() => setTimeout(() => RL.actual === s && tipSonido(s), 700));
     const barra = $(".rl-barra i", s);
     v.ontimeupdate = () => { if (v.duration) barra.style.transform = `scaleX(${v.currentTime / v.duration})`; };
   }

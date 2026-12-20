@@ -247,16 +247,61 @@ def mesa_lanzamiento(lz, centro, arriba, esc=1.0, alto=20.0, op=0.8, w=1.0, ref=
 
 
 def torre_captura(lz, base, arriba, frente, esc=1.0, alto=146.0, ancho=11.0, z_brazos=80.0, apertura=0.0, largo_brazo=36.0,
-                  op=0.8, w=1.0, z_qd=None):
+                  op=0.8, w=1.0, z_qd=None, torre=True, brazos="ambos"):
     """Torre de lanzamiento y captura con «palillos». `base` = pie de la torre, `frente` = dirección horizontal hacia el
     cohete. z_brazos = altura del carro de los brazos (m); apertura 0 = cerrados (pinza a 9 m), 1 = abiertos (~65°).
-    Devuelve las puntas de los brazos (para anclar la cámara o el cohete)."""
+    Devuelve las puntas de los brazos (para anclar la cámara o el cohete).
+    ORDEN DE DIBUJO CON UN VEHÍCULO EN LOS BRAZOS (19-dic, starship_vuelo16: el brazo se veía a través de la nave):
+    torre_captura(..., brazos="lejano") → nave()/super_heavy() (su relleno negro tapa lo de atrás) →
+    torre_captura(..., torre=False, brazos="cercano"). `torre`=False omite torre, carro y QD; `brazos` = "ambos" |
+    "lejano" | "cercano" | "ninguno" (lejano/cercano según la distancia del pivote a la cámara)."""
     b = np.asarray(base, np.float64)
     U, F = nrm(arriba), nrm(frente)
     T = np.cross(U, F)
     s = esc
     h = ancho / 2
     esq = [b + (F * i + T * j) * h * s for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+    if torre:
+        _torre_cuerpo(lz, b, U, F, s, esq, alto, z_brazos, op, w)
+    # brazos: pivotan en las esquinas delanteras, se abren en el plano horizontal
+    zc = z_brazos
+    pivs = {lado: b + (F * h + T * lado * h) * s + U * zc * s for lado in (1, -1)}
+    dist = {lado: float(np.linalg.norm(lz.cam.pos - pivs[lado])) for lado in (1, -1)}
+    cerca = min(dist, key=dist.get)
+    puntas = []
+    ab = math.radians(65) * apertura
+    sep = R + 0.6                                         # medio hueco entre brazos cerrados (deja pasar 9 m)
+    for lado in (1, -1):
+        piv = pivs[lado]
+        # dirección del brazo: cerrado = paralelo a F con desfase lateral hacia el centro; abierto gira hacia fuera
+        dir_c = nrm(F * largo_brazo + T * (-lado) * (h - sep))
+        ang = ab * lado
+        dir_ = nrm(dir_c * math.cos(ang) + np.cross(U, dir_c) * math.sin(ang))
+        tip = piv + dir_ * largo_brazo * s
+        puntas.append(tip)
+        quiero = (brazos == "ambos" or (brazos == "cercano" and lado == cerca)
+                  or (brazos == "lejano" and lado != cerca))
+        if not quiero:
+            continue
+        lado_n = nrm(np.cross(U, dir_))
+        for dz in (-2.2, 2.2):
+            lz.linea(np.array([piv + U * dz * s, tip + U * dz * s * 0.6]), op, w * 1.1)
+        for f in np.linspace(0, 1, 9)[:-1]:
+            p0 = piv + dir_ * largo_brazo * f * s
+            p1 = piv + dir_ * largo_brazo * (f + 1 / 8) * s
+            lz.linea(np.array([p0 - U * 2.2 * s * (1 - 0.4 * f), p1 + U * 2.2 * s * (1 - 0.4 * (f + 1 / 8))]), op * 0.45, w * 0.55)
+        # riel superior donde se apoyan los pernos
+        lz.linea(np.array([piv + U * 2.6 * s + lado_n * 0.4 * s * lado, tip + U * 1.6 * s]), op * 0.6, w * 0.7)
+    # brazo de conexión rápida (QD) de la nave
+    if z_qd and torre:
+        p = b + F * h * s + U * z_qd * s
+        lz.linea(np.array([p, p + F * 12 * s]), op * 0.8, w)
+        lz.linea(np.array([p + U * 3 * s, p + F * 12 * s + U * 3 * s]), op * 0.6, w * 0.8)
+    return puntas
+
+
+def _torre_cuerpo(lz, b, U, F, s, esq, alto, z_brazos, op, w):
+    """Celosía, remate y carro de los brazos de torre_captura."""
     for p in esq:
         lz.linea(np.array([p, p + U * alto * s]), op, w)
     paso = 9.0
@@ -280,30 +325,3 @@ def torre_captura(lz, base, arriba, frente, esc=1.0, alto=146.0, ancho=11.0, z_b
     car = [p + U * zc * s for p in esq]
     for dz in (-4.0, 4.0):
         lz.linea(np.array([p + U * dz * s for p in car]), op, w * 1.1, cerrada=True)
-    # brazos: pivotan en las esquinas delanteras, se abren en el plano horizontal
-    puntas = []
-    ab = math.radians(65) * apertura
-    sep = R + 0.6                                         # medio hueco entre brazos cerrados (deja pasar 9 m)
-    for lado in (1, -1):
-        piv = b + (F * h + T * lado * h) * s + U * zc * s
-        # dirección del brazo: cerrado = paralelo a F con desfase lateral hacia el centro; abierto gira hacia fuera
-        dir_c = nrm(F * largo_brazo + T * (-lado) * (h - sep))
-        ang = ab * lado
-        dir_ = nrm(dir_c * math.cos(ang) + np.cross(U, dir_c) * math.sin(ang))
-        tip = piv + dir_ * largo_brazo * s
-        puntas.append(tip)
-        lado_n = nrm(np.cross(U, dir_))
-        for dz in (-2.2, 2.2):
-            lz.linea(np.array([piv + U * dz * s, tip + U * dz * s * 0.6]), op, w * 1.1)
-        for f in np.linspace(0, 1, 9)[:-1]:
-            p0 = piv + dir_ * largo_brazo * f * s
-            p1 = piv + dir_ * largo_brazo * (f + 1 / 8) * s
-            lz.linea(np.array([p0 - U * 2.2 * s * (1 - 0.4 * f), p1 + U * 2.2 * s * (1 - 0.4 * (f + 1 / 8))]), op * 0.45, w * 0.55)
-        # riel superior donde se apoyan los pernos
-        lz.linea(np.array([piv + U * 2.6 * s + lado_n * 0.4 * s * lado, tip + U * 1.6 * s]), op * 0.6, w * 0.7)
-    # brazo de conexión rápida (QD) de la nave
-    if z_qd:
-        p = b + F * h * s + U * z_qd * s
-        lz.linea(np.array([p, p + F * 12 * s]), op * 0.8, w)
-        lz.linea(np.array([p + U * 3 * s, p + F * 12 * s + U * 3 * s]), op * 0.6, w * 0.8)
-    return puntas

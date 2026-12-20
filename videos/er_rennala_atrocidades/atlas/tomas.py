@@ -688,7 +688,7 @@ HUD_T5 = [
          lado="abajo", largo=30),
     dict(tipo="marcador", ancla="lunaC", t0=tDif_5 - .2, t1=T5_V2[0], titulo="La luna", lado="abajo", largo=25, color=LUNA),
     dict(tipo="marcador", ancla="estC", t0=tDif_5 + .1, t1=T5_V2[0], titulo="Las estrellas", lado="abajo", largo=25),
-    dict(tipo="marcador", ancla="acad", t0=tEscuela_5 - .1, t1=tVolver_5 + .9, titulo="La escuela hechizada", sub="lealtad prestada", lado="abajo",
+    dict(tipo="marcador", ancla="acad", t0=tEscuela_5 - .1, t1=tVolver_5 + .9, titulo="La escuela hechizada", lado="abajo",   # sin sub: sobre el aro no se leía (runa-video lo dice en su banda; 20-dic)
          largo=55, color=LUNA),   # más largo: el subtítulo caía sobre el aro brillante (§R72)
     dict(tipo="pegatina", ruta="atlas/fotos/represalia_icono.png", xy=(250, 470), anc="cm", t0=tPreparo_5 - .1, t1=T5_G1 - .2, tam=230,
          giro=-3, titulo="Represalia de los Caria"),

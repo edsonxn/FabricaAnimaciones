@@ -23,10 +23,22 @@ from PIL import Image
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 MC = os.path.join(RAIZ, "videos", "_kit_atlas3d", "modelos_mc")
 NUNCA = 1e9
+# Paquete de texturas opcional (15-dic-2026, mc_herobrine): MC_PACK=programmer_art usa las texturas VIEJAS (pre-1.14, el look
+# de Alpha/Beta 2010) que trae el juego en assets/minecraft/resourcepacks/programmer_art.zip (extraído a
+# modelos_mc/programmer_art/); lo que el paquete no trae sale del juego actual.
+PACK = os.environ.get("MC_PACK", "")
+
+
+def tex_png(nombre):
+    if PACK:
+        p = os.path.join(MC, PACK, "assets", "minecraft", "textures", nombre + ".png")
+        if os.path.exists(p):
+            return p
+    return os.path.join(MC, "textures", nombre + ".png")
 DIRS = {"down": (0, -1, 0), "up": (0, 1, 0), "north": (0, 0, -1), "south": (0, 0, 1), "west": (-1, 0, 0), "east": (1, 0, 0)}
 SOMBRA = {"down": .5, "up": 1.0, "north": .8, "south": .8, "west": .6, "east": .6}
 TRANSPARENTES = ("leaves", "glass", "ice", "water")
-FOLLAJE_FIJO = {"birch_leaves": (128, 167, 85), "spruce_leaves": (97, 153, 97)}
+FOLLAJE_FIJO = {"birch_leaves": (128, 167, 85), "spruce_leaves": (97, 153, 97), "cherry_leaves": (255, 255, 255)}
 
 
 def _j(ruta):
@@ -208,7 +220,7 @@ class Atlas:
     def guarda(self, ruta):
         A = Image.new("RGBA", (self.ancho(), self.alto()), (0, 0, 0, 0))
         for nombre, i in self.idx.items():
-            p = os.path.join(MC, "textures", nombre + ".png")
+            p = tex_png(nombre)
             im = Image.open(p).convert("RGBA")
             im = im.crop((0, 0, im.width, im.width))         # animadas: el primer cuadro
             if im.width != 16:
@@ -260,6 +272,12 @@ class Mundo:
             el["faces"]["up"].pop("cullface")
             self._fc[clave] = ([([el], False, 0, 0)], False, False, "agua")
             return self._fc[clave]
+        if b["nombre"] == "lava":                        # la lava tampoco tiene modelo: bloque opaco de 15/16 (mc_farlands, 19-dic)
+            cara = lambda d: dict(texture="block/lava_still", cullface=d)  # noqa: E731
+            el = dict(faces={d: cara(d) for d in DIRS}, **{"from": [0, 0, 0], "to": [16, 15, 16]})
+            el["faces"]["up"].pop("cullface")
+            self._fc[clave] = ([([el], False, 0, 0)], False, True, "solido")
+            return self._fc[clave]
         for modelo, xr, yr in self.M.estado(b["nombre"], b["props"]):
             elems, ao = self.M.modelo(modelo)
             partes.append((elems, ao, xr, yr))
@@ -309,9 +327,10 @@ class Mundo:
                             nb = self.B.get(q)
                             if nb is not None and (self._opaco(q) or (nb["nombre"] == b["nombre"] and "glass" in b["nombre"])
                                                    or (nb["nombre"] == "water" and b["nombre"] == "water")):
-                                if nb["sube"] == b["sube"] and nb["pop"] == b["pop"] and nb["fuera"] >= NUNCA / 2 \
-                                        and b["fuera"] >= NUNCA / 2:
-                                    continue                                         # tapada siempre
+                                if nb["sube"] == b["sube"] and nb["pop"] == b["pop"] and (nb["fuera"] == b["fuera"]
+                                                                                       or (nb["fuera"] >= NUNCA / 2
+                                                                                           and b["fuera"] >= NUNCA / 2)):
+                                    continue                    # tapada siempre (19-dic: también si se van JUNTOS)
                                 hideFrom = max(listo, self._listo(nb, DR, DP))
                                 hideTo = nb["fuera"]
                                 if hideFrom >= hideTo:

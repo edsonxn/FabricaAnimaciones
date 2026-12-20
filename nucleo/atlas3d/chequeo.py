@@ -267,7 +267,9 @@ def curva_mono(ts, ys, t):
             + (s3 - s2) * h * m[i + 1])
 
 
-CAMPOS_CAM = {"u": .5, "v": .5, "dist": 40.0, "incl": 55.0, "giro": 0.0, "fov": 35.0}
+CAMPOS_CAM = {"u": .5, "v": .5, "dist": 40.0, "incl": 55.0, "giro": 0.0, "fov": 35.0, "sobre": 0.0}
+# `sobre` (15-dic-2026): atlas.js mira a suelo(u, v) + sobre; aquí el suelo no se conoce y todo (dy de las capas incluido) se
+# mide desde él, así que `sobre` es la altura del objetivo en el mismo marco que los dy (la `y` absoluta sigue sin medirse)
 
 
 def camara_en(K, t, curva=True):
@@ -556,7 +558,19 @@ def ch_camara(toma):
             continue
         seg = [incl[t] for t in toma.muestras if a <= t <= b]
         lo, hi = min(seg), max(seg)
-        if lo < INCL_HORIZONTE:
+        tapa_fondo = any(c.get("tipo") == "ambiente" and (c.get("cielo") or c.get("niebla")) for c in toma.capas)
+        # 15-dic-2026 (mc_herobrine): la zona VOXEL que ya brotó cuenta como 3D para el rasante (§11.1: «cámara a ras mirando
+        # arriba», el mundo de bloques llena el cuadro hasta el cielo); deja de contar cuando se hunde (`hunde`)
+        vox = [c for c in toma.capas if c.get("tipo") == "voxel"]
+
+        def con_vox(t):
+            return any(t >= float(c.get("sube0") or 0) and t < float(c.get("hunde") or 1e9) for c in vox)
+        con_3d = all(toma.grande.get(t) or con_vox(t) for t in toma.muestras if a <= t <= b and incl[t] < INCL_HORIZONTE)
+        if lo < INCL_HORIZONTE and con_3d and tapa_fondo:
+            # 15-dic-2026 (director, choque con §R73 ingrediente 6 «cámara a ras que mira ARRIBA»): con 3D grande y un
+            # `ambiente` con cielo o niebla que tapa el fondo, el rasante es de diseño → AVISO; sin eso sigue siendo ERROR
+            toma.msg("AVISO", a, f"rasante §R73 (incl {lo:.0f}): comprobar en cuadros que no se ve el borde ni el vacío", b)
+        elif lo < INCL_HORIZONTE:
             toma.msg("ERROR", a, f"cámara casi HORIZONTAL (incl {lo:.0f} = {90 - lo:.0f}° desde la vertical): se ve el borde y el "
                      f"vacío; va entre 20 y 45° (incl 45-70)", b)
         elif hi > INCL_CENITAL and b - a >= 2.0:
@@ -600,13 +614,57 @@ def eventos(toma, kit=None):
         if _num(c.get("abre")):
             ev.append((c["abre"], f"{tipo} se abre"))
         # piezas con su propio instante (marcas de equis_tesoro, iconos, puntos de rumor_dlg…): cada una ENTRA (11-dic)
-        for k in ("marcas", "iconos", "puntos"):
+        for k in ("marcas", "iconos", "puntos", "items"):
             for q in c.get(k) or []:
                 if isinstance(q, dict) and _num(q.get("t")):
                     ev.append((q["t"], f"entra {tipo} ({k})"))
+                elif isinstance(q, dict) and _num(q.get("t0")):       # marcas de anillo_razas: una placa se enciende
+                    ev.append((q["t0"], f"{tipo}: se enciende ({k})"))
+        if tipo == "lazo_mara":                                       # tes_parejas_nunca (17-dic): cada lazo con trampa revienta
+            ev += [(q["rompe"], f"{tipo}: revienta") for q in c.get("items") or [] if isinstance(q, dict) and _num(q.get("rompe"))]
+        if tipo in ("tramos_gemelos", "colmillo_medidor", "reloj_tramos", "pedestal_recarga", "balanza_monedas", "clones_arco"):
+            for k in ("funde", "recarga"):                            # tes_recompensas_nunca (16-dic): lo que entra dentro de la ★
+                if _num(c.get(k)):
+                    ev.append((c[k], f"{tipo}: {k}"))
+            for k in ("oro", "salto"):
+                q = c.get(k)
+                if isinstance(q, list) and len(q) >= 2 and _num(q[1]):
+                    ev.append((q[1], f"{tipo}: {k}"))
+            for k in ("fantasma", "fijo", "veces"):
+                q = c.get(k)
+                if isinstance(q, list) and len(q) >= 2 and _num(q[1]):
+                    ev.append((q[1], f"{tipo}: {k}"))
+            for k in ("sectores", "lados", "fichas"):
+                ev += [(q["t"], f"{tipo}: {k}") for q in c.get(k) or [] if isinstance(q, dict) and _num(q.get("t"))]
+            for k in ("llena", "gasta"):
+                q = c.get(k)
+                if isinstance(q, list) and q and isinstance(q[0], list):
+                    ev.append((q[0][0], f"{tipo}: {k}"))
+        if tipo == "tragaperras":                                     # el rodillo frena / gira a lo loco (16-dic)
+            ev += [(q[0], f"{tipo}: frena") for q in c.get("paradas") or [] if isinstance(q, list) and _num(q[0])]
+            ev += [(q[0], f"{tipo}: gira") for q in c.get("rapido") or [] if isinstance(q, list) and _num(q[0])]
+        if tipo == "etiquetas_nivel" and _num(c.get("revela")):       # las etiquetas se voltean (16-dic)
+            ev.append((c["revela"], f"{tipo}: se voltean"))
+        if tipo == "escalera_niveles" and isinstance(c.get("ficha"), dict):      # la ficha TU NIVEL sale y se para (16-dic)
+            ev += [(c["ficha"][k], f"{tipo}: ficha {k}") for k in ("t0", "t1") if _num(c["ficha"].get(k))]
+        if tipo == "contador_hielo":                                  # tes_recompensas_nunca (16-dic): se congela, grieta, fantasma
+            ev += [(c[k], f"{tipo}: {k}") for k in ("congela", "grieta") if _num(c.get(k))]
+            if isinstance(c.get("fantasma"), list) and len(c["fantasma"]) > 1 and _num(c["fantasma"][1]):
+                ev.append((c["fantasma"][1], f"{tipo}: fantasma"))
+        for k in ("mordida", "tc", "lunas"):                          # pasaporte_dlg, cara_cita, circulo_lobo (11-dic)
+            if _num(c.get(k)):
+                ev.append((c[k], f"{tipo}: {k}"))
+        if isinstance(c.get("cara"), dict) and _num(c["cara"].get("t0")):
+            ev.append((c["cara"]["t0"], f"entra {tipo} (cara)"))
+        if tipo == "monedas_dlg" and isinstance(c.get("cuenta"), list):  # la pila cambia de rumbo (sube / se desploma)
+            cu = c["cuenta"]
+            ev += [(cu[0][0], f"{tipo}: la pila arranca")] if len(cu) > 1 and cu[1][1] != cu[0][1] else []
+            ev += [(cu[i][0], f"{tipo}: la pila cambia") for i in range(1, len(cu) - 1)
+                   if (cu[i][1] - cu[i - 1][1]) * (cu[i + 1][1] - cu[i][1]) <= 0 and cu[i][1] != cu[i - 1][1]]
         for q in c.get("figuras") or []:                  # retratos_dlg: cada medallón entra y cambia de estado
             if isinstance(q, dict) and _num(q.get("t0")):
                 ev.append((q["t0"], f"entra {tipo} (figura)"))
+                ev += [(q[k], f"{tipo}: figura {k}") for k in ("cura", "garra", "tacha") if _num(q.get(k))]
                 ev += [(t, f"{tipo}: figura a gris") for t in subidas(q.get("gris"), .3, .5)]
         if tipo == "rumor_dlg" and _num(c.get("t0")) and isinstance(c.get("origen"), list):
             ou, ov = c["origen"][:2]; vel = c.get("vel") or 16      # el globo brota cuando llega el frente (atlas.js)
@@ -627,6 +685,32 @@ def eventos(toma, kit=None):
                 quieto = not anda
         for k in ("op", "sale"):
             ev += [(t, f"aparece {tipo} ({k})") for t in subidas(c.get(k), .3, .5)]
+        if tipo == "cartel_mc":                              # mc_farlands (19-dic): cada línea del letrero se escribe
+            ev += [(t, f"{tipo}: se escribe una línea") for t in c.get("revela") or [] if _num(t)]
+            if _num(c.get("aparece")):
+                ev.append((c["aparece"], f"{tipo}: brota"))
+        if tipo == "ente_mc" and isinstance(c.get("mira"), list) and c["mira"] and _num(c["mira"][0]):
+            ev.append((c["mira"][0], f"{tipo}: voltea a la cámara"))
+        if tipo == "ente_mc":                                # mc_herobrine (15-dic): se arma, se encienden los ojos, se aplana
+            for k in ("materializa", "aplana"):
+                if isinstance(c.get(k), list) and c[k] and _num(c[k][0]):
+                    ev.append((c[k][0], f"{tipo}: {k}"))
+            ev += [(t, f"{tipo}: se encienden los ojos") for t in subidas(c.get("ojos"), .3, .5)]
+        if tipo == "voxel":                                  # cambios HORNEADOS en la malla (pop/fuera de mundos.py, 15-dic):
+            for q in c.get("_horneados") or []:              # [[t, "qué"]] declarados por la toma (túnel, pirámide, hojas…)
+                if isinstance(q, list) and len(q) == 2 and _num(q[0]):
+                    ev.append((q[0], f"voxel: {q[1]}"))
+        if tipo == "cuadro_mc":                              # el cuadro se abre como puerta / brillan los ojos
+            ev += [(t, f"{tipo}: se abre") for t in subidas(c.get("gira"), 10, 60)]
+            ev += [(t, f"{tipo}: brillan los ojos") for t in subidas(c.get("ojos"), .5, 1.5)]
+        if tipo == "destellos_mc":                           # cada par de píxeles que se enciende
+            for q in c.get("puntos") or []:
+                if isinstance(q, dict):
+                    ev += [(t, f"{tipo}: se enciende") for t in subidas(q.get("op"), .3, .5)]
+        if tipo == "particulas_mc":                          # estallidos con su instante (poof, explosión, brillo); no el ambiente
+            for q in c.get("grupos") or []:
+                if isinstance(q, dict) and q.get("clase") in ("humo", "explosion", "brillo", "chispa", "corazon") and _num(q.get("t0")):
+                    ev.append((q["t0"], f"{tipo}: {q['clase']}"))
         if tipo == "losa":
             ev += [(t, "sube losa") for t in subidas(c.get("elev"), .3, .5)]
         if tipo in ("diorama", "mundo"):
@@ -934,7 +1018,8 @@ def proyectar(puntos, cam, prof, aspecto):
     Comprobado contra K10_guarida.mp4 (14 s: la sala ocupa ≈ 37 % del ancho; esto da 36,5 %)."""
     i, g = math.radians(cam["incl"]), math.radians(cam["giro"])
     tx, tz, d = (cam["u"] - .5) * 100, (cam["v"] - .5) * prof, cam["dist"]
-    cx, cy, cz = tx + d * math.cos(i) * math.sin(g), d * math.sin(i), tz + d * math.cos(i) * math.cos(g)
+    ty = cam.get("sobre") or 0.0
+    cx, cy, cz = tx + d * math.cos(i) * math.sin(g), ty + d * math.sin(i), tz + d * math.cos(i) * math.cos(g)
     f = (-math.cos(i) * math.sin(g), -math.sin(i), -math.cos(i) * math.cos(g))
     r = (math.cos(g), 0.0, -math.sin(g))
     s = (r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0])     # arriba del cuadro = r × f
@@ -1042,6 +1127,28 @@ def _caja_letrero(c):
     return 2 * hf, hf * w_px / h_px
 
 
+_ALTO_GLB = {}
+
+
+def _alto_glb(ruta):
+    """alto (eje Y) del .glb en sus unidades, leído de los min/max de los accesores POSITION (sin cargar la malla)."""
+    if ruta not in _ALTO_GLB:
+        h = None
+        p = _resolver(ruta) if isinstance(ruta, str) else None
+        if p and os.path.exists(p):
+            try:
+                import struct
+                with open(p, "rb") as f:
+                    cab = f.read(20)
+                    g = json.loads(f.read(struct.unpack("<I", cab[12:16])[0]))
+                ys = [(a["min"][1], a["max"][1]) for a in g.get("accessors", []) if len(a.get("min") or []) == 3]
+                h = max(b for _, b in ys) - min(a for a, _ in ys) if ys else None
+            except (OSError, ValueError, KeyError, struct.error):
+                h = None
+        _ALTO_GLB[ruta] = h
+    return _ALTO_GLB[ruta]
+
+
 def _puntos_capa(c, prof, cam):
     """puntos (u, v, altura) que deben verse de la capa; para textos, None (se mide aparte)."""
     u, v = c["u"], c["v"]
@@ -1057,6 +1164,12 @@ def _puntos_capa(c, prof, cam):
         return [(u + a / 100, v + a / prof, dy), (u - a / 100, v - a / prof, dy), (u + a / 100, v - a / prof, dy), (u - a / 100, v + a / prof, dy)]
     if tipo in ("modelo", "bandera"):
         h = float(c.get("alto") or 3)
+        # 15-dic-2026 (fo_lugares_perturbadores T2): un modelo con `escala` y sin `alto` (utilería del juego a escala REAL,
+        # p. ej. una bandera de 0,1 u) medía «3 u» aquí y salía FUERA de cuadro con la cámara a 1 u: se mide su .glb
+        if not c.get("alto") and not c.get("ancho") and _num(c.get("escala")) and c.get("gltf"):
+            hg = _alto_glb(c["gltf"])
+            if hg:
+                h = hg * float(c["escala"]) * float(c.get("estiraY") or 1)
         return [(u, v, dy), (u, v, dy + h), (u + ru * h * .4, v + rv * h * .4, dy + h * .5), (u - ru * h * .4, v - rv * h * .4, dy + h * .5)]
     if tipo == "tooltip":
         h = float(c.get("alto") or 3.6)
@@ -1091,6 +1204,8 @@ def ch_fuera_de_cuadro(toma):
         tipo = c.get("tipo")
         if tipo in SIN_PUNTO or not (_num(c.get("u")) and _num(c.get("v"))):
             continue
+        if c.get("decorado"):        # 16-dic-2026: la CIUDAD entera de un diorama (rodea a la cámara: no es un objeto a encuadrar)
+            continue
         t0, t1 = _vida(c, toma)
         vivos = [t for t in toma.muestras if t0 <= t <= t1 and t in cams and claves(c.get("op"), t, 1) > .3]
         if len(vivos) * PASO < .3:
@@ -1111,7 +1226,17 @@ def ch_fuera_de_cuadro(toma):
                 if abs(x) + medio_x > MARGEN_CUADRO or y + alto > MARGEN_CUADRO or y < -MARGEN_CUADRO:
                     cortado.append(t)
                 continue
-            pts = _puntos_capa(c, prof, cam)
+            cc = c
+            K_ = c.get("camina")
+            if tipo == "modelo" and isinstance(K_, list) and K_ and all(isinstance(p, list) and len(p) >= 3 for p in K_):
+                # 15-dic-2026: el modelo que camina ([[t, u, v], …], como atlas.js) se mide donde está en t, no en su u, v de salida
+                j = 0
+                while j < len(K_) - 2 and t > K_[j + 1][0]:
+                    j += 1
+                a_, b_ = K_[j], K_[min(j + 1, len(K_) - 1)]
+                x_ = clamp((t - a_[0]) / (b_[0] - a_[0])) if b_[0] > a_[0] else 0.0
+                cc = dict(c, u=a_[1] + (b_[1] - a_[1]) * x_, v=a_[2] + (b_[2] - a_[2]) * x_)
+            pts = _puntos_capa(cc, prof, cam)
             q = proyectar(pts, cam, prof, aspecto)
             cq = proyectar([pts[0]], cam, prof, aspecto)
             if not cq or abs(cq[0][0]) > 1 or abs(cq[0][1]) > 1:

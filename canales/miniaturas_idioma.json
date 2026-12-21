@@ -534,5 +534,50 @@
     "pendientes": [],
     "titulo": "Qué pasa DENTRO de ti si comes el chile más picante",
     "fecha": "2026-12-22T20:00:00Z"
+  },
+  "RCooHwuxccc": {
+    "video": "fo_armas_nunca",
+    "canal": "radio_yermo",
+    "hechas": {},
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [
+      "en",
+      "pt-BR",
+      "ar"
+    ]
+  },
+  "PJmF-BkXkZE": {
+    "video": "er_rennala_atrocidades",
+    "canal": "runa_caida",
+    "hechas": {},
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [
+      "en-US",
+      "pt-BR",
+      "ar",
+      "id",
+      "ru"
+    ]
+  },
+  "_N2n1XPJt-g": {
+    "video": "nfl_philly_special",
+    "canal": "snap_theory",
+    "hechas": {
+      "es": "2026-12-20"
+    },
+    "archivos": {
+      "es": "miniatura/miniatura_es.jpg"
+    },
+    "pendientes": []
   }
 }

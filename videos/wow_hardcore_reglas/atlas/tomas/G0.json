@@ -1,0 +1,240 @@
+{
+ "fondo": "#120d08",
+ "sol": [
+  -55,
+  88,
+  38
+ ],
+ "noche": [
+  [
+   0.0,
+   0.2
+  ],
+  [
+   1.2,
+   0.18
+  ],
+  [
+   2.0,
+   0.08
+  ]
+ ],
+ "calidad": "aaa",
+ "bloom": 0.2,
+ "bloomRadio": 14,
+ "bloomUmbral": 0.78,
+ "tonemap": true,
+ "ambientacion": {
+  "ao": 0.36,
+  "bruma": 0,
+  "sol": 1.12,
+  "relleno": 0.72,
+  "solTinte": 0.05,
+  "tinte": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sat": 0.92,
+  "contraste": 1.02,
+  "vineta": 0.3,
+  "tonemap": true
+ },
+ "desenfoque": [
+  [
+   0.0,
+   3.5
+  ],
+  [
+   1.2,
+   4.5
+  ],
+  [
+   1.65,
+   8
+  ],
+  [
+   2.0,
+   9
+  ]
+ ],
+ "estrella": "«Y el mapa es casi el mismo» → el mapa del mundo clásico sobre la mesa, a la luz de las velas → principio 3",
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 2.0,
+ "capas": [
+  {
+   "tipo": "escritorio",
+   "semilla": 9,
+   "vineta": 0.5,
+   "utileria": [
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/generalbookstacktall01.glb",
+     "respaldo": "libro",
+     "u": -0.06,
+     "v": 0.28,
+     "giro": 72,
+     "alto": 9.5
+    },
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/generalbookstackshort01.glb",
+     "respaldo": "libro",
+     "u": -0.05,
+     "v": 0.56,
+     "giro": 125,
+     "alto": 5.5
+    },
+    {
+     "tipo": "pergaminos",
+     "u": -0.05,
+     "v": 0.8,
+     "giro": 28,
+     "alto": 4.0
+    },
+    {
+     "tipo": "tintero",
+     "u": -0.04,
+     "v": 1.03,
+     "alto": 4.8
+    },
+    {
+     "tipo": "pluma",
+     "u": -0.04,
+     "v": 1.03,
+     "giro": -65,
+     "alto": 17,
+     "boca": 4.0
+    },
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/goblet02.glb",
+     "respaldo": "copa",
+     "u": 0.88,
+     "v": -0.09,
+     "giro": 20,
+     "alto": 7.0
+    },
+    {
+     "tipo": "botella",
+     "u": 1.05,
+     "v": 0.24,
+     "giro": 15,
+     "alto": 11.0
+    },
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/mug01.glb",
+     "respaldo": "copa",
+     "u": 1.05,
+     "v": 0.45,
+     "giro": -40,
+     "alto": 5.5
+    },
+    {
+     "tipo": "brujula",
+     "u": 1.04,
+     "v": 0.67,
+     "giro": -22,
+     "alto": 2.2
+    },
+    {
+     "tipo": "monedas",
+     "u": 1.03,
+     "v": 0.84,
+     "giro": 18,
+     "alto": 1.3
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.012,
+     "v": 0.018,
+     "alto": 1.3,
+     "dy": 0.2
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.988,
+     "v": 0.018,
+     "alto": 1.3,
+     "dy": 0.2
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.012,
+     "v": 0.982,
+     "alto": 1.3,
+     "dy": 0.2
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.988,
+     "v": 0.982,
+     "alto": 1.3,
+     "dy": 0.2
+    }
+   ]
+  },
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/mundo/azeroth_mundo_4k.jpg",
+   "segs": 160,
+   "relieve": 0,
+   "falda": false,
+   "gris": 0.16,
+   "tinte": "#d8c098",
+   "tinteK": 0.1
+  },
+  {
+   "tipo": "vela",
+   "gltf": "/videos/_kit_atlas3d/wx/utileria/generalcandelabra01.glb",
+   "u": -0.04,
+   "v": -0.07,
+   "alto": 14,
+   "intensidad": 210,
+   "suave": true
+  },
+  {
+   "tipo": "vela",
+   "gltf": "/videos/_kit_atlas3d/wx/utileria/candle01.glb",
+   "u": 0.12,
+   "v": -0.09,
+   "alto": 5.5,
+   "intensidad": 70,
+   "suave": true
+  },
+  {
+   "tipo": "vela",
+   "u": 1.03,
+   "v": -0.08,
+   "escala": 2.4,
+   "intensidad": 170,
+   "suave": true
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.56,
+   "dist": 112,
+   "incl": 38,
+   "giro": 0
+  },
+  {
+   "t": 1.2,
+   "u": 0.5,
+   "v": 0.54,
+   "dist": 106,
+   "incl": 41,
+   "giro": 0
+  },
+  {
+   "t": 2.0,
+   "u": 0.49,
+   "v": 0.5,
+   "dist": 98,
+   "incl": 47,
+   "giro": -2
+  }
+ ]
+}

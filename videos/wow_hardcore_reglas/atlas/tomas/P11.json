@@ -1,0 +1,419 @@
+{
+ "fondo": "#0b0d0a",
+ "sol": [
+  -55,
+  42,
+  -38
+ ],
+ "ambientacion": true,
+ "noche": [
+  [
+   0.0,
+   0.05
+  ],
+  [
+   35.4,
+   0.05
+  ],
+  [
+   36.4,
+   0.22
+  ],
+  [
+   40.4,
+   0.24
+  ]
+ ],
+ "desenfoque": [
+  [
+   0.0,
+   9
+  ],
+  [
+   0.5,
+   6
+  ],
+  [
+   40.4,
+   6
+  ]
+ ],
+ "focoRango": 0.16,
+ "estrella": [
+  "«una sola entrada al día… entra» → una celda de hierro brota al pie del Monasterio y se abre → principio 2",
+  "«experiencia casi nula» → la balanza se hunde del lado del grupo parejo y el otro platillo queda vacío → principio 1",
+  "«repetir veinte veces… se acabó» → veinte latidos se encienden uno a uno y se apagan de golpe → principio 3"
+ ],
+ "anclas": {
+  "monasterio": [
+   0.844,
+   0.325,
+   1.2
+  ],
+  "celda": [
+   0.84,
+   0.34500000000000003,
+   2.2
+  ],
+  "sesenta": [
+   0.832,
+   0.35100000000000003,
+   2.2
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 40.4,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_hardcore_reglas/atlas/mapas/tirisfal_4k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "falda": "#0b0d0a",
+   "gris": 0.16
+  },
+  {
+   "tipo": "puerta_celda",
+   "u": 0.84,
+   "v": 0.34500000000000003,
+   "giro": -15,
+   "ancho": 1.3,
+   "alto": 2.0,
+   "t0": 1.6,
+   "abre": 5.6,
+   "brillo": 1.4,
+   "ancla": "celda"
+  },
+  {
+   "tipo": "decreto",
+   "u": 0.8099999999999999,
+   "v": 0.341,
+   "dy": 0.2,
+   "ancho": 3.0,
+   "alto": 2.6,
+   "inclina": 70,
+   "giro": 0,
+   "titulo": "Bloqueo",
+   "lineas": [],
+   "firma": "",
+   "sello": {
+    "t": 12.6,
+    "texto": "24 h",
+    "color": "#ff3a26"
+   },
+   "t0": 7.9,
+   "t1": 14.6,
+   "ancla": "bloqueo"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/bolvar.glb",
+   "u": 0.7949999999999999,
+   "v": 0.375,
+   "alto": 1.9,
+   "giro": 60,
+   "t0": 13.6,
+   "entra": "sube",
+   "mancha": 0.6,
+   "ancla": "sesenta",
+   "anims": [
+    [
+     13.6,
+     "EmoteTalk"
+    ],
+    [
+     15.4,
+     "Walk"
+    ],
+    [
+     17.3,
+     "EmoteNo"
+    ],
+    [
+     18.4,
+     "Walk"
+    ],
+    [
+     19.6,
+     "EmoteTalkExclamation"
+    ],
+    [
+     21.6,
+     "Ready1H"
+    ],
+    [
+     23.6,
+     "EmotePoint"
+    ],
+    [
+     25.6,
+     "Stand"
+    ]
+   ],
+   "camina": [
+    [
+     15.4,
+     0.7949999999999999,
+     0.375
+    ],
+    [
+     17.2,
+     0.832,
+     0.35100000000000003
+    ],
+    [
+     17.3,
+     0.832,
+     0.35100000000000003
+    ],
+    [
+     18.4,
+     0.832,
+     0.35100000000000003
+    ],
+    [
+     19.5,
+     0.818,
+     0.36300000000000004
+    ]
+   ],
+   "op": [
+    [
+     13.6,
+     1
+    ],
+    [
+     27.2,
+     1
+    ],
+    [
+     27.8,
+     0
+    ]
+   ],
+   "t1": 27.9
+  },
+  {
+   "tipo": "letrero",
+   "u": 0.828,
+   "v": 0.35900000000000004,
+   "dy": 2.4,
+   "texto": "Nivel 60",
+   "sub": "no entra con niveles bajos",
+   "t0": 17.5,
+   "t1": 21.2
+  },
+  {
+   "tipo": "balanza_monedas",
+   "u": 0.87,
+   "v": 0.35700000000000004,
+   "dy": 0,
+   "ancho": 3.2,
+   "t0": 21.6,
+   "t1": 27.8,
+   "lados": [
+    {
+     "valor": 40,
+     "texto": "XP: grupo parejo",
+     "t": 22.0
+    },
+    {
+     "valor": 2,
+     "texto": "XP: con un nivel alto",
+     "t": 24.6
+    }
+   ],
+   "veces": [
+    "CASI NULA",
+    26.2
+   ]
+  },
+  {
+   "tipo": "latido_t6",
+   "de": [
+    0.7899999999999999,
+    0.39
+   ],
+   "a": [
+    0.89,
+    0.39
+   ],
+   "t0": 28.1,
+   "dur": 1.4,
+   "t": 28.6,
+   "paso": 0.1,
+   "cada": 1.2,
+   "latidos": 20,
+   "alto": 1.0,
+   "color": "#ffcc55",
+   "t1": 31.6
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/bolvar.glb",
+   "u": 0.7949999999999999,
+   "v": 0.375,
+   "alto": 1.9,
+   "giro": 60,
+   "t0": 32.3,
+   "entra": "sube",
+   "mancha": 0.6,
+   "vuelve": "el mismo nivel 60 de la frase anterior: ahora es el amigo que te sube",
+   "ancla": "amigo",
+   "anims": [
+    [
+     32.3,
+     "Walk"
+    ],
+    [
+     34.0,
+     "EmoteNo"
+    ],
+    [
+     35.6,
+     "Stand"
+    ],
+    [
+     36.6,
+     "EmoteTalk"
+    ],
+    [
+     38.4,
+     "Ready1H"
+    ]
+   ],
+   "camina": [
+    [
+     32.4,
+     0.7949999999999999,
+     0.375
+    ],
+    [
+     34.0,
+     0.832,
+     0.35100000000000003
+    ]
+   ],
+   "op": [
+    [
+     32.3,
+     1
+    ],
+    [
+     39.2,
+     1
+    ],
+    [
+     39.9,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "bandera",
+   "u": 0.848,
+   "v": 0.34900000000000003,
+   "alto": 1.7,
+   "color": "#141414",
+   "orla": "#8a8a8a",
+   "emblema": "ojo",
+   "emblemaColor": "#c9c9c9",
+   "t0": 36.7,
+   "giro": 0,
+   "ancla": "dia_perdido"
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.784,
+   "v": 0.385,
+   "dist": 30,
+   "incl": 60,
+   "giro": -6
+  },
+  {
+   "t": 2.4,
+   "u": 0.84,
+   "v": 0.35300000000000004,
+   "dist": 11,
+   "incl": 50,
+   "giro": -10
+  },
+  {
+   "t": 7.6,
+   "u": 0.819,
+   "v": 0.35100000000000003,
+   "dist": 13,
+   "incl": 52,
+   "giro": 4
+  },
+  {
+   "t": 11.6,
+   "u": 0.82,
+   "v": 0.34800000000000003,
+   "dist": 11,
+   "incl": 50,
+   "giro": 8
+  },
+  {
+   "t": 15.6,
+   "u": 0.8134999999999999,
+   "v": 0.36100000000000004,
+   "dist": 13,
+   "incl": 53,
+   "giro": -4
+  },
+  {
+   "t": 19.4,
+   "u": 0.832,
+   "v": 0.35900000000000004,
+   "dist": 10,
+   "incl": 50,
+   "giro": -12
+  },
+  {
+   "t": 22.4,
+   "u": 0.866,
+   "v": 0.36100000000000004,
+   "dist": 12,
+   "incl": 52,
+   "giro": 6
+  },
+  {
+   "t": 28.4,
+   "u": 0.84,
+   "v": 0.395,
+   "dist": 14,
+   "incl": 56,
+   "giro": 0
+  },
+  {
+   "t": 33.0,
+   "u": 0.8134999999999999,
+   "v": 0.36100000000000004,
+   "dist": 12,
+   "incl": 52,
+   "giro": 10
+  },
+  {
+   "t": 38.4,
+   "u": 0.844,
+   "v": 0.35300000000000004,
+   "dist": 10,
+   "incl": 50,
+   "giro": 2
+  },
+  {
+   "t": 40.4,
+   "u": 0.824,
+   "v": 0.355,
+   "dist": 22,
+   "incl": 58,
+   "giro": -2
+  }
+ ]
+}

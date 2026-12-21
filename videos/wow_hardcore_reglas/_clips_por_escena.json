@@ -1,0 +1,418 @@
+{
+ "_nota": "16-dic: clips por escena verificados con hoja de 6 cuadros por id (scratchpad clips_hc/hojas). Todo Classic/Classic Era/Hardcore/Forever (subidas 2019-2026, nada antes de 20190515). R69: cada id muestra SU cosa. gancho: GMal7M01l84 SM Forever, RrXrIfORdgI muerte HC (marco rojo del addon), chBU8ekqwQI HC Páramos. p15: RrXrIfORdgI muerte HC, ZVB9o6rPLaw ángel de resurrección (Dun Morogh), bD89nH_puPc chamán muerto en Núcleo de Magma (Reencarnación). SIN CLIP: Piedra de alma del brujo (todos con webcam/2007) → modelo/pegatina. p14: Ov4wnAh2vgc casa de subastas de Entrañas, WN_a70ptrRg vendedor de Ventormenta (Forever). SIN CLIP: buzón y modo autosuficiente → MG. p13: 8b5t3lyklIo jugador marcado JcJ junto a la Encrucijada, Z4VuSv7_Hhs pelea con guardia en pueblo (marca JcJ). SIN CLIP: /pvp → MG. p12: 8CspHkyz1nw Mak'gora en Elwynn (2 tramos). SIN CLIP: ristra de orejas. p11: GMal7M01l84 SM Forever, ehJsw2qCNYU tanque en Minas de la Muerte HC, kQlAPtj8g1I Minas de la Muerte, pw4UTXUZDAw Castillo de Colmillo Oscuro HC. SIN CLIP: ventana de bloqueo de mazmorra (ivcA7yxGZcQ descartado: 2022, versión dudosa) → MG. p10: yKH57KTwaXA cazador huyendo/kiteando a Drakkisath, 9Ek2_ftvY90 huida sin quedar aturdido. SIN CLIP: enemigo que vuelve a su zona (evade) → MG. p9: 8I0VuPNuTjU y 0bHzxhXOUZE cueva del Filo Ardiente (Roca del Cráneo, Durotar; el esbirro abisario no se distingue a 360p: confirmarlo en 720p con medios), MDIXc1TASgA Mina Abisal (entrada con kóbold), VXqASzASCC4 y XuQbzA4RA0s Cantera de Jaspe/minas de Elwynn. p8: gTf4bzV-M9M ventana de Primeros auxilios (venda de lino), hMmT8L7XYI0 manual de vendas. SIN CLIP: hoja de personaje con aguante, comer sentado, veneno tras la pelea → MG. p7: fu8D0nCxYI4 Fingir muerte (Strat/Scholo), rjO26COcbsw cazador vs Old Icebeard, 7nnE0NnWeNE y Vs-Ngj5qNAU Esfumar (pícaro), 0Yj18ufS-Pw Nova de escarcha + Traslación (mago AoE, Humedal), kAe_OUrROXw Pisotón de guerra, Mug448-U5Lk y 0IygiWraU-U Fusión de las sombras, XoZQPmiL4So y -0Gn23x08bE Poción de acción libre, Msf96wWPOHM y BE3zZobaNWk Muñeco-diana, KjMk-rk1qEk Escudo divino (130) + piedra de hogar (pantalla de carga 190, posada 201). SIN CLIP: Grito intimidador → pegatina/modelo. p6: du_PG6-df3o y 2XJxgGJKevk Hogger, GMIRiz7q4DU/cL65DqKG1E4/9QaW_I4DVDk Hijo de Arugal, q0EHhgh05f8 Mor'Ladim, bjmkZWgeOUk y xl8WHdd2iwE Tiritas (Villa Oscura). p5: _E6FqYxWtx0 entrega de misión, du_PG6-df3o ventana de misión. SIN CLIP: registro de misiones con colores naranja/rojo → MG. p4: RQ2UkU0AcpQ ahogado bajo el agua (HC), gITZz5tiPZs aguas profundas con fatiga. p3: ijCy_00yRzE desconexión → pantalla de inicio (muerte HC), lNZff0dYtj0 muerte por desconexión. p2: XuQbzA4RA0s/MDIXc1TASgA minas de Elwynn, 5Qd-qIkLnz4 Minero kóbold (nombre visible, 87 s), chBU8ekqwQI kóbolds en mina (3402), hazjl166lBA trampero Defias (Páramos), rLgDTdjUPxM y Pqy00b-AZOk wendigo (Cubil Pardo, Dun Morogh), _E6FqYxWtx0 y lhE9ijyALSY Lord Melenas (Teldrassil). p1: gi_UTIH8lAU, 9T6TurpYxVY y gBBjdAhFq0U ascensor de Entrañas, VkxOOkZtVeU ascensor de Cima del Trueno, vC8riCXj14w / 5wwwKAA-75k / 6ORX_mHYvL8 caídas en Las Mil Agujas (Gran Elevador). SIN CLIP: caída lenta del cielonato → modelo/pegatina. cierre: pw4UTXUZDAw, chBU8ekqwQI, GMal7M01l84. Recortar el HUD si hace falta; los textos de addons del juego (Elite Nearby, marco rojo HC) son interfaz del juego.",
+ "gancho": {
+  "fijos": [
+   [
+    "GMal7M01l84",
+    74
+   ],
+   [
+    "RrXrIfORdgI",
+    30
+   ],
+   [
+    "chBU8ekqwQI",
+    2041
+   ]
+  ],
+  "buscar": [
+   "classic hardcore death no commentary",
+   "WoW Forever hardcore gameplay no commentary"
+  ]
+ },
+ "p15": {
+  "fijos": [
+   [
+    "RrXrIfORdgI",
+    30
+   ],
+   [
+    "ZVB9o6rPLaw",
+    18
+   ],
+   [
+    "bD89nH_puPc",
+    15
+   ]
+  ],
+  "buscar": [
+   "classic wow spirit healer graveyard ghost run",
+   "classic wow warlock soulstone"
+  ]
+ },
+ "p14": {
+  "fijos": [
+   [
+    "Ov4wnAh2vgc",
+    30
+   ],
+   [
+    "WN_a70ptrRg",
+    20
+   ]
+  ],
+  "buscar": [
+   "classic wow mailbox",
+   "classic wow self found hardcore"
+  ]
+ },
+ "p13": {
+  "fijos": [
+   [
+    "8b5t3lyklIo",
+    14
+   ],
+   [
+    "Z4VuSv7_Hhs",
+    27
+   ]
+  ],
+  "buscar": [
+   "classic wow attack guard pvp flagged",
+   "classic hardcore pvp flagged death"
+  ]
+ },
+ "p12": {
+  "fijos": [
+   [
+    "8CspHkyz1nw",
+    70
+   ],
+   [
+    "8CspHkyz1nw",
+    125
+   ]
+  ],
+  "buscar": [
+   "mak'gora duel classic hardcore",
+   "makgora duel no commentary"
+  ]
+ },
+ "p11": {
+  "fijos": [
+   [
+    "GMal7M01l84",
+    1200
+   ],
+   [
+    "ehJsw2qCNYU",
+    1256
+   ],
+   [
+    "kQlAPtj8g1I",
+    960
+   ],
+   [
+    "pw4UTXUZDAw",
+    1446
+   ]
+  ],
+  "buscar": [
+   "classic hardcore dungeon tank no commentary",
+   "WoW Forever dungeon full run no commentary"
+  ]
+ },
+ "p10": {
+  "fijos": [
+   [
+    "yKH57KTwaXA",
+    14
+   ],
+   [
+    "9Ek2_ftvY90",
+    20
+   ]
+  ],
+  "buscar": [
+   "classic wow mob evade leash reset",
+   "classic wow dazed running away"
+  ]
+ },
+ "p9": {
+  "fijos": [
+   [
+    "8I0VuPNuTjU",
+    160
+   ],
+   [
+    "0bHzxhXOUZE",
+    90
+   ],
+   [
+    "MDIXc1TASgA",
+    45
+   ],
+   [
+    "VXqASzASCC4",
+    43
+   ],
+   [
+    "XuQbzA4RA0s",
+    41
+   ]
+  ],
+  "buscar": [
+   "burning blade medallion skull rock voidwalker",
+   "fargodeep mine classic wow kobold"
+  ]
+ },
+ "p8": {
+  "fijos": [
+   [
+    "gTf4bzV-M9M",
+    2
+   ],
+   [
+    "hMmT8L7XYI0",
+    57
+   ]
+  ],
+  "buscar": [
+   "classic wow first aid bandage use",
+   "classic wow eating food sitting"
+  ]
+ },
+ "p7": {
+  "fijos": [
+   [
+    "fu8D0nCxYI4",
+    15
+   ],
+   [
+    "rjO26COcbsw",
+    140
+   ],
+   [
+    "7nnE0NnWeNE",
+    20
+   ],
+   [
+    "Vs-Ngj5qNAU",
+    10
+   ],
+   [
+    "0Yj18ufS-Pw",
+    14
+   ],
+   [
+    "kAe_OUrROXw",
+    8
+   ],
+   [
+    "Mug448-U5Lk",
+    40
+   ],
+   [
+    "0IygiWraU-U",
+    2
+   ],
+   [
+    "XoZQPmiL4So",
+    30
+   ],
+   [
+    "-0Gn23x08bE",
+    20
+   ],
+   [
+    "Msf96wWPOHM",
+    4
+   ],
+   [
+    "BE3zZobaNWk",
+    25
+   ],
+   [
+    "KjMk-rk1qEk",
+    126
+   ]
+  ],
+  "buscar": [
+   "warrior intimidating shout classic hardcore",
+   "hunter feign death classic hardcore"
+  ]
+ },
+ "p6": {
+  "fijos": [
+   [
+    "du_PG6-df3o",
+    33
+   ],
+   [
+    "2XJxgGJKevk",
+    15
+   ],
+   [
+    "GMIRiz7q4DU",
+    7
+   ],
+   [
+    "cL65DqKG1E4",
+    4
+   ],
+   [
+    "9QaW_I4DVDk",
+    12
+   ],
+   [
+    "q0EHhgh05f8",
+    50
+   ],
+   [
+    "bjmkZWgeOUk",
+    8
+   ]
+  ],
+  "buscar": [
+   "Mor'Ladim classic wow",
+   "Stitches duskwood classic"
+  ]
+ },
+ "p5": {
+  "fijos": [
+   [
+    "_E6FqYxWtx0",
+    58
+   ],
+   [
+    "du_PG6-df3o",
+    118
+   ]
+  ],
+  "buscar": [
+   "classic wow quest log",
+   "classic wow quest too high level"
+  ]
+ },
+ "p4": {
+  "fijos": [
+   [
+    "RQ2UkU0AcpQ",
+    20
+   ],
+   [
+    "gITZz5tiPZs",
+    15
+   ]
+  ],
+  "buscar": [
+   "classic wow drowning breath bar",
+   "classic wow fatigue deep water"
+  ]
+ },
+ "p3": {
+  "fijos": [
+   [
+    "ijCy_00yRzE",
+    0
+   ],
+   [
+    "lNZff0dYtj0",
+    60
+   ]
+  ],
+  "buscar": [
+   "classic hardcore disconnect death",
+   "classic wow disconnected login screen"
+  ]
+ },
+ "p2": {
+  "fijos": [
+   [
+    "XuQbzA4RA0s",
+    15
+   ],
+   [
+    "MDIXc1TASgA",
+    45
+   ],
+   [
+    "5Qd-qIkLnz4",
+    85
+   ],
+   [
+    "chBU8ekqwQI",
+    3400
+   ],
+   [
+    "hazjl166lBA",
+    105
+   ],
+   [
+    "rLgDTdjUPxM",
+    105
+   ],
+   [
+    "Pqy00b-AZOk",
+    41
+   ],
+   [
+    "_E6FqYxWtx0",
+    38
+   ],
+   [
+    "lhE9ijyALSY",
+    96
+   ]
+  ],
+  "buscar": [
+   "kobold miner elwynn classic",
+   "defias trapper westfall classic"
+  ]
+ },
+ "p1": {
+  "fijos": [
+   [
+    "gi_UTIH8lAU",
+    12
+   ],
+   [
+    "9T6TurpYxVY",
+    3
+   ],
+   [
+    "VkxOOkZtVeU",
+    1
+   ],
+   [
+    "gBBjdAhFq0U",
+    175
+   ],
+   [
+    "vC8riCXj14w",
+    75
+   ],
+   [
+    "5wwwKAA-75k",
+    6
+   ],
+   [
+    "6ORX_mHYvL8",
+    6
+   ]
+  ],
+  "buscar": [
+   "undercity elevator death hardcore",
+   "thousand needles fall death classic"
+  ]
+ },
+ "cierre": {
+  "fijos": [
+   [
+    "pw4UTXUZDAw",
+    867
+   ],
+   [
+    "chBU8ekqwQI",
+    4763
+   ],
+   [
+    "GMal7M01l84",
+    2400
+   ]
+  ],
+  "buscar": [
+   "classic wow hardcore level 60 no commentary"
+  ]
+ }
+}

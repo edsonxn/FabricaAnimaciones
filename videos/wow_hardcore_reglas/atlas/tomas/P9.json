@@ -1,0 +1,376 @@
+{
+ "fondo": "#140b06",
+ "sol": [
+  -60,
+  40,
+  -40
+ ],
+ "ambientacion": true,
+ "noche": [
+  [
+   0.0,
+   0.05
+  ],
+  [
+   6.2,
+   0.05
+  ],
+  [
+   7.2,
+   0.22
+  ],
+  [
+   33.0,
+   0.18
+  ]
+ ],
+ "desenfoque": [
+  [
+   0.0,
+   9
+  ],
+  [
+   0.5,
+   6
+  ],
+  [
+   33.0,
+   6
+  ]
+ ],
+ "focoRango": 0.16,
+ "estrella": [
+  "«nunca entres a una cueva sin saber cómo sales» → la cueva se abre en rayos X y se ve su único túnel → principio 2",
+  "«reaparecen detrás de ti» → tres esbirros abisarios brotan en el túnel, a la espalda → principio 1",
+  "«casi cuarenta y cinco mil personajes» → los rastros de jugadores entran y se apagan uno a uno, ninguno sale → principio 3"
+ ],
+ "anclas": {
+  "cueva": [
+   0.419,
+   0.68,
+   1.4
+  ],
+  "valle": [
+   0.45,
+   0.59,
+   1.0
+  ],
+  "cifra": [
+   0.439,
+   0.67,
+   2.4
+  ]
+ },
+ "dofSano": true,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 33.0,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_hardcore_reglas/atlas/mapas/durotar_m.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "falda": "#140b06",
+   "gris": 0.14
+  },
+  {
+   "tipo": "cueva",
+   "t0": 2.4,
+   "color": "#8fd0ff",
+   "boca": {
+    "u": 0.419,
+    "v": 0.68,
+    "dt": 0,
+    "dur": 0.8,
+    "ancho": 0.8,
+    "giro": 0,
+    "nieve": false,
+    "semilla": 5
+   },
+   "tunel": {
+    "ruta": [
+     [
+      0.419,
+      0.68
+     ],
+     [
+      0.41,
+      0.66
+     ],
+     [
+      0.424,
+      0.642
+     ],
+     [
+      0.442,
+      0.65
+     ]
+    ],
+    "dt": 0.6,
+    "dur": 2.2,
+    "hondo": 0.3,
+    "ancho": 0.22
+   },
+   "runa": {
+    "u": 0.442,
+    "v": 0.65,
+    "dt": 2.6,
+    "dur": 0.6,
+    "radio": 0.5,
+    "pulsos": [
+     0.2,
+     1.0
+    ],
+    "semilla": 3
+   },
+   "op": [
+    [
+     2.4,
+     1
+    ],
+    [
+     14.0,
+     1
+    ],
+    [
+     15.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "tipo": "figuras_nv",
+   "imagen": "/videos/wow_hardcore_reglas/atlas/img/esbirro_abisario.png",
+   "puntos": [
+    [
+     0.407,
+     0.7000000000000001,
+     7.0
+    ],
+    [
+     0.423,
+     0.7060000000000001,
+     7.5
+    ],
+    [
+     0.437,
+     0.6980000000000001,
+     8.2
+    ]
+   ],
+   "alto": 2.6,
+   "elegido": -1,
+   "color": "#8a7dff",
+   "t0": 7.0,
+   "op": [
+    [
+     7.0,
+     1
+    ],
+    [
+     13.6,
+     1
+    ],
+    [
+     14.4,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "bandera",
+   "u": 0.433,
+   "v": 0.686,
+   "alto": 1.6,
+   "color": "#8e1b14",
+   "orla": "#1a0605",
+   "emblema": "ojo",
+   "emblemaColor": "#1a0605",
+   "t0": 11.6,
+   "t1": 16.6,
+   "giro": 0,
+   "ancla": "salida"
+  },
+  {
+   "tipo": "rastros_nv",
+   "a": [
+    0.419,
+    0.68
+   ],
+   "fondo": [
+    [
+     0.41,
+     0.66
+    ],
+    [
+     0.424,
+     0.642
+    ],
+    [
+     0.442,
+     0.65
+    ]
+   ],
+   "n": 14,
+   "llegan": 0,
+   "fuera": 14,
+   "desde": 0.06,
+   "arco": [
+    1.4,
+    2.8
+   ],
+   "t0": 15.6,
+   "color": "#ffd27a",
+   "semilla": 9,
+   "ancla": "rastros"
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.46,
+     0.58
+    ],
+    [
+     0.44,
+     0.63
+    ],
+    [
+     0.425,
+     0.67
+    ]
+   ],
+   "t0": 21.0,
+   "dur": 1.0,
+   "color": "#d8a63a",
+   "ancho": 0.14,
+   "guion": true,
+   "op": [
+    [
+     21.0,
+     1
+    ],
+    [
+     26.0,
+     1
+    ],
+    [
+     26.4,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "bandera",
+   "u": 0.40299999999999997,
+   "v": 0.686,
+   "alto": 1.5,
+   "color": "#2a2a2a",
+   "orla": "#d8a63a",
+   "emblema": "ojo",
+   "emblemaColor": "#d8a63a",
+   "t0": 25.8,
+   "giro": 0,
+   "ancla": "nivel_diez"
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.446,
+     0.6
+    ],
+    [
+     0.43,
+     0.63
+    ],
+    [
+     0.421,
+     0.674
+    ]
+   ],
+   "t0": 30.2,
+   "dur": 1.2,
+   "color": "#ffcc55",
+   "ancho": 0.16,
+   "op": [
+    [
+     30.2,
+     1
+    ],
+    [
+     32.6,
+     1
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.44,
+   "v": 0.5,
+   "dist": 32,
+   "incl": 60,
+   "giro": -4
+  },
+  {
+   "t": 2.8,
+   "u": 0.429,
+   "v": 0.6900000000000001,
+   "dist": 17,
+   "incl": 52,
+   "giro": -8
+  },
+  {
+   "t": 6.6,
+   "u": 0.423,
+   "v": 0.7000000000000001,
+   "dist": 16,
+   "incl": 50,
+   "giro": 6
+  },
+  {
+   "t": 11.2,
+   "u": 0.425,
+   "v": 0.6920000000000001,
+   "dist": 15,
+   "incl": 50,
+   "giro": -4
+  },
+  {
+   "t": 15.4,
+   "u": 0.425,
+   "v": 0.6900000000000001,
+   "dist": 17,
+   "incl": 54,
+   "giro": 8
+  },
+  {
+   "t": 20.6,
+   "u": 0.4345,
+   "v": 0.645,
+   "dist": 17,
+   "incl": 56,
+   "giro": 2
+  },
+  {
+   "t": 27.0,
+   "u": 0.419,
+   "v": 0.6900000000000001,
+   "dist": 15,
+   "incl": 50,
+   "giro": -6
+  },
+  {
+   "t": 33.0,
+   "u": 0.44,
+   "v": 0.63,
+   "dist": 22,
+   "incl": 58,
+   "giro": 0
+  }
+ ]
+}

@@ -1,0 +1,3018 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0.0,
+ "a": 15.0,
+ "fondo": "#15120e",
+ "sol": [
+  -46,
+  78,
+  34
+ ],
+ "calidad": "aaa",
+ "tonemap": true,
+ "dofSano": true,
+ "focoRango": 0.34,
+ "bloomUmbral": 0.76,
+ "bloomRadio": 16,
+ "bloom": [
+  [
+   0,
+   0.18
+  ],
+  [
+   4.0,
+   0.2
+  ],
+  [
+   7.5,
+   0.26
+  ],
+  [
+   11.0,
+   0.24
+  ],
+  [
+   15.0,
+   0.18
+  ]
+ ],
+ "noche": [
+  [
+   0,
+   0.1
+  ],
+  [
+   3.6,
+   0.08
+  ],
+  [
+   5.0,
+   0.18
+  ],
+  [
+   8.5,
+   0.22
+  ],
+  [
+   11.5,
+   0.16
+  ],
+  [
+   13.5,
+   0.1
+  ]
+ ],
+ "desenfoque": [
+  [
+   0,
+   3.0
+  ],
+  [
+   3.5,
+   4.0
+  ],
+  [
+   4.6,
+   3.0
+  ],
+  [
+   8.2,
+   2.8
+  ],
+  [
+   10.4,
+   2.6
+  ],
+  [
+   13.0,
+   4.2
+  ],
+  [
+   15.0,
+   3.2
+  ]
+ ],
+ "ambientacion": {
+  "ao": 0.42,
+  "brumaColor": "#28303e",
+  "bruma": [
+   [
+    0,
+    0
+   ],
+   [
+    3.8,
+    0.02
+   ],
+   [
+    4.8,
+    0.16
+   ],
+   [
+    11.2,
+    0.16
+   ],
+   [
+    12.4,
+    0
+   ]
+  ],
+  "sol": 1.18,
+  "relleno": 0.68,
+  "solTinte": 0.06,
+  "tinte": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "vineta": 0.28,
+  "tonemap": true,
+  "rim": {
+   "color": "#b8d0f2",
+   "int": [
+    [
+     0,
+     0.4
+    ],
+    [
+     4.0,
+     1.6
+    ],
+    [
+     8.2,
+     2.1
+    ],
+    [
+     11.5,
+     1.8
+    ],
+    [
+     13.5,
+     0.6
+    ]
+   ],
+   "pos": [
+    45,
+    28,
+    -58
+   ]
+  }
+ },
+ "anclas": {
+  "villa_lago": [
+   0.255,
+   0.402,
+   2.8
+  ],
+  "puente": [
+   0.323,
+   0.525,
+   2.2
+  ],
+  "petravista": [
+   0.668,
+   0.525,
+   4.4
+  ],
+  "ilgalar": [
+   0.788,
+   0.468,
+   5.2
+  ],
+  "estepas": [
+   0.465,
+   0.24,
+   4.6
+  ]
+ },
+ "capas": [
+  {
+   "tipo": "escritorio",
+   "semilla": 14,
+   "vineta": 0.3,
+   "polvo": false,
+   "sombraDinamica": true,
+   "utileria": [
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/generalbookstacktall01.glb",
+     "respaldo": "libro",
+     "u": -0.05,
+     "v": 0.24,
+     "giro": 72,
+     "alto": 9.5
+    },
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/generalbookstackshort01.glb",
+     "respaldo": "libro",
+     "u": -0.04,
+     "v": 0.56,
+     "giro": 125,
+     "alto": 5.5
+    },
+    {
+     "tipo": "pergaminos",
+     "u": -0.04,
+     "v": 0.8,
+     "giro": 28,
+     "alto": 4.0
+    },
+    {
+     "tipo": "tintero",
+     "u": -0.03,
+     "v": 1.03,
+     "alto": 4.8
+    },
+    {
+     "tipo": "pluma",
+     "u": -0.03,
+     "v": 1.03,
+     "giro": -65,
+     "alto": 17,
+     "boca": 4.0
+    },
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/goblet02.glb",
+     "respaldo": "copa",
+     "u": 0.86,
+     "v": -0.08,
+     "giro": 20,
+     "alto": 6.8
+    },
+    {
+     "tipo": "botella",
+     "u": 1.03,
+     "v": 0.22,
+     "giro": 15,
+     "alto": 10.5
+    },
+    {
+     "gltf": "/videos/_kit_atlas3d/wx/utileria/mug01.glb",
+     "respaldo": "copa",
+     "u": 1.03,
+     "v": 0.44,
+     "giro": -40,
+     "alto": 5.4
+    },
+    {
+     "tipo": "brujula",
+     "u": 1.02,
+     "v": 0.66,
+     "giro": -22,
+     "alto": 2.2
+    },
+    {
+     "tipo": "monedas",
+     "u": 1.02,
+     "v": 0.84,
+     "giro": 18,
+     "alto": 1.3
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.012,
+     "v": 0.018,
+     "alto": 1.3,
+     "dy": 0.2
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.988,
+     "v": 0.018,
+     "alto": 1.3,
+     "dy": 0.2
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.012,
+     "v": 0.982,
+     "alto": 1.3,
+     "dy": 0.2
+    },
+    {
+     "tipo": "tachuela",
+     "u": 0.988,
+     "v": 0.982,
+     "alto": 1.3,
+     "dy": 0.2
+    }
+   ],
+   "papel": [
+    [
+     0,
+     1
+    ],
+    [
+     0.7,
+     1
+    ],
+    [
+     1.6,
+     0
+    ]
+   ],
+   "vis": [
+    [
+     0,
+     1
+    ],
+    [
+     3.7,
+     1
+    ],
+    [
+     4.1,
+     0
+    ],
+    [
+     11.6,
+     0
+    ],
+    [
+     12.1,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "vela",
+   "gltf": "/videos/_kit_atlas3d/wx/utileria/generalcandelabra01.glb",
+   "u": -0.03,
+   "v": -0.07,
+   "alto": 14,
+   "intensidad": 195,
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     3.7,
+     1
+    ],
+    [
+     4.1,
+     0
+    ],
+    [
+     11.6,
+     0
+    ],
+    [
+     12.1,
+     1
+    ]
+   ],
+   "suave": true
+  },
+  {
+   "tipo": "vela",
+   "gltf": "/videos/_kit_atlas3d/wx/utileria/candle01.glb",
+   "u": 0.12,
+   "v": -0.09,
+   "alto": 5.5,
+   "intensidad": 68,
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     3.7,
+     1
+    ],
+    [
+     4.1,
+     0
+    ],
+    [
+     11.6,
+     0
+    ],
+    [
+     12.1,
+     1
+    ]
+   ],
+   "suave": true
+  },
+  {
+   "tipo": "vela",
+   "u": 1.02,
+   "v": -0.08,
+   "escala": 2.3,
+   "intensidad": 160,
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     3.7,
+     1
+    ],
+    [
+     4.1,
+     0
+    ],
+    [
+     11.6,
+     0
+    ],
+    [
+     12.1,
+     1
+    ]
+   ],
+   "suave": true
+  },
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/crestagrana_4k.jpg",
+   "altura": "/videos/wow_hardcore_reglas/atlas/asedio_crestagrana/crestagrana_relieve_pro.png",
+   "segs": 220,
+   "falda": false,
+   "quema": 0.82,
+   "relieve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.85,
+     0
+    ],
+    [
+     2.45,
+     6.2
+    ],
+    [
+     15.0,
+     6.2
+    ]
+   ],
+   "gris": 0.05,
+   "tinte": "#e2d2b8",
+   "tinteK": 0.05
+  },
+  {
+   "tipo": "agua",
+   "poligono": [
+    [
+     0.174,
+     0.516
+    ],
+    [
+     0.214,
+     0.492
+    ],
+    [
+     0.262,
+     0.494
+    ],
+    [
+     0.298,
+     0.51
+    ],
+    [
+     0.318,
+     0.508
+    ],
+    [
+     0.356,
+     0.498
+    ],
+    [
+     0.39,
+     0.464
+    ],
+    [
+     0.41,
+     0.438
+    ],
+    [
+     0.445,
+     0.44
+    ],
+    [
+     0.474,
+     0.48
+    ],
+    [
+     0.508,
+     0.512
+    ],
+    [
+     0.554,
+     0.522
+    ],
+    [
+     0.594,
+     0.534
+    ],
+    [
+     0.613,
+     0.564
+    ],
+    [
+     0.608,
+     0.594
+    ],
+    [
+     0.582,
+     0.576
+    ],
+    [
+     0.548,
+     0.61
+    ],
+    [
+     0.518,
+     0.654
+    ],
+    [
+     0.484,
+     0.668
+    ],
+    [
+     0.454,
+     0.648
+    ],
+    [
+     0.424,
+     0.688
+    ],
+    [
+     0.394,
+     0.688
+    ],
+    [
+     0.382,
+     0.64
+    ],
+    [
+     0.362,
+     0.57
+    ],
+    [
+     0.326,
+     0.56
+    ],
+    [
+     0.286,
+     0.576
+    ],
+    [
+     0.242,
+     0.56
+    ],
+    [
+     0.2,
+     0.542
+    ]
+   ],
+   "segs": 96,
+   "color": "#1a4158",
+   "colorClaro": "#5a94ae",
+   "espuma": "#e0ebee",
+   "dy": [
+    [
+     0,
+     0.2
+    ],
+    [
+     0.85,
+     0.2
+    ],
+    [
+     2.45,
+     0.29
+    ],
+    [
+     15.0,
+     0.29
+    ]
+   ],
+   "op": [
+    [
+     0,
+     0.24
+    ],
+    [
+     1.0,
+     0.42
+    ],
+    [
+     2.4,
+     0.6
+    ],
+    [
+     15.0,
+     0.6
+    ]
+   ],
+   "escala": 1.15,
+   "vel": 1.25,
+   "brillo": 1.05,
+   "bordeSuave": 1.25
+  },
+  {
+   "tipo": "nubes_mapa",
+   "alto": 18.5,
+   "escala": 2.4,
+   "vel": [
+    0.026,
+    0.01
+   ],
+   "color": "#f4ecd8",
+   "op": [
+    [
+     0,
+     0.06
+    ],
+    [
+     1.8,
+     0.15
+    ],
+    [
+     4.2,
+     0.12
+    ],
+    [
+     11.5,
+     0.1
+    ],
+    [
+     13.2,
+     0.16
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#162133",
+    "horizonte": "#545c6c",
+    "abajo": "#23252c",
+    "nubes": 0.52,
+    "nubeColor": "#959fb0",
+    "astro": {
+     "dir": [
+      -0.48,
+      0.24,
+      -1.0
+     ],
+     "color": "#ffe4bc",
+     "tam": 0.07,
+     "int": 0.72
+    },
+    "horizonteSilueta": {
+     "estilo": "montana",
+     "altura": 0.12,
+     "color": "#19202b",
+     "color2": "#2b3444"
+    },
+    "op": [
+     [
+      0,
+      0
+     ],
+     [
+      3.6,
+      0
+     ],
+     [
+      4.4,
+      1
+     ],
+     [
+      11.4,
+      1
+     ],
+     [
+      12.3,
+      0
+     ]
+    ]
+   },
+   "nieblaBaja": {
+    "u": 0.45,
+    "v": 0.55,
+    "radio": 16.0,
+    "dy": 0.38,
+    "pasoY": 0.26,
+    "color": "#b8c4cf",
+    "vel": 0.75,
+    "op": [
+     [
+      0,
+      0
+     ],
+     [
+      2.5,
+      0.08
+     ],
+     [
+      5.5,
+      0.12
+     ],
+     [
+      10.0,
+      0.1
+     ],
+     [
+      13.0,
+      0.07
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#303846",
+    "densidad": [
+     [
+      0,
+      0
+     ],
+     [
+      3.8,
+      0
+     ],
+     [
+      4.6,
+      0.01
+     ],
+     [
+      11.2,
+      0.01
+     ],
+     [
+      12.2,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.9,
+   "dur": 1.4,
+   "area": [
+    [
+     0.12,
+     0.16
+    ],
+    [
+     0.88,
+     0.16
+    ],
+    [
+     0.88,
+     0.84
+    ],
+    [
+     0.12,
+     0.84
+    ]
+   ],
+   "n": 110,
+   "trozos": 6,
+   "tam": 1.4,
+   "vel": 0.9,
+   "sube": 1.2,
+   "vida": 1.2,
+   "color": "#9e8768",
+   "op": 0.42,
+   "semilla": 11
+  },
+  {
+   "tipo": "arboles",
+   "poligono": [
+    [
+     0.14,
+     0.34
+    ],
+    [
+     0.84,
+     0.34
+    ],
+    [
+     0.84,
+     0.78
+    ],
+    [
+     0.14,
+     0.78
+    ]
+   ],
+   "huecos": [
+    [
+     [
+      0.174,
+      0.516
+     ],
+     [
+      0.214,
+      0.492
+     ],
+     [
+      0.262,
+      0.494
+     ],
+     [
+      0.298,
+      0.51
+     ],
+     [
+      0.318,
+      0.508
+     ],
+     [
+      0.356,
+      0.498
+     ],
+     [
+      0.39,
+      0.464
+     ],
+     [
+      0.41,
+      0.438
+     ],
+     [
+      0.445,
+      0.44
+     ],
+     [
+      0.474,
+      0.48
+     ],
+     [
+      0.508,
+      0.512
+     ],
+     [
+      0.554,
+      0.522
+     ],
+     [
+      0.594,
+      0.534
+     ],
+     [
+      0.613,
+      0.564
+     ],
+     [
+      0.608,
+      0.594
+     ],
+     [
+      0.582,
+      0.576
+     ],
+     [
+      0.548,
+      0.61
+     ],
+     [
+      0.518,
+      0.654
+     ],
+     [
+      0.484,
+      0.668
+     ],
+     [
+      0.454,
+      0.648
+     ],
+     [
+      0.424,
+      0.688
+     ],
+     [
+      0.394,
+      0.688
+     ],
+     [
+      0.382,
+      0.64
+     ],
+     [
+      0.362,
+      0.57
+     ],
+     [
+      0.326,
+      0.56
+     ],
+     [
+      0.286,
+      0.576
+     ],
+     [
+      0.242,
+      0.56
+     ],
+     [
+      0.2,
+      0.542
+     ]
+    ],
+    [
+     [
+      0.322,
+      0.44
+     ],
+     [
+      0.319,
+      0.4687
+     ],
+     [
+      0.3102,
+      0.4946
+     ],
+     [
+      0.2964,
+      0.5152
+     ],
+     [
+      0.2792,
+      0.5284
+     ],
+     [
+      0.26,
+      0.533
+     ],
+     [
+      0.2408,
+      0.5284
+     ],
+     [
+      0.2236,
+      0.5152
+     ],
+     [
+      0.2098,
+      0.4946
+     ],
+     [
+      0.201,
+      0.4687
+     ],
+     [
+      0.198,
+      0.44
+     ],
+     [
+      0.201,
+      0.4113
+     ],
+     [
+      0.2098,
+      0.3854
+     ],
+     [
+      0.2236,
+      0.3648
+     ],
+     [
+      0.2408,
+      0.3516
+     ],
+     [
+      0.26,
+      0.347
+     ],
+     [
+      0.2792,
+      0.3516
+     ],
+     [
+      0.2964,
+      0.3648
+     ],
+     [
+      0.3102,
+      0.3854
+     ],
+     [
+      0.319,
+      0.4113
+     ]
+    ],
+    [
+     [
+      0.367,
+      0.525
+     ],
+     [
+      0.3648,
+      0.5454
+     ],
+     [
+      0.3586,
+      0.5638
+     ],
+     [
+      0.3489,
+      0.5784
+     ],
+     [
+      0.3366,
+      0.5877
+     ],
+     [
+      0.323,
+      0.591
+     ],
+     [
+      0.3094,
+      0.5877
+     ],
+     [
+      0.2971,
+      0.5784
+     ],
+     [
+      0.2874,
+      0.5638
+     ],
+     [
+      0.2812,
+      0.5454
+     ],
+     [
+      0.279,
+      0.525
+     ],
+     [
+      0.2812,
+      0.5046
+     ],
+     [
+      0.2874,
+      0.4862
+     ],
+     [
+      0.2971,
+      0.4716
+     ],
+     [
+      0.3094,
+      0.4623
+     ],
+     [
+      0.323,
+      0.459
+     ],
+     [
+      0.3366,
+      0.4623
+     ],
+     [
+      0.3489,
+      0.4716
+     ],
+     [
+      0.3586,
+      0.4862
+     ],
+     [
+      0.3648,
+      0.5046
+     ]
+    ],
+    [
+     [
+      0.74,
+      0.54
+     ],
+     [
+      0.7365,
+      0.5734
+     ],
+     [
+      0.7262,
+      0.6034
+     ],
+     [
+      0.7103,
+      0.6273
+     ],
+     [
+      0.6902,
+      0.6427
+     ],
+     [
+      0.668,
+      0.6479
+     ],
+     [
+      0.6458,
+      0.6427
+     ],
+     [
+      0.6257,
+      0.6273
+     ],
+     [
+      0.6098,
+      0.6034
+     ],
+     [
+      0.5995,
+      0.5734
+     ],
+     [
+      0.596,
+      0.54
+     ],
+     [
+      0.5995,
+      0.5066
+     ],
+     [
+      0.6098,
+      0.4766
+     ],
+     [
+      0.6257,
+      0.4527
+     ],
+     [
+      0.6458,
+      0.4373
+     ],
+     [
+      0.668,
+      0.4321
+     ],
+     [
+      0.6902,
+      0.4373
+     ],
+     [
+      0.7103,
+      0.4527
+     ],
+     [
+      0.7262,
+      0.4766
+     ],
+     [
+      0.7365,
+      0.5066
+     ]
+    ],
+    [
+     [
+      0.842,
+      0.488
+     ],
+     [
+      0.8394,
+      0.513
+     ],
+     [
+      0.8317,
+      0.5356
+     ],
+     [
+      0.8197,
+      0.5535
+     ],
+     [
+      0.8047,
+      0.565
+     ],
+     [
+      0.788,
+      0.569
+     ],
+     [
+      0.7713,
+      0.565
+     ],
+     [
+      0.7563,
+      0.5535
+     ],
+     [
+      0.7443,
+      0.5356
+     ],
+     [
+      0.7366,
+      0.513
+     ],
+     [
+      0.734,
+      0.488
+     ],
+     [
+      0.7366,
+      0.463
+     ],
+     [
+      0.7443,
+      0.4404
+     ],
+     [
+      0.7563,
+      0.4225
+     ],
+     [
+      0.7713,
+      0.411
+     ],
+     [
+      0.788,
+      0.407
+     ],
+     [
+      0.8047,
+      0.411
+     ],
+     [
+      0.8197,
+      0.4225
+     ],
+     [
+      0.8317,
+      0.4404
+     ],
+     [
+      0.8394,
+      0.463
+     ]
+    ],
+    [
+     [
+      0.53,
+      0.57
+     ],
+     [
+      0.5263,
+      0.6047
+     ],
+     [
+      0.5157,
+      0.6361
+     ],
+     [
+      0.4991,
+      0.661
+     ],
+     [
+      0.4782,
+      0.6769
+     ],
+     [
+      0.455,
+      0.6824
+     ],
+     [
+      0.4318,
+      0.6769
+     ],
+     [
+      0.4109,
+      0.661
+     ],
+     [
+      0.3943,
+      0.6361
+     ],
+     [
+      0.3837,
+      0.6047
+     ],
+     [
+      0.38,
+      0.57
+     ],
+     [
+      0.3837,
+      0.5353
+     ],
+     [
+      0.3943,
+      0.5039
+     ],
+     [
+      0.4109,
+      0.479
+     ],
+     [
+      0.4318,
+      0.4631
+     ],
+     [
+      0.455,
+      0.4576
+     ],
+     [
+      0.4782,
+      0.4631
+     ],
+     [
+      0.4991,
+      0.479
+     ],
+     [
+      0.5157,
+      0.5039
+     ],
+     [
+      0.5263,
+      0.5353
+     ]
+    ]
+   ],
+   "n": 72,
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy01.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy02.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy03.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/trees/redridgetreecanopy04.glb"
+   ],
+   "alto": 1.18,
+   "semilla": 17,
+   "crecer": [
+    1.4,
+    2.7
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "poligono": [
+    [
+     0.24,
+     0.14
+    ],
+    [
+     0.76,
+     0.14
+    ],
+    [
+     0.76,
+     0.31
+    ],
+    [
+     0.24,
+     0.31
+    ]
+   ],
+   "huecos": [
+    [
+     [
+      0.5,
+      0.25
+     ],
+     [
+      0.4978,
+      0.2708
+     ],
+     [
+      0.4914,
+      0.2897
+     ],
+     [
+      0.4815,
+      0.3046
+     ],
+     [
+      0.4689,
+      0.3142
+     ],
+     [
+      0.455,
+      0.3175
+     ],
+     [
+      0.4411,
+      0.3142
+     ],
+     [
+      0.4285,
+      0.3046
+     ],
+     [
+      0.4186,
+      0.2897
+     ],
+     [
+      0.4122,
+      0.2708
+     ],
+     [
+      0.41,
+      0.25
+     ],
+     [
+      0.4122,
+      0.2292
+     ],
+     [
+      0.4186,
+      0.2103
+     ],
+     [
+      0.4285,
+      0.1954
+     ],
+     [
+      0.4411,
+      0.1858
+     ],
+     [
+      0.455,
+      0.1825
+     ],
+     [
+      0.4689,
+      0.1858
+     ],
+     [
+      0.4815,
+      0.1954
+     ],
+     [
+      0.4914,
+      0.2103
+     ],
+     [
+      0.4978,
+      0.2292
+     ]
+    ],
+    [
+     [
+      0.79,
+      0.1
+     ],
+     [
+      0.7856,
+      0.1417
+     ],
+     [
+      0.7728,
+      0.1793
+     ],
+     [
+      0.7529,
+      0.2092
+     ],
+     [
+      0.7278,
+      0.2283
+     ],
+     [
+      0.7,
+      0.2349
+     ],
+     [
+      0.6722,
+      0.2283
+     ],
+     [
+      0.6471,
+      0.2092
+     ],
+     [
+      0.6272,
+      0.1793
+     ],
+     [
+      0.6144,
+      0.1417
+     ],
+     [
+      0.61,
+      0.1
+     ],
+     [
+      0.6144,
+      0.0583
+     ],
+     [
+      0.6272,
+      0.0207
+     ],
+     [
+      0.6471,
+      -0.0092
+     ],
+     [
+      0.6722,
+      -0.0283
+     ],
+     [
+      0.7,
+      -0.0349
+     ],
+     [
+      0.7278,
+      -0.0283
+     ],
+     [
+      0.7529,
+      -0.0092
+     ],
+     [
+      0.7728,
+      0.0207
+     ],
+     [
+      0.7856,
+      0.0583
+     ]
+    ]
+   ],
+   "n": 28,
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/azeroth/burningsteppes/passivedoodads/trees/burningmidtree01.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/burningsteppes/passivedoodads/trees/burningmidtree02.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/burningsteppes/passivedoodads/trees/burningmidtree03.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/burningsteppes/passivedoodads/trees/burningmidtree04.glb"
+   ],
+   "alto": 1.28,
+   "semilla": 29,
+   "crecer": [
+    1.7,
+    2.9
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_townhall/redridge_townhall.glb",
+   "u": 0.255,
+   "v": 0.402,
+   "ancho": 3.7,
+   "giro": -12,
+   "t0": 1.55,
+   "ancla": "villa_lago",
+   "luz": {
+    "color": "#ffcf88",
+    "intensidad": 8.5,
+    "dist": 6.5,
+    "decae": 1.7,
+    "dy": 1.4,
+    "parpadeo": 0.05,
+    "halo": true,
+    "haloTam": 0.55,
+    "haloOp": 0.38
+   }
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_inn/redridge_inn.glb",
+   "u": 0.212,
+   "v": 0.422,
+   "ancho": 3.1,
+   "giro": 22,
+   "t0": 1.68,
+   "luz": {
+    "color": "#ffca7e",
+    "intensidad": 6.5,
+    "dist": 5.5,
+    "decae": 1.7,
+    "dy": 1.2,
+    "parpadeo": 0.06,
+    "halo": true,
+    "haloTam": 0.45,
+    "haloOp": 0.34
+   }
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_barracks/redridge_barracks.glb",
+   "u": 0.296,
+   "v": 0.415,
+   "ancho": 3.2,
+   "giro": -28,
+   "t0": 1.75
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_blacksmith/redridge_blacksmith.glb",
+   "u": 0.232,
+   "v": 0.44,
+   "ancho": 2.4,
+   "giro": 8,
+   "t0": 1.82
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_stable/redridge_stable.glb",
+   "u": 0.192,
+   "v": 0.445,
+   "ancho": 2.5,
+   "giro": 38,
+   "t0": 1.88
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_lumbermill/redridge_lumbermill.glb",
+   "u": 0.285,
+   "v": 0.382,
+   "ancho": 2.4,
+   "giro": -40,
+   "t0": 1.94
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/collidabledoodads/redridge/redridgedamagedbridge/redridgedamagedbridge.glb",
+   "u": 0.323,
+   "v": 0.525,
+   "ancho": 4.7,
+   "giro": 80,
+   "t0": 1.6,
+   "dy": 0.28,
+   "ancla": "puente"
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/dockpieces/redridgedocksboardwalk01.glb",
+   "u": 0.268,
+   "v": 0.496,
+   "ancho": 1.7,
+   "giro": -10,
+   "t0": 2.05,
+   "dy": 0.1
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/rowboat/rowboat01.glb",
+   "u": 0.252,
+   "v": 0.515,
+   "ancho": 1.35,
+   "giro": 35,
+   "t0": 2.12,
+   "dy": 0.31,
+   "vuela": [
+    0.035,
+    1.8
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/rowboat/rowboat01.glb",
+   "u": 0.288,
+   "v": 0.514,
+   "ancho": 1.25,
+   "giro": -25,
+   "t0": 2.18,
+   "dy": 0.31,
+   "vuela": [
+    0.03,
+    2.1
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_barracks/redridge_barracks.glb",
+   "u": 0.674,
+   "v": 0.52,
+   "ancho": 4.9,
+   "giro": -18,
+   "t0": 1.68,
+   "ancla": "petravista",
+   "luz": {
+    "color": "#ff7a34",
+    "intensidad": 15.0,
+    "dist": 10.0,
+    "decae": 1.6,
+    "dy": 2.2,
+    "parpadeo": 0.09,
+    "halo": true,
+    "haloTam": 0.95,
+    "haloOp": 0.46
+   }
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_townhall/redridge_townhall.glb",
+   "u": 0.652,
+   "v": 0.538,
+   "ancho": 3.6,
+   "giro": 32,
+   "t0": 1.76
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_blacksmith/redridge_blacksmith.glb",
+   "u": 0.692,
+   "v": 0.542,
+   "ancho": 2.7,
+   "giro": -52,
+   "t0": 1.84,
+   "luz": {
+    "color": "#ff8c3a",
+    "intensidad": 8.0,
+    "dist": 6.0,
+    "decae": 1.7,
+    "dy": 1.2,
+    "parpadeo": 0.1,
+    "halo": true,
+    "haloTam": 0.65,
+    "haloOp": 0.42
+   }
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/chapel/redridgechapel.glb",
+   "u": 0.62,
+   "v": 0.482,
+   "ancho": 2.6,
+   "giro": 28,
+   "t0": 1.92
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_lumbermill/redridge_lumbermill.glb",
+   "u": 0.688,
+   "v": 0.494,
+   "ancho": 2.6,
+   "giro": 12,
+   "t0": 1.98
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/spikewall/battlegladewoodspikesshortrow.glb",
+   "u": 0.625,
+   "v": 0.535,
+   "ancho": 2.5,
+   "giro": 10,
+   "t0": 2.05
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/spikewall/battlegladewoodspikesshortrow.glb",
+   "u": 0.63,
+   "v": 0.505,
+   "ancho": 2.5,
+   "giro": -18,
+   "t0": 2.1
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/battlegladewoodspikes/battlegladewoodspikes.glb",
+   "u": 0.642,
+   "v": 0.468,
+   "ancho": 2.1,
+   "giro": -42,
+   "t0": 2.14
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/ballista/ballista.glb",
+   "u": 0.606,
+   "v": 0.518,
+   "ancho": 2.1,
+   "giro": 178,
+   "t0": 2.15
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/ballista/ballista.glb",
+   "u": 0.614,
+   "v": 0.552,
+   "ancho": 2.1,
+   "giro": 172,
+   "t0": 2.22
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/ballistaruined/ballistaruined.glb",
+   "u": 0.352,
+   "v": 0.506,
+   "ancho": 1.7,
+   "giro": 15,
+   "t0": 2.28
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/barrelsandcrates/orccrate01.glb",
+   "u": 0.642,
+   "v": 0.518,
+   "ancho": 1.15,
+   "giro": 20,
+   "t0": 2.2
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/barrelsandcrates/orcbarrel01.glb",
+   "u": 0.646,
+   "v": 0.544,
+   "ancho": 1.05,
+   "giro": -15,
+   "t0": 2.25
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/campfire/elwynncampfire.glb",
+   "u": 0.634,
+   "v": 0.526,
+   "ancho": 1.15,
+   "giro": 0,
+   "t0": 2.18
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/campfire/elwynncampfire.glb",
+   "u": 0.562,
+   "v": 0.435,
+   "ancho": 1.1,
+   "giro": 25,
+   "t0": 2.3
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/campfire/elwynncampfire.glb",
+   "u": 0.305,
+   "v": 0.486,
+   "ancho": 1.0,
+   "giro": 0,
+   "t0": 2.18
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/wmo/azeroth/buildings/redridge_magetower/redridge_magetower.glb",
+   "u": 0.788,
+   "v": 0.468,
+   "ancho": 4.2,
+   "giro": -32,
+   "t0": 1.85,
+   "ancla": "ilgalar"
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/detail/elwynnrock1/elwynnrock1.glb",
+   "u": 0.644,
+   "v": 0.56,
+   "alto": 0.62,
+   "giro": 20,
+   "t0": 2.0
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/detail/elwynnrock2/elwynnrock2.glb",
+   "u": 0.755,
+   "v": 0.492,
+   "alto": 0.68,
+   "giro": -40,
+   "t0": 2.0
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/detail/elwynnrock1/elwynnrock1.glb",
+   "u": 0.438,
+   "v": 0.268,
+   "alto": 0.78,
+   "giro": 10,
+   "t0": 2.0
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/detail/elwynnrock2/elwynnrock2.glb",
+   "u": 0.492,
+   "v": 0.275,
+   "alto": 0.72,
+   "giro": -25,
+   "t0": 2.0
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/bush/redridgebush01.glb",
+   "u": 0.34,
+   "v": 0.482,
+   "ancho": 1.15,
+   "giro": 20,
+   "t0": 2.0
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/bush/redridgebush02.glb",
+   "u": 0.635,
+   "v": 0.556,
+   "ancho": 1.2,
+   "giro": -30,
+   "t0": 2.0
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/bush/redridgebush03.glb",
+   "u": 0.764,
+   "v": 0.456,
+   "ancho": 1.25,
+   "giro": 45,
+   "t0": 2.0
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/battlegladesword/battlegladesword.glb",
+   "u": 0.312,
+   "v": 0.492,
+   "alto": 1.08,
+   "giro": -40,
+   "t0": 2.25
+  },
+  {
+   "tipo": "modelo",
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.14,
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/battlegladeshield1/battlegladeshield1.glb",
+   "u": 0.316,
+   "v": 0.496,
+   "ancho": 0.72,
+   "giro": 35,
+   "t0": 2.28
+  },
+  {
+   "tipo": "bandera",
+   "u": 0.305,
+   "v": 0.484,
+   "alto": 2.15,
+   "color": "#1f4798",
+   "orla": "#e2b448",
+   "emblema": "leon",
+   "emblemaColor": "#f2ca62",
+   "t0": 2.05,
+   "giro": -15
+  },
+  {
+   "tipo": "bandera",
+   "u": 0.335,
+   "v": 0.486,
+   "alto": 2.15,
+   "color": "#1f4798",
+   "orla": "#e2b448",
+   "emblema": "leon",
+   "emblemaColor": "#f2ca62",
+   "t0": 2.05,
+   "giro": 20
+  },
+  {
+   "tipo": "bandera",
+   "u": 0.272,
+   "v": 0.432,
+   "alto": 2.15,
+   "color": "#1f4798",
+   "orla": "#e2b448",
+   "emblema": "leon",
+   "emblemaColor": "#f2ca62",
+   "t0": 2.05,
+   "giro": 5
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/banners/clanbanner.glb",
+   "u": 0.64,
+   "v": 0.512,
+   "alto": 2.05,
+   "giro": 175,
+   "t0": 2.05,
+   "entra": "sube",
+   "mancha": "auto"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/banners/ogrebannertiger.glb",
+   "u": 0.645,
+   "v": 0.55,
+   "alto": 2.05,
+   "giro": 165,
+   "t0": 2.05,
+   "entra": "sube",
+   "mancha": "auto"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/orc/passivedoodads/banners/clanbanner.glb",
+   "u": 0.6,
+   "v": 0.485,
+   "alto": 2.05,
+   "giro": -155,
+   "t0": 2.05,
+   "entra": "sube",
+   "mancha": "auto"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/lamppost/lamppost.glb",
+   "u": 0.308,
+   "v": 0.495,
+   "alto": 1.68,
+   "giro": -20,
+   "t0": 2.0,
+   "entra": "sube",
+   "mancha": "auto",
+   "luz": {
+    "color": "#ffd086",
+    "intensidad": 6.8,
+    "dist": 5.2,
+    "decae": 1.7,
+    "dy": 1.25,
+    "parpadeo": 0.06,
+    "halo": true,
+    "haloTam": 0.48,
+    "haloOp": 0.48
+   }
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/lamppost/lamppost.glb",
+   "u": 0.334,
+   "v": 0.498,
+   "alto": 1.68,
+   "giro": 25,
+   "t0": 2.0,
+   "entra": "sube",
+   "mancha": "auto",
+   "luz": {
+    "color": "#ffd086",
+    "intensidad": 6.8,
+    "dist": 5.2,
+    "decae": 1.7,
+    "dy": 1.25,
+    "parpadeo": 0.06,
+    "halo": true,
+    "haloTam": 0.48,
+    "haloOp": 0.48
+   }
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/lamppost/lamppost.glb",
+   "u": 0.266,
+   "v": 0.425,
+   "alto": 1.68,
+   "giro": 0,
+   "t0": 2.0,
+   "entra": "sube",
+   "mancha": "auto",
+   "luz": {
+    "color": "#ffd086",
+    "intensidad": 6.8,
+    "dist": 5.2,
+    "decae": 1.7,
+    "dy": 1.25,
+    "parpadeo": 0.06,
+    "halo": true,
+    "haloTam": 0.48,
+    "haloOp": 0.48
+   }
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/lamppost/lamppost.glb",
+   "u": 0.242,
+   "v": 0.435,
+   "alto": 1.68,
+   "giro": 15,
+   "t0": 2.0,
+   "entra": "sube",
+   "mancha": "auto",
+   "luz": {
+    "color": "#ffd086",
+    "intensidad": 6.8,
+    "dist": 5.2,
+    "decae": 1.7,
+    "dy": 1.25,
+    "parpadeo": 0.06,
+    "halo": true,
+    "haloTam": 0.48,
+    "haloOp": 0.48
+   }
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc/bolvar.glb",
+   "u": 0.316,
+   "v": 0.492,
+   "alto": 1.68,
+   "giro": 92,
+   "t0": 2.15,
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.22,
+   "ancla": "bolvar",
+   "anims": [
+    [
+     2.15,
+     "Ready2H",
+     0.9
+    ],
+    [
+     5.8,
+     "BattleRoar",
+     1.0
+    ],
+    [
+     7.8,
+     "Ready2H",
+     0.9
+    ],
+    [
+     10.4,
+     "Attack2H",
+     0.95
+    ],
+    [
+     12.4,
+     "Ready2H",
+     0.85
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc/gath.glb",
+   "u": 0.628,
+   "v": 0.53,
+   "alto": 1.82,
+   "giro": -95,
+   "t0": 2.15,
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.24,
+   "anims": [
+    [
+     2.15,
+     "Ready2H",
+     0.9
+    ],
+    [
+     4.6,
+     "Attack2H",
+     1.0
+    ],
+    [
+     6.6,
+     "Ready2H",
+     0.9
+    ],
+    [
+     9.0,
+     "Attack2H",
+     1.0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc/grunt.glb",
+   "u": 0.452,
+   "v": 0.315,
+   "alto": 1.58,
+   "giro": -90,
+   "t0": 2.4,
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.18,
+   "camina": [
+    [
+     2.6,
+     0.452,
+     0.315
+    ],
+    [
+     5.5,
+     0.405,
+     0.382
+    ],
+    [
+     8.5,
+     0.358,
+     0.438
+    ],
+    [
+     11.6,
+     0.336,
+     0.48
+    ]
+   ],
+   "anims": [
+    [
+     2.4,
+     "Run",
+     1.05
+    ],
+    [
+     11.4,
+     "Attack1H",
+     1.0
+    ]
+   ]
+  },
+  {
+   "tipo": "huellas",
+   "ruta": [
+    [
+     0.452,
+     0.315
+    ],
+    [
+     0.405,
+     0.382
+    ],
+    [
+     0.358,
+     0.438
+    ],
+    [
+     0.336,
+     0.48
+    ]
+   ],
+   "t0": 2.6,
+   "dur": 8.8,
+   "paso": 0.62,
+   "tam": 0.34,
+   "lado": 0.14,
+   "color": "#3a1c10",
+   "dy": 0.06,
+   "op": [
+    [
+     2.6,
+     0
+    ],
+    [
+     3.2,
+     0.65
+    ],
+    [
+     13.0,
+     0.55
+    ],
+    [
+     15.0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/npc/morganth.glb",
+   "u": 0.764,
+   "v": 0.478,
+   "alto": 1.65,
+   "giro": -105,
+   "t0": 2.3,
+   "entra": "sube",
+   "mancha": "auto",
+   "realce": true,
+   "realceK": 0.26,
+   "anims": [
+    [
+     2.3,
+     "Stand",
+     1.0
+    ],
+    [
+     6.2,
+     "SpecialUnarmed",
+     0.9
+    ],
+    [
+     9.5,
+     "ReadyUnarmed",
+     1.0
+    ]
+   ]
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.46,
+    0.255
+   ],
+   "a": [
+    0.355,
+    0.455
+   ],
+   "curva": -0.16,
+   "ancho": 0.82,
+   "arco": 1.5,
+   "dy": 0.55,
+   "color": "#a8281c",
+   "brillo": "#d85438",
+   "oro": "#d8a852",
+   "borde": "#1c0a08",
+   "t0": 2.5,
+   "dur": 1.4,
+   "op": [
+    [
+     2.5,
+     0
+    ],
+    [
+     3.0,
+     0.86
+    ],
+    [
+     4.3,
+     0.82
+    ],
+    [
+     4.9,
+     0
+    ],
+    [
+     11.9,
+     0
+    ],
+    [
+     12.7,
+     0.86
+    ],
+    [
+     15.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.632,
+    0.515
+   ],
+   "a": [
+    0.365,
+    0.515
+   ],
+   "curva": 0.18,
+   "ancho": 0.88,
+   "arco": 2.1,
+   "dy": 0.6,
+   "color": "#a8281c",
+   "brillo": "#d85438",
+   "oro": "#d8a852",
+   "borde": "#1c0a08",
+   "t0": 2.7,
+   "dur": 1.4,
+   "op": [
+    [
+     2.5,
+     0
+    ],
+    [
+     3.0,
+     0.86
+    ],
+    [
+     4.3,
+     0.82
+    ],
+    [
+     4.9,
+     0
+    ],
+    [
+     11.9,
+     0
+    ],
+    [
+     12.7,
+     0.86
+    ],
+    [
+     15.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "tipo": "flecha",
+   "de": [
+    0.245,
+    0.435
+   ],
+   "a": [
+    0.312,
+    0.502
+   ],
+   "curva": -0.14,
+   "ancho": 0.74,
+   "arco": 1.1,
+   "dy": 0.55,
+   "color": "#2a5ea8",
+   "brillo": "#5e98e8",
+   "oro": "#e6be64",
+   "borde": "#0a1222",
+   "t0": 2.8,
+   "dur": 1.2,
+   "op": [
+    [
+     2.5,
+     0
+    ],
+    [
+     3.0,
+     0.86
+    ],
+    [
+     4.3,
+     0.82
+    ],
+    [
+     4.9,
+     0
+    ],
+    [
+     11.9,
+     0
+    ],
+    [
+     12.7,
+     0.86
+    ],
+    [
+     15.0,
+     0.86
+    ]
+   ]
+  },
+  {
+   "tipo": "rayos",
+   "estilo": "proyectil",
+   "color": "#ffb24c",
+   "colorCola": "#d44218",
+   "tam": 0.78,
+   "chispaTam": 0.36,
+   "luzInt": 16,
+   "luzDist": 12,
+   "disparos": [
+    {
+     "de": [
+      0.606,
+      0.518
+     ],
+     "a": [
+      0.33,
+      0.518
+     ],
+     "t0": 4.2,
+     "dur": 1.4,
+     "cada": 2.8,
+     "t1": 14.8,
+     "arco": 6.2,
+     "dyDe": 1.1,
+     "dyA": 0.5,
+     "impTam": 3.2
+    },
+    {
+     "de": [
+      0.614,
+      0.552
+     ],
+     "a": [
+      0.342,
+      0.542
+     ],
+     "t0": 4.9,
+     "dur": 1.45,
+     "cada": 3.0,
+     "t1": 14.8,
+     "arco": 6.8,
+     "dyDe": 1.1,
+     "dyA": 0.5,
+     "impTam": 3.0
+    },
+    {
+     "de": [
+      0.608,
+      0.525
+     ],
+     "a": [
+      0.318,
+      0.495
+     ],
+     "t0": 5.8,
+     "dur": 1.35,
+     "cada": 3.2,
+     "t1": 14.8,
+     "arco": 5.6,
+     "dyDe": 1.1,
+     "dyA": 0.5,
+     "impTam": 2.9
+    },
+    {
+     "de": [
+      0.612,
+      0.54
+     ],
+     "a": [
+      0.355,
+      0.492
+     ],
+     "t0": 9.2,
+     "dur": 1.3,
+     "cada": 3.1,
+     "t1": 14.8,
+     "arco": 5.4,
+     "dyDe": 1.1,
+     "dyA": 0.5,
+     "impTam": 2.8
+    }
+   ]
+  },
+  {
+   "tipo": "rayos",
+   "estilo": "arcano",
+   "u": 0.788,
+   "v": 0.468,
+   "dy": 0.25,
+   "color": "#9e62f0",
+   "nucleo": "#f0dcff",
+   "rayos": 6,
+   "radio": 3.8,
+   "alto": 4.2,
+   "orbeTam": 2.4,
+   "luzInt": 24,
+   "luzDist": 15,
+   "t0": 2.4,
+   "op": [
+    [
+     2.4,
+     0
+    ],
+    [
+     3.2,
+     0.75
+    ],
+    [
+     7.0,
+     1.0
+    ],
+    [
+     10.0,
+     0.92
+    ],
+    [
+     15.0,
+     0.82
+    ]
+   ]
+  },
+  {
+   "tipo": "almas",
+   "u": 0.788,
+   "v": 0.468,
+   "t0": 2.5,
+   "color": "#c89eff",
+   "radio": 2.1,
+   "alto": 5.2,
+   "n": 28,
+   "tam": 0.34,
+   "haz": true,
+   "hazDur": 14.0,
+   "hazRadio": 0.09,
+   "hazInt": 0.42,
+   "opMax": 0.76,
+   "vel": 0.48,
+   "semilla": 88,
+   "op": [
+    [
+     2.5,
+     0
+    ],
+    [
+     3.3,
+     0.75
+    ],
+    [
+     7.2,
+     1.0
+    ],
+    [
+     15.0,
+     0.78
+    ]
+   ]
+  },
+  {
+   "tipo": "nova",
+   "u": 0.788,
+   "v": 0.468,
+   "radio": 6.5,
+   "t0": 7.2,
+   "t1": 8.7,
+   "cada": 1.5,
+   "estilo": "runa",
+   "color": "#a870f5",
+   "dy": 0.25,
+   "intensidad": 22
+  },
+  {
+   "tipo": "nova",
+   "u": 0.316,
+   "v": 0.492,
+   "radio": 5.0,
+   "t0": 10.1,
+   "t1": 11.5,
+   "cada": 1.4,
+   "estilo": "runa",
+   "color": "#5898ee",
+   "dy": 0.25,
+   "intensidad": 18
+  },
+  {
+   "tipo": "aves",
+   "u": 0.668,
+   "v": 0.525,
+   "radio": 8.5,
+   "alto": 6.5,
+   "n": 14,
+   "tam": 0.64,
+   "color": "#1a1614",
+   "ala": "#2c2622",
+   "vel": 0.85,
+   "aleteo": 8.5,
+   "semilla": 41
+  },
+  {
+   "tipo": "aves",
+   "u": 0.788,
+   "v": 0.468,
+   "radio": 6.4,
+   "alto": 6.8,
+   "n": 10,
+   "tam": 0.58,
+   "color": "#191422",
+   "ala": "#2c223a",
+   "vel": 1.05,
+   "aleteo": 9.2,
+   "semilla": 73
+  },
+  {
+   "tipo": "aves",
+   "u": 0.32,
+   "v": 0.505,
+   "radio": 9.2,
+   "alto": 7.4,
+   "n": 9,
+   "tam": 0.6,
+   "color": "#24201c",
+   "ala": "#3e3832",
+   "vel": 0.65,
+   "aleteo": 7.2,
+   "semilla": 19
+  },
+  {
+   "tipo": "humo_columna",
+   "color": "#2a2420",
+   "brasaColor": "#ff822c",
+   "viento": [
+    0.75,
+    -0.28
+   ],
+   "alto": 8.6,
+   "capas": 18,
+   "chispas": 16,
+   "chispaTam": 0.22,
+   "opMax": 0.56,
+   "semilla": 61,
+   "op": [
+    [
+     1.8,
+     0
+    ],
+    [
+     2.6,
+     1.0
+    ],
+    [
+     15.0,
+     1.0
+    ]
+   ],
+   "puntos": [
+    [
+     0.642,
+     0.525,
+     1.15,
+     0.4
+    ],
+    [
+     0.415,
+     0.22,
+     1.45,
+     0.2
+    ],
+    [
+     0.515,
+     0.235,
+     1.35,
+     0.2
+    ],
+    [
+     0.345,
+     0.518,
+     0.9,
+     0.3
+    ],
+    [
+     0.562,
+     0.435,
+     0.8,
+     0.2
+    ]
+   ]
+  },
+  {
+   "tipo": "fuego",
+   "semilla": 41,
+   "llamas": 6,
+   "chispas": 22,
+   "humo": 0,
+   "luz": 1,
+   "luzInt": 6.5,
+   "luzDist": 3.4,
+   "chispaTam": 0.09,
+   "viento": [
+    0.6,
+    -0.2
+   ],
+   "op": [
+    [
+     2.0,
+     0
+    ],
+    [
+     2.6,
+     1
+    ],
+    [
+     15.0,
+     1
+    ]
+   ],
+   "puntos": [
+    [
+     0.634,
+     0.526,
+     0.82,
+     0.05
+    ],
+    [
+     0.562,
+     0.435,
+     0.68,
+     0.05
+    ],
+    [
+     0.305,
+     0.486,
+     0.64,
+     0.05
+    ],
+    [
+     0.415,
+     0.22,
+     0.95,
+     0.1
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.515,
+   "dist": 108,
+   "incl": 44,
+   "giro": 0
+  },
+  {
+   "t": 1.6,
+   "u": 0.495,
+   "v": 0.51,
+   "dist": 94,
+   "incl": 46,
+   "giro": -3
+  },
+  {
+   "t": 3.2,
+   "u": 0.475,
+   "v": 0.515,
+   "dist": 65,
+   "incl": 40,
+   "giro": -6
+  },
+  {
+   "t": 4.6,
+   "u": 0.46,
+   "v": 0.525,
+   "y": 1.8,
+   "dist": 26,
+   "incl": 19,
+   "giro": -15
+  },
+  {
+   "t": 6.4,
+   "u": 0.61,
+   "v": 0.522,
+   "y": 2.5,
+   "dist": 21,
+   "incl": 16,
+   "giro": -10
+  },
+  {
+   "t": 8.2,
+   "u": 0.73,
+   "v": 0.495,
+   "y": 3.0,
+   "dist": 22,
+   "incl": 16,
+   "giro": 12
+  },
+  {
+   "t": 10.4,
+   "u": 0.315,
+   "v": 0.5,
+   "y": 1.8,
+   "dist": 17,
+   "incl": 17,
+   "giro": 16
+  },
+  {
+   "t": 11.8,
+   "u": 0.335,
+   "v": 0.5,
+   "y": 2.0,
+   "dist": 22,
+   "incl": 24,
+   "giro": 9
+  },
+  {
+   "t": 13.5,
+   "u": 0.49,
+   "v": 0.515,
+   "y": 1.0,
+   "dist": 76,
+   "incl": 44,
+   "giro": 2
+  },
+  {
+   "t": 15.0,
+   "u": 0.5,
+   "v": 0.515,
+   "y": 0.0,
+   "dist": 106,
+   "incl": 46,
+   "giro": 0
+  }
+ ]
+}

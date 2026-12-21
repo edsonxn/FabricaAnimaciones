@@ -1160,3 +1160,53 @@ Gramática: papel → brasa naranja → mundo real revelado en círculo → vuel
 - **`fuego`** `{puntos:[[u,v,esc,dy]],op,semilla,llamas,chispas,humo,luz,luzInt,luzDist,viento,chispaTam}`: llamas billboard, halo, humo, chispas y luz que parpadea, ancladas al techo/suelo del mundo por raycast; todo determinista (`rnd`, `ruidoDet`).
 - **`ambiente`** `{cielo:{arriba,abajo,op}, niebla:{color,densidad:[[t,k]]}, relleno:{arriba,abajo,int}}`: cúpula de cielo degradado que sigue a la cámara (NO transparente: si lo fuera se pintaría sobre el mundo), `FogExp2` y luz hemisférica.
 - Cámara rasante: `dist` 2-3 y `sobre` .33-.7 evitan meterse en muros; pegarse a edificios/árboles tapa el cuadro.
+
+---
+
+## 12. Capas y mejoras AAA del Kit Atlas 3D (21-dic-2026 · `[Neon 21-dic-2026]` · Rondas 1, 2 y 3)
+
+Todas las mejoras nuevas son **100 % opt-in** (las tomas previas no cambian) y siguen el estándar de `docs/estilo_atlas3d.md` §14.
+
+### 12.1 Escena (`E`) y postprocesado natural
+- `calidad`: `'aaa'` activa micro-relieve normal map de pergamino en mapas/losas, canto de piedra PBR + filete de bronce envejecido en losas y llama/halo orgánico en velas.
+- `tonemap`: `true` activa compresión suave **solo de altas luces (`> 0.78`)** preservando la paleta natural sobria del pergamino (cero saturación roja).
+- `bloomUmbral` (def. `.76`), `bloomRadio` (def. `14–16`), `bloom` (número o claves).
+- `ambientacion`: añade `solTinte` (def. `.05–.06`, cuánto tiñe el sol al pergamino), `tonemap: true`, y `rim: {color, int (número o claves), pos: [x,y,z]}` (luz de contorno direccional).
+
+### 12.2 Mejoras opt-in sobre capas existentes
+- **`escritorio`**: `sombraDinamica: true` (mantiene ajuste dinámico de sombras en zoom 3D), `vis` (claves: oculta mesa y utilería durante vuelos rasantes). Props procedurales nuevos en `utileria`: `tipo: 'brujula' | 'pergaminos' | 'monedas' | 'tachuela' | 'botella'` (vidrio verde oscuro translúcido), además de `inclina: [rx, rz]` en grados.
+- **`losa`**: `cantoPbr: true` (o `E.calidad === 'aaa'`), `bordeMetal: '#9b7c48'` (filete perimetral superior de bronce con `TubeGeometry` + sombra de levitación de 3 capas).
+- **`modelo`**:
+  - `mancha: 'auto'` (sombra de contacto ajustada automáticamente al `Box3` real del modelo).
+  - `luz: {color, intensidad, dist, decae, dy, parpadeo, halo, haloTam, haloOp}` (luz práctica anclada al modelo: faroles, forjas, antorchas, edificios iluminados).
+  - `espectral: {color, borde, op, int}` (modo fantasma Fresnel compatible con `SkinnedMesh` animados).
+  - `realce: true`, `realceK` (realce sutil en modelos oscuros sobre mapa).
+- **`ambiente`**:
+  - `cielo` (ahora con `depthTest: true, depthWrite: false, transparent: true`, nunca pinta sobre los modelos): añade `horizonte`, `nubes`, `nubeColor`, `astro: {dir, color, tam, int}` (luna con mares/cráteres fBm), y `horizonteSilueta: {estilo: 'bosque'|'montana'|'yermo', altura, color, color2}` (silueta 360° en 2 capas + bruma al pie).
+  - `nieblaBaja: {u, v, radio, dy, pasoY, color, vel, op}` (3 planos circulares con shader fBm sin bordes cuadrados).
+- **`region`**: `estilo: 'tinta'` (lavado cartográfico orgánico con borde doble suave).
+- **`nova`**: `estilo: 'runa'` (anillo doble cartográfico con marcas de brújula y desvanecimiento limpio).
+- **`vela`**: `suave: true` (o `E.calidad === 'aaa'`: llama orgánica + halo exponencial). Usar `op` (claves) para ocultar el candelabro completo junto con `escritorio.vis` en planos rasantes.
+- **`niebla`**: `texturaNube` usa máscara radial `destination-in` y `fog: false` (elimina bordes cuadrados).
+
+### 12.3 Capas nuevas reutilizables (Rondas 2 y 3)
+
+| `tipo` | Parámetros principales (y defaults) | Qué hace y `renderOrder` |
+|---|---|---|
+| **`almas`** | `u, v, dy(0), t0(0), t1(1e9), color('#d8e8f8'), radio(1.2), alto(4.8), n(18), tam(.34), haz(true), hazDur(1.5), hazRadio(.09), hazInt(.85), opMax(.78), vel(.45), op, semilla` | Haz vertical Fresnel que se disipa + espiral de motas ascendentes (`renderOrder 8`). Almas Hardcore, Sitios de Gracia, portales, balizas. |
+| **`agua`** | `poligono([[u,v],...]), segs(96), color('#21475c'), colorClaro('#52879e'), espuma('#d4e2e6'), dy(.22, claves), op(.62, claves), escala(1.0), vel(1.0), brillo(.85), bordeSuave(1.4)` | Rejilla subdividida con distancia exacta al perímetro del polígono: ondas fBm, cáusticas, reflejo especular solar y espuma orgánica en orilla (`renderOrder 3`). `op ≈ .56–.60` deja ver letras del mapa. |
+| **`aves`** | `u, v, radio(7.0), alto(6.5), n(14), tam(.62), color('#181412'), ala('#26201c'), vel(1.0), aleteo(8.5), rangoY(2.8), t0(0), t1(1e9), op, semilla` | Bandada de aves/cuervos 3D con alas articuladas, alternancia determinista de aleteo/planeo e inclinación en curva. |
+| **`rayos`** *(proyectil)* | `estilo:'proyectil', color('#ff9e3d'), colorCola('#d8441c'), tam(.68), chispaTam(.28), luzInt(10), luzDist(9), op, disparos:[{de:[u,v], a:[u,v], t0, dur(1.35), cada(0), t1, arco, dyDe(.8), dyA(.3), cola(.28), impTam(2.6), luz(true)}]` | Andanadas parabólicas incendiarias con estela continua de 26 sprites solapados, luz móvil, destello y chispas al impactar (`renderOrder 18–21`). |
+| **`rayos`** *(arcano)* | `estilo:'arcano', u, v, dy(.2), color('#a96bff'), nucleo('#f0dcff'), rayos(5), radio(2.8), alto(3.4), runaDy(.22), orbeTam(2.4), luzInt(16), luzDist(12), t0(0), t1(1e9), op` | Rayos quebrados animados + círculo rúnico giratorio en shader + orbe + PointLight parpadeante (`renderOrder 16–21`). |
+| **`humo_columna`** | `puntos:[[u,v,esc,dy],...], color('#2b2522'), brasa(true), brasaColor('#ff7a28'), viento([.65,-.25]), alto(7.5), capas(14), chispas(14), chispaTam(.18), opMax(.42), op, semilla` | Columnas volumétricas de humo moldeadas con viento (cero bordes cuadrados) + brillo cálido en base + chispas ascendentes (`renderOrder 9–12`). |
+| **`nubes_mapa`** | `alto(17), escala(2.6), vel([.022,.009]), color('#f2eadc'), op(.18, claves)` | Velo atmosférico de nubes fBm traslúcidas deslizándose sobre los picos del mapa con fundido suave en bordes (`renderOrder 14`). |
+
+### 12.4 Piezas 2D nuevas en `nucleo/mg_atlas.py`
+- **`placa(...)`**: placa forjada con degradado vertical, bisel metálico y remaches en las esquinas.
+- **`resolver_colisiones(cajas, fijas=None, limites=...)`**: separa iterativamente cajas `(cx, cy, w, h)` evitando superponerse entre sí ni contra zonas reservadas `fijas` (lista de 4-tuplas `(x0, y0, x1, y1)` como banners de título).
+- **`placa_dato(..., solo=None)`**: placa de métrica con barra de proporción, pin de latón y soporte de 2 pasadas (`solo="linea"` primero, `solo="placa"` después).
+- **`titulo_epico(img, t, titulo, sub="", dur=4.5, pos="arriba")`**: cartela heráldica forjada con filete + rombo central y barrido metálico (`sheen`).
+- **`marcador_tactico(img, t, xy, titulo, sub="", faccion="alianza", ancla_xy=None, dur=1e9, solo=None)`**: marcador táctico por facción (`alianza` / `horda` / `arcano` / `neutral`) con franja heráldica, pin de latón y soporte de 2 pasadas (`solo="linea"` / `"placa"`).
+- **`sello(...)`**: sello heráldico oscuro forjado con barrido metálico (sin lavado rosa pastel).
+
+**Ejemplo completo en producción (las 5 capas nuevas + HUD 2D + relieve esculpido):** `videos/wow_hardcore_reglas/previews/mejora_kit/asedio_crestagrana/escena.py` y `render_asedio.py`.

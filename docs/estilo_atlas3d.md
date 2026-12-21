@@ -1332,3 +1332,112 @@ El juego no está instalado en esta PC (`D:/SteamLibrary` = Skyrim SE, Oblivion,
 nada que extraer y `pedido_exports.py` (wow.export) no aplica. Ruta si el usuario la quiere: instalar Elden Ring + DLC (≈ 60 GB) →
 UXM/WitchyBND para desempaquetar `.dcx`/`.flver` → Blender + importador FLVER → `.glb` a `_kit_atlas3d/modelos_er/` (mismo
 contrato que `modelos_tes|fo`). Mientras tanto: láminas con captura real, íconos del mapa y el diorama del mapa pintado.
+
+## 13. ADAPTACIÓN: NFL (Snap Theory, EN) — demo `videos/_atlas_nfl/`, 1.ª toma `nfl_philly_special` T1 (20-dic-2026; Gavilán)
+(§12 ya es Elden Ring: la NFL va en §13.) Aquí no hay mapa de juego: el «mapa» es el CAMPO. Todo se dibuja en código (estadio,
+jugadores, balón, holograma) porque el canal tiene PROHIBIDO el metraje, las fotos y los logos de la NFL: Content ID apaga el
+doblaje automático a 20 idiomas.
+
+### 13.0 Decisiones del canal
+- Identidad holograma: **cian `#29d3ff` = ofensiva (O)**, **naranja `#ff7a1a` = defensa (X)**, sobre pasto nocturno; lema «Every play, rebuilt in 3D».
+- Uniformes con colores reales del equipo, números y apellidos reales; **cascos lisos, sin alas, escudos ni logos** (el ala de PHI
+  es una marca: se queda fuera aunque el guion la cite). Zonas de anotación con el color del equipo y SIN letras.
+- Atlas ≥ 50 % del video (como Mapped in Blocks, excepción a §R64): la jugada recreada ES el video.
+
+### 13.1 Piezas (código)
+- **Gancho `E.modulos`** de `atlas.js` (≈ 10 líneas): lista de URLs de módulos ES. Cada uno exporta `registrar(api)` → `{tipo: fn}`
+  y sus capas entran como cualquier otra. `api` trae THREE, GLTFLoader, scene/camera/renderer (getters), `anclasDef`, `actualizables`,
+  helpers (`suave`, `rnd`, `clamp`…). Sirve para cualquier kit futuro sin tocar `atlas.js`. `chequeo.py` lee los tipos del
+  `return {…}` de `registrar` (no revisa sus parámetros); `repetidos.py` trata las 3 capas NFL como gramática.
+- **`nucleo/atlas3d/nfl/nfl.js`** = 3 capas: `estadio_nfl` (campo reglamentario en textura: franjas cada 5 yd, hash marks, números
+  con flecha, postes, pilones; muro con LED; gradas en 3 niveles con público instanciado y flashes; techo con anillo de focos, halo,
+  haces volumétricos y motas; FogExp2), `jugadores_nfl` (rig procedural, poses, recorridos, balón con estela, RELOJ) y `holo_nfl`
+  (marca O/X, ruta que se dibuja, lectura, zona, arco del pase, onda, etiqueta con placa opaca, chispas).
+- **`nucleo/atlas3d/nfl/nfl.py`** = `EQUIPOS`, `Toma(nombre, de, a)` con `.cam(t, x, z, y, dist, incl, giro, fov)` en YARDAS,
+  `Toma.estadio(**kw)`, `jugador(id, eq, num, nombre, pos, ruta, poses, mira, **kw)`.
+- Unidades: **1 = 1 yarda**; x = largo (yarda 50 en x 0, gol en ±50, fondo en ±60), z = ancho (bandas ±26,67); la ofensiva ataca +x,
+  su derecha = +z. Giro de cámara: 0 = cámara en z+, 90 = en x+, 180 = en z−, 270 = en x−.
+- **Jugador:** `ruta [[t, x, z], …]` (Hermite con tangente 0 en las paradas), `poses [[t, 'pose', {dur, mano, quieto}], …]`
+  (erguido, stance3, centro, stance2, escopeta, manosRodillas, listo, bloquea, pitch, recibe, lanza, atrapa, celebra, apunta, corre;
+  las piernas de carrera se mezclan solas según la velocidad), `mira [[t, grados | [x,z] | None]]`. Anclas `j_<id>` y `balon`.
+- **Balón:** segmentos `{t0, t1, de, mano}` (en mano) o `{t0, t1, de, a, alto, espiral, manoDe, manoA}` (vuelo); une a las manos reales.
+- **RELOJ** `[[t_escena, t_jugada], …]`: velocidad real, cámara lenta, rebobinado y congelado con la misma coreografía.
+
+### 13.2 La receta §8.16 traducida a la NFL
+1. Entrada: a ras de pasto desde la zona de anotación o la banda, desenfoque 3-4. 2. Lo que «brota» = la formación (marcas O/X
+escalonadas). 3. Cámara a ras siguiendo el balón a velocidad real; 3/4 elevada (incl 25-35) para leer la jugada. 4. Atmósfera: noche,
+neblina, haces, motas, flashes del público. 5. Efectos en capas: ruta que se dibuja + zona + arco del pase + chispas al atrapar.
+6. 2D legible: etiqueta de placa opaca con NOMBRE y #/posición. 7. **Congelar en el instante clave y girar alrededor del
+protagonista** (el gancho de cada jugada). 8. Vuelta sin corte: rebobinar con el RELOJ en vez de cortar.
+
+### 13.3 Trampas
+- `turno.py` NO acepta `--help`: lo encola como comando.
+- El objetivo de la órbita al congelar es la posición del jugador EN EL INSTANTE CONGELADO (calcúlala de su `ruta`), no el punto de
+  la atrapada: si no, la cámara rodea un hueco (T1 v1).
+- Un círculo de `zona` grande cerca de la cámara se come el cuadro: r ≤ 2,5 yd y que quede detrás del protagonista.
+- Halos de focos a escala 9 = manchas blancas: 4-5.
+
+### 13.4 FICHAS en lugar de jugadores (20-dic-2026, el usuario: «sustituye a los jugadores por algún tipo de figura… y en un globito la foto del jugador real»)
+- Por defecto `jugadores_nfl` pinta **fichas de pizarra** (`fichas: false` = muñeco/bronce, p. ej. la estatua br13). El muñeco procedural sigue
+  como guía INVISIBLE (ruta, rumbo, poses, manos para el balón); la ficha cuelga de `J.raiz`: cuerpo de torno con el número delante y detrás,
+  aros, cabeza con franja, DISCO del número arriba (mira a cámara en planos altos), aro de base con brillo del color holo, estela.
+- Movimiento sin animar: inclinación por aceleración + rebote al frenar + agachado en stance (`resorte()` subamortiguado, w 15, ζ .32).
+  `fichaAncho` (def. .8) adelgaza la fila de la línea para que se cuente.
+- Colores `FICHA_COL` por equipo (cuerpo, aro, número); `PHI_COACH` → PHI por prefijo; `eq.gorra` = visera (entrenadores).
+- Balón REAL siempre: snap, pitch y pase con parábola, espiral y estela; `anillosAtrapada` = anillo + destello al final de cada segmento con
+  `a`, NUNCA en un balón que se cae (segmento `cae`); `patadasPasto` = pasto/tierra que salta en arranques y cortes.
+- **Globo con FOTO** (`etiqueta` con `sub`): círculo grande (≈ .16 de la altura de pantalla) con la foto `c.fotos/<apellido>.jpg` (busca
+  apellido, inicial+apellido, dos últimas palabras), aro del color del equipo, placa NOMBRE + #·POS debajo. Sin foto = su número en el círculo.
+  `foto="clave"` fuerza la foto (títulos que no son el nombre, p. ej. estaturas); `foto="sinfoto"` = número (foto con logo).
+  **Un globo con foto a la vez** (el último que nombra la voz); `junto=True` para compararlos lado a lado. Apaga el globo ANTES de un plano
+  cerrado (se corta arriba). Fotos: Wikimedia, recortadas a la cara, **revisadas a mano por logos** (cascos, gorras): 4 de 19 traían logo.
+- Pasto «hair» (`pastoCapas`: 20 conchas, hojas planas inclinadas con viento, color del mapa del campo) + briznas 3D; `luzYAire`: rayos desde
+  el techo, polvo, flare; `E.bloom` (atlas.js, opt-in) = bloom suave. La laca de la ficha con `clearcoatRoughness` .2: con .06 el anillo de
+  focos se refleja como puntitos brillantes en la cabeza.
+- Trampa: un comentario `//` al final de una línea que cierra un bloque se come la `}` → «Unexpected end of input» en TODO render;
+  `node --check` sobre `.js` no lo ve: comprueba con una copia `.mjs`.
+- Candado de cuota: `snap_theory` = (100, 100) y piso 50 % en `cuota.py` (§C14), como Mapped in Blocks.
+
+---
+
+## 14. ACTUALIZACIÓN AAA DEL KIT ATLAS 3D — RONDAS 1, 2 Y 3 (21-dic-2026 · `[Neon 21-dic-2026]`)
+Mejoras **100 % opt-in y retrocompatibles** en `nucleo/atlas3d/atlas.js` y `nucleo/mg_atlas.py`, validadas primero para **Crónicas de Warcraft** y diseñadas desde origen para reutilizarse en **Runa Caída (Elden Ring)**, **Crónicas de Tamriel** y **Radio Yermo**.
+Escena de referencia del nuevo techo del kit (15 s, **8.4 / 10** en primera auditoría → pulido HUD ~9/10; curva medida `Base 4.5 → R1 6.6 → R2 7.6 → R3 Asedio 8.4`): `videos/wow_hardcore_reglas/previews/mejora_kit/asedio_crestagrana/escena.py` + `render_asedio.py`.
+
+### 14.1 Regla de oro de color y postprocesado (el usuario, 21-dic-2026: «se ve muy rojo todo»)
+- **Paleta sobria y natural de pergamino antiguo SIEMPRE:** prohibido empujar el mapa a naranja/rojo saturado.
+- Configuración estándar AAA en la escena:
+  - `calidad: "aaa"`, `tonemap: true`, `bloomUmbral: 0.76–0.78`, `bloomRadio: 14–16`, `bloom: 0.18–0.26`.
+  - `ambientacion`: `tinte: [1.0, 1.0, 1.0]`, `sat: 0.92–0.93`, `contraste: 1.02–1.03`, `solTinte: 0.05–0.06`, `ao: 0.36–0.46`, `sol: 1.12–1.20`, `relleno: 0.58–0.72`, `tonemap: true`.
+  - El `tonemap` de `atlas.js` aplica **compresión suave solo a altas luces (`> 0.78`)** para proteger velas/rayos/bloom sin alterar los tonos medios del pergamino.
+  - En `ambientacion.rim`: luz de contorno direccional fría/neutra (`color: "#a4c8f5"` o `"#b8d0f2"`, `int: [[...]]` animable) que recorta monumentos, castillos y héroes sobre fondos oscuros.
+  - La bruma de distancia (`uBru`) respeta el cielo infinito (`zc >= uL * .93`) para no apagar nunca la cúpula ni la luna.
+
+### 14.2 Nuevo piso de ingredientes visuales del kit (Rondas 1 + 2 + 3)
+Referencia completa de parámetros y valores por defecto en `docs/atlas3d_capas.md` §12.
+
+| Capa / Función | Archivo | Qué aporta al kit | Uso en Warcraft / Elden Ring / Tamriel / Yermo |
+|---|---|---|---|
+| **Materialidad PBR cartográfica** (`calidad: "aaa"`) | `atlas.js` | Normal map procedural de fibra de pergamino en mapas/losas; canto de piedra esculpida + filete metálico de bronce envejecido (`bordeMetal`) + sombra de levitación de 3 capas en `capaLosa`; llama orgánica + halo exponencial en `capaVela` (`suave: true`). | Todos los canales con mesa/pergamino o losas elevadas. |
+| **Escritorio de cartógrafo 4 bordes** (`capaEscritorio`) | `atlas.js` | Props PBR procedurales nuevos: `brujula`, `pergaminos`, `monedas`, `tachuela`, `botella` (vidrio translúcido verde oscuro) + `inclina` + `sombraDinamica: true` + `vis` (oculta mesa/props en vuelos rasantes para que nada asome sobre el cielo/luna). | Mesa de Azeroth, Mesa Redonda (ER), mesa de pergamino (Tamriel), escritorio técnico (Yermo). |
+| **Cúpula 360° + horizonte + niebla baja** (`capaAmbiente`) | `atlas.js` | Cielo 3 bandas con `depthTest: true` (nunca pinta encima de los modelos), nubes fBm, luna con cráteres (`astro`), horizonte 360° en 2 capas (`horizonteSilueta`: `bosque` / `montana` / `yermo`) y niebla baja rodante circular sin bordes cuadrados (`nieblaBaja`). | Todo vuelo rasante o diorama nocturno/atardecer. |
+| **Luces prácticas y modo espectral** (`capaModelo`) | `atlas.js` | `mancha: "auto"` (sombra de contacto ajustada al `Box3`), `luz: {color, intensidad, dist, dy, parpadeo, halo...}` en edificios/faroles/antorchas, `espectral: {color, borde, op, int}` (Fresnel compatible con `SkinnedMesh` animados) y `realce`/`realceK`. | Faroles, forjas, fantasmas Hardcore, espíritus de ceniza (ER), draugr/fantasmas (Tamriel), balizas/ghouls (Yermo). |
+| **Tinta cartográfica + onda rúnica + almas** (`capaRegion`, `capaNova`, `capaAlmas`) | `atlas.js` | `region` con `estilo: "tinta"` (lavado orgánico + borde doble), `nova` con `estilo: "runa"` (doble anillo con marcas de brújula) y nueva `capaAlmas` (`tipo: "almas"`: haz vertical translúcido que se disipa + espiral de motas ascendentes). | Almas Hardcore (WoW), Sitios de Gracia (ER), portales/almas (Tamriel), radiación/balizas (Yermo). |
+| **Agua cartográfica animada** (`capaAgua`, `tipo: "agua"`) | `atlas.js` | Rejilla subdividida con distancia exacta al perímetro del polígono: ondas fBm, cáusticas, reflejo especular solar y espuma orgánica en la orilla; `op ≈ 0.56–0.60` deja legibles las letras del mapa bajo el agua. | Lago Sempiterno / mares (WoW), Liurnia (ER), Lago Ilinalta / Mar de los Fantasmas (Tamriel), Lago Mead / ríos (Yermo). |
+| **Bandadas de aves 3D** (`capaAves`, `tipo: "aves"`) | `atlas.js` | Aves/cuervos 3D con alas articuladas, alternancia determinista de aleteo/planeo e inclinación en curva orbitando torres, castillos o campos de batalla. | Cuervos de guerra (WoW/ER), halcones/cuervos (Tamriel), cazadores/buitres (Yermo). |
+| **Proyectiles de asedio y tormenta arcana** (`capaRayos`, `tipo: "rayos"`) | `atlas.js` | `estilo: "proyectil"` (andanadas parabólicas incendiarias con estela continua de 26 sprites, luz móvil, chispas y destello al impactar) · `estilo: "arcano"` (rayos quebrados + círculo rúnico giratorio + orbe y luz parpadeante). | Balistas/magos (WoW), flechas de Radahn / Raya Lucaria (ER), magia/dragones (Tamriel), artillería/plasma (Yermo). |
+| **Columnas de humo volumétrico** (`capaHumoColumna`, `tipo: "humo_columna"`) | `atlas.js` | Columnas de humo moldeadas con viento (`texturaNube` con máscara radial = cero bordes cuadrados), brillo cálido en la base y chispas ascendentes. | Incendios, Estepas Ardientes, volcanes (Monte Gelmir), aldeas atacadas, explosiones (Yermo). |
+| **Velo de nubes sobre el mapa** (`capaNubesMapa`, `tipo: "nubes_mapa"`) | `atlas.js` | Capa atmosférica de nubes fBm traslúcidas deslizándose sobre las cordilleras 3D con fundido suave en bordes. | Vistas generales de continente o zona con relieve. |
+| **HUD heráldico forjado sin colisiones** (`mg_atlas.py`) | `mg_atlas.py` | `placa()` forjada con degradado/bisel/remaches; `placa_dato()` y `marcador_tactico()` (Alianza/Horda/Arcano/Neutral) en **2 pasadas** (`solo="linea"` y luego `solo="placa"`) con pin de latón y `resolver_colisiones(cajas, fijas=...)`; `titulo_epico()` con barrido metálico (`sheen`) y `sello()` oscuro forjado. | Todos los canales (cambiando fuente/paleta por facción o juego). |
+
+### 14.3 Trampas y reglas obligatorias aprendidas en las 3 rondas
+1. **Modelos planos o anchos → SIEMPRE `ancho=`, NUNCA `alto=`:** escudos (`battlegladeshield*`), ataúdes/tapas (`coffin*`), esqueletos tendidos, huesos, botes, fogatas, empalizadas, rocas planas y edificios WMO se escalan con `ancho=`. Usar `alto=` en un escudo o tapa los agranda 20×.
+2. **Ocultar escritorio Y velas en planos rasantes:** pasar el mismo array de visibilidad a `escritorio.vis` y a `vela.op` (`[[0, 1], [t_entra_ras, 0], [t_sale_ras, 1]]`); si solo se baja `vela.intensidad` a 0, el candelabro sigue asomando como silueta sobre el cielo.
+3. **Ocultar flechas tácticas 3D durante close-ups:** `capaFlecha` brilla en vistas generales (apertura y cierre), pero en planos cerrados sobre héroes/puentes tapa la acción; desvanecer su `op` a `0` al bajar la cámara y devolverla al alejar.
+4. **Cero bloques grises sin textura ni rocas cónicas:** evitar `big_keep.glb` (sale gris liso sin textura; armar fortalezas con edificios `redridge_*` 100 % texturizados) y evitar `redridgerock01..03.glb` / `volcanicventsmall01.glb` escalados por `ancho` (son agujas/conos; usar `elwynnrock1/2.glb` con `alto <= 0.8` y arbustos).
+5. **Presupuesto de GLBs de NPCs:** cada NPC HD de `wx/npc/` pesa ~95–100 MB (trae ~400 animaciones). Mantener **≤ 4–5 héroes NPC por toma** (~400–500 MB totales) para que Chromium cargue en ~10 s sin OOM.
+6. **Relieve esculpido real cuando `*_alt.png` viene de luminancia:** si el mapa de alturas automático deja el lago más alto que los cerros, generar un relieve geográfico limpio (lago hundido a `0.0`, mesetas planas en pueblos/fortalezas, cordilleras altas en los bordes) y colocar `capaAgua` justo dentro de la cuenca hundida (`dy ≈ 0.28–0.30`).
+7. **2 pasadas obligatorias en HUD anclado:** dibujar primero todas las líneas guía (`solo="linea"`) y después todas las placas (`solo="placa"`), pasando a `resolver_colisiones(cajas, fijas=[...])` las cajas de los títulos superiores/inferiores (`fijas` son 4-tuplas `(x0, y0, x1, y1)`).
+8. **Invocación de `turno.py` y `render.py`:** `turno.py --yo <video> "<comando entero entre comillas>"` (sin comillas cada palabra se ejecuta como comando separado y `"python"` solo abre un REPL colgado); `render.py` recibe `<destino>` posicional antes de `--cuadros` (no `--out`).
+9. **Validar sintaxis ES module de `atlas.js`:** `node --check` no detecta declaraciones duplicadas en modo módulo; comprobar siempre con `node --input-type=module` o `new Function(...)` antes de renderizar.
+10. **Flujo iterativo de calidad:** probar primero 6 cuadros clave con `--cuadros` (~35 s), corregir escala/encuadre/texturas, renderizar el MP4 completo, auditar con `atlas-visual-critic` sobre hoja 4×3 + 6 héroes HD + video `960×540`, y aplicar micro-pulido de HUD con `--solo-hud` antes de entregar.

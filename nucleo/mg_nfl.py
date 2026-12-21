@@ -138,54 +138,96 @@ def barrido(pieza, f, color=CIAN):
 
 
 # ------------------------------------------------------------------------------------------------------------------ marcador
-def marcador(eq1, p1, eq2, p2, cuarto, reloj, down, p1_nuevo=None, col1=VERDE_PHI, col2=NAVY_NE, y=.89):
-    """barra de transmisión abajo al centro. Con p1_nuevo, el puntaje de eq1 voltea (flip) en la marca 0 y brilla."""
-    hgt = 86
+def marcador(eq1, p1, eq2, p2, cuarto, reloj, down, p1_nuevo=None, col1=VERDE_PHI, col2=NAVY_NE, y=.89, x=None, compacto=False,
+             pulso_en=None, dim_rango=None, down_nuevo=None, reloj_nuevo=None, t_cambio=None):
+    """[Neon 21-dic-2026] Ronda 5: Scorebug broadcast continuo (sin parpadeos en freeze), wipe mecánico 0.14s en TD (15→21) + pulso verde-oro."""
+    hgt = 70 if compacto else 90
+    ORO = (255, 206, 68)
+    ESMERALDA = (0, 230, 168)
+    bw = 138 if compacto else 220
+    nw = 74 if compacto else 110
 
-    def bloque(eq, p, col):
-        b = Image.new("RGBA", (250, hgt), col + (245,))
+    def bloque(eq, col, acento):
+        b = Image.new("RGBA", (bw, hgt), col + (255,))
         d = ImageDraw.Draw(b)
-        d.rectangle((0, hgt - 6, 250, hgt), fill=BLANCO + (255,))
-        t = texto(eq, 52)
-        b.alpha_composite(t, (18, (hgt - t.height) // 2 - 2))
+        d.rectangle((0, 0, 8, hgt), fill=acento + (255,))
+        d.rectangle((0, hgt - 4, bw, hgt), fill=acento + (235,))
+        t = texto(eq, 42 if compacto else 54, BLANCO, contorno=2)
+        b.alpha_composite(t, (22 if compacto else 28, (hgt - t.height) // 2 - 1))
         return b
 
-    b1, b2 = bloque(eq1, p1, col1), bloque(eq2, p2, col2)
-    info = texto(f"{cuarto}   {reloj}", 46, GRIS)
-    dn = texto(down, 46, NARANJA)
-    ancho = 250 * 2 + 120 * 2 + info.width + dn.width + 110
-    x0 = (W - ancho) // 2
+    b1, b2 = bloque(eq1, col1, CIAN), bloque(eq2, col2, NARANJA)
+    info = texto(f"{cuarto}  {reloj}", 34 if compacto else 46, BLANCO, contorno=1)
+    info2 = texto(f"{cuarto}  {reloj_nuevo}", 34 if compacto else 46, BLANCO, contorno=1) if reloj_nuevo else info
+    dn = texto(down, 32 if compacto else 44, (14, 18, 24), "Bold Condensed")
+    dn2 = texto(down_nuevo, 32 if compacto else 44, (14, 18, 24), "Bold Condensed") if down_nuevo else dn
+    dn_w = max(dn.width, dn2.width) + (30 if compacto else 44)
+    info_w = max(info.width, info2.width)
+    pad = 22 if compacto else 36
+    ancho = bw * 2 + nw * 2 + info_w + dn_w + pad * 2 + 24
+    x0 = int(W * x - ancho / 2) if x is not None else (W - ancho) // 2
 
     def num(v, color=BLANCO):
-        return texto(str(v), 64, color)
+        return texto(str(v), 50 if compacto else 66, color, contorno=2)
+
+    n1_old, n1_new = num(p1, BLANCO), num(p1_nuevo if p1_nuevo is not None else p1, ORO)
+    n2_im = num(p2)
 
     def fn(dt, dur, marcas):
         im = lienzo()
-        a = env(dt, dur, .45, .4)
-        sube = (1 - suave(dt / .45)) * 60
+        a = env(dt, dur, .16, .18)
+        if dim_rango is not None:
+            d0, d1 = dim_rango
+            k_in = suave((dt - d0) / .18)
+            k_out = 1.0 - suave((dt - d1) / .18)
+            a *= 1.0 - .48 * min(k_in, k_out)
+        sube = (1 - suave(dt / .20)) * (-28 if y < .5 else 45)
         yy = H * y - hgt / 2 + sube
-        base = Image.new("RGBA", (ancho, hgt), FONDO + (235,))
+        base = Image.new("RGBA", (ancho, hgt), (6, 10, 17, 252))
         d = ImageDraw.Draw(base)
-        d.rectangle((0, 0, ancho - 1, hgt - 1), outline=CIAN + (255,), width=2)
+        t_flip = t_cambio if t_cambio is not None else _m(marcas, 0, None)
+        u_w = clamp((dt - t_flip) / .14) if (p1_nuevo is not None and t_flip is not None and dt >= t_flip) else 0.0
+        flipped = u_w >= .5
+        # Pulso energético verde-oro en el TD (0.0..0.95s tras t_flip)
+        p_td = math.sin(clamp((dt - t_flip) / .90) * math.pi) if (t_flip is not None and 0.0 <= dt - t_flip < .90) else 0.0
+        borde_c = ESMERALDA if flipped else CIAN
+        d.rectangle((0, 0, ancho - 1, 3), fill=(ESMERALDA if flipped else (185, 232, 255)) + (245,))
+        d.rectangle((0, 0, ancho - 1, hgt - 1), outline=borde_c + (235,), width=2)
         base.alpha_composite(b1, (0, 0))
-        # puntaje eq1 (con flip)
-        t_flip = _m(marcas, 0, None)
-        v1 = p1
-        k_flip = 1.0
-        if p1_nuevo is not None and t_flip is not None and dt >= t_flip:
-            u = clamp((dt - t_flip) / .5)
-            k_flip = abs(math.cos(u * math.pi))
-            v1 = p1 if u < .5 else p1_nuevo
-        n1 = num(v1, NARANJA if (p1_nuevo is not None and v1 == p1_nuevo) else BLANCO)
-        n1 = n1.resize((n1.width, max(1, int(n1.height * k_flip))))
-        base.alpha_composite(n1, (250 + (120 - n1.width) // 2, (hgt - n1.height) // 2))
-        base.alpha_composite(b2, (370, 0))
-        n2 = num(p2)
-        base.alpha_composite(n2, (620 + (120 - n2.width) // 2, (hgt - n2.height) // 2))
-        base.alpha_composite(info, (760, (hgt - info.height) // 2))
-        d.line((760 + info.width + 30, 14, 760 + info.width + 30, hgt - 14), fill=CIAN + (200,), width=2)
-        base.alpha_composite(dn, (760 + info.width + 60, (hgt - dn.height) // 2))
-        pon(im, brillo(base, CIAN, 8, .45), x0 - 16, yy - 16, a, centro=False)
+        d.rectangle((bw, 0, bw + nw, hgt), fill=((18, 52, 38, 255) if flipped else (12, 18, 28, 255)))
+        # Wipe mecánico limpio (nunca texto aplastado)
+        if 0.0 < u_w < 1.0:
+            dy_s = int(hgt * suave(u_w))
+            slot = Image.new("RGBA", (nw, hgt), (0, 0, 0, 0))
+            slot.alpha_composite(n1_old, ((nw - n1_old.width) // 2, (hgt - n1_old.height) // 2 - dy_s))
+            slot.alpha_composite(n1_new, ((nw - n1_new.width) // 2, (hgt - n1_new.height) // 2 + hgt - dy_s))
+            base.alpha_composite(slot, (bw, 0))
+        else:
+            n1_cur = n1_new if flipped else n1_old
+            base.alpha_composite(n1_cur, (bw + (nw - n1_cur.width) // 2, (hgt - n1_cur.height) // 2))
+        x2 = bw + nw
+        base.alpha_composite(b2, (x2, 0))
+        d.rectangle((x2 + bw, 0, x2 + bw + nw, hgt), fill=(12, 18, 28, 255))
+        base.alpha_composite(n2_im, (x2 + bw + (nw - n2_im.width) // 2, (hgt - n2_im.height) // 2))
+        xi = x2 + bw + nw + pad
+        info_cur = info2 if flipped else info
+        base.alpha_composite(info_cur, (xi + (info_w - info_cur.width) // 2, (hgt - info_cur.height) // 2))
+        px_dn = xi + info_w + pad
+        p_snap = math.sin((dt - pulso_en) / .65 * math.pi) if (pulso_en is not None and 0.0 <= dt - pulso_en < .65) else 0.0
+        col_pill = ESMERALDA if flipped else tuple(min(255, int(c + 55 * p_snap)) for c in ORO)
+        d.rounded_rectangle((px_dn, 10, px_dn + dn_w, hgt - 10), 7, fill=col_pill + (255,))
+        if p_snap > .05 or p_td > .05:
+            p_k = max(p_snap, p_td)
+            d.rounded_rectangle((px_dn - 3, 7, px_dn + dn_w + 3, hgt - 7), 9, outline=(255, 245, 200, int(240 * p_k)), width=3)
+        dn_cur = dn2 if flipped else dn
+        base.alpha_composite(dn_cur, (px_dn + (dn_w - dn_cur.width) // 2, (hgt - dn_cur.height) // 2 - 1))
+        # [Neon 21-dic-2026] Ronda 6: Light sweep metálico translúcido (alpha <= 42, compuesto en capa aparte para JAMÁS tapar la N de NE)
+        if p_td > .02 and t_flip is not None:
+            sw_x = int(((dt - t_flip) / .70) * (ancho + 140) - 70)
+            sw_im = Image.new("RGBA", (ancho, hgt), (0, 0, 0, 0))
+            ImageDraw.Draw(sw_im).polygon([(sw_x, 0), (sw_x + 56, 0), (sw_x + 18, hgt), (sw_x - 38, hgt)], fill=(255, 250, 224, int(44 * p_td)))
+            base.alpha_composite(sw_im)
+        pon(im, brillo(base, ESMERALDA if flipped else CIAN, 10, .62 if p_td > .1 else (.50 if (flipped or p_snap > .1) else .40)), x0 - 20, yy - 20, a, centro=False)
         return bgra(im)
     return fn
 
@@ -638,5 +680,149 @@ def sello(palabra, color=NARANJA, x=.5, y=.5, ang=-8, px=170):
         a = env(dt, dur, .08, .35)
         k = 1 + 1.2 * (1 - suave(dt / .22))
         pon(im, escala(p, k), W * x, H * y, a)
+        return bgra(im)
+    return fn
+
+
+# ------------------------------------------------------------------------------------------------------------------ [Neon 21-dic-2026] telemetria + banner_jugada + scan_freeze
+def telemetria(etiqueta, linea1, linea2, color=CIAN, acento=(255, 206, 68), x=.038, y=.065):
+    """[Neon 21-dic-2026] Ronda 2: HUD táctico animado por fases (Next Gen Stats) con barras de telemetría vivas."""
+    t_et = texto(etiqueta.upper(), 28, (10, 16, 22), "Bold Condensed")
+    t1 = texto(linea1, 38, BLANCO, "Bold Condensed")
+    t2 = texto(linea2, 32, acento, "SemiBold Condensed")
+    t3 = texto("SEPARATION: 4.5 YDS  |  PROB: 94%", 28, (0, 240, 181), "Bold Condensed")
+    w = max(t1.width, t2.width, t3.width, t_et.width + 80) + 64
+    h = 196
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .14, .14)
+        if a <= .01:
+            return bgra(im)
+        box = Image.new("RGBA", (w, h), (4, 9, 18, 248))
+        d = ImageDraw.Draw(box)
+        d.rectangle((0, 0, 8, h), fill=color + (255,))
+        d.rectangle((0, 0, w - 1, h - 1), outline=color + (215,), width=2)
+        d.rectangle((10, 4, w - 5, h - 5), outline=(255, 255, 255, 36), width=1)
+        d.rounded_rectangle((22, 14, 22 + t_et.width + 26, 48), 5, fill=color + (255,))
+        box.alpha_composite(t_et, (35, 17))
+        pulso = int(140 + 115 * abs(math.sin(dt * 7.0)))
+        d.ellipse((w - 34, 22, w - 18, 38), fill=(255, 92, 38, pulso))
+        # [Neon 21-dic-2026] Ronda 6: Typewriter ágil (<= 0.65 s total para estar 100 % completo y legible mucho antes de t=19.2s)
+        pon(box, barrido(t1, (dt - .05) / .24, color), 26, 60, 1.0, centro=False)
+        if dt > .22:
+            pon(box, barrido(t2, (dt - .22) / .24, acento), 26, 106, 1.0, centro=False)
+        if dt > .38:
+            pon(box, barrido(t3, (dt - .38) / .26, (0, 240, 181)), 26, 146, 1.0, centro=False)
+        # barra de progreso animada abajo
+        prog = clamp((dt - .1) / max(dur - .4, .5))
+        d.line((22, h - 12, w - 22, h - 12), fill=color + (55,), width=4)
+        d.line((22, h - 12, int(22 + (w - 44) * prog), h - 12), fill=acento + (255,), width=5)
+        off = (1 - suave(dt / .20)) * -60
+        pon(im, brillo(box, color, 8, .44), W * x + off - 16, H * y - 16, a, centro=False)
+        return bgra(im)
+    return fn
+
+
+def scan_freeze(color=CIAN, salida=False):
+    """[Neon 21-dic-2026] Ronda 6: Pulso radial óptico + esquinas de visor + snap-back dinámico al salir (CERO línea horizontal cortante)."""
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        u = clamp(dt / max(dur, .05))
+        k = math.sin(u * math.pi)
+        al = int(220 * k)
+        if al > 4:
+            capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            d = ImageDraw.Draw(capa)
+            # Pulso radial óptico limpio (sin barra horizontal tipo tearing)
+            rr = int((1.0 - u if salida else u) * W * .55) + 40
+            d.ellipse((W // 2 - rr, H // 2 - int(rr * .56), W // 2 + rr, H // 2 + int(rr * .56)),
+                      outline=color + (int(al * .55),), width=10)
+            capa = capa.filter(ImageFilter.GaussianBlur(8))
+            d2 = ImageDraw.Draw(capa)
+            # Esquinas de visor táctico
+            L = 68
+            for cx, cy, sx, sy in ((36, 36, 1, 1), (W - 36, 36, -1, 1), (36, H - 36, 1, -1), (W - 36, H - 36, -1, -1)):
+                d2.line((cx, cy, cx + sx * L, cy), fill=color + (al,), width=4)
+                d2.line((cx, cy, cx, cy + sy * L), fill=color + (al,), width=4)
+            # Snap-back radial con acento cromático en los bordes al salir del freeze
+            if salida:
+                for idx in range(6):
+                    ly = int(H * (0.14 + idx * 0.14))
+                    lw = int(130 * k)
+                    d2.rectangle((0, ly, lw, ly + 3), fill=(255, 218, 110, int(al * .60)))
+                    d2.rectangle((W - lw, ly, W, ly + 3), fill=(0, 240, 181, int(al * .60)))
+            im.alpha_composite(capa)
+        return bgra(im)
+    return fn
+
+
+def flare_td(cx=.50, cy=.52, color=(255, 214, 92)):
+    """[Neon 21-dic-2026] Ronda 5: Destello anamórfico de cine 100% suave (cero líneas duras; racha cónica difuminada + ghosts ópticos)."""
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        u = clamp(dt / max(dur, .05))
+        k = math.sin(u * math.pi) ** 1.6
+        if k <= .02:
+            return bgra(im)
+        capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        x0, y0 = int(W * cx), int(H * cy)
+        hw = int(W * (.30 + .16 * u))
+        # Racha anamórfica cónica que se afina suavemente hacia 0 en los extremos (sin cortes ni línea dura post-blur)
+        d.polygon([(x0 - hw, y0), (x0, y0 - 14), (x0 + hw, y0), (x0, y0 + 14)], fill=color + (int(135 * k),))
+        d.polygon([(x0 - int(hw * .72), y0), (x0, y0 - 6), (x0 + int(hw * .72), y0), (x0, y0 + 6)], fill=(0, 240, 181, int(165 * k)))
+        r0 = int(48 * (1.0 - .30 * u))
+        d.ellipse((x0 - r0, y0 - r0, x0 + r0, y0 + r0), fill=(255, 250, 224, int(130 * k)))
+        # Ghosts ópticos anamórficos suaves a ambos lados
+        for ox, rad, gcol in ((-260, 22, (41, 211, 255)), (280, 18, (255, 214, 92))):
+            d.ellipse((x0 + ox - rad, y0 - rad, x0 + ox + rad, y0 + rad), fill=gcol + (int(70 * k),))
+        capa = capa.filter(ImageFilter.GaussianBlur(18))
+        im.alpha_composite(capa)
+        return bgra(im)
+    return fn
+
+
+def banner_jugada(titulo, subtitulo, color=(0, 230, 168), acento=(255, 206, 68), x=.042, y=.79):
+    """[Neon 21-dic-2026] Ronda 6: Banner broadcast con telemetría EXCLUSIVA (cero duplicación con el scoreboard superior) + light sweep translúcido."""
+    t_tit = texto(titulo.upper(), 82, BLANCO, "Bold Condensed", contorno=2)
+    t_sub = texto(subtitulo.upper(), 32, acento, "SemiBold Condensed")
+    t_stat1 = texto("1 YD TD PASS", 33, (10, 18, 22), "Bold Condensed")
+    t_stat2 = texto("CATCH PROB: 94%", 26, (10, 18, 22), "Bold Condensed")
+    pill_w = max(t_stat1.width, t_stat2.width) + 40
+    w = max(t_tit.width + pill_w + 56, t_sub.width + 40) + 96
+    h = 158
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .15, .18)
+        if a <= .01:
+            return bgra(im)
+        box = Image.new("RGBA", (w, h), (5, 12, 20, 250))
+        d = ImageDraw.Draw(box)
+        pulso_b = int(205 + 50 * abs(math.sin(dt * 6.0)))
+        d.polygon([(0, 0), (24, 0), (10, h), (0, h)], fill=color + (255,))
+        d.polygon([(24, 0), (33, 0), (19, h), (10, h)], fill=acento + (255,))
+        d.rectangle((0, 0, w - 1, 3), fill=acento + (pulso_b,))
+        d.rectangle((0, h - 4, w - 1, h - 1), fill=color + (pulso_b,))
+        box.alpha_composite(t_tit, (48, 16))
+        box.alpha_composite(t_sub, (50, 108))
+        bx = w - pill_w - 22
+        if dt > .16:
+            f_sc = suave((dt - .16) / .16)
+            d.rounded_rectangle((bx, 22, w - 22, 74), 7, fill=color + (int(255 * f_sc),))
+            pon(box, t_stat1, bx + (pill_w - t_stat1.width) // 2, 22 + (52 - t_stat1.height) // 2, f_sc, centro=False)
+        if dt > .55:
+            f_td = suave((dt - .55) / .16)
+            d.rounded_rectangle((bx, 84, w - 22, 122), 6, fill=acento + (int(255 * f_td),))
+            pon(box, t_stat2, bx + (pill_w - t_stat2.width) // 2, 84 + (38 - t_stat2.height) // 2, f_td, centro=False)
+        # Light sweep metálico translúcido en capa aparte (nunca tapa letras)
+        sh_x = int(((dt * 0.68) % 1.25 - 0.14) * w)
+        sw = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        ImageDraw.Draw(sw).polygon([(sh_x, 0), (sh_x + 68, 0), (sh_x + 22, h), (sh_x - 46, h)], fill=(255, 252, 232, 34))
+        box.alpha_composite(sw)
+        f_bar = suave(dt / .22)
+        pieza = barrido(brillo(box, color, 10, .58), f_bar, acento)
+        pon(im, pieza, W * x - 20, H * y - 20, a, centro=False)
         return bgra(im)
     return fn

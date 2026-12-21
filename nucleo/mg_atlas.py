@@ -188,13 +188,225 @@ def pergamino(w, h, semilla=1, oscuro=0.0):
     return im.copy()
 
 
-def placa(w, h, borde=ORO, fondo=CAFE, op=232, radio=6, grosor=2):
-    """placa café oscura con filo dorado doble (el rótulo de la referencia)."""
-    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+def placa(w, h, borde=ORO, fondo=CAFE, op=232, radio=6, grosor=2, adorno=False):
+    """[Neon 21-dic-2026] Placa forjada AAA con degradado vertical obsidiana-bronce, bisel cálido superior y remaches opcionales."""
+    w, h = max(12, int(w)), max(12, int(h))
+    # Degradado vertical sutil (arriba algo más cálido, abajo más profundo)
+    yy = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None]
+    r0, g0, b0 = fondo[:3]
+    top_c = np.array([min(255, r0 + 18), min(255, g0 + 14), min(255, b0 + 10)], dtype=np.float32)
+    bot_c = np.array([max(0, r0 - 10), max(0, g0 - 8), max(0, b0 - 6)], dtype=np.float32)
+    grad = top_c * (1.0 - yy) + bot_c * yy
+    arr = np.empty((h, w, 4), dtype=np.uint8)
+    arr[..., :3] = np.clip(grad, 0, 255).astype(np.uint8)[:, None, :]
+    arr[..., 3] = op
+    # Máscara redondeada
+    mask = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w - 1, h - 1), radius=radio, fill=255)
+    im = Image.fromarray(arr, "RGBA")
+    im.putalpha(Image.fromarray((np.asarray(mask, dtype=np.float32) * (op / 255.0)).astype(np.uint8)))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=radio, fill=fondo + (op,), outline=borde + (255,), width=grosor)
-    d.rounded_rectangle((4, 4, w - 5, h - 5), radius=max(2, radio - 3), outline=(borde[0] // 2, borde[1] // 2, borde[2] // 2, 200), width=1)
+    # Filete exterior + bisel interior luminoso arriba + sombra abajo
+    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=radio, outline=borde + (255,), width=grosor)
+    d.rounded_rectangle((3, 3, w - 4, h - 4), radius=max(2, radio - 2), outline=(borde[0] // 2, borde[1] // 2, borde[2] // 2, 185), width=1)
+    d.line((radio + 2, 2, w - radio - 3, 2), fill=(min(255, borde[0] + 45), min(255, borde[1] + 45), min(255, borde[2] + 35), 205), width=1)
+    d.line((radio + 2, h - 3, w - radio - 3, h - 3), fill=(0, 0, 0, 150), width=1)
+    if adorno and w >= 48 and h >= 32:
+        riv = (min(255, borde[0] + 35), min(255, borde[1] + 35), min(255, borde[2] + 25), 240)
+        for rx, ry in ((7, 7), (w - 8, 7), (7, h - 8), (w - 8, h - 8)):
+            d.ellipse((rx - 2, ry - 2, rx + 2, ry + 2), fill=riv, outline=(25, 16, 8, 220))
     return im
+
+
+def resolver_colisiones(cajas, fijas=(), limites=(24, 24, W - 24, H - 24), pad=10, iters=18):
+    """[Neon 21-dic-2026] Separa cajas 2D ancladas [cx, cy, w, h] entre sí y de cajas fijas (x0,y0,x1,y1) sin salir de cuadro."""
+    pos = [[float(c[0]), float(c[1]), float(c[2]), float(c[3])] for c in cajas]
+    lx0, ly0, lx1, ly1 = limites
+    for _ in range(iters):
+        movio = False
+        # 1) Empujar fuera de zonas fijas (sellos/títulos)
+        for p in pos:
+            hw, hh = p[2] / 2 + pad, p[3] / 2 + pad
+            for fx0, fy0, fx1, fy1 in fijas:
+                ox = min(p[0] + hw, fx1) - max(p[0] - hw, fx0)
+                oy = min(p[1] + hh, fy1) - max(p[1] - hh, fy0)
+                if ox > 0 and oy > 0:
+                    fcx, fcy = (fx0 + fx1) / 2, (fy0 + fy1) / 2
+                    if oy <= ox:
+                        p[1] += (oy + 2) if p[1] >= fcy else -(oy + 2)
+                    else:
+                        p[0] += (ox + 2) if p[0] >= fcx else -(ox + 2)
+                    movio = True
+        # 2) Separar pares de placas ancladas entre sí
+        for i in range(len(pos)):
+            for j in range(i + 1, len(pos)):
+                a, b = pos[i], pos[j]
+                dx, dy = b[0] - a[0], b[1] - a[1]
+                ox = (a[2] + b[2]) / 2 + pad - abs(dx)
+                oy = (a[3] + b[3]) / 2 + pad - abs(dy)
+                if ox > 0 and oy > 0:
+                    if oy <= ox * 1.15:
+                        s = 1.0 if dy >= 0 else -1.0
+                        a[1] -= s * (oy * .52 + 1)
+                        b[1] += s * (oy * .52 + 1)
+                    else:
+                        s = 1.0 if dx >= 0 else -1.0
+                        a[0] -= s * (ox * .52 + 1)
+                        b[0] += s * (ox * .52 + 1)
+                    movio = True
+        # 3) Clamping limpio a márgenes de pantalla
+        for p in pos:
+            p[0] = clamp(p[0], lx0 + p[2] / 2, lx1 - p[2] / 2)
+            p[1] = clamp(p[1], ly0 + p[3] / 2, ly1 - p[3] / 2)
+        if not movio:
+            break
+    return [(p[0], p[1]) for p in pos]
+
+
+def placa_dato(img, t, xy, icono, valor, dur=1e9, ancla_xy=None, destacar=False, proporcion=None, sub="", color_acento=None, solo=None):
+    """[Neon 21-dic-2026] Placa cartográfica AAA anclada al 3D con línea guía, marco metálico, sombra real y barra de proporción.
+    solo='linea' o solo='placa' permite dibujar primero todas las líneas y luego todas las placas (cero puntos tapando texto)."""
+    k = suave(t / .30) if dur > 1e6 else env(t, dur, .28, .32)
+    if k <= 0 or xy is None:
+        return
+    acento = color_acento or ((225, 62, 42) if destacar else ORO)
+    borde = (242, 198, 92) if destacar else ORO
+    fondo = (34, 15, 13) if destacar else (24, 19, 14)
+    f = fuente("cinzel", 32 if destacar else 27, "Black")
+    fs = fuente("friz", 17) if sub else None
+    ico_tam = 40 if destacar else 34
+    tw = texto_ancho(f, valor)
+    sw = texto_ancho(fs, sub) if sub else 0
+    w = int(max(tw, sw) + ico_tam + 34)
+    h = (64 if sub else 56) if destacar else (58 if sub else 48)
+    cx, cy = float(xy[0]), float(xy[1])
+    # Línea guía fina con halo oscuro y punto brillante en el ancla 3D real
+    if ancla_xy is not None and solo != "placa":
+        ax, ay = float(ancla_xy[0]), float(ancla_xy[1])
+        dist = math.hypot(cx - ax, cy - ay)
+        if dist > 18:
+            ov = Image.new("RGBA", img.size, (0, 0, 0, 0))
+            do = ImageDraw.Draw(ov)
+            ey = cy + h / 2 - 2 if ay > cy else cy - h / 2 + 2
+            do.line((ax, ay, cx, ey), fill=(0, 0, 0, int(190 * k)), width=5)
+            do.line((ax, ay, cx, ey), fill=acento + (int(235 * k),), width=2)
+            # [Neon 21-dic-2026] Ronda 2: pin de anclaje con arandela metálica de latón y micro-sombra
+            r_dot = 7 if destacar else 6
+            do.ellipse((ax - r_dot - 3, ay - r_dot - 1, ax + r_dot + 3, ay + r_dot + 5), fill=(0, 0, 0, int(155 * k)))
+            do.ellipse((ax - r_dot - 2, ay - r_dot - 2, ax + r_dot + 2, ay + r_dot + 2), fill=(68, 52, 26, int(240 * k)),
+                       outline=(226, 188, 106, int(245 * k)), width=2)
+            do.ellipse((ax - r_dot + 2, ay - r_dot + 2, ax + r_dot - 2, ay + r_dot - 2), fill=acento + (int(255 * k),))
+            img.alpha_composite(ov)
+    if solo == "linea":
+        return
+    pl = placa(w, h, borde=borde, fondo=fondo, op=238, radio=7, grosor=2, adorno=True)
+    d = ImageDraw.Draw(pl)
+    if destacar:
+        d.rectangle((2, 4, 6, h - 5), fill=acento + (255,))
+    # Caja de ícono enmarcada
+    ix, iy = 10, (h - ico_tam) // 2 - (2 if proporcion is not None else 0)
+    if icono is not None:
+        ic = _abrir(icono).resize((ico_tam, ico_tam), Image.LANCZOS)
+        d.rounded_rectangle((ix - 2, iy - 2, ix + ico_tam + 1, iy + ico_tam + 1), radius=4,
+                            fill=(12, 9, 7, 255), outline=borde + (220,), width=1)
+        pl.alpha_composite(ic, (ix, iy))
+    tx = ix + ico_tam + 12
+    ty = (7 if sub else (h - (36 if destacar else 31)) // 2 - 2)
+    col_txt = (255, 238, 182, 255) if destacar else (246, 224, 168, 255)
+    d.text((tx, ty), valor, font=f, fill=col_txt, stroke_width=2, stroke_fill=(0, 0, 0, 255))
+    if sub:
+        d.text((tx, ty + (32 if destacar else 27)), sub, font=fs, fill=(215, 198, 168, 245), stroke_width=1, stroke_fill=(0, 0, 0, 230))
+    if proporcion is not None:
+        bw = w - 16
+        bf = max(4, int(bw * clamp(proporcion)))
+        by = h - 7
+        d.rectangle((8, by, 8 + bw, by + 3), fill=(0, 0, 0, 175))
+        d.rectangle((8, by, 8 + bf, by + 3), fill=acento + (245,))
+    sh, mg = sombra(pl, r=10, op=.68, dx=0, dy=6)
+    esc = .84 + .16 * rebote(min(1.0, t / .32)) if t < .5 else 1.0
+    pegar(img, sh, cx, cy, k, esc, centro=True)
+
+
+def titulo_epico(img, t, titulo, sub="", dur=4.5, pos="arriba"):
+    """[Neon 21-dic-2026] Ronda 3: Cartela heráldica forjada con barrido metálico dorado (apertura o cierre de escena)."""
+    a = env(t, dur, .45, .55)
+    if a <= 0:
+        return
+    f1 = fuente("cinzel", 34, "Black")
+    f2 = fuente("friz", 18) if sub else None
+    w = int(max(texto_ancho(f1, titulo), texto_ancho(f2, sub) if sub else 0) + 116)
+    h = 92 if sub else 66
+    p = placa(w, h, borde=(226, 186, 102), fondo=(20, 16, 13), op=236, radio=8, grosor=2, adorno=True)
+    d = ImageDraw.Draw(p)
+    # Barrido metálico (sheen) discreto sobre la placa forjada
+    sh_p = (t % 3.6) / 1.3
+    if 0.0 < sh_p < 1.0:
+        sx = int(-40 + sh_p * (w + 80))
+        ov_s = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        ds = ImageDraw.Draw(ov_s)
+        ds.polygon([(sx - 22, 2), (sx + 10, 2), (sx - 18, h - 2), (sx - 50, h - 2)], fill=(255, 240, 195, 26))
+        p.alpha_composite(ov_s)
+        d = ImageDraw.Draw(p)
+    # Filete horizontal dorado con rombo central
+    tw1 = texto_ancho(f1, titulo)
+    d.text(((w - tw1) / 2, 11 if sub else 15), titulo, font=f1, fill=(250, 232, 186, 255), stroke_width=2, stroke_fill=(0, 0, 0, 245))
+    if sub:
+        ly = 53
+        d.line((36, ly, w // 2 - 12, ly), fill=(196, 158, 86, 185), width=1)
+        d.line((w // 2 + 12, ly, w - 36, ly), fill=(196, 158, 86, 185), width=1)
+        d.polygon([(w // 2, ly - 5), (w // 2 + 6, ly), (w // 2, ly + 5), (w // 2 - 6, ly)], fill=(230, 190, 108, 240))
+        tw2 = texto_ancho(f2, sub)
+        d.text(((w - tw2) / 2, 62), sub, font=f2, fill=(214, 198, 166, 240), stroke_width=1, stroke_fill=(0, 0, 0, 220))
+    sh, mg = sombra(p, r=14, op=.72, dx=0, dy=8)
+    dy_ent = (1 - suave(t / .45)) * (-22 if pos == "arriba" else 22)
+    cy = (78 if pos == "arriba" else H - 84) + dy_ent
+    pegar(img, sh, W // 2, cy, a, 1.0, centro=True)
+
+
+def marcador_tactico(img, t, xy, titulo, sub="", faccion="alianza", ancla_xy=None, dur=1e9, solo=None):
+    """[Neon 21-dic-2026] Ronda 3: Marcador táctico heráldico anclado al 3D con franja de facción (Alianza/Horda/Arcano/Neutral)."""
+    k = suave(t / .30) if dur > 1e6 else env(t, dur, .28, .35)
+    if k <= 0 or xy is None:
+        return
+    pal = {
+        "alianza": ((48, 118, 212), (222, 184, 96), (17, 23, 34)),
+        "horda":   ((196, 52, 40),  (212, 158, 88), (30, 15, 13)),
+        "arcano":  ((156, 98, 228), (198, 176, 232), (22, 16, 34)),
+        "neutral": ((208, 168, 86), (218, 182, 106), (24, 19, 14)),
+    }
+    acento, borde, fondo = pal.get(faccion, pal["neutral"])
+    f1 = fuente("cinzel", 22, "Black")
+    f2 = fuente("friz", 15) if sub else None
+    w = int(max(texto_ancho(f1, titulo), texto_ancho(f2, sub) if sub else 0) + 46)
+    h = 56 if sub else 42
+    cx, cy = float(xy[0]), float(xy[1])
+    if ancla_xy is not None and solo != "placa":
+        ax, ay = float(ancla_xy[0]), float(ancla_xy[1])
+        if math.hypot(cx - ax, cy - ay) > 16:
+            ov = Image.new("RGBA", img.size, (0, 0, 0, 0))
+            do = ImageDraw.Draw(ov)
+            ey = cy + h / 2 - 2 if ay > cy else cy - h / 2 + 2
+            do.line((ax, ay, cx, ey), fill=(0, 0, 0, int(185 * k)), width=5)
+            do.line((ax, ay, cx, ey), fill=acento + (int(235 * k),), width=2)
+            r_dot = 6
+            do.ellipse((ax - r_dot - 3, ay - r_dot - 1, ax + r_dot + 3, ay + r_dot + 5), fill=(0, 0, 0, int(150 * k)))
+            do.ellipse((ax - r_dot - 2, ay - r_dot - 2, ax + r_dot + 2, ay + r_dot + 2), fill=(58, 46, 26, int(240 * k)),
+                       outline=borde + (int(245 * k),), width=2)
+            do.ellipse((ax - r_dot + 2, ay - r_dot + 2, ax + r_dot - 2, ay + r_dot - 2), fill=acento + (int(255 * k),))
+            img.alpha_composite(ov)
+    if solo == "linea":
+        return
+    pl = placa(w, h, borde=borde, fondo=fondo, op=236, radio=6, grosor=2, adorno=True)
+    d = ImageDraw.Draw(pl)
+    d.rectangle((2, 4, 8, h - 5), fill=acento + (255,))
+    # Pequeño rombo heráldico a la izquierda
+    d.polygon([(19, h // 2 - 5), (24, h // 2), (19, h // 2 + 5), (14, h // 2)], fill=acento + (255,), outline=borde + (240,))
+    d.text((32, 7 if sub else 9), titulo, font=f1, fill=(248, 234, 198, 255), stroke_width=2, stroke_fill=(0, 0, 0, 240))
+    if sub:
+        d.text((32, 32), sub, font=f2, fill=(210, 196, 172, 240), stroke_width=1, stroke_fill=(0, 0, 0, 220))
+    sh, mg = sombra(pl, r=10, op=.66, dx=0, dy=6)
+    esc = .86 + .14 * rebote(min(1.0, t / .30)) if t < .45 else 1.0
+    pegar(img, sh, cx, cy, k, esc, centro=True)
 
 
 # ------------------------------------------------------------------ piezas fijas de la pantalla
@@ -427,26 +639,60 @@ def _legible(color, lum_min=.62):
 
 
 def sello(img, t, xy, texto="NEGADA", dur=4.0, color=(178, 30, 24), giro=-12, tam=1.0):
-    """sello que se estampa: baja grande, golpea (sacudida) y queda.
-    13-dic-2026 (el usuario, MASTER de wow_16dic: «esos textos grises o verdes rara vez se alcanzan a leer, se pierden con el fondo»):
-    antes era tinta translúcida y gastada SIN fondo; ahora lleva PLACA oscura opaca, borde del color, letra aclarada con contorno negro
-    y sin desgaste sobre la letra → se lee sobre cualquier clip (RGC §R72)."""
+    """[Neon 21-dic-2026] Blasón/sello forjado AAA (adiós rosa pastel): placa oscura teñida del color del sello con degradado radial,
+    marco doble saturado + filete dorado, remaches, texto marfil/oro de máximo contraste (§R72) y sombra proyectada."""
     a = env(t, dur, .08, .4)
     if a <= 0 or xy is None:
         return
     f = fuente("cinzel", int(52 * tam), "Black")
-    tw = texto_ancho(f, texto) + int(64 * tam)
-    th = int(92 * tam)
-    viva = _legible(color)
-    s = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    tw = int(texto_ancho(f, texto) + 84 * tam)
+    th = int(96 * tam)
+    r0, g0, b0 = color[:3]
+    # Borde saturado (nunca blanqueado a rosa chicle) + fondo obsidiana teñido con el color heráldico
+    borde_vivo = (min(255, int(r0 * 1.18 + 18)), min(255, int(g0 * 1.12 + 10)), min(255, int(b0 * 1.10 + 10)))
+    fondo_c = (max(14, int(r0 * .18)), max(10, int(g0 * .15)), max(10, int(b0 * .14)))
+    # Fondo con degradado radial sutil para volumen físico
+    yy, xx = np.mgrid[0:th, 0:tw].astype(np.float32)
+    dist = np.hypot((xx - tw / 2) / max(tw * .55, 1), (yy - th / 2) / max(th * .65, 1))
+    fall = np.clip(1.0 - dist * .75, 0.25, 1.0)[..., None]
+    arr = np.empty((th, tw, 4), dtype=np.uint8)
+    base_rgb = np.array([fondo_c[0] + r0 * .14, fondo_c[1] + g0 * .10, fondo_c[2] + b0 * .10], dtype=np.float32)
+    arr[..., :3] = np.clip(base_rgb * fall, 8, 255).astype(np.uint8)
+    arr[..., 3] = 242
+    mask = Image.new("L", (tw, th), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((2, 2, tw - 3, th - 3), radius=10, fill=255)
+    s = Image.fromarray(arr, "RGBA")
+    s.putalpha(Image.fromarray((np.asarray(mask, dtype=np.float32) * (242.0 / 255.0)).astype(np.uint8)))
     d = ImageDraw.Draw(s)
-    d.rounded_rectangle((3, 3, tw - 4, th - 4), radius=10, fill=(16, 12, 9, 232), outline=viva + (255,), width=int(6 * tam))
-    d.rounded_rectangle((13, 13, tw - 14, th - 14), radius=6, outline=viva + (200,), width=2)
-    d.text(((tw - texto_ancho(f, texto)) / 2, th / 2 - 36 * tam), texto, font=f, fill=viva + (255,),
-           stroke_width=max(2, int(3 * tam)), stroke_fill=(0, 0, 0, 255))
+    d.rounded_rectangle((2, 2, tw - 3, th - 3), radius=10, outline=borde_vivo + (255,), width=max(3, int(5 * tam)))
+    d.rounded_rectangle((10, 10, tw - 11, th - 11), radius=6, outline=(228, 190, 104, 215), width=2)
+    d.line((18, 4, tw - 19, 4), fill=(255, 224, 150, 170), width=1)
+    # Remaches romboidales a izquierda y derecha
+    rm = max(4, int(5 * tam))
+    for rx in (int(22 * tam), tw - int(22 * tam)):
+        cy = th // 2
+        d.polygon([(rx, cy - rm), (rx + rm, cy), (rx, cy + rm), (rx - rm, cy)], fill=(238, 198, 108, 245), outline=(30, 18, 8, 230))
+    # Texto marfil-oro cálido de altísimo contraste sobre fondo oscuro (nunca rosa pastel)
+    txt_col = (255, 242, 212, 255) if (r0 > 130 and g0 < 90) else (255, 232, 164, 255)
+    d.text(((tw - texto_ancho(f, texto)) / 2, th / 2 - 36 * tam), texto, font=f, fill=txt_col,
+           stroke_width=max(2, int(3 * tam)), stroke_fill=(8, 5, 4, 255))
+    # [Neon 21-dic-2026] Ronda 2: barrido de brillo metálico (sheen) que cruza una sola vez tras estampar
+    if 0.22 <= t <= 0.88:
+        sp = (t - 0.22) / 0.66
+        sx = int(-tw * 0.25 + sp * tw * 1.5)
+        bw = max(24, int(tw * 0.14))
+        gl = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(gl)
+        sh_a = int(78 * math.sin(sp * math.pi))
+        gd.polygon([(sx - bw, 0), (sx, 0), (sx - int(th * .45), th), (sx - bw - int(th * .45), th)],
+                   fill=(255, 238, 195, sh_a))
+        gl_a = np.minimum(np.asarray(gl)[..., 3], np.asarray(s)[..., 3])
+        gl.putalpha(Image.fromarray(gl_a))
+        s = Image.alpha_composite(s, gl)
     s = s.rotate(giro, resample=Image.BICUBIC, expand=True)
+    s, _ = sombra(s, r=12, op=.72, dx=0, dy=8)
     k = clamp(t / .18)
-    esc = 2.4 - 1.4 * k ** 2
+    esc = 2.2 - 1.2 * k ** 2
     x, y = xy
     if 0.18 <= t < .4:
         x += math.sin(t * 90) * 4 * (1 - (t - .18) / .22)

@@ -29,10 +29,28 @@ FUNDIDO = {}
 FX = [
     dict(tipo="abre", en=0, dur=.6),
     # ---------------------------------------------------------------- intro (GANCHO: T1 Atlas, la jugada completa)
-    mg(N.marcador("PHI", 15, "NE", 12, "2ND", "0:38", "4TH & GOAL"), ("Fourth and goal from the one", .1),
-       "like he's changing the play|fin", [], "marcador gancho"),
-    mg(N.sello("PHILLY SPECIAL", N.CIAN, x=.25, y=.17, ang=-5, px=130), "This is the Philly Special",
-       ("most famous trick play in football|fin", .6), [], "sello philly special"),
+    # [Neon 21-dic-2026] Ronda 5: Scorebug broadcast CONTINUO (se atenúa limpio en freeze, wipe 0.14s 15->21 + pulso verde-oro en t=22.72s)
+    mg(N.marcador("PHI", 15, "NE", 12, "2ND", "0:38", "4TH & GOAL", p1_nuevo=21, down_nuevo="TOUCHDOWN +6", reloj_nuevo="0:34",
+                  x=.74, y=.068, compacto=True, pulso_en=11.10, dim_rango=(17.20, 21.35), t_cambio=22.52),
+       0.2, 26.80, [], "marcador gancho continuo"),
+    # 3 micro-impactos cinematográficos calibrados (Snap 11.30s, Throw 16.40s, Catch TD 22.72s)
+    dict(tipo="temblor", en=11.30, dur=.20, amp=12),
+    dict(tipo="zoom", en=11.30, dur=.26, cuanto=.035, entra=.06, sale=.16),
+    dict(tipo="temblor", en=16.40, dur=.18, amp=11),
+    dict(tipo="zoom", en=16.40, dur=.24, cuanto=.04, entra=.05, sale=.15),
+    # Bullet-Time congelado (17.4-21.55): barrido láser + HUD con corte mecánico limpio (sin ghosting en 21.5s)
+    mg(N.scan_freeze(N.CIAN, salida=False), 17.35, 17.72, [], "scan freeze in"),
+    dict(tipo="vineta", de=17.40, a=21.60, color=(3, 8, 16), fuerza=.52, entra=.18, sale=.18),
+    mg(N.telemetria("FREEZE · TRICK PLAY", "#88 TE BURTON  TO  #9 QB FOLES", "OPEN WINDOW · 0 DEFENDERS NEARBY"),
+       17.65, 21.32, [], "telemetria freeze"),
+    mg(N.scan_freeze((255, 206, 68), salida=True), 21.52, 21.86, [], "scan freeze out"),
+    dict(tipo="zoom", en=21.58, dur=.28, cuanto=.048, entra=.05, sale=.18),
+    # Clímax Catch + Touchdown (22.72s): flare anamórfico 100% suave (cero línea dura) + micro-shake + zoom-punch + banner sincronizado
+    dict(tipo="temblor", en=22.72, dur=.28, amp=18),
+    dict(tipo="zoom", en=22.72, dur=.36, cuanto=.060, entra=.06, sale=.24),
+    mg(N.flare_td(cx=.49, cy=.50), 22.66, 23.06, [], "flare catch td"),
+    mg(N.banner_jugada("PHILLY SPECIAL", "4TH & GOAL · 0:34 2ND QTR · SUPER BOWL LII"), "This is the Philly Special",
+       ("most famous trick play in football|fin", .6), [], "banner philly special"),
     mg(N.rotulo("Rebuilt in 3D", "player by player"), "Today we're rebuilding it in 3D", ("New England lost it|fin", .4), [],
        "rotulo rebuilt"),
     # ---------------------------------------------------------------- contexto

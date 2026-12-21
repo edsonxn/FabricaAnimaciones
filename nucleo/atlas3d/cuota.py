@@ -16,8 +16,25 @@ import sys
 # alias: (máx. % del video con Atlas, el Atlas termina antes de este % de la duración)
 LIMITES = {
     "cronicas_cod": (10, 30),   # Expediente 141: el Atlas casi no encaja con el canal → 10 % y solo al inicio
+    # Mapped in Blocks (15-dic-2026, el usuario: «mínimo el 50 % del video tiene que ser de tomas Atlas 3D»): el voxel
+    # ES el canal → sin techo y sin corte final (el piso de 50 % no cabe en el primer 70 %)
+    "mapped_in_blocks": (100, 100),
+    # Snap Theory (20-dic-2026, CLAUDE.md §C14): NFL sin metraje → las jugadas recreadas con el kit SON el video: 3D ≥ 50 %
+    "snap_theory": (100, 100),
 }
 DEFECTO = (30, 70)              # Warcraft, Tamriel, Radio Yermo, Runa Caída y cualquier canal con el kit
+# PISO (13-dic-2026, el usuario: «en el último video de Warcraft no llegamos ni al 10 %»; medido: wow_16dic 4 %,
+# wow_raros_20_50 1 %, wow_oro_60 9 %): mínimo % del video con Atlas en los canales del kit. Por debajo = ERROR.
+# Canal del kit sin ninguna toma = ERROR. Expediente 141 sin piso (el usuario 9-dic: «no encaja mucho con el Atlas»).
+PISO = {
+    "cronicas_warcraft": 20,
+    "cronicas_tamriel": 20,
+    "radio_yermo": 20,
+    "runa_caida": 20,
+    "cronicas_cod": 0,
+    "snap_theory": 50,          # 20-dic-2026 (§C14)
+    "mapped_in_blocks": 50,     # 15-dic-2026, el usuario (reemplaza el «35 %, nunca < 30 %» que dijo minutos antes)
+}
 GANCHO_S = 60                   # al menos una toma Atlas dentro del primer minuto: es el gancho
 FRENTE = (35, 60)               # ≥ 60 % de los segundos de Atlas dentro del primer 35 % del video
 
@@ -46,7 +63,12 @@ def tomas(carpeta):
 def revisar(carpeta):
     """[(nivel, texto)] con nivel ERROR / AVISO / OK. Lista vacía si el video no usa el kit."""
     ts = tomas(carpeta)
+    al = canal(carpeta)
+    piso = PISO.get(al, 0)
     if not ts:
+        if piso:
+            return [("ERROR", f"canal {al}: el video no tiene NINGUNA toma Atlas (atlas/tomas/_lista.json) y el piso es "
+                              f"{piso} % del video, cargado al inicio (RGC §R64)")]
         return []
     tl = None
     try:
@@ -56,15 +78,19 @@ def revisar(carpeta):
     total = float((tl or {}).get("total") or 0)
     if total <= 0:
         return [("AVISO", "sin timeline.json: no puedo medir la cuota del Atlas (corre `tiempo`)")]
-    al = canal(carpeta)
     tope, corte = LIMITES.get(al, DEFECTO)
     seg = sum(b - a for _, a, b in ts)
     pct = 100 * seg / total
     lim = corte / 100 * total
     out = []
-    nota = f"canal {al or '?'}: máx. {tope} % y nada después del {corte} % ({lim // 60:.0f}:{lim % 60:04.1f})"
+    rango = f"{piso}-{tope} %" if piso else f"máx. {tope} %"
+    nota = f"canal {al or '?'}: {rango} y nada después del {corte} % ({lim // 60:.0f}:{lim % 60:04.1f})"
     if pct > tope + 0.5:
         out.append(("ERROR", f"Atlas = {seg:.0f} s = {pct:.0f} % del video (> {tope} %); {nota}"))
+    elif piso and pct < piso - 0.5:
+        falta = piso / 100 * total - seg
+        out.append(("ERROR", f"Atlas = {seg:.0f} s = {pct:.0f} % del video (< piso {piso} %): faltan ≈ {falta:.0f} s "
+                             f"de tomas, en el primer 35 % del video; {nota}"))
     else:
         out.append(("OK", f"Atlas = {seg:.0f} s = {pct:.0f} % del video; {nota}"))
     tarde = [(n, a, b) for n, a, b in ts if b > lim + 0.5]

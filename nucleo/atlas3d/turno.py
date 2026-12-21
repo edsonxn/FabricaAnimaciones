@@ -28,6 +28,11 @@ de turno.py viejos que se formaron antes de estos cambios y lo que se lance sin 
 = {"<video>": {"hasta": "<ISO>", "motivo": "…"}}. Mientras no venza `hasta`, los turnos de ese video van delante de
 todos los demás en la fila (entre prioritarios, orden de llegada) y el guardián le da la GPU a él. No mata ni interrumpe
 lo que ya corre: solo ordena lo que espera. Los turno.py viejos no lo leen; si uno arranca a la vez, el guardián lo congela.
+16-dic-2026, TOPE DE MEMORIA (Windows se colgó a las 09:49: un python hijo de un turno — hud.py tras el render de T2_fiel de
+er_bayle — llegó a 62 GB de memoria virtual en ~2 min; Windows se quedó sin memoria comprometida, adb, dwm, Defender y la
+GPU dejaron de arrancar y la PC se reinició sola): el comando corre vigilado. Si un proceso de SU árbol pasa de
+FAB_TOPE_MEM_GB (24 por defecto) de memoria privada, o la memoria comprometida libre del sistema baja de 6 GB y el mayor
+del árbol pasa de 6 GB, se mata ESE árbol (solo lo propio) y el turno sale con código 137 y «MATADO POR MEMORIA».
 """
 import collections
 import json
@@ -51,6 +56,67 @@ ESPERA_S = 30                                              # cada cuánto revisa
 COLA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "datos", "maquina", "cola")
 _ESTADO = os.path.join(COLA, f"turno_{os.getpid()}.json")
 PRIORIDAD = os.path.join(os.path.dirname(COLA), "prioridad.json")
+
+
+def _commit_libre_gb():
+    """memoria comprometida libre del sistema (RAM + archivo de paginación) en GB; None si no se puede leer."""
+    try:
+        import ctypes
+
+        class _M(ctypes.Structure):
+            _fields_ = [("dwLength", ctypes.c_ulong), ("dwMemoryLoad", ctypes.c_ulong), ("ullTotalPhys", ctypes.c_ulonglong),
+                        ("ullAvailPhys", ctypes.c_ulonglong), ("ullTotalPageFile", ctypes.c_ulonglong),
+                        ("ullAvailPageFile", ctypes.c_ulonglong), ("ullTotalVirtual", ctypes.c_ulonglong),
+                        ("ullAvailVirtual", ctypes.c_ulonglong), ("ullAvailExtendedVirtual", ctypes.c_ulonglong)]
+        m = _M(); m.dwLength = ctypes.sizeof(_M)
+        ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m))
+        return m.ullAvailPageFile / 2 ** 30
+    except Exception:                                    # noqa: BLE001
+        return None
+
+
+def _correr_vigilado(cmd):
+    """subprocess.run(cmd, shell=True) con TOPE DE MEMORIA (16-dic): mata solo su propio árbol si se dispara."""
+    try:
+        import psutil
+    except ImportError:
+        return subprocess.run(cmd, shell=True)
+    tope = float(os.environ.get("FAB_TOPE_MEM_GB", "24"))
+    pr = subprocess.Popen(cmd, shell=True)
+    raiz = psutil.Process(pr.pid)
+    while pr.poll() is None:
+        time.sleep(2)
+        try:
+            arbol = [raiz] + raiz.children(recursive=True)
+        except psutil.Error:
+            continue
+        uso = []
+        for q in arbol:
+            try:
+                mi = q.memory_info()
+                uso.append((getattr(mi, "private", 0) or mi.vms, q))
+            except psutil.Error:
+                pass
+        if not uso:
+            continue
+        gb, mayor = max(uso, key=lambda x: x[0])
+        gb /= 2 ** 30
+        libre = _commit_libre_gb()
+        if gb > tope or (libre is not None and libre < 6 and gb > 6):
+            try:
+                nombre = " ".join(mayor.cmdline())[:160]
+            except psutil.Error:
+                nombre = "?"
+            print(f"MATADO POR MEMORIA {time.strftime('%H:%M:%S')}: {gb:.1f} GB (tope {tope:g}; libre del sistema "
+                  f"{'?' if libre is None else f'{libre:.1f}'} GB) · {nombre}", flush=True)
+            for q in reversed(arbol):
+                try:
+                    q.kill()
+                except psutil.Error:
+                    pass
+            pr.wait()
+            return subprocess.CompletedProcess(cmd, 137)
+    return subprocess.CompletedProcess(cmd, pr.returncode)
 
 
 def prioritarios():
@@ -299,7 +365,7 @@ if __name__ == "__main__":
             t0 = time.time()
             anotar(estado="corriendo", desde=t0, espero_s=round(t0 - anotar.d["desde_espera"], 1))
             print(">>", time.strftime("%H:%M:%S"), cmd, flush=True)
-            r = subprocess.run(cmd, shell=True)
+            r = _correr_vigilado(cmd)
             anotar(hechos=anotar.d["hechos"] + [dict(i=i, ini=t0, fin=time.time(), rc=r.returncode)])
             if r.returncode:
                 print("FALLÓ", r.returncode, cmd, flush=True)

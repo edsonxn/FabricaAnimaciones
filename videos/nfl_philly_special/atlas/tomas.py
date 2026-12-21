@@ -67,10 +67,11 @@ def reparto():
                              [SNAP + 1.15, "pitch", {"dur": .4}], [SNAP + 1.6, "corre"]],
                       mira=[[-9, 90], [SNAP + .6, None]], piel="#7a4e33"))
     # Burton: en el bunch, detrás de Torrey Smith [F5][F7]; reversa por detrás de la formación hacia la derecha, recibe en la NE 8 [F8]
+    # [Neon 21-dic-2026] Ronda 3: mayor separación en el pitch (2.4 yd detrás de Clement) para que el vuelo del balón se lea limpio
     js.append(jugador("te2", "PHI", 88, "Burton", "TE",
-                      [[0, 47.0, -7.4], [SNAP, 47.0, -7.4], [SNAP + .7, 44.7, -5.6], [SNAP + 1.4, 42.4, -2.7], [SNAP + 1.9, 41.9, .6],
+                      [[0, 47.0, -7.4], [SNAP, 47.0, -7.4], [SNAP + .7, 43.9, -6.2], [SNAP + 1.45, 41.1, -2.0], [SNAP + 1.95, 41.3, 1.0],
                        [REL - .3, 42.1, 3.6], [REL, 42.3, 4.2], [REL + .6, 42.6, 4.6], [FIN, 42.8, 4.8]],
-                      poses=[[-9, "stance2"], [SNAP + .05, "corre"], [SNAP + 1.32, "recibe", {"dur": .3, "mezcla": .15}], [SNAP + 1.5, "corre"],
+                      poses=[[-9, "stance2"], [SNAP + .05, "corre"], [SNAP + 1.38, "recibe", {"dur": .3, "mezcla": .15}], [SNAP + 1.58, "corre"],
                              [REL - .55, "lanza", {"dur": 1.1}], [REL + .9, "erguido"]],
                       mira=[[-9, 90], [SNAP + .05, None], [REL - .5, [51.0, 9.9]], [REL + .9, None]], piel="#7a4e33"))
     # Torrey Smith (punta del bunch, en la línea): se cuela detrás de la cobertura, 2.ª lectura [F7]
@@ -110,12 +111,12 @@ def reparto():
     js.append(jugador("s3", "NE", 30, "Harmon", "DB", [[0, 53.0, 7.6], [SNAP, 53.0, 7.6], [SNAP + 1.2, 52.0, 6.0], [REL, 50.6, 3.0], [FIN, 48.5, 3.5]],
                       poses=[[-9, "listo"], [SNAP, "corre"]], mira=[[-9, -90], [SNAP, None]], piel="#e0b896"))
 
-    # balón: en manos de Kelce → snap directo a Clement → entrega/pitch a Burton → pase a Foles
+    # balón: en manos de Kelce → snap directo a Clement → pitch legible en vuelo corto a Burton → pase a Foles [Neon Ronda 3]
     balon = [dict(t0=-9, t1=SNAP, de="c", mano="dos"),
-             dict(t0=SNAP, t1=SNAP + .42, de="c", a="rb", alto=.35, espiral=True, manoDe="dos", manoA="dos"),
-             dict(t0=SNAP + .42, t1=SNAP + 1.3, de="rb", mano="dos"),
-             dict(t0=SNAP + 1.3, t1=SNAP + 1.45, de="rb", a="te2", alto=.12, espiral=False, manoDe="R", manoA="dos"),
-             dict(t0=SNAP + 1.45, t1=REL, de="te2", mano="R"),
+             dict(t0=SNAP, t1=SNAP + .42, de="c", a="rb", alto=.42, espiral=True, manoDe="dos", manoA="dos"),
+             dict(t0=SNAP + .42, t1=SNAP + 1.22, de="rb", mano="dos"),
+             dict(t0=SNAP + 1.22, t1=SNAP + 1.54, de="rb", a="te2", alto=.58, espiral=False, manoDe="R", manoA="dos"),
+             dict(t0=SNAP + 1.54, t1=REL, de="te2", mano="R"),
              dict(t0=REL, t1=ATRAPA, de="te2", a="qb", alto=1.6, espiral=True, manoDe="R", manoA="dos"),
              dict(t0=ATRAPA, t1=99, de="qb", mano="dos")]
     return js, balon
@@ -134,36 +135,84 @@ def luz_dia(T, sat=1.1, desenfoque=3.0):
              desenfoque=desenfoque, focoRango=.14, sombra={"min": 6}, bloom=.6)
 
 
+def estadio_cinematico(**kw):
+    """[Neon 21-dic-2026] U.S. Bank Stadium Nocturno Cinemático (Super Bowl LII / Prime Vision): pasto 3D con franjas de alto contraste,
+    LEDs perimetrales animados, focos cenitales volumétricos, flashes del público y utilería 3D de banda."""
+    return Toma.estadio(cinematico=True, zonas=dict(der=dict(color="#0a1f3d", color2="rgba(200,16,46,.09)"),
+                                                    izq=dict(color="#003d44", color2="rgba(165,172,175,.08)")),
+                        publico=dict(densidad=.95, flashes=True), **kw)
+
+
+def luz_cinematica(T, sat=1.18, desenfoque=3.2, bloom=0.30, focoRango=.13):
+    """[Neon 21-dic-2026] Ronda 5: Iluminación dramática nocturna Super Bowl + DoF cinematográfica real."""
+    T.E["sol"] = [-46.0, 54.0, 36.0]
+    T.escena(ambientacion=dict(ao=.88, bruma=.04, brumaColor="#09111e", tinte=[1.02, 1.0, .98], sat=sat, contraste=1.18, vineta=.28),
+             desenfoque=desenfoque, focoRango=focoRango, sombra={"min": 6}, bloom=bloom)
+
+
 def T1():
+    # [Neon 21-dic-2026] Ronda 5: AAA Super Bowl (Jumbotron en cuadro, Bullet-Time Prime Vision con cota 3D, balón limpio, DoF, pirotecnia TD)
     T = Toma("T1_philly", 0, 42.5)
     js, balon = reparto()
-    # RELOJ (escena → jugada), atado a la voz (timeline.json, escena intro):
-    #  5,9 «walks away… waving his arms» = Foles camina · 11,3 «the ball goes to the running back» = SNAP · 16,2 «the tight end
-    #  throws it» = REL · 17,4-21,6 «To the quarterback. Nobody is anywhere near him.» = CONGELADO con giro alrededor de Foles ·
-    #  ~22,9 atrapa · 26,9 REBOBINA a la formación · 27,2-34,9 «player by player» = marcas O/X una a una · 35-42,5 rutas y la X naranja
-    PAUSA = REL + .25                                # balón en el aire, a medio camino
-    reloj = [[0, 0], [5.9, .5], [11.3, SNAP], [16.4, REL], [17.4, PAUSA], [21.6, PAUSA], [22.9, ATRAPA], [26.9, 10.6],
+    PAUSA = REL + .25                                # balón en el aire, a medio camino (u = 0.278)
+    # Speed-ramp energético al salir del freeze (21.55 -> 22.72 catch exacto)
+    reloj = [[0, 0], [5.9, .5], [11.3, SNAP], [16.4, REL], [17.4, PAUSA], [21.55, PAUSA], [22.72, ATRAPA], [26.9, 10.6],
              [28.0, .25], [42.5, .25]]
-    T.capa(estadio_dia())
-    T.capa(dict(tipo="jugadores_nfl", modelo=MODELO_JUGADOR, equipos=EQ, jugadores=js, balon=balon, reloj=reloj))
+    # Luz teatral en Bullet-Time (baja a 0.34 para resaltar spotlight sobre Foles y balón hero) y estalla en el TD (22.72)
+    luz_estadio = [[0, 1.0], [17.1, 1.0], [17.5, .34], [21.5, .34], [22.0, 1.05], [22.72, 1.22], [25.5, 1.08], [42.5, 1.0]]
+    T.capa(estadio_cinematico(luz=luz_estadio, tdEn=22.72))
+    T.capa(dict(tipo="jugadores_nfl", modelo=MODELO_JUGADOR, equipos=EQ, jugadores=js, balon=balon, reloj=reloj, estelaColor="#ffd25a"))
+    # [Neon 21-dic-2026] Ronda 6: Confeti 3D en 3 profundidades (estadio + primer plano grande con bokeh cerca de cámara)
+    T.capa(dict(tipo="utileria_nfl", items=[
+        dict(tipo="confeti", centro=[51.5, .6, 9.5], radio=12, alto=13, n=2200, colores=["#00e6a8", "#ffd24a", "#ffffff", "#29d3ff"], t0=22.70, caida=2.7),
+        dict(tipo="confeti", centro=[47.5, 1.5, 11.2], radio=6.5, alto=8.5, n=420, escala=2.1, colores=["#00e6a8", "#ffd24a", "#ffffff"], t0=22.72, caida=3.3, semilla=77)
+    ]))
 
     # Foles congelado (t de jugada PAUSA) ≈ (49,95, 8,4): objetivo de la órbita
     FX, FZ = 50.25, 9.1
-    of = ["lt", "lg", "c", "rg", "rt", "qb", "rb", "te1", "wr1", "te2", "wr2"]     # «player by player»: línea → backfield → bunch → Jeffery
+    of = ["lt", "lg", "c", "rg", "rt", "qb", "rb", "te1", "wr1", "te2", "wr2"]
     de = ["de1", "dt1", "dt2", "de2", "lb1", "lb2", "cb1", "cb2", "s1", "s2", "s3"]
-    # ---------------- HOLOGRAMA (tiempos de ESCENA; cada pieza sobre su frase)
-    it = [dict(tipo="zona", sigue="qb", r=1.3, t0=5.9, t1=10.9, color=CIAN),                                   # «walks away»
-          dict(tipo="zona", sigue="c", r=1.1, t0=11.1, t1=12.8, color=CIAN), dict(tipo="zona", sigue="rb", r=1.1, t0=11.2, t1=12.8, color=CIAN),  # el snap
-          dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 · QB", t0=6.3, t1=10.9, color=CIAN),
-           dict(tipo="etiqueta", sigue="rb", titulo="COREY CLEMENT", sub="#30 · RB", t0=11.6, t1=13.4, color=CIAN, alto=.11),
-           dict(tipo="etiqueta", sigue="te2", titulo="TREY BURTON", sub="#88 · TE", t0=13.6, t1=16.9, color=CIAN, alto=.11)]
-    # congelado: las X de la defensa, la zona VACÍA alrededor de Foles, el arco del pase y Van Noy que mira a Burton
-    it += [dict(tipo="marca", sigue=i, simbolo="X", t0=17.7 + k * .06, t1=21.8) for k, i in enumerate(de)]
-    it += [dict(tipo="zona", sigue="qb", r=2.4, t0=18.3, t1=22.7, color=CIAN),
-           dict(tipo="arco", de=[42.4, 2.0, 4.2], a=[51.0, 1.25, 9.9], alto=1.6, t0=17.8, dur=.8, t1=22.5, color="#e9fbff"),
-           dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 · QB", t0=18.4, t1=23.6, color=CIAN),
-           dict(tipo="lectura", de="lb1", a="te2", t0=19.6, t1=21.7, color=NARANJA)]
-    it += [dict(tipo="chispas", sigue="qb", t0=22.92, color=CIAN, n=120)]
+    # ---------------- HOLOGRAMA (tiempos de ESCENA; narrativa táctica continua sin segundos muertos)
+    it = [
+        # Línea de golpeo (LOS) cian + Línea de gol dorada pulsante
+        dict(tipo="ruta", puntos=[[LOS, -26.5], [LOS, 26.5]], t0=0.4, dur=.8, t1=16.8, color=CIAN, ancho=.20, flecha=False),
+        dict(tipo="ruta", puntos=[[50.1, -26.5], [50.1, 26.5]], t0=0.6, dur=.8, t1=25.5, color="#ffd24a", ancho=.28, flecha=False, op=[[0.6, .85], [22.72, 1.0], [25.5, .3]]),
+        # Pre-snap y snap (ondas de choque limpias)
+        dict(tipo="zona", sigue="qb", r=1.5, t0=5.9, t1=10.8, color=CIAN, cil=False),
+        dict(tipo="zona", sigue="c", r=1.2, t0=11.1, t1=12.6, color=CIAN, cil=False),
+        dict(tipo="zona", sigue="rb", r=1.4, t0=11.2, t1=13.4, color=CIAN, cil=False),
+        dict(tipo="onda", x=45.0, z=0.0, t0=11.3, t1=12.6, color=CIAN, radio=16, op=[[11.3, .85], [12.5, 0]]),
+        # Reversa / Handoff en t=13.55s: pulso dorado limpio (sin puntos amarillos artificiales flotando)
+        dict(tipo="onda", x=42.8, z=-2.9, t0=13.55, t1=14.7, color="#ffd24a", radio=14, op=[[13.55, .9], [14.6, 0]]),
+        # Narrativa táctica continua 11.7-17.4s (radar AAA + lock-on a Foles + defensa engañada)
+        dict(tipo="ruta", sigue="rb", de=SNAP + .4, a=SNAP + 1.8, t0=11.7, dur=1.4, t1=16.8, color=CIAN, ancho=.28),
+        dict(tipo="ruta", sigue="te2", de=SNAP, a=REL, t0=13.6, dur=2.6, t1=17.3, color="#ffd24a", ancho=.32),
+        dict(tipo="ruta", sigue="qb", de=SNAP + .55, a=ATRAPA, t0=13.9, dur=2.7, t1=22.4, color="#00f0b5", ancho=.38),
+        dict(tipo="cono", sigue="te2", radio=16.5, angulo=44, dir=[[13.8, -110], [15.0, -48], [16.4, -36]], t0=14.0, t1=17.4, color="#ffd24a"),
+        dict(tipo="lectura", de="te2", a="qb", t0=15.4, t1=17.4, color="#00f0b5"),
+        dict(tipo="ruta", sigue="lb2", de=SNAP, a=SNAP + 1.8, t0=13.5, dur=1.1, t1=17.5, color="#ff4d24", ancho=.32),
+        dict(tipo="ruta", sigue="s1", de=SNAP, a=SNAP + 1.8, t0=13.9, dur=1.1, t1=17.5, color="#ff4d24", ancho=.30),
+        dict(tipo="ruta", sigue="lb1", de=SNAP, a=SNAP + 1.6, t0=14.2, dur=1.0, t1=17.5, color="#ff4d24", ancho=.32),
+        # Tarjetas AR compactas con cortes mecánicos limpios (sin ghosting en 13.5s)
+        dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 QB · FAKE AUDIBLE", t0=6.3, t1=10.6, color=CIAN, alto=.095),
+        dict(tipo="etiqueta", sigue="rb", titulo="COREY CLEMENT", sub="#30 RB · DIRECT SNAP", t0=11.55, t1=13.15, color=CIAN, alto=.095),
+        dict(tipo="etiqueta", sigue="te2", titulo="TREY BURTON", sub="#88 TE · REVERSE PASS", t0=13.8, t1=16.8, color="#ffd24a", alto=.095),
+    ]
+    # Bullet-Time Prime Vision (17.4-21.55s): balón SIEMPRE en cuadro, anillos helicoidales, 1.2s AIR sin choque con NICK FOLES, cota láser a #53
+    it += [dict(tipo="foco", sigue="qb", t0=17.4, t1=22.0, color="#b8f4ff", rTop=.75, rBot=4.2, luzK=16.5)]
+    it += [dict(tipo="marca", sigue=i, simbolo="X", color="#ff4d24", t0=17.6 + k * .04, t1=21.5) for k, i in enumerate(de)]
+    it += [dict(tipo="zona", sigue="qb", r=3.1, t0=17.7, t1=22.5, color=CIAN, altoCil=1.05),
+           dict(tipo="arco", de=[42.3, 1.35, 4.2], a=[51.0, 1.35, 9.9], alto=1.6, t0=17.5, dur=.70, t1=22.4, color="#ffb830", colorCore="#fff9e0", gapU=0.278, gapR=0.088, espiralU=0.278, tag="1.2s AIR · 18 MPH", tagU=0.21, tagT1=21.35),
+           dict(tipo="medida", de="lb1", a="qb", t0=18.0, t1=21.45, color="#00f0b5", texto="4.5 YDS SEPARATION"),
+           dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 QB · WIDE OPEN", t0=18.0, t1=20.0, color=CIAN, alto=.090, sube=.62),
+           dict(tipo="lectura", de="lb1", a="te2", t0=19.0, t1=21.45, color="#ff4d24")]
+    # Clímax Touchdown (22.72-25.5s): endzone integrada + chorros de luz + doble onda + chispas GRANDES hacia arriba (cero ruido detrás de #9)
+    it += [dict(tipo="endzone_td", t0=22.72, t1=26.2, z=5.2),
+           dict(tipo="pilares_td", t0=22.72, t1=26.2, colores=["#00e6a8", "#ffd24a"]),
+           dict(tipo="onda", x=51.0, z=9.9, t0=22.72, t1=24.8, color="#ffd24a", radio=28, op=[[22.72, .95], [24.7, 0]]),
+           dict(tipo="onda", x=51.0, z=9.9, t0=22.92, t1=25.2, color="#00e6a8", radio=34, op=[[22.92, .85], [25.1, 0]]),
+           dict(tipo="chispas", x=51.0, y=1.8, z=9.9, t0=22.74, color="#ffd24a", n=48, tam=.44, semilla=11, sinFlash=True),
+           dict(tipo="chispas", x=51.0, y=1.9, z=9.9, t0=22.78, color="#00e6a8", n=38, tam=.40, semilla=23, sinFlash=True)]
     # «player by player»: la formación rebobinada se marca jugador a jugador, luego la defensa
     it += [dict(tipo="marca", sigue=i, simbolo="O", t0=28.4 + k * .42, t1=42.4) for k, i in enumerate(of)]
     it += [dict(tipo="marca", sigue=i, simbolo="X", t0=33.2 + k * .1, t1=42.4) for k, i in enumerate(de)]
@@ -177,27 +226,25 @@ def T1():
     it += [dict(tipo="onda", x=52.0, z=0.0, t0=40.0, t1=42.5, color=NARANJA, radio=45, op=[[40.0, .9], [42.5, .2]])]
     T.capa(dict(tipo="holo_nfl", items=it))
 
-    luz_dia(T, sat=[[0, 1.12], [17.2, 1.12], [17.6, .9], [21.6, .9], [22.1, 1.12], [26.9, 1.12], [28.0, .95]],
-            desenfoque=[[0, 4.5], [16.8, 4.5], [17.8, 8.0], [26.4, 8.0], [28.0, 3.8]])
-    # ---------------- CÁMARA
-    # A (0-11,3): desde la zona de anotación, a ras entre los postes; se acerca a Foles que camina agitando los brazos
-    # (objetivo bajo, y .4: los jugadores quedan arriba del 15 % inferior, donde va la barra de marcador del director)
-    T.cam(0.0, x=49.0, z=3.4, y=1.0, dist=24.0, incl=37, giro=30, fov=38)           # desde la banda z+: los postes quedan fuera
-    T.cam(5.6, x=46.0, z=1.2, y=.9, dist=16.5, incl=24, giro=-40, fov=38)          # rodea por detrás de la ofensiva
-    T.cam(9.0, x=46.4, z=-1.0, y=1.0, dist=21.5, incl=32, giro=-125, fov=38)         # detrás de la ofensiva: nadie tapa abajo
-    # B (11,3-16,4): snap → reversa: sube a 3/4 desde el lado z− siguiendo el balón
-    T.cam(12.2, x=45.0, z=-3.2, y=1.0, dist=23.0, incl=31, giro=-218, fov=36)
-    T.cam(14.4, x=43.8, z=-1.5, y=1.0, dist=22.0, incl=29, giro=-200, fov=36)
-    T.cam(16.4, x=45.2, z=2.6, y=1.0, dist=22.0, incl=28, giro=-184, fov=36)
-    # C (17,4-21,6): CONGELADO: el objetivo se va a Foles y lo rodea (≈ 160°), de z− a z+
-    T.cam(17.6, x=46.4, z=6.4, y=1.0, dist=20.0, incl=27, giro=-162, fov=36)
-    T.cam(19.6, x=FX - 1.5, z=FZ - .8, y=1.0, dist=15.0, incl=27, giro=-98, fov=36)
-    T.cam(21.6, x=FX, z=FZ, y=1.1, dist=11.5, incl=16, giro=-15, fov=36)
-    # D (21,6-26,9): atrapa y TD; se aleja para ver la celebración
-    T.cam(23.2, x=51.0, z=9.9, y=1.2, dist=9.5, incl=13, giro=-40, fov=36)
+    luz_cinematica(T, sat=[[0, 1.18], [17.2, 1.18], [17.6, .74], [21.55, .74], [22.0, 1.26], [26.9, 1.22], [28.0, 1.05]],
+                   desenfoque=[[0, 3.8], [16.8, 3.8], [17.7, 8.0], [21.55, 8.0], [22.72, 6.4], [26.4, 4.8], [28.0, 3.2]], bloom=0.30, focoRango=.12)
+    # ---------------- CÁMARA (Ronda 6: estadio/LEDs/god rays visibles desde t=10.0s, balón SIEMPRE en cuadro en freeze, Jumbotron íntegro en TD)
+    T.cam(0.0, x=49.0, z=3.4, y=1.0, dist=24.0, incl=37, giro=30, fov=38)
+    T.cam(5.6, x=46.0, z=1.2, y=.9, dist=16.5, incl=24, giro=-40, fov=38)
+    T.cam(9.6, x=46.8, z=-0.6, y=1.45, dist=20.2, incl=18, giro=-132, fov=38)
+    # B (11,3-16,4): push-in en el snap + estadio nocturno con LEDs, palcos y haces visibles desde el segundo 10
+    T.cam(11.4, x=45.6, z=-1.4, y=1.45, dist=18.2, incl=17, giro=-195, fov=37)
+    T.cam(14.4, x=44.8, z=-0.2, y=1.45, dist=17.4, incl=16, giro=-188, fov=37)
+    T.cam(16.4, x=46.6, z=3.8, y=1.50, dist=16.5, incl=15, giro=-168, fov=36)
+    # C (17,4-21,55): BULLET-TIME Matrix — órbita centrada en el punto medio BALÓN↔FOLES (balón en tercio izq., #9 en tercio der., NUNCA sale de cuadro)
+    T.cam(17.6, x=46.8, z=6.6, y=1.60, dist=16.8, incl=15, giro=-148, fov=36)
+    T.cam(19.6, x=47.5, z=7.5, y=1.70, dist=14.4, incl=13, giro=-96, fov=36)
+    T.cam(21.55, x=48.1, z=7.9, y=1.75, dist=13.4, incl=12, giro=-56, fov=36)
+    # D (21,55-26,9): Snap-back push-in al catch (22.72) + hero shot del TD con Jumbotron COMPLETO y pirotecnia detrás del poste
+    T.cam(22.72, x=51.4, z=9.4, y=2.15, dist=10.6, incl=9, giro=-12, fov=38)
+    T.cam(25.0, x=52.6, z=8.2, y=2.20, dist=11.8, incl=12, giro=36, fov=38)
     T.cam(26.6, x=48.5, z=5.0, y=1.0, dist=22.0, incl=30, giro=-25, fov=36)
-    # E (26,9-42,5): rebobina y se va DETRÁS de la ofensiva, alto (vista «all-22» de pizarra): los postes quedan al fondo, no
-    # delante; gira despacio hacia la banda z− mientras se marca jugador a jugador
+    # E (26,9-42,5): vista alta all-22
     T.cam(28.4, x=50.4, z=1.5, y=1.0, dist=29.0, incl=67, giro=-68, fov=40)
     T.cam(33.0, x=50.0, z=1.5, y=1.0, dist=28.0, incl=69, giro=-92, fov=40)
     T.cam(37.5, x=47.2, z=2.0, y=1.0, dist=28.0, incl=46, giro=-118, fov=36)

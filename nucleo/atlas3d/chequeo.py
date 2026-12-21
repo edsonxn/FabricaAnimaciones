@@ -120,7 +120,7 @@ SIM_TIPOS, SIM_CAM = 0.85, 0.80      # composición casi igual → AVISO
 SIM_3D = 0.70                        # misma forma 3D (comparten tipo 3D grande) → ERROR
 PASO = 0.1                           # s entre muestras
 TIPOS_3D = ("corte", "diorama", "mundo", "relieve", "losa_alta")
-META = {"tipo", "nota", "notas", "motivo", "comentario", "estrella"}   # claves de documentación (también las que empiezan por «_»)
+META = {"tipo", "nota", "notas", "motivo", "comentario", "estrella", "poseJuego"}   # claves de documentación (también las que empiezan por «_»)
 # lo que NO entra en la firma de una pieza ★ (posición, orientación, tiempos): misma firma = la misma pieza configurada igual
 NO_FIRMA = META | {"t0", "t1", "abre", "dur", "u", "v", "x", "y", "z", "giro", "semilla", "fase", "ancla", "centro", "de",
                    "a", "cada", "retraso"}
@@ -353,9 +353,12 @@ def ch_parametros(toma, kit):
         s = difflib.get_close_matches(k, sorted(conocidas), n=1, cutoff=.75)
         return s[0] if s else None
 
+    de_modulos = _tipos_modulos(toma.d.get("modulos"))
     for i, c in enumerate(toma.capas):
         tipo = c.get("tipo")
         t0 = c.get("t0") if _num(c.get("t0")) else None
+        if tipo in de_modulos:
+            continue                                      # capa de un módulo propio (E.modulos, p. ej. Kit NFL): sus parámetros los lee él
         if tipo not in kit.params:
             s = sugerir(str(tipo), kit.params)
             toma.msg("ERROR", t0, f"capa #{i} tipo «{tipo}» desconocido: atlas.js la IGNORA"
@@ -384,6 +387,19 @@ def ch_parametros(toma, kit):
             s = difflib.get_close_matches(k, sorted(kit.camara), n=1, cutoff=.75)
             toma.msg("ERROR" if s else "AVISO", q.get("t") if _num(q.get("t")) else None,
                      f"clave de cámara «{k}» que camaraEn no lee" + (f" (¿«{s[0]}»?)" if s else ""))
+
+
+def _tipos_modulos(urls):
+    """tipos de capa que registran los módulos de E.modulos (`export function registrar` → `return { tipo: fn, … }`)."""
+    tipos = set()
+    for u in urls or []:
+        f = _resolver(u)
+        if not f or not os.path.exists(f):
+            continue
+        m = re.search(r"export\s+function\s+registrar[\s\S]*?return\s*\{([^}]*)\}", open(f, encoding="utf-8").read())
+        if m:
+            tipos |= set(re.findall(r"(\w+)\s*:", m.group(1)))
+    return tipos
 
 
 def _resolver(ruta):
@@ -543,7 +559,12 @@ def ch_camara(toma):
     gir = [((camara_en(toma.cam, t, curva)["giro"] + 180) % 360) - 180 for t in toma.muestras]
     gk = [((q["giro"] + 180) % 360) - 180 for q in toma.cam if _num(q.get("giro"))]
     peor = max([abs(g) for g in gir + gk] or [0])
-    if peor > GIRO_MAX:                                   # U20 / RGC §R59 (8-dic-2026)
+    # 20-dic-2026 (gaia_arenas_jugadas): una toma que NACE de un cuadro del juego (`poseJuego`: true, la cámara abre y cierra
+    # con la pose resuelta de la captura) y no lleva papel (`mapa`) no tiene «norte arriba» que respetar: el giro lo manda el juego
+    exenta = toma.d.get("poseJuego") is True and "mapa" not in toma.tipos
+    if peor > GIRO_MAX and exenta:
+        toma.msg("AVISO", None, f"giro {peor:.0f}° permitido: toma con `poseJuego` (abre y cierra con la pose de la captura) y sin mapa de papel")
+    elif peor > GIRO_MAX:                                 # U20 / RGC §R59 (8-dic-2026)
         toma.msg("ERROR", None, f"mapa GIRADO {peor:.0f}° (máx ±{GIRO_MAX:g}°): el mapa va SIEMPRE en su orientación original, "
                  f"norte arriba; girar un poco sí, de lado o de cabeza nunca (se confunde)")
     incl = {t: camara_en(toma.cam, t, curva)["incl"] for t in toma.muestras}

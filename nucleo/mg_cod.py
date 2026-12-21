@@ -3554,6 +3554,7 @@ def operador(nombre, foto, restos_cuadro, resto, ventana=(.352, .667, .302, .333
 def _pildora(d, x, y, texto, col, f, alfa=255, ancla="lm", marca=None, fondo=None):
     """Píldora redondeada (relleno tenue, borde y texto del color). marca = 'ok' dibuja una palomita a la izquierda.
     fondo = (r, g, b, opacidad 0-1): base opaca debajo para que se lea sobre clips claros (19-dic, comparador sobre niebla)."""
+    texto = texto.replace("→", "A")      # 21-dic: Bahnschrift no trae la flecha y salía un cuadrito
     a = int(alfa)
     tw = _ancho(texto, f) + 28 + (26 if marca else 0)
     th = f.size + 16
@@ -4246,10 +4247,10 @@ def poligrafo(afirmacion, veredicto="FALSO", titulo="PRUEBA DEL POLÍGRAFO", sub
     return fn
 
 
-def rumor(versiones, titulo="ASÍ CRECIÓ EL RUMOR", remate="MITO", w=1640, h=640):
+def rumor(versiones, titulo="ASÍ CRECIÓ EL RUMOR", remate="MITO", w=1640, h=640, veces=None):
     """EL RUMOR DE BOCA EN BOCA: `versiones` = [(emisor, texto)] (p. ej. («FORO · 2009», «…»)); cada versión entra como
     globo de diálogo en zigzag (una por marca), unido al anterior por una línea discontinua que se dibuja, y cada globo es
-    más grande y más torcido que el anterior (el rumor engorda). Contador «VECES CONTADO» que sube. La marca n estampa
+    más grande y más torcido que el anterior (el rumor engorda). `veces` = cifra REAL con fuente (sin ella no hay contador). La marca n estampa
     `remate` rojo sobre el último globo."""
     n = len(versiones)
     fE = fuente("mb", 20)
@@ -4270,9 +4271,10 @@ def rumor(versiones, titulo="ASÍ CRECIÓ EL RUMOR", remate="MITO", w=1640, h=64
         _escuadras(d, M, M, M + w, M + h, 230 * a)
         _txt(d, (M + 44, M + 44), titulo, fT, BLANCO, "lm", 255 * a)
         vistos = sum(1 for i in range(n) if dt >= mk[i])
-        cont = int(10 ** (1 + 4.2 * vistos / max(1, n))) if vistos else 0
-        _txt(d, (M + w - 44, M + 34), "VECES CONTADO", fE, AMBAR, "rm", 255 * a, track=2)
-        _txt(d, (M + w - 44, M + 80), f"{cont:,}".replace(",", " "), fN, AMBAR, "rm", 255 * a)
+        if veces:                                            # 21-dic: solo con un dato real; antes salía de una fórmula
+            cont = int(veces * vistos / max(1, n))
+            _txt(d, (M + w - 44, M + 34), "VECES CONTADO", fE, AMBAR, "rm", 255 * a, track=2)
+            _txt(d, (M + w - 44, M + 80), f"{cont:,}".replace(",", " "), fN, AMBAR, "rm", 255 * a)
         for i, (emisor, texto) in enumerate(versiones):
             v = dt - mk[i]
             if v < 0:

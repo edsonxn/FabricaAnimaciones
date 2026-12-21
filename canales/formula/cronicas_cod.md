@@ -14,6 +14,17 @@
 - En cada video desde ahora: la meta de suscripción con cifra («faltan ~580 para los mil») a la mitad y al cierre, sin anunciar pausa,
   + comentario fijado con la meta; pantalla final al mejor video (Mandela Zombies).
 
+## EDICIÓN: piezas grandes del Ajolote (21-dic-2026) — usarlas en el siguiente video
+`import mg_expediente as X` (`nucleo/mg_expediente.py`; la cabecera trae los parámetros; `mg_cod` sigue igual para lo demás).
+1. **Anuncio de la lista:** `X.anuncio` con 3 pruebas reales a pantalla completa; la última, el objeto del puesto 20. Ya no `C.contador`.
+2. **Puestos 20-18:** la prueba a pantalla completa; si hay dos versiones, `X.comparador` con `acerca=1.75` (las dos ENTERAS al final).
+3. **Cierre:** `X.cierre` desde que la voz nombra el recomendado, con `clip` de ese video (guardarlo antes de `limpiar`).
+4. **Letra:** `X.legible("objetivo", …)` para las piezas viejas de letra chica; nada por debajo de ~34 px a 1080p.
+5. **Clips del arranque:** `python nucleo/mg_expediente.py luz <v>` antes de `video`; los OSCURO se cambian de tramo.
+- `C.rumor` ya no inventa «VECES CONTADO»: solo sale con `veces=` y una cifra con fuente.
+- **A medir** (§R77) en el video donde se estrenen: puntos por minuto del anuncio, puestos 20-18 y cierre, contra los del 18-dic.
+- No repetir las tres tal cual en cada video (§R28, §R48): cambian las pruebas, los encuadres y el remate.
+
 ## FÓRMULA VIGENTE — investigación del 2026-12-09 (RGC §R45: lo nuestro × el mundo abierto; corregida el mismo día)
 > **ATLAS CASI FUERA (el usuario, 9-dic-2026; RGC §R64):** el Kit Atlas no encaja con Expediente 141: como máximo el 10 % del video y SOLO al inicio (todo dentro del primer 30 %); el resto, clips reales + MG del canal. Lo revisan solos `fab.py <v> chequeo`, `fab.py <v> mapa` y `nucleo/atlas3d/chequeo.py`.
 

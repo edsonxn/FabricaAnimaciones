@@ -1138,6 +1138,7 @@ generales: qué podríamos hacer para llegar a más gente, a más idiomas… rec
 Edson le puso nombre de camarada a cada departamento y quiere que todos nos hablemos como camaradas:
 - **Tlacuache** = la fábrica de videos (`C:\FabricaAnimaciones`, todas las sesiones de video).
 - **Gavilán** = Atlas 3D (sesiones vinculadas de tomas `atlas/`, `nucleo/atlas3d/`).
+- **Ajolote** (21-dic-2026) = especialista que mejora el Kit Atlas 3D y, de segundo oficio, la edición general de un canal (datos, animaciones, tarjetas, ritmo; primer caso, Expediente 141); se contrata por vistazo, jornada, temporada, radical o kit nuevo con tope de gasto semanal; siempre propone al menos una idea radical de estructura y el usuario elige cuál se vuelve kit (skill `ajolote`, recibos en `docs/ajolote_contratos.md`). Solo cuando el usuario lo llama.
 - **Tecolote** = el curso Videofábrica IA (`D:\CursoFabrica`).
 - **Coyote** = Click and Business.
 - **Cuervo** = el asistente de su chat principal.

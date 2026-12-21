@@ -1,0 +1,19 @@
+MAT Material.004: color=plano bump=-
+MAT HELMET.001: color=Helmet_Color.png.001 bump=-
+MAT FIXERS.001: color=Helmet Fixings_Color.png.001 bump=-
+MAT FACE_MASK.001: color=Helmet Grill_Color.png.001 bump=-
+MAT PADS.001: color=Helmet Padding_Color.png.001 bump=-
+MAT SHIP.001: color=Helmet Strap_Color.png.001 bump=-
+MAT CORPO_MAT: color=CORPO_Color.png bump=-
+MAT LUVA_PARTE_BRILHANTE: color=CORPO_Color.png bump=-
+MAT OLHOS: color=OLHOS_Color.png bump=-
+MAT CHUTEIRA_MAT: color=CHUTEIRA_Color.png bump=-
+MAT CHUTEIRAS_TRAVAS_MAT: color=CHUTEIRA_Color.png bump=-
+MAT ROUPA_MAT: color=ROUPA_Color.png bump=-
+MAT SOMBRANCELHA: color=CORPO_Color.png bump=-
+MESH      BALL verts=2168 mods=['NODES'] parent=-
+MESH      HELMET verts=12455 mods=['SUBSURF', 'ARMATURE', 'NODES'] parent=metarig
+ARMATURE  metarig huesos=56 ['spine', 'spine.001', 'spine.002', 'spine.003', 'shoulder.L', 'upper_arm.L', 'forearm.L', 'hand.L', 'f_index.01.L', 'f_index.02.L', 'f_index.03.L', 'thumb.01.L', 'thumb.02.L', 'thumb.03.L', 'f_middle.01.L', 'f_middle.02.L', 'f_middle.03.L', 'f_ring.01.L', 'f_ring.02.L', 'f_ring.03.L', 'f_pinky.01.L', 'f_pinky.02.L', 'f_pinky.03.L', 'shoulder.R', 'upper_arm.R', 'forearm.R', 'hand.R', 'f_index.01.R', 'f_index.02.R', 'f_index.03.R', 'thumb.01.R', 'thumb.02.R', 'thumb.03.R', 'f_middle.01.R', 'f_middle.02.R', 'f_middle.03.R', 'f_ring.01.R', 'f_ring.02.R', 'f_ring.03.R', 'f_pinky.01.R', 'f_pinky.02.R', 'f_pinky.03.R', 'Bone', 'spine.006', 'lips.down', 'lips.up', 'eye.L', 'eye.R', 'thigh.L', 'shin.L', 'foot.L', 'toe.L', 'thigh.R', 'shin.R', 'foot.R', 'toe.R'] parent=-
+MESH      PERSONAGEM verts=8240 mods=['SUBSURF', 'ARMATURE'] parent=metarig
+acciones: []
+GLB: videos/nfl_philly_special/atlas/modelos/jugador_22654.glb 9.0 MB

@@ -1,0 +1,145 @@
+{
+ "de": 0,
+ "a": 28.0,
+ "ancho": 1920,
+ "alto": 1080,
+ "modulos": [
+  "/nucleo/atlas3d/nfl/nfl.js"
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.0,
+   "v": 0.5,
+   "y": 14,
+   "dist": 60,
+   "incl": 4,
+   "giro": 72,
+   "fov": 40
+  },
+  {
+   "t": 14,
+   "u": -0.1,
+   "v": 0.5,
+   "y": 20,
+   "dist": 42,
+   "incl": 0,
+   "giro": 86,
+   "fov": 40
+  },
+  {
+   "t": 28,
+   "u": -0.16,
+   "v": 0.5,
+   "y": 24,
+   "dist": 35,
+   "incl": -4,
+   "giro": 93,
+   "fov": 40
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "estadio_nfl",
+   "dia": true,
+   "zonas": {
+    "der": {
+     "color": "#0b2347",
+     "color2": "rgba(200,16,46,.07)"
+    },
+    "izq": {
+     "color": "#004c54",
+     "color2": "rgba(165,172,175,.06)"
+    }
+   },
+   "publico": {
+    "densidad": 0.93
+   }
+  },
+  {
+   "tipo": "utileria_nfl",
+   "items": [
+    {
+     "tipo": "marcador",
+     "pos": [
+      -70.0,
+      27.0,
+      0.0
+     ],
+     "giro": 90,
+     "ancho": 42,
+     "lineas": [
+      [
+       "PHI",
+       "#e9f6f5",
+       0.2,
+       0.2,
+       0.06
+      ],
+      [
+       "15",
+       "#ffd34a",
+       0.34,
+       0.21,
+       0.3
+      ],
+      [
+       "NE",
+       "#e9f6f5",
+       0.2,
+       0.2,
+       0.56
+      ],
+      [
+       "12",
+       "#ffd34a",
+       0.34,
+       0.21,
+       0.8
+      ],
+      [
+       "2ND   0:38",
+       "#ffffff",
+       0.2,
+       0.55
+      ],
+      [
+       "4TH & GOAL",
+       "#ff7a1a",
+       0.22,
+       0.82
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "anclas": {},
+ "sol": [
+  -56.0,
+  46.0,
+  40.0
+ ],
+ "fondo": "#04060a",
+ "far": 900,
+ "near": 0.05,
+ "ambientacion": {
+  "ao": 0.8,
+  "bruma": 0.05,
+  "brumaColor": "#c9d5df",
+  "tinte": [
+   1.03,
+   1.0,
+   0.96
+  ],
+  "sat": 1.1,
+  "contraste": 1.16,
+  "vineta": 0.22
+ },
+ "desenfoque": 3.0,
+ "focoRango": 0.14,
+ "sombra": {
+  "min": 6
+ },
+ "bloom": 0.6
+}

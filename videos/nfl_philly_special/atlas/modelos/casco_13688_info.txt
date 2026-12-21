@@ -1,0 +1,7 @@
+MESH      Helmet verts=2160 mods=['SUBSURF', 'NODES'] parent=-
+MESH      Helmet Fixings verts=3910 mods=['SUBSURF', 'EDGE_SPLIT'] parent=-
+MESH      Helmet Grill verts=4590 mods=['EDGE_SPLIT'] parent=-
+MESH      Helmet Padding verts=765 mods=['SUBSURF'] parent=-
+MESH      Helmet Strap verts=814 mods=['SUBSURF'] parent=-
+acciones: []
+GLB: videos/nfl_philly_special/atlas/modelos/casco_13688.glb 2.0 MB

@@ -1,0 +1,168 @@
+{
+ "de": 0,
+ "a": 28.0,
+ "ancho": 1920,
+ "alto": 1080,
+ "modulos": [
+  "/nucleo/atlas3d/nfl/nfl.js"
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.96,
+   "v": 0.5,
+   "y": 1.3,
+   "dist": 1.1,
+   "incl": 4,
+   "giro": 60,
+   "fov": 30
+  },
+  {
+   "t": 14,
+   "u": 0.966,
+   "v": 0.5,
+   "y": 1.3,
+   "dist": 0.95,
+   "incl": 10,
+   "giro": 240,
+   "fov": 30
+  },
+  {
+   "t": 28,
+   "u": 0.971,
+   "v": 0.5,
+   "y": 1.3,
+   "dist": 1.1,
+   "incl": 4,
+   "giro": 420,
+   "fov": 30
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "estadio_nfl",
+   "dia": true,
+   "zonas": {
+    "der": {
+     "color": "#0b2347",
+     "color2": "rgba(200,16,46,.07)"
+    },
+    "izq": {
+     "color": "#004c54",
+     "color2": "rgba(165,172,175,.06)"
+    }
+   },
+   "publico": {
+    "densidad": 0.93
+   }
+  },
+  {
+   "tipo": "utileria_nfl",
+   "items": [
+    {
+     "tipo": "balon",
+     "pos": [
+      46.0,
+      1.3,
+      0.0
+     ],
+     "giroVel": 0.22,
+     "eje": [
+      0,
+      0,
+      12
+     ],
+     "desliza": [
+      0.04,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "holo_nfl",
+   "items": [
+    {
+     "tipo": "chispas",
+     "x": 46.012,
+     "z": 0.0,
+     "y": 1.3,
+     "t0": 0.3,
+     "n": 140,
+     "color": "#29d3ff",
+     "semilla": 4
+    },
+    {
+     "tipo": "chispas",
+     "x": 46.22,
+     "z": 0.0,
+     "y": 1.3,
+     "t0": 5.5,
+     "n": 140,
+     "color": "#29d3ff",
+     "semilla": 5
+    },
+    {
+     "tipo": "chispas",
+     "x": 46.44,
+     "z": 0.0,
+     "y": 1.3,
+     "t0": 11.0,
+     "n": 140,
+     "color": "#29d3ff",
+     "semilla": 6
+    },
+    {
+     "tipo": "chispas",
+     "x": 46.66,
+     "z": 0.0,
+     "y": 1.3,
+     "t0": 16.5,
+     "n": 140,
+     "color": "#29d3ff",
+     "semilla": 7
+    },
+    {
+     "tipo": "chispas",
+     "x": 46.88,
+     "z": 0.0,
+     "y": 1.3,
+     "t0": 22.0,
+     "n": 140,
+     "color": "#29d3ff",
+     "semilla": 8
+    }
+   ],
+   "fotos": "/videos/nfl_philly_special/atlas/fotos/"
+  }
+ ],
+ "anclas": {},
+ "sol": [
+  -56.0,
+  46.0,
+  40.0
+ ],
+ "fondo": "#04060a",
+ "far": 900,
+ "near": 0.05,
+ "ambientacion": {
+  "ao": 0.8,
+  "bruma": 0.05,
+  "brumaColor": "#c9d5df",
+  "tinte": [
+   1.03,
+   1.0,
+   0.96
+  ],
+  "sat": 1.1,
+  "contraste": 1.16,
+  "vineta": 0.22
+ },
+ "desenfoque": 9.0,
+ "focoRango": 0.14,
+ "sombra": {
+  "min": 6
+ },
+ "bloom": 0.6
+}

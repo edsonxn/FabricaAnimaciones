@@ -1,0 +1,891 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 3.737,
+  "tipo": "imagen",
+  "texto": "Fourth and goal from the one. Thirty-eight seconds before"
+ },
+ {
+  "id": "scene-002",
+  "t0": 3.737,
+  "t1": 7.916,
+  "tipo": "imagen",
+  "texto": "halftime of the Super Bowl. The quarterback walks away from his spot,"
+ },
+ {
+  "id": "scene-003",
+  "t0": 7.916,
+  "t1": 11.163,
+  "tipo": "imagen",
+  "texto": "waving his arms like he's changing the play."
+ },
+ {
+  "id": "scene-004",
+  "t0": 11.163,
+  "t1": 16.058,
+  "tipo": "imagen",
+  "texto": "The ball goes to the running back. Then to a tight end running the other way."
+ },
+ {
+  "id": "scene-005",
+  "t0": 16.058,
+  "t1": 18.958,
+  "tipo": "imagen",
+  "texto": "And the tight end throws it. To the quarterback."
+ },
+ {
+  "id": "scene-006",
+  "t0": 18.958,
+  "t1": 23.662,
+  "tipo": "imagen",
+  "texto": "Nobody is anywhere near him. This is the Philly Special."
+ },
+ {
+  "id": "scene-007",
+  "t0": 23.662,
+  "t1": 27.078,
+  "tipo": "imagen",
+  "texto": "The most famous trick play in football."
+ },
+ {
+  "id": "scene-008",
+  "t0": 27.078,
+  "t1": 31.328,
+  "tipo": "imagen",
+  "texto": "Today we're rebuilding it in 3D, player by player,"
+ },
+ {
+  "id": "scene-009",
+  "t0": 31.328,
+  "t1": 35.106,
+  "tipo": "imagen",
+  "texto": "to find the exact moment New England lost it."
+ },
+ {
+  "id": "scene-010",
+  "t0": 35.106,
+  "t1": 39.866,
+  "tipo": "imagen",
+  "texto": "And by the end, you'll see why the Patriots should have known it was coming."
+ },
+ {
+  "id": "scene-011",
+  "t0": 39.866,
+  "t1": 44.122,
+  "tipo": "imagen",
+  "texto": "They had run it themselves. Super Bowl fifty-two."
+ },
+ {
+  "id": "scene-012",
+  "t0": 44.122,
+  "t1": 47.902,
+  "tipo": "imagen",
+  "texto": "February 4th, 2018. U.S."
+ },
+ {
+  "id": "scene-013",
+  "t0": 47.902,
+  "t1": 52.278,
+  "tipo": "imagen",
+  "texto": "Bank Stadium, in Minneapolis. On one side, the Patriots,"
+ },
+ {
+  "id": "scene-014",
+  "t0": 52.278,
+  "t1": 57.539,
+  "tipo": "imagen",
+  "texto": "with Tom Brady and Bill Belichick, favorites by four and a half points."
+ },
+ {
+  "id": "scene-015",
+  "t0": 57.539,
+  "t1": 60.679,
+  "tipo": "imagen",
+  "texto": "On the other, the Eagles, with their backup quarterback,"
+ },
+ {
+  "id": "scene-016",
+  "t0": 60.679,
+  "t1": 64.239,
+  "tipo": "imagen",
+  "texto": "Nick Foles, playing only because Carson Wentz"
+ },
+ {
+  "id": "scene-017",
+  "t0": 64.239,
+  "t1": 69.379,
+  "tipo": "imagen",
+  "texto": "had torn his ACL in December. And this game was a shootout."
+ },
+ {
+  "id": "scene-018",
+  "t0": 69.379,
+  "t1": 72.359,
+  "tipo": "imagen",
+  "texto": "Just before this drive, James White ran it"
+ },
+ {
+  "id": "scene-019",
+  "t0": 72.359,
+  "t1": 76.339,
+  "tipo": "imagen",
+  "texto": "in from twenty-six yards. New England missed the extra point."
+ },
+ {
+  "id": "scene-020",
+  "t0": 76.339,
+  "t1": 79.121,
+  "tipo": "imagen",
+  "texto": "Fifteen to twelve, Eagles."
+ },
+ {
+  "id": "scene-021",
+  "t0": 79.121,
+  "t1": 84.421,
+  "tipo": "imagen",
+  "texto": "Philadelphia got the ball back with about two minutes left in the half, and Foles found rookie"
+ },
+ {
+  "id": "scene-022",
+  "t0": 84.421,
+  "t1": 88.541,
+  "tipo": "imagen",
+  "texto": "Corey Clement on a wheel route for fifty-five yards."
+ },
+ {
+  "id": "scene-023",
+  "t0": 88.541,
+  "t1": 91.741,
+  "tipo": "imagen",
+  "texto": "Two runs later, the ball sat on the New England one."
+ },
+ {
+  "id": "scene-024",
+  "t0": 91.741,
+  "t1": 96.218,
+  "tipo": "imagen",
+  "texto": "Third down, an incomplete pass to Alshon Jeffery."
+ },
+ {
+  "id": "scene-025",
+  "t0": 96.218,
+  "t1": 100.618,
+  "tipo": "imagen",
+  "texto": "Fourth and goal. Thirty-eight seconds left. And Philadelphia called"
+ },
+ {
+  "id": "scene-026",
+  "t0": 100.618,
+  "t1": 104.99,
+  "tipo": "imagen",
+  "texto": "its first timeout. Any coach takes the field goal here."
+ },
+ {
+  "id": "scene-027",
+  "t0": 104.99,
+  "t1": 109.02,
+  "tipo": "imagen",
+  "texto": "Three easy points, a six-point lead at halftime."
+ },
+ {
+  "id": "scene-028",
+  "t0": 109.02,
+  "t1": 111.86,
+  "tipo": "imagen",
+  "texto": "Doug Pederson had already told his staff on the headset:"
+ },
+ {
+  "id": "scene-029",
+  "t0": 111.86,
+  "t1": 116.575,
+  "tipo": "imagen",
+  "texto": "We're going for it right here. Foles jogged to the sideline."
+ },
+ {
+  "id": "scene-030",
+  "t0": 116.575,
+  "t1": 121.057,
+  "tipo": "imagen",
+  "texto": "And this is the part NFL Films caught on a microphone."
+ },
+ {
+  "id": "scene-031",
+  "t0": 121.057,
+  "t1": 125.36,
+  "tipo": "imagen",
+  "texto": "Foles looks at his coach and asks: Philly Philly?"
+ },
+ {
+  "id": "scene-032",
+  "t0": 125.36,
+  "t1": 128.18,
+  "tipo": "imagen",
+  "texto": "Pederson thinks about it for a second."
+ },
+ {
+  "id": "scene-033",
+  "t0": 128.18,
+  "t1": 133.8,
+  "tipo": "imagen",
+  "texto": "Yeah, let's do it. Here's the funny part. The play wasn't called Philly Philly."
+ },
+ {
+  "id": "scene-034",
+  "t0": 133.8,
+  "t1": 136.63,
+  "tipo": "imagen",
+  "texto": "Foles said the name wrong. In the huddle,"
+ },
+ {
+  "id": "scene-035",
+  "t0": 136.63,
+  "t1": 139.383,
+  "tipo": "imagen",
+  "texto": "he called it right: Philly Special."
+ },
+ {
+  "id": "scene-036",
+  "t0": 139.383,
+  "t1": 144.543,
+  "tipo": "imagen",
+  "texto": "Foles said later it felt almost like playing backyard football. And one receiver,"
+ },
+ {
+  "id": "scene-037",
+  "t0": 144.543,
+  "t1": 148.583,
+  "tipo": "imagen",
+  "texto": "Torrey Smith, didn't even hear the call, so they had to repeat"
+ },
+ {
+  "id": "scene-038",
+  "t0": 148.583,
+  "t1": 152.72,
+  "tipo": "imagen",
+  "texto": "it. Let's freeze the field and build it,"
+ },
+ {
+  "id": "scene-039",
+  "t0": 152.72,
+  "t1": 155.997,
+  "tipo": "imagen",
+  "texto": "piece by piece. Five linemen."
+ },
+ {
+  "id": "scene-040",
+  "t0": 155.997,
+  "t1": 160.193,
+  "tipo": "imagen",
+  "texto": "Jason Kelce, number sixty-two, at center."
+ },
+ {
+  "id": "scene-041",
+  "t0": 160.193,
+  "t1": 164.123,
+  "tipo": "imagen",
+  "texto": "Nick Foles, number nine, standing back from the center."
+ },
+ {
+  "id": "scene-042",
+  "t0": 164.123,
+  "t1": 167.8,
+  "tipo": "imagen",
+  "texto": "Corey Clement, number thirty, right behind him."
+ },
+ {
+  "id": "scene-043",
+  "t0": 167.8,
+  "t1": 172.2,
+  "tipo": "imagen",
+  "texto": "On the left, a tight bunch: Torrey Smith, Zach Ertz,"
+ },
+ {
+  "id": "scene-044",
+  "t0": 172.2,
+  "t1": 177.16,
+  "tipo": "imagen",
+  "texto": "and the third tight end on the depth chart, Trey Burton, number eighty-eight."
+ },
+ {
+  "id": "scene-045",
+  "t0": 177.16,
+  "t1": 181.504,
+  "tipo": "imagen",
+  "texto": "Alone on the right, Alshon Jeffery, number seventeen."
+ },
+ {
+  "id": "scene-046",
+  "t0": 181.504,
+  "t1": 184.274,
+  "tipo": "imagen",
+  "texto": "Now watch the quarterback. Before the snap,"
+ },
+ {
+  "id": "scene-047",
+  "t0": 184.274,
+  "t1": 188.83,
+  "tipo": "imagen",
+  "texto": "Foles starts shouting and pointing, like he's changing the protection."
+ },
+ {
+  "id": "scene-048",
+  "t0": 188.83,
+  "t1": 192.39,
+  "tipo": "imagen",
+  "texto": "He walks up to the line, next to right tackle Lane Johnson,"
+ },
+ {
+  "id": "scene-049",
+  "t0": 192.39,
+  "t1": 197.249,
+  "tipo": "imagen",
+  "texto": "and gives him a pat. He looks like a guy who's done with this play."
+ },
+ {
+  "id": "scene-050",
+  "t0": 197.249,
+  "t1": 201.459,
+  "tipo": "imagen",
+  "texto": "That's the trick. Foles can't be a receiver from under the center."
+ },
+ {
+  "id": "scene-051",
+  "t0": 201.459,
+  "t1": 206.387,
+  "tipo": "imagen",
+  "texto": "By stepping out of the backfield, he becomes a legal target."
+ },
+ {
+  "id": "scene-052",
+  "t0": 206.387,
+  "t1": 209.047,
+  "tipo": "imagen",
+  "texto": "And there's a twist. The NFL needs"
+ },
+ {
+  "id": "scene-053",
+  "t0": 209.047,
+  "t1": 213.527,
+  "tipo": "imagen",
+  "texto": "seven players on the line. In the photos, you can count only six."
+ },
+ {
+  "id": "scene-054",
+  "t0": 213.527,
+  "t1": 217.073,
+  "tipo": "imagen",
+  "texto": "Jeffery looks a step too far back."
+ },
+ {
+  "id": "scene-055",
+  "t0": 217.073,
+  "t1": 221.733,
+  "tipo": "imagen",
+  "texto": "Rules analyst Mike Pereira said it on TV: They lined up wrong."
+ },
+ {
+  "id": "scene-056",
+  "t0": 221.733,
+  "t1": 226.012,
+  "tipo": "imagen",
+  "texto": "The league said the officials judged Jeffery was close enough."
+ },
+ {
+  "id": "scene-057",
+  "t0": 226.012,
+  "t1": 228.812,
+  "tipo": "imagen",
+  "texto": "And Jeffery knew it. Before the snap,"
+ },
+ {
+  "id": "scene-058",
+  "t0": 228.812,
+  "t1": 233.012,
+  "tipo": "imagen",
+  "texto": "he pointed at the line judge, again and again, and got"
+ },
+ {
+  "id": "scene-059",
+  "t0": 233.012,
+  "t1": 236.83,
+  "tipo": "imagen",
+  "texto": "a nod. Now, let's run it."
+ },
+ {
+  "id": "scene-060",
+  "t0": 236.83,
+  "t1": 241.542,
+  "tipo": "imagen",
+  "texto": "In slow motion. While Foles is still talking to his tackle,"
+ },
+ {
+  "id": "scene-061",
+  "t0": 241.542,
+  "t1": 244.822,
+  "tipo": "imagen",
+  "texto": "Kelce snaps the ball. Not to Foles."
+ },
+ {
+  "id": "scene-062",
+  "t0": 244.822,
+  "t1": 250.147,
+  "tipo": "imagen",
+  "texto": "Directly to Corey Clement. That snap was the hardest part of the play."
+ },
+ {
+  "id": "scene-063",
+  "t0": 250.147,
+  "t1": 252.306,
+  "tipo": "imagen",
+  "texto": "Foles is six foot six."
+ },
+ {
+  "id": "scene-064",
+  "t0": 252.306,
+  "t1": 257.139,
+  "tipo": "imagen",
+  "texto": "Clement is five ten. And Kelce snaps it hard."
+ },
+ {
+  "id": "scene-065",
+  "t0": 257.139,
+  "t1": 260.999,
+  "tipo": "imagen",
+  "texto": "Clement runs to his left. And the defense goes with him."
+ },
+ {
+  "id": "scene-066",
+  "t0": 260.999,
+  "t1": 266.399,
+  "tipo": "imagen",
+  "texto": "Linebacker Elandon Roberts, number fifty-two, follows him step for step."
+ },
+ {
+  "id": "scene-067",
+  "t0": 266.399,
+  "t1": 269.999,
+  "tipo": "imagen",
+  "texto": "Behind the formation, Trey Burton is running the other way."
+ },
+ {
+  "id": "scene-068",
+  "t0": 269.999,
+  "t1": 273.414,
+  "tipo": "imagen",
+  "texto": "Clement flips him the ball. A reverse."
+ },
+ {
+  "id": "scene-069",
+  "t0": 273.414,
+  "t1": 276.854,
+  "tipo": "imagen",
+  "texto": "Burton catches it around the eight-yard line, moving right."
+ },
+ {
+  "id": "scene-070",
+  "t0": 276.854,
+  "t1": 280.193,
+  "tipo": "imagen",
+  "texto": "Now the whole defense has to turn around."
+ },
+ {
+  "id": "scene-071",
+  "t0": 280.193,
+  "t1": 284.473,
+  "tipo": "imagen",
+  "texto": "On the far side, Jeffery drags his cornerback out of the picture."
+ },
+ {
+  "id": "scene-072",
+  "t0": 284.473,
+  "t1": 289.393,
+  "tipo": "imagen",
+  "texto": "Torrey Smith slips behind the coverage. He's open too. And Foles?"
+ },
+ {
+  "id": "scene-073",
+  "t0": 289.393,
+  "t1": 292.973,
+  "tipo": "imagen",
+  "texto": "He waited a beat after the snap, selling it."
+ },
+ {
+  "id": "scene-074",
+  "t0": 292.973,
+  "t1": 297.334,
+  "tipo": "imagen",
+  "texto": "Then he drifted into the end zone, toward the right corner."
+ },
+ {
+  "id": "scene-075",
+  "t0": 297.334,
+  "t1": 302.989,
+  "tipo": "imagen",
+  "texto": "Linebacker Kyle Van Noy, number fifty-three, reacts. Too late."
+ },
+ {
+  "id": "scene-076",
+  "t0": 302.989,
+  "t1": 308.489,
+  "tipo": "imagen",
+  "texto": "Here's what almost nobody knew. For Burton, throwing wasn't the plan."
+ },
+ {
+  "id": "scene-077",
+  "t0": 308.489,
+  "t1": 316.074,
+  "tipo": "imagen",
+  "texto": "His first three options were to run it. The pass was option number four. But New England had the run sealed."
+ },
+ {
+  "id": "scene-078",
+  "t0": 316.074,
+  "t1": 323.486,
+  "tipo": "imagen",
+  "texto": "So Burton threw it softly. Pederson had told him: like a butterfly with sore feet."
+ },
+ {
+  "id": "scene-079",
+  "t0": 323.486,
+  "t1": 327.146,
+  "tipo": "imagen",
+  "texto": "Foles catches it alone in the corner of the end zone."
+ },
+ {
+  "id": "scene-080",
+  "t0": 327.146,
+  "t1": 334.251,
+  "tipo": "imagen",
+  "texto": "Touchdown. Twenty-two to twelve. And on the New England sideline, safety Patrick Chung said it out loud:"
+ },
+ {
+  "id": "scene-081",
+  "t0": 334.251,
+  "t1": 337.93,
+  "tipo": "imagen",
+  "texto": "They drew it up good."
+ },
+ {
+  "id": "scene-082",
+  "t0": 337.93,
+  "t1": 345.573,
+  "tipo": "imagen",
+  "texto": "So where did a play like this come from? A napkin. In 2011, at Gray Military Academy,"
+ },
+ {
+  "id": "scene-083",
+  "t0": 345.573,
+  "t1": 351.853,
+  "tipo": "imagen",
+  "texto": "a small school in South Carolina, Hunter Spivey drew it up. He called it Detroit."
+ },
+ {
+  "id": "scene-084",
+  "t0": 351.853,
+  "t1": 358.335,
+  "tipo": "imagen",
+  "texto": "D, for direct snap. A year later, he challenged Clemson's offensive coordinator,"
+ },
+ {
+  "id": "scene-085",
+  "t0": 358.335,
+  "t1": 364.063,
+  "tipo": "imagen",
+  "texto": "Chad Morris, at a coaching clinic. Morris drew it on a napkin right there."
+ },
+ {
+  "id": "scene-086",
+  "t0": 364.063,
+  "t1": 370.566,
+  "tipo": "imagen",
+  "texto": "Clemson ran it with receiver DeAndre Hopkins throwing a two-point conversion to his own quarterback."
+ },
+ {
+  "id": "scene-087",
+  "t0": 370.566,
+  "t1": 377.106,
+  "tipo": "imagen",
+  "texto": "Then it went to Texas, to Westlake High School, where they called it Money 5."
+ },
+ {
+  "id": "scene-088",
+  "t0": 377.106,
+  "t1": 381.389,
+  "tipo": "imagen",
+  "texto": "Westlake is Nick Foles's high school. On January 1st,"
+ },
+ {
+  "id": "scene-089",
+  "t0": 381.389,
+  "t1": 388.189,
+  "tipo": "imagen",
+  "texto": "2017, the Chicago Bears ran it against the Vikings, and quarterback Matt Barkley caught the touchdown."
+ },
+ {
+  "id": "scene-090",
+  "t0": 388.189,
+  "t1": 393.127,
+  "tipo": "imagen",
+  "texto": "The Bears called it the Clemson Special. Look at where that happened."
+ },
+ {
+  "id": "scene-091",
+  "t0": 393.127,
+  "t1": 401.2,
+  "tipo": "imagen",
+  "texto": "U.S. Bank Stadium. The same building, the same end zone as the Super Bowl, thirteen months earlier."
+ },
+ {
+  "id": "scene-092",
+  "t0": 401.2,
+  "t1": 404.56,
+  "tipo": "imagen",
+  "texto": "And the decoy on that Bears play? Alshon Jeffery."
+ },
+ {
+  "id": "scene-093",
+  "t0": 404.56,
+  "t1": 411.854,
+  "tipo": "imagen",
+  "texto": "The same receiver who was standing alone on the right in the Super Bowl. In Philadelphia, an assistant named Press"
+ },
+ {
+  "id": "scene-094",
+  "t0": 411.854,
+  "t1": 418.914,
+  "tipo": "imagen",
+  "texto": "Taylor kept trick plays in a folder. When offensive coordinator Frank Reich asked for his five best ideas,"
+ },
+ {
+  "id": "scene-095",
+  "t0": 418.914,
+  "t1": 425.346,
+  "tipo": "imagen",
+  "texto": "this one was in the list. They almost used it in the NFC Championship against the Vikings."
+ },
+ {
+  "id": "scene-096",
+  "t0": 425.346,
+  "t1": 430.43,
+  "tipo": "imagen",
+  "texto": "Reich saved it, because that game was already decided."
+ },
+ {
+  "id": "scene-097",
+  "t0": 430.43,
+  "t1": 435.05,
+  "tipo": "imagen",
+  "texto": "Now here's the irony. The Patriots had already seen this kind of play."
+ },
+ {
+  "id": "scene-098",
+  "t0": 435.05,
+  "t1": 443.909,
+  "tipo": "imagen",
+  "texto": "In 2015, against these same Eagles, New England ran a version where Tom Brady caught a pass for thirty-six yards."
+ },
+ {
+  "id": "scene-099",
+  "t0": 443.909,
+  "t1": 447.969,
+  "tipo": "imagen",
+  "texto": "And in this Super Bowl, in the second quarter, they tried it again."
+ },
+ {
+  "id": "scene-100",
+  "t0": 447.969,
+  "t1": 453.903,
+  "tipo": "imagen",
+  "texto": "Third and five, at the Philadelphia thirty-five. Brady hands off to James White."
+ },
+ {
+  "id": "scene-101",
+  "t0": 453.903,
+  "t1": 459.213,
+  "tipo": "imagen",
+  "texto": "White pitches to Danny Amendola. Amendola throws back to Brady."
+ },
+ {
+  "id": "scene-102",
+  "t0": 459.213,
+  "t1": 464.671,
+  "tipo": "imagen",
+  "texto": "Wide open. And the ball goes right through Brady's hands."
+ },
+ {
+  "id": "scene-103",
+  "t0": 464.671,
+  "t1": 471.919,
+  "tipo": "imagen",
+  "texto": "New England went for it on fourth down. And failed. Same game. Almost the same play."
+ },
+ {
+  "id": "scene-104",
+  "t0": 471.919,
+  "t1": 477.93,
+  "tipo": "imagen",
+  "texto": "One quarterback dropped it. The other one caught it in the end zone."
+ },
+ {
+  "id": "scene-105",
+  "t0": 477.93,
+  "t1": 485.055,
+  "tipo": "imagen",
+  "texto": "That touchdown sent the Eagles into halftime up by ten. And the second half was even wilder."
+ },
+ {
+  "id": "scene-106",
+  "t0": 485.055,
+  "t1": 489.555,
+  "tipo": "imagen",
+  "texto": "Brady threw for five hundred and five yards, a Super Bowl record."
+ },
+ {
+  "id": "scene-107",
+  "t0": 489.555,
+  "t1": 495.759,
+  "tipo": "imagen",
+  "texto": "And lost. The two teams combined for one thousand, one hundred and fifty-one yards,"
+ },
+ {
+  "id": "scene-108",
+  "t0": 495.759,
+  "t1": 502.823,
+  "tipo": "imagen",
+  "texto": "the most in any NFL game ever. And there was only one punt all night."
+ },
+ {
+  "id": "scene-109",
+  "t0": 502.823,
+  "t1": 507.543,
+  "tipo": "imagen",
+  "texto": "With just over two minutes left, Brandon Graham stripped the ball from Brady."
+ },
+ {
+  "id": "scene-110",
+  "t0": 507.543,
+  "t1": 514.239,
+  "tipo": "imagen",
+  "texto": "Philadelphia won, forty-one to thirty-three. Their first Super Bowl title ever."
+ },
+ {
+  "id": "scene-111",
+  "t0": 514.239,
+  "t1": 519.939,
+  "tipo": "imagen",
+  "texto": "Nick Foles was named MVP. And he became the first player to throw and catch"
+ },
+ {
+  "id": "scene-112",
+  "t0": 519.939,
+  "t1": 525.243,
+  "tipo": "imagen",
+  "texto": "a touchdown in the same Super Bowl. The Eagles put the play on their championship rings:"
+ },
+ {
+  "id": "scene-113",
+  "t0": 525.243,
+  "t1": 531.123,
+  "tipo": "imagen",
+  "texto": "one hundred twenty-seven diamonds. Thirty, plus eighty-eight, plus nine."
+ },
+ {
+  "id": "scene-114",
+  "t0": 531.123,
+  "t1": 537.968,
+  "tipo": "imagen",
+  "texto": "Clement, Burton, Foles. Later that year, a bronze statue of Foles and Pederson"
+ },
+ {
+  "id": "scene-115",
+  "t0": 537.968,
+  "t1": 543.617,
+  "tipo": "imagen",
+  "texto": "went up outside the Eagles' stadium, frozen in that exact conversation."
+ },
+ {
+  "id": "scene-116",
+  "t0": 543.617,
+  "t1": 549.017,
+  "tipo": "imagen",
+  "texto": "And the name that Foles got wrong? It turned into a play of its own. The next season,"
+ },
+ {
+  "id": "scene-117",
+  "t0": 549.017,
+  "t1": 556.722,
+  "tipo": "imagen",
+  "texto": "the Eagles ran Philly Philly, copied from the play Brady dropped. As for the Patriots, more than a year later,"
+ },
+ {
+  "id": "scene-118",
+  "t0": 556.722,
+  "t1": 562.982,
+  "tipo": "imagen",
+  "texto": "linebacker Kyle Van Noy was still bringing it up. When you've been hit with that dumb Philly Special,"
+ },
+ {
+  "id": "scene-119",
+  "t0": 562.982,
+  "t1": 567.903,
+  "tipo": "imagen",
+  "texto": "he said, that's an everlasting thought in your mind."
+ },
+ {
+  "id": "scene-120",
+  "t0": 567.903,
+  "t1": 574.917,
+  "tipo": "imagen",
+  "texto": "So why did it work? Three things. One. The quarterback acted like he wasn't part of the play,"
+ },
+ {
+  "id": "scene-121",
+  "t0": 574.917,
+  "t1": 580.286,
+  "tipo": "imagen",
+  "texto": "so nobody covered him. Two. The reverse turned the whole defense around,"
+ },
+ {
+  "id": "scene-122",
+  "t0": 580.286,
+  "t1": 586.151,
+  "tipo": "imagen",
+  "texto": "at the worst possible moment. Three. A coach who said yes on fourth"
+ },
+ {
+  "id": "scene-123",
+  "t0": 586.151,
+  "t1": 591.876,
+  "tipo": "imagen",
+  "texto": "and goal in the Super Bowl, when everyone expected a field goal. This is Snap Theory."
+ },
+ {
+  "id": "scene-124",
+  "t0": 591.876,
+  "t1": 598.996,
+  "tipo": "imagen",
+  "texto": "Every play, rebuilt in 3D. If you want to see the next big play taken apart like this,"
+ },
+ {
+  "id": "scene-125",
+  "t0": 598.996,
+  "t1": 603.496,
+  "tipo": "imagen",
+  "texto": "subscribe, and turn on notifications. And tell us in the comments:"
+ },
+ {
+  "id": "scene-126",
+  "t0": 603.496,
+  "t1": 610.622,
+  "tipo": "imagen",
+  "texto": "which play should we rebuild next? Because the next Philly Special is already sitting in some coach's folder."
+ },
+ {
+  "id": "scene-127",
+  "t0": 610.622,
+  "t1": 616.25,
+  "tipo": "imagen",
+  "texto": "Waiting for fourth and goal."
+ }
+]

@@ -1,0 +1,82 @@
+{
+ "de": 0,
+ "a": 28.0,
+ "ancho": 1920,
+ "alto": 1080,
+ "modulos": [
+  "/nucleo/atlas3d/nfl/nfl.js"
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.72,
+   "v": 0.44003,
+   "y": 0.75,
+   "dist": 3.0,
+   "incl": -10,
+   "giro": 180,
+   "fov": 40
+  },
+  {
+   "t": 28,
+   "u": 1.04,
+   "v": 0.47001,
+   "y": 0.75,
+   "dist": 3.0,
+   "incl": -9,
+   "giro": 196,
+   "fov": 40
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "estadio_nfl",
+   "dia": true,
+   "zonas": {
+    "der": {
+     "color": "#0b2347",
+     "color2": "rgba(200,16,46,.07)"
+    },
+    "izq": {
+     "color": "#004c54",
+     "color2": "rgba(165,172,175,.06)"
+    }
+   },
+   "publico": {
+    "densidad": 0.93
+   },
+   "niebla": {
+    "color": "#c9d5df",
+    "densidad": 0.00035
+   }
+  }
+ ],
+ "anclas": {},
+ "sol": [
+  -56.0,
+  46.0,
+  40.0
+ ],
+ "fondo": "#04060a",
+ "far": 900,
+ "near": 0.05,
+ "ambientacion": {
+  "ao": 0.8,
+  "bruma": 0.015,
+  "brumaColor": "#c9d5df",
+  "tinte": [
+   1.03,
+   1.0,
+   0.96
+  ],
+  "sat": 1.1,
+  "contraste": 1.16,
+  "vineta": 0.22
+ },
+ "desenfoque": 3.5,
+ "focoRango": 0.14,
+ "sombra": {
+  "min": 6
+ },
+ "bloom": 0.6
+}

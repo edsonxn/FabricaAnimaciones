@@ -3,7 +3,7 @@
   "nombre": "Snap Theory",
   "handle": "@SnapTheory3D",
   "idioma": "en",
-  "estilo": "Canal en INGLÉS de la NFL (reconvertido de Cuerpo en Neón el 20-dic-2026): ANÁLISIS DE JUGADAS recreadas en 3D con el Kit Atlas (campo de noche detallado, jugadores con su número y posición, formaciones, flechas de rutas, lectura de la defensa, cámara que congela y gira, partículas y SFX), noticias y tendencias de la NFL. Identidad: holograma cian (ofensiva = O cian) + rutas naranja (defensa = X naranja) sobre pasto nocturno casi negro; lema «Every play, rebuilt in 3D». SIN metraje de la NFL ni de sus transmisiones (Content ID de la NFL bloquea y un reclamo apaga el doblaje automático); sin logos de la NFL ni de equipos en miniaturas/arte; nombres reales de jugadores sí (comentario). Voz en inglés de ElevenLabs (se elige en el primer video). Música propia sin reclamos.",
+  "estilo": "Canal en INGLÉS de la NFL (reconvertido de Cuerpo en Neón el 20-dic-2026): ANÁLISIS DE JUGADAS recreadas en 3D con el Kit Atlas (campo de noche detallado, jugadores con su número y posición, formaciones, flechas de rutas, lectura de la defensa, cámara que congela y gira, partículas y SFX), noticias y tendencias de la NFL. Identidad: holograma cian (ofensiva = O cian) + rutas naranja (defensa = X naranja) sobre pasto nocturno casi negro; lema «Every play, rebuilt in 3D». SIN metraje de la NFL ni de sus transmisiones (Content ID de la NFL bloquea y un reclamo apaga el doblaje automático); sin logos de la NFL ni de equipos en miniaturas/arte; nombres reales de jugadores sí (comentario). Voz Hank 6F5Zhi321D3Oq7v1oNT4 (ElevenLabs, biblioteca pública; la eligió el usuario el 20-dic). Música propia sin reclamos.",
   "horario": {
     "zona": "America/Mexico_City",
     "hora_local": "09:00",
@@ -256,5 +256,13 @@
     "nombre": "Cuerpo en Neón",
     "handle": "@cuerpoenneon",
     "sin_seguimiento": "19-nov-2026: el usuario — canal que no estamos moviendo; fuera del calendario (sus estadísticas siguen)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voice_id": "6F5Zhi321D3Oq7v1oNT4",
+    "nombre": "Hank - Deep and Engaging Narrator",
+    "modelo": "eleven_v4_turbo",
+    "idioma": "en",
+    "elegida": "2026-12-20 por el usuario (opción 3 de videos/_muestras_voz_nfl_en/)"
   }
 }

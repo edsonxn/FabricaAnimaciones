@@ -1,0 +1,8 @@
+MAT Pants: color=None bump=-
+MAT Buckle: color=None bump=-
+MAT Belt: color=None bump=-
+MAT Material.001: color=None bump=-
+MESH      Football Pants verts=4163 mods=['SUBSURF'] parent=-
+MESH      Jersey verts=843 mods=['SUBSURF'] parent=-
+acciones: []
+GLB: videos/nfl_philly_special/atlas/modelos/uniforme_20659.glb 1.3 MB

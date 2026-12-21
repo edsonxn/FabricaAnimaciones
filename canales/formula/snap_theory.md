@@ -5,6 +5,7 @@ Canal en INGLÉS de la NFL, reconvertido de Cuerpo en Neón el 20-dic-2026 (RGC 
 
 ## Identidad
 - Nombre **Snap Theory** · @SnapTheory3D · lema «Every play, rebuilt in 3D».
+- Voz: **Hank** `6F5Zhi321D3Oq7v1oNT4` (ElevenLabs, eleven_v4_turbo, en; elegida por el usuario el 20-dic).
 - Colores: holograma cian `#29d3ff` (ofensiva = O), naranja `#ff7a1a` (defensa = X, rutas), pasto nocturno casi negro.
 - Arte: `canales/arte/snap_theory/` (Flow, Nano Banana 3). Alternativas en `flow/`.
 

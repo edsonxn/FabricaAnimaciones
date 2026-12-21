@@ -1,0 +1,238 @@
+{
+ "de": 0,
+ "a": 14.0,
+ "ancho": 1920,
+ "alto": 1080,
+ "modulos": [
+  "/nucleo/atlas3d/nfl/nfl.js"
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 2.15,
+   "dist": 4.6,
+   "incl": -5,
+   "giro": 205,
+   "fov": 34
+  },
+  {
+   "t": 7,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 2.2,
+   "dist": 4.0,
+   "incl": -3,
+   "giro": 180,
+   "fov": 34
+  },
+  {
+   "t": 14.0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 2.25,
+   "dist": 4.4,
+   "incl": -2,
+   "giro": 150,
+   "fov": 34
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "estadio_nfl",
+   "dia": true,
+   "zonas": {
+    "der": {
+     "color": "#0b2347",
+     "color2": "rgba(200,16,46,.07)"
+    },
+    "izq": {
+     "color": "#004c54",
+     "color2": "rgba(165,172,175,.06)"
+    }
+   },
+   "publico": {
+    "densidad": 0.93
+   },
+   "exterior": true,
+   "solDir": ".31, .46, .83"
+  },
+  {
+   "tipo": "utileria_nfl",
+   "items": [
+    {
+     "tipo": "pedestal",
+     "pos": [
+      0,
+      0
+     ],
+     "ancho": 2.6,
+     "fondo": 1.5,
+     "alto": 1.1,
+     "giro": 180
+    }
+   ]
+  },
+  {
+   "tipo": "jugadores_nfl",
+   "fichas": false,
+   "modelo": "/videos/nfl_philly_special/atlas/modelos/jugador_22654.glb",
+   "equipos": {
+    "PHI": {
+     "camiseta": "#004c54",
+     "numero": "#ffffff",
+     "contorno": "#0c0c0c",
+     "franjaManga": "#a5acaf",
+     "pantalon": "#eef0ee",
+     "casco": "#004c54",
+     "cascoMetal": 0.45,
+     "mascara": "#161616",
+     "medias": "#004c54",
+     "guantes": "#101010",
+     "tacos": "#0e0e0e",
+     "acento": "#a5acaf",
+     "pantalonFranja": "#004c54",
+     "camisetaK": 1.55
+    },
+    "NE": {
+     "camiseta": "#f4f5f2",
+     "numero": "#0b2347",
+     "contorno": "#c8102e",
+     "franjaManga": "#0b2347",
+     "pantalon": "#0b2347",
+     "casco": "#b0b7bc",
+     "cascoMetal": 0.65,
+     "mascara": "#0b2347",
+     "franjaCasco": null,
+     "medias": "#0b2347",
+     "guantes": "#f0f0f0",
+     "tacos": "#0e0e0e",
+     "acento": "#0b2347",
+     "pantalonFranja": "#ffffff"
+    }
+   },
+   "jugadores": [
+    {
+     "id": "foles",
+     "eq": "PHI",
+     "num": 9,
+     "nombre": "",
+     "pos": "QB",
+     "ruta": [
+      [
+       0,
+       -0.4,
+       0
+      ],
+      [
+       99,
+       -0.4,
+       0
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "cascoMano"
+      ]
+     ],
+     "mira": [
+      [
+       -99,
+       [
+        0.4,
+        0.05
+       ]
+      ]
+     ],
+     "y": 1.1,
+     "alto": 1.12,
+     "bronce": true,
+     "sinCasco": true,
+     "cascoMano": true,
+     "piel": "#c9967e"
+    },
+    {
+     "id": "doug",
+     "eq": "PHI",
+     "num": 0,
+     "nombre": "",
+     "pos": "COACH",
+     "ruta": [
+      [
+       0,
+       0.42,
+       0
+      ],
+      [
+       99,
+       0.42,
+       0
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "platica"
+      ]
+     ],
+     "mira": [
+      [
+       -99,
+       [
+        -0.4,
+        -0.05
+       ]
+      ]
+     ],
+     "y": 1.1,
+     "alto": 1.08,
+     "bronce": true,
+     "sinCasco": true,
+     "gorraBronce": true,
+     "piel": "#c9967e"
+    }
+   ],
+   "balon": [],
+   "reloj": [
+    [
+     0,
+     0
+    ],
+    [
+     99,
+     0
+    ]
+   ]
+  }
+ ],
+ "anclas": {},
+ "sol": [
+  15.0,
+  22.0,
+  40.0
+ ],
+ "fondo": "#04060a",
+ "far": 900,
+ "near": 0.05,
+ "ambientacion": {
+  "ao": 0.8,
+  "bruma": 0.05,
+  "brumaColor": "#c9d5df",
+  "tinte": [
+   1.03,
+   1.0,
+   0.96
+  ],
+  "sat": 1.05,
+  "contraste": 1.16,
+  "vineta": 0.22
+ },
+ "desenfoque": 4.0,
+ "focoRango": 0.14,
+ "sombra": {
+  "min": 6
+ },
+ "bloom": 0.6
+}

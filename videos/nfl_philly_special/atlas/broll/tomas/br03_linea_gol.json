@@ -1,0 +1,245 @@
+{
+ "de": 0,
+ "a": 28.0,
+ "ancho": 1920,
+ "alto": 1080,
+ "modulos": [
+  "/nucleo/atlas3d/nfl/nfl.js"
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 1.015,
+   "v": 0.08021,
+   "y": 0.35,
+   "dist": 6.0,
+   "incl": 6,
+   "giro": 280,
+   "fov": 38
+  },
+  {
+   "t": 12,
+   "u": 1.015,
+   "v": 0.40255,
+   "y": 0.35,
+   "dist": 6.5,
+   "incl": 6,
+   "giro": 272,
+   "fov": 38
+  },
+  {
+   "t": 28,
+   "u": 1.015,
+   "v": 0.85982,
+   "y": 0.35,
+   "dist": 6.0,
+   "incl": 6,
+   "giro": 264,
+   "fov": 38
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "estadio_nfl",
+   "dia": true,
+   "zonas": {
+    "der": {
+     "color": "#0b2347",
+     "color2": "rgba(200,16,46,.07)"
+    },
+    "izq": {
+     "color": "#004c54",
+     "color2": "rgba(165,172,175,.06)"
+    }
+   },
+   "publico": {
+    "densidad": 0.93
+   }
+  },
+  {
+   "tipo": "jugadores_nfl",
+   "modelo": "/videos/nfl_philly_special/atlas/modelos/jugador_22654.glb",
+   "equipos": {
+    "PHI": {
+     "camiseta": "#004c54",
+     "numero": "#ffffff",
+     "contorno": "#0c0c0c",
+     "franjaManga": "#a5acaf",
+     "pantalon": "#eef0ee",
+     "casco": "#004c54",
+     "cascoMetal": 0.45,
+     "mascara": "#161616",
+     "medias": "#004c54",
+     "guantes": "#101010",
+     "tacos": "#0e0e0e",
+     "acento": "#a5acaf",
+     "pantalonFranja": "#004c54",
+     "camisetaK": 1.55
+    },
+    "NE": {
+     "camiseta": "#f4f5f2",
+     "numero": "#0b2347",
+     "contorno": "#c8102e",
+     "franjaManga": "#0b2347",
+     "pantalon": "#0b2347",
+     "casco": "#b0b7bc",
+     "cascoMetal": 0.65,
+     "mascara": "#0b2347",
+     "franjaCasco": null,
+     "medias": "#0b2347",
+     "guantes": "#f0f0f0",
+     "tacos": "#0e0e0e",
+     "acento": "#0b2347",
+     "pantalonFranja": "#ffffff"
+    },
+    "PHI_COACH": {
+     "camiseta": "#004c54",
+     "numero": "#004c54",
+     "pantalon": "#1c1f22",
+     "gorra": "#004c54",
+     "medias": "#1c1f22",
+     "guantes": "#c79a7a",
+     "tacos": "#111111"
+    },
+    "REF": {
+     "camiseta": "#f2f2f2",
+     "rayas": "#111111",
+     "numero": "#111111",
+     "contorno": null,
+     "pantalon": "#f2f2f2",
+     "gorra": "#141414",
+     "medias": "#111111",
+     "guantes": "#b07a58",
+     "tacos": "#0e0e0e"
+    },
+    "NE_STAFF": {
+     "camiseta": "#0b2347",
+     "numero": "#0b2347",
+     "pantalon": "#1c1f22",
+     "gorra": "#0b2347",
+     "medias": "#1c1f22",
+     "guantes": "#c79a7a",
+     "tacos": "#111111"
+    }
+   },
+   "jugadores": [
+    {
+     "id": "ref",
+     "eq": "REF",
+     "num": "",
+     "nombre": "",
+     "pos": "OFF",
+     "ruta": [
+      [
+       0,
+       54.0,
+       -6.0
+      ],
+      [
+       99,
+       54.0,
+       -6.0
+      ]
+     ],
+     "poses": [
+      [
+       -9,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       -9,
+       [
+        40,
+        -6
+       ]
+      ]
+     ],
+     "piel": "#c79a7a"
+    },
+    {
+     "id": "j1",
+     "eq": "PHI",
+     "num": 62,
+     "nombre": "",
+     "pos": "O",
+     "ruta": [
+      [
+       0,
+       55.0,
+       -30.0
+      ],
+      [
+       28,
+       55.0,
+       26.0
+      ]
+     ],
+     "poses": [
+      [
+       -9,
+       "corre"
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "j2",
+     "eq": "NE",
+     "num": 95,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       57.5,
+       22.0
+      ],
+      [
+       28,
+       57.5,
+       -30.0
+      ]
+     ],
+     "poses": [
+      [
+       -9,
+       "corre"
+      ]
+     ],
+     "piel": "#4a2e1e"
+    }
+   ],
+   "balon": []
+  }
+ ],
+ "anclas": {},
+ "sol": [
+  -56.0,
+  46.0,
+  40.0
+ ],
+ "fondo": "#04060a",
+ "far": 900,
+ "near": 0.05,
+ "ambientacion": {
+  "ao": 0.8,
+  "bruma": 0.05,
+  "brumaColor": "#c9d5df",
+  "tinte": [
+   1.03,
+   1.0,
+   0.96
+  ],
+  "sat": 1.1,
+  "contraste": 1.16,
+  "vineta": 0.22
+ },
+ "desenfoque": 5.0,
+ "focoRango": 0.14,
+ "sombra": {
+  "min": 6
+ },
+ "bloom": 0.6
+}

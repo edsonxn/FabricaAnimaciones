@@ -1,0 +1,158 @@
+{
+ "ancla": {
+  "archivo": "E:/Gaia Eterna/ARENAS/2026-12-19 18-31-58.mkv",
+  "t": 212.5
+ },
+ "glb": "videos/_kit_atlas3d/wx/mundo/maldraxxus_coliseo.glb",
+ "marco": [
+  2179.0,
+  2329.0,
+  2757.0,
+  2907.0
+ ],
+ "pose": {
+  "glTF": [
+   2252.14,
+   2817.69,
+   3261.49,
+   27.1,
+   186.97,
+   34.8,
+   59.06,
+   904.242
+  ],
+  "claves": "tx tz ty d yaw pitch vfov ppx (glTF; ppx EFECTIVO en px de 1920)",
+  "error": "PnP con 4 esquinas de la banda dorada de la trampilla (9mal_maldraxxus_trapdoor01_set0 obj_1) y la cámara medida en R1 (vfov 59.06, ppx 904.2): residuo <= 22 px; la arista de la losa exterior cae sobre su línea del cuadro (comprobado sin usarla en el ajuste)",
+  "atlas": {
+   "u": 0.4876,
+   "v": 0.4046,
+   "y_glTF": 3261.49,
+   "dist": 18.067,
+   "giro": -186.97,
+   "incl": 34.8,
+   "fov": 59.06,
+   "ppx": -0.029
+  }
+ },
+ "jugadores": {
+  "Gaia": {
+   "x": 2252.15,
+   "z": 2817.68,
+   "uv": [
+    0.4877,
+    0.4045
+   ],
+   "bando": "aliado",
+   "clase": "Sacerdote Disciplina (en rana)",
+   "placa_px": [
+    904,
+    540
+   ],
+   "alto_placa": 1.5
+  },
+  "Hagarth": {
+   "x": 2248.1,
+   "z": 2824.2,
+   "uv": [
+    0.4607,
+    0.448
+   ],
+   "bando": "aliado",
+   "clase": "Paladín Reprensión",
+   "placa_px": [
+    1000,
+    390
+   ],
+   "alto_placa": 2.8
+  },
+  "Peanutmage": {
+   "x": 2232.36,
+   "z": 2816.24,
+   "uv": [
+    0.3557,
+    0.3949
+   ],
+   "bando": "aliado",
+   "clase": "Maga Escarcha",
+   "placa_px": [
+    1600,
+    483
+   ],
+   "alto_placa": 2.8
+  },
+  "Jwsinglemalt": {
+   "x": 2246.27,
+   "z": 2814.71,
+   "uv": [
+    0.4485,
+    0.3847
+   ],
+   "bando": "rival",
+   "clase": "Guerrero Furia",
+   "placa_px": [
+    1145,
+    548
+   ],
+   "alto_placa": 2.8
+  },
+  "Kåpucchi": {
+   "x": 2236.6,
+   "z": 2811.64,
+   "uv": [
+    0.384,
+    0.3643
+   ],
+   "bando": "rival",
+   "clase": "Druida Feral",
+   "placa_px": [
+    1575,
+    593
+   ],
+   "alto_placa": 2.8
+  },
+  "Vibrationz": {
+   "x": 2228.6,
+   "z": 2819.31,
+   "uv": [
+    0.3307,
+    0.4154
+   ],
+   "bando": "rival",
+   "clase": "Chamán Restauración (sanador)",
+   "placa_px": [
+    1640,
+    425
+   ],
+   "alto_placa": 2.8
+  }
+ },
+ "nota_posiciones": "placas proyectadas al piso (y 3260) a 2,8 yd de altura; Gaia = punto al que mira la cámara. Error estimado ±2 m (las placas se apilan).",
+ "pilares": "en 212.5 NO se ve ningún pilar alrededor de la trampilla (en el GLB hay 3 cuadrados a 2229.8,2809.8 · 2277.7,2809.6 · 2253.8,2863.3; en R2 sí hay uno de pie): en el aéreo de R3 van ESCONDIDOS",
+ "distancias_m": {
+  "Vibrationz-Jwsinglemalt": 16.7,
+  "Hagarth-Jwsinglemalt": 8.8,
+  "Peanutmage-Jwsinglemalt": 12.8,
+  "Gaia-Jwsinglemalt": 6.0,
+  "Kåpucchi-Jwsinglemalt": 9.3
+ },
+ "vida_jw_mil": {
+  "208.6": 956,
+  "209.5": 857,
+  "210.5": 879,
+  "211.5": 773,
+  "212.5": 609,
+  "213.5": 519,
+  "214.5": 477,
+  "215.5": 458,
+  "max": 1175.58
+ },
+ "vibrationz": "marco de arena: vida llena (1205-1210 mil) todo el tramo; ícono de borde ROJO con cuenta atrás (5.4 en 207.5 → 0.4 en 212.5 = un control de ~6 s que acaba ~212.9; ícono oscuro con rayo, sin identificar: ¿Martillo de justicia de Hagarth?, NO confirmado); sin barra de lanzamiento de 208.6 a 213.5; lanza «Ola de sanación» (con tiempo de lanzamiento) en 214.5-215.5.",
+ "afirmaciones_seguras": [
+  "Vibrationz NO estaba lejos: ~17 m de Jwsinglemalt, con piso abierto entre los dos en el cuadro (ningún pilar levantado).",
+  "Vibrationz tenía la vida llena: nadie lo apretaba.",
+  "Mientras Gaia era rana, Jw bajó de 956 mil (81 %%) a 519 mil (44 %%) entre 208.6 y 213.5 y su chamán no lanzó NADA en ese tramo; su primera cura (Ola de sanación) empieza en ~214.5.",
+  "En su marco hubo un control (borde rojo) que le acabó ~212.9: estuvo un rato sin poder curar; el nombre del hechizo NO se afirma.",
+  "Hagarth estaba a ~9 m de Jw y Peanutmage a ~13 m (a distancia, junto a Kåpucchi y Vibrationz)."
+ ],
+ "unidades": "x,z del GLB (1 = 1 yarda = 0.914 m); uv del marco para atlas.js"
+}

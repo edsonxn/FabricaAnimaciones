@@ -1,0 +1,290 @@
+{
+ "poseJuego": true,
+ "fondo": "#2c3f2e",
+ "nearAuto": true,
+ "sol": [
+  -70,
+  34,
+  -45
+ ],
+ "luz": 2.3,
+ "ambientacion": {
+  "ao": 0.45,
+  "bruma": 0.22,
+  "brumaColor": "#4f7a52",
+  "tinte": [
+   0.9,
+   1.3,
+   0.9
+  ],
+  "relleno": 1.0,
+  "sol": 1.0,
+  "vineta": 0,
+  "sat": 1.0,
+  "contraste": 1.0
+ },
+ "estrella": "«¿su chamán lo curó?» → línea de visión LIMPIA de Vibrationz a Jw y la jaula roja de su control → principio 1: lo que dice la voz se ve",
+ "desenfoque": [
+  [
+   0,
+   0
+  ],
+  [
+   0.4,
+   0
+  ],
+  [
+   2.2,
+   3
+  ],
+  [
+   5.0,
+   3
+  ],
+  [
+   6.8,
+   0
+  ]
+ ],
+ "ancho": 2880,
+ "alto": 1620,
+ "de": 0,
+ "a": 7.0,
+ "capas": [
+  {
+   "tipo": "mundo",
+   "gltf": "/videos/_kit_atlas3d/wx/mundo/maldraxxus_coliseo.glb",
+   "marco": [
+    2179.0,
+    2329.0,
+    2757.0,
+    2907.0
+   ],
+   "oculta": "largepillar"
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.4877,
+   "v": 0.4045,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "GAIA",
+   "sub": "EN RANA",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/disc_x4.jpg",
+   "color": "#35d6e8",
+   "alto": 4.667,
+   "t0": 1.7,
+   "t1": 5.25,
+   "ancla": "gaia",
+   "cc": [
+    {
+     "t0": 2.1,
+     "t1": 5.25,
+     "color": "#7dff4a",
+     "forma": "jaula"
+    }
+   ]
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.4485,
+   "v": 0.3847,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "JWSINGLEMALT",
+   "sub": "GUERRERO FURIA",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/furia_x4.jpg",
+   "color": "#ff3b30",
+   "alto": 4.667,
+   "t0": 1.9,
+   "t1": 5.25,
+   "ancla": "jw",
+   "golpes": [
+    2.4000000000000004,
+    2.75,
+    3.1,
+    3.5,
+    3.9000000000000004,
+    4.300000000000001
+   ]
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.4607,
+   "v": 0.448,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "HAGARTH",
+   "sub": "PALADÍN",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/ret_x4.jpg",
+   "color": "#35d6e8",
+   "alto": 4.667,
+   "t0": 2.05,
+   "t1": 5.25,
+   "ancla": "hagarth"
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.3557,
+   "v": 0.3949,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "PEANUTMAGE",
+   "sub": "MAGA ESCARCHA",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/mago_escarcha_x4.jpg",
+   "color": "#35d6e8",
+   "alto": 4.667,
+   "t0": 2.15,
+   "t1": 5.25,
+   "ancla": "peanut"
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.384,
+   "v": 0.3643,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "KÅPUCCHI",
+   "sub": "DRUIDA FERAL",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/feral_x4.jpg",
+   "color": "#ff3b30",
+   "alto": 4.667,
+   "t0": 2.25,
+   "t1": 5.25,
+   "ancla": "kapucchi"
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.3307,
+   "v": 0.4154,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "VIBRATIONZ",
+   "sub": "SANADOR",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/resto_chaman_x4.jpg",
+   "color": "#ff3b30",
+   "alto": 4.667,
+   "t0": 2.4,
+   "t1": 5.25,
+   "ancla": "vibrationz",
+   "cc": [
+    {
+     "t0": 2.7,
+     "t1": 4.4,
+     "color": "#ff3b30",
+     "forma": "jaula"
+    }
+   ]
+  },
+  {
+   "tipo": "linea_vision",
+   "de": [
+    0.3307,
+    0.4154
+   ],
+   "a": [
+    0.4485,
+    0.3847
+   ],
+   "ygDe": 3260.0,
+   "ygA": 3260.0,
+   "dyDe": 3.33,
+   "dyA": 3.33,
+   "t0": 2.7,
+   "t1": 5.1,
+   "color": "#9dffb8",
+   "ancho": 0.18,
+   "ancla": "vision"
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.4876,
+   "v": 0.4046,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.49
+  },
+  {
+   "t": 0.4,
+   "u": 0.4876,
+   "v": 0.4046,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.49
+  },
+  {
+   "u": 0.3885,
+   "v": 0.41412,
+   "dist": 40.0,
+   "incl": 56,
+   "giro": -131.2,
+   "fov": 50,
+   "ppx": 0.0,
+   "yg": 3261.0,
+   "t": 1.3
+  },
+  {
+   "u": 0.3885,
+   "v": 0.41412,
+   "dist": 37.33,
+   "incl": 58,
+   "giro": -100.4,
+   "fov": 42,
+   "ppx": 0.0,
+   "yg": 3261.0,
+   "t": 2.2
+  },
+  {
+   "u": 0.3885,
+   "v": 0.41412,
+   "dist": 34.67,
+   "incl": 54,
+   "giro": -108.4,
+   "fov": 42,
+   "ppx": 0.0,
+   "yg": 3261.0,
+   "t": 5.0
+  },
+  {
+   "u": 0.3885,
+   "v": 0.41412,
+   "dist": 40.0,
+   "incl": 56,
+   "giro": -131.2,
+   "fov": 50,
+   "ppx": 0.0,
+   "yg": 3261.0,
+   "t": 5.9
+  },
+  {
+   "t": 6.8,
+   "u": 0.4876,
+   "v": 0.4046,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.49
+  },
+  {
+   "t": 7.0,
+   "u": 0.4876,
+   "v": 0.4046,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.49
+  }
+ ]
+}

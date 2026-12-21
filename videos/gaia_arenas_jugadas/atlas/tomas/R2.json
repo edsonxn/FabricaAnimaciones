@@ -1,0 +1,295 @@
+{
+ "poseJuego": true,
+ "fondo": "#2c3f2e",
+ "nearAuto": true,
+ "sol": [
+  60,
+  34,
+  -45
+ ],
+ "luz": 2.3,
+ "ambientacion": {
+  "ao": 0.45,
+  "bruma": 0.22,
+  "brumaColor": "#4f7a52",
+  "tinte": [
+   0.9,
+   1.3,
+   0.9
+  ],
+  "relleno": 1.0,
+  "sol": 1.0,
+  "vineta": 0,
+  "sat": 1.0,
+  "contraste": 1.0
+ },
+ "estrella": "«¿el pilar le tapaba?» → a ras de piso, la línea Gaia→Jw pasa LIMPIA y el pilar se desliza DETRÁS de ella con el travelling",
+ "desenfoque": [
+  [
+   0,
+   0
+  ],
+  [
+   0.4,
+   0
+  ],
+  [
+   2.2,
+   2.5
+  ],
+  [
+   5.0,
+   2.5
+  ],
+  [
+   6.8,
+   0
+  ]
+ ],
+ "ancho": 2880,
+ "alto": 1620,
+ "de": 0,
+ "a": 7.0,
+ "capas": [
+  {
+   "tipo": "mundo",
+   "gltf": "/videos/_kit_atlas3d/wx/mundo/maldraxxus_coliseo.glb",
+   "marco": [
+    2179.0,
+    2329.0,
+    2757.0,
+    2907.0
+   ]
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.4661,
+   "v": 0.6199,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "GAIA",
+   "sub": "SACERDOTE DISC.",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/disc_x4.jpg",
+   "color": "#35d6e8",
+   "alto": 4.333,
+   "t0": 1.7,
+   "t1": 5.25,
+   "ancla": "gaia"
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.5831,
+   "v": 0.5987,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "JWSINGLEMALT",
+   "sub": "GUERRERO FURIA",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/furia_x4.jpg",
+   "color": "#ff3b30",
+   "alto": 4.333,
+   "t0": 1.9,
+   "t1": 5.25,
+   "ancla": "jw",
+   "golpes": [
+    2.5,
+    3.0,
+    3.6,
+    4.2
+   ]
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.558,
+   "v": 0.5899,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "HAGARTH",
+   "sub": "PALADÍN",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/ret_x4.jpg",
+   "color": "#35d6e8",
+   "alto": 4.333,
+   "t0": 2.05,
+   "t1": 5.25,
+   "ancla": "hagarth"
+  },
+  {
+   "tipo": "ficha_arena",
+   "u": 0.6017,
+   "v": 0.5634,
+   "yg": 3260.0,
+   "dy": 0.0,
+   "nombre": "PEANUTMAGE",
+   "sub": "BLOQUE DE HIELO",
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/mago_escarcha_x4.jpg",
+   "color": "#35d6e8",
+   "alto": 4.333,
+   "t0": 2.15,
+   "t1": 5.25,
+   "ancla": "peanut",
+   "cc": [
+    {
+     "t0": 2.3000000000000003,
+     "t1": 5.25,
+     "color": "#8fd8ff",
+     "forma": "jaula"
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#0c1610",
+    "abajo": "#3a5a3e",
+    "op": [
+     [
+      0.4,
+      0
+     ],
+     [
+      1.2000000000000002,
+      1
+     ],
+     [
+      5.6,
+      1
+     ],
+     [
+      6.6,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#3a5a3e",
+    "densidad": [
+     [
+      0.4,
+      0
+     ],
+     [
+      1.2000000000000002,
+      0.012
+     ],
+     [
+      5.6,
+      0.012
+     ],
+     [
+      6.6,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "linea_vision",
+   "de": [
+    0.4661,
+    0.6199
+   ],
+   "a": [
+    0.5831,
+    0.5987
+   ],
+   "ygDe": 3260.0,
+   "ygA": 3260.0,
+   "dyDe": 1.2,
+   "dyA": 1.2,
+   "t0": 2.0,
+   "t1": 5.2,
+   "color": "#7dffa0",
+   "ancho": 0.147,
+   "ancla": "vision"
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.466,
+   "v": 0.6199,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.5
+  },
+  {
+   "t": 0.4,
+   "u": 0.466,
+   "v": 0.6199,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.5
+  },
+  {
+   "u": 0.55222,
+   "v": 0.61297,
+   "dist": 34.67,
+   "incl": 34,
+   "fov": 46,
+   "ppx": 0.0,
+   "yg": 3261.2,
+   "t": 1.3,
+   "giro": -168.51
+  },
+  {
+   "u": 0.55222,
+   "v": 0.61297,
+   "dist": 36.0,
+   "incl": 22,
+   "fov": 40,
+   "ppx": 0.0,
+   "yg": 3261.2,
+   "t": 2.2,
+   "giro": -158.51
+  },
+  {
+   "u": 0.55222,
+   "v": 0.61297,
+   "dist": 36.0,
+   "incl": 22,
+   "fov": 40,
+   "ppx": 0.0,
+   "yg": 3261.2,
+   "t": 5.0,
+   "giro": -176.51
+  },
+  {
+   "u": 0.55222,
+   "v": 0.61297,
+   "dist": 34.67,
+   "incl": 34,
+   "fov": 46,
+   "ppx": 0.0,
+   "yg": 3261.2,
+   "t": 5.9,
+   "giro": -178.51
+  },
+  {
+   "t": 6.8,
+   "u": 0.466,
+   "v": 0.6199,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.5
+  },
+  {
+   "t": 7.0,
+   "u": 0.466,
+   "v": 0.6199,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 3261.5
+  }
+ ]
+}

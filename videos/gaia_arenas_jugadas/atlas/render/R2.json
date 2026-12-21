@@ -1,0 +1,128 @@
+{
+ "ancla": {
+  "archivo": "E:/Gaia Eterna/ARENAS/2026-12-19 18-31-58.mkv",
+  "t": 439.0
+ },
+ "glb": "videos/_kit_atlas3d/wx/mundo/maldraxxus_coliseo.glb",
+ "marco": [
+  2179.0,
+  2329.0,
+  2757.0,
+  2907.0
+ ],
+ "pose": {
+  "glTF": [
+   2248.9,
+   2849.99,
+   3261.5,
+   36.93,
+   182.51,
+   42.27,
+   59.06,
+   904.242
+  ],
+  "claves": "tx tz ty d yaw pitch vfov ppx (glTF; ppx EFECTIVO en px de 1920)",
+  "error": "ajuste por mínimos cuadrados con la cámara medida en R1 (vfov 59.06, ppx 904.2): esquina y arista lejana de la banda dorada de la trampilla (obj_1) + pie y anillo del pilar cuadrado (2253.8, 2863.3): residuo <= 6 px; render por software encimado: el pilar, la muralla de huesos y la banda caen sobre el juego",
+  "atlas": {
+   "u": 0.466,
+   "v": 0.6199,
+   "y_glTF": 3261.5,
+   "dist": 24.62,
+   "giro": -182.51,
+   "incl": 42.27,
+   "fov": 59.06,
+   "ppx": -0.029
+  }
+ },
+ "jugadores": {
+  "Gaia": {
+   "x": 2248.91,
+   "z": 2849.99,
+   "uv": [
+    0.4661,
+    0.6199
+   ],
+   "bando": "aliado",
+   "clase": "Sacerdote Disciplina",
+   "placa_px": [
+    904,
+    540
+   ],
+   "alto_placa": 1.5
+  },
+  "Jwsinglemalt": {
+   "x": 2266.47,
+   "z": 2846.8,
+   "uv": [
+    0.5831,
+    0.5987
+   ],
+   "bando": "rival",
+   "clase": "Guerrero Furia",
+   "placa_px": [
+    403,
+    589
+   ],
+   "alto_placa": 2.8
+  },
+  "Hagarth": {
+   "x": 2262.7,
+   "z": 2845.48,
+   "uv": [
+    0.558,
+    0.5899
+   ],
+   "bando": "aliado",
+   "clase": "Paladín Reprensión",
+   "placa_px": [
+    503,
+    613
+   ],
+   "alto_placa": 2.8
+  },
+  "Peanutmage": {
+   "x": 2269.25,
+   "z": 2841.51,
+   "uv": [
+    0.6017,
+    0.5634
+   ],
+   "bando": "aliado",
+   "clase": "Maga Escarcha (en Bloque de hielo)",
+   "placa_px": [
+    270,
+    740
+   ],
+   "alto_placa": 1.5
+  }
+ },
+ "fuera_de_cuadro": "Vibrationz y Kåpucchi no tienen placa en 439.0: su posición NO se afirma",
+ "linea_vision": {
+  "de": "Gaia",
+  "a": "Jwsinglemalt",
+  "largo_m": 16.3,
+  "resultado": "LIMPIA: el segmento Gaia→Jw a +1, +1,5, +2 y +2,5 yd sobre el piso no corta ningún triángulo del GLB del coliseo; el pilar más cercano (2253.8, 2863.3) queda a 13,9 yd de la línea (mitad de su ancho ≤ 8,5); los otros dos a 39 y 44 yd",
+  "afirmacion": "el pilar NO le tapaba a Jw: lo tenía a la vista"
+ },
+ "hud": {
+  "jw_vida": {
+   "437.5": "478 mil (41 %)",
+   "438.5": "406 mil (34 %)",
+   "439.0": "304 mil (26 %)",
+   "440.0": "~210 mil (~18 %)",
+   "441.0": "~147 mil (~12 %)",
+   "max": "1.175.580"
+  },
+  "jw_lanza": "«Lanzamiento destrozador» en 439.0",
+  "vibrationz": "vida llena (1209-1210 mil); lanza «Ola de sanación» de 438.5 a 440.0",
+  "gaia": "en 440.0 y 441.0 sale en rojo «No puedes hacer eso en movimiento»: intentó un hechizo con tiempo de lanzamiento mientras se movía",
+  "peanutmage": "en Bloque de hielo (cristal azul) en 439.0"
+ },
+ "afirmaciones_seguras": [
+  "El pilar no cortaba la visión: Gaia tenía a Jw a la vista, a unos 16 m.",
+  "Jw estaba al 26 % y bajando (41 % → 12 % de 437.5 a 441.0) con Hagarth encima.",
+  "Su chamán estaba lanzando Ola de sanación (438.5-440.0).",
+  "A los 440 s el juego le dice a Gaia «No puedes hacer eso en movimiento»."
+ ],
+ "unidades": "x,z del GLB (1 = 1 yarda = 0.914 m); uv del marco para atlas.js"
+}

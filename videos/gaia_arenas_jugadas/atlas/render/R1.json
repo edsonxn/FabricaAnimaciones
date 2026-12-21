@@ -1,0 +1,114 @@
+{
+ "ancla": {
+  "archivo": "E:/Gaia Eterna/ARENAS/2026-12-19 18-54-44.mkv",
+  "t": 494.2
+ },
+ "glb": "videos/_kit_atlas3d/wx/mundo/lordaeron_ruinas.glb",
+ "marco": [
+  1502.0,
+  1802.0,
+  1142.0,
+  1442.0
+ ],
+ "pose": {
+  "glTF": [
+   1672.835,
+   1271.3975,
+   42.22,
+   30.595,
+   20.63,
+   35.68,
+   59.06,
+   904.242
+  ],
+  "claves": "tx tz ty d yaw pitch vfov ppx (glTF)",
+  "iou_peste": 0.722,
+  "error": "cuadro Atlas = render Blender a 0,4 px tras corregir ppx (ORB, 776 puntos); contra el juego: contorno de la peste IoU .72, reja izquierda ~50-100 px (fuera de la franja 4:5; aceptado por el director)",
+  "atlas": {
+   "u": 0.5695,
+   "v": 0.4313,
+   "y_glTF": 42.22,
+   "dist": 10.198,
+   "giro": -20.63,
+   "incl": 35.68,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  "nota_ppx": "ppx EFECTIVO (Blender usaba shift/1920 con sensor vertical = corrimiento real/1080): 860.875 nominal -> 904.242"
+ },
+ "jugadores": {
+  "Chonn": {
+   "x": 1692.53,
+   "z": 1254.08,
+   "uv": [
+    0.6351,
+    0.3736
+   ],
+   "bando": "rival",
+   "clase": "Monje Viajero del viento",
+   "placa_px": [
+    1128,
+    375
+   ]
+  },
+  "Blowëd": {
+   "x": 1688.06,
+   "z": 1252.0,
+   "uv": [
+    0.6202,
+    0.3667
+   ],
+   "bando": "rival",
+   "clase": "Guerrero Furia",
+   "placa_px": [
+    1038,
+    372
+   ]
+  },
+  "Fatemonk": {
+   "x": 1694.77,
+   "z": 1248.37,
+   "uv": [
+    0.6426,
+    0.3546
+   ],
+   "bando": "aliado",
+   "clase": "Monje Viajero del viento",
+   "placa_px": [
+    1110,
+    330
+   ]
+  },
+  "Gaia": {
+   "x": 1675.83,
+   "z": 1266.2,
+   "uv": [
+    0.5794,
+    0.414
+   ],
+   "bando": "aliado",
+   "clase": "Sacerdote Disciplina",
+   "placa_px": [
+    930,
+    475
+   ],
+   "y": 41.0
+  }
+ },
+ "fuera_de_cuadro": {
+  "Ïtachï": "Monje Tejedor de niebla (sanador rival): su placa NO sale en 494.2; en 492 su placa está junto a Gaia (la acababa de dormir con la Canción de Chi-Ji). Marco de arena: 958 mil (vida llena) de 489 a 496 con un aura de tiempo (4.5 s en 492 → 0.5 s en 496; ícono azul en espiral, sin identificar).",
+  "Pheenrix": "Brujo Destrucción (aliado): no sale en 494.2"
+ },
+ "distancias_m": {
+  "Chonn-Blowëd": 4.5,
+  "Chonn-Fatemonk": 5.6,
+  "Chonn-Gaia (en planta)": 18.9
+ },
+ "afirmaciones_seguras": [
+  "Gaia canaliza en el aire (~6 m sobre el piso) a ~19 m en planta de Chonn, con Fatemonk a ~6 m de él (aliado encima).",
+  "Blowëd (compañero de Chonn) está pegado a él (~5 m): está cerca pero es Furia, no cura.",
+  "El único sanador rival, Ïtachï, no está en el plano de Chonn en 494.2; Chonn baja de 658 mil (59.7 %%) en 494.2 a 432 mil (34.1 %%) en 496 y muere en 497.",
+  "NO se puede afirmar con la imagen que Ïtachï no tuviera visión o distancia a Chonn (no sale en cuadro): decir «su sanador estaba lejos, con Gaia» solo si el director lo ve en 492-497."
+ ],
+ "unidades": "x,z del GLB (1 = 1 yarda = 0.914 m); uv del marco para atlas.js"
+}

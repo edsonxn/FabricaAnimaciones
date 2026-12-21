@@ -1,0 +1,56 @@
+{
+ "ancho": 2880,
+ "alto": 1620,
+ "de": 0,
+ "a": 1.0,
+ "fondo": "#07080a",
+ "nearAuto": true,
+ "capas": [
+  {
+   "tipo": "mundo",
+   "gltf": "/videos/_kit_atlas3d/wx/mundo/lordaeron_ruinas.glb",
+   "marco": [
+    1502.0,
+    1802.0,
+    1142.0,
+    1442.0
+   ],
+   "anexos": [
+    "/videos/gaia_arenas_jugadas/atlas/peste_R1.glb"
+   ],
+   "recorte": [
+    [
+     1659,
+     1674,
+     1273,
+     1283,
+     40.5
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5695,
+   "v": 0.4313,
+   "dist": 10.198,
+   "incl": 35.68,
+   "giro": -20.63,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 42.22
+  },
+  {
+   "t": 1,
+   "u": 0.5695,
+   "v": 0.4313,
+   "dist": 10.198,
+   "incl": 35.68,
+   "giro": -20.63,
+   "fov": 59.06,
+   "ppx": -0.029,
+   "yg": 42.22
+  }
+ ]
+}

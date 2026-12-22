@@ -8,9 +8,10 @@ Vertical 1080x1920, ~95 s · perfil PERSONAL de Facebook de Edson · voz clonada
 - [x] Música: Lyria dio 402 (AI Studio sin saldo) → `codigo/musica.py` arma `audio/musica.mp3` con `jch_gorditas__antes_lyria_tramo2` (biblioteca, sin usar); se calla en «falso» y en «cero». Si él recarga AI Studio: tamborazo con `LYRIA` de guion.py (0.08 US$; correr con PYTHONPATH = carpeta del video)
 - [x] Render mudo (2978 cuadros, 119 s) y 1.er MASTER: detectores OK; −15.3 LUFS; Whisper entendió 12 de 13 (la campana pisaba «Una sola noche»)
 - [x] 2.º MASTER y copia 720p de 9.1 MB (`_subir_fb/jch_feria_2027_fb.mp4`), enseñada a Edson el 21-dic ~21:30. SIN publicar
-- [ ] ◐ `_nota.log` (turno): `codigo/prueba_nota.py` busca qué sonido pisa «Una sola noche de paga» (86.2 s) → ajustar `codigo/sfx.json` Y la línea `S(…)` de reel.js → `mezcla.py --final` + `revisa_master.py`
+- [x] «Una sola noche de paga»: en el tramo suelto (7.5 s) la mezcla ACTUAL se entiende palabra por palabra (`_nota.log`, 8 variantes iguales); el fallo era de Whisper con el video entero. MASTER y copia de 9.1 MB = DEFINITIVOS, no rehacer
+- [ ] ESPERA su sí para publicar (y su nota, si no es 7). Texto: `salida/post_facebook.md`; cómo: memoria `facebook-perfil-personal-subir-por-chrome`
 - [x] `fab.py biblioteca sfx catalogar`
-- [ ] commit solo de archivos propios; PEDIR su sí para publicar
+- [x] commit 9ef0bec
 Todo lo pesado: `python nucleo/atlas3d/turno.py --yo jch_feria_2027 "…"`.
 
 ## Animaciones nuevas (≥ 3)

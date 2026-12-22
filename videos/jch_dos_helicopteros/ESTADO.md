@@ -1,7 +1,7 @@
 # jch_dos_helicopteros — reel «Ya tenemos dos helicópteros» — ESTADO
 - canal: ninguno · perfil PERSONAL de Facebook de Edson · vertical 1080x1920, ~75 s · NO se publica sin su sí · no ligarlo a «Noticias de Juchipila»
 - estilo: Kit Face 3D, plató «Cañón» (`nucleo/face3d/canon.js`, Ajolote 21-dic) · voz = su clon PLANO (cuenta 4) · burla fina, cero aplauso
-- etapa: ✔ MASTER v2 (22-dic 10:16, 74.6 s) · ✔ copia `_subir_fb/jch_dos_helicopteros_fb.mp4` enviada a Edson · ✔ frase del cañón SE QUEDA (22-dic: a Edson le consta que el gobernador llegó en helicóptero) · ☐ su sí para publicar
+- etapa: ✔ MASTER v2 (22-dic 10:16, 74.6 s) · ✔ copia `_subir_fb/jch_dos_helicopteros_fb.mp4` enviada a Edson · ✔ frase del cañón SE QUEDA (22-dic: a Edson le consta que el gobernador llegó en helicóptero) · ✔ PUBLICADO 22-dic ~11:08 con su sí: https://www.facebook.com/reel/998621059708147
 ## Escenas (cada dato es un objeto)
 1 dos: helicópteros sobre Zacatecas; el segundo trae moño de regalo · 2 precio: lote de seminuevos con precio que cambia de 110 a 130 · 3 quincena: bloqueo; 1 moneda = 1 millón, 6 contra 130; uno vuela, la calle queda vacía · 4 piso: pirámide + segundo piso en plano fantasma que se cancela; bicicleta esperando · 5 cañón: camioneta abajo, helicóptero arriba, espectacular · 6 encuesta: escalera de 32, sube dos escalones · 7 cierre: monedas en la plaza de Juchipila
 ## Decisiones sin el usuario
@@ -14,4 +14,4 @@
 - OJO: «la visita llegó por arriba» NO resuelve la falta de fuente (afirma el mismo viaje). Repuesto que no afirma el viaje: «Y para no gastarla, ya tienen dos helicópteros.» Si se usa: canon_0 en guion.py, regrabar, `tiempos.py`, prefijos `gobernador`/`vino` en reel.js y musica.py, letrero POR ARRIBA, quitar la fuente de la visita en pantalla y en el post.
 - 22-dic: Edson contestó «Me consta, déjala» sobre «el gobernador vino por arriba» → la v2 es la versión final; NO es el sí para publicar.
 ## Sesiones
-- 21/22-dic: análisis, guion, kit «Cañón», voz, MASTER v1 y v2. Sigue: «continúa el video jch_dos_helicopteros».
+- 21/22-dic: análisis, guion, kit «Cañón», voz, MASTER v1 y v2. Sigue: medir vistas y comentarios en 48 h (referencia del perfil: Contitlán 28 mil, árbol 26 mil, gobernadores 14 mil).

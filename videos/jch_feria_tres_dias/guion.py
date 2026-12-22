@@ -18,7 +18,7 @@ VOZ = dict(motor="elevenlabs", voice_id="3QkWPKtPhtG7qje5lcqN",
            sin_etiquetas=("laugh", "amused", "warm", "serious", "calm", "whisper", "excit"))
 FONETICA = {}
 CER_MAX_POR_FRASE = {}
-# BORRADOR v3, 22-dic-2026 (v1 muy de frente, v2 demasiado escondida: guion_v1.txt y guion_v2.txt). No grabar hasta que Edson lo apruebe
+# v3 APROBADA por Edson el 22-dic-2026 («que así salga, así como va»). v1 muy de frente, v2 demasiado escondida.
 ESCENAS = [
     {"id": "gancho", "pre": 0.2, "frases": ["Si querías organizar la feria de Juchipila, la presidencia municipal sí te dio chance. Tres días."]},
     {"id": "semana", "frases": [

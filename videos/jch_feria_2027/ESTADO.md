@@ -1,4 +1,4 @@
-# jch_feria_2027 — reel «Le pongo calificación al cartel de la Feria de Juchipila 2027»
+# ⛔ DESCARTADO por Edson (21-dic-2026): NO se publica. jch_feria_2027 — reel «Le pongo calificación al cartel de la Feria de Juchipila 2027»
 Vertical 1080x1920, ~95 s · perfil PERSONAL de Facebook de Edson · voz clonada plana (cuenta 4) · Kit **Face 3D** (`nucleo/face3d`, estreno).
 **NO se publica sin su sí.** No va a YouTube. No ligarlo a «Noticias de Juchipila».
 
@@ -9,7 +9,7 @@ Vertical 1080x1920, ~95 s · perfil PERSONAL de Facebook de Edson · voz clonada
 - [x] Render mudo (2978 cuadros, 119 s) y 1.er MASTER: detectores OK; −15.3 LUFS; Whisper entendió 12 de 13 (la campana pisaba «Una sola noche»)
 - [x] 2.º MASTER y copia 720p de 9.1 MB (`_subir_fb/jch_feria_2027_fb.mp4`), enseñada a Edson el 21-dic ~21:30. SIN publicar
 - [x] «Una sola noche de paga»: en el tramo suelto (7.5 s) la mezcla ACTUAL se entiende palabra por palabra (`_nota.log`, 8 variantes iguales); el fallo era de Whisper con el video entero. MASTER y copia de 9.1 MB = DEFINITIVOS, no rehacer
-- [ ] ESPERA su sí para publicar (y su nota, si no es 7). Texto: `salida/post_facebook.md`; cómo: memoria `facebook-perfil-personal-subir-por-chrome`
+- ⛔ DESCARTADO: «si hago un video aplaudiendo al gobierno quedo como payaso»; quiere burla fina de las fallas, con datos. No se borra nada (el kit y las piezas sirven). Texto: `salida/post_facebook.md`; cómo: memoria `facebook-perfil-personal-subir-por-chrome`
 - [x] `fab.py biblioteca sfx catalogar`
 - [x] commit 9ef0bec
 Todo lo pesado: `python nucleo/atlas3d/turno.py --yo jch_feria_2027 "…"`.

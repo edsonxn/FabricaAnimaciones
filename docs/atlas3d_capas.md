@@ -1242,3 +1242,29 @@ tronco pelado con la luna (usar `duskwoodtree06` y `spookless01`); los edificios
 pasillo sin árboles por donde baja la cámara; `halo` del farol .012-.02 (con .08 quema la calle); las hojas van sin
 brillo especular (salían como papelitos blancos) y los árboles con `oculta: "_B4$"` (destellos aditivos que se recortan en disco sobre los faroles). El obturador de `E.obturador` y la capa `pro` hacen lo
 mismo con el movimiento: usar uno u otro.
+
+## 15. Capas de NOVELA: personajes actuados (21-dic-2026 · Ajolote · `nucleo/atlas3d/capas_novela.js` + `novela.py`) — PRUEBA, no es regla
+Escenas con personajes que hablan, se miran, pelean y caminan dentro de un escenario del juego, SIN mapa. Módulo aparte: no cambia ninguna toma existente.
+Ejemplo completo: `videos/_kit_atlas3d/ajolote/2026-12-21_novela_lore/toma.py` (4 escenarios, 30 s). Todo se escribe en segundos del VIDEO (`de`/`a` en el JSON).
+```python
+from novela import Escena, WX
+e = Escena(WX + "mundo/ventormenta_trono.glb", [x0, x1, z0, z1], yg, t0, t1)      # escenario, marco en coordenadas del GLB, altura desde la que se busca el piso
+e.actor("bolvar", "nov_bolvar", [(0, (x, z), "solomon")], altoYd=2.16, voz=[(14.2, V["b1"])], ve=[[0, "solomon"], [15.3, dict(hacia="solomon", gira=42)]],
+        acciones=[[20.35, "EmoteTalk", .9]], oculta="Main-hand")
+e.plano(14.05, "bolvar", "solomon", ang=-22, lejos=1.45, h=.88, fov=34, hasta=dict(lejos=1.2))                                  # plano de «bolvar» visto desde «solomon»
+e.libre(8.6, x, z, yg, dist, incl, giro, fov, hasta=dict(dist=31))                                                              # plano de situación
+e.json("trono.json", alto=1080, luz=dict(clave=…, contra=…), capas_extra=[…, pro])
+```
+| capa | qué hace |
+|---|---|
+| `actor` | modelo animado del juego: `tramos` (dónde está o por dónde camina, a quién mira), `acciones` (animaciones del modelo, se funden solas y manda la más NUEVA), `ve` (la cabeza sigue a otro actor o `{hacia, gira, baja}`), `boca` (quijada según el volumen de la voz), parpadeo propio, `prestado` (arma de otro GLB), `sueltaArma`, `oculta`, `ropa`, `ojos` encendidos, sombra de contacto en pies y cuerpo |
+| `planos` | cámara de cine: `ang` desde el eje entre dos actores (0 = ojos del otro, 20-35 = contraplano, 90 = plano de dos), `lejos` en yardas, `hasta` = empuje lento; luz clave (con sombra) y contraluz que siguen al que habla; avisa en consola si un muro tapa la cara |
+| `chispazo` | choque de armas: chispas, luz y sacudida · `motas` polvo o brasas · `llano` agua (`ondas`) o campo bajo un escenario recortado |
+| `adornos` / `telon` | `e.adorno((glb, pos, quat, escala), …)` pone modelos con la posición y el giro que traen en el WMO del juego (MODD: así salieron las estatuas de Ventormenta) · `telon` cierra una puerta que da al vacío (con `puerta` = imagen de una hoja) |
+| `sombra_viva` | lámpara cuyo haz lleva la silueta animada de un modelo: una persona proyecta la sombra de OTRA cosa sobre la pared real |
+
+**Lo que costó aprender:** los párpados del GLB en reposo vienen CERRADOS · la malla `EyeGlow` tapa los ojos de blanco (se oculta sola) · los cortes van en medio cuadro (`corte()`), o el obturador de `pro`
+mezcla dos planos · los emotes del modelo mueven la cabeza: sumados a `ve` dan la nuca; girar ≤ 45° respecto al interlocutor · las armas bajan con el brazo: mirar el cuadro del choque ·
+**el render lo mandan las PIEZAS del escenario, no el exterior: Villa del Lago casi entera (7 859 piezas, 1,2 M de triángulos) = 1,97 s por cuadro; Ventormenta (247) 0,29; el trono (67) 0,16 → recortar lo que no se ve y juntar mallas por material ANTES de dirigir** ·
+`node --check` NO revisa módulos `.js`: copiar a `.mjs` · elegir la pose de una sombra con `siluetas.py` (sin GPU) antes de renderizar · los WMO recortados tienen puertas al vacío: cielo oscuro en interiores, `llano` afuera (`recorta_wmo.py` lista y recorta grupos) ·
+hablan solo con quijada (no hay formas de labios): mejor 3/4 que de frente, y frases ≤ 4 s por plano.

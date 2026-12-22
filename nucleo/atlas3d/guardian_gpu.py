@@ -156,8 +156,11 @@ def foto():
             corriendo.setdefault(e["yo"], r)
     extra = defaultdict(list)
     for r in [r for r, t in raices.items() if not t]:
-        c = d[r][2] or ""
-        dueno = next((raiz for yo_, raiz in corriendo.items() if re.search(rf"\b{re.escape(yo_)}\b", c)), None)
+        # 21-dic-2026: el --yo puede venir solo en un padre vivo (`sh videos/_jch_semana/selec.sh` → `fab.py jch_qc_50 …`):
+        # se mira toda la cadena, y ese padre debe haber nacido después que el trabajo del turno
+        cads = [d[x][2] or "" for x in [r] + padres(r)]
+        dueno = next((raiz for yo_, raiz in corriendo.items() if (creado(raiz) or 0) <= (creado(r) or 0) + 1 and any(
+            re.search(rf"(?<![A-Za-z0-9]){re.escape(yo_)}(?![A-Za-z0-9_])", c) for c in cads)), None)
         if dueno is not None and cadena_rota(r):
             extra[dueno].extend(arbol(r))
             del raices[r]

@@ -18,20 +18,19 @@ VOZ = dict(motor="elevenlabs", voice_id="3QkWPKtPhtG7qje5lcqN",
            sin_etiquetas=("laugh", "amused", "warm", "serious", "calm", "whisper", "excit"))
 FONETICA = {}
 CER_MAX_POR_FRASE = {}
-# BORRADOR 22-dic-2026: no grabar hasta que Edson lo apruebe
+# BORRADOR v2, 22-dic-2026 (v1 en guion_v1.txt: a Edson le gusto el tono, pero la burla iba muy de frente). No grabar hasta que lo apruebe
 ESCENAS = [
-    {"id": "gancho", "pre": 0.2, "frases": ["¿Te animas a organizar la feria de Juchipila? Cualquiera podía. Nomás tenías tres días."]},
-    {"id": "convoca", "frases": [
-        "La presidencia municipal sacó la convocatoria el martes trece de octubre. Cerraba el viernes, a las dos de la tarde.",
-        "Y pedían el proyecto completo: presupuesto, proveedores con sus papeles y hasta los juegos mecánicos. Tres días, para una feria de dieciséis.",
-        "Pero no se quejen, que ya mejoraron. Para la feria de dos mil veinticinco dieron un día.",
+    {"id": "gancho", "pre": 0.2, "frases": ["Si querías organizar la feria de Juchipila, este año sí hubo chance. De martes a viernes."]},
+    {"id": "semana", "frases": [
+        "La convocatoria salió el trece de octubre. El martes la lees. El miércoles consigues las bandas. El jueves, los juegos mecánicos. Y el viernes entregas antes de las dos, porque cierran.",
+        "Y eso que esta vez fue con calma. La de dos mil veinticinco la firmaron un lunes y cerraba el martes.",
     ]},
-    {"id": "cuatro", "frases": ["Y si no llegaban cuatro proyectos, el ayuntamiento escogía a quien quisiera. ¿Cuántos llegaron? No lo encontré publicado. Han de seguir contándolos."]},
-    {"id": "inspector", "frases": ["¿Se notó la prisa? En el cartel oficial, Inspector trae fecha pendiente. Viene, pero quién sabe cuándo."]},
-    {"id": "vip", "frases": [
-        "Eso sí, el patronato y la presidencia presumieron que no va a haber zona VIP. En el Teatro del Pueblo.",
-        "Porque en la noche de La Arrolladora sí hay, y está pegada al escenario. ¿Cuánto cuesta? La gente lo pregunta desde noviembre.",
+    {"id": "cuatro", "frases": ["Tenían que llegar mínimo cuatro proyectos. Si no, el ayuntamiento te ahorraba la molestia y nombraba al patronato."]},
+    {"id": "inspector", "frases": ["El cartel ya salió. El veintiocho viene Inspector. O por ahí: dice fecha pendiente."]},
+    {"id": "vip", "frases": ["También avisaron que en el Teatro del Pueblo no va a haber zona VIP. Todos parejos. Nomás que La Arrolladora toca en la plaza de toros. Y ahí sí hay unos más parejos que otros."]},
+    {"id": "dinero", "frases": ["En el presupuesto dos mil veintiséis vienen dos millones para el patronato de la feria, y poquito más de uno para calles. Yo recomiendo llegar a pie. Así vas calentando para el baile."]},
+    {"id": "cierre", "frases": [
+        "De la feria pasada busqué las cuentas y no las encontré. Seguro busqué mal.",
+        "¿Y tú, a quién traerías? Piénsale con calma. Tienes hasta el viernes.",
     ]},
-    {"id": "dinero", "frases": ["En el presupuesto dos mil veintiséis, el municipio apartó dos millones para el patronato de la feria. Para calles, un millón ciento cuarenta y seis mil. O sea, para bailar sí alcanza. El chiste es llegar."]},
-    {"id": "cierre", "frases": ["¿Y las cuentas de la feria pasada? Las busqué y no las encontré. Pero hay que tener fe: a lo mejor las publican un lunes y las quitan el martes. ¿Tú qué feria armarías en tres días? Te leo."]},
 ]

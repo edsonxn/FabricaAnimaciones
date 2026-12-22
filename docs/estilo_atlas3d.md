@@ -1400,6 +1400,23 @@ protagonista** (el gancho de cada jugada). 8. Vuelta sin corte: rebobinar con el
 
 ---
 
+### 13.v3 KIT NFL v3 «ATARDECER» (21-dic-2026 · Tlacuache) — código `nucleo/atlas3d/nfl/nfl_v3.js`, ejemplo `videos/nfl_philly_special/atlas/escena_10s.py`
+Todo es OPT-IN: sin estos interruptores una toma vieja sale igual. Muestra pendiente de que el usuario la vea antes de rehacer el video.
+
+| Mejora | Cómo se enciende | Qué hace |
+|---|---|---|
+| Piezas-busto | `jugadores_nfl`: `pieza="busto", casco=".../casco_13688.glb"` | casco 3D real (CC0), hombreras y jersey con número PLANO delante y detrás, base con aro LED; el casco sigue al balón; el balón va al costado y no tapa el número |
+| Atardecer | `estadio_nfl`: `dia=True, tarde=True` + `solColor`, `solK`, `cieloColor`, `rellenoK`, `entornoK` | cielo tras cristales, techo encendido, reflejos cálidos; sigue siendo DE DÍA |
+| Obturador de cine | escena: `obturador=dict(n=16, angulo=.5, sol=.014)` (cualquier canal) | promedia n instantes por cuadro: desenfoque de movimiento real, bordes limpios y sombras que se abren |
+| Pasto que reacciona | `estadio_nfl.pisoVivo=dict(x=[..], z=[..])` + `jugadores_nfl.ondas=[...]` | las hojas se doblan al pasar una pieza y la atrapada levanta una onda en el pasto |
+| Letras en el pasto | `jugadores_nfl.pintura=[dict(texto, x, z, giro, alto, t0, t1)]` | el paso de la jugada se pinta sobre las hojas; `giro` = el de la cámara |
+| Hilo del balón | `holo_nfl`: `dict(tipo="hilo", de=, a=)` (tiempos de JUGADA) + `estela=False` | dibuja el camino real del balón |
+| Público vivo | `publico=dict(vivo=True, euforia=[[t, 0-1], …])` | brazos que se alzan y saltos, por oleadas |
+| Cámara viva | `camaraViva=dict(mano, golpes=[[t, f]], alabeo=[[t, grados]])` | cámara en mano leve y golpe en la atrapada |
+| Balón de la NFL | `balonNFL=True` | sin los aros blancos (son del balón universitario) y con costura curva |
+
+Trampas: (1) **los reflejos del casco llovían como puntitos**: venían del BLOOM, no del desenfoque; `dofMip=True, topeBrillo=1.4` lo quita en ambos. (2) La niebla cálida a .002 ensucia todo: ≤ .0008. (3) Las letras del pasto van en el PRIMER plano o a un lado del jugador; detrás de él las tapa. (4) La luz pegada al balón mancha el hombro de verde: `balonNFL` la apaga. (5) `pisoVivo` se abre ANTES de crear el campo (lo hace `capaEstadio`): la capa del estadio va antes que la de jugadores.
+
 ## 14. ACTUALIZACIÓN AAA DEL KIT ATLAS 3D — RONDAS 1, 2 Y 3 (21-dic-2026 · `[Neon 21-dic-2026]`)
 Mejoras **100 % opt-in y retrocompatibles** en `nucleo/atlas3d/atlas.js` y `nucleo/mg_atlas.py`, validadas primero para **Crónicas de Warcraft** y diseñadas desde origen para reutilizarse en **Runa Caída (Elden Ring)**, **Crónicas de Tamriel** y **Radio Yermo**.
 Escena de referencia del nuevo techo del kit (15 s, **8.4 / 10** en primera auditoría → pulido HUD ~9/10; curva medida `Base 4.5 → R1 6.6 → R2 7.6 → R3 Asedio 8.4`): `videos/wow_hardcore_reglas/previews/mejora_kit/asedio_crestagrana/escena.py` + `render_asedio.py`.

@@ -6576,41 +6576,42 @@ let distFoco = 50, dofRT = null, dofQuad = null;
 function renderDOF(t) {
   const radio = claves(E.desenfoque, t, 0);
   const AM = E.ambientacion === true ? {} : E.ambientacion;            // AMBIENTACIÓN (8-dic): ver abajo
-  if (!(radio > .05) && !AM) { renderer.render(scene, camera); return; }
+  if (!(radio > .05) && !AM) { renderer.setRenderTarget(salidaDOF); renderer.render(scene, camera); renderer.setRenderTarget(null); return; }
   if (!dofRT) {
     dofRT = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType });
     dofRT.depthTexture = new THREE.DepthTexture(W, H); dofRT.depthTexture.type = THREE.FloatType;
+    if (E.dofMip) { dofRT.texture.generateMipmaps = true; dofRT.texture.minFilter = THREE.LinearMipmapLinearFilter; }   // [Tlacuache 21-dic] desenfoque sin puntitos: cada muestra lee ya promediada
     const mat = new THREE.ShaderMaterial({
-      uniforms: { tC: { value: null }, tZ: { value: null }, uRes: { value: new THREE.Vector2(W, H) }, uR: { value: 0 },
+      uniforms: { tC: { value: null }, tZ: { value: null }, uRes: { value: new THREE.Vector2(W, H) }, uR: { value: 0 }, uGi: { value: 0 }, uTop: { value: 1e9 }, uMip: { value: 0 },
                   uF: { value: 50 }, uRango: { value: .18 }, uN: { value: .1 }, uL: { value: 2000 }, uSano: { value: 0 },
                   uAO: { value: 0 }, uAOr: { value: .6 }, uBru: { value: 0 }, uBruC: { value: new THREE.Color() }, uTin: { value: new THREE.Vector3(1, 1, 1) },
                   uSat: { value: 1 }, uCon: { value: 1 }, uVin: { value: 0 }, uTan: { value: new THREE.Vector2(1, 1) }, uFoc: { value: 1000 },
                   uBl: { value: 0 }, uBlR: { value: 26 }, uBlThr: { value: .72 }, uTone: { value: 0 } },
       vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }',
-      fragmentShader: `varying vec2 vUv; uniform sampler2D tC, tZ; uniform vec2 uRes; uniform float uR, uF, uRango, uN, uL, uSano;
+      fragmentShader: `varying vec2 vUv; uniform sampler2D tC, tZ; uniform vec2 uRes; uniform float uR, uF, uRango, uN, uL, uSano, uGi, uTop, uMip;
         uniform float uAO, uAOr, uBru, uSat, uCon, uVin, uFoc, uBl, uBlR, uBlThr, uTone; uniform vec3 uBruC, uTin; uniform vec2 uTan;
         bool malo(vec3 s) { return uSano > .5 && (any(isnan(s)) || any(isinf(s)) || !(s.r + s.g + s.b < 1e4)); }
         float zv(vec2 p) { float d = texture2D(tZ, p).x; return uN * uL / (uL - d * (uL - uN)); }
         vec3 pv(vec2 p) { float z = zv(p); return vec3((p * 2. - 1.) * uTan * z, -z); }
         float coc(float z) { return clamp((abs(z - uF) / uF - uRango) / (1. - uRango) * 2.2, 0., 1.); }
         void main() {
-          float c0 = coc(zv(vUv)); vec3 acc = texture2D(tC, vUv).rgb; float w = 1.;
+          float c0 = coc(zv(vUv)); vec3 acc = min(texture2D(tC, vUv).rgb, vec3(uTop)); float w = 1.;
           if (malo(acc)) { acc = vec3(0.); w = 0.; }
           if (uR > .05) for (int i = 0; i < 48; i++) {
-            float a = float(i) * 2.39996, r = sqrt((float(i) + .5) / 48.);
+            float a = float(i) * 2.39996 + uGi, r = sqrt((float(i) + .5) / 48.);
             vec2 o = vec2(cos(a), sin(a)) * r * uR / uRes * (uRes.y / 1080.);
             vec2 q = vUv + o * c0; float cq = coc(zv(q));
             float wq = cq >= c0 * r - .02 ? 1. : cq / max(c0 * r, .01);        // lo nítido de delante no se corre encima
-            vec3 s = texture2D(tC, q).rgb; if (malo(s)) continue;
-            acc += s * wq; w += wq;
+            vec3 s = uMip > .5 ? textureLod(tC, q, max(log2(c0 * uR * uRes.y / 1080. * .3), 0.)).rgb : texture2D(tC, q).rgb; if (malo(s)) continue;
+            acc += min(s, vec3(uTop)) * wq; w += wq;            // uTop: un reflejo de 1 píxel no se riega en chispas
           }
           vec3 col = acc / max(w, 1e-4);
           if (uBl > 0.) {   // [Neon 21-dic-2026] Bloom óptico suavizado con umbral configurable y protección NaN
             vec3 gb = vec3(0.); float wb = 0.;
-            for (int i = 0; i < 32; i++) { float a = float(i) * 2.39996, r = sqrt((float(i) + .5) / 32.);
+            for (int i = 0; i < 32; i++) { float a = float(i) * 2.39996 + uGi, r = sqrt((float(i) + .5) / 32.);
               float esc = i < 16 ? .42 : 1.;
               vec2 o = vec2(cos(a), sin(a)) * r * uBlR / uRes * (uRes.y / 1080.) * esc;
-              vec3 s = texture2D(tC, vUv + o).rgb; if (malo(s)) continue;
+              vec3 s = uMip > .5 ? min(textureLod(tC, vUv + o, max(log2(uBlR * uRes.y / 1080. * esc * .42), 0.)).rgb, vec3(uTop * 2.)) : texture2D(tC, vUv + o).rgb; if (malo(s)) continue;   // uMip: brillo continuo, sin lluvia de puntos
               float wt = exp(-r * r * (i < 16 ? 1.8 : 2.4));
               gb += max(s - vec3(uBlThr), 0.) * wt; wb += wt; }
             col += gb / max(wb, 1e-4) * uBl;
@@ -6674,7 +6675,38 @@ function renderDOF(t) {
     u.uBruC.value.set(AM.brumaColor || '#6e5a44'); const ti = AM.tinte || [1.05, .98, .87]; u.uTin.value.set(ti[0], ti[1], ti[2]);
     u.uSat.value = claves(AM.sat, t, 1.12); u.uCon.value = claves(AM.contraste, t, 1.16); u.uVin.value = claves(AM.vineta, t, .55);
   } else { u.uAO.value = 0; u.uBru.value = 0; u.uSat.value = 1; u.uCon.value = 1; u.uTin.value.set(1, 1, 1); u.uVin.value = 0; }
-  renderer.render(dofQuad.userData.esc, dofQuad.userData.cam);
+  u.uGi.value = giroDOF; u.uTop.value = E.topeBrillo ?? 1e9; u.uMip.value = E.dofMip ? 1 : 0; renderer.setRenderTarget(salidaDOF);
+  renderer.render(dofQuad.userData.esc, dofQuad.userData.cam); renderer.setRenderTarget(null);
+}
+// OBTURADOR DE CINE [Tlacuache 21-dic-2026] (opt-in, todo el kit): `E.obturador` = {n: 8, angulo: .5, sol: .012}. Cada cuadro es el
+// promedio EN LUZ LINEAL de n instantes dentro de la apertura (angulo = fracción del cuadro, .5 = 180°) → desenfoque de movimiento
+// real en balón, piezas y cámara; de paso cada muestra corre el píxel (bordes sin dientes), gira el desenfoque (sin grano) y mueve
+// un pelo el sol (`sol` = radio en radianes → penumbra que se abre con la distancia). `angulo` admite claves. Cuesta n veces el cuadro.
+let salidaDOF = null, giroDOF = 0, obtRT = null, obtQ = null;
+function escenaEn(t) { for (const f of actualizables) f(t); luces(t); camaraEn(t); for (const f of posCamara) f(t); }
+function renderObturador(t) {
+  const O = E.obturador, n = O.n || 8, ang = claves(O.angulo, t, .5) / (E.fps || 30), sol0 = E.sol, S0 = new THREE.Vector3(...(sol0 || [-40, 70, -30])), L = S0.length();
+  const T1 = new THREE.Vector3(0, 1, 0).cross(S0).normalize(), T2 = S0.clone().cross(T1).normalize();
+  if (!obtRT) {
+    const o = { type: THREE.HalfFloatType, depthBuffer: false };
+    obtRT = [new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType }), new THREE.WebGLRenderTarget(W, H, Object.assign({}, o, { type: THREE.FloatType }))];
+    const mk = (fs, ex) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial(Object.assign({ uniforms: { tC: { value: null }, uK: { value: 1 } }, depthTest: false, depthWrite: false,
+      vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }', fragmentShader: fs }, ex))); m.frustumCulled = false; const s = new THREE.Scene(); s.add(m); return [s, m]; };
+    obtQ = { suma: mk('varying vec2 vUv; uniform sampler2D tC; uniform float uK; void main(){ gl_FragColor = vec4(max(texture2D(tC, vUv).rgb, 0.) * uK, uK); }', { transparent: true, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor }),
+      fin: mk('varying vec2 vUv; uniform sampler2D tC; void main(){ gl_FragColor = vec4(texture2D(tC, vUv).rgb, 1.);\n#include <colorspace_fragment>\n}', {}), cam: new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1) };
+  }
+  const ac = renderer.autoClear, cc = new THREE.Color(); renderer.getClearColor(cc); const ca = renderer.getClearAlpha();
+  renderer.setRenderTarget(obtRT[1]); renderer.setClearColor(0, 0); renderer.clear(); renderer.setClearColor(cc, ca); renderer.setRenderTarget(null);
+  for (let i = 0; i < n; i++) {
+    const a = i * 2.39996, r = Math.sqrt((i + .5) / n), hx = (i + .5) / n - .5, hy = ((i * .618034 + .5) % 1) - .5, rs = (O.sol ?? .012) * L * r;
+    E.sol = [S0.x + (T1.x * Math.cos(a) + T2.x * Math.sin(a)) * rs, S0.y + (T1.y * Math.cos(a) + T2.y * Math.sin(a)) * rs, S0.z + (T1.z * Math.cos(a) + T2.z * Math.sin(a)) * rs];
+    escenaEn(t + ((i + .5) / n - .5) * ang); camera.setViewOffset(W, H, hx, hy, W, H); ajustarSol();
+    giroDOF = i * .7; salidaDOF = obtRT[0]; renderDOF(t); salidaDOF = null; camera.clearViewOffset();
+    obtQ.suma[1].material.uniforms.tC.value = obtRT[0].texture; obtQ.suma[1].material.uniforms.uK.value = 1 / n;
+    renderer.autoClear = false; renderer.setRenderTarget(obtRT[1]); renderer.render(obtQ.suma[0], obtQ.cam); renderer.setRenderTarget(null); renderer.autoClear = ac;
+  }
+  giroDOF = 0; E.sol = sol0; escenaEn(t);                    // el estado queda en el instante exacto: anclas y letreros 2D nítidos
+  obtQ.fin[1].material.uniforms.tC.value = obtRT[1].texture; renderer.render(obtQ.fin[0], obtQ.cam);
 }
 
 // ------------------------------------------------------------------ luz: día → noche
@@ -7424,9 +7456,12 @@ function ajustarSol() {
 
 window.cuadro = t => {
   ultimoT = t;
+  if (E.obturador && !Q.get('png')) renderObturador(t);
+  else {
   for (const f of actualizables) f(t);
   luces(t); camaraEn(t); for (const f of posCamara) f(t); ajustarSol();
   renderDOF(t);
+  }
   for (const f of trasRender) f(t);
   const a = {};
   for (const [id, fn] of Object.entries(anclasDef)) {

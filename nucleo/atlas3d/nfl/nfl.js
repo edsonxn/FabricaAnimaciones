@@ -15,16 +15,18 @@
 //                 pasto con flecha, líneas de lectura, círculos de zona, arco del pase, onda + rejilla al congelar, etiquetas
 //                 de jugador con placa, chispas.
 import * as THREE from 'three';
+import * as V3 from './nfl_v3.js';     // [Tlacuache 21-dic-2026] kit v3 «atardecer» (opt-in)
 
 let A = null;
 const M = 1 / 0.9144;                 // metros → yardas
 const JUG = {};                       // id → jugador
+let BALON_EN = null;                  // t de jugada → posición del balón (v3: hilo)
 let RELOJ = t => t;                   // tiempo de escena → tiempo de la jugada
 const tJ = (J, t) => J.relojPropio ? lineal(J.relojPropio, t) : RELOJ(t);   // t de jugada de ESE jugador
 const CIAN = '#29d3ff', NARANJA = '#ff7a1a';
 
 export function registrar(api) {
-  A = api;
+  A = api; V3.iniciar(api);
   return { estadio_nfl: capaEstadio, jugadores_nfl: capaJugadores, holo_nfl: capaHolo, utileria_nfl: capaUtileria };
 }
 const K = (k, t, d) => A.claves(k, t, d);
@@ -45,6 +47,8 @@ async function capaEstadio(c) {
   // ---------- campo (textura de canvas)
   const CIN = !!c.cinematico;   // [Neon 21-dic-2026] Estadio Super Bowl Nocturno Cinemático (alto contraste, focos, LEDs, pasto real)
   const DIA = !!c.dia && !CIN;  // DE DÍA (20-dic, el usuario) — en modo cinemático manda iluminación nocturna dramática con pasto 3D
+  const TARDE = !!c.tarde && DIA;   // [Tlacuache 21-dic] v3: sol bajo, cielo tras cristales, público vivo, pasto que reacciona
+  if (c.pisoVivo) V3.abrePiso(c.pisoVivo === true ? null : c.pisoVivo);
   const PX = c.px || 56, X0 = -64, X1 = 64, Z0 = -31, Z1 = 31;
   const cv = document.createElement('canvas'); cv.width = (X1 - X0) * PX; cv.height = (Z1 - Z0) * PX;
   const g = cv.getContext('2d');
@@ -59,7 +63,7 @@ async function capaEstadio(c) {
     g.save(); g.beginPath(); g.rect(px(xa), pz(-26.667), 10 * PX, 53.333 * PX); g.clip();
     g.strokeStyle = z.color2 || 'rgba(255,255,255,.07)'; g.lineWidth = 1.2 * PX;
     for (let k = -80; k < 80; k += 3) { g.beginPath(); g.moveTo(px(xa + k), pz(-27)); g.lineTo(px(xa + k + 54), pz(27)); g.stroke(); }
-    if (CIN) {
+    if (CIN || TARDE) {
       g.save();
       g.translate(px(xa + 5.0), pz(0));
       g.rotate(s < 0 ? -Math.PI / 2 : Math.PI / 2);
@@ -68,7 +72,7 @@ async function capaEstadio(c) {
       const lblEZ = s < 0 ? 'PHILADELPHIA' : 'NEW ENGLAND';
       g.strokeStyle = s < 0 ? 'rgba(165,180,188,.34)' : 'rgba(200,24,52,.32)';
       g.lineWidth = .32 * PX; g.strokeText(lblEZ, 0, 0);
-      g.fillStyle = 'rgba(232,240,238,.20)'; g.fillText(lblEZ, 0, 0);
+      g.fillStyle = TARDE ? 'rgba(244,246,244,.86)' : 'rgba(232,240,238,.20)'; g.fillText(lblEZ, 0, 0);
       g.restore();
     }
     g.restore();
@@ -362,9 +366,10 @@ async function capaEstadio(c) {
     }
   }
   {   // público: cajitas (torso + cabeza) mirando al campo, color al azar, sin luz propia
-    const n = ocupa.length, geo = new THREE.BoxGeometry(.42, .72, .3); geo.translate(0, .36, 0);
+    const VIVO = c.publico && c.publico.vivo, n = ocupa.length, geo = VIVO ? V3.geoAficionado() : new THREE.BoxGeometry(.42, .72, .3); if (!VIVO) geo.translate(0, .36, 0);
     const cab = new THREE.SphereGeometry(.13, 8, 6); cab.translate(0, .86, 0);
     const mat = new THREE.MeshLambertMaterial({ color: '#ffffff' }), matC = new THREE.MeshLambertMaterial({ color: '#c79a7a' });
+    if (VIVO) V3.publicoVivo([[mat, true], [matC, false]], c.publico.euforia);
     const I = new THREE.InstancedMesh(geo, mat, n), Ic = new THREE.InstancedMesh(cab, matC, n);
     const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), col = new THREE.Color(), pieles = ['#8a5a3c', '#c79a7a', '#e0b896', '#5e3b26', '#a87454'];
     ocupa.forEach(([x, y, z, nx, nz], i) => {
@@ -393,7 +398,7 @@ async function capaEstadio(c) {
   }
   // techo: plano oscuro + cerchas arquitectónicas + Jumbotron gigante animado en endzone + anillo de focos + haces volumétricos [Neon Ronda 4]
   const YT = c.techoY || 58;
-  const techo = new THREE.Mesh(new THREE.PlaneGeometry(320, 240), DIA ? techoETFE() : new THREE.MeshBasicMaterial({ color: c.techoColor || (CIN ? '#060a12' : '#07090e'), side: THREE.DoubleSide }));
+  const techo = new THREE.Mesh(new THREE.PlaneGeometry(320, 240), TARDE ? V3.techoAtardecer() : DIA ? techoETFE() : new THREE.MeshBasicMaterial({ color: c.techoColor || (CIN ? '#060a12' : '#07090e'), side: THREE.DoubleSide }));
   techo.rotation.x = Math.PI / 2; techo.position.y = YT + 6; S.add(techo);
   if (CIN) {
     const mTruss = new THREE.MeshStandardMaterial({ color: '#1b2330', roughness: .55, metalness: .65 });
@@ -565,7 +570,9 @@ async function capaEstadio(c) {
   if (c.exterior) exteriorPlaza(S, n0, c);      // br13 (estatua): fuera del estadio, explanada y cielo abierto
   // niebla del estadio (lo lejano se funde en azul noche) + LUZ DE ESTADIO en lugar del sol (corre tras luces(t) del motor)
   S.fog = new THREE.FogExp2(c.niebla?.color || (CIN ? '#09111e' : (DIA ? '#c9d5df' : '#0b111b')), c.niebla?.densidad ?? (CIN ? .0058 : (DIA ? .0011 : .0065)));
-  if (DIA) cieloDia(c);
+  if (TARDE) { V3.muroAtardecer(c, new THREE.Vector3(...(c.solDirRayos || A.E.sol)).normalize()); A.scene.traverse(o => { if (o.material && o.material.isMeshStandardMaterial) o.material.envMapIntensity = c.entornoK ?? .55; }); }
+  else if (DIA) cieloDia(c);
+  if (c.camaraViva) V3.camaraViva(c.camaraViva);
   if (CIN) cieloNoche(c);   // [Neon 21-dic-2026] PMREM nocturno de estadio para reflejos metálicos ricos en cascos y bases
   if (DIA && !c.exterior) luzYAire(c);      // 20-dic: rayos por el techo, polvo en el aire, destello leve del sol
   const extra = [];
@@ -575,7 +582,7 @@ async function capaEstadio(c) {
   A.posCamara.push(t => {
     const k = K(c.luz, t, 1);
     A.sol.color.set(c.solColor || (CIN ? '#fff2dc' : (DIA ? '#fff1dc' : '#f2f6ff'))); A.sol.intensity = (c.solK ?? (CIN ? 2.85 : (DIA ? 4.2 : 2.1))) * k;
-    A.cielo.color.set(CIN ? '#4f7cb5' : (DIA ? '#d6e6ff' : '#9fb4d8')); A.cielo.groundColor.set(CIN ? '#102418' : (DIA ? '#55733f' : '#1d3a22')); A.cielo.intensity = (c.rellenoK ?? (CIN ? .28 : (DIA ? .3 : .38))) * k;
+    A.cielo.color.set(c.cieloColor ? c.cieloColor : CIN ? '#4f7cb5' : (DIA ? '#d6e6ff' : '#9fb4d8')); A.cielo.groundColor.set(c.sueloColor ? c.sueloColor : CIN ? '#102418' : (DIA ? '#55733f' : '#1d3a22')); A.cielo.intensity = (c.rellenoK ?? (CIN ? .28 : (DIA ? .3 : .38))) * k;
     for (const [l, kk] of extra) l.intensity = kk * k;
     A.scene.background = new THREE.Color(c.fondo || (CIN ? '#060c16' : (DIA ? '#cfdbe6' : '#04060a')));
     // (sin tone mapping: el desenfoque de atlas.js compone a pantalla con su propio shader y no lo aplicaría)
@@ -627,14 +634,16 @@ function detallePasto(m, ancho, largo) {
   m.onBeforeCompile = sh => {
     sh.uniforms.uDet = { value: alb }; sh.uniforms.uRep = { value: new THREE.Vector2(ancho / TILE, largo / TILE) };
     sh.vertexShader = 'varying vec3 vWpC;\n' + sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n vWpC = (modelMatrix * vec4(transformed, 1.)).xyz;');
-    sh.fragmentShader = 'varying vec3 vWpC; uniform sampler2D uDet; uniform vec2 uRep;\n' + sh.fragmentShader
+    if (V3.PISO.on) Object.assign(sh.uniforms, V3.PISO.u);
+    sh.fragmentShader = 'varying vec3 vWpC; uniform sampler2D uDet; uniform vec2 uRep;\n' + (V3.PISO.on ? V3.GLSL_PISO : '') + sh.fragmentShader
       .replace('#include <map_fragment>',
         '#include <map_fragment>\n float dd = texture2D(uDet, vMapUv * uRep).r; float dl = texture2D(uDet, vMapUv * uRep * .19 + .37).r;\n'
         + ' float stp = mod(floor((vWpC.x + 50.) / 5.), 2.); float enCampo = step(abs(vWpC.x), 50.) * step(abs(vWpC.z), 26.67);\n'
         + ' vec3 vDirC = normalize(cameraPosition - vWpC); float fresC = pow(1. - clamp(vDirC.y, 0., 1.), 2.8);\n'
         + ' float wear = exp(-pow((vWpC.x - 49.0) / 2.2, 2.) - pow(vWpC.z / 5.5, 2.));\n'
         + ' diffuseColor.rgb *= mix(.90, 1.09, dd) * mix(.94, 1.06, dl) * (1. - wear * .11);\n'
-        + ' diffuseColor.rgb += vec3(.09, .15, .07) * fresC * enCampo * mix(.45, 1.05, stp);')
+        + ' diffuseColor.rgb += vec3(.09, .15, .07) * fresC * enCampo * mix(.45, 1.05, stp);'
+        + (V3.PISO.on ? '\n vec2 uvp = (vWpC.xz - uReg.xy) / uReg.zw; if (uvp.x > 0. && uvp.x < 1. && uvp.y > 0. && uvp.y < 1.) { diffuseColor.rgb *= 1. - .22 * min(texture2D(uPis, uvp).b, 1.); vec4 pin = texture2D(uPin, uvp); diffuseColor.rgb = mix(diffuseColor.rgb, pin.rgb, pin.a); }' : ''))
       .replace('#include <roughnessmap_fragment>',
         '#include <roughnessmap_fragment>\n float stpR = mod(floor((vWpC.x + 50.) / 5.), 2.); float inF = step(abs(vWpC.x), 50.) * step(abs(vWpC.z), 26.67);\n'
         + ' roughnessFactor = mix(roughnessFactor, mix(.56, .84, stpR), inF);');
@@ -727,6 +736,7 @@ async function capaJugadores(c) {
   const equipos = c.equipos || {};
   // modelo detallado (GLB con esqueleto Rigify; 20-dic: «jugador_22654», Hikky, CC-BY): el muñeco procedural sigue como
   // ESQUELETO GUÍA (poses, carrera, manos) y el modelo copia su rotación hueso a hueso; árbitros y `j.procedural` = muñeco
+  if (c.pieza === 'busto') await V3.cargarCasco(c.casco);
   let GLB = null; const FICHAS = c.fichas !== false;
   if (c.modelo && !FICHAS) GLB = await new A.GLTFLoader().loadAsync(c.modelo);
   for (const j of (c.jugadores || [])) {
@@ -759,12 +769,23 @@ async function capaJugadores(c) {
       haz.visible = f > 0; m.opacity = .55 * f; const [x, z] = J.posEn(tJ(J, t)); haz.position.set(x, 0, z); haz.scale.set(1, .4 + .6 * cl((t - j.aparece) / .4), 1);
     };
   }
-  const patadas = FICHAS && c.patadas !== false ? patadasPasto(c.jugadores || []) : null, anillos = FICHAS ? anillosAtrapada(segs) : null;
+  const patadas = FICHAS && c.patadas !== false ? patadasPasto(c.jugadores || []) : null, anillos = FICHAS && c.anillos !== false ? anillosAtrapada(segs) : null;
+  const huella = V3.PISO.on ? V3.pisadas(Object.values(JUG), c.ondas) : null, pinta = V3.PISO.on && c.pintura ? V3.pintura(c.pintura) : null;
+  if (c.estela === false) estela.m.material.visible = false;
+  if (c.balonNFL) V3.costuraBalon(bal);
+  if (c.balonNFL) bal.g.traverse(o => { if (o.isPointLight || (o.isMesh && o.geometry.type === 'TorusGeometry')) o.visible = false; });   // el balón de la NFL no lleva aros blancos (los del colegial sí)
+  BALON_EN = tj => { for (const q of segs) for (const id of [q.de, q.a]) if (id && JUG[id]) JUG[id].poner(tj); ponerBalon(bal, segs, tj, estela); return bal.g.position.clone(); };
   A.actualizables.push(t => {
     const tj = RELOJ(t);
     for (const J of Object.values(JUG)) { J.poner(J.relojPropio ? lineal(J.relojPropio, t) : tj); if (J.aparicion) J.aparicion(t); }
     if (patadas) patadas(tj); if (anillos) anillos(tj);
     ponerBalon(bal, segs, tj, estela);
+    if (huella) huella(t, tj); if (pinta) pinta(t);
+    if (c.pieza === 'busto') for (const J of Object.values(JUG)) {      // v3: cada casco sigue al balón con la mirada
+      if (!J.cascoV3) continue; const p = bal.g.position, q = J.raiz.position, dx = p.x - q.x, dz = p.z - q.z, d = Math.hypot(dx, dz);
+      let a = Math.atan2(dx, dz) - J.raiz.rotation.y - J.ficha.rotation.y; a = Math.atan2(Math.sin(a), Math.cos(a));
+      const f = sst((d - .7) / 1.6) * sst((Math.PI - Math.abs(a)) / .9); J.cascoV3.rotation.y = cl(a, -1.15, 1.15) * f; J.cascoV3.rotation.x = cl(-(p.y - 1.4) / Math.max(d, 2), -.3, .3) * f;
+    }
     if (c.balonAparece != null) bal.g.visible = t >= c.balonAparece;
   });
   A.anclasDef['balon'] = () => bal.g.position.clone();
@@ -1191,7 +1212,7 @@ function ponerBalon(B, segs, t, estela) {
   }
   if (!s.a) {                           // en mano
     const J = JUG[s.de]; const p = manoDe(s.de, s.mano); g.position.copy(p);
-    if (J) { g.rotation.set(0, J.raiz.rotation.y, 0); g.rotateX(s.mano === 'dos' ? 0 : -.5); }
+    if (J) { g.rotation.set(0, J.raiz.rotation.y + (J.cascoV3 ? (s.mano === 'dos' ? -.95 : .5) : 0), 0); g.rotateX(s.mano === 'dos' ? 0 : -.5); }
     return;
   }
   // en vuelo: punto de salida a t0 y de llegada a t1 (evalúa a cada jugador en ese instante y vuelve a t)
@@ -1277,6 +1298,7 @@ async function capaHolo(c) {
         if (it.sigue && tSig(it.sigue)) { const [x, z] = tSig(it.sigue).posEn(tJ(tSig(it.sigue), t)); g.position.set(x, .035, z); } else g.position.set(it.x, .035, it.z); });
     }
     else if (it.tipo === 'ruta') lista.push(rutaHolo(it, col, basic));
+    else if (it.tipo === 'hilo') lista.push(V3.hiloBalon(it, col, tj => BALON_EN(tj), t => RELOJ(t)));
     else if (it.tipo === 'lectura') {
       const mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uC: { value: new THREE.Color(col) }, uT: { value: 0 }, uO: { value: 0 }, uL: { value: 1 } },
         vertexShader: 'varying float vY; void main(){ vY = uv.y; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
@@ -2012,6 +2034,7 @@ function fichaJugador(J, j, eq, c) {
     const vis = sh(new THREE.Mesh(new THREE.CylinderGeometry(.27, .27, .025, 40, 1, false, -Math.PI / 2, Math.PI), mA));
     vis.position.set(0, .06, .06); cascoGrp.add(vis);
   }
+  if (c.pieza === 'busto' && j.eq !== 'REF') J.cascoV3 = V3.piezaBusto(F, j, MALLA(), c.coloresV3);
   // aro de base que brilla (y halo en el pasto)
   const aroM = new THREE.MeshBasicMaterial({ color: colHolo, transparent: true, opacity: .88, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, fog: false });
   const aro = new THREE.Mesh(new THREE.RingGeometry(.52 * kLin, .58 * kLin, 64), aroM); aro.rotation.x = -Math.PI / 2; aro.position.y = .016; F.add(aro);
@@ -2046,6 +2069,7 @@ function fichaJugador(J, j, eq, c) {
     let saltoY = 0, celGiro = 0, celLean = 0;
     if (poseN === 'atrapa') { saltoY = Math.max(0, Math.sin(cl((tt - 7.7) / .75) * Math.PI)) * .38; celLean = -.14; }
     else if (poseN === 'celebra') { saltoY = Math.abs(Math.sin(tt * 7.5)) * .22; celGiro = Math.sin(tt * 5.0) * .35; celLean = -.12; }
+    if (c.pieza === 'busto' && poseN === 'atrapa') saltoY = Math.sin(cl((tt - (c.saltoAtrapa || 8.08)) / .4) * Math.PI) * .24;     // v3: salto corto, justo en la atrapada (en cámara lenta el largo parecía levitar)
     F.position.y = saltoY;
     // Sombra de contacto proyectada en el césped: permanece en el suelo y se ensancha/suaviza al saltar [Neon Ronda 5]
     aoDisc.scale.setScalar(1 + saltoY * .62);
@@ -2069,6 +2093,7 @@ function fichaJugador(J, j, eq, c) {
   const enF = (x, y, z) => { raiz.updateMatrixWorld(true); return F.localToWorld(new THREE.Vector3(x, y, z)); };
   J.manoMundo = (lado = 'R') => enF(lado === 'L' ? .11 : -.11, .94, .32);
   J.manosMundo = () => enF(0, .94, .34);
+  if (c.pieza === 'busto') { J.manoMundo = (lado = 'R') => enF(lado === 'L' ? .50 : -.50, 1.12, .20); J.manosMundo = () => enF(.55, .70, .20); }   // v3: el balón al costado, el número siempre libre
   J.cabezaMundo = () => enF(0, 1.62, 0);
   J.pechoMundo = () => enF(0, 1.0, .28);
   J.ficha = F;
@@ -2091,7 +2116,7 @@ function patadasPasto(js) {
   if (!ev.length) return null;
   const P = 18, n = ev.length * P, pos = new Float32Array(n * 3), col = new Float32Array(n * 3), sem = [], r = A.rnd(404), cc = new THREE.Color();
   for (let i = 0; i < n; i++) {
-    cc.set(r() < .72 ? '#14171a' : '#265e2d');
+    cc.set(V3.PISO.on ? (r() < .75 ? '#3f8a34' : '#6fae4a') : r() < .72 ? '#14171a' : '#265e2d');
     col.set([cc.r, cc.g, cc.b], i * 3);
     sem.push([(r() - .5) * 1.8, 2.4 + r() * 3.2, (r() - .5) * 1.8, r() * .05, .75 + r() * .35]);
   }
@@ -2141,19 +2166,20 @@ function anillosAtrapada(segs) {
 function pastoCapas(c, mapCampo, X0, X1, Z0, Z1) {
   const o = c.capasPasto || {}, N = o.n || 20, ALTO = o.alto || .085, DENS = o.dens || 42, LEJOS = o.lejos || 30;
   const u = { uMap: { value: mapCampo }, uT: { value: 0 }, uDens: { value: DENS }, uLejos: { value: LEJOS }, uTam: { value: new THREE.Vector4(X0, X1, Z0, Z1) } };
-  A.actualizables.push(t => { u.uT.value = t; });
+  A.actualizables.push(t => { u.uT.value = t; if (V3.PISO.on) V3.PISO.u.uSolD.value.set(...(A.E.sol || [0, 1, 0])).normalize(); });
   const geo = new THREE.PlaneGeometry(X1 - X0, Z1 - Z0); geo.rotateX(-Math.PI / 2);
   for (let i = 1; i <= N; i++) {
     const hf = i / N, m = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .9, metalness: 0 });
     m.onBeforeCompile = sh => {
-      Object.assign(sh.uniforms, u); sh.uniforms.uH = { value: hf };
+      const PV = V3.PISO.on; Object.assign(sh.uniforms, u, PV ? V3.PISO.u : {}); sh.uniforms.uH = { value: hf };
       sh.vertexShader = 'varying vec3 vWp;\n' + sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n vWp = (modelMatrix * vec4(transformed, 1.)).xyz;');
-      sh.fragmentShader = `varying vec3 vWp; uniform sampler2D uMap; uniform float uT, uDens, uLejos, uH; uniform vec4 uTam;
+      sh.fragmentShader = `varying vec3 vWp; uniform sampler2D uMap; uniform float uT, uDens, uLejos, uH; uniform vec4 uTam; ${PV ? V3.GLSL_PISO : ''}
         float hs(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
         vec2 hs2(vec2 p){ return vec2(hs(p), hs(p + 17.3)); }\n` + sh.fragmentShader.replace('#include <map_fragment>', `
         float dc = distance(cameraPosition, vWp);
         if (dc > uLejos) discard;
         vec2 w = vWp.xz + vec2(sin(uT * 1.7 + vWp.x * .35 + vWp.z * .21), cos(uT * 1.3 + vWp.z * .29)) * .012 * uH * uH;   // viento
+        ${PV ? 'vec2 uvp = (vWp.xz - uReg.xy) / uReg.zw; vec4 pis = texture2D(uPis, uvp), pin = texture2D(uPin, uvp); if (uvp.x < 0. || uvp.x > 1. || uvp.y < 0. || uvp.y > 1.) { pis = vec4(0.); pin = vec4(0.); } w -= pis.rg * .16 * uH * (.4 + .6 * uH);' : ''}
         vec2 q = w * uDens, ce = floor(q); vec2 fq = fract(q) - .5;
         float best = 9., hb = 0.; vec2 idb = ce;
         for (int a = -1; a <= 1; a++) for (int b = -1; b <= 1; b++) {
@@ -2162,13 +2188,17 @@ function pastoCapas(c, mapCampo, X0, X1, Z0, Z1) {
           float d = length(vec2(dot(dd, dr) * .75, dot(dd, vec2(-dr.y, dr.x)) * 2.6));     // hoja plana y delgada
           if (d < best) { best = d; hb = .45 + .55 * hs(id + 3.1); idb = id; }
         }
+        ${PV ? 'hb *= 1. - .82 * min(pis.b, 1.);' : ''}
         float rad = .42 * (1. - uH / hb);
         float lejos = smoothstep(uLejos * .55, uLejos, dc);
         if (uH > hb || best > rad || hs(idb + 9.7) < lejos) discard;
         vec2 uvC = vec2((vWp.x - uTam.x) / (uTam.y - uTam.x), (-vWp.z - uTam.z) / (uTam.w - uTam.z));
         vec3 base = texture2D(uMap, uvC).rgb;
         float vt = .82 + .36 * hs(idb + 5.5);
-        diffuseColor.rgb = base * vt * mix(.42, 1.12, uH);`);
+        ${PV ? 'base = mix(base * mix(vec3(1.), vec3(1.10, 1.02, .78), hs(idb + 2.2) * .7) * (1. - .2 * min(pis.b, 1.)), pin.rgb, pin.a);' : ''}
+        diffuseColor.rgb = base * vt * mix(${PV ? 'mix(.42, .8, pin.a)' : '.42'}, 1.12, uH);`);
+      // contraluz: la hoja deja pasar el sol (v3)
+      if (PV) sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance += diffuseColor.rgb * vec3(1.15, 1., .42) * uContra * uH * uH * pow(max(dot(normalize(vWp - cameraPosition), uSolD), 0.), 2.5) * (1. - pin.a) + pin.rgb * pin.a * .16;');
     };
     const s = new THREE.Mesh(geo, m); s.position.y = ALTO * hf; s.receiveShadow = true; s.castShadow = false; s.renderOrder = -1; A.scene.add(s);
   }

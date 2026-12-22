@@ -1458,3 +1458,6 @@ Referencia completa de parámetros y valores por defecto en `docs/atlas3d_capas.
 8. **Invocación de `turno.py` y `render.py`:** `turno.py --yo <video> "<comando entero entre comillas>"` (sin comillas cada palabra se ejecuta como comando separado y `"python"` solo abre un REPL colgado); `render.py` recibe `<destino>` posicional antes de `--cuadros` (no `--out`).
 9. **Validar sintaxis ES module de `atlas.js`:** `node --check` no detecta declaraciones duplicadas en modo módulo; comprobar siempre con `node --input-type=module` o `new Function(...)` antes de renderizar.
 10. **Flujo iterativo de calidad:** probar primero 6 cuadros clave con `--cuadros` (~35 s), corregir escala/encuadre/texturas, renderizar el MP4 completo, auditar con `atlas-visual-critic` sobre hoja 4×3 + 6 héroes HD + video `960×540`, y aplicar micro-pulido de HUD con `--solo-hud` antes de entregar.
+
+## 15. ARENAS Y PELEAS: personajes, tiempo bala y línea de visión (21-dic-2026)
+Toda jugada de arena o pelea por bandos se arma con `nucleo/atlas3d/capas_accion.js` + `nucleo/atlas3d/arenas.py` (posiciones en yardas, un modelo por clase, verde aliado / rojo rival). Campos y trampas: `atlas3d_capas.md` §14. Ejemplo: `videos/gaia_arenas_jugadas/atlas/prueba10/toma.py`.

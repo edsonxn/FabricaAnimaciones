@@ -1243,6 +1243,31 @@ pasillo sin árboles por donde baja la cámara; `halo` del farol .012-.02 (con .
 brillo especular (salían como papelitos blancos) y los árboles con `oculta: "_B4$"` (destellos aditivos que se recortan en disco sobre los faroles). El obturador de `E.obturador` y la capa `pro` hacen lo
 mismo con el movimiento: usar uno u otro.
 
+## 14. Capas de ACCIÓN: personajes, tiempo bala y línea de visión (21-dic-2026 · `capas_accion.js`)
+`"modulos": ["/nucleo/atlas3d/capas_pro.js", "/nucleo/atlas3d/capas_accion.js"]`. Opt-in: sin estas capas, ninguna toma vieja cambia. Van DESPUÉS de `mundo`; los hechizos y `vision`, después de sus jugadores. Ejemplo: `videos/gaia_arenas_jugadas/atlas/prueba10/toma.py`. Ayudante en yardas: `nucleo/atlas3d/arenas.py`.
+
+| Capa | Qué hace | Campos |
+|---|---|---|
+| `jugador` | Personaje animado del juego. La zancada sale de la distancia (no patina), pisa el piso REAL del GLB (rayo hacia abajo: sirve dentro de un WMO), gira hacia donde corre o hacia su rival, aro y contorno del bando, silueta detrás de los muros, polvo al correr, ficha con ícono y vida que se acomoda sola | `id, gltf, color, camina [[t,u,v]], yg, mira (id, [u,v] o grados), altoYd, nombre, icono, vida [[t,0-1]], acciones [[t, anim, vel, bucle]], reposo, correr, zancada (4.7 yd), muere, ropa {sat, tinte, luz}, contorno, rayosX, polvo, ficha` |
+| `reloj` | Tiempo bala: la acción se frena o se detiene y la cámara sigue. Vale para TODAS las capas de la toma (chispas y llamas incluidas); `real: true` en una capa la deja fuera | `claves [[t_video, t_acción]]`, `rotulo` (franjas negras) |
+| `luces_mundo` | Busca por nombre antorchas, braseros y velas del escenario y les pone llama, halo y luz que titila | `busca, salvo (regex), centro, radio (yd), max (luces de verdad), color, int, dist, llama, y` |
+| `hechizo` | `corte`, `proyectil`, `haz`, `escudo`, `cura` entre dos jugadores; el impacto da chispas, onda, luz, destello en el golpeado y sacudida | `forma, de, a, t, color, fuerza, vuelo, dur, incl, cura` |
+| `vision` | Línea de visión CALCULADA contra las paredes: verde si pasa, roja desde donde se corta. Imprime `[vision] A → B: LIMPIA / TAPADA` | `de, a, t0, t1, textoSi, textoNo, dy` |
+| `camara_viva` | Vaivén de cámara en mano y sacudida con cada impacto (cero durante el tiempo detenido) | `mano, sacudida, op` |
+| `rotulo` | Letrero nítido sobre el desenfoque | `t0, t1, texto, sub, color, x, y, px` |
+| `etiqueta` | Placa opaca con línea hacia un jugador: dice qué es lo que se ve (p. ej. «ESCUDO DIVINO» en la burbuja) | `a, t0, t1 (VIDEO), texto, color, dx, dy, px, hueco` |
+
+**Tiempos:** `jugador`, `hechizo` y `luces_mundo` van en tiempo de ACCIÓN; cámara, `vision`, `rotulo` y `reloj`, en tiempo de VIDEO.
+**`vision` no es un adorno:** si el dibujo dice «tapada» y la consola dice «LIMPIA», manda la consola: se mueve al jugador o se cambia la frase.
+**La vegetación no cuenta** (regex `BLANDO`: bush, grass, vine, web…): ni tapa la visión ni sube el piso, como en el juego. Aun así, no parar a nadie dentro de un arbusto: se le ven los pies como silueta. Revisar antes con `videos/gaia_arenas_jugadas/atlas/prueba10/cerca.py x z radio` (objetos cercanos) y `alturas.py` (piso).
+**Fichas que no confunden (4 rondas de revisor):** la línea sale del borde de la ficha y termina sobre el hueso `bone_Head` del modelo, sin bolita (tapaba la cara), siempre detrás de las fichas. Si se amontonan, se apartan a mano en tiempo de VIDEO: `fichaDx=[[t, px]]` y `fichaDy=[[t, px]]` en `jugador`; `sobreCabeza` (fracción de su altura, .17 por defecto) acerca la punta. Nunca dejar que la línea cruce los pies o el aro de otro del MISMO color: se lee como suya. **Ficha puesta a mano = se queda donde se puso:** con `fichaDx`/`fichaDy` distintos de 0 el acomodo automático ya no la mueve (antes la trepaba encima de otra con una línea larguísima).
+**Línea de visión tapada:** recta y PUNTEADA (con ondas parecía un rayo); la limpia va continua.
+**Congelar un golpe:** mirar antes la animación por fases (cuadros sueltos cada 0,1 s) y poner el congelado donde el arma se ve en alto; `acciones` = `[t, animación, velocidad, bucle]` (el 4.º NO es velocidad: repite la animación esos segundos). Fases del guerrero orco (1 s cada golpe): `Attack1H` pega en .45-.50 y enseña el hacha entera en .56-.64; `Attack2H` pega en .45-.50. El `hechizo` corte va en inicio + .45.
+**Clases (`arenas.CLASES`, 11):** guerrero, paladín, sacerdote, mago, caballero de la muerte, druida, pícaro y, PROVISIONALES con el PNJ del disco que más se parece, cazador, chamán, brujo y monje. Faltan de exportar cazador de demonios y evocador (iconos ya bajados: `clase_demonhunter`, `clase_evoker`). Hoja de todas: `prueba10/clases.py`.
+**Letreros:** `vision` acepta `dx/dy` y `rotulo` acepta `x` (0-1) y `y` (px).
+**Revisar en movimiento antes del revisor:** borrador con 2 muestras de `pro` (≈ 60-80 s de render) + `prueba10/tira.py video hoja.jpg t0 t1 paso`: los brincos de las fichas no se ven en cuadros sueltos.
+**Consola de Windows:** nada de «→» en `console.warn/log` de un módulo: `render.py` corre en cp1252 y se cae.
+
 ## 15. Capas de NOVELA: personajes actuados (21-dic-2026 · Ajolote · `nucleo/atlas3d/capas_novela.js` + `novela.py`) — PRUEBA, no es regla
 Escenas con personajes que hablan, se miran, pelean y caminan dentro de un escenario del juego, SIN mapa. Módulo aparte: no cambia ninguna toma existente.
 Ejemplo completo: `videos/_kit_atlas3d/ajolote/2026-12-21_novela_lore/toma.py` (4 escenarios, 30 s). Todo se escribe en segundos del VIDEO (`de`/`a` en el JSON).

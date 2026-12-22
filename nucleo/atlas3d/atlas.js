@@ -26,7 +26,7 @@ const actualizables = [];           // fn(t) por capa
 const CAPAS_EXTRA = {};
 const trasRender = [];             // fn(t) tras el desenfoque (20-dic, Kit NFL: etiquetas nítidas encima del DOF)             // tipo → fn(c) de los módulos de E.modulos (20-dic-2026, Kit NFL)
 function apiModulos() {             // lo que un módulo de capas puede usar del motor (getters: los valores cambian tras cargar)
-  return { THREE, GLTFLoader, SkeletonUtils, MAPA, claves, rnd, suave, suave5, rebote, clamp, P, suelo, cargarImg, actualizables, trasRender,
+  return { THREE, GLTFLoader, SkeletonUtils, MAPA, claves, rnd, suave, suave5, rebote, clamp, P, suelo, cargarImg, colgarAdjuntos, actualizables, trasRender,
            anclasDef, get posCamara() { return posCamara; }, get D() { return D; }, get E() { return E; }, get scene() { return scene; },
            get camera() { return camera; }, get renderer() { return renderer; }, get sol() { return sol; }, get cielo() { return cielo; },
            get W() { return W; }, get H() { return H; }, escenaEn, ajustarSol, get distFoco() { return distFoco; } };   // 21-dic: para módulos que dibujan el cuadro (E._renderPropio)
@@ -6698,7 +6698,10 @@ function renderDOF(t) {
 // real en balón, piezas y cámara; de paso cada muestra corre el píxel (bordes sin dientes), gira el desenfoque (sin grano) y mueve
 // un pelo el sol (`sol` = radio en radianes → penumbra que se abre con la distancia). `angulo` admite claves. Cuesta n veces el cuadro.
 let salidaDOF = null, giroDOF = 0, obtRT = null, obtQ = null;
-function escenaEn(t) { for (const f of actualizables) f(t); luces(t); camaraEn(t); for (const f of posCamara) f(t); }
+// RELOJ [Tlacuache 21-dic-2026] (capas_accion.js, capa `reloj`): si la toma lo pide, las capas corren en tiempo de ACCIÓN (tiempo bala) y la
+// cámara en tiempo de video; `real: true` en una capa la deja en tiempo de video. Sin reloj, nada cambia.
+const tDe = (f, t) => E._reloj && !f.real ? E._reloj(t) : t;
+function escenaEn(t) { for (const f of actualizables) f(tDe(f, t)); luces(t); camaraEn(t); for (const f of posCamara) f(t); }
 function renderObturador(t) {
   const O = E.obturador, n = O.n || 8, ang = claves(O.angulo, t, .5) / (E.fps || 30), sol0 = E.sol, S0 = new THREE.Vector3(...(sol0 || [-40, 70, -30])), L = S0.length();
   const T1 = new THREE.Vector3(0, 1, 0).cross(S0).normalize(), T2 = S0.clone().cross(T1).normalize();
@@ -7483,7 +7486,7 @@ window.cuadro = t => {
   if (E._renderPropio && !Q.get('png')) E._renderPropio(t);   // capas_pro.js (capa «pro»), 21-dic-2026
   else if (E.obturador && !Q.get('png')) renderObturador(t);
   else {
-  for (const f of actualizables) f(t);
+  for (const f of actualizables) f(tDe(f, t));
   luces(t); camaraEn(t); for (const f of posCamara) f(t); ajustarSol();
   renderDOF(t);
   }
@@ -12474,6 +12477,7 @@ function capaLacreT8(c) {
     // Cada módulo exporta `registrar(api)` → {tipo: async fn(c)}: un kit nuevo vive en SU archivo sin tocar este.
     for (const m of (E.modulos || [])) Object.assign(CAPAS_EXTRA, await (await import(m)).registrar(apiModulos()));
     for (const c of E.capas) {
+      const nAct = actualizables.length;                               // `real: true` → la capa va en tiempo de video aunque haya `reloj`
       if (c.tipo === 'mapa') { E._texturaMapa = c.textura; await capaMapa(c); }
       else if (c.tipo === 'losa') await capaLosa(c);
       else if (c.tipo === 'diorama') await capaDiorama(c);
@@ -12715,6 +12719,7 @@ function capaLacreT8(c) {
       else if (c.tipo === 'ficha_arena') await capaFichaArena(c);
       else if (c.tipo === 'linea_vision') capaLineaVision(c);
       else if (CAPAS_EXTRA[c.tipo]) await CAPAS_EXTRA[c.tipo](c);      // módulos (E.modulos, 20-dic)
+      if (c.real) for (let i = nAct; i < actualizables.length; i++) actualizables[i].real = true;
     }
     for (const c of escritorios) await capaEscritorio(c);
     for (const [id, [u, v, dy]] of Object.entries(E.anclas || {})) anclasDef[id] = () => P(u, v, dy || 0);

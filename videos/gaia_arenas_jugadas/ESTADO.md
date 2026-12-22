@@ -91,3 +91,21 @@
 - `fab.py verificar` exige `timeline.json`: con montaje propio (`montar.py`) usar `_whisper_master.py` (cargar el guion por ruta: `import guion` toma otro del proyecto).
 - Whisper `medium` sobre el MP4 lo mató el tope de memoria del turno (2,7 GB libres): `small` de faster-whisper sobre un wav 16 kHz basta.
 - Tooltip ≠ quién lanzó: un hechizo se identifica por su ÍCONO (Maleficio = rana verde) y el bando por los marcos de grupo.
+
+## En curso — VERSIÓN 2 para el MARTES 22-dic (tras el reinicio de cuota; pedido del usuario 20-dic tras ver el MASTER v1)
+El MASTER v1 (vertical) queda de respaldo; NO se sube. Lo que pidió, textual en lo esencial:
+1. **HORIZONTAL 1920×1080** «para no perder detalles» (la ventana 4:5 recortaba la vida de los rivales).
+2. **Vida de rivales a la vista cuando el guion lo pida:** zoom a los marcos/barras en el momento que importa, no siempre pegados fuera de cámara.
+3. **Explicar MÁS con imagen:** pausas, flechas, pegatinas y zoom que digan a qué poner atención; «un espectador no experimentado no sigue el hilo: solo ve números y monos moviéndose». Cada jugada: quién es quién, qué pasó, por qué importa, en imagen.
+4. **Motor 3D sí, pero con MODELOS 3D por CLASE** (no solo íconos): al menos un modelo por clase (sacerdote, guerrero, druida, chamán, mago, monje, paladín, brujo…) como punto de referencia, reutilizable en futuros videos. **Colores: ROJO enemigo, VERDE aliados** (en v1 se usó turquesa → cambiar a verde).
+5. **Escenario 3D lleno, como el real:** la arena completa con sus objetos, luces y sombras (ideal: el escenario real exportado tal cual).
+6. **KIT DE ARENAS completo** (todas las arenas exportadas + modelos por clase) para que los próximos videos de arena no pierdan tiempo → va a `videos/_kit_atlas3d/` y doc en `docs/estilo_atlas3d.md`.
+Plan martes: (a) sesión Gavilán: kit de arenas (export de TODAS las arenas con doodads/luces vía wow.export + 1 modelo por clase con pose de pie/lanzando) ∥ (b) hilo: `montar.py` a 16:9 (sin ventana 4:5; marcos de rivales con zoom puntual), más telestrador (flechas, pegatinas de clase, zoom) y guion con más explicación; repeticiones con modelos y colores rojo/verde. Decir «continúa el video gaia_arenas_jugadas».
+
+## Prueba de 10 s de la arena 3D (21-dic-2026, pedida por el usuario)
+- Carpeta `atlas/prueba10/`: `toma.py` → `toma.json`; cuadros `cuadros/hoja5.jpg`; módulo nuevo `nucleo/atlas3d/capas_accion.js` + ayudante `nucleo/atlas3d/arenas.py` (doc `docs/atlas3d_capas.md` §14). Jugada INVENTADA (no es de Gaia).
+- Mejoras del kit: jugador animado con ficha, silueta tras muros, tiempo bala (`reloj`), luces automáticas del escenario, línea de visión calculada, hechizos con impacto, cámara viva.
+- ✔ 21-dic 22:58 RENDERIZADA (2.ª vuelta; la 1.ª fue a las 21:11): `atlas/prueba10/salida/prueba_arena_10s.mp4` (1920×1080, 30 fps, 300 cuadros, 10,0 s, sin sonido; sin negros ni congelados según ffmpeg; 142 s de render) + copia `_ligera`. Hoja `cuadros/tira_final.jpg`.
+revisión pre-render ✔ prueba10 v2 (revisor aparte en Opus, 2026-12-21 22:46, hoja `atlas/prueba10/cuadros/hoja16.jpg` + tiras).
+Clases del kit: 11 (cazador, chamán, brujo y monje PROVISIONALES con PNJ del disco). Faltan cazador de demonios y evocador, y las demás arenas: exportar de Retail el martes.
+Opcional para la V2 del video: hacha 15-20 % más grande (en teléfono se pierde), ficha del guerrero fija a la derecha hasta 7,3 s, rastro del tajo sin mancha en el suelo, ícono del sacerdote de curación en vez de escudo.

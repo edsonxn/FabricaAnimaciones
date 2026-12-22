@@ -84,6 +84,13 @@
       "titulo": "Starship vuelo 16: la DOBLE captura explicada en 3D",
       "programado": "2026-12-20T02:00:00Z",
       "formato": "PREVIA del vuelo 16 (sale antes del despegue del dom 20-dic 15:00): línea 3D + clips reales de capturas anteriores (SpaceX, NSF, VideoFromSpace), 6:40, sin mid-roll; miniatura Flow NB3 ES + EN"
+    },
+    {
+      "video": "starship_vuelo16_captura",
+      "id": "DHU4l2m-MjY",
+      "titulo": "Starship vuelo 16: qué pasó con la DOBLE captura",
+      "programado": "2026-12-23T19:00:00Z",
+      "formato": "RESULTADO del vuelo 16 al día siguiente de la captura de la nave: línea 3D + clips reales de la retransmisión de SpaceX, 6:16, sin mid-roll; miniatura Flow NB3 ES + EN"
     }
   ],
   "ideas": {

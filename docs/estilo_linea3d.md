@@ -50,6 +50,9 @@ HUD de misión (reloj T+, arco de eventos, estado de motores). Nada de colores, 
    arriba o del lado contrario a donde se mueve el objeto. Tablas a la derecha → objeto a la izquierda con `Cam(centro=)`.
 6. **Capa vista de canto**: un plano (aire denso) con la cámara a su altura es invisible; subir la cámara para verlo como plano.
 
+- **Anclas por prefijo (22-dic, `starship_vuelo16_captura`):** `ww` acierta con la primera palabra que EMPIEZA igual («uno» cayó en «unos segundos» y la cuenta 3-2-1 salió 7 s antes que la voz). Correr `_anclas.py` del video (copiarlo) antes del render: lista cada ancla de plano o sonido que cae en otra palabra; se arregla con el número de aparición `ww(..., "uno", 1)`.
+- **Reconstrucción sin vacío (22-dic):** un objeto solo sobre negro da aviso NEGRO en `verificar`: abrir la cámara para que el destino (torre) salga desde el primer cuadro y trazar a rayas el camino que falta.
+
 ## Promesas visuales
 `videos/cohete_crs30/promesas.md`: 22 frases con su segundo y la hoja `previews/promesas_a/b.jpg`. Todo lo que dice la voz se ve
 (9 motores con vista inferior, Max Q con conos de choque y gráfica, MECO, separación, media vuelta con flecha de giro, cae de cola,

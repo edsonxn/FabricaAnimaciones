@@ -3,7 +3,7 @@
 - canal: T Menos Cero (`t_menos_cero`) · 6.º largo · PREVIA del vuelo 16 (cambio de plan 19-dic 17:45): sale ANTES del despegue → **HOY sáb 19-dic en cuanto pase `verificar`** (el usuario 18:05: «haz video para hoy aunque quede corto» · «hoy puede ser buen día para agarrar vistas») · 6:40, sin mid-roll · lo del vuelo = 2.º video `starship_vuelo16_captura` (≥ lun 21-dic)
 - estilo: LÍNEA 3D + video real de SpaceX con capas · doc `docs/estilo_linea3d.md` · copiar `videos/starship_vuelo15/` (misma arquitectura: comun/planos1-3/escenas) · fotos en marco: `asteroides_tocados/comun.foto`
 - etapa: ✅ SUBIDO https://youtu.be/OONEVIWoTkY · privado, se publica **sáb 19-dic 20:00 CDMX** (2026-12-20T02:00:00Z) · MASTER 6:40 · verificar ✓ (CER 0,0014, 0 congelados) · miniatura ES + EN (Studio) ✓ · sin mid-roll
-- siguiente: dom 20-dic tras el vuelo (aviso 17:03) → video aparte `starship_vuelo16_captura` (≥ lun 21-dic, §R24); aquí solo queda `fab.py starship_vuelo16 limpiar` cuando ya esté publicado
+- siguiente: **vuelo POSPUESTO**: dom 20-dic cancelado ~T-21 min (fuga en el sistema de carga de combustible de la plataforma; Spaceflight Now / Space.com) → nuevo intento **lun 21-dic 15:00 CDMX** (ventana 75 min) → captura de la nave ~mar 22-dic 13:30 → video `starship_vuelo16_captura` (aviso lun 21 17:03). La previa publicada sigue valiendo: ya dice que hay respaldo el lunes
 
 ## Decisiones sin el usuario (§R79)
 - 19-dic · Tema = Starship vuelo 16 (doble captura). Datos: fuera las capturas de Starship son lo único que rompe (Scientia ×15,3, NSF ×9,6, EPF ×5,1/×3,6, BREAKINGspace ×3,3); nuestro vuelo15 ×1,87; atemporales ×0,09-0,13 y `asteroides_tocados` 17 vistas en 6 d. Es la noticia del año del canal.
@@ -39,6 +39,8 @@
 - 19-dic 18:10: PREVIA armada: `planos_previa.py` (gancho doble captura, cinta del día, ascenso esquemático, revisiones Hawái/Chile, lupa de los últimos 18 s, muro de condiciones, nave sana, calendario, cierre) · hojas `h_previa`/`h_previa2`/`h_previa3` ✓ · hoja de promesas `promesas_01/02` revisada: **dp 306-312 traía caras (cuarto de control con Musk) → dp 318-323 (B22 estallando sobre el golfo)**; dp 229 recortado a 229,5-233,8 (después salía otra imagen) · música: las 4 de biblioteca pasan de 0,25 (doc) → sin Lyria nueva
 
 - 19-dic 18:45: **brazos por delante de la nave** (el usuario lo vio en la tele: «el brazo se ve detrás de la nave»): `torre_captura` ahora tiene `torre=` y `brazos="lejano"|"cercano"|"ambos"|"ninguno"` (`nucleo/linea3d_starship.py`) y el orden lejano → vehículo → cercano en el gancho, el cierre (`planos_previa.py`), el marcador y el reloj de 22 h (`nuevas.py`). Comprobado en `previews/h_brazos.jpg` + `h_brazos_zoom.jpg`. Re-render completo (el `--rehacer` detecta el código nuevo). También quité los congelados: lupa final con pulso, paneo de las torres del historial y el clip de Kennedy a 0,29×.
+
+- 20-dic 17:05: el aviso del domingo trae el plan viejo (Plan B = previa del mié 23): queda REEMPLAZADO, porque la previa ya salió el sáb 19 (OONEVIWoTkY). Si no vuela el lunes 21 ni el martes 22 → nada nuevo aquí; el video del resultado espera al vuelo (4-ene si llega a eso) y se anota la fecha.
 
 ## Animaciones nuevas (§R48)
 1. ✓ (h_marcador / h_naves) MARCADOR DE CAPTURAS: cada vuelo con su torre ✓/✗ para propulsor y nave

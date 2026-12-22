@@ -29,7 +29,7 @@ function apiModulos() {             // lo que un módulo de capas puede usar del
   return { THREE, GLTFLoader, SkeletonUtils, MAPA, claves, rnd, suave, suave5, rebote, clamp, P, suelo, cargarImg, actualizables, trasRender,
            anclasDef, get posCamara() { return posCamara; }, get D() { return D; }, get E() { return E; }, get scene() { return scene; },
            get camera() { return camera; }, get renderer() { return renderer; }, get sol() { return sol; }, get cielo() { return cielo; },
-           get W() { return W; }, get H() { return H; } };
+           get W() { return W; }, get H() { return H; }, escenaEn, ajustarSol, get distFoco() { return distFoco; } };   // 21-dic: para módulos que dibujan el cuadro (E._renderPropio)
 }
 const anclasDef = {};
 let ultimasAnclas = {};
@@ -220,15 +220,18 @@ function texturaCantoPiedra() {
   _texCantoPiedra = { map, normalMap };
   return _texCantoPiedra;
 }
-function texturaNube(semilla) {
+// ¿la escena (o la capa, con `aaa`) pidió el acabado nuevo? Sin eso, lo de siempre: re-renderizar una toma vieja no la cambia.
+const esAAA = c => !!((c && c.aaa) ?? (E && E.calidad === 'aaa'));
+function texturaNube(semilla, suaveBorde = esAAA()) {
   const cv = document.createElement('canvas'); cv.width = cv.height = 256;
   const g = cv.getContext('2d'), r = rnd(semilla);
   for (let i = 0; i < 26; i++) {
-    const x = 128 + (r() - .5) * 110, y = 128 + (r() - .5) * 80, rad = 28 + r() * 52;
+    const x = 128 + (r() - .5) * (suaveBorde ? 110 : 120), y = 128 + (r() - .5) * 80, rad = suaveBorde ? 28 + r() * 52 : 30 + r() * 60;
     const gr = g.createRadialGradient(x, y, 0, x, y, rad);
     gr.addColorStop(0, 'rgba(255,255,255,.22)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
     g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
   }
+  if (!suaveBorde) return new THREE.CanvasTexture(cv);
   // [Neon 21-dic-2026] Máscara radial suave al borde del canvas: elimina las "paredes rectangulares" de niebla en planos cercanos
   g.globalCompositeOperation = 'destination-in';
   const m = g.createRadialGradient(128, 128, 20, 128, 128, 124);
@@ -488,15 +491,20 @@ function auraLosa(pol, color, ancho) {
   geo.setAttribute('aT', new THREE.Float32BufferAttribute(att, 1));
   geo.setIndex(idx);
   const u = { uK: { value: 0 }, uY: { value: 0 }, uT: { value: 0 }, uCol: { value: new THREE.Color(color) } };
+  const nuevo = esAAA();
   const mat = new THREE.ShaderMaterial({
     uniforms: u, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
     vertexShader: `attribute float aT; varying float vT; varying vec2 vXZ; uniform float uY;
-      void main() { vT = aT; vec3 p = position; p.y = position.y > .5 ? uY + .06 : .14; vXZ = p.xz;
+      void main() { vT = aT; vec3 p = position; p.y = position.y > .5 ? uY + .06 : ${nuevo ? '.14' : '.9'}; vXZ = p.xz;
         gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.); }`,
-    fragmentShader: `varying float vT; varying vec2 vXZ; uniform float uK, uT; uniform vec3 uCol;
+    fragmentShader: nuevo ? `varying float vT; varying vec2 vXZ; uniform float uK, uT; uniform vec3 uCol;
       void main() { float a; float sh = .88 + .12 * sin(vXZ.x * 1.4 + vXZ.y * 1.1 + uT * 2.8);
         if (vT > 1.005) a = 1.05 * pow(max(1. - smoothstep(1.01, 2., vT), 0.), 1.6) * sh;  // [Neon 21-dic-2026] filete más fino y orgánico
         else a = .62 * pow(max(1. - vT, 0.), 2.8) * sh;                                      // halo suave con caída exponencial sin NaN
+        gl_FragColor = vec4(uCol * a * uK, 1.); }` : `varying float vT; uniform float uK; uniform vec3 uCol;
+      void main() { float a;
+        if (vT > 1.005) a = 1.25 * (1. - smoothstep(1.01, 2., vT));                       // filete: brillante en el borde
+        else a = .75 * pow(max(1. - vT, 0.), 2.2);                                           // halo: se apaga hacia fuera (max: pow de negativo = NaN = puntos negros en el borde; 20-dic)
         gl_FragColor = vec4(uCol * a * uK, 1.); }`,
   });
   mat.userData.u = u;
@@ -887,13 +895,13 @@ function capaHuevos(c) {
 // NOVA: anillo de fuego que sale de un punto y se abre (la «nova de fuego» de un guardia); se repite cada `cada` s.
 // u, v, radio, t0, t1, cada, color, dy
 function capaNova(c) {
-  const runa = c.estilo === 'runa' || (c.estilo !== 'simple' && E && E.calidad === 'aaa');
+  const runa = c.estilo === 'runa' || (!['simple', 'sobria'].includes(c.estilo) && esAAA(c));
   const u = { uK: { value: 0 }, uX: { value: 0 }, uC: { value: new THREE.Color(c.color || '#ff6a1a') }, uRuna: { value: runa ? 1 : 0 } };
   const R = c.radio || 4;
   const m = new THREE.Mesh(new THREE.CircleGeometry(R, 72), new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthWrite: false,
     blending: THREE.AdditiveBlending,
     vertexShader: 'varying vec2 vU; void main(){ vU = uv * 2. - 1.; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
-    fragmentShader: `varying vec2 vU; uniform float uK, uX, uRuna; uniform vec3 uC;
+    fragmentShader: (runa || c.estilo === 'sobria') ? `varying vec2 vU; uniform float uK, uX, uRuna; uniform vec3 uC;
       void main(){ float r = length(vU), a = atan(vU.y, vU.x);
         // [Neon 21-dic-2026] Ronda 2: anillo cartográfico/rúnico crisp + onda orgánica sobria
         float borde = smoothstep(1., .76, r);
@@ -905,7 +913,12 @@ function capaNova(c) {
         vec3 colOro = vec3(.98, .88, .66);
         vec3 col = mix(colOro, uC, smoothstep(.08, .70, uX));
         vec3 tot = col * (w1 * marcas + w2 * .85) + colOro * (fino * .9 + centro * .75);
-        gl_FragColor = vec4(tot * borde * uK * (1. - uX * .48), 1.); }` }));
+        gl_FragColor = vec4(tot * borde * uK * (1. - uX * .48), 1.); }`
+      : `varying vec2 vU; uniform float uK, uX; uniform vec3 uC;
+      void main(){ float r = length(vU), a = atan(vU.y, vU.x);
+        float anillo = exp(-pow((r - uX) / (.07 + .06 * uX), 2.)) * (.7 + .3 * sin(a * 23. + uX * 20.));
+        float centro = exp(-r * r * 30.) * (1. - uX);
+        gl_FragColor = vec4(mix(vec3(1., .9, .6), uC, uX) * (anillo + centro) * uK * (1. - uX * .6), 1.); }` }));
   m.rotation.x = -Math.PI / 2; m.renderOrder = 7; scene.add(m);
   const luz = new THREE.PointLight(c.color || '#ff6a1a', 0, R * 4, 1.6); scene.add(luz);
   actualizables.push(t => {
@@ -1292,7 +1305,7 @@ function capaRayos(c) {
 // [Neon 21-dic-2026] Ronda 3: COLUMNAS DE HUMO VOLUMÉTRICO + BRASAS (incendios, torres en llamas, forjas, volcanes; cero bordes cuadrados)
 function capaHumoColumna(c) {
   const pts = c.puntos || [], nCap = c.capas || 14, nCh = c.chispas || 14;
-  const r = rnd(c.semilla || 61), texH = texturaNube(c.semilla || 61), texG = texturaHaloSuave();
+  const r = rnd(c.semilla || 61), texH = texturaNube(c.semilla || 61, true), texG = texturaHaloSuave();
   const viento = c.viento || [.65, -.25], alto = c.alto || 7.5;
   const cols = pts.map(([u, v, esc = 1.0, dy = 0]) => {
     const puffs = [];
@@ -1555,6 +1568,7 @@ async function capaArbolesJuego(c) {
   const lista = c.modelos, pesos = c.pesos || lista.map(() => 1), suma = pesos.reduce((a, b) => a + b, 0);
   const elige = x => { let acc = 0; for (let i = 0; i < lista.length; i++) { acc += pesos[i] / suma; if (x < acc) return i; } return lista.length - 1; };
   const quien = pos.map(() => elige(r()));
+  const oculta = c.oculta ? new RegExp(c.oculta, 'i') : null;      // piezas del modelo que no se quieren (p. ej. '_B4$' = destellos aditivos, aquí salen recortados)
   const altoU = c.alto || 2.6, M4 = new THREE.Matrix4(), S = new THREE.Vector3(), Qt = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0);
   const grupos = [];                                  // [{im (InstancedMesh), base (matriz de la malla normalizada), idx[]}]
   for (let k = 0; k < lista.length; k++) {
@@ -1570,7 +1584,7 @@ async function capaArbolesJuego(c) {
     // normaliza: centro de la planta en 0, pie en y=0, medida 1
     const norm = new THREE.Matrix4().makeScale(1 / alto0, 1 / alto0, 1 / alto0).multiply(new THREE.Matrix4().makeTranslation(-cx, -caja.min.y, -cz));
     g.scene.traverse(o => {
-      if (!o.isMesh) return;
+      if (!o.isMesh || (oculta && oculta.test(o.name + ' ' + (o.material.name || '')))) return;
       const ms = (Array.isArray(o.material) ? o.material : [o.material]).map(m => { const x = m.clone(); if (x.map) x.map.colorSpace = THREE.SRGBColorSpace; modoJuego(x);
         if (x.map && x.alphaTest === 0 && x.transparent) { x.alphaTest = .5; x.transparent = false; x.side = THREE.DoubleSide; } return x; });
       const im = new THREE.InstancedMesh(o.geometry, Array.isArray(o.material) ? ms : ms[0], idx.length);
@@ -1677,7 +1691,7 @@ function capaNiebla(c) {
   for (let i = 0; i < n; i++) {
     let u, v, k = 0;
     do { u = r(); v = r(); k++; } while (c.poligono && !dentro(c.poligono, u, v) && k < 200);
-    const m = new THREE.SpriteMaterial({ map: texturaNube(i * 13 + 1), color: c.color || '#9fb0c8', transparent: true, depthWrite: false, opacity: 0, fog: false }); // [Neon 21-dic-2026] fog:false evita cuadros visibles en niebla cercana
+    const m = new THREE.SpriteMaterial({ map: texturaNube(i * 13 + 1), color: c.color || '#9fb0c8', transparent: true, depthWrite: false, opacity: 0, fog: !esAAA(c) }); // [Neon 21-dic-2026] fog:false (solo 'aaa') evita cuadros visibles en niebla cercana
     const s = new THREE.Sprite(m); scene.add(s);
     nubes.push({ s, u, v, f: r() * 6.28, tam: (c.tam || 14) * (.7 + r() * .6), dy: (c.alto || 1.5) + r() * 1.5 });
   }
@@ -5833,7 +5847,7 @@ function capaAura(c) {
   const m = auraLosa(c.poligono, c.color || '#ffc65a', c.ancho || 2.2), u = m.userData.u;
   if (c.base !== undefined) {
     u.uB = { value: c.base };
-    m.material.vertexShader = m.material.vertexShader.replace('uniform float uY;', 'uniform float uY, uB;').replace(': .9;', ': uB;');
+    m.material.vertexShader = m.material.vertexShader.replace('uniform float uY;', 'uniform float uY, uB;').replace(/: \.(9|14);/, ': uB;');
     m.material.needsUpdate = true;
   }
   actualizables.push(t => {
@@ -6586,10 +6600,10 @@ function renderDOF(t) {
                   uF: { value: 50 }, uRango: { value: .18 }, uN: { value: .1 }, uL: { value: 2000 }, uSano: { value: 0 },
                   uAO: { value: 0 }, uAOr: { value: .6 }, uBru: { value: 0 }, uBruC: { value: new THREE.Color() }, uTin: { value: new THREE.Vector3(1, 1, 1) },
                   uSat: { value: 1 }, uCon: { value: 1 }, uVin: { value: 0 }, uTan: { value: new THREE.Vector2(1, 1) }, uFoc: { value: 1000 },
-                  uBl: { value: 0 }, uBlR: { value: 26 }, uBlThr: { value: .72 }, uTone: { value: 0 } },
+                  uBl: { value: 0 }, uBlR: { value: 26 }, uBlThr: { value: .72 }, uTone: { value: 0 }, uBruCi: { value: 1 } },
       vertexShader: 'varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }',
       fragmentShader: `varying vec2 vUv; uniform sampler2D tC, tZ; uniform vec2 uRes; uniform float uR, uF, uRango, uN, uL, uSano, uGi, uTop, uMip;
-        uniform float uAO, uAOr, uBru, uSat, uCon, uVin, uFoc, uBl, uBlR, uBlThr, uTone; uniform vec3 uBruC, uTin; uniform vec2 uTan;
+        uniform float uAO, uAOr, uBru, uSat, uCon, uVin, uFoc, uBl, uBlR, uBlThr, uTone, uBruCi; uniform vec3 uBruC, uTin; uniform vec2 uTan;
         bool malo(vec3 s) { return uSano > .5 && (any(isnan(s)) || any(isinf(s)) || !(s.r + s.g + s.b < 1e4)); }
         float zv(vec2 p) { float d = texture2D(tZ, p).x; return uN * uL / (uL - d * (uL - uN)); }
         vec3 pv(vec2 p) { float z = zv(p); return vec3((p * 2. - 1.) * uTan * z, -z); }
@@ -6640,7 +6654,7 @@ function renderDOF(t) {
           }
           // [Neon 21-dic-2026] La bruma de distancia NO baña el cielo infinito (zc >= uL*.93) -> adiós paredes grises en rasantes
           if (uBru > 0.) {
-            float maskCielo = 1. - smoothstep(uL * .78, uL * .93, zc);
+            float maskCielo = max(uBruCi, 1. - smoothstep(uL * .78, uL * .93, zc));   // uBruCi 1 = la bruma también tiñe el cielo (lo de siempre)
             col = mix(col, uBruC, clamp(1. - exp(-uBru * max(zc / uF - .75, 0.)), 0., .8) * maskCielo);
           }
           if (uSat != 1. || uCon != 1.) {
@@ -6668,6 +6682,7 @@ function renderDOF(t) {
   u.uTan.value.set(Math.tan(camera.fov * Math.PI / 360) * camera.aspect, Math.tan(camera.fov * Math.PI / 360)); u.uFoc.value = H * .5 / Math.tan(camera.fov * Math.PI / 360);
   u.uBl.value = claves(E.bloom, t, 0); u.uBlR.value = E.bloomRadio ?? 26;
   u.uBlThr.value = E.bloomUmbral ?? .72;
+  u.uBruCi.value = (E.brumaCielo ?? !esAAA()) ? 1 : 0;
   u.uTone.value = (E.tonemap || (AM && AM.tonemap)) ? 1 : 0;
   u.uRango.value = E.focoRango ?? .18; u.uN.value = camera.near; u.uL.value = camera.far; u.uSano.value = E.dofSano ? 1 : 0;
   if (AM) {   // E.ambientacion: true o {ao, aoRadio, bruma, brumaColor, tinte:[r,g,b], sat, contraste, vineta}; cada valor admite claves
@@ -7254,6 +7269,8 @@ function capaAmbiente(c) {
     const aR = new THREE.Vector3().crossVectors(aUp, adir).normalize();
     const aU = new THREE.Vector3().crossVectors(adir, aR).normalize();
     const hsTipo = hs ? (hs.estilo === 'montana' ? 2 : hs.estilo === 'yermo' ? 3 : 1) : 0;
+    const cieloNuevo = esAAA(ci) || ci.horizonte || ci.nubes || ci.astro || ci.horizonteSilueta;   // sin nada de esto: el degradado de siempre
+    if (cieloNuevo) {
     mat = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, depthTest: true, fog: false, transparent: true,
       uniforms: {
         uA: { value: new THREE.Color(ci.arriba || '#1a1020') },
@@ -7316,7 +7333,14 @@ function capaAmbiente(c) {
           gl_FragColor = vec4(col, uO);
           #include <colorspace_fragment>
         }` });
-    dom = new THREE.Mesh(new THREE.SphereGeometry((E.far ?? 2000) * .45, 48, 32), mat); dom.renderOrder = -100; dom.frustumCulled = false; scene.add(dom);
+    } else {
+    mat = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, depthTest: false, fog: false, transparent: false,
+      uniforms: { uA: { value: new THREE.Color(c.cielo.arriba || '#1a1020') }, uB: { value: new THREE.Color(c.cielo.abajo || '#ff7a2a') }, uO: { value: 1 }, uT: { value: 0 } },
+      vertexShader: 'varying vec3 vD; void main() { vD = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+      fragmentShader: 'uniform vec3 uA, uB; uniform float uO; varying vec3 vD; void main() { float h = normalize(vD).y; vec3 c = mix(uB, uA, smoothstep(-.02, .55, h));\n'
+        + ' gl_FragColor = vec4(c, uO);\n #include <colorspace_fragment>\n }' });
+    }
+    dom = new THREE.Mesh(new THREE.SphereGeometry((E.far ?? 2000) * .45, ...(cieloNuevo ? [48, 32] : [24, 16])), mat); dom.renderOrder = -100; dom.frustumCulled = false; scene.add(dom);
   }
   // [Neon 21-dic-2026] Ronda 2: niebla baja rodante FBM circular (3 planos suaves sin bordes cuadrados, reemplaza sprites en dioramas)
   let nBaja = null, uNB = null;
@@ -7456,7 +7480,8 @@ function ajustarSol() {
 
 window.cuadro = t => {
   ultimoT = t;
-  if (E.obturador && !Q.get('png')) renderObturador(t);
+  if (E._renderPropio && !Q.get('png')) E._renderPropio(t);   // capas_pro.js (capa «pro»), 21-dic-2026
+  else if (E.obturador && !Q.get('png')) renderObturador(t);
   else {
   for (const f of actualizables) f(t);
   luces(t); camaraEn(t); for (const f of posCamara) f(t); ajustarSol();

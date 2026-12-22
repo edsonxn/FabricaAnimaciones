@@ -1418,8 +1418,8 @@ Todo es OPT-IN: sin estos interruptores una toma vieja sale igual. Muestra pendi
 Trampas: (1) **los reflejos del casco llovían como puntitos**: venían del BLOOM, no del desenfoque; `dofMip=True, topeBrillo=1.4` lo quita en ambos. (2) La niebla cálida a .002 ensucia todo: ≤ .0008. (3) Las letras del pasto van en el PRIMER plano o a un lado del jugador; detrás de él las tapa. (4) La luz pegada al balón mancha el hombro de verde: `balonNFL` la apaga. (5) `pisoVivo` se abre ANTES de crear el campo (lo hace `capaEstadio`): la capa del estadio va antes que la de jugadores.
 
 ## 14. ACTUALIZACIÓN AAA DEL KIT ATLAS 3D — RONDAS 1, 2 Y 3 (21-dic-2026 · `[Neon 21-dic-2026]`)
-Mejoras **100 % opt-in y retrocompatibles** en `nucleo/atlas3d/atlas.js` y `nucleo/mg_atlas.py`, validadas primero para **Crónicas de Warcraft** y diseñadas desde origen para reutilizarse en **Runa Caída (Elden Ring)**, **Crónicas de Tamriel** y **Radio Yermo**.
-Escena de referencia del nuevo techo del kit (15 s, **8.4 / 10** en primera auditoría → pulido HUD ~9/10; curva medida `Base 4.5 → R1 6.6 → R2 7.6 → R3 Asedio 8.4`): `videos/wow_hardcore_reglas/previews/mejora_kit/asedio_crestagrana/escena.py` + `render_asedio.py`.
+Mejoras opt-in (`calidad: "aaa"`; qué cambia y qué no para las tomas viejas: `atlas3d_capas.md` §12) en `nucleo/atlas3d/atlas.js` y `nucleo/mg_atlas.py`, validadas primero para **Crónicas de Warcraft** y diseñadas desde origen para reutilizarse en **Runa Caída (Elden Ring)**, **Crónicas de Tamriel** y **Radio Yermo**.
+Escena de referencia del nuevo techo del kit (15 s, **8.4 / 10** en primera auditoría → pulido HUD ~9/10; curva medida `Base 4.5 → R1 6.6 → R2 7.6 → R3 Asedio 8.4`): `videos/wow_hardcore_reglas/atlas/asedio_crestagrana/escena.py` + `render_asedio.py`.
 
 ### 14.1 Regla de oro de color y postprocesado (el usuario, 21-dic-2026: «se ve muy rojo todo»)
 - **Paleta sobria y natural de pergamino antiguo SIEMPRE:** prohibido empujar el mapa a naranja/rojo saturado.

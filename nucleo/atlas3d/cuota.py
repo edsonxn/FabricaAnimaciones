@@ -47,6 +47,16 @@ def canal(carpeta):
     return m.group(1) if m else None
 
 
+def excepcion(carpeta):
+    """(piso, tope, corte) si el ESTADO.md del video trae una excepción pedida por el usuario; None si no.
+    Línea exacta:  - atlas: 45-55 % hasta 90 % (el usuario, AAAA-MM-DD)"""
+    est = os.path.join(carpeta, "ESTADO.md")
+    if not os.path.exists(est):
+        return None
+    m = re.search(r"^- atlas:\s*(\d+)\s*-\s*(\d+)\s*%\s*hasta\s*(\d+)\s*%\s*\(el usuario", open(est, encoding="utf-8").read(), re.M)
+    return tuple(int(x) for x in m.groups()) if m else None
+
+
 def tomas(carpeta):
     ruta = os.path.join(carpeta, "atlas", "tomas", "_lista.json")
     try:
@@ -64,7 +74,8 @@ def revisar(carpeta):
     """[(nivel, texto)] con nivel ERROR / AVISO / OK. Lista vacía si el video no usa el kit."""
     ts = tomas(carpeta)
     al = canal(carpeta)
-    piso = PISO.get(al, 0)
+    exc = excepcion(carpeta)
+    piso = exc[0] if exc else PISO.get(al, 0)
     if not ts:
         if piso:
             return [("ERROR", f"canal {al}: el video no tiene NINGUNA toma Atlas (atlas/tomas/_lista.json) y el piso es "
@@ -78,13 +89,13 @@ def revisar(carpeta):
     total = float((tl or {}).get("total") or 0)
     if total <= 0:
         return [("AVISO", "sin timeline.json: no puedo medir la cuota del Atlas (corre `tiempo`)")]
-    tope, corte = LIMITES.get(al, DEFECTO)
+    tope, corte = exc[1:] if exc else LIMITES.get(al, DEFECTO)
     seg = sum(b - a for _, a, b in ts)
     pct = 100 * seg / total
     lim = corte / 100 * total
     out = []
     rango = f"{piso}-{tope} %" if piso else f"máx. {tope} %"
-    nota = f"canal {al or '?'}: {rango} y nada después del {corte} % ({lim // 60:.0f}:{lim % 60:04.1f})"
+    nota = f"{'excepción del usuario en este video' if exc else 'canal ' + (al or '?')}: {rango} y nada después del {corte} % ({lim // 60:.0f}:{lim % 60:04.1f})"
     if pct > tope + 0.5:
         out.append(("ERROR", f"Atlas = {seg:.0f} s = {pct:.0f} % del video (> {tope} %); {nota}"))
     elif piso and pct < piso - 0.5:
@@ -108,7 +119,7 @@ def revisar(carpeta):
     if not any(a < GANCHO_S for _, a, _ in ts):
         out.append(("AVISO", f"ninguna toma Atlas en el primer minuto: el Atlas es el gancho (RGC §R64)"))
     frente = sum(max(0.0, min(b, FRENTE[0] / 100 * total) - a) for _, a, b in ts)
-    if seg and 100 * frente / seg < FRENTE[1]:
+    if not exc and seg and 100 * frente / seg < FRENTE[1]:
         out.append(("AVISO", f"solo {100 * frente / seg:.0f} % del Atlas cae en el primer {FRENTE[0]} % del video "
                              f"(meta ≥ {FRENTE[1]} %): cárgalo más al inicio"))
     return out

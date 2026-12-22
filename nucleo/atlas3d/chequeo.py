@@ -396,7 +396,8 @@ def _tipos_modulos(urls):
         f = _resolver(u)
         if not f or not os.path.exists(f):
             continue
-        m = re.search(r"export\s+function\s+registrar[\s\S]*?return\s*\{([^}]*)\}", open(f, encoding="utf-8").read())
+        # el return que solo lleva «tipo: función» (los de funciones internas del módulo, con métodos o valores sueltos, no cuentan)
+        m = re.search(r"export\s+function\s+registrar[\s\S]*?return\s*(\{\s*(?:\w+\s*:\s*\w+\s*,?\s*)+\})", open(f, encoding="utf-8").read())
         if m:
             tipos |= set(re.findall(r"(\w+)\s*:", m.group(1)))
     return tipos

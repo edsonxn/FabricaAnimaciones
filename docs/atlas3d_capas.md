@@ -1165,7 +1165,11 @@ Gramática: papel → brasa naranja → mundo real revelado en círculo → vuel
 
 ## 12. Capas y mejoras AAA del Kit Atlas 3D (21-dic-2026 · `[Neon 21-dic-2026]` · Rondas 1, 2 y 3)
 
-Todas las mejoras nuevas son **100 % opt-in** (las tomas previas no cambian) y siguen el estándar de `docs/estilo_atlas3d.md` §14.
+El acabado nuevo entra **solo si la escena lo pide** (`E.calidad: 'aaa'`) o la capa lo pide (`aaa: true/false` manda sobre la escena).
+Corrección del 21-dic (Tlacuache): la 1.ª versión SÍ cambiaba tomas viejas (aura de losa, `nova`, `niebla`/`texturaNube`, bruma sobre el
+cielo y degradado de `ambiente.cielo`); ya quedaron detrás de `esAAA()`. Comprobado con 9 cuadros de 4 tomas viejas (CoD, Runa ×2, Warcraft)
+contra el motor anterior: iguales. **Sigue cambiado para todos:** el aspecto de `placa()` y `sello()` de `mg_atlas.py`.
+Estándar de uso: `docs/estilo_atlas3d.md` §14.
 
 ### 12.1 Escena (`E`) y postprocesado natural
 - `calidad`: `'aaa'` activa micro-relieve normal map de pergamino en mapas/losas, canto de piedra PBR + filete de bronce envejecido en losas y llama/halo orgánico en velas.
@@ -1185,7 +1189,8 @@ Todas las mejoras nuevas son **100 % opt-in** (las tomas previas no cambian) y s
   - `cielo` (ahora con `depthTest: true, depthWrite: false, transparent: true`, nunca pinta sobre los modelos): añade `horizonte`, `nubes`, `nubeColor`, `astro: {dir, color, tam, int}` (luna con mares/cráteres fBm), y `horizonteSilueta: {estilo: 'bosque'|'montana'|'yermo', altura, color, color2}` (silueta 360° en 2 capas + bruma al pie).
   - `nieblaBaja: {u, v, radio, dy, pasoY, color, vel, op}` (3 planos circulares con shader fBm sin bordes cuadrados).
 - **`region`**: `estilo: 'tinta'` (lavado cartográfico orgánico con borde doble suave).
-- **`nova`**: `estilo: 'runa'` (anillo doble cartográfico con marcas de brújula y desvanecimiento limpio).
+- **`nova`**: `estilo: 'runa'` (anillo doble cartográfico con marcas de brújula) · `'sobria'` (el mismo anillo limpio sin marcas) · `'simple'` o nada = la onda de siempre.
+- **`E.brumaCielo`**: `true` = la bruma de distancia también cubre el cielo (lo de siempre); `false` = lo respeta (lo normal con `'aaa'`).
 - **`vela`**: `suave: true` (o `E.calidad === 'aaa'`: llama orgánica + halo exponencial). Usar `op` (claves) para ocultar el candelabro completo junto con `escritorio.vis` en planos rasantes.
 - **`niebla`**: `texturaNube` usa máscara radial `destination-in` y `fog: false` (elimina bordes cuadrados).
 
@@ -1209,4 +1214,31 @@ Todas las mejoras nuevas son **100 % opt-in** (las tomas previas no cambian) y s
 - **`marcador_tactico(img, t, xy, titulo, sub="", faccion="alianza", ancla_xy=None, dur=1e9, solo=None)`**: marcador táctico por facción (`alianza` / `horda` / `arcano` / `neutral`) con franja heráldica, pin de latón y soporte de 2 pasadas (`solo="linea"` / `"placa"`).
 - **`sello(...)`**: sello heráldico oscuro forjado con barrido metálico (sin lavado rosa pastel).
 
-**Ejemplo completo en producción (las 5 capas nuevas + HUD 2D + relieve esculpido):** `videos/wow_hardcore_reglas/previews/mejora_kit/asedio_crestagrana/escena.py` y `render_asedio.py`.
+**Ejemplo completo en producción (las 5 capas nuevas + HUD 2D + relieve esculpido):** `videos/wow_hardcore_reglas/atlas/asedio_crestagrana/escena.py` y `render_asedio.py`.
+
+---
+
+## 13. Capas PRO: revelado de cine (21-dic-2026 · Tlacuache) — módulo `nucleo/atlas3d/capas_pro.js`
+
+Se enciende por escena: `modulos: ["/nucleo/atlas3d/capas_pro.js"]` + una capa `pro`. Sin eso no toca nada. Ejemplo completo y afinado:
+`videos/_kit_pro/tomas.py` («La noche que se quedó», 10 s) · cuadros + hoja: `videos/_kit_pro/cuadros.py <carpeta> <s> <s> …` (en `turno.py`).
+
+| Capa | Qué hace | Claves |
+|---|---|---|
+| **`pro`** | Sustituye el revelado de la escena: suma `muestras` (24-48) por cuadro = lente real + movimiento + sombras suaves + bordes limpios, y encima luz, bloom y color | `muestras, lente, niebla, frente, viento, brota, ventanas, ventanaK, sombraNubes, sol, bloom, ao, aoRadio, color, fundido` |
+| **`suelo_vivo`** | El papel se vuelve tierra con caminos y hojas alrededor de `u,v` | `u, v, radio, segs, tierra, caminos, anchoCamino, hoja, hoja2, op, conFrente` (≤ 24 tramos de camino) |
+| **`farol`** | Luz que se enciende sola cuando llega el frente | `u, v, dy, color, int, dist, halo, haloEn:[u,v,dy], retraso, t0, parpadeo, ancla` (≤ 10) |
+
+- **`lente`** `{obturador, apertura (px), foco, sol}`: `apertura` 6-7 en vista general y **4-5 a ras** (con 8-9 se emborrona el sujeto y se ve la trama).
+- **`niebla`** `{densidad, base, alto, dia, color, colorNoche, rayo, rayoNoche, rayos, horizonte, max, grumos, g, alcanceFarol}`: volumétrica, usa el mapa de sombras
+  (los techos cortan la luz). A ras **.034-.046**; más de .05 lava el cuadro. `horizonte` .9 funde el borde del mundo con el cielo (sin raya).
+- **`frente`** `{desde, hasta, avance, ancho, ruido, sol, solK, cielo, cieloK, muro…}`: línea que cruza el mapa y cambia día → noche; `brota: true` hace
+  crecer `arboles` y modelos a su paso. Sirve para nieve, plaga, radiación o ceniza cambiando los colores.
+- **`ventanas`**: expresión que busca el material (`"wnd_ext|duskwoodlantern"` en las casas y faroles del Bosque del Ocaso) + `ventanaK`.
+- **`color.exposicion`** por claves: subirla (~1.5) mientras la noche se ve desde arriba y bajarla (~1.1) a ras.
+
+Trampas: `duskwoodbush01/02/03/06` salen como pirámides opacas (usar `duskwoodbush07`); los `duskwoodtreecanopy*` y `duskwoodtree07` enseñan el
+tronco pelado con la luna (usar `duskwoodtree06` y `spookless01`); los edificios traen `housesmoke` como cono gris → `oculta: "housesmoke"`; dejar un
+pasillo sin árboles por donde baja la cámara; `halo` del farol .012-.02 (con .08 quema la calle); las hojas van sin
+brillo especular (salían como papelitos blancos) y los árboles con `oculta: "_B4$"` (destellos aditivos que se recortan en disco sobre los faroles). El obturador de `E.obturador` y la capa `pro` hacen lo
+mismo con el movimiento: usar uno u otro.

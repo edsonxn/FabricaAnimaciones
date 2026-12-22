@@ -1,0 +1,59 @@
+{
+ "zona": 215,
+ "lineas": [
+  {
+   "txt": "ROCA ROJA",
+   "caja": [
+    586,
+    150,
+    649,
+    161
+   ]
+  },
+  {
+   "txt": "los",
+   "caja": [
+    846,
+    361,
+    896,
+    377
+   ]
+  },
+  {
+   "txt": "Baldíos",
+   "caja": [
+    795,
+    376,
+    949,
+    402
+   ]
+  },
+  {
+   "txt": "POBLADO|PEZUÑA DE SANGRE",
+   "caja": [
+    479,
+    416,
+    582,
+    438
+   ]
+  },
+  {
+   "txt": "MESA DE|LA NUBE ROJA",
+   "caja": [
+    454,
+    519,
+    531,
+    542
+   ]
+  },
+  {
+   "txt": "BARRANCO|CORTAZARZA",
+   "caja": [
+    618,
+    531,
+    685,
+    548
+   ]
+  }
+ ]
+}

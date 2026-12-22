@@ -1,0 +1,59 @@
+{
+ "zona": 38,
+ "lineas": [
+  {
+   "txt": "PRESA DE|LAS TRES CABEZAS",
+   "caja": [
+    441,
+    94,
+    552,
+    112
+   ]
+  },
+  {
+   "txt": "FORTALEZA DE|MO'GROSH",
+   "caja": [
+    684,
+    148,
+    760,
+    165
+   ]
+  },
+  {
+   "txt": "Loch",
+   "caja": [
+    475,
+    303,
+    541,
+    322
+   ]
+  },
+  {
+   "txt": "Modan",
+   "caja": [
+    462,
+    326,
+    554,
+    347
+   ]
+  },
+  {
+   "txt": "THELSAMAR",
+   "caja": [
+    311,
+    342,
+    403,
+    357
+   ]
+  },
+  {
+   "txt": "EXCAVACIÓN DE|IRONBAND",
+   "caja": [
+    662,
+    422,
+    751,
+    444
+   ]
+  }
+ ]
+}

@@ -1145,3 +1145,12 @@ Edson le puso nombre de camarada a cada departamento y quiere que todos nos habl
 - **Cuervo** = el asistente de su chat principal.
 - A él: **«camarada Edson»**.
 Cómo se aplica: cada sesión se presenta y firma con su nombre de camarada; los mensajes entre sesiones van «camarada Gavilán: …», «de parte del camarada Tlacuache…»; al usuario se le saluda y se le habla como «camarada Edson» (el tono de compa sarcástico de §R55 sigue igual). Es trato, no cambia ninguna regla ni el rigor; en los videos (voz, pantalla, descripciones) NO se usan estos nombres.
+
+### R82 · LETRAS DE LOS MAPAS NÍTIDAS (22-dic-2026, TODOS los canales con Kit Atlas)
+El usuario, con una captura de «BAHÍA DEL BOTÍN» manchada: «para futuros videos o escenas hay que corregir eso, mira cómo se ven esos textos».
+- **Causa:** el mapa M mide 1024x683 y sus letras ~7 px de alto; Real-ESRGAN (`reescalar.py`) las llena de manchas y hasta cambia letras («U'OTÍN»).
+- **Regla:** ningún mapa de WoW reescalado entra a una escena con las letras del reescalado. Después de `reescalar.py` va SIEMPRE `nucleo/atlas3d/rotulos_mapa.py`: borra las letras viejas con el dibujo real (el mismo mapa en ruso, coreano y chino, alineado píxel a píxel) y las vuelve a escribir en 4K con la fuente del juego (FRIZQT), en el mismo sitio, tamaño y color. No contradice U2 («letras intactas»): dicen lo mismo y están donde mismo.
+- **Pasos:** `leer <id_zona> videos/_kit_atlas3d/mapas/rotulos/<zona>.json` → corregir a mano los textos mirando la hoja `.jpg` (`|` = cambio de renglón; versalitas = «Mares»; texto vacío = no se toca) → `pintar <id_zona> <json> <mapa_4k> <salida>` → mirar `_antes_despues.jpg`. El texto es el del mapa del juego en español, aunque no sea el nombre oficial (p. ej. «GRAM'GOL»).
+- **Mirar SIEMPRE la hoja `<json>_antes_despues.jpg`** antes de copiar el mapa: si un rótulo sale encogido o avisa «SIN AJUSTE», ponerle `"alto_min": 8` (px del mapa de 1024) en el json; los nombres en letra DORADA (Ventormenta, Forjaz, Cima del Trueno) se dejan con texto vacío. Partir SIEMPRE del mapa de `_antes_letras/`, nunca de uno ya repintado.
+- Los mapas ya hechos están en `videos/_kit_atlas3d/mapas/zonas4k/` (los de antes, en `zonas4k/_antes_letras/`): se copian de ahí, no de videos viejos.
+- En otros juegos, lo mismo: si las letras del mapa se ven manchadas de cerca, se reescriben; en la revisión pre-render (§R78) se mira cada rótulo que quede en cuadro.

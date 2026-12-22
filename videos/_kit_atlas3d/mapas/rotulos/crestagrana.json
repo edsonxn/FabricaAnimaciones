@@ -1,0 +1,50 @@
+{
+ "zona": 44,
+ "lineas": [
+  {
+   "txt": "Estepas Ardientes",
+   "caja": [
+    577,
+    51,
+    871,
+    73
+   ]
+  },
+  {
+   "txt": "VILLA DEL LAGO",
+   "caja": [
+    236,
+    314,
+    333,
+    322
+   ]
+  },
+  {
+   "txt": "TORRE DE|ILGALAR",
+   "caja": [
+    783,
+    349,
+    846,
+    368
+   ]
+  },
+  {
+   "txt": "LAGO|SEMPITERNO",
+   "caja": [
+    400,
+    380,
+    506,
+    405
+   ]
+  },
+  {
+   "txt": "FUERTE DE|PETRAVISTA",
+   "caja": [
+    654,
+    388,
+    727,
+    408
+   ]
+  }
+ ]
+}

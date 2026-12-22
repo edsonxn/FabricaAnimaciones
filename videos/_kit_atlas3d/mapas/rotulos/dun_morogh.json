@@ -1,0 +1,69 @@
+{
+ "zona": 1,
+ "lineas": [
+  {
+   "txt": "los",
+   "caja": [
+    774,
+    30,
+    832,
+    49
+   ]
+  },
+  {
+   "txt": "Humedales",
+   "caja": [
+    702,
+    48,
+    920,
+    75
+   ]
+  },
+  {
+   "txt": "LAS|BIRRAS",
+   "caja": [
+    281,
+    280,
+    333,
+    302
+   ]
+  },
+  {
+   "txt": "KHARANOS",
+   "caja": [
+    428,
+    335,
+    509,
+    347
+   ]
+  },
+  {
+   "txt": "CANTERA DE|GOL'BOLAR",
+   "caja": [
+    603,
+    383,
+    689,
+    404
+   ]
+  },
+  {
+   "txt": "VALLE DE|CRESTANEVADA",
+   "caja": [
+    236,
+    493,
+    346,
+    515
+   ],
+   "alto_min": 9.3
+  },
+  {
+   "txt": "LA GARGANTA|DE FUEGO",
+   "caja": [
+    521,
+    532,
+    801,
+    579
+   ]
+  }
+ ]
+}

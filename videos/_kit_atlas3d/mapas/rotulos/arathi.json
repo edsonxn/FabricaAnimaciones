@@ -1,0 +1,59 @@
+{
+ "zona": 45,
+ "lineas": [
+  {
+   "txt": "Trabalomas",
+   "caja": [
+    13,
+    99,
+    254,
+    125
+   ]
+  },
+  {
+   "txt": "SENTENCIA",
+   "caja": [
+    731,
+    274,
+    797,
+    286
+   ]
+  },
+  {
+   "txt": "REFUGIO DE|LA ZAGA",
+   "caja": [
+    430,
+    314,
+    501,
+    338
+   ]
+  },
+  {
+   "txt": "CASTILLO DE|STROMGARDE",
+   "caja": [
+    204,
+    406,
+    303,
+    428
+   ]
+  },
+  {
+   "txt": "POBLADO|SECACORTEZA",
+   "caja": [
+    627,
+    459,
+    712,
+    482
+   ]
+  },
+  {
+   "txt": "CALA DE FALDIR",
+   "caja": [
+    298,
+    519,
+    390,
+    531
+   ]
+  }
+ ]
+}

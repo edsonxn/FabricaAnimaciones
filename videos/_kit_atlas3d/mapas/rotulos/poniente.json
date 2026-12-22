@@ -1,0 +1,122 @@
+{
+ "zona": 40,
+ "lineas": [
+  {
+   "txt": "Bosque",
+   "caja": [
+    802,
+    66,
+    927,
+    94
+   ]
+  },
+  {
+   "txt": "de",
+   "caja": [
+    848,
+    97,
+    880,
+    114
+   ]
+  },
+  {
+   "txt": "Elwynn",
+   "caja": [
+    803,
+    115,
+    926,
+    140
+   ]
+  },
+  {
+   "txt": "MINA DE JANGO",
+   "caja": [
+    406,
+    175,
+    506,
+    187
+   ]
+  },
+  {
+   "txt": "Mare",
+   "caja": [
+    107,
+    190,
+    190,
+    211
+   ]
+  },
+  {
+   "txt": "Magnum",
+   "caja": [
+    78,
+    220,
+    218,
+    242
+   ]
+  },
+  {
+   "txt": "FINCA|DE SALDEAN",
+   "caja": [
+    519,
+    241,
+    584,
+    260
+   ]
+  },
+  {
+   "txt": "MINA DE LA|COSTA DEL ORO",
+   "caja": [
+    283,
+    317,
+    371,
+    337
+   ]
+  },
+  {
+   "txt": "COLINA|DEL CENTINELA",
+   "caja": [
+    504,
+    335,
+    605,
+    357
+   ]
+  },
+  {
+   "txt": "Bosque",
+   "caja": [
+    806,
+    354,
+    933,
+    381
+   ]
+  },
+  {
+   "txt": "del Ocaso",
+   "caja": [
+    791,
+    378,
+    957,
+    403
+   ]
+  },
+  {
+   "txt": "ARROYO|DE LA LUNA",
+   "caja": [
+    362,
+    468,
+    425,
+    488
+   ]
+  },
+  {
+   "txt": "FARO|DE PONIENTE",
+   "caja": [
+    232,
+    600,
+    310,
+    620
+   ]
+  }
+ ]
+}

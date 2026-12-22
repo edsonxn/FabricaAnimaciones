@@ -1,0 +1,86 @@
+{
+ "zona": 15,
+ "lineas": [
+  {
+   "txt": "ISLA DE|ALCAZ",
+   "caja": [
+    749,
+    112,
+    802,
+    134
+   ]
+  },
+  {
+   "txt": "POBLADO|MUROHELECHO",
+   "caja": [
+    326,
+    179,
+    410,
+    201
+   ]
+  },
+  {
+   "txt": "los",
+   "caja": [
+    146,
+    281,
+    194,
+    298
+   ]
+  },
+  {
+   "txt": "Baldíos",
+   "caja": [
+    99,
+    296,
+    238,
+    323
+   ]
+  },
+  {
+   "txt": "ISLA|THERAMORE",
+   "caja": [
+    661,
+    315,
+    742,
+    340
+   ]
+  },
+  {
+   "txt": "RUINAS|QUEBRANTARROCAS",
+   "caja": [
+    421,
+    443,
+    526,
+    464
+   ]
+  },
+  {
+   "txt": "Mare",
+   "caja": [
+    858,
+    454,
+    947,
+    478
+   ]
+  },
+  {
+   "txt": "Magnum",
+   "caja": [
+    829,
+    482,
+    976,
+    508
+   ]
+  },
+  {
+   "txt": "CIÉNAGA|DE LOS DRACOS",
+   "caja": [
+    495,
+    489,
+    592,
+    513
+   ]
+  }
+ ]
+}

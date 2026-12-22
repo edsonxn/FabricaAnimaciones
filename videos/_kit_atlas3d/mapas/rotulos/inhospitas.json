@@ -1,0 +1,68 @@
+{
+ "zona": 3,
+ "lineas": [
+  {
+   "txt": "Loch",
+   "caja": [
+    115,
+    79,
+    204,
+    101
+   ]
+  },
+  {
+   "txt": "Modan",
+   "caja": [
+    227,
+    79,
+    357,
+    101
+   ]
+  },
+  {
+   "txt": "ULDAMAN",
+   "caja": [
+    453,
+    89,
+    536,
+    98
+   ]
+  },
+  {
+   "txt": "FORTALEZA DE|ANGOR",
+   "caja": [
+    396,
+    212,
+    478,
+    234
+   ]
+  },
+  {
+   "txt": "KARGATH",
+   "caja": [
+    61,
+    303,
+    141,
+    315
+   ]
+  },
+  {
+   "txt": "BARRANCO|LETHLOR",
+   "caja": [
+    794,
+    352,
+    864,
+    374
+   ]
+  },
+  {
+   "txt": "GRUTA|ROTAPOLVO",
+   "caja": [
+    87,
+    569,
+    153,
+    587
+   ]
+  }
+ ]
+}

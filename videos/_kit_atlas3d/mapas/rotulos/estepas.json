@@ -1,0 +1,95 @@
+{
+ "zona": 46,
+ "lineas": [
+  {
+   "txt": "LA GARGANTA|DE FUEGO",
+   "caja": [
+    245,
+    44,
+    525,
+    91
+   ]
+  },
+  {
+   "txt": "MONTAÑA|ROCA NEGRA",
+   "caja": [
+    248,
+    218,
+    356,
+    243
+   ]
+  },
+  {
+   "txt": "RUINAS DE|THAURISSAN",
+   "caja": [
+    635,
+    252,
+    712,
+    272
+   ]
+  },
+  {
+   "txt": "ROCA|MACHACAMIEDO",
+   "caja": [
+    788,
+    273,
+    888,
+    294
+   ]
+  },
+  {
+   "txt": "EL PILAR DE CENIZA",
+   "caja": [
+    446,
+    376,
+    574,
+    389
+   ]
+  },
+  {
+   "txt": "Montañas",
+   "caja": [
+    722,
+    594,
+    899,
+    618
+   ]
+  },
+  {
+   "txt": "Crestagrana",
+   "caja": [
+    702,
+    618,
+    922,
+    643
+   ]
+  },
+  {
+   "txt": "Bosque",
+   "caja": [
+    51,
+    604,
+    180,
+    630
+   ]
+  },
+  {
+   "txt": "de",
+   "caja": [
+    198,
+    604,
+    229,
+    626
+   ]
+  },
+  {
+   "txt": "Elwynn",
+   "caja": [
+    246,
+    604,
+    372,
+    626
+   ]
+  }
+ ]
+}

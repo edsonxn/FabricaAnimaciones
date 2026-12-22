@@ -1,0 +1,113 @@
+{
+ "zona": 33,
+ "lineas": [
+  {
+   "txt": "Tierras",
+   "caja": [
+    861,
+    61,
+    963,
+    82
+   ]
+  },
+  {
+   "txt": "las",
+   "caja": [
+    819,
+    68,
+    850,
+    81
+   ]
+  },
+  {
+   "txt": "Devastadas",
+   "caja": [
+    811,
+    90,
+    971,
+    110
+   ]
+  },
+  {
+   "txt": "LAGO|NAZFERITI",
+   "caja": [
+    390,
+    116,
+    449,
+    133
+   ]
+  },
+  {
+   "txt": "ZUL'GURUB",
+   "caja": [
+    625,
+    133,
+    720,
+    142
+   ]
+  },
+  {
+   "txt": "CAMPAMENTO|GRAM'GOL",
+   "caja": [
+    285,
+    161,
+    357,
+    185
+   ]
+  },
+  {
+   "txt": "EL ARRECIFE|MORTAL",
+   "caja": [
+    214,
+    192,
+    296,
+    222
+   ]
+  },
+  {
+   "txt": "TÚMULO OGRO|MOSH'OGG",
+   "caja": [
+    467,
+    202,
+    533,
+    225
+   ]
+  },
+  {
+   "txt": "ARENA|GURUBASHI",
+   "caja": [
+    280,
+    295,
+    345,
+    321
+   ]
+  },
+  {
+   "txt": "Mares",
+   "caja": [
+    561,
+    499,
+    654,
+    520
+   ]
+  },
+  {
+   "txt": "BAHÍA DEL|BOTÍN",
+   "caja": [
+    237,
+    500,
+    313,
+    537
+   ]
+  },
+  {
+   "txt": "del Sur",
+   "caja": [
+    553,
+    527,
+    664,
+    549
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "zona": 405,
+ "lineas": [
+  {
+   "txt": "PUNTO DE|NIJEL",
+   "caja": [
+    632,
+    62,
+    696,
+    86
+   ]
+  },
+  {
+   "txt": "Mar",
+   "caja": [
+    178,
+    97,
+    245,
+    119
+   ]
+  },
+  {
+   "txt": "de la",
+   "caja": [
+    174,
+    133,
+    250,
+    151
+   ]
+  },
+  {
+   "txt": "Bruma",
+   "caja": [
+    158,
+    157,
+    267,
+    183
+   ]
+  },
+  {
+   "txt": "SARGERON",
+   "caja": [
+    739,
+    141,
+    806,
+    149
+   ]
+  },
+  {
+   "txt": "FORTALEZA DEL|HACHA DE TRUENO",
+   "caja": [
+    510,
+    204,
+    607,
+    221
+   ]
+  },
+  {
+   "txt": "VALLE DE LAS LANZAS",
+   "caja": [
+    282,
+    384,
+    397,
+    397
+   ]
+  },
+  {
+   "txt": "CEMENTERIO DE KODOS",
+   "caja": [
+    463,
+    400,
+    579,
+    408
+   ]
+  },
+  {
+   "txt": "ALDEA|CAZASOMBRAS",
+   "caja": [
+    208,
+    446,
+    291,
+    463
+   ]
+  },
+  {
+   "txt": "AQUELARRE MANNOROC",
+   "caja": [
+    475,
+    528,
+    600,
+    540
+   ]
+  }
+ ]
+}

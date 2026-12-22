@@ -1,0 +1,86 @@
+{
+ "zona": 8,
+ "lineas": [
+  {
+   "txt": "Montañas",
+   "caja": [
+    54,
+    51,
+    238,
+    78
+   ]
+  },
+  {
+   "txt": "Crestagrana",
+   "caja": [
+    77,
+    78,
+    302,
+    102
+   ]
+  },
+  {
+   "txt": "RETIRO|FANGOSO",
+   "caja": [
+    621,
+    142,
+    686,
+    162
+   ]
+  },
+  {
+   "txt": "VALLE BRUMOSO",
+   "caja": [
+    82,
+    215,
+    181,
+    227
+   ]
+  },
+  {
+   "txt": "EL TEMPLO DE|ATAL HAKKAR",
+   "caja": [
+    677,
+    337,
+    768,
+    355
+   ]
+  },
+  {
+   "txt": "ROCAL",
+   "caja": [
+    451,
+    357,
+    510,
+    370
+   ]
+  },
+  {
+   "txt": "las",
+   "caja": [
+    376,
+    566,
+    414,
+    581
+   ]
+  },
+  {
+   "txt": "Tierras",
+   "caja": [
+    222,
+    589,
+    349,
+    609
+   ]
+  },
+  {
+   "txt": "Devastadas",
+   "caja": [
+    369,
+    589,
+    567,
+    609
+   ]
+  }
+ ]
+}

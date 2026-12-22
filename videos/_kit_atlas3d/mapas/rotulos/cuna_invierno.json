@@ -1,0 +1,59 @@
+{
+ "zona": 618,
+ "lineas": [
+  {
+   "txt": "ROCA|SABLE DE HIELO",
+   "caja": [
+    474,
+    84,
+    555,
+    100
+   ]
+  },
+  {
+   "txt": "Frondavil",
+   "caja": [
+    97,
+    160,
+    266,
+    183
+   ]
+  },
+  {
+   "txt": "ALDEA|ESTRELLA FUGAZ",
+   "caja": [
+    461,
+    181,
+    547,
+    200
+   ]
+  },
+  {
+   "txt": "VISTA ETERNA",
+   "caja": [
+    579,
+    239,
+    657,
+    250
+   ]
+  },
+  {
+   "txt": "Hyjal",
+   "caja": [
+    318,
+    477,
+    416,
+    503
+   ]
+  },
+  {
+   "txt": "GARGANTA|NEGRO RUMOR",
+   "caja": [
+    534,
+    557,
+    645,
+    582
+   ]
+  }
+ ]
+}

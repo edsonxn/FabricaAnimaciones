@@ -1,0 +1,105 @@
+{
+ "zona": 331,
+ "lineas": [
+  {
+   "txt": "Frondavil",
+   "caja": [
+    504,
+    98,
+    667,
+    121
+   ]
+  },
+  {
+   "txt": "LA|ENSENADA DE ZORAM",
+   "caja": [
+    85,
+    142,
+    211,
+    164
+   ],
+   "alto_min": 8.2
+  },
+  {
+   "txt": "ATALAYA|DE MAESTRA",
+   "caja": [
+    243,
+    254,
+    315,
+    274
+   ]
+  },
+  {
+   "txt": "SATYRNAAR",
+   "caja": [
+    786,
+    342,
+    866,
+    354
+   ]
+  },
+  {
+   "txt": "ASTRANAAR",
+   "caja": [
+    327,
+    349,
+    420,
+    358
+   ]
+  },
+  {
+   "txt": "REFUGIO|DE LA ALGABA",
+   "caja": [
+    586,
+    361,
+    669,
+    380
+   ]
+  },
+  {
+   "txt": "ASERRADERO|GRITO DE GUERRA",
+   "caja": [
+    874,
+    406,
+    984,
+    426
+   ]
+  },
+  {
+   "txt": "PUESTO|DEL HACHAZO",
+   "caja": [
+    718,
+    433,
+    802,
+    452
+   ]
+  },
+  {
+   "txt": "EL PASO|DEL ESPOLÓN",
+   "caja": [
+    397,
+    470,
+    474,
+    487
+   ]
+  },
+  {
+   "txt": "Sierra",
+   "caja": [
+    56,
+    574,
+    163,
+    602
+   ]
+  },
+  {
+   "txt": "Espolón",
+   "caja": [
+    99,
+    603,
+    241,
+    632
+   ]
+  }
+ ]
+}

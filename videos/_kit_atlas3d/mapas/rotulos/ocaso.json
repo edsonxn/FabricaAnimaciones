@@ -1,0 +1,77 @@
+{
+ "zona": 10,
+ "lineas": [
+  {
+   "txt": "Elwynn",
+   "caja": [
+    334,
+    46,
+    455,
+    68
+   ]
+  },
+  {
+   "txt": "Bosque",
+   "caja": [
+    148,
+    47,
+    269,
+    72
+   ]
+  },
+  {
+   "txt": "de",
+   "caja": [
+    288,
+    53,
+    317,
+    67
+   ]
+  },
+  {
+   "txt": "ARBOLEDA|DEL|CREPÚSCULO",
+   "caja": [
+    448,
+    268,
+    534,
+    301
+   ]
+  },
+  {
+   "txt": "VILLA OSCURA",
+   "caja": [
+    722,
+    289,
+    830,
+    302
+   ]
+  },
+  {
+   "txt": "CERRO|DEL CUERVO",
+   "caja": [
+    174,
+    352,
+    243,
+    370
+   ]
+  },
+  {
+   "txt": "CEMENTERIO|DEL|JARDÍN SERENO",
+   "caja": [
+    738,
+    425,
+    842,
+    455
+   ]
+  },
+  {
+   "txt": "Vega de Tuercespina",
+   "caja": [
+    249,
+    624,
+    533,
+    642
+   ]
+  }
+ ]
+}

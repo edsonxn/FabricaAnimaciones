@@ -1,0 +1,41 @@
+{
+ "zona": 51,
+ "lineas": [
+  {
+   "txt": "PASO DE|FRAGUAPIEDRA",
+   "caja": [
+    761,
+    81,
+    860,
+    100
+   ]
+  },
+  {
+   "txt": "PUESTO DEL|TORIO",
+   "caja": [
+    345,
+    194,
+    421,
+    214
+   ]
+  },
+  {
+   "txt": "LA|CALDERA",
+   "caja": [
+    525,
+    296,
+    608,
+    321
+   ]
+  },
+  {
+   "txt": "Montaña|Roca Negra",
+   "caja": [
+    414,
+    561,
+    515,
+    589
+   ]
+  }
+ ]
+}

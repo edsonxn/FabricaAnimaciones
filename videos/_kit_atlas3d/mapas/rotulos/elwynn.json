@@ -1,0 +1,104 @@
+{
+ "zona": 12,
+ "lineas": [
+  {
+   "txt": "Estepas Ardientes",
+   "caja": [
+    673,
+    86,
+    968,
+    108
+   ]
+  },
+  {
+   "txt": "VILLANORTE",
+   "caja": [
+    459,
+    292,
+    544,
+    305
+   ]
+  },
+  {
+   "txt": "LAGO DEL HITO",
+   "caja": [
+    717,
+    298,
+    806,
+    310
+   ]
+  },
+  {
+   "txt": "ASENTAMIENTO|DE LA VEGA DEL ESTE",
+   "caja": [
+    789,
+    413,
+    910,
+    436
+   ]
+  },
+  {
+   "txt": "VILLADORADA",
+   "caja": [
+    371,
+    456,
+    467,
+    468
+   ]
+  },
+  {
+   "txt": "Páramos",
+   "caja": [
+    38,
+    536,
+    178,
+    559
+   ]
+  },
+  {
+   "txt": "de",
+   "caja": [
+    91,
+    567,
+    123,
+    584
+   ]
+  },
+  {
+   "txt": "Poniente",
+   "caja": [
+    32,
+    585,
+    184,
+    610
+   ]
+  },
+  {
+   "txt": "LINDE|DEL BOSQUE",
+   "caja": [
+    250,
+    538,
+    323,
+    561
+   ]
+  },
+  {
+   "txt": "del Ocaso",
+   "caja": [
+    721,
+    622,
+    884,
+    644
+   ]
+  },
+  {
+   "txt": "Bosque",
+   "caja": [
+    585,
+    623,
+    705,
+    648
+   ]
+  }
+ ]
+}

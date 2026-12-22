@@ -1,0 +1,466 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 10.555,
+  "tipo": "video",
+  "texto": "Un castillo blanco en medio del valle. Una Luna de Sangre. Y un Link rubio, de orejas puntiagudas, con la espada en la mano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 10.555,
+  "t1": 17.677,
+  "tipo": "video",
+  "texto": "Nintendo por fin enseñó el primer tráiler de la película de Zelda. Y Miyamoto lo presentó en persona.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.677,
+  "t1": 27.703,
+  "tipo": "video",
+  "texto": "Te digo qué sacaron del juego tal cual, qué es nuevo, y qué contestó de lo que los fans llevan años preguntando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 27.703,
+  "t1": 33.588,
+  "tipo": "video",
+  "texto": "Lo más importante no salió en el tráiler. Lo dijo Miyamoto justo después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.588,
+  "t1": 43.388,
+  "tipo": "video",
+  "texto": "La Trifuerza representa tres virtudes: sabiduría, poder y valor. Y en la película, cada una es un personaje. Sabiduría es Zelda,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.388,
+  "t1": 52.179,
+  "tipo": "video",
+  "texto": "poder es Ganondorf, y valor es Link. Según Miyamoto, la película cuenta cómo despierta cada uno de los tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 52.179,
+  "t1": 60.43,
+  "tipo": "video",
+  "texto": "Y eso viene directo de los juegos: desde Ocarina of Time, la Trifuerza se parte justo entre ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.43,
+  "t1": 67.526,
+  "tipo": "video",
+  "texto": "Lo segundo: el mundo. En dos minutos de tráiler caben pedazos de casi todo Hyrule.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.526,
+  "t1": 76.641,
+  "tipo": "video",
+  "texto": "Una Luna de Sangre, roja, igual a la de Breath of the Wild. Y una espada clavada en su pedestal, en medio de unas ruinas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.641,
+  "t1": 86.681,
+  "tipo": "video",
+  "texto": "Y ojo aquí: islas de roca flotando entre las nubes. Eso no es de un Zelda cualquiera: viene directo del último juego, el de las islas en el cielo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.681,
+  "t1": 94.711,
+  "tipo": "video",
+  "texto": "Y desfilan los pueblos: un goron de piedra, un rito de plumas rojas, la ciudad de los zora, toda de agua y azul,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.711,
+  "t1": 105.388,
+  "tipo": "video",
+  "texto": "y un desierto lleno de ruinas. Lo tercero: caras nuevas. Wes Ball, el director, presentó a los que salen en el tráiler.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 105.388,
+  "t1": 112.148,
+  "tipo": "video",
+  "texto": "Impa, la sheikah que protege a Zelda, es Dichen Lachman. Y Beedle, el mercader de la mochila gigante,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.148,
+  "t1": 120.822,
+  "tipo": "video",
+  "texto": "es Simon Helberg, el Howard de The Big Bang Theory. Y en el tráiler pasa un mercader con una mochila enorme por en medio del mercado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.822,
+  "t1": 129.756,
+  "tipo": "video",
+  "texto": "Tú dime si no es él. Y el rey Rhoam, el mismo nombre del rey de Breath of the Wild, lo interpreta Sam Neill, el de Jurassic Park.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.756,
+  "t1": 138.884,
+  "tipo": "video",
+  "texto": "Miyamoto contó que murió después de terminar el rodaje, y le dedicó unas palabras de respeto. El miedo número uno de los fans:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.884,
+  "t1": 147.005,
+  "tipo": "video",
+  "texto": "que Link hable. En casi cuarenta años de juegos de Nintendo, Link nunca ha dicho una frase completa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 147.005,
+  "t1": 156.601,
+  "tipo": "video",
+  "texto": "Gritos, suspiros, y ya. Eres tú quien habla por él. Y no lo dice cualquiera. Takaya Imamura, el que fue director de arte de Majora's Mask,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 156.601,
+  "t1": 161.577,
+  "tipo": "video",
+  "texto": "escribió que si Link habla, la magia de Zelda se podría esfumar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 161.577,
+  "t1": 172.208,
+  "tipo": "video",
+  "texto": "Wes Ball, el director, contestó la pregunta con tantas vueltas que cada quien entendió lo que quiso. ¿Y en el tráiler? Link corre, pelea y pone cara seria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.208,
+  "t1": 181.771,
+  "tipo": "video",
+  "texto": "Pero no dice ni una palabra en cámara. Esa sigue en el aire. La segunda gran pregunta: ¿qué juego están adaptando?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.771,
+  "t1": 189.171,
+  "tipo": "video",
+  "texto": "Miyamoto dijo que es una película original, hecha con las historias e ideas de cuarenta años de la saga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.171,
+  "t1": 200.091,
+  "tipo": "video",
+  "texto": "Pero en noviembre de 2025, unos curiosos grabaron el rodaje desde lejos en Nueva Zelanda. Y los fans se pusieron a buscar pistas cuadro por cuadro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 200.091,
+  "t1": 207.091,
+  "tipo": "video",
+  "texto": "Primera pista: Zelda vestida de aventurera, toda de azul, como en Breath of the Wild. Segunda:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.091,
+  "t1": 217.256,
+  "tipo": "video",
+  "texto": "Link con la túnica verde clásica. Y tercera: una silla de montar con la Trifuerza grabada. Dos días después, Nintendo publicó sus propias fotos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 217.256,
+  "t1": 225.635,
+  "tipo": "video",
+  "texto": "y Miyamoto pidió que los dejaran trabajar en paz. Traducción: ya bájenle. Y el tráiler le da la razón a Miyamoto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 225.635,
+  "t1": 234.215,
+  "tipo": "video",
+  "texto": "no adapta un solo juego. Mezcla Breath of the Wild, Tears of the Kingdom y el Hyrule de siempre. Y la pista del rodaje se cumplió:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 234.215,
+  "t1": 240.661,
+  "tipo": "video",
+  "texto": "Zelda sale de azul. La tercera: el villano.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.661,
+  "t1": 251.24,
+  "tipo": "video",
+  "texto": "Durante meses, Nintendo no dijo quién sería Ganondorf. Pero se filtró un nombre: Uli Latukefu, un actor australiano de casi dos metros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 251.24,
+  "t1": 257.5,
+  "tipo": "video",
+  "texto": "Y la pista más grande la dio el propio Miyamoto: la Trifuerza tiene un papel en la historia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 257.5,
+  "t1": 268.63,
+  "tipo": "video",
+  "texto": "Y en cualquier Zelda, si aparece la Trifuerza, aparece el que la quiere completa. Y en el Direct se confirmó con todas sus letras: Wes Ball presentó a Uli Latukefu",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 268.63,
+  "t1": 276.869,
+  "tipo": "video",
+  "texto": "como su poderoso Ganondorf gerudo. La cuarta pregunta no se ve, se oye.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 276.869,
+  "t1": 284.202,
+  "tipo": "video",
+  "texto": "Esta melodía la reconoces en tres notas. La compuso Koji Kondo en 1986.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 284.202,
+  "t1": 294.37,
+  "tipo": "video",
+  "texto": "Y Nintendo no ha dicho quién hace la música de la película. Ni siquiera si va a sonar el tema de siempre. ¿Y en el Direct? Ni una palabra sobre la música.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 294.37,
+  "t1": 300.722,
+  "tipo": "video",
+  "texto": "Esta sigue en el aire. Ahora, la pareja que vas a ver en abril.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.722,
+  "t1": 312.052,
+  "tipo": "video",
+  "texto": "Zelda es Bo Bragason, actriz inglesa de la serie Renegade Nell. Y de niña ya había pisado un videojuego: hizo la captura de movimiento de Luna niña en Kingsglaive,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 312.052,
+  "t1": 320.649,
+  "tipo": "video",
+  "texto": "la película de Final Fantasy quince. Y a Link lo interpreta un chavo inglés, Benjamin Evan Ainsworth. Y ya trabajó para Disney:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 320.649,
+  "t1": 329.441,
+  "tipo": "video",
+  "texto": "fue Pinocho en la película de imagen real. Tenía ocho años cuando salió Breath of the Wild. Y conoció la saga viendo partidas en YouTube.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 329.441,
+  "t1": 337.503,
+  "tipo": "video",
+  "texto": "Como tú, pero con contrato. Cuando se anunciaron, internet hizo lo de siempre. Que si Zelda parecía campesina,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 337.503,
+  "t1": 345.922,
+  "tipo": "video",
+  "texto": "que si Link sin peluca rubia no era Link. Pues para los que se quejaron: en el tráiler Link sale rubio y de orejas puntiagudas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.922,
+  "t1": 353.148,
+  "tipo": "video",
+  "texto": "Y Zelda, de trenza y vestido azul. Detrás de cámaras, la apuesta es seria.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 353.148,
+  "t1": 363.924,
+  "tipo": "video",
+  "texto": "La dirige Wes Ball, el de Maze Runner y El reino del planeta de los simios. Cuando lo contrataron, dijo que su sueño era hacer un Miyazaki de imagen real.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 363.924,
+  "t1": 371.684,
+  "tipo": "video",
+  "texto": "La producen Miyamoto y Avi Arad, el productor de Iron Man. Y aquí está lo raro: Nintendo paga más de la mitad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 371.684,
+  "t1": 381.461,
+  "tipo": "video",
+  "texto": "Sony pone el resto y la lleva a los cines. Se filmó en Nueva Zelanda, el país de El Señor de los Anillos. De noviembre de 2025 a",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 381.461,
+  "t1": 390.898,
+  "tipo": "video",
+  "texto": "abril de 2026. Y la fecha ya bailó dos veces. Primero era el 26 de marzo de 2027.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 390.898,
+  "t1": 400.005,
+  "tipo": "video",
+  "texto": "Luego la mandaron al 7 de mayo, para hacerla lo mejor posible. Y en mayo de 2026 la adelantaron una semana.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 400.005,
+  "t1": 406.545,
+  "tipo": "video",
+  "texto": "Se estrena el 30 de abril de 2027 en todo el mundo. En México, justo el Día del Niño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 406.545,
+  "t1": 417.441,
+  "tipo": "video",
+  "texto": "Buena excusa para llevar a tus hijos, o para que te lleven a ti. Y la vara está altísima. La película de Mario recaudó unos mil trescientos sesenta millones de dólares,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 417.441,
+  "t1": 423.256,
+  "tipo": "video",
+  "texto": "y la de Super Mario Galaxy pasó los mil millones. Pero esas eran animadas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 423.256,
+  "t1": 432.855,
+  "tipo": "video",
+  "texto": "Zelda es la primera vez que Nintendo se juega todo con actores de carne y hueso. Y el tráiler lo deja en pantalla: 30 de abril de 2027,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 432.855,
+  "t1": 440.417,
+  "tipo": "video",
+  "texto": "en cines y en IMAX. Y no es el primer intento. Es el primero que llega.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 440.417,
+  "t1": 450.233,
+  "tipo": "video",
+  "texto": "En 1989 Link tuvo caricatura, y su frase más famosa era un «Excuse me, princess» que todavía da pena ajena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 450.233,
+  "t1": 457.826,
+  "tipo": "video",
+  "texto": "En 2007, un estudio le enseñó a Nintendo una película animada por computadora. Nintendo dijo que no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.826,
+  "t1": 468.013,
+  "tipo": "video",
+  "texto": "En 2008, un tráiler de imagen real le dio la vuelta al mundo. Era una broma del primero de abril. Y en 2015 se habló de una serie de Netflix.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 468.013,
+  "t1": 475.939,
+  "tipo": "video",
+  "texto": "Iwata, el presidente de Nintendo, dijo que esa información no era correcta. Así que este Direct es la primera vez,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 475.939,
+  "t1": 484.358,
+  "tipo": "video",
+  "texto": "en casi cuarenta años, que Nintendo te enseña a Link de carne y hueso, en movimiento. Ahora te toca a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 484.358,
+  "t1": 495.002,
+  "tipo": "video",
+  "texto": "¿Link debe hablar en la película, sí o no? Te leo en los comentarios. Y si quieres saber qué esconde el hada que lo acompañaba, aquí tienes los secretos de Navi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 495.002,
+  "t1": 502.5,
+  "tipo": "video",
+  "texto": "Suscríbete, que de aquí a abril esto apenas empieza. Nos vemos pronto.",
+  "clip_s": 8
+ }
+]

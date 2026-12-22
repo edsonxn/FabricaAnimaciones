@@ -29,6 +29,13 @@ filete) y añade lo propio de un video «antes / ahora»:
                                      al final el jefe y el Keese unidos por «=» (MISMO AMARILLO)
   audicion()                         casillas «ACTOR ?» con su onda; la elegida se enciende, se voltean (N64 · 1998) y dos
                                      ondas 1998/2026 se encima
+  --- zelda_pelicula (19-dic-2026, §R48) ---
+  calendario(fechas, nota)           hojas de calendario que caen; la anterior se tacha y se hace a un lado; la última con
+                                     círculo a mano y nota («DÍA DEL NIÑO EN MÉXICO»)
+  taquilla(items, incognita)         barras de taquilla con cifra que rueda; la incógnita sube punteada con «?» y la vara
+  lista_fans(items, activo, veredictos)  preguntas de los fans con casillas; el renglón activo se ilumina y recibe su veredicto
+                                     (CUMPLIÓ ✓ / NO ✕ / EN EL AIRE ?)
+  tira_cine(intentos, final)         tira de película que corre; cada intento llega al centro y le cae su sello (NO/BROMA/FALSO)
 Probar SIEMPRE con una hoja de cuadros (marcas simuladas) antes de `fx`.
 """
 import math
@@ -1391,4 +1398,444 @@ def audicion(n=4, elegido=2, titulo="Audición a ciegas", rotulo="N64 · 1998", 
         if k_ < .999:
             im = M.G._escala(im, k_)
         return _bgra(im, min(_eo(dt / .2), (dur - dt) / .35))
+    return fn
+
+
+# ================================================================== zelda_pelicula (19-dic-2026, §R48)
+SELLOS.update({"CUMPLIÓ": (70, 205, 95), "NO": (235, 55, 50), "EN EL AIRE": (250, 190, 40),
+               "FIEL": (70, 205, 95), "CAMBIÓ": (250, 190, 40), "NUEVO": (80, 175, 255)})
+_MESES = {"ENE": 1, "FEB": 2, "MAR": 3, "ABR": 4, "MAY": 5, "JUN": 6, "JUL": 7, "AGO": 8, "SEP": 9, "OCT": 10, "NOV": 11, "DIC": 12}
+
+
+def calendario(fechas=(("26", "MAR", "2027"), ("7", "MAY", "2027"), ("30", "ABR", "2027")), nota="DÍA DEL NIÑO EN MÉXICO",
+               titulo="Estreno en cines", w=1400, h=600):
+    """Hojas de calendario que se ARRANCAN: la marca k trae la fecha k (la hoja cae desde arriba con rebote); la anterior se
+    tacha con ✕ roja y se corre a la izquierda, chica y gris. La última se queda grande con un círculo amarillo dibujado a
+    mano alrededor del día y `nota` debajo. Sin marcas: todas seguidas cada 1,2 s."""
+    base, Mg = _humo(w, h, alfa=.6)
+    ft, fd, fm, fa, fn_ = fuente("d", 36), fuente("d", 150), fuente("d", 52), fuente("d", 30), fuente("d", 34)
+
+    def hoja(d, cx, cy, esc, f, a, tachada, circulo):
+        ww, hh = 300 * esc, 330 * esc
+        x0, y0 = cx - ww / 2, cy - hh / 2
+        d.rounded_rectangle((x0, y0, x0 + ww, y0 + hh), int(22 * esc), fill=(245, 238, 220, int(a * .92)))
+        d.rounded_rectangle((x0, y0, x0 + ww, y0 + 78 * esc), int(22 * esc), fill=(200, 40, 40, int(a)))
+        d.rectangle((x0, y0 + 50 * esc, x0 + ww, y0 + 78 * esc), fill=(200, 40, 40, int(a)))
+        for r in (.3, .7):                                   # argollas
+            d.ellipse((x0 + ww * r - 9 * esc, y0 - 12 * esc, x0 + ww * r + 9 * esc, y0 + 12 * esc), fill=(60, 60, 70, int(a)))
+        _txt(d, (cx, y0 + 40 * esc), f[1], fuente("d", int(46 * esc)), BLANCO, "mm", a, track=3)
+        _txt(d, (cx, y0 + 190 * esc), f[0], fuente("d", int(150 * esc)), (40, 30, 30), "mm", a)
+        _txt(d, (cx, y0 + 296 * esc), f[2], fuente("d", int(34 * esc)), (120, 100, 90), "mm", a, track=2)
+        if tachada > 0:
+            _cruz(d, cx, y0 + 190 * esc, 95 * esc * _eo(tachada), a, ancho=max(5, int(14 * esc)))
+        if circulo > 0:                                      # círculo a mano: elipse que se va cerrando, algo torcida
+            n = int(80 * _eo(circulo)) + 2
+            pts = [(cx + 125 * esc * math.cos(-1.9 + 6.6 * i / 80) * (1 + .04 * math.sin(i * .3)),
+                    y0 + 190 * esc + 92 * esc * math.sin(-1.9 + 6.6 * i / 80)) for i in range(n)]
+            d.line(pts, fill=AMARILLO + (int(a),), width=max(4, int(9 * esc)))
+
+    def fn(dt, dur, marcas):
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .3)
+        _txt(d, (Mg + w / 2, Mg + 40), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 200, Mg + w - 200, Mg + 74, a0)
+        mk = list(marcas) + [.3 + 1.2 * i for i in range(len(marcas), len(fechas))]
+        n = len(fechas)
+        for k, f in enumerate(fechas):
+            u = (dt - mk[k]) / .45
+            if u <= 0:
+                continue
+            sig = mk[k + 1] if k + 1 < n else 1e9
+            v = _eo(min(1, max(0, (dt - sig) / .5)))         # 0 = al frente, 1 = ya se fue a un lado
+            ultimo = k == n - 1
+            cxf, cyf = Mg + w * .62, Mg + h * .56
+            cxl, cyl = Mg + 140 + k * 190, Mg + h * .56
+            cx, cy = cxf + (cxl - cxf) * v, cyf + (cyl - cyf) * v - (1 - _reb(min(1, u))) * 160
+            esc = 1.15 - .62 * v
+            tach = min(1, max(0, (dt - sig) / .35)) if not ultimo else 0
+            circ = min(1, max(0, (dt - mk[k] - .7) / .8)) if ultimo else 0
+            hoja(d, cx, cy, esc, f, 255 * _eo(min(1, u)) * (1 - .35 * v), tach, circ)
+            if ultimo and circ >= 1 and nota:
+                _txt(d, (cxf, Mg + h - 46), nota, fn_, AMARILLO, "mm", 255 * _eo((dt - mk[k] - 1.5) / .4), track=2, borde=3)
+        return _bgra(im, min(_eo(dt / .25), (dur - dt) / .4))
+    return fn
+
+
+def taquilla(items=(("Super Mario Bros.", "2023", 1360), ("Super Mario Galaxy", "2026", 1013)), incognita=("ZELDA", "2027"),
+             titulo="Taquilla mundial (millones de dólares)", rupia=None, w=1500, h=640):
+    """Barras de TAQUILLA que suben como el contador de rupias: la marca k levanta la barra k mientras su cifra rueda de 0
+    a su valor; luego la barra de `incognita` sube hasta la altura de la mayor con un «?» que late y una línea punteada =
+    la vara. `rupia` (PNG) gira encima de cada barra si se da."""
+    base, Mg = _humo(w, h, alfa=.6)
+    ft, fv, fn_, fq = fuente("d", 34), fuente("d", 54), fuente("d", 30), fuente("d", 120)
+    todos = list(items) + [(incognita[0], incognita[1], None)]
+    vmax = max(v for _, _, v in items)
+    ico = Image.open(rupia).convert("RGBA") if rupia else None
+    if ico:
+        ico.thumbnail((54, 54))
+
+    def fn(dt, dur, marcas):
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .3)
+        _txt(d, (Mg + w / 2, Mg + 40), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 140, Mg + w - 140, Mg + 74, a0)
+        mk = list(marcas) + [.4 + 1.4 * i for i in range(len(marcas), len(todos))]
+        piso, techo = Mg + h - 110, Mg + 150
+        bw = min(240, (w - 300) / len(todos) * .6)
+        for k, (nom, ano, val) in enumerate(todos):
+            u = (dt - mk[k]) / 1.1
+            if u <= 0:
+                continue
+            cx = Mg + 150 + (w - 300) * (k + .5) / len(todos)
+            alt = (piso - techo) * ((val if val else vmax) / vmax) * _eo(min(1, u))
+            q = val is None
+            col = (80, 175, 255) if q else (VERDE if k == 0 else (60, 180, 110))
+            alfa = 255 * _eo(min(1, u * 3))
+            if q:                                            # barra fantasma con puntos
+                for yy in range(int(piso), int(piso - alt), -16):
+                    d.rectangle((cx - bw / 2, yy - 8, cx + bw / 2, yy), fill=col + (int(alfa * .55),))
+                lat = .75 + .25 * math.sin(dt * 5)
+                _txt(d, (cx, piso - alt / 2), "?", fq, BLANCO, "mm", alfa * lat, borde=4)
+                for x in range(int(Mg + 120), int(Mg + w - 120), 28):   # la vara: línea punteada a la altura de la mayor
+                    d.line((x, techo, x + 14, techo), fill=AMARILLO + (int(alfa * .8),), width=3)
+            else:
+                d.rounded_rectangle((cx - bw / 2, piso - alt, cx + bw / 2, piso), 10, fill=col + (int(alfa * .9),))
+                cifra = int(val * _eo(min(1, u)))
+                _txt(d, (cx, piso - alt - 38), f"{cifra:,}".replace(",", " "), fv, BLANCO, "mm", alfa, borde=3)
+                if ico and u >= 1:
+                    g = abs(math.cos(dt * 3 + k))
+                    r = ico.resize((max(2, int(ico.width * g)), ico.height))
+                    im.alpha_composite(r, (int(cx - r.width / 2), int(piso - alt - 110)))
+            _txt(d, (cx, piso + 32), nom, fn_, BLANCO if not q else (150, 205, 255), "mm", alfa, borde=2)
+            _txt(d, (cx, piso + 66), ano, fn_, GRIS, "mm", alfa)
+        d.line((Mg + 100, piso, Mg + w - 100, piso), fill=CREMA + (int(a0),), width=3)
+        return _bgra(im, min(_eo(dt / .25), (dur - dt) / .4))
+    return fn
+
+
+def lista_fans(items, activo=None, veredictos=None, titulo="Lo que piden los fans", w=1120):
+    """Pergamino de PREGUNTAS de los fans con casillas vacías. Renglón `activo` = lupa: se ilumina, crece y los demás se
+    apagan. `veredictos` = {i: "CUMPLIÓ"|"NO"|"EN EL AIRE"}: en la marca 0 el veredicto del renglón activo CAE en su casilla
+    (mini sello con golpe); los ya contestados se ven con su marca chica desde el inicio."""
+    veredictos = veredictos or {}
+    filas = len(items)
+    h = 130 + 76 * filas + 30
+    base, Mg = _humo(w, h, alfa=.62)
+    ft, fr, fs = fuente("d", 36), fuente("d", 34), fuente("d", 24)
+
+    def fn(dt, dur, marcas):
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .3)
+        _txt(d, (Mg + w / 2, Mg + 44), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 80, Mg + w - 80, Mg + 82, a0)
+        t0 = marcas[0] if marcas else 1e9
+        for k, t in enumerate(items):
+            u = _eo((dt - .15 - k * .18) / .35)
+            if u <= 0:
+                continue
+            y = Mg + 140 + k * 76
+            act = k == activo
+            alfa = 255 * u * (1 if act or activo is None else .45)
+            if act:
+                d.rounded_rectangle((Mg + 30, y - 32, Mg + w - 30, y + 32), 14, fill=(250, 196, 30, int(40 * u)),
+                                    outline=AMARILLO + (int(200 * u),), width=3)
+            bx = Mg + 80
+            d.rounded_rectangle((bx - 22, y - 22, bx + 22, y + 22), 6, outline=CREMA + (int(alfa),), width=4)
+            v = veredictos.get(k)
+            if v:
+                col = SELLOS.get(v, BLANCO)
+                ya = not act
+                g = 1.0 if ya else _eo((dt - t0) / .3)
+                if g > 0:
+                    k_ = 1 if ya else (1.8 - .8 * g)
+                    if v == "CUMPLIÓ":
+                        d.line([(bx - 14 * k_, y), (bx - 3 * k_, y + 12 * k_), (bx + 18 * k_, y - 16 * k_)],
+                               fill=col + (int(255 * g),), width=7)
+                    elif v == "NO":
+                        _cruz(d, bx, y, 15 * k_, 255 * g, ancho=7)
+                    else:
+                        _txt(d, (bx, y), "?", fr, col, "mm", 255 * g)
+                    if act and g >= 1:
+                        _txt(d, (Mg + w - 60, y), v, fuente("d", 30), col, "rm", 255 * _eo((dt - t0 - .3) / .3), borde=2)
+            _txt(d, (bx + 46, y), t, fr, BLANCO if act else CREMA, "lm", alfa)
+        return _bgra(im, min(_eo(dt / .25), (dur - dt) / .4))
+    return fn
+
+
+def tira_cine(intentos, final=("2027", "LA PELÍCULA", "SÍ"), titulo="40 años de intentos", w=1640, h=560):
+    """Tira de PELÍCULA que corre de derecha a izquierda (perforaciones arriba y abajo): cada fotograma es un intento con su
+    año, qué fue y un rótulo; en la marca k el fotograma k llega al centro y le cae su sello rojo (NO / BROMA / FALSO…).
+    El último fotograma (`final`) se ilumina en verde con su sello. intentos = [(año, texto, sello), …]."""
+    todos = list(intentos) + [final]
+    base, Mg = _humo(w, h, alfa=.58)
+    ft, fa, fx, fs = fuente("d", 34), fuente("d", 62), fuente("d", 28), fuente("d", 40)
+    fw, fh, paso = 330, 250, 380
+
+    def fn(dt, dur, marcas):
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .3)
+        _txt(d, (Mg + w / 2, Mg + 38), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        mk = list(marcas) + [.5 + 1.3 * i for i in range(len(marcas), len(todos))]
+        # posición de la tira: el fotograma k al centro entre su marca y la siguiente
+        pos = sum(_eo(min(1, max(0, (dt - mk[k] + .45) / .45))) for k in range(1, len(todos)))
+        cy = Mg + h / 2 + 20
+        x0 = Mg + w / 2 - pos * paso
+        y1, y2 = cy - fh / 2 - 36, cy + fh / 2 + 36
+        d.rectangle((Mg, y1, Mg + w, y2), fill=(14, 12, 18, int(a0 * .85)))
+        off = (x0 % 40)
+        for x in range(int(Mg - 40 + off), int(Mg + w), 40):        # perforaciones
+            for yy in (y1 + 10, y2 - 26):
+                d.rounded_rectangle((x, yy, x + 20, yy + 16), 3, fill=(225, 215, 190, int(a0 * .8)))
+        for k, (ano, txt, sel) in enumerate(todos):
+            cx = x0 + k * paso
+            if cx < Mg - fw or cx > Mg + w + fw:
+                continue
+            ult = k == len(todos) - 1
+            lleg = dt >= mk[k]
+            col = (70, 205, 95) if ult else (235, 55, 50)
+            d.rectangle((cx - fw / 2, cy - fh / 2, cx + fw / 2, cy + fh / 2),
+                        fill=(40, 60, 40, 220) if (ult and lleg) else (34, 30, 40, 220),
+                        outline=(CREMA if not lleg else col) + (int(a0),), width=3)
+            _txt(d, (cx, cy - 60), ano, fa, AMARILLO, "mm", a0, borde=2)
+            for j, ln in enumerate(M._partir(txt, fx, fw - 40)[:3]):
+                _txt(d, (cx, cy + 6 + j * 32), ln, fx, BLANCO, "mm", a0)
+            if lleg:
+                g = _eo((dt - mk[k] - .15) / .25)
+                k_ = 1.8 - .8 * g
+                fsz = fuente("d", int(40 * k_))
+                if g > 0:
+                    _txt(d, (cx + fw * .22, cy + fh / 2 - 34), sel, fsz, col, "mm", 255 * g, track=3, borde=3)
+        return _bgra(im, min(_eo(dt / .25), (dur - dt) / .4))
+    return fn
+
+
+# ================================================================== zelda_pelicula, parte del Direct (22-dic-2026, §R48)
+def _foto(ruta, w, h, foco=(.5, .5, 1.0), gris=False):
+    """Recorte w×h de una foto centrado en `foco` = (cx, cy, zoom) relativos (zoom 1 = llena el cuadro)."""
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(Image.open(ruta)).convert("RGB")
+    cx, cy, z = foco
+    esc = max(w / im.width, h / im.height) * z
+    im = im.resize((max(w, int(im.width * esc)), max(h, int(im.height * esc))), Image.LANCZOS)
+    x0 = int(min(max(0, cx * im.width - w / 2), im.width - w))
+    y0 = int(min(max(0, cy * im.height - h / 2), im.height - h))
+    im = im.crop((x0, y0, x0 + w, y0 + h))
+    if gris:
+        im = ImageEnhance.Color(im).enhance(0.0)
+    return im.convert("RGBA")
+
+
+def comparador(ruta, etiqueta="EN EL TRÁILER", nota="ASÍ EN EL JUEGO", veredicto="FIEL", sub=None, w=820, foco=(.5, .5, 1.0),
+               lado="izq"):
+    """Fotograma del TRÁILER en marco de cine (borde crema, pestaña `etiqueta`) que entra deslizándose con rebote desde su
+    `lado`; en la marca 0 se dibuja una flecha curva que sale del marco hacia el centro de la pantalla con `nota` (= el clip
+    del juego que corre de fondo); en la marca 1 (o 0,9 s después) le cae el sello `veredicto` en la esquina con golpe."""
+    h = int(w * 9 / 16)
+    P = 60
+    foto = _foto(ruta, w, h, foco)
+    col = SELLOS.get(veredicto.upper(), BLANCO)
+    W, H = w + 2 * P + 640, h + 2 * P + 170
+    fe, fn_, fs = fuente("d", 30), fuente("d", 36), fuente("d", 54 if len(veredicto) <= 6 else 40)
+    der = lado == "der"
+    fx0 = (W - w - P) if der else P                           # x del marco dentro del lienzo
+
+    def fn(dt, dur, marcas):
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        u = min(1, dt / .5)
+        dx = int((1 - _reb(u)) * (W * .55) * (1 if der else -1))
+        a = 255 * _eo(u)
+        x0, y0 = fx0 + dx, P + 40
+        sombra = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0))
+        ImageDraw.Draw(sombra).rectangle((20, 20, w + 20, h + 20), fill=(0, 0, 0, int(a * .55)))
+        im.alpha_composite(sombra.filter(ImageFilter.GaussianBlur(12)), (x0 - 12, y0 - 6))
+        d.rectangle((x0 - 10, y0 - 10, x0 + w + 10, y0 + h + 10), fill=CREMA + (int(a),))
+        fo = foto.copy()
+        fo.putalpha(int(a))
+        im.alpha_composite(fo, (x0, y0))
+        tw = M._ancho(etiqueta, fe) + 40
+        d.rectangle((x0 - 10, y0 - 52, x0 - 10 + tw, y0 - 10), fill=(20, 18, 24, int(a * .92)))
+        _txt(d, (x0 + 10, y0 - 31), etiqueta, fe, AMARILLO, "lm", a, track=2)
+        m0 = marcas[0] if marcas else 1.0
+        g = _eo((dt - m0) / .6)
+        if g > 0:                                              # flecha curva hacia el clip del fondo
+            sx = x0 + (0 if der else w) + (-14 if der else 14)
+            sy = y0 + h * .55
+            ex = sx + (-260 if der else 260)
+            ey = y0 + h + 70
+            pts = []
+            for i in range(int(40 * g) + 1):
+                t = i / 40
+                bx = (1 - t) ** 2 * sx + 2 * (1 - t) * t * (ex + (-40 if der else 40)) + t * t * ex
+                by = (1 - t) ** 2 * sy + 2 * (1 - t) * t * (sy - 10) + t * t * ey
+                pts.append((bx, by))
+            if len(pts) > 1:
+                d.line(pts, fill=AMARILLO + (255,), width=7)
+            if g >= 1:
+                _txt(d, (ex, ey + 34), nota, fn_, BLANCO, "mm",
+                     255 * _eo((dt - m0 - .6) / .3), track=2, borde=4)
+        m1 = marcas[1] if len(marcas) > 1 else m0 + .9
+        s = (dt - m1) / .3
+        if s > 0:                                              # sello con golpe en la esquina
+            k = 1.7 - .7 * _eo(min(1, s)) if s < 1 else 1.0
+            sw = int((M._ancho(veredicto.upper(), fs) + 70) * k)
+            sh = int(96 * k)
+            ti = Image.new("RGBA", (sw + 20, sh + 20), (0, 0, 0, 0))
+            td = ImageDraw.Draw(ti)
+            td.rounded_rectangle((10, 10, 10 + sw, 10 + sh), int(16 * k), fill=(10, 10, 14, 170), outline=col + (255,),
+                                 width=max(4, int(8 * k)))
+            _txt(td, (10 + sw / 2, 10 + sh / 2), veredicto.upper(), fuente("d", int(fs.size * k)), col, "mm", 255, track=3)
+            ti = ti.rotate(-8, resample=Image.BICUBIC, expand=True)
+            cx, cy = (x0 + 60 if der else x0 + w - 60), (y0 + h - 30 if der else y0 + 20)
+            im.alpha_composite(ti, (int(cx - ti.width / 2), int(cy - ti.height / 2)))
+            if sub and s >= 1:
+                fsub = fuente("d", 34)
+                g2 = _eo((dt - m1 - .3) / .3)
+                yy = cy + (62 if not der else -64)
+                sw2 = M._ancho(sub, fsub) + 36
+                d.rounded_rectangle((cx - sw2 / 2, yy - 24, cx + sw2 / 2, yy + 24), 10, fill=(10, 10, 14, int(200 * g2)))
+                _txt(d, (cx, yy), sub, fsub, col, "mm", 255 * g2, borde=2)
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .4))
+    return fn
+
+
+def trifuerza_tres(personajes, titulo="La Trifuerza de la película", w=1500, h=900):
+    """La TRIFUERZA se arma con los tres personajes: personajes = [(ruta, foco, virtud, nombre, pos)] con pos en
+    "izq" | "arriba" | "der" (triángulo de abajo-izquierda, de arriba, de abajo-derecha). En la marca k el triángulo k entra
+    girando desde fuera y encaja con destello; dentro, la cara del personaje en un medallón y debajo VIRTUD · NOMBRE.
+    Con los tres puestos, la Trifuerza late en dorado."""
+    base, Mg = _humo(w, h, alfa=.6)
+    ft, fv, fnm = fuente("d", 36), fuente("d", 40), fuente("d", 36)
+    L = 380                                                  # lado de cada triángulo
+    alt = L * math.sqrt(3) / 2
+    cx0, cy0 = Mg + w / 2, Mg + 120 + 2 * alt                 # base de la Trifuerza
+    centros = {"arriba": (cx0, cy0 - 2 * alt + alt * 2 / 3), "izq": (cx0 - L / 2, cy0 - alt / 3),
+               "der": (cx0 + L / 2, cy0 - alt / 3)}
+    R = 96
+    caras = []
+    for ruta, foco, virtud, nombre, pos in personajes:
+        c = _foto(ruta, 2 * R, 2 * R, foco)
+        mk = Image.new("L", (2 * R, 2 * R), 0)
+        ImageDraw.Draw(mk).ellipse((0, 0, 2 * R - 1, 2 * R - 1), fill=255)
+        c.putalpha(mk)
+        caras.append((c, virtud, nombre, pos))
+    ORO = (250, 200, 60)
+
+    def tri(cx, cy, esc, giro):
+        pts = []
+        for ang in (-90, 30, 150):
+            a = math.radians(ang + giro)
+            pts.append((cx + L / math.sqrt(3) * esc * math.cos(a), cy + L / math.sqrt(3) * esc * math.sin(a)))
+        return pts
+
+    def fn(dt, dur, marcas):
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .3)
+        _txt(d, (Mg + w / 2, Mg + 42), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 220, Mg + w - 220, Mg + 76, a0)
+        mk = list(marcas) + [.4 + 1.3 * i for i in range(len(marcas), len(caras))]
+        todos = dt >= mk[-1] + .6 if len(mk) >= len(caras) else False
+        lat = (.5 + .5 * math.sin((dt - mk[-1]) * 4)) if todos else 0
+        for k, (cara, virtud, nombre, pos) in enumerate(caras):
+            u = (dt - mk[k]) / .55
+            if u <= 0:
+                for p in [tri(*centros[pos], 1.0, 0)]:            # hueco punteado donde va a caer
+                    d.polygon(p, outline=CREMA + (int(a0 * .35),))
+                continue
+            e = _eo(min(1, u))
+            cx, cy = centros[pos]
+            ox = {"izq": -520, "der": 520, "arriba": 0}[pos] * (1 - e)
+            oy = {"izq": 60, "der": 60, "arriba": -380}[pos] * (1 - e)
+            giro = (1 - e) * (-120 if pos == "izq" else 120)
+            brillo = int(60 * lat)
+            col = (min(255, ORO[0] + brillo), min(255, ORO[1] + brillo), min(255, ORO[2] + brillo))
+            d.polygon(tri(cx + ox, cy + oy, 1.0, giro), fill=col + (int(235 * e),), outline=(255, 240, 180, int(255 * e)))
+            if u >= 1:
+                fl = max(0, 1 - (dt - mk[k] - .55) / .35)           # destello al encajar
+                if fl > 0:
+                    d.polygon(tri(cx, cy, 1.0 + .25 * (1 - fl), 0), outline=(255, 255, 230, int(255 * fl)))
+                g = _eo((dt - mk[k] - .5) / .4)
+                c = cara.copy()
+                c.putalpha(c.getchannel("A").point(lambda v: int(v * g)))
+                yy = cy + 26
+                d.ellipse((cx - R - 6, yy - R - 6, cx + R + 6, yy + R + 6), fill=(40, 30, 10, int(230 * g)))
+                im.alpha_composite(c, (int(cx - R), int(yy - R)))
+                tx = cx + {"izq": -L * .62, "der": L * .62, "arriba": 0}[pos]
+                ty = cy + {"izq": 190, "der": 190, "arriba": -alt * .62}[pos]
+                anc = {"izq": "rm", "der": "lm", "arriba": "mm"}[pos]
+                if pos == "arriba":
+                    tx += L * .95
+                    anc = "lm"
+                    ty = cy
+                _txt(d, (tx, ty - 20), virtud.upper(), fv, AMARILLO, anc, 255 * g, track=3, borde=3)
+                _txt(d, (tx, ty + 20), nombre, fnm, BLANCO, anc, 255 * g, borde=3)
+        return _bgra(im, min(_eo(dt / .25), (dur - dt) / .4))
+    return fn
+
+
+def reparto(cartas, titulo="Reparto nuevo", w=1640, h=640):
+    """CARTAS del reparto que se VOLTEAN: cartas = [(ruta, foco, actor, papel, extra, memoria)]. Boca abajo muestran el dorso
+    (rombo de la Trifuerza); en la marca k la carta k gira (escala X 1→0→1), se ve la foto y abajo ACTOR / como PAPEL /
+    `extra`. `memoria`=True: foto en gris, filete fino y `extra` (p. ej. «1947 – 2026») en crema, sin color ni golpe."""
+    base, Mg = _humo(w, h, alfa=.6)
+    ft, fa, fp, fx = fuente("d", 36), fuente("d", 32), fuente("d", 28), fuente("d", 24)
+    n = len(cartas)
+    cw, chh = 300, 400
+    fotos = [_foto(r, cw - 24, 260, fo, gris=mem) for r, fo, _, _, _, mem in cartas]
+    dorso = Image.new("RGBA", (cw, chh), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(dorso)
+    dd.rounded_rectangle((0, 0, cw - 1, chh - 1), 18, fill=(28, 40, 70, 245), outline=(250, 200, 60, 255), width=5)
+    for r in (110, 80):
+        dd.polygon([(cw / 2, chh / 2 - r), (cw / 2 + r * .9, chh / 2 + r * .6), (cw / 2 - r * .9, chh / 2 + r * .6)],
+                   outline=(250, 200, 60, 220))
+    dd.polygon([(cw / 2, chh / 2 - 60), (cw / 2 + 52, chh / 2 + 30), (cw / 2 - 52, chh / 2 + 30)], fill=(250, 200, 60, 230))
+
+    def cara(k):
+        r, fo, actor, papel, extra, mem = cartas[k]
+        c = Image.new("RGBA", (cw, chh), (0, 0, 0, 0))
+        cd = ImageDraw.Draw(c)
+        borde = (225, 220, 205, 255) if mem else (250, 200, 60, 255)
+        cd.rounded_rectangle((0, 0, cw - 1, chh - 1), 18, fill=(18, 18, 24, 245), outline=borde, width=3 if mem else 5)
+        c.alpha_composite(fotos[k], (12, 12))
+        _txt(cd, (cw / 2, 300), actor, fa if M._ancho(actor, fa) < cw - 20 else fp, BLANCO, "mm", 255, borde=2)
+        _txt(cd, (cw / 2, 338), "como " + papel, fp, CREMA if mem else AMARILLO, "mm", 255)
+        if extra:
+            _txt(cd, (cw / 2, 374), extra, fx, CREMA if mem else GRIS, "mm", 255)
+        return c
+    caras = [cara(k) for k in range(n)]
+
+    def fn(dt, dur, marcas):
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .3)
+        _txt(d, (Mg + w / 2, Mg + 40), titulo.upper(), ft, AMARILLO, "mm", a0, track=2)
+        _filete(d, Mg + 260, Mg + w - 260, Mg + 74, a0)
+        mk = list(marcas) + [.5 + 1.1 * i for i in range(len(marcas), n)]
+        paso = (w - 120) / n
+        for k in range(n):
+            cx = Mg + 60 + paso * (k + .5)
+            cy = Mg + 110 + chh / 2
+            ent = _eo((dt - .1 - k * .12) / .35)
+            if ent <= 0:
+                continue
+            u = (dt - mk[k]) / .5
+            if u <= 0:
+                img, sx = dorso, 1.0
+            elif u < 1:
+                sx = abs(math.cos(math.pi * u))
+                img = dorso if u < .5 else caras[k]
+            else:
+                img, sx = caras[k], 1.0
+            mem = cartas[k][5]
+            lift = 0 if mem else (-18 * math.sin(math.pi * min(1, max(0, u))) if 0 < u < 1 else 0)
+            ww = max(2, int(cw * sx))
+            r = img.resize((ww, chh), Image.BICUBIC)
+            r.putalpha(r.getchannel("A").point(lambda v: int(v * ent)))
+            im.alpha_composite(r, (int(cx - ww / 2), int(cy - chh / 2 + lift + (1 - ent) * 60)))
+        return _bgra(im, min(_eo(dt / .25), (dur - dt) / .4))
     return fn

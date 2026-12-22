@@ -6,11 +6,11 @@
 const q = new URLSearchParams(location.search), base = `/videos/${q.get('v')}/`, mod = q.get('m') || 'reel';
 try {
   for (const [n, u, p] of [['Luckiest Guy', '/nucleo/face3d/LuckiestGuy-Regular.ttf', '400'], ['Poppins', '/nucleo/tactica3d/fuentes/Poppins-ExtraBold.ttf', '800'], ['Poppins', '/nucleo/tactica3d/fuentes/Poppins-SemiBold.ttf', '500 600']]) { const f = new FontFace(n, `url(${u})`, { weight: p }); await f.load(); document.fonts.add(f); }
-  const F = await import('./face.js'), P = await import('./feria.js'), m = await import(`${base}codigo/${mod}.js`);
+  const F = await import('./face.js'), P = await import('./feria.js'), CA = await import('./canon.js'), m = await import(`${base}codigo/${mod}.js`);
   const TI = m.TIEMPOS || await fetch(`${base}codigo/tiempos.json`).then(r => r.json());
   const mo = F.motor(), ui = F.letreros(), sal = document.createElement('canvas'); sal.width = F.W; sal.height = F.H; document.body.appendChild(sal); const g = sal.getContext('2d');
   const esc = new F.THREE.Scene(), cam = new F.THREE.PerspectiveCamera(38, F.W / F.H, .1, 160);
-  const S = await m.montar({ F, P, esc, cam, ui, base, mo, voz: F.voz(TI) });
+  const S = await m.montar({ F, P, CA, esc, cam, ui, base, mo, voz: F.voz(TI) });
   const pinta = t => { ui.limpia(); S.cuadro(t); mo.pinta(esc, cam, t); g.drawImage(mo.canvas, 0, 0); g.drawImage(ui.c, 0, 0); };
   window.DUR = S.dur; window.cuadro = t => { pinta(t); return [sal.toDataURL('image/jpeg', .93), ui.revisa(t)]; };
   window.revisa = t => { ui.limpia(); S.cuadro(t); return ui.revisa(t); };       // solo letreros: rápido, sin render

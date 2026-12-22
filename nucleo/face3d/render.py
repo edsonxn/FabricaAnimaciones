@@ -56,7 +56,7 @@ with sync_playwright() as p:
     else:
         if revisa(pg, dur) and "--aun-asi" not in a:
             raise SystemExit("letreros con fallos: corrige antes de renderizar")
-        out = os.path.join(V, "salida", f"{v}_mudo.mp4"); os.makedirs(os.path.dirname(out), exist_ok=True); n = int(round(dur * 30)); t0 = time.time()
+        out = op("--out") or os.path.join(V, "salida", f"{os.path.basename(v)}" + (f"_{op('--m')}" if op("--m") else "") + "_mudo.mp4"); os.makedirs(os.path.dirname(out), exist_ok=True); n = int(round(dur * 30)); t0 = time.time()
         ff = subprocess.Popen([render3d.FFMPEG, "-v", "error", "-y", "-f", "image2pipe", "-framerate", "30", "-c:v", "mjpeg", "-i", "-", "-c:v", "h264_nvenc", "-preset", "p6", "-cq", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
         for i in range(n):
             for k in range(4):                       # GPU compartida: si el navegador se cae, se reabre en el mismo cuadro

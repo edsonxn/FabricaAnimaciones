@@ -1,0 +1,690 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.348,
+  "tipo": "video",
+  "texto": "If you've ever played Minecraft, you've seen this picture. A grassy hill, a waterfall, a little pig.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.348,
+  "t1": 18.703,
+  "tipo": "video",
+  "texto": "It's the default icon of the game. It sat on every server list and every resource pack for years. And for almost a decade, nobody on Earth knew where it was.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.703,
+  "t1": 25.947,
+  "tipo": "video",
+  "texto": "Not the players. Not even the people who made the game. To find it, thousands of strangers searched through two hundred",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.947,
+  "t1": 34.476,
+  "tipo": "video",
+  "texto": "eighty-one trillion worlds, one by one. The answer showed up when they were about to give up. And years later,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.476,
+  "t1": 41.405,
+  "tipo": "video",
+  "texto": "another famous seed turned out to be hiding in a place every player has looked at: an empty text box.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 41.405,
+  "t1": 50.43,
+  "tipo": "video",
+  "texto": "This is the hidden history of Minecraft's most famous pictures, and the people who hunted down the worlds behind them.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.43,
+  "t1": 60.476,
+  "tipo": "video",
+  "texto": "Between 2010 and 2011, four pictures of Minecraft became famous. The first one wasn't even official. On August 31st, 2010,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.476,
+  "t1": 69.012,
+  "tipo": "video",
+  "texto": "a screenshot of Herobrine standing in the fog appeared on 4chan. In October, the Swedish artist Kristoffer Zetterstrand took a screenshot",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.012,
+  "t1": 76.458,
+  "tipo": "video",
+  "texto": "in his own world, and turned it into a painting called Skull on Fire. It's one of the paintings you can hang in the game.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.458,
+  "t1": 86.333,
+  "tipo": "video",
+  "texto": "In November, Alpha 1.2.2 shipped with a tiny new file in its game data. Pack dot png. The hill with the waterfall.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.333,
+  "t1": 94.113,
+  "tipo": "video",
+  "texto": "And in 2011, Beta 1.8 replaced the plain dirt menu with a slowly spinning view of mountains, water and trees.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.113,
+  "t1": 103.398,
+  "tipo": "video",
+  "texto": "The title screen panorama. Millions of people stared at those images. But every Minecraft world comes from one number, the seed.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.398,
+  "t1": 110.897,
+  "tipo": "video",
+  "texto": "And nobody had written these seeds down. When the hunters finally asked, Notch and Dinnerbone both tried to help.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 110.897,
+  "t1": 119.309,
+  "tipo": "video",
+  "texto": "Neither of them had kept anything. So why not just try every seed until one matches?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.309,
+  "t1": 127.655,
+  "tipo": "video",
+  "texto": "In Alpha and Beta, a seed is a number with sixty-four bits. But the game's random number generator only uses forty-eight of them.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.655,
+  "t1": 135.734,
+  "tipo": "video",
+  "texto": "That still leaves two to the forty-eighth power. About two hundred eighty-one trillion possible worlds. Even stranger:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 135.734,
+  "t1": 145.434,
+  "tipo": "video",
+  "texto": "sixty-five thousand five hundred thirty-six different seeds build the exact same old world. Only two of them could ever come up by chance.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.434,
+  "t1": 153.87,
+  "tipo": "video",
+  "texto": "Building every one of those worlds to compare them is simply impossible. So the hunters turned the picture itself into evidence.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 153.87,
+  "t1": 163.62,
+  "tipo": "video",
+  "texto": "They rebuilt every visible block on a server, and laid the original image over the game to line them up. Clouds in Minecraft drift at point six blocks per second,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.62,
+  "t1": 172.375,
+  "tipo": "video",
+  "texto": "so the clouds in a picture can give away a coordinate. Even the grass betrays you. Each block's texture is rotated according to its position,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.375,
+  "t1": 180.487,
+  "tipo": "video",
+  "texto": "so a few blades of grass can pin down exactly where you're standing. And the trees? Their shapes come straight from the random numbers.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.487,
+  "t1": 191.025,
+  "tipo": "video",
+  "texto": "If you can read the trees, you can work backwards toward the seed. There's one shortcut. If the seed was typed as a word, the game squeezes it into a much smaller number.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 191.025,
+  "t1": 197.944,
+  "tipo": "video",
+  "texto": "Only about four point three billion worlds can come from text. Four point three billion sounds like a lot.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.944,
+  "t1": 206.47,
+  "tipo": "video",
+  "texto": "For a modern graphics card, it's almost nothing. The hunt began with a video. In January 2020,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 206.47,
+  "t1": 215.481,
+  "tipo": "video",
+  "texto": "a YouTuber called SalC1 asked his audience to find the world in pack dot png. A team formed, and quickly hit a dead end.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.481,
+  "t1": 223.766,
+  "tipo": "video",
+  "texto": "So in June, a player called Tomlacko turned to the other famous picture: the title screen. The panorama had more to work with.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.766,
+  "t1": 232.337,
+  "tipo": "video",
+  "texto": "Six wide views, clouds, and a lot of grass. From the clouds, the team found how far north or south the camera stood.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.337,
+  "t1": 239.227,
+  "tipo": "video",
+  "texto": "From the grass colors, they worked out the biomes. Then they did something new. Instead of one computer,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 239.227,
+  "t1": 248.876,
+  "tipo": "video",
+  "texto": "they launched a project called Minecraft@Home on BOINC, where anyone can lend their graphics card to science. Two hundred thirty-one graphics cards joined in.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.876,
+  "t1": 258.605,
+  "tipo": "video",
+  "texto": "And on July 18th, 2020, less than a day later, they had the number behind the panorama. The team described it as about ninety-three days of processing,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.605,
+  "t1": 265.644,
+  "tipo": "video",
+  "texto": "compressed into twenty-four hours. The view was standing at sixty-one, seventy-five, minus sixty-nine.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 265.644,
+  "t1": 277.423,
+  "tipo": "video",
+  "texto": "A real place you can still walk to, in Beta 1.7.3. Behind the result were a handful of players. Tomlacko built a viewer that laid the panorama over the game.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 277.423,
+  "t1": 284.298,
+  "tipo": "video",
+  "texto": "Earthcomputer, Cortex and Neil wrote the code that checked biomes and terrain. And the answer came in two versions.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 284.298,
+  "t1": 291.094,
+  "tipo": "video",
+  "texto": "Two different numbers build that same title screen world, and no word or phrase produces either one.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.094,
+  "t1": 300.43,
+  "tipo": "video",
+  "texto": "Dinnerbone later revealed a secret about that menu. It was first going to be a live world, rendered in the background, on seed one hundred.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.43,
+  "t1": 311.407,
+  "tipo": "video",
+  "texto": "Now the team went back to the picture that started it all. Pack dot png is tiny. Just a hundred twenty-eight pixels wide, shrunk down from a much larger screenshot.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 311.407,
+  "t1": 317.566,
+  "tipo": "video",
+  "texto": "They rebuilt the hill block by block, and used math to fit the exact angle of the camera.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.566,
+  "t1": 326.784,
+  "tipo": "video",
+  "texto": "By mid-August 2020, they knew where the photographer stood. Not at the hill, but about seventy-five blocks away, at forty-nine, zero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 326.784,
+  "t1": 336.015,
+  "tipo": "video",
+  "texto": "The hill itself, and the top of the waterfall, were at one hundred sixteen, minus thirty-one. Their first search, built from the waterfall and the trees,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 336.015,
+  "t1": 345.809,
+  "tipo": "video",
+  "texto": "found nothing. For a while they blamed a hidden dungeon underground, thinking it had scrambled the random numbers. It was a bug in their own code.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.809,
+  "t1": 351.987,
+  "tipo": "video",
+  "texto": "So they switched to a slower test: the way sand and dirt mix along the beach and under the water.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 351.987,
+  "t1": 362.172,
+  "tipo": "video",
+  "texto": "On a single computer, that test would have taken about a year and a half. On Minecraft@Home, about three thousand seven hundred volunteers finished it in three days.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 362.172,
+  "t1": 368.971,
+  "tipo": "video",
+  "texto": "It left just under seven hundred thousand candidates. Each candidate then had to match the height of the hill,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 368.971,
+  "t1": 380.316,
+  "tipo": "video",
+  "texto": "a check that only lets through about one world in seventy-eight million. For three days, nothing matched. People started planning a new search at different coordinates.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 380.316,
+  "t1": 387.054,
+  "tipo": "video",
+  "texto": "Then, on September 5th, 2020, at four oh four, universal time, the alarm went off.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.054,
+  "t1": 396.951,
+  "tipo": "video",
+  "texto": "The seed was in the last five percent of the search. The world of pack dot png was real. Only one thing in it could never be recreated:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.951,
+  "t1": 404.33,
+  "tipo": "video",
+  "texto": "the pig. In that version, animals don't depend on the seed. Next came the painting.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.33,
+  "t1": 412.873,
+  "tipo": "video",
+  "texto": "The team contacted Kristoffer Zetterstrand himself. He still had his original screenshot from 2010, and he sent it to them.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 412.873,
+  "t1": 420.558,
+  "tipo": "video",
+  "texto": "But a player called Kminster quietly wrote his own code on top of the team's research. On September 10th, 2020,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.558,
+  "t1": 430.191,
+  "tipo": "video",
+  "texto": "five days after pack dot png, he posted the seed of Skull on Fire before the team could. That left the darkest picture of them all.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.191,
+  "t1": 437.314,
+  "tipo": "video",
+  "texto": "The Herobrine screenshot. The project started the very same day pack dot png was found.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 437.314,
+  "t1": 446.52,
+  "tipo": "video",
+  "texto": "This time there was no waterfall and no beach. Just a foggy hill, two big trees, eight small ones, and the shape of their leaves.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.52,
+  "t1": 457.64,
+  "tipo": "video",
+  "texto": "Kminster ran the trees through his graphics card, about ten hours for every possible chunk position. Then the leaves were checked one by one, on five computers at once.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.64,
+  "t1": 463.706,
+  "tipo": "video",
+  "texto": "For months, nothing. The reason? One single leaf had been read wrong.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 463.706,
+  "t1": 474.179,
+  "tipo": "video",
+  "texto": "On January 16th, 2021, Kminster finally cracked it: the world of the Herobrine screenshot, in Alpha 1.0.16.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 474.179,
+  "t1": 479.858,
+  "tipo": "video",
+  "texto": "Herobrine himself was ignored during the search. Mobs don't depend on the seed.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 479.858,
+  "t1": 490.43,
+  "tipo": "video",
+  "texto": "One viewer, Redman, summed up our first video in five words: A Herobrine that didn't exist. Well, his world does.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.43,
+  "t1": 502.134,
+  "tipo": "video",
+  "texto": "After that, cracking every new title screen became a tradition. By the last day of 2020, the panoramas from 1.13 to 1.16 had all been found.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 502.134,
+  "t1": 507.784,
+  "tipo": "video",
+  "texto": "In October 2021, the new 1.18 panorama came out. Four days later,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 507.784,
+  "t1": 514.924,
+  "tipo": "video",
+  "texto": "it was cracked. And it was the same seed as 2011. Mojang had used the old number on purpose.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 514.924,
+  "t1": 524.937,
+  "tipo": "video",
+  "texto": "The same seed, in the new terrain generator, built a completely different world. A Mojang artist, Jappa, confirmed it. He called it a nice homage,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.937,
+  "t1": 533.187,
+  "tipo": "video",
+  "texto": "to show how much Minecraft has changed. The 1.19 panorama hid a different trick. Its seed was a typed phrase:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.187,
+  "t1": 542.193,
+  "tipo": "video",
+  "texto": "thewildupdate. Once the hunters guessed that, checking every possible phrase took less than one second. In November 2025,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.193,
+  "t1": 549.307,
+  "tipo": "video",
+  "texto": "a panorama was cracked just fourteen hours after it appeared. A new record. Some fought back.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.307,
+  "t1": 560.5,
+  "tipo": "video",
+  "texto": "The 1.17 seed was actually found in 2021, but the finder threw it away, because it didn't look right. It was only confirmed in December 2026.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 560.5,
+  "t1": 568.44,
+  "tipo": "video",
+  "texto": "And that same month, for the official trailer's fifteenth birthday, the hunters remade it in 8K. All eighteen of its scenes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 568.44,
+  "t1": 576.238,
+  "tipo": "video",
+  "texto": "in their real worlds. Every new panorama brought a new trick. For 1.21, the camera was underground,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 576.238,
+  "t1": 585.518,
+  "tipo": "video",
+  "texto": "inside a Trial Chamber. The coordinates came from how much the copper bulbs on the walls had oxidized. The seed came from the layout of the chamber itself,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.518,
+  "t1": 594.163,
+  "tipo": "video",
+  "texto": "one of twenty-six possible arrangements. The Pale Garden panorama, from 1.21.4, held out for more than a year.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 594.163,
+  "t1": 601.189,
+  "tipo": "video",
+  "texto": "It only fell in May 2026, when the hunters found a way to read the seed from the colors of the biomes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 601.189,
+  "t1": 610.59,
+  "tipo": "video",
+  "texto": "And modern Bedrock has a weakness. Its trees and decorations only use the lower half of the seed. So the hunters now split every search in two.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.59,
+  "t1": 617.664,
+  "tipo": "video",
+  "texto": "First the trees on Bedrock give away one half. Then the villages and biomes on Java give away the rest.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 617.664,
+  "t1": 626.614,
+  "tipo": "video",
+  "texto": "For 26.1, the final clue was a single tent at a pillager outpost. The hunters didn't stop at title screens. In 2023,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 626.614,
+  "t1": 637.765,
+  "tipo": "video",
+  "texto": "they found the seed of a Minecraft Story Mode world using nothing but an in-game map. They even tracked down the worlds from Markiplier's Minecraft let's play.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 637.765,
+  "t1": 647.628,
+  "tipo": "video",
+  "texto": "Which brings us to the strangest seed of all. In late 2026, the panorama of version 26.4 showed a frozen cave full of ice.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 647.628,
+  "t1": 653.505,
+  "tipo": "video",
+  "texto": "A hunter called Pavloh tracked it down from three icebergs and a single emerald ore.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 653.505,
+  "t1": 663.57,
+  "tipo": "video",
+  "texto": "The place is about three hundred twenty kilometers from spawn. But the seed wasn't a number. It was a phrase. Leave blank for a random seed.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 663.57,
+  "t1": 669.67,
+  "tipo": "video",
+  "texto": "That's the gray hint text inside the empty seed box, on the world creation screen. Pavloh's theory:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 669.67,
+  "t1": 680.406,
+  "tipo": "video",
+  "texto": "someone at Mojang typed the hint itself into the box, by mistake. The best part? A player had already shared that exact seed on the Minecraft forums back in 2014,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.406,
+  "t1": 689.034,
+  "tipo": "video",
+  "texto": "as a nice place for ice. And there's one more. On Bedrock Edition, the example text inside the empty seed box is a number.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.034,
+  "t1": 697.118,
+  "tipo": "video",
+  "texto": "The seed of pack dot png. Type those seeds into a modern version, and you won't find any of these places.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.118,
+  "t1": 703.798,
+  "tipo": "video",
+  "texto": "The terrain generator changed. On Bedrock, the pack dot png seed drops you in a savanna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 703.798,
+  "t1": 713.029,
+  "tipo": "video",
+  "texto": "The real hill only exists in the old versions. A few hundred blocks of grass and water, that took eight months and thousands of strangers to find.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 713.029,
+  "t1": 722.049,
+  "tipo": "video",
+  "texto": "If you like the hidden history behind every block, subscribe to Mapped in Blocks. And tell us in the comments: what's the seed of the first world you ever played?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 722.049,
+  "t1": 731.776,
+  "tipo": "video",
+  "texto": "And if you missed it, our last video walks twelve and a half million blocks to the broken edge of the world. Next time you open Minecraft and see that empty seed box,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 731.776,
+  "t1": 740.0,
+  "tipo": "video",
+  "texto": "remember: somebody, somewhere, will try to find the world you're about to create.",
+  "clip_s": 8
+ }
+]

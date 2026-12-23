@@ -27,7 +27,7 @@ def peg(en, slug, titulo, dur=4.0, x=.17, y=.62, tam=400):
 # (`nucleo/peg_anim.py`: polaroid que cae, carta que se voltea, tinta, cristal roto, tijera, ventana, ceniza, glitch…) y el
 # rotador del video NUNCA repite la misma dos veces seguidas. Fija una parte si el guion lo pide: pv(..., entrada="sello").
 # pil() = pila de fotos que se reparte con las marcas de la voz. Tabla: docs/estilo_secuencia_yt.md § CATÁLOGO DE ANIMACIONES.
-TEMA_PEG = "wow"      # colores: tes · wow · er · gaming · spyro · n64 · pokemon · cod · plasti (peg_estilos.TEMAS)
+TEMA_PEG = "gaming"      # colores: tes · wow · er · gaming · spyro · n64 · pokemon · cod · plasti (peg_estilos.TEMAS)
 
 
 def pv(en, slug, titulo, dur=4.0, x=.17, y=.62, tam=400, **anim):
@@ -147,27 +147,179 @@ def _mapa_fx(slug, puntos, de, a, marcas, titulo=None, sub=None, ventana=False, 
 mapa.__wrapped__ = _mapa_fx
 
 
-CAMARA = {
-    # "scene-003": dict(a=(1.05, 0, 0), b=(1.33, 0, .3)),      # (zoom, cx, cy) inicial y final
-}
-FUNDIDO = {
-    # "scene-006": 0,                                          # corte seco al entrar a ese beat
-}
+# ================================================================================================ mc_pack_seed (23-dic-2026)
+# Mapped in Blocks (§C22): Atlas VOXEL ≥ 50 % (Gavilán mc-atlas, bloque TOMAS abajo; lista en atlas_plan.md, EN ESPERA del kit del
+# Ajolote) + interfaz del juego en 2D (nucleo/mg_mc.py) + sonidos ORIGINALES del juego en sfx/ (nada de C418/Lena Raine).
+# Animaciones NUEVAS (§R48, nucleo/mg_mc_semillas.py): S.busqueda (barra de BOINC con la ALARMA del último 5 %) · S.embudo (filtros
+# 2^48 → 700 000 → 1) · S.casilla (la casilla vacía cuyo texto gris ES la semilla) · S.pasto (pasto girado → coordenada).
+import json as _json
+import mg_mc as MC
+import mg_mc_semillas as S
+
+TEMA_PEG = "gaming"
+_AQUI = os.path.dirname(os.path.abspath(__file__))
+_TL_JSON = _json.load(open(os.path.join(_AQUI, "timeline.json"), encoding="utf-8")) if os.path.exists(os.path.join(_AQUI, "timeline.json")) else {"total": 740}
+_TOTAL = _TL_JSON["total"]
+
+
+def mc(fn, de, a, marcas=(), nombre="mg mc"):
+    return dict(tipo="mg", fn=fn, de=de, a=a, marcas=list(marcas), x=.5, y=.5, sale=.06, nombre=nombre, ver=1.0)
+
+
+CAMARA = {}
+FUNDIDO = {}
 FX = [
-    # peg("palabras de la voz", "slug", "Nombre"),   # una por personaje/objeto/prenda nombrado (regla de canal)
-    # mapa("elwynn", [(.485, .385, "Villanorte"), (.47, .50), (.43, .61, "Villadorada")], de="Todo empieza en Villanorte",
-    #      a=("Villadorada|fin", 1.5), marcas=["Villanorte", "Villadorada"], titulo="Bosque de Elwynn"),   # ruta de misión
-    # dict(tipo="abre", en=0, dur=.8),
-    # dict(tipo="temblor", en="palabras de la voz", amp=34),
-    # dict(tipo="destello", en="palabras de la voz"),
-    # dict(tipo="latido", de="desde estas palabras", a="hasta estas|fin"),
+    dict(tipo="abre", en=0, dur=.6),
+    # ---------------------------------------------------------------- intro (T1 gancho: pack.png se levanta · T2 islas-mundo)
+    mc(MC.toast("pack.png", "128 x 128 pixels", icono="block/grass_block_side.png"), "It's the default icon of the game",
+       ("for years|fin", .4), [], "toast pack.png"),
+    mc(MC.contador(0, 2 ** 48, "POSSIBLE WORLDS", x=.5, y=.30, esc=9, dur_cuenta=1.8), "two hundred eighty-one trillion worlds",
+       ("worlds, one by one|fin", .6), [], "contador 2^48"),
+    mc(MC.titulo("SEED HUNTERS", "the worlds behind Minecraft's famous pictures", y=.20, esc=10), "This is the hidden history",
+       ("worlds behind them|fin", .8), [], "titulo SEED HUNTERS"),
+    # ---------------------------------------------------------------- imagenes (T3: galería de 4 marcos)
+    mc(MC.linea_tiempo([(.12, "AUG 2010", "Herobrine", MC.GRIS), (.38, "OCT 2010", "Skull on Fire", MC.ROJO),
+                        (.62, "NOV 2010", "pack.png", MC.VERDE), (.88, "2011", "title screen", MC.AQUA)], titulo_="FOUR FAMOUS PICTURES"),
+       "Between 2010 and 2011", ("became famous|fin", 1.4), ["Between 2010", "became famous"], "linea 4 imagenes"),
+    mc(MC.toast("4chan · /x/", "Aug 31, 2010", icono="item/writable_book.png"), "On August 31st, 2010", ("in the fog|fin", .3), [],
+       "toast 4chan"),
+    mc(MC.toast("Alpha 1.2.2", "a new file: pack.png", icono="block/grass_block_side.png"), "In November, Alpha 1.2.2",
+       ("The hill with the waterfall|fin", .3), [], "toast alpha 1.2.2"),
+    mc(MC.titulo("1 WORLD = 1 NUMBER", "the seed", y=.20, color=MC.AMARILLO, esc=10), "every Minecraft world comes from one number",
+       ("written these seeds down|fin", .4), [], "titulo seed"),
+    mc(MC.foro("Minecraft@Home", "Notch & Dinnerbone", "2020", "They didn't have or remember anything.", x=.5, y=.42),
+       "Notch and Dinnerbone both tried to help", ("Neither of them had kept anything|fin", 1.0), [], "foro notch dinnerbone"),
+    # ---------------------------------------------------------------- dificil (T4 columnas de colinas · T5 servidor/nubes/pasto)
+    mc(MC.titulo("64 BITS → 48", "what the random generator really uses", y=.20, esc=9), "a seed is a number with sixty-four bits",
+       ("forty-eight of them|fin", .8), [], "titulo 64 a 48"),
+    mc(MC.titulo("281,474,976,710,656", "possible old worlds", y=.22, color=MC.AMARILLO, esc=7), "That still leaves two to the",
+       ("possible worlds|fin", .8), [], "titulo 2^48"),
+    mc(MC.toast("65,536 seeds", "the same world · 2 by chance", icono="block/grass_block_side.png"), "sixty-five thousand five hundred",
+       ("come up by chance|fin", .6), [], "toast 65536"),
+    mc(MC.chat(["Clouds drift"], x=1330, abajo=200), "Clouds in Minecraft drift", ("give away a coordinate|fin", .3), [], "subtitulo nubes"),
+    mc(S.pasto(), "Even the grass betrays you", ("exactly where you're standing|fin", .6), ["rotated according", "a few blades"],
+       "pasto girado"),
+    mc(MC.toast("Text seed", "only 4,294,967,296 worlds", icono="item/writable_book.png"), "If the seed was typed as a word",
+       ("come from text|fin", .6), [], "toast text seed"),
+    # ---------------------------------------------------------------- panorama (T6: el cubo del panorama se despliega)
+    mc(MC.toast("SalC1 · Jan 2020", "find the world in pack.png", icono="item/filled_map.png"), "a YouTuber called SalC1",
+       ("in pack dot png|fin", .5), [], "toast salc1"),
+    mc(MC.titulo("TITLE SCREEN PANORAMA", "Beta 1.8 · 2011", y=.18, esc=8), "the other famous picture: the title screen",
+       ("the title screen#2|fin", 1.4), [], "titulo panorama"),
+    mc(MC.titulo("MINECRAFT@HOME", "BOINC · lend your graphics card", y=.20, color=MC.AQUA, esc=8), "they launched a project called",
+       ("lend their graphics card to science|fin", .6), [], "titulo minecraft@home"),
+    mc(MC.contador(0, 231, "GRAPHICS CARDS", x=.80, y=.28, esc=14, dur_cuenta=1.2), "Two hundred thirty-one graphics cards",
+       ("the number behind the panorama|fin", .4), [], "contador 231 gpu"),
+    mc(MC.titulo("93 DAYS → 24 HOURS", "of processing", y=.20, color=MC.AMARILLO, esc=8), "about ninety-three days of processing",
+       ("into twenty-four hours|fin", .8), [], "titulo 93 dias"),
+    mc(S.f3_punto(61, 75, -69), "The view was standing at",
+       ("in Beta 1.7.3|fin", .5), [], "F3 panorama"),
+    mc(MC.toast("Dinnerbone", "the menu was going to be seed 100", icono="item/writable_book.png"), "Dinnerbone later revealed",
+       ("on seed one hundred|fin", .6), [], "toast seed 100"),
+    # ---------------------------------------------------------------- pack (T7 cámara→colina · T8 mazmorra/playa · T9 la alarma)
+    mc(MC.toast("Camera: 49, 0", "Hill: 116, -31", icono="item/compass_00.png"), "Not at the hill, but about seventy-five",
+       ("minus thirty-one|fin", .8), [], "toast camara colina"),
+    mc(MC.sello("BUG IN THEIR CODE", MC.ROJO, x=.5, y=.30, esc=9, giro=-6), "It was a bug in their own code",
+       ("in their own code|fin", 1.0), [], "sello bug"),
+    mc(MC.contador(0, 3700, "VOLUNTEERS", x=.80, y=.28, esc=14, dur_cuenta=1.2), "about three thousand seven hundred volunteers",
+       ("in three days|fin", .6), [], "contador 3700"),
+    mc(S.embudo([(2 ** 48, "POSSIBLE WORLDS", "stone"), (700000, "PASSED THE BEACH TEST", "sand"), (1, "MATCHED THE HILL", "gold_block")],
+                "THE PACK.PNG SEARCH"), "It left just under seven hundred thousand candidates",
+       ("one world in seventy-eight million|fin", .8), ["It left just", "Each candidate", "seventy-eight million"], "embudo filtros"),
+    mc(S.busqueda(), "For three days, nothing matched", ("in the last five percent of the search|fin", 1.2),
+       ["For three days", "the alarm went off"], "busqueda alarma"),
+    mc(MC.titulo("SEPT 5, 2020 · 04:04 UTC", y=.16, color=MC.AMARILLO, esc=7), "on September 5th, 2020",
+       ("the alarm went off|fin", .8), [], "fecha alarma"),
+    mc(MC.toast("The pig", "can't be recreated", icono="item/porkchop.png"), "the pig", ("animals don't depend on the seed|fin", .6), [],
+       "toast cerdo"),
+    # ---------------------------------------------------------------- cuadro (T10: el cuadro se vuelve ventana)
+    mc(MC.toast("Kristoffer Zetterstrand", "sent his 2010 screenshot", icono="item/painting.png"), "He still had his original",
+       ("sent it to them|fin", .6), [], "toast zetterstrand"),
+    mc(MC.titulo("SEPT 10, 2020", "Kminster beats the team", y=.18, color=MC.AMARILLO, esc=8), "On September 10th, 2020",
+       ("before the team could|fin", .8), [], "fecha skull"),
+    # ---------------------------------------------------------------- herobrine (T11: hojas una a una)
+    mc(MC.titulo("2 BIG TREES · 8 SMALL", "and the shape of their leaves", y=.18, esc=8), "two big trees, eight small ones",
+       ("the shape of their leaves|fin", .8), [], "titulo arboles"),
+    mc(MC.toast("RTX 2070 Super", "~10 hours per chunk position", icono="block/redstone_block.png"), "Kminster ran the trees",
+       ("every possible chunk position|fin", .6), [], "toast gpu herobrine"),
+    mc(MC.sello("1 LEAF READ WRONG", MC.ROJO, x=.5, y=.30, esc=9, giro=-6), "One single leaf had been read wrong",
+       ("read wrong|fin", 1.0), [], "sello hoja"),
+    mc(MC.titulo("JAN 16, 2021", "Alpha 1.0.16", y=.18, color=MC.AMARILLO, esc=8), "On January 16th, 2021",
+       ("in Alpha 1.0.16|fin", .8), [], "fecha herobrine"),
+    peg("One viewer, Redman", "com_UgzZN9DyokI9x2h_reR4AaABAg", "", tam=760, x=.30, y=.30, dur=7.5),
+    # ---------------------------------------------------------------- tradicion (T12 2011→1.18 · T15 Trial Chamber)
+    mc(MC.linea_tiempo([(.10, "2020", "1.13 - 1.16", MC.GRIS), (.30, "OCT 2021", "1.18 = 2011 seed", MC.AMARILLO),
+                        (.52, "2022", "1.19 · thewildupdate", MC.VERDE), (.74, "NOV 2025", "14 hours", MC.AQUA),
+                        (.92, "DEC 2026", "1.17 · 5 years", MC.ROJO)], titulo_="THE PANORAMA TRADITION"),
+       "After that, cracking every new title screen", ("panoramas from 1.13 to 1.16 had all been found|fin", .8),
+       ["After that", "By the last day"], "linea tradicion"),
+    mc(MC.foro("@JasperBoerstra", "Jappa · Mojang", "Oct 23, 2021", "a nice homage ... how much Minecraft has changed", x=.5, y=.42),
+       "A Mojang artist, Jappa", ("how much Minecraft has changed|fin", .8), [], "tuit jappa"),
+    mc(MC.args_java("thewildupdate", titulo_="SEED FOR THE WORLD GENERATOR", resalta="thewildupdate"), "Its seed was a typed phrase",
+       ("less than one second|fin", .6), [], "semilla texto 1.19"),
+    mc(MC.contador(0, 14, "HOURS", x=.80, y=.28, esc=14, dur_cuenta=1.0), "just fourteen hours after it appeared",
+       ("A new record|fin", .8), [], "contador 14 h"),
+    mc(MC.sello("THROWN AWAY", MC.ROJO, x=.5, y=.30, esc=10, giro=-6), "the finder threw it away",
+       ("confirmed in December 2026|fin", .4), [], "sello 1.17"),
+    mc(MC.titulo("TRAILER 2011 → 8K", "all 18 scenes, real worlds", y=.18, esc=8), "for the official trailer's fifteenth",
+       ("in their real worlds|fin", .8), [], "titulo trailer 8k"),
+    mc(MC.toast("Pale Garden · 1.21.4", "fell after 1+ year", icono="block/pale_oak_log.png"), "The Pale Garden panorama",
+       ("colors of the biomes|fin", .5), [], "toast pale garden"),
+    mc(MC.toast("Bedrock = lower half", "Java = the rest", icono="block/bedrock.png"), "So the hunters now split every search",
+       ("give away the rest|fin", .5), [], "toast bedrock java"),
+    mc(MC.toast("Story Mode · 2023", "found from an in-game map", icono="item/filled_map.png"), "In 2023, they found the seed",
+       ("an in-game map|fin", .5), [], "toast story mode"),
+    # ---------------------------------------------------------------- vacia (T13 cueva de hielo · casilla 2D)
+    mc(MC.titulo("~320 KM", "from spawn", y=.20, color=MC.AQUA, esc=10), "about three hundred twenty kilometers",
+       ("from spawn|fin", 1.2), [], "titulo 320 km"),
+    mc(S.casilla(final="= THE SEED OF THE 26.4 PANORAMA"), "But the seed wasn't a number",
+       ("by mistake|fin", .6), ["Leave blank for a random seed", "That's the gray hint text"], "casilla vacia"),
+    mc(MC.foro("Minecraft Forum", "BigAlanM", "2014", "Leave blank for a random seed - nice ice biome", x=.5, y=.42),
+       "A player had already shared that exact seed", ("a nice place for ice|fin", .8), [], "foro 2014"),
+    mc(MC.toast("Bedrock example seed", "= the pack.png seed", icono="block/grass_block_side.png"), "On Bedrock Edition",
+       ("The seed of pack dot png|fin", 1.2), [], "toast bedrock pack"),
+    # ---------------------------------------------------------------- cierre (T14 colina ↔ sabana)
+    mc(MC.boton("Subscribe", y=.70), "subscribe to Mapped in Blocks", ("first world you ever played|fin", .3), ["subscribe", "And tell us"],
+       "boton subscribe"),
+    mc(MC.chat(["<you> my first seed was..."], x=60, abajo=170), "And tell us in the comments",
+       ("first world you ever played|fin", 1.2), [], "pregunta comentarios"),
+    mc(MC.toast("Last video", "Far Lands: 12.5 M blocks", icono="item/compass_00.png"), "our last video walks",
+       ("broken edge of the world|fin", .8), [], "toast far lands"),
+    dict(tipo="cierra", en=_TOTAL - .8, dur=.7),
 ]
-ROTULOS = [
-    # dict(texto="DOS PALABRAS", en="palabras de la voz", tam=150, color="amarillo", y=.2),
-]
-SFX = {
-    # "boom": ("Deep cinematic sub boom hit with a long reverb tail", 4),
-}
+ROTULOS = []
+SFX = {}
 PISTAS = [
-    # dict(sfx="boom", en="palabras de la voz", vol=.6),
+    dict(sfx="agua", en="A grassy hill, a waterfall", vol=.5),        # la voz lo nombra: se OYE (§R17)
+    dict(sfx="cerdo", en="a little pig", vol=.7),
+    dict(sfx="toast_in", en="It's the default icon of the game", vol=.5),
+    dict(sfx="libro", en="Notch and Dinnerbone both tried to help", vol=.5),
+    dict(sfx="pasto", en="Even the grass betrays you", vol=.6),
+    dict(sfx="clic", en="If the seed was typed as a word", vol=.6),
+    dict(sfx="toast_in", en="a YouTuber called SalC1", vol=.5),
+    dict(sfx="levelup", en="less than a day later", vol=.45),
+    dict(sfx="cueva", en="thinking it had scrambled", vol=.5),
+    dict(sfx="agua", en="along the beach and under the water", vol=.5),
+    dict(sfx="orb", en="the alarm went off", vol=.6), dict(sfx="logro", en="The seed was in the last five percent", vol=.55),
+    dict(sfx="cerdo", en="the pig", vol=.7),
+    dict(sfx="pop", en="One single leaf had been read wrong", vol=.5),
+    dict(sfx="logro", en="Kminster finally cracked it", vol=.5),
+    dict(sfx="clic", en="Its seed was a typed phrase", vol=.6),
+    dict(sfx="clic", en="Leave blank for a random seed", vol=.6),
+    dict(sfx="clic", en="And tell us in the comments", vol=.7),
 ]
+
+# ---- TOMAS ATLAS 3D (atlas/tomas/_lista.json → atlas/render/<T>.mp4): capa de video ABAJO de todos los FX (copia de mc_farlands).
+_RAIZ = os.path.dirname(os.path.dirname(_AQUI))
+_LA = os.path.join(_AQUI, "atlas", "tomas", "_lista.json")
+_TL = sorted(({"id": k, "de": v[0], "a": v[1], "mp4": os.path.join("videos", "mc_pack_seed", "atlas", "render", k + ".mp4")}
+              for k, v in _json.load(open(_LA, encoding="utf-8")).items()), key=lambda x: x["de"]) if os.path.exists(_LA) else []
+TOMAS = []
+for _i, _x in enumerate(_TL):
+    if os.environ.get("FAB_SIN_ATLAS") and not os.path.exists(os.path.join(_RAIZ, _x["mp4"])):
+        continue   # solo para la hoja de FX antes de que existan los mp4; el render real sigue exigiéndolos
+    _en = 0.0 if _x["de"] < .05 else .4
+    _sa = 0.0 if _x["a"] > _TOTAL - .8 else .4
+    TOMAS.append(dict(tipo="video", ruta=os.path.join(_RAIZ, _x["mp4"]), de=_x["de"], a=_x["a"], desde=0.0, entra=_en, sale=_sa,
+                      nombre="toma 3D " + _x["id"]))
+FX = TOMAS + FX

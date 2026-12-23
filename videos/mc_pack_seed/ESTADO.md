@@ -22,19 +22,18 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 - Retomar: «continúa el video mc_pack_seed».
 
 ## En curso (checkpoint)
-- ◐ 23-dic 11:40 · DISCO E: SE DESCONECTÓ a las 11:36. Estas carpetas son junctions a `E:\FabricaAnimaciones\videos\mc_pack_seed\` y están ROTAS: `voz/`, `audio/`, `salida/`, `previews/`, `segmentos/`. No recrearlas ni borrar los enlaces.
-  - En E: quedó: la voz de las 93 frases (toma s1 de Alex, cuenta 4, 526,7 s; `voz/cands`, `eval.json`, `textos.json`, `final/` con 72 aceptadas), las miniaturas (`salida/miniatura.jpg`, `miniatura_es.jpg`, `*_flow.jpg`, `salida/flow/`) y las hojas de prueba (`previews/`).
-  - Corrida 1 (`_voz.log`): voz ✔ → seleccionar 72/93 → idioma_voz OK en las 72 → `tiempo` falló (KeyError: imagenes_3) porque faltaban 21 frases.
-  - Revisión de las 21: 18 eran solo cifras o nombres escritos distinto por Whisper (o colas de Eleven) → aceptadas en `guion.py` con `CER_MAX_POR_FRASE` 0.09 y `TAIL_MAX_POR_FRASE` 1.3. Hay que regenerar 3 por si «seed» se oyó mal: panorama_5 («Seat»), cierre_2 («scene») y herobrine_6 («founded»).
-  - Corrida 2 (`_voz2.log`): se quedó esperando GPU detrás de cod_easter_eggs y se paró al cerrar la sesión. No llegó a generar nada ni a gastar créditos.
-  - Respaldo de las miniaturas en Flow, proyecto fa2f4f40-f5cd-4e0b-a87c-41c67bca8e04: la 1.ª imagen de «hoy» y su v2 en español.
-- ◐ 23-dic: voz → seleccionar → idioma_voz → tiempo en `turno.py` (log `_voz.log`). Investigación ✔ (`investigacion.md`), guion ✔, youtube.json ✔ (EN + es; CAPITULOS tras `tiempo`), 4 animaciones 2D ✔.
+- ◐ 23-dic tarde · clips: `plan_frases.py` → `busquedas.json` (86 beats) → `bajar` + `medios` en turno (`_bajar.log`); luego `fx hoja` con FAB_SIN_ATLAS=1 (`_hoja.log`). Al terminar: MIRAR las hojas de medios (§R71: caras, texto, otro juego → `--rehacer`) y la de FX.
+- El disco E: ya NO es problema: la sesión de recuperación copió todo a C: y lo comprobó (0 dañados); ya no hay junctions (`dir /AL` vacío).
+- Atlas: EN ESPERA del visto bueno del Ajolote en `docs/estilo_atlas3d.md` §11.5 (sin mundos ni cámaras hasta entonces).
 
 ## Hecho
+- 23-dic tarde: EFECTOS 2D en `efectos.py`: 51 MG anclados a la voz (toasts, títulos, F3, foros, líneas de tiempo, contadores, sellos) + las 4 nuevas de `mg_mc_semillas` + `S.f3_punto` (F3 con X/Y/Z reales del panorama 61/75/−69; `MC.f3` trae la Y fija) + tarjeta del comentario de @Redman-tn3pz (`com_UgzZN9DyokI9x2h_reR4AaABAg`, en herobrine_8, §R74) + bloque TOMAS con `FAB_SIN_ATLAS`; `fx --seco` 53 efectos, 0 avisos.
+- 23-dic tarde: SONIDOS del juego en `sfx/` (los de Far Lands + cerdo, cueva, explosión y lluvia de los assets del kit); 18 pistas (agua y cerdo se OYEN cuando la voz los nombra, §R17).
+- 23-dic tarde: MÚSICA de la biblioteca, 7 tramos (LYRIA partido en 7 porque dificil+panorama pasaba de 175 s): zelda_oot t1 · satoshi t1 · polybius t2 · christa_pike t2 · arana_escusado t2 · satoshi t3 · christa_pike 2 → `audio/musica.wav` 740 s. Nada de C418/Lena Raine.
+- 23-dic: VOZ LISTA: 93/93 frases, Alex (cuenta 4), 694,6 s, idioma_voz OK, `tiempo` → timeline 740 s; `beats` 86; capítulos en youtube.json; Atlas en papel 15 tomas = 384,4 s = 52,0 % (`atlas_plan.md`). panorama_5 y herobrine_6 reescritas porque Whisper oía «Seat»/«Kay Minster founded» en las dos tomas; las viejas, en `voz/_v1/`.
 - 23-dic: MINIATURAS en Flow (Nano Banana 3, proyecto fa2f4f40… del canal): colina pack.png + cascada + cerdo, Steve con mapa y lupa; EN «1 IN 281 / TRILLION» → `salida/miniatura.jpg`, ES «1 EN 281 / BILLONES» (misma imagen editada) → `salida/miniatura_es.jpg`; originales 2720×1530 `miniatura*_flow.jpg`. Bajadas desde Chrome con fetch + `recibe.py` (sin ventanas). Lista Atlas en papel: `atlas_plan.md` (14 tomas ≈ 414 s ≈ 57 %).
 - 23-dic: métricas 90 d + API, fórmula vigente, `fab.py nuevo mc_pack_seed --yt`.
 
 ## Falta
-- [ ] guion · voz · seleccionar · idioma_voz · tiempo · clips · música (Lyria, sin C418/Lena Raine) · SFX · animaciones 2D (≥ 3 nuevas)
-- [ ] miniaturas EN/ES en Flow (curl, sin «Guardar como») · youtube.json · lista de tomas Atlas en papel (≥ 50 %)
+- [ ] revisar las hojas de clips (§R71) y de FX · promesas.md
 - [ ] (tras el Ajolote) tomas con Gavilán · fx · chequeo · MASTER · verificar · subir y programar · doblaje ES · Studio (clic del usuario)

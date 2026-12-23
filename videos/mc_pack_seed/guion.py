@@ -21,8 +21,8 @@ VOZ = dict(motor="elevenlabs", voice_id="yl2ZDV1MzN4HbQJbMihG", modelo="eleven_v
 # ElevenLabs dice el inglés nativo: aquí solo lo que se oiga mal (oírlo antes de añadir)
 FONETICA = {"pack.png": "pack dot P N G", "SalC1": "Sal C One", "BOINC": "Boink", "JAPPA": "Jappa",
             "thewildupdate": "the wild update", "Minecraft@Home": "Minecraft at Home"}
-TAIL_MAX_POR_FRASE = {'imagenes_3': 1.3, 'pack_7': 1.3, 'tradicion_3': 1.3, 'tradicion_5': 1.3}   # 23-dic: Eleven termina hablando hasta el final; transcripción completa comprobada
-CER_MAX_POR_FRASE = {'imagenes_3': 0.09, 'dificil_6': 0.09, 'dificil_9': 0.09, 'dificil_10': 0.09, 'panorama_0': 0.09, 'pack_1': 0.09, 'pack_12': 0.09, 'pack_14': 0.09, 'cuadro_0': 0.09, 'cuadro_3': 0.09, 'herobrine_1': 0.09, 'herobrine_3': 0.09, 'tradicion_12': 0.09, 'vacia_6': 0.09, 'cierre_0': 0.09, 'tradicion_5': 0.09}   # 23-dic: cifras (0.6, 4.3, 128…) y nombres (Kminster, Zetterstrand, SalC1, pack.png) que Whisper escribe distinto; texto comprobado
+TAIL_MAX_POR_FRASE = {'panorama_5': 1.3, 'imagenes_3': 1.3, 'pack_7': 1.3, 'tradicion_3': 1.3, 'tradicion_5': 1.3}   # 23-dic: Eleven termina hablando hasta el final; transcripción completa comprobada
+CER_MAX_POR_FRASE = {'herobrine_6': 0.09, 'imagenes_3': 0.09, 'dificil_6': 0.09, 'dificil_9': 0.09, 'dificil_10': 0.09, 'panorama_0': 0.09, 'pack_1': 0.09, 'pack_12': 0.09, 'pack_14': 0.09, 'cuadro_0': 0.09, 'cuadro_3': 0.09, 'herobrine_1': 0.09, 'herobrine_3': 0.09, 'tradicion_12': 0.09, 'vacia_6': 0.09, 'cierre_0': 0.09, 'tradicion_5': 0.09}   # 23-dic: cifras (0.6, 4.3, 128…) y nombres (Kminster, Zetterstrand, SalC1, pack.png) que Whisper escribe distinto; texto comprobado
 
 SECUENCIA = dict(
     fuente="yt",
@@ -55,11 +55,12 @@ LYRIA = dict(   # §C22: NADA de C418/Lena Raine (el reclamo apaga el doblaje); 
              "vacia": ("mysterious reveal, a hush, then wonder", 4),
              "cierre": ("quiet and warm, the opening motif returns and fades", 3)},
     tramos=[(["intro", "imagenes"], "Begin from silence with a lone nostalgic motif; end on a held tone."),
-            (["dificil", "panorama"], "Vast and mathematical, building to a first breakthrough; end on a held tone."),
+            (["dificil"], "Vast and mathematical, ticking digital arpeggios; end on a held tone."),
+            (["panorama"], "Investigative, building to a first breakthrough; end on a held tone."),
             (["pack"], "A tense long search with a ticking pulse that nearly gives up, then a sudden triumphant release; end on a held tone."),
             (["cuadro", "herobrine"], "Curious and artistic, then eerie and cold; end on a held tone."),
-            (["tradicion", "vacia"], "Playful running tradition, then a hushed mysterious reveal; end on a held tone."),
-            (["cierre"], "Quiet and warm, the opening motif returns and fades into silence.")])
+            (["tradicion"], "Playful running tradition, quicker plucks; end on a held tone."),
+            (["vacia", "cierre"], "A hushed mysterious reveal, then the opening motif returns warm and fades into silence.")])
 
 ESCENAS = [
     # GANCHO (la mejor animación del video, §R61): el icono pack.png de 128×128 crece hasta llenar la pantalla, se pixela en bloques
@@ -101,7 +102,7 @@ ESCENAS = [
         "The panorama had more to work with. Six wide views, clouds, and a lot of grass.",
         "From the clouds, the team found how far north or south the camera stood. From the grass colors, they worked out the biomes.",
         "Then they did something new. Instead of one computer, they launched a project called Minecraft@Home on BOINC, where anyone can lend their graphics card to science.",
-        "Two hundred thirty-one graphics cards joined in. And on July 18th, 2020, less than a day later, the panorama seed appeared.",
+        "Two hundred thirty-one graphics cards joined in. And on July 18th, 2020, less than a day later, they had the number behind the panorama.",
         "The team described it as about ninety-three days of processing, compressed into twenty-four hours.",
         "The view was standing at sixty-one, seventy-five, minus sixty-nine. A real place you can still walk to, in Beta 1.7.3.",
         "Behind the result were a handful of players. Tomlacko built a viewer that laid the panorama over the game. Earthcomputer, Cortex and Neil wrote the code that checked biomes and terrain.",
@@ -138,7 +139,7 @@ ESCENAS = [
         "Kminster ran the trees through his graphics card, about ten hours for every possible chunk position.",
         "Then the leaves were checked one by one, on five computers at once.",
         "For months, nothing. The reason? One single leaf had been read wrong.",
-        "On January 16th, 2021, Kminster found it. The world of the Herobrine screenshot, in Alpha 1.0.16.",
+        "On January 16th, 2021, Kminster finally cracked it: the world of the Herobrine screenshot, in Alpha 1.0.16.",
         "Herobrine himself was ignored during the search. [deadpan] Mobs don't depend on the seed.",
         "One viewer, Redman, summed up our first video in five words: A Herobrine that didn't exist. [short pause] Well, his world does.",
     ]},

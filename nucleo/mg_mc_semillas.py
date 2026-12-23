@@ -191,3 +191,23 @@ def pasto(cols=12, filas=6, marcados=((3, 2), (4, 2), (8, 4)), coords="X 61.48  
             pon(im, halo(tx(coords, 6, AMARILLO), 8, .85), W / 2, Y0 + filas * lado + 70, a * suave((dt - t_xy) / .35))
         return bgra(im)
     return fn
+
+
+def f3_punto(x, y, z, version="Minecraft Beta 1.7.3", dur_cuenta=1.4, esc=5, x0=24, y0=24):
+    """pantalla F3 (como MC.f3, sin tocar mg_mc) con las TRES coordenadas de un lugar real: corren de 0 a (x, y, z) desde la
+    marca 0 y se quedan quietas (sin temblor: es un punto cerca del origen)."""
+    import numpy as _np
+    from PIL import Image as _Im
+    cab = MC.tx(f"{version} (60 fps, 0 chunk updates)", esc, MC.BLANCO)
+
+    def fn(dt, dur, marcas):
+        im = MC.lienzo()
+        a = MC.env(dt, dur, .15, .3)
+        k = MC.suave((dt - MC._m(marcas, 0, 0)) / dur_cuenta)
+        lineas = [cab] + [MC.tx(f"{n}: {v * k:,.5f}", esc, MC.BLANCO) for n, v in (("x", x), ("y", y), ("z", z))]
+        p = _Im.new("RGBA", (max(l.width for l in lineas) + 24, 12 + 11 * esc * len(lineas)), (0, 0, 0, 150))
+        for i, l in enumerate(lineas):
+            p.alpha_composite(l, (12, 6 + i * 11 * esc))
+        MC.pon(im, p, x0, y0, a, centro=False)
+        return MC.bgra(im)
+    return fn

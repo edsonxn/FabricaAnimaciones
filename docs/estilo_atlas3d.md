@@ -1297,8 +1297,9 @@ por toma, cámara con `Toma.cam(t, x, z, y, dist, incl, giro)` y `Toma.alto(...)
   voxel para que `chequeo.py` vea lo que cambia dentro de la malla.
 
 ### 11.5 KIT «AIRE Y DATO GRANDE» (23-dic-2026; Ajolote, jornada) — `minecraft/capas_mc.js`, `minecraft/aire.py`, final de `nucleo/mg_mc.py`
-**⚠ AVANCE, aún no usar (23-dic): los últimos retoques de luz del Nether y del atardecer, bruma de cerca y variación por bloque están
-programados SIN ver en cuadros (se cayó el disco E: antes del render). Este aviso se quita al comprobarlos.**
+**✔ LISTO PARA USAR (23-dic, aviso para `mc-video`): revisado en cuadros de cuatro tomas de `mc_farlands` y en una prueba de 10 s
+(`videos/_kit_atlas3d/ajolote/2026-12-23_mapped_in_blocks/prueba_10s.mp4`, muda mientras falte el disco E:).** Archivos: los tres del
+título; `atlas.js` no se tocó. Nada se prende solo: las tomas viejas quedan igual.
 
 
 **Diagnóstico de los dos videos** (hojas de un cuadro cada 10 s; el canal tiene 2 videos y ~1 800 vistas, 30 % visto en Herobrine:
@@ -1325,7 +1326,7 @@ muestra chica, solo orienta), por impacto:
 import aire
 toma = aire.pon(toma, hora="dia")                        # dia · dorada · noche · nether · end
 toma = aire.pon(toma, hora=[[0, "dia"], [14, "dorada"]]) # el sol baja mientras la voz habla
-toma["capas"].append(aire.texto("NOWHERE", en=[71, 31, 62], t0=13.2, t1=15.4, tam=.42))   # en = bloques de la capa voxel; y = base
+toma["capas"].append(aire.texto("NOWHERE", en=[71, 31, 62], t0=13.2, t1=15.4, tam=.34))   # en = bloques de la capa voxel; y = base
 ```
 - Se pone sobre una toma YA escrita: no hay que hornear otra vez. Quita `cielo_mc` y hereda su `op`, `dir`, `solTam` y `pixel`.
 - `aire_mc` manda sobre `ambientacion` (luz, bruma, tinte, viñeta). Ajustes: `solK`, `rellenoK`, `bruma` (multiplicador, admite claves),
@@ -1333,6 +1334,10 @@ toma["capas"].append(aire.texto("NOWHERE", en=[71, 31, 62], t0=13.2, t1=15.4, ta
   de `hora` a noche con esos mismos valores.
 - Las nubes se apagan solas cuando la cámara sube hasta ellas (adiós a la trampa de `nubesY` de §11.3).
 - `vida_mc` va DESPUÉS de todas las capas `voxel` en la lista. Ajustes con `vida={"viento": 1, "manchas": 1, "sombraNube": .2, "agua": 1}`.
+- Ancho de `texto` ≈ letras × 6 × `tam` bloques, centrado en `en`: revisar un cuadro con la palabra ya completa (con 7 letras y .42
+  se salió la última; con .34 cabe).
+- `hora="nether"`: si asoma el mapa claro de la mesa, contrasta mucho con el cielo oscuro (T10 9 s): encuadrar sin él u oscurecerlo. Con terreno
+  de netherrack, el fondo rojo se come la silueta: poner al sujeto contra algo claro (lava, `glowstone`) o de más cerca.
 - `texto_mc`: solo ASCII; `tam` = bloques por píxel de letra; `bloque` = textura de `block/`; `giro`, `reparte`, `cae`, `brillo`, `color`, `ancla`.
 
 **Datos sobre el video** (en `efectos.py`, con el `mc()` de `mc_farlands`):

@@ -672,6 +672,8 @@ def render(n=4, solo=None):
     nf = int(TOTAL * FPS)
     lim = [round(nf * i / (n * 2)) for i in range(n * 2 + 1)]
     outs = [os.path.join(AQUI, "segmentos", "v2_%02d.mp4" % i) for i in range(n * 2)]
+    if solo and (max(solo) >= n * 2 or not all(os.path.exists(o) for o in outs)):
+        raise SystemExit("--solo: usa el mismo --n del render completo (tramos 0-%d)" % (n * 2 - 1))
     cola, vivos = list(solo or range(n * 2)), []
     while cola or vivos:
         while cola and len(vivos) < n:

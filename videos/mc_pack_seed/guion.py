@@ -34,10 +34,14 @@ SECUENCIA = dict(
     ambiente_por={},
     yt=dict(sufijo="Minecraft", min_s=40, max_min=300, alto=1080,
             evitar_canales=['Ossy Flawol', 'kwproductions4all', 'SkitlessQ', 'LowLevelNoob', 'BoxBlair', 'GrammaCrackers',
-                            'Replaying Classics', 'ducethecat', 'FurtherSecrets', 'notgracelive', 'ISAAK', 'Dultrax', 'Nexint'],
+                            'Replaying Classics', 'ducethecat', 'FurtherSecrets', 'notgracelive', 'ISAAK', 'Dultrax', 'Nexint',
+                            # 23-dic (§R71): explican la cacería con capturas, tuits, tarjetas y rótulos
+                            'SalC1 and Minecraft@Home', 'Minecraft@Home', 'SalC1', 'AntVenom', 'TheAetherGamer', 'FixLab',
+                            'Pawin Vechanon', 'toBlue49', 'BrosClanYt', 'CorruptedTree'],
             evitar_palabras=["reaction", "react", "podcast", "tier list", "news", "shorts", "#shorts", "trailer reaction",
                              "ai cine", "ai movie", "ai generated", "animation", "realistic minecraft", "100 days",
-                             "vs now", "explained", "origins", "lore"]),
+                             "vs now", "explained", "origins", "lore", "found", "discovered", "how the", "how do",
+                             "in 2 minutes", "mojang gave", "world tour"]),
 )
 
 TRANSICIONES = [("continua", 0.1)] * 40

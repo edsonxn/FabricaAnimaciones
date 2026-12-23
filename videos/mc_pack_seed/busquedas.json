@@ -1,12 +1,11 @@
 {
  "scene-001": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-002": [
-  "minecraft server list multiplayer screen",
-  "minecraft resource pack screen"
+  "minecraft beta 1.7.3 main menu no commentary",
+  "minecraft beta texture packs menu"
  ],
  "scene-003": [
   "minecraft alpha 1.2.6 gameplay no commentary",
@@ -17,31 +16,28 @@
   "minecraft alpha 1.2 gameplay no commentary"
  ],
  "scene-005": [
-  "minecraft create new world seed screen",
-  "minecraft world creation menu seed"
+  "minecraft beta 1.7.3 create new world no commentary",
+  "minecraft singleplayer create new world gameplay no commentary"
  ],
  "scene-006": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-007": [
   "minecraft beta 1.7.3 survival gameplay no commentary",
   "minecraft alpha 1.2 gameplay no commentary"
  ],
  "scene-008": [
-  "minecraft alpha 1.0.16 gameplay",
-  "herobrine seed world minecraft alpha",
-  "minecraft alpha fog hill"
+  "minecraft alpha 1.0.16 gameplay no commentary",
+  "minecraft alpha 1.2 fog hill no commentary"
  ],
  "scene-009": [
-  "skull on fire painting seed minecraft",
-  "minecraft paintings burning skull"
+  "minecraft placing paintings no commentary",
+  "minecraft alpha paintings gameplay"
  ],
  "scene-010": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-011": [
   "minecraft beta 1.8 title screen panorama",
@@ -69,17 +65,16 @@
   "minecraft alpha 1.2 gameplay no commentary"
  ],
  "scene-017": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-018": [
-  "minecraft building terrain block by block timelapse",
-  "minecraft rebuilding hill timelapse"
+  "minecraft beta 1.7.3 building no commentary",
+  "minecraft placing blocks on a hill no commentary"
  ],
  "scene-019": [
-  "minecraft building terrain block by block timelapse",
-  "minecraft rebuilding hill timelapse"
+  "minecraft beta 1.7.3 building no commentary",
+  "minecraft placing blocks on a hill no commentary"
  ],
  "scene-020": [
   "minecraft clouds moving no commentary",
@@ -94,17 +89,16 @@
   "minecraft oak forest walking no commentary"
  ],
  "scene-023": [
-  "minecraft create new world seed screen",
-  "minecraft world creation menu seed"
+  "minecraft beta 1.7.3 create new world no commentary",
+  "minecraft singleplayer create new world gameplay no commentary"
  ],
  "scene-024": [
   "minecraft beta 1.7.3 survival gameplay no commentary",
   "minecraft alpha 1.2 gameplay no commentary"
  ],
  "scene-025": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-026": [
   "minecraft beta 1.8 title screen panorama",
@@ -155,23 +149,20 @@
   "minecraft main menu panorama"
  ],
  "scene-036": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-037": [
-  "minecraft building terrain block by block timelapse",
-  "minecraft rebuilding hill timelapse"
+  "minecraft beta 1.7.3 building no commentary",
+  "minecraft placing blocks on a hill no commentary"
  ],
  "scene-038": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-039": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-040": [
   "minecraft beta dungeon spawner no commentary",
@@ -198,59 +189,52 @@
   "minecraft night sunrise timelapse"
  ],
  "scene-046": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-047": [
-  "minecraft pig grass no commentary",
-  "minecraft pigs beta"
+  "minecraft beta pigs grass no commentary",
+  "minecraft pigs walking grass no commentary"
  ],
  "scene-048": [
-  "skull on fire painting seed minecraft",
-  "minecraft paintings burning skull"
+  "minecraft placing paintings no commentary",
+  "minecraft alpha paintings gameplay"
  ],
  "scene-049": [
   "minecraft alpha 1.2.6 gameplay no commentary",
   "minecraft alpha survival no commentary"
  ],
  "scene-050": [
-  "skull on fire painting seed minecraft",
-  "minecraft paintings burning skull"
+  "minecraft placing paintings no commentary",
+  "minecraft alpha paintings gameplay"
  ],
  "scene-051": [
-  "minecraft alpha 1.0.16 gameplay",
-  "herobrine seed world minecraft alpha",
-  "minecraft alpha fog hill"
+  "minecraft alpha 1.0.16 gameplay no commentary",
+  "minecraft alpha 1.2 fog hill no commentary"
  ],
  "scene-052": [
-  "minecraft alpha 1.0.16 gameplay",
-  "herobrine seed world minecraft alpha",
-  "minecraft alpha fog hill"
+  "minecraft alpha 1.0.16 gameplay no commentary",
+  "minecraft alpha 1.2 fog hill no commentary"
  ],
  "scene-053": [
   "minecraft beta forest trees no commentary",
   "minecraft oak forest walking no commentary"
  ],
  "scene-054": [
-  "minecraft alpha 1.0.16 gameplay",
-  "herobrine seed world minecraft alpha",
-  "minecraft alpha fog hill"
+  "minecraft alpha 1.0.16 gameplay no commentary",
+  "minecraft alpha 1.2 fog hill no commentary"
  ],
  "scene-055": [
-  "minecraft alpha 1.0.16 gameplay",
-  "herobrine seed world minecraft alpha",
-  "minecraft alpha fog hill"
+  "minecraft alpha 1.0.16 gameplay no commentary",
+  "minecraft alpha 1.2 fog hill no commentary"
  ],
  "scene-056": [
-  "minecraft alpha 1.0.16 gameplay",
-  "herobrine seed world minecraft alpha",
-  "minecraft alpha fog hill"
+  "minecraft alpha 1.0.16 gameplay no commentary",
+  "minecraft alpha 1.2 fog hill no commentary"
  ],
  "scene-057": [
-  "minecraft alpha 1.0.16 gameplay",
-  "herobrine seed world minecraft alpha",
-  "minecraft alpha fog hill"
+  "minecraft alpha 1.0.16 gameplay no commentary",
+  "minecraft alpha 1.2 fog hill no commentary"
  ],
  "scene-058": [
   "minecraft beta 1.8 title screen panorama",
@@ -282,22 +266,22 @@
   "minecraft new title screen panorama"
  ],
  "scene-065": [
-  "minecraft amethyst geode no commentary"
+  "minecraft amethyst geode mining survival no commentary"
  ],
  "scene-066": [
   "minecraft beta 1.7.3 survival gameplay no commentary",
   "minecraft alpha 1.2 gameplay no commentary"
  ],
  "scene-067": [
-  "minecraft trial chamber copper bulb no commentary",
+  "minecraft 1.21 trial chamber survival no commentary",
   "minecraft trial chamber exploring no commentary"
  ],
  "scene-068": [
-  "minecraft trial chamber copper bulb no commentary",
+  "minecraft 1.21 trial chamber survival no commentary",
   "minecraft trial chamber exploring no commentary"
  ],
  "scene-069": [
-  "minecraft trial chamber copper bulb no commentary",
+  "minecraft 1.21 trial chamber survival no commentary",
   "minecraft trial chamber exploring no commentary"
  ],
  "scene-070": [
@@ -305,8 +289,8 @@
   "minecraft pale garden creaking"
  ],
  "scene-071": [
-  "minecraft bedrock edition gameplay no commentary",
-  "minecraft bedrock trees plains"
+  "minecraft bedrock edition plains survival no commentary",
+  "minecraft bedrock oak forest no commentary"
  ],
  "scene-072": [
   "minecraft village plains no commentary",
@@ -317,44 +301,44 @@
   "minecraft pillager outpost no commentary"
  ],
  "scene-074": [
-  "minecraft story mode gameplay no commentary"
+  "minecraft story mode episode 1 walkthrough no commentary",
+  "minecraft holding map item exploring no commentary"
  ],
  "scene-075": [
-  "minecraft ice cave iceberg no commentary",
-  "minecraft frozen ocean iceberg no commentary"
+  "minecraft frozen ocean iceberg no commentary",
+  "minecraft ice spikes iceberg exploring no commentary"
  ],
  "scene-076": [
-  "minecraft ice cave iceberg no commentary",
-  "minecraft frozen ocean iceberg no commentary"
+  "minecraft frozen ocean iceberg no commentary",
+  "minecraft ice spikes iceberg exploring no commentary"
  ],
  "scene-077": [
-  "minecraft ice cave iceberg no commentary",
-  "minecraft frozen ocean iceberg no commentary"
+  "minecraft frozen ocean iceberg no commentary",
+  "minecraft ice spikes iceberg exploring no commentary"
  ],
  "scene-078": [
-  "minecraft create new world seed screen",
-  "minecraft world creation menu seed"
+  "minecraft beta 1.7.3 create new world no commentary",
+  "minecraft singleplayer create new world gameplay no commentary"
  ],
  "scene-079": [
-  "minecraft create new world seed screen",
-  "minecraft world creation menu seed"
+  "minecraft beta 1.7.3 create new world no commentary",
+  "minecraft singleplayer create new world gameplay no commentary"
  ],
  "scene-080": [
-  "minecraft bedrock edition gameplay no commentary",
-  "minecraft bedrock trees plains"
+  "minecraft bedrock edition plains survival no commentary",
+  "minecraft bedrock oak forest no commentary"
  ],
  "scene-081": [
-  "minecraft bedrock edition gameplay no commentary",
-  "minecraft bedrock trees plains"
+  "minecraft bedrock edition plains survival no commentary",
+  "minecraft bedrock oak forest no commentary"
  ],
  "scene-082": [
   "minecraft bedrock savanna no commentary",
   "minecraft savanna biome no commentary"
  ],
  "scene-083": [
-  "pack.png seed minecraft beta 1.7.3",
-  "minecraft pack.png seed world",
-  "pack.png minecraft hill waterfall"
+  "minecraft beta 1.7.3 waterfall hill no commentary",
+  "minecraft beta grass hill waterfall"
  ],
  "scene-084": [
   "minecraft beta 1.7.3 survival gameplay no commentary",
@@ -365,7 +349,7 @@
   "minecraft alpha 1.2 gameplay no commentary"
  ],
  "scene-086": [
-  "minecraft create new world seed screen",
-  "minecraft world creation menu seed"
+  "minecraft beta 1.7.3 create new world no commentary",
+  "minecraft singleplayer create new world gameplay no commentary"
  ]
 }

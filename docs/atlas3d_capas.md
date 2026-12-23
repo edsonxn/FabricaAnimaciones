@@ -1326,3 +1326,26 @@ mezcla dos planos · los emotes del modelo mueven la cabeza: sumados a `ve` dan 
 **el render lo mandan las PIEZAS del escenario, no el exterior: Villa del Lago casi entera (7 859 piezas, 1,2 M de triángulos) = 1,97 s por cuadro; Ventormenta (247) 0,29; el trono (67) 0,16 → recortar lo que no se ve y juntar mallas por material ANTES de dirigir** ·
 `node --check` NO revisa módulos `.js`: copiar a `.mjs` · elegir la pose de una sombra con `siluetas.py` (sin GPU) antes de renderizar · los WMO recortados tienen puertas al vacío: cielo oscuro en interiores, `llano` afuera (`recorta_wmo.py` lista y recorta grupos) ·
 hablan solo con quijada (no hay formas de labios): mejor 3/4 que de frente, y frases ≤ 4 s por plano.
+
+### 15.1 Vestir un escenario ya hecho (23-dic-2026 · Ajolote · `nucleo/atlas3d/viste.py`)
+Abre un escenario terminado, le suma capas de cerca, medio y fondo SIN mover lo que ya estaba y lo guarda aparte. Todo se funde en una malla por textura: ~500 piezas = 30-60 mallas y ~20 mil triángulos.
+Ejemplo completo: `videos/novela_ermitano/viste_sets.py` (choza, alcaldía, plaza, camino, cementerio).
+
+| Función de `Viste` | Para qué |
+|---|---|
+| `sobre(glb, x, z, desde, giro, esc)` | apoya la pieza en lo primero que haya debajo de `desde` (repisa, mesa, piso): así nada flota |
+| `pon(glb, x, y, z, giro, esc, incl, tinte)` | a mano: cuadros, cosas colgadas |
+| `regados(glbs, n, alt, zona, semilla, …)` | maleza y hierba en manchas, nunca parejas |
+| `lejos(glbs, n, alt, r0, r1, …)` | última línea de árboles en tarjetas pintadas del propio modelo |
+| `luces([(x, y, z, giro)], w, h, color)` | ventanas encendidas a lo lejos |
+| `tarjeta(glb, …)` | foto rápida de un modelo, para armar catálogos sin GPU |
+
+- **Los modelos miran a +x:** giro 0 = al oriente, −90 = al sur (+z), 90 = al norte, 180 = al poniente. Los cuadros también.
+- **Nada crece entre la cámara y la persona:** `pasillos()` saca las líneas de TODAS las tomas del escenario y ahí no se siembra; luego `cam_aj.py tapa <glb> <tomas>` lo comprueba con 0 avisos antes de gastar GPU.
+- **El fondo claro salía de la bruma, no del cielo:** `pro.niebla.color` (y `colorNoche`) pinta el horizonte. Ocaso, noche y amanecer apagado: `CIELO` en `toma_aj.py`.
+- Lo que cuenta la historia manda: antes de vestir, lista de pistas que no se tapan (rasguños, abrigo, repisa) y de lo que cambia entre visitas.
+- **Se viste lo que VE cada cámara, no el cuarto (v2 de la choza):** la v1 llenó rincones que casi nadie ve y los planos que más se repiten salieron iguales. Orden: sumar segundos por encuadre (`cam_aj.camaras`), sacar con `rayos_aj.py <set> <toma> <s>` los puntos del muro que caen en cuadro, y vestir ahí a media altura y a los lados.
+- **Sombreritos:** `Esc.corona(x, y, z)` da los segundos que un punto queda pegado a la silueta de una cabeza en planos de cerca. Con muchas cámaras siempre sale algo: se quita lo que pasa de ~19 s y todo utensilio con punta junto a la cara.
+- **Paredes inclinadas:** un cuadro puesto en la x del zócalo se hunde en la pared más arriba; medirla a la altura del cuadro con `rayos_aj.py` y dejar ~0,3 yd.
+- **Costo medido (1080p, 24 cuadros por escena, 23-dic, v1):** choza 0,54 → 0,67 s/cuadro; plaza igual; puesto del camino 0,88 → 0,75.
+- Copiar los modelos a una carpeta local antes de producir (`wxc/`): el disco externo se desconectó a media jornada.

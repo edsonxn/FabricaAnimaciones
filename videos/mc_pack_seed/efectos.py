@@ -207,8 +207,9 @@ FX = [
     mc(TOAST("65,536 seeds", "the same world · 2 by chance", icono="block/grass_block_side.png"), "sixty-five thousand five hundred",
        ("come up by chance|fin", .6), [], "toast 65536"),
     mc(CHAT(["Clouds drift"], x=1330, abajo=200), "Clouds in Minecraft drift", ("give away a coordinate|fin", .3), [], "subtitulo nubes"),
-    mc(S.pasto(), "Even the grass betrays you", ("exactly where you're standing|fin", .6), ["rotated according", "a few blades"],
-       "pasto girado"),
+    # 23-dic: la cuadrícula S.pasto tapaba los 5 bloques de pasto de la T5 (153,7-184,9), que ya cuentan el giro → solo la coordenada, abajo
+    mc(MC.rotulo("X 61.48  Y 75  Z -68.73", "a few blades of grass give away where you stand", "item/compass_00.png", y=.90),
+       "a few blades of grass", ("exactly where you're standing|fin", .6), [], "pasto coordenada"),
     mc(TOAST("Text seed", "only 4,294,967,296 worlds", icono="item/writable_book.png"), "If the seed was typed as a word",
        ("come from text|fin", .6), [], "toast text seed"),
     # ---------------------------------------------------------------- panorama (T6: el cubo del panorama se despliega)

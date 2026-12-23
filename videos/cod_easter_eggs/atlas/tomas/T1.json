@@ -1,0 +1,234 @@
+{
+ "sol": [
+  -35,
+  55,
+  30
+ ],
+ "ambientacion": true,
+ "noche": 0.36,
+ "luz": 0.95,
+ "desenfoque": [
+  [
+   0.0,
+   7
+  ],
+  [
+   4.99,
+   7.5
+  ],
+  [
+   7.0,
+   7
+  ]
+ ],
+ "focoRango": 0.26,
+ "anclas": {
+  "letrero": [
+   0.175,
+   0.0972,
+   0.4
+  ]
+ },
+ "estrella": "«sin CUATRO jugadores no hay FINAL» → 4 velas de ritual se encienden y una sola apagada apaga las demás → principio 6",
+ "fondo": "#07080a",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 7.0,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/cod_easter_eggs/mapas/morg_city_mapa_bo3_orla.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.25,
+   "orlaReal": true,
+   "falda": "#07080a",
+   "oscuro": [
+    [
+     0.0,
+     0.16
+    ],
+    [
+     2.79,
+     0.1
+    ],
+    [
+     4.99,
+     0.17
+    ],
+    [
+     5.91,
+     0.22
+    ],
+    [
+     6.87,
+     0.45
+    ],
+    [
+     7.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "tipo": "velas_ritual",
+   "t0": 4.59,
+   "puntos": [
+    [
+     0.4042,
+     0.1444
+    ],
+    [
+     0.8417,
+     0.6922
+    ],
+    [
+     0.56,
+     0.7467
+    ],
+    [
+     0.1542,
+     0.7422
+    ]
+   ],
+   "enciende": [
+    4.99,
+    5.22,
+    5.45,
+    5.68
+   ],
+   "apaga": [
+    6.23,
+    6.28,
+    5.86,
+    6.33
+   ],
+   "enderezar": 0.9,
+   "tam": 4.2,
+   "sigiloTam": 11,
+   "color": "#ffb04a",
+   "sigilo": "#d23b2f",
+   "ancla": "vela",
+   "semilla": 23,
+   "estrella": "«sin CUATRO jugadores no hay FINAL» → 4 velas de ritual se encienden y una sola apagada apaga las demás → principio 6"
+  },
+  {
+   "tipo": "luz",
+   "u": 0.5,
+   "v": 0.55,
+   "dy": 18,
+   "color": "#ffb070",
+   "dist": 120,
+   "decae": 0.6,
+   "intensidad": [
+    [
+     0.0,
+     0
+    ],
+    [
+     4.99,
+     0
+    ],
+    [
+     5.98,
+     60
+    ],
+    [
+     5.91,
+     60
+    ],
+    [
+     7.02,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "niebla",
+   "n": 10,
+   "alto": 3.0,
+   "tam": 16,
+   "op": 0.2,
+   "color": "#1b1714",
+   "semilla": 5
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#0b0908",
+    "densidad": [
+     [
+      0.0,
+      0.004
+     ],
+     [
+      7.0,
+      0.005
+     ]
+    ]
+   },
+   "relleno": {
+    "arriba": "#b89a7a",
+    "abajo": "#0a0806",
+    "int": [
+     [
+      0.0,
+      0.3
+     ],
+     [
+      7.0,
+      0.25
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 192,
+   "incl": 66,
+   "giro": -8,
+   "fov": 24
+  },
+  {
+   "t": 3.59,
+   "u": 0.5,
+   "v": 0.51,
+   "dist": 176,
+   "incl": 63,
+   "giro": -4,
+   "fov": 24
+  },
+  {
+   "t": 4.99,
+   "u": 0.5,
+   "v": 0.52,
+   "dist": 166,
+   "incl": 58,
+   "giro": -2,
+   "fov": 24
+  },
+  {
+   "t": 5.91,
+   "u": 0.5,
+   "v": 0.55,
+   "dist": 160,
+   "incl": 56,
+   "giro": 0,
+   "fov": 24
+  },
+  {
+   "t": 7.0,
+   "u": 0.5,
+   "v": 0.535,
+   "dist": 163,
+   "incl": 60,
+   "giro": 2,
+   "fov": 24
+  }
+ ]
+}

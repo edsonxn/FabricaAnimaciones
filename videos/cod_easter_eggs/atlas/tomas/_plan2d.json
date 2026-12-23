@@ -1,0 +1,90 @@
+{
+ "T1": [
+  {
+   "tipo": "etiqueta",
+   "t0": 18.14,
+   "t1": 19.29,
+   "ancla": "letrero",
+   "titulo": "SHADOWS OF EVIL",
+   "sub": "BLACK OPS III · 2015",
+   "color": "ambar",
+   "lado": "der"
+  },
+  {
+   "tipo": "jugadores",
+   "t0": 19.34,
+   "t1": 21.900000000000002,
+   "n": 4,
+   "titulo": "JUGADORES",
+   "enciende": [
+    19.59,
+    19.82,
+    20.05,
+    20.28
+   ],
+   "apaga": [
+    20.89,
+    20.94,
+    20.52,
+    20.99
+   ],
+   "texto": "SIN 4, NO HAY FINAL"
+  },
+  {
+   "tipo": "fuente",
+   "t0": 19.34,
+   "t1": 21.400000000000002,
+   "texto": "MAPA: SHADOWS OF EVIL · BLACK OPS III"
+  }
+ ],
+ "T2": [
+  {
+   "tipo": "etiqueta",
+   "t0": 162.107,
+   "t1": 164.777,
+   "ancla": "exc",
+   "titulo": "EXCAVATION SITE",
+   "sub": "aquí se arman los cuatro",
+   "color": "ambar",
+   "lado": "arriba"
+  },
+  {
+   "tipo": "lista",
+   "t0": 162.817,
+   "t1": 171.75,
+   "y": 0.16,
+   "titulo": "BASTONES ELEMENTALES",
+   "items": [
+    [
+     "FUEGO",
+     "fuego"
+    ],
+    [
+     "HIELO",
+     "hielo2"
+    ],
+    [
+     "RAYO",
+     "rayo"
+    ],
+    [
+     "VIENTO",
+     "viento"
+    ]
+   ],
+   "entra": [
+    164.727,
+    165.527,
+    166.187,
+    167.027
+   ],
+   "marca": 167.93699999999998
+  },
+  {
+   "tipo": "fuente",
+   "t0": 158.10000000000002,
+   "t1": 171.60000000000002,
+   "texto": "MAPA: ORIGINS · BLACK OPS II"
+  }
+ ]
+}

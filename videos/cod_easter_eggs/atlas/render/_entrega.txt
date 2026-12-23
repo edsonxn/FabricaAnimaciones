@@ -1,0 +1,3 @@
+timeline: timeline.json
+T1: C:\FabricaAnimaciones\videos\cod_easter_eggs\atlas\render\T1.mp4  dur=7.00 s  global 14.60-21.60
+T2: C:\FabricaAnimaciones\videos\cod_easter_eggs\atlas\render\T2.mp4  dur=14.00 s  global 157.80-171.80

@@ -1,0 +1,922 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.411,
+  "tipo": "video",
+  "texto": "Veinticuatro días. Eso tardó la comunidad en terminar el Easter egg de Classified. Y al final, no había ningún acertijo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.411,
+  "t1": 17.93,
+  "tipo": "video",
+  "texto": "Había que llegar a la ronda ciento cincuenta, en un juego que se cerraba mucho antes. Y no es lo único.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 17.93,
+  "t1": 25.76,
+  "tipo": "video",
+  "texto": "En Shadows of Evil, sin cuatro jugadores no hay final. Revelations aguantó nueve días sin que nadie lo terminara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.76,
+  "t1": 34.409,
+  "tipo": "video",
+  "texto": "Y en Black Ops 7, el primer equipo del mundo ganó la carrera, y anuló su propia victoria. Expediente ciento cuarenta y uno:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.409,
+  "t1": 45.295,
+  "tipo": "video",
+  "texto": "veinte Easter eggs que sí se resolvieron, pero costaron días, semanas y algo de dignidad, y el veinte se esconde en la fábrica de Der Riese.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 45.295,
+  "t1": 49.618,
+  "tipo": "video",
+  "texto": "Número veinte. La trampa para moscas de Der Riese.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 49.618,
+  "t1": 60.1,
+  "tipo": "video",
+  "texto": "Con un arma mejorada en el Pack-a-Punch, le disparas a un panel escondido en un callejón, junto al laboratorio. Ocho objetos salen volando, y se esconden en tres sitios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.1,
+  "t1": 69.382,
+  "tipo": "video",
+  "texto": "Un osito de peluche con un cuchillo, en una ventana alta. Otro osito, con una botella de Juggernog. Y un mono bomba, dentro de un horno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 69.382,
+  "t1": 76.665,
+  "tipo": "video",
+  "texto": "Nada en el mapa te decía que ese panel existía. Aun así, la comunidad lo sacó en uno o dos días.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 76.665,
+  "t1": 86.357,
+  "tipo": "video",
+  "texto": "El premio en World at War fue un logro. Y te lo daban solo por empezarlo. En Black Ops 3, en The Giant, los objetos cambiaron de sitio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.357,
+  "t1": 93.07,
+  "tipo": "video",
+  "texto": "Y ahí sí pagaba: con un Annihilator. Topillo dice que el video le apareció en el baño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 93.07,
+  "t1": 100.315,
+  "tipo": "video",
+  "texto": "Topillo, era una trampa para moscas. Funcionó. En el diecinueve, la Luna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 100.315,
+  "t1": 111.673,
+  "tipo": "video",
+  "texto": "El gran plan de Richtofen, en el último mapa del primer Black Ops, pedía escoltar una bola flotante hasta una antena, y derribarla con la Wave Gun. La Wave Gun salía de la caja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 111.673,
+  "t1": 120.11,
+  "tipo": "video",
+  "texto": "Así que, antes de salvar el mundo, había que tener suerte. Y después, un Simón dice de colores, tres veces seguidas:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.11,
+  "t1": 129.652,
+  "tipo": "video",
+  "texto": "con tres colores, con cuatro, y con cinco. Aun así, cayó el mismo día del estreno, el veintitrés de agosto de dos mil once.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 129.652,
+  "t1": 137.029,
+  "tipo": "video",
+  "texto": "Y si tu equipo había hecho los Easter eggs anteriores de Black Ops, el premio eran las ocho bebidas, para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 137.029,
+  "t1": 146.089,
+  "tipo": "video",
+  "texto": "Y hablando de bebidas: Danni nos corrige la Deadshot del expediente anterior. En PC sí ayudaba: cerraba la mira y quitaba el balanceo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.089,
+  "t1": 154.325,
+  "tipo": "video",
+  "texto": "Lo que no tenía era el apuntado automático a la cabeza, y por eso costaba quinientos puntos menos. Tiene razón, Danni.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.325,
+  "t1": 160.957,
+  "tipo": "video",
+  "texto": "Corregido. Y sin esperar un parche. Número dieciocho. Origins.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 160.957,
+  "t1": 172.223,
+  "tipo": "video",
+  "texto": "Para el final había que construir los cuatro bastones elementales, fuego, hielo, rayo y viento, y mejorarlos todos. Cada bastón es una búsqueda aparte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.223,
+  "t1": 180.698,
+  "tipo": "video",
+  "texto": "Y un paso te pedía lanzar granadas de ataque aéreo fuera del mapa, y meterte dentro de un robot gigante, a pulsar un botón rojo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.698,
+  "t1": 189.405,
+  "tipo": "video",
+  "texto": "Los tres robots tienen nombre de dioses nórdicos: Freya, Odín y Thor. La comunidad lo terminó en dos días.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.405,
+  "t1": 197.48,
+  "tipo": "video",
+  "texto": "Simón se reporta desde Colombia para el Easter egg de Origins, armado con el bastón de hielo, y sin miedo a los Panzer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.48,
+  "t1": 207.93,
+  "tipo": "video",
+  "texto": "Bien elegido: el de hielo es obligatorio, y los Panzer salen desde la ronda ocho. El miedo, Simón, llega con las granadas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.93,
+  "t1": 212.881,
+  "tipo": "video",
+  "texto": "En el diecisiete, el faro del mapa Call of the Dead, en Black Ops.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 212.881,
+  "t1": 223.621,
+  "tipo": "video",
+  "texto": "Los cuatro personajes de siempre están encerrados en un cuarto oscuro. Para sacarlos: fusibles, radios que se encienden en orden, el timón del barco a las cinco en punto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.621,
+  "t1": 232.703,
+  "tipo": "video",
+  "texto": "y en el faro, un código de cuatro diales. Dos, siete, cuatro, seis. No está escrito en ninguna parte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.703,
+  "t1": 239.484,
+  "tipo": "video",
+  "texto": "Y no se puede hacer solo: el de un jugador es otro Easter egg distinto. Cayó en un día.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 239.484,
+  "t1": 247.645,
+  "tipo": "video",
+  "texto": "Y desde entonces, el zombi de George Romero, al morir, ya no suelta una Death Machine: suelta un rayo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 247.645,
+  "t1": 255.359,
+  "tipo": "video",
+  "texto": "Rescatas a cuatro leyendas de un cuarto oscuro. Y el premio es que el jefe cambie de regalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 255.359,
+  "t1": 264.181,
+  "tipo": "video",
+  "texto": "Número dieciséis. TranZit, del lado de Maxis. El Easter egg tiene dos caminos: el de Richtofen y el de Maxis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 264.181,
+  "t1": 276.144,
+  "tipo": "video",
+  "texto": "Y el de Maxis solo funciona con la electricidad del mapa apagada. Sin luz no hay bebidas. Y un paso pedía lanzar granadas EMP a cuatro farolas distintas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 276.144,
+  "t1": 281.348,
+  "tipo": "video",
+  "texto": "Las EMP solo salían de la caja. Lo resolvieron en dos días.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 281.348,
+  "t1": 292.18,
+  "tipo": "video",
+  "texto": "Pero TranZit era solo el primer tercio: el final de verdad pedía hacer TranZit, Die Rise y Buried del mismo lado. Los cuatro jugadores.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.18,
+  "t1": 300.43,
+  "tipo": "video",
+  "texto": "En la niebla, sin luz, y obedeciendo a una computadora. Así empezaba la historia de Black Ops 2.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.43,
+  "t1": 309.546,
+  "tipo": "video",
+  "texto": "En el quince, el examen de química de Infinite Warfare. Attack of the Radioactive Thing es un mapa de mil novecientos cincuenta y tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.546,
+  "t1": 319.096,
+  "tipo": "video",
+  "texto": "Uno de sus pasos te pedía mezclar el compuesto químico correcto. Las guías tuvieron que publicar una tabla con quince compuestos posibles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.096,
+  "t1": 325.932,
+  "tipo": "video",
+  "texto": "Y otro paso pedía cambiar el filtro de color de todo el mapa, al color que salía de un número escondido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 325.932,
+  "t1": 334.207,
+  "tipo": "video",
+  "texto": "El mapa salió el seis de julio de dos mil diecisiete. Tres días después ya había un video con el cangrejo gigante derrotado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.207,
+  "t1": 343.48,
+  "tipo": "video",
+  "texto": "Querías matar zombis, y terminaste haciendo la tarea de química. Número catorce. Shaolin Shuffle.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 343.48,
+  "t1": 352.607,
+  "tipo": "video",
+  "texto": "Un teléfono público del metro transmitía mensajes en código Morse. No se leían en ninguna parte: se oían, entre zombis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.607,
+  "t1": 359.098,
+  "tipo": "video",
+  "texto": "El objetivo era recuperar una pieza de la Llave del Alma, y acabar con una plaga de ratas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 359.098,
+  "t1": 366.948,
+  "tipo": "video",
+  "texto": "El mapa salió en PlayStation cuatro el dieciocho de abril de dos mil diecisiete. Dos días después, ya estaba resuelto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 366.948,
+  "t1": 375.438,
+  "tipo": "video",
+  "texto": "En Xbox y en PC salió un mes más tarde. Cuando llegó, el acertijo ya tenía solución. Treinta días de ventaja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 375.438,
+  "t1": 383.39,
+  "tipo": "video",
+  "texto": "Los de Xbox llegaron al examen con las respuestas. En el trece, Gorod Krovi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 383.39,
+  "t1": 393.87,
+  "tipo": "video",
+  "texto": "Dragones en Stalingrado, un huevo que hay que incubar, un generador que hay que alimentar, y un paso de cilindros con luces que cambian de orden en cada partida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 393.87,
+  "t1": 402.831,
+  "tipo": "video",
+  "texto": "Casi nadie resuelve los cilindros sin una página web hecha por los fans. Aun así, lo terminaron al día siguiente del estreno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 402.831,
+  "t1": 411.943,
+  "tipo": "video",
+  "texto": "Y si lo completas en menos de ciento quince minutos, te regalan todas las bebidas. Ciento quince: el número favorito de los Zombies.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 411.943,
+  "t1": 420.762,
+  "tipo": "video",
+  "texto": "El elemento ciento quince. Ahora, también en cronómetro. Número doce. Shangri-La.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.762,
+  "t1": 429.194,
+  "tipo": "video",
+  "texto": "Desde el primer paso, los cuatro jugadores tenían que pulsar cuatro diales a la vez, en el cuarto del inicio, para torcer el tiempo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.194,
+  "t1": 438.721,
+  "tipo": "video",
+  "texto": "Sin cuatro personas, imposible. Y después venían paneles en el puente, el meteorito del pasado, y la dinamita de un explorador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.721,
+  "t1": 446.353,
+  "tipo": "video",
+  "texto": "El Easter egg cuenta la historia de dos exploradores, Brock y Gary, que despertaron el eclipse por accidente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 446.353,
+  "t1": 455.277,
+  "tipo": "video",
+  "texto": "Lo sacaron en dos días. Lo difícil no era el acertijo. Era que cuatro amigos se conectaran a la misma hora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.277,
+  "t1": 462.613,
+  "tipo": "video",
+  "texto": "En el once, Die Rise. Un rascacielos en ruinas. Primer paso: los cuatro jugadores,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 462.613,
+  "t1": 472.318,
+  "tipo": "video",
+  "texto": "parados a la vez sobre cuatro anillos dorados, encima de cuatro ascensores. Y al final, golpear una torre de radio con unas nudilleras eléctricas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.318,
+  "t1": 480.118,
+  "tipo": "video",
+  "texto": "en el orden que marcan unas fichas de mahjong. Ocho fichas, en once sitios posibles. Solo en dificultad original,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 480.118,
+  "t1": 490.43,
+  "tipo": "video",
+  "texto": "y con cuatro jugadores, sí o sí. Dos días. El único Easter egg donde perder al mahjong te costaba el fin del mundo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 490.43,
+  "t1": 496.09,
+  "tipo": "video",
+  "texto": "Juanqui fue el suscriptor ochocientos cuarenta y dos, y dice que ya casi llegamos a los mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 496.09,
+  "t1": 505.4,
+  "tipo": "video",
+  "texto": "Neo, el ochocientos ochenta y cuatro, pidió salir en este video. Ya saliste, Neo. Fabián dice que pronto llegaremos a los cien mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 505.4,
+  "t1": 515.411,
+  "tipo": "video",
+  "texto": "Fabián, primero los mil. Para monetizar el expediente hacen falta mil, y cuando grabé esto íbamos en novecientos ocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.411,
+  "t1": 523.965,
+  "tipo": "video",
+  "texto": "Número diez. El Titanic de Black Ops 4. Voyage of Despair pedía encontrar símbolos y relojes por todo el barco,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 523.965,
+  "t1": 531.378,
+  "tipo": "video",
+  "texto": "y copiarlos en los diales del puente y de la popa. Otro paso: matar zombis especiales junto a unos enchufes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 531.378,
+  "t1": 542.106,
+  "tipo": "video",
+  "texto": "Solo uno por ronda. Así que había que esperar, ronda tras ronda. Y a mitad de partida, el barco se hunde, y el recorrido cambia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.106,
+  "t1": 549.54,
+  "tipo": "video",
+  "texto": "Los primeros lo terminaron en directo, cuatro días después del estreno. El Titanic de verdad se hundió en una noche.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 549.54,
+  "t1": 557.975,
+  "tipo": "video",
+  "texto": "Este tardó cuatro días. En el nueve, The Final Reich, de WWII.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 557.975,
+  "t1": 564.298,
+  "tipo": "video",
+  "texto": "El mapa tiene dos Easter eggs: el normal, y el hardcore, que se hace a la vez que el primero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 564.298,
+  "t1": 574.258,
+  "tipo": "video",
+  "texto": "El hardcore pedía construir las cuatro versiones de la pistola Tesla, poner un disco en un gramófono, y matar entre treinta y cincuenta zombis con un arma concreta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 574.258,
+  "t1": 583.643,
+  "tipo": "video",
+  "texto": "Nadie te decía cuántos. Después, una luz parpadeaba en verde. Cada racha de parpadeos era un número. El código no se leía:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 583.643,
+  "t1": 591.173,
+  "tipo": "video",
+  "texto": "se contaba. Tres días después del estreno, ya había guía. Contar parpadeos mientras te muerden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 591.173,
+  "t1": 601.146,
+  "tipo": "video",
+  "texto": "La versión hardcore del código Morse. Número ocho. Der Eisendrache, el castillo del dragón en los Alpes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 601.146,
+  "t1": 607.85,
+  "tipo": "video",
+  "texto": "Un castillo, cuatro arcos elementales, y cada arco mejorado es una búsqueda completa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 607.85,
+  "t1": 617.866,
+  "tipo": "video",
+  "texto": "El final exigía un arco mejorado por cada jugador de la partida. Con cuatro jugadores, cuatro búsquedas. Salió el dos de febrero de dos mil dieciséis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 617.866,
+  "t1": 625.582,
+  "tipo": "video",
+  "texto": "Tres días después ya había cinemática final. Y al día siguiente, alguien lo terminó solo. ¿El premio?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 625.582,
+  "t1": 637.93,
+  "tipo": "video",
+  "texto": "Richtofen manda volar la Luna. Cuatro arcos, un castillo, y la Luna en pedazos. El fin de semana más productivo de la historia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 637.93,
+  "t1": 644.087,
+  "tipo": "video",
+  "texto": "En el siete, Ascension. Tres días: el más lento del primer Black Ops.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 644.087,
+  "t1": 652.164,
+  "tipo": "video",
+  "texto": "Un paso exigía que los cuatro jugadores pulsaran cuatro interruptores al mismo tiempo, durante una ronda de monos espaciales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 652.164,
+  "t1": 663.399,
+  "tipo": "video",
+  "texto": "Mientras contaban hasta tres, los monos se llevaban las bebidas. ¿Y el premio? Gersch te daba las gracias, y te regalaba una Death Machine durante noventa segundos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 663.399,
+  "t1": 669.777,
+  "tipo": "video",
+  "texto": "Tres días de trabajo. Noventa segundos de gloria. Peter dice que la edición es decente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 669.777,
+  "t1": 677.167,
+  "tipo": "video",
+  "texto": "pero que no hace falta que hable así. Peter, esto es un expediente militar, no una fiesta. Si quieres gritos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 677.167,
+  "t1": 687.193,
+  "tipo": "video",
+  "texto": "ahí tienes la ronda de los monos. Número seis. El estreno de los Zombies en Black Ops 7, el mapa Ashes of the Damned.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.193,
+  "t1": 697.068,
+  "tipo": "video",
+  "texto": "El primer Easter egg de Black Ops 7 pedía mejorar del todo el autobús, Ol' Tessie, y el guantelete Necrofluid, y reactivar al robot Klaus.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.068,
+  "t1": 705.271,
+  "tipo": "video",
+  "texto": "Y había premio para todos: el primer equipo del mundo en terminarlo desbloqueaba un modo nuevo para todos los jugadores.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.271,
+  "t1": 714.281,
+  "tipo": "video",
+  "texto": "La carrera duró más de once horas. Y el primer equipo en llegar descubrió que un error había vuelto invisible a uno de sus compañeros:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 714.281,
+  "t1": 719.874,
+  "tipo": "video",
+  "texto": "los zombis lo ignoraban. Su respuesta fue: mi victoria no cuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 719.874,
+  "t1": 728.477,
+  "tipo": "video",
+  "texto": "Pidieron esperar a otro equipo, y Treyarch arregló el error en un parche. Once horas sin dormir, y renunciaron al primer lugar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.477,
+  "t1": 735.43,
+  "tipo": "video",
+  "texto": "En internet. Ese sí es un Easter egg difícil de encontrar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 735.43,
+  "t1": 747.065,
+  "tipo": "video",
+  "texto": "En el cinco, Buried, y el final de Black Ops 2. Cada lado pedía cuatro jugadores. Y un código en cifrado de tres en raya te daba tres carteles de los túneles,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 747.065,
+  "t1": 754.419,
+  "tipo": "video",
+  "texto": "elegidos al azar entre cinco. Pero para ver el final de la historia, los cuatro tenían que haber completado TranZit,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 754.419,
+  "t1": 763.289,
+  "tipo": "video",
+  "texto": "Die Rise y Buried, del mismo lado. Doce Easter eggs entre cuatro personas, sin que nadie cambiara de bando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.289,
+  "t1": 771.669,
+  "tipo": "video",
+  "texto": "Buried cayó en dos días. Y trece años después, en agosto de dos mil veintiséis, dos jugadores dijeron haber hecho el de cuatro,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 771.669,
+  "t1": 780.43,
+  "tipo": "video",
+  "texto": "entre dos, y sin mods. Trece años tardaron en descubrir que sobraban dos amigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 780.43,
+  "t1": 789.897,
+  "tipo": "video",
+  "texto": "Número cuatro. Blood of the Dead: la vuelta a Alcatraz. Un paso pedía encontrar un pájaro espectral que solo se ve con el escudo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 789.897,
+  "t1": 797.913,
+  "tipo": "video",
+  "texto": "en unos cuarenta sitios posibles. Cuatro veces. Otro, un mensaje en código Morse en la central eléctrica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 797.913,
+  "t1": 807.17,
+  "tipo": "video",
+  "texto": "Y el cuarto secreto del director de la prisión se abre con una cuchara, o marcando seis, seis, seis en un teclado de los túneles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 807.17,
+  "t1": 816.377,
+  "tipo": "video",
+  "texto": "Black Ops 4 salió el doce de octubre de dos mil dieciocho. Este tardó más de cinco días, y lo sacó un grupo de jugadores en directo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 816.377,
+  "t1": 822.93,
+  "tipo": "video",
+  "texto": "Escaparse de Alcatraz, otra vez. Y ahora, persiguiendo a un pájaro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 822.93,
+  "t1": 831.931,
+  "tipo": "video",
+  "texto": "En el tres, Shadows of Evil. Cuatro pecadores, y un ritual para cada uno, con su ofrenda escondida por la ciudad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 831.931,
+  "t1": 840.572,
+  "tipo": "video",
+  "texto": "La pluma del abogado cuelga de una grúa, y solo cae si la Bestia electrifica un medidor. Y al final, el Hombre Sombra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 840.572,
+  "t1": 851.254,
+  "tipo": "video",
+  "texto": "Pero el último paso solo se activa si hay cuatro jugadores en la partida. Es el único Easter egg de Black Ops 3 que no se puede terminar solo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 851.254,
+  "t1": 856.342,
+  "tipo": "video",
+  "texto": "Tardaron seis días. El más lento de la saga, hasta entonces.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 856.342,
+  "t1": 866.802,
+  "tipo": "video",
+  "texto": "Seis días. Y todo empezaba con una pluma colgada de una grúa. Número dos. Revelations, el récord.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 866.802,
+  "t1": 874.882,
+  "tipo": "video",
+  "texto": "El final de la historia original. Un paso pedía dispararles a unas lápidas con los nombres de los personajes, en el orden en que murieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 874.882,
+  "t1": 884.079,
+  "tipo": "video",
+  "texto": "Nada en el mapa te decía ese orden. Otro: matar nueve Margwas. Salió el seis de septiembre de dos mil dieciséis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 884.079,
+  "t1": 891.711,
+  "tipo": "video",
+  "texto": "Una semana después, nadie lo había terminado. Al noveno día, cayó. Y no lo hizo un equipo de cuatro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 891.711,
+  "t1": 899.113,
+  "tipo": "video",
+  "texto": "lo hicieron dos jugadores. Nueve días. El récord de la saga, durante dos años.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 899.113,
+  "t1": 908.898,
+  "tipo": "video",
+  "texto": "Favio es nuevo en los Zombies, y pregunta para cuándo la historia explicada. Favio, este es el final. Empezaste por la última página.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 908.898,
+  "t1": 920.414,
+  "tipo": "video",
+  "texto": "Y Juan Emmanuel pidió las búsquedas más largas. Esta fue la segunda. La primera duró veinticuatro días… y buscaban algo que no existía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 920.414,
+  "t1": 926.9,
+  "tipo": "video",
+  "texto": "Y el número uno. Classified. El remake de Five, el Pentágono, en Black Ops 4.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 926.9,
+  "t1": 933.412,
+  "tipo": "video",
+  "texto": "Al salir, la comunidad buscó su Easter egg, cuarto por cuarto, durante semanas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 933.412,
+  "t1": 941.938,
+  "tipo": "video",
+  "texto": "No había misión. La cinemática final salía sola, al llegar a la ronda ciento cincuenta. El problema: el juego se cerraba.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 941.938,
+  "t1": 951.151,
+  "tipo": "video",
+  "texto": "Casi todo el que lo intentaba sufría un cuelgue, y había partidas que se caían pasada la ronda sesenta. El cinco de noviembre de dos mil dieciocho,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 951.151,
+  "t1": 959.926,
+  "tipo": "video",
+  "texto": "veinticuatro días después, tres jugadores llegaron a la cinemática. Usando exploits. Rompieron el récord de Revelations.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 959.926,
+  "t1": 968.562,
+  "tipo": "video",
+  "texto": "Y los fans se enojaron: casi nadie iba a ver ese final jugando limpio. El Easter egg más difícil de los Zombies no tenía pasos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 968.562,
+  "t1": 977.026,
+  "tipo": "video",
+  "texto": "Solo había que sobrevivir… al juego. Si quieres los que todavía nadie ha resuelto, aquí tienes el expediente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 977.026,
+  "t1": 986.25,
+  "tipo": "video",
+  "texto": "Y si te suscribes, deja tu número abajo: vamos por los mil. Expediente cerrado. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

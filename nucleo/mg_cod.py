@@ -82,6 +82,15 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       (− tachado rojo, + verde) una por marca y sello NADIE LO ANUNCIÓ
   onda(audio_antes, desde, dura, ...) LO QUE SE OYE vs LO QUE CALLA: forma de onda real del audio citado que se dibuja, y la
                                       versión muda como línea plana; para citas de audio (los personajes que hablan / callan)
+  --- 22-dic-2026, cod_easter_eggs (R48):
+  dias(n, juego, titulo, record, sello) CACERÍA EN DÍAS: casillas-día que se tachan en rojo con contador «DÍA k»; la n se
+                                      pone verde y cae `sello`; `record` = bandera ámbar del récord anterior sobre su casilla
+  escuadra(obligatorios, titulo, nota) LA ESCUADRA OBLIGATORIA: 4 siluetas que se encienden una por marca, «k/4» y un
+                                      soldado SOLO tachado («SOLO: NO»)
+  rondas(meta, cuelgue, ...)          LA RONDA IMPOSIBLE: número rojo sangre que sube, se cuelga en `cuelgue` (imagen rajada +
+                                      ventana ERROR), marca 1 = reintento hasta `meta` y sello verde
+  anulado(titulo, frase, sub)         EL TROFEO QUE SE DEVUELVE: banda dorada «PRIMERO DEL MUNDO» con laurel; marca 1 = tachón
+                                      rojo, el oro se apaga a gris y se escribe la frase
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -161,6 +170,7 @@ def caja(s, estilo, tam, ancho, alto=10_000, interlinea=1.3, minimo=16, max_line
 def _cristal(w, h, M=40, alfa=.62):
     """Panel de cristal oscuro (borde difuminado) con retícula de escaneo muy tenue."""
     im = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+    alfa = max(alfa, .86)                                 # §R72 (23-dic): placa casi opaca, se lee sobre cualquier clip
     m = Image.new("L", im.size, 0)
     ImageDraw.Draw(m).rectangle((M, M, M + w, M + h), fill=int(255 * alfa))
     m = m.filter(ImageFilter.GaussianBlur(9))
@@ -4870,6 +4880,236 @@ def onda(etq_antes, etq_despues, frase=None, audio_antes=None, audio_despues=Non
         if cab > 0:
             X = x0 + (x1 - x0) * cab
             d.line([(X, ya - pist_h / 2 - 10), (X, yd + pist_h / 2 + 10)], fill=BLANCO + (240,), width=3)
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+# ================================================================== 22-dic-2026 (cod_easter_eggs): MG nuevos (R48)
+# Tres maneras nuevas de contar CUÁNTO COSTÓ un Easter egg: los días de la cacería, la escuadra obligatoria y la ronda
+# que nadie alcanzaba. Más el «primero del mundo» anulado. Ninguna inventa cifras: todo sale del guion y su fuente.
+def dias(n, juego, titulo="DÍAS HASTA RESOLVERLO", record=None, sello="RESUELTO", total=None, w=1500):
+    """CACERÍA EN DÍAS: tira de casillas-día (una por día hasta `total`, 24 por defecto o n si es mayor) que se TACHAN en rojo
+    una a una a toda prisa con el contador «DÍA k» rodando; al llegar a `n` la casilla se pone verde y cae `sello`. `record`
+    = (días, etiqueta) dibuja una bandera ámbar del récord anterior sobre su casilla («RÉCORD: 9 DÍAS»). marca 0 = empieza
+    a contar; marca 1 = sello. Para días fraccionarios (horas) usa n=1 y sub de horas en `juego`."""
+    total = max(n, total or 24)
+    fT = fuente("b", 48, "Bold Condensed")
+    fJ = fuente("mb", 34)
+    fC = fuente("b", 120, "Bold Condensed")
+    fd = fuente("mb", 26)
+    cols = 12 if total > 12 else total
+    filas = math.ceil(total / cols)
+    cel = (w - 120) / cols
+    h = 230 + filas * (cel * .78 + 14) + 60
+    base, M = _cristal(w, int(h), alfa=.9)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.5, paso=max(1.2, n * .09 + .6))
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 50, M + 56), titulo, fT, BLANCO, "lm", 255 * a)
+        _txt(d, (M + 50, M + 108), juego.upper(), fJ, AMBAR, "lm", 255 * a, track=2)
+        paso = min(.18, max(.05, (mk[1] - mk[0] - .3) / max(1, n)))
+        k = int(max(0.0, dt - mk[0]) / paso) if dt >= mk[0] else 0
+        k = min(n, k)
+        fin = dt >= mk[0] + n * paso
+        _txt(d, (M + w - 50, M + 92), f"DÍA {max(1, k) if dt >= mk[0] else 0}", fC, VERDE if fin else BLANCO, "rm", 255 * a)
+        y0 = M + 200
+        for i in range(total):
+            fx, fy = i % cols, i // cols
+            x = M + 60 + fx * cel
+            y = y0 + fy * (cel * .78 + 14)
+            caj = (x + 5, y, x + cel - 5, y + cel * .78)
+            dentro = i < k
+            if i == n - 1 and fin:
+                d.rectangle(caj, fill=VERDE + (90,), outline=VERDE + (255,), width=4)
+            elif dentro:
+                d.rectangle(caj, fill=ROJO + (60,), outline=ROJO + (230,), width=3)
+                d.line([(caj[0] + 8, caj[1] + 8), (caj[2] - 8, caj[3] - 8)], fill=ROJO + (255,), width=5)
+                d.line([(caj[2] - 8, caj[1] + 8), (caj[0] + 8, caj[3] - 8)], fill=ROJO + (255,), width=5)
+            else:
+                d.rectangle(caj, outline=(255, 255, 255, int(70 * a)), width=2)
+            _txt(d, (caj[0] + 10, caj[1] + 18), str(i + 1), fd, BLANCO if (dentro or i == n - 1 and fin) else GRIS, "lm",
+                 (255 if dentro else 150) * a)
+            if record and i == record[0] - 1:
+                xb = (caj[0] + caj[2]) / 2
+                d.polygon([(xb, caj[1] - 6), (xb - 14, caj[1] - 30), (xb + 14, caj[1] - 30)], fill=AMBAR + (int(255 * a),))
+                _txt(d, (xb, caj[1] - 48), record[1], fuente("b", 30, "Bold Condensed"), AMBAR, "mm", 255 * a)
+        im.alpha_composite(capa)
+        if fin and sello:
+            _estampa(im, sello, M + w / 2, M + h - 70, dt - max(mk[1], mk[0] + n * paso), VERDE, 54, giro=-4)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def _soldado(d, cx, cy, s, col, a, tachado=False):
+    """Silueta de soldado de Zombies (casco, hombros, arma) de alto ~2,4·s centrada en (cx, cy)."""
+    c = col + (int(a),)
+    d.ellipse((cx - .32 * s, cy - 1.15 * s, cx + .32 * s, cy - .5 * s), fill=c)                 # cabeza
+    d.chord((cx - .42 * s, cy - 1.32 * s, cx + .42 * s, cy - .72 * s), 180, 360, fill=c)       # casco
+    d.rounded_rectangle((cx - .62 * s, cy - .42 * s, cx + .62 * s, cy + .95 * s), radius=.28 * s, fill=c)   # torso
+    d.line([(cx - .9 * s, cy + .05 * s), (cx + .95 * s, cy - .35 * s)], fill=c, width=max(3, int(.16 * s)))  # arma
+    if tachado:
+        d.line([(cx - .9 * s, cy - 1.2 * s), (cx + .9 * s, cy + 1.0 * s)], fill=ROJO + (int(a),), width=max(4, int(.14 * s)))
+
+
+def escuadra(obligatorios, titulo="JUGADORES OBLIGATORIOS", nota=None, solo=True, w=1180):
+    """LA ESCUADRA OBLIGATORIA: cuatro siluetas de soldado en fila, apagadas; se encienden una por marca hasta `obligatorios`
+    (verde), las que sobran quedan grises. Contador «k/4». Si `solo`, la última marca muestra una quinta silueta SOLA y
+    tachada en rojo con «SOLO: NO SE PUEDE». `nota` = frase corta abajo («SIN CUATRO, NO HAY FINAL»)."""
+    fT = fuente("b", 48, "Bold Condensed")
+    fC = fuente("b", 110, "Bold Condensed")
+    fN = fuente("b", 40, "Bold Condensed")
+    h = 520
+    base, M = _cristal(w, h, alfa=.9)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, obligatorios + 1, t0=.5, paso=.45)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 50, M + 56), titulo, fT, BLANCO, "lm", 255 * a)
+        enc = sum(1 for k in range(obligatorios) if dt >= mk[k])
+        _txt(d, (M + w - 50, M + 80), f"{enc}/4", fC, VERDE if enc >= obligatorios else AMBAR, "rm", 255 * a)
+        s = 92
+        for k in range(4):
+            cx = M + 150 + k * 190
+            cy = M + 300
+            on = k < obligatorios and dt >= mk[k]
+            v = dt - mk[k] if on else 0
+            col = VERDE if on else GRIS
+            if on and v < .25:
+                d.ellipse((cx - 1.3 * s, cy - 1.3 * s, cx + 1.3 * s, cy + 1.3 * s), fill=VERDE + (int(70 * (1 - v / .25)),))
+            _soldado(d, cx, cy - (8 * _reb(min(1, v / .25)) if on else 0), s, col, (255 if on else 90) * a)
+        if solo and dt >= mk[obligatorios]:
+            v = dt - mk[obligatorios]
+            cx = M + w - 170
+            _soldado(d, cx, M + 300, s, BLANCO, 255 * _eo(v / .2), tachado=v > .25)
+            if v > .25:
+                _txt(d, (cx, M + 440), "SOLO: NO", fN, ROJO, "mm", 255 * _eo((v - .25) / .2))
+        if nota:
+            _txt(d, (M + 50, M + h - 40), nota, fN, HUESO, "lm", 255 * _eo(max(0.0, dt - mk[-1]) / .3))
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def rondas(meta=150, cuelgue=60, titulo="RONDA", nota_cuelgue="EL JUEGO SE CERRÓ", nota_fin="CINEMÁTICA FINAL", w=1100):
+    """LA RONDA IMPOSIBLE: número de ronda gigante en rojo sangre de Zombies que sube a toda prisa; marca 0 = arranca;
+    al pasar `cuelgue` el número se CONGELA con tirones, la imagen se raja en bandas desplazadas y sale una ventana de error
+    `nota_cuelgue`; marca 1 = reintento: la ventana se cierra y el número sigue hasta `meta`; al llegar, píldora verde
+    `nota_fin`. Barra fina abajo con las dos marcas (cuelgue en rojo, meta en verde)."""
+    fR = fuente("b", 250, "Bold Condensed")
+    fT = fuente("b", 44, "Bold Condensed")
+    fE = fuente("mb", 36)
+    fP = fuente("b", 40, "Bold Condensed")
+    h = 560
+    base, M = _cristal(w, h, alfa=.9)
+    SANGRE = (170, 14, 14)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.4, paso=2.6)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 50, M + 56), titulo, fT, BLANCO, "lm", 255 * a)
+        sube = 1.6                                      # s en llegar al cuelgue y otros tantos a la meta
+        if dt < mk[0]:
+            r = 1
+        elif dt < mk[1]:
+            r = min(cuelgue, 1 + int((cuelgue - 1) * _eo(min(1.0, (dt - mk[0]) / sube))))
+        else:
+            r = min(meta, cuelgue + int((meta - cuelgue) * _eo(min(1.0, (dt - mk[1] - .3) / sube)))) if dt > mk[1] + .3 else cuelgue
+        colgado = r == cuelgue and mk[0] + sube <= dt < mk[1] + .3
+        fin = r >= meta
+        col = VERDE if fin else SANGRE
+        _txt(d, (M + w / 2 + (6 * math.sin(dt * 90) if colgado else 0), M + 250), str(r), fR, col, "mm", 255 * a)
+        # barra de progreso con las dos marcas
+        x0, x1, yb = M + 60, M + w - 60, M + h - 70
+        d.rectangle((x0, yb - 6, x1, yb + 6), fill=(255, 255, 255, int(40 * a)))
+        d.rectangle((x0, yb - 6, x0 + (x1 - x0) * r / meta, yb + 6), fill=col + (int(230 * a),))
+        xc = x0 + (x1 - x0) * cuelgue / meta
+        d.line([(xc, yb - 22), (xc, yb + 22)], fill=ROJO + (int(255 * a),), width=4)
+        _txt(d, (xc, yb + 40), str(cuelgue), fE, ROJO, "mm", 255 * a)
+        _txt(d, (x1, yb + 40), str(meta), fE, VERDE, "rm", 255 * a)
+        im.alpha_composite(capa)
+        if colgado:                                     # imagen rajada + ventana de error
+            v = dt - (mk[0] + sube)
+            arr = np.asarray(im).copy()
+            rng = np.random.default_rng(int(dt * 12))
+            for _ in range(5):
+                y = int(rng.integers(M, M + h - 30))
+                hh = int(rng.integers(8, 30))
+                arr[y:y + hh] = np.roll(arr[y:y + hh], int(rng.integers(-40, 40)), axis=1)
+            im = Image.fromarray(arr)
+            ew, eh = 640, 150
+            ex, ey = M + (w - ew) / 2, M + 150
+            ap = 255 * _eo(v / .15)
+            capa2 = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            d2 = ImageDraw.Draw(capa2)
+            d2.rectangle((ex, ey, ex + ew, ey + eh), fill=(20, 20, 24, int(ap * .95)), outline=ROJO + (int(ap),), width=4)
+            d2.rectangle((ex, ey, ex + ew, ey + 40), fill=ROJO + (int(ap),))
+            _txt(d2, (ex + 16, ey + 20), "ERROR", fuente("mb", 28), BLANCO, "lm", ap)
+            _txt(d2, (ex + ew / 2, ey + 95), nota_cuelgue, fP, BLANCO, "mm", ap)
+            im.alpha_composite(capa2)
+        if fin:
+            _estampa(im, nota_fin, M + w / 2, M + 420, dt - (mk[1] + .3 + sube), VERDE, 46, giro=-3)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def anulado(titulo="PRIMERO DEL MUNDO", frase="«MI VICTORIA NO CUENTA»", sub=None, w=1240):
+    """EL TROFEO QUE SE DEVUELVE: banda dorada de campeonato con laurel y `titulo` que entra brillando (marca 0); marca 1 = un
+    tachón rojo la cruza, el dorado se apaga a gris y debajo se escribe `frase` a máquina en blanco; `sub` = línea ámbar
+    pequeña («EL PARCHE LLEGÓ DESPUÉS»)."""
+    fT = fuente("b", 96, "Bold Condensed")
+    fF = fuente("b", 60, "Bold Condensed")
+    fS = fuente("mb", 34)
+    h = 440
+    base, M = _cristal(w, h, alfa=.9)
+    ORO = (236, 196, 84)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.3, paso=1.6)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        v1 = dt - mk[1]
+        apaga = _eo(max(0.0, v1) / .4) if v1 > 0 else 0
+        col = tuple(int(ORO[i] * (1 - apaga) + GRIS[i] * apaga) for i in range(3))
+        cx, cy = M + w / 2, M + 150
+        ent = _eo(max(0.0, dt - mk[0]) / .35)
+        tw = _ancho(titulo, fT) + 160
+        d.rounded_rectangle((cx - tw / 2, cy - 75, cx + tw / 2, cy + 75), radius=22, fill=col + (int(60 * ent),),
+                            outline=col + (int(255 * ent),), width=5)
+        for lado in (-1, 1):                         # estrellas de campeón a los lados
+            sx, sy, R = cx + lado * (tw / 2 + 60), cy, 34 * ent
+            pts = [(sx + (R if k % 2 == 0 else R * .45) * math.cos(math.radians(-90 + k * 36)),
+                    sy + (R if k % 2 == 0 else R * .45) * math.sin(math.radians(-90 + k * 36))) for k in range(10)]
+            if R > 1:
+                d.polygon(pts, fill=col + (int(255 * ent),))
+        _txt(d, (cx, cy), titulo, fT, col, "mm", 255 * ent, track=2)
+        if 0 < dt - mk[0] < .8 and apaga == 0 and ent > .5:   # destello que barre
+            u = (dt - mk[0]) / .8
+            xs = cx - tw / 2 + tw * u
+            d.polygon([(xs - 30, cy - 75), (xs + 10, cy - 75), (xs - 20, cy + 75), (xs - 60, cy + 75)], fill=(255, 255, 255, 70))
+        if v1 > 0:
+            t = _eo(v1 / .25)
+            d.line([(cx - tw / 2 - 20, cy + 60), (cx - tw / 2 - 20 + (tw + 40) * t, cy - 60)], fill=ROJO + (255,), width=12)
+            vis = int(max(0.0, v1 - .3) * 30)
+            _txt(d, (cx, M + 320), frase[:vis], fF, BLANCO, "mm", 255)
+            if sub and v1 > .3 + len(frase) / 30 + .3:
+                _txt(d, (cx, M + 392), sub, fS, AMBAR, "mm", 255 * _eo((v1 - .6 - len(frase) / 30) / .3))
         im.alpha_composite(capa)
         return _salida(im, dt, dur)
     return fn

@@ -673,5 +673,16 @@
     "pendientes": [],
     "titulo": "Qué pasa DENTRO de la botella al volar el CORCHO",
     "fecha": "2026-12-26T20:00:00Z"
+  },
+  "jsT6GQMPlB0": {
+    "video": "cod_easter_eggs",
+    "canal": "cronicas_cod",
+    "hechas": {},
+    "archivos": {
+      "en": "miniatura/miniatura_en.jpg"
+    },
+    "pendientes": [
+      "en"
+    ]
   }
 }

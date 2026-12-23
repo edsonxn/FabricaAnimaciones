@@ -1,0 +1,75 @@
+{
+ "_tiempos": "global",
+ "T1": [
+  [
+   18.14,
+   "etiqueta SHADOWS OF EVIL"
+  ],
+  [
+   19.34,
+   "jugadores JUGADORES"
+  ],
+  [
+   19.59,
+   "jugadores enciende"
+  ],
+  [
+   19.82,
+   "jugadores enciende"
+  ],
+  [
+   20.05,
+   "jugadores enciende"
+  ],
+  [
+   20.28,
+   "jugadores enciende"
+  ],
+  [
+   20.52,
+   "jugadores apaga"
+  ],
+  [
+   20.89,
+   "jugadores apaga"
+  ],
+  [
+   20.94,
+   "jugadores apaga"
+  ],
+  [
+   20.99,
+   "jugadores apaga"
+  ]
+ ],
+ "T2": [
+  [
+   162.11,
+   "etiqueta EXCAVATION SITE"
+  ],
+  [
+   162.82,
+   "lista BASTONES ELEMENTALES"
+  ],
+  [
+   164.73,
+   "lista entra"
+  ],
+  [
+   165.53,
+   "lista entra"
+  ],
+  [
+   166.19,
+   "lista entra"
+  ],
+  [
+   167.03,
+   "lista entra"
+  ],
+  [
+   167.94,
+   "lista marca"
+  ]
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "estrella": "«en el banco, como todo el mundo» → del dibujo de Ventormenta sale un anaquel con cientos de pociones etiquetadas «para una emergencia»; la tuya ocupa su hueco → principio 1",
+ "_nota": "P8C · n.º 8 Luz de Elune · frase p8_5",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 7.4,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_premios_viaje/atlas/capas_premios.js",
+  "/videos/wow_premios_viaje/atlas/capas_campo.js",
+  "/videos/wow_premios_viaje/atlas/capas_fuego.js"
+ ],
+ "fondo": "#17100a",
+ "near": 0.03,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 4
+ },
+ "ambientacion": {
+  "sol": 1.35,
+  "relleno": 0.55,
+  "solTinte": 0.08
+ },
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.23,
+   "v": 0.43899,
+   "dist": 15,
+   "incl": 52,
+   "giro": 6,
+   "y": 0.4,
+   "sobre": 0.4
+  },
+  {
+   "t": 1.0,
+   "u": 0.196,
+   "v": 0.421,
+   "dist": 7.0,
+   "incl": 36,
+   "giro": 13,
+   "y": 1.1,
+   "sobre": 1.1
+  },
+  {
+   "t": 1.96,
+   "u": 0.203,
+   "v": 0.418,
+   "dist": 2.7,
+   "incl": 27,
+   "giro": 9,
+   "y": 1.42,
+   "sobre": 1.42
+  },
+  {
+   "t": 3.58,
+   "u": 0.226,
+   "v": 0.418,
+   "dist": 2.5,
+   "incl": 27,
+   "giro": 2,
+   "y": 1.4,
+   "sobre": 1.4
+  },
+  {
+   "t": 4.68,
+   "u": 0.2445,
+   "v": 0.41875,
+   "dist": 2.7,
+   "incl": 27,
+   "giro": 2,
+   "y": 1.45,
+   "sobre": 1.45
+  },
+  {
+   "t": 5.45,
+   "u": 0.2472,
+   "v": 0.418,
+   "dist": 2.0,
+   "incl": 27,
+   "giro": 7,
+   "y": 1.36,
+   "sobre": 1.36
+  },
+  {
+   "t": 6.06,
+   "u": 0.247,
+   "v": 0.418,
+   "dist": 2.05,
+   "incl": 27,
+   "giro": 9,
+   "y": 1.36,
+   "sobre": 1.36
+  },
+  {
+   "t": 6.86,
+   "u": 0.232,
+   "v": 0.4225,
+   "dist": 11.5,
+   "incl": 34,
+   "giro": -5,
+   "y": 1.2,
+   "sobre": 1.2
+  },
+  {
+   "t": 7.4,
+   "u": 0.23,
+   "v": 0.4225,
+   "dist": 12.6,
+   "incl": 35,
+   "giro": -5,
+   "y": 1.2,
+   "sobre": 1.2
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_premios_viaje/atlas/mapas/elwynn_4k.jpg",
+   "segs": 8,
+   "falda": "#3a2819",
+   "quema": 0.9,
+   "sat": 0.95
+  },
+  {
+   "tipo": "alacena",
+   "decorado": true,
+   "u": 0.23,
+   "v": 0.415,
+   "ancho": 12.6,
+   "filas": 5,
+   "porFila": 44,
+   "altoFila": 0.52,
+   "sube": [
+    [
+     0,
+     -3.6
+    ],
+    [
+     0.15,
+     -3.6
+    ],
+    [
+     1.15,
+     0.06
+    ],
+    [
+     1.3,
+     0
+    ],
+    [
+     7.4,
+     0
+    ]
+   ],
+   "etiqueta": [
+    "PARA UNA",
+    "EMERGENCIA"
+   ],
+   "nueva": {
+    "x": 1.72,
+    "fila": 2,
+    "t": 3.6799999999999997,
+    "dur": 1.62,
+    "desde": [
+     0.6,
+     1.55,
+     1.7
+    ]
+   },
+   "ancla": "tuya",
+   "anclaTodo": "anaquel"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.188,
+   "v": 0.421,
+   "radio": 0.012,
+   "n": 40,
+   "t0": 0.35,
+   "dur": 0.6,
+   "tam": 0.5,
+   "vel": 0.5,
+   "sube": 0.35,
+   "vida": 1.3,
+   "color": "#d9b988",
+   "trozos": 6,
+   "semilla": 0,
+   "tamTrozo": 0.035,
+   "colorTierra": "#867254"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.23,
+   "v": 0.421,
+   "radio": 0.012,
+   "n": 40,
+   "t0": 0.44999999999999996,
+   "dur": 0.6,
+   "tam": 0.5,
+   "vel": 0.5,
+   "sube": 0.35,
+   "vida": 1.3,
+   "color": "#d9b988",
+   "trozos": 6,
+   "semilla": 1,
+   "tamTrozo": 0.035,
+   "colorTierra": "#867254"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.272,
+   "v": 0.421,
+   "radio": 0.012,
+   "n": 40,
+   "t0": 0.55,
+   "dur": 0.6,
+   "tam": 0.5,
+   "vel": 0.5,
+   "sube": 0.35,
+   "vida": 1.3,
+   "color": "#d9b988",
+   "trozos": 6,
+   "semilla": 2,
+   "tamTrozo": 0.035,
+   "colorTierra": "#867254"
+  },
+  {
+   "tipo": "farol",
+   "decorado": true,
+   "u": 0.204,
+   "v": 0.43749,
+   "dy": 1.9,
+   "color": "#ffb866",
+   "int": 1.5,
+   "dist": 6.5,
+   "halo": 0.001,
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1.4,
+     1
+    ],
+    [
+     7.4,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "farol",
+   "decorado": true,
+   "u": 0.264,
+   "v": 0.43899,
+   "dy": 1.9,
+   "color": "#ffb866",
+   "int": 1.4,
+   "dist": 6.5,
+   "halo": 0.001,
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1.4,
+     1
+    ],
+    [
+     7.4,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": [
+    [
+     0,
+     0.1
+    ],
+    [
+     99,
+     0.1
+    ]
+   ],
+   "sol": [
+    [
+     0,
+     [
+      -30,
+      40,
+      34
+     ]
+    ],
+    [
+     1.6,
+     [
+      -26,
+      30,
+      34
+     ]
+    ],
+    [
+     7.4,
+     [
+      -26,
+      30,
+      34
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.6,
+     0.3
+    ],
+    "fuerza": [
+     [
+      0,
+      0
+     ],
+     [
+      7.4,
+      0
+     ]
+    ],
+    "vel": 1
+   },
+   "niebla": {
+    "densidad": [
+     [
+      0,
+      0.003
+     ],
+     [
+      7.4,
+      0.004
+     ]
+    ],
+    "base": 0.0,
+    "alto": 2.5,
+    "dia": 0.7,
+    "color": "#c9a878",
+    "rayo": "#ffd9a0",
+    "rayos": 0.6,
+    "horizonte": [
+     [
+      0,
+      0
+     ],
+     [
+      7.4,
+      0
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.6
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": [
+     [
+      0,
+      6
+     ],
+     [
+      1.8,
+      4.2
+     ],
+     [
+      5.3,
+      4.0
+     ],
+     [
+      7.4,
+      6
+     ]
+    ],
+    "foco": 1.0,
+    "sol": 0.013
+   },
+   "bloom": {
+    "k": 0.32,
+    "umbral": 0.74,
+    "abre": 0.9
+   },
+   "ao": 0.55,
+   "aoRadio": 0.22,
+   "color": {
+    "exposicion": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1.5,
+      0.94
+     ],
+     [
+      7.4,
+      0.96
+     ]
+    ],
+    "contraste": 1.08,
+    "sat": 1.0,
+    "vineta": 0.32,
+    "grano": 0.01,
+    "sombras": "#d8d0ee",
+    "luces": "#ffe4b8"
+   }
+  },
+  {
+   "tipo": "contacto"
+  }
+ ]
+}

@@ -11,8 +11,134 @@
 - Enumerar materiales/precios en voz cansa (+3 a +5): tabla en pantalla, voz con UNA cifra.
 - Manda el tema y el empaque, no la curva: Raros tiene la mejor curva desde la mitad y las menos vistas.
 
-## FÓRMULA VIGENTE — investigación del 2026-12-16 (siguiente video tras «15 TRUCOS 30-50», PllCbjC-1nM) — corregida el 16-dic tras revisión
-> Manda sobre todo lo de abajo (la del 12-dic queda como historial). Fuentes: `yt metricas cronicas_warcraft 90` (`canales/metricas/cronicas_warcraft_2026-12-16.json`), panel de estadísticas del canal (`estadisticas`, actualizado 16-dic 07:27), `ideas` sección 1 sin `--actualizar` (datos de fuera del json del 9-dic 22:24; el informe .md es del 16-dic), 13 búsquedas propias en español con la API (60 d y 3 d; ~1 450 unidades), yt-dlp de competidores (16-dic), `canales/comentarios/cronicas_warcraft.json` (147 comentarios, 26-nov a 16-dic) y noticias oficiales de Blizzard leídas hoy. Nexlev y vidIQ apagados (§R56). Sin CTR ni impresiones nuevos (solo Studio).
+## FÓRMULA VIGENTE — investigación del 2026-12-21 (video con ~50 % de Kit Atlas 3D, tras «15 REGLAS Hardcore», 84cjibR6U-w) — corregida el 21-dic tras revisión
+> Manda sobre todo lo de abajo. Fuentes: `yt metricas cronicas_warcraft 90` (`canales/metricas/cronicas_warcraft_2026-12-21.json`), `ideas --actualizar` de hoy, 102 búsquedas yt-dlp medidas con la API, vistas por día de nuestra Analytics, 144 comentarios de 21 días y noticias oficiales leídas hoy. **Sin dato:** CTR e impresiones nuevos (solo Studio), Nexlev y vidIQ (no disponibles), volumen de búsqueda de «misiones» o «recompensas».
+> **Mediana propia depurada:** 4 765 vistas (307 largos únicos con ≥ 7 días). Todos los × propios usan esta.
+> **Pedido del usuario (21-dic):** «hagamos video nuevo para warcraft con ese nuevo kit 50% que sea atlas del kit». Tema abierto. La excepción a la cuota ya está escrita en RGC §R64 punto 6 (45-55 % hasta el 90 % del video, 12-14 min). Ojo: la frase citada del usuario respalda el 50 %; los «12 a 14 minutos» constan ahí sin cita.
+
+### Lo nuestro (× = vistas ÷ 4 765, al 21-dic)
+| Video | Fecha | Vistas | × | % visto | Min | Eje |
+|---|---|---:|---:|---:|---:|---|
+| RUTA del 1 al 60, zona por zona | 23-nov | 45 288 | ×9,5 | 28 | 23,8 | progreso, contado en el mapa |
+| 30 trucos para nunca quedarte sin ORO | 20-nov | 43 759 | ×9,2 | 41 | 29,7 | oro |
+| 15 FARMEOS del 30 al 50 | 1-dic | 38 478 | ×8,1 | 31 | 25,4 | oro + tramo |
+| 20 ERRORES del 30 al 60 | 11-nov | 31 216 | ×6,6 | 40 | 25,9 | tiempo |
+| 10 cosas la primera semana | 1-nov | 25 729 | ×5,4 | 48 | 14,9 | guía corta, 10 puestos |
+| ORO al 60 (Atlas como 1.ª imagen) | 9-dic | 19 127 | ×4,0 | 33 | 27,1 | 60 + 3.er oro en 10 días |
+| 15 TRUCOS 30-50 | 16-dic | 13 680 (5 días) | sin madurar | 39 | 21,2 | tiempo |
+| 20 RAROS del 20 al 50 | 12-dic | 9 222 | ×1,9 | 44 | 24,5 | coleccionar sin premio |
+| 3 BANDAS (Atlas 25 %) | 7-dic | 5 204 | ×1,1 | 43 | 27,1 | noticia + 60 |
+| 15 REGLAS Hardcore (Atlas 23 %) | 21-dic | 2 002 (9,5 h) | sin madurar | — | 20,3 | sobrevivir |
+| *Familia «misiones», anterior a Forever:* 10 Misiones Más Ocultas | 3-feb | 15 687 | ×3,3 | 39 | 9,3 | secreto |
+| 6 Misiones de Clase que Cataclysm ELIMINÓ | 22-sep | 6 945 | ×1,5 | 57 | 7,3 | nostalgia |
+| 15 misiones más absurdas | 18-may | 4 457 | ×0,94 | — | 12,5 | curiosidad |
+| 40 misiones que nunca volverás a jugar | 25-may | 4 217 | ×0,88 | — | 33,9 | nostalgia |
+| Top 5 misiones más difíciles | 29-dic-25 | 4 195 | ×0,88 | — | 7,3 | dificultad |
+| **15 misiones que te hacían CAMINAR SIN PARAR** (tLCuGz4v65E) | 21-jul | 2 725 | **×0,57** | — | 14,6 | **misión + caminata** |
+| 20 Zonas con las MEJORES Misiones | 12-ago | 2 523 | ×0,53 | — | 22,1 | zonas |
+- **La familia «misiones» rinde flojo: mediana ×0,88 y 5 de 7 bajo ×1.** El antecedente más parecido al tema A es «CAMINAR SIN PARAR» (×0,57): misión + camino largo y casi la misma duración. Atenuante: son de Classic, ninguno es guía de Forever ni promete un premio. **Lo que se prueba es el PREMIO; «misiones» y «caminar» no se venden.**
+- **El mapa gana como FORMATO, no como TEMA:** RUTA ×9,5 vendió «subir al 60». Los lugares como curiosidad quedan bajo la mediana: 12 zonas que Cataclysm borró ×0,77, 20 zonas con mejores misiones ×0,53, 20 lugares espectaculares ×0,38, 20 zonas perturbadoras ×0,35.
+- **Atlas y curva:** a mitad de video no hunde (BANDAS: 14 tomas, ±2 pp/min frente a su alrededor). Como primera imagen sí daña (oro_60: 0,67 a los 30 s, contra 0,77-0,82 de los buenos). En Warcraft nada pasa del 25 %: **el 50 % no está medido en este canal.** En la Fábrica hay uno del 54 %: `mc_herobrine` (Mapped in Blocks, inglés, 18-dic, 1 677 vistas). Su curva (Analytics, 1 226 vistas, 3 días): 30 % visto, 0,73 a los 30 s (abre con Atlas) y, **desde el minuto 3, el Atlas pierde lo mismo que los clips (−2,6 contra −2,9 pp/min)**. Antes del minuto 3 la posición lo ensucia todo. Es otro público: orienta, no prueba.
+- **Duración:** nuestros largos de Forever con ≥ 7 días dan ×1,8 de mediana por debajo de 18 min (n = 10, dos con 6-7 vistas) y ×3,6 con 20 min o más (n = 14). Está mezclado con el lanzamiento: casi todos los cortos son anteriores al 4-nov, y el único corto ganador («10 cosas la primera semana», ×5,4) salió en la semana de estreno. **12-14 min se elige por el COSTO del Atlas, no porque rinda más.** En % visto, «10 cosas» (48 %) es el 1.º de los de Forever publicados desde noviembre; de octubre lo superan «12 objetos RAROS de Vanilla» (59 %, 14,0 min), «9 razas» (49 %, 16,2) y «10 cosas DIFÍCIL» (49 %, 15,7).
+- **Búsquedas (desde el 4-nov):** oro 2 516, clases 1 418, leveo/ruta 473, profesiones 386, secretos 301, mazmorras/bandas 222, zonas/mapa 53. Con «misión, quest, recompensa, premio, bolsa o mochila» llegaron **3 de 19 408** vistas de búsqueda (los 25 primeros términos de 30 videos; la revisión, con otra muestra, sacó 6 de 12 419). Solo mide lo que ya nos encuentra, no la demanda de YouTube. Con este tema el arranque depende de Inicio (58 % del tráfico), no de búsqueda (24 %): manda la miniatura.
+- **Día de estreno: no decide.** Del 5-nov al 19-dic (6-7 días por casilla, mezclados con estrenos), promedio: martes 10,8 mil · lunes 9,8 · miércoles 9,7 · sábado 8,9 · domingo 8,7 · jueves 7,1 · viernes 6,9. El sábado queda 18 % bajo el martes en promedio y empata en mediana (8,8 contra 8,7). El sáb 26 se sostiene por el límite de 5 días sin video, no por el día. En 2025 las vistas subieron del 24 al 31-dic (4,2 → 14,3 mil): Navidad no hunde al canal.
+
+### Lo de fuera (× sobre la mediana de SU canal)
+| Video | Canal | × | Vistas | Min | Señal |
+|---|---|---:|---:|---:|---|
+| [10 Quest Rewards Worth Going Out of Your Way For](https://youtu.be/GMXNWfgGwYI) | RampageWoW (13,6 k) | ×5,2 (×7,9 con 59 videos) | 142 mil (28-nov) | 9 | **premio que vale el desvío**; miniatura: mapa + pin |
+| [Every Free Quest Bag](https://youtu.be/wC-TqaP4HPY) | WoW Forever Insider (**655 subs**) | ×6,2 (×8 con 60 videos) | 9,7 mil (7-dic) | 10 | 7 bolsas gratis por misión; base muy chica |
+| [Don't Skip These Quest Items](https://youtu.be/BMqJZQw-gSE) | Dave The Gamer (7,9 k) | ×7,2 | 65,6 mil (8-oct, **antes del lanzamiento**) | 16 | objetos de misión; **sus secuelas por rol cayeron:** ×0,4 · ×0,8 · ×1,1 |
+| [Free 18-Slot & 16-Slot Bags](https://youtu.be/Uc7wC4mnC0Y) | Thraun Gaming (38 k) | ×1,1 | 20,3 mil (19-nov) | 9 | bolsas por misión y reputación |
+| [3 FREE Bags Most Players Never Get](https://youtu.be/sIzLpkraqIg) | KadrathReforged (11,5 k) | ×0,8 a ×2,2 según la ventana | 18 mil (11-dic) | 10,5 | **NO prueba el tema:** 10 consejos antes del 60, 3 son bolsas; con Overgear |
+| [Las Recompensas GRATIS de WoW Forever](https://youtu.be/yjR2O71otlI) | Kadrath (ES, 71,5 k) | ×1,4 | 111 mil (27-nov) | 23 | solo misiones de clase del 50 |
+| Bolsa de dormir: [TR4MUNT4N4](https://youtu.be/EQyjcZARrk0) · [Bleugwendel](https://youtu.be/ySDVIY1PNEM) | ES | ×25 · ×30 | 105 mil · 29 mil | — | un solo premio de misión; > 15 canales, quemado |
+| [All 54 Maps Compared to Classic](https://youtu.be/xMzWaSXAzYg) | 720 Zone (68 k) | ×11,7 | 1,34 M (21-oct) | 20 | mapa entero, antes/después |
+| [Everything New on the Map](https://youtu.be/GaZMQo6Dzo4) · [Who Rules What Now?](https://youtu.be/yPv1kQAKOAc) | Azeroth Mapped Out (22 k) | ×3,0 · ×5,6 | 577 mil · 1,07 M | 16 · 14 | FORMATO mapa entero, 14-16 min |
+| [Every Zone RANKED](https://youtu.be/Kb0QQZpH3c8) · [BB Smooth](https://youtu.be/Q4ul-pBkazQ) · [The Innkeeper](https://youtu.be/yB-ckiDYHww) | EN | ×10,6 · ×4,6 · ×1,4 | 481 · 55 · 20 mil | 27 · 33 · 13 | ranking de zonas; posible enfriamiento, n = 1 (Innkeeper tiene 661 subs) |
+| [¿Quién Manda en Azeroth? Las 43 Zonas](https://youtu.be/gmhlwj0mfSo) | Don Huevo (ES) | ×3,7 | 44 mil | 27 | ángulo ya hecho en español |
+- **Señal de TEMA (≥ 2 canales), modesta:** un canal de 13,6 mil subs con un éxito de 142 mil (Rampage), uno de 7,9 mil antes del lanzamiento (Dave) y uno muy chico (Insider). KadrathReforged no suma: es el canal en inglés de Kadrath y sus «FREE Rewards» son el mismo video traducido. La bolsa de dormir es UN objeto, ya quemado. Las secuelas de Dave avisan: 10 fichas de objeto sin viaje ni historia se agotan. **Español:** no se halló una lista general de un canal en español, pero las bolsas ya están contadas: Grindilow (18 casillas + 5 %, 8,0 mil), FidoJuegos87 (18 casillas, 7,2 mil) y Kadrath (misiones de clase del 50). «No se halló» = no salió en estas búsquedas.
+- **Noticias (§R49):** ninguna de ≤ 3 días sirve de gancho; al estreno ya tendrían 5-8 días. Solo como dato: beneficios de acampada que ya no se pierden y equitación gratis a paladín y brujo que no la recibieron ([18-dic](https://us.forums.blizzard.com/en/wow/t/2403040/29)).
+
+### La fórmula del cruce
+**UN VIAJE POR EL MAPA CON PREMIO: guía útil con número, donde cada parada es un lugar real, tiene nivel y termina con un objeto que el jugador se queda.**
+- Une nuestro único formato de mapa que ganó (RUTA ×9,5, avanzar por zonas) con el tema que despega fuera (premio que vale el desvío: Rampage ×5,2; señal modesta, ver arriba). Evita lo que hundió a RAROS (sin premio, ×1,9), a los «lugares» (×0,35-0,77) y a las misiones de caminar (×0,57).
+- El Atlas trabaja: el premio se gana VIAJANDO, así que la ruta, la zona que sube y el pueblo que brota son la explicación, no el adorno.
+- **Gancho:** 0-20 s de gameplay (el objeto funcionando) + promesa con cifra; primera toma Atlas a los 20-30 s con la ruta completa y las 10 paradas; reglas ≤ 10 s y dentro del puesto 1.
+- **Reparto (13 min = 780 s → ~380 s de Atlas, 49 %):** ruta general ≤ 20 s + 10 puestos de **~16 s de Atlas (ruta) → ~15 s de clip → ~16 s de Atlas (llegada y premio) → ~15 s de clip** + ~40 s de enlaces o comentarios en el mapa, en tramos cortos. Son > 20 tramos: conviene UNA escena por puesto, partida en dos por el clip. Nunca más de ~20 s seguidos sin clip. Desde el 90 % (11:42), solo clips.
+- **Kit PRO con motivo:** noche que avanza y niebla solo donde la zona lo pide (Bosque del Ocaso, Tierras de la Peste…), pueblo que brota donde se recoge la misión; una idea distinta por puesto (§R58).
+- **Cada puesto dice:** nivel, facción, dónde empieza, cuánto camino, qué te llevas y para quién NO vale. UNA cifra en voz; el resto en placa. Capítulos con el nivel.
+- **Candado:** en el `ESTADO.md` del video, la línea exacta `- atlas: 45-55 % hasta 90 % (el usuario, 2026-12-21)`; sin ella `cuota.py` frena a 30 %.
+- **Costo:** a 35-40 s de Atlas por hora de dirección, 380 s = **10-11 h como MÍNIMO** (no cuenta partir en > 20 tramos ni una animación nueva por frase, §R58) (en 22 min serían 16-19 h). El ritmo con `capas_pro.js` no está medido: medirlo tras la 1.ª toma.
+- **Duración: 12-14 min.** Cuesta ~40 % menos Atlas que 22 min y se parece a los de fuera (9-16 min). Es una decisión de costo, no de rendimiento.
+- **Estreno propuesto: sáb 26-dic 09:00 CDMX** (5 días tras Hardcore, el límite del calendario del usuario del 30-nov); tope dom 27-dic. Si solo se quiere cumplir el ciclo de 3 días, el 24-dic no da con 10-11 h de Atlas.
+
+### Evitar
+- Atlas como primera imagen; bloque de «cómo leer el mapa»; más de ~20 s seguidos de Atlas sin clip.
+- Vender «zonas», «lugares» o «mapa» en título o miniatura; la historia de una sola zona; el 60 como gancho; ORO/FARMEO hasta ~26-dic; «ERRORES» hasta enero; «SECRETOS» o «casi nadie lo sabe» sin prueba (§R46).
+- **Premios ya contados por nosotros:** Bolsa de dormir (`wow_errores_forever`, `wow_forever_experiencia`, `wow_16dic`), Búmeran de Linken, Zanahoria en un palo y misiones de clase del 50 (`wow_errores_30_60`). También los Discos de Norgannon de Uldaman (`wow_curiosidades_kalimdor`, `wow_curiosidades_reinos_este`) y Nat Pagle como maestro de pesca (`wow_oro_forever`, `wow_ruta_profesiones`). Como mucho, una línea. **La lista de Rampage no se calca:** 2 de los suyos caen aquí y 9 de nuestros 14 candidatos iniciales salían también en su video.
+- «MISIONES» o caminar como gancho del título: mediana ×0,88 en casa. Más de 4 bolsas de 10 puestos, o la bolsa de Hyjal como única promesa de la miniatura.
+- Dar por bueno un premio sin su ficha de Wowhead Forever (nivel, facción, nombre oficial en español). Lo de abajo sale de listas ajenas.
+- Una segunda RUTA 1-60: la nuestra sigue recibiendo búsquedas.
+
+### Candidatos a puesto (21-dic; nombres de Wowhead Forever es-ES / es-MX; misión, nivel y facción de Method y otras guías, SIN cerrar)
+La ficha confirma que el objeto existe y qué hace, NO que hoy se consiga por esa misión. Eso se comprueba uno por uno antes del guion.
+| Premio | Nivel mín. | Facción | Misión y lugar | Aviso |
+|---|---:|---|---|---|
+| Luz de Elune (10 s de inmunidad) | 20 | Alianza | cadena de Vallefresno que acaba con Sarilus | pareja del siguiente |
+| Faltriquera de seda de araña, 12 casillas | 23 | Horda | Más fuerte que el acero, Mulgore | bolsa |
+| Morral de expedicionario, 14 casillas | 35 | ambas | El enigma de Cortello: 4 zonas, el mejor VIAJE | bolsa |
+| Cronómetro ingenioso (+40 % de carrera, 10 s) | 35 | sin cerrar | Lo tienes crudo, Tierras Inhóspitas | la misión puede ser de ~45 |
+| Brújula de Smotts (halla cofres cercanos) | 40 | sin cerrar | sin cerrar | |
+| Luffa / Lufa (quita sangrados) | 45 | sin cerrar | sin cerrar | |
+| Pescador extremo de Nat Pagle FC-5000 | 44 | Horda | Los quijafortes, Tierras del Interior | máx. 1-2 de solo Horda |
+| Runa del Capitán guardia | 46 | Horda | Oferta de empleo: capitán de la guardia, Poblado Sañadiente | 80 Vilrama: pide grupo |
+| Saco de pellejo de demonio, 16 casillas | 45-50 | ambas | Eres Rakh'likh, demonio | ~23 misiones y grupo; bolsa |
+| Red Bag, 16 casillas (sin nombre en español) | 55 | ambas | La bolsa roja extraviada: Tanaris, Cuna del Invierno, Estepas Ardientes | Wowhead avisa «puede no estar en Forever»; varias guías la dan; bolsa |
+| Smolderweb Carrier | 55 | sin cerrar | sin cerrar | ficha no comprobada |
+| Cartera postal / Bolsón postal de Hyjal, 18 casillas, y abalorio de +5 % de velocidad | 56 | ambas (sin cerrar) | 3 misiones, Sebelia en Hyjal | la más vista; bolsa |
+- **Fuera:** Caña de pescar de hierro grande (en Classic es botín de trampas de marisco según la revisión; Rampage la da como premio: solo entra si se prueba) · Saco de pelambre descongelada (Uldaman, ya contado; una línea) · Caja de herramientas vieja (nivel 14, 12 casillas): es el 2.º paso de la cadena de la Bolsa de dormir, ya contada · Barkskin Satchel: apunta a reputación, no a misión.
+- **Para sumar bajo el nivel 40 (Alianza, 10 casillas, según Method):** Saco de armas de la Guardia Nocturna (18) · Bolsa cubierta de moco (19) · Bolsa de caza (15). Flojas y son bolsas: máximo una.
+- **Equilibrio:** ≥ 4 bajo el nivel 40 (hoy salen JUSTOS: 20, 23, 35, 35, y dos son de una sola facción), ≤ 3 del 55-56, ≤ 4 bolsas, solo Horda ≤ 2 sin pareja de la Alianza. Marcar facción y «pide grupo» en cada placa.
+- **Hueco real:** faltan ≥ 3 premios que no sean bolsa ni estén en el video de Rampage. **Si no salen 10 comprobados, se baja el número del título (8), no el listón.** Filtro §R46 por puesto: «¿se lo saltaría un jugador normal al subir?».
+
+### Comentarios (≤ 10 días al estreno: sáb 26 → del 16-dic en adelante; dom 27 → del 17-dic)
+- **Corregir EN el video, sin burla:** @edgarescalante8552 (`Ugz2x-GWBF_qWuO8to14AaABAg`, 16-dic, vale hasta el 26): farmeo n.º 4 de «ORO al 60». Los Gigantes Machacahielo SON élite 59-60, sureste de Cuna del Invierno (~58-66 / 64-74; NPC 7428 y 7429, comprobado el 21-dic); no lo avisamos. Se enseña la zona en el mapa. Si se sale el 27, este ya no entra en pantalla.
+- **Agradecer:** @ВладМуви (`UgxzVQsSa-rAw0vjkZR4AaABAg`, 18-dic, en ruso: portales de mago; verificar el consejo) · @ocatviolazcares (`UgxtrdXj3H08LM7aDt54AaABAg`, 17-dic, estancado en el 35 → parada del 35) · @Felipe.Freire.Zenteno (`UgzKvY76hW9wZLfpt9d4AaABAg`, 17-dic, volvió por Forever → pueblo que brota) · @Vycerion (`UgyNDTArT9jhstPogDl4AaABAg`, 17-dic, 15 años jugando). Reserva: @luisarellanoolivera4735 (`Ugx3B_gCXBAoTZv9UYp4AaABAg`, 17-dic; menciona la voz antigua), @polopol2023 (`UgzEtlCjNb-2lkUfNQZ4AaABAg`, 17-dic).
+- **Contraburla (una, ligera):** @cocones333 (`Ugzi_8hPjBoqbzFglQl4AaABAg`, 18-dic). Texto real: «Irte hasta una dungeon para gastar el xp azul es lo más absurdo, más fácil es ir a una zona de tu nivel»; sus motivos son esperar grupo y caminar. Es una opinión razonable: se cita tal cual, se le concede lo del grupo y la ironía cae en que aquí hay 10 caminatas, y con premio. No decir que «caminar es lo más absurdo»: no lo escribió. Si con Hardcore no llegan críticas de verdad, se queda en una (§R18).
+- **Caducan antes:** @mrckq, @italocurbelo5541 (14-dic), @joset0, @danielfranco2652 (15-dic). **Ya usados:** ver los de Hardcore y `wow_16dic`.
+- **Al usuario, sin cambiar nada solo:** 9 comentarios en 21 días sobre la voz (4 extrañan la anterior, 5 rechazan la IA).
+- Repetir `yt comentarios` antes del guion (Hardcore salió hoy) y `fab.py yt repetidos <v>` antes de `voz`.
+
+### Hipótesis siguiente
+- **Variable de este video: la PROMESA** (de «sube más rápido» a «llévate este premio»). **Aviso de lectura:** a la vez cambian el Atlas (≤ 25 % → 50 %) y la duración (20-27 → 12-14 min); un resultado bueno o malo NO se le puede atribuir solo a uno. El Atlas se juzga por dentro: pérdida por minuto en tramos Atlas contra los 90 s de alrededor.
+- **Medir a 7 días:** ≥ ×4 (≥ 19 mil) → el premio con viaje es serie (bolsas, monturas, profesiones); ≤ ×2 (≤ 9,5 mil) con curva buena → el cuello es tema/empaque. Curva: ≥ 0,77 a los 30 s y ≥ 48 % visto (el de «10 cosas», 14,9 min). Día 1: contra 4 336 de «15 TRUCOS».
+- **Atlas:** si sus tramos pierden igual o menos que los clips, se propone al usuario subir el techo de §R64; si pierden ≥ 3 pp/min más, se vuelve a 20-30 %.
+- **De la fórmula del 16-dic:** «15 TRUCOS» ≥ 20 mil el 23-dic va camino de fallar (13 680 en 5 días, 725 el último medido) · Hardcore ≥ ×4 se lee el 28-dic (arranque bajo) · A/B de Raros sin leer (Studio) · PESCA con datos, tras la pausa de oro.
+- **Competidores fijos (§R45): ✔ escritos el 21-dic** en `canales/cronicas_warcraft.json` → `ideas.competidores` (8, ids comprobados con la API): Kadrath, Jabo, Raeven, Muchamiel, Kodda, Don Huevo de Azeroth, xenulias y AlterTime.
+
+### Los temas (21-dic)
+**A. ★ 10 PREMIOS que valen el VIAJE (recomendado)**
+- **Nuestra:** RUTA ×9,5 (mapa + progreso) y «10 cosas la primera semana» ×5,4 (10 puestos, 14,9 min, semana de estreno). **En contra:** «CAMINAR SIN PARAR» ×0,57 y familia «misiones» ×0,88. **Fuera:** RampageWoW ×5,2 (142 mil; 13,6 k subs), Dave The Gamer ×7,2 (65,6 mil; 7,9 k; antes del lanzamiento), Insider ×6,2 (9,7 mil; 655 subs).
+- **Variable:** la promesa (de tiempo a premio). **Duración:** 12-14 min.
+- **Títulos:** «10 PREMIOS de WoW Forever que valen el VIAJE» (44) · «WoW Forever: 10 PREMIOS que valen el VIAJE» (42) · «10 MISIONES con el mejor PREMIO de WoW Forever» (46). Variante para el A/B de Studio: «10 MISIONES que valen el VIAJE en WoW Forever» (45), casi calco del de Rampage.
+- **Miniatura:** mapa con UNA ruta corta y el premio enorme al final, 2-4 palabras («VALE EL VIAJE»); la bolsa de 18, acompañada de otro premio, porque sola ya la contaron dos canales en español. No repetir el pergamino «1 → 60» de RUTA.
+- **Riesgos:** los antecedentes propios de misiones, casi cero búsqueda en nuestro canal (manda la miniatura), lista de premios sin cerrar y, en español, sin probar.
+
+**B. 12 zonas que CAMBIARON y qué ganas** (la que más natural hace el 50 % de Atlas)
+- **Nuestra:** RUTA ×9,5; en contra, 12 zonas que Cataclysm borró ×0,77. **Fuera:** 720 Zone ×11,7, Azeroth Mapped Out ×3,0 y ×5,6 (1,07 M).
+- **Variable:** el orden (de nivel a antes/después). **Duración:** 13-15 min. **Títulos:** «12 zonas que CAMBIARON en WoW Forever y qué ganas» (49) · «12 CAMBIOS del mapa de WoW Forever y qué ganas» (46).
+- **Riesgo:** es curiosidad si no se remata con utilidad, su pico fue el 21-oct y RUTA ya contó muchas novedades.
+
+**C. 15 zonas, de la PEOR a la MEJOR para subir**
+- **Nuestra:** RUTA ×9,5 y 20 ERRORES 30-60 ×6,6. **Fuera:** Uncas ×10,6, BB Smooth ×4,6, The Innkeeper ×1,4 (posible enfriamiento, n = 1).
+- **Variable:** el formato (de ruta a ranking). **Duración:** 14-16 min. **Títulos:** «15 zonas de WoW Forever de la PEOR a la MEJOR» (45) · «15 ZONAS de WoW Forever: dónde subir y dónde NO» (47).
+- **Riesgo (por esto se descarta):** compite con nuestra propia RUTA.
+
+**Lo que va en contra del pedido (§R05):** el Atlas no trae vistas por sí solo (RUTA hizo 45 mil sin Atlas 3D; con 25 % y tema flojo, BANDAS ×1,1). El 50 % es una apuesta sin precedente en Warcraft; el único de la Fábrica (54 %, `mc_herobrine`) no pierde más en el Atlas desde el minuto 3, pero es otro público. **Decisión (§R79):** se va con el 50 % que pidió. Si tras la 1.ª toma el ritmo no da, primero se mueve el estreno al dom 27-dic. Bajar al 35 % (~270 s, 7-8 h) SOLO si él lo acepta, cambiando entonces la línea del `ESTADO.md` por el rango nuevo: con la de 45-55 % el candado frena un 35 %, y sin ella frena por pasar de 30 %.
+
+## FÓRMULA ANTERIOR (historial) — investigación del 2026-12-16 (siguiente video tras «15 TRUCOS 30-50», PllCbjC-1nM) — corregida el 16-dic tras revisión
+> (Historial: la reemplaza la FÓRMULA VIGENTE del 21-dic.) Fuentes: `yt metricas cronicas_warcraft 90` (`canales/metricas/cronicas_warcraft_2026-12-16.json`), panel de estadísticas del canal (`estadisticas`, actualizado 16-dic 07:27), `ideas` sección 1 sin `--actualizar` (datos de fuera del json del 9-dic 22:24; el informe .md es del 16-dic), 13 búsquedas propias en español con la API (60 d y 3 d; ~1 450 unidades), yt-dlp de competidores (16-dic), `canales/comentarios/cronicas_warcraft.json` (147 comentarios, 26-nov a 16-dic) y noticias oficiales de Blizzard leídas hoy. Nexlev y vidIQ apagados (§R56). Sin CTR ni impresiones nuevos (solo Studio).
 > **Mediana propia DEPURADA:** 4 748 vistas (314 largos únicos con ≥ 7 días, panel del 16-dic). La de `ideas` (4 879, «523 largos») cuenta filas repetidas (Kungen ×3, Angwe ×2; `publicados` repite `wow_oro_60` y `wow_ruta_profesiones` y trae `fecha: None`). Los × de abajo usan 4 748. `competidores` sigue vacío en la ficha (0 de ≥ 5): ver «Hipótesis siguiente».
 > **El usuario no trajo tema** → 3 temas (§R45 paso 5, §R11). Overgear /CRONICAS/10 fue la última integración pactada (16-dic): el siguiente va SIN campaña salvo aviso nuevo.
 

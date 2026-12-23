@@ -1,0 +1,686 @@
+{
+ "_nota": "21-dic: tramos para los huecos que deja atlas/reparto.py con timeline.json. Cada uno mirado en 6 cuadros a 360p (inicio a fin) y con detección de cortes; OJO: usar «_por_frase» (frase, id, desde, hasta comprobado); rotar los «fijos» o avanzar 8 s dentro de un id sale de lo comprobado. Todo Forever, Classic Era o Hardcore, subidas desde 2019-08. gancho: gancho_0 FzA-Auh8OkA 128-142 Negolash sale del mar hacia dos jugadores (Tuercespina, Forever); gancho_1 eK06h9XuCvI 461-472 camino y acantilados del Monte Hyjal (beta de Forever); gancho_2 EIuRDx870aQ 212-224 zepelín llegando a la costa de Tuercespina (Forever); gancho_2 tqYVfMX47qE 171-183 nado hasta la isla del mar de Tanaris (Forever). p10: p10_0 gvf5MZrBAX0 286-300 sale la mascota gorgojo, con su ventana; p10_2 Jg8lgdizHDc 20-34 Desolace: huesos y recolector de carne; p10_5 HtXbX_8doiE 20-34 granja y granero de Arathi con el gorgojo; pantalla gris (jugador fantasma); p10_6 EIuRDx870aQ 514-526 varios jugadores viajando juntos en el barco de Bahía del Botín; p10_7 gvf5MZrBAX0 0-10 Amaryllis Webb en el Pantano; a los ~11 s abre el mapa. p9: p9_0 mMuv4BHh3Fo 37-50 praderas de Mulgore; p9_3 PW8sR753hqc 5.2-15 PNJ de la misión en la meseta (antes de 4,83 hay cartela); p9_5 PW8sR753hqc 45.8-55 araña junto a telarañas. Reserva: PW8sR753hqc 28-40 arañas. p8: p8_0 HMb0QhhrsoI 57-69 Luz de Elune usada en plena pelea; se lee su tooltip a los ~62 s y luego piedra de hogar (Hardcore); p8_2 9gufOEeYUZ4 30-41 camino a la cima de Sarilus; p8_4 9gufOEeYUZ4 66-79 pelea con Sarilus (NO enseña la Luz de Elune: ver reserva OgwM2uLpi7o). Reserva: OgwM2uLpi7o 120,6-128,8: la Luz de Elune usada en un duelo con su tooltip, el mejor contenido para p8_4, pero solo 8 s (corte en 120,5 y transición en ~129). QDFGXnFug4U 46-58 elemental de agua en Vallefresno. 9gufOEeYUZ4 52-65 Sarilus. p7: p7_0 BX7hjQ8IyVk 82-94 sigue en p7_1; p7_1 BX7hjQ8IyVk 82-94 Cronómetro recién recibido (en el chat) y hoja del personaje mientras lo equipa; no se ve usarlo; cartela en ~95; p7_3 BX7hjQ8IyVk 44-56 Tierras Inhóspitas: bolsa abierta y arranque de la pelea de la misión; p7_5 BX7hjQ8IyVk 58-70 Tierras Inhóspitas: pelea hasta cumplir el objetivo. p6: p6_1 xUAg06hcUGU 13-22.5 jugador ya convertido en fúrbolg ante Krolg (Vallefresno); p6_2 n-7DyfcYBbM 28-40 fúrbolg ante Krolg con la ventana de misión; p6_4 n-7DyfcYBbM 17-27 usa la vara (tooltip) y se transforma. Reserva: xUAg06hcUGU ~7-15 usa la vara (mapa abierto hasta ~6-7). p5: p5_0 NQXFZr1HU7Y 160-172 Negolash persigue al jugador por la playa; p5_1 vCHKzQob3aQ 28-39 Mok'rash: pelea y botín; p5_3 FzA-Auh8OkA 176-188 pelea con Negolash (se le ven las piernas); p5_6 FzA-Auh8OkA 233-244 Smotts: ventana para elegir premio con tooltips (corte en 232,13); p5_7 ehJsw2qCNYU 1256-1272 grupo en las Minas de la Muerte (Hardcore). LOCAL: ver _locales; p5_8 FzA-Auh8OkA 111-123 bote destrozado y la comida servida. Reserva: vCHKzQob3aQ 17-26 Mok'rash. p4: p4_2 TRGyZTscqh8 48-60 Poblado Sañadiente, el pueblo trol de la costa (Forever); p4_4 yIRW7QOjlJU 228-240 Jintha'Alor, terrazas (los abalorios no se ven); p4_4 Y38RonAm7WA 9-21 tortugas de la costa de las Tierras del Interior; p4_6 yIRW7QOjlJU 62-74 camino y escaleras con trols en las Tierras del Interior; p4_7 yIRW7QOjlJU 268-280 grupo matando trols en Jintha'Alor. Reserva: yIRW7QOjlJU 404-416 poblado con jaula, de noche. p3: p3_1 iajXOmZnV74 1-10 nado hasta los barcos Velasangre (Hardcore; corte en 10,07); p3_3 RU6O1ZFbUFc 52-64 cueva de los raptores del Marjal, en plena pelea (Forever); p3_4 jbNBNhG2jaw 27.5-37 cofre bajo el agua, entrega y mochila (antes de ~27 hay mapa); p3_6 BRCDkV_Y3Tw 94-103 costa de las Tierras del Interior y salto al agua (corte en 93,8); p3_7 BRCDkV_Y3Tw 103-115 buceo hasta el cofre y ventana de entrega. Reserva: VTsI9P9p0b0 0-12 recoge el Acertijo en el barco, 40-52 puente del Pantano y aceptar la misión. 9iLvPA2TOxg 9,5-20 el puente del Pantano. 554sqtNcSfg 5-17 misma cueva, muy oscura. p2: p2_1 tqYVfMX47qE 116-128 robot en la playa de Tanaris y su misión; p2_3 tqYVfMX47qE 229-240 llegada a Vista Eterna y entrada con Nami; p2_5 tqYVfMX47qE 298-308 subida al campamento de las Estepas Ardientes (oscuro); p2_6 tqYVfMX47qE 236.5-246 Nami en Vista Eterna; se lee «Red Bag Notes»; p2_7 tqYVfMX47qE 192.6-203.6 el jugador en forma animal por la playa, con la plataforma al fondo. Reserva: QiZobUrf928 424-436 el PNJ de la plataforma. p1: p1_0 eK06h9XuCvI 108.5-118 camino en Monte Hyjal (chat abierto); p1_3 eK06h9XuCvI 344-356 Monte Hyjal, Retiro de Malorne; p1_3 QmJtuaQVY9I 130-142 cueva de los yetis Cardo Gélido, Cuna del Invierno (Forever); p1_4 QmJtuaQVY9I 400-412 yetis muertos en el lago helado de la cueva; p1_4 eK06h9XuCvI 472-484 subida por el camino de Hyjal; p1_5 QmJtuaQVY9I 600-612 pelea con yetis (no enseña la bolsa); p1_6 8walIxedip4 200-212 gigante Frostmaul de cerca (Hardcore; franjas negras a los lados); p1_6 8walIxedip4 492-504 tres gigantes Frostmaul (mismas franjas). Reserva: eK06h9XuCvI 1298-1310 (ya usado en wow_bandas_9dic). cierre: cierre_0 EIuRDx870aQ 39-52 zepelín con jugadores saliendo de Orgrimmar; cierre_1 eK06h9XuCvI 1419-1429 camino en Monte Hyjal; cierre_2 QiZobUrf928 331-343 jinete mirando la plataforma petrolífera (imagen 21:9: franjas arriba y abajo); cierre_3 7CK_L8iFJfs 118-129 vista desde la meseta de Mulgore; cierre_4 QiZobUrf928 378-390 dentro de la plataforma (21:9). DUDAS: eK06h9XuCvI: beta de Forever y muy usado en otros videos del canal; los tramos puestos no coinciden con los de fuentes.json salvo que 108,5 empieza justo donde acaba uno de wow_bandas_9dic (100) | ehJsw2qCNYU ya salió en wow_hardcore_reglas (mismos segundos): §R28 | EIuRDx870aQ y ehJsw2qCNYU: nombres de jugadores grandes sobre la imagen (HUD) | descartados Eo1vjY6T2DM y bb8k9C5o4CU (Tierras Inhóspitas): sus etiquetas dicen «sod». SIN CLIP: gancho_0 y p5_0: la Brújula de Smotts EN USO (cofres marcados); solo hay la ventana de premio en p5_6 | p10_5: Arathi a color (el clip es del jugador fantasma) | p8_4: Luz de Elune con 9 s limpios (hay 8 s en reserva) | p7_1: el Cronómetro USADO (carrera con la velocidad activa) | p7_3: el aceite y el otro material que hay que llevar | p6: el fúrbolg fuera de Vallefresno (rjIS1RsVaGE no se pudo bajar) | p4_4: los dos abalorios y la caña de pescar -> iconos/pegatinas | p3_6: la cascada; el clip enseña la costa y el salto al agua, sin cascada visible | p2_5 y p2_7: la bolsa roja en la mochila -> icono | p1_2: forma de búho en la garganta de Cuna del Invierno (todo con rótulos, recuadro o marca «2X») | p1_3: la tabernera Sebelia | p1_4: la bolsa de 18 y el abalorio de velocidad (nUmtBkqqU7M los asoma ~4 s en el 31; no lo bajé) | p1_5: la bolsa; el clip puesto es de los yetis.",
+ "_por_frase": [
+  {
+   "frase": "gancho_0",
+   "id": "FzA-Auh8OkA",
+   "desde": 128,
+   "hasta": 142
+  },
+  {
+   "frase": "gancho_1",
+   "id": "eK06h9XuCvI",
+   "desde": 461,
+   "hasta": 472
+  },
+  {
+   "frase": "gancho_2",
+   "id": "EIuRDx870aQ",
+   "desde": 212,
+   "hasta": 224
+  },
+  {
+   "frase": "gancho_2",
+   "id": "tqYVfMX47qE",
+   "desde": 171,
+   "hasta": 183
+  },
+  {
+   "frase": "p10_0",
+   "id": "gvf5MZrBAX0",
+   "desde": 286,
+   "hasta": 300
+  },
+  {
+   "frase": "p10_2",
+   "id": "Jg8lgdizHDc",
+   "desde": 20,
+   "hasta": 34
+  },
+  {
+   "frase": "p10_5",
+   "id": "HtXbX_8doiE",
+   "desde": 20,
+   "hasta": 34
+  },
+  {
+   "frase": "p10_6",
+   "id": "EIuRDx870aQ",
+   "desde": 514,
+   "hasta": 526
+  },
+  {
+   "frase": "p10_7",
+   "id": "gvf5MZrBAX0",
+   "desde": 0,
+   "hasta": 10
+  },
+  {
+   "frase": "p9_0",
+   "id": "mMuv4BHh3Fo",
+   "desde": 37,
+   "hasta": 50
+  },
+  {
+   "frase": "p9_3",
+   "id": "PW8sR753hqc",
+   "desde": 5.2,
+   "hasta": 15
+  },
+  {
+   "frase": "p9_5",
+   "id": "PW8sR753hqc",
+   "desde": 45.8,
+   "hasta": 55
+  },
+  {
+   "frase": "p8_0",
+   "id": "HMb0QhhrsoI",
+   "desde": 57,
+   "hasta": 69
+  },
+  {
+   "frase": "p8_2",
+   "id": "9gufOEeYUZ4",
+   "desde": 30,
+   "hasta": 41
+  },
+  {
+   "frase": "p8_4",
+   "id": "9gufOEeYUZ4",
+   "desde": 66,
+   "hasta": 79
+  },
+  {
+   "frase": "p7_0",
+   "id": "BX7hjQ8IyVk",
+   "desde": 82,
+   "hasta": 94
+  },
+  {
+   "frase": "p7_1",
+   "id": "BX7hjQ8IyVk",
+   "desde": 82,
+   "hasta": 94
+  },
+  {
+   "frase": "p7_3",
+   "id": "BX7hjQ8IyVk",
+   "desde": 44,
+   "hasta": 56
+  },
+  {
+   "frase": "p7_5",
+   "id": "BX7hjQ8IyVk",
+   "desde": 58,
+   "hasta": 70
+  },
+  {
+   "frase": "p6_1",
+   "id": "xUAg06hcUGU",
+   "desde": 13,
+   "hasta": 22.5
+  },
+  {
+   "frase": "p6_2",
+   "id": "n-7DyfcYBbM",
+   "desde": 28,
+   "hasta": 40
+  },
+  {
+   "frase": "p6_4",
+   "id": "n-7DyfcYBbM",
+   "desde": 17,
+   "hasta": 27
+  },
+  {
+   "frase": "p5_0",
+   "id": "NQXFZr1HU7Y",
+   "desde": 160,
+   "hasta": 172
+  },
+  {
+   "frase": "p5_1",
+   "id": "vCHKzQob3aQ",
+   "desde": 28,
+   "hasta": 39
+  },
+  {
+   "frase": "p5_3",
+   "id": "FzA-Auh8OkA",
+   "desde": 176,
+   "hasta": 188
+  },
+  {
+   "frase": "p5_6",
+   "id": "FzA-Auh8OkA",
+   "desde": 233,
+   "hasta": 244
+  },
+  {
+   "frase": "p5_7",
+   "id": "ehJsw2qCNYU",
+   "desde": 1256,
+   "hasta": 1272
+  },
+  {
+   "frase": "p5_8",
+   "id": "FzA-Auh8OkA",
+   "desde": 111,
+   "hasta": 123
+  },
+  {
+   "frase": "p4_2",
+   "id": "TRGyZTscqh8",
+   "desde": 48,
+   "hasta": 60
+  },
+  {
+   "frase": "p4_4",
+   "id": "yIRW7QOjlJU",
+   "desde": 228,
+   "hasta": 240
+  },
+  {
+   "frase": "p4_4",
+   "id": "Y38RonAm7WA",
+   "desde": 9,
+   "hasta": 21
+  },
+  {
+   "frase": "p4_6",
+   "id": "yIRW7QOjlJU",
+   "desde": 62,
+   "hasta": 74
+  },
+  {
+   "frase": "p4_7",
+   "id": "yIRW7QOjlJU",
+   "desde": 268,
+   "hasta": 280
+  },
+  {
+   "frase": "p3_1",
+   "id": "iajXOmZnV74",
+   "desde": 1,
+   "hasta": 10
+  },
+  {
+   "frase": "p3_3",
+   "id": "RU6O1ZFbUFc",
+   "desde": 52,
+   "hasta": 64
+  },
+  {
+   "frase": "p3_4",
+   "id": "jbNBNhG2jaw",
+   "desde": 27.5,
+   "hasta": 37
+  },
+  {
+   "frase": "p3_6",
+   "id": "BRCDkV_Y3Tw",
+   "desde": 94,
+   "hasta": 103
+  },
+  {
+   "frase": "p3_7",
+   "id": "BRCDkV_Y3Tw",
+   "desde": 103,
+   "hasta": 115
+  },
+  {
+   "frase": "p2_1",
+   "id": "tqYVfMX47qE",
+   "desde": 116,
+   "hasta": 128
+  },
+  {
+   "frase": "p2_3",
+   "id": "tqYVfMX47qE",
+   "desde": 229,
+   "hasta": 240
+  },
+  {
+   "frase": "p2_5",
+   "id": "tqYVfMX47qE",
+   "desde": 298,
+   "hasta": 308
+  },
+  {
+   "frase": "p2_6",
+   "id": "tqYVfMX47qE",
+   "desde": 236.5,
+   "hasta": 246
+  },
+  {
+   "frase": "p2_7",
+   "id": "tqYVfMX47qE",
+   "desde": 192.6,
+   "hasta": 203.6
+  },
+  {
+   "frase": "p1_0",
+   "id": "eK06h9XuCvI",
+   "desde": 108.5,
+   "hasta": 118
+  },
+  {
+   "frase": "p1_3",
+   "id": "eK06h9XuCvI",
+   "desde": 344,
+   "hasta": 356
+  },
+  {
+   "frase": "p1_3",
+   "id": "QmJtuaQVY9I",
+   "desde": 130,
+   "hasta": 142
+  },
+  {
+   "frase": "p1_4",
+   "id": "QmJtuaQVY9I",
+   "desde": 400,
+   "hasta": 412
+  },
+  {
+   "frase": "p1_4",
+   "id": "eK06h9XuCvI",
+   "desde": 472,
+   "hasta": 484
+  },
+  {
+   "frase": "p1_5",
+   "id": "QmJtuaQVY9I",
+   "desde": 600,
+   "hasta": 612
+  },
+  {
+   "frase": "p1_6",
+   "id": "8walIxedip4",
+   "desde": 200,
+   "hasta": 212
+  },
+  {
+   "frase": "p1_6",
+   "id": "8walIxedip4",
+   "desde": 492,
+   "hasta": 504
+  },
+  {
+   "frase": "cierre_0",
+   "id": "EIuRDx870aQ",
+   "desde": 39,
+   "hasta": 52
+  },
+  {
+   "frase": "cierre_1",
+   "id": "eK06h9XuCvI",
+   "desde": 1419,
+   "hasta": 1429
+  },
+  {
+   "frase": "cierre_2",
+   "id": "QiZobUrf928",
+   "desde": 331,
+   "hasta": 343
+  },
+  {
+   "frase": "cierre_3",
+   "id": "7CK_L8iFJfs",
+   "desde": 118,
+   "hasta": 129
+  },
+  {
+   "frase": "cierre_4",
+   "id": "QiZobUrf928",
+   "desde": 378,
+   "hasta": 390
+  }
+ ],
+ "_locales": [
+  {
+   "frase": "p5_7",
+   "archivo": "videos/wow_hardcore_reglas/medios/scene-041.mp4",
+   "dura": 11.1,
+   "que": "Minas de la Muerte con grupo; mismo tramo que ehJsw2qCNYU 1264"
+  },
+  {
+   "frase": "p8_2",
+   "archivo": "videos/wow_hardcore_reglas/medios/scene-024.mp4",
+   "dura": 9.7,
+   "que": "Los Baldíos cerca del Cruce (8b5t3lyklIo 22); los primeros ~2 s llevan un aviso de addon en grande"
+  }
+ ],
+ "_sin_clip": [
+  "gancho_0 y p5_0: la Brújula de Smotts EN USO (cofres marcados); solo hay la ventana de premio en p5_6",
+  "p10_5: Arathi a color (el clip es del jugador fantasma)",
+  "p8_4: Luz de Elune con 9 s limpios (hay 8 s en reserva)",
+  "p7_1: el Cronómetro USADO (carrera con la velocidad activa)",
+  "p7_3: el aceite y el otro material que hay que llevar",
+  "p6: el fúrbolg fuera de Vallefresno (rjIS1RsVaGE no se pudo bajar)",
+  "p4_4: los dos abalorios y la caña de pescar -> iconos/pegatinas",
+  "p3_6: la cascada; el clip enseña la costa y el salto al agua, sin cascada visible",
+  "p2_5 y p2_7: la bolsa roja en la mochila -> icono",
+  "p1_2: forma de búho en la garganta de Cuna del Invierno (todo con rótulos, recuadro o marca «2X»)",
+  "p1_3: la tabernera Sebelia",
+  "p1_4: la bolsa de 18 y el abalorio de velocidad (nUmtBkqqU7M los asoma ~4 s en el 31; no lo bajé)",
+  "p1_5: la bolsa; el clip puesto es de los yetis"
+ ],
+ "gancho": {
+  "fijos": [
+   [
+    "FzA-Auh8OkA",
+    128
+   ],
+   [
+    "eK06h9XuCvI",
+    461
+   ],
+   [
+    "EIuRDx870aQ",
+    212
+   ],
+   [
+    "tqYVfMX47qE",
+    171
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Smotts Compass treasure",
+   "WoW Forever Mount Hyjal exploring no commentary"
+  ]
+ },
+ "p10": {
+  "fijos": [
+   [
+    "gvf5MZrBAX0",
+    286
+   ],
+   [
+    "Jg8lgdizHDc",
+    20
+   ],
+   [
+    "HtXbX_8doiE",
+    20
+   ],
+   [
+    "EIuRDx870aQ",
+    514
+   ],
+   [
+    "gvf5MZrBAX0",
+    0
+   ]
+  ],
+  "buscar": [
+   "WoW Forever My Little Friends quest Amaryllis Webb",
+   "WoW Forever Arathi Highlands questing"
+  ]
+ },
+ "p9": {
+  "fijos": [
+   [
+    "mMuv4BHh3Fo",
+    37
+   ],
+   [
+    "PW8sR753hqc",
+    5.2
+   ],
+   [
+    "PW8sR753hqc",
+    45.8
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Spidersilk Pouch quest",
+   "WoW Forever Mulgore Skywatcher Plateau"
+  ]
+ },
+ "p8": {
+  "fijos": [
+   [
+    "HMb0QhhrsoI",
+    57
+   ],
+   [
+    "9gufOEeYUZ4",
+    30
+   ],
+   [
+    "9gufOEeYUZ4",
+    66
+   ]
+  ],
+  "buscar": [
+   "Light of Elune WoW Classic Hardcore",
+   "WoW Forever Sarilus Foulborne quest"
+  ]
+ },
+ "p7": {
+  "fijos": [
+   [
+    "BX7hjQ8IyVk",
+    82
+   ],
+   [
+    "BX7hjQ8IyVk",
+    44
+   ],
+   [
+    "BX7hjQ8IyVk",
+    58
+   ]
+  ],
+  "buscar": [
+   "Nifty Stopwatch WoW Forever",
+   "Nifty Stopwatch classic use speed"
+  ]
+ },
+ "p6": {
+  "fijos": [
+   [
+    "xUAg06hcUGU",
+    13
+   ],
+   [
+    "n-7DyfcYBbM",
+    28
+   ],
+   [
+    "n-7DyfcYBbM",
+    17
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Dartol's Rod furbolg quest",
+   "Dartol's Rod of Transformation classic"
+  ]
+ },
+ "p5": {
+  "fijos": [
+   [
+    "NQXFZr1HU7Y",
+    160
+   ],
+   [
+    "vCHKzQob3aQ",
+    28
+   ],
+   [
+    "FzA-Auh8OkA",
+    176
+   ],
+   [
+    "FzA-Auh8OkA",
+    233
+   ],
+   [
+    "ehJsw2qCNYU",
+    1256
+   ],
+   [
+    "FzA-Auh8OkA",
+    111
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Negolash Smotts quest",
+   "WoW Forever Mok'rash Stranglethorn"
+  ]
+ },
+ "p4": {
+  "fijos": [
+   [
+    "TRGyZTscqh8",
+    48
+   ],
+   [
+    "yIRW7QOjlJU",
+    228
+   ],
+   [
+    "Y38RonAm7WA",
+    9
+   ],
+   [
+    "yIRW7QOjlJU",
+    62
+   ],
+   [
+    "yIRW7QOjlJU",
+    268
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Jintha'Alor Revantusk quest",
+   "WoW Classic Revantusk Village Hinterlands"
+  ]
+ },
+ "p3": {
+  "fijos": [
+   [
+    "iajXOmZnV74",
+    1
+   ],
+   [
+    "RU6O1ZFbUFc",
+    52
+   ],
+   [
+    "jbNBNhG2jaw",
+    27.5
+   ],
+   [
+    "BRCDkV_Y3Tw",
+    94
+   ],
+   [
+    "BRCDkV_Y3Tw",
+    103
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Cortello's Riddle",
+   "Cortello's Riddle classic Hinterlands treasure"
+  ]
+ },
+ "p2": {
+  "fijos": [
+   [
+    "tqYVfMX47qE",
+    116
+   ],
+   [
+    "tqYVfMX47qE",
+    229
+   ],
+   [
+    "tqYVfMX47qE",
+    298
+   ],
+   [
+    "tqYVfMX47qE",
+    236.5
+   ],
+   [
+    "tqYVfMX47qE",
+    192.6
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Red Bag quest oil rig Tanaris",
+   "WoW Forever Everlook Nami"
+  ]
+ },
+ "p1": {
+  "fijos": [
+   [
+    "eK06h9XuCvI",
+    108.5
+   ],
+   [
+    "eK06h9XuCvI",
+    344
+   ],
+   [
+    "QmJtuaQVY9I",
+    130
+   ],
+   [
+    "QmJtuaQVY9I",
+    400
+   ],
+   [
+    "eK06h9XuCvI",
+    472
+   ],
+   [
+    "QmJtuaQVY9I",
+    600
+   ],
+   [
+    "8walIxedip4",
+    200
+   ],
+   [
+    "8walIxedip4",
+    492
+   ]
+  ],
+  "buscar": [
+   "WoW Forever Hyjal Postal Satchel",
+   "WoW Classic Frostmaul giants Winterspring"
+  ]
+ },
+ "cierre": {
+  "fijos": [
+   [
+    "EIuRDx870aQ",
+    39
+   ],
+   [
+    "eK06h9XuCvI",
+    1419
+   ],
+   [
+    "QiZobUrf928",
+    331
+   ],
+   [
+    "7CK_L8iFJfs",
+    118
+   ],
+   [
+    "QiZobUrf928",
+    378
+   ]
+  ],
+  "buscar": [
+   "WoW Forever zeppelin travel no commentary",
+   "WoW Forever exploring no commentary"
+  ]
+ }
+}

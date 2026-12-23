@@ -1,0 +1,496 @@
+{
+ "estrella": "«catorce zonas, dos continentes» → una aguja cose el viaje entero con un solo hilo y sella con lacre cada parada; «una muerta»: el sobre de luto se abre y sale luz de fantasma → principio 1",
+ "_nota": "G · gancho · frases gancho_3 y gancho_4",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 16.54,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_premios_viaje/atlas/capas_premios.js",
+  "/videos/wow_premios_viaje/atlas/capas_correo.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 5,
+ "sombra": {
+  "min": 6
+ },
+ "ambientacion": {
+  "sol": 1.55,
+  "relleno": 0.72,
+  "solTinte": 0.06
+ },
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.785,
+   "v": 0.665,
+   "dist": 27,
+   "incl": 50,
+   "giro": 10
+  },
+  {
+   "t": 1.25,
+   "u": 0.775,
+   "v": 0.555,
+   "dist": 38,
+   "incl": 52,
+   "giro": 6
+  },
+  {
+   "t": 2.5,
+   "u": 0.52,
+   "v": 0.48,
+   "dist": 78,
+   "incl": 60,
+   "giro": 0
+  },
+  {
+   "t": 4.2,
+   "u": 0.5,
+   "v": 0.455,
+   "dist": 88,
+   "incl": 64,
+   "giro": -1
+  },
+  {
+   "t": 5.6,
+   "u": 0.43,
+   "v": 0.42,
+   "dist": 72,
+   "incl": 62,
+   "giro": -3
+  },
+  {
+   "t": 6.98,
+   "u": 0.24300000000000002,
+   "v": 0.349,
+   "dist": 15.5,
+   "incl": 50,
+   "giro": -7
+  },
+  {
+   "t": 8.2,
+   "u": 0.24300000000000002,
+   "v": 0.353,
+   "dist": 14.4,
+   "incl": 50,
+   "giro": -5
+  },
+  {
+   "t": 9.35,
+   "u": 0.256,
+   "v": 0.512,
+   "dist": 12.6,
+   "incl": 54,
+   "giro": 3
+  },
+  {
+   "t": 12.9,
+   "u": 0.254,
+   "v": 0.514,
+   "dist": 11.6,
+   "incl": 55,
+   "giro": 6
+  },
+  {
+   "t": 13.75,
+   "u": 0.52,
+   "v": 0.6,
+   "dist": 40,
+   "incl": 56,
+   "giro": 0
+  },
+  {
+   "t": 14.75,
+   "u": 0.8005,
+   "v": 0.7280000000000001,
+   "dist": 12.6,
+   "incl": 47,
+   "giro": -7
+  },
+  {
+   "t": 16.54,
+   "u": 0.8005,
+   "v": 0.7270000000000001,
+   "dist": 10.4,
+   "incl": 43,
+   "giro": -10
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/mundo/azeroth_mundo_4k.jpg",
+   "segs": 160,
+   "relieve": 0,
+   "falda": "#2c1f12",
+   "quema": 0.85,
+   "sat": 0.98
+  },
+  {
+   "tipo": "hilo",
+   "puntos": [
+    [
+     0.8045,
+     0.682
+    ],
+    [
+     0.756,
+     0.742
+    ],
+    [
+     0.793,
+     0.374
+    ],
+    [
+     0.156,
+     0.485
+    ],
+    [
+     0.204,
+     0.5
+    ],
+    [
+     0.265,
+     0.345
+    ],
+    [
+     0.26,
+     0.48
+    ],
+    [
+     0.82,
+     0.566
+    ],
+    [
+     0.797,
+     0.334
+    ],
+    [
+     0.272,
+     0.58
+    ],
+    [
+     0.27,
+     0.745
+    ],
+    [
+     0.33,
+     0.13
+    ],
+    [
+     0.78,
+     0.592
+    ],
+    [
+     0.287,
+     0.24
+    ]
+   ],
+   "tiempos": [
+    0.5,
+    0.92,
+    1.42,
+    1.98,
+    2.28,
+    2.58,
+    2.86,
+    3.36,
+    3.62,
+    4.06,
+    4.34,
+    4.62,
+    4.92,
+    5.2
+   ],
+   "vuela": 0.94,
+   "grueso": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1.6,
+     0.15
+    ],
+    [
+     2.8,
+     0.23
+    ],
+    [
+     5.6,
+     0.23
+    ],
+    [
+     7.0,
+     0.085
+    ],
+    [
+     16.54,
+     0.085
+    ]
+   ],
+   "color": "#b3161f",
+   "semilla": 4,
+   "ancla": "parada",
+   "bajo": 1.15,
+   "huye": {
+    "u": 0.8005,
+    "v": 0.7320000000000001,
+    "r": 4.4,
+    "t": 12.88
+   },
+   "sello": {
+    "radio": 1.0,
+    "color": "#8f1218",
+    "colores": {
+     "0": "#1c171d"
+    },
+    "zoom": [
+     [
+      0,
+      0.95
+     ],
+     [
+      2.2,
+      1.25
+     ],
+     [
+      5.6,
+      1.25
+     ],
+     [
+      6.8,
+      0.85
+     ],
+     [
+      16.54,
+      0.85
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "matasellos",
+   "u": 0.233,
+   "v": 0.34099999999999997,
+   "radio": 2.15,
+   "t0": 7.23,
+   "arriba": "VALLEFRESNO",
+   "centro": [
+    [
+     "NIVEL",
+     0.4,
+     120
+    ],
+    [
+     "18",
+     0.585,
+     250
+    ]
+   ],
+   "abajo": "PRIMER PREMIO",
+   "tinta": "#1b2c66",
+   "papel": "#f3e6c4",
+   "giro": -11,
+   "t1": 9.7,
+   "ancla": "matasellos"
+  },
+  {
+   "tipo": "etiqueta",
+   "u": 0.22999999999999998,
+   "v": 0.512,
+   "ata": [
+    0.204,
+    0.5
+   ],
+   "ancho": 7.4,
+   "alto": 4.3,
+   "t0": 8.78,
+   "giro": 4,
+   "inclina": 14,
+   "titulo": "MULGORE",
+   "ancla": "etiqueta",
+   "t1": 14.6,
+   "renglones": [
+    {
+     "t": 10.16,
+     "y": 0.395,
+     "color": "#1b2c66",
+     "lineas": [
+      [
+       "DESDE EL NIVEL 23",
+       0.125
+      ]
+     ]
+    },
+    {
+     "t": 10.930000000000001,
+     "y": 0.565,
+     "color": "#a3141a",
+     "lineas": [
+      [
+       "SOLO PARA LA HORDA",
+       0.125
+      ]
+     ]
+    },
+    {
+     "t": 12.07,
+     "y": 0.785,
+     "color": "#2a1a10",
+     "lineas": [
+      [
+       "¿YA LLEVAS BOLSAS DE DOCE?",
+       0.088
+      ],
+      [
+       "NO ES PARA TI",
+       0.115
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "sobre_luto",
+   "u": 0.8005,
+   "v": 0.7380000000000001,
+   "ancho": 6.0,
+   "fondo": 3.9,
+   "t0": 13.82,
+   "cae": 0.85,
+   "abre": 15.43,
+   "giro": -5,
+   "texto": [
+    [
+     "Remite:",
+     0.1
+    ],
+    [
+     "una muerta",
+     0.135
+    ]
+   ],
+   "ancla": "sobre"
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": [
+    [
+     0,
+     0.1
+    ],
+    [
+     16.54,
+     0.1
+    ]
+   ],
+   "sol": [
+    [
+     0,
+     [
+      -40,
+      52,
+      26
+     ]
+    ],
+    [
+     16.54,
+     [
+      -34,
+      52,
+      29
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.7,
+     0.4
+    ],
+    "fuerza": [
+     [
+      0,
+      0.02
+     ],
+     [
+      16.54,
+      0.02
+     ]
+    ],
+    "vel": 1
+   },
+   "niebla": {
+    "densidad": [
+     [
+      0,
+      0.0015
+     ],
+     [
+      16.54,
+      0.0015
+     ]
+    ],
+    "base": 1.0,
+    "alto": 1.5,
+    "dia": 1.0,
+    "color": "#e2c79a",
+    "rayo": "#ffe6b0",
+    "rayos": 0.25,
+    "horizonte": [
+     [
+      0,
+      0
+     ],
+     [
+      16.54,
+      0
+     ]
+    ],
+    "max": 90,
+    "grumos": 0.5,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": [
+     [
+      0,
+      5
+     ],
+     [
+      16.54,
+      5
+     ]
+    ],
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.22,
+    "umbral": 0.82,
+    "abre": 0.8
+   },
+   "ao": 0.55,
+   "aoRadio": 0.35,
+   "color": {
+    "exposicion": 1.0,
+    "contraste": 1.06,
+    "sat": 1.02,
+    "vineta": 0.3,
+    "grano": 0.01,
+    "sombras": "#e6e4dc",
+    "luces": "#fff1d4"
+   }
+  },
+  {
+   "tipo": "contacto"
+  }
+ ]
+}

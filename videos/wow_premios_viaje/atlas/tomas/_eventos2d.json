@@ -1,0 +1,617 @@
+{
+ "_tiempos": "local",
+ "P6D": [
+  [
+   8.7,
+   "cuenta atrás 3:00 sobre el fúrbolg (ancla furbolg), llega a 0:00 en 11.1"
+  ]
+ ],
+ "P6A": [
+  [
+   1.5,
+   "contador 1…11 (una pisada cada 0,12 s desde 0.55; a «once» ya están todas)"
+  ],
+  [
+   7.15,
+   "placa RAENE CORRELOBO · Astranaar (ancla raene)"
+  ],
+  [
+   8.35,
+   "ícono real de la vara (ancla vara)"
+  ]
+ ],
+ "P6C": [
+  [
+   2.0,
+   "la ruta se dibuja con él"
+  ],
+  [
+   3.98,
+   "papel que se enrolla (SFX)"
+  ],
+  [
+   4.4,
+   "la puerta sube (SFX piedra)"
+  ],
+  [
+   6.08,
+   "VENTORMENTA (ancla puerta)"
+  ],
+  [
+   7.66,
+   "«forma de oso» (ancla oso)"
+  ]
+ ],
+ "P5C": [
+  [
+   2.7,
+   "etiqueta «Solo al aire libre»"
+  ],
+  [
+   6.3,
+   "contador «3 min» (barrido de la esfera)"
+  ]
+ ],
+ "P5A": [
+  [
+   5.54,
+   "placa MOK'RASH · élite 50 (ancla mokrash)"
+  ],
+  [
+   7.22,
+   "rótulo «Costa oeste · Vega de Tuercespina»"
+  ],
+  [
+   11.0,
+   "tarjeta Capitán Smotts (clip o tarjeta: no hay modelo)"
+  ],
+  [
+   12.46,
+   "rótulo BAHÍA DEL BOTÍN (ancla bahia)"
+  ],
+  [
+   14.8,
+   "ícono real del Alfanje del capitán junto a la punta (ancla fajin)"
+  ]
+ ],
+ "P5B": [
+  [
+   6.0,
+   "contador ×1…×10 Alas de águila ratonera a la parrilla (suma en 6.22, 6.44, 6.67, 6.89, 7.12, 7.34, 7.57, 7.79, 8.02, 8.25)"
+  ],
+  [
+   8.5,
+   "contador ×1…×5 Vino de vid de jungla (suma en 8.82, 9.12, 9.42, 9.72, 10.02)"
+  ],
+  [
+   12.6,
+   "placa NEGOLASH · élite 52 (ancla negolash)"
+  ]
+ ],
+ "G": [
+  [
+   1.98,
+   "contador 1…14 (un lacre en 0.5, 0.92, 1.42, 1.98, 2.28, 2.58, 2.86, 3.36, 3.62, 4.06, 4.34, 4.62, 4.92, 5.2)"
+  ]
+ ],
+ "P4D": [
+  [
+   2.58,
+   "«MISMOS NÚMEROS»"
+  ],
+  [
+   4.18,
+   "«NIVEL 40»"
+  ],
+  [
+   7.6,
+   "rótulo «ZUL'FARRAK» (ancla moneda)"
+  ]
+ ],
+ "P8B": [
+  [
+   1.12,
+   "«TERRITORIO DE LA HORDA» (ancla estandarte2)"
+  ],
+  [
+   5.02,
+   "placa SARILUS FUENTEVICIOSA (ancla sarilus)"
+  ],
+  [
+   9.77,
+   "agua que brota (SFX) en 9,77 · 10,25 · 10,73"
+  ],
+  [
+   12.69,
+   "«NIVEL 25» (ancla tu)"
+  ]
+ ],
+ "P7C": [
+  [
+   0.66,
+   "escudos de las dos facciones (anclas guardia y orco)"
+  ],
+  [
+   5.74,
+   "clic del cronómetro (SFX) + ícono real (ancla guardia)"
+  ],
+  [
+   7.3,
+   "«+40 %» (ancla guardia)"
+  ],
+  [
+   9.62,
+   "«10 s»"
+  ]
+ ],
+ "P7A": [
+  [
+   5.2,
+   "contador 1…8 (anclas roca1…roca8, una cada 0,115 s)"
+  ],
+  [
+   6.42,
+   "placa LOTWIL VERIATUS (ancla lotwil)"
+  ],
+  [
+   12.0,
+   "piedra que cruje (SFX) ×8"
+  ],
+  [
+   12.58,
+   "«TÚ» (ancla tu)"
+  ]
+ ],
+ "P6B": [
+  [
+   2.64,
+   "placa KROLG (ancla krolg)"
+  ],
+  [
+   5.1,
+   "nota de encargo entre los dos (ancla disfrazado)"
+  ],
+  [
+   6.68,
+   "silencio; risa corta de humano (SFX)"
+  ]
+ ],
+ "P2C": [
+  [
+   0.6,
+   "ronquidos (SFX) de los tres orcos"
+  ],
+  [
+   2.06,
+   "ícono real de la bolsa (ancla bolsa)"
+  ],
+  [
+   5.36,
+   "«?» de misión sobre la bolsa (ancla bolsa)"
+  ],
+  [
+   6.71,
+   "la bolsa pasa a su mano (SFX de botín)"
+  ]
+ ],
+ "P8A": [
+  [
+   1.08,
+   "«REFUGIO BRISA DE PLATA» (mapa: el edificio al norte del lago, u .500 v .660)"
+  ],
+  [
+   6.66,
+   "burbuja que sube (SFX) ×5 en 6.38, 6.51, 6.64, 6.77, 6.9"
+  ],
+  [
+   7.78,
+   "burbujas que revientan (SFX) y «×5» (ancla brazal3)"
+  ],
+  [
+   8.74,
+   "gruñido de agua (SFX)"
+  ]
+ ],
+ "P3C": [
+  [
+   1.16,
+   "«NO SALTES» (ancla tu)"
+  ],
+  [
+   5.32,
+   "silbido de caída (SFX)"
+  ],
+  [
+   7.220000000000001,
+   "golpe y astillas (SFX) + daño de caída en rojo (ancla barrica)"
+  ]
+ ],
+ "P4B": [
+  [
+   2.4,
+   "«JINTHA'ALOR» (ancla cima)"
+  ],
+  [
+   6.88,
+   "contador 80"
+  ],
+  [
+   7.6,
+   "«20 rabiosos» (ancla terraza1), «20 cazadores de las Sombras» (terraza2, +.32), «20 bebesangres» (terraza3, +.64), «20 comealmas» (terraza4, +.96)"
+  ],
+  [
+   10.84,
+   "«GRUPO DE 5» (ancla grupo)"
+  ]
+ ],
+ "P1A": [
+  [
+   0.28,
+   "«MONTE HYJAL ↓ al sur» sobre el mapa"
+  ],
+  [
+   6.16,
+   "«ÉLITE · NIVEL 60» (ancla demonio4)"
+  ],
+  [
+   9.86,
+   "tarjeta EVIE WHIRLBREW, 60.8, 37.8 (no hay modelo suyo: la botella lleva el momento; ancla pocion)"
+  ],
+  [
+   12.6,
+   "pasos en la nieve (SFX)"
+  ],
+  [
+   15.86,
+   "«5 pieles de quimera» (ancla quimera)"
+  ],
+  [
+   17.78,
+   "«5 plumas de búho» (ancla pluma2)"
+  ]
+ ],
+ "P4E": [
+  [
+   3.22,
+   "ícono real de la runa (ancla hoguera15); la ficha del puesto queda en su esquina"
+  ],
+  [
+   6.1,
+   "escudo de la Horda (ancla hoguera13) y fuego que aviva (SFX)"
+  ],
+  [
+   7.22,
+   "escudo de la Alianza (ancla gemela13)"
+  ]
+ ],
+ "P4C": [
+  [
+   0.22,
+   "«GOLPE» (ancla orco)"
+  ],
+  [
+   1.44,
+   "«PODER DE ATAQUE» (ancla orco) y golpe (SFX)"
+  ],
+  [
+   3.2,
+   "«BOSQUE»"
+  ],
+  [
+   4.16,
+   "«PRADERA»"
+  ],
+  [
+   7.0,
+   "«×3» (ancla trol1), tres golpes en uno (SFX)"
+  ]
+ ],
+ "P8C": [
+  [
+   2.16,
+   "nada: la etiqueta ya lo dice en 3D"
+  ],
+  [
+   4.18,
+   "«NIVEL 60» (ancla tuya)"
+  ],
+  [
+   5.3,
+   "vidrio que se posa en madera (SFX)"
+  ]
+ ],
+ "P2A": [
+  [
+   1.06,
+   "arena y fierro (SFX) ; «EL ROBOT DE LA PLAYA» (ancla robot)"
+  ],
+  [
+   5.46,
+   "«PLATAFORMA PETROLÍFERA» (ancla plataforma)"
+  ],
+  [
+   8.39,
+   "ícono del acelerante (ancla nadador)"
+  ],
+  [
+   9.91,
+   "chorro de agua (SFX)"
+  ],
+  [
+   11.61,
+   "«SIN DESVÍOS» (ancla desviado)"
+  ],
+  [
+   14.07,
+   "barra de cansancio que se vacía (ancla desviado)"
+  ],
+  [
+   15.17,
+   "burbujas (SFX)"
+  ]
+ ],
+ "P9A": [
+  [
+   4.06,
+   "«12 casillas» (ancla bolsa)"
+  ],
+  [
+   6.32,
+   "nombre de zona MULGORE"
+  ],
+  [
+   9.08,
+   "«NIVEL 1» (ancla tauren)"
+  ],
+  [
+   14.36,
+   "«CIMA DEL TRUENO»"
+  ],
+  [
+   16.82,
+   "«NO SALE EN EL MAPA» o similar (ancla arana2)"
+  ],
+  [
+   18.6,
+   "«NIVEL 28» (ancla arana1)"
+  ]
+ ],
+ "P9B": [
+  [
+   1.78,
+   "«~50 %» (ancla tejedora2)"
+  ],
+  [
+   4.12,
+   "«1 MISIÓN»"
+  ],
+  [
+   8.48,
+   "«12» + ícono real (ancla bolsa12)"
+  ],
+  [
+   10.06,
+   "«10» (ancla bolsa10)"
+  ],
+  [
+   11.48,
+   "«SOLO COMPONENTES» (ancla bolsa10)"
+  ]
+ ],
+ "P7B": [
+  [
+   0.44,
+   "«ACEITE DE ESCARCHA · ALQUIMIA» (lo pone Tlacuache; ancla mision4)"
+  ],
+  [
+   3.16,
+   "«GIROCRONÁTOMO · INGENIERÍA» (ancla mision5)"
+  ],
+  [
+   8.76,
+   "golpe seco de piedra y silencio (SFX)"
+  ],
+  [
+   12.97,
+   "«NIVEL 45» (ancla guardian)"
+  ],
+  [
+   16.12,
+   "flecha o destello sobre el protagonista (ancla tu)"
+  ]
+ ],
+ "P2B": [
+  [
+   0.96,
+   "nombre de zona CUNA DEL INVIERNO"
+  ],
+  [
+   4.68,
+   "ícono real de la bolsa roja (ancla bolsa)"
+  ],
+  [
+   5.42,
+   "explosión (SFX) y silbido de caída"
+  ],
+  [
+   7.43,
+   "«¿?» grande sobre el humo"
+  ],
+  [
+   8.69,
+   "nombre de zona ESTEPAS ARDIENTES"
+  ],
+  [
+   12.65,
+   "rugido (SFX)"
+  ],
+  [
+   14.39,
+   "«ORCOS ROCA NEGRA» (ancla roca2)"
+  ]
+ ],
+ "P3B": [
+  [
+   0.0,
+   "nombre de zona MARJAL REVOLCAFANGO"
+  ],
+  [
+   2.16,
+   "gruñidos en lo oscuro (SFX)"
+  ],
+  [
+   5.79,
+   "«REINOS DEL ESTE»"
+  ],
+  [
+   8.93,
+   "nombre de zona TIERRAS DEL INTERIOR"
+  ],
+  [
+   10.41,
+   "estruendo de cascada (SFX)"
+  ],
+  [
+   13.21,
+   "ícono del cofre o «PISTA 3 DE 3» (ancla cofre)"
+  ]
+ ],
+ "P3A": [
+  [
+   0.1,
+   "«PIRATAS VELASANGRE» (ancla barco1)"
+  ],
+  [
+   3.42,
+   "papel que se abre (SFX)"
+  ],
+  [
+   8.33,
+   "tinta que se corre (SFX de agua)"
+  ],
+  [
+   9.71,
+   "nombre de zona PANTANO DE LAS PENAS"
+  ],
+  [
+   14.23,
+   "agua y papel mojado (SFX)"
+  ]
+ ],
+ "P10A": [
+  [
+   0.2,
+   "nombre de zona PANTANO DE LAS PENAS"
+  ],
+  [
+   1.86,
+   "nombre AMARYLLIS WEBB (tarjeta con su foto)"
+  ],
+  [
+   5.78,
+   "patitas que corren (SFX)"
+  ],
+  [
+   10.44,
+   "«EQUIPO DE ENTOMOLOGÍA» (ancla equipo)"
+  ],
+  [
+   14.72,
+   "«VEGA DE TUERCESPINA» (ancla caja1)"
+  ],
+  [
+   18.32,
+   "«TIERRAS ALTAS DE ARATHI» (ancla caja2)"
+  ]
+ ],
+ "P10B": [
+  [
+   0.0,
+   "«DESOLACE» al llegar (4.9)"
+  ],
+  [
+   3.46,
+   "olas y velas (SFX)"
+  ],
+  [
+   5.22,
+   "flecha 2D pequeña al bicho (ancla bicho)"
+  ],
+  [
+   9.85,
+   "«0 DAÑO» y en 10.73 «0 CURACIÓN» sobre el bicho (ancla bicho)"
+  ],
+  [
+   15.19,
+   "nombre de la mascota (ancla bicho)"
+  ]
+ ],
+ "P4A": [
+  [
+   0.34,
+   "nombre de zona POBLADO SAÑADIENTE"
+  ],
+  [
+   3.74,
+   "papel que aletea (SFX)"
+  ],
+  [
+   4.84,
+   "arrancón de papel y viento (SFX)"
+  ]
+ ],
+ "P3E": [
+  [
+   0.7,
+   "golpe de cuero (SFX)"
+  ],
+  [
+   1.3,
+   "cuero que se desenrolla (SFX)"
+  ],
+  [
+   4.82,
+   "catorce broches, uno por uno (SFX)"
+  ],
+  [
+   5.38,
+   "«14» sobre el morral (después de la ficha)"
+  ]
+ ],
+ "P3D": [
+  [
+   0.82,
+   "«NIVEL 35 → 51» arriba, sube con la voz"
+  ],
+  [
+   3.08,
+   "papel que cruje (SFX)"
+  ],
+  [
+   5.55,
+   "la X del tesoro (ancla mapa)"
+  ]
+ ],
+ "P2D": [
+  [
+   5.1,
+   "golpe suave de bolsa (SFX)"
+  ],
+  [
+   5.62,
+   "«16 CASILLAS» arriba a la derecha (ancla bolsa)"
+  ],
+  [
+   7.92,
+   "salto con brillo (SFX)"
+  ],
+  [
+   9.08,
+   "remolino de niebla (SFX)"
+  ],
+  [
+   10.18,
+   "campanita (SFX)"
+  ]
+ ]
+}

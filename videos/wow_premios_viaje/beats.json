@@ -1,0 +1,770 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 11.802,
+  "tipo": "video",
+  "texto": "En la costa de Tuercespina hay un gigante que solo aparece si le sirves la cena en un bote. Y por matarlo te dan una brújula que encuentra cofres del tesoro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 11.802,
+  "t1": 16.302,
+  "tipo": "video",
+  "texto": "En la cima del Monte Hyjal te regalan una bolsa de dieciocho casillas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.302,
+  "t1": 25.077,
+  "tipo": "video",
+  "texto": "El trabajo consiste en repartir el correo. Hoy te traigo diez premios de World of Warcraft Forever que valen el viaje,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.077,
+  "t1": 34.091,
+  "tipo": "video",
+  "texto": "escondidos en misiones muy fáciles de pasar por alto. Y ninguna te deja con las manos vacías. Este es el recorrido completo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.091,
+  "t1": 40.766,
+  "tipo": "video",
+  "texto": "catorce zonas, dos continentes, y el primer premio desde el nivel dieciocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 40.766,
+  "t1": 50.43,
+  "tipo": "video",
+  "texto": "En cada parada te digo el nivel, la facción y para quién no merece la pena. Y la primera te la encarga una muerta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.43,
+  "t1": 61.039,
+  "tipo": "video",
+  "texto": "Número diez, desde el nivel veinticinco y para las dos facciones: el Gorgojo gordo y flojo. Se llama así. No es un insulto mío.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.039,
+  "t1": 67.789,
+  "tipo": "video",
+  "texto": "En el Pantano de las Penas vive Amaryllis Webb, una no-muerta que colecciona bichos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.789,
+  "t1": 77.16,
+  "tipo": "video",
+  "texto": "Los llama la obra de su no vida. Te da un equipo de entomología y tres encargos: una tarántula en la Vega de Tuercespina,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.16,
+  "t1": 86.203,
+  "tipo": "video",
+  "texto": "un gorgojo en las Tierras Altas de Arathi, y un recolector de carne en Desolace. Desolace está en el otro continente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 86.203,
+  "t1": 93.089,
+  "tipo": "video",
+  "texto": "Cruzas el mar entero para cazar un insecto. A cambio, uno de esos bichos se va contigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 93.089,
+  "t1": 103.378,
+  "tipo": "video",
+  "texto": "No pega, no cura y no hace absolutamente nada. Es la mascota más honesta del juego. Mejor ve cerca del nivel treinta y cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 103.378,
+  "t1": 112.227,
+  "tipo": "video",
+  "texto": "Y si lo único que buscas es poder, esta parada te la puedes saltar sin culpa. Felipe Freire Zenteno no jugaba desde Legion.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.227,
+  "t1": 121.316,
+  "tipo": "video",
+  "texto": "Volvió por Forever, y escribió que se ha emocionado al ver tanta gente en el mundo abierto, haciendo amigos de aventuras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.316,
+  "t1": 130.43,
+  "tipo": "video",
+  "texto": "Gracias, Felipe. Aquí tienes dos continentes para hacer amigos, y un gorgojo por si no sale bien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 130.43,
+  "t1": 137.4,
+  "tipo": "video",
+  "texto": "Número nueve, solo para la Horda y desde el nivel veintitrés: la Faltriquera de seda de araña,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 137.4,
+  "t1": 145.042,
+  "tipo": "video",
+  "texto": "una bolsa de doce casillas. Está en Mulgore, la zona donde los tauren dan sus primeros pasos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.042,
+  "t1": 154.322,
+  "tipo": "video",
+  "texto": "Por eso es tan fácil no volver nunca. Al norte de Cima del Trueno, Forever tiene una meseta con arañas de nivel veintiocho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.322,
+  "t1": 164.144,
+  "tipo": "video",
+  "texto": "Yorn Tótem Siniestro te pide tres sedas cristalinas, y las sueltan más o menos la mitad de las arañas. Es una sola misión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 164.144,
+  "t1": 171.326,
+  "tipo": "video",
+  "texto": "Al entregarla eliges: la bolsa de doce, o una de diez que solo guarda componentes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.326,
+  "t1": 180.404,
+  "tipo": "video",
+  "texto": "La capa va aparte, de regalo. Si ya cargas bolsas de doce, esta parada no es para ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 180.404,
+  "t1": 190.144,
+  "tipo": "video",
+  "texto": "Número ocho, la respuesta de la Alianza, desde el nivel veinte: la Luz de Elune. Diez segundos en los que nada puede hacerte daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 190.144,
+  "t1": 197.496,
+  "tipo": "video",
+  "texto": "Ni golpes, ni hechizos. El encargo sale del Refugio Brisa de Plata, en Vallefresno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.496,
+  "t1": 203.628,
+  "tipo": "video",
+  "texto": "Primero hay que bajar al lago y quitarles cinco brazales intactos a los elementales de agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 203.628,
+  "t1": 214.86,
+  "tipo": "video",
+  "texto": "Y después toca salir del bosque y entrar en Los Baldíos, que es territorio de la Horda, para subir a una cima donde espera un brujo: Sarilus Fuenteviciosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 214.86,
+  "t1": 223.598,
+  "tipo": "video",
+  "texto": "Tienes que volver con su cabeza, y él tiene elementales al lado. Mejor ve al nivel veinticinco. Ahora, la letra pequeña:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 223.598,
+  "t1": 231.016,
+  "tipo": "video",
+  "texto": "en el juego original, la Luz de Elune se gastaba con un solo uso. Trátala como si aquí también.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.016,
+  "t1": 240.43,
+  "tipo": "video",
+  "texto": "O sea: vas a guardarla para una emergencia. Y vas a llegar al sesenta con ella en el banco, como todo el mundo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.43,
+  "t1": 246.77,
+  "tipo": "video",
+  "texto": "Número siete, para las dos facciones y desde el treinta y cinco: el Cronómetro ingenioso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 246.77,
+  "t1": 259.536,
+  "tipo": "video",
+  "texto": "Lo aprietas, y corres un cuarenta por ciento más rápido durante diez segundos. Se puede usar cada seis minutos. En el juego original había que esperar media hora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 259.536,
+  "t1": 266.076,
+  "tipo": "video",
+  "texto": "Aquí el viaje es a un solo sitio, las Tierras Inhóspitas, pero son ocho misiones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.076,
+  "t1": 273.165,
+  "tipo": "video",
+  "texto": "Lotwil Veriatus quiere estudiar los elementales de roca, y ha decidido que los estudies tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 273.165,
+  "t1": 283.525,
+  "tipo": "video",
+  "texto": "El truco está en llegar con dos cosas ya en la bolsa: un aceite de Escarcha, que prepara un alquimista, y un girocronátomo, que es una pieza de ingeniero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.525,
+  "t1": 291.521,
+  "tipo": "video",
+  "texto": "Sin eso, la cadena se para en seco. Al final, Lotwil invoca a un guardián de nivel cuarenta y cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 291.521,
+  "t1": 301.658,
+  "tipo": "video",
+  "texto": "Ese también te toca a ti. Ocatviolazcares escribió que se sentía estancado en el treinta y cinco. Gracias por contarlo, y buenas noticias:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 301.658,
+  "t1": 307.93,
+  "tipo": "video",
+  "texto": "en el treinta y cinco se abren tres paradas de esta lista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 307.93,
+  "t1": 319.499,
+  "tipo": "video",
+  "texto": "Número seis, para la Alianza y desde el nivel dieciocho: la réplica de la vara de Dartol. Es un juguete que te convierte en fúrbolg durante tres minutos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.499,
+  "t1": 328.749,
+  "tipo": "video",
+  "texto": "La cadena es un clásico de Vallefresno, y Forever le ha puesto un premio nuevo al final. Son once pasos por todo el bosque.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.749,
+  "t1": 334.209,
+  "tipo": "video",
+  "texto": "Y a mitad de camino pasa lo mejor. Raene Correlobo te entrega la vara original,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 334.209,
+  "t1": 344.554,
+  "tipo": "video",
+  "texto": "y tienes que presentarte ante un fúrbolg llamado Krolg, convertido en uno de los suyos. El hombre oso te mira, se lo cree, y te da trabajo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.554,
+  "t1": 354.953,
+  "tipo": "video",
+  "texto": "Ni una sola pregunta. La vara de verdad se devuelve. La réplica se queda contigo, y se puede volver a usar al minuto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 354.953,
+  "t1": 361.153,
+  "tipo": "video",
+  "texto": "No sale de Vallefresno, pero lo cruza de punta a punta. Y termina contigo entrando en",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.153,
+  "t1": 370.37,
+  "tipo": "video",
+  "texto": "Ventormenta con forma de oso. Número cinco, para las dos facciones: la Brújula de Smotts.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.37,
+  "t1": 377.183,
+  "tipo": "video",
+  "texto": "La usas al aire libre y te señala el cofre del tesoro más cercano. Cada tres minutos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 377.183,
+  "t1": 385.765,
+  "tipo": "video",
+  "texto": "Se abre al treinta y cinco, pero hay que matar a dos gigantes de élite, de nivel cincuenta y cincuenta y dos. Lleva amigos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 385.765,
+  "t1": 395.387,
+  "tipo": "video",
+  "texto": "No la empieza ningún personaje, sino un fajín con monogramas que suelta el primer gigante, Mok'rash, en la costa oeste de Tuercespina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 395.387,
+  "t1": 404.868,
+  "tipo": "video",
+  "texto": "El fajín es del capitán Smotts, que espera en Bahía del Botín y quiere recuperar su alfanje. Lo tiene el otro gigante, Negolash.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.868,
+  "t1": 410.848,
+  "tipo": "video",
+  "texto": "Para que salga, hay que ir a un bote destrozado en la playa del sur y ponerle la mesa:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 410.848,
+  "t1": 420.069,
+  "tipo": "video",
+  "texto": "diez alas de águila a la parrilla y cinco botellas de vino. Es la única emboscada de Azeroth que empieza con una reservación.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 420.069,
+  "t1": 429.991,
+  "tipo": "video",
+  "texto": "Al volver, Smotts te da a elegir entre tres premios. Quédate con la brújula. Cocones escribió que irte hasta una mazmorra para gastar",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 429.991,
+  "t1": 438.804,
+  "tipo": "video",
+  "texto": "la experiencia azul es lo más absurdo: esperar al grupo, caminar hasta allí... Lo del grupo te lo concedo, cocones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.804,
+  "t1": 447.93,
+  "tipo": "video",
+  "texto": "Lo de caminar lo llevas peor: esta es la sexta caminata de diez, y además cocinas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 447.93,
+  "t1": 457.533,
+  "tipo": "video",
+  "texto": "Número cuatro, desde el cuarenta y seis: la Runa del capitán de la guardia. Es de la Horda, pero la Alianza tiene su gemela.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.533,
+  "t1": 465.827,
+  "tipo": "video",
+  "texto": "Te da golpe y poder de ataque, y si estás en un bosque o en una pradera, esos números se multiplican por tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 465.827,
+  "t1": 472.107,
+  "tipo": "video",
+  "texto": "En las Tierras del Interior, la Horda tiene un pueblo de trols en la costa, Poblado Sañadiente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 472.107,
+  "t1": 480.237,
+  "tipo": "video",
+  "texto": "Y a la entrada hay un cartel: se busca capitán de la guardia. La entrevista de trabajo es subir a Jintha'Alor,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 480.237,
+  "t1": 489.261,
+  "tipo": "video",
+  "texto": "la ciudad en terrazas de los trols Vilrama, y matar a ochenta. Veinte de cada tipo. Esto se hace en grupo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 489.261,
+  "t1": 497.851,
+  "tipo": "video",
+  "texto": "Te pagan con dos abalorios, no con uno: la Runa para los que pegan, y la Joya para los que curan o lanzan hechizos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 497.851,
+  "t1": 508.695,
+  "tipo": "video",
+  "texto": "Y en el mismo pueblo, por quince tortugas, hay una caña con veinticinco de pesca. Si eres de la Alianza, busca el Medallón Vilrama purificado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.695,
+  "t1": 515.158,
+  "tipo": "video",
+  "texto": "Mismos números, desde el nivel cuarenta, pero su cadena pasa por la mazmorra de Zul'Farrak.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 515.158,
+  "t1": 524.758,
+  "tipo": "video",
+  "texto": "Miguel Molina escribió que muy lindo todo, pero que use mi voz y no una inteligencia artificial, y que ahí tendré un suscriptor más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 524.758,
+  "t1": 534.138,
+  "tipo": "video",
+  "texto": "La voz es artificial, sí, y no se esconde. Pero aquí por matar ochenta trols te dan dos abalorios. Por cambiar de garganta, Miguel,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.138,
+  "t1": 540.43,
+  "tipo": "video",
+  "texto": "me ofreces un suscriptor. Mejora la recompensa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 540.43,
+  "t1": 550.414,
+  "tipo": "video",
+  "texto": "Número tres, para las dos facciones: el Morral de expedicionario, catorce casillas. Y el mejor viaje de toda la lista.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.414,
+  "t1": 559.694,
+  "tipo": "video",
+  "texto": "Empieza sin que nadie te mande nada. En los barcos de los piratas Velasangre, al sur de Tuercespina, hay un pergamino con un acertijo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 559.694,
+  "t1": 567.326,
+  "tipo": "video",
+  "texto": "Es de un tal Cortello. La primera pista te lleva al Pantano de las Penas, debajo de un puente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 567.326,
+  "t1": 576.83,
+  "tipo": "video",
+  "texto": "Ahí hay otro pergamino, mojado, con otro acertijo. El segundo te manda al otro continente, al Marjal Revolcafango,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 576.83,
+  "t1": 585.958,
+  "tipo": "video",
+  "texto": "al fondo de una cueva llena de raptores. Y el tercero te devuelve a los Reinos del Este, a la costa de las Tierras del Interior,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.958,
+  "t1": 593.159,
+  "tipo": "video",
+  "texto": "donde una cascada enorme cae al mar. El cofre está abajo, en el fondo del agua.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.159,
+  "t1": 601.845,
+  "tipo": "video",
+  "texto": "Un consejo gratis: no saltes por la cascada. El juego no lo cuenta como atajo, lo cuenta como caída.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 601.845,
+  "t1": 611.25,
+  "tipo": "video",
+  "texto": "Se abre al treinta y cinco, pero la última parte es de nivel cincuenta y uno. Es un mapa del tesoro que te acompaña quince niveles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 611.25,
+  "t1": 618.4,
+  "tipo": "video",
+  "texto": "Vycerion escribió que juega desde hace quince años y todavía aprende con estos videos. Gracias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 618.4,
+  "t1": 625.43,
+  "tipo": "video",
+  "texto": "Ahora dime la verdad: ¿encontraste este cofre sin mirar una guía?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 625.43,
+  "t1": 636.78,
+  "tipo": "video",
+  "texto": "Número dos, desde el cincuenta y cinco y para las dos facciones: la bolsa roja. Dieciséis casillas, y una historia sin ningún sentido hasta el final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.78,
+  "t1": 645.16,
+  "tipo": "video",
+  "texto": "En la playa del sur de Tanaris hay un robot medio enterrado en la arena. Lo ayudas, y te manda mar adentro, a nado,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.16,
+  "t1": 653.469,
+  "tipo": "video",
+  "texto": "hasta una plataforma petrolífera. Antes te dan algo para nadar más rápido: úsalo, y no te desvíes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 653.469,
+  "t1": 662.463,
+  "tipo": "video",
+  "texto": "En ese mar, el cansancio también mata. De la plataforma te vas a la nieve, a Vista Eterna, en Cuna del Invierno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.463,
+  "t1": 668.933,
+  "tipo": "video",
+  "texto": "Ahí Nami te cuenta su problema: perdió una bolsa roja en un accidente de zepelín.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 668.933,
+  "t1": 677.962,
+  "tipo": "video",
+  "texto": "¿Dónde? En las Estepas Ardientes. En el otro continente. Entre dragones y orcos Roca Negra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 677.962,
+  "t1": 689.464,
+  "tipo": "video",
+  "texto": "Subes hasta un campamento en la montaña, y la bolsa está ahí, encima de una mesa. Y no hay que devolverla: la misión se cobra ahí mismo, y te la quedas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.464,
+  "t1": 696.342,
+  "tipo": "video",
+  "texto": "Nami sigue esperando en la nieve. Nadie se lo ha dicho. Un aviso para pícaros y druidas felinos:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 696.342,
+  "t1": 702.867,
+  "tipo": "video",
+  "texto": "si la llevas puesta, pierdes dos niveles de sigilo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 702.867,
+  "t1": 713.603,
+  "tipo": "video",
+  "texto": "Y número uno, desde el cincuenta y seis y para las dos facciones: el Bolsón postal de Hyjal. Dieciocho casillas, y viene con un segundo regalo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 713.603,
+  "t1": 722.044,
+  "tipo": "video",
+  "texto": "Al Monte Hyjal se entra por el sur de Cuna del Invierno, por una garganta llena de demonios de élite de nivel sesenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 722.044,
+  "t1": 733.374,
+  "tipo": "video",
+  "texto": "Pero en Cuna del Invierno, Evie Whirlbrew te prepara una poción para pasar entre ellos. A cambio tienes que llevarle cinco pieles de quimera y cinco plumas de búho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 733.374,
+  "t1": 739.128,
+  "tipo": "video",
+  "texto": "No te hace invisible del todo, así que no te pares. Arriba, en la cima,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 739.128,
+  "t1": 747.688,
+  "tipo": "video",
+  "texto": "la tabernera Sebelia lleva tiempo sin recibir el correo. Te manda a Vista Eterna, y allí descubres quién lo tiene:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 747.688,
+  "t1": 757.015,
+  "tipo": "video",
+  "texto": "los yetis. Les quitas cuatro cartas, vuelves a subir la montaña, y Sebelia te paga con las dos cosas, sin elegir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 757.015,
+  "t1": 763.792,
+  "tipo": "video",
+  "texto": "La bolsa de dieciocho, y un abalorio que te hace correr y nadar un cinco por ciento más rápido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 763.792,
+  "t1": 773.335,
+  "tipo": "video",
+  "texto": "Si ya llegaste al cincuenta y seis y sigues con una bolsa de diez, esto es lo próximo que tienes que hacer. Y ya que estamos en Cuna del Invierno:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 773.335,
+  "t1": 783.095,
+  "tipo": "video",
+  "texto": "Edgar Escalante preguntó si los gigantes de nuestro farmeo número cuatro son de élite. Lo son, de cincuenta y nueve y sesenta, y no lo avisé.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 783.095,
+  "t1": 793.595,
+  "tipo": "video",
+  "texto": "Error mío, Edgar. Llévate a alguien. Diez premios, catorce zonas, y ninguno te lo van a llevar a la puerta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 793.595,
+  "t1": 799.245,
+  "tipo": "video",
+  "texto": "polopol dejó escrito que le encanta esta forma de contar los videos. Gracias, polopol:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 799.245,
+  "t1": 808.207,
+  "tipo": "video",
+  "texto": "así da gusto caminar. Cuéntame cuál vas a buscar primero, y qué premio de misión no cambiarías por nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 808.207,
+  "t1": 818.127,
+  "tipo": "video",
+  "texto": "Todos se leen. Si te ahorré una caminata, o te regalé diez, suscríbete al canal y manda esto a quien siga jugando con la mochila llena.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 818.127,
+  "t1": 825.625,
+  "tipo": "video",
+  "texto": "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
+  "clip_s": 8
+ }
+]

@@ -1,0 +1,422 @@
+{
+ "estrella": "«un mapa del tesoro que te acompaña quince niveles» → caminas encima de tu propio mapa mientras los días pasan en segundos: el papel se dobla, se mancha y se le comen las orillas, y la X sigue ahí → principio 1",
+ "_nota": "P3D · n.º 3 Morral de expedicionario · p3_6 (entra a los 3 s)",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 6.4,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_premios_viaje/atlas/capas_premios.js",
+  "/videos/wow_premios_viaje/atlas/capas_campo.js",
+  "/videos/wow_premios_viaje/atlas/capas_papel.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.03,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 4
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 0.62,
+  "solTinte": 0.07
+ },
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.58364,
+   "v": 0.4491,
+   "dist": 2.9,
+   "incl": 38,
+   "giro": -14,
+   "y": 0.2
+  },
+  {
+   "t": 0.82,
+   "u": 0.58464,
+   "v": 0.44761,
+   "dist": 3.3,
+   "incl": 34,
+   "giro": -10,
+   "y": 0.25
+  },
+  {
+   "t": 2.66,
+   "u": 0.59246,
+   "v": 0.44491,
+   "dist": 4.2,
+   "incl": 42,
+   "giro": -4,
+   "y": 0.2
+  },
+  {
+   "t": 4.44,
+   "u": 0.60071,
+   "v": 0.4415,
+   "dist": 3.3,
+   "incl": 40,
+   "giro": 3,
+   "y": 0.2
+  },
+  {
+   "t": 5.4,
+   "u": 0.60376,
+   "v": 0.43713,
+   "dist": 2.8,
+   "incl": 38,
+   "giro": 9,
+   "y": 0.2
+  },
+  {
+   "t": 6.4,
+   "u": 0.60076,
+   "v": 0.44013,
+   "dist": 4.4,
+   "incl": 47,
+   "giro": 12,
+   "y": 0.1
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_premios_viaje/atlas/mapas/mundo_4k.jpg",
+   "segs": 8,
+   "falda": "#2a1c14",
+   "quema": 0.9,
+   "sat": 0.95
+  },
+  {
+   "tipo": "rollo_tinta",
+   "vuelve": "el mapa del tesoro, ya no el acertijo",
+   "u": 0.6,
+   "v": 0.44,
+   "ancho": 6.4,
+   "alto": 4.50304,
+   "rollo": 0.12,
+   "y": 0.03,
+   "abre": [
+    [
+     0,
+     0.55
+    ],
+    [
+     0.55,
+     1
+    ]
+   ],
+   "vieja": [
+    [
+     0,
+     0.0
+    ],
+    [
+     2.66,
+     0.1
+    ],
+    [
+     4.44,
+     0.45
+    ],
+    [
+     5.6,
+     1
+    ]
+   ],
+   "ancla": "mapa",
+   "cara": {
+    "mapa": "/videos/wow_premios_viaje/atlas/mapas/interior_4k.jpg",
+    "caja": [
+     0.55,
+     0.3,
+     0.95,
+     0.7
+    ],
+    "trazo": [
+     [
+      0.6,
+      0.585
+     ],
+     [
+      0.64,
+      0.52
+     ],
+     [
+      0.69,
+      0.545
+     ],
+     [
+      0.735,
+      0.48
+     ],
+     [
+      0.775,
+      0.5
+     ],
+     [
+      0.808,
+      0.4535
+     ]
+    ],
+    "marca": [
+     0.808,
+     0.4535
+    ]
+   }
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_premios_viaje/atlas/modelos/guardia_botas.glb",
+   "u": 0.57864,
+   "v": 0.4521,
+   "alto": 0.56,
+   "mancha": 0.3,
+   "dy": 0.05,
+   "vuelve": "el protagonista del video",
+   "ancla": "tu",
+   "camina": [
+    [
+     0.35,
+     0.57864,
+     0.4521
+    ],
+    [
+     1.55,
+     0.58434,
+     0.44285
+    ],
+    [
+     2.66,
+     0.59146,
+     0.44641
+    ],
+    [
+     3.65,
+     0.59786,
+     0.43715
+    ],
+    [
+     4.65,
+     0.60356,
+     0.44
+    ],
+    [
+     5.55,
+     0.60826,
+     0.43338
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     1.05
+    ],
+    [
+     5.55,
+     "EmoteShout",
+     1.0,
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#4a5a78",
+    "horizonte": "#f0cf98",
+    "abajo": "#6a5030",
+    "nubes": 0.4,
+    "nubeColor": "#fff4e0",
+    "op": [
+     [
+      0,
+      1
+     ],
+     [
+      6.4,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": [
+    [
+     0,
+     0.25
+    ],
+    [
+     99,
+     0.25
+    ]
+   ],
+   "sol": [
+    [
+     0.0,
+     [
+      -43.2,
+      16,
+      16.6
+     ]
+    ],
+    [
+     0.49,
+     [
+      -41.1,
+      42,
+      24.5
+     ]
+    ],
+    [
+     0.98,
+     [
+      -13.2,
+      42,
+      29.6
+     ]
+    ],
+    [
+     1.48,
+     [
+      23.0,
+      16,
+      28.7
+     ]
+    ],
+    [
+     1.97,
+     [
+      -43.2,
+      16,
+      16.6
+     ]
+    ],
+    [
+     2.46,
+     [
+      -41.1,
+      42,
+      24.5
+     ]
+    ],
+    [
+     2.95,
+     [
+      -13.2,
+      42,
+      29.6
+     ]
+    ],
+    [
+     3.44,
+     [
+      23.0,
+      16,
+      28.7
+     ]
+    ],
+    [
+     3.93,
+     [
+      -43.2,
+      16,
+      16.6
+     ]
+    ],
+    [
+     4.42,
+     [
+      -41.1,
+      42,
+      24.5
+     ]
+    ],
+    [
+     4.92,
+     [
+      -13.2,
+      42,
+      29.6
+     ]
+    ],
+    [
+     5.41,
+     [
+      23.0,
+      16,
+      28.7
+     ]
+    ],
+    [
+     5.9,
+     [
+      -43.2,
+      16,
+      16.6
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.1
+    ],
+    "fuerza": 0.03,
+    "vel": 1
+   },
+   "niebla": {
+    "densidad": 0.006,
+    "base": 0.0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#d8c094",
+    "rayo": "#ffe0a8",
+    "rayos": 0.6,
+    "horizonte": 0.4,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": [
+     [
+      0,
+      5
+     ],
+     [
+      6.4,
+      4.5
+     ]
+    ],
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.26,
+    "umbral": 0.82,
+    "abre": 0.8
+   },
+   "ao": 0.55,
+   "aoRadio": 0.22,
+   "color": {
+    "exposicion": 1.04,
+    "contraste": 1.06,
+    "sat": 1.0,
+    "vineta": 0.3,
+    "grano": 0.01,
+    "sombras": "#d6d8f0",
+    "luces": "#ffecc8"
+   }
+  },
+  {
+   "tipo": "contacto"
+  }
+ ]
+}

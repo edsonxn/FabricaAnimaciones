@@ -1,0 +1,786 @@
+{
+ "scene-001": {
+  "url": "https://youtu.be/FzA-Auh8OkA",
+  "desde": 127.6,
+  "_ver": [
+   0.0,
+   11.8
+  ],
+  "_frase": "gancho_0"
+ },
+ "scene-002": {
+  "url": "https://youtu.be/eK06h9XuCvI",
+  "desde": 460.6,
+  "_ver": [
+   11.8,
+   16.3
+  ],
+  "_frase": "gancho_1"
+ },
+ "scene-003": {
+  "url": "https://youtu.be/EIuRDx870aQ",
+  "desde": 211.6,
+  "_ver": [
+   16.3,
+   25.08
+  ],
+  "_frase": "gancho_2"
+ },
+ "scene-004": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 170.6,
+  "_ver": [
+   25.08,
+   32.23
+  ],
+  "_frase": "gancho_2"
+ },
+ "scene-005": {
+  "url": "https://youtu.be/gvf5MZrBAX0",
+  "desde": 277.6,
+  "_copia": "scene-006"
+ },
+ "scene-006": {
+  "url": "https://youtu.be/gvf5MZrBAX0",
+  "desde": 277.6,
+  "_ver": [
+   48.77,
+   50.43
+  ],
+  "_frase": "p10_0"
+ },
+ "scene-007": {
+  "url": "https://youtu.be/gvf5MZrBAX0",
+  "desde": 287.3,
+  "_ver": [
+   50.43,
+   61.04
+  ],
+  "_frase": "p10_0"
+ },
+ "scene-008": {
+  "url": "https://youtu.be/gvf5MZrBAX0",
+  "desde": 297.9,
+  "_ver": [
+   61.04,
+   61.16
+  ],
+  "_frase": "retazo"
+ },
+ "scene-009": {
+  "url": "https://youtu.be/gvf5MZrBAX0",
+  "desde": 297.9,
+  "_copia": "scene-008"
+ },
+ "scene-010": {
+  "url": "https://youtu.be/Jg8lgdizHDc",
+  "desde": 17.1,
+  "_ver": [
+   79.62,
+   83.62
+  ],
+  "_frase": "p10_2"
+ },
+ "scene-011": {
+  "url": "https://youtu.be/HtXbX_8doiE",
+  "desde": 11.9,
+  "_copia": "scene-012"
+ },
+ "scene-012": {
+  "url": "https://youtu.be/HtXbX_8doiE",
+  "desde": 11.9,
+  "_ver": [
+   100.76,
+   103.38
+  ],
+  "_frase": "p10_5"
+ },
+ "scene-013": {
+  "url": "https://youtu.be/HtXbX_8doiE",
+  "desde": 22.2,
+  "_ver": [
+   103.38,
+   112.23
+  ],
+  "_frase": "p10_5"
+ },
+ "scene-014": {
+  "url": "https://youtu.be/EIuRDx870aQ",
+  "desde": 513.6,
+  "_ver": [
+   112.23,
+   121.32
+  ],
+  "_frase": "p10_6"
+ },
+ "scene-015": {
+  "url": "https://youtu.be/gvf5MZrBAX0",
+  "desde": 0,
+  "_ver": [
+   121.32,
+   130.43
+  ],
+  "_frase": "p10_7"
+ },
+ "scene-016": {
+  "url": "https://youtu.be/mMuv4BHh3Fo",
+  "desde": 36.6,
+  "_ver": [
+   130.43,
+   134.55
+  ],
+  "_frase": "p9_0"
+ },
+ "scene-017": {
+  "url": "https://youtu.be/mMuv4BHh3Fo",
+  "desde": 36.6,
+  "_copia": "scene-016"
+ },
+ "scene-018": {
+  "url": "https://youtu.be/PW8sR753hqc",
+  "desde": 4.7,
+  "_copia": "scene-019"
+ },
+ "scene-019": {
+  "url": "https://youtu.be/PW8sR753hqc",
+  "desde": 4.7,
+  "_ver": [
+   154.44,
+   158.44
+  ],
+  "_frase": "p9_3"
+ },
+ "scene-020": {
+  "url": "https://youtu.be/PW8sR753hqc",
+  "desde": 45.3,
+  "_copia": "scene-021"
+ },
+ "scene-021": {
+  "url": "https://youtu.be/PW8sR753hqc",
+  "desde": 45.3,
+  "_ver": [
+   171.45,
+   180.4
+  ],
+  "_frase": "p9_5"
+ },
+ "scene-022": {
+  "url": "https://youtu.be/HMb0QhhrsoI",
+  "desde": 56.6,
+  "_ver": [
+   180.4,
+   190.14
+  ],
+  "_frase": "p8_0"
+ },
+ "scene-023": {
+  "url": "https://youtu.be/QDFGXnFug4U",
+  "desde": 45.6,
+  "_ver": [
+   190.14,
+   193.16
+  ],
+  "_frase": "p8_0"
+ },
+ "scene-024": {
+  "url": "https://youtu.be/9gufOEeYUZ4",
+  "desde": 29.5,
+  "_copia": "scene-025"
+ },
+ "scene-025": {
+  "url": "https://youtu.be/9gufOEeYUZ4",
+  "desde": 29.5,
+  "_ver": [
+   203.75,
+   207.75
+  ],
+  "_frase": "p8_2"
+ },
+ "scene-026": {
+  "url": "https://youtu.be/9gufOEeYUZ4",
+  "desde": 58.7,
+  "_ver": [
+   221.77,
+   223.6
+  ],
+  "_frase": "p8_4"
+ },
+ "scene-027": {
+  "url": "https://youtu.be/OgwM2uLpi7o",
+  "desde": 120.2,
+  "_ver": [
+   223.6,
+   231.02
+  ],
+  "_frase": "p8_4"
+ },
+ "scene-028": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 74.1,
+  "_ver": [
+   238.54,
+   240.43
+  ],
+  "_frase": "p7_0"
+ },
+ "scene-029": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 83.5,
+  "_ver": [
+   240.43,
+   241.55
+  ],
+  "_frase": "p7_0"
+ },
+ "scene-030": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 75.2,
+  "_ver": [
+   253.14,
+   259.54
+  ],
+  "_frase": "p7_1"
+ },
+ "scene-031": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 88.0,
+  "_ver": [
+   259.54,
+   259.66
+  ],
+  "_frase": "retazo"
+ },
+ "scene-032": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 88.0,
+  "_copia": "scene-031"
+ },
+ "scene-033": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 43.5,
+  "_ver": [
+   273.29,
+   277.29
+  ],
+  "_frase": "p7_3"
+ },
+ "scene-034": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 54.7,
+  "_copia": "scene-035"
+ },
+ "scene-035": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 54.7,
+  "_ver": [
+   294.42,
+   301.66
+  ],
+  "_frase": "p7_5"
+ },
+ "scene-036": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 47.6,
+  "_ver": [
+   301.66,
+   307.93
+  ],
+  "_frase": "p7_5"
+ },
+ "scene-037": {
+  "url": "https://youtu.be/BX7hjQ8IyVk",
+  "desde": 53.9,
+  "_ver": [
+   307.93,
+   308.05
+  ],
+  "_frase": "retazo"
+ },
+ "scene-038": {
+  "url": "https://youtu.be/xUAg06hcUGU",
+  "desde": 11.3,
+  "_ver": [
+   320.82,
+   324.32
+  ],
+  "_frase": "p6_1"
+ },
+ "scene-039": {
+  "url": "https://youtu.be/n-7DyfcYBbM",
+  "desde": 27.2,
+  "_copia": "scene-040"
+ },
+ "scene-040": {
+  "url": "https://youtu.be/n-7DyfcYBbM",
+  "desde": 27.2,
+  "_ver": [
+   334.65,
+   338.87
+  ],
+  "_frase": "p6_2"
+ },
+ "scene-041": {
+  "url": "https://youtu.be/n-7DyfcYBbM",
+  "desde": 13.8,
+  "_ver": [
+   347.34,
+   354.95
+  ],
+  "_frase": "p6_4"
+ },
+ "scene-042": {
+  "url": "https://youtu.be/n-7DyfcYBbM",
+  "desde": 24.2,
+  "_ver": [
+   354.95,
+   355.07
+  ],
+  "_frase": "retazo"
+ },
+ "scene-043": {
+  "url": "https://youtu.be/NQXFZr1HU7Y",
+  "desde": 157.3,
+  "_ver": [
+   363.45,
+   368.55
+  ],
+  "_frase": "p5_0"
+ },
+ "scene-044": {
+  "url": "https://youtu.be/vCHKzQob3aQ",
+  "desde": 27.5,
+  "_copia": "scene-045"
+ },
+ "scene-045": {
+  "url": "https://youtu.be/vCHKzQob3aQ",
+  "desde": 27.5,
+  "_ver": [
+   377.3,
+   385.76
+  ],
+  "_frase": "p5_1"
+ },
+ "scene-046": {
+  "url": "https://youtu.be/vCHKzQob3aQ",
+  "desde": 36.1,
+  "_ver": [
+   385.76,
+   385.88
+  ],
+  "_frase": "retazo"
+ },
+ "scene-047": {
+  "url": "https://youtu.be/FzA-Auh8OkA",
+  "desde": 169.0,
+  "_ver": [
+   401.99,
+   404.87
+  ],
+  "_frase": "p5_3"
+ },
+ "scene-048": {
+  "url": "https://youtu.be/FzA-Auh8OkA",
+  "desde": 178.5,
+  "_ver": [
+   404.87,
+   404.99
+  ],
+  "_frase": "retazo"
+ },
+ "scene-049": {
+  "url": "https://youtu.be/FzA-Auh8OkA",
+  "desde": 178.5,
+  "_copia": "scene-048"
+ },
+ "scene-050": {
+  "url": "https://youtu.be/FzA-Auh8OkA",
+  "desde": 230.6,
+  "_ver": [
+   422.09,
+   429.99
+  ],
+  "_frase": "p5_6"
+ },
+ "scene-051": {
+  "url": "https://youtu.be/ehJsw2qCNYU",
+  "desde": 1255.6,
+  "_ver": [
+   429.99,
+   438.8
+  ],
+  "_frase": "p5_7"
+ },
+ "scene-052": {
+  "url": "https://youtu.be/FzA-Auh8OkA",
+  "desde": 110.6,
+  "_ver": [
+   438.8,
+   447.93
+  ],
+  "_frase": "p5_8"
+ },
+ "scene-053": {
+  "url": "https://youtu.be/FzA-Auh8OkA",
+  "desde": 119.7,
+  "_ver": [
+   447.93,
+   448.05
+  ],
+  "_frase": "retazo"
+ },
+ "scene-054": {
+  "url": "https://youtu.be/TRGyZTscqh8",
+  "desde": 47.5,
+  "_copia": "scene-055"
+ },
+ "scene-055": {
+  "url": "https://youtu.be/TRGyZTscqh8",
+  "desde": 47.5,
+  "_ver": [
+   465.95,
+   469.95
+  ],
+  "_frase": "p4_2"
+ },
+ "scene-056": {
+  "url": "https://youtu.be/TRGyZTscqh8",
+  "desde": 47.5,
+  "_copia": "scene-055"
+ },
+ "scene-057": {
+  "url": "https://youtu.be/yIRW7QOjlJU",
+  "desde": 227.5,
+  "_copia": "scene-058"
+ },
+ "scene-058": {
+  "url": "https://youtu.be/yIRW7QOjlJU",
+  "desde": 227.5,
+  "_ver": [
+   489.38,
+   497.85
+  ],
+  "_frase": "p4_4"
+ },
+ "scene-059": {
+  "url": "https://youtu.be/Y38RonAm7WA",
+  "desde": 8.6,
+  "_ver": [
+   497.85,
+   506.24
+  ],
+  "_frase": "p4_4"
+ },
+ "scene-060": {
+  "url": "https://youtu.be/yIRW7QOjlJU",
+  "desde": 61.5,
+  "_copia": "scene-061"
+ },
+ "scene-061": {
+  "url": "https://youtu.be/yIRW7QOjlJU",
+  "desde": 61.5,
+  "_ver": [
+   515.28,
+   524.76
+  ],
+  "_frase": "p4_6"
+ },
+ "scene-062": {
+  "url": "https://youtu.be/yIRW7QOjlJU",
+  "desde": 267.6,
+  "_ver": [
+   524.76,
+   534.14
+  ],
+  "_frase": "p4_7"
+ },
+ "scene-063": {
+  "url": "https://youtu.be/yIRW7QOjlJU",
+  "desde": 403.6,
+  "_ver": [
+   534.14,
+   540.43
+  ],
+  "_frase": "p4_7"
+ },
+ "scene-064": {
+  "url": "https://youtu.be/yIRW7QOjlJU",
+  "desde": 409.9,
+  "_ver": [
+   540.43,
+   540.55
+  ],
+  "_frase": "retazo"
+ },
+ "scene-065": {
+  "url": "https://youtu.be/iajXOmZnV74",
+  "desde": 0.5,
+  "_ver": [
+   550.53,
+   554.53
+  ],
+  "_frase": "p3_1"
+ },
+ "scene-066": {
+  "url": "https://youtu.be/RU6O1ZFbUFc",
+  "desde": 46.4,
+  "_copia": "scene-067"
+ },
+ "scene-067": {
+  "url": "https://youtu.be/RU6O1ZFbUFc",
+  "desde": 46.4,
+  "_ver": [
+   572.49,
+   576.49
+  ],
+  "_frase": "p3_3"
+ },
+ "scene-068": {
+  "url": "https://youtu.be/jbNBNhG2jaw",
+  "desde": 22.8,
+  "_copia": "scene-069"
+ },
+ "scene-069": {
+  "url": "https://youtu.be/jbNBNhG2jaw",
+  "desde": 22.8,
+  "_ver": [
+   590.28,
+   593.16
+  ],
+  "_frase": "p3_4"
+ },
+ "scene-070": {
+  "url": "https://youtu.be/jbNBNhG2jaw",
+  "desde": 30.0,
+  "_ver": [
+   593.16,
+   593.28
+  ],
+  "_frase": "retazo"
+ },
+ "scene-071": {
+  "url": "https://youtu.be/BRCDkV_Y3Tw",
+  "desde": 93.5,
+  "_ver": [
+   601.97,
+   604.97
+  ],
+  "_frase": "p3_6"
+ },
+ "scene-072": {
+  "url": "https://youtu.be/BRCDkV_Y3Tw",
+  "desde": 102.5,
+  "_ver": [
+   611.37,
+   618.4
+  ],
+  "_frase": "p3_7"
+ },
+ "scene-073": {
+  "url": "https://youtu.be/RU6O1ZFbUFc",
+  "desde": 55.6,
+  "_ver": [
+   618.4,
+   625.43
+  ],
+  "_frase": "p3_7"
+ },
+ "scene-074": {
+  "url": "https://youtu.be/RU6O1ZFbUFc",
+  "desde": 62.6,
+  "_ver": [
+   625.43,
+   625.55
+  ],
+  "_frase": "retazo"
+ },
+ "scene-075": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 115.5,
+  "_ver": [
+   636.9,
+   640.9
+  ],
+  "_frase": "p2_1"
+ },
+ "scene-076": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 224.4,
+  "_copia": "scene-077"
+ },
+ "scene-077": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 224.4,
+  "_ver": [
+   657.62,
+   661.62
+  ],
+  "_frase": "p2_3"
+ },
+ "scene-078": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 289.5,
+  "_copia": "scene-079"
+ },
+ "scene-079": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 289.5,
+  "_ver": [
+   677.08,
+   677.96
+  ],
+  "_frase": "p2_4"
+ },
+ "scene-080": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 298.5,
+  "_ver": [
+   677.96,
+   681.08
+  ],
+  "_frase": "p2_5"
+ },
+ "scene-081": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 236.0,
+  "_ver": [
+   689.58,
+   696.34
+  ],
+  "_frase": "p2_6"
+ },
+ "scene-082": {
+  "url": "https://youtu.be/tqYVfMX47qE",
+  "desde": 192.2,
+  "_ver": [
+   696.34,
+   702.87
+  ],
+  "_frase": "p2_7"
+ },
+ "scene-083": {
+  "url": "https://youtu.be/eK06h9XuCvI",
+  "desde": 343.6,
+  "_ver": [
+   702.87,
+   713.6
+  ],
+  "_frase": "p1_0"
+ },
+ "scene-084": {
+  "url": "https://youtu.be/eK06h9XuCvI",
+  "desde": 354.3,
+  "_ver": [
+   713.6,
+   713.72
+  ],
+  "_frase": "retazo"
+ },
+ "scene-085": {
+  "url": "https://youtu.be/QmJtuaQVY9I",
+  "desde": 118.3,
+  "_ver": [
+   732.75,
+   733.37
+  ],
+  "_frase": "retazo"
+ },
+ "scene-086": {
+  "url": "https://youtu.be/QmJtuaQVY9I",
+  "desde": 129.6,
+  "_ver": [
+   733.37,
+   739.13
+  ],
+  "_frase": "p1_2"
+ },
+ "scene-087": {
+  "url": "https://youtu.be/QmJtuaQVY9I",
+  "desde": 399.6,
+  "_ver": [
+   739.13,
+   747.69
+  ],
+  "_frase": "p1_3"
+ },
+ "scene-088": {
+  "url": "https://youtu.be/eK06h9XuCvI",
+  "desde": 471.6,
+  "_ver": [
+   747.69,
+   757.01
+  ],
+  "_frase": "p1_4"
+ },
+ "scene-089": {
+  "url": "https://youtu.be/QmJtuaQVY9I",
+  "desde": 599.6,
+  "_ver": [
+   757.01,
+   763.79
+  ],
+  "_frase": "p1_4"
+ },
+ "scene-090": {
+  "url": "https://youtu.be/8walIxedip4",
+  "desde": 199.6,
+  "_ver": [
+   763.79,
+   773.34
+  ],
+  "_frase": "p1_5"
+ },
+ "scene-091": {
+  "url": "https://youtu.be/8walIxedip4",
+  "desde": 491.6,
+  "_ver": [
+   773.34,
+   783.1
+  ],
+  "_frase": "p1_6"
+ },
+ "scene-092": {
+  "url": "https://youtu.be/EIuRDx870aQ",
+  "desde": 38.6,
+  "_ver": [
+   783.1,
+   793.6
+  ],
+  "_frase": "cierre_0"
+ },
+ "scene-093": {
+  "url": "https://youtu.be/eK06h9XuCvI",
+  "desde": 1418.6,
+  "_ver": [
+   793.6,
+   799.25
+  ],
+  "_frase": "cierre_1"
+ },
+ "scene-094": {
+  "url": "https://youtu.be/QiZobUrf928",
+  "desde": 330.6,
+  "_ver": [
+   799.25,
+   808.21
+  ],
+  "_frase": "cierre_2"
+ },
+ "scene-095": {
+  "url": "https://youtu.be/7CK_L8iFJfs",
+  "desde": 117.6,
+  "_ver": [
+   808.21,
+   818.13
+  ],
+  "_frase": "cierre_3"
+ },
+ "scene-096": {
+  "url": "https://youtu.be/QiZobUrf928",
+  "desde": 377.6,
+  "_ver": [
+   818.13,
+   825.62
+  ],
+  "_frase": "cierre_4"
+ }
+}

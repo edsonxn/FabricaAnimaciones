@@ -206,6 +206,9 @@ def _con_audio(beat_id):
     return float(c.get("ambiente_por", {}).get(beat_id, c.get("ambiente", 0.0))) > 0
 
 
+_HLS = False
+
+
 def _bajar_tramo(vid, desde, L, y, destino, tmpdir, audio=False):
     """Baja [desde, desde+L+1] y lo deja en `destino` a W×H, 30 fps, h264; sin audio salvo `audio=True` (sonido original
     del juego en ese beat, ver _con_audio): entonces baja también la mejor pista de audio y la conserva en AAC 48 kHz."""
@@ -222,9 +225,20 @@ def _bajar_tramo(vid, desde, L, y, destino, tmpdir, audio=False):
     mn = int(os.environ.get("FAB_MIN_ALTO", "720"))
     v1, v2 = f"bv*[height<={y['alto']}][height>={mn}][vcodec^=avc1]", f"bv*[height<={y['alto']}][height>={mn}]"
     fmt = f"{v1}+ba/{v2}+ba" if audio else f"{v1}/{v2}"
-    r = subprocess.run(["yt-dlp", url, "-f", fmt, "--download-sections", f"*{desde:.1f}-{desde + L + 1.5:.1f}",
-                        "-o", os.path.join(tmpdir, "c.%(ext)s"), "--no-warnings", "--no-playlist", "--quiet"] + _cookies(),
-                       capture_output=True, text=True, encoding="utf-8", errors="replace", env=ENV, timeout=300)
+    # 21-dic-2026: YouTube empezó a contestar 403 a los tramos por https (ffmpeg «exited with code 3436169992») en videos que sí
+    # se ven; el mismo video se ofrece por partes (HLS) y así baja, también en 1080p. Se prueba https y, si falla, HLS.
+    global _HLS
+    hls = "/".join(p.replace("[height<=", "[protocol^=m3u8][height<=") for p in (v1, v2))
+    hls = "/".join(f"{p}+ba" for p in hls.split("/")) if audio else hls
+    for f_ in ([hls, fmt] if _HLS else [fmt, hls]):
+        r = subprocess.run(["yt-dlp", url, "-f", f_, "--download-sections", f"*{desde:.1f}-{desde + L + 1.5:.1f}",
+                            "-o", os.path.join(tmpdir, "c.%(ext)s"), "--no-warnings", "--no-playlist", "--quiet"] + _cookies(),
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", env=ENV, timeout=300)
+        if r.returncode == 0:
+            _HLS = f_ == hls
+            break
+        if "not a bot" in (r.stderr or ""):        # pide iniciar sesión: no se insiste
+            break
     bajado = [os.path.join(tmpdir, f) for f in os.listdir(tmpdir) if not f.endswith(".part")]
     if r.returncode != 0 or not bajado:
         err = " ".join(l for l in (r.stderr or "").splitlines() if "ERROR" in l)[:200]
@@ -238,7 +252,23 @@ def _bajar_tramo(vid, desde, L, y, destino, tmpdir, audio=False):
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.4", "-i", bajado[0], "-t", f"{L:.3f}"] + sonido +
                        ["-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", destino],
                        capture_output=True, text=True)
-    return None if r.returncode == 0 and os.path.exists(destino) else f"ffmpeg: {r.stderr[-200:]}"
+    if r.returncode != 0 or not os.path.exists(destino):
+        return f"ffmpeg: {r.stderr[-200:]}"
+    # 17-dic-2026 (wow_hardcore_reglas 018/097): un «desde» más allá del final de la fuente salía «ok» con un mp4 de 261 bytes
+    # y `video` lo daba por faltante después; un tramo que dura < 60 % de lo pedido es un fallo aquí mismo
+    p = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", destino],
+                       capture_output=True, text=True)
+    try:
+        dur = float(p.stdout.strip())
+    except ValueError:
+        dur = 0.0
+    if dur < 0.6 * L:
+        try:
+            os.remove(destino)
+        except OSError:
+            pass
+        return f"tramo de {dur:.1f} s de {L:.1f} pedidos (¿«desde» {desde:.0f} pasa del final de la fuente?)"
+    return None
 
 
 def _juzgar(ruta, y):

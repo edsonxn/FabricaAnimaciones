@@ -1,0 +1,70 @@
+[
+ [
+  "world/wmo/azeroth/buildings/oil_platform/oil_platform.wmo",
+  "Error: fileDataID does not exist in root: 107089\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/azeroth/buildings/oilplatform/oilplatform.wmo",
+  "Error: fileDataID does not exist in root: 107091\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/azeroth/buildings/stranglethorn_bootybay/bootybay_fortress1.wmo",
+  "Error: fileDataID does not exist in root: 107904\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/azeroth/buildings/stranglethorn_bootybay/bootybayplank.wmo",
+  "Error: fileDataID does not exist in root: 107920\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/azeroth/collidable doodads/swampofsorrows/waterhuts/waterhut_large.wmo",
+  "Error: fileDataID does not exist in root: 108187\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/dungeon/md_mountaincave/md_icecave_medium.wmo",
+  "Error: fileDataID does not exist in root: 111089\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/dungeon/md_mountaincave/md_junglecave_medium.wmo",
+  "Error: fileDataID does not exist in root: 111128\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/dungeon/md_pirateship/pirateship_nocannons.wmo",
+  "Error: fileDataID does not exist in root: 111413\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/kalimdor/collidabledoodads/hyjal/hyjaldemon/hyjaldemon01.wmo",
+  "Error: fileDataID does not exist in root: 113277\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/kalimdor/collidabledoodads/hyjal/worldtreeroots/worldtreeroots01.wmo",
+  "Error: fileDataID does not exist in root: 113279\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/kalimdor/collidabledoodads/hyjal/worldtreeroots/worldtreeroots02.wmo",
+  "Error: fileDataID does not exist in root: 113281\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/kalimdor/collidabledoodads/hyjal/worldtreeroots/worldtreeroots03.wmo",
+  "Error: fileDataID does not exist in root: 113283\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/transports/crashed_zeppelin/crashedtransport_horde_zeppelin.wmo",
+  "Error: fileDataID does not exist in root: 116300\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/transports/transport_ship_pirate/transport_pirate_ship.wmo",
+  "Error: fileDataID does not exist in root: 116326\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/kalimdor/collidabledoodads/dustwallowmarsh/theramoredocks/theramoredocks_scenario.wmo",
+  "Error: fileDataID does not exist in root: 652940\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/wmo/kalimdor/collidabledoodads/dustwallowmarsh/theramoredocks/theramoredockshorde_scenario.wmo",
+  "Error: fileDataID does not exist in root: 653152\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.get"
+ ],
+ [
+  "world/azeroth/stranglethorn/passivedoodads/trolldungeonring.m2",
+  "Error: fileDataID does not exist in root: 2198507\n    at Proxy.getFile (chrome-extension://hjnamambhlpahhgnmkmdplebghbjncpm/src/app.js:61954:15)\n    at Proxy.ge"
+ ]
+]

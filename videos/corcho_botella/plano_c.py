@@ -43,7 +43,7 @@ def poses(t):
         L.append(placa(["SIGLO XIX"], 110, TINTA2, rgb("f3e3bd")).en(-470, -400, 0, 0.72 * e, mira=True, rz=-3, grosor=12, sombra=70, brilla=0.6))
     e = ap(t, tCar + 0.2)
     if e > 0:
-        L.append(placa(["CARETA", "DE ALAMBRE"], 92, TINTA2, rgb("f3e3bd")).en(230, -290, -120, 0.5 * e, mira=True, rz=3, grosor=12, sombra=70, brilla=0.6))
+        L.append(placa(["CARETA", "DE ALAMBRE"], 92, TINTA2, rgb("f3e3bd")).en(195, -280, -120, 0.42 * e, mira=True, rz=3, grosor=12, sombra=70, brilla=0.6))
     return L
 
 

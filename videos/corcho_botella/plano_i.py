@@ -24,9 +24,10 @@ def camara(t):
         (tTap, (230, -260, -1400), (70, -150, 0), D.F),
         (tDos + 0.6, (0, -290, -1600), (0, -170, 0), D.F),
         (tMit, (-230, -250, -1480), (-60, -170, 0), D.F),
-        (tTam, (0, -240, -1420), (0, -170, 0), D.F),
-        (tDec + 0.4, (230, -250, -1480), (60, -170, 0), D.F),
+        (tTam, (0, -240, -1540), (0, -160, 0), D.F),
+        (tDec + 0.4, (170, -250, -1640), (50, -150, 0), D.F),
         (tNad, (60, -330, -1100), (0, -230, 0), D.F),
+        (tRef - 0.95, (30, -330, -1060), (0, -230, 0), D.F),
         (tRef - 0.1, (360, -300, -560), (700, -250, 900), D.F),
         (tFri - 0.5, (420, -300, -500), (720, -250, 900), D.F),
         (tDes + 0.6, (60, -230, -1300), (120, -140, 0), D.F),
@@ -92,12 +93,12 @@ def poses(t):
             L.append(U[f"cal{k}"].en(0, -430, -100, 0.62 * e, mira=True, rx=50 * math.sin(math.pi * ((u + 1) % 1)) * (0 < u + 1 < 2), grosor=12, sombra=70, brilla=0.6))
     if tF3 - 0.2 < t < tF4 + 0.1:
         s = ap(t, tF3 - 0.15, b=tF4 + 0.05)
-        v = suave(pr(t, tRef - 0.7, tRef - 0.1))
+        v = suave(pr(t, tRef - 0.8, tRef - 0.1))
         c = 1 - v
         if c > 0:
             L += bot(t, 0, 0, 0.72 * s * c + 0.001, con=0)
             L.append(cuch(t, 0, 0, 0.72 * s * c + 0.001, k=0))
-            q = ap(t, tNad - 0.1, b=tRef - 0.3)
+            q = ap(t, tNad - 0.1, b=tRef - 0.6)
             L.append(letra("NO HACE NADA", 210, ROJO).en(0, -90, -190, 0.62 * q, mira=True, rz=-9, sombra=60, luz=False))
         if v > 0:
             q = ap(t, tRef - 0.2, b=tF4)
@@ -112,7 +113,7 @@ def poses(t):
                         for p in burbujas(t, n, x + (h - 1) * 24, Y0 - 300 * 0.72, -50 - h, 205, seed=h + 5 * k, vel=vel, s=0.1):
                             p["prof"] = (x, 10, -52)
                             L.append(p)
-                    L.append(placa([nom], 88, col, seed=8 + k).en(x, Y0 + 20, -190, 0.45 * e, mira=True, grosor=8, sombra=30, brilla=0.7))
+                    L.append(placa([nom], 88, col, seed=8 + k).en(x, Y0 - 85, -190, 0.45 * e, mira=True, grosor=8, sombra=30, brilla=0.7))
             q = ap(t, tDes - 0.3, b=tF4)
             L.append(placa(["EL FRÍO", "GUARDA EL GAS"], 88, AZUL_T).en(-60, -380, -60, 0.55 * q, mira=True, rz=-3, grosor=12, sombra=60, brilla=0.7))
     if t > tF4 - 0.2:

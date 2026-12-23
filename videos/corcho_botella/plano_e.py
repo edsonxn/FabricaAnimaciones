@@ -112,7 +112,10 @@ def poses(t):
         L += carta("braulio", t, tBra - 0.35, tF4, -290, -260)
         e = ap(t, tAnt - 0.6, b=tF4 + 0.05)
         L.append(parado(U["senal"], 480, 0, 0.72 * e, ry=-6, rz=14 * math.sin(t * 16) * math.exp(-max(0, t - tDa - 0.45) * 3) * (t > tDa + 0.45), grosor=20))
-        L.append(P.kuri_h("feliz" if t < tDa + 0.4 else "susto").en(250, 40 + 12 * math.sin(t * 3), -70, 0.55 * ap(t, tAnt - 0.4, b=tF4), sombra=60, brilla=0.3))
+        q = ap(t, ww(G, 3, "ahora") - 0.15, b=tAnt - 0.4)
+        if q > 0:
+            L.append(placa(["LLEGAMOS TARDE"], 92, ROJO).en(445, -200, -90, 0.5 * q, mira=True, rz=4 + 2 * math.sin(t * 6), grosor=12, sombra=60, brilla=0.7))
+        L.append(P.kuri_h("susto" if t < tAnt - 0.4 or t > tDa + 0.4 else "feliz").en(250, 40 + 12 * math.sin(t * 3), -70, 0.55 * ap(t, tBra + 0.5, b=tF4), sombra=60, brilla=0.3))
         if t > tDa - 0.1:                                                        # el corcho llega volando, pega en la señal y rebota
             u = pr(t, tDa - 0.1, tDa + 0.45); v = t - tDa - 0.45
             if v < 0:
@@ -148,10 +151,10 @@ def poses(t):
         L.append(HO["sable"].en(bx + ex * d - 560 * ex + 60 * ey * -1 * 0, by + ey * d - 560 * ey - 78, -70, 0.74 * ap(t, tSab - 0.4, b=tF5), rz=rz - 90 + 4, sombra=60, grosor=6))
         q = ap(t, tSab + 0.2, b=tF5)
         if q > 0:
-            L.append(placa(["NO LO HAGAS EN CASA"], 84, ROJO).en(-120, -455, -30, 0.48 * q, mira=True, rz=-3, grosor=12, sombra=60, brilla=0.7))
+            L.append(placa(["NO LO HAGAS EN CASA"], 84, ROJO).en(-60, -440, -30, 0.48 * q, mira=True, rz=-3, grosor=12, sombra=60, brilla=0.7))
         q = ap(t, tCor - 0.2, b=tPre)
         if q > 0:
-            L.append(placa(["CORTA: NADA"], 84, TINTA2, seed=5).en(330, 90, -120, 0.52 * q, mira=True, rz=3, grosor=12, sombra=60, brilla=0.7))
+            L.append(placa(["CORTA: NADA"], 84, TINTA2, seed=5).en(330, 20, -120, 0.5 * q, mira=True, rz=3, grosor=12, sombra=60, brilla=0.7))
     # f5 · Miguel Ángel
     if t > tF5 - 0.2:
         L += carta("miguel", t, tMig - 0.35, 1e9, -290, -260)

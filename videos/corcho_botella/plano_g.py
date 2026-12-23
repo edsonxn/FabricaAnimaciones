@@ -76,7 +76,7 @@ def poses(t):
                                                             za - 8, 0.62 * (1 - 0.35 * u), alfa=min(1, u * 6) * min(1, (1 - u) * 6), sombra=0, prof=(0, 0, 0)))
     q = ap(t, tHue - 0.1, b=tMet - 0.1)
     if q > 0:
-        L.append(placa(["HUECA, COMO", "UN POPOTE"], 100, P.CORCHO_O).en(-120, -330, -80, 0.62 * q, mira=True, rz=-3, grosor=12, sombra=60, brilla=0.8))
+        L.append(placa(["HUECA, COMO", "UN POPOTE"], 100, P.CORCHO_O).en(-120, -285, -80, 0.50 * q, mira=True, rz=-3, grosor=12, sombra=60, brilla=0.8))
     q = ap(t, tBol - 0.15, b=tCre)
     if q > 0:
         L.append(placa(["BOLSITA DE AIRE"], 92, AZUL_T).en(120, 250, -80, 0.6 * q, mira=True, rz=2, grosor=12, sombra=60, brilla=0.8))

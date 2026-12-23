@@ -74,7 +74,7 @@ def poses(t):
             L.append(letra("¡POP!", 250, ROJO).en(-205, -430, -120, 0.62 * e, rz=-9 + 4 * math.sin(t * 22), mira=True, sombra=60, luz=False))
         e = ap(t, tLen - 0.35, b=tF1 + 0.1)
         if e > 0:
-            L.append(placa(["CÁMARA LENTA"], 84, TINTA2).en(-250, -640, -330, 0.40 * e, rz=-3, mira=True, grosor=12, sombra=60, brilla=0.7))
+            L.append(placa(["CÁMARA LENTA"], 84, TINTA2).en(-185, -640, -330, 0.36 * e, rz=-3, mira=True, grosor=12, sombra=60, brilla=0.7))
     # f1 · fría contra tibia: el corcho sube según su velocidad
     if tF1 - 0.2 < t < tF2 + 0.15:
         for k, (x, ta, tk, v, txt, col, nom) in enumerate(((-360, tCua, tFri, 40, "40 KM/H", AZUL_T, "FRÍA"), (360, tCin, tTib, 55, "55 KM/H", ROJO, "TIBIA"))):

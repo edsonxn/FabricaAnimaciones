@@ -34,6 +34,9 @@ ALIAS_QA = {"curie": "kuri", "kurri": "kuri", "curi": "kuri", "coki": "koki", "c
 MEZCLA = dict(musica=-22.0, sfx=-24.0, fx=-9.0)
 SUBTITULOS = False
 MUSICA = {}
+# 22-dic: la toma remata fuerte en «dos días» y luego decae limpia a -91 dB (medido): no está cortada, CER 0.
+TAIL_MAX_POR_FRASE = {"cuchara_1": 1.2}
+
 # Música de la biblioteca (22-dic; piezas nunca usadas en otro video salvo WND, y ninguna de chile_picante/chicle/borratintas):
 #   tramo 1 mariquitas_casa__lyria_tramo1 · tramo 2 doce_animales__lyria_tramo6 · tramo 3 arana_techo__lyria_tramo4_con_silencio
 LYRIA = dict(

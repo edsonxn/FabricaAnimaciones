@@ -16,6 +16,16 @@
 - ritmo REAL (22-dic, cuadros seguidos, `_ritmo.py`): 1,46 s/cuadro con 1 proceso y 0,40 efectivos con 6 → 7 650 cuadros ≈ 51 min de render (el 2.5D del Ajolote iba a 1,2-3 s con ~15 hojas; aquí van 35-60)
 - música: tramo 1 `mariquitas_casa__lyria_tramo1` · 2 `doce_animales__lyria_tramo6` · 3 `arana_techo__lyria_tramo4_con_silencio`
 
+- 21:00: voz 35/35 en español (CER 0); `cuchara_1` se repite en la fila (umbral de cola: remata fuerte, no está cortada). Música armada. Hojas de todo el video cada 3 s miradas con tiempos reales; 5 letreros recolocados.
+- 22:30: voz 36/36 aceptada y en español, `tiempo` definitivo (328,64 s), `fx.wav`, música, `youtube.json` y MEZCLA hechos (−14,3 LUFS, −1,05 dBTP). ¡POP! principal subido hasta el nivel de la voz; copa rota y troncho también (medido por ventana en `final.wav`).
+- 23-dic 09:52: primer MASTER (5:28, sin negros ni congelados, desfase 0 ms, CER 0,4 %). Mirado entero y promesas ✔ (`previews/promesas_01/02.jpg`, `_promesas.py`). Dos letreros por rehacer (1 MILLÓN, FRÍA/TIBIA: segmentos 61, 62, 75, 76) y el ¡POP! tapaba la palabra «pop» de la voz.
+- ¡POP!: falsa alarma de Whisper en la pasada larga; en un tramo de 7 s la palabra «pop» se entiende en los 5 niveles (prob. 0,77-0,80). Se queda −0,02 s / 2,3 y `audio/final.wav` ya es ese.
+- ✔ 23-dic 10:18 MASTER definitivo `salida/corcho_botella_MASTER.mp4` (5:29, −14,3 LUFS, sin negros ni congelados, promesas ✔, candados ✔). «1 MILLÓN» sigue a la cámara.
+- ✔ 23-dic 10:22 SUBIDO privado y PROGRAMADO sáb 26-dic 14:00 CDMX (2026-12-26T20:00:00Z): https://youtu.be/gjWa3MS5Y7c · idiomas en-US, pt-BR, ru, ar, id (título y descripción).
+- PENDIENTE en Studio (necesita el clic del usuario): miniaturas en-US, pt-BR, ru, ar, id (`salida/miniatura_*.jpg`) + A/B con `salida/miniatura_B_sirve.jpg`; después `python fab.py yt miniatura_idioma gjWa3MS5Y7c`.
+- `chequeo` se detiene en `beats.json` (es del motor secuencia; este video es por código, igual que chile_picante): candados corridos aparte: citas, comentarios, patrocinio, idiomas y repetidos ✔; falta `previews/promesas_01.jpg` con cuadros del MASTER.
+- 23:30: el render tronó en 225 s (la copa nace de tamaño 0 y `burbujas` dividía entre su altura): arreglado, y los 7 887 cuadros evaluados sin fallas antes de relanzar. Corregidos letreros cortados (CARETA, CÁMARA LENTA, HUECA) y la manga que terminaba en el aire; 50 segmentos conservados con `cache_escenas.conservar`, 8 se rehacen.
+
 ## Comentarios (22-dic; ≤ 10 días, ninguno usado)
 - agradecer: Koki, Miguel Ángel, Rhinox, Charlie · críticas con burla: Braulio, Raúl (tapar «joder»), Fate. Ids en guion.py y efectos.py.
 
@@ -34,3 +44,8 @@
 - 22-dic: el 2.5D va en TODO el video (51 min de render se pueden pagar de noche).
 - 22-dic: sin clips de YouTube: los de stock traían marca de agua, caras o pedían sesión; en su lugar, secuencia y fotos REALES del estudio (Sci Rep 2017, CC BY 4.0, crédito en pantalla).
 - 22-dic: «joder» tapado en la tarjeta de Raúl.
+- 23-dic: indonesio agregado (título, descripción, miniatura): YouTube ya dobla el canal a ese idioma y el candado lo exige.
+- 23-dic: el ¡POP! se queda al nivel de la voz; la palabra «pop» se entiende (5 niveles comparados).
+
+## Lecciones
+- Barrer TODOS los cuadros sin pintarlos antes de renderizar (`_barre.py`); letreros: mirar primer y último cuadro. Detalle en `docs/estilo_kuriox_caricatura.md` § 2.5D.

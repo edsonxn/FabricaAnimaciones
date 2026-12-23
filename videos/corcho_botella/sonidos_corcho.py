@@ -147,7 +147,7 @@ def pistas():
     a(D.T_INI, whoosh(0.6, 100, 300, 1500), 0.3)
     a(D.tFue - 0.1, alambre(max(0.6, D.tAla - D.tFue + 0.1), 101), 0.5)
     a(D.tAla, whoosh(0.5, 102, 800, 3000), 0.4, -0.5)
-    a(D.tPop - 0.02, descorche(103, 1.2), 1.25)
+    a(D.tPop - 0.02, descorche(103, 1.2), 2.3)
     a(D.tPop + 0.75, tramo(lp(whoosh(2.4, 104, 700, 160), 900) * 1.5, 0.2), 0.5)
     for k, (tk, pn) in enumerate(((D.tCua, -0.4), (D.tCin, 0.4))):
         a(tk - 0.12, descorche(105 + k, 0.7 + 0.3 * k), 0.55, pn)
@@ -192,7 +192,7 @@ def pistas():
     a(E.tTra - 0.3, barrer(0.5, 161), 0.35, 0.3)
     a(E.tGir - 0.1, norm(suma(0.9, *[(0.13 * k, bp(ruido(0.09, 162 + k), 500, 1700) * env(0.09, 0.01, 0.05)) for k in range(6)]), 0.5), 0.45)
     a(E.tSus - 0.1, tramo(gas(1.6, 170, 3800), 0.12), 0.75)
-    a(E.tTro - 0.05, descorche(171, 1.0), 0.55, -0.4)
+    a(E.tTro - 0.05, descorche(171, 1.0), 0.95, -0.4)
     a(E.tTro + 0.15, tachon(172), 0.4, -0.4)
     a(E.tBra - 0.35, papel_(173), 0.4, -0.4)
     a(E.tAnt - 0.5, sello(174), 0.35, 0.5)
@@ -200,7 +200,7 @@ def pistas():
     a(E.tDa + 0.45, metal(176, 700, 0.8), 0.6, 0.5)
     a(E.tSab - 0.4, sable(0.8, 177), 0.5, -0.3)
     a(E.tCor - 0.5, sable(0.6, 178), 0.4)
-    a(E.tGol, norm(suma(1.6, (0, rompe(179)), (0.0, descorche(180, 1.0) * 0.8)), 0.95), 0.9, 0.2)
+    a(E.tGol, norm(suma(1.6, (0, rompe(179)), (0.0, descorche(180, 1.0) * 0.8)), 0.95), 1.6, 0.2)
     a(E.tPre, gas(1.0, 181, 2200), 0.4)
     a(E.tMig - 0.35, papel_(182), 0.4, -0.4)
     for k in range(4):

@@ -256,8 +256,11 @@ def armar():
         out[0, i:i + len(x)] += x * gl * 1.41
         out[1, i:i + len(x)] += x * gr * 1.41
     pico = np.abs(out).max()
-    if pico > 0.98:
-        out *= 0.98 / pico
+    # 22-dic: antes se bajaba TODO para que cupiera el golpe más fuerte; el archivo es flotante y la mezcla lleva limitador:
+    # se deja pasar hasta 1.9 y solo se redondea lo que sobra de 1.2.
+    m = np.abs(out) > 1.2
+    out[m] = np.sign(out[m]) * (1.2 + 0.7 * np.tanh((np.abs(out[m]) - 1.2) / 0.7))
+    out *= 0.84                                        # mismo nivel que tenía el resto de los sonidos
     os.makedirs("audio", exist_ok=True)
     sf.write("audio/fx.wav", out[:, :int(TOTAL * SR)].T, SR, subtype="FLOAT")
     print(f"audio/fx.wav: {len(pistas())} eventos, pico {pico:.2f}")

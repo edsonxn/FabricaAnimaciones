@@ -101,3 +101,9 @@ _El usuario aprobó el estreno con dos peros: las piezas flotaban y los fondos e
 - **`viva=True`** solo para hojas que cambian en cada cuadro (chorros); **`caja=`** limita lo que se pinta. Lo demás se cachea.
 - Letreros a menos de ~±450 px del punto al que mira la cámara, y cerca de su plano de foco: más lejos se cortan o se desenfocan.
 - Acercamientos fuertes: pintar la pieza otra vez en grande (`H1(..., z=)` en `piezas_corcho.py`), no estirar la hoja.
+- **Antes del render, `python _barre.py`** (`videos/corcho_botella/`, 1 min): evalúa cámara y poses de TODOS los cuadros sin pintarlos. El render
+  tronó en 3:45 por una copa que nace de tamaño 0 (división entre su altura); las hojas cada 3 s nunca caen en ese cuadro.
+- **Letreros contra el acercamiento:** un letrero fijo en el mundo se sale cuando la cámara avanza (6 casos en el corcho). Mirarlo en su PRIMER y en su
+  ÚLTIMO cuadro, no a la mitad; si la cámara se mueve, que se recoja con ella (`ac` en `plano_h.py`, «1 MILLÓN»). Brazos que entran: ancla cerca del
+  borde de la hoja (470, no 960) o la manga termina en el aire.
+- **Arreglar sin rehacer todo:** borrar solo los segmentos tocados y reanotar los demás con `cache_escenas.conservar(car, ks, firma)`.

@@ -318,9 +318,9 @@ def _cielo(im, t):
 
 
 def _manota(im, t, abre=0.0):
-    """Mano adulta en grande que entra desde la derecha. Ancla (960, 540) = la palma."""
-    forma(im, cinta([(CX + 1000, 760), (CX + 400, 640), (CX + 70, 556)], 170, 104), P.SWEATER["tia"][0], t, 1320, tinta=9, sombra=(P.SWEATER["tia"][1], 0, -36, 0.55))
-    mano(im, CX, 540, math.pi + 0.25, 3.5, t, cierra=1.0 - abre, lado=1, seed=1322)
+    """Mano adulta en grande que entra desde la derecha. Ancla (470, 540) = la palma: la manga ocupa el resto de la hoja y siempre sale del cuadro."""
+    forma(im, cinta([(470 + 1500, 860), (470 + 400, 640), (470 + 70, 556)], 170, 104), P.SWEATER["tia"][0], t, 1320, tinta=9, sombra=(P.SWEATER["tia"][1], 0, -36, 0.55))
+    mano(im, 470, 540, math.pi + 0.25, 3.5, t, cierra=1.0 - abre, lado=1, seed=1322)
 
 
 def _bolsita(im, t):
@@ -334,7 +334,7 @@ def _tache(im, t):
 
 
 U = dict(
-    manguera=H1("manguera", _manguera), cielo=H1("cielo", _cielo), manota=H1("manota", _manota), bolsita=H1("bolsita", _bolsita), tache=H1("tache", _tache),
+    manguera=H1("manguera", _manguera), cielo=H1("cielo", _cielo), manota=H1("manota", _manota, 470, 540), bolsita=H1("bolsita", _bolsita), tache=H1("tache", _tache),
     taza=H1("taza", _taza, 960, 915), tanque=H1("tanque", _tanque, 960, 980), bot_gas=H1("bot_gas", _bot_gas, 960, 980), pesa=H1("pesa", _pesa, 960, 720),
     boom=H1("boom", _boom(rgb("ffd45a"), BLANCO, 11, 60)), boomr=H1("boomr", _boom(rgb("f0803c"), rgb("ffe08a"), 10, 61)), butaca=H1("butaca", _butaca, 960, 930),
     cohete=H1("cohete", _cohete, 960, 720), pastel5=H1("pastel5", _pastel5), hielos=H1("hielos", _hielos, 960, 900), trapo=H1("trapo", _trapo),
@@ -406,6 +406,8 @@ def burbujas(t, n, x0, y0, z0, alto, seed=0, vel=260.0, s=0.2, ancho=0, crece=1.
     """Hilito de burbujas que nace en (x0, y0, z0) y sube `alto`; cada una crece al subir."""
     rg = np.random.default_rng(seed)
     L = []
+    if alto < 1:                                     # la copa nace de tamaño 0: todavía no hay por dónde subir
+        return L
     for k in range(n):
         f = (t * vel / alto + k / n) % 1
         dx = rg.uniform(-ancho, ancho)

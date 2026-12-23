@@ -36,6 +36,8 @@ IDI = {
   "Бутылка игристого или сидра выдерживает примерно втрое большее давление, чем шина вашей машины… с помощью пробки и проволоки. Кури забирается ВНУТРЬ, чтобы увидеть, что происходит, когда вылетает пробка: газ, спрятанный в жидкости, почему горлышко на мгновение остывает почти до антарктического рекорда, откуда берутся ниточки пузырьков, как открыть бутылку и не лишиться глаза… и помогает ли чайная ложка в горлышке.", "ИСТОЧНИКИ"),
  "ar": ("ماذا يحدث داخل الزجاجة عندما تطير السدادة؟", "salida/miniatura_ar.jpg",
   "زجاجة المشروب الفوّار تتحمّل نحو ثلاثة أضعاف ضغط إطار سيارتك… بسدادة وسلك فقط. يدخل كوري إلى الداخل ليرى ما يحدث عندما تطير السدادة: الغاز المختبئ في السائل، ولماذا يبرد عنق الزجاجة لطرفة عين إلى ما يقارب الرقم القياسي في القارة القطبية الجنوبية، ومن أين تأتي خيوط الفقاعات، وكيف تُفتح من دون أن تؤذي عينك… وهل تفيد الملعقة الصغيرة في عنق الزجاجة.", "المصادر"),
+ "id": ("Apa yang Terjadi di DALAM Botol Saat Gabusnya Meletus", "salida/miniatura_id.jpg",
+  "Sebotol anggur bersoda atau sari apel menahan tekanan sekitar tiga kali lipat ban mobilmu… hanya dengan gabus dan seutas kawat. Kuri masuk ke DALAM untuk melihat apa yang terjadi saat gabusnya melesat: gas yang tersembunyi di dalam cairan, mengapa leher botol mendingin hampir setara rekor Antarktika dalam sekejap mata, dari mana datangnya untaian gelembung, cara membukanya tanpa mencelakai mata… dan apakah sendok teh di leher botol ada gunanya.", "SUMBER"),
 }
 Y = {"titulo": "Qué pasa DENTRO de la botella al volar el CORCHO",
  "titulos_alternativos": ["La cucharita en la botella NO sirve: mira por qué", "El corcho sale y el gas baja a 89 grados BAJO CERO"],

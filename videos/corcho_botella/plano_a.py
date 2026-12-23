@@ -53,7 +53,7 @@ def poses(t):
     if r > 0:
         x = lerp(1250, 430, r)
         L.append(HO["llanta"].en(x, Y0 - 146, 60, 0.52, rz=(x - 430) * 0.4, sombra=60, grosor=40))
-    sal = 1 - e_in(pr(t, tCor - 0.7, tCor - 0.2))
+    sal = 1 - e_in(pr(t, tCor - 1.15, tCor - 0.65))
     m = ap(t, tPres - 0.55) * sal
     if m > 0:
         k = 18 * e_back(pr(t, tPres - 0.2, tPres + 0.5), 1.2) + 0.7 * math.sin(t * 23)

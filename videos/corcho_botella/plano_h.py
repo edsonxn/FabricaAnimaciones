@@ -62,8 +62,9 @@ def poses(t):
                 L.append(U["gotita"].en(-40 + x * esc + vx * u + 150 * u * (vx > 0), y, -130 + 30 * math.sin(k), 0.15 + 0.05 * math.sin(k), rz=vx * 0.3, alfa=a * min(1, u * 9), sombra=0))
         q = ap(t, tMil - 0.35, b=tRev)
         if q > 0:
-            L.append(letra("1 MILLÓN", 210, ORO).en(-420, -330, -60, 0.72 * q, mira=True, rz=-5, sombra=70, luz=False))
-            L.append(placa(["DE BURBUJAS"], 88, ORO_O).en(-420, -200, -70, 0.6 * q, mira=True, rz=-3, grosor=12, sombra=60, brilla=0.7))
+            ac = suave(pr(t, tMil + 0.4, tRev + 0.1))                     # la cámara se acerca: el letrero se recoge para no salirse
+            L.append(letra("1 MILLÓN", 210, ORO).en(-415 + 95 * ac, -330 - 6 * ac, -60, (0.60 - 0.15 * ac) * q, mira=True, rz=-5, sombra=70, luz=False))
+            L.append(placa(["DE BURBUJAS"], 88, TINTA2).en(-415 + 95 * ac, -215 - 22 * ac, -70, (0.55 - 0.13 * ac) * q, mira=True, rz=-3, grosor=12, sombra=60, brilla=0.7))
         q = ap(t, tCos - 0.1, b=tF4)
         if q > 0:
             L.append(letra("¡ACHÚ!" if t > tNar else "ji, ji…", 190, ROJO if t > tNar else ORO).en(330, -470, -60, 0.45 * q, mira=True, rz=7 + 4 * math.sin(t * 9), sombra=60, luz=False))

@@ -768,7 +768,7 @@
      "rot": 0,
      "t0": 3.302,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": -98,
@@ -778,7 +778,7 @@
      "rot": 3,
      "t0": 3.313,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": -98,
@@ -788,7 +788,7 @@
      "rot": 3,
      "t0": 3.323,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": 172,
@@ -818,7 +818,7 @@
      "rot": 1,
      "t0": 3.354,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": 334,
@@ -828,7 +828,7 @@
      "rot": 3,
      "t0": 3.364,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": -152,
@@ -838,7 +838,7 @@
      "rot": 1,
      "t0": 3.374,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": -152,
@@ -848,7 +848,7 @@
      "rot": 0,
      "t0": 3.384,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": 10,
@@ -858,7 +858,7 @@
      "rot": 3,
      "t0": 3.393,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": 10,
@@ -868,7 +868,7 @@
      "rot": 0,
      "t0": 3.403,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": 64,
@@ -878,7 +878,7 @@
      "rot": 0,
      "t0": 3.412,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": 64,
@@ -888,7 +888,7 @@
      "rot": 2,
      "t0": 3.422,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": 280,
@@ -898,7 +898,7 @@
      "rot": 1,
      "t0": 3.431,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": 280,
@@ -908,7 +908,7 @@
      "rot": 2,
      "t0": 3.44,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": -44,
@@ -918,7 +918,7 @@
      "rot": 1,
      "t0": 3.449,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": -44,
@@ -928,7 +928,7 @@
      "rot": 0,
      "t0": 3.458,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": 334,
@@ -938,7 +938,7 @@
      "rot": 2,
      "t0": 3.466,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": 334,
@@ -948,7 +948,7 @@
      "rot": 2,
      "t0": 3.475,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": 118,
@@ -958,7 +958,7 @@
      "rot": 2,
      "t0": 3.483,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": 118,
@@ -968,7 +968,7 @@
      "rot": 2,
      "t0": 3.492,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": 226,
@@ -978,7 +978,7 @@
      "rot": 3,
      "t0": 3.5,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": 226,
@@ -988,7 +988,7 @@
      "rot": 0,
      "t0": 3.508,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -998,7 +998,7 @@
      "rot": 2,
      "t0": 3.516,
      "fuera": 12.269,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -1008,7 +1008,7 @@
      "rot": 1,
      "t0": 3.525,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -1018,7 +1018,7 @@
      "rot": 0,
      "t0": 3.532,
      "fuera": 12.276,
-     "fina": false
+     "fina": true
     },
     {
      "x": -152,
@@ -1028,7 +1028,7 @@
      "rot": 1,
      "t0": 3.54,
      "fuera": 12.318,
-     "fina": false
+     "fina": true
     },
     {
      "x": -152,
@@ -1038,7 +1038,7 @@
      "rot": 2,
      "t0": 3.548,
      "fuera": 12.318,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -1048,7 +1048,7 @@
      "rot": 3,
      "t0": 3.556,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -1058,7 +1058,7 @@
      "rot": 1,
      "t0": 3.563,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": -98,
@@ -1068,7 +1068,7 @@
      "rot": 1,
      "t0": 3.571,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": -98,
@@ -1078,7 +1078,7 @@
      "rot": 1,
      "t0": 3.579,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": 172,
@@ -1088,7 +1088,7 @@
      "rot": 0,
      "t0": 3.586,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": 172,
@@ -1098,7 +1098,7 @@
      "rot": 2,
      "t0": 3.593,
      "fuera": 12.298,
-     "fina": false
+     "fina": true
     },
     {
      "x": 388,
@@ -1108,7 +1108,7 @@
      "rot": 2,
      "t0": 3.6,
      "fuera": 12.344,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -1118,7 +1118,7 @@
      "rot": 2,
      "t0": 3.608,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -1128,7 +1128,7 @@
      "rot": 1,
      "t0": 3.615,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": 388,
@@ -1138,7 +1138,7 @@
      "rot": 1,
      "t0": 3.622,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": 388,
@@ -1148,7 +1148,7 @@
      "rot": 3,
      "t0": 3.629,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": 334,
@@ -1158,7 +1158,7 @@
      "rot": 2,
      "t0": 3.636,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": 334,
@@ -1168,7 +1168,7 @@
      "rot": 3,
      "t0": 3.643,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": 280,
@@ -1178,7 +1178,7 @@
      "rot": 3,
      "t0": 3.649,
      "fuera": 12.318,
-     "fina": false
+     "fina": true
     },
     {
      "x": 280,
@@ -1188,7 +1188,7 @@
      "rot": 0,
      "t0": 3.656,
      "fuera": 12.318,
-     "fina": false
+     "fina": true
     },
     {
      "x": 10,
@@ -1198,7 +1198,7 @@
      "rot": 2,
      "t0": 3.663,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": 10,
@@ -1208,7 +1208,7 @@
      "rot": 1,
      "t0": 3.669,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": 64,
@@ -1218,7 +1218,7 @@
      "rot": 0,
      "t0": 3.676,
      "fuera": 12.344,
-     "fina": false
+     "fina": true
     },
     {
      "x": 64,
@@ -1228,7 +1228,7 @@
      "rot": 1,
      "t0": 3.682,
      "fuera": 12.344,
-     "fina": false
+     "fina": true
     },
     {
      "x": -44,
@@ -1258,7 +1258,7 @@
      "rot": 2,
      "t0": 3.702,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": 226,
@@ -1268,7 +1268,7 @@
      "rot": 0,
      "t0": 3.708,
      "fuera": 12.331,
-     "fina": false
+     "fina": true
     },
     {
      "x": -152,
@@ -1318,7 +1318,7 @@
      "rot": 0,
      "t0": 3.738,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": 118,
@@ -1328,7 +1328,7 @@
      "rot": 2,
      "t0": 3.744,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": -206,
@@ -1358,7 +1358,7 @@
      "rot": 2,
      "t0": 3.762,
      "fuera": 12.344,
-     "fina": false
+     "fina": true
     },
     {
      "x": -260,
@@ -1368,7 +1368,7 @@
      "rot": 2,
      "t0": 3.768,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": -260,
@@ -1378,7 +1378,7 @@
      "rot": 3,
      "t0": 3.773,
      "fuera": 12.35,
-     "fina": false
+     "fina": true
     },
     {
      "x": -98,
@@ -21303,6 +21303,7 @@
    ],
    "t0": 0,
    "semilla": 5,
+   "oroK": 0.3,
    "vuelve": "los mundos de T2, que la voz vuelve a contar; aquí se DUPLICAN de 1 a miles",
    "puntos": [
     {
@@ -22034,7 +22035,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22044,7 +22045,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22054,7 +22055,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22084,7 +22085,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22094,7 +22095,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22104,7 +22105,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22114,7 +22115,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22124,7 +22125,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22134,7 +22135,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22144,7 +22145,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22154,7 +22155,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22164,7 +22165,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22174,7 +22175,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22184,7 +22185,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22194,7 +22195,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22204,7 +22205,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22214,7 +22215,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22224,7 +22225,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22234,7 +22235,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22244,7 +22245,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22254,7 +22255,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22264,7 +22265,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.489,
-     "fina": false,
+     "fina": true,
      "gris": 14.584
     },
     {
@@ -22274,7 +22275,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22284,7 +22285,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.496,
-     "fina": false,
+     "fina": true,
      "gris": 14.587
     },
     {
@@ -22294,7 +22295,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.538,
-     "fina": false,
+     "fina": true,
      "gris": 14.604
     },
     {
@@ -22304,7 +22305,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.538,
-     "fina": false,
+     "fina": true,
      "gris": 14.604
     },
     {
@@ -22314,7 +22315,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22324,7 +22325,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22334,7 +22335,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22344,7 +22345,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22354,7 +22355,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22364,7 +22365,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.518,
-     "fina": false,
+     "fina": true,
      "gris": 14.596
     },
     {
@@ -22374,7 +22375,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.564,
-     "fina": false,
+     "fina": true,
      "gris": 14.614
     },
     {
@@ -22384,7 +22385,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22394,7 +22395,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22404,7 +22405,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -22414,7 +22415,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -22424,7 +22425,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22434,7 +22435,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22444,7 +22445,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.538,
-     "fina": false,
+     "fina": true,
      "gris": 14.604
     },
     {
@@ -22454,7 +22455,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.538,
-     "fina": false,
+     "fina": true,
      "gris": 14.604
     },
     {
@@ -22464,7 +22465,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -22474,7 +22475,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -22484,7 +22485,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.564,
-     "fina": false,
+     "fina": true,
      "gris": 14.614
     },
     {
@@ -22494,7 +22495,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.564,
-     "fina": false,
+     "fina": true,
      "gris": 14.614
     },
     {
@@ -22524,7 +22525,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22534,7 +22535,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.551,
-     "fina": false,
+     "fina": true,
      "gris": 14.609
     },
     {
@@ -22584,7 +22585,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -22594,7 +22595,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -22624,7 +22625,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.564,
-     "fina": false,
+     "fina": true,
      "gris": 14.614
     },
     {
@@ -22634,7 +22635,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -22644,7 +22645,7 @@
      "tipo": 1,
      "rot": 0,
      "t0": 12.57,
-     "fina": false,
+     "fina": true,
      "gris": 14.616
     },
     {
@@ -42570,6 +42571,7 @@
    ],
    "t0": 12.094,
    "semilla": 6,
+   "oroK": 0.3,
    "vuelve": "los mismos huecos: ahora todos con la MISMA isla",
    "puntos": [
     {
@@ -42833,10 +42835,10 @@
   },
   {
    "t": 18.02,
-   "u": 0.53662,
+   "u": 0.5,
    "v": 0.02393,
-   "y": 9.1573,
-   "dist": 100.708,
+   "y": 8.5469,
+   "dist": 119.629,
    "incl": 26,
    "giro": -8,
    "fov": 35

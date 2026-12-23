@@ -25,7 +25,7 @@ def T1():
     def s(a, c, K=8):
         d = math.hypot(a // K * K + 4 - 78, c // K * K + 4 - 72)
         return 0.0 if d > 30 else round(tp - .75 + (30 - d) / 30 * .55, 3)  # solo lo que tapa el icono: con 46 asomaba el hueco
-    M = MU.colina(COLINA, s, MU.orilla(192), t_casc=L("T1", w("intro_0", "waterfall") - .25))
+    M = MU.colina(COLINA, s, MU.orilla(192), t_casc=L("T1", w("intro_0", "waterfall") - .6))
     MU.guarda("T1", M, vacio=True)
 
 
@@ -93,10 +93,9 @@ def T8():
     M = MU.Mundo(COLINA)
     M.terreno(A, 0, -128, lambda a, c: 0.0, borde)
     M.cavar([(116, 76, -31)])
-    for q in [(116, 76, -31)] + MU.CASCADA:
-        a, c = COLINA.loc(q[0], q[2])
-        if M.V[a, c, q[1] - b] == 0:
-            M.p(*q, "water", sube=0.0, pop=-5)
+    cs = [(116, 76, -31)] + MU.cae_agua(M)
+    for i, q in enumerate(cs):
+        M.p(*q, "water", sube=0.0, pop=-5, **({"alto": 1} if i > 1 and cs[i - 1][0] == q[0] else {}))
     R = random.Random(5)
     for i, (x, z, h) in enumerate(MU.ARBOLES.values()):
         if math.hypot(x - FOSO[0], z - FOSO[1]) > 19:                  # cima2 está en el borde: tapaba la mazmorra, se va con la tapa
@@ -118,7 +117,7 @@ def T8():
         x, z = COLINA.x0 + COLINA.n - 1 - c, COLINA.z0 + a
         if q["nombre"] == "water" and 86 <= x <= 105 and -19 <= z <= -3 and y == 63 - b:
             q["fuera"] = round(t_ag + math.hypot(x - 96, z + 11) * .035, 3)
-    M.matas(.03)
+    M.matas(.03, pasto=False)
     MU.guarda("T8", M)
     N = MU.Mundo(COLINA)
     N.terreno(B, 0, -128, lambda a, c: 0.0, borde)
@@ -127,7 +126,7 @@ def T8():
     for i, (x, z, h) in enumerate(MU.ARBOLES.values()):
         if math.hypot(x - FOSO[0], z - FOSO[1]) < 19:
             N.roble(x, z, -5, h, semilla=20 + i)
-    N.matas(.04)
+    N.matas(.04, pasto=False)
     MU.guarda("T8tapa", N)
 
 
@@ -179,15 +178,15 @@ def T11():
 
     def s(a, c, K=8):
         d = math.hypot(a // K * K + 4 - 62, c // K * K + 4 - 54)
-        return round(t_col - .8 + d / 60, 3) if d < 44 else round(t_mun + (d - 44) / 45, 3)
+        return round(t_col - .8 + d / 160, 3) if d < 44 else round(t_mun + (d - 44) / 45, 3)
     M = MU.Mundo(HERO)
     M.terreno(T, 0, 0, s, MU.orilla(128))
     hj = [[], []]
     for i, (x, z, h) in enumerate(GRANDES):
         roblon(M, x, z, L("T11", w(H, "two") - .1 + i * .35), h, 3 + i, hj[i])
     for i, (x, z, h) in enumerate(CHICOS):
-        M.roble(x, z, L("T11", w(H, "eight") - .15 + i * .13), h, semilla=40 + i)
-    M.matas(.05)
+        M.roble(x, z, L("T11", w(H, "eight") - .95 + i * .11), h, semilla=40 + i)
+    M.matas(.05, pasto=False)
     MU.guarda("T11", M)
     json.dump(dict(hojas=[[HERO.loc(q[0], q[2])[0], q[1] - HERO.base, HERO.loc(q[0], q[2])[1]] for q in hj[0]], hojas2=[[q[0], q[1] - HERO.base, q[2]] for q in hj[1]]),
               open(MU.os.path.join(MU.SAL, "T11_hojas.json"), "w"))
@@ -199,9 +198,11 @@ def T5():
     t = L("T5", w("dificil_5", "rebuilt")); R = random.Random(3)
     M = MU.colina(COLINA, lambda a, c: 0.0, MU.orilla(192), t_casc=t + 1.7, t_arb=lambda x, z, s: -5, matas=.03)
     ox, oy, oz = COLINA.pto(49.16, 67.6, .72)
+    COLS = {(a, c) for a, _, c in M.B}
     for (a, y, c), b in M.B.items():
         dist = math.hypot(a - ox, c - oz)
-        if y >= 16 or (b["nombre"] != "water" and y >= 14 and dist > 30):
+        canto = any((a + i, c + k) not in COLS for i, k in ((1, 0), (-1, 0), (0, 1), (0, -1)))   # el canto y las charcas del fondo se quedaban parados
+        if y >= 16 or (b["nombre"] != "water" and y >= 14 and dist > 30) or canto or (b["nombre"] == "water" and dist > 48):
             b["pop"] = round(t - .1 + max(0, dist - 40) * .021 + (y - 15) * .012 + R.random() * .12, 3)
     MU.guarda("T5", M)
 
@@ -256,7 +257,7 @@ def T10():
             if top and top > 14 and R.random() < .5:
                 M.B[(a, top, c)]["nombre"] = "netherrack"
                 M.pon(a, top + 1, c, "fire", sube=0.0, pop=round(tf + R.random() * .5, 3))
-    M.matas(.06, sin=lambda a, c: c >= 95 or (abs(a - 63) < 9 and c > 80))
+    M.matas(.06, sin=lambda a, c: c >= 95 or (abs(a - 63) < 9 and c > 80), pasto=False)
     MU.guarda("T10", M)
     M = MU.Mundo(GAL)
     for x in range(36, 92):                                          # pared de tablones con el hueco de 4×4 y piso de la sala
@@ -267,6 +268,8 @@ def T10():
             M.p(x, y, 96, "spruce_planks" if borde else ("oak_log" if x % 9 == 0 else "oak_planks"), sube=0.0, **({"axis": "y"} if x % 9 == 0 and not borde else {}))
         for z in range(97, 116):
             M.p(x, 64, z, "spruce_planks" if (x + z) % 2 else "oak_planks", sube=0.0)
+    for x in (57, 70):                                               # antorchas de verdad en la pared (las llamas flotaban)
+        M.p(x, 67, 97, "wall_torch", sube=0.0, facing="south")
     MU.guarda("T10p", M, vacio=True)
 
 
@@ -394,40 +397,55 @@ def T6():
 HIELO = MU.Marco(0, 0, 128, girado=False, base=50)
 
 
+MENA = (35, 16, 67)
+
+
 def T13():
-    """cueva de hielo RECREADA (26.4) con tres témpanos y una sola mena de esmeralda."""
+    """cueva de hielo RECREADA (26.4): una masa maciza con una sala hueca; por la boca se ven tres témpanos; una sola mena de esmeralda."""
     import random
-    R = random.Random(13); M = MU.Mundo(HIELO, temp=0.0, hum=.4, pack="")
-    CX, CZ, RA = 44, 88, 25
+    R = random.Random(13); M = MU.Mundo(HIELO, temp=0.0, hum=.4, pack=""); b = 50
     t_hi, t_km = L("T13", w("vacia_1", "frozen") - .3), L("T13", w("vacia_2", "three") - .25)
     t_ic = [L("T13", w("vacia_1", "three") - .15 + i * .3) for i in range(3)]
-    TE = [(76, 30, 11, 26), (104, 44, 11, 20), (56, 14, 11, 24)]
-    dentro = MU.orilla(128); b = 50; ruido = lambda x, y, z: math.sin(x * .7 + y * .4) + math.sin(z * .6 - y * .5) + math.sin((x + z) * .33)  # noqa: E731
-    for x in range(128):
+    TE = [(24, 20, 9, 24), (50, 9, 9, 28), (78, 20, 10, 20)]
+    dentro = MU.orilla(128); ruido = lambda x, y, z: math.sin(x * .7 + y * .4) + math.sin(z * .6 - y * .5) + math.sin((x + z) * .33)  # noqa: E731
+
+    def masa(x, y, z):                                               # la montaña de hielo, sin contar la sala
+        q = ((x - 44) / 23) ** 4 + ((z - 88) / 25) ** 4
+        return 0 <= y and (q < 1 if y <= 11 else q + (max(0, y - 9) / 25) ** 3 + ruido(x, y, z) * .035 < 1)
+
+    def hueco(x, y, z):                                              # la sala (z 68–106) y su boca (hasta fuera)
+        if y < 12: return False
+        r = ruido(x * .13, y * .13, z * .13) * .09
+        if z >= 68: return ((x - 44) / 15) ** 2 + ((y - 11) / 16) ** 2 + (max(0, z - 98) / 9) ** 2 + r < 1
+        return ((x - 48) / 7.5) ** 2 + ((y - 11) / 12) ** 2 + r < 1
+    solido = lambda x, y, z: masa(x, y, z) and not hueco(x, y, z)  # noqa: E731
+    atras = lambda y, z: y > 11 and z > 92  # noqa: E731
+    for x in range(20, 69):
+        for z in range(62, 115):
+            for y in range(0, 36):
+                if not solido(x, y, z): continue
+                ve = [(x + i, y + j, z + k) for i, j, k in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1))]
+                if all(solido(*q) and atras(q[1], q[2]) == atras(y, z) for q in ve): continue
+                libre = not solido(x, y + 1, z); piso = y == 11 and hueco(x, 12, z)
+                nom = ("snow_block" if ruido(x, 3, z) > .9 else "blue_ice" if ruido(x, 3, z) < -.9 else "packed_ice") if piso else ("snow_block" if libre and y > 11 else ("blue_ice" if ruido(x, y, z) > 1.0 else "packed_ice"))
+                M.p(x, b + y, z, nom, sube=0.0, **(dict(fuera=round(t_km - .25 + abs(x - 44) * .008 + R.random() * .1, 3)) if atras(y, z) else {}))
+    for x in range(128):                                             # el mar helado alrededor
         for z in range(128):
-            if not dentro(x, z): continue
-            d = math.hypot(x - CX, z - CZ)
-            hielo = ruido(x * .3, 0, z * .3) > .75
-            if d > RA - 4:
-                M.p(x, b + 12, z, "packed_ice" if hielo else "water", sube=0.0)
-                if hielo and R.random() < .6: M.p(x, b + 13, z, "snow_block", sube=0.0)
-                M.p(x, b, z, "blue_ice", sube=0.0)
-            if d < RA + 1:                                          # domo hueco: el piso, la cáscara y la boca al noreste
-                for y in range(0, RA + 4):
-                    e = math.sqrt(d * d + (max(0, y - 8) * 1.25) ** 2) + ruido(x, y, z) * .55
-                    boca = x - CX > -6 and z - CZ < 0 and abs((x - CX) * .8 + (z - CZ) * .6) < 9.5 and y < 24
-                    if y <= 11 and d < RA:
-                        if y >= 9: M.p(x, b + y, z, "snow_block" if y == 11 and ruido(x, 3, z) > -.6 else ("packed_ice" if y < 11 else "blue_ice"), sube=0.0)
-                    elif RA - 6 < e < RA and not (boca and d > 9):
-                        M.p(x, b + y, z, "blue_ice" if ruido(x, y, z) > 1.1 else ("snow_block" if e > RA - 1.2 else "packed_ice"), sube=0.0)
-    for _ in range(70):                                              # carámbanos del techo y estalagmitas
-        a, q = R.random() * 6.28, R.random() * 15; x, z = int(CX + math.cos(a) * q), int(CZ + math.sin(a) * q); k = (x, z)
-        top = next((y for y in range(13, 32) if (x, y, z) in M.B), None)
-        if top and R.random() < .75:
-            
-                q0 = t_hi + R.random() * 1.9; lar = R.randrange(3, 8)
-                for y in range(top - lar, top): M.p(x, b + y, z, "blue_ice" if R.random() < .4 else "packed_ice", sube=0.0, pop=round(q0 + (top - y) * .07, 3))
-        elif q > 7:
+            if not dentro(x, z) or masa(x, 0, z): continue
+            hielo = ruido(x * .3, 0, z * .3) > .75 and not (z < 62 and abs(x - 48) < 12)
+            M.p(x, b + 11, z, "packed_ice" if hielo else "water", sube=0.0)
+            if hielo and R.random() < .8: M.p(x, b + 12, z, "snow_block", sube=0.0)
+            M.p(x, b, z, "blue_ice", sube=0.0)
+            if any(not dentro(x + i, z + k) for i, k in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                for y in range(1, 11): M.p(x, b + y, z, "packed_ice", sube=0.0)      # el canto del mar es hielo: de lado no se ve hueco
+    for _ in range(120):                                             # carámbanos del techo (nunca pegados a la cámara) y estalagmitas en las orillas
+        x, z = R.randrange(31, 58), R.randrange(68, 91)
+        if not hueco(x, 14, z): continue
+        top = next((y for y in range(13, 34) if not hueco(x, y, z)), None)
+        if top and top > 19 and R.random() < .8:
+            q0 = t_hi + R.random() * 1.9; lar = min(R.randrange(3, 8), top - 19)
+            for y in range(top - lar, top): M.p(x, b + y, z, "blue_ice" if R.random() < .4 else "packed_ice", sube=0.0, pop=round(q0 + (top - y) * .07, 3))
+        elif abs(x - 44) > 10 and z > 71:
             for y in range(12, 12 + R.randrange(1, 4)): M.p(x, b + y, z, "packed_ice", sube=0.0)
     for (cx, cz, r, h), t in zip(TE, t_ic):                          # los tres témpanos
         for x in range(cx - r - 2, cx + r + 3):
@@ -435,16 +453,11 @@ def T13():
                 for y in range(1, h + 13):
                     e = math.hypot(x - cx + 1.5 * math.sin(y * .5), z - cz + 1.2 * math.cos(y * .4)) + ruido(x, y, z) * .8
                     lim = r * (1 - max(0, y - 12) / h) ** .7 if y >= 12 else r * .95
-                    if e < lim and (e > lim - 2.6 or y > h + 9): M.p(x, b + y, z, "snow_block" if y > 12 and e > lim - .9 and ruido(x, y, z) > -.4 else ("blue_ice" if ruido(z, y, x) > 1.2 else "packed_ice"), sube=0.0, pop=round(t + (y / (h + 13)) * .55 + R.random() * .1, 3))
-    for k in [k for k in M.B if CX - 17 < k[0] < CX + 5 and 12 <= k[1] < 27 and CZ - 14 < k[2] < CZ + 13 and math.hypot(k[0] - CX, k[2] - CZ) < RA - 7]: M.B.pop(k)   # despeja la vista de la mena
-    for k, q in M.B.items():                                         # la mitad de la cáscara que mira a la cámara se deshace al salir: la cueva queda en corte
-        if k[1] > 13 and k[2] > CZ - 9 and math.hypot(k[0] - CX, k[2] - CZ) < RA + 1: q["fuera"] = round(t_km - .25 + abs(k[0] - CX) * .008 + R.random() * .1, 3)
-    ES = (CX - 10, 15, CZ - 11)                                      # la piedra con UNA esmeralda, a la izquierda de la boca
-    for i in range(-3, 4):
+                    if e < lim and (e > lim - 2.6 or y > h + 9) and dentro(x, z): M.p(x, b + y, z, "snow_block" if y > 12 and e > lim - .9 and ruido(x, y, z) > -.4 else ("blue_ice" if ruido(z, y, x) > 1.2 else "packed_ice"), sube=0.0, pop=round(t + (y / (h + 13)) * .55 + R.random() * .1, 3))
+    for i in range(-4, 5):                                           # la veta de piedra, a ras de la pared; la mena la enciende la capa
         for j in range(-3, 5):
-            for k in range(-2, 3):
-                if i * i + j * j * .7 + k * k * 1.6 < 9.5: M.p(ES[0] + i, b + ES[1] + j, ES[2] + k, "stone" if R.random() < .8 else "andesite", sube=0.0)
-    print("   esmeralda en", ES)
+            q = (MENA[0] + i, MENA[1] + j, MENA[2])
+            if i * i * .5 + j * j * .8 + ruido(i * 1.7, j * 1.3, 1) * 1.6 < 5.2 and solido(*q): M.p(q[0], b + q[1], q[2], "stone" if R.random() < .8 else "andesite", sube=0.0)
     MU.guarda("T13", M, vacio=True)
 
 

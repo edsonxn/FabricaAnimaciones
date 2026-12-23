@@ -85,7 +85,7 @@
    "popAdelanto": 1000000.0,
    "desfase": -200,
    "hunde": 201.184,
-   "hundeK": 0.3
+   "hundeK": 0.015
   },
   {
    "tipo": "vida_mc"
@@ -1274,7 +1274,7 @@
      "altoR": 6,
      "t0": 0,
      "t1": 37.14,
-     "n": 90,
+     "n": 26,
      "semilla": 6
     }
    ]

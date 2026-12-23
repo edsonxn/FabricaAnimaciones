@@ -100,8 +100,8 @@
     4
    ],
    "aparece": [
-    0.25,
-    1.15
+    -1,
+    -0.5
    ],
    "disuelve": [
     6.068,
@@ -190,12 +190,12 @@
      67
     ],
     [
-     67,
+     68,
      11.2,
      73.4
     ],
     [
-     73.4,
+     73,
      11.2,
      73.4
     ]
@@ -205,25 +205,6 @@
    "t1": 99,
    "ancla": "fuego",
    "estrella": "«set it on FIRE» → el cráneo arde con el fuego del propio juego → principio 1"
-  },
-  {
-   "tipo": "fuego_mc",
-   "puntos": [
-    [
-     57.5,
-     7.9,
-     97.7
-    ],
-    [
-     70.5,
-     7.9,
-     97.7
-    ]
-   ],
-   "tam": 0.9,
-   "t0": -1,
-   "t1": 9.778,
-   "vuelve": "las antorchas de la sala, que alumbren"
   },
   {
    "tipo": "ente_mc",
@@ -261,42 +242,29 @@
    "vuelve": "«the team contacted…»: el equipo llega a ver el cuadro"
   },
   {
-   "tipo": "item_mc",
-   "png": "item/filled_map.png",
-   "xyz": [
+   "tipo": "cuadro_grande_mc",
+   "png": "/videos/mc_pack_seed/atlas/voxel/foto_zet.png",
+   "en": [
     64,
-    9.2,
-    95
+    8.9,
+    95.2
    ],
-   "tam": 2.2,
-   "giro": [
-    0,
-    12,
-    0
+   "lado": [
+    3.3,
+    2.06
    ],
-   "aparece": 7.068,
-   "op": [
-    [
-     6.968,
-     0
-    ],
-    [
-     7.068,
-     1
-    ],
-    [
-     9.978,
-     1
-    ],
-    [
-     10.078000000000001,
-     0
-    ]
+   "aparece": [
+    7.018,
+    7.568
    ],
-   "flota": true,
-   "t0": 7.068,
+   "disuelve": [
+    9.078000000000001,
+    9.528
+   ],
+   "t0": 7.018,
    "ancla": "foto",
-   "estrella": "«he SENT it to them» → la captura guardada flota en el hueco donde estaba el cuadro → principio 1"
+   "vuelve": "no es el cuadro: es la captura guardada, que ocupa su lugar",
+   "estrella": "«his ORIGINAL SCREENSHOT from 2010… he SENT it to them» → la captura guardada aparece colgada en el hueco donde estaba el cuadro y se manda deshecha en píxeles → principio 1"
   },
   {
    "tipo": "ente_mc",
@@ -330,13 +298,13 @@
      "fuentes": [
       [
        57.5,
-       8.6,
-       97.7
+       7.85,
+       97.4
       ],
       [
        70.5,
-       8.6,
-       97.7
+       7.85,
+       97.4
       ]
      ],
      "t0": 0,
@@ -589,22 +557,22 @@
   },
   {
    "t": 16.209,
-   "u": 0.46338,
-   "v": 0.56104,
-   "y": 7.3262,
-   "dist": 24.414,
+   "u": 0.43896,
+   "v": 0.57935,
+   "y": 5.4952,
+   "dist": 15.869,
    "incl": 6,
-   "giro": 6,
+   "giro": 14,
    "fov": 35
   },
   {
    "t": 19.108,
-   "u": 0.5,
-   "v": 0.54883,
-   "y": 7.9366,
-   "dist": 28.076,
-   "incl": 3,
-   "giro": -4,
+   "u": 0.47559,
+   "v": 0.56104,
+   "y": 7.021,
+   "dist": 21.973,
+   "incl": 4,
+   "giro": 0,
    "fov": 35
   },
   {

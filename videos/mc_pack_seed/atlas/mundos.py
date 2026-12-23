@@ -58,6 +58,14 @@ class Mundo(BQ.Mundo):
         super().__init__(temp, hum)
         self.B = _B(); self.m = marco; self.pack = pack
 
+    def _forma(self, b):                    # el agua con agua encima llena el cubo (16/16), como en el juego: con 14/16 la cascada salía en rebanadas
+        if b["nombre"] != "water" or not b["props"].get("alto"):
+            return super()._forma(b)
+        if not hasattr(self, "_fagua"):
+            cara = lambda d: dict(texture="block/water_still", tintindex=0, cullface=d)  # noqa: E731
+            self._fagua = ([([dict(faces={d: cara(d) for d in BQ.DIRS}, **{"from": [0, 0, 0], "to": [16, 16, 16]})], False, 0, 0)], False, False, "agua")
+        return self._fagua
+
     def p(self, x, y, z, nombre, **k):      # pon en coordenadas REALES
         a, c = self.m.loc(x, z)
         self.pon(a, y - self.m.base, c, nombre, **k)
@@ -160,7 +168,7 @@ class Mundo(BQ.Mundo):
         for k in range(alto):
             self.p(x, y + k, z, tronco, sube=s, pop=t + k * .05, fuera=fuera, axis="y")
 
-    def matas(self, cuantas=.03, semilla=9, flores=.012, sin=lambda x, z: False):
+    def matas(self, cuantas=.03, semilla=9, flores=.012, sin=lambda x, z: False, pasto=True):
         R = random.Random(semilla)
         for (a, y, c), b in list(self.B.items()):
             if b["nombre"] != "grass_block" or self.get(a, y + 1, c) is not None:
@@ -168,6 +176,7 @@ class Mundo(BQ.Mundo):
             r = R.random()
             if sin(a, c) or r > cuantas + flores:
                 continue
+            if r < cuantas and not pasto: continue                   # el pasto alto llegó en Beta 1.6: en mundos Alpha no va
             self.pon(a, y + 1, c, "short_grass" if r < cuantas else R.choice(("poppy", "dandelion")), sube=b["sube"], pop=b["sube"] + DR + R.random() * .5)
 
 
@@ -263,16 +272,26 @@ ARBOLES = dict(cima1=(120, -41, 6), cima2=(117, -36, 4), der1=(133, -28, 5), der
 CASCADA = [(115, y, -31) for y in range(76, 71, -1)] + [(114, 71, -31), (114, 70, -31), (113, 70, -31), (113, 69, -31), (112, 69, -31), (112, 68, -31), (111, 68, -31), (110, 68, -31)]
 
 
+def cae_agua(M, x=115, y=76, z=-31, tope=26):
+    """el agua como en el juego: cae mientras haya aire debajo y, si topa, corre un bloque al oeste (sin saltos en diagonal: se veían cubos sueltos)."""
+    aire = lambda x, y: M.V[(*M.m.loc(x, z), y - M.m.base)] == 0  # noqa: E731
+    sal = []
+    while len(sal) < tope and aire(x, y):
+        sal.append((x, y, z))
+        if aire(x, y - 1): y -= 1
+        else: x -= 1
+    return sal
+
+
 def colina(marco, sube, dentro=lambda a, c: True, t_arb=lambda x, z, s: s + DR + .1, t_casc=0, arboles=True, matas=.03, semilla_extra=7, pack="programmer_art"):
     """el terreno real de pack.png con sus árboles (sitios sacados del icono), la cascada de (116, 76, −31) y bosque alrededor."""
     T = np.load(os.path.join(SAL, "_pack.npy"))
     M = Mundo(marco, pack=pack)
     M.terreno(T, 0, -128, sube, dentro)
     M.cavar([(116, 76, -31)])
-    for i, q in enumerate([(116, 76, -31)] + CASCADA):
-        a, c = marco.loc(q[0], q[2])
-        if M.V[a, c, q[1] - marco.base] == 0:
-            M.p(*q, "water", sube=M.subeR(q[0], q[2]), pop=t_casc + i * .07)
+    cs = [(116, 76, -31)] + cae_agua(M)
+    for i, q in enumerate(cs):
+        M.p(*q, "water", sube=M.subeR(q[0], q[2]), pop=t_casc + i * .055, **({"alto": 1} if i > 1 and cs[i - 1][0] == q[0] else {}))
     if arboles:
         for i, (x, z, h) in enumerate(ARBOLES.values()):
             M.roble(x, z, t_arb(x, z, M.subeR(x, z)), h, semilla=20 + i)
@@ -289,7 +308,7 @@ def colina(marco, sube, dentro=lambda a, c: True, t_arb=lambda x, z, s: s + DR +
             puestos.append((x, z))
             M.roble(x, z, t_arb(x, z, M.subeR(x, z)), R.choice((4, 5, 6)), semilla=len(puestos))
     if matas:
-        M.matas(matas)
+        M.matas(matas, pasto=False)
     return M
 
 

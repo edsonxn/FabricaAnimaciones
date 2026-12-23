@@ -28,7 +28,10 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 - Atlas: Gavilán (`mc-atlas-semillas`) dirigió las 15 tomas con chequeo 0 ERROR (385,4 s = 52 %); espera GPU detrás de cod_easter_eggs.
 - ◐ 23-dic tarde · clips: `plan_frases.py` → `busquedas.json` (86 beats) → `bajar` + `medios` en turno (`_bajar.log`); luego `fx hoja` con FAB_SIN_ATLAS=1 (`_hoja.log`). Al terminar: MIRAR las hojas de medios (§R71: caras, texto, otro juego → `--rehacer`) y la de FX.
 - El disco E: ya NO es problema: la sesión de recuperación copió todo a C: y lo comprobó (0 dañados); ya no hay junctions (`dir /AL` vacío).
-- ◐ Atlas (Gavilán, 23-dic 14:05): las 15 tomas DIRIGIDAS y horneadas, `chequeo` y `repetidos` en 0 ERROR (`atlas/revisa.py`); NINGUNA vista todavía en cuadros ni renderizada. Los cuadros sueltos (`atlas/cuadros.py` + `cuadros.json`) esperan turno de GPU → `previews/atlas/<T>_hojaN.jpg`. Sigue: mirar hojas (T1 primero) → revisor aparte → «revisión pre-render ✔ Tn» → render → `atlas/tomas/_lista.json`.
+- ◐ Atlas (Gavilán, 23-dic 15:05): 15 tomas dirigidas, 3 rondas de cuadros miradas por el director y corregidas (`atlas/tomas.py`, `tomas_def.py`, `mundos.py`, `capas_seed.js`); 4.ª ronda de cuadros en la fila (`atlas/cuadros.log`, hojas en `previews/atlas/`). FALTA: revisor aparte (`docs/revisor_atlas.md`) → render por turno a `atlas/render/<T>.mp4` (T1 primero, medir ritmo) → `atlas/tomas/_lista.json` y aviso a mc-video. Nada renderizado.
+  - revisión pre-render ✔ T1 (revisor aparte n.º 3, 2026-12-23, hojas `previews/atlas/T1_hoja1-4.jpg`; dos rondas ✗ antes: cascada en cubos sueltos y fin del mar a la derecha, arreglados)
+  - revisión pre-render ✔ T6 (revisor aparte, 2026-12-23, hojas `previews/atlas/T6_hoja1-4.jpg`; menores opcionales)
+  - T1 renderizada y entregada (38,5 s de GPU para 18,7 s: caben las 15, sin recorte). Cada toma sale con `atlas/entrega.py Tn` por turno (exige su ✔, comprueba el mp4 y escribe `atlas/tomas/_lista.json`). T2-T5, T7-T15: con revisor aparte (23-dic, tarde).
   Rehacer: `python -X utf8 atlas/mundos.py <T>` (hornea) · `atlas/tomas.py <T>` (cámara y capas) · `atlas/revisa.py <T>`. T6 usa las fotos de `T6caras`, que van antes.
 
 ## Hecho

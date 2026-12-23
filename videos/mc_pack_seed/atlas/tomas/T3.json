@@ -108,7 +108,7 @@
    "popAdelanto": 1000000.0,
    "desfase": 17.612,
    "hundeK": 0.1,
-   "hunde": 3.076,
+   "hunde": 3.396,
    "hondo": 34,
    "_horneados": [
     [
@@ -421,12 +421,12 @@
      67
     ],
     [
-     67,
+     68,
      11.2,
      73.4
     ],
     [
-     73.4,
+     73,
      11.2,
      73.4
     ]
@@ -515,8 +515,8 @@
    ],
    "t0": 18.012,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "el mismo cuadro: aquí se ve nacer y en T10 se atraviesa"
   },
@@ -539,8 +539,8 @@
    ],
    "t0": 18.982,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -563,8 +563,8 @@
    ],
    "t0": 19.072,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -587,8 +587,8 @@
    ],
    "t0": 19.162,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -611,8 +611,8 @@
    ],
    "t0": 19.252,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -635,8 +635,8 @@
    ],
    "t0": 19.342,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -659,8 +659,8 @@
    ],
    "t0": 19.432,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -683,8 +683,8 @@
    ],
    "t0": 19.522,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -707,8 +707,8 @@
    ],
    "t0": 19.612,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -731,8 +731,8 @@
    ],
    "t0": 19.702,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -755,8 +755,8 @@
    ],
    "t0": 19.792,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -779,8 +779,8 @@
    ],
    "t0": 19.882,
    "disuelve": [
-    20.438,
-    20.888
+    20.757999999999996,
+    21.208
    ],
    "vuelve": "los demás cuadros de la misma pared"
   },
@@ -1076,7 +1076,7 @@
    "fov": 35
   },
   {
-   "t": 20.438,
+   "t": 20.758,
    "u": 0.54272,
    "v": 0.72583,
    "y": 7.9366,

@@ -312,10 +312,11 @@
      1
     ]
    ],
-   "t0": 9.778,
-   "paso": 0.62,
+   "t0": 9.128,
+   "de": 4.488,
+   "paso": 0.55,
    "op": 1,
-   "t1": 13.218,
+   "t1": 13.468,
    "ancla": "focos",
    "estrella": "«how much the COPPER BULBS on the walls had OXIDIZED» → los focos pasan de naranja a verde, cada uno hasta donde le toca → principio 2"
   },
@@ -560,11 +561,11 @@
   {
    "t": 18.42,
    "u": 0.51221,
-   "v": 0.53662,
+   "v": 0.53052,
    "y": 1.8331,
-   "dist": 50.049,
-   "incl": 36,
-   "giro": 14,
+   "dist": 59.814,
+   "incl": 38,
+   "giro": 12,
    "fov": 35
   }
  ]

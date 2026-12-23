@@ -7,6 +7,7 @@ Un solo mundo 3D con luz, piso y fondo; la cámara VIAJA entre estaciones; el da
 | `face.js` | motor (brillo, tono, grano), cámara por claves, voz por palabras (`w`), letreros que se miden |
 | `feria.js` | plató «Feria»: noche, rueda, puestos, `cartel` (saca/marca/apaga celdas), `gente`, `martillo`, `monedas`, `ruedo`, `teatro`, `mesa`, `boleto`, `hojaCal`, `cohetes`, `confeti` |
 | `canon.js` + `canon/` | plató «Cañón» (2.ª jornada): Juchipila y la carretera a Zacatecas con relieve REAL; ver «Plató Cañón» abajo |
+| `pro.js` | capa PRO opt-in (3.ª jornada): vecinos con cara y gestos, puestos llenos, mano, monedas de metal; ver «Capa PRO» |
 | `seco.mjs` | `node … <v>`: ensayo SIN GPU, dice qué palabra o pieza truena. Siempre antes de formarse en la fila |
 | `render.py` | `--cuadros t…` (hoja) · `--revisa` (candado de letreros + `codigo/sfx.json`) · sin nada = mudo |
 | `tiempos.py` · `mezcla.py` | línea de tiempo desde la voz; mezcla con los SFX que declaró el reel (`--final` = MASTER) |
@@ -36,3 +37,18 @@ Para noticias del cañón, carreteras, gobierno y pueblo. En `montar` llega como
 - **Honestidad:** casas, iglesias y árboles son de maqueta: decirlo en `ui.fuente`. Fuera del recorte el relieve es espejo (relleno): nunca como tema. `bache` SOLO con foto o fuente de esos baches.
 - **Encuadre sin gastar GPU:** el módulo devuelve `mira()` y `node nucleo/face3d/seco.mjs <v> [módulo] --mira t1 t2…` dice en qué píxel cae cada pieza. Los letreros que miran a la cámara se mueven DESPUÉS de fijar la cámara.
 - Ejemplos: `videos/_kit_atlas3d/ajolote/2026-12-21_face2/codigo/{canon,llegada}.js`.
+
+## Capa PRO (Ajolote, 3.ª jornada, 22-dic-2026) — usarla en TODO reel nuevo
+Los reels viejos no cambian (comprobado: 5 cuadros con diferencia 0). Se prende en `montar({ …, PR, … })`:
+```js
+P = PR.mejora(P);                       // gente, feria y monedas mejoradas, mismos argumentos
+mo.pro(esc, { ao: .9, foco: 3.4 });     // sombra de contacto, fondo desenfocado, reflejos del metal
+ui.cam = cam; ui.vigila('NOMBRE', objeto3D, { tema: true });   // candados
+return { dur, cuadro, sfx, mira, estela: 20 };                 // barrido de cámara en los viajes
+```
+- **Actuar:** cada persona acepta `cara` (neutro, feliz, susto, duda, triste, enojo, picaro), `gesto` (cabeza, hombros, carga, trompeta, senala) con `g` 0-1, `mira`, `alza`, `paso`. El protagonista lleva ropa fija (`ropa, paliacate, bigote, som, piel`) y tiene UNA acción propia por escena; no el mismo gesto dos veces seguidas.
+- **Feria:** `sin: [[x0,x1]]` = tramo sin puestos ni gente; `sinGente` = puestos sí, paseantes no (donde un señalamiento o una pieza se confundiría con ellos).
+- **Piezas:** `PR.redonda` (caja con filo que atrapa luz), `PR.mano()` (punta en x −.42, y .21).
+- **Títulos:** `entra: 'letras'` solo en remates, y arranca 0.15-0.2 s antes de la palabra.
+- **Candados nuevos de `--revisa`:** «letrero X tapa Y» (Y = rótulo o cara vigilada; `tapa: false` si es solo tema) y «plano vacío» (> 0.55 s sin ningún `tema` en cuadro). En `seco.mjs` las siluetas son de mentiras: ahí «plano vacío» puede ser falso, el bueno es `render.py --revisa`.
+- **Errores ya vistos:** el golpe de cámara dentro del barrido duplicaba el remate (por eso `F.OBT`); letrero 2D sobre la foto del grupo → colgarlo en 3D; papel picado saturado detrás del título; instrumentos flotando sin músico.

@@ -45,9 +45,11 @@ export function camara(cam, claves, t, pulso = 1) {
   cam.lookAt(mx + .02 * pulso * Math.sin(t * .7 + 2), my, mz);
   cam.fov = mez(a.f ?? 38, b.f ?? 38, k); cam.updateProjectionMatrix();
 }
+/** obturador: mientras se promedian las copias del barrido, el golpe de cámara se queda en el instante del cuadro (si no, el remate sale doble) */
+export const OBT = { t: null };
 /** golpe de cámara (sello, martillo): amplitud que se apaga */
 export function golpe(cam, t, ta, fuerza = .12) {
-  const s = t - ta; if (s < 0 || s > .5) return;
+  const s = (OBT.t ?? t) - ta; if (s < 0 || s > .5) return;
   const g = fuerza * Math.exp(-9 * s);
   cam.position.x += g * Math.sin(s * 71); cam.position.y += g * Math.cos(s * 83); cam.rotation.z += g * .12 * Math.sin(s * 60);
 }
@@ -72,10 +74,27 @@ export function motor() {
       float n=fract(sin(dot(gl_FragCoord.xy+t*61.,vec2(12.9898,78.233)))*43758.5453); gl_FragColor=vec4(srgb(tono(x))+(n-.5)*.018,1.); }`,
     { a: { value: A.texture }, b: { value: B[0].texture }, c: { value: C[0].texture }, br: { value: .9 }, vi: { value: .55 }, t: { value: 0 }, os: { value: 0 }, tinte: { value: new THREE.Vector3(1, 1, 1) } });
   const pasa = (m, d) => { q.material = m; r.setRenderTarget(d); r.render(esc, cam); };
+  let pro = null;
   return {
     r, canvas: r.domElement, fin,
+    /** acabado PRO (opt-in, llamarlo en `montar`): sombra de contacto, fondo suavemente desenfocado y reflejos para el metal. o = {ao, foco: metros detrás del sujeto donde empieza, borron} */
+    pro(escena, o = {}) {
+      A.depthTexture = new THREE.DepthTexture(W, H, THREE.UnsignedIntType); const w2 = W / 2, h2 = H / 2, ao = [rt(w2, h2), rt(w2, h2)], df = [rt(w2, h2), rt(w2, h2)], un = { z: { value: A.depthTexture }, nf: { value: new THREE.Vector2(.1, 160) }, tg: { value: new THREE.Vector2(1, 1) }, enf: { value: new THREE.Vector3(12, 4, 14) } };
+      const lin = 'uniform sampler2D z; uniform vec2 nf,tg; uniform vec3 enf; float Z(vec2 p){float d=texture2D(z,p).r*2.-1.; return 2.*nf.x*nf.y/(nf.y+nf.x-d*(nf.y-nf.x));} float coc(float d){return smoothstep(enf.x+enf.y,enf.x+enf.z,d);}';
+      const mAO = mat(lin + `vec3 V(vec2 p){float d=Z(p); return vec3((p*2.-1.)*tg*d,-d);}
+        void main(){ vec3 P=V(u); if(-P.z>70.){gl_FragColor=vec4(1.);return;} vec3 n=normalize(cross(dFdx(P),dFdy(P))); float g=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.2831, s=0.; vec2 e=.62/(tg*2.*-P.z);
+          for(int i=0;i<16;i++){ float f=(float(i)+.5)/16., a=g+float(i)*2.4; vec3 v=V(u+vec2(cos(a),sin(a))*f*e)-P; float vv=dot(v,v), vn=dot(v,n); s+=max(0.,vn-.012-.002*-P.z)/(vv+.03)*step(vv,1.3); }
+          gl_FragColor=vec4(vec3(clamp(1.-s*.15,0.,1.)),1.); }`, un);
+      const bAO = mat(lin + 'uniform sampler2D a; uniform vec2 d; void main(){float c=Z(u),s=0.,p=0.; for(int i=-4;i<=4;i++){vec2 q=u+d*float(i); float w=exp(-float(i*i)/8.)*exp(-abs(Z(q)-c)*3.); s+=texture2D(a,q).r*w; p+=w;} gl_FragColor=vec4(vec3(s/p),1.);}', { ...un, a: { value: null }, d: { value: new THREE.Vector2() } });
+      const bDF = mat(lin + 'uniform sampler2D a; uniform vec2 d; void main(){vec3 s=vec3(0.); float p=0.; for(int i=-7;i<=7;i++){vec2 q=u+d*float(i); float w=exp(-float(i*i)/22.)*(coc(Z(q))+.004); s+=min(texture2D(a,q).rgb,vec3(5.))*w; p+=w;} gl_FragColor=vec4(s/p,1.);}', { ...un, a: { value: null }, d: { value: new THREE.Vector2() } });
+      const fP = mat(lin + fin.fragmentShader.replace('varying vec2 u;', '').replace('vec3 base=texture2D(a,u).rgb;', 'vec3 base=texture2D(a,u).rgb; float k=coc(Z(u)), l=max(base.r,max(base.g,base.b)); base*=mix(1.,texture2D(oc,u).r,fao*(1.-smoothstep(.9,1.6,l))); base=mix(base,texture2D(df,u).rgb,k);').replace('uniform vec3 tinte;', 'uniform vec3 tinte; uniform sampler2D oc,df; uniform float fao;'), { ...fin.uniforms, ...un, oc: { value: ao[0].texture }, df: { value: df[0].texture }, fao: { value: o.ao ?? .85 } });
+      if (escena && o.entorno !== false) { const e = new THREE.Scene(), g = new THREE.Mesh(new THREE.SphereGeometry(20, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, vertexShader: 'varying vec3 p; void main(){p=normalize(position); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec3 p; void main(){vec3 c=mix(vec3(.30,.13,.10),vec3(.16,.10,.34),smoothstep(-.3,.6,p.y)); c+=vec3(2.6,1.5,.7)*smoothstep(.86,1.,dot(p,normalize(vec3(-.5,.65,.6)))); c+=vec3(1.4,.3,.8)*smoothstep(.9,1.,dot(p,normalize(vec3(.9,.25,-.3)))); c+=vec3(1.5,.9,.4)*smoothstep(.05,.0,abs(p.y-.12))*step(.5,fract(atan(p.x,p.z)*4.)); gl_FragColor=vec4(c,1.);}' })); e.add(g); const pm = new THREE.PMREMGenerator(r); escena.environment = pm.fromScene(e, .03).texture; }
+      pro = { ao, df, un, mAO, bAO, bDF, fP, o };
+    },
     pinta(escena, camP, t) {
       r.setRenderTarget(A); r.render(escena, camP);
+      if (pro) { const { ao, df, un, mAO, bAO, bDF, o } = pro, T = Math.tan(camP.fov * Math.PI / 360); un.nf.value.set(camP.near, camP.far); un.tg.value.set(T * camP.aspect, T); un.enf.value.set(o.sujeto?.() ?? camP.position.z, o.foco ?? 3.2, (o.foco ?? 3.2) + 13); pasa(mAO, ao[0]);
+        for (const [m, X, src, px] of [[bAO, ao, ao[0], 1], [bDF, df, A, o.borron ?? 1.15]]) { m.uniforms.a.value = src.texture; m.uniforms.d.value.set(px / X[1].width, 0); pasa(m, X[1]); m.uniforms.a.value = X[1].texture; m.uniforms.d.value.set(0, px / X[0].height); pasa(m, X[0]); } }
       umbral.uniforms.a.value = A.texture; pasa(umbral, B[0]);
       for (const [X, src, n] of [[B, B[0], 1], [C, B[0], 2]]) {
         let e = src;
@@ -84,7 +103,7 @@ export function motor() {
           borron.uniforms.a.value = X[1].texture; borron.uniforms.d.value.set(0, 1 / X[0].height); pasa(borron, X[0]); e = X[0];
         }
       }
-      fin.uniforms.t.value = t; pasa(fin, null);
+      fin.uniforms.t.value = t; pasa(pro ? pro.fP : fin, null);
     },
   };
 }
@@ -130,6 +149,12 @@ export function letreros() {
   ui.titulo = (txt, y, t, ta, tb = 1e9, o = {}) => {
     const a = 1 - pr(t, tb - .18, .18), e = rebote(pr(t, ta, .34)); if (t < ta || a <= 0) return;
     const x = o.x ?? W / 2, tam = ajusta(txt, TIT, o.tam ?? 120, o.max ?? 940), w = g.measureText(txt).width;
+    if (o.entra === 'letras') {   // cada letra cae y se asienta: contorno de todas primero, relleno después
+      const b = tam * .17, L = [...txt], col = o.col ?? COL.crema, d = g.createLinearGradient(0, -tam * .45, 0, tam * .45); d.addColorStop(0, '#fff'); d.addColorStop(.45, col); d.addColorStop(1, col);
+      const dibuja = f => { let q = -w / 2; L.forEach((c, i) => { g.font = `${tam}px ${TIT}`; const an = g.measureText(c).width, k = pr(t, ta + i * Math.min(.024, .2 / L.length), .2), v = rebote(k); if (k > 0) bajo(x, y, 1, o.rot ?? 0, a * cl(k * 4), () => { g.font = `${tam}px ${TIT}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.translate(q + an / 2, -(1 - v) * tam * .9); g.rotate((1 - v) * (i % 2 ? .5 : -.5)); f(c, b, d); }); q += an; }); };
+      dibuja((c, b) => { g.strokeStyle = '#1a0d1e'; g.lineWidth = b; g.strokeText(c, 0, tam * .1 + tam * .065); g.strokeText(c, 0, tam * .1); }); dibuja((c, b, d) => { g.fillStyle = d; g.fillText(c, 0, tam * .1); });
+      anota(txt, x, y, w + 14, tam * .92, a * cl(pr(t, ta, .3)), o); return { w, tam };
+    }
     bajo(x, y, e, o.rot ?? 0, a, () => {
       g.font = `${tam}px ${TIT}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
       const b = tam * .17; g.strokeStyle = '#1a0d1e'; g.lineWidth = b; g.strokeText(txt, 0, tam * .1 + tam * .065); g.strokeText(txt, 0, tam * .1);
@@ -206,8 +231,21 @@ export function letreros() {
       const x = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), y = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0);
       if (x > 8 && y > 8) f.push(`${t.toFixed(2)} s · «${a.id}» encima de «${b.id}»`);
     }
+    // candados de la 3.ª jornada (solo si el reel declara `ui.cam` y `ui.vigila`): letrero que tapa un rótulo o una cara del mundo 3D, y plano sin nada que ver
+    if (ui.cam && ui.vig.length) {
+      let hay = 0; ui.cam.updateMatrixWorld();
+      for (const { id, o, tema, tapa } of ui.vig) {
+        let vis = true; for (let p = o; p; p = p.parent) if (!p.visible || p.scale.x < .3) vis = false; if (!vis) continue; o.updateWorldMatrix(true, true); const B = new THREE.Box3().setFromObject(o); if (B.isEmpty()) continue;
+        let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9, det = false; for (let i = 0; i < 8; i++) { const p = new THREE.Vector3(i & 1 ? B.max.x : B.min.x, i & 2 ? B.max.y : B.min.y, i & 4 ? B.max.z : B.min.z).project(ui.cam); if (p.z > 1) det = true; const X = (p.x + 1) / 2 * W, Y = (1 - p.y) / 2 * H; x0 = Math.min(x0, X); x1 = Math.max(x1, X); y0 = Math.min(y0, Y); y1 = Math.max(y1, Y); } if (det) continue;
+        const en = Math.max(0, Math.min(W, x1) - Math.max(0, x0)) * Math.max(0, Math.min(H, y1) - Math.max(0, y0)); if (tema) hay += en / (W * H);
+        if (tapa !== false && en > .5 * (x1 - x0) * (y1 - y0)) for (const b of C) { const x = Math.min(x1, b.x1) - Math.max(x0, b.x0), y = Math.min(y1, b.y1) - Math.max(y0, b.y0); if (x > 0 && y > 0 && x * y > .14 * Math.min((x1 - x0) * (y1 - y0), 4 * (b.x1 - b.x0) * (b.y1 - b.y0))) f.push(`${t.toFixed(2)} s · letrero «${b.id}» tapa «${id}»`); }
+      }
+      if (ui.vig.some(q => q.tema)) { if (hay > .035 || t < ui.ultT) ui.vac = t; ui.ultT = t; if (t - ui.vac > .55) f.push(`${t.toFixed(2)} s · plano vacío: nada del tema en cuadro`); }
+    }
     return f;
   };
+  /** declara un objeto 3D que NO se puede tapar (rótulo, cara) y/o que cuenta como tema del plano. o = {tema, tapa:false} */
+  ui.vig = []; ui.vac = 0; ui.ultT = 0; ui.vigila = (id, o, q = {}) => { ui.vig.push({ id, o, ...q }); return o; };
   return ui;
 }
 

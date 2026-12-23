@@ -47,7 +47,7 @@ export function feria(esc, o = {}) {
     for (let i = 0; i < 9; i++) { malla(new THREE.SphereGeometry(.07, 8, 6), luz(FOCOS[i % 5], 2.6), -1.6 + i * .4, 2.72, 1.32, p, false); }
     const pl = new THREE.PointLight('#ffb765', 9, 6, 1.8); pl.position.set(0, 2.3, .7); p.add(pl);
   };
-  puesto(-7.4, -4.2, .62, '#e8283c', 'ELOTES'); puesto(7.6, -4.6, -.62, '#1f6fd6', 'CHURROS'); puesto(-10.4, .8, 1.05, '#19a75b', 'TIRO AL BLANCO'); puesto(14, -3.4, -.5, '#e01e79', 'BUÑUELOS');
+  puesto(-7.4, -4.2, .62, '#e8283c', 'ELOTES'); puesto(7.6, -4.6, -.62, '#1f6fd6', 'CHURROS'); if (!o.sinTiro) puesto(-10.4, .8, 1.05, '#19a75b', 'TIRO AL BLANCO'); puesto(14, -3.4, -.5, '#e01e79', 'BUÑUELOS');
   // fondo largo: hilera de carpas y focos para las estaciones a los lados (o.ancho = media anchura)
   for (let x = -(o.ancho ?? 0), i = 0; x <= (o.ancho ?? -1); x += 5.2, i++) { if (Math.abs(x) < 9) continue; const c = ['#e8283c', '#1f6fd6', '#19a75b', '#e01e79', '#ff8a3c'][i % 5], z = -9 - 2 * azar(i), h = 2.6 + azar(i + 4); caja(4, h, 2.4, barro(c), x, h / 2, z, G); const te = malla(new THREE.ConeGeometry(3.3, 1.7, 4), new THREE.MeshStandardMaterial({ map: toldo(c, '#fff4dc'), roughness: .8 }), x, h + .85, z, G); te.rotation.y = Math.PI / 4; for (let j = 0; j < 7; j++) malla(new THREE.SphereGeometry(.09, 8, 6), luz(FOCOS[(i + j) % 5], 2.4), x - 2 + j * .66, h + .05, z + 1.75, G, false); }
   // papel picado: hileras de lado a lado que ondean
@@ -63,8 +63,9 @@ export function feria(esc, o = {}) {
   // hilos de focos
   const bom = []; [[V3(-9, 7.6, -3), V3(5, 9.4, -8)], [V3(9, 7.4, -3), V3(-5, 9.2, -8)], [V3(-9.5, 6.4, 3), V3(-6, 8.6, -7)], [V3(9.5, 6.4, 3), V3(6, 8.6, -7)]].forEach(([a, b], k) => cable(a, b, 1.1, 20, (v, i) => { const m = malla(new THREE.SphereGeometry(.1, 8, 6), new THREE.MeshBasicMaterial(), v.x, v.y - .12, v.z, G, false); bom.push([m, FOCOS[(i + k) % 5], i]); }));
   const c1 = new THREE.Color();
-  return { G, sol, mueve(t) {
-    cielo.material.uniforms.t.value = t; giro.rotation.z = t * .16;
+  // xCam: el cielo y el adoquín acompañan a la cámara (sin él, a más de ~60 de x se acaba el mundo)
+  return { G, sol, mueve(t, xCam = 0) {
+    cielo.position.x = xCam; suelo.position.x = Math.round(xCam / 8.125) * 8.125; cielo.material.uniforms.t.value = t; giro.rotation.z = t * .16;
     cab.forEach(([b, a]) => b.position.set(Math.cos(a + t * .16) * R, Math.sin(a + t * .16) * R, 0));
     for (let i = 0; i < nb; i++) for (const j of [0, 1]) focos.setColorAt(i * 2 + j, c1.set(FOCOS[(i + (j ? 0 : 2)) % 5]).multiplyScalar(.5 + 2.4 * Math.max(0, Math.sin(i * .63 - t * 4.2 + j * 2)) ** 2)); focos.instanceColor.needsUpdate = true;
     papeles.forEach(([m, f]) => { m.rotation.x = .16 * Math.sin(t * 1.7 + f); m.rotation.y = .1 * Math.sin(t * 1.1 + f * 1.3); });

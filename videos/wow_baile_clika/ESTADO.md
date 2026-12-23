@@ -15,3 +15,6 @@ Encargo corto del camarada Edson: muñecos reales de WoW bailando rapidísimo, c
 ## Decisiones sin el usuario
 - Motor propio y chico (`baile.js`) en vez del Kit Atlas completo: solo hacía falta recortar y bailar.
 - Título «¿Cómo se baila esta canción?» y remate «¡Así se baila!»; frases cortas en globos en vez de copiar comentarios reales.
+
+## Cierre (23-dic)
+Edson: «el del baile era para mi ya lo descargue» → uso personal, NO se publica en ningún canal ni página. Terminado.

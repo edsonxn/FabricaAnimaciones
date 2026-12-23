@@ -82,9 +82,22 @@ en un espacio 3D. Kit: **`nucleo/acuarela25d.py`** (`Hoja`, `Camara`, `camara_cl
 - El final no se queda quieto: entran piezas al fondo (multiplano) mientras la cámara deriva de lado y se nota el parallax.
 - Ancla = punto de giro: para una bisagra, el ancla va en el borde (aquí el corte del grano, que es el centro de su dibujo).
 - Kuri, rótulos y pegatinas van en su propia hoja (`clave=` cambia la cara o el número sin repintar cada cuadro).
-- Costo: 1,2-3 s por cuadro 1080p con ~15 hojas (el pintado de cada hoja se cachea por proceso).
+- Costo (22-dic, `corcho_botella`, cuadros SEGUIDOS): 1,46 s por cuadro 1080p con 35-60 hojas en un proceso, 0,40 s efectivos con 6 → un video de 5:19 ≈ 51 min. Medir con `_ritmo.py` antes de prometer.
 - La vara de §R75 sigue entera: aplastar y estirar, anticipación, `e_back` al llegar, efectos en capas, tira de movimiento.
 
 **Prueba:** `videos/_kit_kuriox25d/prueba_15s/salida/kuriox25d_prueba_MASTER.mp4` (16,9 s, «¿Por qué revienta una palomita?»): multiplano en la sartén → el grano se abre
 en vista explosionada → la cámara entra y aparece el agua (14 %, disco que se voltea) → 180 °C con el fuego iluminando las capas y la
 gota que se vuelve vapor → la cáscara sale volando en 3D y la espuma crece hacia la cámara. Datos con fuente en su `guion.py`.
+
+### Correcciones tras la prueba (22-dic-2026, estrenadas en `videos/corcho_botella/`)
+_El usuario aprobó el estreno con dos peros: las piezas flotaban y los fondos estaban vacíos._
+- **Sombra de contacto:** `Hoja.en(..., piso=Y)` = la altura del suelo. Pinta una sombra oscura y corta pegada a la base y otra
+  tumbada que se aleja de la luz; si la pieza salta, la sombra se queda abajo, se abre y se aclara. Toda pieza apoyada lleva `piso=`.
+- **Ambientes en capas:** `nucleo/ambientes25d.py` → `Comedor`, `Bodega`, `Cocina` (`piso=`, `quita=(...)` para sacar piezas que
+  estorben): pared, muebles, mesa en perspectiva, luces y objetos en primer plano. Nunca papel vacío detrás.
+- **`prof=(x, y, z)`**: orden de tapado común para las piezas de UN objeto (vidrio, líquido, corcho). Sin eso, con cámara alta el
+  corcho se dibuja encima del cuello y el líquido desaparece detrás del vidrio; lo que va dentro de algo girado también lo lleva.
+- **`mira=True`** en letreros, tarjetas y manómetros: siempre de cara a la cámara (sin eso quedan de canto en los giros).
+- **`viva=True`** solo para hojas que cambian en cada cuadro (chorros); **`caja=`** limita lo que se pinta. Lo demás se cachea.
+- Letreros a menos de ~±450 px del punto al que mira la cámara, y cerca de su plano de foco: más lejos se cortan o se desenfocan.
+- Acercamientos fuertes: pintar la pieza otra vez en grande (`H1(..., z=)` en `piezas_corcho.py`), no estirar la hoja.

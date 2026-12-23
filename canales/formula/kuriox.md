@@ -14,7 +14,18 @@ Datos: `canales/metricas/ideas/kuriox.md` (×mediana del canal).
 - **Tarjetas de comentario con remate dentro del punto aguantan; pegadas a la bisagra «ahora abre…» echan** (Fernando/chaira 12 pp/min).
 - Medir en Studio el filtro «pista de audio» de la goma antes de invertir más en idiomas.
 
-## FÓRMULA VIGENTE — investigación del 2026-12-11 (corregida el mismo día tras revisión)
+## FÓRMULA VIGENTE — 2026-12-22 (al producir `corcho_botella`; la del 11-dic queda debajo como respaldo)
+Fuentes: `yt metricas kuriox 90` del 22-dic + vistas de fuera comprobadas ese día.
+- Canal: 812 subs, 387 775 vistas en 90 días; público 45+; México 111 k, España 111 k, Argentina 54 k.
+- % visto de los largos: oxígeno 57,7 · chicle 43,5 (307 vistas) · cocina 36,7 (371) · borratintas 28,8 (171; 0,47 al 10 %) · útiles
+  23,9 (323). Muestras chicas (cientos de vistas): sirven de rumbo, no de ley.
+- **Receta:** UNA pregunta «Qué pasa DENTRO de… al…» sobre un objeto de casa · 4-6 min · mecanismo con imagen antes del minuto 1 ·
+  nada de listas · temporada si la hay · comentarios como tarjeta con remate dentro del punto.
+- Fuera: «Brays Efe desmonta el mito de la cucharilla en la botella de cava» 111 302 vistas en DO_Cava (youtu.be/-oGRFRrMYaU), canal
+  cuyos otros videos rondan 200-1 350: el mito casero que todos repiten es lo que jala.
+- 3 temas: (1) el corcho de la botella → ELEGIDO, 26-dic, estreno del 2.5D · (2) la cafetera italiana por dentro · (3) la olla exprés por dentro.
+
+## FÓRMULA ANTERIOR — investigación del 2026-12-11 (corregida el mismo día tras revisión)
 Fuentes: `yt metricas kuriox 90` → `canales/metricas/kuriox_2026-12-11.json` · `fab.py ideas kuriox --actualizar` (el de fuera era
 del 8-oct) → `canales/metricas/ideas/kuriox.{md,json}` · `yt comentarios kuriox` → `canales/comentarios/kuriox.json` (110 en 21 días:
 109 de la goma y 1 de otro video; 42 con `visto` = 2026-12-11, o sea nuevos desde la lectura del 8-dic). Cuota de hoy ≈ 1 053.

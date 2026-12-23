@@ -836,3 +836,201 @@ def args_java(texto, titulo_="JVM ARGUMENTS", resalta="ENABLE_FARLANDS", x=.5, y
         pon(im, p, W * x, H * y, a)
         return bgra(im)
     return fn
+
+
+# =========================================================================== EDICIÓN GRANDE [Ajolote, 23-dic-2026]
+# Los datos se leían en monitor y no en celular: toast y subtítulos van a esc 4 = 9 px en la hoja de 640×360. Estas piezas son
+# la versión para el dato que IMPORTA del beat; las de arriba no cambian. Doc y cuándo usar cada una: estilo_atlas3d.md §11.5.
+def _bloque(nombre, lado):
+    t = textura(f"block/{nombre}.png").crop((0, 0, 16, 16)).convert("RGBA")
+    return t.resize((lado, lado), Image.NEAREST)
+
+
+def _tinte(im, k):
+    a = np.asarray(im).astype(np.float32).copy()
+    a[..., :3] = np.clip(a[..., :3] * k, 0, 255)
+    return Image.fromarray(a.astype(np.uint8), "RGBA")
+
+
+def rotulo(grande_, chico=None, icono="item/writable_book.png", x=.045, y=.70, esc=9, color=BLANCO, color2=AMARILLO, max_ancho=.80):
+    """el dato del beat en grande: casilla del inventario con su objeto (cae y rebota) y placa opaca que se abre desde ella.
+    y = centro; .70 deja libre la barra de objetos del clip. Si el texto no cabe en `max_ancho`, baja la letra sola."""
+    while esc > 5 and tx(grande_, esc).width > W * max_ancho - 220:
+        esc -= 1
+    g = tx(grande_, esc, color)
+    s = tx(chico, max(5, round(esc * .62)), color2) if chico else None
+    alto = max(184, g.height + (s.height + 8 if s else 0) + 40)
+    ancho = max(g.width, s.width if s else 0) + 70
+    base = panel(ancho, alto, 238)
+    y0 = (alto - g.height - (s.height + 4 if s else 0)) // 2
+    base.alpha_composite(g, (34, y0))
+    if s:
+        base.alpha_composite(s, (34, y0 + g.height + 4))
+    ranura = Image.new("RGBA", (alto, alto), (139, 139, 139, 255))        # colores de la casilla del juego
+    d = ImageDraw.Draw(ranura)
+    b = max(8, alto // 18)
+    d.rectangle((0, 0, alto, b), fill=(55, 55, 55, 255)); d.rectangle((0, 0, b, alto), fill=(55, 55, 55, 255))
+    d.rectangle((0, alto - b, alto, alto), fill=(255, 255, 255, 255)); d.rectangle((alto - b, 0, alto, alto), fill=(255, 255, 255, 255))
+    ic = icono if isinstance(icono, Image.Image) else textura(icono).crop((0, 0, 16, 16))
+    k = (alto - 4 * b) // 16
+    ic = ic.resize((16 * k, 16 * k), Image.NEAREST)
+    m = (alto - ic.width) // 2
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = clamp(dt / .12) * suave((dur - dt) / .3)
+        px, py = int(W * x), int(H * y - alto / 2)
+        abre = suave((dt - .12) / .34)
+        if abre > 0:
+            pon(im, base.crop((int(ancho * (1 - abre)), 0, ancho, alto)), px + alto - 3, py, a, False)
+        r = ranura.copy()
+        q = clamp(dt / .26)
+        cae = (1 - q * q) * alto + (abs(np.sin(clamp((dt - .26) / .2) * np.pi)) * 14 if q >= 1 else 0)
+        capa = Image.new("RGBA", r.size, (0, 0, 0, 0))
+        capa.paste(ic, (m, int(m - cae)))
+        r.alpha_composite(capa)
+        pon(im, r, px, py, a, False)
+        return bgra(im)
+    return fn
+
+
+def cifra(hasta, etiqueta_=None, desde=0, bloque="gold_block", x=.5, y=.40, lado=26, dur_cuenta=1.3, prefijo="", sufijo="", max_ancho=.86):
+    """la cifra del video construida con bloques (textura del juego, canto y sombra): cuenta hasta `hasta` y cada dígito que se
+    queda fijo cae a su sitio. 1 o 2 por video. marcas[0] = cuándo empieza a contar. Prefijo y sufijo solo ASCII."""
+    final = f"{prefijo}{int(hasta):,}{sufijo}"
+    while L.ancho(final) * lado > W * max_ancho:
+        lado -= 1
+    tb, can = _bloque(bloque, lado), max(3, lado // 3)
+    luz = Image.new("RGBA", (lado, lado), (0, 0, 0, 0))
+    ImageDraw.Draw(luz).rectangle((0, 0, lado - 1, max(1, lado // 12)), fill=(255, 255, 255, 80))
+    tb = Image.alpha_composite(tb, luz)
+    cache = {}
+
+    def glifo(c):
+        if c not in cache:
+            m = np.asarray(tx(c, 1, BLANCO, sombra=False).getchannel("A")) > 99
+            h, w = m.shape
+            cara = Image.new("RGBA", (w * lado + can, h * lado + can), (0, 0, 0, 0))
+            for j in range(h):
+                for i in range(w):
+                    if m[j, i]:
+                        cara.paste(tb, (i * lado, j * lado))
+            sal = Image.new("RGBA", cara.size, (0, 0, 0, 0))
+            canto = _tinte(cara, .42)
+            for k in range(can, 0, -1):
+                sal.alpha_composite(canto.crop((0, 0, cara.width - k, cara.height - k)), (k, k))
+            sal.alpha_composite(cara)
+            cache[c] = sal
+        return cache[c]
+    et = placa_tx(etiqueta_, 8, BLANCO) if etiqueta_ else None
+    total = L.ancho(final) * lado
+    alto = glifo("0").height
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = clamp(dt / .15) * suave((dur - dt) / .3)
+        t0 = _m(marcas, 0, 0)
+        p = clamp((dt - t0) / dur_cuenta)
+        n = int(round(desde + (hasta - desde) * (1 - (1 - p) ** 3)))
+        num = f"{n:,}".rjust(len(f"{int(hasta):,}"))
+        s = prefijo + num + sufijo
+        sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        xx, piezas = W * x - total / 2, []
+        for i, c in enumerate(s):
+            w = L.ancho(final[i]) * lado
+            if c != " ":
+                fijo = t0 + dur_cuenta * (.55 + .45 * (i + 1) / len(s))
+                salto = -46 * (1 - clamp((dt - fijo) / .16)) if dt >= fijo and dt - fijo < .16 else 0
+                piezas.append((glifo(c), int(xx), int(H * y - alto / 2 + salto)))
+            xx += w
+        for g, gx, gy in piezas:
+            o = Image.new("RGBA", g.size, (0, 0, 0, 0))
+            o.putalpha(g.getchannel("A").point(lambda v: int(v * .62)))
+            sombra.alpha_composite(o, (max(0, gx + 10), max(0, gy + 14)))
+        im = sombra
+        for g, gx, gy in piezas:
+            im.alpha_composite(g, (max(0, gx), max(0, gy)))
+        if et:
+            k = suave((dt - t0 - .15) / .3)
+            pon(im, et, W * x, H * y + alto / 2 + 62, k)
+        if a < 1:
+            im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+        return bgra(im)
+    return fn
+
+
+def escala(filas, titulo_=None, unidad="", y=.5, dur_paso=.9, ancho=1560):
+    """comparación A ESCALA REAL con barras de bloques: filas = [(nombre, valor, bloque)], 2-4. La barra más larga = el valor
+    mayor y las demás en su proporción exacta (nunca se redondea a favor). marcas[i] = la palabra que nombra la fila i."""
+    mayor = max(f[1] for f in filas)
+    alto_f, lado = 176, 64
+    P = panel(ancho, 70 + (88 if titulo_ else 0) + alto_f * len(filas), 240)
+    y0 = 40
+    if titulo_:
+        t = tx(titulo_, 8, AMARILLO)
+        P.alpha_composite(t, ((ancho - t.width) // 2, 20)); y0 = 124
+    vals = [tx(f"{f[1]:,}{' ' + unidad if unidad else ''}", 7, AMARILLO) for f in filas]
+    noms = [tx(f[0], 7, BLANCO) for f in filas]
+    util = ancho - 90
+    barras = []
+    for f in filas:
+        b = _bloque(f[2], lado)
+        tira = Image.new("RGBA", (util, lado))
+        for i in range(0, util, lado):
+            tira.paste(b, (i, 0))
+        barras.append(tira)
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        a = env(dt, dur, .2, .3)
+        p = P.copy()
+        for i, f in enumerate(filas):
+            t0 = _m(marcas, i, .3 + i * dur_paso)
+            if dt < t0:
+                continue
+            k = 1 - (1 - clamp((dt - t0) / dur_paso)) ** 3
+            yy = y0 + i * alto_f
+            pon(p, noms[i], 45, yy, clamp((dt - t0) / .15), False)
+            v = vals[i] if k > .995 else tx(f"{int(f[1] * k):,}{' ' + unidad if unidad else ''}", 7, AMARILLO)
+            pon(p, v, ancho - 45 - v.width, yy, 1, False)
+            w = max(3, int(round(util * f[1] / mayor * k)))
+            p.paste((215, 215, 225, 255), (41, yy + 76, 49 + w, yy + 84 + lado))      # filo claro: la obsidiana no se pierde en la placa
+            p.paste(barras[i].crop((0, 0, w, lado)), (45, yy + 80))
+        pon(im, p, W / 2, H * y, a)
+        return bgra(im)
+    return fn
+
+
+def corte(bloques=("dirt", "stone", "deepslate"), semilla=3):
+    """TRANSICIÓN: una pared de bloques cae por columnas, tapa la pantalla justo a la mitad de su duración y sigue de largo.
+    El cambio de plano (clip ↔ Atlas) va en el centro: de = corte − .4, a = corte + .4. Va encima de todo."""
+    lado, nx = 120, W // 120
+    r = np.random.default_rng(semilla)
+    tb = [[_tinte(_bloque(b, lado), k) for k in (.80, .90, 1.0)] for b in bloques]
+    pasto = _bloque("grass_block_side", lado)
+    extra = 3
+    tiras = []
+    for i in range(nx):
+        n = H // lado + 2 * extra
+        t = Image.new("RGBA", (lado, n * lado), (0, 0, 0, 0))
+        arr, aba = int(r.integers(0, extra + 1)), int(r.integers(0, extra + 1))
+        for j in range(arr, n - aba):
+            fr = clamp((j - arr) / (n - aba - arr)) * len(bloques) + r.uniform(-.35, .35)
+            b = pasto if j == arr and bloques[0] == "dirt" else tb[int(clamp(fr, 0, len(bloques) - 1))][int(r.integers(0, 3))]
+            t.paste(b, (0, j * lado))
+        tiras.append(t)
+    des = r.uniform(0, 1, nx)
+
+    def fn(dt, dur, marcas):
+        im = lienzo()
+        for i, t in enumerate(tiras):
+            q = dt / dur * 2 - 1                                    # −1 entra · 0 tapa todo · 1 ya salió
+            d = .30 * des[i]
+            u = (clamp((q + 1) / (1 - .12 - d) - 0) - 1) if q < 0 else clamp((q - .12 - d * .6) / (1 - .12 - d * .6))
+            off = -(-u) ** 1.6 if u < 0 else u ** 1.8
+            yy = int(-extra * lado + off * (H + 2 * extra * lado))
+            sup = max(0, -yy)
+            if sup < t.height and yy < H:
+                im.paste(t.crop((0, sup, lado, min(t.height, sup + H - max(yy, 0)))), (i * lado, max(yy, 0)))
+        return bgra(im)
+    return fn

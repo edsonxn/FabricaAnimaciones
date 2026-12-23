@@ -1297,6 +1297,10 @@ Claves: `lordaeron, maldraxxus, dalaran, nagrand, filospada, tolviron, pico_tigr
 **Trampas:** (1) coordenada del GLB = (32 − casilla) × 533,33 yd en los dos ejes; (2) el origen del edificio NO es el centro de la arena (en Torre Oscura está a 210 yd): buscar las gradas, puertas o antorchas; (3) puede haber un piso de pruebas debajo (Robódromo: el bueno está a 70 yd de altura); (4) `techo` corta lo de arriba en las techadas; para una vista a ras con techo, pasar `recorte=[]`; (5) polvo, brasas, haces y telarañas salen como recortes de papel: van en `oculta`; (6) el agua de los charcos (Punta Garfio, Torre Oscura) es un color plano: que no sea el centro del plano; (7) Crisol Enigmático no tiene nada que arda: no lleva `luces`.
 **Arena nueva:** `wowexport/arenas_export.py <clave>` (Carnicería tardó 35 min) → `arenas_glb.py <clave>` dentro de `turno.py` (arma el GLB CON interiores y mide el piso con `medir_arena.py`) → fila en `ARENAS` → `arenas_hoja.py <clave>` y mirarla.
 
+### 14.4 Capas de Minecraft (`minecraft/capas_mc.js`, 23-dic-2026 · Ajolote)
+`aire_mc` (cielo, sol, nubes de bloques, bruma y luz por hora), `vida_mc` (viento, agua, variación por bloque) y `texto_mc` (letras de
+bloques dentro del mundo). Se ponen con `minecraft/aire.py`; uso y cuándo: `estilo_atlas3d.md` §11.5.
+
 ## 15. Capas de NOVELA: personajes actuados (21-dic-2026 · Ajolote · `nucleo/atlas3d/capas_novela.js` + `novela.py`) — PRUEBA, no es regla
 Escenas con personajes que hablan, se miran, pelean y caminan dentro de un escenario del juego, SIN mapa. Módulo aparte: no cambia ninguna toma existente.
 Ejemplo completo: `videos/_kit_atlas3d/ajolote/2026-12-21_novela_lore/toma.py` (4 escenarios, 30 s). Todo se escribe en segundos del VIDEO (`de`/`a` en el JSON).

@@ -1296,6 +1296,60 @@ por toma, cámara con `Toma.cam(t, x, z, y, dist, incl, giro)` y `Toma.alto(...)
 - **Revisión:** hoja de cuadros cada ~1,5 s (`render.py --cuadros`) + `chequeo.py` + `repetidos.py`; `_horneados` en cada capa
   voxel para que `chequeo.py` vea lo que cambia dentro de la malla.
 
+### 11.5 KIT «AIRE Y DATO GRANDE» (23-dic-2026; Ajolote, jornada) — `minecraft/capas_mc.js`, `minecraft/aire.py`, final de `nucleo/mg_mc.py`
+**⚠ AVANCE, aún no usar (23-dic): los últimos retoques de luz del Nether y del atardecer, bruma de cerca y variación por bloque están
+programados SIN ver en cuadros (se cayó el disco E: antes del render). Este aviso se quita al comprobarlos.**
+
+
+**Diagnóstico de los dos videos** (hojas de un cuadro cada 10 s; el canal tiene 2 videos y ~1 800 vistas, 30 % visto en Herobrine:
+muestra chica, solo orienta), por impacto:
+1. **Todo el Atlas se veía café y apagado.** La bruma, el fondo y el tinte eran los del mapa de WoW (`#6e5a44`, viñeta .55): el cielo
+   salía color lodo y el pasto aceituna, junto a clips del juego con cielo azul.
+2. **Los datos no se leen en celular.** Toast y subtítulos a `esc` 4 = 9 px en la hoja de 640×360.
+3. **Mundo quieto y muros lisos.** Nada se movía con el viento, el agua era azul plano y la piedra lejana, una mancha gris.
+4. **Siempre la misma forma de dar el dato:** toast en la esquina o título al centro; el mismo fundido entre clip y Atlas.
+
+**Qué usar y cuándo**
+| Pieza | Para qué | Cuándo sí / cuándo no |
+|---|---|---|
+| `aire.pon(toma, hora)` → `aire_mc` | cielo del juego en degradado, sol cuadrado, nubes 3D de bloques, estrellas, bruma del color del horizonte, luz | SIEMPRE en tomas voxel del canal; `hora` según lo que cuenta la voz |
+| `vida_mc` (la pone `aire.pon`) | hojas y matas al viento, agua que corre, variación por bloque, sombras de nube | siempre; `vida=False` si la toma es solo interfaz o bloques sueltos |
+| `aire.texto(...)` → `texto_mc` | palabra o cifra construida con bloques DENTRO del mundo: cae, da sombra y se derrumba | 1 o 2 por video, en la frase que lo merece; nunca para un dato secundario |
+| `MC.cifra(...)` | la cifra del video, en bloques, sobre clip o Atlas | cuando la voz dice el número; máx. 2 por video |
+| `MC.rotulo(...)` | nombre, fecha o cita corta con su objeto en una casilla del inventario | el dato principal del beat; `toast` queda para el secundario |
+| `MC.escala(...)` | comparar 2-4 cantidades con barras de bloques a escala exacta | viejo contra nuevo, distancias, alturas; cifras con fuente |
+| `MC.corte(...)` | pared de bloques que cae y tapa el cambio clip ↔ Atlas | 3-5 por video, en cambios de capítulo; no en cada corte |
+
+**Tomas 3D** (`sys.path` con `nucleo/atlas3d/minecraft`):
+```python
+import aire
+toma = aire.pon(toma, hora="dia")                        # dia · dorada · noche · nether · end
+toma = aire.pon(toma, hora=[[0, "dia"], [14, "dorada"]]) # el sol baja mientras la voz habla
+toma["capas"].append(aire.texto("NOWHERE", en=[71, 31, 62], t0=13.2, t1=15.4, tam=.42))   # en = bloques de la capa voxel; y = base
+```
+- Se pone sobre una toma YA escrita: no hay que hornear otra vez. Quita `cielo_mc` y hereda su `op`, `dir`, `solTam` y `pixel`.
+- `aire_mc` manda sobre `ambientacion` (luz, bruma, tinte, viñeta). Ajustes: `solK`, `rellenoK`, `bruma` (multiplicador, admite claves),
+  `vineta` (.16), `ao` (.5), `nubesY` (60), `nubes` (opacidad), `viento`. Una toma con `noche` (días que pasan) la sigue usando: pasa
+  de `hora` a noche con esos mismos valores.
+- Las nubes se apagan solas cuando la cámara sube hasta ellas (adiós a la trampa de `nubesY` de §11.3).
+- `vida_mc` va DESPUÉS de todas las capas `voxel` en la lista. Ajustes con `vida={"viento": 1, "manchas": 1, "sombraNube": .2, "agua": 1}`.
+- `texto_mc`: solo ASCII; `tam` = bloques por píxel de letra; `bloque` = textura de `block/`; `giro`, `reparte`, `cae`, `brillo`, `color`, `ancla`.
+
+**Datos sobre el video** (en `efectos.py`, con el `mc()` de `mc_farlands`):
+```python
+mc(MC.cifra(12550821, "blocks from spawn", y=.24), "twelve and a half million", ("blocks|fin", .8), ["twelve"], "cifra Far Lands")
+mc(MC.rotulo("NOBODY WILL REACH IT", "Notch - 2011", "item/writable_book.png"), "nobody would ever", ("there|fin", .5), [], "rotulo Notch")
+mc(MC.escala([("Far Lands", 12550821, "stone"), ("World border", 29999984, "obsidian")], "DISTANCE FROM SPAWN", "blocks"), …)
+dict(tipo="mg", fn=MC.corte(("dirt", "stone", "deepslate")), de=corte - .4, a=corte + .4, marcas=[], x=.5, y=.5, sale=0, nombre="corte bloques", ver=1.0)
+```
+- El cambio de plano va justo a la mitad de `corte`. Bloques según a dónde se entra: `("netherrack", "nether_bricks")`, `("end_stone",)`.
+- `rotulo` y `cifra` bajan la letra solos si el texto no cabe. `rotulo` a `y=.70` deja libre la barra de objetos del clip.
+- SFX sugerido del juego: `block/stone/place` al asentarse cada pieza y `block/gravel/break` en `corte`.
+
+**Sombras al alejar la cámara:** comprobado en cuadros de cinco planos abiertos (T1 33 s, T2 44 s y 88 s, T7 9 s, T10 19 s), con la cámara
+de 34 a 82 bloques del foco: árboles, cerros y aldeas conservan su sombra hasta el fondo. El módulo no toca `ajustarSol`; la caja que
+imprime `render.py` (`sombra=[ancho, alto, prof, dist]`) crece sola. Si en una toma nueva faltan sombras, mirar primero ese dato.
+
 ## 12. ADAPTACIÓN A OTRO JUEGO: ELDEN RING (Runa Caída) — base común en `videos/_kit_atlas3d/mapas/er/` (16-dic-2026)
 Videos previos con el kit (sus FORMAS no se repiten, §R58): `er_lugares_pisaste` (8 tomas, 4-dic) y `er_midra_atrocidades`
 (5 tomas, 170 s = 13 %, 10-dic; antes del piso del 20 %). Mecanismo para copiar: `tomas.py` (F/E/W, `toma()` con paso a local,

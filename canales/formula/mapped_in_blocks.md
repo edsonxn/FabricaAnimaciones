@@ -1,6 +1,24 @@
 # Mapped in Blocks — fórmula
 
-## FÓRMULA VIGENTE (19-dic-2026, 2.º video; canal con 1 video de 0 días: 495 vistas, 59 % visto en 4 vistas medidas = sin señal propia)
+## FÓRMULA VIGENTE (23-dic-2026, 3.er video; 2 videos con datos)
+
+Fuentes: `yt metricas mapped_in_blocks 90` (23-dic) + estadísticas de la API (23-dic) + `ideas` del 19-dic (4 días: no toca actualizar).
+| Video | Edad | Vistas | Lectura |
+|---|---|---|---|
+| Herobrine (11:22) | 5 d | 1 832 (460 el 1.er día) · 30,3 % visto · 207 s medios | casi todo de SUGERIDOS (RELATED_VIDEO 645) y «browse»: término con demanda enorme + misterio/creepy |
+| Far Lands (9:59) | 2 d | **13** | se hundió: término con poca demanda reciente (0,86 M en 90 d, ya medido el 15-dic) y sin misterio de terror; YouTube no lo sugirió |
+Retención de Herobrine: 55 % al 10 %, 30 % a la mitad, 9 % al final; público 13-17 (43 %) y 35-44 (42 %), EE. UU. 56 %.
+**Lección (23-dic):** en un canal de 6 suscriptores el tráfico viene de SUGERIDOS junto a videos grandes → el TEMA tiene que ser un
+término con demanda probada FUERA (videos de millones) + misterio/investigación; «lugar curioso» solo no basta.
+**Fórmula:** misterio con INVESTIGACIÓN real (gente que buscó algo años y lo encontró) sobre algo que todo jugador ha visto,
+12-15 min, gancho = la imagen famosa que se levanta en voxel, clips de gameplay puro, Atlas ≥ 50 %.
+**Tema elegido (23-dic, §R79):** la cacería de las SEMILLAS de las imágenes más famosas de Minecraft (pack.png = icono del mundo
+por defecto; panorama de la pantalla de título; otras capturas famosas). Ref. fuera: Wifies «Searching For A World That Doesn't
+Exist» 33,7 M (mismo tema, 2020) · PrestonPlayz «I Found Minecraft's RAREST Seeds!» ×4,04 · «Testing Minecraft's Most Scary
+Seeds» ×1,55. Ref. nuestra: Herobrine (misterio + época Alpha/Beta = lo único que nos ha funcionado). Lugares para el mapa = las
+coordenadas reales de cada imagen. Alias `mc_pack_seed`.
+
+## FÓRMULA ANTERIOR (19-dic-2026, 2.º video; canal con 1 video de 0 días: 495 vistas, 59 % visto en 4 vistas medidas = sin señal propia)
 
 Fuentes: `yt metricas mapped_in_blocks 90` (19-dic) + `ideas mapped_in_blocks --actualizar` (19-dic 23:33 UTC, 60 días).
 | Señal (19-dic) | Dato | Lectura |

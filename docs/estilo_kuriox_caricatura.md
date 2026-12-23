@@ -50,3 +50,41 @@ Cada efecto importante lleva al menos 3 de: núcleo brillante + halo (`luz_radia
 
 ## Prueba del estilo
 `videos/chile_dentro/` (14-dic-2026, 28,6 s, horizontal): gancho de «¿Qué pasa DENTRO de ti si comes el chile MÁS picante?». Si gusta, es el inicio del largo.
+
+## 2.5D: la acuarela en capas con profundidad (Ajolote, 22-dic-2026)
+_Pedido del usuario (22-dic): «en X hay gente que hace videos 2.5D, 2D combinado con 3D… le quedaría bien a Kuriox para mostrar
+los procesos y animaciones». Se SUMA a la acuarela del cachalote y a la vara §R75; no cambia de motor (§R37): sigue siendo Python
+y el `acuarela.py` de cada video, con una capa encima que es opt-in._
+
+**Qué es:** la cámara multiplano de toda la vida (la de *Bambi*, 1942) hecha por código. Cada pieza se pinta UNA vez con el kit
+acuarela en su propia hoja transparente (papel, lavado con borde húmedo, tinta que hierve en 3 dibujos a 12 fps) y la hoja vive
+en un espacio 3D. Kit: **`nucleo/acuarela25d.py`** (`Hoja`, `Camara`, `camara_claves`, `Luz`, `componer`, `a_pantalla`).
+
+**Lo que suma, y para qué sirve en un video de PROCESOS:**
+| Técnica | Cómo se pide | Para qué en Kuriox |
+|---|---|---|
+| Parallax real: hojas a varias profundidades y la cámara que se desliza | `Hoja(...).en(x, y, z)` + `camara_claves` | el gancho: «el mundo» del objeto (granos en la sartén, piezas en la mesa) con fondo, medio y primer plano |
+| Suelo en perspectiva | hoja acostada `rx=-90` con `orden=-1` | apoyar los objetos: se acaba la sensación de recorte flotando |
+| **Vista explosionada** | las capas del objeto se separan en z y una gira como puerta (`ry`, ancla en la bisagra) | ENSEÑAR POR DENTRO: cáscara, relleno, germen… cada capa se nombra cuando la voz la nombra |
+| Hojas que giran en el espacio, con canto de cartón | `ry`/`rx`/`rz` + `grosor=` (la cara de atrás sale más oscura) | datos que se voltean (disco del 14 %), piezas que salen volando girando, el objeto que da la vuelta |
+| Cámara que ENTRA entre las capas | claves de cámara cada vez más cerca, desenfoque por distancia (`apertura`) | «vamos adentro»: el espectador viaja como Kuri, sin cortes |
+| Luz sobre las hojas | `Luz(dir, amb, dif, focos=[(pos, color, fuerza, radio)])`: cada hoja se ilumina según su ángulo y su distancia a cada foco | el fuego que calienta desde abajo, la lámpara de Kuri que pinta de turquesa lo que tiene cerca |
+| Sombra proyectada | `sombra=` distancia a lo que hay detrás: se separa y se ablanda sola | contacto y profundidad legibles en celular |
+| Bruma en lo lejano | `Camara(bruma=(z0, z1, color, máx))` | el fondo se queda atrás y no compite con el dato |
+
+**Reglas de uso (de la prueba):**
+- Datos en pantalla = hojas cerca del plano de foco (si quedan delante, el desenfoque los vuelve ilegibles, §R72).
+- Lo que la voz dice que pasa DENTRO se ve dentro: al calentar, el grano se cierra solo A MEDIAS para que se vea la gota volverse
+  vapor (§R04 promesas visuales).
+- Una hoja grande que pasa por detrás de la cámara se descarta entera (no se recorta): suelos y paredes de tamaño justo.
+- **SUELO SIEMPRE (crítico a ciegas, 22-dic):** sin piso, el 2.5D se ve como piezas flotando en papel vacío. El suelo (sartén, mesa)
+  se queda en TODO el plano y se empuja al fondo (`z` mayor) en los acercamientos, para que no parpadee al rozar la cámara.
+- El final no se queda quieto: entran piezas al fondo (multiplano) mientras la cámara deriva de lado y se nota el parallax.
+- Ancla = punto de giro: para una bisagra, el ancla va en el borde (aquí el corte del grano, que es el centro de su dibujo).
+- Kuri, rótulos y pegatinas van en su propia hoja (`clave=` cambia la cara o el número sin repintar cada cuadro).
+- Costo: 1,2-3 s por cuadro 1080p con ~15 hojas (el pintado de cada hoja se cachea por proceso).
+- La vara de §R75 sigue entera: aplastar y estirar, anticipación, `e_back` al llegar, efectos en capas, tira de movimiento.
+
+**Prueba:** `videos/_kit_kuriox25d/prueba_15s/salida/kuriox25d_prueba_MASTER.mp4` (16,9 s, «¿Por qué revienta una palomita?»): multiplano en la sartén → el grano se abre
+en vista explosionada → la cámara entra y aparece el agua (14 %, disco que se voltea) → 180 °C con el fuego iluminando las capas y la
+gota que se vuelve vapor → la cáscara sale volando en 3D y la espuma crece hacia la cámara. Datos con fuente en su `guion.py`.

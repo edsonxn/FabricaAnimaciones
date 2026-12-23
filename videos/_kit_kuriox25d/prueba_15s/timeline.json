@@ -1,0 +1,232 @@
+{
+ "bpm": 96.0,
+ "beat": 0.625,
+ "unidad": 4,
+ "total": 16.875,
+ "titulo": "¿Por qué revienta una palomita? (prueba 2.5D)",
+ "estilo": "documental",
+ "escenas": [
+  {
+   "id": "palomita",
+   "pre": 0.3,
+   "post": 0.9,
+   "t0": 0.0,
+   "t1": 16.875,
+   "compases": null,
+   "frases": [
+    {
+     "key": "palomita_0",
+     "texto": "¿Por qué revienta una palomita? Abramos un grano.",
+     "t0": 0.43,
+     "t1": 3.71,
+     "words": [
+      {
+       "w": "¿Por",
+       "s": 0.43,
+       "e": 0.55
+      },
+      {
+       "w": "qué",
+       "s": 0.55,
+       "e": 0.73
+      },
+      {
+       "w": "revienta",
+       "s": 0.73,
+       "e": 1.35
+      },
+      {
+       "w": "una",
+       "s": 1.35,
+       "e": 1.45
+      },
+      {
+       "w": "palomita?",
+       "s": 1.45,
+       "e": 2.07
+      },
+      {
+       "w": "Abramos",
+       "s": 2.65,
+       "e": 3.01
+      },
+      {
+       "w": "un",
+       "s": 3.01,
+       "e": 3.19
+      },
+      {
+       "w": "grano.",
+       "s": 3.19,
+       "e": 3.47
+      }
+     ]
+    },
+    {
+     "key": "palomita_1",
+     "texto": "Bajo la cáscara guarda agua: casi el catorce por ciento.",
+     "t0": 4.01,
+     "t1": 8.011,
+     "words": [
+      {
+       "w": "Bajo",
+       "s": 4.01,
+       "e": 4.25
+      },
+      {
+       "w": "la",
+       "s": 4.25,
+       "e": 4.37
+      },
+      {
+       "w": "cáscara",
+       "s": 4.37,
+       "e": 4.89
+      },
+      {
+       "w": "guarda",
+       "s": 4.89,
+       "e": 5.31
+      },
+      {
+       "w": "agua:",
+       "s": 5.31,
+       "e": 5.55
+      },
+      {
+       "w": "casi",
+       "s": 5.71,
+       "e": 6.29
+      },
+      {
+       "w": "el",
+       "s": 6.29,
+       "e": 6.51
+      },
+      {
+       "w": "catorce",
+       "s": 6.51,
+       "e": 6.817
+      },
+      {
+       "w": "por",
+       "s": 6.817,
+       "e": 7.123
+      },
+      {
+       "w": "ciento.",
+       "s": 7.123,
+       "e": 7.43
+      }
+     ]
+    },
+    {
+     "key": "palomita_2",
+     "texto": "A ciento ochenta grados el agua se hace vapor, la cáscara revienta… ¡y el almidón se infla como espuma!",
+     "t0": 8.311,
+     "t1": 15.671,
+     "words": [
+      {
+       "w": "A",
+       "s": 8.311,
+       "e": 8.411
+      },
+      {
+       "w": "ciento",
+       "s": 8.411,
+       "e": 8.591
+      },
+      {
+       "w": "ochenta",
+       "s": 8.591,
+       "e": 8.771
+      },
+      {
+       "w": "grados",
+       "s": 8.771,
+       "e": 9.571
+      },
+      {
+       "w": "el",
+       "s": 9.571,
+       "e": 9.771
+      },
+      {
+       "w": "agua",
+       "s": 9.771,
+       "e": 10.071
+      },
+      {
+       "w": "se",
+       "s": 10.071,
+       "e": 10.291
+      },
+      {
+       "w": "hace",
+       "s": 10.291,
+       "e": 10.471
+      },
+      {
+       "w": "vapor,",
+       "s": 10.471,
+       "e": 10.751
+      },
+      {
+       "w": "la",
+       "s": 11.011,
+       "e": 11.411
+      },
+      {
+       "w": "cáscara",
+       "s": 11.411,
+       "e": 11.931
+      },
+      {
+       "w": "revienta…",
+       "s": 11.931,
+       "e": 12.671
+      },
+      {
+       "w": "¡y",
+       "s": 12.671,
+       "e": 12.931
+      },
+      {
+       "w": "el",
+       "s": 12.931,
+       "e": 13.291
+      },
+      {
+       "w": "almidón",
+       "s": 13.291,
+       "e": 13.771
+      },
+      {
+       "w": "se",
+       "s": 13.771,
+       "e": 13.951
+      },
+      {
+       "w": "infla",
+       "s": 13.951,
+       "e": 14.571
+      },
+      {
+       "w": "como",
+       "s": 14.571,
+       "e": 14.711
+      },
+      {
+       "w": "espuma!",
+       "s": 14.711,
+       "e": 15.291
+      }
+     ]
+    }
+   ],
+   "fin_voz": 15.671,
+   "beats": null
+  }
+ ],
+ "transiciones": []
+}

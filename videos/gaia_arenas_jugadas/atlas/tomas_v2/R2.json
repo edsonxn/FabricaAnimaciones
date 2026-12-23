@@ -1,0 +1,621 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 9.97,
+ "calidad": "aaa",
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/nucleo/atlas3d/capas_accion.js"
+ ],
+ "nearAuto": true,
+ "near": 0.05,
+ "seguro": [
+  57,
+  0,
+  1811,
+  987
+ ],
+ "sombra": {
+  "min": 5,
+  "suelo": 15.06
+ },
+ "capas": [
+  {
+   "tipo": "mundo",
+   "gltf": "/videos/_kit_atlas3d/wx/mundo/maldraxxus_coliseo.glb",
+   "marco": [
+    2179,
+    2329,
+    2757,
+    2907
+   ]
+  },
+  {
+   "tipo": "luces_mundo",
+   "busca": "brazier|torch|lamppost",
+   "centro": [
+    0.48667,
+    0.40667
+   ],
+   "color": "#58ff9a",
+   "llama": 0.9,
+   "int": 4,
+   "salvo": "unlit|destroyed",
+   "max": 8,
+   "radio": 70
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#13231c",
+    "abajo": "#5d7a5a",
+    "nubes": true
+   }
+  },
+  {
+   "tipo": "jugador",
+   "id": "peanut",
+   "color": "#ff3b30",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_maga_sangre.glb",
+   "altoYd": 2.05,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/mago_escarcha_x4.jpg",
+   "reposo": "Stand",
+   "adjuntos": {
+    "cabeza": [
+     -0.0641,
+     1.749,
+     0
+    ],
+    "hombroL": [
+     -0.0843,
+     1.6533,
+     -0.1172
+    ],
+    "manoR": [
+     0,
+     0,
+     0
+    ],
+    "hombroR": [
+     -0.0843,
+     1.6533,
+     0.1172
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.60167,
+     0.5634
+    ]
+   ],
+   "nombre": "MAGA",
+   "marcas": [
+    1.0,
+    9.22
+   ],
+   "mira": "gaia",
+   "vida": [
+    [
+     0,
+     0.34
+    ]
+   ],
+   "fichaT": [
+    [
+     1.0,
+     6.4
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "haga",
+   "color": "#ff3b30",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_paladin_humano.glb",
+   "altoYd": 2.15,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/ret_x4.jpg",
+   "reposo": "Ready2H",
+   "adjuntos": {
+    "hombroL": [
+     -0.0262,
+     1.7229,
+     -0.2085
+    ],
+    "manoR": [
+     0,
+     0,
+     0
+    ],
+    "manoL": [
+     0,
+     0,
+     0
+    ],
+    "hombroR": [
+     -0.0262,
+     1.7229,
+     0.2085
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.558,
+     0.58987
+    ]
+   ],
+   "nombre": "PALADÍN",
+   "marcas": [
+    1.0,
+    9.22
+   ],
+   "mira": "jw",
+   "vida": [
+    [
+     0,
+     0.9
+    ]
+   ],
+   "fichaT": [
+    [
+     1.0,
+     4.3
+    ]
+   ],
+   "acciones": [
+    [
+     2.5,
+     "Attack2H",
+     1
+    ],
+    [
+     4.4,
+     "Attack1H",
+     1
+    ],
+    [
+     6.3,
+     "Attack2H",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "jw",
+   "color": "#38e06a",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_guerrero_tauren.glb",
+   "altoYd": 2.7,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/furia_x4.jpg",
+   "reposo": "Ready1H",
+   "adjuntos": {
+    "manoR": [
+     0,
+     0,
+     0
+    ],
+    "manoL": [
+     0,
+     0,
+     0
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.58313,
+     0.59867
+    ]
+   ],
+   "nombre": "GUERRERO",
+   "marcas": [
+    1.0,
+    9.22
+   ],
+   "mira": "haga",
+   "fichaT": [
+    [
+     1.0,
+     7.2
+    ]
+   ],
+   "vida": [
+    [
+     0,
+     0.26
+    ]
+   ],
+   "acciones": [
+    [
+     3.4,
+     "Attack1H",
+     1
+    ],
+    [
+     5.4,
+     "Attack2H",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "gaia",
+   "color": "#38e06a",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_sacerdotisa_sangre.glb",
+   "altoYd": 2.05,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/disc_x4.jpg",
+   "reposo": "Stand",
+   "adjuntos": {
+    "cabeza": [
+     -0.0641,
+     1.749,
+     0
+    ],
+    "hombroL": [
+     -0.0843,
+     1.6533,
+     -0.1172
+    ],
+    "hombroR": [
+     -0.0843,
+     1.6533,
+     0.1172
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.46607,
+     0.61993
+    ]
+   ],
+   "nombre": "GAIA",
+   "marcas": [
+    1.0,
+    9.22
+   ],
+   "mira": "jw",
+   "vida": [
+    [
+     0,
+     0.92
+    ]
+   ]
+  },
+  {
+   "tipo": "hielo",
+   "a": "peanut"
+  },
+  {
+   "tipo": "foco_jugador",
+   "a": [
+    "gaia",
+    "jw"
+   ],
+   "t0": 1.6,
+   "t1": 4.0,
+   "color": "#38e06a",
+   "sombra": 0.4,
+   "radio": 3.8
+  },
+  {
+   "tipo": "regla",
+   "de": "gaia",
+   "a": "jw",
+   "t0": 2.1,
+   "t1": 4.05,
+   "metros": 16,
+   "color": "#ffd45a",
+   "dy": 80,
+   "px": 66
+  },
+  {
+   "tipo": "senal",
+   "u": 0.49867,
+   "v": 0.70867,
+   "yg": 3266.8,
+   "t0": 4.15,
+   "t1": 5.9,
+   "texto": "EL PILAR NO ESTORBA",
+   "color": "#ffd45a",
+   "px": 46
+  },
+  {
+   "tipo": "vision",
+   "de": "gaia",
+   "a": "jw",
+   "t0": 4.6,
+   "t1": 7.2,
+   "dy": 74,
+   "textoSi": "NADA ME TAPA"
+  },
+  {
+   "tipo": "etiqueta",
+   "a": "peanut",
+   "t0": 1.8,
+   "t1": 3.8,
+   "texto": "EN SU HIELO",
+   "color": "#9fd8ff",
+   "dx": 60,
+   "dy": 120,
+   "px": 34
+  },
+  {
+   "tipo": "foco_jugador",
+   "a": "gaia",
+   "t0": 7.5,
+   "t1": 9.17,
+   "color": "#ffd45a",
+   "sombra": 0.5,
+   "radio": 3.6
+  },
+  {
+   "tipo": "senal",
+   "a": "gaia",
+   "t0": 7.65,
+   "t1": 9.17,
+   "texto": "?",
+   "color": "#ffd45a",
+   "px": 84
+  },
+  {
+   "tipo": "camara_viva",
+   "mano": 0.04,
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     1.5,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9.2,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 16,
+   "lente": {
+    "apertura": [
+     [
+      0,
+      0
+     ],
+     [
+      0.4,
+      0
+     ],
+     [
+      1.95,
+      1.4
+     ],
+     [
+      8.0,
+      1.4
+     ],
+     [
+      9.2,
+      0
+     ],
+     [
+      9.97,
+      0
+     ]
+    ],
+    "obturador": 0.5,
+    "sol": 0.014
+   },
+   "ao": 0.65,
+   "aoRadio": 0.35,
+   "color": {
+    "exposicion": 1.25,
+    "sat": 1.05,
+    "contraste": 1.06,
+    "vineta": 0.24,
+    "sombras": "#cfe8d4",
+    "luces": "#fbfff0"
+   },
+   "bloom": {
+    "k": 0.5,
+    "umbral": 0.86
+   },
+   "niebla": {
+    "base": 14.727,
+    "alto": 1.6,
+    "max": 60,
+    "dia": 1,
+    "grumos": 0.8,
+    "rayos": 0.8,
+    "densidad": 0.022,
+    "color": "#41583f",
+    "rayo": "#b8ffc4"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.466,
+   "v": 0.6199,
+   "yg": 3261.5,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 0.4,
+   "u": 0.466,
+   "v": 0.6199,
+   "yg": 3261.5,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 1.35,
+   "u": 0.524,
+   "v": 0.61067,
+   "yg": 3261.6,
+   "dist": 18.0,
+   "incl": 46,
+   "giro": -179,
+   "fov": 46,
+   "ppx": 0
+  },
+  {
+   "t": 1.9,
+   "u": 0.54267,
+   "v": 0.6,
+   "yg": 3261.6,
+   "dist": 15.667,
+   "incl": 48,
+   "giro": -178,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 3.8,
+   "u": 0.544,
+   "v": 0.6,
+   "yg": 3261.6,
+   "dist": 15.333,
+   "incl": 46,
+   "giro": -177,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 4.6,
+   "u": 0.52267,
+   "v": 0.63867,
+   "yg": 3261.6,
+   "dist": 22.667,
+   "incl": 32,
+   "giro": -170,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 6.2,
+   "u": 0.52267,
+   "v": 0.63467,
+   "yg": 3261.6,
+   "dist": 21.333,
+   "incl": 32,
+   "giro": -168,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 6.9,
+   "u": 0.524,
+   "v": 0.60933,
+   "yg": 3261.6,
+   "dist": 14.0,
+   "incl": 38,
+   "giro": -170,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 7.8,
+   "u": 0.49067,
+   "v": 0.61733,
+   "yg": 3261.6,
+   "dist": 12.0,
+   "incl": 36,
+   "giro": -175,
+   "fov": 44,
+   "ppx": 0
+  },
+  {
+   "t": 9.47,
+   "u": 0.466,
+   "v": 0.6199,
+   "yg": 3261.5,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 9.97,
+   "u": 0.466,
+   "v": 0.6199,
+   "yg": 3261.5,
+   "dist": 24.62,
+   "incl": 42.27,
+   "giro": -182.51,
+   "fov": 59.06,
+   "ppx": -0.029
+  }
+ ],
+ "sol": [
+  60,
+  34,
+  -45
+ ],
+ "poseJuego": true,
+ "crece": [
+  [
+   0,
+   1
+  ],
+  [
+   0.6,
+   1
+  ],
+  [
+   1.8,
+   1.35
+  ],
+  [
+   8.0,
+   1.35
+  ],
+  [
+   9.3,
+   1
+  ]
+ ],
+ "estrella": "«dieciséis metros» → la línea limpia entre las dos y el pilar señalado lejos → principio 1",
+ "relleno": 0.24,
+ "contorno": 0.4,
+ "fondo": "#2c3f2e",
+ "luz": 2.0,
+ "ambientacion": {
+  "ao": 0.45,
+  "tinte": [
+   0.94,
+   1.16,
+   0.94
+  ],
+  "relleno": 0.95,
+  "sol": 1.1
+ }
+}

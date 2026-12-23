@@ -120,7 +120,7 @@ SIM_TIPOS, SIM_CAM = 0.85, 0.80      # composición casi igual → AVISO
 SIM_3D = 0.70                        # misma forma 3D (comparten tipo 3D grande) → ERROR
 PASO = 0.1                           # s entre muestras
 TIPOS_3D = ("corte", "diorama", "mundo", "relieve", "losa_alta")
-META = {"tipo", "nota", "notas", "motivo", "comentario", "estrella", "poseJuego"}   # claves de documentación (también las que empiezan por «_»)
+META = {"tipo", "nota", "notas", "motivo", "comentario", "estrella", "poseJuego", "arena", "seguro", "crece", "relleno", "contorno"}   # claves de documentación (también las que empiezan por «_»)
 # lo que NO entra en la firma de una pieza ★ (posición, orientación, tiempos): misma firma = la misma pieza configurada igual
 NO_FIRMA = META | {"t0", "t1", "abre", "dur", "u", "v", "x", "y", "z", "giro", "semilla", "fase", "ancla", "centro", "de",
                    "a", "cada", "retraso"}
@@ -544,7 +544,12 @@ def actividad_3d(toma):
 def ch_camara(toma):
     """(1) desenfoque y ángulo de la cámara."""
     d = toma.d.get("desenfoque")
-    if d is None or (_num(d) and d <= .05):
+    # 22-dic-2026 (gaia_arenas_jugadas): la capa `pro` trae lente de cine (profundidad de campo óptica): `lente.apertura` la enciende
+    ap = next((c["lente"].get("apertura") for c in toma.capas if c.get("tipo") == "pro" and isinstance(c.get("lente"), dict)), None)
+    optica = ap is not None and max(claves(ap, t, 0) for t in toma.muestras) >= .5
+    if (d is None or (_num(d) and d <= .05)) and optica:
+        pass
+    elif d is None or (_num(d) and d <= .05):
         toma.msg("ERROR", None, "SIN desenfoque: la referencia usa profundidad de campo SIEMPRE → \"desenfoque\": 8 (8-10 en rasante)")
     elif es_claves(d) or _num(d):
         apag = tramos(toma.muestras, lambda t: claves(d, t, 0) <= .05)
@@ -562,9 +567,11 @@ def ch_camara(toma):
     peor = max([abs(g) for g in gir + gk] or [0])
     # 20-dic-2026 (gaia_arenas_jugadas): una toma que NACE de un cuadro del juego (`poseJuego`: true, la cámara abre y cierra
     # con la pose resuelta de la captura) y no lleva papel (`mapa`) no tiene «norte arriba» que respetar: el giro lo manda el juego
-    exenta = toma.d.get("poseJuego") is True and "mapa" not in toma.tipos
+    # 22-dic-2026: `arena`: true = la toma ENTERA pasa dentro de una arena 3D (docs/estilo_atlas3d.md §15), sin papel que girar
+    es_arena = toma.d.get("arena") is True and "mapa" not in toma.tipos and "mundo" in toma.tipos
+    exenta = es_arena or (toma.d.get("poseJuego") is True and "mapa" not in toma.tipos)
     if peor > GIRO_MAX and exenta:
-        toma.msg("AVISO", None, f"giro {peor:.0f}° permitido: toma con `poseJuego` (abre y cierra con la pose de la captura) y sin mapa de papel")
+        toma.msg("AVISO", None, f"giro {peor:.0f}° permitido: toma con " + ("`arena`" if es_arena else "`poseJuego` (abre y cierra con la pose de la captura)") + " y sin mapa de papel")
     elif peor > GIRO_MAX:                                 # U20 / RGC §R59 (8-dic-2026)
         toma.msg("ERROR", None, f"mapa GIRADO {peor:.0f}° (máx ±{GIRO_MAX:g}°): el mapa va SIEMPRE en su orientación original, "
                  f"norte arriba; girar un poco sí, de lado o de cabeza nunca (se confunde)")
@@ -807,7 +814,8 @@ def ch_grande(toma):
         total += dur
         etis = sorted({e[0] for t in toma.muestras if a <= t <= b for e in toma.grande[t]})
         if dur > GRANDE_TRAMO_MAX and etis != ["corte"]:          # el corte ya es ERROR por sí mismo
-            toma.msg("ERROR", a, f"3D grande ({', '.join(etis)}) {dur:.1f} s seguidos: la referencia lo usa 2-14 s y vuelve al mapa 2D "
+            arena = toma.d.get("arena") is True and "mapa" not in toma.tipos and etis == ["mundo"]   # §15: no hay papel al que volver
+            toma.msg("AVISO" if arena else "ERROR", a, ("EXCEPCIÓN `arena`: " if arena else "") + f"3D grande ({', '.join(etis)}) {dur:.1f} s seguidos: la referencia lo usa 2-14 s y vuelve al mapa 2D "
                      f"ORIGINAL; para ubicar, nunca 3D", b)
     if len(tr) > 1 and total > GRANDE_TRAMO_MAX and "corte" not in toma.tipos:
         toma.msg("AVISO", tr[0][0], f"{len(tr)} tramos de 3D grande que suman {total:.1f} s en una sola toma: el 3D es el remate, "

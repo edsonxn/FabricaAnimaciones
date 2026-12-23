@@ -1268,6 +1268,35 @@ mismo con el movimiento: usar uno u otro.
 **Revisar en movimiento antes del revisor:** borrador con 2 muestras de `pro` (≈ 60-80 s de render) + `prueba10/tira.py video hoja.jpg t0 t1 paso`: los brincos de las fichas no se ven en cuadros sueltos.
 **Consola de Windows:** nada de «→» en `console.warn/log` de un módulo: `render.py` corre en cp1252 y se cae.
 
+### 14.1 Explicar una jugada: capas y claves nuevas (22-dic-2026 · Gavilán)
+Ejemplo entero: `videos/gaia_arenas_jugadas/atlas/tomas_v2.py` (T0 presentar equipos; R1-R3 repeticiones que abren y cierran en la cámara de la partida).
+
+| Capa | Qué hace | Campos |
+|---|---|---|
+| `flecha_ataque` | Arco de quien pega a quien recibe | `de, a, t0, t1, color, alto (yd), ancho, punta (false = lazo punteado), hueco, entra` |
+| `regla` | Mide en el piso, con marcas y un número que corre y se clava | `de, a, t0, t1, metros (lo que dice la voz), corre, texto, dx, dy` |
+| `foco_jugador` | Oscurece todo menos a uno o varios, con columna de luz | `a (id o lista), t0, t1, color, sombra, radio, columna (luz, .30)` |
+| `senal` | Placa con flecha sobre un jugador o un punto. Sin `sep` se posa ENCIMA de su ficha y nunca la tapa | `a` o `u, v, yg; t0, t1, texto, color, px, sube` |
+| `hielo` | Bloque de cristales alrededor de alguien | `a, t0, t1 (ACCIÓN)` |
+
+**En `jugador`:** `marcas [t0,t1]` (fuera de ahí, ni aro ni ficha: pose limpia del juego) · `fichaT [[t0,t1]]` (la ficha solo sale cuando la voz la necesita; el aro sigue) · `rol` + `rolT` · `miraT` · `gris` · `vuela` + `alas` · `fichaEsc`. Todo en tiempo de VIDEO salvo `vuela`, `miraT` y `gris`.
+**En la raíz de la toma:** `crece [[t, factor]]` (las figuras se agrandan al explicar y vuelven a su tamaño en la pose del juego; 1.3-1.45 basta) · `relleno` y `contorno` (que no queden siluetas negras de noche) · `poseJuego: true` · `arena: true` (sin mapa de papel: `chequeo.py` baja a AVISO «mapa girado» y «3D > 14 s»). `repetidos.py` trata estas capas como gramática.
+**En `hechizo` proyectil:** `opaco: true` cuando el fondo es claro o brilla (la luz se suma y desaparece: los disparos no se veían sobre la peste verde) y `bulto` para agrandar la bala.
+**La ficha calla el nombre** cuando la `senal` de encima ya lo dice; el aro del impacto se dibuja sobre lo más alto que pisa (los adoquines lo mordían) y la silueta de rayos X no pinta nada bajo el piso.
+**En `mundo`:** `oculta` = regex de mallas del GLB que estorban (three quita los puntos de los nombres: escribir `.?`); `recorte [[x0,x1,z0,z1,yMin]]` quita lo que tape la cámara.
+**Lecciones:** (1) cada personaje en su COLUMNA de pantalla (≥ 2 yd entre vecinos vistos desde la cámara) o las fichas brincan; (2) el nombre va casi blanco con un toque del bando: en rojo oscuro no se lee; (3) la cámara entra por el lado donde nadie tapa al que se nombra; (4) palabra → letrero con ≤ 0,2 s de diferencia, y la cámara llega antes que la palabra; (5) posición desconocida = no se dibuja, se dice con un letrero. (6) **`jugador` sin `vida` dice «100 %»:** en una jugada real, poner SIEMPRE la vida que marca el juego en ese cuadro (el espectador la ve justo antes del fundido); si no se lee, `ficha: false`.
+
+### 14.2 Personajes de Retail con ropa y armas (`nucleo/atlas3d/wowexport/`)
+wow.export 0.2.21 exporta el PNJ desnudo; `parche_equipo.py` (sobre una COPIA, nunca la instalación buena) le agrega armas, hombreras y casco, y deja `<modelo>.adj.json` con los puntos de anclaje de verdad. Orden: copiar la app a `C:/tmp_gavilan/wowexport` → `parche_equipo.py` → `puente.py abrir` (127.0.0.1, puerto propio, clave por sesión) → `criaturas.py lista.json salida/` → `puente.py cerrar` → borrar la carpeta. Usar el CDN de Retail: a la instalación local le faltan archivos. Se come la memoria: cerrarlo antes de un render.
+**Clases (`arenas.CLASES`, corrige lo de arriba):** las 13 de Retail tienen modelo, más variantes por raza (`guerrero_tauren`, `monje_humano`, `monje_tejedor`) y `rana` (Maleficio). Los GLB están en `wx/npc_ok/ar_*` y no se versionan.
+
+### 14.3 Las 16 arenas de Retail (`arenas.ARENAS`, 23-dic-2026)
+Todas con sus objetos y sus luces, en `wx/mundo/` (no se versionan). **Hoja:** `videos/_kit_atlas3d/arenas/hoja_arenas.jpg` (se rehace con `turno.py … "python nucleo/atlas3d/arenas_hoja.py [clave]"`).
+Claves: `lordaeron, maldraxxus, dalaran, nagrand, filospada, tolviron, pico_tigre, torre_grajo, ashamane, punta_gancho, mugambala, robodromo, empireo, enigma, nokhudon, carniceria`; `nombre` = el oficial en español. Fuera: 559 y 562 (las viejas Nagrand y Filospada, retiradas del juego).
+**Uso:** `A = Arena("nagrand")` → `A.mundo()` (ya trae su `oculta` y su `recorte`), `A.luces()`, `A.jugador(…)`, `A.cam(…)`; el centro de la pelea es `A.d["centro"]` y el suelo `A.d["piso"]`. Si se pasa otra `oculta`, sustituye a la de la arena: copiar la suya y sumarle.
+**Trampas:** (1) coordenada del GLB = (32 − casilla) × 533,33 yd en los dos ejes; (2) el origen del edificio NO es el centro de la arena (en Torre Oscura está a 210 yd): buscar las gradas, puertas o antorchas; (3) puede haber un piso de pruebas debajo (Robódromo: el bueno está a 70 yd de altura); (4) `techo` corta lo de arriba en las techadas; para una vista a ras con techo, pasar `recorte=[]`; (5) polvo, brasas, haces y telarañas salen como recortes de papel: van en `oculta`; (6) el agua de los charcos (Punta Garfio, Torre Oscura) es un color plano: que no sea el centro del plano; (7) Crisol Enigmático no tiene nada que arda: no lleva `luces`.
+**Arena nueva:** `wowexport/arenas_export.py <clave>` (Carnicería tardó 35 min) → `arenas_glb.py <clave>` dentro de `turno.py` (arma el GLB CON interiores y mide el piso con `medir_arena.py`) → fila en `ARENAS` → `arenas_hoja.py <clave>` y mirarla.
+
 ## 15. Capas de NOVELA: personajes actuados (21-dic-2026 · Ajolote · `nucleo/atlas3d/capas_novela.js` + `novela.py`) — PRUEBA, no es regla
 Escenas con personajes que hablan, se miran, pelean y caminan dentro de un escenario del juego, SIN mapa. Módulo aparte: no cambia ninguna toma existente.
 Ejemplo completo: `videos/_kit_atlas3d/ajolote/2026-12-21_novela_lore/toma.py` (4 escenarios, 30 s). Todo se escribe en segundos del VIDEO (`de`/`a` en el JSON).

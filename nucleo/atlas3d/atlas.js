@@ -1742,6 +1742,10 @@ function colgarAdjuntos(obj, c) {
   const piv = n => huesos[n] ? huesos[n].getWorldPosition(new THREE.Vector3()).applyMatrix4(inv) : null;
   for (const [m, a] of sueltos) {
     if (c.adjuntos === false || !huesos[a.hueso]) { m.visible = false; continue; }
+    // 22-dic: anclaje [0,0,0] en la mano = el juego lo cuelga de un hueso propio del arma (WeaponR/WeaponL, escudo Shield1) que cada
+    // animación mueve; pegado a la palma quedaba mal girado (nucleo/atlas3d/wowexport)
+    const cero = c.adjuntos?.[a.clave]?.every(x => Math.abs(x) < .01), arma = /^Shield/i.test(m.name) ? Object.keys(huesos).find(h => /Shield1$/.test(h)) : { manoR: 'WeaponR', manoL: 'WeaponL' }[a.clave];
+    if (cero && huesos[arma]) { m.position.set(0, 0, 0); m.updateMatrixWorld(true); huesos[arma].attach(m); continue; }
     const p = c.adjuntos?.[a.clave] ? new THREE.Vector3(...c.adjuntos[a.clave]) : puntoAdjunto(a.clave, piv);
     m.position.copy(p); m.updateMatrixWorld(true);
     huesos[a.hueso].attach(m);                         // conserva el lugar en reposo y desde ahí sigue al hueso

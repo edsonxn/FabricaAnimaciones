@@ -27,7 +27,10 @@ import sys
 from collections import defaultdict
 
 GRAMATICA = {"mapa", "losa", "polvo", "niebla", "ambiente", "ruta", "flecha", "bandera", "diorama",
-             "estadio_nfl", "jugadores_nfl", "holo_nfl"}   # Kit NFL (§13): el escenario y el reparto son la base de cada jugada
+             "estadio_nfl", "jugadores_nfl", "holo_nfl",   # Kit NFL (§13): el escenario y el reparto son la base de cada jugada
+             # Kit de arenas (§15, 22-dic-2026): mismo código visual en todas las jugadas para que lo lea quien nunca jugó (pedido de
+             # Edson); `vision`, `hielo` y `hechizo` siguen contando como animación
+             "foco_jugador", "senal", "flecha_ataque", "regla", "rotulo"}
 CON_ASSET = ("gltf", "imagen", "icono", "textura")
 
 

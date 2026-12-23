@@ -1462,3 +1462,5 @@ Referencia completa de parámetros y valores por defecto en `docs/atlas3d_capas.
 
 ## 15. ARENAS Y PELEAS: personajes, tiempo bala y línea de visión (21-dic-2026)
 Toda jugada de arena o pelea por bandos se arma con `nucleo/atlas3d/capas_accion.js` + `nucleo/atlas3d/arenas.py` (posiciones en yardas, un modelo por clase, verde aliado / rojo rival). Campos y trampas: `atlas3d_capas.md` §14. Ejemplo: `videos/gaia_arenas_jugadas/atlas/prueba10/toma.py`.
+**Kit completo (23-dic-2026):** las 16 arenas de Retail y las 13 clases con ropa y armas ya están en `arenas.py` (hoja: `videos/_kit_atlas3d/arenas/hoja_arenas.jpg`; detalle en `atlas3d_capas.md` §14.1-§14.3).
+**Receta de la repetición explicada** (`videos/gaia_arenas_jugadas/atlas/tomas_v2.py`): el juego se congela → funde al 3D con la MISMA cámara, medio segundo quieta y sin marcas → sube a vista aérea y explica UNA cosa por frase → vuelve a la misma pose. En la ficha va la CLASE y no el apodo (salvo la protagonista), la vida es la que marca el juego en ese cuadro, y lo que no se sabe no se dibuja.

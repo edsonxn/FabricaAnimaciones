@@ -1,0 +1,765 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 13.41,
+ "calidad": "aaa",
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/nucleo/atlas3d/capas_accion.js"
+ ],
+ "nearAuto": true,
+ "near": 0.05,
+ "seguro": [
+  57,
+  0,
+  1811,
+  987
+ ],
+ "sombra": {
+  "min": 5,
+  "suelo": 15.06
+ },
+ "capas": [
+  {
+   "tipo": "mundo",
+   "gltf": "/videos/_kit_atlas3d/wx/mundo/maldraxxus_coliseo.glb",
+   "marco": [
+    2179,
+    2329,
+    2757,
+    2907
+   ],
+   "oculta": "largepillar"
+  },
+  {
+   "tipo": "luces_mundo",
+   "busca": "brazier|torch|lamppost",
+   "centro": [
+    0.48667,
+    0.40667
+   ],
+   "color": "#58ff9a",
+   "llama": 0.9,
+   "int": 4,
+   "salvo": "unlit|destroyed",
+   "max": 8,
+   "radio": 70
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#13231c",
+    "abajo": "#5d7a5a",
+    "nubes": true
+   }
+  },
+  {
+   "tipo": "jugador",
+   "id": "kapu",
+   "color": "#ff3b30",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/creature/druidcat/druidcatskinblack.glb",
+   "altoYd": 1.35,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/feral_x4.jpg",
+   "reposo": "Stand",
+   "camina": [
+    [
+     0,
+     0.384,
+     0.36427
+    ]
+   ],
+   "nombre": "DRUIDA",
+   "marcas": [
+    1.0,
+    12.66
+   ],
+   "mira": "gaia",
+   "fichaT": []
+  },
+  {
+   "tipo": "jugador",
+   "id": "peanut",
+   "color": "#38e06a",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_maga_sangre.glb",
+   "altoYd": 2.05,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/mago_escarcha_x4.jpg",
+   "reposo": "ReadySpellDirected",
+   "adjuntos": {
+    "cabeza": [
+     -0.0641,
+     1.749,
+     0
+    ],
+    "hombroL": [
+     -0.0843,
+     1.6533,
+     -0.1172
+    ],
+    "manoR": [
+     0,
+     0,
+     0
+    ],
+    "hombroR": [
+     -0.0843,
+     1.6533,
+     0.1172
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.35573,
+     0.39493
+    ]
+   ],
+   "nombre": "MAGA",
+   "marcas": [
+    1.0,
+    12.66
+   ],
+   "mira": "jw",
+   "vida": [
+    [
+     0,
+     0.4
+    ]
+   ],
+   "fichaT": [
+    [
+     4.6,
+     5.75
+    ]
+   ],
+   "acciones": [
+    [
+     5.0,
+     "SpellCastDirected",
+     1
+    ],
+    [
+     5.55,
+     "SpellCastDirected",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "vib",
+   "color": "#ff3b30",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_chaman_enana.glb",
+   "altoYd": 1.5,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/resto_chaman_x4.jpg",
+   "reposo": "ReadySpellDirected",
+   "adjuntos": {
+    "hombroL": [
+     -0.1482,
+     1.207,
+     -0.1497
+    ],
+    "hombroR": [
+     -0.1482,
+     1.207,
+     0.1497
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.33067,
+     0.4154
+    ]
+   ],
+   "nombre": "CHAMÁN",
+   "marcas": [
+    1.0,
+    12.66
+   ],
+   "mira": "jw",
+   "miraT": [
+    [
+     11.0,
+     "gaia"
+    ]
+   ],
+   "rol": "CURA",
+   "rolT": [
+    6.1,
+    10.3
+   ],
+   "fichaT": [
+    [
+     6.1,
+     10.9
+    ]
+   ],
+   "acciones": [
+    [
+     11.35,
+     "SpellCastDirected",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "haga",
+   "color": "#38e06a",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_paladin_humano.glb",
+   "altoYd": 2.15,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/ret_x4.jpg",
+   "reposo": "Ready2H",
+   "adjuntos": {
+    "hombroL": [
+     -0.0262,
+     1.7229,
+     -0.2085
+    ],
+    "manoR": [
+     0,
+     0,
+     0
+    ],
+    "manoL": [
+     0,
+     0,
+     0
+    ],
+    "hombroR": [
+     -0.0262,
+     1.7229,
+     0.2085
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.46067,
+     0.448
+    ]
+   ],
+   "nombre": "PALADÍN",
+   "marcas": [
+    1.0,
+    12.66
+   ],
+   "mira": "jw",
+   "fichaT": [
+    [
+     3.8,
+     6.1
+    ]
+   ],
+   "acciones": [
+    [
+     4.1,
+     "Attack2H",
+     1
+    ],
+    [
+     5.7,
+     "Attack1H",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "jw",
+   "color": "#ff3b30",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_guerrero_tauren.glb",
+   "altoYd": 2.7,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/furia_x4.jpg",
+   "reposo": "Ready1H",
+   "adjuntos": {
+    "manoR": [
+     0,
+     0,
+     0
+    ],
+    "manoL": [
+     0,
+     0,
+     0
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.44847,
+     0.38473
+    ]
+   ],
+   "nombre": "GUERRERO",
+   "marcas": [
+    1.0,
+    12.66
+   ],
+   "mira": "haga",
+   "fichaT": [
+    [
+     0,
+     10.9
+    ]
+   ],
+   "vida": [
+    [
+     0,
+     0.52
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "gaia",
+   "color": "#38e06a",
+   "yg": 3260.0,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_rana.glb",
+   "altoYd": 0.95,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/disc_x4.jpg",
+   "reposo": "Stand",
+   "camina": [
+    [
+     0,
+     0.48767,
+     0.40453
+    ]
+   ],
+   "nombre": "GAIA",
+   "marcas": [
+    1.0,
+    12.66
+   ],
+   "mira": "vib",
+   "fichaT": [
+    [
+     10.9,
+     99
+    ]
+   ]
+  },
+  {
+   "tipo": "senal",
+   "a": "jw",
+   "t0": 1.45,
+   "t1": 3.6,
+   "texto": "SU GUERRERO",
+   "color": "#ff3b30",
+   "px": 50
+  },
+  {
+   "tipo": "foco_jugador",
+   "a": "jw",
+   "t0": 1.5,
+   "t1": 3.6,
+   "color": "#ff3b30",
+   "sombra": 0.45,
+   "radio": 3.6
+  },
+  {
+   "tipo": "flecha_ataque",
+   "de": "haga",
+   "a": "jw",
+   "t0": 4.1,
+   "t1": 6.0,
+   "color": "#38e06a",
+   "alto": 1.8
+  },
+  {
+   "tipo": "flecha_ataque",
+   "de": "peanut",
+   "a": "jw",
+   "t0": 5.0,
+   "t1": 6.0,
+   "color": "#38e06a",
+   "alto": 2.2
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "peanut",
+   "a": "jw",
+   "t": 5.1,
+   "vuelo": 0.5,
+   "color": "#6fc4ff",
+   "fuerza": 0.9
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "peanut",
+   "a": "jw",
+   "t": 5.7,
+   "vuelo": 0.5,
+   "color": "#6fc4ff",
+   "fuerza": 0.7
+  },
+  {
+   "tipo": "senal",
+   "a": "vib",
+   "t0": 6.2,
+   "t1": 7.5,
+   "texto": "SU SANADOR",
+   "color": "#ff3b30",
+   "px": 50
+  },
+  {
+   "tipo": "foco_jugador",
+   "a": [
+    "vib",
+    "jw"
+   ],
+   "t0": 6.4,
+   "t1": 10.0,
+   "color": "#ff3b30",
+   "sombra": 0.42,
+   "radio": 3.6
+  },
+  {
+   "tipo": "foco_jugador",
+   "a": "gaia",
+   "t0": 11.0,
+   "t1": 12.45,
+   "color": "#38e06a",
+   "sombra": 0.42,
+   "radio": 3.2,
+   "columna": 0.1
+  },
+  {
+   "tipo": "senal",
+   "a": "gaia",
+   "t0": 11.0,
+   "t1": 12.5,
+   "texto": "YO, LA RANA",
+   "color": "#38e06a",
+   "px": 54
+  },
+  {
+   "tipo": "regla",
+   "de": "vib",
+   "a": "jw",
+   "t0": 7.5,
+   "t1": 10.3,
+   "corre": 0.55,
+   "metros": 17,
+   "color": "#ffd45a",
+   "dy": 86,
+   "px": 66
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "vib",
+   "a": "gaia",
+   "t": 11.35,
+   "vuelo": 0.75,
+   "color": "#c77dff",
+   "fuerza": 0.55,
+   "bulto": 2.4,
+   "arco": 2.4
+  },
+  {
+   "tipo": "camara_viva",
+   "mano": 0.04,
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     1.5,
+     1
+    ],
+    [
+     12.2,
+     1
+    ],
+    [
+     12.8,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 16,
+   "lente": {
+    "apertura": [
+     [
+      0,
+      0
+     ],
+     [
+      0.4,
+      0
+     ],
+     [
+      2.1,
+      1.4
+     ],
+     [
+      12.2,
+      1.4
+     ],
+     [
+      12.8,
+      0
+     ],
+     [
+      13.41,
+      0
+     ]
+    ],
+    "obturador": 0.5,
+    "sol": 0.014
+   },
+   "ao": 0.65,
+   "aoRadio": 0.35,
+   "color": {
+    "exposicion": 1.25,
+    "sat": 1.05,
+    "contraste": 1.06,
+    "vineta": 0.24,
+    "sombras": "#cfe8d4",
+    "luces": "#fbfff0"
+   },
+   "bloom": {
+    "k": 0.5,
+    "umbral": 0.86
+   },
+   "niebla": {
+    "base": 14.727,
+    "alto": 1.6,
+    "max": 60,
+    "dia": 1,
+    "grumos": 0.8,
+    "rayos": 0.8,
+    "densidad": 0.022,
+    "color": "#41583f",
+    "rayo": "#b8ffc4"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.4876,
+   "v": 0.4046,
+   "yg": 3261.49,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 0.4,
+   "u": 0.4876,
+   "v": 0.4046,
+   "yg": 3261.49,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 1.25,
+   "u": 0.44,
+   "v": 0.4,
+   "yg": 3261.6,
+   "dist": 14.0,
+   "incl": 52,
+   "giro": -196,
+   "fov": 46,
+   "ppx": 0
+  },
+  {
+   "t": 1.9,
+   "u": 0.44533,
+   "v": 0.39867,
+   "yg": 3261.6,
+   "dist": 10.0,
+   "incl": 54,
+   "giro": -206,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 4.0,
+   "u": 0.44267,
+   "v": 0.4,
+   "yg": 3261.6,
+   "dist": 9.333,
+   "incl": 50,
+   "giro": -214,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 5.2,
+   "u": 0.408,
+   "v": 0.40133,
+   "yg": 3261.6,
+   "dist": 15.333,
+   "incl": 50,
+   "giro": -208,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 5.75,
+   "u": 0.40533,
+   "v": 0.40133,
+   "yg": 3261.6,
+   "dist": 15.0,
+   "incl": 48,
+   "giro": -204,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 6.8,
+   "u": 0.33733,
+   "v": 0.40933,
+   "yg": 3262.4,
+   "dist": 7.667,
+   "incl": 25,
+   "giro": -170,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 7.45,
+   "u": 0.33933,
+   "v": 0.40867,
+   "yg": 3262.3,
+   "dist": 8.0,
+   "incl": 28,
+   "giro": -166,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 8.4,
+   "u": 0.39333,
+   "v": 0.40267,
+   "yg": 3261.6,
+   "dist": 16.0,
+   "incl": 72,
+   "giro": -182,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 10.2,
+   "u": 0.39333,
+   "v": 0.40267,
+   "yg": 3261.6,
+   "dist": 15.667,
+   "incl": 70,
+   "giro": -186,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 11.25,
+   "u": 0.48767,
+   "v": 0.40453,
+   "yg": 3261.4,
+   "dist": 6.333,
+   "incl": 40,
+   "giro": -200,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 12.25,
+   "u": 0.48767,
+   "v": 0.40453,
+   "yg": 3261.4,
+   "dist": 6.0,
+   "incl": 38,
+   "giro": -197,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 12.91,
+   "u": 0.4876,
+   "v": 0.4046,
+   "yg": 3261.49,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 13.41,
+   "u": 0.4876,
+   "v": 0.4046,
+   "yg": 3261.49,
+   "dist": 18.067,
+   "incl": 34.8,
+   "giro": -186.97,
+   "fov": 59.06,
+   "ppx": -0.029
+  }
+ ],
+ "sol": [
+  -70,
+  34,
+  -45
+ ],
+ "poseJuego": true,
+ "crece": [
+  [
+   0,
+   1
+  ],
+  [
+   0.6,
+   1
+  ],
+  [
+   1.8,
+   1.45
+  ],
+  [
+   12.25,
+   1.45
+  ],
+  [
+   12.85,
+   1
+  ]
+ ],
+ "estrella": "«su sanador» → el chamán, a 17 metros y libre, gasta el turno en la rana → principio 1",
+ "relleno": 0.24,
+ "contorno": 0.4,
+ "fondo": "#2c3f2e",
+ "luz": 2.0,
+ "ambientacion": {
+  "ao": 0.45,
+  "tinte": [
+   0.94,
+   1.16,
+   0.94
+  ],
+  "relleno": 0.95,
+  "sol": 1.1
+ }
+}

@@ -1,0 +1,636 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 10.29,
+ "calidad": "aaa",
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/nucleo/atlas3d/capas_accion.js"
+ ],
+ "nearAuto": true,
+ "near": 0.05,
+ "seguro": [
+  57,
+  0,
+  1811,
+  987
+ ],
+ "sombra": {
+  "min": 5,
+  "suelo": 109.451
+ },
+ "capas": [
+  {
+   "tipo": "mundo",
+   "gltf": "/videos/_kit_atlas3d/wx/mundo/lordaeron_ruinas.glb",
+   "marco": [
+    1502,
+    1802,
+    1142,
+    1442
+   ],
+   "oculta": "fk_plaguebarrel|fk_wagon01|web",
+   "anexos": [
+    "/videos/gaia_arenas_jugadas/atlas/peste_R1.glb"
+   ],
+   "recorte": [
+    [
+     1657,
+     1676,
+     1271,
+     1285,
+     37.5
+    ]
+   ]
+  },
+  {
+   "tipo": "luces_mundo",
+   "busca": "brazier|^candle|torch",
+   "centro": [
+    0.61,
+    0.39
+   ],
+   "color": "#ff9a3c",
+   "llama": 0.8,
+   "int": 5,
+   "max": 8,
+   "radio": 75
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#141d38",
+    "abajo": "#8a6a6e",
+    "nubes": true
+   }
+  },
+  {
+   "tipo": "jugador",
+   "id": "fate",
+   "color": "#38e06a",
+   "yg": 34.6,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_monje_humano.glb",
+   "altoYd": 2.1,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/viajero_x4.jpg",
+   "reposo": "ReadyUnarmed",
+   "adjuntos": {
+    "hombroL": [
+     -0.0262,
+     1.7229,
+     -0.2085
+    ],
+    "hombroR": [
+     -0.0262,
+     1.7229,
+     0.2085
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.64257,
+     0.35457
+    ]
+   ],
+   "nombre": "MONJE",
+   "marcas": [
+    1.0,
+    9.09
+   ],
+   "mira": "chonn",
+   "vida": [
+    [
+     0,
+     0.74
+    ]
+   ],
+   "fichaT": [
+    [
+     3.7,
+     8.5
+    ]
+   ],
+   "acciones": [
+    [
+     2.8,
+     "MonkOffenseAttackUnarmed",
+     1
+    ],
+    [
+     4.9,
+     "MonkOffenseAttackUnarmedOff",
+     1
+    ],
+    [
+     6.0,
+     "MonkOffenseSpecialUnarmed",
+     1
+    ],
+    [
+     6.9,
+     "MonkOffenseAttackUnarmed",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "blowed",
+   "color": "#ff3b30",
+   "yg": 34.6,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_guerrera_orca.glb",
+   "altoYd": 2.2,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/furia_x4.jpg",
+   "reposo": "Ready1H",
+   "adjuntos": {
+    "manoR": [
+     0,
+     0,
+     0
+    ],
+    "manoL": [
+     0,
+     0,
+     0
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.6202,
+     0.36667
+    ]
+   ],
+   "nombre": "GUERRERO",
+   "marcas": [
+    1.0,
+    9.09
+   ],
+   "mira": "gaia",
+   "vida": [
+    [
+     0,
+     0.65
+    ]
+   ],
+   "fichaT": [
+    [
+     3.7,
+     8.5
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "chonn",
+   "color": "#ff3b30",
+   "yg": 34.6,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_monje_pandaren.glb",
+   "altoYd": 2.25,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/viajero_x4.jpg",
+   "reposo": "ReadyUnarmed",
+   "adjuntos": {},
+   "camina": [
+    [
+     0,
+     0.6351,
+     0.3736
+    ]
+   ],
+   "nombre": "MONJE",
+   "marcas": [
+    1.0,
+    9.09
+   ],
+   "mira": "fate",
+   "vida": [
+    [
+     0,
+     0.6
+    ]
+   ],
+   "fichaT": [
+    [
+     3.55,
+     99
+    ]
+   ],
+   "acciones": [
+    [
+     4.2,
+     "MonkOffenseAttackUnarmed",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "jugador",
+   "id": "gaia",
+   "color": "#38e06a",
+   "yg": 34.6,
+   "gltf": "/videos/_kit_atlas3d/wx/npc_ok/ar_sacerdotisa_sangre.glb",
+   "altoYd": 2.05,
+   "icono": "/videos/gaia_arenas_jugadas/atlas/iconos/disc_x4.jpg",
+   "reposo": "ReadySpellDirected",
+   "adjuntos": {
+    "cabeza": [
+     -0.0641,
+     1.749,
+     0
+    ],
+    "hombroL": [
+     -0.0843,
+     1.6533,
+     -0.1172
+    ],
+    "hombroR": [
+     -0.0843,
+     1.6533,
+     0.1172
+    ]
+   },
+   "camina": [
+    [
+     0,
+     0.57943,
+     0.414
+    ]
+   ],
+   "nombre": "GAIA",
+   "marcas": [
+    1.0,
+    9.09
+   ],
+   "mira": "chonn",
+   "vida": [
+    [
+     0,
+     0.95
+    ]
+   ],
+   "vuela": [
+    [
+     0,
+     6.2
+    ]
+   ],
+   "alas": "#ffe9a0"
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "gaia",
+   "a": "chonn",
+   "t": 0.9,
+   "vuelo": 0.72,
+   "color": "#ffab2e",
+   "fuerza": 0.8,
+   "bulto": 2.6,
+   "arco": -0.2,
+   "opaco": true
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "gaia",
+   "a": "chonn",
+   "t": 1.4,
+   "vuelo": 0.72,
+   "color": "#ffab2e",
+   "fuerza": 0.8,
+   "bulto": 2.6,
+   "arco": -0.2,
+   "opaco": true
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "gaia",
+   "a": "chonn",
+   "t": 1.9,
+   "vuelo": 0.72,
+   "color": "#ffab2e",
+   "fuerza": 0.8,
+   "bulto": 2.6,
+   "arco": -0.2,
+   "opaco": true
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "gaia",
+   "a": "chonn",
+   "t": 2.4,
+   "vuelo": 0.72,
+   "color": "#ffab2e",
+   "fuerza": 0.8,
+   "bulto": 2.6,
+   "arco": -0.2,
+   "opaco": true
+  },
+  {
+   "tipo": "hechizo",
+   "forma": "proyectil",
+   "de": "gaia",
+   "a": "chonn",
+   "t": 8.1,
+   "vuelo": 0.72,
+   "color": "#ffab2e",
+   "fuerza": 0.7,
+   "bulto": 2.6,
+   "arco": -0.2,
+   "opaco": true
+  },
+  {
+   "tipo": "foco_jugador",
+   "a": "gaia",
+   "t0": 1.2,
+   "t1": 3.4,
+   "color": "#38e06a",
+   "sombra": 0.4,
+   "radio": 4.2
+  },
+  {
+   "tipo": "senal",
+   "a": "gaia",
+   "t0": 1.15,
+   "t1": 3.4,
+   "texto": "YO, VOLANDO",
+   "color": "#38e06a",
+   "px": 50
+  },
+  {
+   "tipo": "foco_jugador",
+   "a": "chonn",
+   "t0": 3.6,
+   "t1": 7.2,
+   "color": "#ff3b30",
+   "sombra": 0.4,
+   "radio": 5
+  },
+  {
+   "tipo": "senal",
+   "a": "chonn",
+   "t0": 3.65,
+   "t1": 5.4,
+   "texto": "EL MONJE",
+   "color": "#ff3b30",
+   "px": 50
+  },
+  {
+   "tipo": "flecha_ataque",
+   "de": "fate",
+   "a": "chonn",
+   "t0": 5.6,
+   "t1": 7.2,
+   "color": "#38e06a",
+   "alto": 1.6,
+   "hueco": 0.7
+  },
+  {
+   "tipo": "rotulo",
+   "t0": 7.55,
+   "t1": 9.44,
+   "y": 846,
+   "texto": "¿Y SU SANADOR? FUERA DE CUADRO",
+   "color": "#ff3b30"
+  },
+  {
+   "tipo": "camara_viva",
+   "mano": 0.04,
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0
+    ],
+    [
+     1.5,
+     1
+    ],
+    [
+     8.4,
+     1
+    ],
+    [
+     9.6,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 16,
+   "lente": {
+    "apertura": [
+     [
+      0,
+      0
+     ],
+     [
+      0.4,
+      0
+     ],
+     [
+      1.9,
+      1.6
+     ],
+     [
+      8.4,
+      1.6
+     ],
+     [
+      9.6,
+      0
+     ],
+     [
+      10.29,
+      0
+     ]
+    ],
+    "obturador": 0.5,
+    "sol": 0.014
+   },
+   "ao": 0.65,
+   "aoRadio": 0.35,
+   "color": {
+    "exposicion": 1.42,
+    "sat": 1.06,
+    "contraste": 1.08,
+    "vineta": 0.3,
+    "sombras": "#c9d4ff",
+    "luces": "#fff0dc"
+   },
+   "bloom": {
+    "k": 0.5,
+    "umbral": 0.86
+   },
+   "niebla": {
+    "base": 109.284,
+    "alto": 1.6,
+    "max": 60,
+    "dia": 1,
+    "grumos": 0.8,
+    "rayos": 0.8,
+    "densidad": 0.03,
+    "color": "#4c4a66",
+    "rayo": "#ffb877"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5695,
+   "v": 0.4313,
+   "yg": 42.22,
+   "dist": 10.198,
+   "incl": 35.68,
+   "giro": -20.63,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 0.4,
+   "u": 0.5695,
+   "v": 0.4313,
+   "yg": 42.22,
+   "dist": 10.198,
+   "incl": 35.68,
+   "giro": -20.63,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 1.15,
+   "u": 0.6,
+   "v": 0.39867,
+   "yg": 37.5,
+   "dist": 10.333,
+   "incl": 42,
+   "giro": -4,
+   "fov": 46,
+   "ppx": 0
+  },
+  {
+   "t": 1.75,
+   "u": 0.60333,
+   "v": 0.39467,
+   "yg": 37.5,
+   "dist": 9.5,
+   "incl": 42,
+   "giro": 6,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 3.3,
+   "u": 0.60333,
+   "v": 0.394,
+   "yg": 37.5,
+   "dist": 9.333,
+   "incl": 41,
+   "giro": 13,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 4.25,
+   "u": 0.632,
+   "v": 0.366,
+   "yg": 36.6,
+   "dist": 4.833,
+   "incl": 38,
+   "giro": 20,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 6.9,
+   "u": 0.63267,
+   "v": 0.36533,
+   "yg": 36.6,
+   "dist": 4.667,
+   "incl": 37,
+   "giro": 29,
+   "fov": 42,
+   "ppx": 0
+  },
+  {
+   "t": 8.1,
+   "u": 0.61,
+   "v": 0.38933,
+   "yg": 36.6,
+   "dist": 9.667,
+   "incl": 45,
+   "giro": 12,
+   "fov": 44,
+   "ppx": 0
+  },
+  {
+   "t": 9.79,
+   "u": 0.5695,
+   "v": 0.4313,
+   "yg": 42.22,
+   "dist": 10.198,
+   "incl": 35.68,
+   "giro": -20.63,
+   "fov": 59.06,
+   "ppx": -0.029
+  },
+  {
+   "t": 10.29,
+   "u": 0.5695,
+   "v": 0.4313,
+   "yg": 42.22,
+   "dist": 10.198,
+   "incl": 35.68,
+   "giro": -20.63,
+   "fov": 59.06,
+   "ppx": -0.029
+  }
+ ],
+ "poseJuego": true,
+ "crece": [
+  [
+   0,
+   1
+  ],
+  [
+   0.6,
+   1
+  ],
+  [
+   1.8,
+   1.45
+  ],
+  [
+   8.2,
+   1.45
+  ],
+  [
+   9.6,
+   1
+  ]
+ ],
+ "estrella": "«volando» → ella dispara desde arriba; abajo, el monje con su compañero encima → principio 1",
+ "relleno": 0.42,
+ "contorno": 0.35,
+ "fondo": "#2a2438",
+ "sol": [
+  -62,
+  30,
+  -46
+ ],
+ "luz": 1.25,
+ "ambientacion": {
+  "sol": 1.35,
+  "relleno": 0.62,
+  "solTinte": 0.45
+ }
+}

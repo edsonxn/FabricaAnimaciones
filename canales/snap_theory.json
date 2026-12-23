@@ -238,15 +238,6 @@
     },
     {
       "video": "nfl_philly_special",
-      "id": "_N2n1XPJt-g",
-      "titulo": "Philly Special in 3D: Why It FOOLED New England",
-      "visibilidad": "private",
-      "subido": "2026-12-20",
-      "formato": "1.er video de Snap Theory: Philly Special (SB LII) recreado con el Kit Atlas en fichas + globos con foto libre, voz Hank, 10:16",
-      "nota": "21-dic-2026: fecha QUITADA por pedido del usuario (no se publica; privado sin programar; borrado definitivo pendiente de su confirmación)"
-    },
-    {
-      "video": "nfl_philly_special",
       "id": "HR59Mn6NyDs",
       "titulo": "Philly Special in 3D: Why It FOOLED New England",
       "visibilidad": "private",
@@ -268,6 +259,10 @@
     {
       "fecha": "2026-12-20",
       "nota": "Canal reconvertido de «Cuerpo en Neón» (@cuerpoenneon, psicología/fisiología en español) a «Snap Theory» (@SnapTheory3D, NFL en INGLÉS con jugadas en 3D) por pedido del usuario: los 11 videos de Neón a PRIVADO por API (no borrados); nombre, identificador, logo, banner y descripción en inglés puestos por Claude en Studio; idioma/país/palabras clave por API. Config vieja en canales/respaldos/cuerpo_en_neon_hasta_2026-12-20.json."
+    },
+    {
+      "fecha": "2026-12-23",
+      "nota": "BORRADO de YouTube el 1.er intento de `nfl_philly_special` (_N2n1XPJt-g, 20-dic, nunca público) con el sí de Edson; lo sustituye HR59Mn6NyDs. Copia: videos/nfl_philly_special/salida/_v1_viejo_20dic.mp4"
     }
   ],
   "antes": {

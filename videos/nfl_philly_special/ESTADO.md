@@ -152,3 +152,4 @@ Pedido suyo: escena NUEVA de 10 s con ≥ 5 mejoras al kit; al verla decide si s
 - **22-dic 23:30:** chequeo OK, medios 127/127. Letreros movidos (36, 505, 1,151, DROPPED, diálogos con sangría, lema del botón con placa: `mg_nfl.py`). NUEVA toma `br15_huddle` (133,8-148,6: el corrillo; antes campo vacío de br01) en `tomas_v3.py` + HUECOS. Falta: mirar sus cuadros (`scratchpad/u_br15.jpg`) → render_todo.sh br15_huddle → montar_a.sh → MASTER.
 - **23-dic 08:40:** revisión pre-render ✔ br15_huddle (8 cuadros) y hoja fx ✔ (nada tapado). En la fila: montar_b.sh = render br15 → llenar_medios → mezcla → video → final → verificar (log _montar_b.log).
 - 21 al 23-dic: rehechura completa con el kit v3 → subida y programada (`HR59Mn6NyDs`). «continúa el video nfl_philly_special» para medir el estreno.
+- 23-dic: `_N2n1XPJt-g` BORRADO de YouTube con el sí de Edson; copia local en `salida/_v1_viejo_20dic.mp4`.

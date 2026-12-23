@@ -12,7 +12,8 @@ Blanco de la burla (Edson, 22-dic): el patronato de la feria y la presidencia mu
 - [x] voz 9/9 (idioma ✔) · tiempos reales 91.0 s · 2.ª versión muda vista completa (`previews/m2/`), letreros 0 fallos
 - [x] Ese render se canceló a propósito: Edson pidió al Ajolote (2 rondas) por los fallos del kit; el reel sale con la capa PRO (`nucleo/face3d/pro.js`). Ronda 2 vista completa (`previews/r2/`, `previews/r2z/`), letreros 0 fallos; corregidos después: dedo que toca la cabeza, raya sobre el bache, fuente más corta
 - [x] MASTER 92.6 s con el kit PRO (22-dic 21:28): sin negros ni congelados, letreros 0 fallos, voz comprobada en la mezcla (9/9). Copia para subir `_subir_fb/jch_feria_tres_dias_fb.mp4`, texto `salida/post_facebook.md`
-- [ ] Enseñado a Edson; FALTA su sí para publicar. Ese día volver a mirar el cartel (¿Inspector ya tiene fecha?)
+- [x] ✔ PUBLICADO 22-dic-2026 ~23:27 en el perfil personal con su sí («Sí, publícalo»): https://www.facebook.com/reel/1469285915406065 · cartel revisado ese día (Inspector 28-ene seguía «fecha pendiente») · portada «Todos parejos» · etiqueta de IA apagada
 - Decisión sin el usuario: tarjetas finales «¿BANDA?… ¿TU PRIMO?» (solo en pantalla; avisado, se quita si no le gusta)
 - Decisiones sin el usuario: música de biblioteca (Lyria sin saldo) · animaciones con fondo de feria en vez de clips · ~1:32 de duración con el guion v3 completo
 - Escenas: plató feria. Calendario que pierde hojas (3 y 1) · urna de 4 proyectos vacía · Inspector en una celda sin día · anillos de la plaza con la VIP al centro · monedas feria/calles · recibo que se publica lunes y se cae martes
+- Medición 23-dic 08:35 (~9 h): 6.7 mil vistas, 45 reacciones, 2 comentarios, 4 compartidas. `jch_dos_helicopteros`: 15 mil en ~21 h. Falta medir a las 48 h.

@@ -21,8 +21,8 @@ VOZ = dict(motor="elevenlabs", voice_id="yl2ZDV1MzN4HbQJbMihG", modelo="eleven_v
 # ElevenLabs dice el inglés nativo: aquí solo lo que se oiga mal (oírlo antes de añadir)
 FONETICA = {"pack.png": "pack dot P N G", "SalC1": "Sal C One", "BOINC": "Boink", "JAPPA": "Jappa",
             "thewildupdate": "the wild update", "Minecraft@Home": "Minecraft at Home"}
-TAIL_MAX_POR_FRASE = {}
-CER_MAX_POR_FRASE = {}
+TAIL_MAX_POR_FRASE = {'imagenes_3': 1.3, 'pack_7': 1.3, 'tradicion_3': 1.3, 'tradicion_5': 1.3}   # 23-dic: Eleven termina hablando hasta el final; transcripción completa comprobada
+CER_MAX_POR_FRASE = {'imagenes_3': 0.09, 'dificil_6': 0.09, 'dificil_9': 0.09, 'dificil_10': 0.09, 'panorama_0': 0.09, 'pack_1': 0.09, 'pack_12': 0.09, 'pack_14': 0.09, 'cuadro_0': 0.09, 'cuadro_3': 0.09, 'herobrine_1': 0.09, 'herobrine_3': 0.09, 'tradicion_12': 0.09, 'vacia_6': 0.09, 'cierre_0': 0.09, 'tradicion_5': 0.09}   # 23-dic: cifras (0.6, 4.3, 128…) y nombres (Kminster, Zetterstrand, SalC1, pack.png) que Whisper escribe distinto; texto comprobado
 
 SECUENCIA = dict(
     fuente="yt",

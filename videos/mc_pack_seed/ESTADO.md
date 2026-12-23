@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: mapped_in_blocks · primer 8:00 CDMX que alcance (vie 25 o sáb 26-dic; el hueco del jue 24 no da por la espera del Ajolote)
 - estilo: secuencia_yt + Kit Atlas VOXEL ≥ 50 % (§C22) → docs/estilo_atlas3d.md §11 (+ §11.5 del Ajolote cuando la entregue)
-- etapa: guion ✔ (93 frases, ~12 min) → voz en turno
-- siguiente: guion en inglés con `investigacion.md` → voz Alex → seleccionar → idioma_voz → tiempo
+- etapa: ⚠ DISCO E: DESCONECTADO (23-dic 11:36) → voz generada en E: (sin comprobar); en pausa
+- siguiente: cuando vuelva E: (aviso de Tlacuache): copiar mc_pack_seed a C:, comprobar `voz/cands` (93 tomas s1 + eval.json) SIN volver a pagarlas → turno: voz --seeds 2 --solo panorama_5 cierre_2 herobrine_6 → seleccionar → idioma_voz → tiempo
 
 ## Decisiones sin el usuario (§R79)
 - 23-dic · TEMA: cacería de las SEMILLAS de las imágenes famosas (pack.png, panorama del título…). Motivo con datos: Far Lands = 13 vistas en 2 d vs Herobrine 460 el 1.er día (1 832 a 5 d, casi todo de sugeridos): el canal necesita un término con demanda probada fuera (Wifies «Searching For A World That Doesn't Exist» 33,7 M) + misterio/investigación. Fórmula vigente 23-dic en `canales/formula/mapped_in_blocks.md`.
@@ -22,6 +22,12 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 - Retomar: «continúa el video mc_pack_seed».
 
 ## En curso (checkpoint)
+- ◐ 23-dic 11:40 · DISCO E: SE DESCONECTÓ a las 11:36. Estas carpetas son junctions a `E:\FabricaAnimaciones\videos\mc_pack_seed\` y están ROTAS: `voz/`, `audio/`, `salida/`, `previews/`, `segmentos/`. No recrearlas ni borrar los enlaces.
+  - En E: quedó: la voz de las 93 frases (toma s1 de Alex, cuenta 4, 526,7 s; `voz/cands`, `eval.json`, `textos.json`, `final/` con 72 aceptadas), las miniaturas (`salida/miniatura.jpg`, `miniatura_es.jpg`, `*_flow.jpg`, `salida/flow/`) y las hojas de prueba (`previews/`).
+  - Corrida 1 (`_voz.log`): voz ✔ → seleccionar 72/93 → idioma_voz OK en las 72 → `tiempo` falló (KeyError: imagenes_3) porque faltaban 21 frases.
+  - Revisión de las 21: 18 eran solo cifras o nombres escritos distinto por Whisper (o colas de Eleven) → aceptadas en `guion.py` con `CER_MAX_POR_FRASE` 0.09 y `TAIL_MAX_POR_FRASE` 1.3. Hay que regenerar 3 por si «seed» se oyó mal: panorama_5 («Seat»), cierre_2 («scene») y herobrine_6 («founded»).
+  - Corrida 2 (`_voz2.log`): se quedó esperando GPU detrás de cod_easter_eggs y se paró al cerrar la sesión. No llegó a generar nada ni a gastar créditos.
+  - Respaldo de las miniaturas en Flow, proyecto fa2f4f40-f5cd-4e0b-a87c-41c67bca8e04: la 1.ª imagen de «hoy» y su v2 en español.
 - ◐ 23-dic: voz → seleccionar → idioma_voz → tiempo en `turno.py` (log `_voz.log`). Investigación ✔ (`investigacion.md`), guion ✔, youtube.json ✔ (EN + es; CAPITULOS tras `tiempo`), 4 animaciones 2D ✔.
 
 ## Hecho

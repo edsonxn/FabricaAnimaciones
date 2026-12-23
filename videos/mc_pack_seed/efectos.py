@@ -331,6 +331,8 @@ _TL = sorted(({"id": k, "de": v[0], "a": v[1], "mp4": os.path.join("videos", "mc
               for k, v in _json.load(open(_LA, encoding="utf-8")).items()), key=lambda x: x["de"]) if os.path.exists(_LA) else []
 TOMAS = []
 for _i, _x in enumerate(_TL):
+    if _x["id"] != "T1" and _x["de"] < 1.0:   # 23-dic: entrega.py escribió T6 = [0, 49.17] (tiempo de la toma, no del video)
+        raise SystemExit(f"_lista.json: {_x['id']} arranca en {_x['de']} s; debe ir en su ventana del video (atlas_plan.md)")
     if os.environ.get("FAB_SIN_ATLAS") and not os.path.exists(os.path.join(_RAIZ, _x["mp4"])):
         continue   # solo para la hoja de FX antes de que existan los mp4; el render real sigue exigiéndolos
     _en = 0.0 if _x["de"] < .05 else .4

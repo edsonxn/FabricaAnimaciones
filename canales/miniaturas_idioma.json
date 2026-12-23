@@ -29,6 +29,7 @@
     "kuriox": [
       "ar",
       "en-US",
+      "id",
       "pt-BR",
       "ru"
     ],
@@ -42,7 +43,9 @@
     "runa_caida": [
       "ar",
       "en-US",
-      "pt-BR"
+      "id",
+      "pt-BR",
+      "ru"
     ],
     "cronicas_tamriel": [
       "ar",
@@ -315,7 +318,7 @@
     },
     "pendientes": [],
     "titulo": "15 REGLAS para SOBREVIVIR al Hardcore de WoW Forever",
-    "fecha": "2026-12-21T15:00:00Z"
+    "fecha": "2026-12-21T15:00:11Z"
   },
   "UUJjjRX7ef0": {
     "video": "tes_parejas_nunca",
@@ -403,7 +406,7 @@
     },
     "pendientes": [],
     "titulo": "5 atrocidades del Zampaheces que AYUDASTE a cometer",
-    "fecha": "2026-12-20T18:00:00Z"
+    "fecha": "2026-12-20T18:00:37Z"
   },
   "TRhfTj7eWR4": {
     "video": "mpm_colgate",
@@ -454,7 +457,7 @@
     },
     "pendientes": [],
     "titulo": "Fallout: los primeros 100 DÍAS después de la GUERRA",
-    "fecha": "2026-12-20T18:05:00Z"
+    "fecha": "2026-12-20T18:05:35Z"
   },
   "lAzAQPLQ3iM": {
     "video": "cod_cambios_zombies",
@@ -467,7 +470,7 @@
     },
     "pendientes": [],
     "titulo": "Los 20 CAMBIOS de los Zombies de Call of Duty",
-    "fecha": "2026-12-21T19:01:00Z"
+    "fecha": "2026-12-21T19:01:18Z"
   },
   "nH-O_i7GjeE": {
     "video": "tes_builds_trampa",
@@ -486,7 +489,7 @@
     },
     "pendientes": [],
     "titulo": "10 BUILDS de Skyrim tan rotas que parecen TRAMPA",
-    "fecha": "2026-12-22T18:03:00Z"
+    "fecha": "2026-12-22T18:03:09Z"
   },
   "OONEVIWoTkY": {
     "video": "starship_vuelo16",
@@ -512,7 +515,7 @@
     },
     "pendientes": [],
     "titulo": "Far Lands: Minecraft's BROKEN Edge Took 14 Years",
-    "fecha": "2026-12-21T14:00:00Z"
+    "fecha": "2026-12-21T14:00:26Z"
   },
   "rTeJfSyj1ZE": {
     "video": "chile_picante",
@@ -533,7 +536,7 @@
     },
     "pendientes": [],
     "titulo": "Qué pasa DENTRO de ti si comes el chile más picante",
-    "fecha": "2026-12-22T20:00:00Z"
+    "fecha": "2026-12-22T20:00:36Z"
   },
   "RCooHwuxccc": {
     "video": "fo_armas_nunca",
@@ -545,15 +548,23 @@
       "ar": "salida/miniatura_ar.jpg"
     },
     "pendientes": [
+      "ar",
       "en",
+      "en-US",
+      "id",
       "pt-BR",
-      "ar"
-    ]
+      "ru"
+    ],
+    "titulo": "Las 15 ARMAS de Fallout que NUNCA debiste tener",
+    "fecha": "2026-12-23T18:06:00Z"
   },
   "PJmF-BkXkZE": {
     "video": "er_rennala_atrocidades",
     "canal": "runa_caida",
-    "hechas": {},
+    "hechas": {
+      "en-US": "2026-12-23",
+      "pt-BR": "2026-12-23"
+    },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",
       "pt-BR": "salida/miniatura_pt.jpg",
@@ -562,23 +573,33 @@
       "ru": "salida/miniatura_ru.jpg"
     },
     "pendientes": [
-      "en-US",
-      "pt-BR",
       "ar",
       "id",
       "ru"
-    ]
+    ],
+    "titulo": "5 atrocidades de RENNALA que ignoraste al renacer",
+    "fecha": "2026-12-23T18:00:00Z"
   },
-  "_N2n1XPJt-g": {
-    "video": "nfl_philly_special",
-    "canal": "snap_theory",
+  "mo30gpfOMR8": {
+    "video": "zelda_pelicula",
+    "canal": "cronicas_gaming",
     "hechas": {
-      "es": "2026-12-20"
+      "en-US": "2026-12-22",
+      "pt-BR": "2026-12-22",
+      "ar": "2026-12-22",
+      "id": "2026-12-22",
+      "ru": "2026-12-22"
     },
     "archivos": {
-      "es": "miniatura/miniatura_es.jpg"
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "Película de ZELDA: lo que REVELA su primer tráiler",
+    "fecha": "2026-12-23T00:00:25Z"
   },
   "DHU4l2m-MjY": {
     "video": "starship_vuelo16_captura",
@@ -589,6 +610,68 @@
     "archivos": {
       "en": "miniatura/miniatura_en.jpg"
     },
-    "pendientes": []
+    "pendientes": [
+      "ar",
+      "en-US",
+      "id",
+      "pt-BR"
+    ],
+    "titulo": "Starship vuelo 16: qué pasó con la DOBLE captura",
+    "fecha": "2026-12-23T19:00:00Z"
+  },
+  "Hdn0w6qBLNo": {
+    "video": "wow_premios_viaje",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-22",
+      "pt-BR": "2026-12-22",
+      "ar": "2026-12-22",
+      "id": "2026-12-23",
+      "ru": "2026-12-23"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "ru": "miniaturas_idioma/miniatura_ru.jpg",
+      "id": "miniaturas_idioma/miniatura_id.jpg"
+    },
+    "pendientes": [],
+    "titulo": "10 PREMIOS de WoW Forever que valen el VIAJE",
+    "fecha": "2026-12-26T15:00:00Z"
+  },
+  "HR59Mn6NyDs": {
+    "video": "nfl_philly_special",
+    "canal": "snap_theory",
+    "hechas": {
+      "es": "2026-12-23"
+    },
+    "archivos": {
+      "es": "miniatura/miniatura_es.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Philly Special in 3D: Why It FOOLED New England",
+    "fecha": "2026-12-24T15:00:00Z"
+  },
+  "gjWa3MS5Y7c": {
+    "video": "corcho_botella",
+    "canal": "kuriox",
+    "hechas": {},
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt-BR.jpg",
+      "ru": "salida/miniatura_ru.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg"
+    },
+    "pendientes": [
+      "ar",
+      "en-US",
+      "id",
+      "pt-BR",
+      "ru"
+    ],
+    "titulo": "Qué pasa DENTRO de la botella al volar el CORCHO",
+    "fecha": "2026-12-26T20:00:00Z"
   }
 }

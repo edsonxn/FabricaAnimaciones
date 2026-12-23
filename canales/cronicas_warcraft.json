@@ -304,7 +304,8 @@
       "programado": "2026-12-01T15:00:00Z",
       "formato": "lista cuenta regresiva 15 puestos · 25:22 · FARMEOS de oro de mundo abierto del 30 al 50 (una variable sobre «30 trucos de ORO»: trucos → lugares) · secuencia_yt + Applio Remy + kit de 4 estilos con los cambios del 25-nov (mapas originales con ícono, madera, caras, tooltips Wowhead) + FICHA DEL FARMEO por puesto + 11 MG nuevos (nucleo/mg_oro.py) + 7 recreaciones Flow + 10 comentarios (2 burlas, 1 queja justa) · OST de WoW por zona · Overgear /CRONICAS/8 tras el #14 (4:32)",
       "prueba": "tema: farmeos por lugar y nivel para el tramo 30-50 (donde está la audiencia); empaque nuevo sin el orco (miniatura «40 ORO POR HORA» con el destripador negro)",
-      "nota": "30-nov-2026: ADELANTADO al mar 1-dic 09:00 CDMX por orden del usuario (el canal quedaba 5 días parado y el oro es el tema más fuerte) con el enlace http://overgear.s.gy/CRONICAS/6 (repesca de wow_errores_60, 7 508 vistas a 5 días; punto 1.8 del contrato: mismo enlace suma vistas). El /8 del vie 4-dic lo lleva un video NUEVO. Descripción con enlace a KBjKYFGR05k. 26-nov-2026: subido y programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt, promoción pagada. Overgear campaña 3, integración 3 (http://overgear.s.gy/CRONICAS/8, CRONICAS10). Monetización activada («Comprobando») + mid-roll + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»)."
+      "nota": "30-nov-2026: ADELANTADO al mar 1-dic 09:00 CDMX por orden del usuario (el canal quedaba 5 días parado y el oro es el tema más fuerte) con el enlace http://overgear.s.gy/CRONICAS/6 (repesca de wow_errores_60, 7 508 vistas a 5 días; punto 1.8 del contrato: mismo enlace suma vistas). El /8 del vie 4-dic lo lleva un video NUEVO. Descripción con enlace a KBjKYFGR05k. 26-nov-2026: subido y programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt, promoción pagada. Overgear campaña 3, integración 3 (http://overgear.s.gy/CRONICAS/8, CRONICAS10). Monetización activada («Comprobando») + mid-roll + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»).",
+      "patrocinio": "Overgear: http://overgear.s.gy/CRONICAS/6 (repesca), código CRONICAS10, promoción pagada"
     },
     {
       "video": "wow_ajustes_macros",
@@ -372,7 +373,7 @@
       "subido": "2026-12-11T09:31:00-06:00",
       "formato": "top 20 raros nivel 20-50 · 24:30 · secuencia_yt + toma Atlas de gancho + clip del RARO en cada beat (§R69, 126 clips cambiados) + MG nuevas (raro_grande para los 3 sin video, bolsas, ficha) + comentarios · OST de WoW",
       "voz": "Remy Eleven",
-      "patrocinio": "Overgear, código CRONICAS10, promoción pagada",
+      "patrocinio": "Overgear: http://overgear.s.gy/CRONICAS/9 (repesca), código CRONICAS10, promoción pagada",
       "nota": "11-dic-2026: subido por API, programado sáb 12-dic 09:00 CDMX; miniatura Flow propuesta 4 (Humar, la eligió el usuario); idiomas en-US/pt-BR/ar con título, descripción y miniatura (Studio, comprobado al recargar); anuncios ACTIVADOS + mid-roll + cuestionario (Violencia 1.ª) guardado → «Comprobando»; yt monetizado hecho."
     },
     {
@@ -386,6 +387,30 @@
       "voz": "el Profeta (ElevenLabs, cuenta 4)",
       "patrocinio": "Overgear 5.ª y última integración (coaching), /CRONICAS/10, código CRONICAS10, promoción pagada",
       "nota": "13-dic-2026: MASTER v3 tras las correcciones del usuario (clips sin tarjetas/caras de otros canales, sellos legibles, sskilld «dos palabras», orco del gancho); subido por API, programado mié 16-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Pendiente Studio: miniaturas por idioma, monetización mid-roll, A/B miniatura_b."
+    },
+    {
+      "video": "wow_hardcore_reglas",
+      "id": "84cjibR6U-w",
+      "titulo": "15 REGLAS para SOBREVIVIR al Hardcore de WoW Forever",
+      "visibilidad": "private",
+      "programado": "2026-12-21T15:00:00Z",
+      "subido": "2026-12-17T09:10:00-06:00",
+      "formato": "top 15 reglas Hardcore · 20:10 · secuencia_yt solo gameplay + Kit Atlas 3D 270 s (23 %) + MG mg_hardcore + 7 comentarios · OST de WoW",
+      "voz": "el Profeta (ElevenLabs, cuenta 1)",
+      "patrocinio": "ninguno (campaña Overgear cerrada)",
+      "nota": "17-dic-2026: música Lyria reemplazada por OST (§R19); 018/097 recortados a mano; subido por API, programado lun 21-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Pendiente Studio: miniaturas por idioma, monetización mid-roll, A/B miniatura_b."
+    },
+    {
+      "video": "wow_premios_viaje",
+      "id": "Hdn0w6qBLNo",
+      "titulo": "10 PREMIOS de WoW Forever que valen el VIAJE",
+      "visibilidad": "private",
+      "programado": "2026-12-26T15:00:00Z",
+      "subido": "2026-12-22T21:31:00-06:00",
+      "formato": "top 10 premios de misión · 13:45 · secuencia_yt + Kit Atlas 3D 33 tomas (50 %, excepción pedida por el usuario) + 89 letreros + mg_viaje (pasaporte) + 7 comentarios · OST de WoW",
+      "voz": "Remy Eleven (ElevenLabs)",
+      "patrocinio": "ninguno",
+      "nota": "22-dic-2026: subido por API, programado sáb 26-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Primer video con Atlas al 50 %: comparar su retención con wow_hardcore_reglas (23 %)."
     }
   ],
   "ideas": {
@@ -398,7 +423,16 @@
       "lore de warcraft",
       "wow vanilla curiosidades"
     ],
-    "competidores": [],
+    "competidores": [
+      "UC0ldS_HgPtmNTAnV_TQC0xA",
+      "UCwrjwx7zpAHjqpTcfy0KcAQ",
+      "UC7BK8j9yoZ9AxoxeognwmCQ",
+      "UCLKDtwQj4YDatBOQPkOlDlA",
+      "UCsB19Yb3VXuOSstHhcuQw7A",
+      "UCvi4QUpPf8WPNgNfffaspKg",
+      "UCQJ4OxLPYeiTiTMLUhHWHcw",
+      "UCaCl8qwVxoeHDK90ld9WZFw"
+    ],
     "dias": 60,
     "min_vistas": 2000,
     "filtro": [
@@ -411,5 +445,5 @@
     ]
   },
   "estado": "mudándose desde C:\\googleimagenes (13-oct-2026); el próximo video sale ya de la Fábrica (decisión del usuario)",
-  "pantalla_final": "E:\\FabricaAnimaciones\\pantallas_finales\\cronicas_warcraft.mp4"
+  "pantalla_final": "C:\\FabricaPesados\\pantallas_finales\\cronicas_warcraft.mp4"
 }

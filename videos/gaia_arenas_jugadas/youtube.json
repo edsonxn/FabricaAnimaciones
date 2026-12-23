@@ -21,6 +21,6 @@
       "miniatura": "salida/miniatura_en.jpg"
     }
   },
-  "nota": "V2 horizontal (22-dic). El canal no tiene OAuth: subida por Studio o conectarlo antes. Capítulos puestos con la línea de tiempo final (242.0 s); recalcular si cambia montar_v2.py --tiempos.",
+  "nota": "V2 horizontal (22-dic). La sube Gaia a mano por Studio (decisión del usuario, 23-dic): hoja _entrega/SUBIR_A_YOUTUBE.txt, sugerido dom 27-dic 10:00 CDMX. Al tener el enlace: registrar en canales/gaia_eterna.json y BITACORA.md.",
   "miniatura": "salida/miniatura.jpg"
 }

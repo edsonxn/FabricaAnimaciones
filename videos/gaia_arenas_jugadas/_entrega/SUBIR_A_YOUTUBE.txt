@@ -1,0 +1,77 @@
+﻿CÓMO SUBIR EL VIDEO DE LAS ARENAS (YouTube Studio)
+
+Archivos:
+  Video ............... gaia_arenas_jugadas_v2_MASTER.mp4   (el que dice V2)
+  Subtítulos .......... gaia_arenas_jugadas_v2_MASTER.srt
+  Miniatura español ... miniatura.jpg
+  Miniatura inglés .... miniatura_en.jpg
+
+PASOS
+ 1. studio.youtube.com > Crear > Subir videos > elegir el video V2.
+ 2. Pegar el título y la descripción de abajo. Poner miniatura.jpg.
+ 3. Audiencia: «No, no es contenido para niños».
+ 4. Mostrar más: pegar las etiquetas. Categoría: Videojuegos. Idioma del video: español (México).
+ 5. Contenido alterado: marcar «Sí» (la voz es un clon de la tuya hecho con IA).
+ 6. Subtítulos: subir el archivo .srt («con sincronización»).
+ 7. Visibilidad: Programar > domingo 27 de diciembre, 10:00 (hora del centro de México).
+ 8. Ya subido: Idiomas > Agregar idioma > Inglés: título, descripción y miniatura_en.jpg.
+ 9. Mandarle el enlace a Edson para anotarlo en la fábrica.
+
+------------------------------------------------------------
+TÍTULO
+------------------------------------------------------------
+Me hicieron RANA y aun así GANÉ la arena
+
+------------------------------------------------------------
+DESCRIPCIÓN
+------------------------------------------------------------
+Me aturdieron, me durmieron, me convirtieron en rana… y aun así gané. Mis 4 mejores jugadas de Solo Shuffle con mi sacerdotisa Disciplina, explicadas como si nunca hubieras pisado una arena, y mi peor error (sí, mío).
+
+Con pausas, zoom a la vida de los rivales y repeticiones en 3D para ver dónde estaba cada quien.
+
+0:00 Me hicieron rana y gané
+0:11 La arena, desde arriba
+0:31 Cómo se gana en Solo Shuffle
+0:44 #4 Tres segundos
+1:12 #3 La rana gana
+1:49 Mi peor error
+2:32 #2 Penitencia definitiva
+3:00 #1 Remate en el aire
+3:38 Marcador final
+
+Arenas: Coliseo de Maldraxxus y Ruinas de Lordaeron · World of Warcraft.
+
+¿Cuál jugada te gustó más? Dímelo en los comentarios, y suscríbete, que la rana promete volver.
+
+#WorldofWarcraft #WoW #PvP
+
+------------------------------------------------------------
+ETIQUETAS
+------------------------------------------------------------
+World of Warcraft, WoW PvP, Solo Shuffle, Sacerdote Disciplina, arenas WoW, arena 3v3, Coliseo de Maldraxxus, Ruinas de Lordaeron, Gaia Eterna
+
+------------------------------------------------------------
+TÍTULO EN INGLÉS
+------------------------------------------------------------
+They turned me into a FROG and I still WON
+
+------------------------------------------------------------
+DESCRIPCIÓN EN INGLÉS
+------------------------------------------------------------
+They stunned me, slept me, turned me into a frog… and I still won. My 4 best Solo Shuffle plays as a Discipline Priest, explained as if you had never set foot in an arena, plus my worst mistake (yes, mine).
+
+With pauses, zooms on enemy health and 3D replays that show where everyone was standing.
+
+0:00 They made me a frog and I won
+0:11 The arena from above
+0:31 How you win in Solo Shuffle
+0:44 #4 Three seconds
+1:12 #3 The frog wins
+1:49 My worst mistake
+2:32 #2 Ultimate Penitence
+3:00 #1 Mid-air finish
+3:38 Final score
+
+Arenas: Maldraxxus Coliseum and Ruins of Lordaeron · World of Warcraft.
+
+#WorldofWarcraft #WoW #PvP

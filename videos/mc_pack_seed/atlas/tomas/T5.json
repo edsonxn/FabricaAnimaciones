@@ -1,0 +1,411 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": [
+  [
+   0,
+   3
+  ],
+  [
+   3.21,
+   0
+  ],
+  [
+   6.04,
+   0
+  ],
+  [
+   6.48,
+   1.5
+  ],
+  [
+   13.795,
+   5
+  ],
+  [
+   31.2,
+   5
+  ]
+ ],
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 31.2,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T5_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T5.json",
+   "id": "zona",
+   "hondo": 40,
+   "estrella": "«REBUILT every VISIBLE block» → los bloques aparecen del frente al fondo, justo los que ve la cámara de la foto → principio 1",
+   "_horneados": [
+    [
+     0.44,
+     "los bloques visibles"
+    ],
+    [
+     1.74,
+     "el fondo"
+    ]
+   ],
+   "sube0": 0
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "lamina_mc",
+   "png": "pa:misc/unknown_pack.png",
+   "ojo": [
+    120.72,
+    19.586,
+    156.84
+   ],
+   "giro": 23.061,
+   "incl": -7.553,
+   "dist": 14,
+   "medio": 0.32625,
+   "marco": "#ffd34d",
+   "ancla": "lamina",
+   "sube": [
+    [
+     3.21,
+     1.5
+    ],
+    [
+     3.91,
+     0.06
+    ],
+    [
+     5.090000000000001,
+     0.06
+    ],
+    [
+     5.44,
+     0
+    ]
+   ],
+   "op": [
+    [
+     3.16,
+     0
+    ],
+    [
+     3.36,
+     0.92
+    ],
+    [
+     4.34,
+     0.62
+    ],
+    [
+     5.44,
+     0.5
+    ],
+    [
+     5.94,
+     0.5
+    ],
+    [
+     6.44,
+     0
+    ]
+   ],
+   "t0": 3.21,
+   "estrella": "«LAID the original image OVER the game» → la foto baja como una lámina de vidrio y encaja con los bloques, línea con línea → principio 1"
+  },
+  {
+   "tipo": "nube_regla_mc",
+   "en": [
+    52,
+    74,
+    60
+   ],
+   "vel": 0.6,
+   "largo": 60,
+   "t0": 6.48,
+   "tl": 11.02,
+   "suelo": 22,
+   "op": [
+    [
+     13.635,
+     1
+    ],
+    [
+     14.135,
+     0
+    ]
+   ],
+   "ancla": "nube",
+   "puntos": [
+    {
+     "t": 11.02,
+     "que": "cae la plomada"
+    }
+   ],
+   "estrella": "«the CLOUDS in a picture can give away a COORDINATE» → una nube resbala sobre una regla y deja caer una plomada de oro al sitio exacto → principio 2"
+  },
+  {
+   "tipo": "numeros_mc",
+   "texto": "3257840388504953787",
+   "centro": [
+    79.5,
+    49,
+    85.5
+   ],
+   "radio": 3.1,
+   "n": 90,
+   "reparte": 1.5,
+   "tam": 1.15,
+   "en": [
+    79.5,
+    56.2,
+    85.5
+   ],
+   "t0": 25.137,
+   "tj": 28.917,
+   "ancla": "cifras",
+   "puntos": [
+    {
+     "t": 28.917,
+     "que": "las cifras forman la semilla"
+    }
+   ],
+   "estrella": "«straight from the RANDOM NUMBERS… work BACKWARDS toward the seed» → de las hojas salen cifras que se acomodan solas hasta formar la semilla → principio 2"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "hoja",
+     "area": [
+      74.5,
+      80.5,
+      84.5,
+      90.5,
+      49
+     ],
+     "altoR": 3,
+     "t0": 22.517,
+     "t1": 31.2,
+     "n": 40,
+     "semilla": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#b4cff8",
+    "densidad": [
+     [
+      0,
+      0.0045
+     ],
+     [
+      31.2,
+      0.0035
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "dia",
+   "nubesY": 58,
+   "nubes": 0.55
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.47559,
+   "v": 0.54069,
+   "y": 9.7676,
+   "dist": 61.035,
+   "incl": 30,
+   "giro": -4,
+   "fov": 35
+  },
+  {
+   "t": 0.94,
+   "u": 0.47559,
+   "v": 0.52441,
+   "y": 9.7676,
+   "dist": 45.573,
+   "incl": 16,
+   "giro": 10,
+   "fov": 35
+  },
+  {
+   "t": 2.96,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 44
+  },
+  {
+   "t": 4.01,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 41
+  },
+  {
+   "t": 6.04,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 38.5
+  },
+  {
+   "t": 6.33,
+   "u": 0.47559,
+   "v": 0.4349,
+   "y": 16.278,
+   "dist": 52.897,
+   "incl": 4,
+   "giro": 16,
+   "fov": 35
+  },
+  {
+   "t": 7.5,
+   "u": 0.48372,
+   "v": 0.40234,
+   "y": 25.2299,
+   "dist": 39.062,
+   "incl": -9,
+   "giro": 8,
+   "fov": 40
+  },
+  {
+   "t": 9.48,
+   "u": 0.44303,
+   "v": 0.41048,
+   "y": 24.4161,
+   "dist": 35.807,
+   "incl": -7,
+   "giro": -4,
+   "fov": 40
+  },
+  {
+   "t": 11.42,
+   "u": 0.41862,
+   "v": 0.42676,
+   "y": 18.7194,
+   "dist": 48.014,
+   "incl": 6,
+   "giro": -8,
+   "fov": 40
+  },
+  {
+   "t": 12.32,
+   "u": 0.38607,
+   "v": 0.44303,
+   "y": 13.8366,
+   "dist": 42.318,
+   "incl": 14,
+   "giro": -2,
+   "fov": 38
+  },
+  {
+   "t": 13.795,
+   "u": 0.48372,
+   "v": 0.46745,
+   "y": 11.8021,
+   "dist": 12.207,
+   "incl": 34,
+   "giro": 10,
+   "fov": 35
+  },
+  {
+   "t": 18.135,
+   "u": 0.47559,
+   "v": 0.46338,
+   "y": 11.8021,
+   "dist": 6.917,
+   "incl": 52,
+   "giro": 2,
+   "fov": 35
+  },
+  {
+   "t": 22.155,
+   "u": 0.46745,
+   "v": 0.46338,
+   "y": 11.8021,
+   "dist": 8.138,
+   "incl": 44,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 23.417,
+   "u": 0.43286,
+   "v": 0.45728,
+   "y": 19.9402,
+   "dist": 9.766,
+   "incl": 10,
+   "giro": -18,
+   "fov": 34
+  },
+  {
+   "t": 26.017,
+   "u": 0.43286,
+   "v": 0.45728,
+   "y": 20.3471,
+   "dist": 8.952,
+   "incl": 5,
+   "giro": -6,
+   "fov": 34
+  },
+  {
+   "t": 29.117,
+   "u": 0.43286,
+   "v": 0.45728,
+   "y": 21.405,
+   "dist": 12.207,
+   "incl": 3,
+   "giro": 5,
+   "fov": 34
+  },
+  {
+   "t": 31.2,
+   "u": 0.43286,
+   "v": 0.45728,
+   "y": 21.9747,
+   "dist": 13.428,
+   "incl": 1,
+   "giro": 9,
+   "fov": 34
+  }
+ ]
+}

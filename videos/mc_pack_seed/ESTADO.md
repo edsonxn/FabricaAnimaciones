@@ -9,6 +9,8 @@
 - 23-dic · TEMA: cacería de las SEMILLAS de las imágenes famosas (pack.png, panorama del título…). Motivo con datos: Far Lands = 13 vistas en 2 d vs Herobrine 460 el 1.er día (1 832 a 5 d, casi todo de sugeridos): el canal necesita un término con demanda probada fuera (Wifies «Searching For A World That Doesn't Exist» 33,7 M) + misterio/investigación. Fórmula vigente 23-dic en `canales/formula/mapped_in_blocks.md`.
 - 23-dic · Duración 12-15 min (fórmula); Atlas ≥ 50 % en papel ahora, tomas cuando entregue el Ajolote (pedido del usuario vía Tlacuache).
 - 23-dic · Animaciones 2D nuevas: el Ajolote está editando `nucleo/mg_mc.py` (añade `rotulo`, `cifra`, `escala`, `corte` al final) → las mías van en un módulo aparte (`nucleo/mg_mc_semillas.py`) y se pasan a mg_mc.py tras su entrega; nada parecido a sus piezas (tarjetas, letreros, transiciones) hasta entonces.
+- Atlas (Gavilán): terreno REAL de la semilla en T1, T2, T4-T9, T12 (mitad de 2011) y T14 (colina), con generador propio de Beta (`atlas/betagen.py`, cuadrado contra pack.png). RECREADOS a mano por no estar replicado su generador: prado de Herobrine (T3, T11), escena de Skull on Fire (T3, T10), montañas 1.18 (T12), cueva de hielo 26.4 (T13), Trial Chamber (T15) y sabana de Bedrock (T14).
+- El icono de T1 sale en gris porque así es el archivo real del juego; el color llega cuando detrás brota la colina.
 
 ## Animaciones nuevas (R48, ≥ 3; en `nucleo/mg_mc_semillas.py`, se fusionan a mg_mc.py tras la entrega del Ajolote)
 1. `busqueda`: barra de BOINC en bloques de esmeralda que recorre 2^48 semillas (revisadas + voluntarios); ALARMA «FOUND IN THE LAST 5%» + la semilla en oro.
@@ -24,7 +26,8 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 ## En curso (checkpoint)
 - ◐ 23-dic tarde · clips: `plan_frases.py` → `busquedas.json` (86 beats) → `bajar` + `medios` en turno (`_bajar.log`); luego `fx hoja` con FAB_SIN_ATLAS=1 (`_hoja.log`). Al terminar: MIRAR las hojas de medios (§R71: caras, texto, otro juego → `--rehacer`) y la de FX.
 - El disco E: ya NO es problema: la sesión de recuperación copió todo a C: y lo comprobó (0 dañados); ya no hay junctions (`dir /AL` vacío).
-- Atlas: EN ESPERA del visto bueno del Ajolote en `docs/estilo_atlas3d.md` §11.5 (sin mundos ni cámaras hasta entonces).
+- ◐ Atlas (Gavilán, 23-dic 14:05): las 15 tomas DIRIGIDAS y horneadas, `chequeo` y `repetidos` en 0 ERROR (`atlas/revisa.py`); NINGUNA vista todavía en cuadros ni renderizada. Los cuadros sueltos (`atlas/cuadros.py` + `cuadros.json`) esperan turno de GPU → `previews/atlas/<T>_hojaN.jpg`. Sigue: mirar hojas (T1 primero) → revisor aparte → «revisión pre-render ✔ Tn» → render → `atlas/tomas/_lista.json`.
+  Rehacer: `python -X utf8 atlas/mundos.py <T>` (hornea) · `atlas/tomas.py <T>` (cámara y capas) · `atlas/revisa.py <T>`. T6 usa las fotos de `T6caras`, que van antes.
 
 ## Hecho
 - 23-dic tarde: EFECTOS 2D en `efectos.py`: 51 MG anclados a la voz (toasts, títulos, F3, foros, líneas de tiempo, contadores, sellos) + las 4 nuevas de `mg_mc_semillas` + `S.f3_punto` (F3 con X/Y/Z reales del panorama 61/75/−69; `MC.f3` trae la Y fija) + tarjeta del comentario de @Redman-tn3pz (`com_UgzZN9DyokI9x2h_reR4AaABAg`, en herobrine_8, §R74) + bloque TOMAS con `FAB_SIN_ATLAS`; `fx --seco` 53 efectos, 0 avisos.

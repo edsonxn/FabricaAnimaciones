@@ -1,0 +1,187 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": 0,
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 49.17,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T6_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T6.json",
+   "id": "zona",
+   "hondo": 40,
+   "estrella": "caras del panorama",
+   "_horneados": [],
+   "sube0": -100,
+   "desfase": -200
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#b4cff8",
+    "densidad": [
+     [
+      0,
+      0.004
+     ],
+     [
+      40,
+      0.004
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "dia",
+   "nubesY": 48
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.48975,
+   "v": 0.41565,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": 0,
+   "fov": 90
+  },
+  {
+   "t": 0.5,
+   "u": 0.48975,
+   "v": 0.41565,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": 0,
+   "fov": 90
+  },
+  {
+   "t": 2.0,
+   "u": 0.57113,
+   "v": 0.49703,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": -90,
+   "fov": 90
+  },
+  {
+   "t": 2.5,
+   "u": 0.57113,
+   "v": 0.49703,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": -90,
+   "fov": 90
+  },
+  {
+   "t": 4.0,
+   "u": 0.48975,
+   "v": 0.57841,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": 180,
+   "fov": 90
+  },
+  {
+   "t": 4.5,
+   "u": 0.48975,
+   "v": 0.57841,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": 180,
+   "fov": 90
+  },
+  {
+   "t": 6.0,
+   "u": 0.40837,
+   "v": 0.49703,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": 90,
+   "fov": 90
+  },
+  {
+   "t": 6.5,
+   "u": 0.40837,
+   "v": 0.49703,
+   "y": 11.6475,
+   "dist": 8.138,
+   "incl": 0,
+   "giro": 90,
+   "fov": 90
+  },
+  {
+   "t": 8.0,
+   "u": 0.48975,
+   "v": 0.49632,
+   "y": 19.7852,
+   "dist": 8.138,
+   "incl": -89.5,
+   "giro": 0,
+   "fov": 90
+  },
+  {
+   "t": 8.5,
+   "u": 0.48975,
+   "v": 0.49632,
+   "y": 19.7852,
+   "dist": 8.138,
+   "incl": -89.5,
+   "giro": 0,
+   "fov": 90
+  },
+  {
+   "t": 10.0,
+   "u": 0.48975,
+   "v": 0.49632,
+   "y": 3.5098,
+   "dist": 8.138,
+   "incl": 89.5,
+   "giro": 0,
+   "fov": 90
+  },
+  {
+   "t": 10.5,
+   "u": 0.48975,
+   "v": 0.49632,
+   "y": 3.5098,
+   "dist": 8.138,
+   "incl": 89.5,
+   "giro": 0,
+   "fov": 90
+  }
+ ]
+}

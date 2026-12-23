@@ -1,0 +1,666 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": [
+  [
+   0,
+   0
+  ],
+  [
+   4.47,
+   0
+  ],
+  [
+   5.11,
+   2.5
+  ],
+  [
+   6.37,
+   5
+  ],
+  [
+   9.648,
+   3
+  ],
+  [
+   18.69,
+   3
+  ]
+ ],
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 18.69,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T1_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T1.json",
+   "id": "zona",
+   "hondo": 44,
+   "estrella": "«A GRASSY HILL» → los píxeles del icono salen volando y detrás está la colina REAL de esa semilla, en el mismo encuadre → principio 1",
+   "_horneados": [
+    [
+     2.93,
+     "la colina brota detrás del icono"
+    ],
+    [
+     4.86,
+     "cae la cascada"
+    ],
+    [
+     15.605,
+     "el mundo se hunde en el papel en blanco"
+    ]
+   ],
+   "hunde": 15.605,
+   "hundeK": 0.28,
+   "sube0": 0
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "icono_cubos",
+   "png": "pa:misc/unknown_pack.png",
+   "ojo": [
+    120.72,
+    19.586,
+    156.84
+   ],
+   "giro": 23.061,
+   "incl": -7.553,
+   "dist": 12,
+   "medio": 0.32625,
+   "relieve": [
+    [
+     0.25,
+     0
+    ],
+    [
+     1.5,
+     0.55
+    ],
+    [
+     2.3,
+     0.35
+    ],
+    [
+     2.9299999999999997,
+     1
+    ]
+   ],
+   "tv": 2.93,
+   "dur": 1.35,
+   "t0": 0,
+   "estrella": "«you've seen this PICTURE» → el icono de 128 px, hecho de 16 384 cubos, se hincha y revienta hacia la cámara → principio 2"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "cerdo",
+   "x": 95.5,
+   "z": 110.5,
+   "rumbo": 205,
+   "t0": 0,
+   "camina": [
+    [
+     6.67,
+     95.5,
+     110.5
+    ],
+    [
+     8.57,
+     94.1,
+     111.0
+    ]
+   ],
+   "mira": [
+    6.07,
+    7.17
+   ],
+   "t1": 15.805,
+   "ancla": "cerdo",
+   "vuelve": "el cerdo del icono: sale en la foto y la voz lo nombra"
+  },
+  {
+   "tipo": "lista_servidores_mc",
+   "clase": "servidor",
+   "titulo": "Minecraft Server",
+   "sub": "A Minecraft Server",
+   "gente": "0/20",
+   "ping": 5,
+   "en": [
+    118,
+    17.0,
+    126
+   ],
+   "ancho": 36,
+   "giro": 10,
+   "t0": 9.648,
+   "t1": 14.865,
+   "estrella": "«it sat on every SERVER LIST» → los renglones de la lista de servidores se levantan sobre el mar, todos con el mismo icono → principio 1",
+   "ancla": "lista"
+  },
+  {
+   "tipo": "lista_servidores_mc",
+   "clase": "servidor",
+   "titulo": "Survival with friends",
+   "sub": "A Minecraft Server",
+   "gente": "4/20",
+   "ping": 5,
+   "en": [
+    118,
+    22.2,
+    126
+   ],
+   "ancho": 36,
+   "giro": 10,
+   "t0": 9.847999999999999,
+   "t1": 14.805,
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_servidores_mc",
+   "clase": "servidor",
+   "titulo": "Creative",
+   "sub": "A Minecraft Server",
+   "gente": "11/20",
+   "ping": 4,
+   "en": [
+    118,
+    27.4,
+    126
+   ],
+   "ancho": 36,
+   "giro": 10,
+   "t0": 10.048,
+   "t1": 14.745,
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_servidores_mc",
+   "clase": "servidor",
+   "titulo": "Minecraft Server",
+   "sub": "A Minecraft Server",
+   "gente": "2/10",
+   "ping": 3,
+   "en": [
+    118,
+    32.6,
+    126
+   ],
+   "ancho": 36,
+   "giro": 10,
+   "t0": 10.248,
+   "t1": 14.684999999999999,
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_servidores_mc",
+   "clase": "servidor",
+   "titulo": "SMP season 2",
+   "sub": "A Minecraft Server",
+   "gente": "7/20",
+   "ping": 5,
+   "en": [
+    118,
+    37.8,
+    126
+   ],
+   "ancho": 36,
+   "giro": 10,
+   "t0": 10.448,
+   "t1": 14.625,
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_servidores_mc",
+   "clase": "servidor",
+   "titulo": "Minecraft Server",
+   "sub": "A Minecraft Server",
+   "gente": "0/20",
+   "ping": 4,
+   "en": [
+    118,
+    43.0,
+    126
+   ],
+   "ancho": 36,
+   "giro": 10,
+   "t0": 10.648,
+   "t1": 14.565,
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_paquetes_mc",
+   "clase": "paquete",
+   "titulo": "Default",
+   "sub": "The default look and feel",
+   "sub2": "of Minecraft",
+   "en": [
+    157,
+    17.0,
+    127
+   ],
+   "ancho": 36,
+   "giro": -12,
+   "t0": 11.618,
+   "t1": 14.965,
+   "canto": "#3a2d1e",
+   "estrella": "«and every RESOURCE PACK» → la segunda lista, la de paquetes, brota al lado con la misma foto → principio 1",
+   "ancla": "paquetes"
+  },
+  {
+   "tipo": "lista_paquetes_mc",
+   "clase": "paquete",
+   "titulo": "My texture pack",
+   "sub": "Made it in Paint",
+   "sub2": "",
+   "en": [
+    157,
+    22.2,
+    127
+   ],
+   "ancho": 36,
+   "giro": -12,
+   "t0": 11.748000000000001,
+   "t1": 14.905,
+   "canto": "#3a2d1e",
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_paquetes_mc",
+   "clase": "paquete",
+   "titulo": "New pack (2)",
+   "sub": "Medieval, 16x",
+   "sub2": "",
+   "en": [
+    157,
+    27.4,
+    127
+   ],
+   "ancho": 36,
+   "giro": -12,
+   "t0": 11.878,
+   "t1": 14.844999999999999,
+   "canto": "#3a2d1e",
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_paquetes_mc",
+   "clase": "paquete",
+   "titulo": "Old textures",
+   "sub": "The default look",
+   "sub2": "of Minecraft",
+   "en": [
+    157,
+    32.6,
+    127
+   ],
+   "ancho": 36,
+   "giro": -12,
+   "t0": 12.008000000000001,
+   "t1": 14.784999999999998,
+   "canto": "#3a2d1e",
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_paquetes_mc",
+   "clase": "paquete",
+   "titulo": "test",
+   "sub": "do not use",
+   "sub2": "",
+   "en": [
+    157,
+    37.8,
+    127
+   ],
+   "ancho": 36,
+   "giro": -12,
+   "t0": 12.138,
+   "t1": 14.725,
+   "canto": "#3a2d1e",
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "lista_paquetes_mc",
+   "clase": "paquete",
+   "titulo": "My texture pack FINAL",
+   "sub": "Made it in Paint",
+   "sub2": "",
+   "en": [
+    157,
+    43.0,
+    127
+   ],
+   "ancho": 36,
+   "giro": -12,
+   "t0": 12.268,
+   "t1": 14.665,
+   "canto": "#3a2d1e",
+   "vuelve": "renglón de la misma lista"
+  },
+  {
+   "tipo": "brujula_mc",
+   "en": [
+    96,
+    34,
+    70
+   ],
+   "tam": 46,
+   "t0": 16.255,
+   "aguja": [
+    [
+     15.705,
+     0
+    ],
+    [
+     17.305,
+     1.6
+    ],
+    [
+     18.69,
+     5.2
+    ]
+   ],
+   "incl": -18,
+   "ancla": "brujula",
+   "estrella": "«NOBODY on Earth knew where it was» → la brújula del juego gira sin encontrar nada sobre un mapa en blanco → principio 2"
+  },
+  {
+   "tipo": "texto_mc",
+   "texto": "WHERE?",
+   "en": [
+    96,
+    2,
+    122
+   ],
+   "t0": 16.955,
+   "bloque": "gold_block",
+   "tam": 3.4,
+   "reparte": 0.55,
+   "cae": 20,
+   "estrella": "«knew WHERE» → la pregunta cae escrita en bloques de oro sobre el papel → principio 1"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "humo",
+     "centro": [
+      89.5,
+      20.3,
+      95.5
+     ],
+     "radio": 1.1,
+     "alto": 0.6,
+     "t0": 5.8100000000000005,
+     "dur": 9.495000000000001,
+     "n": 46,
+     "vida": 1.5,
+     "vel": 0.35,
+     "abre": 0.6,
+     "tam": 0.9,
+     "gris": 0.92,
+     "alfa": 0.45,
+     "semilla": 3
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#b4cff8",
+    "densidad": [
+     [
+      0,
+      0.0045
+     ],
+     [
+      11.628,
+      0.0045
+     ],
+     [
+      12.527999999999999,
+      0
+     ],
+     [
+      18.69,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": [
+    [
+     0,
+     "dia"
+    ],
+    [
+     12.128,
+     "dia"
+    ],
+    [
+     12.728,
+     "dorada"
+    ],
+    [
+     13.228,
+     "noche"
+    ],
+    [
+     13.828,
+     "noche"
+    ],
+    [
+     14.527999999999999,
+     "dia"
+    ]
+   ],
+   "nubesY": 34
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 9.5
+  },
+  {
+   "t": 1.4,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 16
+  },
+  {
+   "t": 2.83,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 20.6
+  },
+  {
+   "t": 3.68,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 35
+  },
+  {
+   "t": 4.65,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 38.5
+  },
+  {
+   "t": 5.46,
+   "u": 0.47355,
+   "v": 0.48372,
+   "y": 9.9711,
+   "dist": 12.207,
+   "incl": -4,
+   "giro": 20,
+   "fov": 34
+  },
+  {
+   "t": 5.7,
+   "u": 0.47355,
+   "v": 0.48372,
+   "y": 9.9711,
+   "dist": 9.766,
+   "incl": 2,
+   "giro": 15,
+   "fov": 34
+  },
+  {
+   "t": 6.22,
+   "u": 0.49797,
+   "v": 0.559,
+   "y": 7.2855,
+   "dist": 3.459,
+   "incl": 9,
+   "giro": 26,
+   "fov": 33
+  },
+  {
+   "t": 7.12,
+   "u": 0.49674,
+   "v": 0.55859,
+   "y": 7.2448,
+   "dist": 2.767,
+   "incl": 7,
+   "giro": 30,
+   "fov": 33
+  },
+  {
+   "t": 8.108,
+   "u": 0.53255,
+   "v": 0.58138,
+   "y": 9.7676,
+   "dist": 18.717,
+   "incl": 14,
+   "giro": 20,
+   "fov": 35
+  },
+  {
+   "t": 9.848,
+   "u": 0.59359,
+   "v": 0.62207,
+   "y": 8.5469,
+   "dist": 16.276,
+   "incl": 6,
+   "giro": 14,
+   "fov": 35
+  },
+  {
+   "t": 10.908,
+   "u": 0.59766,
+   "v": 0.62207,
+   "y": 14.2435,
+   "dist": 18.717,
+   "incl": 4,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 12.388,
+   "u": 0.67904,
+   "v": 0.62207,
+   "y": 12.6159,
+   "dist": 29.297,
+   "incl": 5,
+   "giro": -3,
+   "fov": 35
+  },
+  {
+   "t": 13.168,
+   "u": 0.66683,
+   "v": 0.59766,
+   "y": 12.6159,
+   "dist": 37.435,
+   "incl": 10,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 15.505,
+   "u": 0.48372,
+   "v": 0.48372,
+   "y": 7.3262,
+   "dist": 69.987,
+   "incl": 40,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 17.005,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 4.071,
+   "dist": 87.484,
+   "incl": 50,
+   "giro": 2,
+   "fov": 35
+  },
+  {
+   "t": 17.655,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 8.14,
+   "dist": 77.311,
+   "incl": 33,
+   "giro": 5,
+   "fov": 35
+  },
+  {
+   "t": 18.69,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 8.9538,
+   "dist": 72.428,
+   "incl": 30,
+   "giro": 7,
+   "fov": 35
+  }
+ ]
+}

@@ -1,0 +1,954 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": [
+  [
+   0,
+   3
+  ],
+  [
+   6.837,
+   1.5
+  ],
+  [
+   8.397,
+   0
+  ],
+  [
+   13.026,
+   3.5
+  ],
+  [
+   22.87,
+   3
+  ]
+ ],
+ "far": 4000,
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 22.87,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T2_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false,
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     6.537,
+     1
+    ],
+    [
+     7.537,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T2.json",
+   "id": "zona",
+   "hondo": 30,
+   "estrella": "«To FIND it» → del mapa en blanco brota la primera isla: un mundo → principio 1",
+   "_horneados": [
+    [
+     4.297,
+     "la isla brota"
+    ]
+   ],
+   "sube0": 0
+  },
+  {
+   "tipo": "vida_mc",
+   "sombraNube": 0.1
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 50,
+   "z": 84,
+   "y": 0,
+   "rumbo": -14,
+   "escala": 2.4,
+   "t0": 0.343,
+   "aparece": 0.343,
+   "t1": 3.547,
+   "mira": [
+    0.843,
+    3.547
+   ],
+   "estrella": "«Not the PLAYERS» → cinco jugadores aparecen sobre el mapa en blanco, sin saber → principio 1",
+   "ancla": "jugadores"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 58,
+   "z": 88,
+   "y": 0,
+   "rumbo": 8,
+   "escala": 2.4,
+   "t0": 0.433,
+   "aparece": 0.433,
+   "t1": 3.587,
+   "mira": [
+    0.843,
+    3.547
+   ]
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 66,
+   "z": 86,
+   "y": 0,
+   "rumbo": -4,
+   "escala": 2.4,
+   "t0": 0.523,
+   "aparece": 0.523,
+   "t1": 3.6270000000000002,
+   "mira": [
+    0.843,
+    3.547
+   ]
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 74,
+   "z": 89,
+   "y": 0,
+   "rumbo": 12,
+   "escala": 2.4,
+   "t0": 0.613,
+   "aparece": 0.613,
+   "t1": 3.6670000000000003,
+   "mira": [
+    0.843,
+    3.547
+   ]
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 82,
+   "z": 84,
+   "y": 0,
+   "rumbo": 6,
+   "escala": 2.4,
+   "t0": 0.703,
+   "aparece": 0.703,
+   "t1": 3.7070000000000003,
+   "mira": [
+    0.843,
+    3.547
+   ]
+  },
+  {
+   "tipo": "logo_mc",
+   "png": "gui/title/minecraft.png",
+   "recorte": [
+    1024,
+    176
+   ],
+   "en": [
+    66,
+    0,
+    62
+   ],
+   "ancho": 92,
+   "giro": 4,
+   "grosor": 4,
+   "t0": 2.173,
+   "t1": 3.6470000000000002,
+   "cae": 50,
+   "ancla": "logo",
+   "estrella": "«the people who MADE the game» → el logotipo del propio juego cae detrás de ellos → principio 1"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "humo",
+     "centro": [
+      50,
+      3,
+      84
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 0.343,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 3
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      50,
+      3,
+      84
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 3.547,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 3
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      58,
+      3,
+      88
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 0.403,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 4
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      58,
+      3,
+      88
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 3.607,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 4
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      66,
+      3,
+      86
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 0.463,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 5
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      66,
+      3,
+      86
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 3.6670000000000003,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 5
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      74,
+      3,
+      89
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 0.523,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 6
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      74,
+      3,
+      89
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 3.7270000000000003,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 6
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      82,
+      3,
+      84
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 0.583,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 7
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      82,
+      3,
+      84
+     ],
+     "radio": 1.6,
+     "alto": 4,
+     "t0": 3.787,
+     "dur": 0.2,
+     "n": 16,
+     "vida": 0.8,
+     "vel": 1.4,
+     "tam": 1.9,
+     "gris": 0.88,
+     "semilla": 7
+    }
+   ]
+  },
+  {
+   "tipo": "islas_mc",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/islas.json",
+   "en": [
+    64,
+    0,
+    64
+   ],
+   "paso": 54,
+   "radio": 30,
+   "cerca": 5,
+   "altR": 9,
+   "t0": 5.577,
+   "vel": 11,
+   "sinCentro": true,
+   "tipos": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "semilla": 3,
+   "fijas": [
+    [
+     2,
+     -2,
+     1,
+     16.886
+    ]
+   ],
+   "descarta": [
+    [
+     -2,
+     2,
+     9.247
+    ],
+    [
+     -1,
+     2,
+     9.571
+    ],
+    [
+     0,
+     2,
+     9.811
+    ],
+    [
+     1,
+     2,
+     10.028
+    ],
+    [
+     2,
+     1,
+     10.23
+    ],
+    [
+     1,
+     1,
+     10.422
+    ],
+    [
+     0,
+     1,
+     10.606
+    ],
+    [
+     -1,
+     1,
+     10.785
+    ],
+    [
+     -2,
+     1,
+     10.958
+    ],
+    [
+     -2,
+     0,
+     11.127
+    ],
+    [
+     -1,
+     0,
+     11.292
+    ],
+    [
+     -1,
+     -1,
+     11.454
+    ],
+    [
+     0,
+     -1,
+     11.613
+    ],
+    [
+     1,
+     -1,
+     11.77
+    ],
+    [
+     1,
+     0,
+     11.924
+    ]
+   ],
+   "ancla": "islas",
+   "puntos": [
+    {
+     "t": 6.03,
+     "que": "anillo 5 de mundos"
+    },
+    {
+     "t": 6.67,
+     "que": "anillo 12 de mundos"
+    },
+    {
+     "t": 7.4,
+     "que": "anillo 20 de mundos"
+    },
+    {
+     "t": 8.12,
+     "que": "anillo 28 de mundos"
+    },
+    {
+     "t": 9.15,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 9.47,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 9.71,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 9.93,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 10.13,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 10.32,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 10.51,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 10.69,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 10.86,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 11.03,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 11.19,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 11.35,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 11.51,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 11.67,
+     "que": "mundo descartado"
+    },
+    {
+     "t": 11.82,
+     "que": "mundo descartado"
+    }
+   ],
+   "estrella": "«two hundred eighty-one TRILLION worlds» → el mismo sitio en miles de semillas: islas distintas hasta el horizonte (terreno real de 10 semillas) → principio 2"
+  },
+  {
+   "tipo": "caja_mc",
+   "tam": [
+    46,
+    58,
+    46
+   ],
+   "grosor": 1.1,
+   "saltos": [
+    [
+     9.147,
+     -44,
+     24,
+     172
+    ],
+    [
+     9.471,
+     10,
+     24,
+     172
+    ],
+    [
+     9.711,
+     64,
+     24,
+     172
+    ],
+    [
+     9.928,
+     118,
+     24,
+     172
+    ],
+    [
+     10.13,
+     172,
+     24,
+     118
+    ],
+    [
+     10.322,
+     118,
+     24,
+     118
+    ],
+    [
+     10.506,
+     64,
+     24,
+     118
+    ],
+    [
+     10.685,
+     10,
+     24,
+     118
+    ],
+    [
+     10.858,
+     -44,
+     24,
+     118
+    ],
+    [
+     11.027,
+     -44,
+     24,
+     64
+    ],
+    [
+     11.192,
+     10,
+     24,
+     64
+    ],
+    [
+     11.354,
+     10,
+     24,
+     10
+    ],
+    [
+     11.513,
+     64,
+     24,
+     10
+    ],
+    [
+     11.67,
+     118,
+     24,
+     10
+    ],
+    [
+     11.824,
+     118,
+     24,
+     64
+    ],
+    [
+     11.976,
+     64,
+     24,
+     64
+    ]
+   ],
+   "color2": [
+    12.096,
+    "#ffd34d"
+   ],
+   "op": [
+    [
+     14.586,
+     1
+    ],
+    [
+     15.086,
+     0
+    ]
+   ],
+   "ancla": "caja",
+   "estrella": "«ONE by ONE» → la caja de selección salta de mundo en mundo; cada descartado se apaga en gris → principio 2"
+  },
+  {
+   "tipo": "haz_mc",
+   "en": [
+    63,
+    40,
+    58.5
+   ],
+   "alto": 260,
+   "ancho": 2.2,
+   "t0": 12.176,
+   "op": [
+    [
+     18.486,
+     1
+    ],
+    [
+     18.586,
+     0.5
+    ]
+   ],
+   "ancla": "haz",
+   "estrella": "«The ANSWER showed up» → el faro del juego se enciende en la isla buena → principio 1"
+  },
+  {
+   "tipo": "haz_mc",
+   "en": [
+    172,
+    26,
+    -44
+   ],
+   "alto": 260,
+   "ancho": 2.2,
+   "color": "#7fd4ff",
+   "t0": 16.986,
+   "ancla": "haz2",
+   "vuelve": "el segundo faro: la otra semilla famosa que nombra la voz"
+  },
+  {
+   "tipo": "casilla_semilla_mc",
+   "clase": "semilla",
+   "en": [
+    170,
+    1,
+    0
+   ],
+   "ancho": 104,
+   "espesor": 3,
+   "giro": 0,
+   "t0": 20.416,
+   "ancla": "campo",
+   "canto": "#1b1410",
+   "estrella": "«an EMPTY TEXT BOX» → la casilla de la semilla, vacía y con el cursor parpadeando, se levanta delante del mundo que escondía → principio 1"
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#b4cff8",
+    "densidad": [
+     [
+      0,
+      0
+     ],
+     [
+      6.837,
+      0.0006
+     ],
+     [
+      22.87,
+      0.0011
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "dia",
+   "nubesY": 75,
+   "nubesDe": [
+    10,
+    30
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 8.9538,
+   "dist": 72.428,
+   "incl": 30,
+   "giro": 7,
+   "fov": 35
+  },
+  {
+   "t": 0.743,
+   "u": 0.51221,
+   "v": 0.62207,
+   "y": 2.4434,
+   "dist": 35.4,
+   "incl": 14,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 2.223,
+   "u": 0.51221,
+   "v": 0.59766,
+   "y": 3.0538,
+   "dist": 40.283,
+   "incl": 11,
+   "giro": 3,
+   "fov": 35
+  },
+  {
+   "t": 3.083,
+   "u": 0.51221,
+   "v": 0.54883,
+   "y": 5.4952,
+   "dist": 56.152,
+   "incl": 12,
+   "giro": -5,
+   "fov": 35
+  },
+  {
+   "t": 4.597,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 8.5469,
+   "dist": 72.021,
+   "incl": 26,
+   "giro": -8,
+   "fov": 35
+  },
+  {
+   "t": 5.677,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 8.5469,
+   "dist": 78.125,
+   "incl": 30,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 6.837,
+   "u": 0.5,
+   "v": 0.35352,
+   "y": 4.8848,
+   "dist": 158.691,
+   "incl": 26,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 8.017,
+   "u": 0.5,
+   "v": -0.25684,
+   "y": 0.002,
+   "dist": 341.797,
+   "incl": 19,
+   "giro": 4,
+   "fov": 35
+  },
+  {
+   "t": 8.397,
+   "u": 0.5,
+   "v": -0.43994,
+   "y": 0.002,
+   "dist": 390.625,
+   "incl": 17,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 9.517,
+   "u": 0.5,
+   "v": 0.53662,
+   "y": 7.3262,
+   "dist": 152.588,
+   "incl": 33,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 11.826,
+   "u": 0.5,
+   "v": 0.52441,
+   "y": 10.9883,
+   "dist": 115.967,
+   "incl": 30,
+   "giro": 2,
+   "fov": 35
+  },
+  {
+   "t": 13.026,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 14.6504,
+   "dist": 56.152,
+   "incl": 16,
+   "giro": 22,
+   "fov": 35
+  },
+  {
+   "t": 14.886,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 15.2608,
+   "dist": 51.27,
+   "incl": 13,
+   "giro": -14,
+   "fov": 35
+  },
+  {
+   "t": 16.686,
+   "u": 1.03711,
+   "v": -0.03711,
+   "y": 15.8711,
+   "dist": 103.76,
+   "incl": 20,
+   "giro": -4,
+   "fov": 35
+  },
+  {
+   "t": 18.026,
+   "u": 1.15918,
+   "v": -0.15918,
+   "y": 14.6504,
+   "dist": 61.035,
+   "incl": 13,
+   "giro": 14,
+   "fov": 35
+  },
+  {
+   "t": 19.946,
+   "u": 1.15918,
+   "v": -0.09814,
+   "y": 13.4297,
+   "dist": 63.477,
+   "incl": 9,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 21.066,
+   "u": 1.14697,
+   "v": 0.10938,
+   "y": 9.7676,
+   "dist": 70.801,
+   "incl": 6,
+   "giro": 2,
+   "fov": 35
+  },
+  {
+   "t": 22.87,
+   "u": 1.14697,
+   "v": 0.10938,
+   "y": 8.5469,
+   "dist": 56.152,
+   "incl": 4,
+   "giro": -4,
+   "fov": 35
+  }
+ ]
+}

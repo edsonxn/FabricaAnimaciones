@@ -1,0 +1,357 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": [
+  [
+   0,
+   4
+  ],
+  [
+   1.974,
+   2.5
+  ],
+  [
+   18.79,
+   3
+  ]
+ ],
+ "marcoMC": {
+  "b": 0.5,
+  "O": [
+   -40.0,
+   0.002,
+   -40.0
+  ]
+ },
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 18.79,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T1_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T12b.json",
+   "id": "zona",
+   "bloque": 0.5,
+   "origen": [
+    -37.0,
+    0.002,
+    -17.0
+   ],
+   "hondo": 60,
+   "popAdelanto": 0,
+   "desfase": 8.414,
+   "_horneados": [
+    [
+     8.414,
+     "el mundo de 2011"
+    ]
+   ],
+   "estrella": "«the same seed as 2011» → el terreno REAL del menú de 2011 brota al lado del de 1.18 → principio 2"
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T12m.json",
+   "id": "m118",
+   "bloque": 0.5,
+   "origen": [
+    5.0,
+    0.002,
+    -17.0
+   ],
+   "hondo": 60,
+   "popAdelanto": 0,
+   "desfase": 1.974,
+   "hunde": 8.75,
+   "hundeK": 0.35,
+   "_horneados": [
+    [
+     1.974,
+     "la montaña de 1.18"
+    ]
+   ],
+   "estrella": "«the new 1.18 PANORAMA» → una montaña nevada rompe el papel → principio 1"
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T12b.json",
+   "id": "gemelo",
+   "bloque": 0.5,
+   "origen": [
+    5.0,
+    0.002,
+    -17.0
+   ],
+   "hondo": 60,
+   "popAdelanto": 0,
+   "desfase": 13.144,
+   "hunde": 2.43,
+   "hundeK": 0.25,
+   "_horneados": [
+    [
+     13.193999999999999,
+     "la misma semilla otra vez"
+    ]
+   ]
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T12m.json",
+   "id": "m118b",
+   "bloque": 0.5,
+   "origen": [
+    5.0,
+    0.002,
+    -17.0
+   ],
+   "hondo": 60,
+   "popAdelanto": 0,
+   "desfase": 15.824,
+   "_horneados": [
+    [
+     15.874,
+     "el generador nuevo levanta otra cosa"
+    ]
+   ],
+   "estrella": "«the new terrain generator BUILT a completely different world» → el gemelo se hunde y de la misma semilla sale la montaña → principio 2"
+  },
+  {
+   "tipo": "casilla_semilla_mc",
+   "clase": "semilla",
+   "texto": "2151901553968352745",
+   "en": [
+    122,
+    4,
+    116
+   ],
+   "ancho": 62,
+   "espesor": 2,
+   "giro": 0,
+   "t0": 6.104,
+   "t1": 8.264,
+   "ancla": "semilla",
+   "canto": "#1b1410",
+   "vuelve": "la casilla vacía de T2: ahora sí trae la semilla escrita"
+  },
+  {
+   "tipo": "casilla_semilla_mc",
+   "clase": "semilla",
+   "texto": "2151901553968352745",
+   "en": [
+    80,
+    0,
+    124
+   ],
+   "ancho": 84,
+   "espesor": 2,
+   "giro": 0,
+   "t0": 8.964,
+   "canto": "#ffd34d",
+   "vuelve": "la misma semilla, ahora de los dos mundos"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "humo",
+     "centro": [
+      122,
+      8,
+      78
+     ],
+     "radio": 26,
+     "alto": 10,
+     "t0": 2.074,
+     "dur": 0.4,
+     "n": 170,
+     "vida": 1.3,
+     "vel": 4,
+     "tam": 4.5,
+     "gris": 0.85,
+     "semilla": 0
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      122,
+      8,
+      78
+     ],
+     "radio": 26,
+     "alto": 10,
+     "t0": 15.674,
+     "dur": 0.4,
+     "n": 170,
+     "vida": 1.3,
+     "vel": 4,
+     "tam": 4.5,
+     "gris": 0.85,
+     "semilla": 1
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#b4cff8",
+    "densidad": [
+     [
+      0,
+      0.0015
+     ],
+     [
+      18.79,
+      0.0015
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "dia",
+   "nubesY": 62
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.69,
+   "v": 0.51,
+   "y": 4.002,
+   "dist": 75.0,
+   "incl": 38,
+   "giro": 16,
+   "fov": 35
+  },
+  {
+   "t": 2.274,
+   "u": 0.7,
+   "v": 0.49,
+   "y": 13.002,
+   "dist": 71.0,
+   "incl": 24,
+   "giro": 12,
+   "fov": 35
+  },
+  {
+   "t": 3.604,
+   "u": 0.7,
+   "v": 0.48,
+   "y": 18.002,
+   "dist": 56.0,
+   "incl": 12,
+   "giro": -2,
+   "fov": 35
+  },
+  {
+   "t": 6.604,
+   "u": 0.71,
+   "v": 0.58,
+   "y": 12.002,
+   "dist": 52.0,
+   "incl": 14,
+   "giro": -12,
+   "fov": 35
+  },
+  {
+   "t": 8.314,
+   "u": 0.69,
+   "v": 0.56,
+   "y": 12.002,
+   "dist": 61.0,
+   "incl": 20,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 9.614,
+   "u": 0.43,
+   "v": 0.53,
+   "y": 9.002,
+   "dist": 85.0,
+   "incl": 26,
+   "giro": 6,
+   "fov": 35
+  },
+  {
+   "t": 10.874,
+   "u": 0.5,
+   "v": 0.54,
+   "y": 10.002,
+   "dist": 99.0,
+   "incl": 28,
+   "giro": 10,
+   "fov": 35
+  },
+  {
+   "t": 12.334,
+   "u": 0.5,
+   "v": 0.6,
+   "y": 7.002,
+   "dist": 84.0,
+   "incl": 30,
+   "giro": 2,
+   "fov": 35
+  },
+  {
+   "t": 13.994,
+   "u": 0.5,
+   "v": 0.56,
+   "y": 6.002,
+   "dist": 88.0,
+   "incl": 34,
+   "giro": -8,
+   "fov": 35
+  },
+  {
+   "t": 15.574,
+   "u": 0.58,
+   "v": 0.54,
+   "y": 9.002,
+   "dist": 88.0,
+   "incl": 27,
+   "giro": -14,
+   "fov": 35
+  },
+  {
+   "t": 16.974,
+   "u": 0.55,
+   "v": 0.53,
+   "y": 13.002,
+   "dist": 98.0,
+   "incl": 20,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 18.79,
+   "u": 0.52,
+   "v": 0.54,
+   "y": 13.002,
+   "dist": 93.0,
+   "incl": 17,
+   "giro": 4,
+   "fov": 35
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "sol": [
+  -46,
+  60,
+  60
+ ],
+ "desenfoque": [
+  [
+   0,
+   4
+  ],
+  [
+   6.068,
+   2.5
+  ],
+  [
+   11.043,
+   4
+  ],
+  [
+   16.209,
+   2.5
+  ],
+  [
+   24.3,
+   2.5
+  ]
+ ],
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 24.3,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T10_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T10.json",
+   "id": "zona",
+   "hondo": 30,
+   "estrella": "«the PAINTING… his original SCREENSHOT from 2010» → detrás del cuadro está el prado de noche de donde salió → principio 2",
+   "_horneados": [
+    [
+     10.463,
+     "libreros"
+    ],
+    [
+     13.263,
+     "bloques de comandos"
+    ],
+    [
+     21.128,
+     "el cráneo se arma"
+    ],
+    [
+     22.228,
+     "arde"
+    ]
+   ],
+   "sube0": -100
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T10p.json",
+   "id": "pared",
+   "hondo": 30,
+   "sube0": -100,
+   "desfase": -200,
+   "hunde": 210.243,
+   "hundeK": 0.2
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "cuadro_grande_mc",
+   "png": "painting/burning_skull.png",
+   "en": [
+    64,
+    9,
+    97.12
+   ],
+   "lado": [
+    4,
+    4
+   ],
+   "aparece": [
+    0.25,
+    1.15
+   ],
+   "disuelve": [
+    6.068,
+    7.268
+   ],
+   "ancla": "cuadro",
+   "t0": 0.25,
+   "puntos": [
+    {
+     "t": 6.068,
+     "que": "el cuadro se deshace"
+    }
+   ],
+   "estrella": "«Next came the PAINTING» → el cuadro del juego colgado en su pared; con «his original screenshot» se deshace y se vuelve ventana → principio 1"
+  },
+  {
+   "tipo": "luna_mc",
+   "dir": [
+    -0.3,
+    0.26,
+    -0.92
+   ],
+   "tam": 62
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 60.2,
+   "z": 100.6,
+   "y": 5,
+   "rumbo": 165,
+   "t0": 0,
+   "t1": 7.667999999999999,
+   "vuelve": "un visitante delante del cuadro: da la escala"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 67.6,
+   "z": 101.2,
+   "y": 5,
+   "rumbo": 200,
+   "t0": 2.02,
+   "aparece": 2.02,
+   "t1": 7.667999999999999,
+   "vuelve": "«the team contacted…»: el equipo llega a ver el cuadro"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 69.4,
+   "z": 100.2,
+   "y": 5,
+   "rumbo": 215,
+   "t0": 2.32,
+   "aparece": 2.32,
+   "t1": 7.667999999999999,
+   "vuelve": "«the team contacted…»: el equipo llega a ver el cuadro"
+  },
+  {
+   "tipo": "item_mc",
+   "png": "item/filled_map.png",
+   "xyz": [
+    64,
+    9.2,
+    95
+   ],
+   "tam": 2.2,
+   "giro": [
+    0,
+    12,
+    0
+   ],
+   "aparece": 7.068,
+   "op": [
+    [
+     6.968,
+     0
+    ],
+    [
+     7.068,
+     1
+    ],
+    [
+     9.978,
+     1
+    ],
+    [
+     10.078000000000001,
+     0
+    ]
+   ],
+   "flota": true,
+   "t0": 7.068,
+   "ancla": "foto",
+   "estrella": "«he SENT it to them» → la captura guardada flota en el hueco donde estaba el cuadro → principio 1"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 54.2,
+   "z": 80.5,
+   "rumbo": -70,
+   "t0": 10.263,
+   "aparece": 10.263,
+   "t1": 21.728,
+   "camina": [
+    [
+     10.863,
+     54.2,
+     80.5
+    ],
+    [
+     12.403,
+     52.4,
+     80
+    ]
+   ],
+   "ancla": "kminster",
+   "vuelve": "el jugador del juego: aquí es Kminster, junto a su torre de código"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "llama",
+     "fuentes": [
+      [
+       57.5,
+       8.6,
+       97.7
+      ],
+      [
+       70.5,
+       8.6,
+       97.7
+      ]
+     ],
+     "t0": 0,
+     "t1": 9.778,
+     "cada": 0.18
+    },
+    {
+     "clase": "llama",
+     "fuentes": [
+      [
+       65.0,
+       20.0,
+       73
+      ],
+      [
+       66.05,
+       20.6,
+       68
+      ],
+      [
+       67.1,
+       21.2,
+       70
+      ],
+      [
+       68.15,
+       20.0,
+       72
+      ],
+      [
+       69.2,
+       20.6,
+       67
+      ],
+      [
+       70.25,
+       21.2,
+       69
+      ],
+      [
+       71.3,
+       20.0,
+       71
+      ],
+      [
+       72.35,
+       20.6,
+       73
+      ],
+      [
+       73.4,
+       21.2,
+       68
+      ],
+      [
+       74.45,
+       20.0,
+       70
+      ],
+      [
+       75.5,
+       20.6,
+       72
+      ],
+      [
+       76.55,
+       21.2,
+       67
+      ],
+      [
+       67,
+       13.5,
+       74.3
+      ],
+      [
+       74,
+       13.5,
+       74.3
+      ]
+     ],
+     "t0": 22.328,
+     "t1": 24.3,
+     "cada": 0.09
+    },
+    {
+     "clase": "humo",
+     "centro": [
+      70,
+      21,
+      70
+     ],
+     "radio": 5,
+     "alto": 2,
+     "t0": 22.328,
+     "dur": 3,
+     "n": 70,
+     "vida": 1.6,
+     "vel": 1.6,
+     "tam": 1.6,
+     "gris": 0.18,
+     "semilla": 5
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      50,
+      7,
+      78.8
+     ],
+     "radio": 2.2,
+     "alto": 5,
+     "t0": 13.263,
+     "dur": 2.4,
+     "n": 80,
+     "color": [
+      1,
+      0.6,
+      0.25
+     ],
+     "tamK": 1.4
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#0c1a3a",
+    "densidad": [
+     [
+      0,
+      0.006
+     ],
+     [
+      24.3,
+      0.006
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "noche",
+   "nubesY": 70,
+   "nubes": 0.2,
+   "solTam": 0.01,
+   "solK": 1.25,
+   "rellenoK": 1.35
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.70142,
+   "y": 5.8003,
+   "dist": 14.648,
+   "incl": 5,
+   "giro": -16,
+   "fov": 35
+  },
+  {
+   "t": 1.12,
+   "u": 0.5,
+   "v": 0.70142,
+   "y": 5.6172,
+   "dist": 7.935,
+   "incl": 2,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 3.38,
+   "u": 0.49634,
+   "v": 0.70142,
+   "y": 5.4952,
+   "dist": 7.019,
+   "incl": 1,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 6.068,
+   "u": 0.5,
+   "v": 0.70142,
+   "y": 5.4952,
+   "dist": 5.798,
+   "incl": 0,
+   "giro": 3,
+   "fov": 35
+  },
+  {
+   "t": 7.368,
+   "u": 0.5,
+   "v": 0.69531,
+   "y": 5.4952,
+   "dist": 5.188,
+   "incl": 0,
+   "giro": 0,
+   "fov": 35
+  },
+  {
+   "t": 9.278,
+   "u": 0.50244,
+   "v": 0.65869,
+   "y": 5.8614,
+   "dist": 5.798,
+   "incl": 0,
+   "giro": -2,
+   "fov": 35
+  },
+  {
+   "t": 10.143,
+   "u": 0.5,
+   "v": 0.58545,
+   "y": 6.1055,
+   "dist": 8.545,
+   "incl": 1,
+   "giro": -8,
+   "fov": 35
+  },
+  {
+   "t": 11.043,
+   "u": 0.42676,
+   "v": 0.5885,
+   "y": 5.19,
+   "dist": 9.155,
+   "incl": 5,
+   "giro": 12,
+   "fov": 35
+  },
+  {
+   "t": 13.363,
+   "u": 0.42065,
+   "v": 0.5885,
+   "y": 5.4952,
+   "dist": 7.629,
+   "incl": 4,
+   "giro": 20,
+   "fov": 35
+  },
+  {
+   "t": 14.843,
+   "u": 0.42065,
+   "v": 0.5885,
+   "y": 5.8003,
+   "dist": 8.545,
+   "incl": 6,
+   "giro": 26,
+   "fov": 35
+  },
+  {
+   "t": 16.209,
+   "u": 0.46338,
+   "v": 0.56104,
+   "y": 7.3262,
+   "dist": 24.414,
+   "incl": 6,
+   "giro": 6,
+   "fov": 35
+  },
+  {
+   "t": 19.108,
+   "u": 0.5,
+   "v": 0.54883,
+   "y": 7.9366,
+   "dist": 28.076,
+   "incl": 3,
+   "giro": -4,
+   "fov": 35
+  },
+  {
+   "t": 21.628,
+   "u": 0.52441,
+   "v": 0.56104,
+   "y": 8.2417,
+   "dist": 24.414,
+   "incl": 1,
+   "giro": -8,
+   "fov": 35
+  },
+  {
+   "t": 22.168,
+   "u": 0.51831,
+   "v": 0.56104,
+   "y": 8.2417,
+   "dist": 20.752,
+   "incl": -1,
+   "giro": -2,
+   "fov": 35
+  },
+  {
+   "t": 24.3,
+   "u": 0.51587,
+   "v": 0.56104,
+   "y": 8.4249,
+   "dist": 21.973,
+   "incl": -2,
+   "giro": 3,
+   "fov": 35
+  }
+ ]
+}

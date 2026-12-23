@@ -1,0 +1,834 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": [
+  [
+   0,
+   2
+  ],
+  [
+   6.707000000000001,
+   2
+  ],
+  [
+   31.126,
+   1
+  ],
+  [
+   39.844,
+   2
+  ],
+  [
+   42.894,
+   5
+  ],
+  [
+   49.17,
+   3.5
+  ]
+ ],
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 49.17,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T6_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T6.json",
+   "id": "zona",
+   "hondo": 40,
+   "estrella": "«a lot of GRASS» → bajo las seis fotos brota el terreno entero de donde salieron → principio 2",
+   "_horneados": [
+    [
+     4.107000000000001,
+     "el terreno brota"
+    ]
+   ],
+   "desfase": 4.107
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "cubo_pano_mc",
+   "caras": [
+    "/videos/mc_pack_seed/previews/atlas/T6caras/a3d_T6caras_00.20.jpg",
+    "/videos/mc_pack_seed/previews/atlas/T6caras/a3d_T6caras_02.20.jpg",
+    "/videos/mc_pack_seed/previews/atlas/T6caras/a3d_T6caras_04.20.jpg",
+    "/videos/mc_pack_seed/previews/atlas/T6caras/a3d_T6caras_06.20.jpg",
+    "/videos/mc_pack_seed/previews/atlas/T6caras/a3d_T6caras_08.20.jpg",
+    "/videos/mc_pack_seed/previews/atlas/T6caras/a3d_T6caras_10.20.jpg"
+   ],
+   "en": [
+    96,
+    44,
+    96
+   ],
+   "lado": 30,
+   "t0": 0.316,
+   "ta": 2.096,
+   "t1": 6.357,
+   "gira": [
+    [
+     0.31599999999999995,
+     0.5
+    ],
+    [
+     2.296,
+     -0.5
+    ]
+   ],
+   "ancla": "cubo",
+   "puntos": [
+    {
+     "t": 2.096,
+     "que": "el cubo se abre en seis vistas"
+    }
+   ],
+   "estrella": "«SIX wide VIEWS» → el panorama es un cubo de seis fotos: se abre en cruz en el aire → principio 1"
+  },
+  {
+   "tipo": "hoja_luz_mc",
+   "eje": "z",
+   "largo": 196,
+   "alto": 46,
+   "centro": [
+    96,
+    24,
+    0
+   ],
+   "pos": [
+    [
+     7.307,
+     6
+    ],
+    [
+     8.647,
+     28
+    ],
+    [
+     9.527,
+     170
+    ],
+    [
+     10.087,
+     95.27
+    ]
+   ],
+   "op": [
+    [
+     7.207000000000001,
+     0
+    ],
+    [
+     7.607000000000001,
+     1
+    ],
+    [
+     12.956999999999999,
+     1
+    ],
+    [
+     13.456999999999999,
+     0
+    ]
+   ],
+   "t0": 7.207,
+   "ancla": "franja",
+   "puntos": [
+    {
+     "t": 10.087,
+     "que": "la hoja se clava en la franja"
+    }
+   ],
+   "estrella": "«how far NORTH or SOUTH the camera stood» → una hoja de luz barre el terreno de norte a sur y se clava en su franja → principio 2"
+  },
+  {
+   "tipo": "biomas_mc",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T6_biomas.json",
+   "centro": [
+    93.48,
+    95.27
+   ],
+   "t0": 11.507,
+   "vel": 62,
+   "op": [
+    [
+     16.526999999999997,
+     1
+    ],
+    [
+     17.127,
+     0
+    ]
+   ],
+   "ancla": "biomas",
+   "estrella": "«from the grass COLORS, they worked out the BIOMES» → el mapa real de biomas de la semilla se pinta en losetas desde la cámara → principio 2"
+  },
+  {
+   "tipo": "pantallas_mc",
+   "cols": 21,
+   "filas": 11,
+   "lado": 5.4,
+   "en": [
+    96,
+    34,
+    112
+   ],
+   "t0": 16.627,
+   "tn": 24.926,
+   "dur": 1.5,
+   "tv": 31.626,
+   "t1": 39.844,
+   "imagen": "/videos/mc_pack_seed/previews/atlas/T6caras/a3d_T6caras_00.20.jpg",
+   "texto": "2151901553968352745",
+   "ancla": "pantallas",
+   "puntos": [
+    {
+     "t": 24.926,
+     "que": "se suman tarjetas"
+    },
+    {
+     "t": 25.226,
+     "que": "se suman tarjetas"
+    },
+    {
+     "t": 25.526,
+     "que": "se suman tarjetas"
+    },
+    {
+     "t": 25.826,
+     "que": "se suman tarjetas"
+    },
+    {
+     "t": 26.126,
+     "que": "se suman tarjetas"
+    },
+    {
+     "t": 31.626,
+     "que": "la semilla aparece entre todas las pantallas"
+    }
+   ],
+   "estrella": "«231 GRAPHICS CARDS joined in» → a una sola computadora se le suman 230 hasta formar un muro, y entre todas enseñan el paisaje y su número → principio 2"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 87.2,
+   "z": 125.7,
+   "y": 25,
+   "escala": 1.6,
+   "rumbo": 158.3257547839795,
+   "t0": 17.897,
+   "aparece": 17.897,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 87.8,
+   "z": 163.9,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 195.02261757479042,
+   "t0": 18.257,
+   "aparece": 18.257,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 101.8,
+   "z": 131.8,
+   "y": 19,
+   "escala": 1.6,
+   "rumbo": 163.63322646426843,
+   "t0": 18.617,
+   "aparece": 18.617,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 142.5,
+   "z": 159.4,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 195.33261733511617,
+   "t0": 18.977,
+   "aparece": 18.977,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 78.2,
+   "z": 149.3,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 191.59473544393592,
+   "t0": 19.337,
+   "aparece": 19.337,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 134.9,
+   "z": 162.0,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 159.33591263174608,
+   "t0": 19.697,
+   "aparece": 19.697,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 109.0,
+   "z": 151.6,
+   "y": 19,
+   "escala": 1.6,
+   "rumbo": 180.29768878552076,
+   "t0": 20.057,
+   "aparece": 20.057,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 64.5,
+   "z": 141.7,
+   "y": 20,
+   "escala": 1.6,
+   "rumbo": 159.46731036326952,
+   "t0": 20.417,
+   "aparece": 20.417,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 143.2,
+   "z": 161.3,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 182.38194347935269,
+   "t0": 20.777,
+   "aparece": 20.777,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 90.8,
+   "z": 126.1,
+   "y": 25,
+   "escala": 1.6,
+   "rumbo": 170.25557982163696,
+   "t0": 21.137,
+   "aparece": 21.137,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 75.2,
+   "z": 144.7,
+   "y": 23,
+   "escala": 1.6,
+   "rumbo": 178.56200430574964,
+   "t0": 21.497,
+   "aparece": 21.497,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 66.3,
+   "z": 138.6,
+   "y": 21,
+   "escala": 1.6,
+   "rumbo": 165.1335308086198,
+   "t0": 21.857,
+   "aparece": 21.857,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 83.0,
+   "z": 155.3,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 171.0334451624871,
+   "t0": 22.217,
+   "aparece": 22.217,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 69.8,
+   "z": 156.3,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 185.77160375643484,
+   "t0": 22.577,
+   "aparece": 22.577,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 70.7,
+   "z": 134.6,
+   "y": 22,
+   "escala": 1.6,
+   "rumbo": 163.87698467482784,
+   "t0": 22.937,
+   "aparece": 22.937,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 93.7,
+   "z": 120.1,
+   "y": 26,
+   "escala": 1.6,
+   "rumbo": 189.86459407307592,
+   "t0": 23.297,
+   "aparece": 23.297,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 139.2,
+   "z": 165.7,
+   "y": 18,
+   "escala": 1.6,
+   "rumbo": 191.7438978236963,
+   "t0": 23.657,
+   "aparece": 23.657,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 145.8,
+   "z": 118.9,
+   "y": 16,
+   "escala": 1.6,
+   "rumbo": 169.44982339504216,
+   "t0": 24.017,
+   "aparece": 24.017,
+   "t1": 39.844,
+   "vuelve": "los voluntarios que prestan su tarjeta gráfica: llegan de uno en uno"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 93.48,
+   "z": 95.77,
+   "y": 27,
+   "rumbo": 0,
+   "t0": 39.944,
+   "aparece": 39.944,
+   "ancla": "punto",
+   "camina": [
+    [
+     45.554,
+     93.48,
+     95.77
+    ],
+    [
+     49.07,
+     94.98,
+     87.77
+    ]
+   ],
+   "vuelve": "el que por fin se para en 61, 75, −69"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "brillo",
+     "centro": [
+      93.48,
+      28,
+      95.77
+     ],
+     "radio": 1.6,
+     "alto": 6,
+     "t0": 39.944,
+     "dur": 1.6,
+     "n": 90,
+     "color": [
+      1,
+      0.85,
+      0.35
+     ],
+     "tamK": 2
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#b4cff8",
+    "densidad": [
+     [
+      0,
+      0.001
+     ],
+     [
+      39.844,
+      0.001
+     ],
+     [
+      41.344,
+      0.003
+     ],
+     [
+      49.17,
+      0.003
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": [
+    [
+     0,
+     "dia"
+    ],
+    [
+     34.635000000000005,
+     "dia"
+    ],
+    [
+     35.135,
+     "dorada"
+    ],
+    [
+     35.635,
+     "noche"
+    ],
+    [
+     36.135,
+     "dorada"
+    ],
+    [
+     36.635,
+     "dia"
+    ],
+    [
+     37.045,
+     "dorada"
+    ],
+    [
+     37.455,
+     "noche"
+    ],
+    [
+     37.865,
+     "dorada"
+    ],
+    [
+     38.275,
+     "dia"
+    ],
+    [
+     39.644,
+     "dia"
+    ]
+   ],
+   "nubesY": 90,
+   "nubes": 0.7
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 12.209,
+   "dist": 77.311,
+   "incl": 34,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 0.916,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 17.0918,
+   "dist": 37.435,
+   "incl": 10,
+   "giro": 14,
+   "fov": 35
+  },
+  {
+   "t": 3.296,
+   "u": 0.50814,
+   "v": 0.5,
+   "y": 17.9056,
+   "dist": 61.035,
+   "incl": 8,
+   "giro": -4,
+   "fov": 35
+  },
+  {
+   "t": 4.907,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 15.4642,
+   "dist": 71.615,
+   "incl": 22,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 7.307,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 9.7676,
+   "dist": 81.38,
+   "incl": 30,
+   "giro": -14,
+   "fov": 35
+  },
+  {
+   "t": 8.747,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 9.7676,
+   "dist": 72.428,
+   "incl": 27,
+   "giro": -28,
+   "fov": 35
+  },
+  {
+   "t": 10.287,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 9.7676,
+   "dist": 61.035,
+   "incl": 24,
+   "giro": -22,
+   "fov": 35
+  },
+  {
+   "t": 11.787,
+   "u": 0.5,
+   "v": 0.48372,
+   "y": 5.6986,
+   "dist": 77.311,
+   "incl": 52,
+   "giro": -8,
+   "fov": 35
+  },
+  {
+   "t": 13.587,
+   "u": 0.5,
+   "v": 0.49186,
+   "y": 5.6986,
+   "dist": 72.428,
+   "incl": 56,
+   "giro": 4,
+   "fov": 35
+  },
+  {
+   "t": 17.027,
+   "u": 0.5,
+   "v": 0.5651,
+   "y": 25.6368,
+   "dist": 13.835,
+   "incl": 4,
+   "giro": 10,
+   "fov": 35
+  },
+  {
+   "t": 17.997,
+   "u": 0.5,
+   "v": 0.5651,
+   "y": 24.4161,
+   "dist": 19.531,
+   "incl": 6,
+   "giro": 4,
+   "fov": 35
+  },
+  {
+   "t": 20.497,
+   "u": 0.50814,
+   "v": 0.6709,
+   "y": 10.5814,
+   "dist": 30.111,
+   "incl": 14,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 22.157,
+   "u": 0.49186,
+   "v": 0.68717,
+   "y": 9.7676,
+   "dist": 22.786,
+   "incl": 9,
+   "giro": -16,
+   "fov": 35
+  },
+  {
+   "t": 24.926,
+   "u": 0.5,
+   "v": 0.5651,
+   "y": 20.3471,
+   "dist": 44.759,
+   "incl": 5,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 27.016,
+   "u": 0.5,
+   "v": 0.5651,
+   "y": 25.2299,
+   "dist": 64.29,
+   "incl": 1,
+   "giro": -14,
+   "fov": 35
+  },
+  {
+   "t": 31.226,
+   "u": 0.5,
+   "v": 0.5651,
+   "y": 25.6368,
+   "dist": 52.083,
+   "incl": 0,
+   "giro": 6,
+   "fov": 35
+  },
+  {
+   "t": 32.826,
+   "u": 0.5,
+   "v": 0.5651,
+   "y": 25.8402,
+   "dist": 45.573,
+   "incl": -2,
+   "giro": 2,
+   "fov": 35
+  },
+  {
+   "t": 35.995,
+   "u": 0.5,
+   "v": 0.5651,
+   "y": 22.7885,
+   "dist": 61.035,
+   "incl": 7,
+   "giro": -12,
+   "fov": 35
+  },
+  {
+   "t": 38.495,
+   "u": 0.5,
+   "v": 0.55697,
+   "y": 19.5332,
+   "dist": 71.615,
+   "incl": 14,
+   "giro": -18,
+   "fov": 35
+  },
+  {
+   "t": 40.344,
+   "u": 0.48975,
+   "v": 0.49703,
+   "y": 11.8021,
+   "dist": 24.414,
+   "incl": 16,
+   "giro": -10,
+   "fov": 35
+  },
+  {
+   "t": 42.894,
+   "u": 0.48975,
+   "v": 0.49703,
+   "y": 11.558,
+   "dist": 5.29,
+   "incl": 8,
+   "giro": 16,
+   "fov": 35
+  },
+  {
+   "t": 43.794,
+   "u": 0.48975,
+   "v": 0.49703,
+   "y": 11.6394,
+   "dist": 4.069,
+   "incl": 5,
+   "giro": 10,
+   "fov": 35
+  },
+  {
+   "t": 45.854,
+   "u": 0.48975,
+   "v": 0.48075,
+   "y": 12.0056,
+   "dist": 8.138,
+   "incl": 5,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 49.17,
+   "u": 0.48975,
+   "v": 0.45634,
+   "y": 12.6159,
+   "dist": 18.717,
+   "incl": 9,
+   "giro": -24,
+   "fov": 35
+  }
+ ]
+}

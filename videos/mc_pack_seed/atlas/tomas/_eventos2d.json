@@ -1,0 +1,97 @@
+{
+ "_tiempos": "global",
+ "T1": [
+  [
+   7.468,
+   "toast pack.png (efectos.py)"
+  ]
+ ],
+ "T2": [
+  [
+   25.357,
+   "cifra 2^48 (efectos.py)"
+  ],
+  [
+   26.537,
+   "POSSIBLE WORLDS"
+  ]
+ ],
+ "T4": [
+  [
+   127.775,
+   "titulo 281,474,976,710,656 (efectos.py)"
+  ],
+  [
+   135.854,
+   "toast 65,536 (efectos.py)"
+  ]
+ ],
+ "T9": [
+  [
+   374.186,
+   "busqueda (efectos.py)"
+  ],
+  [
+   376.546,
+   "barra 95 %"
+  ],
+  [
+   381.476,
+   "rotulo SEPT 5"
+  ]
+ ],
+ "T5": [
+  [
+   167.125,
+   "pasto girado a pantalla completa (efectos.py)"
+  ],
+  [
+   170.465,
+   "pasto: gira cada bloque"
+  ],
+  [
+   172.965,
+   "pasto: pocas briznas"
+  ]
+ ],
+ "T10": [
+  [
+   408.268,
+   "rotulo Zetterstrand"
+  ],
+  [
+   418.959,
+   "titulo SEPT 10, 2020"
+  ]
+ ],
+ "T3": [
+  [
+   58.516,
+   "toast 4chan"
+  ],
+  [
+   77.338,
+   "toast Alpha 1.2.2"
+  ]
+ ],
+ "T6": [
+  [
+   239.567,
+   "titulo MINECRAFT@HOME"
+  ],
+  [
+   257.265,
+   "escala 93 dias"
+  ],
+  [
+   264.464,
+   "F3 61/75/-69"
+  ]
+ ],
+ "T13": [
+  [
+   654.832,
+   "titulo ~320 KM"
+  ]
+ ]
+}

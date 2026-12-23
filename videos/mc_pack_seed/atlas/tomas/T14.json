@@ -1,0 +1,652 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": [
+  [
+   0,
+   4
+  ],
+  [
+   9.198,
+   3
+  ],
+  [
+   12.298,
+   0
+  ],
+  [
+   14.818,
+   0
+  ],
+  [
+   20.47,
+   3
+  ]
+ ],
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 20.47,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T1_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T1.json",
+   "id": "zona",
+   "hondo": 40,
+   "estrella": "«you WON'T FIND any of these places» → la colina se hunde y deja el papel vacío → principio 1",
+   "_horneados": [
+    [
+     2.588,
+     "se hunde"
+    ]
+   ],
+   "sube0": -100,
+   "popAdelanto": 1000000.0,
+   "desfase": -300,
+   "hunde": 302.588,
+   "hundeK": 0.3
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T14.json",
+   "id": "sabana",
+   "hondo": 40,
+   "sube0": 0,
+   "desfase": 6.838,
+   "hunde": 3.92,
+   "hundeK": 0.25,
+   "_horneados": [
+    [
+     6.838,
+     "la sabana"
+    ]
+   ],
+   "estrella": "«on Bedrock, the pack.png seed drops you in a SAVANNA» → de la misma semilla brota una sabana de acacias → principio 1"
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T5.json",
+   "id": "real",
+   "hondo": 44,
+   "sube0": 0,
+   "desfase": 11.108,
+   "hondoHunde": 40,
+   "_horneados": [
+    [
+     11.408000000000001,
+     "la colina de verdad vuelve"
+    ],
+    [
+     13.708,
+     "cae la cascada"
+    ]
+   ],
+   "op": [
+    [
+     11.088000000000001,
+     0
+    ],
+    [
+     11.108,
+     1
+    ]
+   ],
+   "estrella": "«the REAL hill only exists in the OLD versions» → la colina vuelve a armarse del frente al fondo → principio 2"
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "sabana",
+   "x": 98,
+   "z": 102,
+   "rumbo": 20,
+   "escala": 1.3,
+   "t0": 8.948,
+   "t1": 10.808,
+   "yk": [
+    [
+     8.948,
+     67
+    ],
+    [
+     9.648,
+     31
+    ],
+    [
+     9.818,
+     21
+    ]
+   ],
+   "mira": [
+    10.098,
+    10.808
+   ],
+   "ancla": "cae",
+   "vuelve": "el jugador: aquí CAE del cielo en la sabana («drops you»)"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 86.213,
+   "z": 112.74,
+   "y": 18,
+   "rumbo": 153.03022516048154,
+   "t0": 16.318,
+   "aparece": 16.318,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 79.778,
+   "z": 104.034,
+   "y": 17,
+   "rumbo": 208.51553714703897,
+   "t0": 16.418,
+   "aparece": 16.418,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 91.566,
+   "z": 110.915,
+   "y": 18,
+   "rumbo": 160.36536913944516,
+   "t0": 16.518,
+   "aparece": 16.518,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 86.338,
+   "z": 121.182,
+   "y": 16,
+   "rumbo": 206.7911522824531,
+   "t0": 16.618,
+   "aparece": 16.618,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 87.944,
+   "z": 107.93,
+   "y": 16,
+   "rumbo": 209.16996588718695,
+   "t0": 16.718,
+   "aparece": 16.718,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 80.441,
+   "z": 117.24,
+   "y": 16,
+   "rumbo": 186.3934587605235,
+   "t0": 16.818,
+   "aparece": 16.818,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 98.324,
+   "z": 111.875,
+   "y": 16,
+   "rumbo": 150.7124841431497,
+   "t0": 16.918,
+   "aparece": 16.918,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 95.033,
+   "z": 110.191,
+   "y": 17,
+   "rumbo": 153.65464275349876,
+   "t0": 17.018,
+   "aparece": 17.018,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 94.414,
+   "z": 114.327,
+   "y": 16,
+   "rumbo": 162.51611118908778,
+   "t0": 17.118,
+   "aparece": 17.118,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 84.406,
+   "z": 119.967,
+   "y": 16,
+   "rumbo": 173.33271874229857,
+   "t0": 17.218,
+   "aparece": 17.218,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 79.93,
+   "z": 113.565,
+   "y": 18,
+   "rumbo": 186.6929206318232,
+   "t0": 17.318,
+   "aparece": 17.318,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 82.618,
+   "z": 116.665,
+   "y": 17,
+   "rumbo": 207.9859975570527,
+   "t0": 17.418,
+   "aparece": 17.418,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 88.818,
+   "z": 114.424,
+   "y": 18,
+   "rumbo": 171.27186624035704,
+   "t0": 17.518,
+   "aparece": 17.518,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 78.182,
+   "z": 117.939,
+   "y": 17,
+   "rumbo": 158.43867055218664,
+   "t0": 17.618,
+   "aparece": 17.618,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 89.875,
+   "z": 120.33,
+   "y": 16,
+   "rumbo": 183.715928917107,
+   "t0": 17.718,
+   "aparece": 17.718,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 79.866,
+   "z": 121.651,
+   "y": 17,
+   "rumbo": 158.2379762657456,
+   "t0": 17.818,
+   "aparece": 17.818,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 99.083,
+   "z": 109.822,
+   "y": 16,
+   "rumbo": 155.19529569782267,
+   "t0": 17.918,
+   "aparece": 17.918,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 80.669,
+   "z": 102.041,
+   "y": 17,
+   "rumbo": 183.35758401275143,
+   "t0": 18.018,
+   "aparece": 18.018,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 98.92,
+   "z": 107.891,
+   "y": 17,
+   "rumbo": 191.75929030087485,
+   "t0": 18.118,
+   "aparece": 18.118,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 91.445,
+   "z": 117.264,
+   "y": 16,
+   "rumbo": 153.93581334647266,
+   "t0": 18.218,
+   "aparece": 18.218,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 90.986,
+   "z": 108.518,
+   "y": 18,
+   "rumbo": 177.0840266984048,
+   "t0": 18.318,
+   "aparece": 18.318,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 79.908,
+   "z": 106.507,
+   "y": 18,
+   "rumbo": 192.2306333014036,
+   "t0": 18.418,
+   "aparece": 18.418,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 87.929,
+   "z": 110.317,
+   "y": 18,
+   "rumbo": 195.85021501551134,
+   "t0": 18.518,
+   "aparece": 18.518,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 85.232,
+   "z": 106.013,
+   "y": 17,
+   "rumbo": 172.9800526446879,
+   "t0": 18.618,
+   "aparece": 18.618,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 82.695,
+   "z": 113.329,
+   "y": 18,
+   "rumbo": 203.23060011986436,
+   "t0": 18.718,
+   "aparece": 18.718,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 83.696,
+   "z": 105.135,
+   "y": 16,
+   "rumbo": 160.14479204856826,
+   "t0": 18.818,
+   "aparece": 18.818,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "humo",
+     "centro": [
+      98,
+      21,
+      102
+     ],
+     "radio": 1.6,
+     "alto": 1,
+     "t0": 9.798,
+     "dur": 0.15,
+     "n": 40,
+     "vida": 0.9,
+     "vel": 2.2,
+     "tam": 1.4,
+     "gris": 0.75
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#b4cff8",
+    "densidad": [
+     [
+      0,
+      0.002
+     ],
+     [
+      12.608,
+      0.002
+     ],
+     [
+      20.47,
+      0.0045
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "dia",
+   "nubesY": 40
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.48372,
+   "v": 0.48372,
+   "y": 8.14,
+   "dist": 48.828,
+   "incl": 26,
+   "giro": 12,
+   "fov": 35
+  },
+  {
+   "t": 1.378,
+   "u": 0.48372,
+   "v": 0.47559,
+   "y": 7.3262,
+   "dist": 45.573,
+   "incl": 30,
+   "giro": 18,
+   "fov": 35
+  },
+  {
+   "t": 3.858,
+   "u": 0.49186,
+   "v": 0.49186,
+   "y": 4.071,
+   "dist": 61.035,
+   "incl": 44,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 6.938,
+   "u": 0.5,
+   "v": 0.50814,
+   "y": 5.6986,
+   "dist": 63.477,
+   "incl": 36,
+   "giro": -4,
+   "fov": 35
+  },
+  {
+   "t": 9.098,
+   "u": 0.50407,
+   "v": 0.52441,
+   "y": 13.8366,
+   "dist": 30.111,
+   "incl": 14,
+   "giro": -14,
+   "fov": 35
+  },
+  {
+   "t": 9.948,
+   "u": 0.50814,
+   "v": 0.52441,
+   "y": 9.7676,
+   "dist": 12.207,
+   "incl": 10,
+   "giro": -20,
+   "fov": 35
+  },
+  {
+   "t": 10.498,
+   "u": 0.50814,
+   "v": 0.51628,
+   "y": 10.9883,
+   "dist": 23.6,
+   "incl": 14,
+   "giro": -28,
+   "fov": 35
+  },
+  {
+   "t": 11.408,
+   "u": 0.49186,
+   "v": 0.48372,
+   "y": 7.3262,
+   "dist": 52.083,
+   "incl": 26,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 12.598,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 50
+  },
+  {
+   "t": 14.818,
+   "u": 0.47892,
+   "v": 0.46178,
+   "y": 12.0897,
+   "dist": 31.331,
+   "incl": -7.552682935217668,
+   "giro": 23.061291890758312,
+   "fov": 42
+  },
+  {
+   "t": 15.918,
+   "u": 0.48372,
+   "v": 0.54069,
+   "y": 8.14,
+   "dist": 28.483,
+   "incl": 14,
+   "giro": 26,
+   "fov": 35
+  },
+  {
+   "t": 17.198,
+   "u": 0.47965,
+   "v": 0.54883,
+   "y": 8.14,
+   "dist": 23.6,
+   "incl": 13,
+   "giro": 10,
+   "fov": 35
+  },
+  {
+   "t": 18.758,
+   "u": 0.47559,
+   "v": 0.54883,
+   "y": 8.14,
+   "dist": 20.345,
+   "incl": 11,
+   "giro": -6,
+   "fov": 35
+  },
+  {
+   "t": 20.47,
+   "u": 0.47152,
+   "v": 0.52441,
+   "y": 9.3607,
+   "dist": 26.042,
+   "incl": 9,
+   "giro": -14,
+   "fov": 35
+  }
+ ]
+}

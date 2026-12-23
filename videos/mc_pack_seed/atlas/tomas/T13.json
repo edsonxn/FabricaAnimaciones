@@ -1,0 +1,344 @@
+{
+ "sol": [
+  -62,
+  58,
+  46
+ ],
+ "desenfoque": [
+  [
+   0,
+   3
+  ],
+  [
+   10.457999999999998,
+   3
+  ],
+  [
+   10.857999999999999,
+   6
+  ],
+  [
+   13.265,
+   2
+  ],
+  [
+   16.51,
+   1.5
+  ]
+ ],
+ "far": 4000,
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "modulos": [
+  "/videos/mc_pack_seed/atlas/capas_seed.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 16.51,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_pack_seed/atlas/voxel/T13_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T13.json",
+   "id": "zona",
+   "hondo": 30,
+   "estrella": "«a frozen CAVE full of ICE» → la cámara nace dentro de la cueva helada, entre carámbanos → principio 1",
+   "_horneados": [
+    [
+     4.638,
+     "los carámbanos crecen del techo"
+    ],
+    [
+     6.358,
+     "más hielo"
+    ],
+    [
+     9.328,
+     "témpano 1"
+    ],
+    [
+     9.628,
+     "témpano 2"
+    ],
+    [
+     9.927999999999999,
+     "témpano 3"
+    ]
+   ],
+   "sube0": -100
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "x": 46,
+   "z": 80,
+   "y": 12,
+   "rumbo": 160,
+   "t0": 7.158,
+   "aparece": 7.158,
+   "camina": [
+    [
+     7.6579999999999995,
+     46,
+     80
+    ],
+    [
+     9.478,
+     51.5,
+     71
+    ]
+   ],
+   "ancla": "cazador",
+   "vuelve": "«a hunter called Pavloh»: el cazador entra a la cueva"
+  },
+  {
+   "tipo": "lecho_mc",
+   "puntos": [
+    [
+     61.5,
+     15.5,
+     88.02,
+     10.858
+    ]
+   ],
+   "bloque": "emerald_ore",
+   "tam": 1.04,
+   "brillo": 1,
+   "t0": 10.858,
+   "ancla": "esmeralda",
+   "vuelve": "un bloque suelto encendido, como los de la hilera de T8, pero aquí es UNO y es la pista",
+   "estrella": "«a single EMERALD ORE» → en toda la escena solo hay un bloque verde, y se enciende → principio 1"
+  },
+  {
+   "tipo": "fila_mapas_mc",
+   "en": [
+    88,
+    1.5,
+    84
+   ],
+   "dir": [
+    0.55,
+    -1
+   ],
+   "n": 320,
+   "lado": 13,
+   "t0": 13.265,
+   "dur": 2.1,
+   "ancla": "fila",
+   "puntos": [
+    {
+     "t": 13.265,
+     "que": "kilómetros"
+    },
+    {
+     "t": 13.965,
+     "que": "kilómetros"
+    },
+    {
+     "t": 14.665,
+     "que": "kilómetros"
+    }
+   ],
+   "estrella": "«320 KILOMETERS from spawn» → 320 mapas, uno por kilómetro, tendidos en fila hasta perderse → principio 2"
+  },
+  {
+   "tipo": "particulas_mc",
+   "grupos": [
+    {
+     "clase": "brillo",
+     "centro": [
+      44,
+      20,
+      88
+     ],
+     "radio": 15,
+     "alto": 18,
+     "t0": 0,
+     "dur": 10.857999999999999,
+     "n": 170,
+     "color": [
+      0.75,
+      0.92,
+      1
+     ],
+     "tamK": 1.1
+    },
+    {
+     "clase": "brillo",
+     "centro": [
+      61.5,
+      15,
+      88.6
+     ],
+     "radio": 1,
+     "alto": 2,
+     "t0": 10.857999999999999,
+     "dur": 2,
+     "n": 60,
+     "color": [
+      0.3,
+      1,
+      0.5
+     ],
+     "tamK": 1.4
+    }
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#a9d4f2",
+    "densidad": [
+     [
+      0,
+      0.01
+     ],
+     [
+      10.857999999999999,
+      0.006
+     ],
+     [
+      13.265,
+      0.0022
+     ],
+     [
+      16.51,
+      0.0016
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "dia",
+   "nubesY": 60
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.37793,
+   "v": 0.62207,
+   "y": 11.5987,
+   "dist": 7.935,
+   "incl": -6,
+   "giro": -12,
+   "fov": 46
+  },
+  {
+   "t": 2.278,
+   "u": 0.37183,
+   "v": 0.60986,
+   "y": 10.9883,
+   "dist": 7.935,
+   "incl": -2,
+   "giro": 12,
+   "fov": 46
+  },
+  {
+   "t": 6.358,
+   "u": 0.39014,
+   "v": 0.58545,
+   "y": 10.378,
+   "dist": 9.155,
+   "incl": 1,
+   "giro": 26,
+   "fov": 44
+  },
+  {
+   "t": 7.358,
+   "u": 0.39624,
+   "v": 0.58545,
+   "y": 8.8521,
+   "dist": 7.935,
+   "incl": 5,
+   "giro": 4,
+   "fov": 42
+  },
+  {
+   "t": 8.738,
+   "u": 0.42676,
+   "v": 0.52441,
+   "y": 9.1573,
+   "dist": 10.986,
+   "incl": 5,
+   "giro": -14,
+   "fov": 42
+  },
+  {
+   "t": 10.098,
+   "u": 0.58545,
+   "v": 0.40234,
+   "y": 14.6504,
+   "dist": 46.387,
+   "incl": 10,
+   "giro": -26,
+   "fov": 38
+  },
+  {
+   "t": 11.008,
+   "u": 0.48169,
+   "v": 0.64648,
+   "y": 9.4624,
+   "dist": 9.155,
+   "incl": 5,
+   "giro": 8,
+   "fov": 35
+  },
+  {
+   "t": 12.258,
+   "u": 0.48474,
+   "v": 0.64648,
+   "y": 9.4624,
+   "dist": 6.409,
+   "incl": 3,
+   "giro": -4,
+   "fov": 35
+  },
+  {
+   "t": 13.765,
+   "u": 0.65869,
+   "v": 0.53662,
+   "y": 3.6641,
+   "dist": 73.242,
+   "incl": 24,
+   "giro": -20,
+   "fov": 35
+  },
+  {
+   "t": 14.515,
+   "u": 0.78076,
+   "v": 0.29248,
+   "y": 3.6641,
+   "dist": 158.691,
+   "incl": 15,
+   "giro": -26,
+   "fov": 35
+  },
+  {
+   "t": 16.51,
+   "u": 0.8418,
+   "v": 0.17041,
+   "y": 4.8848,
+   "dist": 201.416,
+   "incl": 12,
+   "giro": -28,
+   "fov": 35
+  }
+ ]
+}

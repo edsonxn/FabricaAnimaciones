@@ -24,6 +24,8 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 - Retomar: «continúa el video mc_pack_seed».
 
 ## En curso (checkpoint)
+- ◐ 23-dic 15:00 · CLIPS: 86/86 en `medios/`, en 3 rondas de revisión con revisor aparte (§R71). Vetados: los canales que EXPLICAN la cacería (SalC1/Minecraft@Home, AntVenom, TheAetherGamer, FixLab, Pawin Vechanon «I am Wynn», toBlue49…), más palabras como found/how the. Los clips que quedan bajo una toma Atlas no se rehacen (no se ven). Quedan 2 por rehacer: scene-079 (explorador de Windows + marca de Xisuma) y scene-086 (controles táctiles de Pojav). YouTube dio «not a bot»: un solo reintento a los 40 min (`_bajar6.log`) con PIAwjXmo0yM (longplay de Beta ya revisado). Si vuelve a fallar, esperar más; no insistir.
+- Atlas: Gavilán (`mc-atlas-semillas`) dirigió las 15 tomas con chequeo 0 ERROR (385,4 s = 52 %); espera GPU detrás de cod_easter_eggs.
 - ◐ 23-dic tarde · clips: `plan_frases.py` → `busquedas.json` (86 beats) → `bajar` + `medios` en turno (`_bajar.log`); luego `fx hoja` con FAB_SIN_ATLAS=1 (`_hoja.log`). Al terminar: MIRAR las hojas de medios (§R71: caras, texto, otro juego → `--rehacer`) y la de FX.
 - El disco E: ya NO es problema: la sesión de recuperación copió todo a C: y lo comprobó (0 dañados); ya no hay junctions (`dir /AL` vacío).
 - ◐ Atlas (Gavilán, 23-dic 14:05): las 15 tomas DIRIGIDAS y horneadas, `chequeo` y `repetidos` en 0 ERROR (`atlas/revisa.py`); NINGUNA vista todavía en cuadros ni renderizada. Los cuadros sueltos (`atlas/cuadros.py` + `cuadros.json`) esperan turno de GPU → `previews/atlas/<T>_hojaN.jpg`. Sigue: mirar hojas (T1 primero) → revisor aparte → «revisión pre-render ✔ Tn» → render → `atlas/tomas/_lista.json`.

@@ -1,6 +1,6 @@
 {
  "de": 0,
- "a": 12.0,
+ "a": 10.7,
  "ancho": 1920,
  "alto": 1080,
  "modulos": [
@@ -12,7 +12,7 @@
    "u": 0.53,
    "v": 0.4925,
    "y": 1.0,
-   "dist": 16,
+   "dist": 14.08,
    "incl": 18,
    "giro": -118,
    "fov": 38
@@ -22,7 +22,7 @@
    "u": 0.556,
    "v": 0.491,
    "y": 1.0,
-   "dist": 9.0,
+   "dist": 8.0,
    "incl": 15,
    "giro": 100,
    "fov": 36
@@ -39,20 +39,20 @@
   },
   {
    "t": 9.0,
-   "u": 0.553,
-   "v": 0.47301,
-   "y": 0.35,
-   "dist": 4.6,
+   "u": 0.569,
+   "v": 0.48501,
+   "y": 0.5,
+   "dist": 5.4,
    "incl": 16,
    "giro": 150,
    "fov": 34
   },
   {
    "t": 12.0,
-   "u": 0.552,
-   "v": 0.47001,
-   "y": 0.3,
-   "dist": 5.8,
+   "u": 0.57,
+   "v": 0.48201,
+   "y": 0.45,
+   "dist": 5.6,
    "incl": 18,
    "giro": 172,
    "fov": 34
@@ -64,21 +64,101 @@
    "dia": true,
    "zonas": {
     "der": {
-     "color": "#0b2347",
-     "color2": "rgba(200,16,46,.07)"
+     "color": "#12418c",
+     "color2": "rgba(255,255,255,.05)"
     },
     "izq": {
-     "color": "#004c54",
-     "color2": "rgba(165,172,175,.06)"
+     "color": "#00616a",
+     "color2": "rgba(255,255,255,.05)"
     }
    },
    "publico": {
-    "densidad": 0.93
+    "densidad": 0.94,
+    "vivo": true,
+    "flashes": false,
+    "euforia": [
+     [
+      0,
+      0.1
+     ],
+     [
+      12.0,
+      0.1
+     ]
+    ]
+   },
+   "tarde": true,
+   "pisoVivo": {
+    "x": [
+     -14,
+     18
+    ],
+    "z": [
+     -16,
+     16
+    ]
+   },
+   "pasto": [
+    "#3a7a30",
+    "#4c9140"
+   ],
+   "pastoFuera": "#356a2c",
+   "solColor": "#ffd09a",
+   "solK": 7.0,
+   "cieloColor": "#b9cdf6",
+   "sueloColor": "#8a7a4a",
+   "rellenoK": 0.95,
+   "entornoK": 0.75,
+   "niebla": {
+    "color": "#f2d9bd",
+    "densidad": 0.0008
+   },
+   "solDirRayos": [
+    62.0,
+    52.0,
+    -70.0
+   ],
+   "rayosK": 0.022,
+   "flareK": 0.9,
+   "lucesExtra": [
+    [
+     -60,
+     34,
+     30,
+     0.95,
+     "#cfdcff"
+    ]
+   ],
+   "capasPasto": {
+    "n": 22,
+    "alto": 0.1,
+    "dens": 40,
+    "lejos": 44
+   },
+   "briznas": {
+    "n": 301000,
+    "x": [
+     -16,
+     19
+    ],
+    "z": [
+     -20,
+     20
+    ]
+   },
+   "polvoAire": false,
+   "camaraViva": {
+    "mano": 0.5,
+    "golpes": [
+     [
+      6.33,
+      0.9
+     ]
+    ]
    }
   },
   {
    "tipo": "jugadores_nfl",
-   "modelo": "/videos/nfl_philly_special/atlas/modelos/jugador_22654.glb",
    "equipos": {
     "PHI": {
      "camiseta": "#004c54",
@@ -117,7 +197,7 @@
     {
      "id": "ol0",
      "eq": "NE",
-     "num": 77,
+     "num": 71,
      "nombre": "",
      "pos": "OL",
      "ruta": [
@@ -167,7 +247,7 @@
     {
      "id": "ol1",
      "eq": "NE",
-     "num": 62,
+     "num": 69,
      "nombre": "",
      "pos": "OL",
      "ruta": [
@@ -267,7 +347,7 @@
     {
      "id": "ol3",
      "eq": "NE",
-     "num": 71,
+     "num": 62,
      "nombre": "",
      "pos": "OL",
      "ruta": [
@@ -317,7 +397,7 @@
     {
      "id": "ol4",
      "eq": "NE",
-     "num": 61,
+     "num": 77,
      "nombre": "",
      "pos": "OL",
      "ruta": [
@@ -367,7 +447,7 @@
     {
      "id": "el0",
      "eq": "PHI",
-     "num": 91,
+     "num": 56,
      "nombre": "",
      "pos": "DL",
      "ruta": [
@@ -420,7 +500,7 @@
     {
      "id": "el2",
      "eq": "PHI",
-     "num": 96,
+     "num": 91,
      "nombre": "",
      "pos": "DL",
      "ruta": [
@@ -473,7 +553,7 @@
     {
      "id": "el3",
      "eq": "PHI",
-     "num": 99,
+     "num": 96,
      "nombre": "",
      "pos": "DL",
      "ruta": [
@@ -597,8 +677,8 @@
       [
        4.0,
        [
-        5.0,
-        -2.2
+        7.6,
+        -1.9
        ]
       ]
      ],
@@ -633,14 +713,14 @@
        -1.0
       ],
       [
-       4.3,
-       7.0,
+       4.2,
+       5.3,
        -0.1
       ],
       [
        12.7,
-       7.4,
-       0.2
+       4.9,
+       0.5
       ]
      ],
      "poses": [
@@ -687,8 +767,8 @@
       [
        5.1,
        [
-        5.0,
-        -2.2
+        7.6,
+        -1.9
        ]
       ]
      ],
@@ -748,7 +828,7 @@
     {
      "id": "lb",
      "eq": "PHI",
-     "num": 50,
+     "num": 53,
      "nombre": "",
      "pos": "LB",
      "ruta": [
@@ -830,16 +910,16 @@
      "t1": 5.1,
      "de": "qb",
      "cae": [
-      5.0,
-      -2.2
+      7.6,
+      -1.9
      ]
     },
     {
      "t0": 5.1,
      "t1": 99,
      "suelo": [
-      5.0,
-      -2.2
+      7.6,
+      -1.9
      ]
     }
    ],
@@ -860,11 +940,29 @@
      12.0,
      5.6
     ]
-   ]
+   ],
+   "pieza": "busto",
+   "casco": "/videos/nfl_philly_special/atlas/modelos/casco_13688.glb",
+   "balonNFL": true,
+   "estela": false,
+   "anillos": false,
+   "ondas": [],
+   "pintura": []
   },
   {
    "tipo": "holo_nfl",
    "items": [
+    {
+     "tipo": "etiqueta",
+     "sigue": "bg",
+     "titulo": "BRANDON GRAHAM",
+     "sub": "#55 · DE",
+     "t0": 1.0,
+     "t1": 5.2,
+     "color": "#5fe3ff",
+     "alto": 0.112,
+     "fs": 46
+    },
     {
      "tipo": "chispas",
      "x": 6.2,
@@ -879,8 +977,8 @@
     },
     {
      "tipo": "chispas",
-     "x": 5.0,
-     "z": -2.2,
+     "x": 7.6,
+     "z": -1.9,
      "y": 0.1,
      "t0": 8.033333333333335,
      "n": 120,
@@ -888,6 +986,16 @@
      "semilla": 6,
      "pasto": true,
      "tam": 0.045
+    },
+    {
+     "tipo": "hilo",
+     "de": 1.0,
+     "a": 1.4,
+     "color": "#ffc24a",
+     "t0": 0,
+     "t1": 1.51,
+     "sale": 0.3,
+     "cola": 0.75
     }
    ],
    "fotos": "/videos/nfl_philly_special/atlas/fotos/"
@@ -895,42 +1003,44 @@
  ],
  "anclas": {},
  "sol": [
-  -56.0,
-  46.0,
-  40.0
+  62.0,
+  52.0,
+  -70.0
  ],
  "fondo": "#04060a",
  "far": 900,
  "near": 0.05,
  "ambientacion": {
-  "ao": 0.8,
-  "bruma": 0.05,
-  "brumaColor": "#c9d5df",
+  "ao": 0.75,
+  "aoRadio": 0.8,
+  "bruma": 0,
   "tinte": [
    1.03,
    1.0,
-   0.96
+   0.965
   ],
   "sat": [
    [
     0,
-    1.1
+    1.16
    ],
    [
     5.333333333333335,
-    1.1
+    1.16
    ],
    [
     6.333333333333335,
-    0.95
+    1.002
    ],
    [
     12.0,
-    1.0
+    1.055
    ]
   ],
-  "contraste": 1.16,
-  "vineta": 0.22
+  "contraste": 1.14,
+  "vineta": 0.22,
+  "sol": 1.0,
+  "solTinte": 0
  },
  "desenfoque": [
   [
@@ -950,9 +1060,22 @@
    5.0
   ]
  ],
- "focoRango": 0.14,
+ "focoRango": 0.16,
  "sombra": {
-  "min": 6
+  "min": 8,
+  "lejos": 60
  },
- "bloom": 0.6
+ "bloom": 0.45,
+ "bloomRadio": 34,
+ "bloomUmbral": 0.86,
+ "tonemap": true,
+ "dofSano": true,
+ "brumaCielo": false,
+ "topeBrillo": 1.4,
+ "dofMip": true,
+ "obturador": {
+  "n": 16,
+  "angulo": 0.5,
+  "sol": 0.014
+ }
 }

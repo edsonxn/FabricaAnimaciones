@@ -41,38 +41,39 @@ def br14():
     DUR = 12.0
     LOS, d, SN = 0.0, -1, 1.0                               # NE ataca hacia −x (como en la T5)
     C = SN + 2.7                                            # el golpe (t de la jugada)
-    js = T2.linea_of("NE", LOS, d, SN, [77, 62, 60, 71, 61], pase=True, prefijo="o")
-    js += [j for j in T2.linea_de("PHI", LOS, d, SN, [91, 98, 96, 99], prefijo="e") if j["num"] != 98]   # el hueco de Graham
+    js = T2.linea_of("NE", LOS, d, SN, [71, 69, 60, 62, 77], pase=True, prefijo="o")
+    js += [j for j in T2.linea_de("PHI", LOS, d, SN, [56, 98, 91, 96], prefijo="e") if j["num"] != 98]   # el hueco de Graham
     js += [jugador("qb", "NE", 12, "Brady", "QB",
                    [[0, LOS + 4.8, 0], [SN, LOS + 4.8, 0], [SN + 1.2, LOS + 6.6, .2], [C, LOS + 6.5, .1], [C + .7, LOS + 6.9, .9], [C + 9, LOS + 7.1, 1.0]],
                    poses=[[-9, "escopeta"], [SN, "recibe", {"dur": .3}], [SN + .5, "corre"], [SN + 1.4, "lanza", {"dur": 2.6}], [C + .08, "erguido"]],
-                   mira=[[-9, -90], [C + .3, [LOS + 5.0, -2.2]]], piel="#e0b896", alto=1.03),
+                   mira=[[-9, -90], [C + .3, [LOS + 7.6, -1.9]]], piel="#e0b896", alto=1.03),
            jugador("bg", "PHI", 55, "Graham", "DL",
-                   [[0, LOS - 1.0, -1.7], [SN, LOS - 1.0, -1.7], [SN + 1.2, LOS + 2.6, -2.5], [C - .2, LOS + 5.6, -1.0], [C + .6, LOS + 7.0, -.1], [C + 9, LOS + 7.4, .2]],
+                   [[0, LOS - 1.0, -1.7], [SN, LOS - 1.0, -1.7], [SN + 1.2, LOS + 2.6, -2.5], [C - .2, LOS + 5.6, -1.0], [C + .5, LOS + 5.3, -.1], [C + 9, LOS + 4.9, .5]],
                    poses=[[-9, "stance3"], [SN, "corre"], [C - .35, "apunta", {"dur": .4}], [C + .5, "corre"], [C + 1.4, "erguido"]],
-                   mira=[[-9, 90], [SN, None], [C - .6, [LOS + 6.5, .1]], [C + 1.4, [LOS + 5.0, -2.2]]], piel="#4a2e1e", talla="linea")]
+                   mira=[[-9, 90], [SN, None], [C - .6, [LOS + 6.5, .1]], [C + 1.4, [LOS + 7.6, -1.9]]], piel="#4a2e1e", talla="linea")]
     js += [T2.corredor("rb", "NE", 28, "", "RB", [[0, LOS + 4.8, -1.8], [SN + 1.0, LOS + 4.0, -3.4], [SN + 9, LOS + 3.6, -3.8]], SN, pose0="escopeta", piel="#4a2e1e", mira0=-90),
-           T2.corredor("lb", "PHI", 50, "", "LB", [[0, LOS - 4.5, 2.0], [SN + 1.5, LOS - 2.5, 1.0], [SN + 9, LOS - 1.5, .5]], SN, pose0="listo", piel="#e0b896", mira0=90)]
+           T2.corredor("lb", "PHI", 53, "", "LB", [[0, LOS - 4.5, 2.0], [SN + 1.5, LOS - 2.5, 1.0], [SN + 9, LOS - 1.5, .5]], SN, pose0="listo", piel="#e0b896", mira0=90)]
     balon = [dict(t0=-9, t1=SN, de="ol2", mano="dos"),
              dict(t0=SN, t1=SN + .4, de="ol2", a="qb", alto=.35, espiral=True, manoDe="dos", manoA="dos"),
              dict(t0=SN + .4, t1=SN + 1.4, de="qb", mano="dos"),
              dict(t0=SN + 1.4, t1=C, de="qb", mano="R"),
-             dict(t0=C, t1=C + 1.4, de="qb", cae=[LOS + 5.0, -2.2]),            # se lo arranca: cae, rebota y queda suelto
-             dict(t0=C + 1.4, t1=99, suelo=[LOS + 5.0, -2.2])]
+             dict(t0=C, t1=C + 1.4, de="qb", cae=[LOS + 7.6, -1.9]),            # se lo arranca: cae, rebota y queda suelto
+             dict(t0=C + 1.4, t1=99, suelo=[LOS + 7.6, -1.9])]
     # RELOJ: normal hasta que Brady arma → CÁMARA LENTA en el golpe (≈ ¼) → el balón rueda y queda suelto
     reloj = [[0, 0], [3.0, SN + 1.9], [8.0, SN + 3.1], [DUR, SN + 4.6]]
     tg = 3.0 + (C - SN - 1.9) / 1.2 * 5.0                                       # el golpe en segundos de la toma (≈ 6,3)
     T = Toma("br14_stripsack", 0, DUR)
     T.capa(TM.estadio_dia())
     T2.cap_jug(T, js, balon, reloj, dict(TM.EQ))
-    T.capa(dict(tipo="holo_nfl", items=[dict(tipo="chispas", x=LOS + 6.2, z=-.5, y=.25, t0=tg, n=220, color="#5f8f3a", semilla=3, pasto=True, tam=.06),
-                                        dict(tipo="chispas", x=LOS + 5.0, z=-2.2, y=.1, t0=tg + 1.7, n=120, color="#6b4a2a", semilla=6, pasto=True, tam=.045)]))
+    T.capa(dict(tipo="holo_nfl", items=[dict(tipo="etiqueta", sigue="bg", titulo="BRANDON GRAHAM", sub="#55 · DE", t0=1.0, t1=5.2, color="#5fe3ff", alto=.1),
+                                        dict(tipo="chispas", x=LOS + 6.2, z=-.5, y=.25, t0=tg, n=220, color="#5f8f3a", semilla=3, pasto=True, tam=.06),
+                                        dict(tipo="chispas", x=LOS + 7.6, z=-1.9, y=.1, t0=tg + 1.7, n=120, color="#6b4a2a", semilla=6, pasto=True, tam=.045)]))
     TM.luz_dia(T, sat=[[0, 1.1], [tg - 1.0, 1.1], [tg, .95], [DUR, 1.0]], desenfoque=[[0, 3.0], [tg - 1.5, 3.0], [tg, 6.5], [DUR, 5.0]])
     T.cam(0, x=LOS + 3.0, z=-.5, y=1.0, dist=16, incl=18, giro=-118, fov=38)    # desde el lado de la defensa: el pocket entero
     T.cam(4.0, x=LOS + 5.6, z=-.6, y=1.0, dist=9.0, incl=15, giro=100, fov=36)     # del lado +z: Brady de frente-perfil, Graham llega por su derecha
     T.cam(tg, x=LOS + 6.1, z=-.4, y=1.0, dist=5.8, incl=13, giro=122, fov=34)      # el golpe, de cerca y bajo
-    T.cam(9.0, x=LOS + 5.3, z=-1.8, y=.35, dist=4.6, incl=16, giro=150, fov=34)   # el balón suelto en el pasto
-    T.cam(DUR, x=LOS + 5.2, z=-2.0, y=.3, dist=5.8, incl=18, giro=172, fov=34)
+    T.cam(9.0, x=LOS + 6.9, z=-1.0, y=.5, dist=5.4, incl=16, giro=150, fov=34)   # el balón suelto en el pasto
+    T.cam(DUR, x=LOS + 7.0, z=-1.2, y=.45, dist=5.6, incl=18, giro=172, fov=34)
     return T.guarda(os.path.join(OUT, "br14_stripsack.json"))
 
 

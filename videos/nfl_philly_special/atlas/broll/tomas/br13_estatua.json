@@ -1,6 +1,6 @@
 {
  "de": 0,
- "a": 14.0,
+ "a": 13.0,
  "ancho": 1920,
  "alto": 1080,
  "modulos": [
@@ -56,7 +56,18 @@
     "densidad": 0.93
    },
    "exterior": true,
-   "solDir": ".31, .46, .83"
+   "solDir": ".31, .46, .83",
+   "atardecer": true,
+   "solColor": "#ffc98a",
+   "solK": 6.0,
+   "cieloColor": "#b9cdf6",
+   "sueloColor": "#8a7a5a",
+   "rellenoK": 0.9,
+   "entornoK": 0.8,
+   "niebla": {
+    "color": "#f0cfa6",
+    "densidad": 0.0022
+   }
   },
   {
    "tipo": "utileria_nfl",
@@ -76,8 +87,6 @@
   },
   {
    "tipo": "jugadores_nfl",
-   "fichas": false,
-   "modelo": "/videos/nfl_philly_special/atlas/modelos/jugador_22654.glb",
    "equipos": {
     "PHI": {
      "camiseta": "#004c54",
@@ -110,6 +119,15 @@
      "tacos": "#0e0e0e",
      "acento": "#0b2347",
      "pantalonFranja": "#ffffff"
+    },
+    "PHI_COACH": {
+     "camiseta": "#004c54",
+     "numero": "#004c54",
+     "pantalon": "#1c1f22",
+     "gorra": "#004c54",
+     "medias": "#1c1f22",
+     "guantes": "#c79a7a",
+     "tacos": "#111111"
     }
    },
    "jugadores": [
@@ -122,75 +140,71 @@
      "ruta": [
       [
        0,
-       -0.4,
+       -0.54,
        0
       ],
       [
        99,
-       -0.4,
+       -0.54,
        0
       ]
      ],
      "poses": [
       [
        -99,
-       "cascoMano"
+       "erguido"
       ]
      ],
      "mira": [
       [
        -99,
        [
-        0.4,
-        0.05
+        0.35,
+        -1.3
        ]
       ]
      ],
      "y": 1.1,
      "alto": 1.12,
      "bronce": true,
-     "sinCasco": true,
-     "cascoMano": true,
      "piel": "#c9967e"
     },
     {
      "id": "doug",
-     "eq": "PHI",
+     "eq": "PHI_COACH",
      "num": 0,
      "nombre": "",
      "pos": "COACH",
      "ruta": [
       [
        0,
-       0.42,
+       0.56,
        0
       ],
       [
        99,
-       0.42,
+       0.56,
        0
       ]
      ],
      "poses": [
       [
        -99,
-       "platica"
+       "erguido"
       ]
      ],
      "mira": [
       [
        -99,
        [
-        -0.4,
-        -0.05
+        -0.35,
+        -1.3
        ]
       ]
      ],
      "y": 1.1,
      "alto": 1.08,
      "bronce": true,
-     "sinCasco": true,
-     "gorraBronce": true,
      "piel": "#c9967e"
     }
    ],
@@ -204,35 +218,53 @@
      99,
      0
     ]
-   ]
+   ],
+   "pieza": "busto",
+   "casco": "/videos/nfl_philly_special/atlas/modelos/casco_13688.glb",
+   "estela": false,
+   "anillos": false
   }
  ],
  "anclas": {},
  "sol": [
-  15.0,
-  22.0,
-  40.0
+  -26.0,
+  20.0,
+  -22.0
  ],
  "fondo": "#04060a",
  "far": 900,
  "near": 0.05,
  "ambientacion": {
-  "ao": 0.8,
-  "bruma": 0.05,
-  "brumaColor": "#c9d5df",
+  "ao": 0.75,
+  "aoRadio": 0.8,
+  "bruma": 0,
   "tinte": [
    1.03,
    1.0,
-   0.96
+   0.965
   ],
-  "sat": 1.05,
-  "contraste": 1.16,
-  "vineta": 0.22
+  "sat": 1.14,
+  "contraste": 1.12,
+  "vineta": 0.22,
+  "sol": 1.0,
+  "solTinte": 0
  },
- "desenfoque": 4.0,
+ "desenfoque": 8.0,
  "focoRango": 0.14,
  "sombra": {
   "min": 6
  },
- "bloom": 0.6
+ "bloom": 0.45,
+ "brumaCielo": false,
+ "bloomRadio": 34,
+ "bloomUmbral": 0.86,
+ "dofMip": true,
+ "obturador": {
+  "n": 8,
+  "angulo": 0.5,
+  "sol": 0.014
+ },
+ "tonemap": true,
+ "topeBrillo": 1.4,
+ "dofSano": true
 }

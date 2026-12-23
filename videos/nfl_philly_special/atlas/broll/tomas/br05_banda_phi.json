@@ -1,6 +1,6 @@
 {
  "de": 0,
- "a": 28.0,
+ "a": 26.8,
  "ancho": 1920,
  "alto": 1080,
  "modulos": [
@@ -9,32 +9,32 @@
  "camara": [
   {
    "t": 0,
-   "u": 0.475,
+   "u": 0.478,
    "v": 0.02774,
-   "y": 1.3,
-   "dist": 9.5,
+   "y": 1.15,
+   "dist": 9.0,
    "incl": 6,
-   "giro": 130,
+   "giro": 48,
    "fov": 34
   },
   {
    "t": 14,
-   "u": 0.48,
+   "u": 0.478,
    "v": 0.02774,
-   "y": 1.3,
-   "dist": 11.5,
-   "incl": 8,
-   "giro": 92.5,
+   "y": 1.15,
+   "dist": 7.6,
+   "incl": 5,
+   "giro": 1.0,
    "fov": 34
   },
   {
    "t": 28,
-   "u": 0.485,
+   "u": 0.482,
    "v": 0.02774,
-   "y": 1.3,
-   "dist": 10.5,
+   "y": 1.15,
+   "dist": 8.8,
    "incl": 7,
-   "giro": 55,
+   "giro": -46,
    "fov": 34
   }
  ],
@@ -44,21 +44,96 @@
    "dia": true,
    "zonas": {
     "der": {
-     "color": "#0b2347",
-     "color2": "rgba(200,16,46,.07)"
+     "color": "#12418c",
+     "color2": "rgba(255,255,255,.05)"
     },
     "izq": {
-     "color": "#004c54",
-     "color2": "rgba(165,172,175,.06)"
+     "color": "#00616a",
+     "color2": "rgba(255,255,255,.05)"
     }
    },
    "publico": {
-    "densidad": 0.93
+    "densidad": 0.94,
+    "vivo": true,
+    "flashes": false,
+    "euforia": [
+     [
+      0,
+      0.1
+     ],
+     [
+      28.0,
+      0.1
+     ]
+    ]
+   },
+   "tarde": true,
+   "pisoVivo": {
+    "x": [
+     -14,
+     10
+    ],
+    "z": [
+     -38,
+     -18
+    ]
+   },
+   "pasto": [
+    "#3a7a30",
+    "#4c9140"
+   ],
+   "pastoFuera": "#356a2c",
+   "solColor": "#ffd09a",
+   "solK": 7.0,
+   "cieloColor": "#b9cdf6",
+   "sueloColor": "#8a7a4a",
+   "rellenoK": 0.95,
+   "entornoK": 0.75,
+   "niebla": {
+    "color": "#f2d9bd",
+    "densidad": 0.0008
+   },
+   "solDirRayos": [
+    62.0,
+    52.0,
+    -70.0
+   ],
+   "rayosK": 0.022,
+   "flareK": 0.9,
+   "lucesExtra": [
+    [
+     -60,
+     34,
+     30,
+     0.95,
+     "#cfdcff"
+    ]
+   ],
+   "capasPasto": {
+    "n": 22,
+    "alto": 0.1,
+    "dens": 40,
+    "lejos": 44
+   },
+   "briznas": {
+    "n": 200000,
+    "x": [
+     -16,
+     14
+    ],
+    "z": [
+     -27.4,
+     -10
+    ]
+   },
+   "polvoAire": false,
+   "camaraViva": {
+    "mano": 0.5,
+    "golpes": []
    }
   },
   {
    "tipo": "jugadores_nfl",
-   "modelo": "/videos/nfl_philly_special/atlas/modelos/jugador_22654.glb",
    "equipos": {
     "PHI": {
      "camiseta": "#004c54",
@@ -186,7 +261,7 @@
      "ruta": [
       [
        0,
-       -6.6,
+       -5.6,
        -31.5
       ]
      ],
@@ -213,8 +288,8 @@
      "ruta": [
       [
        0,
-       -3.2,
-       -32.3
+       -3.7,
+       -31.5
       ]
      ],
      "poses": [
@@ -233,35 +308,74 @@
      "procedural": true
     }
    ],
-   "balon": []
+   "balon": [],
+   "pieza": "busto",
+   "casco": "/videos/nfl_philly_special/atlas/modelos/casco_13688.glb",
+   "balonNFL": true,
+   "estela": false,
+   "anillos": false,
+   "ondas": [],
+   "pintura": []
+  },
+  {
+   "tipo": "holo_nfl",
+   "fotos": "/videos/nfl_philly_special/atlas/fotos/",
+   "items": [
+    {
+     "tipo": "etiqueta",
+     "sigue": "coach",
+     "titulo": "DOUG PEDERSON",
+     "sub": "HEAD COACH",
+     "t0": -1,
+     "t1": 40,
+     "color": "#5fe3ff",
+     "alto": 0.112,
+     "fs": 46
+    }
+   ]
   }
  ],
  "anclas": {},
  "sol": [
-  -56.0,
-  46.0,
-  40.0
+  62.0,
+  52.0,
+  -70.0
  ],
  "fondo": "#04060a",
  "far": 900,
  "near": 0.05,
  "ambientacion": {
-  "ao": 0.8,
-  "bruma": 0.05,
-  "brumaColor": "#c9d5df",
+  "ao": 0.75,
+  "aoRadio": 0.8,
+  "bruma": 0,
   "tinte": [
    1.03,
    1.0,
-   0.96
+   0.965
   ],
-  "sat": 1.0,
-  "contraste": 1.16,
-  "vineta": 0.22
+  "sat": 1.055,
+  "contraste": 1.14,
+  "vineta": 0.22,
+  "sol": 1.0,
+  "solTinte": 0
  },
  "desenfoque": 6.0,
- "focoRango": 0.14,
+ "focoRango": 0.16,
  "sombra": {
-  "min": 6
+  "min": 8,
+  "lejos": 60
  },
- "bloom": 0.6
+ "bloom": 0.45,
+ "bloomRadio": 34,
+ "bloomUmbral": 0.86,
+ "tonemap": true,
+ "dofSano": true,
+ "brumaCielo": false,
+ "topeBrillo": 1.4,
+ "dofMip": true,
+ "obturador": {
+  "n": 8,
+  "angulo": 0.5,
+  "sol": 0.014
+ }
 }

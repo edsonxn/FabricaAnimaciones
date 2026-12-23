@@ -1,0 +1,797 @@
+{
+ "de": 0,
+ "a": 16.0,
+ "ancho": 1920,
+ "alto": 1080,
+ "modulos": [
+  "/nucleo/atlas3d/nfl/nfl.js"
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.918,
+   "v": 0.5,
+   "y": 1.0,
+   "dist": 11.5,
+   "incl": 27,
+   "giro": 292,
+   "fov": 36
+  },
+  {
+   "t": 5.0,
+   "u": 0.924,
+   "v": 0.5,
+   "y": 1.05,
+   "dist": 9.0,
+   "incl": 24,
+   "giro": 276,
+   "fov": 36
+  },
+  {
+   "t": 9.0,
+   "u": 0.922,
+   "v": 0.506,
+   "y": 1.05,
+   "dist": 9.0,
+   "incl": 24,
+   "giro": 262,
+   "fov": 36
+  },
+  {
+   "t": 11.0,
+   "u": 0.924,
+   "v": 0.51799,
+   "y": 1.1,
+   "dist": 7.6,
+   "incl": 22,
+   "giro": 244,
+   "fov": 36
+  },
+  {
+   "t": 16,
+   "u": 0.924,
+   "v": 0.51499,
+   "y": 1.1,
+   "dist": 7.0,
+   "incl": 20,
+   "giro": 236,
+   "fov": 36
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "estadio_nfl",
+   "dia": true,
+   "zonas": {
+    "der": {
+     "color": "#12418c",
+     "color2": "rgba(255,255,255,.05)"
+    },
+    "izq": {
+     "color": "#00616a",
+     "color2": "rgba(255,255,255,.05)"
+    }
+   },
+   "publico": {
+    "densidad": 0.94,
+    "vivo": true,
+    "flashes": false,
+    "euforia": [
+     [
+      0,
+      0.1
+     ],
+     [
+      28.0,
+      0.1
+     ]
+    ]
+   },
+   "tarde": true,
+   "pisoVivo": {
+    "x": [
+     30,
+     58
+    ],
+    "z": [
+     -14,
+     14
+    ]
+   },
+   "pasto": [
+    "#3a7a30",
+    "#4c9140"
+   ],
+   "pastoFuera": "#356a2c",
+   "solColor": "#ffd09a",
+   "solK": 7.0,
+   "cieloColor": "#b9cdf6",
+   "sueloColor": "#8a7a4a",
+   "rellenoK": 0.95,
+   "entornoK": 0.75,
+   "niebla": {
+    "color": "#f2d9bd",
+    "densidad": 0.0008
+   },
+   "solDirRayos": [
+    62.0,
+    52.0,
+    -70.0
+   ],
+   "rayosK": 0.022,
+   "flareK": 0.9,
+   "lucesExtra": [
+    [
+     -60,
+     34,
+     30,
+     0.95,
+     "#cfdcff"
+    ]
+   ],
+   "capasPasto": {
+    "n": 22,
+    "alto": 0.1,
+    "dens": 40,
+    "lejos": 44
+   },
+   "briznas": {
+    "n": 239940,
+    "x": [
+     28,
+     59
+    ],
+    "z": [
+     -18,
+     18
+    ]
+   },
+   "polvoAire": false,
+   "camaraViva": {
+    "mano": 0.5,
+    "golpes": []
+   }
+  },
+  {
+   "tipo": "jugadores_nfl",
+   "equipos": {
+    "PHI": {
+     "camiseta": "#004c54",
+     "numero": "#ffffff",
+     "contorno": "#0c0c0c",
+     "franjaManga": "#a5acaf",
+     "pantalon": "#eef0ee",
+     "casco": "#004c54",
+     "cascoMetal": 0.45,
+     "mascara": "#161616",
+     "medias": "#004c54",
+     "guantes": "#101010",
+     "tacos": "#0e0e0e",
+     "acento": "#a5acaf",
+     "pantalonFranja": "#004c54",
+     "camisetaK": 1.55
+    },
+    "NE": {
+     "camiseta": "#f4f5f2",
+     "numero": "#0b2347",
+     "contorno": "#c8102e",
+     "franjaManga": "#0b2347",
+     "pantalon": "#0b2347",
+     "casco": "#b0b7bc",
+     "cascoMetal": 0.65,
+     "mascara": "#0b2347",
+     "franjaCasco": null,
+     "medias": "#0b2347",
+     "guantes": "#f0f0f0",
+     "tacos": "#0e0e0e",
+     "acento": "#0b2347",
+     "pantalonFranja": "#ffffff"
+    }
+   },
+   "jugadores": [
+    {
+     "id": "h9",
+     "eq": "PHI",
+     "num": 9,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       43.55,
+       0.0
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        41.2,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#e0b896"
+    },
+    {
+     "id": "h62",
+     "eq": "PHI",
+     "num": 62,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       43.17,
+       1.28
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "h82",
+     "eq": "PHI",
+     "num": 82,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       42.16,
+       2.15
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       40
+      ],
+      [
+       12.5,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#4a2e1e"
+    },
+    {
+     "id": "h65",
+     "eq": "PHI",
+     "num": 65,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       40.83,
+       2.32
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#c79a7a"
+    },
+    {
+     "id": "h79",
+     "eq": "PHI",
+     "num": 79,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       39.66,
+       1.77
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#e0b896"
+    },
+    {
+     "id": "h61",
+     "eq": "PHI",
+     "num": 61,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       38.94,
+       0.65
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "h72",
+     "eq": "PHI",
+     "num": 72,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       38.94,
+       -0.65
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#4a2e1e"
+    },
+    {
+     "id": "h86",
+     "eq": "PHI",
+     "num": 86,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       39.66,
+       -1.77
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#c79a7a"
+    },
+    {
+     "id": "h88",
+     "eq": "PHI",
+     "num": 88,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       40.87,
+       -2.33
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#e0b896"
+    },
+    {
+     "id": "h17",
+     "eq": "PHI",
+     "num": 17,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       42.19,
+       -2.13
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "h30",
+     "eq": "PHI",
+     "num": 30,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       43.17,
+       -1.28
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       [
+        43.550000000000004,
+        0.0
+       ]
+      ]
+     ],
+     "piel": "#4a2e1e"
+    },
+    {
+     "id": "d98",
+     "eq": "NE",
+     "num": 98,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       50.6,
+       4.6
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       -90
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "d90",
+     "eq": "NE",
+     "num": 90,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       50.8,
+       1.2
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       -90
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "d92",
+     "eq": "NE",
+     "num": 92,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       50.7,
+       -3.4
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       -90
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "d53",
+     "eq": "NE",
+     "num": 53,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       53.0,
+       3.0
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       -90
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "d32",
+     "eq": "NE",
+     "num": 32,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       54.5,
+       -1.6
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       -90
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "d23",
+     "eq": "NE",
+     "num": 23,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       53.4,
+       -6.2
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       -90
+      ]
+     ],
+     "piel": "#7a4e33"
+    },
+    {
+     "id": "d24",
+     "eq": "NE",
+     "num": 24,
+     "nombre": "",
+     "pos": "X",
+     "ruta": [
+      [
+       0,
+       52.6,
+       9.8
+      ]
+     ],
+     "poses": [
+      [
+       -99,
+       "erguido"
+      ]
+     ],
+     "mira": [
+      [
+       0,
+       -90
+      ]
+     ],
+     "piel": "#7a4e33"
+    }
+   ],
+   "balon": [],
+   "pieza": "busto",
+   "casco": "/videos/nfl_philly_special/atlas/modelos/casco_13688.glb",
+   "balonNFL": true,
+   "estela": false,
+   "anillos": false,
+   "ondas": [],
+   "pintura": []
+  },
+  {
+   "tipo": "holo_nfl",
+   "fotos": "/videos/nfl_philly_special/atlas/fotos/",
+   "items": [
+    {
+     "tipo": "etiqueta",
+     "sigue": "h9",
+     "titulo": "NICK FOLES",
+     "sub": "#9 · QB",
+     "t0": 0.8,
+     "t1": 9.0,
+     "color": "#29d3ff",
+     "alto": 0.1288,
+     "fs": 46
+    },
+    {
+     "tipo": "etiqueta",
+     "sigue": "h82",
+     "titulo": "TORREY SMITH",
+     "sub": "#82 · WR",
+     "t0": 10.3,
+     "t1": 16.5,
+     "color": "#29d3ff",
+     "alto": 0.1288,
+     "fs": 46
+    }
+   ]
+  }
+ ],
+ "anclas": {},
+ "sol": [
+  62.0,
+  52.0,
+  -70.0
+ ],
+ "fondo": "#04060a",
+ "far": 900,
+ "near": 0.05,
+ "ambientacion": {
+  "ao": 0.75,
+  "aoRadio": 0.8,
+  "bruma": 0,
+  "tinte": [
+   1.03,
+   1.0,
+   0.965
+  ],
+  "sat": 1.16,
+  "contraste": 1.14,
+  "vineta": 0.22,
+  "sol": 1.0,
+  "solTinte": 0
+ },
+ "desenfoque": 4.5,
+ "focoRango": 0.16,
+ "sombra": {
+  "min": 8,
+  "lejos": 60
+ },
+ "bloom": 0.45,
+ "bloomRadio": 34,
+ "bloomUmbral": 0.86,
+ "tonemap": true,
+ "dofSano": true,
+ "brumaCielo": false,
+ "topeBrillo": 1.4,
+ "dofMip": true,
+ "obturador": {
+  "n": 12,
+  "angulo": 0.5,
+  "sol": 0.014
+ }
+}

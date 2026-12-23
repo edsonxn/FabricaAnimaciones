@@ -98,7 +98,27 @@
    "fov": 40
   },
   {
-   "t": 28.55,
+   "t": 26.15,
+   "u": 0.512,
+   "v": 0.52249,
+   "y": 0,
+   "dist": 15.0,
+   "incl": 64,
+   "giro": -14,
+   "fov": 40
+  },
+  {
+   "t": 28.95,
+   "u": 0.512,
+   "v": 0.51949,
+   "y": 0,
+   "dist": 14.6,
+   "incl": 64,
+   "giro": -12,
+   "fov": 40
+  },
+  {
+   "t": 29.95,
    "u": 0.5348,
    "v": 0.46762,
    "y": 0,
@@ -164,16 +184,92 @@
    "dia": true,
    "zonas": {
     "der": {
-     "color": "#0b2347",
-     "color2": "rgba(200,16,46,.07)"
+     "color": "#12418c",
+     "color2": "rgba(255,255,255,.05)"
     },
     "izq": {
-     "color": "#004c54",
-     "color2": "rgba(165,172,175,.06)"
+     "color": "#00616a",
+     "color2": "rgba(255,255,255,.05)"
     }
    },
    "publico": {
-    "densidad": 0.93
+    "densidad": 0.94,
+    "vivo": true,
+    "flashes": false,
+    "euforia": [
+     [
+      0,
+      0.1
+     ],
+     [
+      41.95,
+      0.1
+     ]
+    ]
+   },
+   "tarde": true,
+   "pisoVivo": {
+    "x": [
+     -14,
+     14
+    ],
+    "z": [
+     -12,
+     12
+    ]
+   },
+   "pasto": [
+    "#3a7a30",
+    "#4c9140"
+   ],
+   "pastoFuera": "#356a2c",
+   "solColor": "#ffd09a",
+   "solK": 7.0,
+   "cieloColor": "#b9cdf6",
+   "sueloColor": "#8a7a4a",
+   "rellenoK": 0.95,
+   "entornoK": 0.75,
+   "niebla": {
+    "color": "#f2d9bd",
+    "densidad": 0.0008
+   },
+   "solDirRayos": [
+    62.0,
+    52.0,
+    -70.0
+   ],
+   "rayosK": 0.022,
+   "flareK": 0.9,
+   "lucesExtra": [
+    [
+     -60,
+     34,
+     30,
+     0.95,
+     "#cfdcff"
+    ]
+   ],
+   "capasPasto": {
+    "n": 22,
+    "alto": 0.1,
+    "dens": 40,
+    "lejos": 44
+   },
+   "briznas": {
+    "n": 213280,
+    "x": [
+     -16,
+     15
+    ],
+    "z": [
+     -16,
+     16
+    ]
+   },
+   "polvoAire": false,
+   "camaraViva": {
+    "mano": 0.5,
+    "golpes": []
    }
   },
   {
@@ -518,10 +614,10 @@
       },
       {
        "tipo": "texto",
-       "x": 0.6,
+       "x": 0.55,
        "y": 0.93,
        "txt": "CLEMSON  '12",
-       "tam": 0.055,
+       "tam": 0.05,
        "t0": 18.3,
        "dur": 0.8
       },
@@ -529,11 +625,11 @@
        "tipo": "linea",
        "pts": [
         [
-         0.6,
+         0.55,
          0.965
         ],
         [
-         0.93,
+         0.86,
          0.962
         ]
        ],
@@ -550,8 +646,8 @@
       },
       {
        "tipo": "texto",
-       "x": 0.86,
-       "y": 0.22,
+       "x": 0.885,
+       "y": 0.32,
        "txt": "+2",
        "tam": 0.06,
        "t0": 29.85,
@@ -567,10 +663,10 @@
       },
       {
        "tipo": "texto",
-       "x": 0.64,
+       "x": 0.6,
        "y": 0.12,
        "txt": "MONEY 5",
-       "tam": 0.085,
+       "tam": 0.075,
        "t0": 36.55,
        "dur": 0.6
       },
@@ -599,32 +695,35 @@
        "t0": 40.55,
        "dur": 0.3
       }
-     ]
+     ],
+     "v3": true
     }
    ]
   }
  ],
  "anclas": {},
  "sol": [
-  -56.0,
-  46.0,
-  40.0
+  62.0,
+  52.0,
+  -70.0
  ],
  "fondo": "#04060a",
  "far": 900,
  "near": 0.05,
  "ambientacion": {
-  "ao": 0.8,
-  "bruma": 0.05,
-  "brumaColor": "#c9d5df",
+  "ao": 0.75,
+  "aoRadio": 0.8,
+  "bruma": 0,
   "tinte": [
    1.03,
    1.0,
-   0.96
+   0.965
   ],
-  "sat": 1.05,
-  "contraste": 1.16,
-  "vineta": 0.22
+  "sat": 1.107,
+  "contraste": 1.14,
+  "vineta": 0.22,
+  "sol": 1.0,
+  "solTinte": 0
  },
  "desenfoque": [
   [
@@ -640,9 +739,22 @@
    5.0
   ]
  ],
- "focoRango": 0.14,
+ "focoRango": 0.16,
  "sombra": {
-  "min": 6
+  "min": 8,
+  "lejos": 60
  },
- "bloom": 0.6
+ "bloom": 0.45,
+ "bloomRadio": 34,
+ "bloomUmbral": 0.86,
+ "tonemap": true,
+ "dofSano": true,
+ "brumaCielo": false,
+ "topeBrillo": 1.4,
+ "dofMip": true,
+ "obturador": {
+  "n": 8,
+  "angulo": 0.5,
+  "sol": 0.014
+ }
 }

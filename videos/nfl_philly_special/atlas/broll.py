@@ -74,7 +74,7 @@ def br03():
     # vida en cuadro: un árbitro sobre la línea y dos jugadores que trotan de regreso cruzando el fondo (desenfocados)
     js = [jugador("ref", "REF", "", "", "OFF", [[0, 54.0, -6.0], [99, 54.0, -6.0]], poses=[[-9, "erguido"]], mira=[[-9, [40, -6]]], piel="#c79a7a"),
           jugador("j1", "PHI", 62, "", "O", [[0, 55.0, -30.0], [28, 55.0, 26.0]], poses=[[-9, "corre"]], piel="#7a4e33"),
-          jugador("j2", "NE", 95, "", "X", [[0, 57.5, 22.0], [28, 57.5, -30.0]], poses=[[-9, "corre"]], piel="#4a2e1e")]
+          jugador("j2", "NE", 90, "", "X", [[0, 57.5, 22.0], [28, 57.5, -30.0]], poses=[[-9, "corre"]], piel="#4a2e1e")]
     T.capa(dict(tipo="jugadores_nfl", modelo=MODELO_JUGADOR, equipos=EQ, jugadores=js, balon=[]))
     # viaja por la línea AL PASO de la ficha j1 (z = -30 + 2t): árbitro (z -6) a los ~12 s, j2 cruza en sentido contrario ~11 s
     T.cam(0, x=51.5, z=-28.0, y=.35, dist=6.0, incl=6, giro=280, fov=38)
@@ -101,7 +101,7 @@ def banda(nombre, z_banda, eq, quien, coach_eq, giro0, giro1):
     for i, (id_, num, nom, dx, pose) in enumerate(quien):
         js.append(jugador(id_, eq, num, nom, "X", [[0, -2.0 + dx, z_banda]], poses=[[-99, pose]], mira=[[0, 0 if z_banda < 0 else 180]],
                           piel=["#e0b896", "#7a4e33", "#4a2e1e", "#c79a7a"][i % 4]))
-    js.append(jugador("coach", coach_eq, "", "", "COACH", [[0, -3.2, z_banda - (.8 if z_banda < 0 else -.8)]], poses=[[-99, "erguido"]],
+    js.append(jugador("coach", coach_eq, "", "", "COACH", [[0, -3.7, z_banda]], poses=[[-99, "erguido"]],
                       mira=[[0, 0 if z_banda < 0 else 180]], piel="#e0b896", procedural=True))
     T.capa(dict(tipo="jugadores_nfl", modelo=MODELO_JUGADOR, equipos=EQ, jugadores=js, balon=[]))
     T.cam(0, x=-2.5, z=z_banda, y=1.3, dist=9.5, incl=6, giro=giro0, fov=34)      # órbita de ~100° alrededor del grupo
@@ -113,13 +113,14 @@ def banda(nombre, z_banda, eq, quien, coach_eq, giro0, giro1):
 def br05():
     """banda de los Eagles (contraluz): el coach con gorra verde y Foles (#9); siluetas verdes contra el campo soleado."""
     T = banda("br05_banda_phi", -31.5, "PHI", [("qb", 9, "Foles", 0.0, "erguido"), ("p2", 62, "Kelce", 2.2, "manosRodillas"),
-                                                ("p3", 86, "Ertz", -4.6, "erguido")], "PHI_COACH", 130, 55)
+                                                ("p3", 86, "Ertz", -3.6, "erguido")], "PHI_COACH", 130, 55)
+    T.capa(dict(tipo="holo_nfl", fotos="/videos/nfl_philly_special/atlas/fotos/", items=[dict(tipo="etiqueta", sigue="coach", titulo="DOUG PEDERSON", sub="HEAD COACH", t0=-1, t1=40, color="#5fe3ff", alto=.1)]))
     return guardar(T)
 
 
 def br06():
     """banda de los Patriots: siluetas de blanco con navy, el staff de azul marino; el campo detrás."""
-    T = banda("br06_banda_ne", 31.5, "NE", [("n1", 12, "", 0.0, "erguido"), ("n2", 95, "", 2.4, "manosRodillas"),
+    T = banda("br06_banda_ne", 31.5, "NE", [("n1", 12, "", 0.0, "erguido"), ("n2", 98, "", 2.4, "manosRodillas"),
                                              ("n3", 21, "", -4.4, "erguido")], "NE_STAFF", 50, 125)
     return guardar(T)
 
@@ -187,6 +188,7 @@ def br12():
         it_["t0"] = .6 + k * .22
     it += [dict(tipo="ruta", sigue="rb", de=S + .4, a=S + 1.3, t0=8.1, dur=1.6, color=CIAN, ancho=.28),
            dict(tipo="ruta", sigue="te2", de=S, a=TM.REL, t0=10.44, dur=2.56, color=CIAN, ancho=.34),
+           dict(tipo="ruta", sigue="qb", de=.5, a=S + .4, t0=13.0, dur=.95, color=CIAN, ancho=.24, punteada=True),      # primero CAMINA a la línea; luego sale
            dict(tipo="ruta", sigue="qb", de=S + .5, a=TM.ATRAPA, t0=14.04, dur=2.4, color=CIAN, ancho=.42),
            dict(tipo="ruta", sigue="wr2", de=S, a=S + 2.8, t0=17.28, dur=1.6, color=CIAN, ancho=.22, punteada=True),
            dict(tipo="ruta", sigue="wr1", de=S, a=S + 2.6, t0=18.36, dur=1.6, color=CIAN, ancho=.22, punteada=True),

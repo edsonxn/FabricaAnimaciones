@@ -194,3 +194,7 @@ Fuentes de alineación: McLane (Inquirer, https://www.inquirer.com/philly/column
 
 ## Añadido por el director (20-dic-2026)
 - Carson Wentz se rompió el ligamento cruzado (ACL) izquierdo el 10-dic-2017 (semana 14 contra Rams) y quedó fuera toda la temporada; Foles entró de relevo. — https://www.cbssports.com/nfl/news/carson-wentz-has-torn-acl-his-2017-season-is-over · https://6abc.com/post/eagles-confirm-carson-wentz-has-torn-acl-will-miss-rest-of-season/2769070/
+
+## Actas oficiales (gamebooks NFL, 22-dic-2026) — dorsales, lados y yardas de las tomas 3D
+- Super Bowl LII, PHI 41-33 NE: https://static.www.nfl.com/gamecenter/10012018-0204-00f8-9eca-052dd7e9e25e.pdf — Burton «pass short right to N.Foles» (TD); Foles a Clement, 55 yd hasta la NE 8 (P.Chung); Amendola a Brady incompleto «short right» (3-5 en PHI 35, 12:04 2Q).
+- Bears-Vikings, 1-ene-2017: https://static.www.nfl.com/image/upload/v1677630443/gamecenter/10012017-0101-0515-4a04-420b3d744356.pdf — Meredith a Barkley.

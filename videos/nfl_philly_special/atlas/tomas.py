@@ -15,6 +15,7 @@ import sys
 
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 sys.path.insert(0, R)
+sys.path.insert(0, os.path.join(R, "nucleo", "atlas3d", "nfl"))
 from nucleo.atlas3d.nfl.nfl import Toma, EQUIPOS, jugador, CIAN, NARANJA, MODELO_JUGADOR  # noqa: E402
 import nucleo.atlas3d.nfl.nfl as NFL  # noqa: E402
 NFL.FOTOS = "/videos/nfl_philly_special/atlas/fotos/"     # 20-dic: globos con foto (Wikimedia Commons, las deja el director)
@@ -88,7 +89,7 @@ def reparto():
            dl("dt2", 90, "Brown", -1.1, "#5e3b26", dz=-1.0), dl("de2", 92, "Harrison", -4.2, "#4a2e1e", dz=-1.2)]
     # Van Noy (#53): el más cercano a Foles, llega TARDE [F5]: primero muerde la carrera a la izquierda, luego vuelve
     js.append(jugador("lb1", "NE", 53, "Van Noy", "LB",
-                      [[0, 51.4, 5.0], [SNAP, 51.4, 5.0], [SNAP + .8, 50.9, 3.2], [SNAP + 1.6, 50.6, 2.4], [REL, 50.2, 4.0], [ATRAPA, 50.3, 5.9], [FIN, 50.9, 7.9]],
+                      [[0, 51.4, 5.0], [SNAP, 51.4, 5.0], [SNAP + .8, 50.9, 3.2], [SNAP + 1.6, 50.6, 2.4], [REL, 51.3, 3.3], [ATRAPA, 51.2, 4.3], [FIN, 51.0, 5.8]],
                       poses=[[-9, "listo"], [SNAP, "corre"]], mira=[[-9, -90], [SNAP, None], [SNAP + 1.0, [42.3, 4.0]], [REL + .4, None]], piel="#e0b896"))
     # Roberts (#52): sigue a Clement [F5] (el Inquirer escribe «Elandon Brooks»: no existe en NE)
     js.append(jugador("lb2", "NE", 52, "Roberts", "LB",
@@ -99,26 +100,28 @@ def reparto():
                       [[0, 50.6, 16.2], [SNAP, 50.6, 16.2], [SNAP + 1.3, 52.6, 17.4], [SNAP + 2.8, 56.6, 20.0], [FIN, 58, 21]],
                       poses=[[-9, "listo"], [SNAP, "corre"]], mira=[[-9, -90], [SNAP + .7, None]], piel="#4a2e1e"))
     # Rowe (#25) sobre la punta del bunch
-    js.append(jugador("cb2", "NE", 25, "Rowe", "DB", [[0, 50.6, -8.0], [SNAP, 50.6, -8.0], [SNAP + 1.0, 51.4, -7.0], [SNAP + 2.6, 54.0, -3.6], [FIN, 55, -2.5]],
+    js.append(jugador("cb2", "NE", 25, "Rowe", "DB", [[0, 50.6, -8.0], [SNAP, 50.6, -8.0], [SNAP + 1.0, 51.0, -7.6], [SNAP + 2.6, 52.6, -5.9], [FIN, 53.4, -4.6]],
                       poses=[[-9, "listo"], [SNAP, "corre"]], mira=[[-9, -90], [SNAP + .5, None]], piel="#5e3b26"))
     # Chung (#23) muerde el barrido y vuelve tarde por Burton
-    js.append(jugador("s1", "NE", 23, "Chung", "DB", [[0, 51.3, -5.0], [SNAP, 51.3, -5.0], [SNAP + 1.0, 49.6, -5.4], [SNAP + 1.8, 48.9, -3.6], [REL, 47.8, 1.0], [FIN, 46.5, 3.5]],
+    js.append(jugador("s1", "NE", 23, "Chung", "DB", [[0, 51.3, -5.0], [SNAP, 51.3, -5.0], [SNAP + 1.0, 52.4, -3.4], [SNAP + 1.6, 50.6, -3.9], [SNAP + 2.0, 48.4, -4.0], [REL, 46.6, -1.2], [FIN, 45.6, 2.2]],
                       poses=[[-9, "listo"], [SNAP, "corre"]], mira=[[-9, -90], [SNAP, None]], piel="#c79a7a"))
     # McCourty (#32) en el centro de la zona de anotación
     js.append(jugador("s2", "NE", 32, "McCourty", "DB", [[0, 54.0, -2.5], [SNAP, 54.0, -2.5], [SNAP + 1.3, 52.8, -3.4], [REL, 52.4, -.6], [FIN, 52.4, 1.5]],
                       poses=[[-9, "listo"], [SNAP, "corre"]], mira=[[-9, -90], [SNAP, None]], piel="#4a2e1e"))
     # Harmon (#30): lado derecho de la zona, rompe hacia Burton
-    js.append(jugador("s3", "NE", 30, "Harmon", "DB", [[0, 53.0, 7.6], [SNAP, 53.0, 7.6], [SNAP + 1.2, 52.0, 6.0], [REL, 50.6, 3.0], [FIN, 48.5, 3.5]],
+    js.append(jugador("s3", "NE", 30, "Harmon", "DB", [[0, 53.0, 7.6], [SNAP, 53.0, 7.6], [SNAP + 1.2, 52.5, 5.4], [REL, 52.3, 1.8], [FIN, 51.8, 2.4]],
                       poses=[[-9, "listo"], [SNAP, "corre"]], mira=[[-9, -90], [SNAP, None]], piel="#e0b896"))
 
     # balón: en manos de Kelce → snap directo a Clement → pitch legible en vuelo corto a Burton → pase a Foles [Neon Ronda 3]
     balon = [dict(t0=-9, t1=SNAP, de="c", mano="dos"),
              dict(t0=SNAP, t1=SNAP + .42, de="c", a="rb", alto=.42, espiral=True, manoDe="dos", manoA="dos"),
              dict(t0=SNAP + .42, t1=SNAP + 1.22, de="rb", mano="dos"),
-             dict(t0=SNAP + 1.22, t1=SNAP + 1.54, de="rb", a="te2", alto=.58, espiral=False, manoDe="R", manoA="dos"),
+             dict(t0=SNAP + 1.22, t1=SNAP + 1.54, de="rb", a="te2", alto=.95, espiral=False, manoDe="R", manoA="dos"),
              dict(t0=SNAP + 1.54, t1=REL, de="te2", mano="R"),
-             dict(t0=REL, t1=ATRAPA, de="te2", a="qb", alto=1.6, espiral=True, manoDe="R", manoA="dos"),
+             dict(t0=REL, t1=ATRAPA, de="te2", a="qb", alto=2.5, espiral=True, manoDe="R", manoA="dos"),
              dict(t0=ATRAPA, t1=99, de="qb", mano="dos")]
+    import encuadre                                            # nadie atraviesa a nadie (22-dic)
+    encuadre.separa(js, ("qb", "rb", "te2", "wr2", "lb1"))
     return js, balon
 
 
@@ -286,11 +289,12 @@ def T2a():
            dict(tipo="zona", x=47.4, z=-6.5, r=2.7, t0=L(169.0), t1=L(177.0), color=CIAN),                       # «a tight bunch»
            dict(tipo="zona", sigue="wr2", r=1.6, t0=L(177.5), t1=L(181.3), color=CIAN),
            dict(tipo="ruta", puntos=[[LOS - .2, 3.7], [LOS - .2, 15.5]], t0=L(178.0), dur=.9, t1=L(181.4), color=CIAN, ancho=.12, punteada=True)]  # «alone»
-    it += [dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 · QB", t0=L(160.6), t1=L(166.0), color=CIAN),
+    it += [dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 · QB", t0=L(160.6), t1=L(164.0), color=CIAN),
            dict(tipo="etiqueta", sigue="wr1", titulo="TORREY SMITH", sub="#82 · WR", t0=L(170.2), t1=L(174.4), color=CIAN),
            dict(tipo="etiqueta", sigue="te1", titulo="ZACH ERTZ", sub="#86 · TE", t0=L(171.4), t1=L(174.4), color=CIAN),
-           dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 · QB", t0=L(183.6), t1=47, color=CIAN, sube=.55),
-           dict(tipo="etiqueta", sigue="rt", titulo="LANE JOHNSON", sub="#65 · RT", t0=L(191.4), t1=47, color=CIAN)]
+           dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 · QB", t0=L(183.6), t1=L(191.1), color=CIAN, sobre=-.1, guia=.1),
+           dict(tipo="etiqueta", sigue="qb", titulo="NICK FOLES", sub="#9 · QB", t0=L(194.2), t1=47, color=CIAN, sobre=-.1, guia=.1),
+           dict(tipo="etiqueta", sigue="rt", titulo="LANE JOHNSON", sub="#65 · RT", t0=L(191.4), t1=L(193.9), color=CIAN, sobre=-.1, guia=.1)]
     # «starts shouting and pointing»: ondas cortas que salen de Foles
     it += [dict(tipo="onda", x=44.6, z=.1, t0=L(185.2), t1=L(186.6), color=CIAN, radio=7, op=[[L(185.2), .9], [L(186.6), 0]]),
            dict(tipo="onda", x=45.2, z=.6, t0=L(186.1), t1=L(187.6), color=CIAN, radio=7, op=[[L(186.1), .9], [L(187.6), 0]])]
@@ -305,11 +309,11 @@ def T2a():
     T.cam(19.4, x=44.8, z=-4.9, y=1.0, dist=13.5, incl=26, giro=205, fov=38)
     T.cam(26.4, x=44.6, z=-4.8, y=1.0, dist=14.0, incl=26, giro=200, fov=38)
     T.cam(28.0, x=45.7, z=18.9, y=1.0, dist=15.0, incl=28, giro=232, fov=38)
-    T.cam(31.0, x=45.0, z=6.0, y=1.0, dist=30.0, incl=36, giro=228, fov=38)
-    T.cam(33.6, x=43.1, z=2.9, y=1.0, dist=14.0, incl=22, giro=235, fov=38)
-    T.cam(38.0, x=44.6, z=3.6, y=1.0, dist=12.5, incl=20, giro=240, fov=38)
-    T.cam(42.0, x=46.6, z=3.6, y=1.0, dist=10.5, incl=14, giro=208, fov=38)        # de lado: Foles y Johnson lado a lado (revisor)
-    T.cam(47.0, x=46.6, z=3.8, y=1.0, dist=10.0, incl=14, giro=213, fov=38)
+    T.cam(31.2, x=45.9, z=18.4, y=1.0, dist=14.0, incl=27, giro=236, fov=38)
+    T.cam(33.8, x=44.6, z=2.2, y=1.0, dist=17.0, incl=28, giro=262, fov=38)
+    T.cam(38.0, x=45.8, z=2.6, y=1.0, dist=13.0, incl=22, giro=296, fov=38)
+    T.cam(41.6, x=47.7, z=2.4, y=1.15, dist=9.6, incl=15, giro=342, fov=38)        # de lado: Foles y Johnson lado a lado (revisor)
+    T.cam(47.0, x=47.7, z=2.4, y=1.15, dist=9.0, incl=13, giro=350, fov=38)
     T.E["anclas"] = {}
     return T.guarda(os.path.join(AQUI, "tomas", "T2a_formacion.json"))
 
@@ -340,13 +344,13 @@ def T2b():
     it = [dict(tipo="marca", sigue=i, simbolo="O", t0=.2, t1=38) for i in of]
     it += [dict(tipo="marca", sigue=i, simbolo="X", t0=.2, t1=38) for i in de]
     # «By stepping out of the backfield, he becomes a legal target»
-    it += [dict(tipo="zona", x=43.6, z=0.0, r=2.8, t0=L(198.4), t1=L(205.8), color=NARANJA),                          # el backfield que deja
-           dict(tipo="ruta", sigue="qb", de=.5, a=3.8, t0=L(201.5), dur=1.2, t1=L(206.0), color=CIAN, ancho=.3),
+    it += [dict(tipo="zona", x=44.5, z=0.0, r=1.1, t0=L(197.6), t1=L(205.8), color=NARANJA), dict(tipo="zona", sigue="qb", r=1.5, t0=L(202.2), t1=L(206.3), color=CIAN),                          # el backfield que deja
+           dict(tipo="ruta", sigue="qb", de=.5, a=3.8, t0=L(200.2), dur=1.6, t1=L(206.0), color=CIAN, ancho=.3),
            dict(tipo="etiqueta", sigue="qb", titulo="LEGAL TARGET", sub="#9 · QB · OFF THE BACKFIELD", t0=L(204.2), t1=L(206.3), color=CIAN)]
     # «seven players on the line… count only six»: la línea y el conteo 1-6 (de la punta del bunch al tackle derecho)
     it += [dict(tipo="ruta", puntos=[[LOS - .4, -12], [LOS - .4, 22]], t0=L(209.0), dur=1.0, t1=L(226.0), color=CIAN, ancho=.16)]
     for k, (i, tt) in enumerate(zip(["wr1", "lt", "lg", "c", "rg", "rt"], [209.6, 209.98, 210.36, 210.74, 211.12, 211.5])):   # el 6 cae en «six» (211,5)
-        it.append(dict(tipo="etiqueta", sigue=i, titulo=str(k + 1), t0=L(tt), t1=L(226.0), color=CIAN, alto=.09))
+        pass                                                   # los números 1-6 van PINTADOS al pie de cada uno (tomas_v3.T2b)
     # «Jeffery looks a step too far back»
     it += [dict(tipo="etiqueta", sigue="wr2", titulo="7 ?", t0=L(213.5), t1=L(226.0), color=NARANJA, alto=.07),
            dict(tipo="zona", sigue="wr2", r=1.2, t0=L(213.6), t1=L(226.0), color=NARANJA),
@@ -394,7 +398,7 @@ def T3a():
     L = lambda g: g - G0
     reloj = [[0, 3.85], [L(239.4), 3.85], [L(242.3), 4.45], [L(242.5), SNAP], [L(246.5), SNAP + .42],    # snap directo a Clement
              [L(257.3), SNAP + .42],                                                                    # PAUSA: «the hardest part»
-             [L(260.2), 5.5], [L(266.5), 5.5],                                                          # Clement a la izq. + Roberts
+             [L(260.2), 5.25], [L(266.5), 5.68],                                                          # Clement a la izq. + Roberts
              [L(271.6), SNAP + 1.45], [L(273.5), SNAP + 1.45],                                          # la reversa (flip a Burton)
              [L(277.0), 6.6], [53.8, 6.6]]                                                              # la defensa se da la vuelta
     estilo_congelado(T, sat=1.0)
@@ -407,6 +411,7 @@ def T3a():
     # «Clement runs to his left… Roberts follows him step for step»
     it += [dict(tipo="ruta", sigue="rb", de=SNAP + .42, a=SNAP + 1.3, t0=L(257.5), dur=2.6, t1=L(273.0), color=CIAN, ancho=.3),
            dict(tipo="ruta", sigue="lb2", de=SNAP, a=SNAP + 1.3, t0=L(261.2), dur=1.2, t1=L(273.0), color=NARANJA, ancho=.26),
+           dict(tipo="etiqueta", sigue="lb2", titulo="E. ROBERTS", sub="#52 · LB", t0=L(261.6), t1=L(266.4), color=NARANJA, alto=.085),
            dict(tipo="lectura", de="lb2", a="rb", t0=L(263.9), t1=L(266.4), color=NARANJA)]
     # «Burton is running the other way. Clement flips him the ball. A reverse.»
     it += [dict(tipo="zona", sigue="c", r=1.1, t0=L(241.5), t1=L(244.0), color=CIAN), dict(tipo="zona", sigue="rb", r=1.1, t0=L(241.6), t1=L(244.0), color=CIAN)]  # el snap
@@ -418,10 +423,11 @@ def T3a():
         it.append(dict(tipo="ruta", sigue=i, de=6.6, a=REL, t0=L(277.4) + k * .12, dur=.6, t1=L(282.0), color=NARANJA, ancho=.16, punteada=True))
     # «Jeffery drags his cornerback out of the picture. Torrey Smith slips behind the coverage. He's open too.»
     it += [dict(tipo="ruta", sigue="wr2", de=SNAP, a=7.4, t0=L(281.6), dur=1.0, t1=L(288.8), color=CIAN, ancho=.22),
+           dict(tipo="etiqueta", sigue="wr2", titulo="ALSHON JEFFERY", sub="#17 · WR", t0=L(280.6), t1=L(284.6), color=CIAN, alto=.09),
            dict(tipo="ruta", sigue="cb1", de=SNAP, a=7.4, t0=L(282.6), dur=1.0, t1=L(288.8), color=NARANJA, ancho=.2, punteada=True),
            dict(tipo="ruta", sigue="wr1", de=SNAP, a=7.2, t0=L(285.1), dur=1.0, t1=L(288.8), color=CIAN, ancho=.22),
            dict(tipo="zona", sigue="wr1", r=1.6, t0=L(287.0), t1=L(288.8), color=CIAN),
-           dict(tipo="etiqueta", sigue="wr1", titulo="OPEN", sub="#82 · TORREY SMITH", t0=L(287.4), t1=L(288.8), color=CIAN)]
+           dict(tipo="etiqueta", sigue="wr1", titulo="TORREY SMITH", sub="#82 · OPEN", t0=L(287.4), t1=L(288.8), color=CIAN)]
     T.capa(dict(tipo="holo_nfl", items=it))
     # ---------------- CÁMARA
     T.cam(0.0, x=45.0, z=2.0, y=1.0, dist=30.0, incl=40, giro=250, fov=38)
@@ -429,15 +435,18 @@ def T3a():
     T.cam(L(242.5), x=46.0, z=.5, y=1.0, dist=14.0, incl=18, giro=200, fov=38)          # de lado: el snap va 6 yd hacia atrás
     T.cam(L(246.5), x=45.3, z=0.0, y=1.0, dist=12.0, incl=14, giro=188, fov=38)
     T.cam(L(250.0), x=44.95, z=1.3, y=.9, dist=10.5, incl=5, giro=332, fov=38)            # a ras y PERPENDICULAR a Foles-Clement: las dos estaturas
-    T.cam(L(257.3), x=42.3, z=-3.4, y=1.0, dist=15.0, incl=26, giro=165, fov=38)        # Clement a la izq. (acción al centro-izq.)
-    T.cam(L(261.0), x=42.0, z=-5.0, y=1.0, dist=16.0, incl=28, giro=158, fov=38)
-    T.cam(L(266.5), x=41.0, z=0.0, y=1.0, dist=20.0, incl=34, giro=250, fov=38)         # detrás de la formación: la reversa
-    T.cam(L(271.6), x=41.5, z=2.0, y=1.0, dist=18.0, incl=32, giro=262, fov=38)
-    T.cam(L(273.5), x=43.0, z=3.0, y=1.0, dist=24.0, incl=40, giro=280, fov=38)
-    T.cam(L(277.0), x=45.0, z=1.0, y=1.0, dist=32.0, incl=48, giro=300, fov=38)         # alto: toda la defensa da la vuelta
-    T.cam(L(281.0), x=50.5, z=14.0, y=1.0, dist=26.0, incl=40, giro=320, fov=38)        # lado lejano: Jeffery y su CB
-    T.cam(L(284.6), x=52.0, z=-2.0, y=1.0, dist=24.0, incl=42, giro=300, fov=38)        # Torrey Smith detrás de la cobertura
-    T.cam(53.8, x=51.5, z=1.0, y=1.0, dist=28.0, incl=44, giro=292, fov=38)
+    T.cam(L(256.4), x=44.95, z=1.3, y=.9, dist=10.0, incl=6, giro=322, fov=38)
+    T.cam(L(258.8), x=44.0, z=-2.0, y=1.0, dist=16.0, incl=28, giro=262, fov=38)        # Clement a la izq. (acción al centro-izq.)
+    T.cam(L(261.0), x=46.6, z=-3.0, y=1.0, dist=16.0, incl=45, giro=208, fov=38)
+    T.cam(L(264.8), x=46.4, z=-3.6, y=1.0, dist=15.5, incl=45, giro=204, fov=38)
+    T.cam(L(267.4), x=41.0, z=0.0, y=1.0, dist=20.0, incl=34, giro=250, fov=38)         # detrás de la formación: la reversa
+    T.cam(L(271.6), x=41.5, z=2.0, y=1.0, dist=18.0, incl=32, giro=246, fov=38)
+    T.cam(L(273.5), x=43.0, z=1.0, y=1.0, dist=22.0, incl=40, giro=240, fov=38)
+    T.cam(L(277.0), x=45.0, z=1.0, y=1.0, dist=30.0, incl=48, giro=268, fov=38)         # alto: toda la defensa da la vuelta
+    T.cam(L(280.4), x=52.6, z=17.4, y=1.0, dist=15.0, incl=24, giro=346, fov=38)
+    T.cam(L(284.0), x=54.2, z=18.6, y=1.0, dist=14.0, incl=22, giro=338, fov=38)        # lado lejano: Jeffery y su CB
+    T.cam(L(286.4), x=52.6, z=-2.2, y=1.0, dist=17.0, incl=36, giro=282, fov=38)        # Torrey Smith detrás de la cobertura
+    T.cam(53.8, x=52.6, z=-1.8, y=1.0, dist=16.5, incl=33, giro=276, fov=38)
     T.E["anclas"] = {}
     return T.guarda(os.path.join(AQUI, "tomas", "T3a_jugada.json"))
 
@@ -458,8 +467,8 @@ def T3b():
     T.capa(dict(tipo="jugadores_nfl", modelo=MODELO_JUGADOR, equipos=EQ, jugadores=js, balon=balon, reloj=reloj))
     it = marcas_fijas(L(329.0))
     # «He waited a beat after the snap… drifted into the end zone, toward the right corner»
-    it += [dict(tipo="ruta", sigue="qb", de=SNAP, a=6.6, t0=L(290.0), dur=1.2, t1=L(316.0), color=CIAN, ancho=.32),
-           dict(tipo="ruta", sigue="qb", de=6.6, a=ATRAPA, t0=L(294.0), dur=1.0, t1=L(316.0), color=CIAN, ancho=.22, punteada=True),
+    it += [dict(tipo="ruta", sigue="qb", de=SNAP, a=6.6, t0=L(290.0), dur=1.2, t1=L(306.5), color=CIAN, ancho=.32),
+           dict(tipo="ruta", sigue="qb", de=6.6, a=ATRAPA, t0=L(294.0), dur=1.0, t1=L(306.5), color=CIAN, ancho=.22, punteada=True),
            dict(tipo="zona", x=51.0, z=9.9, r=1.6, t0=L(295.5), t1=L(323.8), color=CIAN)]
     # «Van Noy… reacts. Too late.»
     it += [dict(tipo="ruta", sigue="lb1", de=SNAP, a=REL, t0=L(299.0), dur=1.2, t1=L(316.0), color=NARANJA, ancho=.26),
@@ -470,7 +479,7 @@ def T3b():
     for k, (pts, tt) in enumerate(zip(ops, [308.9, 309.3, 309.6])):
         it.append(dict(tipo="ruta", puntos=pts, t0=L(tt), dur=.7, t1=L(316.2), color=CIAN, ancho=.22))
         it.append(dict(tipo="marca", x=pts[-1][0], z=pts[-1][1], simbolo="X", t0=L(315.0) + k * .15, t1=L(316.6), color=NARANJA))
-    it += [dict(tipo="arco", de=[42.4, 2.0, 4.2], a=[51.0, 1.25, 9.9], alto=1.6, t0=L(311.5), dur=1.0, t1=L(324.0), color="#e9fbff")]
+    it += [dict(tipo="arco", de=[42.4, 2.0, 4.2], a=[49.9, 1.25, 8.8], alto=2.5, t0=L(311.5), dur=1.0, t1=L(324.0), color="#e9fbff")]
     # atrapa · TD · Chung
     it += [dict(tipo="chispas", sigue="qb", t0=L(323.92), color=CIAN, n=140),
            dict(tipo="onda", x=51.0, z=9.9, t0=L(327.3), t1=L(330.5), color=CIAN, radio=40, op=[[L(327.3), .9], [L(330.5), 0]]),
@@ -480,9 +489,9 @@ def T3b():
     T.cam(0.0, x=47.0, z=4.0, y=1.0, dist=20.0, incl=30, giro=230, fov=38)
     T.cam(L(293.1), x=48.5, z=6.0, y=1.0, dist=14.0, incl=20, giro=215, fov=38)
     T.cam(L(296.3), x=50.0, z=8.5, y=1.0, dist=12.0, incl=16, giro=200, fov=38)
-    T.cam(L(298.0), x=46.0, z=5.0, y=1.0, dist=15.0, incl=24, giro=152, fov=38)        # dentro de la zona (el poste queda detrás)
-    T.cam(L(302.0), x=46.0, z=5.2, y=1.0, dist=15.5, incl=24, giro=144, fov=38)
-    T.cam(L(304.0), x=43.3, z=1.4, y=1.0, dist=16.0, incl=30, giro=250, fov=38)        # Burton al centro-derecha (lista del director a la izq.)
+    T.cam(L(298.4), x=48.8, z=5.6, y=1.0, dist=13.5, incl=24, giro=78, fov=38)        # dentro de la zona (el poste queda detrás)
+    T.cam(L(302.2), x=48.6, z=5.6, y=1.0, dist=13.0, incl=22, giro=70, fov=38)
+    T.cam(L(305.6), x=43.6, z=1.8, y=1.0, dist=17.0, incl=34, giro=250, fov=38)        # Burton al centro-derecha (lista del director a la izq.)
     T.cam(L(314.8), x=44.5, z=3.5, y=1.0, dist=20.0, incl=36, giro=245, fov=38)
     T.cam(L(316.9), x=45.0, z=5.0, y=1.0, dist=22.0, incl=32, giro=230, fov=38)
     T.cam(L(320.5), x=47.5, z=7.2, y=1.0, dist=18.0, incl=24, giro=215, fov=38)        # sigue al balón que flota

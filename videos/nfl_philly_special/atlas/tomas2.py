@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(AQUI, "..", "..", "..")))
 sys.path.insert(0, AQUI)
 from nucleo.atlas3d.nfl.nfl import Toma, EQUIPOS, jugador, CIAN, NARANJA, MODELO_JUGADOR  # noqa: E402
 import tomas as TM  # noqa: E402
+from nucleo.atlas3d.nfl import encuadre  # noqa: E402
 
 PIEL = ["#5e3b26", "#e0b896", "#4a2e1e", "#7a4e33", "#c79a7a", "#8a5a3c", "#e0b896", "#4a2e1e", "#5e3b26", "#a87454", "#e0b896"]
 # Bears de VISITA (blanco) y Vikings de LOCAL (morado), 1-ene-2017 — colores sin fuente del día (decisión en ESTADO.md); sin logos
@@ -57,6 +58,32 @@ def linea_de(eq, los, d, snap, nums, prefijo="d"):
     return out
 
 
+def espejo_z(T):
+    """voltea la toma de banda a banda (z → −z): jugadores, balón, letreros y cámara."""
+    ang = lambda m: 180 - m if isinstance(m, (int, float)) else [m[0], -m[1]] if isinstance(m, list) else m  # noqa: E731
+    for c in T.E["capas"]:
+        for j in c.get("jugadores", []):
+            j["ruta"] = [[p[0], p[1], -p[2]] for p in j["ruta"]]
+            j["mira"] = [[t, ang(m)] for t, m in j.get("mira", [])]
+        for b in c.get("balon", []):
+            for k in ("mano", "manoDe", "manoA"):
+                b[k] = {"L": "R", "R": "L"}.get(b[k], b[k]) if k in b else None
+                if b[k] is None:
+                    b.pop(k)
+            for k in ("cae", "suelo"):
+                if k in b:
+                    b[k] = [b[k][0], -b[k][1]]
+        for i in c.get("items", []):
+            if "z" in i:
+                i["z"] = -i["z"]
+            if "puntos" in i:
+                i["puntos"] = [[p[0], -p[1]] for p in i["puntos"]]
+            if i.get("tipo") == "arco":
+                i["de"], i["a"] = [[p[0], p[1], -p[2]] for p in (i["de"], i["a"])]
+    for k in T.E["camara"]:
+        k["v"], k["giro"] = round(1 - k["v"], 5), 180 - k["giro"]
+
+
 def corredor(id, eq, num, nombre, pos, pts, snap, pose0="stance2", piel="#4a2e1e", mira0=90, **kw):
     """jugador que corre una ruta: pts = [[t, x, z], …] desde el snap (el primero = su lugar en la formación)."""
     ruta = [[0, pts[0][1], pts[0][2]], [snap, pts[0][1], pts[0][2]]] + [p for p in pts[1:]]
@@ -74,22 +101,22 @@ def T6():
     js = linea_of("PHI", LOS, 1, SN, [72, 61, 62, 79, 65])
     js += [jugador("qb", "PHI", 9, "Foles", "QB", [[0, LOS - 5, 0], [SN, LOS - 5, 0], [SN + .9, LOS - 7.2, -.2], [TH, LOS - 7.4, -.1], [SN + 9, LOS - 7.2, .5]],
                    poses=[[-9, "escopeta"], [SN + .1, "corre"], [TH - .55, "lanza", {"dur": 1.1}], [TH + .8, "erguido"]],
-                   mira=[[-9, 90], [SN + .1, None], [TH - .9, [LOS + 31, 17.4]], [TH + 1.0, 60]], piel="#e0b896", alto=1.02)]
+                   mira=[[-9, 90], [TH - .9, [LOS + 31, 17.4]], [TH + 1.0, 60]], piel="#e0b896", alto=1.02)]
     # Clement: de junto a Foles sale a la banda derecha y gira hacia arriba (wheel); atrapa a ~31 yd y corre hasta la NE 8
     js.append(jugador("rb", "PHI", 30, "Clement", "RB",
                       [[0, LOS - 5, 1.4], [SN, LOS - 5, 1.4], [SN + .55, LOS - 3.6, 4.6], [SN + 1.35, LOS + 1, 11.0], [SN + 2.1, LOS + 7, 15.4],
-                       [SN + 3.1, LOS + 17, 17.4], [CAT, LOS + 31, 17.6], [CAT + 1.1, LOS + 40, 16.6], [CAT + 2.3, LOS + 49, 15.0], [CAT + 3.2, LOS + 55, 14.2], [CAT + 9, LOS + 55.3, 14.1]],
+                       [SN + 3.1, LOS + 17, 17.4], [CAT, LOS + 31, 17.6], [CAT + 1.0, LOS + 41.5, 16.6], [CAT + 1.8, LOS + 50, 15.2], [CAT + 2.3, LOS + 54.4, 14.4], [CAT + 9, LOS + 55, 14.2]],
                       poses=[[-9, "escopeta"], [SN, "corre"], [CAT - .45, "atrapa", {"dur": .7}], [CAT + .3, "corre"], [CAT + 3.3, "erguido"]],
                       mira=[[-9, 90], [SN, None]], piel="#7a4e33"))
     js += [corredor("wr1", "PHI", 17, "", "WR", [[0, LOS - 1.4, -16.5], [SN + 1.6, LOS + 12, -16.0], [SN + 3.4, LOS + 24, -14.0], [SN + 9, LOS + 30, -12]], SN),
-           corredor("wr2", "PHI", 19, "", "WR", [[0, LOS - .6, 9.5], [SN + 1.5, LOS + 12, 8.6], [SN + 3.2, LOS + 22, 4.0], [SN + 9, LOS + 26, 1.0]], SN, piel="#7a4e33"),
+           corredor("wr2", "PHI", 13, "", "WR", [[0, LOS - .6, 9.5], [SN + 1.5, LOS + 12, 8.6], [SN + 3.2, LOS + 22, 4.0], [SN + 9, LOS + 26, 1.0]], SN, piel="#7a4e33"),
            corredor("te1", "PHI", 86, "", "TE", [[0, LOS - .9, -4.3], [SN + 1.4, LOS + 7, -5.5], [SN + 3.0, LOS + 12, -2.0], [SN + 9, LOS + 14, 0]], SN, piel="#e0b896"),
            corredor("wr3", "PHI", 10, "", "WR", [[0, LOS - 1.2, -11.0], [SN + 1.5, LOS + 10, -9.5], [SN + 3.3, LOS + 18, -4.5], [SN + 9, LOS + 21, -2]], SN, piel="#4a2e1e")]
     # defensa NE: 4 DL, 2 LB, 2 CB, 3 S (dime: Richards en el lugar de un LB) — cobertura de dirección
-    js += linea_de("NE", LOS, 1, SN, [98, 93, 90, 95])
+    js += linea_de("NE", LOS, 1, SN, [98, 93, 90, 92])   # dorsales de los que jugaron: gamebook oficial NFL (22-dic)
     js.append(jugador("richards", "NE", 37, "Richards", "DB",
                       [[0, LOS + 5.5, 2.5], [SN, LOS + 5.5, 2.5], [SN + .7, LOS + 4.8, 6.0], [SN + 1.5, LOS + 4.5, 11.5], [SN + 2.3, LOS + 8.5, 15.0],
-                       [SN + 3.3, LOS + 16, 16.4], [CAT, LOS + 28.5, 16.3], [CAT + 1.1, LOS + 37.5, 15.6], [CAT + 2.3, LOS + 47.5, 14.6], [CAT + 3.2, LOS + 54.4, 14.0], [CAT + 9, LOS + 54.6, 14.0]],
+                       [SN + 3.3, LOS + 16, 16.4], [CAT, LOS + 28.5, 16.3], [CAT + 1.0, LOS + 39.3, 15.6], [CAT + 1.8, LOS + 48.2, 14.5], [CAT + 2.3, LOS + 53.0, 13.7], [CAT + 9, LOS + 53.6, 13.6]],
                       poses=[[-9, "listo"], [SN, "corre"], [CAT + 3.15, "bloquea", {"dur": 1, "quieto": True}]],
                       mira=[[-9, -90], [SN, None]], piel="#4a2e1e"))
     js += [corredor("lb1", "NE", 53, "", "LB", [[0, LOS + 5, -1.5], [SN + 1, LOS + 7, -3], [SN + 9, LOS + 10, -1]], SN, pose0="listo", piel="#e0b896", mira0=-90),
@@ -97,12 +124,12 @@ def T6():
            corredor("cb2", "NE", 25, "", "DB", [[0, LOS + 6, 10.0], [SN + 1.5, LOS + 12, 9.0], [SN + 3.2, LOS + 21, 5.0], [SN + 9, LOS + 26, 2.0]], SN, pose0="listo", piel="#5e3b26", mira0=-90),
            corredor("s1", "NE", 23, "", "DB", [[0, LOS + 12, -6.0], [SN + 2, LOS + 16, -4.0], [SN + 4.5, LOS + 24, 4.0], [SN + 7, LOS + 37, 9.5], [SN + 9, LOS + 41, 11]], SN, pose0="listo", piel="#c79a7a", mira0=-90),
            corredor("s2", "NE", 32, "", "DB", [[0, LOS + 14, 4.0], [SN + 2, LOS + 18, 6.5], [SN + 4.5, LOS + 30, 11.0], [SN + 7, LOS + 45, 13.0], [SN + 9, LOS + 48, 13.5]], SN, pose0="listo", piel="#4a2e1e", mira0=-90),
-           corredor("s3", "NE", 21, "", "DB", [[0, LOS + 7, -9.5], [SN + 1.5, LOS + 11, -8.5], [SN + 3.3, LOS + 17, -4.5], [SN + 9, LOS + 20, -2.5]], SN, pose0="listo", piel="#7a4e33", mira0=-90)]
+           corredor("s3", "NE", 30, "", "DB", [[0, LOS + 7, -9.5], [SN + 1.5, LOS + 11, -8.5], [SN + 3.3, LOS + 17, -4.5], [SN + 9, LOS + 20, -2.5]], SN, pose0="listo", piel="#7a4e33", mira0=-90)]
     balon = [dict(t0=-9, t1=SN, de="ol2", mano="dos"),
              dict(t0=SN, t1=SN + .4, de="ol2", a="qb", alto=.4, espiral=True, manoDe="dos", manoA="dos"),
              dict(t0=SN + .4, t1=TH, de="qb", mano="R"),
              dict(t0=TH, t1=CAT, de="qb", a="rb", alto=5.5, espiral=True, manoDe="R", manoA="dos"),
-             dict(t0=CAT, t1=99, de="rb", mano="R")]
+             dict(t0=CAT, t1=99, de="rb", mano="L")]
     T = Toma("T6_wheel", 0, DUR)
     T.capa(TM.estadio_dia())
     cap_jug(T, js, balon, [[0, 0], [DUR, DUR]], dict(TM.EQ))
@@ -120,8 +147,8 @@ def T6():
     T.cam(2.6, x=LOS - 1, z=3.0, y=1.0, dist=22, incl=30, giro=-102, fov=38)
     T.cam(4.8, x=LOS + 8, z=9.0, y=1.0, dist=26, incl=29, giro=-114, fov=38)
     T.cam(6.8, x=LOS + 30, z=15.0, y=1.0, dist=18, incl=24, giro=-128, fov=36)
-    T.cam(8.2, x=LOS + 42, z=14.5, y=1.0, dist=15, incl=21, giro=-140, fov=36)
-    T.cam(DUR, x=LOS + 54, z=13.8, y=1.0, dist=11, incl=15, giro=-152, fov=36)
+    T.cam(8.2, x=LOS + 45, z=14.5, y=1.0, dist=15, incl=21, giro=-140, fov=36)
+    T.cam(DUR, x=LOS + 53.0, z=14.6, y=1.2, dist=13, incl=17, giro=-150, fov=36)   # va CON Clement (22-dic: se le salía del cuadro)
     return guarda(T, "T6_wheel")
 
 
@@ -151,11 +178,11 @@ def T4a():
            dict(tipo="linea", pts=[[.5, .6], [.5, .72]], flecha=True, t0=L(352.0), dur=.4),                         # D = snap directo
            dict(tipo="texto", x=.535, y=.665, txt="D", tam=.07, t0=L(352.05), dur=.3),
            dict(tipo="texto", x=.08, y=.205, txt="'11", tam=.05, t0=L(343.0), dur=.4)]
-    tr += [dict(tipo="texto", x=.6, y=.93, txt="CLEMSON  '12", tam=.055, t0=L(356.35), dur=.8),
-           dict(tipo="linea", pts=[[.6, .965], [.93, .962]], t0=L(361.5), dur=.6)]                                 # «Morris drew it… right there»
-    tr += [dict(tipo="aro", x=.79, y=.32, r=.065, t0=L(367.4), dur=.6), dict(tipo="texto", x=.86, y=.22, txt="+2", tam=.06, t0=L(367.9), dur=.4),
+    tr += [dict(tipo="texto", x=.55, y=.93, txt="CLEMSON  '12", tam=.05, t0=L(356.35), dur=.8),
+           dict(tipo="linea", pts=[[.55, .965], [.86, .962]], t0=L(361.5), dur=.6)]                                 # «Morris drew it… right there»
+    tr += [dict(tipo="aro", x=.79, y=.32, r=.065, t0=L(367.4), dur=.6), dict(tipo="texto", x=.885, y=.32, txt="+2", tam=.06, t0=L(367.9), dur=.4),
            dict(tipo="tacha", x=.075, y=.12, w=.4, t0=L(374.3), dur=.4),
-           dict(tipo="texto", x=.64, y=.12, txt="MONEY 5", tam=.085, t0=L(374.6), dur=.6),
+           dict(tipo="texto", x=.6, y=.12, txt="MONEY 5", tam=.075, t0=L(374.6), dur=.6),
            dict(tipo="texto", x=.74, y=.69, txt="FOLES", tam=.05, t0=L(378.1), dur=.5),
            dict(tipo="linea", pts=[[.79, .66], [.75, .63]], flecha=True, t0=L(378.6), dur=.3)]
     T = Toma("T4a_servilleta", 0, DUR)
@@ -177,7 +204,9 @@ def T4a():
     T.cam(L(352.0), x=dx, z=dz, y=0, dist=7.5, incl=66, giro=-4, fov=40)       # «D, for direct snap»
     T.cam(L(355.5), x=w(.72, .9)[0], z=w(.72, .9)[1], y=0, dist=10.0, incl=68, giro=-8, fov=40)    # Clemson '12 al centro (árbol abajo)
     T.cam(L(361.3), x=1.5, z=4.2, y=0, dist=11.5, incl=50, giro=-20, fov=40)   # «drew it on a napkin»: rasante, se ve el papel
-    T.cam(L(366.6), x=qx, z=qz, y=0, dist=8.0, incl=64, giro=-8, fov=40)       # el QB atrapa la de 2
+    T.cam(L(364.2), x=1.2, z=1.5, y=0, dist=15.0, incl=64, giro=-14, fov=40)   # «Clemson ran it…»: papel entero, CLEMSON se lee
+    T.cam(L(367.0), x=1.2, z=1.3, y=0, dist=14.6, incl=64, giro=-12, fov=40)
+    T.cam(L(368.0), x=qx, z=qz, y=0, dist=8.0, incl=64, giro=-8, fov=40)       # el QB atrapa la de 2
     T.cam(L(371.0), x=0, z=0, y=0, dist=16.0, incl=72, giro=6, fov=40)
     T.cam(L(374.2), x=w(.55, .14)[0], z=w(.55, .14)[1], y=0, dist=9.0, incl=63, giro=2, fov=40)   # «Money 5» (sostenida: se lee entero)
     T.cam(L(376.7), x=w(.56, .15)[0], z=w(.56, .15)[1], y=0, dist=9.0, incl=63, giro=4, fov=40)
@@ -196,8 +225,8 @@ def T4b():
     L = lambda g: round(g - G0, 2)
     js, balon = TM.reparto()
     papel = {"qb": (12, "Barkley"), "rb": (33, "Langford"), "te2": (81, "Meredith"), "wr2": (17, "Jeffery"), "wr1": (14, "Thompson"),
-             "te1": (85, ""), "lt": (75, ""), "lg": (63, ""), "c": (67, ""), "rg": (68, ""), "rt": (70, "")}
-    dnum = {"de1": 97, "dt1": 98, "dt2": 94, "de2": 93, "lb1": 55, "lb2": 54, "cb1": 29, "cb2": 26, "s1": 22, "s2": 31, "s3": 35}
+             "te1": (85, ""), "lt": (72, ""), "lg": (71, ""), "c": (65, ""), "rg": (62, ""), "rt": (70, "")}
+    dnum = {"de1": 96, "dt1": 98, "dt2": 93, "de2": 97, "lb1": 55, "lb2": 54, "cb1": 29, "cb2": 26, "s1": 22, "s2": 41, "s3": 24}
     for j in js:
         if j["id"] in papel:
             j["eq"], (j["num"], j["nombre"]) = "CHI", papel[j["id"]]
@@ -213,15 +242,15 @@ def T4b():
              [L(401.9), S - .2], [L(403.3), S], [DUR, S + 2.9]]
     T = Toma("T4b_bears", 0, DUR)
     T.capa(TM.estadio_dia())
-    cap_jug(T, js, balon, reloj, dict(EQUIPOS_EXTRA))
+    cap_jug(T, js, balon, reloj, dict(EQUIPOS_EXTRA), ofensiva="CHI")
+    bx, bz = encuadre.pos(next(j for j in js if j["id"] == "qb")["ruta"], F)      # donde Barkley está parado (arco y aro van a ÉL)
     CX, CZ = 50.0, 9.9                                   # donde atrapa Barkley (espejo de Foles, sin fuente del punto)
-    it = [dict(tipo="etiqueta", sigue="te2", titulo="CAMERON MEREDITH", sub="#81 · WR", t0=L(385.0), t1=L(386.6), color=CIAN, alto=.1),
-          dict(tipo="etiqueta", sigue="qb", titulo="MATT BARKLEY", sub="#12 · QB", t0=L(386.2), t1=L(391.6), color=CIAN, alto=.11),
+    it = [dict(tipo="etiqueta", sigue="te2", titulo="CAMERON MEREDITH", sub="#81 · WR", t0=L(385.1), t1=L(386.9), color=CIAN, alto=.1),
+          dict(tipo="etiqueta", sigue="qb", titulo="MATT BARKLEY", sub="#12 · QB", t0=L(387.2), t1=L(391.6), color=CIAN, alto=.11),
           dict(tipo="chispas", sigue="qb", t0=L(387.35), color=CIAN, n=110),
           # «the same end zone as the Super Bowl»: el pase de Foles (13 meses después) se dibuja encima del de Barkley
-          dict(tipo="zona", x=CX, z=CZ, r=2.6, t0=L(396.9), t1=L(401.0), color=CIAN),
-          dict(tipo="arco", de=[41.3, 2.0, 4.2], a=[CX, 1.25, CZ], alto=1.6, t0=L(397.2), dur=.9, t1=L(401.0), color="#e9fbff"),
-          dict(tipo="arco", de=[42.4, 2.0, 4.2], a=[51.0, 1.25, 9.9], alto=1.7, t0=L(398.3), dur=.9, t1=L(401.0), color=CIAN),
+          dict(tipo="zona", x=bx, z=bz, r=2.2, t0=L(396.9), t1=L(401.0), color=CIAN),
+          dict(tipo="arco", de=[42.4, 2.0, 4.2], a=[bx, 1.3, bz], alto=1.7, t0=L(397.6), dur=.9, t1=L(401.0), color=CIAN),
           # el señuelo: Jeffery
           dict(tipo="etiqueta", sigue="wr2", titulo="ALSHON JEFFERY", sub="#17 · WR · DECOY", t0=L(403.4), t1=L(408.5), color=CIAN, alto=.1),
           dict(tipo="zona", sigue="wr2", r=2.2, t0=L(406.4), t1=DUR, color=CIAN),
@@ -256,7 +285,7 @@ def T5():
     SN = 2.0                                               # t de jugada del snap
     HO, PI, TH, CA = SN + .8, SN + 1.7, SN + 2.9, SN + 4.2   # entrega a White · pitch a Amendola · Amendola lanza · le llega a Brady
     BX, BZ = LOS - 14.0, 15.5                              # Brady solo, por la banda derecha de NE (z+ mirando a −x es su izquierda… da igual: sin fuente)
-    js = linea_of("NE", LOS, d, SN, [77, 62, 60, 71, 61], pase=False, prefijo="o")
+    js = linea_of("NE", LOS, d, SN, [77, 62, 60, 69, 71], pase=False, prefijo="o")
     js += [jugador("qb", "NE", 12, "Brady", "QB",
                    [[0, LOS + 4.8, 0], [SN, LOS + 4.8, 0], [HO, LOS + 4.2, -1.2], [SN + 1.6, LOS + 3.2, 1.5], [SN + 2.6, LOS - 1.5, 8.0],
                     [CA - .3, BX + 1.4, BZ - .6], [CA, BX, BZ], [CA + .8, BX - 1.6, BZ + .4], [CA + 9, BX - 2.0, BZ + .5]],
@@ -264,52 +293,53 @@ def T5():
                    mira=[[-9, -90], [HO - .3, [LOS + 4.4, -2.4]], [SN + 1.3, None], [CA - 1.2, [LOS + 6.5, 4.0]], [CA + .5, None]],
                    piel="#e0b896", alto=1.03),
            jugador("rb", "NE", 28, "White", "RB",
-                   [[0, LOS + 5.2, -1.6], [SN, LOS + 5.2, -1.6], [HO, LOS + 4.6, -3.0], [PI, LOS + 3.6, -6.0], [SN + 9, LOS + 1.0, -10]],
+                   [[0, LOS + 5.2, -1.6], [SN, LOS + 5.2, -1.6], [HO, LOS + 4.6, -3.0], [PI, LOS + 3.6, -6.0], [PI + .35, LOS + 2.7, -7.8], [PI + .8, LOS + .8, -9.8], [SN + 9, LOS - 1.0, -11]],
                    poses=[[-9, "escopeta"], [SN, "corre"], [HO - .1, "recibe", {"dur": .3}], [PI - .35, "pitch", {"dur": .45}], [PI + .2, "corre"]],
                    mira=[[-9, -90], [SN, None]], piel="#4a2e1e"),
            jugador("wr", "NE", 80, "Amendola", "WR",
-                   [[0, LOS + .8, -10.0], [SN, LOS + .8, -10.0], [SN + .9, LOS + 2.6, -8.2], [PI, LOS + 4.0, -6.4], [TH - .3, LOS + 5.2, -3.0],
+                   [[0, LOS + .8, -10.0], [SN, LOS + .8, -10.0], [SN + .9, LOS + 4.0, -9.4], [PI, LOS + 5.9, -7.4], [TH - .3, LOS + 6.0, -3.4],
                     [TH, LOS + 5.4, -2.2], [TH + .8, LOS + 5.3, -1.6], [SN + 9, LOS + 5.0, -1.2]],
                    poses=[[-9, "stance2"], [SN, "corre"], [PI - .05, "recibe", {"dur": .3, "mezcla": .15}], [PI + .2, "corre"], [TH - .55, "lanza", {"dur": 1.1}], [TH + .9, "erguido"]],
                    mira=[[-9, -90], [SN, None], [TH - .5, [BX, BZ]], [TH + .9, None]], piel="#e0b896")]
-    js += [corredor("wr2", "NE", 87, "", "TE", [[0, LOS + .9, 4.3], [SN + 1.5, LOS - 4, 3.0], [SN + 3.2, LOS - 9, -2.0], [SN + 9, LOS - 12, -5]], SN, piel="#e0b896", mira0=-90),
+    js += [corredor("wr2", "NE", 87, "", "TE", [[0, LOS + .9, 5.4], [SN + 1.5, LOS - 4, 5.2], [SN + 3.2, LOS - 9, -1.0], [SN + 9, LOS - 12, -5]], SN, piel="#e0b896", mira0=-90),
+           corredor("wr4", "NE", 13, "", "WR", [[0, LOS + 1.4, 9.0], [SN + 1.5, LOS - 8, 6.5], [SN + 3.2, LOS - 13, -3.5], [SN + 9, LOS - 18, -12]], SN, piel="#7a4e33", mira0=-90),   # el 11.º (Dorsett; faltaba)
            corredor("wr3", "NE", 15, "", "WR", [[0, LOS + 1.2, 13.0], [SN + 1.5, LOS - 7, 12.5], [SN + 3.2, LOS - 15, 8.0], [SN + 9, LOS - 20, 4]], SN, piel="#c79a7a", mira0=-90)]
-    js += linea_de("PHI", LOS, d, SN, [91, 99, 96, 55], prefijo="e")
-    js += [corredor("dlb1", "PHI", 58, "", "LB", [[0, LOS - 4.5, -2.0], [SN + 1.0, LOS - 3.0, -5.0], [SN + 3.0, LOS + .5, -8.0], [SN + 9, LOS + 2, -9]], SN, pose0="listo", piel="#4a2e1e", mira0=90),
-           corredor("dlb2", "PHI", 50, "", "LB", [[0, LOS - 4.5, 2.5], [SN + 1.0, LOS - 3.0, -1.5], [SN + 3.0, LOS - .5, -5.5], [SN + 9, LOS + 1, -7]], SN, pose0="listo", piel="#e0b896", mira0=90),
-           corredor("dcb1", "PHI", 21, "", "DB", [[0, LOS - 6, -10.5], [SN + 1.5, LOS - 4, -8.5], [SN + 3.2, LOS - 1, -6.0], [SN + 9, LOS + 1, -4]], SN, pose0="listo", piel="#4a2e1e", mira0=90),
-           corredor("dcb2", "PHI", 24, "", "DB", [[0, LOS - 6, 13.0], [SN + 1.5, LOS - 9, 12.0], [SN + 3.2, LOS - 16, 8.5], [SN + 9, LOS - 21, 5]], SN, pose0="listo", piel="#5e3b26", mira0=90),
+    js += linea_de("PHI", LOS, d, SN, [75, 93, 91, 55], prefijo="e")
+    js += [corredor("dlb1", "PHI", 53, "", "LB", [[0, LOS - 4.5, -2.0], [SN + 1.0, LOS - 3.0, -5.0], [SN + 3.0, LOS + .5, -8.0], [SN + 9, LOS + 2, -9]], SN, pose0="listo", piel="#4a2e1e", mira0=90),
+           corredor("dlb2", "PHI", 95, "", "LB", [[0, LOS - 4.5, 2.5], [SN + 1.0, LOS - 3.0, -1.5], [SN + 3.0, LOS - .5, -5.5], [SN + 9, LOS + 1, -7]], SN, pose0="listo", piel="#e0b896", mira0=90),
+           corredor("dcb1", "PHI", 41, "", "DB", [[0, LOS - 6, -10.5], [SN + 1.5, LOS - 4, -8.5], [SN + 3.2, LOS - 1, -6.0], [SN + 9, LOS + 1, -4]], SN, pose0="listo", piel="#4a2e1e", mira0=90),
+           corredor("dcb2", "PHI", 31, "", "DB", [[0, LOS - 6, 13.0], [SN + 1.5, LOS - 9, 12.0], [SN + 3.2, LOS - 16, 8.5], [SN + 9, LOS - 21, 5]], SN, pose0="listo", piel="#5e3b26", mira0=90),
            corredor("ds1", "PHI", 23, "", "DB", [[0, LOS - 12, -4.0], [SN + 1.5, LOS - 10, -5.5], [SN + 3.2, LOS - 6, -6.5], [SN + 9, LOS - 4, -6]], SN, pose0="listo", piel="#7a4e33", mira0=90),
            corredor("ds2", "PHI", 27, "", "DB", [[0, LOS - 13, 5.0], [SN + 1.5, LOS - 12, 3.0], [SN + 3.2, LOS - 10, -1.0], [SN + 9, LOS - 9, -2]], SN, pose0="listo", piel="#c79a7a", mira0=90),
-           corredor("dnb", "PHI", 32, "", "DB", [[0, LOS - 5, 5.5], [SN + 1.5, LOS - 5, 3.0], [SN + 3.2, LOS - 2.5, -1.0], [SN + 9, LOS - 1, -3]], SN, pose0="listo", piel="#4a2e1e", mira0=90)]
+           corredor("dnb", "PHI", 21, "", "DB", [[0, LOS - 5, 5.5], [SN + 1.5, LOS - 5, 3.0], [SN + 3.2, LOS - 2.5, -1.0], [SN + 9, LOS - 1, -3]], SN, pose0="listo", piel="#4a2e1e", mira0=90)]
     balon = [dict(t0=-9, t1=SN, de="ol2", mano="dos"),
              dict(t0=SN, t1=SN + .4, de="ol2", a="qb", alto=.35, espiral=True, manoDe="dos", manoA="dos"),
              dict(t0=SN + .4, t1=HO, de="qb", mano="dos"),
              dict(t0=HO, t1=HO + .12, de="qb", a="rb", alto=.03, espiral=False, manoDe="dos", manoA="dos"),
-             dict(t0=HO + .12, t1=PI, de="rb", mano="dos"),
+             dict(t0=HO + .12, t1=PI, de="rb", mano="R"),
              dict(t0=PI, t1=PI + .3, de="rb", a="wr", alto=.15, espiral=False, manoDe="R", manoA="dos"),
              dict(t0=PI + .3, t1=TH, de="wr", mano="R"),
              dict(t0=TH, t1=CA, de="wr", a="qb", alto=2.6, espiral=True, manoDe="R", manoA="dos"),
-             dict(t0=CA, t1=CA + 1.3, de="qb", cae=[BX - 2.6, BZ + .3]),
-             dict(t0=CA + 1.3, t1=99, suelo=[BX - 2.6, BZ + .3])]
+             dict(t0=CA, t1=CA + 1.3, de="qb", cae=[BX - 1.3, BZ + 1.4]),
+             dict(t0=CA + 1.3, t1=99, suelo=[BX - 1.3, BZ + 1.4])]
     # RELOJ: formación (3.ª y 5) → «hands off» = snap → normal hasta que Amendola lanza → el balón vuela LENTO con Brady solo
     # («Wide open») → «through Brady's hands» se le cae → «fourth down… failed»: rebobina a la formación (la 4.ª)
-    reloj = [[0, 0], [L(451.6), 1.6], [L(452.4), SN + .05], [L(453.3), HO + .2], [L(454.7), PI], [L(457.3), TH], [L(459.3), TH + .7],
-             [L(461.2), CA - .25], [L(462.6), CA + .15], [L(464.4), CA + 1.6], [L(465.0), 0], [DUR, .3]]
+    reloj = [[0, 0], [L(449.9), 1.6], [L(450.6), SN], [L(451.3), SN + .4], [L(452.6), HO + .1], [L(453.9), HO + .3], [L(455.2), PI + .1], [L(456.0), PI + .35], [L(457.6), TH], [L(459.3), TH + .7],
+             [L(461.0), CA - .15], [L(461.7), CA + .08], [L(463.2), CA + .75], [L(464.4), CA + 1.6], [L(465.0), 0], [DUR, .3]]
     T = Toma("T5_brady", 0, DUR)
     T.capa(TM.estadio_dia())
     cap_jug(T, js, balon, reloj, dict(TM.EQ))
-    it = [dict(tipo="etiqueta", sigue="qb", titulo="TOM BRADY", sub="#12 · QB", t0=L(446.4), t1=L(453.0), color=CIAN, alto=.1),
+    it = [dict(tipo="etiqueta", sigue="qb", titulo="TOM BRADY", sub="#12 · QB", t0=L(446.4), t1=L(452.4), color=NARANJA, alto=.1, sobre=-.08),
           dict(tipo="ruta", puntos=[[LOS, -27], [LOS, 27]], t0=L(448.0), dur=1.0, t1=L(451.6), color=CIAN, ancho=.16, punteada=True),
           dict(tipo="ruta", puntos=[[LOS - 5, -27], [LOS - 5, 27]], t0=L(448.6), dur=1.0, t1=L(451.6), color="#ffd34a", ancho=.16),   # 1.ª y 10 (a 5)
           dict(tipo="etiqueta", sigue="rb", titulo="JAMES WHITE", sub="#28 · RB", foto="sinfoto",   # white.jpg trae «PATRIOTS» en el casco → círculo con el 28
-          t0=L(453.0), t1=L(454.8), color=CIAN, alto=.1),
-          dict(tipo="etiqueta", sigue="wr", titulo="DANNY AMENDOLA", sub="#80 · WR", t0=L(455.1), t1=L(457.9), color=CIAN, alto=.1),
+          t0=L(452.7), t1=L(454.8), color=NARANJA, alto=.1),
+          dict(tipo="etiqueta", sigue="wr", titulo="DANNY AMENDOLA", sobre=-.08, guia=.92, sub="#80 · WR", t0=L(455.1), t1=L(457.2), color=NARANJA, alto=.1),
           dict(tipo="arco", de=[LOS + 5.4, 2.0, -2.2], a=[BX, 1.25, BZ], alto=2.6, t0=L(457.4), dur=.9, t1=L(464.4), color="#e9fbff"),
-          dict(tipo="zona", sigue="qb", r=3.2, t0=L(459.3), t1=L(462.4), color=CIAN),                                      # «Wide open»
-          dict(tipo="etiqueta", sigue="qb", titulo="TOM BRADY", sub="WIDE OPEN", t0=L(459.4), t1=L(460.6), color=CIAN, alto=.11),
+          dict(tipo="zona", sigue="qb", r=3.2, t0=L(459.3), t1=L(462.4), color=NARANJA),                                      # «Wide open»
+          dict(tipo="etiqueta", sigue="qb", titulo="TOM BRADY", sub="WIDE OPEN", t0=L(459.4), t1=L(460.6), color=NARANJA, alto=.11),
           dict(tipo="onda", x=LOS - 2, z=0.0, t0=L(467.6), t1=DUR, color=NARANJA, radio=40, op=[[L(467.6), .9], [DUR, .3]])]       # «And failed.»
-    it += [dict(tipo="marca", sigue=i, simbolo="O", t0=L(465.2) + k * .05, t1=DUR) for k, i in enumerate(["ol0", "ol1", "ol2", "ol3", "ol4", "qb", "rb", "wr", "wr2", "wr3"])]
+    it += [dict(tipo="marca", sigue=i, simbolo="O", t0=L(465.2) + k * .05, t1=DUR, color=NARANJA) for k, i in enumerate(["ol0", "ol1", "ol2", "ol3", "ol4", "qb", "rb", "wr", "wr2", "wr3", "wr4"])]
     T.capa(dict(tipo="holo_nfl", items=it))
     TM.luz_dia(T, sat=[[0, 1.1], [L(459.0), 1.1], [L(459.4), .9], [L(462.4), .9], [L(463.0), 1.1]],
                desenfoque=[[0, 3.5], [L(458.8), 3.5], [L(459.4), 7.5], [L(463.6), 7.5], [L(464.6), 3.0]])
@@ -317,13 +347,15 @@ def T5():
     # → la 4.ª: sube alta
     T.cam(0.0, x=LOS + 2, z=-1.0, y=1.0, dist=30, incl=34, giro=60, fov=40)
     T.cam(L(449.6), x=LOS, z=0.0, y=1.0, dist=24, incl=30, giro=82, fov=40)
-    T.cam(L(453.3), x=LOS + 3.5, z=-3.0, y=1.0, dist=17, incl=26, giro=60, fov=38)
-    T.cam(L(456.9), x=LOS + 2.0, z=2.0, y=1.0, dist=22, incl=28, giro=40, fov=38)
+    T.cam(L(452.0), x=LOS + 4.4, z=-2.6, y=1.0, dist=14, incl=27, giro=78, fov=38)
+    T.cam(L(455.4), x=LOS + 4.6, z=-5.4, y=1.0, dist=13, incl=26, giro=66, fov=38)
+    T.cam(L(457.0), x=LOS + 0.0, z=1.6, y=1.0, dist=27, incl=29, giro=48, fov=38)
     T.cam(L(459.3), x=BX + 2.0, z=BZ - 2.0, y=1.0, dist=14, incl=20, giro=-20, fov=36)
     T.cam(L(461.6), x=BX - .6, z=BZ + .1, y=1.0, dist=7.5, incl=8, giro=135, fov=34)    # 3/4 de FRENTE, a ras: manos, casco y balón
     T.cam(L(463.8), x=BX - 1.3, z=BZ + .2, y=.6, dist=7.0, incl=10, giro=150, fov=34)   # el balón en el pasto, dentro de cuadro
     T.cam(L(465.4), x=LOS + 1.0, z=0.0, y=1.0, dist=30, incl=52, giro=70, fov=40)
     T.cam(DUR, x=LOS + 1.0, z=0.0, y=1.0, dist=34, incl=56, giro=84, fov=40)
+    espejo_z(T)                                              # acta oficial: «D.Amendola pass incomplete short RIGHT to T.Brady» → derecha de NE = −z
     return guarda(T, "T5_brady")
 
 

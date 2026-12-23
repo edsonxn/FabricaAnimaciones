@@ -1,6 +1,6 @@
 {
  "de": 0,
- "a": 28.0,
+ "a": 14.1,
  "ancho": 1920,
  "alto": 1080,
  "modulos": [
@@ -34,16 +34,92 @@
    "dia": true,
    "zonas": {
     "der": {
-     "color": "#0b2347",
-     "color2": "rgba(200,16,46,.07)"
+     "color": "#12418c",
+     "color2": "rgba(255,255,255,.05)"
     },
     "izq": {
-     "color": "#004c54",
-     "color2": "rgba(165,172,175,.06)"
+     "color": "#00616a",
+     "color2": "rgba(255,255,255,.05)"
     }
    },
    "publico": {
-    "densidad": 0.93
+    "densidad": 0.94,
+    "vivo": true,
+    "flashes": false,
+    "euforia": [
+     [
+      0,
+      0.9
+     ],
+     [
+      28,
+      0.9
+     ]
+    ]
+   },
+   "tarde": true,
+   "pisoVivo": {
+    "x": [
+     -20,
+     20
+    ],
+    "z": [
+     -18,
+     18
+    ]
+   },
+   "pasto": [
+    "#3a7a30",
+    "#4c9140"
+   ],
+   "pastoFuera": "#356a2c",
+   "solColor": "#ffd09a",
+   "solK": 7.0,
+   "cieloColor": "#b9cdf6",
+   "sueloColor": "#8a7a4a",
+   "rellenoK": 0.95,
+   "entornoK": 0.75,
+   "niebla": {
+    "color": "#f2d9bd",
+    "densidad": 0.0008
+   },
+   "solDirRayos": [
+    62.0,
+    52.0,
+    -70.0
+   ],
+   "rayosK": 0.022,
+   "flareK": 0.9,
+   "lucesExtra": [
+    [
+     -60,
+     34,
+     30,
+     0.95,
+     "#cfdcff"
+    ]
+   ],
+   "capasPasto": {
+    "n": 22,
+    "alto": 0.1,
+    "dens": 40,
+    "lejos": 44
+   },
+   "briznas": {
+    "n": 406780,
+    "x": [
+     -22,
+     21
+    ],
+    "z": [
+     -22,
+     22
+    ]
+   },
+   "polvoAire": false,
+   "camaraViva": {
+    "mano": 0.5,
+    "golpes": []
    }
   },
   {
@@ -72,30 +148,45 @@
  ],
  "anclas": {},
  "sol": [
-  -56.0,
-  46.0,
-  40.0
+  62.0,
+  52.0,
+  -70.0
  ],
  "fondo": "#04060a",
  "far": 900,
  "near": 0.05,
  "ambientacion": {
-  "ao": 0.8,
-  "bruma": 0.05,
-  "brumaColor": "#c9d5df",
+  "ao": 0.75,
+  "aoRadio": 0.8,
+  "bruma": 0,
   "tinte": [
    1.03,
    1.0,
-   0.96
+   0.965
   ],
-  "sat": 1.1,
-  "contraste": 1.16,
-  "vineta": 0.22
+  "sat": 1.16,
+  "contraste": 1.14,
+  "vineta": 0.22,
+  "sol": 1.0,
+  "solTinte": 0
  },
  "desenfoque": 6.0,
- "focoRango": 0.14,
+ "focoRango": 0.16,
  "sombra": {
-  "min": 6
+  "min": 8,
+  "lejos": 60
  },
- "bloom": 0.6
+ "bloom": 0.45,
+ "bloomRadio": 34,
+ "bloomUmbral": 0.86,
+ "tonemap": true,
+ "dofSano": true,
+ "brumaCielo": false,
+ "topeBrillo": 1.4,
+ "dofMip": true,
+ "obturador": {
+  "n": 8,
+  "angulo": 0.5,
+  "sol": 0.014
+ }
 }

@@ -292,6 +292,7 @@ def dialogo(renglones, y=.70):
     alto = 90 + 110 * len(filas)
     fondo = placa(ancho, alto)
     f_frase = 64
+    sangria = max(250, max(q.width for q, _, _ in filas) + 40)      # 22-dic: «PATRICK CHUNG · NE» se encimaba con su frase
 
     def fn(dt, dur, marcas):
         im = lienzo()
@@ -308,7 +309,7 @@ def dialogo(renglones, y=.70):
             pon(im, q, x0, yy, a, centro=False)
             n = int(len(frase) * clamp(u / max(.6, len(frase) * .045)))
             if n > 0:
-                pon(im, texto(frase[:n], f_frase), x0 + 250, yy - 8, a, centro=False)
+                pon(im, texto(frase[:n], f_frase), x0 + sangria, yy - 8, a, centro=False)
             # onda
             d = ImageDraw.Draw(im)
             escribiendo = n < len(frase)
@@ -649,7 +650,8 @@ def boton(texto_boton="SUBSCRIBE", lema="Every play, rebuilt in 3D", y=.72):
         p.alpha_composite(t, (45, 20))
         return p
     on, off = brillo(b(texto_boton, NARANJA, BLANCO), NARANJA, 14, .8), b("SUBSCRIBED", (60, 66, 74), GRIS)
-    lem = texto(lema, 46, CIAN, "SemiBold Condensed")
+    lem = texto(lema, 46, BLANCO, "SemiBold Condensed")
+    lem_pl = placa(lem.width + 50, lem.height + 26, CIAN, alfa=235)      # §R72: el lema sobre el pasto no se leía
 
     def fn(dt, dur, marcas):
         im = lienzo()
@@ -660,7 +662,8 @@ def boton(texto_boton="SUBSCRIBE", lema="Every play, rebuilt in 3D", y=.72):
             k = 1 - .12 * math.sin((dt - tp) / .25 * math.pi)
         p = on if dt < tp + .12 else off
         pon(im, escala(p, k * (.8 + .2 * suave(dt / .3))), W / 2, H * y, a)
-        pon(im, lem, W / 2, H * y + 95, a * suave((dt - .4) / .3))
+        pon(im, lem_pl, W / 2, H * y + 100, a * suave((dt - .4) / .3))
+        pon(im, lem, W / 2, H * y + 100, a * suave((dt - .4) / .3))
         return bgra(im)
     return fn
 

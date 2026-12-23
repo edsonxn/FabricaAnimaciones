@@ -69,7 +69,7 @@ async function capaEstadio(c) {
       g.rotate(s < 0 ? -Math.PI / 2 : Math.PI / 2);
       g.font = `900 ${Math.round(5.4 * PX)}px Bahnschrift, "Arial Black", sans-serif`;
       g.textAlign = 'center'; g.textBaseline = 'middle';
-      const lblEZ = s < 0 ? 'PHILADELPHIA' : 'NEW ENGLAND';
+      const lblEZ = z.texto ?? (s < 0 ? 'PHILADELPHIA' : 'NEW ENGLAND');
       g.strokeStyle = s < 0 ? 'rgba(165,180,188,.34)' : 'rgba(200,24,52,.32)';
       g.lineWidth = .32 * PX; g.strokeText(lblEZ, 0, 0);
       g.fillStyle = TARDE ? 'rgba(244,246,244,.86)' : 'rgba(232,240,238,.20)'; g.fillText(lblEZ, 0, 0);
@@ -692,11 +692,17 @@ function exteriorPlaza(S, n0, c) {
   const piso = new THREE.Mesh(new THREE.PlaneGeometry(300, 300), new THREE.MeshStandardMaterial({ map: tx, roughness: .9 })); piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; S.add(piso);
   const cm = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false,
     vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-    fragmentShader: 'varying vec3 vP; void main(){ float h = max(vP.y, 0.); vec3 b = vec3(.93, .94, .95), t = vec3(.42, .62, .92); vec3 col = mix(b, t, clamp(pow(h, .6) * 1.2, 0., 1.));'
+    fragmentShader: 'varying vec3 vP; void main(){ float h = max(vP.y, 0.); vec3 b = ' + (c.atardecer ? 'vec3(1., .84, .62), t = vec3(.27, .50, .88)' : 'vec3(.93, .94, .95), t = vec3(.42, .62, .92)') + '; vec3 col = mix(b, t, clamp(pow(h, .6) * 1.2, 0., 1.));'
       + ' col += vec3(1., .93, .78) * pow(max(dot(vP, normalize(vec3(' + (c.solDir || '-.55, .32, -.6') + '))), 0.), 24.) * 1.6; gl_FragColor = vec4(col, 1.); }' });
   const cielo = new THREE.Mesh(new THREE.SphereGeometry(400, 48, 24), cm); cielo.renderOrder = -1; A.posCamara.push(() => cielo.position.copy(A.camera.position)); S.add(cielo);
   // silueta lejana del estadio (anillo de fachada con columnas) para dar escala al contraluz
-  const mF = new THREE.MeshStandardMaterial({ color: '#59616b', roughness: .8, metalness: .2, side: THREE.DoubleSide });
+  const fc = document.createElement('canvas'); fc.width = 4096; fc.height = 512; const fg = fc.getContext('2d');      // [Tlacuache 22-dic] fachada con niveles de cristal, vigas y accesos (antes: cilindro liso)
+  fg.fillStyle = '#c9c4b8'; fg.fillRect(0, 0, 4096, 512);
+  for (const [y, h] of [[60, 120], [220, 110], [365, 147]]) { fg.fillStyle = '#4e6a7c'; fg.fillRect(0, y, 4096, h); for (let x = 0; x < 4096; x += 32) { fg.fillStyle = r() < .3 ? '#ffe2a8' : r() < .5 ? '#6f8fa3' : '#3b5262'; fg.fillRect(x + 3, y + 5, 26, h - 10); } }
+  for (let x = 0; x < 4096; x += 128) { fg.fillStyle = '#e6e1d5'; fg.fillRect(x, 0, 18, 512); }
+  for (let x = 64; x < 4096; x += 512) { fg.fillStyle = '#0d5a60'; fg.fillRect(x, 40, 70, 300); }
+  const ft = new THREE.CanvasTexture(fc); ft.colorSpace = THREE.SRGBColorSpace; ft.anisotropy = 8;
+  const mF = new THREE.MeshStandardMaterial({ map: ft, roughness: .8, metalness: .1, side: THREE.DoubleSide });
   const fach = new THREE.Mesh(new THREE.CylinderGeometry(120, 120, 34, 96, 1, true), mF); fach.position.set(0, 17, 290); S.add(fach);
   const mC = new THREE.MeshStandardMaterial({ color: '#3a4048', roughness: .7 });
   for (let i = 0; i < 40; i++) { const a = Math.PI * (1.15 + i / 40 * .7), col = new THREE.Mesh(new THREE.BoxGeometry(2, 40, 2), mC); col.position.set(Math.cos(a) * 119, 20, 290 + Math.sin(a) * 119); S.add(col); }
@@ -742,7 +748,7 @@ async function capaJugadores(c) {
   for (const j of (c.jugadores || [])) {
     const eq = equipos[j.eq] || {};
     const J = construirJugador(j, eq);
-    if (FICHAS && !j.bronce) fichaJugador(J, j, eq, c);
+    if (FICHAS && (!j.bronce || c.pieza === 'busto')) fichaJugador(J, j, eq, c);
     else if (GLB && !eq.gorra && !j.procedural) vestirModelo(J, GLB, j, eq);
     S.add(J.raiz);
     JUG[j.id] = J;
@@ -943,10 +949,15 @@ function construirJugador(j, eq) {
   const MIRA = j.mira || null;
   const anguloMira = t => {
     if (!MIRA) return null;
-    let q = null; for (const m of MIRA) if (t >= m[0]) q = m;
-    if (!q || q[1] === null) return null;
-    if (Array.isArray(q[1])) { const p = pos(t); return Math.atan2(q[1][0] - p[0], q[1][1] - p[1]); }
-    return q[1] * Math.PI / 180;
+    let q = null, q0 = null; for (const m of MIRA) if (t >= m[0]) { q0 = q; q = m; }
+    const ang = (m, tt = t) => { if (!m || m[1] === null) return null; if (Array.isArray(m[1])) { const p = pos(tt); return Math.atan2(m[1][0] - p[0], m[1][1] - p[1]); } return m[1] * Math.PI / 180; };
+    const sv = J.suaveMira || 0;                 // bustos: el giro entre una mirada y la siguiente dura .3 s, no un cuadro (22-dic)
+    if (sv && q0 && t - q[0] < sv) {
+      const env = x => Math.atan2(Math.sin(x), Math.cos(x)), dif = tt => { const ru = muestra(rumbo, tt); return (ang(q, tt) ?? ru) - (ang(q0, tt) ?? ru); };
+      const d0 = env(dif(q[0])), d = d0 + env(dif(t) - d0);      // el sentido del giro se decide al empezar: si no, al pasar de 180° se volteaba en un cuadro
+      return (ang(q0) ?? muestra(rumbo, t)) + d * sst((t - q[0]) / sv);
+    }
+    return ang(q);
   };
   const POS = (j.poses && j.poses.length) ? j.poses : [[-99, 'erguido']];
   const poseEn = t => {
@@ -1650,11 +1661,11 @@ function etiquetaHolo(it, col, foto, aroEq) {
   // [Neon 21-dic-2026] Ronda 2: Tarjeta AR glassmorphic compacta con leader-line fina, retrato procesado y cero estorbo sobre el balón
   const CON = !!it.sub && it.foto !== false;
   const cv = document.createElement('canvas'); const g0 = cv.getContext('2d');
-  const FT = CON ? 54 : 50, FS = CON ? 34 : 36;
+  const FT = CON ? 54 : 50, FS = it.fs || (CON ? 34 : 36);
   g0.font = `700 ${FT}px Bahnschrift, "Arial Black", sans-serif`; const tw0 = g0.measureText(it.titulo || '').width;
   g0.font = `600 ${FS}px Bahnschrift, "Segoe UI", sans-serif`; const sw0 = it.sub ? g0.measureText(it.sub).width : 0;
   const D = CON ? 186 : 0, BH = it.sub ? (CON ? 114 : 110) : 76, TM = CON ? 14 : 8, LEAD = CON ? 96 : 36;
-  const PW = Math.round(Math.min(680, Math.max(220, (CON ? D + 36 : 0) + Math.max(tw0, sw0) + 64)));
+  const PW = Math.round(Math.min(680, Math.max(it.fs && !it.sub && (it.titulo || '').length <= 3 ? 84 : 220, (CON ? D + 36 : 0) + Math.max(tw0, sw0) + 64)));
   const CW = PW + 24, CH = TM + Math.max(BH, D) + LEAD + 16, X0 = 12, BY = TM + (CON ? (D - BH) / 2 : 0);
   cv.width = CW; cv.height = CH; const g = cv.getContext('2d');
   // Placa angular AR semitransparente oscura
@@ -1663,7 +1674,7 @@ function etiquetaHolo(it, col, foto, aroEq) {
   g.strokeStyle = col; g.lineWidth = 4; g.stroke();
   // Barra de acento vertical derecha + línea guía (leader line) con punto de ancla abajo
   g.fillStyle = col; g.fillRect(X0 + PW - 10, BY, 8, BH);
-  const lx = CW / 2, ly0 = BY + BH, ly1 = CH - 12;
+  const lx = it.guia === undefined ? CW / 2 : X0 + 18 + (PW - 50) * it.guia, ly0 = BY + BH      /* it.guia 0..1: de qué lado de la placa baja la guía (la placa se corre al otro lado y no tapa al vecino) */, ly1 = CH - 12;
   g.strokeStyle = col; g.lineWidth = 4; g.beginPath(); g.moveTo(lx, ly0); g.lineTo(lx, ly1 - 6); g.stroke();
   g.fillStyle = '#ffffff'; g.beginPath(); g.arc(lx, ly1 - 4, 7, 0, 7); g.fill();
   g.strokeStyle = col; g.lineWidth = 3; g.stroke();
@@ -1698,14 +1709,14 @@ function etiquetaHolo(it, col, foto, aroEq) {
   }
   const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
   const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, fog: false })); sp.renderOrder = 50;
-  sp.center.set(.5, 0); (A.trasRender ? escenaHUD() : A.scene).add(sp);
+  sp.center.set(it.guia === undefined ? .5 : lx / CW, 0); (A.trasRender ? escenaHUD() : A.scene).add(sp);
   const kAlto = CON ? (it.altoFoto || .145) / (it.alto || .085) * CH / (D + LEAD) : CH / 168;
   const fn = t => {
     const e = cl((t - it.t0) / .14), s = it.t1 !== undefined ? 1 - cl((t - it.t1) / .14) : 1, v = Math.min(e, s);
     sp.visible = v > .01 && (it._G ? it._G.foto : it._plano ? false : true); if (!sp.visible) return;
     const J = JUG[it.sigue]; if (!J) return; J.poner(tJ(J, t));
     // [Neon 21-dic-2026] Ronda 3: anclaje milimétrico sobre el casco del totem (sin desplazamiento lateral que apunte al vacío)
-    const p = J.cabezaMundo(); p.y += .08 + (it.sube || 0); sp.position.copy(p);
+    const p = J.cabezaMundo(); p.y += (it.sobre ?? .08) + (it.sube || 0); sp.position.copy(p);      // it.sobre: altura de la punta sobre la cabeza (−.1 = toca el casco)
     const d = A.camera.position.distanceTo(p), k = d * Math.tan(A.camera.fov * Math.PI / 360) * 2 * (it.alto || .085) * kAlto, rb = A.rebote ? A.rebote(e) : 1;
     const ndcTop = p.clone().addScaledVector(A.camera.up, k * rb).project(A.camera);
     if (ndcTop.y > 0.87) {
@@ -1807,13 +1818,19 @@ function balonHeroe(it, S) {
   const b = new THREE.Mesh(geo, cuero); b.castShadow = true;
   const grp = new THREE.Group(), cuerpo = new THREE.Group(); cuerpo.add(b); grp.add(cuerpo);
   const cord = new THREE.MeshStandardMaterial({ color: '#f4f1ea', roughness: .55 });
-  const costura = new THREE.Mesh(new THREE.BoxGeometry(.012 * M, .085 * M, .006 * M), cord); costura.position.z = Rr * .985; cuerpo.add(costura);
-  for (let i = -3; i <= 3; i++) { const l = new THREE.Mesh(new THREE.BoxGeometry(.034 * M, .0075 * M, .008 * M), cord); l.position.set(0, i * .0125 * M, Rr * .99); cuerpo.add(l); }
+  if (it.espiral) {                             // [Tlacuache 22-dic] v3: agujetas que siguen la curva del cuero, centradas y hundidas
+    const R = y => Rr * Math.pow(1 - (y / L) ** 2, .72), tubo = (p, r) => { const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(p), 24, r, 10), cord); m.castShadow = true; cuerpo.add(m); }, Z = L * .34;
+    tubo([...Array(13)].map((_, i) => { const y = -Z + 2 * Z * i / 12; return new THREE.Vector3(0, y, R(y)); }), Rr * .028);
+    for (let i = 0; i < 8; i++) { const y = -Z * .86 + 1.72 * Z * i / 7; tubo([-1, -.5, 0, .5, 1].map(k => new THREE.Vector3(Math.sin(k * .22) * R(y), y, Math.cos(k * .22) * R(y) * (1.012 - .02 * k * k))), Rr * .03); }
+  }
+  const costura = new THREE.Mesh(new THREE.BoxGeometry(.012 * M, .085 * M, .006 * M), cord); costura.position.z = Rr * .985; if (!it.espiral) cuerpo.add(costura);
+  if (!it.espiral) for (let i = -3; i <= 3; i++) { const l = new THREE.Mesh(new THREE.BoxGeometry(.034 * M, .0075 * M, .008 * M), cord); l.position.set(0, i * .0125 * M, Rr * .99); cuerpo.add(l); }
   cuerpo.rotation.x = Math.PI / 2;                            // eje largo a lo largo de z local
+  if (it.espiral) { cuero.color.set('#4f2410'); cuero.roughness = .62; cuero.clearcoat = .14; cuero.bumpScale = 2.2; }      // [Tlacuache 21-dic] v3: cuero oscuro que no se quema al sol, gira en ESPIRAL y enseña las agujetas
   const k = it.escala || 1; grp.scale.setScalar(k);
   const [x, y, z] = it.pos || [0, 1, 0], e = it.eje || [0, 0, 0]; grp.rotation.set(e[0] * Math.PI / 180, e[1] * Math.PI / 180, e[2] * Math.PI / 180); S.add(grp);
   const d = it.desliza || [0, 0, 0];
-  return t => { grp.position.set(x + d[0] * t, y + d[1] * t, z + d[2] * t); cuerpo.rotation.z = t * (it.giroVel ?? .35) * Math.PI * 2; };
+  return t => { grp.position.set(x + d[0] * t, y + d[1] * t, z + d[2] * t); if (it.espiral) cuerpo.rotation.y = Math.PI + t * it.espiral * Math.PI * 2; else cuerpo.rotation.z = t * (it.giroVel ?? .35) * Math.PI * 2; };
 }
 function confeti(it, S) {
   // [Neon 21-dic-2026] Ronda 6: Confeti 3D metálico foil en 3 profundidades (incluyendo piezas grandes de primer plano con bokeh `escala`)
@@ -1841,22 +1858,38 @@ function servilleta(it, S) {
   b.fillStyle = '#f4f0e6'; b.fillRect(0, 0, N, N);
   for (let i = 0; i < 16000; i++) { const v = 222 + r() * 30 | 0; b.fillStyle = `rgba(${v},${v - 4},${v - 12},.45)`; b.fillRect(r() * N, r() * N, 2, 2); }
   b.strokeStyle = 'rgba(176,166,148,.6)'; b.lineWidth = 3;                    // relieve del borde (dos cuadros + rombitos)
-  for (const m of [30, 46]) b.strokeRect(m, m, N - 2 * m, N - 2 * m);
-  for (let k = 60; k < N - 60; k += 26) for (const [x, y] of [[k, 38], [k, N - 38], [38, k], [N - 38, k]]) { b.beginPath(); b.arc(x, y, 4, 0, 7); b.stroke(); }
+  if (!it.v3) for (const m of [30, 46]) b.strokeRect(m, m, N - 2 * m, N - 2 * m);
+  if (!it.v3) for (let k = 60; k < N - 60; k += 26) for (const [x, y] of [[k, 38], [k, N - 38], [38, k], [N - 38, k]]) { b.beginPath(); b.arc(x, y, 4, 0, 7); b.stroke(); }
   for (const vert of [true, false]) {                                           // pliegues en cruz
     const gr = vert ? b.createLinearGradient(N / 2 - 26, 0, N / 2 + 26, 0) : b.createLinearGradient(0, N / 2 - 26, 0, N / 2 + 26);
     gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(.48, 'rgba(100,88,64,.2)'); gr.addColorStop(.52, 'rgba(255,255,255,.4)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
     b.fillStyle = gr; vert ? b.fillRect(N / 2 - 26, 0, 52, N) : b.fillRect(0, N / 2 - 26, N, 52);
   }
+  let rel = null;
+  if (it.v3) {                                    // [Tlacuache 21-dic] v3: gofrado en rombos + borde repujado como relieve, tono crema que no se quema al sol
+    b.globalCompositeOperation = 'multiply'; b.fillStyle = '#c3b69c'; b.fillRect(0, 0, N, N);
+    for (const v of [0, 1]) { const q = v ? b.createLinearGradient(N / 2 - 70, 0, N / 2 + 70, 0) : b.createLinearGradient(0, N / 2 - 70, 0, N / 2 + 70); q.addColorStop(0, '#ffffff'); q.addColorStop(.47, '#c9bda6'); q.addColorStop(.5, '#8f8265'); q.addColorStop(.53, '#d8cfbc'); q.addColorStop(1, '#ffffff'); b.fillStyle = q; v ? b.fillRect(N / 2 - 70, 0, 140, N) : b.fillRect(0, N / 2 - 70, N, 140); }      // pliegues marcados
+    b.globalCompositeOperation = 'source-over'; b.strokeStyle = 'rgba(96,82,58,.13)'; b.lineWidth = 1.6; for (let k = -N; k < N; k += 16) { b.beginPath(); b.moveTo(k, 0); b.lineTo(k + N, N); b.moveTo(k + N, 0); b.lineTo(k, N); b.stroke(); }      // gofrado
+    const rc = document.createElement('canvas'); rc.width = rc.height = 2048; const q = rc.getContext('2d'); q.fillStyle = '#808080'; q.fillRect(0, 0, 2048, 2048);
+    q.strokeStyle = 'rgba(40,40,40,.55)'; q.lineWidth = 3; for (let k = -2048; k < 2048; k += 26) { q.beginPath(); q.moveTo(k, 0); q.lineTo(k + 2048, 2048); q.moveTo(k + 2048, 0); q.lineTo(k, 2048); q.stroke(); }
+    q.fillStyle = '#808080'; q.fillRect(0, 0, 2048, 170); q.fillRect(0, 1878, 2048, 170); q.fillRect(0, 0, 170, 2048); q.fillRect(1878, 0, 170, 2048);
+    q.strokeStyle = '#1c1c1c'; q.lineWidth = 9; for (const m of [44, 150]) q.strokeRect(m, m, 2048 - 2 * m, 2048 - 2 * m);
+    q.fillStyle = '#1c1c1c'; for (let k = 78; k < 2000; k += 38) for (const [x, y] of [[k, 97], [k, 1951], [97, k], [1951, k]]) { q.beginPath(); q.ellipse(x, y, 13, 13, 0, 0, 7); q.fill(); }
+    rel = new THREE.CanvasTexture(rc); rel.anisotropy = 8;
+    b.strokeStyle = 'rgba(96,80,54,.55)'; b.lineWidth = 3; for (const m of [22, 75]) b.strokeRect(m, m, N - 2 * m, N - 2 * m);
+    b.fillStyle = 'rgba(96,80,54,.42)'; for (let k = 39; k < 1000; k += 19) for (const [x, y] of [[k, 48], [k, 975], [48, k], [975, k]]) { b.beginPath(); b.arc(x, y, 6, 0, 7); b.fill(); }
+  }
   const cv = document.createElement('canvas'); cv.width = cv.height = N; const g = cv.getContext('2d');
   const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
-  const an = it.ancho || 10, geo = new THREE.PlaneGeometry(an, an, 30, 30), pa = geo.attributes.position;
+  const SG = it.v3 ? 120 : 30, an = it.ancho || 10, geo = new THREE.PlaneGeometry(an, an, SG, SG), pa = geo.attributes.position;
   for (let i = 0; i < pa.count; i++) {                                         // papel no del todo plano: esquinas levantadas, ondita
     const x = pa.getX(i) / an, y = pa.getY(i) / an, e = Math.pow(Math.max(Math.abs(x), Math.abs(y)) * 2, 6);
     pa.setZ(i, e * an * .018 + Math.sin(x * 9 + y * 5) * an * .002 + (Math.abs(x) < .012 || Math.abs(y) < .012 ? an * .0015 : 0) + an * .003);
+    if (it.v3) { const cr = v => Math.exp(-((v / .012) ** 2)), cu = (1 - Math.cos(Math.min(Math.abs(x), .5) * 6.283 * 2)) * (1 - Math.cos(Math.min(Math.abs(y), .5) * 6.283 * 2));      // cada cuarto abombado, el pliegue en valle
+      pa.setZ(i, pa.getZ(i) + an * (.0042 * cu - .0050 * Math.max(cr(x), cr(y)) + .006 + .0022 * Math.sin(x * 31 + y * 13) * Math.sin(y * 27))); }
   }
   geo.computeVertexNormals();
-  const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, roughness: .92, side: THREE.DoubleSide }));
+  const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, roughness: .92, side: THREE.DoubleSide, bumpMap: rel, bumpScale: rel ? 2.4 : 1 }));
   m.castShadow = true; m.receiveShadow = true; const grp = new THREE.Group(); grp.add(m); m.rotation.x = -Math.PI / 2; S.add(grp);
   const [px, pz] = it.pos || [0, 0], giro = (it.giro || 0) * Math.PI / 180;
   const tinta = it.tinta || '#1c347e';
@@ -1881,7 +1914,7 @@ function servilleta(it, S) {
     g.drawImage(base, 0, 0); g.strokeStyle = tinta; g.fillStyle = tinta; g.lineCap = 'round'; g.lineJoin = 'round';
     T.forEach((q, i) => { const u = us[i]; if (u <= 0) return; g.globalAlpha = .92;
       if (q.tipo === 'texto') { g.save(); g.font = `${Math.round((q.tam || .07) * N)}px "Ink Free", "Segoe Print", "Comic Sans MS", cursive`; g.textBaseline = 'middle';
-        const w = g.measureText(q.txt).width; g.beginPath(); g.rect(q.x * N - 4, q.y * N - N * .1, w * u + 8, N * .2); g.clip(); g.fillText(q.txt, q.x * N, q.y * N); g.restore(); return; }
+        const w = g.measureText(q.txt).width; g.beginPath(); g.rect(q.x * N - 4, q.y * N - N * .1, w * u + 8, N * .2); g.clip(); g.fillText(q.txt, q.x * N, q.y * N); if (it.v3) { g.lineWidth = .0046 * N; g.strokeText(q.txt, q.x * N, q.y * N); } g.restore(); return; }
       if (q.tipo === 'X') { linea(q.P, Math.min(1, u * 2), .007); if (u > .5) linea(q.P2, (u - .5) * 2, .007); return; }
       const fin = linea(q.P, u, q.tipo === 'aro' ? .006 : q.tipo === 'tacha' ? .008 : .0065, q.punteada);
       if (q.flecha && u >= .98) { const P = q.P, a = P[P.length - 1], c = P[Math.max(0, P.length - 8)], ang = Math.atan2(a[1] - c[1], a[0] - c[0]);
@@ -1967,7 +2000,7 @@ function glowFicha() {
 function fichaJugador(J, j, eq, c) {
   // [Neon 21-dic-2026] TOTEM TÁCTICO NFL PRO: base metálica biselada + LED empotrado + torso atlético + casco con visor oscuro (sin oblea flotante)
   const [cC, cA, cN] = (c.fichaColores || {})[j.eq] || FICHA_COL[j.eq] || FICHA_COL[String(j.eq).split('_')[0]] || [eq.casco || eq.camiseta || '#888888', eq.numero || '#ffffff', eq.numero || '#ffffff'];
-  const esOf = j.eq === (c.ofensiva || 'PHI');
+  const esOf = String(j.eq).split('_')[0] === (c.ofensiva || 'PHI');
   const colHolo = new THREE.Color(esOf ? CIAN : (j.eq === 'REF' ? '#ffffff' : NARANJA));
   const raiz = J.raiz; raiz.traverse(o => { if (o.isMesh) o.visible = false; });
   const F = new THREE.Group(); raiz.add(F);
@@ -2034,12 +2067,12 @@ function fichaJugador(J, j, eq, c) {
     const vis = sh(new THREE.Mesh(new THREE.CylinderGeometry(.27, .27, .025, 40, 1, false, -Math.PI / 2, Math.PI), mA));
     vis.position.set(0, .06, .06); cascoGrp.add(vis);
   }
-  if (c.pieza === 'busto' && j.eq !== 'REF') J.cascoV3 = V3.piezaBusto(F, j, MALLA(), c.coloresV3);
+  if (c.pieza === 'busto') J.cascoV3 = V3.piezaBusto(F, j, MALLA(), c.coloresV3, eq);
   // aro de base que brilla (y halo en el pasto)
   const aroM = new THREE.MeshBasicMaterial({ color: colHolo, transparent: true, opacity: .88, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, fog: false });
   const aro = new THREE.Mesh(new THREE.RingGeometry(.52 * kLin, .58 * kLin, 64), aroM); aro.rotation.x = -Math.PI / 2; aro.position.y = .016; F.add(aro);
   const haloM = new THREE.MeshBasicMaterial({ map: glowFicha(), color: colHolo, transparent: true, opacity: .34, depthWrite: false, blending: THREE.AdditiveBlending, fog: false });
-  const halo = new THREE.Mesh(new THREE.PlaneGeometry(2.15 * kLin, 2.15 * kLin), haloM); halo.rotation.x = -Math.PI / 2; halo.position.y = .012; F.add(halo);
+  const halo = new THREE.Mesh(new THREE.PlaneGeometry(2.15 * kLin, 2.15 * kLin), haloM); halo.rotation.x = -Math.PI / 2; halo.position.y = .012; F.add(halo); if (j.bronce) { F.remove(halo); F.remove(aro); }
   // estela en el pasto (cinta de las últimas posiciones)
   const NE_ = 16, ep = new Float32Array(NE_ * 2 * 3), ea = new Float32Array(NE_ * 2), idx = [];
   for (let i = 0; i < NE_ - 1; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
@@ -2056,6 +2089,9 @@ function fichaJugador(J, j, eq, c) {
   const lx = tt => cl(acel(tt)[0] * KL, -TOPE, TOPE), lz = tt => cl(acel(tt)[1] * KL, -TOPE, TOPE);
   const agacha = tt => AGACHA[J.poseNom(tt)] ?? 1;
   const ponerOrig = J.poner;
+  if (c.pieza === 'busto') J.suaveMira = .3;
+  // peso 0..1 de una pose con entrada y salida suaves (busto): sin esto la inclinación saltaba en UN cuadro al cambiar de pose y el obturador pintaba dos cascos (22-dic, Burton y Brady)
+  const pesoPose = (tt, n) => { if (c.pieza !== 'busto') return J.poseNom(tt) === n ? 1 : 0; let s = 0; for (let i = -6; i <= 6; i++) s += (J.poseNom(tt + i * .022) === n ? 1 : 0) * (7 - Math.abs(i)); return s / 49; };
   J.poner = tt => {
     ponerOrig(tt);
     const ry = raiz.rotation.y, wx = resorte(lx, tt), wz = resorte(lz, tt);
@@ -2063,19 +2099,22 @@ function fichaJugador(J, j, eq, c) {
     const v = velo(tt), vf = resorte(velo, tt), rb = cl((vf - v) * .026, -.12, .12);
     const poseN = J.poseNom(tt);
     const leanVel = cl(v / 6.8, 0, 1) * .23;
-    const empuje = poseN === 'bloquea' ? (.20 + Math.sin(tt * 24 + j.num) * .075) : 0;
-    const lanzaTwist = poseN === 'lanza' ? Math.sin(tt * 9.5) * .32 : 0;
-    const lanzaPitch = poseN === 'lanza' ? -.12 + Math.sin(tt * 9.5) * .16 : 0;
+    const wB = pesoPose(tt, 'bloquea'), wL = pesoPose(tt, 'lanza'), wA = pesoPose(tt, 'atrapa'), wC = pesoPose(tt, 'celebra');
+    const empuje = wB * (.20 + Math.sin(tt * 24 + j.num) * .075);
+    const lanzaTwist = wL * Math.sin(tt * 9.5) * .32;
+    const lanzaPitch = wL * (-.12 + Math.sin(tt * 9.5) * .16);
     let saltoY = 0, celGiro = 0, celLean = 0;
-    if (poseN === 'atrapa') { saltoY = Math.max(0, Math.sin(cl((tt - 7.7) / .75) * Math.PI)) * .38; celLean = -.14; }
-    else if (poseN === 'celebra') { saltoY = Math.abs(Math.sin(tt * 7.5)) * .22; celGiro = Math.sin(tt * 5.0) * .35; celLean = -.12; }
+    if (poseN === 'atrapa') { saltoY = Math.max(0, Math.sin(cl((tt - 7.7) / .75) * Math.PI)) * .38; }
+    else if (poseN === 'celebra') { saltoY = Math.abs(Math.sin(tt * 7.5)) * .22; }
+    celGiro = wC * Math.sin(tt * 5.0) * .35; celLean = -.14 * wA - .12 * wC;
     if (c.pieza === 'busto' && poseN === 'atrapa') saltoY = Math.sin(cl((tt - (c.saltoAtrapa || 8.08)) / .4) * Math.PI) * .24;     // v3: salto corto, justo en la atrapada (en cámara lenta el largo parecía levitar)
+    if (c.pieza === 'busto' && poseN === 'celebra') saltoY = 0;            // en cámara lenta el brinquito parecía levitar: festeja girando
     F.position.y = saltoY;
     // Sombra de contacto proyectada en el césped: permanece en el suelo y se ensancha/suaviza al saltar [Neon Ronda 5]
     aoDisc.scale.setScalar(1 + saltoY * .62);
     aoMat.opacity = .90 / (1 + saltoY * 1.15);
     const tension = (poseN === 'stance3' || poseN === 'stance2' || poseN === 'listo') ? Math.sin(tt * 4.2 + j.num) * .016 : 0;
-    F.rotation.set(cl(loZ + leanVel + empuje + lanzaPitch + celLean, -.40, .42), lanzaTwist + celGiro, -loX);
+    F.rotation.set(cl(loZ + leanVel + empuje + lanzaPitch + celLean, c.pieza === 'busto' ? -.20 : -.40, c.pieza === 'busto' ? .30 : .42), lanzaTwist + celGiro, c.pieza === 'busto' ? cl(-loX, -.26, .26) : -loX);
     const ag = resorte(agacha, tt), ag0 = agacha(tt);
     const AF = c.fichaAncho ?? .8;
     F.scale.set(AF * (1 + (1 - ag) * .3 - rb * .5), (ag + tension) * (1 + rb), AF * (1 + (1 - ag) * .3 - rb * .5));

@@ -1418,6 +1418,15 @@ Todo es OPT-IN: sin estos interruptores una toma vieja sale igual. Muestra pendi
 
 Trampas: (1) **los reflejos del casco llovían como puntitos**: venían del BLOOM, no del desenfoque; `dofMip=True, topeBrillo=1.4` lo quita en ambos. (2) La niebla cálida a .002 ensucia todo: ≤ .0008. (3) Las letras del pasto van en el PRIMER plano o a un lado del jugador; detrás de él las tapa. (4) La luz pegada al balón mancha el hombro de verde: `balonNFL` la apaga. (5) `pisoVivo` se abre ANTES de crear el campo (lo hace `capaEstadio`): la capa del estadio va antes que la de jugadores.
 
+### 13.v4 Lecciones de rehacer el video completo (22-dic-2026 · Tlacuache)
+- **Dorsales y alineación = ACTA OFICIAL del partido (gamebook PDF de nfl.com), nunca de memoria:** 11 por bando y ningún número de alguien que no jugó. La misma acta dice el LADO del pase («short right»), la yarda final y quién derriba.
+- **Lado equivocado → `espejo_z(T)`** (`videos/nfl_philly_special/atlas/tomas2.py`) voltea la jugada entera: piezas, balón, cámara, globos. La derecha de quien ataca a +x es +z; la de quien ataca a −x es −z.
+- **Globos:** `sobre=` (altura de la punta sobre la cabeza; negativo la baja al casco) y `guia=` (0..1, de qué punto de la placa sale la línea). Con piezas amontonadas, sin esto la punta cae sobre el jugador de ATRÁS.
+- **Encuadre y choques sin GPU:** `python nucleo/atlas3d/nfl/encuadre.py <toma.json> hoja.jpg t1 t2…` y `--choques` antes de formarse en la fila; 0 choques o no se piden cuadros.
+- **Balón a la mano que da a cámara** (si no, el busto lo tapa) y el que derriba se frena para no taparlo al caer.
+- **Entrenadores y árbitro:** busto con gorra y diadema (`cabezaGorra`), con nariz y mentón: sin ellos no se sabe hacia dónde miran.
+- **Lecciones de la rehechura (23-dic):** el QB que retrocede lleva `mira` al campo, nunca `None` (sale de espaldas) · huddle = los once en rueda viendo a Foles (`br15`) · video hecho de tomas propias: el empuje `slideleft` SOLO entre planos distintos (`atlas/llenar_medios.py` escribe `atlas/continuos.json` → `FUNDIDO`), si no el plano se empuja contra sí mismo · toda toma que no cubra su frase entera se une con B-roll en el mismo clip.
+
 ## 14. ACTUALIZACIÓN AAA DEL KIT ATLAS 3D — RONDAS 1, 2 Y 3 (21-dic-2026 · `[Neon 21-dic-2026]`)
 Mejoras opt-in (`calidad: "aaa"`; qué cambia y qué no para las tomas viejas: `atlas3d_capas.md` §12) en `nucleo/atlas3d/atlas.js` y `nucleo/mg_atlas.py`, validadas primero para **Crónicas de Warcraft** y diseñadas desde origen para reutilizarse en **Runa Caída (Elden Ring)**, **Crónicas de Tamriel** y **Radio Yermo**.
 Escena de referencia del nuevo techo del kit (15 s, **8.4 / 10** en primera auditoría → pulido HUD ~9/10; curva medida `Base 4.5 → R1 6.6 → R2 7.6 → R3 Asedio 8.4`): `videos/wow_hardcore_reglas/atlas/asedio_crestagrana/escena.py` + `render_asedio.py`.

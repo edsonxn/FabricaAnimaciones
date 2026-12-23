@@ -63,6 +63,7 @@ function texBusto(num, C) {
   const W = 2048, H = 1024, cv = document.createElement('canvas'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
   const Y = y => (1 - (y - .15) / (1.195 - .15)) * H;
   g.fillStyle = C.jersey; g.fillRect(0, 0, W, H);
+  if (C.rayas) { g.fillStyle = C.rayas; for (let x = 0; x < W; x += 86) g.fillRect(x, 0, 43, H); for (const u of [0, .5, 1]) g.fillRect((u - .062) * W, 0, .124 * W, Y(.72)); }      // árbitro
   g.fillStyle = C.pantalon; g.fillRect(0, Y(.40), W, H - Y(.40));                       // cintura = pantalón
   g.fillStyle = C.franja; g.fillRect(0, Y(.425), W, Y(.40) - Y(.425));                  // cinturón
   g.fillStyle = 'rgba(0,0,0,.10)'; for (const u of [.02, .48, .52, .98]) g.fillRect(u * W - 3, 0, 6, Y(.42));    // costuras laterales
@@ -71,7 +72,7 @@ function texBusto(num, C) {
   // cuello
   g.fillStyle = C.franja; for (const cx of [.25, .75]) { g.beginPath(); g.ellipse(cx * W, Y(1.195), .115 * W, 74, 0, 0, 7); g.fill(); }
   g.fillStyle = 'rgba(0,0,0,.55)'; for (const cx of [.25, .75]) { g.beginPath(); g.ellipse(cx * W, Y(1.195), .092 * W, 50, 0, 0, 7); g.fill(); }
-  const s = String(num ?? ''), alto = 470;
+  const s = C.sinNumero ? '' : String(num ?? ''), alto = 470;
   for (const cx of [.25, .75]) {
     g.save(); g.translate(cx * W, Y(.735)); g.font = `700 ${alto}px Bahnschrift, "Arial Black", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
     const w = g.measureText(s).width; g.scale(Math.min(1.25, 520 / w), 1);
@@ -83,26 +84,55 @@ function texBusto(num, C) {
 export const COL_V3 = {
   PHI: { jersey: '#00616a', numero: '#ffffff', contorno: '#0b1114', franja: '#b9c3c8', pantalon: '#eceeec', casco: '#00525b', cascoMetal: .55, reja: '#10161a', luz: '#29d3ff' },
   NE: { jersey: '#eef0ee', numero: '#12305f', contorno: '#c5203a', franja: '#12305f', pantalon: '#12305f', casco: '#b9c1c8', cascoMetal: .8, reja: '#14233d', luz: '#ff7a1a' },
+  CHI: { jersey: '#f1f2ef', numero: '#0b162a', contorno: '#c83803', franja: '#c83803', pantalon: '#0b162a', casco: '#0d1a33', cascoMetal: .45, reja: '#8f959b', luz: '#29d3ff' },
+  MIN: { jersey: '#4b2580', numero: '#ffffff', contorno: '#ffc62f', franja: '#ffc62f', pantalon: '#f0f0ee', casco: '#43207a', cascoMetal: .5, reja: '#15151a', luz: '#ff7a1a' },
+  REF: { jersey: '#f4f4f2', rayas: '#141414', numero: '#141414', franja: '#141414', pantalon: '#17181a', gorra: '#141414', luz: '#ffffff' },
 };
-export function piezaBusto(F, j, malla, colores) {
+// cabeza con gorra (árbitro, entrenadores): cara lisa de maniquí, gorra con visera y, los entrenadores, diadema con micrófono
+function cabezaGorra(H, C, E, piel, diadema) {
+  const add = (g, m, p = [0, 0, 0], e = [1, 1, 1], r = [0, 0, 0]) => { const o = new THREE.Mesh(g, m); o.position.set(...p); o.scale.set(...e); o.rotation.set(...r); o.castShadow = o.receiveShadow = true; H.add(o); return o; };
+  const mP = new THREE.MeshPhysicalMaterial({ color: piel || '#c79a7a', roughness: .5, sheen: .3 }), mG = new THREE.MeshPhysicalMaterial({ color: C.gorra, roughness: .72, sheen: .5 }), mN = new THREE.MeshStandardMaterial({ color: '#14171b', roughness: .45, metalness: .3 });
+  add(new THREE.SphereGeometry(.38, 36, 28), mP, [0, -.02 * E, 0], [E * .9, E * 1.16, E]);
+  add(new THREE.SphereGeometry(.075, 18, 14), mP, [0, -.07 * E, .385 * E], [E * .8, E * 1.25, E * .95], [-.25, 0, 0]);      // nariz y mentón: se sabe hacia dónde mira
+  add(new THREE.SphereGeometry(.12, 18, 14), mP, [0, -.33 * E, .235 * E], [E * 1.05, E * .75, E * .8]);
+  add(new THREE.CylinderGeometry(.17, .2, .5, 24), mP, [0, -.42 * E, 0], [E, E * .8, E]);
+  add(new THREE.SphereGeometry(.405, 36, 18, 0, Math.PI * 2, 0, Math.PI * .5), mG, [0, .10 * E, -.01 * E], [E * .93, E * .95, E * 1.02]);
+  const vis = new THREE.CylinderGeometry(.30, .31, .035, 40, 1, false, -Math.PI / 2, Math.PI), vp = vis.attributes.position;   // visera curva que nace de la gorra (antes sobresalía por los lados)
+  for (let i = 0; i < vp.count; i++) vp.setY(i, vp.getY(i) - .9 * vp.getX(i) ** 2); vis.computeVertexNormals();
+  add(vis, mG, [0, .15 * E, .20 * E], [E, E, E * 1.4], [.14, 0, 0]);
+  if (!diadema) return;
+  add(new THREE.TorusGeometry(.44, .028, 10, 40, Math.PI), mN, [0, .06 * E, -.03 * E], [E * .9, E * 1.08, E]);
+  for (const s of [-1, 1]) add(new THREE.CylinderGeometry(.13, .13, .09, 24), mN, [s * .37 * E, .02 * E, -.03 * E], [E, E, E], [0, 0, Math.PI / 2]);
+  if (diadema === 'sinMicro') return;           // estatua: solo gorra y diadema
+  const br = new THREE.CatmullRomCurve3([[-.38, .0, -.02], [-.39, -.10, .12], [-.33, -.18, .27], [-.19, -.22, .37]].map(p => new THREE.Vector3(...p)));
+  add(new THREE.TubeGeometry(br, 20, .02, 8), mN, [0, 0, 0], [E, E, E]);
+  add(new THREE.SphereGeometry(.05, 14, 12), mN, [-.19 * E, -.22 * E, .37 * E], [E, E, E]);
+}
+const bronceA = H => H.traverse(o => { if (o.isMesh) o.material = new THREE.MeshPhysicalMaterial({ color: '#7d5a34', roughness: .38, metalness: .9, clearcoat: .25 }); });
+export function piezaBusto(F, j, malla, colores, eq = {}) {
   const C = Object.assign({}, COL_V3[String(j.eq).split('_')[0]] || COL_V3.NE, (colores || {})[j.eq] || {});
+  if (eq.gorra && j.eq !== 'REF') Object.assign(C, { jersey: eq.camiseta, franja: '#d9dde0', pantalon: eq.pantalon || '#1c1f22', gorra: eq.gorra });     // cuerpo técnico
   for (const o of [...F.children]) o.visible = false;       // fuera la ficha anterior (se conserva su animación)
+  if (j.bronce) Object.assign(C, { jersey: '#7d5a34', numero: '#b98d55', contorno: '#4a331c', franja: '#8f6a3f', pantalon: '#6d4d2b', casco: '#7d5a34', reja: '#5d4225' }, C.gorra ? { gorra: '#6d4d2b', sinNumero: true } : {});      // estatua: todo del mismo bronce
   const K = (j.pos === 'OL' || j.pos === 'DL') ? 1.06 : (j.pos === 'DB' || j.pos === 'WR' ? .95 : 1), sh = m => { m.castShadow = m.receiveShadow = true; F.add(m); return m; };
   _gBusto = _gBusto || geoBusto();
   const tela = new THREE.MeshPhysicalMaterial({ color: '#ffffff', map: texBusto(j.num, C), roughness: .62, sheen: .55, sheenRoughness: .45, sheenColor: new THREE.Color('#fff1dc'), bumpMap: malla, bumpScale: .2, clearcoat: .12, clearcoatRoughness: .5 });
+  if (j.bronce) { tela.metalness = .88; tela.roughness = .40; tela.sheen = 0; tela.clearcoat = .25; }
   const b = sh(new THREE.Mesh(_gBusto, tela)); b.scale.set(K, 1, K);
   // base torneada de dos escalones con aro LED empotrado
-  const metal = new THREE.MeshPhysicalMaterial({ color: '#20262e', roughness: .28, metalness: .9, clearcoat: .5, clearcoatRoughness: .2 });
+  const metal = new THREE.MeshPhysicalMaterial({ color: j.bronce ? '#6d4d2b' : '#20262e', roughness: .28, metalness: .9, clearcoat: .5, clearcoatRoughness: .2 });
   sh(new THREE.Mesh(new THREE.LatheGeometry([[0, 0], [.46, 0], [.475, .012], [.475, .055], [.46, .068], [.395, .072], [.385, .082], [.385, .118], [.37, .132], [.25, .152], [0, .156]].map(p => new THREE.Vector2(...p)), 72), metal));
-  const led = new THREE.Mesh(new THREE.TorusGeometry(.43, .013, 10, 72), new THREE.MeshBasicMaterial({ color: new THREE.Color(C.luz).multiplyScalar(1.5) })); led.rotation.x = Math.PI / 2; led.position.y = .074; F.add(led);
+  const led = new THREE.Mesh(new THREE.TorusGeometry(.43, .013, 10, 72), new THREE.MeshBasicMaterial({ color: new THREE.Color(C.luz).multiplyScalar(1.5) })); led.rotation.x = Math.PI / 2; led.position.y = .074; if (!j.bronce) F.add(led);
   // casco real
   const H = new THREE.Group(); H.position.y = 1.345; H.rotation.order = 'YXZ'; F.add(H); const E = .43 * (.5 + K / 2);
+  if (C.gorra) { cabezaGorra(H, C, E, j.piel, j.eq === 'REF' ? false : j.bronce ? 'sinMicro' : true); if (j.bronce) bronceA(H); return H; }
   const mk = (g, m, sin) => { if (!g) return; const o = new THREE.Mesh(g, m); o.castShadow = true; o.receiveShadow = !sin; o.scale.setScalar(E); H.add(o); };
   mk(_casco.concha, new THREE.MeshPhysicalMaterial({ color: C.casco, roughness: .3, metalness: C.cascoMetal, clearcoat: 1, clearcoatRoughness: .16 }));
   mk(_casco.reja, new THREE.MeshPhysicalMaterial({ color: C.reja, roughness: .35, metalness: .55, clearcoat: .6 }), true);      // sin recibir sombra: tan delgada se rayaba sola
   mk(_casco.forro, new THREE.MeshStandardMaterial({ color: '#15181c', roughness: .9 }));
   mk(_casco.correa, new THREE.MeshStandardMaterial({ color: '#f1efe8', roughness: .7 }));
   const cara = new THREE.Mesh(new THREE.SphereGeometry(.33, 24, 18), new THREE.MeshStandardMaterial({ color: '#0b0d10', roughness: .8 })); cara.scale.set(E * 1.05, E * 1.25, E * 1.05); cara.position.set(0, -.02, .015); H.add(cara);
+  if (j.bronce) bronceA(H);
   return H;
 }
 

@@ -25,32 +25,17 @@ def jug(num, nombre, pos, dato, en, a, equipo="PHI", color=N.CIAN, x=.83, y=.38)
 
 
 CAMARA = {}
-FUNDIDO = {}
+_CONT = os.path.join(_AQUI, "atlas", "continuos.json")          # lo escribe atlas/llenar_medios.py: el mismo plano que sigue no se empuja
+FUNDIDO = {i: 0 for i in _json.load(open(_CONT, encoding="utf-8"))} if os.path.exists(_CONT) else {}
 FX = [
     dict(tipo="abre", en=0, dur=.6),
     # ---------------------------------------------------------------- intro (GANCHO: T1 Atlas, la jugada completa)
-    # [Neon 21-dic-2026] Ronda 5: Scorebug broadcast CONTINUO (se atenúa limpio en freeze, wipe 0.14s 15->21 + pulso verde-oro en t=22.72s)
-    mg(N.marcador("PHI", 15, "NE", 12, "2ND", "0:38", "4TH & GOAL", p1_nuevo=21, down_nuevo="TOUCHDOWN +6", reloj_nuevo="0:34",
-                  x=.74, y=.068, compacto=True, pulso_en=11.10, dim_rango=(17.20, 21.35), t_cambio=22.52),
-       0.2, 26.80, [], "marcador gancho continuo"),
-    # 3 micro-impactos cinematográficos calibrados (Snap 11.30s, Throw 16.40s, Catch TD 22.72s)
-    dict(tipo="temblor", en=11.30, dur=.20, amp=12),
-    dict(tipo="zoom", en=11.30, dur=.26, cuanto=.035, entra=.06, sale=.16),
-    dict(tipo="temblor", en=16.40, dur=.18, amp=11),
-    dict(tipo="zoom", en=16.40, dur=.24, cuanto=.04, entra=.05, sale=.15),
-    # Bullet-Time congelado (17.4-21.55): barrido láser + HUD con corte mecánico limpio (sin ghosting en 21.5s)
-    mg(N.scan_freeze(N.CIAN, salida=False), 17.35, 17.72, [], "scan freeze in"),
-    dict(tipo="vineta", de=17.40, a=21.60, color=(3, 8, 16), fuerza=.52, entra=.18, sale=.18),
-    mg(N.telemetria("FREEZE · TRICK PLAY", "#88 TE BURTON  TO  #9 QB FOLES", "OPEN WINDOW · 0 DEFENDERS NEARBY"),
-       17.65, 21.32, [], "telemetria freeze"),
-    mg(N.scan_freeze((255, 206, 68), salida=True), 21.52, 21.86, [], "scan freeze out"),
-    dict(tipo="zoom", en=21.58, dur=.28, cuanto=.048, entra=.05, sale=.18),
-    # Clímax Catch + Touchdown (22.72s): flare anamórfico 100% suave (cero línea dura) + micro-shake + zoom-punch + banner sincronizado
-    dict(tipo="temblor", en=22.72, dur=.28, amp=18),
-    dict(tipo="zoom", en=22.72, dur=.36, cuanto=.060, entra=.06, sale=.24),
-    mg(N.flare_td(cx=.49, cy=.50), 22.66, 23.06, [], "flare catch td"),
-    mg(N.banner_jugada("PHILLY SPECIAL", "4TH & GOAL · 0:34 2ND QTR · SUPER BOWL LII"), "This is the Philly Special",
-       ("most famous trick play in football|fin", .6), [], "banner philly special"),
+    # v3 (21-dic, rehechura): solo datos con fuente; nada de cifras inventadas. El balón y la pintura del pasto cuentan la jugada.
+    mg(N.marcador("PHI", 15, "NE", 12, "2ND", "0:38", "4TH & GOAL"), 5.5, 10.9, [], "marcador gancho"),
+    dict(tipo="zoom", en=11.55, dur=.26, cuanto=.03, entra=.06, sale=.16),
+    dict(tipo="zoom", en=22.10, dur=.36, cuanto=.05, entra=.06, sale=.24),
+    mg(N.sello("PHILLY SPECIAL", N.CIAN, x=.25, y=.17, ang=-5, px=130), "the Philly Special",
+       ("most famous trick play in football|fin", .6), [], "sello philly special"),
     mg(N.rotulo("Rebuilt in 3D", "player by player"), "Today we're rebuilding it in 3D", ("New England lost it|fin", .4), [],
        "rotulo rebuilt"),
     # ---------------------------------------------------------------- contexto
@@ -62,7 +47,7 @@ FX = [
     jug(9, "Nick Foles", "QB", "backup: Wentz tore his ACL", "On the other, the Eagles", ("in December|fin", .6)),
     mg(N.marcador("PHI", 15, "NE", 12, "2ND", "2:04", "XP NO GOOD"), "New England missed the extra point",
        ("Fifteen to twelve, Eagles|fin", 1.0), [], "marcador 15-12"),
-    mg(N.contador(55, "yards on a wheel route", x=.20, y=.30, px=170, sub="Foles to rookie Corey Clement"), "on a wheel route for fifty-five",
+    mg(N.contador(55, "yards on a wheel route", x=.17, y=.30, px=170, sub="Foles to rookie Corey Clement"), "on a wheel route for fifty-five",
        ("for fifty-five yards|fin", 2.6), ["Foles found rookie"], "contador 55"),
     mg(N.marcador("PHI", 15, "NE", 12, "2ND", "0:38", "4TH & GOAL · TIMEOUT PHI"), "Fourth and goal. Thirty-eight seconds left",
        ("called its first timeout|fin", .8), [], "marcador timeout"),
@@ -74,7 +59,7 @@ FX = [
     mg(N.dialogo([("Foles", "“Philly Philly?”", N.CIAN), ("Pederson", "“Yeah, let's do it.”", N.NARANJA)]),
        "Foles looks at his coach", ("Yeah, let's do it|fin", 1.2), ["asks Philly Philly", "Yeah, let's do it"],
        "dialogo banda"),
-    mg(N.sello("PHILLY SPECIAL", N.CIAN, y=.30, ang=6, px=130), "In the huddle, he called it right",
+    mg(N.sello("PHILLY SPECIAL", N.CIAN, x=.80, y=.80, ang=6, px=125), "In the huddle, he called it right",
        ("he called it right Philly Special|fin", 1.2), [], "sello nombre correcto"),
     # ---------------------------------------------------------------- formación (T Atlas: el campo se arma pieza por pieza)
     mg(N.rotulo("The formation", "4th & goal · NE 1-yard line"), "Let's freeze the field", ("piece by piece|fin", .4), [],
@@ -118,15 +103,15 @@ FX = [
     mg(N.carpeta("TRICK PLAYS", "PHILLY SPECIAL", x=.62, y=.42), "kept trick plays in a folder", ("in a folder|fin", 3.2), [],
        "carpeta press taylor"),
     # ---------------------------------------------------------------- brady
-    mg(N.contador(36, "yards · Brady catch, 2015", sub="Patriots vs. Eagles", color=N.NARANJA), "Tom Brady caught a pass",
+    mg(N.contador(36, "yards · Brady catch, 2015", x=.19, y=.66, px=170, sub="Patriots vs. Eagles", color=N.NARANJA), "Tom Brady caught a pass",
        ("for thirty-six yards|fin", 2.2), ["for thirty-six"], "contador 36"),
     mg(N.marcador("PHI", 9, "NE", 3, "2ND", "12:04", "3RD & 5 · PHI 35"), "Third and five, at the Philadelphia thirty-five",
        ("Wide open|fin", .6), [], "marcador brady"),
-    mg(N.sello("DROPPED", N.NARANJA, y=.82, ang=8), "right through Brady's hands", ("And failed|fin", .6), [], "sello dropped"),
+    mg(N.sello("DROPPED", N.NARANJA, x=.20, y=.17, ang=-6, px=150), "right through Brady's hands", ("And failed|fin", .6), [], "sello dropped"),
     # ---------------------------------------------------------------- después
-    mg(N.contador(505, "passing yards · Brady", sub="Super Bowl record ... and lost", color=N.NARANJA, dur_cuenta=.8),
+    mg(N.contador(505, "passing yards · Brady", x=.19, y=.26, sub="Super Bowl record ... and lost", color=N.NARANJA, dur_cuenta=.8),
        "Brady threw for five hundred and five yards", ("And lost|fin", 1.0), ["And lost"], "contador 505"),
-    mg(N.contador(1151, "total yards", sub="most in any NFL game · only 1 punt"),
+    mg(N.contador(1151, "total yards", x=.24, y=.15, px=180, sub="most in any NFL game · only 1 punt"),
        "The two teams combined for", ("only one punt all night|fin", 1.0), ["only one punt"], "contador 1151"),
     jug(55, "Brandon Graham", "DE", "strip-sack · 4Q 2:16", "Brandon Graham stripped the ball", ("Philadelphia won", .1)),
     mg(N.sello("STRIP-SACK", N.NARANJA, x=.30, y=.80, ang=-6, px=140), "stripped the ball from Brady",
@@ -169,7 +154,7 @@ SFX = {
 PISTAS = [
     dict(sfx="multitud", en="Fourth and goal from the one", vol=.35),
     dict(sfx="snap", en="The ball goes to the running back", vol=.7),
-    dict(sfx="rugido", en="Nobody is anywhere near him", vol=.45),
+    dict(sfx="rugido", en="This is the Philly Special", vol=.6),       # la atrapada: la tribuna se levanta
     dict(sfx="sello", en="This is the Philly Special", vol=.6),
     dict(sfx="holo", en="Super Bowl fifty-two", vol=.45),
     dict(sfx="tic", en="for fifty-five yards", vol=.5),

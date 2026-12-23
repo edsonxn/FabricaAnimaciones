@@ -83,3 +83,4 @@ Photorealistic, natural phone-video look. Do not add subtitles, captions, on-scr
 Gancho en `window.fetch` que guarda las URL `flow-content.google/video/<id>?…` + `HTMLAnchorElement.prototype.click` anulado →
 el botón de descarga del recurso dispara la URL → `fetch(url)` en la página y POST a un receptor local (ej.
 `videos/campana_dc_superdaniel/recibe.py`, puerto 18792 con `Access-Control-Allow-Private-Network`). El 8792 dio WinError 10013.
+**Subir ingredientes sin ventana (22-dic-2026, Claude in Chrome):** interceptar `HTMLInputElement.prototype.click` para que el `<input type=file>` quede visible en la página y subirlo con `file_upload`; conserva el nombre del archivo, así que se cita con `@nombre` (clic en la opción + «Añadir a petición»).

@@ -1,14 +1,26 @@
 {
   "canal": "gaia_eterna",
-  "formato": "short",
-  "titulo": "Me hicieron RANA y aun así GANÉ",
-  "descripcion": "Mis 4 mejores jugadas de Solo Shuffle con la sacerdotisa Disciplina… y mi peor error, que también sale (sí, yo).\nRepeticiones en 3D de la arena: dónde estaba cada quien, quién tenía visión y quién no curó.\n\nArenas: Coliseo de Maldraxxus y Ruinas de Lordaeron · World of Warcraft.\n¿Quieres la parte 2? Suscríbete.\n\n#WorldofWarcraft #WoW #PvP #SoloShuffle #Sacerdote #Shorts",
-  "etiquetas": ["World of Warcraft", "WoW PvP", "Solo Shuffle", "Sacerdote Disciplina", "arenas WoW", "Gaia Eterna"],
+  "formato": "horizontal",
+  "titulo": "Me hicieron RANA y aun así GANÉ la arena",
+  "descripcion": "Me aturdieron, me durmieron, me convirtieron en rana… y aun así gané. Mis 4 mejores jugadas de Solo Shuffle con mi sacerdotisa Disciplina, explicadas como si nunca hubieras pisado una arena, y mi peor error (sí, mío).\n\nCon pausas, zoom a la vida de los rivales y repeticiones en 3D para ver dónde estaba cada quien.\n\n0:00 Me hicieron rana y gané\n0:11 La arena, desde arriba\n0:31 Cómo se gana en Solo Shuffle\n0:44 #4 Tres segundos\n1:12 #3 La rana gana\n1:49 Mi peor error\n2:32 #2 Penitencia definitiva\n3:00 #1 Remate en el aire\n3:38 Marcador final\n\nArenas: Coliseo de Maldraxxus y Ruinas de Lordaeron · World of Warcraft.\n\n¿Cuál jugada te gustó más? Dímelo en los comentarios, y suscríbete, que la rana promete volver.\n\n#WorldofWarcraft #WoW #PvP",
+  "etiquetas": [
+    "World of Warcraft",
+    "WoW PvP",
+    "Solo Shuffle",
+    "Sacerdote Disciplina",
+    "arenas WoW",
+    "arena 3v3",
+    "Coliseo de Maldraxxus",
+    "Ruinas de Lordaeron",
+    "Gaia Eterna"
+  ],
   "idiomas": {
     "en": {
       "titulo": "They turned me into a FROG and I still WON",
-      "descripcion": "My 4 best Solo Shuffle plays as a Discipline Priest… and my worst mistake (yes, mine).\n3D replays of the arena: where everyone stood, who had line of sight and who didn't heal.\n\nArenas: Maldraxxus Coliseum and Ruins of Lordaeron · World of Warcraft.\n\n#WorldofWarcraft #WoW #PvP #SoloShuffle #Shorts"
+      "descripcion": "They stunned me, slept me, turned me into a frog… and I still won. My 4 best Solo Shuffle plays as a Discipline Priest, explained as if you had never set foot in an arena, plus my worst mistake (yes, mine).\n\nWith pauses, zooms on enemy health and 3D replays that show where everyone was standing.\n\n0:00 They made me a frog and I won\n0:11 The arena from above\n0:31 How you win in Solo Shuffle\n0:44 #4 Three seconds\n1:12 #3 The frog wins\n1:49 My worst mistake\n2:32 #2 Ultimate Penitence\n3:00 #1 Mid-air finish\n3:38 Final score\n\nArenas: Maldraxxus Coliseum and Ruins of Lordaeron · World of Warcraft.\n\n#WorldofWarcraft #WoW #PvP",
+      "miniatura": "salida/miniatura_en.jpg"
     }
   },
-  "nota": "20-dic: el canal no tiene `yt conectar` (OAuth): la subida va por Studio (Gaia o el usuario) o se conecta antes. Short: título ≤ 40 (31 car.; el EN de 42 solo como traducción)."
+  "nota": "V2 horizontal (22-dic). El canal no tiene OAuth: subida por Studio o conectarlo antes. Capítulos puestos con la línea de tiempo final (242.0 s); recalcular si cambia montar_v2.py --tiempos.",
+  "miniatura": "salida/miniatura.jpg"
 }

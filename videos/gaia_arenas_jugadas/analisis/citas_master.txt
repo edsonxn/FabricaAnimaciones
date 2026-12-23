@@ -1,0 +1,58 @@
+0.00  Me aturdieron, me durmieron, me convirtieron en rana...
+0.00  y aun así los mandé al cementerio. Te lo explico como si nunca hubieras pisado una arena.
+0.02  Tres contra tres. En verde, mi equipo. En rojo, los que me quieren matar.
+0.02  Cada equipo lleva dos que pegan y uno que cura. En el mío, la que cura soy yo.
+0.01  Y la regla de oro es: apaga a quien cura, y los demás se caen solos. Adivina a quién le pegan todos.
+0.00  Estas tres barras son la vida de los rivales. Se vacía una, y ganaste la ronda.
+0.01  Son seis rondas, y en cada una te cambian de compañeros. El que ahorita me cuida, al rato me persigue.
+0.02  Número cuatro. Aquí estoy aturdida: no puedo mover ni un dedo.
+0.01  Para eso existe el trinket: un botón que te libera al instante. Pero lo gastas, y son dos minutos sin él.
+0.01  Ahora mira al guerrero rival. Vida llena, le faltan tres segundos para soltarse... y lo aprieta.
+0.00  Tres segundos, amigo. Guárdate ese dato, porque le va a salir carísimo.
+0.03  Número tres, misma ronda. ¿Ves esa ranita? Soy yo.
+0.00  Desde arriba. Su guerrero está aquí, en medio, con mi paladín y mi maga encima. Su chamán, el que cura, está a diecisiete metros. Y su gran idea fue... volverme rana.
+0.00  Cuando por fin quiere curarlo, mi equipo lo apaga: cinco segundos sin poder hacer nada.
+0.02  Mira la barra del guerrero. Baja, baja... ¿y el botón? Gastado. Adiós.
+0.00  Para ser justa, ahora me toca a mí. Otra ronda, y ese mismo guerrero ya es mi compañero.
+0.02  Le queda una cuarta parte de la vida, y a mí me toca salvarlo.
+0.02  Desde arriba se ve clarito: está a dieciséis metros, y el pilar no me tapa nada. Lo tengo enfrente. El problema... fui yo.
+0.00  Quise curarlo... caminando. Y el juego me regañó en rojo: no puedes hacer eso en movimiento.
+0.07  Ya quieta, le lancé tres curas. Entraron dos. A la tercera le faltó un suspiro... y se me fue. Ahí tocaba algo instantáneo. Anotado.
+0.00  Número dos. Esto se llama Penitencia definitiva: subo volando y disparo luz como metralleta.
+0.00  Fíjate en la maga rival: media vida... una cuarta parte... catorce por ciento.
+0.01  Un golpecito más y se acaba. Pero su chamán, que estaba controlado, aprieta su botón...
+0.00  y en un parpadeo, la maga vuelve con tres cuartos de vida. Así sí se usa, amigo guerrero.
+0.02  Y el número uno. Cambiamos de arena: Ruinas de Lordaeron. El objetivo es este monje.
+0.03  Desde arriba: yo, en el aire, disparando. El monje, allá abajo, con mi compañero encima. ¿Y su sanador? Ni en la foto.
+0.02  Todavía le queda más de la mitad... un tercio... y se acabó.
+0.04  Y fíjate en su botón: ahí sigue, nuevecito. Es de los que guardan las pociones para el jefe final.
+0.03  Ronda ganada en treinta y siete segundos.
+0.01  Al final: tres ganadas, tres perdidas, y cuatro puntos más. ¿Empate? Yo le digo victoria moral.
+0.00  Si te llevas algo de aquí: el botón no se tira, y las curas lentas no se lanzan caminando.
+0.01  ¿Cuál jugada te gustó más? Dímelo en los comentarios, y suscríbete, que la rana promete volver.
+
+--- transcripción ---
+0.0-30.0  Me aturdieron, me durmieron, me convirtieron en rana, y aun así los mandé al cementerio, te lo explico como si nunca hubieras pisado una arena, 3 contra 3, en verde mi equipo, en rojo los que me quieren matar, cada equipo lleva dos que pegan y uno que cura, en el mío la que cura soy yo, y la regla de oro es apaga a quien cura, y los demás se caen solos, adivina a quien le pegan todos.
+31.0-43.0  Estas tres barras son la vida de los rivales, se vacía una y ganaste la ronda, son seis rondas y en cada una te cambian de compañeros, el que ahorita me cuida al rato me persigue.
+44.0-57.0  Número cuatro, aquí estoy aturdida, no puedo mover ni un dedo, para eso existe el trinket, un botón que te libera al instante, pero lo gastas y son dos minutos sin él.
+58.0-71.0  Ahora mira al guerrero rival, vida llena, le faltan tres segundos para soltarse, y lo aprieta, tres segundos amigo, guardate ese dato porque le va a salir carísimo.
+72.0-77.0  Número tres, misma ronda, ves esa ranita? Soy yo.
+77.0-93.0  Desde arriba, su guerrero está aquí, en medio, con mi paladín y mi maga encima, su chamán, el que cura, está a 17 metros, y su gran idea fue, volverme rana.
+94.0-101.0  Cuando por fin quiere curarlo, mi equipo lo apaga, cinco segundos sin poder hacer nada.
+102.0-108.0  Mira la barra del guerrero, baja, baja, y el botón, gastado, adiós.
+110.0-122.0  Para ser justa, ahora me toca a mí, otra ronda, y ese mismo guerrero ya es mi compañero, le queda una cuarta parte de la vida, y a mí me toca salvarlo.
+123.0-132.0  Desde arriba se ve clarito, está a 16 metros, y el pilar no me tapa nada, lo tengo enfrente, el problema fue yo.
+134.0-140.0  Quise curarlo caminando, y el juego me regañó en rojo, no puedes hacer eso en movimiento.
+141.0-151.0  Ya quieta, le lanzé tres curas, entraron dos, a la tercera le faltó un suspiro y se me faltó, ahí tocaba algo instantáneo, anotado.
+152.0-159.0  Número dos, esto se llama penitencia definitiva, subo volando y disparo luz como metralleta.
+160.0-172.0  Fíjate en la maga rival, media vida, una cuarta parte, 14%, un golpecito más y se acaba, pero su chaman, que estaba controlado, aprieta su botón.
+173.0-179.0  Y en un parpadeo, la maga vuelve con tres cuartos de vida, así sí se usa amigo guerrero.
+180.0-187.0  Y el número uno, cambiamos de arena, ruinas de Lordaeron, el objetivo es este monje.
+189.0-199.0  Desde arriba, yo en el aire disparando, el monje allá abajo con mi compañero encima, y su sanador, mía en la foto.
+200.0-206.0  Todavía le queda más de la mitad, un tercio y se acabó.
+207.0-214.0  Y fíjate en su botón, ahí sigue, nuevecito, es de los que guardan las posiciones para el jefe final.
+215.0-217.0  Ronda ganada en 37 segundos.
+218.0-224.0  Al final, tres ganadas, tres perdidas y cuatro puntos más, empate?
+224.0-226.0  Yo le digo, victoria moral.
+227.0-233.0  Si te llevas algo de aquí, el botón no se tira y las curas lentas no se lanzan caminando.
+234.0-240.0  ¿Cuál jugada te gustó más? Dímelo en los comentarios y suscríbete, que la rana promete volver.

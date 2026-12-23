@@ -3,7 +3,7 @@ Compara cada frase del guion con lo que se oye en su tramo y escribe analisis/ci
 import json, os, re, subprocess, sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "..", ".."))
-M = os.path.join(AQUI, "salida", "gaia_arenas_jugadas_MASTER.mp4")
+M = os.path.join(AQUI, "salida", "gaia_arenas_jugadas_v2_MASTER.mp4")
 W = os.path.join(AQUI, "analisis", "master16k.wav")
 subprocess.run(["C:/ffmpeg/bin/ffmpeg", "-v", "error", "-y", "-i", M, "-ac", "1", "-ar", "16000", W], check=True)
 try:

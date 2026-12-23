@@ -60,11 +60,11 @@
      "se hunde"
     ]
    ],
-   "sube0": -100,
+   "sube0": 0,
    "popAdelanto": 1000000.0,
    "desfase": -300,
    "hunde": 302.588,
-   "hundeK": 0.3
+   "hundeK": 0.75
   },
   {
    "tipo": "voxel",
@@ -72,12 +72,13 @@
    "id": "sabana",
    "hondo": 40,
    "sube0": 0,
-   "desfase": 6.838,
-   "hunde": 3.92,
-   "hundeK": 0.25,
+   "desfase": 6.438,
+   "hunde": 4.32,
+   "hundeK": 0.12,
+   "hondoHunde": 75,
    "_horneados": [
     [
-     6.838,
+     6.438,
      "la sabana"
     ]
    ],
@@ -539,7 +540,7 @@
    "fov": 35
   },
   {
-   "t": 6.938,
+   "t": 6.538,
    "u": 0.5,
    "v": 0.50814,
    "y": 5.6986,

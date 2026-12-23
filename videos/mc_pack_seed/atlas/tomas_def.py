@@ -24,7 +24,7 @@ def T1():
 
     def s(a, c, K=8):
         d = math.hypot(a // K * K + 4 - 78, c // K * K + 4 - 72)
-        return 0.0 if d > 46 else round(tp + .05 + (46 - d) / 46 * .8, 3)
+        return 0.0 if d > 30 else round(tp - .75 + (30 - d) / 30 * .55, 3)  # solo lo que tapa el icono: con 46 asomaba el hueco
     M = MU.colina(COLINA, s, MU.orilla(192), t_casc=L("T1", w("intro_0", "waterfall") - .25))
     MU.guarda("T1", M, vacio=True)
 
@@ -75,6 +75,7 @@ def limite(x, z):                                                    # altura lo
 
 
 def T8():
+    MU.LECHO = False                                               # aquí el lecho de tierra y arena ES la toma
     """dos mallas: T8 (terreno con el foso y la mazmorra dentro) y T8tapa (el cerro que lo tapa y se levanta)."""
     import numpy as np
     import random
@@ -98,7 +99,7 @@ def T8():
             M.p(*q, "water", sube=0.0, pop=-5)
     R = random.Random(5)
     for i, (x, z, h) in enumerate(MU.ARBOLES.values()):
-        if math.hypot(x - FOSO[0], z - FOSO[1]) > 17.5:
+        if math.hypot(x - FOSO[0], z - FOSO[1]) > 19:                  # cima2 está en el borde: tapaba la mazmorra, se va con la tapa
             M.roble(x, z, -5, h, semilla=20 + i)
     X, Z, y0 = FOSO[0], FOSO[1], b + 8                               # mazmorra 9×9: piso, muros y generador
     for x in range(X - 5, X + 6):
@@ -124,7 +125,7 @@ def T8():
     for k in [k for k in N.B if k[1] == 0]:
         N.B.pop(k)
     for i, (x, z, h) in enumerate(MU.ARBOLES.values()):
-        if math.hypot(x - FOSO[0], z - FOSO[1]) < 15:
+        if math.hypot(x - FOSO[0], z - FOSO[1]) < 19:
             N.roble(x, z, -5, h, semilla=20 + i)
     N.matas(.04)
     MU.guarda("T8tapa", N)
@@ -330,7 +331,7 @@ def T14():
             T[x, z, :h - 3] = 1; T[x, z, h - 3:h] = 3; T[x, z, h] = 2
     M = MU.Mundo(m, temp=2.0, hum=0.0)
     M.terreno(T, 0, 0, lambda a, c: round(math.hypot(a // 8 * 8 + 4 - 96, c // 8 * 8 + 4 - 100) / 70, 3), MU.orilla(192, r=62, centro=(96, 96)))
-    pos = [(82, 86), (112, 92), (74, 108), (104, 72), (122, 112), (90, 124), (60, 84), (128, 78), (110, 130), (66, 128), (92, 58)]
+    pos = [(82, 86), (112, 92), (70, 112), (104, 72), (126, 108), (62, 98), (60, 78), (128, 78), (134, 94), (72, 72), (92, 58)]   # el claro del frente queda libre: ahí cae el jugador
     for i, (x, z) in enumerate(pos):
         y, s = M.cima(x, z), M.subeR(x, z); h = 4 + i % 3; dx, dz = [(1, 0), (0, 1), (-1, 0), (0, -1)][i % 4]
         for k in range(h): M.p(x, y + k, z, "acacia_log", sube=s, axis="y")
@@ -398,9 +399,9 @@ def T13():
     import random
     R = random.Random(13); M = MU.Mundo(HIELO, temp=0.0, hum=.4, pack="")
     CX, CZ, RA = 44, 88, 25
-    t_hi = L("T13", w("vacia_1", "frozen") - .3)
+    t_hi, t_km = L("T13", w("vacia_1", "frozen") - .3), L("T13", w("vacia_2", "three") - .25)
     t_ic = [L("T13", w("vacia_1", "three") - .15 + i * .3) for i in range(3)]
-    TE = [(80, 44, 15, 30), (112, 60, 11, 20), (54, 24, 12, 24)]
+    TE = [(76, 30, 11, 26), (104, 44, 11, 20), (56, 14, 11, 24)]
     dentro = MU.orilla(128); b = 50; ruido = lambda x, y, z: math.sin(x * .7 + y * .4) + math.sin(z * .6 - y * .5) + math.sin((x + z) * .33)  # noqa: E731
     for x in range(128):
         for z in range(128):
@@ -435,7 +436,10 @@ def T13():
                     e = math.hypot(x - cx + 1.5 * math.sin(y * .5), z - cz + 1.2 * math.cos(y * .4)) + ruido(x, y, z) * .8
                     lim = r * (1 - max(0, y - 12) / h) ** .7 if y >= 12 else r * .95
                     if e < lim and (e > lim - 2.6 or y > h + 9): M.p(x, b + y, z, "snow_block" if y > 12 and e > lim - .9 and ruido(x, y, z) > -.4 else ("blue_ice" if ruido(z, y, x) > 1.2 else "packed_ice"), sube=0.0, pop=round(t + (y / (h + 13)) * .55 + R.random() * .1, 3))
-    ES = (CX + 17, 15, CZ - 3)                                       # la piedra con UNA esmeralda, junto a la boca
+    for k in [k for k in M.B if CX - 17 < k[0] < CX + 5 and 12 <= k[1] < 27 and CZ - 14 < k[2] < CZ + 13 and math.hypot(k[0] - CX, k[2] - CZ) < RA - 7]: M.B.pop(k)   # despeja la vista de la mena
+    for k, q in M.B.items():                                         # la mitad de la cáscara que mira a la cámara se deshace al salir: la cueva queda en corte
+        if k[1] > 13 and k[2] > CZ - 9 and math.hypot(k[0] - CX, k[2] - CZ) < RA + 1: q["fuera"] = round(t_km - .25 + abs(k[0] - CX) * .008 + R.random() * .1, 3)
+    ES = (CX - 10, 15, CZ - 11)                                      # la piedra con UNA esmeralda, a la izquierda de la boca
     for i in range(-3, 4):
         for j in range(-3, 5):
             for k in range(-2, 3):
@@ -463,6 +467,14 @@ def T15():
                 M.p(x, b + y, z, nom, sube=s, fuera=fu)
             if d > 42:
                 for y in range(0, 22): M.p(x, b + y, z, "stone" if y > 9 else "deepslate", sube=s)
+    RP = random.Random(5); arb = [(28, 44), (40, 30), (88, 30), (100, 50), (30, 74), (96, 82), (62, 24), (50, 50), (78, 66), (58, 80), (40, 92), (84, 98)]
+    import numpy as np; M.S = np.zeros((128, 128))
+    for i, (x, z) in enumerate(arb):                                 # «un prado cualquiera»: robles, matas y flores; los del centro se van con el techo
+        d = math.hypot(x - C, z - C); M.S[M.m.loc(x, z)] = round(d / 70, 3)
+        M.roble(x, z, -5, RP.choice((4, 5, 5, 6)), semilla=i + 1, y=b + 27, fuera=round(t_ab + d * .035 - .15, 3) if max(abs(x - C), abs(z - C)) < HA + 4 else MU.NUNCA)
+    for (x, y, z), q in list(M.B.items()):
+        if q["nombre"] == "grass_block" and M.get(x, y + 1, z) is None and RP.random() < .16:
+            M.pon(x, y + 1, z, RP.choice(("short_grass",) * 9 + ("poppy", "dandelion", "dandelion")), sube=q["sube"], pop=q["sube"] + MU.DR + RP.random() * .5, fuera=q.get("fuera", MU.NUNCA))
     F = []
     for x in range(C - HA, C + HA + 1):
         for z in range(C - HA, C + HA + 1):
@@ -521,7 +533,7 @@ def T3():
     M = MU.Mundo(GAL)
     for x in range(30, 103):
         for y in range(65, 86):
-            pil = (x - 66) % 18 == 0
+            pil = (x - 60) % 20 == 0                                 # los pilares caen ENTRE cuadros
             M.p(x, y, 100, "stripped_dark_oak_log" if pil else ("chiseled_stone_bricks" if y in (65, 84) else ("polished_andesite" if y == 85 else "white_terracotta")), sube=round(abs(x - 66) / 160, 3), **({"axis": "y"} if pil else {}))
             if pil: M.p(x, y, 101, "stripped_dark_oak_log", sube=round(abs(x - 66) / 160, 3), axis="y")
         for z in range(101, 124):

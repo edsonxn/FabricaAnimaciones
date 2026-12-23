@@ -49,6 +49,9 @@ class _B(dict):
         return r
 
 
+LECHO = True
+
+
 class Mundo(BQ.Mundo):
     def __init__(self, marco, temp=.8, hum=.4, pack="programmer_art"):
         BQ.PACK = pack
@@ -77,6 +80,9 @@ class Mundo(BQ.Mundo):
                 if 0 <= i < T.shape[0] and 0 <= j < T.shape[1]:
                     V[a, c] = T[i, j, b:]
         V[:, :, 0] = np.where((V[:, :, 0] == 9) | (V[:, :, 0] == 0), np.where(V.any(2), 3, 0), V[:, :, 0])   # fondo bajo la base
+        if LECHO:                                                   # tierra bajo el agua → arena: con el tinte del agua la tierra se ve MORADA
+            up = np.zeros_like(V); up[:, :, :-1] = V[:, :, 1:]
+            V[((V == 2) | (V == 3)) & (up == 9)] = 12
         S = np.array([[sube(a, c) for c in range(n)] for a in range(n)], np.float32)
         self.V, self.S = V, S
         sol = (V != 0) & (V != 9) & (V != 79)
@@ -231,7 +237,24 @@ def guarda(id_, M, extra=None, vacio=False):
             continue
         A[z * n + x] = max(A[z * n + x], y + 1)
     BQ.Mundo.guarda(M, SAL, id_, DR=DR, DP=DP, extra=dict(mapa=info, n=n, alturas=A, marco=M.m.dic(), antorchas=[], **(extra or {})))
+    agua(id_)
     print(id_, len(M.B), "bloques", round(time.time() - t0, 1), "s", flush=True)
+
+
+AGUA = 252                                                          # alfa del agua en el atlas horneado (la original ~180 deja ver el fondo como escalera)
+
+
+def agua(id_):
+    """le da cuerpo al agua: sube el alfa de su casilla en <id>_atlas.png (T8 no: ahí el fondo ES la toma; T13 menos: témpanos)."""
+    from PIL import Image
+    if id_.startswith("T8"):
+        return
+    J = json.load(open(os.path.join(SAL, id_ + ".json"), encoding="utf-8")); k = J["tiles"].get("block/water_still")
+    if k is None:
+        return
+    cel, _, W, H = J["celda"]; f = os.path.join(SAL, id_ + "_atlas.png"); im = Image.open(f).convert("RGBA"); por = W // cel
+    caja = (k % por * cel, k // por * cel, k % por * cel + cel, k // por * cel + cel); q = im.crop(caja); a0 = q.getextrema()[3]
+    q.putalpha(205 if id_ == "T13" else AGUA); im.paste(q, caja); im.save(f); print("  agua", id_, a0, "→", q.getextrema()[3])
 
 
 # ================================================================================================= la colina de pack.png

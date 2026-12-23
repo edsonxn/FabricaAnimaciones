@@ -81,7 +81,7 @@
    "hondo": 40,
    "estrella": "«there was NO waterfall and NO beach» → la colina de pack.png, con su cascada y su playa, se hunde y deja el mapa vacío → principio 1",
    "_horneados": [],
-   "sube0": -100,
+   "sube0": 0,
    "popAdelanto": 1000000.0,
    "desfase": -200,
    "hunde": 201.184,
@@ -1282,19 +1282,58 @@
   {
    "tipo": "ambiente",
    "niebla": {
-    "color": "#c3d3e6",
+    "color": "#16203a",
+    "color2": "#c3d3e6",
+    "mezcla": [
+     [
+      0,
+      1
+     ],
+     [
+      20.53,
+      1
+     ],
+     [
+      20.98,
+      0.12
+     ],
+     [
+      21.38,
+      1
+     ],
+     [
+      21.78,
+      0.12
+     ],
+     [
+      22.23,
+      1
+     ]
+    ],
     "densidad": [
      [
       0,
-      0.03
+      0.006
      ],
      [
-      4.044,
+      1.884,
+      0.006
+     ],
+     [
+      3.6439999999999997,
+      0.02
+     ],
+     [
+      4.643999999999999,
       0.02
      ],
      [
       6.544,
-      0.011
+      0.008
+     ],
+     [
+      15.09,
+      0.006
      ],
      [
       24.36,

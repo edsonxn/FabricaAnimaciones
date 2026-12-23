@@ -99,7 +99,7 @@ def T1():
               estrella="«you've seen this PICTURE» → el icono de 128 px, hecho de 16 384 cubos, se hincha y revienta hacia la cámara → principio 2")]
     # --- cerdo en la playa (en el mismo sitio en que sale en el icono: 95, −25)
     pg = T.sobre(95.5, -24.5)
-    c.append(dict(tipo="ente_mc", modelo="cerdo", x=pg[0], z=pg[2], rumbo=205, t0=0, camina=[[L(t_pig) + .3, pg[0], pg[2]], [L(t_pig) + 2.2, pg[0] - 1.4, pg[2] + .5]],
+    c.append(dict(tipo="ente_mc", modelo="cerdo", x=pg[0], z=pg[2], rumbo=38, t0=0, camina=[[L(t_pig) + .3, pg[0], pg[2]], [L(t_pig) + 2.2, pg[0] + 1.3, pg[2] + .35]],
                   mira=[L(t_pig) - .3, L(t_pig) + .8], t1=hunde + .2, ancla="cerdo", vuelve="el cerdo del icono: sale en la foto y la voz lo nombra"))
     # --- la lista de servidores: renglones del juego que se levantan sobre el agua; cada uno con el mismo icono
     t_sv, t_rp, t_cae = w(i1, "sat") - .1, w(i1, "resource") - .25, w(i2, "almost") + .1
@@ -119,7 +119,7 @@ def T1():
     # --- «nobody on Earth knew WHERE it was»: el mundo se hunde, queda el mapa en blanco, la brújula gira loca
     c.append(dict(tipo="brujula_mc", en=[96, 34, 70], tam=46, t0=L(t_no) + .55, aguja=[[L(t_no), 0], [L(t_wh), 1.6], [L(T.t1), 5.2]], incl=-18, ancla="brujula",
                   estrella="«NOBODY on Earth knew where it was» → la brújula del juego gira sin encontrar nada sobre un mapa en blanco → principio 2"))
-    c.append(AIRE.texto("WHERE?", en=[96, 2, 122], t0=L(t_wh) - .35, tam=3.4, bloque="gold_block", reparte=.55, cae=20,
+    c.append(AIRE.texto("WHERE?", en=[96, 2, 122], t0=L(t_wh) - .35, tam=3.4, bloque="gold_block", reparte=.55, cae=11,
                         estrella="«knew WHERE» → la pregunta cae escrita en bloques de oro sobre el papel → principio 1"))
     # --- espuma de la cascada
     pie = T.p(110.5, 68.3, -30.5)
@@ -128,10 +128,10 @@ def T1():
     ty = w(i1, "years")
     c.append(dict(tipo="ambiente", niebla=dict(color="#b4cff8", densidad=[[0, .0045], [L(ty) - 1.2, .0045], [L(ty) - .3, 0], [L(T.t1), 0]])))
     casc = (114, 72.5, -30.5)
-    cam = [T.camOjo(0, 9.5), T.camOjo(1.4, 16), T.camOjo(t_pic - .1, 20.6), T.camOjo(t_pic + .75, 35), T.camOjo(w(i0, "hill", fin=True), 38.5),
+    cam = [T.camOjo(0, 47), T.camOjo(1.4, 41), T.camOjo(t_pic - .1, 36.5), T.camOjo(t_pic + .75, 37), T.camOjo(w(i0, "hill", fin=True), 38.5),
            T.cam(t_wat + .35, *casc, 30, -4, 20, 34), T.cam(w(i0, "waterfall", fin=True) + .15, *casc, 24, 2, 15, 34),
            T.cam(t_pig - .15, 95.5, 65.9, -24.5, 8.5, 9, 26, 33), T.cam(t_pig + .75, 95.6, 65.8, -24.8, 6.8, 7, 30, 33),
-           T.camP(w(i1, "icon"), [104, 24, 116], 46, 14, 20), T.camP(t_sv + .2, [SA + 1, 21, SC], 40, 6, 14), T.camP(w(i1, "list"), [SA + 2, 35, SC], 46, 4, 8),
+           T.camP(w(i1, "icon"), [104, 24, 116], 46, 14, 20), T.camP(t_sv + .2, [SA + 1, 21, SC], 40, 6, 14), T.camP(w(i1, "list"), [SA + 2, 33, SC], 56, 4, 8),
            T.camP(w(i1, "pack") + .1, [SA + 22, 31, SC], 72, 5, -3), T.camP(w(i1, "years", fin=True), [SA + 19, 31, SC - 6], 92, 10, -6),
            T.camP(t_no - .2, [92, 18, 92], 172, 40, -6), T.camP(t_no + 1.3, [96, 10, 96], 215, 50, 2),
            T.camP(t_wh + .35, [96, 20, 96], 190, 33, 5), T.camP(T.t1, [96, 22, 96], 178, 30, 7)]
@@ -163,8 +163,8 @@ def T2():
     fin = w(i5, "showed") - .05
     ts = [t_uno + (fin - t_uno) * (k / len(orden)) ** .8 for k in range(len(orden) + 1)]
     S2 = (2, -2)                                                   # la isla de la semilla del panorama
-    c.append(dict(tipo="islas_mc", datos=f"{R}/voxel/islas.json", en=[64, 0, 64], paso=PASO, radio=30, cerca=5, altR=9, t0=L(t_g), vel=11, sinCentro=True, tipos=list(range(2, 12)), semilla=3,
-                  fijas=[[S2[0], S2[1], 1, L(w(i5, "seed")) - .1]], descarta=[[a, b, round(L(ts[k]) + .1, 3)] for k, (a, b) in enumerate(orden)], ancla="islas",
+    c.append(dict(tipo="islas_mc", datos=f"{R}/voxel/islas.json", en=[64, 0, 64], paso=PASO, radio=30, cerca=5, altR=9, t0=L(t_g), vel=11, sinCentro=True, tipos=[2, 3, 4, 6, 7, 8, 9, 10, 11], semilla=3,
+                  fijas=[[S2[0], S2[1], 1, L(w(i5, "seed")) - .1]], descarta=[[a, b, round(L(ts[k]) + .1, 3)] for k, (a, b) in enumerate(orden)], caen=[[2, j, round(L(w(i5, "famous")) + .1 + .12 * j, 3)] for j in (-1, 0, 1, 2)] + [[i, j, round(L(w(i5, "famous")) + .5, 3)] for i in (1, 3) for j in (-1, 0, 1)], ancla="islas",
                   puntos=[dict(t=round(L(t_g) + d / 11, 2), que=f"anillo {d} de mundos") for d in (5, 12, 20, 28)] + [dict(t=round(L(q), 2), que="mundo descartado") for q in ts[:-1]],
                   estrella="«two hundred eighty-one TRILLION worlds» → el mismo sitio en miles de semillas: islas distintas hasta el horizonte (terreno real de 10 semillas) → principio 2"))
     c.append(dict(tipo="caja_mc", tam=[46, 58, 46], grosor=1.1, saltos=[[round(L(ts[k]), 3), 64 + a * PASO, 24, 64 + b * PASO] for k, (a, b) in enumerate(orden)] + [[round(L(fin), 3), 64, 24, 64]],
@@ -184,7 +184,7 @@ def T2():
            ig(w(i4, "find") + .3, 64, 14, 64, 118, 26, -8), ig(w(i4, "strangers"), 64, 14, 64, 128, 30, -10), ig(w(i4, "two"), 64, 8, 40, 260, 26, -6), ig(w(i4, "trillion"), 64, 0, -60, 560, 19, 4),
            ig(w(i4, "worlds"), 64, 0, -90, 640, 17, 8), ig(w(i4, "one"), 64, 12, 70, 250, 33, 8), ig(w(i5, "showed") - .2, 64, 18, 68, 190, 30, 2), ig(w(i5, "showed") + 1.0, 64, 24, 64, 92, 16, 22),
            ig(w(i5, "years") - .3, 64, 25, 64, 84, 13, -14), ig(w(i5, "famous") + .2, X2 - 20, 26, Z2 + 20, 170, 20, -4), ig(w(i5, "hiding"), X2, 24, Z2, 100, 13, 14),
-           ig(w(i5, "looked"), X2, 22, Z2 + 10, 104, 9, 8), ig(w(i5, "empty") + .1, X2 - 2, 16, Z2 + 44, 116, 6, 2), ig(T.t1, X2 - 2, 14, Z2 + 44, 92, 4, -4)]
+           ig(w(i5, "looked"), X2, 22, Z2 + 10, 104, 9, 8), ig(w(i5, "empty") + .1, X2 - 2, 16, Z2 + 44, 116, 6, 2), ig(T.t1, X2 - 2, 15, Z2 + 44, 106, 5, -4)]
     T.escribe(c, cam, sol=[-62, 58, 46], desenfoque=[[0, 3], [L(w(i4, "two")), 1.5], [L(w(i4, "worlds")), 0], [L(w(i5, "showed")) + 1, 3.5], [L(T.t1), 3]], aire=dict(nubesY=75, nubesDe=[10, 30]), far=4000, vida=dict(sombraNube=.1))
 
 
@@ -202,9 +202,10 @@ def T4():
     for k, (i, j) in enumerate(esp):
         d = math.hypot(i, j); x, z = 64 + i * PASO, 64 + j * PASO; y = 0 if k == 0 else round((R.random() - .5) * 9, 2)
         cae = t_igual + d * .075; fina = d < 4.6
-        A.append(dict(x=x, y=y, z=z, tipo=R.randrange(2, 12), rot=R.randrange(4), t0=round(t_d + dobl * math.log2(k + 1), 3) if k else -5, fuera=round(cae, 3), fina=fina))
+        A.append(dict(x=x, y=y, z=z, tipo=R.choice((2, 3, 4, 6, 7, 8, 9, 10, 11)) if k else 7, rot=R.randrange(4), t0=round(t_d + dobl * math.log2(k + 1), 3) if k else -5, fuera=round(cae, 3), fina=fina))
         B2.append(dict(x=x, y=y, z=z, tipo=1, rot=0, t0=round(cae + .22, 3), fina=fina, **(dict(oro=round(ORO[i, j], 3)) if (i, j) in ORO else dict(gris=round(t_solo + d * .03, 3)))))
     c = [dict(mapa("T2"), op=[[0, 0], [1, 0]]),
+         dict(tipo="voxel", datos=f"{R0}/voxel/T2.json", id="zona", bloque=T.b, origen=T.marcoMC["O"], op=[[0, 0], [1, 0]], hondo=30, vuelve="invisible: solo da la escala a las partículas"),
          dict(tipo="islas_mc", datos=f"{R0}/voxel/islas.json", lista=A, t0=0, semilla=5, vuelve="los mundos de T2, que la voz vuelve a contar; aquí se DUPLICAN de 1 a miles", puntos=[dict(t=round(t_d + dobl * k, 2), que=f"{2 ** k} mundos") for k in range(1, 12)], ancla="islas",
               estrella="«two to the FORTY-EIGHTH power» → de 1 isla salen 2, 4, 8, 16…: los mundos se DUPLICAN hasta el horizonte → principio 2"),
          dict(tipo="islas_mc", datos=f"{R0}/voxel/islas.json", lista=B2, t0=t_igual + .2, semilla=6, vuelve="los mismos huecos: ahora todos con la MISMA isla",
@@ -269,8 +270,9 @@ def T8():
               mueve=dict(y=[[0, 0], [L(t_sube), 0], [L(t_sube) + 1.0, 46], [L(t_baja), 47], [L(t_baja) + .55, 0]], x=[[L(t_sube), 0], [L(t_sube) + 1.1, 34], [L(t_baja), 34], [L(t_baja) + .5, 0]]),
               _horneados=[[L(t_sube), "el cerro se levanta como tapa"], [L(t_baja) + .5, "la tapa cae"]],
               estrella="«a hidden dungeon UNDERGROUND» → el cerro entero se levanta como una tapa y, cuando resulta ser un bug, vuelve a caer → principio 2")]
+    PT = np.load(os.path.join(MU.SAL, "_pack.npy"))                  # el suelo de verdad (T.sobre daría el fondo del foso)
     # primera búsqueda: cascada y árboles, marcados uno a uno; «NOTHING» = rojo
-    marcas = [(w(p5, "waterfall") - .1, (113.5, 73, -30.5))] + [(w(p5, "trees") - .15 + i * .22, (x + .5, T.m.base + T.sobre(x, z)[1] + h / 2, z + .5)) for i, (x, z, h) in enumerate([MU.ARBOLES["cima2"], MU.ARBOLES["cima1"], MU.ARBOLES["inf1"]])]
+    marcas = [(w(p5, "waterfall") - .1, (113.5, 73, -30.5))] + [(w(p5, "trees") - .15 + i * .22, (x + .5, int(np.nonzero(PT[x, z + 128])[0][-1]) + h - .5, z + .5)) for i, (x, z, h) in enumerate([MU.ARBOLES["cima2"], MU.ARBOLES["cima1"], MU.ARBOLES["inf1"]])]
     c.append(dict(tipo="caja_mc", tam=[7, 9, 7], grosor=.35, saltos=[[round(L(a), 3), *T.p(*q)] for a, q in marcas], puntos=[dict(t=round(L(a), 3), que="marca") for a, q in marcas], color="#ffffff", color2=[L(w(p5, "nothing")) - .05, "#ff3b30"], op=[[L(w(p5, "nothing")) + .7, 1], [L(w(p5, "nothing")) + 1.1, 0]], ancla="caja",
                   estrella="«built from the WATERFALL and the TREES» → la caja de selección marca la cascada y tres árboles, y se pone roja en «nothing» → principio 1"))
     gen = T.p(X + .5, T.m.base + 9.6, Z + .5)
@@ -292,7 +294,7 @@ def T8():
                 S[int(col[y])].append((x, y, z))
     for idb, tt, dy, bl in ((12, t_s, 5.4, "sand"), (3, t_d, 2.6, "dirt")):
         pts = [[*[round(v, 2) for v in T.p(x + .5, y + .5 + dy + (62 - y), z + .5)], round(tt + abs(x - 96) * .03 + abs(z + 11) * .02, 3)] for x, y, z in S[idb]]
-        c.append(dict(tipo="lecho_mc", bloque=bl, pa=True, tam=.86, cae=-7, t0=round(tt, 3), t1=L(w(p7, "under")) - .55, puntos=pts, ancla=bl,
+        c.append(dict(tipo="lecho_mc", bloque=bl, pa=bl == "sand", tam=.86, cae=-7, t0=round(tt, 3), t1=L(w(p7, "under")) - .55, puntos=pts, ancla=bl,
                       **(dict(estrella="«the way SAND and DIRT mix» → los bloques de arena y de tierra que hay DE VERDAD en ese fondo saltan, cada clase a su nivel: se ve la mezcla → principio 2") if idb == 12 else dict(vuelve="la otra mitad de la misma mezcla"))))
     print("   T8 fondo:", {k: len(v) for k, v in S.items()})
     c.append(dict(tipo="ambiente", niebla=dict(color="#b4cff8", densidad=[[0, .003], [L(T.t1), .003]])))
@@ -314,11 +316,11 @@ def T9():
     ce = T.sobre(118, -31)
     c.append(dict(tipo="onda_mc", centro=[int(ce[0]), int(ce[2])], pulsos=[round(L(al) + k * .62, 3) for k in range(8)], vel=46, hasta=70, bloque="redstone_block", t0=L(al), puntos=[dict(t=round(L(al) + k * .62, 3), que="otro anillo") for k in range(8)], ancla="alarma",
                   estrella="«the ALARM went off» → anillos de bloques de redstone encendidos recorren la colina de noche, como sirena → principio 1"))
-    fu = [dict(clase="chispa", centro=[top[0] + dx, top[1] + 20 + dy, top[2] + dz], t0=round(L(vivo) + k * .28, 3), n=70, vel=9, tamK=2.6, semilla=k) for k, (dx, dy, dz) in enumerate([(-14, 4, 0), (12, 9, -6), (0, 15, 4), (-24, 10, -10), (22, 3, 2)])]
+    fu = [dict(clase="chispa", centro=[top[0] + dx, top[1] + 20 + dy, top[2] + dz], t0=round(L(vivo) + k * .28, 3), n=130, vel=13, tamK=4.6, semilla=k) for k, (dx, dy, dz) in enumerate([(-14, 4, 0), (12, 9, -6), (0, 15, 4), (-24, 10, -10), (22, 3, 2)])]
     c.append(dict(tipo="particulas_mc", grupos=fu))
     # el cerdo del icono se deshace; luego otros cerdos salen en sitios distintos cada vez, con el mismo cerro
     P = T.sobre(95.5, -24.5)
-    c.append(dict(tipo="ente_mc", modelo="cerdo", x=P[0], z=P[2], rumbo=200, t0=0, mira=[L(w(a4, "recreated")), L(pig) + .2], disuelve=[L(pig) + .25, L(pig) + 1.15], vuelve="el cerdo del icono (T1), que la voz vuelve a nombrar", t1=L(pig) + 1.2, ancla="cerdo",
+    c.append(dict(tipo="ente_mc", modelo="cerdo", x=P[0], z=P[2], rumbo=34, t0=0, mira=[L(w(a4, "recreated")), L(pig) + .2], disuelve=[L(pig) + .25, L(pig) + 1.15], vuelve="el cerdo del icono (T1), que la voz vuelve a nombrar", t1=L(pig) + 1.2, ancla="cerdo",
                   estrella="«the PIG» → el cerdo del icono se deshace píxel por píxel → principio 2"))
     c.append(dict(tipo="particulas_mc", grupos=[dict(clase="brillo", centro=[P[0], P[1] + .2, P[2]], radio=.9, alto=1.2, t0=L(pig) + .3, dur=.9, n=70, color=[1, .6, .7], tamK=1.2)]))
     lug = [[(98.5, -22.5), (93.5, -28.5)], [(101.5, -27.5), (91.5, -27.5), (97.5, -20.5)], [(94.5, -31.5), (103.5, -24.5)]]
@@ -355,7 +357,7 @@ def T11():
     c = [mapa("T11"),
          zona("T11", "«Just a FOGGY hill, two BIG trees, eight SMALL ones» → la colina sale de la niebla y los árboles brotan contados → principio 1",
               [[L(w(h2, "foggy")), "la colina"], [L(w(h2, "two")), "2 árboles grandes"], [L(w(h2, "eight")), "8 chicos"], [L(w(h6, "world")) - .2, "el resto del mundo brota"]], sube0=0)]
-    c.append(dict(zona("T1", "", [], sube0=-100, popAdelanto=1e6, desfase=-200, hunde=200 + L(w(h2, "no")) - .1, hundeK=.3, id="pack"), estrella="«there was NO waterfall and NO beach» → la colina de pack.png, con su cascada y su playa, se hunde y deja el mapa vacío → principio 1"))
+    c.append(dict(zona("T1", "", [], sube0=0, popAdelanto=1e6, desfase=-200, hunde=200 + L(w(h2, "no")) - .1, hundeK=.3, id="pack"), estrella="«there was NO waterfall and NO beach» → la colina de pack.png, con su cascada y su playa, se hunde y deja el mapa vacío → principio 1"))
     # cada posible chunk: la caja de 16×16 se corre de bloque en bloque sobre los árboles
     ta, tb = w(h3, "ran") - .1, w(h3, "position", fin=True) + .2
     n = 20; pos = [(56 + (k * 5) % 16 - 8 + 8, 50 + (k * 3) % 16 - 4) for k in range(n)]
@@ -381,10 +383,10 @@ def T11():
                   estrella="«ONE SINGLE LEAF had been read wrong» → de todo el árbol, un bloque se pone rojo → principio 1"))
     c.append(dict(tipo="particulas_mc", grupos=[dict(clase="humo", centro=[MALA[0] + .5, MALA[1] + .3, MALA[2] + .8], radio=.5, alto=.8, t0=L(w(h5, "wrong")) + .8, dur=.2, n=22, vida=.8, vel=.8, tam=.7, gris=.85),
                                                 dict(clase="hoja", area=[40, 44, 86, 70, 26], altoR=6, t0=0, t1=L(T.t1), n=90, semilla=6)]))
-    c.append(dict(tipo="ambiente", niebla=dict(color="#c3d3e6", densidad=[[0, .03], [L(w(h2, "foggy")), .02], [L(w(h2, "small")), .011], [L(tm), .012], [L(w(h6, "cracked")), .012], [L(w(h6, "world")) + .4, .0025]])))
     ho = [[0, "dia"], [L(w(h5, "for")) - .1, "dia"]]; t = L(w(h5, "for"))   # «For MONTHS»: dos noches pasan
     for h, q in (("noche", .35), ("dia", .75), ("noche", 1.15), ("dia", 1.6)):
         ho.append([round(t + q, 3), h])
+    c.append(dict(tipo="ambiente", niebla=dict(color="#16203a", color2="#c3d3e6", mezcla=[[0, 1]] + [[round(t + q, 3), k] for q, k in ((-.1, 1), (.35, .12), (.75, 1), (1.15, .12), (1.6, 1))], densidad=[[0, .006], [L(w(h2, "no")) + .6, .006], [L(w(h2, "foggy")) - .4, .02], [L(w(h2, "foggy")) + .6, .02], [L(w(h2, "small")), .008], [L(tb), .006], [L(tm), .012], [L(w(h6, "cracked")), .012], [L(w(h6, "world")) + .4, .0025]])))
     g = lambda t, x, y, z, d, i, gi=0, fov=35: T.camP(t, [x, y, z], d, i, gi, fov)  # noqa: E731
     lf = [MALA[0] + .5, MALA[1] + .5, MALA[2] + .5]
     cam = [g(T.t0, 64, 14, 62, 104, 24, 22), g(w(h2, "waterfall"), 63, 13, 62, 92, 26, 12), g(w(h2, "beach"), 62, 15, 56, 88, 24, -8), g(w(h2, "two") - .1, 62, 22, 54, 74, 14, -6), g(w(h2, "small"), 62, 24, 52, 76, 13, 8), g(w(h2, "leaves"), 56, 27, 56, 46, 10, 16),
@@ -413,8 +415,8 @@ def T5():
                   estrella="«the CLOUDS in a picture can give away a COORDINATE» → una nube resbala sobre una regla y deja caer una plomada de oro al sitio exacto → principio 2"))
     # pasto: cuatro bloques sueltos, cada uno con su textura girada (el MG 2D va encima)
     # el árbol que se vuelve números
-    x, z, alt = MU.ARBOLES["cima1"]; p = T.sobre(x + .5, z + .5); ce = [p[0], p[1] + alt - 1, p[2]]
-    c.append(dict(tipo="numeros_mc", texto="3257840388504953787", centro=ce, radio=3.1, n=90, reparte=1.5, tam=1.15, en=[ce[0], ce[1] + 7.2, ce[2]], t0=round(L(w(h, "shapes")) + .5, 3), tj=round(L(w(h, "backwards")) - .2, 3), ancla="cifras",
+    x, z, alt = MU.ARBOLES["cima1"]; p = T.sobre(x + .5, z + .5); ce = [p[0], T.sobre(x, z)[1] - 1, p[2]]   # sobre() ya cuenta el tronco
+    c.append(dict(tipo="numeros_mc", texto="3257840388504953787", centro=ce, radio=3.1, n=90, reparte=1.5, tam=1.45, en=[ce[0], ce[1] + 6.4, ce[2] + 1], t0=round(L(w(h, "shapes")) + .5, 3), tj=round(L(w(h, "backwards")) - .2, 3), ancla="cifras",
                   puntos=[dict(t=round(L(w(h, "backwards")) - .2, 3), que="las cifras forman la semilla")],
                   estrella="«straight from the RANDOM NUMBERS… work BACKWARDS toward the seed» → de las hojas salen cifras que se acomodan solas hasta formar la semilla → principio 2"))
     c.append(dict(tipo="particulas_mc", grupos=[dict(clase="hoja", area=[ce[0] - 5, ce[2] - 5, ce[0] + 5, ce[2] + 5, ce[1]], altoR=3, t0=L(w(h, "trees")) - 1, t1=L(T.t1), n=40, semilla=3)]))
@@ -423,7 +425,7 @@ def T5():
     cam = [q(T.t0, 100, 72, -30, 150, 30, -4), q(w(a, "rebuilt") + .5, 104, 72, -30, 112, 16, 10), T.camOjo(t_im - .25, 44), T.camOjo(t_im + .8, 41), T.camOjo(t_al + .6, 38.5),
            P(tn - .15, [90, 40, 80], 130, 4, 16), P(w(b, "drift") + .1, [92, 62, 72], 96, -9, 8, 40), P(w(b, "second"), [82, 60, 74], 88, -7, -4, 40), P(w(b, "picture") + .3, [76, 46, 78], 118, 6, -8, 40), P(w(b, "coordinate"), [68, 34, 82], 104, 14, -2, 38),
            q(w(g, "grass"), 118, 77, -28, 30, 34, 10), q(w(g, "position"), 119, 77, -30, 17, 52, 2), q(w(g, "standing"), 119, 77, -32, 20, 44, -10), P(w(h, "trees") - .1, ce, 24, 10, -18, 34), P(w(h, "random"), [ce[0], ce[1] + 1, ce[2]], 22, 5, -6, 34),
-           P(w(h, "backwards"), [ce[0], ce[1] + 3.6, ce[2]], 30, 3, 5, 34), P(T.t1, [ce[0], ce[1] + 5, ce[2]], 33, 1, 9, 34)]
+           P(w(h, "backwards"), [ce[0], ce[1] + 2.6, ce[2]], 30, 5, 5, 34), P(T.t1, [ce[0], ce[1] + 3.4, ce[2]], 33, 4, 9, 34)]
     T.escribe(c, cam, sol=[-62, 58, 46], desenfoque=[[0, 3], [L(t_im), 0], [L(t_al) + .6, 0], [L(tn), 1.5], [L(w(g, "grass")), 5], [L(T.t1), 5]], aire=dict(nubesY=58, nubes=.55))
 
 
@@ -436,10 +438,13 @@ def T10():
     c = [mapa("T10"),
          zona("T10", "«the PAINTING… his original SCREENSHOT from 2010» → detrás del cuadro está el prado de noche de donde salió → principio 2",
               [[L(w(k, "player")), "libreros"], [L(w(k, "code")), "bloques de comandos"], [L(t_cr), "el cráneo se arma"], [L(t_cr) + 1.1, "arde"]], sube0=-100, hondo=30),
-         dict(tipo="voxel", datos=f"{R}/voxel/T10p.json", id="pared", hondo=30, sube0=-100, desfase=-200, hunde=round(200 + L(w(k, "but")), 3), hundeK=.2),
+         dict(tipo="voxel", datos=f"{R}/voxel/T10p.json", id="pared", hondo=30, sube0=0, desfase=-200, hunde=round(200 + L(w(k, "but")), 3), hundeK=.2),
          dict(tipo="cuadro_grande_mc", png="painting/burning_skull.png", en=[ce[0], ce[1], 97.12], lado=[4, 4], aparece=[.25, 1.15], disuelve=[L(t_ab), L(t_ab) + 1.2], ancla="cuadro", t0=.25, puntos=[dict(t=round(L(t_ab), 3), que="el cuadro se deshace")],
               estrella="«Next came the PAINTING» → el cuadro del juego colgado en su pared; con «his original screenshot» se deshace y se vuelve ventana → principio 1"),
          dict(tipo="luna_mc", dir=[-.30, .26, -.92], tam=62)]
+    c.append(dict(tipo="fuego_mc", puntos=[[q[0], suelo(*q), q[1]] for q in [(X - 5 + i * 1.05, Z - 1 - (i * 5) % 7) for i in range(12)]] + [[X - 3, 11.2, Z - .6], [X + 3.4, 11.2, Z - .6]], tam=3, t0=round(L(t_cr) + 1.1, 3), t1=99, ancla="fuego",
+                  estrella="«set it on FIRE» → el cráneo arde con el fuego del propio juego → principio 1"))
+    c.append(dict(tipo="fuego_mc", puntos=[[57.5, 7.9, 97.7], [70.5, 7.9, 97.7]], tam=.9, t0=-1, t1=L(t_se) + 1, vuelve="las antorchas de la sala, que alumbren"))
     # el artista mira su cuadro; al «sent it to them» el papel sale volando por el hueco
     c.append(dict(tipo="ente_mc", modelo="steve", x=60.2, z=100.6, y=5, rumbo=165, t0=0, t1=L(t_ab) + 1.6, vuelve="un visitante delante del cuadro: da la escala"))
     for i, (x, z, r) in enumerate([(67.6, 101.2, 200), (69.4, 100.2, 215)]):
@@ -454,10 +459,10 @@ def T10():
                                                 dict(clase="brillo", centro=[50, 7, 78.8], radio=2.2, alto=5, t0=L(w(k, "code")), dur=2.4, n=80, color=[1, .6, .25], tamK=1.4)]))
     c.append(dict(tipo="ambiente", niebla=dict(color="#0c1a3a", densidad=[[0, .006], [L(T.t1), .006]])))
     P = T.camP
-    cam = [P(T.t0, [64, 9.5, 97], 24, 5, -16), P(w(a, "painting"), [64, 9.2, 97], 13, 2, -6), P(w(a, "zetterstrand"), [63.4, 9, 97], 11.5, 1, 8), P(t_ab, [64, 9, 97], 9.5, 0, 3), P(t_ab + 1.3, [64, 9, 96], 8.5, 0, 0),
-           P(t_se + .5, [64.4, 9.6, 90], 9.5, 0, -2), P(w(k, "but") - .1, [64, 10, 78], 14, 1, -8), P(w(k, "kminster"), [52, 8.5, 78.5], 15, 5, 12), P(w(k, "code") + .1, [51, 9, 78.5], 12.5, 4, 20), P(w(k, "research"), [51, 9.5, 78.5], 14, 6, 26),
+    cam = [P(T.t0, [64, 9.5, 97], 24, 5, -16), P(w(a, "painting"), [64, 8.6, 97], 17.5, 3, -6), P(w(a, "zetterstrand"), [63.6, 8.3, 97], 17, 3, 8), P(t_ab, [64, 8.7, 97], 13, 1, 3), P(t_ab + 1.3, [64, 9, 96], 8.5, 0, 0),
+           P(t_se + .5, [64.4, 9.6, 90], 9.5, 0, -2), P(w(k, "but") - .1, [64, 10, 78], 14, 1, -8), P(w(k, "kminster"), [52, 7.6, 78.5], 17, 6, 12), P(w(k, "code") + .1, [51.4, 7.8, 78.5], 16, 6, 20), P(w(k, "research"), [51.2, 8, 78.5], 17, 7, 26),
            P(w(s, "september"), [58, 12, 74], 40, 6, 6), P(w(s, "pack"), [64, 13, 72], 46, 3, -4), P(t_cr + .5, [X - 2, 13.5, Z], 40, 1, -8), P(w(s, "fire"), [X - 3, 13.5, Z], 34, -1, -2), P(T.t1, [X - 3.4, 13.8, Z], 36, -2, 3)]
-    T.escribe(c, cam, hora="noche", sol=[-46, 60, 60], desenfoque=[[0, 4], [L(t_ab), 2.5], [L(w(k, "kminster")), 4], [L(w(s, "september")), 2.5], [L(T.t1), 2.5]], aire=dict(nubesY=70, nubes=.2, solTam=.01, solK=1.25, rellenoK=1.35))
+    T.escribe(c, cam, hora="noche", sol=[-46, 60, 60], desenfoque=[[0, 4], [L(t_ab), 2.5], [L(w(k, "kminster")), 4], [L(w(s, "september")), 2.5], [L(T.t1), 2.5]], aire=dict(nubesY=70, nubes=.2, solTam=.01, solK=1.5, rellenoK=1.9))
 
 
 # ================================================================================================== T12 · (tradicion_2-3) una semilla, dos mundos
@@ -465,7 +470,7 @@ def T12():
     T = Toma("T12", "-", b=.5); L = T.L; a, m = "tradicion_2", "tradicion_3"
     O = T.marcoMC["O"]; en = lambda x, z: [round(O[0] + x * .5, 4), .002, round(O[2] + z * .5, 4)]  # noqa: E731
     IZ, DE = en(6, 46), en(90, 46); CI, CD = [38, 0, 78], [122, 0, 78]
-    t18, tcr, t11, tj, tm = w(a, "1.18") - .45, w(a, "cracked") - .3, w(a, "2011") - .75, w(m, "old") - .2, w(m, "built") - .1
+    t18, tcr, t11, tj, tm = T.t0 + .35, w(a, "cracked") - .3, w(a, "2011") - .75, w(m, "old") - .2, w(m, "built") - .1
     fuera = L(w(m, "mojang")) + .15
     V = lambda id_, dat, o, **k: dict(tipo="voxel", datos=f"{R}/voxel/{dat}.json", id=id_, bloque=.5, origen=o, hondo=60, popAdelanto=0, **k)  # noqa: E731
     c = [mapa("T1"),
@@ -476,10 +481,10 @@ def T12():
     c.append(dict(tipo="casilla_semilla_mc", clase="semilla", texto="2151901553968352745", en=[122, 4, 116], ancho=62, espesor=2, giro=0, t0=round(L(tcr), 3), t1=round(L(t11) - .15, 3), ancla="semilla", canto="#1b1410",
                   vuelve="la casilla vacía de T2: ahora sí trae la semilla escrita"))
     c.append(dict(tipo="casilla_semilla_mc", clase="semilla", texto="2151901553968352745", en=[80, 0, 124], ancho=84, espesor=2, giro=0, t0=round(L(t11) + .55, 3), canto="#ffd34d", vuelve="la misma semilla, ahora de los dos mundos"))
-    c.append(dict(tipo="particulas_mc", grupos=[dict(clase="humo", centro=[CD[0], 8, CD[2]], radio=26, alto=10, t0=L(q), dur=.4, n=170, vida=1.3, vel=4, tam=4.5, gris=.85, semilla=i) for i, q in enumerate((t18 + .1, tm + .1))]))
+    c.append(dict(tipo="particulas_mc", grupos=[dict(clase="humo", centro=[CD[0], 8, CD[2] - 8 * i], radio=26 - 4 * i, alto=10, t0=L(q), dur=.4, n=170 - 80 * i, vida=1.3 - .3 * i, vel=4 - 1.5 * i, tam=4.5 - 1.5 * i, gris=.85, semilla=i) for i, q in enumerate((t18 + .1, tm + .1))]))
     c.append(dict(tipo="ambiente", niebla=dict(color="#b4cff8", densidad=[[0, .0015], [L(T.t1), .0015]])))
     P = T.camP
-    cam = [P(T.t0, [118, 8, 82], 150, 38, 16), P(t18 + .3, [120, 26, 78], 142, 24, 12), P(w(a, "panorama") + .3, [120, 36, 76], 112, 12, -2), P(tcr + .5, [122, 24, 96], 104, 14, -12), P(t11 - .1, [118, 24, 92], 122, 20, -10),
+    cam = [P(T.t0, [118, 8, 82], 150, 38, 16), P(t18 + .3, [120, 34, 78], 168, 22, 12), P(w(a, "panorama") + .3, [120, 42, 76], 152, 12, -2), P(tcr + .5, [122, 34, 92], 146, 13, -12), P(t11 - .1, [118, 24, 92], 122, 20, -10),
            P(t11 + 1.2, [66, 18, 86], 170, 26, 6), P(w(m, "mojang") + .3, [80, 20, 88], 198, 28, 10), P(w(m, "purpose"), [80, 14, 100], 168, 30, 2), P(w(m, "same") + .5, [80, 12, 92], 176, 34, -8), P(tm, [96, 18, 88], 176, 27, -14), P(tm + 1.4, [90, 26, 86], 196, 20, -6), P(T.t1, [84, 26, 88], 186, 17, 4)]
     T.escribe(c, cam, sol=[-62, 58, 46], desenfoque=[[0, 4], [L(t18), 2.5], [L(T.t1), 3]], aire=dict(nubesY=62), marcoMC=T.marcoMC, vida=False)
 
@@ -487,11 +492,11 @@ def T12():
 # ================================================================================================== T14 · (cierre_0-1) sabana y vuelta a la colina
 def T14():
     T = Toma("T14", "T1"); L = T.L; a, b = "cierre_0", "cierre_1"
-    t_no, t_sab, t_drop, t_re = w(a, "won't") - .15, w(a, "bedrock") - .1, w(a, "drops") - .1, w(b, "real") - .25
+    t_no, t_sab, t_drop, t_re = w(a, "won't") - .15, w(a, "bedrock") - .5, w(a, "drops") - .1, w(b, "real") - .25
     n0 = T.p(49.16, 0, .72)
     c = [mapa("T1"),
-         zona("T1", "«you WON'T FIND any of these places» → la colina se hunde y deja el papel vacío → principio 1", [[L(t_no), "se hunde"]], sube0=-100, popAdelanto=1e6, desfase=-300, hunde=round(300 + L(t_no), 3), hundeK=.3),
-         dict(tipo="voxel", datos=f"{R}/voxel/T14.json", id="sabana", hondo=40, sube0=0, desfase=round(L(t_sab), 3), hunde=round(L(t_re) - L(t_sab) - .35, 3), hundeK=.25, _horneados=[[L(t_sab), "la sabana"]],
+         zona("T1", "«you WON'T FIND any of these places» → la colina se hunde y deja el papel vacío → principio 1", [[L(t_no), "se hunde"]], sube0=0, popAdelanto=1e6, desfase=-300, hunde=round(300 + L(t_no), 3), hundeK=.75),
+         dict(tipo="voxel", datos=f"{R}/voxel/T14.json", id="sabana", hondo=40, sube0=0, desfase=round(L(t_sab), 3), hunde=round(L(t_re) - L(t_sab) - .35, 3), hundeK=.12, hondoHunde=75, _horneados=[[L(t_sab), "la sabana"]],
               estrella="«on Bedrock, the pack.png seed drops you in a SAVANNA» → de la misma semilla brota una sabana de acacias → principio 1"),
          dict(tipo="voxel", datos=f"{R}/voxel/T5.json", id="real", hondo=44, sube0=0, desfase=round(L(t_re), 3), hondoHunde=40, _horneados=[[L(t_re) + .3, "la colina de verdad vuelve"], [L(t_re) + 2.6, "cae la cascada"]], op=[[L(t_re) - .02, 0], [L(t_re), 1]],
               estrella="«the REAL hill only exists in the OLD versions» → la colina vuelve a armarse del frente al fondo → principio 2")]
@@ -522,29 +527,30 @@ def T3():
     A, N_, C, P_ = Toma("T3"), Toma("T3", "T10"), Toma("T3", "T1"), Toma("T3", "T6"); L = A.L
     a, b, k, s = (f"imagenes_{q}" for q in (1, 2, 3, 4))
     V = lambda id_, dat, t0, t1=None, **q: dict(tipo="voxel", datos=f"{R}/voxel/{dat}.json", id=id_, sube0=q.pop("sube0", 0), popAdelanto=1e6, desfase=round(t0, 3), hundeK=q.pop("hundeK", .25), **(dict(hunde=round(t1 - t0, 3)) if t1 is not None else {}), **q)  # noqa: E731
-    t_he, t_oc, t_fo, t_cu, t_nv, t_co, t_me, t_ca = L(w(a, "herobrine")), L(w(b, "october")) - .35, L(w(b, "screenshot")), L(w(b, "one")) - .5, L(w(k, "november")) - .3, L(w(k, "hill")) - .75, L(w(s, "beta")) - .55, L(w(s, "dirt")) + .25
+    t_he, t_oc, t_fo, t_cu, t_nv, t_co, t_me, t_ca = L(w(a, "herobrine")), L(w(b, "october")) - .35, L(w(b, "screenshot")), L(w(b, "one")) - .5, L(w(k, "november")) - .3, L(w(k, "hill")) - 1.7, L(w(s, "beta")) - .55, L(w(s, "dirt")) + .25
     c = [mapa("T1"),
          V("niebla", "T3", -300, t_oc, hondo=30, _horneados=[[t_he - .3, "la niebla se abre y ahí está"]], estrella="«HEROBRINE standing in the FOG» → un prado con niebla cerrada y, al fondo, la figura quieta mirando → principio 1"),
          V("noche", "T10", t_oc + .15, t_cu + .15, hondo=40, _horneados=[[t_oc + .3, "su mundo de noche, con la calavera"]], estrella="«in his own WORLD… turned it into a PAINTING» → la foto se congela y se vuelve cuadro de píxeles en el aire → principio 2"),
-         V("galeria", "T3g", t_cu, t_nv, hondo=34, _horneados=[[t_cu + .2, "la pared de la galería"]], estrella="«one of the paintings you can HANG in the game» → la pared sube detrás de la foto y la deja colgada entre los demás cuadros → principio 1"),
-         V("colina", "T1", t_co, t_me + .1, hondo=44, _horneados=[[t_co + .2, "la colina de la foto"]]),
+         V("galeria", "T3g", t_cu, t_nv + .15, hondo=34, hundeK=.1, _horneados=[[t_cu + .2, "la pared de la galería"]], estrella="«one of the paintings you can HANG in the game» → la pared sube detrás de la foto y la deja colgada entre los demás cuadros → principio 1"),
+         V("colina", "T5", t_co, t_me + .1, hondo=44, _horneados=[[t_co + .2, "la colina de la foto"]]),
          V("menu", "T6", t_ca + .1, hondo=44, _horneados=[[t_ca + .3, "el paisaje del menú de 2011"]], estrella="«REPLACED the plain dirt menu with a slowly SPINNING view» → el muro de tierra se derrumba y detrás gira el paisaje real → principio 2")]
-    HX, HZ = 51, 22
+    HX, HZ = 51, 22                                                # el humo es ralo y se acaba antes de la noche: que SE VEA la figura
     hy = A.A[HZ * A.N + HX]
     c.append(dict(tipo="ente_mc", mundo="niebla", modelo="herobrine", x=HX + .5, z=HZ + .5, y=hy, rumbo=0, t0=0, mira=[0, t_oc], t1=t_oc + .1, ancla="herobrine", vuelve="Herobrine, que aquí la voz nombra: figura lejana en la niebla"))
-    c.append(dict(tipo="particulas_mc", mundo="niebla", grupos=[dict(clase="humo", centro=[HX - 14 + i * 9, hy + 2, HZ + 14 + (i % 2) * 9], radio=6, alto=2, t0=.1 + i * .2, dur=t_oc - .4, n=60, vida=3.2, vel=.5, tam=5, gris=.86, alfa=.3, semilla=i + 2) for i in range(4)]))
+    c.append(dict(tipo="particulas_mc", mundo="niebla", grupos=[dict(clase="humo", centro=[HX - 14 + i * 9, hy + 2, HZ + 14 + (i % 2) * 9], radio=6, alto=1, t0=.1 + i * .2, dur=t_oc - 3.8, n=26, vida=2.8, vel=.4, tam=3.6, gris=.86, alfa=.13, semilla=i + 2) for i in range(4)]))
     # --- la noche, la foto y el cuadro
-    X, Z = TD.CRANEO; EY = [66, 12, 111.2]; MED = .2
+    X, Z = TD.CRANEO; EY = [70, 12.8, 109.13]; MED = .25
     c.append(dict(tipo="luna_mc", dir=[-.32, .27, -.92], tam=62, op=[[t_oc + .5, 0], [t_oc + .9, 1], [t_cu, 1], [t_cu + .4, 0]], vuelve="la misma luna del cuadro: esta es la escena que se pintó"))
     c.append(dict(tipo="particulas_mc", mundo="noche", grupos=[dict(clase="llama", fuentes=[[X - 5 + i * 1.05, 20 + (i % 3) * .6, Z - 1 - (i * 5) % 7] for i in range(12)], t0=t_oc + 1.1, t1=t_cu, cada=.09)]))
-    c.append(dict(tipo="lamina_mc", mundo="noche", png="painting/burning_skull.png", ojo=EY, giro=0, incl=0, dist=10, medio=MED, marco="#ffffff", t0=round(t_fo, 3), bordeOp=[[t_fo - .02, 0], [t_fo, 1]],
+    c.append(dict(tipo="fuego_mc", mundo="noche", puntos=[[q[0], (lambda x, z: N_.A[int(z) * N_.N + int(x)])(*q), q[1]] for q in [(X - 5 + i * 1.05, Z - 1 - (i * 5) % 7) for i in range(12)]] + [[X - 3, 11.2, Z - .6], [X + 3.4, 11.2, Z - .6]], tam=3, t0=round(t_oc + 1.0, 3), t1=round(t_cu + .1, 3), vuelve="el fuego de la calavera de T10: es la foto del cuadro"))
+    c.append(dict(tipo="lamina_mc", mundo="noche", png="painting/burning_skull.png", ojo=EY, giro=0, incl=0, dist=8, medio=MED, marco="#ffffff", t0=round(t_fo, 3), bordeOp=[[t_fo - .02, 0], [t_fo, 1]],
                   op=[[t_fo - .02, 0], [t_fo, .02], [L(w(b, "turned")), .02], [L(w(b, "painting")) + .2, 1], [t_cu + .85, 1], [t_cu + .9, 0]], ancla="foto", puntos=[dict(t=round(L(w(b, "turned")), 3), que="la foto se vuelve pintura")],
                   vuelve="la lámina de T5, aquí es el marco de la captura que se vuelve cuadro"))
-    c.append(dict(tipo="cuadro_grande_mc", mundo="galeria", png="painting/burning_skull.png", en=[66, 12, 101.13], lado=[4, 4], aparece=[t_cu + .4, t_cu + .8], t0=round(t_cu + .4, 3), disuelve=[t_nv - .1, t_nv + .35], vuelve="el mismo cuadro: aquí se ve nacer y en T10 se atraviesa"))
+    c.append(dict(tipo="cuadro_grande_mc", mundo="galeria", png="painting/burning_skull.png", en=[70, 12.8, 101.13], lado=[4, 4], aparece=[t_cu + .4, t_cu + .8], t0=round(t_cu + .4, 3), disuelve=[t_nv - .1, t_nv + .35], vuelve="el mismo cuadro: aquí se ve nacer y en T10 se atraviesa"))
     OTROS = [("wither", 59.5, 11, 2, 2), ("bust", 59.5, 14.5, 2, 2), ("pigscene", 73, 12, 4, 4), ("fighters", 66, 17.5, 4, 2), ("pointer", 79.5, 12.5, 4, 4), ("skull_and_roses", 54, 11, 2, 2), ("stage", 54, 14.5, 2, 2), ("sea", 73, 17, 2, 1), ("match", 79.5, 17.5, 2, 2), ("graham", 50.5, 12, 1, 2), ("void", 62, 17.5, 2, 2)]
     for i, (n, x, y, lx, ly) in enumerate(OTROS):
         q = round(L(w(b, "hang")) - .15 + i * .09, 3)
-        c.append(dict(tipo="cuadro_grande_mc", mundo="galeria", png=f"painting/{n}.png", en=[x, y, 101.13], lado=[lx, ly], aparece=[q, q + .3], t0=q, disuelve=[t_nv - .1, t_nv + .35], vuelve="los demás cuadros de la misma pared"))
+        c.append(dict(tipo="cuadro_grande_mc", mundo="galeria", png=f"painting/{n}.png", en=[x + 4, y, 101.13], lado=[lx, ly], aparece=[q, q + .3], t0=q, disuelve=[t_nv - .1, t_nv + .35], vuelve="los demás cuadros de la misma pared"))
     # --- los archivos del juego y el nuevo
     c.append(dict(tipo="archivos_mc", mundo="colina", en=[96, 1, 96], cols=19, filas=9, paso=8, t0=round(L(w(k, "alpha")) - .1, 3), tn=round(L(w(k, "tiny")) - .15, 3), ts=round(L(w(k, "pack")) - .1, 3), sube=30, crece=4.2, nueva=dict(png="pa:misc/unknown_pack.png", i=9, j=5), t1=round(t_co, 3), ancla="archivo",
                   pngs=["block/dirt.png"] + [f"pa:block/{q}.png" for q in ("stone", "cobblestone", "oak_planks", "sand", "gravel", "gold_ore", "iron_ore", "coal_ore", "bricks", "bookshelf", "mossy_cobblestone", "obsidian", "diamond_ore", "tnt_side", "glass", "sponge", "crafting_table_front", "furnace_front", "gold_block")],
@@ -554,7 +560,7 @@ def T3():
     v = P_.p(*TD.VISTA)
     c.append(dict(tipo="menu_tierra_mc", mundo="menu", en=[v[0], v[1] - 5.6, v[2] - 10], cols=22, filas=12, t0=round(t_me, 3), tc=round(t_ca, 3), ancla="tierra",
                   estrella="«the plain DIRT MENU» → el menú viejo es un muro de tierra de verdad, con sus botones → principio 1"))
-    gl = math.radians(24); c.append(dict(tipo="logo_mc", mundo="menu", png="gui/title/minecraft.png", recorte=[1024, 176], en=[v[0] - 26 * math.sin(gl), v[1] + 4.6, v[2] - 26 * math.cos(gl)], ancho=25, giro=24, grosor=1.2, cae=16, t0=round(L(w(s, "title")) - .25, 3), ancla="titulo",
+    gl = math.radians(24); c.append(dict(tipo="logo_mc", mundo="menu", png="gui/title/minecraft.png", recorte=[1024, 176], en=[v[0] - 9 * math.sin(gl), v[1] + 1.7, v[2] - 9 * math.cos(gl)], ancho=8.6, giro=24, grosor=.45, cae=6, t0=round(L(w(s, "title")) - .25, 3), ancla="titulo",
                   vuelve="el logotipo de T2, aquí en su sitio: la PANTALLA DE TÍTULO"))
     c.append(dict(tipo="ambiente", niebla=dict(color="#0c1a3a", color2="#b7c9de", mezcla=[[0, 1], [t_oc, 1], [t_oc + .6, 0], [t_cu + .2, 0], [t_cu + 1, 1]],
                                                densidad=[[0, .030], [t_he - .3, .030], [t_he + .8, .024], [t_oc - .2, .034], [t_oc + .6, .005], [t_nv, .001], [t_co, .001], [t_co + 1, .003], [L(A.t1), .003]])))
@@ -562,9 +568,9 @@ def T3():
     F2 = lambda q, fov=38.0: n1(q, [EY[0], EY[1], EY[2] - 44], 44, 0, 0, fov)  # noqa: E731
     giro = lambda q, g, fov=58, inc=2: P_.camOjo(q, fov, dist=30, ojo=TD.VISTA, giro=g, incl=inc)  # noqa: E731
     cam = [a1(A.t0, [51, 11, 60], 26, 9, 14), a1(w(a, "august"), [51, 10.5, 52], 24, 6, 6), a1(t(t_he), [51.5, 10, 40], 24, 3, -3), a1(t(t_oc) - .15, [51.5, 9.8, 33], 20, 2, -5),
-           n1(t(t_oc) + 1.2, [68, 13, 72], 44, 7, 12), n1(w(b, "took") - .1, [67, 12.5, 72], 42, 3, 5), F2(t(t_fo) - .1, 36), F2(t(t_cu), 33), F2(t(t_cu) + .9, 33), n1(w(b, "hang") + .4, [66, 13, 101], 24, 3, -9), n1(t(t_nv) - .2, [67, 13, 101], 31, 5, -14),
-           c1(w(k, "alpha") + .5, [96, 4, 100], 120, 30, 10), c1(w(k, "tiny"), [96, 4, 104], 62, 24, 4), c1(w(k, "file") + .2, [96, 5, 106], 40, 20, -2), c1(w(k, "pack") + .9, [96, 32, 106], 78, 6, -6),
-           C.cam(w(k, "waterfall"), 110, 73, -30, 74, 5, 14), C.cam(t(t_me) - .2, 111, 74, -30, 62, 3, 20), giro(t(t_me) + .7, 0, 44, 0), giro(t(t_ca), 0, 44, 0), giro(t(t_ca) + .7, -4, 58), giro(A.t1, 35, 58)]
+           n1(t(t_oc) + 1.2, [70, 13, 72], 44, 7, 12), n1(w(b, "took") - .1, [69, 12.5, 72], 42, 3, 5), F2(t(t_fo) - .1, 40), F2(t(t_cu), 37), F2(t(t_cu) + .9, 37), n1(w(b, "hang") + .4, [70, 13, 101], 24, 3, -9), n1(t(t_nv) - .1, [71, 13, 101], 31, 5, -14),
+           c1(w(k, "alpha") + .5, [96, 4, 100], 120, 30, 10), c1(w(k, "tiny"), [96, 4, 104], 66, 42, 4), c1(w(k, "file") + .2, [96, 5, 105], 46, 40, -2), c1(w(k, "pack") + .9, [96, 32, 106], 78, 6, -6),
+           C.cam(w(k, "waterfall"), 110, 73, -30, 74, 5, 14), C.cam(t(t_me) - .2, 111, 74, -30, 62, 3, 20), giro(t(t_me) + .7, 0, 60, 0), giro(t(t_ca), 0, 58, 0), giro(t(t_ca) + .7, -4, 58), giro(A.t1, 35, 58)]
     A.escribe(c, cam, hora=[[0, "dia"], [t_oc + .1, "dia"], [t_oc + .7, "noche"], [t_cu + .1, "noche"], [t_cu + .9, "dia"]], sol=[-46, 60, 60],
               desenfoque=[[0, 2], [t_oc, 2], [t_fo - .3, 0], [t_cu, 0], [t_nv, 2.5], [L(w(k, "tiny")), 5], [t_co, 2.5], [t_me, 0], [L(A.t1), 0]], aire=dict(nubesY=62, nubes=.6, solTam=.01, solK=1.15))
 
@@ -620,7 +626,7 @@ def T6():
     horas.append([round(max(x + .1, t_vi - .2), 3), "dia"])
     cam = [P(T.t0, [96, 30, 96], 190, 34, 8), P(w(a, "had"), [96, 42, 96], 92, 10, 14), P(w(a, "six") + 1.0, [98, 44, 96], 150, 8, -4), P(q(t_zo) + .8, [96, 38, 96], 176, 22, -10), P(q(t_la) + .6, CEN, 200, 30, -14),
            P(w(b, "north"), CEN, 178, 27, -28), P(w(b, "camera") + .2, CEN, 150, 24, -22), P(w(b, "colors"), [96, 14, 92], 190, 52, -8), P(w(b, "biomes") + .4, [96, 14, 94], 178, 56, 4),
-           P(q(t_pc) + .4, [96, 63, PZ], 34, 4, 10), P(w(k, "launched"), [96, 60, PZ], 48, 6, 4), P(w(k, "boinc"), [98, 26, 138], 74, 14, -10), P(w(k, "lend"), [94, 24, 142], 56, 9, -16), P(q(t_mas), [96, 50, PZ], 110, 5, -10), P(w(s, "joined") + .4, [96, 62, PZ], 158, 1, -14),
+           P(q(t_pc) + .4, [96, 63.5, PZ], 19, 4, 10), P(w(k, "launched"), [96, 62, PZ], 30, 6, 4), P(w(k, "boinc"), [98, 26, 138], 74, 14, -10), P(w(k, "lend"), [94, 24, 142], 56, 9, -16), P(q(t_mas), [96, 50, PZ], 110, 5, -10), P(w(s, "joined") + .4, [96, 62, PZ], 158, 1, -14),
            P(q(t_num) - .4, [96, 63, PZ], 128, 0, 6), P(q(t_num) + 1.2, [96, 63.5, PZ], 112, -2, 2), P(w(d, "days") + .3, [96, 56, PZ], 150, 7, -12), P(w(d, "hours"), [96, 48, 110], 176, 14, -18),
            P(q(t_vi) + .5, [V0[0], 29, V0[2]], 60, 16, -10), P(w(e, "minus"), [V0[0], 28.4, V0[2]], 13, 8, 16), P(w(e, "minus") + .9, [V0[0], 28.6, V0[2]], 10, 5, 10), P(w(e, "walk"), [V0[0], 29.5, V0[2] - 4], 20, 5, -6), P(T.t1, [V0[0], 31, V0[2] - 10], 46, 9, -24)]
     T.escribe(c, cam, hora=horas, sol=[-62, 58, 46], desenfoque=[[0, 2], [t_la, 2], [t_num - .5, 1], [t_vi, 2], [L(w(e, "minus")), 5], [L(T.t1), 3.5]], aire=dict(nubesY=90, nubes=.7))
@@ -631,7 +637,7 @@ def T15():
     T = Toma("T15"); L = T.L; a, b = "tradicion_9", "tradicion_10"; F = json.load(open(os.path.join(AQUI, "voxel", "T15_focos.json"), encoding="utf-8"))
     t_ab, t_ox, t_sem, t_oro = L(w(a, "underground")) - .55, L(w(b, "copper")) - .1, L(w(b, "seed")) - .1, L(w(b, "arrangements")) - .5
     c = [mapa("T15"),
-         zona("T15", "«the camera was UNDERGROUND, inside a TRIAL CHAMBER» → un prado cualquiera se abre en el centro y abajo está la cámara de toba y cobre → principio 2", [[.05, "un prado cualquiera"], [t_ab, "el techo se abre"]], hondo=30, sube0=-.3, hunde=round(t_sem + .55, 3), hundeK=.25)]
+         zona("T15", "«the camera was UNDERGROUND, inside a TRIAL CHAMBER» → un prado cualquiera se abre en el centro y abajo está la cámara de toba y cobre → principio 2", [[.05, "un prado cualquiera"], [t_ab, "el techo se abre"]], hondo=30, sube0=-.3, hunde=round(t_sem + .55, 3), hundeK=.1)]
     c.append(dict(tipo="focos_mc", puntos=F, t0=round(t_ox, 3), paso=.62, op=1, t1=round(t_sem + .6, 3), ancla="focos", estrella="«how much the COPPER BULBS on the walls had OXIDIZED» → los focos pasan de naranja a verde, cada uno hasta donde le toca → principio 2"))
     c.append(dict(tipo="particulas_mc", grupos=[dict(clase="llama", fuentes=[[62.6, 7.2, 62.6], [65.4, 7.2, 65.4], [62.6, 7.2, 65.4], [65.4, 7.2, 62.6]], t0=t_ab + .3, t1=t_sem, cada=.16),
                                                 dict(clase="brillo", centro=[64, 7, 64], radio=2, alto=3, t0=round(L(w(a, "inside")) + .3, 3), dur=2.5, n=120, color=[1, .55, .2], tamK=1.6), dict(clase="humo", centro=[64, 22, 64], radio=18, alto=3, t0=t_ab, dur=.8, n=130, vida=1.3, vel=2.2, tam=2.6, gris=.6)]))
@@ -639,7 +645,7 @@ def T15():
                   puntos=[dict(t=round(L(w(b, "layout")) + .2, 3), que="se llenan los planos"), dict(t=round(t_oro, 3), que="una de las 26 se enciende")], estrella="«one of TWENTY-SIX possible arrangements» → 26 maquetas de la misma cámara, cada una con otra distribución, y una sola se vuelve de oro → principio 2"))
     c.append(dict(tipo="ambiente", niebla=dict(color="#b4cff8", densidad=[[0, .0012], [L(T.t1), .0012]])))
     P = T.camP
-    cam = [P(T.t0, [64, 22, 64], 120, 22, -14), P(w(a, "trick"), [64, 24, 64], 92, 28, -4), P(w(a, "camera"), [64, 22, 64], 78, 46, 6), P(w(a, "underground") + .5, [64, 14, 64], 64, 50, 12), P(w(a, "chamber") + .1, [64, 8, 62], 30, 24, 18), P(w(b, "coordinates"), [64, 9, 56], 28, 12, 8),
+    cam = [P(T.t0, [64, 22, 64], 120, 22, -14), P(w(a, "trick"), [64, 24, 64], 92, 28, -4), P(w(a, "camera"), [64, 22, 64], 78, 46, 6), P(w(a, "underground") + .5, [64, 14, 64], 64, 50, 12), P(w(a, "chamber") + .1, [64, 8, 61], 20, 32, 16), P(w(b, "coordinates"), [64, 9, 56], 22, 14, 8),
            P(w(b, "copper"), [62, 10.5, 46], 17, 3, 10), P(w(b, "oxidized"), [66, 10.5, 45], 15, 1, -10), P(w(b, "seed") - .1, [66, 10.5, 45], 18, 5, -16), P(w(b, "seed") + .45, [65, 10, 50], 40, 32, -14), P(w(b, "layout") + .5, [64, 2, 68], 116, 44, -8), P(w(b, "twenty-six") + .1, [64, 2, 68], 104, 40, 6), P(T.t1, [66, 3, 70], 82, 36, 14)]
     T.escribe(c, cam, sol=[-52, 74, 40], desenfoque=[[0, 3], [t_ab, 3], [L(w(b, "copper")), 5], [t_sem + .5, 3], [L(T.t1), 3]], aire=dict(nubesY=58), vida=False)
 
@@ -648,18 +654,18 @@ def T15():
 def T13():
     T = Toma("T13"); L = T.L; a, b = "vacia_1", "vacia_2"; CX, CZ = 44, 88
     t_hu, t_em, t_km = L(w(a, "hunter")) - .2, L(w(a, "emerald")) - .3, L(w(b, "three")) - .25
-    ES = [61, 15, 85]
+    ES = [34, 15, 77]                                              # la mena mira a la cámara desde la pared de la cueva
     c = [mapa("T13"),
          zona("T13", "«a frozen CAVE full of ICE» → la cámara nace dentro de la cueva helada, entre carámbanos → principio 1", [[L(w(a, "frozen")) - .3, "los carámbanos crecen del techo"], [L(w(a, "ice")), "más hielo"]] + [[L(w(a, "three")) - .15 + i * .3, f"témpano {i + 1}"] for i in range(3)], hondo=30, sube0=-100),
          dict(tipo="ente_mc", modelo="steve", x=46, z=80, y=12, rumbo=160, t0=round(t_hu, 3), aparece=round(t_hu, 3), camina=[[t_hu + .5, 46, 80], [L(w(a, "three")), 51.5, 71]], ancla="cazador", vuelve="«a hunter called Pavloh»: el cazador entra a la cueva"),
          dict(tipo="lecho_mc", puntos=[[ES[0] + .5, ES[1] + .5, ES[2] + 3.02, round(t_em, 3)]], bloque="emerald_ore", tam=1.04, brillo=1, t0=round(t_em, 3), ancla="esmeralda", vuelve="un bloque suelto encendido, como los de la hilera de T8, pero aquí es UNO y es la pista", estrella="«a single EMERALD ORE» → en toda la escena solo hay un bloque verde, y se enciende → principio 1"),
-         dict(tipo="fila_mapas_mc", en=[88, 1.5, 84], dir=[.55, -1], n=320, lado=13, t0=round(t_km, 3), dur=2.1, ancla="fila",
+         dict(tipo="fila_mapas_mc", en=[88, 13.6, 84], dir=[.55, -1], n=320, lado=13, t0=round(t_km, 3), dur=2.1, ancla="fila",
               puntos=[dict(t=round(t_km + q, 3), que="kilómetros") for q in (0, .7, 1.4)], estrella="«320 KILOMETERS from spawn» → 320 mapas, uno por kilómetro, tendidos en fila hasta perderse → principio 2")]
     c.append(dict(tipo="particulas_mc", grupos=[dict(clase="brillo", centro=[CX, 20, CZ], radio=15, alto=18, t0=0, dur=t_em, n=170, color=[.75, .92, 1], tamK=1.1), dict(clase="brillo", centro=[ES[0] + .5, ES[1], ES[2] + 3.6], radio=1, alto=2, t0=t_em, dur=2, n=60, color=[.3, 1, .5], tamK=1.4)]))
     c.append(dict(tipo="ambiente", niebla=dict(color="#a9d4f2", densidad=[[0, .010], [t_em, .006], [t_km, .0022], [L(T.t1), .0016]])))
     P = T.camP
-    cam = [P(T.t0, [44, 19, 84], 13, -6, -12, 46), P(w(a, "panorama") + .3, [43, 18, 82], 13, -2, 12, 46), P(w(a, "ice"), [46, 17, 78], 15, 1, 26, 44), P(w(a, "hunter"), [47, 14.5, 78], 13, 5, 4, 42), P(w(a, "tracked") + .3, [52, 15, 68], 18, 5, -14, 42), P(w(a, "icebergs") + .3, [78, 24, 48], 76, 10, -26, 38),
-           P(t_em + T.t0 + .15, [61, 15.5, 88], 15, 5, 8), P(w(a, "ore", fin=True) + .3, [61.5, 15.5, 88], 10.5, 3, -4), P(t_km + T.t0 + .5, [90, 6, 70], 120, 24, -20), P(w(b, "kilometers") + .3, [110, 6, 30], 260, 15, -26), P(T.t1, [120, 8, 10], 330, 12, -28)]
+    cam = [P(T.t0, [44, 19, 84], 13, -6, -12, 46), P(w(a, "panorama") + .3, [43, 18, 82], 13, -2, 12, 46), P(w(a, "ice"), [46, 17, 78], 15, 1, 26, 44), P(w(a, "hunter"), [47, 14.5, 78], 13, 5, 4, 42), P(w(a, "tracked") + .3, [52, 15, 68], 18, 5, -14, 42), P(w(a, "icebergs") + .3, [73, 21, 40], 30, 2, -28, 56),
+           P(t_em + T.t0 + .15, [34.5, 15.5, 80], 14, 5, 8), P(w(a, "ore", fin=True) + .3, [34.5, 15.5, 80], 9.5, 3, -4), P(t_km + T.t0 - .1, [34.5, 15.5, 80], 9, 3, -5), P(t_km + T.t0 + .25, [48, 13, 80], 34, 14, -10), P(t_km + T.t0 + .9, [90, 6, 70], 120, 24, -20), P(w(b, "kilometers") + .3, [110, 6, 30], 260, 15, -26), P(T.t1, [120, 8, 10], 330, 12, -28)]
     T.escribe(c, cam, sol=[-62, 58, 46], desenfoque=[[0, 3], [t_em - .4, 3], [t_em, 6], [t_km, 2], [L(T.t1), 1.5]], aire=dict(nubesY=60), far=4000)
 
 

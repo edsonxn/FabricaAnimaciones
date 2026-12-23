@@ -13,10 +13,11 @@ tv = np.arange(len(v)) / FPS; yy = np.arange(H)[:, None]
 blanco = (v.min(3) > 235) & (yy > 152) & (yy < 306); cy = (blanco * yy).sum((1, 2)) / np.maximum(blanco.sum((1, 2)), 1)      # orilla blanca del sticker grande: sube y baja con el cuerpo
 T = lambda b: float(np.interp(b, gx, G))
 for n, i, j in [("orco", 0, 7.4), ("murloc", 9, 15.4), ("tauren", 17, 19.4), ("elfa", 21, 23.4), ("enano", 25, 27.4), ("no-muerto", 29, 31.2)]:
+    # signo: fase() da −p0; cerca de 0 = en el golpe
     m = (tv >= T(i)) & (tv <= T(j)); ma = (ta >= T(i)) & (ta <= T(j)); fv, k = fase(cy, tv, m); fa, ka = fase(d, ta, ma); dif = ((fv - fa + .5) % 1 - .5)
     print(f"{n:10s} cuerpo abajo {fv:+.2f} golpe (claridad {k:.2f}) · bajo {fa:+.2f} (claridad {ka:.2f}) · desfase {dif * 330:+.0f} ms")
 vf = v[:, 296:330]; verde = (vf[..., 1] > vf[..., 0] + 15) & (vf[..., 1] > vf[..., 2] + 15); xx = np.arange(W); c = verde.sum((1, 2)) + 1e-9; mx = (verde * xx).sum((1, 2)) / c
-ab = np.sqrt(np.maximum((verde * xx ** 2).sum((1, 2)) / c - mx ** 2, 0)); m = (tv >= T(0)) & (tv <= T(7.4)); fv, k = fase(-ab, tv, m); print(f"orco       pies más abiertos {fv:+.2f} golpe (claridad {k:.2f})")
+ab = np.sqrt(np.maximum((verde * xx ** 2).sum((1, 2)) / c - mx ** 2, 0)); m = (tv >= T(0)) & (tv <= T(7.4)); fv, k = fase(ab, tv, m); print(f"orco       pies más abiertos {fv:+.2f} golpe (claridad {k:.2f})")
 mov = np.abs(np.diff(v, axis=0)).mean((1, 2, 3)); print("brillo mínimo %.0f · movimiento mínimo entre cuadros %.2f · cuadros iguales %d" % (v.mean((1, 2, 3)).min(), mov.min(), (mov < .05).sum()))
 print("empalme fin→inicio %.2f (movimiento normal: mediana %.2f, máx %.2f)".replace("→", " a ") % (np.abs(v[0] - v[-1]).mean(), np.median(mov), mov.max()))
 print(subprocess.run([FF, "-hide_banner", "-i", M, "-vf", "blackdetect=d=0.03,freezedetect=n=-60dB:d=0.1", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr.split("Press")[-1][-700:])

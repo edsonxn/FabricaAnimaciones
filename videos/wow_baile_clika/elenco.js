@@ -1,7 +1,7 @@
 // alto = metros en escena · golpes = golpes de música por vuelta del baile (un rebote del cuerpo por golpe) · fase = punto de la vuelta en que
 // el cuerpo está ABAJO, y en el orco cuando planta los pies abiertos (medir_baile.py, afina.py): ahí cae el bajo de la canción.
 export const ELENCO = {
-  orco: { alto: 2.3, golpes: 4, fase: .11 }, murky: { alto: 1.4, golpes: 2, fase: .077, giro: 22 }, tauren: { alto: 2.9, golpes: 2, fase: .012 }, elfa: { alto: 2.3, golpes: 6, fase: .118 },
+  orco: { alto: 2.3, golpes: 4, fase: .11 }, murky: { alto: 1.4, golpes: 2, fase: .077, giro: 22 }, tauren: { alto: 2.9, golpes: 2, fase: .012 }, elfa: { alto: 2.3, marco: 2.72, golpes: 6, fase: .118 },
   enano: { alto: 1.6, golpes: 6, fase: .166 }, nomuerto: { alto: 2.0, golpes: 1, fase: .558 }, ogro: { alto: 3.5, golpes: 4, fase: .097 }, pirata: { alto: 2.1, golpes: 4, fase: .122 },
   humana: { alto: 2.0, golpes: 4, fase: .013 }, rana: { alto: .8, anim: 'Stand', brinca: .5 }, ranahombre2: { alto: 1.7, anim: 'Stand', brinca: .5 },
 };

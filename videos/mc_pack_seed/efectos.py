@@ -173,8 +173,8 @@ FX = [
     # ---------------------------------------------------------------- intro (T1 gancho: pack.png se levanta · T2 islas-mundo)
     mc(MC.toast("pack.png", "128 x 128 pixels", icono="block/grass_block_side.png"), "It's the default icon of the game",
        ("for years|fin", .4), [], "toast pack.png"),
-    mc(MC.contador(0, 2 ** 48, "POSSIBLE WORLDS", x=.5, y=.30, esc=9, dur_cuenta=1.8), "two hundred eighty-one trillion worlds",
-       ("worlds, one by one|fin", .6), [], "contador 2^48"),
+    mc(MC.cifra(2 ** 48, "POSSIBLE WORLDS", y=.30, dur_cuenta=1.8), "two hundred eighty-one trillion worlds",
+       ("worlds, one by one|fin", .6), ["two hundred eighty-one trillion worlds"], "cifra 2^48"),      # §11.5: cifra 1 de 2
     mc(MC.titulo("SEED HUNTERS", "the worlds behind Minecraft's famous pictures", y=.20, esc=10), "This is the hidden history",
        ("worlds behind them|fin", .8), [], "titulo SEED HUNTERS"),
     # ---------------------------------------------------------------- imagenes (T3: galería de 4 marcos)
@@ -210,8 +210,9 @@ FX = [
        ("lend their graphics card to science|fin", .6), [], "titulo minecraft@home"),
     mc(MC.contador(0, 231, "GRAPHICS CARDS", x=.80, y=.28, esc=14, dur_cuenta=1.2), "Two hundred thirty-one graphics cards",
        ("the number behind the panorama|fin", .4), [], "contador 231 gpu"),
-    mc(MC.titulo("93 DAYS → 24 HOURS", "of processing", y=.20, color=MC.AMARILLO, esc=8), "about ninety-three days of processing",
-       ("into twenty-four hours|fin", .8), [], "titulo 93 dias"),
+    mc(MC.escala([("Total processing", 93 * 24, "stone"), ("Real time", 24, "gold_block")], "PROCESSING TIME", "hours"),
+       "about ninety-three days of processing", ("into twenty-four hours|fin", 1.0), ["ninety-three days", "twenty-four hours"],
+       "escala 93 dias"),
     mc(S.f3_punto(61, 75, -69), "The view was standing at",
        ("in Beta 1.7.3|fin", .5), [], "F3 panorama"),
     mc(MC.toast("Dinnerbone", "the menu was going to be seed 100", icono="item/writable_book.png"), "Dinnerbone later revealed",
@@ -221,20 +222,20 @@ FX = [
        ("minus thirty-one|fin", .8), [], "toast camara colina"),
     mc(MC.sello("BUG IN THEIR CODE", MC.ROJO, x=.5, y=.30, esc=9, giro=-6), "It was a bug in their own code",
        ("in their own code|fin", 1.0), [], "sello bug"),
-    mc(MC.contador(0, 3700, "VOLUNTEERS", x=.80, y=.28, esc=14, dur_cuenta=1.2), "about three thousand seven hundred volunteers",
-       ("in three days|fin", .6), [], "contador 3700"),
+    mc(MC.cifra(3700, "VOLUNTEERS", bloque="emerald_block", y=.30, dur_cuenta=1.2), "about three thousand seven hundred volunteers",
+       ("in three days|fin", .6), ["three thousand"], "cifra 3700"),                   # §11.5: cifra 2 de 2
     mc(S.embudo([(2 ** 48, "POSSIBLE WORLDS", "stone"), (700000, "PASSED THE BEACH TEST", "sand"), (1, "MATCHED THE HILL", "gold_block")],
                 "THE PACK.PNG SEARCH"), "It left just under seven hundred thousand candidates",
        ("one world in seventy-eight million|fin", .8), ["It left just", "Each candidate", "seventy-eight million"], "embudo filtros"),
     mc(S.busqueda(), "For three days, nothing matched", ("in the last five percent of the search|fin", 1.2),
        ["For three days", "the alarm went off"], "busqueda alarma"),
-    mc(MC.titulo("SEPT 5, 2020 · 04:04 UTC", y=.16, color=MC.AMARILLO, esc=7), "on September 5th, 2020",
+    mc(MC.rotulo("SEPT 5, 2020 - 04:04 UTC", "the alarm goes off", "item/clock_00.png"), "on September 5th, 2020",
        ("the alarm went off|fin", .8), [], "fecha alarma"),
     mc(MC.toast("The pig", "can't be recreated", icono="item/porkchop.png"), "the pig", ("animals don't depend on the seed|fin", .6), [],
        "toast cerdo"),
     # ---------------------------------------------------------------- cuadro (T10: el cuadro se vuelve ventana)
-    mc(MC.toast("Kristoffer Zetterstrand", "sent his 2010 screenshot", icono="item/painting.png"), "He still had his original",
-       ("sent it to them|fin", .6), [], "toast zetterstrand"),
+    mc(MC.rotulo("KRISTOFFER ZETTERSTRAND", "the painter kept his 2010 screenshot", "item/painting.png"), "He still had his original",
+       ("sent it to them|fin", .6), [], "rotulo zetterstrand"),
     mc(MC.titulo("SEPT 10, 2020", "Kminster beats the team", y=.18, color=MC.AMARILLO, esc=8), "On September 10th, 2020",
        ("before the team could|fin", .8), [], "fecha skull"),
     # ---------------------------------------------------------------- herobrine (T11: hojas una a una)
@@ -244,7 +245,7 @@ FX = [
        ("every possible chunk position|fin", .6), [], "toast gpu herobrine"),
     mc(MC.sello("1 LEAF READ WRONG", MC.ROJO, x=.5, y=.30, esc=9, giro=-6), "One single leaf had been read wrong",
        ("read wrong|fin", 1.0), [], "sello hoja"),
-    mc(MC.titulo("JAN 16, 2021", "Alpha 1.0.16", y=.18, color=MC.AMARILLO, esc=8), "On January 16th, 2021",
+    mc(MC.rotulo("JAN 16, 2021", "Herobrine's world: Alpha 1.0.16", "item/filled_map.png"), "On January 16th, 2021",
        ("in Alpha 1.0.16|fin", .8), [], "fecha herobrine"),
     peg("One viewer, Redman", "com_UgzZN9DyokI9x2h_reR4AaABAg", "", tam=760, x=.30, y=.30, dur=7.5),
     # ---------------------------------------------------------------- tradicion (T12 2011→1.18 · T15 Trial Chamber)
@@ -287,6 +288,10 @@ FX = [
        ("broken edge of the world|fin", .8), [], "toast far lands"),
     dict(tipo="cierra", en=_TOTAL - .8, dur=.7),
 ]
+# §11.5: pared de bloques que tapa el cambio clip → Atlas en 4 cambios de capítulo (segundos = ventanas de atlas_plan.md)
+for _c, _b in ((55.9, ("grass_block_top", "dirt", "stone")), (221.6, ("stone", "cobblestone")), (402.8, ("oak_planks", "dirt")),
+               (640.8, ("snow", "packed_ice", "blue_ice"))):
+    FX.append(dict(tipo="mg", fn=MC.corte(_b), de=_c - .4, a=_c + .4, marcas=[], x=.5, y=.5, sale=0, nombre="corte bloques", ver=1.0))
 ROTULOS = []
 SFX = {}
 PISTAS = [
@@ -307,7 +312,7 @@ PISTAS = [
     dict(sfx="clic", en="Its seed was a typed phrase", vol=.6),
     dict(sfx="clic", en="Leave blank for a random seed", vol=.6),
     dict(sfx="clic", en="And tell us in the comments", vol=.7),
-]
+] + [dict(sfx="grava", en=_c - .1, vol=.5) for _c in (55.9, 221.6, 402.8, 640.8)]   # §11.5: grava al caer la pared
 
 # ---- TOMAS ATLAS 3D (atlas/tomas/_lista.json → atlas/render/<T>.mp4): capa de video ABAJO de todos los FX (copia de mc_farlands).
 _RAIZ = os.path.dirname(os.path.dirname(_AQUI))

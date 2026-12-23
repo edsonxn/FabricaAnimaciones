@@ -84,7 +84,7 @@
   },
   {
    "tipo": "voxel",
-   "datos": "/videos/mc_pack_seed/atlas/voxel/T10.json",
+   "datos": "/videos/mc_pack_seed/atlas/voxel/T10n.json",
    "id": "noche",
    "sube0": 0,
    "popAdelanto": 1000000.0,
@@ -190,9 +190,9 @@
      "n": 26,
      "vida": 2.8,
      "vel": 0.4,
-     "tam": 3.6,
+     "tam": 2.2,
      "gris": 0.86,
-     "alfa": 0.13,
+     "alfa": 0.12,
      "semilla": 2
     },
     {
@@ -209,9 +209,9 @@
      "n": 26,
      "vida": 2.8,
      "vel": 0.4,
-     "tam": 3.6,
+     "tam": 2.2,
      "gris": 0.86,
-     "alfa": 0.13,
+     "alfa": 0.12,
      "semilla": 3
     },
     {
@@ -228,9 +228,9 @@
      "n": 26,
      "vida": 2.8,
      "vel": 0.4,
-     "tam": 3.6,
+     "tam": 2.2,
      "gris": 0.86,
-     "alfa": 0.13,
+     "alfa": 0.12,
      "semilla": 4
     },
     {
@@ -247,9 +247,9 @@
      "n": 26,
      "vida": 2.8,
      "vel": 0.4,
-     "tam": 3.6,
+     "tam": 2.2,
      "gris": 0.86,
-     "alfa": 0.13,
+     "alfa": 0.12,
      "semilla": 5
     }
    ]
@@ -351,7 +351,7 @@
       ]
      ],
      "t0": 10.202,
-     "t1": 17.612,
+     "t1": 15.052,
      "cada": 0.09
     }
    ]
@@ -433,7 +433,7 @@
    ],
    "tam": 3,
    "t0": 10.102,
-   "t1": 17.712,
+   "t1": 15.402,
    "vuelve": "el fuego de la calavera de T10: es la foto del cuadro"
   },
   {
@@ -998,9 +998,9 @@
   {
    "t": 5.656,
    "u": 0.52848,
-   "v": 0.4349,
-   "y": 8.14,
-   "dist": 19.531,
+   "v": 0.36979,
+   "y": 7.8145,
+   "dist": 14.648,
    "incl": 3,
    "giro": -3,
    "fov": 35
@@ -1008,9 +1008,9 @@
   {
    "t": 8.952,
    "u": 0.52848,
-   "v": 0.37793,
-   "y": 7.9773,
-   "dist": 16.276,
+   "v": 0.31283,
+   "y": 7.489,
+   "dist": 10.579,
    "incl": 2,
    "giro": -5,
    "fov": 35

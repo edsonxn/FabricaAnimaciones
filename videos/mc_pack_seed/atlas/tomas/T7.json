@@ -702,6 +702,32 @@
    }
   },
   {
+   "tipo": "caja_mc",
+   "tam": [
+    2.4,
+    2.4,
+    2.4
+   ],
+   "grosor": 0.22,
+   "color": "#ffd34d",
+   "saltos": [
+    [
+     17.244,
+     95.5,
+     28.5,
+     53.5
+    ]
+   ],
+   "op": [
+    [
+     21.82,
+     1
+    ]
+   ],
+   "ancla": "boca",
+   "vuelve": "la caja de selección del juego: aquí marca UN bloque, la boca de la cascada (116, −31)"
+  },
+  {
    "tipo": "particulas_mc",
    "grupos": [
     {

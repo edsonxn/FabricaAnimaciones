@@ -44,6 +44,7 @@ def isla(id_, t0, t_arb=.6, corona=None):
         if 98 <= x <= 133 and -50 <= z <= -15:
             M.roble(x, z, t0 + 1 + t_arb + i * .05, h, semilla=20 + i)
     M.matas(.05)
+    for k in [k for k in M.B if k[1] == 0]: M.quita(*k)              # el «fondo bajo la base» de terreno() quedaba como plancha flotando debajo de la isla
     MU.guarda(id_, M, vacio=True)
 
 
@@ -199,10 +200,11 @@ def T5():
     M = MU.colina(COLINA, lambda a, c: 0.0, MU.orilla(192), t_casc=t + 1.7, t_arb=lambda x, z, s: -5, matas=.03)
     ox, oy, oz = COLINA.pto(49.16, 67.6, .72)
     COLS = {(a, c) for a, _, c in M.B}
+    MAR = {(a, c) for (a, y, c), b in M.B.items() if b["nombre"] == "water" and y <= 15 and math.hypot(a - ox, c - oz) <= 48}   # el fondo del mar ya puesto no brota: se veía picado a través del agua
     for (a, y, c), b in M.B.items():
         dist = math.hypot(a - ox, c - oz)
         canto = any((a + i, c + k) not in COLS for i, k in ((1, 0), (-1, 0), (0, 1), (0, -1)))   # el canto y las charcas del fondo se quedaban parados
-        if y >= 16 or (b["nombre"] != "water" and y >= 14 and dist > 30) or canto or (b["nombre"] == "water" and dist > 48):
+        if y >= 16 or (b["nombre"] != "water" and dist > 30 and (a, c) not in MAR) or canto or (b["nombre"] == "water" and dist > 48):
             b["pop"] = round(t - .1 + max(0, dist - 40) * .021 + (y - 15) * .012 + R.random() * .12, 3)
     MU.guarda("T5", M)
 
@@ -224,7 +226,7 @@ def T10():
     T = np.zeros((128, 128, 128), np.uint8)
     for x in range(128):
         for z in range(128):
-            h = 64 if z >= 88 else prado_alto(x, z)
+            h = 64 if z >= 88 or (40 <= x <= 82 and z >= 58) else prado_alto(x, z)   # llano bajo la torre de Kminster y el cráneo: flotaban un bloque
             T[x, z, :h - 3] = 1; T[x, z, h - 3:h] = 3; T[x, z, h] = 2
     M = MU.Mundo(GAL)
     M.terreno(T, 0, 0, lambda a, c: 0.0, MU.orilla(128))
@@ -259,6 +261,8 @@ def T10():
                 M.pon(a, top + 1, c, "fire", sube=0.0, pop=round(tf + R.random() * .5, 3))
     M.matas(.06, sin=lambda a, c: c >= 95 or (abs(a - 63) < 9 and c > 80), pasto=False)
     MU.guarda("T10", M)
+    for k in [k for k, b in M.B.items() if b["nombre"] in ("bookshelf", "command_block")]: M.quita(*k)
+    MU.guarda("T10n", M)                                             # la misma noche sin la torre: es la que se ve en T3
     M = MU.Mundo(GAL)
     for x in range(36, 92):                                          # pared de tablones con el hueco de 4×4 y piso de la sala
         for y in range(65, 82):
@@ -405,7 +409,7 @@ def T13():
     import random
     R = random.Random(13); M = MU.Mundo(HIELO, temp=0.0, hum=.4, pack=""); b = 50
     t_hi, t_km = L("T13", w("vacia_1", "frozen") - .3), L("T13", w("vacia_2", "three") - .25)
-    t_ic = [L("T13", w("vacia_1", "three") - .15 + i * .3) for i in range(3)]
+    t_ic = [L("T13", w("vacia_1", "three") - .6 + i * .2) for i in range(3)]
     TE = [(24, 20, 9, 24), (50, 9, 9, 28), (78, 20, 10, 20)]
     dentro = MU.orilla(128); ruido = lambda x, y, z: math.sin(x * .7 + y * .4) + math.sin(z * .6 - y * .5) + math.sin((x + z) * .33)  # noqa: E731
 
@@ -453,7 +457,7 @@ def T13():
                 for y in range(1, h + 13):
                     e = math.hypot(x - cx + 1.5 * math.sin(y * .5), z - cz + 1.2 * math.cos(y * .4)) + ruido(x, y, z) * .8
                     lim = r * (1 - max(0, y - 12) / h) ** .7 if y >= 12 else r * .95
-                    if e < lim and (e > lim - 2.6 or y > h + 9) and dentro(x, z): M.p(x, b + y, z, "snow_block" if y > 12 and e > lim - .9 and ruido(x, y, z) > -.4 else ("blue_ice" if ruido(z, y, x) > 1.2 else "packed_ice"), sube=0.0, pop=round(t + (y / (h + 13)) * .55 + R.random() * .1, 3))
+                    if e < lim and (e > lim - 2.6 or y > h + 9) and dentro(x, z): M.p(x, b + y, z, "snow_block" if y > 12 and e > lim - .9 and ruido(x, y, z) > -.4 else ("blue_ice" if ruido(z, y, x) > 1.2 else "packed_ice"), sube=0.0, **(dict(pop=round(t + (y / (h + 13)) * .55 + R.random() * .1, 3)) if y > 11 else {}))   # lo sumergido está puesto desde el principio: el hielo que reemplaza al agua dejaba un hueco en el mar
     for i in range(-4, 5):                                           # la veta de piedra, a ras de la pared; la mena la enciende la capa
         for j in range(-3, 5):
             q = (MENA[0] + i, MENA[1] + j, MENA[2])
@@ -540,7 +544,7 @@ def T3():
         x, z = R.randrange(6, 90), R.randrange(6, 72)
         if abs(x - 50) < 9 + (z - 6) * .10 or any(math.hypot(x - p, z - q) < 5 for p, q in pu) or T[x, z, 63] == 9: continue
         pu.append((x, z)); M.roble(x, z, -5, R.choice((4, 5, 5, 6)), semilla=len(pu))
-    M.matas(.09)
+    M.matas(.09, sin=lambda a, c: (abs(a - 51.5) < 4 and 16 < c < 60) or math.hypot(a - 51, c - 22) < 7)   # nada le tapa las piernas a Herobrine
     MU.guarda("T3", M)
     # la galería de los cuadros del juego (la pared sale DETRÁS de la foto y la foto queda colgada)
     M = MU.Mundo(GAL)

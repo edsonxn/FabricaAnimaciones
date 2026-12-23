@@ -18,5 +18,7 @@ subprocess.call(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-vf", f"fps=1/{pas:.
 bien = abs(dur - (J["a"] - J["de"])) < .1
 if bien:
     p = os.path.join(A, "tomas", "_lista.json"); L = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
-    L[t] = [J["de"], J["a"]]; json.dump(L, open(p, "w", encoding="utf-8"), indent=1)
+    sys.path.insert(0, A); from tomas_def import TOMAS             # ventanas en segundos DEL VIDEO: el JSON de la toma va en tiempo local (de = 0)
+    L = {k: [round(q, 3) for q in TOMAS[k]] for k in sorted({*L, t}, key=lambda k: TOMAS[k][0])}
+    json.dump(L, open(p, "w", encoding="utf-8"), indent=1)
 print(f"{t} ENTREGA {'ok' if bien else 'DURACIÓN MAL'} · {dur:.2f} s de {J['a'] - J['de']:.2f} · render {seg:.0f} s · negros/congelados: {raro or 'ninguno'}")

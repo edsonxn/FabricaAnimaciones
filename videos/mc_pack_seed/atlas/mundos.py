@@ -263,7 +263,7 @@ def agua(id_):
         return
     cel, _, W, H = J["celda"]; f = os.path.join(SAL, id_ + "_atlas.png"); im = Image.open(f).convert("RGBA"); por = W // cel
     caja = (k % por * cel, k // por * cel, k % por * cel + cel, k // por * cel + cel); q = im.crop(caja); a0 = q.getextrema()[3]
-    q.putalpha(205 if id_ == "T13" else AGUA); im.paste(q, caja); im.save(f); print("  agua", id_, a0, "→", q.getextrema()[3])
+    q.putalpha(228 if id_ == "T13" else AGUA); im.paste(q, caja); im.save(f); print("  agua", id_, a0, "→", q.getextrema()[3])
 
 
 # ================================================================================================= la colina de pack.png

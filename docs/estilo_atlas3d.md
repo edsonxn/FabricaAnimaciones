@@ -1355,6 +1355,32 @@ dict(tipo="mg", fn=MC.corte(("dirt", "stone", "deepslate")), de=corte - .4, a=co
 de 34 a 82 bloques del foco: árboles, cerros y aldeas conservan su sombra hasta el fondo. El módulo no toca `ajustarSol`; la caja que
 imprime `render.py` (`sombra=[ancho, alto, prof, dist]`) crece sola. Si en una toma nueva faltan sombras, mirar primero ese dato.
 
+### 11.6 Lo que sumó `mc_pack_seed` (semillas perdidas, 23-dic-2026; Gavilán)
+Mundos en `videos/mc_pack_seed/atlas/mundos.py` + `tomas_def.py` (uno por toma), cámara y capas en `tomas.py`, piezas propias en
+`capas_seed.js`. Orden de trabajo: `mundos.py Tn` (hornea) → `tomas.py Tn` → `revisa.py` (0 ERROR) → `cuadros.py` → revisor aparte
+→ `entrega.py Tn`, que se niega a renderizar sin «revisión pre-render ✔ Tn» en `ESTADO.md`, busca negros y congelados en el mp4 y
+escribe `tomas/_lista.json`.
+- **Terreno recortado de un mundo real:** el «fondo bajo la base» de `terreno()` queda como PLANCHA flotando si la zona es una isla
+  en el aire: se quita del horneado. Cada columna que no nace en el segundo 0 necesita su momento de subir: las del subsuelo
+  olvidadas salen como postes y motitas en el cielo.
+- **Hundir una zona:** tiempo de cada columna = `hunde + (sube − sube0)·hundeK`. Toda capa con `hunde` lleva `sube0=0`; con `hundeK`
+  alto la colina queda como cáscara en pedazos varios segundos, con .015-.05 se va pareja en menos de 1 s.
+- **Fondo del mar:** si el agua ya está puesta, su lecho no se anima (se ve picado a través del agua). Lecho de arena, porque con el
+  tinte del agua la tierra se ve morada.
+- **Cascada:** agua con agua encima = cubo lleno (`alto=1`), y cae recta mientras haya aire (`cae_agua`); en diagonal salen cubos sueltos.
+- **Construcciones sobre terreno con ruido:** aplanar debajo antes de poner nada; el cráneo y la torre flotaban un bloque y a
+  640×360 casi no se nota.
+- **Matas:** `matas(..., sin=…)` deja libre el pasillo entre la cámara y el personaje. El pasto alto es de Beta 1.6: fuera de los
+  mundos anteriores.
+- **Varios objetos que la voz cuenta («three icebergs»):** nacen con tiempo para verse JUNTOS y enteros en un plano sostenido antes
+  de que la cámara se vaya al siguiente dato.
+- **Lo que brota del agua (témpanos):** el bloque que reemplaza al agua no lleva `pop`; si nace después, deja un hueco en el mar.
+- **Raya blanca que cruza el cuadro:** la capa de nubes vista de canto. `nubesY` lejos de la altura de la cámara en los planos sostenidos.
+- **`tomas/_lista.json` va en segundos DEL VIDEO** (ventanas de `tomas_def.TOMAS`), no en tiempo local de la toma: `efectos.py` coloca con eso.
+- `item_mc`: `xyz` en coordenadas del mundo, `en` en bloques. `vida_mc` exige una capa `voxel` antes en la lista.
+- `cuadros.py` borra los cuadros viejos de cada toma que saca: con una lista parcial, las hojas del revisor quedan incompletas.
+- Ritmo medido: 49 s de toma en 109 s de render, 18 s en 45 s.
+
 ## 12. ADAPTACIÓN A OTRO JUEGO: ELDEN RING (Runa Caída) — base común en `videos/_kit_atlas3d/mapas/er/` (16-dic-2026)
 Videos previos con el kit (sus FORMAS no se repiten, §R58): `er_lugares_pisaste` (8 tomas, 4-dic) y `er_midra_atrocidades`
 (5 tomas, 170 s = 13 %, 10-dic; antes del piso del 20 %). Mecanismo para copiar: `tomas.py` (F/E/W, `toma()` con paso a local,

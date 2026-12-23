@@ -56,15 +56,15 @@
    "estrella": "«you WON'T FIND any of these places» → la colina se hunde y deja el papel vacío → principio 1",
    "_horneados": [
     [
-     2.588,
+     3.508,
      "se hunde"
     ]
    ],
    "sube0": 0,
    "popAdelanto": 1000000.0,
    "desfase": -300,
-   "hunde": 302.588,
-   "hundeK": 0.75
+   "hunde": 303.508,
+   "hundeK": 0.015
   },
   {
    "tipo": "voxel",
@@ -72,13 +72,13 @@
    "id": "sabana",
    "hondo": 40,
    "sube0": 0,
-   "desfase": 6.438,
-   "hunde": 4.32,
+   "desfase": 5.158,
+   "hunde": 5.6,
    "hundeK": 0.12,
    "hondoHunde": 75,
    "_horneados": [
     [
-     6.438,
+     5.158,
      "la sabana"
     ]
    ],
@@ -155,7 +155,7 @@
    "x": 86.213,
    "z": 112.74,
    "y": 18,
-   "rumbo": 153.03022516048154,
+   "rumbo": 186.6929206318232,
    "t0": 16.318,
    "aparece": 16.318,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -167,7 +167,7 @@
    "x": 79.778,
    "z": 104.034,
    "y": 17,
-   "rumbo": 208.51553714703897,
+   "rumbo": 207.9859975570527,
    "t0": 16.418,
    "aparece": 16.418,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -179,7 +179,7 @@
    "x": 91.566,
    "z": 110.915,
    "y": 18,
-   "rumbo": 160.36536913944516,
+   "rumbo": 171.27186624035704,
    "t0": 16.518,
    "aparece": 16.518,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -191,7 +191,7 @@
    "x": 86.338,
    "z": 121.182,
    "y": 16,
-   "rumbo": 206.7911522824531,
+   "rumbo": 158.43867055218664,
    "t0": 16.618,
    "aparece": 16.618,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -203,7 +203,7 @@
    "x": 87.944,
    "z": 107.93,
    "y": 16,
-   "rumbo": 209.16996588718695,
+   "rumbo": 183.715928917107,
    "t0": 16.718,
    "aparece": 16.718,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -215,7 +215,7 @@
    "x": 80.441,
    "z": 117.24,
    "y": 16,
-   "rumbo": 186.3934587605235,
+   "rumbo": 158.2379762657456,
    "t0": 16.818,
    "aparece": 16.818,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -227,7 +227,7 @@
    "x": 98.324,
    "z": 111.875,
    "y": 16,
-   "rumbo": 150.7124841431497,
+   "rumbo": 155.19529569782267,
    "t0": 16.918,
    "aparece": 16.918,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -239,7 +239,7 @@
    "x": 95.033,
    "z": 110.191,
    "y": 17,
-   "rumbo": 153.65464275349876,
+   "rumbo": 183.35758401275143,
    "t0": 17.018,
    "aparece": 17.018,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -251,7 +251,7 @@
    "x": 94.414,
    "z": 114.327,
    "y": 16,
-   "rumbo": 162.51611118908778,
+   "rumbo": 191.75929030087485,
    "t0": 17.118,
    "aparece": 17.118,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -263,7 +263,7 @@
    "x": 84.406,
    "z": 119.967,
    "y": 16,
-   "rumbo": 173.33271874229857,
+   "rumbo": 153.93581334647266,
    "t0": 17.218,
    "aparece": 17.218,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -275,7 +275,7 @@
    "x": 79.93,
    "z": 113.565,
    "y": 18,
-   "rumbo": 186.6929206318232,
+   "rumbo": 177.0840266984048,
    "t0": 17.318,
    "aparece": 17.318,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -287,7 +287,7 @@
    "x": 82.618,
    "z": 116.665,
    "y": 17,
-   "rumbo": 207.9859975570527,
+   "rumbo": 192.2306333014036,
    "t0": 17.418,
    "aparece": 17.418,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -299,7 +299,7 @@
    "x": 88.818,
    "z": 114.424,
    "y": 18,
-   "rumbo": 171.27186624035704,
+   "rumbo": 195.85021501551134,
    "t0": 17.518,
    "aparece": 17.518,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -311,7 +311,7 @@
    "x": 78.182,
    "z": 117.939,
    "y": 17,
-   "rumbo": 158.43867055218664,
+   "rumbo": 172.9800526446879,
    "t0": 17.618,
    "aparece": 17.618,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -323,7 +323,7 @@
    "x": 89.875,
    "z": 120.33,
    "y": 16,
-   "rumbo": 183.715928917107,
+   "rumbo": 203.23060011986436,
    "t0": 17.718,
    "aparece": 17.718,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -335,7 +335,7 @@
    "x": 79.866,
    "z": 121.651,
    "y": 17,
-   "rumbo": 158.2379762657456,
+   "rumbo": 160.14479204856826,
    "t0": 17.818,
    "aparece": 17.818,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -347,7 +347,7 @@
    "x": 99.083,
    "z": 109.822,
    "y": 16,
-   "rumbo": 155.19529569782267,
+   "rumbo": 192.92798918820407,
    "t0": 17.918,
    "aparece": 17.918,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -359,21 +359,9 @@
    "x": 80.669,
    "z": 102.041,
    "y": 17,
-   "rumbo": 183.35758401275143,
+   "rumbo": 196.30228337524312,
    "t0": 18.018,
    "aparece": 18.018,
-   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
-  },
-  {
-   "tipo": "ente_mc",
-   "modelo": "steve",
-   "mundo": "real",
-   "x": 98.92,
-   "z": 107.891,
-   "y": 17,
-   "rumbo": 191.75929030087485,
-   "t0": 18.118,
-   "aparece": 18.118,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
   },
   {
@@ -383,9 +371,9 @@
    "x": 91.445,
    "z": 117.264,
    "y": 16,
-   "rumbo": 153.93581334647266,
-   "t0": 18.218,
-   "aparece": 18.218,
+   "rumbo": 202.8153435625793,
+   "t0": 18.118,
+   "aparece": 18.118,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
   },
   {
@@ -395,9 +383,9 @@
    "x": 90.986,
    "z": 108.518,
    "y": 18,
-   "rumbo": 177.0840266984048,
-   "t0": 18.318,
-   "aparece": 18.318,
+   "rumbo": 179.66614872911762,
+   "t0": 18.218,
+   "aparece": 18.218,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
   },
   {
@@ -407,9 +395,9 @@
    "x": 79.908,
    "z": 106.507,
    "y": 18,
-   "rumbo": 192.2306333014036,
-   "t0": 18.418,
-   "aparece": 18.418,
+   "rumbo": 155.953587557311,
+   "t0": 18.318,
+   "aparece": 18.318,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
   },
   {
@@ -419,9 +407,9 @@
    "x": 87.929,
    "z": 110.317,
    "y": 18,
-   "rumbo": 195.85021501551134,
-   "t0": 18.518,
-   "aparece": 18.518,
+   "rumbo": 152.90757728078276,
+   "t0": 18.418,
+   "aparece": 18.418,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
   },
   {
@@ -431,9 +419,9 @@
    "x": 85.232,
    "z": 106.013,
    "y": 17,
-   "rumbo": 172.9800526446879,
-   "t0": 18.618,
-   "aparece": 18.618,
+   "rumbo": 181.73026269451267,
+   "t0": 18.518,
+   "aparece": 18.518,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
   },
   {
@@ -443,7 +431,19 @@
    "x": 82.695,
    "z": 113.329,
    "y": 18,
-   "rumbo": 203.23060011986436,
+   "rumbo": 160.3997213237336,
+   "t0": 18.618,
+   "aparece": 18.618,
+   "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
+  },
+  {
+   "tipo": "ente_mc",
+   "modelo": "steve",
+   "mundo": "real",
+   "x": 91.344,
+   "z": 102.277,
+   "y": 17,
+   "rumbo": 187.7810238988909,
    "t0": 18.718,
    "aparece": 18.718,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -452,10 +452,10 @@
    "tipo": "ente_mc",
    "modelo": "steve",
    "mundo": "real",
-   "x": 83.696,
-   "z": 105.135,
+   "x": 86.555,
+   "z": 117.828,
    "y": 16,
-   "rumbo": 160.14479204856826,
+   "rumbo": 155.0563377867154,
    "t0": 18.818,
    "aparece": 18.818,
    "vuelve": "los desconocidos que buscaron: una multitud frente a la colina"
@@ -470,14 +470,14 @@
       21,
       102
      ],
-     "radio": 1.6,
-     "alto": 1,
-     "t0": 9.798,
-     "dur": 0.15,
-     "n": 40,
-     "vida": 0.9,
-     "vel": 2.2,
-     "tam": 1.4,
+     "radio": 1.8,
+     "alto": 0.2,
+     "t0": 9.718,
+     "dur": 0.12,
+     "n": 34,
+     "vida": 0.6,
+     "vel": 1.5,
+     "tam": 1.0,
      "gris": 0.75
     }
    ]
@@ -505,7 +505,7 @@
   {
    "tipo": "aire_mc",
    "hora": "dia",
-   "nubesY": 40
+   "nubesY": 58
   }
  ],
  "camara": [
@@ -544,8 +544,8 @@
    "u": 0.5,
    "v": 0.50814,
    "y": 5.6986,
-   "dist": 63.477,
-   "incl": 36,
+   "dist": 61.035,
+   "incl": 34,
    "giro": -4,
    "fov": 35
   },
@@ -623,8 +623,8 @@
    "t": 17.198,
    "u": 0.47965,
    "v": 0.54883,
-   "y": 8.14,
-   "dist": 23.6,
+   "y": 9.7676,
+   "dist": 27.669,
    "incl": 13,
    "giro": 10,
    "fov": 35
@@ -633,8 +633,8 @@
    "t": 18.758,
    "u": 0.47559,
    "v": 0.54883,
-   "y": 8.14,
-   "dist": 20.345,
+   "y": 9.9711,
+   "dist": 26.042,
    "incl": 11,
    "giro": -6,
    "fov": 35

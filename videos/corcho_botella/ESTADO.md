@@ -22,7 +22,7 @@
 - ¡POP!: falsa alarma de Whisper en la pasada larga; en un tramo de 7 s la palabra «pop» se entiende en los 5 niveles (prob. 0,77-0,80). Se queda −0,02 s / 2,3 y `audio/final.wav` ya es ese.
 - ✔ 23-dic 10:18 MASTER definitivo `salida/corcho_botella_MASTER.mp4` (5:29, −14,3 LUFS, sin negros ni congelados, promesas ✔, candados ✔). «1 MILLÓN» sigue a la cámara.
 - ✔ 23-dic 10:22 SUBIDO privado y PROGRAMADO sáb 26-dic 14:00 CDMX (2026-12-26T20:00:00Z): https://youtu.be/gjWa3MS5Y7c · idiomas en-US, pt-BR, ru, ar, id (título y descripción).
-- PENDIENTE en Studio (necesita el clic del usuario): miniaturas en-US, pt-BR, ru, ar, id (`salida/miniatura_*.jpg`) + A/B con `salida/miniatura_B_sirve.jpg`; después `python fab.py yt miniatura_idioma gjWa3MS5Y7c`.
+- ✅ 23-dic 13:11 · Studio: miniaturas en-US, pt-BR, ru, ar, id puestas y marcadas + prueba A/B de miniatura guardada (A «-89 °C ¿aquí dentro?» contra B «¿Sirve?»). Leer el ganador cuando Studio lo dé.
 - `chequeo` se detiene en `beats.json` (es del motor secuencia; este video es por código, igual que chile_picante): candados corridos aparte: citas, comentarios, patrocinio, idiomas y repetidos ✔; falta `previews/promesas_01.jpg` con cuadros del MASTER.
 - 23:30: el render tronó en 225 s (la copa nace de tamaño 0 y `burbujas` dividía entre su altura): arreglado, y los 7 887 cuadros evaluados sin fallas antes de relanzar. Corregidos letreros cortados (CARETA, CÁMARA LENTA, HUECA) y la manga que terminaba en el aire; 50 segmentos conservados con `cache_escenas.conservar`, 8 se rehacen.
 

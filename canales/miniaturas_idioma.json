@@ -541,18 +541,19 @@
   "RCooHwuxccc": {
     "video": "fo_armas_nunca",
     "canal": "radio_yermo",
-    "hechas": {},
+    "hechas": {
+      "en": "2026-12-23",
+      "en-US": "2026-12-23",
+      "pt-BR": "2026-12-23",
+      "ar": "2026-12-23"
+    },
     "archivos": {
       "en": "salida/miniatura_en.jpg",
       "pt-BR": "salida/miniatura_pt.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
     "pendientes": [
-      "ar",
-      "en",
-      "en-US",
       "id",
-      "pt-BR",
       "ru"
     ],
     "titulo": "Las 15 ARMAS de Fallout que NUNCA debiste tener",
@@ -563,7 +564,10 @@
     "canal": "runa_caida",
     "hechas": {
       "en-US": "2026-12-23",
-      "pt-BR": "2026-12-23"
+      "pt-BR": "2026-12-23",
+      "ru": "2026-12-23",
+      "ar": "2026-12-23",
+      "id": "2026-12-23"
     },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",
@@ -572,11 +576,7 @@
       "id": "salida/miniatura_id.jpg",
       "ru": "salida/miniatura_ru.jpg"
     },
-    "pendientes": [
-      "ar",
-      "id",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "5 atrocidades de RENNALA que ignoraste al renacer",
     "fecha": "2026-12-23T18:00:00Z"
   },
@@ -656,7 +656,13 @@
   "gjWa3MS5Y7c": {
     "video": "corcho_botella",
     "canal": "kuriox",
-    "hechas": {},
+    "hechas": {
+      "en-US": "2026-12-23",
+      "pt-BR": "2026-12-23",
+      "ru": "2026-12-23",
+      "ar": "2026-12-23",
+      "id": "2026-12-23"
+    },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",
       "pt-BR": "salida/miniatura_pt-BR.jpg",
@@ -664,13 +670,7 @@
       "ar": "salida/miniatura_ar.jpg",
       "id": "salida/miniatura_id.jpg"
     },
-    "pendientes": [
-      "ar",
-      "en-US",
-      "id",
-      "pt-BR",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "Qué pasa DENTRO de la botella al volar el CORCHO",
     "fecha": "2026-12-26T20:00:00Z"
   }

@@ -55,5 +55,5 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 ## Falta
 - [x] clips (§R71), FX, promesas (revisor aparte 35/37 → arreglados), 15 tomas Atlas, chequeo, MASTER, verificar
 - [x] SUBIDO y PROGRAMADO: https://youtu.be/iIP1NYv44HU (privado → público vie 25-dic 14:00 UTC); título/descr. ES + srt + miniatura EN
-- [ ] Studio: pantalla final + tarjeta a Far Lands (v6Upu2sHauc); el video seguía procesándose a las 19:30
+- [x] Studio 23-dic: pantalla final (12:00-12:20: vídeo Far Lands v6Upu2sHauc + Suscribirse) y tarjeta de vídeo a Far Lands en 11:50, guardadas y comprobadas
 - [ ] DEL USUARIO (su clic): miniatura ES (`salida/miniatura_es.jpg`) en Studio > Idiomas → luego `fab.py yt miniatura_idioma iIP1NYv44HU`; pista de audio ES (`salida/pack_seed_audio_es.m4a`, 740 s, -14 LUFS) en Studio > Idiomas > español > Doblaje

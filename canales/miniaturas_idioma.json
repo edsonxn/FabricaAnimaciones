@@ -700,17 +700,16 @@
     "canal": "cronicas_cod",
     "hechas": {
       "en": "2026-12-23",
-      "en-US": "2026-12-23"
+      "en-US": "2026-12-23",
+      "pt-BR": "2026-12-23",
+      "id": "2026-12-23",
+      "ru": "2026-12-23",
+      "ar": "2026-12-23"
     },
     "archivos": {
       "en": "miniatura/miniatura_en.jpg"
     },
-    "pendientes": [
-      "ar",
-      "id",
-      "pt-BR",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "Los 20 EASTER EGGS más difíciles de los Zombies de CoD",
     "fecha": "2026-12-24T19:02:00Z"
   }

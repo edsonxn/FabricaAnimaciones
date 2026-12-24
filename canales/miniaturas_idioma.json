@@ -721,5 +721,20 @@
       "es": "salida/miniatura_es.jpg"
     },
     "pendientes": []
+  },
+  "lTF6lE1sUmU": {
+    "video": "tes_nivel_mal",
+    "canal": "cronicas_tamriel",
+    "hechas": {
+      "en-US": "2026-12-24",
+      "pt-BR": "2026-12-24",
+      "ar": "2026-12-24"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": []
   }
 }

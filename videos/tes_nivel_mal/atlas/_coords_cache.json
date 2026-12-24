@@ -1,0 +1,607 @@
+{
+"Solitude": [
+-64943,
+104648,
+"Solitude"
+],
+"Markarth": [
+-174024,
+5255,
+"Markarth"
+],
+"Whiterun": [
+19855,
+-7423,
+"Whiterun"
+],
+"Windhelm": [
+135026,
+35597,
+"Windhelm"
+],
+"Riften": [
+173415,
+-96600,
+"Riften"
+],
+"Falkreath": [
+-30296,
+-86284,
+"Falkreath"
+],
+"Winterhold": [
+109208,
+102864,
+"Winterhold"
+],
+"Dawnstar": [
+30808,
+106138,
+"Dawnstar"
+],
+"Morthal": [
+-38640,
+66734,
+"Morthal"
+],
+"Pinewatch": [
+-9404,
+-76357,
+"Pinewatch"
+],
+"Helgen": [
+18350,
+-79481,
+"Helgen"
+],
+"Bloated Man's Grotto": [
+-37647,
+-36967,
+"Bloated Man's Grotto"
+],
+"Cradle Stone Tower": [
+-99713,
+-33861,
+"Cradle Stone Tower"
+],
+"Valthume": [
+-114984,
+-31215,
+"Valthume"
+],
+"Wreck of the Brinehammer": [
+-2369,
+119364,
+"Wreck Of The Brinehammer"
+],
+"Wreck of the Winter War": [
+171429,
+65473,
+"Wreck of the Winter War"
+],
+"Abandoned Prison": [
+95682,
+-15213,
+"Abandoned Prison"
+],
+"Treasure Chest IX": [
+191060,
+-108810,
+"Treasure Chest IX"
+],
+"Broken Helm Hollow": [
+191591,
+-109395,
+"Broken Helm Hollow"
+],
+"Hag's End": [
+-123923,
+79920,
+"Hag's End"
+],
+"Dragon Bridge": [
+-102148,
+82900,
+"Dragon Bridge"
+],
+"Shalidor's Maze": [
+-16065,
+42630,
+"Shalidor's Maze"
+],
+"Labyrinthian": [
+-18641,
+42159,
+"Labyrinthian"
+],
+"Lost Prospect Mine": [
+197183,
+-90007,
+"Lost Prospect Mine"
+],
+"Ironbind Barrow": [
+70653,
+57153,
+"Ironbind Barrow"
+],
+"Sleeping Tree Camp": [
+-39379,
+-18164,
+"Sleeping Tree Camp"
+],
+"Bleakcoast Cave": [
+145834,
+90932,
+"Bleakcoast Cave"
+],
+"Kjenstag Ruins": [
+-18316,
+72237,
+"Kjenstag Ruins"
+],
+"Hjaalmarch Stormcloak Camp": [
+-10858,
+84545,
+"Hjaalmarch Stormcloak Camp"
+],
+"Riverwood": [
+21941,
+-44792,
+"Riverwood"
+],
+"Rorikstead": [
+-84302,
+6952,
+"Rorikstead"
+],
+"Ivarstead": [
+76375,
+-64263,
+"Ivarstead"
+],
+"Karthwasten": [
+-132748,
+38549,
+"Karthwasten"
+],
+"Lucky Lorenz": [
+92098,
+-15248,
+"Lucky Lorenz"
+],
+"High Hrothgar": [
+52071,
+-36267,
+"High Hrothgar"
+],
+"Kynesgrove": [
+134947,
+11395,
+"Kynesgrove"
+],
+"Shor's Stone": [
+162924,
+-60530,
+"Shor's Stone"
+],
+"Darkwater Crossing": [
+120428,
+-33954,
+"Darkwater Crossing"
+],
+"Sky Haven Temple": [
+-141780,
+9282,
+"Sky Haven Temple"
+],
+"Dawnstar Sanctuary": [
+31376,
+113970,
+"Dawnstar Sanctuary"
+],
+"College of Winterhold": [
+116259,
+111530,
+"College of Winterhold"
+],
+"Lakeview Manor": [
+-9652,
+-69337,
+"Lakeview Manor (HF)"
+],
+"Heljarchen Hall": [
+31439,
+38616,
+"Heljarchen Hall (HF)"
+],
+"Windstad Manor": [
+-23659,
+99712,
+"Windstad Manor (HF)"
+],
+"Old Hroldan": [
+-114542,
+-6796,
+"Old Hroldan"
+],
+"Stonehills": [
+-7283,
+64267,
+"Stonehills"
+],
+"Soljund's Sinkhole": [
+-117661,
+6257,
+"Soljund's Sinkhole"
+],
+"Kolskeggr Mine": [
+-148569,
+14192,
+"Kolskeggr Mine"
+],
+"Anga's Mill": [
+111622,
+32316,
+"Anga's Mill"
+],
+"Mixwater Mill": [
+109029,
+-6469,
+"Mixwater Mill"
+],
+"Riverside Shack": [
+121266,
+6841,
+"Riverside Shack"
+],
+"Ustengrav": [
+-23080,
+88177,
+"Ustengrav"
+],
+"Bleak Falls Barrow": [
+1482,
+-41162,
+"Bleak Falls Barrow"
+],
+"Fort Dunstad": [
+28971,
+61699,
+"Fort Dunstad"
+],
+"Fort Sungard": [
+-72571,
+-24475,
+"Fort Sungard"
+],
+"Dragonsreach": [
+26872,
+209,
+"Dragonsreach"
+],
+"Valtheim Towers": [
+74450,
+-1044,
+"Valtheim Towers"
+],
+"Throat of the World": [
+56368,
+-48511,
+"Throat of the World"
+],
+"Nightcaller Temple": [
+40560,
+101184,
+"Nightcaller Temple"
+],
+"Shrine of Azura": [
+111395,
+77770,
+"Shrine of Azura"
+],
+"Hendraheim": [
+-80675,
+-30064,
+"Hendraheim (CC)"
+],
+"Fort Dawnguard": [
+219678,
+-109576,
+"Fort Dawnguard (DG)"
+],
+"Castle Volkihar": [
+-177219,
+147389,
+"Castle Volkihar (DG)"
+],
+"Icewater Jetty": [
+-151118,
+122294,
+"Icewater Jetty (DG)"
+],
+"Katariah": [
+-48837,
+107198,
+"The Katariah"
+],
+"Mistveil Keep": [
+173482,
+-99979,
+"Mistveil Keep"
+],
+"Honorhall Orphanage": [
+172260,
+-98810,
+"Honorhall Orphanage"
+],
+"Jorrvaskr": [
+28155,
+-4224,
+"Jorrvaskr"
+],
+"Ratway": [
+172800,
+-97160,
+"The Ratway"
+],
+"Riftweald Manor": [
+174750,
+-96012,
+"Riftweald Manor"
+],
+"Nightingale Hall": [
+173039,
+-107308,
+"Nightingale Hall"
+],
+"Twilight Sepulcher": [
+-70966,
+-80573,
+"Twilight Sepulcher"
+],
+"Irkngthand": [
+77331,
+26481,
+"Irkngthand"
+],
+"Folgunthur": [
+-47867,
+91437,
+"Folgunthur"
+],
+"Geirmund's Hall": [
+89473,
+-64541,
+"Geirmund's Hall"
+],
+"Saarthal": [
+92005,
+91812,
+"Saarthal"
+],
+"Reachwater Rock": [
+-140948,
+-3609,
+"Reachwater Rock"
+],
+"Frostmere Crypt": [
+10242,
+71188,
+"Frostmere Crypt"
+],
+"Moss Mother Cavern": [
+-56530,
+-49859,
+"Moss Mother Cavern"
+],
+"Ansilvund": [
+174572,
+-35183,
+"Ansilvund"
+],
+"Snow Veil Sanctum": [
+145509,
+71698,
+"Snow Veil Sanctum"
+],
+"Goldenglow Estate": [
+155666,
+-97517,
+"Goldenglow Estate"
+],
+"Lake Honrich": [
+162656,
+-96656,
+"Lake Honrich"
+],
+"Yngol Barrow": [
+157767,
+47259,
+"Yngol Barrow"
+],
+"Forgotten Vale": [
+-184547,
+74793,
+"Forgotten Vale (DG)"
+],
+"Witchmist Grove": [
+134200,
+-3132,
+"Witchmist Grove"
+],
+"Guardian Stones": [
+2807,
+-59216,
+"The Guardian Stones"
+],
+"The Lord Stone": [
+5821,
+56398,
+"The Lord Stone"
+],
+"The Lady Stone": [
+-32442,
+-55637,
+"The Lady Stone"
+],
+"The Lover Stone": [
+-150413,
+20215,
+"The Lover Stone"
+],
+"The Atronach Stone": [
+130939,
+-28770,
+"The Atronach Stone"
+],
+"The Ritual Stone": [
+50863,
+-5304,
+"The Ritual Stone"
+],
+"The Serpent Stone": [
+151704,
+116451,
+"The Serpent Stone"
+],
+"The Shadow Stone": [
+171146,
+-110243,
+"The Shadow Stone"
+],
+"The Steed Stone": [
+-96270,
+115526,
+"The Steed Stone"
+],
+"The Apprentice Stone": [
+-55914,
+79726,
+"The Apprentice Stone"
+],
+"Temple of Mara": [
+176376,
+-97022,
+"Temple of Mara"
+],
+"Arcanaeum": [
+117248,
+112931,
+"The Arcanaeum"
+],
+"Blackreach": [
+7084,
+78159,
+"Blackreach"
+],
+"The Ragged Flagon": [
+176848,
+-97410,
+"The Ragged Flagon - Cistern"
+],
+"Temple of Talos": [
+133911,
+38718,
+"Temple of Talos"
+],
+"Midden": [
+116615,
+113408,
+"The Midden"
+],
+"Mzinchaleft": [
+6984,
+83956,
+"Mzinchaleft"
+],
+"Fort Amol": [
+100336,
+-22861,
+"Fort Amol"
+],
+"Bthardamz": [
+-163984,
+45862,
+"Bthardamz"
+],
+"Dragontooth Crater": [
+-141732,
+50230,
+"Dragontooth Crater"
+],
+"Thalmor Embassy": [
+-79067,
+111308,
+"Thalmor Embassy"
+],
+"Cidhna Mine": [
+-174442,
+1567,
+"Cidhna Mine"
+],
+"Bleakwind Basin": [
+1539,
+1306,
+"Bleakwind Basin"
+],
+"Tumble Arch Pass": [
+67923,
+30778,
+"Tumble Arch Pass"
+],
+"Guldun Rock": [
+72851,
+-10226,
+"Guldun Rock"
+],
+"Broken Limb Camp": [
+111748,
+-14306,
+"Broken Limb Camp"
+],
+"Stonehill Bluff": [
+16748,
+43799,
+"Stonehill Bluff"
+],
+"Steamcrag Camp": [
+143525,
+-9971,
+"Steamcrag Camp"
+],
+"Red Road Pass": [
+21856,
+79660,
+"Red Road Pass"
+],
+"Blizzard Rest": [
+39160,
+39375,
+"Blizzard Rest"
+],
+"Cradlecrush Rock": [
+92382,
+-5393,
+"Cradlecrush Rock"
+],
+"Secunda's Kiss": [
+-3031,
+-28057,
+"Secunda's Kiss"
+],
+"Giant's Grove": [
+217802,
+-90193,
+"Giant's Grove"
+],
+"Arrow": [
+73801,
+1483,
+"The Black Arrow, v2"
+],
+"Falion's House": [
+-35381,
+65879,
+"Falion's House"
+]
+}

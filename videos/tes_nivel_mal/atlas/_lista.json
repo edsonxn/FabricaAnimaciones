@@ -1,0 +1,74 @@
+[
+ {
+  "id": "at_gancho",
+  "de": 28.313,
+  "a": 43.888,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_gancho.mp4"
+ },
+ {
+  "id": "at_p14",
+  "de": 84.571,
+  "a": 95.687,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p14.mp4"
+ },
+ {
+  "id": "at_p13a",
+  "de": 106.348,
+  "a": 118.018,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p13a.mp4"
+ },
+ {
+  "id": "at_p13b",
+  "de": 125.308,
+  "a": 134.954,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p13b.mp4"
+ },
+ {
+  "id": "at_p12",
+  "de": 154.046,
+  "a": 172.134,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p12.mp4"
+ },
+ {
+  "id": "at_p11",
+  "de": 201.507,
+  "a": 219.031,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p11.mp4"
+ },
+ {
+  "id": "at_p10",
+  "de": 229.418,
+  "a": 247.584,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p10.mp4"
+ },
+ {
+  "id": "at_p9",
+  "de": 281.807,
+  "a": 304.985,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p9.mp4"
+ },
+ {
+  "id": "at_p8a",
+  "de": 359.895,
+  "a": 372.525,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p8a.mp4"
+ },
+ {
+  "id": "at_p8b",
+  "de": 379.412,
+  "a": 393.685,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p8b.mp4"
+ },
+ {
+  "id": "at_p7",
+  "de": 427.576,
+  "a": 452.257,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p7.mp4"
+ },
+ {
+  "id": "at_p6",
+  "de": 495.23,
+  "a": 512.721,
+  "mp4": "videos/tes_nivel_mal/atlas/render/at_p6.mp4"
+ }
+]

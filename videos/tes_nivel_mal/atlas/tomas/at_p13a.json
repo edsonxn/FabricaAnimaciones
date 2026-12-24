@@ -1,0 +1,811 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.8,
+   3
+  ],
+  [
+   11.67,
+   3
+  ]
+ ],
+ "focoRango": 0.2,
+ "sol": [
+  30,
+  32,
+  30
+ ],
+ "noche": [
+  [
+   0.0,
+   0
+  ],
+  [
+   4.33,
+   0.1
+  ],
+  [
+   6.69,
+   0.45
+  ],
+  [
+   11.67,
+   0.4
+  ]
+ ],
+ "estrella": "«si invocas y no aparece ningún enemigo, no ganas nada» → portal de Conjuración, atronach real que busca enemigo y no hay → portal_inv (capa nueva) → principio 2",
+ "dofSano": true,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/tes_nivel_mal/atlas/capas_nivel.js"
+ ],
+ "ambientacion": {
+  "tinte": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 1.16,
+  "relleno": 0.66,
+  "tonemap": true,
+  "rim": {
+   "color": "#b8d0f2",
+   "int": 0.5
+  }
+ },
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 11.67,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": 0.18
+  },
+  {
+   "tipo": "losa",
+   "poligono": [
+    [
+     0.7797,
+     0.1822
+    ],
+    [
+     0.77922,
+     0.19033
+    ],
+    [
+     0.77779,
+     0.19827
+    ],
+    [
+     0.77545,
+     0.20581
+    ],
+    [
+     0.77225,
+     0.21276
+    ],
+    [
+     0.76828,
+     0.21897
+    ],
+    [
+     0.76362,
+     0.22427
+    ],
+    [
+     0.75841,
+     0.22853
+    ],
+    [
+     0.75275,
+     0.23165
+    ],
+    [
+     0.7468,
+     0.23356
+    ],
+    [
+     0.7407,
+     0.2342
+    ],
+    [
+     0.7346,
+     0.23356
+    ],
+    [
+     0.72865,
+     0.23165
+    ],
+    [
+     0.72299,
+     0.22853
+    ],
+    [
+     0.71778,
+     0.22427
+    ],
+    [
+     0.71312,
+     0.21897
+    ],
+    [
+     0.70915,
+     0.21276
+    ],
+    [
+     0.70595,
+     0.20581
+    ],
+    [
+     0.70361,
+     0.19827
+    ],
+    [
+     0.70218,
+     0.19033
+    ],
+    [
+     0.7017,
+     0.1822
+    ],
+    [
+     0.70218,
+     0.17407
+    ],
+    [
+     0.70361,
+     0.16613
+    ],
+    [
+     0.70595,
+     0.15859
+    ],
+    [
+     0.70915,
+     0.15164
+    ],
+    [
+     0.71312,
+     0.14543
+    ],
+    [
+     0.71778,
+     0.14013
+    ],
+    [
+     0.72299,
+     0.13587
+    ],
+    [
+     0.72865,
+     0.13275
+    ],
+    [
+     0.7346,
+     0.13084
+    ],
+    [
+     0.7407,
+     0.1302
+    ],
+    [
+     0.7468,
+     0.13084
+    ],
+    [
+     0.75275,
+     0.13275
+    ],
+    [
+     0.75841,
+     0.13587
+    ],
+    [
+     0.76362,
+     0.14013
+    ],
+    [
+     0.76828,
+     0.14543
+    ],
+    [
+     0.77225,
+     0.15164
+    ],
+    [
+     0.77545,
+     0.15859
+    ],
+    [
+     0.77779,
+     0.16613
+    ],
+    [
+     0.77922,
+     0.17407
+    ]
+   ],
+   "tinteK": 0.03,
+   "grosor": 1.0,
+   "elev": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.85,
+     0.7
+    ],
+    [
+     13.17,
+     0.7
+    ],
+    [
+     13.67,
+     0
+    ]
+   ],
+   "sale": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     13.57,
+     1
+    ],
+    [
+     13.67,
+     0
+    ]
+   ],
+   "op": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.15,
+     1
+    ],
+    [
+     13.57,
+     1
+    ],
+    [
+     13.67,
+     0
+    ]
+   ],
+   "brillo": "#a9d6ff",
+   "brilloAncho": 2.2,
+   "canto": "#2b2116",
+   "centro": [
+    0.7407,
+    0.1822
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.1,
+   "dur": 0.9,
+   "poligono": [
+    [
+     0.7747,
+     0.1762
+    ],
+    [
+     0.77368,
+     0.18655
+    ],
+    [
+     0.77068,
+     0.1962
+    ],
+    [
+     0.76591,
+     0.20448
+    ],
+    [
+     0.7597,
+     0.21084
+    ],
+    [
+     0.75246,
+     0.21484
+    ],
+    [
+     0.7447,
+     0.2162
+    ],
+    [
+     0.73694,
+     0.21484
+    ],
+    [
+     0.7297,
+     0.21084
+    ],
+    [
+     0.72349,
+     0.20448
+    ],
+    [
+     0.71872,
+     0.1962
+    ],
+    [
+     0.71572,
+     0.18655
+    ],
+    [
+     0.7147,
+     0.1762
+    ],
+    [
+     0.71572,
+     0.16585
+    ],
+    [
+     0.71872,
+     0.1562
+    ],
+    [
+     0.72349,
+     0.14792
+    ],
+    [
+     0.7297,
+     0.14156
+    ],
+    [
+     0.73694,
+     0.13756
+    ],
+    [
+     0.7447,
+     0.1362
+    ],
+    [
+     0.75246,
+     0.13756
+    ],
+    [
+     0.7597,
+     0.14156
+    ],
+    [
+     0.76591,
+     0.14792
+    ],
+    [
+     0.77068,
+     0.1562
+    ],
+    [
+     0.77368,
+     0.16585
+    ]
+   ],
+   "n": 44,
+   "trozos": 12,
+   "tam": 1.1,
+   "vel": 1.1,
+   "sube": 1.0,
+   "semilla": 31,
+   "color": "#eaf2f8"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/colegio_pj_ciudad.glb",
+   "u": 0.7447,
+   "v": 0.1762,
+   "t0": 0.1,
+   "t1": 12.67,
+   "mancha": false,
+   "opaco": false,
+   "entra": "sube",
+   "realceTex": 0.34,
+   "oculta": "mgeyebarrier",
+   "escala": 0.0005,
+   "estiraY": 1.15,
+   "nivel": 0,
+   "vuelve": "el Colegio de Hibernalia, que la voz nombra otra vez"
+  },
+  {
+   "tipo": "letrero",
+   "texto": "COLEGIO DE HIBERNALIA",
+   "estilo": "runa",
+   "entrada": "runas",
+   "u": 0.7447,
+   "v": 0.2342,
+   "dy": 0.6,
+   "t0": 0.39,
+   "t1": 3.09,
+   "px": 50
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/tomo_conjuracion.glb",
+   "u": 0.7487,
+   "v": 0.2032,
+   "t0": 1.57,
+   "t1": 6.69,
+   "ancho": 1.9,
+   "dy": 0.03,
+   "giro": [
+    [
+     1.57,
+     -40
+    ],
+    [
+     6.69,
+     -5
+    ]
+   ],
+   "mancha": 1.6,
+   "realceTex": 0.6,
+   "opaco": true,
+   "entra": "sube",
+   "oculta": "^PageText"
+  },
+  {
+   "tipo": "letrero",
+   "texto": "CONJURACIÓN",
+   "estilo": "placa",
+   "entrada": "escribe",
+   "u": 0.7747,
+   "v": 0.2382,
+   "dy": 0.6,
+   "t0": 2.79,
+   "t1": 6.59,
+   "px": 50
+  },
+  {
+   "tipo": "luz",
+   "u": 0.722,
+   "v": 0.262,
+   "dy": 2,
+   "color": "#a45cff",
+   "intensidad": [
+    [
+     4.33,
+     0
+    ],
+    [
+     5.59,
+     25
+    ],
+    [
+     6.69,
+     40
+    ],
+    [
+     10.61,
+     10
+    ]
+   ],
+   "dist": 9,
+   "decae": 1.5
+  },
+  {
+   "tipo": "portal_inv",
+   "u": 0.722,
+   "v": 0.262,
+   "dy": 2.0,
+   "r": 1.7,
+   "t0": 5.34,
+   "t1": 10.56,
+   "estrella": "«si invocas y no aparece ningún enemigo, no ganas nada» → se abre un portal de Conjuración sobre la nieve, sale el atronach real, no hay nadie y el portal se lo traga → portal_inv (capa nueva) → principio 2"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/atronach_llama.glb",
+   "u": 0.723,
+   "v": 0.268,
+   "t0": 6.59,
+   "t1": 10.71,
+   "alto": 3.3,
+   "oculta": "FireStrip|VerTest|FireHead|^FireStripWarp|^Plane01",
+   "realceTex": 0.8,
+   "opaco": false,
+   "entra": "crece",
+   "durEntra": 0.7,
+   "dy": [
+    [
+     6.69,
+     0.5
+    ],
+    [
+     8.59,
+     0.35
+    ],
+    [
+     9.53,
+     0.35
+    ],
+    [
+     10.71,
+     1.6
+    ]
+   ],
+   "giro": [
+    [
+     6.69,
+     180
+    ],
+    [
+     7.85,
+     180
+    ],
+    [
+     8.35,
+     130
+    ],
+    [
+     8.59,
+     225
+    ],
+    [
+     9.53,
+     180
+    ]
+   ],
+   "zoom": [
+    [
+     9.53,
+     1
+    ],
+    [
+     10.71,
+     0.02
+    ]
+   ],
+   "vuela": [
+    0.1,
+    2.6
+   ],
+   "posa": "flota y gira buscando enemigo",
+   "mancha": false
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.723,
+     0.27,
+     0.9,
+     0.3
+    ]
+   ],
+   "luz": 0.6,
+   "humo": 0,
+   "op": [
+    [
+     6.89,
+     0
+    ],
+    [
+     7.29,
+     0.8
+    ],
+    [
+     9.53,
+     0.7
+    ],
+    [
+     10.51,
+     0
+    ]
+   ],
+   "semilla": 12
+  },
+  {
+   "tipo": "letrero",
+   "texto": "¿ENEMIGO?",
+   "estilo": "tinta",
+   "entrada": "zoom",
+   "u": 0.66,
+   "v": 0.274,
+   "dy": 0.6,
+   "t0": 7.95,
+   "t1": 9.53,
+   "px": 54
+  },
+  {
+   "tipo": "letrero",
+   "texto": "¿ENEMIGO?",
+   "estilo": "tinta",
+   "entrada": "zoom",
+   "u": 0.784,
+   "v": 0.274,
+   "dy": 0.6,
+   "t0": 8.44,
+   "t1": 9.63,
+   "px": 54
+  },
+  {
+   "tipo": "letrero",
+   "texto": "+0 CONJURACIÓN",
+   "estilo": "piedra",
+   "entrada": "clavo",
+   "u": 0.722,
+   "v": 0.274,
+   "dy": 1.2,
+   "t0": 10.61,
+   "t1": 12.67,
+   "px": 74,
+   "legible": true
+  },
+  {
+   "tipo": "impacto_xp",
+   "golpes": [
+    {
+     "u": 0.722,
+     "v": 0.262,
+     "dy": 1.6,
+     "t": 10.93,
+     "tam": 1.2,
+     "color": "#8d84a0",
+     "onda": "#b9a6e0",
+     "cae": true
+    }
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.18,
+   "sol": [
+    [
+     0,
+     [
+      30,
+      32,
+      30
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     -0.8,
+     0.3
+    ],
+    "fuerza": 0.05,
+    "vel": 1.1
+   },
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0,
+    "alto": 1.3,
+    "dia": 1.0,
+    "color": "#8c93a3",
+    "rayo": "#ffe9c4",
+    "rayos": 0.25,
+    "max": 90,
+    "grumos": 0.6,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 5,
+    "foco": 1.0,
+    "sol": 0.015
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.4,
+   "color": {
+    "exposicion": 1.2149999999999999,
+    "contraste": 1.05,
+    "sat": 0.98,
+    "vineta": 0.24,
+    "grano": 0.008,
+    "sombras": "#dfe9f7",
+    "luces": "#fff3e0"
+   }
+  },
+  {
+   "tipo": "almas",
+   "u": 0.722,
+   "v": 0.268,
+   "dy": 0.2,
+   "t0": 10.46,
+   "t1": 12.67,
+   "color": "#c9a4ff",
+   "radio": 1.1,
+   "alto": 5
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.7487,
+   "v": 0.2062,
+   "dist": 27,
+   "incl": 50,
+   "giro": 26
+  },
+  {
+   "t": 0.89,
+   "u": 0.7487,
+   "v": 0.1902,
+   "sobre": 1.0,
+   "dist": 18,
+   "incl": 42,
+   "giro": 20
+  },
+  {
+   "t": 2.89,
+   "u": 0.7607,
+   "v": 0.1982,
+   "sobre": 1.0,
+   "dist": 18,
+   "incl": 43,
+   "giro": 12
+  },
+  {
+   "t": 5.59,
+   "u": 0.728,
+   "v": 0.24000000000000002,
+   "sobre": 2.2,
+   "dist": 21,
+   "incl": 42,
+   "giro": 3
+  },
+  {
+   "t": 7.29,
+   "u": 0.722,
+   "v": 0.24000000000000002,
+   "sobre": 2.5,
+   "dist": 20.5,
+   "incl": 39,
+   "giro": -5
+  },
+  {
+   "t": 8.59,
+   "u": 0.722,
+   "v": 0.24400000000000002,
+   "sobre": 2.4,
+   "dist": 20.5,
+   "incl": 39,
+   "giro": -9
+  },
+  {
+   "t": 11.67,
+   "u": 0.722,
+   "v": 0.24400000000000002,
+   "sobre": 2.4,
+   "dist": 20,
+   "incl": 41,
+   "giro": -13
+  }
+ ]
+}

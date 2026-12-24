@@ -1,0 +1,56 @@
+{
+ "belethor": "Belethor",
+ "proyectil_igneo": "Firebolt (Skyrim)",
+ "cangrejo": "Mudcrab (Skyrim)",
+ "espada_vinculada": "Bound Sword (Skyrim)",
+ "arco_vinculado": {
+  "archivo": "Bound Bow (Skyrim).png"
+ },
+ "ganzua": "Lockpick (Skyrim)",
+ "casco_acero": "Steel Helmet (Skyrim)",
+ "botas_cuero": "Leather Boots (Skyrim)",
+ "gigante": "Giant (Skyrim)",
+ "daga_hierro": "Iron Dagger (Skyrim)",
+ "daga_daedrica": "Daedric Dagger (Skyrim)",
+ "arco": "Hunting Bow (Skyrim)",
+ "armadura_hierro": {
+  "archivo": "Iron Armor (Armor Piece).png"
+ },
+ "anillo_oro": "Gold Ring (Skyrim)",
+ "lydia": "Lydia (Skyrim)",
+ "athis": "Athis",
+ "ria": "Ria",
+ "njada": "Njada Stonearm",
+ "torvar": "Torvar",
+ "faendal": "Faendal",
+ "jenassa": "Jenassa",
+ "jzargo": {
+  "archivo": "J'zargo.png"
+ },
+ "frea": "Frea",
+ "dedo_gigante": "Giant's Toe",
+ "huevas": "Salmon Roe",
+ "eorlund": "Eorlund Gray-Mane",
+ "danica": "Danica Pure-Spring",
+ "falion": {
+  "archivo": "Falion.png"
+ },
+ "faralda": {
+  "archivo": "Faralda 01.png"
+ },
+ "khajiit": {
+  "url": "https://images.uesp.net/3/33/SR-race-Khajiit_%28male%29.jpg"
+ },
+ "suenos_vigilia": {
+  "archivo": "Waking Dreams.png"
+ },
+ "templo_miraak": "Temple of Miraak",
+ "miraak": {
+  "archivo": "Miraak in Apocrypha.png"
+ },
+ "hermaeus": "Hermaeus Mora",
+ "espada_daedrica": "Daedric Sword",
+ "destruccion": {
+  "archivo": "DestructionFire.png"
+ }
+}

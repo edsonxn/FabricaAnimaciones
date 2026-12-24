@@ -1,0 +1,31 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/solstheim_isla.json"
+ ],
+ "agua_z": -200.0,
+ "centro": [
+  52416.0,
+  53248.0
+ ],
+ "uv": [
+  0.905,
+  0.135
+ ],
+ "k": 0.0001403443113772455,
+ "D": 75,
+ "radio": 43051.264,
+ "caja_m": 45317.12,
+ "exag": 1.9,
+ "zocalo": 0.3,
+ "salida": "videos/tes_nivel_mal/atlas/diorama/solstheim",
+ "px": 1024,
+ "semilla": 7,
+ "ruido": 0,
+ "paleta": {
+  "pasto": "#8a8474",
+  "tierra": "#5d564c",
+  "roca": "#5a5856",
+  "nieve": "#eef2f6",
+  "nieve_z": 2600
+ }
+}

@@ -1,0 +1,1694 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.8,
+   3
+  ],
+  [
+   14.323,
+   2.5
+  ],
+  [
+   24.681,
+   3
+  ]
+ ],
+ "focoRango": 0.26,
+ "sol": [
+  -38,
+  34,
+  26
+ ],
+ "noche": [
+  [
+   0.0,
+   0
+  ],
+  [
+   12.85,
+   0.1
+  ],
+  [
+   14.323,
+   0.38
+  ],
+  [
+   18.353,
+   0.3
+  ],
+  [
+   24.681,
+   0.22
+  ]
+ ],
+ "estrella": "«dura un minuto. Con el dedo, cinco» → espiral de líquido que da una vuelta por minuto, 1 contra 5; «doce campamentos» → doce hogueras reales que se encienden por Skyrim → espiral_tubo (capa nueva) → principio 2",
+ "dofSano": true,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/tes_nivel_mal/atlas/capas_nivel.js"
+ ],
+ "ambientacion": {
+  "tinte": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 1.16,
+  "relleno": 0.66,
+  "tonemap": true,
+  "rim": {
+   "color": "#b8d0f2",
+   "int": 0.5
+  }
+ },
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 24.681,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": 0.2
+  },
+  {
+   "tipo": "losa",
+   "poligono": [
+    [
+     0.38,
+     0.474
+    ],
+    [
+     0.37904,
+     0.49027
+    ],
+    [
+     0.37618,
+     0.50614
+    ],
+    [
+     0.3715,
+     0.52122
+    ],
+    [
+     0.3651,
+     0.53513
+    ],
+    [
+     0.35715,
+     0.54754
+    ],
+    [
+     0.34785,
+     0.55814
+    ],
+    [
+     0.33741,
+     0.56666
+    ],
+    [
+     0.3261,
+     0.57291
+    ],
+    [
+     0.3142,
+     0.57672
+    ],
+    [
+     0.302,
+     0.578
+    ],
+    [
+     0.2898,
+     0.57672
+    ],
+    [
+     0.2779,
+     0.57291
+    ],
+    [
+     0.26659,
+     0.56666
+    ],
+    [
+     0.25615,
+     0.55814
+    ],
+    [
+     0.24685,
+     0.54754
+    ],
+    [
+     0.2389,
+     0.53513
+    ],
+    [
+     0.2325,
+     0.52122
+    ],
+    [
+     0.22782,
+     0.50614
+    ],
+    [
+     0.22496,
+     0.49027
+    ],
+    [
+     0.224,
+     0.474
+    ],
+    [
+     0.22496,
+     0.45773
+    ],
+    [
+     0.22782,
+     0.44186
+    ],
+    [
+     0.2325,
+     0.42678
+    ],
+    [
+     0.2389,
+     0.41287
+    ],
+    [
+     0.24685,
+     0.40046
+    ],
+    [
+     0.25615,
+     0.38986
+    ],
+    [
+     0.26659,
+     0.38134
+    ],
+    [
+     0.2779,
+     0.37509
+    ],
+    [
+     0.2898,
+     0.37128
+    ],
+    [
+     0.302,
+     0.37
+    ],
+    [
+     0.3142,
+     0.37128
+    ],
+    [
+     0.3261,
+     0.37509
+    ],
+    [
+     0.33741,
+     0.38134
+    ],
+    [
+     0.34785,
+     0.38986
+    ],
+    [
+     0.35715,
+     0.40046
+    ],
+    [
+     0.3651,
+     0.41287
+    ],
+    [
+     0.3715,
+     0.42678
+    ],
+    [
+     0.37618,
+     0.44186
+    ],
+    [
+     0.37904,
+     0.45773
+    ]
+   ],
+   "tinteK": 0.03,
+   "grosor": 1.0,
+   "elev": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.85,
+     0.55
+    ],
+    [
+     13.723,
+     0.55
+    ],
+    [
+     14.223,
+     0
+    ]
+   ],
+   "sale": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     14.123,
+     1
+    ],
+    [
+     14.223,
+     0
+    ]
+   ],
+   "op": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.15,
+     1
+    ],
+    [
+     14.123,
+     1
+    ],
+    [
+     14.223,
+     0
+    ]
+   ],
+   "brillo": "#ff9f8a",
+   "brilloAncho": 2.2,
+   "canto": "#2b2116",
+   "centro": [
+    0.302,
+    0.474
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.1,
+   "dur": 0.9,
+   "poligono": [
+    [
+     0.378,
+     0.47
+    ],
+    [
+     0.37541,
+     0.49623
+    ],
+    [
+     0.36782,
+     0.52067
+    ],
+    [
+     0.35574,
+     0.54165
+    ],
+    [
+     0.34,
+     0.55776
+    ],
+    [
+     0.32167,
+     0.56788
+    ],
+    [
+     0.302,
+     0.57133
+    ],
+    [
+     0.28233,
+     0.56788
+    ],
+    [
+     0.264,
+     0.55776
+    ],
+    [
+     0.24826,
+     0.54165
+    ],
+    [
+     0.23618,
+     0.52067
+    ],
+    [
+     0.22859,
+     0.49623
+    ],
+    [
+     0.226,
+     0.47
+    ],
+    [
+     0.22859,
+     0.44377
+    ],
+    [
+     0.23618,
+     0.41933
+    ],
+    [
+     0.24826,
+     0.39835
+    ],
+    [
+     0.264,
+     0.38224
+    ],
+    [
+     0.28233,
+     0.37212
+    ],
+    [
+     0.302,
+     0.36867
+    ],
+    [
+     0.32167,
+     0.37212
+    ],
+    [
+     0.34,
+     0.38224
+    ],
+    [
+     0.35574,
+     0.39835
+    ],
+    [
+     0.36782,
+     0.41933
+    ],
+    [
+     0.37541,
+     0.44377
+    ]
+   ],
+   "n": 50,
+   "trozos": 14,
+   "tam": 1.3,
+   "vel": 1.2,
+   "sube": 1.0,
+   "semilla": 121
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/mesa_alquimia.glb",
+   "u": 0.302,
+   "v": 0.41,
+   "t0": 0.35,
+   "t1": 14.223,
+   "ancho": 3.0,
+   "giro": 0,
+   "posa": "utilería apoyada",
+   "mancha": 2.0999999999999996,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/olla.glb",
+   "u": 0.248,
+   "v": 0.45,
+   "t0": 0.44,
+   "t1": 14.223,
+   "ancho": 1.1,
+   "giro": 20,
+   "posa": "utilería apoyada",
+   "mancha": 0.77,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/saco.glb",
+   "u": 0.355,
+   "v": 0.45,
+   "t0": 0.53,
+   "t1": 14.223,
+   "ancho": 1.1,
+   "giro": 0,
+   "posa": "utilería apoyada",
+   "mancha": 0.77,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/saco_dormir.glb",
+   "u": 0.246,
+   "v": 0.498,
+   "t0": 0.62,
+   "t1": 14.223,
+   "ancho": 2.0,
+   "giro": 50,
+   "posa": "utilería apoyada",
+   "mancha": 1.4,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/dedo_gigante.glb",
+   "u": 0.302,
+   "v": 0.466,
+   "t0": 0.1,
+   "t1": 8.6,
+   "ancho": 2.6,
+   "tumba": 20,
+   "giro": [
+    [
+     0.1,
+     -40
+    ],
+    [
+     7.4,
+     60
+    ]
+   ],
+   "entra": "cae",
+   "mancha": 1.6,
+   "dy": [
+    [
+     0.4,
+     0.1
+    ],
+    [
+     6.5,
+     0.1
+    ],
+    [
+     7.3,
+     3.4
+    ],
+    [
+     8.45,
+     2.6
+    ]
+   ],
+   "camina": [
+    [
+     0.1,
+     0.302,
+     0.46599999999999997
+    ],
+    [
+     7.3,
+     0.302,
+     0.4659
+    ],
+    [
+     8.45,
+     0.33199999999999996,
+     0.47
+    ],
+    [
+     8.6,
+     0.33209999999999995,
+     0.47
+    ]
+   ],
+   "frente": 0,
+   "zoom": [
+    [
+     8.2,
+     1
+    ],
+    [
+     8.5,
+     0.05
+    ]
+   ],
+   "realce": true,
+   "opaco": true,
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "letrero",
+   "texto": "DEDO DEL GIGANTE",
+   "estilo": "mision",
+   "entrada": "rebote",
+   "u": 0.302,
+   "v": 0.52,
+   "dy": 0.5,
+   "t0": 1.64,
+   "t1": 4.08,
+   "px": 63,
+   "legible": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/pocion_salud.glb",
+   "u": 0.272,
+   "v": 0.47,
+   "t0": 3.88,
+   "t1": 14.223,
+   "alto": 2.5,
+   "dy": 0.2,
+   "entra": "crece",
+   "giro": [
+    [
+     4.08,
+     0
+    ],
+    [
+     14.323,
+     90
+    ]
+   ],
+   "mancha": 1.4,
+   "brillo": "#ff5a48",
+   "brilloK": 0.12,
+   "opaco": true,
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/pocion_salud.glb",
+   "u": 0.332,
+   "v": 0.47,
+   "t0": 7.1,
+   "t1": 14.223,
+   "vuelve": "la misma poción, ahora con el dedo",
+   "alto": 2.9,
+   "dy": 0.2,
+   "entra": "crece",
+   "giro": [
+    [
+     7.4,
+     0
+    ],
+    [
+     14.323,
+     120
+    ]
+   ],
+   "mancha": 1.6,
+   "brillo": "#ffb03a",
+   "brilloK": 0.25,
+   "opaco": true,
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "espiral_tubo",
+   "u": 0.272,
+   "v": 0.47,
+   "dy": 0.35,
+   "r": 1.6,
+   "vueltas": 1,
+   "paso": 0.62,
+   "grosor": 0.13,
+   "color": "#ff4a3a",
+   "marca": true,
+   "marcaDy": 2.75,
+   "alto": 1.5,
+   "t0": 5.36,
+   "t1": 14.223,
+   "avance": [
+    [
+     5.36,
+     0
+    ],
+    [
+     7.1,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "espiral_tubo",
+   "vuelve": "la comparación: 1 vuelta contra 5",
+   "u": 0.33199999999999996,
+   "v": 0.47,
+   "dy": 0.35,
+   "r": 1.9,
+   "vueltas": 5,
+   "paso": 0.62,
+   "grosor": 0.13,
+   "color": "#ffa52a",
+   "halo": "rgba(255,160,30,0)",
+   "letra": "#ffe9b0",
+   "marca": true,
+   "marcaDy": 3.6,
+   "alto": 1.9,
+   "t0": 7.4,
+   "t1": 14.223,
+   "avance": [
+    [
+     8.5,
+     0
+    ],
+    [
+     10.0,
+     1
+    ]
+   ],
+   "estrella": "«dura un minuto. Con el dedo, cinco» → el líquido de la poción da una vuelta de espiral por minuto: una contra cinco → espiral_tubo con cuenta (capa nueva) → principio 2"
+  },
+  {
+   "tipo": "letrero",
+   "texto": "NORMAL",
+   "estilo": "pergamino",
+   "entrada": "barrido",
+   "u": 0.272,
+   "v": 0.52,
+   "dy": 0.5,
+   "t0": 5.46,
+   "t1": 13.05,
+   "px": 48
+  },
+  {
+   "tipo": "letrero",
+   "texto": "CON EL DEDO",
+   "estilo": "oro",
+   "entrada": "escribe",
+   "u": 0.332,
+   "v": 0.52,
+   "dy": 0.5,
+   "t0": 7.4,
+   "t1": 10.31,
+   "px": 48
+  },
+  {
+   "tipo": "letrero",
+   "texto": "VALE CASI ×6",
+   "estilo": "oro",
+   "entrada": "escribe",
+   "u": 0.332,
+   "v": 0.52,
+   "dy": 0.5,
+   "t0": 10.36,
+   "t1": 13.05,
+   "px": 56
+  },
+  {
+   "tipo": "impacto_xp",
+   "golpes": [
+    {
+     "u": 0.33199999999999996,
+     "v": 0.47,
+     "dy": 2,
+     "t": 8.48,
+     "tam": 1.4,
+     "n": 120,
+     "alto": 4,
+     "color": "#ffb84a"
+    },
+    {
+     "u": 0.33199999999999996,
+     "v": 0.47,
+     "dy": 2.4,
+     "t": 10.46,
+     "tam": 1.8,
+     "n": 160,
+     "alto": 5
+    },
+    {
+     "u": 0.3383,
+     "v": 0.4402,
+     "dy": 0.8,
+     "t": 14.573,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.4097,
+     "v": 0.5537,
+     "dy": 0.8,
+     "t": 14.769,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.4923,
+     "v": 0.5714,
+     "dy": 0.8,
+     "t": 14.966,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.5023,
+     "v": 0.4789,
+     "dy": 0.8,
+     "t": 15.162,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.5323,
+     "v": 0.3713,
+     "dy": 0.8,
+     "t": 15.358,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.5409,
+     "v": 0.2779,
+     "dy": 0.8,
+     "t": 15.555,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.5809,
+     "v": 0.384,
+     "dy": 0.8,
+     "t": 15.751,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.6426,
+     "v": 0.4123,
+     "dy": 0.8,
+     "t": 15.948,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.6571,
+     "v": 0.5261,
+     "dy": 0.8,
+     "t": 16.144,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.698,
+     "v": 0.519,
+     "dy": 0.8,
+     "t": 16.34,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.7408,
+     "v": 0.5479,
+     "dy": 0.8,
+     "t": 16.537,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    },
+    {
+     "u": 0.8089,
+     "v": 0.5405,
+     "dy": 0.8,
+     "t": 16.733,
+     "tam": 1.0,
+     "n": 30,
+     "alto": 2,
+     "color": "#ff9a4a"
+    }
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.3383,
+   "v": 0.4402,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.4097,
+   "v": 0.5537,
+   "t0": 13.923,
+   "t1": 25.681,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.4923,
+   "v": 0.5714,
+   "t0": 13.923,
+   "t1": 25.681,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.5023,
+   "v": 0.4789,
+   "t0": 13.923,
+   "t1": 25.681,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.5323,
+   "v": 0.3713,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.5409,
+   "v": 0.2779,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.5809,
+   "v": 0.384,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.6426,
+   "v": 0.4123,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.6571,
+   "v": 0.5261,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.698,
+   "v": 0.519,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.7408,
+   "v": 0.5479,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/fogata_gigante_off.glb",
+   "u": 0.8089,
+   "v": 0.5405,
+   "t0": 13.923,
+   "t1": 18.703,
+   "ancho": 2.6,
+   "vuelve": "el campamento de gigantes que la voz vuelve a nombrar",
+   "entra": "escala",
+   "mancha": false,
+   "opaco": true,
+   "realceTex": 0.34,
+   "oculta": "L1_Land"
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.3383,
+     0.4402,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     14.523,
+     0
+    ],
+    [
+     14.823,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 20
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.4097,
+     0.5537,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0.5,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     14.719,
+     0
+    ],
+    [
+     15.019,
+     1
+    ]
+   ],
+   "semilla": 21
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.4923,
+     0.5714,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     14.916,
+     0
+    ],
+    [
+     15.216,
+     1
+    ]
+   ],
+   "semilla": 22
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.5023,
+     0.4789,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0.5,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     15.112,
+     0
+    ],
+    [
+     15.412,
+     1
+    ]
+   ],
+   "semilla": 23
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.5323,
+     0.3713,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     15.308,
+     0
+    ],
+    [
+     15.608,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 24
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.5409,
+     0.2779,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     15.505,
+     0
+    ],
+    [
+     15.805,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 25
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.5809,
+     0.384,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     15.701,
+     0
+    ],
+    [
+     16.001,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 26
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.6426,
+     0.4123,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     15.898,
+     0
+    ],
+    [
+     16.198,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 27
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.6571,
+     0.5261,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     16.094,
+     0
+    ],
+    [
+     16.394,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 28
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.698,
+     0.519,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     16.29,
+     0
+    ],
+    [
+     16.59,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 29
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.7408,
+     0.5479,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     16.487,
+     0
+    ],
+    [
+     16.787,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 30
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.8089,
+     0.5405,
+     2.0,
+     0.5
+    ]
+   ],
+   "luz": 0,
+   "humo": 2,
+   "chispas": 16,
+   "op": [
+    [
+     16.683,
+     0
+    ],
+    [
+     16.983,
+     1
+    ],
+    [
+     18.353,
+     1
+    ],
+    [
+     18.703,
+     0
+    ]
+   ],
+   "semilla": 31
+  },
+  {
+   "tipo": "letrero",
+   "texto": "12 CAMPAMENTOS DE GIGANTES",
+   "estilo": "placa",
+   "entrada": "zoom",
+   "u": 0.53,
+   "v": 0.73,
+   "dy": 1.0,
+   "t0": 14.773,
+   "t1": 17.053,
+   "px": 60
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/dragonsreach.glb",
+   "u": 0.574,
+   "v": 0.481,
+   "t0": 17.853,
+   "t1": 25.681,
+   "ancho": 4.6,
+   "giro": -12,
+   "oculta": "WindowGlow|01:48|^WindowGlow",
+   "realce": true,
+   "mancha": 3.4,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "letrero",
+   "texto": "CUENCA DEL VIENTO LÚGUBRE",
+   "estilo": "mision",
+   "entrada": "zoom",
+   "u": 0.4903,
+   "v": 0.4309,
+   "dy": 1.0,
+   "t0": 18.253,
+   "t1": 25.681,
+   "px": 52,
+   "legible": true
+  },
+  {
+   "tipo": "letrero",
+   "texto": "ÁRBOL SOMNOLIENTO",
+   "estilo": "mision",
+   "entrada": "zoom",
+   "u": 0.4097,
+   "v": 0.5997,
+   "dy": 0.6,
+   "t0": 20.633,
+   "t1": 25.681,
+   "px": 52,
+   "legible": true
+  },
+  {
+   "tipo": "letrero",
+   "texto": "CARRERA BLANCA",
+   "estilo": "piedra",
+   "entrada": "zoom",
+   "u": 0.556,
+   "v": 0.573,
+   "dy": 0.6,
+   "t0": 22.753,
+   "t1": 25.681,
+   "px": 56,
+   "legible": true
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.18,
+   "sol": [
+    [
+     0,
+     [
+      -38,
+      34,
+      26
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     -0.8,
+     0.3
+    ],
+    "fuerza": 0.05,
+    "vel": 1.1
+   },
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0,
+    "alto": 1.3,
+    "dia": 1.0,
+    "color": "#8c93a3",
+    "rayo": "#ffe9c4",
+    "rayos": 0.25,
+    "max": 90,
+    "grumos": 0.6,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 5,
+    "foco": 1.0,
+    "sol": 0.015
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.4,
+   "color": {
+    "exposicion": 1.208,
+    "contraste": 1.05,
+    "sat": 0.98,
+    "vineta": 0.24,
+    "grano": 0.008,
+    "sombras": "#dfe9f7",
+    "luces": "#fff3e0"
+   }
+  },
+  {
+   "tipo": "nubes_mapa",
+   "op": [
+    [
+     0.0,
+     0
+    ],
+    [
+     12.333,
+     0
+    ],
+    [
+     13.133,
+     0.12
+    ],
+    [
+     24.681,
+     0.05
+    ]
+   ],
+   "alto": 15
+  },
+  {
+   "tipo": "humo_columna",
+   "puntos": [
+    [
+     0.5023,
+     0.4789,
+     1.0,
+     0.8
+    ],
+    [
+     0.4097,
+     0.5537,
+     1.0,
+     0.8
+    ]
+   ],
+   "alto": 5,
+   "capas": 10,
+   "chispas": 8,
+   "opMax": 0.3,
+   "color": "#4a443e",
+   "op": [
+    [
+     16.633,
+     0
+    ],
+    [
+     17.433,
+     1
+    ]
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.302,
+   "v": 0.48,
+   "dist": 30,
+   "incl": 54,
+   "giro": 22
+  },
+  {
+   "t": 1.84,
+   "u": 0.302,
+   "v": 0.476,
+   "sobre": 1.6,
+   "dist": 15,
+   "incl": 40,
+   "giro": 15
+  },
+  {
+   "t": 6.8,
+   "u": 0.292,
+   "v": 0.478,
+   "sobre": 1.7,
+   "dist": 17,
+   "incl": 39,
+   "giro": 6
+  },
+  {
+   "t": 10.0,
+   "u": 0.31,
+   "v": 0.478,
+   "sobre": 2.0,
+   "dist": 18,
+   "incl": 37,
+   "giro": -4
+  },
+  {
+   "t": 12.85,
+   "u": 0.31,
+   "v": 0.478,
+   "sobre": 2.0,
+   "dist": 18,
+   "incl": 37,
+   "giro": -8
+  },
+  {
+   "t": 14.323,
+   "u": 0.575,
+   "v": 0.47,
+   "dist": 60,
+   "incl": 54,
+   "giro": 10
+  },
+  {
+   "t": 16.633,
+   "u": 0.555,
+   "v": 0.48,
+   "dist": 70,
+   "incl": 55,
+   "giro": 3
+  },
+  {
+   "t": 17.753,
+   "u": 0.552,
+   "v": 0.48,
+   "dist": 69,
+   "incl": 55,
+   "giro": 0
+  },
+  {
+   "t": 18.553,
+   "u": 0.5,
+   "v": 0.5,
+   "sobre": 0.6,
+   "dist": 31,
+   "incl": 50,
+   "giro": -5
+  },
+  {
+   "t": 22.493,
+   "u": 0.478,
+   "v": 0.522,
+   "sobre": 0.5,
+   "dist": 30,
+   "incl": 49,
+   "giro": -11
+  },
+  {
+   "t": 24.681,
+   "u": 0.483,
+   "v": 0.52,
+   "sobre": 0.5,
+   "dist": 30,
+   "incl": 47,
+   "giro": -16
+  }
+ ]
+}

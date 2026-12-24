@@ -1,0 +1,1243 @@
+{
+ "desenfoque": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.8,
+   3
+  ],
+  [
+   9.648,
+   2.5
+  ],
+  [
+   18.088,
+   3
+  ]
+ ],
+ "focoRango": 0.24,
+ "sol": [
+  -46,
+  34,
+  24
+ ],
+ "estrella": "«cada cerradura te enseña una sola vez… el mundo se va quedando sin cerraduras nuevas» → la cerradura real del minijuego gira y da su chispa una vez; diez cerraduras regadas por Skyrim se apagan una a una → impacto_xp + modelos reales → principio 2",
+ "dofSano": true,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/tes_nivel_mal/atlas/capas_nivel.js"
+ ],
+ "ambientacion": {
+  "tinte": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 1.16,
+  "relleno": 0.66,
+  "tonemap": true,
+  "rim": {
+   "color": "#b8d0f2",
+   "int": 0.5
+  }
+ },
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 18.088,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_atlas_tamriel/mapas/skyrim_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0.35,
+   "falda": "#0d0b08",
+   "gris": [
+    [
+     0.0,
+     0.15
+    ],
+    [
+     9.978,
+     0.2
+    ],
+    [
+     13.238,
+     0.42
+    ]
+   ]
+  },
+  {
+   "tipo": "losa",
+   "poligono": [
+    [
+     0.888,
+     0.765
+    ],
+    [
+     0.88738,
+     0.77543
+    ],
+    [
+     0.88555,
+     0.7856
+    ],
+    [
+     0.88255,
+     0.79527
+    ],
+    [
+     0.87845,
+     0.80419
+    ],
+    [
+     0.87336,
+     0.81214
+    ],
+    [
+     0.86739,
+     0.81893
+    ],
+    [
+     0.8607,
+     0.8244
+    ],
+    [
+     0.85345,
+     0.8284
+    ],
+    [
+     0.84582,
+     0.83085
+    ],
+    [
+     0.838,
+     0.83167
+    ],
+    [
+     0.83018,
+     0.83085
+    ],
+    [
+     0.82255,
+     0.8284
+    ],
+    [
+     0.8153,
+     0.8244
+    ],
+    [
+     0.80861,
+     0.81893
+    ],
+    [
+     0.80264,
+     0.81214
+    ],
+    [
+     0.79755,
+     0.80419
+    ],
+    [
+     0.79345,
+     0.79527
+    ],
+    [
+     0.79045,
+     0.7856
+    ],
+    [
+     0.78862,
+     0.77543
+    ],
+    [
+     0.788,
+     0.765
+    ],
+    [
+     0.78862,
+     0.75457
+    ],
+    [
+     0.79045,
+     0.7444
+    ],
+    [
+     0.79345,
+     0.73473
+    ],
+    [
+     0.79755,
+     0.72581
+    ],
+    [
+     0.80264,
+     0.71786
+    ],
+    [
+     0.80861,
+     0.71107
+    ],
+    [
+     0.8153,
+     0.7056
+    ],
+    [
+     0.82255,
+     0.7016
+    ],
+    [
+     0.83018,
+     0.69915
+    ],
+    [
+     0.838,
+     0.69833
+    ],
+    [
+     0.84582,
+     0.69915
+    ],
+    [
+     0.85345,
+     0.7016
+    ],
+    [
+     0.8607,
+     0.7056
+    ],
+    [
+     0.86739,
+     0.71107
+    ],
+    [
+     0.87336,
+     0.71786
+    ],
+    [
+     0.87845,
+     0.72581
+    ],
+    [
+     0.88255,
+     0.73473
+    ],
+    [
+     0.88555,
+     0.7444
+    ],
+    [
+     0.88738,
+     0.75457
+    ]
+   ],
+   "tinteK": 0.03,
+   "grosor": 1.0,
+   "elev": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.85,
+     0.6
+    ],
+    [
+     8.948,
+     0.6
+    ],
+    [
+     9.448,
+     0
+    ]
+   ],
+   "sale": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.35,
+     1
+    ],
+    [
+     9.348,
+     1
+    ],
+    [
+     9.448,
+     0
+    ]
+   ],
+   "op": [
+    [
+     0.05,
+     0
+    ],
+    [
+     0.15,
+     1
+    ],
+    [
+     9.348,
+     1
+    ],
+    [
+     9.448,
+     0
+    ]
+   ],
+   "brillo": "#ffcf7a",
+   "brilloAncho": 2.2,
+   "canto": "#2b2116",
+   "centro": [
+    0.838,
+    0.765
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cofre.glb",
+   "u": 0.87,
+   "v": 0.7783,
+   "t0": 0.35,
+   "t1": 9.548,
+   "ancho": 1.9,
+   "giro": -30,
+   "posa": "utilería apoyada",
+   "mancha": 1.3299999999999998,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cofre_nordico.glb",
+   "u": 0.804,
+   "v": 0.781,
+   "t0": 0.44,
+   "t1": 9.548,
+   "ancho": 1.5,
+   "giro": 25,
+   "posa": "utilería apoyada",
+   "mancha": 1.0499999999999998,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/vela_cuerno.glb",
+   "u": 0.803,
+   "v": 0.753,
+   "t0": 0.53,
+   "t1": 9.548,
+   "ancho": 0.7,
+   "giro": 0,
+   "posa": "utilería apoyada",
+   "mancha": 0.48999999999999994,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.1,
+   "dur": 0.9,
+   "poligono": [
+    [
+     0.888,
+     0.765
+    ],
+    [
+     0.8863,
+     0.78225
+    ],
+    [
+     0.8813,
+     0.79833
+    ],
+    [
+     0.87336,
+     0.81214
+    ],
+    [
+     0.863,
+     0.82274
+    ],
+    [
+     0.85094,
+     0.8294
+    ],
+    [
+     0.838,
+     0.83167
+    ],
+    [
+     0.82506,
+     0.8294
+    ],
+    [
+     0.813,
+     0.82274
+    ],
+    [
+     0.80264,
+     0.81214
+    ],
+    [
+     0.7947,
+     0.79833
+    ],
+    [
+     0.7897,
+     0.78225
+    ],
+    [
+     0.788,
+     0.765
+    ],
+    [
+     0.7897,
+     0.74775
+    ],
+    [
+     0.7947,
+     0.73167
+    ],
+    [
+     0.80264,
+     0.71786
+    ],
+    [
+     0.813,
+     0.70726
+    ],
+    [
+     0.82506,
+     0.7006
+    ],
+    [
+     0.838,
+     0.69833
+    ],
+    [
+     0.85094,
+     0.7006
+    ],
+    [
+     0.863,
+     0.70726
+    ],
+    [
+     0.87336,
+     0.71786
+    ],
+    [
+     0.8813,
+     0.73167
+    ],
+    [
+     0.8863,
+     0.74775
+    ]
+   ],
+   "n": 50,
+   "trozos": 14,
+   "tam": 1.2,
+   "vel": 1.1,
+   "sube": 1.0,
+   "semilla": 61
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.838,
+   "v": 0.765,
+   "t0": 0.1,
+   "t1": 9.548,
+   "vuelve": "la cerradura de la que habla todo el punto",
+   "alto": 5.2,
+   "tumba": 0,
+   "giro": 0,
+   "dy": 0.3,
+   "realce": true,
+   "mancha": false,
+   "opaco": true,
+   "entra": "sube",
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ganzua_ojo.glb",
+   "u": 0.838,
+   "v": 0.7715,
+   "t0": 0.5,
+   "t1": 9.548,
+   "ancho": 3.8,
+   "dy": 1.6,
+   "giro": [
+    [
+     0.0,
+     -28.0
+    ],
+    [
+     1.45,
+     -28.0
+    ],
+    [
+     2.05,
+     27.799999999999997
+    ],
+    [
+     4.21,
+     27.799999999999997
+    ],
+    [
+     4.66,
+     -28.0
+    ],
+    [
+     5.35,
+     -28.0
+    ],
+    [
+     5.93,
+     27.799999999999997
+    ]
+   ],
+   "realceTex": 1.0,
+   "brillo": "#d8c08a",
+   "brilloK": 0.35,
+   "mancha": false,
+   "opaco": true,
+   "entra": "sube"
+  },
+  {
+   "tipo": "impacto_xp",
+   "golpes": [
+    {
+     "u": 0.838,
+     "v": 0.785,
+     "dy": 3.0,
+     "t": 2.0,
+     "tam": 1.5,
+     "n": 140,
+     "alto": 4.5
+    },
+    {
+     "u": 0.838,
+     "v": 0.785,
+     "dy": 2.6,
+     "t": 5.93,
+     "tam": 1.2,
+     "color": "#77716a",
+     "onda": "#9a948a",
+     "cae": true
+    },
+    {
+     "u": 0.7805,
+     "v": 0.4191,
+     "dy": 1.4,
+     "t": 10.128,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.6696,
+     "v": 0.6856,
+     "dy": 1.4,
+     "t": 10.468,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.331,
+     "v": 0.2001,
+     "dy": 1.4,
+     "t": 10.808,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.544,
+     "v": 0.515,
+     "dy": 1.4,
+     "t": 11.148,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.5598,
+     "v": 0.2092,
+     "dy": 1.4,
+     "t": 11.488,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.1951,
+     "v": 0.3929,
+     "dy": 1.4,
+     "t": 11.828,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.4178,
+     "v": 0.3099,
+     "dy": 1.4,
+     "t": 12.168,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.3076,
+     "v": 0.4835,
+     "dy": 1.4,
+     "t": 12.508,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.6595,
+     "v": 0.5011,
+     "dy": 1.4,
+     "t": 12.848,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.5325,
+     "v": 0.65,
+     "dy": 1.4,
+     "t": 13.188,
+     "tam": 0.8,
+     "color": "#8f8a80",
+     "onda": "#b8b0a0",
+     "cae": true,
+     "n": 30
+    },
+    {
+     "u": 0.545,
+     "v": 0.6,
+     "dy": 1.0,
+     "t": 15.388,
+     "tam": 1.2,
+     "color": "#d8dde2",
+     "cae": true
+    }
+   ]
+  },
+  {
+   "tipo": "letrero",
+   "texto": "ENSEÑA UNA SOLA VEZ",
+   "estilo": "oro",
+   "entrada": "zoom",
+   "u": 0.838,
+   "v": 0.827,
+   "dy": 0.5,
+   "t0": 1.95,
+   "t1": 4.31,
+   "px": 54
+  },
+  {
+   "tipo": "letrero",
+   "texto": "YA NO DA NADA",
+   "estilo": "piedra",
+   "entrada": "gira",
+   "u": 0.838,
+   "v": 0.827,
+   "dy": 0.5,
+   "t0": 5.98,
+   "t1": 8.29,
+   "px": 63,
+   "legible": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.7805,
+   "v": 0.4191,
+   "t0": 9.348,
+   "t1": 10.628,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     10.128,
+     1
+    ],
+    [
+     10.578,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.6696,
+   "v": 0.6856,
+   "t0": 9.368,
+   "t1": 10.968,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     10.468,
+     1
+    ],
+    [
+     10.918,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.331,
+   "v": 0.2001,
+   "t0": 9.388,
+   "t1": 11.308,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     10.808,
+     1
+    ],
+    [
+     11.258,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.544,
+   "v": 0.515,
+   "t0": 9.408,
+   "t1": 11.648,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     11.148,
+     1
+    ],
+    [
+     11.598,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.5598,
+   "v": 0.2092,
+   "t0": 9.428,
+   "t1": 11.988,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     11.488,
+     1
+    ],
+    [
+     11.938,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.1951,
+   "v": 0.3929,
+   "t0": 9.448,
+   "t1": 12.328,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     11.828,
+     1
+    ],
+    [
+     12.278,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.4178,
+   "v": 0.3099,
+   "t0": 9.468,
+   "t1": 12.668,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     12.168,
+     1
+    ],
+    [
+     12.618,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.3076,
+   "v": 0.4835,
+   "t0": 9.488,
+   "t1": 13.008,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     12.508,
+     1
+    ],
+    [
+     12.958,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.6595,
+   "v": 0.5011,
+   "t0": 9.508,
+   "t1": 13.348,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     12.848,
+     1
+    ],
+    [
+     13.298,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/cerradura.glb",
+   "u": 0.5325,
+   "v": 0.65,
+   "t0": 9.528,
+   "t1": 13.688,
+   "alto": 3.0,
+   "entra": "sube",
+   "realceTex": 0.9,
+   "op": [
+    [
+     13.188,
+     1
+    ],
+    [
+     13.638,
+     0
+    ]
+   ],
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "letrero",
+   "texto": "ABRIR CERRADURAS: 15",
+   "estilo": "placa",
+   "entrada": "rebote",
+   "u": 0.52,
+   "v": 0.64,
+   "dy": 1.0,
+   "t0": 8.538,
+   "t1": 11.078,
+   "px": 60
+  },
+  {
+   "tipo": "letrero",
+   "texto": "SIN CERRADURAS NUEVAS",
+   "estilo": "pergamino",
+   "entrada": "gira",
+   "u": 0.52,
+   "v": 0.64,
+   "dy": 1.0,
+   "t0": 11.178,
+   "t1": 14.708,
+   "px": 58
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ganzua.glb",
+   "u": 0.5,
+   "v": 0.592,
+   "t0": 14.658,
+   "t1": 15.438,
+   "ancho": 4.2,
+   "entra": "cae",
+   "dy": 0.06,
+   "giro": 40,
+   "realceTex": 1.0,
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ganzua.glb",
+   "u": 0.536,
+   "v": 0.606,
+   "t0": 14.818,
+   "t1": 15.538,
+   "ancho": 4.2,
+   "entra": "cae",
+   "dy": 0.06,
+   "giro": 15,
+   "realceTex": 1.0,
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ganzua.glb",
+   "u": 0.572,
+   "v": 0.592,
+   "t0": 14.978,
+   "t1": 15.638,
+   "ancho": 4.2,
+   "entra": "cae",
+   "dy": 0.06,
+   "giro": -10,
+   "realceTex": 1.0,
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ganzua_rota.glb",
+   "u": 0.5,
+   "v": 0.592,
+   "t0": 15.438,
+   "t1": 19.088,
+   "ancho": 5.0,
+   "entra": null,
+   "dy": 0.04,
+   "giro": 40,
+   "realceTex": 1.0,
+   "vuelve": "la ganzúa que se acaba de partir",
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ganzua_rota.glb",
+   "u": 0.536,
+   "v": 0.606,
+   "t0": 15.538,
+   "t1": 19.088,
+   "ancho": 5.0,
+   "entra": null,
+   "dy": 0.04,
+   "giro": 15,
+   "realceTex": 1.0,
+   "vuelve": "la ganzúa que se acaba de partir",
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/ganzua_rota.glb",
+   "u": 0.572,
+   "v": 0.592,
+   "t0": 15.638,
+   "t1": 19.088,
+   "ancho": 5.0,
+   "entra": null,
+   "dy": 0.04,
+   "giro": -10,
+   "realceTex": 1.0,
+   "vuelve": "la ganzúa que se acaba de partir",
+   "mancha": false,
+   "opaco": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_tes/bolsa_monedas.glb",
+   "u": 0.66,
+   "v": 0.6,
+   "t0": 16.498,
+   "t1": 19.088,
+   "alto": 2.8,
+   "entra": "cae",
+   "mancha": 2.6,
+   "opaco": true,
+   "realceTex": 0.34
+  },
+  {
+   "tipo": "letrero",
+   "texto": "O PAGAS",
+   "estilo": "cinta",
+   "entrada": "rebote",
+   "u": 0.66,
+   "v": 0.66,
+   "dy": 0.5,
+   "t0": 16.698,
+   "t1": 19.088,
+   "px": 56
+  },
+  {
+   "tipo": "letrero",
+   "texto": "O ROMPES GANZÚAS",
+   "estilo": "cinta",
+   "entrada": "desenrolla",
+   "u": 0.535,
+   "v": 0.66,
+   "dy": 0.5,
+   "t0": 14.858,
+   "t1": 19.088,
+   "px": 50
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.18,
+   "sol": [
+    [
+     0,
+     [
+      -46,
+      34,
+      24
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     -0.8,
+     0.3
+    ],
+    "fuerza": 0.05,
+    "vel": 1.1
+   },
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0,
+    "alto": 1.3,
+    "dia": 1.0,
+    "color": "#c4bba8",
+    "rayo": "#ffe9c4",
+    "rayos": 0.25,
+    "max": 90,
+    "grumos": 0.6,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 5,
+    "foco": 1.0,
+    "sol": 0.015
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.4,
+   "color": {
+    "exposicion": 1.17,
+    "contraste": 1.05,
+    "sat": 0.98,
+    "vineta": 0.24,
+    "grano": 0.008,
+    "sombras": "#dfe9f7",
+    "luces": "#fff3e0"
+   }
+  },
+  {
+   "tipo": "nubes_mapa",
+   "op": [
+    [
+     0.0,
+     0
+    ],
+    [
+     8.298,
+     0
+    ],
+    [
+     8.898,
+     0.14
+    ],
+    [
+     13.238,
+     0.1
+    ],
+    [
+     18.088,
+     0
+    ]
+   ],
+   "alto": 15
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.838,
+   "v": 0.775,
+   "dist": 26,
+   "incl": 50,
+   "giro": -22
+  },
+  {
+   "t": 1.65,
+   "u": 0.838,
+   "v": 0.777,
+   "sobre": 2.0,
+   "dist": 17,
+   "incl": 38,
+   "giro": -12
+  },
+  {
+   "t": 4.51,
+   "u": 0.838,
+   "v": 0.777,
+   "sobre": 2.1,
+   "dist": 16,
+   "incl": 36,
+   "giro": 0
+  },
+  {
+   "t": 8.09,
+   "u": 0.838,
+   "v": 0.777,
+   "sobre": 2.0,
+   "dist": 17,
+   "incl": 38,
+   "giro": 10
+  },
+  {
+   "t": 9.648,
+   "u": 0.55,
+   "v": 0.48,
+   "dist": 74,
+   "incl": 55,
+   "giro": 6
+  },
+  {
+   "t": 11.078,
+   "u": 0.52,
+   "v": 0.5,
+   "dist": 64,
+   "incl": 54,
+   "giro": -2
+  },
+  {
+   "t": 13.238,
+   "u": 0.55,
+   "v": 0.56,
+   "dist": 40,
+   "incl": 52,
+   "giro": -6
+  },
+  {
+   "t": 15.438,
+   "u": 0.575,
+   "v": 0.605,
+   "sobre": 0.8,
+   "dist": 24,
+   "incl": 48,
+   "giro": -10
+  },
+  {
+   "t": 18.088,
+   "u": 0.592,
+   "v": 0.612,
+   "sobre": 1.0,
+   "dist": 24,
+   "incl": 46,
+   "giro": -14
+  }
+ ]
+}

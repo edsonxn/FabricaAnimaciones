@@ -107,6 +107,13 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
                                                queda, en oro (de cada 1 000 te entran 6)
   recarga(titulo, base, [(etiqueta, fracción, i)], ciclo=(dura, pausa, i))   anillo de recarga al que se le caen tajadas; con
                                                ciclo, DURA (oro) / PAUSA (rojo) y manecilla que no para
+  tes_nivel_mal (24-dic-2026):
+  inerte(titulo, golpe, coste=(antes, después, i))   la habilidad corre de 15 a 100 y cada impacto marca la misma cifra
+  monton(titulo, n, i_todo, i_uno, i_fin)            pila entera = 1 venta · de uno en uno = n ventas
+  esfuerzo(titulo, (rótulo, premio), (rótulo, premio), veces)   muralla de bloques (uso) contra monedas (premio)
+  clases(titulo, n, i_quema)                         velas que el viento apaga al subir de nivel
+  solo_base(titulo, ruta, nombre, base, [(etiqueta, valor, i)], i_corte)   la cuchilla corta todo menos el daño base
+  relleno(titulo, i_sube)                            salud, magia y aguante casi vacíos que se llenan de golpe
 """
 import math
 import os
@@ -115,6 +122,7 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 HUESO, BLANCO, GRIS, SANGRE, ORO = (236, 230, 214), (255, 255, 255), (150, 146, 138), (196, 38, 30), (214, 186, 120)
+SANGRE_LETRA = (244, 84, 66)
 _fc, _bc = {}, {}
 
 
@@ -145,6 +153,8 @@ def _eo(u):
 
 def _texto(d, xy, s, f, color, ancla="la", alfa=255, track=0):
     """Texto con sombra suave; track = espacio extra entre letras (px)."""
+    if tuple(color[:3]) == SANGRE:                        # 24-dic (§R72): el rojo sangre no se lee como LETRA sobre negro; como mancha sí
+        color = SANGRE_LETRA
     a = int(max(0, min(255, alfa)))
     if a <= 0:
         return
@@ -1364,7 +1374,7 @@ def barras(titulo, filas, refs=(), unidad="", remate=None, ancho=1660):
             if w > 4:
                 d.rectangle((x0, y - 16, x0 + w, y + 16), fill=col + (255,))
                 d.rectangle((x0, y - 16, x0 + w, y - 9), fill=tuple(min(255, c + 40) for c in col) + (255,))
-            _texto(d, (min(x0 + w + 18, x1 + 10), y + 2), _num(v * u if u < 1 else v) + unidad, fuente("Bold Condensed", 48),
+            _texto(d, (min(x0 + w + 18, x1 + 10), y + 2), _num((round(v * u, 1) if isinstance(v, float) and not v.is_integer() else round(v * u)) if u < 1 else v) + unidad, fuente("Bold Condensed", 48),
                    BLANCO, "lm", a)
         for kr, (et, v, i) in enumerate(refs):
             if dt < mk[i]:
@@ -5423,6 +5433,337 @@ def recarga(titulo, base, pasos=(), ciclo=None, unidad="S", remate=None, ancho=1
                 d.rounded_rectangle((x, y, x + 150, y + 84), 14, fill=SANGRE + (int(235 * u),))
                 _texto(d, (x + 75, y + 42), "-" + _cifra(fr * 100) + " %", fuente("Bold Condensed", 46), BLANCO, "mm", 255 * u)
                 _texto(d, (x + 176, y + 42), et.upper(), fuente("Bold Condensed", 40), HUESO, "lm", 255 * u, track=2)
+        _remate(d, M, ancho, h, remate, dt, mk, color=ORO)
+        return _salida(im, dt)
+    return fn
+
+
+# ================================================================== tes_nivel_mal (24-dic-2026): 6 MG nuevos (R48)
+def inerte(titulo, golpe, ruta=None, nivel=(15, 100), coste=None, i_sube=1, i_fin=2, remate=None, etiqueta="Destrucción", ancho=1560):
+    """EL NÚMERO QUE NO SE MUEVE: la barra de la habilidad corre de nivel[0] a nivel[1] (marcas i_sube → i_fin) mientras el blanco
+    recibe un proyectil tras otro y SIEMPRE salta la misma cifra (`golpe`), que se apila en una columna idéntica por cada impacto.
+    coste = (antes, después, i): placa del precio en magia que sí baja."""
+    h = 600 + (130 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        # --- barra de habilidad, arriba
+        u = 0.0 if dt < mk[i_sube] else max(0.0, min(1.0, (dt - mk[i_sube]) / max(.6, mk[i_fin] - mk[i_sube])))
+        niv = nivel[0] + (nivel[1] - nivel[0]) * u
+        bx0, bx1, by = M + 90, M + ancho - 330, M + 170
+        _texto(d, (bx0, by - 34), etiqueta.upper(), fuente("Bold Condensed", 44), HUESO, "lm", 255 * a0, track=3)
+        d.rounded_rectangle((bx0, by, bx1, by + 34), 17, fill=(46, 40, 32, int(255 * a0)), outline=HUESO + (int(170 * a0),), width=2)
+        xf = bx0 + (bx1 - bx0) * niv / 100
+        d.rounded_rectangle((bx0 + 4, by + 4, max(bx0 + 34, xf), by + 30), 13, fill=ORO + (int(255 * a0),))
+        if 0 < u < 1:                                                  # brillo en la punta mientras sube
+            for r, al in ((34, 60), (22, 110), (12, 220)):
+                d.ellipse((xf - r, by + 17 - r, xf + r, by + 17 + r), fill=(255, 226, 150, al))
+        _texto(d, (bx1 + 40, by + 14), _cifra(niv), fuente("Bold Condensed", 120), ORO, "lm", 255 * a0)
+        # --- blanco que recibe proyectiles (columna izquierda)
+        tx, ty = M + 330, M + 420
+        per = .62
+        k = int(max(0, dt - .5) / per)
+        f = (max(0, dt - .5) % per) / per
+        if dt > .5:
+            for q in range(7):                                         # estela del proyectil
+                p = max(0.0, min(1.0, f / .55) - q * .035)
+                if f < .55:
+                    px, py = M + 70 + (tx - 60 - M - 70) * p, ty + 30 - 30 * math.sin(math.pi * p)
+                    r = 20 - q * 2.4
+                    d.ellipse((px - r, py - r, px + r, py + r), fill=((255, 214, 120), (255, 150, 50), (226, 84, 24))[min(2, q // 2)] + (255 - q * 30,))
+        golpe_t = (f - .55) if f >= .55 else -1
+        sac = 9 * math.sin(golpe_t * 60) * (1 - golpe_t / .45) if golpe_t >= 0 and dt > .5 else 0
+        if ruta:
+            ob = _libre(ruta, 210, 250)
+            _pega(im, ob, tx + sac - ob.width / 2, ty - ob.height / 2, a0)
+        else:
+            for r, c in ((100, (92, 70, 46)), (72, HUESO), (46, SANGRE), (18, HUESO)):
+                d.ellipse((tx + sac - r, ty - r, tx + sac + r, ty + r), fill=tuple(c) + (int(255 * a0),))
+        if golpe_t >= 0 and dt > .5:
+            for q in range(9):
+                an = q * .7 + k
+                rr = 40 + golpe_t * 190
+                d.ellipse((tx - 20 + rr * math.cos(an) - 6, ty + rr * math.sin(an) - 6, tx - 14 + rr * math.cos(an) + 6,
+                           ty + rr * math.sin(an) + 6), fill=(255, 170, 70, int(255 * (1 - golpe_t / .45))))
+        # --- la cifra: idéntica, impacto tras impacto (las columnas entran por la derecha del blanco)
+        n = k + (1 if golpe_t >= 0 and dt > .5 else 0)
+        x0, paso, base = M + 560, 104, M + 540
+        cab = 8 if not coste else 5
+        ver = [q for q in range(max(0, n - cab), n)]
+        for j, q in enumerate(ver):
+            nuevo = q == n - 1
+            s = _pop((golpe_t * per) if nuevo and golpe_t >= 0 else 9, .3)
+            x = x0 + j * paso
+            alto = 170 * min(1.0, s)
+            d.rounded_rectangle((x, base - alto, x + 78, base), 8, fill=(150, 52, 28, 255) if not nuevo else (222, 92, 34, 255))
+            _texto(d, (x + 39, base - alto - 34), _cifra(golpe), fuente("Bold Condensed", 58), HUESO, "mm", 255)
+        if n:
+            xr = x0 + cab * paso - 20
+            for x in range(int(x0 - 14), int(xr), 22):                  # la raya que nadie pasa
+                d.line((x, base - 170, x + 12, base - 170), fill=ORO + (255,), width=4)
+            _texto(d, (x0, base + 34), "DAÑO DE CADA GOLPE", fuente("SemiBold Condensed", 32), HUESO, "lm", 255 * a0, track=4)
+        if coste and dt >= mk[coste[2]]:
+            v = _eo((dt - mk[coste[2]]) / .5)
+            cxp = M + ancho - 210
+            d.rounded_rectangle((cxp - 150, M + 300, cxp + 150, M + 545), 20, fill=(24, 42, 70, int(245 * v)), outline=(120, 170, 230, int(255 * v)), width=4)
+            _texto(d, (cxp, M + 340), "COSTE EN MAGIA", fuente("SemiBold Condensed", 34), HUESO, "mm", 255 * v, track=2)
+            w2 = _eo((dt - mk[coste[2]] - .3) / .8) if dt - mk[coste[2]] > .3 else 0
+            _texto(d, (cxp, M + 430), _cifra(coste[0] + (coste[1] - coste[0]) * w2), fuente("Bold Condensed", 118), (150, 200, 255), "mm", 255 * v)
+            _texto(d, (cxp, M + 512), "ESTO SÍ BAJA", fuente("Bold Condensed", 38), ORO, "mm", 255 * v * min(1, w2 * 2), track=2)
+        if remate and dt >= mk[remate[1]]:                              # base opaca: un subtítulo del juego no se cuela tras el remate
+            d.rounded_rectangle((M + ancho * .16, M + h - 88, M + ancho * .84, M + h - 10), 24, fill=(8, 8, 10, 255))
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def _plato(d, x, y, r, a=255):
+    d.ellipse((x - r, y - r * .30, x + r, y + r * .30), fill=(96, 102, 108, a), outline=(206, 212, 216, a), width=3)
+    d.ellipse((x - r * .62, y - r * .17, x + r * .62, y + r * .15), fill=(140, 148, 154, a))
+
+
+def monton(titulo, n, objeto="platos", unidad="ventas", i_todo=0, i_uno=1, i_fin=2, remate=None, ancho=1560):
+    """TODO DE GOLPE CONTRA UNO A UNO: a la izquierda una pila de n platos cae entera y el contador marca 1; a la derecha los
+    platos pasan de uno en uno y el contador corre hasta n."""
+    h = 700 + (90 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        cols = ((M + ancho * .27, "TODOS JUNTOS", SANGRE), (M + ancho * .73, "DE UNO EN UNO", ORO))
+        d.line((M + ancho / 2, M + 130, M + ancho / 2, M + 610), fill=HUESO + (int(120 * a0),), width=2)
+        base = M + 450
+        for c, (cx, rot, col) in enumerate(cols):
+            i = (i_todo, i_uno)[c]
+            v = _eo((dt - mk[i]) / .35) if dt >= mk[i] else 0
+            if v <= 0:
+                continue
+            _texto(d, (cx, M + 140), rot, fuente("Bold Condensed", 52), HUESO, "mm", 255 * v, track=3)
+            # mostrador
+            d.rounded_rectangle((cx - 280, base + 14, cx + 280, base + 40), 8, fill=(104, 74, 44, int(255 * v)), outline=(166, 124, 78, int(255 * v)), width=3)
+            if c == 0:
+                cae = min(1.0, (dt - mk[i]) / .55)
+                y0 = base - 340 * (1 - cae * cae)
+                tamb = 5 * math.sin((dt - mk[i]) * 34) * math.exp(-4 * max(0, dt - mk[i] - .55)) if cae >= 1 else 0
+                m = 24
+                for q in range(m):
+                    yq = y0 - q * 9.2
+                    if yq > M + 205:                                    # la pila entra desde el rótulo, no por fuera del panel
+                        _plato(d, cx + tamb * q / m * 2, yq, 118, int(255 * v))
+                if y0 - m * 9.2 > M + 175:
+                    _texto(d, (cx + 205, base - 110), f"{n}", fuente("Bold Condensed", 84), HUESO, "mm", 255 * v)
+                    _texto(d, (cx + 205, base - 54), objeto.upper(), fuente("SemiBold Condensed", 34), HUESO, "mm", 255 * v, track=2)
+                val = 1 if cae >= 1 else 0
+                late = _pop(dt - mk[i] - .55, .35) if cae >= 1 else 0
+            else:
+                u = max(0.0, min(1.0, (dt - mk[i] - .2) / max(.8, mk[i_fin] - mk[i] - .2)))
+                val = int(round(n * u))
+                fl = (dt * 7) % 1
+                for q in range(5):                                       # cinta de platos sobre el mostrador
+                    p = (q + fl) / 5
+                    if u < 1 or p > .5:
+                        _plato(d, cx - 250 + 500 * p, base - 6, 46, int(255 * v * min(1, 5 * p, 5 * (1 - p))))
+                for q in range(int(24 * u)):                              # la pila vendida, del otro lado
+                    _plato(d, cx + 205, base - 26 - q * 9.2, 60, int(255 * v))
+                late = 1 + .06 * math.sin(dt * 40) if 0 < u < 1 else 1
+            y = base + 118
+            f = fuente("Bold Condensed", max(8, int(132 * (late if val else .001) or 8)))
+            if val:
+                _texto(d, (cx, y), f"{val}", f, col, "mm", 255 * v)
+            _texto(d, (cx, y + 82), ("venta que cuenta" if c == 0 else unidad + " que cuentan").upper(), fuente("SemiBold Condensed", 36), HUESO, "mm", 255 * v, track=3)
+        _remate(d, M, ancho, h, remate, dt, mk, color=ORO)
+        return _salida(im, dt)
+    return fn
+
+
+def esfuerzo(titulo, izq, der, veces, i_trabajo=1, i_premio=0, remate=None, ancho=1600):
+    """TRABAJO CONTRA PREMIO: dos subidas de nivel cara a cara. izq/der = (rótulo, premio). En i_premio crecen las monedas del
+    premio; en i_trabajo caen los bloques de piedra del uso: 1 a la izquierda, `veces` a la derecha (se apilan en muralla)."""
+    h = 640 + (90 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        base = M + 480
+        for c, (rot, premio) in enumerate((izq, der)):
+            x0 = M + 70 + c * (ancho * .42)
+            w = ancho * (.36 if c == 0 else .50)
+            _texto(d, (x0, M + 140), rot.upper(), fuente("Bold Condensed", 60), HUESO, "lm", 255 * a0, track=2)
+            d.line((x0, base + 4, x0 + w, base + 4), fill=(166, 124, 78, int(255 * a0)), width=6)
+            m = 1 if c == 0 else veces
+            if dt >= mk[i_trabajo]:
+                t = dt - mk[i_trabajo]
+                cols, bw, bh = 7, 66, 50
+                for q in range(m):
+                    tq = t - q * (1.5 / max(8, m))
+                    if tq <= 0:
+                        continue
+                    f, k = divmod(q, cols)
+                    cae = min(1.0, tq / .25)
+                    x = x0 + 14 + k * (bw + 4) + (bw / 2 if f % 2 else 0)
+                    y = base - (f + 1) * (bh + 3) - 220 * (1 - cae * cae)
+                    g = 108 + (q * 37 % 34)
+                    d.rounded_rectangle((x, y, x + bw, y + bh), 7, fill=(g, g - 6, g - 16, 255), outline=(48, 44, 38, 255), width=3)
+                    d.line((x + 8, y + 8, x + bw - 14, y + 8), fill=(g + 46, g + 42, g + 30, 255), width=3)
+                visto = sum(1 for q in range(m) if t > q * (1.5 / max(8, m)))
+                xt = x0 + (120 if c == 0 else 560)
+                _texto(d, (xt, base - 100), "×" + str(visto), fuente("Bold Condensed", 130), SANGRE if c else HUESO, "lm", 255)
+                _texto(d, (xt, base - 24), "DE USO", fuente("SemiBold Condensed", 38), HUESO, "lm", 255, track=3)
+            if dt >= mk[i_premio]:
+                u = _eo((dt - mk[i_premio] - c * .5) / .6) if dt - mk[i_premio] > c * .5 else 0
+                if u > 0:
+                    _monedas(d, x0 + 40, base + 86, max(1, int(premio / 16 * u + .5)), int(255 * u), r=26)
+                    _texto(d, (x0 + 90, base + 68), "+" + _cifra(premio * u), fuente("Bold Condensed", 88), ORO, "lm", 255 * u)
+                    _texto(d, (x0 + 250, base + 74), "para tu nivel".upper(), fuente("SemiBold Condensed", 36), HUESO, "lm", 255 * u, track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def clases(titulo, n=5, usadas=0, i_quema=1, remate=None, ancho=1400):
+    """LAS CLASES QUE NO SE GUARDAN: n velas (una por clase pagada) encendidas; en i_quema subes de nivel, un golpe de viento las
+    apaga de izquierda a derecha y entran n nuevas en la fila de abajo: siguen siendo n, nunca 2n."""
+    h = 560 + (90 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        base = M + 440
+        t = dt - mk[i_quema]
+        paso = (ancho - 200) / n
+        vivas = 0
+        for q in range(n):
+            s = _pop(dt - .15 - q * .1, .35)
+            if s <= .02:
+                continue
+            x = M + 100 + paso * (q + .5)
+            alto = 190 * min(1.05, s)
+            ap = t - q * .16                                          # segundos desde que el viento llega a esta vela
+            viva = ap < 0
+            vivas += viva
+            d.ellipse((x - 74, base - 12, x + 74, base + 22), fill=(92, 72, 44, 255), outline=(180, 146, 92, 255), width=3)
+            d.rounded_rectangle((x - 34, base - alto, x + 34, base + 4), 10, fill=(228, 214, 178, 255) if viva else (120, 114, 102, 255))
+            if alto > 34:                                              # recién nacida mide ~4 px: el brillo quedaba invertido
+                d.rounded_rectangle((x + 10, base - alto + 8, x + 26, base - 6), 7, fill=(198, 180, 142, 255) if viva else (92, 88, 80, 255))
+            d.line((x, base - alto, x, base - alto - 16), fill=(30, 26, 22, 255), width=5)
+            if viva:
+                w = 4 * math.sin(dt * 9 + q * 1.7)
+                y = base - alto - 14
+                for r, al in ((74, 34), (52, 60)):
+                    d.ellipse((x - r, y - 34 - r, x + r, y - 34 + r), fill=(255, 190, 90, al))
+                d.polygon([(x - 17, y - 18), (x + w, y - 82), (x + 17, y - 18), (x, y + 2)], fill=(255, 176, 60, 255))
+                d.ellipse((x - 17, y - 34, x + 17, y + 2), fill=(255, 176, 60, 255))
+                d.ellipse((x - 8, y - 26, x + 8, y - 2), fill=(255, 244, 196, 255))
+            elif ap < 2.2:                                              # humo que sube
+                for r in range(6):
+                    p = max(0, ap - r * .07)
+                    yy = base - alto - 18 - p * 95
+                    xx = x + 16 * math.sin(p * 5 + r + q) + p * 26
+                    rr = 7 + p * 13
+                    d.ellipse((xx - rr, yy - rr, xx + rr, yy + rr), fill=(200, 200, 200, int(max(0, 110 - p * 50))))
+            _texto(d, (x, base + 56), f"CLASE {q + 1}", fuente("SemiBold Condensed", 34), HUESO if viva else GRIS, "mm", 255 * min(1, s), track=2)
+        if t < 0:
+            _texto(d, (M + ancho / 2, base + 104), "PAGADAS CON ORO, UNA A UNA", fuente("SemiBold Condensed", 36), ORO, "mm", 255 * _eo(dt / .6), track=3)
+        else:
+            _texto(d, (M + ancho / 2, base + 104), "SUBISTE DE NIVEL: PERDIDAS", fuente("Bold Condensed", 48), (255, 96, 80), "mm", 255 * _eo(t / .4), track=3)
+        _remate(d, M, ancho, h, remate, dt, mk, color=ORO)
+        return _salida(im, dt)
+    return fn
+
+
+def solo_base(titulo, ruta, nombre, base, extras, i_corte, remate=None, ancho=1560):
+    """LO QUE CUENTA PARA APRENDER: la barra del golpe crece con cada mejora [(etiqueta, valor, i)] apilada sobre el daño base;
+    en i_corte cae la cuchilla y todo lo añadido se desprende: la experiencia sale solo del tramo de fábrica."""
+    h = 560 + (90 if remate else 0)
+    total = base + sum(e[1] for e in extras)
+    COL = ((124, 160, 206), (222, 104, 40), (150, 112, 190), (96, 160, 110))
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        ob = _libre(ruta, 620, 190)
+        _pega(im, ob, M + ancho / 2 - ob.width / 2, M + 118 + 6 * math.sin(dt * 1.6), a0)
+        x0, W, y, H = M + 80, ancho - 160, M + 350, 92
+        t = dt - mk[i_corte]
+        wb = W * base / total
+        cae = max(0.0, t - .3)
+        x = x0 + wb
+        for j, (et, v, i) in enumerate(extras):
+            w = W * v / total
+            if dt >= mk[i]:
+                u = _eo((dt - mk[i]) / .4)
+                dy = 760 * cae * cae * (1 + j * .2) if t > .3 else 0
+                al = int(255 * max(0, 1 - cae * 1.1))
+                if al > 0:
+                    ww = w * u
+                    d.rounded_rectangle((x + 3, y + dy, x + max(8, ww) - 3, y + H + dy), 10, fill=COL[j % 4] + (al,))
+                    if u > .7:
+                        _texto(d, (x + ww / 2, y + H / 2 + dy), et.upper(), fuente("Bold Condensed", 38), BLANCO, "mm", al, track=1)
+            x += w
+        d.rounded_rectangle((x0, y, x0 + wb * a0, y + H), 10, fill=ORO + (255,))
+        if a0 > .8:
+            f = fuente("Bold Condensed", 40)
+            d.text((x0 + wb / 2, y + H / 2), "DAÑO BASE", font=f, fill=(34, 26, 14, 255), anchor="mm")
+        if t >= 0:                                                       # la cuchilla
+            yc = y - 160 + 262 * min(1.0, (t / .3) ** 2)
+            xc = x0 + wb + 1
+            d.polygon([(xc - 7, y - 150), (xc + 7, y - 150), (xc + 7, yc - 26), (xc, yc), (xc - 7, yc - 26)], fill=(236, 236, 236, 255))
+            v = _eo((t - .4) / .4) if t > .4 else 0
+            _texto(d, (x0, y + H + 52), "ESTO ES LO QUE ENSEÑA", fuente("Bold Condensed", 50), ORO, "lm", 255 * v, track=2)
+            _texto(d, (x0 + wb + 40, y + H / 2), "EXPERIENCIA EXTRA: 0", fuente("Bold Condensed", 62), HUESO, "lm", 255 * (_eo((t - .9) / .4) if t > .9 else 0), track=2)
+        else:
+            _texto(d, (x0, y + H + 52), nombre.upper(), fuente("SemiBold Condensed", 40), HUESO, "lm", 255 * a0, track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def relleno(titulo, i_sube=1, queda=(.04, .22, .12), extra=None, remate=None, ancho=1500):
+    """LA POCIÓN GUARDADA: las tres barras del juego (salud, magia, aguante) casi vacías, la salud latiendo; en i_sube suena el
+    nivel, un aro de luz cruza el panel y las tres se llenan de golpe. extra = (texto, i): «+10 de salud»."""
+    h = 500 + (90 if remate else 0)
+    B = (("SALUD", (196, 38, 30)), ("MAGIA", (52, 96, 190)), ("AGUANTE", (58, 146, 74)))
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        t = dt - mk[i_sube]
+        for j, (rot, col) in enumerate(B):
+            y = M + 150 + j * 116
+            x0, x1 = M + 330, M + ancho - 90
+            u = _eo((t - .15 - j * .12) / .5) if t > .15 + j * .12 else 0
+            late = (.65 + .35 * abs(math.sin(dt * 5))) if (j == 0 and t < 0) else 1
+            _texto(d, (x0 - 34, y + 30), rot, fuente("Bold Condensed", 54), HUESO if j or t >= 0 else (255, 110, 96), "rm", 255 * a0 * late, track=2)
+            d.polygon([(x0 - 14, y + 30), (x0 + 12, y), (x1 - 12, y), (x1 + 14, y + 30), (x1 - 12, y + 60), (x0 + 12, y + 60)],
+                      fill=(20, 18, 18, int(255 * a0)), outline=(196, 188, 170, int(255 * a0)))
+            v = queda[j] + (1 - queda[j]) * u
+            xf = x0 + 8 + (x1 - x0 - 16) * v
+            c = tuple(min(255, int(k + 70 * max(0, 1 - abs(t - .5) * 2))) for k in col) if t > 0 else col
+            d.rectangle((x0 + 8, y + 10, xf, y + 50), fill=c + (int(255 * a0 * late),))
+            d.rectangle((x0 + 8, y + 12, xf, y + 22), fill=tuple(min(255, k + 60) for k in c) + (int(200 * a0 * late),))
+        if 0 <= t < 1.1:
+            r = 80 + 1100 * _eo(t / 1.1)
+            cx, cy = M + ancho / 2, M + 300
+            capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(capa).ellipse((cx - r, cy - r * .5, cx + r, cy + r * .5), outline=(255, 226, 150, int(230 * (1 - t / 1.1))), width=16)
+            capa.putalpha(ImageChops.multiply(capa.getchannel("A"), im.getchannel("A")))
+            im.alpha_composite(capa)
+            d = ImageDraw.Draw(im)
+        if extra and dt >= mk[extra[1]]:
+            s = _pop(dt - mk[extra[1]], .35)
+            _texto(d, (M + ancho - 110, M + 180), extra[0].upper(), fuente("Bold Condensed", max(8, int(50 * s))), BLANCO, "rm", 255, track=2)
         _remate(d, M, ancho, h, remate, dt, mk, color=ORO)
         return _salida(im, dt)
     return fn

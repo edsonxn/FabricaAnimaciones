@@ -1,0 +1,858 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.164,
+  "tipo": "video",
+  "texto": "En Skyrim hay una habilidad que puedes subir de quince a cien, y tus ataques no hacen ni un punto más de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.164,
+  "t1": 18.685,
+  "tipo": "video",
+  "texto": "Hay un entrenador que te cobra, te da la clase, y no te sube nada. Y hay una curación completa que tiras a la basura cada vez que subes de nivel.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.685,
+  "t1": 25.235,
+  "tipo": "video",
+  "texto": "Hoy, quince cosas que haces mal al subir de nivel en Skyrim. Sin mods y sin consola:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.235,
+  "t1": 37.026,
+  "tipo": "video",
+  "texto": "así funciona el juego por dentro. Vamos a cruzar el mapa entero: de los campamentos de gigantes al Colegio de Hibernalia, y de ahí hasta Solstheim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 37.026,
+  "t1": 45.202,
+  "tipo": "video",
+  "texto": "Y quédate hasta el número uno, porque es probable que tu mago lleve cien horas entrenando para nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 45.202,
+  "t1": 53.09,
+  "tipo": "video",
+  "texto": "Número quince. Vender todo de golpe. Le vendes a Belethor ochenta y nueve platos en un solo montón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 53.09,
+  "t1": 60.238,
+  "tipo": "video",
+  "texto": "Tu Elocuencia gana la experiencia de vender uno. Véndelos de uno en uno, sin salir del menú,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.238,
+  "t1": 70.361,
+  "tipo": "video",
+  "texto": "y cuentan los ochenta y nueve. Belethor vendería a su hermana. Tú le vendiste la vajilla entera, y no aprendiste nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 70.361,
+  "t1": 79.252,
+  "tipo": "video",
+  "texto": "Número catorce. Curarte con la vida llena. Tus hechizos de curación solo enseñan si curan daño de verdad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 79.252,
+  "t1": 84.601,
+  "tipo": "video",
+  "texto": "Los lanzas por el camino, con la barra llena, y ganas cero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 84.601,
+  "t1": 95.588,
+  "tipo": "video",
+  "texto": "Los que saben hacen algo peor: se meten de un salto en la fragua de Carrera Blanca. La fragua quema, ellos se curan, y la habilidad sube.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.588,
+  "t1": 102.798,
+  "tipo": "video",
+  "texto": "Para aprender a curar, primero te tienes que prender fuego. La medicina nórdica es así.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.798,
+  "t1": 112.608,
+  "tipo": "video",
+  "texto": "Número trece. Invocar al aire. En el Colegio de Hibernalia te venden los hechizos de Conjuración, pero nadie te explica esto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.608,
+  "t1": 121.573,
+  "tipo": "video",
+  "texto": "si invocas y no aparece ningún enemigo, no ganas nada. Tiene que haber pelea antes de que la criatura desaparezca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.573,
+  "t1": 128.558,
+  "tipo": "video",
+  "texto": "Un cangrejo del barro enfadado ya cuenta. Y el arma importa. Por un error del juego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.558,
+  "t1": 136.649,
+  "tipo": "video",
+  "texto": "la espada vinculada enseña más de cuatro veces lo que enseña el arco vinculado. El cangrejo no te quiere matar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.649,
+  "t1": 145.451,
+  "tipo": "video",
+  "texto": "Te está dando clases particulares. Número doce. Hacer legendaria la habilidad de Abrir cerraduras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.451,
+  "t1": 154.076,
+  "tipo": "video",
+  "texto": "En este canal te dijimos que hicieras legendarias las habilidades que ya no usas. Esta no. Y nos tocaba corregirlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.076,
+  "t1": 162.224,
+  "tipo": "video",
+  "texto": "Cada cerradura del juego te enseña una sola vez. Si se vuelve a cerrar y la abres de nuevo, ya no te da nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.224,
+  "t1": 171.972,
+  "tipo": "video",
+  "texto": "Vuelves a quince, y el mundo se va quedando sin cerraduras nuevas. Al final, solo aprendes rompiendo ganzúas, o pagando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.972,
+  "t1": 182.587,
+  "tipo": "video",
+  "texto": "Eres el único ladrón de Skyrim que necesita que la gente compre más candados. Número once. Mezclar armadura ligera y pesada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 182.587,
+  "t1": 190.917,
+  "tipo": "video",
+  "texto": "Casco de acero, botas de cuero, guantes de lo que salga. Cuando te golpean, solo aprende una de las dos habilidades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 190.917,
+  "t1": 198.579,
+  "tipo": "video",
+  "texto": "La otra, nada. Y cuantas más piezas del mismo tipo lleves, más ganas con cada golpe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 198.579,
+  "t1": 204.837,
+  "tipo": "video",
+  "texto": "Con cuatro, más que con tres. Por eso los campamentos de gigantes son una escuela:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 204.837,
+  "t1": 215.76,
+  "tipo": "video",
+  "texto": "la experiencia depende de lo fuerte que pega el enemigo, no de lo que te llega a doler. Pero no levantes el escudo. Lo que bloqueas sube Bloquear,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.76,
+  "t1": 225.43,
+  "tipo": "video",
+  "texto": "y tu armadura se queda sin clase. El gigante cobra poco: si te equivocas, solo te manda a la luna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 225.43,
+  "t1": 232.178,
+  "tipo": "video",
+  "texto": "Número diez. Subir Sigilo con el arco. Una flecha por la espalda queda preciosa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 232.178,
+  "t1": 240.027,
+  "tipo": "video",
+  "texto": "Pero un ataque furtivo cuerpo a cuerpo te da doce veces más experiencia. Doce.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 240.027,
+  "t1": 248.582,
+  "tipo": "video",
+  "texto": "Y es una cantidad fija. No importa el daño: lo mismo da una daga daédrica que una de hierro. Otra cosa:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.582,
+  "t1": 258.141,
+  "tipo": "video",
+  "texto": "el bandido dormido enseña menos que el despierto. El juego no lo considera un enemigo, lo considera un señor en su cama.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.141,
+  "t1": 267.188,
+  "tipo": "video",
+  "texto": "O sea, que Skyrim premia el riesgo, y castiga matar gente en pijama. Robe Firius está platinando Skyrim con estos videos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.188,
+  "t1": 277.93,
+  "tipo": "video",
+  "texto": "Muchas gracias por contarlo. Y si te falta Sigilo, guarda el arco y acércate. Más. Un poquito más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 277.93,
+  "t1": 285.297,
+  "tipo": "video",
+  "texto": "Número nueve. Forjar cosas grandes. Con cinco lingotes de hierro puedes hacer una armadura,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 285.297,
+  "t1": 293.715,
+  "tipo": "video",
+  "texto": "o cinco dagas. La armadura da noventa y cuatro puntos de Herrería. Las dagas, ciento noventa y dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 293.715,
+  "t1": 300.735,
+  "tipo": "video",
+  "texto": "El secreto es que cada objeto terminado te regala veinticinco puntos fijos, valga lo que valga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.735,
+  "t1": 309.802,
+  "tipo": "video",
+  "texto": "Muchas cosas baratas ganan a una cosa cara. Y mejor que la daga es el anillo de oro: de un lingote salen dos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.802,
+  "t1": 318.772,
+  "tipo": "video",
+  "texto": "no pide ninguna ventaja, y rinde un treinta y cuatro por ciento más por cada mineral. Lo que no da nada es fundir el mineral,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.772,
+  "t1": 328.081,
+  "tipo": "video",
+  "texto": "ni curtir las pieles. Puedes fundir toda una mina, y sigues siendo aprendiz. Este video lo pidió Un Usuario Más:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.081,
+  "t1": 335.641,
+  "tipo": "video",
+  "texto": "subir de nivel sin que te toquen las recompensas débiles. Gracias, y ahí va tu respuesta: primero sube aquí,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.641,
+  "t1": 344.889,
+  "tipo": "video",
+  "texto": "en la fragua, y después ve por la recompensa. Los herreros de Skyrim forjan espadas para la guerra. Tú, bisutería.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.889,
+  "t1": 352.286,
+  "tipo": "video",
+  "texto": "Y vas ganando. Número ocho. Llevar siempre al mismo seguidor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.286,
+  "t1": 359.925,
+  "tipo": "video",
+  "texto": "Tu seguidor sube de nivel contigo, hasta que un día deja de subir. Y el juego no te avisa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 359.925,
+  "t1": 372.443,
+  "tipo": "video",
+  "texto": "En Jorrvaskr, Athis, Ria, Njada y Torvar se quedan en el nivel veinticinco. Faendal, en treinta. Jenassa, en cuarenta. Y Lydia, en cincuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 372.443,
+  "t1": 379.442,
+  "tipo": "video",
+  "texto": "Tú vas por el sesenta y cinco, y ella lleva quince niveles cargando tus cosas sin aprender nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.442,
+  "t1": 389.962,
+  "tipo": "video",
+  "texto": "En el Colegio de Hibernalia hay uno que no tiene tope: J'zargo. Sus compañeros se paran en treinta, y a él se les olvidó ponerle límite.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 389.962,
+  "t1": 399.204,
+  "tipo": "video",
+  "texto": "Y en Solstheim, Frea tampoco tiene. Harold llegó aquí por casualidad, y pidió un top de seguidores que suben de nivel contigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 399.204,
+  "t1": 403.643,
+  "tipo": "video",
+  "texto": "Harold, gracias: ya tienes los dos primeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.643,
+  "t1": 413.73,
+  "tipo": "video",
+  "texto": "J'zargo siempre decía que iba a ser el mejor mago del Colegio. Y tenía razón, por un error de programación. Número siete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.73,
+  "t1": 421.083,
+  "tipo": "video",
+  "texto": "Hacer pociones baratas. Alquimia no aprende por cantidad: aprende por precio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.083,
+  "t1": 431.136,
+  "tipo": "video",
+  "texto": "Cuanto más vale la poción, más sube la habilidad. El ingrediente que lo cambia todo lo llevan los gigantes: el dedo del gigante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 431.136,
+  "t1": 440.089,
+  "tipo": "video",
+  "texto": "Una poción de reforzar salud normal dura un minuto. Con el dedo, cinco. Y vale casi seis veces más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 440.089,
+  "t1": 448.309,
+  "tipo": "video",
+  "texto": "¿Y dónde hay gigantes? En doce campamentos repartidos por todo Skyrim. La Cuenca del Viento Lúgubre y el Campamento",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.309,
+  "t1": 456.43,
+  "tipo": "video",
+  "texto": "del Árbol Somnoliento están cerca de Carrera Blanca. Y con Hearthfire hay algo mejor: las huevas de salmón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 456.43,
+  "t1": 465.63,
+  "tipo": "video",
+  "texto": "Tienes que cazar al salmón mientras salta. Sus pociones valen más del doble que las del gigante. Ronald dice que esta voz es de Loquendo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 465.63,
+  "t1": 473.603,
+  "tipo": "video",
+  "texto": "y que pasó de moda hace ochenta y cuatro años. Y Magic pregunta: ¿Loquendo en dos mil veintisiete?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 473.603,
+  "t1": 482.93,
+  "tipo": "video",
+  "texto": "Uno escribe desde los años cuarenta, y el otro desde el futuro. Cuando se pongan de acuerdo en el siglo, el Profeta los atiende.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.93,
+  "t1": 492.605,
+  "tipo": "video",
+  "texto": "Número seis. Olvidarte de los entrenadores. Cada nivel te da cinco clases pagadas. Si subes sin usarlas, se pierden:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.605,
+  "t1": 501.6,
+  "tipo": "video",
+  "texto": "no se guardan para el siguiente. Los maestros te llevan hasta noventa. Eorlund, en la Forja del Cielo, Herrería.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 501.6,
+  "t1": 508.52,
+  "tipo": "video",
+  "texto": "Danica, en el templo de Kynareth, Restauración. Falion, en Morthal, Conjuración.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.52,
+  "t1": 517.515,
+  "tipo": "video",
+  "texto": "Y Faralda, en el Colegio, Destrucción. Pero hay una trampa. Si la habilidad está justo a cero de progreso,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 517.515,
+  "t1": 525.41,
+  "tipo": "video",
+  "texto": "a veces pagas, gastas la clase, y no sube. Al juego le falta un pelo para llenar la barra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.41,
+  "t1": 534.435,
+  "tipo": "video",
+  "texto": "Dale un par de usos antes de pagar, y ese pelo ya está puesto. Johan acaba de empezar en Skyrim, y se apoya en este canal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.435,
+  "t1": 542.7,
+  "tipo": "video",
+  "texto": "Bienvenido, Johan, y muchas gracias. Apunta esto: tu Elocuencia no rebaja ni una moneda las clases.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.7,
+  "t1": 552.93,
+  "tipo": "video",
+  "texto": "Un maestro que te cobra, que no te enseña nada, y que tampoco te devuelve el dinero. En Skyrim también hay academias así.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 552.93,
+  "t1": 560.744,
+  "tipo": "video",
+  "texto": "Número cinco. Entrenar con tu mejor espada. La mejoraste en la piedra de afilar, le pusiste fuego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 560.744,
+  "t1": 568.682,
+  "tipo": "video",
+  "texto": "y tienes todas las ventajas. Pega muchísimo más. Y no aprendes ni un punto más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 568.682,
+  "t1": 576.021,
+  "tipo": "video",
+  "texto": "La experiencia sale del daño base del arma, el que trae de fábrica. Lo que tú le añades, no cuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 576.021,
+  "t1": 585.039,
+  "tipo": "video",
+  "texto": "Y es peor: como el enemigo se muere antes, le das menos golpes. Tu espada perfecta te hace subir más lento.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.039,
+  "t1": 595.538,
+  "tipo": "video",
+  "texto": "Ni los ataques de poder dan más. Pegan más fuerte, y enseñan lo mismo. Eon se va a hacer un khajiita igual a su gato, que murió el año pasado,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 595.538,
+  "t1": 604.024,
+  "tipo": "video",
+  "texto": "para que recorra Skyrim como un héroe. Eon, gracias por contarlo. Que ese gato dome dragones.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 604.024,
+  "t1": 612.93,
+  "tipo": "video",
+  "texto": "Así que para entrenar, espada buena, sin afilar y sin encantar. La otra, para cuando quieras ganar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 612.93,
+  "t1": 620.94,
+  "tipo": "video",
+  "texto": "Número cuatro. Exprimir siempre la misma habilidad. Tu personaje sube con la suma de tus habilidades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 620.94,
+  "t1": 628.938,
+  "tipo": "video",
+  "texto": "Pasar de quince a dieciséis te da dieciséis puntos. Pasar de noventa a noventa y uno, noventa y uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 628.938,
+  "t1": 637.558,
+  "tipo": "video",
+  "texto": "Parece que conviene la alta. Pero esa subida cuesta treinta y tres veces más uso. Haces treinta y tres veces el trabajo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 637.558,
+  "t1": 645.579,
+  "tipo": "video",
+  "texto": "por menos de seis veces el premio. Si estás atascado de nivel, no le pegues a mil draugr más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 645.579,
+  "t1": 655.12,
+  "tipo": "video",
+  "texto": "Levanta esa habilidad que llevas abandonada en veinte desde Helgen. Tienes la espada en cien, y Alteración en quince. No eres un guerrero:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 655.12,
+  "t1": 662.197,
+  "tipo": "video",
+  "texto": "eres un señor que no hizo la tarea. Apócrifo dice que, para que lo nombremos, hay que criticarnos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.197,
+  "t1": 671.417,
+  "tipo": "video",
+  "texto": "o lamernos una parte que no se nombra en un templo de Mara. Apócrifo, enhorabuena: elegiste la primera, y funcionó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 671.417,
+  "t1": 680.25,
+  "tipo": "video",
+  "texto": "La segunda la dejamos para otro. Un momento. Somos ocho mil doscientos cuarenta, camino de diez mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.25,
+  "t1": 689.76,
+  "tipo": "video",
+  "texto": "Y de cada siete personas que ven esto, seis no están suscritas. Suscribirte no te sube ninguna habilidad. Pero es gratis,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.76,
+  "t1": 699.88,
+  "tipo": "video",
+  "texto": "y es lo único de este video que no puedes hacer mal. Número tres. Subir de nivel en cuanto te avisa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 699.88,
+  "t1": 705.68,
+  "tipo": "video",
+  "texto": "Sale el aviso, abres el menú, eliges salud, y sigues caminando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 705.68,
+  "t1": 716.008,
+  "tipo": "video",
+  "texto": "Acabas de tirar la mejor poción del juego. Al subir de nivel, la salud, la magia y el aguante se llenan enteros. Al instante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 716.008,
+  "t1": 723.698,
+  "tipo": "video",
+  "texto": "Y también en mitad de un combate. Y no hay prisa: el nivel te espera hasta que abras el menú de habilidades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 723.698,
+  "t1": 732.456,
+  "tipo": "video",
+  "texto": "Se guarda, sin peso y sin caducar. Imagínalo: el dragón te deja con un hilo de vida, y tú,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.456,
+  "t1": 742.298,
+  "tipo": "video",
+  "texto": "en vez de beber, subes de nivel. Te levantas entero, y encima con diez puntos más. El dragón ha visto muchas cosas en mil años.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 742.298,
+  "t1": 749.27,
+  "tipo": "video",
+  "texto": "Pero nunca a alguien curarse por méritos propios. Número dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 749.27,
+  "t1": 758.567,
+  "tipo": "video",
+  "texto": "Empezar de cero por gastar mal los puntos. Ochenta horas, veinte ventajas en cosas que no usas, y borras la partida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.567,
+  "t1": 766.658,
+  "tipo": "video",
+  "texto": "No hacía falta. En Solstheim, en el Templo de Miraak, hay un libro negro: Sueños en vigilia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 766.658,
+  "t1": 775.348,
+  "tipo": "video",
+  "texto": "Cuando derrotas a Miraak, al final de la historia de Dragonborn, ese libro te abre una sala con todos tus árboles de habilidades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 775.348,
+  "t1": 785.159,
+  "tipo": "video",
+  "texto": "Por un alma de dragón, vacías el árbol que quieras y recuperas los puntos. Sin bajar la habilidad. Y las veces que quieras.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 785.159,
+  "t1": 792.286,
+  "tipo": "video",
+  "texto": "Y Miraak, al morir, te deja por lo menos seis almas. Seis árboles, gratis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.286,
+  "t1": 800.577,
+  "tipo": "video",
+  "texto": "Lo único que no te devuelve son los puntos que pusiste en salud, magia y aguante. Esos sí son para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 800.577,
+  "t1": 810.833,
+  "tipo": "video",
+  "texto": "Hermaeus Mora, el dios de los secretos prohibidos, trabaja aquí de atención al cliente. Y es el mejor de todo Skyrim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 810.833,
+  "t1": 819.456,
+  "tipo": "video",
+  "texto": "Y el número uno. Subir Destrucción para hacer más daño. Eres mago. Llevas cien horas lanzando fuego,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 819.456,
+  "t1": 826.273,
+  "tipo": "video",
+  "texto": "y tu habilidad ya está en cien. Tu proyectil ígneo hace veinticinco puntos de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 826.273,
+  "t1": 837.804,
+  "tipo": "video",
+  "texto": "El mismo proyectil ígneo, el primer día, hacía veinticinco. Subir Destrucción solo abarata los hechizos. El daño no se mueve en ochenta y cinco niveles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 837.804,
+  "t1": 845.079,
+  "tipo": "video",
+  "texto": "Con las espadas no pasa: cada nivel de A una mano suma medio punto por ciento de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 845.079,
+  "t1": 854.289,
+  "tipo": "video",
+  "texto": "Mientras tanto, los enemigos suben contigo, y cada vez tienen más vida. Por eso sientes que tu mago se hace más débil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 854.289,
+  "t1": 862.214,
+  "tipo": "video",
+  "texto": "Porque se hace más débil. El daño está en otra parte. Dos ventajas por elemento, que suman la mitad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 862.214,
+  "t1": 873.136,
+  "tipo": "video",
+  "texto": "Las pociones de reforzar Destrucción. Y sobre todo, hechizos nuevos: de los veinticinco del proyectil ígneo, a los sesenta de los de nivel experto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 873.136,
+  "t1": 879.676,
+  "tipo": "video",
+  "texto": "Y lanzar con las dos manos a la vez, el hechizo doble, enseña lo mismo que lanzarlo con una.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 879.676,
+  "t1": 890.479,
+  "tipo": "video",
+  "texto": "Pagas mucha más magia, y aprendes igual. O sea: la escuela que se llama Destrucción, lo único que destruye es el precio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 890.479,
+  "t1": 895.56,
+  "tipo": "video",
+  "texto": "Subiste de nivel durante años. Hoy ya sabes cómo se hacía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 895.56,
+  "t1": 907.634,
+  "tipo": "video",
+  "texto": "¿Cuál de estas estabas haciendo? Déjalo abajo, que yo los leo todos, uno por uno. Un saludo a Romedi, y a su gatita, que por ella juega siempre con khajiitas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 907.634,
+  "t1": 913.594,
+  "tipo": "video",
+  "texto": "Suscríbete, que vamos camino de diez mil. Y si prefieres subir de nivel con radiación,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 913.594,
+  "t1": 922.5,
+  "tipo": "video",
+  "texto": "Radio Yermo, nuestro canal hermano, es todo Fallout. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

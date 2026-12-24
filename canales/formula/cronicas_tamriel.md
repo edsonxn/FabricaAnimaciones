@@ -6,6 +6,12 @@
 **SIN SHORTS EN TAMRIEL (el usuario, 18-nov-2026: «en Tamriel no debería haber short»; ya había borrado `tes_embry_short` el 17-nov):** no se proponen, producen ni suben Shorts para este canal; solo largos. Las propuestas viejas de «+ Short vertical» de abajo quedan anuladas.
 
 ## LECCIONES DE RETENCIÓN (análisis semanal §R77)
+**24-dic-2026** (`canales/analisis/cronicas_tamriel/2026-12-24.md`; parejas, recompensas, diálogos y tesoros; builds_trampa aún sin curva):
+- Parejas NUNCA: peor arranque (0,759 a 30 s) y mejor final (+8,5 pp al 90 %): el tema y los remates aguantan, el gancho no. Mejor arranque: tesoros (0,828), con gameplay + promesa y Atlas a los ~17-20 s.
+- Los puestos 14 y 13 (min 1:30-4:00) vuelven a ser los peores → ≤ 45 s, el error en la primera frase.
+- Tomas Atlas largas al principio: 8-9 pp/min dentro contra 1-2 alrededor → con ventana de clip real dentro y ninguna pegada a otra.
+- Comentarios dentro del punto, entre el min 5 y el 12: ×0,75; crítica con burla ×0,70; gracias en bloque ×1,50.
+- El cierre con resumen pierde (+7,7 en recompensas) → cierre directo a la promo.
 **17-dic-2026** (`canales/analisis/cronicas_tamriel/2026-12-17.md`; 5 videos, n pequeño):
 - Gancho 24-36 pp/min en 30 s; con Atlas en el segundo 0 (diálogos) 0,79 a 30 s; con 17 s de gameplay + promesa y el Atlas a los 17 s (tesoros) 0,834, el mejor → Atlas del gancho a los ~20 s.
 - El primer puesto (1:00-2:10) es de los 5 peores minutos en 4 de 5 → el más visual y corto, remate en ≤ 40 s, sin contexto ni instrucciones.
@@ -13,6 +19,12 @@
 - Aguantan los remates de una línea («Skyrim, en una frase»); echan las citas largas y las instrucciones repetidas («Cómo hacerlo bien:» ×20).
 - Tomas Atlas del principio de 8-10 s pegadas una tras otra pierden 2-3 pp/min más que su alrededor; a mitad de video el Atlas no hunde.
 - Brasil (pt-BR) es el país que más retiene (52,5 %); España 4 pp menos que México.
+
+## FÓRMULA VIGENTE — 24-dic-2026 (RGC §R45; ideas --actualizar y métricas del 24-dic, comentarios nuevos ≥ 14-dic)
+- 90 d: 399,5 mil vistas · 47,1 % visto · 8 240 subs. Contra la mediana de largos (2 647): NUNCA misiones ×17,1 · NUNCA cosas ×11,5 · PIERDES ×9,7 · builds ×8,6 · HACES MAL 18,9 mil. Búsquedas: «skyrim» 3 263 · «skyrim build(s)» 391.
+- Fuera: **KiwiKawate (español) «Subir Destrucción no te hace más fuerte en Skyrim» ×13,4 en ~3 días** (señal directa) · SmackerUnknown «Fighting Draugr WRONG» ×4,7 · Longbrow builds ×13,6 · KriK nivel 1337 ×5,6. Radar: ninguna noticia de TES → tema atemporal.
+- **Elegido (pedido de @UnUsuarioMas-97, 18-dic): 15 errores al subir de NIVEL** → `videos/tes_nivel_mal/`, vie 25-dic 12:04 CDMX. Polaridad MAL (nuestra) × la mecánica que hoy despega fuera (la habilidad no hace lo que crees). Ningún punto de haces_mal, builds, recompensas, pierdes ni exploits.
+- Fila: edades de personajes, seguidores que escalan contigo (pedido @haroldjimmy5817), hechizos, voces por raza.
 
 ## FÓRMULA VIGENTE — 18-dic-2026 (RGC §R45; misma fórmula del 17-dic + métricas 90 d del 18-dic + 11 comentarios nuevos; ideas del 16-dic, 2 días)
 - 90 d: 359,2 mil vistas · 46,8 % visto · +1 605 netos · 7 900 subs. Búsquedas: «skyrim» 2 823 · **«skyrim builds» 183 + «skyrim build» 101 = 284, la búsqueda con tema más grande del canal** (IA/Mantella ~720 es del video fuera de formato). Builds rotas 21,3 mil (3.º del canal) pero 40 % visto: el clic está, la retención no (puestos de ~85 s con mucha instrucción).

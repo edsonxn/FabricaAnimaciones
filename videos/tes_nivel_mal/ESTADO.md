@@ -47,6 +47,7 @@
 
 ## Cierre (regla del 12-oct-2026)
 - [x] Id enviado para la prueba A/B de miniatura (aviso de la sesión «Fabrica», 24-dic: aprobada por Edson): NO cambiar `salida/miniatura.jpg`; al quedar subido y programado, mandar el id a local_b2947d08-afcf-4b1d-ba83-3690803c8fb5 (ella arma la prueba en Studio). Si no llega al 25-dic 12:04, avisarle con la fecha nueva.
+- [x] Prueba A/B ARMADA (24-dic, 13:33, por Tlacuache): guardada en `lTF6lE1sUmU` y comprobada al recargar (marca «Prueba» y las tres miniaturas). Entran solo las NUEVAS, porque Edson dijo «usa las nuevas miniaturas»: `3_dragon.jpg` «NIVEL 100 / MISMO DAÑO» (principal), `2_cien_horas.jpg` «100 HORAS PARA NADA» y `1_gigante.jpg` «¿TE DEJAS PEGAR?» (en `miniatura_ing/atlas5/`). La vieja «LO HACES MAL» quedó fuera. No cambiar la miniatura principal mientras corre.
 - [x] subido y PROGRAMADO, miniaturas por idioma, anuncios activados + cuestionario, registrado (`canales/cronicas_tamriel.json`, BITACORA)
 - [ ] mid-roll marcado → `yt monetizado lTF6lE1sUmU` · [ ] pantalla final (2 videos + suscribirse + canal Radio Yermo)
 - Lecciones: (1) las tomas Atlas salen MUDAS: ponerles sus sonidos en `PISTAS` y medirlos contra la voz (`_nivel_fx.py`; mazazos y lumbre se comían al narrador). (2) Mirar la pose de las manos de los modelos con arma en grande: en 640 px los brazos cruzados del gigante se nos fueron a tres. (3) Mirar el último segundo de cada clip: la despedida traía otra toma pegada.

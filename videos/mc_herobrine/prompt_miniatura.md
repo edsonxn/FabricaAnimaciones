@@ -5,3 +5,5 @@ Ingredientes SUELTOS del juego en Flow (Nano Banana 3, 16:9, x2), en `miniatura_
 1. Herobrine asomado sobre la losa del bosque · «STILL / HERE?»
 2. El altar encendido · «DON'T / LIGHT IT»
 3. Ruta con X y la montaña alzada · «HE STOOD / HERE»
+
+**Prueba A/B en Studio (24-dic-2026, «Sí, ármalas»):** compiten la vigente (`salida/miniatura.jpg`), la 1 («STILL HERE?») y la 2 («DON'T LIGHT IT»). El video ya es público: la prueba corre desde hoy. Guardada y comprobada al recargar (marca «Prueba»). Pendiente: leer la ganadora y anotarla en `canales/formula/`.

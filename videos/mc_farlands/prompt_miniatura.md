@@ -5,3 +5,5 @@ Ingredientes SUELTOS del juego en Flow (Nano Banana 3, 16:9, x2), en `miniatura_
 1. El muro donde el mapa se rompe · «THE MAP / ENDS HERE»
 2. Portal del Nether, el atajo que truena el juego · «DEADLY / SHORTCUT»
 3. Steve y el lobo cruzando el mapa entero · «14 YEARS / WALKING»
+
+**Prueba A/B en Studio (24-dic-2026, «Sí, ármalas»):** compiten la vigente (`salida/miniatura.jpg`), la 3 («14 YEARS WALKING») y la 1 («THE MAP ENDS HERE»). El video ya es público: la prueba corre desde hoy. Guardada y comprobada al recargar (marca «Prueba»). Pendiente: leer la ganadora y anotarla en `canales/formula/`.

@@ -5,3 +5,5 @@ Ingredientes SUELTOS del juego en Flow (Nano Banana 3, 16:9, x2), en `miniatura_
 1. La colina alzada con el alfiler · «FOUND / IT!»
 2. Cientos de losas y una iluminada · «WHICH / ONE?»
 3. El cerdo enorme (lo único que no se pudo recrear) · «EXCEPT / THE PIG»
+
+**Prueba A/B en Studio (24-dic-2026, «Sí, ármalas»):** compiten la vigente (`salida/miniatura.jpg`), la 3 («EXCEPT THE PIG») y la 2 («WHICH ONE?»). Arranca al publicarse (vie 25-dic 8:00 CDMX). Guardada y comprobada al recargar (marca «Prueba»). Pendiente: leer la ganadora y anotarla en `canales/formula/`.

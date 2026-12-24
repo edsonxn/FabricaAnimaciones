@@ -11,6 +11,10 @@
 - 23-dic · Animaciones 2D nuevas: el Ajolote está editando `nucleo/mg_mc.py` (añade `rotulo`, `cifra`, `escala`, `corte` al final) → las mías van en un módulo aparte (`nucleo/mg_mc_semillas.py`) y se pasan a mg_mc.py tras su entrega; nada parecido a sus piezas (tarjetas, letreros, transiciones) hasta entonces.
 - Atlas (Gavilán): terreno REAL de la semilla en T1, T2, T4-T9, T12 (mitad de 2011) y T14 (colina), con generador propio de Beta (`atlas/betagen.py`, cuadrado contra pack.png). RECREADOS a mano por no estar replicado su generador: prado de Herobrine (T3, T11), escena de Skull on Fire (T3, T10), montañas 1.18 (T12), cueva de hielo 26.4 (T13), Trial Chamber (T15) y sabana de Bedrock (T14).
 - El icono de T1 sale en gris porque así es el archivo real del juego; el color llega cuando detrás brota la colina.
+- 23-dic · Clip 074 = Minecraft Story Mode (la voz lo nombra, §R69): aceptado. Clip 075 = 3 s del tráiler oficial «Deep Freeze» (Mojang, sin rótulos ajenos): aceptado.
+- 23-dic · Clip 035: YouTube bloqueó la descarga («not a bot»), así que se armó con el tramo limpio del menú de Beta 1.8 Pre-release (5,0-9,6 s del clip CrazyCauly bZuaivvgi3Q) a media velocidad; el panorama gira despacio y no se nota.
+- 23-dic · Doblaje ES: `idioma_voz` marcó 3 frases y las 3 son falsas alarmas a propósito: «The Wild Update» y «Leave blank for a random seed» son semillas literales en inglés (el punto del video) y «¡Un récord!» es español (p 0,78). La pista salió igual (memoria: falsas alarmas comprobadas no se le piden oír).
+- 23-dic · Fecha: vie 25-dic 14:00 UTC (8:00 CDMX), ciclo de 3 días tras Far Lands (21-dic).
 
 ## Animaciones nuevas (R48, ≥ 3; en `nucleo/mg_mc_semillas.py`, se fusionan a mg_mc.py tras la entrega del Ajolote)
 1. `busqueda`: barra de BOINC en bloques de esmeralda que recorre 2^48 semillas (revisadas + voluntarios); ALARMA «FOUND IN THE LAST 5%» + la semilla en oro.
@@ -24,6 +28,7 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 - Retomar: «continúa el video mc_pack_seed».
 
 ## En curso (checkpoint)
+- ✔ 23-dic 19:20 · MASTER cerrado (740 s, 1,3 GB; 069 = Pale Garden de noche con Creaking, rehecho con `video --rehacer 588-595` + `final`) y SUBIDO: iIP1NYv44HU.
 - ◐ 23-dic noche · MASTER en cadena (turno): ambiente → sfx → fx --sin-montaje → mezcla → video_paralelo → final → verificar → `doblaje_es/mezclar.py` (log `_master.log`). Las 15 tomas Atlas están (385 s = 52 %). Tras el chequeo se rehicieron 033/035/050/064/072/073 (canales vetados, subtítulos ajenos, mapa de terror, tarjeta de texto) y se recortan 033/035/064 al 5 % para quitar marcas de agua. Promesas: revisor aparte 35/37 → 064 y 069 arreglados/pendientes. **PENDIENTE: scene-069 (588,7-594,2 visibles) sigue con un menú de crafteo de noche y no con el Pale Garden**: YouTube deja bajar ~1 clip por hora. Tras el MASTER: `bajar 69 --rehacer --url https://www.youtube.com/watch?v=4fNB75oAo1g --desde 1452` → mirar 3 cuadros → `fab.py mc_pack_seed video --rehacer 588-595` en turno → `verificar`.
 - ✔ 23-dic · CLIPS 86/86 revisados en 4 rondas (§R71). Vetados: los canales que EXPLICAN la cacería (SalC1/Minecraft@Home, AntVenom, TheAetherGamer, FixLab, Pawin Vechanon «I am Wynn», toBlue49…), más palabras como found/how the. Los clips que quedan bajo una toma Atlas no se rehicieron (no se ven). Los últimos, 079 y 086, salen del longplay de Beta PIAwjXmo0yM (se bajaron tras el bloqueo «not a bot»).
 - ◐ 23-dic · DOBLAJE ES listo en `doblaje_es/`: 93 frases traducidas a la medida del hueco inglés, voz Alex en español (cuenta 4, 2 248 créditos), 2 acortadas (cuadro_2, vacia_0), 28 con atempo ≤ 1,12, 0 sin caber. FALTA la mezcla, que necesita `audio/fx.wav` del MASTER: tras `fx`, copiar `../audio/fx.wav` y `../audio/musica.wav` a `doblaje_es/audio/` y, en UN turno: `-m mezcla` en `doblaje_es/` (PYTHONPATH=nucleo), luego la comprobación de idioma de `mc_pack_seed/doblaje_es` y ffmpeg a `salida/pack_seed_audio_es.m4a` (AAC 100k), como en `mc_farlands/doblaje_es/mezcla.log`.
@@ -48,5 +53,7 @@ Prueba: `previews/mg_semillas_prueba.jpg` ✔ (se lee sobre fondo verde).
 - 23-dic: métricas 90 d + API, fórmula vigente, `fab.py nuevo mc_pack_seed --yt`.
 
 ## Falta
-- [ ] revisar las hojas de clips (§R71) y de FX · promesas.md
-- [ ] (tras el Ajolote) tomas con Gavilán · fx · chequeo · MASTER · verificar · subir y programar · doblaje ES · Studio (clic del usuario)
+- [x] clips (§R71), FX, promesas (revisor aparte 35/37 → arreglados), 15 tomas Atlas, chequeo, MASTER, verificar
+- [x] SUBIDO y PROGRAMADO: https://youtu.be/iIP1NYv44HU (privado → público vie 25-dic 14:00 UTC); título/descr. ES + srt + miniatura EN
+- [ ] Studio: pantalla final + tarjeta a Far Lands (v6Upu2sHauc); el video seguía procesándose a las 19:30
+- [ ] DEL USUARIO (su clic): miniatura ES (`salida/miniatura_es.jpg`) en Studio > Idiomas → luego `fab.py yt miniatura_idioma iIP1NYv44HU`; pista de audio ES (`salida/pack_seed_audio_es.m4a`, 740 s, -14 LUFS) en Studio > Idiomas > español > Doblaje

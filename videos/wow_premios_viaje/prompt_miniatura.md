@@ -31,3 +31,6 @@ Cinco, en `miniatura_ing/atlas5/` (`hoja_5_pruebas.jpg`; ingredientes en `sube/`
 Frase que da el efecto: «the parchment map lies flat like a tabletop atlas and fills the background; a thick slab of terrain has RISEN out of the map, with a visible
 rocky cliff edge and a golden glow around its base». Un mapa completo como ingrediente + UN objeto 3D enorme encima. Con 3-4 ingredientes bastó.
 Ojo: la lista de ingredientes de Flow se reordena al terminar cada imagen; mirar las miniaturas del cuadro antes de generar.
+
+### Prueba A/B armada (24-dic): 1 «¿DÓNDE ESTÁN?», 2 «¡TIENE HAMBRE!» y 3 «¿DÓNDE CAYÓ?»
+Archivos `miniatura_ing/atlas5/ab_1_mapa.jpg`, `ab_2_bahia.jpg`, `ab_3_zepelin.jpg`. Guardada en Studio en Hdn0w6qBLNo; arranca cuando el video salga (sáb 26-dic 9:00): comprobar ese día y leer el ganador. Los otros 5 idiomas siguen con «Sírvele la cena».

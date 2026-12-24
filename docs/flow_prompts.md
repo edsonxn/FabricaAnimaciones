@@ -83,4 +83,9 @@ Photorealistic, natural phone-video look. Do not add subtitles, captions, on-scr
 Gancho en `window.fetch` que guarda las URL `flow-content.google/video/<id>?…` + `HTMLAnchorElement.prototype.click` anulado →
 el botón de descarga del recurso dispara la URL → `fetch(url)` en la página y POST a un receptor local (ej.
 `videos/campana_dc_superdaniel/recibe.py`, puerto 18792 con `Access-Control-Allow-Private-Network`). El 8792 dio WinError 10013.
+**Imágenes (21-dic-2026):** en Claude in Chrome, abrir el proyecto y por cada `img` hacer `fetch(img.src.replace(/=s\d+.*$/,'=s0'))` = el original 1K, y POST a
+`recibe.py`. El navegador integrado bloquea el POST a 127.0.0.1 (ERR_BLOCKED_BY_CLIENT) y `curl` sin sesión da 302: ir directo a Chrome.
 **Subir ingredientes sin ventana (22-dic-2026, Claude in Chrome):** interceptar `HTMLInputElement.prototype.click` para que el `<input type=file>` quede visible en la página y subirlo con `file_upload`; conserva el nombre del archivo, así que se cita con `@nombre` (clic en la opción + «Añadir a petición»).
+
+## Bajar varias de Flow sin abrir cada una (24-dic)
+En la cuadrícula cada imagen trae su botón `aria-label="Descargar"`: con el gancho de `fetch`/enlace puesto, pulsarlo por JS deja la URL firmada `flow-content.google/image/<id>` sin abrir la ventana de guardar; se recorre la lista con `scrollTop` y se baja todo con `curl`. Los ingredientes se escogen con el buscador de la lista «+» (nombre exacto) y se pueden encadenar pedidos sin esperar a que termine el anterior.

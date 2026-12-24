@@ -18,3 +18,5 @@ Ingredientes SUELTOS del juego en Flow (Nano Banana 3, 16:9, x2), en `miniatura_
 4. Cría carmesí sobre losa · «¿VALE / 11 DE ORO?» (precio de noviembre)
 5. Tauren pescando en el oasis de Los Baldíos · «¿ORO / SENTADO?» (unos dos por hora)
 Logo pegado después (arriba a la derecha en 1 y 2, abajo a la izquierda en 3-5).
+
+**Prueba A/B PENDIENTE (aprobada por Edson el 24-dic-2026: «Sí, las dos»):** compiten la vigente (`salida/miniatura.jpg`) y, de `miniatura_ing/atlas5/`, la 3 (`3_ruta_cofre.jpg`) y la 1 (`1_nivel1.jpg`). El video aún no está subido: se arma en Studio (Experimentos → Prueba A/B → Solo miniatura) en cuanto exista en privado; la arma la sesión principal de Tlacuache, con los «permitir» de Edson.

@@ -557,7 +557,7 @@
       "ru"
     ],
     "titulo": "Las 15 ARMAS de Fallout que NUNCA debiste tener",
-    "fecha": "2026-12-23T18:06:00Z"
+    "fecha": "2026-12-23T18:06:25Z"
   },
   "PJmF-BkXkZE": {
     "video": "er_rennala_atrocidades",
@@ -578,7 +578,7 @@
     },
     "pendientes": [],
     "titulo": "5 atrocidades de RENNALA que ignoraste al renacer",
-    "fecha": "2026-12-23T18:00:00Z"
+    "fecha": "2026-12-23T18:00:35Z"
   },
   "mo30gpfOMR8": {
     "video": "zelda_pelicula",
@@ -605,19 +605,19 @@
     "video": "starship_vuelo16_captura",
     "canal": "t_menos_cero",
     "hechas": {
-      "en": "2026-12-22"
+      "en": "2026-12-23",
+      "en-US": "2026-12-23"
     },
     "archivos": {
       "en": "miniatura/miniatura_en.jpg"
     },
     "pendientes": [
       "ar",
-      "en-US",
       "id",
       "pt-BR"
     ],
     "titulo": "Starship vuelo 16: qué pasó con la DOBLE captura",
-    "fecha": "2026-12-23T19:00:00Z"
+    "fecha": "2026-12-23T19:00:23Z"
   },
   "Hdn0w6qBLNo": {
     "video": "wow_premios_viaje",
@@ -649,7 +649,28 @@
     "archivos": {
       "es": "miniatura/miniatura_es.jpg"
     },
-    "pendientes": [],
+    "pendientes": [
+      "ar",
+      "bn",
+      "de-DE",
+      "es-US",
+      "fr-FR",
+      "hi",
+      "id",
+      "it",
+      "iw",
+      "ja",
+      "ko",
+      "ml",
+      "nl-NL",
+      "pa",
+      "pl",
+      "pt-BR",
+      "ru",
+      "ta",
+      "te",
+      "uk"
+    ],
     "titulo": "Philly Special in 3D: Why It FOOLED New England",
     "fecha": "2026-12-24T15:00:00Z"
   },
@@ -677,12 +698,20 @@
   "jsT6GQMPlB0": {
     "video": "cod_easter_eggs",
     "canal": "cronicas_cod",
-    "hechas": {},
+    "hechas": {
+      "en": "2026-12-23",
+      "en-US": "2026-12-23"
+    },
     "archivos": {
       "en": "miniatura/miniatura_en.jpg"
     },
     "pendientes": [
-      "en"
-    ]
+      "ar",
+      "id",
+      "pt-BR",
+      "ru"
+    ],
+    "titulo": "Los 20 EASTER EGGS más difíciles de los Zombies de CoD",
+    "fecha": "2026-12-24T19:02:00Z"
   }
 }

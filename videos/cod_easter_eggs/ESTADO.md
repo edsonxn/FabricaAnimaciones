@@ -38,7 +38,8 @@
 
 ## En curso
 - ✔ 23-dic 14:50: SUBIDO y PROGRAMADO https://youtu.be/jsT6GQMPlB0 (private → público jue 24-dic 13:02 CDMX = 2026-12-24T19:02:00Z). MASTER `salida/Los_20_EASTER_EGGS_mas_dificiles_de_los_Zombies_de_CoD_MASTER.mp4` (16:26, 1.15 GB) + .srt; `verificar` OK (avisos revisados, ver Decisiones). Título/descr. EN aplicados; miniatura ES puesta.
-- Pendiente: miniatura EN en Studio (https://studio.youtube.com/video/jsT6GQMPlB0/translations → `python fab.py yt miniatura_idioma jsT6GQMPlB0`; anotada en `canales/miniaturas_idioma.json`) · al salir público (24-dic 13:02) comentario fijado con la meta de suscripción (998/1000) · medir a 7 días contra CAMBIOS y SIN RESOLVER.
+- ✔ 23-dic: miniatura EN puesta y comprobada en Studio (en y en-US); faltan pt-BR, id, ru y ar (hacerlas en Flow)
+- Pendiente: · al salir público (24-dic 13:02) comentario fijado con la meta de suscripción (998/1000) · medir a 7 días contra CAMBIOS y SIN RESOLVER.
 
 ## Falta
 - [x] investigación · [x] guion (2 318 palabras) · [◐] voz · [ ] beats/clips · [x] Atlas (gancho: T1 7.0 s + T2 14.0 s entregadas 23-dic 08:48, Gavilán) · [◐] MG/pegatinas (≥ 3 nuevas; efectos.py escrito) · [ ] sonido/mezcla · [ ] render · [ ] verificar + citas Whisper · [x] miniatura Flow ES + EN · [ ] subida + comentario fijado

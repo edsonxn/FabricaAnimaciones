@@ -20,3 +20,14 @@ texto arriba a la izquierda: rojo «¡Negolash tiene hambre!», amarillo «SÍRV
 - Idiomas: Editar «Change ONLY the text» encadenado en la misma imagen (en, pt, id, ru, ar); ru y ar dicen «el gigante tiene hambre» porque no se
   encontró el nombre oficial de Negolash en esos idiomas.
 - Logo real: `python -X utf8 miniatura_ing/logo.py <flow> <salida>` (arriba a la derecha). La v1 está en `miniatura_ing/_v1_ia/`.
+
+## Pruebas «Atlas 3D a la vista» (24-dic-2026, pedidas por Edson: «que se vea el atlas 3d y mapas y objetos»)
+Cinco, en `miniatura_ing/atlas5/` (`hoja_5_pruebas.jpg`; ingredientes en `sube/`, originales de Flow en `flow/`). Aún NO puestas en YouTube.
+1. Mapamundi (toma G) + bolsa roja + bolsa morada + gigante · «¿DÓNDE ESTÁN?»
+2. Bahía del Botín (P5A) alzada del mapa en losa con acantilado y brillo + gigante en el agua · «¡TIENE HAMBRE!»
+3. Zepelín sobre el mapa nevado (P2B) + bolsa roja cayendo · «¿DÓNDE CAYÓ?»
+4. Barco y ruta (P10B) + mapamundi, el mar se vuelve 3D · «¿VALE EL VIAJE?»
+5. Meseta de Mulgore (P9A) rompiendo el pergamino + bolsa morada + arañas · «¡SUBE POR ELLA!»
+Frase que da el efecto: «the parchment map lies flat like a tabletop atlas and fills the background; a thick slab of terrain has RISEN out of the map, with a visible
+rocky cliff edge and a golden glow around its base». Un mapa completo como ingrediente + UN objeto 3D enorme encima. Con 3-4 ingredientes bastó.
+Ojo: la lista de ingredientes de Flow se reordena al terminar cada imagen; mirar las miniaturas del cuadro antes de generar.

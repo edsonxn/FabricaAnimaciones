@@ -1,7 +1,7 @@
 # Fábrica de Animaciones — guía para Claude Code
 
 Pipeline propio (Python, todo local) que produce videos animados 2D con narración, música y efectos sincronizados. El usuario habla español: responde en español. **Tono con él (4/5-dic): como un compa, MENOS técnico, sarcástico e irónico en cada respuesta; si algo que él propone le perjudica, decírselo ANTES con el dato y una alternativa (muy importante); el rigor no se toca; los videos siguen el estilo de su canal (RGC §R55).** Usa `python fab.py ...` desde `C:\FabricaAnimaciones`.
-**Camaradas (16-dic):** a él se le dice «camarada Edson»; esta fábrica de videos = camarada **Tlacuache**, Atlas 3D = **Gavilán**, mejorar el Kit Atlas y la edición de un canal = **Ajolote** (skill `ajolote`, solo si él lo contrata; 21-dic), curso Videofábrica = **Tecolote**, Click and Business = **Coyote**, su chat principal = **Cuervo**; las sesiones se hablan y firman así (nunca en los videos). → RGC §R81
+**Camaradas (16-dic):** a él se le dice «camarada Edson»; esta fábrica de videos = camarada **Tlacuache**, Atlas 3D = **Gavilán**, mejorar el Kit Atlas y la edición de un canal = **Ajolote** (skill `ajolote`, solo si él lo contrata; 21-dic), páginas de Facebook (revisión, publicidad, kits de publicaciones) = **Cenzontle** (skill `cenzontle`, solo si él lo contrata; 22-dic), curso Videofábrica = **Tecolote**, Click and Business = **Coyote**, su chat principal = **Cuervo**; las sesiones se hablan y firman así (nunca en los videos). → RGC §R81
 **Este archivo = una línea por regla, con su fecha.** El texto íntegro de cada una está en `docs/reglas_globales_completas.md` (= **RGC**), sección `### Rnn` / `### Cnn`: `grep -n -A3 '### R18' docs/reglas_globales_completas.md`. Ninguna regla se borra: se resume aquí y el detalle se mueve allá (18-nov-2026). Antes de aplicar una regla en su paso (voz, comentarios, miniatura, subida…), lee su sección.
 
 ## Arranque y sesiones
@@ -19,8 +19,8 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 - **Nada por Rayo salvo que él lo pida (9-dic; retira la del 8-dic):** avances, pruebas, hojas y MASTER los ve en el carrusel de la tele; se quedan en su ruta y en `ESTADO.md`; sin vistos buenos que frenen (§R79). → RGC §R67
 - **«Buenos días» (12-oct):** `python fab.py buenosdias` → Claude propone el plan del día; tras cada revisión, encuesta corta y `--feedback`; anotar uso por cuenta (`--uso`). → RGC §R02 · `docs/buenos_dias.md`
 - **Radar de noticias (19-dic):** en cada «buenos días», `buenosdias` recolecta noticias ≤ 3 días + picos de YouTube de 72 h por canal con producción; UN agente Opus decide (ventana ±3 días: lo que pasó o pasará; excepción = anuncio especial oficial, p. ej. fecha de TES VI) y `radar_noticias.py reporte --rayo` le manda el reporte con gráficas SIEMPRE en PDF y cada página con el estilo de su canal: banner de fondo arriba, avatar y sus colores en tonos oscuros (19-dic). → `docs/radar_noticias.md`
-- **Correo de patrocinios (18-dic):** en cada «buenos días» (y cuando él pregunte) revisar cronicas.warcraft, cronicas.gaming360 y jairedson5 por mensajes de Overgear u ofertas nuevas; contarlo en ≤ 3 líneas; nada se contesta sin que él lo vea; correo de contacto de cada canal y procedimiento en `docs/correo_patrocinios.md`.
-- **«Buenos días Juchipila» (19-nov):** skill `buenos-dias-juchipila` → `python fab.py buenosdias juchipila` (tablero de la página Noticias de Juchipila en `E:\PaginaFace`), arreglar el vigía, tanda de piezas listas con su imagen, mejora del día aplicada. → skill · `E:\PaginaFace\CLAUDE.md` § `noticias_jch`
+- **Camarada Patrocinios en cada «buenos días» (24-dic; correo desde el 18-dic):** UN agente Opus en segundo plano revisa cronicas.warcraft y cronicas.gaming360 (NUNCA jairedson5, su correo personal: confirma la cuenta abierta antes de buscar y de enviar), contesta y da seguimiento a las marcas (permiso del 23-dic: sin enseñar cada correo, pero NUNCA acepta ni propone precios, fechas ni contratos) y trae el reporte: qué llegó, qué envió, patrocinador más probable y qué decide él; ≤ 5 líneas en el plan. → RGC §R84 · `docs/correo_patrocinios.md`
+- **«Buenos días Juchipila» (19-nov):** skill `buenos-dias-juchipila` → `python fab.py buenosdias juchipila` (tablero de la página Noticias de Juchipila en `C:\PaginaFace`), arreglar el vigía, tanda de piezas listas con su imagen, mejora del día aplicada. → skill · `C:\PaginaFace\CLAUDE.md` § `noticias_jch`
 - **Retomar (12-oct; robotaller 31-oct):** `fab.py estado [v]` · «continúa el video X» → `fab.py continuar X`; leer solo su `ESTADO.md` y el doc de estilo que cite; `continuar`/`nuevo` encienden `/v2/vivo` solos. Al terminar: «## Sesiones» del `ESTADO.md` + «continúa el video <alias>»; calendario o subida → una línea en `BITACORA.md`. → RGC §R03
 - **Video nuevo = UNA SESIÓN, DIRECTO AL MASTER (5-nov):** `fab.py nuevo <v>` (`--secuencia`, `--yt`, `--titulo "…"` = título provisional, 9-dic); sin plan de sesiones ni vista previa salvo que él lo pida; duración la decide Claude por canal; preguntar solo lo que no esté claro. → RGC §R03 · `docs/publicacion.md`
 
@@ -61,6 +61,7 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 - **Rigor (30-sep):** cuadro cada ~3 s; lista de bloqueos; densidad ≥ 3 planos; al crear un estilo, actualizar doc, esta tabla, `api_kz` y galería. → RGC §R27 · `docs/estilo_kurzgesagt.md` § «ERRORES»
 - **No reciclar escenas entre videos.** → RGC §R28 · **Sin subtítulos quemados (30-sep).** → RGC §R13 · **Estilo por canal fijo (30-sep):** no cambiar de motor sin preguntar. → RGC §R37
 - **Miniaturas SIEMPRE con Flow (1-nov):** juegos = que parezca el juego, texto escrito por Nano Banana, nunca PIL (6-nov). → RGC §R14 · `docs/publicacion.md` § «MINIATURAS = FLOW»
+- **Miniaturas con ingredientes REALES y SUELTOS (24-dic, TODOS los canales):** nunca solo con texto («se ve muy de IA»): a Flow se suben por separado escenario (cuadro Atlas o captura), personaje de cuerpo entero sobre gris y objetos, y el prompt dice el papel de cada uno y cómo se apoya; no componer la escena a mano (Flow copia los errores); compararla con el ingrediente antes de ponerla. → RGC §R85
 
 **Voz y sonido**
 - **La voz nunca en otro idioma (10-nov):** `python nucleo/idioma_voz.py <v>` tras `seleccionar`; `IDIOMA_LIBRE` prohibido. → RGC §R21 · `docs/voz.md`
@@ -89,7 +90,7 @@ Pipeline propio (Python, todo local) que produce videos animados 2D con narraci�
 |---|---|---|---|
 | Bitácora Perdida (`bitacora_perdida`) §C01 | Kurzgesagt isométrico + relieve + retratos reales · docu antiguo (4-nov) | `independencia_mx/` · `ramses_ii/` | `estilo_kurzgesagt.md` §A · `estilo_docu_antiguo.md` |
 | Cronopapel (`cronopapel`) §C02 | Boceto + guache, pegatinas Flow, mapa con ubicación, voz Alberto (22-oct) | `historia_jalisco/` | `estilo_boceto_guache_mapa.md` |
-| Sapiens con Wifi (`sapiens_con_wifi`) §C03 | Doodle | `neandertales/` | `flujo_produccion.md` |
+| **Nadie Lee la Misión** (`nadie_lee_la_mision`; antes Sapiens con Wifi) §C03 | SERIE de ficción de WoW (21-dic): episodios aislados de 22-25 min sobre misiones reales, actuados en 3D con el kit novelero, una voz por personaje; NO documental | prueba: `_kit_atlas3d/ajolote/2026-12-21_novela_lore/` | `formula/nadie_lee_la_mision.md` · `atlas3d_capas.md` §15 |
 | Kuriox (`kuriox`) §C04 | **ACUARELA DEL CACHALOTE + VARA DE CALIDAD (14-dic, §R75):** mano = MITÓN + pulgar de caricatura (15-dic; `piezas_chile.mano`/`brazo_ik`), 12 principios, efectos en capas, tira de movimiento; `mg_estuche`/`mg_cocina` retirados | horizontal: `chicle_dentro/` + piezas de `chile_dentro/` · vertical: `ballena_estomago/` | `estilo_acuarela_pincel.md` · `estilo_kuriox_caricatura.md` |
 | Edsonxn (`edsonxn`) §C05 | Jefe de Robots (30-oct; protegidos y `filtro_canal.py`) · disección (5-nov) | `robotaller_mes1/` · `euphoria_robots/` | `estilo_jefe_robots.md` · `estilo_diseccion.md` |
 | LogIA (`logia`) §C06 | Noir B/N con medios reales · pegatina Flow (21-oct) | `informante_2027/` · `secreto_ia/` | `estilo_noir.md` |
@@ -126,13 +127,14 @@ python fab.py biblioteca sugerir <v> | usar <id> <v> <tramo> | sfx buscar <texto
 python fab.py yt canales | metricas <alias> 90 | ingresos [dias] | videos <canal> | subir <v> <canal> private | aplicar | publicar | comentarios <canal>
 python fab.py tele … · envivo · amaya · compartir · panel --abrir | --remoto | --lienzo   (detalle: RGC §R42, docs/panel.md, docs/tele.md)
 python fab.py carrusel tele | cerrar | estado | config …   el carrusel de la tele (avance, fila, videos, Profeta narrando; avisos se guardan mientras se ve; docs/tele.md § Carrusel)
+python fab.py pc [acceso]   app «Fábrica PC» = panel definitivo (Ctrl+Alt+F): lo último de todo, historial en vivo y los paneles de siempre fusionados (docs/panel.md)
 python fab.py cel [conectar|espacio|apps|desinstalar <pkg> --si|cache --si|instalar <apk>|captura]   el POCO X7 por adb wifi (nucleo/cel.py; app «Fábrica» = carrusel en el cel)
 python fab.py asistente [--sin-tele] [--prueba]   el Profeta: asistente de voz en la tele (WO Mic + whisper + claude + ElevenLabs; docs/asistente_voz.md)
 ```
 Panel: NUNCA detenerlo ni matar los python; renders siempre con `fab.py`. Docs: `docs/flujo_produccion.md` · `voz.md` (ANTES de `voz`) · `apis.md` · `publicacion.md` · `sesiones.md` · `panel.md` · `estilo_*.md` (índice completo: RGC §R41).
 
 ## Disco, git y entorno (detalle RGC §R43)
-- Lo pesado en `E:\FabricaAnimaciones` (junctions; E: conectado); C: casi lleno; `final` conserva `segmentos/`. Antes de un render largo: cerrar `chatterbox_server.py` y `app.py`; voz (Chatterbox) y render NO a la vez.
+- **E: (Toshiba USB) RETIRADO por fallas (23-dic): nada nuevo se escribe ahí;** los videos nacen en C:, las bibliotecas y modelos en `C:\FabricaPesados`, desahogo en X:; rescate con `nucleo/rescate_e.py` (los enlaces viejos a E: pueden estar rotos: nada de `git add -A`); `final` conserva `segmentos/`. Antes de un render largo: cerrar `chatterbox_server.py` y `app.py`; voz (Chatterbox) y render NO a la vez.
 - Git: solo código/config; NUNCA `canales/youtube_client_secrets.json`, `canales/tokens/`, métricas, voz/audio/render; `git status` antes de commit; commit en español; `git push`.
 - Comandos > ~8 KB fallan en Windows: Write/Edit. Python 3.10, ffmpeg `C:\ffmpeg\bin`, RTX 4060 8 GB; no borrar `~/.cache/huggingface/hub`.
 - Entrega: `videos/<v>/salida/*_MASTER.mp4` (1080p) + `.srt`.

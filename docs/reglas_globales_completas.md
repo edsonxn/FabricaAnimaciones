@@ -172,7 +172,7 @@ Origen: «La Independencia de México, completa» se subió con mapas que eran m
 | **LogIA** (`logia`) | **Noir**: cine negro en tinta y aguada, SOLO B/N, claroscuro, lluvia, persianas; dibujo cuadro a cuadro + video real de Pexels entintado (`clip_noir`); detective narrador; voz ElevenLabs con corchetes de actuación (`eleven_v4`), opción de más voces para personajes (`VOZ_POR_FRASE`) y SFX de ElevenLabs para el drama. **REGLA (el usuario, 8-oct-2026): MEDIOS REALES** — cada persona pública que el guion nombre sale con su FOTO REAL (`python nucleo/imagenes_web.py persona "<Nombre>" 3 --dir imagenes --descargar` → ficha `nucleo/noir_real.retrato_noir`) y el video real (Pexels/Pixabay y **yt-dlp** `videos_stock.py ytbuscar/ytbajar`) entra donde ayude, SIEMPRE en B/N de tinta (`clip_real`/`clip_noir`), con créditos (`imagenes_web.py creditos`); solo figuras públicas con hechos documentados (particulares e hipótesis = dibujados), clips de YouTube ≤ 8 s con crédito en pantalla y aviso de derechos al usuario | **`videos/informante_2027/`** (10 min, 20 escenas; kit `kit27.py` + `mundos27.py` + `comite.py`) y `videos/ia_noir/` (kit `nucleo/noir*.py`, `sfx_noir.py`, `tts_eleven.py`) | `docs/estilo_noir.md` |
 | **Plastitube** (alias `pieza_oculta`; antes «La Pieza Oculta») | **Secuencia Flow**: plastilina/claymation hecha con clips e imágenes de Google Flow (1–2 min de video al inicio, luego imagen por beat); motor `secuencia`, NO se dibuja por código; inventos y sus inventores; voz Dan | mismo sistema que Wild Next Door: copiar `videos/bichos_invierno/` (clips de Flow al inicio + imágenes) o `videos/aranas_otono/` (todo imagen); primer video propio (prueba, todo imagen): `videos/teflon_sarten/` en la Fábrica (antes: proyecto `Documents\Platitube`, jubilado) | `docs/estilo_secuencia_flow.md` (preguntar duración, minutos de video y clip antes de empezar); efectos y SFX opcionales: `docs/estilo_secuencia_fx.md` § «Ideas para Plastitube y Wild Next Door» |
 | **Wild Next Door** (`wild_next_door`) | **EN INGLÉS.** Secuencia Flow en **dibujo animado** (tinta + color plano, fondo claro; no plastilina), voz Chatterbox **EnglishComic**, música Lyria; bichos de casa con giro «no lo mates». **Formato ganador: «Never Kill a X»** (ciempiés: 440 vistas en 2,5 días vs 2-3 de los demás) | **`videos/arana_techo/`** (guion plantilla con `clips_s`), `ciempies_casa/` (prompts), `bichos_invierno/` (clips) | **`docs/manual_wild_next_door.md` (LEER PRIMERO: paso a paso, qué funciona y errores)** |
-**Reels de la página de Facebook «Que pasa en Juchipila» (8-oct-2026):** no son de ningún canal de YouTube y el camino ya está decidido: secuencia con efectos en VERTICAL (`FORMATO = "vertical"` en guion.py, `docs/estilo_secuencia_flow.md` § «Formato vertical»). Videos `jch_<tema>`; receta completa y publicación en `E:\PaginaFace\CLAUDE.md` § «hazme un reel». No se suben a YouTube.
+**Reels de la página de Facebook «Que pasa en Juchipila» (8-oct-2026):** no son de ningún canal de YouTube y el camino ya está decidido: secuencia con efectos en VERTICAL (`FORMATO = "vertical"` en guion.py, `docs/estilo_secuencia_flow.md` § «Formato vertical»). Videos `jch_<tema>`; receta completa y publicación en `C:\PaginaFace\CLAUDE.md` § «hazme un reel». No se suben a YouTube.
 
 **VIDEO SIN CANAL (regla del usuario, 7-oct-2026): si pide un video y no es para ningún canal, PREGUNTAR antes de empezar** (AskUserQuestion) cuál de los dos caminos quiere, salvo que ya lo haya dicho en el pedido:
 1. **Secuencia con efectos** (tipo Flow): imágenes/clips de Google Flow, una por frase, con cámara dirigida, golpes, rótulos de énfasis y SFX/camas de ElevenLabs anclados a las palabras. Motor `secuencia` + `efectos.py` (`nucleo/secuencia_fx.py`). Doc: **`docs/estilo_secuencia_fx.md`**. Ejemplos: `docs/ejemplos/un_segundo/` (el corto que originó el estilo) y **`videos/guason_fumado/`** (audio externo + estilo «animación fumada / sin presupuesto»). También acepta un audio ya grabado (`AUDIO_EXTERNO` en guion.py).
@@ -403,7 +403,16 @@ Al «buenos días»: `python fab.py buenosdias` y propones el plan del día (can
 |---|---|---|---|
 | Cronopapel (`cronopapel`) | Boceto + guache, mapa con relieve ETOPO1; MUCHOS elementos (un dibujo por frase, nada de mapa solo > 1,5 s). **Voz ElevenLabs «Alberto Rodríguez» `l1zE9xgNpUTaQCZzpNJa` desde el 22-oct-2026** (antes Dan). **Desde el 22-oct-2026 los dibujos son PEGATINAS DE FLOW con los dibujos del kit como ingrediente (el usuario: «haz así los próximos»)**. **Desde el 22-oct-2026: link de Google Maps de cada lugar en la descripción, decirlo en el video y ≥ 3 fotos reales/min.** **Mapa con UBICACIÓN (22-oct-2026, elegido por el usuario): apertura con México entero → zoom al estado con fronteras a lápiz, vecinos, minimapa y cartela; mapa de región con estados cuando cruza varios (`UBICACION` en guion.py + `R.ubic`, `nucleo/crono_ubicacion.py`).** Short vertical: `primer_foton/` | `videos/historia_jalisco/` (mapa: `historia_egipto/`) | `docs/estilo_boceto_guache_mapa.md` § «Dibujos en Flow» |
 
-### C03 · Canal Sapiens con Wifi
+### C03 · Canal Nadie Lee la Misión (antes Sapiens con Wifi)
+
+**21-dic-2026 (el usuario: «vamos a hacer historias de misiones famosas y no tan famosas del WoW, misiones reales… como viendo un capítulo de cualquier serie actual… no va a ser un documental… cada personaje tiene su voz, hay personalidades»; «capítulos de 22 a 25 minutos… aislados, así como lo hace Black Mirror»; «hay que cambiarle todo… tú escoges el nombre, el estilo visual, el banner, todo»):**
+| Canal (alias) | Estilo | Copiar de | Doc |
+|---|---|---|---|
+| **Nadie Lee la Misión** (`nadie_lee_la_mision`, @NadieLeeLaMision, UCkXoSaafirz7BvxD914kXkA; arte en `canales/arte/nadie_lee_la_mision/`) | Serie de ficción en español: misiones REALES actuadas en 3D (`capas_novela.js`, `novela.py`); noche azul, luz de vela y oro; signo de exclamación-vela | `videos/_kit_atlas3d/ajolote/2026-12-21_novela_lore/` | `canales/formula/nadie_lee_la_mision.md` · `docs/formato_novela_ia.md` |
+- Lanzamiento (el usuario): primeros actos de prueba → episodio 1 completo → tráiler con sus escenas → anuncio en un video de Crónicas de Warcraft con buenas vistas.
+- Los 6 videos de Sapiens quedaron PRIVADOS (no borrados); su config en `canales/respaldos/sapiens_con_wifi_hasta_2026-12-21.json`.
+
+**Antes (hasta el 21-dic-2026), Sapiens con Wifi:**
 
 | Canal (alias) | Estilo | Copiar de | Doc |
 |---|---|---|---|
@@ -528,7 +537,7 @@ Al «buenos días»: `python fab.py buenosdias` y propones el plan del día (can
 
 ### R38 · Reels de Facebook «Que pasa en Juchipila»
 
-Reels de Facebook «Que pasa en Juchipila»: secuencia con efectos VERTICAL (`jch_<tema>`), receta en `E:\PaginaFace\CLAUDE.md` § «hazme un reel»; no van a YouTube.
+Reels de Facebook «Que pasa en Juchipila»: secuencia con efectos VERTICAL (`jch_<tema>`), receta en `C:\PaginaFace\CLAUDE.md` § «hazme un reel»; no van a YouTube.
 
 ### R39 · Video sin canal: preguntar antes + catálogo de otros estilos
 
@@ -575,7 +584,7 @@ python fab.py panel --remoto   el lienzo en el celular fuera de casa: puerta con
 - Git: solo código/config; NUNCA `canales/youtube_client_secrets.json`, `canales/tokens/`, métricas, voz/audio/render. `git status` antes de commit; commit en español; `git push`.
 - Comandos largos (> ~8 KB) fallan en Windows: escribe archivos con Write/Edit.
 - Python 3.10, Chatterbox `C:\chatterbox\repo`, voces `C:\chatterbox_voices`, ffmpeg `C:\ffmpeg\bin`, RTX 4060 8 GB. No borrar `~/.cache/huggingface/hub`.
-- Entrega: `videos/<v>/salida/*_MASTER.mp4` (1080p) + `.srt`. **Render terminado = SUBIR Y PROGRAMAR sin preguntar, en CUALQUIER canal (el usuario, 20-oct-2026):** tras `final` + `verificar` + rigor del MASTER sin bloqueos → `yt subir <v> <canal> private --publicar <ISO del hueco de `canales --actualizar`>`, registrar y decir fecha. Preguntar solo para hacer público YA o `--forzar`. Detalle: `docs/publicacion.md` § «render terminado». **Bitácora Perdida y Cronopapel (el usuario, 22-oct-2026): además, a Facebook «Historias Perdidas de México» y PUBLICADO AL INSTANTE aunque en YouTube quede programado** (`E:\PaginaFace\pagina.py --pagina historias_mx`, tipo `video`, `programar --ya`; copia comprimida < 1 GB; receta en `docs/publicacion.md` § «Facebook»).
+- Entrega: `videos/<v>/salida/*_MASTER.mp4` (1080p) + `.srt`. **Render terminado = SUBIR Y PROGRAMAR sin preguntar, en CUALQUIER canal (el usuario, 20-oct-2026):** tras `final` + `verificar` + rigor del MASTER sin bloqueos → `yt subir <v> <canal> private --publicar <ISO del hueco de `canales --actualizar`>`, registrar y decir fecha. Preguntar solo para hacer público YA o `--forzar`. Detalle: `docs/publicacion.md` § «render terminado». **Bitácora Perdida y Cronopapel (el usuario, 22-oct-2026): además, a Facebook «Historias Perdidas de México» y PUBLICADO AL INSTANTE aunque en YouTube quede programado** (`C:\PaginaFace\pagina.py --pagina historias_mx`, tipo `video`, `programar --ya`; copia comprimida < 1 GB; receta en `docs/publicacion.md` § «Facebook»).
 
 ### R46 · NINGÚN COMENTARIO DOS VECES, NI EN PANTALLA NI EN LA VOZ (REGLA DE ORO, 26-nov-2026)
 
@@ -1140,6 +1149,8 @@ Edson le puso nombre de camarada a cada departamento y quiere que todos nos habl
 - **Tlacuache** = la fábrica de videos (`C:\FabricaAnimaciones`, todas las sesiones de video).
 - **Gavilán** = Atlas 3D (sesiones vinculadas de tomas `atlas/`, `nucleo/atlas3d/`).
 - **Ajolote** (21-dic-2026) = especialista que mejora el Kit Atlas 3D y, de segundo oficio, la edición general de un canal (datos, animaciones, tarjetas, ritmo; primer caso, Expediente 141); se contrata por vistazo, jornada, temporada, radical o kit nuevo con tope de gasto semanal; siempre propone al menos una idea radical de estructura y el usuario elige cuál se vuelve kit (skill `ajolote`, recibos en `docs/ajolote_contratos.md`). Solo cuando el usuario lo llama.
+- **Cenzontle** (22-dic-2026) = especialista en páginas de Facebook: revisa la página, propone optimizaciones, lee qué publicidad funciona y arma kits de publicaciones; por vistazo, jornada o anuncios, con tope (skill `cenzontle`, recibos en `docs/cenzontle_contratos.md`). Solo cuando el usuario lo llama; nunca gasta ni publica sin su sí.
+- **Patrocinios** (24-dic-2026) = busca patrocinadores: correo, seguimiento de marcas y reporte; paso fijo de los «buenos días» (§R84).
 - **Tecolote** = el curso Videofábrica IA (`D:\CursoFabrica`).
 - **Coyote** = Click and Business.
 - **Cuervo** = el asistente de su chat principal.
@@ -1158,3 +1169,20 @@ El usuario, con una captura de «BAHÍA DEL BOTÍN» manchada: «para futuros vi
 ### R83 · FIRMA ESCONDIDA EN LOS VIDEOS DE JUCHIPILA (23-dic-2026, videos con el nombre de Edson)
 
 Pedido del usuario: otras páginas le roban los videos y los publican. En cada reel `jch_*` de su perfil personal, hacia la MITAD y en al menos una escena, sale «Video hecho por Edson Jair Iñiguez» (o una variante) en algo del fondo que pertenezca al lugar: letrero de obra, lona, barda pintada, placa, menú de un puesto. No es protagonista, pero se lee en un celular (≥ ~2 s, comprobado en un cuadro a 360 px de ancho, sin que lo tapen los botones de Facebook) y va dentro de la escena, no en una esquina que se recorte. Cada video una forma distinta, a veces cómica: registro en `docs/firma_escondida.md`. **Nunca en «Noticias de Juchipila»** (página anónima). En los canales de YouTube no aplica mientras él no lo pida. Las noticias tomadas de otras páginas se cuentan con hechos comprobados y la escena recreada; la foto ajena no se usa como propia.
+
+### R84 · CAMARADA PATROCINIOS EN CADA «BUENOS DÍAS» (24-dic-2026, TODA la fábrica)
+
+Pedido del usuario: «agrega a la rutina de los buenos días al agente patrocinio». En cada «buenos días» el hilo lanza UN agente Opus en segundo plano, a la vez que el radar, con el prompt de `docs/correo_patrocinios.md` § «Camarada Patrocinios». Revisa SOLO cronicas.warcraft@gmail.com y cronicas.gaming360@gmail.com, nunca el correo personal de Edson, y confirma la cuenta abierta antes de buscar y antes de enviar (24-dic-2026); contesta y da seguimiento a las marcas y trae el reporte; en el plan ocupa ≤ 5 líneas. Permiso del 23-dic-2026: puede enviar y contestar sin enseñar cada correo; nunca acepta, propone ni negocia precios, fechas o contratos. La tarea programada `reporte-patrocinios` (cada 2 días, 10:10) queda de respaldo y se salta sola si ya se revisó en las últimas 36 h. Reemplaza la línea «nada se contesta sin que él lo vea» del 18-dic, solo para correos de patrocinios.
+
+### R85 · MINIATURAS CON INGREDIENTES REALES SUELTOS (24-dic-2026, TODOS los canales)
+
+Pedido del usuario al rechazar la miniatura de `wow_premios_viaje` («no me gusta mucho, se ve muy de IA, se te olvidó usar elementos reales del juego»): usar las escenas reales del Atlas 3D como ingrediente y «a Flow le puedes aventar los ingredientes por separado y lo hace bien […] inténtalo así con un buen prompt». Luego: «documenta como regla eso de las miniaturas y que sea igual para los otros canales».
+
+1. **Ninguna miniatura se pide a Flow solo con texto.** Siempre lleva de 2 a 4 ingredientes reales, subidos SUELTOS (un archivo por cosa): **escenario** (cuadro de una toma Atlas 3D del video o captura del juego), **personaje** (modelo real de cuerpo ENTERO sobre fondo gris liso) y **objetos** (recorte real).
+2. **De dónde sale cada ingrediente según el canal:** juegos (Warcraft, Tamriel, Yermo, Runa, CoD, Gaming, LoL, Minecraft) = Atlas 3D, modelos extraídos y capturas del MISMO juego; historia, ciencia, marcas, IA y cohetes = foto real con licencia o del dominio público y piezas del propio video; canales dibujados (Kuriox, Cronopapel, Amaya, Plastitube, Wild Next Door) = cuadros y personajes de SU video, para que la miniatura sea del mismo mundo. NFL: sin metraje ni logos (§C14), con el campo y las fichas del kit.
+3. **El prompt dice el papel de cada imagen** («image 1 = SETTING, image 2 = MAIN CHARACTER, image 3 = …»), que se conserven modelo, cara y colores, el acabado del canal (en juegos: «in-game screenshot look; NOT painting, NOT Pixar, NOT CGI») y **cómo se apoya cada cosa** (de pie en el agua con espuma, sobre la arena, sombra de contacto).
+4. **No componer la escena a mano para que Flow la «pula»:** copia los errores del montaje (el gigante quedó enterrado en la arena). La escena la arma Flow; el logo real sí se pega al final con PIL.
+5. **Antes de ponerla se compara con el ingrediente:** mismo personaje, nada enterrado ni flotando, texto exacto, nada en la esquina del reloj. Si parece «de IA», se repite.
+6. **Idiomas:** en la misma imagen, Editar «Change ONLY the text, keep absolutely everything else identical»; si el nombre oficial no se encuentra en ese idioma, no se inventa (se dice «el gigante»).
+
+Ejemplo y prompt completo: `videos/wow_premios_viaje/prompt_miniatura.md` § v2. Suma a §R14, §R70 y §R76.

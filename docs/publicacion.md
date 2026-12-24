@@ -91,7 +91,7 @@ integrado y gestiona todos los canales. Tras cada `yt subir`, en Studio:
   y el campo no aparece hasta que YouTube termina de procesar el Short: si el largo sale más tarde, se pone cuando salga (anotarlo en
   «siguiente» del `ESTADO.md`). La Data API no tiene este campo. **3-nov-2026 (`sopa_short`):** con el Short aún privado/programado
   Studio deja elegir el largo y «Guardar» se apaga, pero al recargar vuelve a «Ninguno»: ponerlo cuando el SHORT ya sea público.
-- **Canales monetizados (`"monetizado": true` en `canales/<alias>.json`; al 17-nov-2026: Crónicas de Warcraft, Crónicas de Tamriel y Runa Caída):
+- **Canales monetizados (`"monetizado": true` en `canales/<alias>.json`; al 24-dic-2026: Crónicas de Warcraft, Crónicas de Tamriel, Runa Caída, Radio Yermo y Expediente 141):
   **REGLA DE ORO (el usuario, 17-nov-2026): CADA video subido se deja con la monetización ACTIVADA y la casilla de anuncios MID-ROLL marcada, en la
   misma sesión de la subida, sin que el usuario tenga que hacerlo** («a veces subes videos y no activas la monetización y luego yo la tengo que
   activar… activa la casilla de mostrar anuncios en mid-roll, que a veces no se ponen»). `yt subir` apunta el video en
@@ -173,6 +173,11 @@ Plastitube semanal martes 19:00 UTC, etc.) eran puntos de partida, no leyes: tú
    Claude la genera en Flow (navegador integrado, Nano Banana 2.1, x2, texto dentro, ingredientes reales pegados) con el estilo
    de cada canal; prompt en `videos/<v>/prompt_miniatura.md`. La de código (punto 8) es SOLO respaldo provisional para no frenar
    una subida: antes de la fecha de publicación se cambia por la de Flow con `yt aplicar` (ej. `n64_secretos`).
+   **INGREDIENTES REALES, CADA UNO POR SEPARADO (Edson, 24-dic-2026, al rechazar la de `wow_premios_viaje`: «se ve muy de IA»; TODOS los
+   canales, RGC §R85).** Nunca una miniatura pedida solo con texto. A Flow se le suben SUELTOS: (1) escenario = cuadro de una toma Atlas 3D del video o
+   captura, (2) personaje = modelo real de cuerpo ENTERO sobre fondo gris, (3) objetos = recorte real; y el prompt dice el papel de cada imagen y cómo se
+   apoya cada cosa (de pie en el agua, sobre la arena). No componer la escena a mano para que Flow la «pula»: copia los errores del montaje
+   (gigante enterrado en la arena). Ejemplo y prompt: `videos/wow_premios_viaje/prompt_miniatura.md` § v2.
    **Miniaturas de WoW = QUE PAREZCA EL JUEGO (el usuario, 6-nov-2026, al rechazar la de `wow_errores_forever`: «que sí parezca el
    juego, y no de una película de Pixar»; vale para todos los canales de videojuegos con su juego).** Cuatro capas, siempre:
    (1) **fondo real del juego**: captura in-game de una zona o ciudad sacada de `medios/` (nunca un cuadro de cinemática o tráiler);
@@ -241,7 +246,7 @@ Plastitube semanal martes 19:00 UTC, etc.) eran puntos de partida, no leyes: tú
 ## Facebook: Bitácora Perdida y Cronopapel también, publicados al instante (el usuario, 22-oct-2026)
 «Ahora todos los videos que subamos a Bitácora y Cronopapel también se suben a Facebook y se publican al instante aunque en YouTube
 estén programados.» Es la aprobación permanente del usuario para ESOS dos canales (para los demás no aplica).
-- Página: «Historias Perdidas de México» = `historias_mx` en `E:\PaginaFace` (id de API 1388991384298203; token ya guardado).
+- Página: «Historias Perdidas de México» = `historias_mx` en `C:\PaginaFace` (id de API 1388991384298203; token ya guardado).
 - Tras subir y programar en YouTube: copia comprimida del MASTER (< 1 GB, la subida simple de `/videos` no admite más; H.264
   CRF 23, AAC 192k) → `python pagina.py --pagina historias_mx nuevo <slug> --tipo video --categoria historia` → copiar el mp4 a la
   carpeta, `medios` + `"titulo"` en post.json, `texto.txt` (descripción corta sacada de youtube.json: gancho, lugares, fuentes y
@@ -254,6 +259,7 @@ estén programados.» Es la aprobación permanente del usuario para ESOS dos can
 **Miniatura en CADA idioma (11-dic-2026):** los idiomas los marca el canal (`yt miniaturas_idioma` guarda en `canales/miniaturas_idioma.json` → `_canales` los que YouTube dobla: en-US, pt-BR, ar en Warcraft/Tamriel/Runa/Gaming); `youtube.json` → `idiomas` con esos códigos exactos, cada uno con título, descripción y miniatura; `yt subir` lo exige; tras Studio, `yt miniatura_idioma <id>`; `fab.py canales` lista lo pendiente (incluye doblajes que aparecen después de publicar). Molde: `videos/wow_raros_20_50/youtube.json`.
 
 **Bajar una imagen de Flow al disco SIN ventanas de «Guardar como» (12-dic-2026, tes_dialogos_cambian):** el navegador integrado no guarda descargas y el `a.click()` de Flow puede abrir el cuadro en la pantalla del usuario. Receta: (1) en la pestaña de Flow, antes de descargar, `HTMLAnchorElement.prototype.click=function(){}` y `window.__antes=new Set(performance.getEntriesByType('resource').map(e=>e.name))`; (2) abrir la imagen > Descargar > 1K; (3) la URL firmada sale en `performance.getEntriesByType('resource')` (filtrar `flow-content.google/image` que no esté en `__antes`); (4) `curl -o` desde Bash al momento (la firma caduca en horas: un 403 = volver a pedirla) → PIL a 1280x720. Versiones por idioma = Editar sobre la misma imagen («Keep everything exactly the same… Only translate the text…», con el texto exacto entre comillas). **Interfaz nueva de Flow con chat-agente (16-dic-2026, er_bayle_atrocidades): la receta sigue igual** (abrir la imagen > icono Descargar arriba > «2K» = 2720×1530 JPEG); antes de cada descarga `performance.clearResourceTimings()` y leer la URL firmada justo después (si no, el búfer guarda solo las primeras); `fetch` a localhost NO sirve (CSP). Ingredientes: «+» del chat > Subir archivo con `HTMLInputElement.prototype.click` parchado + `file_upload` > seleccionar > «Añadir a petición». Versiones EN/PT/AR = una sola petición «Edit the attached thumbnail… Make THREE separate versions… Only translate the big two-line text» (sale el árabe bien ligado). Para pasarlas a Studio sin disco: `/asb/` de las imágenes del historial → dataURL en `window.name` (receta de abajo, admite un JSON con varias).
+- **Videos con muchos idiomas (23-dic; NFL, 21):** `find` solo da 20 resultados y el cargador de la miniatura (el ÚLTIMO, `accept="image/jpeg,image/png"`) queda fuera; los de cada renglón son de SUBTÍTULOS, nunca meter ahí la miniatura. Con la ficha abierta, ponerle `aria-label` a ese input y buscarlo por esa etiqueta; el archivo sigue entrando por `file_upload` con el permiso del usuario.
 
 **Miniatura por idioma con Claude in Chrome (13-dic-2026, wow_16dic; MÁS CORTO que la ruta de Flow):** en `…/translations` parchear `HTMLInputElement.prototype.click` para que en `type=file` NO abra el diálogo y solo marque el input (`data-claude-target`); pulsar el NOMBRE del idioma → «Añadir» de Miniatura (por `ref` de `find`, el clic por coordenadas cae en el tooltip) → `file_upload` con el `ref` del file-input «Detalles de <idioma>» y la ruta local `salida/miniatura_<xx>.jpg` → disparar `input`/`change` en el marcado (sin eso no la toma) → aparece «Eliminar» → «Actualizar». Si sale «No se ha podido añadir la miniatura», recargar: casi siempre sí quedó. Comprobar la columna Miniatura tras recargar y `yt miniatura_idioma <id>`.
 

@@ -8,3 +8,15 @@ YouTube thumbnail 16:9 for a World of Warcraft Classic quest rewards guide. Keep
 ```
 - Después: logo `pegatinas/logo_wow_forever.png` con `_logo_mini.py` → `salida/miniatura.jpg`.
 - §R70: en-US («SERVE HIM / DINNER» · «and get a treasure»), pt-BR («SIRVA / O JANTAR» · «e ganhe um tesouro»), ar («قدّم له / العشاء» · «واحصل على كنز») con Editar, «change only the text».
+
+## v2 (24-dic-2026) — la que quedó. Edson rechazó la v1: «se ve muy de IA, se te olvidó usar elementos reales del juego»
+Ingredientes SUELTOS en Flow (Nano Banana 3, x2), idea de Edson; los tres son del juego:
+1. `miniatura_ing/playa.jpg` = cuadro de la toma Atlas P5B (Tuercespina) · 2. `miniatura_ing/negolash.jpg` = modelo real de cuerpo ENTERO sobre gris
+   (`miniatura_ing/modelo_cpu.py`, glb `pv_negolash`) · 3. `miniatura_ing/mesa.jpg` = el bote con la cena, recortado de P5B.
+Prompt (resumen): una escena nueva con image 1 = SETTING, image 2 = MAIN CHARACTER (mismo modelo, cara, colores), image 3 = DINNER; gráficos exactos
+de WoW Classic, NOT painting/Pixar/CGI; el gigante de pie EN el mar hasta los muslos con espuma, nunca enterrado en la arena; aventurero chico de espaldas;
+texto arriba a la izquierda: rojo «¡Negolash tiene hambre!», amarillo «SÍRVELE», blanco «LA CENA».
+- NO funcionó: componer yo la escena y pedir a Flow que solo la puliera (el gigante quedó enterrado en la arena y Flow lo respetó).
+- Idiomas: Editar «Change ONLY the text» encadenado en la misma imagen (en, pt, id, ru, ar); ru y ar dicen «el gigante tiene hambre» porque no se
+  encontró el nombre oficial de Negolash en esos idiomas.
+- Logo real: `python -X utf8 miniatura_ing/logo.py <flow> <salida>` (arriba a la derecha). La v1 está en `miniatura_ing/_v1_ia/`.

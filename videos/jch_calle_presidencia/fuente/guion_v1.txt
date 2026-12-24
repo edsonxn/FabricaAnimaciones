@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Reel VERTICAL (~75 s) para el perfil PERSONAL de Facebook de Edson: burla fina a la presidencia municipal de Juchipila (institución, sin nombres).
+Voz = clon de Edson PLANA. Sin subtitulos quemados. NO se publica sin su si. FUENTES frase por frase: investigacion.md.
+ESTADO DEL GUION: v1, EN ESPERA DE SU SI (no grabar voz antes)."""
+TITULO = "El bache de la puerta"
+ARCHIVO = "jch_calle_presidencia"
+ESTILO_VISUAL = "documental"
+FORMATO = "vertical"
+DURACION = None
+BPM = 240
+GAP = 0.16
+SUBTITULOS = False
+TRANSICIONES = [("continua", 0.4)] * 7
+MEZCLA = dict(musica=-21.0, sfx=-22.0, fx=-12.0)
+VOZ = dict(motor="elevenlabs", voice_id="3QkWPKtPhtG7qje5lcqN",
+           por_cuenta={2: "GUEeiSJYQQdbv0NJ86Im", 3: "hCU4QZdzzUliy58ezPBz", 4: "3QkWPKtPhtG7qje5lcqN"},
+           modelo="eleven_v4_turbo", idioma="es", tomas=1, stability=1.0, style=0.0,
+           sin_etiquetas=("laugh", "amused", "warm", "serious", "calm", "whisper", "excit"))
+FONETICA = {}
+CER_MAX_POR_FRASE = {}
+ESCENAS = [
+    {"id": "gancho", "pre": 0.2, "frases": ["En Juchipila ya están tapando el bache de la calle de la presidencia. El veintitrés de diciembre. En pleno tianguis navideño."]},
+    {"id": "cierres", "frases": ["Por el tianguis hay calles cerradas desde el día catorce. Y según la denuncia de Al Día Juchipila, hay otras cerradas por obras. Nomás faltaba la de la presidencia. Ya no falta."]},
+    {"id": "plan", "frases": ["La gente pregunta por qué hasta ahorita, si tuvieron casi todo el año. Pero el plan urbano del municipio, de dos mil diez, lo dice clarito: el bacheo es permanente, y en las zonas críticas, todo el año. Y cumplieron. El veintitrés de diciembre todavía es parte del año."]},
+    {"id": "vuelta", "frases": ["En su página están los baches que han ido a tapar. En marzo, El Paisano. En octubre, Mezquitera Sur y la avenida Plaza de Toros. En diciembre, Amoxóchitl y San José. Le dieron la vuelta al municipio, y el que faltaba estaba saliendo de la oficina."]},
+    {"id": "obras", "frases": ["Y para ese mismo día tocaban dos obras frente a la presidencia. Una a las ocho de la noche: de teatro. La otra, desde la mañana, con revolvedora. La de teatro sí la anunciaron, con cartel y todo. El aviso de la otra lo busqué en su página, y no lo encontré."]},
+    {"id": "cierre", "frases": [
+        "Así que si vas al centro, busca otra calle. Y si afuera de tu casa hay un bache, ten paciencia. Ellos lo tenían en la puerta, y les tocó hasta Navidad.",
+        "¿Y el de tu calle, cuántas navidades lleva?",
+    ]},
+]
+# Sonidos propios (se generan al grabar la voz; los demás salen de reels anteriores y de la biblioteca)
+SFX_ELEVEN = {
+    "revolvedora": dict(prompt="Small concrete mixer drum turning with gravel tumbling inside and a small engine, close, steady", seg=4.0, variantes=1),
+    "cinta": dict(prompt="Metal tape measure being pulled out fast, clicking steel ribbon, close and dry", seg=1.4, variantes=1),
+    "clic": dict(prompt="Tape measure lock button snapping shut, one sharp plastic clack, dry", seg=0.5, variantes=1),
+    "dado": dict(prompt="Single die rolling and settling on a cardboard board game, close and dry", seg=1.2, variantes=1),
+    "telon": dict(prompt="Heavy theater curtain opening, fabric swoosh with small rings on a rail", seg=1.2, variantes=1),
+    "grillo": dict(prompt="Lonely cricket chirping twice in awkward silence, comic, close", seg=1.6, variantes=1),
+    "freno": dict(prompt="Small pickup truck braking short on asphalt, brief tire squeak, close", seg=1.0, variantes=1),
+}

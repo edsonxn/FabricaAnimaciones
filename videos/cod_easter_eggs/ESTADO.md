@@ -37,6 +37,7 @@
 - 23-dic 14:40 · `yt subir` frenó 19:01:00Z por 18 s (Los 20 CAMBIOS salió 21-dic 19:01:18Z; separación 72 h) → programado 2026-12-24T19:02:00Z (13:02 CDMX), sin --forzar.
 
 ## En curso
+- ✔ 24-dic: prueba A/B de miniatura GUARDADA y comprobada al recargar (marca «Prueba»): vigente «24 DÍAS» + `miniatura/atlas5/1_mono.jpg` «NADIE TE LO DIJO» + `2_panzer.jpg` «NI LO INTENTES». Reserva: `3_margwa.jpg` «SIN 4 NO HAY FINAL». Ingredientes reales sueltos en Flow (§R85), en `miniatura/atlas5/ingredientes/`. Descartada «ESTABA EN EL HORNO»: fábrica con hornos y chimeneas al lado de un uniforme de la época se podía leer muy mal; el mono pasó al teletransportador. Leer el ganador y anotarlo en `canales/formula/cronicas_cod.md`.
 - ✔ 23-dic 14:50: SUBIDO y PROGRAMADO https://youtu.be/jsT6GQMPlB0 (private → público jue 24-dic 13:02 CDMX = 2026-12-24T19:02:00Z). MASTER `salida/Los_20_EASTER_EGGS_mas_dificiles_de_los_Zombies_de_CoD_MASTER.mp4` (16:26, 1.15 GB) + .srt; `verificar` OK (avisos revisados, ver Decisiones). Título/descr. EN aplicados; miniatura ES puesta.
 - ✔ 23-dic: miniatura EN puesta y comprobada en Studio (en, en-US, pt-BR, id, ru y ar: completas, tras recargar)
 - Pendiente: · al salir público (24-dic 13:02) comentario fijado con la meta de suscripción (998/1000) · medir a 7 días contra CAMBIOS y SIN RESOLVER.

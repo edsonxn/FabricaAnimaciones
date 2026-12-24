@@ -7,7 +7,7 @@ Blanco: la presidencia municipal como institución, SIN nombres.
 - **✔ Voz grabada; `vuelta_0` regrabada (corrección de Edson: «Amosóchil», FONETICA): vale la toma s3** (la s1 decía «afuera del oficina»; la vieja está en `voz/_v1/`). Tiempos reales: 70.9 s con cola.
 - **✔ 23 SFX, música (`arana_techo__lyria_tramo1`, callada en 6 remates), texto `salida/post_facebook.md`.**
 - **✔ MASTER (23-dic 18:22): `salida/jch_calle_presidencia_MASTER.mp4`, 71.0 s, 1080x1920;** copia ligera `_subir_fb/jch_calle_presidencia_fb.mp4` (9.1 MB). Letreros 0 fallos, sin negros ni congelados, oído frase por frase. La primera mezcla tapaba «víspera» y «cartel»: 4 SFX bajados.
-- **Falta: el sí de Edson para PUBLICAR.** Antes, revisar otra vez la página del ayuntamiento y actualizar la hora en `post_facebook.md`.
+- **✔ PUBLICADO 23-dic-2026 ~18:51 en el perfil personal con su sí («sí, publícalo en mi perfil»): https://www.facebook.com/reel/2081105365794928** · público, 71 s, con sonido (medido en el reel publicado), portada «Afuera de la oficina», etiqueta de IA apagada, sin grupos ni promoción. Página del ayuntamiento revisada 18:47: sin aviso del cierre.
 
 - [x] Guion v1 RECHAZADO por Edson (23-dic ~16:45, vía Tlacuache): «parece que estamos a favor de morena recuerda que estamos para burlarnos del gobierno actual una critica politica». Copia: `fuente/guion_v1.txt` y `fuente/reel_v1.js.txt`
 - [ ] ◐ Guion v2 en `guion.py`, EN ESPERA DE SU SÍ (Tlacuache pasa sus palabras) → no grabar voz antes. Blanco = «este gobierno»; sin nombres ni partidos (es PT, no Morena)

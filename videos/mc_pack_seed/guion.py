@@ -42,7 +42,7 @@ SECUENCIA = dict(
                              "ai cine", "ai movie", "ai generated", "animation", "realistic minecraft", "100 days",
                              "vs now", "explained", "origins", "lore", "found", "discovered", "how the", "how do",
                              "in 2 minutes", "mojang gave", "world tour"],
-            recorte_por={"scene-033": 0.05, "scene-064": 0.05}),   # 23-dic: marca de Bandicam / enlace de Xisuma arriba
+            recorte_por={"scene-033": 0.05, "scene-035": 0.04, "scene-064": 0.05}),   # 23-dic: marca de Bandicam / enlace de Xisuma arriba
 )
 
 TRANSICIONES = [("continua", 0.1)] * 40

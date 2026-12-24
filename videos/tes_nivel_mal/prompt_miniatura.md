@@ -37,3 +37,5 @@ Ingredientes SUELTOS del juego en Flow (Nano Banana 3, 16:9, x2), en `miniatura_
 3. Dragón sobre la montaña alzada, el fuego no le hace nada · «NIVEL 100 / MISMO DAÑO» (p1)
 
 **Prueba A/B PENDIENTE (aprobada por Edson el 24-dic-2026: «Sí, las dos»):** compiten la vigente (`salida/miniatura.jpg`) y, de `miniatura_ing/atlas5/`, la 3 (`3_dragon.jpg`, «NIVEL 100 / MISMO DAÑO») y la 2 (`2_cien_horas.jpg`, «100 HORAS PARA NADA»). El video aún no está subido: se arma en Studio (Experimentos → Prueba A/B → Solo miniatura) en cuanto exista en privado; la arma la sesión principal de Tlacuache, con los «permitir» de Edson.
+
+**VIGENTE desde el 24-dic 13:26 (Edson: «usa las nuevas miniaturas»):** la 3 (`3_dragon.jpg`) es la principal en español. Traducciones encadenadas en Flow a partir de ella (editar la imagen → «Change ONLY the two text labels, keep everything else exactly the same»): EN «LEVEL 100 / SAME DAMAGE» · PT «NÍVEL 100 / MESMO DANO» · AR «المستوى 100 / نفس الضرر» (`3_dragon_en/pt/ar.jpg`, copiadas a `salida/`). La opción **2K** del menú sí dio la URL firmada esta vez.

@@ -3,7 +3,7 @@
 - canal: cronicas_tamriel · meta: **vie 25-dic 12:04 CDMX (2026-12-25T18:04:00Z)** (72 h + 1 min tras builds_trampa) · ~15 min
 - estilo: secuencia_yt de Tamriel (gameplay Skyrim por beat + MG `nucleo/mg_tes.py` + pegatinas) + KIT ATLAS 3D 20-30 % al inicio · voz SOLO el Profeta · OST oficial sin canto → docs: estilo_secuencia_yt.md § Tamriel · estilo_atlas3d.md
 - etapa: **SUBIDO y PROGRAMADO** vie 25-dic 12:04 CDMX · https://youtu.be/lTF6lE1sUmU · MASTER 15:42, Atlas 21 %
-- siguiente: Studio, cuando YouTube procese la SD: mid-roll + pantalla final (ver § Cierre)
+- siguiente: nada; medir la prueba A/B y la retención en el análisis semanal del canal
 
 ## Sesiones (una sesión, directo al MASTER · «continúa el video tes_nivel_mal» retoma aquí)
 - 24-dic mañana: arranque en sesión lateral de Tlacuache a pedido de la sesión principal (local_d69ba2a7). Receta de pasos = `videos/tes_builds_trampa/ESTADO.md`.
@@ -49,5 +49,6 @@
 - [x] Id enviado para la prueba A/B de miniatura (aviso de la sesión «Fabrica», 24-dic: aprobada por Edson): NO cambiar `salida/miniatura.jpg`; al quedar subido y programado, mandar el id a local_b2947d08-afcf-4b1d-ba83-3690803c8fb5 (ella arma la prueba en Studio). Si no llega al 25-dic 12:04, avisarle con la fecha nueva.
 - [x] Prueba A/B ARMADA (24-dic, 13:33, por Tlacuache): guardada en `lTF6lE1sUmU` y comprobada al recargar (marca «Prueba» y las tres miniaturas). Entran solo las NUEVAS, porque Edson dijo «usa las nuevas miniaturas»: `3_dragon.jpg` «NIVEL 100 / MISMO DAÑO» (principal), `2_cien_horas.jpg` «100 HORAS PARA NADA» y `1_gigante.jpg` «¿TE DEJAS PEGAR?» (en `miniatura_ing/atlas5/`). La vieja «LO HACES MAL» quedó fuera. No cambiar la miniatura principal mientras corre.
 - [x] subido y PROGRAMADO, miniaturas por idioma, anuncios activados + cuestionario, registrado (`canales/cronicas_tamriel.json`, BITACORA)
-- [ ] mid-roll marcado → `yt monetizado lTF6lE1sUmU` · [ ] pantalla final (2 videos + suscribirse + canal Radio Yermo)
+- [x] mid-roll marcado y `yt monetizado` sin pendientes · [x] pantalla final puesta (15:23-15:41: mejor opción + último video + suscribirse + Radio Yermo)
+- [x] Miniatura nueva por orden de Edson («usa las nuevas miniaturas»): `3_dragon.jpg` en español y su traducción en-US/pt-BR/ar (Flow, puestas en Studio > Idiomas); las anteriores en `miniatura_ing/_v2_lo_haces_mal/`
 - Lecciones: (1) las tomas Atlas salen MUDAS: ponerles sus sonidos en `PISTAS` y medirlos contra la voz (`_nivel_fx.py`; mazazos y lumbre se comían al narrador). (2) Mirar la pose de las manos de los modelos con arma en grande: en 640 px los brazos cruzados del gigante se nos fueron a tres. (3) Mirar el último segundo de cada clip: la despedida traía otra toma pegada.

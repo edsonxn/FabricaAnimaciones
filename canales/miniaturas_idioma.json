@@ -642,7 +642,13 @@
     "video": "nfl_philly_special",
     "canal": "snap_theory",
     "hechas": {
-      "es": "2026-12-23"
+      "es": "2026-12-23",
+      "es-US": "2026-12-23",
+      "pt-BR": "2026-12-23",
+      "de-DE": "2026-12-23",
+      "fr-FR": "2026-12-23",
+      "hi": "2026-12-23",
+      "ja": "2026-12-23"
     },
     "archivos": {
       "es": "miniatura/miniatura_es.jpg"
@@ -650,20 +656,14 @@
     "pendientes": [
       "ar",
       "bn",
-      "de-DE",
-      "es-US",
-      "fr-FR",
-      "hi",
       "id",
       "it",
       "iw",
-      "ja",
       "ko",
       "ml",
       "nl-NL",
       "pa",
       "pl",
-      "pt-BR",
       "ru",
       "ta",
       "te",

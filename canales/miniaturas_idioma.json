@@ -545,17 +545,16 @@
       "en": "2026-12-23",
       "en-US": "2026-12-23",
       "pt-BR": "2026-12-23",
-      "ar": "2026-12-23"
+      "ar": "2026-12-23",
+      "id": "2026-12-23",
+      "ru": "2026-12-23"
     },
     "archivos": {
       "en": "salida/miniatura_en.jpg",
       "pt-BR": "salida/miniatura_pt.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
-    "pendientes": [
-      "id",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "Las 15 ARMAS de Fallout que NUNCA debiste tener",
     "fecha": "2026-12-23T18:06:25Z"
   },
@@ -606,16 +605,15 @@
     "canal": "t_menos_cero",
     "hechas": {
       "en": "2026-12-23",
-      "en-US": "2026-12-23"
+      "en-US": "2026-12-23",
+      "pt-BR": "2026-12-23",
+      "id": "2026-12-23",
+      "ar": "2026-12-23"
     },
     "archivos": {
       "en": "miniatura/miniatura_en.jpg"
     },
-    "pendientes": [
-      "ar",
-      "id",
-      "pt-BR"
-    ],
+    "pendientes": [],
     "titulo": "Starship vuelo 16: qué pasó con la DOBLE captura",
     "fecha": "2026-12-23T19:00:23Z"
   },

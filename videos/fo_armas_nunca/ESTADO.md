@@ -66,3 +66,5 @@
 
 ## Sesiones
 - 20-dic (Tlacuache-hija): clips 101/101 en 4 vueltas de revisión, 6 tomas Atlas de Gavilán, MASTER, subida y monetización. Para retomar: «continúa el video fo_armas_nunca» (solo faltan las miniaturas por idioma en Studio).
+
+- ✔ 23-dic: miniaturas por idioma completas en Studio (en, en-US, pt-BR, ar, id, ru), comprobadas tras recargar.

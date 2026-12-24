@@ -33,3 +33,5 @@
 8. LAS DOS CAPTURAS (dos clips reales partidos por una línea, entran uno desde arriba y otro desde abajo)
 9. MARCADOR vuelo 15 / vuelo 16 (el propulsor del 15 se cae del marcador)
 7. LA VOLTERETA (estroboscopio: de panza a de pie, 3-2-1 motores y brazos)
+
+- ✔ 23-dic: miniaturas por idioma en Studio: en, en-US, pt-BR, ar, id, comprobadas tras recargar. Ruso: sin título traducido, no lleva.

@@ -1349,3 +1349,14 @@ Ejemplo completo: `videos/novela_ermitano/viste_sets.py` (choza, alcaldía, plaz
 - **Paredes inclinadas:** un cuadro puesto en la x del zócalo se hunde en la pared más arriba; medirla a la altura del cuadro con `rayos_aj.py` y dejar ~0,3 yd.
 - **Costo medido (1080p, 24 cuadros por escena, 23-dic, v1):** choza 0,54 → 0,67 s/cuadro; plaza igual; puesto del camino 0,88 → 0,75.
 - Copiar los modelos a una carpeta local antes de producir (`wxc/`): el disco externo se desconectó a media jornada.
+
+### 15.2 Suelo nítido y noche negra (24-dic-2026 · Ajolote · `nucleo/atlas3d/capas_suelo.js` + `texturas_finas.py`)
+Para escenas a la altura de los ojos, donde el piso era una foto estirada. Todo opt-in; `atlas.js` no se tocó. Ejemplo completo: `videos/novela_ermitano/suelo_aj.py` (`aplica(d, escena)`).
+- **`suelo_fino`** (después de `mundo`; `E.modulos += '/nucleo/atlas3d/capas_suelo.js'`): `{tipo, malla:'^suelo$', marco:[x0,x1,z0,z1], mascara:'….png', capas:{tierra, tierra2, pasto, camino}}`, cada capa `{url, yd: yardas por loseta, tinte, bulto: relieve en yardas}`. Repinta la malla ya cargada con losetas del juego en mosaico, sin repetición visible, mezcladas por altura y con relieve. No mueve vértices: nadie flota ni se hunde.
+  - Máscara: R = camino · G = pasto · B = sombra al pie de las cosas. **La fila 0 es z0** (el módulo carga sin voltear; con el volteo de fábrica de three.js todo el suelo salió al revés de norte a sur y nadie lo notó hasta que una letra trazada en tierra cayó en piedra). Probarla con algo de sitio conocido.
+  - Empedrado: relieve ≤ .06. El módulo lo suaviza solo a menos de 7 yd; más fuerte parece plástico.
+- **`filo`**: `{tipo, lista:[{de, a, u, v, yg, desde:[dx, dz, dy] en yardas, color, int, abre}]}` = luna por detrás de UNA figura que se pierde en lo negro, sin aclarar el fondo.
+- **`texturas_finas.py`** (GPU: en `turno.py`): `glb` reescala ×4 las texturas chicas dentro de un GLB · `--losetas` prepara las del suelo · `madera` cambia la madera borrosa de un poste por otra del mismo escenario, con la veta a lo largo · `monticulo` cambia el montículo de tumba de 26 vértices por tierra suelta cuya falda muere en el piso (subdividirlo lo dejaba como piedra de río).
+- **Noche negra** (el usuario, 24-dic: «los fondos blancos quedan mejor negros ahi»): cielo, niebla y `fondo` casi negros, `rayos` ≤ .07 (su ámbar pintaba una franja café en el horizonte). Lo que se pierda se alumbra a ELLO (farol, contraluz, `filo`), nunca subiendo el fondo.
+- **Piedras y matas sueltas:** a ≥ 2 yd de gente y de la utilería que cuenta la historia (una mata tapó las costillas de la pista) y lejos de las cámaras; regenerarlas si alguien mueve una cámara.
+- **Costo medido:** `final` 0.216 → 0.232 s/cuadro, `plaza` 0.221 → 0.245. Bosque y cementerio, sin medir.

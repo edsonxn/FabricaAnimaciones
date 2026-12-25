@@ -2,7 +2,7 @@
 - canal: cronicas_warcraft · mar 29-dic-2026 09:00 CDMX (2026-12-29T15:00:00Z)
 - estilo: secuencia_yt + Kit ATLAS 3D al ~29 % (tope 30 %, Edson 24-dic) → docs/estilo_secuencia_yt.md · docs/estilo_atlas3d.md
 - etapa: ✅ SUBIDO Y PROGRAMADO `UZR5sj-hz_E` (25-dic 16:20) · 26:25 · Atlas 24 tomas = 23 %
-- siguiente: en Studio, mid-roll y pantalla final cuando YouTube termine de procesar; al 2.º día, medir contra las otras guías de oro
+- siguiente: nada por producir; la A/B de miniatura la arma Fabrica. Al 2.º día, medir contra las otras guías de oro
 
 ## Sesiones
 - alias: «el oro del 1 al 30», «farmeos 1-30»
@@ -39,11 +39,12 @@
 letrero de madera del puesto con moneda, nivel y facción · circuito de dos paradas con vetas que reaparecen · sobre lacrado que paga · carrera de cinco sitios en oro por hora · precio que se derrite · multiplicador ×50 · frascos de horas hasta la montura · etiqueta de subasta por facción · regla de niveles 1-30
 
 ## Cierre (al subir)
-- [x] (25-dic 16:36, ID mandado) En cuanto esté subido en privado y programado: mandar el ID a la sesión «Fabrica» (`local_b2947d08-afcf-4b1d-ba83-3690803c8fb5`). Ella arma en Studio la prueba A/B de miniatura aprobada por Edson (24-dic, «Sí, las dos»): `salida/miniatura.jpg` (NO cambiarla) contra `miniatura_ing/atlas5/3_ruta_cofre.jpg` y `1_nivel1.jpg`.
+- [x] (25-dic 16:23, ID mandado) En cuanto esté subido en privado y programado: mandar el ID a la sesión «Fabrica» (`local_b2947d08-afcf-4b1d-ba83-3690803c8fb5`). Ella arma en Studio la prueba A/B de miniatura aprobada por Edson (24-dic, «Sí, las dos»): `salida/miniatura.jpg` (NO cambiarla) contra `miniatura_ing/atlas5/3_ruta_cofre.jpg` y `1_nivel1.jpg`.
 - Letreros comprobados contra el guion v1 (24-dic): «15 farmeos, del 1 al 30» ✔ y «Nivel 1, 10 de oro» ✔ (gancho_0). Si el guion cambia eso, avisarle ANTES.
-- [x] 5 miniaturas por idioma puestas y comprobadas tras recargar · anuncios Activados, cuestionario = «Adecuado para anuncios» (25-dic 16:35).
-- [ ] Mid-roll (la casilla sale cuando acabe la versión SD) → `yt monetizado UZR5sj-hz_E`.
-- [ ] Pantalla final desde 26:25: video anterior + guía del 30 al 50 `CbnudYROkzs` + Suscribirse. SIN canal Nadie Lee la Misión (tráiler retirado por Edson, 25-dic).
+- [x] 5 miniaturas por idioma puestas y comprobadas tras recargar · anuncios Activados, cuestionario = «Adecuado para anuncios» (25-dic 16:23).
+- [x] Al dejar guardados mid-roll y pantalla final: mandar «libre» a Fabrica (`local_b2947d08-afcf-4b1d-ba83-3690803c8fb5`); arma la A/B en la misma página de Detalles. Desde ese «libre» NO cambiar la miniatura principal.
+- [x] Mid-roll: marcado, 14 cortes automáticos (el 1.º en 1:12) · `yt monetizado` ✔ (25-dic 17:20).
+- [x] (25-dic 17:20, comprobada tras recargar) Pantalla final desde 26:25: video anterior + guía del 30 al 50 `CbnudYROkzs` + Suscribirse. SIN canal Nadie Lee la Misión (tráiler retirado por Edson, 25-dic).
 
 ## Clips (notas para revisar en 3 cuadros, 24-dic)
 - `_clips_a.json` ✔ (97 tramos, 23 reservas). Aclarar: p13_6, p9_5, p10_2, p11_5 y varios de p15. Acercar (franjas laterales): `5HCi-7zcwnQ`, `UpmDUeN7APE`. Cronómetro arriba: `nXWFIqvRRxo`, `uYayLbqWtZQ`. p11_6 trae un mapa en ventana hacia el segundo 17.

@@ -1,0 +1,24 @@
+{
+ "caja": [
+  0.73804,
+  0.43937,
+  0.8509,
+  0.55223
+ ],
+ "hmin": -2887.4247066492826,
+ "hmax": 4367.417385537232,
+ "alto": 3.9902,
+ "zocalo": 0.35,
+ "escala": 0.00055,
+ "estiraY": 1.0,
+ "nivel_centro": -2704.0,
+ "uv": [
+  0.79447,
+  0.4958
+ ],
+ "centro": [
+  74816,
+  25600
+ ],
+ "nota": "diorama: exagera 1, alto/zocalo de aqu\u00ed \u00b7 ciudad: u,v = uv, escala, estiraY, nivel = nivel_centro"
+}

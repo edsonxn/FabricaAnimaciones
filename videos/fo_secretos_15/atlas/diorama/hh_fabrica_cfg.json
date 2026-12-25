@@ -1,0 +1,30 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/fo/hh_tools_wl.json"
+ ],
+ "centro": [
+  -19400,
+  113550
+ ],
+ "uv": [
+  0.49422,
+  0.21581
+ ],
+ "k": 0.0012,
+ "D": 100,
+ "radio": 2700,
+ "caja_m": 3645.0000000000005,
+ "exag": 1.0,
+ "zocalo": 0.35,
+ "salida": "videos/fo_secretos_15/atlas/diorama/hh_fabrica",
+ "px": 768,
+ "semilla": 5,
+ "ruido": 0.12,
+ "paleta": {
+  "pasto": "#b49a6a",
+  "tierra": "#8c7350",
+  "roca": "#6e5c49",
+  "nieve": "#ffffff",
+  "nieve_z": null
+ }
+}

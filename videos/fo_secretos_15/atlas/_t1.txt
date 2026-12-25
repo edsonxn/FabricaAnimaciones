@@ -1,0 +1,119 @@
+
+
+# ====================================================================== T1 · p15_1..p15_3 · H&H Tools (~34 s)
+# Mapa del Pip-Boy → «norte de New Vegas»: brota la fábrica REAL (hh_tools_wl) → «H&H Tools»: se encienden sus letreros → «Anthony House»: él
+# en su puerta → «dueño del Strip»: el Lucky 38 (en su sitio real) se enciende → ★ «le robó toda la herencia»: los billetes de antes de la
+# guerra vuelan en fila del Lucky 38 a la fábrica y la torre se apaga → «Y se pasó la vida»: la fábrica se hunde y sube SU PLANTA DE OFICINAS sin
+# techo (interior real): Anthony pasea → «tapiar los baños»: la puerta del baño y tablones que se clavan → «torretas»: brotan en los
+# cubículos → «frascos de sangre»: cada empleado deja el suyo → «gen del traidor»: el escáner los cuenta → ★ «mirarlo a los ojos»: Anthony
+# pasa y todos se dan la vuelta y se tapan → sellos de las 4 prohibiciones (HUD); el extraterrestre de la fila cae ante la torreta.
+HH = DIO("hh_fabrica")
+OF = dict(uv=HH["uv"], centro=[2240, 3024], escala=.0022, estiraY=1.0, n="hh_oficinas_abierto")
+
+
+def _T1():
+    a, b, c_ = "p15_1", "p15_2", "p15_3"
+    g0, g1 = F(a) - M, E(c_) + M + .1
+    tN, tFab, tHH, tAnt = W(a, "norte"), W(a, "fabrica"), W(a, "h&h") if any(_n(w["w"]).startswith("hh") for w in FR[a]["words"]) else W(a, "tools") - .3, W(a, "anthony")
+    tDue, tMur, tRobo, tHer = W(a, "dueno"), W(a, "murio"), W(a, "robo"), W(a, "herencia")
+    tVida, tVeng, tMan, tTap, tBan = W(b, "vida"), W(b, "venganza"), W(b, "mando"), W(b, "tapiar"), W(b, "banos")
+    tTor, tOfi, tPed, tFra, tSan, tGen, tTra = W(b, "torretas"), W(b, "oficinas"), W(b, "pedia"), W(b, "frascos"), W(b, "sangre"), W(b, "gen"), W(b, "traidor")
+    tPro, tMir, tOjo, tMas, tCar, tExt, tFla, tFlan = (W(c_, "prohibido"), W(c_, "mirarlo"), W(c_, "ojos"), W(c_, "masones"), W(c_, "carpinteros"),
+                                                       W(c_, "extraterrestres"), W(c_, "flamencos"), W(c_, "flandes"))
+    U = HH["uv"]; T0, T1_ = tN - .1, F(b) - .45
+    PUE, LET, LET2, LET3 = pt(HH, -19398, 112560), pt(HH, -19398, 112708), pt(HH, -19161, 114334), pt(HH, -18592, 113792)
+    LK = [.496, .2698]                                                   # lucky38_wl de WastelandNV
+    RL = (tHH + .75, T1_)                                                # relieve solo para «el medio hermano… le robó la herencia»; antes, la fábrica de pie sobre el mapa
+    c = [MAPA()] + ESCENARIO(HH, pintado=True, tramos=[RL], pie=False) + EN_MAPA(HH, T0, T1_ + .2, tierra=(U, 6.0, 4.6), tex="asphaltwasteland01", tam=.8, tono=(120, 112, 96), pausa=RL, oculta=r"stripwall|rubblepile05|otbldgdestroy02|utilitypolewire|ibeam03|rubblepileedgingcorner01|gourd|metalplank|barrier03\.?00[0-9]|barrier03|junkdoor|boxcarwall03|otbldgdescorner0[46]|tllamppost01\.?007|subcouchdirty01", t1=round(T1_ + .1, 3), op=[[T0, 1], [T1_ - .02, 1], [T1_ + .1, .3]])
+    # letreros que se encienden
+    for i, (p, dy) in enumerate(((LET, .3), (LET3, .24), (LET2, .24))):
+        c.append(luzp(p, dy, [[tHH + .18 * i, 0], [tHH + .18 * i + .06, 1.6], [tHH + .18 * i + .14, .2], [tHH + .18 * i + .24, 1.5], [tAnt - .6, 1.5], [tAnt - .25, .6], [T1_ - .4, .6], [T1_, 0]], color="#ffd27a", dist=.7))
+    c.append(actor("anthony", PUE, tAnt - .35, T1_ + .1, [[tAnt - .35, "habla"], [tRobo - .1, "senala"], [tHer + .2, "vigila"]], giro=172, S=HH))
+    # el Lucky 38 de su hermano, en su sitio real: se enciende y se apaga cuando le quitan la herencia
+    c.append(cosa("lucky38_torre", LK, tDue + .15, T1_ + .5, alto=2.8, entra="sube", giro=0, mancha="auto", op=[[tDue + .15, 0], [tDue + .35, 1], [T1_ + .1, 1], [T1_ + .5, 0]]))
+    c.append(luzp(mas(LK, .8, 1.2), 2.2, [[tDue, 0], [tDue + .5, 2.2], [tRobo + .2, 2.2], [tHer + .3, .1], [T1_, 0]], color="#ff9d5c", dist=3.2, decae=1.5))
+    for i in range(18):                                                    # ★ los billetes vuelan en fila de una casa a la otra
+        t0 = tRobo - .35 + .042 * i; t1 = t0 + .85; PD = mas(PUE, .125 + .062 * (i % 3) + .006 * (i // 6), .135 + .034 * ((i // 3) % 2))          # y se quedan apilados junto a él
+        X = [LK[0] + (PUE[0] - LK[0]) * .5 + .005 * math.sin(i * 2.1), LK[1] + (PUE[1] - LK[1]) * .5 + .003 * math.cos(i * 1.7)]
+        c.append(cosa("fajo_verde", LK, t0, T1_ + .1, ancho=.42, mancha=False, camina=[[t0, *LK], [(t0 + t1) / 2, *X], [t1, *PD]], frente=(-6, 5, 9, -8, 3, 12)[i % 6],
+                      dy=[[t0, 1.7], [(t0 + t1) / 2, 1.9 + .12 * (i % 3)], [t1, round(.003 + .0165 * (i // 6), 4)]], tumba=[[t0, 0], [t1, 360]], zoom=[[t0, 1], [(t0 + t1) / 2, .8], [t1, .131]], realceTex=.45, vuelve="el MISMO fajo, en fila"))
+    c.append(luzp(mas(PUE, .24, .36), .22, [[tRobo + .8, 0], [tHer, .32], [T1_ - .2, .32], [T1_, 0]], color="#fff2d8", dist=.9))          # el dinero caía en la sombra del edificio
+    c.append(luzp(mas(PUE, .08, .14), .12, [[tRobo + .8, 0], [tHer, .1], [T1_ - .2, .1], [T1_, 0]], color="#ffe08a", dist=.6))
+    # la planta de oficinas, sin techo
+    s0, s1 = F(b) + .05, g1 - 1.15
+    c.append(ciudad(OF, "hh_oficinas_abierto", s0, s1 + .4, oculta="utlcat|toolbox01"))
+    c.append(polvo(s0, 1.0, poligono=ovalo(U, .036, .036, 24), n=60, trozos=0, tam=.6, vel=.5, sube=.4, color="#8fa58a", op=.5, semilla=8))
+    q = lambda x, y: pt(OF, x, y)
+    PAS = [[1200, 3330], [1700, 3205], [2368, 3205], [2368, 2600], [2368, 3150]]                      # su ronda por el pasillo
+    tp = [tVida, tVida + .9, tVeng + .2, tMan + .1]
+    c.append(actor("anthony", q(*PAS[0]), tVida - .5, tBan + 1.4, [[tVida - .5, "camina"], [tMan - .1, "grita"]], S=OF,
+                   camina=[[tp[0] - .5, *q(1250, 3250)], [tp[1], *q(1700, 3205)], [tp[2], *q(2230, 3205)], [tp[3], *q(2368, 3080)]]))
+    # los baños: la puerta de verdad y tres tablones que la tapian
+    B0 = q(2368, 3262)
+    c.append(cosa("puerta_bano", B0, s0 + .4, tMir - .2, escala=OF["escala"] * 1.35, giro=0, entra="sube"))
+    for i, (dy, gi) in enumerate(((.05, 8), (.13, -11), (.21, 5))):
+        t0 = tTap + .28 * i
+        c.append(cosa("tablon_a", mas(B0, -.107, .035), t0, tMir - .2, ancho=.34, giro=0, dy=[[t0, dy + .5], [t0 + .16, dy]], mancha=False,
+                      vuelve="otro tablón del MISMO tapiado"))
+        c.append(polvo(t0 + .16, .3, punto=mas(B0, 0, .05), radio=.1, n=8, trozos=2, tam=.04, vel=.16, sube=.08, color="#c9b088", op=.4, semilla=20 + i))
+    # las torretas brotan en los cubículos
+    TT = [(2790, 3050), (2885, 2714), (2470, 2690), (2460, 3225)]          # 25-dic: libres de sillas y escritorios
+    for i, (x, y) in enumerate(TT):
+        t0 = tTor + .17 * i
+        c.append(cosa("torreta_pie", q(x, y), t0, s1 + .2, escala=OF["escala"] * 1.0, entra="sube", mancha=.2, vuelve="otra torreta de la MISMA guardia",
+                      giro=[[t0, 120], [t0 + .7, 120], [t0 + 1.5, 190], [tPed + .5, 150], [tExt - .2, 200 + 10 * i], [tExt + .25, 180]]))
+        c.append(luzp(q(x, y), .16, [[t0 + .3, 0], [t0 + .4, .5], [s1 - .3, .4], [s1, 0]], color="#ff3b2a", dist=.35))
+    # los empleados: cada uno deja su frasco de sangre
+    EM = [("empleado", 2590, 3170, 180), ("empleado_2", 2735, 3000, 190), ("empleado", 2590, 2870, 170), ("empleado_2", 2735, 2740, 185), ("empleado", 2590, 2630, 175)]
+    for i, (n, x, y, gi) in enumerate(EM):
+        t0 = tPed - .3 + .16 * i
+        tv = tMir + .16 * i                                           # ★ se dan la vuelta conforme él pasa
+        c.append(actor(n, q(x, y), t0, s1 + .2, [[t0, "quieto"], [tFra - .2 + .15 * i, "camina"], [tFra + .45 + .15 * i, "quieto"], [tv, "teme"]], S=OF,
+                       giro=[[t0, gi], [tv, gi], [tv + .35, gi - 165]], vuelve="los MISMOS empleados"))
+        tf = tFra + .12 * i
+        c.append(cosa("frasco_sangre", mas(q(x, y), .10, .06), tf, tMir + .3, escala=OF["escala"] * 1.2, dy=[[tf, .55], [tf + .28, .02]], mancha=False,
+                      vuelve="otro frasco, de otro empleado", realceTex=.35))
+    # «gen del traidor»: el escáner recorre la fila
+    c.append(dict(tipo="haz", desde=[*mas(q(2660, 3400), .1, -.9), 2.2], camina=[[tGen - .35, *q(2660, 3240)], [tTra - .1, *q(2660, 2380)], [tTra + .5, *q(2740, 2560)]],
+                  t0=tGen - .35, t1=tMir - .1, radio=.42, radioFin=.24, color="#8dff7a", intensidad=26, op=.55))
+    # ★ «mirarlo a los ojos»: Anthony recorre el pasillo de cubículos
+    c.append(actor("anthony", q(2665, 3300), tPro - .35, s1 + .2, [[tPro - .35, "camina"], [tMas - .25, "senala"], [tExt - .1, "grita"], [tFla, "vigila"]], S=OF,
+                   camina=[[tPro - .35, *q(2665, 3310)], [tMas - .25, *q(2665, 2840)]]))
+    c.append(luzp(q(2665, 3000), .7, [[tPro - .3, 0], [tPro + .2, 1.6], [s1 - .4, 1.4], [s1, 0]], color="#fff0cf", dist=1.7))
+    # «extraterrestres»: uno se coló en la fila y las torretas lo encuentran
+    XA = q(2650, 2715)
+    c.append(cosa("alien_pie", XA, tExt - .55, tFla + .5, escala=OF["escala"] * 1.05, giro=185, entra="sube", mancha=.22, realceTex=.35, golpes=[tExt + .42, tExt + .56, tExt + .7],
+                  tumba=[[tExt + .62, 0], [tExt + 1.0, -86]], op=[[tExt - .55, 0], [tExt - .35, 1], [tFla, 1], [tFla + .45, 0]]))
+    c.append(dict(tipo="rayos", estilo="proyectil", color="#ff5a3a", colorCola="#c01810", tam=.07, chispaTam=.04, luzInt=.5, luzDist=.6,
+                  disparos=[dict(de=q(*TT[k % 3]), a=XA, t0=tExt + .3 + .13 * k, t1=tExt + 1.2, dur=.1, arco=0, dyDe=.17, dyA=.16, cola=.5, impTam=.01, luz=(k == 0)) for k in range(4)]))
+    for m in c:                                                            # la planta pisa 5 centésimas por encima del mapa: si no, el mapa asoma por el suelo
+        if m.get("tipo") == "modelo" and m["t0"] >= F(b) - .6:
+            m["dy"] = [[k[0], round(k[1] + .05, 3)] for k in m["dy"]] if isinstance(m.get("dy"), list) else round(m.get("dy", 0) + .05, 3)
+    c.append(cielo([RL], arriba="#1d2c20", abajo="#a59a66"))
+    cam_ = [cam(g0, U[0], U[1] + .03, 26, 60, 0),
+            cs(tN + 1.1, U, 7.2, 42, -8, .1), cs(tFab + .5, U, 5.0, 28, -14, .15),
+            cs(tHH + .5, LET, 2.3, 30, 12, .24), cs(tAnt + .7, PUE, .95, 11, 17, .1, 20), cs(tDue - .25, PUE, .95, 12, 12, .1, 18),
+            cs(tDue + .8, [(U[0] + LK[0]) / 2, .256], 9.6, 34, 6, .5), cs(tRobo + .7, [(U[0] + LK[0]) / 2, .2555], 8.0, 31, -4, .6), cs((tRobo + tHer) / 2 + .42, mas(PUE, .1, .5), 5.2, 47, -7, .4), cs(tHer + .2, mas(PUE, .1, .08), 1.35, 19, -8, .1, 28), cs(T1_ - .3, mas(PUE, .1, .08), 1.2, 18, -5, .1, 28),
+            cs(T1_ + .1, U, 5.6, 40, -4, .1),
+            cs(s0 + .9, mas(U, .1, .1), 7.6, 52, -6), cs(tVeng, q(2000, 3150), 3.2, 40, -10, .1),
+            cs(tTap - .1, mas(B0, 0, .06), 1.3, 34, 7, .12), cs(tBan + .3, mas(B0, 0, .08), 1.3, 33, 3, .1),
+            cs(tTor + .5, q(2700, 2830), 3.3, 47, -13, .1), cs(tPed, q(2670, 2850), 2.5, 40, -7, .1),
+            cs(tFra + .5, q(2660, 2840), 1.7, 27, 9, .12), cs(tTra + .2, q(2660, 2810), 1.75, 32, 15, .12),
+            cs(tMir - .1, q(2660, 2960), 1.35, 27, 4, .13), cs(tOjo + .2, q(2665, 2880), 1.05, 26, -4, .14),
+            cs(tCar, q(2650, 2760), 1.8, 28, -12, .15), cs(tExt + .1, mas(XA, 0, -.1), 1.35, 36, -8, .15), cs(tFla + .1, q(2640, 2860), 1.7, 37, -5, .12),
+            cs(s1 - .2, U, 7.0, 52, -3), cam(g1, U[0], U[1] + .02, 17, 60, 0)]
+    hud = [dict(tipo="zona", t=g0, texto="NEW VEGAS NORTE"), dict(tipo="anio", t=g0, valor=2281), dict(tipo="anio", t=F(b), valor=2020), dict(tipo="anio", t=tFra - .1, valor=2022), dict(tipo="anio", t=tPro - .1, valor=2023),
+           dict(tipo="marcador", ancla="fabrica", t0=tHH - .1, t1=tDue - .3, titulo="H&H Tools", sub="Fábrica de herramientas · Las Vegas Norte", largo=70),
+           dict(tipo="marcador", ancla="lucky", t0=tDue + .3, t1=T1_ - .1, titulo="Lucky 38", sub="Robert House, el dueño del Strip", largo=50, lado="abajo"),
+           dict(tipo="marcador", ancla="anthony", t0=tAnt + .15, t1=tDue - .2, titulo="Anthony House", sub="El medio hermano", largo=60, lado="abajo"),
+           dict(tipo="marcador", ancla="puerta", t0=tHer - .25, t1=T1_ - .05, titulo="La herencia", sub="Se la queda Anthony", largo=60),
+           dict(tipo="aviso", t0=tTap - .1, t1=tTor - .1, texto="BAÑOS TAPIADOS", sub="Aviso a los empleados · 14 de mayo de 2020"),
+           dict(tipo="fichas_adn", t0=tFra - .1, t1=tMir - .25, xy=(1430, 200), titulo="PRUEBA DE SANGRE", marcas=[tFra + .12 * i for i in range(5)], busca=tGen - .2, halla=tTra,
+                sello="¿GEN DEL TRAIDOR?"),
+           dict(tipo="prohibiciones", t0=tPro - .1, t1=g1, xy=(96, 150), titulo="PROHIBIDO", filas=[(tMir, "ojos", "MIRARLO A LOS OJOS"), (tMas, "mason", "MASONES"), (tCar, "martillo", "CARPINTEROS"),
+                (tExt, "alien", "EXTRATERRESTRES"), (tFla, "flandes", "FLAMENCOS")], nota=(min(tFlan - .2, g0 + 37.1), "(los de Flandes)"))]
+    toma("T1", g0, g1, c, cam_, hud, sol=[40, 34, 30], focoRango=.16, near=.006, sobreSuelo=.03,
+         desenfoque=[[g0, 12], [tFab, 5], [tAnt, 3], [tDue + .5, 5], [tVeng, 4], [tMir, 3], [s1, 4], [g1, 12]],
+         anclas=anclas(fabrica=[*LET, .42], lucky=[*LK, .9], anthony=[*PUE, .02], puerta=[*mas(PUE, .19, .15), .06]),
+         estrella=["«le robó toda la herencia» → los fajos de antes de la guerra vuelan en fila del Lucky 38 a la puerta de Anthony y la torre se queda a oscuras → principio 2 (acción que cruza el mapa)",
+                   "«prohibido mirarlo a los ojos» → Anthony recorre los cubículos y cada empleado se da la vuelta y se tapa a su paso → principio 1 (reacción en cadena)"])

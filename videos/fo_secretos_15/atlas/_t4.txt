@@ -1,0 +1,112 @@
+
+
+# ====================================================================== T4 · p12_1..p12_4 · el Lonesome Drifter y su padre (~43 s)
+# El lago seco de El Dorado: brotan el anuncio de Sunset Sarsaparilla y el campamento REAL (drifter_wl), él toca junto a la fogata → «lo contratan para el casino, y
+# se van»: por el mapa, los viajeros van y vienen del lago al Strip sin pararse → «su padre»: cae la tarde y ★ una SOMBRA con sombrero, larguísima, cubre
+# al músico y se retira → «la guitarra, y una Mágnum» → «salva a cualquier desconocido»: sobre el mapa, un perseguido, el Forastero que aparece,
+# un disparo y nadie → «ni una carta»: contador en cero → «V.A.T.S.»: la mira sobre el músico, el Forastero sale de la nada y te apunta A TI →
+# «No les dio tiempo»: se deshace a medio hacer.
+DC = DIO("drifter_camp")
+
+
+def _T4():
+    a, b, d, f_ = "p12_1", "p12_2", "p12_3", "p12_4"
+    g0, g1 = F(a) - M, E(f_) + M + .35
+    tAnu, tSar, tLag, tMus, tGui, tDri, tCasi, tCon, tCas, tVan = (W(a, "anuncio"), W(a, "sarsaparilla"), W(a, "lago"), W(a, "musico"), W(a, "guitarra"), W(a, "drifter"), W(a, "casi"),
+                                                                  W(a, "contratan"), W(a, "casino"), W(a, "van"))
+    tPre, tCue, tPad, tTip, tMis, tAba, tMad, tSolo, tCos, tGu2, tMag, tCua = (W(b, "preguntas"), W(b, "cuenta"), W(b, "padre"), W(b, "tipo"), W(b, "misterioso"), W(b, "abandono"), W(b, "madre"),
+        W(b, "solo"), W(b, "cosas"), W(b, "guitarra"), W(b, "magnum"), W(b, "cuarenta"))
+    tNom, tFal, tSen, tApa, tSal, tVid, tDes, tSeva, tHij, tCar = (W(d, "nombre"), W(d, "falta"), W(d, "senor"), W(d, "aparece"), W(d, "salva"), W(d, "vida"), W(d, "desconocido"), W(d, "va", 0), W(d, "hijo"), W(d, "carta"))
+    tDir, tMas, tApu, tVat, tApar, tFor, tMat, tTi, tNo, tTie = (W(f_, "director"), W(f_, "mas"), W(f_, "apuntabas"), W(f_, "v.a.t.s"), W(f_, "apareciera"), W(f_, "forastero"), W(f_, "matara"),
+        WE(f_, "ti") + .05, W(f_, "no"), W(f_, "tiempo"))
+    U, STR = DC["uv"], [.492, .2577]
+    A, B, D = (tAnu - .3, tCasi - .1), (F(b) - .05, tNom - .5), (tMas - .35, g1 - .85)
+    q = lambda x, y: pt(DC, x, y)
+    DR, FO, AN = q(40109, 13986), q(40004, 14107), q(40090, 14329)
+    GS_ = 180                                                                 # rumbo de la silla del juego
+    SB = (tPre + .55, tMad + .55)                                              # la sombra del padre cae sobre el relieve de verdad (momento fuerte)
+    c = [MAPA()] + ESCENARIO(DC, [SB], pie=False, pintado=True) + ESCENARIO(DC, [D], semilla=8, suave=True, vuelve="el MISMO campamento, ya de noche") + EN_MAPA(DC, *A, tierra=(U, 4.6, 3.8), tex="crackeddirtwastes01", tam=2.6, semilla=6, oculta="rockcanyon") + EN_MAPA(DC, *B, pausa=SB, tierra=(U, 4.6, 3.8), tex="crackeddirtwastes01", tam=2.6, semilla=6, oculta="rockcanyon", vuelve="el MISMO campamento, que la voz vuelve a nombrar")
+    # el músico, en sus tres apariciones (es el mismo hombre)
+    c.append(actor("drifter", DR, A[0] + .45, A[1] + .3, [[A[0] + .45, "sentado"]], S=DC, giro=GS_))
+    OF = [[A[0] + .8, 0], [A[0] + 1.2, 1], [A[1] - .2, 1], [A[1] + .1, 0], [B[0] + .8, 0], [B[0] + 1.2, 1], [B[1] - .2, 1], [B[1] + .1, 0], [D[0] + .8, 0], [D[0] + 1.2, 1], [D[1] - .2, 1], [D[1] + .1, 0]]
+    c.append(dict(tipo="llama_s15", puntos=[[*FO, .045, .30]], n=7, ancho=.5, halo=.42, op=OF))
+    c.append(luzp(FO, .24, [[t_, round(.95 * k_, 3)] for t_, k_ in OF], color="#ff9a4a", dist=1.5))
+    c.append(luzp(mas(AN, 0, 1.1), 1.2, [[tSar - .15, 0], [tSar - .08, 1.1], [tSar + .02, .2], [tSar + .12, 1.2], [A[1] - .2, 1.0], [A[1], 0]], color="#ffd8a0", dist=3.2))
+    c.append(polvo(tLag - .1, 1.8, punto=mas(U, -1.6, .5), radio=1.0, n=26, tam=.7, vel=1.3, sube=.2, color="#c9b98c", op=.2, semilla=74))      # la racha de polvo del lago seco
+    c.append(polvo(tGui + .1, 1.2, punto=FO, radio=.08, n=14, tam=.05, vel=.15, sube=1.3, color="#ffb45a", op=.9, semilla=75))
+    # «lo contratan para el casino, y se van»: el camino del lago al Strip, ida y vuelta, sin pararse
+    RT = [U, [.655, .505], [.612, .452], [.560, .375], [.515, .300], STR]
+    c.append(ruta(RT, tCasi, tCas - tCasi + .3, color="#ffd27a", op=[[tCasi, 1], [F(b) - .1, 1], [F(b) + .4, 0]]))
+    for i, n in enumerate(("mensajero_libre", "empleado_2", "khan", "mensajero_libre")):
+        t0 = tCasi + .1 + .22 * i; t1 = F(b) + .15
+        K = [[round(t0 + (t1 - t0) * k / 6, 3), *a_lo_largo(RT, .20 + .12 * i + .46 * k / 6)] for k in range(7)]
+        c.append(actor(n, K[0][1:], t0, t1, [[t0, "camina", 1.3]], esc=PL * 1.05, camina=K, vuelve="otro que pasa de largo"))
+    # B · «su padre»: la sombra
+    c.append(actor("drifter_pie", mas(DR, -.30, .14), B[0] + .35, B[1] + .25, [[B[0] + .35, "quieto"], [tPre, "habla"], [tMis, "mira"], [tAba, "quieto"], [tSolo, "habla"]], S=DC, giro=[[B[0], 160], [tPad, 172], [tMis, 184], [tSolo, 150]], oculta="swm|magnumpistol",
+                   vuelve="el MISMO músico, de pie"))
+    c.append(actor("mensajero_libre", mas(DR, -.74, -.28), B[0] + .4, B[1] + .25, [[B[0] + .4, "quieto"], [tPre - .3, "asoma"], [tMis + .2, "quieto"], [tSolo + .3, "saquea"]], S=DC, giro=[[B[0], 265], [tMis, 250]],
+                   vuelve="el MISMO Mensajero", posa="escucha"))
+    # el Forastero está DETRÁS de la cámara: solo se ve su sombra real, con el sol bajo a su espalda
+    SO = [[tPad - .5, *mas(DR, .25, 5.2)], [tTip + .2, *mas(DR, .08, 2.55)], [tAba, *mas(DR, .08, 2.5)], [tMad + .9, *mas(DR, 1.6, 6.8)]]
+    so = lambda K: [[round(t_ - g0, 3), *mas(DR, *p_)] for t_, p_ in K]
+    c.append(dict(tipo="sombra_s15", tex=f"{R}/atlas/texturas/sombra_forastero.png", ancho=1.0, ensancha=1.2, pies=so([(tPad - .5, (1.5, 4.6)), (tTip + .15, (.45, 2.7)), (tAba, (.36, 2.5)), (tMad + .7, (2.4, 5.4))]),
+                  cabeza=so([(tPad - .5, (.6, 2.4)), (tTip + .15, (-.16, .36)), (tAba, (-.24, -.02)), (tMad + .7, (1.5, 3.0))]), op=[[tPad - .5, 0], [tPad - .3, .82], [tMad + .3, .82], [tMad + .7, 0]]))          # su silueta real, tendida en el suelo
+    c.append(polvo(tTip, 1.6, punto=mas(DR, .4, 1.6), radio=.5, n=18, tam=.35, vel=.6, sube=.2, color="#c9a878", op=.18, semilla=76))
+    # las dos cosas que dejó
+    c.append(cosa("guitarra_nv", mas(DR, .02, .155), tCos - .2, B[1] + .1, alto=.336, giro=[[tCos - .2, 150], [tGu2 - .05, 184]], decorado=True, dy=[[tCos - .2, .45], [tGu2 - .05, .0]], tumba=[[tCos - .2, 0], [tGu2 - .05, -25]], mancha=False, realceTex=.3))
+    c.append(luzp(mas(DR, .15, .5), .6, [[tGu2 - .1, 0], [tGu2 + .1, .5], [tMag, .3], [B[1], 0]], color="#ffc27a", dist=.9))
+    MG = mas(U, -.38, .75)                                                   # sobre su saco de dormir
+    c.append(cosa("magnum_44", MG, tMag - .15, B[1] + .1, ancho=.17, giro=24, dy=[[tMag - .15, .5], [tMag + .15, .064]], mancha=.21, sombraSuelo=.017, manchaForma=[1.0, .5], realceTex=.4, ancla="magnum"))
+    c.append(luzp(mas(MG, .2, .3), .4, [[tMag, 0], [tMag + .3, .25], [B[1] - .3, .25], [B[1], 0]], color="#fff0d0", dist=1.0))
+    # C · sobre el mapa: el perseguido, el disparo y nadie
+    X = mas(U, -4.6, 3.0)
+    c.append(actor("empleado_2", mas(X, -3.2, .5), tNom + .2, F(f_) + .6, [[tNom + .2, "camina", 2.1], [tApa - .1, "teme"], [tSeva, "quieto"]], esc=PL, camina=[[tNom + .2, *mas(X, -3.4, .4)], [tApa - .1, *mas(X, 1.35, -.4)], [tSal + .1, *mas(X, 2.0, -.3)]], vuelve="un desconocido cualquiera"))
+    c.append(actor("demonio_2", mas(X, -4.7, 1.0), tNom + .35, tSeva + .8, [[tNom + .35, "huye"], [tVid + .1, "muere"]], esc=PL, camina=[[tNom + .35, *mas(X, -4.9, 1.1)], [tVid + .1, *mas(X, -1.75, .5)]], golpes=[tVid + .08],
+                   vuelve="el que lo persigue"))
+    PF = mas(X, .85, .75)                                                    # en medio de los dos: el salvado queda DETRÁS de él, fuera de la línea de tiro
+    c.append(actor("forastero", PF, tApa - .12, tSeva + .35, [[tApa - .12, "apunta"], [tSal + .1, "dispara"], [tDes, "quieto"], [tSeva - .1, "camina"]], esc=PL * 1.08, camina=[[tApa - .12, *mas(PF, .02, .0)], [tSeva - .1, *PF], [tSeva + .75, *mas(PF, .9, 1.0)]],
+                   op=[[tApa - .12, 0], [tApa + .1, 1], [tSeva + .14, 1], [tSeva + .34, 0]], ancla="forastero_c"))
+    for t_, uv_, s_ in ((tApa - .12, PF, 71), (tSeva + .15, mas(PF, .5, .2), 72)):
+        c.append(polvo(t_, .8, punto=uv_, radio=.35, n=16, tam=.55, vel=.35, sube=1.0, color="#a8b0a0", op=.28, semilla=s_))
+    c.append(dict(tipo="rayos", estilo="proyectil", color="#ffe7a8", colorCola="#ff9a3c", tam=.13, chispaTam=.08, luzInt=9, luzDist=4,
+                  disparos=[dict(de=mas(PF, -.75, -.12), a=mas(X, -1.52, .52), t0=tVid - .04, t1=tVid + 1.2, dur=.12, arco=.02, dyDe=1.09, dyA=.74, cola=.5, impTam=.5)], op=[[tVid + .16, 1], [tVid + .3, 0]]))
+    c.append(dict(tipo="region", poligono=circulo(U, .012, 40), color="#0d1a10", borde="#ffc04a", elev=.03, opMax=.6, op=[[tHij - .1, 0], [tHij + .2, 1], [D[0], 1], [D[0] + .4, 0]]))
+    c.append(actor("drifter_pie", mas(U, 0, .2), tSeva + .55, D[0] + .35, [[tSeva + .55, "quieto"], [tHij - .1, "mira"], [tCar, "habla"]], esc=PL * 1.15, giro=[[tHij, 172], [tCar, 188]], vuelve="el hijo, solo en su lago"))
+    # D · V.A.T.S.
+    c.append(actor("drifter", DR, D[0] + .75, D[1] + .3, [[D[0] + .75, "sentado"]], S=DC, giro=GS_))
+    PV = mas(DR, .40, .42)
+    VA = [[tApar - .1, "apunta"], [tMat, "dispara"], [tTi + .15, "apunta"]]
+    c.append(actor("forastero", PV, tApar - .1, tNo + .15, VA, S=DC, giro=[[tApar - .1, 235], [tMat - .1, 190], [tNo, 186]], op=[[tApar - .1, 0], [tApar + .12, 1], [tNo, 1], [tNo + .12, 0]], realceTex=.28))
+    c.append(actor("forastero", PV, tNo, D[1] + .2, [[tNo, "apunta"]], S=DC, giro=186, espectral=dict(color="#6fe08a", borde="#3aa85a", int=.2, op=.8), mancha=False, op=[[tNo, 0], [tNo + .12, 1], [tTie, .75], [tTie + .55, 0]], posa="se deshace a medio hacer"))
+    c.append(polvo(tApar - .1, .7, punto=PV, radio=.12, n=14, tam=.16, vel=.2, sube=.4, color="#a8b0a0", op=.3, semilla=73))
+    c.append(luzp(mas(PV, -.08, .3), .42, [[tMat + .12, 0], [tMat + .16, 1.1], [tMat + .34, 0], [tTi - .02, 0], [tTi + .02, 1.3], [tTi + .24, 0]], color="#ffdf9a", dist=1.4))
+    c.append(polvo(tTie + .1, 1.0, punto=PV, radio=.1, n=34, trozos=0, tam=.12, vel=.25, sube=1.1, color="#8dffa8", op=.9, semilla=77))
+    c.append(cielo([A], arriba="#3a5a6a", abajo="#e0c890", niebla="#9a8a60", dens=.016))
+    c.append(cielo([B], arriba="#38203a", abajo="#f0884a", niebla="#7a4a3a", dens=.02))
+    c.append(cielo([D], arriba="#0c2416", abajo="#5fa86a", niebla="#24462c", dens=.02))
+    cam_ = [cam(g0, U[0], U[1] + .01, 17, 57, 0), cs(tAnu + .35, mas(AN, 0, .2), 5.6, 31, -14, .4), cs(tSar + .5, mas(AN, .1, .3), 4.2, 27, -17, .42), cs(tMus, mas(DR, -.08, 0), 2.0, 27, -5, .3),
+            cs(tDri + .1, DR, 1.3, 26, 9, .3), cs(tCasi + .4, mas(U, -1.4, -1.0), 10.5, 41, 9, .4), cs(tCas, a_lo_largo(RT, .70), 17, 47, 2, .3), cs(tVan + .3, a_lo_largo(RT, .66), 15.5, 45, -5, .3),
+            cs(tPre + .5, mas(DR, -.45, .1), 1.9, 27, -13, .25), cs(tPad, mas(DR, -.4, .1), 2.1, 26, -6, .2), cs(tMis + .4, mas(DR, -.35, .15), 2.4, 36, 0, .12), cs(tMad + .3, mas(DR, -.3, .1), 2.0, 28, 5, .2),
+            cs(tGu2 + .1, mas(DR, -.08, .05), 1.2, 27, 15, .28, 32), cs(tMag + .35, MG, 1.0, 40, -8, .06, 24), cs(B[1] - .7, MG, .95, 36, -14, .06, 21), cs(B[1] - .1, mas(MG, -.6, .4), 3.4, 40, -10, .1, 30), cs(tNom + .45, mas(X, -1.2, .1), 8.4, 36, -3, .6), cs(tApa + .1, mas(X, .2, .3), 6.6, 27, 10, .7),
+            cs(tVid + .2, mas(X, .2, .3), 5.8, 26, 3, .7), cs(tSeva + .5, mas(X, .8, .3), 6.6, 28, 11, .7), cs(tHij + .3, mas(U, .2, 0), 6.6, 32, 2, 1.25), cs(tDir, mas(U, .2, 0), 6.0, 31, -6, 1.3),
+            cs(tMas + .3, DR, 5.0, 30, -10, .1), cs(tMas + 1.0, DR, 2.4, 17, -11, .28), cs(tVat + .1, DR, 1.35, 9, 0, .3), cs(tFor, mas(DR, .19, .2), 1.5, 11, 6, .27), cs(tTi + .1, mas(PV, -.06, 0), 1.0, 8, 2, .29), cs(tTie + .3, mas(PV, 0, 0), 1.3, 14, -7, .28),
+            cs(D[1] - .05, U, 4.4, 38, -3), cam(g1, U[0], U[1] + .01, 13, 58, 0)]
+    hud = [dict(tipo="zona", t=g0, texto="LAGO SECO EL DORADO"), dict(tipo="anio", t=g0, valor=2281),
+           dict(tipo="marcador", ancla="anuncio", t0=tAnu + .1, t1=tLag - .1, titulo="Sunset Sarsaparilla", sub="Anuncio de antes de la guerra", largo=50),
+           dict(tipo="marcador", ancla="seco", t0=tLag, t1=tGui - .1, titulo="El Dorado Dry Lake", sub="Lago seco", largo=60),
+           dict(tipo="marcador", ancla="sombra", t0=tTip + .3, t1=tAba + .45, titulo="Su padre", sub="Los abandonó", largo=60),
+           dict(tipo="marcador", ancla="drifter", t0=tDri - .3, t1=tCasi - .1, titulo="Lonesome Drifter", sub="El hijo del Forastero Misterioso", largo=60),
+           dict(tipo="marcador", ancla="strip", t0=tCas - .1, t1=F(b) - .05, titulo="Casino The Tops", sub="Teatro Aces", largo=60, lado="abajo"),
+           dict(tipo="marcador", ancla="magnum", t0=tMag + .05, t1=B[1] - .6, titulo="Mágnum .44", sub="Y la guitarra: todo lo que dejó", largo=40),
+           dict(tipo="marcador", ancla="forastero_c", t0=tApa + .15, t1=tSeva - .1, titulo="¿?", sub="El juego nunca dice el nombre", largo=50),
+           dict(tipo="cartas", t0=tHij - .15, t1=tDir + .5, ancla="lago", titulo="CARTAS A SU HIJO", sella=tCar),
+           dict(tipo="vats_s15", t0=tApu, t1=tApar + .35, ancla="blanco", titulo="LONESOME DRIFTER", partes=[(0, -215, "95"), (-230, -10, "82"), (230, -10, "82"), (0, 130, "91")], elige=tVat + .25),
+           dict(tipo="fogonazo", tiros=[tMat + .14, tTi], t1=tNo + .1, texto="TU SALUD", cae=tTi),
+           dict(tipo="sello", t0=tTie - .05, t1=g1 - .5, l1="NO LES DIO TIEMPO", l2="Idea del director, nunca terminada", xy=(560, 330), giro=-6, color="#ffc04a", escala=.8)]
+    SOL["T4"] = [[g0, [40, 30, 34]], [B[0], [40, 30, 34]], [tPad - .6, [4, 11, 40]], [B[1] - .3, [4, 11, 40]], [B[1] + .3, [40, 30, 34]], [g1, [40, 30, 34]]]      # la tarde: sol a ras a la espalda de la cámara
+    toma("T4", g0, g1, c, cam_, hud, sol=[40, 30, 34], focoRango=.16, near=.008, sobreSuelo=.04,
+         desenfoque=[[g0, 12], [tMus, 3.5], [tCas, 5], [tPad, 3.5], [tMag, 4], [tApa, 4], [tDir, 5], [tVat, 2.5], [tTie, 3], [g1, 12]],
+         anclas=anclas(anuncio=[*AN, 1.35], drifter=[*DR, .5], strip=[*STR, .1], lago=[*mas(U, 0, .2), 2.5], blanco=[*DR, .29], seco=[*mas(DR, .62, .12), .03], sombra=[*mas(DR, .02, .62), .02]),
+         estrella=["«Un tipo misterioso, que los abandonó» → con el sol bajo, la sombra real del Forastero llega desde detrás de la cámara, cubre a su hijo y se retira sin que se le vea → principio 3 (lo que no se enseña)",
+                   "«y te matara a ti» → el Forastero deja de mirar al músico, gira hacia la cámara y dispara → principio 2 (rompe la cuarta pared)",
+                   "«No les dio tiempo» → se vuelve un modelo a medio hacer y se deshace con el arma en alto → principio 8 (remate)"])

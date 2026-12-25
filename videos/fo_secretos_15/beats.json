@@ -1,0 +1,938 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.017,
+  "tipo": "video",
+  "texto": "Buenos días, Yermo. Aquí Radio Yermo, con la señal limpia y la boca floja. En Fallout tres te subes a un tren.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.017,
+  "t1": 16.636,
+  "tipo": "video",
+  "texto": "Se cierran las puertas, arranca, y cruzas la ciudad por debajo. Pues ese tren no existe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.636,
+  "t1": 25.24,
+  "tipo": "video",
+  "texto": "Es una prenda de ropa. Y el que la lleva puesta eres tú. Hoy, quince secretos de Fallout que se te pasaron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.24,
+  "t1": 34.001,
+  "tipo": "video",
+  "texto": "El tren es el número uno. Empezamos con un jefe que mandó tapiar los baños. Número quince.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.001,
+  "t1": 42.288,
+  "tipo": "video",
+  "texto": "El hermano de Mister House. Al norte de New Vegas hay una fábrica de herramientas, H&H Tools.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.288,
+  "t1": 51.335,
+  "tipo": "video",
+  "texto": "Era de Anthony House, el medio hermano del dueño del Strip. Cuando murió el padre, Anthony le robó a Robert toda la herencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.335,
+  "t1": 61.275,
+  "tipo": "video",
+  "texto": "Y se pasó la vida esperando la venganza. Mandó tapiar los baños, puso torretas en las oficinas, y pedía a sus empleados frascos de sangre,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.275,
+  "t1": 68.838,
+  "tipo": "video",
+  "texto": "para encontrar el gen del traidor. Estaba prohibido mirarlo a los ojos. Y hablar con masones,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.838,
+  "t1": 78.257,
+  "tipo": "video",
+  "texto": "con carpinteros, con extraterrestres, o con flamencos. Los de Flandes. Insurgent escribió, sobre el fin del mundo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 78.257,
+  "t1": 85.144,
+  "tipo": "video",
+  "texto": "bueno, al menos no hay que ir a trabajar. Insurgent, tú estuviste en esa fábrica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.144,
+  "t1": 94.144,
+  "tipo": "video",
+  "texto": "Su último mensaje termina así: si eres mi hermano, nos vemos en el infierno. Y Robert House nunca le hizo nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.144,
+  "t1": 102.93,
+  "tipo": "video",
+  "texto": "Se dedicó a hacerse rico. Toda una vida esperando una venganza. La venganza era esa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.93,
+  "t1": 110.684,
+  "tipo": "video",
+  "texto": "Número catorce. La tumba de Chance. New Vegas empieza con un tiro en la cabeza. El tuyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 110.684,
+  "t1": 120.177,
+  "tipo": "video",
+  "texto": "Junto a Benny hay unos Grandes Khans. Pero del grupo que salió a buscarte, faltaba uno. Al norte de Goodsprings, entre unas rocas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 120.177,
+  "t1": 128.097,
+  "tipo": "video",
+  "texto": "hay una tumba sin marcar en el mapa. Es de Chance, un Khan que no hablaba desde la matanza de Bitter Springs.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.097,
+  "t1": 138.951,
+  "tipo": "video",
+  "texto": "Su historia no está en el juego: está en un cómic oficial que se llama All Roads. De camino a emboscarte, se toparon con una banda de Demonios.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.951,
+  "t1": 145.231,
+  "tipo": "video",
+  "texto": "Chance cargó contra ellos él solo, y dobló con las manos el cañón de un lanzallamas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.231,
+  "t1": 151.953,
+  "tipo": "video",
+  "texto": "Quedó malherido. Y Benny le dejó a mano una droga, para que terminara él mismo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 151.953,
+  "t1": 162.506,
+  "tipo": "video",
+  "texto": "Si llevas una pala, y sobrevives a los cazadores que rondan por ahí, en la tumba está su cuchillo. Todavía tiene la sangre de esa pelea.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.506,
+  "t1": 172.368,
+  "tipo": "video",
+  "texto": "Benny enterró a dos ese viaje. Tú fuiste el que salió. Número trece. La radio del lobo solitario.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.368,
+  "t1": 181.028,
+  "tipo": "video",
+  "texto": "Este me toca de cerca. Al sur de Goodsprings hay un remolque viejo, lleno de antenas. Se llama Lone Wolf Radio,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.028,
+  "t1": 189.329,
+  "tipo": "video",
+  "texto": "y adentro hay equipo de radio, botellas vacías, y una pared pintada. Dice: todos se han ido.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.329,
+  "t1": 199.587,
+  "tipo": "video",
+  "texto": "Estoy completamente solo. Que todo termine. Por internet corrió la leyenda de una misión borrada, con un asesino en serie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 199.587,
+  "t1": 206.596,
+  "tipo": "video",
+  "texto": "El director del juego contestó: es completamente inventado. La verdad es más rara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 206.596,
+  "t1": 215.256,
+  "tipo": "video",
+  "texto": "La diseñadora se inspiró en un hombre real, que cada sábado se paraba en una esquina de su universidad, con micrófono y bocina,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.256,
+  "t1": 222.354,
+  "tipo": "video",
+  "texto": "a contar conspiraciones del gobierno. April nos saluda desde Goodsprings, nueva en el Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.354,
+  "t1": 231.928,
+  "tipo": "video",
+  "texto": "April, estás a un paseo de ese remolque. Si oyes a alguien hablando solo, no soy yo. Un hombre solo, en un cuarto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 231.928,
+  "t1": 242.362,
+  "tipo": "video",
+  "texto": "hablándole a nadie por un micrófono. No sé de qué me suena. Número doce. El hijo del Forastero Misterioso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 242.362,
+  "t1": 249.242,
+  "tipo": "video",
+  "texto": "Junto a un anuncio de Sunset Sarsaparilla, en un lago seco, hay un músico sentado con su guitarra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.242,
+  "t1": 258.338,
+  "tipo": "video",
+  "texto": "Se llama Lonesome Drifter, y casi todos lo contratan para el casino, y se van. Pero si le preguntas, te cuenta de su padre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.338,
+  "t1": 268.81,
+  "tipo": "video",
+  "texto": "Un tipo misterioso, que los abandonó a él y a su madre. Solo le dejó dos cosas: la guitarra, y una Mágnum cuarenta y cuatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 268.81,
+  "t1": 273.69,
+  "tipo": "video",
+  "texto": "El juego nunca dice el nombre. No hace falta: ese señor aparece,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 273.69,
+  "t1": 282.769,
+  "tipo": "video",
+  "texto": "le salva la vida a cualquier desconocido, y se va. A su hijo, ni una carta. El director del juego quería algo más:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 282.769,
+  "t1": 292.468,
+  "tipo": "video",
+  "texto": "que si le apuntabas al músico en V.A.T.S., apareciera el Forastero, y te matara a ti. No les dio tiempo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 292.468,
+  "t1": 299.134,
+  "tipo": "video",
+  "texto": "Y cuando el Drifter canta en el casino, la voz es de ese mismo director, Josh Sawyer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 299.134,
+  "t1": 309.144,
+  "tipo": "video",
+  "texto": "El mejor ángel de la guarda del Yermo. Y el peor padre. Número once. El rancho de Ulises.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.144,
+  "t1": 317.199,
+  "tipo": "video",
+  "texto": "Al este de Nipton pasas junto a un rancho abandonado, con un molino. Entras, saqueas, y sigues.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.199,
+  "t1": 328.398,
+  "tipo": "video",
+  "texto": "Acabas de saquear la casa de Ulises, el mensajero que te espera al final de Lonesome Road. El que rechazó llevar el chip de platino, y por eso te tocó a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.398,
+  "t1": 333.898,
+  "tipo": "video",
+  "texto": "En la versión en inglés se llama Wolfhorn Ranch, y no te enteras de nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 333.898,
+  "t1": 342.957,
+  "tipo": "video",
+  "texto": "En la versión en español, el mapa dice Campamento Ulises. El traductor nos contó el secreto, y no le hicimos caso.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 342.957,
+  "t1": 354.437,
+  "tipo": "video",
+  "texto": "Y en la colina hay una tumba. Si te acercas, se oyen susurros. No es él. Ulises iba a ser tu compañero, y lo cortaron por falta de espacio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 354.437,
+  "t1": 362.93,
+  "tipo": "video",
+  "texto": "Esa tumba es la despedida de los que lo escribieron. Le hicieron un funeral antes de presentártelo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 362.93,
+  "t1": 367.78,
+  "tipo": "video",
+  "texto": "Número diez. El final en el que tú destruyes el Mojave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 367.78,
+  "t1": 378.84,
+  "tipo": "video",
+  "texto": "En Dead Money, la expansión del casino Sierra Madre, al final bajas a la bóveda, y el Padre Elijah llega por ti. Casi todos lo matan, o lo dejan encerrado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 378.84,
+  "t1": 387.396,
+  "tipo": "video",
+  "texto": "Pero hay una tercera salida: decirle que sí. Si te unes a él, la partida se acaba ahí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.396,
+  "t1": 394.356,
+  "tipo": "video",
+  "texto": "Años después, una nube roja empieza a cubrir el Mojave. Nadie sabe de dónde salió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 394.356,
+  "t1": 401.614,
+  "tipo": "video",
+  "texto": "Dentro hay fantasmas a los que no les hacen nada las balas, y luces que salen de Helios Uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 401.614,
+  "t1": 411.816,
+  "tipo": "video",
+  "texto": "Y para terminar, un cohete de REPCONN se estrella contra la presa Hoover y suelta la nube encima de todos. La República y la Legión se retiran.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 411.816,
+  "t1": 422.896,
+  "tipo": "video",
+  "texto": "Solo quedan dos personas vivas ahí dentro. Elijah, y tú. Al final, la guerra por la presa la ganaron un viejo y un cartero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.896,
+  "t1": 427.478,
+  "tipo": "video",
+  "texto": "Número nueve. La otra voz de Galaxy News Radio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 427.478,
+  "t1": 438.82,
+  "tipo": "video",
+  "texto": "En Fallout tres, Three Dog es la voz del Yermo Capital. Y el juego te deja matarlo. La radio no se apaga. Alguien más agarra el micrófono:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 438.82,
+  "t1": 447.502,
+  "tipo": "video",
+  "texto": "Margaret, la técnica. Y está de un humor de perros. Dice: solo les voy a poner música, porque soy la técnica,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 447.502,
+  "t1": 455.86,
+  "tipo": "video",
+  "texto": "y un imbécil mató a nuestro locutor. Hurra. El imbécil eres tú, por cierto. Y nunca la vas a ver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.86,
+  "t1": 464.122,
+  "tipo": "video",
+  "texto": "No tiene cuerpo en el juego: solo existe en la radio. Neko andaba por la Commonwealth con Piper, y se suscribió para",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 464.122,
+  "t1": 471.504,
+  "tipo": "video",
+  "texto": "no perder esta radio dentro de los refugios. Margaret nunca tuvo un oyente así. Se le nota.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 471.504,
+  "t1": 481.137,
+  "tipo": "video",
+  "texto": "Por favor, no maten a los locutores. No lo digo por nadie en especial. Número ocho. Rockopolis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 481.137,
+  "t1": 489.137,
+  "tipo": "video",
+  "texto": "En la radio de Three Dog pasan una radionovela: las aventuras de Herbert Dashwood y Argyle, su mayordomo necrófago.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 489.137,
+  "t1": 499.071,
+  "tipo": "video",
+  "texto": "Y hablan de una ciudad secreta, escondida detrás de una roca. Suena a cuento para niños, pero el señor Dashwood existe de verdad:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 499.071,
+  "t1": 506.481,
+  "tipo": "video",
+  "texto": "es un viejito que vive en la Torre Tenpenny. Y la ciudad también. Al oeste del mapa, sin marcador,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 506.481,
+  "t1": 514.299,
+  "tipo": "video",
+  "texto": "hay una pared de piedra con banderines de colores. La roca es la puerta. Adentro ya no hay ciudad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 514.299,
+  "t1": 525.047,
+  "tipo": "video",
+  "texto": "Los esclavistas se la llevaron entera. Solo queda un cuerpo, junto a un cabezón de Vault-Tec: es Argyle. Nunca salió de ahí.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 525.047,
+  "t1": 532.781,
+  "tipo": "video",
+  "texto": "Y Dashwood sigue esperándolo. Puedes volver a la torre, y contárselo. Te da la llave de su caja fuerte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 532.781,
+  "t1": 542.421,
+  "tipo": "video",
+  "texto": "Es la recompensa más triste de Fallout. Número siete. Las cartas de amor del señor Burke.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 542.421,
+  "t1": 550.321,
+  "tipo": "video",
+  "texto": "Burke es el tipo del sombrero que te paga por volar Megatón con todos adentro. Puedes aceptar, puedes denunciarlo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.321,
+  "t1": 559.071,
+  "tipo": "video",
+  "texto": "o puedes enamorarlo. Si juegas con una mujer y tienes la ventaja Viuda Negra, lo convences de perdonar al pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 559.071,
+  "t1": 565.562,
+  "tipo": "video",
+  "texto": "Burke se va. Y días después empiezan a llegar cartas a la cantina de Moriarty.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 565.562,
+  "t1": 575.832,
+  "tipo": "video",
+  "texto": "Son cuatro. En la primera promete mandar por ti. En la segunda, el dolor lo paraliza. En la tercera te llama su pajarito cantor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 575.832,
+  "t1": 583.253,
+  "tipo": "video",
+  "texto": "Y en la cuarta te deja: dice que está muy ocupado construyendo un mundo mejor para la humanidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 583.253,
+  "t1": 593.479,
+  "tipo": "video",
+  "texto": "Y hablando de ventajas, DarkRonin nos corrigió, y con toda la razón del mundo: con la de corazón de niño, el Wazer Wifle te lo dan gratis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.479,
+  "t1": 602.886,
+  "tipo": "video",
+  "texto": "El hombre que quería borrar un pueblo con una bomba atómica, terminó contigo por carta. Hay niveles de cobardía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.886,
+  "t1": 610.165,
+  "tipo": "video",
+  "texto": "Número seis. La iglesia enterrada. En Fallout cuatro, en la orilla del Mar Resplandeciente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 610.165,
+  "t1": 617.743,
+  "tipo": "video",
+  "texto": "donde casi se acaba el mapa, asoma un techo en la arena. Debajo hay una iglesia completa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 617.743,
+  "t1": 628.238,
+  "tipo": "video",
+  "texto": "No tiene puerta. Un árbol cayó y rompió el techo, y se entra bajando por ahí. Adentro te esperan los fieles. Necrófagos, todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 628.238,
+  "t1": 636.186,
+  "tipo": "video",
+  "texto": "Pero la trampa está afuera. En cuanto entras, el juego hace aparecer un sanguinario arriba, junto a la salida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.186,
+  "t1": 643.63,
+  "tipo": "video",
+  "texto": "Philip nos escucha con su servoarmadura T sesenta puesta. Philip, para esta misa no te la quites.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 643.63,
+  "t1": 652.558,
+  "tipo": "video",
+  "texto": "Entras por el techo, y sales rezando. Interrumpimos la transmisión. El caballero Styr, de la Hermandad del Acero,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 652.558,
+  "t1": 662.658,
+  "tipo": "video",
+  "texto": "quiere patrullar con el Faderator, el rifle prohibido. Solo espera que la Elder no se enoje. Styr, este mensaje lo oye todo el Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 662.658,
+  "t1": 671.435,
+  "tipo": "video",
+  "texto": "Suerte con la Elder. Y ya que confesamos: de cada cien personas que oyen esta radio, solo cinco están suscritas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 671.435,
+  "t1": 678.91,
+  "tipo": "video",
+  "texto": "Ese es el secreto peor guardado de la lista. Se arregla con un botón. Número cinco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 678.91,
+  "t1": 687.144,
+  "tipo": "video",
+  "texto": "La hermana de Red Tourette. Hay dos bandas de saqueadores en Fallout cuatro que seguro limpiaste sin leer nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 687.144,
+  "t1": 696.284,
+  "tipo": "video",
+  "texto": "La de Red Tourette, en un almacén de raciones. Y la de Tower Tom, en la cervecería Beantown. Pero lee las terminales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 696.284,
+  "t1": 704.705,
+  "tipo": "video",
+  "texto": "Tom secuestró a Lily, la hermana de Red, y pedía comida a cambio de mantenerla viva. Un día Lily se soltó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 704.705,
+  "t1": 714.915,
+  "tipo": "video",
+  "texto": "Tom le quiso dar en la pierna, y la mató. Y siguió escribiendo cartas, haciéndose pasar por ella, para que la comida siguiera llegando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 714.915,
+  "t1": 722.273,
+  "tipo": "video",
+  "texto": "El cuerpo lo escondió en los tanques de cerveza. Anotó que mejoró el sabor. Red nunca lo supo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 722.273,
+  "t1": 728.882,
+  "tipo": "video",
+  "texto": "Si matas a Tom primero, en la terminal de ella verás que cree que Lily logró escapar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 728.882,
+  "t1": 739.268,
+  "tipo": "video",
+  "texto": "Lo más amable que puedes hacer es no contárselo. Y no pedir cerveza. Número cuatro. El Fantasma de Fens.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 739.268,
+  "t1": 749.187,
+  "tipo": "video",
+  "texto": "A la vuelta de Diamond City, en un callejón, hay una alcantarilla. Abajo, antes de la guerra, un asesino en serie montó su museo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 749.187,
+  "t1": 757.147,
+  "tipo": "video",
+  "texto": "Esqueletos acomodados: uno pescando con un cráneo en el anzuelo, otro con cabeza de brahmán y sombrero de hongo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 757.147,
+  "t1": 762.711,
+  "tipo": "video",
+  "texto": "En la pared, cruces de gis. Es la cuenta de los muertos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 762.711,
+  "t1": 774.228,
+  "tipo": "video",
+  "texto": "Y cuatro cintas, dedicadas al detective que lo perseguía. En la primera, lo invita a bajar solo. En la última dice: yo no quería hacerte daño, detective.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 774.228,
+  "t1": 781.057,
+  "tipo": "video",
+  "texto": "Ahora estás aquí conmigo, y tenemos todo el tiempo del mundo para conocernos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 781.057,
+  "t1": 792.464,
+  "tipo": "video",
+  "texto": "El detective resolvió el caso. Nadie se enteró, porque sigue allá abajo. Número tres. El hombre que te sigue desde el principio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 792.464,
+  "t1": 800.024,
+  "tipo": "video",
+  "texto": "Deacon, el espía del Ferrocarril, te lo presentan en su cuartel secreto. Pero tú ya lo habías visto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 800.024,
+  "t1": 806.403,
+  "tipo": "video",
+  "texto": "Varias veces. Era un guardia de Diamond City, cuando Piper discute con el alcalde.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 806.403,
+  "t1": 816.541,
+  "tipo": "video",
+  "texto": "Era un vagabundo en Goodneighbor, oyendo el discurso de Hancock. Era un cliente en la Guarida de los Recuerdos. Y era un caravanero en Bunker Hill.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 816.541,
+  "t1": 824.779,
+  "tipo": "video",
+  "texto": "Cambia de ropa y de peinado. Lo que nunca se quita son los lentes oscuros. Llevaba todo el juego investigándote.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 824.779,
+  "t1": 833.389,
+  "tipo": "video",
+  "texto": "Y hablando de cuentos. Big D Angelo dice que el AX noventa, ese rifle que no está en el juego, él sí lo tiene.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 833.389,
+  "t1": 842.596,
+  "tipo": "video",
+  "texto": "Que se lo dio un necrófago. Claro que sí. Deacon también quiere hacerse pasar por el presidente. Pero él es espía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 842.596,
+  "t1": 850.43,
+  "tipo": "video",
+  "texto": "El mejor espía de la Commonwealth. Y su disfraz son unos lentes de sol. Bajo techo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 850.43,
+  "t1": 858.536,
+  "tipo": "video",
+  "texto": "Número dos. Los cuervos. En Fallout cuatro hay cuervos por todas partes. Nadie los mira.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 858.536,
+  "t1": 867.459,
+  "tipo": "video",
+  "texto": "No salen en la brújula, y no los puedes apuntar en V.A.T.S. Algunos no son cuervos. Son sintéticos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 867.459,
+  "t1": 877.065,
+  "tipo": "video",
+  "texto": "El Instituto los llama vigilantes: pájaros fabricados, que mandan lo que ven, en vivo, a su oficina de seguridad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 877.065,
+  "t1": 887.045,
+  "tipo": "video",
+  "texto": "Deacon te lo advierte de pasada, y suena a paranoia. Pero en los archivos del juego quedó una lista que nunca se usó, con los puntos que espiaban.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 887.045,
+  "t1": 893.051,
+  "tipo": "video",
+  "texto": "Había cuatro en Diamond City, tres en Goodneighbor, y uno en Covenant.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 893.051,
+  "t1": 903.294,
+  "tipo": "video",
+  "texto": "Fíjate en los ojos. Los de verdad los tienen grises. Los del Instituto, rojos. Llevas cientos de horas buscando al Instituto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 903.294,
+  "t1": 911.684,
+  "tipo": "video",
+  "texto": "El Instituto te vio llegar desde una rama. Número uno. El tren que llevas puesto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 911.684,
+  "t1": 918.554,
+  "tipo": "video",
+  "texto": "En Broken Steel, la expansión de Fallout tres, reparas el metro presidencial, debajo de la Casa Blanca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 918.554,
+  "t1": 928.28,
+  "tipo": "video",
+  "texto": "Te subes al vagón, le das al botón, y el tren te lleva hasta la base aérea Adams. Internet cuenta que ese vagón es un sombrero,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 928.28,
+  "t1": 936.659,
+  "tipo": "video",
+  "texto": "en la cabeza de un personaje que corre escondido bajo las vías. Es una historia buenísima, pero es falsa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 936.659,
+  "t1": 946.41,
+  "tipo": "video",
+  "texto": "Cuando alguien abrió los archivos, encontró el tren entre la ropa. Es una pieza de armadura. Y no va en la cabeza: va en el brazo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 946.41,
+  "t1": 953.13,
+  "tipo": "video",
+  "texto": "Tampoco la lleva ningún personaje escondido. Cuando le das al botón, el juego te viste con el vagón,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 953.13,
+  "t1": 960.792,
+  "tipo": "video",
+  "texto": "y te mueve a ti por el túnel, con la cámara fija. No vas en el tren. Tú eres el tren.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 960.792,
+  "t1": 970.853,
+  "tipo": "video",
+  "texto": "En los archivos se llama armadura del vagón de metro. Está guardado junto a los guantes y los sombreros. El viaje más largo de Fallout tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 970.853,
+  "t1": 979.671,
+  "tipo": "video",
+  "texto": "Y lo hiciste con un tren en la manga. Nuke nos escribió que con estos videos le volvieron las ganas de jugar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 979.671,
+  "t1": 987.411,
+  "tipo": "video",
+  "texto": "Pues ya tienes quince razones para volver a entrar. Dime en los comentarios cuál no sabías: todos se leen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 987.411,
+  "t1": 995.711,
+  "tipo": "video",
+  "texto": "Y si tus secretos favoritos llevan dragones, pásate por Crónicas de Tamriel, nuestro canal hermano. Te lo dejo aquí al final.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 995.711,
+  "t1": 1005.625,
+  "tipo": "video",
+  "texto": "Esto fue Radio Yermo. Suscríbete. Y si un cuervo se te queda viendo, salúdalo de mi parte.",
+  "clip_s": 8
+ }
+]

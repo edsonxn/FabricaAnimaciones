@@ -1,0 +1,8 @@
+# -*- coding: utf-8 -*-
+"""Tomas del KIT ATLAS 3D (Pip-Boy) de «Los 15 SECRETOS de Fallout que se te pasaron» (Radio Yermo, 24-dic-2026).
+Andamiaje de videos/fo_armas_nunca/atlas/tomas.py; las TOMAS son nuevas. Piso de calidad §R73 + acabado PRO/AAA (atlas3d_capas §12-§13).
+Escenarios reales a la medida de los actores (pueblos.py) y personajes animados del juego (personas.py): decorado y gente guardan la
+proporción del juego (persona = 128 unidades). Cada toma en SEGUNDOS GLOBALES anclados a las PALABRAS de la voz (`../timeline.json`).
+  python atlas/tomas.py                → atlas/tomas/*.json + _lista.json + _hud.json + _ventanas.json + _eventos2d.json
+  SIN_MEJORAS=1 python atlas/tomas.py  → las mismas sin el acabado PRO/AAA (prueba con/sin)
+"""

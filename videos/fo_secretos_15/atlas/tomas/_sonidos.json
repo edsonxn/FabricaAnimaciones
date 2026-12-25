@@ -1,0 +1,260 @@
+{
+ "PISTAS": [
+  {
+   "sfx": "at_00_billetes",
+   "en": 48.671,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_01_luz_off",
+   "en": 50.354,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_02_tabla_1",
+   "en": 54.32,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_03_tabla_2",
+   "en": 55.234,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_04_torreta",
+   "en": 56.952,
+   "vol": 1.334
+  },
+  {
+   "sfx": "at_05_menu",
+   "en": 62.767,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_06_marca",
+   "en": 66.391,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_07_marca",
+   "en": 68.051,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_08_marca",
+   "en": 69.151,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_09_marca",
+   "en": 70.511,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_10_laser",
+   "en": 70.951,
+   "vol": 1.334
+  },
+  {
+   "sfx": "at_11_cae",
+   "en": 71.541,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_12_marca",
+   "en": 72.071,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_13_rifle_1",
+   "en": 127.209,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_14_rifle_2",
+   "en": 127.38,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_15_rifle_2",
+   "en": 127.72,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_16_flama",
+   "en": 138.638,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_17_metal",
+   "en": 141.927,
+   "vol": 1.884
+  },
+  {
+   "sfx": "at_18_jeringa",
+   "en": 148.384,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_19_pala",
+   "en": 152.758,
+   "vol": 1.679
+  },
+  {
+   "sfx": "at_20_cazadores",
+   "en": 154.411,
+   "vol": 1.679
+  },
+  {
+   "sfx": "at_21_cazadores",
+   "en": 155.211,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_22_pala",
+   "en": 157.358,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_23_estatica",
+   "en": 177.017,
+   "vol": 1.334
+  },
+  {
+   "sfx": "at_24_metal",
+   "en": 181.244,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_25_botellas",
+   "en": 183.523,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_26_viento",
+   "en": 186.068,
+   "vol": 1.334
+  },
+  {
+   "sfx": "at_27_luz_off",
+   "en": 192.985,
+   "vol": 1.884
+  },
+  {
+   "sfx": "at_28_viento",
+   "en": 242.541,
+   "vol": 1.059
+  },
+  {
+   "sfx": "at_29_forastero",
+   "en": 259.179,
+   "vol": 1.334
+  },
+  {
+   "sfx": "at_30_magnum",
+   "en": 274.664,
+   "vol": 1.679
+  },
+  {
+   "sfx": "at_31_cae",
+   "en": 275.423,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_32_vats",
+   "en": 285.057,
+   "vol": 1.679
+  },
+  {
+   "sfx": "at_33_vats_sel",
+   "en": 285.476,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_34_magnum",
+   "en": 289.253,
+   "vol": 1.884
+  },
+  {
+   "sfx": "at_35_magnum",
+   "en": 290.103,
+   "vol": 2.113
+  },
+  {
+   "sfx": "at_36_metal",
+   "en": 312.7,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_37_billetes",
+   "en": 314.647,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_38_ficha",
+   "en": 324.646,
+   "vol": 1.926
+  },
+  {
+   "sfx": "at_39_ficha",
+   "en": 326.876,
+   "vol": 1.926
+  },
+  {
+   "sfx": "at_40_menu",
+   "en": 336.21,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_41_tumba",
+   "en": 344.459,
+   "vol": 2.371
+  },
+  {
+   "sfx": "at_42_luz_off",
+   "en": 352.503,
+   "vol": 1.884
+  },
+  {
+   "sfx": "at_43_viento",
+   "en": 387.075,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_44_rifle_1",
+   "en": 395.538,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_45_rifle_2",
+   "en": 396.259,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_46_rifle_1",
+   "en": 396.978,
+   "vol": 1.496
+  },
+  {
+   "sfx": "at_47_paneles",
+   "en": 398.692,
+   "vol": 1.679
+  },
+  {
+   "sfx": "at_48_turbina",
+   "en": 399.453,
+   "vol": 1.189
+  },
+  {
+   "sfx": "at_49_despegue",
+   "en": 402.883,
+   "vol": 1.679
+  },
+  {
+   "sfx": "at_50_bomba",
+   "en": 405.478,
+   "vol": 2.113
+  }
+ ],
+ "_nota": "segundos absolutos; copiar atlas/sonidos/at_NN_*.mp3 a sfx/; ya van agachados contra la voz real"
+}

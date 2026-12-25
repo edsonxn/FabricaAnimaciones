@@ -1,0 +1,68 @@
+
+
+# ====================================================================== T3 · p13_1..p13_2 · Lone Wolf Radio (~17 s)
+# Goodsprings → la brújula baja al sur y brota el cerro REAL con el remolque y sus antenas → «antenas»: emiten en anillos → ★ «Adentro»: el
+# remolque se despega del cerro, pierde el techo y GIRA hasta enseñar la pared de adentro: radios, botellas y la pintada (posiciones del .esm), con su
+# dueño al micrófono → «todos se han ido»: las siluetas de su gente salen y se deshacen → «solo»: queda él → «que todo termine»: se desvanece y se apaga la luz.
+LW = DIO("lone_wolf")
+
+
+def _T3():
+    a, b = "p13_1", "p13_2"
+    g0, g1 = F(a) - M, E(b) + M + .25
+    tToc, tSur, tGoo, tRem, tVie, tLle, tAnt, tLon, tAde, tEqu, tBot, tVac, tPar, tPin = (W(a, "toca"), W(a, "sur"), W(a, "goodsprings"), W(a, "remolque"), W(a, "viejo"), W(a, "lleno"),
+        W(a, "antenas"), W(a, "lone"), W(a, "adentro"), W(a, "equipo"), W(a, "botellas"), W(a, "vacias"), W(a, "pared"), W(a, "pintada"))
+    tDic, tTod, tIdo, tEst, tSol, tQue, tTer = W(b, "dice"), W(b, "todos"), W(b, "ido"), W(b, "estoy"), W(b, "solo"), W(b, "que"), W(b, "termine")
+    U, GS, e = LW["uv"], L["goodsprings"], LW["escala"]
+    P0 = tRem - .15                                                     # de «remolque» a «Radio» va de pie sobre el mapa
+    A = (tAde - .72, tQue - .62)                                        # 3D grande ≤ 14 s: «Que todo termine» = el sitio se hunde y queda la señal muriendo
+    tFi = A[1] - .15
+    RC = dict(uv=pt(LW, -70816, -30382), centro=[-70816, -30382], escala=e, estiraY=1.0)
+    r = lambda x, y: pt(RC, x, y)
+    c = [MAPA()] + EN_MAPA(LW, P0, A[1] + .2, tierra=(U, 4.4, 3.2), tex="dirtwastes01", tam=2.0, baja=A[1] - A[0] - .4, oculta="cliff|rockcanyon") + ESCENARIO(LW, [A], oculta="antenna|bottlecap", vuelve="la pared del MISMO cerro")
+    # el mapa ya habla de ondas al empezar: la señal sale de Goodsprings hacia el sur
+    c.append(dict(tipo="ondas_nv", u=GS[0], v=GS[1], t0=g0 + .1, t1=tGoo + .6, radio=2.6, n=3, cada=.8, color="#ffc04a"))
+    c.append(dict(tipo="ondas_nv", u=U[0], v=U[1], t0=tQue, t1=tTer + .6, radio=2.0, n=1, cada=1.6, color="#7a5a22", vuelve="la MISMA señal, que se apaga"))
+    # el remolque: cerrado hasta «Adentro»; ahí se despega, gira media vuelta y pierde el techo
+    tG0, tG1 = tAde - .15, tEqu + .75
+    GI = [[A[0], 0], [tG0, 0], [tG0 + (tG1 - tG0) * .35, 42], [tG0 + (tG1 - tG0) * .7, 118], [tG1, 158], [tFi, 172]]
+    DY = [[A[0], 0], [tG0, 0], [tG1 - .3, .62], [A[1] - .05, .62], [A[1] + .55, 0]]
+    R1 = dict(u=RC["uv"][0], v=RC["uv"][1], escala=e, nivel=0, mancha=False, giro=GI, dy=DY, decorado=True, _sol=True)
+    c.append(dict(tipo="modelo", gltf=MF + "sec_lone_remolque.glb", t0=P0 + .1, t1=tG1 + .1, entra="sube", op=[[P0 + .1, 1], [tG0 + .5, 1], [tG1, 0]], **R1))
+    c.append(dict(tipo="modelo", gltf=MF + "sec_lone_remolque_abierto.glb", t0=tG0 + .45, t1=A[1] + .3, op=[[tG0 + .45, 1], [A[1] - .3, 1], [A[1] + .2, 0]], **R1))
+    c.append(polvo(tG0, .9, punto=RC["uv"], radio=1.5, n=46, trozos=14, tam=.26, vel=.5, sube=.4, color="#a98f74", op=.6, semilla=17))
+    # antenas: anillos de señal desde sus puntas reales
+    for i, (x, y, h) in enumerate(((-71134, -30596, 1.25), (-71038, -30410, 1.2), (-71019, -30385, 1.3))):
+        c.append(dict(tipo="onda_aire", u=r(x, y)[0], v=r(x, y)[1], dy=h, t0=tLle + .35 * i, t1=tG0 + .1, color="#ffc04a", radio=.5, cada=1.1))
+    # su dueño, dentro del remolque (gira con él): sentado a la radio, solo
+    def dentro(x, y, t):
+        gi = math.radians(float(np.interp(t, [k[0] for k in GI], [k[1] for k in GI]))); X, Y = (x + 70816) * e, -(y + 30382) * e
+        return mas(RC["uv"], X * math.cos(gi) + Y * math.sin(gi), -X * math.sin(gi) + Y * math.cos(gi))
+    pf = dentro(-70816 - 138, -30382 - 38, tPin); YP = alto_dio(LW, 8167) + .62                       # el piso del remolque ya levantado
+    c.append(actor("radista", pf, tG1 - .05, A[1] + .1, [[tG1 - .05, "pinta"], [tDic - .1, "sentado"]], S=LW, giro=[[tG1, -20], [tDic - .15, -20], [tDic + .35, 160]], yAbs=[[tG1, YP], [A[1], YP], [A[1] + .1, YP]], dy=.62 + 33 * e, mancha=.2,
+                   op=[[tG1 - .05, 0], [tG1 + .25, 1], [tFi, 1], [tFi + .35, .0]]))
+    c.append(luzp(dentro(-70880, -30390, tPin), .62 + .62, [[tG1 - .3, 0], [tG1, .6], [tDic, .5], [tFi, .4], [tFi + .35, .05], [A[1], 0]], color="#ffc98a", dist=1.8))
+    c.append(luzp(dentro(-70810, -30275, tPin), .62 + .42, [[tEqu + .3, 0], [tEqu + .7, 1.3], [tBot, .7], [tFi, .5], [tFi + .3, 0]], color="#8dffa8", dist=.7))
+    c.append(luzp(dentro(-71085, -30330, tPin), .62 + .3, [[tBot - .1, 0], [tBot + .25, 1.3], [tPar, .5], [tFi, .3], [tFi + .3, 0]], color="#ffb45a", dist=.7))
+    c.append(luzp(dentro(-70937, -30470, tPin), .62 + .45, [[tPar - .1, 0], [tPin, .45], [tFi, .35], [tFi + .4, 0]], color="#fff2d8", dist=.9))
+    # «todos se han ido»: su gente se aleja por el cerro y se deshace
+    for i, n in enumerate(("empleado_2", "empleado", "mensajero_libre", "empleado")):
+        t0 = tTod - .1 + .09 * i; p = mas(RC["uv"], *((-1.1, .5), (-.4, .8), (.4, .8), (1.05, .45))[i])
+        c.append(actor(n, p, t0, tEst + .25, [[t0, "camina", 1.15]], S=LW, camina=[[t0, *p], [tEst + .25, *mas(p, (-.75, -.45, .45, .75)[i], .22)]], mancha=.25,
+                       espectral=dict(color="#9fb59a", borde="#d8ffe0", int=.4, op=.6), op=[[t0, 0], [t0 + .3, .95], [tIdo + .2, .85], [tEst + .2, 0]], vuelve="los que ya no están: siluetas de su gente"))
+    c.append(cielo([A], arriba="#1a2630", abajo="#c8925a", niebla="#6b5a44", dens=.028))
+    V = mas(RC["uv"], 0, 0)
+    cam_ = [cam(g0, GS[0], GS[1], 16, 57, 0), cs(tSur + .1, mas(GS, 0, 2.5), 12.5, 50, 5), cs(tRem + .35, U, 6.2, 38, 12, .3), cs(tVie + .5, U, 4.4, 33, 18, .4),
+            cs(tAnt + .4, mas(V, -.5, 0), 3.2, 27, 24, .8), cs(tLon + .3, V, 3.9, 28, 10, .55), cs(tEqu + .2, V, 3.6, 40, -3, .8), cs(tBot + .1, V, 3.0, 46, -8, .85),
+            cs(tPar, V, 2.6, 44, -3, .95), cs(tPin + .4, dentro(-70796, -30470, tPin), 1.6, 31, 6, 1.12, 32), cs(tTod - .05, V, 4.2, 30, 12, .5),
+            cs(tIdo + .1, V, 4.0, 27, 15, .5), cs(tEst + .4, pf, 1.5, 46, 6, .95, 32), cs(tSol + .12, pf, 1.35, 44, 0, .95, 30), cs(A[1] + .1, V, 2.9, 40, 0, .8), cam(tTer, U[0], U[1], 8, 50, 2), cam(g1, U[0], U[1], 12, 56, 0)]
+    hud = [dict(tipo="zona", t=g0, texto="GOODSPRINGS"), dict(tipo="anio", t=g0, valor=2281),
+           dict(tipo="brujula", t0=tToc, t1=tRem + .6, xy=(960, 905), de=0, a=180, t_giro=tSur - .1, marca="S"),
+           dict(tipo="zona", t=tRem, texto="AL SUR DE GOODSPRINGS"),
+           dict(tipo="marcador", ancla="remolque", t0=tLon - .1, t1=tEqu - .1, titulo="Lone Wolf Radio", sub="Remolque al sur de Goodsprings", largo=70),
+           dict(tipo="onda_radio", t0=tEqu - .05, t1=tPin - .1, xy=(1510, 250), titulo="EQUIPO DE RADIO", apaga=tBot + .2, segundo=(tBot, "BOTELLAS VACÍAS")),
+           dict(tipo="pintada", t0=tDic, t1=g1 - .45, xy=(960, 905), lineas=[(tTod, tIdo + .3, "«TODOS SE HAN IDO.»"), (tEst, tSol + .35, "«ESTOY COMPLETAMENTE SOLO.»"), (tQue, tTer + .4, "«QUE TODO TERMINE.»")])]
+    toma("T3", g0, g1, c, cam_, hud, sol=[-48, 22, 34], focoRango=.17, near=.01, sobreSuelo=.04,
+         desenfoque=[[g0, 12], [tRem, 5], [tAnt, 4], [tPin, 2.5], [tSol, 3], [g1, 12]], anclas=anclas(remolque=[*V, 1.05]),
+         estrella=["«Adentro hay equipo de radio, botellas vacías, y una pared pintada» → el remolque real se despega del cerro, pierde el techo y gira media vuelta para enseñar lo que tiene adentro → principio 3 (revelación)",
+                   "«todos se han ido» → su gente sale en siluetas y se deshace; queda él solo con la lámpara, y se apaga → principio 8 (silencio)"])

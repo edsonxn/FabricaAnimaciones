@@ -535,6 +535,16 @@ async function capaDiorama(c) {
   const g = cv.getContext('2d'); g.filter = `blur(${c.suavizar || 1.2}px)`; g.drawImage(imA, 0, 0, DW, DH); g.filter = 'none';
   const pa = g.getImageData(0, 0, DW, DH).data, hD = new Float32Array(DW * DH);
   for (let i = 0; i < DW * DH; i++) hD[i] = pa[i * 4] / 255;
+  // `alturaFina` (24-dic-2026, fo_secretos_15; aditiva): PNG RGB con la altura en 16 bits (R = byte alto, G = byte bajo). Con 8 bits, una
+  // ladera suave sale en terrazas y el sol raso las dibuja como «curvas de nivel». Se desenfoca en decimales, no en el lienzo.
+  if (c.alturaFina) {
+    const imF = await cargarImg(c.alturaFina); g.clearRect(0, 0, DW, DH); g.imageSmoothingEnabled = false; g.drawImage(imF, 0, 0, DW, DH); g.imageSmoothingEnabled = true;
+    const pf = g.getImageData(0, 0, DW, DH).data, sg = c.suavizar || 1.2, R = Math.ceil(sg * 3), w = [], tmp = new Float32Array(DW * DH); let sw = 0;
+    for (let i = -R; i <= R; i++) { const x = Math.exp(-i * i / (2 * sg * sg)); w.push(x); sw += x; }
+    for (let i = 0; i < DW * DH; i++) hD[i] = (pf[i * 4] * 256 + pf[i * 4 + 1]) / 65535;
+    for (let y = 0; y < DH; y++) for (let x = 0; x < DW; x++) { let a = 0; for (let i = -R; i <= R; i++) a += w[i + R] * hD[y * DW + Math.min(DW - 1, Math.max(0, x + i))]; tmp[y * DW + x] = a / sw; }
+    for (let y = 0; y < DH; y++) for (let x = 0; x < DW; x++) { let a = 0; for (let i = -R; i <= R; i++) a += w[i + R] * tmp[Math.min(DH - 1, Math.max(0, y + i)) * DW + x]; hD[y * DW + x] = a / sw; }
+  }
   // máscara de la zona: polígono relleno y apenas difuminado (borde casi vertical = pared del bloque)
   g.clearRect(0, 0, DW, DH); g.fillStyle = '#000'; g.fillRect(0, 0, DW, DH);
   g.filter = `blur(${c.borde || 2.2}px)`; g.fillStyle = '#fff'; g.beginPath();
@@ -1892,6 +1902,7 @@ async function capaModelo(c) {
     if (c.tumba) { raiz.rotation.order = 'YXZ'; raiz.rotation.x = -claves(c.tumba, t, 0) * Math.PI / 180; }
     const ent = c.entra === 'sube' ? suave5((t - t0) / .7) : c.entra === 'cae' ? suave5((t - t0) / .5) : 1;
     const base = c.xyz ? new THREE.Vector3(...c.xyz) : P(u, v, claves(c.dy, t, 0));
+    if (c.yAbs != null) base.y = claves(c.yAbs, t, 0);   // 24-dic (fo_secretos_15): altura ABSOLUTA (número o claves) para pisar una presa o el piso de un remolque mientras camina
     if (c.vuela) base.y += Math.sin((t - t0) * (c.vuela[1] || 2.2) + (c.fase || 0)) * c.vuela[0];
     raiz.position.copy(base);
     if (c.entra === 'sube') { raiz.position.y -= (1 - ent) * altoFinal * 1.1; }
@@ -1900,6 +1911,7 @@ async function capaModelo(c) {
     raiz.scale.setScalar(Math.max(esE, 1e-3) * claves(c.zoom, t, 1));
     mancha.position.copy(c.xyz ? new THREE.Vector3(c.xyz[0], c.suelo ?? c.xyz[1], c.xyz[2]) : P(u, v, claves(c.dy, t, 0) + .06));
     mancha.position.y += c.xyz ? .05 : 0; mancha.visible = vis && c.mancha !== false;
+    if (c.yAbs != null) mancha.position.y = claves(c.yAbs, t, 0) + .004;
     if (c.mancha === 'auto') { // [Neon 21-dic-2026] sombra de contacto automática ajustada al Box3 real del modelo
       mancha.scale.set(Math.max(anchoXFinal * 1.25, .18) * ent, 1, Math.max(anchoZFinal * 1.25, .18) * ent);
       mancha.rotation.y = raiz.rotation.y; mancha.renderOrder = 6; mancha.material.opacity = .52 * ent;

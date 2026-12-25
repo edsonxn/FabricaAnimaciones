@@ -1,0 +1,379 @@
+{
+ "_tiempos": "global",
+ "T1": [
+  [
+   36.508,
+   "anio 2281"
+  ],
+  [
+   36.508,
+   "zona NEW VEGAS NORTE"
+  ],
+  [
+   40.008,
+   "marcador H&H Tools"
+  ],
+  [
+   43.038,
+   "marcador Anthony House"
+  ],
+  [
+   45.448,
+   "marcador Lucky 38"
+  ],
+  [
+   49.918,
+   "marcador La herencia"
+  ],
+  [
+   51.455,
+   "anio 2020"
+  ],
+  [
+   54.815,
+   "aviso BAÑOS TAPIADOS"
+  ],
+  [
+   59.975,
+   "anio 2022"
+  ],
+  [
+   59.975,
+   "fichas_adn PRUEBA DE SANGRE"
+  ],
+  [
+   64.898,
+   "anio 2023"
+  ],
+  [
+   64.898,
+   "prohibiciones PROHIBIDO"
+  ],
+  [
+   65.758,
+   "prohibiciones · MIRARLO A LOS OJOS"
+  ],
+  [
+   68.098,
+   "prohibiciones · MASONES"
+  ],
+  [
+   69.198,
+   "prohibiciones · CARPINTEROS"
+  ],
+  [
+   70.558,
+   "prohibiciones · EXTRATERRESTRES"
+  ],
+  [
+   72.118,
+   "prohibiciones · FLAMENCOS"
+  ]
+ ],
+ "T2": [
+  [
+   117.117,
+   "anio 2281"
+  ],
+  [
+   117.117,
+   "zona GOODSPRINGS"
+  ],
+  [
+   120.877,
+   "sin_icono "
+  ],
+  [
+   121.357,
+   "sin_icono · MARCADOR"
+  ],
+  [
+   121.807,
+   "sin_icono · NOMBRE"
+  ],
+  [
+   123.617,
+   "marcador Chance"
+  ],
+  [
+   126.437,
+   "anio 2278"
+  ],
+  [
+   126.817,
+   "zona BITTER SPRINGS"
+  ],
+  [
+   127.117,
+   "marcador Bitter Springs"
+  ],
+  [
+   131.367,
+   "pegatina ALL ROADS"
+  ],
+  [
+   135.031,
+   "anio 2281"
+  ],
+  [
+   135.031,
+   "zona AL NORTE DE GOODSPRINGS"
+  ],
+  [
+   138.091,
+   "marcador Demonios"
+  ],
+  [
+   142.771,
+   "marcador Lanzallamas"
+  ],
+  [
+   148.411,
+   "marcador Una droga"
+  ],
+  [
+   152.073,
+   "anio 2281"
+  ],
+  [
+   152.583,
+   "requisitos "
+  ],
+  [
+   152.733,
+   "requisitos · PALA"
+  ],
+  [
+   154.613,
+   "requisitos · CAZADORES"
+  ],
+  [
+   158.373,
+   "marcador Cuchillo de Chance"
+  ]
+ ],
+ "T3": [
+  [
+   172.088,
+   "anio 2281"
+  ],
+  [
+   172.088,
+   "zona GOODSPRINGS"
+  ],
+  [
+   172.928,
+   "brujula "
+  ],
+  [
+   176.308,
+   "zona AL SUR DE GOODSPRINGS"
+  ],
+  [
+   179.488,
+   "marcador Lone Wolf Radio"
+  ],
+  [
+   182.378,
+   "onda_radio EQUIPO DE RADIO"
+  ],
+  [
+   187.129,
+   "pintada "
+  ],
+  [
+   187.549,
+   "pintada · «TODOS SE HAN IDO.»"
+  ],
+  [
+   189.449,
+   "pintada · «ESTOY COMPLETAMENTE SOLO.»"
+  ],
+  [
+   191.749,
+   "pintada · «QUE TODO TERMINE.»"
+  ]
+ ],
+ "T4": [
+  [
+   0,
+   "fogonazo TU SALUD"
+  ],
+  [
+   242.082,
+   "anio 2281"
+  ],
+  [
+   242.082,
+   "zona LAGO SECO EL DORADO"
+  ],
+  [
+   243.062,
+   "marcador Sunset Sarsaparilla"
+  ],
+  [
+   245.642,
+   "marcador El Dorado Dry Lake"
+  ],
+  [
+   250.522,
+   "marcador Lonesome Drifter"
+  ],
+  [
+   253.442,
+   "marcador Casino The Tops"
+  ],
+  [
+   259.368,
+   "marcador Su padre"
+  ],
+  [
+   266.878,
+   "marcador Mágnum .44"
+  ],
+  [
+   273.24,
+   "marcador ¿?"
+  ],
+  [
+   277.96,
+   "cartas CARTAS A SU HIJO"
+  ],
+  [
+   283.819,
+   "vats_s15 LONESOME DRIFTER"
+  ],
+  [
+   291.309,
+   "sello NO LES DIO TIEMPO"
+  ]
+ ],
+ "T5": [
+  [
+   308.864,
+   "anio 2281"
+  ],
+  [
+   308.864,
+   "zona NIPTON"
+  ],
+  [
+   311.364,
+   "marcador Rancho abandonado"
+  ],
+  [
+   311.364,
+   "zona AL ESTE DE NIPTON"
+  ],
+  [
+   314.694,
+   "botin "
+  ],
+  [
+   314.844,
+   "botin · x12"
+  ],
+  [
+   315.094,
+   "botin · x24"
+  ],
+  [
+   315.344,
+   "botin · x1"
+  ],
+  [
+   318.879,
+   "marcador Ulises"
+  ],
+  [
+   321.379,
+   "zona CAMINO A LA DIVISORIA"
+  ],
+  [
+   321.579,
+   "marcador Lonesome Road"
+  ],
+  [
+   324.699,
+   "marcador Chip de platino"
+  ],
+  [
+   326.929,
+   "marcador Tú"
+  ],
+  [
+   328.418,
+   "zona AL ESTE DE NIPTON"
+  ],
+  [
+   329.078,
+   "traduce "
+  ],
+  [
+   332.338,
+   "marcador Tú"
+  ],
+  [
+   344.197,
+   "marcador Una tumba"
+  ],
+  [
+   352.417,
+   "disco ULISES · COMPAÑERO"
+  ]
+ ],
+ "T6": [
+  [
+   387.116,
+   "anio 2281"
+  ],
+  [
+   387.116,
+   "zona EL MOJAVE"
+  ],
+  [
+   389.216,
+   "contaminacion NUBE ROJA"
+  ],
+  [
+   394.476,
+   "zona HELIOS UNO"
+  ],
+  [
+   395.496,
+   "sin_dano 0"
+  ],
+  [
+   399.676,
+   "marcador Helios Uno"
+  ],
+  [
+   402.154,
+   "zona SITIO DE PRUEBAS REPCONN"
+  ],
+  [
+   402.354,
+   "marcador Cohete de REPCONN"
+  ],
+  [
+   404.314,
+   "zona PRESA HOOVER"
+  ],
+  [
+   405.124,
+   "marcador Presa Hoover"
+  ],
+  [
+   408.974,
+   "retirada "
+  ],
+  [
+   414.526,
+   "marcador Elijah"
+  ],
+  [
+   415.616,
+   "marcador Tú"
+  ]
+ ]
+}

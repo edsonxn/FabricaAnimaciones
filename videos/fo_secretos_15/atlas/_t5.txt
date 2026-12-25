@@ -1,0 +1,113 @@
+
+
+# ====================================================================== T5 · p11_1..p11_4 · el rancho de Ulises (~42 s)
+# Nipton → al este brota el rancho REAL (wolfhorn_wl), gira el molino → «Entras, saqueas, y sigues»: el Mensajero en la choza → «la casa de Ulises»: él ya
+# estaba ahí, de brazos cruzados, mirándote → «al final de Lonesome Road»: su camino en el mapa → ★ «rechazó el chip»: la ficha de platino llega a Ulises, él se aparta y
+# rueda hasta ti → «en inglés… en español»: el rótulo del mapa se reescribe → «la colina»: la tumba susurra → «iba a ser tu compañero»:
+# caminan juntos y a media colina lo cortan → «la despedida»: las velas de los que lo escribieron.
+WR, WC, WH = DIO("wolfhorn_rancho"), DIO("wolfhorn_casa"), DIO("wolfhorn_colina")
+WC = dict(WC, uv=pt(WR, *WC["centro"]))                                 # la choza crece desde su sitio exacto en el rancho (25-dic): nunca se ven dos
+
+
+def _T5():
+    a, b, d, f_ = "p11_1", "p11_2", "p11_3", "p11_4"
+    g0, g1 = F(a) - M, E(f_) + M + .35
+    tEste, tNip, tRan, tAban, tMol, tEnt, tSaq, tSig = W(a, "este"), W(a, "nipton"), W(a, "rancho"), W(a, "abandonado"), W(a, "molino"), W(a, "entras"), W(a, "saqueas"), W(a, "sigues")
+    tCasa, tUli, tMen, tEsp, tFin, tRoad, tRec, tChi, tPla, tToc, tTi = (W(b, "casa"), W(b, "ulises"), W(b, "mensajero"), W(b, "espera"), W(b, "final"), W(b, "road"), W(b, "rechazo"), W(b, "chip"),
+        W(b, "platino"), W(b, "toco"), W(b, "ti"))
+    tIng, tWol, tEnte, tEspa, tCamp, tTra, tSec, tCaso = W(d, "ingles"), W(d, "wolfhorn"), W(d, "enteras"), W(d, "espanol"), W(d, "campamento"), W(d, "traductor"), W(d, "secreto"), W(d, "caso")
+    tCol, tTum, tAce, tSus, tNoe, tUl2, tCompa, tCor, tEspa2, tEsa, tDes, tEscr = (W(f_, "colina"), W(f_, "tumba"), W(f_, "acercas"), W(f_, "susurros"), W(f_, "el", 0), W(f_, "ulises"), W(f_, "companero"),
+        W(f_, "cortaron"), W(f_, "espacio"), W(f_, "esa"), W(f_, "despedida"), W(f_, "escribieron"))
+    U, NI, PR, DV = WR["uv"], L["nipton"], L["primm"], L["canyon_wreckage"]
+    A, B, D = (tNip + .15, tEnt + .1), (tEnt - .15, tFin - .3), (tCol + .45, g1 - 1.3)
+    DR = (tSus - 1.6, D[1])                                              # la colina solo sube cuando te acercas a la tumba
+    CH, MO = pt(WR, -7384, -86288), pt(WR, -9731, -85964)
+    H = lambda x, y: pt(WC, x, y)
+    OCU = r"flagpole|polereg|scfbridge|bucket|rockcanyon06\.?004|rockcanyon14\.?001"                        # lo que se atraviesa entre la cámara y la tumba
+    c = [MAPA()] + ESCENARIO(WH, [DR], semilla=13, oculta=OCU, pintado=True, cruce=True) + (EN_MAPA(WR, A[0], B[0] + .5, n="wolfhorn_rancho_llano", oculta="powerstationblock", tierra=(U, 4.8, 3.6), tam=.9, baja=-.3, op=[[A[0], 1], [B[0] + .06, 1], [B[0] + .5, 0]]) + EN_MAPA(WC, B[0], B[1] + .35, n="wolfhorn_casa_llano", tierra=(WC["uv"], 4.0, 3.0), tam=2.0, semilla=9, entra="no", oculta="dlcpittscf", zoom=[[B[0], round(WR["escala"] / WC["escala"], 4)], [B[0] + .12, round(WR["escala"] / WC["escala"], 4)], [B[0] + .7, 1]]) +
+                    EN_MAPA(WH, D[0], DR[0] + .97, baja=.22, n="wolfhorn_colina_llano", tierra=(WH["uv"], 4.2, 3.4), tam=2.4, semilla=12, oculta=OCU + "|" + SECO, op=[[D[0], 1], [DR[0] + .8, 1], [DR[0] + .95, 0]]) + [ciudad(WH, "wolfhorn_colina_llano", D[0], DR[0] + .97, oculta=f"^(?!.*({SECO}))", op=[[D[0], 1], [DR[0] + .74, 1], [DR[0] + .75, 0]], vuelve="el MISMO sitio, por capas")])
+    # el Mensajero llega andando por el rancho, chiquito, al paso
+    pa = [[A[0] + .6, *pt(WR, -8300, -86850)], [A[1] + .2, *pt(WR, -9250, -86380)]]
+    c.append(actor("mensajero_libre", pa[0][1:], A[0] + .6, B[0] + .3, [[A[0] + .6, "camina", 1.4]], S=WR, camina=pa, esc=WR["escala"] * 1.35))
+    c.append(luzp(MO, .35, [[tMol - .2, 0], [tMol + .1, 2.0], [A[1], 0]], color="#ffd9a0", dist=1.3))
+    # entra, saquea y sigue
+    P1, P2, P3 = H(-7850, -86830), H(-7560, -86625), H(-7395, -86650)
+    c.append(actor("mensajero_libre", P1, B[0] + .45, B[1] + .3, [[B[0] + .45, "camina"], [tSaq - .15, "saquea", 1.3], [tSig, "camina"], [tCasa + .1, "quieto"], [tUli + .1, "asoma"]], S=WC,
+                   camina=[[B[0] + .45, *P1], [tSaq - .15, *P2], [tSig, *P2], [round(tSig + .3 * (tCasa + .1 - tSig), 3), *mas(P2, .15, -.055)], [tCasa + .1, *P3], [tUli + .1, *mas(P3, -.012, .002)], [B[1] + .3, *mas(P3, -.02, .003)]]))
+    for i, (n, w, al) in enumerate((("ficha", .03, 0), ("caja_municion", .13, 0), ("chapa", .026, 0))):          # lo que se lleva
+        t0 = tSaq + .1 + .22 * i
+        c.append(cosa(n, mas(P2, .27 - .11 * i, .06 + .105 * (i % 2)), B[0] + .3, t0 + .5 if n != "caja_municion" else B[1] + .3, ancho=w, mancha=.1, giro=40 * i, op=[[B[0] + .3, 0], [B[0] + .5, 1], [t0 + .3, 1], [t0 + .5, 0]] if n != "caja_municion" else [[B[0] + .3, 0], [B[0] + .5, 1], [B[1], 1], [B[1] + .3, 0]], realceTex=.4))          # la caja se queda: solo se lleva lo de dentro
+    c.append(luzp(mas(P2, .1, .5), .6, [[B[0] + .3, 0], [B[0] + .8, .7], [B[1] - .1, .6], [B[1] + .2, 0]], color="#ffe0b0", dist=1.6))
+    # Ulises ya estaba ahí
+    PU = H(-7690, -86590)
+    c.append(actor("ulises", PU, tCasa + .15, B[1] + .3, [[tCasa + .15, "brazos"], [tEsp - .1, "habla"]], S=WC, giro=[[tCasa, 235], [tUli, 225], [tEsp, 188]], realceTex=.3))
+    c.append(luzp(mas(PU, .15, .4), .6, [[tCasa + .1, 0], [tUli, .5], [B[1] - .2, .45], [B[1], 0]], color="#ffc08a", dist=1.2))
+    # su camino y el chip: sobre el mapa
+    c.append(ruta([PR, [.366, .752], [.351, .757], [.336, .745], DV], tFin - .35, tRoad + .35 - tFin, color="#ffb56a", op=[[tFin - .35, 1], [tTi + .3, 1], [F(d) + .2, 0]]))
+    UM, YO = mas(DV, .7, .2), mas(PR, -.1, .1)
+    c.append(actor("ulises", UM, tFin + .1, F(d) + .1, [[tFin + .1, "camina"], [tRoad + .1, "brazos"], [tChi + .1, "camina"], [tPla + .35, "brazos"]], esc=PL * 1.1,
+                   camina=[[tFin + .1, *mas(DV, -.9, .5)], [tRoad + .1, *UM], [tChi + .1, *UM], [tPla + .35, *mas(UM, -.2, -1.35)], [F(d) + .1, *mas(UM, .1, -1.33)]], ancla="ulises"))
+    c.append(actor("mensajero_libre", YO, tPla + .1, F(d) + .1, [[tPla + .1, "quieto"], [tToc - .5, "saquea"], [tTi, "quieto"]], esc=PL * 1.1, giro=[[tPla + .1, 250], [tToc, 235]], entra="sube", ancla="tu"))
+    FI = [[tRec - .2, *mas(UM, 3.4, 2.6)], [tChi - .05, *mas(UM, .55, .35)], [tPla + .1, *mas(UM, .5, .4)], [tToc - .1, *mas(YO, -.75, .15)], [F(d) + .1, *mas(YO, -.72, .15)]]
+    c.append(cosa("ficha_platino", FI[0][1:], tRec - .2, F(d) + .1, ancho=.95, frente=0, camina=FI, dy=[[tRec - .2, 2.4], [tRec + .25, 2.2], [tChi - .05, .5], [tPla + .1, .5], [(tPla + tToc) / 2, 1.5], [tToc - .1, .5], [F(d), .5]],
+                  tumba=[[tRec - .2, 0], [tChi - .05, 450], [tPla + .1, 450], [tToc - .1, 1170], [F(d), 1170]], mancha=.9, sombraSuelo=0, realceTex=.6, ancla="ficha"))
+    c.append(luzp(mas(YO, -.7, .7), 1.2, [[tToc - .1, 0], [tToc + .2, 7], [F(d) - .1, 6], [F(d) + .1, 0]], color="#e8f4ff", dist=3))
+    # «en inglés… en español»: el sitio en el mapa, y tú que pasas sin verlo
+    PZ = ovalo(U, .026, .019, 40)
+    c += LOSA(PZ, [(tIng - .1, tCol - .75)], elev=.32, grosor=.22, brilloAncho=.14)
+    c.append(actor("mensajero", mas(U, -4.2, 1.6), tWol, tCamp - .3, [[tWol, "corre", .8]], esc=PL * .9, ancla="tu_b", camina=[[tWol, *mas(U, -4.6, 2.2)], [tCamp - .3, *mas(U, 4.6, 2.3)]], vuelve="tú, que pasas de largo"))
+    c.append(polvo(tEnte - .2, 1.3, punto=mas(U, .6, 1.7), radio=.5, n=14, trozos=0, tam=.35, vel=.4, sube=.25, color="#b7a67c", op=.25, semilla=42))
+    c.append(actor("ulises", mas(U, -1.9, -.2), tCamp - .1, tCol - .6, [[tCamp - .1, "brazos"], [tSec, "habla"]], esc=PL * 1.55, giro=[[tCamp, 160], [tTra, 172]], entra="crece", dy=.32, vuelve="el nombre se lo dice: es él", realceTex=.3,
+                   op=[[tCamp - .1, 0], [tCamp + .2, .95], [tCaso, .95], [tCol - .6, 0]]))
+    c.append(luzp(mas(U, -1.0, 1.6), 2.6, [[tCamp, 0], [tCamp + .4, 2.2], [tCaso, 2.2], [tCol - .5, 0]], color="#ffb45a", dist=7))
+    c.append(actor("mensajero_libre", mas(U, 2.6, 1.2), tTra - .15, tCol - .6, [[tTra - .15, "camina"], [tSec, "quieto"], [tCaso - .35, "camina"]], esc=PL * .95, camina=[[tTra - .15, *mas(U, 1.95, .85)], [tSec, *mas(U, .95, .75)], [tCaso - .35, *mas(U, .95, .75)], [tCol - .6, *mas(U, 1.95, .95)]],
+                   vuelve="el MISMO Mensajero, sin hacer caso"))
+    # la colina: la tumba susurra
+    Q = lambda x, y: pt(WH, x, y)
+    TB = Q(-9932, -83602)
+    c.append(dict(tipo="almas", u=TB[0], v=TB[1], dy=.04, t0=tAce - .1, t1=tEsa - .2, color="#b9ffd0", radio=.42, alto=1.0, n=60, tam=.03, haz=False, op=.9, semilla=41))
+    c.append(dict(tipo="susurro", de=[*TB, .06], a=[*mas(TB, -.55, .30), .42], t0=tSus - .2, t1=tNoe + .1, color="#b9ffd0", hilos=6, ancho=.10, tam=.035))
+    c.append(luzp(TB, .22, [[tTum, 0], [tTum + .4, .2], [tSus, .4], [tNoe, .15], [D[1], .1]], color="#cfe8d8", dist=.9))
+    MA, MB = mas(TB, -1.55, .10), mas(TB, -.52, .10)
+    c.append(actor("mensajero_libre", MA, tTum + .1, D[1] + .3, [[tTum + .1, "camina"], [tAce + .5, "asoma"], [tUl2 - .3, "camina"], [tCor + .1, "quieto"], [tEsa, "saquea"]], S=WH,
+                   camina=[[tTum + .1, *MA], [tAce + .5, *MB], [tUl2 - .3, *mas(MB, .01, -.005)], [tCor + .1, *mas(TB, -.46, .11)], [D[1], *mas(TB, -.45, .105)]], vuelve="el MISMO Mensajero"))
+    US = [[tUl2 - .25, *mas(TB, -1.75, .06)], [tCor, *mas(TB, -.82, .09)]]
+    c.append(actor("ulises", US[0][1:], tUl2 - .25, tCor + .05, [[tUl2 - .25, "camina"]], S=WH, camina=US, realceTex=.3))
+    for i in range(4):                                                     # lo cortan: el modelo se queda en rebanadas que se apagan
+        t0 = tCor + .02 + .05 * i
+        c.append(actor("ulises", US[1][1:], t0, tEspa2 + .35 + .1 * i, [[t0, "camina", .15]], S=WH, camina=[[t0, *US[1][1:]], [tEspa2 + .5, *mas(US[1][1:], -.24 * i - .01, -.02 * i)]], mancha=False,
+                       espectral=dict(color=("#6fe08a", "#ff6a5a", "#58d6ff", "#e8e8e8")[i], borde=("#2f8a48", "#a02a1c", "#1f7f9c", "#8a8a8a")[i], int=.18, op=.7), op=[[t0, .9], [tEspa2 - .1, .6], [tEspa2 + .35 + .1 * i, 0]], posa="se queda congelado al cortarlo"))
+    # «la despedida de los que lo escribieron»: una luz por cada uno, alrededor de la tumba
+    for i in range(5):
+        an_ = math.radians(94 + 12 * i); p = mas(TB, .44 * math.cos(an_), .32 * math.sin(an_)); tv = tEsa + .1 + (D[1] - 1.0 - tEsa) * i / 4
+        c.append(luzp(p, .07, [[tv, 0], [tv + .2, .1], [max(D[1] - .1, tv + .3), .09], [D[1] + .3, 0]], color="#ffc070", dist=.42))
+        c.append(cosa("candelero", p, tEsa - .5 + .08 * i, D[1] + .3, alto=.1406, mancha=.1, realceTex=.35, vuelve="otra vela de la MISMA despedida"))
+        c.append(dict(tipo="llama_s15", puntos=[[*p, .139, .1]], t0=round(tv, 3), op=[[tv, 0], [tv + .1, 1], [max(D[1] - .1, tv + .3), 1], [D[1] + .3, 0]], vuelve="otra vela de la MISMA despedida"))
+    c.append(cielo([A], arriba="#4a6470", abajo="#dcbf86", niebla="#8f7f58", dens=.012))
+    c.append(cielo([B], arriba="#43566a", abajo="#e0a868", niebla="#8a6c4a", dens=.018))
+    c.append(cielo([DR], arriba="#141a30", abajo="#6a6a86", niebla="#3a4050", dens=.022))
+    cam_ = [cam(g0, NI[0], NI[1], 15, 57, 0), cs(tNip, mas(NI, 3.2, -1.0), 12.5, 50, 6), cs(tRan + .2, pt(WR, -8600, -86250), 5.2, 32, 20, .3), cs(tMol + .15, mas(MO, .45, .12), 3.1, 26, 33, .62), cs(tMol + .4, mas(MO, .5, .12), 3.05, 26, 31, .62),
+            cs(B[0] + .15, H(-7500, -86500), 4.2, 32, 2, .3), cs(B[0] + .95, H(-7520, -86540), 2.7, 29, -8, .3), cs(tSaq + .4, H(-7560, -86640), 1.4, 29, -8, .19), cs(tCasa - .1, H(-7540, -86620), 1.7, 28, -10, .24), cs(tUli + .35, H(-7565, -86610), 1.5, 27, -6, .22),
+            cs(tEsp + .1, H(-7600, -86600), 1.4, 27, -2, .22), cs(B[1] - .1, H(-7560, -86600), 1.9, 28, -8, .2), cs(tFin + .6, mas(DV, 1.5, .4), 9.0, 38, 11, .4), cs(tRoad + .4, mas(DV, 1.3, .5), 7.0, 31, 6, .5), cs(tChi + .1, mas(UM, .6, .1), 5.4, 27, -4, .5),
+            cs(tToc, mas(YO, -.8, .1), 5.2, 27, 8, .45), cs(tTi + .3, mas(YO, -.4, .1), 4.1, 26, 12, .45),
+            cs(tIng, U, 10.5, 47, 2), cs(tEnte, U, 9.0, 41, -9, .3), cs(tCamp + .4, U, 7.6, 28, -2, 1.0), cs(tTra + .5, U, 6.9, 27, 7, 1.05), cs(tCaso, U, 7.6, 30, 3, .95),
+            cs(D[0] + 1.0, TB, 4.2, 27, -26, .2), cs(tAce + .3, mas(TB, -.4, .05), 2.3, 27, -32, .2, 30), cs(tSus + .4, mas(TB, -.2, 0), 1.9, 20, -34, .17, 24), cs(tUl2 + .2, mas(TB, -.95, .05), 2.4, 25, -28, .22, 30),
+            cs(tCor + .1, mas(TB, -.75, .05), 2.2, 25, -24, .2, 28), cs(tEspa2 + .2, mas(TB, -.85, .03), 2.2, 26, -28, .2, 28), cs(tEsa + .9, mas(TB, -.3, .02), 1.8, 27, -34, .15, 28), cs(tEscr + .1, mas(TB, -.35, 0), 2.2, 30, -35, .12, 28), cam(g1, U[0], U[1], 13, 57, 0)]
+    hud = [dict(tipo="zona", t=g0, texto="NIPTON"), dict(tipo="anio", t=g0, valor=2281), dict(tipo="zona", t=tRan, texto="AL ESTE DE NIPTON"),
+           dict(tipo="marcador", ancla="rancho", t0=tRan, t1=tMol + .15, titulo="Rancho abandonado", sub="Al este de Nipton", largo=70),
+           dict(tipo="botin", t0=tSaq - .05, t1=tCasa - .1, xy=(1420, 620), filas=[(tSaq + .1, "Chapas", "x12"), (tSaq + .35, "Munición", "x24"), (tSaq + .6, "Lata vacía", "x1")]),
+           dict(tipo="marcador", ancla="ulises_c", t0=tUli - .1, t1=B[1] - .05, titulo="Ulises", sub="Su casa. Y tú, saqueándola.", largo=30),
+           dict(tipo="zona", t=tFin, texto="CAMINO A LA DIVISORIA"), dict(tipo="zona", t=F(d) - .1, texto="AL ESTE DE NIPTON"),
+           dict(tipo="marcador", ancla="divisoria", t0=tFin + .2, t1=tChi - .1, titulo="Lonesome Road", sub="El mensajero que te espera al final", largo=60, lado="abajo"),
+           dict(tipo="marcador", ancla="ficha", t0=tChi, t1=tToc - .15, titulo="Chip de platino", sub="Ulises lo rechazó", largo=60, sube=-230, color="#e8f4ff"),
+           dict(tipo="marcador", ancla="tu", t0=tToc - .05, t1=F(d) - .05, titulo="Tú", sub="Mojave Express, Primm", largo=60),
+           dict(tipo="traduce", t0=tIng - .1, t1=tCol - .5, ancla="rotulo", ingles="WOLFHORN RANCH", espanol="CAMPAMENTO ULISES", t_ing=tWol - .15, t_esp=tCamp - .1, xy=(1290, 260), nota=(tTra, "El traductor nos contó el secreto"), nota_x=640),
+           dict(tipo="marcador", ancla="tu_b", t0=tEnte - .1, t1=tEspa + .3, titulo="Tú", sub="Pasas de largo", largo=50),
+           dict(tipo="marcador", ancla="tumba", t0=tTum - .1, t1=tSus - .2, titulo="Una tumba", sub="En la colina del rancho", largo=70),
+           dict(tipo="disco", t0=tCor - .1, t1=tEsa + .1, xy=(1405, 92), titulo="ULISES · COMPAÑERO", sello="CORTADO POR ESPACIO", lleno=tEspa2)]
+    toma("T5", g0, g1, c, cam_, hud, sol=[-44, 30, 36], focoRango=.16, near=.008, sobreSuelo=.04,
+         desenfoque=[[g0, 12], [tMol, 4], [tSaq, 3], [tEsp, 2.5], [tFin + .5, 5], [tChi, 4], [tIng, 5], [tAce, 3.5], [tCor, 2.5], [tEscr, 3], [g1, 12]],
+         anclas=anclas(rancho=[*CH, .45], ulises_c=[*PU, .56], divisoria=[*DV, .3], rotulo=[*mas(U, 1.2, -.5), .5], tumba=[*TB, .25]),
+         estrella=["«rechazó llevar el chip de platino, y por eso te tocó a ti» → la ficha llega a Ulises, él se aparta de su camino y la ficha rebota hasta tus pies → principio 2 (acción que cruza el mapa)",
+                   "«iba a ser tu compañero, y lo cortaron» → suben juntos la colina y a medio paso Ulises se queda congelado, se parte en capas de color y se borra → principio 8 (corte en seco)",
+                   "«se oyen susurros» → la tumba respira: hilos de luz y ondas pequeñas que solo salen al acercarse → principio 1 (reacción)"])

@@ -1,0 +1,812 @@
+{
+ "T1": [
+  {
+   "tipo": "zona",
+   "t": 36.508,
+   "texto": "NEW VEGAS NORTE"
+  },
+  {
+   "tipo": "anio",
+   "t": 36.508,
+   "valor": 2281
+  },
+  {
+   "tipo": "anio",
+   "t": 51.455,
+   "valor": 2020
+  },
+  {
+   "tipo": "anio",
+   "t": 59.975,
+   "valor": 2022
+  },
+  {
+   "tipo": "anio",
+   "t": 64.89800000000001,
+   "valor": 2023
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "fabrica",
+   "t0": 40.007999999999996,
+   "t1": 44.848000000000006,
+   "titulo": "H&H Tools",
+   "sub": "Fábrica de herramientas · Las Vegas Norte",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lucky",
+   "t0": 45.448,
+   "t1": 50.904999999999994,
+   "titulo": "Lucky 38",
+   "sub": "Robert House, el dueño del Strip",
+   "largo": 50,
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "anthony",
+   "t0": 43.038,
+   "t1": 44.948,
+   "titulo": "Anthony House",
+   "sub": "El medio hermano",
+   "largo": 60,
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "puerta",
+   "t0": 49.918,
+   "t1": 50.955,
+   "titulo": "La herencia",
+   "sub": "Se la queda Anthony",
+   "largo": 60
+  },
+  {
+   "tipo": "aviso",
+   "t0": 54.815,
+   "t1": 56.595,
+   "texto": "BAÑOS TAPIADOS",
+   "sub": "Aviso a los empleados · 14 de mayo de 2020"
+  },
+  {
+   "tipo": "fichas_adn",
+   "t0": 59.975,
+   "t1": 65.508,
+   "xy": [
+    1430,
+    200
+   ],
+   "titulo": "PRUEBA DE SANGRE",
+   "marcas": [
+    60.075,
+    60.195,
+    60.315000000000005,
+    60.435,
+    60.555
+   ],
+   "busca": 62.595,
+   "halla": 63.355,
+   "sello": "¿GEN DEL TRAIDOR?"
+  },
+  {
+   "tipo": "prohibiciones",
+   "t0": 64.89800000000001,
+   "t1": 75.23,
+   "xy": [
+    96,
+    150
+   ],
+   "titulo": "PROHIBIDO",
+   "filas": [
+    [
+     65.758,
+     "ojos",
+     "MIRARLO A LOS OJOS"
+    ],
+    [
+     68.098,
+     "mason",
+     "MASONES"
+    ],
+    [
+     69.198,
+     "martillo",
+     "CARPINTEROS"
+    ],
+    [
+     70.558,
+     "alien",
+     "EXTRATERRESTRES"
+    ],
+    [
+     72.118,
+     "flandes",
+     "FLAMENCOS"
+    ]
+   ],
+   "nota": [
+    73.578,
+    "(los de Flandes)"
+   ]
+  }
+ ],
+ "T2": [
+  {
+   "tipo": "zona",
+   "t": 117.11699999999999,
+   "texto": "GOODSPRINGS"
+  },
+  {
+   "tipo": "anio",
+   "t": 117.11699999999999,
+   "valor": 2281
+  },
+  {
+   "tipo": "anio",
+   "t": 126.437,
+   "valor": 2278
+  },
+  {
+   "tipo": "anio",
+   "t": 135.031,
+   "valor": 2281
+  },
+  {
+   "tipo": "anio",
+   "t": 152.073,
+   "valor": 2281
+  },
+  {
+   "tipo": "sin_icono",
+   "ancla": "tumba",
+   "t0": 120.877,
+   "t1": 123.51700000000001,
+   "filas": [
+    [
+     121.357,
+     "MARCADOR"
+    ],
+    [
+     121.807,
+     "NOMBRE"
+    ]
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "chance",
+   "t0": 123.617,
+   "t1": 125.98700000000001,
+   "titulo": "Chance",
+   "sub": "Gran Khan · Tumba al norte de Goodsprings",
+   "largo": 40
+  },
+  {
+   "tipo": "zona",
+   "t": 126.81700000000001,
+   "texto": "BITTER SPRINGS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bitter",
+   "t0": 127.117,
+   "t1": 128.887,
+   "titulo": "Bitter Springs",
+   "sub": "La matanza de los Khans",
+   "largo": 60
+  },
+  {
+   "tipo": "pegatina",
+   "slug": "p14_chance",
+   "t0": 131.367,
+   "t1": 134.781,
+   "xy": [
+    1390,
+    560
+   ],
+   "tam": 560,
+   "titulo": "ALL ROADS",
+   "giro": 3.0,
+   "anc": "cm"
+  },
+  {
+   "tipo": "zona",
+   "t": 135.031,
+   "texto": "AL NORTE DE GOODSPRINGS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "demonios",
+   "t0": 138.091,
+   "t1": 140.01100000000002,
+   "titulo": "Demonios",
+   "sub": "Fiends: saqueadores del Mojave",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "canon",
+   "t0": 142.77100000000002,
+   "t1": 144.481,
+   "titulo": "Lanzallamas",
+   "sub": "Doblado con las manos",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "jeringa",
+   "t0": 148.411,
+   "t1": 150.431,
+   "titulo": "Una droga",
+   "sub": "Se la deja Benny",
+   "largo": 70
+  },
+  {
+   "tipo": "requisitos",
+   "t0": 152.583,
+   "t1": 156.933,
+   "xy": [
+    110,
+    640
+   ],
+   "filas": [
+    [
+     152.733,
+     "PALA",
+     true
+    ],
+    [
+     154.613,
+     "CAZADORES",
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cuchillo",
+   "t0": 158.373,
+   "t1": 162.43300000000002,
+   "titulo": "Cuchillo de Chance",
+   "sub": "Con la sangre de esa pelea",
+   "largo": 80
+  }
+ ],
+ "T3": [
+  {
+   "tipo": "zona",
+   "t": 172.088,
+   "texto": "GOODSPRINGS"
+  },
+  {
+   "tipo": "anio",
+   "t": 172.088,
+   "valor": 2281
+  },
+  {
+   "tipo": "brujula",
+   "t0": 172.928,
+   "t1": 176.908,
+   "xy": [
+    960,
+    905
+   ],
+   "de": 0,
+   "a": 180,
+   "t_giro": 174.68800000000002,
+   "marca": "S"
+  },
+  {
+   "tipo": "zona",
+   "t": 176.308,
+   "texto": "AL SUR DE GOODSPRINGS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "remolque",
+   "t0": 179.488,
+   "t1": 182.328,
+   "titulo": "Lone Wolf Radio",
+   "sub": "Remolque al sur de Goodsprings",
+   "largo": 70
+  },
+  {
+   "tipo": "onda_radio",
+   "t0": 182.378,
+   "t1": 185.68800000000002,
+   "xy": [
+    1510,
+    250
+   ],
+   "titulo": "EQUIPO DE RADIO",
+   "apaga": 183.72799999999998,
+   "segundo": [
+    183.528,
+    "BOTELLAS VACÍAS"
+   ]
+  },
+  {
+   "tipo": "pintada",
+   "t0": 187.129,
+   "t1": 193.889,
+   "xy": [
+    960,
+    905
+   ],
+   "lineas": [
+    [
+     187.549,
+     189.169,
+     "«TODOS SE HAN IDO.»"
+    ],
+    [
+     189.449,
+     191.179,
+     "«ESTOY COMPLETAMENTE SOLO.»"
+    ],
+    [
+     191.749,
+     193.049,
+     "«QUE TODO TERMINE.»"
+    ]
+   ]
+  }
+ ],
+ "T4": [
+  {
+   "tipo": "zona",
+   "t": 242.082,
+   "texto": "LAGO SECO EL DORADO"
+  },
+  {
+   "tipo": "anio",
+   "t": 242.082,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "anuncio",
+   "t0": 243.06199999999998,
+   "t1": 245.542,
+   "titulo": "Sunset Sarsaparilla",
+   "sub": "Anuncio de antes de la guerra",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "seco",
+   "t0": 245.642,
+   "t1": 248.262,
+   "titulo": "El Dorado Dry Lake",
+   "sub": "Lago seco",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sombra",
+   "t0": 259.368,
+   "t1": 261.298,
+   "titulo": "Su padre",
+   "sub": "Los abandonó",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "drifter",
+   "t0": 250.522,
+   "t1": 251.802,
+   "titulo": "Lonesome Drifter",
+   "sub": "El hijo del Forastero Misterioso",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "strip",
+   "t0": 253.442,
+   "t1": 255.738,
+   "titulo": "Casino The Tops",
+   "sub": "Teatro Aces",
+   "largo": 60,
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "magnum",
+   "t0": 266.878,
+   "t1": 269.229,
+   "titulo": "Mágnum .44",
+   "sub": "Y la guitarra: todo lo que dejó",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "forastero_c",
+   "t0": 273.23999999999995,
+   "t1": 276.81,
+   "titulo": "¿?",
+   "sub": "El juego nunca dice el nombre",
+   "largo": 50
+  },
+  {
+   "tipo": "cartas",
+   "t0": 277.96000000000004,
+   "t1": 281.099,
+   "ancla": "lago",
+   "titulo": "CARTAS A SU HIJO",
+   "sella": 279.209
+  },
+  {
+   "tipo": "vats_s15",
+   "t0": 283.819,
+   "t1": 286.889,
+   "ancla": "blanco",
+   "titulo": "LONESOME DRIFTER",
+   "partes": [
+    [
+     0,
+     -215,
+     "95"
+    ],
+    [
+     -230,
+     -10,
+     "82"
+    ],
+    [
+     230,
+     -10,
+     "82"
+    ],
+    [
+     0,
+     130,
+     "91"
+    ]
+   ],
+   "elige": 285.429
+  },
+  {
+   "tipo": "fogonazo",
+   "tiros": [
+    289.279,
+    290.129
+   ],
+   "t1": 290.499,
+   "texto": "TU SALUD",
+   "cae": 290.129
+  },
+  {
+   "tipo": "sello",
+   "t0": 291.30899999999997,
+   "t1": 292.409,
+   "l1": "NO LES DIO TIEMPO",
+   "l2": "Idea del director, nunca terminada",
+   "xy": [
+    560,
+    330
+   ],
+   "giro": -6,
+   "color": "#ffc04a",
+   "escala": 0.8
+  }
+ ],
+ "T5": [
+  {
+   "tipo": "zona",
+   "t": 308.86400000000003,
+   "texto": "NIPTON"
+  },
+  {
+   "tipo": "anio",
+   "t": 308.86400000000003,
+   "valor": 2281
+  },
+  {
+   "tipo": "zona",
+   "t": 311.364,
+   "texto": "AL ESTE DE NIPTON"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rancho",
+   "t0": 311.364,
+   "t1": 313.19399999999996,
+   "titulo": "Rancho abandonado",
+   "sub": "Al este de Nipton",
+   "largo": 70
+  },
+  {
+   "tipo": "botin",
+   "t0": 314.694,
+   "t1": 318.339,
+   "xy": [
+    1420,
+    620
+   ],
+   "filas": [
+    [
+     314.84400000000005,
+     "Chapas",
+     "x12"
+    ],
+    [
+     315.09400000000005,
+     "Munición",
+     "x24"
+    ],
+    [
+     315.34400000000005,
+     "Lata vacía",
+     "x1"
+    ]
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ulises_c",
+   "t0": 318.87899999999996,
+   "t1": 321.029,
+   "titulo": "Ulises",
+   "sub": "Su casa. Y tú, saqueándola.",
+   "largo": 30
+  },
+  {
+   "tipo": "zona",
+   "t": 321.379,
+   "texto": "CAMINO A LA DIVISORIA"
+  },
+  {
+   "tipo": "zona",
+   "t": 328.41799999999995,
+   "texto": "AL ESTE DE NIPTON"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "divisoria",
+   "t0": 321.579,
+   "t1": 324.599,
+   "titulo": "Lonesome Road",
+   "sub": "El mensajero que te espera al final",
+   "largo": 60,
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ficha",
+   "t0": 324.699,
+   "t1": 326.829,
+   "titulo": "Chip de platino",
+   "sub": "Ulises lo rechazó",
+   "largo": 60,
+   "sube": -230,
+   "color": "#e8f4ff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tu",
+   "t0": 326.929,
+   "t1": 328.46799999999996,
+   "titulo": "Tú",
+   "sub": "Mojave Express, Primm",
+   "largo": 60
+  },
+  {
+   "tipo": "traduce",
+   "t0": 329.078,
+   "t1": 342.817,
+   "ancla": "rotulo",
+   "ingles": "WOLFHORN RANCH",
+   "espanol": "CAMPAMENTO ULISES",
+   "t_ing": 330.028,
+   "t_esp": 336.238,
+   "xy": [
+    1290,
+    260
+   ],
+   "nota": [
+    338.858,
+    "El traductor nos contó el secreto"
+   ],
+   "nota_x": 640
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tu_b",
+   "t0": 332.33799999999997,
+   "t1": 335.19800000000004,
+   "titulo": "Tú",
+   "sub": "Pasas de largo",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tumba",
+   "t0": 344.197,
+   "t1": 347.03700000000003,
+   "titulo": "Una tumba",
+   "sub": "En la colina del rancho",
+   "largo": 70
+  },
+  {
+   "tipo": "disco",
+   "t0": 352.417,
+   "t1": 354.65700000000004,
+   "xy": [
+    1405,
+    92
+   ],
+   "titulo": "ULISES · COMPAÑERO",
+   "sello": "CORTADO POR ESPACIO",
+   "lleno": 353.797
+  }
+ ],
+ "T6": [
+  {
+   "tipo": "zona",
+   "t": 387.11600000000004,
+   "texto": "EL MOJAVE"
+  },
+  {
+   "tipo": "anio",
+   "t": 387.11600000000004,
+   "valor": 2281
+  },
+  {
+   "tipo": "contaminacion",
+   "t0": 389.21599999999995,
+   "t1": 394.276,
+   "xy": [
+    1360,
+    190
+   ],
+   "titulo": "NUBE ROJA",
+   "claves": [
+    [
+     389.316,
+     3
+    ],
+    [
+     391.296,
+     52
+    ],
+    [
+     394.476,
+     64
+    ]
+   ],
+   "nota": [
+    392.016,
+    "ORIGEN: DESCONOCIDO"
+   ]
+  },
+  {
+   "tipo": "sin_dano",
+   "t0": 395.49600000000004,
+   "t1": 398.71599999999995,
+   "golpes": [
+    395.61600000000004,
+    395.86600000000004,
+    396.11600000000004,
+    396.36600000000004,
+    396.61600000000004,
+    396.86600000000004,
+    397.11600000000004
+   ],
+   "ancla": "fantasma",
+   "texto": "0"
+  },
+  {
+   "tipo": "zona",
+   "t": 394.476,
+   "texto": "HELIOS UNO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "helios",
+   "t0": 399.676,
+   "t1": 401.904,
+   "titulo": "Helios Uno",
+   "sub": "Las luces salen de su torre",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 402.154,
+   "texto": "SITIO DE PRUEBAS REPCONN"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "repconn",
+   "t0": 402.354,
+   "t1": 403.754,
+   "titulo": "Cohete de REPCONN",
+   "sub": "Sitio de pruebas REPCONN",
+   "largo": 40
+  },
+  {
+   "tipo": "zona",
+   "t": 404.314,
+   "texto": "PRESA HOOVER"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "presa",
+   "t0": 405.124,
+   "t1": 407.014,
+   "titulo": "Presa Hoover",
+   "sub": "El cohete suelta la nube",
+   "largo": 80
+  },
+  {
+   "tipo": "retirada",
+   "t0": 408.974,
+   "t1": 412.036,
+   "izq": [
+    409.074,
+    "RNC"
+   ],
+   "der": [
+    409.934,
+    "LEGIÓN"
+   ],
+   "se": 410.634
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "elijah",
+   "t0": 414.526,
+   "t1": 416.316,
+   "titulo": "Elijah",
+   "sub": "Exlíder de la Hermandad del Acero",
+   "largo": 20,
+   "sube": [
+    [
+     415.76599999999996,
+     -640
+    ],
+    [
+     415.916,
+     -615
+    ],
+    [
+     416.116,
+     -420
+    ],
+    [
+     416.316,
+     -240
+    ]
+   ],
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tu",
+   "t0": 415.616,
+   "t1": 416.316,
+   "titulo": "Tú",
+   "largo": 20,
+   "sube": [
+    [
+     415.76599999999996,
+     -640
+    ],
+    [
+     415.916,
+     -615
+    ],
+    [
+     416.116,
+     -420
+    ],
+    [
+     416.316,
+     -240
+    ]
+   ],
+   "lado": "abajo"
+  }
+ ]
+}

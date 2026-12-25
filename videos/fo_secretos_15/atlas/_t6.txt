@@ -1,0 +1,132 @@
+
+
+# ====================================================================== T6 · p10_3..p10_5 · la nube roja (~25 s)
+# «una nube roja empieza a cubrir el Mojave»: un frente con muro rojo cruza el mapa de este a oeste y todo cambia de luz → «fantasmas a los que no les hacen nada
+# las balas»: Helios Uno REAL, un soldado de la RNC vacía el fusil contra hologramas que siguen andando → «luces que salen de Helios Uno»: la torre las dispara al cielo → ★ «un cohete de
+# REPCONN»: despega del sitio de pruebas, cruza el mapa y cae de punta en la presa → suelta la nube → «se retiran»: la RNC y la Legión corren por la corona en
+# sentidos opuestos → «Elijah, y tú»: quedan dos figuras en la presa.
+HE, PH = DIO("helios_uno"), DIO("presa_hoover")
+
+
+def _T6():
+    a, b, d = "p10_3", "p10_4", "p10_5"
+    g0, g1 = F(a) - M, E(d) + M + .75
+    tNub, tRoj, tCub, tMoj, tNad, tDon, tDen, tFan, tNada, tBal, tLuc, tHel = (W(a, "nube"), W(a, "roja"), W(a, "cubrir"), W(a, "mojave"), W(a, "nadie"), W(a, "donde"), W(a, "dentro"), W(a, "fantasmas"), W(a, "nada"),
+        W(a, "balas"), W(a, "luces"), W(a, "helios"))
+    tTer, tCoh, tRep, tEst, tPre, tHoo, tSue, tNu2, tTod, tRNC, tLeg, tRet = (W(b, "terminar"), W(b, "cohete"), W(b, "repconn"), W(b, "estrella"), W(b, "presa"), W(b, "hoover"), W(b, "suelta"), W(b, "nube"), W(b, "todos"),
+        W(b, "republica"), W(b, "legion"), W(b, "retiran"))
+    tQue, tDos, tPer, tEli, tTu = W(d, "quedan"), W(d, "dos"), W(d, "personas"), W(d, "elijah"), W(d, "tu")
+    UH, UP, RP, ME = HE["uv"], PH["uv"], uv_mj(-8192, -28848), [.56, .52]
+    A, B = (tDen - .35, tTer + .1), (tRep + .35, g1 - .7)
+    c = [MAPA()] + EN_MAPA(HE, *A, tierra=(mas(UH, 0, 2.0), 5.0, 6.4), tam=.55, tono=(135, 112, 84), polv="#a86a5a") + ESCENARIO(PH, [B], polv="#a86a5a", semilla=11, oculta="awning|securitycheckpoint")
+    c[1].update(alt=.001)                                                 # la tierra a ras tapaba las botas (personas de .10 de alto)
+    ROJ = "#c23424"
+    c.append(dict(tipo="nubes_mapa", alto=7.5, escala=2.2, vel=[-.05, .012], color=ROJ, op=[[tNub - .4, 0], [tRoj + .3, .45], [tMoj, .5], [tDen, .12], [A[1], .16], [B[0], .1], [tNu2, .22], [tRNC, .08], [B[1], .1], [g1, .5]]))
+    # lo que la nube se come: cuatro lugares de su camino levantan una bocanada roja al paso del frente
+    for i, n in enumerate(("hoover_dam", "boulder_city", "188_trading_post", "black_mountain")):
+        t0 = tRoj + .32 * i
+        c.append(polvo(t0, 1.6, punto=L[n], radio=1.7, n=34, trozos=0, tam=1.7, vel=.8, sube=1.5, color=ROJ, op=.6, semilla=60 + i))
+    # Helios Uno: las balas atraviesan
+    q = lambda x, y: pt(HE, x, y)
+    SR = q(20900, -9480)
+    HO = [q(21150, -9380), q(21330, -9335), q(21215, -9640)]
+    # el fusil va cruzado en la cadera (38° a la izquierda del cuerpo): el cuerpo gira para que el CAÑÓN mire al fantasma, y la bala nace en su boca (medido en el .glb, clip «tira»)
+    _dx, _dz = (HO[0][0] - SR[0]) * 100, (HO[0][1] - SR[1]) * 100; _th = math.atan2(_dx, _dz) - math.atan2(-41.7, -53.7); _hh = _th - math.pi
+    _rot = lambda x, z: ((x * math.cos(_th) + z * math.sin(_th)) * HE["escala"], (-x * math.sin(_th) + z * math.cos(_th)) * HE["escala"])
+    BOC = mas(SR, *_rot(-25.3, -52.1)); _dn = math.hypot(_dx, _dz); LEJ = lambda k: mas(BOC, .95 * _dx / _dn + .02 * (k % 3 - 1), .95 * _dz / _dn + .02 * (k % 2))
+    c.append(actor("rnc", SR, A[0] + .5, tLuc + .35, [[A[0] + .5, "apunta"], [tFan + .1, "tira", 2.0], [tBal + .5, "huye"]], S=HE, yAbs=.005, dy=.005, camina=[[A[0] + .5, *mas(SR, -.004 * math.sin(_hh), -.004 * math.cos(_hh))], [tBal + .5, *SR], [tLuc + .35, *mas(SR, -.32, .16)]], realceTex=.3))
+    for i, p in enumerate(HO):
+        t0 = tFan - .3 + .16 * i
+        c.append(actor("holograma", p, t0, tLuc + .5, [[t0, "camina", .8]], S=HE, yAbs=.005, dy=.005, camina=[[t0, *p], [tLuc + .5, *mas(p, -.12, -.01 - .02 * i)]], espectral=dict(color="#e0603a", borde="#b0381c", int=.2, op=.74), mancha=False,
+                       vuelve="otro fantasma de la MISMA nube"))
+    c.append(dict(tipo="rayos", estilo="proyectil", color="#ffe7a0", colorCola="#ff9a3c", tam=.022, chispaTam=.012, luzInt=.25, luzDist=.4,
+                  disparos=[dict(de=BOC, a=LEJ(k), t0=tFan + .1 + .25 * (k + 1), t1=tBal + .6, dur=.2, arco=0, dyDe=.0713, dyA=.131, cola=.35, impTam=.05, luz=False) for k in range(8)]))
+    c.append(luzp(mas(SR, .15, .45), .5, [[A[0] + .5, 0], [tFan - .2, .9], [tBal + .8, .9], [tLuc + .4, 0]], color="#ffd2a8", dist=1.7))
+    TO = q(21081, -1265)
+    for i in range(5):                                                     # «luces que salen de Helios Uno»
+        t0 = tLuc - .1 + .2 * i; an_ = 1.2 * i
+        c.append(dict(tipo="estela_ast", t0=t0, vuelve="otra luz de la MISMA torre", pts=[[t0, *TO, 1.6], [t0 + .55, *mas(TO, .9 * math.cos(an_), .5 * math.sin(an_)), 3.4], [t0 + 1.5, *mas(TO, 4.2 * math.cos(an_), 2.6 * math.sin(an_)), 6.5]], color="#fff0b0", ancho=.05, guion=0, cola=.5, cabeza=True))
+    c.append(luzp(TO, 2.2, [[tLuc - .1, 0], [tLuc + .2, 14], [A[1] - .1, 10], [A[1] + .2, 0]], color="#fff0b0", dist=5))
+    # ★ el cohete de REPCONN: espera de pie en su plataforma, sube derecho, se tumba en el arco y cae de punta (curva de Bézier; la nariz sigue la tangente)
+    yC = alto_dio(PH, 4344)                                              # la corona de la presa
+    IM = pt(PH, 74816, 29250); LC = 2.6                                    # LC = largo del cohete en unidades del motor
+    _d = np.array([(IM[0] - RP[0]) * 100, (IM[1] - RP[1]) * 100]); D_ = float(np.hypot(*_d)); hx, hy = _d / D_
+    tI = tHoo - .15; tDes = tCoh - .1; yI = yC - .75
+    Bz = [(0, .5 * LC + .03), (0, 9.5), (D_ * .72, 13.5), (D_ - .4 * LC, yI + .3 * LC)]
+    def _bz(k):
+        q_ = 1 - k; w_ = (q_ ** 3, 3 * q_ * q_ * k, 3 * q_ * k * k, k ** 3); d_ = (3 * q_ * q_, 6 * q_ * k, 3 * k * k)
+        x, y = (sum(w * p[m] for w, p in zip(w_, Bz)) for m in (0, 1)); dx, dy = (sum(d_[n_] * (Bz[n_ + 1][m] - Bz[n_][m]) for n_ in range(3)) for m in (0, 1))
+        return x, y, math.atan2(dy, dx)
+    NC = 48; KC = []
+    for n_ in range(NC + 1):
+        s_ = n_ / NC; KC.append((round(tDes + (tI - tDes) * s_, 3), *_bz(.45 * s_ ** 1.9 + .55 * s_ ** 1.15)))
+    uvC = lambda x: [round(RP[0] + hx * x / 100, 5), round(RP[1] + hy * x / 100, 5)]
+    EJE = 190 / 1454 * LC                                                  # el eje del casco va a esa altura sobre el origen del modelo
+    def _org(x, y, th): return uvC(x + EJE * math.sin(th)), y - EJE * math.cos(th)                       # origen del modelo
+    def _cola(x, y, th): return uvC(x - .47 * LC * math.cos(th)), y - .47 * LC * math.sin(th)
+    def coh(t):
+        s_ = min(max((t - tDes) / (tI - tDes), 0), 1); return _bz(.45 * s_ ** 1.9 + .55 * s_ ** 1.15)
+    O_ = [(t, *_org(x, y, th), th) for t, x, y, th in KC]
+    c.append(cosa("cohete_repconn", RP, tTer - .55, tI + .04, ancho=LC, frente=180, camina=[[t, *o] for t, o, y, th in O_], yAbs=[[t, round(y, 3)] for t, o, y, th in O_], dy=[[t, round(y, 3)] for t, o, y, th in O_],
+                  mancha=1.5, sombraSuelo=-.044, realceTex=.25, op=[[tTer - .55, 0], [tTer - .2, 1]], tumba=[[t, round(-math.degrees(th), 2)] for t, o, y, th in O_]))
+    CO = [[t, *_cola(x, y, th)[0], round(max(.04, _cola(x, y, th)[1]), 3)] for t, x, y, th in KC[::2]]
+    c.append(dict(tipo="estela_ast", t0=tDes, pts=CO, color="#e8c8ae", ancho=.09, guion=0, cola=1.3, cabeza=False, vuelve="la estela del MISMO cohete"))
+    c.append(dict(tipo="estela_ast", t0=tDes, pts=CO, color="#ff8a2a", ancho=.2, guion=0, cola=.09, cabeza=False, vuelve="el fuego del MISMO cohete"))
+    c.append(polvo(tDes - .1, 1.6, punto=RP, radio=1.1, n=60, tam=.75, vel=.9, sube=.5, color="#cbb8a0", op=.5, semilla=81))
+    c.append(luzp(mas(RP, .5, .7), 1.4, [[tTer - .5, 0], [tTer - .1, 5], [tDes, 5], [tDes + .3, 0]], color="#ffe0b8", dist=4.5))          # suelo del cohete a la vista: su sombra se lee
+    c.append(luzp(RP, .5, [[tDes - .1, 0], [tDes + .1, 9], [tDes + .7, 5], [tDes + 1.2, 0]], color="#ff9a4a", dist=5))
+    c.append(dict(tipo="luz", u=IM[0], v=IM[1], dy=round(yC + .9 - suelo(PH, IM), 3), color="#ffc890", dist=11, decae=1.5, intensidad=[[tI - .02, 0], [tI + .05, 30], [tI + .7, 7], [tTod, 4], [g1, 2]]))
+    c.append(nova(tI, IM, t1=tI + 1.3, radio=3.2, color="#ff8a5a", cada=1.3, intensidad=8, dy=round(yC + .1 - suelo(PH, IM), 3)))
+    c.append(dict(tipo="humo_columna", puntos=[[*p, e_, round(yI - suelo(PH, p), 3)] for p, e_ in ((IM, 1.0), (mas(IM, -.8, .1), .7), (mas(IM, .85, .1), .75))], color="#8e2418", brasaColor="#ff6a2a", viento=[-.5, .35], alto=3.4, capas=20, op=[[tI, 0], [tI + .5, .9], [tTod + .1, .85], [tRNC - .1, .14], [tQue, .1], [g1 - .5, .3], [g1, 0]]))
+    fue = lambda p, y: [*p, round(yC + y - suelo(PH, p), 3)]
+    for i, (du, dv, y_) in enumerate(((-2.2, .3, 1.5), (-1.0, -.5, 2.9), (.1, .2, 3.5), (1.2, -.4, 2.7), (2.3, .4, 1.3))):      # revienta: cinco lenguas de fuego y luego arde la corona
+        c.append(dict(tipo="lanzallamas", de=fue(IM, .1), a=fue(mas(IM, du, dv), y_), t0=round(tI, 3), t1=round(tI + .4, 3), n=54, tam=2.3, cono=.9, vida=.95, semilla=101 + 7 * i, vuelve="otra lengua de la MISMA explosión"))
+    c.append(dict(tipo="lanzallamas", de=fue(IM, 0), a=fue(mas(IM, -.25, .1), 1.5), t0=round(tI + .35, 3), t1=round(tRNC - .5, 3), n=170, tam=1.0, cono=.45, vida=.75, semilla=171, vuelve="el fuego de la MISMA explosión"))
+    # la RNC y la Legión corren por la corona, cada una por su lado
+    YC_ = yC
+    for i in range(4):                                                    # arrancan juntas al centro y salen por los dos lados
+        for n, s_, t_ in (("rnc", -1, tRNC - .2), ("legion", 1, tLeg - .2)):
+            t0 = t_ + .14 * i; x0 = 74816 + s_ * (110 + 130 * i)
+            c.append(actor(n, pt(PH, x0, 29760), t0, tQue + .1, [[t0, "huye", 1.1]], esc=PH["escala"] * 1.9, camina=[[t0, *pt(PH, x0, 29800 - 90 * (i % 2))], [tQue + .1, *pt(PH, x0 + s_ * 620, 29800 - 90 * (i % 2))]], yAbs=YC_, dy=YC_, mancha=.1, realceTex=.35,
+                           vuelve="la MISMA tropa que se retira"))
+    # los dos que quedan
+    PE, PT = pt(PH, 74700, 29760), pt(PH, 74930, 29740)
+    c.append(actor("elijah", PE, tPer - .2, B[1] + .35, [[tPer - .2, "brazos"], [tEli - .1, "alza"], [tTu, "habla"]], esc=PH["escala"] * 1.5, giro=[[tPer, 160], [tEli, 178]], yAbs=YC_, dy=YC_, mancha=.09, realceTex=.35, ancla="elijah"))
+    c.append(actor("mensajero_libre", PT, tDos - .1, B[1] + .35, [[tDos - .1, "quieto"], [tEli, "asoma"], [tTu - .05, "saquea"]], esc=PH["escala"] * 1.5, giro=[[tDos, 200], [tTu, 184]], yAbs=YC_, dy=YC_, mancha=.08, realceTex=.35, ancla="tu", vuelve="tú"))
+    c.append(dict(tipo="luz", u=PE[0], v=mas(PT, 0, .25)[1], dy=round(YC_ + .3 - suelo(PH, [PE[0], mas(PT, 0, .25)[1]]), 3), color="#ffd0a0", dist=1.2, decae=1.6, intensidad=[[tQue, 0], [tDos, .9], [B[1] - .1, .9], [B[1] + .2, 0]]))
+    for s_, t_ in ((-1, tRNC - .3), (1, tLeg - .3)):                      # que las dos tropas se distingan del concreto rojo
+        x_ = pt(PH, 74816 + s_ * 430, 29500)
+        c.append(dict(tipo="luz", u=x_[0], v=x_[1], dy=round(YC_ + .38 - suelo(PH, x_), 3), color="#fff0dc", dist=1.5, decae=1.4, intensidad=[[t_, 0], [t_ + .4, 1.5], [tQue - .1, 1.5], [tQue + .3, 0]]))
+    c.append(cielo([A], arriba="#2a0c0a", abajo="#b04a2c", niebla="#7a2a1c", dens=.03))
+    c.append(cielo([B], arriba="#240806", abajo="#c0452a", niebla="#8a2c1c", dens=.028))
+    PRO_TOMA["T6"] = dict(color=dict(exposicion=1.5, sombras="#f2dcd2"), frente=dict(desde=[1.02, .40], hasta=[.02, .62], avance=[[g0, -.05], [tNub - .3, .02], [tMoj + .3, .52], [tDen, .62], [tCoh, .72], [tI, .8], [tTod, 1.1]], ancho=9, ruido=5, sol="#ff9a72", solK=.52, cielo="#d8705a", cieloK=.6,
+                                      muro=[[tNub - .4, 0], [tNub, .9], [tNad, .9], [tDen - .2, .35], [A[1], .5], [B[0], .15], [g1, .1]], muroAlto=3.2, muroAncho=5, muroColor="#a02a1c"))
+    _sig = []
+    for k_, d_, i_, g_ in ((.30, 7.5, 27, 9), (.52, 10.5, 28, 4), (.74, 12.0, 28, -1)):                # la cámara lo sigue por el aire
+        t_ = tDes + (tI - tDes) * k_; x_, y_, _ = coh(t_); _sig.append(cy(round(t_, 3), uvC(x_), y_, d_, i_, g_))
+    cam_ = [cam(g0, .66, .47, 30, 52, 5), cs(tRoj + .2, [.67, .47], 24, 40, 12, .5), cs(tMoj, [.61, .50], 20, 35, 5, .5), cs(tNad + .4, [.60, .53], 17, 40, -5, .3),
+            cs(tDen + .1, mas(SR, .1, -1.6), 9.0, 40, -6, .7), cs(tFan - .3, mas(SR, .14, -.15), 2.6, 29, 6, .16), cs(tFan + .1, mas(SR, .14, 0), 1.15, 27, 12, .065, 18), cs(tNada + .1, mas(SR, .15, -.01), .95, 27, -9, .065, 17), cs(tBal + .2, mas(SR, .13, -.01), 1.1, 28, -16, .08, 18), cs(tBal + .75, mas(SR, .1, -.3), 2.2, 40, -14, .5),
+            cs(tLuc + .6, TO, 6.2, 28, -11, 1.8), cs(tHel + .4, TO, 7.8, 29, 3, 1.4), cy(tTer + .25, RP, 1.4, 8.5, 33, 5), cy(tDes - .05, RP, 1.5, 5.6, 27, 11),
+            *_sig, cy(tI + .35, IM, 2.7, 12.5, 27, -6), cy(tTod, IM, 2.9, 10.5, 30, 2),
+            cy(tRNC + .4, pt(PH, 74816, 29760), YC_ + .05, 1.6, 27, 8, 19), cy(tRet + .2, pt(PH, 74816, 29760), YC_ + .05, 1.9, 30, 12, 20), cy(tDos, pt(PH, 74816, 29750), YC_ + .055, 1.15, 28, 6, 18), cy(tEli + .1, pt(PH, 74800, 29750), YC_ + .055, .95, 24, -5, 11),
+            cy(tTu + .25, pt(PH, 74816, 29750), YC_ + .055, 1.0, 25, 3, 11), cy(tTu + .6, pt(PH, 74816, 29750), YC_ + .06, 1.3, 33, 2, 20), cy(max(B[1] - .05, tTu + .9), UP, 2.6, 9.5, 44, 0), cam(g1, .62, .50, 30, 57, 0)]
+    hud = [dict(tipo="zona", t=g0, texto="EL MOJAVE"), dict(tipo="anio", t=g0, valor=2281),
+           dict(tipo="contaminacion", t0=tRoj - .1, t1=tDen - .2, xy=(1360, 190), titulo="NUBE ROJA", claves=[[tRoj, 3], [tMoj + .3, 52], [tDen, 64]], nota=(tNad, "ORIGEN: DESCONOCIDO")),
+           dict(tipo="sin_dano", t0=tFan + .3, t1=tLuc - .1, golpes=[tFan + .42 + .25 * k for k in range(7)], ancla="fantasma", texto="0"),
+           dict(tipo="zona", t=tDen, texto="HELIOS UNO"),
+           dict(tipo="marcador", ancla="helios", t0=tHel - .42, t1=tTer - .05, titulo="Helios Uno", sub="Las luces salen de su torre", largo=60),
+           dict(tipo="zona", t=tTer + .2, texto="SITIO DE PRUEBAS REPCONN"),
+           dict(tipo="marcador", ancla="repconn", t0=tTer + .4, t1=tRep + .1, titulo="Cohete de REPCONN", sub="Sitio de pruebas REPCONN", largo=40),
+           dict(tipo="zona", t=tEst, texto="PRESA HOOVER"),
+           dict(tipo="marcador", ancla="presa", t0=tPre - .15, t1=tNu2, titulo="Presa Hoover", sub="El cohete suelta la nube", largo=80),
+           dict(tipo="retirada", t0=tRNC - .1, t1=tQue - .1, izq=(tRNC, "RNC"), der=(tLeg, "LEGIÓN"), se=tRet),
+           dict(tipo="marcador", ancla="elijah", t0=tEli - .05, t1=tTu + .5, titulo="Elijah", sub="Exlíder de la Hermandad del Acero", largo=20, sube=[[tTu - .05, -640], [tTu + .1, -615], [tTu + .3, -420], [tTu + .5, -240]], lado="abajo"),
+           dict(tipo="marcador", ancla="tu", t0=tTu - .2, t1=tTu + .5, titulo="Tú", largo=20, sube=[[tTu - .05, -640], [tTu + .1, -615], [tTu + .3, -420], [tTu + .5, -240]], lado="abajo")]
+    toma("T6", g0, g1, c, cam_, hud, sol=[36, 30, 40], focoRango=.17, near=.006, sobreSuelo=.03, nearAuto=True,
+         desenfoque=[[g0, 8], [tRoj, 5], [tFan, 2.5], [tLuc, 4], [tCoh, 4], [tPre, 4], [tRNC, 3], [tEli, 2.2], [B[1], 5], [g1, 12]],
+         anclas=anclas(helios=[*TO, 2.1], repconn=[*RP, 2.7], presa=[*IM, round(yC + .1 - suelo(PH, IM), 3)], fantasma=[*HO[0], .13]),
+         estrella=["«un cohete de REPCONN se estrella contra la presa Hoover» → despega de su plataforma real, cruza el mapa dejando estela y cae de punta en la presa, que revienta en nube roja → principio 2 (acción continua a través del mapa)",
+                   "«una nube roja empieza a cubrir el Mojave» → un frente con muro rojo avanza de este a oeste y cambia la luz de todo lo que toca → principio 1 (el mapa reacciona)",
+                   "«La República y la Legión se retiran» → corren por la corona de la presa en sentidos opuestos y dejan el centro vacío para los dos que quedan → principio 8 (vaciar el cuadro)"])
+
+

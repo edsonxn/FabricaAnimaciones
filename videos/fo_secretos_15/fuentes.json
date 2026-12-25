@@ -1,0 +1,938 @@
+{
+ "scene-002": {
+  "video": "ia_metro_vagon_1",
+  "desde": 17.6,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_vagon_1\", 17.6, 1.84], [\"ia_metro_viaje_1\", 2.0, 4.04], [\"ia_metro_estacion_1\", 25.0, 2.14]]"
+ },
+ "scene-001": {
+  "video": "ia_yermo_fo3_2",
+  "desde": 1.0,
+  "titulo": "g4tv.com-video28225-flvhd: Fallout 3 - Gameplay Video part 3 - Wasteland",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_yermo_fo3_2\", 1.0, 6.68], [\"ia_metro_vagon_1\", 5.8, 2.34], [\"ia_metro_vagon_1\", 17.6, 0.4]]"
+ },
+ "scene-003": {
+  "video": "ia_metro_estacion_1",
+  "desde": 26.7,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_estacion_1\", 26.74, 1.76], [\"ia_metro_vagon_2\", 30.0, 3.16], [\"ia_nv_strip_cine_1\", 2.0, 3.7], [\"ia_metro_viaje_1\", 8.0, 0.38]]"
+ },
+ "scene-005": {
+  "video": "ia_nv_strip_2",
+  "desde": 1.6,
+  "titulo": "g4tv.com-video49283-flvhd: Fallout: New Vegas \"The Strip\" Developer Diary",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_strip_2\", 1.58, 1.16], [\"ia_nv_house_1\", 0.0, 1.63], [\"_mdvSD8pMPI\", 20.0, 5.9]]"
+ },
+ "scene-004": {
+  "video": "ia_metro_viaje_1",
+  "desde": 8.0,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_viaje_1\", 8.0, 2.86], [\"ia_nv_strip_e3_1\", 32.0, 4.8], [\"ia_nv_strip_2\", 0.5, 1.5]]"
+ },
+ "scene-006": {
+  "video": "_mdvSD8pMPI",
+  "desde": 25.5,
+  "titulo": "The Unexplored Mojave: H&H Tools Factory",
+  "canal": "TheArmyOfOtters",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"_mdvSD8pMPI\", 25.5, 9.05], [\"ia_nv_strip_e3_2\", 5.0, 0.4]]"
+ },
+ "scene-007": {
+  "video": "ia_nv_strip_e3_2",
+  "desde": 5.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_strip_e3_2\", 5.0, 10.34]]"
+ },
+ "scene-008": {
+  "video": "ia_nv_strip_e3_2",
+  "desde": 14.9,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_strip_e3_2\", 14.94, 3.26], [\"ia_nv_strip_e3_2\", 17.0, 4.7]]"
+ },
+ "scene-009": {
+  "video": "ia_nv_strip_e3_2",
+  "desde": 21.3,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_strip_e3_2\", 21.3, 6.12], [\"ia_nv_dm_intro_2\", 13.3, 3.7]]"
+ },
+ "scene-011": {
+  "video": "_mdvSD8pMPI",
+  "desde": 558.9,
+  "titulo": "The Unexplored Mojave: H&H Tools Factory",
+  "canal": "TheArmyOfOtters",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"_mdvSD8pMPI\", 558.9, 6.12], [\"ia_nv_strip_e3_1\", 4.0, 3.28]]"
+ },
+ "scene-010": {
+  "video": "ia_nv_dm_intro_2",
+  "desde": 16.6,
+  "titulo": "Fallout: New Vegas (Dead Money)",
+  "canal": "Salman Perally (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_dm_intro_2\", 16.6, 3.7], [\"_mdvSD8pMPI\", 471.0, 3.19], [\"_mdvSD8pMPI\", 558.9, 0.4]]"
+ },
+ "scene-012": {
+  "video": "ia_nv_strip_e3_1",
+  "desde": 6.9,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_strip_e3_1\", 6.88, 2.79], [\"_mdvSD8pMPI\", 440.5, 6.0], [\"ia_nv_goodsprings_cine_1\", 7.4, 0.4]]"
+ },
+ "scene-013": {
+  "video": "ia_nv_goodsprings_cine_1",
+  "desde": 7.4,
+  "titulo": "🇬🇧 Fallout: New Vegas Intro ENG | HD & 60 FPS",
+  "canal": "Intro oficial, copia de Sternjaeger (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_goodsprings_cine_1\", 7.4, 3.67], [\"ia_nv_benny_1\", 41.0, 4.1], [\"ia_nv_benny_1\", 11.0, 0.38]]"
+ },
+ "scene-015": {
+  "video": "ia_nv_mojave_e3_3",
+  "desde": 2.8,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_3\", 2.78, 8.32]]"
+ },
+ "scene-014": {
+  "video": "ia_nv_benny_1",
+  "desde": 11.0,
+  "titulo": "🇬🇧 Fallout: New Vegas Intro ENG | HD & 60 FPS",
+  "canal": "Intro oficial, copia de Sternjaeger (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_benny_1\", 11.0, 2.44], [\"ia_nv_benny_khans_1\", 9.5, 4.25], [\"ia_nv_mojave_e3_3\", 0.0, 3.2]]"
+ },
+ "scene-017": {
+  "video": "ia_nv_khans_escudo_1",
+  "desde": 4.0,
+  "titulo": "🇬🇧 Fallout: New Vegas Intro ENG | HD & 60 FPS",
+  "canal": "Intro oficial, copia de Sternjaeger (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_khans_escudo_1\", 4.04, 6.68]]"
+ },
+ "scene-018": {
+  "video": "ia_nv_khans_escudo_1",
+  "desde": 10.3,
+  "titulo": "🇬🇧 Fallout: New Vegas Intro ENG | HD & 60 FPS",
+  "canal": "Intro oficial, copia de Sternjaeger (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_khans_escudo_1\", 10.32, 6.72], [\"ia_nv_mojave_e3_1\", 0.0, 0.4]]"
+ },
+ "scene-016": {
+  "video": "ia_nv_mojave_e3_3",
+  "desde": 10.7,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_3\", 10.7, 6.81], [\"ia_nv_khans_escudo_1\", 0.0, 4.44]]"
+ },
+ "scene-021": {
+  "video": "ia_nv_mojave_e3_3",
+  "desde": 14.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_3\", 14.0, 9.06]]"
+ },
+ "scene-019": {
+  "video": "ia_nv_mojave_e3_1",
+  "desde": 0.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_1\", 0.0, 10.55], [\"ia_nv_benny_1\", 24.0, 0.4]]"
+ },
+ "scene-020": {
+  "video": "ia_nv_benny_1",
+  "desde": 24.0,
+  "titulo": "🇬🇧 Fallout: New Vegas Intro ENG | HD & 60 FPS",
+  "canal": "Intro oficial, copia de Sternjaeger (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_benny_1\", 24.0, 5.42], [\"ia_nv_goodsprings_1\", 26.0, 4.44], [\"ia_nv_mojave_e3_3\", 14.0, 0.4]]"
+ },
+ "scene-022": {
+  "video": "ia_nv_mojave_e3_3",
+  "desde": 22.7,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_3\", 22.66, 5.98], [\"ia_nv_mojave_e3_2\", 24.0, 2.72]]"
+ },
+ "scene-023": {
+  "video": "ia_nv_mojave_e3_2",
+  "desde": 26.3,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_2\", 26.32, 4.68], [\"ia_nv_mojave_e3_3\", 2.0, 5.6], [\"ia_nv_mojave_e3_2\", 1.0, 0.38]]"
+ },
+ "scene-024": {
+  "video": "ia_nv_mojave_e3_2",
+  "desde": 1.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_2\", 1.0, 5.05], [\"ia_nv_mojave_e3_2\", 24.0, 2.36]]"
+ },
+ "scene-025": {
+  "video": "ia_nv_mojave_e3_2",
+  "desde": 25.9,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_2\", 25.94, 3.16], [\"ia_nv_mojave_e3_2\", 31.0, 5.42], [\"ia_nv_mojave_e3_1\", 12.0, 0.48]]"
+ },
+ "scene-026": {
+  "video": "ia_nv_mojave_e3_1",
+  "desde": 12.1,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_1\", 12.08, 3.2], [\"ia_nv_goodsprings_1\", 5.0, 4.3]]"
+ },
+ "scene-027": {
+  "video": "ia_nv_goodsprings_1",
+  "desde": 8.9,
+  "titulo": "g4tv.com-video49346-flvhd: The First 15: Fallout: New Vegas",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_goodsprings_1\", 8.9, 3.4], [\"ia_nv_goodsprings_1\", 31.0, 4.07], [\"ia_nv_mojave_e3_3\", 12.0, 2.5]]"
+ },
+ "scene-029": {
+  "video": "ia_nv_mojave_e3_1",
+  "desde": 20.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_1\", 20.0, 7.28]]"
+ },
+ "scene-028": {
+  "video": "ia_nv_mojave_e3_3",
+  "desde": 14.1,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_3\", 14.1, 6.0], [\"ia_nv_mojave_e3_3\", 20.0, 4.43], [\"ia_nv_mojave_e3_1\", 20.0, 0.4]]"
+ },
+ "scene-032": {
+  "video": "ia_nv_tops_1",
+  "desde": 11.0,
+  "titulo": "vf_falloutnewvegas_ql_101910_3500",
+  "canal": "Giant Bomb Quick Look (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_tops_1\", 11.0, 5.28]]"
+ },
+ "scene-030": {
+  "video": "ia_nv_mojave_e3_1",
+  "desde": 26.9,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_1\", 26.88, 2.56], [\"ia_nv_tops_e3_2\", 0.0, 3.87], [\"ia_nv_tops_1\", 0.0, 3.07]]"
+ },
+ "scene-031": {
+  "video": "ia_nv_tops_1",
+  "desde": 2.7,
+  "titulo": "vf_falloutnewvegas_ql_101910_3500",
+  "canal": "Giant Bomb Quick Look (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_tops_1\", 2.67, 10.47], [\"ia_nv_tops_1\", 11.0, 0.4]]"
+ },
+ "scene-034": {
+  "video": "ia_nv_tops_e3_1",
+  "desde": 2.4,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_tops_e3_1\", 2.41, 9.7], [\"ia_nv_strip_1\", 8.6, 0.4]]"
+ },
+ "scene-033": {
+  "video": "ia_nv_tops_1",
+  "desde": 15.9,
+  "titulo": "vf_falloutnewvegas_ql_101910_3500",
+  "canal": "Giant Bomb Quick Look (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_tops_1\", 15.88, 6.67], [\"ia_nv_tops_e3_1\", 0.0, 2.81]]"
+ },
+ "scene-035": {
+  "video": "ia_nv_strip_1",
+  "desde": 8.6,
+  "titulo": "g4tv.com-video49283-flvhd: Fallout: New Vegas \"The Strip\" Developer Diary",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_strip_1\", 8.6, 1.2], [\"ia_nv_tops_e3_1\", 5.0, 5.47], [\"ia_nv_mojave_e3_3\", 25.0, 0.4]]"
+ },
+ "scene-037": {
+  "video": "ia_nv_mojave_e3_1",
+  "desde": 26.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_1\", 26.0, 8.06], [\"ia_nv_ulises_2\", 0.0, 0.4]]"
+ },
+ "scene-038": {
+  "video": "ia_nv_ulises_2",
+  "desde": 0.0,
+  "titulo": "Lonesome Road Part 7 An Ending To Things Confronting Ulysses Fallout New Vegas Lore",
+  "canal": "archive.org",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_ulises_2\", 0.0, 11.2], [\"ia_nv_divide_1\", 0.0, 0.4]]"
+ },
+ "scene-036": {
+  "video": "ia_nv_mojave_e3_3",
+  "desde": 25.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_3\", 25.0, 6.3], [\"ia_nv_ulises_2\", 16.0, 3.71], [\"ia_nv_mojave_e3_1\", 26.0, 0.4]]"
+ },
+ "scene-039": {
+  "video": "ia_nv_divide_1",
+  "desde": 0.0,
+  "titulo": "g4tv.com-video55239-flvhd: Fallout: New Vegas \"Lonesome Road\" DLC Debut Trailer",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_divide_1\", 0.0, 5.9]]"
+ },
+ "scene-040": {
+  "video": "ia_nv_divide_1",
+  "desde": 5.5,
+  "titulo": "g4tv.com-video55239-flvhd: Fallout: New Vegas \"Lonesome Road\" DLC Debut Trailer",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_divide_1\", 5.5, 9.06], [\"ia_nv_divide_2\", 0.0, 0.4]]"
+ },
+ "scene-041": {
+  "video": "ia_nv_divide_2",
+  "desde": 0.0,
+  "titulo": "g4tv.com-video55239-flvhd: Fallout: New Vegas \"Lonesome Road\" DLC Debut Trailer",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_divide_2\", 0.0, 11.88]]"
+ },
+ "scene-042": {
+  "video": "ia_nv_divide_2",
+  "desde": 11.5,
+  "titulo": "g4tv.com-video55239-flvhd: Fallout: New Vegas \"Lonesome Road\" DLC Debut Trailer",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_divide_2\", 11.48, 4.28], [\"ia_nv_ulises_3\", 1.0, 4.21], [\"ia_nv_dm_villa_1\", 24.6, 0.4]]"
+ },
+ "scene-043": {
+  "video": "ia_nv_dm_villa_1",
+  "desde": 24.6,
+  "titulo": "Fallout: New Vegas (Dead Money)",
+  "canal": "Salman Perally (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_dm_villa_1\", 24.6, 4.85], [\"ia_nv_dm_intro_1\", 18.3, 0.4]]"
+ },
+ "scene-046": {
+  "video": "ia_nv_dm_villa_1",
+  "desde": 28.0,
+  "titulo": "Fallout: New Vegas (Dead Money)",
+  "canal": "Salman Perally (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_dm_villa_1\", 28.0, 7.36]]"
+ },
+ "scene-045": {
+  "video": "ia_nv_dm_elijah_2",
+  "desde": 2.1,
+  "titulo": "Fallout: New Vegas (Dead Money)",
+  "canal": "Salman Perally (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_dm_elijah_2\", 2.06, 4.51], [\"ia_nv_dm_boveda_elijah\", 8.0, 1.08], [\"ia_nv_dm_boveda_2\", 17.2, 2.97], [\"ia_nv_dm_villa_1\", 28.0, 0.4]]"
+ },
+ "scene-044": {
+  "video": "ia_nv_dm_intro_1",
+  "desde": 18.3,
+  "titulo": "Fallout: New Vegas (Dead Money)",
+  "canal": "Salman Perally (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_dm_intro_1\", 18.3, 3.28], [\"ia_nv_dm_boveda_2\", 12.0, 1.84], [\"ia_nv_dm_elijah_1\", 2.0, 2.76], [\"ia_nv_dm_boveda_1\", 2.0, 3.12], [\"ia_nv_dm_elijah_2\", 2.0, 0.46]]"
+ },
+ "scene-047": {
+  "video": "ia_nv_dm_villa_1",
+  "desde": 35.0,
+  "titulo": "Fallout: New Vegas (Dead Money)",
+  "canal": "Salman Perally (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_dm_villa_1\", 34.96, 7.26], [\"ia_nv_presa_1\", 17.0, 0.4]]"
+ },
+ "scene-048": {
+  "video": "ia_nv_presa_1",
+  "desde": 17.0,
+  "titulo": "🇬🇧 Fallout: New Vegas Intro ENG | HD & 60 FPS",
+  "canal": "Intro oficial, copia de Sternjaeger (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_presa_1\", 17.0, 10.2], [\"ia_nv_dm_elijah_2\", 12.0, 0.4]]"
+ },
+ "scene-049": {
+  "video": "ia_nv_dm_elijah_2",
+  "desde": 12.0,
+  "titulo": "Fallout: New Vegas (Dead Money)",
+  "canal": "Salman Perally (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_dm_elijah_2\", 12.0, 5.17], [\"ia_nv_presa_1\", 24.0, 5.91], [\"ia_gnr_fachada_1\", 10.3, 0.4]]"
+ },
+ "scene-050": {
+  "video": "ia_gnr_fachada_1",
+  "desde": 10.3,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_gnr_fachada_1\", 10.3, 4.58], [\"ia_threedog_1\", 27.0, 0.4]]"
+ },
+ "scene-052": {
+  "video": "ia_gnr_estudio_2",
+  "desde": 6.1,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_gnr_estudio_2\", 6.1, 4.7], [\"ia_gnr_plaza_1\", 1.0, 4.38]]"
+ },
+ "scene-053": {
+  "video": "ia_gnr_plaza_1",
+  "desde": 5.0,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_gnr_plaza_1\", 4.98, 3.88], [\"ia_gnr_combate_1\", 5.0, 2.88], [\"ia_gnr_estudio_2\", 10.0, 2.0]]"
+ },
+ "scene-051": {
+  "video": "ia_threedog_1",
+  "desde": 27.0,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_threedog_1\", 27.0, 4.12], [\"ia_threedog_2\", 9.5, 3.26], [\"ia_gnr_estudio_2\", 23.3, 1.86], [\"ia_gnr_estudio_2\", 4.0, 2.5]]"
+ },
+ "scene-055": {
+  "video": "ia_piper_alcalde_1",
+  "desde": 33.6,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_piper_alcalde_1\", 33.56, 2.8], [\"ia_threedog_1\", 1.0, 4.58], [\"ia_threedog_2\", 27.0, 0.4]]"
+ },
+ "scene-054": {
+  "video": "ia_gnr_estudio_2",
+  "desde": 11.6,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_gnr_estudio_2\", 11.6, 4.5], [\"ia_piper_alcalde_1\", 29.8, 4.16]]"
+ },
+ "scene-056": {
+  "video": "ia_threedog_2",
+  "desde": 27.0,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_threedog_2\", 27.0, 6.43], [\"ia_yermo_fo3_2\", 8.0, 3.21], [\"ia_threedog_1\", 32.5, 0.39]]"
+ },
+ "scene-058": {
+  "video": "R2CVHCSn2ik",
+  "desde": 62.1,
+  "titulo": "Fallout 3 - Rockopolis / Argyle",
+  "canal": "Werusia malusa",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"R2CVHCSn2ik\", 62.08, 5.43], [\"ia_tenpenny_fuera_1\", 1.2, 4.9]]"
+ },
+ "scene-057": {
+  "video": "ia_threedog_1",
+  "desde": 32.5,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_threedog_1\", 32.5, 2.86], [\"ia_yermo_fo3_1\", 2.5, 5.06], [\"R2CVHCSn2ik\", 62.0, 0.48]]"
+ },
+ "scene-059": {
+  "video": "ia_tenpenny_fuera_1",
+  "desde": 5.7,
+  "titulo": "g4tv.com-video28227-flvhd: Fallout 3 - Gameplay Video part 5 - Tenpenny Towers",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_tenpenny_fuera_1\", 5.7, 1.84], [\"ia_tenpenny_dentro_1\", 0.0, 3.14], [\"R2CVHCSn2ik\", 72.0, 2.38], [\"R2CVHCSn2ik\", 84.9, 0.45]]"
+ },
+ "scene-060": {
+  "video": "R2CVHCSn2ik",
+  "desde": 85.0,
+  "titulo": "Fallout 3 - Rockopolis / Argyle",
+  "canal": "Werusia malusa",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"R2CVHCSn2ik\", 84.95, 3.29], [\"R2CVHCSn2ik\", 81.4, 2.65], [\"R2CVHCSn2ik\", 113.2, 1.9], [\"ia_paradise_esclavos_1\", 8.0, 0.38]]"
+ },
+ "scene-062": {
+  "video": "ia_tenpenny_dentro_1",
+  "desde": 8.0,
+  "titulo": "g4tv.com-video28227-flvhd: Fallout 3 - Gameplay Video part 5 - Tenpenny Towers",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_tenpenny_dentro_1\", 8.0, 5.59], [\"ia_tenpenny_fuera_1\", 6.5, 2.16], [\"ia_yermo_fo3_2\", 26.0, 0.38]]"
+ },
+ "scene-061": {
+  "video": "ia_paradise_esclavos_1",
+  "desde": 8.0,
+  "titulo": "Fallout 3: Week Two",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_paradise_esclavos_1\", 8.0, 3.06], [\"R2CVHCSn2ik\", 138.7, 5.58], [\"R2CVHCSn2ik\", 135.6, 2.09], [\"ia_tenpenny_dentro_1\", 8.0, 0.42]]"
+ },
+ "scene-064": {
+  "video": "ia_burke_4",
+  "desde": 1.0,
+  "titulo": "g4tv.com-video28224-flvhd: Fallout 3 - Gameplay Video part 2 - Megaton",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_burke_4\", 1.0, 2.5], [\"ia_megaton_explosion_1\", 12.0, 2.66], [\"ia_burke_1\", 2.0, 3.14]]"
+ },
+ "scene-063": {
+  "video": "ia_yermo_fo3_2",
+  "desde": 26.0,
+  "titulo": "g4tv.com-video28225-flvhd: Fallout 3 - Gameplay Video part 3 - Wasteland",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_yermo_fo3_2\", 26.0, 5.13], [\"ia_megaton_bomba_3\", 3.0, 4.49], [\"ia_burke_4\", 1.0, 0.42]]"
+ },
+ "scene-065": {
+  "video": "ia_burke_1",
+  "desde": 4.7,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_burke_1\", 4.74, 2.59], [\"ia_burke_2\", 4.0, 6.18], [\"ia_megaton_pueblo_1\", 5.0, 0.38]]"
+ },
+ "scene-066": {
+  "video": "ia_megaton_pueblo_1",
+  "desde": 5.0,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_megaton_pueblo_1\", 5.0, 4.3], [\"ia_moriarty_letrero_1\", 0.0, 2.17], [\"ia_moriarty_1\", 13.0, 0.42]]"
+ },
+ "scene-068": {
+  "video": "ia_burke_2",
+  "desde": 20.1,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_burke_2\", 20.07, 7.42], [\"ia_lamplight_biwwy_1\", 1.0, 0.4]]"
+ },
+ "scene-067": {
+  "video": "ia_moriarty_1",
+  "desde": 13.0,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_moriarty_1\", 13.0, 7.11], [\"ia_burke_tenpenny_1\", 12.0, 3.09], [\"ia_burke_2\", 20.0, 0.47]]"
+ },
+ "scene-069": {
+  "video": "ia_lamplight_biwwy_1",
+  "desde": 1.0,
+  "titulo": "Falout 3: Week Three",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_lamplight_biwwy_1\", 1.0, 10.23], [\"ia_burke_4\", 9.0, 0.4]]"
+ },
+ "scene-070": {
+  "video": "ia_burke_4",
+  "desde": 9.0,
+  "titulo": "g4tv.com-video28224-flvhd: Fallout 3 - Gameplay Video part 2 - Megaton",
+  "canal": "G4TV, material de Bethesda (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_burke_4\", 9.0, 3.26], [\"ia_burke_1\", 14.0, 6.15], [\"ia_mar_resplandeciente_3\", 2.0, 0.4]]"
+ },
+ "scene-071": {
+  "video": "ia_mar_resplandeciente_3",
+  "desde": 2.0,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_mar_resplandeciente_3\", 2.0, 3.79], [\"ia_mar_resplandeciente_2\", 2.0, 3.89]]"
+ },
+ "scene-072": {
+  "video": "ia_mar_resplandeciente_2",
+  "desde": 5.5,
+  "titulo": "FALLOUT 4: Walking In The Glowing Sea Ambient Storm",
+  "canal": "archive.org",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_mar_resplandeciente_2\", 5.49, 2.07], [\"fakFWfaFkx0\", 24.0, 2.46], [\"fakFWfaFkx0\", 30.7, 3.05], [\"fakFWfaFkx0\", 55.6, 0.4]]"
+ },
+ "scene-073": {
+  "video": "fakFWfaFkx0",
+  "desde": 55.6,
+  "titulo": "Forgotten Church – What You Missed | Fallout 4: Secrets, Lore & Loot",
+  "canal": "Thomas Xplores",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"fakFWfaFkx0\", 55.6, 5.56], [\"fakFWfaFkx0\", 44.0, 2.78], [\"ia_necrofagos_fo4_2\", 25.4, 2.15], [\"fakFWfaFkx0\", 48.0, 0.41]]"
+ },
+ "scene-074": {
+  "video": "fakFWfaFkx0",
+  "desde": 48.0,
+  "titulo": "Forgotten Church – What You Missed | Fallout 4: Secrets, Lore & Loot",
+  "canal": "Thomas Xplores",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"fakFWfaFkx0\", 48.0, 3.18], [\"fakFWfaFkx0\", 65.5, 4.77], [\"ia_mar_resplandeciente_1\", 32.9, 0.4]]"
+ },
+ "scene-075": {
+  "video": "ia_mar_resplandeciente_1",
+  "desde": 32.9,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_mar_resplandeciente_1\", 32.9, 3.94], [\"fakFWfaFkx0\", 79.8, 3.5], [\"fakFWfaFkx0\", 84.9, 0.4]]"
+ },
+ "scene-077": {
+  "video": "ia_gnr_plaza_1",
+  "desde": 12.1,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_gnr_plaza_1\", 12.1, 6.0], [\"ia_gnr_plaza_1\", 19.5, 4.5]]"
+ },
+ "scene-076": {
+  "video": "fakFWfaFkx0",
+  "desde": 84.9,
+  "titulo": "Forgotten Church – What You Missed | Fallout 4: Secrets, Lore & Loot",
+  "canal": "Thomas Xplores",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"fakFWfaFkx0\", 84.9, 4.09], [\"ia_boston_vuelo_1\", 2.0, 4.74], [\"ia_gnr_plaza_1\", 12.0, 0.5]]"
+ },
+ "scene-079": {
+  "video": "ia_boston_vuelo_1",
+  "desde": 26.0,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_boston_vuelo_1\", 26.0, 6.48], [\"ia_saqueadores_1\", 4.3, 1.0], [\"ia_saqueadores_1\", 5.95, 0.4]]"
+ },
+ "scene-080": {
+  "video": "ia_saqueadores_1",
+  "desde": 6.0,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_saqueadores_1\", 5.95, 2.84], [\"ia_saqueadores_1\", 8.4, 5.39], [\"ia_industrial_terminal_fo4_1\", 0.5, 0.4]]"
+ },
+ "scene-078": {
+  "video": "ia_gnr_plaza_1",
+  "desde": 23.6,
+  "titulo": "Fallout 3: Week One",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_gnr_plaza_1\", 23.6, 1.96], [\"ia_boston_vuelo_1\", 33.0, 6.84], [\"ia_boston_vuelo_1\", 26.0, 0.38]]"
+ },
+ "scene-082": {
+  "video": "ia_saqueadores_1",
+  "desde": 12.5,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_saqueadores_1\", 12.5, 6.48], [\"_Wi7ns5botw\", 311.0, 2.34]]"
+ },
+ "scene-083": {
+  "video": "_Wi7ns5botw",
+  "desde": 312.9,
+  "titulo": "Fallout 4 - \"Tower Tom\" Beantown Brewery Raider Boss Fight (LOCATION)",
+  "canal": "Twothless",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"_Wi7ns5botw\", 312.92, 3.56], [\"_Wi7ns5botw\", 179.6, 6.65], [\"_Wi7ns5botw\", 51.3, 0.4]]"
+ },
+ "scene-081": {
+  "video": "ia_industrial_terminal_fo4_1",
+  "desde": 0.5,
+  "titulo": "Fallout 4 04/26/2022 (First playthrough) #6",
+  "canal": "First playthrough (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_industrial_terminal_fo4_1\", 0.5, 2.83], [\"_Wi7ns5botw\", 41.8, 4.23], [\"ia_industrial_terminal_fo4_1\", 25.0, 2.08], [\"ia_saqueadores_1\", 12.5, 0.4]]"
+ },
+ "scene-084": {
+  "video": "_Wi7ns5botw",
+  "desde": 51.3,
+  "titulo": "Fallout 4 - \"Tower Tom\" Beantown Brewery Raider Boss Fight (LOCATION)",
+  "canal": "Twothless",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"_Wi7ns5botw\", 51.3, 3.1], [\"_Wi7ns5botw\", 174.4, 2.58], [\"ia_industrial_terminal_fo4_1\", 19.0, 2.08]]"
+ },
+ "scene-085": {
+  "video": "ia_industrial_terminal_fo4_1",
+  "desde": 20.7,
+  "titulo": "Fallout 4 04/26/2022 (First playthrough) #6",
+  "canal": "First playthrough (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_industrial_terminal_fo4_1\", 20.68, 3.34], [\"ia_industrial_terminal_fo4_1\", 43.7, 3.27], [\"ia_bunker_hill_2\", 25.2, 0.4]]"
+ },
+ "scene-086": {
+  "video": "ia_bunker_hill_2",
+  "desde": 25.2,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_bunker_hill_2\", 25.2, 3.12], [\"_Wi7ns5botw\", 58.4, 3.43], [\"ia_fens_2\", 1.0, 3.84], [\"ia_fens_2\", 4.0, 0.4]]"
+ },
+ "scene-088": {
+  "video": "cvKpgDQ-6bk",
+  "desde": 37.5,
+  "titulo": "Fallout 4 Fens Street Sewer - Serial Killer's Lair (Survival Difficulty)",
+  "canal": "Vylsith",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"cvKpgDQ-6bk\", 37.5, 4.7], [\"cvKpgDQ-6bk\", 374.2, 3.26], [\"cvKpgDQ-6bk\", 379.8, 0.4]]"
+ },
+ "scene-087": {
+  "video": "ia_fens_2",
+  "desde": 4.0,
+  "titulo": "Fallout 4 04/10/2022 (First playthrough) #3",
+  "canal": "First playthrough (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_fens_2\", 4.0, 4.88], [\"cvKpgDQ-6bk\", 42.4, 1.78], [\"cvKpgDQ-6bk\", 389.8, 3.26], [\"cvKpgDQ-6bk\", 37.5, 0.4]]"
+ },
+ "scene-089": {
+  "video": "cvKpgDQ-6bk",
+  "desde": 379.8,
+  "titulo": "Fallout 4 Fens Street Sewer - Serial Killer's Lair (Survival Difficulty)",
+  "canal": "Vylsith",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"cvKpgDQ-6bk\", 379.8, 5.56], [\"cvKpgDQ-6bk\", 436.4, 0.4]]"
+ },
+ "scene-091": {
+  "video": "cvKpgDQ-6bk",
+  "desde": 511.3,
+  "titulo": "Fallout 4 Fens Street Sewer - Serial Killer's Lair (Survival Difficulty)",
+  "canal": "Vylsith",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"cvKpgDQ-6bk\", 511.26, 6.83], [\"cvKpgDQ-6bk\", 518.5, 0.4]]"
+ },
+ "scene-090": {
+  "video": "cvKpgDQ-6bk",
+  "desde": 436.4,
+  "titulo": "Fallout 4 Fens Street Sewer - Serial Killer's Lair (Survival Difficulty)",
+  "canal": "Vylsith",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"cvKpgDQ-6bk\", 436.4, 7.86], [\"cvKpgDQ-6bk\", 505.2, 3.6], [\"cvKpgDQ-6bk\", 511.2, 0.46]]"
+ },
+ "scene-092": {
+  "video": "cvKpgDQ-6bk",
+  "desde": 518.5,
+  "titulo": "Fallout 4 Fens Street Sewer - Serial Killer's Lair (Survival Difficulty)",
+  "canal": "Vylsith",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"cvKpgDQ-6bk\", 518.5, 6.87], [\"ia_deacon_2\", 2.0, 4.53], [\"ia_ferrocarril_1\", 3.0, 0.41]]"
+ },
+ "scene-093": {
+  "video": "ia_ferrocarril_1",
+  "desde": 3.0,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_ferrocarril_1\", 3.0, 5.32], [\"ia_deacon_2\", 8.0, 2.64]]"
+ },
+ "scene-094": {
+  "video": "ia_deacon_2",
+  "desde": 10.2,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_deacon_2\", 10.24, 1.96], [\"ia_piper_alcalde_3\", 29.0, 4.44], [\"ia_hancock_1\", 37.7, 0.38]]"
+ },
+ "scene-095": {
+  "video": "ia_hancock_1",
+  "desde": 37.7,
+  "titulo": "Fallout 4 04/12/2022 (First playthrough) #4",
+  "canal": "First playthrough (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_hancock_1\", 37.7, 4.16], [\"ia_guarida_recuerdos_1\", 15.2, 2.96], [\"ia_bunker_hill_1\", 1.0, 3.0], [\"ia_deacon_disfraz_1\", 4.0, 0.42]]"
+ },
+ "scene-097": {
+  "video": "ia_deacon_disfraz_1",
+  "desde": 19.0,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_deacon_disfraz_1\", 19.0, 8.6], [\"ia_hancock_2\", 3.7, 0.41]]"
+ },
+ "scene-096": {
+  "video": "ia_deacon_disfraz_1",
+  "desde": 4.0,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_deacon_disfraz_1\", 4.0, 1.74], [\"ia_deacon_2\", 35.4, 6.5], [\"ia_deacon_disfraz_1\", 19.0, 0.4]]"
+ },
+ "scene-098": {
+  "video": "ia_hancock_2",
+  "desde": 3.7,
+  "titulo": "Fallout 4 04/12/2022 (First playthrough) #4",
+  "canal": "First playthrough (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_hancock_2\", 3.71, 1.95], [\"ia_deacon_2\", 28.5, 7.26], [\"ia_deacon_1\", 31.0, 0.4]]"
+ },
+ "scene-100": {
+  "video": "xmrShjp57rM",
+  "desde": 17.4,
+  "titulo": "Fallout 4 - Crows...",
+  "canal": "Rick Souls",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"xmrShjp57rM\", 17.4, 3.11], [\"xmrShjp57rM\", 20.8, 4.96], [\"xmrShjp57rM\", 28.8, 0.44]]"
+ },
+ "scene-099": {
+  "video": "ia_deacon_1",
+  "desde": 31.0,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_deacon_1\", 31.0, 7.83], [\"xmrShjp57rM\", 17.4, 0.4]]"
+ },
+ "scene-101": {
+  "video": "xmrShjp57rM",
+  "desde": 28.8,
+  "titulo": "Fallout 4 - Crows...",
+  "canal": "Rick Souls",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"xmrShjp57rM\", 28.84, 5.42], [\"ia_instituto_1\", 1.0, 3.9]]"
+ },
+ "scene-103": {
+  "video": "ia_deacon_3",
+  "desde": 15.4,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_deacon_3\", 15.4, 3.46], [\"ia_instituto_2\", 13.0, 6.92]]"
+ },
+ "scene-102": {
+  "video": "ia_instituto_1",
+  "desde": 4.5,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_instituto_1\", 4.5, 2.54], [\"ia_instituto_2\", 5.0, 7.07], [\"ia_deacon_3\", 15.4, 0.4]]"
+ },
+ "scene-105": {
+  "video": "xmrShjp57rM",
+  "desde": 8.6,
+  "titulo": "Fallout 4 - Crows...",
+  "canal": "Rick Souls",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"xmrShjp57rM\", 8.6, 7.18], [\"ia_instituto_padre_1\", 3.0, 3.08], [\"ia_boston_vuelo_1\", 40.3, 0.38]]"
+ },
+ "scene-104": {
+  "video": "ia_instituto_2",
+  "desde": 19.5,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_instituto_2\", 19.52, 0.66], [\"ia_diamond_puerta_2\", 5.0, 1.54], [\"ia_hancock_2\", 32.0, 1.36], [\"ia_covenant_1\", 3.0, 2.45], [\"xmrShjp57rM\", 8.6, 0.4]]"
+ },
+ "scene-106": {
+  "video": "ia_boston_vuelo_1",
+  "desde": 40.3,
+  "titulo": "Fallout_4_PC_1080p_RU_Walkthrought",
+  "canal": "retronyash (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_boston_vuelo_1\", 40.3, 4.62], [\"ia_metro_llegada_1\", 0.5, 3.75], [\"ia_metro_entrada_1\", 1.1, 0.42]]"
+ },
+ "scene-107": {
+  "video": "ia_metro_entrada_1",
+  "desde": 1.1,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_entrada_1\", 1.1, 2.92], [\"ia_metro_margot_1\", 8.0, 3.94], [\"ia_metro_vagon_1\", 9.0, 0.41]]"
+ },
+ "scene-108": {
+  "video": "ia_metro_vagon_1",
+  "desde": 9.0,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_vagon_1\", 9.01, 2.87], [\"ia_metro_viaje_1\", 13.0, 1.3], [\"ia_base_adams_1\", 17.0, 2.7], [\"ia_metro_anden_2\", 1.0, 3.26]]"
+ },
+ "scene-109": {
+  "video": "ia_metro_anden_2",
+  "desde": 3.9,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_anden_2\", 3.86, 4.37], [\"ia_metro_estacion_2\", 1.0, 4.01], [\"ia_metro_estacion_2\", 27.5, 0.4]]"
+ },
+ "scene-112": {
+  "video": "ia_metro_viaje_1",
+  "desde": 2.1,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_viaje_1\", 2.1, 7.66], [\"ia_metro_salida_adams\", 7.0, 0.4]]"
+ },
+ "scene-110": {
+  "video": "ia_metro_estacion_2",
+  "desde": 27.5,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_estacion_2\", 27.5, 4.06], [\"ia_metro_anden_2\", 25.0, 5.69], [\"ia_metro_vagon_2\", 18.0, 0.4]]"
+ },
+ "scene-111": {
+  "video": "ia_metro_vagon_2",
+  "desde": 18.0,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_vagon_2\", 18.0, 2.88], [\"ia_metro_vagon_1\", 10.8, 3.74], [\"ia_metro_viaje_1\", 2.0, 0.5]]"
+ },
+ "scene-115": {
+  "video": "ia_nv_strip_e3_1",
+  "desde": 9.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_strip_e3_1\", 9.0, 3.52], [\"ia_nv_strip_e3_2\", 24.0, 4.2], [\"ia_nv_mojave_e3_1\", 2.0, 0.42]]"
+ },
+ "scene-113": {
+  "video": "ia_metro_salida_adams",
+  "desde": 7.0,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_salida_adams\", 7.0, 7.42], [\"ia_metro_vagon_2\", 36.0, 3.04]]"
+ },
+ "scene-114": {
+  "video": "ia_metro_vagon_2",
+  "desde": 38.6,
+  "titulo": "Fallout 3: DLCs",
+  "canal": "World of Longplays (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_metro_vagon_2\", 38.64, 4.5], [\"ia_concord_1\", 17.0, 4.34], [\"ia_nv_strip_e3_1\", 9.0, 0.38]]"
+ },
+ "scene-117": {
+  "video": "ia_nv_mojave_e3_3",
+  "desde": 36.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_3\", 36.0, 4.26], [\"xmrShjp57rM\", 3.2, 6.05]]"
+ },
+ "scene-116": {
+  "video": "ia_nv_mojave_e3_1",
+  "desde": 2.0,
+  "titulo": "E3 2010 Stage Demo: Fallout - New Vegas",
+  "canal": "Demo E3 2010, copia GameSpot (archive.org)",
+  "q": "a mano (bodega)",
+  "_corte": "[[\"ia_nv_mojave_e3_1\", 2.0, 6.2], [\"ia_nv_goodsprings_1\", 21.2, 2.1], [\"ia_nv_mojave_e3_3\", 36.0, 0.4]]"
+ }
+}

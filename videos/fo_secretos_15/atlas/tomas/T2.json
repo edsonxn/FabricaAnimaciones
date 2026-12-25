@@ -1,0 +1,4117 @@
+{
+ "sol": [
+  34,
+  26,
+  34
+ ],
+ "focoRango": 0.16,
+ "near": 0.008,
+ "sobreSuelo": 0.04,
+ "desenfoque": [
+  [
+   -0.0,
+   12
+  ],
+  [
+   3.66,
+   4
+  ],
+  [
+   10.0,
+   5
+  ],
+  [
+   20.974,
+   4
+  ],
+  [
+   25.054,
+   2.5
+  ],
+  [
+   31.834,
+   3
+  ],
+  [
+   37.496,
+   5
+  ],
+  [
+   41.056,
+   3
+  ],
+  [
+   46.016,
+   12
+  ]
+ ],
+ "anclas": {
+  "tumba": [
+   0.32742,
+   0.49203,
+   0.12
+  ],
+  "chance": [
+   0.32502,
+   0.49083,
+   0.55
+  ],
+  "bitter": [
+   0.793,
+   0.2866,
+   1.7
+  ],
+  "demonios": [
+   0.34362,
+   0.48623,
+   0.6
+  ],
+  "canon": [
+   0.33792,
+   0.48923,
+   0.3
+  ]
+ },
+ "estrella": [
+  "«dobló con las manos el cañón de un lanzallamas» → Chance llega corriendo entre el fuego, agarra el cañón y el lanzallamas del juego se tuerce hacia arriba: el chorro se corta en seco → principio 2 (acción que cambia el mundo)",
+  "«la matanza de Bitter Springs» → el mapa vuela hasta el campamento y cinco Khans caen uno tras otro bajo las trazadoras → principio 8 (ritmo)",
+  "«está su cuchillo» → la paletada lo saca de la tierra y sube girando con la sangre encendida → principio 3 (revelación)"
+ ],
+ "fondo": "#010603",
+ "mide_dy": true,
+ "ambientacion": {
+  "tinte": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.42,
+  "sol": 1.16,
+  "relleno": 0.68,
+  "tonemap": true,
+  "rim": {
+   "color": "#cfe6c0",
+   "int": 0.45
+  }
+ },
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/fo_secretos_15/atlas/capas_s15.js"
+ ],
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 46.016,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_secretos_15/atlas/mapas/mojave_pip.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04"
+  },
+  {
+   "tipo": "diorama",
+   "caja": [
+    0.27612,
+    0.44073,
+    0.37872,
+    0.54333
+   ],
+   "textura": "/videos/fo_secretos_15/atlas/mapas/mojave_pip.jpg",
+   "altura": "/videos/fo_secretos_15/atlas/diorama/chance_tumba_alt.png",
+   "alturaFina": "/videos/fo_secretos_15/atlas/diorama/chance_tumba_alt16.png",
+   "pintura": "/videos/fo_secretos_15/atlas/diorama/chance_tumba_pin2.jpg",
+   "aguaMapa": "/videos/fo_secretos_15/atlas/diorama/chance_tumba_agua.png",
+   "poligono": [
+    [
+     0.36185,
+     0.49203
+    ],
+    [
+     0.36163,
+     0.48818
+    ],
+    [
+     0.36121,
+     0.48432
+    ],
+    [
+     0.36063,
+     0.48041
+    ],
+    [
+     0.35991,
+     0.47639
+    ],
+    [
+     0.35896,
+     0.47221
+    ],
+    [
+     0.35765,
+     0.46792
+    ],
+    [
+     0.35581,
+     0.46364
+    ],
+    [
+     0.3533,
+     0.45958
+    ],
+    [
+     0.35003,
+     0.45604
+    ],
+    [
+     0.34607,
+     0.45329
+    ],
+    [
+     0.34159,
+     0.45154
+    ],
+    [
+     0.33681,
+     0.45087
+    ],
+    [
+     0.33202,
+     0.45119
+    ],
+    [
+     0.32742,
+     0.4523
+    ],
+    [
+     0.32313,
+     0.45391
+    ],
+    [
+     0.31914,
+     0.45576
+    ],
+    [
+     0.31539,
+     0.45766
+    ],
+    [
+     0.31177,
+     0.45954
+    ],
+    [
+     0.3082,
+     0.46144
+    ],
+    [
+     0.30467,
+     0.4635
+    ],
+    [
+     0.30127,
+     0.46588
+    ],
+    [
+     0.29814,
+     0.46868
+    ],
+    [
+     0.29547,
+     0.47196
+    ],
+    [
+     0.29339,
+     0.47564
+    ],
+    [
+     0.29195,
+     0.47962
+    ],
+    [
+     0.29114,
+     0.48375
+    ],
+    [
+     0.29088,
+     0.48791
+    ],
+    [
+     0.29104,
+     0.49203
+    ],
+    [
+     0.29153,
+     0.49607
+    ],
+    [
+     0.29228,
+     0.50005
+    ],
+    [
+     0.29328,
+     0.50398
+    ],
+    [
+     0.29458,
+     0.50785
+    ],
+    [
+     0.29622,
+     0.51164
+    ],
+    [
+     0.29825,
+     0.5153
+    ],
+    [
+     0.30068,
+     0.51877
+    ],
+    [
+     0.30353,
+     0.52199
+    ],
+    [
+     0.30675,
+     0.52492
+    ],
+    [
+     0.31034,
+     0.52751
+    ],
+    [
+     0.31424,
+     0.5297
+    ],
+    [
+     0.31843,
+     0.53143
+    ],
+    [
+     0.32285,
+     0.5326
+    ],
+    [
+     0.32742,
+     0.53313
+    ],
+    [
+     0.33203,
+     0.53293
+    ],
+    [
+     0.33654,
+     0.53198
+    ],
+    [
+     0.34081,
+     0.5303
+    ],
+    [
+     0.34473,
+     0.52797
+    ],
+    [
+     0.34822,
+     0.52513
+    ],
+    [
+     0.35126,
+     0.52192
+    ],
+    [
+     0.35387,
+     0.51848
+    ],
+    [
+     0.35608,
+     0.51489
+    ],
+    [
+     0.35794,
+     0.51121
+    ],
+    [
+     0.35945,
+     0.50745
+    ],
+    [
+     0.3606,
+     0.50364
+    ],
+    [
+     0.36138,
+     0.49978
+    ],
+    [
+     0.36179,
+     0.4959
+    ]
+   ],
+   "alto": 4.9362,
+   "zocalo": 0.35,
+   "exagera": 1.0,
+   "suavizar": 0.8,
+   "borde": 1.6,
+   "segs": 560,
+   "estratos": 1.2,
+   "roca": "#6e5c49",
+   "paredK": 1,
+   "relieve": [
+    [
+     20.424,
+     0
+    ],
+    [
+     20.724,
+     0.3
+    ],
+    [
+     21.224,
+     0.8
+    ],
+    [
+     21.574,
+     1
+    ],
+    [
+     33.364,
+     1
+    ],
+    [
+     34.014,
+     0
+    ]
+   ],
+   "pinturaK": [
+    [
+     20.674,
+     0
+    ],
+    [
+     21.424,
+     1
+    ],
+    [
+     33.114,
+     1
+    ],
+    [
+     33.514,
+     0
+    ]
+   ],
+   "op": [
+    [
+     20.374,
+     0
+    ],
+    [
+     20.774,
+     1
+    ],
+    [
+     33.464,
+     1
+    ],
+    [
+     33.914,
+     0
+    ]
+   ],
+   "sueloSuave": true
+  },
+  {
+   "tipo": "polvo",
+   "t0": 20.524,
+   "dur": 1.1,
+   "poligono": [
+    [
+     0.36185,
+     0.49203
+    ],
+    [
+     0.36163,
+     0.48818
+    ],
+    [
+     0.36121,
+     0.48432
+    ],
+    [
+     0.36063,
+     0.48041
+    ],
+    [
+     0.35991,
+     0.47639
+    ],
+    [
+     0.35896,
+     0.47221
+    ],
+    [
+     0.35765,
+     0.46792
+    ],
+    [
+     0.35581,
+     0.46364
+    ],
+    [
+     0.3533,
+     0.45958
+    ],
+    [
+     0.35003,
+     0.45604
+    ],
+    [
+     0.34607,
+     0.45329
+    ],
+    [
+     0.34159,
+     0.45154
+    ],
+    [
+     0.33681,
+     0.45087
+    ],
+    [
+     0.33202,
+     0.45119
+    ],
+    [
+     0.32742,
+     0.4523
+    ],
+    [
+     0.32313,
+     0.45391
+    ],
+    [
+     0.31914,
+     0.45576
+    ],
+    [
+     0.31539,
+     0.45766
+    ],
+    [
+     0.31177,
+     0.45954
+    ],
+    [
+     0.3082,
+     0.46144
+    ],
+    [
+     0.30467,
+     0.4635
+    ],
+    [
+     0.30127,
+     0.46588
+    ],
+    [
+     0.29814,
+     0.46868
+    ],
+    [
+     0.29547,
+     0.47196
+    ],
+    [
+     0.29339,
+     0.47564
+    ],
+    [
+     0.29195,
+     0.47962
+    ],
+    [
+     0.29114,
+     0.48375
+    ],
+    [
+     0.29088,
+     0.48791
+    ],
+    [
+     0.29104,
+     0.49203
+    ],
+    [
+     0.29153,
+     0.49607
+    ],
+    [
+     0.29228,
+     0.50005
+    ],
+    [
+     0.29328,
+     0.50398
+    ],
+    [
+     0.29458,
+     0.50785
+    ],
+    [
+     0.29622,
+     0.51164
+    ],
+    [
+     0.29825,
+     0.5153
+    ],
+    [
+     0.30068,
+     0.51877
+    ],
+    [
+     0.30353,
+     0.52199
+    ],
+    [
+     0.30675,
+     0.52492
+    ],
+    [
+     0.31034,
+     0.52751
+    ],
+    [
+     0.31424,
+     0.5297
+    ],
+    [
+     0.31843,
+     0.53143
+    ],
+    [
+     0.32285,
+     0.5326
+    ],
+    [
+     0.32742,
+     0.53313
+    ],
+    [
+     0.33203,
+     0.53293
+    ],
+    [
+     0.33654,
+     0.53198
+    ],
+    [
+     0.34081,
+     0.5303
+    ],
+    [
+     0.34473,
+     0.52797
+    ],
+    [
+     0.34822,
+     0.52513
+    ],
+    [
+     0.35126,
+     0.52192
+    ],
+    [
+     0.35387,
+     0.51848
+    ],
+    [
+     0.35608,
+     0.51489
+    ],
+    [
+     0.35794,
+     0.51121
+    ],
+    [
+     0.35945,
+     0.50745
+    ],
+    [
+     0.3606,
+     0.50364
+    ],
+    [
+     0.36138,
+     0.49978
+    ],
+    [
+     0.36179,
+     0.4959
+    ]
+   ],
+   "n": 70,
+   "trozos": 0,
+   "tam": 0.42,
+   "vel": 0.5,
+   "sube": 0.5,
+   "color": "#a98f74",
+   "op": 0.5,
+   "semilla": 5
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/sec_chance_tumba.glb",
+   "u": 0.32742,
+   "v": 0.49203,
+   "escala": 0.004,
+   "estiraY": 1.0,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 20.624,
+   "t1": 33.614,
+   "entra": "sube",
+   "op": [
+    [
+     20.624,
+     0.998
+    ],
+    [
+     33.164,
+     0.998
+    ],
+    [
+     33.594,
+     0
+    ]
+   ],
+   "decorado": true,
+   "oculta": "burialmound",
+   "sombraSol": true,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "tierra_s15",
+   "u": 0.33042,
+   "v": 0.48703,
+   "rx": 4.6,
+   "ry": 3.9,
+   "tex": "/videos/fo_secretos_15/atlas/texturas/dirtwastes01.png",
+   "tam": 2.4,
+   "tono": "#fff2cc",
+   "brillo": 1.281,
+   "semilla": 6,
+   "t0": 1.04,
+   "op": [
+    [
+     0.94,
+     0
+    ],
+    [
+     1.34,
+     1
+    ],
+    [
+     8.57,
+     1
+    ],
+    [
+     8.97,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "la tierra del sitio que se nombra"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 1.09,
+   "dur": 0.9,
+   "radio": 0.0322,
+   "n": 26,
+   "trozos": 0,
+   "tam": 0.35,
+   "vel": 0.5,
+   "sube": 0.4,
+   "color": "#a98f74",
+   "op": 0.45,
+   "semilla": 6,
+   "u": 0.33042,
+   "v": 0.48703
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/sec_chance_tumba_llano.glb",
+   "u": 0.32742,
+   "v": 0.49203,
+   "escala": 0.004,
+   "estiraY": 1.0,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 1.04,
+   "t1": 8.97,
+   "entra": "sube",
+   "op": [
+    [
+     1.04,
+     0.998
+    ],
+    [
+     8.52,
+     0.998
+    ],
+    [
+     8.95,
+     0
+    ]
+   ],
+   "decorado": true,
+   "sombraSol": true,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "tierra_s15",
+   "u": 0.33042,
+   "v": 0.48703,
+   "rx": 4.6,
+   "ry": 3.9,
+   "tex": "/videos/fo_secretos_15/atlas/texturas/dirtwastes01.png",
+   "tam": 2.4,
+   "tono": "#fff2cc",
+   "brillo": 1.281,
+   "semilla": 7,
+   "t0": 38.866,
+   "op": [
+    [
+     38.766,
+     0
+    ],
+    [
+     39.166,
+     1
+    ],
+    [
+     44.866,
+     1
+    ],
+    [
+     45.266,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "la tierra del sitio que se nombra"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 38.916,
+   "dur": 0.9,
+   "radio": 0.0322,
+   "n": 26,
+   "trozos": 0,
+   "tam": 0.35,
+   "vel": 0.5,
+   "sube": 0.4,
+   "color": "#a98f74",
+   "op": 0.45,
+   "semilla": 7,
+   "u": 0.33042,
+   "v": 0.48703
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/sec_chance_tumba_llano.glb",
+   "u": 0.32742,
+   "v": 0.49203,
+   "escala": 0.004,
+   "estiraY": 1.0,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 38.866,
+   "t1": 45.266,
+   "entra": "sube",
+   "op": [
+    [
+     38.866,
+     0.998
+    ],
+    [
+     44.816,
+     0.998
+    ],
+    [
+     45.246,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "la MISMA tumba, que la voz vuelve a nombrar",
+   "sombraSol": true,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/lapida_tabla.glb",
+   "u": 0.33012,
+   "v": 0.49153,
+   "t0": 1.04,
+   "t1": 9.02,
+   "op": [
+    [
+     1.04,
+     0
+    ],
+    [
+     1.24,
+     0.998
+    ],
+    [
+     8.72,
+     0.998
+    ],
+    [
+     9.02,
+     0
+    ]
+   ],
+   "escala": 0.004,
+   "giro": 195,
+   "tumba": -5,
+   "mancha": 0.2,
+   "vuelve": "la MISMA tumba",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/lapida_tabla.glb",
+   "u": 0.33012,
+   "v": 0.49153,
+   "t0": 38.866,
+   "t1": 45.316,
+   "op": [
+    [
+     38.866,
+     0
+    ],
+    [
+     39.066,
+     0.998
+    ],
+    [
+     45.016,
+     0.998
+    ],
+    [
+     45.316,
+     0
+    ]
+   ],
+   "vuelve": "la MISMA tumba",
+   "escala": 0.004,
+   "giro": 195,
+   "tumba": -5,
+   "mancha": 0.2,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.32742,
+   "v": 0.49203,
+   "dy": 0.5,
+   "color": "#ffe0a0",
+   "dist": 1.4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     3.56,
+     0
+    ],
+    [
+     4.16,
+     0.7
+    ],
+    [
+     8.67,
+     0.7
+    ],
+    [
+     8.97,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/fo_secretos_15/atlas/modelos/vivo_chance_esp_s15.glb",
+   "u": 0.32502,
+   "v": 0.49083,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 6.25,
+   "t1": 8.99,
+   "anims": [
+    [
+     6.25,
+     "quieto"
+    ],
+    [
+     8.24,
+     "brazos"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     6.25,
+     0
+    ],
+    [
+     6.55,
+     0.998
+    ],
+    [
+     8.64,
+     0.998
+    ],
+    [
+     8.99,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     6.25,
+     150
+    ],
+    [
+     8.02,
+     172
+    ]
+   ],
+   "espectral": {
+    "color": "#5f9a78",
+    "borde": "#2f8a58",
+    "int": 0.18,
+    "op": 0.8
+   },
+   "posa": "el espectro callado: «no hablaba»",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_khan.glb",
+   "u": 0.78,
+   "v": 0.2906,
+   "escala": 0.011719,
+   "nivel": 0,
+   "t0": 8.87,
+   "t1": 10.85,
+   "anims": [
+    [
+     8.87,
+     "brazos"
+    ],
+    [
+     10.0,
+     "quieto"
+    ]
+   ],
+   "mancha": 0.93,
+   "op": [
+    [
+     8.87,
+     0
+    ],
+    [
+     9.07,
+     0.998
+    ],
+    [
+     10.45,
+     0.998
+    ],
+    [
+     10.85,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": 152,
+   "entra": "sube",
+   "golpes": [
+    10.1
+   ],
+   "decorado": true,
+   "tumba": [
+    [
+     10.15,
+     0
+    ],
+    [
+     10.6,
+     80
+    ]
+   ],
+   "vuelve": "su gente, los MISMOS Khans",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_khan.glb",
+   "u": 0.7865,
+   "v": 0.2851,
+   "escala": 0.011719,
+   "nivel": 0,
+   "t0": 8.94,
+   "t1": 11.02,
+   "anims": [
+    [
+     8.94,
+     "brazos"
+    ],
+    [
+     10.17,
+     "quieto"
+    ]
+   ],
+   "mancha": 0.93,
+   "op": [
+    [
+     8.94,
+     0
+    ],
+    [
+     9.14,
+     0.998
+    ],
+    [
+     10.62,
+     0.998
+    ],
+    [
+     11.02,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": 166,
+   "vuelve": "su gente, los MISMOS Khans",
+   "entra": "sube",
+   "golpes": [
+    10.27
+   ],
+   "decorado": true,
+   "tumba": [
+    [
+     10.32,
+     0
+    ],
+    [
+     10.77,
+     -84
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_khan.glb",
+   "u": 0.7935,
+   "v": 0.2901,
+   "escala": 0.011719,
+   "nivel": 0,
+   "t0": 9.01,
+   "t1": 11.19,
+   "anims": [
+    [
+     9.01,
+     "brazos"
+    ],
+    [
+     10.34,
+     "quieto"
+    ]
+   ],
+   "mancha": 0.93,
+   "op": [
+    [
+     9.01,
+     0
+    ],
+    [
+     9.21,
+     0.998
+    ],
+    [
+     10.79,
+     0.998
+    ],
+    [
+     11.19,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": 180,
+   "vuelve": "su gente, los MISMOS Khans",
+   "entra": "sube",
+   "golpes": [
+    10.44
+   ],
+   "decorado": true,
+   "tumba": [
+    [
+     10.49,
+     0
+    ],
+    [
+     10.94,
+     80
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_khan.glb",
+   "u": 0.8,
+   "v": 0.2856,
+   "escala": 0.011719,
+   "nivel": 0,
+   "t0": 9.08,
+   "t1": 11.36,
+   "anims": [
+    [
+     9.08,
+     "brazos"
+    ],
+    [
+     10.51,
+     "quieto"
+    ]
+   ],
+   "mancha": 0.93,
+   "op": [
+    [
+     9.08,
+     0
+    ],
+    [
+     9.28,
+     0.998
+    ],
+    [
+     10.96,
+     0.998
+    ],
+    [
+     11.36,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": 194,
+   "vuelve": "su gente, los MISMOS Khans",
+   "entra": "sube",
+   "golpes": [
+    10.61
+   ],
+   "decorado": true,
+   "tumba": [
+    [
+     10.66,
+     0
+    ],
+    [
+     11.11,
+     -84
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_khan.glb",
+   "u": 0.8055,
+   "v": 0.2921,
+   "escala": 0.011719,
+   "nivel": 0,
+   "t0": 9.15,
+   "t1": 11.53,
+   "anims": [
+    [
+     9.15,
+     "brazos"
+    ],
+    [
+     10.68,
+     "quieto"
+    ]
+   ],
+   "mancha": 0.93,
+   "op": [
+    [
+     9.15,
+     0
+    ],
+    [
+     9.35,
+     0.998
+    ],
+    [
+     11.13,
+     0.998
+    ],
+    [
+     11.53,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": 208,
+   "vuelve": "su gente, los MISMOS Khans",
+   "entra": "sube",
+   "golpes": [
+    10.78
+   ],
+   "decorado": true,
+   "tumba": [
+    [
+     10.83,
+     0
+    ],
+    [
+     11.28,
+     80
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "rayos",
+   "estilo": "proyectil",
+   "color": "#ffd27a",
+   "colorCola": "#ff7a2a",
+   "tam": 0.16,
+   "chispaTam": 0.08,
+   "luzInt": 6,
+   "luzDist": 3,
+   "disparos": [
+    {
+     "de": [
+      0.749,
+      0.3046
+     ],
+     "a": [
+      0.78,
+      0.2906
+     ],
+     "t0": 9.94,
+     "t1": 11.7,
+     "dur": 0.16,
+     "arco": 0.15,
+     "dyDe": 1.1,
+     "dyA": 1.0,
+     "cola": 0.4,
+     "impTam": 0.7,
+     "luz": true
+    },
+    {
+     "de": [
+      0.754,
+      0.2996
+     ],
+     "a": [
+      0.7865,
+      0.2851
+     ],
+     "t0": 10.11,
+     "t1": 11.7,
+     "dur": 0.16,
+     "arco": 0.15,
+     "dyDe": 1.1,
+     "dyA": 1.0,
+     "cola": 0.4,
+     "impTam": 0.7,
+     "luz": false
+    },
+    {
+     "de": [
+      0.759,
+      0.2946
+     ],
+     "a": [
+      0.7935,
+      0.2901
+     ],
+     "t0": 10.28,
+     "t1": 11.7,
+     "dur": 0.16,
+     "arco": 0.15,
+     "dyDe": 1.1,
+     "dyA": 1.0,
+     "cola": 0.4,
+     "impTam": 0.7,
+     "luz": true
+    },
+    {
+     "de": [
+      0.764,
+      0.2896
+     ],
+     "a": [
+      0.8,
+      0.2856
+     ],
+     "t0": 10.45,
+     "t1": 11.7,
+     "dur": 0.16,
+     "arco": 0.15,
+     "dyDe": 1.1,
+     "dyA": 1.0,
+     "cola": 0.4,
+     "impTam": 0.7,
+     "luz": false
+    },
+    {
+     "de": [
+      0.769,
+      0.2846
+     ],
+     "a": [
+      0.8055,
+      0.2921
+     ],
+     "t0": 10.62,
+     "t1": 11.7,
+     "dur": 0.16,
+     "arco": 0.15,
+     "dyDe": 1.1,
+     "dyA": 1.0,
+     "cola": 0.4,
+     "impTam": 0.7,
+     "luz": true
+    }
+   ]
+  },
+  {
+   "tipo": "region",
+   "poligono": [
+    [
+     0.821,
+     0.2886
+    ],
+    [
+     0.8206,
+     0.2917
+    ],
+    [
+     0.8195,
+     0.2948
+    ],
+    [
+     0.8177,
+     0.2977
+    ],
+    [
+     0.8153,
+     0.3004
+    ],
+    [
+     0.8122,
+     0.3027
+    ],
+    [
+     0.8086,
+     0.3048
+    ],
+    [
+     0.8046,
+     0.3064
+    ],
+    [
+     0.8003,
+     0.3076
+    ],
+    [
+     0.7957,
+     0.3084
+    ],
+    [
+     0.791,
+     0.3086
+    ],
+    [
+     0.7863,
+     0.3084
+    ],
+    [
+     0.7817,
+     0.3076
+    ],
+    [
+     0.7774,
+     0.3064
+    ],
+    [
+     0.7734,
+     0.3048
+    ],
+    [
+     0.7698,
+     0.3027
+    ],
+    [
+     0.7667,
+     0.3004
+    ],
+    [
+     0.7643,
+     0.2977
+    ],
+    [
+     0.7625,
+     0.2948
+    ],
+    [
+     0.7614,
+     0.2917
+    ],
+    [
+     0.761,
+     0.2886
+    ],
+    [
+     0.7614,
+     0.2855
+    ],
+    [
+     0.7625,
+     0.2824
+    ],
+    [
+     0.7643,
+     0.2795
+    ],
+    [
+     0.7667,
+     0.2768
+    ],
+    [
+     0.7698,
+     0.2745
+    ],
+    [
+     0.7734,
+     0.2724
+    ],
+    [
+     0.7774,
+     0.2708
+    ],
+    [
+     0.7817,
+     0.2696
+    ],
+    [
+     0.7863,
+     0.2688
+    ],
+    [
+     0.791,
+     0.2686
+    ],
+    [
+     0.7957,
+     0.2688
+    ],
+    [
+     0.8003,
+     0.2696
+    ],
+    [
+     0.8046,
+     0.2708
+    ],
+    [
+     0.8086,
+     0.2724
+    ],
+    [
+     0.8122,
+     0.2745
+    ],
+    [
+     0.8153,
+     0.2768
+    ],
+    [
+     0.8177,
+     0.2795
+    ],
+    [
+     0.8195,
+     0.2824
+    ],
+    [
+     0.8206,
+     0.2855
+    ]
+   ],
+   "color": "#5a0f0a",
+   "borde": "#ff6a4a",
+   "elev": 0.03,
+   "opMax": 0.42,
+   "op": [
+    [
+     10.0,
+     0
+    ],
+    [
+     10.4,
+     1
+    ],
+    [
+     14.4,
+     1
+    ],
+    [
+     15.0,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.78,
+   "v": 0.2906,
+   "t0": 11.42,
+   "t1": 18.014,
+   "op": [
+    [
+     11.42,
+     0
+    ],
+    [
+     11.62,
+     0.998
+    ],
+    [
+     17.714,
+     0.998
+    ],
+    [
+     18.014,
+     0
+    ]
+   ],
+   "alto": 0.75,
+   "giro": 170,
+   "entra": "sube",
+   "mancha": 0.7,
+   "vuelve": "las cinco tumbas de la MISMA matanza",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_2.glb",
+   "u": 0.7865,
+   "v": 0.2851,
+   "t0": 11.55,
+   "t1": 18.014,
+   "op": [
+    [
+     11.55,
+     0
+    ],
+    [
+     11.75,
+     0.998
+    ],
+    [
+     17.714,
+     0.998
+    ],
+    [
+     18.014,
+     0
+    ]
+   ],
+   "alto": 0.75,
+   "giro": 183,
+   "entra": "sube",
+   "mancha": 0.7,
+   "vuelve": "las cinco tumbas de la MISMA matanza",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_3.glb",
+   "u": 0.7935,
+   "v": 0.2901,
+   "t0": 11.68,
+   "t1": 18.014,
+   "op": [
+    [
+     11.68,
+     0
+    ],
+    [
+     11.88,
+     0.998
+    ],
+    [
+     17.714,
+     0.998
+    ],
+    [
+     18.014,
+     0
+    ]
+   ],
+   "alto": 0.75,
+   "giro": 196,
+   "entra": "sube",
+   "mancha": 0.7,
+   "vuelve": "las cinco tumbas de la MISMA matanza",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_1.glb",
+   "u": 0.8,
+   "v": 0.2856,
+   "t0": 11.81,
+   "t1": 18.014,
+   "op": [
+    [
+     11.81,
+     0
+    ],
+    [
+     12.01,
+     0.998
+    ],
+    [
+     17.714,
+     0.998
+    ],
+    [
+     18.014,
+     0
+    ]
+   ],
+   "vuelve": "las cinco tumbas de la MISMA matanza",
+   "alto": 0.75,
+   "giro": 209,
+   "entra": "sube",
+   "mancha": 0.7,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/tumba_2.glb",
+   "u": 0.8055,
+   "v": 0.2921,
+   "t0": 11.94,
+   "t1": 18.014,
+   "op": [
+    [
+     11.94,
+     0
+    ],
+    [
+     12.14,
+     0.998
+    ],
+    [
+     17.714,
+     0.998
+    ],
+    [
+     18.014,
+     0
+    ]
+   ],
+   "vuelve": "las cinco tumbas de la MISMA matanza",
+   "alto": 0.75,
+   "giro": 222,
+   "entra": "sube",
+   "mancha": 0.7,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.3936,
+     0.5107
+    ],
+    [
+     0.383,
+     0.497
+    ],
+    [
+     0.36,
+     0.5
+    ],
+    [
+     0.341,
+     0.505
+    ],
+    [
+     0.32742,
+     0.49203
+    ]
+   ],
+   "t0": 17.614,
+   "dur": 2.6599999999999966,
+   "color": "#ffb56a",
+   "borde": "#05210c",
+   "ancho": 0.13,
+   "guion": 0.5,
+   "hueco": 0.35,
+   "punta": false,
+   "puntaColor": "rgba(200,255,210,1)",
+   "puntaColor2": "rgba(60,255,110,0)",
+   "op": [
+    [
+     17.614,
+     1
+    ],
+    [
+     20.424,
+     1
+    ],
+    [
+     21.024,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_benny.glb",
+   "u": 0.3767,
+   "v": 0.4978,
+   "escala": 0.009961,
+   "nivel": 0,
+   "t0": 17.664,
+   "t1": 20.624,
+   "anims": [
+    [
+     17.664,
+     "camina"
+    ]
+   ],
+   "mancha": 0.79,
+   "op": [
+    [
+     17.664,
+     0
+    ],
+    [
+     17.964,
+     0.998
+    ],
+    [
+     20.274,
+     0.998
+    ],
+    [
+     20.624,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "camina": [
+    [
+     17.664,
+     0.3767,
+     0.4978
+    ],
+    [
+     18.256,
+     0.3701,
+     0.4987
+    ],
+    [
+     18.848,
+     0.3635,
+     0.4995
+    ],
+    [
+     19.44,
+     0.357,
+     0.5008
+    ],
+    [
+     20.032,
+     0.3506,
+     0.5025
+    ],
+    [
+     20.624,
+     0.3442,
+     0.5042
+    ]
+   ],
+   "vuelve": "la MISMA partida, de camino",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_khan.glb",
+   "u": 0.3826,
+   "v": 0.4971,
+   "escala": 0.009961,
+   "nivel": 0,
+   "t0": 17.724,
+   "t1": 20.624,
+   "anims": [
+    [
+     17.724,
+     "camina"
+    ]
+   ],
+   "mancha": 0.79,
+   "op": [
+    [
+     17.724,
+     0
+    ],
+    [
+     18.024,
+     0.998
+    ],
+    [
+     20.274,
+     0.998
+    ],
+    [
+     20.624,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "la MISMA partida, de camino",
+   "camina": [
+    [
+     17.724,
+     0.3826,
+     0.4971
+    ],
+    [
+     18.304,
+     0.376,
+     0.4979
+    ],
+    [
+     18.884,
+     0.3694,
+     0.4988
+    ],
+    [
+     19.464,
+     0.3628,
+     0.4996
+    ],
+    [
+     20.044,
+     0.3564,
+     0.501
+    ],
+    [
+     20.624,
+     0.3499,
+     0.5026
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/fo_secretos_15/atlas/modelos/vivo_chance_manos_s15.glb",
+   "u": 0.3864,
+   "v": 0.5013,
+   "escala": 0.009961,
+   "nivel": 0,
+   "t0": 17.784,
+   "t1": 20.624,
+   "anims": [
+    [
+     17.784,
+     "camina"
+    ]
+   ],
+   "mancha": 0.79,
+   "op": [
+    [
+     17.784,
+     0
+    ],
+    [
+     18.084,
+     0.998
+    ],
+    [
+     20.274,
+     0.998
+    ],
+    [
+     20.624,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "camina": [
+    [
+     17.784,
+     0.3864,
+     0.5013
+    ],
+    [
+     18.352,
+     0.3819,
+     0.4971
+    ],
+    [
+     18.92,
+     0.3753,
+     0.498
+    ],
+    [
+     19.488,
+     0.3687,
+     0.4989
+    ],
+    [
+     20.056,
+     0.3621,
+     0.4997
+    ],
+    [
+     20.624,
+     0.3557,
+     0.5011
+    ]
+   ],
+   "vuelve": "la MISMA partida, de camino",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_khan.glb",
+   "u": 0.39,
+   "v": 0.506,
+   "escala": 0.009961,
+   "nivel": 0,
+   "t0": 17.844,
+   "t1": 20.624,
+   "anims": [
+    [
+     17.844,
+     "camina"
+    ]
+   ],
+   "mancha": 0.79,
+   "op": [
+    [
+     17.844,
+     0
+    ],
+    [
+     18.144,
+     0.998
+    ],
+    [
+     20.274,
+     0.998
+    ],
+    [
+     20.624,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "la MISMA partida, de camino",
+   "camina": [
+    [
+     17.844,
+     0.39,
+     0.506
+    ],
+    [
+     18.4,
+     0.3859,
+     0.5008
+    ],
+    [
+     18.956,
+     0.3812,
+     0.4972
+    ],
+    [
+     19.512,
+     0.3746,
+     0.4981
+    ],
+    [
+     20.068,
+     0.368,
+     0.499
+    ],
+    [
+     20.624,
+     0.3614,
+     0.4998
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/fo_secretos_15/atlas/modelos/vivo_chance_s15.glb",
+   "u": 0.32392,
+   "v": 0.48483,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 20.924,
+   "t1": 24.964,
+   "anims": [
+    [
+     20.924,
+     "quieto"
+    ],
+    [
+     22.494,
+     "corre"
+    ]
+   ],
+   "mancha": 0.317,
+   "op": [
+    [
+     20.924,
+     0
+    ],
+    [
+     21.224,
+     0.998
+    ],
+    [
+     24.954,
+     0.998
+    ],
+    [
+     24.964,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "camina": [
+    [
+     22.494,
+     0.32392,
+     0.48483
+    ],
+    [
+     23.974,
+     0.33122,
+     0.48603
+    ],
+    [
+     24.954,
+     0.337,
+     0.48811
+    ],
+    [
+     25.104,
+     0.3371,
+     0.48811
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/fo_secretos_15/atlas/modelos/vivo_chance_manos_s15.glb",
+   "u": 0.337,
+   "v": 0.48811,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 24.954,
+   "t1": 28.034,
+   "anims": [
+    [
+     24.954,
+     "dobla",
+     1,
+     false
+    ],
+    [
+     27.114,
+     "quieto"
+    ]
+   ],
+   "mancha": 0.25,
+   "op": [
+    [
+     24.954,
+     0.998
+    ],
+    [
+     28.234,
+     0.998
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "el MISMO Chance, ya con las dos manos en el cañón",
+   "camina": [
+    [
+     24.954,
+     0.337,
+     0.48811
+    ],
+    [
+     25.104,
+     0.3371,
+     0.48811
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/fo_secretos_15/atlas/modelos/vivo_chance_manos_s15.glb",
+   "u": 0.3371,
+   "v": 0.48811,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 28.035,
+   "t1": 33.534,
+   "anims": [
+    [
+     27.114,
+     "quieto"
+    ],
+    [
+     28.064,
+     "herido"
+    ]
+   ],
+   "mancha": 0.25,
+   "op": [
+    [
+     28.034,
+     0.998
+    ],
+    [
+     33.384,
+     0.998
+    ],
+    [
+     33.444,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     27.114,
+     270
+    ],
+    [
+     28.064,
+     270
+    ],
+    [
+     28.724,
+     180
+    ]
+   ],
+   "vuelve": "el MISMO personaje (chance_manos)",
+   "fundido": 0.66,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "polvo",
+   "t0": 28.254,
+   "dur": 0.8,
+   "radio": 0.0016,
+   "n": 9,
+   "trozos": 0,
+   "tam": 0.08,
+   "vel": 0.25,
+   "sube": 0.1,
+   "color": "#a98f6a",
+   "op": 0.55,
+   "semilla": 57,
+   "u": 0.33712,
+   "v": 0.48863
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_demonio.glb",
+   "u": 0.33962,
+   "v": 0.48823,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 20.974,
+   "t1": 28.714,
+   "anims": [
+    [
+     20.974,
+     "apunta"
+    ],
+    [
+     21.424,
+     "dispara"
+    ],
+    [
+     22.394,
+     "apunta"
+    ],
+    [
+     25.104,
+     "tuerce",
+     1,
+     false
+    ],
+    [
+     27.114,
+     "huye"
+    ]
+   ],
+   "mancha": 0.317,
+   "op": [
+    [
+     20.974,
+     0
+    ],
+    [
+     21.274,
+     0.998
+    ],
+    [
+     28.364,
+     0.998
+    ],
+    [
+     28.714,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "camina": [
+    [
+     20.924,
+     0.33982,
+     0.48823
+    ],
+    [
+     27.114,
+     0.33962,
+     0.48823
+    ],
+    [
+     28.714,
+     0.35462,
+     0.48123
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_demonio_2.glb",
+   "u": 0.34362,
+   "v": 0.48623,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 21.074,
+   "t1": 28.514,
+   "anims": [
+    [
+     21.074,
+     "apunta"
+    ],
+    [
+     27.164,
+     "huye"
+    ]
+   ],
+   "mancha": 0.317,
+   "op": [
+    [
+     21.074,
+     0
+    ],
+    [
+     21.374,
+     0.998
+    ],
+    [
+     28.164,
+     0.998
+    ],
+    [
+     28.514,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "camina": [
+    [
+     21.074,
+     0.34382,
+     0.48628
+    ],
+    [
+     27.164,
+     0.34362,
+     0.48623
+    ],
+    [
+     28.514,
+     0.35962,
+     0.48523
+    ]
+   ],
+   "posa": "el resto de la banda, en guardia",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_demonio_2.glb",
+   "u": 0.34482,
+   "v": 0.49083,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 21.174,
+   "t1": 28.514,
+   "anims": [
+    [
+     21.174,
+     "apunta"
+    ],
+    [
+     27.314,
+     "huye"
+    ]
+   ],
+   "mancha": 0.317,
+   "op": [
+    [
+     21.174,
+     0
+    ],
+    [
+     21.474,
+     0.998
+    ],
+    [
+     28.164,
+     0.998
+    ],
+    [
+     28.514,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "el MISMO personaje (demonio_2)",
+   "camina": [
+    [
+     21.174,
+     0.34502,
+     0.49088
+    ],
+    [
+     27.314,
+     0.34482,
+     0.49083
+    ],
+    [
+     28.514,
+     0.36082,
+     0.49383
+    ]
+   ],
+   "posa": "el resto de la banda, en guardia",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "polvo",
+   "t0": 25.124,
+   "dur": 0.7,
+   "radio": 0.0006,
+   "n": 16,
+   "trozos": 0,
+   "tam": 0.07,
+   "vel": 0.7,
+   "sube": 0.6,
+   "color": "#ffcf7a",
+   "op": 0.9,
+   "semilla": 34,
+   "u": 0.33742,
+   "v": 0.48923
+  },
+  {
+   "tipo": "polvo",
+   "t0": 27.164,
+   "dur": 0.9,
+   "radio": 0.003,
+   "n": 22,
+   "trozos": 0,
+   "tam": 0.3,
+   "vel": 0.4,
+   "sube": 0.3,
+   "color": "#a98f74",
+   "op": 0.6,
+   "semilla": 35,
+   "u": 0.33962,
+   "v": 0.48823
+  },
+  {
+   "tipo": "lanzallamas",
+   "de": [
+    0.33752,
+    0.48843,
+    0.275
+   ],
+   "a": [
+    0.32892,
+    0.48903,
+    0.2
+   ],
+   "t0": 21.474,
+   "t1": 22.244,
+   "n": 360,
+   "tam": 0.27,
+   "cono": 0.11,
+   "vida": 0.46,
+   "brillo": 0.36
+  },
+  {
+   "tipo": "luz",
+   "u": 0.33342,
+   "v": 0.49023,
+   "dy": 0.5,
+   "color": "#ff8a3a",
+   "dist": 1.6,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     21.474,
+     0
+    ],
+    [
+     21.674,
+     0.6
+    ],
+    [
+     22.244,
+     0.7
+    ],
+    [
+     22.744,
+     0.12
+    ],
+    [
+     25.204,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "llama_s15",
+   "puntos": [
+    [
+     0.32762,
+     0.48903,
+     -0.01,
+     0.27
+    ],
+    [
+     0.32662,
+     0.48963,
+     -0.01,
+     0.17
+    ],
+    [
+     0.32582,
+     0.48883,
+     -0.01,
+     0.33
+    ],
+    [
+     0.32462,
+     0.48953,
+     -0.01,
+     0.2
+    ],
+    [
+     0.32382,
+     0.48863,
+     -0.01,
+     0.25
+    ],
+    [
+     0.32862,
+     0.48953,
+     -0.01,
+     0.15
+    ]
+   ],
+   "n": 9,
+   "ancho": 0.42,
+   "junta": 0.2,
+   "halo": 0.3,
+   "op": [
+    [
+     22.594,
+     0
+    ],
+    [
+     22.894,
+     1
+    ],
+    [
+     28.234,
+     0.8
+    ],
+    [
+     33.114,
+     0.35
+    ],
+    [
+     33.414,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_benny.glb",
+   "u": 0.32442,
+   "v": 0.48423,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 28.874,
+   "t1": 33.764,
+   "anims": [
+    [
+     28.874,
+     "camina"
+    ],
+    [
+     30.744,
+     "quieto"
+    ],
+    [
+     32.334,
+     "camina"
+    ]
+   ],
+   "mancha": 0.317,
+   "op": [
+    [
+     28.874,
+     0
+    ],
+    [
+     29.174,
+     0.998
+    ],
+    [
+     32.994,
+     0.998
+    ],
+    [
+     33.174,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "el MISMO personaje (benny)",
+   "camina": [
+    [
+     28.874,
+     0.32392,
+     0.48403
+    ],
+    [
+     30.744,
+     0.33342,
+     0.49083
+    ],
+    [
+     32.334,
+     0.333453,
+     0.490853
+    ],
+    [
+     33.764,
+     0.32592,
+     0.49633
+    ]
+   ],
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/jeringa.glb",
+   "u": 0.33542,
+   "v": 0.49193,
+   "t0": 30.994,
+   "t1": 33.514,
+   "op": [
+    [
+     30.994,
+     0
+    ],
+    [
+     31.194,
+     0.998
+    ],
+    [
+     33.214,
+     0.998
+    ],
+    [
+     33.514,
+     0
+    ]
+   ],
+   "ancho": 0.15,
+   "giro": 60,
+   "dy": [
+    [
+     30.994,
+     0.3
+    ],
+    [
+     31.344,
+     0.015
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.4,
+   "ancla": "jeringa",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.33542,
+   "v": 0.49263,
+   "dy": 0.16,
+   "color": "#c9ff9a",
+   "dist": 0.5,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     31.194,
+     0
+    ],
+    [
+     31.834,
+     0.12
+    ],
+    [
+     33.214,
+     0.12
+    ],
+    [
+     33.414,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_cazador.glb",
+   "u": 0.33792,
+   "v": 0.49203,
+   "escala": 0.008203,
+   "nivel": 0,
+   "t0": 36.026,
+   "t1": 39.516,
+   "anims": [
+    [
+     36.026,
+     "vuela"
+    ],
+    [
+     37.496,
+     "pica"
+    ],
+    [
+     38.496,
+     "vuela"
+    ]
+   ],
+   "mancha": 0.7,
+   "op": [
+    [
+     36.026,
+     0
+    ],
+    [
+     36.326,
+     0.998
+    ],
+    [
+     39.166,
+     0.998
+    ],
+    [
+     39.516,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "camina": [
+    [
+     36.026,
+     0.33792,
+     0.49203
+    ],
+    [
+     36.246,
+     0.33701,
+     0.49537
+    ],
+    [
+     36.466,
+     0.33443,
+     0.49813
+    ],
+    [
+     36.686,
+     0.33063,
+     0.49983
+    ],
+    [
+     36.906,
+     0.32628,
+     0.50017
+    ],
+    [
+     37.126,
+     0.32212,
+     0.4991
+    ],
+    [
+     37.346,
+     0.31888,
+     0.4968
+    ],
+    [
+     37.566,
+     0.31713,
+     0.49367
+    ],
+    [
+     37.786,
+     0.31717,
+     0.49026
+    ],
+    [
+     38.006,
+     0.31899,
+     0.48715
+    ],
+    [
+     38.226,
+     0.32227,
+     0.48489
+    ],
+    [
+     38.446,
+     0.32645,
+     0.48387
+    ],
+    [
+     38.666,
+     0.3308,
+     0.48428
+    ],
+    [
+     38.886,
+     0.33456,
+     0.48602
+    ],
+    [
+     39.106,
+     0.33708,
+     0.48882
+    ],
+    [
+     39.326,
+     0.33792,
+     0.49217
+    ]
+   ],
+   "dy": [
+    [
+     36.026,
+     1.6
+    ],
+    [
+     37.596,
+     0.7
+    ],
+    [
+     39.616,
+     1.7
+    ]
+   ],
+   "sombraSuelo": 0,
+   "vuelve": "otro cazador del MISMO enjambre",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_cazador.glb",
+   "u": 0.32743,
+   "v": 0.50256,
+   "escala": 0.008203,
+   "nivel": 0,
+   "t0": 36.146,
+   "t1": 39.516,
+   "anims": [
+    [
+     36.146,
+     "vuela"
+    ],
+    [
+     37.646,
+     "pica"
+    ],
+    [
+     38.596,
+     "vuela"
+    ]
+   ],
+   "mancha": 0.7,
+   "op": [
+    [
+     36.146,
+     0
+    ],
+    [
+     36.446,
+     0.998
+    ],
+    [
+     39.166,
+     0.998
+    ],
+    [
+     39.516,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "otro cazador del MISMO enjambre",
+   "camina": [
+    [
+     36.146,
+     0.32743,
+     0.50256
+    ],
+    [
+     36.366,
+     0.32193,
+     0.50165
+    ],
+    [
+     36.586,
+     0.31737,
+     0.49906
+    ],
+    [
+     36.806,
+     0.31457,
+     0.49526
+    ],
+    [
+     37.026,
+     0.314,
+     0.49089
+    ],
+    [
+     37.246,
+     0.31576,
+     0.48672
+    ],
+    [
+     37.466,
+     0.31955,
+     0.48347
+    ],
+    [
+     37.686,
+     0.32471,
+     0.48171
+    ],
+    [
+     37.906,
+     0.33033,
+     0.48175
+    ],
+    [
+     38.126,
+     0.33546,
+     0.48357
+    ],
+    [
+     38.346,
+     0.33918,
+     0.48686
+    ],
+    [
+     38.566,
+     0.34086,
+     0.49105
+    ],
+    [
+     38.786,
+     0.34021,
+     0.49541
+    ],
+    [
+     39.006,
+     0.33733,
+     0.49918
+    ],
+    [
+     39.226,
+     0.33273,
+     0.50171
+    ]
+   ],
+   "dy": [
+    [
+     36.146,
+     1.6
+    ],
+    [
+     37.596,
+     0.9199999999999999
+    ],
+    [
+     39.616,
+     1.7
+    ]
+   ],
+   "sombraSuelo": 0,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_cazador.glb",
+   "u": 0.31692,
+   "v": 0.49204,
+   "escala": 0.008203,
+   "nivel": 0,
+   "t0": 36.266,
+   "t1": 39.516,
+   "anims": [
+    [
+     36.266,
+     "vuela"
+    ],
+    [
+     37.796,
+     "pica"
+    ],
+    [
+     38.696,
+     "vuela"
+    ]
+   ],
+   "mancha": 0.7,
+   "op": [
+    [
+     36.266,
+     0
+    ],
+    [
+     36.566,
+     0.998
+    ],
+    [
+     39.166,
+     0.998
+    ],
+    [
+     39.516,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "otro cazador del MISMO enjambre",
+   "camina": [
+    [
+     36.266,
+     0.31692,
+     0.49204
+    ],
+    [
+     36.486,
+     0.31783,
+     0.4887
+    ],
+    [
+     36.706,
+     0.3204,
+     0.48594
+    ],
+    [
+     36.926,
+     0.32419,
+     0.48424
+    ],
+    [
+     37.146,
+     0.32855,
+     0.48389
+    ],
+    [
+     37.366,
+     0.33271,
+     0.48495
+    ],
+    [
+     37.586,
+     0.33595,
+     0.48725
+    ],
+    [
+     37.806,
+     0.3377,
+     0.49038
+    ],
+    [
+     38.026,
+     0.33767,
+     0.49379
+    ],
+    [
+     38.246,
+     0.33586,
+     0.4969
+    ],
+    [
+     38.466,
+     0.33258,
+     0.49916
+    ],
+    [
+     38.686,
+     0.32841,
+     0.50018
+    ],
+    [
+     38.906,
+     0.32406,
+     0.49979
+    ],
+    [
+     39.126,
+     0.32029,
+     0.49804
+    ],
+    [
+     39.346,
+     0.31777,
+     0.49526
+    ]
+   ],
+   "dy": [
+    [
+     36.266,
+     1.6
+    ],
+    [
+     37.596,
+     1.14
+    ],
+    [
+     39.616,
+     1.7
+    ]
+   ],
+   "sombraSuelo": 0,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_cazador.glb",
+   "u": 0.32739,
+   "v": 0.4815,
+   "escala": 0.008203,
+   "nivel": 0,
+   "t0": 36.386,
+   "t1": 39.516,
+   "anims": [
+    [
+     36.386,
+     "vuela"
+    ],
+    [
+     37.946,
+     "pica"
+    ],
+    [
+     38.796,
+     "vuela"
+    ]
+   ],
+   "mancha": 0.7,
+   "op": [
+    [
+     36.386,
+     0
+    ],
+    [
+     36.686,
+     0.998
+    ],
+    [
+     39.166,
+     0.998
+    ],
+    [
+     39.516,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "vuelve": "otro cazador del MISMO enjambre",
+   "camina": [
+    [
+     36.386,
+     0.32739,
+     0.4815
+    ],
+    [
+     36.606,
+     0.3329,
+     0.4824
+    ],
+    [
+     36.826,
+     0.33745,
+     0.48498
+    ],
+    [
+     37.046,
+     0.34026,
+     0.48879
+    ],
+    [
+     37.266,
+     0.34084,
+     0.49315
+    ],
+    [
+     37.486,
+     0.33909,
+     0.49732
+    ],
+    [
+     37.706,
+     0.33531,
+     0.50058
+    ],
+    [
+     37.926,
+     0.33015,
+     0.50234
+    ],
+    [
+     38.146,
+     0.32453,
+     0.50232
+    ],
+    [
+     38.366,
+     0.3194,
+     0.5005
+    ],
+    [
+     38.586,
+     0.31567,
+     0.49721
+    ],
+    [
+     38.806,
+     0.31398,
+     0.49303
+    ],
+    [
+     39.026,
+     0.31463,
+     0.48867
+    ],
+    [
+     39.246,
+     0.3175,
+     0.48489
+    ]
+   ],
+   "dy": [
+    [
+     36.386,
+     1.6
+    ],
+    [
+     37.596,
+     1.3599999999999999
+    ],
+    [
+     39.616,
+     1.7
+    ]
+   ],
+   "sombraSuelo": 0,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/pala.glb",
+   "u": 0.32742,
+   "v": 0.49353,
+   "t0": 34.856,
+   "t1": 36.926,
+   "op": [
+    [
+     34.856,
+     0
+    ],
+    [
+     35.056,
+     0.998
+    ],
+    [
+     36.626,
+     0.998
+    ],
+    [
+     36.926,
+     0
+    ]
+   ],
+   "escala": 0.0234375,
+   "tumba": [
+    [
+     34.856,
+     60
+    ],
+    [
+     35.716,
+     6
+    ]
+   ],
+   "giro": [
+    [
+     34.856,
+     -60
+    ],
+    [
+     35.716,
+     78
+    ],
+    [
+     36.876,
+     104
+    ]
+   ],
+   "dy": [
+    [
+     34.856,
+     1.9
+    ],
+    [
+     35.366,
+     1.5
+    ],
+    [
+     35.666,
+     0
+    ]
+   ],
+   "mancha": 0.8,
+   "ancla": "pala",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "polvo",
+   "t0": 35.666,
+   "dur": 0.6,
+   "radio": 0.004,
+   "n": 18,
+   "trozos": 0,
+   "tam": 0.3,
+   "vel": 0.4,
+   "sube": 0.4,
+   "color": "#a98f74",
+   "op": 0.6,
+   "semilla": 33,
+   "u": 0.32742,
+   "v": 0.49353
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/fo_secretos_15/atlas/modelos/vivo_mensajero_cava_s15.glb",
+   "u": 0.32342,
+   "v": 0.49043,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 39.326,
+   "t1": 45.466,
+   "anims": [
+    [
+     39.326,
+     "hoyo",
+     1,
+     false
+    ]
+   ],
+   "mancha": 0.317,
+   "op": [
+    [
+     39.326,
+     0
+    ],
+    [
+     39.626,
+     0.998
+    ],
+    [
+     45.116,
+     0.998
+    ],
+    [
+     45.466,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": 209,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "polvo",
+   "t0": 40.836,
+   "dur": 0.6,
+   "radio": 0.001,
+   "n": 7,
+   "trozos": 0,
+   "tam": 0.045,
+   "vel": 0.1,
+   "sube": 0.05,
+   "color": "#9a7a50",
+   "op": 0.5,
+   "semilla": 50,
+   "u": 0.32772,
+   "v": 0.49233
+  },
+  {
+   "tipo": "polvo",
+   "t0": 41.056,
+   "dur": 0.6,
+   "radio": 0.001,
+   "n": 7,
+   "trozos": 0,
+   "tam": 0.045,
+   "vel": 0.1,
+   "sube": 0.05,
+   "color": "#9a7a50",
+   "op": 0.5,
+   "semilla": 51,
+   "u": 0.32772,
+   "v": 0.49233
+  },
+  {
+   "tipo": "polvo",
+   "t0": 41.276,
+   "dur": 0.6,
+   "radio": 0.001,
+   "n": 7,
+   "trozos": 0,
+   "tam": 0.045,
+   "vel": 0.1,
+   "sube": 0.05,
+   "color": "#9a7a50",
+   "op": 0.5,
+   "semilla": 52,
+   "u": 0.32772,
+   "v": 0.49233
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/cuchillo_chance_s15_plano.glb",
+   "u": 0.32792,
+   "v": 0.49233,
+   "t0": 40.906,
+   "t1": 45.466,
+   "op": [
+    [
+     40.906,
+     0
+    ],
+    [
+     41.106,
+     0.998
+    ],
+    [
+     45.166,
+     0.998
+    ],
+    [
+     45.466,
+     0
+    ]
+   ],
+   "ancho": 0.24,
+   "mancha": 0.16,
+   "giro": 4,
+   "tumba": [
+    [
+     40.906,
+     -40
+    ],
+    [
+     41.556,
+     -60
+    ]
+   ],
+   "dy": [
+    [
+     40.906,
+     -0.06
+    ],
+    [
+     41.506,
+     0.105
+    ]
+   ],
+   "realceTex": 0.4,
+   "ancla": "cuchillo",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.32792,
+   "v": 0.49303,
+   "dy": 0.5,
+   "color": "#ffd9a8",
+   "dist": 1.2,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     41.056,
+     0
+    ],
+    [
+     41.456,
+     0.35
+    ],
+    [
+     43.206,
+     0.35
+    ],
+    [
+     43.456,
+     0.25
+    ],
+    [
+     45.266,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.32792,
+   "v": 0.49103,
+   "dy": 0.3,
+   "color": "#d01818",
+   "dist": 0.8,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     43.156,
+     0
+    ],
+    [
+     43.406,
+     0.2
+    ],
+    [
+     45.266,
+     0.15
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#22341f",
+    "abajo": "#b3a56c",
+    "op": [
+     [
+      1.34,
+      0
+     ],
+     [
+      2.24,
+      0.9
+     ],
+     [
+      8.87,
+      0.9
+     ],
+     [
+      9.47,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#5b5a3c",
+    "densidad": [
+     [
+      1.24,
+      0
+     ],
+     [
+      2.24,
+      0.03
+     ],
+     [
+      8.87,
+      0.03
+     ],
+     [
+      9.47,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#2c1c12",
+    "abajo": "#c07a3e",
+    "op": [
+     [
+      20.724,
+      0
+     ],
+     [
+      21.624,
+      0.9
+     ],
+     [
+      33.314,
+      0.9
+     ],
+     [
+      33.914,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#6a452a",
+    "densidad": [
+     [
+      20.624,
+      0
+     ],
+     [
+      21.624,
+      0.035
+     ],
+     [
+      33.314,
+      0.035
+     ],
+     [
+      33.914,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#121c1a",
+    "abajo": "#5f7a58",
+    "op": [
+     [
+      39.166,
+      0
+     ],
+     [
+      40.066,
+      0.9
+     ],
+     [
+      45.166,
+      0.9
+     ],
+     [
+      45.766,
+      0
+     ]
+    ]
+   },
+   "niebla": {
+    "color": "#3a4a36",
+    "densidad": [
+     [
+      39.066,
+      0
+     ],
+     [
+      40.066,
+      0.035
+     ],
+     [
+      45.166,
+      0.035
+     ],
+     [
+      45.766,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.15,
+   "sol": [
+    [
+     0.0,
+     [
+      34,
+      26,
+      34
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     -0.8,
+     0.3
+    ],
+    "fuerza": 0.04,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0,
+    "alto": 1.3,
+    "dia": 1.0,
+    "color": "#b9b28e",
+    "rayo": "#ffe9c4",
+    "rayos": 0.25,
+    "max": 90,
+    "grumos": 0.6,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 4.5,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.22,
+    "umbral": 0.82,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.3,
+   "color": {
+    "exposicion": 1.18,
+    "contraste": 1.05,
+    "sat": 0.98,
+    "vineta": 0.2,
+    "grano": 0.008,
+    "sombras": "#e2efe0",
+    "luces": "#fff3e0"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.3342,
+   "v": 0.5668,
+   "dist": 17.0,
+   "incl": 58,
+   "giro": 0.0
+  },
+  {
+   "t": 0.84,
+   "u": 0.3342,
+   "v": 0.5668,
+   "dist": 11.5,
+   "incl": 52,
+   "giro": 5.0,
+   "fov": 35
+  },
+  {
+   "t": 2.27,
+   "u": 0.32742,
+   "v": 0.49203,
+   "dist": 7.0,
+   "incl": 56,
+   "giro": 10.0,
+   "fov": 35,
+   "sobre": 0.1
+  },
+  {
+   "t": 4.06,
+   "u": 0.32742,
+   "v": 0.49203,
+   "dist": 2.3,
+   "incl": 30,
+   "giro": 4.0,
+   "fov": 35,
+   "sobre": 0.12
+  },
+  {
+   "t": 4.74,
+   "u": 0.32742,
+   "v": 0.49203,
+   "dist": 1.75,
+   "incl": 26,
+   "giro": -5.0,
+   "fov": 35,
+   "sobre": 0.15
+  },
+  {
+   "t": 8.12,
+   "u": 0.32582,
+   "v": 0.49153,
+   "dist": 1.35,
+   "incl": 28,
+   "giro": -13.0,
+   "fov": 35,
+   "sobre": 0.26
+  },
+  {
+   "t": 8.67,
+   "u": 0.32582,
+   "v": 0.49153,
+   "dist": 1.7,
+   "incl": 29,
+   "giro": -17.0,
+   "fov": 35,
+   "sobre": 0.2
+  },
+  {
+   "t": 9.02,
+   "u": 0.33042,
+   "v": 0.49203,
+   "dist": 3.0,
+   "incl": 32,
+   "giro": -14.0,
+   "fov": 35,
+   "sobre": 0.2
+  },
+  {
+   "t": 9.6,
+   "u": 0.7925,
+   "v": 0.2886,
+   "dist": 5.6,
+   "incl": 33,
+   "giro": -8.0,
+   "fov": 35,
+   "sobre": 0.75
+  },
+  {
+   "t": 11.92,
+   "u": 0.793,
+   "v": 0.2886,
+   "dist": 4.4,
+   "incl": 30,
+   "giro": 7.0,
+   "fov": 35,
+   "sobre": 0.35
+  },
+  {
+   "t": 14.8,
+   "u": 0.804,
+   "v": 0.2896,
+   "dist": 5.6,
+   "incl": 38,
+   "giro": 9.0,
+   "fov": 35,
+   "sobre": 0.35
+  },
+  {
+   "t": 16.62,
+   "u": 0.806,
+   "v": 0.2906,
+   "dist": 6.4,
+   "incl": 44,
+   "giro": 5.0,
+   "fov": 35,
+   "sobre": 0.3
+  },
+  {
+   "t": 18.014,
+   "u": 0.3814,
+   "v": 0.4972,
+   "dist": 6.0,
+   "incl": 38,
+   "giro": -12.0,
+   "fov": 35,
+   "sobre": 0.6
+  },
+  {
+   "t": 20.334,
+   "u": 0.3564,
+   "v": 0.5009,
+   "dist": 5.0,
+   "incl": 33,
+   "giro": -3.0,
+   "fov": 35,
+   "sobre": 0.6
+  },
+  {
+   "t": 20.824,
+   "u": 0.33292,
+   "v": 0.48923,
+   "dist": 3.0,
+   "incl": 34,
+   "giro": 4.0,
+   "fov": 35,
+   "sobre": 0.22
+  },
+  {
+   "t": 21.574,
+   "u": 0.33392,
+   "v": 0.48923,
+   "dist": 2.5,
+   "incl": 25,
+   "giro": 9.0,
+   "fov": 35,
+   "sobre": 0.26
+  },
+  {
+   "t": 23.954,
+   "u": 0.33642,
+   "v": 0.48923,
+   "dist": 2.0,
+   "incl": 14,
+   "giro": 13.0,
+   "fov": 35,
+   "sobre": 0.29
+  },
+  {
+   "t": 25.304,
+   "u": 0.33782,
+   "v": 0.48883,
+   "dist": 1.15,
+   "incl": 9,
+   "giro": 9.0,
+   "fov": 32,
+   "sobre": 0.33
+  },
+  {
+   "t": 26.874,
+   "u": 0.33802,
+   "v": 0.48883,
+   "dist": 1.0,
+   "incl": 8,
+   "giro": -2.0,
+   "fov": 29,
+   "sobre": 0.34
+  },
+  {
+   "t": 28.534,
+   "u": 0.33642,
+   "v": 0.48923,
+   "dist": 1.7,
+   "incl": 19,
+   "giro": -7.0,
+   "fov": 35,
+   "sobre": 0.16
+  },
+  {
+   "t": 30.674,
+   "u": 0.33442,
+   "v": 0.48963,
+   "dist": 1.7,
+   "incl": 17,
+   "giro": -14.0,
+   "fov": 35,
+   "sobre": 0.24
+  },
+  {
+   "t": 31.934,
+   "u": 0.33462,
+   "v": 0.49023,
+   "dist": 1.25,
+   "incl": 24,
+   "giro": -10.0,
+   "fov": 36,
+   "sobre": 0.2
+  },
+  {
+   "t": 33.314,
+   "u": 0.33492,
+   "v": 0.49023,
+   "dist": 1.5,
+   "incl": 34,
+   "giro": -6.0,
+   "fov": 35,
+   "sobre": 0.12
+  },
+  {
+   "t": 35.766,
+   "u": 0.32742,
+   "v": 0.49353,
+   "dist": 4.4,
+   "incl": 36,
+   "giro": 3.0,
+   "fov": 35,
+   "sobre": 0.9
+  },
+  {
+   "t": 37.896,
+   "u": 0.32742,
+   "v": 0.49303,
+   "dist": 6.6,
+   "incl": 33,
+   "giro": 11.0,
+   "fov": 35,
+   "sobre": 0.9
+  },
+  {
+   "t": 39.766,
+   "u": 0.32742,
+   "v": 0.49203,
+   "dist": 2.0,
+   "incl": 27,
+   "giro": 17.0,
+   "fov": 35,
+   "sobre": 0.22
+  },
+  {
+   "t": 41.156,
+   "u": 0.32662,
+   "v": 0.49223,
+   "dist": 1.2,
+   "incl": 28,
+   "giro": 9.0,
+   "fov": 32,
+   "sobre": 0.18
+  },
+  {
+   "t": 43.556,
+   "u": 0.32792,
+   "v": 0.49223,
+   "dist": 0.9,
+   "incl": 27,
+   "giro": -1.0,
+   "fov": 15,
+   "sobre": 0.15
+  },
+  {
+   "t": 45.166,
+   "u": 0.32742,
+   "v": 0.49203,
+   "dist": 2.3,
+   "incl": 34,
+   "giro": -6.0,
+   "fov": 35,
+   "sobre": 0.2
+  },
+  {
+   "t": 46.016,
+   "u": 0.32742,
+   "v": 0.50203,
+   "dist": 13.0,
+   "incl": 58,
+   "giro": 0.0
+  }
+ ]
+}

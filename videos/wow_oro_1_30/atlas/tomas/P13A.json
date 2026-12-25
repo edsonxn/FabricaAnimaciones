@@ -1,0 +1,1595 @@
+{
+ "estrella": "«Ida y vuelta, ida y vuelta» → las vetas rompen el pergamino desde abajo y el camino del enano se hunde a cada vuelta hasta ser zanja → principio 2",
+ "_nota": "P13A · n.º 13 cobre en Elwynn · frases p13_2 a p13_4",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 19.95,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro2.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 7
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 1.15,
+  "solTinte": 0.06
+ },
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.415,
+   "v": 0.735,
+   "dist": 24,
+   "incl": 46,
+   "giro": -4
+  },
+  {
+   "t": 1.99,
+   "u": 0.405,
+   "v": 0.77,
+   "dist": 12.5,
+   "incl": 30,
+   "giro": 9
+  },
+  {
+   "t": 5.63,
+   "u": 0.412,
+   "v": 0.776,
+   "dist": 10.5,
+   "incl": 27,
+   "giro": 14
+  },
+  {
+   "t": 7.41,
+   "u": 0.484,
+   "v": 0.856,
+   "dist": 12.5,
+   "incl": 32,
+   "giro": -4
+  },
+  {
+   "t": 9.19,
+   "u": 0.489,
+   "v": 0.852,
+   "dist": 11.5,
+   "incl": 30,
+   "giro": -10
+  },
+  {
+   "t": 10.45,
+   "u": 0.49,
+   "v": 0.852,
+   "dist": 10,
+   "incl": 27,
+   "giro": -16
+  },
+  {
+   "t": 13.09,
+   "u": 0.415,
+   "v": 0.776,
+   "dist": 12,
+   "incl": 29,
+   "giro": 6
+  },
+  {
+   "t": 15.879999999999999,
+   "u": 0.45,
+   "v": 0.812,
+   "dist": 24,
+   "incl": 48,
+   "giro": 0
+  },
+  {
+   "t": 19.95,
+   "u": 0.458,
+   "v": 0.816,
+   "dist": 15,
+   "incl": 29,
+   "giro": -12
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "altura": "/videos/wow_oro_1_30/atlas/mapas/elwynn_surco.png",
+   "relieve": [
+    [
+     0,
+     0
+    ],
+    [
+     6.03,
+     0
+    ],
+    [
+     6.91,
+     -0.1
+    ],
+    [
+     10.45,
+     -0.1
+    ],
+    [
+     12.49,
+     -0.24
+    ],
+    [
+     17.16,
+     -0.3
+    ],
+    [
+     18.06,
+     -0.62
+    ],
+    [
+     18.74,
+     -0.68
+    ],
+    [
+     19.64,
+     -1.05
+    ],
+    [
+     19.95,
+     -1.05
+    ]
+   ],
+   "segs": 760,
+   "falda": false,
+   "quema": 0.9,
+   "sat": 0.96
+  },
+  {
+   "tipo": "surco_tierra",
+   "ruta": [
+    [
+     0.437,
+     0.778
+    ],
+    [
+     0.446,
+     0.795
+    ],
+    [
+     0.451,
+     0.812
+    ],
+    [
+     0.462,
+     0.826
+    ],
+    [
+     0.478,
+     0.84
+    ]
+   ],
+   "ancho": 1.9,
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud03.png",
+   "hasta": [
+    [
+     0,
+     0
+    ],
+    [
+     5.83,
+     0
+    ],
+    [
+     7.21,
+     1
+    ]
+   ],
+   "op": [
+    [
+     0,
+     0.7
+    ],
+    [
+     10.45,
+     0.7
+    ],
+    [
+     13.09,
+     0.95
+    ],
+    [
+     19.95,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.392,
+   "v": 0.782,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 1,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo1",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     3.6700000000000004,
+     0
+    ],
+    [
+     3.97,
+     0.8
+    ],
+    [
+     4.13,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     3.97,
+     0
+    ],
+    [
+     4.45,
+     1
+    ],
+    [
+     5.18,
+     1
+    ],
+    [
+     5.88,
+     0.42
+    ],
+    [
+     6.2299999999999995,
+     0
+    ]
+   ],
+   "t0": 3.65,
+   "t1": 6.28
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.392,
+   "v": 0.782,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 67,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     3.93,
+     -2.2
+    ],
+    [
+     4.33,
+     0.16
+    ],
+    [
+     4.51,
+     0
+    ],
+    [
+     5.18,
+     0
+    ],
+    [
+     5.58,
+     -2.2
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta1",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 3.23,
+   "t1": 6.28
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.392,
+   "v": 0.782,
+   "t0": 4.03,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.392,
+   "v": 0.782,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 11,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo1",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     12.73,
+     0
+    ],
+    [
+     13.03,
+     0.8
+    ],
+    [
+     13.19,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     13.03,
+     0
+    ],
+    [
+     13.51,
+     1
+    ],
+    [
+     19.95,
+     1
+    ]
+   ],
+   "t0": 12.71,
+   "t1": 19.95
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.392,
+   "v": 0.782,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 67,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     12.99,
+     -2.2
+    ],
+    [
+     13.39,
+     0.16
+    ],
+    [
+     13.57,
+     0
+    ],
+    [
+     19.95,
+     0
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta1",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 12.29,
+   "t1": 19.95
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.392,
+   "v": 0.782,
+   "t0": 13.09,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.428,
+   "v": 0.764,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 2,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo2",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     4.05,
+     0
+    ],
+    [
+     4.3500000000000005,
+     0.8
+    ],
+    [
+     4.51,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     4.3500000000000005,
+     0
+    ],
+    [
+     4.83,
+     1
+    ],
+    [
+     5.78,
+     1
+    ],
+    [
+     6.48,
+     0.42
+    ],
+    [
+     6.830000000000001,
+     0
+    ]
+   ],
+   "t0": 4.03,
+   "t1": 6.88
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.428,
+   "v": 0.764,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 134,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     4.3100000000000005,
+     -2.2
+    ],
+    [
+     4.71,
+     0.16
+    ],
+    [
+     4.890000000000001,
+     0
+    ],
+    [
+     5.78,
+     0
+    ],
+    [
+     6.180000000000001,
+     -2.2
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta2",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 3.61,
+   "t1": 6.88
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.428,
+   "v": 0.764,
+   "t0": 4.41,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.428,
+   "v": 0.764,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 12,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo2",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     13.08,
+     0
+    ],
+    [
+     13.379999999999999,
+     0.8
+    ],
+    [
+     13.54,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     13.379999999999999,
+     0
+    ],
+    [
+     13.86,
+     1
+    ],
+    [
+     19.95,
+     1
+    ]
+   ],
+   "t0": 13.06,
+   "t1": 19.95
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.428,
+   "v": 0.764,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 134,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     13.34,
+     -2.2
+    ],
+    [
+     13.74,
+     0.16
+    ],
+    [
+     13.92,
+     0
+    ],
+    [
+     19.95,
+     0
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta2",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 12.64,
+   "t1": 19.95
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.428,
+   "v": 0.764,
+   "t0": 13.44,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.474,
+   "v": 0.853,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 3,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo3",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     9.23,
+     0
+    ],
+    [
+     9.53,
+     0.8
+    ],
+    [
+     9.69,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     9.53,
+     0
+    ],
+    [
+     10.01,
+     1
+    ],
+    [
+     10.1,
+     1
+    ],
+    [
+     10.799999999999999,
+     0.42
+    ],
+    [
+     11.149999999999999,
+     0
+    ]
+   ],
+   "t0": 9.21,
+   "t1": 11.2
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.474,
+   "v": 0.853,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 201,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     9.49,
+     -2.2
+    ],
+    [
+     9.89,
+     0.16
+    ],
+    [
+     10.07,
+     0
+    ],
+    [
+     10.1,
+     0
+    ],
+    [
+     10.5,
+     -2.2
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta3",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 8.79,
+   "t1": 11.2
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.474,
+   "v": 0.853,
+   "t0": 9.59,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.474,
+   "v": 0.853,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 13,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo3",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     15.22,
+     0
+    ],
+    [
+     15.52,
+     0.8
+    ],
+    [
+     15.68,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     15.52,
+     0
+    ],
+    [
+     16.0,
+     1
+    ],
+    [
+     19.95,
+     1
+    ]
+   ],
+   "t0": 15.2,
+   "t1": 19.95
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.474,
+   "v": 0.853,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 201,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     15.48,
+     -2.2
+    ],
+    [
+     15.88,
+     0.16
+    ],
+    [
+     16.06,
+     0
+    ],
+    [
+     19.95,
+     0
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta3",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 14.78,
+   "t1": 19.95
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.474,
+   "v": 0.853,
+   "t0": 15.58,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.508,
+   "v": 0.848,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 4,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo4",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     9.58,
+     0
+    ],
+    [
+     9.879999999999999,
+     0.8
+    ],
+    [
+     10.04,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     9.879999999999999,
+     0
+    ],
+    [
+     10.36,
+     1
+    ],
+    [
+     10.549999999999999,
+     1
+    ],
+    [
+     11.249999999999998,
+     0.42
+    ],
+    [
+     11.599999999999998,
+     0
+    ]
+   ],
+   "t0": 9.56,
+   "t1": 11.65
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.508,
+   "v": 0.848,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 268,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     9.84,
+     -2.2
+    ],
+    [
+     10.24,
+     0.16
+    ],
+    [
+     10.42,
+     0
+    ],
+    [
+     10.549999999999999,
+     0
+    ],
+    [
+     10.95,
+     -2.2
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta4",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 9.14,
+   "t1": 11.65
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.508,
+   "v": 0.848,
+   "t0": 9.94,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.508,
+   "v": 0.848,
+   "radio": 1.0,
+   "picos": 7,
+   "semilla": 14,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud02.png",
+   "ancla": "hoyo4",
+   "tinte": [
+    0.8,
+    0.76,
+    1.5
+   ],
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     15.57,
+     0
+    ],
+    [
+     15.87,
+     0.8
+    ],
+    [
+     16.03,
+     0
+    ]
+   ],
+   "vuelve": "los cuatro brotes del circuito",
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     15.87,
+     0
+    ],
+    [
+     16.35,
+     1
+    ],
+    [
+     19.95,
+     1
+    ]
+   ],
+   "t0": 15.55,
+   "t1": 19.95
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0.508,
+   "v": 0.848,
+   "ancho": 1.45,
+   "nivel": 0,
+   "giro": 268,
+   "dy": [
+    [
+     0,
+     -2.2
+    ],
+    [
+     15.83,
+     -2.2
+    ],
+    [
+     16.23,
+     0.16
+    ],
+    [
+     16.41,
+     0
+    ],
+    [
+     19.95,
+     0
+    ]
+   ],
+   "mancha": false,
+   "ancla": "veta4",
+   "vuelve": "las cuatro vetas de cobre del circuito",
+   "t0": 15.13,
+   "t1": 19.95
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.508,
+   "v": 0.848,
+   "t0": 15.93,
+   "n": 70,
+   "radio": 1.4,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/cliffrocks/elwynncliffrock01.glb",
+   "u": 0.403,
+   "v": 0.738,
+   "ancho": 4.6,
+   "giro": 20,
+   "hunde": 0.25,
+   "mancha": false,
+   "t0": -1
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/cliffrocks/elwynncliffrock02.glb",
+   "u": 0.418,
+   "v": 0.746,
+   "ancho": 3.2,
+   "giro": 140,
+   "hunde": 0.25,
+   "mancha": false,
+   "t0": -1
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/cliffrocks/elwynncliffrock02.glb",
+   "u": 0.39,
+   "v": 0.738,
+   "ancho": 3.0,
+   "giro": 250,
+   "hunde": 0.25,
+   "mancha": false,
+   "t0": -1
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 5,
+   "alto": 3.2,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/trees/elwynntreecanopy01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/elwynntreecanopy03.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/trees/elwynntreemid01.glb"
+   ],
+   "puntos": [
+    [
+     0.372,
+     0.728,
+     3.4,
+     10
+    ],
+    [
+     0.436,
+     0.722,
+     3.6,
+     80
+    ],
+    [
+     0.45,
+     0.741,
+     3.1,
+     200
+    ],
+    [
+     0.362,
+     0.752,
+     3.0,
+     300
+    ],
+    [
+     0.352,
+     0.778,
+     3.3,
+     45
+    ],
+    [
+     0.41,
+     0.706,
+     3.7,
+     150
+    ],
+    [
+     0.468,
+     0.772,
+     2.9,
+     20
+    ],
+    [
+     0.53,
+     0.822,
+     3.1,
+     260
+    ],
+    [
+     0.548,
+     0.838,
+     3.4,
+     90
+    ],
+    [
+     0.52,
+     0.8,
+     3.2,
+     30
+    ],
+    [
+     0.395,
+     0.7,
+     3.6,
+     220
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/smalldock/smalldock.glb",
+   "u": 0.4925,
+   "v": 0.892,
+   "ancho": 3.2,
+   "giro": 0,
+   "nivel": 0.7,
+   "mancha": false,
+   "t0": 6.81,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/redridge/passivedoodads/rowboat/rowboat01.glb",
+   "u": 0.505,
+   "v": 0.89,
+   "ancho": 1.7,
+   "giro": [
+    [
+     0,
+     14
+    ],
+    [
+     9.975,
+     19
+    ],
+    [
+     19.95,
+     12
+    ]
+   ],
+   "vuela": [
+    0.03,
+    1.6
+   ],
+   "mancha": false,
+   "t0": 6.81,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/westfall/passivedoodads/barrel/westfallbarrel01.glb",
+   "u": 0.5145,
+   "v": 0.8715,
+   "alto": 0.62,
+   "giro": 30,
+   "t0": 6.81,
+   "entra": "sube"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_minero_humano.glb",
+   "camina": [
+    [
+     0,
+     0.372,
+     0.752
+    ],
+    [
+     0.5,
+     0.374,
+     0.768
+    ],
+    [
+     1.79,
+     0.381,
+     0.785
+    ],
+    [
+     3.33,
+     0.4,
+     0.796
+    ],
+    [
+     3.93,
+     0.413,
+     0.788
+    ],
+    [
+     5.53,
+     0.416,
+     0.784
+    ],
+    [
+     5.98,
+     0.437,
+     0.778
+    ],
+    [
+     6.29,
+     0.446,
+     0.795
+    ],
+    [
+     6.555,
+     0.451,
+     0.812
+    ],
+    [
+     6.864,
+     0.462,
+     0.826
+    ],
+    [
+     7.26,
+     0.478,
+     0.84
+    ],
+    [
+     9.29,
+     0.49,
+     0.843
+    ],
+    [
+     10.6,
+     0.4905,
+     0.8435
+    ],
+    [
+     11.0,
+     0.478,
+     0.84
+    ],
+    [
+     11.601,
+     0.462,
+     0.826
+    ],
+    [
+     12.069,
+     0.451,
+     0.812
+    ],
+    [
+     12.471,
+     0.446,
+     0.795
+    ],
+    [
+     12.94,
+     0.437,
+     0.778
+    ],
+    [
+     13.29,
+     0.42,
+     0.783
+    ],
+    [
+     16.81,
+     0.4205,
+     0.7835
+    ],
+    [
+     17.2,
+     0.437,
+     0.778
+    ],
+    [
+     17.334,
+     0.446,
+     0.795
+    ],
+    [
+     17.449,
+     0.451,
+     0.812
+    ],
+    [
+     17.583,
+     0.462,
+     0.826
+    ],
+    [
+     17.755,
+     0.478,
+     0.84
+    ],
+    [
+     17.835,
+     0.478,
+     0.84
+    ],
+    [
+     18.007,
+     0.462,
+     0.826
+    ],
+    [
+     18.141,
+     0.451,
+     0.812
+    ],
+    [
+     18.256,
+     0.446,
+     0.795
+    ],
+    [
+     18.39,
+     0.437,
+     0.778
+    ],
+    [
+     18.47,
+     0.437,
+     0.778
+    ],
+    [
+     18.604,
+     0.446,
+     0.795
+    ],
+    [
+     18.719,
+     0.451,
+     0.812
+    ],
+    [
+     18.853,
+     0.462,
+     0.826
+    ],
+    [
+     19.025,
+     0.478,
+     0.84
+    ],
+    [
+     19.105,
+     0.478,
+     0.84
+    ],
+    [
+     19.277,
+     0.462,
+     0.826
+    ],
+    [
+     19.411,
+     0.451,
+     0.812
+    ],
+    [
+     19.526,
+     0.446,
+     0.795
+    ],
+    [
+     19.66,
+     0.437,
+     0.778
+    ]
+   ],
+   "alto": 1.7,
+   "mancha": 0.85,
+   "ancla": "enano",
+   "rumboSuave": 0.3,
+   "anims": [
+    [
+     0,
+     "Run",
+     1.1
+    ],
+    [
+     3.93,
+     "Attack1H",
+     1.25
+    ],
+    [
+     5.93,
+     "Run",
+     1.4
+    ],
+    [
+     9.29,
+     "Stand"
+    ],
+    [
+     9.89,
+     "Attack1H",
+     1.25
+    ],
+    [
+     10.95,
+     "Run",
+     1.4
+    ],
+    [
+     13.29,
+     "Attack1H",
+     1.25
+    ],
+    [
+     17.16,
+     "Run",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "en_mano",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_pico.glb",
+   "largo": 1.05
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": [
+    [
+     0,
+     0.28
+    ],
+    [
+     19.95,
+     0.18
+    ]
+   ],
+   "sol": [
+    [
+     0,
+     [
+      -46,
+      40,
+      26
+     ]
+    ],
+    [
+     19.95,
+     [
+      -52,
+      22,
+      30
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.3
+    ],
+    "fuerza": [
+     [
+      0,
+      0.05
+     ],
+     [
+      19.95,
+      0.08
+     ]
+    ],
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": [
+     [
+      0,
+      0.004
+     ],
+     [
+      19.95,
+      0.008
+     ]
+    ],
+    "base": 0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#d9c39a",
+    "rayo": "#ffd998",
+    "rayos": [
+     [
+      0,
+      0.2
+     ],
+     [
+      19.95,
+      0.5
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": [
+     [
+      0,
+      6
+     ],
+     [
+      15.18,
+      7
+     ],
+     [
+      19.95,
+      5
+     ]
+    ],
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.03,
+    "contraste": 1.06,
+    "sat": 1.02,
+    "vineta": 0.26,
+    "grano": 0.01,
+    "sombras": "#dce6f4",
+    "luces": "#ffeccd"
+   }
+  }
+ ]
+}

@@ -147,6 +147,7 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 - 22-dic 23:28 · **✅ SUBIDO Y PROGRAMADO** `Hdn0w6qBLNo` · sáb 26-dic 09:00 CDMX · monetización Activada + mid-roll ✔ (cuestionario: Violencia 1.ª, gameplay sin editar tras los 7 s → «Adecuado») · miniaturas en-US/pt-BR/ar ✔ comprobadas al recargar. YouTube dobló también a **indonesio y ruso**: ◐ faltan su título/descripción propios y su miniatura.
 - 23-dic 11:40 · ✅ **indonesio y ruso puestos** (título y descripción por API con los nombres oficiales rusos de Wowhead Forever; miniaturas de Flow en `miniaturas_idioma/`, en C: porque E: se desconectó). Los 5 idiomas con miniatura, comprobados tras recargar. Nada pendiente de publicación; siguiente paso = medir la retención desde el 26-dic contra `wow_hardcore_reglas` (¿pagó el Atlas al 50 %?).
 - 23-dic 11:47 · ✅ PANTALLA FINAL armada en Studio (estaba vacía): «Último vídeo subido» sobre VIDEO ANTERIOR, «Mejor opción» sobre RECOMENDADO y SUSCRIBIRSE en medio, 13:46-14:06; 7 cortes mid-roll automáticos ✔. MASTER, srt y miniaturas copiados a C: en `_entrega/` (mismo tamaño, leído completo sin errores); previews, voz, audio y clips siguen solo en E:.
+- 25-dic 12:48 · **✅ PÚBLICO** `Hdn0w6qBLNo`: Edson lo adelantó un día. Medir la retención desde el 25-dic.
 
 ## Miniatura nueva (24-dic, pedida por Edson)
 v2 con ingredientes reales sueltos (ver `prompt_miniatura.md`): principal por API y en-US, pt-BR, ar, id y ru en Studio, comprobadas tras recargar.

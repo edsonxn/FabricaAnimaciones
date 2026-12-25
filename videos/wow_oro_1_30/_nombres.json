@@ -1,0 +1,79 @@
+{
+ "liquen": {
+  "en": "Frilled Lichen",
+  "es": "Liquen con volantes",
+  "mx": "Liquen con volantes",
+  "pt": "Líquen Pregueado",
+  "ru": "Кудрявый лишайник"
+ },
+ "jabali": {
+  "en": "Chunk of Boar Meat",
+  "es": "Trozo de carne de jabalí",
+  "mx": "Trozo de carne de jabalí",
+  "pt": "Naco de Carne de Javali",
+  "ru": "Кусок кабанины"
+ },
+ "coyote": {
+  "en": "Coyote Meat",
+  "es": "Carne de coyote",
+  "mx": "Carne de coyote",
+  "pt": "Carne de Coiote",
+  "ru": "Мясо койота"
+ },
+ "conejo": {
+  "en": "Rabbit Crate (Snowshoe)",
+  "es": "Cajón de conejos (pata de nieve)",
+  "mx": "Cajón de conejos (Pataneve)",
+  "pt": "Caixote de Coelho (Nevinhal)",
+  "ru": "Клетка с зайцем"
+ },
+ "pez": {
+  "en": "Deviate Fish",
+  "es": "Pez descarriado",
+  "mx": "Pez descarriado",
+  "pt": "Peixe Anormal",
+  "ru": "Загадочная рыба"
+ },
+ "polvo": {
+  "en": "Magic Dust",
+  "es": "Polvo mágico",
+  "mx": "Polvo mágico",
+  "pt": "Pó Mágico",
+  "ru": "Волшебная пыль"
+ },
+ "glandula": {
+  "en": "Small Flame Sac",
+  "es": "Glándula de llamas pequeña",
+  "mx": "Glándula de llamas pequeña",
+  "pt": "Pequena Bolsa de Chamas",
+  "ru": "Малая пламенная железа"
+ },
+ "condor": {
+  "en": "Tough Condor Meat",
+  "es": "Carne de cóndor dura",
+  "mx": "Carne de cóndor dura",
+  "pt": "Carne Dura de Condor",
+  "ru": "Жесткое мясо кондора"
+ },
+ "libranza": {
+  "en": "Sealed Journeyman's Writ",
+  "es": "Libranza del oficial sellada",
+  "mx": "Libranza de oficial lacrada",
+  "pt": "Édito Selado do Profissional",
+  "ru": "Запечатанное задание подмастерья"
+ },
+ "mena_cobre": {
+  "en": "Copper Ore",
+  "es": "Mineral de cobre",
+  "mx": "Mena de cobre",
+  "pt": "Minério de Cobre",
+  "ru": "Медная руда"
+ },
+ "mena_estano": {
+  "en": "Tin Ore",
+  "es": "Mineral de estaño",
+  "mx": "Mena de estaño",
+  "pt": "Minério de Estanho",
+  "ru": "Оловянная руда"
+ }
+}

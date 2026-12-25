@@ -1,0 +1,817 @@
+{
+ "estrella": "«Fundir tus menas antes de venderlas ya es un oficio» → el cobre fundido corre por el camino del mapa y llena letra por letra el listón de Cima del Trueno → principio 2",
+ "_nota": "P15C · n.º 15 Liquen · frases p15_7 y p15_8",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 19.19,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro2.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 7
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 1.15,
+  "solTinte": 0.06
+ },
+ "mide_dy": true,
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.413,
+   "v": 0.443,
+   "sobre": 0.7,
+   "dist": 8.6,
+   "incl": 31,
+   "giro": -8
+  },
+  {
+   "t": 2.6399999999999997,
+   "u": 0.412,
+   "v": 0.443,
+   "sobre": 0.6,
+   "dist": 7.0,
+   "incl": 28,
+   "giro": -3
+  },
+  {
+   "t": 5.38,
+   "u": 0.419,
+   "v": 0.443,
+   "sobre": 0.8,
+   "dist": 8.0,
+   "incl": 26,
+   "giro": 9
+  },
+  {
+   "t": 11.46,
+   "u": 0.4215,
+   "v": 0.434,
+   "sobre": 0.7,
+   "dist": 11.0,
+   "incl": 27,
+   "giro": 17
+  },
+  {
+   "t": 15.299999999999999,
+   "u": 0.4045,
+   "v": 0.4385,
+   "sobre": 0.9,
+   "dist": 9.6,
+   "incl": 28,
+   "giro": -6
+  },
+  {
+   "t": 16.46,
+   "u": 0.4005,
+   "v": 0.404,
+   "dist": 12.5,
+   "incl": 32,
+   "giro": -14
+  },
+  {
+   "t": 17.38,
+   "u": 0.386,
+   "v": 0.305,
+   "dist": 16,
+   "incl": 39,
+   "giro": -8
+  },
+  {
+   "t": 19.19,
+   "u": 0.394,
+   "v": 0.27,
+   "dist": 18,
+   "incl": 50,
+   "giro": 3
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_oro_1_30/atlas/mapas/mulgore_4k.jpg",
+   "relieve": 0,
+   "quema": 0.9,
+   "sat": 0.98
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_tauren_nv1.glb",
+   "u": 0.415,
+   "v": 0.443,
+   "alto": 1.8,
+   "giro": -62,
+   "mancha": 0.95,
+   "ancla": "tauren",
+   "vuelve": "el mismo tauren del puesto",
+   "anims": [
+    [
+     0,
+     "SitGround"
+    ],
+    [
+     2.84,
+     "SitGroundUp",
+     1,
+     false
+    ],
+    [
+     3.94,
+     "EmoteTalkExclamation"
+    ],
+    [
+     4.88,
+     "EmoteLaugh",
+     1,
+     false
+    ],
+    [
+     9.559999999999999,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     11.06,
+     "EmoteCheer",
+     1,
+     false
+    ],
+    [
+     13.139999999999999,
+     "EmoteTalk"
+    ],
+    [
+     15.0,
+     "EmoteWork"
+    ],
+    [
+     16.76,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     17.18,
+     "EmoteCheer",
+     1,
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_orco_nv1.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 1.55,
+   "mancha": 0.85,
+   "t0": 2.14,
+   "t1": 16.3,
+   "ancla": "nuevo1",
+   "camina": [
+    [
+     2.14,
+     0.4556,
+     0.4656
+    ],
+    [
+     3.94,
+     0.423,
+     0.4455
+    ],
+    [
+     14.04,
+     0.4228,
+     0.4454
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1
+    ],
+    [
+     3.94,
+     "EmoteWave",
+     1,
+     false
+    ],
+    [
+     9.36,
+     "EmoteTalkExclamation"
+    ],
+    [
+     11.16,
+     "EmoteCheer",
+     1,
+     false
+    ],
+    [
+     13.239999999999998,
+     "EmoteTalk"
+    ],
+    [
+     15.1,
+     "EmoteApplaud"
+    ]
+   ],
+   "op": [
+    [
+     16.0,
+     1
+    ],
+    [
+     16.3,
+     0
+    ]
+   ],
+   "manchaOp": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_trol_nv1.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 1.7,
+   "mancha": 0.85,
+   "t0": 4.03,
+   "t1": 16.3,
+   "ancla": "nuevo2",
+   "camina": [
+    [
+     4.03,
+     0.47278,
+     0.42033
+    ],
+    [
+     5.48,
+     0.452,
+     0.43
+    ],
+    [
+     6.98,
+     0.4305,
+     0.44
+    ],
+    [
+     14.04,
+     0.4303,
+     0.4399
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1
+    ],
+    [
+     6.98,
+     "EmoteWave",
+     1,
+     false
+    ],
+    [
+     9.66,
+     "EmoteTalkExclamation"
+    ],
+    [
+     11.16,
+     "EmoteCheer",
+     1,
+     false
+    ],
+    [
+     13.239999999999998,
+     "EmoteTalk"
+    ],
+    [
+     15.1,
+     "EmoteApplaud"
+    ]
+   ],
+   "op": [
+    [
+     16.0,
+     1
+    ],
+    [
+     16.3,
+     0
+    ]
+   ],
+   "manchaOp": true
+  },
+  {
+   "tipo": "moneda",
+   "u": 0.409,
+   "v": 0.4535,
+   "t0": 1.79,
+   "t1": 9.96,
+   "radio": 0.36,
+   "ancla": "moneda"
+  },
+  {
+   "tipo": "lingotes",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/passivedoodads/metalbars/metalbars01copper.glb",
+   "n": 244,
+   "u": 0.409,
+   "v": 0.4235,
+   "giro": 14,
+   "largo": 0.42,
+   "fila": 13,
+   "fondo": 3,
+   "t0": 9.36,
+   "t1": 12.26,
+   "ancla": "muro"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/burningsteppes/passivedoodads/smeltingcauldron/smeltingcauldron.glb",
+   "u": 0.3955,
+   "v": 0.443,
+   "ancho": 2.3,
+   "giro": 30,
+   "mancha": 1.5,
+   "t0": 12.34,
+   "entra": "sube",
+   "ancla": "crisol"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.3955,
+   "v": 0.443,
+   "t0": 12.44,
+   "n": 50,
+   "radio": 0.014,
+   "tam": 1.0,
+   "color": "#b59467"
+  },
+  {
+   "tipo": "al_caldero",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "de": [
+    [
+     0.40534,
+     0.46871
+    ],
+    [
+     0.40291,
+     0.47267
+    ],
+    [
+     0.4006,
+     0.48155
+    ],
+    [
+     0.39631,
+     0.47932
+    ],
+    [
+     0.39294,
+     0.47251
+    ],
+    [
+     0.38891,
+     0.47588
+    ],
+    [
+     0.38527,
+     0.47441
+    ],
+    [
+     0.38368,
+     0.468
+    ],
+    [
+     0.3775,
+     0.47032
+    ],
+    [
+     0.37931,
+     0.46066
+    ],
+    [
+     0.37539,
+     0.45819
+    ],
+    [
+     0.37293,
+     0.45362
+    ],
+    [
+     0.37285,
+     0.44784
+    ]
+   ],
+   "a": [
+    0.3955,
+    0.443,
+    1.5
+   ],
+   "alto": 0.62,
+   "sale": 13.44,
+   "t0": 15.0,
+   "paso": 0.085,
+   "vuelo": 0.62,
+   "arco": 1.7,
+   "vuelve": "tus menas: el cobre que recogió antes"
+  },
+  {
+   "tipo": "metal_ruta",
+   "ruta": [
+    [
+     0.3975,
+     0.4365
+    ],
+    [
+     0.4003,
+     0.42
+    ],
+    [
+     0.4008,
+     0.395
+    ],
+    [
+     0.4,
+     0.365
+    ],
+    [
+     0.396,
+     0.345
+    ],
+    [
+     0.386,
+     0.328
+    ],
+    [
+     0.3745,
+     0.315
+    ],
+    [
+     0.369,
+     0.3
+    ],
+    [
+     0.3735,
+     0.288
+    ],
+    [
+     0.38,
+     0.279
+    ]
+   ],
+   "ancho": 0.62,
+   "hasta": [
+    [
+     15.85,
+     0
+    ],
+    [
+     16.46,
+     0.34
+    ],
+    [
+     17.33,
+     1
+    ]
+   ],
+   "enfria": 3.2,
+   "luz": 20,
+   "luzFin": [
+    [
+     17.18,
+     20
+    ],
+    [
+     19.19,
+     10
+    ]
+   ]
+  },
+  {
+   "tipo": "letras_metal",
+   "mascara": "/videos/wow_oro_1_30/atlas/mapas/liston_mulgore.png",
+   "caja": [
+    0.32324,
+    0.24488,
+    0.4668,
+    0.28697
+   ],
+   "llena": [
+    [
+     17.13,
+     0
+    ],
+    [
+     18.64,
+     1
+    ]
+   ],
+   "frio": [
+    [
+     18.59,
+     0
+    ],
+    [
+     19.19,
+     0.12
+    ]
+   ],
+   "ancla": "cima"
+  },
+  {
+   "tipo": "luz",
+   "xyz": [
+    -10.449999999999998,
+    2.0,
+    -3.8018554687499995
+   ],
+   "color": "#ff8a30",
+   "dist": 11,
+   "intensidad": [
+    [
+     0,
+     0
+    ],
+    [
+     13.04,
+     0
+    ],
+    [
+     15.1,
+     7
+    ],
+    [
+     19.19,
+     8
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 5,
+   "alto": 3.6,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/mullgoretree01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/mullgoretree02.glb"
+   ],
+   "puntos": [
+    [
+     0.432,
+     0.42,
+     3.5,
+     10
+    ],
+    [
+     0.38,
+     0.425,
+     3.4,
+     200
+    ],
+    [
+     0.424,
+     0.385,
+     3.2,
+     45
+    ],
+    [
+     0.38,
+     0.38,
+     3.6,
+     150
+    ],
+    [
+     0.422,
+     0.345,
+     3.3,
+     20
+    ],
+    [
+     0.452,
+     0.4,
+     3.8,
+     260
+    ],
+    [
+     0.365,
+     0.36,
+     3.4,
+     100
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 3,
+   "medida": "mayor",
+   "alto": 1,
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/kalimdor/mulgore/passivedoodads/rocks/mullgorerock01.glb",
+    "/videos/_kit_atlas3d/wx/world/kalimdor/mulgore/passivedoodads/rocks/mullgorerock03.glb"
+   ],
+   "puntos": [
+    [
+     0.436,
+     0.402,
+     1.4,
+     20
+    ],
+    [
+     0.372,
+     0.44,
+     1.6,
+     130
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1.64,
+     0.4
+    ],
+    [
+     2.6399999999999997,
+     0.15
+    ]
+   ],
+   "sol": [
+    [
+     0,
+     [
+      60,
+      8,
+      10
+     ]
+    ],
+    [
+     0.41,
+     [
+      42,
+      34,
+      34
+     ]
+    ],
+    [
+     0.82,
+     [
+      2,
+      52,
+      40
+     ]
+    ],
+    [
+     1.23,
+     [
+      -42,
+      32,
+      32
+     ]
+    ],
+    [
+     1.64,
+     [
+      -60,
+      10,
+      12
+     ]
+    ],
+    [
+     2.34,
+     [
+      -50,
+      26,
+      34
+     ]
+    ],
+    [
+     13.04,
+     [
+      -54,
+      18,
+      30
+     ]
+    ],
+    [
+     15.5,
+     [
+      -58,
+      9,
+      26
+     ]
+    ],
+    [
+     19.19,
+     [
+      -58,
+      8,
+      26
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.3
+    ],
+    "fuerza": 0.06,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": [
+     [
+      0,
+      0.005
+     ],
+     [
+      15.1,
+      0.012
+     ],
+     [
+      19.19,
+      0.01
+     ]
+    ],
+    "base": 0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#e8c089",
+    "rayo": "#ffd998",
+    "rayos": [
+     [
+      0,
+      0.25
+     ],
+     [
+      15.1,
+      0.5
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.26,
+    "umbral": 0.84,
+    "abre": 0.9
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": [
+     [
+      0,
+      1.02
+     ],
+     [
+      13.04,
+      1.02
+     ],
+     [
+      15.7,
+      0.9
+     ],
+     [
+      19.19,
+      0.92
+     ]
+    ],
+    "contraste": 1.06,
+    "sat": 1.03,
+    "vineta": 0.26,
+    "grano": 0.01,
+    "sombras": "#dce6f4",
+    "luces": "#ffe2bd"
+   }
+  }
+ ]
+}

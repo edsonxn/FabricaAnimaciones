@@ -1,0 +1,968 @@
+{
+ "_por_frase": [
+  {
+   "frase": "p7_0",
+   "id": "iqyp6Ejb8SY",
+   "desde": 44,
+   "hasta": 57,
+   "que": "colinas del este de Los Humedales, terreno de las crias",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_1",
+   "id": "iqyp6Ejb8SY",
+   "desde": 58,
+   "hasta": 71,
+   "que": "recorre las colinas de las crias; se ven pasar crias pequenas al fondo",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_2",
+   "id": "iqyp6Ejb8SY",
+   "desde": 169,
+   "hasta": 180,
+   "que": "bolsa abierta con la Glandula de llamas pequena (roja) mientras mata otra cria",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_3",
+   "id": "iqyp6Ejb8SY",
+   "desde": 181,
+   "hasta": 192,
+   "que": "botin de una cria con la Glandula de llamas pequena y la bolsa abierta",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_4",
+   "id": "PPn2bHDnKE4",
+   "desde": 69,
+   "hasta": 82,
+   "que": "grupo del video del Aji aliento de dragon peleando en el Monasterio Escarlata (llamaradas al golpear)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_4",
+   "id": "tTUcyhSHoKg",
+   "desde": 121,
+   "hasta": 133,
+   "que": "banda en Nucleo de Magma: corre entre lava hacia los jefes",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_5",
+   "id": "tTUcyhSHoKg",
+   "desde": 135,
+   "hasta": 148,
+   "que": "banda en Nucleo de Magma contra perros del nucleo",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_6",
+   "id": "iqyp6Ejb8SY",
+   "desde": 115,
+   "hasta": 126,
+   "que": "mata una cria roja en Los Humedales (al final asoma la bolsa)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_7",
+   "id": "IM6Kk00X31g",
+   "desde": 1458,
+   "hasta": 1470,
+   "que": "cazadora mata y desuella un crocolisco en Loch Modan (se ve el desuello, pero no es una cria)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p7_8",
+   "id": "UviILTYUWoE",
+   "desde": 59,
+   "hasta": 70,
+   "que": "sale de la taberna al Puerto de Menethil: se lee «Menethil Harbor» y habla con un marinero",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_9",
+   "id": "iqyp6Ejb8SY",
+   "desde": 152,
+   "hasta": 165,
+   "que": "mata crías rojas entre los árboles de Los Humedales (la mascota carmesí va en su tarjeta)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p7_10",
+   "id": "RNkJSNXO1Zs",
+   "desde": 39,
+   "hasta": 52,
+   "que": "guerrero Hardcore pelea bajo el agua con un humanoide marino mientras se le acaba el aire",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p7_11",
+   "id": "RNkJSNXO1Zs",
+   "desde": 58,
+   "hasta": 71,
+   "que": "el guerrero Hardcore muere ahogado; aviso de muerte del addon",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p6_0",
+   "id": "MYGMlzBQL6g",
+   "desde": 5,
+   "hasta": 17,
+   "que": "llega en la nieve a un campamento con hoguera y mucha gente alrededor (corte limpio en 9 s)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_1",
+   "id": "JgifBXLDIBA",
+   "desde": 3,
+   "hasta": 12,
+   "que": "gnomo prende la hoguera de campamento de Forever en Dolanaar (el autor difumino el chat, abajo a la izquierda)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_2",
+   "id": "zBRWDoY3fig",
+   "desde": 9,
+   "hasta": 22,
+   "que": "combate contra Lord Serpentis en su circulo de antorchas, Cuevas de los Lamentos",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_3",
+   "id": "zBRWDoY3fig",
+   "desde": 51,
+   "hasta": 63,
+   "que": "Serpentis ya muerto: ventana de botin y tirada del grupo en el circulo de antorchas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_4",
+   "id": "F8QKS-OfmIo",
+   "desde": 4,
+   "hasta": 17,
+   "que": "Zarpador el Carnicero en su cocina del Castillo de Colmillo Oscuro, combate de grupo",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_5",
+   "id": "dw_J9bx9bgI",
+   "desde": 194,
+   "hasta": 208,
+   "que": "Gelihast, el murloc gigante, en las Cavernas de Brazanegra, de cerca",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_6",
+   "id": "dw_J9bx9bgI",
+   "desde": 212,
+   "hasta": 226,
+   "que": "Gelihast en solitario: mismo jefe, tramo siguiente",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_7",
+   "id": "NhjjmK55_Qo",
+   "desde": 108,
+   "hasta": 122,
+   "que": "Castillo de Colmillo Oscuro: mata a un espectro, abre botin y ataca al jefe del comedor",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_8",
+   "id": "s4qUL8IFYgE",
+   "desde": 6643,
+   "hasta": 6656,
+   "que": "grupo limpiando bestias en las Cuevas de los Lamentos, bolsas abiertas (no se ve el gesto de desollar)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6_9",
+   "id": "JgifBXLDIBA",
+   "desde": 24,
+   "hasta": 33,
+   "que": "fabrica el kit de hoguera en la ventana de Cocina y la enciende (chat difuminado abajo a la izquierda)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_0",
+   "id": "KiD_u_FV2ok",
+   "desde": 738,
+   "hasta": 751,
+   "que": "llega a la boca de la Mina de la Costa del Oro (dentro salen «Riverpaw Miner»)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p5_1",
+   "id": "KiD_u_FV2ok",
+   "desde": 752,
+   "hasta": 765,
+   "que": "entrada de la mina: de la luz de Poniente a la cueva",
+   "version": "Classic"
+  },
+  {
+   "frase": "p5_2",
+   "id": "9ww-Nv7qMMs",
+   "desde": 982,
+   "hasta": 995,
+   "que": "el jugador que midio Poniente recorre los campos dorados con su oso",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_3",
+   "id": "9ww-Nv7qMMs",
+   "desde": 211,
+   "hasta": 224,
+   "que": "caza pajaros carroneros (Desgarradores) sobre los sembrados de Poniente",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_3",
+   "id": "9ww-Nv7qMMs",
+   "desde": 468,
+   "hasta": 478,
+   "que": "murlocs en la playa del faro de Poniente",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_4",
+   "id": "9ww-Nv7qMMs",
+   "desde": 73,
+   "hasta": 86,
+   "que": "dentro de la Mina de la Costa del Oro: pica una veta clara mientras su oso pelea con gnolls (es el jugador que lo midio)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_5",
+   "id": "9ww-Nv7qMMs",
+   "desde": 101,
+   "hasta": 114,
+   "que": "mina: va de una veta a otra entre gnolls «Riverpaw Miner» muertos",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_6",
+   "id": "9ww-Nv7qMMs",
+   "desde": 62,
+   "hasta": 71,
+   "que": "pica una veta a cielo abierto en los Paramos de Poniente con su mascota",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_7",
+   "id": "9ww-Nv7qMMs",
+   "desde": 87,
+   "hasta": 97,
+   "que": "mina: pelea con los gnolls del interior en la penumbra, tres ya caidos",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5_8",
+   "id": "KiD_u_FV2ok",
+   "desde": 781,
+   "hasta": 794,
+   "que": "mata a un «Riverpaw Miner» en la boca de la mina y gana experiencia",
+   "version": "Classic"
+  },
+  {
+   "frase": "p5_9",
+   "id": "KiD_u_FV2ok",
+   "desde": 795,
+   "hasta": 808,
+   "que": "un saqueador Defias aparece entre las rocas de la mina y pelean",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4_0",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 862,
+   "hasta": 876,
+   "que": "llega a la puerta derruida de Durnholde y ataca al primer enemigo de la Hermandad (mago no-muerto)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4_1",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 1012,
+   "hasta": 1026,
+   "que": "patio de Durnholde con sus barracones de madera; bandidos de la Hermandad cayendo",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4_1",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 1575,
+   "hasta": 1589,
+   "que": "entra al patio interior de Durnholde y dispara a un bandido de la Hermandad",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4_2",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 1284,
+   "hasta": 1298,
+   "que": "interior del barracon de Durnholde: bandido muerto en el suelo y otro al fondo recibiendo fuego",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4_3",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 2099,
+   "hasta": 2113,
+   "que": "mata en el puente roto de Durnholde, abre el botin y sigue; «Syndicate Watchman» a la vista",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4_4",
+   "id": "sFLj0XiMO00",
+   "desde": 289,
+   "hasta": 303,
+   "que": "picaro contra un Mago oscuro de la Hermandad (nombre visible) y luego Veladores, en Durnholde",
+   "version": "Forever"
+  },
+  {
+   "frase": "p4_5",
+   "id": "3fDTiISeWMQ",
+   "desde": 123,
+   "hasta": 135,
+   "que": "picaro revisa el botin de un bandido (ventana abierta) y va por el siguiente en Durnholde",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p4_6",
+   "id": "3fDTiISeWMQ",
+   "desde": 112,
+   "hasta": 122,
+   "que": "picaro Hardcore contra dos de la Hermandad entre los carros de Durnholde",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p4_7",
+   "id": "sFLj0XiMO00",
+   "desde": 255,
+   "hasta": 266,
+   "que": "picaro contra un Mago oscuro de la Hermandad: se ven las barras de lanzamiento que interrumpe",
+   "version": "Forever"
+  },
+  {
+   "frase": "p4_8",
+   "id": "sFLj0XiMO00",
+   "desde": 305,
+   "hasta": 317,
+   "que": "rodea la muralla por detras de Durnholde y encuentra al vendedor escondido (abre su ventana)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p4_8",
+   "id": "sFLj0XiMO00",
+   "desde": 360,
+   "hasta": 373,
+   "que": "vendedor escondido detras de Durnholde con la ventana de venta abierta y las bolsas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p4_9",
+   "id": "sFLj0XiMO00",
+   "desde": 267,
+   "hasta": 278,
+   "que": "beta de Forever: varios enemigos a la vez en Durnholde (Mago oscuro y Veladores); un corte limpio en 269 s",
+   "version": "Forever"
+  },
+  {
+   "frase": "p4_10",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 1455,
+   "hasta": 1469,
+   "que": "mago en el patio del pozo de Durnholde: un «Syndicate Watchman» le llega encima",
+   "version": "Classic"
+  },
+  {
+   "frase": "p3_0",
+   "id": "KKdoBniyVm0",
+   "desde": 376,
+   "hasta": 389,
+   "que": "caza de Condores temibles en Crestagrana: el nombre «Dire Condor» se lee sobre el pajaro",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_1",
+   "id": "KKdoBniyVm0",
+   "desde": 585,
+   "hasta": 597,
+   "que": "entra a la posada de Villa del Lago y entrega el estofado a la chef Breanna (nombre visible)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_2",
+   "id": "KKdoBniyVm0",
+   "desde": 390,
+   "hasta": 402,
+   "que": "Condor temible muerto en primer plano y va por el siguiente",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_3",
+   "id": "KKdoBniyVm0",
+   "desde": 433,
+   "hasta": 445,
+   "que": "mata un condor y sigue el camino del sur del lago",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_4",
+   "id": "KKdoBniyVm0",
+   "desde": 404,
+   "hasta": 418,
+   "que": "recorre la orilla del lago por la Carretera de la Ribera buscando condores",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_5",
+   "id": "KKdoBniyVm0",
+   "desde": 457,
+   "hasta": 470,
+   "que": "dos condores seguidos en Crestagrana",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_6",
+   "id": "KKdoBniyVm0",
+   "desde": 486,
+   "hasta": 499,
+   "que": "mata condores seguidos; al final se lee «Dire Condor» sobre los cuerpos",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_7",
+   "id": "rcenAatRYHQ",
+   "desde": 348,
+   "hasta": 360,
+   "que": "pelea con un condor junto al lago de Crestagrana (sale el rotulo de zona del propio juego)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_7",
+   "id": "KKdoBniyVm0",
+   "desde": 514,
+   "hasta": 527,
+   "que": "un condor abre las alas en combate a la orilla del lago",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_8",
+   "id": "rcenAatRYHQ",
+   "desde": 769,
+   "hasta": 783,
+   "que": "revisa el botin (carne de condor) y busca el siguiente pajaro al sur del lago",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3_9",
+   "id": "KKdoBniyVm0",
+   "desde": 500,
+   "hasta": 513,
+   "que": "recoge carne de condor («Tough Condor Meat» en el chat) y caza dos mas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_0",
+   "id": "YlM68fhNNC8",
+   "desde": 1755,
+   "hasta": 1769,
+   "que": "camino del sur de Los Baldios y entrada a la excavacion de Bael Modan, enanos al fondo",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_1",
+   "id": "zlaRtezUpYY",
+   "desde": 39,
+   "hasta": 53,
+   "que": "excavacion de Bael Modan: andamio, orugas y maquina enana desde la torre de madera",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_2",
+   "id": "YlM68fhNNC8",
+   "desde": 2168,
+   "hasta": 2182,
+   "que": "chaman mata a un enano junto a las vias de Bael Modan y recoge el botin",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_2",
+   "id": "zlaRtezUpYY",
+   "desde": 16,
+   "hasta": 30,
+   "que": "combate contra un enano de Bael Modan ante el andamio de la excavacion",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_3",
+   "id": "YlM68fhNNC8",
+   "desde": 4495,
+   "hasta": 4508,
+   "que": "campamento enano de Bael Modan: toldos, barriles, bolsas abiertas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_4",
+   "id": "jH7ReboEjU0",
+   "desde": 36,
+   "hasta": 46,
+   "que": "pica en la mina de Bael Modan; el chat apunta «Tin Ore» (muy oscuro)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_5",
+   "id": "YlM68fhNNC8",
+   "desde": 2375,
+   "hasta": 2389,
+   "que": "agachado recogiendo entre las tuberias y soportes de la excavacion de Bael Modan",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_6",
+   "id": "YlM68fhNNC8",
+   "desde": 3140,
+   "hasta": 3154,
+   "que": "chaman peleando contra un enano con otro ya muerto a los pies, foso de Bael Modan",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_7",
+   "id": "YlM68fhNNC8",
+   "desde": 2059,
+   "hasta": 2073,
+   "que": "chaman pelea a distancia con un enano de Bael Modan entre vagonetas y rieles; no se lee si es Fusilero",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_8",
+   "id": "YlM68fhNNC8",
+   "desde": 2045,
+   "hasta": 2058,
+   "que": "Bael Modan: rayos a un enano, XP y botin junto a los rieles",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2_9",
+   "id": "P4QunpwKU-0",
+   "desde": 2772,
+   "hasta": 2784,
+   "que": "enano entre la nieve de Dun Morogh llega a una mesa con velas y un enano al lado; no se ve cerveza",
+   "version": "Forever"
+  },
+  {
+   "frase": "p1_0",
+   "id": "VRDywZingAI",
+   "desde": 12,
+   "hasta": 21,
+   "que": "llega por el canon rojo y aparece el rotulo de zona «Rethban Caverns» del propio juego; entra por la boca",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_1",
+   "id": "IcfKo_537MM",
+   "desde": 348,
+   "hasta": 362,
+   "que": "boca de las Cavernas de Rethban, gnoll abatido y el mago sentado ante la entrada",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_1",
+   "id": "IcfKo_537MM",
+   "desde": 410,
+   "hasta": 424,
+   "que": "primer gnoll Crestagrana cae en el pasillo de entrada de la cueva",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_2",
+   "id": "IcfKo_537MM",
+   "desde": 1171,
+   "hasta": 1184,
+   "que": "recorre a solas el fondo oscuro de las Cavernas de Rethban",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_3",
+   "id": "uYayLbqWtZQ",
+   "desde": 1013,
+   "hasta": 1025,
+   "que": "pica vetas en las Cavernas de Rethban con su oso",
+   "version": "Forever"
+  },
+  {
+   "frase": "p1_4",
+   "id": "IcfKo_537MM",
+   "desde": 470,
+   "hasta": 484,
+   "que": "mago mata a un gnoll Crestagrana dentro de Rethban (nombre visible)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_4",
+   "id": "uYayLbqWtZQ",
+   "desde": 184,
+   "hasta": 197,
+   "que": "entra en Rethban y pica una veta entre las setas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p1_5",
+   "id": "IcfKo_537MM",
+   "desde": 1000,
+   "hasta": 1014,
+   "que": "dos gnolls caidos entre las setas de la cueva, bolsas abiertas",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_6",
+   "id": "IcfKo_537MM",
+   "desde": 710,
+   "hasta": 724,
+   "que": "mata un gnoll y se ve la ventana de botin: monedas y tela de lana",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_7",
+   "id": "IcfKo_537MM",
+   "desde": 543,
+   "hasta": 556,
+   "que": "abre un cofre en Rethban, ventana de botin y bolsas",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_8",
+   "id": "jXnOeVAdAho",
+   "desde": 2190,
+   "hasta": 2203,
+   "que": "funde mena en la fragua del herrero con la ventana de Mineria (es cobre; misma toma que p13_8 en _clips_a, otros segundos)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p1_9",
+   "id": "IcfKo_537MM",
+   "desde": 1116,
+   "hasta": 1129,
+   "que": "pelea con un gnoll junto a las setas gigantes de Rethban (es un mago, no un guerrero)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_10",
+   "id": "IcfKo_537MM",
+   "desde": 1133,
+   "hasta": 1146,
+   "que": "otro gnoll de Rethban le llega cuerpo a cuerpo (es un mago)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_11",
+   "id": "IcfKo_537MM",
+   "desde": 515,
+   "hasta": 528,
+   "que": "se adentra en la cueva de Rethban y ataca al gnoll siguiente (es un mago)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_11",
+   "id": "IcfKo_537MM",
+   "desde": 557,
+   "hasta": 570,
+   "que": "avanza por Rethban y pelea con un gnoll",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1_12",
+   "id": "YlM68fhNNC8",
+   "desde": 3270,
+   "hasta": 3284,
+   "que": "Bael Modan, el farmeo de la Horda",
+   "version": "Forever"
+  },
+  {
+   "frase": "cuentas_0",
+   "id": "EReyy7QCRPM",
+   "desde": 1,
+   "hasta": 12,
+   "que": "Orgrimmar: llega al corral de los lobos, donde la Horda compra su montura",
+   "version": "Forever"
+  },
+  {
+   "frase": "cuentas_1",
+   "id": "IcfKo_537MM",
+   "desde": 529,
+   "hasta": 541,
+   "que": "remata a un gnoll en Rethban; sale el contador de Mena de Rethban",
+   "version": "Classic"
+  },
+  {
+   "frase": "cuentas_2",
+   "id": "mkF0JelQSIc",
+   "desde": 10,
+   "hasta": 23,
+   "que": "paladin invoca su corcel de guerra ante la Catedral de Ventormenta, de noche",
+   "version": "Classic"
+  },
+  {
+   "frase": "cuentas_3",
+   "id": "9ww-Nv7qMMs",
+   "desde": 327,
+   "hasta": 339,
+   "que": "jabalies Dentosangre en las lomas de Poniente",
+   "version": "Forever"
+  },
+  {
+   "frase": "cuentas_4",
+   "id": "IxME-UwkvsM",
+   "desde": 1384,
+   "hasta": 1398,
+   "que": "recorre el sendero de Durnholde junto a la muralla, enemigos al fondo",
+   "version": "Forever"
+  },
+  {
+   "frase": "cuentas_5",
+   "id": "9ww-Nv7qMMs",
+   "desde": 955,
+   "hasta": 968,
+   "que": "casa de subastas de Ventormenta: busca precios con las bolsas abiertas",
+   "version": "Forever"
+  },
+  {
+   "frase": "cierre_0",
+   "id": "8CuewvM_SRo",
+   "desde": 929,
+   "hasta": 942,
+   "que": "vuela en grifo y entra en Vega de Tuercespina, zona de nivel 30 a 50 (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "cierre_1",
+   "id": "IM6Kk00X31g",
+   "desde": 3918,
+   "hasta": 3930,
+   "que": "jugadora de nivel 18-20 cruza el puente y entra en Villa del Lago",
+   "version": "Forever"
+  },
+  {
+   "frase": "cierre_2",
+   "id": "mkF0JelQSIc",
+   "desde": 1,
+   "hasta": 10,
+   "que": "paladin de noche ante la Catedral de Ventormenta, justo antes de invocar su montura",
+   "version": "Classic"
+  },
+  {
+   "frase": "cierre_3",
+   "id": "IM6Kk00X31g",
+   "desde": 6160,
+   "hasta": 6173,
+   "que": "despega en grifo sobre los Paramos de Poniente al atardecer",
+   "version": "Forever"
+  },
+  {
+   "frase": "p1_12",
+   "id": "YlM68fhNNC8",
+   "desde": 4509,
+   "hasta": 4523,
+   "que": "campamento de Bael Modan entre toldos y barriles (reserva de p2)",
+   "version": "Forever"
+  }
+ ],
+ "_reserva": [
+  {
+   "frase": "p7",
+   "id": "TbiMf1PbpAo",
+   "desde": 42,
+   "hasta": 54,
+   "que": "taberna del Puerto de Menethil, tabernero con ventana de mision",
+   "version": "Classic"
+  },
+  {
+   "frase": "p6",
+   "id": "o98iXnXP0Xs",
+   "desde": 270,
+   "hasta": 284,
+   "que": "Cuevas de los Lamentos: al fondo, entre antorchas, espera Lord Serpentis (barra con su nombre)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6",
+   "id": "F8QKS-OfmIo",
+   "desde": 18,
+   "hasta": 31,
+   "que": "sigue el combate contra Zarpador el Carnicero",
+   "version": "Forever"
+  },
+  {
+   "frase": "p6",
+   "id": "zBRWDoY3fig",
+   "desde": 23,
+   "hasta": 36,
+   "que": "sigue el combate contra Lord Serpentis",
+   "version": "Forever"
+  },
+  {
+   "frase": "p5",
+   "id": "KiD_u_FV2ok",
+   "desde": 768,
+   "hasta": 780,
+   "que": "«Riverpaw Miner» se le echa encima dentro de la mina",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 1125,
+   "hasta": 1139,
+   "que": "patio de Durnholde, el mago se cubre tras la muralla y lanza fuego frente al barracon",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 2590,
+   "hasta": 2604,
+   "que": "sube por las vigas y el camino de atras del castillo, el valle al fondo",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 2085,
+   "hasta": 2099,
+   "que": "puente derruido de Durnholde, bandido ardiendo en lo alto",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 2300,
+   "hasta": 2314,
+   "que": "ladera con ruinas junto a la muralla de Durnholde, dos bandidos",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 1270,
+   "hasta": 1280,
+   "que": "patio y barracon de Durnholde, enemigo en la puerta",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4",
+   "id": "3fDTiISeWMQ",
+   "desde": 137,
+   "hasta": 149,
+   "que": "picaro se acerca y mata a un Velador junto a la muralla de Durnholde",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p4",
+   "id": "3fDTiISeWMQ",
+   "desde": 95,
+   "hasta": 106,
+   "que": "combate contra dos bandidos al pie de la torre de Durnholde",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p4",
+   "id": "_xIRWO0Qt9Y",
+   "desde": 890,
+   "hasta": 904,
+   "que": "recorre el patio de Durnholde junto a la torre derruida",
+   "version": "Classic"
+  },
+  {
+   "frase": "p4",
+   "id": "IxME-UwkvsM",
+   "desde": 1370,
+   "hasta": 1383,
+   "que": "rodea por el sendero el interior en ruinas de Durnholde",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3",
+   "id": "KKdoBniyVm0",
+   "desde": 564,
+   "hasta": 573,
+   "que": "cruza el puente y entra en Villa del Lago",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3",
+   "id": "KKdoBniyVm0",
+   "desde": 446,
+   "hasta": 456,
+   "que": "pica una veta en la ladera y pelea junto a las rocas rojas (no es un condor claro)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p3",
+   "id": "KKdoBniyVm0",
+   "desde": 528,
+   "hasta": 541,
+   "que": "ultimo condor junto a los arboles; completa los cinco trozos de carne",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2",
+   "id": "YlM68fhNNC8",
+   "desde": 2560,
+   "hasta": 2573,
+   "que": "recoge botin y se sienta junto a los rieles de Bael Modan, bolsas abiertas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p2",
+   "id": "jH7ReboEjU0",
+   "desde": 49,
+   "hasta": 62,
+   "que": "pelea con enanos de Bael Modan bajo la lluvia y abre botin con un objeto verde (muy oscuro)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p1",
+   "id": "IcfKo_537MM",
+   "desde": 500,
+   "hasta": 513,
+   "que": "gnoll abatido en Rethban entre setas amarillas",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1",
+   "id": "IcfKo_537MM",
+   "desde": 1147,
+   "hasta": 1160,
+   "que": "mata y revisa a un gnoll «Redridge Drudger»",
+   "version": "Classic"
+  },
+  {
+   "frase": "p1",
+   "id": "uYayLbqWtZQ",
+   "desde": 198,
+   "hasta": 211,
+   "que": "gnolls de Rethban junto a las vetas, con su oso",
+   "version": "Forever"
+  }
+ ],
+ "_sin_clip": [
+  {
+   "frase": "p7_9",
+   "por": "sin clip limpio de la cria CARMESI como mascota; lo puesto es la esmeralda y se lee su nombre"
+  },
+  {
+   "frase": "p2_9",
+   "por": "sin enanos con cerveza (la taberna de Kharanos, ngHyia5bqkE hacia 56:00, no se pudo bajar ni comprobar); lo puesto es un enano en Dun Morogh"
+  },
+  {
+   "frase": "p1_8",
+   "por": "sin fundicion de bronce; lo puesto funde cobre, misma escena que p13_8"
+  },
+  {
+   "frase": "p7_7",
+   "por": "sin desuello de una cria; lo puesto desuella un crocolisco en Loch Modan"
+  }
+ ]
+}

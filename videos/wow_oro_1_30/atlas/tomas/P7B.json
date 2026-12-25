@@ -1,0 +1,1891 @@
+{
+ "estrella": "«Lo que hace picante el Ají aliento de dragón» → la glándula prende el caldero, el primero que prueba escupe fuego, doce comen a la vez y luego señalan a la cría que paga → principio 2",
+ "_nota": "P7B · n.º 7 el Ají aliento de dragón · frases p7_4 y p7_5",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 17.65,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro2.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 7
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 1.15,
+  "solTinte": 0.06
+ },
+ "mide_dy": true,
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.736,
+   "v": 0.768,
+   "dist": 17,
+   "incl": 46,
+   "giro": 8,
+   "sobre": 0.8
+  },
+  {
+   "t": 1.48,
+   "u": 0.735,
+   "v": 0.768,
+   "dist": 14.5,
+   "incl": 38,
+   "giro": 4,
+   "sobre": 1.0
+  },
+  {
+   "t": 2.74,
+   "u": 0.735,
+   "v": 0.771,
+   "dist": 12.4,
+   "incl": 33,
+   "giro": -2,
+   "sobre": 1.2
+  },
+  {
+   "t": 4.42,
+   "u": 0.739,
+   "v": 0.7725,
+   "dist": 10.8,
+   "incl": 31,
+   "giro": -6,
+   "sobre": 1.4
+  },
+  {
+   "t": 5.6,
+   "u": 0.748,
+   "v": 0.77849,
+   "dist": 11.6,
+   "incl": 31,
+   "giro": -10,
+   "sobre": 1.3
+  },
+  {
+   "t": 6.62,
+   "u": 0.75,
+   "v": 0.77999,
+   "dist": 12.4,
+   "incl": 32,
+   "giro": -13,
+   "sobre": 1.2
+  },
+  {
+   "t": 8.42,
+   "u": 0.739,
+   "v": 0.768,
+   "dist": 14.0,
+   "incl": 34,
+   "giro": -6,
+   "sobre": 1.1
+  },
+  {
+   "t": 10.16,
+   "u": 0.737,
+   "v": 0.7665,
+   "dist": 14.4,
+   "incl": 35,
+   "giro": 0,
+   "sobre": 1.1
+  },
+  {
+   "t": 11.72,
+   "u": 0.746,
+   "v": 0.77849,
+   "dist": 13.2,
+   "incl": 33,
+   "giro": 7,
+   "sobre": 1.0
+  },
+  {
+   "t": 13.28,
+   "u": 0.747,
+   "v": 0.78899,
+   "dist": 10.6,
+   "incl": 31,
+   "giro": 11,
+   "sobre": 0.9
+  },
+  {
+   "t": 14.52,
+   "u": 0.747,
+   "v": 0.78599,
+   "dist": 10.0,
+   "incl": 31,
+   "giro": 13,
+   "sobre": 1.0
+  },
+  {
+   "t": 17.65,
+   "u": 0.742,
+   "v": 0.7725,
+   "dist": 14.6,
+   "incl": 36,
+   "giro": 17,
+   "sobre": 1.0
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_oro_1_30/atlas/mapas/humedales_4k.jpg",
+   "relieve": 0,
+   "quema": 0.8,
+   "sat": 1.0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/o1_caldero_rojo.glb",
+   "u": 0.752,
+   "v": 0.765,
+   "alto": 2.0,
+   "mancha": 2.6,
+   "posa": "hierve: late con zoom desde que cae la glándula",
+   "ancla": "caldero",
+   "dy": 0.35,
+   "zoom": [
+    [
+     0,
+     1
+    ],
+    [
+     3.34,
+     1
+    ],
+    [
+     3.69,
+     1.045
+    ],
+    [
+     4.04,
+     0.99
+    ],
+    [
+     4.39,
+     1.045
+    ],
+    [
+     4.74,
+     0.99
+    ],
+    [
+     5.09,
+     1.045
+    ],
+    [
+     5.44,
+     0.99
+    ],
+    [
+     5.79,
+     1.045
+    ],
+    [
+     6.14,
+     0.99
+    ],
+    [
+     6.49,
+     1.045
+    ],
+    [
+     6.84,
+     0.99
+    ],
+    [
+     7.19,
+     1.045
+    ],
+    [
+     7.54,
+     0.99
+    ],
+    [
+     7.89,
+     1.045
+    ],
+    [
+     8.24,
+     0.99
+    ],
+    [
+     8.59,
+     1.045
+    ],
+    [
+     8.94,
+     0.99
+    ],
+    [
+     9.29,
+     1.045
+    ],
+    [
+     9.64,
+     0.99
+    ],
+    [
+     9.99,
+     1.045
+    ],
+    [
+     10.34,
+     0.99
+    ],
+    [
+     10.69,
+     1.045
+    ],
+    [
+     11.04,
+     0.99
+    ],
+    [
+     11.39,
+     1.045
+    ],
+    [
+     11.74,
+     0.99
+    ],
+    [
+     12.09,
+     1.045
+    ],
+    [
+     12.44,
+     0.99
+    ],
+    [
+     12.79,
+     1.045
+    ],
+    [
+     13.14,
+     0.99
+    ],
+    [
+     13.49,
+     1.045
+    ],
+    [
+     13.84,
+     0.99
+    ],
+    [
+     14.19,
+     1.045
+    ],
+    [
+     14.54,
+     0.99
+    ],
+    [
+     14.89,
+     1.045
+    ],
+    [
+     15.24,
+     0.99
+    ],
+    [
+     15.59,
+     1.045
+    ],
+    [
+     15.94,
+     0.99
+    ],
+    [
+     16.29,
+     1.045
+    ],
+    [
+     16.64,
+     0.99
+    ],
+    [
+     16.99,
+     1.045
+    ],
+    [
+     17.34,
+     0.99
+    ],
+    [
+     17.69,
+     1.045
+    ],
+    [
+     18.04,
+     0.99
+    ],
+    [
+     18.39,
+     1.045
+    ]
+   ]
+  },
+  {
+   "tipo": "fuego",
+   "puntos": [
+    [
+     0.752,
+     0.7665,
+     1.5,
+     0
+    ]
+   ],
+   "op": [
+    [
+     0,
+     0.35
+    ],
+    [
+     3.24,
+     0.45
+    ],
+    [
+     3.54,
+     1
+    ],
+    [
+     11.42,
+     1
+    ],
+    [
+     12.12,
+     0.55
+    ],
+    [
+     14.52,
+     0.55
+    ],
+    [
+     15.02,
+     1
+    ]
+   ],
+   "llamas": 10,
+   "chispas": 50,
+   "luzInt": 11,
+   "luzDist": 4.5,
+   "haloEncima": true
+  },
+  {
+   "tipo": "glandula",
+   "u": 0.752,
+   "v": 0.765,
+   "tam": 0.62,
+   "t0": 2.74,
+   "t1": 3.36,
+   "dy": [
+    [
+     2.74,
+     1.3
+    ],
+    [
+     2.81,
+     2.54
+    ],
+    [
+     2.89,
+     3.45
+    ],
+    [
+     2.96,
+     4.04
+    ],
+    [
+     3.04,
+     4.3
+    ],
+    [
+     3.11,
+     4.24
+    ],
+    [
+     3.19,
+     3.85
+    ],
+    [
+     3.26,
+     3.14
+    ],
+    [
+     3.34,
+     2.1
+    ]
+   ],
+   "vuelve": "la glándula del puesto 7",
+   "ancla": "glandula",
+   "ruta": [
+    [
+     2.74,
+     0.758,
+     0.80248
+    ],
+    [
+     2.81,
+     0.75725,
+     0.7978
+    ],
+    [
+     2.89,
+     0.7565,
+     0.79311
+    ],
+    [
+     2.96,
+     0.75575,
+     0.78843
+    ],
+    [
+     3.04,
+     0.755,
+     0.78374
+    ],
+    [
+     3.11,
+     0.75425,
+     0.77906
+    ],
+    [
+     3.19,
+     0.7535,
+     0.77437
+    ],
+    [
+     3.26,
+     0.75275,
+     0.76969
+    ],
+    [
+     3.34,
+     0.752,
+     0.765
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.752,
+   "v": 0.765,
+   "dy": 2.2,
+   "t0": 3.34,
+   "dur": 0.5,
+   "n": 60,
+   "radio": 0.008,
+   "tam": 0.8,
+   "vida": 1.1,
+   "sube": 2.2,
+   "color": "#ff8a2a",
+   "semilla": 20,
+   "vuelve": "el caldero hierve"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.752,
+   "v": 0.765,
+   "dy": 2.2,
+   "t0": 4.42,
+   "dur": 0.5,
+   "n": 34,
+   "radio": 0.008,
+   "tam": 0.8,
+   "vida": 1.1,
+   "sube": 2.2,
+   "color": "#ff8a2a",
+   "semilla": 21,
+   "vuelve": "el caldero hierve"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.752,
+   "v": 0.765,
+   "dy": 2.2,
+   "t0": 5.3,
+   "dur": 0.5,
+   "n": 50,
+   "radio": 0.008,
+   "tam": 0.8,
+   "vida": 1.1,
+   "sube": 2.2,
+   "color": "#ff8a2a",
+   "semilla": 22,
+   "vuelve": "el caldero hierve"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.752,
+   "v": 0.765,
+   "dy": 2.2,
+   "t0": 8.42,
+   "dur": 0.5,
+   "n": 34,
+   "radio": 0.008,
+   "tam": 0.8,
+   "vida": 1.1,
+   "sube": 2.2,
+   "color": "#ff8a2a",
+   "semilla": 23,
+   "vuelve": "el caldero hierve"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.752,
+   "v": 0.765,
+   "dy": 2.2,
+   "t0": 15.02,
+   "dur": 0.5,
+   "n": 60,
+   "radio": 0.008,
+   "tam": 0.8,
+   "vida": 1.1,
+   "sube": 2.2,
+   "color": "#ff8a2a",
+   "semilla": 24,
+   "vuelve": "el caldero hierve"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_orco_nv1.glb",
+   "u": 0.71734,
+   "v": 0.75872,
+   "alto": 2.25,
+   "mancha": 1.0,
+   "t0": 0.08,
+   "camina": [
+    [
+     0.08,
+     0.60869,
+     0.74422
+    ],
+    [
+     0.73,
+     0.65149,
+     0.74993
+    ],
+    [
+     1.73,
+     0.71734,
+     0.75872
+    ],
+    [
+     18.65,
+     0.71738,
+     0.75873
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     1.73,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.32,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.52,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.7,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 0.0,
+   "ancla": "banda1",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_orco_nv1.glb",
+   "u": 0.70226,
+   "v": 0.7379,
+   "alto": 2.25,
+   "mancha": 1.0,
+   "t0": 1.1,
+   "camina": [
+    [
+     1.1,
+     0.60302,
+     0.69805
+    ],
+    [
+     1.15,
+     0.60775,
+     0.69995
+    ],
+    [
+     2.15,
+     0.70226,
+     0.7379
+    ],
+    [
+     18.65,
+     0.70231,
+     0.73792
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     2.15,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.57,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.559999999999999,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.75,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 0.31,
+   "ancla": "banda2",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_trol_nv1.glb",
+   "u": 0.72435,
+   "v": 0.73733,
+   "alto": 2.3,
+   "mancha": 1.0,
+   "t0": 0.0,
+   "camina": [
+    [
+     0.0,
+     0.62717,
+     0.66566
+    ],
+    [
+     0.85,
+     0.67182,
+     0.69859
+    ],
+    [
+     1.85,
+     0.72435,
+     0.73733
+    ],
+    [
+     18.65,
+     0.72438,
+     0.73736
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     1.85,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.47,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.6,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.799999999999999,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 0.62,
+   "ancla": "banda3",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_trol_nv1.glb",
+   "u": 0.7193,
+   "v": 0.70959,
+   "alto": 2.3,
+   "mancha": 1.0,
+   "t0": 0.67,
+   "camina": [
+    [
+     0.67,
+     0.61988,
+     0.58549
+    ],
+    [
+     1.27,
+     0.65716,
+     0.63203
+    ],
+    [
+     2.27,
+     0.7193,
+     0.70959
+    ],
+    [
+     18.65,
+     0.71933,
+     0.70965
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     2.27,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.370000000000001,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.639999999999999,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.85,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 0.9299999999999999,
+   "ancla": "banda4",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_tauren_nv1.glb",
+   "u": 0.73868,
+   "v": 0.72327,
+   "alto": 2.6,
+   "mancha": 1.0,
+   "t0": 0.0,
+   "camina": [
+    [
+     0.0,
+     0.68884,
+     0.60816
+    ],
+    [
+     0.97,
+     0.71338,
+     0.66484
+    ],
+    [
+     1.97,
+     0.73868,
+     0.72327
+    ],
+    [
+     18.65,
+     0.7387,
+     0.72331
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     1.97,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.620000000000001,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "EmoteRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.68,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.899999999999999,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 1.24,
+   "ancla": "banda5",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_tauren_nv1.glb",
+   "u": 0.74499,
+   "v": 0.69596,
+   "alto": 2.6,
+   "mancha": 1.0,
+   "t0": 0.94,
+   "camina": [
+    [
+     0.94,
+     0.72569,
+     0.55582
+    ],
+    [
+     1.39,
+     0.73168,
+     0.59931
+    ],
+    [
+     2.39,
+     0.74499,
+     0.69596
+    ],
+    [
+     18.65,
+     0.745,
+     0.69603
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     2.3899999999999997,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.52,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "EmoteRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.52,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.95,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 1.55,
+   "ancla": "banda6",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_orco_nv1.glb",
+   "u": 0.75654,
+   "v": 0.72025,
+   "alto": 2.25,
+   "mancha": 1.0,
+   "t0": 0.0,
+   "camina": [
+    [
+     0.0,
+     0.77458,
+     0.58933
+    ],
+    [
+     1.09,
+     0.76517,
+     0.65761
+    ],
+    [
+     2.09,
+     0.75654,
+     0.72025
+    ],
+    [
+     18.65,
+     0.75654,
+     0.7203
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     2.09,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.42,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.559999999999999,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.7,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 1.8599999999999999,
+   "ancla": "banda7",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_orco_nv1.glb",
+   "u": 0.77255,
+   "v": 0.70061,
+   "alto": 2.25,
+   "mancha": 1.0,
+   "t0": 0.19,
+   "camina": [
+    [
+     0.19,
+     0.835,
+     0.55639
+    ],
+    [
+     0.79,
+     0.81158,
+     0.61047
+    ],
+    [
+     1.79,
+     0.77255,
+     0.70061
+    ],
+    [
+     18.65,
+     0.77253,
+     0.70068
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     1.79,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.32,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.6,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.75,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 2.17,
+   "ancla": "banda8",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_trol_nv1.glb",
+   "u": 0.7732,
+   "v": 0.72909,
+   "alto": 2.3,
+   "mancha": 1.0,
+   "t0": 0.0,
+   "camina": [
+    [
+     0.0,
+     0.8622,
+     0.61797
+    ],
+    [
+     1.21,
+     0.81347,
+     0.67881
+    ],
+    [
+     2.21,
+     0.7732,
+     0.72909
+    ],
+    [
+     18.65,
+     0.77318,
+     0.72912
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     2.21,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.57,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.639999999999999,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.799999999999999,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 2.48,
+   "ancla": "banda9",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_trol_nv1.glb",
+   "u": 0.79466,
+   "v": 0.72231,
+   "alto": 2.3,
+   "mancha": 1.0,
+   "t0": 0.91,
+   "camina": [
+    [
+     0.91,
+     0.87571,
+     0.66254
+    ],
+    [
+     1.91,
+     0.79466,
+     0.72231
+    ],
+    [
+     18.65,
+     0.79462,
+     0.72235
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     1.91,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.47,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "BattleRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.68,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.85,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 2.79,
+   "ancla": "banda10",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_tauren_nv1.glb",
+   "u": 0.78424,
+   "v": 0.74743,
+   "alto": 2.6,
+   "mancha": 1.0,
+   "t0": 1.33,
+   "camina": [
+    [
+     1.33,
+     0.84549,
+     0.72284
+    ],
+    [
+     2.33,
+     0.78424,
+     0.74743
+    ],
+    [
+     18.65,
+     0.78421,
+     0.74745
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     2.33,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.370000000000001,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "EmoteRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.52,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.899999999999999,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 3.1,
+   "ancla": "banda11",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_tauren_nv1.glb",
+   "u": 0.80547,
+   "v": 0.75531,
+   "alto": 2.6,
+   "mancha": 1.0,
+   "t0": 1.03,
+   "camina": [
+    [
+     1.03,
+     0.90708,
+     0.74174
+    ],
+    [
+     2.03,
+     0.80547,
+     0.75531
+    ],
+    [
+     18.65,
+     0.80542,
+     0.75532
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.15
+    ],
+    [
+     2.0300000000000002,
+     "EmoteTalk"
+    ],
+    [
+     3.34,
+     "EmoteLaugh"
+    ],
+    [
+     5.1,
+     "Stand"
+    ],
+    [
+     5.8999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     7.2,
+     "EmoteTalk"
+    ],
+    [
+     8.620000000000001,
+     "EmoteEat"
+    ],
+    [
+     10.06,
+     "EmoteRoar"
+    ],
+    [
+     11.22,
+     "Stand"
+    ],
+    [
+     13.379999999999999,
+     "EmoteTalkQuestion"
+    ],
+    [
+     14.559999999999999,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     15.95,
+     "EmoteCheer"
+    ]
+   ],
+   "fase": 3.41,
+   "ancla": "banda12",
+   "vuelve": "la banda entera"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_orco_nv1.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 2.4,
+   "mancha": 1.0,
+   "ancla": "catador",
+   "t0": 3.74,
+   "t1": 8.2,
+   "vuelve": "el que prueba primero",
+   "camina": [
+    [
+     3.74,
+     0.827,
+     0.83996
+    ],
+    [
+     4.92,
+     0.771,
+     0.79349
+    ],
+    [
+     5.5,
+     0.7708,
+     0.79319
+    ],
+    [
+     5.65,
+     0.772,
+     0.79379
+    ],
+    [
+     6.92,
+     0.7722,
+     0.79386
+    ],
+    [
+     8.2,
+     0.832,
+     0.83696
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.2
+    ],
+    [
+     4.92,
+     "EmoteEat"
+    ],
+    [
+     5.55,
+     "BattleRoar",
+     0.7,
+     false
+    ],
+    [
+     6.92,
+     "Run",
+     1.3
+    ]
+   ]
+  },
+  {
+   "tipo": "chorro",
+   "de": [
+    0.7765,
+    0.79499
+   ],
+   "a": [
+    0.818,
+    0.81298
+   ],
+   "t0": 5.65,
+   "dur": 1.05,
+   "boca": "bone_Jaw",
+   "adel": 0.12,
+   "dy": 1.95,
+   "ancho": 28,
+   "barrido": 9,
+   "tam": 1.25,
+   "n": 130,
+   "luz": 18,
+   "vuelve": "el aliento del que lo comió"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_cria_carmesi.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 1.0,
+   "mancha": 0.8,
+   "ancla": "cria",
+   "t0": 11.22,
+   "vuelve": "la que paga la cena",
+   "camina": [
+    [
+     11.22,
+     0.816,
+     0.86395
+    ],
+    [
+     13.18,
+     0.761,
+     0.81448
+    ],
+    [
+     13.48,
+     0.7605,
+     0.80848
+    ],
+    [
+     18.65,
+     0.76049,
+     0.80818
+    ]
+   ],
+   "dy": [
+    [
+     11.22,
+     3.2
+    ],
+    [
+     13.18,
+     0.5
+    ],
+    [
+     14.42,
+     0.4
+    ],
+    [
+     14.72,
+     0.15
+    ],
+    [
+     15.22,
+     0.45
+    ],
+    [
+     17.65,
+     0.3
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run"
+    ],
+    [
+     13.18,
+     "Stand"
+    ],
+    [
+     14.52,
+     "CombatCritical",
+     1,
+     false
+    ],
+    [
+     15.12,
+     "ReadySpellOmni"
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.761,
+   "v": 0.80998,
+   "t0": 13.18,
+   "n": 18,
+   "radio": 0.006,
+   "tam": 0.7,
+   "color": "#c8a878"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.7605,
+   "v": 0.79798,
+   "t0": 14.72,
+   "n": 26,
+   "radio": 0.004,
+   "tam": 0.5,
+   "vida": 0.9,
+   "sube": 2.6,
+   "color": "#ffd24a",
+   "semilla": 40,
+   "vuelve": "se le va el oro"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.7605,
+   "v": 0.79798,
+   "t0": 15.02,
+   "n": 26,
+   "radio": 0.004,
+   "tam": 0.5,
+   "vida": 0.9,
+   "sube": 2.6,
+   "color": "#ffd24a",
+   "semilla": 41,
+   "vuelve": "se le va el oro"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.7605,
+   "v": 0.79798,
+   "t0": 16.32,
+   "n": 26,
+   "radio": 0.004,
+   "tam": 0.5,
+   "vida": 0.9,
+   "sube": 2.6,
+   "color": "#ffd24a",
+   "semilla": 42,
+   "vuelve": "se le va el oro"
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": [
+    [
+     0,
+     0.3
+    ],
+    [
+     17.65,
+     0.4
+    ]
+   ],
+   "sol": [
+    [
+     0,
+     [
+      26,
+      18,
+      18
+     ]
+    ],
+    [
+     17.65,
+     [
+      20,
+      -16,
+      16
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.3
+    ],
+    "fuerza": 0.07,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": 0.008,
+    "base": 0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#a8754e",
+    "rayo": "#ffd998",
+    "rayos": [
+     [
+      0,
+      0.2
+     ],
+     [
+      17.65,
+      0.4
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 0.96,
+    "contraste": 1.06,
+    "sat": 1.03,
+    "vineta": 0.34,
+    "grano": 0.01,
+    "sombras": "#dce6f4",
+    "luces": "#ffc98a"
+   }
+  }
+ ]
+}

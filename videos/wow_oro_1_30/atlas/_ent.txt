@@ -1,0 +1,81 @@
+G1
+   entradas: caballo t1 10.39→11.74 camino · cosa4 t1 16.13 fundido · cosa6 t1 16.13 fundido · cosa9 t1 16.13 fundido
+G1 24 capas 18.62 s · en el video [18.39, 37.01] [[0.45, 'cae el tauren (golpe de metal)'], [1.4, 'cae el enano'], [1.95, 'el plato toca Kalimdor (golpe grave)'], [5.8, 'el caballo salta y se va (relincho + galope)'], [8.59, 'se dibuja la ruta'], [11.81, 'cae la cosa 1 (golpe en el plato)'], [12.15, 'cae la cosa 2 (golpe en el plato)'], [12.44, 'cae la cosa 3 (golpe en el plato)'], [12.72, 'cae la cosa 4 (golpe en el plato)'], [12.99, 'cae la cosa 5 (golpe en el plato)'], [13.25, 'cae la cosa 6 (golpe en el plato)'], [13.51, 'cae la cosa 7 (golpe en el plato)'], [13.76, 'cae la cosa 8 (golpe en el plato)'], [14.01, 'cae la cosa 9 (golpe en el plato)'], [14.26, 'cae la cosa 10 (golpe en el plato)'], [14.5, 'cae la cosa 11 (golpe en el plato)'], [14.74, 'cae la cosa 12 (golpe en el plato)'], [14.98, 'cae la cosa 13 (golpe en el plato)'], [15.22, 'cae la cosa 14 (golpe en el plato)'], [15.45, 'cae la cosa 15 (golpe en el plato)']]
+P15A
+   quito 2 de 10 en la capa 24: tauren, zancudo6
+   quito 1 de 4 en la capa 25: PANTALLA
+   entradas: zancudo1 t0 0.48→0.23 camino · zancudo2 t0 1.01→0.0 camino · zancudo3 t0 1.55→1.45 camino · zancudo4 t0 2.08 fundido · zancudo6 t0 3.15→1.7 camino (rumbo -80°) · zancudo8 t0 4.22→3.87 camino (rumbo -50°)
+P15A 27 capas 19.94 s · en el video [52.66, 72.6] [[0.58, 'llegan los zancudos (pasos)'], [5.54, 'ocho picotazos al aire, en ola (golpe seco)'], [9.61, 'graznan en ola, uno por uno (8)'], [12.55, 'se sientan al pasar él'], [15.01, 'arranca la hierba'], [16.169999999999998, 'pico en el cobre'], [18.55, 'brota todo Mulgore']]
+P15B
+P15B 28 capas 18.94 s · en el video [79.76, 98.7] [[1.66, 'se abre el liquen 1'], [2.08, 'liquen 2'], [1.66, 'liquen 3 (el más grande)'], [3.32, 'llueven las 299 hierbas'], [5.24, 'el prado se hunde'], [7.28, 'caen las últimas hierbas y el prado cede otra vez'], [10.17, 'el liquen suelta esporas (brillo)'], [16.7, 'la raíz sale de la tierra'], [17.2, 'se abre el liquen entre las raíces'], [17.37, 'brotan las siguientes hierbas']]
+P15C
+   quito 1 de 8 en la capa 12: PANTALLA, nuevo2
+   entradas: nuevo1 t0 2.44→0.39 camino (rumbo +0°) · nuevo1 t1 16.3 fundido · nuevo2 t0 5.48→4.03 camino · nuevo2 t1 16.3 fundido
+P15C 15 capas 19.19 s · en el video [107.19, 126.38] [[0, 'pasa un día entero (grillos → día)'], [2.21, 'cae UNA moneda'], [9.36, 'se levanta el muro de barras'], [12.34, 'sale el crisol'], [15.1, 'las menas saltan al crisol'], [15.85, 'corre el metal'], [17.18, 'se llenan las letras']]
+P13A
+   quito 1 de 12 en la capa 29: PANTALLA
+P13A 36 capas 19.95 s · en el video [257.69, 277.64] [[4.03, 'papel que se rasga ×2 (SFX)'], [6.91, 'EMBARCADERO DE JEROD'], [9.59, 'papel que se rasga ×2 (SFX)'], [13.09, 'vuelven a salir (ancla veta1)'], [15.18, 'DOS PUNTOS (anclas veta1 y veta3)'], [17.16, 'pasos a la carrera']]
+P14A
+   quito 6 de 8 en la capa 96: PANTALLA, cabeza, caido1
+   quito 2 de 3 en la capa 97: PANTALLA
+   entradas: cabeza t1 5.85 fundido · cabeza t0 6.15→5.8 camino · cabeza t1 11.55→11.7 camino · None t1 11.85→12.05 camino · None t1 6.0 fundido · None t0 6.29→6.14 camino · None t1 12.0→12.15 camino · None t0 0.15→0.0 camino · None t1 6.0→6.2 camino · None t0 6.59→6.44 camino · None t1 12.3→12.45 camino · None t0 13.35→13.05 camino · None t1 14.25 fundido · None t0 0.3→0.0 camino · None t1 6.0→6.15 camino · None t0 6.75→6.6 camino · None t1 12.3→12.5 camino · None t0 0.45→0.0 camino · None t1 6.15→6.25 camino · None t0 7.04→6.89 camino · None t1 12.6 fundido · None t0 13.35→13.0 camino · None t1 14.7 fundido · None t0 0.6→0.0 camino · None t1 6.0→6.15 camino · None t0 7.19→7.04 camino · None t1 14.85 fundido · None t0 0.75→0.0 camino · None t1 6.15→6.4 camino · None t0 7.34→7.19 camino · None t1 15.0 fundido · None t0 0.9→0.0 camino · None t1 6.0→6.2 camino · None t0 7.5→7.35 camino · None t1 15.3 fundido · None t0 1.05→0.0 camino · None t1 6.15→6.35 camino · None t0 7.64→7.49 camino · None t1 15.45 fundido · None t0 1.2→0.0 camino · None t1 6.3→6.4 camino · None t0 7.94→7.79 camino · None t1 15.6 fundido · None t0 1.35→0.15 camino · None t1 6.45→6.55 camino · None t0 8.09→7.99 camino · None t1 15.9 fundido · None t0 1.5→0.0 camino · None t1 6.45→6.55 camino · None t0 8.24→8.09 camino · None t1 16.05 fundido · None t0 2.7→2.35 camino (rumbo -10°) · None t1 6.6→6.85 camino · None t0 8.54→8.39 camino · None t1 16.2 fundido · None t0 2.7→2.5 camino · None t1 6.75→6.9 camino · None t0 8.69→8.54 camino · None t1 16.5 fundido · None t0 3.0→2.75 camino · None t1 7.05→7.2 camino · None t0 3.0→2.9 camino · None t1 7.05→7.2 camino · None t0 3.3→3.05 camino · None t1 7.35→7.55 camino · None t0 3.45→3.25 camino · None t1 7.35→7.55 camino · None t0 3.6→3.5 camino · None t1 7.65→7.9 camino · None t0 5.25→4.9 camino (rumbo +10°) · None t1 7.65→7.85 camino · None t0 3.9→3.8 camino · None t1 7.95→8.2 camino · None t0 5.4→5.1 camino · None t1 8.1→8.25 camino · None t0 5.4→3.45 camino (rumbo -50°) · None t1 8.55→8.95 camino · None t0 5.7→5.45 camino · None t1 8.4→8.6 camino · None t0 5.55→5.25 camino (rumbo +30°) · None t1 10.05→10.3 camino · None t0 5.7→5.5 camino · None t1 9.3→9.65 camino · None t0 4.65→4.5 camino · None t1 10.5→10.6 camino · None t0 5.85→5.6 camino · None t1 9.9→10.1 camino · None t0 5.7→4.5 camino · None t1 10.5→10.7 camino · None t0 5.85→5.4 camino · None t1 10.35→10.5 camino · None t0 4.95→4.85 camino · None t1 10.8 fundido · None t0 5.85→5.6 camino · None t1 10.5→10.6 camino · None t0 5.1→5.0 camino · None t1 10.8→10.9 camino · None t0 5.85→5.0 camino · None t1 10.8→10.9 camino · None t0 5.55→5.15 camino · None t1 10.95→11.15 camino · None t0 5.85→5.6 camino · None t1 10.95→11.05 camino · None t0 5.85→5.45 camino · None t1 11.1→11.3 camino · None t0 6.0→5.65 camino · None t1 11.25→11.4 camino · None t0 6.0→5.7 camino · None t1 11.55→11.7 camino · mago t0 9.8→9.45 camino · caido1 t0 10.6→9.2 camino (rumbo +80°) · caido1 t1 12.8 fundido · caido2 t0 11.11→9.51 camino (rumbo +70°) · caido2 t1 13.46 fundido
+P14A 99 capas 19.83 s · en el video [152.16, 171.99] [[0.6, 'la manada sale en estampida (pezuñas, sigue hasta el s 14)'], [5.14, 'la cabeza llega a Cerrotajo'], [6.06, 'gruñidos de jabalí muy cerca'], [11.25, 'hechizo de escarcha y cae uno'], [11.91, 'segundo hechizo y cae otro'], [13.14, 'brotan 42 trozos, de sur a norte (golpecitos seguidos)'], [17.15, 'carril 2 de carne'], [17.65, 'carril 3'], [18.15, 'carril 4 (= 168)']]
+P14B
+   entradas: jabali t0 5.16→5.06 camino
+P14B 34 capas 13.63 s · en el video [192.84, 206.47] [[0.1, 'cae la carne (golpes blandos)'], [2.96, 'cae la moneda de plata y dos de cobre'], [5.51, 'cae la primera de oro'], [5.97, 'cae la segunda'], [7.18, 'el jabalí le da un bocado (crujido de metal)'], [8.29, 'se ve la fila (murmullo + olla)'], [10.43, 'se cierra el círculo']]
+P14C
+P14C 13 capas 6.82 s · en el video [209.57, 216.39] [[0.82, 'hechizo de escarcha'], [1.73, 'embestida (gruñido + golpe)'], [3.0, 'segundo hechizo, el que lo tumba'], [3.75, 'cae el jabalí'], [4.84, 'sonido de subir de nivel, cortado a la mitad']]
+P13B
+   quito 2 de 9 en la capa 17: PANTALLA, mago
+   entradas: muerde1 t0 6.5→6.15 camino · sentado1 t0 7.67 fundido · sentado2 t0 7.67 fundido
+P13B 20 capas 11.07 s · en el video [289.55, 300.62] [[1.73, 'hechizo de fuego y cae un lobo'], [2.98, 'cae la carne'], [3.74, 'cae UNA moneda'], [5.85, 'caen DOS junto al minero'], [7.92, 'dos lobos muerden (gruñido, tela rota)'], [9.38, 'pico contra la piedra, tranquilo']]
+P13C
+P13C 24 capas 9.34 s · en el video [300.62, 309.96] [[3.1, 'cae el doble de hierbas y la carreta rechina'], [4.1, 'otra vez el doble'], [5.24, 'junto a cada planta brota su copia'], [6.56, 'la carreta tiembla (madera que cruje)'], [7.92, 'se parte la carreta']]
+P12A
+P12A 24 capas 16.75 s · en el video [339.16, 355.91] [[5.02, 'revienta el primer montón: era un conejo'], [5.68, 'revientan cinco más, uno tras otro'], [6.88, 'el conejo cae en el cajón'], [9.03, '20 platas se apilan (tintineo)'], [12.51, 'la torre de más de 60 crece con el conejo encima'], [15.56, 'termina la torre']]
+P12B
+   entradas: payson t1 8.63 fundido
+P12B 30 capas 12.83 s · en el video [365.19, 378.02] [[0.1, 'algo camina bajo el papel (papel que cruje)'], [3.82, 'se rasga y sale el gato (maullido)'], [7.22, 'se desborda la plaga (patitas)'], [10.74, 'se asoman los perritos (chillidos cortos)']]
+P12C
+   quito 39 de 60 en la capa 13: PANTALLA, novato, tigre
+   quito 7 de 12 en la capa 14: PANTALLA
+   entradas: tigre t0 11.98→11.38 camino
+P12C 18 capas 13.37 s · en el video [384.44, 397.81] [[0.48, 'la jaula pasa al goblin'], [1.43, 'y del goblin a la Horda'], [4.8, 'caen 20 monedas'], [7.69, 'tres se van con el goblin (tintineo, risita)'], [11.2, 'se abren los primeros ojos (silencio de selva)'], [11.98, 'sale el tigre (rugido)']]
+P11A
+   quito 1 de 5 en la capa 27: viajero1, viajero2, viajero3
+   entradas: coyote t1 2.0→2.2 camino · caido2 t0 5.6→5.25 camino · None t1 2.2→2.6 camino · None t0 0.2→0.0 camino · None t1 2.2→2.45 camino · None t0 0.6→0.0 camino · None t1 5.0 fundido · viajero1 t0 4.14→3.44 camino · viajero1 t1 7.74→8.14 camino · viajero2 t0 3.57→2.82 camino · viajero2 t1 7.17→7.42 camino · viajero3 t0 3.24→2.44 camino · viajero3 t1 6.84→7.14 camino · None t0 4.55→4.0 camino · None t1 8.35→8.6 camino · None t0 5.87→5.52 camino · None t1 9.47→9.77 camino
+P11A 32 capas 10.77 s · en el video [431.72, 442.49] [[0.1, 'trigo que se abre (siseo), siete surcos'], [5.58, 'salta un coyote del trigo y cae de un golpe'], [5.8, 'salta un coyote del trigo y cae de un golpe'], [6.26, 'salta un coyote del trigo y cae de un golpe'], [7.7, 'pasos de largo sobre la carne']]
+P11B
+   entradas: lider t0 1.61→0.0 camino · chico1 t0 5.49→4.89 camino · chico2 t0 5.99→5.64 camino
+P11B 29 capas 13.72 s · en el video [456.91, 470.63] [[2.69, 'aullido largo; el trigo se dobla'], [3.41, 'contesta el primero'], [3.81, 'contesta el segundo'], [3.78, 'hechizo al líder'], [4.38, 'caen cinco piezas de carne'], [6.47, 'hechizo, cae el segundo'], [7.44, 'hechizo, cae el tercero'], [9.86, 'cuchillo y cuero (rasgado)'], [10.86, 'los cueros caen en su pila']]
+P11D
+   tapa: mesa delante de cocinero 8.2 s (0.0-8.1)
+P11D 19 capas 8.25 s · en el video [473.74, 481.99] [[0.29, 'la carne vuela a la olla'], [1.16, 'chapuzón y campanada de habilidad'], [5.01, 'una pieza en la mesa'], [5.58, 'otra pieza'], [6.45, 'cae el montón de veinte (golpes blandos seguidos)'], [7.25, 'el cocinero se asoma a brincos']]
+P10A
+   quito 5 de 8 en la capa 12: PANTALLA
+   quito 3 de 3 en la capa 8: PANTALLA
+   quito 2 de 3 en la capa 10: PANTALLA
+   quito 3 de 3 en la capa 9: PANTALLA, monstruo1
+   entradas: kodo t1 4.8 fundido
+P10A 30 capas 19.74 s · en el video [524.13, 543.88] [[2.7, 'aparecen tres gotas colgadas'], [4.45, 'cae la primera: Las Charcas'], [6.99, 'cae la segunda: Aguaverde'], [8.75, 'cae la tercera: Estancado'], [12.1, 'el pez salta del agua'], [12.89, 'chapuzón'], [13.76, 'la mancha baja de las cuevas (zumbido grave)'], [16.22, 'salen los monstruos (gruñidos)']]
+P10C
+   quito 4 de 4 en la capa 3: PANTALLA, raptor2
+   entradas: raptor2 t0 4.78→3.38 camino · raptor3 t0 4.78→3.33 camino
+P10C 13 capas 7.6 s · en el video [599.96, 607.56] [[0.1, 'agua quieta, corcho'], [2.06, 'una ramita que cruje'], [3.62, 'respiración de raptor'], [6.3, 'rugido'], [6.65, 'el tauren sale corriendo']]
+P9A
+   entradas: enemigo1 t1 4.2 fundido · enemigo2 t1 4.2 fundido · enemigo3 t1 2.55 fundido · enemigo4 t1 2.55 fundido · tu t0 11.97→11.87 camino
+P9A 29 capas 17.24 s · en el video [619.9, 637.14] [[0.05, 'cae el primer enemigo'], [0.56, 'cae el segundo'], [0.91, 'cae el tercero'], [1.61, 'cae el cuarto'], [2.2, 'el sobre grande pega en el papel'], [2.9, 'crac del lacre'], [3.38, 'papel que se desdobla'], [6.19, 'aparece el cliente'], [11.24, 'ronquido del artesano'], [13.22, 'martillazo'], [14.07, 'martillazo'], [13.96, 'campanilla de la subasta'], [16.33, 'la espada encaja en el hueco']]
+P9B
+P9B 34 capas 19.67 s · en el video [670.99, 690.66] [[0.12, 'aparece un «!»'], [0.47, 'aparece el otro «!»'], [2.9, 'la hoja se enrolla'], [4.15, 'saluda el orco'], [6.58, 'la otra hoja se enrolla'], [8.96, 'se clava el poste'], [12.66, 'cae la primera caja'], [13.08, 'cae la segunda'], [13.5, 'cae la tercera'], [14.91, 'primera libranza'], [15.21, 'segunda'], [15.51, 'tercera'], [17.24, 'cae el sobre']]
+P8A
+   entradas: mago t0 3.66→1.61 camino (rumbo +80°)
+P8A 39 capas 19.51 s · en el video [717.57, 737.08] [[0, 'viento de remolino'], [2.3, 'madera que se arranca'], [3.16, 'se va el espantapájaros'], [6.33, 'brinco del mago'], [7.67, 'segundo brinco'], [9.92, 'proyectil de escarcha'], [10.32, 'el remolino revienta'], [10.82, 'cae todo lo que traía'], [13.3, 'suelta 1 de 4'], [13.66, 'suelta 2 de 4'], [14.02, 'suelta 3 de 4'], [14.38, 'suelta 4 de 4'], [18.35, 'se borra uno'], [18.7, 'se borra otro']]
+P8B
+   entradas: mago t0 3.02→1.12 camino (rumbo +60°) · mago t1 10.2 fundido
+P8B 29 capas 19.11 s · en el video [765.27, 784.38] [[0, 'viento'], [4.22, 'nace un remolino al sur'], [4.64, 'otro'], [5.3, 'otro'], [5.47, 'revienta un remolino'], [5.89, 'revienta un remolino'], [6.31, 'revienta un remolino'], [6.73, 'revienta un remolino'], [7.15, 'revienta un remolino'], [8.45, 'carrera'], [11.36, 'galope y aullido de lobo'], [17.74, 'choque de los tres'], [18.14, 'el remolino se va']]
+P7A
+P7A 17 capas 17.38 s · en el video [817.09, 834.47] [[0.5, 'la tierra respira'], [0.98, 'segundo lomo'], [5.91, 'chillido de cría'], [6.99, 'chillido de cría'], [8.17, 'chillido de cría'], [9.12, 'aliento de fuego'], [10.75, 'muere la cría'], [11.2, 'cae la glándula'], [11.94, 'se prende'], [14.7, 'la glándula se eleva']]
+P7B
+   tapa: caldero delante de banda7 3.0 s (12.6-15.5)
+   entradas: banda1 t0 0.73→0.08 camino · banda2 t0 1.15→1.1 camino · banda3 t0 0.85→0.0 camino · banda4 t0 1.27→0.67 camino · banda5 t0 0.97→0.0 camino · banda6 t0 1.39→0.94 camino · banda7 t0 1.09→0.0 camino · banda8 t0 0.79→0.19 camino · banda9 t0 1.21→0.0 camino
+P7B 29 capas 17.65 s · en el video [842.96, 860.61] [[0.73, 'carrera de la banda'], [3.34, 'la glándula cae y hierve'], [5.6, 'aliento de fuego'], [8.42, 'todos comen'], [10.06, 'grito de batalla'], [13.18, 'aterriza la cría'], [14.52, 'todos la señalan'], [14.72, 'monedas'], [15.7, 'festejo']]

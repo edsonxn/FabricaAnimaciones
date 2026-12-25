@@ -3,6 +3,22 @@
 > **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Último (oro_60, 9-dic) con CTR 7,7 % y 36 % visto pero ~2,7× menos impresiones que «oro 30-50»: 3.er video de oro en 10 días + salió el día de las bandas. → PAUSA DE ORO ~2 semanas; volver a guías que se BUSCAN (ruta 1-60 = 42 mil, motor de búsqueda); no estrenar el día de un parche/evento grande. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
 
 
+## POR QUÉ BAJA — 24-dic-2026 (`canales/analisis/cronicas_warcraft/2026-12-24.md`)
+- Impresiones −56 % desde el pico (17-23 nov → 15-21 dic) con CTR igual (7,1 → 7,4) y retención sana: es tema buscado + ritmo, no empaque.
+- Lo buscado gana: RUTA y ORO traen 2-6 mil vistas de búsqueda en 6 días; TRUCOS, RAROS y BANDAS, 200-400. Las búsquedas de oro aguantan mientras «wow forever» cae.
+- Los de ≥ 25 min pagan 24-35 MXN por mil; los de ≤ 22 min, 11-22. Siguiente propuesto: ORO del 1 al 30, ≥ 25 min, tras la pausa de oro (~26-dic).
+
+## FÓRMULA VIGENTE — 24-dic-2026: «15 FARMEOS de ORO del 1 al 30 en WoW Forever» (`wow_oro_1_30`, hueco mar 29-dic 09:00)
+> Fuentes: `yt metricas` 90 d e `ideas --actualizar` de hoy; 17 búsquedas yt-dlp (219 videos) y fechas de 38. **Sin dato:** volumen real de búsqueda de «oro nivel bajo».
+- **Lo nuestro:** los tres de oro son 1.º, 3.º y 5.º en búsqueda: 30 trucos 44 036 · FARMEOS 30-50 39 205 · ORO 60 19 843 (RUTA 46 005). En 90 d, «farmear oro wow forever» 570,
+  «farmeo de oro wow forever» 383 y «oro wow forever» 285: son las búsquedas útiles más grandes tras «wow forever». El tramo 1-30 es el único sin cubrir.
+- **Fuera, el tramo bajo se busca:** Pathalerix «7 reglas… del 1 al 30» 183 mil · Frostadamus «50 Gold at Lvl 20» 236 mil · Mez «Crazy GOLD at Level 10» 196 mil (16-nov) ·
+  Ceedsy «10 gold in your first day» 260 mil · Studen Albatroz «lvl 20-30» 83 mil · Boophie «Farms That Still Work (After the Nerfs)» 15 mil en 1 día (23-dic: el ángulo «lo que SIGUE vivo» está caliente).
+- **En español hay hueco:** Kadrath habla de subasta (224 mil) y Jabo de consejos (72 mil, 31-oct); del 1 al 30 con lugares y cifras solo hallé AlterTime (8 min, 16-oct, antes del lanzamiento), Dango (beta) y Dantaes.
+- **Cruce:** misma serie que ya ganó («15 FARMEOS de ORO del…»), tramo nuevo, ≥ 25 min; lugares con cifra MEDIDA y comprobados tras los recortes de Blizzard. La serie se completa: 1-30 → 30-50 → 60.
+- **Gancho:** gameplay + cifra; Atlas a los 20-30 s; ~30 % de Atlas (Edson, 24-dic), cargado al inicio. Sin bloque de reglas; comentarios dentro del puesto; una cifra por frase y la tabla en pantalla.
+- **Evitar:** métodos ya contados (30 trucos, 30-50, 60), titulares sin medir, reaparición acelerada ya recortada, y repetir oro antes de ~12-ene.
+
 ## LECCIONES DE RETENCIÓN (análisis semanal) — 16-dic-2026 (`canales/analisis/cronicas_warcraft/2026-12-16.md`, n = 5)
 - Overgear se ADELANTA (peor minuto y, desde el código, el mejor): costo neto 2-4 pp; si vuelve una campaña, entrada ≤ 40 s.
 - Gancho: Atlas como PRIMERA imagen = peor arranque (oro_60 0,70 a 30 s); primero gameplay + promesa con cifra, Atlas a los 20-30 s.

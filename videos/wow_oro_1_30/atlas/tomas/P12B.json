@@ -1,0 +1,1938 @@
+{
+ "estrella": "«Donni Anthania vende gatos» → un bulto camina debajo del papel del mapa y al rasgarlo resulta ser un gato; en Entrañas se desbordan las cucarachas y en Cima del Trueno los perritos se asoman por turnos → principio 6",
+ "_nota": "P12B · n.º 12 Mascotas · frase p12_4",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 12.83,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro2.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 7
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 1.15,
+  "solTinte": 0.06
+ },
+ "mide_dy": true,
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.737,
+   "v": 0.642,
+   "dist": 11.5,
+   "incl": 38,
+   "giro": 10,
+   "sobre": 0.5
+  },
+  {
+   "t": 1.64,
+   "u": 0.729,
+   "v": 0.6405,
+   "dist": 8.8,
+   "incl": 31,
+   "giro": 4,
+   "sobre": 0.7
+  },
+  {
+   "t": 3.72,
+   "u": 0.736,
+   "v": 0.6405,
+   "dist": 7.8,
+   "incl": 30,
+   "giro": -4,
+   "sobre": 0.7
+  },
+  {
+   "t": 4.86,
+   "u": 0.738,
+   "v": 0.639,
+   "dist": 8.4,
+   "incl": 31,
+   "giro": -8,
+   "sobre": 0.6
+  },
+  {
+   "t": 5.58,
+   "u": 0.711,
+   "v": 0.259,
+   "dist": 8.0,
+   "incl": 26,
+   "giro": -20,
+   "sobre": 0.8
+  },
+  {
+   "t": 7.62,
+   "u": 0.716,
+   "v": 0.2635,
+   "dist": 7.8,
+   "incl": 28,
+   "giro": -14,
+   "sobre": 0.5
+  },
+  {
+   "t": 8.23,
+   "u": 0.716,
+   "v": 0.265,
+   "dist": 9.8,
+   "incl": 38,
+   "giro": -2,
+   "sobre": 0.4
+  },
+  {
+   "t": 9.03,
+   "u": 0.46,
+   "v": 0.4,
+   "dist": 30,
+   "incl": 50,
+   "giro": 6
+  },
+  {
+   "t": 9.88,
+   "u": 0.209,
+   "v": 0.533,
+   "dist": 9.0,
+   "incl": 32,
+   "giro": 10,
+   "sobre": 0.8
+  },
+  {
+   "t": 11.44,
+   "u": 0.2145,
+   "v": 0.53375,
+   "dist": 7.4,
+   "incl": 31,
+   "giro": 4,
+   "sobre": 0.6
+  },
+  {
+   "t": 12.83,
+   "u": 0.215,
+   "v": 0.5345,
+   "dist": 7.0,
+   "incl": 32,
+   "giro": -6,
+   "sobre": 0.55
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "relieve": 0,
+   "quema": 0.7,
+   "sat": 1.0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_donni.glb",
+   "u": 0.728,
+   "v": 0.62251,
+   "alto": 1.8,
+   "giro": -75,
+   "mancha": 1.0,
+   "t1": 5.21,
+   "ancla": "donni",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ],
+    [
+     1.44,
+     "EmoteTalkQuestion"
+    ],
+    [
+     1.64,
+     "EmoteBow",
+     1,
+     false
+    ],
+    [
+     3.7199999999999998,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     4.92,
+     "EmoteLaugh",
+     1,
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "bulto",
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "radio": 1.35,
+   "alto": [
+    [
+     0,
+     0.62
+    ],
+    [
+     3.67,
+     0.62
+    ],
+    [
+     3.8699999999999997,
+     0
+    ]
+   ],
+   "ruta": [
+    [
+     -1.0,
+     0.763,
+     0.59702
+    ],
+    [
+     0.3,
+     0.75,
+     0.6345
+    ],
+    [
+     0.92,
+     0.736,
+     0.65324
+    ],
+    [
+     1.64,
+     0.717,
+     0.65099
+    ],
+    [
+     2.19,
+     0.71,
+     0.6345
+    ],
+    [
+     2.09,
+     0.723,
+     0.64799
+    ],
+    [
+     3.67,
+     0.7425,
+     0.64574
+    ]
+   ]
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.7425,
+   "v": 0.64574,
+   "radio": 0.62,
+   "picos": 7,
+   "semilla": 4,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud.png",
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     3.42,
+     0
+    ],
+    [
+     3.77,
+     0.8
+    ],
+    [
+     3.92,
+     0
+    ]
+   ],
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     3.76,
+     0
+    ],
+    [
+     4.12,
+     1
+    ],
+    [
+     12.83,
+     1
+    ]
+   ],
+   "t0": 3.32,
+   "vuelve": "el papel del mapa se rompe como en Elwynn",
+   "ancla": "hoyogato",
+   "t1": 5.21
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_gato_naranja.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.78,
+   "mancha": 0.9,
+   "t0": 4.12,
+   "t1": 5.21,
+   "ancla": "gato1",
+   "vuelve": "los gatos de Donni",
+   "camina": [
+    [
+     4.12,
+     0.7425,
+     0.64574
+    ],
+    [
+     4.67,
+     0.7505,
+     0.65024
+    ],
+    [
+     13.67,
+     0.7506,
+     0.65069
+    ]
+   ],
+   "dy": [
+    [
+     4.12,
+     -0.5
+    ],
+    [
+     4.34,
+     0.35
+    ],
+    [
+     4.54,
+     0
+    ],
+    [
+     12.83,
+     0
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.1
+    ],
+    [
+     4.67,
+     "SitGroundDown",
+     1.5,
+     false
+    ],
+    [
+     5.37,
+     "SitGround"
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_gato_siames.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.78,
+   "mancha": 0.9,
+   "t0": 4.3,
+   "t1": 5.21,
+   "ancla": "gato2",
+   "vuelve": "los gatos de Donni",
+   "camina": [
+    [
+     4.3,
+     0.7425,
+     0.64574
+    ],
+    [
+     4.85,
+     0.7365,
+     0.65699
+    ],
+    [
+     13.85,
+     0.7366,
+     0.65744
+    ]
+   ],
+   "dy": [
+    [
+     4.3,
+     -0.5
+    ],
+    [
+     4.52,
+     0.35
+    ],
+    [
+     4.72,
+     0
+    ],
+    [
+     12.83,
+     0
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.1
+    ],
+    [
+     4.85,
+     "SitGroundDown",
+     1.5,
+     false
+    ],
+    [
+     5.55,
+     "SitGround"
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_gato_negro.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.78,
+   "mancha": 0.9,
+   "t0": 4.48,
+   "t1": 5.21,
+   "ancla": "gato3",
+   "vuelve": "los gatos de Donni",
+   "camina": [
+    [
+     4.48,
+     0.7425,
+     0.64574
+    ],
+    [
+     5.03,
+     0.752,
+     0.636
+    ],
+    [
+     14.03,
+     0.7521,
+     0.63645
+    ]
+   ],
+   "dy": [
+    [
+     4.4799999999999995,
+     -0.5
+    ],
+    [
+     4.699999999999999,
+     0.35
+    ],
+    [
+     4.8999999999999995,
+     0
+    ],
+    [
+     12.83,
+     0
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.1
+    ],
+    [
+     5.029999999999999,
+     "SitGroundDown",
+     1.5,
+     false
+    ],
+    [
+     5.7299999999999995,
+     "SitGround"
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_payson.glb",
+   "u": 0.7045,
+   "v": 0.24925,
+   "alto": 1.8,
+   "giro": -70,
+   "mancha": 1.0,
+   "t0": 4.66,
+   "t1": 8.63,
+   "ancla": "payson",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ],
+    [
+     5.58,
+     "EmoteBow",
+     1,
+     false
+    ],
+    [
+     6.58,
+     "EmoteTalk"
+    ],
+    [
+     7.2700000000000005,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     8.32,
+     "EmoteLaugh",
+     1,
+     false
+    ]
+   ],
+   "op": [
+    [
+     8.33,
+     1
+    ],
+    [
+     8.63,
+     0
+    ]
+   ],
+   "manchaOp": true
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.7195,
+   "v": 0.26575,
+   "radio": 0.55,
+   "picos": 6,
+   "semilla": 9,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud.png",
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     6.82,
+     0
+    ],
+    [
+     7.170000000000001,
+     0.8
+    ],
+    [
+     7.32,
+     0
+    ]
+   ],
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     7.160000000000001,
+     0
+    ],
+    [
+     7.5200000000000005,
+     1
+    ],
+    [
+     12.83,
+     1
+    ]
+   ],
+   "t0": 6.72,
+   "vuelve": "el papel del mapa se rompe como en Elwynn",
+   "t1": 8.63
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.14,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 7.34,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 0.0,
+   "camina": [
+    [
+     7.34,
+     0.7195,
+     0.26575
+    ],
+    [
+     7.62,
+     0.72277,
+     0.2665
+    ],
+    [
+     7.91,
+     0.72571,
+     0.26864
+    ],
+    [
+     8.19,
+     0.72851,
+     0.27095
+    ],
+    [
+     8.47,
+     0.73176,
+     0.27204
+    ],
+    [
+     8.76,
+     0.73565,
+     0.27068
+    ],
+    [
+     9.04,
+     0.7395,
+     0.26624
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.11,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 7.45,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 0.2,
+   "camina": [
+    [
+     7.45,
+     0.7195,
+     0.26575
+    ],
+    [
+     7.73,
+     0.71607,
+     0.26705
+    ],
+    [
+     8.02,
+     0.71274,
+     0.26871
+    ],
+    [
+     8.3,
+     0.71005,
+     0.27202
+    ],
+    [
+     8.58,
+     0.70881,
+     0.27732
+    ],
+    [
+     8.87,
+     0.70948,
+     0.28368
+    ],
+    [
+     9.15,
+     0.71133,
+     0.28973
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.11,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 7.56,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 0.4,
+   "camina": [
+    [
+     7.56,
+     0.7195,
+     0.26575
+    ],
+    [
+     7.84,
+     0.72084,
+     0.2614
+    ],
+    [
+     8.13,
+     0.72047,
+     0.25654
+    ],
+    [
+     8.41,
+     0.71811,
+     0.25193
+    ],
+    [
+     8.69,
+     0.71459,
+     0.24815
+    ],
+    [
+     8.98,
+     0.71138,
+     0.2447
+    ],
+    [
+     9.26,
+     0.70996,
+     0.24038
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.1,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 7.67,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 0.6000000000000001,
+   "camina": [
+    [
+     7.67,
+     0.7195,
+     0.26575
+    ],
+    [
+     7.95,
+     0.72246,
+     0.26921
+    ],
+    [
+     8.24,
+     0.72646,
+     0.27109
+    ],
+    [
+     8.52,
+     0.73062,
+     0.27234
+    ],
+    [
+     8.8,
+     0.73425,
+     0.2747
+    ],
+    [
+     9.09,
+     0.73661,
+     0.27964
+    ],
+    [
+     9.37,
+     0.73663,
+     0.28725
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ],
+   "ancla": "cucaracha"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.13,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 7.78,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 0.8,
+   "camina": [
+    [
+     7.78,
+     0.7195,
+     0.26575
+    ],
+    [
+     8.06,
+     0.71522,
+     0.26699
+    ],
+    [
+     8.35,
+     0.71093,
+     0.26814
+    ],
+    [
+     8.63,
+     0.70637,
+     0.26736
+    ],
+    [
+     8.91,
+     0.70201,
+     0.26341
+    ],
+    [
+     9.2,
+     0.6989,
+     0.2565
+    ],
+    [
+     9.48,
+     0.6974,
+     0.24842
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.12,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 7.89,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 1.0,
+   "camina": [
+    [
+     7.89,
+     0.7195,
+     0.26575
+    ],
+    [
+     8.17,
+     0.72193,
+     0.26097
+    ],
+    [
+     8.46,
+     0.72593,
+     0.25763
+    ],
+    [
+     8.74,
+     0.73134,
+     0.25678
+    ],
+    [
+     9.02,
+     0.73708,
+     0.25823
+    ],
+    [
+     9.31,
+     0.74236,
+     0.26014
+    ],
+    [
+     9.59,
+     0.74707,
+     0.25986
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.11,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 8.0,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 1.2000000000000002,
+   "camina": [
+    [
+     8.0,
+     0.7195,
+     0.26575
+    ],
+    [
+     8.28,
+     0.71811,
+     0.27142
+    ],
+    [
+     8.57,
+     0.71471,
+     0.27609
+    ],
+    [
+     8.85,
+     0.71058,
+     0.27991
+    ],
+    [
+     9.13,
+     0.7072,
+     0.28425
+    ],
+    [
+     9.42,
+     0.70603,
+     0.29053
+    ],
+    [
+     9.7,
+     0.7084,
+     0.29866
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.12,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 8.11,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 1.4000000000000001,
+   "camina": [
+    [
+     8.11,
+     0.7195,
+     0.26575
+    ],
+    [
+     8.39,
+     0.71933,
+     0.25951
+    ],
+    [
+     8.68,
+     0.71942,
+     0.25327
+    ],
+    [
+     8.96,
+     0.71789,
+     0.24713
+    ],
+    [
+     9.24,
+     0.71343,
+     0.24188
+    ],
+    [
+     9.53,
+     0.70613,
+     0.239
+    ],
+    [
+     9.81,
+     0.69768,
+     0.23899
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.14,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 8.22,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 1.6,
+   "camina": [
+    [
+     8.22,
+     0.7195,
+     0.26575
+    ],
+    [
+     8.5,
+     0.72355,
+     0.27014
+    ],
+    [
+     8.79,
+     0.72887,
+     0.27251
+    ],
+    [
+     9.07,
+     0.73517,
+     0.27153
+    ],
+    [
+     9.35,
+     0.74132,
+     0.26742
+    ],
+    [
+     9.64,
+     0.74669,
+     0.26235
+    ],
+    [
+     9.92,
+     0.75186,
+     0.25933
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.11,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 8.33,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 1.8,
+   "camina": [
+    [
+     8.33,
+     0.7195,
+     0.26575
+    ],
+    [
+     8.61,
+     0.71443,
+     0.26896
+    ],
+    [
+     8.9,
+     0.71088,
+     0.27482
+    ],
+    [
+     9.18,
+     0.70865,
+     0.28175
+    ],
+    [
+     9.46,
+     0.70613,
+     0.28809
+    ],
+    [
+     9.75,
+     0.70137,
+     0.29238
+    ],
+    [
+     10.03,
+     0.69356,
+     0.29285
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_cucaracha.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.14,
+   "mancha": false,
+   "dy": 0.03,
+   "t0": 8.44,
+   "t1": 8.63,
+   "vuelve": "la misma plaga",
+   "fase": 2.0,
+   "camina": [
+    [
+     8.44,
+     0.7195,
+     0.26575
+    ],
+    [
+     8.72,
+     0.71963,
+     0.25855
+    ],
+    [
+     9.01,
+     0.71905,
+     0.25136
+    ],
+    [
+     9.29,
+     0.71994,
+     0.24416
+    ],
+    [
+     9.57,
+     0.72412,
+     0.2375
+    ],
+    [
+     9.86,
+     0.73198,
+     0.23302
+    ],
+    [
+     10.14,
+     0.74192,
+     0.23196
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     2.2
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_halpa.glb",
+   "u": 0.1985,
+   "v": 0.52175,
+   "alto": 2.1,
+   "giro": -62,
+   "mancha": 1.1,
+   "t0": 8.93,
+   "ancla": "halpa",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ],
+    [
+     9.78,
+     "EmoteWave",
+     1,
+     false
+    ],
+    [
+     10.74,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     11.74,
+     "EmoteLaugh",
+     1,
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.2145,
+   "v": 0.54124,
+   "radio": 0.34,
+   "picos": 5,
+   "semilla": 20,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud.png",
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     10.34,
+     0
+    ],
+    [
+     10.69,
+     0.8
+    ],
+    [
+     10.84,
+     0
+    ]
+   ],
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     10.68,
+     0
+    ],
+    [
+     11.040000000000001,
+     1
+    ],
+    [
+     12.83,
+     1
+    ]
+   ],
+   "t0": 10.24,
+   "vuelve": "el papel del mapa se rompe como en Elwynn"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_perrito.glb",
+   "u": 0.2145,
+   "v": 0.54124,
+   "alto": 0.62,
+   "giro": -123.0,
+   "mancha": false,
+   "dy": [
+    [
+     10.74,
+     -0.75
+    ],
+    [
+     10.82,
+     -0.75
+    ],
+    [
+     10.95,
+     0.12
+    ],
+    [
+     11.44,
+     0.12
+    ],
+    [
+     11.57,
+     -0.75
+    ],
+    [
+     11.77,
+     -0.75
+    ],
+    [
+     11.9,
+     0.12
+    ],
+    [
+     12.39,
+     0.12
+    ],
+    [
+     12.52,
+     -0.75
+    ],
+    [
+     12.92,
+     -0.75
+    ],
+    [
+     13.05,
+     0.12
+    ],
+    [
+     13.54,
+     0.12
+    ],
+    [
+     13.67,
+     -0.75
+    ],
+    [
+     13.77,
+     -0.75
+    ],
+    [
+     13.9,
+     0.12
+    ],
+    [
+     14.39,
+     0.12
+    ],
+    [
+     14.52,
+     -0.75
+    ],
+    [
+     14.82,
+     -0.75
+    ],
+    [
+     14.95,
+     0.12
+    ],
+    [
+     15.44,
+     0.12
+    ],
+    [
+     15.57,
+     -0.75
+    ]
+   ],
+   "t0": 10.74,
+   "ancla": "perrito1",
+   "vuelve": "los perritos se asoman por turnos",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ]
+   ],
+   "fase": 0.0
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.2255,
+   "v": 0.5315,
+   "radio": 0.34,
+   "picos": 5,
+   "semilla": 21,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud.png",
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     10.51,
+     0
+    ],
+    [
+     10.86,
+     0.8
+    ],
+    [
+     11.01,
+     0
+    ]
+   ],
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     10.85,
+     0
+    ],
+    [
+     11.21,
+     1
+    ],
+    [
+     12.83,
+     1
+    ]
+   ],
+   "t0": 10.41,
+   "vuelve": "el papel del mapa se rompe como en Elwynn"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_perrito.glb",
+   "u": 0.2255,
+   "v": 0.5315,
+   "alto": 0.62,
+   "giro": -101.0,
+   "mancha": false,
+   "dy": [
+    [
+     10.91,
+     -0.75
+    ],
+    [
+     10.99,
+     -0.75
+    ],
+    [
+     11.12,
+     0.12
+    ],
+    [
+     11.61,
+     0.12
+    ],
+    [
+     11.74,
+     -0.75
+    ],
+    [
+     12.14,
+     -0.75
+    ],
+    [
+     12.27,
+     0.12
+    ],
+    [
+     12.76,
+     0.12
+    ],
+    [
+     12.89,
+     -0.75
+    ],
+    [
+     12.99,
+     -0.75
+    ],
+    [
+     13.12,
+     0.12
+    ],
+    [
+     13.61,
+     0.12
+    ],
+    [
+     13.74,
+     -0.75
+    ],
+    [
+     14.04,
+     -0.75
+    ],
+    [
+     14.17,
+     0.12
+    ],
+    [
+     14.66,
+     0.12
+    ],
+    [
+     14.79,
+     -0.75
+    ],
+    [
+     14.99,
+     -0.75
+    ],
+    [
+     15.12,
+     0.12
+    ],
+    [
+     15.61,
+     0.12
+    ],
+    [
+     15.74,
+     -0.75
+    ]
+   ],
+   "t0": 10.91,
+   "ancla": "perrito2",
+   "vuelve": "los perritos se asoman por turnos",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ]
+   ],
+   "fase": 0.5
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.2275,
+   "v": 0.55024,
+   "radio": 0.34,
+   "picos": 5,
+   "semilla": 22,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud.png",
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     10.68,
+     0
+    ],
+    [
+     11.03,
+     0.8
+    ],
+    [
+     11.18,
+     0
+    ]
+   ],
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     11.02,
+     0
+    ],
+    [
+     11.38,
+     1
+    ],
+    [
+     12.83,
+     1
+    ]
+   ],
+   "t0": 10.58,
+   "vuelve": "el papel del mapa se rompe como en Elwynn"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_perrito.glb",
+   "u": 0.2275,
+   "v": 0.55024,
+   "alto": 0.62,
+   "giro": -79.0,
+   "mancha": false,
+   "dy": [
+    [
+     11.08,
+     -0.75
+    ],
+    [
+     11.16,
+     -0.75
+    ],
+    [
+     11.29,
+     0.12
+    ],
+    [
+     11.78,
+     0.12
+    ],
+    [
+     11.91,
+     -0.75
+    ],
+    [
+     12.01,
+     -0.75
+    ],
+    [
+     12.14,
+     0.12
+    ],
+    [
+     12.63,
+     0.12
+    ],
+    [
+     12.76,
+     -0.75
+    ],
+    [
+     13.06,
+     -0.75
+    ],
+    [
+     13.19,
+     0.12
+    ],
+    [
+     13.68,
+     0.12
+    ],
+    [
+     13.81,
+     -0.75
+    ],
+    [
+     14.01,
+     -0.75
+    ],
+    [
+     14.14,
+     0.12
+    ],
+    [
+     14.63,
+     0.12
+    ],
+    [
+     14.76,
+     -0.75
+    ],
+    [
+     15.16,
+     -0.75
+    ],
+    [
+     15.29,
+     0.12
+    ],
+    [
+     15.78,
+     0.12
+    ],
+    [
+     15.91,
+     -0.75
+    ]
+   ],
+   "t0": 11.08,
+   "ancla": "perrito3",
+   "vuelve": "los perritos se asoman por turnos",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ]
+   ],
+   "fase": 1.0
+  },
+  {
+   "tipo": "papel_roto",
+   "u": 0.214,
+   "v": 0.51876,
+   "radio": 0.34,
+   "picos": 5,
+   "semilla": 23,
+   "mapa": "/videos/wow_oro_1_30/atlas/mapas/mundo_4k.jpg",
+   "tierra": "/videos/_kit_atlas3d/wx/tileset/elwynn/elwynndirtmud.png",
+   "abomba": [
+    [
+     0,
+     0
+    ],
+    [
+     10.85,
+     0
+    ],
+    [
+     11.2,
+     0.8
+    ],
+    [
+     11.35,
+     0
+    ]
+   ],
+   "abre": [
+    [
+     0,
+     0
+    ],
+    [
+     11.19,
+     0
+    ],
+    [
+     11.55,
+     1
+    ],
+    [
+     12.83,
+     1
+    ]
+   ],
+   "t0": 10.75,
+   "vuelve": "el papel del mapa se rompe como en Elwynn"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_perrito.glb",
+   "u": 0.214,
+   "v": 0.51876,
+   "alto": 0.62,
+   "giro": -57.0,
+   "mancha": false,
+   "dy": [
+    [
+     11.25,
+     -0.75
+    ],
+    [
+     11.33,
+     -0.75
+    ],
+    [
+     11.46,
+     0.12
+    ],
+    [
+     11.95,
+     0.12
+    ],
+    [
+     12.08,
+     -0.75
+    ],
+    [
+     12.38,
+     -0.75
+    ],
+    [
+     12.51,
+     0.12
+    ],
+    [
+     13.0,
+     0.12
+    ],
+    [
+     13.13,
+     -0.75
+    ],
+    [
+     13.33,
+     -0.75
+    ],
+    [
+     13.46,
+     0.12
+    ],
+    [
+     13.95,
+     0.12
+    ],
+    [
+     14.08,
+     -0.75
+    ],
+    [
+     14.48,
+     -0.75
+    ],
+    [
+     14.61,
+     0.12
+    ],
+    [
+     15.1,
+     0.12
+    ],
+    [
+     15.23,
+     -0.75
+    ],
+    [
+     15.33,
+     -0.75
+    ],
+    [
+     15.46,
+     0.12
+    ],
+    [
+     15.95,
+     0.12
+    ],
+    [
+     16.08,
+     -0.75
+    ]
+   ],
+   "t0": 11.25,
+   "ancla": "perrito4",
+   "vuelve": "los perritos se asoman por turnos",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ]
+   ],
+   "fase": 1.5
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.12,
+   "sol": [
+    [
+     0,
+     [
+      -34,
+      40,
+      28
+     ]
+    ],
+    [
+     4.96,
+     [
+      30,
+      40,
+      30
+     ]
+    ],
+    [
+     8.58,
+     [
+      34,
+      34,
+      24
+     ]
+    ],
+    [
+     12.83,
+     [
+      40,
+      36,
+      30
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.3
+    ],
+    "fuerza": 0.05,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": 0.003,
+    "base": 0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#d9c39a",
+    "rayo": "#ffd998",
+    "rayos": [
+     [
+      0,
+      0.2
+     ],
+     [
+      12.83,
+      0.4
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.05,
+    "contraste": 1.06,
+    "sat": 1.03,
+    "vineta": 0.26,
+    "grano": 0.01,
+    "sombras": "#dce6f4",
+    "luces": "#ffeccd"
+   }
+  }
+ ]
+}

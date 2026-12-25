@@ -1,0 +1,2 @@
+# hoja en movimiento de renders terminados: bash mov.sh T…  → previews/mov_<T>.jpg (1 cuadro cada 0,8 s) + congelados/negros
+for t in "$@"; do ffmpeg -v error -y -i render/$t.mp4 -vf "fps=1.25,scale=480:-1,tile=5x6" -frames:v 1 previews/mov_$t.jpg; echo "$t $(ffprobe -v error -show_entries format=duration -of csv=p=0 render/$t.mp4) $(ffmpeg -hide_banner -i render/$t.mp4 -vf freezedetect=n=-60dB:d=0.6,blackdetect=d=0.05 -f null - 2>&1 | grep -E 'freeze_start|black_start' | sed 's/.*\(freeze_start\|black_start\)/\1/' | tr '\n' ' ')"; done

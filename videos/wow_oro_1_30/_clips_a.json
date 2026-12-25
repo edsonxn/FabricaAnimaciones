@@ -1,0 +1,967 @@
+{
+ "_por_frase": [
+  {
+   "frase": "gancho_0",
+   "id": "rje_X3CRE1c",
+   "desde": 606,
+   "hasta": 618,
+   "que": "Tauren de nivel bajo corre por Mulgore de día",
+   "version": "Forever"
+  },
+  {
+   "frase": "gancho_1",
+   "id": "uYayLbqWtZQ",
+   "desde": 212,
+   "hasta": 224,
+   "que": "Cueva de Rethban en Crestagrana: pelea con gnolls y veta al fondo",
+   "version": "Forever"
+  },
+  {
+   "frase": "gancho_2",
+   "id": "P4QunpwKU-0",
+   "desde": 2756,
+   "hasta": 2768,
+   "que": "Enana de nivel bajo corre por Dun Morogh en Forever",
+   "version": "Forever"
+  },
+  {
+   "frase": "gancho_3",
+   "id": "K40zffNF4Bw",
+   "desde": 98,
+   "hasta": 110,
+   "que": "Vuelo en grifo sobre la costa de Tuercespina al atardecer",
+   "version": "Forever"
+  },
+  {
+   "frase": "gancho_4",
+   "id": "uYayLbqWtZQ",
+   "desde": 169,
+   "hasta": 181,
+   "que": "Camino de Crestagrana con pelea contra gnolls, de día",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_0",
+   "id": "rje_X3CRE1c",
+   "desde": 267,
+   "hasta": 279,
+   "que": "El tauren llega a una mata bajo los árboles y recoge la hierba (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_1",
+   "id": "rje_X3CRE1c",
+   "desde": 638,
+   "hasta": 650,
+   "que": "El tauren de la prueba, de día en Mulgore, detrás de una bestia",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_2",
+   "id": "hJba3NVLtz8",
+   "desde": 3304,
+   "hasta": 3316,
+   "que": "Tauren y zancudo en el prado de Mulgore, de día",
+   "version": "Classic"
+  },
+  {
+   "frase": "p15_3",
+   "id": "rje_X3CRE1c",
+   "desde": 718,
+   "hasta": 730,
+   "que": "Ventana de la casa de subastas en Cima del Trueno",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_4",
+   "id": "rje_X3CRE1c",
+   "desde": 236,
+   "hasta": 248,
+   "que": "El tauren junta otra hierba en el prado de Mulgore (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_5",
+   "id": "rje_X3CRE1c",
+   "desde": 224,
+   "hasta": 236,
+   "que": "El tauren recoge una hierba junto a un árbol y sigue por el prado (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_6",
+   "id": "nXWFIqvRRxo",
+   "desde": 627,
+   "hasta": 638,
+   "que": "Pone material a la venta en la casa de subastas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_7",
+   "id": "rje_X3CRE1c",
+   "desde": 585,
+   "hasta": 597,
+   "que": "Tauren nuevo por el camino de Mulgore, de día, abre su ventana de profesión",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_8",
+   "id": "rje_X3CRE1c",
+   "desde": 346,
+   "hasta": 358,
+   "que": "El tauren pica una veta de cobre en una colina de Mulgore (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_8",
+   "id": "rje_X3CRE1c",
+   "desde": 436,
+   "hasta": 448,
+   "que": "Funde barras de cobre en la fragua y abre la subasta de Cima del Trueno",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_9",
+   "id": "hJba3NVLtz8",
+   "desde": 3425,
+   "hasta": 3437,
+   "que": "Prados tranquilos de Mulgore con manada de kodos",
+   "version": "Classic"
+  },
+  {
+   "frase": "p15_10",
+   "id": "rje_X3CRE1c",
+   "desde": 208,
+   "hasta": 218,
+   "que": "El tauren abre la ventana del vendedor en Campamento Narache (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p14_0",
+   "id": "5Nkt0OZNelI",
+   "desde": 1000,
+   "hasta": 1012,
+   "que": "Tauren guerrero peleando con jabalíes en Durotar, de día",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p14_1",
+   "id": "5Nkt0OZNelI",
+   "desde": 741,
+   "hasta": 753,
+   "que": "Tauren sale corriendo por las puertas de Orgrimmar a Durotar",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p14_2",
+   "id": "5Nkt0OZNelI",
+   "desde": 898,
+   "hasta": 910,
+   "que": "Caza de jabalíes en Durotar y despojo de la carne",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p14_3",
+   "id": "uYayLbqWtZQ",
+   "desde": 519,
+   "hasta": 529,
+   "que": "Pone piezas a la venta en la subasta de Ventormenta",
+   "version": "Forever"
+  },
+  {
+   "frase": "p14_4",
+   "id": "uYayLbqWtZQ",
+   "desde": 55,
+   "hasta": 64,
+   "que": "Repasa precios en la lista de la casa de subastas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p14_5",
+   "id": "5Nkt0OZNelI",
+   "desde": 925,
+   "hasta": 937,
+   "que": "Tauren de la Horda matando jabalíes en Durotar",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p14_6",
+   "id": "5Nkt0OZNelI",
+   "desde": 1122,
+   "hasta": 1134,
+   "que": "Pelea con jabalí con la ventana de Cocina abierta y la carne en las bolsas",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p14_7",
+   "id": "5Nkt0OZNelI",
+   "desde": 1055,
+   "hasta": 1067,
+   "que": "Pelea con jabalí en Durotar desde el primer segundo, otro detrás de otro",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p14_8",
+   "id": "P4QunpwKU-0",
+   "desde": 2667,
+   "hasta": 2680,
+   "que": "Enana cazadora mata un jabalí de los riscos en Dun Morogh",
+   "version": "Forever"
+  },
+  {
+   "frase": "p14_9",
+   "id": "jbvHf7sd-6U",
+   "desde": 22,
+   "hasta": 34,
+   "que": "Entra a la casa de subastas de Ventormenta y abre la ventana",
+   "version": "Forever"
+  },
+  {
+   "frase": "p14_10",
+   "id": "5Nkt0OZNelI",
+   "desde": 876,
+   "hasta": 888,
+   "que": "Jabalíes caídos en Durotar y despojo",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p13_0",
+   "id": "nXWFIqvRRxo",
+   "desde": 125,
+   "hasta": 137,
+   "que": "Enano pica vetas de cobre en las colinas de Elwynn (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_1",
+   "id": "nXWFIqvRRxo",
+   "desde": 709,
+   "hasta": 721,
+   "que": "De veta en veta por las colinas de Elwynn",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_2",
+   "id": "nXWFIqvRRxo",
+   "desde": 586,
+   "hasta": 598,
+   "que": "Enano pica vetas de cobre en la colina de Elwynn",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_3",
+   "id": "nXWFIqvRRxo",
+   "desde": 138,
+   "hasta": 150,
+   "que": "Sube la colina y entra a Embarcadero de Jerod (sale el nombre de la zona; de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_4",
+   "id": "nXWFIqvRRxo",
+   "desde": 400,
+   "hasta": 409,
+   "que": "Pelea entre las colinas de Elwynn junto al agua, de día",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_5",
+   "id": "nXWFIqvRRxo",
+   "desde": 598,
+   "hasta": 608,
+   "que": "Sigue picando mena de cobre, con el cronómetro arriba",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_6",
+   "id": "jXnOeVAdAho",
+   "desde": 660,
+   "hasta": 672,
+   "que": "Mata un lobo gris del bosque en el este de Elwynn (muy oscuro)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_7",
+   "id": "nXWFIqvRRxo",
+   "desde": 250,
+   "hasta": 260,
+   "que": "Ventana de la casa de subastas en Ventormenta",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_8",
+   "id": "nXWFIqvRRxo",
+   "desde": 250,
+   "hasta": 260,
+   "que": "Ventana de la casa de subastas en Ventormenta (de p13_7, tapada por el Atlas)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_8",
+   "id": "jXnOeVAdAho",
+   "desde": 2262,
+   "hasta": 2274,
+   "que": "Sigue fundiendo mena de cobre junto al herrero",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_9",
+   "id": "rje_X3CRE1c",
+   "desde": 304,
+   "hasta": 316,
+   "que": "El tauren pica mena de cobre en Mulgore (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p12_0",
+   "id": "DlUji1WiXKI",
+   "desde": 178,
+   "hasta": 190,
+   "que": "Conejo de las nieves «Fluffy» de cerca, con Yarlyn detrás",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_1",
+   "id": "DlUji1WiXKI",
+   "desde": 150,
+   "hasta": 162,
+   "que": "Yarlyn en la Granja de Semperámbar y su ventana con la jaula del conejo",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_2",
+   "id": "jbvHf7sd-6U",
+   "desde": 35,
+   "hasta": 47,
+   "que": "Lista de precios en la casa de subastas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p12_3",
+   "id": "DlUji1WiXKI",
+   "desde": 40,
+   "hasta": 52,
+   "que": "Enano recorre el camino nevado de Dun Morogh",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_4",
+   "id": "ix3tKJccA28",
+   "desde": 57,
+   "hasta": 69,
+   "que": "Donni Anthania y sus gatos en su casa de Elwynn",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_4",
+   "id": "yXH8ik9vOz8",
+   "desde": 58,
+   "hasta": 70,
+   "que": "Jeremiah Payson rodeado de cucarachas en Entrañas",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_5",
+   "id": "dn-chml-2N0",
+   "desde": 146,
+   "hasta": 158,
+   "que": "Halpa y su perrito de la pradera en Cima del Trueno",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_6",
+   "id": "CqG9L8_bY9g",
+   "desde": 100,
+   "hasta": 112,
+   "que": "Muelle de Bahía del Botín, de día",
+   "version": "Forever"
+  },
+  {
+   "frase": "p12_6",
+   "id": "4VqtRbOlj2M",
+   "desde": 42,
+   "hasta": 54,
+   "que": "Camina por los muelles de Bahía del Botín hasta la subasta neutral",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_7",
+   "id": "DlUji1WiXKI",
+   "desde": 163,
+   "hasta": 175,
+   "que": "Compra en la ventana de Yarlyn y acercamiento al conejo",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_8",
+   "id": "jbvHf7sd-6U",
+   "desde": 11,
+   "hasta": 21,
+   "que": "Cruza el barrio del comercio y entra a la casa de subastas de Ventormenta",
+   "version": "Forever"
+  },
+  {
+   "frase": "p12_9",
+   "id": "ix3tKJccA28",
+   "desde": 43,
+   "hasta": 56,
+   "que": "Ventana de venta de Donni Anthania con los transportines de gato",
+   "version": "Classic"
+  },
+  {
+   "frase": "p11_0",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4620,
+   "hasta": 4632,
+   "que": "Pelea con coyotes en Poniente, de día",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p11_1",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4545,
+   "hasta": 4557,
+   "que": "Campos del norte de Poniente con varios coyotes sueltos",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p11_1",
+   "id": "rcenAatRYHQ",
+   "desde": 230,
+   "hasta": 240,
+   "que": "Coyotes en el camino norte de Poniente al atardecer",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_2",
+   "id": "uYayLbqWtZQ",
+   "desde": 506,
+   "hasta": 517,
+   "que": "Ventana del vendedor: vende lo de las bolsas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_3",
+   "id": "uYayLbqWtZQ",
+   "desde": 890,
+   "hasta": 900,
+   "que": "Entra a la casa de subastas y pone cosas a la venta",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_4",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4606,
+   "hasta": 4618,
+   "que": "Se acerca a dos coyotes, uno de ellos líder de manada",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p11_5",
+   "id": "1vH2HusHP7Y",
+   "desde": 2695,
+   "hasta": 2705,
+   "que": "Cazadora mata un coyote en Poniente y lo desuella; el desuello cae en los últimos 4 s (de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_6",
+   "id": "rhr74ZWmM74",
+   "desde": 13,
+   "hasta": 24,
+   "que": "Instructor de cocina de Ventormenta y su ventana de recetas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_7",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4632,
+   "hasta": 4644,
+   "que": "Sigue matando coyotes en Poniente",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p11_8",
+   "id": "yj-FpwFGBM0",
+   "desde": 28,
+   "hasta": 38,
+   "que": "Entra a la casa de subastas de Orgrimmar y habla con la subastadora",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_9",
+   "id": "pqdIdi-USy4",
+   "desde": 36,
+   "hasta": 48,
+   "que": "Con el instructor de cazador en Ventormenta: ventana de la segunda especialización",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_10",
+   "id": "rcenAatRYHQ",
+   "desde": 330,
+   "hasta": 342,
+   "que": "Caza de coyotes en Poniente al atardecer",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_0",
+   "id": "K40zffNF4Bw",
+   "desde": 426,
+   "hasta": 438,
+   "que": "Pescando en el oasis de Los Baldíos, con el banco de peces enfrente",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_1",
+   "id": "K40zffNF4Bw",
+   "desde": 318,
+   "hasta": 330,
+   "que": "Oasis de Los Baldíos con palmeras y pelea junto al agua",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_2",
+   "id": "s4qUL8IFYgE",
+   "desde": 6502,
+   "hasta": 6514,
+   "que": "Mago no-muerto y su grupo en la charca de las Cuevas de los Lamentos",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_3",
+   "id": "K40zffNF4Bw",
+   "desde": 566,
+   "hasta": 578,
+   "que": "El personaje convertido en ninja por la Delicia de descarriado",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_4",
+   "id": "K40zffNF4Bw",
+   "desde": 548,
+   "hasta": 560,
+   "que": "Cocina el pescado en la fogata con la ventana de Cocina",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_5",
+   "id": "K40zffNF4Bw",
+   "desde": 470,
+   "hasta": 482,
+   "que": "Pesca seguida en el oasis, junto a la seta gigante",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_5",
+   "id": "HXSnpsoX7Fc",
+   "desde": 100,
+   "hasta": 112,
+   "que": "Otro pescador en el mismo tipo de oasis, con el botín del pez",
+   "version": "Classic"
+  },
+  {
+   "frase": "p10_6",
+   "id": "CqG9L8_bY9g",
+   "desde": 205,
+   "hasta": 217,
+   "que": "El barco llega al muelle de Bahía del Botín, de día",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_7",
+   "id": "s4qUL8IFYgE",
+   "desde": 5270,
+   "hasta": 5281,
+   "que": "Mago no-muerto en Entrañas con su libro de hechizos abierto",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_8",
+   "id": "K40zffNF4Bw",
+   "desde": 440,
+   "hasta": 452,
+   "que": "Pescador tranquilo en la orilla del oasis, nadie lo molesta",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_9",
+   "id": "fkzYxFOpDm0",
+   "desde": 106,
+   "hasta": 118,
+   "que": "Mata raptores uno tras otro en la sabana de Los Baldíos",
+   "version": "Classic"
+  },
+  {
+   "frase": "p9_0",
+   "id": "nZdaqiI5X-A",
+   "desde": 2,
+   "hasta": 14,
+   "que": "Libranza en la bolsa, la abre y lee el pedido (poción de protección contra las Sombras)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_1",
+   "id": "h07hELXQpwY",
+   "desde": 14,
+   "hasta": 27,
+   "que": "Mata a una araña y en el despojo sale la libranza (ventana de botín; de noche)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_1",
+   "id": "h07hELXQpwY",
+   "desde": 29,
+   "hasta": 42,
+   "que": "Abre la libranza desde las bolsas y se lee el pedido",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_2",
+   "id": "QVydH-AaCf8",
+   "desde": 5,
+   "hasta": 19,
+   "que": "Lee el encargo de la libranza y compra en la subasta lo que le piden (Catalejo)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_3",
+   "id": "IvvpNeDq_P0",
+   "desde": 4,
+   "hasta": 17,
+   "que": "Libranza que pide una llave de plata y búsqueda en la subasta de Entrañas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_4",
+   "id": "h07hELXQpwY",
+   "desde": 115,
+   "hasta": 127,
+   "que": "Entrega la libranza a un PNJ y recibe la bolsa de monedas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_5",
+   "id": "IvvpNeDq_P0",
+   "desde": 68,
+   "hasta": 81,
+   "que": "Entrega una libranza en una cripta y recibe las monedas (oscuro)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_6",
+   "id": "h07hELXQpwY",
+   "desde": 127,
+   "hasta": 136,
+   "que": "Abre la bolsa de monedas de la recompensa junto al PNJ",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_7",
+   "id": "HFyD0XxW9Ls",
+   "desde": 15,
+   "hasta": 29,
+   "que": "Marcy Baker en Tres Caminos: entrega de los suministros y ventana de misión",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_8",
+   "id": "HFyD0XxW9Ls",
+   "desde": 0,
+   "hasta": 13,
+   "que": "Abre una caja de suministros de las bolsas y sale la etiqueta de envío",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_9",
+   "id": "nZdaqiI5X-A",
+   "desde": 14,
+   "hasta": 25,
+   "que": "Subasta de Entrañas: precio y compra de la poción del pedido",
+   "version": "Forever"
+  },
+  {
+   "frase": "p9_10",
+   "id": "h07hELXQpwY",
+   "desde": 58,
+   "hasta": 67,
+   "que": "Busca en la subasta cuánto cuesta lo que pide la libranza y lo compra",
+   "version": "Forever"
+  },
+  {
+   "frase": "p8_0",
+   "id": "5HCi-7zcwnQ",
+   "desde": 3575,
+   "hasta": 3587,
+   "que": "Pelea con un Diablo de polvo en Poniente, de día",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_1",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4466,
+   "hasta": 4478,
+   "que": "Diablo de polvo entre los campos dorados de Poniente",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_2",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4346,
+   "hasta": 4355,
+   "que": "Cae el Diablo de polvo y se acerca a despojarlo",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_3",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4030,
+   "hasta": 4042,
+   "que": "Combate con un Diablo de polvo en Poniente",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_4",
+   "id": "jbvHf7sd-6U",
+   "desde": 48,
+   "hasta": 60,
+   "que": "Repasa precios en la casa de subastas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p8_5",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4306,
+   "hasta": 4318,
+   "que": "Recorre los campos de Poniente buscando el siguiente remolino",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_6",
+   "id": "IM6Kk00X31g",
+   "desde": 6126,
+   "hasta": 6138,
+   "que": "Sube a la torre de Colina del Centinela",
+   "version": "Forever"
+  },
+  {
+   "frase": "p8_7",
+   "id": "DJAFHEGrPGs",
+   "desde": 40,
+   "hasta": 52,
+   "que": "Jugador cabalga de noche por los campos de Poniente (registro de misiones abierto a la izquierda; no se ve ningún remolino)",
+   "version": "Classic"
+  },
+  {
+   "frase": "p8_8",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4334,
+   "hasta": 4346,
+   "que": "Otro Diablo de polvo, con bestias alrededor",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_9",
+   "id": "5HCi-7zcwnQ",
+   "desde": 3866,
+   "hasta": 3878,
+   "que": "Diablo de polvo junto a un espantapájaros de Poniente",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_10",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4562,
+   "hasta": 4574,
+   "que": "Corre por los sembrados de Poniente, camino a la siguiente misión",
+   "version": "Hardcore"
+  }
+ ],
+ "_reserva": [
+  {
+   "frase": "gancho_a",
+   "id": "rje_X3CRE1c",
+   "desde": 620,
+   "hasta": 632,
+   "que": "Tauren de nivel bajo en el prado de Mulgore",
+   "version": "Forever"
+  },
+  {
+   "frase": "p15_a",
+   "id": "hJba3NVLtz8",
+   "desde": 3510,
+   "hasta": 3522,
+   "que": "Tauren corre por Mulgore de día",
+   "version": "Classic"
+  },
+  {
+   "frase": "p15_b",
+   "id": "rje_X3CRE1c",
+   "desde": 662,
+   "hasta": 674,
+   "que": "Tauren corre por Mulgore al atardecer y despoja una bestia",
+   "version": "Forever"
+  },
+  {
+   "frase": "p14_a",
+   "id": "5Nkt0OZNelI",
+   "desde": 972,
+   "hasta": 984,
+   "que": "Pelea junto a varios jabalíes muertos en Durotar",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p14_c",
+   "id": "P4QunpwKU-0",
+   "desde": 2705,
+   "hasta": 2718,
+   "que": "Pelea cuerpo a cuerpo con un jabalí en la nieve de Dun Morogh",
+   "version": "Forever"
+  },
+  {
+   "frase": "p13_a",
+   "id": "nXWFIqvRRxo",
+   "desde": 409,
+   "hasta": 421,
+   "que": "Villadorada y luego pelea en el bosque de Elwynn",
+   "version": "Forever"
+  },
+  {
+   "frase": "p12_a",
+   "id": "yXH8ik9vOz8",
+   "desde": 42,
+   "hasta": 54,
+   "que": "Diálogo y ventana de venta de Jeremiah Payson",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_b",
+   "id": "DlUji1WiXKI",
+   "desde": 210,
+   "hasta": 222,
+   "que": "Granja de Semperámbar con el conejo y Yarlyn",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_c",
+   "id": "4VqtRbOlj2M",
+   "desde": 30,
+   "hasta": 42,
+   "que": "Pasarelas de Bahía del Botín",
+   "version": "Classic"
+  },
+  {
+   "frase": "p12_d",
+   "id": "nh-1IFbbMwo",
+   "desde": 11,
+   "hasta": 24,
+   "que": "Ventana de venta de Jeremiah Payson en Entrañas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_a",
+   "id": "1vH2HusHP7Y",
+   "desde": 2721,
+   "hasta": 2732,
+   "que": "Cazadora desuella una bestia (dentosangre) en Poniente",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_b",
+   "id": "rcenAatRYHQ",
+   "desde": 240,
+   "hasta": 249,
+   "que": "Más coyotes en los campos de Poniente",
+   "version": "Forever"
+  },
+  {
+   "frase": "p11_c",
+   "id": "IM6Kk00X31g",
+   "desde": 6096,
+   "hasta": 6108,
+   "que": "Campos de Poniente al atardecer, subiendo una loma",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_a",
+   "id": "K40zffNF4Bw",
+   "desde": 500,
+   "hasta": 512,
+   "que": "Pesca en el oasis de Los Baldíos",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_b",
+   "id": "K40zffNF4Bw",
+   "desde": 300,
+   "hasta": 312,
+   "que": "Cabalga y ataca junto al oasis de Los Baldíos",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_c",
+   "id": "s4qUL8IFYgE",
+   "desde": 5296,
+   "hasta": 5308,
+   "que": "El mago no-muerto corre por los canales de Entrañas",
+   "version": "Forever"
+  },
+  {
+   "frase": "p10_d",
+   "id": "fkzYxFOpDm0",
+   "desde": 189,
+   "hasta": 201,
+   "que": "Más raptores junto al Oasis Estancado, Los Baldíos",
+   "version": "Classic"
+  },
+  {
+   "frase": "p9_a",
+   "id": "UpmDUeN7APE",
+   "desde": 785,
+   "hasta": 797,
+   "que": "Marcy Baker de cerca con la ventana de entrega (franjas negras finas a los lados)",
+   "version": "Forever"
+  },
+  {
+   "frase": "p8_a",
+   "id": "5HCi-7zcwnQ",
+   "desde": 3660,
+   "hasta": 3672,
+   "que": "Pelea con Diablo de polvo de cerca",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_b",
+   "id": "5HCi-7zcwnQ",
+   "desde": 4244,
+   "hasta": 4256,
+   "que": "Pelea con Diablo de polvo en campo abierto",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_c",
+   "id": "5HCi-7zcwnQ",
+   "desde": 3500,
+   "hasta": 3511,
+   "que": "Cae otro Diablo de polvo (sale la experiencia ganada)",
+   "version": "Hardcore"
+  },
+  {
+   "frase": "p8_b",
+   "id": "dkhHTPRbcT0",
+   "desde": 86,
+   "hasta": 98,
+   "que": "Camino de Arroyo de la Luna, en Poniente, con enemigos en el sendero",
+   "version": "Forever"
+  },
+  {
+   "frase": "p8_c",
+   "id": "DJAFHEGrPGs",
+   "desde": 26,
+   "hasta": 38,
+   "que": "El mismo jinete saliendo de Colina del Centinela",
+   "version": "Classic"
+  }
+ ],
+ "_sin_clip": []
+}

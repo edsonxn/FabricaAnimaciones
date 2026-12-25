@@ -1,0 +1,830 @@
+{
+ "estrella": "«Los precios se fueron al suelo» → la carreta que recibía el doble de hierbas cada vez se desploma y las riega por el camino → principio 1",
+ "_nota": "P13C · n.º 13 Cobre · frase p13_7",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 9.34,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro2.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 7
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 1.15,
+  "solTinte": 0.06
+ },
+ "mide_dy": true,
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.875,
+   "v": 0.76499,
+   "dist": 7.6,
+   "incl": 28,
+   "giro": 24,
+   "sobre": 1.0
+  },
+  {
+   "t": 0.68,
+   "u": 0.873,
+   "v": 0.76349,
+   "dist": 7.2,
+   "incl": 28,
+   "giro": 21,
+   "sobre": 1.0
+  },
+  {
+   "t": 1.64,
+   "u": 0.854,
+   "v": 0.7515,
+   "dist": 8.4,
+   "incl": 30,
+   "giro": 12,
+   "sobre": 1.0
+  },
+  {
+   "t": 3.6,
+   "u": 0.849,
+   "v": 0.7485,
+   "dist": 8.8,
+   "incl": 30,
+   "giro": 2,
+   "sobre": 1.4
+  },
+  {
+   "t": 5.44,
+   "u": 0.846,
+   "v": 0.75449,
+   "dist": 10.4,
+   "incl": 36,
+   "giro": 8,
+   "sobre": 1.4
+  },
+  {
+   "t": 6.96,
+   "u": 0.85,
+   "v": 0.7485,
+   "dist": 9.4,
+   "incl": 33,
+   "giro": 4,
+   "sobre": 1.6
+  },
+  {
+   "t": 8.22,
+   "u": 0.848,
+   "v": 0.75599,
+   "dist": 9.8,
+   "incl": 34,
+   "giro": -3,
+   "sobre": 0.8
+  },
+  {
+   "t": 9.34,
+   "u": 0.847,
+   "v": 0.76049,
+   "dist": 9.0,
+   "incl": 34,
+   "giro": -10,
+   "sobre": 0.6
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_oro_1_30/atlas/mapas/elwynn_4k.jpg",
+   "relieve": 0,
+   "quema": 0.9,
+   "sat": 1.0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/westfall/passivedoodads/westfallwagon/westfallwagon01.glb",
+   "u": 0.848,
+   "v": 0.744,
+   "alto": 1.75,
+   "giro": 0,
+   "tumba": [
+    [
+     0,
+     0
+    ],
+    [
+     3.4,
+     0
+    ],
+    [
+     3.5500000000000003,
+     2.2
+    ],
+    [
+     3.8,
+     -1.4
+    ],
+    [
+     4.1,
+     0
+    ],
+    [
+     6.359999999999999,
+     0
+    ],
+    [
+     6.72,
+     -1.35
+    ],
+    [
+     6.88,
+     1.7
+    ],
+    [
+     7.04,
+     -2.05
+    ],
+    [
+     7.2,
+     2.4
+    ],
+    [
+     7.36,
+     -2.75
+    ],
+    [
+     7.52,
+     3.0999999999999996
+    ],
+    [
+     7.68,
+     -3.4499999999999997
+    ],
+    [
+     7.92,
+     5
+    ]
+   ],
+   "dy": [
+    [
+     0,
+     0
+    ],
+    [
+     4.1,
+     0
+    ],
+    [
+     6.56,
+     -0.1
+    ],
+    [
+     7.92,
+     -0.22
+    ]
+   ],
+   "mancha": false,
+   "ancla": "carreta",
+   "t1": 7.92
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/westfall/passivedoodads/brokencart/brokencart.glb",
+   "u": 0.848,
+   "v": 0.744,
+   "alto": 1.26,
+   "giro": 0,
+   "mancha": false,
+   "ancla": "rota",
+   "t0": 7.92,
+   "hunde": 0.12
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.826,
+   "v": 0.75749,
+   "t0": 7.9,
+   "n": 26,
+   "radio": 0.022,
+   "tam": 1.1,
+   "color": "#c2a878"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.848,
+   "v": 0.76499,
+   "t0": 7.9,
+   "n": 30,
+   "radio": 0.022,
+   "tam": 1.1,
+   "color": "#c2a878"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.87,
+   "v": 0.75599,
+   "t0": 7.9,
+   "n": 26,
+   "radio": 0.022,
+   "tam": 1.1,
+   "color": "#c2a878"
+  },
+  {
+   "tipo": "monton",
+   "gltfs": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_peacebloom01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_silverleaf01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_snakeroot.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_magebloom01.glb"
+   ],
+   "n": 16,
+   "u": 0.8475,
+   "v": 0.744,
+   "radio": 0.8,
+   "largo": 1.62,
+   "cerro": 0.45,
+   "alto": 0.62,
+   "dy": 0.69,
+   "t0": -1.4,
+   "t1": -0.6,
+   "semilla": 8,
+   "suelta": 7.92,
+   "riega": 1.5,
+   "vuelve": "la misma carga: se duplica"
+  },
+  {
+   "tipo": "monton",
+   "gltfs": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_peacebloom01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_silverleaf01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_snakeroot.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_magebloom01.glb"
+   ],
+   "n": 16,
+   "u": 0.8475,
+   "v": 0.744,
+   "radio": 0.8,
+   "largo": 1.62,
+   "cerro": 0.75,
+   "alto": 0.62,
+   "dy": 0.94,
+   "t0": 3.05,
+   "t1": 3.65,
+   "semilla": 21,
+   "suelta": 7.92,
+   "riega": 1.5,
+   "vuelve": "la misma carga: se duplica"
+  },
+  {
+   "tipo": "monton",
+   "gltfs": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_peacebloom01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_silverleaf01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_snakeroot.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_magebloom01.glb"
+   ],
+   "n": 32,
+   "u": 0.8475,
+   "v": 0.744,
+   "radio": 0.8,
+   "largo": 1.62,
+   "cerro": 1.35,
+   "alto": 0.62,
+   "dy": 1.14,
+   "t0": 4.05,
+   "t1": 5.44,
+   "semilla": 33,
+   "suelta": 7.92,
+   "riega": 1.5,
+   "vuelve": "la misma carga: se duplica"
+  },
+  {
+   "tipo": "monton",
+   "gltfs": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_peacebloom01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_silverleaf01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_snakeroot.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_magebloom01.glb"
+   ],
+   "n": 64,
+   "u": 0.8475,
+   "v": 0.744,
+   "radio": 0.8,
+   "largo": 1.62,
+   "cerro": 2.0,
+   "alto": 0.62,
+   "dy": 1.39,
+   "t0": 5.74,
+   "t1": 7.24,
+   "semilla": 47,
+   "suelta": 7.92,
+   "riega": 1.5,
+   "vuelve": "la misma carga: se duplica"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 0,
+   "alto": 0.8,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_peacebloom01.glb"
+   ],
+   "puntos": [
+    [
+     0.817,
+     0.77249,
+     0.85,
+     0
+    ],
+    [
+     0.891,
+     0.78898,
+     0.85,
+     0
+    ]
+   ],
+   "vuelve": "las hierbas del camino"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 9,
+   "alto": 0.8,
+   "crecer": [
+    4.89,
+    5.29
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_peacebloom01.glb"
+   ],
+   "puntos": [
+    [
+     0.8242,
+     0.77429,
+     0.85,
+     90
+    ],
+    [
+     0.8982,
+     0.79078,
+     0.85,
+     90
+    ]
+   ],
+   "vuelve": "su copia: el doble por planta"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 1,
+   "alto": 0.8,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_silverleaf01.glb"
+   ],
+   "puntos": [
+    [
+     0.831,
+     0.77923,
+     0.85,
+     40
+    ]
+   ],
+   "vuelve": "las hierbas del camino"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 10,
+   "alto": 0.8,
+   "crecer": [
+    5.01,
+    5.41
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_silverleaf01.glb"
+   ],
+   "puntos": [
+    [
+     0.8382,
+     0.78103,
+     0.85,
+     130
+    ]
+   ],
+   "vuelve": "su copia: el doble por planta"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 2,
+   "alto": 0.8,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_snakeroot.glb"
+   ],
+   "puntos": [
+    [
+     0.88,
+     0.71551,
+     0.85,
+     80
+    ]
+   ],
+   "vuelve": "las hierbas del camino"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 11,
+   "alto": 0.8,
+   "crecer": [
+    5.13,
+    5.53
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_snakeroot.glb"
+   ],
+   "puntos": [
+    [
+     0.8872,
+     0.71731,
+     0.85,
+     170
+    ]
+   ],
+   "vuelve": "su copia: el doble por planta"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 3,
+   "alto": 0.8,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_magebloom01.glb"
+   ],
+   "puntos": [
+    [
+     0.812,
+     0.71851,
+     0.85,
+     120
+    ]
+   ],
+   "vuelve": "las hierbas del camino"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 12,
+   "alto": 0.8,
+   "crecer": [
+    5.25,
+    5.65
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/bush_magebloom01.glb"
+   ],
+   "puntos": [
+    [
+     0.8192,
+     0.72031,
+     0.85,
+     210
+    ]
+   ],
+   "vuelve": "su copia: el doble por planta"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_minero_humano.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 1.7,
+   "mancha": 1.0,
+   "ancla": "minero",
+   "vuelve": "el minero del puesto",
+   "camina": [
+    [
+     0.0,
+     0.891,
+     0.77399
+    ],
+    [
+     1.24,
+     0.8735,
+     0.77024
+    ],
+    [
+     6.66,
+     0.873,
+     0.76979
+    ],
+    [
+     7.82,
+     0.8655,
+     0.77923
+    ],
+    [
+     8.47,
+     0.865,
+     0.77968
+    ],
+    [
+     9.64,
+     0.846,
+     0.78523
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Walk",
+     1.0
+    ],
+    [
+     1.24,
+     "Stand"
+    ],
+    [
+     2.7,
+     "EmoteTalkQuestion",
+     1,
+     false
+    ],
+    [
+     4.5,
+     "EmoteNo",
+     1,
+     false
+    ],
+    [
+     6.659999999999999,
+     "Walk",
+     1.0
+    ],
+    [
+     7.82,
+     "StandWound",
+     1,
+     false
+    ],
+    [
+     8.47,
+     "Walk",
+     1.0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/skillactivated/tradeskillnodes/copper_miningnode_01.glb",
+   "u": 0,
+   "v": 0,
+   "ancho": 0.6,
+   "mancha": false,
+   "ancla": "piedra",
+   "vuelve": "la piedra de cobre del puesto",
+   "dy": 1.2,
+   "camina": [
+    [
+     0.0,
+     0.892,
+     0.77519
+    ],
+    [
+     1.24,
+     0.8745,
+     0.77144
+    ],
+    [
+     6.66,
+     0.874,
+     0.77099
+    ],
+    [
+     7.82,
+     0.8665,
+     0.78043
+    ],
+    [
+     8.47,
+     0.866,
+     0.78088
+    ],
+    [
+     9.64,
+     0.847,
+     0.78643
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_granjero.glb",
+   "u": 0.818,
+   "v": 0.75225,
+   "alto": 1.75,
+   "giro": [
+    [
+     0,
+     12
+    ],
+    [
+     7.92,
+     12
+    ],
+    [
+     8.32,
+     20
+    ]
+   ],
+   "mancha": 1.0,
+   "ancla": "herbolario",
+   "anims": [
+    [
+     0,
+     "EmoteTalk"
+    ],
+    [
+     3.1,
+     "EmoteCheer",
+     1,
+     false
+    ],
+    [
+     4.3999999999999995,
+     "EmoteApplaud"
+    ],
+    [
+     6.56,
+     "EmoteTalkQuestion"
+    ],
+    [
+     7.92,
+     "EmoteCry"
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 5,
+   "alto": 3.2,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/trees/elwynntreecanopy01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/elwynntreecanopy03.glb",
+    "/videos/_kit_atlas3d/wx/world/azeroth/elwynn/passivedoodads/trees/elwynntreemid01.glb"
+   ],
+   "puntos": [
+    [
+     0.778,
+     0.68103,
+     3.7,
+     30
+    ],
+    [
+     0.812,
+     0.66304,
+     3.4,
+     110
+    ],
+    [
+     0.86,
+     0.65704,
+     3.8,
+     220
+    ],
+    [
+     0.902,
+     0.67503,
+     3.5,
+     310
+    ],
+    [
+     0.936,
+     0.70802,
+     3.3,
+     65
+    ],
+    [
+     0.758,
+     0.735,
+     3.6,
+     170
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/westfall/passivedoodads/barrel/westfallbarrel01.glb",
+   "u": 0.811,
+   "v": 0.738,
+   "alto": 0.8,
+   "giro": 30,
+   "mancha": 0.8
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.25,
+   "sol": [
+    [
+     0,
+     [
+      -30,
+      44,
+      30
+     ]
+    ],
+    [
+     9.34,
+     [
+      -40,
+      30,
+      28
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.3
+    ],
+    "fuerza": 0.06,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": [
+     [
+      0,
+      0.004
+     ],
+     [
+      7.92,
+      0.006
+     ],
+     [
+      9.34,
+      0.012
+     ]
+    ],
+    "base": 0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#e2d6a8",
+    "rayo": "#ffd998",
+    "rayos": [
+     [
+      0,
+      0.3
+     ],
+     [
+      9.34,
+      0.5
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.05,
+    "contraste": 1.06,
+    "sat": 1.03,
+    "vineta": 0.26,
+    "grano": 0.01,
+    "sombras": "#dce6f4",
+    "luces": "#fff0c8"
+   }
+  }
+ ]
+}

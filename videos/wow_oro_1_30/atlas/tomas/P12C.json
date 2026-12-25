@@ -1,0 +1,986 @@
+{
+ "estrella": "«El camino a nivel bajo es una excursión con tigres» → entre las hojas de la selva se abren unos ojos, y luego otros, y luego el tigre → principio 7",
+ "_nota": "P12C · n.º 12 Mascotas · frase p12_6",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 13.37,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro2.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 7
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 1.15,
+  "solTinte": 0.06
+ },
+ "mide_dy": true,
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.294,
+   "v": 0.7305,
+   "dist": 8.0,
+   "incl": 31,
+   "giro": 14,
+   "sobre": 0.8
+  },
+  {
+   "t": 1.78,
+   "u": 0.305,
+   "v": 0.729,
+   "dist": 7.4,
+   "incl": 30,
+   "giro": 6,
+   "sobre": 0.8
+  },
+  {
+   "t": 3.48,
+   "u": 0.3,
+   "v": 0.726,
+   "dist": 7.0,
+   "incl": 28,
+   "giro": 0,
+   "sobre": 1.0
+  },
+  {
+   "t": 4.14,
+   "u": 0.3,
+   "v": 0.7155,
+   "dist": 10.5,
+   "incl": 37,
+   "giro": -6,
+   "sobre": 0.7
+  },
+  {
+   "t": 5.4,
+   "u": 0.297,
+   "v": 0.729,
+   "dist": 6.6,
+   "incl": 29,
+   "giro": -8,
+   "sobre": 0.9
+  },
+  {
+   "t": 8.36,
+   "u": 0.301,
+   "v": 0.726,
+   "dist": 5.6,
+   "incl": 28,
+   "giro": 2,
+   "sobre": 1.0
+  },
+  {
+   "t": 8.91,
+   "u": 0.301,
+   "v": 0.7215,
+   "dist": 6.4,
+   "incl": 30,
+   "giro": 5,
+   "sobre": 0.9
+  },
+  {
+   "t": 10.04,
+   "u": 0.303,
+   "v": 0.65703,
+   "dist": 8.6,
+   "incl": 33,
+   "giro": 4,
+   "sobre": 0.7
+  },
+  {
+   "t": 11.3,
+   "u": 0.305,
+   "v": 0.63304,
+   "dist": 7.4,
+   "incl": 28,
+   "giro": -4,
+   "sobre": 0.8
+  },
+  {
+   "t": 12.18,
+   "u": 0.308,
+   "v": 0.62705,
+   "dist": 7.2,
+   "incl": 27,
+   "giro": -10,
+   "sobre": 0.8
+  },
+  {
+   "t": 13.37,
+   "u": 0.312,
+   "v": 0.61505,
+   "dist": 7.8,
+   "incl": 28,
+   "giro": -14,
+   "sobre": 0.8
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_oro_1_30/atlas/mapas/tuercespina_4k.jpg",
+   "relieve": 0,
+   "quema": 0.8,
+   "sat": 1.0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/human/passivedoodads/crates/replacecrate01.glb",
+   "u": 0.2872,
+   "v": 0.73125,
+   "alto": 0.7,
+   "giro": 93,
+   "mancha": 1.2,
+   "vuelve": "el mostrador"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/human/passivedoodads/crates/replacecrate01.glb",
+   "u": 0.3,
+   "v": 0.73125,
+   "alto": 0.7,
+   "giro": 87,
+   "mancha": 1.2,
+   "vuelve": "el mostrador",
+   "ancla": "mostrador"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/human/passivedoodads/crates/replacecrate01.glb",
+   "u": 0.3128,
+   "v": 0.73125,
+   "alto": 0.7,
+   "giro": 95,
+   "mancha": 1.2,
+   "vuelve": "el mostrador"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_goblin_subasta.glb",
+   "u": 0.3,
+   "v": 0.71625,
+   "alto": 1.75,
+   "giro": -90,
+   "mancha": 1.0,
+   "ancla": "goblin",
+   "anims": [
+    [
+     0,
+     "EmoteTalk"
+    ],
+    [
+     3.18,
+     "EmoteBow",
+     1,
+     false
+    ],
+    [
+     4.9,
+     "EmoteTalkExclamation"
+    ],
+    [
+     7.44,
+     "EmotePoint",
+     1,
+     false
+    ],
+    [
+     8.46,
+     "EmoteLaugh",
+     1,
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_granjero.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 1.75,
+   "mancha": 1.0,
+   "ancla": "novato",
+   "rumboSuave": 0.3,
+   "camina": [
+    [
+     0,
+     0.2755,
+     0.72975
+    ],
+    [
+     8.540000000000001,
+     0.2756,
+     0.7297
+    ],
+    [
+     9.34,
+     0.284,
+     0.69901
+    ],
+    [
+     9.94,
+     0.3005,
+     0.67352
+    ],
+    [
+     10.49,
+     0.3016,
+     0.66003
+    ],
+    [
+     11.5,
+     0.3065,
+     0.63304
+    ],
+    [
+     12.18,
+     0.3105,
+     0.61955
+    ],
+    [
+     13.569999999999999,
+     0.321,
+     0.59706
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "EmoteTalkQuestion"
+    ],
+    [
+     1.5799999999999998,
+     "EmoteWave",
+     1,
+     false
+    ],
+    [
+     3.84,
+     "EmoteTalk"
+    ],
+    [
+     8.16,
+     "EmoteTalkQuestion"
+    ],
+    [
+     8.540000000000001,
+     "Run",
+     1.0
+    ],
+    [
+     9.94,
+     "Walk",
+     1.1
+    ],
+    [
+     12.18,
+     "Run",
+     1.35
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_orco_nv1.glb",
+   "u": 0.3245,
+   "v": 0.72975,
+   "alto": 1.9,
+   "giro": 165,
+   "mancha": 1.05,
+   "t1": 10.34,
+   "ancla": "orco",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ],
+    [
+     1.7799999999999998,
+     "EmoteCheer",
+     1,
+     false
+    ],
+    [
+     3.6399999999999997,
+     "EmoteYes",
+     1,
+     false
+    ],
+    [
+     5.2,
+     "EmoteTalk"
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/azeroth/stranglethorn/activedoodads/cages/cage01.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.94,
+   "centrar": true,
+   "mancha": false,
+   "dy": [
+    [
+     0,
+     0.7
+    ],
+    [
+     0.48,
+     0.7
+    ],
+    [
+     0.76,
+     1.2
+    ],
+    [
+     1.03,
+     0.7
+    ],
+    [
+     1.43,
+     0.7
+    ],
+    [
+     1.68,
+     1.15
+    ],
+    [
+     1.93,
+     0.7
+    ],
+    [
+     13.37,
+     0.7
+    ]
+   ],
+   "camina": [
+    [
+     0.0,
+     0.2887,
+     0.7308
+    ],
+    [
+     0.48,
+     0.2888,
+     0.7308
+    ],
+    [
+     1.03,
+     0.2998,
+     0.7308
+    ],
+    [
+     1.43,
+     0.3,
+     0.7308
+    ],
+    [
+     1.93,
+     0.3112,
+     0.7308
+    ],
+    [
+     13.37,
+     0.31121,
+     0.7308
+    ]
+   ],
+   "t1": 10.34,
+   "ancla": "jaula"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/wow_oro_1_30/atlas/modelos/alfa/o1_gato_rex.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 0.4,
+   "mancha": false,
+   "dy": [
+    [
+     0,
+     0.7999999999999999
+    ],
+    [
+     0.48,
+     0.7999999999999999
+    ],
+    [
+     0.76,
+     1.3
+    ],
+    [
+     1.03,
+     0.7999999999999999
+    ],
+    [
+     1.43,
+     0.7999999999999999
+    ],
+    [
+     1.68,
+     1.25
+    ],
+    [
+     1.93,
+     0.7999999999999999
+    ],
+    [
+     13.37,
+     0.7999999999999999
+    ]
+   ],
+   "camina": [
+    [
+     0.0,
+     0.2897,
+     0.7308
+    ],
+    [
+     0.48,
+     0.2898,
+     0.7308
+    ],
+    [
+     1.03,
+     0.3008,
+     0.7308
+    ],
+    [
+     1.43,
+     0.301,
+     0.7308
+    ],
+    [
+     1.93,
+     0.3122,
+     0.7308
+    ],
+    [
+     13.37,
+     0.31221,
+     0.7308
+    ]
+   ],
+   "t1": 10.34,
+   "ancla": "gato",
+   "vuelve": "la mascota que se revende",
+   "anims": [
+    [
+     0,
+     "Stand"
+    ]
+   ]
+  },
+  {
+   "tipo": "torre",
+   "n": 20,
+   "u": 0.2938,
+   "v": 0.7323,
+   "dy": 0.7,
+   "radio": 0.26,
+   "cuenta": [
+    [
+     4.8,
+     0
+    ],
+    [
+     6.46,
+     20
+    ],
+    [
+     7.688,
+     20
+    ],
+    [
+     7.69,
+     19
+    ],
+    [
+     7.858,
+     19
+    ],
+    [
+     7.86,
+     18
+    ],
+    [
+     8.028,
+     18
+    ],
+    [
+     8.03,
+     17
+    ],
+    [
+     13.37,
+     17
+    ]
+   ],
+   "ancla": "paga",
+   "vuelve": "la paga: 20 monedas, y tres se van"
+  },
+  {
+   "tipo": "vuelo_moneda",
+   "de": [
+    0.2938,
+    0.7323,
+    1.6880000000000002
+   ],
+   "a": [
+    0.3034,
+    0.7293,
+    0.7
+   ],
+   "t0": 7.69,
+   "dur": 0.42,
+   "alto": 0.9,
+   "radio": 0.26,
+   "t1": 10.34,
+   "vuelve": "las tres del goblin",
+   "ancla": "comision"
+  },
+  {
+   "tipo": "vuelo_moneda",
+   "de": [
+    0.2938,
+    0.7323,
+    1.6360000000000001
+   ],
+   "a": [
+    0.3034,
+    0.7293,
+    0.752
+   ],
+   "t0": 7.86,
+   "dur": 0.42,
+   "alto": 0.9,
+   "radio": 0.26,
+   "t1": 10.34,
+   "vuelve": "las tres del goblin"
+  },
+  {
+   "tipo": "vuelo_moneda",
+   "de": [
+    0.2938,
+    0.7323,
+    1.584
+   ],
+   "a": [
+    0.3034,
+    0.7293,
+    0.8039999999999999
+   ],
+   "t0": 8.03,
+   "dur": 0.42,
+   "alto": 0.9,
+   "radio": 0.26,
+   "t1": 10.34,
+   "vuelve": "las tres del goblin"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 5,
+   "alto": 1.4,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/stranglethornfern01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/stranglethornfern04.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/stranglethornplant02.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/stranglethornplant04.glb"
+   ],
+   "puntos": [
+    [
+     0.27612,
+     0.66287,
+     1.22,
+     4
+    ],
+    [
+     0.27842,
+     0.65901,
+     1.0,
+     298
+    ],
+    [
+     0.3305,
+     0.66175,
+     1.08,
+     194
+    ],
+    [
+     0.32812,
+     0.66038,
+     1.05,
+     139
+    ],
+    [
+     0.28118,
+     0.64105,
+     1.14,
+     293
+    ],
+    [
+     0.28137,
+     0.63169,
+     1.09,
+     348
+    ],
+    [
+     0.28241,
+     0.61591,
+     1.13,
+     69
+    ],
+    [
+     0.3309,
+     0.64582,
+     1.29,
+     270
+    ],
+    [
+     0.33977,
+     0.64274,
+     1.14,
+     336
+    ],
+    [
+     0.30167,
+     0.58907,
+     1.33,
+     64
+    ],
+    [
+     0.30133,
+     0.58369,
+     1.24,
+     342
+    ],
+    [
+     0.34249,
+     0.62308,
+     1.38,
+     316
+    ],
+    [
+     0.34213,
+     0.61754,
+     1.47,
+     342
+    ],
+    [
+     0.3471,
+     0.61999,
+     1.57,
+     349
+    ],
+    [
+     0.30897,
+     0.56951,
+     1.36,
+     73
+    ],
+    [
+     0.34014,
+     0.606,
+     1.19,
+     329
+    ],
+    [
+     0.30408,
+     0.55812,
+     1.1,
+     217
+    ],
+    [
+     0.34747,
+     0.60988,
+     1.54,
+     237
+    ],
+    [
+     0.35114,
+     0.60921,
+     1.57,
+     66
+    ],
+    [
+     0.31767,
+     0.56468,
+     1.37,
+     275
+    ],
+    [
+     0.3553,
+     0.60917,
+     1.66,
+     40
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 6,
+   "alto": 2.6,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/strangleplant07.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/strangleplant09.glb"
+   ],
+   "puntos": [
+    [
+     0.30394,
+     0.5744,
+     2.4,
+     60
+    ],
+    [
+     0.3059,
+     0.54733,
+     3.0,
+     200
+    ],
+    [
+     0.35042,
+     0.60306,
+     2.4,
+     270
+    ],
+    [
+     0.30974,
+     0.55213,
+     2.7,
+     340
+    ],
+    [
+     0.3581,
+     0.61267,
+     3.0,
+     50
+    ]
+   ]
+  },
+  {
+   "tipo": "ojos_selva",
+   "pares": [
+    [
+     0.29,
+     0.62855,
+     0.75,
+     11.2
+    ],
+    [
+     0.3275,
+     0.61805,
+     0.9,
+     11.5
+    ],
+    [
+     0.2965,
+     0.60306,
+     0.65,
+     11.75
+    ],
+    [
+     0.325,
+     0.64054,
+     0.7,
+     11.9
+    ],
+    [
+     0.31,
+     0.58357,
+     0.8,
+     12.03
+    ],
+    [
+     0.283,
+     0.61505,
+     1.0,
+     12.18
+    ]
+   ],
+   "mira": [
+    [
+     10.04,
+     0.3016,
+     0.66003
+    ],
+    [
+     11.5,
+     0.3065,
+     0.63304
+    ],
+    [
+     13.37,
+     0.321,
+     0.59706
+    ]
+   ],
+   "tam": 0.3
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_tigre_joven.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 1.3,
+   "mancha": 1.2,
+   "t0": 11.38,
+   "ancla": "tigre",
+   "rumboSuave": 0.3,
+   "camina": [
+    [
+     11.38,
+     0.26245,
+     0.65743
+    ],
+    [
+     11.98,
+     0.281,
+     0.65253
+    ],
+    [
+     12.53,
+     0.298,
+     0.64804
+    ],
+    [
+     13.569999999999999,
+     0.313,
+     0.62255
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.0
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.2,
+   "sol": [
+    [
+     0,
+     [
+      -36,
+      44,
+      30
+     ]
+    ],
+    [
+     9.14,
+     [
+      -34,
+      40,
+      28
+     ]
+    ],
+    [
+     11.3,
+     [
+      -40,
+      16,
+      24
+     ]
+    ],
+    [
+     13.37,
+     [
+      -42,
+      12,
+      22
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.3
+    ],
+    "fuerza": 0.08,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": [
+     [
+      0,
+      0.004
+     ],
+     [
+      9.24,
+      0.005
+     ],
+     [
+      11.3,
+      0.02
+     ],
+     [
+      13.37,
+      0.026
+     ]
+    ],
+    "base": 0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#b9c48a",
+    "rayo": "#ffd998",
+    "rayos": [
+     [
+      0,
+      0.2
+     ],
+     [
+      11.3,
+      0.6
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.03,
+    "contraste": 1.06,
+    "sat": 1.03,
+    "vineta": 0.26,
+    "grano": 0.01,
+    "sombras": "#dce6f4",
+    "luces": "#ffeccd"
+   }
+  }
+ ]
+}

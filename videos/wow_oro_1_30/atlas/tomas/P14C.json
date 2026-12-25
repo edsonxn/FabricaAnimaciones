@@ -1,0 +1,493 @@
+{
+ "estrella": "«El mago ganó medio nivel» → la columna dorada de subir de nivel arranca con todo y se queda en la cintura: medio nivel → principio 7",
+ "_nota": "P14C · n.º 14 Jabalíes · frase p14_7",
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 6.82,
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro.js",
+  "/videos/wow_oro_1_30/atlas/capas_oro2.js"
+ ],
+ "fondo": "#1a130b",
+ "near": 0.05,
+ "far": 600,
+ "desenfoque": 6,
+ "sombra": {
+  "min": 7
+ },
+ "ambientacion": {
+  "sol": 1.5,
+  "relleno": 1.15,
+  "solTinte": 0.06
+ },
+ "mide_dy": true,
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.561,
+   "v": 0.482,
+   "dist": 9.0,
+   "incl": 28,
+   "giro": 24,
+   "sobre": 0.9
+  },
+  {
+   "t": 1.63,
+   "u": 0.551,
+   "v": 0.485,
+   "dist": 7.2,
+   "incl": 26,
+   "giro": 14,
+   "sobre": 0.9
+  },
+  {
+   "t": 3.1,
+   "u": 0.549,
+   "v": 0.485,
+   "dist": 6.8,
+   "incl": 27,
+   "giro": 4,
+   "sobre": 0.9
+  },
+  {
+   "t": 4.42,
+   "u": 0.5545,
+   "v": 0.488,
+   "dist": 7.6,
+   "incl": 29,
+   "giro": -8,
+   "sobre": 0.8
+  },
+  {
+   "t": 5.32,
+   "u": 0.5445,
+   "v": 0.4865,
+   "dist": 6.6,
+   "incl": 27,
+   "giro": -14,
+   "sobre": 0.95
+  },
+  {
+   "t": 6.82,
+   "u": 0.544,
+   "v": 0.4865,
+   "dist": 6.3,
+   "incl": 27,
+   "giro": -18,
+   "sobre": 0.95
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/wow_oro_1_30/atlas/mapas/durotar_4k.jpg",
+   "altura": "/videos/wow_oro_1_30/atlas/mapas/durotar_lomas.png",
+   "relieve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     1.3,
+     1.9
+    ],
+    [
+     6.82,
+     1.9
+    ]
+   ],
+   "segs": 520,
+   "falda": false,
+   "quema": 0.9,
+   "sat": 1.0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_trol_nv1.glb",
+   "u": 0.5325,
+   "v": 0.48725,
+   "alto": 1.8,
+   "giro": -2,
+   "mancha": 1.0,
+   "ancla": "mago",
+   "vuelve": "el mismo mago del puesto",
+   "anims": [
+    [
+     0,
+     "ReadySpellDirected"
+    ],
+    [
+     0.36999999999999994,
+     "MagSpellCastBothFront",
+     1.1,
+     false
+    ],
+    [
+     1.85,
+     "StandWound",
+     1,
+     false
+    ],
+    [
+     2.38,
+     "MagSpellCastBothFront",
+     1.05,
+     false
+    ],
+    [
+     3.75,
+     "ReadySpellDirected"
+    ],
+    [
+     4.59,
+     "EmoteCheer",
+     1.1,
+     false
+    ],
+    [
+     5.66,
+     "EmoteTalkQuestion",
+     1,
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/creatures/o1_jabali_durotar_mayor.glb",
+   "u": 0,
+   "v": 0,
+   "alto": 1.45,
+   "mancha": 1.2,
+   "ancla": "jabali",
+   "vuelve": "el jabalí del puesto",
+   "camina": [
+    [
+     0,
+     0.599,
+     0.47151
+    ],
+    [
+     1.68,
+     0.5625,
+     0.485
+    ],
+    [
+     3.2800000000000002,
+     0.56249,
+     0.485
+    ],
+    [
+     3.6,
+     0.56248,
+     0.485
+    ],
+    [
+     6.82,
+     0.56247,
+     0.485
+    ]
+   ],
+   "anims": [
+    [
+     0,
+     "Run",
+     1.2
+    ],
+    [
+     1.48,
+     "AttackUnarmed",
+     1.1,
+     false
+    ],
+    [
+     2.48,
+     "ParryUnarmed",
+     1,
+     false
+    ],
+    [
+     3.3,
+     "Death",
+     1.15,
+     false
+    ]
+   ]
+  },
+  {
+   "tipo": "dardo",
+   "vuelve": "el hechizo del mago del puesto",
+   "de": [
+    0.5395,
+    0.4868,
+    1.25
+   ],
+   "a": [
+    0.5696,
+    0.48034,
+    0.75
+   ],
+   "t0": 0.82,
+   "dur": 0.28,
+   "radio": 0.22
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.5696,
+   "v": 0.48034,
+   "t0": 1.1,
+   "n": 18,
+   "radio": 0.005,
+   "tam": 0.6,
+   "color": "#cfe9f5"
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.5625,
+   "v": 0.485,
+   "t0": 1.73,
+   "n": 40,
+   "radio": 0.008,
+   "tam": 0.9,
+   "color": "#d08a55"
+  },
+  {
+   "tipo": "dardo",
+   "vuelve": "el hechizo del mago del puesto",
+   "de": [
+    0.5415,
+    0.4868,
+    1.38
+   ],
+   "a": [
+    0.5575,
+    0.485,
+    0.8
+   ],
+   "t0": 3.0,
+   "dur": 0.28,
+   "radio": 0.22,
+   "color": "#a9e2ff",
+   "semilla": 9
+  },
+  {
+   "tipo": "polvo",
+   "u": 0.5625,
+   "v": 0.485,
+   "t0": 3.75,
+   "n": 36,
+   "radio": 0.01,
+   "tam": 1.0,
+   "color": "#d08a55"
+  },
+  {
+   "tipo": "haz_nivel",
+   "u": 0.5325,
+   "v": 0.48725,
+   "radio": 0.78,
+   "sube": [
+    [
+     4.82,
+     0
+    ],
+    [
+     5.2,
+     1.25
+    ],
+    [
+     5.42,
+     0.86
+    ],
+    [
+     5.62,
+     0.98
+    ],
+    [
+     6.82,
+     0.92
+    ]
+   ],
+   "op": [
+    [
+     4.84,
+     1
+    ],
+    [
+     6.82,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/wx/world/generic/human/passivedoodads/meat/bloodymeat01.glb",
+   "u": 0.5512,
+   "v": 0.50629,
+   "ancho": 0.95,
+   "giro": 40,
+   "t0": 4.17,
+   "entra": "cae",
+   "mancha": 0.9,
+   "ancla": "carne",
+   "vuelve": "lo que suelta cada jabalí"
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 5,
+   "alto": 2.8,
+   "crecer": [
+    -2,
+    -1
+   ],
+   "modelos": [
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/durotarpalm01.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/durotarpalm02.glb",
+    "/videos/wow_oro_1_30/atlas/modelos/alfa/durotarpalm03.glb"
+   ],
+   "puntos": [
+    [
+     0.5,
+     0.43,
+     2.6,
+     10
+    ],
+    [
+     0.594,
+     0.442,
+     2.7,
+     80
+    ],
+    [
+     0.572,
+     0.425,
+     2.6,
+     200
+    ],
+    [
+     0.503,
+     0.497,
+     2.8,
+     300
+    ]
+   ]
+  },
+  {
+   "tipo": "arboles",
+   "semilla": 3,
+   "medida": "mayor",
+   "alto": 1,
+   "modelos": [
+    "/videos/_kit_atlas3d/wx/world/kalimdor/durotar/passivedoodads/rocks/durotarrock01.glb",
+    "/videos/_kit_atlas3d/wx/world/kalimdor/durotar/passivedoodads/rocks/durotarrock03.glb",
+    "/videos/_kit_atlas3d/wx/world/kalimdor/durotar/passivedoodads/rocks/durotarrock04.glb"
+   ],
+   "puntos": [
+    [
+     0.515,
+     0.478,
+     1.4,
+     20
+    ],
+    [
+     0.578,
+     0.455,
+     1.3,
+     130
+    ],
+    [
+     0.576,
+     0.498,
+     1.0,
+     220
+    ],
+    [
+     0.509,
+     0.5,
+     1.2,
+     80
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.12,
+   "sol": [
+    [
+     0,
+     [
+      -34,
+      50,
+      34
+     ]
+    ],
+    [
+     6.82,
+     [
+      -28,
+      52,
+      34
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     0.8,
+     0.3
+    ],
+    "fuerza": 0.09,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": 0.005,
+    "base": 0,
+    "alto": 1.2,
+    "dia": 1.0,
+    "color": "#f0c79a",
+    "rayo": "#ffd998",
+    "rayos": [
+     [
+      0,
+      0.2
+     ],
+     [
+      6.82,
+      0.4
+     ]
+    ],
+    "max": 60,
+    "grumos": 0.6,
+    "g": 0.5
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.24,
+    "umbral": 0.8,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.02,
+    "contraste": 1.06,
+    "sat": 1.03,
+    "vineta": 0.26,
+    "grano": 0.01,
+    "sombras": "#dce6f4",
+    "luces": "#ffeccd"
+   }
+  }
+ ]
+}

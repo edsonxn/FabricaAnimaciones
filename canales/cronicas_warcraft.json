@@ -258,19 +258,21 @@
     {
       "id": "WZQBgTB3HNw",
       "titulo": "30 trucos para NUNCA quedarte sin ORO en WoW Forever",
-      "visibilidad": "privado",
+      "visibilidad": "public",
       "programado": "2026-11-20T15:00:00Z",
       "video": "wow_oro_forever",
       "nota": "15-nov-2026: subido y programado vie 20-nov 09:00 CDMX (hueco de canales), SIN Overgear (el usuario). 16-nov: miniatura de Flow aplicada (subastador goblin + montón de oro + tooltip «Saco de Oro» + «30 TRUCOS / NUNCA SIN ORO»; Nano Banana 2.1, al 2.º día Flow ya no bloqueó).",
-      "formato": "lista cuenta regresiva 30 puestos · 29:22 · cambia la variable «tema» (oro) sobre «20 errores del 30 al 60» · secuencia_yt + Applio Remy + 21 mapas con ruta (Wowhead Forever) + MG nuevos de economía (nucleo/mg_oro.py) + 9 comentarios (corrección de la doble especialización a 50 g) · OST de WoW · sin Overgear"
+      "formato": "lista cuenta regresiva 30 puestos · 29:22 · cambia la variable «tema» (oro) sobre «20 errores del 30 al 60» · secuencia_yt + Applio Remy + 21 mapas con ruta (Wowhead Forever) + MG nuevos de economía (nucleo/mg_oro.py) + 9 comentarios (corrección de la doble especialización a 50 g) · OST de WoW · sin Overgear",
+      "publicado": "2026-11-20T15:00:22Z"
     },
     {
       "video": "wow_ruta_forever",
       "id": "Rcu_3ztFANk",
       "titulo": "La RUTA del 1 al 60 en WoW Forever, zona por zona",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-11-23T15:00:00Z",
-      "formato": "guía-ruta 14 paradas por tramo de nivel (una variable sobre «20 errores del 30 al 60»: el formato) · 23:48 · secuencia_yt + Applio Remy + ~47 mapas reales con ruta (Wowhead Forever) + MG nuevos (mg_ruta: parada, curva_xp, bifurcacion) + 13 comentarios (3 burlas) + OST de WoW por zona · sin Overgear"
+      "formato": "guía-ruta 14 paradas por tramo de nivel (una variable sobre «20 errores del 30 al 60»: el formato) · 23:48 · secuencia_yt + Applio Remy + ~47 mapas reales con ruta (Wowhead Forever) + MG nuevos (mg_ruta: parada, curva_xp, bifurcacion) + 13 comentarios (3 burlas) + OST de WoW por zona · sin Overgear",
+      "publicado": "2026-11-23T15:00:32Z"
     },
     {
       "video": "wow_errores_60",
@@ -300,48 +302,52 @@
       "video": "wow_oro_30_50",
       "id": "CbnudYROkzs",
       "titulo": "15 FARMEOS de ORO del 30 al 50 en WoW Forever",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-12-01T15:00:00Z",
       "formato": "lista cuenta regresiva 15 puestos · 25:22 · FARMEOS de oro de mundo abierto del 30 al 50 (una variable sobre «30 trucos de ORO»: trucos → lugares) · secuencia_yt + Applio Remy + kit de 4 estilos con los cambios del 25-nov (mapas originales con ícono, madera, caras, tooltips Wowhead) + FICHA DEL FARMEO por puesto + 11 MG nuevos (nucleo/mg_oro.py) + 7 recreaciones Flow + 10 comentarios (2 burlas, 1 queja justa) · OST de WoW por zona · Overgear /CRONICAS/8 tras el #14 (4:32)",
       "prueba": "tema: farmeos por lugar y nivel para el tramo 30-50 (donde está la audiencia); empaque nuevo sin el orco (miniatura «40 ORO POR HORA» con el destripador negro)",
       "nota": "30-nov-2026: ADELANTADO al mar 1-dic 09:00 CDMX por orden del usuario (el canal quedaba 5 días parado y el oro es el tema más fuerte) con el enlace http://overgear.s.gy/CRONICAS/6 (repesca de wow_errores_60, 7 508 vistas a 5 días; punto 1.8 del contrato: mismo enlace suma vistas). El /8 del vie 4-dic lo lleva un video NUEVO. Descripción con enlace a KBjKYFGR05k. 26-nov-2026: subido y programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt, promoción pagada. Overgear campaña 3, integración 3 (http://overgear.s.gy/CRONICAS/8, CRONICAS10). Monetización activada («Comprobando») + mid-roll + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»).",
-      "patrocinio": "Overgear: http://overgear.s.gy/CRONICAS/6 (repesca), código CRONICAS10, promoción pagada"
+      "patrocinio": "Overgear: http://overgear.s.gy/CRONICAS/6 (repesca), código CRONICAS10, promoción pagada",
+      "publicado": "2026-12-01T15:00:01Z"
     },
     {
       "video": "wow_ajustes_macros",
       "id": "aXOdk80YkMc",
       "titulo": "30 AJUSTES y MACROS que DEBES poner en WoW Forever",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-12-04T15:00:00Z",
       "subido": "2026-11-30T16:25:00-06:00",
       "formato": "lista cuenta regresiva 30 puestos · 27:14 · AJUSTES del propio juego + MACROS (una variable sobre «20 ADD-ONS»: add-ons → ajustes y macros) · secuencia_yt + Applio Remy + kit de 4 estilos + FICHA DEL AJUSTE/MACRO por puesto (texto copiable) + 6 MG nuevos (nucleo/mg_macros.py) + 3 recreaciones Flow + voz de error del juego en español (p30) + comentarios · OST de WoW",
       "patrocinio": "Overgear campaña 3, integración 3: http://overgear.s.gy/CRONICAS/8, código CRONICAS10, promoción pagada; promo tras el #29 (3:20)",
       "prueba": "tema: ajustes y macros (interfaz = categoría más fuerte en español, ×6,8); empaque nuevo sin el orco",
-      "nota": "30-nov-2026: producido en una sesión (orden del usuario: «puedes ponerte a producirlo») y subido privado, programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt y todas las macros en la descripción. Anuncios ACTIVADOS + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»); mid-roll tras la versión SD."
+      "nota": "30-nov-2026: producido en una sesión (orden del usuario: «puedes ponerte a producirlo») y subido privado, programado vie 4-dic 09:00 CDMX con miniatura Flow A (B en salida/miniatura_b.jpg), .srt y todas las macros en la descripción. Anuncios ACTIVADOS + cuestionario (solo Violencia 1.ª = «Adecuado para anuncios»); mid-roll tras la versión SD.",
+      "publicado": "2026-12-04T15:00:10Z"
     },
     {
       "video": "wow_ruta_profesiones",
       "id": "MGJ5EV8bi1U",
       "titulo": "La RUTA de PROFESIONES del 1 al 300 en WoW Forever",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-11-29T15:00:00Z",
       "subido": "2026-11-26T20:50:00-06:00",
       "formato": "guía-ruta de las 12 profesiones del 1 al 300 · 32:52 · secuencia_yt + Applio Remy + mapas originales con ícono en cada punto (original v0/v1/v2, oro, madera) + LISTA DE COMPRAS por tramo en cada parada + tooltips reales de Wowhead Forever + MG nuevos (nucleo/mg_prof.py) + 8 comentarios · OST de WoW",
       "patrocinio": "Overgear campaña 3, integración 2: http://overgear.s.gy/CRONICAS/7, código CRONICAS10, promoción pagada; promo entre la parada 1 (minería) y la 2 (4:40-5:55)",
-      "nota": "26-nov-2026: rehecho tras la revisión del usuario y subido como video nuevo; programado dom 29-nov 09:00 CDMX con miniatura Flow y .srt; anuncios ACTIVADOS + cuestionario (Adecuado para anuncios) + mid-roll comprobado al recargar; yt monetizado hecho."
+      "nota": "26-nov-2026: rehecho tras la revisión del usuario y subido como video nuevo; programado dom 29-nov 09:00 CDMX con miniatura Flow y .srt; anuncios ACTIVADOS + cuestionario (Adecuado para anuncios) + mid-roll comprobado al recargar; yt monetizado hecho.",
+      "publicado": "2026-11-29T15:00:00Z"
     },
     {
       "video": "wow_bandas_9dic",
       "id": "4dUAERt6t44",
       "titulo": "Las 3 BANDAS de WoW Forever que abren el 9 de DIC",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-12-07T15:00:00Z",
       "subido": "2026-12-05T15:35:00-06:00",
       "formato": "guía de las 3 bandas nuevas en el mapa · 27:04 · Cavernas del Túmulo (10, 8 jefes), Cima Hyjal (20, 13 jefes), Guarida de Onyxia (40) + cadena del Amuleto Pirodraco Alianza/Horda · secuencia_yt + KIT ATLAS 3D (14 tomas K1-K10: mapa M original con letras, losas con glow, minis de wow.export, U13-U16) con clips reales intercalados + tooltips Wowhead Forever + comentarios · OST de WoW",
       "voz": "SOLO 2 voces (5-dic, pedido del usuario): el Profeta ~75 % + Remy Eleven ~25 %; el Humano tras el Telón (voz clonada del usuario) explica el cambio justo después de Overgear (7:45). Sin Oliver, sin votación, sin relevos",
       "patrocinio": "Overgear: http://overgear.s.gy/CRONICAS/7 (repesca; movido del /9 el 5-dic), código CRONICAS10, promoción pagada; promo entre el 1.º y 2.º punto",
       "prueba": "tema: noticia de las bandas del 9-dic con la fecha en el título; primer video completo con el Kit Atlas 3D; miniatura v2 «ONYXIA VUELVE» + logo real de WoW Forever (el texto ya no repite el título)",
-      "nota": "5-dic-2026 15:35: RESUBIDO A MANO por el usuario en Studio como 4dUAERt6t44 (RUkxU3EqIf0 se atoró 3 h en processing tras el corte SSL; él lo borró junto con el fantasma wP3b4F3d9L4); metadatos, miniatura, .srt y promoción pagada con yt aplicar; programado 2026-12-07T15:00Z. — 5-dic-2026 (noche): MOVIDO al lun 7-dic 09:00 CDMX (2026-12-07T15:00Z) por orden del usuario con el enlace http://overgear.s.gy/CRONICAS/7 (repesca de profesiones, 8 947 vistas a 6 días); el mié 9-dic lleva un video NUEVO con /9 (se hace el mar 8 con el reinicio). — 5-dic-2026: REHECHO a 2 voces (Profeta 75 % / Remy 25 %, Humano tras Overgear; fuera Oliver, la votación y los relevos) y resubido como 4dUAERt6t44, mismo hueco mié 9-dic 09:00 CDMX; el anterior awvYmLcPzBI se BORRÓ con OK del usuario. Miniatura v2 «ONYXIA VUELVE», .srt y promoción pagada por API; monetización y pantalla final en Studio. — 4-dic: primera versión (awvYmLcPzBI) con 9 arreglos de revisar-master (nucleo/rehacer_tramos.py)."
+      "nota": "5-dic-2026 15:35: RESUBIDO A MANO por el usuario en Studio como 4dUAERt6t44 (RUkxU3EqIf0 se atoró 3 h en processing tras el corte SSL; él lo borró junto con el fantasma wP3b4F3d9L4); metadatos, miniatura, .srt y promoción pagada con yt aplicar; programado 2026-12-07T15:00Z. — 5-dic-2026 (noche): MOVIDO al lun 7-dic 09:00 CDMX (2026-12-07T15:00Z) por orden del usuario con el enlace http://overgear.s.gy/CRONICAS/7 (repesca de profesiones, 8 947 vistas a 6 días); el mié 9-dic lleva un video NUEVO con /9 (se hace el mar 8 con el reinicio). — 5-dic-2026: REHECHO a 2 voces (Profeta 75 % / Remy 25 %, Humano tras Overgear; fuera Oliver, la votación y los relevos) y resubido como 4dUAERt6t44, mismo hueco mié 9-dic 09:00 CDMX; el anterior awvYmLcPzBI se BORRÓ con OK del usuario. Miniatura v2 «ONYXIA VUELVE», .srt y promoción pagada por API; monetización y pantalla final en Studio. — 4-dic: primera versión (awvYmLcPzBI) con 9 arreglos de revisar-master (nucleo/rehacer_tramos.py).",
+      "publicado": "2026-12-07T15:00:19Z"
     },
     {
       "video": "wow_oro_60",
@@ -359,58 +365,75 @@
       "video": "wow_oro_60",
       "id": "R6p4eFZNHig",
       "titulo": "ORO al 60 en WoW Forever: 15 FARMEOS para tu ÉPICA",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-12-09T18:00:00Z",
       "subido": "2026-12-09T11:23:00-06:00",
-      "formato": "guía de oro al 60 v2 · 27:07 · secuencia_yt + Kit Atlas 3D solo de gancho (at_gancho, at_regla, at_p15 = 139 s = 9 %, todo al inicio) + clips reales + MG; Overgear coaching (CRONICAS10); voz el Profeta; reemplaza al nZTgQoTPs0w (desprogramado el 8-dic)"
+      "formato": "guía de oro al 60 v2 · 27:07 · secuencia_yt + Kit Atlas 3D solo de gancho (at_gancho, at_regla, at_p15 = 139 s = 9 %, todo al inicio) + clips reales + MG; Overgear coaching (CRONICAS10); voz el Profeta; reemplaza al nZTgQoTPs0w (desprogramado el 8-dic)",
+      "publicado": "2026-12-09T18:00:17Z"
     },
     {
       "video": "wow_raros_20_50",
       "id": "3eZypEU_MiY",
       "titulo": "20 RAROS del 20 al 50 que DEBES cazar en WoW Forever",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-12-12T15:00:00Z",
       "subido": "2026-12-11T09:31:00-06:00",
       "formato": "top 20 raros nivel 20-50 · 24:30 · secuencia_yt + toma Atlas de gancho + clip del RARO en cada beat (§R69, 126 clips cambiados) + MG nuevas (raro_grande para los 3 sin video, bolsas, ficha) + comentarios · OST de WoW",
       "voz": "Remy Eleven",
       "patrocinio": "Overgear: http://overgear.s.gy/CRONICAS/9 (repesca), código CRONICAS10, promoción pagada",
-      "nota": "11-dic-2026: subido por API, programado sáb 12-dic 09:00 CDMX; miniatura Flow propuesta 4 (Humar, la eligió el usuario); idiomas en-US/pt-BR/ar con título, descripción y miniatura (Studio, comprobado al recargar); anuncios ACTIVADOS + mid-roll + cuestionario (Violencia 1.ª) guardado → «Comprobando»; yt monetizado hecho."
+      "nota": "11-dic-2026: subido por API, programado sáb 12-dic 09:00 CDMX; miniatura Flow propuesta 4 (Humar, la eligió el usuario); idiomas en-US/pt-BR/ar con título, descripción y miniatura (Studio, comprobado al recargar); anuncios ACTIVADOS + mid-roll + cuestionario (Violencia 1.ª) guardado → «Comprobando»; yt monetizado hecho.",
+      "publicado": "2026-12-12T15:00:07Z"
     },
     {
       "video": "wow_16dic",
       "id": "PllCbjC-1nM",
       "titulo": "15 TRUCOS para subir del 30 al 50 RÁPIDO en WoW Forever",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-12-16T15:00:00Z",
       "subido": "2026-12-13T16:40:00-06:00",
       "formato": "top 15 trucos nivel 30-50 · 21:10 · secuencia_yt solo gameplay (§R71) + 12 tomas Atlas 3D (21 %, §R64) + MG con placa legible (§R72) + 8 comentarios · OST de WoW",
       "voz": "el Profeta (ElevenLabs, cuenta 4)",
       "patrocinio": "Overgear 5.ª y última integración (coaching), /CRONICAS/10, código CRONICAS10, promoción pagada",
-      "nota": "13-dic-2026: MASTER v3 tras las correcciones del usuario (clips sin tarjetas/caras de otros canales, sellos legibles, sskilld «dos palabras», orco del gancho); subido por API, programado mié 16-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Pendiente Studio: miniaturas por idioma, monetización mid-roll, A/B miniatura_b."
+      "nota": "13-dic-2026: MASTER v3 tras las correcciones del usuario (clips sin tarjetas/caras de otros canales, sellos legibles, sskilld «dos palabras», orco del gancho); subido por API, programado mié 16-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Pendiente Studio: miniaturas por idioma, monetización mid-roll, A/B miniatura_b.",
+      "publicado": "2026-12-16T15:00:03Z"
     },
     {
       "video": "wow_hardcore_reglas",
       "id": "84cjibR6U-w",
       "titulo": "15 REGLAS para SOBREVIVIR al Hardcore de WoW Forever",
-      "visibilidad": "private",
+      "visibilidad": "public",
       "programado": "2026-12-21T15:00:00Z",
       "subido": "2026-12-17T09:10:00-06:00",
       "formato": "top 15 reglas Hardcore · 20:10 · secuencia_yt solo gameplay + Kit Atlas 3D 270 s (23 %) + MG mg_hardcore + 7 comentarios · OST de WoW",
       "voz": "el Profeta (ElevenLabs, cuenta 1)",
       "patrocinio": "ninguno (campaña Overgear cerrada)",
-      "nota": "17-dic-2026: música Lyria reemplazada por OST (§R19); 018/097 recortados a mano; subido por API, programado lun 21-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Pendiente Studio: miniaturas por idioma, monetización mid-roll, A/B miniatura_b."
+      "nota": "17-dic-2026: música Lyria reemplazada por OST (§R19); 018/097 recortados a mano; subido por API, programado lun 21-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Pendiente Studio: miniaturas por idioma, monetización mid-roll, A/B miniatura_b.",
+      "publicado": "2026-12-21T15:00:11Z"
     },
     {
       "video": "wow_premios_viaje",
       "id": "Hdn0w6qBLNo",
       "titulo": "10 PREMIOS de WoW Forever que valen el VIAJE",
-      "visibilidad": "private",
-      "programado": "2026-12-26T15:00:00Z",
+      "visibilidad": "public",
+      "programado_original": "2026-12-26T15:00:00Z",
       "subido": "2026-12-22T21:31:00-06:00",
       "formato": "top 10 premios de misión · 13:45 · secuencia_yt + Kit Atlas 3D 33 tomas (50 %, excepción pedida por el usuario) + 89 letreros + mg_viaje (pasaporte) + 7 comentarios · OST de WoW",
       "voz": "Remy Eleven (ElevenLabs)",
       "patrocinio": "ninguno",
-      "nota": "22-dic-2026: subido por API, programado sáb 26-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Primer video con Atlas al 50 %: comparar su retención con wow_hardcore_reglas (23 %)."
+      "nota": "22-dic-2026: subido por API, programado sáb 26-dic 09:00 CDMX; idiomas en-US/pt-BR/ar título+descripción por API. Primer video con Atlas al 50 %: comparar su retención con wow_hardcore_reglas (23 %). 25-dic-2026: Edson lo hizo PÚBLICO el vie 25-dic 12:48 CDMX, un día antes de lo programado; medir la retención desde ese día.",
+      "publicado": "2026-12-25T18:48:07Z"
+    },
+    {
+      "video": "wow_oro_1_30",
+      "id": "UZR5sj-hz_E",
+      "titulo": "15 FARMEOS de ORO del 1 al 30 en WoW Forever",
+      "visibilidad": "private",
+      "programado": "2026-12-29T15:00:00Z",
+      "subido": "2026-12-25T16:20:00-06:00",
+      "formato": "top 15 farmeos de oro nivel 1-30 · 26:25 · secuencia_yt + Kit Atlas 3D 24 tomas (23 %) + mg_farmeo + 7 comentarios · OST de WoW",
+      "voz": "el Profeta (ElevenLabs)",
+      "patrocinio": "ninguno",
+      "nota": "25-dic-2026: subido por API, programado mar 29-dic 09:00 CDMX; idiomas en-US/pt-BR/ar/id/ru título+descripción por API. Pendiente: prueba A/B de miniatura (la arma la sesión Fabrica)."
     }
   ],
   "ideas": {

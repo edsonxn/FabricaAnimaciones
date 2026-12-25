@@ -1,0 +1,14 @@
+academia	https://static.wikia.nocookie.net/eldenring/images/7/73/ER_Official_Gameplay_Reveal_Trailer_Raya_Lucaria.png/revision/latest?cb=20231114053136
+gran_biblioteca	https://static.wikia.nocookie.net/eldenring/images/b/b7/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/revision/latest?cb=20230710170433
+ruinas_camino	https://static.wikia.nocookie.net/eldenring/images/7/7e/Eldenringwaypoint.jpeg/revision/latest?cb=20230309210625
+ruinas_perdicion	https://static.wikia.nocookie.net/eldenring/images/6/6e/Eldenringwitchbane.jpeg/revision/latest?cb=20230309212111
+escondite_sellia	https://static.wikia.nocookie.net/eldenring/images/5/58/ER_Sellia_Hideaway.png/revision/latest?cb=20230527120413
+sellia	https://static.wikia.nocookie.net/eldenring/images/0/01/ER_Sellia%2C_Town_of_Sorcery.png/revision/latest?cb=20230521114603
+aldea_ermitano	https://static.wikia.nocookie.net/eldenring/images/d/d4/ER_Hermit_Village.png/revision/latest?cb=20230714232437
+monte_gelmir	https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Mt_Gelmir.png/revision/latest?cb=20230717135942
+peninsula_llorosa	https://static.wikia.nocookie.net/eldenring/images/b/b4/ER_Weeping_Peninsula.png/revision/latest?cb=20230717141705
+torre_seluvis	https://static.wikia.nocookie.net/eldenring/images/5/54/Seluvis_Rise.png/revision/latest?cb=20230408011355
+tres_hermanas	https://static.wikia.nocookie.net/eldenring/images/8/86/The_Three_sister.png/revision/latest?cb=20230408005146
+castillo_melena	https://static.wikia.nocookie.net/eldenring/images/b/bd/ER_Redmane_Castle.png/revision/latest?cb=20230709182529
+liurnia	https://static.wikia.nocookie.net/eldenring/images/d/d4/ER_Liurnia_Lake-Facing_Cliffs_Panorama.png/revision/latest?cb=20230514131726
+caelid	https://static.wikia.nocookie.net/eldenring/images/9/99/ER_Caelid_Gael_Panorama.png/revision/latest?cb=20230514131804

@@ -1,0 +1,597 @@
+{
+ "desenfoque": 6,
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "modulos": [
+  "/videos/er_sellen_atrocidades/atlas/capas_sl.js",
+  "/videos/er_sellen_atrocidades/atlas/capas_sl2.js",
+  "/videos/er_sellen_atrocidades/atlas/capas_sl3.js",
+  "/nucleo/atlas3d/capas_pro.js"
+ ],
+ "near": 0.1,
+ "far": 400,
+ "sol": [
+  -40,
+  60,
+  34
+ ],
+ "sombra": {
+  "min": 5
+ },
+ "ambientacion": {
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 1.16,
+  "relleno": 0.66,
+  "tonemap": true,
+  "vineta": 0.26,
+  "rim": {
+   "color": "#a4c8f5",
+   "int": 0.4
+  }
+ },
+ "anclas": {
+  "posta": [
+   0.4399,
+   0.7972,
+   0.5
+  ],
+  "academia": [
+   0.1907,
+   0.5422,
+   2.0
+  ]
+ },
+ "estrella": [
+  "«ABAJO… una puerta, un cuarto con velas» → el pedazo de mapa se levanta como la tapa de una caja y dentro está el sótano → principio 2",
+  "«nunca ves lo que hay DEBAJO» → le quitas la máscara de piedra y debajo hay otra, y otra más → principio 3",
+  "«la EXPULSARON de la Academia» → su cabeza de piedra sale despedida de la Academia, rebota dos veces y rueda → principio 1",
+  "«una BRUJA y una APÓSTATA» → las dos palabras quedan quemadas a hierro candente en el papel → principio 1"
+ ],
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 40.374,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/er/ti_mundo_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "sotano_sl",
+   "estrella": true,
+   "u": 0.4399,
+   "v": 0.7972,
+   "ancho": 3.4,
+   "fondo": 2.3,
+   "alto": 1.05,
+   "textura": "/videos/_kit_atlas3d/mapas/er/ti_mundo_8k.jpg",
+   "t0": 6.7,
+   "tAbre": 7.2,
+   "tPuerta": 13.17,
+   "velas": [
+    14.86,
+    15.02,
+    15.18,
+    15.34,
+    15.5,
+    15.66
+   ],
+   "tGolpe": 10.94,
+   "tCierra": 38.407,
+   "ancla": "caja",
+   "marcas": [
+    {
+     "t0": 10.94,
+     "que": "golpe"
+    },
+    {
+     "t0": 13.17,
+     "que": "puerta"
+    },
+    {
+     "t0": 14.86,
+     "que": "velas"
+    },
+    {
+     "t0": 38.407,
+     "que": "se_cierra"
+    }
+   ]
+  },
+  {
+   "tipo": "figura_sl",
+   "imagen": "/videos/er_sellen_atrocidades/atlas/fotos/calabazudo.png",
+   "u": 0.4321,
+   "v": 0.79826,
+   "alto": 1.02,
+   "t0": 7.9,
+   "entra": 0.5,
+   "t1": 19.727,
+   "ancla": "lunatico",
+   "luzPropia": 0.3,
+   "dy": [
+    [
+     8.25,
+     0.05
+    ],
+    [
+     9.83,
+     0.05
+    ],
+    [
+     10.28,
+     0.42
+    ],
+    [
+     10.91,
+     0.02
+    ],
+    [
+     11.29,
+     0.05
+    ]
+   ],
+   "ladeo": [
+    [
+     9.83,
+     0
+    ],
+    [
+     10.28,
+     14
+    ],
+    [
+     10.91,
+     -24
+    ],
+    [
+     11.69,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "figura_sl",
+   "imagen": "/videos/er_sellen_atrocidades/atlas/fotos/sellen_pie2.png",
+   "u": 0.4497,
+   "v": 0.79424,
+   "alto": 0.88,
+   "t0": 15.94,
+   "entra": 0.5,
+   "t1": 20.277,
+   "ancla": "sellen",
+   "luzPropia": 0.6,
+   "dy": 0.05
+  },
+  {
+   "tipo": "figura_sl",
+   "imagen": "/videos/er_sellen_atrocidades/atlas/fotos/sellen_pie2.png",
+   "u": 0.4497,
+   "v": 0.79424,
+   "alto": 0.88,
+   "t0": 36.707,
+   "entra": 0.4,
+   "t1": 38.757,
+   "luzPropia": 0.6,
+   "dy": 0.05,
+   "vuelve": "«quieres aprender de ella»: sigue en su cuarto"
+  },
+  {
+   "tipo": "mascaras_sl",
+   "estrella": true,
+   "imagen": "/videos/er_sellen_atrocidades/atlas/fotos/mascara_frente.png",
+   "u": 0.4497,
+   "v": 0.80024,
+   "dy": 1.14,
+   "alto": 1.15,
+   "n": 5,
+   "t0": 19.827,
+   "cada": 0.62,
+   "t1": 26.429,
+   "ancla": "mascara"
+  },
+  {
+   "tipo": "expulsa_sl",
+   "estrella": true,
+   "imagen": "/videos/er_sellen_atrocidades/atlas/fotos/mascara_frente.png",
+   "de": [
+    0.1907,
+    0.5422
+   ],
+   "a": [
+    0.262,
+    0.64
+   ],
+   "t0": 29.657,
+   "dur": 2.2,
+   "arco": 6.5,
+   "alto": 2.6,
+   "color": "#a7d8b8",
+   "t1": 37.407,
+   "ancla": "cabeza"
+  },
+  {
+   "tipo": "polvo",
+   "t0": 29.607,
+   "dur": 1.0,
+   "poligono": [
+    [
+     0.2067,
+     0.5422
+    ],
+    [
+     0.2065,
+     0.545
+    ],
+    [
+     0.2057,
+     0.5477
+    ],
+    [
+     0.2046,
+     0.5502
+    ],
+    [
+     0.203,
+     0.5525
+    ],
+    [
+     0.201,
+     0.5545
+    ],
+    [
+     0.1987,
+     0.5561
+    ],
+    [
+     0.1962,
+     0.5572
+    ],
+    [
+     0.1935,
+     0.558
+    ],
+    [
+     0.1907,
+     0.5582
+    ],
+    [
+     0.1879,
+     0.558
+    ],
+    [
+     0.1852,
+     0.5572
+    ],
+    [
+     0.1827,
+     0.5561
+    ],
+    [
+     0.1804,
+     0.5545
+    ],
+    [
+     0.1784,
+     0.5525
+    ],
+    [
+     0.1768,
+     0.5502
+    ],
+    [
+     0.1757,
+     0.5477
+    ],
+    [
+     0.1749,
+     0.545
+    ],
+    [
+     0.1747,
+     0.5422
+    ],
+    [
+     0.1749,
+     0.5394
+    ],
+    [
+     0.1757,
+     0.5367
+    ],
+    [
+     0.1768,
+     0.5342
+    ],
+    [
+     0.1784,
+     0.5319
+    ],
+    [
+     0.1804,
+     0.5299
+    ],
+    [
+     0.1827,
+     0.5283
+    ],
+    [
+     0.1852,
+     0.5272
+    ],
+    [
+     0.1879,
+     0.5264
+    ],
+    [
+     0.1907,
+     0.5262
+    ],
+    [
+     0.1935,
+     0.5264
+    ],
+    [
+     0.1962,
+     0.5272
+    ],
+    [
+     0.1987,
+     0.5283
+    ],
+    [
+     0.201,
+     0.5299
+    ],
+    [
+     0.203,
+     0.5319
+    ],
+    [
+     0.2046,
+     0.5342
+    ],
+    [
+     0.2057,
+     0.5367
+    ],
+    [
+     0.2065,
+     0.5394
+    ]
+   ],
+   "n": 60,
+   "trozos": 10,
+   "tam": 0.9,
+   "vel": 1.2,
+   "sube": 1.4,
+   "color": "#c9bfa8",
+   "semilla": 9
+  },
+  {
+   "tipo": "hierro_sl",
+   "estrella": true,
+   "t0": 34.057,
+   "t1": 37.507,
+   "marcas": [
+    {
+     "texto": "BRUJA",
+     "pts": [
+      0.232,
+      0.6975
+     ],
+     "t0": 34.057,
+     "tam": 9.5,
+     "giro": 7
+    },
+    {
+     "texto": "APÓSTATA",
+     "pts": [
+      0.247,
+      0.733
+     ],
+     "t0": 34.957,
+     "tam": 10.5,
+     "giro": -5
+    }
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.2,
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0.35,
+    "alto": 0.8,
+    "dia": 1,
+    "color": "#a89c86",
+    "rayo": "#ffe9c4",
+    "rayos": 0.45,
+    "horizonte": 0,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1,
+    "sol": 0.016
+   },
+   "bloom": {
+    "k": 0.28,
+    "umbral": 0.78,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1,
+    "contraste": 1.04,
+    "sat": 0.97,
+    "vineta": 0.28,
+    "grano": 0.01,
+    "sombras": "#e6ecf5",
+    "luces": "#ffeccc"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.4299,
+   "v": 0.7772,
+   "dist": 34,
+   "incl": 58,
+   "giro": 0
+  },
+  {
+   "t": 3.899,
+   "u": 0.4399,
+   "v": 0.7952,
+   "dist": 13,
+   "incl": 50,
+   "giro": -8
+  },
+  {
+   "t": 6.899,
+   "u": 0.4399,
+   "v": 0.7972,
+   "dist": 9.0,
+   "incl": 48,
+   "giro": -10,
+   "y": 0.3
+  },
+  {
+   "t": 8.75,
+   "u": 0.4379,
+   "v": 0.7982,
+   "dist": 6.6,
+   "incl": 38,
+   "giro": -12,
+   "y": 0.65
+  },
+  {
+   "t": 10.99,
+   "u": 0.4341,
+   "v": 0.7972,
+   "dist": 5.0,
+   "incl": 34,
+   "giro": -7,
+   "y": 0.65
+  },
+  {
+   "t": 13.67,
+   "u": 0.4429,
+   "v": 0.7972,
+   "dist": 5.6,
+   "incl": 38,
+   "giro": 6,
+   "y": 0.6
+  },
+  {
+   "t": 16.89,
+   "u": 0.4497,
+   "v": 0.79424,
+   "dist": 3.0,
+   "incl": 32,
+   "giro": 8,
+   "y": 0.6
+  },
+  {
+   "t": 20.627,
+   "u": 0.4497,
+   "v": 0.79724,
+   "dist": 5.7,
+   "incl": 38,
+   "giro": 3,
+   "y": 1.6
+  },
+  {
+   "t": 25.829,
+   "u": 0.4497,
+   "v": 0.79724,
+   "dist": 6.3,
+   "incl": 38,
+   "giro": -7,
+   "y": 1.62
+  },
+  {
+   "t": 29.459,
+   "u": 0.2087,
+   "v": 0.5722,
+   "dist": 24,
+   "incl": 48,
+   "giro": 9,
+   "y": 1.8
+  },
+  {
+   "t": 30.207,
+   "u": 0.2167,
+   "v": 0.5822,
+   "dist": 25,
+   "incl": 48,
+   "giro": 7,
+   "y": 2.6
+  },
+  {
+   "t": 31.647,
+   "u": 0.25,
+   "v": 0.636,
+   "dist": 19,
+   "incl": 49,
+   "giro": 0,
+   "y": 1.2
+  },
+  {
+   "t": 34.307,
+   "u": 0.238,
+   "v": 0.703,
+   "dist": 23,
+   "incl": 56,
+   "giro": -2
+  },
+  {
+   "t": 35.507,
+   "u": 0.243,
+   "v": 0.716,
+   "dist": 22,
+   "incl": 57,
+   "giro": -3
+  },
+  {
+   "t": 38.407,
+   "u": 0.4409,
+   "v": 0.7972,
+   "dist": 9.5,
+   "incl": 48,
+   "giro": -6,
+   "y": 0.5
+  },
+  {
+   "t": 40.374,
+   "u": 0.4399,
+   "v": 0.7912,
+   "dist": 18,
+   "incl": 55,
+   "giro": -3
+  }
+ ]
+}

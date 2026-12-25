@@ -3,6 +3,24 @@
 > **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Midra (11-dic): 7,0 % CTR y 11:10 de media = sano, pero el canal vive 88-92 % del inicio y ~0 % de búsqueda: el techo lo pone el tamaño del personaje (Midra = secundario del DLC). → Solo personajes GRANDES (Malenia, Miquella, Radahn, Márika, Sinluz) con «QUE IGNORASTE»; secundarios solo dentro de otro video. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
 
 
+## LECCIONES DE RETENCIÓN (24-dic-2026; análisis §R77, `canales/analisis/runa_caida/2026-12-24.md`) — se suman a las del 16-dic
+- **El Zampaheces ganó por ALCANCE, no por CTR** (5,7 %, el más bajo de los maduros; 135 800 impresiones en 3,8 días contra 93 400 de Bayle en 6,8). Lo que hizo mejor: 47,8 % visto y no suscritos al 46,0 % (Bayle 39,1).
+- **Comparar con «interesadas» (`engagedViews`) a 48 h, no con el contador público:** solo 34-46 de cada 100 vistas lo son. Zampaheces 6 098 · Sinluz 4 198 · Melina 3 474 · Bayle 3 304 · Midra 1 973.
+- **Ninguna tarjeta de comentario antes del puesto 5** (corrige el «≤ 15 s con lo que justifica el tema»): José Manuel 11,1 pp/min contra 3,6, Kikert 9,7 contra 4,7, Gomita 10,0 contra 2,9. Tres de tres.
+- **El cierre «fila antes, última revelación después» se queda:** fin de voz 0,338 (antes 0,22-0,25). La votación, en ≤ 10 s.
+- **Descripción larga de objeto = ficha y clip, no mapa** (T4_firma 3,7 contra 1,0).
+- **Hipótesis nueva (n = 1):** personaje del juego BASE al que el jugador ayudó con sus manos > jefe que solo mató.
+
+## FÓRMULA VIGENTE — 2026-12-24 (RGC §R45; «Tamriel y Runa. Produzco esos dos hasta el MASTER») — ACTUALIZA la del 19-dic (abajo), que sigue valiendo en lo que aquí no cambia
+**Datos:** `yt metricas runa_caida 90` → `canales/metricas/runa_caida_2026-12-24.json` · `ideas runa_caida --actualizar` del 24-dic 13:58 UTC (`canales/metricas/ideas/runa_caida.md`) · Studio › Cobertura · 282 comentarios de 21 días · análisis `canales/analisis/runa_caida/2026-12-24.md`.
+- **Lo nuestro:** mediana de los largos maduros 7 233. Zampaheces 38 200 vistas en 3,8 días (6 098 interesadas en 48 h, récord), Bayle 23 000, Rennala 7 800 a las 20 h. El ángulo «tú» en el título está en los 5 últimos y en el Sinluz (×3,02).
+- **Lo de fuera (60 días, × mediana de su canal):** Erdring (EN, 1 200 subs) ×14,3 «Elden Ring's Story, But It's Animated» y ×12,7 «The God Elden Ring Never Shows You» · RE: Niten ×8,8 «…reveló la verdad» · Crónicas del Sinluz ×6,1 «Por qué Melina te suplicó…». Se repite: algo que el juego NO te enseña + segunda persona. Nadie en español tiene un largo reciente de Sellen entre los medidos (hueco, sin prueba de demanda fuera).
+- **Demanda propia (21 días, en AUTORES):** **Sellen 16** · Parches 10 · Rellana 5 · Boc 5 · Fia 4 · Godwyn 2 (uno lleva un mes) · Placidusax 2 · Cornamentados 2.
+- **Tema: SELLEN** (`er_sellen_atrocidades`). Cumple la enmienda del 16-dic (≥ 10 pedidos de ≥ 6 autores) y la hipótesis nueva: juego BASE + el jugador la ayudó con sus manos (le llevó la piedra del pecho, liberó a Azur y Lusat, mató a Jerren). Parches queda segundo en la fila. Godwyn no: mucho lore y ningún «tú».
+- **Receta:** la del 19-dic + los tres cambios del análisis: ninguna tarjeta antes del puesto 5 (entrar antes de 1:30) · tarjetas sueltas, dentro del puesto · descripciones largas con ficha y clip, no sobre el mapa · votación ≤ 10 s y última revelación después. 19-21 min · Atlas 20-30 % al inicio.
+- **Empaque:** color distinto a azul (Rennala) y verde (Zampaheces).
+- **Hipótesis (medir con `engagedViews` a 48 h, y a 7 días):** ≥ 3 500 interesadas a 48 h (por encima de Bayle, 3 304). ≥ 5 000 = la ayuda directa del jugador pesa más que el tamaño del personaje; < 2 500 = lo del Zampaheces fue el personaje y no la receta.
+
 ## FÓRMULA VIGENTE — investigación del 2026-12-09, corregida tras la revisión (RGC §R45; «hagamos video para runa caida»)
 > **ATLAS = GANCHO, MÁX. 30 % (el usuario, 9-dic-2026; RGC §R64):** el Kit Atlas ocupa como máximo el 30 % del video y va cargado al INICIO: una toma en el primer minuto (gancho), ≥ 60 % de sus segundos en el primer 35 % del video y NADA de Atlas en el último 30 % (ahí ya queda poca gente: clips reales + MG). Manda sobre cualquier % de Atlas anterior de esta fórmula. Lo revisan solos `fab.py <v> chequeo`, `fab.py <v> mapa` y `nucleo/atlas3d/chequeo.py`.
 

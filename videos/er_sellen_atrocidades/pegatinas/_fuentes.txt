@@ -1,0 +1,39 @@
+rennala	copia de videos/er_bayle_atrocidades/pegatinas/rennala.png
+ranni	copia de videos/er_bayle_atrocidades/pegatinas/ranni.png
+seluvis	copia de videos/er_ranni_atrocidades/pegatinas/seluvis.png
+sellen	copia de videos/er_lugares_pisaste/pegatinas/sellen.png
+blaidd	copia de videos/er_morgott_atrocidades/pegatinas/blaidd.png
+iji_cara	copia de videos/er_radahn_atrocidades/pegatinas/iji_cara.png
+parches	copia de videos/er_maliketh_atrocidades/pegatinas/parches.png
+rellana	copia de videos/er_messmer_atrocidades/pegatinas/rellana.png
+azur	https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_NPC_Closeup_Azur.png/revision/latest?cb=20230710220031
+lusat	https://static.wikia.nocookie.net/eldenring/images/2/28/ER_NPC_Closeup_Lusat.png/revision/latest?cb=20230710220320
+jerren	https://static.wikia.nocookie.net/eldenring/images/3/35/ER_NPC_Closeup_Jerren.png/revision/latest?cb=20230712224603
+sellen_npc	https://static.wikia.nocookie.net/eldenring/images/5/55/ER_NPC_Closeup_Sellen.png/revision/latest?cb=20230710220435
+azur_corona	https://static.wikia.nocookie.net/eldenring/images/5/55/ER_Icon_Armor_Azur%27s_Glintstone_Crown.png/revision/latest?cb=20220410231214
+lusat_corona	https://static.wikia.nocookie.net/eldenring/images/a/a7/ER_Icon_Armor_Lusat%27s_Glintstone_Crown.png/revision/latest?cb=20220410231155
+azur_tunica	https://static.wikia.nocookie.net/eldenring/images/3/3d/ER_Icon_Armor_Azur%27s_Glintstone_Robe.png/revision/latest?cb=20220410231220
+lusat_tunica	https://static.wikia.nocookie.net/eldenring/images/5/50/ER_Icon_Armor_Lusat%27s_Robe.png/revision/latest?cb=20220410231200
+piedra_primigenia	https://static.wikia.nocookie.net/eldenring/images/8/89/ER_Icon_Key_Item_Sellen%27s_Primal_Glintstone.png/revision/latest?cb=20220411011155
+llave_sellia	https://static.wikia.nocookie.net/eldenring/images/0/08/ER_Icon_Key_Item_Sellian_Sealbreaker.png/revision/latest?cb=20220411011549
+corona_bruja	https://static.wikia.nocookie.net/eldenring/images/9/9b/ER_Icon_Armor_Witch%27s_Glintstone_Crown.png/revision/latest?cb=20220410232850
+tunica_sellen	https://static.wikia.nocookie.net/eldenring/images/3/35/ER_Icon_Armor_Eccentric%27s_Hood.png/revision/latest?cb=20220410232404
+masa_eruditos	https://static.wikia.nocookie.net/eldenring/images/b/bd/ER_Icon_Talisman_Graven-Mass_Talisman.png/revision/latest?cb=20220403224145
+talisman_escuela	https://static.wikia.nocookie.net/eldenring/images/e/ee/ER_Icon_Talisman_Graven-School_Talisman.png/revision/latest?cb=20220403225007
+calabaza_loco	https://static.wikia.nocookie.net/eldenring/images/6/6f/ER_Mad_Pumpkin_Head_w_Flail.png/revision/latest?cb=20230506134920
+baculo_meteorito	https://static.wikia.nocookie.net/eldenring/images/f/f7/ER_Icon_weapon_Meteorite_Staff.png/revision/latest?cb=20220411010315
+baculo_azur	https://static.wikia.nocookie.net/eldenring/images/3/37/ER_Icon_weapon_Azur%27s_Glintstone_Staff.png/revision/latest?cb=20220411010308
+baculo_lusat	https://static.wikia.nocookie.net/eldenring/images/c/ce/ER_Icon_weapon_Lusat%27s_Glintstone_Staff.png/revision/latest?cb=20220411010310
+cometa_fragmento	https://static.wikia.nocookie.net/eldenring/images/b/ba/ER_Icon_Spell_Shard_Spiral.png/revision/latest?cb=20220410220815
+bola_eruditos	https://static.wikia.nocookie.net/eldenring/images/7/77/ER_Graven_Mass.png/revision/latest?cb=20230702195923
+ojos_aprendiz	https://static.wikia.nocookie.net/eldenring/images/c/c7/ER_Karolos_Sorcerer.jpeg/revision/latest?cb=20230402143845
+radahn	https://static.wikia.nocookie.net/eldenring/images/f/f0/Promised_Consort_Radahn_CloseUp.jpg/revision/latest?cb=20240723015511
+thops	https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_NPC_Closeup_Thops.png/revision/latest?cb=20230710220608
+sellen_bola	https://static.wikia.nocookie.net/eldenring/images/5/54/ER_Render_Sellen_Graven_Mass.png/revision/latest?cb=20251224033702
+sellen_marioneta	https://static.wikia.nocookie.net/eldenring/images/4/42/Eldenringsellenpuppet.jpg/revision/latest?cb=20220411014410
+mascara_olivinus	https://static.wikia.nocookie.net/eldenring/images/b/bc/ER_Icon_Armor_Olivinus_Glintstone_Crown.png/revision/latest?cb=20220410232135
+mascara_lazuli	https://static.wikia.nocookie.net/eldenring/images/6/6e/ER_Icon_Armor_Lazuli_Glintstone_Crown.png/revision/latest?cb=20220410232138
+mascara_karolos	https://static.wikia.nocookie.net/eldenring/images/d/da/ER_Icon_Armor_Karolos_Glintstone_Crown.png/revision/latest?cb=20220410232140
+esquirlas	https://static.wikia.nocookie.net/eldenring/images/6/6c/ER_Icon_Tool_starlight_shards.png/revision/latest?cb=20220411013822
+fia	https://static.wikia.nocookie.net/eldenring/images/6/64/ER_NPC_Fia_%28Roundtable_Hold%29_%281.1%29.png/revision/latest?cb=20230510180420
+nota	https://static.wikia.nocookie.net/eldenring/images/2/20/ER_Icon_Info_feather_faded.png/revision/latest?cb=20220411014211

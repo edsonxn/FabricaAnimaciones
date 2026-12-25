@@ -1,0 +1,494 @@
+{
+ "desenfoque": 6,
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "modulos": [
+  "/videos/er_sellen_atrocidades/atlas/capas_sl.js",
+  "/videos/er_sellen_atrocidades/atlas/capas_sl2.js",
+  "/videos/er_sellen_atrocidades/atlas/capas_sl3.js",
+  "/nucleo/atlas3d/capas_pro.js"
+ ],
+ "near": 0.1,
+ "far": 400,
+ "sol": [
+  -40,
+  60,
+  34
+ ],
+ "sombra": {
+  "min": 5
+ },
+ "ambientacion": {
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 1.16,
+  "relleno": 0.66,
+  "tonemap": true,
+  "vineta": 0.26,
+  "rim": {
+   "color": "#a4c8f5",
+   "int": 0.4
+  }
+ },
+ "estrella": [
+  "«CINCO atrocidades de Sellen» → cinco máscaras de piedra con su cara revientan el papel en las cinco paradas, cada una sobre su pedestal numerado → principio 2",
+  "«en las cinco apareces TÚ» → tu señal dorada de invocación se escribe sola al pie de las cinco, una detrás de otra → principio 1"
+ ],
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 29.101,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/er/ti_mundo_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "bustos_sl",
+   "estrella": true,
+   "imagen": "/videos/er_sellen_atrocidades/atlas/fotos/mascara_frente.png",
+   "alto": 4.6,
+   "t0": 0.47,
+   "t1": 34.101,
+   "puntos": [
+    {
+     "pts": [
+      0.4399,
+      0.7972
+     ],
+     "n": "V",
+     "t0": 0.47,
+     "vela": 14.34,
+     "ancla": "bV",
+     "brillo": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       0.8875000000000001
+      ],
+      [
+       25.68,
+       0.8875000000000001
+      ],
+      [
+       26.28,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.3593,
+      0.8871
+     ],
+     "n": "IV",
+     "t0": 0.73,
+     "vela": 21.72,
+     "ancla": "bIV",
+     "brillo": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       1.0
+      ],
+      [
+       25.68,
+       1.0
+      ],
+      [
+       26.28,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.5856,
+      0.7215
+     ],
+     "n": "III",
+     "t0": 0.99,
+     "vela": 21.94,
+     "ancla": "bIII",
+     "brillo": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       1.0
+      ],
+      [
+       25.68,
+       1.0
+      ],
+      [
+       26.28,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.152,
+      0.508
+     ],
+     "n": "II",
+     "t0": 1.25,
+     "vela": 22.16,
+     "ancla": "bII",
+     "brillo": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       0.9100000000000001
+      ],
+      [
+       25.68,
+       0.9100000000000001
+      ],
+      [
+       26.28,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.218,
+      0.564
+     ],
+     "n": "I",
+     "t0": 1.51,
+     "vela": 22.38,
+     "ancla": "bI",
+     "brillo": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       0.55
+      ],
+      [
+       25.68,
+       0.55
+      ],
+      [
+       26.28,
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "senal_sl",
+   "estrella": true,
+   "t0": 19.42,
+   "t1": 34.101,
+   "tam": 5.2,
+   "color": "#ffc95a",
+   "marcas": [
+    {
+     "t0": 23.22,
+     "que": "unas_mas_que_otras"
+    },
+    {
+     "t0": 25.68,
+     "que": "la_I_se_apaga"
+    }
+   ],
+   "puntos": [
+    {
+     "pts": [
+      0.4399,
+      0.8332
+     ],
+     "t0": 19.42,
+     "k": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       0.9750000000000001
+      ],
+      [
+       25.68,
+       0.9750000000000001
+      ],
+      [
+       26.18,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.3593,
+      0.9231
+     ],
+     "t0": 21.3,
+     "k": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       1.2
+      ],
+      [
+       25.68,
+       1.2
+      ],
+      [
+       26.18,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.5856,
+      0.7575
+     ],
+     "t0": 21.54,
+     "k": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       1.2
+      ],
+      [
+       25.68,
+       1.2
+      ],
+      [
+       26.18,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.152,
+      0.544
+     ],
+     "t0": 21.78,
+     "k": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       1.02
+      ],
+      [
+       25.68,
+       1.02
+      ],
+      [
+       26.18,
+       1
+      ]
+     ]
+    },
+    {
+     "pts": [
+      0.218,
+      0.6
+     ],
+     "t0": 22.02,
+     "k": [
+      [
+       23.22,
+       1
+      ],
+      [
+       23.82,
+       0.3
+      ],
+      [
+       25.68,
+       0.3
+      ],
+      [
+       26.18,
+       0.04
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.2,
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0.35,
+    "alto": 0.8,
+    "dia": 1,
+    "color": "#b3ad9a",
+    "rayo": "#ffe9c4",
+    "rayos": 0.45,
+    "horizonte": 0,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1,
+    "sol": 0.016
+   },
+   "bloom": {
+    "k": 0.28,
+    "umbral": 0.78,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1,
+    "contraste": 1.04,
+    "sat": 0.97,
+    "vineta": 0.28,
+    "grano": 0.01,
+    "sombras": "#e6ecf5",
+    "luces": "#fff4e2"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.468,
+   "v": 0.72,
+   "dist": 67,
+   "incl": 57,
+   "giro": 0
+  },
+  {
+   "t": 1.97,
+   "u": 0.46,
+   "v": 0.722,
+   "dist": 64,
+   "incl": 54,
+   "giro": -3
+  },
+  {
+   "t": 5.65,
+   "u": 0.4399,
+   "v": 0.7932,
+   "dist": 17,
+   "incl": 45,
+   "giro": -10,
+   "y": 2.6
+  },
+  {
+   "t": 6.85,
+   "u": 0.4399,
+   "v": 0.7932,
+   "dist": 15,
+   "incl": 45,
+   "giro": -12,
+   "y": 2.8
+  },
+  {
+   "t": 13.37,
+   "u": 0.4399,
+   "v": 0.7952,
+   "dist": 14,
+   "incl": 45,
+   "giro": 10,
+   "y": 2.8
+  },
+  {
+   "t": 19.02,
+   "u": 0.4399,
+   "v": 0.7942,
+   "dist": 13.0,
+   "incl": 44,
+   "giro": -7,
+   "y": 3.1
+  },
+  {
+   "t": 19.92,
+   "u": 0.4399,
+   "v": 0.8052,
+   "dist": 16.5,
+   "incl": 47,
+   "giro": 4,
+   "y": 2.0
+  },
+  {
+   "t": 22.0,
+   "u": 0.463,
+   "v": 0.722,
+   "dist": 65,
+   "incl": 54,
+   "giro": -2
+  },
+  {
+   "t": 25.08,
+   "u": 0.455,
+   "v": 0.718,
+   "dist": 62,
+   "incl": 54,
+   "giro": -4
+  },
+  {
+   "t": 26.68,
+   "u": 0.238,
+   "v": 0.575,
+   "dist": 30,
+   "incl": 48,
+   "giro": -7,
+   "y": 1.2
+  },
+  {
+   "t": 29.101,
+   "u": 0.248,
+   "v": 0.59,
+   "dist": 35,
+   "incl": 52,
+   "giro": -8,
+   "y": 1.0
+  }
+ ]
+}

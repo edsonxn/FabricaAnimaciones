@@ -1,0 +1,88 @@
+{
+ "T1_cabeza": [
+  [
+   27.15,
+   29.76,
+   "intro_2: Lusat vivo en la cueva de cristal morado (el jugador le habla)"
+  ]
+ ],
+ "T2_paradas": [
+  [
+   43.25,
+   49.77,
+   "introb_0: Sellen habl\u00e1ndole al jugador en el s\u00f3tano (clase de hechicer\u00eda)"
+  ]
+ ],
+ "T3_sotano": [
+  [
+   74.1,
+   77.1,
+   "p5_1: flores gigantes que escupen veneno en las Ruinas de una posta"
+  ],
+  [
+   96.03,
+   99.66,
+   "p5_2: pedirle clases a Sellen"
+  ]
+ ],
+ "T3b_thops": [
+  [
+   167.94,
+   170.78,
+   "p5_7: Thops pide la llave de piedra refulgente / la llave de la Academia"
+  ]
+ ],
+ "T3c_catalejo": [
+  [
+   191.89,
+   194.37,
+   "p5b_1: Thops cuenta la acusaci\u00f3n"
+  ]
+ ],
+ "T4_cadenas": [
+  [
+   277.12,
+   279.31,
+   "p4_1: Sellen dando clase en el s\u00f3tano (sin atacarla)"
+  ],
+  [
+   292.02,
+   298.29,
+   "p4_2-p4_3: Sellen da la direcci\u00f3n y entrada de las Ruinas de la Perdici\u00f3n de la Bruja"
+  ]
+ ],
+ "T5b_nota": [
+  [
+   400.7,
+   402.63,
+   "p4b_2: el comerciante aislado de Liurnia"
+  ],
+  [
+   410.14,
+   412.71,
+   "p4b_2: el jugador atraviesa el suelo ilusorio y baja a la bodega"
+  ],
+  [
+   421.94,
+   424.08,
+   "p4b_3: Thops hablando"
+  ]
+ ],
+ "T6_maestros": [
+  [
+   503.7,
+   507.0,
+   "p3_1: Azur sentado entre cristales verdes"
+  ],
+  [
+   515.63,
+   519.69,
+   "p3_2: hechiceros / aulas de la Academia, o Azur de cerca"
+  ],
+  [
+   537.96,
+   539.57,
+   "p3_3: cueva de cristal morado del Escondrijo de Sellia y su sello"
+  ]
+ ]
+}

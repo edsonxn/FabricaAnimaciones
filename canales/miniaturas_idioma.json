@@ -736,5 +736,24 @@
       "ar": "salida/miniatura_ar.jpg"
     },
     "pendientes": []
+  },
+  "ZtX5EJP8Ezw": {
+    "video": "er_sellen_atrocidades",
+    "canal": "runa_caida",
+    "hechas": {
+      "en-US": "2026-12-24",
+      "pt-BR": "2026-12-24",
+      "ar": "2026-12-24",
+      "id": "2026-12-24",
+      "ru": "2026-12-24"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": []
   }
 }

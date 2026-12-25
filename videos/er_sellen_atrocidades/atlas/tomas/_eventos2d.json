@@ -1,0 +1,141 @@
+{
+ "_tiempos": "global",
+ "T1_cabeza": [
+  [
+   11.68,
+   "marcador Cabeza de Lusat"
+  ],
+  [
+   16.75,
+   "botin Cabeza de piedra refulgente de Lusat"
+  ],
+  [
+   23.06,
+   "marcador Maestro Lusat"
+  ],
+  [
+   34.36,
+   "marcador Escondrijo de Sellia"
+  ]
+ ],
+ "T2_paradas": [
+  [
+   41.85,
+   "marcador El sótano de Sellen"
+  ],
+  [
+   52.32,
+   "marcador Hechicera Sellen"
+  ]
+ ],
+ "T3_sotano": [
+  [
+   70.651,
+   "marcador Ruinas de una posta"
+  ],
+  [
+   78.751,
+   "marcador Lunático calabezudo"
+  ],
+  [
+   86.791,
+   "marcador Hechicera Sellen"
+  ],
+  [
+   99.81,
+   "marcador Academia de Raya Lucaria"
+  ]
+ ],
+ "T3b_thops": [
+  [
+   162.996,
+   "marcador Hechicero Thops"
+  ],
+  [
+   166.396,
+   "marcador Liurnia de los Lagos"
+  ],
+  [
+   172.696,
+   "marcador Hechicero Thops"
+  ]
+ ],
+ "T3c_catalejo": [
+  [
+   179.99,
+   "marcador Hechicero Thops"
+  ],
+  [
+   187.65,
+   "marcador Hechicera Sellen"
+  ],
+  [
+   196.554,
+   "marcador Otros hechiceros"
+  ]
+ ],
+ "T4_cadenas": [
+  [
+   275.255,
+   "marcador Proyección de Sellen"
+  ],
+  [
+   283.356,
+   "marcador Península del Llanto"
+  ],
+  [
+   290.016,
+   "marcador El cuerpo de Sellen"
+  ],
+  [
+   298.44,
+   "marcador Ruinas de la Perdición de la Bruja"
+  ]
+ ],
+ "T5a_bodega": [
+  [
+   362.99,
+   "marcador Tres Hermanas"
+  ],
+  [
+   376.63,
+   "marcador La misma máscara"
+  ]
+ ],
+ "T5b_nota": [
+  [
+   406.438,
+   "marcador El secreto del preceptor"
+  ],
+  [
+   424.946,
+   "marcador La bodega de Seluvis"
+  ]
+ ],
+ "T6_maestros": [
+  [
+   497.4,
+   "marcador Aldea del ermitaño"
+  ],
+  [
+   511.24,
+   "marcador Cometa Azur"
+  ],
+  [
+   519.79,
+   "marcador Maestro Azur"
+  ],
+  [
+   521.6,
+   "marcador Sellen, su alumna"
+  ],
+  [
+   536.388,
+   "marcador Escondrijo de Sellia"
+  ],
+  [
+   544.788,
+   "marcador Maestro Lusat"
+  ]
+ ]
+}

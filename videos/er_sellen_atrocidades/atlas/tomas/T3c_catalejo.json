@@ -1,0 +1,366 @@
+{
+ "desenfoque": 6,
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "modulos": [
+  "/videos/er_sellen_atrocidades/atlas/capas_sl.js",
+  "/videos/er_sellen_atrocidades/atlas/capas_sl2.js",
+  "/videos/er_sellen_atrocidades/atlas/capas_sl3.js",
+  "/videos/er_sellen_atrocidades/atlas/capas_sl4.js",
+  "/nucleo/atlas3d/capas_pro.js"
+ ],
+ "near": 0.1,
+ "far": 400,
+ "sol": [
+  -40,
+  60,
+  34
+ ],
+ "sombra": {
+  "min": 5
+ },
+ "ambientacion": {
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 1.16,
+  "relleno": 0.66,
+  "tonemap": true,
+  "vineta": 0.26,
+  "rim": {
+   "color": "#a4c8f5",
+   "int": 0.4
+  }
+ },
+ "anclas": {
+  "academia": [
+   0.1927,
+   0.5482,
+   0.3
+  ]
+ },
+ "estrella": [
+  "«la ADMIRABA de LEJOS» → un catalejo se estira en la orilla de Thops y la cámara viaja por su mirada hasta la Academia → principio 2",
+  "«la hechicera más PROMETEDORA» → cada alumno es una pila de libros con su vela y la de ella sube libro a libro hasta dejar chicas a las demás → principio 1",
+  "«GUARDA ese nombre. Va a VOLVER» → el nombre se escribe con tinta, el papel se dobla y se mete debajo del mapa; al final asoma una esquina → principio 2"
+ ],
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 27.654,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/er/ti_mundo_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "catalejo_sl",
+   "estrella": true,
+   "u": 0.2984,
+   "v": 0.7017,
+   "hacia": [
+    0.1927,
+    0.5482
+   ],
+   "alto": 1.5,
+   "largo": 3.6,
+   "t0": 0.45,
+   "tTramos": [
+    3.63,
+    4.51
+   ],
+   "tMira": 4.91,
+   "t1": 9.49,
+   "ancla": "catalejo",
+   "marcas": [
+    {
+     "t0": 3.63,
+     "que": "primer_tramo"
+    },
+    {
+     "t0": 4.51,
+     "que": "segundo_tramo"
+    },
+    {
+     "t0": 4.91,
+     "que": "mira"
+    }
+   ]
+  },
+  {
+   "tipo": "pilas_sl",
+   "estrella": true,
+   "imagen": "/videos/er_sellen_atrocidades/atlas/fotos/sellen_pie2.png",
+   "altoFig": 1.25,
+   "u": 0.1927,
+   "v": 0.5482,
+   "n": 16,
+   "base": 3,
+   "otras": [
+    [
+     -1.55,
+     0.35,
+     5
+    ],
+    [
+     1.6,
+     0.1,
+     4
+    ],
+    [
+     -2.75,
+     -0.55,
+     3
+    ],
+    [
+     2.8,
+     -0.7,
+     6
+    ],
+    [
+     -1.15,
+     -1.45,
+     6
+    ],
+    [
+     1.25,
+     -1.55,
+     5
+    ]
+   ],
+   "t0": 6.22,
+   "tSube": 8.61,
+   "tCima": 11.25,
+   "tApaga": 16.234,
+   "cadaApaga": 0.38,
+   "ancla": "cima",
+   "anclaOtras": "otros",
+   "marcas": [
+    {
+     "t0": 8.61,
+     "que": "sube_su_pila"
+    },
+    {
+     "t0": 11.25,
+     "que": "queda_arriba"
+    },
+    {
+     "t0": 16.234,
+     "que": "se_apagan"
+    }
+   ]
+  },
+  {
+   "tipo": "papelito_sl",
+   "estrella": true,
+   "lineas": [
+    "la Bruja",
+    "Tallada"
+   ],
+   "u": 0.2127,
+   "v": 0.5702,
+   "dy": 1.25,
+   "ancho": 2.1,
+   "t0": 20.284,
+   "tEscribe": 21.704,
+   "dur": 1.15,
+   "tGuarda": 24.494,
+   "tVuelve": 26.134,
+   "marcas": [
+    {
+     "t0": 21.704,
+     "que": "se_escribe"
+    },
+    {
+     "t0": 24.494,
+     "que": "se_dobla"
+    },
+    {
+     "t0": 26.134,
+     "que": "asoma"
+    }
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.2,
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0.35,
+    "alto": 0.8,
+    "dia": 1,
+    "color": "#a99b80",
+    "rayo": "#ffe9c4",
+    "rayos": 0.45,
+    "horizonte": 0,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1,
+    "sol": 0.016
+   },
+   "bloom": {
+    "k": 0.28,
+    "umbral": 0.78,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1,
+    "contraste": 1.04,
+    "sat": 0.97,
+    "vineta": 0.28,
+    "grano": 0.01,
+    "sombras": "#e6ecf5",
+    "luces": "#ffe9c0"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.2924,
+   "v": 0.6997,
+   "dist": 21,
+   "incl": 53,
+   "giro": -14
+  },
+  {
+   "t": 1.35,
+   "u": 0.2984,
+   "v": 0.7017,
+   "dist": 8.4,
+   "incl": 36,
+   "giro": -26,
+   "y": 1.0
+  },
+  {
+   "t": 4.91,
+   "u": 0.2984,
+   "v": 0.7017,
+   "dist": 7.4,
+   "incl": 29,
+   "giro": -12,
+   "y": 1.2
+  },
+  {
+   "t": 5.97,
+   "u": 0.2844,
+   "v": 0.6817,
+   "dist": 10.5,
+   "incl": 32,
+   "giro": 28,
+   "y": 1.2
+  },
+  {
+   "t": 7.99,
+   "u": 0.1927,
+   "v": 0.5482,
+   "dist": 9.6,
+   "incl": 36,
+   "giro": 18,
+   "y": 0.8
+  },
+  {
+   "t": 8.91,
+   "u": 0.1927,
+   "v": 0.5482,
+   "dist": 8.6,
+   "incl": 32,
+   "giro": 12,
+   "y": 1.2
+  },
+  {
+   "t": 11.35,
+   "u": 0.1927,
+   "v": 0.5482,
+   "dist": 10.4,
+   "incl": 30,
+   "giro": -9,
+   "y": 1.75
+  },
+  {
+   "t": 12.95,
+   "u": 0.1927,
+   "v": 0.5482,
+   "dist": 10.0,
+   "incl": 31,
+   "giro": -13,
+   "y": 1.75
+  },
+  {
+   "t": 15.43,
+   "u": 0.1927,
+   "v": 0.5482,
+   "dist": 10.2,
+   "incl": 33,
+   "giro": -20,
+   "y": 1.55
+  },
+  {
+   "t": 18.214,
+   "u": 0.1967,
+   "v": 0.5502,
+   "dist": 9.6,
+   "incl": 32,
+   "giro": -8,
+   "y": 1.5
+  },
+  {
+   "t": 20.334,
+   "u": 0.2127,
+   "v": 0.5672,
+   "dist": 5.6,
+   "incl": 27,
+   "giro": 4,
+   "y": 1.15
+  },
+  {
+   "t": 24.294,
+   "u": 0.2127,
+   "v": 0.5702,
+   "dist": 4.9,
+   "incl": 26,
+   "giro": 9,
+   "y": 1.05
+  },
+  {
+   "t": 26.134,
+   "u": 0.2127,
+   "v": 0.5702,
+   "dist": 5.2,
+   "incl": 40,
+   "giro": 12,
+   "y": 0.3
+  },
+  {
+   "t": 27.654,
+   "u": 0.2127,
+   "v": 0.5662,
+   "dist": 8.5,
+   "incl": 50,
+   "giro": 5,
+   "y": 0.1
+  }
+ ]
+}

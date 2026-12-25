@@ -1,0 +1,219 @@
+{
+ "ruinas_hito": {
+  "uv": [
+   0.4401,
+   0.7918
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 601 «Waypoint Ruins» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "sotano_hito": {
+  "uv": [
+   0.4399,
+   0.7972
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 709 «Waypoint Ruins Cellar» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "sellen_hito": {
+  "uv": [
+   0.4444,
+   0.7975
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 707 «Sorceress Sellen (First Location)» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "ruinas_perdicion": {
+  "uv": [
+   0.3647,
+   0.8861
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 826 «Witchbane Ruins» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "sellen_perdicion": {
+  "uv": [
+   0.3593,
+   0.8871
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 2916 «Sorceress Sellen (Second Location)» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "cuarta_iglesia_marika": {
+  "uv": [
+   0.3665,
+   0.8762
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 816 «Fourth Church of Marika» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "aldea_ermitano": {
+  "uv": [
+   0.2515,
+   0.3392
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 2293 «Hermit Village» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "azur": {
+  "uv": [
+   0.2539,
+   0.3254
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 2304 «Primeval Sorcerer Azur» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "gracia_azur": {
+  "uv": [
+   0.255,
+   0.3239
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 1238 «Primeval Sorcerer Azur» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "mansion_volcan": {
+  "uv": [
+   0.2279,
+   0.3072
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 3207 «Volcano Manor» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "cabana_artesano": {
+  "uv": [
+   0.2365,
+   0.3528
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 2291 «Craftsman's Shack» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "sellia": {
+  "uv": [
+   0.5856,
+   0.7215
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 3189 «Sellia, Town of Sorcery» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "sellia_portal": {
+  "uv": [
+   0.5839,
+   0.7497
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 3186 «Sellia Gateway» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "escondite_sellia": {
+  "uv": [
+   0.6115,
+   0.7117
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 4476 «Sellia Hideaway» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "lusat": {
+  "uv": [
+   0.6064,
+   0.7087
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 8187 «Master Lusat» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "iglesia_plaga": {
+  "uv": [
+   0.5968,
+   0.729
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 3218 «Church of the Plague» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "melena_roja": {
+  "uv": [
+   0.6272,
+   0.8088
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 6528 «Redmane Castle» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "jerren_castillo": {
+  "uv": [
+   0.6301,
+   0.7894
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 6459 «Witch-Hunter Jerren (First Location)» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "jerren_perdicion": {
+  "uv": [
+   0.3609,
+   0.8866
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 6462 «Witch-Hunter Jerren (Second Location)» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "raya_lucaria": {
+  "uv": [
+   0.1907,
+   0.5422
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 1584 «Raya Lucaria Academy» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "gran_biblioteca": {
+  "uv": [
+   0.1884,
+   0.5269
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 5846 «Raya Lucaria Grand Library» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "jerren_biblioteca": {
+  "uv": [
+   0.1915,
+   0.5268
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 6526 «Witch-Hunter Jerren (Third Location)» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "senales_biblioteca": {
+  "uv": [
+   0.1998,
+   0.5284
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 8908 «Sorceress Sellen (Fourth Location)» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "sala_seluvis": {
+  "uv": [
+   0.1737,
+   0.393
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 8839 «Seluvis' Secret Room» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "torre_seluvis": {
+  "uv": [
+   0.1801,
+   0.4135
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 1801 «Seluvis's Rise» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "torre_ranni": {
+  "uv": [
+   0.1671,
+   0.4013
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 1802 «Ranni's Rise» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "torre_renna": {
+  "uv": [
+   0.1825,
+   0.3825
+  ],
+  "fuente": "✅ Fextralife mapa interactivo marcador 1766 «Renna's Rise» + afin_fextralife_ti (resid ≤ .004)"
+ },
+ "iglesia_thops": {
+  "uv": [
+   0.3024,
+   0.7057
+  ],
+  "fuente": "marcadores_ti.json: Church of Irith"
+ },
+ "thops": {
+  "uv": [
+   0.3003,
+   0.7028
+  ],
+  "fuente": "marcadores_ti.json: Thops"
+ },
+ "mercader_liurnia": {
+  "uv": [
+   0.2097,
+   0.5408
+  ],
+  "fuente": "marcadores_ti.json: Isolated Merchant (Raya Lucaria)"
+ },
+ "talisman_escuela": {
+  "uv": [
+   0.2,
+   0.5504
+  ],
+  "fuente": "marcadores_ti.json: Graven-School Talisman"
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "T1_cabeza": [
+  {
+   "tipo": "marcador",
+   "ancla": "cabeza",
+   "dx": -135,
+   "dy": 70,
+   "t0": 11.68,
+   "t1": 15.73,
+   "titulo": "Cabeza de Lusat",
+   "lado": "arriba",
+   "largo": 42,
+   "color": "#cdb4ff"
+  },
+  {
+   "tipo": "botin",
+   "t0": 16.75,
+   "t1": 18.63,
+   "texto": "Cabeza de piedra refulgente de Lusat",
+   "ruta": "atlas/fotos/corona_lusat.png",
+   "xy": [
+    960,
+    880
+   ],
+   "anc": "cm"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lusat",
+   "t0": 23.06,
+   "t1": 27.049999999999997,
+   "titulo": "Maestro Lusat",
+   "sub": "te regala Estrellas de ruina",
+   "lado": "arriba",
+   "largo": 42,
+   "color": "#cdb4ff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "baliza",
+   "t0": 34.36,
+   "t1": 35.779999999999994,
+   "titulo": "Escondrijo de Sellia",
+   "sub": "Caelid",
+   "lado": "arriba",
+   "largo": 60
+  }
+ ],
+ "T2_paradas": [
+  {
+   "tipo": "marcador",
+   "ancla": "bV",
+   "t0": 41.849999999999994,
+   "t1": 43.2,
+   "titulo": "El sótano de Sellen",
+   "sub": "Necrolimbo",
+   "lado": "der",
+   "dy": 70,
+   "largo": 210
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bV",
+   "t0": 52.32,
+   "t1": 56.72,
+   "titulo": "Hechicera Sellen",
+   "lado": "der",
+   "dy": 70,
+   "largo": 230
+  }
+ ],
+ "T3_sotano": [
+  {
+   "tipo": "marcador",
+   "ancla": "posta",
+   "t0": 70.651,
+   "t1": 74.0,
+   "titulo": "Ruinas de una posta",
+   "sub": "Necrolimbo",
+   "lado": "arriba",
+   "largo": 52
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lunatico",
+   "t0": 78.75099999999999,
+   "t1": 83.271,
+   "titulo": "Lunático calabezudo",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sellen",
+   "t0": 86.791,
+   "t1": 90.028,
+   "titulo": "Hechicera Sellen",
+   "lado": "arriba",
+   "largo": 36
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "academia",
+   "t0": 99.81,
+   "t1": 101.848,
+   "titulo": "Academia de Raya Lucaria",
+   "lado": "arriba",
+   "largo": 56
+  }
+ ],
+ "T3b_thops": [
+  {
+   "tipo": "marcador",
+   "ancla": "libro",
+   "t0": 162.996,
+   "t1": 165.256,
+   "titulo": "Hechicero Thops",
+   "lado": "arriba",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "iglesia",
+   "t0": 166.396,
+   "t1": 167.84,
+   "titulo": "Liurnia de los Lagos",
+   "lado": "abajo",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "libro",
+   "t0": 172.696,
+   "t1": 175.006,
+   "titulo": "Hechicero Thops",
+   "sub": "«una vez» y ya",
+   "lado": "arriba",
+   "largo": 40
+  }
+ ],
+ "T3c_catalejo": [
+  {
+   "tipo": "marcador",
+   "ancla": "catalejo",
+   "t0": 179.99,
+   "t1": 183.65,
+   "titulo": "Hechicero Thops",
+   "lado": "arriba",
+   "largo": 44
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cima",
+   "t0": 187.65,
+   "t1": 191.79,
+   "titulo": "Hechicera Sellen",
+   "sub": "Academia de Raya Lucaria",
+   "lado": "der",
+   "largo": 90
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "otros",
+   "t0": 196.554,
+   "t1": 198.474,
+   "titulo": "Otros hechiceros",
+   "lado": "arriba",
+   "largo": 44
+  }
+ ],
+ "T4_cadenas": [
+  {
+   "tipo": "marcador",
+   "ancla": "proy",
+   "t0": 275.255,
+   "t1": 277.075,
+   "titulo": "Proyección de Sellen",
+   "lado": "der",
+   "dy": 60,
+   "largo": 150,
+   "color": "#a9d8ff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "llanto",
+   "t0": 283.356,
+   "t1": 286.276,
+   "titulo": "Península del Llanto",
+   "lado": "arriba",
+   "largo": 44
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cuerpo",
+   "t0": 290.01599999999996,
+   "t1": 291.91999999999996,
+   "titulo": "El cuerpo de Sellen",
+   "lado": "abajo",
+   "dy": 470,
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ruinas",
+   "t0": 298.44,
+   "t1": 302.395,
+   "titulo": "Ruinas de la Perdición de la Bruja",
+   "lado": "abajo",
+   "dy": 390,
+   "largo": 40
+  }
+ ],
+ "T5a_bodega": [
+  {
+   "tipo": "marcador",
+   "ancla": "hermanas",
+   "t0": 362.98999999999995,
+   "t1": 365.77000000000004,
+   "titulo": "Tres Hermanas",
+   "sub": "Liurnia",
+   "lado": "arriba",
+   "largo": 52
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "espera",
+   "t0": 376.63,
+   "t1": 381.45,
+   "titulo": "La misma máscara",
+   "lado": "arriba",
+   "largo": 34
+  }
+ ],
+ "T5b_nota": [
+  {
+   "tipo": "marcador",
+   "ancla": "nota",
+   "t0": 406.438,
+   "t1": 411.018,
+   "titulo": "El secreto del preceptor",
+   "sub": "1 200 runas",
+   "lado": "der",
+   "dx": 300,
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bodega",
+   "t0": 424.946,
+   "t1": 431.106,
+   "titulo": "La bodega de Seluvis",
+   "lado": "arriba",
+   "largo": 56
+  }
+ ],
+ "T6_maestros": [
+  {
+   "tipo": "marcador",
+   "ancla": "aldea",
+   "t0": 497.4,
+   "t1": 501.08,
+   "titulo": "Aldea del ermitaño",
+   "sub": "Monte Gelmir",
+   "lado": "arriba",
+   "largo": 52
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rayo",
+   "t0": 511.24,
+   "t1": 515.53,
+   "titulo": "Cometa Azur",
+   "lado": "arriba",
+   "largo": 64,
+   "color": "#a8f0ff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "azur",
+   "t0": 519.7900000000001,
+   "t1": 523.1600000000001,
+   "titulo": "Maestro Azur",
+   "sub": "fundador de la hechicería",
+   "lado": "izq",
+   "largo": 90,
+   "color": "#a8f0d0"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "alumna",
+   "t0": 521.6,
+   "t1": 523.46,
+   "titulo": "Sellen, su alumna",
+   "lado": "der",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "escondrijo",
+   "t0": 536.388,
+   "t1": 537.9100000000001,
+   "titulo": "Escondrijo de Sellia",
+   "sub": "Caelid",
+   "lado": "arriba",
+   "largo": 60,
+   "color": "#cdb4ff"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lusat",
+   "t0": 544.788,
+   "t1": 546.708,
+   "titulo": "Maestro Lusat",
+   "lado": "arriba",
+   "largo": 40,
+   "color": "#cdb4ff"
+  }
+ ]
+}

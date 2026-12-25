@@ -3,7 +3,7 @@
 - canal: runa_caida · meta: sáb 26-dic-2026 12:01 CDMX (2026-12-26T18:01Z)
 - estilo: secuencia_yt + Kit Atlas 3D 20-30 % → docs/estilo_secuencia_yt.md § Runa · docs/estilo_atlas3d.md §12 · ejemplo: videos/er_zampaheces_atrocidades/
 - etapa: ✅ SUBIDO y PROGRAMADO sáb 26-dic 12:01 CDMX · https://youtu.be/ZtX5EJP8Ezw
-- siguiente: al salir público (26-dic): prueba A/B con `salida/miniatura_B.jpg` + comentario fijado (texto abajo) · 28-dic 12:00: medir la hipótesis (≥ 3 500 interesadas a 48 h)
+- siguiente: al salir público (26-dic 12:01): comprobar que la prueba A/B arrancó + comentario fijado (texto abajo) · 28-dic 12:00: medir la hipótesis (≥ 3 500 interesadas a 48 h)
 
 ## Sesiones (plan de tramos · «continúa el video er_sellen_atrocidades» retoma aquí · protocolo docs/sesiones.md)
 - alias: «el de Sellen», «el de Runa», «er_sellen_atrocidades»
@@ -12,7 +12,7 @@
 | # | Tramo | Estado | Nota |
 |---|---|---|---|
 | 1 | dossier, guion, voz, tiempo + clips + efectos + chequeo | ✅ 24-dic | Atlas de Gavilán (9 tomas) |
-| 2 | mezcla → MASTER → verificar → miniaturas → subir 26-dic 18:01Z → monetización | ✅ 24-dic | A/B y comentario fijado, al salir público |
+| 2 | mezcla → MASTER → verificar → miniaturas → subir 26-dic 18:01Z → monetización | ✅ 24-dic | A/B guardada; comentario fijado, al salir público |
 
 ## Decisiones sin el usuario (§R79)
 - 24-dic · TEMA = Sellen: 16 autores la piden en 21 días (Parches 10, Rellana 5, Boc 5, Godwyn 2); juego base y el jugador la ayudó con sus manos (hipótesis nueva del análisis del 24-dic).
@@ -90,7 +90,7 @@ Ninguna entra sola y no están probadas con material de Elden Ring: toma de prue
 
 ## Falta
 - [x] dossier · guion · voz · clips · Atlas · efectos + 5 MG nuevos · promesas y citas · chequeo · miniaturas · MASTER · verificar · subir · monetización + mid-roll · miniaturas por idioma
-- [x] pantalla final · [ ] A/B con `miniatura_B.jpg` (Studio ya la deja armar: Detalles > Experimentos; espera el sí de Edson, como la de Rennala) · [ ] comentario fijado (26-dic, al salir público)
+- [x] pantalla final · [x] A/B de miniatura GUARDADA (24-dic; Edson: «Arma la A/B»): «LA LLEVAS PUESTA» (cueva violeta, la vigente) contra «FALTAS TÚ» (biblioteca azul noche, la bola de cabezas); vista al recargar. Studio marca «No cumple los requisitos: el contenido no es público» → [ ] comprobar el 26-dic que arrancó; no cambiar la miniatura principal ni correr `yt aplicar` mientras corre · [ ] comentario fijado (26-dic, al salir público)
 - **Comentario fijado (borrador):** «Pregunta honesta: ¿tú con quién te quedaste, con Sellen o con Jerren? Dato: la semana que cerró el 22-dic, Elden Ring volvió a ser n.º 1 de los juegos de pago en Steam… así que ahora mismo hay miles de aprendices nuevos bajando a esa bodega. ¿Los avisamos?»
 
 ## Lecciones

@@ -71,7 +71,7 @@ export async function registrar(api) {
   }
   // {tipo:'filo', lista:[{de, a, u, v, yg, desde:[du, dv, dy en yardas], color, int, abre}]}: luz de luna por detrás de UNA figura que se pierde en lo negro, sin alumbrar el fondo
   async function capaFilo(c) {
-    const F = v => api.E._mundoYG ? api.E._mundoYG(v) : v, s = new THREE.SpotLight('#8fb0ff', 0, 0, .3, .8, 0); api.scene.add(s, s.target);
+    const F = v => api.E._mundoYG ? api.E._mundoYG(v) : v, s = new THREE.SpotLight('#8fb0ff', 0, 0, .3, .8, api.E.mate ? 1e-4 : 0); api.scene.add(s, s.target);
     api.actualizables.push(t => { const p = c.lista.find(p => t >= p.de && t < p.a); s.intensity = p ? p.int ?? 3 : 0; if (!p) return; const Y = F(1) - F(0), x = (p.u - .5) * api.MAPA, z = (p.v - .5) * api.D; s.color.set(p.color || '#8fb0ff'); s.angle = (p.abre ?? 14) * Math.PI / 180; s.target.position.set(x, F(p.yg + 1.1), z); s.position.set(x + p.desde[0] * Y, F(p.yg + p.desde[2]), z + p.desde[1] * Y); s.distance = (Math.hypot(...p.desde) + 2.2) * Y; s.updateMatrixWorld(); s.target.updateMatrixWorld(); });
   }
   return { suelo_fino: capaSueloFino, filo: capaFilo };

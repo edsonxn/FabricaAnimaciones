@@ -2,8 +2,17 @@
 DEMO en inglés, 1080p. El canal NO existe; no se publica ni se sube. Contrato radical por encargo: tope 200 mil tokens de salida o 4 puntos semanales.
 Al empezar: semanal 16 %, 5 h 2 %, salida 1 016 tokens.
 
-## En curso
-**⛔ PARADO (24-dic): Edson rechazó el aspecto.** Sus palabras: «el ajolote hizo un kit que no parece a juego de albion debes usar objetos reales de albion para el mapa y personajes eso parece una caricatura random».
+## TERMINADO (25-dic-2026) · ETAPA 2
+- **MASTER:** `salida/albion_prueba_30s_MASTER.mp4` · 31.95 s · 1080p30 · -14.2 LUFS, pico -1.5 dB · sin negros · Whisper sobre la mezcla final: guion completo («Outlands» lo oyó «Outlets» el modelo chico; la toma de voz sola dio 0.99).
+- Edson: «Sí, rehazla» y tope de 240 mil tokens de salida. Gasto al cerrar: 235,933.
+- **Del juego:** 18 personajes, sede de gremio T6, murallas, torres, portón, cofres, plata, alfombras, estantes, árboles, cactus, rocas, texturas del suelo y risco, mapa del mundo (512 px ampliado a 4K) e íconos.
+- **Nuestro:** poses y animación, forma del trozo de terreno, letreros, nota y daga, llamas, luces, cielo, bruma, música y efectos. Tono de alfombra, costales y plata puestos a ojo.
+- **Revisor aparte:** 1.ª pasada ✘ con 6 fallos; corregidos; 2.ª pasada ✔. Revisión pre-render ✔ T1.
+- **No hecho:** crítico a ciegas viejo contra nuevo (sin tokens; nunca hubo MASTER viejo).
+- **Rehacer:** `mapa_real.py` → `atlas/toma.py` → `cuadros.sh` (cuadros) o `render_master.sh` (MASTER), dentro de `turno.py`. Modelos en C:/FabricaPesados/albion, fuera de git.
+
+## Historial
+**(24-dic, ya resuelto) Edson rechazó el aspecto.** Sus palabras: «el ajolote hizo un kit que no parece a juego de albion debes usar objetos reales de albion para el mapa y personajes eso parece una caricatura random».
 - **Rechazado:** el mapa dibujado por nosotros y los personajes/objetos low-poly de `nucleo/atlas3d/albion/albion.js`. No se renderiza ni se pule más. No existe MASTER.
 - **Se conserva:** guion con fuentes, voz `zane3`, 8 efectos, música, mezcla (`audio.py`), letreros (`letras.py`), tiempos (`T` en `atlas/toma.py`) y la dirección de cámara. Nada borrado.
 - **Cómo quedó:** dos tandas de cuadros vistas (`previews/_c1.jpg`, `previews/_c2.jpg`; con letreros `_rev_a.jpg`, `_rev_b.jpg`). Revisor aparte: ✘, 4 correcciones; hechas en el código, nunca vistas. La tercera tanda (`atlas/c3`) se retiró de la fila sin correr.

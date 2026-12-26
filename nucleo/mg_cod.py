@@ -91,6 +91,13 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       ventana ERROR), marca 1 = reintento hasta `meta` y sello verde
   anulado(titulo, frase, sub)         EL TROFEO QUE SE DEVUELVE: banda dorada «PRIMERO DEL MUNDO» con laurel; marca 1 = tachón
                                       rojo, el oro se apaga a gris y se escribe la frase
+  --- 25-dic-2026, cod_perturbadores (R48):
+  linterna(ruta, foco, etiqueta, sub, recorrido) LA LINTERNA (1920x1080, x=.5 y=.5): captura real casi negra, un haz la barre y en la
+                                      marca 1 se clava en `foco`, con corchete y placa
+  cinta(titulo, lineas, origen)       MAGNETÓFONO de bobinas que giran, vúmetros y onda; `lineas` = (original, traducción) por marca
+  censurado(titulo, campos, foto, sello) INFORME a máquina con barras negras que se ARRANCAN una por marca
+  ciclo(pasos, titulo, remate)        RUEDA que enciende un paso por marca y en la marca n da la vuelta y vuelve a empezar
+  pulso(titulo, estado_vivo, estado_fin, sub) MONITOR CARDIACO; marca 1 = línea plana roja
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -346,7 +353,7 @@ def logro(nombre, desc="", icono=None, w=760):
     h = 150
     fl = fuente("mb", 24)
     fn_ = ajustar(nombre.upper(), "b", 48, w - 210, peso="Bold Condensed")
-    fd = ajustar(desc, "b", 28, w - 210, peso="Light Condensed") if desc else None
+    fd = ajustar(desc, "b", 34, w - 210, peso="SemiBold Condensed") if desc else None
     ico = None
     if icono:
         ico = Image.open(icono).convert("RGBA")
@@ -451,22 +458,25 @@ def codigo(digitos, titulo="CÓDIGO", sub=None, w=None):
 
 
 # ------------------------------------------------------------------ sello CLASIFICADO
-def sello(texto="CLASIFICADO", sub="EXPEDIENTE 141", giro=-8):
-    """Sello rojo que cae grande y se estampa (rebote + sacudida); textura gastada."""
+def sello(texto="CLASIFICADO", sub="EXPEDIENTE 141", giro=-8, placa=False):
+    """Sello rojo que cae grande y se estampa (rebote + sacudida); textura gastada.
+    `placa=True` (26-dic, §R72): fondo oscuro casi opaco, subtítulo claro y ancho que respeta el subtítulo: se lee sobre cualquier clip."""
     f1 = fuente("i", 150)
-    f2 = fuente("mb", 46)
-    W = int(_ancho(texto, f1) + 140)
+    f2 = fuente("mb", 50 if placa else 46)
+    W = int(max(_ancho(texto, f1) + 140, _ancho(sub, f2) + 110 if placa and sub else 0))
     H = 300
     base = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(base)
+    if placa:
+        d.rectangle((4, 4, W - 4, H - 4), fill=(14, 12, 12, 236))
     d.rectangle((10, 10, W - 10, H - 10), outline=ROJO + (255,), width=12)
     d.rectangle((28, 28, W - 28, H - 28), outline=ROJO + (255,), width=4)
     d.text((W / 2, H * .42), texto, font=f1, fill=ROJO + (255,), anchor="mm")
-    d.text((W / 2, H * .80), sub, font=f2, fill=ROJO + (255,), anchor="mm")
+    d.text((W / 2, H * .80), sub, font=f2, fill=((240, 234, 220) if placa else ROJO) + (255,), anchor="mm")
     a = np.array(base)
     rng = np.random.default_rng(141)
     ruido = rng.random(a.shape[:2])
-    a[..., 3] = (a[..., 3] * np.where(ruido < .10, .35, 1.0)).astype(np.uint8)        # tinta gastada
+    a[..., 3] = (a[..., 3] * np.where(ruido < (.03 if placa else .10), .35, 1.0)).astype(np.uint8)        # tinta gastada
     base = Image.fromarray(a).rotate(giro, resample=Image.BICUBIC, expand=True)
 
     def fn(dt, dur, marcas):
@@ -656,7 +666,7 @@ def objetivo(texto, sub=None, cabecera="OBJETIVO ACTUALIZADO", completo=False, w
     h = 150 if sub else 118
     fc = fuente("mb", 22)
     ft = ajustar(texto.upper(), "b", 44, w - 170, peso="Bold Condensed")
-    fs = ajustar(sub, "b", 28, w - 170, peso="Light Condensed") if sub else None
+    fs = ajustar(sub, "b", 34, w - 170, peso="SemiBold Condensed") if sub else None
 
     def fn(dt, dur, marcas):
         im, M = _cristal(w, h, M=30, alfa=.66)
@@ -1978,7 +1988,7 @@ def misteriosa(tiradas, titulo="CAJA MISTERIOSA", w=900, h=460, thundergun=None,
 
 
 # ------------------------------------------------------------------ ayudas compartidas (estampa, agujeros, tirones)
-def _estampa(im, texto, cx, cy, v, col=ROJO, tam=64, giro=-6, sub=None, tam_sub=.3):
+def _estampa(im, texto, cx, cy, v, col=ROJO, tam=64, giro=-6, sub=None, tam_sub=.3, fondo=.55):
     """Sello que cae y se estampa (movimiento de `sello`: escala 1,6 → 1, giro y microsacudida). v = s desde la marca."""
     if v < 0:
         return
@@ -1991,7 +2001,7 @@ def _estampa(im, texto, cx, cy, v, col=ROJO, tam=64, giro=-6, sub=None, tam_sub=
     capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
     dc = ImageDraw.Draw(capa)
     dc.rectangle((cx - tw / 2, cy - th / 2, cx + tw / 2, cy + th / 2), outline=col + (int(al),), width=max(3, int(6 * s)),
-                 fill=(0, 0, 0, int(al * .55)))
+                 fill=(0, 0, 0, int(al * fondo)))
     _txt(dc, (cx + sac, cy - (th * .12 if sub else 0)), texto, f, col, "mm", al, track=3)
     if sub:
         _txt(dc, (cx, cy + th * .32), sub, fuente("mb", max(8, int(tam * tam_sub * s))), col, "mm", al, track=2)
@@ -5110,6 +5120,308 @@ def anulado(titulo="PRIMERO DEL MUNDO", frase="«MI VICTORIA NO CUENTA»", sub=N
             _txt(d, (cx, M + 320), frase[:vis], fF, BLANCO, "mm", 255)
             if sub and v1 > .3 + len(frase) / 30 + .3:
                 _txt(d, (cx, M + 392), sub, fS, AMBAR, "mm", 255 * _eo((v1 - .6 - len(frase) / 30) / .3))
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+# ================================================================== 25-dic-2026 (cod_perturbadores): MG nuevos (R48)
+# Cinco maneras de enseñar algo INQUIETANTE: la linterna que lo encuentra, la cinta que lo dice, el informe que se destapa,
+# el ciclo que no termina y el pulso que se para. Ninguna inventa cifras ni textos: todo sale del guion y su fuente.
+def linterna(ruta, foco, etiqueta, sub=None, recorrido=((.2, .3), (.8, .25)), radio=250, luz=1.5, zoom=1.35):
+    """LA LINTERNA: la captura REAL a pantalla completa (1920×1080) casi negra; un haz con temblor de mano barre `recorrido` y
+    en la marca 1 se clava en `foco` (x, y de 0 a 1): la cámara se acerca, el haz se abre y sale el corchete con `etiqueta` en
+    placa opaca. marca 0 = se enciende. Va con x=.5, y=.5."""
+    W, H = 1920, 1080
+    foto = _cubre(ruta, W, H).convert("RGB")
+    if luz != 1:
+        foto = foto.point([int(255 * (i / 255) ** (1 / luz) + .5) for i in range(256)] * 3)
+    fE = fuente("b", 74, "Bold Condensed")
+    fS = fuente("b", 44, "SemiBold Condensed")
+    yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32) * 4
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.1, paso=1.8)
+        pts = list(recorrido) + [foco]
+        u = max(0.0, min(1.0, (dt - mk[0]) / max(.3, mk[1] - mk[0]))) * (len(pts) - 1)
+        i = min(len(pts) - 2, int(u))
+        v = _eo(u - i) if u < len(pts) - 1 else 1.0
+        cx = pts[i][0] + (pts[i + 1][0] - pts[i][0]) * v
+        cy = pts[i][1] + (pts[i + 1][1] - pts[i][1]) * v
+        fija = _eo(max(0.0, dt - mk[1]) / .7)
+        tiembla = 1 - .75 * fija
+        cx += tiembla * (.008 * math.sin(dt * 7.1) + .005 * math.sin(dt * 13.7))
+        cy += tiembla * (.010 * math.sin(dt * 6.3 + 1) + .006 * math.sin(dt * 11.9))
+        z = 1 + (zoom - 1) * fija + .01 * max(0.0, dt - mk[1])
+        fx, fy = foco[0] * W, foco[1] * H
+        ox = min(max(0, fx - fx / z), W - W / z)
+        oy = min(max(0, fy - fy / z), H - H / z)
+        im = foto.transform((W, H), Image.AFFINE, (1 / z, 0, ox, 0, 1 / z, oy), Image.BILINEAR)
+        px, py = (cx * W - ox) * z, (cy * H - oy) * z
+        r = radio * (1 + .75 * fija) * (.2 + .8 * _eo((dt - mk[0]) / .25))
+        dist = np.hypot(xx - px, (yy - py) * 1.05) / r
+        haz = np.clip(1.25 - dist, 0, 1) ** .8 + .10 * np.clip(2.2 - dist, 0, 1)
+        if dt < mk[0]:
+            haz = haz * 0
+        elif .10 < dt - mk[0] < .16 or .24 < dt - mk[0] < .28:          # parpadeo al encender
+            haz = haz * .15
+        m = np.clip(.045 + .16 * fija + haz, 0, 1)
+        m = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR), np.float32)[..., None] / 255
+        arr = np.asarray(im, np.float32) * m
+        arr[..., 0] += 10 * m[..., 0]                                     # luz cálida
+        arr[..., 2] -= 8 * m[..., 0]
+        im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        t = dt - mk[1] - .35
+        if t > 0:
+            a = _eo(t / .25)
+            q = 190 + 60 * (1 - a)
+            _escuadras(d, px - q, py - q, px + q, py + q, 255 * a, L=54, color=ROJO, ancho=8)
+            tw = max(_ancho(etiqueta, fE), _ancho(sub or "", fS)) + 90
+            th = 176 if sub else 116
+            bx = min(max(60, px - tw / 2), W - tw - 60)
+            by = py + q + 34 if py + q + th + 60 < H * .80 else py - q - th - 34
+            by = min(max(40, by), H - th - 40)
+            d.rectangle((bx, by, bx + tw * a, by + th), fill=OSCURO + (int(238 * a),))
+            d.rectangle((bx, by, bx + 12, by + th), fill=ROJO + (int(255 * a),))
+            if a > .6:
+                _txt(d, (bx + 46, by + 60), etiqueta, fE, BLANCO, "lm", 255 * a)
+                if sub:
+                    _txt(d, (bx + 46, by + 130), sub, fS, AMBAR, "lm", 255 * a)
+        im.alpha_composite(capa)
+        return _bgra(im, min(_eo(dt / .15), (dur - dt) / .25))
+    return fn
+
+
+def cinta(titulo, lineas, origen="GRABACIÓN RECUPERADA", w=1500, h=620):
+    """LA CINTA: magnetófono de bobina abierta; los dos carretes giran (el izquierdo se vacía, el derecho se llena), la cinta pasa por
+    el cabezal y las agujas del vúmetro brincan. `lineas` = [(original, traducción)], una por marca desde la marca 0."""
+    fT = fuente("b", 50, "Bold Condensed")
+    fO = fuente("mb", 30)
+    fL = [ajustar(o, "b", 62, w - 640, 34, "Bold Condensed") for o, _ in lineas]
+    fR = [ajustar(t, "b", 46, w - 640, 30, "SemiBold Condensed") for _, t in lineas]
+    base, M = _cristal(w, h, alfa=.95)
+
+    def carrete(d, cx, cy, R, lleno, ang, a):
+        d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=HUESO + (int(230 * a),), width=5)
+        rl = R * (.32 + .58 * lleno)
+        d.ellipse((cx - rl, cy - rl, cx + rl, cy + rl), fill=(74, 46, 30, int(255 * a)))
+        for k in range(3):
+            q = ang + k * 2 * math.pi / 3
+            x, y = cx + R * .62 * math.cos(q), cy + R * .62 * math.sin(q)
+            d.ellipse((x - R * .17, y - R * .17, x + R * .17, y + R * .17), fill=OSCURO + (int(255 * a),), outline=HUESO + (int(150 * a),), width=2)
+        d.ellipse((cx - R * .26, cy - R * .26, cx + R * .26, cy + R * .26), fill=HUESO + (int(255 * a),))
+        for k in range(3):
+            q = ang + k * 2 * math.pi / 3
+            d.line([(cx, cy), (cx + R * .22 * math.cos(q), cy + R * .22 * math.sin(q))], fill=OSCURO + (int(255 * a),), width=7)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, len(lineas), t0=.5, paso=2.4)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        rec = (dt * 1.6) % 1 < .6
+        d.ellipse((M + 44, M + 34, M + 68, M + 58), fill=(ROJO if rec else GRIS) + (int(255 * a),))
+        _txt(d, (M + 84, M + 46), origen, fO, AMBAR, "lm", 255 * a, track=2)
+        _txt(d, (M + 44, M + 104), titulo, fT, BLANCO, "lm", 255 * a)
+        gira = dt * 2.6 + .12 * math.sin(dt * 5)
+        p = max(0.0, min(1.0, dt / max(1.0, dur)))
+        c1, c2, R = (M + 160, M + 280), (M + 420, M + 280), 118
+        carrete(d, *c1, R, 1 - .75 * p, gira, a)
+        carrete(d, *c2, R, .2 + .75 * p, gira * 1.1, a)
+        yc = M + 466
+        d.line([(c1[0] - R * .7, c1[1] + R * .7), (M + 200, yc), (M + 380, yc), (c2[0] + R * .7, c2[1] + R * .7)], fill=(150, 96, 60, int(255 * a)), width=6)
+        d.rectangle((M + 246, yc - 26, M + 334, yc + 22), fill=GRIS + (int(255 * a),))
+        for k, x in enumerate((M + 90, M + 330)):                      # vúmetros
+            d.rectangle((x, M + 510, x + 170, M + 590), fill=(232, 222, 190, int(255 * a)))
+            suena = dt >= mk[0]
+            n = (.35 + .3 * math.sin(dt * 11 + k) * math.sin(dt * 4.7 + 2 * k) + .15 * math.sin(dt * 23)) if suena else .02
+            q = math.radians(-150 + 120 * max(.02, min(.98, n + .15 * suena)))
+            d.line([(x + 85, M + 584), (x + 85 + 64 * math.cos(q), M + 584 + 64 * math.sin(q))], fill=(150, 20, 16, int(255 * a)), width=5)
+        x0 = M + 600
+        k = max([i for i in range(len(lineas)) if dt >= mk[i]], default=-1)
+        if k >= 0:
+            v = dt - mk[k]
+            o, t = lineas[k]
+            yb = M + 300
+            for dy in range(2):
+                pass
+            _txt(d, (x0, yb - 40), o[:int(v * 34) + 1], fL[k], BLANCO, "lm", 255)
+            if v > .5:
+                _txt(d, (x0, yb + 44), t, fR[k], AMBAR, "lm", 255 * _eo((v - .5) / .3))
+            n = 70
+            for i in range(n):                                          # onda
+                x = x0 + (w - 660) * i / n
+                amp = 5 + 34 * abs(math.sin(i * .9 + dt * 12) * math.sin(i * .23 + dt * 5)) * _eo(v / .2)
+                d.line([(x, M + 470 - amp), (x, M + 470 + amp)], fill=ROJO + (230,), width=6)
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def censurado(titulo, campos, foto=None, sello=None, cabecera="ARCHIVO CENSURADO", w=1380):
+    """EL INFORME QUE SE DESTAPA: hoja amarillenta a máquina; cada campo (etiqueta, texto) nace tapado por una barra negra y, en su
+    marca, la barra se ARRANCA (tira que se levanta y cae girando) y deja el texto en tinta roja. `foto` con clip a la derecha;
+    `sello` en la marca n."""
+    fT = fuente("b", 66, "Bold Condensed")
+    fC = fuente("mb", 28)
+    fQ = fuente("mb", 30)
+    an = w - (440 if foto else 0) - 120
+    fV = [ajustar(t, "b", 58, an - 30, 34, "Bold Condensed") for _, t in campos]
+    paso = 124
+    h = 250 + paso * len(campos) + 30
+    PAPEL, TINTA = (222, 210, 178), (34, 30, 26)
+    rng = np.random.default_rng(141)
+    g = rng.normal(0, 5, (h, w, 1))
+    yy = np.linspace(-1, 1, h)[:, None, None]
+    pap = np.clip(np.array(PAPEL)[None, None] + g - 16 * yy ** 4, 0, 255).astype(np.uint8)
+    hoja = Image.fromarray(pap).convert("RGBA")
+    M = 60
+    base = Image.new("RGBA", (w + 2 * M, h + 2 * M), (0, 0, 0, 0))
+    som = Image.new("L", base.size, 0)
+    ImageDraw.Draw(som).rectangle((M + 12, M + 16, M + w + 12, M + h + 16), fill=190)
+    base.putalpha(som.filter(ImageFilter.GaussianBlur(16)))
+    base.paste(hoja, (M, M))
+    if foto:
+        f = _cubre(foto, 340, 400).convert("RGB")
+        marco = Image.new("RGBA", (372, 432), (244, 242, 234, 255))
+        marco.paste(f, (16, 16))
+        marco = marco.rotate(-3.5, expand=True, resample=Image.BICUBIC)
+        base.alpha_composite(marco, (M + w - 420, M + 60))
+        d0 = ImageDraw.Draw(base)
+        d0.rounded_rectangle((M + w - 250, M + 34, M + w - 222, M + 116), radius=12, outline=(120, 124, 130, 255), width=6)
+
+    def plano(d, xy, s, f, c, a=255, anc="lm"):
+        d.text(xy, s, font=f, fill=c + (int(a),), anchor=anc)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, len(campos) + (1 if sello else 0), t0=.7, paso=1.0)
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        plano(d, (M + 60, M + 50), cabecera + " · EXPEDIENTE 141", fC, (128, 30, 24))
+        plano(d, (M + 60, M + 112), titulo, fT, TINTA)
+        d.line([(M + 60, M + 160), (M + 60 + an, M + 160)], fill=TINTA + (200,), width=4)
+        for i, (e, t) in enumerate(campos):
+            y = M + 200 + i * paso
+            plano(d, (M + 60, y), e.upper(), fQ, (92, 82, 66))
+            v = dt - mk[i]
+            if v > 0:
+                plano(d, (M + 60, y + 56), t, fV[i], (168, 20, 16), 255 * _eo(v / .15))
+            bw = min(an, _ancho(t, fV[i]) + 40)
+            if v < .55:
+                u = max(0.0, v) / .55
+                barra = Image.new("RGBA", (int(bw), 70), (14, 13, 12, 255))
+                if u > 0:
+                    barra = barra.rotate(-28 * u, expand=True, resample=Image.BICUBIC)
+                    if u > .5:
+                        barra.putalpha(barra.getchannel("A").point(lambda q: int(q * (1 - (u - .5) * 2))))
+                im.alpha_composite(barra, (int(M + 50 + 60 * u), int(y + 22 + 170 * u * u)))
+        if sello and dt >= mk[len(campos)]:
+            _estampa(im, sello, M + w - 320, M + h - 90, dt - mk[len(campos)], (255, 74, 62), 72, giro=-7, fondo=.94)
+        y = (1 - _eo(dt / .35)) * 160                                   # sube al entrar
+        if y > 1:
+            out = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            out.paste(im, (0, int(y)))
+            im = out
+        return _bgra(im, min(_eo(dt / .2), (dur - dt) / .3))
+    return fn
+
+
+def ciclo(pasos, titulo="EL CICLO", remate="OTRA VEZ", w=1300, h=760):
+    """EL CICLO QUE NO TERMINA: rueda de `pasos` unidos por flechas curvas; un pulso rojo va de nodo en nodo (uno por marca) y, en la marca n,
+    la rueda da una vuelta entera de golpe, los nodos se apagan y vuelve a encenderse el primero con `remate` en el centro."""
+    fT = fuente("b", 52, "Bold Condensed")
+    fP = [ajustar(p, "b", 50, 430, 30, "Bold Condensed") for p in pasos]
+    fR = fuente("b", 84, "Bold Condensed")
+    base, M = _cristal(w, h, alfa=.93)
+    n = len(pasos)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n + 1, t0=.5, paso=.9)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 46, M + 52), titulo, fT, AMBAR, "lm", 255 * a)
+        cx, cy, R = M + w / 2, M + h / 2 + 30, 225
+        vuelta = dt - mk[n]
+        d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=GRIS + (int(150 * a),), width=6)
+        k = sum(1 for m in mk[:n] if dt >= m)
+        if vuelta > 0:                                                   # la vuelta entera, y otra más lenta sin parar
+            ang = 360 * _eo(vuelta / .9) + 60 * max(0.0, vuelta - .9)
+        else:
+            ult = mk[k - 1] if k else dt
+            ang = 360 / n * max(0, k - 1 - (1 - _eo((dt - ult) / .35))) if k else 0
+        d.arc((cx - R, cy - R, cx + R, cy + R), -90, -90 + min(360, ang), fill=ROJO + (int(255 * a),), width=14)
+        q = math.radians(-90 + ang)
+        bx, by = cx + R * math.cos(q), cy + R * math.sin(q)
+        for rr, al in ((40, 60), (28, 120), (17, 255)):
+            d.ellipse((bx - rr, by - rr, bx + rr, by + rr), fill=ROJO + (int(al * a),))
+        for i, p in enumerate(pasos):
+            qi = -math.pi / 2 + 2 * math.pi * i / n
+            on = dt >= mk[i] and (vuelta < 0 or ((ang % 360) / 360 * n) >= i - .02)
+            x, y = cx + R * math.cos(qi), cy + R * math.sin(qi)
+            d.ellipse((x - 15, y - 15, x + 15, y + 15), fill=(BLANCO if on else GRIS) + (int(255 * a),))
+            lx, ly = cx + (R + 46) * math.cos(qi), cy + (R + 46) * math.sin(qi)
+            anc = "mm" if abs(math.cos(qi)) < .25 else ("lm" if math.cos(qi) > 0 else "rm")
+            if dt >= mk[i]:
+                _txt(d, (lx, ly - (8 if anc == "mm" and qi < 0 else 0)), p, fP[i], BLANCO if on else GRIS, anc, 255 * _eo((dt - mk[i]) / .2))
+        if vuelta > .3:
+            lat = 1 + .05 * math.sin(dt * 7)
+            _txt(d, (cx, cy), remate, fuente("b", int(84 * lat), "Bold Condensed"), ROJO if vuelta < 1.2 else BLANCO, "mm", 255 * _eo((vuelta - .3) / .2))
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def pulso(titulo, estado_vivo="ESTABLE", estado_fin="SIN SEÑAL", sub=None, w=1240, h=430):
+    """EL PULSO QUE SE PARA: monitor cardiaco con trazo verde que barre; marca 1 = el trazo se vuelve línea plana roja y cambia el estado."""
+    fT = fuente("b", 54, "Bold Condensed")
+    fE = fuente("b", 70, "Bold Condensed")
+    fS = fuente("b", 44, "SemiBold Condensed")
+    base, M = _cristal(w, h, alfa=.94)
+
+    def onda_(x):
+        x = x % 1.0
+        for c, s, amp in ((.18, .035, .16), (.335, .012, -.18), (.37, .014, 1.0), (.405, .014, -.32), (.60, .055, .24)):
+            if abs(x - c) < s * 3:
+                return amp * math.exp(-((x - c) / s) ** 2 / 2)
+        return 0.0
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.2, paso=2.0)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        fin = dt >= mk[1]
+        _escuadras(d, M, M, M + w, M + h, 230 * a, color=ROJO if fin else VERDE)
+        _txt(d, (M + 44, M + 54), titulo, fT, BLANCO, "lm", 255 * a)
+        x0, x1, yc = M + 40, M + w - 40, M + 230
+        for x in range(int(x0), int(x1), 58):
+            d.line([(x, M + 104), (x, M + 330)], fill=(255, 255, 255, 18))
+        vel, ant = .30, None                                              # pantallas por segundo
+        for i in range(0, 581):
+            x = x0 + (x1 - x0) * i / 580
+            edad = (dt * vel - i / 580) % 1.0 / vel                       # segundos desde que el barrido pasó por x
+            t = dt - edad
+            if t < 0:
+                ant = None
+                continue
+            y = yc - 105 * (onda_(t * 1.25) if t < mk[1] else 0)
+            al = 255 * max(.12, 1 - edad / 3.0)
+            if ant and edad > .02:
+                d.line([ant, (x, y)], fill=(ROJO if t >= mk[1] else VERDE) + (int(al * a),), width=6)
+            ant = (x, y)
+        late = fin and (dt * 2) % 1 < .6 or not fin
+        if late:
+            _txt(d, (M + 44, M + h - 48), estado_fin if fin else estado_vivo, fE, ROJO if fin else VERDE, "lm", 255 * a)
+        if sub and fin:
+            _txt(d, (M + w - 44, M + h - 48), sub, fS, HUESO, "rm", 255 * _eo((dt - mk[1] - .3) / .3))
         im.alpha_composite(capa)
         return _salida(im, dt, dur)
     return fn

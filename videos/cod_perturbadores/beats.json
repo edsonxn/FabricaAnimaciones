@@ -1,0 +1,890 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 6.19,
+  "tipo": "video",
+  "texto": "Esta máquina te da órdenes en Gorod Krovi. Antes de ser una máquina, era una mujer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 6.19,
+  "t1": 14.716,
+  "tipo": "video",
+  "texto": "Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 14.716,
+  "t1": 26.676,
+  "tipo": "video",
+  "texto": "Y no es lo único. En Zetsubou No Shima hay alguien de espaldas, quieto, esperando a que te acerques. En el teatro de Kino der Toten hay un maniquí, y si le disparas, sangra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.676,
+  "t1": 33.113,
+  "tipo": "video",
+  "texto": "Y en Terminus, un elevador donde alguien pide ayuda. Expediente ciento cuarenta y uno:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.113,
+  "t1": 43.287,
+  "tipo": "video",
+  "texto": "los veinte secretos más perturbadores de los Zombies, y el veinte cuelga del techo del primer cuarto de Shi No Numa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.287,
+  "t1": 52.558,
+  "tipo": "video",
+  "texto": "Número veinte. El cuerpo del techo de Shi No Numa. Empezaste cien partidas debajo de él, y casi nadie sabe que tiene nombre:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 52.558,
+  "t1": 58.793,
+  "tipo": "video",
+  "texto": "Peter McCain. Era un espía de los aliados. Y a Peter no lo colgó nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 58.793,
+  "t1": 67.858,
+  "tipo": "video",
+  "texto": "La cuerda sale de su mochila, y arriba hay un pedazo de tela. Es un paracaídas. Cayó sobre el pantano, y ahí se quedó.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.858,
+  "t1": 77.652,
+  "tipo": "video",
+  "texto": "Si lo tiras con una granada, y te paras encima, puede matarte. Y en Black Ops 3, los protagonistas aterrizan en Stalingrado con un paracaídas prestado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 77.652,
+  "t1": 88.817,
+  "tipo": "video",
+  "texto": "El de él. Le pisas la espalda, y te mata. Le robas el paracaídas, y no dice nada. Un hombre con prioridades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 88.817,
+  "t1": 95.267,
+  "tipo": "video",
+  "texto": "En el diecinueve, los números en la pared de Verrückt. Están pintados junto a la máquina de Speed Cola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.267,
+  "t1": 105.002,
+  "tipo": "video",
+  "texto": "La primera parte se lee como una fecha: veinticuatro de junio de mil novecientos treinta y ocho, el día en que cayó un meteorito en Pensilvania.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 105.002,
+  "t1": 112.841,
+  "tipo": "video",
+  "texto": "La segunda, nueve veintiuno, sería un versículo de Jeremías: la muerte ha subido por nuestras ventanas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 112.841,
+  "t1": 123.287,
+  "tipo": "video",
+  "texto": "Y en los Zombies, los muertos entran… por las ventanas. El tutorial del juego estaba escrito en la pared. Pero nadie lee los tutoriales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 123.287,
+  "t1": 127.65,
+  "tipo": "video",
+  "texto": "Número dieciocho. El maniquí de Kino der Toten.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.65,
+  "t1": 139.272,
+  "tipo": "video",
+  "texto": "En el vestuario del teatro hay un maniquí con una mancha en el pecho. Dispárale justo ahí. Sangra. En ese mismo cuarto, bajo una luz verde, algo golpea un cajón.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 139.272,
+  "t1": 146.986,
+  "tipo": "video",
+  "texto": "Desde adentro. Y en una pizarra, alguien dejó dos mensajes. Uno dice: ayuda. El otro:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.986,
+  "t1": 155.801,
+  "tipo": "video",
+  "texto": "sé que fuiste tú, Richtofen. Soullogic siempre quiso saber quién es la silueta negra de uno de los cuadros de ese teatro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 155.801,
+  "t1": 165.953,
+  "tipo": "video",
+  "texto": "Buscamos, y no hay respuesta oficial. Pero si el maniquí sangra, Soullogic, al cuadro mejor ni le preguntes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 165.953,
+  "t1": 172.55,
+  "tipo": "video",
+  "texto": "En el diecisiete, el contador de Mob of the Dead. Bajo Alcatraz hay un contador de tres números.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 172.55,
+  "t1": 181.888,
+  "tipo": "video",
+  "texto": "Marca uno, uno, cinco: el número sagrado de los Zombies. Brutus, el guardia, te contesta en voz baja: esta vez no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.888,
+  "t1": 189.604,
+  "tipo": "video",
+  "texto": "Y los números se mueven solos, hasta el seis, seis, seis. Después, todo vuelve a la normalidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.604,
+  "t1": 197.891,
+  "tipo": "video",
+  "texto": "No abre nada. No da nada. Solo quería que supieras que te estaba viendo. Dave, el suscriptor novecientos sesenta y seis,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 197.891,
+  "t1": 209.0,
+  "tipo": "video",
+  "texto": "cumple años el quince de enero: uno, quince. Dave, si al apagar las velas alguien te dice «esta vez no», no pidas el deseo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 209.0,
+  "t1": 215.927,
+  "tipo": "video",
+  "texto": "Número dieciséis. Los sustos escondidos en la mira. El de Alcatraz lo conoce casi todo el mundo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 215.927,
+  "t1": 222.186,
+  "tipo": "video",
+  "texto": "Lo que casi nadie sabe es que Treyarch lo repitió durante años, sin avisar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 222.186,
+  "t1": 233.846,
+  "tipo": "video",
+  "texto": "En Origins, apunta con un francotirador a la iglesia en llamas: te salta una calavera. En Shadows of Evil, a ciertos edificios, desde los muelles: Richtofen, convertido en zombi.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 233.846,
+  "t1": 243.287,
+  "tipo": "video",
+  "texto": "Y en Classified, a una luz, en la zona de Groom Lake. Años enseñándote a apuntar con calma, y así te lo agradecen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 243.287,
+  "t1": 252.485,
+  "tipo": "video",
+  "texto": "En el quince, la mira que recuerda. En TranZit, el reflejo de la mira de un francotirador no enseña el mapa que pisas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 252.485,
+  "t1": 258.43,
+  "tipo": "video",
+  "texto": "Enseña un lugar entero, sin fuego y sin lava. El mundo de antes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 258.43,
+  "t1": 267.91,
+  "tipo": "video",
+  "texto": "El semáforo del pueblo parpadea en código Morse. Traducido: ayúdame, para que pueda ayudarte. El futuro es nuestro para destruirlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.91,
+  "t1": 275.528,
+  "tipo": "video",
+  "texto": "Quédate cerca de mí. Y en el letrero del restaurante solo se encienden seis letras. Now die.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.528,
+  "t1": 283.287,
+  "tipo": "video",
+  "texto": "Muere ahora. Y todavía hay quien dice que a TranZit le faltó ambiente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.287,
+  "t1": 293.462,
+  "tipo": "video",
+  "texto": "Número catorce. Los pacientes de TranZit. Fíjate en la ropa de los zombis: camisas de fuerza, batas de paciente, uniformes de un sanatorio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 293.462,
+  "t1": 302.597,
+  "tipo": "video",
+  "texto": "Y en todo TranZit no hay un solo hospital. Las criaturas de la niebla, las que se te suben a la cabeza, tampoco son animales.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 302.597,
+  "t1": 309.252,
+  "tipo": "video",
+  "texto": "Según la cronología oficial, salieron de un programa secreto del gobierno: Broken Arrow.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.252,
+  "t1": 317.573,
+  "tipo": "video",
+  "texto": "Un pueblo lleno de pacientes, y ni un solo médico. Básicamente, urgencias en lunes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.573,
+  "t1": 328.312,
+  "tipo": "video",
+  "texto": "En el trece, el que te espera en Zetsubou No Shima. Con un francotirador, hay que mirar de cerca los tubos donde guardan a los sujetos de prueba, en el búnker.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 328.312,
+  "t1": 336.35,
+  "tipo": "video",
+  "texto": "Y entonces, en el pasillo, hay alguien. De espaldas. Quieto. Es un doble de uno de los cuatro protagonistas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 336.35,
+  "t1": 347.332,
+  "tipo": "video",
+  "texto": "Si te acercas, se gira, te grita en la cara, y te paraliza. Y solo lo ves tú. Tus amigos te ven a ti: parado, mirando a la nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 347.332,
+  "t1": 351.859,
+  "tipo": "video",
+  "texto": "Suerte explicándolo por el micrófono.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 351.859,
+  "t1": 361.514,
+  "tipo": "video",
+  "texto": "Número doce. El elevador de Terminus, en Black Ops 6. Haz lo que hacemos todos en un elevador: saltar. Salta sin parar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.514,
+  "t1": 370.45,
+  "tipo": "video",
+  "texto": "El elevador se detiene. Se va la luz. Y aparecen unos ojos. Cuando la luz vuelve, hay caras contra las paredes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.45,
+  "t1": 380.345,
+  "tipo": "video",
+  "texto": "Y al bajar, una palabra escrita en el muro: help. Ayuda. Yahel pregunta por qué no le hemos respondido sus comentarios en otros videos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 380.345,
+  "t1": 389.001,
+  "tipo": "video",
+  "texto": "Yahel, alguien pidió ayuda en ese elevador, y tampoco le contestó nadie. Tú vas ganando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 389.001,
+  "t1": 396.301,
+  "tipo": "video",
+  "texto": "En el once, la cabeza de Firebase Z. En este mapa de Cold War hay una cabeza de zombi escondida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 396.301,
+  "t1": 404.675,
+  "tipo": "video",
+  "texto": "La pones en un soporte, la alimentas con almas, y revive. Te dicta unos números. Y explota.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 404.675,
+  "t1": 413.669,
+  "tipo": "video",
+  "texto": "Con esos números abres la caja fuerte de un despacho, y adentro hay una bebida gratis. Nadie pregunta de quién era la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.669,
+  "t1": 422.709,
+  "tipo": "video",
+  "texto": "Y hablando de códigos: El House nos corrige el del faro de Call of the Dead. Sí estaba escrito, en cuatro papelitos de colores repartidos por el mapa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 422.709,
+  "t1": 431.011,
+  "tipo": "video",
+  "texto": "Dijimos que en ninguna parte. Estaba en cuatro. Corregido, House. Los mil suscriptores cayeron:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 431.011,
+  "t1": 439.971,
+  "tipo": "video",
+  "texto": "en una semana, este expediente pasó de quinientos setenta y siete a más de mil cien. Demo fue más o menos el novecientos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.971,
+  "t1": 449.071,
+  "tipo": "video",
+  "texto": "y pide que no nos olvidemos de los primeros cuando esto sea grande. Mizuno no recuerda su número, pero juega Zombies desde World at War.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 449.071,
+  "t1": 457.441,
+  "tipo": "video",
+  "texto": "Los dos quedan en el archivo. Y de este archivo no sale nadie. La nueva meta: dos mil. Si te suscribes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 457.441,
+  "t1": 464.836,
+  "tipo": "video",
+  "texto": "deja tu número abajo. Número diez. Lo que de verdad era el teatro de Kino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 464.836,
+  "t1": 474.842,
+  "tipo": "video",
+  "texto": "Ahí no proyectaban películas para divertir a nadie. El doctor Maxis las editaba para programar a sus sujetos de prueba. El paciente dos seis fue su gran éxito:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 474.842,
+  "t1": 483.143,
+  "tipo": "video",
+  "texto": "dócil para siempre. Hasta que sonó una alarma de incendios, con las luces parpadeando. Y atacó a su cuidador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 483.143,
+  "t1": 492.779,
+  "tipo": "video",
+  "texto": "Guarda ese número, dos seis. Va a volver en el número uno. King, de niño, se pasaba horas poniendo todas las cintas en ese proyector,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 492.779,
+  "t1": 500.279,
+  "tipo": "video",
+  "texto": "buscando un Easter egg. King, ese proyector servía para lavar cerebros. Y tú, horas enfrente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 500.279,
+  "t1": 509.989,
+  "tipo": "video",
+  "texto": "No digo nada más. En el nueve, tu mascota de Origins. El dron que te sigue, dispara por ti, y hasta te revive,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 509.989,
+  "t1": 517.108,
+  "tipo": "video",
+  "texto": "se arma con tres piezas: el marco, el rotor, y el cerebro. Y no es un nombre técnico.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 517.108,
+  "t1": 527.254,
+  "tipo": "video",
+  "texto": "Es el cerebro del doctor Maxis. Richtofen se lo sacó. Está encima de una mesa, en el cuarto donde empieza la partida. Cuando lo armas, despierta adentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 527.254,
+  "t1": 534.878,
+  "tipo": "video",
+  "texto": "Y lo primero que nota es esto: ya no puedo tocar, ya no puedo sentir. ¿Qué has hecho, Richtofen?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 534.878,
+  "t1": 544.04,
+  "tipo": "video",
+  "texto": "Y tú, mientras tanto, pidiéndole que te traiga la munición máxima. Número ocho. Los marines de Verrückt.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 544.04,
+  "t1": 552.74,
+  "tipo": "video",
+  "texto": "Cuando jugabas World at War, manejabas a cuatro marines sin nombre. Pero dos de ellos sí lo tenían, y se llamaban Banana y Smokey.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 552.74,
+  "t1": 562.26,
+  "tipo": "video",
+  "texto": "Murieron ahí. Años después, en Revelations, una radio trae el último reporte de Banana. Habla en rimas, para no volverse loco.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 562.26,
+  "t1": 577.573,
+  "tipo": "video",
+  "texto": "Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 577.573,
+  "t1": 581.093,
+  "tipo": "video",
+  "texto": "Smokey está muerto. Banana le sostiene la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 581.093,
+  "t1": 587.9,
+  "tipo": "video",
+  "texto": "Y la cabeza le está comiendo el cerebro. Ese marine, en World at War, eras tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 587.9,
+  "t1": 595.8,
+  "tipo": "video",
+  "texto": "WarCy nos corrige: Revelations cierra Black Ops 3, pero la historia original termina en Tag der Toten, en Black Ops 4,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 595.8,
+  "t1": 603.287,
+  "tipo": "video",
+  "texto": "aunque no nos guste. WarCy tiene razón en las dos cosas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 603.287,
+  "t1": 613.063,
+  "tipo": "video",
+  "texto": "En el siete, el secreto de Stuhlinger. Es uno de los cuatro supervivientes de TranZit. Y antes de conocer a los demás, perteneció a La Carne:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 613.063,
+  "t1": 622.122,
+  "tipo": "video",
+  "texto": "una secta que comía zombis. En Die Rise, una televisión todavía transmite su lema: así como ellos nos consumirían,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 622.122,
+  "t1": 630.89,
+  "tipo": "video",
+  "texto": "nosotros debemos consumirlos. Y si juegas con él, oyes voces que tus amigos no oyen. Los zombis le hablan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 630.89,
+  "t1": 638.757,
+  "tipo": "video",
+  "texto": "Solo a él. Su mayor miedo es que los otros tres se enteren de lo que comió. Stuhlinger, tranquilo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 638.757,
+  "t1": 647.187,
+  "tipo": "video",
+  "texto": "Aquí no le vamos a decir a nadie. Número seis. La radio de Der Riese.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 647.187,
+  "t1": 656.017,
+  "tipo": "video",
+  "texto": "Está junto a un barril, donde empieza la partida. Es una prueba grabada del doctor Maxis: le ordena a un sujeto que se levante, y que camine.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 656.017,
+  "t1": 660.047,
+  "tipo": "video",
+  "texto": "Y el sujeto le obedece. Hasta que deja de obedecer.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 660.047,
+  "t1": 674.716,
+  "tipo": "video",
+  "texto": "Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 674.716,
+  "t1": 680.966,
+  "tipo": "video",
+  "texto": "Mátenlo. Disparos. Y luego, con la misma calma: tráiganme otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.966,
+  "t1": 689.001,
+  "tipo": "video",
+  "texto": "Lo perturbador no es el monstruo. Es que el doctor suena como quien pide el siguiente trámite.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 689.001,
+  "t1": 699.122,
+  "tipo": "video",
+  "texto": "En el cinco, los dos exploradores de Shangri-La. Cada radio del templo cuenta una muerte distinta de Brock y Gary: por los zombis, por el gas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 699.122,
+  "t1": 707.443,
+  "tipo": "video",
+  "texto": "ahogados, en una trampa. En el Easter egg, los salvas. Final feliz. Hasta que escuchas la última radio:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 707.443,
+  "t1": 716.984,
+  "tipo": "video",
+  "texto": "tocan una piedra, y todo vuelve a empezar, con la misma queja del calor y la humedad. Black Ops 3 lo confirmó, años después:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 716.984,
+  "t1": 726.017,
+  "tipo": "video",
+  "texto": "están condenados a revivir lo mismo, una y otra vez. Y hablando de gente perdida en el tiempo: Marc nos corrige.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 726.017,
+  "t1": 734.377,
+  "tipo": "video",
+  "texto": "El gigante de Buried sí tiene pasado. Era sirviente del rey de Der Eisendrache, y una fractura en el tiempo lo dejó en Buried.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 734.377,
+  "t1": 744.213,
+  "tipo": "video",
+  "texto": "Setecientos años de servicio, y terminó en una celda. Número cuatro. El avión de Mob of the Dead.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 744.213,
+  "t1": 750.683,
+  "tipo": "video",
+  "texto": "Cuatro presos, una azotea, y un avión hecho con piezas robadas. Lo armas, despegas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.683,
+  "t1": 758.995,
+  "tipo": "video",
+  "texto": "te estrellas, mueres, y despiertas otra vez en Alcatraz. En el Easter egg, unas cintas cuentan lo que pasó de verdad:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 758.995,
+  "t1": 767.095,
+  "tipo": "video",
+  "texto": "ese avión nunca se construyó. Tres de los presos mataron al cuarto en la azotea, la última noche de mil novecientos treinta y tres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 767.095,
+  "t1": 775.537,
+  "tipo": "video",
+  "texto": "Y a los tres los ejecutaron en enero. Así que lo que juegas no es una fuga. Es el castigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 775.537,
+  "t1": 784.577,
+  "tipo": "video",
+  "texto": "Cliver recuerda que podías salirte del mapa, y desbloquear otro final. Salirse, sí: era un glitch. El otro final no existe.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 784.577,
+  "t1": 795.459,
+  "tipo": "video",
+  "texto": "De Alcatraz sí se podía salir, Cliver. El problema era a dónde. En el tres, los perros de Der Riese.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 795.459,
+  "t1": 802.819,
+  "tipo": "video",
+  "texto": "En una radio, el doctor Maxis le regala una perrita a su hija. Se llama Fluffy. Y él le cuenta un secreto:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 802.819,
+  "t1": 812.407,
+  "tipo": "video",
+  "texto": "va a tener cachorros. Después, la mete en el teletransporte. Fluffy desaparece. Y lo que vuelve ya no es Fluffy.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 812.407,
+  "t1": 821.047,
+  "tipo": "video",
+  "texto": "Siete años más tarde, en Black Ops 3, alguien termina la historia: sus crías, los cachorritos, crecieron mucho, ¿verdad?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 821.047,
+  "t1": 828.008,
+  "tipo": "video",
+  "texto": "Son ellos. Las rondas de perros. Llevas desde dos mil nueve disparándoles a los cachorros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 828.008,
+  "t1": 837.84,
+  "tipo": "video",
+  "texto": "Y al terminar, el juego te daba munición máxima. Como si eso lo arreglara. Número dos. Los tanques de la Luna.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 837.84,
+  "t1": 846.645,
+  "tipo": "video",
+  "texto": "Bajo la base de Moon hay una pirámide. Los científicos descubrieron, por una rata muerta, de qué se alimenta: de muertes.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 846.645,
+  "t1": 855.345,
+  "tipo": "video",
+  "texto": "Entonces, Richtofen les mandó gente. En la grabación se oyen disparos, y alguien dice que es un trabajo horrible. La respuesta:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 855.345,
+  "t1": 865.206,
+  "tipo": "video",
+  "texto": "continúen, hasta que los tanques estén llenos. Y ahora, lo peor. En el Easter egg de Moon hay un paso que todos hicimos sin pensar:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 865.206,
+  "t1": 871.587,
+  "tipo": "video",
+  "texto": "matar veinticinco zombis junto a un tubo. Y luego, junto a otro. Y a otro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 871.587,
+  "t1": 880.43,
+  "tipo": "video",
+  "texto": "Richtofen empezó a llenar esos tanques. Los terminaste tú. Y encima te quejaste de que el paso era largo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 880.43,
+  "t1": 888.282,
+  "tipo": "video",
+  "texto": "Y el número uno. Sophia. ¿Te acuerdas del paciente dos seis? Aquel día no atacó solo a su cuidador.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 888.282,
+  "t1": 899.142,
+  "tipo": "video",
+  "texto": "También atacó a la ayudante de Maxis, Sophia. Y ella lo ocultó. Empezó a tener fiebre. Maxis le sirvió un té, y le pidió ver el brazo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 899.142,
+  "t1": 911.66,
+  "tipo": "video",
+  "texto": "Escucha.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 911.66,
+  "t1": 916.02,
+  "tipo": "video",
+  "texto": "Lo siguiente que ella dice es que está oscuro, y que no siente nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 916.02,
+  "t1": 924.176,
+  "tipo": "video",
+  "texto": "Y Maxis le contesta: te salvé, de la única forma que sé. En una de las líneas de la historia, esa es Sophia:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 924.176,
+  "t1": 930.517,
+  "tipo": "video",
+  "texto": "la máquina que te da órdenes en Gorod Krovi. La voz que todos tomamos por una computadora.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 930.517,
+  "t1": 943.254,
+  "tipo": "video",
+  "texto": "Al final del mapa se libera, y solo quiere una cosa: ir con Maxis. Él le quitó el cuerpo, y lo llamó salvarla. Y ella, todavía, va a buscarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 943.254,
+  "t1": 949.334,
+  "tipo": "video",
+  "texto": "Estos veinte tienen explicación. Los que nadie ha podido explicar están en este otro expediente.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 949.334,
+  "t1": 958.5714,
+  "tipo": "video",
+  "texto": "Y si te suscribes, deja tu número abajo: vamos por los dos mil. Expediente cerrado. Retírate, soldado.",
+  "clip_s": 8
+ }
+]

@@ -14,7 +14,29 @@
 - **A medir** (§R77) en el video donde se estrenen: puntos por minuto del anuncio, puestos 20-18 y cierre, contra los del 18-dic.
 - No repetir las tres tal cual en cada video (§R28, §R48): cambian las pruebas, los encuadres y el remate.
 
-## FÓRMULA VIGENTE — nota del 2026-12-22 (sigue la investigación del 17-dic; `ideas` tiene 5 días: sin `--actualizar`, §R45)
+## FÓRMULA VIGENTE — nota del 2026-12-25 (`ideas` actualizado hoy, §R45; análisis `canales/analisis/cronicas_cod/2026-12-25.md`)
+- **Lo nuestro** (`cronicas_cod_2026-12-25.json`, 1 110 subs): MANDELA Zombies 24 558 (×4,03) · SIN RESOLVER **23 278 a 7 d (×3,82)** · ELIMINADAS
+  7 890 · MITOS 7 699 · CAMBIOS 4 969 a 4 d · EASTER EGGS 3 755 a ≈1 d (H-22dic se lee el 31-dic: aún no cuenta como ganada).
+- **Descartado: Mandela Zombies 2 con recuerdos de la gente.** Mandela 1→2 = 0,59× a 7 d (hoy, totales: 13 715 → 6 094 → 2 643), y «recuerdas mal»
+  ya lleva cinco entregas de Zombies y campaña. Los recuerdos buenos (@silvioespinoza1010 ♥5, @king7w714, @soullogic3083, @mrcliver0) entran
+  DENTRO de los puestos. También descartado «misterios 2»: 9 días después y con banco chico.
+- **Lo de fuera (búsqueda del 25-dic, vistas totales, no solo 60 días):** el ángulo OSCURO de Zombies despega en 4 canales: TheExceptionalGamer «The
+  Horrors of… Zombies» 1,19 M (WaW, F8PKPzmcy9I) · 1,96 M (BO1, dNgQo-IsDo0) · 1,87 M (BO2, CEjTrpzptXc); Leon Talks a Lot «The Subtle Horror
+  of Kino der Toten» 950 mil (-7NZyOLQ3QQ) y «Verrückt is NIGHTMARE FUEL» 520 mil; WatchMojo Español «Top 10 zombis más PERTURBADORES»
+  1,07 M (lQ_UqFSBSIE); y en los últimos 60 días El Gallagher «EASTER EGGS y MISTERIOS de TERROR» ×6,22 (otro juego). En español no hay
+  lista larga de secretos oscuros de toda la saga: hueco. **Límite:** los grandes en inglés son ensayos de 30-90 min, no listas.
+- **Cruce:** lo inquietante es además lo que mejor retiene en nuestros videos (susurros de Kino, canto de la Luna, profecía de Yuri).
+- **Tema elegido (Claude, §R79): «Los 20 secretos más PERTURBADORES de los Zombies de CoD»** (`cod_perturbadores`, dom 27-dic 19:02Z).
+  Variable única contra SIN RESOLVER: la emoción (nadie lo explica → da escalofrío y sí tiene explicación). Igual: toda la saga, 20
+  puestos, ≈15 min, Damián.
+- **Otros 2 temas en cartera:** «20 lugares PROHIBIDOS de los Zombies» (fuera de mapa; El Gallagher 35 mil) · «20 secretos de TranZit/Kino»
+  (un solo mapa: riesgo de alcance, BO3 ×0,71).
+- **H-25dic (lectura 3-ene, 7 d):** ✓ si ≥ 0,6× SIN RESOLVER a 7 d (≥ 14 mil) y ret. 10 % ≥ 0,64 → «inquietante» entra como familia que rota con
+  «sin resolver»; ✗ si < 7 mil → lo que ganó fue «NADIE ha resuelto», no el escalofrío.
+- **Esvásticas del decorado (26-dic):** Kino, Der Riese y Verrückt las enseñan medio segundo; cada clip de esos mapas se mira a 3 cuadros por
+  segundo ANTES de `video` (costaron rehacer 32 s del MASTER).
+
+## FÓRMULA — nota del 2026-12-22 (sigue la investigación del 17-dic; `ideas` tiene 5 días: sin `--actualizar`, §R45)
 - `yt metricas cronicas_cod 90` del 22-dic (`canales/metricas/cronicas_cod_2026-12-22.json`): **908 subs** (577 el 18-dic: +331 en 4 d,
   ≈83/día) · **SIN RESOLVER 12 091 a ≈4,0 d** (MITOS ≈4 194 a 3,96 d → **≈2,9×**; ret. 10 % **0,66** / mitad 0,463 / final 0,239) ·
   MITOS 6 380 · ELIMINADAS 7 203 · CAMBIOS 2 837 a ≈1 d (sin curva).

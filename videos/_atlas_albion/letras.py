@@ -36,7 +36,18 @@ def pieza(k, f):
 def marca(fr, t, a, b, im, cx, cy, sal=.25, pop=.3):
     if a <= t < b: k = (t - a) / pop; pega(fr, im, cx, cy, .72 + .28 * reb(k), su((t - a) / .12) * (1 - su((t - b + sal) / sal)))
 ARMAS = ["T8_MAIN_SWORD", "T8_2H_BOW", "T8_2H_FIRESTAFF", "T8_2H_CLAYMORE"]; T8 = [28.62, 28.84, 29.06, 29.28]; CAE = 30.18; LEMA = 30.72
-def pinta(fr, t):
+# Ciudades del mapa (nombres y coordenadas de mapas/zonas.json, calibradas en calibra.py); siguen el ancla de la toma cuadro por cuadro
+VENT = {"Arthur's Rest": [(0, 4.2), (6.75, 7.85)], "Merlyn's Rest": [(0, 1.5), (7.0, 7.8)], 'Bridgewatch Portal': [(6.7, 7.95), (29.4, 99)], 'Lymhurst Portal': [(7.05, 7.85)]}                                       # nombre -> [(desde, hasta)] en que se rotula
+def ciudades(fr, t, an):
+    for q, (x, y, *vis) in (an or {}).items():
+        if not q.startswith("ciudad:"): continue
+        n = q.split(":")[1]; k = max([su((t - a) / .3 + (a <= 0)) * su((b - t) / .3) for a, b in VENT.get(n, [])] + [0])
+        if k <= .01 or (vis and not vis[0]): continue
+        im = pieza(q, lambda: rot([(n, 44, CLARO)])); d = ImageDraw.Draw(fr); r = 13
+        if k > .5: d.ellipse((x - r, y - r * .72, x + r, y + r * .72), fill=(214, 58, 32), outline=NEG, width=5); d.ellipse((x - 4, y - 3, x + 4, y + 3), fill=CLARO)
+        pega(fr, im, max(im.width / 2 - 10, min(W - im.width / 2 + 10, x)), y + (44 if t < 20 else -44), 1, k)
+def pinta(fr, t, an=None):
+    ciudades(fr, t, an)
     marca(fr, t, .25, 3.25, pieza("a", lambda: rot([("ALBION ONLINE, 2020", 62, CLARO)])), W / 2, 958)
     marca(fr, t, 3.38, 4.92, pieza("b", lambda: rot([("1,000,000,000+ SILVER", 116, ORO), ("REPORTED VALUE", 46, CLARO)])), W / 2, 930)
     marca(fr, t, 4.98, 6.7, pieza("c", lambda: rot([("0 SWORDS DRAWN", 116, CLARO)])), W / 2, 975)
@@ -52,14 +63,15 @@ def pinta(fr, t):
         k = (t - LEMA) / .34; pega(fr, pieza("ct", carta), 560, 330, .5 + .5 * reb(k), su((t - LEMA) / .1)); pega(fr, pieza("tr", lambda: rot([("TRUST", 210, ORO), ("DEADLIEST WEAPON IN ALBION", 50, CLARO)], 18)), 1190, 330, .7 + .3 * reb(k), su((t - LEMA) / .12))
 if __name__ == "__main__":
     if sys.argv[1] == "--cuadros":
-        os.makedirs(sys.argv[3], exist_ok=True)
+        os.makedirs(sys.argv[3], exist_ok=True); AN = json.load(open(sys.argv[2] + "/cuadros.anclas.json"))
         for p in glob.glob(sys.argv[2] + "/a3d_*.jpg"):
-            t = float(os.path.basename(p)[:-4].split("_")[-1]); im = Image.open(p).convert("RGB").resize((W, H)); pinta(im, t); im.save(sys.argv[3] + "/" + os.path.basename(p), quality=92)
+            t = float(os.path.basename(p)[:-4].split("_")[-1]); im = Image.open(p).convert("RGB").resize((W, H)); pinta(im, t, AN.get(f"{t:05.2f}")); im.save(sys.argv[3] + "/" + os.path.basename(p), quality=92)
     else:
+        AN = json.load(open(sys.argv[1][:-4] + ".anclas.json"))["anclas"]
         e = subprocess.Popen(["ffmpeg", "-v", "error", "-i", sys.argv[1], "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         s = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", sys.argv[2]], stdin=subprocess.PIPE); n = 0
         while True:
             b = e.stdout.read(W * H * 3)
             if len(b) < W * H * 3: break
-            im = Image.frombytes("RGB", (W, H), b); pinta(im, n / FPS); s.stdin.write(im.tobytes()); n += 1
+            im = Image.frombytes("RGB", (W, H), b); pinta(im, n / FPS, AN[n] if n < len(AN) else None); s.stdin.write(im.tobytes()); n += 1
         s.stdin.close(); s.wait(); print(n, "cuadros", s.returncode)

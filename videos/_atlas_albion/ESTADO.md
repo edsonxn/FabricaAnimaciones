@@ -2,7 +2,15 @@
 DEMO en inglés, 1080p. El canal NO existe; no se publica ni se sube. Contrato radical por encargo: tope 200 mil tokens de salida o 4 puntos semanales.
 Al empezar: semanal 16 %, 5 h 2 %, salida 1 016 tokens.
 
-## TERMINADO (25-dic-2026) · ETAPA 2
+## TERMINADO (25-dic-2026) · v2, detalles de Edson (es la vigente)
+- **MASTER:** `salida/albion_prueba_30s_MASTER.mp4` · 31.95 s · -14.2 LUFS, pico -1.5 dB · Whisper: guion completo. La anterior quedó en `salida/albion_prueba_30s_MASTER_v1.mp4`. Gasto acumulado: 270,772 de 280 mil.
+- **Armas:** los 8 guardias con las manos vacías y su arma del juego a la espalda; al abrirse el hoyo voltean y se llevan las manos a la cabeza. También el portero: recibía a los novatos con la espada en la mano y la voz dice que era un gremio amistoso.
+- **Ciudades:** `calibra.py` ancla Caerleon y las dos estrellas pintadas en el mapa (portales de Bridgewatch y Lymhurst): escala 1.376 × 1.785, error < 1 px, 99 % de las zonas en su bioma (33 % por azar). La textura llega solo hasta y = 101.5 del mundo, NO hasta 408: entran Arthur's Rest, Merlyn's Rest, Bridgewatch Portal y Lymhurst Portal; quedan fuera Morgana's Rest y los portales de Thetford, Martlock y Fort Sterling. Rótulos 2D en `letras.py`, pegados al ancla de cada cuadro.
+- **Nitidez:** cámara 13-17 % más lejos al inicio y al final; sin detalle inventado.
+- **Alfombra y piso:** tinte `_Tint` leído del material: alfombra (.331, .08, .08), losa (.8, .667, .706). El brillo es ajuste NUESTRO: la losa va × 2 y la alfombra × 1 (con × 2 salía rojo vivo). El fondo del retrato final se recoloreó a rojo.
+- **Revisor aparte** (hoja + guion con tiempos): ✔ sin fallos que bloqueen; la alfombra se bajó después de su revisión y se comprobó en el MASTER. Menores sin tocar: llama de la antorcha corrida a la izquierda (26 s), llamas de candelabro algo despegadas, oro muy amarillo en los cofres, fila alta de íconos cortada (~21 s), el letrero de la cifra tapa los pies de un guardia (3.8 s).
+
+## ETAPA 2 (v1)
 - **MASTER:** `salida/albion_prueba_30s_MASTER.mp4` · 31.95 s · 1080p30 · -14.2 LUFS, pico -1.5 dB · sin negros · Whisper sobre la mezcla final: guion completo («Outlands» lo oyó «Outlets» el modelo chico; la toma de voz sola dio 0.99).
 - Edson: «Sí, rehazla» y tope de 240 mil tokens de salida. Gasto al cerrar: 235,933.
 - **Del juego:** 18 personajes, sede de gremio T6, murallas, torres, portón, cofres, plata, alfombras, estantes, árboles, cactus, rocas, texturas del suelo y risco, mapa del mundo (512 px ampliado a 4K) e íconos.

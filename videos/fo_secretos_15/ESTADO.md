@@ -99,3 +99,7 @@ revisión pre-render ✔ T5 (revisor aparte, 2026-12-25 10:48, `T5_d.jpg`; 21-34
 ## Cierre (regla del 12-oct-2026)
 - [ ] subido y PROGRAMADO, miniatura ES + en/pt-BR/ar, monetización + mid-roll, registrado (`canales/radio_yermo.json`, BITACORA)
 - [ ] HALLAZGOS documentados en manual/estilo
+
+## Prueba A/B de miniatura (26-dic, §R86)
+- ✔ En curso en Studio desde las 15:40 (comprobado al recargar): «ERES EL TREN» + «TIENE UN HIJO» + «ESTE FINAL EXISTE» (`miniatura_ing/atlas5/`). Fila en `docs/pruebas_ab_miniaturas.md`; primera lectura, 2-ene.
+- ⚠ Mientras corre: NO cambiar la miniatura principal ni correr `yt aplicar`.

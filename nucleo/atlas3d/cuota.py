@@ -21,6 +21,8 @@ LIMITES = {
     "mapped_in_blocks": (100, 100),
     # Snap Theory (20-dic-2026, CLAUDE.md §C14): NFL sin metraje → las jugadas recreadas con el kit SON el video: 3D ≥ 50 %
     "snap_theory": (100, 100),
+    # Full Loot Stories (25-dic-2026, §C07): canal pedido «usando el kit atlas» → sin techo; piso el de los demás canales
+    "full_loot_stories": (100, 100),
 }
 DEFECTO = (30, 70)              # Warcraft, Tamriel, Radio Yermo, Runa Caída y cualquier canal con el kit
 # PISO (13-dic-2026, el usuario: «en el último video de Warcraft no llegamos ni al 10 %»; medido: wow_16dic 4 %,
@@ -31,6 +33,7 @@ PISO = {
     "cronicas_tamriel": 20,
     "radio_yermo": 20,
     "runa_caida": 20,
+    "full_loot_stories": 20,
     "cronicas_cod": 0,
     "snap_theory": 50,          # 20-dic-2026 (§C14)
     "mapped_in_blocks": 50,     # 15-dic-2026, el usuario (reemplaza el «35 %, nunca < 30 %» que dijo minutos antes)

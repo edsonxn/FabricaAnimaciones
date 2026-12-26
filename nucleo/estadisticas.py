@@ -34,7 +34,7 @@ PLANTILLA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "estadistic
 PERIODOS = (7, 28, 90)
 DIAS_SERIE = 180                      # el doble del periodo mayor: permite comparar contra el periodo anterior
 # Orden FIJO de color: el color sigue al canal, no a su posición. Un canal nuevo se agrega AL FINAL.
-ORDEN = ["kuriox", "edsonxn", "pieza_oculta", "bitacora_perdida", "cronopapel", "sapiens_con_wifi", "logia",
+ORDEN = ["kuriox", "edsonxn", "full_loot_stories", "bitacora_perdida", "cronopapel", "nadie_lee_la_mision", "logia",
          "wild_next_door"]
 MET_DIA = "views,estimatedMinutesWatched,subscribersGained,subscribersLost,likes,comments,shares"
 

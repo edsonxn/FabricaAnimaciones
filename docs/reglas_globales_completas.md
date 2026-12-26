@@ -436,7 +436,17 @@ Al «buenos días»: `python fab.py buenosdias` y propones el plan del día (can
 |---|---|---|---|
 | LogIA (`logia`) | Noir B/N, medios REALES en B/N de tinta (foto real de cada persona pública, yt-dlp ≤ 8 s con crédito), voz ElevenLabs con corchetes. **Desde el 21-oct-2026 también noir con PEGATINA FLOW** (Flow pinta fondos/hojas en tinta y aguada, el código anima; mucho mejor que el kit dibujado por código) | `informante_2027/`, `ia_noir/` · pegatina: `secreto_ia/` | `docs/estilo_noir.md` · `docs/estilo_pegatina_flow.md` §7a |
 
-### C07 · Canal Plastitube
+### C07 · Canal Full Loot Stories (antes Plastitube)
+
+**25-dic-2026 (el usuario: «quiero hacer un canal de Albion Online nuevo… en inglés usando el Kit Atlas»; con la captura de Plastitube: «este canal hay que transformarlo en ese nuevo, configúralo completo»):**
+
+| Canal (alias) | Estilo | Copiar de | Doc |
+|---|---|---|---|
+| **Full Loot Stories** (`full_loot_stories`, @FullLootStories, mismo canal UCVyWl1OmMqJ1PyOM0m-mjHw; arte en `canales/arte/full_loot_stories/`) | Documentales en INGLÉS de robos, traiciones, guerras y caídas de imperios de JUGADORES en Albion Online, sobre el mapa 3D con piezas REALES del juego («debes usar objetos reales de Albion… eso parece una caricatura random») + clips; voz Zane; música propia; doblaje automático encendido | `videos/_atlas_albion/` | `canales/formula/full_loot_stories.md` · `docs/estilo_atlas3d.md` |
+- Los 22 videos de Plastitube quedaron PRIVADOS (no borrados); respaldo de config, lista, logo y banner en `canales/respaldos/plastitube_*`.
+- Candados: dato con fuente o dicho como afirmación; «DRAMATIZED» en lo recreado; no acusar a personas reales; modelos extraídos fuera de git (riesgo de la EULA, ya hablado con el usuario).
+
+**Antes (hasta el 24-dic-2026), Canal Plastitube:**
 
 | Canal (alias) | Estilo | Copiar de | Doc |
 |---|---|---|---|

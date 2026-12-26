@@ -1,0 +1,102 @@
+{
+  "canal_id": "UCVyWl1OmMqJ1PyOM0m-mjHw",
+  "nombre": "Full Loot Stories",
+  "handle": "@FullLootStories",
+  "idioma": "en",
+  "estilo": "Canal en INGLÉS (reconvertido de Plastitube el 25-dic-2026): documentales de robos, traiciones, guerras y caídas de imperios de jugadores en Albion Online, sobre el mapa 3D del Kit Atlas con piezas reales del juego. Sin guías. Voz Zane (ElevenLabs, eleven_v4_turbo, cuenta 4). Música propia, no la OST. Referencia: videos/_atlas_albion/. Identidad: ladrón encapuchado con saco, plata, oro viejo, rojo oscuro y borde turquesa; lema «Heists. Betrayals. Fallen Empires.»",
+  "horario": {
+    "zona": "America/Mexico_City",
+    "hora_local": "12:00",
+    "utc": "18:00",
+    "ciclo_dias": 7,
+    "separacion_min_horas": 48,
+    "nota": "25-dic-2026, PROVISIONAL y sin datos: 1 por semana, 13:00 ET. Revisar con Studio «Horas de actividad» tras 2-3 videos.",
+    "historial": [
+      {
+        "fecha": "2026-12-25",
+        "hora_local": "12:00",
+        "motivo": "reconversión a Full Loot Stories; horario provisional sin datos"
+      }
+    ]
+  },
+  "alta": {
+    "fecha": "2026-12-25",
+    "cuenta": "jairedson5 (el mismo canal que fue Plastitube / pieza_oculta)",
+    "pais": "US",
+    "para_ninos": false,
+    "arte": "canales/arte/full_loot_stories/ (Flow, Nano Banana 3, proyecto ce614820 del 25-dic; ingredientes = cuadros de la prueba _atlas_albion). Alternativas en flow/.",
+    "respaldo": "canales/respaldos/plastitube_* (json, datos de la API, logo y banner)"
+  },
+  "descripcion": "True stories from the games where losing means losing everything.\n\nFull Loot Stories rebuilds the greatest heists, betrayals and guild wars of Albion Online on a living 3D map. Real players, real guilds, years of work gone in one night: who planned it, who trusted them, and what was left in the vault.\n\nWhat you get here:\n- Heists: the spies and officers who emptied a guild from the inside\n- Wars: the alliances that ruled the Outlands, and the day they fell\n- Player empires: the cities, taxes and markets that players built on their own\n\nEvery story is checked against reports, videos and forum posts from the time, and we tell you when something is only a claim. Some scenes are dramatized.\n\nSubscribe, and never trust the new officer.\n\nFull Loot Stories is an independent channel. It is not affiliated with or endorsed by Sandbox Interactive. Albion Online is a trademark of its owner.",
+  "palabras_clave": [
+    "albion online",
+    "albion online stories",
+    "albion online history",
+    "full loot",
+    "full loot pvp",
+    "guild heist",
+    "mmo stories",
+    "mmo history",
+    "mmo documentary",
+    "guild betrayal",
+    "outlands",
+    "black zone",
+    "player driven economy",
+    "guild wars history",
+    "gaming documentary",
+    "sandbox mmo"
+  ],
+  "pais": "US",
+  "banner": "canales/arte/full_loot_stories/BANNER_2560x1440.jpg",
+  "publicados": [],
+  "ideas": {
+    "idioma": "en",
+    "region": "US",
+    "busquedas": [
+      "albion online story",
+      "albion online guild heist",
+      "albion online scam story",
+      "albion online history",
+      "albion online war outlands",
+      "albion online alliance",
+      "mmo heist story",
+      "eve online heist story",
+      "mmo guild betrayal"
+    ],
+    "competidores": [
+      "@JoshStrifeSays"
+    ],
+    "dias": 60,
+    "min_vistas": 3000,
+    "filtro": [
+      "albion",
+      "guild",
+      "heist",
+      "mmo",
+      "alliance",
+      "full loot",
+      "betray",
+      "scam",
+      "eve online"
+    ]
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voice_id": "G4MBEL8urIiRY12lcDzS",
+    "nombre": "Zane",
+    "modelo": "eleven_v4_turbo",
+    "idioma": "en",
+    "nota": "la de la prueba _atlas_albion"
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-25",
+      "nota": "Canal reconvertido de «Plastitube» (inventos en plastilina, español) a «Full Loot Stories» por pedido del usuario: 22 videos a PRIVADO por API (no borrados); respaldo en canales/respaldos/plastitube_*."
+    }
+  ],
+  "antes": {
+    "alias": "pieza_oculta",
+    "nombre": "Plastitube",
+    "handle": "@Plastitube"
+  }
+}

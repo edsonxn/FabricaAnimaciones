@@ -1,4 +1,4 @@
-# Estilo SECUENCIA (Google Flow) — canal Plastitube (alias `pieza_oculta`; antes «La Pieza Oculta»)
+# Estilo SECUENCIA (Google Flow) — canal Plastitube (alias `pieza_oculta`; antes «La Pieza Oculta»; canal reconvertido en Full Loot Stories el 25-dic-2026, el estilo sigue disponible)
 
 _Creado el 6-oct-2026 al traer a la Fábrica el proyecto `C:\Users\jaire\OneDrive\Documents\Platitube` (Remotion + extensión
 `flowscrap`), que queda jubilado. Sus reglas, aprendidas en 19 episodios, están resumidas aquí; el detalle histórico sigue

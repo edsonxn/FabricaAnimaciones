@@ -296,12 +296,91 @@ CIERRE = [
     dato(T("cuál de estos quince", k="cierre_1"), "libranza", "¿CUÁL PRUEBAS ESTA NOCHE?", dur=4.6),
     sello(T("suscríbete", k="cierre_2"), "SUSCRÍBETE", (960, 260), dur=3.4, color=S_ORO, giro=-4),
 ]
+# ================================================================== AVANCE de «Siete costillas» (Edson, 26-dic) · canal hermano Nadie Lee la Misión
+_ARTE = os.path.join(_D, "..", "..", "canales", "arte", "nadie_lee_la_mision")
+_BAN = Image.open(os.path.join(_ARTE, "BANNER_2560x1440.jpg")).convert("RGB")
+_LOGO = Image.open(os.path.join(_ARTE, "LOGO_800.png")).convert("RGBA")
+_AV = os.path.join(_D, "avance", "avance.mp4")
+_AV0 = round((F1["trailer_2"] + .35) * 30) / 30                     # el fragmento empieza justo tras «Mira.»
+_AVD = _json.load(open(os.path.join(_D, "avance", "avance.json"), encoding="utf-8"))["dur"]
+
+
+def _banner(im, t, dur=5.0):
+    """banner del canal hermano a pantalla completa, con acercamiento lento hacia su letrero; entra y sale con fundido de .35 s"""
+    w = 2560 / (1.0 + .28 * (t / dur) ** .8)
+    h = w * 9 / 16
+    cx, cy = 1280, 720 + 40 * t / dur
+    cua = _BAN.transform((1920, 1080), Image.EXTENT, (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), Image.BICUBIC).convert("RGBA")
+    a = max(0.0, min(1.0, t / .35, (dur - t) / .35))
+    if a < 1:
+        cua.putalpha(int(255 * a))
+    im.paste(cua, (0, 0))
+
+
+def _ficha_canal():
+    """tarjeta opaca del canal: logo en aro de oro + nombre + capítulo (se dibuja una vez)"""
+    from PIL import ImageDraw
+    k = Image.new("RGBA", (1330, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(k)
+    d.rounded_rectangle((120, 40, 1320, 290), 26, fill=(16, 20, 32, 255), outline=(206, 158, 62, 255), width=6)
+    d.rounded_rectangle((132, 52, 1308, 278), 18, outline=(92, 70, 34, 255), width=2)
+    d.ellipse((6, 11, 314, 319), fill=(206, 158, 62, 255)); d.ellipse((14, 19, 306, 311), fill=(10, 12, 20, 255))
+    g = _LOGO.resize((284, 284), Image.LANCZOS); ms = Image.new("L", (284, 284), 0); ImageDraw.Draw(ms).ellipse((0, 0, 283, 283), fill=255)
+    k.paste(g, (18, 23), ms)
+    d.text((345, 106), "NADIE LEE LA MISIÓN", font=A.fuente("cinzel", 68, "Black"), fill=(255, 214, 112), anchor="lm", stroke_width=3, stroke_fill=(0, 0, 0))
+    d.text((347, 180), "Capítulo 1: Siete costillas · 22 minutos", font=A.fuente("cinzel", 40, "Bold"), fill=(255, 250, 236), anchor="lm", stroke_width=2, stroke_fill=(0, 0, 0))
+    d.text((347, 238), "Ficción basada en una misión real de WoW", font=A.fuente("cinzel", 32, "Bold"), fill=(226, 206, 160), anchor="lm", stroke_width=2, stroke_fill=(0, 0, 0))
+    return k
+
+
+_FICHA = []
+
+
+def _canal(im, t, dur=8.0):
+    """la ficha entra rodando con el logo por delante, se asienta con rebote y la recorre un brillo de vela cada 3 s"""
+    from PIL import ImageChops, ImageDraw, ImageFilter
+    if not _FICHA:
+        _FICHA.append(_ficha_canal())
+    k = _FICHA[0].copy()
+    u = (t % 3.0) / .9
+    if u < 1:
+        b = Image.new("L", k.size, 0); x = -200 + u * (k.width + 400)
+        ImageDraw.Draw(b).polygon([(x, 0), (x + 90, 0), (x - 30, 330), (x - 120, 330)], fill=120)
+        b = ImageChops.multiply(b.filter(ImageFilter.GaussianBlur(22)), k.getchannel("A"))
+        k = Image.composite(Image.new("RGBA", k.size, (255, 226, 150, 255)), k, b.point(lambda v: int(v * .75)))
+    e = A.rebote(t / .55); s = A.suave((dur - t) / .35)
+    x = int(-1400 + (295 + 1400) * e); y = int(690 + (1 - s) * 430)
+    im.alpha_composite(k, (max(-0, x), y)) if x >= 0 else im.alpha_composite(k.crop((-x, 0, k.width, k.height)), (0, y)) if -x < k.width else None
+
+
+def _marca(im, t, dur=45.0):
+    """placa chica y opaca arriba a la izquierda: quien llegue a la mitad sabe qué está viendo"""
+    from PIL import ImageDraw
+    a = A.suave(t / .5) * A.suave((dur - t) / .4)
+    if a <= 0:
+        return
+    f = A.fuente("cinzel", 30, "Bold"); tx = "AVANCE · NADIE LEE LA MISIÓN"; w = int(f.getlength(tx)) + 48
+    k = Image.new("RGBA", (w, 58), (0, 0, 0, 0)); d = ImageDraw.Draw(k)
+    d.rounded_rectangle((1, 1, w - 2, 56), 12, fill=(16, 20, 32, 255), outline=(206, 158, 62, 255), width=3)
+    d.text((w // 2, 28), tx, font=f, fill=(255, 226, 150), anchor="mm")
+    k.putalpha(k.getchannel("A").point(lambda v: int(v * a)))
+    im.alpha_composite(k, (54, int(48 - 20 * (1 - a))))
+
+
+_tb = T("Estrenamos canal", k="trailer_0")
+AVANCE = [pz(_tb, F1["trailer_0"] - _tb + .35, _banner, "banner Nadie Lee la Misión"),
+          sello(T("está en la descripción", k="trailer_2"), "ENLACE EN LA DESCRIPCIÓN", (960, 300), dur=2.0, color=S_ORO, giro=-3),
+          st(pz(_AV0 + 1.0, _AVD - 1.6, _marca, "marca avance"))]
+_tc = T("ya está en el canal nuevo", -.35, k="invita_0")
+INVITA = [pz(_tc, F1["invita_1"] - _tc + .3, _canal, "ficha canal Nadie Lee la Misión · Siete costillas"),
+          sello(T("en la descripción", k="invita_1"), "ENLACE EN LA DESCRIPCIÓN", (960, 200), dur=3.0, color=S_ORO, giro=-3),
+          sello(T("para quién eran", k="invita_1"), "¿PARA QUIÉN ERAN?", (960, 150), dur=2.6, color=S_ROJO, giro=3)]
 # ------------------------------------------------------------------ tomas Atlas (renderizadas)
 TOMAS = []
 for _i, (_nm, (_t0, _t1)) in enumerate(ORD):
     _e, _s = _fundido(_i)
     TOMAS.append(dict(tipo="video", ruta=os.path.join(_D, "atlas", "render", _nm + ".mp4"), de=round(_t0 * 30) / 30, a=_fin(_i), desde=0.0,
                       entra=_e, sale=_s, nombre=f"toma 3D {_nm}"))
+TOMAS.append(dict(tipo="video", ruta=_AV, de=_AV0, a=round(_AV0 + _AVD, 3), desde=0.0, entra=0, sale=0, nombre="avance Siete costillas"))
 CAPAS = []
 if os.path.exists(os.path.join(_D, "capa2d.py")):
     import capa2d as _C2                 # letreros sobre cada toma ya renderizada: siguen su ancla del 3D
@@ -337,7 +416,7 @@ def _recorta(d):
 
 
 CAMARA, FUNDIDO = {}, {}
-_GRUPOS = (GANCHO, P15, P14, P13, P12, P11, P10, P9, P8, P7, P6, P5, P4, P3, P2, P1, CUENTAS, CIERRE)
+_GRUPOS = (GANCHO, P15, P14, P13, P12, P11, P10, P9, P8, P7, P6, P5, P4, P3, P2, P1, CUENTAS, AVANCE, INVITA, CIERRE)
 FX = TOMAS + [p for g in _GRUPOS for d in g for p in _recorta(d)] + CAPAS
 ROTULOS, SFX, APOYOS, PISTAS, _k = [], {}, [], [], 0
 for _d in FX:                       # golpes suaves bajo la voz (§R16): solo con archivo en sfx/
@@ -347,6 +426,7 @@ for _d in FX:                       # golpes suaves bajo la voz (§R16): solo co
         PISTAS.append(dict(sfx="cadena", en=round(_d["en"] + .1, 2), vol=.30))
     elif _d["nombre"].startswith("atlas subasta"):
         PISTAS.append(dict(sfx="moneda" if _k % 2 else "moneda_a", en=round(_d["en"] + .45, 2), vol=.22)); _k += 1
+PISTAS.append(dict(sfx="avance_costillas", de=_AV0, a=round(_AV0 + _AVD, 3), bucle=False, voz=True, vol=1.0))   # a nivel de voz; la OST calla ahí (musica_wow.py aparta)
 PISTAS += [dict(sfx="wow_subir_nivel", en=T("Nos vemos en la próxima", k="cierre_3"), vol=.25)]
 for _nm, (_t0, _t1) in ORD:
     _js = os.path.join(_D, "atlas", "render", _nm + "_sfx.json")

@@ -118,6 +118,12 @@ def aparta():
         env[b:min(len(x), b + r)] = np.linspace(k, 1, min(len(x), b + r) - b)
         g = np.minimum(g, env)
         print(f"{sid}: OST {APARTA_DB:+.0f} dB de {beats[sid]['t0']:.1f} a {beats[sid]['t1']:.1f} s")
+    import json                                           # 26-dic: en el avance de «Siete costillas» solo suena el capítulo
+    f = [y for e in json.load(open("timeline.json", encoding="utf8"))["escenas"] for y in e["frases"] if y["key"] == "trailer_2"][0]
+    t0 = round((f["t1"] + .35) * 30) / 30; dur = json.load(open("avance/avance.json", encoding="utf8"))["dur"]   # = _AV0 y _AVD de efectos.py
+    a, b = int((t0 - .9) * sr), int((t0 + dur) * sr); c = int(.9 * sr)
+    env = np.ones(len(x)); env[a:b] = 0; env[a:a + c] = np.linspace(1, 0, c); env[b:b + c] = np.linspace(0, 1, c); g = np.minimum(g, env)
+    print(f"avance: OST en silencio de {a / sr:.1f} a {b / sr:.1f} s")
     sf.write("audio/musica.wav", (x * g[:, None]).astype(np.float32), sr, subtype="FLOAT")
 
 

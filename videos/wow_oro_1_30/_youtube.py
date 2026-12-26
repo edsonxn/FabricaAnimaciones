@@ -5,6 +5,7 @@ tl = json.load(open("timeline.json", encoding="utf-8"))
 T = {e["id"]: e["t0"] for e in tl["escenas"]}
 N = json.load(open("_nombres.json", encoding="utf-8"))
 SIG = "https://youtu.be/CbnudYROkzs"          # 15 farmeos del 30 al 50
+SERIE = "https://www.youtube.com/@NadieLeeLaMision"   # ⚠ cambiar por el enlace de «Siete costillas» en cuanto exista (estreno dom 27-dic 12:00)
 m = lambda k: "0:00" if k == "gancho" else f"{int(T[k] // 60)}:{int(T[k] % 60):02d}"
 n = lambda k, l: N[k][l]
 C = {   # puesto: (es, en, pt, ru, id, ar)
@@ -26,7 +27,7 @@ C = {   # puesto: (es, en, pt, ru, id, ar)
 
 
 def cap(j, ini, cu, fin):
-    return "\n".join([f"0:00 {ini}"] + [f"{m(f'p{i}')} #{i} {C[i][j]}" for i in range(15, 0, -1)] + [f"{m('cuentas')} {cu}", f"{m('cierre')} {fin}"])
+    return "\n".join([f"0:00 {ini}"] + [f"{m(f'p{i}')} #{i} {C[i][j]}" for i in range(15, 0, -1)] + [f"{m('cuentas')} {cu}", f"{m('trailer')} Siete costillas · Nadie Lee la Misión", f"{m('cierre')} {fin}"])
 
 
 TAGS = "#WoWForever #WorldofWarcraft #WoWClassic"
@@ -42,6 +43,8 @@ CAPÍTULOS
 
 Cuéntame en los comentarios en qué nivel vas y cuál vas a probar esta noche. Todos se leen.
 
+¿Para quién eran las costillas? El capítulo completo de «Siete costillas», ficción basada en una misión real, en nuestro canal nuevo, Nadie Lee la Misión: {SERIE}
+
 {TAGS}"""
 EN = f"""15 ways to make GOLD from level 1 to 30 in World of Warcraft Forever: the exact spot, the level, the faction and what each one pays, from worst to best.
 
@@ -51,6 +54,8 @@ Already level 30? 15 GOLD farms from 30 to 50: {SIG}
 
 CHAPTERS
 {cap(1, "10 gold without leaving level 1", "How many hours until your mount", "Outro")}
+
+Full episode of "Siete costillas" on our new channel, Nadie Lee la Misión (a WoW fiction series, in Spanish): {SERIE}
 
 {TAGS}"""
 PT = f"""15 maneiras de ganhar OURO do nível 1 ao 30 no World of Warcraft Forever: o lugar exato, o nível, a facção e quanto cada uma paga, da pior para a melhor.
@@ -62,6 +67,8 @@ Já chegou ao 30? 15 farms de OURO do 30 ao 50: {SIG}
 CAPÍTULOS
 {cap(2, "10 de ouro sem sair do nível 1", "Quantas horas até a montaria", "Encerramento")}
 
+Episódio completo de «Siete costillas» no nosso canal novo, Nadie Lee la Misión (série de ficção de WoW, em espanhol): {SERIE}
+
 {TAGS}"""
 RU = f"""15 способов заработать ЗОЛОТО с 1 по 30 уровень в World of Warcraft Forever: точное место, уровень, фракция и сколько платит каждый, от худшего к лучшему.
 
@@ -71,6 +78,8 @@ RU = f"""15 способов заработать ЗОЛОТО с 1 по 30 ур
 
 ЭПИЗОДЫ
 {cap(3, "10 золотых на 1-м уровне", "Сколько часов до ездового животного", "Финал")}
+
+Полная серия «Siete costillas» на нашем новом канале Nadie Lee la Misión (художественный сериал по WoW, на испанском): {SERIE}
 
 {TAGS}"""
 ID = f"""15 cara mendapatkan GOLD dari level 1 sampai 30 di World of Warcraft Forever: lokasi tepatnya, level, faksi, dan berapa hasilnya, dari yang terendah sampai yang tertinggi.
@@ -82,6 +91,8 @@ Sudah level 30? 15 farming GOLD level 30-50: {SIG}
 BAB
 {cap(1, "10 gold tanpa naik dari level 1", "Berapa jam sampai punya mount", "Penutup")}
 
+Episode lengkap "Siete costillas" ada di channel baru kami, Nadie Lee la Misión (serial fiksi WoW, berbahasa Spanyol): {SERIE}
+
 {TAGS}"""
 AR = f"""15 طريقة لجمع الذهب من المستوى 1 إلى 30 في World of Warcraft Forever: المكان بالضبط والمستوى والفصيل وكم تربح من كل طريقة، من الأقل إلى الأكثر.
 
@@ -91,6 +102,8 @@ AR = f"""15 طريقة لجمع الذهب من المستوى 1 إلى 30 في 
 
 الفصول
 {cap(1, "10 ذهب في المستوى 1", "كم ساعة حتى تشتري المطية", "الخاتمة")}
+
+الحلقة الكاملة من «Siete costillas» على قناتنا الجديدة Nadie Lee la Misión (مسلسل خيالي من عالم WoW بالإسبانية): {SERIE}
 
 {TAGS}"""
 Y = dict(titulo="15 FARMEOS de ORO del 1 al 30 en WoW Forever",

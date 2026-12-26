@@ -1441,64 +1441,136 @@
  },
  {
   "id": "scene-181",
-  "t0": 1550.421,
-  "t1": 1554.644,
+  "t0": 1550.43,
+  "t1": 1558.99,
+  "tipo": "video",
+  "texto": "Y ya que llevas media hora haciendo cuentas, un descanso. Estrenamos canal hermano, y se llama Nadie Lee la Misión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-182",
+  "t0": 1558.99,
+  "t1": 1569.034,
+  "tipo": "video",
+  "texto": "Toma esas misiones que aceptaste corriendo para cobrar la recompensa, y te cuenta lo que decían, como una serie. La primera pasa en el Bosque del Ocaso,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-183",
+  "t0": 1569.034,
+  "t1": 1573.094,
+  "tipo": "video",
+  "texto": "se llama Siete costillas, y el enlace está en la descripción.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-184",
+  "t0": 1573.094,
+  "t1": 1617.698,
+  "tipo": "video",
+  "texto": "Mira.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-185",
+  "t0": 1617.698,
+  "t1": 1621.218,
+  "tipo": "video",
+  "texto": "Y hasta ahí te la dejo. El capítulo completo dura veintidós",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-186",
+  "t0": 1621.218,
+  "t1": 1624.878,
+  "tipo": "video",
+  "texto": "minutos, y ya está en el canal nuevo, Nadie Lee",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-187",
+  "t0": 1624.878,
+  "t1": 1628.398,
+  "tipo": "video",
+  "texto": "la Misión. Lo tienes en la descripción, y también en",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-188",
+  "t0": 1628.398,
+  "t1": 1632.498,
+  "tipo": "video",
+  "texto": "la pantalla final. Ve a averiguar para quién eran las costillas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-189",
+  "t0": 1632.498,
+  "t1": 1637.921,
+  "tipo": "video",
+  "texto": "Y por una vez en tu vida, lee la misión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-190",
+  "t0": 1637.921,
+  "t1": 1642.144,
   "tipo": "video",
   "texto": "Cuando llegues al treinta, la siguiente guía ya te está esperando:",
   "clip_s": 8
  },
  {
-  "id": "scene-182",
-  "t0": 1554.644,
-  "t1": 1558.324,
+  "id": "scene-191",
+  "t0": 1642.144,
+  "t1": 1645.824,
   "tipo": "video",
   "texto": "quince farmeos, del treinta al cincuenta.",
   "clip_s": 8
  },
  {
-  "id": "scene-183",
-  "t0": 1558.324,
-  "t1": 1561.799,
+  "id": "scene-192",
+  "t0": 1645.824,
+  "t1": 1649.299,
   "tipo": "video",
   "texto": "Te la dejo aquí al final. Cuéntame en qué nivel",
   "clip_s": 8
  },
  {
-  "id": "scene-184",
-  "t0": 1561.799,
-  "t1": 1565.639,
+  "id": "scene-193",
+  "t0": 1649.299,
+  "t1": 1653.139,
   "tipo": "video",
   "texto": "vas, cuánto oro llevas, y cuál de estos quince vas",
   "clip_s": 8
  },
  {
-  "id": "scene-185",
-  "t0": 1565.639,
-  "t1": 1569.239,
+  "id": "scene-194",
+  "t0": 1653.139,
+  "t1": 1656.739,
   "tipo": "video",
   "texto": "a probar esta noche. Todos se leen.",
   "clip_s": 8
  },
  {
-  "id": "scene-186",
-  "t0": 1569.239,
-  "t1": 1572.839,
+  "id": "scene-195",
+  "t0": 1656.739,
+  "t1": 1660.339,
   "tipo": "video",
   "texto": "Si este mapa te ahorra una tarde de dar vueltas, suscríbete,",
   "clip_s": 8
  },
  {
-  "id": "scene-187",
-  "t0": 1572.839,
-  "t1": 1577.299,
+  "id": "scene-196",
+  "t0": 1660.339,
+  "t1": 1664.799,
   "tipo": "video",
   "texto": "y mándaselo a ese amigo que siempre te pide para la montura.",
   "clip_s": 8
  },
  {
-  "id": "scene-188",
-  "t0": 1577.299,
-  "t1": 1585.0,
+  "id": "scene-197",
+  "t0": 1664.799,
+  "t1": 1672.5,
   "tipo": "video",
   "texto": "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
   "clip_s": 8

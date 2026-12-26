@@ -1,8 +1,8 @@
 # 15 FARMEOS de ORO del 1 al 30 en WoW Forever — ESTADO
 - canal: cronicas_warcraft · mar 29-dic-2026 09:00 CDMX (2026-12-29T15:00:00Z)
 - estilo: secuencia_yt + Kit ATLAS 3D al ~29 % (tope 30 %, Edson 24-dic) → docs/estilo_secuencia_yt.md · docs/estilo_atlas3d.md
-- etapa: ✅ SUBIDO Y PROGRAMADO `UZR5sj-hz_E` (25-dic 16:20) · 26:25 · Atlas 24 tomas = 23 %
-- siguiente: nada por producir; la A/B de miniatura la arma Fabrica. Al 2.º día, medir contra las otras guías de oro
+- etapa: ◐ REABIERTO 26-dic: Edson pide el AVANCE de «Siete costillas» dentro del video → MASTER nuevo y ID nuevo; `UZR5sj-hz_E` (sin avance) sigue programado como red de seguridad hasta que el nuevo esté listo
+- siguiente: ver «En curso» (AVANCE)
 
 ## Sesiones
 - alias: «el oro del 1 al 30», «farmeos 1-30»
@@ -24,6 +24,15 @@
 - Comentarios: gracias p10 joseito4618, p4 treeko20, p2 FSENTINEL; broma a favor p11 poolas91; críticas p12 alemovo, p7 luisarellanoolivera4735, p1 gralerio3257.
 
 ## En curso
+- **◐ 26-dic 08:45 · AVANCE (Edson, en este chat: «más que un tráiler, un avance e invitando a la gente a ver el capítulo completo al nuevo canal»; el capítulo se estrena dom 27-dic 12:00, este video SIGUE mar 29-dic 09:00).** Escenas `trailer` (3 frases ya grabadas + 46 s) e `invita` (2 frases nuevas) entre cuentas y cierre; fragmento de 42 s: choza2 d9-d14 (207.15-230.27, «Siete costillas» → «Está en el papel») + alcaldia a4-a8 (14.6-33.8, → «Eso… nadie lo lee» y el rugido). NO enseñar (autor del capítulo): Eliza, la voz o uñas de la pared, monstruo, que Nela no sabe leer, nada después de 806.9 s. Decir «ficción basada en una misión real». Sonido PROVISIONAL (`_mzp/mezcla.wav`): repetir `python avance/arma.py avance` con el episodio v2 terminado.
+  - Hecho: guion, voz, `efectos.py` (AVANCE, INVITA, PISTA voz=True), `musica_wow.py aparta` (OST callada ahí), `_youtube.py` (línea en 6 idiomas; SERIE = canal, cambiar por el enlace del capítulo), `avance/pantalla_final.mp4` (CAPÍTULO COMPLETO izq. · ORO DEL 30 AL 50 der.; `PANTALLA_FINAL` en guion.py). Respaldo de todo lo anterior: `_antes_avance/` + `salida/_MASTER_sin_avance.mp4`.
+  - Orden: `_avance_voz.log` (seleccionar, tiempo, idioma_voz) → `beats` → `python avance/tras_tiempo.py` → `python avance/arma.py avance` (PROVISIONAL con escenas sueltas; DEFINITIVO cuando exista `siete_costillas_v2.mp4`) → música (`lyria_tramos`/`musica_wow.py` + `aparta`) → `fx hoja` → `chequeo` → `fx --sin-montaje` → `mezcla` → tramo 1490-fin → unir con el MASTER viejo 0-1490 (cuadro clave exacto en 1490) → `final` → `verificar` → subir privado y programar → quitar fecha a `UZR5sj-hz_E` (borrarlo solo con el sí de Edson) → Studio completo → ID a Fabrica (A/B).
+  - ✔ 26-dic 13:20: voz y tiempos (nada antes del avance se movió; total 1672,5 s), 197 beats con los cortes viejos conservados, clips, avance DEFINITIVO del capítulo v2 (−14,6 LUFS), música con silencio 1573-1617, descripciones, promesas. Quité un plano del papel con runas (insinuaba que Nela no sabe leer).
+  - ✔ 26-dic 13:49: MASTER NUEVO `salida/wow_oro_1_30_MASTER.mp4` (28:13, 1,86 GB; avance 26:14-26:56), .srt con los diálogos. Unión de 24:50 limpia, tramo entero mirado, sonido −14 LUFS parejo. La memoria del sistema no daba para `mezcla` ni `verificar`: se usan `avance/mezcla_ligera.py` (mismo resultado, comprobado; 5,9 GB) y `avance/verificar_ligero.py`.
+  - ✔ 14:00: verificar bien (Whisper sobre la mezcla: CER medio 0,4 %, los fallos son nombres propios; el avance se oye entero, palabra por palabra; desfase 21 ms). Detectores del MASTER en la fila (`_avance_detectores.log`). Después, SIN SUBIR TODAVÍA: esperar el visto de Edson al capítulo (choza2 y alcaldia) y su enlace del domingo tras las 12:00 (`SERIE` en `_youtube.py`). Si cambia el capítulo: `arma.py avance` y `master.sh mezcla|imagen|final` (con `fx --sin-montaje` antes).
+  - Hora límite: lun 28-dic 18:00 CDMX; si algo falla, sale el que ya está programado.
+  - Reglas de «Buenos días» (`local_d69ba2a7-aefb-4287-b9f8-5d0f2dec1524`, 26-dic): lo pesado va DESPUÉS del montaje del ermitaño y de CoD; decirle los minutos que necesito y esperar paso (turnos ≤ 30 min; PC suspendida desde ~21:00). Antes de cerrar el MASTER, comparar mi fragmento con el capítulo definitivo (Edson lo ve hoy en la noche). Enlace del capítulo: SOLO el definitivo, dom 27 después de las 12:00 y ya público. Subir dom tarde o lunes. `UZR5sj-hz_E`: quitarle la fecha solo cuando la nueva esté subida, procesada, con fecha y comprobada por API; no borrarla (lo pregunta «Buenos días»). Avisarle: avance armado (ruta) y nueva programada.
+  - Este video NO nombra Overgear: su descripción no lleva ese enlace (§R80).
 - ✅ 24-dic 08:47 · voz 176/176 (p7_4 regrabada con «Ají aliento de dragón», nombre oficial).
 - ✅ 24-dic 09:25 · miniaturas v2 es/en/pt/ar/id/ru en `salida/` con ingredientes REALES (regla R85: tauren y oro del juego, Mulgore del Atlas; `prompt_miniatura.md`); la v1 de solo texto en `miniatura_ing/_v1_ia/` · `_youtube.py` escrito (correr tras `tiempo`).
 - ◐ 24-dic 08:47 · en la fila (`turno.py --yo wow_oro_1_30`): seleccionar → idioma_voz → tiempo → `_iconos_x4.py`.

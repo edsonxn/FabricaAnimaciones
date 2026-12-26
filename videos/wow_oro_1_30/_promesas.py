@@ -48,6 +48,10 @@ def que_se_ve(t0, t1):
 import re as _re
 _NOMBRES = ("alemovo", "poolas dejó", "joseito va", "luisarellano", "treeko llegó", "FSENTINEL contó", "con gralerio")
 _REGLAS = [   # (regex en la frase, qué debe verse, palabras de la capa que lo cumplen)
+    (r"Estrenamos canal", "el canal nuevo", "banner nadie lee"),
+    (r"se llama Siete costillas", "dónde está el enlace", "sello enlace"),
+    (r"canal nuevo, Nadie Lee la Misión", "la ficha del canal y del capítulo", "ficha canal"),
+    (r"para quién eran las costillas", "la pregunta y el enlace", "sello ¿para quién"),
     (r"En Mulgore hay un tauren", "el tauren y Mulgore", "clip"),
     (r"juntó diez monedas", "9 horas = 10 de oro", "subasta tauren"),
     (r"cueva de Crestagrana", "la cueva", "subasta cueva|clip"),

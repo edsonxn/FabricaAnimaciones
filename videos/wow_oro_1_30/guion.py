@@ -326,6 +326,18 @@ ESCENAS = [
         "Y en todos, la misma costumbre: primero miras la subasta, y después sacas la espada.",
     ]},
 
+    # ---------- AVANCE (el usuario, 26-dic: «más que un tráiler, un avance, invitando a la gente a ver el capítulo completo al nuevo canal») ----------
+    # post = 42 s de «Siete costillas» en dos trozos: choza2 (d9-d14) y alcaldía (a4-a8), sin Eliza ni la pared (pedido del autor) (con su propio audio; aquí la música del video calla) + aire
+    {"id": "trailer", "post": 43.0, "frases": [
+        "Y ya que llevas media hora haciendo cuentas, un descanso. Estrenamos canal hermano, y se llama Nadie Lee la Misión.",
+        "Toma esas misiones que aceptaste corriendo para cobrar la recompensa, y te cuenta lo que decían, como una serie.",
+        "La primera pasa en el Bosque del Ocaso, se llama Siete costillas, y el enlace está en la descripción. Mira.",
+    ]},
+    {"id": "invita", "post": 1.2, "frases": [
+        "Y hasta ahí te la dejo. El capítulo completo dura veintidós minutos, y ya está en el canal nuevo, Nadie Lee la Misión.",
+        "Lo tienes en la descripción, y también en la pantalla final. Ve a averiguar para quién eran las costillas. Y por una vez en tu vida, lee la misión.",
+    ]},
+
     # ---------- CIERRE ----------
     {"id": "cierre", "post": 2.5, "frases": [
         "Cuando llegues al treinta, la siguiente guía ya te está esperando: quince farmeos, del treinta al cincuenta. Te la dejo aquí al final.",
@@ -344,7 +356,7 @@ LYRIA = dict(   # OST del juego con musica_wow.py (§R19): nunca Lyria
         (['gancho'], 'Legends of Azeroth'), (['p15'], 'Mulgore'), (['p14'], 'Orgrimmar'), (['p13'], 'Elwynn'), (['p12'], 'Dun Morogh'),
         (['p11'], 'Páramos'), (['p10'], 'Baldíos'), (['p9'], 'Posada'), (['p8'], 'Páramos'), (['p7'], 'Humedales'),
         (['p6'], 'Baldíos'), (['p5'], 'Elwynn'), (['p4'], 'Trabalomas'), (['p3'], 'Tierras del Interior'), (['p2'], 'Mil Agujas'),
-        (['p1'], 'Trabalomas'), (['cuentas'], 'Posada'), (['cierre'], 'Legends of Azeroth'),
+        (['p1'], 'Trabalomas'), (['cuentas', 'trailer', 'invita'], 'Posada'), (['cierre'], 'Legends of Azeroth'),
     ],
 )
 
@@ -359,3 +371,4 @@ NARRA = {f"{_e['id']}_{_i}": _POR_FRASE.get(f"{_e['id']}_{_i}", _POR_ESCENA[_e['
          for _e in ESCENAS for _i in range(len(_e["frases"]))}
 VOZ_POR_FRASE = {k: VOCES[v] for k, v in NARRA.items() if v != "Remy Eleven"}
 
+PANTALLA_FINAL = "avance/pantalla_final.mp4"   # 26-dic: CAPÍTULO COMPLETO (izq.) · ORO DEL 30 AL 50 (der.)

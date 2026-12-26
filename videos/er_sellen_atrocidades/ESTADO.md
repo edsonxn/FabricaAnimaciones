@@ -3,7 +3,7 @@
 - canal: runa_caida · meta: sáb 26-dic-2026 12:01 CDMX (2026-12-26T18:01Z)
 - estilo: secuencia_yt + Kit Atlas 3D 20-30 % → docs/estilo_secuencia_yt.md § Runa · docs/estilo_atlas3d.md §12 · ejemplo: videos/er_zampaheces_atrocidades/
 - etapa: ✅ SUBIDO y PROGRAMADO sáb 26-dic 12:01 CDMX · https://youtu.be/ZtX5EJP8Ezw
-- siguiente: al salir público (26-dic 12:01): comprobar que la prueba A/B arrancó + comentario fijado (texto abajo) · 28-dic 12:00: medir la hipótesis (≥ 3 500 interesadas a 48 h)
+- siguiente: 28-dic 12:00: medir la hipótesis (≥ 3 500 interesadas a 48 h)
 
 ## Sesiones (plan de tramos · «continúa el video er_sellen_atrocidades» retoma aquí · protocolo docs/sesiones.md)
 - alias: «el de Sellen», «el de Runa», «er_sellen_atrocidades»
@@ -12,7 +12,7 @@
 | # | Tramo | Estado | Nota |
 |---|---|---|---|
 | 1 | dossier, guion, voz, tiempo + clips + efectos + chequeo | ✅ 24-dic | Atlas de Gavilán (9 tomas) |
-| 2 | mezcla → MASTER → verificar → miniaturas → subir 26-dic 18:01Z → monetización | ✅ 24-dic | A/B guardada; comentario fijado, al salir público |
+| 2 | mezcla → MASTER → verificar → miniaturas → subir 26-dic 18:01Z → monetización | ✅ 24-dic | A/B en curso y comentario fijado ✔ (26-dic) |
 
 ## Decisiones sin el usuario (§R79)
 - 24-dic · TEMA = Sellen: 16 autores la piden en 21 días (Parches 10, Rellana 5, Boc 5, Godwyn 2); juego base y el jugador la ayudó con sus manos (hipótesis nueva del análisis del 24-dic).
@@ -90,11 +90,13 @@ Ninguna entra sola y no están probadas con material de Elden Ring: toma de prue
 
 ## Falta
 - [x] dossier · guion · voz · clips · Atlas · efectos + 5 MG nuevos · promesas y citas · chequeo · miniaturas · MASTER · verificar · subir · monetización + mid-roll · miniaturas por idioma
-- [x] pantalla final · [x] A/B de miniatura GUARDADA (24-dic; Edson: «Arma la A/B»): «LA LLEVAS PUESTA» (cueva violeta, la vigente) contra «FALTAS TÚ» (biblioteca azul noche, la bola de cabezas); vista al recargar. Studio marca «No cumple los requisitos: el contenido no es público» → [ ] comprobar el 26-dic que arrancó; no cambiar la miniatura principal ni correr `yt aplicar` mientras corre · [ ] comentario fijado (26-dic, al salir público)
-- **Comentario fijado (borrador):** «Pregunta honesta: ¿tú con quién te quedaste, con Sellen o con Jerren? Dato: la semana que cerró el 22-dic, Elden Ring volvió a ser n.º 1 de los juegos de pago en Steam… así que ahora mismo hay miles de aprendices nuevos bajando a esa bodega. ¿Los avisamos?»
+- [x] pantalla final · [x] A/B de miniatura GUARDADA (24-dic; Edson: «Arma la A/B»): «LA LLEVAS PUESTA» (cueva violeta, la vigente) contra «FALTAS TÚ» (biblioteca azul noche, la bola de cabezas); vista al recargar. Studio marca «No cumple los requisitos: el contenido no es público» → [x] 26-dic ~14:40: «En curso…»; no cambiar la miniatura principal ni correr `yt aplicar` mientras corre · [x] comentario fijado como @RunaCaída (26-dic ~14:40)
+- **Comentario fijado (publicado):** «Pregunta honesta: ¿tú con quién te quedaste, con Sellen o con Jerren? Y si volvieras a empezar la partida, ¿le harías otra vez los encargos sabiendo lo que ahora sabes?» (se quitó el dato de Steam del borrador: no tenía fuente en el expediente)
+- 26-dic ~14:35, a 2 h 30 de salir: 688 vistas, 48 me gusta, 19 comentarios.
 
 ## Lecciones
 - `video_paralelo` con 4 procesos y otras sesiones usando la PC se queda sin memoria (`_ArrayMemoryError`): `--n 2` tardó 28,6 min y no falló.
 - Antes de `mezcla` hay que correr `ambiente`; sin él los sonidos del clip (el quejido de Sellen) no entran. Un sonido citado se mide contra la música: iba al mismo nivel y no se entendía (−13 dB a la música en ese tramo lo arregló).
 - `turno.py` corre en cmd.exe: `;` no separa comandos, van como argumentos aparte.
 - Miniatura por idioma en Chrome: abrir la ficha, ponerle `aria-label` al input `accept="image/jpeg,image/png"`, `find` por esa etiqueta y `file_upload` → «Actualizar»; no hace falta pulsar «Añadir». Cinco idiomas en ~3 min.
+- Comentar desde Chrome: el perfil puede venir firmado con OTRO canal (26-dic: «Nadie Lee la Misión»). Mirar el avatar de la caja antes de escribir; cambiar en youtube.com/channel_switcher y dejarlo como estaba.

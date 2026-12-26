@@ -41,6 +41,7 @@ letrero de madera del puesto con moneda, nivel y facción · circuito de dos par
 ## Cierre (al subir)
 - [x] (25-dic 16:23, ID mandado) En cuanto esté subido en privado y programado: mandar el ID a la sesión «Fabrica» (`local_b2947d08-afcf-4b1d-ba83-3690803c8fb5`). Ella arma en Studio la prueba A/B de miniatura aprobada por Edson (24-dic, «Sí, las dos»): `salida/miniatura.jpg` (NO cambiarla) contra `miniatura_ing/atlas5/3_ruta_cofre.jpg` y `1_nivel1.jpg`.
 - [x] Prueba A/B ARMADA (25-dic, por el hilo director): guardada en `UZR5sj-hz_E` y vista al recargar con las tres: vigente «10 DE ORO EN NIVEL 1» + `3_ruta_cofre.jpg` «15 FARMEOS DEL 1 AL 30» + `1_nivel1.jpg` «¡NIVEL 1! 10 DE ORO». Studio marca «No cumple los requisitos: el contenido no es público», normal hasta el estreno.
+- [ ] ⚠ 26-dic: el video se vuelve a subir con ID NUEVO (avance de «Siete costillas»), así que la A/B de `UZR5sj-hz_E` NO sirve: Fabrica la rearma en el ID nuevo al recibir el segundo «libre» (mismas tres miniaturas; 2 «permitir» de Edson) y la comprobación del martes se hace en ese ID.
 - [ ] mar 29-dic tras las 09:00: comprobar en Studio que la A/B arrancó («En curso…»); si no, volver a crearla con el video ya público.
 - Letreros comprobados contra el guion v1 (24-dic): «15 farmeos, del 1 al 30» ✔ y «Nivel 1, 10 de oro» ✔ (gancho_0). Si el guion cambia eso, avisarle ANTES.
 - [x] 5 miniaturas por idioma puestas y comprobadas tras recargar · anuncios Activados, cuestionario = «Adecuado para anuncios» (25-dic 16:23).

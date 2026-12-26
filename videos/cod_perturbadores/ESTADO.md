@@ -2,7 +2,7 @@
 - canal: cronicas_cod (Expediente 141, 16.º largo) · meta: dom 27-dic-2026 13:03 CDMX (2026-12-27T19:03:00Z; 72 h desde cod_easter_eggs, público 24-dic 19:02:16Z)
 - estilo: secuencia_yt, copia del método de cod_easter_eggs → doc: docs/estilo_secuencia_yt.md
 - etapa: SUBIDO en privado y PROGRAMADO dom 27-dic-2026 13:03 CDMX (2026-12-27T19:03:00Z) → https://youtu.be/rx8hj-RmKG8
-- siguiente: miniaturas de los doblajes en Studio > Idiomas (ver «Pendiente») · al salir público, comentario fijado · medir el 3-ene (H-25dic)
+- siguiente: al salir público, comentario fijado · medir el 3-ene (H-25dic)
 
 ## Sesiones
 - alias: «los perturbadores», «el de los 20 perturbadores», «el siguiente de Expediente 141»
@@ -34,7 +34,7 @@
 - Miniaturas ✔ (es/en/pt/id/ru/ar en `miniatura/`, ingredientes reales sueltos, Nano Banana 3). Citas ✔ `sfx/cita_*.mp3`.
 
 ## Pendiente
-- Miniaturas de los doblajes: en-US = `miniatura_en.jpg`, pt-BR = `miniatura_pt.jpg`, `_id`, `_ru`, `_ar`: el idioma sale en Studio > Idiomas cuando YouTube termina el doblaje. Subir, recargar y `fab.py yt miniatura_idioma rx8hj-RmKG8`.
+- ✔ 26-dic 13:10: miniaturas de los 5 doblajes (en-US, pt-BR, id, ru, ar) puestas en Studio > Idiomas y comprobadas al recargar.
 - Dom 27-dic, después de las 13:03: comentario fijado con la meta de suscripción (en privado no se puede).
 - 3-ene: leer H-25dic.
 

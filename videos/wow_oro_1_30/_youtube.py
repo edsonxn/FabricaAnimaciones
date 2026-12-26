@@ -5,7 +5,7 @@ tl = json.load(open("timeline.json", encoding="utf-8"))
 T = {e["id"]: e["t0"] for e in tl["escenas"]}
 N = json.load(open("_nombres.json", encoding="utf-8"))
 SIG = "https://youtu.be/CbnudYROkzs"          # 15 farmeos del 30 al 50
-SERIE = "https://www.youtube.com/@NadieLeeLaMision"   # ⚠ cambiar por el enlace de «Siete costillas» en cuanto exista (estreno dom 27-dic 12:00)
+SERIE = "https://youtu.be/qV8GXUm60ac"   # ⚠ cambiar por el enlace de «Siete costillas» en cuanto exista (estreno dom 27-dic 12:00)
 m = lambda k: "0:00" if k == "gancho" else f"{int(T[k] // 60)}:{int(T[k] % 60):02d}"
 n = lambda k, l: N[k][l]
 C = {   # puesto: (es, en, pt, ru, id, ar)

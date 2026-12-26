@@ -1,0 +1,53 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/seg_riverwood.json"
+ ],
+ "agua_z": -265,
+ "agua_semilla": [
+  [
+   20255,
+   -45893
+  ],
+  [
+   22722,
+   -41780
+  ],
+  [
+   19500,
+   -44800
+  ],
+  [
+   18500,
+   -46000
+  ],
+  [
+   22000,
+   -43800
+  ]
+ ],
+ "centro": [
+  21900,
+  -45400
+ ],
+ "uv": [
+  0.5325,
+  0.65
+ ],
+ "k": 0.00128,
+ "D": 75,
+ "radio": 4700,
+ "caja_m": 6580,
+ "exag": 1.0,
+ "zocalo": 0.55,
+ "salida": "videos/tes_seguidores_nunca/atlas/diorama/riverwood",
+ "px": 768,
+ "semilla": 16,
+ "ruido": 0.2,
+ "paleta": {
+  "pasto": "#6c7a3a",
+  "tierra": "#7a6646",
+  "roca": "#77736a",
+  "nieve": "#e8ecf0",
+  "nieve_z": 9000
+ }
+}

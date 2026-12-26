@@ -1,0 +1,32 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/seg_luz_oscura.json"
+ ],
+ "agua_z": null,
+ "agua_semilla": null,
+ "centro": [
+  147400,
+  -116700
+ ],
+ "uv": [
+  0.836,
+  0.868
+ ],
+ "k": 0.0013,
+ "D": 75,
+ "radio": 3500,
+ "caja_m": 4900,
+ "exag": 1.0,
+ "zocalo": 0.55,
+ "salida": "videos/tes_seguidores_nunca/atlas/diorama/luz_oscura",
+ "px": 768,
+ "semilla": 17,
+ "ruido": 0.2,
+ "paleta": {
+  "pasto": "#93803c",
+  "tierra": "#7c5f3a",
+  "roca": "#6f6a62",
+  "nieve": "#e8ecf0",
+  "nieve_z": 20000
+ }
+}

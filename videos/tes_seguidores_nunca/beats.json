@@ -1,0 +1,818 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.568,
+  "tipo": "video",
+  "texto": "En Skyrim hay un mercenario que te cobra quinientas monedas por pelear con espada y con magia. Y no se sabe ni un solo hechizo de ataque.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.568,
+  "t1": 18.255,
+  "tipo": "video",
+  "texto": "Hay otro que se queda agachado para siempre. Y hay una que carga con todas tus cosas, y un día las borra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.255,
+  "t1": 26.592,
+  "tipo": "video",
+  "texto": "Hoy, quince seguidores que nunca debes llevar contigo en Skyrim. Sin mods: así vienen de fábrica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.592,
+  "t1": 33.902,
+  "tipo": "video",
+  "texto": "Vamos a buscarlos uno por uno, por todo el mapa: de las posadas de Soledad a las cenizas de Solstheim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.902,
+  "t1": 43.013,
+  "tipo": "video",
+  "texto": "Y de cada uno te enseño el nivel exacto en el que deja de crecer. Quédate hasta el número uno, porque es la favorita de casi todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 43.013,
+  "t1": 50.835,
+  "tipo": "video",
+  "texto": "Y seguramente la llevas detrás ahora mismo. Número quince. Golldir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 50.835,
+  "t1": 60.358,
+  "tipo": "video",
+  "texto": "Lo encuentras en la Tumba de Hillgrund. Le ayudas a vengar a su tía, y se ofrece a acompañarte. El problema: puede quedarse agachado,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 60.358,
+  "t1": 68.668,
+  "tipo": "video",
+  "texto": "y ya no se levanta. Ni agachándote tú, ni terminando su misión. Caminas por Skyrim como un héroe de leyenda,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.668,
+  "t1": 73.0,
+  "tipo": "video",
+  "texto": "y detrás viene un señor en cuclillas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 73.0,
+  "t1": 85.785,
+  "tipo": "video",
+  "texto": "Número catorce. Belrand. Está en El Skeever Travieso, en Soledad, y se anuncia como dos por uno: espada y hechizo. Quinientas monedas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.785,
+  "t1": 95.204,
+  "tipo": "video",
+  "texto": "Su mejor habilidad es Destrucción. Hasta tiene una ventaja de hielo. Y no conoce ni un hechizo de Destrucción. Cero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.204,
+  "t1": 102.559,
+  "tipo": "video",
+  "texto": "Lleva coraza pesada, y su talento es la ligera. Todo lo que trae puesto, está mal.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 102.559,
+  "t1": 108.0,
+  "tipo": "video",
+  "texto": "Pagaste por un dos por uno, y te dieron la mitad de uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 108.0,
+  "t1": 122.761,
+  "tipo": "video",
+  "texto": "Número trece. Sven. El bardo de Cauce Boscoso. De todas las personas que te pueden acompañar, solo hay dos con el tope tan bajo: nivel veinte, y ahí se queda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 122.761,
+  "t1": 127.881,
+  "tipo": "video",
+  "texto": "Y mira lo que mejor se le da: Alquimia, Encantamiento y Herrería.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.881,
+  "t1": 138.743,
+  "tipo": "video",
+  "texto": "Tres cosas que no le va a hacer a nadie en mitad de un combate. Pero lo peor es la flauta. A veces se para, se pone a tocar, y deja de seguirte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.743,
+  "t1": 146.738,
+  "tipo": "video",
+  "texto": "Para que avance, tienes que chocar con él corriendo. Un dragón quemando el pueblo, y tu escolta en el puente,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 146.738,
+  "t1": 150.5,
+  "tipo": "video",
+  "texto": "dando un concierto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 150.5,
+  "t1": 162.578,
+  "tipo": "video",
+  "texto": "Número doce. Kharjo. Es el guardia de una caravana khajiita. Recuperas el amuleto que le dio su madre, y se va contigo. El problema es que su casa camina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 162.578,
+  "t1": 173.62,
+  "tipo": "video",
+  "texto": "La caravana va y viene entre Lucero del Alba y Riften. Lo despides con tus cosas encima, y él vuelve a la caravana. Esté donde esté.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 173.62,
+  "t1": 181.083,
+  "tipo": "video",
+  "texto": "Así que persigues por medio Skyrim a unos comerciantes, para pedirle a un gato que te devuelva tu espada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.083,
+  "t1": 190.43,
+  "tipo": "video",
+  "texto": "Y ojo: el amuleto de su madre se lo puedes volver a quitar. El juego te deja. Pero yo te estoy viendo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 190.43,
+  "t1": 199.847,
+  "tipo": "video",
+  "texto": "Número once. Stenvar. Mercenario de Ventalia, en El calor de la vela. Quinientas monedas, como todos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 199.847,
+  "t1": 208.307,
+  "tipo": "video",
+  "texto": "La diferencia es que Stenvar cobra siempre. Otros mercenarios, si los despediste hace poco, vuelven gratis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 208.307,
+  "t1": 217.67,
+  "tipo": "video",
+  "texto": "Él también tenía esa frase grabada: esta va por mi cuenta. Pero una condición mal puesta hace que nunca la diga.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 217.67,
+  "t1": 225.73,
+  "tipo": "video",
+  "texto": "Cinco despedidas, dos mil quinientas monedas. Y si lo llevas cuando los Compañeros te obligan a ir con uno de los suyos,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 225.73,
+  "t1": 233.427,
+  "tipo": "video",
+  "texto": "puede desaparecer del juego. Rodro preguntó si ya había un video de seguidores. Rodro, gracias:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 233.427,
+  "t1": 245.45,
+  "tipo": "video",
+  "texto": "aquí lo tienes. Lo pediste para elegir uno, y te vamos a quitar quince. Stenvar quería invitarte. Fue Bethesda la que le dijo que no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 245.45,
+  "t1": 249.453,
+  "tipo": "video",
+  "texto": "Número diez. Annekke Saltadora de Riscos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.453,
+  "t1": 259.758,
+  "tipo": "video",
+  "texto": "Exploradora retirada, en Cruce de Agua Oscura. Le haces un favor, deja la mina, deja a su marido, y se va contigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 259.758,
+  "t1": 266.618,
+  "tipo": "video",
+  "texto": "Dale dos espadas, y no sabe usarlas a la vez. Dale una espada y un pico, y entonces sí:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 266.618,
+  "t1": 275.404,
+  "tipo": "video",
+  "texto": "pelea con un pico de minero en la mano izquierda. Y tiene una hija, Sylgja, con la que te puedes casar. Haz la cuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 275.404,
+  "t1": 283.587,
+  "tipo": "video",
+  "texto": "Tu seguidora, la que te carga las cosas, es tu suegra. Y puede atacarte sin motivo, dentro o fuera de la mina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 283.587,
+  "t1": 294.925,
+  "tipo": "video",
+  "texto": "En eso, el juego fue muy realista. Número nueve. Talvas Fathryon. Aprendiz de mago en Tel Mithryn, en Solstheim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 294.925,
+  "t1": 302.053,
+  "tipo": "video",
+  "texto": "Todos los demás seguidores suben contigo, hasta su tope. Talvas no sube nunca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 302.053,
+  "t1": 312.372,
+  "tipo": "video",
+  "texto": "Está fijo en el nivel veinticinco. Lo conoces con nivel diez, y te parece un genio. Llegas al sesenta, y sigue siendo el becario.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 312.372,
+  "t1": 318.932,
+  "tipo": "video",
+  "texto": "Y como también es tendero, lo que le das a cargar puede acabar en su tienda. En lugar de la mercancía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 318.932,
+  "t1": 329.374,
+  "tipo": "video",
+  "texto": "Tus cosas, a la venta. Julisimo pregunta cómo saber cuándo un compañero llegó a su límite. Buena pregunta, y gracias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 329.374,
+  "t1": 336.264,
+  "tipo": "video",
+  "texto": "El juego no te lo dice nunca: ni un número, ni un aviso. Por eso lo ves en la ficha de cada uno.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 336.264,
+  "t1": 345.286,
+  "tipo": "video",
+  "texto": "Si lo pasas de nivel, ya no crece. Talvas es el único que te lo pone fácil: ya venía terminado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 345.286,
+  "t1": 356.13,
+  "tipo": "video",
+  "texto": "Número ocho. Illia. Una maga de hielo en la Torre de Luz Oscura. Te pide ayuda para matar a su madre, que quiere convertirse en cuervo bruja.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 356.13,
+  "t1": 361.995,
+  "tipo": "video",
+  "texto": "Fin de la entrevista de trabajo. Y es muy buena. Demasiado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.995,
+  "t1": 372.26,
+  "tipo": "video",
+  "texto": "Cerca del nivel veinte aprende la tormenta de hielo, y la lanza a cada rato. La tormenta atraviesa a los enemigos, y te atraviesa a ti.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 372.26,
+  "t1": 379.31,
+  "tipo": "video",
+  "texto": "Si peleas con espada, tú estás justo en medio. Te hiela, te frena, y te quita el aguante.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.31,
+  "t1": 390.024,
+  "tipo": "video",
+  "texto": "Y todo eso te lo hace tu propia escolta. Roberto dice que el que publica esto nunca ha jugado, y que es más fanático de los likes que de Skyrim.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 390.024,
+  "t1": 399.053,
+  "tipo": "video",
+  "texto": "Roberto, yo llevo ocho seguidores con su nivel exacto. Tú trajiste tres caritas de risa y un muñequito encogido de hombros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 399.053,
+  "t1": 405.267,
+  "tipo": "video",
+  "texto": "Illia te pidió ayuda para matar a su madre. No sé por qué esperabas que a ti te cuidara.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 405.267,
+  "t1": 413.787,
+  "tipo": "video",
+  "texto": "Número siete. Vigilancia. Es un perro de guerra, en los establos de Markarth. Cuesta quinientas monedas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 413.787,
+  "t1": 423.117,
+  "tipo": "video",
+  "texto": "Y su dueño deja caer con qué lo alimentó de cachorro: con gente. Si lo despides, o lo dejas esperando más de dos días,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 423.117,
+  "t1": 433.307,
+  "tipo": "video",
+  "texto": "vuelve al establo. Y para recuperarlo, pagas otra vez las quinientas. Tampoco puede cargar nada. Y si vas en sigilo, él no.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 433.307,
+  "t1": 439.335,
+  "tipo": "video",
+  "texto": "Ve a un enemigo, sale corriendo, y le ladra a toda la cueva que ya llegaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.335,
+  "t1": 448.455,
+  "tipo": "video",
+  "texto": "Kereika recreó en Skyrim a su gata, que murió hace un tiempo, y al gato negro de su novia. Ahora viven grandes aventuras juntos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 448.455,
+  "t1": 458.885,
+  "tipo": "video",
+  "texto": "Gracias por contarlo, Kereika. Esos dos sí que son buena compañía. A cambio, Vigilancia llega hasta el nivel cincuenta, treinta más que Sven.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 458.885,
+  "t1": 463.0,
+  "tipo": "video",
+  "texto": "Y te recuerdo que Vigilancia es un perro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 463.0,
+  "t1": 475.572,
+  "tipo": "video",
+  "texto": "Número seis. Eola. La caníbal de Markarth. Para llevártela, primero tienes que aceptar su invitación a cenar. Y el plato principal es un sacerdote.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 475.572,
+  "t1": 482.032,
+  "tipo": "video",
+  "texto": "Y después de todo eso, Eola se queda muda. Le pides algo, y no suena nada.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 482.032,
+  "t1": 493.513,
+  "tipo": "video",
+  "texto": "Su tipo de voz no tiene grabadas las frases de seguidora. Y en combate puede hacer algo peor: se pone en alerta, mira al enemigo, y no ataca.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 493.513,
+  "t1": 498.174,
+  "tipo": "video",
+  "texto": "Se queda ahí. Y deja de crecer en el nivel treinta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 498.174,
+  "t1": 510.855,
+  "tipo": "video",
+  "texto": "Mery cuenta que se llevaba de aventuras a los hermanos de Jorrvaskr, y que se le morían como pollitos de colores. Mery, gracias por la imagen. No me la puedo quitar de la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 510.855,
+  "t1": 517.395,
+  "tipo": "video",
+  "texto": "Eola no dice nada, y no hace nada. Pero cuando hay cadáveres, siempre se queda la última.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 517.395,
+  "t1": 527.948,
+  "tipo": "video",
+  "texto": "Tú sabrás. Número cinco. Durak. El orco que te recluta para la Guardia del Alba. Y sobre el papel es buenísimo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 527.948,
+  "t1": 533.52,
+  "tipo": "video",
+  "texto": "ballesta, y sin tope de nivel. Crece contigo para siempre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.52,
+  "t1": 543.928,
+  "tipo": "video",
+  "texto": "Pero su moral es estricta, y su carácter es agresivo. Junta las dos cosas: si tu recompensa en La Grieta es alta, puede atacarte él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 543.928,
+  "t1": 552.021,
+  "tipo": "video",
+  "texto": "Robas unos quesos en Riften, los guardias te buscan, y el que te clava el virote en la espalda es tu propio compañero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 552.021,
+  "t1": 563.323,
+  "tipo": "video",
+  "texto": "El Terrestre Sin Manos nos dejó una crítica que cabía en dos palabras, y todavía le sobró una. La inteligencia artificial, por lo menos, termina las frases.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 563.323,
+  "t1": 571.013,
+  "tipo": "video",
+  "texto": "Durak tampoco discute. Pero apunta mejor. Número cuatro. Teldryn Sero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 571.013,
+  "t1": 579.083,
+  "tipo": "video",
+  "texto": "Roca del Cuervo, en Solstheim. Se presenta como el mejor espadachín de Morrowind, y casi hay que creerle:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 579.083,
+  "t1": 589.062,
+  "tipo": "video",
+  "texto": "llega al nivel sesenta, más que ningún otro mercenario del juego. Lo primero que hace en cada pelea es invocar un atronach de las llamas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 589.062,
+  "t1": 596.705,
+  "tipo": "video",
+  "texto": "Y ahí está la trampa. Si le das a Teldryn un golpe, aunque sea un roce, él te lo perdona.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 596.705,
+  "t1": 602.417,
+  "tipo": "video",
+  "texto": "Su atronach, no. Se vuelve contra ti, en mitad del combate.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.417,
+  "t1": 613.357,
+  "tipo": "video",
+  "texto": "Ian convirtió a su edecán Iona en Cuchilla. Y cuando mató a Alduin y volvió a la montaña, la vio venir corriendo a recibirlo. Gracias, Ian.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 613.357,
+  "t1": 622.572,
+  "tipo": "video",
+  "texto": "Eso no lo programó nadie a propósito, y es lo más bonito del juego. Con Teldryn también viene alguien corriendo a recibirte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 622.572,
+  "t1": 629.816,
+  "tipo": "video",
+  "texto": "Pero en llamas. Un momento. Somos ocho mil trescientos, camino de diez mil.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 629.816,
+  "t1": 639.237,
+  "tipo": "video",
+  "texto": "Y la mayoría de los que ven esto, todavía no se ha suscrito. Suscribirte es gratis, no cobra quinientas monedas, y no te ataca por la espalda.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 639.237,
+  "t1": 647.712,
+  "tipo": "video",
+  "texto": "Ya es mejor que cualquiera de esta lista. Número tres. Los Iniciados de la Hermandad Oscura.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 647.712,
+  "t1": 656.232,
+  "tipo": "video",
+  "texto": "En el santuario de Lucero del Alba, cuando terminas la historia. Son inmortales, y suben contigo hasta el nivel cien.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 656.232,
+  "t1": 664.918,
+  "tipo": "video",
+  "texto": "Los seguidores perfectos. Hasta que abres su inventario, y está vacío. Su equipo se puede reiniciar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 664.918,
+  "t1": 674.577,
+  "tipo": "video",
+  "texto": "Y lo que les diste, el arco, la armadura, las gemas, se pierde para siempre. Y si les dices que esperen, esperan.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 674.577,
+  "t1": 682.557,
+  "tipo": "video",
+  "texto": "A cualquier otro se le acaba la paciencia, y vuelve a casa. A ellos, no. Si olvidas dónde los dejaste,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 682.557,
+  "t1": 691.09,
+  "tipo": "video",
+  "texto": "no puedes contratar a nadie más. Avento Aretino nos puso un dislike, por tanta publicidad y parloteo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 691.09,
+  "t1": 701.599,
+  "tipo": "video",
+  "texto": "Con ese nombre, hijo, lo raro es que no hayas encendido unas velas y pedido un asesino. Aunque para eso hay que hablar bastante más rato que yo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 701.599,
+  "t1": 710.395,
+  "tipo": "video",
+  "texto": "Asesinos de élite. Entrenados para que las cosas desaparezcan. Y empezaron por las tuyas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 710.395,
+  "t1": 716.641,
+  "tipo": "video",
+  "texto": "Número dos. Cicerón. El bufón de la Hermandad. Le perdonas la vida,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 716.641,
+  "t1": 726.611,
+  "tipo": "video",
+  "texto": "y te lo agradece de la peor manera posible: siguiéndote. Se te pega demasiado, y repite sus saludos una y otra vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 726.611,
+  "t1": 732.142,
+  "tipo": "video",
+  "texto": "Le ordenas algo, lo hace, y en cuanto le hablas, lo deja a medias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.142,
+  "t1": 742.732,
+  "tipo": "video",
+  "texto": "Si le cortas la frase, puede ignorar que le digas que espere. O que se vaya a su casa. Solo hay una orden que siempre cumple bien: atacar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 742.732,
+  "t1": 753.754,
+  "tipo": "video",
+  "texto": "¿Y si te cansas de él? No puedes. Como seguidor, Cicerón es inmortal. Tu única oportunidad de matarlo era en la misión en la que lo perdonaste.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 753.754,
+  "t1": 760.784,
+  "tipo": "video",
+  "texto": "Tuviste la daga en la mano, y elegiste la bondad. Que te sirva de lección.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 760.784,
+  "t1": 768.753,
+  "tipo": "video",
+  "texto": "Y el número uno. Serana. Ya sé. Tiene más vida que ningún otro seguidor, no se puede morir,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 768.753,
+  "t1": 776.21,
+  "tipo": "video",
+  "texto": "y es la mejor escrita del juego. Por eso la llevas. Y por eso nunca miraste lo que te hace.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 776.21,
+  "t1": 786.22,
+  "tipo": "video",
+  "texto": "Serana levanta cadáveres. Todos los que puede, hasta los que están detrás de la pared. Y cuando el hechizo termina, se vuelven ceniza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 786.22,
+  "t1": 793.727,
+  "tipo": "video",
+  "texto": "Si eres nigromante, te quita los muertos. Si eres hombre lobo, te deja menos tiempo para cenar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 793.727,
+  "t1": 801.695,
+  "tipo": "video",
+  "texto": "Con sol, no recupera ni salud, ni magia, ni aguante. Y el fuego le hace la mitad más de daño.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 801.695,
+  "t1": 811.189,
+  "tipo": "video",
+  "texto": "Si te cruzas en su hechizo de drenar vida, puedes acabar con debilidad al fuego, sin ser vampiro. Y no te lo avisa nadie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 811.189,
+  "t1": 818.703,
+  "tipo": "video",
+  "texto": "Y la peor. Si la despides, puede que la opción de volver contigo no aparezca nunca más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 818.703,
+  "t1": 827.723,
+  "tipo": "video",
+  "texto": "Alejandro dice que estos videos son casi tan buenos como Serana, pero que ella es perfecta. Alejandro, gracias.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 827.723,
+  "t1": 840.513,
+  "tipo": "video",
+  "texto": "Perder contra Serana es lo más digno que me ha pasado. Pasó siglos encerrada en una cripta. Y tú, que la sacaste, eres el que ya no puede dejarla sola.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 840.513,
+  "t1": 846.677,
+  "tipo": "video",
+  "texto": "Ya viste a los quince seguidores, y ninguno te avisó de nada. ¿A quién llevas tú detrás?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 846.677,
+  "t1": 855.206,
+  "tipo": "video",
+  "texto": "Déjalo abajo, que yo los leo todos, uno por uno. Y si es Serana, no me lo discutas: cuéntame qué te hizo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 855.206,
+  "t1": 865.983,
+  "tipo": "video",
+  "texto": "El Hámster Centurión Dwemer nos llama chambeadores, por sacar video cada tres días. Gracias, centurión. Aquí nadie cobra quinientas monedas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 865.983,
+  "t1": 872.783,
+  "tipo": "video",
+  "texto": "Suscríbete, que vamos camino de diez mil. Y si prefieres viajar solo y morir más seguido,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 872.783,
+  "t1": 881.25,
+  "tipo": "video",
+  "texto": "Runa Caída, nuestro canal hermano, es todo Elden Ring. Nos vemos en Tamriel.",
+  "clip_s": 8
+ }
+]

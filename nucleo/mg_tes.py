@@ -114,6 +114,16 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   clases(titulo, n, i_quema)                         velas que el viento apaga al subir de nivel
   solo_base(titulo, ruta, nombre, base, [(etiqueta, valor, i)], i_corte)   la cuchilla corta todo menos el daño base
   relleno(titulo, i_sube)                            salud, magia y aguante casi vacíos que se llenan de golpe
+  tes_seguidores_nunca (25-dic-2026):
+  tope_seguidor(numero, nombre, retrato, tope, fijo)   ficha por puesto: cara, vara de nivel que choca con su tope (None = SIN TOPE)
+  cartel(retrato, lema, precio, izq, der, …)         anuncio de mercenario en papel: se paga, se rasga la mitad que no era verdad
+  grimorio(titulo, ruta, escuela, …)                 libro que se abre y pasa páginas en blanco: 0 HECHIZOS
+  borrado(titulo, retrato, nombre, [(ruta, nombre)], i_borra)   el inventario se deshace en ceniza casilla a casilla
+  voz_muda(titulo, retrato, nombre, [(orden, i)])    pistas de audio planas con el altavoz tachado
+  umbral(titulo, retrato, nombre, [(ruta, nombre, i)], i_dispara)   tubo de recompensa que pasa la raya y cruza un virote
+  ordenes(titulo, retrato, nombre, [(orden, i, cumple)])   órdenes que vuelan y rebotan; solo entra la que cumple
+  opcion_borrada(titulo, retrato, nombre, opciones, borra, i_borra)   la respuesta del menú se apaga letra a letra
+  salon(titulo, [(ruta, nombre, tope, fijo)])        tablero de topes a dos columnas (para captura)
 """
 import math
 import os
@@ -5765,5 +5775,501 @@ def relleno(titulo, i_sube=1, queda=(.04, .22, .12), extra=None, remate=None, an
             s = _pop(dt - mk[extra[1]], .35)
             _texto(d, (M + ancho - 110, M + 180), extra[0].upper(), fuente("Bold Condensed", max(8, int(50 * s))), BLANCO, "rm", 255, track=2)
         _remate(d, M, ancho, h, remate, dt, mk, color=ORO)
+        return _salida(im, dt)
+    return fn
+
+
+# ================================================================== tes_seguidores_nunca (25-dic-2026): 8 MG nuevos (R48)
+def tope_seguidor(numero, nombre, retrato, tope, nota=None, fijo=False, maximo=100, ancho=640):
+    """LA FICHA DEL SEGUIDOR (firma del video, una por puesto): cara en medallón, nombre y una vara de nivel que sube y CHOCA con su
+    tope (barra roja); tope=None = «SIN TOPE» y la vara no para. fijo=True = no sube nunca (la vara nace ya parada)."""
+    D, h = 176, 236
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .35)
+        cx, cy = M + 30 + D / 2, M + h / 2
+        _pega(im, _cara(retrato, D, (.5, .5, 1.0)), cx - D / 2, cy - D / 2, a0)
+        d.ellipse((cx - D / 2 - 5, cy - D / 2 - 5, cx + D / 2 + 5, cy + D / 2 + 5), outline=ORO + (int(255 * a0),), width=5)
+        d.ellipse((cx - D / 2 - 14, cy - D / 2 - 14, cx - D / 2 + 50, cy - D / 2 + 50), fill=(20, 16, 12, 255), outline=ORO + (255,), width=3)
+        _texto(d, (cx - D / 2 + 18, cy - D / 2 + 19), str(numero), fuente("Bold Condensed", 42), BLANCO, "mm", 255 * a0)
+        x0, x1 = M + D + 64, M + ancho - 34
+        tam = 46
+        while _ancho_track(d, nombre.upper(), fuente("Bold Condensed", tam), 2) > x1 - x0 and tam > 26:
+            tam -= 2
+        _texto(d, (x0, M + 50), nombre.upper(), fuente("Bold Condensed", tam), BLANCO, "lm", 255 * a0, track=2)
+        W, y = x1 - x0, M + 108
+        lim = maximo if tope is None else tope
+        u = 1.0 if fijo else _eo((dt - .45) / 1.1) if dt > .45 else 0
+        v = lim * u
+        d.rounded_rectangle((x0, y, x1, y + 26), 6, fill=(38, 34, 30, 255), outline=(150, 140, 120, 255), width=2)
+        for k in range(1, 10):
+            xk = x0 + W * k / 10
+            d.line((xk, y + 18, xk, y + 25), fill=(120, 112, 98, 255), width=2)
+        d.rounded_rectangle((x0 + 3, y + 3, x0 + max(8, W * v / maximo - 3), y + 23), 4, fill=ORO + (255,))
+        t = dt - (.45 if fijo else 1.35)
+        if tope is not None and t > 0:
+            s = _pop(t, .3)
+            xt = x0 + W * tope / maximo
+            alto = 22 * s
+            d.rectangle((xt - 5, y - alto, xt + 5, y + 26 + alto * .6), fill=SANGRE + (255,))
+        etq = "SIN TOPE" if tope is None else ("NIVEL FIJO " if fijo else "TOPE: NIVEL ") + str(int(round(v if not fijo else tope)))
+        _texto(d, (x0, y + 72), etq, fuente("Bold Condensed", 50), ORO if tope is None else SANGRE if t > 0 else HUESO, "lm",
+               255 * _eo((dt - .3) / .3) if dt > .3 else 0, track=2)
+        return _salida(im, dt)
+    return fn
+
+
+def _rasgado(im, k, hueco, giro):
+    """Parte una imagen RGBA por una línea vertical dentada en x = k·w; devuelve las dos mitades (izq, der) ya giradas."""
+    w, h = im.size
+    pts = [(int(w * k + (12 if q % 2 else -12)), int(h * q / 14)) for q in range(15)]
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).polygon([(0, 0)] + pts + [(0, h)], fill=255)
+    a = im.getchannel("A")
+    izq, der = im.copy(), im.copy()
+    izq.putalpha(ImageChops.multiply(a, m))
+    der.putalpha(ImageChops.multiply(a, ImageChops.invert(m)))
+    return izq.rotate(giro, resample=Image.BICUBIC, expand=True), der.rotate(-giro, resample=Image.BICUBIC, expand=True)
+
+
+def cartel(retrato, lema, precio, izq, der, i_firma=0, i_rasga=1, i_cero=2, cero="CERO HECHIZOS DE ATAQUE", ancho=1300, escala=1.22):
+    """EL ANUNCIO DEL MERCENARIO: papel clavado en la pared con su cara, el lema y las dos cosas que vende (izq, der); en i_firma se
+    paga (monedas que caen), en i_rasga la mitad de `der` se arranca y cae, y en i_cero queda el hueco con lo que de verdad había."""
+    h, PAP, TINTA = 740, (226, 210, 172), (48, 34, 22)
+    guard = {}
+
+    def papel():
+        if "p" not in guard:
+            W, H = 980, 610
+            p = Image.new("RGBA", (W, H), PAP + (255,))
+            rng = np.random.default_rng(7)
+            a = np.array(p).astype(np.float32)
+            r = np.array(Image.fromarray((rng.random((H // 10, W // 10)) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)).astype(np.float32)
+            a[..., :3] += (r[..., None] - 128) * .16
+            yy, xx = np.mgrid[0:H, 0:W]
+            borde = np.minimum.reduce([xx, yy, W - 1 - xx, H - 1 - yy]) / 60.0
+            a[..., :3] *= (.72 + .28 * np.clip(borde, 0, 1))[..., None]
+            p = Image.fromarray(a.clip(0, 255).astype(np.uint8), "RGBA")
+            d = ImageDraw.Draw(p)
+            _tx = lambda xy, s, f, c=TINTA: d.text(xy, s, font=f, fill=c + (255,), anchor="mm")  # noqa: E731
+            _tx((W / 2, 58), "SE ALQUILA MERCENARIO", fuente("Bold Condensed", 66))
+            d.line((90, 100, W - 90, 100), fill=TINTA + (255,), width=5)
+            c = _cara(retrato, 250, (.5, .5, 1.0))
+            p.alpha_composite(c, (W // 2 - 125, 122))
+            d.ellipse((W / 2 - 129, 118, W / 2 + 129, 376), outline=TINTA + (255,), width=6)
+            _tx((W / 2, 418), lema.upper(), fuente("Bold Condensed", 60), (150, 30, 22))
+            d.line((W / 2, 456, W / 2, H - 24), fill=TINTA + (120,), width=3)
+            _tx((W * .25, 506), izq.upper(), fuente("Bold Condensed", 82))
+            _tx((W * .75, 506), der.upper(), fuente("Bold Condensed", 82))
+            _tx((W * .25, 568), "INCLUIDA", fuente("SemiBold Condensed", 36))
+            _tx((W * .75, 568), "INCLUIDA", fuente("SemiBold Condensed", 36))
+            guard["p"] = p
+        return guard["p"]
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        M = 60
+        im = Image.new("RGBA", (ancho + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        p = papel()
+        px, py = (im.width - p.width) // 2, 70
+        t = dt - mk[i_rasga]
+        bal = 1.2 * math.sin(dt * 1.7) * math.exp(-dt * .5)
+        if t <= 0:
+            q = p.rotate(bal, resample=Image.BICUBIC, expand=True)
+            sm = Image.new("RGBA", q.size, (0, 0, 0, 0))
+            sm.putalpha(q.getchannel("A").point(lambda v: int(v * .55)).filter(ImageFilter.GaussianBlur(14)))
+            im.alpha_composite(sm, (px + 12, py + 18))
+            im.alpha_composite(q, (px - (q.width - p.width) // 2, max(0, py - (q.height - p.height) // 2)))
+        else:
+            cae = max(0.0, t - .25)
+            i_, d_ = _rasgado(p, .5, 0, 2.0 * _eo(t / .4))
+            im.alpha_composite(i_, (px - 10 - (i_.width - p.width) // 2, max(0, py - (i_.height - p.height) // 2)))
+            y2 = py + 620 * cae * cae * 1.6
+            if y2 < im.height - 4 and cae < .75:
+                g = d_.rotate(-34 * cae, resample=Image.BICUBIC, expand=True)
+                al = max(0.0, 1 - max(0, cae - .12) / .22)
+                x2 = int(px + 30 * _eo(t / .3) + 60 * cae - (g.width - p.width) // 2)
+                y3 = int(y2 - (g.height - p.height) // 2)
+                caja = (max(0, -x2), max(0, -y3), min(g.width, im.width - x2), min(g.height, im.height - y3))
+                if caja[2] > caja[0] and caja[3] > caja[1]:
+                    _pega(im, g.crop(caja), x2 + caja[0], y3 + caja[1], al)
+            if dt >= mk[i_cero]:
+                s = _pop(dt - mk[i_cero], .4)
+                ln = _partir(d, cero.upper(), fuente("Bold Condensed", 76), 430)
+                hx = px + p.width * .5 + 34
+                d.rounded_rectangle((hx, py + 150, hx + 470, py + 190 + 92 * len(ln)), 18, fill=(10, 8, 8, 240), outline=SANGRE + (255,), width=5)
+                for j, l in enumerate(ln):
+                    _texto(d, (hx + 235, py + 214 + 92 * j), l, fuente("Bold Condensed", max(8, int(76 * s))), BLANCO if j else SANGRE, "mm", 255, track=2)
+        d.ellipse((im.width / 2 - 16 - (0 if t <= 0 else 60), py + 6, im.width / 2 + 16 - (0 if t <= 0 else 60), py + 38), fill=(92, 88, 82, 255), outline=(30, 28, 26, 255), width=3)
+        if dt >= mk[i_firma]:                                              # el precio: moneda-placa que cae y sella el trato
+            u = _eo((dt - mk[i_firma]) / .35)
+            y = py + 250 - 260 * (1 - u)
+            x = px + 130
+            _monedas(d, x, y + 60, 9, int(255 * u), r=54)
+            d.rounded_rectangle((x - 116, y + 74, x + 116, y + 148), 12, fill=(16, 12, 10, 245), outline=ORO + (255,), width=4)
+            _texto(d, (x, y + 112), precio.upper(), fuente("Bold Condensed", 54), ORO, "mm", 255 * u, track=2)
+        im = im.resize((int(im.width * escala), int(im.height * escala)), Image.LANCZOS)
+        return _salida(im, dt)
+    return fn
+
+
+def grimorio(titulo, ruta, escuela, i_abre=0, i_cuenta=1, n=6, remate=None, ancho=1500):
+    """EL LIBRO VACÍO: el menú de magia del seguidor: la escuela brilla (es su mejor habilidad), y al abrir la lista los renglones se
+    pasan de página uno tras otro y todos salen en blanco; el contador de hechizos se queda en 0."""
+    h = 620 + (80 if remate else 0)
+    PAG, TINTA = (222, 208, 174), (58, 42, 28)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        cx, y0, W, H = M + ancho * .5, M + 116, 560, 440
+        u = _eo((dt - mk[i_abre]) / .6) if dt > mk[i_abre] else 0
+        w = 40 + (W - 40) * u
+        d.rounded_rectangle((cx - w - 16, y0 - 12, cx + w + 16, y0 + H + 14), 14, fill=(74, 40, 26, 255), outline=(30, 16, 10, 255), width=4)
+        d.polygon([(cx, y0 + 12), (cx - w, y0), (cx - w, y0 + H), (cx, y0 + H - 4)], fill=PAG + (255,))
+        d.polygon([(cx, y0 + 12), (cx + w, y0), (cx + w, y0 + H), (cx, y0 + H - 4)], fill=tuple(k - 10 for k in PAG) + (255,))
+        for k in range(9, -1, -1):                                             # sombra del lomo (color opaco: aquí el alfa sustituye)
+            q = .55 + .045 * k
+            for sg in (-1, 1):
+                d.line((cx + sg * k * 5, y0 + 12, cx + sg * k * 5, y0 + H - 4), fill=tuple(int(v * q) for v in PAG) + (255,), width=6)
+        if u > .85:
+            ob = _libre(ruta, 300, 210)
+            ob = Image.merge("RGBA", [Image.new("L", ob.size, v) for v in (150, 44, 20)] + [ob.getchannel("A")])   # tinta, no blanco sobre papel
+            _pega(im, ob, cx - W / 2 - ob.width / 2, y0 + 54 + 4 * math.sin(dt * 2), (u - .85) / .15)
+            d.text((cx - W / 2, y0 + 300), escuela.upper(), font=fuente("Bold Condensed", 68), fill=TINTA + (255,), anchor="mm")
+            d.text((cx - W / 2, y0 + 360), "SU MEJOR HABILIDAD", font=fuente("SemiBold Condensed", 38), fill=(120, 60, 24, 255), anchor="mm")
+            t = dt - mk[i_abre] - .7
+            for q in range(n):
+                y = y0 + 58 + q * 44
+                d.line((cx + 50, y + 18, cx + W - 40, y + 18), fill=TINTA + (150,), width=3)
+                if t > q * .16:
+                    d.text((cx + 58, y), f"{q + 1}.", font=fuente("SemiBold Condensed", 34), fill=TINTA + (255,), anchor="lm")
+            if dt >= mk[i_cuenta]:
+                s = _pop(dt - mk[i_cuenta], .4)
+                d.text((cx + W / 2, y0 + 372), "0 HECHIZOS", font=fuente("Bold Condensed", max(8, int(86 * s))), fill=(168, 26, 20, 255), anchor="mm")
+            paso = (t / .9) % 1.0                                              # la página que pasa
+            if 0 < t < 2.7:
+                x = cx + W * math.cos(math.pi * paso)
+                al = 26 * math.sin(math.pi * paso)
+                d.polygon([(cx, y0 + 12), (x, y0 - al), (x, y0 + H - al * .4), (cx, y0 + H - 4)], fill=(236, 224, 194, 236), outline=(150, 124, 84, 255))
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def borrado(titulo, retrato, nombre, objetos, i_borra=1, remate=None, ancho=1420):
+    """EL INVENTARIO QUE SE REINICIA: medallón del seguidor y sus casillas llenas con TUS cosas [(ruta, nombre)]; en i_borra un barrido
+    recorre la rejilla y cada objeto se deshace en ceniza que cae; queda la casilla vacía y el contador baja a 0."""
+    cols = min(4, max(3, (len(objetos) + 1) // 2))
+    fil = math.ceil(len(objetos) / cols)
+    C, S = 236, 250
+    h = 130 + fil * S + 40 + (90 if remate else 0)
+    rng = np.random.default_rng(3)
+    part = rng.random((len(objetos), 90, 4))
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        D = 280
+        cx, cy = M + 230, M + 130 + fil * S / 2 - 40
+        _pega(im, _cara(retrato, D, (.5, .5, 1.0)), cx - D / 2, cy - D / 2, a0)
+        d.ellipse((cx - D / 2 - 5, cy - D / 2 - 5, cx + D / 2 + 5, cy + D / 2 + 5), outline=ORO + (int(255 * a0),), width=6)
+        _texto(d, (cx, cy + D / 2 + 44), nombre.upper(), fuente("Bold Condensed", 46), HUESO, "mm", 255 * a0, track=2)
+        gx = M + ancho - 60 - cols * S
+        t, quedan = dt - mk[i_borra], len(objetos)
+        for q, (ruta, nom) in enumerate(objetos):
+            f, c = divmod(q, cols)
+            x, y = gx + c * S, M + 118 + f * S
+            s = _eo((dt - .15 - q * .07) / .3) if dt > .15 + q * .07 else 0
+            d.rounded_rectangle((x, y, x + C, y + C), 12, fill=(104, 96, 84, int(255 * s)), outline=(206, 190, 150, int(255 * s)), width=4)
+            d.rounded_rectangle((x + 4, y + C - 54, x + C - 4, y + C - 4), 9, fill=(20, 17, 15, int(255 * s)))
+            tq = t - q * .13
+            viva = max(0.0, 1 - max(0, tq) / .45)
+            if viva > 0:
+                ob = _libre(ruta, C - 60, C - 84)
+                if tq > 0:
+                    ob = ob.crop((0, int(ob.height * (1 - viva)), ob.width, ob.height)) if viva * ob.height >= 2 else None
+                if ob is not None:
+                    _pega(im, ob, x + C / 2 - ob.width / 2, y + (C - 44) / 2 + _libre(ruta, C - 60, C - 84).height / 2 - ob.height, s)
+                _texto(d, (x + C / 2, y + C - 28), nom.upper(), fuente("SemiBold Condensed", 34), BLANCO, "mm", 255 * s * viva)
+            if tq > 0:
+                quedan -= 1
+                if tq < 1.7:
+                    for a, b, e, g in part[q]:
+                        r = tq - b * .4
+                        if r <= 0:
+                            continue
+                        px = x + 34 + a * (C - 68) + 34 * r * math.sin(g * 6 + r * 3)
+                        py = y + 26 + b * (C - 100) + 130 * r * r * (.4 + e)
+                        z = 2 + 4 * e
+                        tono = (255, 150, 60) if r < .25 else (190, 182, 172)
+                        d.ellipse((px - z, py - z, px + z, py + z), fill=tono + (int(255 * max(0, 1 - r / 1.3)),))
+                if tq > .5:
+                    d.line((x + C / 2 - 26, y + C / 2, x + C / 2 + 26, y + C / 2), fill=(44, 38, 34, int(255 * _eo((tq - .5) / .3))), width=7)
+        _texto(d, (cx, cy - D / 2 - 40), f"OBJETOS TUYOS: {quedan}", fuente("Bold Condensed", 44), SANGRE if quedan == 0 else ORO, "mm", 255 * a0, track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def voz_muda(titulo, retrato, nombre, ordenes, remate=None, ancho=1620):
+    """LA VOZ QUE NO EXISTE: por cada orden tuya [(texto, i)] sale tu línea y al lado la pista de audio del seguidor, que debería
+    moverse y se queda plana, con el altavoz tachado. Al final las pistas siguen planas: nadie grabó esas frases."""
+    fh = 118
+    h = 140 + fh * len(ordenes) + 30 + (90 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        D = 250
+        cx, cy = M + 190, M + 130 + fh * len(ordenes) / 2 - 20
+        _pega(im, _cara(retrato, D, (.5, .5, 1.0)), cx - D / 2, cy - D / 2, a0)
+        d.ellipse((cx - D / 2 - 5, cy - D / 2 - 5, cx + D / 2 + 5, cy + D / 2 + 5), outline=ORO + (int(255 * a0),), width=6)
+        _texto(d, (cx, cy + D / 2 + 42), nombre.upper(), fuente("Bold Condensed", 46), HUESO, "mm", 255 * a0, track=2)
+        x0, x1 = M + 400, M + ancho - 70
+        for q, (txt, i) in enumerate(ordenes):
+            if dt < mk[i]:
+                continue
+            t = dt - mk[i]
+            u = _eo(t / .3)
+            y = M + 122 + fh * q
+            d.rounded_rectangle((x0, y, x0 + 470 * u, y + 92), 14, fill=(48, 42, 34, 255), outline=(190, 176, 140, 255), width=3)
+            _texto(d, (x0 + 28, y + 47), txt, fuente("SemiBold Condensed", 44), BLANCO, "lm", 255 * u)
+            xa = x0 + 520
+            if t > .3:
+                d.rounded_rectangle((xa, y, x1, y + 92), 14, fill=(18, 16, 18, 255), outline=(96, 88, 80, 255), width=3)
+                xs, xf = xa + 110, x1 - 30
+                v = min(1.0, (t - .3) / 1.0)
+                n = 46
+                for k in range(n):
+                    xk = xs + (xf - xs) * k / n
+                    ruido = 34 * abs(math.sin(k * 1.7 + q) * math.sin(k * .53)) * max(0.0, 1 - (t - .3) / .22) if q == 0 else 0
+                    al = 4 + ruido
+                    d.rounded_rectangle((xk, y + 46 - al / 2, xk + 6, y + 46 + al / 2), 2, fill=((196, 60, 50) if k / n <= v else (84, 78, 72)) + (255,))
+                xc = xs + (xf - xs) * v
+                if v < 1:
+                    d.line((xc, y + 10, xc, y + 82), fill=BLANCO + (255,), width=4)
+                bx, by = xa + 46, y + 46
+                d.polygon([(bx - 22, by - 11), (bx - 8, by - 11), (bx + 9, by - 27), (bx + 9, by + 27), (bx - 8, by + 11), (bx - 22, by + 11)], fill=HUESO + (255,))
+                if v >= 1:
+                    s = _eo((t - 1.3) / .25)
+                    d.line((bx - 30, by + 30, bx - 30 + 60 * s, by + 30 - 60 * s), fill=(255, 70, 56, 255), width=9)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def umbral(titulo, retrato, nombre, robos, i_dispara, etiqueta="La paciencia de tu compañero", remate=None, ancho=1660):
+    """LA RAYA DE LA RECOMPENSA: tubo de tu recompensa que sube con cada robo [(ruta, nombre, i)]; arriba la raya de lo que tu
+    compañero aguanta. En i_dispara la pasas: su medallón se pone rojo y cruza un virote hasta TÚ."""
+    h = 640 + (80 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        t = dt - mk[i_dispara]
+        n = len(robos)
+        x0, y0, y1 = M + 90, M + 150, M + 570
+        yr = y0 + 96
+        paso = (y1 - yr - 34) / n
+        v = sum(paso * _eo((dt - mk[i]) / .5) for _, _, i in robos if dt > mk[i])
+        if t > 0:
+            v += 74 * _eo(t / .35)
+        d.rounded_rectangle((x0, y0, x0 + 130, y1), 20, fill=(22, 20, 20, 255), outline=(190, 176, 140, int(255 * a0)), width=5)
+        col = SANGRE if t > 0 else (206, 150, 58)
+        if v > 8:
+            d.rounded_rectangle((x0 + 9, y1 - 9 - v, x0 + 121, y1 - 9), 12, fill=col + (255,))
+            for k in range(5):
+                yy = y1 - 20 - ((dt * 40 + k * 71) % max(20, v))
+                d.ellipse((x0 + 26 + k * 18, yy, x0 + 36 + k * 18, yy + 10), fill=(255, 220, 150, 150))
+        _texto(d, (x0 + 65, y1 + 36), "RECOMPENSA", fuente("Bold Condensed", 40), HUESO, "mm", 255 * a0, track=1)
+        d.line((x0 - 24, yr, x0 + 170, yr), fill=(255, 70, 56, int(255 * a0)), width=7)
+        _texto(d, (x0 + 186, yr), etiqueta.upper(), fuente("SemiBold Condensed", 38), SANGRE, "lm", 255 * a0, track=1)
+        for q, (ruta, nom, i) in enumerate(robos):
+            if dt < mk[i]:
+                continue
+            s = _pop(dt - mk[i], .4)
+            x, y = x0 + 220 + q * 220, y0 + 170
+            ob = _libre(ruta, 180, 170)
+            k = max(.05, s)
+            ob = ob.resize((max(2, int(ob.width * k)), max(2, int(ob.height * k))), Image.BILINEAR)
+            im.alpha_composite(ob, (int(x + 90 - ob.width / 2), int(y + 85 - ob.height / 2)))
+            _texto(d, (x + 90, y + 206), nom.upper(), fuente("SemiBold Condensed", 34), HUESO, "mm", 255 * min(1, s))
+        D = 230
+        cx, cy = M + ancho - 210, M + 290
+        im.alpha_composite(_cara(retrato, D, (.5, .5, 1.0)), (int(cx - D / 2), int(cy - D / 2)))
+        d.ellipse((cx - D / 2 - 6, cy - D / 2 - 6, cx + D / 2 + 6, cy + D / 2 + 6), outline=(SANGRE if t > 0 else ORO) + (255,), width=10 if t > 0 else 6)
+        gx, gy = x0 + 1010, y1 - 40
+        if t > .5:
+            d.ellipse((gx - 86, gy - 86, gx + 86, gy + 86), fill=(150, 30, 24, 255))
+        d.ellipse((gx - 72, gy - 72, gx + 72, gy + 72), fill=(40, 34, 28, int(255 * a0)), outline=HUESO + (int(255 * a0),), width=5)
+        _texto(d, (gx, gy), "TÚ", fuente("Bold Condensed", 72), BLANCO, "mm", 255 * a0, track=2)
+        _texto(d, (cx, cy - D / 2 - 34), nombre.upper(), fuente("Bold Condensed", 46), HUESO, "mm", 255 * a0, track=2)
+        _texto(d, (cx, cy + D / 2 + 52), ("HOSTIL" if t > .2 else "A TU LADO"), fuente("Bold Condensed", 44), SANGRE if t > .2 else ORO, "mm", 255 * a0, track=3)
+        if t > .25:
+            f = min(1.0, (t - .25) / .28)
+            tx, ty = x0 + 1010, y1 - 40
+            xa, xb = cx - D * .36, tx + 84
+            xp = xa + (xb - xa) * f
+            ya, yb = cy + D * .42, ty - 44
+            yv = ya + (yb - ya) * f
+            ang = math.atan2(yb - ya, xb - xa)
+            L = 170
+            p0 = (xp - L * math.cos(ang), yv - L * math.sin(ang))
+            d.line((p0, (xp, yv)), fill=(214, 196, 156, 255), width=9)
+            pu = lambda r, a: (xp + r * math.cos(ang + a), yv + r * math.sin(ang + a))  # noqa: E731
+            d.polygon([pu(34, 0), pu(20, 2.5), pu(20, -2.5)], fill=(226, 226, 230, 255))
+            for sg in (-1, 1):
+                b = (p0[0] + 26 * math.cos(ang + sg * 1.9), p0[1] + 26 * math.sin(ang + sg * 1.9))
+                d.line((p0, b), fill=(196, 60, 50, 255), width=8)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def ordenes(titulo, retrato, nombre, lista, remate=None, ancho=1660):
+    """LAS ÓRDENES QUE REBOTAN: cada orden [(texto, i, cumple)] sale de TÚ, vuela hasta el seguidor y rebota al suelo (aspa); solo la
+    que cumple entra en el medallón, que se enciende."""
+    h = 640 + (80 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        D = 300
+        cx, cy = M + ancho - 270, M + 300
+        ok = [i for _, i, c in lista if c]
+        luz = _eo((dt - mk[ok[0]] - .5) / .4) if ok and dt > mk[ok[0]] + .5 else 0
+        golpe = 0.0
+        for _, i, c in lista:
+            r = dt - mk[i] - .5
+            if 0 < r < .4:
+                golpe = 14 * math.sin(r * 32) * (1 - r / .4)
+        if luz > 0:
+            for r in range(5):
+                q = D / 2 + 10 + r * 6
+                d.ellipse((cx - q, cy - q, cx + q, cy + q), outline=(255, 96, 60, int(150 * luz * (1 - r / 5))), width=9)
+        im.alpha_composite(_cara(retrato, D, (.5, .5, 1.0)), (int(cx - D / 2 + golpe), int(cy - D / 2)))
+        d.ellipse((cx - D / 2 - 6 + golpe, cy - D / 2 - 6, cx + D / 2 + 6 + golpe, cy + D / 2 + 6), outline=ORO + (255,), width=7)
+        _texto(d, (cx, cy + D / 2 + 46), nombre.upper(), fuente("Bold Condensed", 50), HUESO, "mm", 255 * a0, track=2)
+        tx, ty = M + 130, M + 300
+        d.ellipse((tx - 74, ty - 74, tx + 74, ty + 74), fill=(40, 34, 28, int(255 * a0)), outline=HUESO + (int(255 * a0),), width=5)
+        _texto(d, (tx, ty), "TÚ", fuente("Bold Condensed", 76), BLANCO, "mm", 255 * a0, track=2)
+        f = fuente("Bold Condensed", 50)
+        malas = [q for q, l in enumerate(lista) if not l[2]]
+        for q, (txt, i, cumple) in enumerate(lista):
+            if dt < mk[i]:
+                continue
+            t = dt - mk[i]
+            w = _ancho_track(d, txt.upper(), f, 2) + 56
+            xi, xc = tx + 100 + w / 2, cx - D / 2 - w / 2 - 6
+            if t < .5:
+                u = (t / .5) ** 1.4
+                x, y = xi + (xc - xi) * u, ty - 60 * math.sin(math.pi * u)
+            elif cumple:
+                x, y = xc, ty
+            else:
+                u = min(1.0, (t - .5) / .55)
+                k = malas.index(q)
+                xf = M + 420 + k * 330
+                yf = M + 520
+                x = xc + (xf - xc) * u
+                y = ty + (yf - ty) * u * u - 120 * math.sin(math.pi * u)
+            col = (60, 128, 70) if cumple and t >= .5 else (120, 28, 24) if t >= .5 else (54, 48, 40)
+            d.rounded_rectangle((x - w / 2, y - 38, x + w / 2, y + 38), 14, fill=col + (255,), outline=HUESO + (255,), width=3)
+            _texto(d, (x, y), txt.upper(), f, BLANCO, "mm", 255, track=2)
+            if t > 1.1 and not cumple:
+                e = _eo((t - 1.1) / .2)
+                d.line((x - w / 2 + 10, y, x - w / 2 + 10 + (w - 20) * e, y), fill=(255, 210, 200, 255), width=6)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def opcion_borrada(titulo, retrato, nombre, opciones, borra, i_borra, i_busca=None, remate=None, ancho=1500):
+    """LA RESPUESTA QUE YA NO ESTÁ: el menú de conversación del seguidor con sus opciones; en i_borra la que importa (`borra`) se
+    apaga letra por letra, el menú se cierra sobre el hueco y el cursor baja y sube buscándola."""
+    fh = 92
+    h = 150 + fh * len(opciones) + 40 + (90 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        a0 = _eo(dt / .4)
+        D = 300
+        cx, cy = M + 220, M + 130 + fh * len(opciones) / 2 - 24
+        _pega(im, _cara(retrato, D, (.5, .5, 1.0)), cx - D / 2, cy - D / 2, a0)
+        d.ellipse((cx - D / 2 - 5, cy - D / 2 - 5, cx + D / 2 + 5, cy + D / 2 + 5), outline=ORO + (int(255 * a0),), width=6)
+        _texto(d, (cx, cy + D / 2 + 42), nombre.upper(), fuente("Bold Condensed", 46), HUESO, "mm", 255 * a0, track=2)
+        x0, x1 = M + 450, M + ancho - 60
+        t = dt - mk[i_borra]
+        cierra = _eo((t - 1.0) / .5) if t > 1.0 else 0
+        filas = []
+        f = fuente("SemiBold Condensed", 52)
+        for q, op in enumerate(opciones):
+            y = M + 140 + fh * (q - (cierra if q > borra else 0))
+            a = _eo((dt - .3 - .1 * q) / .3) if dt > .3 + .1 * q else 0
+            if q == borra and t > 0:
+                n = len(op)
+                x = x0 + 46
+                for k, c in enumerate(op):
+                    r = t - k * .6 / n
+                    if r < .4:
+                        _texto(d, (x, y + 40 - (26 * max(0, r) / .4)), c, f, (255, 150, 90) if r > 0 else BLANCO, "lm", 255 * (1 - max(0, r) / .4))
+                    x += d.textlength(c, font=f)
+                continue
+            filas.append(y)
+            _texto(d, (x0 + 46, y + 40), op, f, BLANCO if q == borra else HUESO, "lm", 255 * a)
+        if t <= 0 or cierra <= 0:
+            yc = M + 140 + fh * borra
+        else:
+            yc = filas[int(abs((t - 1.4) * 2.2)) % len(filas)] if t > 1.4 else filas[0]
+        u = _eo((dt - .7) / .3) if dt > .7 else 0
+        d.rounded_rectangle((x0 + 26, yc + 6, x0 + 26 + (x1 - x0 - 26) * u, yc + 74), 8, outline=ORO + (int(255 * u),), width=4)
+        d.polygon([(x0 - 10, yc + 24), (x0 + 12, yc + 40), (x0 - 10, yc + 56)], fill=ORO + (int(255 * u),))
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def salon(titulo, filas, maximo=100, i_fin=1, ancho=1780):
+    """EL TABLERO DE TOPES (para captura de pantalla): los 15 seguidores ordenados por su tope, cara chica + barra que crece hasta su nivel;
+    filas = [(ruta, nombre, tope | None, fijo)]. Dos columnas."""
+    n = len(filas)
+    por = math.ceil(n / 2)
+    fh = 96
+    h = 116 + fh * por + 20
+
+    def fn(dt, dur, marcas):
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        cw = (ancho - 90) / 2
+        for q, (ruta, nom, tope, fijo) in enumerate(filas):
+            c, f = divmod(q, por)
+            x, y = M + 40 + c * (cw + 20), M + 112 + f * fh
+            u = _eo((dt - .1 - q * .06) / .5) if dt > .1 + q * .06 else 0
+            if u <= 0:
+                continue
+            _pega(im, _cara(ruta, 80, (.5, .5, 1.0)), x, y + 4, u)
+            d.ellipse((x - 2, y + 2, x + 82, y + 86), outline=ORO + (int(255 * u),), width=3)
+            _texto(d, (x + 100, y + 26), nom.upper(), fuente("SemiBold Condensed", 38), HUESO, "lm", 255 * u, track=1)
+            xb, wb = x + 100, cw - 270
+            d.rounded_rectangle((xb, y + 52, xb + wb, y + 74), 5, fill=(38, 34, 30, 255), outline=(120, 112, 98, 255), width=2)
+            v = (maximo if tope is None else tope) / maximo
+            d.rounded_rectangle((xb + 2, y + 54, xb + max(8, wb * v * u - 2), y + 72), 4, fill=(ORO if tope is None or tope >= 60 else (206, 128, 66) if tope >= 40 else SANGRE) + (255,))
+            _texto(d, (x + cw - 20, y + 46), "SIN TOPE" if tope is None else str(int(tope * u + .5)) + (" FIJO" if fijo else ""),
+                   fuente("Bold Condensed", 60 if tope is not None and not fijo else 42), BLANCO, "rm", 255 * u, track=1)
         return _salida(im, dt)
     return fn

@@ -1,0 +1,49 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/seg_darkwater.json"
+ ],
+ "agua_z": -10330,
+ "agua_semilla": [
+  [
+   122000,
+   -38500
+  ],
+  [
+   120500,
+   -37500
+  ],
+  [
+   118500,
+   -34500
+  ],
+  [
+   122500,
+   -36500
+  ]
+ ],
+ "centro": [
+  121300,
+  -33900
+ ],
+ "uv": [
+  0.7633,
+  0.6028
+ ],
+ "k": 0.0014,
+ "D": 75,
+ "radio": 4300,
+ "caja_m": 6020,
+ "exag": 1.0,
+ "zocalo": 0.55,
+ "salida": "videos/tes_seguidores_nunca/atlas/diorama/darkwater",
+ "px": 768,
+ "semilla": 16,
+ "ruido": 0.2,
+ "paleta": {
+  "pasto": "#8a8152",
+  "tierra": "#80694a",
+  "roca": "#7b7468",
+  "nieve": "#e8ecf0",
+  "nieve_z": null
+ }
+}

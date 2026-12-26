@@ -1,0 +1,45 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/tes/seg_hillgrund.json"
+ ],
+ "agua_z": -8950,
+ "agua_semilla": [
+  [
+   86000,
+   -17000
+  ],
+  [
+   85800,
+   -14500
+  ],
+  [
+   86000,
+   -19000
+  ]
+ ],
+ "centro": [
+  82900,
+  -16700
+ ],
+ "uv": [
+  0.675,
+  0.5485
+ ],
+ "k": 0.00165,
+ "D": 75,
+ "radio": 3000,
+ "caja_m": 4200,
+ "exag": 1.0,
+ "zocalo": 0.55,
+ "salida": "videos/tes_seguidores_nunca/atlas/diorama/hillgrund",
+ "px": 768,
+ "semilla": 16,
+ "ruido": 0.2,
+ "paleta": {
+  "pasto": "#847d48",
+  "tierra": "#75624a",
+  "roca": "#74706a",
+  "nieve": "#e8ecf0",
+  "nieve_z": null
+ }
+}

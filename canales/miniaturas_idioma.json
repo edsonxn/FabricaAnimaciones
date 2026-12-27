@@ -761,11 +761,32 @@
     "canal": "full_loot_stories",
     "hechas": {
       "es": "2026-12-26",
-      "pt": "2026-12-26"
+      "pt": "2026-12-26",
+      "es-US": "2026-12-26",
+      "pt-BR": "2026-12-26"
     },
     "archivos": {
       "es": "salida/miniatura_es.jpg",
       "pt": "salida/miniatura_pt.jpg"
+    },
+    "pendientes": [],
+    "titulo": "The Spy Who EMPTIED a Guild in Albion Online",
+    "fecha": "2026-12-27T18:00:00Z"
+  },
+  "6VpzjE974oc": {
+    "video": "fls_fricks",
+    "canal": "full_loot_stories",
+    "hechas": {
+      "es": "2026-12-26",
+      "pt": "2026-12-26",
+      "es-US": "2026-12-26",
+      "pt-BR": "2026-12-26"
+    },
+    "archivos": {
+      "es": "salida/miniatura_es.jpg",
+      "pt": "salida/miniatura_pt.jpg",
+      "es-US": "salida/miniatura_es.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg"
     },
     "pendientes": []
   }

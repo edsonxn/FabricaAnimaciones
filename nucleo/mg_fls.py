@@ -152,6 +152,23 @@ def lacre(t, color=ROJO, letra=""):
 
 
 # ------------------------------------------------------------------------------------------------------------------ piezas
+def crece(marcas, n, t, base=.6, paso=1., seg=.35):
+    """Cuántos renglones hay ya a la vista (con decimales): los paneles crecen con cada dato y nunca salen vacíos (26-dic, v2)."""
+    return sum(su((t - _m(marcas, i, base + i * paso) + .12) / seg) for i in range(n))
+
+
+def tabla_alto(w, h, hmax, borde=ORO):
+    """La tabla de alto hmax recortada a h: se quita madera del centro, el marco queda entero."""
+    p, h = tabla(w, hmax, borde), int(h)
+    if h >= hmax:
+        return p
+    arr, ab = (h + 60) // 2, h + 60 - (h + 60) // 2
+    o = Image.new("RGBA", (p.width, h + 60), (0, 0, 0, 0))
+    o.paste(p.crop((0, 0, p.width, arr)), (0, 0))
+    o.paste(p.crop((0, p.height - ab, p.width, p.height)), (0, arr))
+    return o
+
+
 def letrero(linea1, linea2=None, x=.5, y=.86, px=70, color=ORO):
     def fn(t, dur, marcas=None):
         im, a = lienzo(), env(t, dur, .2, .3)
@@ -161,9 +178,9 @@ def letrero(linea1, linea2=None, x=.5, y=.86, px=70, color=ORO):
         h = int(px * (2.35 if t2 else 1.6)) + 20
         cx, cy = cl(x * W, w / 2 + 40, W - w / 2 - 40), y * H + 40 * (1 - reb(t / .35))
         pon(im, tabla(w, h), cx, cy, a)
-        pon(im, t1, cx, cy - (px * .42 if t2 else 0), a * su((t - .12) / .2))
+        pon(im, t1, cx, cy - (px * .42 if t2 else 0), a * su((t + .06) / .16))
         if t2:
-            pon(im, t2, cx, cy + px * .52, a * su((t - .25) / .2))
+            pon(im, t2, cx, cy + px * .52, a * su((t - .02) / .18))
         return bgra(im)
     return fn
 
@@ -185,45 +202,43 @@ def cifra(valor, aclara, sufijo="", x=.5, y=.5, px=170, cuenta=1.3, color=ORO, d
     return fn
 
 
-def vaciado(cofres, total, segundos, y=.5):
-    """cofres = [(nombre, antes_en_miles_de_millones, después)]; una marca por cofre y la última para el total."""
+def vaciado(cofres, total, segundos, y=.17):
+    """cofres = [(nombre, antes_en_miles_de_millones, después)]; una marca por cofre y la última para el total. Franja arriba:
+    la grabación (y su «Est. Market Value») se ve entera debajo."""
     def fn(t, dur, marcas=None):
         im, a = lienzo(), env(t, dur, .25, .3)
-        cx, cy, w, h = W / 2, y * H, 1560, 720
-        pon(im, tabla(w, h), cx, cy, a)
-        x0, y0 = cx - w / 2 + 70, cy - h / 2 + 60
-        pon(im, texto("GUILD CHESTS", 46, CREMA), x0, y0 + 10, a, izq=True)
+        kt = su((t - _m(marcas, len(cofres), dur - 1.8)) / .3)
+        w, h0 = 1800, 262
+        h, arriba = h0 + 74 * kt, y * H - h0 / 2
+        cx = W / 2
+        pon(im, tabla_alto(w, h, h0 + 74), cx, arriba + h / 2, a)
         d = ImageDraw.Draw(im)
-        salio = 0.
-        paso = max(.4, (dur - 2.2) / (len(cofres) + .5))
+        salio, x0, paso, A = 0., cx - w / 2 + 50, 300, int(255 * a)
         for i, (n, v0, v1) in enumerate(cofres):
-            t0 = _m(marcas, i, .5 + i * paso)
-            k = su((t - t0) / .85)
+            k = su((t - _m(marcas, i, .5 + i * 1.2)) / .85)
             v = v0 + (v1 - v0) * k
             salio += v0 - v
-            yy = y0 + 95 + i * 118
-            d.rectangle((x0, yy + 34, x0 + 700, yy + 76), fill=(14, 9, 6, int(255 * a)), outline=(*HIERRO, int(255 * a)), width=4)
-            an = int(692 * v / max(c[1] for c in cofres))
+            x = x0 + i * paso
+            pz = 30
+            while fu(pz).getlength(n) > 255:
+                pz -= 1
+            pon(im, texto(n, pz, CREMA), x + 132, arriba + 46, a)
+            d.rectangle((x, arriba + 78, x + 264, arriba + 142), fill=(14, 9, 6, A), outline=(*HIERRO, A), width=4)
+            an = int(256 * v / max(c[1] for c in cofres))
             if an > 3:
-                d.rectangle((x0 + 4, yy + 38, x0 + 4 + an, yy + 72), fill=(*(ORO if k < .02 else (226, 150, 62)), int(255 * a)))
-            pon(im, texto(n, 32, CREMA), x0, yy + 10, a, izq=True)
+                d.rectangle((x + 4, arriba + 82, x + 4 + an, arriba + 138), fill=(*(ORO if k < .02 else (226, 150, 62)), A))
             s = f"{v:.2f} B" if v >= .995 else (f"{v * 1000:.0f} M" if v > .0005 else "EMPTY")
-            pon(im, texto(s, 40, ROJO if s == "EMPTY" and k > .9 else ORO, col_borde=NEGRO), x0 + 720, yy + 55, a, izq=True)
-        # lado derecho: lo que cae en las pestañas numeradas
-        bx, by, bw, bh = cx + 330, cy - 160, 380, 330
-        d.rectangle((bx, by, bx + bw, by + bh), fill=(14, 9, 6, int(255 * a)), outline=(*TURQ, int(255 * a)), width=5)
+            pon(im, texto(s, 50, (255, 104, 78) if s == "EMPTY" and k > .9 else ORO), x + 132, arriba + 194, a)
         tot = sum(c[1] - c[2] for c in cofres)
-        lleno = int((bh - 12) * cl(salio / tot))
+        bx, by, bw, bh = x0 + 4 * paso + 40, arriba + 66, 460, 160
+        d.line((bx - 34, arriba + 40, bx - 34, arriba + 224), fill=(*HIERRO, A), width=4)
+        pon(im, texto("NUMBERED TABS", 32, TURQ), bx + bw / 2, arriba + 40, a)
+        d.rectangle((bx, by, bx + bw, by + bh), fill=(14, 9, 6, A), outline=(*TURQ, A), width=5)
+        lleno = int((bw - 12) * cl(salio / tot))
         if lleno > 2:
-            d.rectangle((bx + 6, by + bh - 6 - lleno, bx + bw - 6, by + bh - 6), fill=(196, 138, 52, int(255 * a)))
-            for j in range(9):
-                xx = bx + 28 + j * (bw - 56) / 8
-                yy = by + bh - 6 - lleno + 5 * math.sin(t * 5 + j)
-                d.ellipse((xx - 24, yy - 9, xx + 24, yy + 9), fill=(*ORO, int(255 * a)), outline=(118, 74, 20, int(255 * a)), width=2)
-        pon(im, texto("NUMBERED TABS", 38, TURQ), bx + bw / 2, by - 36, a)
-        pon(im, texto(f"{min(salio, tot):.2f} B", 84, CREMA), bx + bw / 2, by + bh / 2, a)
-        k = su((t - _m(marcas, len(cofres), dur - 1.8)) / .3)
-        pon(im, texto(f"{total} IN ABOUT {segundos} SECONDS", 48, ORO), cx, cy + h / 2 - 56, a * k, .8 + .2 * reb(k))
+            d.rectangle((bx + 6, by + 6, bx + 6 + lleno, by + bh - 6), fill=(176, 118, 40, A))
+        pon(im, texto(f"{min(salio, tot):.2f} B", 88, CREMA), bx + bw / 2, by + bh / 2, a)
+        pon(im, texto(f"{total} IN ABOUT {segundos} SECONDS", 48, ORO), cx, arriba + h0 + 22, a * kt, .8 + .2 * reb(kt))
         return bgra(im)
     return fn
 
@@ -233,8 +248,12 @@ def carta(ideas, titulo="THE NOTE", pie="PARAPHRASED FROM PUBLIC REPORTS", x=.70
     def fn(t, dur, marcas=None):
         im, a = lienzo(), env(t, dur, .15, .3)
         w, h = 800, 200 + 118 * len(ideas)
-        ab = max(.12, reb(t / .7)) if t < .7 else 1.
-        p = papel(w, h).copy()
+        hh = int(200 + 118 * max(.0, crece(marcas, len(ideas), t, .8, .9, .45)) * 1.)
+        entero = papel(w, h)
+        p = entero.crop((0, 0, w, hh)).copy()                      # se desenrolla: borde de arriba fijo y el de abajo baja con cada idea
+        pb = min(90, hh // 2)
+        p.paste(entero.crop((0, h - pb, w, h)), (0, hh - pb))
+        lim = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(p)
         d.text((w / 2, 74), titulo, font=fu(54), fill=(*TINTA, 255), anchor="mm")
         d.line((120, 118, w - 120, 118), fill=(*TINTA, 255), width=3)
@@ -250,15 +269,14 @@ def carta(ideas, titulo="THE NOTE", pie="PARAPHRASED FROM PUBLIC REPORTS", x=.70
             q = Image.new("RGBA", (w, 80), (0, 0, 0, 0))
             ImageDraw.Draw(q).text((w / 2, 40), s, font=fu(px), fill=(*((150, 26, 16) if fuerte else TINTA), 255), anchor="mm")
             q = q.crop((0, 0, int(w * k), 80))
-            p.alpha_composite(q, (0, 150 + i * 112))
-        d.text((w / 2, h - 42), pie, font=fu(26), fill=(*TINTA, 255), anchor="mm")
-        hh = max(8, int(h * min(1., ab)))
-        p = p.crop((0, (h - hh) // 2, w, (h + hh) // 2))
+            lim.alpha_composite(q, (0, 150 + i * 112))
+        p.alpha_composite(lim.crop((0, 0, w, hh)))
+        ImageDraw.Draw(p).text((w / 2, hh - 42), pie, font=fu(26), fill=(*TINTA, 255), anchor="mm")
         so = Image.new("RGBA", (w + 80, hh + 80), (0, 0, 0, 0))
         ImageDraw.Draw(so).rectangle((46, 52, w + 40, hh + 46), fill=(0, 0, 0, 180))
         so = so.filter(ImageFilter.GaussianBlur(16))
         so.alpha_composite(p, (40, 40))
-        pon(im, so, x * W, y * H, a, 1, 1.2 * math.sin(t * .7))
+        pon(im, so, x * W, y * H - h / 2 + hh / 2, a, 1, .8 * math.sin(t * .7))
         return bgra(im)
     return fn
 
@@ -287,7 +305,9 @@ def versiones(izq, der, pistas, y=.5):
             for q in (-150, 150):
                 d.line((cx + s * 520, py, px + q * 1.8, py + 130), fill=(*NEGRO, int(255 * a)), width=15)
                 d.line((cx + s * 520, py, px + q * 1.8, py + 130), fill=(*ORO, int(255 * a)), width=7)
-            pon(im, tabla(760, 640, c), px, py + 130 + 320, a)
+            hq = 150 + 104 * max(.0, sum(su((k - .0) / .6) for _, k, _ in col[l]))
+            hm = 170 + 104 * max(1, sum(1 for q in pistas if q[0] in (l, 2)))
+            pon(im, tabla_alto(760, min(hq + 20, hm), hm, c), px, py + 130 + min(hq + 20, hm) / 2, a)
             pon(im, texto(tit, 56, c), px, py + 130 + 72, a)
             for tx, k, j in col[l]:
                 pz = 37
@@ -302,32 +322,44 @@ def versiones(izq, der, pistas, y=.5):
     return fn
 
 
-def recompensa(base, escalones, y=.44):
-    """base = texto del préstamo; escalones = [(«x4», «8 M»)…] una marca cada uno; última marca = cae el 0 de devueltos."""
+def recompensa(base, escalones, y=.80, moneda=4.2):
+    """base = (rótulo, valor) del equipo prestado: 1 moneda; escalones = [(veces, «8 M»)…], una marca cada uno; última marca = 0 devueltos.
+    Una moneda = un equipo: las torres van a escala real y la de x100 se sale del marco."""
     def fn(t, dur, marcas=None):
         im, a = lienzo(), env(t, dur, .25, .3)
-        cx, cy = W / 2, y * H
-        pon(im, tabla(1500, 620), cx, cy, a)
-        pon(im, texto(base, 44), cx, cy - 250, a)
-        d = ImageDraw.Draw(im)
-        n = len(escalones)
-        for i, (mul, plata) in enumerate(escalones):
-            k = cl((t - _m(marcas, i, .8 + i)) / .45)
+        A, n = int(255 * a), len(escalones)
+        v = crece(marcas, n, t)
+        anchos = [430] + [330] * n
+        w = int(430 + 330 * v)
+        cx, h = W / 2, 270
+        cy = y * H
+        im_t = tabla(430 + 330 * n, h)
+        izq, der = (w + 60) // 2, w + 60 - (w + 60) // 2          # el marco se abre a lo ancho
+        t2 = Image.new("RGBA", (w + 60, im_t.height), (0, 0, 0, 0))
+        t2.paste(im_t.crop((0, 0, izq, im_t.height)), (0, 0))
+        t2.paste(im_t.crop((im_t.width - der, 0, im_t.width, im_t.height)), (izq, 0))
+        pon(im, t2, cx, cy, a)
+        d, piso, x = ImageDraw.Draw(im), cy + 34, cx - w / 2
+        for i, (veces, mul, plata) in enumerate([(1, base[0], base[1])] + [(m, f"×{m}", p) for m, p in escalones]):
+            t0 = -1 if i == 0 else _m(marcas, i - 1, .6 + i - 1)
+            k = cl((t - t0) / (.45 if veces < 50 else .9))
+            xc = x + anchos[i] / 2
+            x += anchos[i]
             if k <= 0:
                 continue
-            x = cx - 470 + i * 940 / max(1, n - 1)
-            alto = int((60 + 160 * (i / max(1, n - 1)) ** 1.3) * reb(k))
-            y0 = cy + 170
-            for q in range(0, max(1, alto), 20):
-                d.ellipse((x - 95, y0 - q - 22, x + 95, y0 - q + 22), fill=(214, 158, 62, int(255 * a)), outline=(104, 66, 20, int(255 * a)), width=3)
-            d.ellipse((x - 95, y0 - alto - 22, x + 95, y0 - alto + 22), fill=(*ORO, int(255 * a)), outline=(104, 66, 20, int(255 * a)), width=3)
-            pon(im, texto(mul, 74, ORO), x, y0 - alto - 76, a * su(k * 2))
-            pon(im, texto(plata, 40), x, y0 + 62, a * su(k * 2))
+            alto = max(6, veces * moneda * (1 - (1 - k) ** 3))
+            paso = max(moneda, 4.2)
+            m = max(1, int(round(alto / paso)))
+            for q in range(m):
+                yq, ult = piso - q * paso, q == m - 1
+                d.ellipse((xc - 74, yq - 20, xc + 74, yq + 20), fill=(*(ORO if ult else (206, 150, 58)), A), outline=(112, 70, 22, A) if (q % 3 == 0 or ult) else None, width=2)
+            pon(im, texto(mul, 40 if i == 0 else 66, CREMA if i == 0 else ORO), xc, piso - m * paso - (42 if i == 0 else 60), a * su(k * 3))
+            pon(im, texto(plata, 40), xc, cy + 88, a * su(k * 3))
         t0 = _m(marcas, n, dur - 1.5)
         if t >= t0:
             k = cl((t - t0) / .3)
-            pon(im, tabla(1000, 190, ROJO), cx, cy + 420, a * su(k * 2), 1.5 - .5 * reb(k))
-            pon(im, texto("SETS RETURNED: 0", 86, (255, 120, 92)), cx, cy + 420, a * su(k * 2), 1.5 - .5 * reb(k))
+            pon(im, tabla(1080, 200, ROJO), cx - 190, H * .40, a * su(k * 2), 1.5 - .5 * reb(k))
+            pon(im, texto("SETS RETURNED: 0", 92, (255, 128, 98)), cx - 190, H * .40, a * su(k * 2), 1.5 - .5 * reb(k))
         return bgra(im)
     return fn
 
@@ -336,8 +368,9 @@ def reglas(items, titulo, x=.27, y=.5):
     def fn(t, dur, marcas=None):
         im, a = lienzo(), env(t, dur, .25, .3)
         h = 170 + 120 * len(items)
-        pon(im, tabla(840, h), x * W, y * H, a)
         y0 = y * H - h / 2
+        hv = 138 + (h - 138) / len(items) * crece(marcas, len(items), t)
+        pon(im, tabla_alto(840, hv, h), x * W, y0 + hv / 2, a)
         pon(im, texto(titulo, 50, ORO), x * W, y0 + 72, a)
         for i, s in enumerate(items):
             k = cl((t - _m(marcas, i, .6 + i)) / .3)
@@ -368,7 +401,7 @@ if __name__ == "__main__":       # hoja de revisión: python nucleo/mg_fls.py <f
           (vaciado([("PIPE HITTERZZZ", 3.62, .33), ("ZVZ ARMOUR", 1.11, 0), ("ZVZ WEAPONS", 1.51, 0), ("REFINED MATERIALS", 3.49, .12)], "OVER 9 BILLION", 65), 5.6, 6.2, [.4, 1.4, 2.2, 3, 4.6]),
           (carta(["I enjoyed this guild", "Robbing it was always the plan", "Your alliance has enemies", "*“many rats in the alliance”", "Please remove my permissions"]), 5.5, 7, [.8, 1.7, 2.6, 3.4, 4.3]),
           (versiones("THE PATIENT SPY", "THE SORE LOSER", [(0, "Won the officer vote"), (0, "Said it was the plan"), (1, "Lost a war mammoth"), (1, "Shut out of big fights"), (1, "Quit for five days")]), 6, 7, [.5, 1.2, 2.2, 3.2, 4.2]),
-          (recompensa("BORROW A 2 MILLION SILVER SET · BRING IT BACK", [("×4", "8 M"), ("×10", "20 M"), ("×100", "200 M")]), 5.5, 7, [.6, 1.6, 2.6, 4.2]),
+          (recompensa(("ONE SET", "2 M"), [(4, "8 M"), (10, "20 M"), (100, "200 M")]), 5.5, 7, [.6, 1.6, 2.6, 4.2]),
           (reglas(["Take a set", "Use it", "Bring it back"], "THE HONOR CHEST"), 4, 5, [.6, 1.4, 2.2]), (boton(), 1.5, 4, [])]
     f = Image.open(sys.argv[1]).convert("RGBA").resize((W, H)) if sys.argv[1] != "-" else Image.new("RGBA", (W, H), (120, 110, 90, 255))
     o = Image.new("RGB", (W, H * 2))

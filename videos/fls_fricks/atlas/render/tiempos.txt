@@ -12,3 +12,17 @@ T4b 14.38 s de toma · 59 s de reloj · 4.1 s por segundo · 877 s/h
 T2b 19.97 s de toma · 85 s de reloj · 4.3 s por segundo · 846 s/h
 T6 15.98 s de toma · 56 s de reloj · 3.5 s por segundo · 1027 s/h
 T2a 16.81 s de toma · 74 s de reloj · 4.4 s por segundo · 818 s/h
+R 4.58 s de toma · 17 s de reloj · 3.7 s por segundo · 970 s/h
+T5a 7.93 s de toma · 29 s de reloj · 3.7 s por segundo · 985 s/h
+T3b 20.39 s de toma · 75 s de reloj · 3.7 s por segundo · 979 s/h
+T1 28.57 s de toma · 104 s de reloj · 3.6 s por segundo · 989 s/h
+T2b 19.97 s de toma · 75 s de reloj · 3.8 s por segundo · 959 s/h
+T3a 24.83 s de toma · 82 s de reloj · 3.3 s por segundo · 1090 s/h
+T5b 15.61 s de toma · 51 s de reloj · 3.3 s por segundo · 1102 s/h
+T6 15.98 s de toma · 52 s de reloj · 3.3 s por segundo · 1106 s/h
+T2a 16.81 s de toma · 60 s de reloj · 3.6 s por segundo · 1009 s/h
+T4a 14.61 s de toma · 49 s de reloj · 3.4 s por segundo · 1074 s/h
+T4b 14.38 s de toma · 52 s de reloj · 3.6 s por segundo · 995 s/h
+T2a 16.81 s de toma · 58 s de reloj · 3.5 s por segundo · 1043 s/h
+T2a 16.81 s de toma · 70 s de reloj · 4.2 s por segundo · 864 s/h
+T2b 19.97 s de toma · 73 s de reloj · 3.7 s por segundo · 985 s/h

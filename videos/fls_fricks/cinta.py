@@ -96,17 +96,30 @@ def haz(k):
             cj.append(etiquetas(f)); fr.append(cv2.imencode(".jpg", f, [1, 96])[1])
         lee.wait()
         assert len(fr) >= i1 - i0 - 2, (k, a, len(fr))
+        # la grabación es de noche: los tramos oscuros se aclaran con una gamma fija por tramo (v2, 26-dic)
+        med = np.mean([cv2.cvtColor(cv2.imdecode(fr[j], cv2.IMREAD_REDUCED_COLOR_8), cv2.COLOR_BGR2GRAY).mean() for j in range(6, len(fr), 15)])
+        g = min(1.6, max(1.0, np.log(med / 255) / np.log(84 / 255)))
+        lut = (np.power(np.arange(256) / 255., 1 / g) * 255).astype(np.uint8)
         for q in range(n):
             u = q / max(1, n - 1)
             j = min(len(fr) - 1, 6 + int(round((b - a) * FPS * u)))
             f = cv2.imdecode(fr[j], 1)
             for c in {c for g in cj[max(0, j - 6):j + 7] for c in g}:
                 tapa(f, c)
-            for c in FIJAS[chat if chat == "guardias" else ("bajo" if beis(f, 40, 440) else "alto")] + [(1530, 0, 1810, 56)]:
+            for c in FIJAS[chat if chat == "guardias" else ("bajo" if beis(f, 40, 440) else "alto")]:
                 tapa(f, c)
             if menu(f):
                 for c in ((74, 302, 232, 336), (74, 518, 232, 608)):
                     tapa(f, c)
+            # «<jugador>'s» encima de Inventory y de Army Crate: se borra entero con el fondo del panel (la mancha dejaba asomar medio nombre)
+            z = np.zeros((90, W), np.uint8)
+            if f[62:80, 1810:1870].reshape(-1, 3).mean(0)[2] > 150:
+                z[37:59, 1626:1796] = 255
+            if a > 200 and f[600:680, 60:420].reshape(-1, 3).mean(0)[2] > 150:
+                z[37:59, 112:335] = 255
+            if z.any():
+                f[:90] = cv2.inpaint(f[:90], z, 5, cv2.INPAINT_TELEA)
+            f = cv2.LUT(f, lut)          # después de tapar: beis() y menu() miran los colores originales
             s = min(1.0, u * 1.5); s = s * s * (3 - 2 * s)
             x, y, w = (e0[m] + (e1[m] - e0[m]) * s for m in range(3))
             z = W / w

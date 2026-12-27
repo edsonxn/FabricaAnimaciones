@@ -18,11 +18,7 @@ def fijos(T):                                              # [(texto, desde, has
     m = M[T]; d = L[T][1] - L[T][0]; D = "DRAMATIZED"
     if T == "T3b": return [(D, .3, m["sosp"] - .1), ("SUSPECTED, NEVER PROVEN", m["sosp"], d)]
     return [(D, .3, d)] if T in ("T1", "T3a", "T4a", "T5a", "T5b", "T6") else []
-def mapa(T):                                               # {ancla: (desde, hasta)} nombres reales; se van antes de que la cámara baje al suelo
-    m = M[T]
-    if T == "T2a": return {k: (.35 + i * .12, max(m["mata"] - 2.9, 2.6)) for i, k in enumerate(("z_2344", "z_0347", "z_3340", "z_1358", "z_4318"))}
-    if T == "T2b": return {k: (m["bases"] - .1 + i * .18, m["hideouts"] - .3) for i, k in enumerate(("z_0347", "z_3340", "z_1358", "z_4356"))}
-    return {}
+def mapa(T): return {}                                    # v2 (26-dic): los nombres del mapa los pinta «vestir» (alb_nombres), siempre nítidos
 def pinta(fr, T, t, an):
     ocup = []
     for k, (a, b) in mapa(T).items():

@@ -11,7 +11,9 @@
   "«who gets to open it» → el maestro recorre cuatro manos y le da la llave a una → elección"
  ],
  "modulos": [
-  "/nucleo/atlas3d/albion/fls_t2.js"
+  "/nucleo/atlas3d/albion/fls_t2.js",
+  "/nucleo/atlas3d/albion/vestir.js",
+  "/nucleo/atlas3d/albion/fls_v2.js"
  ],
  "calidad": "aaa",
  "fondo": "#0b0d14",
@@ -94,6 +96,86 @@
       0.003
      ]
     ]
+   }
+  },
+  {
+   "tipo": "alb_viste",
+   "toma": "T2b"
+  },
+  {
+   "tipo": "alb_nombres",
+   "centro": [
+    103.0,
+    61.0
+   ],
+   "S": 2,
+   "desde": 0.2,
+   "hasta": 7.9,
+   "region": [],
+   "zonas": [
+    [
+     "2344",
+     "b",
+     1,
+     0.2,
+     4.6
+    ],
+    [
+     "0347",
+     "d"
+    ],
+    [
+     "3340",
+     "i"
+    ],
+    [
+     "1358",
+     "d",
+     0,
+     0.2,
+     6.3
+    ],
+    [
+     "4356",
+     "i"
+    ],
+    [
+     "4300",
+     "d",
+     2,
+     0.4,
+     4.4
+    ],
+    [
+     "1012",
+     "i",
+     2,
+     0.4,
+     3.2
+    ],
+    [
+     "0008",
+     "d",
+     2,
+     0.4,
+     3.6
+    ]
+   ]
+  },
+  {
+   "tipo": "fls_v2",
+   "toma": "T2b",
+   "m": {
+    "queen": 1.93,
+    "bases": 4.85,
+    "medio": 6.01,
+    "hideouts": 8.15,
+    "banco": 8.83,
+    "muros": 10.973,
+    "enem": 11.813,
+    "blando": 12.813,
+    "alguien": 16.053,
+    "abre": 18.053
    }
   }
  ],
@@ -1444,5 +1526,32 @@
   52,
   34
  ],
- "luz": 1.15
+ "luz": 1.15,
+ "elenco": {
+  "guardiaA": "pj3/guardiaA",
+  "guardiaB": "pj3/guardiaB",
+  "guardiaC": "pj3/guardiaC",
+  "ladron": "pj3/ladron",
+  "ladronH": "pj3/ladronH",
+  "ladronN": "pj3/ladronN",
+  "ladronM": "pj3/ladronM",
+  "maestro": "pj3/maestro",
+  "ofA": "pj3/ofA",
+  "ofB": "pj3/ofB",
+  "ofC": "pj3/ofC",
+  "ofD": "pj3/ofD",
+  "ofE": "pj3/ofE",
+  "veA": "pj3/veA",
+  "veB": "pj3/veB",
+  "veC": "pj3/veC",
+  "veD": "pj3/veD",
+  "novA": "pj3/novA",
+  "novB": "pj3/novB",
+  "novC": "pj3/novC",
+  "novD": "pj3/novD",
+  "novF": "pj3/novF",
+  "bandidoA": "pj3/bandidoA",
+  "bandidoB": "pj3/bandidoB"
+ },
+ "reposo": 1
 }

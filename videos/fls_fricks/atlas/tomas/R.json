@@ -8,7 +8,9 @@
   "«the deadliest weapon is trust» → doce armas forman un sol; en «trust» caen y queda la llave → el objeto pequeño gana"
  ],
  "modulos": [
-  "/nucleo/atlas3d/albion/fls_t5.js"
+  "/nucleo/atlas3d/albion/fls_t5.js",
+  "/nucleo/atlas3d/albion/vestir.js",
+  "/nucleo/atlas3d/albion/fls_v2.js"
  ],
  "calidad": "aaa",
  "fondo": "#08090f",
@@ -63,6 +65,18 @@
       0.004
      ]
     ]
+   }
+  },
+  {
+   "tipo": "alb_viste",
+   "toma": "R"
+  },
+  {
+   "tipo": "fls_v2",
+   "toma": "R",
+   "m": {
+    "mortal": 1.49,
+    "confianza": 2.99
    }
   }
  ],
@@ -393,5 +407,7 @@
   40,
   40
  ],
- "luz": 0.35
+ "luz": 0.35,
+ "elenco": {},
+ "reposo": 1
 }

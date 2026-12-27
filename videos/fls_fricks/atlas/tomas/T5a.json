@@ -9,7 +9,9 @@
   "«painfully expensive» → el mamut se deshace en plata que se lleva el viento → sustracción"
  ],
  "modulos": [
-  "/nucleo/atlas3d/albion/fls_t5.js"
+  "/nucleo/atlas3d/albion/fls_t5.js",
+  "/nucleo/atlas3d/albion/vestir.js",
+  "/nucleo/atlas3d/albion/fls_v2.js"
  ],
  "calidad": "aaa",
  "fondo": "#0b0d14",
@@ -65,6 +67,19 @@
       0.006
      ]
     ]
+   }
+  },
+  {
+   "tipo": "alb_viste",
+   "toma": "T5a"
+  },
+  {
+   "tipo": "fls_v2",
+   "toma": "T5a",
+   "m": {
+    "cae": 2.14,
+    "guerra": 4.0,
+    "caro": 5.72
    }
   }
  ],
@@ -615,5 +630,32 @@
   24,
   22
  ],
- "luz": 1.1
+ "luz": 1.1,
+ "elenco": {
+  "guardiaA": "pj3/guardiaA",
+  "guardiaB": "pj3/guardiaB",
+  "guardiaC": "pj3/guardiaC",
+  "ladron": "pj3/ladron",
+  "ladronH": "pj3/ladronH",
+  "ladronN": "pj3/ladronN",
+  "ladronM": "pj3/ladronM",
+  "maestro": "pj3/maestro",
+  "ofA": "pj3/ofA",
+  "ofB": "pj3/ofB",
+  "ofC": "pj3/ofC",
+  "ofD": "pj3/ofD",
+  "ofE": "pj3/ofE",
+  "veA": "pj3/veA",
+  "veB": "pj3/veB",
+  "veC": "pj3/veC",
+  "veD": "pj3/veD",
+  "novA": "pj3/novA",
+  "novB": "pj3/novB",
+  "novC": "pj3/novC",
+  "novD": "pj3/novD",
+  "novF": "pj3/novF",
+  "bandidoA": "pj3/bandidoA",
+  "bandidoB": "pj3/bandidoB"
+ },
+ "reposo": 1
 }

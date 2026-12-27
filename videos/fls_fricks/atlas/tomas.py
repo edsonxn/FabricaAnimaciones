@@ -1,7 +1,8 @@
 # TOMAS ATLAS 3D de fls_fricks (Gavilán, 25-dic-2026): python tomas.py -> tomas/T*.json + tomas/_lista.json + tomas/_marcas.json
 # Los tiempos salen de las PALABRAS de timeline.json; mientras no exista, se estiman con la duración real de cada wav de voz/cands.
 import json, os, re, sys, wave
-A = os.path.dirname(os.path.abspath(__file__)); V = os.path.dirname(A); sys.path.insert(0, V)
+A = os.path.dirname(os.path.abspath(__file__)); V = os.path.dirname(A); sys.path.insert(0, V); sys.path.insert(0, f"{V}/../../nucleo/atlas3d/albion")
+import vestir                                              # v2 (26-dic): kit «vestir» del Ajolote encima de cada toma; mis arreglos van después, en fls_v2.js
 norm = lambda s: re.sub(r"[^a-z0-9 ]", "", s.lower().replace("’", "'").replace("'", ""))
 PAL = {}                                                   # escena -> [(palabra, ini, fin)]
 if os.path.exists(f"{V}/timeline.json"):
@@ -131,6 +132,18 @@ toma("R", r0, en("lesson", "is trust", True) + 1.15, "fls_t5", dict(mortal=en("l
      lambda m, d: tray([(0, 0, 3.4, -.6, 11.2, 3, -9, 40), (m["confianza"], 0, 3.4, -.6, 9.9, 3, -2, 40), (d, 0, 3.45, -.6, 4.9, 3, 3, 40)], .15),
      ["«the deadliest weapon is trust» → doce armas forman un sol; en «trust» caen y queda la llave → el objeto pequeño gana"],
      capas=[CIELO("#0b0d16", "#191a24", [[0, .004]])], sol=[14, 40, 40], luz=.35, fondo="#08090f", amb=dict(sol=.7, relleno=.45, sat=1.05))
+# ajustes propios sobre la receta del Ajolote (sin tocar su archivo): nombres que ya no caben se van antes de cortarse; CLAP entera; el tablero de T5b con aire
+def nombre(toma, zona, **k): z = next(q for q in vestir.MAPA[toma]["zonas"] if q[0] == zona); base = vestir.MAPA[toma]; z[:] = [z[0], k.get("lado", z[1]), z[2] if len(z) > 2 else 0, z[3] if len(z) > 3 else k.get("a", base["desde"]), k["b"]]
+ZN = {v["n"].upper(): k for k, v in json.load(open(f"{A}/../../_atlas_albion/modelos/glb/zonas_mundo.json", encoding="utf8")).items()}
+nombre("T2a", ZN["THUNDERROCK ASCENT"], b=2.65); [nombre("T2a", ZN[q], b=b) for q, b in (("ARTHUR'S REST", 2.2), ("MERLYN'S REST", 2.2), ("MORGANA'S REST", 2.35), ("DEATHWISP BOG", 3.0), ("DARKBOUGH SNAG", 3.0), ("ICEBURN FIRTH", 3.1))]; nombre("T2b", ZN["DARKBOUGH SNAG"], b=6.3); nombre("T2b", ZN["SUNFANG WASTELAND"], b=4.6)
+vestir.MAPA["T2a"]["zonas"] = [q for q in vestir.MAPA["T2a"]["zonas"] if q[0] != ZN["MERLYN'S REST"]]   # se encimaba con SUNFANG WASTELAND al arrancar
+vestir.MAPA["T2b"]["region"] = []   # THE OUTLANDS quedaba debajo del letrero JANUARY 2020; ya se leyó en T2a
+vestir.CAM["T3a"][-1] = (15.6, 99, 1.3, dict(dist=.96, incl=-1, giro=-1)); vestir.CAM["T5b"] = [(1.0, 6.0, .8, dict(dist=.90, incl=-2)), (2.7, 3.7, .5, dict(x=1.2))]
+_c = vestir.CAM["T4a"][0]; vestir.CAM["T4a"][0] = (*_c[:3], dict(dist=.80, incl=-3, y=-.3))   # los pies del que jala, dentro de cuadro
+V2 = {"T4a": dict(suelta=MARCAS["T4a"]["oficial"] + 2.1)}
+for n in LISTA:                                            # vestir + arreglos: lo último que se hace con cada JSON
+    f = f"{A}/tomas/{n}.json"; E = vestir.viste(json.load(open(f, encoding="utf8")), n); E["elenco"].pop("novE", None); E["modulos"].append("/nucleo/atlas3d/albion/fls_v2.js"); E["capas"].append(dict(tipo="fls_v2", toma=n, m=MARCAS[n], **V2.get(n, {})))
+    json.dump(E, open(f, "w", encoding="utf8"), ensure_ascii=False, indent=1)
 if __name__ == "__main__":
     json.dump(LISTA, open(f"{A}/tomas/_lista.json", "w"), indent=1); json.dump(MARCAS, open(f"{A}/tomas/_marcas.json", "w"), indent=1)
     s = sum(b - a for a, b in LISTA.values()); print("FIRME" if FIRME else "ESTIMADO", f"total {TOTAL:.1f} · Atlas {s:.1f} s = {s / TOTAL * 100:.0f} %"); [print(k, v, MARCAS[k]) for k, v in LISTA.items()]

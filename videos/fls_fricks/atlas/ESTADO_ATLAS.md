@@ -56,3 +56,17 @@
 - **RENDER LISTO y visto: T6.** Solo queda la repetición de T2a (bk4ul9yde).
 - **RENDER LISTO y visto: T2a definitiva (17:37).**
 - **✔ ENTREGA COMPLETA (26-dic): 11 de 11 tomas** en `atlas/render/` con su `_sfx.json`, 1080p a 30 fps, sin negros ni congelados. 183.7 s de tramo; cada mp4 empieza en 1/30 y trae 1 cuadro menos: congelar el último. Sin commit (lo hace Tlacuache).
+
+## v2 (26-dic, kit «vestir» del Ajolote) · ◐ en curso
+- v1 guardada en `atlas/render/_v1/` y `atlas/tomas/_v1/`. Tiempos iguales.
+- `tomas.py`: `vestir.viste` en las 11 + capa final `fls_v2` (`nucleo/atlas3d/albion/fls_v2.js`, mis arreglos; no se tocó nada del Ajolote). `rotulos.py`: fuera los `z_*` de T2a/T2b.
+- Arreglado: T4b armadura en maniquí del juego, y lo que llega se queda puesto · T1 la nota sale por la izquierda · T3b 33 monedas grandes contables en vez del chorro · T4a jala la carreta de las varas · T5b letrero DAYS.
+- Pies (todas): `ensayo.mjs` con `PIES=1` mide patinazos. En `juego.js`: paso acumulado, piernas y cadera caminan aunque el torso gesticule, pasos hacia atrás, velocidad pareja en curvas. T3a: el cruce ya no recorre 28 m en un segundo (los mismos actores ya esperan en el corro).
+- Hojas comparadas v1|v2: `atlas/cuadros/<T>_vsN.jpg` (las viejas en `cuadros/_v1/`).
+- **revisión pre-render ✔ T1, T2b, T3a, T3b, T5a, T5b, T6, R** (revisor aparte Opus, 26-dic ~21:55, hojas v1|v2). ✗ T2a (cuña celeste en el cielo), T4a (cuerda atravesada), T4b (cuatro brazos): corregidas en `fls_v2.js` + gustos finos; 22:15 en 2.ª revisión. En fila de render: T3b, T5a, R (sin cambios desde su ✔).
+- Decisión: T4b sin DRAMATIZED, igual que en la v1 (es ilustración de una cifra, no una escena contada).
+- **revisión pre-render ✔ T2a, T4a, T4b** (revisor aparte Opus, 26-dic 22:29, 2.ª y 3.ª mirada, hojas de cuadros/). En fila de render.
+- **RENDER v2 LISTO y visto: R, T5a, T3b, T1, T2b, T3a, T5b, T6** (mismos cuadros que la v1, sin negros ni congelados; `mira.sh`).
+- **✔ ENTREGA v2 COMPLETA (26-dic, 22:35): 11 de 11** en `render/` con los mismos nombres, duraciones y número de cuadros que la v1 (en `render/_v1/`), rótulos quemados y `_sfx.json` al día (cambian T3a, T3b y T4b). Sin negros ni congelados. T2a se repitió para que los nombres del mapa se apaguen antes de cortarse. `chequeo.py` 0 ERROR, `repetidos.py` 0 reciclajes. Sonido no escuchado en mezcla.
+- Flojo, anotado y no corregido: T3a 18.5-19.8 y final (CLAP cortado en la orilla; ya se leyó entero en 9.8) · T4a 9.0 (pies del guardia fuera) y 12.8 (barril encajado en un saco) · T4b 2.9-3.05 (brazos dobles bajo el destello, dos cuadros), 3.9 (escudo plano atraviesa el brazo) y punta de la espada fuera de cuadro · T2b 11.1 (charco claro a la derecha) · T2a 4.9-5.2 (rocas moradas en corro).
+- Nunca sacar un tramo suelto de T4b que empiece a media toma: la caja se centra bajo las botas al inicio.

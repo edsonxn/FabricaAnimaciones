@@ -400,6 +400,9 @@ def _tipos_modulos(urls):
         m = re.search(r"export\s+function\s+registrar[\s\S]*?return\s*(\{\s*(?:\w+\s*:\s*\w+\s*,?\s*)+\})", open(f, encoding="utf-8").read())
         if m:
             tipos |= set(re.findall(r"(\w+)\s*:", m.group(1)))
+        else:                                         # funciones escritas ahí mismo: el último «return {» de registrar, claves «tipo: async c => …»
+            j = open(f, encoding="utf-8").read().rpartition("\n  return {")[2] if "export function registrar" in open(f, encoding="utf-8").read() else ""
+            tipos |= set(re.findall(r"(\w+)\s*:\s*async\s+c\s*=>", j))
     return tipos
 
 

@@ -100,3 +100,27 @@ vaciado de cofres (valores medidos) · nota que se desenrolla · balanza de dos 
 ## Fila (26-dic)
 - novela_ermitano pasa antes (aviso de la sesión «Novela wow», por orden de Edson). Nuestros trabajos se quedan formados; NO formar renders largos hasta que termine (calculan 26-dic tarde/noche). Gavilán avisado.
 - Pendiente en la fila: `_sel2.log` (seleccionar + tiempo + idioma + beats). Al salir: `fx --seco`, `busquedas.json`, `bajar`, avisar a Gavilán que ya hay `timeline.json`.
+
+## Idiomas y voz en español (26-dic, noche)
+- ✔ YouTube dobló solo a de-DE, es-US, fr-FR, hi, id, it y pt-BR. El doblaje vive en «Español (Estados Unidos)» y «Portugués (Brasil)», NO en «Español»/«Portugués»: ahí también van título, descripción y miniatura (puestos y comprobados tras recargar; el título automático decía «VACÍO un gremio»). de/fr/hi/id/it salen con la miniatura inglesa.
+- ◐ Pista propia en español (pedido de Edson: «la voz de español hazla con elevenlbs y subela como pista»): `doblaje_es/` (receta de nfl_philly_special), voz Damián, 68/68 frases caben, 1 283 créditos (cuenta 3). Mezcla y Whisper en turno: `doblaje_es/mezcla.log` → `salida/fricks_audio_es.m4a`. Falta: Studio > Idiomas > Español > Audio > Añadir > Publicar; con la nuestra «Publicada», «Dejar de publicar» el automático de es-US (reversible; no eliminar).
+
+## En curso · v2 (26-dic 21:15, pedido de Edson)
+- ✔ D0W9LJIf3PI privado y SIN fecha (API tarda ~20 s en reflejarlo). No borrarlo sin su sí.
+- ◐ Ajolote (`ajolote-albion`): 2 rondas al kit de Albion → `videos/_kit_atlas3d/ajolote/2026-12-26_albion/COMO_USARLO.md`. Edson aún no dice qué errores vio: si los dice, pasárselos.
+- ☐ Míos (edición): letrero «THE DEAL» y panel de préstamo aparecen vacíos (5:42, 5:54); paneles que tapan el clip; clips oscuros 7:18-7:36 y 8:00.
+- ☐ Después: rehacer tomas con el kit nuevo → fx, mezcla, MASTER, verificar → voz ES (`doblaje_es/`; repetir `mezclar.py` si cambia `fx.wav`) → subir con enlace nuevo, miniaturas también en es-US y pt-BR, pista ES, A/B nueva.
+- ✔ Voz ES: mezcla −14,4 LUFS, 502,86 s, idioma OK 68/68; regrabadas note_0, world_5 y test_7 por dudosas (viejas en `doblaje_es/voz/_v1/`). La mezcla `salida/fricks_audio_es.m4a` es de la v1: repetir `doblaje_es/_todo.sh` en turno con el `fx.wav` de la v2.
+- ◐ 26-dic 22:00 · **Kit nuevo listo** (`videos/_kit_atlas3d/ajolote/2026-12-26_albion/COMO_USARLO.md`); Gavilán (sesión local_42b3cf85) rehace las 11 tomas con `vestir.viste`, mismas duraciones; la v1 queda en `atlas/render/_v1/`.
+- ✔ **Paneles (`nucleo/mg_fls.py`):** ya no salen vacíos, crecen con cada dato (nota, balanza, trato); `vaciado` = franja arriba que deja ver la grabación; `recompensa` = franja abajo con torres a escala (1 moneda = 1 equipo) y «SETS RETURNED: 0» 1,6 s más.
+- ✔ **Clips oscuros:** 014, 025-027, 031, 035, 036, 040, 050-059 y 061 más claros (`monta.py` LUZ, `cinta.py` gamma por tramo DESPUÉS de tapar nombres; comparado contra `medios/_v1/`: nada destapado).
+- Sigue: ver esos clips → esperar las 11 tomas → `_master.sh` → `doblaje_es/_todo.sh` → subir con enlace nuevo (D0W9LJIf3PI se queda privado, sin borrar).
+- ✔ 22:06 · **Nombre del jugador** que asomaba sobre «Inventory» y «Army Crate» en la grabación (venía así en la v1, nunca pública): borrado con inpaint en `cinta.py`, mirado cada 0,5 s. `scene-047` recortada sin su fundido a negro.
+- ✔ 22:44 · 11 tomas v2 de Gavilán (miradas en hojas, revisor aparte ✔) + MASTER v2; 22:51 · remate de T2a/T2b (nombres encimados) con `_remate.sh`; `verificar` y candados OK; doblaje remezclado con el `fx.wav` nuevo (−14,4 LUFS, 502,86 s, 68/68).
+- ✔ 23:00 · **SUBIDO CON ENLACE NUEVO: `6VpzjE974oc`**, privado, programado mar 29-dic 12:00 CDMX. Studio: 4 miniaturas de idioma, subtítulos EN «Se han publicado», A/B guardada (arranca al salir), pista ES publicada y PROCESANDO.
+- ☐ Pista ES: comprobar que pase de «Procesando…» a publicada. Cuando salga el doblaje automático en es-US: Audio > ⋮ > «Dejar de publicar» (reversible; no «Eliminar»).
+- ☐ Pantalla final: cuando el canal tenga un 2.º video público. ☐ No correr `yt aplicar` ni cambiar la miniatura mientras corra la A/B.
+
+### Decisiones sin el usuario
+- Fecha mar 29-dic 12:00 (no dom 3-ene): el hueco del 27 quedó libre y le deja 2 días para verlo; Edson no dijo qué errores vio.
+- Flojos aceptados en las tomas: CLAP cortado al borde en T3a, charco claro en T2b s11, brazos dobles un par de cuadros en T4b.

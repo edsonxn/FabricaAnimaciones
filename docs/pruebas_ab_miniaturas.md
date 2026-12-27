@@ -37,7 +37,7 @@ vemos que miniaturas que tipo funcionan mas».
 | Expediente 141 | cod_easter_eggs | jsT6GQMPlB0 | N «24 DÍAS» · A mono «NADIE TE LO DIJO» · A Panzer «NI LO INTENTES» | 24-dic | |
 | Expediente 141 | cod_perturbadores | rx8hj-RmKG8 | N «ERA HUMANA» · A Brutus y Alcatraz «TE ESTÁ VIENDO» · A perro infernal «ERAN CACHORROS» | 27-dic, armada el 26 | |
 | Nadie Lee la Misión | novela_ermitano | qV8GXUm60ac | N personaje «TE LO ESCRIBÍ» · N ventana de misión · A mapa, cabaña y ermitaño «ACEPTASTE SIN LEER» | 27-dic 12:00, guardada en Studio | |
-| Full Loot Stories | fls_fricks | D0W9LJIf3PI | N ladrón y cofre vacío «1 BILLION GONE» · A mapa acostado y ladrón gigante «THE SPY TOOK IT ALL» | 27-dic 12:00, armada el 26 | |
+| Full Loot Stories | fls_fricks | 6VpzjE974oc | N ladrón y cofre vacío «1 BILLION GONE» · A mapa acostado y ladrón gigante «THE SPY TOOK IT ALL» | 29-dic 12:00, rearmada en el ID nuevo el 26 (la v1 D0W9LJIf3PI se anuló) | |
 | Mapped in Blocks | mc_herobrine | ver canales/mapped_in_blocks.json | N · A «STILL HERE?» · A «DON'T LIGHT IT» | 24-dic | |
 | Mapped in Blocks | mc_farlands | v6Upu2sHauc | N · A «14 YEARS WALKING» · A «THE MAP ENDS HERE» | 24-dic | |
 | Mapped in Blocks | mc_pack_seed | iIP1NYv44HU | N · A «EXCEPT THE PIG» · A «WHICH ONE?» | 25-dic | |

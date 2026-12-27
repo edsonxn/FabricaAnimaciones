@@ -50,8 +50,8 @@ FX = [
     # -------------------------------------------------------------- experimento
     mg(M.reglas(["Take a set", "Use it", "Bring it back"], "THE DEAL"), "The deal was simple", ("Bring it back|fin", .6),
        ["Take a set", "Use it", "Bring it back"], "el trato"),
-    mg(M.recompensa("BORROW A 2 MILLION SILVER SET · BRING IT BACK", [("×4", "8 M"), ("×10", "20 M"), ("×100", "200 M")]),
-       "He promised a reward", ("back was zero|fin", 1.0), ["Four times what", "Then ten times", "Then a hundred", "was zero"], "recompensa"),
+    mg(M.recompensa(("ONE SET", "2 M"), [(4, "8 M"), (10, "20 M"), (100, "200 M")]),
+       "He promised a reward", ("back was zero|fin", 2.6), ["Four times what", "Then ten times", "Then a hundred", "was zero"], "recompensa"),
     mg(M.letrero("“BECAUSE I CAN”", px=110, y=.80), ("Because I can", -.05), ("Because I can|fin", 1.1), [], "because i can"),
     # -------------------------------------------------------------- la grabación
     dict(tipo="video", ruta=os.path.join(_AQUI, "medios", "cinta_049.mp4"), de=386.0, a=390.08, desde=0.0, entra=.25, sale=0.0, nombre="cinta 049"),

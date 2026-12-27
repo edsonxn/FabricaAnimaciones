@@ -118,7 +118,7 @@ vaciado de cofres (valores medidos) · nota que se desenrolla · balanza de dos 
 - ✔ 22:06 · **Nombre del jugador** que asomaba sobre «Inventory» y «Army Crate» en la grabación (venía así en la v1, nunca pública): borrado con inpaint en `cinta.py`, mirado cada 0,5 s. `scene-047` recortada sin su fundido a negro.
 - ✔ 22:44 · 11 tomas v2 de Gavilán (miradas en hojas, revisor aparte ✔) + MASTER v2; 22:51 · remate de T2a/T2b (nombres encimados) con `_remate.sh`; `verificar` y candados OK; doblaje remezclado con el `fx.wav` nuevo (−14,4 LUFS, 502,86 s, 68/68).
 - ✔ 23:00 · **SUBIDO CON ENLACE NUEVO: `6VpzjE974oc`**, privado, programado mar 29-dic 12:00 CDMX. Studio: 4 miniaturas de idioma, subtítulos EN «Se han publicado», A/B guardada (arranca al salir), pista ES publicada y PROCESANDO.
-- ✔ Pista ES «Publicada» (comprobado 26-dic 23:35). ☐ El doblaje automático de es-US sigue «Procesando…»: cuando salga el doblaje automático en es-US: Audio > ⋮ > «Dejar de publicar» (reversible; no «Eliminar»).
+- ✔ Pista ES «Publicada» (comprobado 26-dic 23:35). ✔ 27-dic: doblaje automático de es-US retirado («Dejar de publicar» + «Actualizar»); tras recargar, es-US = «Borrador» y «Español» (nuestra voz) = «Publicada».
 - ☐ Pantalla final: cuando el canal tenga un 2.º video público. ☐ No correr `yt aplicar` ni cambiar la miniatura mientras corra la A/B.
 
 ### Decisiones sin el usuario

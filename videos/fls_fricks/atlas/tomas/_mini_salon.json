@@ -1,0 +1,107 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0.03333,
+ "a": 28.571,
+ "estrella": [
+  "«billion silver» → la bóveda se vacía sola entre guardias quietos → sustracción",
+  "«voted them in» → el pasillo aplaude a quien se lo lleva todo → ironía visual",
+  "«left a note» → la nota vuela al atril → objeto protagonista",
+  "«tested everyone else» → un cofre abierto y un corro alrededor → tentación"
+ ],
+ "modulos": [
+  "/nucleo/atlas3d/albion/fls_t1.js"
+ ],
+ "calidad": "aaa",
+ "fondo": "#0b0d14",
+ "desenfoque": 2,
+ "focoRango": 0.16,
+ "bloom": 0.24,
+ "bloomRadio": 15,
+ "bloomUmbral": 0.78,
+ "ambientacion": {
+  "ao": 0.42,
+  "aoRadio": 1.1,
+  "bruma": 0.0,
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.96,
+  "contraste": 1.04,
+  "vineta": 0.32,
+  "sol": 1.15,
+  "relleno": 0.62,
+  "solTinte": 0.05,
+  "tonemap": true
+ },
+ "capas": [
+  {
+   "tipo": "fls_t1",
+   "m": {
+    "plata": 3.23,
+    "espada": 5.57,
+    "rompe": 7.869,
+    "giro": 9.039,
+    "voto": 9.369,
+    "nota": 13.732,
+    "quita": 16.362,
+    "vacio": 18.743,
+    "probo": 23.223,
+    "todos": 25.143
+   },
+   "estrella": true,
+   "mini": true
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.32008995502248877,
+   "y": 2.3,
+   "dist": 11.6,
+   "incl": 11,
+   "giro": 0,
+   "fov": 60
+  },
+  {
+   "t": 0.05,
+   "u": 0.5,
+   "v": 0.32008995502248877,
+   "y": 2.3,
+   "dist": 11.6,
+   "incl": 11,
+   "giro": 0,
+   "fov": 60
+  },
+  {
+   "t": 0.06,
+   "u": 0.503,
+   "v": 0.32008995502248877,
+   "y": 2.0,
+   "dist": 9.4,
+   "incl": 8,
+   "giro": 12,
+   "fov": 60
+  },
+  {
+   "t": 28,
+   "u": 0.503,
+   "v": 0.32008995502248877,
+   "y": 2.0,
+   "dist": 9.4,
+   "incl": 8,
+   "giro": 12,
+   "fov": 60
+  }
+ ],
+ "sol": [
+  -22,
+  46,
+  26
+ ],
+ "luz": 0.85
+}

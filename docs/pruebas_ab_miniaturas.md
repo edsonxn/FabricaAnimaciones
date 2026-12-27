@@ -1,0 +1,44 @@
+# Pruebas A/B de miniaturas con el Atlas 3D a la vista (RGC §R86)
+
+**Edson, 26-dic-2026:** «para los videos que se publiquen hagamos prueba ab donde incluyamos al menos en 1 un miniatura de esas nuevas
+que hemos hecho donde sale el atlas 3d» · «aplica para todos los canales esa prueba o sea canals que usen atlas 3d» · «despues de 1 semana
+vemos que miniaturas que tipo funcionan mas».
+
+**PRIMERA LECTURA: sáb 2-ene-2027**, en «buenos días». Después, una por semana mientras haya pruebas abiertas.
+
+## Cómo se arma
+1. **Compiten 2 o 3 (el tope de Studio):** la NORMAL del canal (`salida/miniatura.jpg`) + 1 o 2 ATLAS. La normal entra siempre: si todas son
+   Atlas, no se puede saber qué TIPO funciona más.
+2. **ATLAS = se ve el mapa del juego acostado como tablero**, una losa de terreno que se levanta de él con acantilado y brillo, y UN personaje u
+   objeto enorme encima; 2-4 palabras. No cuenta un cuadro 3D sin mapa. Receta y prompt: `videos/wow_oro_1_30/prompt_miniatura.md`
+   § «Pruebas Atlas 3D a la vista»; ingredientes reales y sueltos (§R85). Archivos en `videos/<v>/miniatura_ing/atlas5/`.
+3. **Con el video ya subido en privado y ANTES de que salga:** Studio → Experimentos → Prueba A/B → Solo miniatura. «El contenido no es público» es
+   normal: arranca al publicarse. Recargar y comprobar que quedó guardada; el día de salida, que diga «En curso…».
+4. **Mientras corre:** no cambiar la miniatura principal ni correr `yt aplicar`. Si el video se vuelve a subir, la prueba se rearma en el ID nuevo.
+5. Fila nueva en la tabla de abajo, en la misma sesión que arma la prueba.
+
+## Cómo se lee
+- Studio elige por **reparto del tiempo de visualización**, no por CTR. Se anota el % de cada miniatura y lo que dice Studio (ganadora / sin
+  diferencia clara / en curso). Una prueba puede tardar hasta dos semanas: si sigue «en curso», su % es provisional y no declara ganadora.
+- Se compara por TIPO (normal, Atlas con personaje, Atlas con ruta u objeto) y por canal, solo con pruebas donde compitió la normal. Un solo video
+  no hace regla: hacen falta ≥ 3 pruebas cerradas en la misma dirección para cambiar la miniatura principal de un canal.
+- Lo aprendido va a `canales/formula/<alias>.md` y a este archivo.
+
+## Pruebas
+| Canal | Video | ID | Compiten (N = normal, A = Atlas) | Desde | Resultado |
+|---|---|---|---|---|---|
+| Warcraft | wow_hardcore_reglas | 84cjibR6U-w | N «1 VIDA» · A kóbold «MATÓ A 68 MIL» · A caída «EL SUELO MATÓ A 74 MIL» | 24-dic | |
+| Warcraft | wow_premios_viaje | Hdn0w6qBLNo | A mapa «¿DÓNDE ESTÁN?» · A bahía «¡TIENE HAMBRE!» · A zepelín «¿DÓNDE CAYÓ?» (sin normal) | 26-dic | |
+| Warcraft | wow_oro_1_30 | se resube con ID nuevo | N «10 DE ORO EN NIVEL 1» · A ruta y cofre «15 FARMEOS» · A tauren «¡NIVEL 1!» | 29-dic, por rearmar | |
+| Tamriel | tes_nivel_mal | lTF6lE1sUmU | A dragón «NIVEL 100» · A «100 HORAS PARA NADA» · A gigante «¿TE DEJAS PEGAR?» (sin normal) | 25-dic | |
+| Tamriel | tes_seguidores_nunca | 7gXW8RomKhc | N «NO LOS LLEVES» · A Serana «¿TU FAVORITA?» · A perro «500 MONEDAS» | 28-dic 12:05, armada el 26 | |
+| Radio Yermo | fo_armas_nunca | RCooHwuxccc | N «15 ARMAS» · A Liberty Prime «VALE 9 MILLONES» · A granada «GRANADA BENDITA» | 24-dic | |
+| Radio Yermo | fo_secretos_15 | 40kHGUEowg0 | N «ERES EL TREN» · A Forastero Misterioso «TIENE UN HIJO» · A cohete, presa Hoover y Elijah «ESTE FINAL EXISTE» | 26-dic 15:40, 3 h 30 después de salir (en curso) | |
+| Expediente 141 | cod_easter_eggs | jsT6GQMPlB0 | N «24 DÍAS» · A mono «NADIE TE LO DIJO» · A Panzer «NI LO INTENTES» | 24-dic | |
+| Expediente 141 | cod_perturbadores | rx8hj-RmKG8 | N «ERA HUMANA» · A Brutus y Alcatraz «TE ESTÁ VIENDO» · A perro infernal «ERAN CACHORROS» | 27-dic, armada el 26 | |
+| Nadie Lee la Misión | novela_ermitano | qV8GXUm60ac | N personaje «TE LO ESCRIBÍ» · N ventana de misión · A mapa, cabaña y ermitaño «ACEPTASTE SIN LEER» | 27-dic 12:00, guardada en Studio | |
+| Full Loot Stories | fls_fricks | D0W9LJIf3PI | N ladrón y cofre vacío «1 BILLION GONE» · A mapa acostado y ladrón gigante «THE SPY TOOK IT ALL» | 27-dic 12:00, armada el 26 | |
+| Mapped in Blocks | mc_herobrine | ver canales/mapped_in_blocks.json | N · A «STILL HERE?» · A «DON'T LIGHT IT» | 24-dic | |
+| Mapped in Blocks | mc_farlands | v6Upu2sHauc | N · A «14 YEARS WALKING» · A «THE MAP ENDS HERE» | 24-dic | |
+| Mapped in Blocks | mc_pack_seed | iIP1NYv44HU | N · A «EXCEPT THE PIG» · A «WHICH ONE?» | 25-dic | |
+| Runa Caída | er_sellen_atrocidades | ZtX5EJP8Ezw | N «LA LLEVAS PUESTA» · N «FALTAS TÚ» (ya corría; no se toca) | 26-dic | |

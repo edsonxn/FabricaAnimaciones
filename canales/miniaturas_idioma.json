@@ -755,5 +755,18 @@
       "ru": "salida/miniatura_ru.jpg"
     },
     "pendientes": []
+  },
+  "D0W9LJIf3PI": {
+    "video": "fls_fricks",
+    "canal": "full_loot_stories",
+    "hechas": {
+      "es": "2026-12-26",
+      "pt": "2026-12-26"
+    },
+    "archivos": {
+      "es": "salida/miniatura_es.jpg",
+      "pt": "salida/miniatura_pt.jpg"
+    },
+    "pendientes": []
   }
 }

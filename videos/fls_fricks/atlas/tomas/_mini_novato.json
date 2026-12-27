@@ -1,0 +1,76 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 2,
+ "modulos": [
+  "/nucleo/atlas3d/albion/fls_mini.js"
+ ],
+ "calidad": "aaa",
+ "fondo": "#8a8a8a",
+ "luz": 1.55,
+ "sol": [
+  -34,
+  46,
+  52
+ ],
+ "desenfoque": 0,
+ "bloom": 0,
+ "ambientacion": {
+  "ao": 0.35,
+  "aoRadio": 0.8,
+  "bruma": 0,
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 1.0,
+  "contraste": 1.03,
+  "vineta": 0,
+  "sol": 1.25,
+  "relleno": 0.95,
+  "solTinte": 0,
+  "tonemap": true
+ },
+ "capas": [
+  {
+   "tipo": "fls_mini",
+   "mide": true,
+   "persona": [
+    "novA",
+    "emote_applaud_01",
+    1.15,
+    18
+   ],
+   "alt": [
+    "emote_applaud_01",
+    1.15,
+    -24
+   ]
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 1.02,
+   "dist": 5.0,
+   "incl": 4,
+   "giro": 0,
+   "fov": 26
+  },
+  {
+   "t": 2,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 1.02,
+   "dist": 5.0,
+   "incl": 4,
+   "giro": 0,
+   "fov": 26
+  }
+ ]
+}

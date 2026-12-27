@@ -66,6 +66,8 @@ def main(a):
         if fin is not None:                                           # los pts (34 368,75 → «34 369»): cuento los paquetes
             pts = [float(x) for x in probe(["-select_streams", "v:0", "-show_entries", "packet=pts_time"], fuente)]
             ntot = sum(1 for p in pts if (p - t_ini) * FPS < fin - .5)
+        else:                                                         # 26-dic (fls_fricks): MASTER SIN pantalla final:
+            ntot = min(ntot, cuadros(fuente))                         # mandan sus cuadros (15 085, no round() = 15 086)
     claves = [k for k in claves if k < ntot] + [ntot]                 # el MASTER trae la pantalla final: su IDR = ntot
     rangos = []
     for de, hasta in sorted(pedidos):

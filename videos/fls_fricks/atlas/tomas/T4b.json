@@ -1,0 +1,146 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0.03333,
+ "a": 14.376,
+ "estrella": [
+  "«a solid set of gear» → botas, peto, casco y espada visten a UN novato → ensamblar",
+  "«five hundred of them» → quinientos, 25 x 20, contados → escala por repetición",
+  "«dressed from head to toe» → la ola los viste fila por fila → propagación"
+ ],
+ "modulos": [
+  "/nucleo/atlas3d/albion/fls_t4.js"
+ ],
+ "calidad": "aaa",
+ "fondo": "#0a1024",
+ "desenfoque": 7,
+ "focoRango": 0.16,
+ "bloom": 0.24,
+ "bloomRadio": 15,
+ "bloomUmbral": 0.78,
+ "ambientacion": {
+  "ao": 0.42,
+  "aoRadio": 1.1,
+  "bruma": 0.0,
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 1.0,
+  "contraste": 1.04,
+  "vineta": 0.32,
+  "sol": 1.0,
+  "relleno": 0.8,
+  "solTinte": 0.05,
+  "tonemap": true
+ },
+ "obturador": {
+  "n": 8,
+  "angulo": 0.5,
+  "sol": 0.012
+ },
+ "capas": [
+  {
+   "tipo": "fls_t4b",
+   "m": {
+    "botas": 1.04,
+    "peto": 2.3,
+    "casco": 2.76,
+    "espada": 3.4,
+    "dos": 4.9,
+    "mil": 6.932,
+    "quin": 7.832,
+    "viste": 9.472,
+    "celebra": 12.032
+   },
+   "estrella": true
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#0b1430",
+    "abajo": "#40507c",
+    "op": 1
+   },
+   "niebla": {
+    "color": "#40507c",
+    "densidad": [
+     [
+      0,
+      0.0035
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 1.35,
+   "dist": 6.6,
+   "incl": 7,
+   "giro": 14,
+   "fov": 38
+  },
+  {
+   "t": 3.8,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 1.4,
+   "dist": 5.4,
+   "incl": 6,
+   "giro": -8,
+   "fov": 38
+  },
+  {
+   "t": 6.832,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 1.5,
+   "dist": 6.2,
+   "incl": 8,
+   "giro": -14,
+   "fov": 38
+  },
+  {
+   "t": 8.332,
+   "u": 0.5,
+   "v": 0.2901049475262369,
+   "y": 1.0,
+   "dist": 33,
+   "incl": 21,
+   "giro": -10,
+   "fov": 40
+  },
+  {
+   "t": 10.072,
+   "u": 0.5,
+   "v": 0.17016491754122942,
+   "y": 0.6,
+   "dist": 50,
+   "incl": 27,
+   "giro": -2,
+   "fov": 40
+  },
+  {
+   "t": 14.376,
+   "u": 0.5,
+   "v": 0.14017991004497754,
+   "y": 0.8,
+   "dist": 56,
+   "incl": 24,
+   "giro": 9,
+   "fov": 40
+  }
+ ],
+ "sol": [
+  34,
+  46,
+  40
+ ],
+ "luz": 0.8
+}

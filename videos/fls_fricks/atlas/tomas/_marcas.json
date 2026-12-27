@@ -1,0 +1,104 @@
+{
+ "T1": {
+  "plata": 3.23,
+  "espada": 5.57,
+  "rompe": 7.869,
+  "giro": 9.039,
+  "voto": 9.369,
+  "nota": 13.732,
+  "quita": 16.362,
+  "vacio": 18.743,
+  "probo": 23.223,
+  "todos": 25.143
+ },
+ "T2a": {
+  "out": 4.594,
+  "mata": 7.184,
+  "ropa": 8.654,
+  "carga": 10.234,
+  "espada": 12.339,
+  "armor": 13.119,
+  "caballo": 14.299
+ },
+ "T2b": {
+  "queen": 1.93,
+  "bases": 4.85,
+  "medio": 6.01,
+  "hideouts": 8.15,
+  "banco": 8.83,
+  "muros": 10.973,
+  "enem": 11.813,
+  "blando": 12.813,
+  "alguien": 16.053,
+  "abre": 18.053
+ },
+ "T3a": {
+  "nice": 0.12,
+  "camino": 5.457,
+  "matan": 6.437,
+  "clap": 9.291,
+  "voto": 12.781,
+  "convence": 14.545,
+  "circulo": 16.305,
+  "dentro": 16.845,
+  "lindo": 18.342,
+  "aplauso": 21.002,
+  "palmas": 22.662,
+  "fin": 24.834
+ },
+ "T3b": {
+  "eventos": 0.15,
+  "util": 2.01,
+  "ayuda": 6.37,
+  "voto": 7.943,
+  "gano": 9.963,
+  "sosp": 11.323,
+  "compra": 13.303,
+  "ladron": 14.393,
+  "peor": 18.083
+ },
+ "T4a": {
+  "vacia": 3.29,
+  "puerta": 6.097,
+  "alarma": 7.997,
+  "oficial": 9.577,
+  "hacen": 12.577,
+  "fin": 14.613
+ },
+ "T4b": {
+  "botas": 1.04,
+  "peto": 2.3,
+  "casco": 2.76,
+  "espada": 3.4,
+  "dos": 4.9,
+  "mil": 6.932,
+  "quin": 7.832,
+  "viste": 9.472,
+  "celebra": 12.032
+ },
+ "T5a": {
+  "cae": 2.14,
+  "guerra": 4.0,
+  "caro": 5.72
+ },
+ "T5b": {
+  "momento": 1.66,
+  "rencor": 2.84,
+  "permisos": 5.02,
+  "nunca": 6.98,
+  "igual": 9.809,
+  "vacio": 12.629
+ },
+ "T6": {
+  "duerme": 3.86,
+  "llena": 5.3,
+  "trato": 8.176,
+  "toma": 9.636,
+  "usa": 12.716,
+  "trae": 13.496
+ },
+ "R": {
+  "mortal": 1.49,
+  "confianza": 2.99
+ }
+}

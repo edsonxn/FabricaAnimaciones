@@ -1,0 +1,111 @@
+{
+ "ancho": 1920,
+ "alto": 1080,
+ "fps": 30,
+ "de": 0,
+ "a": 2,
+ "modulos": [
+  "/nucleo/atlas3d/albion/fls_mini.js"
+ ],
+ "calidad": "aaa",
+ "fondo": "#8fb4cf",
+ "luz": 1.1,
+ "sol": [
+  -46,
+  40,
+  30
+ ],
+ "near": 0.1,
+ "far": 6000,
+ "nearAuto": true,
+ "desenfoque": 5,
+ "focoRango": 0.3,
+ "bloom": 0.3,
+ "bloomRadio": 18,
+ "bloomUmbral": 0.75,
+ "ambientacion": {
+  "ao": 0.42,
+  "aoRadio": 1.6,
+  "bruma": 0,
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 1.05,
+  "contraste": 1.05,
+  "vineta": 0.18,
+  "sol": 1.35,
+  "relleno": 0.62,
+  "solTinte": 0.05,
+  "tonemap": true
+ },
+ "capas": [
+  {
+   "tipo": "fls_mapa",
+   "id": "2344",
+   "S": 2,
+   "alto": 5,
+   "estrella": true
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#3f74a6",
+    "abajo": "#dcc9a6",
+    "op": 1
+   },
+   "niebla": {
+    "color": "#dcc9a6",
+    "densidad": [
+     [
+      0,
+      0.0016
+     ]
+    ]
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 21,
+   "dist": 114,
+   "incl": 19,
+   "giro": 38,
+   "fov": 38
+  },
+  {
+   "t": 0.9,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 21,
+   "dist": 114,
+   "incl": 19,
+   "giro": 38,
+   "fov": 38
+  },
+  {
+   "t": 1,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 20,
+   "dist": 114,
+   "incl": 21,
+   "giro": 4,
+   "fov": 38
+  },
+  {
+   "t": 2,
+   "u": 0.5,
+   "v": 0.5,
+   "y": 20,
+   "dist": 114,
+   "incl": 21,
+   "giro": 4,
+   "fov": 38
+  }
+ ]
+}

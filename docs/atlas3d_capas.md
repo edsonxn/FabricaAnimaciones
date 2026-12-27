@@ -1372,3 +1372,11 @@ Notas de Edson al capítulo 1 («Siete costillas»). Todo opt-in; `atlas.js` y `
 - **Arma negra = le falta su textura:** el exportador la dejó solo con la capa de reflejo (`armorreflect…`). Revisar los materiales del GLB; se vuelve a sacar pasando el número de la textura a `M2Exporter`.
 - **Ventana de misión** (`nucleo/mg_mision_juego.py`): piezas originales del juego y cursor que acepta. Solo con texto real de la misión, nunca de relleno.
 - **Repaso antes de renderizar:** `repaso_aj.py arma | hojas` saca un cuadro por plano de todas las escenas y arma las hojas.
+
+### 15.4 Albion «vestir»: escenario, elenco, cámara y nombres del mapa (26-dic-2026 · Ajolote · `nucleo/atlas3d/albion/vestir.py`, `vestir.js`, `vestuario_tomas.js`)
+Se aplica encima de una toma de Albion ya hecha: `E = vestir.viste(E, 'T1')`. No toca tiempos ni acciones y todas las piezas son del juego. Ejemplo y qué conviene en cada toma: `videos/_kit_atlas3d/ajolote/2026-12-26_albion/COMO_USARLO.md`.
+- **`alb_viste {toma, paleta?, ajuste?, sombras?, silueta?, plata?}`**: cinco paletas (`salon`, `boveda`, `tarde`, `yermo`, `noche`), siempre luz fría contra cálida. La receta de cada toma vive en `vestuario_tomas.js`. Herramientas para una toma nueva: `mueble`, `grupo` (almacén, taberna, armería, ruina, campamento…), `lumbre`, `rayo`, `motas`, `terreno`, `cielo`, `quita`, `mueve`, `regula` (baja las luces de la toma), `gira` (voltea a los de espaldas) y `protagonista` (luz de cara que lo sigue).
+- **`alb_nombres {centro, S, desde, hasta, zonas, region}`**: nombres oficiales sobre el mapa. Se pintan después del desenfoque, por eso nunca salen borrosos.
+- **`E.elenco = {papel: 'pj3/…'}`**: cambia el traje de un papel sin tocar la toma. **`E.reposo = 1`**: baja los brazos abiertos cuando cuelgan; no toca un gesto con la mano arriba.
+- **`alb_elenco {gente}`**: hoja para ver los trajes juntos antes de repartirlos.
+- **Trampas:** los libreros van con `ry 90` (con −90 se ven por detrás) · los muros del castillo tienen la cara desplazada: se corrigen con `mueve` · un aro que suma luz desaparece sobre arena clara, ahí va como pintura · hay trajes de pechera sin botas: ponerlas con `zap` en `elenco_v2.py` · las piezas de mujer traen 31 huesos y se emparejan por huella.

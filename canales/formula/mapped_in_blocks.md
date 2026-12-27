@@ -1,5 +1,14 @@
 # Mapped in Blocks — fórmula
 
+## DECISIÓN DE EDSON (27-dic-2026): el 4.º video es una LISTA
+«Hay que calarle con una lista»: volver al formato top/lista que funciona en los otros canales. Manda sobre la fórmula del 23-dic.
+Dato (métricas del 24/25-dic, mediana de vistas por video público, sin Shorts): Tamriel listas 14 319 (13) contra otros 4 975 (2) ·
+Yermo listas 29 528 (6) contra otros 23 539 (4) · Warcraft al revés: listas 11 699 (10) contra otros 16 127 (4, casi todos rutas y oro) ·
+Runa solo hace listas (10 824). Muestras chicas y edades distintas: orienta, no prueba. Las que más jalan: «NUNCA debes…», «MALVADOS», «ocultos».
+Datos propios (27-dic): Herobrine 4 369 vistas (8 d) · Far Lands 280 (6 d) · 281 Trillion 42 (2 d). Matiz: el único que jaló es el tema MÁS
+conocido; los que se hundieron son los que casi nadie busca. → Lista sobre algo que TODOS conocen, con datos que casi nadie sabe (§R46).
+Fuera del canal: Block Facts «109 Mobs Mojang Removed» 17,4 M · «46 Blocks Mojang Had To Remove» 18,0 M (listas).
+
 ## FÓRMULA VIGENTE (23-dic-2026, 3.er video; 2 videos con datos)
 
 Fuentes: `yt metricas mapped_in_blocks 90` (23-dic) + estadísticas de la API (23-dic) + `ideas` del 19-dic (4 días: no toca actualizar).

@@ -26,6 +26,13 @@ español: no cuentan como base). Investigación completa y fuentes: `videos/_atl
    (§13.2-13.3); usarlos en videos públicos puede traer reclamos o cierre de su cuenta del juego.
 5. Descripción con aviso de canal independiente, no afiliado a Sandbox Interactive.
 
+## DECISIÓN DE EDSON (27-dic-2026): probar una LISTA
+El 2.º video apunta a lista/top en vez de una sola historia, PERO depende de cómo le vaya al primero (`fls_fricks`, sale mar 29-dic 12:00):
+leer sus números el dom 3-ene y decidir ahí. No arrancar producción antes. Los temas 2 y 3 de abajo quedan en reserva o como puestos de la lista.
+Dato (métricas del 24/25-dic, mediana de vistas por video público, sin Shorts): Tamriel listas 14 319 (13) contra otros 4 975 (2) ·
+Yermo listas 29 528 (6) contra otros 23 539 (4) · Warcraft al revés: listas 11 699 (10) contra otros 16 127 (4, casi todos rutas y oro) ·
+Runa solo hace listas (10 824). Muestras chicas y edades distintas: orienta, no prueba. Las que más jalan: «NUNCA debes…», «MALVADOS», «ocultos».
+
 ## Los 3 primeros temas (títulos provisionales)
 1. **«The Spy Who EMPTIED a Guild in Albion Online»** — el robo a Fricks (2020, más de mil millones de plata) como hilo. Confirmado por
    MMOBomb y mein-mmo (11-sep-2020): el robo, los nombres y la nota en Discord. SIN confirmar: valor exacto y fecha. Solo da para

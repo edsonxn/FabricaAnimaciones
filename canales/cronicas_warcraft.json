@@ -428,12 +428,24 @@
       "id": "UZR5sj-hz_E",
       "titulo": "15 FARMEOS de ORO del 1 al 30 en WoW Forever",
       "visibilidad": "private",
-      "programado": "2026-12-29T15:00:00Z",
       "subido": "2026-12-25T16:20:00-06:00",
       "formato": "top 15 farmeos de oro nivel 1-30 · 26:25 · secuencia_yt + Kit Atlas 3D 24 tomas (23 %) + mg_farmeo + 7 comentarios · OST de WoW",
       "voz": "el Profeta (ElevenLabs)",
       "patrocinio": "ninguno",
-      "nota": "25-dic-2026: subido por API, programado mar 29-dic 09:00 CDMX; idiomas en-US/pt-BR/ar/id/ru título+descripción por API. Pendiente: prueba A/B de miniatura (la arma la sesión Fabrica)."
+      "nota": "25-dic-2026: subido por API, programado mar 29-dic 09:00 CDMX; idiomas en-US/pt-BR/ar/id/ru título+descripción por API. 27-dic-2026: REEMPLAZADA por Po-yvqFWw6A (misma guía con el avance de «Siete costillas»); se le quitó la fecha y queda privada, sin borrar (lo decide Edson).",
+      "programado_original": "2026-12-29T15:00:00Z"
+    },
+    {
+      "video": "wow_oro_1_30",
+      "id": "Po-yvqFWw6A",
+      "titulo": "15 FARMEOS de ORO del 1 al 30 en WoW Forever",
+      "visibilidad": "private",
+      "programado": "2026-12-29T15:00:00Z",
+      "subido": "2026-12-27T10:22:00-06:00",
+      "formato": "top 15 farmeos de oro nivel 1-30 · 28:14 · secuencia_yt + Kit Atlas 3D 24 tomas (22 %) + mg_farmeo + 7 comentarios + avance de 42 s de «Siete costillas» (Nadie Lee la Misión) en 26:14 · OST de WoW",
+      "voz": "el Profeta (ElevenLabs)",
+      "patrocinio": "ninguno",
+      "nota": "27-dic-2026: subido por API en privado (Edson pidió adelantarlo), programado mar 29-dic 09:00 CDMX; 6 idiomas con miniatura, anuncios + mid-roll, pantalla final = capítulo qV8GXUm60ac + CbnudYROkzs. Medir la retención en 25:50-27:17 (avance) y los clics al canal nuevo. Pendiente: A/B de miniatura (la arma la sesión Fabrica)."
     }
   ],
   "ideas": {

@@ -35,7 +35,7 @@ vemos que miniaturas que tipo funcionan mas».
 | Radio Yermo | fo_armas_nunca | RCooHwuxccc | N «15 ARMAS» · A Liberty Prime «VALE 9 MILLONES» · A granada «GRANADA BENDITA» | 24-dic | |
 | Radio Yermo | fo_secretos_15 | 40kHGUEowg0 | N «ERES EL TREN» · A Forastero Misterioso «TIENE UN HIJO» · A cohete, presa Hoover y Elijah «ESTE FINAL EXISTE» | 26-dic 15:40, 3 h 30 después de salir (en curso) | |
 | Expediente 141 | cod_easter_eggs | jsT6GQMPlB0 | N «24 DÍAS» · A mono «NADIE TE LO DIJO» · A Panzer «NI LO INTENTES» | 24-dic | |
-| Expediente 141 | cod_perturbadores | rx8hj-RmKG8 | N «ERA HUMANA» · A Brutus y Alcatraz «TE ESTÁ VIENDO» · A perro infernal «ERAN CACHORROS» | 27-dic, armada el 26 | |
+| Expediente 141 | cod_perturbadores | rx8hj-RmKG8 | N «ERA HUMANA» · A Brutus y Alcatraz «TE ESTÁ VIENDO» · A perro infernal «ERAN CACHORROS» | 27-dic, «En curso…» ✔ 13:09 | |
 | Nadie Lee la Misión | novela_ermitano | qV8GXUm60ac | N personaje «TE LO ESCRIBÍ» · N ventana de misión · A mapa, cabaña y ermitaño «ACEPTASTE SIN LEER» | 27-dic 12:00, guardada en Studio | |
 | Full Loot Stories | fls_fricks | 6VpzjE974oc | N ladrón y cofre vacío «1 BILLION GONE» · A mapa acostado y ladrón gigante «THE SPY TOOK IT ALL» | 29-dic 12:00, rearmada en el ID nuevo el 26 (la v1 D0W9LJIf3PI se anuló) | |
 | Mapped in Blocks | mc_herobrine | ver canales/mapped_in_blocks.json | N · A «STILL HERE?» · A «DON'T LIGHT IT» | 24-dic | |

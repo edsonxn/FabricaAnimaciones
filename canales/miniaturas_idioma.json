@@ -55,7 +55,9 @@
     "cronicas_warcraft": [
       "ar",
       "en-US",
-      "pt-BR"
+      "id",
+      "pt-BR",
+      "ru"
     ],
     "mil_por_minuto": [
       "en"
@@ -67,10 +69,35 @@
       "en"
     ],
     "radio_yermo": [
-      "en"
+      "ar",
+      "en",
+      "pt-BR"
     ],
     "mapped_in_blocks": [
       "es"
+    ],
+    "snap_theory": [
+      "ar",
+      "bn",
+      "de-DE",
+      "es",
+      "es-US",
+      "fr-FR",
+      "hi",
+      "id",
+      "it",
+      "iw",
+      "ja",
+      "ko",
+      "ml",
+      "nl-NL",
+      "pa",
+      "pl",
+      "pt-BR",
+      "ru",
+      "ta",
+      "te",
+      "uk"
     ]
   },
   "3eZypEU_MiY": {
@@ -621,11 +648,11 @@
     "video": "wow_premios_viaje",
     "canal": "cronicas_warcraft",
     "hechas": {
-      "en-US": "2026-12-22",
-      "pt-BR": "2026-12-22",
-      "ar": "2026-12-22",
-      "id": "2026-12-23",
-      "ru": "2026-12-23"
+      "en-US": "2026-12-24",
+      "pt-BR": "2026-12-24",
+      "ar": "2026-12-24",
+      "id": "2026-12-24",
+      "ru": "2026-12-24"
     },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",
@@ -636,7 +663,7 @@
     },
     "pendientes": [],
     "titulo": "10 PREMIOS de WoW Forever que valen el VIAJE",
-    "fecha": "2026-12-26T15:00:00Z"
+    "fecha": "2026-12-25T18:48:07Z"
   },
   "HR59Mn6NyDs": {
     "video": "nfl_philly_special",
@@ -691,7 +718,7 @@
     },
     "pendientes": [],
     "titulo": "Qué pasa DENTRO de la botella al volar el CORCHO",
-    "fecha": "2026-12-26T20:00:00Z"
+    "fecha": "2026-12-26T20:00:25Z"
   },
   "jsT6GQMPlB0": {
     "video": "cod_easter_eggs",
@@ -709,7 +736,7 @@
     },
     "pendientes": [],
     "titulo": "Los 20 EASTER EGGS más difíciles de los Zombies de CoD",
-    "fecha": "2026-12-24T19:02:00Z"
+    "fecha": "2026-12-24T19:02:16Z"
   },
   "iIP1NYv44HU": {
     "video": "mc_pack_seed",
@@ -720,7 +747,30 @@
     "archivos": {
       "es": "salida/miniatura_es.jpg"
     },
-    "pendientes": []
+    "pendientes": [
+      "ar",
+      "bn",
+      "de-DE",
+      "es-US",
+      "fr-FR",
+      "hi",
+      "id",
+      "it",
+      "iw",
+      "ja",
+      "ko",
+      "ml",
+      "nl-NL",
+      "pa",
+      "pl",
+      "pt-BR",
+      "ru",
+      "ta",
+      "te",
+      "uk"
+    ],
+    "titulo": "281 TRILLION Worlds to Find ONE Minecraft Picture",
+    "fecha": "2026-12-25T14:00:14Z"
   },
   "lTF6lE1sUmU": {
     "video": "tes_nivel_mal",
@@ -735,7 +785,12 @@
       "pt-BR": "salida/miniatura_pt.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
-    "pendientes": []
+    "pendientes": [
+      "id",
+      "ru"
+    ],
+    "titulo": "15 cosas que haces MAL al subir de NIVEL en Skyrim",
+    "fecha": "2026-12-25T18:04:34Z"
   },
   "ZtX5EJP8Ezw": {
     "video": "er_sellen_atrocidades",
@@ -754,7 +809,108 @@
       "id": "salida/miniatura_id.jpg",
       "ru": "salida/miniatura_ru.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "5 atrocidades de SELLEN, la maestra que ELEGISTE",
+    "fecha": "2026-12-26T18:01:08Z"
+  },
+  "40kHGUEowg0": {
+    "video": "fo_secretos_15",
+    "canal": "radio_yermo",
+    "hechas": {
+      "en": "2026-12-25",
+      "pt-BR": "2026-12-25",
+      "ar": "2026-12-25"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [
+      "en-US",
+      "id",
+      "ru"
+    ],
+    "titulo": "Los 15 SECRETOS de Fallout que se te pasaron",
+    "fecha": "2026-12-26T18:07:27Z"
+  },
+  "UZR5sj-hz_E": {
+    "video": "wow_oro_1_30",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-25",
+      "pt-BR": "2026-12-25",
+      "ar": "2026-12-25",
+      "id": "2026-12-25",
+      "ru": "2026-12-25"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [],
+    "titulo": "15 FARMEOS de ORO del 1 al 30 en WoW Forever",
+    "fecha": "2026-12-29T15:00:00Z"
+  },
+  "rx8hj-RmKG8": {
+    "video": "cod_perturbadores",
+    "canal": "cronicas_cod",
+    "hechas": {
+      "en": "2026-12-26",
+      "en-US": "2026-12-26",
+      "pt-BR": "2026-12-26",
+      "id": "2026-12-26",
+      "ru": "2026-12-26",
+      "ar": "2026-12-26"
+    },
+    "archivos": {
+      "en": "miniatura/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Los 20 secretos más PERTURBADORES de los Zombies de CoD",
+    "fecha": "2026-12-27T19:03:00Z"
+  },
+  "qV8GXUm60ac": {
+    "video": "novela_ermitano",
+    "canal": "nadie_lee_la_mision",
+    "hechas": {
+      "en": "2026-12-26"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [
+      "ar",
+      "en-US",
+      "id",
+      "pt-BR",
+      "ru"
+    ],
+    "titulo": "La misión de WoW que NADIE leyó: Siete costillas",
+    "fecha": "2026-12-27T18:00:00Z"
+  },
+  "7gXW8RomKhc": {
+    "video": "tes_seguidores_nunca",
+    "canal": "cronicas_tamriel",
+    "hechas": {
+      "en-US": "2026-12-26",
+      "pt-BR": "2026-12-26",
+      "ar": "2026-12-26"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg"
+    },
+    "pendientes": [
+      "id",
+      "ru"
+    ],
+    "titulo": "15 SEGUIDORES de Skyrim que NUNCA debes llevar contigo",
+    "fecha": "2026-12-28T18:05:00Z"
   },
   "D0W9LJIf3PI": {
     "video": "fls_fricks",
@@ -787,6 +943,25 @@
       "pt": "salida/miniatura_pt.jpg",
       "es-US": "salida/miniatura_es.jpg",
       "pt-BR": "salida/miniatura_pt.jpg"
+    },
+    "pendientes": []
+  },
+  "Po-yvqFWw6A": {
+    "video": "wow_oro_1_30",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-27",
+      "pt-BR": "2026-12-27",
+      "ar": "2026-12-27",
+      "id": "2026-12-27",
+      "ru": "2026-12-27"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
     },
     "pendientes": []
   }

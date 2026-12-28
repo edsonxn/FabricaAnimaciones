@@ -29,7 +29,7 @@ vemos que miniaturas que tipo funcionan mas».
 |---|---|---|---|---|---|
 | Warcraft | wow_hardcore_reglas | 84cjibR6U-w | N «1 VIDA» · A kóbold «MATÓ A 68 MIL» · A caída «EL SUELO MATÓ A 74 MIL» | 24-dic | |
 | Warcraft | wow_premios_viaje | Hdn0w6qBLNo | A mapa «¿DÓNDE ESTÁN?» · A bahía «¡TIENE HAMBRE!» · A zepelín «¿DÓNDE CAYÓ?» (sin normal) | 26-dic | |
-| Warcraft | wow_oro_1_30 | se resube con ID nuevo | N «10 DE ORO EN NIVEL 1» · A ruta y cofre «15 FARMEOS» · A tauren «¡NIVEL 1!» | 29-dic, por rearmar | |
+| Warcraft | wow_oro_1_30 | LI6kwQJiw-I | N «10 DE ORO EN NIVEL 1» · A ruta y cofre «15 FARMEOS» · A tauren «¡NIVEL 1!» | 29-dic 09:00, rearmada el 28 | |
 | Tamriel | tes_nivel_mal | lTF6lE1sUmU | A dragón «NIVEL 100» · A «100 HORAS PARA NADA» · A gigante «¿TE DEJAS PEGAR?» (sin normal) | 25-dic | |
 | Tamriel | tes_seguidores_nunca | 7gXW8RomKhc | N «NO LOS LLEVES» · A Serana «¿TU FAVORITA?» · A perro «500 MONEDAS» | 28-dic 12:05, armada el 26 | |
 | Radio Yermo | fo_armas_nunca | RCooHwuxccc | N «15 ARMAS» · A Liberty Prime «VALE 9 MILLONES» · A granada «GRANADA BENDITA» | 24-dic | |

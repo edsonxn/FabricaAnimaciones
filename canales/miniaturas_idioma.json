@@ -877,18 +877,17 @@
     "video": "novela_ermitano",
     "canal": "nadie_lee_la_mision",
     "hechas": {
-      "en": "2026-12-26"
+      "en": "2026-12-26",
+      "ar": "2026-12-27",
+      "en-US": "2026-12-27",
+      "id": "2026-12-27",
+      "pt-BR": "2026-12-27",
+      "ru": "2026-12-27"
     },
     "archivos": {
       "en": "salida/miniatura_en.jpg"
     },
-    "pendientes": [
-      "ar",
-      "en-US",
-      "id",
-      "pt-BR",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "La misión de WoW que NADIE leyó: Siete costillas",
     "fecha": "2026-12-27T18:00:00Z"
   },
@@ -955,6 +954,25 @@
       "ar": "2026-12-27",
       "id": "2026-12-27",
       "ru": "2026-12-27"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": []
+  },
+  "LI6kwQJiw-I": {
+    "video": "wow_oro_1_30",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-28",
+      "pt-BR": "2026-12-28",
+      "ar": "2026-12-28",
+      "id": "2026-12-28",
+      "ru": "2026-12-28"
     },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",

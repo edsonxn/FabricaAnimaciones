@@ -200,6 +200,8 @@ Antes de generar voz, revisa esta lista. Cada punto costó una ronda completa (~
    - Umbrales por frase en guion.py (Chatterbox): `CER_MAX_POR_FRASE` (nombres que Whisper escribe distinto), `TAIL_MAX_POR_FRASE`
      (frases que hablan hasta el final) y `GAP_MAX_POR_FRASE` (pausa larga a propósito tras un punto; 18-oct-2026). Úsalos solo
      tras leer en `voz/eval.json` que la transcripción está completa y termina bien.
+   - **Whisper corrige solo los nombres (28-dic-2026, `wow_oro_1_30`):** la voz dijo «Nadie Li la Misión», Whisper escribió «Lee» y dio CER 0; lo cazó Edson con el video ya programado.
+     Los nombres de canales propios se comprueban por formantes (F1 de «Lee» ≈ 380-410 Hz; «Li» ≈ 220-280): ejemplo en `videos/wow_oro_1_30/avance/arregla_nombre.py`.
 4. **Si una frase falla 4 tomas seguidas, no insistas con más semillas: reescríbela** (o quita el nombre propio). `todo` ya reintenta 2 rondas de 4 semillas.
 5. **GPU compartida = voz 40x más lenta.** Chatterbox va a ~30 it/s; con la GPU llena (VRAM > 7,5 GB de 8) baja a ~1 it/s y una toma tarda 15 min. Los culpables vistos:
    el locutor del panel y `fab.py avisar` (hasta el 26-oct eran Chatterbox, ~3 GB; **desde el 27-oct-2026 los avisos van por ElevenLabs y no tocan la GPU**) y otros programas del usuario.

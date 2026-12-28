@@ -1,5 +1,7 @@
 # El Profeta: asistente de voz en tiempo real en la tele (1-dic-2026)
 
+> **APAGADO PARA SIEMPRE (Edson, 28-dic-2026: «apagalo para siempre ya ni lo uso»).** Ya no arranca con Windows: `Profeta_inicio.vbs` salió de la carpeta Inicio y quedó guardado en `nucleo/asistente/`. No prenderlo por cuenta propia; solo si él lo pide (`fab.py asistente`). Apartaba ~3,4 GB de memoria. La VOZ del Profeta (carrusel, videos) no depende de este servicio y sigue igual.
+
 Pedido del usuario (1-dic-2026): platicar con Claude **por voz, de forma natural, viéndolo en la tele**, con información de
 la Fábrica y de CNB y **gráficas o animaciones 2D en pantalla**. Que conteste al instante («la parte prefrontal») y que lo
 pesado se piense por detrás. Él eligió: micrófono = **WO Mic** con el celular en la mano, voz = **el Profeta**, y el camino

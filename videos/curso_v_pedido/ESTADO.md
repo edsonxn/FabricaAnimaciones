@@ -3,4 +3,4 @@
 - imagen: `escena.js` con `nucleo/curso2d/` (Canvas 2D, CPU). Voz: clon de Edson, cuenta 4. Música propia ya existente.
 - datos y decisiones: en el docstring de `guion.py`.
 
-VIDEO DEL CURSO, no se sube, PUBLICADO: no
+VIDEO DEL CURSO. PROGRAMADO: mié 30-dic-2026 19:30 CDMX en la página de Facebook «Videofábrica IA» (sí de Edson, 28-dic: «Sí, publícalos»); NO va a YouTube.

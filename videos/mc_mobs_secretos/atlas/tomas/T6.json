@@ -1,0 +1,1594 @@
+{
+ "sol": [
+  34,
+  44,
+  40
+ ],
+ "desenfoque": [
+  [
+   0,
+   0
+  ],
+  [
+   5.978,
+   0.5
+  ],
+  [
+   7.458,
+   2.5
+  ],
+  [
+   9.358,
+   0.5
+  ],
+  [
+   13.107,
+   1.5
+  ],
+  [
+   15.707,
+   2.5
+  ],
+  [
+   17.327,
+   2
+  ],
+  [
+   18.767,
+   2.5
+  ],
+  [
+   23.16,
+   3
+  ]
+ ],
+ "dofSano": true,
+ "nearAuto": true,
+ "focoRango": 0.2,
+ "ambientacion": {
+  "sol": 1.3
+ },
+ "sombra": {
+  "suelo": 40.894,
+  "min": 60
+ },
+ "modulos": [
+  "/videos/mc_mobs_secretos/atlas/capas_mobs.js",
+  "/nucleo/atlas3d/minecraft/capas_mc.js"
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 23.16,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/mc_mobs_secretos/atlas/voxel/T6_mapa.jpg",
+   "segs": 8,
+   "relieve": 0,
+   "falda": false
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_mobs_secretos/atlas/voxel/T6.json",
+   "id": "zona",
+   "hondo": 70,
+   "estrella": "«a tribute to Castle in the Sky… an EMPTY CITY» → ciudad de piedra comida por el musgo, flotando sobre las nubes → principio 1",
+   "_horneados": [],
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     17.327,
+     1
+    ],
+    [
+     17.328000000000003,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "voxel",
+   "datos": "/videos/mc_mobs_secretos/atlas/voxel/T6b.json",
+   "id": "aldea",
+   "hondo": 60,
+   "estrella": "«So next time…» → corte a juego: el mismo gesto, ahora en una aldea llena de flores → principio 2",
+   "_horneados": [],
+   "op": [
+    [
+     0,
+     0
+    ],
+    [
+     17.327,
+     0
+    ],
+    [
+     17.328000000000003,
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "vida_mc"
+  },
+  {
+   "tipo": "ambiente",
+   "niebla": {
+    "color": "#cfe2f2",
+    "densidad": [
+     [
+      0,
+      0.0026
+     ],
+     [
+      23.16,
+      0.0026
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "iron_golem",
+   "id": "guard",
+   "y": 67,
+   "escala": 1.5,
+   "camina": [
+    [
+     -1.5,
+     45.4,
+     59.0
+    ],
+    [
+     8.398,
+     58.6,
+     59.0
+    ],
+    [
+     13.617,
+     68.95,
+     59.9
+    ]
+   ],
+   "rumboK": [
+    [
+     0,
+     78
+    ],
+    [
+     6.558,
+     78
+    ],
+    [
+     7.058,
+     58
+    ],
+    [
+     8.198,
+     62
+    ],
+    [
+     13.267,
+     78
+    ],
+    [
+     13.867,
+     60
+    ]
+   ],
+   "flor": [
+    [
+     0,
+     0
+    ],
+    [
+     13.767,
+     0
+    ],
+    [
+     14.467,
+     1
+    ],
+    [
+     17.327,
+     1
+    ]
+   ],
+   "zancada": 0.75,
+   "sombraTam": 1.9,
+   "mira": [
+    {
+     "t0": 6.958,
+     "t1": 8.198,
+     "a": "camara",
+     "max": 0.7
+    },
+    {
+     "t0": 15.067,
+     "t1": 17.327,
+     "a": [
+      70.5,
+      67.4,
+      61.6
+     ],
+     "max": 0.8
+    }
+   ],
+   "op": [
+    [
+     0,
+     1
+    ],
+    [
+     17.327,
+     1
+    ],
+    [
+     17.328000000000003,
+     0
+    ]
+   ],
+   "ancla": "guardian",
+   "estrella": "«a GIANT ROBOT covered in moss… the LAST GUARDIAN» → el gólem enorme y musgoso avanza solo entre los arcos y se detiene ante una tumba → principio 1",
+   "icono": "iron_golem"
+  },
+  {
+   "tipo": "pegado_mc",
+   "sigue": "guard",
+   "items": [
+    {
+     "h": "head",
+     "en": [
+      0,
+      11.3,
+      2.2
+     ],
+     "tam": [
+      8.6,
+      1.2,
+      9.6
+     ]
+    },
+    {
+     "h": "head",
+     "en": [
+      -3.4,
+      9.2,
+      7.3
+     ],
+     "tam": [
+      2.6,
+      4,
+      0.8
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      -6.6,
+      2.1,
+      0.4
+     ],
+     "tam": [
+      6,
+      1.2,
+      10
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      7.2,
+      2.1,
+      -0.2
+     ],
+     "tam": [
+      4.6,
+      1.2,
+      9
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      -5.2,
+      -2.6,
+      6.1
+     ],
+     "tam": [
+      7.4,
+      7,
+      0.8
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      3.4,
+      -6.4,
+      6.1
+     ],
+     "tam": [
+      5,
+      4,
+      0.8
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      -1.6,
+      -12.4,
+      3.4
+     ],
+     "tam": [
+      4,
+      5,
+      0.8
+     ]
+    },
+    {
+     "h": "right_arm",
+     "en": [
+      -11,
+      2.8,
+      0
+     ],
+     "tam": [
+      4.8,
+      1.2,
+      6.8
+     ]
+    },
+    {
+     "h": "right_arm",
+     "en": [
+      -11.4,
+      -8,
+      3.2
+     ],
+     "tam": [
+      3.6,
+      8,
+      0.8
+     ]
+    },
+    {
+     "h": "right_arm",
+     "en": [
+      -13.2,
+      -15,
+      0
+     ],
+     "tam": [
+      0.8,
+      9,
+      4.4
+     ]
+    },
+    {
+     "h": "left_arm",
+     "en": [
+      11,
+      2.8,
+      0
+     ],
+     "tam": [
+      4.8,
+      1.2,
+      6.8
+     ]
+    },
+    {
+     "h": "left_arm",
+     "en": [
+      11,
+      -13,
+      3.2
+     ],
+     "tam": [
+      3.4,
+      11,
+      0.8
+     ]
+    },
+    {
+     "h": "right_leg",
+     "en": [
+      -0.6,
+      -3,
+      3.2
+     ],
+     "tam": [
+      4.4,
+      5,
+      0.8
+     ]
+    },
+    {
+     "h": "left_leg",
+     "en": [
+      -0.4,
+      -9.4,
+      3.2
+     ],
+     "tam": [
+      5,
+      5.4,
+      0.8
+     ]
+    },
+    {
+     "h": "head",
+     "en": [
+      1.6,
+      11.6,
+      2.0
+     ],
+     "tam": [
+      7,
+      7,
+      1
+     ],
+     "tex": "fern",
+     "tinte": "#79b84f",
+     "cruz": 1
+    },
+    {
+     "h": "body",
+     "en": [
+      -7,
+      2.5,
+      0.6
+     ],
+     "tam": [
+      7,
+      8,
+      1
+     ],
+     "tex": "short_grass",
+     "tinte": "#79b84f",
+     "cruz": 1
+    },
+    {
+     "h": "left_arm",
+     "en": [
+      11,
+      3.2,
+      0.4
+     ],
+     "tam": [
+      7,
+      7,
+      1
+     ],
+     "tex": "oxeye_daisy",
+     "cruz": 1
+    }
+   ],
+   "t0": 0,
+   "estrella": "«covered in MOSS» → placas de musgo y helechos del juego pegados a la cabeza, los hombros y los brazos → principio 1"
+  },
+  {
+   "tipo": "flor_mc",
+   "sigue": "guard",
+   "hueso": "right_arm",
+   "pos": [
+    -11,
+    -28.5,
+    3.4
+   ],
+   "rot": [
+    46,
+    0,
+    0
+   ],
+   "tam": 0.72,
+   "k": [
+    [
+     13.967,
+     0
+    ],
+    [
+     14.317,
+     1
+    ],
+    [
+     15.807,
+     1
+    ],
+    [
+     15.817,
+     0
+    ]
+   ],
+   "t0": 13.967,
+   "estrella": "«the robot OFFERS a FLOWER» → el brazo de hierro sube despacio con una amapola en la punta → principio 1"
+  },
+  {
+   "tipo": "flor_mc",
+   "camino": [
+    [
+     15.807,
+     70.03603154243672,
+     68.17,
+     61.71780553357787
+    ],
+    [
+     16.327,
+     70.5,
+     67.5,
+     61.75
+    ]
+   ],
+   "ladea": [
+    [
+     15.807,
+     0
+    ],
+    [
+     16.327,
+     -62
+    ]
+   ],
+   "tam": 1.0,
+   "t0": 15.807,
+   "t1": 17.327,
+   "vuelve": "la misma amapola, ya suelta",
+   "estrella": "«left on a GRAVE» → la amapola baja de la mano a la losa y se queda recostada → principio 1"
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "villager",
+   "id": "gente0",
+   "x": 59.4,
+   "z": 61.8,
+   "rumbo": 30,
+   "yk": [
+    [
+     9.858,
+     67
+    ],
+    [
+     12.286999999999999,
+     67
+    ],
+    [
+     13.387,
+     69.2
+    ]
+   ],
+   "fantasma": [
+    [
+     9.858,
+     0
+    ],
+    [
+     10.358,
+     0.55
+    ],
+    [
+     12.187,
+     0.55
+    ],
+    [
+     13.037,
+     0
+    ]
+   ],
+   "tinte": "#bfe6ff",
+   "t0": 9.858,
+   "t1": 13.387,
+   "sinSombra": true,
+   "mira": [
+    {
+     "t0": 10.258000000000001,
+     "t1": 12.187,
+     "a": "guard",
+     "max": 0.9
+    }
+   ],
+   "ancla": "gente",
+   "vuelve": "la gente de la ciudad",
+   "estrella": "«THE PEOPLE it protected are LONG GONE» → alrededor del guardián aparecen vecinos transparentes, suben y se deshacen → principio 2",
+   "icono": "villager"
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "villager",
+   "id": "gente1",
+   "x": 61.6,
+   "z": 57.6,
+   "rumbo": -20,
+   "yk": [
+    [
+     9.958,
+     67
+    ],
+    [
+     12.286999999999999,
+     67
+    ],
+    [
+     13.387,
+     69.2
+    ]
+   ],
+   "fantasma": [
+    [
+     9.958,
+     0
+    ],
+    [
+     10.458,
+     0.55
+    ],
+    [
+     12.187,
+     0.55
+    ],
+    [
+     13.087000000000002,
+     0
+    ]
+   ],
+   "tinte": "#bfe6ff",
+   "t0": 9.958,
+   "t1": 13.387,
+   "sinSombra": true,
+   "mira": [
+    {
+     "t0": 10.358,
+     "t1": 12.187,
+     "a": "guard",
+     "max": 0.9
+    }
+   ],
+   "vuelve": "la gente de la ciudad",
+   "icono": "villager"
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "villager_baby",
+   "id": "gente2",
+   "x": 64.6,
+   "z": 62.4,
+   "rumbo": -35,
+   "yk": [
+    [
+     10.058,
+     67
+    ],
+    [
+     12.286999999999999,
+     67
+    ],
+    [
+     13.387,
+     69.2
+    ]
+   ],
+   "fantasma": [
+    [
+     10.058,
+     0
+    ],
+    [
+     10.558,
+     0.55
+    ],
+    [
+     12.187,
+     0.55
+    ],
+    [
+     13.137,
+     0
+    ]
+   ],
+   "tinte": "#bfe6ff",
+   "t0": 10.058,
+   "t1": 13.387,
+   "sinSombra": true,
+   "mira": [
+    {
+     "t0": 10.458,
+     "t1": 12.187,
+     "a": "guard",
+     "max": 0.9
+    }
+   ],
+   "vuelve": "la gente de la ciudad",
+   "icono": "villager_baby"
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "villager",
+   "id": "gente3",
+   "x": 66.6,
+   "z": 58.0,
+   "rumbo": 10,
+   "yk": [
+    [
+     10.158000000000001,
+     67
+    ],
+    [
+     12.286999999999999,
+     67
+    ],
+    [
+     13.387,
+     69.2
+    ]
+   ],
+   "fantasma": [
+    [
+     10.158000000000001,
+     0
+    ],
+    [
+     10.658000000000001,
+     0.55
+    ],
+    [
+     12.187,
+     0.55
+    ],
+    [
+     13.187000000000001,
+     0
+    ]
+   ],
+   "tinte": "#bfe6ff",
+   "t0": 10.158,
+   "t1": 13.387,
+   "sinSombra": true,
+   "mira": [
+    {
+     "t0": 10.558000000000002,
+     "t1": 12.187,
+     "a": "guard",
+     "max": 0.9
+    }
+   ],
+   "vuelve": "la gente de la ciudad",
+   "icono": "villager"
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "villager",
+   "id": "gente4",
+   "x": 56.8,
+   "z": 58.0,
+   "rumbo": 45,
+   "yk": [
+    [
+     10.258000000000001,
+     67
+    ],
+    [
+     12.286999999999999,
+     67
+    ],
+    [
+     13.387,
+     69.2
+    ]
+   ],
+   "fantasma": [
+    [
+     10.258000000000001,
+     0
+    ],
+    [
+     10.758000000000001,
+     0.55
+    ],
+    [
+     12.187,
+     0.55
+    ],
+    [
+     13.237,
+     0
+    ]
+   ],
+   "tinte": "#bfe6ff",
+   "t0": 10.258,
+   "t1": 13.387,
+   "sinSombra": true,
+   "mira": [
+    {
+     "t0": 10.658000000000001,
+     "t1": 12.187,
+     "a": "guard",
+     "max": 0.9
+    }
+   ],
+   "vuelve": "la gente de la ciudad",
+   "icono": "villager"
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "iron_golem",
+   "id": "golem",
+   "x": 66.0,
+   "z": 60.6,
+   "y": 67,
+   "rumbo": 60,
+   "flor": 1,
+   "t0": 17.327,
+   "mira": [
+    {
+     "t0": 18.027,
+     "t1": 24.16,
+     "a": [
+      67.7,
+      67.8,
+      61.6
+     ],
+     "max": 0.8
+    }
+   ],
+   "vuelve": "el gólem de la aldea en la misma pose que el guardián",
+   "ancla": "golem",
+   "estrella": "«next time a GOLEM hands a flower» → misma pose y mismo encuadre: el guardián se volvió el gólem de la aldea → principio 2",
+   "icono": "iron_golem"
+  },
+  {
+   "tipo": "flor_mc",
+   "sigue": "golem",
+   "hueso": "right_arm",
+   "pos": [
+    -11,
+    -28.5,
+    3.4
+   ],
+   "rot": [
+    46,
+    0,
+    0
+   ],
+   "tam": 0.72,
+   "k": [
+    [
+     17.327,
+     1
+    ],
+    [
+     21.546999999999997,
+     1
+    ],
+    [
+     21.557,
+     0
+    ]
+   ],
+   "t0": 17.327,
+   "vuelve": "la misma amapola"
+  },
+  {
+   "tipo": "mob_mc",
+   "mob": "villager_baby",
+   "id": "nene",
+   "y": 67,
+   "camina": [
+    [
+     17.887,
+     72.4,
+     63.0
+    ],
+    [
+     19.247,
+     67.75,
+     61.75
+    ],
+    [
+     23.16,
+     67.75,
+     61.75
+    ]
+   ],
+   "rumboK": [
+    [
+     17.387,
+     -78
+    ],
+    [
+     19.147,
+     -78
+    ],
+    [
+     19.546999999999997,
+     -62
+    ],
+    [
+     21.747,
+     -62
+    ],
+    [
+     22.247,
+     -18
+    ]
+   ],
+   "t0": 17.887,
+   "sombraTam": 1.0,
+   "mira": [
+    {
+     "t0": 19.346999999999998,
+     "t1": 21.747,
+     "a": [
+      66.72402102829115,
+      68.28,
+      61.81187035571858
+     ],
+     "max": 0.9
+    },
+    {
+     "t0": 21.846999999999998,
+     "t1": 24.16,
+     "a": "camara",
+     "max": 0.7
+    }
+   ],
+   "ancla": "nene",
+   "estrella": "«a little VILLAGER» → un aldeanito llega corriendo, mira la amapola y la recibe → principio 1",
+   "icono": "villager_baby"
+  },
+  {
+   "tipo": "flor_mc",
+   "camino": [
+    [
+     21.546999999999997,
+     66.72402102829115,
+     67.78,
+     61.81187035571858
+    ],
+    [
+     21.997,
+     67.47,
+     67.34,
+     61.99
+    ],
+    [
+     21.747,
+     67.47,
+     67.34,
+     61.99
+    ],
+    [
+     22.247,
+     67.65,
+     67.34,
+     62.11
+    ]
+   ],
+   "tam": 0.62,
+   "t0": 21.547,
+   "vuelve": "la misma amapola, ahora del niño",
+   "estrella": "«remember what that FLOWER was for» → la amapola pasa a las manos del niño → principio 1"
+  },
+  {
+   "tipo": "pegado_mc",
+   "sigue": "golem",
+   "items": [
+    {
+     "h": "head",
+     "en": [
+      0,
+      11.3,
+      2.2
+     ],
+     "tam": [
+      8.6,
+      1.2,
+      9.6
+     ]
+    },
+    {
+     "h": "head",
+     "en": [
+      -3.4,
+      9.2,
+      7.3
+     ],
+     "tam": [
+      2.6,
+      4,
+      0.8
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      -6.6,
+      2.1,
+      0.4
+     ],
+     "tam": [
+      6,
+      1.2,
+      10
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      7.2,
+      2.1,
+      -0.2
+     ],
+     "tam": [
+      4.6,
+      1.2,
+      9
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      -5.2,
+      -2.6,
+      6.1
+     ],
+     "tam": [
+      7.4,
+      7,
+      0.8
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      3.4,
+      -6.4,
+      6.1
+     ],
+     "tam": [
+      5,
+      4,
+      0.8
+     ]
+    },
+    {
+     "h": "body",
+     "en": [
+      -1.6,
+      -12.4,
+      3.4
+     ],
+     "tam": [
+      4,
+      5,
+      0.8
+     ]
+    },
+    {
+     "h": "right_arm",
+     "en": [
+      -11,
+      2.8,
+      0
+     ],
+     "tam": [
+      4.8,
+      1.2,
+      6.8
+     ]
+    },
+    {
+     "h": "right_arm",
+     "en": [
+      -11.4,
+      -8,
+      3.2
+     ],
+     "tam": [
+      3.6,
+      8,
+      0.8
+     ]
+    },
+    {
+     "h": "right_arm",
+     "en": [
+      -13.2,
+      -15,
+      0
+     ],
+     "tam": [
+      0.8,
+      9,
+      4.4
+     ]
+    },
+    {
+     "h": "left_arm",
+     "en": [
+      11,
+      2.8,
+      0
+     ],
+     "tam": [
+      4.8,
+      1.2,
+      6.8
+     ]
+    },
+    {
+     "h": "left_arm",
+     "en": [
+      11,
+      -13,
+      3.2
+     ],
+     "tam": [
+      3.4,
+      11,
+      0.8
+     ]
+    },
+    {
+     "h": "right_leg",
+     "en": [
+      -0.6,
+      -3,
+      3.2
+     ],
+     "tam": [
+      4.4,
+      5,
+      0.8
+     ]
+    },
+    {
+     "h": "left_leg",
+     "en": [
+      -0.4,
+      -9.4,
+      3.2
+     ],
+     "tam": [
+      5,
+      5.4,
+      0.8
+     ]
+    },
+    {
+     "h": "head",
+     "en": [
+      1.6,
+      11.6,
+      2.0
+     ],
+     "tam": [
+      7,
+      7,
+      1
+     ],
+     "tex": "fern",
+     "tinte": "#79b84f",
+     "cruz": 1
+    },
+    {
+     "h": "body",
+     "en": [
+      -7,
+      2.5,
+      0.6
+     ],
+     "tam": [
+      7,
+      8,
+      1
+     ],
+     "tex": "short_grass",
+     "tinte": "#79b84f",
+     "cruz": 1
+    },
+    {
+     "h": "left_arm",
+     "en": [
+      11,
+      3.2,
+      0.4
+     ],
+     "tam": [
+      7,
+      7,
+      1
+     ],
+     "tex": "oxeye_daisy",
+     "cruz": 1
+    }
+   ],
+   "cada": 0.02,
+   "k": [
+    [
+     20.526999999999997,
+     0
+    ],
+    [
+     20.776999999999997,
+     1.1
+    ],
+    [
+     20.927,
+     1
+    ],
+    [
+     23.16,
+     1
+    ]
+   ],
+   "t0": 20.527,
+   "vuelve": "el musgo del guardián",
+   "estrella": "«REMEMBER» → al gólem de la aldea le brota el musgo del guardián: es él → principio 2"
+  },
+  {
+   "tipo": "motas_mc",
+   "em": [
+    {
+     "en": [
+      54,
+      72,
+      60
+     ],
+     "t0": -6,
+     "t1": 17.327,
+     "n": 18,
+     "tex": "glint",
+     "vida": 5,
+     "vel": [
+      0.5,
+      0.12,
+      0
+     ],
+     "caos": 0.35,
+     "area": [
+      11,
+      4,
+      4
+     ],
+     "tam": 0.13,
+     "op": 0.8,
+     "color": "#fff7c9"
+    },
+    {
+     "en": [
+      72,
+      72,
+      60
+     ],
+     "t0": -6,
+     "t1": 17.327,
+     "n": 18,
+     "tex": "glint",
+     "vida": 5,
+     "vel": [
+      0.5,
+      0.12,
+      0
+     ],
+     "caos": 0.35,
+     "area": [
+      11,
+      4,
+      4
+     ],
+     "tam": 0.13,
+     "op": 0.8,
+     "color": "#fff7c9"
+    },
+    {
+     "en": [
+      70.5,
+      67.6,
+      61.75
+     ],
+     "t0": 16.307,
+     "n": 10,
+     "tex": "cherry",
+     "cuadros": 12,
+     "vida": 1.3,
+     "vel": [
+      0,
+      0.5,
+      0
+     ],
+     "caos": 0.7,
+     "area": [
+      0.2,
+      0.1,
+      0.2
+     ],
+     "tam": 0.14,
+     "color": "#ff6a5a"
+    },
+    {
+     "en": [
+      66.0,
+      68.7,
+      61.1
+     ],
+     "t0": 20.547,
+     "n": 26,
+     "tex": "generic",
+     "cuadros": 8,
+     "alreves": true,
+     "vida": 0.7,
+     "vel": [
+      0,
+      0.3,
+      0.4
+     ],
+     "caos": 1.5,
+     "area": [
+      0.8,
+      1.1,
+      0.3
+     ],
+     "tam": 0.24,
+     "frena": 3,
+     "color": "#7fb24a"
+    },
+    {
+     "en": [
+      67.75,
+      68.3,
+      61.75
+     ],
+     "t0": 21.997,
+     "t1": 24.16,
+     "n": 7,
+     "tex": "heart",
+     "vida": 1.1,
+     "vel": [
+      0,
+      0.7,
+      0
+     ],
+     "caos": 0.5,
+     "area": [
+      0.35,
+      0.15,
+      0.2
+     ],
+     "tam": 0.22
+    }
+   ]
+  },
+  {
+   "tipo": "apagon_mc",
+   "k": [
+    [
+     0,
+     1
+    ]
+   ],
+   "sol": [
+    [
+     0,
+     0.86
+    ],
+    [
+     23.16,
+     0.86
+    ]
+   ]
+  },
+  {
+   "tipo": "aire_mc",
+   "hora": "dia",
+   "nubesY": 58,
+   "nubes": 1
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.48779,
+   "v": 0.44507,
+   "y": 39.0645,
+   "dist": 35.553,
+   "incl": -9.885,
+   "giro": -22.543,
+   "fov": 46
+  },
+  {
+   "t": 1.718,
+   "u": 0.49084,
+   "v": 0.44507,
+   "y": 39.98,
+   "dist": 30.824,
+   "incl": 2.837,
+   "giro": -17.896,
+   "fov": 46
+  },
+  {
+   "t": 4.278,
+   "u": 0.47314,
+   "v": 0.45117,
+   "y": 41.75,
+   "dist": 18.408,
+   "incl": 11.669,
+   "giro": -10.929,
+   "fov": 44
+  },
+  {
+   "t": 5.878,
+   "u": 0.44873,
+   "v": 0.46948,
+   "y": 41.9332,
+   "dist": 7.931,
+   "incl": 4.414,
+   "giro": -8.881,
+   "fov": 42
+  },
+  {
+   "t": 6.758,
+   "u": 0.45483,
+   "v": 0.46948,
+   "y": 41.8721,
+   "dist": 7.201,
+   "incl": 3.888,
+   "giro": -9.782,
+   "fov": 42
+  },
+  {
+   "t": 7.458,
+   "u": 0.45911,
+   "v": 0.4707,
+   "y": 42.2994,
+   "dist": 4.714,
+   "incl": 4.455,
+   "giro": 0.744,
+   "fov": 42
+  },
+  {
+   "t": 8.098,
+   "u": 0.46765,
+   "v": 0.4707,
+   "y": 42.2994,
+   "dist": 4.837,
+   "incl": 4.342,
+   "giro": 1.45,
+   "fov": 42
+  },
+  {
+   "t": 9.458,
+   "u": 0.4939,
+   "v": 0.45117,
+   "y": 43.0928,
+   "dist": 17.243,
+   "incl": 6.912,
+   "giro": 3.27,
+   "fov": 42
+  },
+  {
+   "t": 12.187,
+   "u": 0.50244,
+   "v": 0.46643,
+   "y": 42.2383,
+   "dist": 9.131,
+   "incl": 4.601,
+   "giro": 2.306,
+   "fov": 42
+  },
+  {
+   "t": 13.107,
+   "u": 0.52319,
+   "v": 0.47253,
+   "y": 42.1773,
+   "dist": 7.285,
+   "incl": 4.324,
+   "giro": -0.963,
+   "fov": 41
+  },
+  {
+   "t": 14.567,
+   "u": 0.53571,
+   "v": 0.47803,
+   "y": 42.0552,
+   "dist": 4.961,
+   "incl": 4.234,
+   "giro": 2.121,
+   "fov": 40
+  },
+  {
+   "t": 15.707,
+   "u": 0.53754,
+   "v": 0.48047,
+   "y": 41.9637,
+   "dist": 4.924,
+   "incl": 6.048,
+   "giro": 4.289,
+   "fov": 40
+  },
+  {
+   "t": 16.327,
+   "u": 0.53845,
+   "v": 0.48169,
+   "y": 41.8721,
+   "dist": 4.693,
+   "incl": 6.721,
+   "giro": 5.636,
+   "fov": 39
+  },
+  {
+   "t": 17.327,
+   "u": 0.53571,
+   "v": 0.47864,
+   "y": 42.0857,
+   "dist": 5.403,
+   "incl": 4.86,
+   "giro": 3.9,
+   "fov": 40
+  },
+  {
+   "t": 17.331,
+   "u": 0.51587,
+   "v": 0.48169,
+   "y": 41.689,
+   "dist": 3.602,
+   "incl": 4.86,
+   "giro": 3.9,
+   "fov": 40
+  },
+  {
+   "t": 18.767,
+   "u": 0.52014,
+   "v": 0.48169,
+   "y": 41.6585,
+   "dist": 3.922,
+   "incl": 4.462,
+   "giro": 2.684,
+   "fov": 40
+  },
+  {
+   "t": 20.007,
+   "u": 0.51953,
+   "v": 0.48291,
+   "y": 41.628,
+   "dist": 3.215,
+   "incl": 2.721,
+   "giro": 8.746,
+   "fov": 40
+  },
+  {
+   "t": 20.927,
+   "u": 0.51831,
+   "v": 0.48169,
+   "y": 41.7195,
+   "dist": 3.567,
+   "incl": 1.471,
+   "giro": 6.882,
+   "fov": 40
+  },
+  {
+   "t": 22.047,
+   "u": 0.51831,
+   "v": 0.48291,
+   "y": 41.6585,
+   "dist": 3.256,
+   "incl": 1.074,
+   "giro": 6.459,
+   "fov": 40
+  },
+  {
+   "t": 23.16,
+   "u": 0.51831,
+   "v": 0.48291,
+   "y": 41.6585,
+   "dist": 3.082,
+   "incl": 0.567,
+   "giro": 7.97,
+   "fov": 40
+  }
+ ]
+}

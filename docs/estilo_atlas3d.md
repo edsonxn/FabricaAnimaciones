@@ -1381,6 +1381,19 @@ escribe `tomas/_lista.json`.
 - `cuadros.py` borra los cuadros viejos de cada toma que saca: con una lista parcial, las hojas del revisor quedan incompletas.
 - Ritmo medido: 49 s de toma en 109 s de render, 18 s en 45 s.
 
+### 11.7 Lo que sumó `mc_mobs_secretos` (lista de 13 mobs, 27-dic-2026; Gavilán)
+Primera LISTA del canal: 14 tomas cortas (18-52 s), una por puesto o por par de puestos, 64 % del video. Mobs con modelo y textura
+oficiales (`atlas/modelos.py`), capas propias en `atlas/capas_mobs.js`, trampas completas en `atlas/REVISION.md`.
+- **Nether:** `M.cima()` devuelve el TECHO; para apoyar algo en el suelo, `suelo()`.
+- **`mira`:** `maxV` pone tope al cabeceo; sin él el cuello se dobla 40° si el blanco está cerca y abajo.
+- **Fantasma o versión vieja de un mob:** `macizo=True` + `fantasma` = translúcido sin caras internas. Sin eso se ve como error.
+- **Aclarar un mob:** `tinteRGB` (> 1) aclara sin lavar la boca; `blanco` la borra.
+- **Mobs grandes (ghast, warden):** el encuadre se comprueba en el cuadro, no solo con `proy.py`: el ghast mide ~4,5 bloques sobre su `y`.
+- **Gato dormido:** `ovillo` + textura de ojos cerrados; el `echado` del juego lo pone de lado y se le pierde la cara.
+- **Dos tomas pegadas:** corte directo (entrada y salida 0) o se asoma el clip que va debajo.
+- **Clip de fondo por puesto:** la búsqueda automática trae paisajes SIN el mob nombrado: escogerlos a mano desde el principio.
+- **2D del formato lista:** `nucleo/mg_mc_mobs.py` (`puesto`, `onda`, `receta`, `traduce`).
+
 ## 12. ADAPTACIÓN A OTRO JUEGO: ELDEN RING (Runa Caída) — base común en `videos/_kit_atlas3d/mapas/er/` (16-dic-2026)
 Videos previos con el kit (sus FORMAS no se repiten, §R58): `er_lugares_pisaste` (8 tomas, 4-dic) y `er_midra_atrocidades`
 (5 tomas, 170 s = 13 %, 10-dic; antes del piso del 20 %). Mecanismo para copiar: `tomas.py` (F/E/W, `toma()` con paso a local,

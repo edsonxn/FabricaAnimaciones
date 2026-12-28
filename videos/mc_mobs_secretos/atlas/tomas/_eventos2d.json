@@ -1,0 +1,315 @@
+{
+ "_tiempos": "local",
+ "T10": [
+  [
+   6.4,
+   "aviso «First prototype: a cow»"
+  ]
+ ],
+ "T12": [
+  [
+   3.42,
+   "rótulo 1 IN 1,200"
+  ],
+  [
+   12.98,
+   "cifra 1200"
+  ],
+  [
+   18.92,
+   "rótulo XOCHIMILCO"
+  ]
+ ],
+ "T8": [
+  [
+   6.81,
+   "Steve lo mira y se congela"
+  ],
+  [
+   7.88,
+   "madera: se enciende el tronco"
+  ],
+  [
+   9.7,
+   "hojas muertas"
+  ],
+  [
+   16.1,
+   "piernas de hueso"
+  ],
+  [
+   25.09,
+   "brazos encendidos por los nudillos"
+  ],
+  [
+   8.8,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   11.0,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   12.99,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   15.12,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   15.64,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   16.16,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   17.8,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   19.69,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   26.77,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   28.07,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   28.69,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   29.25,
+   "parpadeo: otra pose, otro lugar"
+  ],
+  [
+   29.95,
+   "parpadeo: otra pose, otro lugar"
+  ]
+ ],
+ "T4": [
+  [
+   0.74,
+   "se dobla sobre el micrófono"
+  ],
+  [
+   14.12,
+   "primer golpe a la puerta"
+  ],
+  [
+   14.62,
+   "segundo golpe"
+  ],
+  [
+   15.12,
+   "la puerta se rompe"
+  ]
+ ],
+ "T2": [
+  [
+   3.9,
+   "manos vacías"
+  ],
+  [
+   7.14,
+   "tres disparos"
+  ],
+  [
+   9.9,
+   "el disparo se estira"
+  ],
+  [
+   15.3,
+   "explosión en cámara lenta"
+  ],
+  [
+   20.09,
+   "la mecha se enciende"
+  ],
+  [
+   27.59,
+   "el creeper se vuelve transparente"
+  ],
+  [
+   30.33,
+   "la casa vuela"
+  ],
+  [
+   33.49,
+   "cohetes"
+  ]
+ ],
+ "T9": [
+  [
+   4.24,
+   "cambia de pelo"
+  ],
+  [
+   6.32,
+   "gira y enseña el dibujo"
+  ],
+  [
+   10.13,
+   "los demás se van"
+  ],
+  [
+   15.57,
+   "el conejo se aleja"
+  ],
+  [
+   18.23,
+   "aparece el recuerdo"
+  ],
+  [
+   24.2,
+   "se vuelve sólido"
+  ]
+ ],
+ "T6": [
+  [
+   5.98,
+   "la cámara baja a la avenida"
+  ],
+  [
+   12.29,
+   "la gente sube y se borra"
+  ],
+  [
+   14.07,
+   "el brazo sube con la flor"
+  ],
+  [
+   15.81,
+   "la flor cae a la losa"
+  ],
+  [
+   17.33,
+   "corte a juego: la aldea"
+  ],
+  [
+   20.63,
+   "le brota el musgo"
+  ],
+  [
+   21.65,
+   "la flor pasa al niño"
+  ]
+ ],
+ "T3": [
+  [
+   2.12,
+   "se pone morado"
+  ],
+  [
+   5.92,
+   "regresa a la lava"
+  ],
+  [
+   11.44,
+   "se le meten las piernas"
+  ],
+  [
+   13.66,
+   "rebota"
+  ],
+  [
+   14.7,
+   "rebota"
+  ],
+  [
+   15.8,
+   "rebota"
+  ],
+  [
+   16.87,
+   "rebota"
+  ],
+  [
+   17.84,
+   "rebota"
+  ],
+  [
+   17.94,
+   "cae"
+  ],
+  [
+   23.31,
+   "se deshace"
+  ],
+  [
+   24.09,
+   "llega el de hoy"
+  ]
+ ],
+ "T7": [
+  [
+   3.06,
+   "el ghast baja"
+  ],
+  [
+   6.02,
+   "grita: sonido demo"
+  ],
+  [
+   9.76,
+   "la sombra se deshace"
+  ],
+  [
+   11.45,
+   "la cámara entra al estudio"
+  ],
+  [
+   14.48,
+   "el gato se para"
+  ],
+  [
+   16.75,
+   "se vuelve a dormir"
+  ],
+  [
+   18.45,
+   "se prende el foco rojo"
+  ]
+ ],
+ "T5": [
+  [
+   0.59,
+   "alzan la mano"
+  ],
+  [
+   5.81,
+   "el niño se va"
+  ],
+  [
+   9.05,
+   "picotea"
+  ],
+  [
+   9.55,
+   "se pone rojo y cae"
+  ],
+  [
+   10.5,
+   "humo y plumas"
+  ],
+  [
+   12.73,
+   "cae el 3"
+  ],
+  [
+   13.48,
+   "caen las 38 cifras"
+  ],
+  [
+   18.32,
+   "cae el 200"
+  ]
+ ]
+}

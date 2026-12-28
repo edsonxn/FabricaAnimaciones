@@ -1,0 +1,594 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 9.2,
+  "tipo": "video",
+  "texto": "Listen to this. That's a phantom. And that scream belongs to a real baby.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 9.2,
+  "t1": 18.925,
+  "tipo": "video",
+  "texto": "When Mojang's sound designer, Samuel Åberg, needed a voice for the monster that hunts you when you don't sleep, he used recordings of his own baby son, screaming.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.925,
+  "t1": 24.346,
+  "tipo": "video",
+  "texto": "He buried the sound under heavy effects, and put it in the sky of every world.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 24.346,
+  "t1": 34.348,
+  "tipo": "video",
+  "texto": "So if you stay up for three nights in Minecraft, what comes for you is a crying baby. Any parent will tell you that's realistic. And that's only number thirteen.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 34.348,
+  "t1": 45.325,
+  "tipo": "video",
+  "texto": "These are thirteen mobs you've met a hundred times, and the disturbing things hiding behind them. The last one has been doing something to your world this whole time.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 45.325,
+  "t1": 51.818,
+  "tipo": "video",
+  "texto": "Number twelve. The creeper. You know the hiss, and you know what comes next.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 51.818,
+  "t1": 61.643,
+  "tipo": "video",
+  "texto": "But that isn't the sound of an explosion. The game's first composer, Daniel Rosenfeld, didn't have any explosions.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 61.643,
+  "t1": 68.284,
+  "tipo": "video",
+  "texto": "What he could easily find on the internet were gunshots. So he took gunshots, and slowed them down.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 68.284,
+  "t1": 80.41,
+  "tipo": "video",
+  "texto": "And the game slows them down again, every time a creeper goes off. Even the hiss is borrowed. It's the fuse of a block of T N T, played at half speed.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 80.41,
+  "t1": 85.99,
+  "tipo": "video",
+  "texto": "Jeb, who runs the game today, has admitted that a monster like this probably wouldn't be added anymore.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.99,
+  "t1": 95.214,
+  "tipo": "video",
+  "texto": "It destroys what players build. The creeper only survives because it's famous. So the most famous monster in Minecraft is a burning fuse,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 95.214,
+  "t1": 104.468,
+  "tipo": "video",
+  "texto": "followed by a gun. Number eleven. The strider. Take one out of the lava and it turns purple, and starts to shiver.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.468,
+  "t1": 114.136,
+  "tipo": "video",
+  "texto": "It looks sad. The first version was much worse. In an early build, a strider on dry land pulled its legs into its body.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 114.136,
+  "t1": 119.346,
+  "tipo": "video",
+  "texto": "Then it bounced around, helpless, taking damage, until it died.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 119.346,
+  "t1": 128.035,
+  "tipo": "video",
+  "texto": "The developer who made it, Brandon Pearce, called that kind of sad, and took it out. Now they're only cold. But something stayed.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 128.035,
+  "t1": 138.342,
+  "tipo": "video",
+  "texto": "Players dig little pools of lava at home, just to keep their striders warm. The game never asks them to. Number ten. The zombie.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 138.342,
+  "t1": 148.346,
+  "tipo": "video",
+  "texto": "This is the first monster most of us ever heard in the dark. It isn't an actor. It's a sick man.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 148.346,
+  "t1": 154.326,
+  "tipo": "video",
+  "texto": "Rosenfeld had a horrible flu, and his throat was destroyed. Most people would go to bed.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.326,
+  "t1": 163.79,
+  "tipo": "video",
+  "texto": "He decided it was the perfect day to record a zombie. So he leaned into a microphone, and gurgled. And here's the strange part.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 163.79,
+  "t1": 171.231,
+  "tipo": "video",
+  "texto": "Rosenfeld also did the voice of the villagers. That hmm is him too.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 171.231,
+  "t1": 181.27,
+  "tipo": "video",
+  "texto": "So when a zombie breaks down a door and catches a villager, it's the same man on both sides. He's hunting himself. Number nine.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 181.27,
+  "t1": 191.069,
+  "tipo": "video",
+  "texto": "The parrot, and the cookie. Before parrots were officially released, you tamed them by feeding them cookies. Cute, right? There was one problem.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 191.069,
+  "t1": 199.391,
+  "tipo": "video",
+  "texto": "Chocolate is poison for real parrots. Players asked Mojang to change it, before some kid tried it on a real pet.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 199.391,
+  "t1": 210.098,
+  "tipo": "video",
+  "texto": "They did more than change it. Now, on Java Edition, one cookie kills a parrot instantly. And the damage it does is a three, followed by thirty-eight digits.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 210.098,
+  "t1": 216.968,
+  "tipo": "video",
+  "texto": "To compare: the ender dragon has two hundred health. And if you keep yours alive, listen closely.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 216.968,
+  "t1": 225.43,
+  "tipo": "video",
+  "texto": "One of its normal sounds is a word. It's saying hello.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 225.43,
+  "t1": 234.13,
+  "tipo": "video",
+  "texto": "Number eight. The iron golem. Sometimes a golem stops in the middle of the village, and holds out a poppy to a child.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 234.13,
+  "t1": 243.508,
+  "tipo": "video",
+  "texto": "It's the sweetest thing in the game, until you know where it comes from. It's a tribute to Castle in the Sky, the 1986 film by Hayao Miyazaki.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 243.508,
+  "t1": 249.387,
+  "tipo": "video",
+  "texto": "In it, a giant robot covered in moss is the last guardian of an empty city.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 249.387,
+  "t1": 259.237,
+  "tipo": "video",
+  "texto": "The people it protected are long gone. And the robot offers a flower, to be left at a grave. So next time a golem hands a flower to a little villager,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 259.237,
+  "t1": 265.664,
+  "tipo": "video",
+  "texto": "remember what the flower was for. Number seven. The ghast.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 265.664,
+  "t1": 276.205,
+  "tipo": "video",
+  "texto": "Out in the Nether, this can sound like someone crying. It's Rosenfeld's cat. He said the cat had a strange habit.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 276.205,
+  "t1": 285.572,
+  "tipo": "video",
+  "texto": "If you woke him up, he sounded very human. One day there happened to be a microphone next to him when he complained. And there's another ghast sound,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 285.572,
+  "t1": 296.207,
+  "tipo": "video",
+  "texto": "one that has been sitting in the game's files, unused, for over a decade. The file is called affectionate scream.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 296.207,
+  "t1": 302.93,
+  "tipo": "video",
+  "texto": "We have no idea who the ghast was being affectionate to, and we're not going to ask.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 302.93,
+  "t1": 313.501,
+  "tipo": "video",
+  "texto": "Number six. The creaking. It only moves when you look away. And when it does, it sounds like this.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 313.501,
+  "t1": 319.541,
+  "tipo": "video",
+  "texto": "There's wood in there. Twigs, dead leaves, an old chair dragged across the floor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 319.541,
+  "t1": 329.323,
+  "tipo": "video",
+  "texto": "But the sound designer wanted the walk to feel like bones. So he also recorded teeth. And a man at Mojang, Anthony Toczek, gave them something else.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 329.323,
+  "t1": 340.43,
+  "tipo": "video",
+  "texto": "The cracking of his own knuckles. So when you hear a creaking coming closer in the Pale Garden, part of what you hear is a person.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 340.43,
+  "t1": 347.198,
+  "tipo": "video",
+  "texto": "Number five. A rabbit called Toast. Put a name tag on any rabbit, write the word Toast,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 347.198,
+  "t1": 353.995,
+  "tipo": "video",
+  "texto": "and its fur changes. Black and white, with a pattern no other rabbit has. Toast was real.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 353.995,
+  "t1": 361.152,
+  "tipo": "video",
+  "texto": "In June 2014, a player wrote to Mojang for his girlfriend. Her rabbit had gone missing that week.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.152,
+  "t1": 372.074,
+  "tipo": "video",
+  "texto": "She asked them to put him in the game, so she could remember him each time she played. And a developer, Ryan Holtz, did it. There's one last detail. If you breed Toast,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 372.074,
+  "t1": 379.66,
+  "tipo": "video",
+  "texto": "the babies never look like him. In every world, you only get the one you name. Meanwhile, in the game's files,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 379.66,
+  "t1": 390.48,
+  "tipo": "video",
+  "texto": "the sound of a rabbit dying is called bunnymurder. So not everyone at Mojang was in the same mood. Number four. The warden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 390.48,
+  "t1": 398.605,
+  "tipo": "video",
+  "texto": "Mojang went through a hundred seventy-five designs to get this monster right. But the first one that walked in the dark was a cow.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 398.605,
+  "t1": 406.727,
+  "tipo": "video",
+  "texto": "To test the darkness, they put a plain cow in a cave, and made the lights flicker around it. The disturbing part is in the final version.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 406.727,
+  "t1": 415.977,
+  "tipo": "video",
+  "texto": "Look at its chest. Those shapes glowing between the ribs are souls. Its creator said those souls were incredibly important to its story.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 415.977,
+  "t1": 423.812,
+  "tipo": "video",
+  "texto": "Now listen to it breathe, and to the heart. And one more thing.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 423.812,
+  "t1": 432.112,
+  "tipo": "video",
+  "texto": "The warden is blind. But if you look through its eyes in Spectator mode, it can see perfectly. Players reported it as a bug.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 432.112,
+  "t1": 442.927,
+  "tipo": "video",
+  "texto": "Mojang's answer: it works as intended. The game never tells you whose souls they are. It only shows you that they're inside, and that they glow with every heartbeat.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 442.927,
+  "t1": 451.195,
+  "tipo": "video",
+  "texto": "Number three. The ravager. It looks like an animal. A big, angry bull that the pillagers ride into your village.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 451.195,
+  "t1": 458.187,
+  "tipo": "video",
+  "texto": "So let's listen to one dying. This is a ravager.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 458.187,
+  "t1": 470.208,
+  "tipo": "video",
+  "texto": "And this is a pillager, one of the raiders who ride it. First at normal speed, and then slowed down to seventy percent.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 470.208,
+  "t1": 475.323,
+  "tipo": "video",
+  "texto": "It's the same scream. And it isn't the only one. We compared the files.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 475.323,
+  "t1": 485.796,
+  "tipo": "video",
+  "texto": "This is a villager, refusing a trade. And this is the ravager breathing.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 485.796,
+  "t1": 491.772,
+  "tipo": "video",
+  "texto": "There's an evoker in there too. Under the armor, the beast speaks with the voices of people.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 491.772,
+  "t1": 500.761,
+  "tipo": "video",
+  "texto": "Mojang never explained what a ravager is made from. We'd rather not know. Number two. The axolotl.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 500.761,
+  "t1": 511.082,
+  "tipo": "video",
+  "texto": "The blue one is the rarest thing you can breed in the game. One chance in one thousand two hundred. That number isn't there for balance. It's a count.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 511.082,
+  "t1": 519.357,
+  "tipo": "video",
+  "texto": "When Mojang was making the axolotl, there were only about one thousand two hundred of them left in the wild. In the whole world.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 519.357,
+  "t1": 526.222,
+  "tipo": "video",
+  "texto": "Their last home is the canals of Xochimilco, in Mexico City. And in the wild, they're almost gone.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 526.222,
+  "t1": 537.365,
+  "tipo": "video",
+  "texto": "So every time you breed two axolotls and hope for a blue one, your odds are the entire species. And there's a message about them. In the notes of an old Minecraft launcher update,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 537.365,
+  "t1": 545.496,
+  "tipo": "video",
+  "texto": "someone hid a line in the alphabet of the enchanting table. Translated, it says: The axolotls are not what they seem.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 545.496,
+  "t1": 553.77,
+  "tipo": "video",
+  "texto": "Nobody at Mojang has explained that one either. They're very good at not explaining things. Number one.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 553.77,
+  "t1": 564.619,
+  "tipo": "video",
+  "texto": "The enderman. You've seen it a thousand times. A tall black figure, in the distance, carrying a block of grass.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 564.619,
+  "t1": 570.179,
+  "tipo": "video",
+  "texto": "It looks random. Almost funny. It takes a block from here, and leaves it over there.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 570.179,
+  "t1": 580.304,
+  "tipo": "video",
+  "texto": "Players have joked about it since 2011. But an official Minecraft book, about how the game was designed, calls the reason a well-kept secret.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 580.304,
+  "t1": 587.637,
+  "tipo": "video",
+  "texto": "The endermen are trying to bring about the collapse of all dimensions. The blocks they move are key to the world's existence.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 587.637,
+  "t1": 596.985,
+  "tipo": "video",
+  "texto": "And they're taking them away, one at a time. It's hilariously slow, the book admits. But they have eternity on their side.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 596.985,
+  "t1": 605.464,
+  "tipo": "video",
+  "texto": "So that hole you found in your lawn, the one you filled with dirt and forgot about, wasn't a glitch. It was progress.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 605.464,
+  "t1": 615.284,
+  "tipo": "video",
+  "texto": "Thirteen mobs you thought you knew. A baby, a gun, a sick man, a cat, a lost pet, and the slow end of the world.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 615.284,
+  "t1": 622.536,
+  "tipo": "video",
+  "texto": "Which one got you? Tell us in the comments. And if you know a darker one, leave it there, because this list can grow.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 622.536,
+  "t1": 634.154,
+  "tipo": "video",
+  "texto": "If you like what's hidden behind every block, subscribe to Mapped in Blocks. And if you want the one monster that was never in the game at all, our investigation on Herobrine is right here.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 634.154,
+  "t1": 640.625,
+  "tipo": "video",
+  "texto": "Before you go, check your world. Count the blocks.",
+  "clip_s": 8
+ }
+]

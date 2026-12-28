@@ -87,3 +87,12 @@ Ojo: lo largo suele ser el video «estrella» de cada canal (sesgo), y un canal 
 **FÓRMULA VIGENTE: 12-15 min** (temas con material para 2-3 actos: historia + giros + lo que se encontró); nunca < 10 min;
 subir a 15-20 min cuando Studio muestre retención media ≥ 40 % en los primeros videos. Costo: con Atlas ≥ 50 % sin techo
 (§C22), 13 min = ~6,5 min de tomas Atlas (≈ 1,8× las de Herobrine): sumar ~1 día de render por video.
+
+## FÓRMULA VIGENTE (27-dic-2026) — primera LISTA del canal
+Medido el 27-dic: Herobrine 4 369 vistas (30,5 % visto), Far Lands 280, semillas de pack.png 42; 22 suscriptores. Lo que despega es
+lo que TODO jugador reconoce por su nombre; la cacería técnica no arranca en un canal chico.
+- **Lista de 13 cosas que cualquiera conoce, con un dato que casi nadie sabe en cada puesto**, 11-12 min, sin introducción: el puesto
+  13 empieza en el segundo 0 (los dos videos medidos pierden ~45 % antes del 10 %).
+- El dato se DEMUESTRA (el sonido suena solo, el archivo se compara, el texto se traduce), no solo se cuenta.
+- Título EN: número + «Minecraft» + cosa conocida + 1 palabra en MAYÚSCULAS. Primer caso: `mc_mobs_secretos`.
+- Leer la curva a los 7 días contra Herobrine: si el salto por puesto se ve en la retención, repetir formato (bloques, estructuras, objetos).

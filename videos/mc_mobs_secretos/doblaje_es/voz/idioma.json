@@ -1,0 +1,1351 @@
+{
+ "cierre_0": [
+  {
+   "t0": 0,
+   "t1": 1.87,
+   "texto": "13 mobs que creías conocer.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 2.29,
+   "t1": 9.39,
+   "texto": "Un bebé, un disparo, un enfermo, un gato, una mascota perdida y el lento fin del mundo.",
+   "p": 0.967,
+   "otro": "en",
+   "p_otro": 0.023
+  }
+ ],
+ "cierre_1": [
+  {
+   "t0": 0,
+   "t1": 4.11,
+   "texto": "¿Cuál te pegó más? Vínoslo en los comentarios. Y si conoces uno más oscuro,",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 4.23,
+   "t1": 6.91,
+   "texto": "déjalo ahí, porque esta lista puede crecer.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "cierre_2": [
+  {
+   "t0": 0,
+   "t1": 4.43,
+   "texto": "Si te gusta lo que se esconde detrás de cada bloque, suscríbete a Mapped in Blocks.",
+   "p": 0.974,
+   "otro": "en",
+   "p_otro": 0.023
+  }
+ ],
+ "cierre_3": [
+  {
+   "t0": 0,
+   "t1": 6.51,
+   "texto": "Y si quieres conocer al único monstruo que nunca estuvo en el juego, nuestra investigación sobre Herobrine está justo aquí.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "cierre_4": [
+  {
+   "t0": 0,
+   "t1": 3.37,
+   "texto": "Antes de irte, revisa tu mundo. Cuenta los bloques.",
+   "p": 0.992,
+   "otro": "en",
+   "p_otro": 0.005
+  }
+ ],
+ "p10_0": [
+  {
+   "t0": 0,
+   "t1": 2.23,
+   "texto": "Número 10. El Zombie.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p10_1": [
+  {
+   "t0": 0,
+   "t1": 3.67,
+   "texto": "Es el primer monstruo que casi todos oímos en la oscuridad.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p10_2": [
+  {
+   "t0": 0,
+   "t1": 2.53,
+   "texto": "No es un actor, es un enfermo.",
+   "p": 0.963,
+   "otro": "en",
+   "p_otro": 0.023
+  }
+ ],
+ "p10_3": [
+  {
+   "t0": 0,
+   "t1": 4.35,
+   "texto": "Rosenfeld tenía una gripe horrible y la garganta destrozada.",
+   "p": 0.992,
+   "otro": "en",
+   "p_otro": 0.004
+  },
+  {
+   "t0": 4.73,
+   "t1": 6.07,
+   "texto": "Cualquiera se iría a la cama.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 6.55,
+   "t1": 9.63,
+   "texto": "Él decidió que era el día perfecto para grabar un zombie.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p10_4": [
+  {
+   "t0": 0,
+   "t1": 2.79,
+   "texto": "Se acercó al micrófono e hizo gárgaras.",
+   "p": 1.0,
+   "otro": "pt",
+   "p_otro": 0.0
+  }
+ ],
+ "p10_5": [
+  {
+   "t0": 0,
+   "t1": 7.07,
+   "texto": "Y aquí viene lo raro. Rosenfeld también hizo la voz de los aldeanos. Ese, hmm, también es él.",
+   "p": 0.995,
+   "otro": "en",
+   "p_otro": 0.004
+  }
+ ],
+ "p10_6": [
+  {
+   "t0": 0,
+   "t1": 5.69,
+   "texto": "O sea que cuando un zombi tira una puerta y atrapa a un aldeano, es el mismo hombre en los dos lados.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 6.21,
+   "t1": 7.79,
+   "texto": "Se está cazando a sí mismo.",
+   "p": 0.984,
+   "otro": "en",
+   "p_otro": 0.006
+  }
+ ],
+ "p11_0": [
+  {
+   "t0": 0,
+   "t1": 2.19,
+   "texto": "Número 11. El Strider.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.005
+  }
+ ],
+ "p11_1": [
+  {
+   "t0": 0,
+   "t1": 3.57,
+   "texto": "Sácalo de la lava y se pone morado y empieza a temblar.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 5.37,
+   "t1": 7.57,
+   "texto": "La primera versión era mucho peor.",
+   "p": 0.981,
+   "otro": "en",
+   "p_otro": 0.014
+  }
+ ],
+ "p11_2": [
+  {
+   "t0": 0,
+   "t1": 4.85,
+   "texto": "En una versión temprana, el Strider en tierra firme metía las patas en el cuerpo.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p11_3": [
+  {
+   "t0": 0,
+   "t1": 4.85,
+   "texto": "Y rebotaba por ahí, indefenso, perdiendo vida hasta morirse.",
+   "p": 0.981,
+   "otro": "en",
+   "p_otro": 0.007
+  }
+ ],
+ "p11_4": [
+  {
+   "t0": 0,
+   "t1": 4.53,
+   "texto": "Su creador, Brandon Pierce, dijo que era algo triste y lo quitó.",
+   "p": 0.979,
+   "otro": "en",
+   "p_otro": 0.019
+  },
+  {
+   "t0": 4.93,
+   "t1": 6.45,
+   "texto": "Ahora solo pasan frío.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p11_5": [
+  {
+   "t0": 0,
+   "t1": 4.91,
+   "texto": "Pero algo quedó. Hay jugadores que hacen pocitas de lava en casa, solo para que sus",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.003
+  },
+  {
+   "t0": 4.81,
+   "t1": 8.35,
+   "texto": "striders no pasen frío. El juego nunca se los pide.",
+   "p": 0.99,
+   "otro": "en",
+   "p_otro": 0.009
+  }
+ ],
+ "p12_0": [
+  {
+   "t0": 0,
+   "t1": 2.19,
+   "texto": "Número 12. El Creeper.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.004
+  }
+ ],
+ "p12_1": [
+  {
+   "t0": 0,
+   "t1": 2.65,
+   "texto": "Conoces el siseo, y sabes lo que sigue.",
+   "p": 0.993,
+   "otro": "en",
+   "p_otro": 0.005
+  }
+ ],
+ "p12_2": [
+  {
+   "t0": 0,
+   "t1": 1.99,
+   "texto": "Pero eso no es una explosión.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p12_3": [
+  {
+   "t0": 0,
+   "t1": 4.29,
+   "texto": "El primer compositor del juego, Daniel Rosenfeld, no tenía explosiones.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 4.69,
+   "t1": 7.71,
+   "texto": "Lo que sí encontraba fácil en internet eran disparos.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 7.91,
+   "t1": 10.85,
+   "texto": "Así que tomó disparos y los hizo más lentos.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p12_4": [
+  {
+   "t0": 0,
+   "t1": 3.93,
+   "texto": "Y el juego los vuelve a hacer lentos cada vez que estalla un Creeper.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p12_5": [
+  {
+   "t0": 0,
+   "t1": 4.95,
+   "texto": "Hasta el siseo es prestado, es la mecha de un bloque de dinamita, a la mitad de velocidad.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p12_6": [
+  {
+   "t0": 0,
+   "t1": 4.71,
+   "texto": "Jeb, que hoy dirige el juego, admitió que un monstruo así ya no lo agregarían.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 4.99,
+   "t1": 7.09,
+   "texto": "Destruye lo que construyen los jugadores.",
+   "p": 0.993,
+   "otro": "en",
+   "p_otro": 0.004
+  },
+  {
+   "t0": 7.49,
+   "t1": 9.93,
+   "texto": "El Creeper sobrevive solo porque es famoso.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p12_7": [
+  {
+   "t0": 0,
+   "t1": 5.53,
+   "texto": "O sea que el monstruo más famoso de Minecraft es una mecha encendida y luego un disparo.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p13_0": [],
+ "p13_1": [
+  {
+   "t0": 0,
+   "t1": 3.79,
+   "texto": "Eso es un phantom, y ese grito es de un bebé de verdad.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p13_2": [
+  {
+   "t0": 0,
+   "t1": 2.85,
+   "texto": "Cuando el diseñador de sonido de Mojang, Samuel Aberg,",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 2.89,
+   "t1": 5.83,
+   "texto": "necesitó una voz para el monstruo que te persigue si no duermes,",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 6.03,
+   "t1": 9.39,
+   "texto": "usó grabaciones de su propio hijo, un bebé, gritando.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p13_3": [
+  {
+   "t0": 0,
+   "t1": 5.07,
+   "texto": "Lo enterró bajo un montón de efectos y lo puso en el cielo de todos los mundos.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p13_4": [
+  {
+   "t0": 0,
+   "t1": 5.39,
+   "texto": "O sea que, si pasas tres noches sin dormir en Minecraft, lo que viene por ti es un bebé llorando.",
+   "p": 0.986,
+   "otro": "en",
+   "p_otro": 0.009
+  },
+  {
+   "t0": 5.91,
+   "t1": 7.85,
+   "texto": "Cualquier papá te dirá que es realista.",
+   "p": 0.993,
+   "otro": "en",
+   "p_otro": 0.003
+  }
+ ],
+ "p13_5": [
+  {
+   "t0": 0,
+   "t1": 2.05,
+   "texto": "Y ese es apenas el número 13.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 2.43,
+   "t1": 7.23,
+   "texto": "Son 13 mobs que has visto 100 veces y las cosas perturbadoras que esconden.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 7.49,
+   "t1": 10.87,
+   "texto": "El último lleva todo este tiempo haciéndole algo a tu mundo.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p1_0": [
+  {
+   "t0": 0,
+   "t1": 2.03,
+   "texto": "Número 1. El Enderman.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p1_1": [
+  {
+   "t0": 0,
+   "t1": 1.65,
+   "texto": "Lo has visto mil veces.",
+   "p": 0.992,
+   "otro": "en",
+   "p_otro": 0.005
+  },
+  {
+   "t0": 2.13,
+   "t1": 6.39,
+   "texto": "Una figura alta y negra, a lo lejos, cargando un bloque de pasto.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p1_2": [
+  {
+   "t0": 0,
+   "t1": 2.39,
+   "texto": "Parece al azar. Casi da risa.",
+   "p": 0.983,
+   "otro": "en",
+   "p_otro": 0.008
+  },
+  {
+   "t0": 2.81,
+   "t1": 4.59,
+   "texto": "Toma un bloque de aquí y lo deja allá.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 4.89,
+   "t1": 7.57,
+   "texto": "Los jugadores bromean con eso desde 2011.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p1_3": [
+  {
+   "t0": 0,
+   "t1": 6.47,
+   "texto": "Pero un libro oficial de Minecraft sobre cómo se diseñó el juego dice que la razón es un secreto bien guardado.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p1_4": [
+  {
+   "t0": 0,
+   "t1": 4.01,
+   "texto": "Los Endermen intentan provocar el colapso de todas las dimensiones.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p1_5": [
+  {
+   "t0": 0,
+   "t1": 6.15,
+   "texto": "Los bloques que mueven son clave para que el mundo exista, y se los están llevando, uno por uno.",
+   "p": 0.993,
+   "otro": "en",
+   "p_otro": 0.004
+  }
+ ],
+ "p1_6": [
+  {
+   "t0": 0,
+   "t1": 5.43,
+   "texto": "Es ridículamente lento, admite el libro, pero tienen la eternidad de su lado.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p1_7": [
+  {
+   "t0": 0,
+   "t1": 7.37,
+   "texto": "Así que ese hoyo que encontraste en tu jardín, el que tapaste con tierra y olvidaste, no fue un error, fue un avance.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p2_0": [
+  {
+   "t0": 0,
+   "t1": 2.11,
+   "texto": "Número 2. El ajolote.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p2_1": [
+  {
+   "t0": 0,
+   "t1": 3.15,
+   "texto": "El azul es lo más raro que puedes criar en el juego.",
+   "p": 0.993,
+   "otro": "en",
+   "p_otro": 0.004
+  },
+  {
+   "t0": 3.41,
+   "t1": 4.85,
+   "texto": "Uno entre 1,200.",
+   "p": 0.979,
+   "otro": "en",
+   "p_otro": 0.011
+  }
+ ],
+ "p2_2": [
+  {
+   "t0": 0,
+   "t1": 3.37,
+   "texto": "Ese número no está ahí por equilibrio. Es un conteo.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p2_3": [
+  {
+   "t0": 0,
+   "t1": 4.35,
+   "texto": "Cuando Mojang hacía el ajolote, quedaban unos 1200 en libertad.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 4.49,
+   "t1": 5.93,
+   "texto": "¡En el mundo entero!",
+   "p": 0.983,
+   "otro": "en",
+   "p_otro": 0.009
+  }
+ ],
+ "p2_4": [
+  {
+   "t0": 0,
+   "t1": 3.71,
+   "texto": "Su último hogar son los canales de Xochimilco, en la Ciudad de México.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 4.07,
+   "t1": 6.29,
+   "texto": "Y en libertad, ya casi no quedan.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p2_5": [
+  {
+   "t0": 0,
+   "t1": 6.27,
+   "texto": "O sea que cada vez que crías dos ajolotes esperando uno azul, tus probabilidades son la especie entera.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p2_6": [
+  {
+   "t0": 0,
+   "t1": 1.53,
+   "texto": "Y hay un mensaje sobre ellos.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 1.97,
+   "t1": 4.59,
+   "texto": "En las notas de una vieja actualización de Launcher,",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.003
+  },
+  {
+   "t0": 4.71,
+   "t1": 8.03,
+   "texto": "alguien escondió una línea en el alfabeto de la mesa de encantamientos.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 8.37,
+   "t1": 9.45,
+   "texto": "Traducida, dice,",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 9.75,
+   "t1": 12.13,
+   "texto": "Los ajolotes no son lo que parecen.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.004
+  }
+ ],
+ "p2_7": [
+  {
+   "t0": 0,
+   "t1": 2.41,
+   "texto": "Eso tampoco lo ha explicado nadie en Mojang.",
+   "p": 0.991,
+   "otro": "en",
+   "p_otro": 0.006
+  },
+  {
+   "t0": 2.83,
+   "t1": 5.01,
+   "texto": "Son buenísimos para no explicar cosas.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.004
+  }
+ ],
+ "p3_0": [
+  {
+   "t0": 0,
+   "t1": 2.37,
+   "texto": "Número 3. El Devastador.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p3_1": [
+  {
+   "t0": 0,
+   "t1": 5.35,
+   "texto": "Parece un animal, un toro enorme y furioso que los saqueadores montan hasta tu aldea.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 5.77,
+   "t1": 7.53,
+   "texto": "Así que oigamos morir a uno.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p3_2": [
+  {
+   "t0": 0,
+   "t1": 1.17,
+   "texto": "Este es uno.",
+   "p": 0.984,
+   "otro": "en",
+   "p_otro": 0.011
+  }
+ ],
+ "p3_3": [
+  {
+   "t0": 0,
+   "t1": 2.75,
+   "texto": "Y este es un saqueador, de los que lo montan.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 3.07,
+   "t1": 6.79,
+   "texto": "Primero a velocidad normal, y luego al 70%.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p3_4": [
+  {
+   "t0": 0,
+   "t1": 2.63,
+   "texto": "Es el mismo grito, y no es el único.",
+   "p": 0.992,
+   "otro": "en",
+   "p_otro": 0.005
+  },
+  {
+   "t0": 3.07,
+   "t1": 4.27,
+   "texto": "Comparamos los archivos.",
+   "p": 0.995,
+   "otro": "en",
+   "p_otro": 0.003
+  }
+ ],
+ "p3_5": [
+  {
+   "t0": 0,
+   "t1": 2.67,
+   "texto": "Este es un aldeano, rechazando un trato.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p3_6": [
+  {
+   "t0": 0,
+   "t1": 2.35,
+   "texto": "Y este, el devastador respirando.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p3_7": [
+  {
+   "t0": 0,
+   "t1": 5.43,
+   "texto": "También hay un evocador ahí dentro. Bajo la armadura, la bestia habla con voces de personas.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p3_8": [
+  {
+   "t0": 0,
+   "t1": 4.35,
+   "texto": "Mojang nunca explicó de qué está hecho. Preferimos no saberlo.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.003
+  }
+ ],
+ "p4_0": [
+  {
+   "t0": 0,
+   "t1": 2.25,
+   "texto": "Número 4. El Warden.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.005
+  }
+ ],
+ "p4_1": [
+  {
+   "t0": 0,
+   "t1": 4.71,
+   "texto": "Mojang hizo 175 diseños hasta dar con este monstruo.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 4.65,
+   "t1": 7.81,
+   "texto": "Pero el primero que caminó en la oscuridad fue una vaca.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p4_2": [
+  {
+   "t0": 0,
+   "t1": 4.75,
+   "texto": "Pusieron una vaca común en una cueva e hicieron parpadear las luces a su alrededor.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p4_3": [
+  {
+   "t0": 0,
+   "t1": 2.13,
+   "texto": "Lo perturbador está en la versión final.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 2.53,
+   "t1": 3.51,
+   "texto": "¡Mírale el pecho!",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 3.93,
+   "t1": 7.07,
+   "texto": "Esas formas que brillan entre las costillas son almas.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p4_4": [
+  {
+   "t0": 0,
+   "t1": 3.93,
+   "texto": "Su creador dijo que esas almas eran importantísimas para su historia.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 4.41,
+   "t1": 7.49,
+   "texto": "Ahora, escúchalo respirar y escucha el corazón.",
+   "p": 0.981,
+   "otro": "en",
+   "p_otro": 0.008
+  }
+ ],
+ "p4_5": [
+  {
+   "t0": 0,
+   "t1": 6.55,
+   "texto": "Y otra cosa, el Warden es ciego, pero si miras por sus ojos en modo espectador, ve perfectamente.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 6.95,
+   "t1": 8.91,
+   "texto": "Los jugadores lo reportaron como error.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 9.27,
+   "t1": 12.09,
+   "texto": "La respuesta de Mojang, así debe funcionar.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p4_6": [
+  {
+   "t0": 0,
+   "t1": 7.29,
+   "texto": "El juego nunca te dice de quién son esas almas, solo te enseña que están adentro y que brillan con cada latido.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p5_0": [
+  {
+   "t0": 0,
+   "t1": 3.21,
+   "texto": "Número 5. Un conejo llamado Toast.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.005
+  }
+ ],
+ "p5_1": [
+  {
+   "t0": 0,
+   "t1": 4.99,
+   "texto": "Ponle una etiqueta a cualquier conejo. Escribe la palabra TOAST y su pelaje cambia.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 5.29,
+   "t1": 8.31,
+   "texto": "Blanco y negro, con un patrón que ningún otro tiene.",
+   "p": 0.988,
+   "otro": "en",
+   "p_otro": 0.008
+  }
+ ],
+ "p5_2": [
+  {
+   "t0": 0,
+   "t1": 8.13,
+   "texto": "Toast existió. En junio de 2014, un jugador le escribió a Mojang por su novia. Esa semana se le había perdido su conejo.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p5_3": [
+  {
+   "t0": 0,
+   "t1": 6.97,
+   "texto": "Ella pidió que lo metieran al juego, para recordarlo cada vez que jugara, y un desarrollador, Ryan Holtz, lo hizo.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p5_4": [
+  {
+   "t0": 0,
+   "t1": 7.63,
+   "texto": "Queda un detalle. Si crías a Toast, las crías nunca se le parecen. En cada mundo solo tienes al que tú nombras.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p5_5": [
+  {
+   "t0": 0,
+   "t1": 6.35,
+   "texto": "Mientras tanto, en los archivos del juego, el sonido de un conejo muriendo se llama Bunny Murder, Conejicidio.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 6.75,
+   "t1": 9.63,
+   "texto": "No todos en Mojang andaban igual de sentimentales.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p6_0": [
+  {
+   "t0": 0,
+   "t1": 2.27,
+   "texto": "Número 6. El Creaking.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p6_1": [
+  {
+   "t0": 0,
+   "t1": 2.13,
+   "texto": "Solo se mueve cuando no lo miras.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 2.33,
+   "t1": 4.21,
+   "texto": "Y cuando se mueve, suena así.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p6_2": [
+  {
+   "t0": 0,
+   "t1": 5.65,
+   "texto": "Ahí hay madera, ramitas, hojas secas, una silla vieja arrastrada por el piso.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.004
+  }
+ ],
+ "p6_3": [
+  {
+   "t0": 0,
+   "t1": 3.41,
+   "texto": "Pero el diseñador quería que sus pasos se sintieran como huesos.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 3.69,
+   "t1": 5.53,
+   "texto": "Así que también grabó dientes.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p6_4": [
+  {
+   "t0": 0,
+   "t1": 3.63,
+   "texto": "Y un hombre de Mojang, Anthony Tosek, le dio algo más.",
+   "p": 0.962,
+   "otro": "en",
+   "p_otro": 0.033
+  },
+  {
+   "t0": 4.05,
+   "t1": 6.35,
+   "texto": "El tronido de sus propios nudillos.",
+   "p": 0.986,
+   "otro": "en",
+   "p_otro": 0.007
+  }
+ ],
+ "p6_5": [
+  {
+   "t0": 0,
+   "t1": 5.83,
+   "texto": "Así que cuando oyes un creaking acercarse en el jardín pálido, parte de lo que oyes es una persona.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p7_0": [
+  {
+   "t0": 0,
+   "t1": 2.15,
+   "texto": "Número 7. El Gast.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p7_1": [
+  {
+   "t0": 0,
+   "t1": 3.17,
+   "texto": "En el Nether, esto puede sonar como alguien llorando.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p7_2": [
+  {
+   "t0": 0,
+   "t1": 1.55,
+   "texto": "Es el gato de Rosenfeld.",
+   "p": 0.984,
+   "otro": "en",
+   "p_otro": 0.013
+  }
+ ],
+ "p7_3": [
+  {
+   "t0": 0,
+   "t1": 2.47,
+   "texto": "Contó que el gato tenía una maña rara.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 2.85,
+   "t1": 5.39,
+   "texto": "Si lo despertabas, sonaba muy humano.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 5.77,
+   "t1": 8.79,
+   "texto": "Un día había un micrófono junto a él cuando se quejó.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p7_4": [
+  {
+   "t0": 0,
+   "t1": 5.53,
+   "texto": "Y hay otro sonido del Ghast, que lleva más de una década en los archivos del juego sin usarse.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  },
+  {
+   "t0": 5.95,
+   "t1": 8.39,
+   "texto": "El archivo se llama Grito Cariñoso.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p7_5": [
+  {
+   "t0": 0,
+   "t1": 4.37,
+   "texto": "No sabemos con quién era cariñoso el Gast, y no vamos a preguntar.",
+   "p": 0.995,
+   "otro": "en",
+   "p_otro": 0.003
+  }
+ ],
+ "p8_0": [
+  {
+   "t0": 0,
+   "t1": 2.71,
+   "texto": "Número 8. El Golem de Hierro.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p8_1": [
+  {
+   "t0": 0,
+   "t1": 5.17,
+   "texto": "A veces, un golem se detiene en medio de la aldea y le ofrece una amapola a un niño.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p8_2": [
+  {
+   "t0": 0,
+   "t1": 3.89,
+   "texto": "Es lo más tierno del juego, hasta que sabes de dónde viene.",
+   "p": 0.996,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p8_3": [
+  {
+   "t0": 0,
+   "t1": 3.33,
+   "texto": "Es un homenaje a El Castillo en el Cielo, de Hayao Miyazaki.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 3.75,
+   "t1": 9.23,
+   "texto": "Ahí, un robot gigante cubierto de musgo es el último guardián de una ciudad vacía.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p8_4": [
+  {
+   "t0": 0,
+   "t1": 5.97,
+   "texto": "La gente que protegía ya no existe, y el robot ofrece una flor para dejarla en una tumba.",
+   "p": 0.993,
+   "otro": "en",
+   "p_otro": 0.003
+  }
+ ],
+ "p8_5": [
+  {
+   "t0": 0,
+   "t1": 5.67,
+   "texto": "Así que la próxima vez que un golem le dé una flor a un aldeanito, recuerda para qué era la flor.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p9_0": [
+  {
+   "t0": 0,
+   "t1": 2.81,
+   "texto": "Número 9. El loro y la galleta.",
+   "p": 0.997,
+   "otro": "en",
+   "p_otro": 0.002
+  }
+ ],
+ "p9_1": [
+  {
+   "t0": 0,
+   "t1": 4.19,
+   "texto": "Antes de que los loros salieran oficialmente, los domabas dándoles galletas.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 5.65,
+   "t1": 6.63,
+   "texto": "Había un problema.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.002
+  },
+  {
+   "t0": 6.97,
+   "t1": 9.71,
+   "texto": "El chocolate es veneno para los loros de verdad.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p9_2": [
+  {
+   "t0": 0,
+   "t1": 4.43,
+   "texto": "Los jugadores pidieron cambiarlo, antes de que un niño lo probara con su mascota.",
+   "p": 1.0,
+   "otro": "en",
+   "p_otro": 0.0
+  }
+ ],
+ "p9_3": [
+  {
+   "t0": 0,
+   "t1": 1.63,
+   "texto": "Hicieron más que cambiarlo.",
+   "p": 0.995,
+   "otro": "en",
+   "p_otro": 0.003
+  },
+  {
+   "t0": 1.99,
+   "t1": 5.71,
+   "texto": "Ahora, en Java, una galleta mata al loro al instante.",
+   "p": 0.994,
+   "otro": "en",
+   "p_otro": 0.004
+  },
+  {
+   "t0": 5.97,
+   "t1": 9.61,
+   "texto": "Y el daño que hace es un 3 seguido de 38 dígitos.",
+   "p": 0.998,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p9_4": [
+  {
+   "t0": 0,
+   "t1": 3.75,
+   "texto": "Para comparar, el dragón de Lend tiene 200 de vida.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p9_5": [
+  {
+   "t0": 0,
+   "t1": 2.87,
+   "texto": "Y si al tuyo lo mantienes vivo, escucha con atención.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  },
+  {
+   "t0": 3.23,
+   "t1": 5.47,
+   "texto": "Uno de sus sonidos normales es una palabra.",
+   "p": 0.999,
+   "otro": "en",
+   "p_otro": 0.001
+  }
+ ],
+ "p9_6": [
+  {
+   "t0": 0,
+   "t1": 1.45,
+   "texto": "Está diciendo, hello.",
+   "p": 0.926,
+   "otro": "en",
+   "p_otro": 0.06
+  }
+ ]
+}

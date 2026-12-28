@@ -25,7 +25,11 @@ SONIDOS = ("mob/creeper/", "random/explode", "random/fuse", "mob/pig/", "mob/vil
            "music/game/", "music/menu/", "random/click", "item/book/", "block/wood/", "fire/", "liquid/water", "random/break",
            "entity/generic/explode", "mob/zombie/", "block/note_block/", "ui/button/", "random/bow", "block/stone/",
            "block/gravel/", "entity/player/", "random/successful_hit", "mob/cat/",
-           "mob/wolf/", "portal/", "liquid/lava", "step/sand", "dig/sand", "step/gravel", "mob/squid/", "block/sand/")   # mc_farlands 19-dic
+           "mob/wolf/", "portal/", "liquid/lava", "step/sand", "dig/sand", "step/gravel", "mob/squid/", "block/sand/",   # mc_farlands 19-dic
+           # mc_mobs_secretos 27-dic: los 13 mobs de la lista (rutas mob/ y entity/ según el índice del juego)
+           "mob/phantom/", "mob/ghast/", "mob/parrot/", "mob/rabbit/", "mob/ravager/", "mob/evocation_illager/", "mob/pillager/",
+           "mob/illusion_illager/", "mob/irongolem/", "mob/endermen/", "mob/warden/", "mob/axolotl/", "mob/strider/", "mob/creaking/",
+           "mob/zombie_villager/", "mob/zombiepig/", "entity/")
 
 
 def jar():

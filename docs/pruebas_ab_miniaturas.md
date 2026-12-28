@@ -41,4 +41,5 @@ vemos que miniaturas que tipo funcionan mas».
 | Mapped in Blocks | mc_herobrine | ver canales/mapped_in_blocks.json | N · A «STILL HERE?» · A «DON'T LIGHT IT» | 24-dic | |
 | Mapped in Blocks | mc_farlands | v6Upu2sHauc | N · A «14 YEARS WALKING» · A «THE MAP ENDS HERE» | 24-dic | |
 | Mapped in Blocks | mc_pack_seed | iIP1NYv44HU | N · A «EXCEPT THE PIG» · A «WHICH ONE?» | 25-dic | |
+| Mapped in Blocks | mc_mobs_secretos | WQ96I1L6Hck | N «THAT SCREAM IS A BABY» · A Enderman y aldea en losa «IT'S NOT RANDOM» · A Warden y ciudad antigua «WHOSE SOULS?» | 29-dic 08:00, armada el 28 | |
 | Runa Caída | er_sellen_atrocidades | ZtX5EJP8Ezw | N «LA LLEVAS PUESTA» · N «FALTAS TÚ» (ya corría; no se toca) | 26-dic | |

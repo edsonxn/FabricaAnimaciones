@@ -1062,6 +1062,12 @@ del juego. Descripción con aviso «Not an official Minecraft product…». Arte
 antes había dicho «35 %, nunca menos de 30 %»; lo reemplazó). En este canal el voxel ES el formato: piso 50 %, sin techo y
 sin el «nada en el último 30 %» (`cuota.py`: `LIMITES`/`PISO` de `mapped_in_blocks`). Costo medido (§R64 6): ≈ 35-40 s de
 Atlas por hora de dirección → por eso los videos del canal van de 8-10 min, no de 15.
+**Regla del canal 28-dic-2026 (el usuario: «hay que ponerle su voz en español generada por nosotros, es regla de ese canal»):** TODO
+video lleva su pista de audio en español hecha por nosotros: voz Alex en ElevenLabs, frase por frase a la medida del video en inglés
+(`doblaje_es/doblar.py` → `mezclar.py`, con `fx_voz.wav` para que se oigan los sonidos que la voz manda escuchar → `_citas.py es`), y
+se sube en Studio > Idiomas > Español > Audio > Publicar > **Actualizar**, ANTES de que salga. El video no está «subido» hasta que la
+columna Audio diga «Procesando…» o «Publicados» al recargar. El doblaje automático es solo para los otros idiomas: si aparece
+«Español (Estados Unidos)» automático, se deja en borrador. Ejemplo: `videos/mc_mobs_secretos/doblaje_es/`.
 
 ### R77 · ANÁLISIS SEMANAL DE CADA CANAL PRINCIPAL: RETENCIÓN + MEJORAS GENERALES (16-dic-2026, canales principales)
 El usuario (16-dic-2026): «al menos una vez a la semana hay que hacer un análisis de los videos subidos, los últimos, para analizar

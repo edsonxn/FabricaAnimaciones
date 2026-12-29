@@ -5,11 +5,13 @@ Pedido (29-dic, textual): «mejor hagamos uno de las calles tapadas el problema 
 ## En curso
 - [x] Mapa de Edson recibido y pasado a calles reales (`codigo/cierres.py`, `fuente/tus_calles_tapadas.jpg`)
 - [x] Guion v1 APROBADO: «Sí, grábalo» (29-dic), con las calles y las naranjas ya preguntadas. Publicar necesita OTRO sí
-- [x] Voz grabada (7 tomas en `voz/cands`); ◐ `seleccionar` formado en la fila
+- [x] Voz revisada: 7/7 frases, CER 0-0.007 (la 1.ª pasada murió por memoria: usar `FAB_WHISPER_INT8=1`); tiempos REALES 58.5 s
 - [x] `codigo/reel.js` escrito y ensayado en seco con tiempos PROVISIONALES (el pueblo = juego de laberinto de madera; firma en el letrero de DESVIACIÓN)
-- [ ] ◐ Fotos de prueba formadas (`tiempos.py` + `render.py --cuadros --cada 1.5` → `previews/f3d_hoja.jpg`): mirar y corregir
-- [ ] `fab.py … sfx` (madera, valla, claxon; necesita timeline.json) · `codigo/musica.py` · `render.py --revisa` = 0
-- [ ] `codigo/final.py` en turno con `--yo jch_calles_tapadas_render` (sin paso: detrás de Tamriel y Expediente)
+- [x] 1.ª tanda de fotos mirada y corregida (gancho que se abre a la maqueta de madera, regla legible, una sola vista de las rojas, cierre centrado)
+- [x] 2.ª y 3.ª tandas (`previews/f3d2`, `f3d3`) miradas: vallas del laberinto más grandes, «AHÍ NO» adelantado a «por donde»
+- [x] Sonidos (`sfx_eleven.resolver`; `fab.py sfx` no sirve aquí: pide `bpm`) y `codigo/musica.py`
+- [ ] `render.py --revisa` = 0
+- [ ] ◐ FORMADO: `codigo/final.py` (revisa → render → mezcla → detectores → Whisper) en turno con `--yo jch_calles_tapadas_render` (sin paso: detrás de Tamriel y Expediente)
 - [x] `salida/post_facebook.md` (borrador). Publicar SOLO con otro sí de Edson
 - Voz → tiempos → `codigo/reel.js`
 - `codigo/rutas.py`: ruta más corta por calles reales con tramos cerrados = la vuelta de más en metros. Los datos solo traen sentido en 37 vías: el desvío se dice «por lo menos» o se comprueba con él.

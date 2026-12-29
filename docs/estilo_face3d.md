@@ -52,3 +52,12 @@ return { dur, cuadro, sfx, mira, estela: 20 };                 // barrido de cá
 - **Títulos:** `entra: 'letras'` solo en remates, y arranca 0.15-0.2 s antes de la palabra.
 - **Candados nuevos de `--revisa`:** «letrero X tapa Y» (Y = rótulo o cara vigilada; `tapa: false` si es solo tema) y «plano vacío» (> 0.55 s sin ningún `tema` en cuadro). En `seco.mjs` las siluetas son de mentiras: ahí «plano vacío» puede ser falso, el bueno es `render.py --revisa`.
 - **Errores ya vistos:** el golpe de cámara dentro del barrido duplicaba el remate (por eso `F.OBT`); letrero 2D sobre la foto del grupo → colgarlo en 3D; papel picado saturado detrás del título; instrumentos flotando sin músico.
+
+## MAQUETA de Juchipila (29-dic-2026, pedido de Edson: «un mapa más rico, más detallado, mejor diseñado, para que lo dejemos como estándar en el kit») — usarla en todo reel nuevo del pueblo
+- **Qué es:** `nucleo/face3d/maqueta.js` + `hitos.js` + `canon/valle.json` y `canon/detalles.json`. Relieve, calles, río y manzanas reales; parroquias, capilla, presidencia, mercado, plaza y jardín del kiosco; ~5000 casas con herrería, tinaco, bardas y patio; postes con cables, carros, árboles; base de madera con placa. 1 unidad = 1 m, x = oriente, z = −norte.
+- **Uso:** `const MQ = await import('/nucleo/face3d/maqueta.js'), M = await MQ.maqueta(esc, mo, {centro:[-150,170], medio:330, cerca:[x,y,70]})`; en cada cuadro `M.hora(18.4)`, `M.bloque(true)` = maqueta cortada sobre su base / `false` = valle completo, `M.mueve(t, foco, radio)`. Cámara `near 1`, `far 9000`. `cerca` = zona con piso pintado fino: obligatoria para planos a ras de calle.
+- **Revelado:** `mo.pro(esc, {ao:.9, radio, foco, rango, frente, entorno:false})` con `sujeto()`; de lejos `radio` 2-3, a ras de calle .8; `vi` .3, `br` .45. Los seis planos de muestra con sus números: `videos/jch_drenaje/codigo/prueba.js`.
+- **Horas que lucen:** 8.6 (mañana), 16.8 (calle), 18.6 (atardecer, la mejor), 20.6 (noche con focos).
+- **Sin gastar tarjeta:** `node nucleo/face3d/seco.mjs <v> <módulo>` ya sabe armar la maqueta (~4 s).
+- **Honestidad:** casas, carros, postes, bardas y árboles son de maqueta, no la casa de nadie: decirlo en `ui.fuente`. Opción `relleno:false` = solo las manzanas de origen.
+- **Errores ya pagados:** cielo con esfera más allá de `far` = hoyo negro (ahora va pegado al fondo) · casas sueltas con árboles = parece potrero, el pueblo va de fachadas pegadas · chorros de intemperie en azoteas = parece lámina.

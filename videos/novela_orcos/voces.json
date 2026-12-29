@@ -1,0 +1,20 @@
+{
+ "roko": {
+  "nombre": "NLM Thralldos",
+  "voice_id": "eW4GtMJS3d6h7hCA16ej",
+  "version": 1,
+  "cuenta": 4
+ },
+ "zog": {
+  "nombre": "NLM Zog peon",
+  "voice_id": "YpIkEBwuBr87Y5iE4nZd",
+  "version": 1,
+  "cuenta": 4
+ },
+ "viejo": {
+  "nombre": "NLM Viejosabio",
+  "voice_id": "TrLChdGk2Eh2ah3dws6W",
+  "version": 1,
+  "cuenta": 4
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "T1_recibo": [],
+ "T1b_ascua": [
+  {
+   "tipo": "marcador",
+   "ancla": "trono",
+   "t0": 46.803000000000004,
+   "t1": 50.522999999999996,
+   "titulo": "Fondo de Raíz Profunda",
+   "sub": "debajo de Leyndell",
+   "lado": "arriba",
+   "largo": 74
+  }
+ ],
+ "T2_pasillo": [
+  {
+   "tipo": "marcador",
+   "ancla": "bendicion",
+   "t0": 81.84100000000001,
+   "t1": 84.172,
+   "titulo": "Bendición del baldaquino",
+   "lado": "der",
+   "largo": 46
+  }
+ ],
+ "T3_velas": [
+  {
+   "tipo": "marcador",
+   "ancla": "campeones",
+   "fijo": true,
+   "t0": 212.032,
+   "t1": 215.382,
+   "titulo": "Los campeones",
+   "lado": "arriba",
+   "largo": 34
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "noble",
+   "t0": 217.632,
+   "t1": 220.982,
+   "titulo": "Un noble muerto",
+   "lado": "izq",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hueco1",
+   "t0": 235.959,
+   "t1": 239.471,
+   "titulo": "Un muerto",
+   "lado": "izq",
+   "largo": 54
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hueco2",
+   "t0": 237.09900000000002,
+   "t1": 239.471,
+   "titulo": "Campeones",
+   "lado": "arriba",
+   "largo": 44
+  }
+ ],
+ "T4_salen": [
+  {
+   "tipo": "zona",
+   "t": 245.53,
+   "nombre": "Fondo de Raíz Profunda"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "rogier",
+   "t0": 272.313,
+   "t1": 273.275,
+   "titulo": "Rogier",
+   "sub": "hechicero",
+   "lado": "der",
+   "largo": 46
+  }
+ ],
+ "T5_velo": [
+  {
+   "tipo": "marcador",
+   "ancla": "velo",
+   "t0": 275.482,
+   "t1": 277.382,
+   "titulo": "Castillo de Velo Tormentoso",
+   "lado": "der",
+   "largo": 150
+  }
+ ],
+ "T5b_hilo": [],
+ "T6_padre": [
+  {
+   "tipo": "marcador",
+   "ancla": "lionel",
+   "t0": 366.44800000000004,
+   "t1": 373.208,
+   "titulo": "Lionel, el Corazón de León",
+   "lado": "arriba",
+   "fijo": true,
+   "largo": 30
+  },
+  {
+   "tipo": "zona",
+   "t": 378.959,
+   "nombre": "Iglesia inferior de la capital"
+  },
+  {
+   "tipo": "botin",
+   "t0": 390.476,
+   "t1": 397.036,
+   "texto": "Vestido de la Consorte de los Finados",
+   "ruta": "atlas/fotos/vestido.png",
+   "xy": [
+    960,
+    900
+   ],
+   "anc": "cm"
+  }
+ ],
+ "T7_daga": [
+  {
+   "tipo": "marcador",
+   "ancla": "d",
+   "t0": 491.97999999999996,
+   "t1": 496.59,
+   "titulo": "D, cazador de los muertos",
+   "lado": "izq",
+   "largo": 46
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "daga",
+   "t0": 465.538,
+   "t1": 468.06800000000004,
+   "titulo": "Daga desgastada",
+   "lado": "der",
+   "largo": 150
+  }
+ ],
+ "T8_porton": []
+}

@@ -1,0 +1,81 @@
+fia_pagina	1920x1080	Fandom File:Fia.png
+fia_busto	500x500	Fandom File:ER NPC Closeup Fia.png
+fia_mesa	1080x1080	Fandom File:ER NPC Fia (Roundtable Hold) (1.1).png
+fia_cara	733x733	Fandom File:ER Character Face Fia, Deathbed Companion.png
+fia_re	597x597	Fandom File:ER RE Fia.png
+d_cara	618x618	Fandom File:ER Character Face D, Hunter of the Dead.png
+d2_cara	666x666	Fandom File:ER Character Face D, Beholder of Death.png
+twinned	3840x2160	Fandom File:Twinned.png
+armadura_d	1024x1024	Fandom File:ER Icon Armor Twinned Armor.png
+casco_d	1024x1024	Fandom File:ER Icon Armor Twinned Helm.png
+rogier_pagina	408x423	Fandom File:Rogier.png
+rogier_coop	1920x1080	Fandom File:ER Co-operator Sorcerer Rogier.png
+rogier_velo	572x1018	Fandom File:ER NPC Rogier (Stormveil) (9.16).png
+rogier_cara	606x606	Fandom File:ER Character Face Sorcerer Rogier.png
+rogier_busto	500x500	Fandom File:ER NPC Closeup Rogier.png
+rogier_plaga	745x737	Fandom File:Death blight Rogier.png
+campeon1	880x880	Fandom File:ER Fias Champ 1.png
+campeon2	797x797	Fandom File:ER Fias Champ 2.png
+campeon3	744x744	Fandom File:ER Fias Champ 3.png
+campeones	638x358	Fandom File:ER Fias Champs cropped.png
+campeon_rogier	880x880	Fandom File:ER Fias Rogier.png
+campeon_lionel	880x880	Fandom File:ER Fias Lionel.png
+godwyn_cuerpo	1920x818	Fandom File:Elden ring godwyn.png
+godwyn_asesinato	1260x710	Fandom File:Godwyn's assassination.jpg
+godwyn_ojo	1919x813	Fandom File:GodwynEye.jpg
+fortissax	936x1079	Fandom File:ER Lichdragon Fortissax.png
+fortissax2	1920x1080	Fandom File:ER Lichdragon Fortissax 2.png
+fort_r0	1783x917	Fandom File:ER Render Lichdragon Fortissax.png
+fort_r1	1078x606	Fandom File:ER Render Lichdragon Fortissax01.png
+fort_r3	871x541	Fandom File:ER Render Lichdragon Fortissax03.png
+fort_r4	1350x372	Fandom File:ER Render Lichdragon Fortissax04.png
+daga	1024x1024	Fandom File:ER Icon Key Item Weathered Dagger.png
+marca	1024x1024	Fandom File:ER Icon Key Item Cursemark of Death.png
+runa_reparadora	1024x1024	Fandom File:ER Icon Key Item Mending Rune of the Death-Prince.png
+bendicion_i	145x150	Fandom File:ER Custom Icon Baldachin's Blessing.png
+mesa_render	748x748	Fandom File:ER Render Table of Lost Grace.png
+mesa_render1	860x573	Fandom File:ER Render Table of Lost Grace01.png
+estatua_doncella	640x616	Fandom File:ER Statue Burned Maiden Roundtable Hold (1.1).png
+devin	1080x1080	Fandom File:ER NPC Devin (Siofra Aqueduct) (1.1).png
+d_pie	540x960	Fandom File:ER NPC Darian (9.16).png
+d_busto	500x500	Fandom File:ER NPC Closeup Darian.png
+d_juego	500x509	Fandom File:Eldenringdariannpc.jpg
+d_muerte	1281x854	Fandom File:Eldenringddeath.jpg
+devin_juego	971x718	Fandom File:Eldenringdevinnpc.jpg
+d_arte	1263x1716	Fandom File:ER Concept Art D.jpg
+fia_arte	664x1542	Fandom File:ER Concept Art Fia.jpg
+fia_arte1	674x1512	Fandom File:ER Concept Art Fia1.jpg
+fia_muerte	1920x1080	Fandom File:Eldenringfiadeath.jpg
+fia_juego	1920x1080	Fandom File:Eldenringfianpc.jpg
+fia_juego2	917x652	Fandom File:Eldenringfianpc2.jpg
+godwyn_principe	1920x1080	Fandom File:Eldenringgodywynprince.jpg
+godwyn_arte	2452x1452	Fandom File:ER Concept Art Godwyn.jpg
+ranni_torre	1920x1080	Fandom File:Eldenringrannibodytower.jpg
+ranni_npc	1080x1080	Fandom File:ER NPC Ranni (1.1).png
+ranni_arte2	1233x952	Fandom File:ER Concept Art Ranni2.jpg
+mr_salon	1920x1080	Fandom File:ER Roundtable Hold Hall.png
+mr_mesa	4096x2048	Fandom File:Roundtable Hold Table of Lost Grace - MENU Load 00009.png
+mr_carga	1920x1080	Fandom File:ER loading screen roundtable hold.png
+mr_cuartos	1920x1080	Fandom File:ER Roundtable Hold Living Quarters.png
+mr_balcon	1920x1080	Fandom File:ER Roundtable Hold Balcony.png
+mr_norte	1920x1080	Fandom File:ER Roundtable Hold Northern Wing.png
+mr_este	1920x1080	Fandom File:ER Roundtable Hold Eastern Wing.png
+mr_comedor	1920x1080	Fandom File:ER Roundtable Hold Dining Room.png
+mr_dedos	1920x1080	Fandom File:ER Roundtable Hold Two Fingers.png
+mr_estudio	1920x1080	Fandom File:ER Roundtable Hold Gideon's Study.png
+ra_lugar	1920x1080	Fandom File:ER Deeproot Depths.png
+ra_gracia	1920x1080	Fandom File:ER Site of Grace Deeproot Depths.png
+ra_trono	1920x1080	Fandom File:ER Site of Grace Prince of Death's Throne.png
+ra_trono_arte	2714x870	Fandom File:ER Concept Art Prince of Death's Throne.png
+ra_mausoleo	1920x1080	Fandom File:ER Wandering Mausoleum Deeproot Depths.jpeg
+ra_mapa	1024x1024	Fandom File:Map Deeproot Depths - MENU Knowledge 00278.png
+ra_region	2500x2500	Fandom File:ER Region Map Deeproot Depths.png
+rios_mapa	9644x9118	Fandom File:ER Great Underground Rivers Map w Lands Between.jpg
+siofra_acueducto	1920x1080	Fandom File:ER Siofra Aqueduct.png
+torre_grande	1920x1080	Fandom File:Divine Tower of Liurnia.png
+torre_pan	2533x1425	Fandom File:ER Panorama Divine Tower of Liurnia.png
+torre_gracia	1920x1080	Fandom File:ER Site of Grace Divine Tower of Liurnia.png
+torre_puente	1920x1080	Fandom File:Liurnia Tower Bridge.png
+torre_arte7	1108x572	Fandom File:ER Concept Art Divine Tower07.png
+lionel_arte: https://static.wikia.nocookie.net/eldenring/images/b/bb/ER_Concept_Art_Lionel_the_Lionhearted.png/revision/latest?cb=20251230054726
+vestido: https://static.wikia.nocookie.net/eldenring/images/f/f1/ER_Icon_Armor_Deathbed_Dress.png/revision/latest?cb=20220410233833

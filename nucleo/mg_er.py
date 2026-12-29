@@ -93,6 +93,7 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   encargo(eslabones, remate, sello)              cadena de manos (retratos) por la que viaja una brasa; sello «SÍ» sobre «Tú»
   algun_dia(cita, repite, remate, icono)         el Corazón (ícono real) late en un anillo de brasas que se apaga línea a línea
                                                  de la cita y se queda en UN segmento temblando: nunca llega a cero
+  precio_abrazo / marca_partida / alma_compartida / capas_sueno / orden_corregido      (er_fia_atrocidades, 28-dic-2026)
 """
 import math
 
@@ -9804,5 +9805,343 @@ def dos_senales(izq=("Jerren", "avisa"), der=("Sellen", "regala hechizos"), foto
                 d.ellipse((x - 9 * e, y - 15 * e, x + 9 * e, y + 7 * e), fill=PERGAMINO + (235,))
                 d.ellipse((x - 7 * e, y + 9 * e, x + 7 * e, y + 19 * e), fill=PERGAMINO + (235,))
         _remate(im, (M + w * .8, M + h - 48), voto, 60, _eo((dt - mk[3]) / .6), (255, 226, 160))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+# ================================================================ er_fia_atrocidades (28-dic-2026): 5 MG NUEVOS (R48)
+MUERTE = (196, 164, 92)         # oro enfermo de la Muerte que camina
+CENIZA = (112, 104, 96)
+
+
+def precio_abrazo(icono, foto, titulo="Lo que cuesta un abrazo", etiqueta="Vida", bocado=.05, rotulos=("Te abraza", "Lo guardas", "Lo gastas"),
+                  remate="No era un regalo", w=1640, h=740):
+    """Barra de vida del juego que pierde un BOCADO mientras la bendición sigue en la bolsa. Marca 0: la foto de ella se acerca y dos
+    mangas de sombra envuelven la barra. Marca 1: el ícono cae en su casilla, la barra pierde `bocado` (el hueco late) y sale la
+    cifra. Marca 2: el ícono se gasta y el trozo vuelve. Marca 3: `remate`."""
+    ic, ft = _icono(icono, 230), _icono(foto, 460)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 5 if marcas else [.5, 2.0, 4.2, 5.6, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _titulo_mg(d, M, w, titulo, a0)
+        u = [_eo((dt - mk[k]) / .8) for k in range(4)]
+        x0, x1, y = M + 600, M + w - 90, M + 262
+        _pon(im, _spr(ft, 1, 0, a0 / 255), M + 290, M + 400)
+        d = ImageDraw.Draw(im)
+        d.rectangle((M + 60, M + 170, M + 520, M + 630), outline=ORO_OSC + (int(a0),), width=3)
+        d.rounded_rectangle((x0 - 8, y - 34, x1 + 8, y + 34), 8, fill=(20, 16, 14, int(a0)), outline=ORO + (int(a0),), width=4)
+        falta = bocado * u[1] * (1 - u[2])
+        lat = .5 + .5 * math.sin(dt * 7)
+        xl = x0 + (x1 - x0) * (1 - falta * 2.2)                     # el bocado se dibuja ampliado para que se vea; la cifra es la real
+        for k in range(26):                                          # barra con volumen
+            c = 1 - abs(k - 9) / 26
+            d.line([(x0, y - 26 + 2 * k), (xl, y - 26 + 2 * k)], fill=(int(178 * c + 30), int(34 * c), int(30 * c), int(a0)), width=2)
+        if falta > .001:
+            d.rectangle((xl, y - 26, x1, y + 26), fill=(70, 60, 60, 255), outline=(255, 120, 100, int(120 + 135 * lat)), width=4)
+            _halo(im, (xl + x1) / 2, y, 170, (255, 90, 70), 120 * lat * u[1])
+            d = ImageDraw.Draw(im)
+        _texto(d, (x0, y - 112), etiqueta, fuente("b", 46), PERGAMINO, "lm", a0)
+        if u[1] > 0:
+            _texto(d, (x1, y - 96), f"−{int(round(bocado * 100))} %" if u[2] < .5 else "Completa", fuente("b", 74),
+                   (255, 132, 110) if u[2] < .5 else (255, 214, 130), "rm", 255 * u[1])
+        if u[0] > 0 and u[2] < 1:                                    # mangas de sombra que abrazan la barra
+            for s in (-1, 1):                                        # mangas anchas que salen de ella y se cierran sobre la barra
+                fin, viv = u[0], 1 - u[2]
+                eje = []
+                for k in range(34):
+                    t = k / 33 * fin
+                    eje.append((M + 500 + (x0 + (x1 - x0) * .44 - M - 500) * t, y + 70 - 70 * t + s * (30 + 34 * math.sin(math.pi * t)) * (1 - .35 * t) + 3 * math.sin(dt * 2 + 5 * t)))
+                for g, c in ((1.0, (12, 10, 14)), (.72, (30, 26, 34)), (.34, (52, 46, 56))):
+                    arr = [(x_, y_ - (34 - 16 * k / 33) * g) for k, (x_, y_) in enumerate(eje)]
+                    aba = [(x_, y_ + (34 - 16 * k / 33) * g) for k, (x_, y_) in enumerate(eje)]
+                    d.polygon(arr + aba[::-1], fill=c + (int(238 * viv),))
+                hx, hy = eje[-1]
+                piel = (214, 202, 190, int(245 * viv * _eo((fin - .5) / .3)))
+                d.ellipse((hx - 12, hy - 15, hx + 26, hy + 15), fill=piel)
+                for q in range(4):                                   # dedos cerrados sobre la barra
+                    d.line([(hx + 14 - 2 * q, hy - s * (10 - 6 * q)), (hx + 52 - 5 * q, hy - s * (22 - 7 * q))], fill=piel, width=9)
+        cx, cy = x0 + 130, M + 530
+        d.rounded_rectangle((cx - 120, cy - 120, cx + 120, cy + 120), 14, fill=(24, 21, 17, int(a0)), outline=ORO + (int(a0),), width=4)
+        if u[1] > 0:
+            cae = _eo((dt - mk[1]) / .35)
+            _halo(im, cx, cy, 190, (190, 200, 255), 90 * u[1] * (1 - u[2]))
+            _pon(im, _spr(ic, 1 + .5 * (1 - cae), 0, cae * (1 - u[2])), cx, cy - 120 * (1 - cae))
+            d = ImageDraw.Draw(im)
+            for k in range(14):                                      # se deshace en motas al gastarlo
+                f = _eo((dt - mk[2]) / 1.1)
+                if 0 < f < 1:
+                    an = k * 2.4
+                    d.ellipse((cx + math.cos(an) * 200 * f - 5, cy + math.sin(an) * 170 * f - 60 * f - 5, cx + math.cos(an) * 200 * f + 5,
+                               cy + math.sin(an) * 170 * f - 60 * f + 5), fill=(210, 214, 255, int(255 * (1 - f))))
+        for k, r in enumerate(rotulos):
+            act = u[k] * (1 if k == 2 or u[k + 1] < .5 else .55)
+            _texto(d, (cx + 170, cy - 88 + 88 * k), r, fuente("b", 64), PERGAMINO if act > .6 else GRIS, "lm", 255 * u[k])
+        _remate(im, (x1 - 185, cy + 88), remate, 60, u[3], (255, 214, 206))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def _ciempies(d, cx, cy, r, a0_, a1_, color, alfa, fase=0.0, an=20):
+    """Arco de la marca maldita (media rueda con patas de ciempiés) entre los ángulos a0_ y a1_ (rad)."""
+    n = 34
+    pts = [(cx + math.cos(a0_ + (a1_ - a0_) * k / n) * r, cy + math.sin(a0_ + (a1_ - a0_) * k / n) * r) for k in range(n + 1)]
+    osc = tuple(int(c * .45) for c in color)
+    d.line(pts, fill=osc + (int(alfa),), width=an + 10, joint="curve")
+    d.line(pts, fill=color + (int(alfa),), width=an, joint="curve")
+    for k in range(1, n, 1):
+        a = a0_ + (a1_ - a0_) * k / n
+        m = .12 * math.sin(fase + k * .9)
+        for s, L in ((1, 58), (-1, 34)):
+            p = (cx + math.cos(a) * (r + s * an * .5), cy + math.sin(a) * (r + s * an * .5))
+            q = (cx + math.cos(a + m) * (r + s * L), cy + math.sin(a + m) * (r + s * L))
+            d.line([p, q], fill=color + (int(alfa),), width=6)
+
+
+def marca_partida(izq, der, titulo="Una muerte partida en dos", rotulos=(("Godwyn", "murió su alma"), ("Ranni", "murió su cuerpo")),
+                  centro="La marca entera", remate="Y tú le llevaste la mitad", w=1640, h=740, fotos_en=None):
+    """La marca maldita de la Muerte en dos medias ruedas de ciempiés, cada una sobre su muerto (marcas 0 y 1). Marca 2: las
+    mitades se desprenden, viajan y se cierran en el centro con un golpe de luz; la rueda gira. Marca 3: `remate`.
+    `fotos_en`=(s, s): los retratos entran antes que las mitades (si la voz los nombra antes; sin él, el panel esperaba vacío)."""
+    f = [_icono(izq, 380), _icono(der, 380)]
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 5 if marcas else [.5, 1.6, 3.0, 4.8, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _titulo_mg(d, M, w, titulo, a0)
+        v = _eo((dt - mk[2]) / 1.2)
+        cxx, cy = M + w / 2, M + 380
+        gol = math.exp(-((dt - mk[2] - 1.05) / .22) ** 2)
+        giro = max(0.0, dt - mk[2] - 1.1) * .35
+        for i, (x, col) in enumerate(((M + 270, MUERTE), (M + w - 270, (150, 176, 226)))):
+            u = _eo((dt - (fotos_en[i] if fotos_en else mk[i])) / .7)
+            if u <= 0:
+                continue
+            _halo(im, x, cy - 30, 300, col, 90 * u * (1 - .6 * v))
+            _pon(im, _spr(f[i], .85 + .15 * u, 0, u, .55 * v), x, cy - 30)
+            d = ImageDraw.Draw(im)
+            _texto(d, (x, cy + 198), rotulos[i][0], fuente("b", 62), PERGAMINO, "mm", 255 * u)
+            _texto(d, (x, cy + 250), rotulos[i][1], fuente("i", 46), col, "mm", 255 * u)
+        if v >= 1:
+            _halo(im, cxx, cy, 330 + 160 * gol, MUERTE, 130 + 110 * gol)
+            d = ImageDraw.Draw(im)
+        for i, x in enumerate((M + 270, M + w - 270)):
+            u = _eo((dt - mk[i] - .3) / .8)
+            if u <= 0:
+                continue
+            px = x + (cxx - x) * v
+            ini = (math.pi / 2 if i == 0 else -math.pi / 2) + giro
+            col = tuple(int(((198, 60, 50)[c]) * (1 - v) + MUERTE[c] * v) for c in range(3))
+            _ciempies(d, px, cy - 30 * (1 - v) - 60 * math.sin(math.pi * v), 150 + 26 * v, ini, ini + math.pi * u, col, 255 * u, dt * 5, 18)
+        _texto(d, (cxx, M + 660), centro, fuente("b", 56), (255, 226, 160), "mm", 255 * _eo((v - .9) / .1) * (1 - _eo((dt - mk[3]) / .4)))
+        _remate(im, (cxx, M + 668), remate, 66, _eo((dt - mk[3] - .2) / .6), (255, 226, 190))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def alma_compartida(foto_a, foto_b, titulo="Dos cuerpos, un alma", nombres=("D", "Su hermano"), estado=("Despierto", "Dormido"),
+                    corte="Un hermano muere", remate="El otro despierta", w=1640, h=740):
+    """Dos retratos unidos por UNA sola llama. Marca 0: la llama vive en el primero. Marca 1: cruza al segundo y el primero se vuelve
+    gris (nunca despiertos los dos). Marca 2 (`corte`): un tajo parte el primer retrato. Marca 3: la llama entera se queda en el
+    segundo, que se enciende en rojo: `remate`."""
+    f = [_icono(foto_a, 390), _icono(foto_b, 390)]
+
+    def llama(im, x, y, t, k, col):
+        _halo(im, x, y, 150 * k, col, 170)
+        d = ImageDraw.Draw(im)
+        for r, c, al in ((46, col, 150), (30, (255, 226, 170), 210), (15, (255, 252, 240), 255)):
+            pts = []
+            for q in range(22):
+                a = q * 2 * math.pi / 22
+                up = max(0.0, -math.sin(a))
+                pts.append((x + math.cos(a) * r * k * (1 - .45 * up) + 5 * up * math.sin(t * 9 + r), y + math.sin(a) * r * k * (1 + 1.1 * up ** 2)))
+            d.polygon(pts, fill=tuple(col if c is col else c) + (al,))
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 5 if marcas else [.5, 1.9, 3.6, 5.0, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _titulo_mg(d, M, w, titulo, a0)
+        u = [_eo((dt - mk[k]) / .9) for k in range(4)]
+        xa, xb, y = M + 300, M + w - 300, M + 320
+        q = dt - mk[1]
+        pos = 0.0 if q < 0 else _eo(q / .9)                          # 0 = en A, 1 = en B
+        if q > 1.0 and u[2] <= 0:                                     # va y viene hasta el tajo
+            pos = .5 + .5 * math.cos((q - 1.0) * 1.7)
+        if u[2] > 0:
+            pos = max(pos, u[3]) if u[3] > 0 else pos * (1 - u[2])
+        for i, x in enumerate((xa, xb)):
+            viv = (1 - pos) if i == 0 else pos
+            if i == 0:
+                viv *= 1 - u[3]
+            _halo(im, x, y, 280, SANGRE if i and u[3] > .5 else ORO, 110 * viv)
+            sp = _spr(f[i], .94 + .06 * viv, 0, a0 / 255, 1 - viv)
+            if i == 0 and u[2] > 0:                                   # tajo: las dos mitades resbalan
+                des = 26 * u[2]
+                for s in (-1, 1):
+                    mm = Image.new("L", sp.size, 0)
+                    W_, H_ = sp.size
+                    ImageDraw.Draw(mm).polygon([(0, 0), (W_, 0), (W_, H_ * .32), (0, H_ * .68)] if s < 0 else [(0, H_ * .68), (W_, H_ * .32), (W_, H_), (0, H_)], fill=255)
+                    t_ = sp.copy()
+                    t_.putalpha(Image.fromarray(np.minimum(np.array(sp.split()[3]), np.array(mm))))
+                    _pon(im, t_, x + s * des * .7, y + s * des * .25)
+                d = ImageDraw.Draw(im)
+                fl = math.exp(-max(0, dt - mk[2]) * 5)
+                d.line([(x - 220, y + 62 * 1.2), (x + 220, y - 62 * 1.2)], fill=(255, 226 - int(120 * (1 - fl)), 210 - int(150 * (1 - fl)), 235), width=int(5 + 12 * fl))
+            else:
+                _pon(im, sp, x, y)
+            d = ImageDraw.Draw(im)
+            _texto(d, (x, y + 238), nombres[i], fuente("b", 62), PERGAMINO, "mm", a0)
+            txt = estado[0] if viv > .5 else estado[1]
+            if i == 0 and u[2] > .3:
+                txt = "Muerto"
+            _texto(d, (x, y + 296), txt, fuente("i", 48), (255, 150, 130) if (i and u[3] > .5) or txt == "Muerto" else (ORO if viv > .5 else GRIS), "mm", a0)
+        for x_ in (xa, xb):
+            d.rectangle((x_ - 197, y - 197, x_ + 197, y + 197), outline=ORO_OSC + (int(a0 * (1 - u[2] if x_ == xa else 1)),), width=3)
+        for k in range(28):                                           # hilo entre los dos cuerpos
+            t = k / 27
+            px, py = xa + 270 + (xb - xa - 540) * t, y - 70 * math.sin(math.pi * t) + 4 * math.sin(dt * 3 + k * .6)
+            d.ellipse((px - 4, py - 4, px + 4, py + 4), fill=ORO + (int(a0 * (.8 - .6 * u[2])),))
+        t = pos
+        lx, ly = xa + 262 + (xb - xa - 524) * t, y - 20 - 120 * math.sin(math.pi * t)
+        llama(im, lx, ly, dt, _eo((dt - mk[0] + .3) / .6) * (1 + .3 * u[3]), (255, 150, 60) if u[3] < .5 else (236, 60, 50))
+        _remate(im, (M + w / 2, y + 110), corte, 62, u[2] * (1 - _eo((dt - mk[3]) / .3)), (255, 200, 190))
+        _remate(im, (M + w / 2, y + 110), remate, 66, u[3], (255, 200, 180))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def capas_sueno(fotos, rotulos, titulo="Dentro del sueño", remate="Alguien sigue muriendo", w=1640, h=740):
+    """Marcos concéntricos en perspectiva, uno dentro de otro: cada marca CRUZA el marco y entra al siguiente (zoom continuo).
+    `fotos`/`rotulos` = de fuera a dentro (la cama, el sueño, el dragón, el príncipe). La última marca: `remate`."""
+    fs = []
+    for r in fotos:
+        i = Image.open(r).convert("RGB")
+        k = max(900 / i.width, 506 / i.height)
+        i = i.resize((int(i.width * k) + 1, int(i.height * k) + 1), Image.LANCZOS)
+        x, y = (i.width - 900) // 2, int((i.height - 506) * .35)
+        fs.append(i.crop((x, y, x + 900, y + 506)).convert("RGBA"))
+    n = len(fs)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * (n + 2) if marcas else [.4 + 1.6 * k for k in range(n + 1)] + [99, 99]
+        im, M = _panel(w, h)
+        a0 = 255 * _eo(dt / .4)
+        prof = sum(_eo((dt - mk[k]) / 1.1) for k in range(1, n))       # 0 = primer marco a pantalla; k = dentro del k-ésimo
+        cx, cy = M + w / 2, M + 390
+        act = min(n - 1, int(prof + .5))
+        lien = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        for k in range(n):
+            e = (.36 ** (k - prof)) if k >= prof else 1 + (prof - k) * 1.5
+            al = 1.0 if k >= prof else max(0.0, 1 - (prof - k) * 1.6)
+            if e < .03 or al <= 0:
+                continue
+            W_, H_ = int(900 * e), int(506 * e)
+            f = fs[k].resize((max(2, W_), max(2, H_)), Image.BILINEAR)
+            if al < 1:
+                f.putalpha(int(255 * al))
+            _pon(lien, f, cx, cy + 14 * math.sin(dt * .9 + k) * (e < .9))
+            d = ImageDraw.Draw(lien)
+            y_ = cy + 14 * math.sin(dt * .9 + k) * (e < .9)
+            d.rectangle((cx - W_ / 2, y_ - H_ / 2, cx + W_ / 2, y_ + H_ / 2), outline=(20, 16, 12, int(255 * al)), width=max(2, int(14 * min(1.4, e))))
+            d.rectangle((cx - W_ / 2, y_ - H_ / 2, cx + W_ / 2, y_ + H_ / 2), outline=(ORO if k <= act else ORO_OSC) + (int(255 * al),), width=max(1, int(5 * min(1.4, e))))
+        rec = Image.new("L", im.size, 0)
+        ImageDraw.Draw(rec).rounded_rectangle((M + 10, M + 100, M + w - 10, M + h - 10), 20, fill=255)
+        lien.putalpha(Image.fromarray(np.minimum(np.array(lien.split()[3]), np.array(rec))))
+        im.alpha_composite(_spr(lien, 1, 0, a0 / 255))
+        d = ImageDraw.Draw(im)
+        for k in range(26):                                            # polvo de sueño que cae hacia dentro
+            f = (dt * .22 + k * .137) % 1
+            an = k * 2.399
+            r = 760 * (1 - f)
+            x, y = cx + math.cos(an) * r, cy + math.sin(an) * r * .42
+            if M + 110 < y < M + h - 14 and M + 14 < x < M + w - 14:
+                d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=(236, 214, 160, int(190 * math.sin(math.pi * f) * a0 / 255)))
+        _titulo_mg(d, M, w, titulo, a0)
+        ul = _eo((dt - mk[n]) / .6)
+        s = rotulos[act]
+        lat = _eo((dt - mk[act] - .35) / .5)
+        if lat > 0 and ul < 1:
+            f_ = fuente("b", 58)
+            an = d.textlength(s, font=f_)
+            y = M + h - 66
+            d.rounded_rectangle((cx - an / 2 - 34, y - 42, cx + an / 2 + 34, y + 42), 10, fill=(8, 7, 6, int(225 * lat * (1 - ul))), outline=ORO + (int(255 * lat * (1 - ul)),), width=3)
+            _texto(d, (cx, y), s, f_, PERGAMINO, "mm", 255 * lat * (1 - ul))
+        if ul > 0:
+            y = M + h - 66
+            d.rounded_rectangle((cx - 520, y - 46, cx + 520, y + 46), 10, fill=(8, 7, 6, int(230 * ul)))
+            _remate(im, (cx, y), remate, 62, ul, (255, 214, 190))
+        return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
+    return fn
+
+
+def orden_corregido(icono, titulo="Lo que Fia le añade al mundo", rotulos=("El Anillo, roto", "Su runa", "La muerte vuelve"),
+                    paleta=((246, 206, 120), (128, 108, 82)), remate="Para todos", w=1640, h=740):
+    """El Anillo de Elden (arcos entrelazados) con una pieza que falta. Marca 0: se dibuja roto, dorado. Marca 1: baja la runa
+    reparadora (ícono real) y encaja en el hueco. Marca 2: desde ahí una onda tiñe los arcos y el paisaje de abajo del oro al
+    gris enfermo, y brotan raíces. Marca 3: `remate`."""
+    ic = _icono(icono, 230)
+    rng = np.random.RandomState(9)
+    gente = [(-705 + k * 83 + rng.uniform(-18, 18), rng.uniform(.8, 1.12), rng.choice((-1, 1)), rng.uniform(0, 6)) for k in range(18)]
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 5 if marcas else [.5, 1.9, 3.4, 5.0, 99]
+        im, M = _panel(w, h)
+        d = ImageDraw.Draw(im)
+        a0 = 255 * _eo(dt / .4)
+        _titulo_mg(d, M, w, titulo, a0)
+        u = [_eo((dt - mk[k]) / .9) for k in range(4)]
+        cx, cy = M + w * .33, M + 340
+        onda = _eo((dt - mk[2]) / 2.2) * 1500 if u[2] > 0 else 0
+        def tono(x, y):
+            m = max(0.0, min(1.0, (onda - math.hypot(x - cx, y - (cy + 60))) / 160 + .0))
+            return tuple(int(paleta[0][c] * (1 - m) + paleta[1][c] * m) for c in range(3))
+        _halo(im, cx, cy, 420, tono(cx, cy), 95 * u[0])
+        d = ImageDraw.Draw(im)
+        arcos = [(cx, cy - 92, 150, 0, 360), (cx - 82, cy + 40, 150, 0, 360), (cx + 82, cy + 40, 150, 0, 360), (cx, cy - 10, 232, 200, 520)]
+        for ax, ay, r, g0, g1 in arcos:
+            N = 90
+            for k in range(int(N * u[0])):
+                a, b = (math.radians(g0 + (g1 - g0) * q / N) for q in (k, k + 1))
+                p, q_ = (ax + math.cos(a) * r, ay + math.sin(a) * r), (ax + math.cos(b) * r, ay + math.sin(b) * r)
+                hueco = math.hypot(p[0] - cx, p[1] - (cy + 60)) < 96
+                if hueco:
+                    continue
+                c = tono(*p)
+                d.line([p, q_], fill=tuple(int(v * .45) for v in c) + (255,), width=17)
+                d.line([p, q_], fill=c + (255,), width=9)
+        tr = tono(cx, cy + 200)
+        d.line([(cx, cy + 156), (cx, cy + 156 + 130 * u[0])], fill=tr + (int(255 * u[0]),), width=11)
+        if u[0] > 0 and u[1] < 1:                                       # el hueco late
+            la = .5 + .5 * math.sin(dt * 6)
+            d.ellipse((cx - 92, cy - 32, cx + 92, cy + 152), outline=(255, 120, 96, int((90 + 150 * la) * (1 - u[1]) * u[0])), width=5)
+        if u[1] > 0:
+            y = cy + 60 - 330 * (1 - u[1])
+            _halo(im, cx, y, 190, (226, 220, 206), 120 * u[1])
+            _pon(im, _spr(ic, 1.5 - .5 * u[1], 60 * (1 - u[1]) + dt * 6, u[1]), cx, y)
+            d = ImageDraw.Draw(im)
+        hor = M + h - 22                                                 # los muertos tendidos se ponen de pie al paso de la onda
+        for gx, ge, lado, fa in gente:
+            bx = M + w / 2 + gx
+            b = _eo((onda - abs(bx - cx) - 260) / 420)
+            an = math.radians(86 * (1 - b)) * lado + (.05 * math.sin(dt * 1.6 + fa) if b >= 1 else 0)
+            ca, sa = math.cos(an), math.sin(an)
+            c_ = tuple(int((52, 46, 40)[j] * (1 - b) + (150, 128, 98)[j] * b) for j in range(3)) + (int(255 * u[0]),)
+            gir = lambda q: (bx + (q[0] * ca - q[1] * sa) * ge, hor - 8 * (1 - b) + (q[0] * sa + q[1] * ca) * ge)
+            d.polygon([gir(q) for q in ((-15, 0), (-8, -40), (-19, -78), (-10, -92), (10, -92), (19, -78), (8, -40), (15, 0), (4, 0), (0, -34), (-4, 0))], fill=c_)
+            hx, hy = gir((0, -106))
+            d.ellipse((hx - 12 * ge, hy - 13 * ge, hx + 12 * ge, hy + 13 * ge), fill=c_)
+            if b > .8:                                                   # brasa en los ojos
+                for o in (-4, 4):
+                    ex, ey = gir((o, -107))
+                    d.ellipse((ex - 2.4, ey - 2.4, ex + 2.4, ey + 2.4), fill=(255, 190, 90, int(255 * (b - .8) * 5)))
+        for k, r in enumerate(rotulos):
+            _texto(d, (M + w * .60, M + 190 + 96 * k), r, fuente("b", 62), (PERGAMINO, (255, 226, 160), (206, 180, 140))[k], "lm", 255 * u[k])
+        _remate(im, (M + w * .74, M + 520), remate, 82, u[3], (255, 214, 190))
         return _bgra(im, min(_eo(dt / .35), (dur - dt) / .4))
     return fn

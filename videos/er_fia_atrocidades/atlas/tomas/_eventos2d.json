@@ -1,0 +1,68 @@
+{
+ "_tiempos": "global",
+ "T1_recibo": [],
+ "T1b_ascua": [
+  [
+   46.803,
+   "marcador Fondo de Raíz Profunda"
+  ]
+ ],
+ "T2_pasillo": [
+  [
+   81.841,
+   "marcador Bendición del baldaquino"
+  ]
+ ],
+ "T3_velas": [
+  [
+   212.032,
+   "marcador Los campeones"
+  ],
+  [
+   217.632,
+   "marcador Un noble muerto"
+  ],
+  [
+   235.959,
+   "marcador Un muerto"
+  ],
+  [
+   237.099,
+   "marcador Campeones"
+  ]
+ ],
+ "T4_salen": [
+  [
+   272.313,
+   "marcador Rogier"
+  ]
+ ],
+ "T5_velo": [
+  [
+   275.482,
+   "marcador Castillo de Velo Tormentoso"
+  ]
+ ],
+ "T5b_hilo": [],
+ "T6_padre": [
+  [
+   366.448,
+   "marcador Lionel, el Corazón de León"
+  ],
+  [
+   390.476,
+   "botin Vestido de la Consorte de los Finados"
+  ]
+ ],
+ "T7_daga": [
+  [
+   465.538,
+   "marcador Daga desgastada"
+  ],
+  [
+   491.98,
+   "marcador D, cazador de los muertos"
+  ]
+ ],
+ "T8_porton": []
+}

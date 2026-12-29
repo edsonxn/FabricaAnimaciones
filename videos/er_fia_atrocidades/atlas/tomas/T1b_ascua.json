@@ -1,0 +1,314 @@
+{
+ "anclas": {
+  "trono": [
+   0.4646,
+   0.3447,
+   0.6
+  ]
+ },
+ "estrella": [
+  "«para qué quería tu CALOR» → la última brasa cae en el papel y lo pone a contraluz: debajo aparecen las raíces del trono → principio 2"
+ ],
+ "eventos": [
+  {
+   "t0": 44.113,
+   "que": "cae"
+  },
+  {
+   "t0": 45.203,
+   "que": "toca"
+  },
+  {
+   "t0": 45.503,
+   "que": "trasluz"
+  },
+  {
+   "t0": 46.453,
+   "que": "raices"
+  },
+  {
+   "t0": 48.393,
+   "que": "apaga"
+  }
+ ],
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "modulos": [
+  "/videos/er_fia_atrocidades/atlas/capas_fi.js",
+  "/videos/er_fia_atrocidades/atlas/escenarios_fi.js",
+  "/nucleo/atlas3d/capas_pro.js"
+ ],
+ "near": 0.1,
+ "far": 400,
+ "sol": [
+  -40,
+  60,
+  34
+ ],
+ "sombra": {
+  "min": 5
+ },
+ "ambientacion": {
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 1.16,
+  "relleno": 0.66,
+  "tonemap": true,
+  "vineta": 0.26,
+  "rim": {
+   "color": "#a4c8f5",
+   "int": 0.4
+  }
+ },
+ "fondo": "#0b0a09",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 8.6,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/_kit_atlas3d/mapas/er/ti_mundo_8k.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#2a221c"
+  },
+  {
+   "tipo": "ascua_fi",
+   "vuelve": "la misma brasa que salió de la mesa",
+   "rutaUV": [
+    [
+     0.395,
+     0.6,
+     15
+    ],
+    [
+     0.405,
+     0.53,
+     11.5
+    ],
+    [
+     0.44,
+     0.45,
+     7.2
+    ],
+    [
+     0.468,
+     0.385,
+     3.0
+    ],
+    [
+     0.4646,
+     0.3447,
+     0.12
+    ]
+   ],
+   "avance": [
+    [
+     -0.0,
+     0.02
+    ],
+    [
+     1.84,
+     0.3
+    ],
+    [
+     2.93,
+     1
+    ]
+   ],
+   "tam": 0.34,
+   "luz": [
+    [
+     1.84,
+     60
+    ],
+    [
+     2.24,
+     36
+    ],
+    [
+     2.73,
+     26
+    ],
+    [
+     3.08,
+     22
+    ],
+    [
+     3.73,
+     34
+    ]
+   ],
+   "estela": 90,
+   "brillo": [
+    [
+     -0.0,
+     1
+    ],
+    [
+     2.23,
+     1
+    ],
+    [
+     2.68,
+     0.72
+    ],
+    [
+     3.23,
+     0.5
+    ],
+    [
+     4.18,
+     0.8
+    ],
+    [
+     6.42,
+     0.5
+    ]
+   ],
+   "late": 0.2,
+   "t0": -1.0
+  },
+  {
+   "tipo": "trasluz_fi",
+   "u": 0.4646,
+   "v": 0.3447,
+   "tope": 16,
+   "r": [
+    [
+     2.93,
+     0.3
+    ],
+    [
+     4.03,
+     7.5
+    ],
+    [
+     4.98,
+     12
+    ],
+    [
+     6.12,
+     12
+    ],
+    [
+     8.6,
+     6
+    ]
+   ],
+   "k": [
+    [
+     2.88,
+     0
+    ],
+    [
+     3.18,
+     1
+    ]
+   ],
+   "t0": 2.83
+  },
+  {
+   "tipo": "pro",
+   "muestras": 32,
+   "sombraNubes": 0.2,
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0.35,
+    "alto": 0.8,
+    "dia": 1,
+    "color": "#2a2d3a",
+    "rayo": "#ffd9a0",
+    "rayos": 0.45,
+    "horizonte": 0,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 6,
+    "foco": 1,
+    "sol": 0.016
+   },
+   "bloom": {
+    "k": 0.28,
+    "umbral": 0.78,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 0.62,
+    "contraste": 1.04,
+    "sat": 0.97,
+    "vineta": 0.28,
+    "grano": 0.01,
+    "sombras": "#cdd6ee",
+    "luces": "#ffe9cc"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.395,
+   "v": 0.6,
+   "dist": 5.5,
+   "incl": 49,
+   "giro": -24,
+   "y": 15,
+   "fov": 40
+  },
+  {
+   "t": 1.84,
+   "u": 0.41,
+   "v": 0.52,
+   "dist": 8,
+   "incl": 49,
+   "giro": -14,
+   "y": 10.5,
+   "fov": 41
+  },
+  {
+   "t": 2.93,
+   "u": 0.4646,
+   "v": 0.3487,
+   "dist": 11,
+   "incl": 47,
+   "giro": -4,
+   "y": 1.0,
+   "fov": 40
+  },
+  {
+   "t": 4.98,
+   "u": 0.4606,
+   "v": 0.3567,
+   "dist": 27,
+   "incl": 58,
+   "giro": 6,
+   "fov": 38
+  },
+  {
+   "t": 8.6,
+   "u": 0.4646,
+   "v": 0.3487,
+   "dist": 19,
+   "incl": 54,
+   "giro": 12,
+   "fov": 38
+  }
+ ]
+}

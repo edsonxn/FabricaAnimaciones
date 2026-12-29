@@ -1,0 +1,267 @@
+{
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "modulos": [
+  "/videos/er_fia_atrocidades/atlas/capas_fi.js",
+  "/videos/er_fia_atrocidades/atlas/escenarios_fi.js",
+  "/nucleo/atlas3d/capas_pro.js"
+ ],
+ "near": 0.1,
+ "far": 400,
+ "sol": [
+  -40,
+  60,
+  34
+ ],
+ "sombra": {
+  "min": 5
+ },
+ "ambientacion": {
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 0.02,
+  "relleno": 0.16,
+  "tonemap": true,
+  "vineta": 0.26,
+  "rim": {
+   "color": "#a4c8f5",
+   "int": 0
+  }
+ },
+ "curva": false,
+ "fondo": "#0b0f16",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 15,
+ "capas": [
+  {
+   "tipo": "mesa_redonda_fi",
+   "u": 0.5,
+   "v": 0.5,
+   "dy": 0,
+   "porton": [
+    [
+     10.4,
+     0
+    ],
+    [
+     10.6,
+     1
+    ]
+   ],
+   "techo": [
+    [
+     13.4,
+     1
+    ],
+    [
+     13.5,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "pro",
+   "muestras": 8,
+   "sombraNubes": 0,
+   "niebla": {
+    "densidad": 0.012,
+    "base": 0.35,
+    "alto": 3,
+    "dia": 1,
+    "color": "#3a4250",
+    "rayo": "#ffd9a0",
+    "rayos": 0,
+    "horizonte": 0,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 1.5,
+    "foco": 1,
+    "sol": 0.016
+   },
+   "bloom": {
+    "k": 0.28,
+    "umbral": 0.78,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.0,
+    "contraste": 1.04,
+    "sat": 0.97,
+    "vineta": 0.28,
+    "grano": 0.01,
+    "sombras": "#e6ecf5",
+    "luces": "#fff4e2"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 5.0,
+   "incl": 8,
+   "giro": 0,
+   "y": 1.5,
+   "fov": 50
+  },
+  {
+   "t": 1,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 5.0,
+   "incl": 8,
+   "giro": 90,
+   "y": 1.5,
+   "fov": 50
+  },
+  {
+   "t": 2,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 5.0,
+   "incl": 8,
+   "giro": 180,
+   "y": 1.5,
+   "fov": 50
+  },
+  {
+   "t": 3,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 5.0,
+   "incl": 8,
+   "giro": -90,
+   "y": 1.5,
+   "fov": 50
+  },
+  {
+   "t": 4,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 4.2,
+   "incl": -14,
+   "giro": 20,
+   "y": 3.4,
+   "fov": 50
+  },
+  {
+   "t": 5,
+   "u": 0.5,
+   "v": 0.5,
+   "dist": 3.2,
+   "incl": 28,
+   "giro": 30,
+   "y": 1.0,
+   "fov": 45
+  },
+  {
+   "t": 6,
+   "u": 0.606,
+   "v": 0.5044977511244377,
+   "dist": 3.2,
+   "incl": 10,
+   "giro": -90,
+   "y": 0.9,
+   "fov": 55
+  },
+  {
+   "t": 7,
+   "u": 0.596,
+   "v": 0.5,
+   "dist": 3.6,
+   "incl": 12,
+   "giro": 100,
+   "y": 0.9,
+   "fov": 55
+  },
+  {
+   "t": 8,
+   "u": 0.604,
+   "v": 0.5239880059970015,
+   "dist": 2.7,
+   "incl": 16,
+   "giro": 200,
+   "y": 0.75,
+   "fov": 50
+  },
+  {
+   "t": 9,
+   "u": 0.596,
+   "v": 0.4790104947526237,
+   "dist": 3.4,
+   "incl": 8,
+   "giro": 10,
+   "y": 1.1,
+   "fov": 55
+  },
+  {
+   "t": 10,
+   "u": 0.602,
+   "v": 0.5029985007496252,
+   "dist": 3.6,
+   "incl": 42,
+   "giro": -60,
+   "y": 0.4,
+   "fov": 55
+  },
+  {
+   "t": 11,
+   "u": 0.445,
+   "v": 0.5,
+   "dist": 2.9,
+   "incl": 6,
+   "giro": 90,
+   "y": 1.3,
+   "fov": 55
+  },
+  {
+   "t": 12,
+   "u": 0.41400000000000003,
+   "v": 0.5014992503748126,
+   "dist": 2.6,
+   "incl": 18,
+   "giro": 90,
+   "y": 0.7,
+   "fov": 60
+  },
+  {
+   "t": 13,
+   "u": 0.426,
+   "v": 0.5,
+   "dist": 3.2,
+   "incl": 10,
+   "giro": -90,
+   "y": 0.9,
+   "fov": 55
+  },
+  {
+   "t": 14,
+   "u": 0.516,
+   "v": 0.5,
+   "dist": 27,
+   "incl": 52,
+   "giro": 18,
+   "y": 0,
+   "fov": 45
+  }
+ ]
+}

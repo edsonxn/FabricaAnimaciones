@@ -1,0 +1,39 @@
+ranni	copia de videos/er_sellen_atrocidades/pegatinas/ranni.png
+parches	copia de videos/er_sellen_atrocidades/pegatinas/parches.png
+rellana	copia de videos/er_sellen_atrocidades/pegatinas/rellana.png
+cronicas_tamriel	copia de videos/er_sellen_atrocidades/pegatinas/cronicas_tamriel.png
+fia	https://static.wikia.nocookie.net/eldenring/images/6/64/ER_NPC_Fia_%28Roundtable_Hold%29_%281.1%29.png/revision/latest?cb=20230510180420
+d_cazador	https://static.wikia.nocookie.net/eldenring/images/1/16/ER_NPC_Closeup_Darian.png/revision/latest?cb=20230710220132
+d_hermano	https://static.wikia.nocookie.net/eldenring/images/2/21/ER_NPC_Closeup_Devin.png/revision/latest?cb=20230712224644
+rogier	https://static.wikia.nocookie.net/eldenring/images/a/af/ER_NPC_Closeup_Rogier.png/revision/latest?cb=20230712224511
+daga	https://static.wikia.nocookie.net/eldenring/images/a/a1/ER_Icon_Key_Item_Weathered_Dagger.png/revision/latest?cb=20220411011901
+bendicion	https://static.wikia.nocookie.net/eldenring/images/8/8d/ER_Icon_Tool_Baldachin%27s_Blessing.png/revision/latest?cb=20220412025316
+bendicion_radiante	https://static.wikia.nocookie.net/eldenring/images/b/b9/ER_Icon_Tool_Radiant_Baldachin%27s_Blessing.png/revision/latest?cb=20220411012012
+marca	https://static.wikia.nocookie.net/eldenring/images/6/6a/ER_Concept_Art_Ranni2.jpg/revision/latest?cb=20240819025651
+runa_reparadora	https://static.wikia.nocookie.net/eldenring/images/0/05/ER_Icon_Key_Item_Mending_Rune_of_the_Death-Prince.png/revision/latest?cb=20220411011619
+fortissax	https://static.wikia.nocookie.net/eldenring/images/3/3c/ER_Lichdragon_Fortissax.png/revision/latest?cb=20230520213026
+godwyn	https://static.wikia.nocookie.net/eldenring/images/8/89/Elden_ring_godwyn.png/revision/latest?cb=20220204213400
+principe	https://static.wikia.nocookie.net/eldenring/images/8/89/Elden_ring_godwyn.png/revision/latest?cb=20220204213400
+campeones	https://static.wikia.nocookie.net/eldenring/images/2/2b/ER_Fias_Champs_cropped.png/revision/latest?cb=20240220001512
+armadura_gemela	https://static.wikia.nocookie.net/eldenring/images/6/60/ER_Icon_Armor_Twinned_Helm.png/revision/latest?cb=20220410231256
+casco_gemelo	https://static.wikia.nocookie.net/eldenring/images/6/60/ER_Icon_Armor_Twinned_Helm.png/revision/latest?cb=20220410231256
+espada_d	https://static.wikia.nocookie.net/eldenring/images/f/f3/ER_Icon_weapon_Inseparable_Sword.png/revision/latest?cb=20220411003932
+tunica_fia	https://static.wikia.nocookie.net/eldenring/images/f/f1/ER_Icon_Armor_Deathbed_Dress.png/revision/latest?cb=20220410233833
+ranni_cuerpo	https://static.wikia.nocookie.net/eldenring/images/7/77/ER_snow_witch.png/revision/latest?cb=20220204232337
+campana_fia	https://static.wikia.nocookie.net/eldenring/images/d/d1/ER_Icon_Key_Item_Cleric%27s_Bell_Bearing.png/revision/latest?cb=20220411011640
+rayo_fortissax	https://static.wikia.nocookie.net/eldenring/images/8/83/ER_Icon_Spell_Fortissax%27s_Lightning_Spear.png/revision/latest?cb=20220410221317
+gideon	https://static.wikia.nocookie.net/eldenring/images/9/98/ER_NPC_Closeup_Gideon.png/revision/latest?cb=20230710220210
+roderika	https://static.wikia.nocookie.net/eldenring/images/9/9c/ER_NPC_Closeup_Roderika.png/revision/latest?cb=20230710220418
+hewg	https://static.wikia.nocookie.net/eldenring/images/4/48/ER_NPC_Closeup_Hewg.png/revision/latest?cb=20230710220234
+enia	https://static.wikia.nocookie.net/eldenring/images/8/86/ER_NPC_Closeup_Enia.png/revision/latest?cb=20230712224635
+estoque_rogier	https://static.wikia.nocookie.net/eldenring/images/a/ae/ER_Icon_weapon_Rogier%27s_Rapier.png/revision/latest?cb=20220411004259
+lionel	https://static.wikia.nocookie.net/eldenring/images/8/84/LionelFace.png/revision/latest?cb=20240807223206
+capullo_muerte	https://static.wikia.nocookie.net/eldenring/images/a/aa/ER_Icon_Talisman_Prince_of_Death%27s_Pustule.png/revision/latest?cb=20220406042117
+raiz_muerte	https://static.wikia.nocookie.net/eldenring/images/f/fd/ER_Icon_Key_Item_deathroot.png/revision/latest?cb=20220411010548
+gurranq	https://static.wikia.nocookie.net/eldenring/images/3/3b/ER_NPC_Closeup_Gurranq.png/revision/latest?cb=20230710220225
+esqueleto	https://static.wikia.nocookie.net/eldenring/images/1/18/Eldenringskeletonsoldier.jpg/revision/latest?cb=20220411020225
+tibia_mariner	https://static.wikia.nocookie.net/eldenring/images/7/7c/ER_Boss_Tibia_Mariner_%281.1%29.png/revision/latest?cb=20250726054112
+nudo	https://static.wikia.nocookie.net/eldenring/images/c/c8/ER_Icon_Key_Item_Carian_Inverted_Statue.png/revision/latest?cb=20220411011110
+epitafio	https://static.wikia.nocookie.net/eldenring/images/e/ea/ER_Icon_weapon_Golden_Epitaph.png/revision/latest?cb=20220411003923
+armadura_gemela	https://static.wikia.nocookie.net/eldenring/images/4/4d/ER_Icon_Armor_Twinned_Armor.png/revision/latest?cb=20220410231302
+margit.png  copiada de er_morgott_atrocidades/pegatinas/margit_cara.png

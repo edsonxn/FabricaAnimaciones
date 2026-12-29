@@ -1,0 +1,118 @@
+{
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "modulos": [
+  "/videos/er_fia_atrocidades/atlas/capas_fi.js",
+  "/videos/er_fia_atrocidades/atlas/escenarios_fi.js",
+  "/nucleo/atlas3d/capas_pro.js"
+ ],
+ "near": 0.1,
+ "far": 400,
+ "sol": [
+  -40,
+  60,
+  34
+ ],
+ "sombra": {
+  "min": 5
+ },
+ "ambientacion": {
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 0.02,
+  "relleno": 0.16,
+  "tonemap": true,
+  "vineta": 0.26,
+  "rim": {
+   "color": "#a4c8f5",
+   "int": 0
+  }
+ },
+ "curva": false,
+ "fondo": "#1a130b",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 2,
+ "capas": [
+  {
+   "tipo": "iglesia_fi",
+   "u": 0.5,
+   "v": 0.5,
+   "dy": 0,
+   "techo": 1
+  },
+  {
+   "tipo": "pro",
+   "muestras": 8,
+   "sombraNubes": 0,
+   "niebla": {
+    "densidad": 0.014,
+    "base": 0.35,
+    "alto": 3,
+    "dia": 1,
+    "color": "#8a6a3c",
+    "rayo": "#ffd9a0",
+    "rayos": 0,
+    "horizonte": 0,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 1.5,
+    "foco": 1,
+    "sol": 0.016
+   },
+   "bloom": {
+    "k": 0.28,
+    "umbral": 0.78,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.0,
+    "contraste": 1.04,
+    "sat": 0.97,
+    "vineta": 0.28,
+    "grano": 0.01,
+    "sombras": "#e6ecf5",
+    "luces": "#fff4e2"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0,
+   "u": 0.516,
+   "v": 0.48800599700149927,
+   "dist": 3.1,
+   "incl": 24,
+   "giro": -28,
+   "y": 0.75,
+   "fov": 48
+  },
+  {
+   "t": 1,
+   "u": 0.518,
+   "v": 0.4910044977511244,
+   "dist": 2.0,
+   "incl": 38,
+   "giro": -8,
+   "y": 0.7,
+   "fov": 45
+  }
+ ]
+}

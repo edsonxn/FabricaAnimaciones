@@ -1,0 +1,566 @@
+{
+ "estrella": [
+  "«a cambio te deja un REGALO» → la bendición brota de entre los dos cuerpos y flota hacia el espectador → principio 3"
+ ],
+ "eventos": [
+  {
+   "t0": 57.153,
+   "que": "arco"
+  },
+  {
+   "t0": 58.413,
+   "que": "lumbre"
+  },
+  {
+   "t0": 59.773,
+   "que": "fia"
+  },
+  {
+   "t0": 67.453,
+   "que": "permiso"
+  },
+  {
+   "t0": 75.301,
+   "que": "altar"
+  },
+  {
+   "t0": 77.921,
+   "que": "abrazo"
+  },
+  {
+   "t0": 80.641,
+   "que": "regalo"
+  }
+ ],
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "modulos": [
+  "/videos/er_fia_atrocidades/atlas/capas_fi.js",
+  "/videos/er_fia_atrocidades/atlas/escenarios_fi.js",
+  "/nucleo/atlas3d/capas_pro.js"
+ ],
+ "near": 0.1,
+ "far": 400,
+ "sol": [
+  -40,
+  60,
+  34
+ ],
+ "sombra": {
+  "min": 5
+ },
+ "ambientacion": {
+  "tinte": [
+   1,
+   1,
+   1
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.4,
+  "sol": 0.02,
+  "relleno": 0.16,
+  "tonemap": true,
+  "vineta": 0.26,
+  "rim": {
+   "color": "#a4c8f5",
+   "int": 0
+  }
+ },
+ "fondo": "#0b0f16",
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 29.099,
+ "capas": [
+  {
+   "tipo": "mesa_redonda_fi",
+   "u": 0.5,
+   "v": 0.5,
+   "dy": 0,
+   "fuego": [
+    [
+     2.74,
+     0.35
+    ],
+    [
+     3.64,
+     1.25
+    ],
+    [
+     5.0,
+     1
+    ],
+    [
+     15.968,
+     1
+    ],
+    [
+     16.568,
+     0.3
+    ],
+    [
+     19.928,
+     0.3
+    ],
+    [
+     20.528,
+     1.35
+    ],
+    [
+     23.248,
+     1
+    ]
+   ],
+   "frio": [
+    [
+     15.968,
+     0
+    ],
+    [
+     16.568,
+     0.65
+    ],
+    [
+     19.928,
+     0.65
+    ],
+    [
+     20.428,
+     0
+    ]
+   ],
+   "velas": [
+    [
+     15.968,
+     0.85
+    ],
+    [
+     16.568,
+     0.45
+    ],
+    [
+     19.928,
+     0.45
+    ],
+    [
+     20.628,
+     1.8
+    ],
+    [
+     23.248,
+     1.0
+    ]
+   ],
+   "luzCama": [
+    [
+     19.928,
+     0
+    ],
+    [
+     20.628,
+     9
+    ],
+    [
+     23.648,
+     3
+    ]
+   ]
+  },
+  {
+   "tipo": "figura_fi",
+   "imagen": "/videos/er_fia_atrocidades/atlas/fotos/fia_sentada.png",
+   "vuelve": "es ella",
+   "u": 0.6045,
+   "v": 0.51424,
+   "dy": 0,
+   "alto": 1.34,
+   "luzPropia": [
+    [
+     4.5,
+     0.42
+    ],
+    [
+     7.84,
+     0.72
+    ],
+    [
+     15.968,
+     0.72
+    ],
+    [
+     16.568,
+     0.46
+    ],
+    [
+     19.928,
+     0.46
+    ],
+    [
+     20.528,
+     0.82
+    ],
+    [
+     22.448,
+     0.5
+    ]
+   ],
+   "t0": -1.0,
+   "t1": 22.648,
+   "op": [
+    [
+     20.577,
+     1
+    ],
+    [
+     20.578,
+     0
+    ]
+   ],
+   "entrada": "nada",
+   "mancha": 0.7,
+   "asiento": [
+    -0.12,
+    0.24,
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "tipo": "figura_fi",
+   "imagen": "/videos/er_fia_atrocidades/atlas/fotos/fia_sentada.png",
+   "vuelve": "es ella",
+   "u": 0.6045,
+   "v": 0.51424,
+   "dy": 0,
+   "alto": 1.34,
+   "luzPropia": [
+    [
+     4.5,
+     0.42
+    ],
+    [
+     7.84,
+     0.72
+    ],
+    [
+     15.968,
+     0.72
+    ],
+    [
+     16.568,
+     0.46
+    ],
+    [
+     19.928,
+     0.46
+    ],
+    [
+     20.528,
+     0.82
+    ],
+    [
+     22.448,
+     0.5
+    ]
+   ],
+   "t0": 20.578,
+   "op": [
+    [
+     22.65,
+     1
+    ],
+    [
+     22.651,
+     0
+    ]
+   ],
+   "entra": 0.002,
+   "entrada": "nada",
+   "mancha": 0.7,
+   "yaw": [
+    192,
+    6
+   ],
+   "asiento": [
+    -0.12,
+    0.24,
+    0.75,
+    0.45
+   ]
+  },
+  {
+   "tipo": "figura_fi",
+   "imagen": "/videos/er_fia_atrocidades/atlas/fotos/fia_abrazo_x3b.png",
+   "vuelve": "es el mismo abrazo",
+   "u": 0.6045,
+   "v": 0.51424,
+   "dy": -0.012,
+   "alto": 1.36,
+   "luzPropia": 0.42,
+   "t0": 22.65,
+   "entra": 0.002,
+   "entrada": "nada",
+   "mancha": 0.7,
+   "yaw": [
+    187,
+    8
+   ]
+  },
+  {
+   "tipo": "figura_fi",
+   "imagen": "/videos/er_fia_atrocidades/atlas/fotos/bendicion.png",
+   "u": [
+    [
+     25.268,
+     0.6035
+    ],
+    [
+     26.268,
+     0.5989
+    ]
+   ],
+   "v": [
+    [
+     25.268,
+     0.51124
+    ],
+    [
+     27.468,
+     0.50675
+    ]
+   ],
+   "dy": [
+    [
+     25.268,
+     0.8
+    ],
+    [
+     26.168,
+     1.02
+    ],
+    [
+     27.468,
+     0.94
+    ]
+   ],
+   "alto": 0.36,
+   "suave": 1,
+   "ancla": "bendicion",
+   "fondo": [
+    [
+     25.368,
+     0
+    ],
+    [
+     25.968,
+     0.85
+    ]
+   ],
+   "luzPropia": 1.35,
+   "t0": 25.268,
+   "entra": 0.5,
+   "entrada": "nada",
+   "mancha": 0,
+   "aura": {
+    "color": "#ffcf7a",
+    "op": [
+     [
+      25.268,
+      0
+     ],
+     [
+      25.868,
+      0.1
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0,
+   "niebla": {
+    "densidad": 0.012,
+    "base": 0.35,
+    "alto": 3,
+    "dia": 1,
+    "color": "#3a4250",
+    "rayo": "#ffd9a0",
+    "rayos": 0,
+    "horizonte": 0,
+    "max": 60,
+    "grumos": 0.7,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 1.8,
+    "foco": 1,
+    "sol": 0.016
+   },
+   "bloom": {
+    "k": 0.28,
+    "umbral": 0.78,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.25,
+   "color": {
+    "exposicion": 1.0,
+    "contraste": 1.04,
+    "sat": 0.97,
+    "vineta": 0.28,
+    "grano": 0.01,
+    "sombras": "#e6ecf5",
+    "luces": "#fff4e2"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.491,
+   "v": 0.506,
+   "dist": 2.6,
+   "incl": 8,
+   "giro": 268,
+   "y": 1.15,
+   "fov": 50
+  },
+  {
+   "t": 1.68,
+   "u": 0.53,
+   "v": 0.503,
+   "dist": 2.6,
+   "incl": 6,
+   "giro": 284,
+   "y": 1.2,
+   "fov": 50
+  },
+  {
+   "t": 2.84,
+   "u": 0.569,
+   "v": 0.5,
+   "dist": 2.6,
+   "incl": 4,
+   "giro": 270,
+   "y": 1.2,
+   "fov": 52
+  },
+  {
+   "t": 4.5,
+   "u": 0.594,
+   "v": 0.50825,
+   "dist": 2.7,
+   "incl": 4,
+   "giro": 262,
+   "y": 1.0,
+   "fov": 48
+  },
+  {
+   "t": 7.84,
+   "u": 0.6035,
+   "v": 0.51379,
+   "dist": 1.55,
+   "incl": 10,
+   "giro": 238,
+   "y": 0.84,
+   "fov": 40
+  },
+  {
+   "t": 9.72,
+   "u": 0.6042,
+   "v": 0.51379,
+   "dist": 1.26,
+   "incl": 4,
+   "giro": 222,
+   "y": 1.08,
+   "fov": 36
+  },
+  {
+   "t": 12.68,
+   "u": 0.6044,
+   "v": 0.51379,
+   "dist": 1.22,
+   "incl": 3,
+   "giro": 204,
+   "y": 1.08,
+   "fov": 36
+  },
+  {
+   "t": 20.328,
+   "u": 0.604,
+   "v": 0.51349,
+   "dist": 2.7,
+   "incl": 12,
+   "giro": 196,
+   "y": 0.95,
+   "fov": 46
+  },
+  {
+   "t": 21.928,
+   "u": 0.604,
+   "v": 0.51349,
+   "dist": 1.95,
+   "incl": 10,
+   "giro": 192,
+   "y": 0.97,
+   "fov": 42
+  },
+  {
+   "t": 22.548,
+   "u": 0.60234,
+   "v": 0.51517,
+   "dist": 0.19,
+   "incl": 2,
+   "giro": 194,
+   "y": 0.765,
+   "fov": 38
+  },
+  {
+   "t": 22.748,
+   "u": 0.60234,
+   "v": 0.51517,
+   "dist": 0.19,
+   "incl": 2,
+   "giro": 194,
+   "y": 0.765,
+   "fov": 38
+  },
+  {
+   "t": 23.948,
+   "u": 0.604,
+   "v": 0.51349,
+   "dist": 2.05,
+   "incl": 10,
+   "giro": 184,
+   "y": 0.95,
+   "fov": 42
+  },
+  {
+   "t": 27.068,
+   "u": 0.602,
+   "v": 0.51124,
+   "dist": 1.62,
+   "incl": 8,
+   "giro": 178,
+   "y": 1.02,
+   "fov": 40
+  },
+  {
+   "t": 29.099,
+   "u": 0.6016,
+   "v": 0.51049,
+   "dist": 1.45,
+   "incl": 7,
+   "giro": 175,
+   "y": 1.02,
+   "fov": 40
+  }
+ ]
+}

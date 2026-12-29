@@ -284,6 +284,17 @@
       "visibilidad": "private",
       "formato": "5 atrocidades en 2.ª persona (20:28), Kit Atlas 9 tomas (24 %) con las capas del Ajolote, clips reales, OST oficial, 5 MG nuevos · pedido en comentarios",
       "nota": "subido 24-dic ~19:11; anuncios ACTIVADOS + cuestionario «Adecuado» (Lenguaje, Violencia y Desagradable en la 1.ª); miniaturas en 5 idiomas ✔; MID-ROLL y pantalla final ✔; A/B con miniatura_B en curso y comentario fijado ✔ (26-dic)"
+    },
+    {
+      "titulo": "5 atrocidades de FIA que ABRAZASTE sin saberlo",
+      "id": "IpSzh3UTXOY",
+      "programado": "2026-12-31T18:01:00Z",
+      "publicado": "2026-12-31T18:01:00Z",
+      "video": "er_fia_atrocidades",
+      "fecha": null,
+      "visibilidad": "private",
+      "formato": "5 atrocidades en 2.ª persona (19:13), Kit Atlas 10 tomas (23 %, 21,2 % a la vista), clips reales, OST oficial, 5 MG nuevos · pedido en comentarios",
+      "nota": "subido 28-dic ~22:50; anuncios + MID-ROLL + cuestionario «Adecuado» ✔; 0 reclamaciones; miniaturas en 5 idiomas ✔; pantalla final ✔; A/B de 3 miniaturas guardada (arranca al ser público); pendiente: comentario fijado el 31-dic"
     }
   ],
   "ideas": {
@@ -324,7 +335,7 @@
     ]
   },
   "estado": "mudado a la Fábrica el 14-oct-2026 (primer video: er_radagon_atrocidades)",
-  "pantalla_final": "E:\\FabricaAnimaciones\\pantallas_finales\\runa_caida.mp4",
+  "pantalla_final": "C:\\FabricaPesados\\pantallas_finales\\runa_caida.mp4",
   "campana_subs": {
     "desde": "2026-10-30",
     "metas": [

@@ -34,8 +34,9 @@ vemos que miniaturas que tipo funcionan mas».
 | Tamriel | tes_seguidores_nunca | 7gXW8RomKhc | N «NO LOS LLEVES» · A Serana «¿TU FAVORITA?» · A perro «500 MONEDAS» | 28-dic 12:05, armada el 26 | |
 | Radio Yermo | fo_armas_nunca | RCooHwuxccc | N «15 ARMAS» · A Liberty Prime «VALE 9 MILLONES» · A granada «GRANADA BENDITA» | 24-dic | |
 | Radio Yermo | fo_secretos_15 | 40kHGUEowg0 | N «ERES EL TREN» · A Forastero Misterioso «TIENE UN HIJO» · A cohete, presa Hoover y Elijah «ESTE FINAL EXISTE» | 26-dic 15:40, 3 h 30 después de salir (en curso) | |
-| Expediente 141 | cod_easter_eggs | jsT6GQMPlB0 | N «24 DÍAS» · A mono «NADIE TE LO DIJO» · A Panzer «NI LO INTENTES» | 24-dic | |
+| Expediente 141 | cod_easter_eggs | jsT6GQMPlB0 | N «24 DÍAS» · A mono «NADIE TE LO DIJO» · A Panzer «NI LO INTENTES» | 24-dic | **GANÓ A Panzer «NI LO INTENTES» 38,1 %** · A mono 32,9 % · N «24 DÍAS» 29 % (tiempo de visualización; corrió del 24-dic 13:02 al 29-dic 05:13; leído 29-dic) |
 | Expediente 141 | cod_perturbadores | rx8hj-RmKG8 | N «ERA HUMANA» · A Brutus y Alcatraz «TE ESTÁ VIENDO» · A perro infernal «ERAN CACHORROS» | 27-dic, «En curso…» ✔ 13:09 | |
+| Expediente 141 | cod_prohibidos | Vt3DPRDCxMg | N «NUNCA ENTRASTE» (cabeza en la celda) · A base lunar en losa y Tierra de cartón «LA TIERRA ES PLANA» · A Kino en losa y zombi sin cabeza «¿QUIÉN ES?» | 31-dic 13:04, armada el 29 | |
 | Nadie Lee la Misión | novela_ermitano | qV8GXUm60ac | N personaje «TE LO ESCRIBÍ» · N ventana de misión · A mapa, cabaña y ermitaño «ACEPTASTE SIN LEER» | 27-dic 12:00, guardada en Studio | |
 | Full Loot Stories | fls_fricks | 6VpzjE974oc | N ladrón y cofre vacío «1 BILLION GONE» · A mapa acostado y ladrón gigante «THE SPY TOOK IT ALL» | 29-dic 12:00, rearmada en el ID nuevo el 26 (la v1 D0W9LJIf3PI se anuló) | |
 | Mapped in Blocks | mc_herobrine | ver canales/mapped_in_blocks.json | N · A «STILL HERE?» · A «DON'T LIGHT IT» | 24-dic | |

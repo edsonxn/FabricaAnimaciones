@@ -1,0 +1,2116 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.901,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "intro",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En Mob of the Dead hay una celda con una cabeza en el lavabo. Y nunca pudiste entrar."
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.901,
+  "t1": 15.981,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "intro_b",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y no es lo único. Kino der Toten tiene cuartos enteros flotando afuera del teatro. En Gorod Krovi,"
+ },
+ {
+  "id": "scene-003",
+  "t0": 15.981,
+  "t1": 25.951,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "intro_b",
+   0
+  ],
+  "parte": 1,
+  "sal": 7.08,
+  "texto": "todas las claves secretas están tiradas en el piso de una torre. Y debajo de la primera puerta de Shadows of Evil hay cuatro gusanos, esperando."
+ },
+ {
+  "id": "scene-004",
+  "t0": 25.951,
+  "t1": 31.181,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "intro_b",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Expediente ciento cuarenta y uno: los veinte lugares prohibidos de los Zombies clásicos,"
+ },
+ {
+  "id": "scene-005",
+  "t0": 31.181,
+  "t1": 37.473,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "intro_b",
+   1
+  ],
+  "parte": 1,
+  "sal": 5.23,
+  "texto": "y el veinte estaba detrás de la primera ventana de Five."
+ },
+ {
+  "id": "scene-006",
+  "t0": 37.473,
+  "t1": 41.051,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p20",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número veinte. Los archiveros de Five."
+ },
+ {
+  "id": "scene-007",
+  "t0": 41.051,
+  "t1": 49.749,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p20",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Detrás de la ventana del primer cuarto hay una sala entera, llena de archiveros. Por ahí salían los zombis. Tú nunca entraste."
+ },
+ {
+  "id": "scene-008",
+  "t0": 49.749,
+  "t1": 56.607,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p20",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Cada cajón tiene su etiqueta. Secreto alto. Secreto medio. Y secreto bajo."
+ },
+ {
+  "id": "scene-009",
+  "t0": 56.607,
+  "t1": 60.746,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p20",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El primero existe. Los otros dos se los inventaron."
+ },
+ {
+  "id": "scene-010",
+  "t0": 60.746,
+  "t1": 68.901,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p20",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Alguien escribió un chiste en el Pentágono, lo guardó donde nadie podía leerlo, y se fue a su casa tranquilo."
+ },
+ {
+  "id": "scene-011",
+  "t0": 68.901,
+  "t1": 72.361,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p19",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el diecinueve, los buzones de Nuketown."
+ },
+ {
+  "id": "scene-012",
+  "t0": 72.361,
+  "t1": 78.701,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p19",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Los que alcanzas a ver dicen Woods y Mason, los de la campaña. Pero sigue la calle hacia afuera del mapa,"
+ },
+ {
+  "id": "scene-013",
+  "t0": 78.701,
+  "t1": 85.258,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p19",
+   1
+  ],
+  "parte": 1,
+  "sal": 6.34,
+  "texto": "y hay más buzones, con otros nombres: Hoggatt, Hammond, O'Brien, Reno."
+ },
+ {
+  "id": "scene-014",
+  "t0": 85.258,
+  "t1": 90.718,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p19",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Son los que hicieron el juego. Adam Hoggatt es el diseñador que creó Nuketown."
+ },
+ {
+  "id": "scene-015",
+  "t0": 90.718,
+  "t1": 100.738,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p19",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y dentro de uno de esos buzones flota una palabra enorme, en inglés, que no hemos podido explicar: Wrecks. O sea, chatarra."
+ },
+ {
+  "id": "scene-016",
+  "t0": 100.738,
+  "t1": 108.679,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p19",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Diseñaron el barrio, se pusieron buzón, y luego le tiraron la bomba. Eso es confiar en el seguro."
+ },
+ {
+  "id": "scene-017",
+  "t0": 108.679,
+  "t1": 112.747,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p18",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número dieciocho. Las puertas secretas de Buried."
+ },
+ {
+  "id": "scene-018",
+  "t0": 112.747,
+  "t1": 119.107,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p18",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En la mansión hay un librero que se mueve. Ese lo conoces. Lo que no sabías es que hay otros dos,"
+ },
+ {
+  "id": "scene-019",
+  "t0": 119.107,
+  "t1": 125.855,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p18",
+   1
+  ],
+  "parte": 1,
+  "sal": 6.36,
+  "texto": "detrás de las paredes. Y los dos funcionan: te acercas, dan la vuelta, y se deslizan."
+ },
+ {
+  "id": "scene-020",
+  "t0": 125.855,
+  "t1": 133.444,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p18",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Uno está en un cuartito donde se puede caminar. El otro no da a ningún lado: cruzas, y te caes al vacío."
+ },
+ {
+  "id": "scene-021",
+  "t0": 133.444,
+  "t1": 137.912,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p18",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Quizá la mansión iba a ser más grande. Nadie lo ha confirmado."
+ },
+ {
+  "id": "scene-022",
+  "t0": 137.912,
+  "t1": 143.187,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p18",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Una puerta tan secreta, que no le avisaron ni al que hizo el cuarto."
+ },
+ {
+  "id": "scene-023",
+  "t0": 143.187,
+  "t1": 147.745,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p17",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el diecisiete, los cuartos que rodean Kino der Toten."
+ },
+ {
+  "id": "scene-024",
+  "t0": 147.745,
+  "t1": 152.565,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p17",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Cuando usabas el teletransporte del teatro, aparecías unos segundos en un quirófano."
+ },
+ {
+  "id": "scene-025",
+  "t0": 152.565,
+  "t1": 158.289,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p17",
+   1
+  ],
+  "parte": 1,
+  "sal": 4.82,
+  "texto": "O en un dormitorio rojo, con un oso gigante. O junto a un cohete."
+ },
+ {
+  "id": "scene-026",
+  "t0": 158.289,
+  "t1": 167.487,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p17",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "No eran visiones. Son cuartos de verdad, y están todos ahí, al mismo tiempo, sueltos en la nada, alrededor del teatro."
+ },
+ {
+  "id": "scene-027",
+  "t0": 167.487,
+  "t1": 176.735,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p17",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y el túnel morado del viaje son cuatro cajas negras, una por jugador, con la animación siempre encendida. A una le falta el techo."
+ },
+ {
+  "id": "scene-028",
+  "t0": 176.735,
+  "t1": 183.047,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p17",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El viaje en el tiempo más famoso de los Zombies te llevaba… al estacionamiento."
+ },
+ {
+  "id": "scene-029",
+  "t0": 183.047,
+  "t1": 187.699,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p16",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número dieciséis. El cuarto gemelo de Der Eisendrache."
+ },
+ {
+  "id": "scene-030",
+  "t0": 187.699,
+  "t1": 194.59,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p16",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En un paso del Easter egg, el cuarto del teletransporte se pone en blanco y negro. Parece un filtro."
+ },
+ {
+  "id": "scene-031",
+  "t0": 194.59,
+  "t1": 202.762,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p16",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "No es un filtro. Es otro cuarto. Copiaron el original completo, le quitaron el color, y lo pusieron justo al lado."
+ },
+ {
+  "id": "scene-032",
+  "t0": 202.762,
+  "t1": 208.932,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p16",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y más lejos, bajo la montaña que está detrás de la iglesia, está escondida la arena del jefe final:"
+ },
+ {
+  "id": "scene-033",
+  "t0": 208.932,
+  "t1": 216.345,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p16",
+   3
+  ],
+  "parte": 1,
+  "sal": 6.17,
+  "texto": "una cúpula, metida en una caja negra. Adentro ya está nevando. Aunque no haya nadie."
+ },
+ {
+  "id": "scene-034",
+  "t0": 216.345,
+  "t1": 220.33,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p16",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Se fueron, y dejaron la nieve prendida."
+ },
+ {
+  "id": "scene-035",
+  "t0": 220.33,
+  "t1": 223.83,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p15",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el quince, el cielo de Nuketown."
+ },
+ {
+  "id": "scene-036",
+  "t0": 223.83,
+  "t1": 232.691,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p15",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En ese mapa, las máquinas de ventajas caen del cielo, una cada tantas rondas. Pero ¿dónde estaban antes de caer?"
+ },
+ {
+  "id": "scene-037",
+  "t0": 232.691,
+  "t1": 238.807,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p15",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Ahí arriba. Todas, flotando, junto al Pack-a-Punch, esperando su turno."
+ },
+ {
+  "id": "scene-038",
+  "t0": 238.807,
+  "t1": 246.227,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p15",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Cuando le toca a una, desaparece de su lugar, aparece en medio de la explosión nuclear, y se deja caer."
+ },
+ {
+  "id": "scene-039",
+  "t0": 246.227,
+  "t1": 254.616,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p15",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Tú, rezando para que cayera Juggernog. Y Juggernog, allá arriba, viéndote rezar."
+ },
+ {
+  "id": "scene-040",
+  "t0": 254.616,
+  "t1": 258.937,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p14",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número catorce. El jefe de Zetsubou No Shima."
+ },
+ {
+  "id": "scene-041",
+  "t0": 258.937,
+  "t1": 265.177,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p14",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Bajo el búnker hay una arena que solo se abre al final del Easter egg. Pero si alguien atraviesa las paredes"
+ },
+ {
+  "id": "scene-042",
+  "t0": 265.177,
+  "t1": 271.258,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p14",
+   1
+  ],
+  "parte": 1,
+  "sal": 6.24,
+  "texto": "y baja antes de tiempo, el jefe ya está ahí. Moviéndose. Solo."
+ },
+ {
+  "id": "scene-043",
+  "t0": 271.258,
+  "t1": 279.899,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p14",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "No le puedes hacer nada, porque todavía no es su turno. Pero el cuarto sabe que entraste. Y empiezan a llegar los zombis."
+ },
+ {
+  "id": "scene-044",
+  "t0": 279.899,
+  "t1": 287.599,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p14",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Villegas nos contó que en esta isla, si respiras demasiadas esporas, empiezas a ver sangre en las paredes. Es cierto:"
+ },
+ {
+  "id": "scene-045",
+  "t0": 287.599,
+  "t1": 297.447,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p14",
+   3
+  ],
+  "parte": 1,
+  "sal": 7.7,
+  "texto": "el gas te hace alucinar, y hasta le pusieron sonidos de susto. Gracias, Villegas. Yo pensaba que era la ronda treinta."
+ },
+ {
+  "id": "scene-046",
+  "t0": 297.447,
+  "t1": 300.773,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el trece, el arsenal de Verrückt."
+ },
+ {
+  "id": "scene-047",
+  "t0": 300.773,
+  "t1": 306.183,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Debajo del patio, en la oscuridad, flotan en fila las ametralladoras del mapa:"
+ },
+ {
+  "id": "scene-048",
+  "t0": 306.183,
+  "t1": 312.415,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   1
+  ],
+  "parte": 1,
+  "sal": 5.41,
+  "texto": "la BAR, la Browning, la FG42, la MG42."
+ },
+ {
+  "id": "scene-049",
+  "t0": 312.415,
+  "t1": 318.215,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y bajo la fuente, otra más, montada sobre un bloque negro. Es lo que queda de una torreta"
+ },
+ {
+  "id": "scene-050",
+  "t0": 318.215,
+  "t1": 323.604,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   2
+  ],
+  "parte": 1,
+  "sal": 5.8,
+  "texto": "automática que cortaron antes de salir. La idea volvió después, en Kino."
+ },
+ {
+  "id": "scene-051",
+  "t0": 323.604,
+  "t1": 331.37,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Tú, arriba, pagando novecientos cincuenta puntos por un osito. Y el arsenal, gratis, bajo tus botas."
+ },
+ {
+  "id": "scene-052",
+  "t0": 331.37,
+  "t1": 338.84,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Death Gun nos corrige a los marines de este mapa. Dice que los otros dos eran Dempsey y McCain. Dempsey, sí."
+ },
+ {
+  "id": "scene-053",
+  "t0": 338.84,
+  "t1": 348.872,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p13",
+   4
+  ],
+  "parte": 1,
+  "sal": 7.54,
+  "texto": "McCain era el espía al que iban a rescatar; el cuarto se llamaba Gunner. Media corrección, Death Gun. Te debemos media medalla."
+ },
+ {
+  "id": "scene-054",
+  "t0": 348.872,
+  "t1": 352.938,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número doce. El osito de Der Riese."
+ },
+ {
+  "id": "scene-055",
+  "t0": 352.938,
+  "t1": 359.498,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Desde una de las barreras se ve en la pared la sombra de un osito. Parece pintada. No lo es."
+ },
+ {
+  "id": "scene-056",
+  "t0": 359.498,
+  "t1": 367.156,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12",
+   1
+  ],
+  "parte": 1,
+  "sal": 6.56,
+  "texto": "A la vuelta, donde salen los zombis, hay un osito de verdad, con un cuchillo, flotando delante de una luz."
+ },
+ {
+  "id": "scene-057",
+  "t0": 367.156,
+  "t1": 374.011,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y hay un cuarto cerrado que solo se mira por una ventanita. Del techo cuelgan las piernas de un soldado. Y"
+ },
+ {
+  "id": "scene-058",
+  "t0": 374.011,
+  "t1": 381.646,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12",
+   2
+  ],
+  "parte": 1,
+  "sal": 6.59,
+  "texto": "en la pared, a mano, alguien escribió que Teddy es un mentiroso. Cuatro palabras, y nada más."
+ },
+ {
+  "id": "scene-059",
+  "t0": 381.646,
+  "t1": 390.731,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Guarda esa frase. Porque años después, en la radio de Nuketown, se oye a Richtofen entrando a una computadora. Escucha su contraseña."
+ },
+ {
+  "id": "scene-060",
+  "t0": 390.731,
+  "t1": 400.29,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12",
+   "post"
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": ""
+ },
+ {
+  "id": "scene-061",
+  "t0": 400.29,
+  "t1": 407.626,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12b",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Usuario: Teddy. Contraseña: es un mentiroso. Y dice que por eso nadie la va a adivinar."
+ },
+ {
+  "id": "scene-062",
+  "t0": 407.626,
+  "t1": 414.616,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p12b",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El hombre que tomó el control de los zombis tenía la contraseña escrita en la pared. Como cualquier oficina."
+ },
+ {
+  "id": "scene-063",
+  "t0": 414.616,
+  "t1": 418.353,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el once, los gusanos de Shadows of Evil."
+ },
+ {
+  "id": "scene-064",
+  "t0": 418.353,
+  "t1": 423.893,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Debajo de la primera puerta que abres están guardadas las piezas del Easter egg. Entre ellas,"
+ },
+ {
+  "id": "scene-065",
+  "t0": 423.893,
+  "t1": 429.496,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   1
+  ],
+  "parte": 1,
+  "sal": 5.54,
+  "texto": "los cuatro gusanos que te cuestan cuatro rituales. Desde el primer segundo."
+ },
+ {
+  "id": "scene-066",
+  "t0": 429.496,
+  "t1": 433.456,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Se pueden recoger sin hacer ninguno, y tu personaje hasta les habla."
+ },
+ {
+  "id": "scene-067",
+  "t0": 433.456,
+  "t1": 439.793,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   2
+  ],
+  "parte": 1,
+  "sal": 3.96,
+  "texto": "Pero al llevarlos al lugar sagrado, el juego contesta: todavía no es la hora."
+ },
+ {
+  "id": "scene-068",
+  "t0": 439.793,
+  "t1": 446.81,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Cuatro rituales, cuatro sacrificios. Y estaban debajo de la puerta, como la llave de la casa."
+ },
+ {
+  "id": "scene-069",
+  "t0": 446.81,
+  "t1": 455.331,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Kughar ya tiene sospechoso para la cara que te asusta en Alcatraz: Nero, el mago de Shadows of Evil. No está confirmado, y"
+ },
+ {
+  "id": "scene-070",
+  "t0": 455.331,
+  "t1": 463.187,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p11",
+   4
+  ],
+  "parte": 1,
+  "sal": 6.64,
+  "texto": "lo dice él mismo. Una teoría de internet, que avisa que es teoría. Ese sí es un misterio."
+ },
+ {
+  "id": "scene-071",
+  "t0": 463.187,
+  "t1": 467.957,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "meta1",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Wallace fue el suscriptor número mil, y calcula cien mil para el año que viene."
+ },
+ {
+  "id": "scene-072",
+  "t0": 467.957,
+  "t1": 475.108,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "meta1",
+   0
+  ],
+  "parte": 1,
+  "sal": 5.67,
+  "texto": "Lekiibi llegó apenas veintitrés lugares después. Hoy ya somos más de mil trescientos."
+ },
+ {
+  "id": "scene-073",
+  "t0": 475.108,
+  "t1": 480.498,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "meta1",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Luis insiste en que este canal debería llamarse Expediente ciento quince. Luis,"
+ },
+ {
+  "id": "scene-074",
+  "t0": 480.498,
+  "t1": 486.206,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "meta1",
+   1
+  ],
+  "parte": 1,
+  "sal": 5.39,
+  "texto": "el ciento quince infecta todo lo que toca. Aquí nada más pedimos que te suscribas."
+ },
+ {
+  "id": "scene-075",
+  "t0": 486.206,
+  "t1": 491.759,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "meta1",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "La meta: dos mil. Si llegas hoy, deja tu número abajo."
+ },
+ {
+  "id": "scene-076",
+  "t0": 491.759,
+  "t1": 494.966,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p10",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número diez. La Tierra de Moon."
+ },
+ {
+  "id": "scene-077",
+  "t0": 494.966,
+  "t1": 500.476,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p10",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El Área cincuenta y uno y la base lunar están en el mismo mapa, una al lado de la otra."
+ },
+ {
+  "id": "scene-078",
+  "t0": 500.476,
+  "t1": 507.614,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p10",
+   1
+  ],
+  "parte": 1,
+  "sal": 5.51,
+  "texto": "Si pudieras volar, llegarías de la Tierra a la Luna sin teletransporte, y sin que cambiara la gravedad."
+ },
+ {
+  "id": "scene-079",
+  "t0": 507.614,
+  "t1": 514.514,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p10",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "¿Y ese planeta que ves en el cielo? Tampoco es parte del fondo. Es un objeto, y se puede llegar hasta él."
+ },
+ {
+  "id": "scene-080",
+  "t0": 514.514,
+  "t1": 519.506,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p10",
+   2
+  ],
+  "parte": 1,
+  "sal": 6.9,
+  "texto": "Tardas muchísimo. Y cuando por fin lo tocas, lo atraviesas."
+ },
+ {
+  "id": "scene-081",
+  "t0": 519.506,
+  "t1": 523.814,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p10",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Es una imagen. Plana. Colgada en la nada."
+ },
+ {
+  "id": "scene-082",
+  "t0": 523.814,
+  "t1": 528.799,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p10",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "La Tierra es plana. Pero solo si vives en la Luna."
+ },
+ {
+  "id": "scene-083",
+  "t0": 528.799,
+  "t1": 532.662,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p09",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el nueve, el piso que falta en Die Rise."
+ },
+ {
+  "id": "scene-084",
+  "t0": 532.662,
+  "t1": 540.442,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p09",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Empiezas en lo alto de un rascacielos. Y el elevador del principio puede bajar un piso más de los que tú conoces."
+ },
+ {
+  "id": "scene-085",
+  "t0": 540.442,
+  "t1": 547.362,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p09",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Ahí abajo no hay luz, ni un solo mueble. Pero hay paredes. No se ven: chocas con ellas."
+ },
+ {
+  "id": "scene-086",
+  "t0": 547.362,
+  "t1": 552.99,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p09",
+   2
+  ],
+  "parte": 1,
+  "sal": 6.92,
+  "texto": "Un pasillo aquí. Un cuarto allá. Un piso entero, invisible."
+ },
+ {
+  "id": "scene-087",
+  "t0": 552.99,
+  "t1": 561.173,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p09",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y en otro edificio hay otro piso escondido, con alfombra, con parada de elevador, y con un pasillo que termina en el aire."
+ },
+ {
+  "id": "scene-088",
+  "t0": 561.173,
+  "t1": 568.003,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p09",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Sandi nos manda a buscar unas botellas escondidas dentro de esos elevadores. No las encontramos en ningún registro."
+ },
+ {
+  "id": "scene-089",
+  "t0": 568.003,
+  "t1": 574.448,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p09",
+   4
+  ],
+  "parte": 1,
+  "sal": 6.83,
+  "texto": "Si alguien las ha visto, que lo diga abajo. Yo a ese elevador no me subo a comprobarlo."
+ },
+ {
+  "id": "scene-090",
+  "t0": 574.448,
+  "t1": 577.812,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p08",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número ocho. Lo que esconde Town."
+ },
+ {
+  "id": "scene-091",
+  "t0": 577.812,
+  "t1": 583.352,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p08",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Town es un mapa chiquito: una calle, un bar, un banco, y lava."
+ },
+ {
+  "id": "scene-092",
+  "t0": 583.352,
+  "t1": 589.415,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p08",
+   1
+  ],
+  "parte": 1,
+  "sal": 5.54,
+  "texto": "Pero si sales de ahí, y sigues caminando, TranZit todavía existe. Entero."
+ },
+ {
+  "id": "scene-093",
+  "t0": 589.415,
+  "t1": 595.435,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p08",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "La cafetería está en su sitio. La puerta todavía se compra, por setecientos cincuenta puntos."
+ },
+ {
+  "id": "scene-094",
+  "t0": 595.435,
+  "t1": 599.891,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p08",
+   2
+  ],
+  "parte": 1,
+  "sal": 6.02,
+  "texto": "Y adentro hay una caja misteriosa, descompuesta."
+ },
+ {
+  "id": "scene-095",
+  "t0": 599.891,
+  "t1": 609.071,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p08",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "La central eléctrica está llena de bloques negros. Son los muebles que el juego apagó. Ya no se ven, pero todavía te tropiezas con ellos."
+ },
+ {
+  "id": "scene-096",
+  "t0": 609.071,
+  "t1": 614.614,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p08",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Te dieron un pueblo. Y detrás venía escondido el estado completo."
+ },
+ {
+  "id": "scene-097",
+  "t0": 614.614,
+  "t1": 618.027,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p07",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el siete, la casa del doctor Monty."
+ },
+ {
+  "id": "scene-098",
+  "t0": 618.027,
+  "t1": 627.276,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p07",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Revelations empieza junto a una casa donde no te dejan entrar. Y adentro hay de todo: sótano, planta baja, segundo piso."
+ },
+ {
+  "id": "scene-099",
+  "t0": 627.276,
+  "t1": 632.849,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p07",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "La hicieron para la escena de introducción. Pero hay cuartos que no salen ni ahí."
+ },
+ {
+  "id": "scene-100",
+  "t0": 632.849,
+  "t1": 638.279,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p07",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El de Samantha sí se visita, con un paso secreto. Los demás están vacíos."
+ },
+ {
+  "id": "scene-101",
+  "t0": 638.279,
+  "t1": 643.357,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p07",
+   3
+  ],
+  "parte": 1,
+  "sal": 5.71,
+  "texto": "Y uno quedó a medio terminar: quizá, el del propio Monty."
+ },
+ {
+  "id": "scene-102",
+  "t0": 643.357,
+  "t1": 648.778,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p07",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El hombre que controla el universo. Y no ha terminado de amueblar."
+ },
+ {
+  "id": "scene-103",
+  "t0": 648.778,
+  "t1": 652.408,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número seis. El prisionero de TranZit."
+ },
+ {
+  "id": "scene-104",
+  "t0": 652.408,
+  "t1": 658.917,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Todos creímos que Avogadro aparecía al encender la energía. No aparece. Ya estaba ahí."
+ },
+ {
+  "id": "scene-105",
+  "t0": 658.917,
+  "t1": 663.347,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Está encerrado en el núcleo de la central desde el primer segundo de la partida,"
+ },
+ {
+  "id": "scene-106",
+  "t0": 663.347,
+  "t1": 669.346,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06",
+   2
+  ],
+  "parte": 1,
+  "sal": 4.43,
+  "texto": "repitiendo el mismo movimiento, una y otra vez. El de cuando lo sueltan."
+ },
+ {
+  "id": "scene-107",
+  "t0": 669.346,
+  "t1": 677.816,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Si alguien cruza la pared y lo acuchilla, recibe la descarga. A él no le pasa nada. Escucha cómo suena lo que hay ahí adentro."
+ },
+ {
+  "id": "scene-108",
+  "t0": 677.816,
+  "t1": 686.044,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06",
+   "post"
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": ""
+ },
+ {
+  "id": "scene-109",
+  "t0": 686.044,
+  "t1": 692.534,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06b",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Cada vez que llegaste a esa central, eso ya estaba detrás del cristal, practicando su salida."
+ },
+ {
+  "id": "scene-110",
+  "t0": 692.534,
+  "t1": 697.473,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p06b",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y tú, preocupado por encontrar la palanca."
+ },
+ {
+  "id": "scene-111",
+  "t0": 697.473,
+  "t1": 701.964,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p05",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el cinco, las cabezas de los gigantes de Origins."
+ },
+ {
+  "id": "scene-112",
+  "t0": 701.964,
+  "t1": 707.735,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p05",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Te subes por el pie del robot, y apareces en su cabeza. Eso nos hicieron creer."
+ },
+ {
+  "id": "scene-113",
+  "t0": 707.735,
+  "t1": 714.235,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p05",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "La cabeza del robot está vacía. Tú estás en otro lado: en un cuarto escondido bajo una montaña,"
+ },
+ {
+  "id": "scene-114",
+  "t0": 714.235,
+  "t1": 720.947,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p05",
+   2
+  ],
+  "parte": 1,
+  "sal": 6.5,
+  "texto": "fuera del mapa. Son tres, uno junto al otro: Freya, Thor y Odín."
+ },
+ {
+  "id": "scene-115",
+  "t0": 720.947,
+  "t1": 726.057,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p05",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y cuando el gigante sale del mapa, no se detiene. Se va hundiendo en la tierra,"
+ },
+ {
+  "id": "scene-116",
+  "t0": 726.057,
+  "t1": 731.078,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p05",
+   3
+  ],
+  "parte": 1,
+  "sal": 5.11,
+  "texto": "paso a paso, como si bajara una escalera, hasta desaparecer."
+ },
+ {
+  "id": "scene-117",
+  "t0": 731.078,
+  "t1": 737.473,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p05",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El arma más grande de la guerra. Y se retira por la escalera de servicio."
+ },
+ {
+  "id": "scene-118",
+  "t0": 737.473,
+  "t1": 741.457,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número cuatro. La torre de Gorod Krovi."
+ },
+ {
+  "id": "scene-119",
+  "t0": 741.457,
+  "t1": 750.001,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Este mapa está lleno de mensajes en clave, escondidos por todo Stalingrado. Y todos estaban en un solo cuarto."
+ },
+ {
+  "id": "scene-120",
+  "t0": 750.001,
+  "t1": 755.631,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el fondo de la torre del reloj, tirados en el piso: una hoja rota en pedazos,"
+ },
+ {
+  "id": "scene-121",
+  "t0": 755.631,
+  "t1": 761.986,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   2
+  ],
+  "parte": 1,
+  "sal": 5.63,
+  "texto": "una página de puros códigos, puntos como de braille, y una máquina de escribir."
+ },
+ {
+  "id": "scene-122",
+  "t0": 761.986,
+  "t1": 766.406,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "El mapa salió en julio de dos mil dieciséis. Esa misma semana,"
+ },
+ {
+  "id": "scene-123",
+  "t0": 766.406,
+  "t1": 771.65,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   3
+  ],
+  "parte": 1,
+  "sal": 4.42,
+  "texto": "alguien cruzó la pared, miró hacia abajo, y los encontró juntos."
+ },
+ {
+  "id": "scene-124",
+  "t0": 771.65,
+  "t1": 776.71,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Antiflow nos agradece la importancia que le damos a los detalles más pequeños."
+ },
+ {
+  "id": "scene-125",
+  "t0": 776.71,
+  "t1": 786.044,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p04",
+   4
+  ],
+  "parte": 1,
+  "sal": 5.06,
+  "texto": "Antiflow, hay gente que leyó un papel roto en el fondo de una torre cerrada. Nosotros somos los normales."
+ },
+ {
+  "id": "scene-126",
+  "t0": 786.044,
+  "t1": 789.705,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p03",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En el tres, el cuarto tapiado de Five."
+ },
+ {
+  "id": "scene-127",
+  "t0": 789.705,
+  "t1": 797.766,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p03",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En una pared del Pentágono cuelga un retrato de Richtofen. Lo que nadie te dijo es lo que hay detrás de esa pared."
+ },
+ {
+  "id": "scene-128",
+  "t0": 797.766,
+  "t1": 804.926,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p03",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Un cuarto terminado. Con sillas. Con un periódico sobre la mesa. Con una ventana, para que entraran los zombis."
+ },
+ {
+  "id": "scene-129",
+  "t0": 804.926,
+  "t1": 810.304,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p03",
+   2
+  ],
+  "parte": 1,
+  "sal": 7.16,
+  "texto": "Y con otro retrato, que no mira a nadie: el de Tank Dempsey."
+ },
+ {
+  "id": "scene-130",
+  "t0": 810.304,
+  "t1": 815.885,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p03",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Lo terminaron, le pusieron una puerta encima, y lo cerraron para siempre."
+ },
+ {
+  "id": "scene-131",
+  "t0": 815.885,
+  "t1": 822.515,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p03",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Emmanuel nos recordó que Dempsey era uno de los marines de Verrückt, al que capturaron para experimentar con él."
+ },
+ {
+  "id": "scene-132",
+  "t0": 822.515,
+  "t1": 831.759,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p03",
+   4
+  ],
+  "parte": 1,
+  "sal": 7.18,
+  "texto": "Primero le borran la memoria. Luego le tapian el retrato. Alguien tenía algo personal contra ese hombre."
+ },
+ {
+  "id": "scene-133",
+  "t0": 831.759,
+  "t1": 835.434,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p02",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Número dos. El que flota afuera de Kino."
+ },
+ {
+  "id": "scene-134",
+  "t0": 835.434,
+  "t1": 844.221,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p02",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En la versión de Black Ops 3, el teatro tiene una puerta que da a una pared lisa. Y del otro lado, en un hueco, hay alguien."
+ },
+ {
+  "id": "scene-135",
+  "t0": 844.221,
+  "t1": 849.341,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p02",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Un zombi. Sin cabeza. Con los brazos abiertos, suspendido en el aire."
+ },
+ {
+  "id": "scene-136",
+  "t0": 849.341,
+  "t1": 854.832,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p02",
+   2
+  ],
+  "parte": 1,
+  "sal": 5.12,
+  "texto": "No camina. No ataca. No forma parte de nada que hayas visto."
+ },
+ {
+  "id": "scene-137",
+  "t0": 854.832,
+  "t1": 857.548,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p02",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Nadie ha explicado qué hace ahí."
+ },
+ {
+  "id": "scene-138",
+  "t0": 857.548,
+  "t1": 864.078,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p02",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Nikolai dice que lo del proyector de Kino no era ningún misterio: que son restos de producción, y ya."
+ },
+ {
+  "id": "scene-139",
+  "t0": 864.078,
+  "t1": 871.759,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p02",
+   4
+  ],
+  "parte": 1,
+  "sal": 6.96,
+  "texto": "Muy bien, Nikolai. Entra tú, y dile en la cara que es un resto. Bueno. En la cara no."
+ },
+ {
+  "id": "scene-140",
+  "t0": 871.759,
+  "t1": 875.893,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Y el número uno. Las celdas que nadie abre."
+ },
+ {
+  "id": "scene-141",
+  "t0": 875.893,
+  "t1": 883.227,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "En Mob of the Dead, casi todas las celdas que quedan fuera de tu alcance están vacías. Casi todas."
+ },
+ {
+  "id": "scene-142",
+  "t0": 883.227,
+  "t1": 888.367,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   2
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Unas pocas, no. Alguien les puso velas, y cráneos en los estantes."
+ },
+ {
+  "id": "scene-143",
+  "t0": 888.367,
+  "t1": 894.617,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   2
+  ],
+  "parte": 1,
+  "sal": 5.14,
+  "texto": "Sangre en las paredes. Pedazos de cuerpo. Y en el lavabo, una cabeza."
+ },
+ {
+  "id": "scene-144",
+  "t0": 894.617,
+  "t1": 900.352,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   3
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Si le quitas las sombras al juego, los ojos le siguen brillando. En rojo."
+ },
+ {
+  "id": "scene-145",
+  "t0": 900.352,
+  "t1": 906.562,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   4
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "No hay llave. No hay paso secreto. No hay premio. Nadie iba a entrar ahí jamás."
+ },
+ {
+  "id": "scene-146",
+  "t0": 906.562,
+  "t1": 912.806,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   4
+  ],
+  "parte": 1,
+  "sal": 6.21,
+  "texto": "Y aun así, alguien se sentó a decorar la escena de un crimen, gota por gota."
+ },
+ {
+  "id": "scene-147",
+  "t0": 912.806,
+  "t1": 917.786,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   5
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Los cuatro presos de este mapa viven la misma noche, una y otra vez."
+ },
+ {
+  "id": "scene-148",
+  "t0": 917.786,
+  "t1": 925.96,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "p01",
+   5
+  ],
+  "parte": 1,
+  "sal": 4.98,
+  "texto": "Así que quizá la pregunta no es por qué no te dejaron entrar. Es a quién no dejaron salir."
+ },
+ {
+  "id": "scene-149",
+  "t0": 925.96,
+  "t1": 931.11,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "cierre",
+   0
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "A estos lugares les pusieron una pared. A los secretos de este otro expediente,"
+ },
+ {
+  "id": "scene-150",
+  "t0": 931.11,
+  "t1": 938.42,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "cierre",
+   0
+  ],
+  "parte": 1,
+  "sal": 5.31,
+  "texto": "nadie ha podido ponerles una explicación. Y si te suscribes, deja tu número abajo: vamos por los dos mil."
+ },
+ {
+  "id": "scene-151",
+  "t0": 938.42,
+  "t1": 942.8571,
+  "tipo": "video",
+  "clip_s": 8,
+  "clave": [
+   "cierre",
+   1
+  ],
+  "parte": 0,
+  "sal": 0.0,
+  "texto": "Expediente cerrado. Retírate, soldado."
+ }
+]

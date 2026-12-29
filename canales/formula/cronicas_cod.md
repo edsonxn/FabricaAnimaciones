@@ -14,7 +14,22 @@
 - **A medir** (§R77) en el video donde se estrenen: puntos por minuto del anuncio, puestos 20-18 y cierre, contra los del 18-dic.
 - No repetir las tres tal cual en cada video (§R28, §R48): cambian las pruebas, los encuadres y el remate.
 
-## FÓRMULA VIGENTE — nota del 2026-12-25 (`ideas` actualizado hoy, §R45; análisis `canales/analisis/cronicas_cod/2026-12-25.md`)
+## FÓRMULA VIGENTE — nota del 2026-12-29 (`ideas` del 25-dic, < 7 días; §R45)
+- **Lo nuestro** (`cronicas_cod_2026-12-29.json`): **1 310 subs** (+200 en 4 d) · SIN RESOLVER **32 162** (ya pasa a MANDELA Zombies, 24 939) · MITOS 8 536 ·
+  ELIMINADAS 8 388 · EASTER EGGS 6 448 a ≈4,8 d (ret. 10 % 0,668, final **0,326**: la mejor curva de 14-16 min) · CAMBIOS 5 696 ·
+  PERTURBADORES 4 545 a ≈1,8 d (sin curva; lectura formal el 3-ene). El cierre corto se confirma por 2.ª vez (CAMBIOS 0,297, EASTER EGGS 0,326).
+- **Lo de fuera (yt-dlp, 29-dic, vistas totales):** «fuera del mapa» despega en 5 canales: ThatWasAwesome (Outside Kino 661 mil, Outside TranZit 658 mil,
+  «15 Dev Tricks» BO2 321 mil, «15 Oddities» BO2 209 mil / WaW 127 mil, BO1 99 mil…) · Ripped Robby «SECRET ROOMS NEVER SEEN» 322/273/219 mil ·
+  Boundary Break Black Ops 436 mil · Slippy Slides WaW 522 mil · andreshouse (ES) «salir mapa Kino» 1,28 M. **En español no hay lista de toda la saga.**
+- **Tema elegido (Claude, §R79): «Los 20 lugares PROHIBIDOS de los Zombies de CoD»** (`cod_prohibidos`, jue 31-dic 19:04Z). Variable única contra
+  SIN RESOLVER: el objeto (un misterio → un LUGAR que se ve). Igual: toda la saga, 20 puestos, ≈15 min, Damián, cierre corto.
+- Descartado: «20 secretos de TranZit/Kino» (un solo mapa: BO3 ×0,71). Queda en cartera.
+- **Miniaturas (A/B de EASTER EGGS, cerrada 29-dic):** ganó el personaje grande sobre el mapa (Panzer «NI LO INTENTES») 38,1 %; mono 32,9 %; la normal «24 DÍAS» quedó última con 29 %. Es 1 de las 3 pruebas que piden para hacerlo regla; siguen PERTURBADORES y `cod_prohibidos`.
+- **H-29dic (lectura 7-ene, 7 d):** ✓ si ≥ 9 mil a 7 d y ret. 10 % ≥ 0,64 → «lo que hay fuera del mapa» rota con «sin resolver»; ✗ si < 5 mil.
+- Comentarios (42 nuevos): corrigen con dato (@deathgun1557, @emmanuelpazsilva3875: Dempsey en Verrückt), traen pistas de LUGARES (@JoseSandi-b4m: botellas en
+  los elevadores de Die Rise; @123cirius: sección extra en Kino de celular) y olas de «soy el suscriptor N».
+
+## FÓRMULA — nota del 2026-12-25 (`ideas` actualizado hoy, §R45; análisis `canales/analisis/cronicas_cod/2026-12-25.md`)
 - **Lo nuestro** (`cronicas_cod_2026-12-25.json`, 1 110 subs): MANDELA Zombies 24 558 (×4,03) · SIN RESOLVER **23 278 a 7 d (×3,82)** · ELIMINADAS
   7 890 · MITOS 7 699 · CAMBIOS 4 969 a 4 d · EASTER EGGS 3 755 a ≈1 d (H-22dic se lee el 31-dic: aún no cuenta como ganada).
 - **Descartado: Mandela Zombies 2 con recuerdos de la gente.** Mandela 1→2 = 0,59× a 7 d (hoy, totales: 13 715 → 6 094 → 2 643), y «recuerdas mal»

@@ -98,6 +98,13 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
   censurado(titulo, campos, foto, sello) INFORME a máquina con barras negras que se ARRANCAN una por marca
   ciclo(pasos, titulo, remate)        RUEDA que enciende un paso por marca y en la marca n da la vuelta y vuelve a empezar
   pulso(titulo, estado_vivo, estado_fin, sub) MONITOR CARDIACO; marca 1 = línea plana roja
+  --- 29-dic-2026, cod_prohibidos (R48):
+  limite(titulo, cuenta, orden, sub)  FUERA DEL ÁREA DE COMBATE (1920x1080 sobre el clip): borde rojo con estática, banda con cuenta
+                                      atrás; marca 1 = cero → `titulo`
+  atraviesa(delante, detras, etiqueta, sub) ATRAVESAR LA PARED (1920x1080): lo que ves jugando se vuelve malla (marca 0) y la cámara
+                                      la cruza (marca 1) hasta lo que hay detrás; las dos imágenes REALES del mismo sitio
+  corte(capas, titulo, foco, sello)   CORTE DEL SUELO: una sonda baja una capa por marca hasta la prohibida (en rojo) y cae el sello
+  acceso(lugar, motivo, intentos, concedido) LECTOR DE TARJETA: ACCESO DENEGADO por marca; con `concedido`, la última en verde
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math
@@ -5422,6 +5429,232 @@ def pulso(titulo, estado_vivo="ESTABLE", estado_fin="SIN SEÑAL", sub=None, w=12
             _txt(d, (M + 44, M + h - 48), estado_fin if fin else estado_vivo, fE, ROJO if fin else VERDE, "lm", 255 * a)
         if sub and fin:
             _txt(d, (M + w - 44, M + h - 48), sub, fS, HUESO, "rm", 255 * _eo((dt - mk[1] - .3) / .3))
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+# ====================================================================== 29-dic-2026, cod_prohibidos (R48): el sitio donde no te dejan entrar
+def _clip_o_foto(ruta, ini=0.0, foco=(.5, .5), luz=1.0):
+    """Devuelve cuadro(t) → RGB 1920×1080 de una imagen o un video (para las piezas a pantalla completa)."""
+    import mg_expediente as X
+    m = X._Material(ruta, ini, luz, foco)
+    return m.cuadro
+
+
+def limite(titulo="ZONA PROHIBIDA", cuenta=10, orden="REGRESA AL ÁREA DE COMBATE", sub=None):
+    """FUERA DEL ÁREA DE COMBATE (1920×1080, x=.5 y=.5; el clip se ve debajo): borde rojo con estática que late, banda negra con la orden
+    y la cuenta atrás. marca 0 = salta la alarma; marca 1 = la cuenta llega a cero, se congela y la banda pasa a `titulo` (+ `sub`)."""
+    W, H = 1920, 1080
+    fO, fN = ajustar(orden, "b", 84, 1200, peso="Bold Condensed"), fuente("b", 190, "Bold Condensed")
+    fT, fS = ajustar(titulo, "b", 128, 1500, peso="Bold Condensed"), fuente("b", 56, "SemiBold Condensed")
+    yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32)
+    bx = np.minimum(xx, W / 4 - xx) / (W / 4)
+    by = np.minimum(yy, H / 4 - yy) / (H / 4)
+    borde = np.clip(1 - np.minimum(bx * 1.6, by) / .17, 0, 1) ** 1.6
+    rng = np.random.default_rng(141)
+    ruido = [rng.random((H // 8, W // 8)).astype(np.float32) for _ in range(6)]
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.1, paso=2.2)
+        t = dt - mk[0]
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        if t < 0:
+            return _bgra(im, 0)
+        a = _eo(t / .2)
+        fin = _eo((dt - mk[1]) / .25) if dt > mk[1] else 0.0
+        late = .72 + .28 * math.cos(t * 7.5) if not fin else 1.0
+        r = np.repeat(np.repeat(ruido[int(dt * 15) % 6], 2, 0), 2, 1)[:H // 4, :W // 4]
+        m = np.clip(borde * (.62 + .55 * r) * late, 0, 1)
+        capa = np.zeros((H // 4, W // 4, 4), np.uint8)
+        capa[..., 0], capa[..., 1], capa[..., 2] = 200, (26 * r).astype(np.uint8), (20 * r).astype(np.uint8)
+        capa[..., 3] = (m * 235 * a).astype(np.uint8)
+        im = Image.fromarray(capa, "RGBA").resize((W, H), Image.BILINEAR)
+        d = ImageDraw.Draw(im)
+        alto = int(118 + 40 * fin)
+        yc = 300
+        d.rectangle((0, yc - alto * a, W, yc + alto * a), fill=OSCURO + (int(236 * a),))
+        for k in range(-1, 26):                                          # franjas de peligro que corren arriba y abajo
+            x = k * 84 + (dt * 60) % 84
+            for y0 in (yc - alto, yc + alto - 20):
+                d.polygon([(x, y0 + 20), (x + 42, y0 + 20), (x + 62, y0), (x + 20, y0)], fill=(ROJO if fin else AMBAR) + (int(255 * a),))
+        if not fin:
+            n = max(0, cuenta - int(max(0.0, t) / max(.3, mk[1] - mk[0]) * (cuenta + .001)))
+            u = (max(0.0, t) / max(.3, mk[1] - mk[0]) * cuenta) % 1
+            _txt(d, (130, yc), orden, fO, BLANCO, "lm", 255 * a)
+            _txt(d, (W - 230, yc - 4), str(n), fN, ROJO if n <= 3 else AMBAR, "mm", 255 * a * (1 - .35 * u))
+        else:
+            dx = 14 * math.sin(dt * 90) * max(0, 1 - (dt - mk[1]) / .25)
+            _txt(d, (W / 2 + dx, yc - (38 if sub else 0)), titulo, fT, ROJO, "mm", 255 * fin)
+            if sub:
+                _txt(d, (W / 2, yc + 72), sub, fS, BLANCO, "mm", 255 * fin)
+        return _bgra(im, min(1, (dur - dt) / .3))
+    return fn
+
+
+def atraviesa(delante, detras, etiqueta, sub=None, ini=(0.0, 0.0), foco=(.5, .5), luz=(1.0, 1.0), aviso="COLISIÓN: DESACTIVADA"):
+    """ATRAVESAR LA PARED (1920×1080, x=.5 y=.5): `delante` = lo que ves jugando (captura o clip); marca 0 = una línea de escaneo lo
+    convierte en MALLA verde (bordes reales de esa imagen); marca 1 = la cámara cruza la malla y aparece `detras` (lo que hay del
+    otro lado) con corchete, `etiqueta` y `sub`. Las dos imágenes tienen que ser REALES del mismo sitio."""
+    import cv2
+    W, H = 1920, 1080
+    A, B = _clip_o_foto(delante, ini[0], foco, luz[0]), _clip_o_foto(detras, ini[1], foco, luz[1])
+    fE, fS, fM = ajustar(etiqueta, "b", 84, 1500, peso="Bold Condensed"), fuente("b", 50, "SemiBold Condensed"), fuente("mb", 40)
+    yy = np.arange(H, dtype=np.float32)[:, None]
+
+    def malla(rgb):
+        g = cv2.cvtColor(cv2.resize(rgb, (W // 2, H // 2), interpolation=cv2.INTER_AREA), cv2.COLOR_RGB2GRAY)
+        g = cv2.createCLAHE(3.0, (8, 8)).apply(g)
+        e = cv2.dilate(cv2.Canny(cv2.GaussianBlur(g, (3, 3), 0), 45, 120), np.ones((2, 2), np.uint8))
+        e = cv2.resize(e, (W, H), interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255
+        out = np.zeros((H, W, 3), np.float32)
+        out[...] = (5, 14, 11)
+        out[::54, :] += (4, 22, 14)
+        out[:, ::54] += (4, 22, 14)
+        return out + e[..., None] * np.float32([120, 255, 150])
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, 2, t0=.6, paso=1.6)
+        cruza = _eo((dt - mk[1]) / .8) if dt > mk[1] else 0.0
+        esc = max(0.0, min(1.0, (dt - mk[0]) / max(.35, min(.9, mk[1] - mk[0]))))
+        if cruza < 1:
+            z = 1 + .03 * dt + 1.1 * cruza ** 2
+            a = np.asarray(A(dt, z, foco), np.uint8)
+            base = a.astype(np.float32)
+            if esc > 0:
+                ml = malla(a)
+                y = esc * (H + 60) - 30
+                k = np.clip((y - yy) / 26, 0, 1)[..., None]
+                base = base * (1 - k) + ml * k
+                base += np.exp(-((yy - y) / 9) ** 2)[..., None] * np.float32([150, 255, 180]) * (1 if esc < 1 else 0)
+        if cruza > 0:
+            b = np.asarray(B(max(0.0, dt - mk[1]), 1.14 - .14 * cruza + .012 * max(0.0, dt - mk[1]), foco), np.float32)
+            base = b if cruza >= 1 else base * (1 - cruza) + b * cruza
+        im = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8)).convert("RGBA")
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        if esc > .15 and dt < mk[1] + .5:
+            al = 255 * min(1, (mk[1] + .5 - dt) / .3)
+            w = _ancho(aviso, fM) + 60
+            d.rectangle((60, 60, 60 + w, 136), fill=OSCURO + (int(.94 * al),))
+            _txt(d, (90, 98), aviso, fM, VERDE, "lm", al * (1 if (dt * 3) % 1 < .75 else .5))
+        t = dt - mk[1] - .65
+        if t > 0:
+            u = _eo(t / .3)
+            _escuadras(d, 90, 70, W - 90, H - 250, 255 * u, L=110, color=VERDE, ancho=8)
+            tw, th = max(_ancho(etiqueta, fE), _ancho(sub or "", fS)) + 100, 184 if sub else 122
+            x0, y0 = 90, H - 250 - th - 10
+            d.rectangle((x0, y0, x0 + tw * u, y0 + th), fill=OSCURO + (int(242 * u),))
+            d.rectangle((x0, y0, x0 + 14, y0 + th), fill=VERDE + (int(255 * u),))
+            if u > .6:
+                _txt(d, (x0 + 52, y0 + 62), etiqueta, fE, BLANCO, "lm", 255 * u)
+                if sub:
+                    _txt(d, (x0 + 52, y0 + 140), sub, fS, AMBAR, "lm", 255 * u)
+        im.alpha_composite(capa)
+        return _bgra(im, min(_eo(dt / .15), (dur - dt) / .25))
+    return fn
+
+
+def corte(capas, titulo="CORTE DEL MAPA", foco=-1, sello="NO DEBERÍAS ESTAR AQUÍ", w=1180, h=760):
+    """CORTE DEL SUELO: columna de capas de arriba abajo (`capas` = [(nombre, nota)]); una sonda baja una capa por marca; al llegar a
+    `foco` esa capa se enciende en rojo; la marca n estampa `sello`. Es un esquema: no pone metros ni escalas inventadas."""
+    n = len(capas)
+    foco = foco % n
+    fT = ajustar(titulo, "b", 58, w - 100, peso="Bold Condensed")
+    fC, fN = fuente("b", 56, "Bold Condensed"), fuente("b", 40, "SemiBold Condensed")
+    base, M = _cristal(w, h, alfa=.95)
+    y0, alto = M + 110, (h - 150) / n
+    tonos = [(74, 84, 70), (58, 60, 62), (40, 36, 34), (28, 26, 30), (20, 18, 22)]
+    rng = np.random.default_rng(7)
+    motas = [(rng.random(), rng.random(), rng.integers(2, 6)) for _ in range(26 * n)]
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, n + 1, t0=.4, paso=.9)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        _escuadras(d, M, M, M + w, M + h, 230 * a)
+        _txt(d, (M + 44, M + 56), titulo, fT, AMBAR, "lm", 255 * a)
+        llega = [_eo((dt - m) / .35) if dt > m else 0.0 for m in mk]
+        prof = sum(llega[:n]) - .5
+        for i, (nom, nota) in enumerate(capas):
+            y, v = y0 + i * alto, llega[i]
+            col = tonos[min(i, len(tonos) - 1)]
+            if i == foco and v:
+                col = tuple(int(c + (r - c) * .55 * v) for c, r in zip(col, (150, 26, 22)))
+            d.rectangle((M + 190, y + 4, M + w - 40, y + alto - 4), fill=col + (int(255 * a * (.45 + .55 * v)),))
+            for mx, my, r in motas[i * 26:(i + 1) * 26]:
+                px, py = M + 200 + mx * (w - 260), y + 12 + my * (alto - 26)
+                d.ellipse((px, py, px + r, py + r), fill=(255, 255, 255, 26))
+            if v:
+                yc = y + alto / 2
+                if i == foco:
+                    b = .6 + .4 * math.sin(dt * 7)
+                    d.rectangle((M + 190, y + 4, M + w - 40, y + alto - 4), outline=ROJO + (int(255 * v * b),), width=8)
+                _txt(d, (M + 230, yc - (26 if nota else 0)), nom, fC, BLANCO, "lm", 255 * v)
+                if nota:
+                    _txt(d, (M + 230, yc + 32), nota, fN, AMBAR if i == foco else HUESO, "lm", 255 * v)
+        x = M + 110                                                       # la sonda
+        yf = y0 + max(0.0, prof + .5) * alto - alto / 2
+        yf = max(y0 - 6, yf)
+        d.line([(x, y0 - 6), (x, yf)], fill=VERDE + (int(255 * a),), width=8)
+        for k in range(3):
+            q = ((dt * 1.6 + k / 3) % 1)
+            d.ellipse((x - 18 - 34 * q, yf - 18 - 34 * q, x + 18 + 34 * q, yf + 18 + 34 * q), outline=VERDE + (int(200 * (1 - q) * a),), width=4)
+        d.ellipse((x - 18, yf - 18, x + 18, yf + 18), fill=VERDE + (int(255 * a),))
+        if llega[n] and sello:
+            _estampa(capa, sello, M + w * .74, y0 + alto * (foco + .5), llega[n], tam=58, giro=-7)
+        im.alpha_composite(capa)
+        return _salida(im, dt, dur)
+    return fn
+
+
+def acceso(lugar, motivo="", intentos=2, concedido=None, w=1160, h=460):
+    """LECTOR DE TARJETA: la tarjeta «EXPEDIENTE 141» pasa por la ranura; marca 0 = ACCESO DENEGADO (rojo, sacude) y repite hasta
+    `intentos`; con `concedido`, la marca `intentos` lo pone en verde con ese texto."""
+    fL = ajustar(lugar, "b", 66, w - 470, peso="Bold Condensed")
+    fE = fuente("b", 74, "Bold Condensed")
+    fS = ajustar(motivo or " ", "b", 44, w - 470, peso="SemiBold Condensed")
+    fC, fM = fuente("b", 34, "Bold Condensed"), fuente("mb", 40)
+    base, M = _cristal(w, h, alfa=.95)
+
+    def fn(dt, dur, marcas):
+        mk = _llena(marcas, intentos + (1 if concedido else 0), t0=.7, paso=1.1)
+        im = base.copy()
+        capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        d = ImageDraw.Draw(capa)
+        a = _eo(dt / .3)
+        idx = sum(1 for m in mk if dt >= m) - 1
+        ok = bool(concedido) and idx >= intentos
+        col = VERDE if ok else ROJO if idx >= 0 else AMBAR
+        t = dt - mk[idx] if idx >= 0 else 9
+        sac = 12 * math.sin(t * 60) * max(0, 1 - t / .3) if idx >= 0 and not ok else 0
+        _escuadras(d, M, M, M + w, M + h, 235 * a, color=col)
+        lx, ly = M + 60, M + 60                                           # el lector
+        d.rounded_rectangle((lx, ly, lx + 270, ly + h - 120), 18, fill=(30, 34, 36, int(255 * a)), outline=(96, 104, 108, int(255 * a)), width=4)
+        d.rectangle((lx + 122, ly + 18, lx + 148, ly + h - 138), fill=(0, 0, 0, int(255 * a)))
+        for r, al in ((30, 70), (18, 255)):
+            d.ellipse((lx + 216 - r, ly + 46 - r, lx + 216 + r, ly + 46 + r), fill=col + (int(al * a),))
+        sig = next((m for m in mk if dt < m), None)                       # la tarjeta baja por la ranura y llega en la marca
+        if sig is not None and sig - dt < .7:
+            u = 1 - (sig - dt) / .7
+            cy = ly - 30 + u * (h - 230)
+            d.rounded_rectangle((lx + 26, cy, lx + 136, cy + 170), 10, fill=(222, 216, 198, 255), outline=(60, 60, 58, 255), width=3)
+            d.rectangle((lx + 26, cy + 20, lx + 136, cy + 52), fill=ROJO + (255,))
+            _txt(d, (lx + 81, cy + 36), "141", fC, BLANCO, "mm", 255)
+            for k in range(3):
+                d.line([(lx + 40, cy + 84 + k * 24), (lx + 122, cy + 84 + k * 24)], fill=(90, 90, 86, 255), width=5)
+        x = M + 390 + sac
+        _txt(d, (x, M + 96), lugar, fL, BLANCO, "lm", 255 * a)
+        txt = concedido if ok else "ACCESO DENEGADO" if idx >= 0 else "LEYENDO…"
+        f2 = ajustar(txt, "b", 92, w - 470, peso="Bold Condensed")
+        d.rectangle((x - 14, M + 170, M + w - 40 + sac, M + 290), fill=col + (int((50 if idx < 0 else 225) * a),))
+        _txt(d, (x + 14, M + 230), txt, f2, BLANCO if not ok else OSCURO, "lm", 255 * a)
+        if motivo and idx >= 0:
+            _txt(d, (x, M + 346), motivo, fS, HUESO, "lm", 255 * _eo((dt - mk[0] - .2) / .3))
+        if idx >= 0 and not ok:
+            _txt(d, (x, M + h - 46), f"INTENTO {idx + 1}", fM, AMBAR, "lm", 255 * a)
         im.alpha_composite(capa)
         return _salida(im, dt, dur)
     return fn

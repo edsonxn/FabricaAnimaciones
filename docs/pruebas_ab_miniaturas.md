@@ -32,6 +32,7 @@ vemos que miniaturas que tipo funcionan mas».
 | Warcraft | wow_oro_1_30 | LI6kwQJiw-I | N «10 DE ORO EN NIVEL 1» · A ruta y cofre «15 FARMEOS» · A tauren «¡NIVEL 1!» | 29-dic 09:00, rearmada el 28 | |
 | Tamriel | tes_nivel_mal | lTF6lE1sUmU | A dragón «NIVEL 100» · A «100 HORAS PARA NADA» · A gigante «¿TE DEJAS PEGAR?» (sin normal) | 25-dic | |
 | Tamriel | tes_seguidores_nunca | 7gXW8RomKhc | N «NO LOS LLEVES» · A Serana «¿TU FAVORITA?» · A perro «500 MONEDAS» | 28-dic 12:05, armada el 26 | |
+| Tamriel | tes_enemigos_mal | QHBtibHHAWU | N dragón «ASÍ NO» · A falmer en losa sobre el mapa «ES CIEGO, PRENDE LA LUZ» · A centurión en losa sobre el mapa «PÉGATE, NO CORRAS» | 31-dic 12:06, armada el 29 | |
 | Radio Yermo | fo_armas_nunca | RCooHwuxccc | N «15 ARMAS» · A Liberty Prime «VALE 9 MILLONES» · A granada «GRANADA BENDITA» | 24-dic | |
 | Radio Yermo | fo_secretos_15 | 40kHGUEowg0 | N «ERES EL TREN» · A Forastero Misterioso «TIENE UN HIJO» · A cohete, presa Hoover y Elijah «ESTE FINAL EXISTE» | 26-dic 15:40, 3 h 30 después de salir (en curso) | |
 | Expediente 141 | cod_easter_eggs | jsT6GQMPlB0 | N «24 DÍAS» · A mono «NADIE TE LO DIJO» · A Panzer «NI LO INTENTES» | 24-dic | **GANÓ A Panzer «NI LO INTENTES» 38,1 %** · A mono 32,9 % · N «24 DÍAS» 29 % (tiempo de visualización; corrió del 24-dic 13:02 al 29-dic 05:13; leído 29-dic) |

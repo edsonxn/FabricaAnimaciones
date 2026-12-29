@@ -36,10 +36,11 @@ Nueve en `nucleo/mg_tes.py` § tes_enemigos_mal, probadas en `_prueba_mg.py` (`p
 ## Cierre
 - miniatura: ingredientes sueltos en Flow; principal = Atlas a la vista
 - [x] clips revisados · [x] fx hoja · [x] promesas.md · [x] chequeo · [x] MASTER + verificar
-- [x] miniaturas ES/EN/PT/AR/ID · [x] subido y programado · [ ] monetización + mid-roll · [ ] pantalla final · [x] miniaturas por idioma · [ ] prueba A/B
-- [ ] canales/cronicas_tamriel.json, BITACORA, lecciones
+- [x] miniaturas ES/EN/PT/AR/ID · [x] subido y programado · [x] monetización + mid-roll · [x] pantalla final · [x] miniaturas por idioma · [x] prueba A/B
+- [x] canales/cronicas_tamriel.json, BITACORA, lecciones
 
 ## Lecciones
+- Pantalla final en segundos: plantilla «Importar del último vídeo» trae los 4 elementos en su sitio; solo cambiar el canal hermano y su mensaje. A/B: los file-input 3.º y 4.º de `find` son las miniaturas 2 y 3; luego «Ver experimento» → Guardar.
 - El canal ya se traduce también a INDONESIO: hacer su texto y su miniatura junto con las demás (el candado lo pide al final y cuesta otra vuelta a Flow).
 - Editar la miniatura EN en Flow pidiendo «change ONLY the text» conserva la escena: 40 s por idioma y 0 puntos. Revisar que el formato siga en 16:9 (vuelve a 9:16 al reabrir el proyecto).
 - Miniatura por idioma en Studio SIN abrir ventanas: pulsar el NOMBRE del idioma → `find type="file"` → el ÚLTIMO de la lista es el de la imagen → `file_upload` → Actualizar. No hace falta pulsar «Añadir».
@@ -63,4 +64,4 @@ Nueve en `nucleo/mg_tes.py` § tes_enemigos_mal, probadas en `_prueba_mg.py` (`p
 - ✔ **13:22 MASTER** (`salida/tes_enemigos_mal_MASTER.mp4`, 13:53 con pantalla final; CER .28 %, −14,3 LUFS). Sigue: verlo completo en hojas (`previews/_mas`), promesas, youtube.json, subir.
 - ◐ 13:45 MASTER visto completo; 3 arreglos en camino (`_cierre.sh 190.5-196 245.5-258 362-375`): Feran Sadri real en el clip 33, bastón con fondo claro, tarjeta de Gotik con la frase que se lee.
 - ✔ 13:44 MASTER con los 3 arreglos, comprobado. YouTube ya pide también **indonesio (id)**: textos ✔ en `_youtube.py`; falta `salida/miniatura_id.jpg` (Flow, proyecto 2f23660a, editar la EN: «JANGAN BEGINI» / «BERTAHUN-TAHUN SALAH»).
-- ✔ 14:05 SUBIDO y PROGRAMADO jue 31-dic 12:06 CDMX: https://youtu.be/QHBtibHHAWU (títulos/descr. en-US, pt-BR, ar, id, .srt y miniatura ES puestos por la API). Studio: ✔ anuncios activados y cuestionario («Adecuado»), ✔ miniaturas id/en-US/pt-BR/ar (recargado). ◐ falta, cuando procese la SD: mid-roll, pantalla final (13:34 en adelante) y A/B.
+- ✔ 14:05 SUBIDO y PROGRAMADO jue 31-dic 12:06 CDMX: https://youtu.be/QHBtibHHAWU (títulos/descr. en-US, pt-BR, ar, id, .srt y miniatura ES puestos por la API). Studio: ✔ anuncios activados y cuestionario («Adecuado»), ✔ miniaturas id/en-US/pt-BR/ar (recargado). ✔ 14:20 mid-roll, pantalla final (desde 13:35; mejor opción, último, suscribirse, Radio Yermo) y A/B de 3 miniaturas, todo comprobado al recargar. **TERMINADO.** Al salir público (31-dic): comentario fijado y ver que la A/B diga «En curso…». Con la A/B armada, NO correr `yt aplicar` ni cambiar la miniatura.

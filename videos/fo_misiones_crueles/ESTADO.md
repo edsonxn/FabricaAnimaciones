@@ -2,7 +2,7 @@
 <!-- Máx. 60 líneas. -->
 - canal: radio_yermo · estreno sáb 2-ene-2027 12:05 CDMX (18:05Z)
 - estilo: secuencia_yt (receta de Tamriel, Profeta con filtro de radio) + Kit Atlas Pip-Boy 20-30 % → docs/estilo_secuencia_yt.md, canales/formula/radio_yermo.md
-- etapa: guion listo; grabando voz
+- etapa: voz grabada; selección en turno; clips y Atlas en diseño
 - siguiente: voz → seleccionar + tiempo + idioma_voz (por turno) → clips → Atlas p15-p9
 
 ## Sesiones
@@ -20,7 +20,8 @@
 - Plan inicial: 14-17 min · sin campaña · gancho = un caso concreto ya, sin explicar el formato · suscripción sin estadística, dentro de un comentario · cierre < 30 s · cada toma Atlas = un suceso.
 
 ## En curso
-- 29-dic 17:15: ✅ `misiones.md` (15 fichas + 7 reservas) · ✅ `guion.py` (2 604 palabras, ~19 min; intro + p15-p9 = New Vegas para el Atlas) · ✅ 7 comentarios, ninguno repetido · ◐ `voz` corriendo (`_voz.log`, cuenta 4).
+- 29-dic 17:15: ✅ `misiones.md` (15 fichas + 7 reservas) · ✅ `guion.py` (2 604 palabras, ~19 min; intro + p15-p9 = New Vegas para el Atlas) · ✅ 7 comentarios, ninguno repetido · ✅ VOZ 110 frases en `voz/cands/` (3 112 créditos; quedan ~3 081 en la cuenta 4).
+- 29-dic 17:40: ◐ `_sel.sh` en turno (seleccionar → tiempo → beats → idioma_voz; log `_sel.log`) · ◐ subagente clips (`_plan_clips.py`, `_clips_notas.md`) · ◐ subagente Gavilán (`atlas/ESTADO_ATLAS.md`; termina con la toma del gancho en cuadros) · director: animaciones nuevas `nucleo/mg_fo_misiones.py` y `efectos.py`.
 
 ## Hecho
 - Carpeta creada.

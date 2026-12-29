@@ -11,7 +11,8 @@ Pedido (29-dic, textual): «mejor hagamos uno de las calles tapadas el problema 
 - [x] 2.ª y 3.ª tandas (`previews/f3d2`, `f3d3`) miradas: vallas del laberinto más grandes, «AHÍ NO» adelantado a «por donde»
 - [x] Sonidos (`sfx_eleven.resolver`; `fab.py sfx` no sirve aquí: pide `bpm`) y `codigo/musica.py`
 - [ ] `render.py --revisa` = 0
-- [ ] ◐ FORMADO: `codigo/final.py` (revisa → render → mezcla → detectores → Whisper) en turno con `--yo jch_calles_tapadas_render` (sin paso: detrás de Tamriel y Expediente)
+- [x] MASTER 13:39 (58.5 s, 0 fallos en la revisión, detectores limpios); 1.ª mezcla tapaba «Juchipila» y «manejas» con la valla → sonidos bajados y vuelto a oír: 7/7 frases enteras. Copia: `_subir_fb/jch_calles_tapadas_fb.mp4`
+- [ ] ⏸ ENSEÑADO a Edson 29-dic ~13:45: ESPERA SU SÍ para publicar en su perfil personal
 - [x] `salida/post_facebook.md` (borrador). Publicar SOLO con otro sí de Edson
 - Voz → tiempos → `codigo/reel.js`
 - `codigo/rutas.py`: ruta más corta por calles reales con tramos cerrados = la vuelta de más en metros. Los datos solo traen sentido en 37 vías: el desvío se dice «por lo menos» o se comprueba con él.

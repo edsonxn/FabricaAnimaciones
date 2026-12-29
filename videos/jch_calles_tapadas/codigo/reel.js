@@ -80,7 +80,7 @@ export async function montar({ F, P, CA, PR, esc, cam, ui, base, voz, mo }) {
     corte(c6, V3(CX - 260, 940, -CY + 1190), V3(CX, -30, -CY + 40), 40, { r: 480, z: .02 }), { t: tCm - .3, d: 1.6, p: V3(CX + 40, 1200, -CY + 940), m: V3(CX, -30, -CY + 40), f: 40, r: 480 },
   ];
   // ---------------------------------------------------------------- sonido
-  S('freno', .55, -23); S('valla', .78, -16); S('valla', 1.23, -17); S('madera', tJu + .3, -17); S('valla', c1 + .35, -17); S('ding', w('todas_0', 'bueno') + .15, -25); for (let i = 0; i < 6; i++) S('valla', tCu + .05 + i * .22, -22);
+  S('freno', .55, -23); S('valla', .58, -16); S('valla', 1.23, -17); S('madera', tJu + .3, -17); S('valla', c1 + .35, -17); S('ding', w('todas_0', 'bueno') + .15, -25); for (let i = 0; i < 6; i++) S('valla', tCu + .05 + i * .22, -22);
   S('plumon', tCo - .05, -23); S('plumon', tSM - .05, -23); S('sello', w('mapa_0', 'cerradas'), -21); S('plumon', tBo - .05, -23); S('plumon', tQu - .05, -23); S('freno', tTa + .45, -21); S('freno', tDe + .15, -20); S('valla', tDe + .25, -17);
   S('claxon', c3 + .1, -25); S('claxon', c3 + 2.2, -30); S('pop1', tMe - .1, -20); S('grillo', tPs + .75, -21); S('hoja', c4 + .1, -20); S('plumon', w('plan_0', 'reglamento') - .05, -23); S('troca', c4b + .15, -23); S('ding', tAc + .45, -22); S('valla', tLu + .3, -19); S('valla', tVu + .05, -16); S('sello', tVu + .45, -18);
   for (let i = 0; i < 6; i++) S(i % 2 ? 'pop2' : 'pop1', c6 + .5 + i * .3, -24); S('madera', tCm - .2, -24); S('final', T1('cierre_0') + .1, -22);
@@ -102,13 +102,13 @@ export async function montar({ F, P, CA, PR, esc, cam, ui, base, voz, mo }) {
     // vallas
     const lj = cl((d - 170) / 1200); VA.pon(i => { if (!jue) return null; const q = sA[i], ta = e ? -9 : tJu - .1 + .9 * azar(i + 4), k = rebote(pr(t, ta, .35)); return k > .01 ? { ...q, e: [mez(1.15, 4.4, lj), mez(5.2, 20, lj) * k, mez(9, 34, lj)] } : null; });
     const taT = q => { if (e === 1) return tCu + 1.5 * azar(q.i * 3.1 + q.k * 7); if (e === 2) return [tCo + .1, tSM + .1, tBo + .1, tQu + .1, tQu + .55][q.k] + .55 * q.i / q.n; return e === 4 ? -9 : 1e9; };
-    VT.pon(i => { if (e === 0) { if (i > 1) return null; const q = vV.at([115, 78][i]), z = cae(t, [.5, .95][i], 45), l = 1 - pr(t, tJu + .2, .4); return t < [.5, .95][i] || l <= 0 ? null : { ...q, y: q.y + z.y, e: [1.2, 4.6 * z.s * l, 7] }; } const q = sT[i], ta = taT(q); if (t < ta) return null; const z = cae(t, ta); return { x: q.x, z: q.z, y: q.y + z.y, ry: q.ry, e: [PA[0], PA[1] * z.s, PA[2]] }; });
+    VT.pon(i => { if (e === 0) { if (i > 1) return null; const q = vV.at([115, 78][i]), z = cae(t, [.3, .95][i], 45), l = 1 - pr(t, tJu + .2, .4); return t < [.3, .95][i] || l <= 0 ? null : { ...q, y: q.y + z.y, e: [1.2, 4.6 * z.s * l, 7] }; } const q = sT[i], ta = taT(q); if (t < ta) return null; const z = cae(t, ta); return { x: q.x, z: q.z, y: q.y + z.y, ry: q.ry, e: [PA[0], PA[1] * z.s, PA[2]] }; });
     cR.forEach((m, i) => m.pon(e === 1 ? eo(pr(t, tCu + .3 + .5 * i, .8)) : e === 2 ? eo(pr(t, [tCo, tSM][i] - .1, .7)) : e === 4 ? 1 : 0)); cN.forEach((m, i) => m.pon(e === 1 ? eo(pr(t, tCu + .5 + .3 * i, .6)) : e === 2 ? eo(pr(t, [tBo, tQu, tQu + .45][i] - .1, .55)) : e === 4 ? 1 : 0));
     // idea: acaba una (verde, se levantan las vallas), abre la otra; la del desvío rebota
     { const on = e === 5, f1 = pr(t, tAc + .2, .7), f2 = eo(pr(t, tLu + .1, .5)); cM[0].pon(on ? 1 : 0); cM[1].pon(on ? f2 : 0); if (on) { const ro = pr(t, tDo - .2, .4); cM[0].tono(f1 > .5 && ro < .5 ? '#19c05b' : '#e0182a'); cM[0].pon(1);
       VM.pon(i => { const q = sM[i]; if (q.k === 0) { const a = pr(t, tAc + .1 + .05 * q.i, .4), b = cae(t, tDo - .2 + .04 * q.i); if (a >= 1 && t < tDo - .2 + .04 * q.i) return null; return a < 1 ? { ...q, y: q.y + 60 * a * a, e: [PA[0], PA[1], PA[2]] } : { ...q, y: q.y + b.y, e: [PA[0], PA[1] * b.s, PA[2]] }; } if (q.k === 1) { const ta = tLu + .15 + .06 * q.i; if (t < ta) return null; const b = cae(t, ta); return { ...q, y: q.y + b.y, e: [PA[0], PA[1] * b.s, PA[2]] }; } const ta = tVu - .2 + .06 * q.i, fu = pr(t, tVu + .75, .45); if (t < ta || fu >= 1) return null; const b = cae(t, ta); return { ...q, x: q.x + 90 * fu, y: q.y + b.y + 70 * Math.sin(fu * 2.4), ry: q.ry + 7 * fu, e: [PA[0], PA[1] * b.s, PA[2]] }; });
       } else VM.pon(() => null); ptsK(on ? eio(pr(t, tDo + .15, .8)) : 0, t); }
-    cV.visible = e === 0 && t > .5 && t < tJu + .3; cV.position.y = qV.y + 3.1 + cae(t, .5, 45).y;
+    cV.visible = e === 0 && t > .3 && t < tJu + .3; cV.position.y = qV.y + 3.1 + cae(t, .3, 45).y;
     // carritos
     yo.visible = true; otros.forEach(q => { q.visible = false; });
     if (e === 0) yo.va(vV, 40 + 66 * eo(pr(t, 0, .8)) - 15 * eio(pr(t, .95, .45)) + 90 * eio(pr(t, tJu + .6, 1.3)), mez(3.4, 26, lj), t, 1.2 * (1 - lj), mez(.5, 10, lj)); else if (jue) yo.va(vV, vV.largo * (.5 + .5 * Math.sin((t - c6) * .62 - .6)), 24, t, 0, 9);

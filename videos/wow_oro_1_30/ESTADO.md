@@ -59,7 +59,7 @@ letrero de madera del puesto con moneda, nivel y facción · circuito de dos par
 - [x] Prueba A/B ARMADA (25-dic, por el hilo director): guardada en `UZR5sj-hz_E` y vista al recargar con las tres: vigente «10 DE ORO EN NIVEL 1» + `3_ruta_cofre.jpg` «15 FARMEOS DEL 1 AL 30» + `1_nivel1.jpg` «¡NIVEL 1! 10 DE ORO». Studio marca «No cumple los requisitos: el contenido no es público», normal hasta el estreno.
 - [x] Prueba A/B rearmada el 28-dic en el ID nuevo `LI6kwQJiw-I`: guardada y vista al recargar con las mismas tres miniaturas. «No cumple los requisitos» es normal hasta el estreno. Las de `Po-yvqFWw6A` y `UZR5sj-hz_E` ya no sirven.
 - [x] mar 29-dic 09:14 (Tlacuache): `LI6kwQJiw-I` PÚBLICO desde las 09:00:24 CDMX (API) y su A/B de miniaturas «En curso…» en Studio: no tocar la miniatura principal. Las versiones reemplazadas `Po-yvqFWw6A` y `UZR5sj-hz_E` YA NO EXISTEN en YouTube (la API no las devuelve; hoy no las borró esta sesión, falta confirmar con Edson que fue él).
-- [ ] Falta ver en Studio que los anuncios digan «Activada»: a las 09:20 la página de Ingresos no terminó de cargar (PC saturada).
+- [x] mar 29-dic (Tlacuache): anuncios de `LI6kwQJiw-I` vistos en Studio: «Activada» y mid-roll marcado.
 - [x] mar 29-dic tras las 09:00: comprobar en Studio que la A/B de `LI6kwQJiw-I` arrancó (y que los anuncios pasaron de «Comprobando» a «Activada») («En curso…»); si no, volver a crearla con el video ya público.
 - Letreros comprobados contra el guion v1 (24-dic): «15 farmeos, del 1 al 30» ✔ y «Nivel 1, 10 de oro» ✔ (gancho_0). Si el guion cambia eso, avisarle ANTES.
 - [x] 5 miniaturas por idioma puestas y comprobadas tras recargar · anuncios Activados, cuestionario = «Adecuado para anuncios» (25-dic 16:23).

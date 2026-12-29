@@ -4,13 +4,17 @@
 **Se queda:** el orco sabe que lo maneja un jugador y le habla a la cámara. **Duración:** ~8 min, un corte cada ~3 s.
 
 ## El grupo (una manía cada uno)
-- **THRALLXD7** (orco guerrero): lo manejas tú. Digno, cansado, mira a la cámara.
-- **TOMAS1987** (trol): primer día. Puso su nombre y su año. Es EL ÚNICO QUE LEE LAS MISIONES. El corazón del capítulo.
+- **THRALLDOS** (orco guerrero): lo manejas tú. Digno, cansado, mira a la cámara.
+- **TOMASGARCIA** (trol): primer día. Puso su nombre y su apellido. Es EL ÚNICO QUE LEE LAS MISIONES. El corazón del capítulo.
 - **VIEJOSABIO** (orco): juega desde 2004. «En mis tiempos…» Da órdenes y se muere primero.
 - **SINSUEÑO** (no-muerto): el pro. Todo corriendo, nada de hablar, ya va tres misiones adelante.
 - **MIOMIO** (tauren): pide todo el botín, aunque sea un vestido de mago.
 - **CURITA** (sanadora trol): siempre sentada tomando agua.
 - **ZOG**, el peón (personaje del juego): el único que sí trabaja… a ratos.
+
+## El chiste del nombre, con los letreros REALES (corrección de Edson, 29-dic: «se pueden poner numeros en el nombre?» → NO)
+GlobalStrings esMX de Classic (wago.tools, 29-dic-2026): solo letras, de 2 a 12.
+Thrall → «Ese nombre no está disponible» · Thrall2 → «Los nombres solo pueden contener letras» · Thralll → «No puedes usar la misma letra tres veces seguidas» · Thrallelpoderoso → «Los nombres no deben superar 12 caracteres» · **Thralldos** → aceptado. Y todos, con solemnidad: «Salve, Thralldos».
 
 ## Escenas (los números son los chistes de la v2)
 | Hora | Qué pasa | Manías que chocan |

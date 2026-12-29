@@ -24,3 +24,6 @@
 
 ## Falta
 - [ ] premios · [ ] guion · [ ] voz (tras el 31-dic) · [ ] clips · [ ] Atlas (revisor §R78) · [ ] animaciones · [ ] chequeo, MASTER, subida, Studio, miniaturas A/B e idiomas
+
+## Lista final (29-dic)
+✔ `premios.md`: 10 puestos, enseñada a Edson. SIGUE: guion de 14-17 min (sin Overgear, corrección de @bbcbeat). La voz se graba solo tras leer las 48 h de `LI6kwQJiw-I` (jue 31, 09:00).

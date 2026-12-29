@@ -7,7 +7,7 @@ Pedido de Edson (29-dic-2026): «mejor broxigar no, hagamos 1 de la horda de los
 
 ## Elenco (modelos de vanilla)
 - **ROKO** (inventado): recluta orco, enorme, ilusionado, cero paciencia. Habla poco y grita «¡Por la Horda!» cada vez más bajito.
-- **ZOG** (inventado): peón. Duerme parado, colgado, bajo el agua. Nunca se enoja. El corazón del capítulo.
+- **ZOG** (inventado): peón. Duerme junto al árbol que le toca talar, con el hacha todavía clavada. Nunca se enoja. El corazón del capítulo.
 - **JINZU** (inventado): recluta trol, feliz. Todo le sale sin querer.
 - Del juego: Kaltunk · Gornek · Galgar · supervisor Thazz'ril · Hana'zua · Zureetha Vistalonga.
 
@@ -25,8 +25,9 @@ Pedido de Edson (29-dic-2026): «mejor broxigar no, hagamos 1 de la horda de los
 | 9 | **Su lugar en el mundo.** Kaltunk: «Estás listo. Afuera te espera la gloria». Roko da un paso, ve el sol, ve la sombra del árbol. Zog se recorre y le hace un lugar. Vuelve el sueño del dragón… *POC.* Una recluta nueva, con los ojos brillando: «¡Despierta, peón!». | 60 | Preséntate en el Poblado Sen'jin (805) |
 | 10 | **Título** «Nadie lee la misión». Después: la sombra de un dragón enorme cruza todo el valle. Están dormidos. Nadie lo ve. | 20 | — |
 
-**Chiste que regresa:** Hana'zua se muere bajo su árbol (misión real «Sarkoth», 790) y empieza su último discurso cada vez que Roko pasa corriendo. Nunca lo dejan terminar. En la escena 9 sigue ahí, ya con un nido en la cabeza.
-**Escalera de la cachiporra:** nudillos → garrote → dos garrotes → una cuerda con cinco garrotes → la orquesta. Cámara quieta y mismo encuadre en cada intento.
+**Chiste que regresa:** Hana'zua se muere bajo su árbol (misión real «Sarkoth», 790) y empieza su último discurso cada vez que Roko pasa corriendo. Nunca lo dejan terminar. En la escena 9 sigue ahí, repasando su discurso en voz baja.
+**Escalera de la cachiporra:** un toquecito → un golpe → corre de uno a otro → un golpe en cada mano → la orquesta. Cámara quieta y mismo encuadre en cada intento.
+**Filtro de cada gag (Edson, 29-dic: el árbol a media calle «sobra»):** el objeto estaría ahí en el juego, y si se quita la historia pierde algo. El jabalí que interrumpe SÍ pasa jugando; el cactus lleva jabalíes cerca de verdad. Nadie se estrella ni se cae solo porque sí.
 **No repetir de «Patas de lobo»:** la fila de jugadores, el que mata al animal de un toquecito, la montaña de objetos entregados, la bolsa llena.
 
 ## Textos oficiales en español (Wowhead Clásico, mx; leídos el 29-dic-2026: `wowhead.com/classic/mx/quest=<id>`)

@@ -3,12 +3,196 @@
 > **CAMBIOS 12-dic-2026 (análisis en Studio del 11-dic, aprobado por el usuario: «sí a todo»):** Último (oro_60, 9-dic) con CTR 7,7 % y 36 % visto pero ~2,7× menos impresiones que «oro 30-50»: 3.er video de oro en 10 días + salió el día de las bandas. → PAUSA DE ORO ~2 semanas; volver a guías que se BUSCAN (ruta 1-60 = 42 mil, motor de búsqueda); no estrenar el día de un parche/evento grande. La alarma `nucleo/alarma_arranque.py` (tarea de Windows cada hora 9-23 h) avisa si un largo va < 35 % de su primer día normal.
 
 
+## FÓRMULA VIGENTE — investigación del 2026-12-29 (siguiente video tras `wow_oro_1_30`, LI6kwQJiw-I) — corregida el 29-dic tras revisión
+> Manda sobre todo lo de abajo. **Fuentes:** `yt metricas` 90 d (Analytics llega al 27-dic), `ideas --actualizar` de hoy, YouTube Data y Analytics por país (hoy, 15:00), 90 comentarios de 21 días, fichas de Wowhead Forever es-MX, ForeverDB (cliente del 28-dic y precios de subasta) y notas de Blizzard.
+> **Sin dato:** CTR e impresiones de PREMIOS (solo Studio), Nexlev, vidIQ, volumen de búsqueda y contenido de los videos ajenos (solo título, cifras, descripción y capítulos).
+> **Una sola vara, la nuestra y la de fuera:** × = vistas ÷ mediana de los largos (> 3 min, sin directos) del MISMO canal con 7 a 60 días, sin contar el propio video. La nuestra: **15 751** (n = 19; fuera quedan dos videos con 6 y 7 vistas; con ellos, 14 637). «× hist.» = contra los 472 largos públicos del canal (mediana **3 870**). El 4 887 de la primera versión salía del panel, que repite videos (586 filas, 350 ids) y le faltan otros. Con < 7 días, un video «aún crece».
+
+**LA RUTA, en tres líneas**
+1. «Lo que se busca y ≥ 25 min» queda **EN PAUSA hasta leer ORO 1-30 a las 48 h (31-dic 09:00)**; no se da por caída con 5 h 30 de datos (ver DIAGNÓSTICO del 29-dic, 14:30, en este archivo).
+2. **La apuesta para el siguiente es BENEFICIO CONCRETO: algo que el jugador se lleva o no pierde, con su lugar.** Sale sobre todo de UN video nuestro (PREMIOS), no del mercado. El oro descansa hasta ~12-ene.
+3. La duración no explica ni las vistas ni el pago: se elige por lo que pida la lista.
+
+**Qué devuelve la ruta anterior:** ORO 1-30 con ≥ 7 500 vistas a 48 h (la mediana de 12 estrenos de nov-dic en sus dos primeros días) → la ruta buscada sigue y el siguiente vuelve a ser guía larga. ≤ 4 500 (como Hardcore y BANDAS) → se retira el formato «15 FARMEOS del X al Y», no el oro. En medio → mirar las vistas de búsqueda a los 7 días (RUTA y ORO traían 2-6 mil en 6 días).
+
+### Lo nuestro («hisp. 3 d» = 20 países hispanos, sin EE. UU., primeros 3 días; pago en MXN por mil vistas)
+| Video | Fecha | Vistas | × 60 d | × hist. | Hisp. 3 d | % visto | Min | Pago total | Pago hispano | Eje |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| RUTA del 1 al 60 | 23-nov | 47 684 | ×3,0 | ×12,3 | 25 292 | 28 | 23,8 | 20,5 | 17,8 | tiempo + mapa |
+| 30 trucos de ORO | 20-nov | 44 693 | ×2,8 | ×11,5 | 21 898 | 41 | 29,7 | 34,4 | 32,0 | oro |
+| 15 FARMEOS 30-50 | 1-dic | 40 850 | ×2,6 | ×10,6 | 18 174 | 31 | 25,4 | 24,4 | 21,8 | oro + lugar |
+| 20 ERRORES 30-60 | 11-nov | 32 224 | ×2,0 | ×8,3 | 7 739 | 40 | 25,9 | 26,4 | 21,8 | tiempo |
+| **10 PREMIOS (4 días, aún crece)** | 25-dic | 31 255 | **×2,0** | ×8,1 | 15 737 | 43 | 14,1 | 11,6 | 13,9 | **objeto + lugar** |
+| 10 cosas de la 1.ª semana | 1-nov | 25 755 | ×1,6 | ×6,7 | 16 442 | — | 14,9 | 23,0 | 19,1 | lanzamiento |
+| ORO al 60 | 9-dic | 21 339 | ×1,4 | ×5,5 | 7 810 | 33 | 27,1 | 26,6 | 22,7 | oro |
+| 15 TRUCOS 30-50 | 16-dic | 20 573 | ×1,3 | ×5,3 | 6 169 | 38 | 21,2 | 19,4 | 21,5 | tiempo |
+| 20 RAROS 20-50 | 12-dic | 11 011 | ×0,7 | ×2,8 | 6 036 | 44 | 24,5 | 23,0 | 22,3 | coleccionar |
+| *15 OBJETOS SECRETOS* | 4-nov | 10 603 | ×0,7 | ×2,7 | 3 399 | — | 17,6 | 7,0 | 5,9 | objeto curioso |
+| *12 objetos SECRETOS* | 9-oct | 9 413 | ×0,6 | ×2,4 | — | — | 12,8 | — | — | objeto curioso |
+| *12 objetos RAROS de Vanilla* | 27-oct | 7 332 | ×0,5 | ×1,9 | — | 59 | 14,0 | — | — | objeto nostalgia |
+| *9 clases de PEOR a mejor* | 7-oct | 9 295 | ×0,6 | ×2,4 | — | — | 14,7 | — | — | clase |
+| 15 REGLAS Hardcore | 21-dic | 6 180 | ×0,4 | ×1,6 | 3 862 | 51 | 20,3 | 17,2 | 18,5 | no morir |
+| 3 BANDAS | 7-dic | 5 319 | ×0,3 | ×1,4 | 3 993 | 44 | 27,1 | 22,7 | 19,3 | nivel 60 |
+| 15 FARMEOS 1-30 (hoy) | 29-dic | 1,1-1,2 mil en Studio a 5 h 30 (717 en la API a las 15:04) | sin madurar | — | — | 32 | 28,2 | — | — | oro |
+- **Con la misma vara que fuera, PREMIOS es ×2,0 en 4 días,** no ×6,4: 5.º de los últimos 60 días y el mejor arranque desde el 1-dic (20 286 vistas en 2 días, contra 4 292-8 557 de los demás del 4 al 21-dic).
+- **Hipótesis PROPIA del canal, no regla de fuera:** el objeto como curiosidad se nos queda en ×0,5-0,7; el objeto con premio y lugar, en ×2,0. Las tres listas flojas son de antes o del día del lanzamiento (4-nov): comparación orientativa.
+- **Freno a la euforia:** el 36 % de las vistas de PREMIOS con país conocido no es hispano (Rusia, 4 194 a 3 días; doblaje ruso desde el 22-dic). En hispanos es 5.º de nov-dic. Tema, miniatura de mapa, 14 min, Navidad, 50 % de Atlas y doblaje cambiaron a la vez: no se sabe cuál pesó.
+- **Pago:** Rusia dejó 0,0 de ingreso; por eso se compara en hispanos. Ahí PREMIOS (13,9) queda 22 % bajo RUTA (17,8) y lejos de 30 trucos (32,0). La duración NO queda probada como causa: «10 cosas» (14,9 min) pagó 19,1 y RUTA (23,8 min) 17,8. **Aviso para el tema A:** los dos videos de objetos con dato son los que menos pagaron (5,9 y 13,9). Causa sin comprobar.
+- **ORO 1-30 (Studio, 5 h 30):** 4,0 mil impresiones, CTR 6,6 %, 85 % exploración, 32 % visto. Falta distribución, no clics.
+- **Miniatura:** en la A/B de PREMIOS ganó el mapa «¿DÓNDE ESTÁN?» (37,3 %, contra 32,8 y 29,9). RUTA también lleva mapa. No compitió contra una normal.
+- **Curva:** la retención no predice vistas (RUTA 28 % visto y n.º 1; Hardcore 51 % y ×0,4). PREMIOS pierde sobre todo en gancho y cierre; no apoya subir el techo de Atlas (§R64).
+- **Búsquedas:** «wow forever» se enfría (3 308 en nov → 1 567 en dic); suben las de oro. Por familia: oro 2 871 · leveo 569 · clases 508 · profesiones 390 · secretos 297. PREMIOS vivió de Inicio y Suscripciones con 4 % de búsqueda: manda la miniatura.
+
+### Lo de fuera
+**Familias de tema** (mediana de ×, muestra del 29-dic con videos de 1,5 a 32 días; sirve para comparar familias entre sí, no con la tabla de abajo):
+| Familia | Español | Últimos 14 d (ES) | Canales ES con ≥ ×2 | Inglés |
+|---|---:|---:|---:|---:|
+| **Objetos y recompensas** | **×0,97** (n 28) | ×1,18 (n 11) | **1** | ×1,07 (n 132) |
+| Todo el nicho | ×1,01 (n 460) | — | 38 | ×1,15 (n 2 292) |
+| Oro | ×1,65 (n 44) | ×1,13 (n 16; antes ×2,18) | 8 | ×1,51 |
+| Leveo | ×1,39 (n 20) | 1 solo video | 5 | ×1,23 |
+| Estado del juego y polémica | ×1,87 (n 33) | ×2,36 (n 16) | 13 | ×1,21 |
+- **Objetos es una familia MEDIANA con casos sueltos muy fuertes,** no una señal de tema. En español la sostiene Kadrath, y está hoy igual que el oro que mandamos descansar. El tema A se defiende por PREMIOS en casa, no por el mercado.
+
+| Video | Canal (subs) | × 7-60 d (n) | Vistas | Min | Fecha | Señal |
+|---|---|---:|---:|---:|---|---|
+| [The CRAZIEST Items Hidden](https://youtu.be/EnLHZ26LIAM) | KadrathReforged (EN, 12 k) | ×12,2 (24) | 153 753 | 21 | 16-nov | secreto |
+| [SECRET Items Are INSANE](https://youtu.be/0kLSVK_4Oec) | KadrathReforged | ×10,8 | 136 249 | 21 | 13-dic | secreto con lugar |
+| [The MOST MYSTERIOUS Weapon](https://youtu.be/d07jB6KosYE) | KadrathReforged | ×7,4 | 93 303 | 14 | 20-dic | misterio |
+| [The SECRET Rewards](https://youtu.be/_oLbWSsK-MY) | KadrathReforged | ×6,1 en 3 días | 84 970 | 17 | 26-dic | recompensa |
+| [DON'T Vendor These Low-Level Items](https://youtu.be/irFa8dsyKlo) | KadrathReforged | ×2,9 | 36 609 | 22 | 21-dic | **«no lo vendas»** |
+| [Verkaufe diese 10 Items NIEMALS](https://youtu.be/DbmCObhP4Fc) | der gewiefte Goblin (DE, 2,5 k) | ×1,9 (62) | 15 694 | 10 | 19-dic | **«no lo vendas»** |
+| [Do Not Vendor This Trinket!](https://youtu.be/omRxlZ-rfq4) | DoubleZug (EN, 24,7 k) | ×0,9 (27) | 65 387 | 12 | 12-nov | «no lo vendas», EN CONTRA |
+| [What to Keep, Sell or Auction](https://youtu.be/CB3XTvNHCx4) | RampageWoW (EN, 13,8 k) | ×0,8 (47) | 21 303 | 9 | 30-sep | «qué guardar», EN CONTRA (antes del lanzamiento) |
+| [NI SE TE OCURRA DESENCANTAR ESTA ESPADA](https://youtu.be/Ko77bP3JEN0) | Kadrath (ES, 72 k) | ×0,7 (20) | 59 473 | 14 | 19-dic | «no lo pierdas», EN CONTRA |
+| [10 Quest Rewards Worth Going Out of Your Way](https://youtu.be/GMXNWfgGwYI) | RampageWoW | ×6,1 (46) | 145 021 | 9 | 28-nov | premio con lugar: apoya a PREMIOS, no a «no lo vendas» |
+| [Los ÍTEMS MÁS RAROS](https://youtu.be/hp3fBzapcUs) | Kadrath | ×3,2 (20) | 240 522 | 22 | 16-nov | raros |
+| [Ítems de NIVEL BAJO… LOCURA](https://youtu.be/I1mXx30qnZQ) | Kadrath | ×2,0 en 6 días | 152 141 | 21 | 23-dic | objeto que sirve al 60 |
+| [Las Recompensas SECRETAS](https://youtu.be/8bPIdAI6to8) | Kadrath | ×1,4 en 2 días | 107 022 | 18 | 27-dic | recompensa |
+| [Los 7 Objetos Más Raros (Coordenadas…)](https://youtu.be/1bh6PgZS9NE) | Kenorey (ES, 1,4 k) | ×4,1 (26) | 3 901 | 10 | 7-dic | raros; base muy chica |
+| [items MÁS RAROS](https://youtu.be/fxbtEQCXx7w) · [13 objetos absurdos](https://youtu.be/trKwFEDUjsY) | SouzaCarlos (52) · Don Huevo de Azeroth (45) (ES) | ×0,7 · ×0,5 | 16 799 · 6 344 | 13 · 30 | 13 y 9-dic | raros, EN CONTRA |
+| [Stop Questing… Do This Instead](https://youtu.be/DwqxkcTLXjg) | Bryoal (EN, 1,6 k) | ×8,1 sin directos (19); ×61 si se cuentan | 69 812 en < 1 día | 11 | 29-dic | subir matando |
+| [INSANE Alt leveling! Hyperspawn](https://youtu.be/EE3u_IYxAuA) | Studen Albatroz (EN, 122 k) | ×1,9 en 1 día (109) | 44 813 | 7 | 28-dic | subir matando |
+| [Stop Questing? What Actually Levels You Faster](https://youtu.be/fKcZfTypC_o) | Naft (EN, 1,3 k) | ×1,2 en 6 días (17) | 18 660 | 10 | 23-dic | subir matando, EN CONTRA |
+| [The FASTEST Way to Level](https://youtu.be/gtMcQz978B0) | Bigbillygames (EN, 76 k) | ×8,0 (64) | 126 416 | 13 | 21-dic | subir por MAZMORRAS, no matando |
+| [Una Forma Más Rápida De Subir](https://youtu.be/sWZgPgFVGZA) | Academia de Don Huevo (ES, 5,2 k) | ×2,5 en 6 días (25) | 33 064 | 21 | 23-dic | 10 trucos de leveo |
+| [Things Your Healer Notices](https://youtu.be/uJKIPzQiRMQ) | Back From AFK (EN, 2,4 k) | ×12,6 (45) | 94 791 | 8 | 21-dic | retrato del jugador |
+| [¿Horda o Alianza?](https://youtu.be/nJbakCbXo5A) · [¿Qué dice de ti la raza?](https://youtu.be/eYKLclQSW2c) | Respawn Goblin (ES, 752) | ×6,9 · ×3,2 (19) | 24 903 · 11 542 | 21 · 22 | 1 y 18-dic | retrato del jugador |
+| [11 cosas de TODA pareja](https://youtu.be/Nft0KElTgJM) | Respawn Goblin | ×0,6 (19) | 2 449 | 22 | 3-dic | retrato, EN CONTRA |
+- **Secretos y raros fuera van de ×0,5 a ×12,2;** en KadrathReforged ganan 2 a 4 veces a «no lo vendas». En casa se quedaron en ×0,5-0,7. No se puede decir que la rareza falle fuera.
+- **«No lo vendas» fuera es señal DÉBIL:** ×2,9 y ×1,9 a favor; ×0,9, ×0,8 y ×0,7 en contra.
+- **En español no hay lista de «no vendas» de FOREVER; de Classic sí:** [Kadrath, 2019](https://youtu.be/QUQAPdJM_ec) (53 385) y [Khylen Hardcore, 2023](https://youtu.be/wNnq1nUZMAA) (4 611). En inglés, [Punkrat, 2019](https://youtu.be/_iEoUPKjs4A) (711 mil) y GuideMMO, 2023 (11 mil). Cruzar nuestros objetos con esos cuatro antes del guion: solo se leyó su descripción.
+- **Duración en español:** 15-20 min ×1,42 (n = 68), 20-26 ×0,97, más de 26 ×0,83 (correlación).
+- **Noticias (§R49):** ninguna de ≤ 3 días sostiene un video (28-dic: nuevo director asociado de Forever, dato menor). Se va a tema atemporal.
+
+### La fórmula del cruce
+**OBJETO CONCRETO + QUÉ HACE POR TI + DÓNDE SALE (mapa y coordenadas) + UNA CIFRA QUE DUELE: lo que paga el mercader contra lo que piden en subasta.** Lista con número, para cualquier nivel.
+- **Título sin tramo de nivel:** «del 1 al 30» puede descartar a quien ya pasó (hipótesis).
+- **Gancho:** 0-20 s de gameplay, el Orbe de engaño funcionando junto a los 46 de plata que paga el mercader; Atlas a los 20-30 s, nunca de primera imagen.
+- **Cada puesto:** precio del mercader → el objeto en acción (clip) → dónde sale, con coordenadas y facción EN PLACA → **«¿y si ya lo vendiste?»**. UNA cifra en voz. Dato general: el mercader guarda las últimas ventas en Recompra (el alemán dice 12, y que se pierden al salir: comprobar en Forever).
+- **Atlas 20-30 %** (§R64; el 50 % fue solo para PREMIOS), nada en el último 30 %. **Duración 15-18 min.** Comprobar mid-rolls en Studio.
+- **Miniatura:** mapa con el punto + objeto enorme + 2-3 palabras, en A/B contra una normal (objeto y mercader).
+- **Estreno: dom 3-ene 09:00 CDMX; tope lun 4-ene.** Son 5 días tras ORO 1-30 y el ciclo es de 3 (el análisis del 24-dic culpa en parte a los estrenos espaciados). Se acepta UNA vez: el guion espera la lectura de 48 h (31-dic 09:00) y la comprobación de los objetos en el juego. El sáb 2-ene se descarta porque el sábado es el día flojo del canal (12-dic, señal débil). El siguiente vuelve a 3 días: mié 6-ene.
+
+### Evitar
+- **ORO/FARMEOS como título hasta ~12-ene;** nivel 60, bandas y Hardcore como gancho (×0,3-0,4); otra ruta «del X al Y» mientras la ruta está en pausa.
+- «SECRETOS» o «RAROS» sin beneficio EN CASA (×0,5-0,7). Fuera sí funcionan: si PREMIOS y A cumplen, probar «secreto + premio + lugar» es la siguiente variable.
+- Transfiguración: Saluun ×19,7, ×11,1 y ×6,3; su parte 2 va en ×0,7 con 1 día (sin madurar). En casa es coleccionar: queda como idea, no descartada por datos.
+- **«Llegar tarde te conviene / no corras al 60»**, aunque Bigbillygames hizo [236 mil](https://youtu.be/p4z24Lk39v4) (×14,9 en 2 días): en español la Academia sacó [×0,7](https://youtu.be/BvgH03pJ7tY) (5 días, sin madurar), en inglés Rampage ×0,2, Thraun ×0,1 y Naft ×0,6, y ya lo contamos el 17-nov.
+- «Forever se muere / estado actual»: es lo que más sube en español (×2,36), pero está lleno, caduca y habla mal del juego del que vive el canal.
+- **No calcar.** De Kadrath: moldeadores de Onyxia, capa de dicha, banana dorada, bomba cegadora, espejo, aliento de Theka, rosa del desierto, medallón Vilrama, vuelo rojo, lufa y hacha aluvión. Del alemán: esencia encadenada de Eranikus, comisión del Alba Argenta, reliquia ancestral. Nuestros: los 10 de PREMIOS (cronómetro y brújula de Smotts incluidos), bolsa de dormir, búmeran de Linken, zanahoria y pluma ligera.
+- Dar por conseguible un objeto solo porque tiene ficha.
+
+### Candidatos para el tema A (leídos hoy; ninguno sale en nuestros guiones)
+Ficha: `wowhead.com/forever/mx/item=<id>`. Botín, venta y subasta: `foreverdb.net/item/<id>` (subasta = precio pedido por el 10 % más barato, EE. UU. / Europa, 29-dic; **no es precio de venta cerrada y cambia a diario**: releer el día del guion). «Visto» = registrado por jugadores en Forever.
+**Pasan (11):**
+| Objeto (id) | Nivel | Mercader | Subasta | Qué hace · dónde sale | Por qué se vende | ¿Se recupera? |
+|---|---:|---:|---:|---|---|---|
+| **Orbe de engaño** (1973) | 54 | 46p 18c | 34 / 28,7 oro | te disfraza de la otra facción · visto en Blackhand Elite | nivel 54 y ni medio oro: parece sin valor | subasta, ~30 oro |
+| **Ankh de vida** (1713) | 40 | 77p 77c | 29,0 / 30,6 oro | sana 810-990 a quien elijas · visto en Tethis y Slime Maggot | lo cambias por otro abalorio | subasta, ~30 oro |
+| **Ojo de basilisco frío** (5079) | 35 | 44p 11c | 7,5 / 4,3 oro | +20 % de tiempo entre ataques del blanco y −40 % de movimiento, 15 s · Basilisco Ojogélido (1,43 %) | parece resistencia a Escarcha | subasta |
+| **Emblema llameante** (2802) | 38 | 16p 25c | 4,0 / 3,9 oro | absorbe 581 de Fuego · visto en Barbed Lasher | «¿para qué quiero resistencia?» | subasta |
+| **Poción de presteza** (2459) | 5 | 25c | 8,1 / 7,5 plata | +50 % de carrera 15 s · Eric «El Veloz» (20,46 %), misiones, Alquimia | parece poción de relleno | subasta, barata |
+| **Poción de invulnerabilidad limitada** (3387) | 45 | 30c | 70 / 61 plata | inmune a golpes físicos 6 s · Alquimia | 30 cobres: parece basura | subasta |
+| **Bolsa de seis demonios** (7734) | 46 | 1o 20p | 5,3 / 4,7 oro | poder al azar · vista en Northspring Roguefeather y Onyxia | la ficha no explica nada | subasta |
+| **Piccolo of the Flaming Fire** (13379; sin nombre en español) | 53 | 1o 7p | 2,9 / 4,0 oro | todos bailan · Cantachimeneas Forresten (18,65 %) | «es un juguete» | subasta o Stratholme |
+| **Recombobulador menor** (4381) | Ingeniería 140 | 6p | 91p / 1,2 oro | quita polimorfia y cura 254-423 · Ingeniería | solo sirve a ingenieros: el resto no lee el uso | subasta |
+| **Guardian Talisman** (1490; sin nombre en español) | — | 93p 47c | ligado | los enemigos te detectan 10 m más tarde, 15 s · misiones del Templo de Atal'Hakkar, ambas facciones | se cambia por uno de daño | **NO: premio de misión** (comprobar si lo repone Rix) |
+| **Pegamento muy pegajoso** (4941) | — | 11c | ligado | inmoviliza 10 s · misión de nivel 7, **solo Horda** | parece basura de misión | **NO** |
+
+**Al final o fuera (1):** Cráneo de fatalidad inminente (4984): +60 % de carrera a costa de vida y maná. Paga 56p 30c, pero Rix Xizzix lo revende por 2 oro 25 plata: la pérdida es chica; sirve de ejemplo de «esto SÍ se recupera».
+**Dudosos (3):**
+- **Sang'thraze (9379) y Jang'thraze (9380): no es el mejor caso, es el más arriesgado.** Los precios son 2o 80p 42c y 2o 83p 34c. La ficha de Jang'thraze sigue diciendo que las dos se combinan en Sul'thraze (9372) y la de Sang'thraze no avisa (cae de Antu'sul, 10,72 %). Pero ForeverDB no registra de dónde sale Jang'thraze en Forever y vio Sul'thraze caer ENTERA de Antu'sul (1,8 %, 57 muertes). Sin un caso de unión en Forever, fuera.
+- **Talismán de la marea** (1404): Príncipe Nazjak (17,14 %); Wowhead da 47p 64c y ForeverDB 1o 3p. Aturde 3 s; ¿quién lo vendería?
+- **Orbe recto** (12811): paga 2 oro y piden 2,7-2,8; lo exige la misión de Naxxramas. La diferencia no duele y ya lo dio el alemán.
+**Fuera:** Garra maligna (8146: 5 platas en los dos sitios) · Gema de las Sombras (2,5 contra 3,3-4,0 platas; la dio el alemán) · Corazón humeante (11811: solo lo fabrica un encantador y va ligado) · Petaca de Cebatruenos, Elixir de Tragonublo, Barov Peasant Caller, Cetro de Celebras y Pilar de Evonice.
+- **Reserva por comprobar:** Catalejo ornamentado (5507: 6 platas contra 59-87), Frasco de petrificación (13506: 50 platas contra 8,6-8,8 oro).
+- **Ojo con la subasta:** Ankh, Ojo de basilisco, Emblema y Bolsa se ligan AL EQUIPARLOS; si ya te los pusiste, no se subastan. Decirlo en su puesto. Nombres de criatura en inglés = falta su nombre oficial en español.
+- **Regla del número:** hoy salen 11, 12 con el Cráneo, y ninguno tiene aún un caso filmado en Forever. El título dice 12 si hay 12 comprobados (origen, facción y un caso en Forever). Baja a 10 si hace falta. **Con menos de 10 el 31-dic, A no va y entra C.**
+- **Orbe y Piccolo son «juguete, se liga al usarlo»:** el consejo es «úsalo o subástalo», no «guárdalo»; comprobar en el juego qué pasa al usarlos.
+- La columna «por qué se vende» es criterio nuestro (§R46), no una encuesta. Que no suene a video de oro: el héroe de cada puesto es lo que HACE el objeto.
+
+### Comentarios (≤ 10 días: estreno 3-ene → del 24-dic; 4-ene → del 25-dic. Los de abajo son del 25 al 29 y `ya_usado` los da libres)
+- **Corregir EN el video, sin burla:** @bbcbeat (`UgyBJXjqj5l54Sgnw7t4AaABAg`, 26-dic) pidió las coordenadas de la bolsa roja, que no dimos. Robot en Tanaris 59.2, 91.5; de ahí al sur hasta la plataforma, 55.3, 95.5 del mapa de Tanaris (cuidado con la fatiga; `premios_A.md`). **Regla desde hoy: coordenadas en la placa de cada parada.**
+- **Agradecer (dentro de los puestos, §R50):** @migueltomey6705 (`UgwhQLqeKk6cUerfJn54AaABAg`: 64 años, volvió por su nieto de 14; el mejor) · @juansandoval2735 (`Ugy_11G3ke9kKdm28FZ4AaABAg`, «Mira mamá! Salí en el video!») · @Boxeur (`Ugxv67r_W7AeUhX0ClZ4AaABAg`, hizo solo el n.º 5) · @crovax.d6555 (`Ugwoa8iAzAPDNtIaNFV4AaABAg`, va en el 40). Reserva: @vanfors8197 (`UgxY42JikVnQKprZMkJ4AaABAg`), @Hi-es7zd (`Ugxn2kZfYZYJu4PMiBZ4AaABAg`, sin reabrir lo de la voz), @VADIMDETECT (`UgzKRHgnxLEH4TKwmbd4AaABAg`).
+- **Contraburla (2 críticas reales; §R18 pide 2-3 y prohíbe fabricarlas):** (1) **principal, @camilichos93** (`UgwFMtQ_u9-zCOvVKEx4AaABAg`, 29-dic, en «30 cosas»): dos palabras, una de ellas grosería y ningún argumento. La burla va contra la crítica sin una sola razón; la voz NO repite la grosería y la tarjeta la lleva tapada. (2) **@pOLroma** (`UgzM79uxKwnHgMSS9u14AaABAg`, «es solo para orda»): de 10 premios, 6 eran para ambas facciones, 2 solo Alianza, 1 solo Horda y 1 de Horda con gemelo para la Alianza.
+- **Respuesta amable, NO cuentan como crítica:** @jorgechijo4574 (`Ugya-OlKRZraoTMHN2t4AaABAg`: pregunta si salen más cosas de Horda; mismo dato que @pOLroma, se pueden juntar) y @etrostdp9098 (`UgyTS4Dxc3ehnK3QC7R4AaABAg`: opina sobre bolsas).
+- **Para Edson, sin cambiar nada solo:** la única queja repetida y con ♥ es el cambio de voz (4 personas extrañan la anterior, una con ♥6; 2 rechazan la IA; 2 la defienden). No se vuelve a bromear con eso: ya se hizo en dos videos.
+- **Sugerencias:** ninguna pasa de ♥1. La más repetida es farmeo por clase (3 personas; oro, para después del 12-ene).
+- Repetir `yt comentarios` antes del guion (ORO 1-30 salió hoy) y `yt repetidos <v>` antes de `voz`.
+
+### Hipótesis siguiente
+- **Variable elegida: el ÁNGULO («ve por él» → «no lo vendas»)** con la misma promesa de fondo y duración parecida (14 → 15-18 min). **Aviso:** el Atlas baja de 50 a 20-30 % por regla y ya no es Navidad: el resultado no se le atribuye a una sola cosa.
+- **Leer solo en hispanos, vistas y pago.** A 3 días: ≥ 8 000 vistas hispanas (más que cualquier estreno del 4 al 21-dic) → los objetos son serie; ≤ 4 000 → PREMIOS fue miniatura, fecha o doblaje. Pago: **≥ 18 MXN por mil hispano** (PREMIOS 13,9; RUTA 17,8; Hardcore 18,5). Si vuelve a quedar bajo 14, los objetos traen gente pero no dinero. Curva: ≥ 0,77 a los 30 s (PREMIOS, 0,76).
+- **Pendiente de Studio antes del guion:** pistas de audio de PREMIOS (CTR e impresiones: ya, en AJUSTE); ORO 1-30 a las 48 h.
+- **Registro de hipótesis viejas:**
+
+| Hipótesis | Resultado al 29-dic |
+|---|---|
+| PREMIOS ≥ 19 mil a 7 días | ✔ en 4 días (31,3 mil) |
+| PREMIOS ≥ 0,77 a 30 s y ≥ 48 % visto | ✗ 0,76 y 42,6 % |
+| Hardcore ≥ ×4 a 7 días | ✗ ×1,6 hist. (×0,4 en 60 d); volver a mirarlo hacia el 4-feb |
+| TRUCOS ≥ 20 mil a 7 días | ✗ 15,7 mil (llegó a 20,6 mil el día 13) |
+| Subir el techo del Atlas | ✗ sin apoyo |
+| Lo buscado y ≥ 25 min es LA ruta | en pausa hasta el 31-dic 09:00 |
+| Los videos cortos pagan menos (24-dic) | sin probar: mezclaba países; en hispanos no hay relación clara |
+
+- **Configuración propuesta, SIN aplicar:** competidores Academia de Don Huevo, SouzaCarlosTV, Khylen, Respawn Goblin y Champe Gaming; búsquedas «wow forever objetos raros», «recompensas», «subir de nivel», «oro farmeo» y «estado actual» (+500 de cuota por corrida). **Fallo por arreglar:** `canales/metricas/panel/cronicas_warcraft.json` repite videos (586 filas, 350 ids).
+
+### AJUSTE DE TLACUACHE (29-dic, 15:10): primero D, «no lo vendas» pasa a segunda
+- **Dato nuevo de Studio:** PREMIOS 98,7 mil impresiones y **CTR 8,7 %** en 4 días; ORO 30-50, 157,1 mil y 7,6 % en 28 días; ORO 1-30, 4,5 mil y 6,6 % a 6 h (edades distintas: comparación orientativa). En PREMIOS el empaque (tema + miniatura de mapa) sí jaló más clics. El video que más nos recomienda ahí es «Las Recompensas SECRETAS» de Kadrath (6,6 % de los sugeridos).
+- **Por qué D antes que A:** la señal de «premio con su lugar» es más fuerte que la de «no lo vendas»: Rampage «10 Quest Rewards» ×6,1, KadrathReforged «SECRET Rewards» ×6,1 en 3 días y «SECRET Items» ×10,8, Kadrath ×1,4 en 2 días, y PREMIOS ×2,0 en casa; contra ×2,9 · ×1,9 · ×0,9 · ×0,8 · ×0,7 de «no lo vendas».
+- **D. ★ 10 premios escondidos y dónde están:** mismo eje de PREMIOS (objeto + lugar + mapa), con premios NUEVOS y coordenadas en placa. **Variable:** escondido (no lo ve el jugador normal, §R46) en vez de «vale el viaje». 14-17 min, Atlas 20-30 %. Títulos: «10 PREMIOS OCULTOS de WoW Forever y dónde están» · «10 RECOMPENSAS de WoW Forever que casi NADIE recoge».
+- **Riesgos de D:** repetir la fórmula muy pronto (nos acaba de pasar con el oro) y caer en los mismos objetos de Kadrath, que publicó el 27-dic. Por eso: ningún premio repetido de PREMIOS ni de su lista. **Los candidatos aún NO están buscados ni comprobados:** si no salen 10, entra A.
+- **Pendiente que no cambia:** leer ORO 1-30 a las 48 h (31-dic 09:00) antes de cerrar el guion. Estreno propuesto: dom 3-ene 09:00. No se produce sin el «dale» de Edson.
+
+### Los 3 temas (29-dic, corregidos)
+**A. ★ 12 OBJETOS que NUNCA debes vender (recomendado, con condición)**
+- **Nuestra:** PREMIOS ×2,0 en 4 días (objeto + lugar). En contra: objetos como curiosidad ×0,5-0,7, y los dos videos de objetos con dato son los que menos pagan. **Fuera, señal débil:** KadrathReforged ×2,9 y der gewiefte Goblin ×1,9 a favor; DoubleZug ×0,9, Rampage ×0,8 y Kadrath «no desencantes» ×0,7 en contra.
+- **Variable:** el ángulo. **Duración:** 15-18 min.
+- **Títulos:** «12 OBJETOS que NUNCA debes vender en WoW Forever» (48) · «12 OBJETOS de WoW Forever que vendes por ERROR» (46) · «12 OBJETOS que vendes por NADA en WoW Forever» (45). El número es el de objetos comprobados; mínimo 10.
+- **§R46:** no se vende como «secretos», pero cada puesto lleva su razón real por la que se vende; los obvios (bolsas, épicos) fuera. **Riesgo:** Kadrath publicó lo suyo el 23-dic (en español) y el 21-dic (en inglés); sus 11 objetos están vetados.
+
+**B. 10 zonas para subir SIN misiones** (caliente, riesgo ALTO)
+- **Nuestra:** RUTA ×3,0, 20 ERRORES ×2,0 y 15 TRUCOS ×1,3. **Fuera:** Bryoal ×8,1 (menos de 1 día), Studen Albatroz ×1,9 (1 día), Academia (ES) ×2,5. En contra: Naft ×1,2. Bigbillygames ×8,0 ya no cuenta aquí: su ruta es por mazmorras.
+- **Variable:** el método (de misiones a matar) sobre RUTA. **Duración:** 20-22 min.
+- **Títulos:** «10 ZONAS de WoW Forever para subir SIN misiones» (47) · «10 LUGARES para subir MATANDO en WoW Forever» (44).
+- **Fecha y riesgo (§R49):** NO es noticia y Blizzard va en contra: el 2-nov anunció que las zonas bajas volverán a ritmos normales ([nota, citada por Timesaver](https://timesaver.gg/blog/wow-forever-hyperspawn-grind-spots); el hilo original no abrió) y ya recortó murlocs de Marjal Revolcafango (5-nov), troggs de Grol'bolar (6-nov), la zona inicial de Mulgore (13-nov) y Beren's Peril (15-dic) ([lista oficial](https://worldofwarcraft.blizzard.com/en-us/news/24315281)). También hubo un cambio al revés: centauros de Magram, más rápidos (25-nov). El 9-dic las mejoras de mundo pasaron a todas las capitales, pero dos dejaron de darse en Durotar, Los Baldíos, Elwynn, Páramos de Poniente y Crestagrana. **Cada zona comprobada en el juego el día del guion y el del estreno;** solo si sale en ≤ 4 días.
+
+**C. 9 CLASES y lo que dicen de TI** (reserva barata y atemporal; techo menor)
+- **Nuestra:** «9 clases de PEOR a mejor» ×0,6 (×2,4 hist.; 9 295) y clases, 3.ª familia de búsqueda (508). **Fuera:** Respawn Goblin (ES) ×6,9 y ×3,2; Back From AFK ×12,6. En contra: «11 cosas de TODA pareja» ×0,6; en español ninguno de los hallados pasa de 25 mil.
+- **Variable:** el ángulo (de ranking a retrato con humor) sobre «9 clases». **Duración:** 14-16 min.
+- **Títulos:** «9 CLASES de WoW Forever y lo que dicen de TI» (44) · «9 clases de WoW Forever: qué dice de TI la tuya» (47).
+- **Riesgo:** no hay beneficio concreto; entra si A no junta 10 objetos comprobados.
+
+**Recomendación de la investigación (ver AJUSTE arriba: hoy manda D):** A el dom 3-ene, si el 31-dic hay ≥ 10 objetos comprobados y ORO 1-30 no devuelve la ruta larga. Si no hay 10, C. B solo si Edson lo pide sabiendo el riesgo. El oro vuelve después del 12-ene, por clase y no como «15 FARMEOS» ([Hardaek](https://youtu.be/xK2V9fNp40Q) ×14,9 con base de 9 videos; lo piden 3 comentarios).
+
 ## POR QUÉ BAJA — 24-dic-2026 (`canales/analisis/cronicas_warcraft/2026-12-24.md`)
 - Impresiones −56 % desde el pico (17-23 nov → 15-21 dic) con CTR igual (7,1 → 7,4) y retención sana: es tema buscado + ritmo, no empaque.
 - Lo buscado gana: RUTA y ORO traen 2-6 mil vistas de búsqueda en 6 días; TRUCOS, RAROS y BANDAS, 200-400. Las búsquedas de oro aguantan mientras «wow forever» cae.
 - Los de ≥ 25 min pagan 24-35 MXN por mil; los de ≤ 22 min, 11-22. Siguiente propuesto: ORO del 1 al 30, ≥ 25 min, tras la pausa de oro (~26-dic).
 
-## FÓRMULA VIGENTE — 24-dic-2026: «15 FARMEOS de ORO del 1 al 30 en WoW Forever» (`wow_oro_1_30`, hueco mar 29-dic 09:00)
+## FÓRMULA ANTERIOR (historial) — 24-dic-2026: «15 FARMEOS de ORO del 1 al 30 en WoW Forever» (`wow_oro_1_30`, hueco mar 29-dic 09:00)
 > Fuentes: `yt metricas` 90 d e `ideas --actualizar` de hoy; 17 búsquedas yt-dlp (219 videos) y fechas de 38. **Sin dato:** volumen real de búsqueda de «oro nivel bajo».
 - **Lo nuestro:** los tres de oro son 1.º, 3.º y 5.º en búsqueda: 30 trucos 44 036 · FARMEOS 30-50 39 205 · ORO 60 19 843 (RUTA 46 005). En 90 d, «farmear oro wow forever» 570,
   «farmeo de oro wow forever» 383 y «oro wow forever» 285: son las búsquedas útiles más grandes tras «wow forever». El tramo 1-30 es el único sin cubrir.
@@ -27,8 +211,8 @@
 - Enumerar materiales/precios en voz cansa (+3 a +5): tabla en pantalla, voz con UNA cifra.
 - Manda el tema y el empaque, no la curva: Raros tiene la mejor curva desde la mitad y las menos vistas.
 
-## FÓRMULA VIGENTE — investigación del 2026-12-21 (video con ~50 % de Kit Atlas 3D, tras «15 REGLAS Hardcore», 84cjibR6U-w) — corregida el 21-dic tras revisión
-> Manda sobre todo lo de abajo. Fuentes: `yt metricas cronicas_warcraft 90` (`canales/metricas/cronicas_warcraft_2026-12-21.json`), `ideas --actualizar` de hoy, 102 búsquedas yt-dlp medidas con la API, vistas por día de nuestra Analytics, 144 comentarios de 21 días y noticias oficiales leídas hoy. **Sin dato:** CTR e impresiones nuevos (solo Studio), Nexlev y vidIQ (no disponibles), volumen de búsqueda de «misiones» o «recompensas».
+## FÓRMULA ANTERIOR (historial) — investigación del 2026-12-21 (video con ~50 % de Kit Atlas 3D, tras «15 REGLAS Hardcore», 84cjibR6U-w) — corregida el 21-dic tras revisión
+> (Historial: la reemplaza la FÓRMULA VIGENTE del 29-dic.) Fuentes: `yt metricas cronicas_warcraft 90` (`canales/metricas/cronicas_warcraft_2026-12-21.json`), `ideas --actualizar` de hoy, 102 búsquedas yt-dlp medidas con la API, vistas por día de nuestra Analytics, 144 comentarios de 21 días y noticias oficiales leídas hoy. **Sin dato:** CTR e impresiones nuevos (solo Studio), Nexlev y vidIQ (no disponibles), volumen de búsqueda de «misiones» o «recompensas».
 > **Mediana propia depurada:** 4 765 vistas (307 largos únicos con ≥ 7 días). Todos los × propios usan esta.
 > **Pedido del usuario (21-dic):** «hagamos video nuevo para warcraft con ese nuevo kit 50% que sea atlas del kit». Tema abierto. La excepción a la cuota ya está escrita en RGC §R64 punto 6 (45-55 % hasta el 90 % del video, 12-14 min). Ojo: la frase citada del usuario respalda el 50 %; los «12 a 14 minutos» constan ahí sin cita.
 

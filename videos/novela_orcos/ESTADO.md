@@ -3,6 +3,7 @@ Canal: `nadie_lee_la_mision` · comedia visual con pocas voces · reglas en `can
 ## En curso
 - 29-dic-2026 · Edson cambió el capítulo 3: ya no Broxigar, sino los orcos iniciales, cómico. ✔ `escaleta.md` (10 escenas, 9-10 min) con textos oficiales. Enseñada a Edson: ESPERA lo que diga del chiste antes del libreto.
 - ★ 29-dic · Edson: «antes de crear y renderizar dime como sera el guion y que chistes usaras y te digo que entra y que se va». NADA de voces, modelos ni render hasta que él escoja. Lista numerada de 14 chistes enseñada en el chat.
+- ★ 29-dic · versión 1 RECHAZADA salvo la leña para hacer garrotes: «lo demas siento que no da risa… situaciones reales de jugadores y rompiendo un poco la cuarta pared». ✔ versión 2 en `escaleta.md` (el orco sabe que lo maneja un jugador). Enseñada; espera qué entra y qué se va.
 - DESPUÉS de que escoja: libreto y voces (no gastan máquina) → borrador barato con muñecos para probar si da risa → escenarios → animación. La máquina es primero de Runa y de VanCleef.
 ## Decisiones sin el usuario
 - Duración 9-10 min y no 12-14: la comedia visual cuesta más animación por minuto y no debe estirarse.

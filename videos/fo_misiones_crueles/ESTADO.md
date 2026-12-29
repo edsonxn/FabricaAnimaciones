@@ -20,6 +20,7 @@
 - Plan inicial: 14-17 min · sin campaña · gancho = un caso concreto ya, sin explicar el formato · suscripción sin estadística, dentro de un comentario · cierre < 30 s · cada toma Atlas = un suceso.
 
 ## En curso
+- **29-dic 17:15:** ✔ 6 animaciones nuevas miradas y corregidas · ✔ 100 fotos de fallout.wiki (`_pegatinas.py`, caras en `pegatinas/_caras.json`, hojas `previews/_todas_1-2.jpg` y `_caras.jpg` miradas) · ✔ 7 tarjetas de comentario · ✔ `efectos.py` + `mg_datos.py` escritos, anclas comprobadas (`_anclas.py`, 0 fallos). ◐ voz en revisión (`_sel.log`) · ◐ clips y Atlas en sus agentes. SIGUE: timeline → clips → «fx hoja» en turno → música → promesas.
 - 29-dic 17:15: ✅ `misiones.md` (15 fichas + 7 reservas) · ✅ `guion.py` (2 604 palabras, ~19 min; intro + p15-p9 = New Vegas para el Atlas) · ✅ 7 comentarios, ninguno repetido · ✅ VOZ 110 frases en `voz/cands/` (3 112 créditos; quedan ~3 081 en la cuenta 4).
 - 29-dic 17:40: ◐ `_sel.sh` en turno (seleccionar → tiempo → beats → idioma_voz; log `_sel.log`) · ◐ subagente clips (`_plan_clips.py`, `_clips_notas.md`) · ◐ subagente Gavilán (`atlas/ESTADO_ATLAS.md`; termina con la toma del gancho en cuadros) · director: animaciones nuevas `nucleo/mg_fo_misiones.py` y `efectos.py`.
 
@@ -28,3 +29,6 @@
 
 ## Falta
 - [ ] misiones · [ ] guion · [ ] comentarios nuevos · [ ] voz · [ ] clips · [ ] Atlas (revisor §R78) · [ ] ≥ 3 animaciones nuevas · [ ] chequeo, MASTER, subida, Studio, miniaturas A/B e idiomas
+
+## Animaciones nuevas (§R48; `nucleo/mg_fo_misiones.py`, datos en `mg_datos.py`)
+`palanca` (p14: una sola palanca, cosecha o familia) · `etiqueta` (p13: 700 chapas → GRATIS) · `menu` (p12: la carta del Ultra-Luxe con los Gunderson) · `placa` (p5: la placa de Danse cae y sale la tuya) · `borrado` (p2: el plan del Instituto se borra solo) · `relicario` (p1: las dos Avery).

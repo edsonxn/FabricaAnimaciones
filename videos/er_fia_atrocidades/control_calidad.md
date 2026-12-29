@@ -17,3 +17,6 @@
 | Miniatura + idiomas + 2 variantes Atlas | ✔ en `salida/` |
 | MASTER | ✔ 19:13, CER 0,0044, mirado entero cada 3,5 s; un clip corregido (Lionel, 5:51) |
 | Subida, Studio y registros | ✔ IpSzh3UTXOY, jue 31-dic 12:01 CDMX; falta solo el comentario fijado cuando sea público |
+| Edson 29-dic: «dices que escuche y hay silencio» | ✔ frase en su sitio, +1,5 dB contra el narrador, medida en el MASTER (`_nivel_citas.py`) |
+| Edson 29-dic: «guácala» con acento en la primera | ✔ regrabada y empalmada (7:22) |
+| Edson 29-dic: escenarios 3D muy básicos | ◐ tomas nuevas del Ajolote en `atlas/final_v2/`, corte mié 30 17:00 |

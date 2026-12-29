@@ -5374,7 +5374,7 @@
     },
     {
      "key": "p4b_6",
-     "texto": "Raúl nos dejó su reseña completa: narración con IA, wakala. Raúl, acabas de enterarte de que tu personaje puede estar peleando y muriendo en la consola de otro, sin que tú toques un botón. Y lo que te da asco es la voz.",
+     "texto": "Raúl nos dejó su reseña completa: narración con IA, guácala. Raúl, acabas de enterarte de que tu personaje puede estar peleando y muriendo en la consola de otro, sin que tú toques un botón. Y lo que te da asco es la voz.",
      "t0": 438.187,
      "t1": 454.894,
      "words": [
@@ -5421,12 +5421,12 @@
       {
        "w": "IA,",
        "s": 441.547,
-       "e": 442.647
+       "e": 442.4
       },
       {
-       "w": "wakala.",
-       "s": 442.647,
-       "e": 443.167
+       "w": "guácala.",
+       "s": 442.537,
+       "e": 443.427
       },
       {
        "w": "Raúl,",

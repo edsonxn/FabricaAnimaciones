@@ -18,7 +18,8 @@ VOZ = dict(motor="elevenlabs", voice_id="HNSF1CTQmub252yhXROX", modelo="eleven_v
            referencia=r"C:\FabricaAnimaciones\canales\muestras_voz\runa_profeta\B_profeta.mp3")
 FONETICA = {"Miquella": "Miquéla"}   # ElevenLabs = nombres TAL CUAL (voz.md 12-nov); solo se añade lo que se oiga mal
 
-MEZCLA = dict()
+# 29-dic: la musica baja 7 dB mientras se oye a Fia (Edson: «dices que escuche y hay silencio»)
+MEZCLA = dict(musica_curva=[(0, 0), (5.6, 0), (5.95, -7), (8.75, -7), (9.4, 0), (1088.2, 0), (1088.6, -7), (1093.5, -7), (1094.3, 0)])
 
 SECUENCIA = dict(
     fuente="yt",
@@ -98,7 +99,7 @@ ESCENAS = [
         "Y sobre esa misma cama hay un vestido blanco. El Vestido de la Consorte de los Finados. Es el uniforme de su oficio, hecho para abrazar a los muertos sin romperlos. El juego no explica qué pasó ahí dentro. Te deja la cama, el padre y el vestido, y que cada uno saque la cuenta.",
         "Quedan tres campeones sin nombre. Y aquí viene lo raro. Según los jugadores que lo han estudiado, si estás en línea, esos tres no son personajes del juego. Son copias de otros jugadores. Gente que también se dejó abrazar.",
         "FromSoftware nunca lo ha confirmado. Pero si es así, ahora mismo puede haber una copia tuya, con tu armadura, defendiendo a Fia en la partida de un desconocido.",
-        "Raúl nos dejó su reseña completa: narración con IA, wakala. Raúl, acabas de enterarte de que tu personaje puede estar peleando y muriendo en la consola de otro, sin que tú toques un botón. Y lo que te da asco es la voz.",
+        "Raúl nos dejó su reseña completa: narración con IA, guácala. Raúl, acabas de enterarte de que tu personaje puede estar peleando y muriendo en la consola de otro, sin que tú toques un botón. Y lo que te da asco es la voz.",
     ]},
     {"id": "p3", "frases": [
         "Número tres. [short pause] La daga que entregaste tú.",

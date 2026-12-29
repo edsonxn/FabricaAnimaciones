@@ -164,7 +164,8 @@ Ficha: `wowhead.com/forever/mx/item=<id>`. Botín, venta y subasta: `foreverdb.n
 - **Por qué D antes que A:** la señal de «premio con su lugar» es más fuerte que la de «no lo vendas»: Rampage «10 Quest Rewards» ×6,1, KadrathReforged «SECRET Rewards» ×6,1 en 3 días y «SECRET Items» ×10,8, Kadrath ×1,4 en 2 días, y PREMIOS ×2,0 en casa; contra ×2,9 · ×1,9 · ×0,9 · ×0,8 · ×0,7 de «no lo vendas».
 - **D. ★ 10 premios escondidos y dónde están:** mismo eje de PREMIOS (objeto + lugar + mapa), con premios NUEVOS y coordenadas en placa. **Variable:** escondido (no lo ve el jugador normal, §R46) en vez de «vale el viaje». 14-17 min, Atlas 20-30 %. Títulos: «10 PREMIOS OCULTOS de WoW Forever y dónde están» · «10 RECOMPENSAS de WoW Forever que casi NADIE recoge».
 - **Riesgos de D:** repetir la fórmula muy pronto (nos acaba de pasar con el oro) y caer en los mismos objetos de Kadrath, que publicó el 27-dic. Por eso: ningún premio repetido de PREMIOS ni de su lista. **Los candidatos aún NO están buscados ni comprobados:** si no salen 10, entra A.
-- **Pendiente que no cambia:** leer ORO 1-30 a las 48 h (31-dic 09:00) antes de cerrar el guion. Estreno propuesto: dom 3-ene 09:00. No se produce sin el «dale» de Edson.
+- **DECIDIDO (29-dic, Edson: «dale, premios ocultos»):** va D, en su propia sesión. A queda de respaldo si no salen 10 premios comprobados; estreno dom 3-ene 09:00 CDMX.
+- **Pendiente que no cambia:** leer ORO 1-30 a las 48 h (31-dic 09:00) antes de cerrar el guion. Estreno propuesto: dom 3-ene 09:00.
 
 ### Los 3 temas (29-dic, corregidos)
 **A. ★ 12 OBJETOS que NUNCA debes vender (recomendado, con condición)**

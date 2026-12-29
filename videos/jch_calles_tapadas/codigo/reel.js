@@ -108,7 +108,7 @@ export async function montar({ F, P, CA, PR, esc, cam, ui, base, voz, mo }) {
     { const on = e === 5, f1 = pr(t, tAc + .2, .7), f2 = eo(pr(t, tLu + .1, .5)); cM[0].pon(on ? 1 : 0); cM[1].pon(on ? f2 : 0); if (on) { const ro = pr(t, tDo - .2, .4); cM[0].tono(f1 > .5 && ro < .5 ? '#19c05b' : '#e0182a'); cM[0].pon(1);
       VM.pon(i => { const q = sM[i]; if (q.k === 0) { const a = pr(t, tAc + .1 + .05 * q.i, .4), b = cae(t, tDo - .2 + .04 * q.i); if (a >= 1 && t < tDo - .2 + .04 * q.i) return null; return a < 1 ? { ...q, y: q.y + 60 * a * a, e: [PA[0], PA[1], PA[2]] } : { ...q, y: q.y + b.y, e: [PA[0], PA[1] * b.s, PA[2]] }; } if (q.k === 1) { const ta = tLu + .15 + .06 * q.i; if (t < ta) return null; const b = cae(t, ta); return { ...q, y: q.y + b.y, e: [PA[0], PA[1] * b.s, PA[2]] }; } const ta = tVu - .2 + .06 * q.i, fu = pr(t, tVu + .75, .45); if (t < ta || fu >= 1) return null; const b = cae(t, ta); return { ...q, x: q.x + 90 * fu, y: q.y + b.y + 70 * Math.sin(fu * 2.4), ry: q.ry + 7 * fu, e: [PA[0], PA[1] * b.s, PA[2]] }; });
       } else VM.pon(() => null); ptsK(on ? eio(pr(t, tDo + .15, .8)) : 0, t); }
-    cV.visible = e === 0 && t > .68 && t < tJu + .3;
+    cV.visible = e === 0 && t > .5 && t < tJu + .3; cV.position.y = qV.y + 3.1 + cae(t, .5, 45).y;
     // carritos
     yo.visible = true; otros.forEach(q => { q.visible = false; });
     if (e === 0) yo.va(vV, 40 + 66 * eo(pr(t, 0, .8)) - 15 * eio(pr(t, .95, .45)) + 90 * eio(pr(t, tJu + .6, 1.3)), mez(3.4, 26, lj), t, 1.2 * (1 - lj), mez(.5, 10, lj)); else if (jue) yo.va(vV, vV.largo * (.5 + .5 * Math.sin((t - c6) * .62 - .6)), 24, t, 0, 9);

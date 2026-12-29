@@ -77,3 +77,4 @@
 - 19:52: Studio: 6 miniaturas por idioma ✔ (recargado).
 - 19:55: ✔ Studio completo (anuncios + mid-roll, cuestionario, 0 reclamaciones, 6 miniaturas por idioma, pantalla final 17:47-18:04, A/B guardado) y registrado en canal, BITACORA y tabla A/B.
 - Lección: el OCR del chequeo no ve un letrero ajeno de 0,1 s al final de un tramo: `TRpipZWeOrI` trae texto en 4-8, 17-43 y 59+ s. Mirar el ÚLTIMO cuadro de cada tramo, no solo el centro.
+- 29-dic 15:45: PUBLICADO por Edson a mano (era mié 30-dic 12:07). Comprobado 15:46: público, anuncios «Activada», A/B de miniatura «En curso…».

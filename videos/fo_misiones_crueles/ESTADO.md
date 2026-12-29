@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. -->
 - canal: radio_yermo · estreno sáb 2-ene-2027 12:05 CDMX (18:05Z)
 - estilo: secuencia_yt (receta de Tamriel, Profeta con filtro de radio) + Kit Atlas Pip-Boy 20-30 % → docs/estilo_secuencia_yt.md, canales/formula/radio_yermo.md
-- etapa: misiones (buscar y comprobar)
-- siguiente: `misiones.md` (15 elegidas de ~20) → guion → voz
+- etapa: guion listo; grabando voz
+- siguiente: voz → seleccionar + tiempo + idioma_voz (por turno) → clips → Atlas p15-p9
 
 ## Sesiones
 - alias: «el de Radio Yermo», «misiones crueles» · director: hilo de Tlacuache (la app no abre sesiones aparte mientras Edson va por Remote Control con recordatorios activos)
@@ -14,10 +14,13 @@
 - Fecha: MALVADOS se adelantó a hoy 15:45 → 72 h se cumplen vie 1-ene 15:45; se guarda la hora del canal: sáb 2-ene 12:05.
 - Vetados: los 15 villanos de fo_malvados_15 como protagonistas, y lo ya contado en videos/fo_*.
 - New Vegas primero (puestos 15-10): es el único instalado para el Atlas y ahí se carga el 3D. FO4 en los puestos altos.
-- 14-17 min · sin campaña · gancho = un caso concreto ya, sin explicar el formato · suscripción sin estadística, dentro de un comentario · cierre < 30 s · cada toma Atlas = un suceso.
+- Duración final ~19 min (el plan era 14-17; malvados duró 18). n.º 1 = Avery: solo se tocó en una frase de fo_commonwealth_despues. Gancho = el perro Rey, cortado antes del daño.
+- Ninguna frase manda ESCUCHAR nada (Edson, 29-dic, por el fallo de Fia).
+- ElevenLabs: la cuenta 4 tenía 6 190 créditos el 29-dic y renueva el 16-ene; alcanza justo para este y wow_premios_ocultos.
+- Plan inicial: 14-17 min · sin campaña · gancho = un caso concreto ya, sin explicar el formato · suscripción sin estadística, dentro de un comentario · cierre < 30 s · cada toma Atlas = un suceso.
 
 ## En curso
-- 29-dic: agente Opus buscando y comprobando misiones → `misiones.md`.
+- 29-dic 17:15: ✅ `misiones.md` (15 fichas + 7 reservas) · ✅ `guion.py` (2 604 palabras, ~19 min; intro + p15-p9 = New Vegas para el Atlas) · ✅ 7 comentarios, ninguno repetido · ◐ `voz` corriendo (`_voz.log`, cuenta 4).
 
 ## Hecho
 - Carpeta creada.

@@ -12,7 +12,7 @@ Pedido (29-dic, textual): «mejor hagamos uno de las calles tapadas el problema 
 - [x] Sonidos (`sfx_eleven.resolver`; `fab.py sfx` no sirve aquí: pide `bpm`) y `codigo/musica.py`
 - [ ] `render.py --revisa` = 0
 - [x] MASTER 13:39 (58.5 s, 0 fallos en la revisión, detectores limpios); 1.ª mezcla tapaba «Juchipila» y «manejas» con la valla → sonidos bajados y vuelto a oír: 7/7 frases enteras. Copia: `_subir_fb/jch_calles_tapadas_fb.mp4`
-- [ ] ⏸ ENSEÑADO a Edson 29-dic ~13:45: ESPERA SU SÍ para publicar en su perfil personal
+- [x] ✔ PUBLICADO 29-dic-2026 en el perfil personal con su sí («Sí, publícalo»): https://www.facebook.com/reel/1551059370270755 · público, 58.5 s, con sonido (medido en el reel), portada «CERRADAS», etiqueta de IA apagada, sin grupos ni promoción. Se subió por el navegador de la app (los dos Chrome estaban sin sesión de Facebook).
 - [x] `salida/post_facebook.md` (borrador). Publicar SOLO con otro sí de Edson
 - Voz → tiempos → `codigo/reel.js`
 - `codigo/rutas.py`: ruta más corta por calles reales con tramos cerrados = la vuelta de más en metros. Los datos solo traen sentido en 37 vías: el desvío se dice «por lo menos» o se comprueba con él.

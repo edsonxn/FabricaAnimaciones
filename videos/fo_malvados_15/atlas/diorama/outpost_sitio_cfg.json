@@ -1,0 +1,30 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/fo/mal_outpost_wl.json"
+ ],
+ "centro": [
+  -81000,
+  -101000
+ ],
+ "uv": [
+  0.30044,
+  0.8935
+ ],
+ "k": 0.004,
+ "D": 100,
+ "radio": 2700,
+ "caja_m": 3645.0000000000005,
+ "exag": 1.0,
+ "zocalo": 0.35,
+ "salida": "videos/fo_malvados_15/atlas/diorama/outpost_sitio",
+ "px": 768,
+ "semilla": 5,
+ "ruido": 0.07,
+ "paleta": {
+  "pasto": "#b49a6a",
+  "tierra": "#8c7350",
+  "roca": "#6e5c49",
+  "nieve": "#ffffff",
+  "nieve_z": null
+ }
+}

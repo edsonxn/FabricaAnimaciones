@@ -1,6 +1,16 @@
 # Fórmula — Radio Yermo (`radio_yermo`, Fallout)
 
-## FÓRMULA VIGENTE — 2026-12-24 (tema del 26-dic; lo del 19-dic sigue valiendo en todo lo demás)
+## FÓRMULA VIGENTE — 2026-12-28 (tema del 30-dic; manda sobre las de abajo en lo que toca)
+**Lo nuestro (28-dic): 3 040 subs, 331 116 vistas.** Refugios MALVADOS 80 490 (×2,27 sobre la mediana) · NUNCA FO4 57 329 (×1,61) · ENEMIGOS 44 819 (×1,3) · Commonwealth 44 001 · ARMAS 14 381 en 5 días · SECRETOS 8 367 en 2 días · 100 DÍAS 8 265 (×0,22, el más flojo) . Revisión de retención: `canales/analisis/radio_yermo/2026-12-28.md`.
+**Fuera (60 días):** AtlasOcioso, ranking de protagonistas, ES ×5,7 (88 mil) · Nukewar, historia de Fallout 1, ES ×12,4 (129 mil en ~9 días) · AltFall, refugios malvados ×10,3 · Centhanos España ×9,2. Sin límite de fecha, «los más malvados» funciona en 4+ canales: Diegmega FO3 90 mil, crow IN chains 72 mil, outsidexbox 423 mil, RadKing 595 mil.
+**Lecciones nuevas:** (1) lo que retiene es una PERSONA con un giro; lo que echa a la gente es una lista de datos o de horas; (2) la petición de suscripción con estadística pierde 7,2 pp/min: va dentro de un comentario y corta; (3) la toma Atlas que solo describe un sitio pierde (8,05 contra 1,76): cada toma, un suceso; (4) tarjetas de comentarios ×0,56: siguen.
+**Tres temas:**
+1. **«Los 15 personajes más MALVADOS de Fallout»** ← ELEGIDO (`fo_malvados_15`): junta nuestra palabra ganadora (MALVADOS) con el formato que despega fuera (ranking de personajes) y con lo que retiene (historias de una persona).
+2. «Las 15 MISIONES más CRUELES de Fallout» (fuera: El Gerber, peores decisiones de FO4, 283 mil; Constellations 149 mil).
+3. «Las 15 cosas que NUNCA debes hacer en New Vegas» (NUNCA ×1,61 nuestro; riesgo: NV solo se reparte poco).
+**Hipótesis a medir a los 7 días:** (1) el gancho de la viejita con el recibo pasa de .80 a los 30 s; (2) MALVADOS vuelve a repartir por encima de ×1,3; (3) la suscripción sin estadística baja de 3 pp/min.
+
+## FÓRMULA — 2026-12-24 (tema del 26-dic; lo del 19-dic sigue valiendo en todo lo demás)
 **Lo nuestro (24-dic): 2 800 subs, 298 354 vistas.** 28 d: 280 167 vistas, 46,8 % visto, +2 795/−161 subs, 2 455,19 MXN; 5 % de las vistas son de suscritos (13 933). Refugios 75 685 · NUNCA 53 740 · ENEMIGOS 43 963 · Commonwealth 40 625 · Lugares 15 092 · ARMAS 9 217 en ~1 día · 100 DÍAS 7 113 en 4 días.
 **Fuera:** shorts de Thomas Xplores de cosas ENTERRADAS en Fallout (×51, ×35, ×16, ×7) y su serie «What You Missed» (×5) → «lo que tuviste enfrente y no viste».
 **Tema elegido:** «Los 15 SECRETOS de Fallout que se te pasaron» (`fo_secretos_15`, 44 caracteres, lista mixta de 14-16 min). Orden: NV de 15 a 10 (ahí va el Atlas), FO3 9-7, FO4 6-2, y el n.º 1 = el tren que es una prenda, que también abre el video.

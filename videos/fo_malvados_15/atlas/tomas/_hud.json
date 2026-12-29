@@ -1,0 +1,971 @@
+{
+ "T1": [
+  {
+   "tipo": "zona",
+   "t": 32.405,
+   "texto": "NOVAC"
+  },
+  {
+   "tipo": "anio",
+   "t": 32.405,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "jeannie",
+   "t0": 34.515,
+   "t1": 38.736000000000004,
+   "titulo": "Jeannie May Crawford",
+   "sub": "Dueña del motel Dino Dee-Lite",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "carla",
+   "t0": 43.406,
+   "t1": 44.885999999999996,
+   "titulo": "Carla",
+   "sub": "La esposa de Boone",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "boone",
+   "t0": 45.035999999999994,
+   "t1": 46.676,
+   "titulo": "Craig Boone",
+   "sub": "Francotirador, turno de noche",
+   "largo": 40
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cactus",
+   "t0": 50.086,
+   "t1": 53.607,
+   "titulo": "Flor de cactus",
+   "sub": "Muy bonita; no te acerques",
+   "largo": 60,
+   "lado": "abajo"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "esclavista",
+   "t0": 55.027,
+   "t1": 58.607,
+   "titulo": "Esclavistas",
+   "sub": "La Legión de César",
+   "largo": 50,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "carla_b",
+   "t0": 58.517,
+   "t1": 59.946999999999996,
+   "titulo": "Solo a Carla",
+   "largo": 60
+  },
+  {
+   "tipo": "recibo",
+   "t0": 64.708,
+   "t1": 73.48899999999999,
+   "xy": [
+    1180,
+    130
+   ],
+   "titulo": "RECIBO DE COMPRA",
+   "sub": "La Legión · Novac",
+   "filas": [
+    [
+     65.068,
+     "CARLA BOONE",
+     1000
+    ],
+    [
+     67.04799999999999,
+     "SU BEBÉ",
+     500
+    ],
+    [
+     70.688,
+     "SI SOBREVIVE",
+     500
+    ]
+   ],
+   "clave": 2
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "boina",
+   "t0": 80.909,
+   "t1": 81.92899999999999,
+   "titulo": "La boina de Boone",
+   "sub": "La señal",
+   "largo": 50
+  },
+  {
+   "tipo": "recibo",
+   "t0": 85.76,
+   "t1": 89.745,
+   "xy": [
+    1060,
+    130
+   ],
+   "titulo": "RECIBO DE COMPRA",
+   "sub": "La Legión · Novac",
+   "filas": [
+    [
+     85.98,
+     "CARLA BOONE",
+     1000
+    ],
+    [
+     86.07000000000001,
+     "SU BEBÉ",
+     500
+    ],
+    [
+     86.16000000000001,
+     "SI SOBREVIVE",
+     500
+    ]
+   ],
+   "clave": 2,
+   "sello": [
+    88.34,
+    "SIN DEVOLUCIONES"
+   ]
+  }
+ ],
+ "T2": [
+  {
+   "tipo": "zona",
+   "t": 90.14999999999999,
+   "texto": "CRIMSON CARAVAN"
+  },
+  {
+   "tipo": "anio",
+   "t": 90.14999999999999,
+   "valor": 2281
+  },
+  {
+   "tipo": "anio",
+   "t": 104.913,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "alice",
+   "t0": 91.5,
+   "t1": 96.482,
+   "titulo": "Alice McLafferty",
+   "sub": "Jefa de la Crimson Caravan",
+   "largo": 60
+  },
+  {
+   "tipo": "competencia",
+   "t0": 100.11200000000001,
+   "t1": 111.913,
+   "xy": [
+    1250,
+    130
+   ],
+   "titulo": "LA COMPETENCIA",
+   "filas": [
+    [
+     100.412,
+     106.783,
+     "CASSIDY"
+    ],
+    [
+     100.662,
+     108.783,
+     "GRIFFIN"
+    ],
+    [
+     100.912,
+     110.783,
+     "DURABLE DUNN"
+    ]
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "car0",
+   "t0": 105.983,
+   "t1": 107.333,
+   "titulo": "Caravanas Cassidy",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "car1",
+   "t0": 108.083,
+   "t1": 109.283,
+   "titulo": "Mercancías Griffin",
+   "largo": 60
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "car2",
+   "t0": 110.133,
+   "t1": 111.493,
+   "titulo": "Caravana Durable Dunn",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 111.713,
+   "texto": "CARAVANA DE GRIFFIN"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "mc",
+   "t0": 115.063,
+   "t1": 117.351,
+   "titulo": "Tres montones",
+   "sub": "Los hombres de Griffin",
+   "largo": 70
+  },
+  {
+   "tipo": "zona",
+   "t": 117.351,
+   "texto": "EL MOJAVE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "unica",
+   "t0": 125.931,
+   "t1": 127.283,
+   "titulo": "Crimson Caravan",
+   "sub": "La única que queda",
+   "largo": 60
+  },
+  {
+   "tipo": "zona",
+   "t": 129.573,
+   "texto": "PUESTO DEL MOJAVE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cass",
+   "t0": 130.223,
+   "t1": 132.613,
+   "titulo": "Cass",
+   "sub": "Rose de Sharon Cassidy",
+   "largo": 60
+  },
+  {
+   "tipo": "contrato",
+   "t0": 130.53300000000002,
+   "t1": 139.409,
+   "xy": [
+    1230,
+    150
+   ],
+   "titulo": "CONTRATO",
+   "filas": [
+    [
+     130.633,
+     "SE COMPRA",
+     "EL NOMBRE",
+     0
+    ],
+    [
+     132.213,
+     "EMPRESA",
+     "CARAVANAS CASSIDY",
+     0
+    ],
+    [
+     137.723,
+     "ESTADO",
+     "HECHA CENIZAS",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 150.74900000000002,
+   "texto": "CRIMSON CARAVAN"
+  },
+  {
+   "tipo": "sella",
+   "t0": 155.379,
+   "t1": 156.81000000000003,
+   "texto": "COMPETENCIA: REDUCIDA",
+   "xy": [
+    470,
+    330
+   ],
+   "tam": 74,
+   "giro": -4
+  }
+ ],
+ "T3": [
+  {
+   "tipo": "zona",
+   "t": 157.65,
+   "texto": "CAMPAMENTO McCARRAN"
+  },
+  {
+   "tipo": "anio",
+   "t": 157.65,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "base",
+   "t0": 161.82999999999998,
+   "t1": 166.23,
+   "titulo": "Campamento McCarran",
+   "sub": "Base de la RNC",
+   "largo": 70
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "base",
+   "t0": 166.28,
+   "t1": 167.07,
+   "titulo": "Un espía",
+   "sub": "Aquí adentro",
+   "largo": 70,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cesar",
+   "t0": 167.47,
+   "t1": 169.53,
+   "titulo": "La Legión",
+   "sub": "Se entera de todo",
+   "largo": 20,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hsu",
+   "t0": 170.19,
+   "t1": 171.95,
+   "titulo": "Coronel Hsu",
+   "largo": 55
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "curtis",
+   "t0": 171.6,
+   "t1": 173.12800000000001,
+   "titulo": "Capitán Curtis",
+   "sub": "Le toca buscar al espía",
+   "largo": 55
+  },
+  {
+   "tipo": "zona",
+   "t": 178.988,
+   "texto": "TORRE DE CONTROL"
+  },
+  {
+   "tipo": "reloj",
+   "t0": 179.088,
+   "t1": 182.608,
+   "xy": [
+    1490,
+    130
+   ],
+   "de": 1438,
+   "a": 1495,
+   "llega": 180.56799999999998
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ventana",
+   "t0": 183.948,
+   "t1": 185.268,
+   "titulo": "Radio encendida",
+   "sub": "La torre, 00:55",
+   "largo": 70,
+   "color": "#ffcf6a"
+  },
+  {
+   "tipo": "expediente",
+   "t0": 186.968,
+   "t1": 191.44799999999998,
+   "xy": [
+    1330,
+    130
+   ],
+   "junta": 188.718,
+   "nombre": [
+    190.19799999999998,
+    "PICUS"
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 195.66000000000003,
+   "texto": "MONORRIEL AL STRIP"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "bomba",
+   "t0": 197.01,
+   "t1": 198.42,
+   "titulo": "Bomba en el ducto",
+   "sub": "Tren lleno de soldados",
+   "largo": 70,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "zona",
+   "t": 202.43999999999997,
+   "texto": "BARRACAS DE McCARRAN"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "crenshaw",
+   "t0": 203.58999999999997,
+   "t1": 207.1,
+   "titulo": "Soldado Crenshaw",
+   "sub": "El bromista",
+   "largo": 12,
+   "sube": -50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "baul",
+   "t0": 206.63,
+   "t1": 207.6,
+   "titulo": "Su baúl",
+   "sub": "Piezas plantadas",
+   "largo": 60,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "sella",
+   "t0": 209.75,
+   "t1": 211.381,
+   "texto": "CULPABLE IDEAL",
+   "xy": [
+    960,
+    200
+   ],
+   "tam": 78,
+   "giro": -4
+  },
+  {
+   "tipo": "zona",
+   "t": 211.331,
+   "texto": "CAMPAMENTO McCARRAN"
+  },
+  {
+   "tipo": "sella",
+   "t0": 215.911,
+   "t1": 217.052,
+   "texto": "CASO RESUELTO",
+   "xy": [
+    1400,
+    250
+   ],
+   "tam": 88,
+   "giro": -6,
+   "color": "#8dffa0"
+  }
+ ],
+ "T4": [
+  {
+   "tipo": "zona",
+   "t": 217.65,
+   "texto": "EL STRIP DE NEW VEGAS"
+  },
+  {
+   "tipo": "anio",
+   "t": 217.65,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gom",
+   "t0": 220.5,
+   "t1": 222.552,
+   "titulo": "Gomorra",
+   "sub": "El casino de los Omertas",
+   "largo": 20,
+   "sube": -20,
+   "color": "#ff8a5a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "gom",
+   "t0": 228.462,
+   "t1": 229.913,
+   "titulo": "La otra mitad del plan",
+   "largo": 60,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "zona",
+   "t": 229.713,
+   "texto": "PUERTA DE GOMORRA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nero",
+   "t0": 230.213,
+   "t1": 232.09300000000002,
+   "titulo": "Nero",
+   "sub": "Jefe de los Omertas",
+   "largo": 55
+  },
+  {
+   "tipo": "nomina",
+   "t0": 232.193,
+   "t1": 235.223,
+   "xy": [
+    1290,
+    130
+   ],
+   "titulo": "PAGOS DE CÉSAR",
+   "marcas": [
+    232.44,
+    232.86,
+    233.27,
+    233.68,
+    234.1,
+    234.51
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 235.073,
+   "texto": "EL MOJAVE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "presa",
+   "t0": 237.313,
+   "t1": 239.173,
+   "titulo": "Presa Hoover",
+   "sub": "El día de la batalla",
+   "largo": 70
+  },
+  {
+   "tipo": "zona",
+   "t": 239.173,
+   "texto": "EL STRIP DE NEW VEGAS"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tops",
+   "t0": 239.833,
+   "t1": 242.367,
+   "titulo": "The Tops",
+   "largo": 45,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "l38",
+   "t0": 240.383,
+   "t1": 242.367,
+   "titulo": "Lucky 38",
+   "largo": 55,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "ultra",
+   "t0": 240.933,
+   "t1": 242.367,
+   "titulo": "Ultra-Luxe",
+   "largo": 45,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "zona",
+   "t": 248.70700000000002,
+   "texto": "EL STRIP DE NEW VEGAS"
+  },
+  {
+   "tipo": "cuenta_gas",
+   "t0": 249.05700000000002,
+   "t1": 257.04699999999997,
+   "xy": [
+    1350,
+    130
+   ],
+   "filas": [
+    [
+     249.107,
+     "QUE ALGO EXPLOTE",
+     0
+    ],
+    [
+     250.15699999999998,
+     "MUCHA GENTE",
+     1
+    ],
+    [
+     251.907,
+     "UN ÁREA GRANDE",
+     1
+    ],
+    [
+     253.24699999999999,
+     "POCO TIEMPO",
+     1
+    ],
+    [
+     255.627,
+     "GAS DE CLORO",
+     1
+    ]
+   ]
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "tanque",
+   "t0": 257.397,
+   "t1": 260.63599999999997,
+   "titulo": "El cloro",
+   "sub": "Salió del Ultra-Luxe",
+   "largo": 60,
+   "color": "#e6ee5a"
+  },
+  {
+   "tipo": "zona",
+   "t": 262.246,
+   "texto": "PUERTA DE GOMORRA"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sal",
+   "t0": 264.006,
+   "t1": 266.366,
+   "titulo": "Big Sal",
+   "sub": "Su socio",
+   "largo": 50
+  },
+  {
+   "tipo": "dialogo",
+   "t0": 266.116,
+   "t1": 268.63599999999997,
+   "opciones": [
+    "Me equivoqué de casino.",
+    "[MENTIRA] Nero me mandó matarte."
+   ],
+   "elige": 1,
+   "t_elige": 266.796
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sal",
+   "t0": 268.88599999999997,
+   "t1": 269.766,
+   "titulo": "Pruebas pedidas: 0",
+   "largo": 50,
+   "color": "#ffcf6a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "sal",
+   "t0": 270.296,
+   "t1": 273.788,
+   "titulo": "«Sabía que este día…»",
+   "sub": "Big Sal, sin sorpresa",
+   "largo": 50,
+   "color": "#ffcf6a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "nero_b",
+   "t0": 273.478,
+   "t1": 275.828,
+   "titulo": "Nero",
+   "sub": "Ya se enteró",
+   "largo": 55,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "sella",
+   "t0": 275.878,
+   "t1": 276.841,
+   "texto": "SOCIOS DE TODA LA VIDA",
+   "xy": [
+    960,
+    200
+   ],
+   "tam": 76,
+   "giro": -4
+  }
+ ],
+ "T5": [
+  {
+   "tipo": "zona",
+   "t": 277.59200000000004,
+   "texto": "PRESA HOOVER"
+  },
+  {
+   "tipo": "anio",
+   "t": 277.59200000000004,
+   "valor": 2281
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "presa",
+   "t0": 281.509,
+   "t1": 283.139,
+   "titulo": "Presa Hoover",
+   "sub": "De este lado, la RNC",
+   "largo": 70
+  },
+  {
+   "tipo": "zona",
+   "t": 283.189,
+   "texto": "CAMPAMENTO DEL LEGADO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lanius",
+   "t0": 284.19899999999996,
+   "t1": 287.54900000000004,
+   "titulo": "Legado Lanius",
+   "sub": "El general de César",
+   "largo": 55,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "cota",
+   "t0": 288.519,
+   "t1": 291.086,
+   "de": "esp0",
+   "a": "esp1",
+   "texto": "ESPADA: 94 % DE TU ALTURA"
+  },
+  {
+   "tipo": "zona",
+   "t": 293.386,
+   "texto": "ARIZONA"
+  },
+  {
+   "tipo": "anio",
+   "t": 293.386,
+   "valor": null
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cerco",
+   "t0": 295.166,
+   "t1": 296.226,
+   "titulo": "La Legión",
+   "sub": "Por los cuatro lados",
+   "largo": 30,
+   "lado": "abajo",
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "cacique",
+   "t0": 296.37600000000003,
+   "t1": 299.916,
+   "titulo": "El jefe",
+   "sub": "Se rinde para salvarlos",
+   "sube": -410,
+   "lado": "abajo",
+   "largo": 10
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hide",
+   "t0": 300.01599999999996,
+   "t1": 301.326,
+   "titulo": "Su mejor guerrero",
+   "sube": -540,
+   "lado": "abajo",
+   "largo": 10,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "cuenta_quince",
+   "t0": 301.62600000000003,
+   "t1": 304.36,
+   "xy": [
+    1290,
+    130
+   ],
+   "titulo": "DE LOS SUYOS",
+   "marcas": [
+    301.526,
+    301.576,
+    301.626,
+    301.676,
+    301.726,
+    301.776,
+    301.826,
+    301.876,
+    301.926,
+    301.976,
+    302.026,
+    302.076,
+    302.126,
+    302.176,
+    302.226
+   ]
+  },
+  {
+   "tipo": "zona",
+   "t": 304.15999999999997,
+   "texto": "EL FUERTE DE CÉSAR"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hide2",
+   "t0": 304.7,
+   "t1": 306.7,
+   "titulo": "Lo curan",
+   "largo": 50
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "casco",
+   "t0": 306.75,
+   "t1": 309.77,
+   "titulo": "Un casco nuevo",
+   "sub": "A cambio de su lealtad",
+   "largo": 22,
+   "color": "#ffcf6a"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lan2",
+   "t0": 309.92,
+   "t1": 312.14,
+   "titulo": "Lanius",
+   "sub": "Con una condición",
+   "largo": 12,
+   "sube": -55,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "zona",
+   "t": 316.594,
+   "texto": "CAMPAMENTO DEL LEGADO"
+  },
+  {
+   "tipo": "anio",
+   "t": 316.594,
+   "valor": 2281
+  },
+  {
+   "tipo": "uno_de_diez",
+   "t0": 319.214,
+   "t1": 324.43399999999997,
+   "xy": [
+    560,
+    118
+   ],
+   "titulo": "UNO DE CADA DIEZ",
+   "cual": 6,
+   "corre": 320.174,
+   "cae": 321.514
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "diez",
+   "t0": 324.534,
+   "t1": 326.51399999999995,
+   "titulo": "Sus compañeros",
+   "sub": "Los que dan los golpes",
+   "largo": 60,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "zona",
+   "t": 333.459,
+   "texto": "EL MOJAVE"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "hoover",
+   "t0": 334.679,
+   "t1": 335.959,
+   "titulo": "Tomar la presa: SÍ",
+   "largo": 60,
+   "color": "#8dffa0"
+  },
+  {
+   "tipo": "abasto",
+   "t0": 335.659,
+   "t1": 338.90900000000005,
+   "xy": [
+    1330,
+    130
+   ],
+   "titulo": "LO QUE HAY DETRÁS",
+   "filas": [
+    [
+     336.479,
+     "AGUA"
+    ],
+    [
+     336.779,
+     "COMIDA"
+    ],
+    [
+     337.079,
+     "TROPA"
+    ]
+   ],
+   "dura": 1.3
+  },
+  {
+   "tipo": "zona",
+   "t": 338.759,
+   "texto": "CAMPAMENTO DEL LEGADO"
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lan4",
+   "t0": 339.35900000000004,
+   "t1": 339.959,
+   "titulo": "El Monstruo del Este",
+   "largo": 50,
+   "color": "#ff5a48"
+  },
+  {
+   "tipo": "dialogo",
+   "t0": 339.60900000000004,
+   "t1": 341.40900000000005,
+   "opciones": [
+    "[CONVERSACIÓN 100] No vas a poder mantenerla."
+   ],
+   "elige": 0,
+   "t_elige": 339.909,
+   "ancho": 1180,
+   "y": 100
+  },
+  {
+   "tipo": "marcador",
+   "ancla": "lan4",
+   "t0": 341.309,
+   "t1": 342.809,
+   "titulo": "Se retira",
+   "sub": "Con todo su ejército",
+   "largo": 50,
+   "color": "#8dffa0"
+  },
+  {
+   "tipo": "sella",
+   "t0": 345.74199999999996,
+   "t1": 347.676,
+   "texto": "VENCIDO POR LA LOGÍSTICA",
+   "xy": [
+    960,
+    200
+   ],
+   "tam": 76,
+   "giro": -4,
+   "color": "#8dffa0"
+  }
+ ]
+}

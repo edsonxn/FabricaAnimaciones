@@ -1,0 +1,31 @@
+{
+ "_nota": "15-dic-2026 · PARÁMETROS COMPARTIDOS de las 11 tomas (excepción a §R54: el visto bueno de T1 llega con las demás tomas ya hechas). La respuesta del usuario sobre T1 se aplica AQUÍ, y luego basta volver a correr tomas.py + render/hud: nada se reescribe a mano. Valores neutros = como está hoy.",
+ "paleta": {
+  "AMBAR": "#ffc04a",
+  "ROJO": "#c0302a",
+  "CIAN": "#58d6ff",
+  "ACERO": "#9fd0ff",
+  "OXIDO": "#e07b39",
+  "NARANJA": "#ffb347",
+  "ACIDO": "#9dff3a",
+  "MAGENTA": "#ff5fa2",
+  "FOSFORO": "#7dff8a"
+ },
+ "camara": {
+  "_nota": "dist ×dist_k (más lejos > 1) · incl + incl_suma (grados, más cenital > 0) · giro ×giro_k (0 = sin giro) · ritmo < 1: cada movimiento de cámara dura esa fracción de su tramo y el resto se queda quieta (cámara más ágil); 1 = como hoy",
+  "dist_k": 1.0,
+  "incl_suma": 0,
+  "giro_k": 1.0,
+  "ritmo": 1.0
+ },
+ "hud": {
+  "_nota": "escala_texto: tamaño de todas las letras del HUD · placa: opacidad (0-255) del fondo de marcadores y avisos · mayusculas: todos los rótulos en MAYÚSCULAS · placa_sub: opacidad de la placa del SUBTÍTULO de los marcadores (15-dic §R72: sin placa no se leía sobre los edificios)",
+  "escala_texto": 1.0,
+  "placa": 170,
+  "mayusculas": true,
+  "placa_sub": 235
+ },
+ "rotulos": {
+  "_nota": "texto exacto → texto nuevo, en TODAS las tomas (p. ej. «SEÑOR FOX»: «EL SEÑOR FOX»)"
+ }
+}

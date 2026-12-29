@@ -1,0 +1,485 @@
+{
+ "_tiempos": "global",
+ "T1": [
+  [
+   32.405,
+   "anio 2281"
+  ],
+  [
+   32.405,
+   "zona NOVAC"
+  ],
+  [
+   34.515,
+   "marcador Jeannie May Crawford"
+  ],
+  [
+   43.406,
+   "marcador Carla"
+  ],
+  [
+   45.036,
+   "marcador Craig Boone"
+  ],
+  [
+   50.086,
+   "marcador Flor de cactus"
+  ],
+  [
+   55.027,
+   "marcador Esclavistas"
+  ],
+  [
+   58.517,
+   "marcador Solo a Carla"
+  ],
+  [
+   64.708,
+   "recibo RECIBO DE COMPRA"
+  ],
+  [
+   65.068,
+   "recibo · CARLA BOONE"
+  ],
+  [
+   67.048,
+   "recibo · SU BEBÉ"
+  ],
+  [
+   70.688,
+   "recibo · SI SOBREVIVE"
+  ],
+  [
+   80.909,
+   "marcador La boina de Boone"
+  ],
+  [
+   85.76,
+   "recibo RECIBO DE COMPRA"
+  ],
+  [
+   85.98,
+   "recibo · CARLA BOONE"
+  ],
+  [
+   86.07,
+   "recibo · SU BEBÉ"
+  ],
+  [
+   86.16,
+   "recibo · SI SOBREVIVE"
+  ]
+ ],
+ "T2": [
+  [
+   90.15,
+   "anio 2281"
+  ],
+  [
+   90.15,
+   "zona CRIMSON CARAVAN"
+  ],
+  [
+   91.5,
+   "marcador Alice McLafferty"
+  ],
+  [
+   100.112,
+   "competencia LA COMPETENCIA"
+  ],
+  [
+   100.412,
+   "competencia · CASSIDY"
+  ],
+  [
+   100.662,
+   "competencia · GRIFFIN"
+  ],
+  [
+   100.912,
+   "competencia · DURABLE DUNN"
+  ],
+  [
+   104.913,
+   "anio 2281"
+  ],
+  [
+   105.983,
+   "marcador Caravanas Cassidy"
+  ],
+  [
+   108.083,
+   "marcador Mercancías Griffin"
+  ],
+  [
+   110.133,
+   "marcador Caravana Durable Dunn"
+  ],
+  [
+   111.713,
+   "zona CARAVANA DE GRIFFIN"
+  ],
+  [
+   115.063,
+   "marcador Tres montones"
+  ],
+  [
+   117.351,
+   "zona EL MOJAVE"
+  ],
+  [
+   125.931,
+   "marcador Crimson Caravan"
+  ],
+  [
+   129.573,
+   "zona PUESTO DEL MOJAVE"
+  ],
+  [
+   130.223,
+   "marcador Cass"
+  ],
+  [
+   130.533,
+   "contrato CONTRATO"
+  ],
+  [
+   130.633,
+   "contrato · SE COMPRA"
+  ],
+  [
+   132.213,
+   "contrato · EMPRESA"
+  ],
+  [
+   137.723,
+   "contrato · ESTADO"
+  ],
+  [
+   150.749,
+   "zona CRIMSON CARAVAN"
+  ],
+  [
+   155.379,
+   "sella COMPETENCIA: REDUCIDA"
+  ]
+ ],
+ "T3": [
+  [
+   157.65,
+   "anio 2281"
+  ],
+  [
+   157.65,
+   "zona CAMPAMENTO McCARRAN"
+  ],
+  [
+   161.83,
+   "marcador Campamento McCarran"
+  ],
+  [
+   166.28,
+   "marcador Un espía"
+  ],
+  [
+   167.47,
+   "marcador La Legión"
+  ],
+  [
+   170.19,
+   "marcador Coronel Hsu"
+  ],
+  [
+   171.6,
+   "marcador Capitán Curtis"
+  ],
+  [
+   178.988,
+   "zona TORRE DE CONTROL"
+  ],
+  [
+   179.088,
+   "reloj "
+  ],
+  [
+   183.948,
+   "marcador Radio encendida"
+  ],
+  [
+   186.968,
+   "expediente "
+  ],
+  [
+   195.66,
+   "zona MONORRIEL AL STRIP"
+  ],
+  [
+   197.01,
+   "marcador Bomba en el ducto"
+  ],
+  [
+   202.44,
+   "zona BARRACAS DE McCARRAN"
+  ],
+  [
+   203.59,
+   "marcador Soldado Crenshaw"
+  ],
+  [
+   206.63,
+   "marcador Su baúl"
+  ],
+  [
+   209.75,
+   "sella CULPABLE IDEAL"
+  ],
+  [
+   211.331,
+   "zona CAMPAMENTO McCARRAN"
+  ],
+  [
+   215.911,
+   "sella CASO RESUELTO"
+  ]
+ ],
+ "T4": [
+  [
+   217.65,
+   "anio 2281"
+  ],
+  [
+   217.65,
+   "zona EL STRIP DE NEW VEGAS"
+  ],
+  [
+   220.5,
+   "marcador Gomorra"
+  ],
+  [
+   228.462,
+   "marcador La otra mitad del plan"
+  ],
+  [
+   229.713,
+   "zona PUERTA DE GOMORRA"
+  ],
+  [
+   230.213,
+   "marcador Nero"
+  ],
+  [
+   232.193,
+   "nomina PAGOS DE CÉSAR"
+  ],
+  [
+   235.073,
+   "zona EL MOJAVE"
+  ],
+  [
+   237.313,
+   "marcador Presa Hoover"
+  ],
+  [
+   239.173,
+   "zona EL STRIP DE NEW VEGAS"
+  ],
+  [
+   239.833,
+   "marcador The Tops"
+  ],
+  [
+   240.383,
+   "marcador Lucky 38"
+  ],
+  [
+   240.933,
+   "marcador Ultra-Luxe"
+  ],
+  [
+   248.707,
+   "zona EL STRIP DE NEW VEGAS"
+  ],
+  [
+   249.057,
+   "cuenta_gas "
+  ],
+  [
+   249.107,
+   "cuenta_gas · QUE ALGO EXPLOTE"
+  ],
+  [
+   250.157,
+   "cuenta_gas · MUCHA GENTE"
+  ],
+  [
+   251.907,
+   "cuenta_gas · UN ÁREA GRANDE"
+  ],
+  [
+   253.247,
+   "cuenta_gas · POCO TIEMPO"
+  ],
+  [
+   255.627,
+   "cuenta_gas · GAS DE CLORO"
+  ],
+  [
+   257.397,
+   "marcador El cloro"
+  ],
+  [
+   262.246,
+   "zona PUERTA DE GOMORRA"
+  ],
+  [
+   264.006,
+   "marcador Big Sal"
+  ],
+  [
+   266.116,
+   "dialogo "
+  ],
+  [
+   268.886,
+   "marcador Pruebas pedidas: 0"
+  ],
+  [
+   270.296,
+   "marcador «Sabía que este día…»"
+  ],
+  [
+   273.478,
+   "marcador Nero"
+  ],
+  [
+   275.878,
+   "sella SOCIOS DE TODA LA VIDA"
+  ]
+ ],
+ "T5": [
+  [
+   277.592,
+   "anio 2281"
+  ],
+  [
+   277.592,
+   "zona PRESA HOOVER"
+  ],
+  [
+   281.509,
+   "marcador Presa Hoover"
+  ],
+  [
+   283.189,
+   "zona CAMPAMENTO DEL LEGADO"
+  ],
+  [
+   284.199,
+   "marcador Legado Lanius"
+  ],
+  [
+   288.519,
+   "cota ESPADA: 94 % DE TU ALTURA"
+  ],
+  [
+   293.386,
+   "anio None"
+  ],
+  [
+   293.386,
+   "zona ARIZONA"
+  ],
+  [
+   295.166,
+   "marcador La Legión"
+  ],
+  [
+   296.376,
+   "marcador El jefe"
+  ],
+  [
+   300.016,
+   "marcador Su mejor guerrero"
+  ],
+  [
+   301.626,
+   "cuenta_quince DE LOS SUYOS"
+  ],
+  [
+   304.16,
+   "zona EL FUERTE DE CÉSAR"
+  ],
+  [
+   304.7,
+   "marcador Lo curan"
+  ],
+  [
+   306.75,
+   "marcador Un casco nuevo"
+  ],
+  [
+   309.92,
+   "marcador Lanius"
+  ],
+  [
+   316.594,
+   "anio 2281"
+  ],
+  [
+   316.594,
+   "zona CAMPAMENTO DEL LEGADO"
+  ],
+  [
+   319.214,
+   "uno_de_diez UNO DE CADA DIEZ"
+  ],
+  [
+   324.534,
+   "marcador Sus compañeros"
+  ],
+  [
+   333.459,
+   "zona EL MOJAVE"
+  ],
+  [
+   334.679,
+   "marcador Tomar la presa: SÍ"
+  ],
+  [
+   335.659,
+   "abasto LO QUE HAY DETRÁS"
+  ],
+  [
+   336.479,
+   "abasto · AGUA"
+  ],
+  [
+   336.779,
+   "abasto · COMIDA"
+  ],
+  [
+   337.079,
+   "abasto · TROPA"
+  ],
+  [
+   338.759,
+   "zona CAMPAMENTO DEL LEGADO"
+  ],
+  [
+   339.359,
+   "marcador El Monstruo del Este"
+  ],
+  [
+   339.609,
+   "dialogo "
+  ],
+  [
+   341.309,
+   "marcador Se retira"
+  ],
+  [
+   345.742,
+   "sella VENCIDO POR LA LOGÍSTICA"
+  ]
+ ]
+}

@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 8.15,
+  "tipo": "video",
+  "texto": "En Novac hay una viejita que te recibe con una sonrisa, y te renta un cuarto. Detrás del mostrador tiene una caja fuerte.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-002",
+  "t0": 8.15,
+  "t1": 18.935,
+  "tipo": "video",
+  "texto": "Y adentro, un recibo. Vendió a su vecina como esclava. Mil chapas. Y quinientas más por el bebé que venía en camino.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-003",
+  "t0": 18.935,
+  "t1": 24.715,
+  "tipo": "video",
+  "texto": "Ella es apenas la número quince. El número uno quería salvar a la humanidad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-004",
+  "t0": 24.715,
+  "t1": 33.845,
+  "tipo": "video",
+  "texto": "Esto es Radio Yermo, y estos son los quince personajes más malvados de Fallout. Número quince.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-005",
+  "t0": 33.845,
+  "t1": 42.746,
+  "tipo": "video",
+  "texto": "Jeannie May Crawford. El motel del dinosaurio es suyo. Cuida a los huéspedes, y habla bien de todo el pueblo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.746,
+  "t1": 53.687,
+  "tipo": "video",
+  "texto": "Menos de Carla, la esposa de Boone, el francotirador. Dice que era como la flor de un cactus: muy bonita, pero no había manera de acercarse.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-007",
+  "t0": 53.687,
+  "t1": 59.807,
+  "tipo": "video",
+  "texto": "Una noche, los esclavistas de la Legión entran a Novac, y se llevan solo a Carla.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-008",
+  "t0": 59.807,
+  "t1": 67.728,
+  "tipo": "video",
+  "texto": "Boone sabe que alguien la vendió. No sabe quién. El recibo sí sabe. Hasta trae una cláusula:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-009",
+  "t0": 67.728,
+  "t1": 79.009,
+  "tipo": "video",
+  "texto": "si el bebé sobrevive, a la señora le tocan otras quinientas chapas. Y tú decides cómo cobra. De noche la invitas a caminar, enfrente del dinosaurio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-010",
+  "t0": 79.009,
+  "t1": 85.39,
+  "tipo": "video",
+  "texto": "Te pones la boina de Boone. Y él, desde la boca del dinosaurio, hace el resto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-011",
+  "t0": 85.39,
+  "t1": 94.012,
+  "tipo": "video",
+  "texto": "Guardó el recibo. Supongo que por si había devoluciones. Número catorce. Alice McLafferty.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-012",
+  "t0": 94.012,
+  "t1": 104.793,
+  "tipo": "video",
+  "texto": "Dirige la Crimson Caravan, la compañía de comercio más grande de California. Y tiene un método para la competencia: que deje de existir.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-013",
+  "t0": 104.793,
+  "t1": 111.793,
+  "tipo": "video",
+  "texto": "Primero ardió la caravana de Cassidy. Luego la de Griffin. Luego la de Durable Dunn.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-014",
+  "t0": 111.793,
+  "t1": 121.891,
+  "tipo": "video",
+  "texto": "En una de ellas, de los hombres solo quedaron tres montones de ceniza. La ceniza es la firma de los Van Graff, que venden armas de energía.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-015",
+  "t0": 121.891,
+  "t1": 127.213,
+  "tipo": "video",
+  "texto": "El trato: ellos queman, y a ella le quedan los caminos libres.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-016",
+  "t0": 127.213,
+  "t1": 136.633,
+  "tipo": "video",
+  "texto": "Después te contrata a ti, para que le compres a Cass el nombre de la caravana que ella misma mandó quemar. Y Cass pregunta: ¿la quieren comprar?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-017",
+  "t0": 136.633,
+  "t1": 145.17,
+  "tipo": "video",
+  "texto": "¿No saben que quedó hecha cenizas? Luis Gael nos oyó de paso por la Divisoria, junto a ED-E. Luis,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-018",
+  "t0": 145.17,
+  "t1": 154.709,
+  "tipo": "video",
+  "texto": "si te ofrecen trabajo en una caravana, pregunta quién es la competencia. En sus cuentas, eso se llama reducir la competencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-019",
+  "t0": 154.709,
+  "t1": 161.41,
+  "tipo": "video",
+  "texto": "A tres montoncitos. Número trece. El capitán Curtis.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-020",
+  "t0": 161.41,
+  "t1": 173.108,
+  "tipo": "video",
+  "texto": "En el Campamento McCarran, la base de la República junto al Strip, hay un espía. La Legión se entera de todo. Así que el coronel pone al capitán Curtis a buscarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-021",
+  "t0": 173.108,
+  "t1": 179.068,
+  "tipo": "video",
+  "texto": "Curtis te recibe, te agradece la ayuda, y te manda a interrogar a los demás.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-022",
+  "t0": 179.068,
+  "t1": 189.558,
+  "tipo": "video",
+  "texto": "Pero después de medianoche, alguien sube a la torre de control, y prende la radio. Entras a oscuras, y oyes la voz. Es él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-023",
+  "t0": 189.558,
+  "t1": 195.74,
+  "tipo": "video",
+  "texto": "Se llama Picus, y lleva años escalando en un ejército que no es el suyo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-024",
+  "t0": 195.74,
+  "t1": 207.19,
+  "tipo": "video",
+  "texto": "Esa noche hay una bomba en el monorriel que lleva soldados al Strip. Y ya tenía listo al culpable: un soldado bromista, con piezas de bomba escondidas en su baúl.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-025",
+  "t0": 207.19,
+  "t1": 213.231,
+  "tipo": "video",
+  "texto": "Muerto, para que no pudiera defenderse. Le encargaron encontrar al traidor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-026",
+  "t0": 213.231,
+  "t1": 224.452,
+  "tipo": "video",
+  "texto": "Es el único caso que resolvió desde el primer día. Número doce. Nero, el jefe de Gomorra. El espía no trabajaba solo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-027",
+  "t0": 224.452,
+  "t1": 229.993,
+  "tipo": "video",
+  "texto": "La otra mitad del plan está en el Strip, en el casino Gomorra.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-028",
+  "t0": 229.993,
+  "t1": 242.147,
+  "tipo": "video",
+  "texto": "Nero dirige a los Omertas, y César lleva meses pagándole. El trato: el día que empiece la batalla por la presa, él mata a la gente de los demás casinos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-029",
+  "t0": 242.147,
+  "t1": 248.887,
+  "tipo": "video",
+  "texto": "Para eso contrató a Clanden. Clanden te lo explica así: no necesitan que algo explote,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-030",
+  "t0": 248.887,
+  "t1": 260.466,
+  "tipo": "video",
+  "texto": "necesitan que muera mucha gente, en un área grande, en poco tiempo. La solución fue gas de cloro. Y el cloro salió del casino de la competencia.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-031",
+  "t0": 260.466,
+  "t1": 267.486,
+  "tipo": "video",
+  "texto": "Pero a Nero lo puedes tumbar con una mentira. Dile a Big Sal, su socio, que Nero te mandó matarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-032",
+  "t0": 267.486,
+  "t1": 273.508,
+  "tipo": "video",
+  "texto": "Big Sal no pide pruebas. Dice: sabía que este día iba a llegar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-033",
+  "t0": 273.508,
+  "t1": 281.489,
+  "tipo": "video",
+  "texto": "Y esos dos eran los que se llevaban bien. Número once. El Legado Lanius.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-034",
+  "t0": 281.489,
+  "t1": 290.866,
+  "tipo": "video",
+  "texto": "Al otro lado de la presa Hoover espera el general de César. Una máscara de hierro, y una espada que casi mide lo mismo que tú.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-035",
+  "t0": 290.866,
+  "t1": 300.966,
+  "tipo": "video",
+  "texto": "Era el mejor guerrero de una tribu de Arizona. Cuando la Legión los rodeó, su jefe se rindió para que no los mataran. Lanius se enfureció tanto,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-036",
+  "t0": 300.966,
+  "t1": 309.06,
+  "tipo": "video",
+  "texto": "que mató a quince de los suyos. César lo curó, y le ofreció un casco nuevo a cambio de su lealtad.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-037",
+  "t0": 309.06,
+  "t1": 317.274,
+  "tipo": "video",
+  "texto": "Lanius aceptó, con una condición: ejecutar él mismo a todos los hombres que quedaban de su tribu.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-038",
+  "t0": 317.274,
+  "t1": 327.899,
+  "tipo": "video",
+  "texto": "Y así manda. Si una unidad le falla, uno de cada diez soldados muere a golpes. Y los golpes se los dan sus propios compañeros.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-039",
+  "t0": 327.899,
+  "t1": 335.759,
+  "tipo": "video",
+  "texto": "Ahora, lo raro. Al final de New Vegas no hace falta pelear con él. Le explicas que puede tomar la presa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-040",
+  "t0": 335.759,
+  "t1": 344.362,
+  "tipo": "video",
+  "texto": "pero no mantener lo que hay detrás. El Monstruo del Este lo piensa. Y se retira. No lo venció un ejército.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-041",
+  "t0": 344.362,
+  "t1": 352.377,
+  "tipo": "video",
+  "texto": "Lo venció la logística. Número diez. El presidente John Henry Eden.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-042",
+  "t0": 352.377,
+  "t1": 361.168,
+  "tipo": "video",
+  "texto": "En Fallout tres, su voz sale en la radio todo el día. Habla de su infancia en Kentucky, y de Honey, su perro viejo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-043",
+  "t0": 361.168,
+  "t1": 370.308,
+  "tipo": "video",
+  "texto": "Cuando por fin llegas a su oficina, no hay nadie. El presidente es una computadora. No tuvo infancia, y no tuvo perro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-044",
+  "t0": 370.308,
+  "t1": 380.112,
+  "tipo": "video",
+  "texto": "Se inventó una vida leyendo sobre otros presidentes. Y te pide un favor: echar un frasco en el purificador de agua que construyó tu padre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-045",
+  "t0": 380.112,
+  "t1": 387.419,
+  "tipo": "video",
+  "texto": "El virus elimina todo lo que tenga mutaciones. En el Yermo, eso es casi todo lo que respira.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-046",
+  "t0": 387.419,
+  "t1": 394.799,
+  "tipo": "video",
+  "texto": "Rub quince escribió, sobre el video del tren: si el protagonista se siente tren, habrá que respetarlo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-047",
+  "t0": 394.799,
+  "t1": 403.007,
+  "tipo": "video",
+  "texto": "Pues si la computadora se siente presidente, también. Pero que no toque el agua. Lo mejor es que lo tumbas hablando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-048",
+  "t0": 403.007,
+  "t1": 411.095,
+  "tipo": "video",
+  "texto": "Le haces ver que su lógica da vueltas en círculo, y el presidente se autodestruye. Con toda la base.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-049",
+  "t0": 411.095,
+  "t1": 421.797,
+  "tipo": "video",
+  "texto": "Es el único político de Fallout que renunció porque alguien le ganó un argumento. Número nueve. Tobar, el barquero.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-050",
+  "t0": 421.797,
+  "t1": 430.54,
+  "tipo": "video",
+  "texto": "Te vende un boleto a Point Lookout. Es simpático, y hasta te recomienda dónde dormir. Allá, una tribu te manda al pantano,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-051",
+  "t0": 430.54,
+  "t1": 439.98,
+  "tipo": "video",
+  "texto": "a respirar una planta sagrada. Ves cosas que no existen. Y cuando despiertas, tienes una cicatriz en la cabeza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-052",
+  "t0": 439.98,
+  "t1": 445.42,
+  "tipo": "video",
+  "texto": "La tribu te felicita. Pero no fue un espíritu. Fue Tobar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-053",
+  "t0": 445.42,
+  "t1": 455.71,
+  "tipo": "video",
+  "texto": "Mientras alucinabas, te abrió el cráneo, y te quitó un pedazo de cerebro. Se lo hace a todos los nuevos. Es el trato con el jefe de la tribu:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-054",
+  "t0": 455.71,
+  "t1": 464.44,
+  "tipo": "video",
+  "texto": "él opera, y a cambio se lleva la fruta para venderla. Los pedazos se los queda. Los llama trofeos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-055",
+  "t0": 464.44,
+  "t1": 473.88,
+  "tipo": "video",
+  "texto": "Georgie nos corrigió: dice que la Lanza de fuego, el arma alienígena, no cae de un platillo volador, sino de un vertibird del Enclave.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-056",
+  "t0": 473.88,
+  "t1": 480.525,
+  "tipo": "video",
+  "texto": "Georgie, es alienígena. Cae de un platillo. ¿Tú ya te subiste al barco de Tobar?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-057",
+  "t0": 480.525,
+  "t1": 491.243,
+  "tipo": "video",
+  "texto": "El viaje, cinco estrellas. Algo me falta, pero no me acuerdo de qué. Número ocho. Theodore Collins.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-058",
+  "t0": 491.243,
+  "t1": 498.393,
+  "tipo": "video",
+  "texto": "En Fallout cuatro, este señor echó a andar una enlatadora vieja, y vende carne por toda la Commonwealth.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-059",
+  "t0": 498.393,
+  "t1": 508.769,
+  "tipo": "video",
+  "texto": "La gente se enferma. Él les echa la culpa a sus proveedores. Te paga por matar a las ratas topo del edificio. Y te da un solo consejo:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-060",
+  "t0": 508.769,
+  "t1": 516.845,
+  "tipo": "video",
+  "texto": "al sótano no bajes. Bajas, claro. El elevador se bloquea, y ahí está la receta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-061",
+  "t0": 516.845,
+  "t1": 523.823,
+  "tipo": "video",
+  "texto": "No le alcanzaba la carne, y la completó con rata topo. Y luego, con necrófago.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-062",
+  "t0": 523.823,
+  "t1": 533.323,
+  "tipo": "video",
+  "texto": "Cuando lo descubres, no pide perdón. Te ofrece una parte de las ganancias. Y puedes decirle que sí: el dinero llega cada tantos días,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-063",
+  "t0": 533.323,
+  "t1": 544.26,
+  "tipo": "video",
+  "texto": "y la gente sigue comiendo. Marcos nos oye mientras recorre Boston con Albóndiga. Marcos, con ese nombre, no lo acerques a la fábrica.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-064",
+  "t0": 544.26,
+  "t1": 550.43,
+  "tipo": "video",
+  "texto": "La etiqueta nunca mintió. Decía carne. No decía de quién.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-065",
+  "t0": 550.43,
+  "t1": 561.704,
+  "tipo": "video",
+  "texto": "Número siete. Myron. Fallout dos. Tiene diecinueve años, el pelo grasoso, y se cree el genio más grande del Yermo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-066",
+  "t0": 561.704,
+  "t1": 569.304,
+  "tipo": "video",
+  "texto": "Una familia criminal de New Reno quería una droga para enganchar a los mineros de un pueblo, y hacerlos trabajar más.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-067",
+  "t0": 569.304,
+  "t1": 575.583,
+  "tipo": "video",
+  "texto": "Myron les inventó el Jet. Sale de los vapores del estiércol de brahmán.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-068",
+  "t0": 575.583,
+  "t1": 585.862,
+  "tipo": "video",
+  "texto": "Había que probar la mezcla. Le preguntas con cuántos, y contesta como quien no se acuerda: unos cien esclavos. Casi todos murieron.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-069",
+  "t0": 585.862,
+  "t1": 593.922,
+  "tipo": "video",
+  "texto": "El final del juego te cuenta qué fue de él. Un adicto al Jet lo apuñaló en una cantina, menos de un año después.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-070",
+  "t0": 593.922,
+  "t1": 602.581,
+  "tipo": "video",
+  "texto": "Y nadie recordó su nombre. Su actor de voz es Jason Marsden. Años después hizo a otro personaje:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-071",
+  "t0": 602.581,
+  "t1": 612.93,
+  "tipo": "video",
+  "texto": "Boone, el francotirador del dinosaurio. Inventó algo que nadie puede dejar. Y lo mató un cliente satisfecho.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-072",
+  "t0": 612.93,
+  "t1": 618.26,
+  "tipo": "video",
+  "texto": "Número seis. El teniente Clint. Diez años fue Minuteman.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-073",
+  "t0": 618.26,
+  "t1": 629.389,
+  "tipo": "video",
+  "texto": "Después cambió de bando, y se fue con los Artilleros. El pueblo de Quincy pidió ayuda a los Minutemen, y solo llegó el coronel Hollis, con unos cuantos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-074",
+  "t0": 629.389,
+  "t1": 636.169,
+  "tipo": "video",
+  "texto": "La noche antes del ataque, Clint se presentó en la puerta. Hollis creyó que traía refuerzos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-075",
+  "t0": 636.169,
+  "t1": 644.979,
+  "tipo": "video",
+  "texto": "Venía a pedirle que se rindiera. Hollis dijo que no. Entonces Clint tiró un tramo de la autopista, lo usó de rampa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-076",
+  "t0": 644.979,
+  "t1": 654.558,
+  "tipo": "video",
+  "texto": "y sus hombres dispararon desde arriba. El pueblo cayó en una hora. A Hollis lo quería vivo. Lo ejecutó él mismo,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-077",
+  "t0": 654.558,
+  "t1": 660.998,
+  "tipo": "video",
+  "texto": "para que sus nuevos jefes le tuvieran confianza. Veinte personas lograron escapar.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-078",
+  "t0": 660.998,
+  "t1": 671.727,
+  "tipo": "video",
+  "texto": "Cuando encuentras a Preston Garvey en el museo, esos son los que quedan. Cinco. Así que la próxima vez que Preston te marque otro asentamiento en el mapa,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-079",
+  "t0": 671.727,
+  "t1": 680.757,
+  "tipo": "video",
+  "texto": "no te burles. Él sabe lo que pasa cuando nadie llega. Interrumpimos la transmisión para una confesión.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-080",
+  "t0": 680.757,
+  "t1": 688.237,
+  "tipo": "video",
+  "texto": "Sander dice que él siempre hace explotar Megatón, por lo feo que es. Sander, felicidades.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-081",
+  "t0": 688.237,
+  "t1": 697.93,
+  "tipo": "video",
+  "texto": "Eres el número dieciséis. Si tú también volaste Megatón, suscríbete. Aquí nadie te juzga. Más que yo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-082",
+  "t0": 697.93,
+  "t1": 706.803,
+  "tipo": "video",
+  "texto": "Número cinco. El doctor Crocker. En Diamond City, un cantinero llamado Earl Sterling quería una cara nueva.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-083",
+  "t0": 706.803,
+  "t1": 715.217,
+  "tipo": "video",
+  "texto": "Pagó la cirugía, le dieron su recibo, y nadie volvió a verlo. El doctor Crocker lo operó drogado.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-084",
+  "t0": 715.217,
+  "t1": 721.35,
+  "tipo": "video",
+  "texto": "Con Jet, el invento del número siete. Earl murió en la mesa.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-085",
+  "t0": 721.35,
+  "t1": 732.384,
+  "tipo": "video",
+  "texto": "Sigues el recibo, sigues la sangre, y abres el sótano de la clínica. Ahí está el doctor, con el cuerpo en el suelo. Y lo está regañando.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-086",
+  "t0": 732.384,
+  "t1": 740.364,
+  "tipo": "video",
+  "texto": "Jeison nos escribe que oye esta radio mientras atiende pacientes en terapia intensiva. Jeison, mientras no los regañes,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-087",
+  "t0": 740.364,
+  "t1": 750.43,
+  "tipo": "video",
+  "texto": "ya eres mejor médico que Crocker. Earl quería que nadie reconociera su cara. En eso, el doctor cumplió.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-088",
+  "t0": 750.43,
+  "t1": 757.385,
+  "tipo": "video",
+  "texto": "Número cuatro. Eddie Winter. Era un jefe de la mafia de Boston, antes de las bombas.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-089",
+  "t0": 757.385,
+  "t1": 765.466,
+  "tipo": "video",
+  "texto": "Cuando la policía por fin lo tenía, delató a sus socios a cambio de que nadie lo tocara. Y quedó libre.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-090",
+  "t0": 765.466,
+  "t1": 774.039,
+  "tipo": "video",
+  "texto": "El detective del caso era Nick Valentine. En plena investigación, alguien mató a Jennifer, su prometida.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-091",
+  "t0": 774.039,
+  "t1": 783.1,
+  "tipo": "video",
+  "texto": "Winter quería vivir para siempre. Pagó un experimento con radiación, se convirtió en necrófago, y se encerró en un búnker,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-092",
+  "t0": 783.1,
+  "t1": 793.764,
+  "tipo": "video",
+  "texto": "debajo de una tienda de sándwiches. Más de doscientos años. El detective murió. Pero sus recuerdos acabaron dentro de un sintético.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-093",
+  "t0": 793.764,
+  "t1": 799.045,
+  "tipo": "video",
+  "texto": "El Nick que tú conoces extraña a una mujer a la que nunca vio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-094",
+  "t0": 799.045,
+  "t1": 810.07,
+  "tipo": "video",
+  "texto": "Juntan diez cintas, descifran la clave, y abren la puerta. Del otro lado hay un hombre que esperó dos siglos a que todos se olvidaran de él.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-095",
+  "t0": 810.07,
+  "t1": 817.1,
+  "tipo": "video",
+  "texto": "Le faltó uno. Número tres. El presidente Dick Richardson.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-096",
+  "t0": 817.1,
+  "t1": 827.02,
+  "tipo": "video",
+  "texto": "Fallout dos. El presidente de Estados Unidos vive en una plataforma petrolera, frente a San Francisco. ¿Te acuerdas del frasco de la computadora?",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-097",
+  "t0": 827.02,
+  "t1": 836.034,
+  "tipo": "video",
+  "texto": "La idea original fue de este. Su gente tomó el virus que crea supermutantes, y lo convirtió en un veneno para el aire.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-098",
+  "t0": 836.034,
+  "t1": 842.864,
+  "tipo": "video",
+  "texto": "El plan es soltarlo en todo el mundo. Solo se salvan los vacunados. Ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-099",
+  "t0": 842.864,
+  "t1": 850.904,
+  "tipo": "video",
+  "texto": "Secuestraron a todo un refugio, y a todo tu pueblo. Y te lo explica desde su escritorio, muy tranquilo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-100",
+  "t0": 850.904,
+  "t1": 859.642,
+  "tipo": "video",
+  "texto": "Para él, tú no eres humano. Eres casi humano. Lo detiene su propio científico, el doctor Curling.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-101",
+  "t0": 859.642,
+  "t1": 870.701,
+  "tipo": "video",
+  "texto": "Tú lo convences de que eso es un genocidio. Entonces recita un poema, vacuna a los prisioneros, y suelta el veneno en la ventilación de la plataforma.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-102",
+  "t0": 870.701,
+  "t1": 877.281,
+  "tipo": "video",
+  "texto": "Francisco nos cuenta que ahora es soldado del Enclave. Francisco, un consejo de amigo.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-103",
+  "t0": 877.281,
+  "t1": 886.654,
+  "tipo": "video",
+  "texto": "Aguanta la respiración. El veneno funcionó perfecto. Nada más se equivocaron de edificio. Número dos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-104",
+  "t0": 886.654,
+  "t1": 896.683,
+  "tipo": "video",
+  "texto": "Kellogg. Ya sabes lo que te hizo a ti: mató a tu pareja, y se llevó a tu hijo. Pero hay un pueblo donde hizo algo peor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-105",
+  "t0": 896.683,
+  "t1": 904.263,
+  "tipo": "video",
+  "texto": "En University Point, una muchacha, Jacqueline, encontró un disco duro viejo, con datos de un reactor.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-106",
+  "t0": 904.263,
+  "t1": 910.678,
+  "tipo": "video",
+  "texto": "Se los ofreció a un comerciante. El comerciante era informante del Instituto.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-107",
+  "t0": 910.678,
+  "t1": 922.744,
+  "tipo": "video",
+  "texto": "Kellogg llegó a exigir los datos. Y dijo el nombre de ella. No tuvo que hacer más. Un vecino propuso entregarla, para que se los sacaran a ella, y no a ellos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-108",
+  "t0": 922.744,
+  "t1": 929.699,
+  "tipo": "video",
+  "texto": "El correo del pueblo lo había reparado Jacqueline. Lo usaron para mandarle mensajes de odio.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-109",
+  "t0": 929.699,
+  "t1": 937.989,
+  "tipo": "video",
+  "texto": "Su papá la encerró en casa para protegerla. Y cuando por fin supo dónde podían estar los datos, corrió a buscarlos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-110",
+  "t0": 937.989,
+  "t1": 945.933,
+  "tipo": "video",
+  "texto": "Los sintéticos ya estaban adentro. No dejaron a nadie. Ella sigue ahí, en esa oficina.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-111",
+  "t0": 945.933,
+  "t1": 955.694,
+  "tipo": "video",
+  "texto": "A Kellogg le mataron a su esposa y a su hija. Sabía perfectamente lo que estaba haciendo. Número uno. El Maestro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-112",
+  "t0": 955.694,
+  "t1": 964.094,
+  "tipo": "video",
+  "texto": "Fallout uno. Debajo de una catedral vive algo que antes fue un médico. Se llamaba Richard Grey.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-113",
+  "t0": 964.094,
+  "t1": 972.256,
+  "tipo": "video",
+  "texto": "Cayó en una cuba de virus, y salió convertido en carne, en máquina, y en varias voces a la vez.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-114",
+  "t0": 972.256,
+  "t1": 981.056,
+  "tipo": "video",
+  "texto": "Y creyó entenderlo todo. La humanidad se mata porque somos distintos. Su solución se llamaba la Unidad:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-115",
+  "t0": 981.056,
+  "t1": 989.816,
+  "tipo": "video",
+  "texto": "una sola raza, de supermutantes. Sin guerras. El que no quisiera, podía vivir, pero sin tener hijos.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-116",
+  "t0": 989.816,
+  "t1": 999.052,
+  "tipo": "video",
+  "texto": "El que se resistiera, moría. Puedes llenarlo de balas. O puedes enseñarle un informe: sus mutantes son estériles.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-117",
+  "t0": 999.052,
+  "t1": 1007.194,
+  "tipo": "video",
+  "texto": "Su raza perfecta se acaba en una generación. No te cree. Te llama mentiroso. Entonces le dices:",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-118",
+  "t0": 1007.194,
+  "t1": 1011.014,
+  "tipo": "video",
+  "texto": "pregúntales a ellas. Y pregunta. Oye lo",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-119",
+  "t0": 1011.014,
+  "t1": 1030.43,
+  "tipo": "video",
+  "texto": "que contesta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-120",
+  "t0": 1030.43,
+  "t1": 1035.87,
+  "tipo": "video",
+  "texto": "Fue una locura, dice. Ahora lo veo. No hay esperanza.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-121",
+  "t0": 1035.87,
+  "t1": 1042.84,
+  "tipo": "video",
+  "texto": "Váyanse, mientras ustedes todavía la tengan. Y enciende la bomba, con él adentro.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-122",
+  "t0": 1042.84,
+  "t1": 1050.497,
+  "tipo": "video",
+  "texto": "Quince malvados. Y el peor de todos, fue el único que se dio cuenta.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-123",
+  "t0": 1050.497,
+  "t1": 1058.417,
+  "tipo": "video",
+  "texto": "Dime en los comentarios a cuál le perdonarías la vida. Sebaz escribió que esta radio informa, y que te acompaña.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-124",
+  "t0": 1058.417,
+  "t1": 1066.677,
+  "tipo": "video",
+  "texto": "Sebaz, hoy te acompañé con quince monstruos. De nada. Y si te gustan los malvados con corona, o con alas,",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-125",
+  "t0": 1066.677,
+  "t1": 1075.554,
+  "tipo": "video",
+  "texto": "pásate por Crónicas de Tamriel, nuestro canal hermano. Te lo dejo aquí al final. Esto fue Radio Yermo. Suscríbete.",
+  "clip_s": 8
+ },
+ {
+  "id": "scene-126",
+  "t0": 1075.554,
+  "t1": 1084.375,
+  "tipo": "video",
+  "texto": "Y si una viejita te renta un cuarto muy barato, revisa la caja fuerte.",
+  "clip_s": 8
+ }
+]

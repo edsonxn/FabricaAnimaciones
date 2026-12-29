@@ -1,0 +1,30 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/fo/mal_mccarran_wl.json"
+ ],
+ "centro": [
+  -11500,
+  67500
+ ],
+ "uv": [
+  0.51976,
+  0.36165
+ ],
+ "k": 0.0008,
+ "D": 100,
+ "radio": 11500,
+ "caja_m": 15525.000000000002,
+ "exag": 1.0,
+ "zocalo": 0.35,
+ "salida": "videos/fo_malvados_15/atlas/diorama/mccarran_base",
+ "px": 768,
+ "semilla": 5,
+ "ruido": 0.12,
+ "paleta": {
+  "pasto": "#b49a6a",
+  "tierra": "#8c7350",
+  "roca": "#6e5c49",
+  "nieve": "#ffffff",
+  "nieve_z": null
+ }
+}

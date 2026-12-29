@@ -1,0 +1,30 @@
+{
+ "land": [
+  "videos/_kit_atlas3d/bethesda_crudo/fo/hoover_wl.json"
+ ],
+ "centro": [
+  74816,
+  25600
+ ],
+ "uv": [
+  0.79447,
+  0.4958
+ ],
+ "k": 0.00055,
+ "D": 100,
+ "radio": 7600,
+ "caja_m": 10260.0,
+ "exag": 1.0,
+ "zocalo": 0.35,
+ "salida": "videos/fo_secretos_15/atlas/diorama/presa_hoover",
+ "px": 768,
+ "semilla": 5,
+ "ruido": 0.12,
+ "paleta": {
+  "pasto": "#b49a6a",
+  "tierra": "#8c7350",
+  "roca": "#6e5c49",
+  "nieve": "#ffffff",
+  "nieve_z": null
+ }
+}

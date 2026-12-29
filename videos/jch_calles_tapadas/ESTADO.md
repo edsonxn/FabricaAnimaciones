@@ -4,7 +4,14 @@ Pedido (29-dic, textual): «mejor hagamos uno de las calles tapadas el problema 
 
 ## En curso
 - [x] Mapa de Edson recibido y pasado a calles reales (`codigo/cierres.py`, `fuente/tus_calles_tapadas.jpg`)
-- [ ] ◐ Guion v1 en `guion.py`, EN ESPERA DE SU SÍ → no grabar antes. Confirmar con él: que esas son las calles y que las naranjas coincidieron cerradas con las rojas
+- [x] Guion v1 APROBADO: «Sí, grábalo» (29-dic), con las calles y las naranjas ya preguntadas. Publicar necesita OTRO sí
+- [x] Voz grabada (7 tomas en `voz/cands`); ◐ `seleccionar` formado en la fila
+- [x] `codigo/reel.js` escrito y ensayado en seco con tiempos PROVISIONALES (el pueblo = juego de laberinto de madera; firma en el letrero de DESVIACIÓN)
+- [ ] ◐ Fotos de prueba formadas (`tiempos.py` + `render.py --cuadros --cada 1.5` → `previews/f3d_hoja.jpg`): mirar y corregir
+- [ ] `fab.py … sfx` (madera, valla, claxon; necesita timeline.json) · `codigo/musica.py` · `render.py --revisa` = 0
+- [ ] `codigo/final.py` en turno con `--yo jch_calles_tapadas_render` (sin paso: detrás de Tamriel y Expediente)
+- [x] `salida/post_facebook.md` (borrador). Publicar SOLO con otro sí de Edson
+- Voz → tiempos → `codigo/reel.js`
 - `codigo/rutas.py`: ruta más corta por calles reales con tramos cerrados = la vuelta de más en metros. Los datos solo traen sentido en 37 vías: el desvío se dice «por lo menos» o se comprueba con él.
 
 ## Enfoque

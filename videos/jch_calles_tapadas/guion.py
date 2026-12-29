@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Reel VERTICAL (~60 s) para el perfil PERSONAL de Facebook de Edson: queja de las calles tapadas todas a la vez en Juchipila (institución, sin nombres ni partidos).
 Voz = clon de Edson PLANA. Sin subtítulos quemados. FUENTES frase por frase: investigacion.md.
-ESTADO DEL GUION: v1 EN ESPERA DEL SÍ DE EDSON → no grabar la voz antes. Publicar necesita OTRO sí."""
+ESTADO DEL GUION: v1 con el «Sí, grábalo» de Edson (29-dic). Publicar necesita OTRO sí."""
 TITULO = "Juchipila: todas las calles tapadas a la vez"
 ARCHIVO = "jch_calles_tapadas"
 ESTILO_VISUAL = "documental"
@@ -27,4 +27,8 @@ ESCENAS = [
     {"id": "idea", "frases": ["Yo digo: acaben una y luego abran la otra. Y si a fuerza tienen que ser dos, que la segunda no sea por donde nos mandaron a dar la vuelta."]},
     {"id": "cierre", "frases": ["¿Cuál calle está tapada por tu casa, y desde cuándo? Coméntala. A ver si entre todos encontramos la salida."]},
 ]
-SFX_ELEVEN = {}
+SFX_ELEVEN = {
+    "madera": dict(prompt="Wooden tilting labyrinth toy, box creaks and a small steel ball rolls across wood and taps a wall, close and dry", seg=2.0, variantes=1),
+    "valla": dict(prompt="Metal and wood road barricade dropped on asphalt, one solid clack with short rattle, close and dry", seg=0.8, variantes=1),
+    "claxon": dict(prompt="Two impatient short car horn honks in a small town street, morning traffic, medium distance", seg=1.6, variantes=1),
+}

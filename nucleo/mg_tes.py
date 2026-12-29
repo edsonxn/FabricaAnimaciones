@@ -124,6 +124,16 @@ Uso desde videos/<v>/efectos.py (FX `mg` de nucleo/secuencia_fx.py; acepta de/a 
   ordenes(titulo, retrato, nombre, [(orden, i, cumple)])   órdenes que vuelan y rebotan; solo entra la que cumple
   opcion_borrada(titulo, retrato, nombre, opciones, borra, i_borra)   la respuesta del menú se apaga letra a letra
   salon(titulo, [(ruta, nombre, tope, fijo)])        tablero de topes a dos columnas (para captura)
+  tes_enemigos_mal (29-dic-2026):
+  bestiario(numero, nombre, ruta, mal, bien, elem=[("fuego", 1), "dato"])   página por puesto: lo que haces (tachado) y lo que funciona
+  tablon(titulo, [(ruta, foco)], i_sello, sello)     los enemigos caen como páginas clavadas y un sello rojo las golpea
+  una_de_diez(titulo, ruta, nombre, i_cura, i_decima)   diez espadazos, nueve se rompen, y su salud sube
+  oido(titulo, ruta, nombre, [(etiqueta, alcance, i)])   ondas de ruido que llegan o no al enemigo ciego
+  vuelve(titulo, ruta, nombre, i_pegas, i_te_vas, i_fuego)   gráfica viva de la salud que regresa cuando descansas
+  escaner(titulo, ruta, i_pega, i_hechizo)           dos estatuas iguales; la Trampa de alma delata a la viva
+  rebote(titulo, ruta, nombre, i_golpe, i_vuelve, i_flecha)   tu ataque poderoso regresa; las flechas no
+  desde_arriba(titulo, i_frente, i_muerde, i_lado)   plano cenital del dragón: rojo delante, oro al costado
+  cazados(titulo, [(ruta, foco, nombre, clave)])     los 15 y su clave en una página (para captura)
 """
 import math
 import os
@@ -6271,5 +6281,698 @@ def salon(titulo, filas, maximo=100, i_fin=1, ancho=1780):
             d.rounded_rectangle((xb + 2, y + 54, xb + max(8, wb * v * u - 2), y + 72), 4, fill=(ORO if tope is None or tope >= 60 else (206, 128, 66) if tope >= 40 else SANGRE) + (255,))
             _texto(d, (x + cw - 20, y + 46), "SIN TOPE" if tope is None else str(int(tope * u + .5)) + (" FIJO" if fijo else ""),
                    fuente("Bold Condensed", 60 if tope is not None and not fijo else 42), BLANCO, "rm", 255 * u, track=1)
+        return _salida(im, dt)
+    return fn
+
+
+# ================================================================== tes_enemigos_mal (29-dic-2026): 9 MG nuevos (R48)
+_PAG, _TIN, _ROJ = (222, 206, 170), (52, 36, 24), (170, 28, 20)
+
+
+def _hoja_papel(w, h, semilla=5):
+    """Página de bestiario: pergamino con borde quemado e irregular (en caché). Devuelve RGBA w×h."""
+    k = ("bestia", w, h, semilla)
+    if k not in _arb:
+        rng = np.random.default_rng(semilla)
+        ru = Image.fromarray((rng.random((h // 24 + 2, w // 24 + 2)) * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)
+        ru = np.asarray(ru, np.float32) / 255
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        borde = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)) + (ru - .5) * 20
+        q = np.clip((borde - 6) / 46, 0, 1)[..., None]
+        col = np.array((112, 74, 40), np.float32) * (1 - q) + np.array(_PAG, np.float32) * q
+        col = col * (.93 + .1 * ru[..., None])
+        a = np.clip((borde - 3) * 90, 0, 255)
+        _arb[k] = Image.fromarray(np.dstack([np.clip(col, 0, 255), a]).astype(np.uint8), "RGBA")
+    return _arb[k].copy()
+
+
+def _elem(d, tipo, cx, cy, z, col):
+    """Icono de elemento dibujado: fuego, hielo, rayo, veneno (z = alto en px)."""
+    if tipo == "fuego":
+        d.polygon([(cx, cy - z * .5), (cx + z * .16, cy - z * .16), (cx + z * .24, cy - z * .26), (cx + z * .34, cy + z * .14), (cx + z * .2, cy + z * .44),
+                   (cx - z * .2, cy + z * .44), (cx - z * .34, cy + z * .14), (cx - z * .2, cy - z * .12), (cx - z * .1, cy - z * .02)], fill=col)
+    elif tipo == "hielo":
+        for k in range(3):
+            g = math.pi / 6 + k * math.pi / 3
+            c, s = math.cos(g), math.sin(g)
+            d.line((cx - c * z * .48, cy - s * z * .48, cx + c * z * .48, cy + s * z * .48), fill=col, width=max(2, int(z * .1)))
+            for sg in (-1, 1):
+                px, py = cx + sg * c * z * .3, cy + sg * s * z * .3
+                for e in (-.7, .7):
+                    d.line((px, py, px + sg * math.cos(g + e) * z * .17, py + sg * math.sin(g + e) * z * .17), fill=col, width=max(2, int(z * .07)))
+    elif tipo == "rayo":
+        d.polygon([(cx + z * .14, cy - z * .5), (cx - z * .26, cy + z * .08), (cx - z * .02, cy + z * .08), (cx - z * .14, cy + z * .5),
+                   (cx + z * .28, cy - z * .12), (cx + z * .04, cy - z * .12)], fill=col)
+    else:
+        d.polygon([(cx, cy - z * .5), (cx + z * .28, cy + z * .06), (cx - z * .28, cy + z * .06)], fill=col)
+        d.ellipse((cx - z * .31, cy - z * .14, cx + z * .31, cy + z * .48), fill=col)
+
+
+def _cabe(d, s, estilo, tam, ancho, track=0, minimo=22):
+    f = fuente(estilo, tam)
+    while _ancho_track(d, s, f, track) > ancho and tam > minimo:
+        tam -= 2
+        f = fuente(estilo, tam)
+    return f
+
+
+def _cara_c(ruta, D, foco, luz=1.35):
+    """Como _cara pero para recortes 3D: fondo tostado claro y la figura más iluminada (las oscuras se perdían en negro)."""
+    k = ("carac", ruta, D, foco)
+    if k not in _arb:
+        im = Image.open(ruta).convert("RGBA")
+        cx, cy, z = foco
+        lado = min(im.size) / max(1.0, z)
+        x0 = min(max(0, cx * im.width - lado / 2), im.width - lado)
+        y0 = min(max(0, cy * im.height - lado / 2), im.height - lado)
+        c = im.crop((int(x0), int(y0), int(x0 + lado), int(y0 + lado))).resize((D, D), Image.LANCZOS)
+        al = c.getchannel("A")
+        c = Image.eval(c.convert("RGB"), lambda v: min(255, int(v * luz + 6))).convert("RGBA")
+        c.putalpha(al)
+        yy, xx = np.mgrid[0:D, 0:D].astype(np.float32)
+        q = np.clip(1.1 - np.hypot(xx - D / 2, yy - D * .4) / D, .35, 1)[..., None]
+        f = Image.fromarray((np.array((176, 146, 106), np.float32) * q).astype(np.uint8)).convert("RGBA")
+        f.alpha_composite(c)
+        m = Image.new("L", (D * 4, D * 4), 0)
+        ImageDraw.Draw(m).ellipse((0, 0, D * 4 - 1, D * 4 - 1), fill=255)
+        f.putalpha(m.resize((D, D), Image.LANCZOS))
+        _arb[k] = f
+    return _arb[k]
+
+
+def _tu(im, x, y, r, tu, borde=HUESO, w=6):
+    """Ficha TÚ: el héroe del juego en un medallón (o las letras si no hay imagen), con su rótulo TÚ debajo."""
+    d = ImageDraw.Draw(im)
+    if tu:
+        im.alpha_composite(_cara_c(tu, 2 * r, (.52, .13, 2.5)), (int(x - r), int(y - r)))
+    else:
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(40, 34, 28, 255))
+    d.ellipse((x - r - 3, y - r - 3, x + r + 3, y + r + 3), outline=borde + (255,), width=w)
+    f = fuente("Bold Condensed", max(34, int(r * .62)))
+    if tu:
+        d.rounded_rectangle((x - r * .5, y + r * .62, x + r * .5, y + r * 1.24), 8, fill=(18, 16, 15, 255), outline=borde + (255,), width=3)
+        _texto(d, (x, y + r * .93), "TÚ", f, BLANCO, "mm")
+    else:
+        _texto(d, (x, y), "TÚ", f, BLANCO, "mm", track=1)
+
+
+def _de_cuerpo(ruta, w, h):
+    """Recorte 3D (con transparencia) ajustado a w×h, en caché; None si la imagen no viene recortada."""
+    k = ("cuerpo", ruta, w, h)
+    if k not in _arb:
+        a = Image.open(ruta).convert("RGBA")
+        if a.getchannel("A").getextrema()[0] > 20:
+            _arb[k] = None
+        else:
+            a = a.crop(a.getchannel("A").getbbox())
+            z = min(w / a.width, h / a.height)
+            a = a.resize((int(a.width * z), int(a.height * z)), Image.LANCZOS)
+            al = a.getchannel("A")
+            a = Image.eval(a.convert("RGB"), lambda v: min(255, int(v * 1.3 + 6))).convert("RGBA")
+            a.putalpha(al)
+            _arb[k] = a
+    return _arb[k]
+
+
+def bestiario(numero, nombre, ruta, mal, bien, elem=(), foco=(.5, .3, 1.0), i_bien=0, cuerpo=None, ancho=800):
+    """PÁGINA DEL BESTIARIO (firma del video, una por puesto): retrato del enemigo, lo que HACES (se escribe y se tacha en rojo) y lo que
+    FUNCIONA (tinta, con palomita); abajo elem = sellos («fuego|hielo|rayo|veneno», v) con
+    v = 1 le duele más, 0 normal, -1 resiste, None inmune, y/o un dato escrito (str)."""
+    h, D = 366, 214
+    COL = {"fuego": (188, 74, 20), "hielo": (40, 108, 160), "rayo": (120, 74, 168), "veneno": (72, 116, 34)}
+
+    def fn(dt, dur, marcas):
+        M, S0 = 40, 90 if cuerpo else 0
+        im = Image.new("RGBA", (ancho + 2 * M, h + 2 * M + S0), (0, 0, 0, 0))
+        so = Image.new("L", im.size, 0)
+        ImageDraw.Draw(so).rectangle((M + 12, M + S0 + 16, M + ancho, M + S0 + h + 6), fill=190)
+        negro = Image.new("RGBA", im.size, (0, 0, 0, 255))
+        negro.putalpha(so.filter(ImageFilter.GaussianBlur(14)))
+        im.alpha_composite(negro)
+        im.alpha_composite(_hoja_papel(ancho, h, 3 + numero), (M, M + S0))
+        d = ImageDraw.Draw(im)
+        x0, y0 = M + 34, M + S0 + 36
+        cu = _de_cuerpo(cuerpo, 262, 330) if cuerpo else None
+        if cu is not None:                                                     # la criatura entera se sale de la página por arriba
+            d.ellipse((x0 - 5, y0 + 1, x0 + D + 5, y0 + D + 11), fill=(96, 74, 52, 255), outline=_TIN + (255,), width=6)
+            u = _eo((dt - .1) / .35) if dt > .1 else 0
+            c2 = cu if u >= 1 else cu.resize((max(2, int(cu.width * (.7 + .3 * u))), max(2, int(cu.height * (.7 + .3 * u)))), Image.BILINEAR)
+            px, py = x0 + D // 2 - c2.width // 2, y0 + D + 6 - c2.height + int(3 * math.sin(dt * 2.1))
+            m2 = c2.getchannel("A").point(lambda v: int(v * .75))
+            so2 = Image.new("RGBA", c2.size, (0, 0, 0, 255))
+            so2.putalpha(m2)
+            _pega(im, so2.filter(ImageFilter.GaussianBlur(7)), max(0, px + 10), max(0, py + 10), u)
+            _pega(im, c2, max(0, px), max(0, py), u)
+        else:
+            im.alpha_composite(_cara(ruta, D, foco), (x0, y0))
+            d.ellipse((x0 - 5, y0 - 5, x0 + D + 5, y0 + D + 5), outline=_TIN + (255,), width=6)
+        d.ellipse((x0 - 22, y0 - 14, x0 + 52, y0 + 60), fill=_ROJ + (255,), outline=(96, 14, 10, 255), width=4)
+        d.text((x0 + 15, y0 + 24), str(numero), font=fuente("Bold Condensed", 48), fill=(255, 240, 220, 255), anchor="mm")
+        x = x0 + D + (58 if cu is not None else 34)
+        W = M + ancho - 34 - x
+        d.text((x, y0 + 26), nombre.upper(), font=_cabe(d, nombre.upper(), "Bold Condensed", 56, W), fill=_TIN + (255,), anchor="lm")
+        d.line((x, y0 + 62, x + W, y0 + 62), fill=_TIN + (255,), width=3)
+        u = _eo((dt - .3) / .35) if dt > .3 else 0
+        if u > 0:
+            f = _cabe(d, mal, "SemiBold Condensed", 42, W)
+            d.text((x, y0 + 100), mal, font=f, fill=(70, 54, 40, 255), anchor="lm")
+            ta = _eo((dt - .85) / .35) if dt > .85 else 0
+            if ta > 0:
+                L = d.textlength(mal, font=f) + 14
+                d.line((x - 7, y0 + 104, x - 7 + L * ta, y0 + 104 - 10 * ta), fill=_ROJ + (255,), width=8)
+        t = dt - (marcas[i_bien] if marcas else 1.25)
+        if t > 0:
+            _palomita(d, x, y0 + 134, 34, min(1, t / .35), (38, 104, 40), 9)
+            d.text((x + 48, y0 + 156), bien, font=_cabe(d, bien, "Bold Condensed", 46, (W - 48) * 1.0), fill=_TIN + (255,), anchor="lm")
+        ye = y0 + D + 40
+        paso, xq = (ancho - 68) / 4, x0
+        for q, it in enumerate(elem):
+            s = _pop(dt - .5 - q * .12, .35) if dt > .5 + q * .12 else 0
+            if s <= 0:
+                break
+            if isinstance(it, str):                                              # un dato escrito en vez de un sello
+                W2 = x0 + ancho - 68 - xq
+                d.text((xq + 6, ye), it.upper(), font=_cabe(d, it.upper(), "Bold Condensed", 38, W2 - 12), fill=(150, 44, 10, int(255 * min(1, s))), anchor="lm")
+                break
+            k, v = it
+            cx = xq + 32
+            xq += paso
+            _elem(d, k, cx, ye, 50 * s, (COL[k] if v is not None else (138, 124, 104)) + (255,))
+            txt, col = {1: ("LE DUELE MÁS", (150, 44, 10)), 0: ("NORMAL", _TIN), -1: ("RESISTE", (104, 82, 60))}.get(v, ("NADA", _ROJ))
+            d.text((cx + 32, ye), txt, font=_cabe(d, txt, "Bold Condensed", 32, paso - 74, minimo=20), fill=col + (255,), anchor="lm")
+            if v is None:
+                d.line((cx - 24, ye + 24, cx + 24, ye - 24), fill=_ROJ + (255,), width=7)
+        return _salida(im, dt)
+    return fn
+
+
+def tablon(titulo, rutas, i_sello=0, sello="MAL", i_fin=1, remate=None, ancho=1780):
+    """EL TABLÓN DE CACERÍAS (gancho): los 15 enemigos caen como páginas clavadas, una tras otra y torcidas; en i_sello un sello rojo golpea
+    cada página de izquierda a derecha. rutas = [(ruta, foco)]."""
+    cols = 5 if len(rutas) <= 10 else 8
+    fil = math.ceil(len(rutas) / cols)
+    W, H = int((ancho - 60) / cols) - 14, 268
+    h = 110 + fil * (H + 14) + 20 + (84 if remate else 0)
+    rng = np.random.default_rng(8)
+    giros = rng.uniform(-5, 5, len(rutas))
+
+    def carta(q):
+        k = ("tablon", W, H, rutas[q])
+        if k not in _arb:
+            p = _hoja_papel(W, H, 20 + q)
+            D = min(W - 44, H - 60)
+            p.alpha_composite(_cara_c(rutas[q][0], D, rutas[q][1]), ((W - D) // 2, 34))
+            dd = ImageDraw.Draw(p)
+            dd.ellipse(((W - D) // 2 - 3, 31, (W + D) // 2 + 3, 37 + D), outline=_TIN + (255,), width=5)
+            dd.ellipse((W / 2 - 9, 8, W / 2 + 9, 26), fill=(120, 20, 16, 255), outline=(60, 8, 6, 255), width=2)
+            _arb[k] = p.rotate(giros[q], expand=True, resample=Image.BICUBIC)
+        return _arb[k]
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        for q in range(len(rutas)):
+            t = dt - .08 - q * .11
+            if t <= 0:
+                continue
+            f, c = divmod(q, cols)
+            en_fila = min(cols, len(rutas) - f * cols)
+            x = M + (ancho - en_fila * (W + 14)) / 2 + c * (W + 14)
+            y = M + 104 + f * (H + 14)
+            e = 1 + .5 * (1 - _eo(t / .22))
+            r = carta(q)
+            if e > 1.01:
+                r = r.resize((int(r.width * e), int(r.height * e)), Image.BILINEAR)
+            _pega(im, r, max(0, x + W / 2 - r.width / 2), max(0, y + H / 2 - r.height / 2), min(1, t / .12))
+            ts = dt - mk[i_sello] - q * .07
+            if ts > 0:
+                s = 1 + 1.1 * (1 - _eo(ts / .16))
+                f_ = fuente("Bold Condensed", int(62 * s))
+                L = ImageDraw.Draw(im).textlength(sello, font=f_)
+                p = Image.new("RGBA", (int(L + 40), int(80 * s)), (0, 0, 0, 0))
+                dp = ImageDraw.Draw(p)
+                dp.rounded_rectangle((3, 3, p.width - 4, p.height - 4), 10, fill=(150, 18, 14, 235), outline=(255, 226, 214, 255), width=5)
+                dp.text((p.width / 2, p.height / 2), sello, font=f_, fill=(255, 244, 236, 255), anchor="mm")
+                p = p.rotate(-14 + giros[q], expand=True, resample=Image.BICUBIC)
+                _pega(im, p, max(0, x + W / 2 - p.width / 2), max(0, y + H * .83 - p.height / 2), min(1, ts / .08))
+        _remate(ImageDraw.Draw(im), M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def una_de_diez(titulo, ruta, nombre, i_cura=0, i_decima=1, i_fin=2, remate=None, foco=(.5, .3, 1.0), ancho=1560):
+    """LA CURACIÓN QUE TAPA GOLPES: diez espadazos llegan en ráfaga; nueve se rompen contra el capullo verde del enemigo y pasa uno.
+    Su barra de salud SUBE mientras le pegas."""
+    h = 560 + (84 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        D = 290
+        cx, cy = M + ancho - 280, M + 290
+        cura = dt - mk[i_cura]
+        if cura > 0:
+            for k in range(4):
+                r = D / 2 + 12 + ((dt * 40 + k * 13) % 52)
+                d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(120, 230, 90, 255), width=8)
+        im.alpha_composite(_cara(ruta, D, foco), (int(cx - D / 2), int(cy - D / 2)))
+        d.ellipse((cx - D / 2 - 6, cy - D / 2 - 6, cx + D / 2 + 6, cy + D / 2 + 6), outline=((120, 230, 90) if cura > 0 else ORO) + (255,), width=9)
+        _texto(d, (cx, cy + D / 2 + 98), nombre.upper(), fuente("Bold Condensed", 52), HUESO, "mm", track=2)
+        v = .14 + (.62 * _eo(cura / 3.2) if cura > 0 else 0)
+        bx, bw = M + 60, 640
+        _texto(d, (bx, M + 140), "SU SALUD", fuente("Bold Condensed", 42), HUESO, "lm", track=2)
+        d.rounded_rectangle((bx, M + 168, bx + bw, M + 208), 8, fill=(38, 30, 28, 255), outline=(190, 176, 140, 255), width=3)
+        d.rounded_rectangle((bx + 4, M + 172, bx + max(16, bw * v), M + 204), 6, fill=((96, 190, 70) if cura > 0 else SANGRE) + (255,))
+        t = dt - mk[i_decima]
+        gx = cx - D / 2 - 120
+        for q in range(10):
+            tq = t + .5 - q * .13
+            y = M + 256 + (q % 5) * 54 + (27 if q >= 5 else 0)
+            x_i = bx + 10 + (q // 5) * 86
+            if tq < 0:
+                x, a = x_i, 1.0
+            else:
+                x, a = x_i + (gx - x_i) * min(1, tq / .22), 1.0
+            pasa = q == 9
+            if tq > .22 and not pasa:                                    # se rompe
+                z = tq - .22
+                if z < .9:
+                    for w in range(5):
+                        g = 2.3 + w * .42
+                        px, py = gx + math.cos(g) * 190 * z, y + math.sin(g) * 150 * z * (1 if w % 2 else -1) + 160 * z * z
+                        d.line((px, py, px + 20 * math.cos(g + 4 * z), py + 20 * math.sin(g + 4 * z)), fill=(216, 220, 228, int(255 * (1 - z / .9))), width=6)
+                continue
+            if pasa and tq > .22:
+                x = gx + min(76, 260 * (tq - .22))
+            col = (255, 214, 96) if pasa else (214, 218, 226)
+            d.polygon([(x + 74, y), (x + 44, y - 11), (x - 6, y - 7), (x - 6, y + 7), (x + 44, y + 11)], fill=col + (255,), outline=(70, 70, 78, 255))
+            d.rectangle((x - 14, y - 17, x - 6, y + 17), fill=ORO + (255,))
+            d.rectangle((x - 36, y - 5, x - 14, y + 5), fill=(104, 60, 34, 255))
+        if t > .9:
+            s = _pop(t - .9, .35)
+            _texto(d, (M + 520, M + 356), "ENTRA 1", fuente("Bold Condensed", max(8, int(112 * s))), ORO, "mm", track=2)
+            _texto(d, (M + 520, M + 442), "DE CADA 10", fuente("Bold Condensed", max(8, int(60 * s))), HUESO, "mm", track=2)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def oido(titulo, ruta, nombre, pasos, remate=None, foco=(.5, .3, 1.0), tu=None, ancho=1640):
+    """LO QUE OYE UN CIEGO: vista de plano. TÚ en un lado, el enemigo con los ojos vendados al otro; cada estado (etiqueta, alcance 0..1, i)
+    manda ondas que llegan más o menos lejos: si lo tocan, se pone rojo; si no, sigue tranquilo."""
+    h = 610 + (84 if remate else 0)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        act = None
+        for et, al, i in pasos:
+            if dt >= mk[i]:
+                act = (et, al, dt - mk[i])
+        tx, ty, ex = M + 330, M + 340, M + ancho - 300
+        dist = ex - 140 - tx
+        cap = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dc = ImageDraw.Draw(cap)
+        oye = False
+        if act:
+            al, t = act[1], act[2]
+            R = (dist + 60) * al
+            oye = al >= .97 and t > .55
+            col = (255, 92, 70) if al >= .97 else (120, 208, 255)
+            for k in range(5):
+                r = (t * 620 + k * R / 5) % max(40, R)
+                if t * 620 < r:
+                    continue
+                a = int(245 * (1 - .72 * r / R))
+                g = min(48, math.degrees(math.asin(min(1, 172 / max(r, 1)))))
+                dc.arc((tx - r, ty - r, tx + r, ty + r), -g, g, fill=col + (a,), width=9)
+        im.alpha_composite(cap)
+        d = ImageDraw.Draw(im)
+        _tu(im, tx, ty, 92, tu)
+        D = 268
+        sx = 7 * math.sin(dt * 40) if oye else 0
+        im.alpha_composite((_cara_c if ruta.endswith("_3d.png") else _cara)(ruta, D, foco), (int(ex - D / 2 + sx), int(ty - D / 2)))
+        d.ellipse((ex - D / 2 - 6 + sx, ty - D / 2 - 6, ex + D / 2 + 6 + sx, ty + D / 2 + 6), outline=(SANGRE if oye else ORO) + (255,), width=12 if oye else 7)
+        _texto(d, (ex, ty - D / 2 - 38), nombre.upper(), fuente("Bold Condensed", 46), HUESO, "mm", track=2)
+        _texto(d, (ex, ty + D / 2 + 46), "TE OYÓ" if oye else "NO VE NADA", fuente("Bold Condensed", 48), SANGRE if oye else ORO, "mm", track=2)
+        if act:
+            s = _pop(act[2], .3)
+            f = _cabe(d, act[0].upper(), "Bold Condensed", 60, 900)
+            L = d.textlength(act[0].upper(), font=f)
+            xl = M + 70
+            d.rounded_rectangle((xl, M + 118, xl + L + 56, M + 196), 12, fill=(18, 16, 15, 255), outline=((255, 92, 70) if act[1] >= .97 else (120, 208, 255)) + (int(255 * min(1, s)),), width=4)
+            _texto(d, (xl + 28, M + 157), act[0].upper(), f, BLANCO, "lm")
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def vuelve(titulo, ruta, nombre, i_pegas=0, i_te_vas=1, i_fuego=2, i_fin=3, remate=None, foco=(.5, .25, 1.0), ancho=1640):
+    """LA VIDA QUE REGRESA: gráfica viva de la salud del trol. Le pegas y baja a escalones; te vas a descansar y sube entera; con fuego los
+    escalones casi no se recuperan y llega a cero."""
+    h = 620 + (84 if remate else 0)
+
+    def curva(mk):
+        a, b, c = mk[i_pegas], mk[i_te_vas], mk[i_fuego]
+        P = [(a - .2, 1.0)]
+        n = 4
+        for k in range(n):
+            t = a + (b - a) * (k + .4) / n
+            P += [(t, P[-1][1]), (t + .05, P[-1][1] - .17)]
+        P += [(b, P[-1][1]), (min(c - .1, b + max(1.0, (c - b) * .8)), 1.0), (c, 1.0)]
+        for k in range(7):
+            t = c + .25 + k * .42
+            P += [(t, min(1, P[-1][1] + (.012 if k else 0))), (t + .05, max(0, P[-1][1] - .152))]
+        P += [(c + 3.6, 0.0)]
+        return P
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        P = curva(mk)
+        t0, t1 = P[0][0], P[-1][0] + .2
+        x0, x1, y0, y1 = M + 430, M + ancho - 60, M + 150, M + 520
+        X = lambda t: x0 + (x1 - x0) * (t - t0) / (t1 - t0)      # noqa: E731
+        Y = lambda v: y1 - (y1 - y0) * v                          # noqa: E731
+        for v, s in ((1, "LLENA"), (.5, "MITAD"), (0, "MUERTO")):
+            d.line((x0, Y(v), x1, Y(v)), fill=(120, 112, 98, 255), width=2)
+            _texto(d, (x0 - 14, Y(v)), s, fuente("SemiBold Condensed", 34), HUESO, "rm")
+        tr, v = [], 1.0
+        for (ta, va), (tb, vb) in zip(P, P[1:]):
+            if dt <= ta:
+                break
+            f = min(1, (dt - ta) / max(1e-6, tb - ta))
+            v = va + (vb - va) * f
+            tr.append(((X(ta), Y(va)), (X(ta + (tb - ta) * f), Y(v)), ta, vb > va + .05))
+        for p, q, ta, sube in tr:
+            col = (96, 200, 80) if sube else (255, 138, 40) if ta >= mk[i_fuego] else (244, 84, 66)
+            d.line((p, q), fill=col + (255,), width=11)
+            d.ellipse((q[0] - 5, q[1] - 5, q[0] + 5, q[1] + 5), fill=col + (255,))
+        if tr:
+            q = tr[-1][1]
+            if dt >= mk[i_fuego] and v > 0:
+                _elem(d, "fuego", q[0], q[1] - 34 - 5 * math.sin(dt * 20), 74, (255, 160, 50, 255))
+            d.ellipse((q[0] - 14, q[1] - 14, q[0] + 14, q[1] + 14), fill=BLANCO + (255,))
+        for i, s, c in ((i_pegas, "LE PEGAS", SANGRE), (i_te_vas, "TE VAS", (120, 220, 96)), (i_fuego, "FUEGO", (255, 160, 50))):
+            if dt >= mk[i]:
+                z = _pop(dt - mk[i], .3)
+                _texto(d, (max(x0 + 80, X(mk[i]) + 90), y0 - 30), s, fuente("Bold Condensed", max(8, int(44 * z))), c, "mm", track=2)
+        D = 264
+        cx, cy = M + 170, M + 300
+        im.alpha_composite(_cara(ruta, D, foco), (int(cx - D / 2), int(cy - D / 2)))
+        d.ellipse((cx - D / 2 - 6, cy - D / 2 - 6, cx + D / 2 + 6, cy + D / 2 + 6), outline=(ORO if v > 0 else SANGRE) + (255,), width=8)
+        _texto(d, (cx, cy + D / 2 + 46), nombre.upper(), fuente("Bold Condensed", 48), HUESO, "mm", track=2)
+        _texto(d, (cx, cy + D / 2 + 98), f"{int(round(v * 100))} %", fuente("Bold Condensed", 56), BLANCO, "mm")
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def escaner(titulo, ruta, viva_=None, i_pega=0, i_hechizo=1, i_fin=2, remate=None, ancho=1560):
+    """¿ESTATUA O GÁRGOLA?: dos estatuas iguales de piedra; los golpes sacan un «0»; al lanzar Trampa de alma una franja violeta las recorre:
+    la primera sigue gris (PIEDRA), la segunda recupera su color y se sacude (VIVA)."""
+    h = 640 + (84 if remate else 0)
+    W, H = 600, 380
+    def foto(ruta):
+        a = Image.open(ruta).convert("RGBA")
+        if (np.asarray(a.getchannel("A")) < 20).mean() > .15:                      # modelo recortado: va dentro de un nicho de cripta
+            bb = a.getchannel("A").getbbox()
+            a = a.crop(bb)
+            k_ = min(W * .94 / a.width, H * .95 / a.height)
+            a = a.resize((int(a.width * k_), int(a.height * k_)), Image.LANCZOS)
+            yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+            v = np.clip(1 - np.hypot((xx - W / 2) / W * 1.5, (yy - H * .45) / H * 1.3), 0, 1)
+            n_ = Image.fromarray(np.dstack([26 + 60 * v, 30 + 62 * v, 38 + 70 * v]).astype(np.uint8)).convert("RGBA")
+            ImageDraw.Draw(n_).ellipse((W * .16, H * .84, W * .84, H * 1.04), fill=(14, 16, 20, 255))
+            n_.alpha_composite(a, ((W - a.width) // 2, H - a.height))
+            a = n_
+        a = a.convert("RGB")
+        r = W / H
+        w0 = min(a.width, int(a.height * r))
+        color = a.crop(((a.width - w0) // 2, 0, (a.width + w0) // 2, int(w0 / r))).resize((W, H), Image.LANCZOS)
+        color = Image.eval(color, lambda v: min(255, int(v * 1.5 + 10)))
+        return color
+
+    color = foto(ruta)
+    g = np.asarray(color.convert("L"), np.float32)
+    ru = np.random.default_rng(2).normal(0, 9, g.shape)
+    gris = Image.fromarray(np.clip(np.dstack([g * .8 + 34 + ru, g * .8 + 33 + ru, g * .78 + 30 + ru]), 0, 255).astype(np.uint8))
+
+    if viva_:
+        color = foto(viva_)
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        t = dt - mk[i_hechizo]
+        barrido = -80 + (ancho + 160) * min(1, max(0, t) / 1.5)
+        for q in range(2):
+            x = M + 110 + q * (W + 140)
+            y = M + 124
+            pasada = t > 0 and barrido > x - M + W * .8
+            viva = q == 1 and pasada
+            sx = int(6 * math.sin(dt * 46)) if viva else 0
+            im.paste(color if viva else gris, (x + sx, y))
+            borde = (178, 110, 255) if viva else (150, 146, 138)
+            d.rectangle((x + sx - 5, y - 5, x + sx + W + 4, y + H + 4), outline=borde + (255,), width=9 if viva else 6)
+            tp = dt - mk[i_pega] - .1
+            if tp > 0 and t < 0:
+                cz = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                dz = ImageDraw.Draw(cz)
+                for k in range(6):
+                    z = tp - k * .3 - q * .15
+                    if 0 < z < .7:
+                        _texto(dz, (x + 120 + (k * 137) % 380, y + 190 + (k * 61) % 120 - 110 * z), "0", fuente("Bold Condensed", 110), BLANCO, "mm", 255 * (1 - z / .7))
+                im.alpha_composite(cz)
+            if pasada:
+                s = "GÁRGOLA" if viva else "SOLO PIEDRA"
+                f = fuente("Bold Condensed", 60)
+                L = d.textlength(s, font=f)
+                d.rounded_rectangle((x + W / 2 - L / 2 - 30, y + H - 40, x + W / 2 + L / 2 + 30, y + H + 42), 12, fill=((78, 30, 130) if viva else (34, 32, 30)) + (255,), outline=borde + (255,), width=4)
+                _texto(d, (x + W / 2, y + H + 1), s, f, BLANCO, "mm", track=1)
+        if 0 < t < 1.5:
+            cap = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            dc = ImageDraw.Draw(cap)
+            for k in range(26):
+                dc.line((M + barrido - k * 5, M + 104, M + barrido - k * 5, M + 540), fill=(170, 90, 255, int(210 * (1 - k / 26))), width=6)
+            for k in range(14):
+                yy = M + 110 + (k * 97 + dt * 260) % 420
+                dc.ellipse((M + barrido - 8 + 26 * math.sin(k + dt * 9), yy, M + barrido + 8 + 26 * math.sin(k + dt * 9), yy + 16), fill=(226, 190, 255, 255))
+            im.alpha_composite(cap)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def rebote(titulo, ruta, nombre, i_golpe=0, i_vuelve=1, i_flecha=2, i_fin=3, remate=None, foco=(.5, .2, 1.5), arma=None, tu=None, ancho=1640):
+    """EL GOLPE QUE REGRESA: tu ataque poderoso vuela al enemigo, choca con su espejo y vuelve en rojo: tu barra se vacía. Con i_flecha, tres
+    flechas pasan sin rebotar y baja la suya."""
+    h = 600 + (84 if remate else 0)
+
+    def filo(d, x, y, sg, col, z=1.0):
+        if arma:                                                               # la espada real (su punta mira arriba a la izquierda)
+            k = ("rebote", arma, sg)
+            if k not in _arb:
+                e = Image.open(arma).convert("RGBA")
+                e = e.crop(e.getchannel("A").getbbox()).rotate(-135 if sg > 0 else 45, expand=True, resample=Image.BICUBIC)
+                e = e.crop(e.getchannel("A").getbbox())
+                e = e.resize((430, max(2, int(e.height * 430 / e.width))), Image.LANCZOS)
+                al = e.getchannel("A")
+                e = Image.blend(e, Image.new("RGBA", e.size, col + (255,)), .25 if sg > 0 else .6)
+                e.putalpha(al)
+                aura = Image.new("RGBA", (e.width + 80, e.height + 80), col + (0,))
+                m = Image.new("L", aura.size, 0)
+                m.paste(al, (40, 40))
+                aura.putalpha(m.filter(ImageFilter.GaussianBlur(16)).point(lambda v: min(255, int(v * 1.7))))
+                aura.alpha_composite(e, (40, 40))
+                _arb[k] = aura
+            e = _arb[k]
+            d._image.alpha_composite(e, (max(0, int(x - e.width / 2 - sg * 60)), int(y - e.height / 2)))
+            return
+        pts = [(118, 0), (40, -58), (-92, -84), (-22, -26), (-60, 0), (-22, 26), (-92, 84), (40, 58)]
+        d.polygon([(x + sg * a * z, y + b * z) for a, b in pts], fill=col + (255,), outline=(60, 20, 14, 255))
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        d = ImageDraw.Draw(im)
+        tx, ex, cy = M + 210, M + ancho - 230, M + 320
+        tg, tv, tf = dt - mk[i_golpe], dt - mk[i_vuelve], dt - mk[i_flecha]
+        mio = 1.0 if tv < .5 else max(.0, 1 - _eo((tv - .5) / .3))
+        if tf > 0:
+            mio = 1.0
+        suya = 1.0 - (.27 * sum(1 for k in range(3) if tf > .45 + k * .45))
+        D = 270
+        _tu(im, tx, cy - 6, 108, tu, SANGRE if mio < .05 else HUESO, 12 if mio < .05 else 7)
+        im.alpha_composite(_cara(ruta, D, foco), (int(ex - D / 2), int(cy - D / 2)))
+        d.ellipse((ex - D / 2 - 6, cy - D / 2 - 6, ex + D / 2 + 6, cy + D / 2 + 6), outline=ORO + (255,), width=8)
+        _texto(d, (ex, cy - D / 2 - 40), nombre.upper(), _cabe(d, nombre.upper(), "Bold Condensed", 46, 420), HUESO, "mm", track=1)
+        for x, v, s in ((tx, mio, "TU SALUD"), (ex, suya, "SU SALUD")):
+            d.rounded_rectangle((x - 160, cy + 172, x + 160, cy + 208), 8, fill=(38, 30, 28, 255), outline=(190, 176, 140, 255), width=3)
+            if v > .02:
+                d.rounded_rectangle((x - 156, cy + 176, x - 156 + 312 * v, cy + 204), 6, fill=(206, 44, 34, 255))
+            _texto(d, (x, cy + 238), s, fuente("SemiBold Condensed", 36), HUESO, "mm", track=1)
+        xe = ex - D / 2 - 60
+        if tg > 0 and tf <= 0:
+            f = min(1, tg / .45)
+            if tv <= 0:
+                if f < 1:
+                    filo(d, tx + 130 + (xe - 60 - tx - 130) * f, cy, 1, (255, 216, 110))
+                else:
+                    filo(d, xe - 60 + 5 * math.sin(dt * 60), cy, 1, (255, 216, 110))
+            elif tv < .55:
+                filo(d, xe - 60 - (xe - 60 - tx - 120) * min(1, tv / .5), cy, -1, (240, 60, 44), 1.15)
+            zc = tg - .45
+            if zc > 0:
+                br = .55 + .45 * math.sin(dt * 14) if tv < .3 else max(0, 1 - (tv - .3))
+                d.arc((ex - D / 2 - 66, cy - 176, ex + D / 2 + 66, cy + 176), 122, 238, fill=(190, 226, 255, int(255 * max(.35, br))), width=16)
+        if tv > .75 and tf <= 0:
+            _texto(d, ((tx + ex) / 2, cy - 20), "TU PROPIO GOLPE", fuente("Bold Condensed", max(8, int(72 * _pop(tv - .75, .3)))), SANGRE, "mm", track=2)
+        if tf > 0:
+            for k in range(3):
+                z = tf - k * .45
+                if z <= 0:
+                    continue
+                x = tx + 130 + (ex - 70 - tx - 130) * min(1, z / .42)
+                y = cy - 66 + k * 60
+                d.line((x - 130, y, x, y), fill=(206, 176, 124, 255), width=9)
+                d.polygon([(x + 32, y), (x - 4, y - 15), (x - 4, y + 15)], fill=(232, 232, 238, 255))
+                for sg in (-1, 1):
+                    d.line((x - 130, y, x - 156, y + sg * 17), fill=(196, 60, 50, 255), width=8)
+            _texto(d, ((tx + ex) / 2, cy + 150), "LAS FLECHAS NO VUELVEN", fuente("Bold Condensed", 54), ORO, "mm", 255 * _eo(tf / .3), track=1)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def _dragon_plano(z):
+    """Dragón visto desde arriba, mirando a la derecha (RGBA, z = largo en px, supermuestreado)."""
+    k = ("dragplano", z)
+    if k in _arb:
+        return _arb[k]
+    S = 3
+    W, H = z * S, int(z * .92) * S
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    cy = H / 2
+    P = lambda x, y: (x * W, cy + y * W)     # noqa: E731
+    CU, AL, CL = (104, 88, 72, 255), (142, 116, 86, 255), (52, 42, 34, 255)
+    for s in (-1, 1):
+        d.polygon([P(.60, s * .05), P(.66, s * .20), P(.60, s * .42), P(.50, s * .33), P(.42, s * .43), P(.36, s * .30), P(.27, s * .36), P(.31, s * .17), P(.38, s * .05)],
+                  fill=AL, outline=CL)
+        for x, y in ((.60, .42), (.42, .43), (.27, .36)):
+            d.line([P(.655, s * .19), P(x, s * y)], fill=CL, width=int(W * .009))
+        d.line([P(.58, s * .04), P(.66, s * .20)], fill=CU, width=int(W * .03))
+        d.polygon([P(.37, s * .04), P(.33, s * .12), P(.27, s * .13), P(.31, s * .04)], fill=CU, outline=CL)
+    cola = [(.40, .0, .050), (.32, .004, .042), (.24, .016, .032), (.16, .02, .023), (.09, .006, .015), (.03, -.02, .006)]
+    esp = [(.62, .0, .062), (.52, .0, .074), (.44, .0, .062)] + cola
+    cuello = [(.62, 0, .058), (.68, .002, .044), (.74, .004, .036), (.79, .002, .033)]
+    for L in (esp, cuello):
+        d.polygon([P(x, y - r) for x, y, r in L] + [P(x, y + r) for x, y, r in L[::-1]], fill=CU, outline=CL)
+        for x, y, r in L:
+            d.ellipse((*P(x - r, y - r), *P(x + r, y + r)), fill=CU)
+    d.polygon([P(.78, -.042), P(.85, -.05), P(.955, -.018), P(.97, 0), P(.955, .018), P(.85, .05), P(.78, .042)], fill=CU, outline=CL)
+    for s in (-1, 1):
+        d.polygon([P(.81, s * .036), P(.72, s * .085), P(.79, s * .05)], fill=(204, 188, 156, 255), outline=CL)
+        d.ellipse((*P(.862, s * .03 - .008), *P(.88, s * .03 + .008)), fill=(255, 176, 40, 255))
+    for q in range(17):
+        x = .76 - q * .042
+        yy = 0 if x > .4 else .012
+        d.polygon([P(x, yy - .009), P(x - .03, yy), P(x, yy + .009)], fill=(214, 198, 166, 255))
+    _arb[k] = im.resize((W // S, H // S), Image.LANCZOS)
+    return _arb[k]
+
+
+def desde_arriba(titulo, i_frente=0, i_muerde=1, i_lado=2, i_fin=3, remate=None, cenital=None, tu=None, ancho=1700):
+    """EL MAPA DE LA PELEA: el dragón visto desde arriba; el cono de la boca en rojo (escupe, muerde), los costados en oro y la cola avisada. Tu
+    ficha entra por delante, tiembla dentro del rojo y rodea hasta el costado."""
+    h = 930 + (84 if remate else 0)
+    Z = 640 if cenital else 820
+    fx, fy, rx, ry = (.84, 208, 116, 112) if cenital else (.60, 236, 190, 74)      # tu sitio: al costado del cuello
+
+    def fn(dt, dur, marcas):
+        mk = list(marcas) + [99] * 10
+        im, M = _humo(ancho, h, titulo)
+        x0, cy = M + 210, M + 512
+        boca = (x0 + Z * .95, cy)
+        cap = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        dc = ImageDraw.Draw(cap)
+        tf, tm, tl = dt - mk[i_frente], dt - mk[i_muerde], dt - mk[i_lado]
+        if tf > 0:
+            a = int(150 * _eo(tf / .4))
+            R = 540
+            dc.pieslice((boca[0] - 60 - R, cy - R, boca[0] - 60 + R, cy + R), -27, 27, fill=(214, 36, 24, a), outline=(255, 120, 96, 255), width=5)
+        if tl > 0:
+            a = int(140 * _eo(tl / .4))
+            for s in (-1, 1):
+                cx_, cy_ = x0 + Z * fx, cy + s * fy
+                dc.ellipse((cx_ - rx, cy_ - ry, cx_ + rx, cy_ + ry), fill=(226, 182, 74, a), outline=(255, 226, 140, 255), width=5)
+        if tm > 0:
+            for k in range(26):
+                u = (dt * 1.5 + k * .618) % 1
+                g = math.radians(-21 + (k * k * 7 + k * 5) % 43)
+                r = 40 + 420 * u
+                z = 9 + 24 * u
+                px, py = boca[0] - 50 + r * math.cos(g), cy + r * math.sin(g)
+                dc.ellipse((px - z, py - z, px + z, py + z), fill=(255, int(214 - 130 * u), int(90 - 60 * u), 235))
+        im.alpha_composite(cap)
+        dr = _libre(cenital, Z, 820) if cenital else _dragon_plano(Z)
+        im.alpha_composite(dr, (int(x0 + Z - dr.width), int(cy - dr.height / 2)))
+        d = ImageDraw.Draw(im)
+        if tf > 0:
+            _texto(d, (M + ancho - 210, cy - 262), "AQUÍ ESCUPE", fuente("Bold Condensed", 50), SANGRE, "mm", 255 * _eo(tf / .3), track=1)
+            _texto(d, (M + ancho - 210, cy + 262), "Y AQUÍ MUERDE", fuente("Bold Condensed", 50), SANGRE, "mm", 255 * (_eo(tm / .3) if tm > 0 else 0), track=1)
+        if tl > 0:
+            _texto(d, (x0 + Z * fx + rx + 130, cy + fy + 96), "TU SITIO", fuente("Bold Condensed", 56), ORO, "mm", 255 * _eo(tl / .3), track=2)
+            _texto(d, (x0 + Z * .12, cy + 84), "OJO CON LA COLA", fuente("SemiBold Condensed", 38), HUESO, "mm", 255 * _eo(tl / .3), track=1)
+        xa, ya = M + ancho - 250, cy
+        if tf > 0:
+            u = _eo(tf / .7)
+            xa = M + ancho - 60 - (M + ancho - 60 - boca[0] - 150) * u
+            if tm > 0:
+                xa += 6 * math.sin(dt * 50)
+        if tl > 0:
+            u = _eo(tl / 1.1)
+            g = u * math.pi / 2
+            xb, yb = x0 + Z * fx, cy + fy
+            xa, ya = xb + (boca[0] + 150 - xb) * math.cos(g), cy + (yb - cy) * math.sin(g)
+        _tu(im, xa, ya, 62, tu, ORO if tl > .9 else BLANCO, 6)
+        _remate(d, M, ancho, h, remate, dt, mk)
+        return _salida(im, dt)
+    return fn
+
+
+def cazados(titulo, filas, ancho=1800):
+    """LA HOJA PARA CAPTURA: los 15 enemigos y su clave en tres columnas sobre una sola página de pergamino; filas = [(ruta, foco, nombre, clave)]."""
+    cols = 3
+    por = math.ceil(len(filas) / cols)
+    fh = 152
+    h = 118 + fh * por + 30
+
+    def fn(dt, dur, marcas):
+        M = 30
+        im = Image.new("RGBA", (ancho + 2 * M, h + 2 * M), (0, 0, 0, 0))
+        im.alpha_composite(_hoja_papel(ancho, h, 40), (M, M))
+        d = ImageDraw.Draw(im)
+        d.text((M + ancho / 2, M + 62), titulo.upper(), font=_cabe(d, titulo.upper(), "Bold Condensed", 62, ancho - 160), fill=_ROJ + (255,), anchor="mm")
+        d.line((M + 70, M + 104, M + ancho - 70, M + 104), fill=_TIN + (255,), width=3)
+        cw = (ancho - 100) / cols
+        for q, (ruta, foco, nom, clave) in enumerate(filas):
+            t = dt - .1 - q * .07
+            if t <= 0:
+                continue
+            c, f = divmod(q, por)
+            x, y = M + 50 + c * cw, M + 122 + f * fh
+            u = _eo(t / .3)
+            _pega(im, _cara_c(ruta, 128, foco), x, y + 6, u)
+            d.ellipse((x - 3, y + 3, x + 131, y + 137), outline=_TIN + (int(255 * u),), width=4)
+            W = cw - 128 - 34
+            d.text((x + 146, y + 42), f"{len(filas) - q}. {nom}".upper(), font=_cabe(d, f"{len(filas) - q}. {nom}".upper(), "Bold Condensed", 44, W), fill=_TIN + (int(255 * u),), anchor="lm")
+            fc = fuente("SemiBold Condensed", 36)
+            for j, ln in enumerate(_partir(d, clave, fc, W)[:2]):
+                d.text((x + 146, y + 82 + 36 * j), ln, font=fc, fill=(128, 36, 14, int(255 * u)), anchor="lm")
         return _salida(im, dt)
     return fn

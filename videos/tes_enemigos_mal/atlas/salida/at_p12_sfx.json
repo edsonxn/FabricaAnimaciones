@@ -1,0 +1,142 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.282,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/cascarudo_avisa.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 3.148,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_1.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 3.594,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_2.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 4.097,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_3.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 4.572,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_1.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 5.018,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_2.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 5.332,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/cascarudo_avisa.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 6.532,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/cascarudo_ataca.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 7.047,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/acido_va.wav",
+  "volumen": 0.8
+ },
+ {
+  "t": 7.474,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/armadura_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 7.575,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/acido_da.wav",
+  "volumen": 0.85
+ },
+ {
+  "t": 7.752,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/cascarudo_avisa.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 18.332,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/chapuzon.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 18.42,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/marea.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 18.613,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 18.832,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/chapuzon.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 18.879,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 19.216,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 19.513,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 19.779,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 22.07,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/cascarudo_avisa.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 23.682,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/brillo_1.wav",
+  "volumen": 0.35
+ },
+ {
+  "t": 23.81,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tensa.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 23.99,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pinzas.wav",
+  "volumen": 0.45
+ },
+ {
+  "t": 24.771,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/arco_1.wav",
+  "volumen": 0.7
+ },
+ {
+  "t": 25.118,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/flecha_1.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 25.33,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/cascarudo_duele_1.wav",
+  "volumen": 0.4
+ }
+]

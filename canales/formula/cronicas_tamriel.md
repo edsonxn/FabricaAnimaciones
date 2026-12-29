@@ -20,6 +20,13 @@
 - Tomas Atlas del principio de 8-10 s pegadas una tras otra pierden 2-3 pp/min más que su alrededor; a mitad de video el Atlas no hunde.
 - Brasil (pt-BR) es el país que más retiene (52,5 %); España 4 pp menos que México.
 
+## FÓRMULA VIGENTE — 29-dic-2026 (RGC §R45; métricas, ideas y comentarios del 29-dic)
+- 90 d: 446,5 mil vistas · 47,4 % visto · 8 750 subs. Seguidores NUNCA 12,7 mil en < 1 día; nivel MAL 28,9 mil en ~4 d (49,7 % visto); haces MAL 21,4 mil; parejas NUNCA 36,6 mil.
+- Fuera: SmackerUnknown «You're Fighting Draugr WRONG» ×4,7 (mecánica que contradice lo que hace el jugador). Búsquedas: «skyrim» 3 946 · builds ~500 · «serana» 79.
+- Pedido directo: @pablo1245 (28-dic, enemigos comunes más fuertes, dragón legendario).
+- **Elegido (29-dic, sin el usuario, §R79): «15 enemigos de Skyrim que llevas AÑOS matando MAL»** → `videos/tes_enemigos_mal/`, jue 31-dic. Polaridad MAL × lista de monstruos con nombre; evita la tercera lista de personajes NUNCA seguida.
+- Fila: edades de personajes, límites de Skyrim (@coffeenugget), mejores esposas/seguidores, hechizos, voces por raza.
+
 ## FÓRMULA VIGENTE — 24-dic-2026 (RGC §R45; ideas --actualizar y métricas del 24-dic, comentarios nuevos ≥ 14-dic)
 - 90 d: 399,5 mil vistas · 47,1 % visto · 8 240 subs. Contra la mediana de largos (2 647): NUNCA misiones ×17,1 · NUNCA cosas ×11,5 · PIERDES ×9,7 · builds ×8,6 · HACES MAL 18,9 mil. Búsquedas: «skyrim» 3 263 · «skyrim build(s)» 391.
 - Fuera: **KiwiKawate (español) «Subir Destrucción no te hace más fuerte en Skyrim» ×13,4 en ~3 días** (señal directa) · SmackerUnknown «Fighting Draugr WRONG» ×4,7 · Longbrow builds ×13,6 · KriK nivel 1337 ×5,6. Radar: ninguna noticia de TES → tema atemporal.

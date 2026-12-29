@@ -1,0 +1,127 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.327,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_1.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 0.883,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_2.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 1.375,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_3.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 1.887,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_1.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 2.443,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_2.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 3.018,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 11.69,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_2.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 12.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/madre_sale.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 13.718,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_3.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 14.23,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_1.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 14.786,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_2.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 15.278,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_3.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 16.49,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_1.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 17.046,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_2.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 17.173,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/brillo_1.wav",
+  "volumen": 0.35
+ },
+ {
+  "t": 17.524,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/brillo_3.wav",
+  "volumen": 0.35
+ },
+ {
+  "t": 17.538,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nievelenta_3.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 19.581,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/copia.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 20.131,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/copia.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 20.681,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/copia.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 22.411,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_3.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 22.978,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_4.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 23.255,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 23.821,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ }
+]

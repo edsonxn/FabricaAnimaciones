@@ -1,0 +1,858 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 7.484,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "En Skyrim hay un enemigo completamente ciego. Y tú apagas la antorcha para que no te vea."
+ },
+ {
+  "id": "scene-002",
+  "t0": 7.484,
+  "t1": 16.421,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Hay otro que se cura cada vez que te alejas a tomarte una poción. Y hay un gigante de metal al que se le gana pegándose a sus piernas."
+ },
+ {
+  "id": "scene-003",
+  "t0": 16.421,
+  "t1": 26.835,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Hoy, quince enemigos de Skyrim que llevas años matando mal. Sin mods, y sin subir ni un nivel: solo con saber dónde ponerte."
+ },
+ {
+  "id": "scene-004",
+  "t0": 26.835,
+  "t1": 35.415,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Están por todo el mapa: del Túmulo de las Cataratas Lúgubres a la Última Vigilia. Y de cada uno te llevas dos cosas:"
+ },
+ {
+  "id": "scene-005",
+  "t0": 35.415,
+  "t1": 42.983,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "lo que haces, y lo que funciona. Quédate hasta el número uno, porque ese lo has matado cien veces."
+ },
+ {
+  "id": "scene-006",
+  "t0": 42.983,
+  "t1": 47.832,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y las cien, desde el peor sitio posible."
+ },
+ {
+  "id": "scene-007",
+  "t0": 47.832,
+  "t1": 54.516,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número quince. El draugr. Se abre el ataúd, y tú haces lo educado:"
+ },
+ {
+  "id": "scene-008",
+  "t0": 54.516,
+  "t1": 59.82,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "esperas a que salga. Error. Mientras se levanta, no puede atacar,"
+ },
+ {
+  "id": "scene-009",
+  "t0": 59.82,
+  "t1": 67.784,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "y tampoco puede defenderse. Te está regalando los primeros golpes. Y guarda el veneno, que ya está muerto:"
+ },
+ {
+  "id": "scene-010",
+  "t0": 67.784,
+  "t1": 77.93,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "a casi ninguno le hace nada. Y el hielo, la mitad. Lleva siglos acostado. Otro ratito no le va a molestar."
+ },
+ {
+  "id": "scene-011",
+  "t0": 77.93,
+  "t1": 86.162,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número catorce. El atronach de las llamas. Le das el último espadazo, te quedas a ver cómo cae,"
+ },
+ {
+  "id": "scene-012",
+  "t0": 86.162,
+  "t1": 93.437,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "y explota. Contigo al lado. No fue mala suerte: explota siempre que muere."
+ },
+ {
+  "id": "scene-013",
+  "t0": 93.437,
+  "t1": 103.104,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y tu bola de fuego no le hace nada, porque está hecho de fuego. Hielo, que es lo que más le duele. Y el último golpe,"
+ },
+ {
+  "id": "scene-014",
+  "t0": 103.104,
+  "t1": 112.93,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "de lejos: con arco o con magia. Hasta para morirse, tiene que ser el centro de atención."
+ },
+ {
+  "id": "scene-015",
+  "t0": 112.93,
+  "t1": 120.701,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número trece. La madre fatua. Ves unas lucecitas flotando en la nieve, y les pegas."
+ },
+ {
+  "id": "scene-016",
+  "t0": 120.701,
+  "t1": 130.104,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Ellas no te habían hecho nada. Son pacíficas. Y lo que hace salir a la madre es justo eso: tu espadazo."
+ },
+ {
+  "id": "scene-017",
+  "t0": 130.104,
+  "t1": 138.974,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "¿Ya salió? No la persigas a ella. Apaga primero las luces. Con ellas, se copia a sí misma todas las veces que quiera."
+ },
+ {
+  "id": "scene-018",
+  "t0": 138.974,
+  "t1": 144.856,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Sin ellas, no puede. Les pegaste a las niñas, y salió la madre."
+ },
+ {
+  "id": "scene-019",
+  "t0": 144.856,
+  "t1": 150.43,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "En cualquier pueblo del mundo, eso es culpa tuya."
+ },
+ {
+  "id": "scene-020",
+  "t0": 150.43,
+  "t1": 157.392,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número doce. El cascarudo. Es un bicho gigante que escupe veneno, así que te alejas."
+ },
+ {
+  "id": "scene-021",
+  "t0": 157.392,
+  "t1": 162.071,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y le das justo la distancia que necesita para escupirte."
+ },
+ {
+  "id": "scene-022",
+  "t0": 162.071,
+  "t1": 171.75,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "El escupitajo te sigue quemando siete segundos. De cerca, con las pinzas, te envenena mucho menos. ¿No quieres acercarte?"
+ },
+ {
+  "id": "scene-023",
+  "t0": 171.75,
+  "t1": 179.871,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Busca agua. No le gusta cruzarla, ni aunque le llegue a las rodillas. Y desde la otra orilla, arco."
+ },
+ {
+  "id": "scene-024",
+  "t0": 179.871,
+  "t1": 187.881,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Insecto blindado, veneno mortal, vive en la oscuridad. Y le da miedo un charco."
+ },
+ {
+  "id": "scene-025",
+  "t0": 187.881,
+  "t1": 196.175,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número once. La esfera enana. Todo el mundo te dijo lo mismo: a los robots enanos, rayo."
+ },
+ {
+  "id": "scene-026",
+  "t0": 196.175,
+  "t1": 202.995,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Pues no. El rayo le hace exactamente lo mismo que el fuego, y los dos llegan recortados:"
+ },
+ {
+  "id": "scene-027",
+  "t0": 202.995,
+  "t1": 207.482,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "la esfera resiste una cuarta parte de toda la magia."
+ },
+ {
+  "id": "scene-028",
+  "t0": 207.482,
+  "t1": 214.182,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Lo que sí es verdad es lo que nunca sirve, que son el hielo y el veneno. Cero."
+ },
+ {
+  "id": "scene-029",
+  "t0": 214.182,
+  "t1": 222.518,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Es una bola de metal, no se va a resfriar. Y su prima, la araña enana, también explota al morir."
+ },
+ {
+  "id": "scene-030",
+  "t0": 222.518,
+  "t1": 232.87,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "En eso los enanos y los atronachs tuvieron la misma idea. Años cargando un bastón de rayos por media ruina. Buen ejercicio."
+ },
+ {
+  "id": "scene-031",
+  "t0": 232.87,
+  "t1": 241.396,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número diez. El vampiro. Y vas bien preparado, con veneno en la espada y ajo en el bolsillo."
+ },
+ {
+  "id": "scene-032",
+  "t0": 241.396,
+  "t1": 246.516,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "El veneno no le hace nada. Es inmune. Y el ajo, tampoco:"
+ },
+ {
+  "id": "scene-033",
+  "t0": 246.516,
+  "t1": 256.797,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "en Skyrim hay un vampiro que vende ingredientes de alquimia, y el ajo te lo despacha él mismo. Lo que funciona es el fuego. Y la plata:"
+ },
+ {
+  "id": "scene-034",
+  "t0": 256.797,
+  "t1": 264.362,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "cualquier arma de plata le hace veinte puntos más en cada golpe. Thunderking no piensa dejar a Serana."
+ },
+ {
+  "id": "scene-035",
+  "t0": 264.362,
+  "t1": 271.162,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Se presenta como paladín vampírico, renegado, que juró limpiar Tamriel de los vampiros malos."
+ },
+ {
+  "id": "scene-036",
+  "t0": 271.162,
+  "t1": 275.314,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Gracias, Thunderking. Empieza por el que vende ajo."
+ },
+ {
+  "id": "scene-037",
+  "t0": 275.314,
+  "t1": 280.43,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Le compraste el ajo a un vampiro. Y te cobró caro."
+ },
+ {
+  "id": "scene-038",
+  "t0": 280.43,
+  "t1": 290.348,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número nueve. El gato sable. Sales corriendo en línea recta, delante de uno de los animales más rápidos del juego."
+ },
+ {
+  "id": "scene-039",
+  "t0": 290.348,
+  "t1": 300.544,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Corre muchísimo, pero gira fatal. No huyas: rodéalo. Pasa de largo, y le pegas en el costado mientras da la vuelta."
+ },
+ {
+  "id": "scene-040",
+  "t0": 300.544,
+  "t1": 308.786,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y si tienes un río cerca, todavía mejor, porque al final es un gato y a los gatos no les gusta el agua."
+ },
+ {
+  "id": "scene-041",
+  "t0": 308.786,
+  "t1": 319.106,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Milo convenció a su novia de jugar Skyrim. Hizo su personaje, llegó a Cauce Boscoso, atacó a una gallina, y no volvió a jugar nunca."
+ },
+ {
+  "id": "scene-042",
+  "t0": 319.106,
+  "t1": 324.741,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Gracias, Milo. Esa gallina ha retirado a más aventureros que Alduin."
+ },
+ {
+  "id": "scene-043",
+  "t0": 324.741,
+  "t1": 332.736,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Al gato sable, por lo menos, lo puedes rodear. A la gallina la defiende el pueblo entero."
+ },
+ {
+  "id": "scene-044",
+  "t0": 332.736,
+  "t1": 336.689,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número ocho. El spriggan. Casi lo tienes."
+ },
+ {
+  "id": "scene-045",
+  "t0": 336.689,
+  "t1": 344.266,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Se agacha, empieza a brillar, y tú le pegas más fuerte. Más rápido. Con todo."
+ },
+ {
+  "id": "scene-046",
+  "t0": 344.266,
+  "t1": 351.616,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y no le estás haciendo casi nada. Mientras se cura, de cada golpe solo le entra la décima parte."
+ },
+ {
+  "id": "scene-047",
+  "t0": 351.616,
+  "t1": 360.656,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Para. Recupera el aliento, y espera, porque curarse de verdad solo puede hacerlo una vez en toda la pelea."
+ },
+ {
+  "id": "scene-048",
+  "t0": 360.656,
+  "t1": 367.678,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Cuando termine, fuego: es un árbol. Gotik nos dice que este guion es copia y pega."
+ },
+ {
+  "id": "scene-049",
+  "t0": 367.678,
+  "t1": 378.099,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y lo remata con un insulto en inglés, escrito tal como le sonó. Gotik, ahí sí te creo: eso no lo copiaste de ningún lado."
+ },
+ {
+  "id": "scene-050",
+  "t0": 378.099,
+  "t1": 387.93,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y si oyes un oso detrás, viene con él. El spriggan llama a los animales. Así que a ti también te toca traer a un amigo."
+ },
+ {
+  "id": "scene-051",
+  "t0": 387.93,
+  "t1": 393.948,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número siete. El falmer. Apagas la antorcha, te arrimas a la pared,"
+ },
+ {
+  "id": "scene-052",
+  "t0": 393.948,
+  "t1": 401.076,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "y cruzas la cueva a oscuras, para que no te vea. No te ve nunca. Es ciego."
+ },
+ {
+  "id": "scene-053",
+  "t0": 401.076,
+  "t1": 407.665,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Lo único que conseguiste es que ahora los ciegos sean dos. Lo que hace es oírte."
+ },
+ {
+  "id": "scene-054",
+  "t0": 407.665,
+  "t1": 413.385,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y lo que te delata es correr, y el peso de la armadura que llevas puesta."
+ },
+ {
+  "id": "scene-055",
+  "t0": 413.385,
+  "t1": 419.883,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Camina, y consigue el encantamiento de Amortiguar. Gavy escribe que es durísimo saber"
+ },
+ {
+  "id": "scene-056",
+  "t0": 419.883,
+  "t1": 429.163,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "detectar cuándo un video lo hace una inteligencia artificial. Gavy, tengo voz de estatua, y no he respirado en todo el video."
+ },
+ {
+  "id": "scene-057",
+  "t0": 429.163,
+  "t1": 436.572,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Hay falmer que lo notaron antes que tú. Enciende la antorcha, camina despacio, y míralo a la cara."
+ },
+ {
+  "id": "scene-058",
+  "t0": 436.572,
+  "t1": 440.193,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Él no va a poder decir lo mismo."
+ },
+ {
+  "id": "scene-059",
+  "t0": 440.193,
+  "t1": 446.856,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número seis. El sacerdote dragón. Lo persigues. Y él flota hacia atrás,"
+ },
+ {
+  "id": "scene-060",
+  "t0": 446.856,
+  "t1": 453.919,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "sin parar, y te va lanzando hechizos. Llevas años corriendo detrás de una túnica."
+ },
+ {
+  "id": "scene-061",
+  "t0": 453.919,
+  "t1": 459.579,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Retrocede muy rápido, y no se detiene nunca. Así que no lo persigas:"
+ },
+ {
+  "id": "scene-062",
+  "t0": 459.579,
+  "t1": 464.542,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "arrincónalo. Contra una pared, se le acaba el truco."
+ },
+ {
+  "id": "scene-063",
+  "t0": 464.542,
+  "t1": 472.016,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "El veneno no le hace nada. Y no te asomes al sarcófago: la tapa sale volando en cuanto te acercas."
+ },
+ {
+  "id": "scene-064",
+  "t0": 472.016,
+  "t1": 480.096,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Ozzymandiaz nos pide que cambiemos esta voz sexual, por Dios. Ozzymandiaz, yo estaba leyendo cuánto aguanta un perro."
+ },
+ {
+  "id": "scene-065",
+  "t0": 480.096,
+  "t1": 490.43,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Lo que sentiste, lo pusiste tú. Miles de años encerrado en una caja. Y lo primero que hace al verte es alejarse."
+ },
+ {
+  "id": "scene-066",
+  "t0": 490.43,
+  "t1": 497.378,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número cinco. El centurión enano. Lo ves despertar, das unos pasos hacia atrás,"
+ },
+ {
+  "id": "scene-067",
+  "t0": 497.378,
+  "t1": 506.887,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "muy prudente, y ahí te alcanza el chorro de vapor. Haz lo contrario. Pégate a él, hasta tocarle las piernas."
+ },
+ {
+  "id": "scene-068",
+  "t0": 506.887,
+  "t1": 514.636,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "No puede bajar los brazos, y no puede agachar la cabeza. Lo rodeas, y no te encuentra."
+ },
+ {
+  "id": "scene-069",
+  "t0": 514.636,
+  "t1": 524.883,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y si todavía está colgado en su andamio, prueba el grito de Fuerza implacable. A veces se queda apagado un rato, y le puedes pegar gratis."
+ },
+ {
+  "id": "scene-070",
+  "t0": 524.883,
+  "t1": 532.865,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Hasta mil puntos de salud, brazos como columnas, y nadie le enseñó a mirar hacia abajo."
+ },
+ {
+  "id": "scene-071",
+  "t0": 532.865,
+  "t1": 539.881,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número cuatro. El trol. Le pegas, te alejas, te tomas una poción, y vuelves."
+ },
+ {
+  "id": "scene-072",
+  "t0": 539.881,
+  "t1": 549.004,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y está como nuevo. El trol se cura solo, todo el rato. Cada descanso que te tomas tú, él lo aprovecha mejor."
+ },
+ {
+  "id": "scene-073",
+  "t0": 549.004,
+  "t1": 556.704,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Fuego. Le duele más, y además le frena la curación. Con un arma ligera y rápida, sin soltarlo."
+ },
+ {
+  "id": "scene-074",
+  "t0": 556.704,
+  "t1": 564.88,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "¿No tienes fuego? Un veneno de los que duran hace el mismo trabajo. Pero ojo: la frena, no la apaga."
+ },
+ {
+  "id": "scene-075",
+  "t0": 564.88,
+  "t1": 573.826,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Si paras de pegarle, vuelve a curarse. Pirulo Tropical lleva a Farkas, porque mete unos mandoblazos como panes gallegos."
+ },
+ {
+  "id": "scene-076",
+  "t0": 573.826,
+  "t1": 583.049,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Gracias, Pirulo. De una espada, un trol se cura. De un pan gallego, no se levanta nadie. El trol tiene tres ojos."
+ },
+ {
+  "id": "scene-077",
+  "t0": 583.049,
+  "t1": 587.891,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y con los tres vio cómo te ibas a descansar."
+ },
+ {
+  "id": "scene-078",
+  "t0": 587.891,
+  "t1": 598.438,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Un momento. Somos ocho mil setecientos, camino de diez mil. Y Andrés nos escribió: ya de tanto ver que me suscriba, me suscribí."
+ },
+ {
+  "id": "scene-079",
+  "t0": 598.438,
+  "t1": 607.93,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Gracias, Andrés. Con los trols, no parar funciona. Contigo, también. Los demás: vamos a seguir."
+ },
+ {
+  "id": "scene-080",
+  "t0": 607.93,
+  "t1": 613.318,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número tres. La gárgola. Ves una estatua, ya no te fías de nadie,"
+ },
+ {
+  "id": "scene-081",
+  "t0": 613.318,
+  "t1": 618.746,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "y le pegas tú primero. Treinta golpes. Y ni un rasguño."
+ },
+ {
+  "id": "scene-082",
+  "t0": 618.746,
+  "t1": 625.506,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Mientras es de piedra, no se le puede hacer daño. Ninguno. Se despierta cuando ella quiere,"
+ },
+ {
+  "id": "scene-083",
+  "t0": 625.506,
+  "t1": 634.062,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "y para entonces tú ya estás sin aliento. El truco es Trampa de alma. Lánzasela a la estatua:"
+ },
+ {
+  "id": "scene-084",
+  "t0": 634.062,
+  "t1": 643.326,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "el hechizo distingue a una gárgola dormida de una piedra cualquiera. Y cuando despierte, nada de veneno, y nada de parálisis."
+ },
+ {
+  "id": "scene-085",
+  "t0": 643.326,
+  "t1": 652.93,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Es inmune a los dos. Llevas años peleándote con la decoración. Y de vez en cuando, la decoración aceptaba."
+ },
+ {
+  "id": "scene-086",
+  "t0": 652.93,
+  "t1": 661.601,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Número dos. El guerrero de ébano. Te busca cuando llegas al nivel ochenta, y te pide una muerte digna."
+ },
+ {
+  "id": "scene-087",
+  "t0": 661.601,
+  "t1": 667.419,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Subes a la Última Vigilia, y le sueltas el golpe más fuerte que tienes."
+ },
+ {
+  "id": "scene-088",
+  "t0": 667.419,
+  "t1": 677.631,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y el que se muere eres tú, y encima te mueres de tu propio golpe. Sus ventajas le permiten devolverte el daño de los ataques poderosos."
+ },
+ {
+  "id": "scene-089",
+  "t0": 677.631,
+  "t1": 684.671,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Las flechas no las devuelve. Así que escóndete, prepara una poción de arquería, y arco."
+ },
+ {
+  "id": "scene-090",
+  "t0": 684.671,
+  "t1": 694.871,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y queda la vía rápida: la Cuchilla de Mehrunes. En cada golpe tiene, más o menos, un dos por ciento de probabilidad de matar en el acto."
+ },
+ {
+  "id": "scene-091",
+  "t0": 694.871,
+  "t1": 703.43,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "A él también. Esperó toda la vida una muerte gloriosa. Y le tocó la lotería."
+ },
+ {
+  "id": "scene-092",
+  "t0": 703.43,
+  "t1": 711.683,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y el número uno. El dragón. Aterriza, corres hacia él, y te plantas justo delante de la boca."
+ },
+ {
+  "id": "scene-093",
+  "t0": 711.683,
+  "t1": 720.419,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Porque así se ve épico. Ahí es donde te escupe el fuego, y ahí es donde muerde con todos los dientes."
+ },
+ {
+  "id": "scene-094",
+  "t0": 720.419,
+  "t1": 730.048,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y si te queda poca vida, ahí mismo te agarra, te sacude en el aire, y se acabó. Con todas las pociones encima."
+ },
+ {
+  "id": "scene-095",
+  "t0": 730.048,
+  "t1": 738.793,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Ponte a un lado. Y fíjate en lo que escupe: al de fuego le duele el hielo, y al de hielo le duele el fuego."
+ },
+ {
+  "id": "scene-096",
+  "t0": 738.793,
+  "t1": 744.813,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Cuando le quitas la mitad de la vida, baja, y casi siempre ya no vuelve a volar."
+ },
+ {
+  "id": "scene-097",
+  "t0": 744.813,
+  "t1": 751.865,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Ahí es donde se gana la pelea. No antes. Y no esperes que lo mate tu compañero."
+ },
+ {
+  "id": "scene-098",
+  "t0": 751.865,
+  "t1": 756.921,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Los dragones reciben la mitad del daño de cualquiera que no seas tú."
+ },
+ {
+  "id": "scene-099",
+  "t0": 756.921,
+  "t1": 764.961,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Pablo nos pidió los enemigos más fuertes del juego. Cuenta que el dragón legendario lo aterró la primera vez que le apareció."
+ },
+ {
+  "id": "scene-100",
+  "t0": 764.961,
+  "t1": 769.558,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Gracias, Pablo. Ya sabes de qué lado ponerte la segunda."
+ },
+ {
+  "id": "scene-101",
+  "t0": 769.558,
+  "t1": 777.845,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Sangre de dragón, héroe de la profecía. Y llevas años metiéndole la cabeza en la boca."
+ },
+ {
+  "id": "scene-102",
+  "t0": 777.845,
+  "t1": 782.672,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Quince enemigos, y a casi todos se les gana moviendo los pies."
+ },
+ {
+  "id": "scene-103",
+  "t0": 782.672,
+  "t1": 789.443,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "¿Con cuál llevabas años haciéndolo mal? Déjalo abajo, que yo los leo todos, uno por uno."
+ },
+ {
+  "id": "scene-104",
+  "t0": 789.443,
+  "t1": 797.003,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Zuko dice que nos faltó una cosa que Serana les hace a todos: robarles el corazón. Gracias, Zuko."
+ },
+ {
+  "id": "scene-105",
+  "t0": 797.003,
+  "t1": 803.71,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Para eso no hay ninguna resistencia. Suscríbete, que vamos camino de diez mil."
+ },
+ {
+  "id": "scene-106",
+  "t0": 803.71,
+  "t1": 809.89,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Y si prefieres monstruos con más radiación, Radio Yermo, nuestro canal hermano, es todo Fallout."
+ },
+ {
+  "id": "scene-107",
+  "t0": 809.89,
+  "t1": 814.375,
+  "tipo": "video",
+  "clip_s": 8,
+  "texto": "Nos vemos en Tamriel."
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.283,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/ataud.wav",
+  "volumen": 0.7
+ },
+ {
+  "t": 0.349,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_1.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 0.84,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_2.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 0.843,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tapa.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 1.389,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piso_3.wav",
+  "volumen": 0.2
+ },
+ {
+  "t": 3.843,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugr_despierta.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 5.609,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/brillo_1.wav",
+  "volumen": 0.35
+ },
+ {
+  "t": 5.66,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 5.919,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 6.249,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 6.538,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 6.797,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 7.127,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 7.417,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 7.675,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 8.005,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 8.295,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 8.554,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 8.883,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 9.173,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 9.72,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugrcarne_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 9.807,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 9.977,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugr_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 11.592,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugrcarne_2.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 11.687,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_2.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 11.897,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugr_duele_2.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 12.234,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugrcarne_3.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 12.367,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_3.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 12.537,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugr_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 12.92,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugrcarne_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 13.004,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_4.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 13.177,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/draugr_duele_2.wav",
+  "volumen": 0.4
+ }
+]

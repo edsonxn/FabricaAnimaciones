@@ -1,0 +1,62 @@
+[
+ {
+  "id": "at_gancho",
+  "de": 16.4333,
+  "a": 46.9,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_gancho.mp4"
+ },
+ {
+  "id": "at_p15",
+  "de": 50.9333,
+  "a": 65.2333,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p15.mp4"
+ },
+ {
+  "id": "at_p14",
+  "de": 82.2,
+  "a": 106.9667,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p14.mp4"
+ },
+ {
+  "id": "at_p13",
+  "de": 116.5333,
+  "a": 141.6,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p13.mp4"
+ },
+ {
+  "id": "at_p12",
+  "de": 153.6,
+  "a": 179.8333,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p12.mp4"
+ },
+ {
+  "id": "at_p11",
+  "de": 192.4333,
+  "a": 218.0333,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p11.mp4"
+ },
+ {
+  "id": "at_p9",
+  "de": 283.9,
+  "a": 300.4667,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p9.mp4"
+ },
+ {
+  "id": "at_p8",
+  "de": 335.7,
+  "a": 351.7333,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p8.mp4"
+ },
+ {
+  "id": "at_p7",
+  "de": 405.7333,
+  "a": 417.7333,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p7.mp4"
+ },
+ {
+  "id": "at_p5",
+  "de": 502.4333,
+  "a": 514.6,
+  "mp4": "videos/tes_enemigos_mal/atlas/salida/at_p5.mp4"
+ }
+]

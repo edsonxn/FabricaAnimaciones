@@ -962,6 +962,15 @@ Trampas medidas:
   visita) → `aviso` fijo arriba. Comprobar SIEMPRE en el MP4 final que cada marcador aparece (anclas con bandera 1 y dentro
   de 0-1920 × 0-1080 durante ≥ 70 % de su tramo).
 
+- **Enemigos de Skyrim ANIMADOS con sus movimientos reales (29-dic, `tes_enemigos_mal`, 21 `a_*.glb` en `modelos_tes/`):**
+  `bethesda/hkx.py` lee esqueleto y clips del juego, `actor.py` (`hacer(...)`) los une a la malla en un .glb con `anims` y
+  `frente=180`, y `celda.py` saca una sala real (piso y paredes de su celda). Lo que costó horas: (1) nunca `op` en estos
+  actores: en el render quedan translúcidos aunque el cuadro suelto se vea bien → aparecer/irse con `zoom`; (2) `realceTex`
+  ignora el tinte del modelo → hornearlo en la textura (motas blancas en la spriggan); (3) pies a .07 y tinta del piso a .05, o
+  la mancha tapa los pies; (4) las ramas contaban como piso y el rastro trepaba al pino (`pisos.py`); (5) sus golpes llegan al
+  nivel de la voz: volumen × .45 y medir con un `_nivel_fx.py`; (6) no regenerar sin rehacer su retoque: `a_draugr`,
+  `a_spriggan`, `a_atronach`, `s_frostflow`, `s_gato`.
+
 ### 8.18 REVISIÓN PRE-RENDER de cada toma (16-dic-2026; RGC §R78)
 Fallos que salieron hasta el MASTER subido de `fo_lugares_perturbadores` y que ningún candado ve: cámara mirando demasiado abajo
 (sujeto cortado arriba o bajo la barra EST/INV/DATOS/MAPA/RADIO), camión de reversa, cuerpos en pose T cayendo de cabeza,

@@ -1,0 +1,327 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.283,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 0.329,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_1.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 0.663,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 0.84,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 1.105,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 1.121,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 1.428,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 1.484,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 1.8,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 1.926,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 2.081,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 2.306,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 2.388,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 2.748,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 2.76,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 3.041,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 3.128,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 3.348,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 3.569,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 3.72,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 3.949,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 4.001,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 4.291,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/armadura_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 4.308,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 4.66,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 4.941,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 5.248,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 5.403,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 5.62,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 5.881,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 5.901,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 7.949,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 8.23,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 8.738,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_ruge.wav",
+  "volumen": 0.45
+ },
+ {
+  "t": 9.487,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 9.859,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 9.922,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 10.14,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 10.328,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 10.447,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 10.544,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 10.819,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 10.822,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 11.1,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 11.228,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 11.347,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 11.719,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 12.0,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 12.307,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 12.444,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 12.679,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 12.696,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/nieve_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 12.96,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 13.267,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 13.366,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 13.418,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 13.678,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 14.639,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 14.908,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_2.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 14.92,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 15.227,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 15.599,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_3.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 15.88,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_4.wav",
+  "volumen": 0.34
+ },
+ {
+  "t": 16.187,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/gato_paso_2.wav",
+  "volumen": 0.34
+ }
+]

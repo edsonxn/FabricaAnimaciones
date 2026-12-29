@@ -1,0 +1,50 @@
+{
+ "draugr": "Draugr (Skyrim)",
+ "atronach_llama": "Flame Atronach (Skyrim)",
+ "madre_fatua": "Wispmother (Skyrim)",
+ "fuego_fatuo": "Wisp (Skyrim)",
+ "cascarudo": {
+  "archivo": "Chaurus 3D.png"
+ },
+ "esfera": "Dwarven Sphere (Skyrim)",
+ "arana_enana": "Dwarven Spider (Skyrim)",
+ "vampiro": "Vampire (Skyrim)",
+ "gato_sable": "Sabre Cat (Skyrim)",
+ "gato_nieve": {
+  "archivo": "Snowy Sabre Cat.png"
+ },
+ "spriggan": "Spriggan (Skyrim)",
+ "falmer": "Falmer (Skyrim)",
+ "sacerdote": {
+  "archivo": "Dragon Priest.jpg"
+ },
+ "centurion": "Dwarven Centurion (Skyrim)",
+ "trol": "Troll (Skyrim)",
+ "trol_escarcha": "Frost Troll (Skyrim)",
+ "gargola": "Gargoyle (Dawnguard)",
+ "guerrero_ebano": "Ebony Warrior",
+ "dragon": "Dragon (Skyrim)",
+ "dragon_legendario": "Legendary Dragon",
+ "antorcha": "Torch (Skyrim)",
+ "ajo": "Garlic (Skyrim)",
+ "espada_plata": {
+  "archivo": "SilverSword.png"
+ },
+ "cuchilla": "Mehrunes' Razor (Skyrim)",
+ "arco_ebano": "Ebony Bow (Skyrim)",
+ "farkas": "Farkas",
+ "gallina": "Chicken (Skyrim)",
+ "serana": "Serana",
+ "oso": "Bear (Skyrim)",
+ "feran": "Feran Sadri",
+ "veneno": "Poisons (Skyrim)",
+ "baston_rayo": "Staff of Lightning Bolts",
+ "espada_ebano": {
+  "archivo": "Ebonysword.png"
+ },
+ "mandoble": "Skyforge Steel Greatsword",
+ "trampa_alma": "Soul Trap (Skyrim)",
+ "sacerdote2": {
+  "archivo": "Volsung.png"
+ }
+}

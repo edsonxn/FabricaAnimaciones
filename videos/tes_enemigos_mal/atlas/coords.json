@@ -1,0 +1,304 @@
+{
+ "_fuente": "gamemap.uesp.net (worldId 1) → papel SR-map-Skyrim, afín local ponderada por las capitales",
+ "cataratas": [
+  0.5021,
+  0.6149,
+  1482,
+  -41162,
+  "Bleak Falls Barrow"
+ ],
+ "crater_diente": [
+  0.1736,
+  0.3592,
+  -141732,
+  50230,
+  "Dragontooth Crater"
+ ],
+ "ultima_vigilia": [
+  0.9357,
+  0.7174,
+  195470,
+  -74127,
+  "Last Vigil (DB)"
+ ],
+ "laberintia": [
+  0.4569,
+  0.3773,
+  -18641,
+  42159,
+  "Labyrinthian"
+ ],
+ "alftand": [
+  0.6628,
+  0.2813,
+  78347,
+  77409,
+  "Alftand"
+ ],
+ "mzulft": [
+  0.8634,
+  0.5501,
+  167808,
+  -13282,
+  "Mzulft"
+ ],
+ "mzinchaleft": [
+  0.508,
+  0.2651,
+  6984,
+  83956,
+  "Mzinchaleft"
+ ],
+ "madre_musgo": [
+  0.3711,
+  0.6554,
+  -56530,
+  -49859,
+  "Moss Mother Cavern"
+ ],
+ "bthardamz": [
+  0.1241,
+  0.3722,
+  -163984,
+  45862,
+  "Bthardamz"
+ ],
+ "roca_caudal": [
+  0.1799,
+  0.5156,
+  -140948,
+  -3609,
+  "Reachwater Rock"
+ ],
+ "volkihar": [
+  0.0836,
+  0.0786,
+  -177219,
+  147389,
+  "Castle Volkihar (DG)"
+ ],
+ "helada": [
+  0.5163,
+  0.2995,
+  10242,
+  71188,
+  "Frostmere Crypt"
+ ],
+ "graznido": [
+  0.4569,
+  0.3773,
+  -18641,
+  42159,
+  "Labyrinthian"
+ ],
+ "pico_shearpoint": [
+  0.6475,
+  0.4433,
+  69754,
+  19534,
+  "Shearpoint"
+ ],
+ "sima_helada": [
+  0.6323,
+  0.2502,
+  64340,
+  88971,
+  "Frostflow Lighthouse"
+ ],
+ "chillfurrow": [
+  0.5697,
+  0.506,
+  31524,
+  -10251,
+  "Chillfurrow Farm"
+ ],
+ "valthume": [
+  0.2398,
+  0.5972,
+  -114984,
+  -31215,
+  "Valthume"
+ ],
+ "forelhost": [
+  0.9159,
+  0.8283,
+  184396,
+  -113417,
+  "Forelhost"
+ ],
+ "castillo_vampiro": [
+  0.4268,
+  0.2802,
+  -31904,
+  77295,
+  "Movarth's Lair"
+ ],
+ "ventisca": [
+  0.5809,
+  0.384,
+  39160,
+  39375,
+  "Blizzard Rest"
+ ],
+ "wayward": [
+  0.6582,
+  0.324,
+  76031,
+  62788,
+  "Wayward Pass"
+ ],
+ "hob": [
+  0.6412,
+  0.2293,
+  68591,
+  96020,
+  "Hob's Fall Cave"
+ ],
+ "blackreach": [
+  0.6622,
+  0.2826,
+  78049,
+  76985,
+  "Alftand Glacial Ruins"
+ ],
+ "fellglow": [
+  0.636,
+  0.469,
+  63808,
+  9247,
+  "Fellglow Keep"
+ ],
+ "arboleda_oculta": [
+  0.6228,
+  0.3772,
+  58939,
+  43054,
+  "Shrouded Grove"
+ ],
+ "skyborn": [
+  0.485,
+  0.3601,
+  -5305,
+  48249,
+  "Skyborn Altar"
+ ],
+ "gato": [
+  0.2995,
+  0.1812,
+  -79067,
+  111308,
+  "Map Link (-79067, 111308)"
+ ],
+ "trol": [
+  0.6145,
+  0.596,
+  52071,
+  -36267,
+  "Map Link (52071, -36267)"
+ ],
+ "fuego": [
+  0.8089,
+  0.5405,
+  143525,
+  -9971,
+  "Steamcrag Camp"
+ ],
+ "eldergleam": [
+  0.7602,
+  0.5715,
+  119988,
+  -22521,
+  "Eldergleam Sanctuary"
+ ],
+ "shadowgreen": [
+  0.3066,
+  0.1445,
+  -75329,
+  124195,
+  "Shadowgreen Cavern"
+ ],
+ "monte_anthor": [
+  0.6989,
+  0.3117,
+  95163,
+  67275,
+  "Mount Anthor"
+ ],
+ "ancient": [
+  0.4955,
+  0.8032,
+  -1541,
+  -99093,
+  "Ancient's Ascent"
+ ],
+ "bonestrewn": [
+  0.7859,
+  0.5449,
+  132783,
+  -12014,
+  "Bonestrewn Crest"
+ ],
+ "solitude": [
+  0.331,
+  0.2001,
+  -64943,
+  104648,
+  "Solitude"
+ ],
+ "markarth": [
+  0.105,
+  0.49,
+  -174024,
+  5255,
+  "Markarth"
+ ],
+ "whiterun": [
+  0.5446,
+  0.4927,
+  19855,
+  -7423,
+  "Whiterun"
+ ],
+ "windhelm": [
+  0.7805,
+  0.4191,
+  135026,
+  35597,
+  "Windhelm"
+ ],
+ "riften": [
+  0.89,
+  0.78,
+  173415,
+  -96600,
+  "Riften"
+ ],
+ "falkreath": [
+  0.4301,
+  0.7696,
+  -30296,
+  -86284,
+  "Falkreath"
+ ],
+ "winterhold": [
+  0.7299,
+  0.2007,
+  109208,
+  102864,
+  "Winterhold"
+ ],
+ "dawnstar": [
+  0.5598,
+  0.2092,
+  30808,
+  106138,
+  "Dawnstar"
+ ],
+ "morthal": [
+  0.4178,
+  0.3099,
+  -38640,
+  66734,
+  "Morthal"
+ ]
+}

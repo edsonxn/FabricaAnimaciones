@@ -1,0 +1,137 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.097,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.209,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 0.259,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_ataca_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 0.409,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 1.379,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_ataca_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 2.629,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_cura.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 4.459,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_2.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 4.461,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_2.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 4.699,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_duele_2.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 5.108,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_3.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 5.189,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_3.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 5.389,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_duele_3.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 6.267,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 6.376,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_4.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 6.579,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 7.321,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_2.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 7.359,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 7.559,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_duele_2.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 11.515,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_3.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 11.536,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_2.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 11.796,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_duele_3.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 12.624,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 12.736,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_3.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 12.788,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/flecharebota_1.wav",
+  "volumen": 0.42
+ },
+ {
+  "t": 12.936,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/spriggan_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 13.058,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/flecharebota_1.wav",
+  "volumen": 0.24
+ }
+]

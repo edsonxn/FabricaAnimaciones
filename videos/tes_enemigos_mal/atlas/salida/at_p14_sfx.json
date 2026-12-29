@@ -1,0 +1,147 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.312,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_pelea.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 0.355,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 1.06,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/carne_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 1.132,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 1.372,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 2.812,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_muere.wav",
+  "volumen": 0.45
+ },
+ {
+  "t": 4.374,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/armadura_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 4.502,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/explota.wav",
+  "volumen": 0.75
+ },
+ {
+  "t": 4.891,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/golpe.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 11.475,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/fuego_da.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 11.881,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/fuego_va.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 13.137,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_pelea.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 16.609,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/hielo_va.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 16.92,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/hielo_rompe.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 17.054,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_duele_2.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 18.953,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 19.325,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 19.658,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 19.926,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/brillo_1.wav",
+  "volumen": 0.35
+ },
+ {
+  "t": 19.959,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 20.084,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_pelea.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 20.332,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 20.634,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tensa.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 21.445,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/arco_1.wav",
+  "volumen": 0.7
+ },
+ {
+  "t": 21.792,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/flecha_1.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 21.964,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_muere.wav",
+  "volumen": 0.45
+ },
+ {
+  "t": 22.014,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/atronach_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 22.464,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/explota.wav",
+  "volumen": 0.75
+ }
+]

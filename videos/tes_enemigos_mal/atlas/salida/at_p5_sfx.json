@@ -1,0 +1,162 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.146,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/armadura_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.404,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_vapor.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 0.504,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/vapor.wav",
+  "volumen": 0.45
+ },
+ {
+  "t": 0.836,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/brillo_1.wav",
+  "volumen": 0.35
+ },
+ {
+  "t": 1.087,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 1.353,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 1.69,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 1.987,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 2.044,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_tajo.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 2.253,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 2.59,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 2.887,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_1.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 3.425,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/metal_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 3.674,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 3.874,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 5.324,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_corte.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 5.914,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_2.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 5.916,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/metal_2.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 6.154,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_duele_2.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 6.354,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_inhala.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 7.244,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_vapor.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 7.344,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/vapor.wav",
+  "volumen": 0.45
+ },
+ {
+  "t": 9.263,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_2.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 9.304,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_busca.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 9.635,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/pisado_3.wav",
+  "volumen": 0.3
+ },
+ {
+  "t": 10.005,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/metal_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 10.254,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_3.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 10.454,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_duele_3.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 10.816,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/metal_2.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 10.851,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tajo_4.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 11.054,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/centurion_duele_1.wav",
+  "volumen": 0.4
+ }
+]

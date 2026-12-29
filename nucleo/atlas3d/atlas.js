@@ -1897,6 +1897,8 @@ async function capaModelo(c) {
       // Antes y después de caminar se queda con el rumbo del primer/último tramo (no gira de golpe al detenerse).
       raiz.rotation.y = Math.atan2((k[i + 1][1] - k[i][1]) * MAPA, (k[i + 1][2] - k[i][2]) * D) + (c.frente ?? -90) * Math.PI / 180;
     } else raiz.rotation.y = claves(c.giro, t, 0) * Math.PI / 180;     // giro admite claves (18-dic: el anillo que gira)
+    // `encara` (29-dic-2026, tes_enemigos_mal; opcional): claves [[t, grados]] que mandan sobre el rumbo de `camina` (retroceder o rodear SIN dejar de mirar al blanco)
+    if (c.encara) raiz.rotation.y = claves(c.encara, t, 0) * Math.PI / 180;
     // `tumba` (15-dic-2026, fo_lugares_perturbadores): claves [[t, grados]] de cabeceo sobre el eje X LOCAL (tras el rumbo):
     // los actores de Bethesda miran a -Z del .glb → 90 = cae de bruces, -90 = de espaldas (figuras que caen o van a rastras).
     if (c.tumba) { raiz.rotation.order = 'YXZ'; raiz.rotation.x = -claves(c.tumba, t, 0) * Math.PI / 180; }
@@ -6901,6 +6903,7 @@ function _dibujaLetrero(L, frac, brillo) {
     if (est === 'runa') { g.shadowColor = '#4fc3ff'; g.shadowBlur = 24; }
     g.fillStyle = col; g.fillText(s, x, y); g.shadowBlur = 0;
   };
+  if (c.colorTexto) colT = c.colorTexto;   // opcional (29-dic): color propio de la letra
   g.font = `700 ${PX}px ${fam}`; _letras(g, c.texto, cx, yT, alfa, (s, x, y) => pinta(colT, s, x, y));
   if (c.sub) { g.font = `400 ${SUB}px ${fam}`; const n0 = c.texto.length; _letras(g, c.sub, cx, yS, j => alfa(n0 + j), (s, x, y) => pinta(colS, s, x, y)); }
   if (est === 'tinta') {     // subrayado a mano que se traza con el barrido

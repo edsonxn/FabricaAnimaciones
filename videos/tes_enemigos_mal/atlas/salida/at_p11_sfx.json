@@ -1,0 +1,122 @@
+[
+ {
+  "t": 0.05,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/piedra_sube.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 0.265,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_rueda.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 2.205,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_abre.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 2.73,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/rayo_1.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 2.788,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/rayo_da_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 3.205,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_duele_1.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 4.782,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_burla.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 5.147,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/rayo_2.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 5.243,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/rayo_da_2.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 7.26,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/fuego_da.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 7.706,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/fuego_va.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 8.282,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_duele_2.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 9.422,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_burla.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 18.884,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/hielo_va.wav",
+  "volumen": 0.5
+ },
+ {
+  "t": 19.175,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/hielo_rompe.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 19.349,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tensa.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 19.77,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/arco_1.wav",
+  "volumen": 0.55
+ },
+ {
+  "t": 19.955,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/veneno.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 20.739,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tensa.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 21.249,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_ataca.wav",
+  "volumen": 0.45
+ },
+ {
+  "t": 22.549,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/esfera_burla.wav",
+  "volumen": 0.4
+ },
+ {
+  "t": 22.8,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/arco_1.wav",
+  "volumen": 0.7
+ },
+ {
+  "t": 23.007,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/flecha_1.wav",
+  "volumen": 0.6
+ },
+ {
+  "t": 23.749,
+  "sonido": "videos/tes_enemigos_mal/atlas/sfx/listo/tensa.wav",
+  "volumen": 0.6
+ }
+]

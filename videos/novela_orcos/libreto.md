@@ -1,127 +1,115 @@
-# «UNA MÁS Y ME DUERMO» · libreto completo (29-dic-2026)
-Nadie Lee la Misión, capítulo 3. [n] = segundos del golpe. «Entre comillas» en pantalla = letrero REAL del juego en español.
+# «UNA MÁS Y ME DUERMO» · libreto, versión 2 (29-dic-2026)
+Nadie Lee la Misión, capítulo 3. [n] = segundos del golpe. «Entre comillas» en pantalla = letrero REAL del juego en español. **[4P]** = rompe la cuarta pared.
 
-**La regla del capítulo:** los personajes son las víctimas de sus jugadores. **Ellos hablan; sus jugadores solo escriben en el chat.** Tú (el jugador de Thralldos) nunca sales: eres el CURSOR, que asiente, dice que no y se esconde cuando le da pena.
+★ Edson sobre la v1: «deben ser situaciones comunes con humor y en algunas rompiendo la cuarta pared como la de la bandera de capitan grim».
+**La regla:** cada personaje ES un jugador: habla con voz de guerrero épico y dice lo que diría cualquiera jugando. Nadie habla de «mi jugador». Cuarta pared en 4 escenas de 12, nada más. Si un chiste hay que explicarlo, se va.
 
-**El grupo (5, el máximo del juego):** THRALLDOS, orco guerrero, digno, el tanque · TOMASGARCIA, trol, su jugador lee todo · VIEJOSABIO, orco con cara de anciano; su jugador juega desde 2004 · MIOMIO, orco; su jugador pide todo el botín · CURITA, sacerdotisa trol, siempre sentada tomando agua.
-**Fuera del grupo:** ZOG, peón vago · SINSUEÑO, trol, el pro: cruza corriendo todo el capítulo y cada vez trae más nivel.
+**El grupo:** THRALLDOS (orco, se cree líder, acepta todo sin leer) · TOMASGARCIA (trol novato, el único que lee; nadie le hace caso; el querido) · VIEJOSABIO (orco, «antes era más difícil») · MIOMIO (orco, pide Necesidad a todo) · CURITA (sacerdotisa trol, siempre tomando agua).
+**Fuera:** ZOG (peón vago) · SINSUEÑO (trol pro, cruza corriendo, cada vez con más nivel).
 
-## 1 · CREAR PERSONAJE
-[5] Teclado en lo negro. Se prende la pantalla de creación. THRALLDOS en calzones, pose de héroe, música enorme.
-[8] **THRALLDOS:** Soy un guerrero de la… (*clic: le cambia la cara*) …Horda. (*clic: otra cara. Clic: calvo*) Y mi nombre será…
-[4] Se escribe «Thrall». Letrero: «Ese nombre no está disponible».
-[3] «Thrall2» → «Los nombres solo pueden contener letras».
-[3] «Thralll» → «No puedes usar la misma letra tres veces seguidas».
-[3] «Thrallelpoderoso» → «Los nombres no deben superar 12 caracteres».
-[4] Silencio. El cursor piensa. Teclas despacito: «Thralldos». «Personaje creado».
-[3] El orco voltea a ver el cursor. **THRALLDOS:** Dos.
+## 1 · EL NOMBRE (nombre ocupado) [4P]
+[5] Pantalla de creación. Un orco en calzones, pose de héroe, música enorme. **THRALLDOS:** Soy un guerrero de la Horda. Y mi nombre será leyenda.
+[9] Se escribe «Thrall» → «Ese nombre no está disponible». «Thrall2» → «Los nombres solo pueden contener letras». «Thralll» → «No puedes usar la misma letra tres veces seguidas». Con cada rechazo baja un poco la pose.
+[6] Teclas despacito: «Thralldos». «Personaje creado». El orco voltea a la cámara. **THRALLDOS:** Dos.
 
-## 2 · 9:00 PM, EL VALLE LLENO
-[7] KALTUNK, solemne, abre los brazos. Sale la ventana de la misión con todo su texto. El cursor va directo a Aceptar. *Clic.* Kaltunk se queda con el dedo en alto y la boca abierta.
-[8] **THRALLDOS** (*a cámara*): Estaba diciendo algo importante. (*pausa*) ¿Qué hay que hacer? (*el cursor se encoge*) Aceptaste tú.
-[6] El orco empieza a brincar solo. **THRALLDOS** (*brincando*): ¿Es necesario? (*el cursor asiente*)
-[7] Se abre la cámara: treinta reclutas brincando, serísimos. Junto a él, VIEJOSABIO, brincando. **VIEJOSABIO:** Buenas noches. **THRALLDOS:** Buenas noches.
-[9] En el chat, tú escribes: «¿dónde están los jabalíes?». El orco cierra los ojos. Atrás de él hay doce. Uno le empuja la pierna. El orco los señala con las cejas. Tú, en el chat: «nadie sabe??».
-[6] SINSUEÑO cruza corriendo sin frenar: caen tres jabalíes a su paso. «¡Felicitaciones, has alcanzado el nivel 2!». Ya no está.
-[5] «Tomasgarcia se une al grupo.» «Viejosabio…» «Miomio…» «Curita…». Los cinco se miran, brincando. Marcador nuevo arriba: **Medallón del Filo Ardiente: 0/1**.
+## 2 · ACEPTAR SIN LEER
+[7] Valle de los Retos, amanecer rojo. KALTUNK, solemne, abre los brazos. *Clic, clic, clic:* THRALLDOS y otros cinco aceptan y se van corriendo. Kaltunk se queda con la boca abierta y el dedo en alto.
+[7] Corren muy decididos. **THRALLDOS:** ¿A dónde vamos? **VIEJOSABIO:** No sé. Yo te sigo a ti.
+[6] Se frenan. Atrás, a lo lejos, TOMASGARCIA sigue frente a Kaltunk, leyendo, moviendo los labios. **THRALLDOS:** ¿Qué hace? **VIEJOSABIO:** Está leyendo. (*Lo miran con lástima.*)
 
-## 3 · 9:40 PM, «YA VENGO»
-[7] A media pelea, el chat: «ya vengo». Silla, pasos, refrigerador. «Ahora estás Ausente.» El orco baja los brazos solo. El jabalí le sigue pegando en la espinilla: *toc… toc… toc.*
-[5] Mira a cámara. Mira a su izquierda: tres compañeros parados igual, cada uno con su jabalí. *Toc, toc, toc,* a destiempo.
-[7] **THRALLDOS:** ¿El tuyo también? **CURITA** (*sentada, sorbo*): Cenando. **MIOMIO:** En el baño. Con el teléfono.
-[8] **VIEJOSABIO:** Llevo aquí toda la vida. (*pausa*) Cuarenta minutos. **THRALLDOS:** Hablas como si tuvieras mil años. **VIEJOSABIO:** Él escogió la cara. La voz venía incluida.
-[7] Llega TOMASGARCIA caminando, tranquilo, con una hoja. **TOMASGARCIA:** El mío está leyendo la misión.
-[5] Silencio. Los cuatro voltean. Los jabalíes también dejan de pegar.
-[6] **CURITA:** ¿Completa? **TOMASGARCIA:** Hasta lo de abajo. (*Al jabalí se le cae la mandíbula.*)
-[6] Pasos, silla. Todos se acomodan en su pose, tiesos; el jabalí también. «Ya no estás ausente.» Un segundo de nada. Sigue la pelea.
+## 3 · LA FILA DEL JABALÍ (todos necesitan el mismo monstruo)
+[6] Un llano. Cuarenta reclutas armados hasta los dientes, formados en fila perfecta, como en el banco. Al frente, un pedacito de tierra vacía.
+[7] **THRALLDOS:** ¿Es la fila del jabalí? **CURITA** (*sentada, sorbo*): Sí. Va después del trol. (*El trol saluda con la mano.*)
+[6] *Plop.* Aparece un jabalí. Ve a los cuarenta. Los cuarenta lo ven. Se oye el viento.
+[4] El jabalí intenta volver a meterse a la tierra. *PUM.* **UN ORCO DE LA FILA:** ¡Siguiente!
+[6] La fila avanza un paso. **VIEJOSABIO:** Antes hacíamos fila dos días. **THRALLDOS:** ¿Y valía la pena? **VIEJOSABIO:** No. (*pausa*) Eran buenos tiempos.
+[5] SINSUEÑO pasa corriendo, mata al jabalí nuevo sin frenar y se va. «¡Felicitaciones, has alcanzado el nivel 2!» Cuarenta cabezas lo siguen en silencio.
 
-## 4 · 10:30 PM, PEONES VAGOS (el chiste de Edson)
-[6] ZOG ronca contra el árbol, con el hacha clavada en el tronco. Cinco ventanas de misión, cinco clics al mismo tiempo. Los cinco traen cachiporra.
-[7] **VIEJOSABIO:** En mis tiempos, los peones se despertaban solos. **THRALLDOS:** ¿Cuáles tiempos? (*Viejosabio señala a la cámara con el pulgar.*) **VIEJOSABIO:** Los de él.
-[6] **THRALLDOS:** ¡Despierta, peón! *POC.* **ZOG:** ¡Ay! ¿Por qué me pegas? **THRALLDOS:** Es la misión.
-[7] **ZOG:** ¿La leíste? (*Pausa larguísima. Mira a cámara. El cursor se va despacito de la pantalla.*) **THRALLDOS:** No. **VIEJOSABIO:** Nadie la lee.
-[9] Todos miran a Tomas. **TOMASGARCIA** (*lee*): «Trabajan muy duro.» **ZOG** (*conmovido, mano al pecho*): ¿Eso dice? **TOMASGARCIA:** «Pero siempre se están echando siestas.» **ZOG:** …También.
-[8] Zog se pone a cortar, resignado. **THRALLDOS:** ¿Y para qué es tanta leña? **ZOG:** Para hacer garrotes.
+## 4 · EL GRUPO Y EL «YA VENGO»
+[6] «Tomasgarcia se une al grupo.» «Miomio…» «Curita…» Marcador nuevo, enorme: **Medallón del Filo Ardiente: 0/1**. Música heroica. **THRALLDOS:** Hoy, juntos… (*pausa*) Ya vengo. Dos minutos.
+[4] Se queda tieso, con el puño en alto. «Ahora estás Ausente.»
+[8] Un jabalí le empieza a pegar en la espinilla. *Toc. Toc. Toc.* Los demás miran al jabalí. Miran a Thralldos. Sombras que avanzan: pasa el sol entero.
+[7] De noche. El jabalí, agotado, pega sentado. *Toc.* Ya lo usan de punto de reunión: dos desconocidos se encuentran junto a él. **DESCONOCIDO:** Te dije que en el orco.
+[6] «Ya no estás ausente.» **THRALLDOS:** Ya. ¿De qué me perdí? *Toc.* Se muere. (*El jabalí, feliz, se desmaya.*)
+
+## 5 · PEONES VAGOS (el chiste de Edson) [4P]
+[6] ZOG ronca contra un árbol. THRALLDOS llega con cachiporra. **THRALLDOS:** ¡Despierta, peón! *POC.* **ZOG:** ¡Ay! ¿Por qué me pegas? **THRALLDOS:** Es la misión.
+[6] **ZOG:** ¿La leíste? (*Pausa larguísima. Los dos voltean despacio a la cámara.*) **THRALLDOS:** Nadie la lee.
+[6] Zog, resignado, corta leña. **THRALLDOS:** ¿Y para qué es tanta madera? **ZOG:** Para hacer garrotes.
 [7] **THRALLDOS:** ¿Y para qué tantos garrotes? **ZOG:** Para despertarme.
-[8] Silencio. Zog termina de tallar uno, lo revisa, le sopla el polvo… y se lo entrega a Thralldos con cariño. Se vuelve a acostar.
-[6] Thralldos mira el garrote. **VIEJOSABIO:** Hmm. Tiene sentido. *POC.* **ZOG:** ¡Ay! «Peones despertados: 1/5».
+[7] Silencio. Zog termina de tallar uno, le sopla el polvo y se lo entrega con cariño. Se vuelve a dormir.
+[6] Llega MIOMIO con su cachiporra. **MIOMIO:** ¿Ya le pegaste? A mí también me lo piden. *POC.* Atrás hay fila otra vez: los mismos cuarenta.
 
-## 5 · 11:00 PM, EL BOTÍN
-[6] Un diablillo cae. Brilla. Sale una toga. Cinco ventanas de dados. «Miomio ha seleccionado Necesidad para: [Toga]».
-[6] Todos lo miran: orco, hacha, bigotes. **MIOMIO** (*avergonzado*): Fue él. *Clic.* Trae la toga puesta. Le queda chica.
-[7] A Thralldos le cambian el casco por un gorro ridículo. **THRALLDOS:** Soy un guerrero de la Horda. (*clic: pantalón rosa*) **MIOMIO:** Tiene dos más de armadura. (*Se dan la mano, en silencio.*)
-[5] «El inventario está lleno.» **THRALLDOS:** Tira las garras rotas. (*el cursor dice que no*) Son dieciséis. (*el cursor las abraza*)
-[4] SINSUEÑO cruza otra vez. Nivel 19. Lleva capa.
+## 6 · «NECESIDAD» (el que pide todo)
+[6] Cae un diablillo. Del cuerpo sale una toga delicada, brillante. **CURITA** (*se levanta por primera vez, emocionada*): ¡Es para mí! «Miomio ha seleccionado Necesidad».
+[7] Todos lo miran: orco, hacha, bigotes. **CURITA:** Es una toga. **MIOMIO:** Es para mi otro personaje.
+[5] **CURITA:** ¿Cuál otro personaje? **MIOMIO:** El que voy a hacer.
+[7] Racha rápida. Cae una garra rota: **MIOMIO:** Necesidad. Una pata de escórpido: **Necesidad.** CURITA estira la mano a su propia agua; ya la trae él. **Necesidad.**
+[7] A THRALLDOS le toca un gorro rosa ridículo. Se lo pone, serísimo. **CURITA:** ¿Te lo vas a dejar? **THRALLDOS:** Tiene dos más de armadura. (*Lo trae puesto el resto del capítulo. Nadie vuelve a mencionarlo.*)
 
-## 6 · 12:00, LA CUEVA
-[7] **TOMASGARCIA** (*leyendo*): La cueva está al noreste. Caminan. Pared de piedra. Da vuelta a la hoja. **TOMASGARCIA:** Y aquí dice al norte y al oeste.
-[6] **THRALLDOS:** ¿Son dos cuevas? **TOMASGARCIA:** Es la misma. (*Los cinco giran la cabeza a un lado, luego al otro.*)
-[7] **VIEJOSABIO:** Síganme. Yo conozco el camino. *Corte:* la misma pared. **VIEJOSABIO:** Aquí antes había una cueva.
-[6] A tres pasos de ellos, sale SINSUEÑO de la cueva. Nivel 34. Se va. Los cinco miran la entrada. Nadie dice nada.
+## 7 · «YO CONOZCO EL CAMINO» (nadie escucha al que leyó)
+[6] Noche. **TOMASGARCIA:** Aquí dice que la cueva está… **VIEJOSABIO:** Tranquilo, novato. Yo este juego me lo sé de memoria.
+[7] Camina, seguro. Misma palmera. Camina. Misma palmera. Camina. La palmera ya trae un letrero de madera: «AQUÍ NO ES». **VIEJOSABIO:** La cambiaron de lugar.
+[6] **THRALLDOS:** ¿Y el novato? Desde adentro de una cueva, justo atrás de ellos, sale luz. TOMASGARCIA ya puso fogata. Está cocinando. **TOMASGARCIA:** ¿Quieren jabalí?
+[4] Silencio. Entran sin verlo a los ojos.
 
-## 7 · 1:00 AM, EL DESASTRE (todo falla a la vez)
-[8] Adentro, veinte familiares viles de espaldas. **VIEJOSABIO:** El plan. Uno: entramos juntos. Dos: jala nada más uno. **CURITA** (*se sienta*): Necesito agua.
-[5] **THRALLDOS:** Uno. (*el cursor le da clic a uno*) El diablillo voltea.
-[6] Voltea el de atrás. Y el de atrás. Y el de atrás. Veinte pares de ojos, uno por uno, hasta el fondo. **VIEJOSABIO:** Tres…
-[6] Música heroica. THRALLDOS salta, cámara lenta, hacha en alto, gorro ridículo al viento…
-[5] …y se congela en el aire. La música se corta. «Desconectado». Abajo todo sigue. Solo se le mueven los ojos. **THRALLDOS:** Se fue el internet.
-[10] Plano quieto, sin cortes. Pasa por debajo de él: VIEJOSABIO, en llamas, corriendo: **¡Tres: nadie corra!** · MIOMIO con una ventana en la cara: «Necesidad» · CURITA sentada, sorbo, «¡Para poder atacar tienes que estar de pie!» · TOMASGARCIA, leyendo: **Aquí dice: «Si sobrevives, vuelve a verme».**
-[4] Le cae la montaña de diablillos encima. Silencio de golpe.
-[8] Cuatro muertos en el piso. Thralldos sigue colgado. Los veinte diablillos se sientan alrededor a esperarlo, mirando hacia arriba. Uno le pica el pie con un palito.
-[5] Suena un portal del juego. Vuelve la conexión. **THRALLDOS:** Oh, no. Cae. Negro. *POC, POC, POC.*
-[8] Los cinco tirados, sin moverse. **VIEJOSABIO:** ¿Quién jaló? **MIOMIO:** El de arriba. (*Pausa. Último sorbo.*) **CURITA:** Lista.
+## 8 · «JALA NADA MÁS UNO» (todo falla a la vez)
+[8] Adentro, veinte familiares viles de espaldas. **THRALLDOS** (*susurro*): Con calma. Nada más uno. ¿Todos listos? **CURITA** (*se sienta*): Me falta agua. **MIOMIO:** Listo. **TOMASGARCIA:** Tengo una duda. **VIEJOSABIO:** ¡Al ataque!
+[6] Viejosabio le pega a uno. Voltea ése. Y el de atrás. Y el de atrás. Veinte pares de ojos, uno por uno, hasta el fondo.
+[6] Música heroica. THRALLDOS salta en cámara lenta, hacha en alto, gorro rosa al viento: **¡Por la Hor…!** Se congela en el aire. «Desconectado». La música se corta.
+[10] Plano quieto, sin cortes. Pasan por debajo de él: VIEJOSABIO en llamas, **¡No corran!**, corriendo · MIOMIO recogiendo cosas entre los golpes, **Necesidad. Necesidad.** · CURITA sentada, sorbo, **Ya casi.** · TOMASGARCIA pegándole a uno solito, con los ojos cerrados, y ganándole.
+[4] Montaña de diablillos. Silencio.
+[8] Cuatro muertos en el piso. **VIEJOSABIO:** ¿Quién jaló? **MIOMIO:** Fue el sanador. **CURITA:** ¿Y la protección? **VIEJOSABIO:** Está ahí. (*Los cuatro miran arriba.*) Los diablillos ya se sentaron alrededor de Thralldos, a esperarlo.
+[6] Vuelve la conexión. **THRALLDOS:** …¡da! (*Mira abajo. Veinte pares de ojos.*) ¿Ganamos? Cae. Negro. *POC, POC, POC.*
 
-## 8 · «LA ÚLTIMA»
-[6] Reloj: 2:00. En el chat, cinco veces: «la última y me voy». Corren a la cueva. Negro. Muertos, mismo encuadre.
-[6] Reloj: 3:00. «ahora sí, la última». Corren. Negro. Muertos, con ojeras. Los diablillos bostezan.
-[7] Reloj: 4:00. «última última». Van caminando. Los diablillos ya están dormidos. Los cinco pierden de todas formas.
-[5] **THRALLDOS** (*en el piso, a cámara*): Dijiste una. (*El cursor se esconde detrás de la barra de hechizos.*)
+## 9 · «LA ÚLTIMA Y ME VOY»  [4P]
+[7] Mundo gris de los muertos. Cinco fantasmas corren en fila, callados, larguísimo trecho. **VIEJOSABIO:** Antes corríamos más lejos. **CURITA:** Ya cállate.
+[6] Reloj 1:00. **THRALLDOS:** La última y me voy. **TODOS:** La última. Corren a la cueva. Negro. Fantasmas.
+[5] Reloj 2:40. **THRALLDOS:** Ahora sí, la última. Negro. Fantasmas, más despacio.
+[6] Reloj 4:15. **MIOMIO:** Yo entro a trabajar en dos horas. **CURITA:** Yo en una. (*Nadie deja de correr.*)
+[5] THRALLDOS, fantasma, con gorro, mira a la cámara sin dejar de correr. **THRALLDOS:** No me vean así. Ustedes también.
 
-## 9 · 4:30 AM, EL NIVEL 60
-[9] Por fin, contra el jefe: YARROG SOMBRARRUINA. Pelean de verdad, y bien. Curita está DE PIE. Al jefe le queda una rayita de vida. Todos levantan el arma al mismo tiempo…
-[5] SINSUEÑO pasa a caballo de lobo por en medio. Nivel 60, armadura brillando. Yarrog cae, atropellado. Sinsueño ni lo vio.
-[8] Se detiene. Regresa. Los mira. Tiene los ojos rojos. **THRALLDOS:** ¿Tú cuándo duermes? **SINSUEÑO** (*confundido de verdad*): ¿Cuándo qué? (*Se va.*)
-[6] Se agachan a recoger el medallón. «No tienes permiso para despojar ese cuerpo.» Cinco veces, encimado. **0/1**.
+## 10 · EL NIVEL 60 QUE «AYUDA»
+[8] Frente al jefe: YARROG SOMBRARRUINA. Pelean bien, por fin. Le queda una rayita de vida… SINSUEÑO cruza a lomo de lobo, nivel 60, y lo mata sin mirar. «No tienes permiso para despojar ese cuerpo.»
+[7] **THRALLDOS:** ¡Ése era nuestro! **SINSUEÑO:** Ah. ¿Necesitan ayuda? **LOS CINCO:** No. **SINSUEÑO:** Tranquilos. Tengo tiempo.
+[8] Esperan sentados a que reaparezca. Sinsueño baila. Aparece Yarrog. *PUM.* **SINSUEÑO:** De nada. Aparece. *PUM.* **De nada.** Aparece; Yarrog ya sale con los brazos arriba, rindiéndose. *PUM.*
+[5] **CURITA:** ¿Tú cuándo duermes? **SINSUEÑO** (*confundido de verdad*): ¿Cuándo qué? (*Se va.*) Siguen en **0/1**.
 
-## 10 · 5:30 AM, LO LOGRAN
-[7] Sentados contra la pared, esperando a que reaparezca. Silencio. En el chat, tú: «g». «ggggggg». Los demás: «kkkkkk», «ñññññ», «777777». Ronquidos al otro lado de la pantalla.
-[7] Con la tecla atorada, los cinco se levantan y corren. Derechitos. Al mismo paso. Primera vez en toda la noche que hacen algo juntos. Música heroica completa.
-[4] Yarrog reaparece enfrente. Alcanza a decir la mitad de una palabra. Le pasan los cinco por encima. **Medallón: 1/1**. Nadie festeja.
-[9] Siguen: salen de la cueva, cruzan el valle, pasan frente a Kaltunk, que levanta el dedo para terminar su discurso y no alcanza. Desierto. Playa. Mar. *Glup, glup, glup, glup, glup.*
-[6] Bajo el agua, todavía corriendo. Barra nueva: «Fatiga». **THRALLDOS** (*con burbujas*): Eso ya lo sabía.
+## 11 · DORMIDO SOBRE EL TECLADO
+[7] 5:30. Todos cabecean. En el chat, Thralldos: «gggggggggggg». Sale corriendo, derecho, con los ojos cerrados. **VIEJOSABIO:** ¿Qué dijo? **MIOMIO:** Creo que es la estrategia. (*Lo siguen.*)
+[7] Ronca y corre. Entra a la cueva. Atropella diablillos. Atropella a Yarrog, que apenas estaba reapareciendo. Los demás le caen encima detrás. **1/1**. Letrero gigante, música completa.
+[7] Thralldos no se detiene. Sale de la cueva, cruza el valle, el desierto, la playa. Los cuatro detrás, con fe. **TOMASGARCIA:** ¿A dónde vamos? **VIEJOSABIO:** Él sabe. Mar. *Glup. Glup. Glup. Glup. Glup.*
 
-## 11 · 7:00 AM, LA ORILLA
-[6] Amanece. Los cinco en la arena, con toga, gorro y un pez. Del otro lado de la pantalla suena un despertador (la alarma del reloj del propio juego). Sillas, pasos, puertas.
-[7] **MIOMIO:** El mío ya se fue a trabajar. **CURITA:** El mío también. Sin dormir. **THRALLDOS:** ¿Por esto? (*Enseña el medallón.*)
-[9] **TOMASGARCIA:** ¿Quieren saber qué decía? (*Se acercan. Lee.*) «Tu victoria presagia grandes hazañas.» Se miran: la toga, el gorro, el pez. **VIEJOSABIO:** Hmm. Tiene sentido.
-[6] El despertador sigue sonando. Un ronquido. Todos voltean a la cámara. **CURITA:** ¿Y el tuyo? (*Ronquido.*) Thralldos niega con la cabeza.
-[8] ZOG se acerca, garrote en mano. Mira a Thralldos. Thralldos asiente. Zog camina hasta pegar la cara a la pantalla. Se asoma. Sonríe: ha esperado esto toda su vida.
-[5] **ZOG:** ¡Despierta, peón! *POC* contra el vidrio. Se estrella. Negro. Una silla se cae.
-[5] Título: **NADIE LEE LA MISIÓN**.
+## 12 · EL PREMIO [4P]
+[6] 7:00. Amanece. Los cinco, empapados, entregan la misión. Se abre la ventana de recompensas. Toda la noche brillando en sus caras. Música de gloria.
+[6] Letrero: «Podrás elegir una de estas recompensas: Pantalones rasgados». La música se apaga sola. **THRALLDOS:** Son unos pantalones. **CURITA:** Rotos.
+[4] Silencio larguísimo. **MIOMIO:** Necesidad.
+[6] **THRALLDOS:** Bueno. Me voy a dormir. **CURITA:** Yo también. **VIEJOSABIO:** Buenas noches. (*Nadie se mueve. Se miran.*) **TOMASGARCIA:** Aquí dice que hay otra. (*Los cuatro ya van corriendo, sin leerla.*)
+[6] Se quedan solos TOMAS y ZOG, que lo vio todo. Tomas se va detrás, leyendo. Zog camina hacia la cámara, garrote en mano. Se asoma. Sonríe: ha esperado esto toda la vida.
+[5] **ZOG:** ¡Despierta, peón! *POC* contra la pantalla. Se estrella. Negro. Suena la alarma: 7:00.
+[4] Título: **NADIE LEE LA MISIÓN**.
+[7] Después del título: la misma fila de cuarenta. THRALLDOS, con gorro rosa y pantalones rotos, se forma hasta atrás. **THRALLDOS:** ¿Es la fila del jabalí?
 
-## 12 · DESPUÉS DEL TÍTULO
-[7] Negro. «9:00 pm.» Se prende la pantalla. Thralldos, con gorro, en la misma orilla. En el chat: «una más y me duermo». Lo piensa. **THRALLDOS:** No. (*Empieza a brincar.*)
-
-## SONIDOS (regla de Edson, 29-dic: «al menos el 90 %» del juego: efectos, gritos, golpes)
-**Plan: 183 golpes de sonido del juego y 10 de fuera = 95 % del juego.** Lo de fuera es solo el cuarto del jugador (tecleo, silla, refrigerador, ronquido, vidrio): el juego no lo trae. Los gritos y quejidos de los personajes salen de los archivos de su raza; las voces grabadas son solo para el diálogo. Se vuelve a contar con la mezcla hecha.
+---
+## SONIDOS (Edson: «al menos el 90 %» del juego: efectos, gritos, golpes)
+**Plan: 186 golpes de sonido del juego y 4 de fuera = 98 % del juego.** Lo de fuera: tecleo, ronquido y vidrio, que el juego no trae. Se vuelve a contar en la mezcla. Archivos ya ubicados: lista en `libreto_v1.md` § SONIDOS (faltan sacar y OÍR).
 
 | Escena | Del juego | De fuera |
 |---|---|---|
-| 1 Crear personaje | clic de menú ×6, error de nombre ×4, música de la Horda | tecleo |
-| 2 El valle | abrir y aceptar misión ×2, salto de orco ×9, gruñido de jabalí ×3, susurro del chat ×2, muerte de jabalí ×3, subida de nivel, invitación al grupo ×4 | — |
-| 3 Ya vengo | mordida de jabalí ×8, beber ×2, pergamino, quejido de jabalí ×2, choque de armas ×3 | silla, pasos, refrigerador |
-| 4 Peones | ventana de misión ×5, cachiporra contra carne ×2, hacha contra madera ×6, bostezo de orco ×2, suspiro de orco, voces originales del peón de Warcraft en los peones del fondo ×2 | — |
-| 5 El botín | caída de bolsa, botín, tela ×2, error de inventario ×2, monedas, lobo que pasa | — |
-| 6 La cueva | pergamino ×2, mapa ×2, viento de cueva, eco de pasos ×4 | — |
-| 7 El desastre | aviso de familiar vil ×8, salto, música heroica cortada en seco, fuego, gritos y golpes ×12, muertes de orco y trol ×4, beber ×2, error ×2, portal, cachiporra ×3 | — |
-| 8 La última | susurro del chat ×5, campanada de la Horda ×3, muertes ×5, bostezo ×2 | — |
-| 9 Nivel 60 | golpes y gritos ×10, conjuros ×3, lobo de montar ×2, muerte de Yarrog, error de botín ×5 | — |
-| 10 Lo logran | choque y botín ×2, misión completa, pasos en arena ×4, chapuzón ×5, ambiente bajo el agua, barra de fatiga | tecleo atorado, ronquido |
-| 11 La orilla | mar de Durotar, alarma del reloj del juego ×3, abrir misión, tela, voz de peón, cachiporra ×1 | silla y pasos, ronquido, golpe contra el vidrio |
-| 12 Después | salto ×2, susurro del chat, música de la Horda | tecleo |
-
-Archivos ya ubicados en la lista del cliente (faltan sacar y OÍR): `creature/peon/peon{ready,what,yes,pissed}*` · `character/orc/orcmale/orcmale{yawn,sigh,laugh,cry}01` · `character/playerexertions/orcmale/orcmalemainjump` · `creature/boar/mwildboar{aggro,attack,wound,death}*` · `creature/demonfelimp/*` · `interface/{alarmclockwarning2,playerinvitea,itellmessage,idrinking1,iglootcreature,levelup,error,mapping}` · `item/weapons/mace1h/1hmacehit*` · `doodad/belltollhorde` · `character/footsteps/enterwatersplash/*` · `ambience/water/oceana` · `music/citymusic/orgrimmar/*`.
+| 1 El nombre | clic de menú ×4, error de nombre ×3, música de la Horda | tecleo |
+| 2 Aceptar | abrir y aceptar misión ×6, pasos ×4, frenón, viento del valle | — |
+| 3 La fila | jabalí que aparece ×2, quejido de jabalí ×2, golpes ×3, muerte ×2, paso de la fila ×2, beber ×2, viento, subida de nivel | — |
+| 4 Ya vengo | invitación al grupo ×3, música heroica, mordida ×8, jabalí cansado ×2, muerte de orco | — |
+| 5 Peones | cachiporra ×2, quejido del peón ×2, hacha contra madera ×6, bostezo de orco ×2, abrir misión, voces originales del peón de Warcraft al fondo ×2 | — |
+| 6 Necesidad | muerte de diablillo, brillo de botín ×4, bolsa ×4, tela ×2, beber | — |
+| 7 El camino | grillos y viento de Durotar ×2, pasos ×6, mapa, fogata, carne al fuego | — |
+| 8 Jala uno | aviso de familiar vil ×8, golpe, salto y grito de guerra, música cortada, fuego, golpes y gritos ×12, muertes ×4, beber ×2, bolsa ×2, portal al volver, cachiporra ×3 | — |
+| 9 La última | ambiente de fantasma, pasos ×6, campanada de la Horda ×3, muertes ×5 | — |
+| 10 Nivel 60 | golpes y gritos ×8, conjuros ×2, lobo de montar ×2, muerte de Yarrog ×4, error de botín, música de baile | — |
+| 11 Dormido | pasos ×6, atropellos ×5, botín, misión completa, música heroica, chapuzón ×5, ambiente bajo el agua | tecleo atorado, ronquido |
+| 12 El premio | mar o valle al amanecer, abrir misión ×2, música de gloria que se apaga, pasos ×3, alarma del reloj del juego, viento | golpe contra el vidrio |
 
 ---
-**De verdad del juego:** todos los letreros entre comillas, salvo «Peones despertados: 1/5» y el marcador (armados con el objetivo oficial), las frases que lee Tomas, el nombre de Yarrog y las dos direcciones de la cueva. **Inventado:** el grupo, Zog, Sinsueño y lo que platican.
-**Por comprobar:** toga verde real que pueda caer ahí · si en Forever un ajeno te quita el botín del jefe · gorro y pantalón ridículos de nivel bajo que existan.
+**De verdad del juego:** los letreros entre comillas (nombre, ausente, desconectado, nivel, grupo, botín, Necesidad), el jefe Yarrog Sombrarruina y el medallón, la misión de los peones, y el premio: «Pantalones rasgados» es una de las tres recompensas oficiales de esa misión (las otras: Leotardos cubiertos de polvo y Jubón de anillas dentadas).
+**Inventado:** los jugadores, Zog, la fila (así se formaba la gente en los lanzamientos) y sus pláticas.
+**Por comprobar antes de animar:** que un ajeno te quite el botín del jefe en Forever · una toga real que pueda caer ahí · el gorro ridículo · «palmera» del valle: usar el árbol que de verdad haya.

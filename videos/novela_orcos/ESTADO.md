@@ -11,6 +11,7 @@ Canal: `nadie_lee_la_mision` · comedia visual con pocas voces · reglas en `can
 - ★ 29-dic · **EDSON ELIGIÓ «las de la opcion 1»** = `roko_1` (Thralldos), `zog_1` (peón), `viejo_1` (Viejosabio). Muestras en `audio/diseno/`. ✔ GUARDADAS en la cuenta 4 (`voces.json`): NLM Thralldos `eW4GtMJS3d6h7hCA16ej` · NLM Zog peon `YpIkEBwuBr87Y5iE4nZd` · NLM Viejosabio `TrLChdGk2Eh2ah3dws6W`. Con el sí de Edson se quitaron Frodnar, Niña y Anciana del mod de Skyrim.
 - ✔ 29-dic · LIBRETO COMPLETO en `libreto.md` (~7:30, 12 escenas). Cambios contra la v3: Miomio pasa a orco y Sinsueño a trol (taurens y no-muertos no empiezan en este valle); el grupo queda en 5, el máximo. ESPERA el sí de Edson: nada de voces, modelos ni render.
 - ★ 29-dic · **REGLA DE EDSON: ≥ 90 % de los efectos (golpes, gritos, ambiente, interfaz) son del juego.** Tabla y cuenta en `libreto.md` § SONIDOS; volver a contar en la mezcla.
+- ★ 29-dic · Edson no entendió «fue él» y pidió «situaciones comunes con humor y en algunas rompiendo la cuarta pared como la de la bandera de capitan grim» → `libreto.md` es la VERSIÓN 2: cada personaje ES un jugador, cuarta pared solo en 4 de 12 escenas. La anterior quedó en `libreto_v1.md`. ESPERA su sí.
 - DESPUÉS de que escoja: libreto y voces (no gastan máquina) → borrador barato con muñecos para probar si da risa → escenarios → animación. La máquina es primero de Runa y de VanCleef.
 ## Decisiones sin el usuario
 - Duración 9-10 min y no 12-14: la comedia visual cuesta más animación por minuto y no debe estirarse.

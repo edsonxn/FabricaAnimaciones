@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Modo de máxima potencia (30-dic-2026, Edson: «un modo de alto rendimiento… y dedicar la potencia a la fábrica»).
+"""Modo de máxima potencia = «🚀 Modo turbo», con interruptor en la ventana ⚡ Máquina (30-dic-2026, Edson: «un modo de alto rendimiento… y dedicar la potencia a la fábrica»).
 
   python fab.py potencia            cómo está: uso, quién gasta, si el modo está puesto
   python fab.py potencia on | off   ponerlo / quitarlo (todo se regresa)
@@ -40,8 +40,9 @@ def leer():
 
 def guardar(d):
     os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
-    with open(ESTADO, "w", encoding="utf-8") as f:
+    with open(ESTADO + ".tmp", "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
+    os.replace(ESTADO + ".tmp", ESTADO)
 
 
 def plan(guid=None):
@@ -73,29 +74,36 @@ def olvidadas():
 
 
 def on():
+    """Responde al instante; los programas de acompañamiento se acomodan en segundo plano (con el procesador lleno tarda ~30 s)."""
     d = leer()
     if not d.get("on"):
         d = dict(on=True, desde=time.time(), plan=plan(), procs={})
+    guardar(d)
     if plan() != ALTO:
         plan(ALTO)
-    n = 0
+    subprocess.Popen([sys.executable, os.path.abspath(__file__), "barrido"], creationflags=0x08000000, stdin=subprocess.DEVNULL,
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    print("MODO TURBO puesto: energía al máximo; los programas de acompañamiento pasan detrás de la fábrica en unos segundos.")
+
+
+def barrido():
     for p in acompanantes():
         try:
             k, antes = f"{p.pid}:{p.create_time():.0f}", int(p.nice())
-            if antes == NORMAL:
+            d = leer()
+            if not d.get("on"):                            # lo apagaron a medio barrido
+                return
+            if antes in (NORMAL, BAJA) and k not in d["procs"]:
+                d["procs"][k] = NORMAL                     # se anota ANTES de moverlo: así `off` siempre sabe regresarlo
+                guardar(d)
                 p.nice(BAJA)
-                d["procs"][k] = antes
-                n += 1
         except (psutil.Error, OSError):
             pass
     for p in olvidadas():
         try:
-            print("  suelto una búsqueda olvidada:", " ".join(p.cmdline())[:120])
             p.kill()
         except (psutil.Error, OSError):
             pass
-    guardar(d)
-    print(f"MÁXIMA POTENCIA puesta: {n} procesos de acompañamiento pasaron detrás de la fábrica ({len(d['procs'])} en total).")
 
 
 def off():
@@ -144,7 +152,7 @@ def estado():
 
 if __name__ == "__main__":
     q = (sys.argv[1:] or ["estado"])[0].lower()
-    if q not in ("on", "off", "estado"):
+    if q not in ("on", "off", "estado", "barrido"):
         print(__doc__)
         sys.exit(2)
-    {"on": on, "off": off, "estado": estado}[q]()
+    {"on": on, "off": off, "estado": estado, "barrido": barrido}[q]()

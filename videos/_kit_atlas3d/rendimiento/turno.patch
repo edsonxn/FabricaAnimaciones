@@ -1,0 +1,103 @@
+diff --git a/nucleo/atlas3d/turno.py b/nucleo/atlas3d/turno.py
+index 2df30dd..14927b7 100644
+--- a/nucleo/atlas3d/turno.py
++++ b/nucleo/atlas3d/turno.py
+@@ -61,7 +61,7 @@ PATRON = re.compile(r"atlas3d[\\/]render\.py|fab\.py\s+\S+\s+(video|final|voz|to
+ GPU_EXE = re.compile(r"^blender(\.exe)?$", re.I)          # 10-dic-2026: ejecutables que SIEMPRE ocupan la GPU
+ PYTHON_EXE = re.compile(r"^pythonw?(3(\.\d+)?)?(\.exe)?$", re.I)
+ INOCUOS = re.compile(r"^conhost(\.exe)?$", re.I)           # la consola de un hijo no es trabajo
+-ESPERA_S = 30                                              # cada cuánto revisa un turno en espera (antes 10 s)
++ESPERA_S = 4                                               # cada cuánto revisa un turno en espera (30-dic: 30 s; mirar ya cuesta 0.02 s)
+ COLA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "datos", "maquina", "cola")
+ _ESTADO = os.path.join(COLA, f"turno_{os.getpid()}.json")
+ PRIORIDAD = os.path.join(os.path.dirname(COLA), "prioridad.json")
+@@ -175,9 +175,71 @@ def anotar(**k):
+ anotar.d = {}
+ 
+ 
++_LINEA = {}                                                # (pid, nacimiento) -> línea: no cambia en la vida del proceso
++
++
++def _tabla():
++    """[(pid, padre, ejecutable, nacimiento)] de TODOS los procesos en una sola foto de Windows (~10 ms)."""
++    import ctypes
++    import struct
++    nt, n = ctypes.windll.ntdll, ctypes.c_ulong(2 << 20)
++    while True:
++        b = ctypes.create_string_buffer(n.value)
++        e = nt.NtQuerySystemInformation(5, b, n.value, ctypes.byref(n)) & 0xffffffff
++        if e == 0:
++            break
++        if e != 0xC0000004:                                # 0xC0000004 = no cabe: se pide más grande
++            raise OSError("NtQuerySystemInformation %x" % e)
++        n = ctypes.c_ulong(n.value + (1 << 20))
++    raw, o, out = b.raw, 0, []
++    while True:
++        sig, = struct.unpack_from("<I", raw, o)
++        nace, = struct.unpack_from("<q", raw, o + 32)
++        ln, _, ptr = struct.unpack_from("<HHxxxxQ", raw, o + 56)
++        pid, pp = struct.unpack_from("<QQ", raw, o + 80)
++        if pid:
++            out.append((pid, pp, ctypes.wstring_at(ptr, ln // 2) if ptr and ln else "", nace))
++        if not sig:
++            return out
++        o += sig
++
++
++def _procesos_rapido(filtro="Name='python.exe'", nombre=False):
++    """Como la de PowerShell, sin abrir PowerShell (30-dic-2026: 11 turnos en espera gastaban 10 % del procesador en eso)."""
++    import psutil
++    solo = re.fullmatch(r"Name='([^']+)'", filtro.strip())
++    r, vivos = [], set()
++    for pid, pp, n, nace in _tabla():
++        k = (pid, nace)
++        vivos.add(k)
++        if solo and n.lower() != solo.group(1).lower():
++            continue
++        if k not in _LINEA:
++            try:
++                c = subprocess.list2cmdline(psutil.Process(pid).cmdline())
++                if not c:                                  # recién nacido: todavía sin línea; se vuelve a leer
++                    r.append((pid, pp, n, "") if nombre else (pid, pp, ""))
++                    continue
++                _LINEA[k] = c.splitlines()[0]              # solo el primer renglón, como la de PowerShell
++            except psutil.AccessDenied:                    # protegido: sin línea, igual que lo da WMI
++                _LINEA[k] = ""
++            except (psutil.Error, OSError):                # se está muriendo o apenas nace: no se guarda
++                r.append((pid, pp, n, "") if nombre else (pid, pp, ""))
++                continue
++        r.append((pid, pp, n, _LINEA[k]) if nombre else (pid, pp, _LINEA[k]))
++    for k in [k for k in _LINEA if k not in vivos]:
++        del _LINEA[k]
++    return r
++
++
+ def procesos(filtro="Name='python.exe'", nombre=False):
+     """[(pid, pid del padre, línea de comandos)] de los procesos (por defecto, los python vivos);
+     con nombre=True, [(pid, pid del padre, nombre del ejecutable, línea de comandos)]."""
++    if not os.environ.get("FAB_PROCESOS_PS"):              # FAB_PROCESOS_PS=1 = como antes, con PowerShell
++        try:
++            return _procesos_rapido(filtro, nombre)
++        except Exception:                                  # noqa: BLE001  (si Windows no la da, la de siempre)
++            pass
+     out = subprocess.run(["powershell", "-NoProfile", "-Command",
+                           f"Get-CimInstance Win32_Process -Filter \"{filtro}\" | ForEach-Object "
+                           "{ [string]$_.ProcessId + [char]9 + [string]$_.ParentProcessId + [char]9 + $_.Name + [char]9 + $_.CommandLine }"],
+@@ -334,7 +396,7 @@ def esperar(yo, fila=True):
+     libres = vueltas = 0
+     while libres < 5:
+         vueltas += 1
+-        if vueltas % 20 == 0:                            # 30-dic: que el guardián siga vivo mientras se espera
++        if vueltas % 150 == 0:                           # 30-dic: que el guardián siga vivo mientras se espera
+             _guardian()
+         try:                                             # 10-dic-2026: UNA consulta con todos los procesos por vuelta
+             todos = procesos("ProcessId > 0", nombre=True)
+@@ -358,7 +420,7 @@ def esperar(yo, fila=True):
+             time.sleep(ESPERA_S)
+         else:
+             libres += 1
+-            time.sleep(3)
++            time.sleep(1)
+ 
+ 
+ esperar.dicho = False

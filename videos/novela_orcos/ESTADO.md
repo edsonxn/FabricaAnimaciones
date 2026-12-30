@@ -1,5 +1,10 @@
-# Capítulo 3 de «Nadie Lee la Misión»: Peones vagos (provisional)
+# Capítulo 3 de «Nadie Lee la Misión»: Peones vagos (provisional) · EN PAUSA
 Canal: `nadie_lee_la_mision` · comedia visual con pocas voces · reglas en `canales/formula/nadie_lee_la_mision.md` (§ comedia) y `docs/atlas3d_capas.md` §15.6.
+## EN PAUSA (29-dic-2026, 20:05)
+- Edson, en la sesión de Runa: «pausa la novela de orcos y dale prioridad a lo tuyo despue sde lo tuyo sigue vancleef». Se reanuda solo cuando Edson lo diga; hasta entonces, nada en la fila de la máquina.
+- **Hecho:** escena 1 con voz de Thralldos y música, `render/escena1_voz_y_musica.mp4`, ya enseñada; falta saber si Edson la aprueba así.
+- **Al reanudar, escena 3 «La fila del jabalí»:** 1) en turno.py: `python exp/exporta.py ver saca cosas sonidos` y luego `python exp/exporta.py terreno` (no alcanzaron a correr); 2) revisar armas, poses y ojos, y elegir desde qué segundo entra la música de Durotar (`exp/mus3.json`); 3) hojas de prueba con `exp/mira.py`; 4) `python corre_o.py 540 a b c junta`. Voces guía y mezcla ya están escritas; `mezcla_o.py` no se ha podido probar sin los sonidos.
+
 ## Escena 1 con voz de Thralldos y música: lista (29-dic, 20:04)
 - `render/escena1_voz_y_musica.mp4` (31.2 s, borrador a 540 agrandado). Whisper entiende las frases; revisada entera en hojas; la música sola queda a 0-8 dB de la mezcla en casi todos los segundos, menos en «Dos.» y los instantes de rechazo.
 - ElevenLabs cuenta 4: gastados 121 de 200; quedan 2,304. Flojo: la definición sube con el dibujo final.

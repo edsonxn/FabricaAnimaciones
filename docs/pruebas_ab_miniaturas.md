@@ -46,4 +46,4 @@ vemos que miniaturas que tipo funcionan mas».
 | Mapped in Blocks | mc_mobs_secretos | WQ96I1L6Hck | N «THAT SCREAM IS A BABY» · A Enderman y aldea en losa «IT'S NOT RANDOM» · A Warden y ciudad antigua «WHOSE SOULS?» | 29-dic 08:00, armada el 28 | |
 | Radio Yermo | fo_malvados_15 | gQnszQKHI5s | N «LA VENDIÓ» (Jeannie May) · A Lanius y campamento de la Legión en losa «MATÓ A SU TRIBU» · A Boone y dinosaurio de Novac en losa «¿QUIÉN LA VENDIÓ?» | 29-dic 15:45 (adelantado por Edson; era 30-dic 12:07), armada el 28 | |
 | Runa Caída | er_sellen_atrocidades | ZtX5EJP8Ezw | N «LA LLEVAS PUESTA» · N «FALTAS TÚ» (ya corría; no se toca) | 26-dic | |
-| Runa Caída | er_fia_atrocidades | YRYQbAdgvUU | N Fia abraza al Sinluz junto a la chimenea · A Fia sobre el castillo en losa · A Fia con la brasa sobre el mapa (las tres «NO ERA CARIÑO») | 31-dic 12:01, armada el 30 (resubido) | |
+| Runa Caída | er_fia_atrocidades | YRYQbAdgvUU | N Fia abraza al Sinluz junto a la chimenea · A Fia sobre el castillo en losa · A Fia con la brasa sobre el mapa (las tres «NO ERA CARIÑO») | 30-dic 12:01 (adelantado por Edson; era 31-dic), armada el 30 (resubido) | |

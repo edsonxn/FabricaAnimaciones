@@ -2,8 +2,9 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: runa_caida · meta: mié 30-dic-2026 12:01 CDMX (2026-12-30T18:01Z); si no cabe con calidad, jue 31-dic a la misma hora
 - estilo: secuencia_yt + Kit Atlas 3D 20-30 % → docs/estilo_secuencia_yt.md § Runa · docs/estilo_atlas3d.md · ejemplo: videos/er_sellen_atrocidades/ y er_zampaheces_atrocidades/
-- etapa: SUBIDO (versión 2) y PROGRAMADO jue 31-dic-2026 12:01 CDMX → https://youtu.be/YRYQbAdgvUU · la v1 IpSzh3UTXOY privada y sin fecha (NO borrar)
-- siguiente: 31-dic, ya público: comentario fijado como @RunaCaída y ver que la A/B diga «En curso» · 2-ene: medir la hipótesis (≥ 4 200 interesadas, día 0 + día 1) · 29/30-dic: cerrar la de Sellen en la fórmula
+- etapa: PUBLICADO por Edson mié 30-dic-2026 12:01 CDMX (era jue 31) → https://youtu.be/YRYQbAdgvUU · la v1 IpSzh3UTXOY privada y sin fecha (NO borrar)
+- a 3 h (14:59, Studio): 2,6 mil vistas, 1 463 en la última hora, 7,2 mil impresiones, 7,3 % de clics, 10:00 de media; anuncios y mid-roll «Activada», A/B «En curso…» ✔
+- siguiente: comentario fijado como @RunaCaída (espera el sí de Edson) · 1-ene o cuando YouTube entregue los datos: medir la hipótesis (≥ 4 200 interesadas, día 0 + día 1 = 30 y 31-dic) · 29/30-dic: cerrar la de Sellen en la fórmula
 
 ## Sesiones (protocolo docs/sesiones.md)
 - alias: «el de Fia», «el de Runa», «er_fia_atrocidades»

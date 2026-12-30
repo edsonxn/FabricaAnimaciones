@@ -12,14 +12,14 @@ PLAN = {
  "p15_0": [("", "xHpCCOxdy3Q", 40.0, 49)],
  "p15_1": [("", "AU5VC3ASVTk", 308.4, 312), ("una secta", "AU5VC3ASVTk", 60.0, 90), ("el mecánico", "9XS8UvhSm3M", 40.5, 46), ("a ti te dice", "Ww57Y7i_kDw@330-560", 22.0, 34), ("porque él", "9XS8UvhSm3M", 2.2, 9)],
  "p15_2": [("", "9XS8UvhSm3M", 50.0, 54)],
- "p15_3": [("", "lOpbwztgdak@1870-2060", 160.5, 164), ("se le empezó", "9XS8UvhSm3M", 54.3, 58.4), ("un compañero", "S9mR0rXQYHY", 166.0, 175), ("no hizo caso", "Ww57Y7i_kDw@330-560", 25.6, 28)],
+ "p15_3": [("", "lOpbwztgdak@1870-2060", 160.5, 164), ("se le empezó", "9XS8UvhSm3M", 53.7, 58.4), ("un compañero", "S9mR0rXQYHY", 166.0, 175), ("no hizo caso", "Ww57Y7i_kDw@330-560", 25.6, 28)],
  "p15_4": [("", "AU5VC3ASVTk", 100.0, 120), ("lo necesitan", "AU5VC3ASVTk", 124.0, 143), ("y el día", "bu_eGWtls1I", 50.0, 72), ("con un premio", "Ww57Y7i_kDw@1765-1890", 18.0, 40)],
  "p15_5": [("", "Rx31aSbj2_E", 98.5, 104), ("luego puedes", "Rx31aSbj2_E", 15.5, 24), ("la cueva", "daW4y-Lb4jI", 13.7, 17), ("gastón aun", "9XS8UvhSm3M", 23.0, 27.3)],
  "p15_6": [("", "AU5VC3ASVTk", 130.0, 142), ("para enterarse", "9XS8UvhSm3M", 45.0, 50)],
  # ---- p14 Blues Hard Luck
  "p14_0": [("", "V2Jz7maT5n8", 385.1, 388.6)],
  "p14_1": [("", "lOpbwztgdak@36-200", 147.4, 151.5), ("y abajo", "lOpbwztgdak@1870-2060", 0.3, 4)],
- "p14_2": [("", "lOpbwztgdak@36-200", 13.5, 26), ("porque se les", "lOpbwztgdak@36-200", 34.5, 41), ("sigues el rastro", "lOpbwztgdak@36-200", 88.0, 100), ("hasta ese", "V2Jz7maT5n8", 98.0, 104), ("adentro", "V2Jz7maT5n8", 388.6, 392.5)],
+ "p14_2": [("", "lOpbwztgdak@36-200", 13.5, 26), ("porque se les", "lOpbwztgdak@36-200", 34.5, 41), ("sigues el rastro", "lOpbwztgdak@36-200", 88.0, 100), ("hasta ese", "V2Jz7maT5n8", 98.0, 104), ("adentro", "V2Jz7maT5n8", 388.1, 392.5)],
  "p14_3": [("", "lOpbwztgdak@1870-2060", 5.0, 12), ("mi familia", "lOpbwztgdak@1870-2060", 72.0, 78), ("detrás de esas", "lOpbwztgdak@1870-2060", 155.3, 159.5)],
  "p14_4": [("", "lOpbwztgdak@1870-2060", 116.5, 124), ("cierras los", "lOpbwztgdak@1870-2060", 139.0, 150), ("y se salva", "siLTU9WGHaQ", 36.5, 42), ("con la familia", "lOpbwztgdak@1870-2060", 178.2, 180.4), ("o les pasas", "lOpbwztgdak@1870-2060", 126.0, 135), ("y salen vivos", "S9mR0rXQYHY", 162.6, 175), ("y los campos", "0rp5DNroxCE", 168.0, 176)],
  "p14_5": [("", "siLTU9WGHaQ", 71.5, 79), ("y su líder", "siLTU9WGHaQ", 104.0, 130)],
@@ -93,7 +93,7 @@ PLAN = {
  "p5_2": [("", "9XGensO3O8M", 0.0, 5), ("y no se", "9XGensO3O8M", 5.0, 11), ("está de acuerdo", "9XGensO3O8M", 40.0, 47), ("soy un", "9XGensO3O8M", 52.0, 63), ("se lo enseñaron", "9XGensO3O8M", 66.0, 82)],
  "p5_3": [("", "9XGensO3O8M", 332.0, 340), ("o lo ejecutas", "9XGensO3O8M", 512.4, 518), ("con buena", "K-TjO2bFBf4", 726.0, 737), ("solo lo destierre", "K-TjO2bFBf4", 763.0, 775), ("y si la", "K-TjO2bFBf4", 777.0, 789)],
  "p5_4": [("", "9XGensO3O8M", 486.0, 500), ("te ascienden", "K-TjO2bFBf4", 886.0, 917), ("te dan el", "K-TjO2bFBf4", 922.0, 940), ("su cuarto", "EDJi_-mXuNU", 44.0, 62), ("y su servoarmadura", "HtL4fpKOQD4", 166.0, 174)],
- "p5_5": [("", "EDJi_-mXuNU", 63.6, 67.8)],
+ "p5_5": [("", "EDJi_-mXuNU", 62.9, 67.8)],
  # ---- p4 Mano de obra gratis (The Pitt)
  "p4_0": [("", "TAdvhH21Uvk", 1.0, 8)],
  "p4_1": [("", "8-WMFFExLuU", 838.0, 850), ("una ciudad", "d9TiGzQERwI", 436.0, 444), ("wernher", "EyIvylR3Nic", 47.0, 57), ("te pide", "8-WMFFExLuU", 726.0, 738), ("con ella", "TAdvhH21Uvk", 54.0, 68)],
@@ -122,12 +122,12 @@ PLAN = {
  # ---- p1 La capitana Avery (Far Harbor)
  "p1_0": [("", "avEeK46nIEM@1265-1660", 104.0, 114)],
  "p1_1": [("", "avEeK46nIEM@1265-1660", 118.0, 130), ("hay gente", "avEeK46nIEM@1265-1660", 300.0, 316), ("y la capitana", "avEeK46nIEM@1265-1660", 57.0, 64)],
- "p1_2": [("", "bfSvn3rODMM", 0.5, 9), ("hasta el sótano", "bfSvn3rODMM", 17.0, 21), ("escarbas y", "ESOE-pEPBUc", 0.5, 4), ("encuentras a", "ESOE-pEPBUc", 8.5, 12), ("un relicario", "ESOE-pEPBUc", 20.5, 23.5), ("y una cinta", "ESOE-pEPBUc", 26.5, 34)],
+ "p1_2": [("", "bfSvn3rODMM", 0.5, 9), ("hasta el sótano", "bfSvn3rODMM", 17.0, 21), ("escarbas y", "ESOE-pEPBUc", 0.5, 4), ("encuentras a", "ESOE-pEPBUc", 8.3, 12.1), ("un relicario", "ESOE-pEPBUc", 20.5, 23.5), ("y una cinta", "ESOE-pEPBUc", 26.5, 34)],
  "p1_3": [("", "z8z0GL3nmqI", 0.2, 2.6), ("se lo enseñas", "z8z0GL3nmqI", 46.6, 50.6), ("reconoce el", "z8z0GL3nmqI", 10.8, 17), ("entonces le", "ESOE-pEPBUc", 12.2, 16)],
  "p1_4": [("", "bfSvn3rODMM", 189.0, 200), ("la que tienes", "z8z0GL3nmqI", 37.6, 42), ("y no lo", "z8z0GL3nmqI", 43.0, 46.5), ("te dice", "z8z0GL3nmqI", 19.8, 26.5)],
  "p1_5": [("", "ESOE-pEPBUc", 35.0, 43), ("es del día", "bfSvn3rODMM", 109.0, 123), ("y lo que", "bfSvn3rODMM", 152.0, 159), ("tenía que morir", "bfSvn3rODMM", 159.0, 166), ("se ve tan", "bfSvn3rODMM", 193.0, 200)],
  "p1_6": [("", "avEeK46nIEM@1265-1660", 246.0, 256), ("y después", "bfSvn3rODMM", 168.0, 180)],
- "p1_7": [("", "avEeK46nIEM@1265-1660", 348.6, 356), ("en esta", "z8z0GL3nmqI", 50.8, 56)],
+ "p1_7": [("", "avEeK46nIEM@1265-1660", 348.6, 356), ("en esta", "z8z0GL3nmqI", 49.8, 56)],
  # ---- cortes de la radio (Travis en Diamond City Radio, Fallout 4) y cierre
  "subs_0": [("", "DwMXJGm_5xY@446-500", 0.5, 11.5), ("daniel escribió", "DwMXJGm_5xY@446-500", 14.5, 24), ("daniel viste", "a_BHl_W69rQ", 196.0, 205), ("en esta radio", "a_BHl_W69rQ", 250.0, 262)],
  "subs_1": [("", "DwMXJGm_5xY@446-500", 25.0, 33)],
@@ -136,7 +136,7 @@ PLAN = {
  "cierre_2": [("", "DwMXJGm_5xY@446-500", 44.0, 53), ("y si una", "fbyr7SQrhUs", 198.0, 206)],
  # ---- resto del gancho
  "intro_1": [("", "JdSXXBjkWw0@14-82", 38.6, 44), ("tú le acabas", "fbyr7SQrhUs", 186.0, 192), ("y el enfermo", "fbyr7SQrhUs", 390.0, 398)],
- "intro_2": [("", "XvmyoU-KhCc", 432.0, 440), ("esto es radio", "DwMXJGm_5xY@446-500", 8.8, 12.6), ("y estas son", "sW2ce8ORFGI@880-1180", 60.0, 78), ("más crueles", "HtL4fpKOQD4", 78.4, 82), ("en la número", "ESOE-pEPBUc", 16.2, 20.5)],
+ "intro_2": [("", "XvmyoU-KhCc", 432.0, 440), ("esto es radio", "DwMXJGm_5xY@446-500", 8.8, 12.6), ("y estas son", "sW2ce8ORFGI@880-1180", 60.0, 78), ("más crueles", "HtL4fpKOQD4", 78.4, 82), ("en la número", "ESOE-pEPBUc", 15.0, 20.5)],
  #PLAN#
 }
 CONT = set()   # archivos que se repiten a propósito

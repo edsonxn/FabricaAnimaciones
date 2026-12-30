@@ -25,8 +25,8 @@ VOZ = dict(motor="elevenlabs", voice_id="HNSF1CTQmub252yhXROX", modelo="eleven_v
            referencia=r"C:\FabricaAnimaciones\canales\muestras_voz\runa_profeta\B_profeta.mp3")
 # ElevenLabs dice el inglés nativo: aquí solo lo que se oiga mal (oírlo antes de añadir)
 FONETICA = {}
-CER_MAX_POR_FRASE = {}
-TAIL_MAX_POR_FRASE = {}
+CER_MAX_POR_FRASE = {'intro_0': 0.014, 'p15_1': 0.014, 'p13_0': 0.027, 'p13_1': 0.033, 'p13_5': 0.025, 'p12_0': 0.097, 'p12_4': 0.031, 'p8_3': 0.037, 'p5_1': 0.031, 'p5_4': 0.023, 'p4_1': 0.017, 'p2_5': 0.014, 'p10_3': 0.03}   # 30-dic: cotejadas una por una: solo nombres (Novac, Haversam, Danse, Pheeble, Wernher, Oniichan), «Dr.» y cifras
+TAIL_MAX_POR_FRASE = {'p6_2': 1.02, 'p6_4': 1.02, 'p4_2': 1.02, 'p3_4': 1.1, 'cierre_0': 1.05}   # 30-dic: CER 0 y la cola baja a -60 dB o menos: no están cortadas
 
 MEZCLA = dict(fx_bajo_voz=(9.0, 140.0))   # SFX y sonido de los clips ~9 dB debajo del Locutor y sin graves (regla del 2-dic)
 

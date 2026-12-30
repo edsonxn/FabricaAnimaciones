@@ -2070,6 +2070,8 @@ def main():
     srv = ThreadingHTTPServer(("127.0.0.1", a.puerto), Manejador)
     url = f"http://127.0.0.1:{a.puerto}"
     print(f"Panel en {url}  ·  lienzo (v2) en {url}/v2  (Ctrl+C para cerrar)", flush=True)
+    import estado_ligero
+    estado_ligero.envolver(sys.modules[__name__])     # solo relee los videos que se mueven (30-dic-2026)
     threading.Thread(target=_refrescar_sistema, daemon=True).start()
     if not a.sin_voz:
         LOC = AV.Locutor()

@@ -76,6 +76,9 @@ def obrero(toma, carpeta, fps):
         va = -1
         for l in sys.stdin:
             i0, i1, n = map(int, l.split())
+            if va == -1 and i0 > CALIENTA:                 # todos nacen en el cuadro 0: hay cosas que se calculan UNA vez, en el primer cuadro que
+                pg.evaluate("t => { window.__semilla(1); window.cuadro(t); window.anclas(); }", de)     # se dibuja (hacia dónde voltea cada quien, 30-dic)
+                print("@W", flush=True)
             if va != i0:                                   # calentamiento: hay detalles que van un cuadro atrás (near, sombras)
                 for i in range(max(0, i0 - CALIENTA), i0):
                     pg.evaluate("([t, i]) => { window.__semilla(i * 7919 + 1); window.cuadro(t); window.anclas(); }", [de + i / fps, i])

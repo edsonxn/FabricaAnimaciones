@@ -96,6 +96,9 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   (4) **el render va primero:** lo que una sesión lanza por fuera de `turno.py` y gasta procesador baja solo de prioridad (`nucleo/cede_paso.py`,
   lo mueve el panel en cada vuelta): con el procesador al 100 % por scripts sueltos, el render de `ropero` bajó de 2,6 a ~1,1 cuadros por segundo.
   El panel relee solo los videos que se mueven (`nucleo/estado_ligero.py`: 19 % → 3 % del procesador). Vigilante diario: `docs/vigilante_rendimiento.md`.
+  Si el turbo dice «la unión en el cuadro N no coincide»: `videos/_kit_atlas3d/turbo_prueba/memoria.py <toma.json> N 3 desde0` (en `carril_cpu.py`,
+  sin tarjeta) lista la pieza que se acuerda del cuadro anterior. `ropero` (30-dic): la mirada se calculaba en el primer cuadro dibujado → cada
+  navegador nace en el cuadro 0.
 - **`video` en paralelo: `python nucleo/video_paralelo.py <v> --n 4`** (dentro de `turno.py --yo <v>`). Parte el video en
   12 tramos (3 por proceso; `--tramos N` o `--cortes 0,40,435,…` a mano) y los pasa en cola por 4 procesos a la vez, así
   los pesados (intro, Overgear, tomas 3D) no frenan a los demás. Es REANUDABLE: si se corta, se vuelve a correr y solo

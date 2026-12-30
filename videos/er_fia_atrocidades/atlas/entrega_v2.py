@@ -7,10 +7,11 @@ import cv2, numpy as np
 A = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.abspath(os.path.join(A, "..", "..", "..")); B = os.path.join(A, "_v2"); F = os.path.join(A, "final_v2")
 for d in (os.path.join(B, "render"), os.path.join(B, "final"), F): os.makedirs(d, exist_ok=True)
 sys.path.insert(0, A); import hud
+sys.path.append(os.path.join(RAIZ, "nucleo", "atlas3d", "runa")); from lote import al_dia
 for n in [a for a in sys.argv[1:] if a[0] != "-"]:
     t0 = time.time(); r = os.path.join(B, "render", n + ".mp4"); j = os.path.join(A, "tomas_v2", n + ".json"); d = json.load(open(j, encoding="utf-8")); m = [c.get("muestras") for c in d["capas"] if c.get("tipo") == "pro"]
     if m != [32]: raise SystemExit(f"{n}: muestras {m}, el definitivo lleva 32")
-    if "--solo-hud" not in sys.argv: subprocess.run([sys.executable, "-X", "utf8", "nucleo/atlas3d/render.py", j, r], cwd=RAIZ, check=True)
+    if "--solo-hud" not in sys.argv: al_dia(j); subprocess.run([sys.executable, "-X", "utf8", "nucleo/atlas3d/render.py", j, r], cwd=RAIZ, check=True)
     t1 = time.time(); hud.AQUI = B; hud.hacer(n) if hud.hacer.__code__.co_argcount == 1 else hud.hacer(n, False); q = os.path.join(B, "final", n + ".mp4"); os.replace(q, os.path.join(F, n + ".mp4")); shutil.copy2(os.path.join(A, "render", n + "_sfx.json"), F)
     v, w = cv2.VideoCapture(os.path.join(F, n + ".mp4")), cv2.VideoCapture(os.path.join(A, "final", n + ".mp4")); N = [int(c.get(7)) for c in (v, w)]; T = [tuple(int(c.get(k)) for k in (3, 4, 5)) for c in (v, w)]
     a, b = (json.load(open(os.path.join(p, n + ".anclas.json"), encoding="utf-8"))["anclas"] for p in (os.path.join(B, "render"), os.path.join(A, "render"))); dif = 0

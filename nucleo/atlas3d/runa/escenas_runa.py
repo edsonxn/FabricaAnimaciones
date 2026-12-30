@@ -48,7 +48,7 @@ def zocalo(O, x0, x1, z, nor, alto=1.05, tinte=OSC):
 def candelabro(O, x, z, h, dorado=False, r=.013, pisos=((.36, 6, -.22), (.22, 5, -.02), (0, 1, .10)), k=1.0, ang=0.0):
     t = LAT if dorado else HIE; m = "metal"
     for i in range(3): a = i * 2 * PI / 3 + .4 + ang; c, s = math.cos(a), math.sin(a); O.tubo(m, [[x + c * q, y, z + s * q] for q, y in ((.02, .20), (.09, .17), (.15, .07), (.21, .02), (.235, .035), (.22, .06))], [.014, .014, .013, .012, .010, .006], 8, tinte=t)
-    O.torno(m, [[0, .12], [.03, .13], [.045, .17], [.03, .21], [r, .25], [r, h * .45], [r, h * .45], [r * 1.8, h * .45 + .015], [r * 2.5, h * .45 + .04], [r * 1.8, h * .45 + .065], [r, h * .45 + .08], [r, h * .78], [r * 2.6, h * .78 + .03], [r, h * .78 + .06], [r, h + max([.06] + [q[2] - .012 for q in pisos if not q[0]])]], x, 0, z, 12, liso=3, tinte=t)
+    O.torno(m, [[0, .12], [.03, .13], [.045, .17], [.03, .21], [r, .25], [r, h * .45], [r, h * .45], [r * 1.8, h * .45 + .015], [r * 2.5, h * .45 + .04], [r * 1.8, h * .45 + .065], [r, h * .45 + .08], [r, h + max([.06] + [q[2] - .012 for q in pisos if not q[0]])]], x, 0, z, 12, liso=3, tinte=t)
     for R, n, dy in pisos:
         for i in range(n):
             a = i * 2 * PI / n + R * 9 + ang; c, s = math.cos(a), math.sin(a); y = h + dy
@@ -108,7 +108,7 @@ def taburete(O, x, z, ry, h=.42, w=.46, d=.34):
     for a in (-1, 1):
         for b in (-1, 1): O.torno("roble", [[.012, 0], [.022, .02], [.026, .06], [.016, .09], [.024, .16], [.030, .24], [.018, .30], [.028, .33], [.028, h - .05]], a * (w / 2 - .05), 0, b * (d / 2 - .05), 14, tinte=OSC)
         O.caja("roble", .022, .03, d - .1, a * (w / 2 - .05), .10, 0, canto=.006, tinte=OSC)
-    O.caja("roble", w - .1, .03, .022, 0, .10, 0, canto=.006, tinte=OSC); O.caja("roble", w, .045, d, 0, h - .045, 0, canto=.012, tinte=OSC); p = almohada(w - .02, d - .02, .12, 26, .012, 5); [O.parche("cuero", q + [0, h + .02, 0], np.stack([q[..., 0], q[..., 2]], -1), fuera=(0, 1 - 2 * i, 0), tinte=(.85, .55, .45)) for i, q in enumerate(p)]
+    O.caja("roble", w - .1, .03, .022, 0, .10, 0, canto=.006, tinte=OSC); O.caja("roble", w, .045, d, 0, h - .045, 0, canto=.012, tinte=OSC); p = almohada(w - .02, d - .02, .12, 26, .012, 5); [O.parche("cuero", q + [0, h + .004, 0], np.stack([q[..., 0], q[..., 2]], -1), fuera=(0, 1 - 2 * i, 0), tinte=(.85, .55, .45)) for i, q in enumerate(p)]
     for i in range(16): a = 2 * PI * i / 16; O.bola("metal", .006, math.cos(a) * w * .47 * min(1, 1.2), h - .012, math.sin(a) * d * .47 * min(1, 1.2), n=6, tinte=LAT)
     O.en()
 
@@ -121,8 +121,28 @@ def suelo_suelto(O, x0, x1, z0, z1, n, evita=()):
         if any(a < x < b and c < z < d for a, b, c, d in evita): continue
         q = r.random()
         if q < .12: O.hoja(x, .008, z, r.uniform(0, 6), r.uniform(.10, .17), r.uniform(.14, .23), r.uniform(.01, .035))
-        elif q < .6: s = r.uniform(.006, .022); O.caja("talla", s * r.uniform(1, 2), s, s * 1.3, x, s * .4 + .004, z, r.uniform(0, 3), r.uniform(-.4, .4), 0, canto=s * .35, paso=.05, tinte=(.75, .7, .62))
+        elif q < .6: s = .004 + .015 * r.random() ** 2; O.caja("talla", s * r.uniform(1, 2.4), s, s * r.uniform(.9, 1.7), x, s * .3 + .003, z, r.uniform(0, 3), r.uniform(-.5, .5), r.uniform(-.4, .4), canto=s * .46, bulto=s * .2, f=30, paso=.05, tinte=(.75, .7, .62))
         else: O.caja("roble", r.uniform(.04, .15), .005, r.uniform(.006, .014), x, .008, z, r.uniform(0, 3), 0, r.uniform(-.06, .06), canto=.002, tinte=CLA)
+
+
+def tiestos(O, x, z, R=.32, n=11, tinte=(1, .92, .85)):
+    """una vasija rota en el piso: cascos curvos de verdad, del más grande al polvo"""
+    r = O.r
+    for i in range(n):
+        a, q = r.uniform(0, 6.28), R * math.sqrt(r.random()); k = r.uniform(.05, .16) * (1.3 - q / R * .6); O.torno("barro", [[k * .92, 0], [k, k * .35], [k * .96, k * .8], [k * .90, k * .82], [k * .93, k * .35], [k * .85, .004]], x + math.cos(a) * q, k * .16, z + math.sin(a) * q, 9, liso=2, tinte=tinte, ry=r.uniform(0, 6.28), rx=r.uniform(1.0, 1.5), rz=r.uniform(-.3, .3), arco=(0, r.uniform(.7, 1.6)))
+
+
+def papeles(O, x, z, R=.5, n=9):
+    for i in range(n): a, q = O.r.uniform(0, 6.28), R * math.sqrt(O.r.random()); O.hoja(x + math.cos(a) * q, .006 + i * .0022, z + math.sin(a) * q, O.r.uniform(0, 6), O.r.uniform(.11, .17), O.r.uniform(.15, .22), O.r.uniform(.008, .022), tuple(A_([.72, .66, .56]) * O.r.uniform(.75, 1.05)))
+
+
+def hojarasca(O, x0, x1, z0, z1, n, peso=lambda x, z: 1.0, evita=()):
+    """hojas del Árbol que metió el viento"""
+    r = O.r
+    for i in range(n):
+        x, z = r.uniform(x0, x1), r.uniform(z0, z1)
+        if r.random() > peso(x, z) or any(a < x < b and c < z < d for a, b, c, d in evita): continue
+        O.hoja(x, .006, z, r.uniform(0, 6), r.uniform(.022, .042), r.uniform(.045, .085), r.uniform(.01, .03), tinte=A_([(.95, .56, .16), (.80, .40, .12), (.98, .70, .26), (.55, .32, .14)][int(r.integers(0, 4))]) * r.uniform(.75, 1.05))
 
 
 def lena(O, x, y, z, l, r, ry, rz=0, t=(1, 1, 1)):
@@ -150,16 +170,18 @@ def cama(O, cx, cz, CL, CW, cuerpo=False):
     t = time.time(); col = [cx - .02, .485, cz, CL / 2 - .07, .115, CW / 2 - .035, .05]; ns = (86, 128); a, b = np.meshgrid(np.linspace(-(CL / 2 - (.06 if cuerpo else .115)), 1.20, ns[1]), np.linspace(-.80 if cuerpo else -.99, 1.04 if cuerpo else .80, ns[0])); y = .68 + .030 * np.sin(a * 5 + 2.4 * b) + .025 * np.sin(b * 9 - a * 3.1) + .02 * fbm(np.stack([a, b, a * 0], -1), 2.4, 4)
     lar = [cx, .33, z0, CL / 2, .15, .045, .02]; fren = [x0, .30, cz, .06, .34, CW / 2, .02]; cab = [x1, .7, cz, .05, .7, CW / 2, .02]
     P = tela(np.stack([cx + a, y, cz + b], -1), [col, [cx, .33, z1, CL / 2, .15, .045, .02] if cuerpo else lar, fren, cab], pasos=330, encoge=1.035, roce=.55, it=9); P = refina(P, 2); hun = .022 * np.exp(-((P[..., 0] - 10.42) / .34) ** 2 - ((P[..., 2] - 1.16) / .26) ** 2); P[..., 1] -= hun * (P[..., 1] > .5); G = np.stack(np.meshgrid(np.linspace(0, 2.5, P.shape[1]), np.linspace(0, 1.8, P.shape[0])), -1)
-    O.caja("lino", CL - (.13 if cuerpo else .29), .18, CW - .06, cx - .02 + (0 if cuerpo else .08), .445, cz, canto=.05, bulto=.008, tinte=(.8, .74, .62)); su = 1 - .22 * np.clip(fbm(G @ A_([[1, 0, 0], [0, 1, 0]]), 1.6, 8) + .1, 0, 1)[..., None] * A_([.6, .9, 1.3]); O.parche("lino", P, G, fuera=(0, 1, -.3), tinte=su * [1.0, .97, .90], dens=1.7, doble=True); print("sábana", round(time.time() - t, 1), "s", flush=True)
+    O.caja("lino", CL - (.13 if cuerpo else .29), .18, CW - .06, cx - .02 + (0 if cuerpo else .08), .445, cz, canto=.05, bulto=.008, tinte=(.8, .74, .62)); su = 1 - .22 * np.clip(fbm(G @ A_([[1, 0, 0], [0, 1, 0]]), 1.6, 8) + .1, 0, 1)[..., None] * A_([.6, .9, 1.3]); saba = lambda Q, G=G, su=su: O.parche("lino", Q, G, fuera=(0, 1, -.3), tinte=su * [1.0, .97, .90], dens=1.7, doble=True); Ps = P; None if cuerpo else saba(P); print("sábana", round(time.time() - t, 1), "s", flush=True)
     al = []; inc_ = .5 if cuerpo else 1
     for i, (dx, z, ry, inc, w, d_) in enumerate(((-.30, cz - .34, .10, .20, .44, .66), (-.31, cz + .34, -.12, .17, .43, .64), (-.50, cz - .06, .28, .20, .40, .58))):
-        for j, q in enumerate(almohada(w, d_, .20, 46, .035, i + 2)): V = q @ giro(ry, 0, inc * inc_).T + [x1 + dx, (.795 if i == 2 else .735) - (.02 if cuerpo else 0), z * 1.0]; Vb = V if j == 0 else Vb; O.parche("lino", V, np.stack([q[..., 0], q[..., 2]], -1) + i, fuera=(0, 1 - 2 * j, 0), tinte=[(.98, .93, .84), (.92, .88, .80), (.86, .78, .64)][i], dens=1.7)
+        for j, q in enumerate(almohada(w, d_, .20, 46, .035, i + 2)): V = q @ giro(ry, 0, inc * inc_).T + [x1 + dx, (.715 if i == 2 else .665) - (.022 if cuerpo else 0), z * 1.0]; Vb = V if j == 0 else Vb; O.parche("lino", V, np.stack([q[..., 0], q[..., 2]], -1) + i, fuera=(0, 1 - 2 * j, 0), tinte=[(.98, .93, .84), (.92, .88, .80), (.86, .78, .64)][i], dens=1.7)
         c = np.linspace(0, 2 * PI, 60); e = lambda v: np.sign(v) * np.abs(v) ** .42; B = np.stack([w / 2 * e(np.cos(c)) * (1 - .1 * np.abs(np.cos(c)) ** 3 * (1 - np.abs(np.sin(c)))), 0 * c, d_ / 2 * e(np.sin(c)) * (1 - .1 * np.abs(np.sin(c)) ** 3 * (1 - np.abs(np.cos(c))))], 1) @ giro(ry, 0, inc).T + [x1 + dx, .77, z]; B = np.concatenate([Vb[0, :-1], Vb[:-1, -1], Vb[-1, :0:-1], Vb[::-1, 0]]); O.tubo("lino", B, .006, 6, 0, tinte=(.8, .7, .52), dens=1.5); al.append([x1 + dx, .77, z, w / 2, .11, d_ / 2])
     if cuerpo:      # la forma de alguien debajo de la manta (iglesia): cabeza al este, pies al oeste, junto al larguero norte
         z = cz - .30; el = [[cx + .86, .72, z, .12, .12, .10], [cx + .40, .68, z, .34, .17, .23], [cx - .04, .66, z, .30, .14, .19], [cx - .48, .64, z - .10, .46, .10, .085], [cx - .48, .64, z + .10, .46, .10, .085], [cx - .97, .68, z - .09, .07, .15, .06], [cx - .97, .68, z + .10, .07, .15, .06], [cx + .06, .74, z, .17, .055, .13]]
-        O.bola("lino", .12, cx + .90, .735, z, (1, .9, .85), 20, bulto=.008, tinte=(.8, .74, .62))
-        n = (84, 128); a, b = np.meshgrid(np.linspace(-1.30, .74, n[1]), np.linspace(-.98, .42, n[0])); P = tela(np.stack([cx + a, .95 + .03 * np.sin(a * 9 + b * 3), cz + b], -1), [[col[0], col[1] + .012, col[2], col[3], col[4], col[5], .05], [cx, .335, z0, CL / 2, .155, .055, .02], fren], el, pasos=380, encoge=1.05, roce=.6, it=9, rad=.012, semilla=4); P = refina(P, 2); u, v = np.meshgrid(np.linspace(0, 1, P.shape[1]), np.linspace(0, 1, P.shape[0])); bor = np.minimum(np.minimum(u, 1 - u) * 1.45, np.minimum(v, 1 - v)); T = np.where((np.abs(bor - .06) < .012)[..., None] | (np.abs(bor - .09) < .005)[..., None], A_([.95, .72, .40]), A_([.62, .60, .50])) * (1 + .25 * fbm(np.stack([u * 2, v * 1.4, u * 0], -1), 2.2, 6))[..., None]
-        O.parche("lana", P, np.stack([u * 2.04, v * 1.4], -1), fuera=(0, 1, -.3), tinte=T, dens=1.7, doble=True); O.abierto(cx - .72, .64, cz + .48, .4); return
+        el.append([cx + .88, .735, z, .125, .125, .10]); el.append([x1 - .30, .645, cz - .34, .21, .085, .32])      # la manta le tapa también la cabeza y cae sobre la almohada
+        n = (84, 146); a, b = np.meshgrid(np.linspace(-1.30, 1.06, n[1]), np.linspace(-.98, .42, n[0])); P = tela(np.stack([cx + a, .95 + .03 * np.sin(a * 9 + b * 3), cz + b], -1), [[col[0], col[1] + .012, col[2], col[3], col[4], col[5], .05], [cx, .335, z0, CL / 2, .155, .055, .02], fren], el, pasos=380, encoge=1.05, roce=.6, it=9, rad=.012, semilla=4); P = refina(P, 2); u, v = np.meshgrid(np.linspace(0, 1, P.shape[1]), np.linspace(0, 1, P.shape[0])); bor = np.minimum(np.minimum(u, 1 - u) * 1.68, np.minimum(v, 1 - v)); T = np.where((np.abs(bor - .06) < .012)[..., None] | (np.abs(bor - .09) < .005)[..., None], A_([.95, .72, .40]), A_([.62, .60, .50])) * (1 + .25 * fbm(np.stack([u * 2, v * 1.4, u * 0], -1), 2.2, 6))[..., None]
+        # la sábana nunca asoma por encima de la manta: donde la manta la tapa, se hunde bajo ella
+        from scipy.spatial import cKDTree; dd, k = cKDTree(P[..., [0, 2]].reshape(-1, 2)).query(Ps[..., [0, 2]].reshape(-1, 2)); yy = P[..., 1].reshape(-1)[k].reshape(Ps.shape[:2]); Ps = Ps.copy(); m = (dd.reshape(Ps.shape[:2]) < .02) & (yy > .5) & (Ps[..., 1] > .5); Ps[..., 1] = np.where(m, np.minimum(Ps[..., 1], yy - .010), Ps[..., 1]); saba(Ps)
+        O.parche("lana", P, np.stack([u * 2.36, v * 1.4], -1), fuera=(0, 1, -.3), tinte=T, dens=1.7, doble=True); O.abierto(cx - .72, .64, cz + .48, .4); return
     n = (74, 62); a, b = np.meshgrid(np.linspace(-.31, .31, n[1]), np.linspace(-1.12, .72, n[0])); an = .10; X = cx - .86 + a * math.cos(an) - b * math.sin(an) * .5; Z = cz + b; y = .74 + .022 * np.sin(a * 15 + b * 2) + .016 * np.sin(b * 8 + a * 4); P = tela(np.stack([X, y, Z], -1), [[col[0], col[1] + .012, col[2], col[3], col[4], col[5], .05], [lar[0], .335, z0, lar[3], .155, .055, .02], fren], pasos=360, encoge=1.0, roce=.7, it=9, rad=.014, semilla=4); P = refina(P, 2); P = np.stack([cv2.GaussianBlur(P[..., k].astype(np.float32), (0, 0), 2.2, borderType=cv2.BORDER_REPLICATE) for k in range(3)], -1); s_ = np.stack(np.meshgrid(np.linspace(0, 1, P.shape[1]), np.linspace(0, 1, P.shape[0])), -1)
     u, v = s_[..., 0], s_[..., 1]; bor = np.minimum(np.minimum(u, 1 - u) * 1.0, np.minimum(v, 1 - v) * 2.1); gre = (np.abs(bor - .085) < .012) | (np.abs(bor - .13) < .006) | ((np.abs(bor - .107) < .012) & (np.sin((u * 1.0 + v * 2.1) * 95) > .2)); ro = (np.abs(np.mod(u * 5 + .5, 1) - .5) + np.abs(np.mod(v * 10 + .5, 1) - .5) < .16) & (bor > .16); T = np.where((gre | ro)[..., None], A_([1.25, .92, .42]), A_([.30, .40, .30])); N0 = np.cross(np.gradient(P, axis=1), np.gradient(P, axis=0)); N0 /= np.linalg.norm(N0, axis=-1, keepdims=True) + 1e-9; N0 *= np.sign(N0[..., 1].mean()); P = P + N0 * (.009 + .0035 * (gre | ro))[..., None]      # bordado con bulto
     O.parche("lana", P, np.stack([u * 1.0, v * 2.0], -1), fuera=(0, 1, -.3), tinte=T, dens=1.7, doble=True)
@@ -230,7 +252,8 @@ def alcoba(O):
     cx, cz, y, R = 9.75, -.55, 2.42, .46; [O.tubo("metal", [[cx + math.cos(a) * q, y + dy, cz + math.sin(a) * q] for a in np.linspace(0, 2 * PI, 41)], .013, 8, 0, tinte=HIE) for q, dy in ((R, 0), (R, .06), (.10, .03))]
     for i in range(8): a = i * PI / 4; c, s_ = math.cos(a), math.sin(a); O.tubo("metal", [[cx + c * .10, y + .03, cz + s_ * .10], [cx + c * R, y + .03, cz + s_ * R]], .009, 7, 0, tinte=HIE); O.torno("metal", [[.006, -.05], [.016, -.02], [.040, .0], [.042, .008], [.016, .006], [.016, .03]], cx + c * R, y + .07, cz + s_ * R, 12, liso=2, tinte=HIE); O.vela(cx + c * R, y + .078, cz + s_ * R, r.uniform(.07, .13), .013, plato=False)
     [O.tubo("metal", [[cx + math.cos(a) * R, y + .06, cz + math.sin(a) * R], [cx, HC - .20, cz]], .006, 6, 0, tinte=HIE) for a in (0.4, 0.4 + 2 * PI / 3, .4 + 4 * PI / 3)]
-    suelo_suelto(O, X1 + .1, XF - .8, -Z + .7, Z - .2, 210, [(8.4, 12.3, -1.7, .95), (9.6, 12.2, 1.0, 2.6)]); suelo_suelto(O, 8.5, 12.2, -1.8, .9, 16)
+    papeles(O, 9.05, 1.62, .42, 8); tiestos(O, 8.75, .72, .30, 10); O.abierto(9.02, .02, .55, .8); O.torno("metal", [[0, .0], [.045, .0], [.048, .006], [.012, .02], [.010, .07], [.034, .09], [.045, .13], [.043, .17], [.038, .17], [.036, .12], [0, .10]], 10.05, .044, .62, 22, liso=3, tinte=LAT, rx=1.52, ry=.7); papeles(O, 11.4, .55, .45, 5)
+    suelo_suelto(O, X1 + .1, XF - .8, -Z + .7, Z - .2, 330, [(8.4, 12.3, -1.7, .95), (9.6, 12.2, 1.0, 2.6)]); suelo_suelto(O, 8.5, 12.2, -1.8, .9, 16)
     return dict(grupos=dict(chimenea=[dict(t="area", p=[XF + .50, .42, zc], n=[-1, .25, 0], s=[1.1, .55], e=150, c="#ff8a3c"), dict(t="punto", p=[XF - .05, .60, zc], r=.16, e=26, c="#ff9a4c")], velas="velas",
                             frio=[dict(t="area", p=[X1 + .10, 1.5, 0], n=[1, .05, 0], s=[1.3, 2.2], e=26, c="#7fa4d8"), dict(t="area", p=[10.4, HC - .32, -1.9], n=[0, -1, .55], s=[4.5, 1.0], e=30, c="#86a6d6")],
                             cama=[dict(t="area", p=[9.35, 2.35, -.75], n=[.45, -.55, .75], s=[1.0, .7], e=30, c="#ffd9ae")]), vela_e=1.15)
@@ -269,7 +292,10 @@ def cuarto_d(O):
     T_ = np.linspace(0, 7 * PI, 420); ce = np.stack([W1 + 1.9 + (.17 + .022 * np.sin(1.7 * T_) + .012 * np.sin(4.1 * T_ + 1)) * np.cos(T_) + .02 * np.sin(T_ * .31), .016 + .0085 * T_ / PI + .006 * np.sin(T_ * 2.3), 1.55 + (.16 + .020 * np.cos(1.3 * T_)) * np.sin(T_)], 1); ce = np.concatenate([ce, np.stack([ce[-1, 0] + np.linspace(.01, .30, 50), np.linspace(ce[-1, 1], .014, 50), ce[-1, 2] + .22 * np.sin(np.linspace(.05, 2.6, 50))], 1)])
     for q in range(3): f = np.arange(len(ce)) * .62 + q * 2 * PI / 3; ra = np.stack([np.cos(T_), T_ * 0, np.sin(T_)], 1); ra = np.concatenate([ra, np.repeat(A_([[0., 0, 1]]), 50, 0)]); O.tubo("lana", ce + .0065 * (np.cos(f)[:, None] * ra + np.sin(f)[:, None] * A_([0, 1., 0])), .0062, 6, 0, tinte=A_((1.0, .85, .6)) * (.9 + .1 * q))
     for i in range(170): x, z = W1 + r.uniform(.5, 4.8), r.choice([-1, 1]) * r.uniform(.4, 2.2); O.tubo("lana", [[x, .012, z], [x + r.uniform(-.09, .09), .014, z + r.uniform(-.09, .09)]], .0018, 4, 0, tinte=(1.4, 1.15, .6))
-    suelo_suelto(O, W1 + .5, W0 - .2, -Z + .2, Z - .2, 190, [(-8.9, -7.6, -1.5, 1.2)]); O.libro(-9.75, .025, 1.55, .19, .26, .05, .6, 0, -PI / 2); O.libro(-9.55, .06, 1.62, .18, .25, .045, 1.4, .25, -PI / 2)
+    for i in range(9): O.libro(-10.55 + O.r.uniform(0, .75), .03, -1.25 + i * .30 + O.r.uniform(-.08, .08), O.r.uniform(.15, .20), O.r.uniform(.21, .28), O.r.uniform(.03, .055), O.r.uniform(0, 6), O.r.uniform(-.06, .06), -PI / 2)      # lo que cayó de los estantes
+    [O.caja('losa', .46, .07, .62, W0 + .30, -.012, (i - 1) * .625, canto=.014, bulto=.006, tinte=(.95, .92, .86), dens=1.2) for i in range(3)]
+    O.abierto(-9.72, .004, -.72, 1.1); O.abierto(-9.98, .004, .62, 2.6); papeles(O, -9.7, -1.1, .55, 9); papeles(O, -9.55, 1.25, .50, 8); tiestos(O, -10.1, -1.75, .34, 12); papeles(O, -6.6, 1.35, .5, 6)
+    suelo_suelto(O, W1 + .5, W0 - .2, -Z + .2, Z - .2, 300, [(-8.9, -7.6, -1.5, 1.2)]); O.libro(-9.75, .025, 1.55, .19, .26, .05, .6, 0, -PI / 2); O.libro(-9.55, .06, 1.62, .18, .25, .045, 1.4, .25, -PI / 2)
     return dict(grupos=dict(velas="velas", frio=[dict(t="area", p=[W0 + .05, 1.6, 0], n=[-1, -.10, 0], s=[1.7, 2.6], e=60, c="#8fb0e0"), dict(t="area", p=[-8.4, HC - .3, 1.0], n=[-.2, -1, -.2], s=[3.5, 1.6], e=22, c="#86a6d6")]), vela_e=2.6)
 
 
@@ -363,13 +389,15 @@ def iglesia(O):
     O.torno("talla", [[.20, .95], [.21, 1.0], [.16, 1.05], [.17, 1.10], [.15, 1.45], [.10, 1.78], [.085, 1.90], [.12, 2.05], [.13, 2.18], [.06, 2.30], [.04, 2.34]], 0, 0, z, 44, liso=6, gajos=(18, .10), bulto=.006, tinte=(1.15, 1.1, .98), dens=1.3); O.bola("talla", .07, 0, 2.42, z + .01, (.85, 1.15, .95), 20, tinte=(1.15, 1.1, .98)); O.tubo("talla", [[0, 2.47, z - .04], [-.02, 2.36, z - .09], [.02, 2.10, z - .12], [0, 1.80, z - .11]], [.05, .06, .05, .02], 10, tinte=(1.1, 1.05, .92))
     for l in (-1, 1): O.tubo("talla", [[l * .08, 2.22, z], [l * .20, 2.27, z + .01], [l * .38, 2.40, z + .02], [l * .54, 2.56, z + .02], [l * .60, 2.60, z + .02]], [.042, .040, .032, .024, .010], 10, tinte=(1.15, 1.1, .98), dens=1.3)
     bx, bz = 1.75, -.9; cama(O, bx, bz, 2.9, 1.7, cuerpo=True)
-    for i in range(4): biombo(O, bx + 1.68 + (.05 if i % 2 else -.05), bz - 1.0 + i * .57, -PI / 2 + (.40 if i % 2 else -.40))
+    for i in range(0): biombo(O, bx + 1.68 + (.05 if i % 2 else -.05), bz - 1.0 + i * .57, -PI / 2 + (.40 if i % 2 else -.40))
     for i, (x, z, h) in enumerate(((bx - 1.80, bz - 1.25, 1.95), (bx + 1.2, bz + 1.40, 1.95), (-2.6, -3.0, 1.9), (-2.6, 2.4, 1.9), (2.75, 4.35, 1.8))): candelabro(O, x, z, h, True, .016, ((.44, 8, -.42), (.28, 6, -.06), (0, 1, .16)), ang=i * .5)
     for z in (.7, 1.75, 2.8, 3.85):
         for l in ((-1,) if z < 1 else (-1, 1)):
             if not (l > 0 and z > 3.5): banca(O, l * 2.15, z)
     [O.vela((1 if i % 2 else -1) * (.95 + r.random() * .6), .25, Zn + .9 + r.random() * .6, r.uniform(.08, .2), .02) for i in range(10)]; O.pila(-2.4, 2.75, 3, .475, .24); O.abierto(2.0, .475, 1.70, .3); O.jarro(-3.15, 4.75, .8, tinte=(.9, .85, .75)); O.jarro(-2.72, 5.0, .5, tinte=(1.1, .95, .8), asas=True); O.jarro(3.2, 4.95, .7, tinte=(.8, .8, .75))
-    suelo_suelto(O, -X + .2, X - .2, Zn + 2.4, Zs - .2, 260, [(-.7, 1.2, 3.1, 4.4)])
+    hojarasca(O, -X + .3, X - .3, -1.6, Zs - .1, 620, lambda x, z: np.exp(-(Zs - z) / 3.4) * (.45 + .55 * min(1, abs(x) / 1.6))); hojarasca(O, -X + .15, -X + .9, -3, Zs - .3, 130); hojarasca(O, X - .9, X - .15, 1.2, Zs - .3, 90); hojarasca(O, -2.6, 2.6, Zs + .4, Zs + 4, 260)
+    tiestos(O, -2.45, 4.55, .34, 13, (.95, .85, .72)); papeles(O, -1.05, 2.5, .45, 7); papeles(O, .55, -.35, .40, 6); O.abierto(-1.15, .004, 1.35, .5); O.libro(-1.0, .03, 1.05, .18, .25, .05, 2.2, 0, -PI / 2)
+    suelo_suelto(O, -X + .2, X - .2, Zn + 2.4, Zs - .2, 420, [(-.7, 1.2, 3.1, 4.4)])
     for i in range(60): x = r.choice([-1, 1]) * r.uniform(2.9, 3.45); z = r.uniform(Zn + 2.3, Zs - .5); s_ = r.uniform(.03, .11); O.caja("sillar_claro", s_ * 1.4, s_, s_ * 1.1, x, s_ * .42, z, r.uniform(0, 3), r.uniform(-.4, .4), 0, canto=s_ * .22, paso=.04, bulto=s_ * .15, f=9, tinte=PAL)
     # ==================== AFUERA: patio de la capital
     a, b = np.meshgrid(np.linspace(-9, 9, 240), np.linspace(Zs - .5, 32, 330)); al = hl[((-(b / 2.4) * 2048).astype(int)) % 2048, ((a / 2.4 * 2048).astype(int)) % 2048]; bj = -np.clip((b - 7.2) / 1.2, 0, 1) * .5; bj = np.round(bj / .125) * .125; O.parche("losa", np.stack([a, al * 1.6 - .015 + bj, b], -1), np.stack([a, b], -1), None, np.broadcast_to([0., 1, 0], a.shape + (3,)), tinte=A_([1.15, 1.05, .86]) * (1 + .3 * fbm(np.stack([a, b, a * 0], -1), .35, 2)[..., None]), dens=.32)

@@ -121,16 +121,18 @@ class Obra:
         def dob(p): return org + ((c + (r + p[..., 1]) * np.cos(p[..., 0]))[..., None] * eu + (yc + (r + p[..., 1]) * np.sin(p[..., 0]))[..., None] * ev + p[..., 2][..., None] * nor)
         for i in range(n):
             a0 = (i + .5) / n * math.pi; clave = i == n // 2; da = math.pi / n; g = .010 / r; m0, t0 = s.M, s.T
-            s.caja(mat, 1, 1, 1, 0, 0, 0, canto=.0, paso=2) if False else None
             hh = ancho * (1.12 if clave else 1 + s.r.uniform(-.05, .05)); W = (da - g) * (r + hh / 2)
             s.caja(mat, W, hh, fondo + (.05 if clave else 0), 0, hh / 2 - .012, sale - fondo / 2 + (.02 if clave else 0) + s.r.uniform(-.006, .006), canto=.014, paso=.05, bulto=.007, f=7, tinte=tinte, dens=dens, fn=lambda p, a0=a0, hh=hh: dob(np.stack([a0 + p[..., 0] / (r + hh / 2), p[..., 1], p[..., 2]], -1)))
             if doble: s.caja(mat, W * 1.12, .07, .10, 0, hh + .035, sale + .02, canto=.02, paso=.05, tinte=tinte, dens=dens, fn=lambda p, a0=a0, hh=hh: dob(np.stack([a0 + p[..., 0] / (r + hh) / 1.0, p[..., 1], p[..., 2]], -1)))
+        # mortero: una tira por junta, del ancho justo de la junta (una caja entera escondida hornea negro y ensucia lo poco que asoma)
+        mo = A_(tinte if tinte is not None else (1, 1, 1), float) * .92; H_ = ancho * .90
+        for i in range(1, n): a0 = i / n * math.pi; s.caja(mat, .014, H_, fondo - .012, 0, H_ / 2 - .004, sale - fondo / 2, canto=.001, paso=.05, bulto=.003, f=14, tinte=mo, dens=dens * .7, fn=lambda p, a0=a0: dob(np.stack([a0 + p[..., 0] / (r + p[..., 1]), p[..., 1], p[..., 2]], -1)))
         if jambas:
             for l in (-1, 1):
                 y, j = y0, int(s.r.integers(0, 2))
                 while y < yc - .02:
                     hh = min(s.r.uniform(.20, .31), yc - y); hh = yc - y if yc - y - hh < .12 else hh; q = ancho * (1.25 if j % 2 else .85); p = org + (c + l * (r + q / 2 - .012)) * eu + (y + hh / 2) * ev + (sale - fondo / 2 + s.r.uniform(-.007, .007)) * nor
-                    ry = math.atan2(-eu[2], eu[0]); s.caja(mat, q, hh - .009, fondo, *p, ry, canto=.014, paso=.06, bulto=.007, f=6, tinte=tinte, dens=dens); y += hh; j += 1
+                    ry = math.atan2(-eu[2], eu[0]); s.caja(mat, q, hh - .009, fondo, *p, ry, canto=.014, paso=.06, bulto=.007, f=6, tinte=tinte, dens=dens); y += hh; j += 1; q = ancho * .82; p = org + (c + l * (r + q / 2 - .006)) * eu + y * ev + (sale - fondo / 2) * nor; s.caja(mat, q, .013, fondo - .012, *p, ry, canto=.001, paso=.05, bulto=.003, f=14, tinte=mo, dens=dens * .7)
         return s
 
     def columna(s, x, z, alto, r=.15, mat="talla", n=26, tinte=(.86, .77, .66), dens=1.0, collar=None):
@@ -161,8 +163,8 @@ class Obra:
         for l in (-1, 1): a, b = np.meshgrid(np.linspace(0, 1, 14), np.linspace(-.5, .5, 5)); s.parche("papel", np.stack([l * a * w, .008 + .030 * np.sin(np.minimum(a * 5, math.pi / 2)) * (1 - a ** 2 * .75), b * h], -1), np.stack([a * .1, b * .002], -1) + s.r.uniform(0, 1, 2), fuera=(0, 1, 0), tinte=(1.05, 1.0, .9), dens=1.4)
         s.M, s.T = m0, t0; return s
 
-    def hoja(s, x, y, z, ry=0, w=.16, h=.22, riza=.02):
-        m0, t0 = s.M, s.T; s.T = t0 + m0 @ A_([x, y, z], float); s.M = m0 @ giro(ry); a, b = np.meshgrid(np.linspace(-.5, .5, 9), np.linspace(-.5, .5, 11)); k = s.r.uniform(-1, 1, 4); s.parche("papel", np.stack([a * w, .003 + riza * (np.maximum(0, a * k[0] + b * k[1]) ** 2 * 3 + np.maximum(0, -a * k[2] + b * k[3]) ** 2 * 2), b * h], -1), np.stack([a * .1, b * .002], -1) + s.r.uniform(0, 1, 2), fuera=(0, 1, 0), tinte=(.98, .92, .80), dens=1.2, doble=True); s.M, s.T = m0, t0; return s
+    def hoja(s, x, y, z, ry=0, w=.16, h=.22, riza=.02, tinte=(.98, .92, .80)):
+        m0, t0 = s.M, s.T; s.T = t0 + m0 @ A_([x, y, z], float); s.M = m0 @ giro(ry); a, b = np.meshgrid(np.linspace(-.5, .5, 9), np.linspace(-.5, .5, 11)); k = s.r.uniform(-1, 1, 4); s.parche("papel", np.stack([a * w, .003 + riza * (np.maximum(0, a * k[0] + b * k[1]) ** 2 * 3 + np.maximum(0, -a * k[2] + b * k[3]) ** 2 * 2), b * h], -1), np.stack([a * .1, b * .002], -1) + s.r.uniform(0, 1, 2), fuera=(0, 1, 0), tinte=tinte, dens=1.2, doble=True); s.M, s.T = m0, t0; return s
 
     def vela(s, x, y, z, h=.12, r=.014, plato=True, grupo="velas"):
         a = s.r.uniform(0, 6.28); s.torno("cera", [[r * 1.7, 0], [r * 1.25, .006], [r * 1.02, .02], [r, h * .6], [r * 1.05, h - .006], [r * .96, h], [r * .6, h - .005], [0, h - .007]], x, y, z, 12, bulto=.0022, f=45, dens=1.6, var=.04)

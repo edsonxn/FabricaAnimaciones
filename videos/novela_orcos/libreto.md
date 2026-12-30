@@ -11,6 +11,7 @@ Nadie Lee la Misión, capítulo 3. [n] = segundos del golpe. «Entre comillas» 
 [5] Pantalla de creación. Un orco en calzones, pose de héroe, música enorme. **THRALLDOS:** Soy un guerrero de la Horda. Y mi nombre será leyenda.
 [9] Se escribe «Thrall» → «Ese nombre no está disponible». «Thrall2» → «Los nombres solo pueden contener letras». «Thralll» → «No puedes usar la misma letra tres veces seguidas». Con cada rechazo baja un poco la pose.
 [6] Teclas despacito: «Thralldos». «Personaje creado». El orco voltea a la cámara. **THRALLDOS:** Dos.
+[8] *PUM.* Le cae al lado otro orco idéntico, misma pose, mismo discurso heroico: «Thralltres». Se le cae el brazo: **Tres.** Y llueven más, de Thrallcuatro a Thrallocho; a todos se les cae la pose a la vez. (*Agregado en el borrador; Edson, 29-dic: «Se quedan».*)
 
 ## 2 · ACEPTAR SIN LEER
 [7] Valle de los Retos, amanecer rojo. KALTUNK, solemne, abre los brazos. *Clic, clic, clic:* THRALLDOS y otros cinco aceptan y se van corriendo. Kaltunk se queda con la boca abierta y el dedo en alto.

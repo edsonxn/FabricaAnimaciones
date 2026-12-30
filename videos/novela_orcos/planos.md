@@ -1,7 +1,7 @@
 # PLANOS · «Una más y me duermo» (generado por planos.py; no editar aquí)
-**6 min aprox. (356 s) · 255 planos · un corte cada 1.4 s · mediana 1.2 s**
+**6 min aprox. (362 s) · 258 planos · un corte cada 1.4 s · mediana 1.2 s**
 
-## 1 EL NOMBRE [4P] · 23 s · 13 planos
+## 1 EL NOMBRE [4P] · 30 s · 16 planos
 | s | cámara | qué se ve | voz / sonido |
 |---|---|---|---|
 | 1.5 | G em | Negro, se prende la creación: orco en calzones cae de golpe en pose | golpe de música |
@@ -17,6 +17,9 @@
 | 1.0 | G | ya está encorvado |  |
 | 2.0 | D | «Thralldos». «Personaje creado» | clic |
 | 3.2 | P Q | voltea despacio a la cámara | THRALLDOS: Dos. |
+| 2.5 | M sc | le cae al lado otro orco idéntico, misma pose, mismo discurso: «Thralltres» | THRALLTRES: Mi nombre será leyenda. |
+| 1.8 | P zg | se le cae el brazo | THRALLTRES: Tres. |
+| 2.6 | G sc | llueven más, de Thrallcuatro a Thrallocho, con el nombre verde encima | a todos se les cae la pose a la vez;caídas |
 
 ## 2 ACEPTAR SIN LEER · 22 s · 15 planos
 | s | cámara | qué se ve | voz / sonido |

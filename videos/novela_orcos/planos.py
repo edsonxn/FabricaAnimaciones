@@ -18,7 +18,10 @@ P["1 EL NOMBRE [4P]"] = """
 .9;D zg;«Thralll» → «No puedes usar la misma letra tres veces seguidas»;error
 .8;G;ya está encorvado;
 1.6;D;«Thralldos». «Personaje creado»;clic
-2.4;P Q;voltea despacio a la cámara;THRALLDOS: Dos."""
+2.4;P Q;voltea despacio a la cámara;THRALLDOS: Dos.
+2.0;M sc;le cae al lado otro orco idéntico, misma pose, mismo discurso: «Thralltres»;THRALLTRES: Mi nombre será leyenda.
+1.4;P zg;se le cae el brazo;THRALLTRES: Tres.
+2.6;G sc;llueven más, de Thrallcuatro a Thrallocho, con el nombre verde encima; a todos se les cae la pose a la vez;caídas"""
 P["2 ACEPTAR SIN LEER"] = """
 1.5;G br;valle rojo, pasa volando hasta KALTUNK con los brazos abiertos;música de Durotar
 1.0;P em;Kaltunk toma aire, solemne;

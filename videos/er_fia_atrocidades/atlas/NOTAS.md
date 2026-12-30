@@ -209,3 +209,13 @@ UNA pasada, cuadros de lo tocado, los miro yo y a render entero, cada una en cua
 - Orden de render formado: T2, T1, (hojas T6 y T5b), T8, T7. Retomar: `python nucleo/atlas3d/turno.py --yo er_fia_atrocidades "python -X utf8 videos/er_fia_atrocidades/atlas/entrega_v2.py <toma>"`; está hecha si `final_v2/<toma>.mp4` es posterior a las 20:58 del 29-dic.
 
 **29-dic 21:25 (hito).** ENTREGADAS en `final_v2/`: T2 (873 cuadros, temblor 1,38 contra 1,37 de la vieja) y T1 (786, 1,60 contra 1,69), iguales en cuadros y anclas. Revisión pre-render ✔ T3 y ✔ T6 (a la 3.ª). En la fila: T8, T7, T3, T6. Falta la revisión de T5b.
+
+**29-dic 21:45 (hito).** ENTREGADA T7 (1445 cuadros, anclas 0,0). T8 quedó escrita en `final_v2/` pero SE REPITE: al cruzar el portón (4,8-5,5 s) salían parches blancos en las jambas (la cara del arco de `cuarto_d` coincidía con la del salón); arco ensanchado a 2,06 × 3,08 y `cuarto_d` rearmado. Falta ver `previews/_camara_v2/T8_cruce` y volver a pasar `entrega_v2.py T8_porton`.
+
+**29-dic 22:12 (hito).** ENTREGADAS T3 (1046) y T6 (1396), iguales en cuadros y anclas. T5b ✔ del revisor y renderizando. T3 sirve como está; se prueba una cera más clara (`previews/_camara_v2/T3_cera`) y solo se repite si gana.
+
+**29-dic 22:35 (hito).** ENTREGADA T5b (328). Revisión pre-render ✔ T8 (arco de `cuarto_d` ensanchado y hojas con tope a 82°) y ✔ T3 (cera marfil, escurridos fundidos): las dos se están repitiendo; si no llegan, las de `final_v2/` son: T3 = versión de cera naranja, válida; T8 = versión con parches blancos a los 4,8-5,5 s, NO usarla (tomar la vieja).
+
+**29-dic 22:42.** T8 con parches → `final_v2/_rechazadas/T8_porton_parches.mp4` (NO integrar). Copia de la T3 de cera naranja en `final_v2/_anterior/` hasta comprobar la nueva. Origen de los parches: el arco del salón y el de `cuarto_d` medían lo mismo (1,90 × 3,00) y sus jambas ocupaban el mismo plano; dos caras coincidentes, una con la luz horneada fría de `cuarto_d` y otra con la cálida del salón, se peleaban píxel a píxel. Además las hojas giraban 169° y se metían en la piedra. Arreglo: arco de `cuarto_d` a 2,06 × 3,08 y tope de 82° en las hojas.
+
+**30-dic 09:50 · CERRADO.** Las siete en `final_v2/` con ✔ y mismos cuadros que la vieja: T1 786 · T2 873 · T3 1046 · T5b 328 · T6 1396 · T7 1445 · T8 421. La T8 se hizo tres veces: parches blancos (dos arcos en el mismo plano) → argolla asomada en la orilla de 6,5 a 13 s (hojas frenadas a 82°) → buena (frenan mientras cruza la cámara y se abren del todo al final). Los dos fallos solo se vieron en el mp4 completo, no en los cuadros sueltos. T3 repetida con cera marfil. Avisada la sesión de Runa.

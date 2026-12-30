@@ -33,3 +33,8 @@
 
 ## Animaciones nuevas (§R48; `nucleo/mg_fo_misiones.py`, datos en `mg_datos.py`)
 `palanca` (p14: una sola palanca, cosecha o familia) · `etiqueta` (p13: 700 chapas → GRATIS) · `menu` (p12: la carta del Ultra-Luxe con los Gunderson) · `placa` (p5: la placa de Danse cae y sale la tuya) · `borrado` (p2: el plan del Instituto se borra solo) · `relicario` (p1: las dos Avery).
+
+## Clips (29-dic, 19:50)
+- ✔ Plan de clips: 112 frases, 360 planos, `bodega/` bajada (5,27 GB). Créditos y notas en `_clips_notas.md`. Nada cortado: espera `timeline.json` y `beats.json`.
+- SIGUE, con los tiempos: `_plan_clips.py todo` → arreglar avisos nuevos → `_espera_ram.py 8` → `turno.py --yo fo_misiones_crueles "python videos/fo_misiones_crueles/_cortar.py"`.
+- Decidido (§R79): cierre_1 = tarjeta/pantalla de Crónicas de Tamriel sobre el Oasis · p7_3 = tarjeta con el nombre de Martin Frobisher · p9 = tarjeta con `bodega/foto_frank_weathers.jpg` · intro_0 (Rey corriendo) y p10_3 (el cuarto diminuto) = toma 3D · el guion no necesita regrabarse.

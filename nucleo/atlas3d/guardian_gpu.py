@@ -21,6 +21,14 @@ Qué es «un trabajo de GPU»:
 ABRAZO MORTAL (19-dic): si el dueño de la GPU pasa 5 min sin gastar CPU mientras hay otros trabajos de GPU (congelados o
 por congelar), esos quedan exentos y se sueltan: el dueño los está esperando. Queda «ABRAZO MORTAL» en guardian.log.
 
+PASMADOS (30-dic-2026, el usuario: «asegúrate que no pase eso de nuevo, que se quede atorado algo»; mide_choque.py de
+novela_vancleef: su Edge se pasmó y Python lo esperó 70 min con toda la fila parada). Un trabajo que pasa PASMADO_S (10 min)
+sin CPU, sin disco ni red y sin lanzar nada nuevo está muerto en vida: se mata SOLO su comando de más adentro (el python
+sin otro python debajo, con sus hijos), para que el script que lo lanzó siga con lo demás; si sigue quieto, otros 10 min y
+el de más arriba. No cuenta el congelado, el que espera a otro trabajo (abrazo mortal, turno anidado, _espera_ram) ni el
+rato en que la PC estuvo suspendida. Queda «PASMADO» en guardian.log y una línea en pasmados.jsonl; turno.py lo dice al
+terminar y sale con 138. Un trabajo que da vueltas gastando CPU NO se detecta.
+
 Estado en nucleo/datos/maquina/guardian.json (lo que está congelado) y bitácora en guardian.log.
 """
 import json
@@ -43,6 +51,12 @@ PIDF = os.path.join(MAQ, "guardian.pid")
 CADA_S = 8
 QUIETO_S = 300          # 19-dic: el dueño de la GPU que pasa 5 min sin gastar CPU está esperando a otro (abrazo mortal)
 QUIETO_CPU = 3.0        # segundos de CPU de todo su árbol en esa ventana que cuentan como «quieto»
+PASMADO_S = float(os.environ.get("FAB_PASMADO_S", "600"))   # 30-dic: sin CPU, disco, red ni procesos nuevos = pasmado
+PASMADOS = os.path.join(MAQ, "pasmados.jsonl")
+TRAMO_S = min(60.0, PASMADO_S / 2)                     # la actividad se junta por tramos de 1 min
+TRAMO_CPU, TRAMO_IO = 0.6, 256 * 1024                  # menos que esto en un tramo = quieto (medido: 0.00 s y ~2 KB)
+ESPERAS = re.compile(r"_espera_ram|espera_gpu|atlas3d[\\/]guardian_gpu", re.I)   # esperan a propósito
+CASCARAS = re.compile(r"^(cmd|bash|sh|powershell|pwsh|conhost)(\.exe)?$", re.I)
 SONDEOS = re.compile(r"^(powershell|pwsh|conhost)(\.exe)?$", re.I)   # lo que un turno en espera lanza para mirar
 
 
@@ -171,7 +185,7 @@ def foto():
             continue
         e = cola.get(t) or {}
         out[r] = dict(pids=arbol(r) + extra.get(r, []), arranque=ct, inicio_fila=e.get("inicio") or ct,
-                      yo=e.get("yo") or "", desc=(d[r][2] or d[r][1])[:200])
+                      turno=t if e else 0, paso=e.get("actual") or 0, yo=e.get("yo") or "", desc=(d[r][2] or d[r][1])[:200])
     return out
 
 
@@ -198,6 +212,125 @@ def cpu_de(pids):
     return tot
 
 
+def gasto_de(pids):
+    """{pid: (arranque, segundos de CPU, bytes de disco+red)} de los que se dejen leer."""
+    out = {}
+    for p in pids:
+        try:
+            q = psutil.Process(p)
+            if SONDEOS.match(q.name()):
+                continue
+            t, b = q.cpu_times(), q.io_counters()
+            out[p] = (q.create_time(), t.user + t.system, b.read_bytes + b.write_bytes + b.other_bytes)
+        except (psutil.Error, OSError):
+            pass
+    return out
+
+
+def gastado(antes, ahora):
+    """(CPU, bytes, procesos nuevos) entre dos gasto_de(). Un proceso que terminó no resta (antes daba CPU negativa)."""
+    cpu = byt = nuevos = 0
+    for p, (ct, c, b) in ahora.items():
+        v = antes.get(p)
+        if not v or v[0] != ct:
+            nuevos += 1
+            v = (ct, 0, 0)
+        cpu, byt = cpu + max(0, c - v[1]), byt + max(0, b - v[2])
+    return cpu, byt, nuevos
+
+
+def espera_a_proposito(t):
+    """El trabajo tiene dentro algo que espera adrede: un turno.py anidado en «esperando» o un _espera_*.py."""
+    cola = turno._estados_cola()
+    for p in t["pids"]:
+        if (cola.get(p) or {}).get("estado") == "esperando":
+            return True
+        try:
+            if ESPERAS.search(" ".join(psutil.Process(p).cmdline())):
+                return True
+        except (psutil.Error, OSError):
+            pass
+    return False
+
+
+def soltar_pasmado(raiz, t, minutos):
+    """Mata solo el comando de más adentro del trabajo (y sus hijos). Devuelve su línea de comandos."""
+    vivos = {}
+    for p in t["pids"]:
+        try:
+            q = psutil.Process(p)
+            vivos[p] = (q, q.ppid(), q.name(), " ".join(q.cmdline()))
+        except (psutil.Error, OSError):
+            pass
+
+    def baja(p):
+        out, pila = [], [p]
+        while pila:
+            h = pila.pop()
+            if h in out:
+                continue
+            out.append(h)
+            pila += [x for x in vivos if vivos[x][1] == h and vivos[x][0].create_time() + 1 >= vivos[h][0].create_time()]
+        return out
+
+    pys = [p for p in vivos if turno.PYTHON_EXE.match(vivos[p][2])]
+    hoja = next((p for p in reversed(pys) if not any(x in pys for x in baja(p)[1:])), None)
+    if hoja is None:                                       # sin python: el programa que haya, y si solo queda la cáscara, todo
+        hoja = next((p for p in vivos if not CASCARAS.match(vivos[p][2])), raiz)
+    if hoja not in vivos:
+        return ""
+    desc = vivos[hoja][3] or vivos[hoja][2]
+    for p in reversed(baja(hoja)):
+        try:
+            vivos[p][0].kill()
+        except (psutil.Error, OSError):
+            pass
+    log(f"PASMADO {t['yo'] or 'sin turno'}: {minutos:.0f} min sin CPU, disco ni red → SUELTO (pid {hoja}): {desc[:200]}")
+    try:
+        with open(PASMADOS, "a", encoding="utf-8") as f:
+            f.write(json.dumps(dict(t=time.time(), turno=t["turno"], yo=t["yo"], pid=hoja, minutos=round(minutos, 1),
+                                    comando=desc[:400]), ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+    return desc
+
+
+_quietos = {}                                              # raíz:arranque -> dict(t, g, quieto) (solo en memoria)
+
+
+def vigia_pasmados(trab, cong, dueno, seco=False):
+    """30-dic-2026: suelta el trabajo que lleva PASMADO_S sin hacer NADA (ver arriba)."""
+    ahora = time.time()
+    claves = {f"{r}:{trab[r]['arranque']:.0f}": r for r in trab}
+    for k in [k for k in _quietos if k not in claves]:
+        del _quietos[k]
+    for k, r in claves.items():
+        t = trab[r]
+        espera_otro = r == dueno and len(trab) > 1          # congelados o exentos vivos: puede estar esperándolos (abrazo)
+        v = _quietos.get(k)
+        if str(r) in cong or espera_otro or v is None or ahora - v["visto"] > 180:   # >180 s sin mirar = PC suspendida
+            _quietos[k] = dict(t=ahora, visto=ahora, g=gasto_de(t["pids"]), quieto=0.0)
+            continue
+        v["visto"] = ahora
+        if ahora - v["t"] < TRAMO_S:
+            continue
+        g = gasto_de(t["pids"])
+        cpu, byt, nuevos = gastado(v["g"], g)
+        quieto = cpu < TRAMO_CPU and byt < TRAMO_IO and not nuevos
+        v.update(quieto=v["quieto"] + ahora - v["t"] if quieto else 0.0, t=ahora, g=g)
+        if v["quieto"] >= PASMADO_S:
+            if espera_a_proposito(t):
+                v["quieto"] = 0.0
+            elif seco:
+                log(f"[seco] PASMADO {t['yo'] or r}: {t['desc'][:110]}")
+            else:
+                soltar_pasmado(r, t, v["quieto"] / 60)
+                v["quieto"] = 0.0
+
+
+_abrazo = {}                                               # gasto del dueño en la vuelta anterior
+
+
 def vigia_abrazo(st, trab, dueno, seco=False):
     """19-dic-2026 (jch_qc_antojos, 30 min atorado; pedido del usuario: «mete un guardián también para esas cosas»).
     ABRAZO MORTAL: el dueño de la GPU espera a un trabajo que el guardián le congeló (un script de su turno lanzó otro
@@ -208,11 +341,15 @@ def vigia_abrazo(st, trab, dueno, seco=False):
     ex = st.setdefault("exentos", {})
     ahora = time.time()
     clave = f"{dueno}:{trab[dueno]['arranque']:.0f}"
-    cpu = cpu_de(trab[dueno]["pids"])
-    if v.get("dueno") != clave:                            # dueño nuevo: ventana nueva y nadie exento
+    g = gasto_de(trab[dueno]["pids"])
+    cpu = v.get("acum", 0.0) + (gastado(_abrazo[clave], g)[0] if clave in _abrazo else 0.0)
+    _abrazo.clear()
+    _abrazo[clave] = g
+    if v.get("dueno") != clave or "acum" not in v:         # dueño nuevo: ventana nueva y nadie exento
         v.clear()
         v.update(dueno=clave, cpu=cpu, t=ahora)
         ex.clear()
+    v["acum"] = cpu
     for k in [k for k in ex if int(k) not in trab or abs(trab[int(k)]["arranque"] - ex[k]) > 1]:
         del ex[k]                                          # exentos que ya terminaron
     otros = [r for r in trab if r != dueno and str(r) not in ex]
@@ -252,8 +389,10 @@ def vuelta(st, seco=False):
     activos = sorted((r for r in trab if str(r) not in cong), key=lambda r: trab[r]["arranque"])
     acciones = []
     if trab:                                               # la GPU es del que llegó ANTES a la fila; los demás, congelados
-        prio = turno.prioritarios()                        # 10-dic: video con prioridad (prioridad.json) primero
-        dueno = min(trab, key=lambda r: (turno.rango(trab[r]["yo"], prio), trab[r]["inicio_fila"], trab[r]["arranque"]))
+        # 10-dic: video con prioridad (prioridad.json) primero; 28-dic: antes que eso, el orden puesto a mano (orden_fila.py)
+        clave = turno.orden_fila.criterio(prio=turno.prioritarios())
+        dueno = min(trab, key=lambda r: (clave(trab[r]["turno"] or r, trab[r]["inicio_fila"], trab[r]["paso"], trab[r]["yo"]),
+                                         trab[r]["arranque"]))
         exentos = vigia_abrazo(st, trab, dueno, seco)
         acciones = [("congelar", r) for r in activos if r != dueno and str(r) not in exentos]
         for r in [dueno] + [int(k) for k in exentos]:
@@ -275,6 +414,8 @@ def vuelta(st, seco=False):
             espero = (time.time() - cong[str(r)].get("desde", time.time())) / 60
             del cong[str(r)]
             log(f"SUELTO {quien} (pid {r}, {n} procesos, congelado {espero:.0f} min): {t['desc'][:110]}")
+    if trab:
+        vigia_pasmados(trab, cong, dueno, seco)
     if not seco:
         guardar(st)
     return trab, activos
@@ -295,8 +436,15 @@ def vivo():
 def asegurar():
     """Arranca el guardián en segundo plano, suelto de quien lo llama, si no está vivo. Nunca falla hacia fuera."""
     try:
-        if vivo():
-            return
+        pid = vivo()
+        if pid:                                            # 30-dic: vivo pero sin dar vueltas hace 10 min = pasmado él mismo
+            if time.time() - max(os.path.getmtime(ESTADO), creado(pid) or 0) < 600:
+                return
+            time.sleep(45)                                 # recién despierta la PC: dale tiempo de dar una vuelta
+            if vivo() != pid or time.time() - os.path.getmtime(ESTADO) < 600:
+                return
+            psutil.Process(pid).kill()
+            log(f"el guardián {pid} no daba vueltas: se cambia por otro")
         exe = os.path.join(os.path.dirname(sys.executable), "pythonw.exe")
         exe = exe if os.path.exists(exe) else sys.executable
         base = 0x00000008 | 0x00000200                     # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP

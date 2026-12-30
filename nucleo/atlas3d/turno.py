@@ -33,6 +33,12 @@ er_bayle — llegó a 62 GB de memoria virtual en ~2 min; Windows se quedó sin 
 GPU dejaron de arrancar y la PC se reinició sola): el comando corre vigilado. Si un proceso de SU árbol pasa de
 FAB_TOPE_MEM_GB (24 por defecto) de memoria privada, o la memoria comprometida libre del sistema baja de 6 GB y el mayor
 del árbol pasa de 6 GB, se mata ESE árbol (solo lo propio) y el turno sale con código 137 y «MATADO POR MEMORIA».
+30-dic-2026, PASMADOS (el usuario: «asegúrate que no pase eso de nuevo, que se quede atorado algo»): el guardián suelta el
+comando que pasa 10 min sin CPU, disco ni red. Este turno lo dice («SOLTADO POR PASMADO …») y sale con 138 para que quien
+lo lanzó repita ese paso; los turnos en espera revisan cada ~10 min que el guardián siga dando vueltas.
+28-dic-2026, ORDEN A MANO (el usuario: «arrastrar procesos de la fila… ponerlos en la posición que yo quiera»): el orden
+de los que esperan lo da orden_fila.py: primero lo que él acomodó en el panel (datos/maquina/orden_fila.json, paso por
+paso), luego prioridad.json y la hora de llegada. Se relee en cada vuelta. `orden_v` en el archivo del turno = ya lo entiende.
 """
 import collections
 import json
@@ -41,6 +47,9 @@ import re
 import subprocess
 import sys
 import time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import orden_fila  # noqa: E402
 
 # 13-dic-2026 (el usuario): `(?<!revisar)_voz\.py` = los revisar_voz.py NO ocupan la GPU (los de videos/ solo leen JSON;
 # el del curso, D:\CursoFabrica, corre Whisper con device="cpu") y su nombre trababa la fila del Atlas.
@@ -119,24 +128,31 @@ def _correr_vigilado(cmd):
     return subprocess.CompletedProcess(cmd, pr.returncode)
 
 
-def prioritarios():
-    """Videos con prioridad vigente en la fila (prioridad.json; `hasta` vencido = ya no cuenta)."""
-    import datetime as dt
+def pasmados_de(t0):
+    """Comandos de este turno que el guardián soltó por pasmados desde t0 (30-dic-2026)."""
+    out = []
     try:
-        with open(PRIORIDAD, encoding="utf-8") as f:
-            d = json.load(f)
+        with open(os.path.join(os.path.dirname(COLA), "pasmados.jsonl"), encoding="utf-8") as f:
+            for l in f:
+                d = json.loads(l)
+                if d.get("turno") == os.getpid() and d.get("t", 0) >= t0:
+                    out.append(d)
     except (OSError, ValueError):
-        return set()
-    out = set()
-    ahora = time.time()
-    for v, e in (d.items() if isinstance(d, dict) else []):
-        try:
-            hasta = dt.datetime.fromisoformat(str((e or {}).get("hasta", "")).replace("Z", "+00:00")).timestamp()
-        except ValueError:
-            hasta = ahora + 1                               # sin fecha válida: vigente hasta que se borre
-        if hasta > ahora:
-            out.add(v)
+        pass
     return out
+
+
+def _guardian():
+    try:                                                 # 10-dic-2026: el guardián congela al que se cuele (guardian_gpu.py)
+        import guardian_gpu
+        guardian_gpu.asegurar()
+    except Exception:                                    # noqa: BLE001  (sin guardián, la fila sigue igual)
+        pass
+
+
+def prioritarios():
+    """Videos con prioridad vigente en la fila (prioridad.json); la cuenta vive en orden_fila.py (28-dic-2026)."""
+    return orden_fila.prioritarios(PRIORIDAD)
 
 
 def rango(yo, prio=None):
@@ -272,8 +288,8 @@ def gpu_extra(yo, todos, anidado=False):
 def delante(procs):
     """Turnos vivos que llegaron antes que este y siguen esperando (orden de llegada), del más antiguo al más nuevo."""
     vivos = {p for p, _, c in procs if "turno.py" in c}
-    prio = prioritarios()
-    mio = (rango(anotar.d.get("yo"), prio), anotar.d.get("inicio") or 0, os.getpid())
+    clave = orden_fila.criterio(prio=prioritarios())
+    mio = clave(os.getpid(), anotar.d.get("inicio"), anotar.d.get("actual"), anotar.d.get("yo"))
     out = []
     try:
         nombres = os.listdir(COLA)
@@ -290,9 +306,9 @@ def delante(procs):
         except (OSError, ValueError):
             continue
         ini = d.get("inicio")
-        if d.get("estado") == "esperando" and isinstance(ini, (int, float)) and (rango(d.get("yo"), prio), ini, pid) < mio:
+        if d.get("estado") == "esperando" and isinstance(ini, (int, float)) and clave(pid, ini, d.get("actual"), d.get("yo")) < mio:
             out.append(dict(d, pid=pid))
-    return sorted(out, key=lambda d: (rango(d.get("yo"), prio), d["inicio"], d["pid"]))
+    return sorted(out, key=lambda d: clave(d["pid"], d["inicio"], d.get("actual"), d.get("yo")))
 
 
 def heredado():
@@ -315,8 +331,11 @@ def heredado():
 
 
 def esperar(yo, fila=True):
-    libres = 0
+    libres = vueltas = 0
     while libres < 5:
+        vueltas += 1
+        if vueltas % 20 == 0:                            # 30-dic: que el guardián siga vivo mientras se espera
+            _guardian()
         try:                                             # 10-dic-2026: UNA consulta con todos los procesos por vuelta
             todos = procesos("ProcessId > 0", nombre=True)
         except Exception:                                # noqa: BLE001  (sin lista completa: como antes, solo python)
@@ -326,8 +345,9 @@ def esperar(yo, fila=True):
         o = ocupado(yo, procs, todos, anidado=not fila)
         antes = delante(procs) if fila and not o else []
         if o or antes:
-            motivo = o[0] if o else "turno de {} (llegó {}, antes que este)".format(
-                antes[0].get("yo") or "otra sesión", time.strftime("%H:%M", time.localtime(antes[0]["inicio"])))
+            motivo = o[0] if o else "turno de {} (llegó {}, {})".format(
+                antes[0].get("yo") or "otra sesión", time.strftime("%H:%M", time.localtime(antes[0]["inicio"])),
+                "antes que este" if antes[0]["inicio"] <= (anotar.d.get("inicio") or 0) else "va antes en la fila")
             if libres or not esperar.dicho or esperar.ultimo != motivo[:300]:
                 print("  espero GPU:", motivo[:140], flush=True)
                 esperar.dicho = True
@@ -349,15 +369,12 @@ if __name__ == "__main__":
     yo = ""
     if a[:1] == ["--yo"]:
         yo, a = a[1], a[2:]
-    anotar(pid=os.getpid(), yo=yo, comandos=a, inicio=time.time(), hechos=[])
+    anotar(pid=os.getpid(), yo=yo, comandos=a, inicio=time.time(), hechos=[], orden_v=1)
     fila = not heredado()
+    anotar(fila=fila)
     if not fila:
         print("  turno dentro de un trabajo que ya tiene la GPU: no hago cola por orden de llegada", flush=True)
-    try:                                                 # 10-dic-2026: el guardián congela al que se cuele (guardian_gpu.py)
-        import guardian_gpu
-        guardian_gpu.asegurar()
-    except Exception:                                    # noqa: BLE001  (sin guardián, la fila sigue igual)
-        pass
+    _guardian()
     try:
         for i, cmd in enumerate(a):
             anotar(actual=i, estado="esperando", desde_espera=time.time(), espera_a="")
@@ -366,6 +383,9 @@ if __name__ == "__main__":
             anotar(estado="corriendo", desde=t0, espero_s=round(t0 - anotar.d["desde_espera"], 1))
             print(">>", time.strftime("%H:%M:%S"), cmd, flush=True)
             r = _correr_vigilado(cmd)
+            for d in pasmados_de(t0):
+                print(f"SOLTADO POR PASMADO ({d['minutos']:.0f} min sin hacer nada), REPETIR: {d['comando'][:220]}", flush=True)
+                r.returncode = r.returncode or 138
             anotar(hechos=anotar.d["hechos"] + [dict(i=i, ini=t0, fin=time.time(), rc=r.returncode)])
             if r.returncode:
                 print("FALLÓ", r.returncode, cmd, flush=True)

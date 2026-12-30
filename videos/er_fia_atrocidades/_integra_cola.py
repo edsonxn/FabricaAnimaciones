@@ -1,12 +1,31 @@
 # -*- coding: utf-8 -*-
-"""Integra las tomas del kit nuevo en cuanto le toque turno (detras de T8 y T3 repetidas). SIEMPRE dentro de turno.py.
-Candado: la T8 de las 21:27 del 29-dic trae parches blancos (4,8-5,5 s); solo entra si se volvio a escribir despues de las 22:31. Si no, se queda la vieja."""
-import datetime as dt, os, subprocess, sys
-A = os.path.dirname(os.path.abspath(__file__)); T = "T1_recibo T2_pasillo T3_velas T5b_hilo T6_padre T7_daga T8_porton".split()
-cuando = lambda n: dt.datetime.fromtimestamp(os.path.getmtime(os.path.join(A, "atlas", "final_v2", n + ".mp4")))
-nueva = lambda n: cuando(n) > dt.datetime(2026, 12, 29, 22, 31)
-if not nueva("T8_porton"): T.remove("T8_porton"); print("OJO: T8 no se repitio; se queda la toma VIEJA", flush=True)
-print("T3:", "cera nueva" if nueva("T3_velas") else "la de las 21:54 (valida)", "· entran", *T, flush=True)
-for extra in (["--seco"], []):
-    r = subprocess.run([sys.executable, os.path.join(A, "_integra_v2.py"), *T, *extra]).returncode
-    if r: raise SystemExit(f"FALLO _integra_v2 {extra}: {r}")
+"""Integra las tomas del kit nuevo en cuanto le toque turno (detras de T8 y T3 repetidas). SIEMPRE dentro de turno.py.  (--revisa = solo dice que entraria)
+Candados: una toma solo entra si existe y mide lo mismo que la vieja (ancho, alto, fps y cuadros contados); cortada o ausente = se queda la vieja.
+T8: ademas, escrita despues de las 22:31 del 29-dic (la de las 21:27 trae parches blancos). T3: si la repetida falta o esta cortada, vuelve la de final_v2/_anterior/ (valida)."""
+import datetime as dt, os, shutil, subprocess, sys
+A = os.path.dirname(os.path.abspath(__file__)); F = os.path.join(A, "atlas", "final_v2"); T = "T1_recibo T2_pasillo T3_velas T5b_hilo T6_padre T7_daga T8_porton".split()
+def ficha(r):
+    if not os.path.isfile(r): return None
+    s = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=width,height,r_frame_rate,nb_read_packets", "-of", "csv=p=0", r], capture_output=True, text=True)
+    return s.stdout.strip() if s.returncode == 0 and s.stdout.strip() else None
+def vieja(n):
+    v = os.path.join(A, "atlas", "final_v1", n + ".mp4"); return ficha(v if os.path.exists(v) else os.path.join(A, "atlas", "final", n + ".mp4"))
+def sirve(r, n): f = ficha(r); return f is not None and f == vieja(n)
+def nueva(n):
+    r = os.path.join(F, n + ".mp4"); return os.path.isfile(r) and dt.datetime.fromtimestamp(os.path.getmtime(r)) > dt.datetime(2026, 12, 29, 22, 31)
+def main(revisa):
+    entran = []
+    for n in T:
+        r = os.path.join(F, n + ".mp4"); ok = sirve(r, n) and (n != "T8_porton" or nueva(n)); nota = ""
+        ant = os.path.join(F, "_anterior", n + ".mp4")
+        if not ok and n == "T3_velas" and sirve(ant, n):
+            ok, nota = True, " (la anterior, de _anterior/)"
+            if not revisa: shutil.copy2(ant, r)
+        print(n, "ENTRA" + nota if ok else "NO entra: falta, esta cortada o es la mala; se queda la VIEJA", flush=True)
+        if ok: entran.append(n)
+    if not entran: raise SystemExit("ninguna toma sirve")
+    if revisa: return
+    for extra in (["--seco"], []):
+        c = subprocess.run([sys.executable, os.path.join(A, "_integra_v2.py"), *entran, *extra]).returncode
+        if c: raise SystemExit(f"FALLO _integra_v2 {extra}: {c}")
+if __name__ == "__main__": main("--revisa" in sys.argv)

@@ -15,8 +15,8 @@
 | Atlas 20-30 %, al inicio, nada en el último 30 % | ✔ 23 % / 21,2 % a la vista, acaba en 8:48; revisor ✔ las diez (28-dic 20:40); las diez renderizadas y miradas |
 | Letras del mapa nítidas (R82) · escenario por todos lados (R87) | ✔ revisor aparte, diez de diez |
 | Miniatura + idiomas + 2 variantes Atlas | ✔ en `salida/` |
-| MASTER | ✔ 19:13, CER 0,0044, mirado entero cada 3,5 s; un clip corregido (Lionel, 5:51) |
-| Subida, Studio y registros | ✔ IpSzh3UTXOY, jue 31-dic 12:01 CDMX; falta solo el comentario fijado cuando sea público |
+| MASTER | ✔ versión 2 (30-dic 10:18): 19:13, CER 0,0041, `verificar` sin fallas; los 281 s redibujados mirados cada 2 s, el resto idéntico al ya revisado |
+| Subida, Studio y registros | ✔ YRYQbAdgvUU, jue 31-dic 12:01 CDMX; anuncios, mid-roll y pantalla final ✔; 0 reclamaciones · ◐ 5 miniaturas por idioma y A/B (7 permisos de Edson) · ◐ comentario fijado cuando sea público |
 | Edson 29-dic: «dices que escuche y hay silencio» | ✔ frase en su sitio, +1,5 dB contra el narrador, medida en el MASTER (`_nivel_citas.py`) |
-| Edson 29-dic: «guácala» con acento en la primera | ✔ regrabada y empalmada (7:22) |
-| Edson 29-dic: escenarios 3D muy básicos | ◐ tomas nuevas del Ajolote en `atlas/final_v2/`, corte mié 30 17:00 |
+| Edson 29-dic: «guácala» con acento en la primera | ✔ regrabada y empalmada (7:22); Edson la oyó: «suena bien»; igual en el MASTER |
+| Edson 29-dic: escenarios 3D muy básicos | ✔ siete tomas nuevas del Ajolote en el MASTER |

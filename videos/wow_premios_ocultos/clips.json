@@ -1,0 +1,2296 @@
+{
+ "video": "wow_premios_ocultos",
+ "fecha": "2026-12-30",
+ "leyenda": {
+  "cubierta": "se ve el NPC, objeto o lugar exacto de la frase",
+  "fondo de zona": "solo la zona correcta (frase de comentario con tarjeta, o frase que no nombra nada nuevo)",
+  "dudosa": "el clip enseña solo una parte de lo que dice la voz; lo que falta va en la nota",
+  "sin clip propio": "no existe clip utilizable: ver SIN CLIP",
+  "mirado": "tramo bajado a ≤ 360p y revisado en hoja de cuadros (cada 2-6 s, no cuadro por cuadro)",
+  "mirado solo en cuadros sueltos": "visto en las miniaturas reales del video (una cada 1-10 s), sin bajar el tramo: confirmar el corte al montarlo"
+ },
+ "frases": {
+  "gancho_0": {
+   "frase": "En Profundidades de Roca Negra hay un puente que todo el mundo cruza corriendo. Debajo hay una cornisa, y en la cornisa, un hombre que te da algo para dejarles mensajes a otros jugadores.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 1,
+     "fin": 9,
+     "se_ve": "Cruza el puente sobre la lava, visto desde atrás",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 17,
+     "fin": 26,
+     "se_ve": "Se asoma por la izquierda, salta y cae hacia la cornisa",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 68,
+     "fin": 74,
+     "se_ve": "El Viajero de la cornisa, de frente, con su nombre",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 105,
+     "fin": 119,
+     "se_ve": "Elige el mensaje de la lista de los símbolos",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "gancho_1": {
+   "frase": "En las Tierras Altas de Arathi, un ogro quiere ser chef. Si le ayudas con la receta, te paga con una maza de fuego que se llama Shawarmagedón.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 8,
+     "fin": 18,
+     "se_ve": "Skonk junto a su fogata: «Skonk mouth watering already»",
+     "certeza": "mirado"
+    },
+    {
+     "id": "RVakV_CVtGk",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261126",
+     "ini": 19,
+     "fin": 23,
+     "se_ve": "Llega al campamento de Skonk",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 49,
+     "fin": 53,
+     "se_ve": "La maza en el probador",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "La maza ENCENDIDA golpeando no existe en video: ver SIN CLIP."
+  },
+  "gancho_2": {
+   "frase": "Los dos están en World of Warcraft Forever, y casi todo el mundo pasa de largo.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 50,
+     "fin": 57,
+     "se_ve": "Recorrido por Roca Negra sin interfaz hasta cruzar el puente",
+     "certeza": "mirado"
+    },
+    {
+     "id": "RVakV_CVtGk",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261126",
+     "ini": 5,
+     "fin": 16,
+     "se_ve": "Sendero con antorchas hacia Skonk",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "gancho_3": {
+   "frase": "Hoy son diez premios escondidos, desde el nivel cinco hasta el cincuenta y cuatro, y el lugar exacto de cada uno sale en pantalla.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 0,
+     "fin": 6,
+     "se_ve": "Fenwick colgado del tronco en Hyjal",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uWDpryWfG_Y",
+     "canal": "DanPlays",
+     "fecha": "20261118",
+     "ini": 149,
+     "fin": 158,
+     "se_ve": "El barril dentro del barco hundido",
+     "certeza": "mirado"
+    },
+    {
+     "id": "_xKv0JIPoRM",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261123",
+     "ini": 16,
+     "fin": 22,
+     "se_ve": "Calefactus de cerca",
+     "certeza": "mirado",
+     "recorte": "quitar el 14 % de abajo (marca WWW.VANILLA.GAMES)"
+    },
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 42,
+     "fin": 48,
+     "se_ve": "Zancador Madrezarpa y sus crías",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    }
+   ],
+   "nota": "Montaje rápido, 1-1,5 s cada uno, de lugares de la lista."
+  },
+  "gancho_4": {
+   "frase": "El primero lo tiene un lobo.",
+   "estado": "sin clip propio",
+   "tramos": [],
+   "nota": "Aullanieblas: todo lo que hay es de retail o anterior a la beta de Classic."
+  },
+  "p10_0": {
+   "frase": "Número diez, desde el nivel diecinueve y para las dos facciones: el Silbato de lobo. Lo soplas, y aparece un lobo que te protege durante diez minutos. No hace falta ser cazador.",
+   "estado": "sin clip propio",
+   "tramos": [],
+   "nota": "El silbato y el lobo guardián no existen en video."
+  },
+  "p10_1": {
+   "frase": "Lo lleva Aullanieblas, un lobo raro de nivel veintidós que ronda el noroeste de Vallefresno.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "XztAXwcfKME",
+     "canal": "TomlanGaming",
+     "fecha": "20261218",
+     "ini": 377,
+     "fin": 390,
+     "se_ve": "Vallefresno de día, bosque adentro",
+     "certeza": "mirado solo en cuadros sueltos"
+    },
+    {
+     "id": "XztAXwcfKME",
+     "canal": "TomlanGaming",
+     "fecha": "20261218",
+     "ini": 953,
+     "fin": 965,
+     "se_ve": "El camino de Vallefresno",
+     "certeza": "mirado solo en cuadros sueltos"
+    },
+    {
+     "id": "NpA0l-81J_0",
+     "canal": "WoW Forever Quests",
+     "fecha": "s/f (Forever)",
+     "ini": 8,
+     "fin": 20,
+     "se_ve": "Vallefresno, pelea en el bosque",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Es la zona; Aullanieblas no se ve en ningún video válido: 3D o ficha."
+  },
+  "p10_2": {
+   "frase": "El problema es que Aullanieblas es un lobo gris, en un bosque lleno de lobos grises. Y no se queda quieto.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "XztAXwcfKME",
+     "canal": "TomlanGaming",
+     "fecha": "20261218",
+     "ini": 405,
+     "fin": 430,
+     "se_ve": "Recorre el bosque de Vallefresno",
+     "certeza": "mirado solo en cuadros sueltos"
+    },
+    {
+     "id": "xUAg06hcUGU",
+     "canal": "WoW Forever Quests",
+     "fecha": "s/f (Forever)",
+     "ini": 6,
+     "fin": 17,
+     "se_ve": "Vallefresno de noche",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Aullanieblas, sin clip válido: 3D."
+  },
+  "p10_3": {
+   "frase": "Los cazadores lo buscan para domarlo. Tú lo buscas para quitarle el silbato. No preguntes qué hacía un lobo con un silbato para llamar lobos.",
+   "estado": "sin clip propio",
+   "tramos": []
+  },
+  "p10_4": {
+   "frase": "Tiene cinco usos, y hay que esperar media hora entre uno y otro. Guárdalo para cuando una misión te quede grande y no haya nadie cerca.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "XztAXwcfKME",
+     "canal": "TomlanGaming",
+     "fecha": "20261218",
+     "ini": 434,
+     "fin": 450,
+     "se_ve": "Una pelea en Vallefresno",
+     "certeza": "mirado solo en cuadros sueltos"
+    },
+    {
+     "id": "NpA0l-81J_0",
+     "canal": "WoW Forever Quests",
+     "fecha": "s/f (Forever)",
+     "ini": 8,
+     "fin": 20,
+     "se_ve": "Otra pelea en Vallefresno",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "El lobo que protege: 3D."
+  },
+  "p10_5": {
+   "frase": "Si ya eres cazador, esta parada no es para ti. Tú ya tienes perro.",
+   "estado": "sin clip propio",
+   "tramos": []
+  },
+  "p9_0": {
+   "frase": "Número nueve: dos mascotas que casi nadie recoge. Están en tierras de la Alianza, pero esos bichos los puede matar cualquiera.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 238,
+     "fin": 262,
+     "se_ve": "Costa Oscura",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    },
+    {
+     "id": "pRgsxe7eRrg",
+     "canal": "Grouchy Veteran",
+     "fecha": "20261109",
+     "ini": 28,
+     "fin": 40,
+     "se_ve": "Loch Modan",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 4-96 %, y 6-88 % (marco del canal)"
+    }
+   ]
+  },
+  "p9_1": {
+   "frase": "La primera sale de un huevo tembloroso, en Loch Modan. Lo suelta Lord Condar, un buitre raro de nivel dieciséis, más o menos una de cada cinco veces.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "pRgsxe7eRrg",
+     "canal": "Grouchy Veteran",
+     "fecha": "20261109",
+     "ini": 169,
+     "fin": 180,
+     "se_ve": "Lord Condar real (calavera sobre él) en Loch Modan",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 4-96 %, y 6-88 % (marco del canal)"
+    },
+    {
+     "id": "pRgsxe7eRrg",
+     "canal": "Grouchy Veteran",
+     "fecha": "20261109",
+     "ini": 91,
+     "fin": 104,
+     "se_ve": "Loch Modan, zona sureste",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 4-96 %, y 6-88 % (marco del canal)"
+    }
+   ],
+   "nota": "El huevo no sale en ningún video: pegatina."
+  },
+  "p9_2": {
+   "frase": "Puede aparecer en cuatro sitios distintos, al sureste de la zona. Si en uno solo encuentras buitres normales, ve al siguiente.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "pRgsxe7eRrg",
+     "canal": "Grouchy Veteran",
+     "fecha": "20261109",
+     "ini": 40,
+     "fin": 52,
+     "se_ve": "Recorre los cañones del sureste",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 4-96 %, y 6-88 % (marco del canal)"
+    },
+    {
+     "id": "pRgsxe7eRrg",
+     "canal": "Grouchy Veteran",
+     "fecha": "20261109",
+     "ini": 56,
+     "fin": 70,
+     "se_ve": "Encuentra buitres normales y los mata",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 4-96 %, y 6-88 % (marco del canal)"
+    },
+    {
+     "id": "pRgsxe7eRrg",
+     "canal": "Grouchy Veteran",
+     "fecha": "20261109",
+     "ini": 98,
+     "fin": 107,
+     "se_ve": "Otro punto, otro buitre normal",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 4-96 %, y 6-88 % (marco del canal)"
+    }
+   ]
+  },
+  "p9_3": {
+   "frase": "La segunda es una cría de zancaalta, y es nueva de Forever. La suelta Zancador Madrezarpa, en la punta sur de Costa Oscura, más o menos una de cada tres.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 42,
+     "fin": 57,
+     "se_ve": "Zancador Madrezarpa con sus crías, de cerca",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    },
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 68,
+     "fin": 101,
+     "se_ve": "La sigue de frente y de perfil",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    },
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 334,
+     "fin": 362,
+     "se_ve": "Combate con ella",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    },
+    {
+     "id": "i89dErfuPZ0",
+     "canal": "Bue",
+     "fecha": "20190713",
+     "ini": 36,
+     "fin": 46,
+     "se_ve": "La misma en Classic (2019)",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "La cría como mascota no se ve en ningún video; la cría salvaje sí sale al lado de la madre."
+  },
+  "p9_4": {
+   "frase": "En combate, lo único que hacen las dos es mirar. Igual que el último pícaro que invitaste a una mazmorra.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 77,
+     "fin": 101,
+     "se_ve": "Las crías siguen a la madre sin hacer nada",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    }
+   ],
+   "nota": "No son la mascota, son las crías salvajes del mismo modelo."
+  },
+  "p9_5": {
+   "frase": "Y hablando de lugares exactos: bbcbeat preguntó hacia dónde hay que nadar en la misión de la bolsa roja, la de la lista anterior. Tiene razón, no lo dije.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "w0EsmdYuxtc",
+     "canal": "Onsokomaru",
+     "fecha": "20261202",
+     "ini": 19,
+     "fin": 24,
+     "se_ve": "La playa del robot en Tanaris",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 0-76 %, y 0-80 % (cara abajo a la derecha)"
+    },
+    {
+     "id": "w0EsmdYuxtc",
+     "canal": "Onsokomaru",
+     "fecha": "20261202",
+     "ini": 50,
+     "fin": 62,
+     "se_ve": "Nada hacia la isla de la plataforma",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 0-76 %, y 0-80 % (cara abajo a la derecha)"
+    }
+   ]
+  },
+  "p9_6": {
+   "frase": "Desde el robot de la playa de Tanaris, nada hacia el suroeste. La plataforma está en cincuenta y cinco, noventa y cinco. Por esa pregunta, hoy todas las coordenadas salen escritas.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "w0EsmdYuxtc",
+     "canal": "Onsokomaru",
+     "fecha": "20261202",
+     "ini": 49,
+     "fin": 60,
+     "se_ve": "Nada con el faro de la plataforma a la vista",
+     "certeza": "mirado",
+     "recorte": "x 0-76 %, y 22-80 % (hasta 50 s hay rótulo arriba)"
+    },
+    {
+     "id": "w0EsmdYuxtc",
+     "canal": "Onsokomaru",
+     "fecha": "20261202",
+     "ini": 62,
+     "fin": 71,
+     "se_ve": "La isla y la plataforma",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 0-76 %, y 0-80 % (cara abajo a la derecha)"
+    },
+    {
+     "id": "w0EsmdYuxtc",
+     "canal": "Onsokomaru",
+     "fecha": "20261202",
+     "ini": 27,
+     "fin": 31,
+     "se_ve": "El robot medio enterrado",
+     "certeza": "mirado",
+     "recorte": "x 0-76 %, y 12-78 % (rótulo abajo a la izquierda)"
+    }
+   ]
+  },
+  "p8_0": {
+   "frase": "Número ocho. pOLroma escribió, sobre la lista anterior, que es solo para la Horda. De aquellos diez premios, seis eran para las dos facciones, y dos eran solo de la Alianza.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "49uE6wMw8Ac",
+     "canal": "Mynt's Quest Log - Classic WoW",
+     "fecha": "20230419",
+     "ini": 104,
+     "fin": 132,
+     "se_ve": "Praderas de Mulgore y su lago",
+     "certeza": "mirado"
+    },
+    {
+     "id": "1mPG9af5hbM",
+     "canal": "Rin Tezuka",
+     "fecha": "20260408",
+     "ini": 69,
+     "fin": 78,
+     "se_ve": "Mulgore",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p8_1": {
+   "frase": "Pero aquí se escucha al público, pOLroma. Este sí es solo para la Horda. Ya puedes tener razón.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "49uE6wMw8Ac",
+     "canal": "Mynt's Quest Log - Classic WoW",
+     "fecha": "20230419",
+     "ini": 136,
+     "fin": 160,
+     "se_ve": "Sale al camino de Mulgore",
+     "certeza": "mirado"
+    },
+    {
+     "id": "sQDAyCKK66Q",
+     "canal": "Kiarflow WoW",
+     "fecha": "20261211",
+     "ini": 17,
+     "fin": 22,
+     "se_ve": "Grupo de la Horda en Mulgore, de noche",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 25-100 % (tarjeta fija abajo a la izquierda)"
+    }
+   ]
+  },
+  "p8_2": {
+   "frase": "Es la Hoja suelta de Talaclaros, y se consigue en Mulgore desde el nivel cinco. La lanzas una vez por minuto: cuarenta de daño, y setenta y dos más de sangrado.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "49uE6wMw8Ac",
+     "canal": "Mynt's Quest Log - Classic WoW",
+     "fecha": "20230419",
+     "ini": 112,
+     "fin": 136,
+     "se_ve": "Praderas de Mulgore",
+     "certeza": "mirado"
+    },
+    {
+     "id": "sQDAyCKK66Q",
+     "canal": "Kiarflow WoW",
+     "fecha": "20261211",
+     "ini": 45,
+     "fin": 63,
+     "se_ve": "El grupo contra la trituradora de la Venture Co. (la que da la llave)",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 25-100 % (tarjeta fija abajo a la izquierda)"
+    }
+   ],
+   "nota": "La Hoja lanzada no existe en video: icono grande y modelo 3D."
+  },
+  "p8_3": {
+   "frase": "A ese nivel, es tirarle un aserradero a un jabalí.",
+   "estado": "sin clip propio",
+   "tramos": [],
+   "nota": "Chiste de la sierra y el jabalí: animación."
+  },
+  "p8_4": {
+   "frase": "Todo empieza en la mina de la Venture Co., con unos papeles que lleva encima el supervisor Fizsprocket. Juntas las páginas, y se las llevas a Morin Acechanubes.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "1mPG9af5hbM",
+     "canal": "Rin Tezuka",
+     "fecha": "20260408",
+     "ini": 6,
+     "fin": 22,
+     "se_ve": "Entrada y túneles de la mina de la Venture Co.",
+     "certeza": "mirado"
+    },
+    {
+     "id": "1mPG9af5hbM",
+     "canal": "Rin Tezuka",
+     "fecha": "20260408",
+     "ini": 24,
+     "fin": 30,
+     "se_ve": "El supervisor Fizsprocket con sus peones",
+     "certeza": "mirado"
+    },
+    {
+     "id": "1mPG9af5hbM",
+     "canal": "Rin Tezuka",
+     "fecha": "20260408",
+     "ini": 48,
+     "fin": 53,
+     "se_ve": "Recoge los papeles",
+     "certeza": "mirado"
+    },
+    {
+     "id": "49uE6wMw8Ac",
+     "canal": "Mynt's Quest Log - Classic WoW",
+     "fecha": "20230419",
+     "ini": 178,
+     "fin": 204,
+     "se_ve": "Habla con Morin Acechanubes en el camino",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p8_5": {
+   "frase": "Morin te manda de vuelta, a quitarles una llave. Y la propia misión te aconseja que juntes gente, así que en el nivel cinco no vayas solo.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "sQDAyCKK66Q",
+     "canal": "Kiarflow WoW",
+     "fecha": "20261211",
+     "ini": 26,
+     "fin": 41,
+     "se_ve": "El grupo peleando dentro de la mina",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 25-100 % (tarjeta fija abajo a la izquierda)"
+    },
+    {
+     "id": "sQDAyCKK66Q",
+     "canal": "Kiarflow WoW",
+     "fecha": "20261211",
+     "ini": 45,
+     "fin": 63,
+     "se_ve": "Contra la trituradora, élite de nivel 12, en la boca de la mina",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 25-100 % (tarjeta fija abajo a la izquierda)"
+    },
+    {
+     "id": "sQDAyCKK66Q",
+     "canal": "Kiarflow WoW",
+     "fecha": "20261211",
+     "ini": 64,
+     "fin": 67,
+     "se_ve": "La derriban y sale la llave en el botín",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 25-100 % (tarjeta fija abajo a la izquierda)"
+    }
+   ],
+   "nota": "El remate queda probado: es élite de nivel 12. Rótulos en 23-25 y 42-44."
+  },
+  "p8_6": {
+   "frase": "Al final te quedas con la sierra y con la llave. La llave no abre nada: se funde, y salen tres barras de bronce.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "sQDAyCKK66Q",
+     "canal": "Kiarflow WoW",
+     "fecha": "20261211",
+     "ini": 64,
+     "fin": 67,
+     "se_ve": "La llave en la ventana de botín de la trituradora",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 25-100 % (tarjeta fija abajo a la izquierda)"
+    },
+    {
+     "id": "sQDAyCKK66Q",
+     "canal": "Kiarflow WoW",
+     "fecha": "20261211",
+     "ini": 74,
+     "fin": 79,
+     "se_ve": "De vuelta por el camino, hacia Morin",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 25-100 % (tarjeta fija abajo a la izquierda)"
+    }
+   ],
+   "nota": "Sierra y barras: pegatinas."
+  },
+  "p7_0": {
+   "frase": "Número siete, para las dos facciones: dos joyas que te hacen correr más. Pero cada una, solo en su sitio.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 221,
+     "fin": 232,
+     "se_ve": "Cresta del Monte Hyjal",
+     "certeza": "mirado"
+    },
+    {
+     "id": "ozNrzn1DiMo",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 0,
+     "fin": 10,
+     "se_ve": "Marjal Revolcafango",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p7_1": {
+   "frase": "La primera es un anillo, desde el nivel treinta y cuatro. Te da un tres por ciento más de velocidad en el Marjal Revolcafango y en el Pantano de las Penas. Son botas para el lodo, pero en un dedo.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "ozNrzn1DiMo",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 0,
+     "fin": 10,
+     "se_ve": "El Marjal Revolcafango",
+     "certeza": "mirado"
+    },
+    {
+     "id": "h5GkcZ9BrYM",
+     "canal": "Andrew Tsai's Tips",
+     "fecha": "s/f (Forever)",
+     "ini": 24,
+     "fin": 37,
+     "se_ve": "El Pantano de las Penas, a pie",
+     "certeza": "mirado"
+    },
+    {
+     "id": "h5GkcZ9BrYM",
+     "canal": "Andrew Tsai's Tips",
+     "fecha": "s/f (Forever)",
+     "ini": 41,
+     "fin": 49,
+     "se_ve": "Más pantano; sale el rótulo del juego «Swamp of Sorrows»",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "El anillo no se ve en ningún video: pegatina."
+  },
+  "p7_2": {
+   "frase": "Lo suelta Drogoth el Vagabundo, al noroeste del Marjal, más o menos una de cada cinco veces. Y no se liga hasta que te lo pones, así que también lo puedes buscar en la subasta.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "ozNrzn1DiMo",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 19,
+     "fin": 33,
+     "se_ve": "Drogoth: lo ataca y lo mata",
+     "certeza": "mirado"
+    },
+    {
+     "id": "ozNrzn1DiMo",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 34,
+     "fin": 44,
+     "se_ve": "El cuerpo de Drogoth y su botín",
+     "certeza": "mirado"
+    },
+    {
+     "id": "ozNrzn1DiMo",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 0,
+     "fin": 10,
+     "se_ve": "Drogoth en el camino",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Beta de Classic (jul-2019), muy oscuro: subirle el brillo."
+  },
+  "p7_3": {
+   "frase": "La segunda es un collar, desde el cincuenta y dos: un cuatro por ciento más rápido en el Monte Hyjal. Y este está mucho mejor escondido.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 221,
+     "fin": 234,
+     "se_ve": "Monte Hyjal desde la cresta",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "El collar no se ve en ningún video: pegatina."
+  },
+  "p7_4": {
+   "frase": "Lo lleva Oxidaullido anciano, un lobo de élite que vive en una cornisa, al sur del Santuario de Aviana. No hay camino que llegue. Se baja dejándose caer desde la montaña de arriba.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 221,
+     "fin": 234,
+     "se_ve": "Baja dejándose caer por la montaña hasta la cornisa",
+     "certeza": "mirado"
+    },
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 235,
+     "fin": 247,
+     "se_ve": "Encuentra a Oxidaullido y lo congela en la trampa",
+     "certeza": "mirado"
+    },
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 282,
+     "fin": 289,
+     "se_ve": "Primer plano de la cabeza del lobo",
+     "certeza": "mirado"
+    },
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 290,
+     "fin": 311,
+     "se_ve": "La pelea entre los árboles de la cornisa",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "En 214-219 el mapa enseña el sitio al sur del Santuario de Aviana. El primer plano es el lobo ya domado, en su mismo sitio; el botín de 277 es de otro objeto."
+  },
+  "p7_5": {
+   "frase": "Conviene ir acompañado. Aunque Boxeur nos escribió, en ruso, que hizo él solo el número cinco de la lista anterior, el de los dos gigantes de élite. Es un druida feral, e iba en el nivel cuarenta y ocho.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 290,
+     "fin": 302,
+     "se_ve": "La cornisa del lobo",
+     "certeza": "mirado"
+    },
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 254,
+     "fin": 272,
+     "se_ve": "Pelea en la cornisa",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p7_6": {
+   "frase": "Gracias por contarlo, Boxeur. Al lobo de la cornisa ya le avisé que no se confíe.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 282,
+     "fin": 289,
+     "se_ve": "La cara del lobo de la cornisa",
+     "certeza": "mirado"
+    },
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 303,
+     "fin": 311,
+     "se_ve": "El lobo en combate",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p6_0": {
+   "frase": "Número seis, desde el veintidós: el Pichel de Bael'dun. Una jarra que nunca se acaba. Te sientas, bebes, y recuperas mil seiscientos setenta y nueve de maná. Cada diez minutos, y gratis.",
+   "estado": "sin clip propio",
+   "tramos": [],
+   "nota": "El Pichel en uso no existe en video."
+  },
+  "p6_1": {
+   "frase": "La lleva Malgin Cebadiz, un enano que trabaja en la excavación de Bael Modan, al sur de Los Baldíos. Está arriba, en una plataforma sobre la obra. Su puesto es oficial de moral.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "cw3ULEHdSbA",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 11,
+     "fin": 26,
+     "se_ve": "Entra a la fortaleza y recorre el pasillo",
+     "certeza": "mirado"
+    },
+    {
+     "id": "cw3ULEHdSbA",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 27,
+     "fin": 40,
+     "se_ve": "Malgin Cebadiz detrás de la mesa, con su letrero «Bael'dun Morale Officer»; pelea con él",
+     "certeza": "mirado"
+    },
+    {
+     "id": "zlaRtezUpYY",
+     "canal": "PazarGamingGuides",
+     "fecha": "s/f (Forever)",
+     "ini": 15,
+     "fin": 24,
+     "se_ve": "Bael Modan por fuera: la excavación",
+     "certeza": "mirado"
+    },
+    {
+     "id": "dMVD0R_NFvU",
+     "canal": "WoW Quests",
+     "fecha": "20261104",
+     "ini": 6,
+     "fin": 17,
+     "se_ve": "La misma excavación",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "OJO: Malgin está DENTRO, en la cantina, no en una plataforma. Corregir la frase o no casa con el clip."
+  },
+  "p6_2": {
+   "frase": "Y aquí viene lo bueno. Para la Horda, Malgin es un enemigo raro. Para la Alianza, es el señor que vende el alcohol.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "cw3ULEHdSbA",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 27,
+     "fin": 34,
+     "se_ve": "Malgin en su cantina, con barriles y jarras en la barra",
+     "certeza": "mirado"
+    },
+    {
+     "id": "cw3ULEHdSbA",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 34,
+     "fin": 41,
+     "se_ve": "El raro en combate con un jugador de la Horda",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Malgin como vendedor de la Alianza no se ve: captura o 3D."
+  },
+  "p6_3": {
+   "frase": "Así que matarlo es cosa de la Horda, y suelta la jarra más o menos una de cada cinco veces. Si eres de la Alianza, búscala en la subasta. Se ha visto por menos de un oro.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "cw3ULEHdSbA",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 34,
+     "fin": 42,
+     "se_ve": "Lo mata",
+     "certeza": "mirado"
+    },
+    {
+     "id": "cw3ULEHdSbA",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 42,
+     "fin": 50,
+     "se_ve": "Revisa el botín (ahí NO sale la jarra)",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p6_4": {
+   "frase": "Si tu clase no usa maná, cómprala igual y regálasela a tu sanador. Es la única persona del grupo a la que te conviene ver bebiendo.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "cw3ULEHdSbA",
+     "canal": "Bue",
+     "fecha": "20190723",
+     "ini": 46,
+     "fin": 51,
+     "se_ve": "La cantina de Bael Modan",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "El sanador bebiendo: animación."
+  },
+  "p5_0": {
+   "frase": "Número cinco, solo para la Alianza y desde el cincuenta y cuatro: la Hoja propulsora oxidada. Es una espada de dos manos. Y también es una hélice.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 84,
+     "fin": 92,
+     "se_ve": "Ventana de la mochila con las tres recompensas (espada incluida)",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "La espada solo se ve como icono: hace falta el modelo 3D."
+  },
+  "p5_1": {
+   "frase": "La activas, saltas desde donde quieras, y durante quince segundos caes despacio. Al aterrizar, golpeas a todos los enemigos que tengas alrededor.",
+   "estado": "sin clip propio",
+   "tramos": [],
+   "nota": "La hélice en uso no existe en video."
+  },
+  "p5_2": {
+   "frase": "Es decir: por fin, tirarse por un barranco es una estrategia.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "7vSF-C_Ti4k",
+     "canal": "Bue",
+     "fecha": "20261128",
+     "ini": 30,
+     "fin": 43,
+     "se_ve": "Cae por el barranco de Hyjal, de noche, sin la hélice",
+     "certeza": "mirado"
+    },
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 30,
+     "fin": 40,
+     "se_ve": "El borde del barranco junto al tronco, de día",
+     "certeza": "mirado"
+    },
+    {
+     "id": "W2T58nXPp4M",
+     "canal": "Bue",
+     "fecha": "20261128",
+     "ini": 21,
+     "fin": 29,
+     "se_ve": "El tronco volcado sobre el vacío",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Es la caída real de esa zona, pero no con la espada."
+  },
+  "p5_3": {
+   "frase": "Se consigue al oeste del Monte Hyjal. Ahí está Fenwick Togglespring, un piloto que te pide ayuda con un cargamento.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 0,
+     "fin": 6,
+     "se_ve": "El tronco con Fenwick colgado, de día",
+     "certeza": "mirado"
+    },
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 15,
+     "fin": 24,
+     "se_ve": "Habla con Fenwick y acepta",
+     "certeza": "mirado"
+    },
+    {
+     "id": "7vSF-C_Ti4k",
+     "canal": "Bue",
+     "fecha": "20261128",
+     "ini": 10,
+     "fin": 19,
+     "se_ve": "Fenwick en primer término, de noche",
+     "certeza": "mirado"
+    },
+    {
+     "id": "W2T58nXPp4M",
+     "canal": "Bue",
+     "fecha": "20261128",
+     "ini": 38,
+     "fin": 47,
+     "se_ve": "Primer plano de Fenwick colgado de la rama; primera misión",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p5_4": {
+   "frase": "Pero el premio no lo tiene él. Está muy cerca, en una mochila tirada entre los arbustos. La abres, esperas a que termine una cuenta atrás de seguridad, y ahí mismo te deja elegir: la espada, unos guantes o unos pantalones.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 51,
+     "fin": 56,
+     "se_ve": "Llega a la mochila entre los arbustos",
+     "certeza": "mirado"
+    },
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 68,
+     "fin": 80,
+     "se_ve": "La cuenta atrás en pantalla: «Ten seconds until discharge depressurization»",
+     "certeza": "mirado"
+    },
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 83,
+     "fin": 92,
+     "se_ve": "Elige recompensa: guantes, pantalones o espada",
+     "certeza": "mirado"
+    },
+    {
+     "id": "7vSF-C_Ti4k",
+     "canal": "Bue",
+     "fecha": "20261128",
+     "ini": 44,
+     "fin": 54,
+     "se_ve": "La mochila junto al árbol, de noche",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p5_5": {
+   "frase": "Un aviso importante: la hélice funciona una vez cada quince minutos. Míralo antes de saltar. Sin hélice, el barranco vuelve a ser un barranco.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 30,
+     "fin": 40,
+     "se_ve": "El borde junto al tronco",
+     "certeza": "mirado"
+    },
+    {
+     "id": "7vSF-C_Ti4k",
+     "canal": "Bue",
+     "fecha": "20261128",
+     "ini": 22,
+     "fin": 36,
+     "se_ve": "Mira abajo desde el tronco y se deja caer",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Sin hélice, como dice el remate; la espada va en 3D."
+  },
+  "p4_0": {
+   "frase": "Número cuatro: el Lazo infernal. Un abalorio que quema a tu enemigo con quinientos cuatro de Fuego. Y si es un demonio o una bestia, además lo deja clavado en el suelo seis segundos.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 26,
+     "fin": 31.5,
+     "se_ve": "La ficha real del Lazo infernal, puesto en el jugador (segunda ficha, «Equipped»)",
+     "certeza": "mirado",
+     "recorte": "ampliar la segunda ficha, sin zoom exagerado: pedir el clip a 1080p"
+    }
+   ],
+   "nota": "El Lazo en uso no existe en video: 3D."
+  },
+  "p4_1": {
+   "frase": "La cadena se abre en el nivel cuarenta y cinco, aunque el lazo no te lo puedes poner hasta el cincuenta. Y no te la da ningún personaje.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "JRvlAgHzHIc",
+     "canal": "Kirimdor",
+     "fecha": "20261230",
+     "ini": 516,
+     "fin": 530,
+     "se_ve": "Camina por La Garganta de Fuego, cielo rojo",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 23-100 %, y 0-80 % (cara abajo a la izquierda)"
+    },
+    {
+     "id": "_xKv0JIPoRM",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261123",
+     "ini": 22,
+     "fin": 26,
+     "se_ve": "Tierras Devastadas, a caballo",
+     "certeza": "mirado",
+     "recorte": "quitar el 14 % de abajo (marca WWW.VANILLA.GAMES)"
+    }
+   ]
+  },
+  "p4_2": {
+   "frase": "En La Garganta de Fuego hay un grabado en la piedra, medio borrado por el tiempo. Si te paras a leerlo, te manda a las Tierras Devastadas, con la maga sangrienta Lynnore.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "JRvlAgHzHIc",
+     "canal": "Kirimdor",
+     "fecha": "20261230",
+     "ini": 1666,
+     "fin": 1697,
+     "se_ve": "Sobrevuela La Garganta de Fuego: ruedas, lava y El Caldero",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 23-100 %, y 0-80 % (cara abajo a la izquierda)"
+    },
+    {
+     "id": "JRvlAgHzHIc",
+     "canal": "Kirimdor",
+     "fecha": "20261230",
+     "ini": 516,
+     "fin": 530,
+     "se_ve": "Camina por La Garganta de Fuego, cielo rojo",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 23-100 %, y 0-80 % (cara abajo a la izquierda)"
+    },
+    {
+     "id": "DOnqzdPPmjc",
+     "canal": "Praeturian",
+     "fecha": "20261213",
+     "ini": 154,
+     "fin": 158,
+     "se_ve": "Los magos sangrientos de las Tierras Devastadas, Lynnore entre ellos",
+     "certeza": "mirado solo en cuadros sueltos",
+     "recorte": "solo esos segundos: alrededor hay rótulos"
+    }
+   ],
+   "nota": "El grabado no se ve en ningún video: captura del juego o recreación."
+  },
+  "p4_3": {
+   "frase": "Ella quiere cinco eslabones infernales. Y después quiere a Calefactus, una bestia de élite de nivel cincuenta que se pasa el día caminando. Lleva a alguien, y prepárate para perseguirla.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "_xKv0JIPoRM",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261123",
+     "ini": 0,
+     "fin": 14,
+     "se_ve": "Persigue a caballo a Calefactus",
+     "certeza": "mirado",
+     "recorte": "quitar el 14 % de abajo (marca WWW.VANILLA.GAMES)"
+    },
+    {
+     "id": "_xKv0JIPoRM",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261123",
+     "ini": 15,
+     "fin": 22,
+     "se_ve": "Calefactus llena la pantalla, de perfil y de frente",
+     "certeza": "mirado",
+     "recorte": "quitar el 14 % de abajo (marca WWW.VANILLA.GAMES)"
+    },
+    {
+     "id": "_xKv0JIPoRM",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261123",
+     "ini": 26,
+     "fin": 28,
+     "se_ve": "Sigue caminando, con otra bestia detrás",
+     "certeza": "mirado",
+     "recorte": "quitar el 14 % de abajo (marca WWW.VANILLA.GAMES)"
+    },
+    {
+     "id": "DOnqzdPPmjc",
+     "canal": "Praeturian",
+     "fecha": "20261213",
+     "ini": 154,
+     "fin": 158,
+     "se_ve": "Lynnore con los magos sangrientos",
+     "certeza": "mirado solo en cuadros sueltos",
+     "recorte": "solo esos segundos: alrededor hay rótulos"
+    }
+   ],
+   "nota": "Los eslabones no se ven: pegatina del icono."
+  },
+  "p4_4": {
+   "frase": "Son tres misiones en total. La más difícil es la primera, porque hay que fijarse en una piedra.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "JRvlAgHzHIc",
+     "canal": "Kirimdor",
+     "fecha": "20261230",
+     "ini": 516,
+     "fin": 530,
+     "se_ve": "Camina por La Garganta de Fuego, cielo rojo",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 23-100 %, y 0-80 % (cara abajo a la izquierda)"
+    }
+   ],
+   "nota": "La piedra: captura o recreación."
+  },
+  "p4_5": {
+   "frase": "crovax escribió que va en el nivel cuarenta y que piensa hacer las misiones de la lista anterior. Gracias, crovax. Apunta también esta, para dentro de cinco niveles. La piedra no se va a ir.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "JRvlAgHzHIc",
+     "canal": "Kirimdor",
+     "fecha": "20261230",
+     "ini": 1666,
+     "fin": 1697,
+     "se_ve": "Sobrevuela La Garganta de Fuego: ruedas, lava y El Caldero",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 23-100 %, y 0-80 % (cara abajo a la izquierda)"
+    },
+    {
+     "id": "_xKv0JIPoRM",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261123",
+     "ini": 22,
+     "fin": 26,
+     "se_ve": "Tierras Devastadas, a caballo",
+     "certeza": "mirado",
+     "recorte": "quitar el 14 % de abajo (marca WWW.VANILLA.GAMES)"
+    }
+   ]
+  },
+  "p3_0": {
+   "frase": "Número tres, desde el treinta y dos: la maza Shawarmagedón. Sí, ese es su nombre oficial en español.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 42,
+     "fin": 52,
+     "se_ve": "Recompensa con el tooltip, la maza en la bolsa y en el probador",
+     "certeza": "mirado"
+    },
+    {
+     "id": "xj9akX54Jbg",
+     "canal": "Bue",
+     "fecha": "20261111",
+     "ini": 9,
+     "fin": 20,
+     "se_ve": "Tooltip y probador (más oscuro)",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p3_1": {
+   "frase": "La enciendes, y durante medio minuto cada golpe quema siete puntos más. No es el arma más fuerte del juego. Pero es la única que huele a cena.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "xj9akX54Jbg",
+     "canal": "Bue",
+     "fecha": "20261111",
+     "ini": 9,
+     "fin": 20,
+     "se_ve": "Tooltip de la maza (los siete de Fuego) y probador",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 46,
+     "fin": 53,
+     "se_ve": "La maza en el probador",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "El golpe de fuego no existe en video: tarjeta del tooltip o modelo 3D."
+  },
+  "p3_2": {
+   "frase": "Los ogros Puño de Roca, en Arathi, sueltan una receta ilegible. Mucha gente la recoge, y no sabe a quién enseñársela.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "IhmdLu82Yx8",
+     "canal": "Andrew Tsai's Tips",
+     "fecha": "s/f (Forever)",
+     "ini": 24,
+     "fin": 48,
+     "se_ve": "Mata ogros Puño de Roca en su patio (Stromgarde, Arathi)",
+     "certeza": "mirado"
+    },
+    {
+     "id": "IhmdLu82Yx8",
+     "canal": "Andrew Tsai's Tips",
+     "fecha": "s/f (Forever)",
+     "ini": 98,
+     "fin": 126,
+     "se_ve": "Más ogros Puño de Roca entre las ruinas",
+     "certeza": "mirado"
+    },
+    {
+     "id": "RVakV_CVtGk",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261126",
+     "ini": 16,
+     "fin": 20,
+     "se_ve": "Sendero, con el rótulo del juego «Boulderfist Hall»",
+     "certeza": "mirado"
+    },
+    {
+     "id": "hyM768Qlopc",
+     "canal": "Kirimdor",
+     "fecha": "20261215",
+     "ini": 701,
+     "fin": 713,
+     "se_ve": "Pelea con un ogro dentro de su cueva (oscuro)",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 23-100 %, y 0-80 % (cara del jugador abajo a la izquierda)"
+    }
+   ],
+   "nota": "La receta en la bolsa no se ve: pegatina del icono. En 2-9 hay rótulo."
+  },
+  "p3_3": {
+   "frase": "Enséñasela a Skonk. Es un ogro que vive solo, al final de un sendero con antorchas, junto a la fortaleza. Su oficio es chef principiante.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "RVakV_CVtGk",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261126",
+     "ini": 4,
+     "fin": 19,
+     "se_ve": "Todo el sendero con antorchas hasta el campamento (sale «Boulderfist Hall»)",
+     "certeza": "mirado"
+    },
+    {
+     "id": "RVakV_CVtGk",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261126",
+     "ini": 21,
+     "fin": 29,
+     "se_ve": "Skonk y su ventana «Anyone Can Cook»",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 5,
+     "fin": 16,
+     "se_ve": "Skonk de cerca, de día",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p3_4": {
+   "frase": "Skonk te manda de compras: un anca de grifo salvaje, en las Laderas de Trabalomas, y una mezcla de especias que está en un barril, dentro de un barco hundido.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "uWDpryWfG_Y",
+     "canal": "DanPlays",
+     "fecha": "20261118",
+     "ini": 216,
+     "fin": 231,
+     "se_ve": "Laderas de Trabalomas: localiza el grifo salvaje",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uWDpryWfG_Y",
+     "canal": "DanPlays",
+     "fecha": "20261118",
+     "ini": 231,
+     "fin": 257,
+     "se_ve": "Lo mata y recoge el anca",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uWDpryWfG_Y",
+     "canal": "DanPlays",
+     "fecha": "20261118",
+     "ini": 119,
+     "fin": 137,
+     "se_ve": "Se tira al agua y bucea entre los barcos hundidos",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uWDpryWfG_Y",
+     "canal": "DanPlays",
+     "fecha": "20261118",
+     "ini": 149,
+     "fin": 158,
+     "se_ve": "Dentro del barco: abre el barril y salen las especias",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p3_5": {
+   "frase": "Y la última misión consiste en probar el plato con él. Cruzas media Azeroth, y el jefe final es un almuerzo.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 12,
+     "fin": 27,
+     "se_ve": "Skonk come: «Ok! Chow time!», «Skonk feel funny…»",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 27,
+     "fin": 41,
+     "se_ve": "Skonk se descontrola, hay que pelear con él, y se calma: «Phew! Skonk tired»",
+     "certeza": "mirado"
+    },
+    {
+     "id": "xj9akX54Jbg",
+     "canal": "Bue",
+     "fecha": "20261111",
+     "ini": 44,
+     "fin": 61,
+     "se_ve": "La misma pelea a distancia",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "OJO: el guion no dice que Skonk te ataca. Ver contradicciones."
+  },
+  "p3_6": {
+   "frase": "Hablando de gustos: camilichos noventa y tres dejó su crítica del canal en dos palabras. La primera es: videos. La segunda no la puedo leer en voz alta.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 18,
+     "fin": 26,
+     "se_ve": "Skonk en su fogata",
+     "certeza": "mirado"
+    },
+    {
+     "id": "uWDpryWfG_Y",
+     "canal": "DanPlays",
+     "fecha": "20261118",
+     "ini": 206,
+     "fin": 214,
+     "se_ve": "Campos de Arathi",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p3_7": {
+   "frase": "Un ogro te da la lista de ingredientes, el lugar y el orden. camilichos tenía el teclado entero, y se quedó en dos palabras. Skonk es principiante, pero al menos termina las recetas.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 5,
+     "fin": 12,
+     "se_ve": "Skonk en su cocina",
+     "certeza": "mirado"
+    },
+    {
+     "id": "RVakV_CVtGk",
+     "canal": "Vanilla Classic WoW",
+     "fecha": "20261126",
+     "ini": 22,
+     "fin": 29,
+     "se_ve": "La lista de ingredientes en la ventana de Skonk",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p2_0": {
+   "frase": "Número dos, desde el cincuenta y para las dos facciones: el Localizador de sacerdote con paracaídas. Lo usas, y del cielo baja un sacerdote que ayuda a curar a tus aliados durante quince segundos.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 29.5,
+     "fin": 31.5,
+     "se_ve": "La ficha real del Localizador en la tienda de Zippie",
+     "certeza": "mirado"
+    },
+    {
+     "id": "HvyV0zlYPf4",
+     "canal": "FocustaGuides",
+     "fecha": "s/f (Forever)",
+     "ini": 14,
+     "fin": 22,
+     "se_ve": "Cuna del Invierno a caballo, con ventisca",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "El sacerdote bajando no existe en video: 3D."
+  },
+  "p2_1": {
+   "frase": "Viene cada cinco minutos. No tira dados por el botín, no le echa la culpa al tanque, y se va sin despedirse. Es el mejor sanador que vas a conocer.",
+   "estado": "sin clip propio",
+   "tramos": [],
+   "nota": "Igual que p2_0."
+  },
+  "p2_2": {
+   "frase": "Lo vende Zippie Pernochispa en Vista Eterna, la ciudad goblin de Cuna del Invierno, por unos siete oros y medio.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 12,
+     "fin": 20,
+     "se_ve": "Entra a Vista Eterna y llega al puesto",
+     "certeza": "mirado"
+    },
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 20,
+     "fin": 23,
+     "se_ve": "Zippie Pernochispa en su puesto, con su nombre",
+     "certeza": "mirado"
+    },
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 29.5,
+     "fin": 31.5,
+     "se_ve": "La ficha del Localizador; el precio se ve en la lista (7 oros 59)",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p2_3": {
+   "frase": "Pero si vas ahora, puede que ni lo veas en la tienda. Te pide reputación Honorable con Vista Eterna, y ningún enemigo te la da directamente.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 23,
+     "fin": 26,
+     "se_ve": "La tienda: los abalorios salen en rojo, sin reputación",
+     "certeza": "mirado"
+    },
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 29.5,
+     "fin": 31.5,
+     "se_ve": "La ficha con «Requires Everlook - Honored» en rojo",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p2_4": {
+   "frase": "El truco es este: de toda la reputación que ganes con Bahía del Botín, con Gadgetzan o con Trinquete, Vista Eterna te suma la mitad.",
+   "estado": "dudosa",
+   "tramos": [
+    {
+     "id": "FEYL_xaVvNY",
+     "canal": "FocustaGuides",
+     "fecha": "20261128",
+     "ini": 12,
+     "fin": 20,
+     "se_ve": "Bahía del Botín al atardecer, por el muelle",
+     "certeza": "mirado"
+    },
+    {
+     "id": "A_CVKwGrCCY",
+     "canal": "FocustaGuides",
+     "fecha": "s/f (Forever)",
+     "ini": 7,
+     "fin": 13,
+     "se_ve": "Gadgetzan al atardecer, hasta salir por la puerta",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Trinquete: sin clip; mapa."
+  },
+  "p2_5": {
+   "frase": "Solo matando, la cuenta sale en unas siete mil muertes. Por eso conviene hacer antes todas las misiones goblin que tengas pendientes. O querer muchísimo a ese sacerdote.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "HvyV0zlYPf4",
+     "canal": "FocustaGuides",
+     "fecha": "s/f (Forever)",
+     "ini": 14,
+     "fin": 22,
+     "se_ve": "Cuna del Invierno a caballo, con ventisca",
+     "certeza": "mirado"
+    },
+    {
+     "id": "HvyV0zlYPf4",
+     "canal": "FocustaGuides",
+     "fecha": "s/f (Forever)",
+     "ini": 29,
+     "fin": 36,
+     "se_ve": "La nieve de Cuna del Invierno",
+     "certeza": "mirado"
+    },
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 38,
+     "fin": 41,
+     "se_ve": "Vista Eterna",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p2_6": {
+   "frase": "En la misma tienda está el Robot de entregas: marcas a un enemigo, le das entre seis y ocho golpes, y le llegan cuatrocientos sesenta y siete de Fuego. En la nieve, con la mitad de golpes.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 27.5,
+     "fin": 29.4,
+     "se_ve": "La ficha real del Robot de entregas en la tienda",
+     "certeza": "mirado"
+    },
+    {
+     "id": "HvyV0zlYPf4",
+     "canal": "FocustaGuides",
+     "fecha": "s/f (Forever)",
+     "ini": 29,
+     "fin": 36,
+     "se_ve": "La nieve, para «en la nieve, con la mitad»",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "El robot en uso no se ve: 3D o pegatina."
+  },
+  "p2_7": {
+   "frase": "Solo puedes llevar puesto uno de los dos. O te curan, o te hacen el envío.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "L2khCHrHFX0",
+     "canal": "FocustaGuides",
+     "fecha": "20261215",
+     "ini": 27.5,
+     "fin": 31.5,
+     "se_ve": "Pasa del Robot de entregas al Localizador: las dos fichas seguidas, ambas «Unique-Equipped»",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p1_0": {
+   "frase": "Y número uno, desde el cuarenta y ocho: los Símbolos de viajante. Pones una nota en el suelo, eliges un mensaje, y durante una hora la pueden leer los demás jugadores.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 94,
+     "fin": 101,
+     "se_ve": "Caja de juguetes: usa los Símbolos de viajante (tooltip)",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 105,
+     "fin": 119,
+     "se_ve": "Lista de mensajes y elección",
+     "certeza": "mirado"
+    },
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 11,
+     "fin": 18,
+     "se_ve": "El símbolo ya puesto en el suelo, con su nombre, y la lista",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p1_1": {
+   "frase": "Puedes avisar de una trampa mortal. Puedes decir que hay un secreto cerca, o que ese es un buen sitio para acampar. Y también puedes mentir. El juego no lo comprueba.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "HVGxm1oAwJw",
+     "canal": "BlizzardPapi",
+     "fecha": "20261129",
+     "ini": 270,
+     "fin": 279,
+     "se_ve": "Lista en primer plano: Good camping, Secret nearby, Death trap",
+     "certeza": "mirado",
+     "recorte": "quedarse con x 0-31 %, y 5-88 % (tapa rótulo y subtítulo)"
+    },
+    {
+     "id": "HVGxm1oAwJw",
+     "canal": "BlizzardPapi",
+     "fecha": "20261129",
+     "ini": 288,
+     "fin": 294,
+     "se_ve": "El letrero puesto dice «Death Trap» al pasar el cursor",
+     "certeza": "mirado",
+     "recorte": "quitar el 13 % de abajo (subtítulo)"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 105,
+     "fin": 119,
+     "se_ve": "Pasa el cursor por los mensajes",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Los cuadros de HVGxm1oAwJw son de las Ruinas de Lordaeron: vale porque la frase habla de cualquier sitio."
+  },
+  "p1_2": {
+   "frase": "Volvamos al puente del principio. Está en Profundidades de Roca Negra, sobre la lava, cerca del Anillo de la Ley.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "5m00ghyZkN0",
+     "canal": "AzerothTV",
+     "fecha": "20261120",
+     "ini": 58,
+     "fin": 68,
+     "se_ve": "Rodea la arena del Anillo de la Ley",
+     "certeza": "mirado"
+    },
+    {
+     "id": "5m00ghyZkN0",
+     "canal": "AzerothTV",
+     "fecha": "20261120",
+     "ini": 78,
+     "fin": 87,
+     "se_ve": "De la sala al puente sobre la lava",
+     "certeza": "mirado"
+    },
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 50,
+     "fin": 57,
+     "se_ve": "El mismo camino sin interfaz",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "La interfaz de 5m00ghyZkN0 está muy cargada: mejor FqX4iqC5o4U a pantalla completa."
+  },
+  "p1_3": {
+   "frase": "Asómate por el lado izquierdo. Abajo hay una cornisa, y hay que tirarse. Ve con la vida llena, porque la caída es larga.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 10,
+     "fin": 20,
+     "se_ve": "Lado izquierdo del puente, brasero y borde",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 20,
+     "fin": 27,
+     "se_ve": "La caída larga hasta la cornisa",
+     "certeza": "mirado"
+    },
+    {
+     "id": "5m00ghyZkN0",
+     "canal": "AzerothTV",
+     "fecha": "20261120",
+     "ini": 91,
+     "fin": 111,
+     "se_ve": "Se coloca en el borde y se deja caer pegado a la pared",
+     "certeza": "mirado"
+    },
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 58,
+     "fin": 70,
+     "se_ve": "Se tira en grupo y MUERE de la caída (ventana de liberar espíritu)",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p1_4": {
+   "frase": "Ahí te espera un viajero. Aceptas su misión y la entregas en el mismo sitio, sin moverte. Lleva tres huecos libres en la bolsa, porque te da tres cosas.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 27,
+     "fin": 36,
+     "se_ve": "Llega a la cornisa y el Viajero le habla",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 68,
+     "fin": 82,
+     "se_ve": "Acepta y entrega ahí mismo; se ven las recompensas y sube de nivel",
+     "certeza": "mirado"
+    },
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 72,
+     "fin": 88,
+     "se_ve": "Otro grupo hablando con el Viajero",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p1_5": {
+   "frase": "Los símbolos, algo de comida, y una camisa que, al usarla, te gira hacia tu objetivo. Para quien pelea mirando a la pared.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 74,
+     "fin": 80,
+     "se_ve": "Ventana de recompensas con los tooltips",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 131,
+     "fin": 140,
+     "se_ve": "La camisa puesta en el probador",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "No hay video de la camisa girándote hacia el objetivo."
+  },
+  "p1_6": {
+   "frase": "Y avisa a tu grupo antes de saltar. Porque lo que van a ver ellos es a un compañero que se tira de un puente sin decir nada.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 58,
+     "fin": 68,
+     "se_ve": "Grupo de cinco: uno se tira por el borde",
+     "certeza": "mirado"
+    },
+    {
+     "id": "5m00ghyZkN0",
+     "canal": "AzerothTV",
+     "fecha": "20261120",
+     "ini": 96,
+     "fin": 111,
+     "se_ve": "El salto visto desde arriba",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p1_7": {
+   "frase": "Miguel Tomey nos escribió. Tiene sesenta y cuatro años, jugó a World of Warcraft hace más de veinte, y ha vuelto con Forever por su nieto, que tiene catorce.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 40,
+     "fin": 50,
+     "se_ve": "Pasillos de Roca Negra sin interfaz",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 1,
+     "fin": 9,
+     "se_ve": "El puente",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p1_8": {
+   "frase": "Intentó seguirle el ritmo, y no hubo manera. Así que decidió jugar a su paso, sin prisas, y cuenta que está disfrutando otra vez.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 50,
+     "fin": 57,
+     "se_ve": "Camino al puente sin interfaz",
+     "certeza": "mirado"
+    },
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 92,
+     "fin": 103,
+     "se_ve": "Salida por la lava",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "p1_9": {
+   "frase": "Gracias, Miguel. El número uno es para ti. Consigue los símbolos, y deja una nota en un sitio por donde tu nieto siempre pase corriendo. Que esta vez sea él quien tenga que pararse.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 119,
+     "fin": 130,
+     "se_ve": "El símbolo ya puesto en el suelo",
+     "certeza": "mirado"
+    },
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 11,
+     "fin": 18,
+     "se_ve": "El símbolo en el suelo, con su nombre",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "cierre_0": {
+   "frase": "Un silbato, un ogro cocinero, un sacerdote en paracaídas y una nota debajo de un puente. Todo eso ya estaba ahí.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "uPy9cY7ZEDA",
+     "canal": "FocustaGuides",
+     "fecha": "20261123",
+     "ini": 12,
+     "fin": 18,
+     "se_ve": "El ogro cocinero",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 20,
+     "fin": 26,
+     "se_ve": "La caída desde el puente",
+     "certeza": "mirado"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 119,
+     "fin": 130,
+     "se_ve": "El símbolo junto al Viajero",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Silbato y sacerdote: pegatina o 3D."
+  },
+  "cierre_1": {
+   "frase": "Y una corrección mía: en otro video dije que nadie había terminado el secreto del Dawn Waker. Ya lo resolvieron, y hacen falta cinco jugadores con el mismo anillo. Si quieres verlo completo, pídelo.",
+   "estado": "sin clip propio",
+   "tramos": [],
+   "nota": "Dawn Waker: sin video utilizable."
+  },
+  "cierre_2": {
+   "frase": "Juan Sandoval escribió: mira, mamá, salí en el video. Era broma. Ahora ya no, Juan. Gracias, y saludos a tu mamá.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 86,
+     "fin": 101,
+     "se_ve": "Costa Oscura con el zancador",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    },
+    {
+     "id": "49uE6wMw8Ac",
+     "canal": "Mynt's Quest Log - Classic WoW",
+     "fecha": "20230419",
+     "ini": 152,
+     "fin": 172,
+     "se_ve": "Camino de Mulgore",
+     "certeza": "mirado"
+    }
+   ],
+   "nota": "Cualquier fondo bonito de la lista."
+  },
+  "cierre_3": {
+   "frase": "Dime cuál vas a buscar primero, y qué mensaje dejarías tú debajo de ese puente.",
+   "estado": "cubierta",
+   "tramos": [
+    {
+     "id": "FqX4iqC5o4U",
+     "canal": "AH SeanR (AH SeanR)",
+     "fecha": "20261210",
+     "ini": 50,
+     "fin": 57,
+     "se_ve": "El puente sin interfaz",
+     "certeza": "mirado"
+    },
+    {
+     "id": "HVGxm1oAwJw",
+     "canal": "BlizzardPapi",
+     "fecha": "20261129",
+     "ini": 270,
+     "fin": 279,
+     "se_ve": "La lista de mensajes",
+     "certeza": "mirado",
+     "recorte": "x 0-31 %, y 5-88 %"
+    },
+    {
+     "id": "Oin1fK3-iNo",
+     "canal": "Ron",
+     "fecha": "20261119",
+     "ini": 105,
+     "fin": 119,
+     "se_ve": "Elige mensaje",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "cierre_4": {
+   "frase": "Y si conoces un premio escondido que no salió hoy, suscríbete y escríbelo. De ahí sale la próxima lista.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "uWDpryWfG_Y",
+     "canal": "DanPlays",
+     "fecha": "20261118",
+     "ini": 119,
+     "fin": 137,
+     "se_ve": "Bucea entre los barcos hundidos",
+     "certeza": "mirado"
+    },
+    {
+     "id": "jbRkKp2PcOw",
+     "canal": "04AM",
+     "fecha": "20261212",
+     "ini": 221,
+     "fin": 232,
+     "se_ve": "Monte Hyjal",
+     "certeza": "mirado"
+    }
+   ]
+  },
+  "cierre_5": {
+   "frase": "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
+   "estado": "fondo de zona",
+   "tramos": [
+    {
+     "id": "KY6uK4GaF8c",
+     "canal": "Kasum Adventurer",
+     "fecha": "20261208",
+     "ini": 45,
+     "fin": 51,
+     "se_ve": "Camino de Hyjal, de día",
+     "certeza": "mirado"
+    },
+    {
+     "id": "KhTf8XBownA",
+     "canal": "Rayspawn Games",
+     "fecha": "20261205",
+     "ini": 238,
+     "fin": 250,
+     "se_ve": "Camino de Costa Oscura",
+     "certeza": "mirado",
+     "recorte": "quitar bandas negras laterales (5 % por lado)"
+    }
+   ]
+  }
+ },
+ "sin_clip": [
+  [
+   "gancho_4, p10_1, p10_2, p10_3",
+   "Aullanieblas. Solo hay videos de la beta privada (`nPVk6WnOe08` 7-may-2019, `9-pn8esjcrg` 2018) y uno con mapa posterior a Cataclysm (`7jobY84SLEM`)",
+   "Modelo 3D del kit: lobo gris con su nombre, sobre el mapa de Vallefresno"
+  ],
+  [
+   "p10_0, p10_4, p10_5, cierre_0",
+   "Silbato de lobo en uso y lobo guardián",
+   "Icono grande del objeto + lobo 3D al lado del jugador"
+  ],
+  [
+   "p9_0, p9_1, p9_4",
+   "Huevo tembloroso y las dos mascotas ya invocadas",
+   "Pegatinas de los dos iconos + modelos de las crías"
+  ],
+  [
+   "p8_2, p8_3, p8_6",
+   "Hoja suelta de Talaclaros lanzada; sierra, llave y barras de bronce",
+   "Modelo 3D de la hoja contra un jabalí de Mulgore; pegatinas"
+  ],
+  [
+   "p7_1, p7_3",
+   "El anillo del pantano y el collar de Oxidaullido",
+   "Pegatinas con el tooltip"
+  ],
+  [
+   "p6_0, p6_2, p6_4",
+   "El Pichel en uso; Malgin como vendedor de la Alianza; el sanador bebiendo",
+   "Pegatina de la jarra, modelo 3D de Malgin tras la barra, personaje sentado bebiendo en 3D"
+  ],
+  [
+   "p5_0, p5_1, p5_5",
+   "La Hoja propulsora: caída lenta y golpe al aterrizar",
+   "Modelo 3D de la espada; la caída sin hélice sí está en `7vSF-C_Ti4k` 30-43"
+  ],
+  [
+   "p4_0, p4_3",
+   "El Lazo infernal en uso y los eslabones (la ficha del Lazo sí: `L2khCHrHFX0` 26-31)",
+   "3D: demonio clavado por el lazo; pegatina de los eslabones"
+  ],
+  [
+   "p4_2, p4_4",
+   "El grabado en la piedra de La Garganta de Fuego",
+   "Captura propia en el juego (14.5, 36.3) o recreación marcada"
+  ],
+  [
+   "gancho_1, p3_1",
+   "Shawarmagedón encendida golpeando (en el probador sí se ve)",
+   "Modelo 3D con llamas"
+  ],
+  [
+   "p2_0, p2_1, cierre_0",
+   "El sacerdote que baja en paracaídas (su ficha sí: `L2khCHrHFX0` 29-31). El único video del objeto (`5y0-yvvyxOA`) está hecho con IA",
+   "Modelo 3D del sacerdote con paracaídas"
+  ],
+  [
+   "p2_4",
+   "Trinquete",
+   "Mapa"
+  ],
+  [
+   "p2_6",
+   "El Robot de entregas en uso (su ficha sí: `L2khCHrHFX0` 27-29)",
+   "3D del paquete"
+  ],
+  [
+   "p1_5",
+   "La camisa que te gira hacia el objetivo",
+   "Probador (`Oin1fK3-iNo` 131-140) + pegatina"
+  ],
+  [
+   "cierre_1",
+   "Dawn Waker (`RnRRSIIEUcw` no se pudo mirar)",
+   "Pegatina del anillo ×5"
+  ]
+ ],
+ "no_usar": [
+  "`7jobY84SLEM` y `9JlhZ19nLco` (Draktan, 2023): Aullanieblas y Malgin, pero con el mapa posterior a Cataclysm («Southern Barrens», «Desolation Hold»).",
+  "`nPVk6WnOe08` (7-may-2019) y `9-pn8esjcrg` (2018): Aullanieblas antes de la beta oficial; servidor privado. `22khTMIWvro` (abr-2019): lo mismo.",
+  "`5y0-yvvyxOA` (Parachute-Priest Pager): todo generado con IA.",
+  "`kpTQUsJ4bb0` (bolsa roja): gato animado y rótulos fijos.",
+  "`UOm1NIT1Djs` y `0rcZ-n6QGQk` (04AM): cara y fichas web; no sale Aullanieblas (el segundo es otro lobo, Coldrasp).",
+  "`uZAtm9My5QM`: Wrath of the Lich King. `imnUT38y9Q0`: otra misión.",
+  "Con cara, tarjetas o infografía: `Upc_WYEH0hU`, `qaX6HSL3xw8`, `qbYSz01WXRI`, `rp2HsI3Dazs`, `YminSdgiINI`.",
+  "`1mPG9af5hbM` 31-37 y 41-46, `KhTf8XBownA` 59-66, `XztAXwcfKME` 990-998, `h5GkcZ9BrYM` 0-22 y 51-55, `IhmdLu82Yx8` 2-9: rótulos."
+ ],
+ "contradicciones": [
+  "**p6_1, FALLO.** Malgin no está «arriba, en una plataforma sobre la obra». En Classic está DENTRO de la fortaleza de Bael Modan, en la cantina, detrás de la barra: `cw3ULEHdSbA` (Bue, 23-jul-2019) pasillo 14-26, Malgin 27-41. La wiki pone la plataforma en Los Baldíos del Sur (posterior a Cataclysm) y dice que antes estaba «standing behind a bar in Bael Modan». Las coordenadas 49.6, 84.3 de ForeverDB no dicen si es dentro o fuera; no encontré video de Malgin en Forever.",
+  "**p3_5, falta un aviso.** Al probar el plato, Skonk se descontrola y te ATACA; hay que pelear hasta que se calma: `uPy9cY7ZEDA` 27-41, `f_8skhihYak` 20-41, `xj9akX54Jbg` 44-61.",
+  "**p1_3, confirma y refuerza.** La caída puede matar: `FqX4iqC5o4U` 64-70 (ventana de liberar espíritu).",
+  "**p5_4, confirma con matiz.** La cuenta atrás de la mochila sale en `KY6uK4GaF8c` 68-80, y mientras esperas te atacan animales (57-81).",
+  "**p8_4, matiz.** Morin camina por el camino de Mulgore (`1mPG9af5hbM` 55-86, `49uE6wMw8Ac` 160-180): la coordenada de la placa es aproximada.",
+  "**p7_4, confirma.** Se baja por la cresta hasta la cornisa: `jbRkKp2PcOw` 221-247; el mapa de 214-219 lo pone al sur del Santuario de Aviana.",
+  "**p8_5, precisar.** La llave la suelta una trituradora ÉLITE de nivel 12 en la boca de la mina: `sQDAyCKK66Q` 45-67. «En el nivel cinco no vayas solo» se queda corto.",
+  "**p2_6, comprobar.** La ficha del Robot de entregas sale en `L2khCHrHFX0` 27-29, pero a 360p no se lee si el daño es 467: verlo a 1080p. Precio (7 oros 56), nivel 50 y Honorable coinciden.",
+  "**p4_0, confirma.** Ficha del Lazo en `L2khCHrHFX0` 26-31: los 504 de Fuego son en 12 segundos, no de golpe."
+ ]
+}

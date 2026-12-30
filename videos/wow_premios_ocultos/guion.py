@@ -113,7 +113,7 @@ ESCENAS = [
         "Es la Hoja suelta de Talaclaros, y se consigue en Mulgore desde el nivel cinco. La lanzas una vez por minuto: cuarenta de daño, y setenta y dos más de sangrado.",
         "A ese nivel, es tirarle un aserradero a un jabalí.",
         "Todo empieza en la mina de la Venture Co., con unos papeles que lleva encima el supervisor Fizsprocket. Juntas las páginas, y se las llevas a Morin Acechanubes.",
-        "Morin te manda de vuelta, a quitarles una llave. Y la propia misión te aconseja que juntes gente, así que en el nivel cinco no vayas solo.",
+        "Morin te manda de vuelta por una llave, que lleva una trituradora de élite de nivel doce. La propia misión te aconseja que juntes gente, así que en el nivel cinco no vayas solo.",
         "Al final te quedas con la sierra y con la llave. La llave no abre nada: se funde, y salen tres barras de bronce.",
     ]},
 
@@ -132,7 +132,7 @@ ESCENAS = [
     # ---------- N.º 6: PICHEL DE BAEL'DUN (22, Horda; Alianza por subasta) · M1 ----------
     {"id": "p6", "post": 1.2, "frases": [
         "Número seis, desde el veintidós: el Pichel de Bael'dun. Una jarra que nunca se acaba. Te sientas, bebes, y recuperas mil seiscientos setenta y nueve de maná. Cada diez minutos, y gratis.",
-        "La lleva Malgin Cebadiz, un enano que trabaja en la excavación de Bael Modan, al sur de Los Baldíos. Está arriba, en una plataforma sobre la obra. Su puesto es oficial de moral.",
+        "La lleva Malgin Cebadiz, un enano de la fortaleza de Bael Modan, al sur de Los Baldíos. Su puesto es oficial de moral. Y la moral la guarda en barriles.",
         "Y aquí viene lo bueno. Para la Horda, Malgin es un enemigo raro. Para la Alianza, es el señor que vende el alcohol.",
         "Así que matarlo es cosa de la Horda, y suelta la jarra más o menos una de cada cinco veces. Si eres de la Alianza, búscala en la subasta. Se ha visto por menos de un oro.",
         "Si tu clase no usa maná, cómprala igual y regálasela a tu sanador. Es la única persona del grupo a la que te conviene ver bebiendo.",
@@ -143,14 +143,14 @@ ESCENAS = [
         "Número cinco, solo para la Alianza y desde el cincuenta y cuatro: la Hoja propulsora oxidada. Es una espada de dos manos. Y también es una hélice.",
         "La activas, saltas desde donde quieras, y durante quince segundos caes despacio. Al aterrizar, golpeas a todos los enemigos que tengas alrededor.",
         "Es decir: por fin, tirarse por un barranco es una estrategia.",
-        "Se consigue al oeste del Monte Hyjal. Ahí está Fenwick Togglespring, un piloto que te pide ayuda con un cargamento.",
+        "Se consigue al oeste del Monte Hyjal. Ahí está Fenwick Togglespring, un piloto que sigue colgado de un árbol, y que te pide ayuda con su cargamento.",
         "Pero el premio no lo tiene él. Está muy cerca, en una mochila tirada entre los arbustos. La abres, esperas a que termine una cuenta atrás de seguridad, y ahí mismo te deja elegir: la espada, unos guantes o unos pantalones.",
         "Un aviso importante: la hélice funciona una vez cada quince minutos. Míralo antes de saltar. Sin hélice, el barranco vuelve a ser un barranco.",
     ]},
 
     # ---------- N.º 4: LAZO INFERNAL (45 para empezar, 50 para usarlo) · Q3 ----------
     {"id": "p4", "post": 1.2, "frases": [
-        "Número cuatro: el Lazo infernal. Un abalorio que quema a tu enemigo con quinientos cuatro de Fuego. Y si es un demonio o una bestia, además lo deja clavado en el suelo seis segundos.",
+        "Número cuatro: el Lazo infernal. Un abalorio que quema a tu enemigo durante doce segundos, con quinientos cuatro de Fuego en total. Y si es un demonio o una bestia, además lo deja clavado en el suelo seis segundos.",
         "La cadena se abre en el nivel cuarenta y cinco, aunque el lazo no te lo puedes poner hasta el cincuenta. Y no te la da ningún personaje.",
         "En La Garganta de Fuego hay un grabado en la piedra, medio borrado por el tiempo. Si te paras a leerlo, te manda a las Tierras Devastadas, con la maga sangrienta Lynnore.",
         "Ella quiere cinco eslabones infernales. Y después quiere a Calefactus, una bestia de élite de nivel cincuenta que se pasa el día caminando. Lleva a alguien, y prepárate para perseguirla.",
@@ -166,7 +166,7 @@ ESCENAS = [
         "Los ogros Puño de Roca, en Arathi, sueltan una receta ilegible. Mucha gente la recoge, y no sabe a quién enseñársela.",
         "Enséñasela a Skonk. Es un ogro que vive solo, al final de un sendero con antorchas, junto a la fortaleza. Su oficio es chef principiante.",
         "Skonk te manda de compras: un anca de grifo salvaje, en las Laderas de Trabalomas, y una mezcla de especias que está en un barril, dentro de un barco hundido.",
-        "Y la última misión consiste en probar el plato con él. Cruzas media Azeroth, y el jefe final es un almuerzo.",
+        "La última misión es la cata. Skonk se come el plato, dice que se siente raro, y se te echa encima. Aguanta la pelea hasta que se le pase. Luego se disculpa a su manera: te paga.",
         # com: UgwFMtQ_u9-zCOvVKEx4AaABAg @camilichos93 (critica 2; tarjeta con la groseria tapada)
         "Hablando de gustos: camilichos noventa y tres dejó su crítica del canal en dos palabras. La primera es: videos. La segunda no la puedo leer en voz alta.",
         "[deadpan] Un ogro te da la lista de ingredientes, el lugar y el orden. camilichos tenía el teclado entero, y se quedó en dos palabras. Skonk es principiante, pero al menos termina las recetas.",
@@ -189,7 +189,7 @@ ESCENAS = [
         "Y número uno, desde el cuarenta y ocho: los Símbolos de viajante. Pones una nota en el suelo, eliges un mensaje, y durante una hora la pueden leer los demás jugadores.",
         "Puedes avisar de una trampa mortal. Puedes decir que hay un secreto cerca, o que ese es un buen sitio para acampar. Y también puedes mentir. El juego no lo comprueba.",
         "Volvamos al puente del principio. Está en Profundidades de Roca Negra, sobre la lava, cerca del Anillo de la Ley.",
-        "Asómate por el lado izquierdo. Abajo hay una cornisa, y hay que tirarse. Ve con la vida llena, porque la caída es larga.",
+        "Asómate por el lado izquierdo. Abajo hay una cornisa, y hay que tirarse. Ve con la vida llena, porque la caída es larga, y hay quien no llega vivo.",
         "Ahí te espera un viajero. Aceptas su misión y la entregas en el mismo sitio, sin moverte. Lleva tres huecos libres en la bolsa, porque te da tres cosas.",
         "Los símbolos, algo de comida, y una camisa que, al usarla, te gira hacia tu objetivo. Para quien pelea mirando a la pared.",
         "Y avisa a tu grupo antes de saltar. Porque lo que van a ver ellos es a un compañero que se tira de un puente sin decir nada.",

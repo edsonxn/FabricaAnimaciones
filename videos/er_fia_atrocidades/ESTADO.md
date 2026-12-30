@@ -2,7 +2,7 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: runa_caida · meta: mié 30-dic-2026 12:01 CDMX (2026-12-30T18:01Z); si no cabe con calidad, jue 31-dic a la misma hora
 - estilo: secuencia_yt + Kit Atlas 3D 20-30 % → docs/estilo_secuencia_yt.md § Runa · docs/estilo_atlas3d.md · ejemplo: videos/er_sellen_atrocidades/ y er_zampaheces_atrocidades/
-- etapa: SUBIDO y PROGRAMADO jue 31-dic-2026 12:01 CDMX → https://youtu.be/IpSzh3UTXOY · Studio completo
+- etapa: SUBIDO (versión 2) y PROGRAMADO jue 31-dic-2026 12:01 CDMX → https://youtu.be/YRYQbAdgvUU · la v1 IpSzh3UTXOY privada y sin fecha (NO borrar)
 - siguiente: 31-dic, ya público: comentario fijado como @RunaCaída y ver que la A/B diga «En curso» · 2-ene: medir la hipótesis (≥ 4 200 interesadas, día 0 + día 1) · 29/30-dic: cerrar la de Sellen en la fórmula
 
 ## Sesiones (protocolo docs/sesiones.md)
@@ -22,6 +22,7 @@
 @axioguajas Ugyva3BBIthPxyQ-M2x4AaABAg (¿cómo mató a D si ahí no se puede?) · @bryanlopez4924 Ugw2kOnbqipXo_xFUMF4AaABAg («no acepto que digan sea malvada») · @Elliot_Español UgzgtvzudfiUbsPxW094AaABAg (D y Rogier) · @HankDeimon Ugxkz8McdWCxTHpximt4AaABAg (se durmió con el canal) · burla: @neltherkeplert8796 UgybuzsNrE5sEhe1GO54AaABAg, @RaúlVargas-m1n Ugw9DCGNrk0qUxWZvbN4AaABAg · cierre: @ederreyes8562 UgzvOb8BN1tr8r0fG-J4AaABAg (su gato se llama Parches)
 
 ## En curso
+- [30-dic 10:41] ✅ YRYQbAdgvUU procesado (19:14, HD) y PROGRAMADO 2026-12-31T18:01Z; ✅ IpSzh3UTXOY sin fecha, privado (comprobado por API). ✅ Anuncios + mid-roll + cuestionario. ✅ canal, BITACORA y tabla A/B con el id nuevo. ◐ Studio: reclamaciones, pantalla final (18:53:08-19:13:08), y con los 7 «permitir» de Edson: 5 miniaturas por idioma + A/B (miniatura_B, miniatura_C). Luego `yt miniatura_idioma YRYQbAdgvUU` y paso a VanCleef.
 - [30-dic 10:36] ✅ `chequeo` sin ERROR (6 frases de idioma = falsas alarmas) · ✅ SUBIDO UNA VEZ el video nuevo: https://youtu.be/YRYQbAdgvUU, privado, AÚN SIN FECHA (procesando; mirar con `_ver_yt.py YRYQbAdgvUU IpSzh3UTXOY`). NO volver a subir. SIGUE: ya procesado → `yt publicar runa_caida IpSzh3UTXOY private` → `yt publicar runa_caida YRYQbAdgvUU --programar 2026-12-31T18:01:00Z` → comprobar → Studio (anuncios, pantalla final, 5 miniaturas + 2 A/B) → registros.
 - [30-dic 10:30] ✅ MASTER v2 (`salida/er_fia_atrocidades_MASTER.mp4`, 10:18, 1 041,5 MB) con las SIETE tomas nuevas: `verificar` 0, CER 0,0041, −14,3 LUFS, Fia +1,5 / +0,9 dB, frase «guácala» idéntica a la aprobada, medallón de Rogier sobre T5b, 281 s redibujados mirados cada 2 s (`previews/v2/m/`), el resto idéntico al respaldo. ◐ `chequeo` (`_chequeo2.log`, en idioma de la voz). DESPUÉS: subir privado SIN fecha → comprobar → quitar la fecha a `IpSzh3UTXOY` → `yt publicar <nuevo> --programar 2026-12-31T18:01:00Z` (así el candado de separación no se fuerza). Si se corta: antes de subir, mirar con `yt videos runa_caida` que no esté ya subido.
 - [30-dic 09:50] ✅ LAS SIETE tomas nuevas listas y miradas (T8 de las 09:45 limpia; `_T8_OK` puesta). ◐ Integración formada: `_integra_cola.py` → `_integra2.log` (fx, mezcla, tramos, final, verificar). Al salir: mirar el MASTER entero, `chequeo`, `_igual_guacala.py`, medallón de Rogier sobre T5b (~287,5 s) → subir.

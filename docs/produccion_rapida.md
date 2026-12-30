@@ -93,6 +93,9 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   hasta 4 navegadores (`nucleo/atlas3d/turbo.py`; medido: 20 s de `novela_vancleef/cien` en 132 s contra 177 s, imagen igual, PSNR 45,6);
   si una unión no coincide la rehace al modo de siempre; `"sinTurbo": true` o `FAB_TURBO=0` lo apagan por toma; (3) el video por tramos
   sube de 4 a 7 a la vez si hay memoria (aún SIN medir con un MASTER). Lo que no usa GPU va aparte en `carril_cpu.py`.
+  (4) **el render va primero:** lo que una sesión lanza por fuera de `turno.py` y gasta procesador baja solo de prioridad (`nucleo/cede_paso.py`,
+  lo mueve el panel en cada vuelta): con el procesador al 100 % por scripts sueltos, el render de `ropero` bajó de 2,6 a ~1,1 cuadros por segundo.
+  El panel relee solo los videos que se mueven (`nucleo/estado_ligero.py`: 19 % → 3 % del procesador). Vigilante diario: `docs/vigilante_rendimiento.md`.
 - **`video` en paralelo: `python nucleo/video_paralelo.py <v> --n 4`** (dentro de `turno.py --yo <v>`). Parte el video en
   12 tramos (3 por proceso; `--tramos N` o `--cortes 0,40,435,…` a mano) y los pasa en cola por 4 procesos a la vez, así
   los pesados (intro, Overgear, tomas 3D) no frenan a los demás. Es REANUDABLE: si se corta, se vuelve a correr y solo

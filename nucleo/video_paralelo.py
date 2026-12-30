@@ -204,11 +204,29 @@ class Avance:
             pass
 
 
+def turbo_n():
+    """Modo de máxima potencia: hasta 7 a la vez (con 4 se usaba ~30 % del procesador)."""
+    try:
+        with open(os.path.join(RAIZ, "nucleo", "datos", "maquina", "potencia.json"), encoding="utf-8") as f:
+            return 7 if json.load(f).get("on") else 0
+    except (OSError, ValueError):
+        return 0
+
+
+def cabe_otro(vivos):
+    """Del 5.º tramo en adelante: solo con ≥ 6 GB de RAM libre y 25 s después del último, para que ya se vea lo que ocupa."""
+    if len(vivos) < 4:
+        return True
+    import psutil
+    return psutil.virtual_memory().available / 2 ** 30 > 6 and time.time() - vivos[-1][4] > 25
+
+
 def main(a):
     if not a:
         raise SystemExit(__doc__)
     v = a[0]
     n = int(a[a.index("--n") + 1]) if "--n" in a else 4                 # procesos A LA VEZ
+    n = max(n, turbo_n())                                               # 30-dic: `fab.py potencia on` = hasta 7 si la RAM alcanza
     carpeta = os.path.join(RAIZ, "videos", v)
     total = total_s(carpeta)
     if "--cortes" in a:                                                  # a mano: --cortes 0,40,435,…  (segundos enteros)
@@ -233,7 +251,7 @@ def main(a):
     vivos, malos, hechos = [], [], 0
     try:
         while pend or vivos:
-            while pend and len(vivos) < n:
+            while pend and len(vivos) < n and cabe_otro(vivos):
                 de, a_ = pend.pop(0)
                 if os.path.exists(pieza(de, a_)):
                     os.remove(pieza(de, a_))                             # a medias de un intento anterior

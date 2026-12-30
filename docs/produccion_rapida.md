@@ -88,6 +88,11 @@ re-renderizadas, 6 ventanas de clip real nuevas, 17 beats re-bajados, sonidos ca
   la regla «directo al MASTER» (5-nov), primero `fab.py <v> fx --sin-montaje` y el Montaje (`python -m secuencia_fx
   montaje` desde la carpeta del video, o `fab.py <v> fx` de nuevo) DESPUÉS del MASTER, mientras corre la revisión y la
   subida. La regla del 19-oct (el Montaje siempre enseña los MG) se sigue cumpliendo, solo que no bloquea el render.
+- **MODO TURBO (30-dic, Edson: «que aproveche todo el poder»):** interruptor «🚀 Modo turbo» en ⚡ Máquina = `fab.py potencia on|off`.
+  (1) energía al máximo y los programas de acompañamiento detrás de la fábrica; (2) cada toma del Atlas de ≥ 240 cuadros se reparte entre
+  hasta 4 navegadores (`nucleo/atlas3d/turbo.py`; medido: 20 s de `novela_vancleef/cien` en 132 s contra 177 s, imagen igual, PSNR 45,6);
+  si una unión no coincide la rehace al modo de siempre; `"sinTurbo": true` o `FAB_TURBO=0` lo apagan por toma; (3) el video por tramos
+  sube de 4 a 7 a la vez si hay memoria (aún SIN medir con un MASTER). Lo que no usa GPU va aparte en `carril_cpu.py`.
 - **`video` en paralelo: `python nucleo/video_paralelo.py <v> --n 4`** (dentro de `turno.py --yo <v>`). Parte el video en
   12 tramos (3 por proceso; `--tramos N` o `--cortes 0,40,435,…` a mano) y los pasa en cola por 4 procesos a la vez, así
   los pesados (intro, Overgear, tomas 3D) no frenan a los demás. Es REANUDABLE: si se corta, se vuelve a correr y solo

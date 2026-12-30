@@ -78,6 +78,7 @@ def on():
     d = leer()
     if not d.get("on"):
         d = dict(on=True, desde=time.time(), plan=plan(), procs={})
+    d["turbo"] = True                                       # los renders del Atlas se reparten (nucleo/atlas3d/turbo.py)
     guardar(d)
     if plan() != ALTO:
         plan(ALTO)

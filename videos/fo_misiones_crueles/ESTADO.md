@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. -->
 - canal: radio_yermo · estreno sáb 2-ene-2027 12:05 CDMX (18:05Z)
 - estilo: secuencia_yt (receta de Tamriel, Profeta con filtro de radio) + Kit Atlas Pip-Boy 20-30 % → docs/estilo_secuencia_yt.md, canales/formula/radio_yermo.md
-- etapa: voz grabada; selección en turno; clips y Atlas en diseño
-- siguiente: voz → seleccionar + tiempo + idioma_voz (por turno) → clips → Atlas p15-p9
+- etapa: voz, música, clips, tomas escritas y textos de entrega listos; faltan personajes, renders y MASTER
+- siguiente: personajes 3D y cuadros de T1 (fila) → revisor → renders → MASTER
 
 ## Sesiones
 - alias: «el de Radio Yermo», «misiones crueles» · director: hilo de Tlacuache (la app no abre sesiones aparte mientras Edson va por Remote Control con recordatorios activos)
@@ -20,6 +20,7 @@
 - Plan inicial: 14-17 min · sin campaña · gancho = un caso concreto ya, sin explicar el formato · suscripción sin estadística, dentro de un comentario · cierre < 30 s · cada toma Atlas = un suceso.
 
 ## En curso
+- **30-dic 17:3x:** ✅ las SEIS tomas Atlas escritas con sonido (T1-T6, 343 s, ≈ 244 s a la vista = 21,5 %; `atlas/ESTADO_ATLAS.md`), SIN ver en cuadros reales · ✅ `_promesas.py` (77 promesas, 0 FALTA, 9 escenas; falta mirar las hojas) · ✅ `_youtube.py` → `youtube.json` (6 idiomas, faltan miniaturas) · ✅ `_master.sh` · ninguna frase manda escuchar, no hace falta `_citas.py`. ◐ Falta máquina: `_cede.sh _r1.sh _q1.sh` espera a que VanCleef deje la fila vacía; luego `_r2 _r3 _r5` (14 personajes) → cuadros → REVISOR APARTE → renders.
 - **30-dic 15:4x:** ✅ 132 clips cortados; revisor aparte: 106 pasan, 4 graves (p12_5 suite, p7_1 puerta, p1_0 y p1_3 con textos) y 22 leves → corregidos en `_plan_clips.py`/`_cortar.py`; ✅ recortados y mirados (`previews/clips_corregidos.jpg`). ◐ Gavilán pasa T1-T6 a los tiempos reales (sin tarjeta de video); sigue: cuadros de T1 → REVISOR APARTE → autorizar renders; mientras, `fx --seco`. Se quedan como están: p8_2 (un cuerpo en la cama y otro en el piso), p10_7 y el Pip-Boy de p4_2 (sin clip mejor); p4_6: el oso (`p4_oso`) entra justo en «osos»; p13_2: la foto `p13_violetta` no la puede tapar la toma 3D; p15: la secta sale 5 veces, Atlas o fotos tapan 2.
 - **30-dic 12:0x:** ✅ VOZ 112/112, `timeline.json` (1 134,4 s) y `beats.json` (132) · ✅ idioma: 13 avisos, todos falsos (transcripción libre en español; nombres en inglés) · ✅ `_plan_clips.py` con tiempos reales (360 planos; quedan 4 avisos de planos de 0,7-0,9 s, aceptados) · ✅ anclas de efectos 0 fallos · ✅ `audio/musica.wav` (`armar_musica_ost.py`, OST oficial, orden nuevo). ◐ `_cortar.py` + hoja formados DETRÁS de VanCleef (`_cortar.log`). SIGUE: mirar `previews/clips_*.jpg` → Gavilán: pasar T1-T6 a los tiempos reales → `fx hoja` → promesas → mezcla.
 - ★ **30-dic · Edson dijo «Si» a que Yermo pase UN RATO entre las escenas de VanCleef:** cubre terminar la voz (seleccionar, tiempo, beats, idioma). Los clips, Atlas y render siguen detrás de la novela.

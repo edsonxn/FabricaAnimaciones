@@ -34,6 +34,7 @@ Los efectos envueltos en `st("Tn", …)` desaparecen solos cuando exista esa tom
 - `atlas/PLAN_ATLAS.md`: 6 tomas, 252 s ≈ 25 % (22 % a la vista), 71 % antes del 35 %, acaba al 60 %.
 
 ## Falta
+- [x] textos: `_youtube.py` → `youtube.json` en 6 idiomas (31-dic; correrlo otra vez con los clips) · miniaturas encargadas al agente de Flow
 - [x] seleccionar, idioma_voz, tiempo
 - [ ] oír «Miquéla» y las frases de intro y p1b_2
 - [ ] bajar clips cuando YouTube deje de pedir verificación (sin cookies): `python asignar_clips.py` tras `tiempo`; mirar hojas de los marcados [cap] y [mirar]

@@ -5,6 +5,9 @@
 - etapa: voz, música, clips, tomas escritas y textos de entrega listos; faltan personajes, renders y MASTER
 - siguiente: personajes 3D y cuadros de T1 (fila) → revisor → renders → MASTER
 
+- **31-dic 12:0x (Gavilán, correcciones del revisor hechas en las 6; 0 ERROR en chequeo, sonidos rehechos):** revisión pre-render ✔ T1 · ✔ T5 → `atlas/final/T5.mp4` y `atlas/final/T1.mp4` hechos y mirados (mudos: su sonido va en `atlas/tomas/T{1,5}_sfx.json`; el negro de 0,1 s en 12,03 de T1 es el corte a propósito Rey → plato). T2, T3, T4 y T6 esperan al revisor aparte (hojas `previews/_camara/T{2,3,4,6}_hud_*.jpg`; cuadros anteriores en `T*/_viejos`); con su ✔: `_final.py T2 T3 T4 T6` en turno.
+  - T1 Rex ya está desde 15,3 · T2 ruta apagada, necrófagos y Jason con piel del juego (Jason con manos y brillo), lavabo de frente con pelo, aureola en Chris, llama, sin franja negra · T3 rastros apagados, campo con suelo (`capas_cr.js`: dos `suelo_cr` compartían programa), sin cable ni surcos, soldado en seco · T4 anillos apagados, perros fuera de llantas, cerebro visible (domo sin vidrio), sin disco · T5 cara del policía, manos de Ethel, cara de Walter (cabeza levantada en `sentado`; la cámara no baja de 26°), pareja entera · T6 flecha/rutas apagadas, niños .775/.70, luz del collar baja
+
 ## Sesiones
 - alias: «el de Radio Yermo», «misiones crueles» · director: hilo de Tlacuache (la app no abre sesiones aparte mientras Edson va por Remote Control con recordatorios activos)
 - leer al empezar: canales/formula/radio_yermo.md § 2026-12-28 y § 2026-12-19 (lecciones); canales/analisis/radio_yermo/2026-12-28.md; videos/fo_malvados_15/ESTADO.md
@@ -43,3 +46,7 @@
 - ✔ Plan de clips: 112 frases, 360 planos, `bodega/` bajada (5,27 GB). Créditos y notas en `_clips_notas.md`. Nada cortado: espera `timeline.json` y `beats.json`.
 - SIGUE, con los tiempos: `_plan_clips.py todo` → arreglar avisos nuevos → `_espera_ram.py 8` → `turno.py --yo fo_misiones_crueles "python videos/fo_misiones_crueles/_cortar.py"`.
 - Decidido (§R79): cierre_1 = tarjeta/pantalla de Crónicas de Tamriel sobre el Oasis · p7_3 = tarjeta con el nombre de Martin Frobisher · p9 = tarjeta con `bodega/foto_frank_weathers.jpg` · intro_0 (Rey corriendo) y p10_3 (el cuarto diminuto) = toma 3D · el guion no necesita regrabarse.
+
+- ✔ 31-dic 10:05 · MINIATURAS (12, Flow): principal «CONFÍA EN TI» (Rey y Gibson); A/B = A2 «SIGUE VIVO» (Harold) y A1 «SE VAN SIN ÉL» (Chris). en/pt/ar/id/ru en `salida/`. Hoja `previews/miniaturas.jpg`. Falta armar la A/B y subir las de idiomas en Studio.
+
+- **31-dic 12:07 · revisión pre-render ✔ T2, T4, T6** (revisor aparte; T3 y T5 ya la tenían). Renders formados: `atlas/_f246.log`. Opcionales sin gastar vuelta: Chris agachado 45,3-47,1 (T2), luz verde de Rex 59-62 (T4), flecha gruesa 14,0 (T6). SIGUE: con los seis mp4 en `atlas/final/` → fx hoja → mezcla → chequeo → `_master.sh`.

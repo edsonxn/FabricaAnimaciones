@@ -837,17 +837,16 @@
     "hechas": {
       "en-US": "2026-12-24",
       "pt-BR": "2026-12-24",
-      "ar": "2026-12-24"
+      "ar": "2026-12-24",
+      "id": "2026-12-31",
+      "ru": "2026-12-31"
     },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",
       "pt-BR": "salida/miniatura_pt.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
-    "pendientes": [
-      "id",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "15 cosas que haces MAL al subir de NIVEL en Skyrim",
     "fecha": "2026-12-25T18:04:34Z"
   },
@@ -878,18 +877,17 @@
     "hechas": {
       "en": "2026-12-25",
       "pt-BR": "2026-12-25",
-      "ar": "2026-12-25"
+      "ar": "2026-12-25",
+      "en-US": "2026-12-31",
+      "id": "2026-12-31",
+      "ru": "2026-12-31"
     },
     "archivos": {
       "en": "salida/miniatura_en.jpg",
       "pt-BR": "salida/miniatura_pt.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
-    "pendientes": [
-      "en-US",
-      "id",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "Los 15 SECRETOS de Fallout que se te pasaron",
     "fecha": "2026-12-26T18:07:27Z"
   },
@@ -956,17 +954,16 @@
     "hechas": {
       "en-US": "2026-12-26",
       "pt-BR": "2026-12-26",
-      "ar": "2026-12-26"
+      "ar": "2026-12-26",
+      "id": "2026-12-31",
+      "ru": "2026-12-31"
     },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",
       "pt-BR": "salida/miniatura_pt.jpg",
       "ar": "salida/miniatura_ar.jpg"
     },
-    "pendientes": [
-      "id",
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "15 SEGUIDORES de Skyrim que NUNCA debes llevar contigo",
     "fecha": "2026-12-28T18:05:22Z"
   },
@@ -1160,7 +1157,8 @@
       "en-US": "2026-12-29",
       "pt-BR": "2026-12-29",
       "ar": "2026-12-29",
-      "id": "2026-12-29"
+      "id": "2026-12-29",
+      "ru": "2026-12-31"
     },
     "archivos": {
       "en-US": "salida/miniatura_en.jpg",
@@ -1168,9 +1166,7 @@
       "ar": "salida/miniatura_ar.jpg",
       "id": "salida/miniatura_id.jpg"
     },
-    "pendientes": [
-      "ru"
-    ],
+    "pendientes": [],
     "titulo": "15 enemigos de Skyrim que llevas AÑOS matando MAL",
     "fecha": "2026-12-31T18:06:00Z"
   },
@@ -1227,6 +1223,25 @@
       "ru": "salida/miniatura_en.jpg",
       "id": "salida/miniatura_en.jpg",
       "ar": "salida/miniatura_en.jpg"
+    },
+    "pendientes": []
+  },
+  "MNY1NqLXvKs": {
+    "video": "wow_premios_ocultos",
+    "canal": "cronicas_warcraft",
+    "hechas": {
+      "en-US": "2026-12-31",
+      "pt-BR": "2026-12-31",
+      "ar": "2026-12-31",
+      "id": "2026-12-31",
+      "ru": "2026-12-31"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
     },
     "pendientes": []
   }

@@ -1,8 +1,8 @@
 # 15 DESAPARECIDOS de Skyrim que NUNCA fuiste a buscar — ESTADO
 - canal: cronicas_tamriel · dom 3-ene-2027 12:07 CDMX (18:07Z); límite del MASTER: sáb 2 en la noche, si no lun 4
 - estilo: secuencia yt § Tamriel → docs/estilo_secuencia_yt.md; Atlas 20-30 % al inicio
-- etapa: guion escrito y cotejado (31-dic) · voz grabándose
-- siguiente: `seleccionar` en turno.py (detrás de Warcraft y Yermo) → idioma_voz → tiempo
+- etapa: guion ✔ · voz ✔ 99/99 y sin otro idioma (los 5 avisos se oyen enteros en español: falsas alarmas) · tiempos ✔ (845,6 s) · clips y pegatinas en curso (31-dic 11:55)
+- siguiente: clips → tomas Atlas (gancho + 15, 14, 13, 11/10, 8) → efectos → música → miniaturas → MASTER
 
 ## Sesiones
 - alias: «continúa el video de los desaparecidos de Skyrim»

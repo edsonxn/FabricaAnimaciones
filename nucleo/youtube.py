@@ -179,7 +179,7 @@ def conectar(puerto=3000):
             self.end_headers()
             self.wfile.write(f"<html><body style='font-family:sans-serif;padding:40px'>{cuerpo}</body></html>".encode())
 
-    srv = http.server.HTTPServer(("localhost", puerto), H)
+    srv = http.server.ThreadingHTTPServer(("localhost", puerto), H)   # con hilos: las conexiones vacías de Chrome trababan la vuelta
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     print(f"Abre este enlace, elige la cuenta y el canal, y acepta los permisos:\n  http://localhost:{puerto}/auth")
     webbrowser.open(f"http://localhost:{puerto}/auth")
@@ -551,7 +551,14 @@ def miniatura_y_subtitulos(cid, vid, carpeta, m):
             print("subtítulos ya cargados (se dejan como están)")
             return
         meta = json.dumps(dict(snippet=dict(videoId=vid, language=m.get("idioma", "es"), name="Español")))
-        srt = open(os.path.join(carpeta, m["subtitulos"], ), "rb").read()
+        rs = os.path.join(carpeta, m["subtitulos"])          # 31-dic-2026: el nombre no coincidía y tronaba con el video ya subido
+        if not os.path.exists(rs):
+            otros = glob.glob(os.path.join(carpeta, "salida", "*.srt"))
+            if len(otros) != 1:
+                print(f"  ⚠ subtítulos NO cargados: no existe {m['subtitulos']}")
+                return
+            rs = otros[0]
+        srt = open(rs, "rb").read()
         limite = "fab_limite_7c1"
         cuerpo = (f"--{limite}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
                   f"--{limite}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + srt + f"\r\n--{limite}--".encode()
@@ -844,7 +851,7 @@ def subir(carpeta, cid, privacidad="private", publicar=None, forzar=False):
     m = _con_campana(_meta(carpeta), cid)
     if "#shorts" not in m["titulo"].lower() and os.path.exists(os.path.join(carpeta, "guion.py")):
         import candados_entrega   # 9-dic-2026 (RGC §R61-23): wow_oro_60 se subió sin promesas.md ni citas_audio.mp3
-        if candados_entrega.informe(carpeta, ("promesas", "citas", "idiomas"),   # idiomas: §R70, 11-dic-2026
+        if candados_entrega.informe(carpeta, ("promesas", "citas", "idiomas", "atlas", "comentarios"),   # idiomas §R70 11-dic; atlas §R64 13-dic; comentarios §R74 14-dic
                                     requeridos=idiomas_canal(_alias(cid))):
             if not forzar:
                 raise SystemExit("No subo: faltan las comprobaciones de arriba (regla de oro). Hazlas, o `--forzar` "
@@ -867,8 +874,11 @@ def subir(carpeta, cid, privacidad="private", publicar=None, forzar=False):
     if ini.status_code != 200:
         raise RuntimeError(f"No se pudo iniciar la subida: {ini.text[:400]}")
     destino, pos, TROZO, fallos = ini.headers["Location"], 0, 32 * 1024 * 1024, 0
+    from avance import Avance                                   # el % real en la vista Máquina
+    av = Avance(tam / 1e6, "MB", "subiendo a YouTube")
     with open(video, "rb") as f:
         while pos < tam:
+            av.va(pos / 1e6)
             f.seek(pos)
             datos = f.read(TROZO)
             try:

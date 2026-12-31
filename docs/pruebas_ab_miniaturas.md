@@ -48,3 +48,4 @@ vemos que miniaturas que tipo funcionan mas».
 | Runa Caída | er_sellen_atrocidades | ZtX5EJP8Ezw | N «LA LLEVAS PUESTA» · N «FALTAS TÚ» (ya corría; no se toca) | 26-dic | |
 | Runa Caída | er_fia_atrocidades | YRYQbAdgvUU | N Fia abraza al Sinluz junto a la chimenea · A Fia sobre el castillo en losa · A Fia con la brasa sobre el mapa (las tres «NO ERA CARIÑO») | 30-dic 12:01 (adelantado por Edson; era 31-dic), armada el 30 (resubido) | |
 | Nadie Lee la Misión | novela_vancleef | uDC679Exohc | N Vanessa y VanCleef «NADIE TE AVISÓ» · N ventana de misión «NO DECÍA» · A mapa y barco en losa «HABÍA UNA NIÑA» | 1-ene 12:00 (adelantado por Edson; era 4-ene), armada el 31-dic | |
+| Crónicas de Warcraft | wow_premios_ocultos | MNY1NqLXvKs | N (principal) · A1 · A2 (salida/miniatura.jpg, _A1, _A2) | 1-ene 09:00; FALTA armarla en Studio (permiso por archivo) | |

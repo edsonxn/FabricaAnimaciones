@@ -1,0 +1,43 @@
+{
+ "_nota": "Fechas ACORDADAS (31-dic-2026): mandan sobre el hueco automatico del ciclo en el calendario de la PC y del celular (estadisticas.con_plan). video = carpeta; sin video = apartado para un tema por decidir. Lo pasado y lo ya publicado o programado se ignora solo.",
+ "radio_yermo": [
+  {
+   "fecha": "2027-01-02T18:05:00Z",
+   "video": "fo_misiones_crueles"
+  }
+ ],
+ "cronicas_warcraft": [
+  {
+   "fecha": "2027-01-03T15:00:00Z",
+   "video": "wow_premios_ocultos"
+  },
+  {
+   "fecha": "2027-01-07T15:00:00Z"
+  }
+ ],
+ "nadie_lee_la_mision": [
+  {
+   "fecha": "2027-01-04T18:00:00Z",
+   "video": "novela_vancleef",
+   "titulo": "La hija de VanCleef (capítulo 2)",
+   "progreso": 0.95,
+   "etapa": "Revisión final"
+  }
+ ],
+ "runa_caida": [
+  {
+   "fecha": "2027-01-05T18:00:00Z",
+   "titulo": "Tema en investigación"
+  }
+ ],
+ "cronicas_tamriel": [
+  {
+   "fecha": "2027-01-06T18:00:00Z"
+  }
+ ],
+ "cronicas_cod": [
+  {
+   "fecha": "2027-01-08T19:00:00Z"
+  }
+ ]
+}

@@ -1,5 +1,99 @@
 # Mapped in Blocks — fórmula
 
+## FÓRMULA VIGENTE — investigación del 2026-12-31 (5.º video, hueco sáb 2-ene-2027 08:00 CDMX)
+
+Fuentes: `yt metricas mapped_in_blocks 90` (31-dic; Analytics llega al 29-dic) · `ideas` (lo de fuera es del 27-dic, 4 días) · búsquedas propias en la API (31-dic) ·
+`yt comentarios` (31-dic). Sin Nexlev ni vidIQ. Sin CTR ni impresiones. Noticias: no aplica (§R49, canal atemporal).
+**Corregida el 31-dic 17:30 tras una revisión:** vistas y × recalculados ese día (× = vistas ÷ mediana de los largos del canal con > 7 días, entre sus últimas 50 subidas).
+Canal: 31 suscriptores, 6 506 vistas, 31,3 % visto, 210 s de media. **Son 4 videos: pistas, no reglas.**
+
+### Lo nuestro
+| Video | Vistas (edad) | % visto | Sigue al 10 % / a la mitad | Subs | Lectura |
+|---|---|---|---|---|---|
+| Herobrine (11:21) | 5 866 (13 d) | 31,5 | 56 / 27 | 21 | nombre famoso + inquietud + contradicción en el título; rostro enorme en la miniatura |
+| Far Lands (9:58) | 759 (10 d) | 29,9 | 54 / 27 | 4 | arrancó tarde: 14 vistas a los 2 d, 157 solo el 29-dic |
+| 281 Trillion (12:20) | 104 (6 d) | 26,9 | 49 / 22 | 0 | cacería técnica, título que no nombra nada conocido |
+| 13 Mobs, 1.ª lista (10:41) | 66 (2 d) | 28,7 | 33 / 25 (solo 22 vistas) | 1 | a 2 días supera a Far Lands (14) y semillas (42), pero Herobrine sumó 1 223 en sus dos primeras fechas; **no valida ni descarta la lista** |
+
+- **Sin × propio:** solo 2 videos tienen > 7 días; la mediana es el promedio de los dos y el ×1,79 / ×0,21 de `ideas` no mide nada (n = 2). Se comparan vistas a la misma edad.
+- **Fuga:** antes del 10 % del video se va del 44 al 67 % según el video (Herobrine 44, Far Lands 46, 281 Trillion 51, 13 Mobs 67 con 22 vistas). Far Lands cae de 54 a 43 % justo en la explicación técnica (1:00-1:24).
+- **La entrada directa es una HIPÓTESIS:** 13 Mobs ya abría con el puesto 13 en el segundo 0 y todavía no muestra mejora. Releer su curva con más vistas antes de cerrar el gancho del 5.º.
+- **Tráfico:** sugeridos 59,8 %, inicio 36,7 %, búsqueda 0,6 % (no sirve para elegir tema). Nos sugieren junto a Spawn Chunk («What If Herobrine Was
+  Protecting You?»), Azpect, PrestonPlayz y videos de teorías y cosas borradas. **La tele es el 48 % de las vistas** y lo que más retiene: letra grande.
+- **Duración:** de 9:58 a 12:20 todos dan 178-214 s de media. Alargar no ha dado más minutos vistos.
+
+### Fuera
+| Señal | A favor | En contra |
+|---|---|---|
+| **Objetos con secreto** (1 canal comparable) | Bubu [192 Item Secrets](https://youtu.be/3tvu01bvHoI) ×3,74 (200 k en 14 d, 20 min) y [69 Item Myths](https://youtu.be/_1hr1PKR-c0) ×1,49; sus listas de secretos generales van de ×0,34 a ×1,51, con una de ×4,41. ItzMyth, más viejos: [UNOBTAINABLE Items](https://youtu.be/obI4mgUDTps) ×8,70 y [ILLEGAL Items](https://youtu.be/tkV-AL36Yq4) ×6,21 (abril) | Prism [276 Item Secrets](https://youtu.be/e0XrHbyX2nE): 592 k, pero 88 min y ×0,79 contra sus otros 4 largos. ItzMyth «RAREST Items» ×0,83 y «65 ILLEGAL Items» ×0,13 (13-dic). Knuxy «120 Creepy Things» ×1,34, la lista más parecida a nuestro ángulo. **Hay señal de TEMA (objetos), no de FORMATO (pocos puestos + inquietante)** |
+| **Ancient City / Warden / almas** | CubeMoai (933 subs) [The Ancient City Portal Was Never Broken](https://youtu.be/TXDKvbdTb_4) 649 k en 7 min, ×416, y [The Warden Was Once a Singer](https://youtu.be/9bn62uNiL8U) ×17,4 · The Games Professor (725 subs) [Why Are Souls Everywhere?](https://youtu.be/HRc3-aZqevg) ×4,38 y [Sculk](https://youtu.be/jHCM2sdZ-Pw) ×2,83 | pico en noviembre: CubeMoai bajó a 27 k y 11,5 k, y The Games Professor a 4-34 k. Anqes «The Dark Truth About Minecraft's Ancient City» (19-dic): 6 294 vistas (dato de la revisión). Casi todo es teoría de fans |
+| The Sift (dimensión nueva) | acetwothree [Why the Sift Is Terrifying](https://youtu.be/2lYZqYWiSho) ×22,3 · TheWitherKing [The Sift SOLVES Wardens](https://youtu.be/LOSjmUNAm-I) ×8,19 | empuje de anuncio (Minecraft LIVE, 26-sep-2026; sale en 2027); no prueba demanda de la Ancient City |
+| **Mitos y misterios** (más canales comparables) | Knuxy [49 Myths That Are Real](https://youtu.be/VUYFvodo-5I) ×6,55 (ES ×8,86, BR ×2,20, mismo video) · TechyCraft [SCARIEST Myths](https://youtu.be/VqmfupcmV-U) ×1,60 · Bobicraft [Herobrine VIAJERO DEL TIEMPO](https://youtu.be/NL2IsH6J5fs) ×2,69 · Kan [Strange House](https://youtu.be/j_gep_Y1x2Q) ×8,96 | hay que comprobar cada mito en el juego |
+| Lo que Mojang quitó | Smart Sheep [32 Things](https://youtu.be/-yDy13GMzjg) ×7,35 · ItzMyth [DELETED Blocks](https://youtu.be/8rZ4B79RErc) ×6,86 · Blockbeard [Every Item Removed](https://youtu.be/3dQ2pw1ubQ4) 160 k (2 largos: sin × útil) | saturado; Skip the Tutorial ×0,25 |
+| Un dato por mob | Knuxy [EVERY Mob](https://youtu.be/AJk8j2PpxVs) ×21,0 · Backiee [Every Mob](https://youtu.be/QUO7gm9gjCY) ×1,94 | respalda el video del 29-dic; no repetir mobs ya |
+
+- **En español NO hay hueco demostrado:** solo de objetos casi no hay (Cloudy [41 curiosidades de cada comida](https://youtu.be/M_k-WC7YCaw), 90 k, ×0,66), pero de curiosidades sí: KevinPhew
+  [100 Cosas](https://youtu.be/n36JpVRkLek) 1,39 M ×3,70 · NeoRafake [60 Cosas](https://youtu.be/2JzjSovjRk8) 411 k ×0,81. El canal es en inglés: no pesa en la elección.
+
+### La fórmula del cruce
+**Lista de OBJETOS Y BLOQUES con un dato INQUIETANTE y real en cada uno; el número sale del conteo final.** Es una APUESTA por continuidad (se cambia solo la familia,
+mobs → objetos), no la señal más fuerte de fuera. Lo nuestro solo sugiere que jala el nombre famoso con inquietud (Herobrine).
+- **Dos filtros por puesto:** (a) el jugador lo ha tenido en la mano o lo ve en una partida normal; (b) el dato inquieta, no solo es curioso. Más §R46: ¿lo sabía el jugador normal?
+- **Duración ~10 min.** 13 Mobs gastó ~49 s por puesto: con 9 puestos hacen falta ~65 s en cada uno, con demostración, no relleno. No se alarga hasta tener retención media ≥ 40 %.
+- **Título:** número real + «Minecraft» + cosa conocida + 1 palabra en MAYÚSCULAS. **Miniatura:** UN objeto enorme con algo humano y 2-3 palabras, sin parecerse a la de 13 Mobs; ≥ 1 con Atlas en la A/B.
+- **Primer minuto:** entrada directa con prueba (sonido, texto traducido, archivo), sujeta a releer la curva de 13 Mobs. Ninguna explicación técnica antes del minuto 2.
+- **Cada puesto se DEMUESTRA,** nombres de la versión inglesa, Atlas voxel ≥ 50 % y pista de audio en español nuestra.
+
+### Evitar
+- Cacería técnica y títulos que abren con una cifra abstracta (281 Trillion). «This is the hidden history of…» y 40-60 s de introducción.
+- Mobs otra vez, lista genérica de «lo que Mojang quitó», y datos que se ven jugando (§R46).
+- Repetir lo ya contado: conejo «Herobrine» del cuadro Wasteland y disco 13 (`mc_herobrine`), Skull on Fire (`mc_pack_seed`), pecho del Warden, mensaje del
+  axolotl, galleta del loro y mecha de TNT = siseo del creeper (`mc_mobs_secretos`). Nada de música de C418/Lena Raine (tampoco el disco 11).
+- Presentar teoría de fans como dato oficial. Juzgar un video del canal a los 2 días: Herobrine y Far Lands subieron después.
+
+### Comentarios
+- **Usar (2; no se llega al mínimo de §R18 y no se inventa):** gracias a **@KeraunTheKingGaming** (`UgynnldniB3ywg2zlkh4AaABAg`, 28-dic, «Bros gonna get 10ksubs in under 3 months»), con
+  remate y pedido de suscripción · **@peaceboyjohn4204** (`Ugwqdlq5YfZB7HVX9v94AaABAg`, 30-dic, «HE IS REAL you Idiots»): broma amable a su favor, nada ácido, porque podría ser menor (§R18); si no queda bien, fuera.
+- **Corregir:** nada. Única queja: la voz IA (@Foxitee3, ya contestada en `mc_farlands`) → se le reporta a Edson. No hay sugerencias de tema.
+- Releer antes de `voz` y correr `python fab.py yt repetidos <v>`; estos ya no saldrán como «NUEVOS»: tomarlos por id.
+
+### 3 temas (1 con condición; relevo, el 2)
+**1. Objetos con un secreto oscuro — RECOMENDADO SOLO SI SALEN ≥ 9 PUESTOS · ~10 min**
+- Nuestra: 13 Mobs (mismo formato, 66 vistas a 2 d, sin madurar). Fuera: Bubu ×3,74 y ×1,49; en contra, ItzMyth ×0,13 y ×0,83, Prism ×0,79.
+- **Variable única:** la familia (mobs → objetos). Títulos (con el número real): «9 Minecraft Items With a DARK Secret Inside» (43) · «9 Minecraft Items Hiding Something DISTURBING» (45).
+  Descartados: «13 Minecraft Items Hiding DISTURBING Secrets» (el del 29-dic con una palabra cambiada) y «…You Use EVERY Day» (falso con esta lista).
+- **Puesto firme, 1: mesa de encantamientos** (solo Java). Exacto: seis palabras de la lista vienen de la plegaria a Cthulhu; salen de 3 a 5 palabras al azar, junto a «baguette», y no cambian el
+  encantamiento. Dato muy difundido: no va de gancho ni de n.º 1, y con otra animación que la del axolotl.
+- **Candidatos fuertes, 4** (leídos en minecraft.wiki el 31-dic; falta segunda fuente, prueba en el juego y §R46): **respawn anchor** (su sonido ambiente es el del portal del Nether al revés) · **cabezas** (al romperlas
+  sueltan las partículas de soul sand) · **carved pumpkin** con Curse of Binding (en Hardcore, puesta para siempre) · **disco 5** (lleva sonidos de Endersent y Enderman de Minecraft Dungeons; revisar derechos antes de que suene).
+- **Candidatos flojos, 5** (más curiosos que inquietantes): conduit que se abre como un ojo · nautilus shell como resto de un animal dado por extinto en un artículo oficial viejo · suspicious stew por los lirios venenosos ·
+  poisonous potato y su toxina real · cuadro Skull and Roses, que en el original tiene a una mujer en un sillón.
+- **Fuera:** petrified oak slab (solo por comandos en Java; rareza técnica). **Solo con historia:** cuadros Earth/Wind/Fire/Water (autor desconocido; según Helen Zbihlyj, de un mapa promocional de MINECON 2012 o 2013
+  sin metraje; no se colocan en survival) y sculk shrieker (laringe humana; pide Silk Touch).
+- **Condición:** 15-18 candidatos con fuente antes de `nuevo`. Con menos de 9 buenos, este tema no va el sábado; no se rellena.
+
+**2. El cuarto secreto de la Ancient City — RELEVO · 10-11 min**
+- Nuestra: mismo molde que Herobrine (5 866 vistas a 13 d), un solo misterio conocido; en contra, Far Lands (759 a 10 d), que también era un lugar. Fuera: CubeMoai ×416 (canal de 933 subs) y ×17,4; The Games Professor ×4,38 y ×2,83.
+- **Variable única:** el sujeto, de una leyenda a un lugar vivo del juego. Títulos: «The SECRET Room Under Minecraft's Ancient City» (46) · «What Mojang HID Under Minecraft's Ancient City» (46). Sin número de pistas hasta tenerlas comprobadas.
+- Leído en minecraft.wiki: puerta escondida bajo el centro, distinta en las 3 variantes (en una solo abre la vibración de comer o beber), y un sótano con 3 circuitos (target, lectern y repetidor). El marco de reinforced deepslate
+  es contexto, lo ve todo el mundo. El vínculo con The Sift es teoría: su página de la wiki no menciona al Warden ni a la ciudad.
+- Riesgo: el pico fue en noviembre y falta material comprobado para llenar 10 min.
+
+**3. Mitos que resultaron ciertos — 6.º video · 10-12 min**
+- Nuestra: Herobrine, la única prueba propia de misterio. Fuera: Knuxy ×6,55 (EN) y ×8,86 (ES), Bobicraft ×2,69, TechyCraft ×1,60. Es la señal con más canales comparables.
+- **Variable única:** de UNA leyenda a varias. Títulos (número provisional): «9 Minecraft Myths That Turned Out to Be REAL» (44) · «9 Minecraft Myths Nobody Believed Were REAL» (43).
+- Filtro: cada mito necesita versión, código o declaración oficial; ninguno comprobado todavía, y hay que probarlos en el juego.
+
+### Hipótesis siguiente
+- **A probar:** si el objeto gana al mob con el mismo molde, a la misma edad (2, 4 y 7 días). Referencias: Herobrine ≈ 1 700 a ~4 d, 1 819 a ~5 d y ≈ 3 170 a ~7 d; Far Lands 135 a ~4 d y 280 a ~6 d.
+- **Riesgo aceptado:** se repite lista antes de leer la primera (toca el 5-ene). **Vara:** superar a Far Lands no basta. La lista se repite solo si se acerca a Herobrine a la misma edad o si retiene igual o más (≥ 56 % al 10 % y ≥ 27 % a la mitad);
+  si no, pasa a «Evitar» y el 6.º vuelve a UNA leyenda o a los mitos.
+- **Fila (31-dic 17:30):** `tes_desaparecidos` (dom 3), `wow_atajos` y `cod_armas_secretas` (lun 4) y `er_gideon_atrocidades` (mar 5) compiten por la GPU y son canales prioritarios. Si el 5.º no cabe el sábado, se recorre su hueco; no se baja el Atlas ni la calidad.
+- **Pendiente:** A/B de las 4 miniaturas (2-ene, Studio). En `canales/mapped_in_blocks.json`, `@PrismMC` y `@Crescendex` apuntan a canales vacíos; el bueno de Prism es `UCHhaGTJK_js9BRd5UEiTFwg`.
+
+---
+# HISTORIAL (lo de abajo ya no es la fórmula vigente, aunque su título lo diga)
+
 ## DECISIÓN DE EDSON (27-dic-2026): el 4.º video es una LISTA
 «Hay que calarle con una lista»: volver al formato top/lista que funciona en los otros canales. Manda sobre la fórmula del 23-dic.
 Dato (métricas del 24/25-dic, mediana de vistas por video público, sin Shorts): Tamriel listas 14 319 (13) contra otros 4 975 (2) ·
@@ -96,3 +190,6 @@ lo que TODO jugador reconoce por su nombre; la cacería técnica no arranca en u
 - El dato se DEMUESTRA (el sonido suena solo, el archivo se compara, el texto se traduce), no solo se cuenta.
 - Título EN: número + «Minecraft» + cosa conocida + 1 palabra en MAYÚSCULAS. Primer caso: `mc_mobs_secretos`.
 - Leer la curva a los 7 días contra Herobrine: si el salto por puesto se ve en la retención, repetir formato (bloques, estructuras, objetos).
+
+## Tema del 5.º video (31-dic-2026)
+`mc_ancient_city` «What Mojang HID Under Minecraft's Ancient City» (sáb 2-ene 8:00): investigación de UN lugar con hilo (puerta → llave → cuarto → quién vivió ahí → nombre interno), sustituye a la lista de objetos (1 puesto firme de 9). A medir a 7 días contra Herobrine (historia con hilo) y 13 Mobs (lista).

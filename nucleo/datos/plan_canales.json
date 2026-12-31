@@ -1,5 +1,5 @@
 {
- "_nota": "Fechas ACORDADAS (31-dic-2026): mandan sobre el hueco automatico del ciclo en el calendario de la PC y del celular (estadisticas.con_plan). video = carpeta; sin video = apartado para un tema por decidir. Lo pasado y lo ya publicado o programado se ignora solo.",
+ "_nota": "Fechas ACORDADAS (31-dic-2026) de videos que YA se estan haciendo. Edson, 31-dic: el calendario ensena cuando LE TOCA a cada canal segun su ciclo, asi que aqui NO se apartan fechas sin video (con_plan las ignora). Lo pasado y lo ya publicado o programado se ignora solo.",
  "radio_yermo": [
   {
    "fecha": "2027-01-02T18:05:00Z",
@@ -8,36 +8,36 @@
  ],
  "cronicas_warcraft": [
   {
-   "fecha": "2027-01-03T15:00:00Z",
+   "fecha": "2027-01-01T15:00:00Z",
    "video": "wow_premios_ocultos"
   },
   {
-   "fecha": "2027-01-07T15:00:00Z"
+   "fecha": "2027-01-04T15:00:00Z",
+   "video": "wow_atajos"
   }
  ],
- "nadie_lee_la_mision": [
+ "cronicas_tamriel": [
   {
-   "fecha": "2027-01-04T18:00:00Z",
-   "video": "novela_vancleef",
-   "titulo": "La hija de VanCleef (capítulo 2)",
-   "progreso": 0.95,
-   "etapa": "Revisión final"
+   "fecha": "2027-01-03T18:07:00Z",
+   "video": "tes_desaparecidos"
+  }
+ ],
+ "cronicas_cod": [
+  {
+   "fecha": "2027-01-04T19:00:00Z",
+   "video": "cod_armas_secretas"
+  }
+ ],
+ "mapped_in_blocks": [
+  {
+   "fecha": "2027-01-02T14:00:00Z",
+   "video": "mc_ancient_city"
   }
  ],
  "runa_caida": [
   {
    "fecha": "2027-01-05T18:00:00Z",
-   "titulo": "Tema en investigación"
-  }
- ],
- "cronicas_tamriel": [
-  {
-   "fecha": "2027-01-06T18:00:00Z"
-  }
- ],
- "cronicas_cod": [
-  {
-   "fecha": "2027-01-08T19:00:00Z"
+   "video": "er_gideon_atrocidades"
   }
  ]
 }

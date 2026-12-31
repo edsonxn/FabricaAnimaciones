@@ -1,0 +1,60 @@
+# What Mojang HID Under Minecraft's Ancient City — ESTADO
+<!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
+- canal: mapped_in_blocks · sáb 2-ene-2027 8:00 CDMX (14:00Z)
+- estilo: secuencia_yt (gameplay de YouTube por beat + apoyos + 3 MG + Overgear) → doc: docs/estilo_secuencia_yt.md
+- etapa: <guion | voz | beats | busquedas | bajar n/N | armado | música | verificado | subido | publicado>
+- siguiente: <el paso exacto que sigue, con comando>
+
+
+## Sesiones (plan de tramos · «continúa el video <alias>» retoma aquí · protocolo docs/sesiones.md)
+- alias: <frases con las que el usuario nombra este video>
+- vista previa: <¿ver el principio antes de seguir? p. ej. «tras el min 1», «cada tramo», «solo al final»; render: `python fab.py <v> video --hasta <s>`>
+- leer al empezar: <archivos además de este ESTADO.md: guía del kit, plan de tomas…>
+| # | Tramo | Estado | Nota |
+|---|---|---|---|
+| 1 | <guion, voz, tiempo + kit + escenas …> | ⏳ siguiente | <plan propuesto al usuario y elegido por él> |
+| 2 | <cierre: sfx → mezcla → render → final → verificar → miniatura → youtube.json> | pendiente | |
+
+## Decisiones del episodio (preguntadas al usuario al empezar)
+- duración total: · puestos de la lista: · vía de Overgear (M+/raids/PvP/leveling):
+- Runa/Tamriel: campaña de suscripción en el guion (cifra real, meta, ~75 %): docs/estilo_secuencia_yt.md § CAMPAÑA
+- REGLA DE ORO: leer docs/estilo_secuencia_yt.md § REGLA DE ORO antes de `efectos.py` (todas las capas suman); `fab.py <v> chequeo` antes de renderizar
+
+## En curso (checkpoint por si la cuenta se agota: docs/sesiones.md §6; bórralo al cerrar el tramo)
+- (qué estás haciendo · archivos que tocas · qué falta · comando largo lanzado y hora)
+
+## Hecho
+- (guion, voz, beats, busquedas, clips bajados, armado... con cifras)
+
+## Falta
+- [ ] ...
+
+## Cómo retomar (comandos)
+```
+python fab.py estado <video>
+python fab.py <video> bajar           baja lo que falte (rehacer: bajar 12,15 --rehacer | --q "otra búsqueda")
+python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
+```
+
+## Archivos clave
+- `guion.py`, `beats.json`, `busquedas.json`, `fuentes.json` (de dónde sale cada clip), `medios/`, `salida/creditos.txt`
+
+## Lecciones de este video (solo lo no obvio)
+- ...
+
+## Cierre (regla del 12-oct-2026)
+- [ ] subido y PROGRAMADO en el hueco del canal sin preguntar (regla 20-oct), miniatura y registrado (`canales/<alias>.json`, BITACORA)
+- [ ] HALLAZGOS y mejoras documentados en el manual/estilo (ver CLAUDE.md «CIERRE DE VIDEO»)
+
+## Decisiones sin el usuario
+- 31-dic: tema = la Ciudad Antigua y su cuarto secreto (relevo de la investigación R45; la lista de objetos solo tenía 1 puesto firme de 9). Meta: sáb 2-ene 8:00 CDMX (14:00Z).
+- 31-dic: un solo comentario usado (Keraun); el de peaceboyjohn queda fuera, no venía al caso.
+
+## En curso
+- ◐ guion EN escrito y cotejado (95 frases, ~11 min) → voz Alex → seleccionar/idioma/tiempo → tomas vóxel con los planos reales (≥ 50 %) ∥ clips ∥ efectos (≥ 3 nuevos) ∥ miniaturas ∥ pista en español
+
+## Animaciones nuevas (R48), en `nucleo/mg_mc_ciudad.py` (31-dic, hoja `previews_mg.jpg`, sin textos cortados)
+- `dial` (llave_0-1) · `horno` con la resta 8-7=1 (llave_3-5) · `archivos` con los planos reales (casas_1-2) · `perdida` (marco_6-7) · `notas` (portal_2) · `codigo` (nombre_2-4).
+- `doblaje_es/textos_es.json` ✔ 95 frases (se edita en `_textos.py`). Falta grabar con Alex y ajustar a `huecos.txt` cuando haya tiempos.
+- Clips: `_tramos.txt` (7 videos) baja solo después de los de Tamriel (`_bodega.log`).
+- SIGUE: voz revisada (`_sel.log`) → `efectos.py` → clips → promesas → mezcla → chequeo → MASTER el vie 1-ene.

@@ -18,8 +18,10 @@ VOZ = dict(motor="elevenlabs", voice_id="HNSF1CTQmub252yhXROX",   # 16-dic: el P
            referencia=r"C:\chatterbox_voices\RemyOriginal_applio.wav")
 
 FONETICA = {}   # ElevenLabs: escritura normal
-CER_MAX_POR_FRASE = {}
-TAIL_MAX_POR_FRASE = {}
+# 31-dic: cotejadas a mano con lo que oyó Whisper; solo cambian nombres propios (Arathi/Arati, pOLroma/Paul Roma, Zippie/Sipi…), z/s y números
+CER_MAX_POR_FRASE = dict(gancho_1=.028, p10_1=.014, p10_2=.013, p9_1=.035, p9_6=.077, p8_0=.016, p8_1=.028, p8_4=.017, p7_5=.02, p7_6=.017,
+                         p6_1=.026, p4_2=.023, p3_0=.027, p2_2=.034, p2_4=.03)
+TAIL_MAX_POR_FRASE = dict(p6_3=1.01, cierre_2=1.14)   # termina hablando hasta el final; texto idéntico
 
 SECUENCIA = dict(
     fuente="yt",
@@ -204,7 +206,7 @@ ESCENAS = [
         "Un silbato, un ogro cocinero, un sacerdote en paracaídas y una nota debajo de un puente. Todo eso ya estaba ahí.",
         "Y una corrección mía: en otro video dije que nadie había terminado el secreto del Dawn Waker. Ya lo resolvieron, y hacen falta cinco jugadores con el mismo anillo. Si quieres verlo completo, pídelo.",
         # com: Ugy_11G3ke9kKdm28FZ4AaABAg @juansandoval2735 (gracias 4)
-        "Juan Sandoval escribió: mira, mamá, salí en el video. Era broma. Ahora ya no, Juan. Gracias, y saludos a tu mamá.",
+        "Juan Sandoval escribió: mira, mamá, salí en el video. Lo dijo de broma, y aquí está, saliendo en el video. Gracias, Juan, y saludos a tu mamá.",
         "Dime cuál vas a buscar primero, y qué mensaje dejarías tú debajo de ese puente.",
         "Y si conoces un premio escondido que no salió hoy, suscríbete y escríbelo. De ahí sale la próxima lista.",
         "Nos vemos en la próxima crónica. Y nos vemos en Azeroth.",
@@ -232,7 +234,21 @@ TRANSICIONES = [("continua", 0.1)] * (len(ESCENAS) - 1)
 LYRIA = dict(   # OST del juego con musica_wow.py (§R19): nunca Lyria. Los tramos se eligen al armar la musica.
     estilo="Epic fantasy orchestral underscore like a classic high-fantasy MMORPG soundtrack, instrumental only, no vocals.",
     escenas={},
-    tramos=[],
+    # 31-dic: un tema por zona, de los ya bajados (Teldrassil → Feralas, Cuna del Invierno → Dun Morogh, Roca Negra → Garganta de Fuego)
+    tramos=[
+        (['gancho'], 'Legends of Azeroth'),
+        (['p10'], 'Vallefresno'),
+        (['p9'], 'Elwynn'),
+        (['p8'], 'Mulgore'),
+        (['p7'], 'Humedales'),
+        (['p6'], 'Baldíos'),
+        (['p5'], 'Feralas'),
+        (['p4'], 'Garganta de Fuego'),
+        (['p3'], 'Trabalomas'),
+        (['p2'], 'Dun Morogh'),
+        (['p1'], 'Garganta de Fuego'),
+        (['cierre'], 'Legends of Azeroth'),
+    ],
 )
 
 # --- VOZ: UNA sola, el Profeta, en todo el video (el usuario, 9-dic, desde oro_60)

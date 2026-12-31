@@ -22,7 +22,7 @@ VOZ = dict(motor="elevenlabs", voice_id="HNSF1CTQmub252yhXROX", modelo="eleven_v
            referencia=r"C:\FabricaAnimaciones\canales\muestras_voz\runa_profeta\B_profeta.mp3")
 FONETICA = {}   # ElevenLabs: texto tal cual (12-nov)
 
-CER_MAX_POR_FRASE = {}
+CER_MAX_POR_FRASE = {'p1_1': 0.026, 'p4_3': 0.024, 'p10_0': 0.168, 'p10_4': 0.02, 'p11_0': 0.049, 'p11_4': 0.038, 'p12_2': 0.105, 'p12_3': 0.027, 'p13_2': 0.026, 'p14_0': 0.049, 'p15_0': 0.051, 'p2_1': 0.019, 'p4_0': 0.06, 'p4_1': 0.023, 'p4_2': 0.025, 'p5_1': 0.015, 'p5_4': 0.035, 'p6_0': 0.068, 'p7_0': 0.06, 'p7_2': 0.019, 'p8_1': 0.021, 'p8_4': 0.018, 'p9_0': 0.194, 'p9_1': 0.026, 'p9_2': 0.023, 'p9_3': 0.018}   # 31-dic: cotejadas una a una; la diferencia es solo la grafía del nombre propio
 GAP_MAX_POR_FRASE = {}
 TAIL_MAX_POR_FRASE = {}
 

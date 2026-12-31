@@ -66,4 +66,94 @@ Los ahorros **no se suman**: 1, 2 y 3 se enciman (menos OCR en la fila = menos h
 - **`ocr_al_carril.patch`: NO por ahora.** Afloja el candado de la fila y el OCR pide hasta 5,5 GB, justo la memoria que limita al turbo. Volver a verlo con VanCleef terminado.
 - **`panel.patch`: pendiente**; `panel.py` pide reiniciar el panel y ese no se detiene. Entra cuando se reinicie por otra causa.
 - **`carril.patch`: pendiente** de medir si el render mejora.
+- **`idioma_solo.patch`: APLICADO** el 31-dic (revisión de una sola frase: el json conserva lo ya medido).
 - **Fábrica PC, Rayo y PuenteTV:** los decide Edson.
+
+- **31-dic, pendiente (con la fila VACÍA):** en `orden_fila.criterio`, entre los que tienen paso debe ir primero el que sale antes (`hasta`), no el que llegó antes. No cambiarlo con turnos formados: los viejos ya cargaron la regla anterior y dos podrían esperarse uno al otro.
+
+## Ronda 2 (31-dic, 11:12)
+Solo lectura; nada formado en la fila, nada de tarjeta, nada aplicado. Una medición mía se pasó a ~60 s de procesador por un cálculo torpe y se cortó sola; ya corregida (5 s). Medidores nuevos: `R/ritmo_tomas.py <videos>` y `R/fila_sin_tarjeta.py [días]`.
+
+### Horas [M], sin las noches suspendidas
+| | 24 h previas | últimas 24 h |
+|---|---|---|
+| PC despierta | 13,6 | 13,4 |
+| render 3D | 6,1 | 6,4 |
+| render de video (el de hoy aún no cuenta) | 1,2 | 0,0 |
+| verificar / chequeo | 0,7 | 0,3 |
+| revisión de idioma | 0,2 | 0,2 |
+| seleccionar | 0,1 | 0,4 |
+| montaje y efectos | 0,4 | 0,1 |
+
+**Un día no compara producción** (son videos distintos). Lo que sí se compara:
+
+| Qué | Ronda 1 | Ahora | |
+|---|---|---|---|
+| Hueco entre turnos, mediana | 35 s | 8 s | [M] desde el 30-dic 17:00 |
+| Hueco limpio por día | 44-51 min | 4-11 min | [M]; menos de un día de datos |
+| Repetir la revisión de idioma (`wow_premios_ocultos`) | entera cada vez | 191 s la 1.ª, luego 30, 30 y 24 s | [M]; primera vez en producción real |
+| OCR del chequeo | 1153-1284 ms/cuadro | ~780 ms/cuadro (923 cuadros, ~12 min) | [M] por horas de archivo; otro video y otra carga |
+
+### 1. El turbo casi no ayuda en las tomas de Warcraft
+| Tomas ≥ 240 cuadros | s por cuadro (mediana) | |
+|---|---|---|
+| Hoy, turbo × 4 (12 tomas) | 0,238 | 470 s de toma/h |
+| Hoy, turbo × 2 (P10B) | 0,250 | 479 |
+| Hoy, un navegador (P9B: el turbo falló y se rehízo) | 0,224 | 536 |
+| `wow_oro_1_30`, un navegador (22 tomas) | 0,261 | — |
+| `wow_bandas_9dic` / `wow_16dic`, sin capa `pro` | 0,053 / 0,067 | ~2000 / ~1800 |
+
+- Las 14 tomas de hoy: 198,6 s de video en 1503 s = 476 s/h; contando arranques, 1688 s = 424 s/h. El intento fallido de turbo en P9B costó unos 2 min.
+- **Por qué [M]:** con cuatro navegadores la tarjeta va al 70-99 %; con uno iba al ~45 %. Cada navegador se vuelve ~3,5 veces más lento. En VanCleef sí ayudaba porque ahí el tope era el procesador.
+- **De dónde sale el costo [M]:** la capa `pro` (desde mediados de diciembre) dibuja la escena entera **24 veces por cuadro** (`muestras=24`). Las tomas de WoW cuestan ~4 veces más que antes de ella. Es calidad pedida, no un error.
+- Son tomas distintas: no hay la misma toma medida de las dos formas. `R/prueba_muestras.py` compara 24, 16, 12 y 8 muestras en tiempo e imagen (≈ 2 min de tarjeta, sin correr).
+
+### 2. La fila tomada por trabajo que no usa la tarjeta (el hallazgo mayor)
+| | 7 días | 20 días |
+|---|---|---|
+| Imagen del MASTER | 5,3 h | 19,1 h |
+| Verificar + chequeo | 5,7 h | 16,5 h |
+| Montaje y efectos | 3,3 h | 6,2 h |
+| Mezcla | 0,8 h | 2,3 h |
+| **Todo junto, sin nada de tarjeta a la vez** | **12,3 h** | **39,4 h** |
+| De eso, con un render 3D formado esperando | **11,3 h** | 22,3 h |
+
+Durante esas horas la tarjeta marca 30-36 %, lo mismo que en reposo (34 %). Ahora mismo pasa: el MASTER de Warcraft lleva el procesador al 100 % y hay 9 turnos esperando, varios con más de una hora.
+
+### 3. Cuánto esperó cada video (desde el 30-dic 17:12, 7,4 h despierta) [M]
+| Video | Turnos con espera | Reloj esperando | La mayor |
+|---|---|---|---|
+| novela_vancleef | 25 | 224 min | 106 min |
+| wow_premios_ocultos | 34 | 91 min | 22 min |
+| fo_misiones_crueles | 16 | 35 min | 11 min |
+| gta_short_3612 | 5 | 33 min | 20 min |
+| novela_orcos | 1 | 19 min | 19 min |
+| tes_desaparecidos | 2 | 4 min | 4 min |
+
+Solo cuentan los que ya arrancaron; los 9 formados no están. De los 129 min de fila de hoy, 93 fueron de tarjeta. El resto: chequeo 12,8, ffmpeg 9,5, `personas.py` 6,3, `exporta.py` 5,6, efectos 4,6, y otros.
+
+### 4. Chequeo + mezcla: qué se repitió
+- **Chequeo, 770 s:** ~12 min fueron el OCR de 103 clips y ~40 s los detectores. **No se repitió nada:** era su primera lectura («0 ya leídos»). Los clips estaban listos desde las 9:47, una hora antes. Las siguientes pasadas usan la caché.
+- **Mezcla, 55 s; efectos sin montaje, 11 s.** Nada que ganar.
+- **Lo que sí se rehace entero es la hoja de efectos:** 117 s a las 10:44 y 147 s a las 11:03, los 177 efectos en un solo hilo. No guarda caché. `FAB_FX_TRAMO=a-b` ya permite rehacer solo un pedazo.
+
+### Parches propuestos, SIN aplicar
+| Parche | Qué | Ahorro | Riesgo |
+|---|---|---|---|
+| `R/carril_sin_tarjeta.patch` | Deja que la imagen del MASTER, efectos, chequeo y mezcla vayan en `carril_cpu.py`, a la vez que un trabajo de tarjeta. Whisper, voz, `verificar`, `final` y el Atlas siguen en la fila | techo 11,3 h/sem [M]; realista 4-7 h [E] (no cubre `verificar`) | **Medio-alto:** toca `turno.py`, `guardian_gpu.py`, `carril_cpu.py` y el candado. Los dos trabajos se frenan: el procesador ya va al 100 % y un render pierde ~20-25 % así. RAM: +5 GB del MASTER. Probado solo con tablas inventadas (9 de 9), nunca con procesos reales. Meterlo con la fila vacía y el guardián reiniciado. Lanzar `python` directo, no por `bash` (se pierde la cadena de padres). Si falta la revisión de idioma, el chequeo llama a Whisper y el guardián lo puede congelar. `FAB_CARRIL_VIDEO=0` = como antes |
+| `R/idioma_solo.patch` | `--solo` deja `voz/idioma.json` con UNA frase y el chequeo dice «OK 1 frases». **Pasó hoy.** Con el parche conserva las demás | 0 h: es un hueco de control | Bajo; solo se comprobó que aplica |
+
+`carril_sin_tarjeta.patch` reemplaza a `ocr_al_carril.patch` (no poner los dos).
+
+**`wow_premios_ocultos`, revisado:** su `idioma.json` tiene 1 frase, pero la caché tiene las 81 al día con sus wav y ninguna baja del umbral. La voz está bien; el aviso no lo decía.
+
+### Programas de fondo, ahora en la tarjeta [M, dos lecturas]
+Rayo escondido 13-16 %, PuenteTV 4-6 %, Fábrica PC 3-10 %. La tarjeta estaba a 645 de 3120 MHz, así que a toda marcha pesan bastante menos; cuánto le quitan a un render no está medido.
+
+### No se pudo medir
+La misma toma con y sin turbo, y con menos muestras (piden tarjeta) · cuánto se frenan MASTER y render juntos · la imagen del MASTER de hoy (seguía corriendo: 15 de 21 tramos a las 11:17) · qué parte de «verificar» es chequeo y cuál Whisper.
+
+### Próxima ronda
+1. Con la fila vacía: `R/prueba_muestras.py` y la misma toma con `FAB_TURBO_N` 1, 2 y 4.
+2. Si se aprueba el carril: un MASTER viejo junto a un render de prueba, midiendo los dos.
+3. Repetir `R/huecos.py` con una semana completa.

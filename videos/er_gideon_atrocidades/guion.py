@@ -71,7 +71,7 @@ ESCENAS = [
     {"id": "p5b", "frases": [
         "Ahora, lo justo. Ese fuego lo llevaste tú. Y el juego no dice que Gideon abandonara a nadie.",
         "Pero al otro lado del pasillo hay un herrero que no se quiere ir, y una muchacha que no lo quiere dejar. El hombre que presume de enterarse de todo te habla del edificio, y te habla de sí mismo. De ellos, ni una palabra.",
-        "Erwin nos escribió que, cuando hiciéramos a Gideon, no creía que pudiéramos contar solo cinco. Erwin, tenías razón. Se nos quedó fuera una aldea entera. La de los albináuricos, que arrasaron sus hombres. Esa ya la contamos en otro video. [short pause] Imagínate la lista de alguien que manda eso al banquillo.",
+        "Erwin nos escribió que, cuando hiciéramos a Gideon, no creía que pudiéramos contar solo cinco. Erwin, tenías razón. Se nos quedó fuera una aldea entera. La de los albináuricos, que arrasaron sus hombres. Esa ya la contamos en otro video. [short pause] Si una aldea entera se quedó fuera de la lista, ya te puedes imaginar cómo está la lista.",
         "Más tarde vuelves, y el despacho está vacío. La silla, los libros, y nadie. No se despidió. [short pause] Guárdate esa silla vacía, porque luego vamos a ver adónde se fue.",
     ]},
     {"id": "p4", "frases": [

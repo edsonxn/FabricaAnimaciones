@@ -1,8 +1,8 @@
 # 15 DESAPARECIDOS de Skyrim que NUNCA fuiste a buscar — ESTADO
 - canal: cronicas_tamriel · dom 3-ene-2027 12:07 CDMX (18:07Z); límite del MASTER: sáb 2 en la noche, si no lun 4
 - estilo: secuencia yt § Tamriel → docs/estilo_secuencia_yt.md; Atlas 20-30 % al inicio
-- etapa: guion ✔ · voz ✔ 99/99 y sin otro idioma (los 5 avisos se oyen enteros en español: falsas alarmas) · tiempos ✔ (845,6 s) · clips y pegatinas en curso (31-dic 11:55)
-- siguiente: clips → tomas Atlas (gancho + 15, 14, 13, 11/10, 8) → efectos → música → miniaturas → MASTER
+- etapa: guion ✔ · voz ✔ 99/99 · tiempos ✔ (845,6 s) · efectos ✔ 103 colocados y mirados en su cuadro final · música ✔ · clips y tomas 3D en curso (31-dic 14:50)
+- siguiente: clips → tomas Atlas (gancho + 15, 14, 13, 11/10, 8) → `_QUITA` de efectos.py → miniaturas → MASTER
 
 ## En curso
 **CLIPS Y PEGATINAS (subagente, 31-dic 14:25) — ◐ parcial: 40 de 99 frases con clip visto.**
@@ -29,6 +29,12 @@
 
 - PEGATINAS ✔ 56 miradas a mano (`previews/pegatinas_check.jpg`), 8 comentarios (`com_<id>.png`; Lobb0Alpha en dos: `_b` para `cierre_2`), lugares en `pantallas/` (`previews/pantallas_check.jpg`), mapa original `mapas/skyrim.jpg` (8K en `videos/_atlas_tamriel/mapas/skyrim_8k.jpg`).
 - Nuevas, recortadas del clip: `nota_rota.png` y `carta_glover.png` (`previews/pegatinas_cartas.jpg`). Sin imagen: Grosta. No existen en el juego: Fura y Savela. **NO usar** `graciano.png` ni `graciano_b.png` (hombre vivo que en Skyrim no sale): `graciano_esqueleto` (p5_2) y `graciano_bloodmoon` (p5_3). Isabelle se ve anciana por error del juego. `espada_vinculada` es un ícono con hacha y espada. Leifnarr, Ari, Niels y Firir son cadáveres, sin cara.
+
+## Animaciones nuevas (R48), en `nucleo/mg_tes_casos.py`
+- 6: `caso` (firma: cartel SE BUSCA con sello por puesto) · `hilo` (12, 11, 7) · `anios` (5: 191 rayas) · `diario` (14: 3 399 años) · `gatillo` (2: dos pulsos) · `tablero` (cierre, para captura).
+- Revisión sin GPU: `carril_cpu.py … "cd videos/tes_desaparecidos && python _hoja_efectos.py"` → `previews/ef_1-5.jpg` (31-dic 14:47, sin choques). Falta mirarlos sobre los clips reales con `fx hoja`.
+- `beats.json` = 111 beats ajustados con `_cortes.py`: NO volver a correr `beats`.
+- Música: `armar_musica_ost.py` lee las pistas de `tes_seguidores_nunca` y `tes_enemigos_mal` (no borrar esos `audio/ost`).
 
 ## Sesiones
 - alias: «continúa el video de los desaparecidos de Skyrim»

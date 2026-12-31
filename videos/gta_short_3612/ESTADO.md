@@ -56,3 +56,4 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 - 31-dic 11:50: **b_2 corregida**: decía «wake up outside your house»; gta.wiki y el gameplay (K5QPdfXQjrc 19:46) dicen que despiertas EN tu refugio → «back home». Regrabada; la vieja en voz/_v1. El largo en pausa gta_secretos_leonida dice lo mismo («afuera de tu casa», guion.py:109): corregirlo al retomarlo.
 - 31-dic: Atlas = 39 % (> 30 %) y T3 después del 70 %: se le dijo a Edson antes de hacerlo (~36 %); los Shorts no llevan ese candado al subir. Sin promesas.md (tampoco se exige en Shorts).
 - 31-dic: Studio SÍ acepta pistas de audio y portada propia en un Short; miniatura por idioma NO (botón gris).
+- 31-dic 14:50: pistas propias es/de/ru PUBLICADAS en Studio; YouTube dobla solo otros 18 idiomas («Publicando…»).

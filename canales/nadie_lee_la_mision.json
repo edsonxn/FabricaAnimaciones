@@ -28,9 +28,9 @@
     "zona": "America/Mexico_City",
     "hora_local": "12:00",
     "utc": "18:00",
-    "ciclo_dias": 4,
+    "ciclo_dias": 5,
     "separacion_min_horas": 48,
-    "nota": "29-dic-2026: Edson lo confirma («mejor si dejalo cada 4»). 26-dic-2026: un video cada 4 días por decisión de Edson («quiero que haya video cada 4 dias en ese canal»); antes, 14 días provisional. Hora por revisar con Studio tras 2-3 episodios."
+    "nota": "31-dic-2026 (Edson: «pongamos 1 video cada 5 días»): un capítulo cada 5 días, antes 4. 29-dic-2026: Edson lo confirma («mejor si dejalo cada 4»). 26-dic-2026: un video cada 4 días por decisión de Edson («quiero que haya video cada 4 dias en ese canal»); antes, 14 días provisional. Hora por revisar con Studio tras 2-3 episodios."
   },
   "alta": {
     "fecha": "2026-12-21",
@@ -55,7 +55,7 @@
       "titulo": "Mataste a VanCleef y NADIE te avisó de la niña",
       "subido": "2026-12-31",
       "visibilidad": "private",
-      "programado": "2027-01-04T18:00:00Z",
+      "programado": "2027-01-01T18:00:00Z",
       "formato": "episodio 2 de la serie de ficción, 11:56, actuado en 3D, una voz diseñada por personaje, 15 capítulos",
       "prueba": "miniaturas A/B/C (salida/miniatura.jpg, ab_atlas.jpg, ab_mision.jpg)"
     }

@@ -7,9 +7,9 @@
     "zona": "America/Mexico_City",
     "hora_local": "13:00",
     "utc": "19:00",
-    "ciclo_dias": 3,
+    "ciclo_dias": 4,
     "separacion_min_horas": 72,
-    "nota": "13:00 CDMX = 19:00 UTC (MX 13:00, CO 14:00, AR 16:00, ES 20:00 en invierno / 21:00 en verano): decisión del usuario del 11-nov-2026 para cubrir también a España a buena hora (antes 18:00 CDMX). Ciclo de 3 días. AJUSTABLE por Claude con datos: docs/publicacion.md § «Frecuencia y hora».",
+    "nota": "31-dic-2026 (Edson: «súbele 1 día a su ciclo»): un video cada 4 días, antes 3. 13:00 CDMX = 19:00 UTC (MX 13:00, CO 14:00, AR 16:00, ES 20:00 en invierno / 21:00 en verano): decisión del usuario del 11-nov-2026 para cubrir también a España a buena hora (antes 18:00 CDMX). Ciclo de 3 días. AJUSTABLE por Claude con datos: docs/publicacion.md § «Frecuencia y hora».",
     "historial": [
       {
         "fecha": "2026-11-02",

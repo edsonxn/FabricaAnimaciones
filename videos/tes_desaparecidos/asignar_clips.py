@@ -19,7 +19,7 @@ MP = "bodega/_crudo/_meta.json"; META = json.load(open(MP, encoding="utf-8")) if
 def fuente(v, a, b):
     """(archivo, segundo en que empieza, clave de meta). v = id de YouTube o «L:<video>/scene-NNN» (clip ya en disco de otro video nuestro)"""
     if v.startswith("L:"):
-        q, s = v[2:].split("/"); p = f"../{q}/medios/{s}.mp4"
+        q, s = v[2:].split("/", 1); p = f"../{q}/medios/{s}.mp4"
         return (p, 0, None) if os.path.exists(p) else (None, 0, None)
     for p in glob.glob(f"bodega/_crudo/{glob.escape(v)}@*.mp4"):
         n = os.path.basename(p)[:-4]; i, f = (float(q) for q in n.rsplit("@", 1)[1].split("-"))
@@ -36,7 +36,7 @@ def planos():
 def origen(v):
     """id de YouTube y segundo real de un clip local, para no repetir y para fuentes.json"""
     if not v.startswith("L:"): return v, 0
-    q, s = v[2:].split("/"); y = {} if not os.path.exists(f"../{q}/medios/{s}.mp4") else json.load(open(f"../{q}/fuentes.json", encoding="utf-8")).get(s, {}); return y.get("video") or v, y.get("desde") or 0
+    q, s = v[2:].split("/", 1); y = {} if not os.path.exists(f"../{q}/medios/{s}.mp4") else json.load(open(f"../{q}/fuentes.json", encoding="utf-8")).get(s, {}); return y.get("video") or v, y.get("desde") or 0
 
 
 def plan():
@@ -116,18 +116,21 @@ def reparto():
     for j, f in enumerate(K):
         fr = FR[f]; a = 0.0 if j == 0 else fr["t0"] - .08; b = FR[K[j + 1]]["t0"] - .08 if j + 1 < len(K) else TL["total"]; L = [x for x in C if x["frase"] == f]
         if not L: P.append((a, b, None, 0, f, True)); continue
-        N = ANCLAS.get(f, {}); T = [a] + [None] * (len(L) - 1) + [b]
-        for k in range(1, len(L)):
-            if L[k]["n"] in N: T[k] = ancla(fr, N[L[k]["n"]]) - .08
-        for k in range(1, len(L)):       # sin ancla: a partes iguales hasta la siguiente fija
-            if T[k] is None: s = next(s for s in range(k + 1, len(T)) if T[s] is not None); T[k] = T[k - 1] + (T[s] - T[k - 1]) / (s - k + 1)
-        usado = {}
-        for k, x in enumerate(L):
-            t, z = T[k], T[k + 1]
-            for y in [x] + [q for q in L if q is not x] * 2:
-                while z - t > .05 and usado.get(y["archivo"], 0) < y["dur"] - .3:
-                    u = usado.get(y["archivo"], 0); l = min(z - t, y["dur"] - u); P.append((t, t + l, y, u, f, False)); usado[y["archivo"]] = u + l; t += l
-            while z - t > .05: l = min(z - t, x["dur"]); P.append((t, t + l, x, 0, f, True)); t += l
+        N = ANCLAS.get(f, {}); G = []       # grupos de clips entre anclas: [desde, [clips]]
+        for x in L:
+            if not G or x["n"] in N: G.append([a if not G else ancla(fr, N[x["n"]]) - .08, []])
+            G[-1][1].append(x)
+        for k, (t, X) in enumerate(G):
+            z = G[k + 1][0] if k + 1 < len(G) else b; D = [x["dur"] - .05 for x in X]; falta = z - t; vuelta = 0
+            while falta > .05:      # se reparte parejo sin pasar de lo que dura cada clip (sin retazos de décimas); si no alcanza, otra vuelta en orden
+                l = [0.0] * len(X)
+                while falta > .001 and any(D[i] - l[i] > .001 for i in range(len(X))):
+                    lib = [i for i in range(len(X)) if D[i] - l[i] > .001]; q = falta / len(lib)
+                    for i in lib: e = min(q, D[i] - l[i]); l[i] += e; falta -= e
+                for x, e in zip(X, l):
+                    if e > .02: P.append((t, t + e, x, 0, f, vuelta > 0)); t += e
+                if falta < .4 and falta > .001: q = P.pop(); P.append((q[0], z, *q[2:])); falta = 0     # un pelo: se sostiene el último cuadro
+                vuelta += 1
     return P
 
 
@@ -141,11 +144,17 @@ def seco():
 
 def colocar():
     os.makedirs("medios", exist_ok=True); P = reparto(); B = json.load(open("beats.json", encoding="utf-8")); FU = json.load(open("fuentes.json", encoding="utf-8")) if os.path.exists("fuentes.json") else {}
+    ok, parc, nada = [], [], []
     for b in B:
         a, z = b["t0"], b["t1"] + .4; T = [(c, u + max(0, a - t0), min(z, t1) - max(a, t0)) for t0, t1, c, u, _, _ in P if c and min(z, t1) - max(a, t0) > .04]; dst = f"medios/{b['id']}.mp4"
-        if not T: print("SIN NADA", b["id"]); continue
+        H = [(max(a, t0), min(b["t1"], t1), f) for t0, t1, c, u, f, _ in P if not c and min(b["t1"], t1) - max(a, t0) > .15]     # huecos: frases sin clip dentro del beat
+        if H:       # a medias no se coloca: los clips se correrían de su frase; se quita el que hubiera dejado este script con otro beats.json
+            if "_corte" in FU.get(b["id"], {}):
+                if os.path.exists(dst): os.remove(dst)
+                del FU[b["id"]]
+            (parc if T and sum(h[1] - h[0] for h in H) < b["t1"] - a - .15 else nada).append(b["id"] + " (" + ", ".join(f"{f} {y - x:.1f}s" for x, y, f in H) + ")"); continue
         firma = json.dumps([[c["_firma"], round(s, 2), round(l, 2)] for c, s, l in T])
-        if os.path.exists(dst) and FU.get(b["id"], {}).get("_corte") == firma: continue
+        if os.path.exists(dst) and FU.get(b["id"], {}).get("_corte") == firma: ok.append(b["id"]); continue
         resto = z - a - sum(t[2] for t in T); ent, fil = [], []
         for i, (c, s, l) in enumerate(T):
             n = round(l * 30) + (max(0, round(resto * 30)) if i == len(T) - 1 else 0); ent += ["-ss", f"{s:.3f}", "-i", "bodega/" + c["archivo"]]
@@ -154,7 +163,10 @@ def colocar():
         r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-threads", "4", *ent, "-filter_complex", ";".join(fil), "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", dst], capture_output=True, text=True)
         if r.returncode: print("MAL", b["id"], r.stderr[-200:]); continue
         c, s, _ = T[0]; FU[b["id"]] = dict(video=c["video"], desde=round(c["ini"] + s, 1), titulo=c["titulo"], canal=c["canal"], q="a mano (bodega)", _corte=firma); json.dump(FU, open("fuentes.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(len(B), "beats")
+        ok.append(b["id"])
+    for k in [k for k in FU if "_corte" in FU[k] and k not in {b["id"] for b in B}]: del FU[k]
+    json.dump(FU, open("fuentes.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(B)} beats: {len(ok)} colocados · {len(parc)} a medias · {len(nada)} sin nada"); print("A MEDIAS:", *parc, sep="\n  "); print("SIN NADA:", *nada, sep="\n  ")
 
 
 if __name__ == "__main__":

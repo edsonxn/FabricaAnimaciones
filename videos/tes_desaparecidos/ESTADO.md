@@ -49,4 +49,4 @@
 - Promo final: Radio Yermo (el comentario de Lobb0Alpha nombra Fallout 4).
 
 ## Falta
-- [ ] selección y tiempos · [ ] clips (dossier §3) · [ ] tomas Atlas · [ ] efectos y ≥ 3 animaciones nuevas · [ ] música · [ ] miniaturas · [ ] MASTER
+- [ ] clips · [ ] tomas Atlas + `_QUITA` · [ ] promesas · [ ] mezcla · [ ] miniaturas · [ ] MASTER (✔ `_youtube.py` → `youtube.json` en 5 idiomas: repetirlo tras los clips y tras el render)

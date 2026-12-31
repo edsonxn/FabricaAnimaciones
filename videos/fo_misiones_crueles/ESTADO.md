@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. -->
 - canal: radio_yermo · estreno sáb 2-ene-2027 12:05 CDMX (18:05Z)
 - estilo: secuencia_yt (receta de Tamriel, Profeta con filtro de radio) + Kit Atlas Pip-Boy 20-30 % → docs/estilo_secuencia_yt.md, canales/formula/radio_yermo.md
-- etapa: voz, música, clips, tomas escritas y textos de entrega listos; faltan personajes, renders y MASTER
-- siguiente: personajes 3D y cuadros de T1 (fila) → revisor → renders → MASTER
+- etapa: TERMINADO: subido y PROGRAMADO https://youtu.be/STUHvaBO0As (sáb 2-ene-2027 12:05 CDMX), 31-dic 14:23. Studio completo: 6 miniaturas de idioma, A/B armada, anuncios + mid-roll + cuestionario («Adecuado»: Violencia 1.ª, Desagradable 1.ª, Temas delicados 1.ª por Harold), pantalla final (Tamriel QHBtibHHAWU, mejor opción, suscribirse).
+- siguiente: sáb 2-ene 12:22 ver que sea público y que la A/B diga «En curso»; proponer a Edson el comentario fijado (no publicarlo sin su sí). NO tocar la miniatura mientras corra la A/B.
 
 - **31-dic 12:0x (Gavilán, correcciones del revisor hechas en las 6; 0 ERROR en chequeo, sonidos rehechos):** revisión pre-render ✔ T1 · ✔ T5 → `atlas/final/T5.mp4` y `atlas/final/T1.mp4` hechos y mirados (mudos: su sonido va en `atlas/tomas/T{1,5}_sfx.json`; el negro de 0,1 s en 12,03 de T1 es el corte a propósito Rey → plato). T2, T3, T4 y T6 esperan al revisor aparte (hojas `previews/_camara/T{2,3,4,6}_hud_*.jpg`; cuadros anteriores en `T*/_viejos`); con su ✔: `_final.py T2 T3 T4 T6` en turno.
   - T1 Rex ya está desde 15,3 · T2 ruta apagada, necrófagos y Jason con piel del juego (Jason con manos y brillo), lavabo de frente con pelo, aureola en Chris, llama, sin franja negra · T3 rastros apagados, campo con suelo (`capas_cr.js`: dos `suelo_cr` compartían programa), sin cable ni surcos, soldado en seco · T4 anillos apagados, perros fuera de llantas, cerebro visible (domo sin vidrio), sin disco · T5 cara del policía, manos de Ethel, cara de Walter (cabeza levantada en `sentado`; la cámara no baja de 26°), pareja entera · T6 flecha/rutas apagadas, niños .775/.70, luz del collar baja

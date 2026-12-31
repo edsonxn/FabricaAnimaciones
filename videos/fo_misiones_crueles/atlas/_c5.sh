@@ -1,0 +1,1 @@
+cd /c/FabricaAnimaciones/videos/fo_misiones_crueles/atlas && python -X utf8 _emite.py && python -X utf8 _corr.py T2:6.5,7.13,8,8.49,9.2,10,10.85,12,17.23,18.54,20,22,26,26.6,27.24,28,36,37.08,39.05,40.5,42,44,45.34,46,47.06,47.6,48,48.6

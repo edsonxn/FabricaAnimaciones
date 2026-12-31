@@ -1,0 +1,5000 @@
+{
+ "sol": [
+  -30,
+  30,
+  34
+ ],
+ "focoRango": 0.18,
+ "near": 0.008,
+ "sobreSuelo": 0.03,
+ "desenfoque": [
+  [
+   0.0,
+   8
+  ],
+  [
+   5.256,
+   4
+  ],
+  [
+   6.036,
+   3
+  ],
+  [
+   11.276,
+   3
+  ],
+  [
+   13.056,
+   5
+  ],
+  [
+   29.811,
+   3
+  ],
+  [
+   33.411,
+   3
+  ],
+  [
+   54.323,
+   3
+  ],
+  [
+   54.843,
+   3
+  ],
+  [
+   61.42,
+   4
+  ],
+  [
+   64.224,
+   5
+  ]
+ ],
+ "estrella": [
+  "«les quitó el rancho» → el rancho, en chiquito a los pies de los dos, se resbala hasta las botas de Heck → principio 3 (el dato es un objeto)",
+  "«Walter le pone precio al muchacho» → se levanta de la banca, la luz cálida se apaga y la roja de neón le cruza la cara; Ethel se queda sentada → principio 5 (la decisión se ve en la luz)",
+  "«el paquete familiar, sí le alcanzaba» → las chapas caen en la banca vacía mientras los dos se van caminando → principio 8 (remate)"
+ ],
+ "fondo": "#010603",
+ "mide_dy": true,
+ "ambientacion": {
+  "tinte": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "sat": 0.93,
+  "contraste": 1.03,
+  "solTinte": 0.05,
+  "ao": 0.42,
+  "sol": 1.16,
+  "relleno": 0.68,
+  "tonemap": true,
+  "rim": {
+   "color": "#cfe6c0",
+   "int": 0.45
+  }
+ },
+ "modulos": [
+  "/nucleo/atlas3d/capas_pro.js",
+  "/videos/fo_misiones_crueles/atlas/capas_m15.js",
+  "/videos/fo_misiones_crueles/atlas/capas_cr.js"
+ ],
+ "calidad": "aaa",
+ "tonemap": true,
+ "bloomUmbral": 0.77,
+ "bloomRadio": 15,
+ "bloom": 0.2,
+ "ancho": 1920,
+ "alto": 1080,
+ "de": 0,
+ "a": 64.224,
+ "capas": [
+  {
+   "tipo": "mapa",
+   "textura": "/videos/fo_misiones_crueles/atlas/mapas/mojave_pip.jpg",
+   "segs": 64,
+   "relieve": 0,
+   "orla": 0,
+   "falda": "#020a04"
+  },
+  {
+   "tipo": "tierra_m15",
+   "u": 0.492,
+   "v": 0.2577,
+   "rx": 10.5,
+   "ry": 10.5,
+   "tex": "/videos/fo_misiones_crueles/atlas/texturas/asphaltwasteland01.png",
+   "tam": 1.3,
+   "tono": "#5f5a55",
+   "brillo": 0.9,
+   "semilla": 23,
+   "t0": 0.7,
+   "op": [
+    [
+     0.7,
+     0
+    ],
+    [
+     1.05,
+     1
+    ],
+    [
+     12.366,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "el piso del Strip"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/sec_strip_banca_llano.glb",
+   "u": 0.492,
+   "v": 0.2577,
+   "escala": 0.004,
+   "estiraY": 1.0,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 0.7,
+   "t1": 12.766,
+   "entra": "sube",
+   "op": [
+    [
+     0.7,
+     1
+    ],
+    [
+     12.316,
+     1
+    ],
+    [
+     12.746,
+     0
+    ]
+   ],
+   "decorado": true,
+   "sombraSol": true,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4978,
+   "v": 0.2561,
+   "dy": 0.95,
+   "color": "#ffcf8e",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     0.8,
+     0
+    ],
+    [
+     1.2,
+     2.6
+    ],
+    [
+     12.766,
+     2.6
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2545,
+   "dy": 1.3,
+   "color": "#ff5a8c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     0.8,
+     0
+    ],
+    [
+     1.2,
+     3.2
+    ],
+    [
+     12.766,
+     3.2
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.5036,
+   "v": 0.2657,
+   "dy": 1.2,
+   "color": "#59c8ff",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     0.8,
+     0
+    ],
+    [
+     1.2,
+     1.8
+    ],
+    [
+     12.766,
+     1.8
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2265,
+   "dy": 1.4,
+   "color": "#ffb35c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     0.8,
+     0
+    ],
+    [
+     1.2,
+     3.0
+    ],
+    [
+     12.766,
+     3.0
+    ]
+   ]
+  },
+  {
+   "tipo": "tierra_m15",
+   "u": 0.492,
+   "v": 0.2577,
+   "rx": 10.5,
+   "ry": 10.5,
+   "tex": "/videos/fo_misiones_crueles/atlas/texturas/asphaltwasteland01.png",
+   "tam": 1.3,
+   "tono": "#5f5a55",
+   "brillo": 0.9,
+   "semilla": 23,
+   "t0": 25.191,
+   "op": [
+    [
+     25.191,
+     0
+    ],
+    [
+     25.541,
+     1
+    ],
+    [
+     39.077,
+     1
+    ],
+    [
+     39.477,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "el piso del Strip"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/sec_strip_banca_llano.glb",
+   "u": 0.492,
+   "v": 0.2577,
+   "escala": 0.004,
+   "estiraY": 1.0,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 25.191,
+   "t1": 39.477,
+   "entra": "no",
+   "op": [
+    [
+     25.191,
+     1
+    ],
+    [
+     39.027,
+     1
+    ],
+    [
+     39.457,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "la MISMA plaza, que la voz retoma",
+   "sombraSol": true,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4978,
+   "v": 0.2561,
+   "dy": 0.95,
+   "color": "#ffcf8e",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     25.291,
+     0
+    ],
+    [
+     25.691,
+     2.6
+    ],
+    [
+     39.477,
+     2.6
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2545,
+   "dy": 1.3,
+   "color": "#ff5a8c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     25.291,
+     0
+    ],
+    [
+     25.691,
+     3.2
+    ],
+    [
+     39.477,
+     3.2
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.5036,
+   "v": 0.2657,
+   "dy": 1.2,
+   "color": "#59c8ff",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     25.291,
+     0
+    ],
+    [
+     25.691,
+     1.8
+    ],
+    [
+     39.477,
+     1.8
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2265,
+   "dy": 1.4,
+   "color": "#ffb35c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     25.291,
+     0
+    ],
+    [
+     25.691,
+     3.0
+    ],
+    [
+     39.477,
+     3.0
+    ]
+   ]
+  },
+  {
+   "tipo": "tierra_m15",
+   "u": 0.492,
+   "v": 0.2577,
+   "rx": 10.5,
+   "ry": 10.5,
+   "tex": "/videos/fo_misiones_crueles/atlas/texturas/asphaltwasteland01.png",
+   "tam": 1.3,
+   "tono": "#5f5a55",
+   "brillo": 0.9,
+   "semilla": 23,
+   "t0": 45.583,
+   "op": [
+    [
+     45.583,
+     0
+    ],
+    [
+     45.933,
+     1
+    ],
+    [
+     48.143,
+     1
+    ],
+    [
+     48.543,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "el piso del Strip"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/sec_strip_banca_llano.glb",
+   "u": 0.492,
+   "v": 0.2577,
+   "escala": 0.004,
+   "estiraY": 1.0,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 45.583,
+   "t1": 48.543,
+   "entra": "no",
+   "op": [
+    [
+     45.583,
+     1
+    ],
+    [
+     48.093,
+     1
+    ],
+    [
+     48.523,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "la MISMA plaza, que la voz retoma",
+   "sombraSol": true,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4978,
+   "v": 0.2561,
+   "dy": 0.95,
+   "color": "#ffcf8e",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     45.683,
+     0
+    ],
+    [
+     46.083,
+     2.6
+    ],
+    [
+     48.543,
+     2.6
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2545,
+   "dy": 1.3,
+   "color": "#ff5a8c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     45.683,
+     0
+    ],
+    [
+     46.083,
+     3.2
+    ],
+    [
+     48.543,
+     3.2
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.5036,
+   "v": 0.2657,
+   "dy": 1.2,
+   "color": "#59c8ff",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     45.683,
+     0
+    ],
+    [
+     46.083,
+     1.8
+    ],
+    [
+     48.543,
+     1.8
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2265,
+   "dy": 1.4,
+   "color": "#ffb35c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     45.683,
+     0
+    ],
+    [
+     46.083,
+     3.0
+    ],
+    [
+     48.543,
+     3.0
+    ]
+   ]
+  },
+  {
+   "tipo": "tierra_m15",
+   "u": 0.492,
+   "v": 0.2577,
+   "rx": 10.5,
+   "ry": 10.5,
+   "tex": "/videos/fo_misiones_crueles/atlas/texturas/asphaltwasteland01.png",
+   "tam": 1.3,
+   "tono": "#5f5a55",
+   "brillo": 0.9,
+   "semilla": 23,
+   "t0": 51.523,
+   "op": [
+    [
+     51.523,
+     0
+    ],
+    [
+     51.873,
+     1
+    ],
+    [
+     64.824,
+     1
+    ],
+    [
+     65.224,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "el piso del Strip"
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/sec_strip_banca_llano.glb",
+   "u": 0.492,
+   "v": 0.2577,
+   "escala": 0.004,
+   "estiraY": 1.0,
+   "nivel": 0,
+   "giro": 0,
+   "mancha": false,
+   "t0": 51.523,
+   "t1": 65.224,
+   "entra": "no",
+   "op": [
+    [
+     51.523,
+     1
+    ],
+    [
+     64.774,
+     1
+    ],
+    [
+     65.204,
+     0
+    ]
+   ],
+   "decorado": true,
+   "vuelve": "la MISMA plaza, que la voz retoma",
+   "sombraSol": true,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4978,
+   "v": 0.2561,
+   "dy": 0.95,
+   "color": "#ffcf8e",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     51.623,
+     0
+    ],
+    [
+     52.023,
+     2.6
+    ],
+    [
+     65.224,
+     2.6
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2545,
+   "dy": 1.3,
+   "color": "#ff5a8c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     51.623,
+     0
+    ],
+    [
+     52.023,
+     3.2
+    ],
+    [
+     65.224,
+     3.2
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.5036,
+   "v": 0.2657,
+   "dy": 1.2,
+   "color": "#59c8ff",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     51.623,
+     0
+    ],
+    [
+     52.023,
+     1.8
+    ],
+    [
+     65.224,
+     1.8
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4808,
+   "v": 0.2265,
+   "dy": 1.4,
+   "color": "#ffb35c",
+   "dist": 4,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     51.623,
+     0
+    ],
+    [
+     52.023,
+     3.0
+    ],
+    [
+     65.224,
+     3.0
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 0.8,
+   "dur": 1.0,
+   "radio": 0.06,
+   "n": 44,
+   "tam": 0.4,
+   "vel": 0.6,
+   "sube": 0.5,
+   "color": "#7d7468",
+   "op": 0.45,
+   "semilla": 27,
+   "u": 0.492,
+   "v": 0.2577,
+   "trozos": 0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/banca_strip.glb",
+   "u": 0.498,
+   "v": 0.24998,
+   "t0": 0.7,
+   "t1": 12.766,
+   "op": [
+    [
+     0.7,
+     0
+    ],
+    [
+     0.9,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "escala": 0.004,
+   "giro": 0,
+   "mancha": 0.5,
+   "entra": "no",
+   "ancla": "banca",
+   "posa": "la banca del Strip",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/maleta.glb",
+   "u": 0.49408,
+   "v": 0.2517,
+   "t0": 0.7,
+   "t1": 12.766,
+   "op": [
+    [
+     0.7,
+     0
+    ],
+    [
+     0.9,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "escala": 0.0032,
+   "giro": 74,
+   "mancha": 0.16,
+   "entra": "no",
+   "posa": "su equipaje",
+   "decorado": false,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/baul_viaje.glb",
+   "u": 0.50192,
+   "v": 0.25162,
+   "t0": 0.7,
+   "t1": 12.766,
+   "op": [
+    [
+     0.7,
+     0
+    ],
+    [
+     0.9,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "escala": 0.00248,
+   "giro": 16,
+   "mancha": 0.25,
+   "entra": "no",
+   "posa": "su equipaje",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_walter.glb",
+   "u": 0.49688,
+   "v": 0.25074,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 0.8,
+   "t1": 12.766,
+   "anims": [
+    [
+     0.8,
+     "sentado"
+    ],
+    [
+     8.616,
+     "habla_s"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     0.8,
+     0
+    ],
+    [
+     0.92,
+     1
+    ],
+    [
+     12.666,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     0.8,
+     180
+    ],
+    [
+     9.136,
+     180
+    ],
+    [
+     9.636,
+     152
+    ]
+   ],
+   "ancla": "walter",
+   "posa": "motivo",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_ethel.glb",
+   "u": 0.4992,
+   "v": 0.25074,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 0.8,
+   "t1": 12.766,
+   "anims": [
+    [
+     0.8,
+     "sentada"
+    ],
+    [
+     7.396,
+     "habla_s"
+    ],
+    [
+     11.036,
+     "sentada"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     0.8,
+     0
+    ],
+    [
+     0.92,
+     1
+    ],
+    [
+     12.666,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     0.8,
+     176
+    ],
+    [
+     9.136,
+     176
+    ],
+    [
+     9.636,
+     148
+    ]
+   ],
+   "ancla": "ethel",
+   "posa": "motivo",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_heck.glb",
+   "u": 0.50224,
+   "v": 0.25498,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 8.266,
+   "t1": 12.766,
+   "anims": [
+    [
+     8.266,
+     "quieto"
+    ],
+    [
+     10.836,
+     "cadera"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     8.266,
+     0
+    ],
+    [
+     8.386,
+     1
+    ],
+    [
+     12.666,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     8.266,
+     118
+    ],
+    [
+     10.536,
+     118
+    ],
+    [
+     11.136,
+     150
+    ]
+   ],
+   "ancla": "heck",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/granero.glb",
+   "u": 0.49728,
+   "v": 0.2547,
+   "t0": 8.016,
+   "t1": 12.766,
+   "op": [
+    [
+     8.016,
+     0
+    ],
+    [
+     8.216,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "ancho": 0.33,
+   "giro": 20,
+   "camina": [
+    [
+     8.016,
+     0.49728,
+     0.2547
+    ],
+    [
+     10.686,
+     0.49728,
+     0.2547
+    ],
+    [
+     11.526,
+     0.50064,
+     0.25682
+    ],
+    [
+     12.766,
+     0.50065,
+     0.25683
+    ]
+   ],
+   "frente": 20,
+   "mancha": 0.198,
+   "realceTex": 0.35,
+   "entra": "sube",
+   "ancla": "rancho",
+   "decorado": false,
+   "vuelve": "el rancho de Walter y Ethel, en chiquito",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/molino.glb",
+   "u": 0.49898,
+   "v": 0.254,
+   "t0": 8.016,
+   "t1": 12.766,
+   "op": [
+    [
+     8.016,
+     0
+    ],
+    [
+     8.216,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "ancho": 0.13,
+   "giro": 0,
+   "camina": [
+    [
+     8.016,
+     0.49898,
+     0.254
+    ],
+    [
+     10.686,
+     0.49898,
+     0.254
+    ],
+    [
+     11.526,
+     0.50234,
+     0.25612
+    ],
+    [
+     12.766,
+     0.50235,
+     0.25613
+    ]
+   ],
+   "frente": 0,
+   "mancha": 0.078,
+   "realceTex": 0.35,
+   "entra": "sube",
+   "ancla": null,
+   "decorado": true,
+   "vuelve": "el rancho de Walter y Ethel, en chiquito",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/maiz_sano.glb",
+   "u": 0.49558,
+   "v": 0.2554,
+   "t0": 8.016,
+   "t1": 12.766,
+   "op": [
+    [
+     8.016,
+     0
+    ],
+    [
+     8.216,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "vuelve": "el rancho de Walter y Ethel, en chiquito",
+   "ancho": 0.09,
+   "giro": 0,
+   "camina": [
+    [
+     8.016,
+     0.49558,
+     0.2554
+    ],
+    [
+     10.686,
+     0.49558,
+     0.2554
+    ],
+    [
+     11.526,
+     0.49894,
+     0.25752
+    ],
+    [
+     12.766,
+     0.49895,
+     0.25753
+    ]
+   ],
+   "frente": 0,
+   "mancha": 0.054,
+   "realceTex": 0.35,
+   "entra": "sube",
+   "ancla": null,
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/maiz_sano.glb",
+   "u": 0.49598,
+   "v": 0.2559,
+   "t0": 8.016,
+   "t1": 12.766,
+   "op": [
+    [
+     8.016,
+     0
+    ],
+    [
+     8.216,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "vuelve": "el rancho de Walter y Ethel, en chiquito",
+   "ancho": 0.09,
+   "giro": 40,
+   "camina": [
+    [
+     8.016,
+     0.49598,
+     0.2559
+    ],
+    [
+     10.686,
+     0.49598,
+     0.2559
+    ],
+    [
+     11.526,
+     0.49934,
+     0.25802
+    ],
+    [
+     12.766,
+     0.49935,
+     0.25803
+    ]
+   ],
+   "frente": 40,
+   "mancha": 0.054,
+   "realceTex": 0.35,
+   "entra": "sube",
+   "ancla": null,
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/maiz_sano.glb",
+   "u": 0.49538,
+   "v": 0.256,
+   "t0": 8.016,
+   "t1": 12.766,
+   "op": [
+    [
+     8.016,
+     0
+    ],
+    [
+     8.216,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "vuelve": "el rancho de Walter y Ethel, en chiquito",
+   "ancho": 0.09,
+   "giro": 80,
+   "camina": [
+    [
+     8.016,
+     0.49538,
+     0.256
+    ],
+    [
+     10.686,
+     0.49538,
+     0.256
+    ],
+    [
+     11.526,
+     0.49874,
+     0.25812
+    ],
+    [
+     12.766,
+     0.49875,
+     0.25813
+    ]
+   ],
+   "frente": 80,
+   "mancha": 0.054,
+   "realceTex": 0.35,
+   "entra": "sube",
+   "ancla": null,
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "tierra_m15",
+   "u": 0.49728,
+   "v": 0.2547,
+   "rx": 0.38,
+   "ry": 0.28,
+   "tex": "/videos/fo_misiones_crueles/atlas/texturas/dirtwastes01.png",
+   "tam": 0.3,
+   "tono": "#b99a6e",
+   "brillo": 1.0,
+   "semilla": 29,
+   "t0": 8.016,
+   "op": [
+    [
+     8.016,
+     0
+    ],
+    [
+     8.316,
+     1
+    ],
+    [
+     12.466,
+     1
+    ],
+    [
+     12.766,
+     0
+    ]
+   ],
+   "yFija": 0.012,
+   "decorado": true,
+   "vuelve": "la tierra que quedó pelona"
+  },
+  {
+   "tipo": "luz",
+   "u": 0.49778,
+   "v": 0.2572,
+   "dy": 0.35,
+   "color": "#ffe2a0",
+   "dist": 0.9,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     8.016,
+     0
+    ],
+    [
+     8.416,
+     1.3
+    ],
+    [
+     11.576,
+     0.3
+    ],
+    [
+     12.766,
+     0.2
+    ]
+   ]
+  },
+  {
+   "tipo": "polvo",
+   "t0": 10.756,
+   "dur": 0.6,
+   "radio": 0.0008,
+   "n": 8,
+   "tam": 0.09,
+   "vel": 0.2,
+   "sube": 0.14,
+   "color": "#a99878",
+   "op": 0.4,
+   "semilla": 60,
+   "u": 0.4976,
+   "v": 0.2549,
+   "trozos": 0
+  },
+  {
+   "tipo": "polvo",
+   "t0": 10.916,
+   "dur": 0.6,
+   "radio": 0.0008,
+   "n": 8,
+   "tam": 0.09,
+   "vel": 0.2,
+   "sube": 0.14,
+   "color": "#a99878",
+   "op": 0.4,
+   "semilla": 61,
+   "u": 0.4984,
+   "v": 0.2554,
+   "trozos": 0
+  },
+  {
+   "tipo": "polvo",
+   "t0": 11.076,
+   "dur": 0.6,
+   "radio": 0.0008,
+   "n": 8,
+   "tam": 0.09,
+   "vel": 0.2,
+   "sube": 0.14,
+   "color": "#a99878",
+   "op": 0.4,
+   "semilla": 62,
+   "u": 0.4992,
+   "v": 0.2559,
+   "trozos": 0
+  },
+  {
+   "tipo": "polvo",
+   "t0": 11.236,
+   "dur": 0.6,
+   "radio": 0.0008,
+   "n": 8,
+   "tam": 0.09,
+   "vel": 0.2,
+   "sube": 0.14,
+   "color": "#a99878",
+   "op": 0.4,
+   "semilla": 63,
+   "u": 0.5,
+   "v": 0.2564,
+   "trozos": 0
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_walter.glb",
+   "u": 0.5135,
+   "v": 0.3877,
+   "escala": 0.010547,
+   "nivel": 0,
+   "t0": 12.566,
+   "t1": 15.544,
+   "anims": [
+    [
+     12.566,
+     "camina"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     12.566,
+     0
+    ],
+    [
+     12.686,
+     1
+    ],
+    [
+     15.444,
+     1
+    ],
+    [
+     15.544,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "rumboSuave": 0.45,
+   "vuelve": "los MISMOS viejitos (walter), en el camino",
+   "camina": [
+    [
+     12.566,
+     0.5015,
+     0.3477
+    ],
+    [
+     15.544,
+     0.4915,
+     0.2977
+    ]
+   ],
+   "ancla": "walter_m",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_ethel.glb",
+   "u": 0.5225,
+   "v": 0.3877,
+   "escala": 0.010547,
+   "nivel": 0,
+   "t0": 12.686,
+   "t1": 15.544,
+   "anims": [
+    [
+     12.686,
+     "camina"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     12.686,
+     0
+    ],
+    [
+     12.806,
+     1
+    ],
+    [
+     15.444,
+     1
+    ],
+    [
+     15.544,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "rumboSuave": 0.45,
+   "vuelve": "los MISMOS viejitos (ethel), en el camino",
+   "camina": [
+    [
+     12.686,
+     0.5105,
+     0.3477
+    ],
+    [
+     15.544,
+     0.5005,
+     0.2977
+    ]
+   ],
+   "ancla": "ethel_m",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "ruta",
+   "ruta": [
+    [
+     0.518,
+     0.3877
+    ],
+    [
+     0.504,
+     0.3377
+    ],
+    [
+     0.495,
+     0.2917
+    ]
+   ],
+   "t0": 12.466,
+   "dur": 1.6,
+   "color": "#ffcf8e",
+   "borde": "#05210c",
+   "ancho": 0.12,
+   "guion": 0.5,
+   "hueco": 0.35,
+   "punta": false,
+   "puntaColor": "rgba(200,255,210,1)",
+   "puntaColor2": "rgba(60,255,110,0)",
+   "op": [
+    [
+     15.244,
+     1
+    ],
+    [
+     15.544,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/lucky38_torre.glb",
+   "u": 0.486,
+   "v": 0.2257,
+   "t0": 12.566,
+   "t1": 15.544,
+   "op": [
+    [
+     12.566,
+     0
+    ],
+    [
+     12.766,
+     1
+    ],
+    [
+     15.244,
+     1
+    ],
+    [
+     15.544,
+     0
+    ]
+   ],
+   "ancho": 3.4,
+   "giro": 180,
+   "mancha": 2.2,
+   "realceTex": 0.4,
+   "entra": "sube",
+   "ancla": "lucky",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.476,
+   "v": 0.2427,
+   "dy": 1.2,
+   "color": "#ff5a8c",
+   "dist": 5,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     12.766,
+     0
+    ],
+    [
+     12.916,
+     8
+    ],
+    [
+     15.544,
+     7
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.492,
+   "v": 0.2357,
+   "dy": 1.2,
+   "color": "#ffcf6a",
+   "dist": 5,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     12.966,
+     0
+    ],
+    [
+     13.116,
+     8
+    ],
+    [
+     15.544,
+     7
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.509,
+   "v": 0.2437,
+   "dy": 1.2,
+   "color": "#59c8ff",
+   "dist": 5,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     13.166,
+     0
+    ],
+    [
+     13.316,
+     8
+    ],
+    [
+     15.544,
+     7
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/banca_strip.glb",
+   "u": 0.498,
+   "v": 0.24998,
+   "t0": 25.191,
+   "t1": 39.477,
+   "op": [
+    [
+     25.191,
+     0
+    ],
+    [
+     25.391,
+     1
+    ],
+    [
+     39.177,
+     1
+    ],
+    [
+     39.477,
+     0
+    ]
+   ],
+   "vuelve": "el MISMO objeto (banca_strip)",
+   "escala": 0.004,
+   "giro": 0,
+   "mancha": 0.5,
+   "entra": "no",
+   "ancla": "banca",
+   "posa": "la banca del Strip",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/maleta.glb",
+   "u": 0.49408,
+   "v": 0.2517,
+   "t0": 25.191,
+   "t1": 39.477,
+   "op": [
+    [
+     25.191,
+     0
+    ],
+    [
+     25.391,
+     1
+    ],
+    [
+     39.177,
+     1
+    ],
+    [
+     39.477,
+     0
+    ]
+   ],
+   "vuelve": "el MISMO objeto (maleta)",
+   "escala": 0.0032,
+   "giro": 74,
+   "mancha": 0.16,
+   "entra": "no",
+   "posa": "su equipaje",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/baul_viaje.glb",
+   "u": 0.50192,
+   "v": 0.25162,
+   "t0": 25.191,
+   "t1": 39.477,
+   "op": [
+    [
+     25.191,
+     0
+    ],
+    [
+     25.391,
+     1
+    ],
+    [
+     39.177,
+     1
+    ],
+    [
+     39.477,
+     0
+    ]
+   ],
+   "vuelve": "el MISMO objeto (baul_viaje)",
+   "escala": 0.00248,
+   "giro": 16,
+   "mancha": 0.25,
+   "entra": "no",
+   "posa": "su equipaje",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_courier.glb",
+   "u": 0.4974,
+   "v": 0.2633,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 25.191,
+   "t1": 39.477,
+   "anims": [
+    [
+     25.191,
+     "camina"
+    ],
+    [
+     26.371,
+     "explica"
+    ],
+    [
+     29.811,
+     "escucha"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     25.191,
+     0
+    ],
+    [
+     25.311,
+     1
+    ],
+    [
+     39.377,
+     1
+    ],
+    [
+     39.477,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "rumboSuave": 0.45,
+   "vuelve": "el MISMO personaje (courier)",
+   "camina": [
+    [
+     25.191,
+     0.4974,
+     0.2633
+    ],
+    [
+     26.371,
+     0.49328,
+     0.25426
+    ],
+    [
+     39.477,
+     0.493263,
+     0.254224
+    ]
+   ],
+   "ancla": "mensajero",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_walter.glb",
+   "u": 0.49688,
+   "v": 0.25074,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 25.191,
+   "t1": 31.131,
+   "anims": [
+    [
+     25.191,
+     "sentado"
+    ],
+    [
+     29.311,
+     "habla_s"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     25.191,
+     0
+    ],
+    [
+     25.311,
+     1
+    ],
+    [
+     31.031,
+     1
+    ],
+    [
+     31.131,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     25.191,
+     180
+    ],
+    [
+     26.571,
+     180
+    ],
+    [
+     27.071,
+     152
+    ]
+   ],
+   "vuelve": "el MISMO personaje (walter)",
+   "ancla": "walter_b",
+   "posa": "motivo",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_walter.glb",
+   "u": 0.4964,
+   "v": 0.25322,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 31.131,
+   "t1": 39.477,
+   "anims": [
+    [
+     31.131,
+     "quieto"
+    ],
+    [
+     31.831,
+     "habla"
+    ],
+    [
+     36.651,
+     "quieto"
+    ],
+    [
+     37.491,
+     "habla"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     31.121,
+     0
+    ],
+    [
+     31.131,
+     1
+    ],
+    [
+     39.377,
+     1
+    ],
+    [
+     39.477,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     31.131,
+     180
+    ],
+    [
+     31.831,
+     166
+    ],
+    [
+     33.411,
+     166
+    ],
+    [
+     33.911,
+     196
+    ],
+    [
+     36.751,
+     196
+    ],
+    [
+     37.591,
+     178
+    ]
+   ],
+   "vuelve": "el MISMO personaje (walter)",
+   "ancla": "walter_c",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_ethel.glb",
+   "u": 0.4992,
+   "v": 0.25074,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 25.191,
+   "t1": 39.477,
+   "anims": [
+    [
+     25.191,
+     "sentada"
+    ],
+    [
+     31.181,
+     "habla_s"
+    ],
+    [
+     33.411,
+     "sentada"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     25.191,
+     0
+    ],
+    [
+     25.311,
+     1
+    ],
+    [
+     39.377,
+     1
+    ],
+    [
+     39.477,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     25.191,
+     176
+    ],
+    [
+     26.571,
+     176
+    ],
+    [
+     27.071,
+     160
+    ],
+    [
+     31.031,
+     160
+    ],
+    [
+     31.431,
+     136
+    ]
+   ],
+   "vuelve": "el MISMO personaje (ethel)",
+   "ancla": "ethel_b",
+   "posa": "motivo",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4969,
+   "v": 0.25672,
+   "dy": 0.62,
+   "color": "#ffe0b0",
+   "dist": 1.3,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     25.191,
+     0.8
+    ],
+    [
+     27.811,
+     1.6
+    ],
+    [
+     31.031,
+     1.4
+    ],
+    [
+     31.931,
+     0.15
+    ],
+    [
+     39.477,
+     0.1
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4924,
+   "v": 0.25622,
+   "dy": 0.55,
+   "color": "#ff4a3c",
+   "dist": 1.6,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     31.731,
+     0
+    ],
+    [
+     32.081,
+     2.6
+    ],
+    [
+     39.477,
+     2.4
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/securitron_poli.glb",
+   "u": 0.4712,
+   "v": 0.2473,
+   "t0": 45.583,
+   "t1": 48.543,
+   "op": [
+    [
+     45.583,
+     0
+    ],
+    [
+     45.783,
+     1
+    ],
+    [
+     48.243,
+     1
+    ],
+    [
+     48.543,
+     0
+    ]
+   ],
+   "escala": 0.004,
+   "frente": 180,
+   "rumboSuave": 0.4,
+   "camina": [
+    [
+     45.583,
+     0.4712,
+     0.2473
+    ],
+    [
+     48.493,
+     0.4848,
+     0.2397
+    ],
+    [
+     48.543,
+     0.4848,
+     0.2397
+    ]
+   ],
+   "mancha": 0.4,
+   "realceTex": 0.3,
+   "entra": "no",
+   "ancla": "sec0",
+   "posa": "ya está en su sitio",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4816,
+   "v": 0.2433,
+   "dy": 0.6,
+   "color": "#59c8ff",
+   "dist": 2.2,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     45.583,
+     2.2
+    ],
+    [
+     48.543,
+     2.4
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_heck.glb",
+   "u": 0.4802,
+   "v": 0.2413,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 51.523,
+   "t1": 58.82,
+   "anims": [
+    [
+     51.523,
+     "quieto"
+    ],
+    [
+     53.883,
+     "habla"
+    ],
+    [
+     55.443,
+     "quieto"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     51.523,
+     0
+    ],
+    [
+     51.643,
+     1
+    ],
+    [
+     58.72,
+     1
+    ],
+    [
+     58.82,
+     0
+    ]
+   ],
+   "realceTex": 0.16,
+   "giro": [
+    [
+     51.523,
+     176
+    ],
+    [
+     52.923,
+     176
+    ],
+    [
+     53.323,
+     140
+    ],
+    [
+     54.323,
+     140
+    ],
+    [
+     54.723,
+     200
+    ]
+   ],
+   "vuelve": "el MISMO personaje (heck)",
+   "ancla": "heck_b",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/securitron_poli.glb",
+   "u": 0.4728,
+   "v": 0.2313,
+   "t0": 51.573,
+   "t1": 58.82,
+   "op": [
+    [
+     51.573,
+     0
+    ],
+    [
+     51.773,
+     1
+    ],
+    [
+     58.52,
+     1
+    ],
+    [
+     58.82,
+     0
+    ]
+   ],
+   "vuelve": "la seguridad del Strip",
+   "escala": 0.004,
+   "frente": 180,
+   "rumboSuave": 0.4,
+   "camina": [
+    [
+     51.573,
+     0.4728,
+     0.2313
+    ],
+    [
+     53.273,
+     0.4764,
+     0.2389
+    ],
+    [
+     58.82,
+     0.4764,
+     0.2389
+    ]
+   ],
+   "mancha": 0.4,
+   "realceTex": 0.3,
+   "entra": "no",
+   "ancla": "sec1",
+   "posa": "ya está en su sitio",
+   "decorado": false,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/securitron_poli.glb",
+   "u": 0.4888,
+   "v": 0.2297,
+   "t0": 51.573,
+   "t1": 58.82,
+   "op": [
+    [
+     51.573,
+     0
+    ],
+    [
+     51.773,
+     1
+    ],
+    [
+     58.52,
+     1
+    ],
+    [
+     58.82,
+     0
+    ]
+   ],
+   "vuelve": "la seguridad del Strip",
+   "escala": 0.004,
+   "frente": 180,
+   "rumboSuave": 0.4,
+   "camina": [
+    [
+     51.573,
+     0.4888,
+     0.2297
+    ],
+    [
+     53.523,
+     0.48408,
+     0.23858
+    ],
+    [
+     58.82,
+     0.48408,
+     0.23858
+    ]
+   ],
+   "mancha": 0.4,
+   "realceTex": 0.3,
+   "entra": "no",
+   "ancla": "sec2",
+   "posa": "ya está en su sitio",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/securitron_poli.glb",
+   "u": 0.4852,
+   "v": 0.2497,
+   "t0": 51.573,
+   "t1": 58.82,
+   "op": [
+    [
+     51.573,
+     0
+    ],
+    [
+     51.773,
+     1
+    ],
+    [
+     58.52,
+     1
+    ],
+    [
+     58.82,
+     0
+    ]
+   ],
+   "vuelve": "la seguridad del Strip",
+   "escala": 0.004,
+   "frente": 180,
+   "rumboSuave": 0.4,
+   "camina": [
+    [
+     51.573,
+     0.4852,
+     0.2497
+    ],
+    [
+     53.773,
+     0.487,
+     0.2427
+    ],
+    [
+     58.82,
+     0.487,
+     0.2427
+    ]
+   ],
+   "mancha": 0.4,
+   "realceTex": 0.3,
+   "entra": "no",
+   "ancla": "sec3",
+   "posa": "ya está en su sitio",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4807,
+   "v": 0.2448,
+   "dy": 0.7,
+   "color": "#eaf4ff",
+   "dist": 1.5,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     51.523,
+     1.4
+    ],
+    [
+     54.223,
+     1.4
+    ],
+    [
+     54.323,
+     3.6
+    ],
+    [
+     58.72,
+     3.4
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4747,
+   "v": 0.2403,
+   "dy": 0.7,
+   "color": "#ff3b30",
+   "dist": 2,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     51.823,
+     3.0
+    ],
+    [
+     52.073,
+     0.2
+    ],
+    [
+     52.323,
+     3.0
+    ],
+    [
+     52.573,
+     0.2
+    ],
+    [
+     52.823,
+     3.0
+    ],
+    [
+     53.073,
+     0.2
+    ],
+    [
+     53.323,
+     3.0
+    ],
+    [
+     53.573,
+     0.2
+    ],
+    [
+     53.823,
+     3.0
+    ],
+    [
+     54.073,
+     0.2
+    ],
+    [
+     54.323,
+     3.0
+    ],
+    [
+     54.573,
+     0.2
+    ],
+    [
+     54.823,
+     3.0
+    ],
+    [
+     55.073,
+     0.2
+    ],
+    [
+     55.323,
+     3.0
+    ],
+    [
+     55.573,
+     0.2
+    ],
+    [
+     55.823,
+     3.0
+    ],
+    [
+     56.073,
+     0.2
+    ],
+    [
+     56.323,
+     3.0
+    ],
+    [
+     56.573,
+     0.2
+    ],
+    [
+     56.823,
+     3.0
+    ],
+    [
+     57.073,
+     0.2
+    ],
+    [
+     57.323,
+     3.0
+    ],
+    [
+     57.573,
+     0.2
+    ],
+    [
+     57.823,
+     3.0
+    ],
+    [
+     58.073,
+     0.2
+    ],
+    [
+     58.323,
+     3.0
+    ],
+    [
+     58.573,
+     0.2
+    ],
+    [
+     58.82,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4862,
+   "v": 0.2403,
+   "dy": 0.7,
+   "color": "#3b7bff",
+   "dist": 2,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     52.073,
+     3.0
+    ],
+    [
+     52.323,
+     0.2
+    ],
+    [
+     52.573,
+     3.0
+    ],
+    [
+     52.823,
+     0.2
+    ],
+    [
+     53.073,
+     3.0
+    ],
+    [
+     53.323,
+     0.2
+    ],
+    [
+     53.573,
+     3.0
+    ],
+    [
+     53.823,
+     0.2
+    ],
+    [
+     54.073,
+     3.0
+    ],
+    [
+     54.323,
+     0.2
+    ],
+    [
+     54.573,
+     3.0
+    ],
+    [
+     54.823,
+     0.2
+    ],
+    [
+     55.073,
+     3.0
+    ],
+    [
+     55.323,
+     0.2
+    ],
+    [
+     55.573,
+     3.0
+    ],
+    [
+     55.823,
+     0.2
+    ],
+    [
+     56.073,
+     3.0
+    ],
+    [
+     56.323,
+     0.2
+    ],
+    [
+     56.573,
+     3.0
+    ],
+    [
+     56.823,
+     0.2
+    ],
+    [
+     57.073,
+     3.0
+    ],
+    [
+     57.323,
+     0.2
+    ],
+    [
+     57.573,
+     3.0
+    ],
+    [
+     57.823,
+     0.2
+    ],
+    [
+     58.073,
+     3.0
+    ],
+    [
+     58.323,
+     0.2
+    ],
+    [
+     58.573,
+     3.0
+    ],
+    [
+     58.823,
+     0.2
+    ],
+    [
+     59.12,
+     0
+    ]
+   ]
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/banca_strip.glb",
+   "u": 0.4784,
+   "v": 0.2427,
+   "t0": 58.72,
+   "t1": 65.224,
+   "op": [
+    [
+     58.72,
+     0
+    ],
+    [
+     58.92,
+     1
+    ],
+    [
+     64.924,
+     1
+    ],
+    [
+     65.224,
+     0
+    ]
+   ],
+   "vuelve": "una banca del Strip",
+   "escala": 0.004,
+   "giro": 0,
+   "mancha": 0.5,
+   "entra": "no",
+   "ancla": "banca_v",
+   "posa": "la banca, vacía: es la frase",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_walter.glb",
+   "u": 0.48088,
+   "v": 0.2423,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 58.72,
+   "t1": 65.224,
+   "anims": [
+    [
+     58.72,
+     "camina"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     58.72,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "rumboSuave": 0.45,
+   "vuelve": "el MISMO personaje (walter)",
+   "camina": [
+    [
+     58.72,
+     0.48088,
+     0.2423
+    ],
+    [
+     65.224,
+     0.48184,
+     0.2285
+    ]
+   ],
+   "ancla": "walter_f",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/vivo_ethel.glb",
+   "u": 0.48264,
+   "v": 0.2423,
+   "escala": 0.004,
+   "nivel": 0,
+   "t0": 58.72,
+   "t1": 65.224,
+   "anims": [
+    [
+     58.72,
+     "camina"
+    ]
+   ],
+   "mancha": false,
+   "op": [
+    [
+     58.72,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "realceTex": 0.16,
+   "frente": 180,
+   "rumboSuave": 0.45,
+   "vuelve": "el MISMO personaje (ethel)",
+   "camina": [
+    [
+     58.72,
+     0.48264,
+     0.2423
+    ],
+    [
+     65.224,
+     0.4836,
+     0.2285
+    ]
+   ],
+   "ancla": "ethel_f",
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47859,
+   "v": 0.24306,
+   "t0": 61.32,
+   "t1": 65.224,
+   "op": [
+    [
+     61.32,
+     0
+    ],
+    [
+     61.36,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 0,
+   "dy": [
+    [
+     61.32,
+     0.418
+    ],
+    [
+     61.56,
+     0.118
+    ],
+    [
+     61.63,
+     0.132
+    ],
+    [
+     61.7,
+     0.118
+    ]
+   ],
+   "tumba": [
+    [
+     61.32,
+     0
+    ],
+    [
+     61.56,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": false,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa_nuka.glb",
+   "u": 0.47816,
+   "v": 0.24316,
+   "t0": 61.433,
+   "t1": 65.224,
+   "op": [
+    [
+     61.433,
+     0
+    ],
+    [
+     61.473,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 37,
+   "dy": [
+    [
+     61.433,
+     0.422
+    ],
+    [
+     61.673,
+     0.122
+    ],
+    [
+     61.743,
+     0.136
+    ],
+    [
+     61.813,
+     0.122
+    ]
+   ],
+   "tumba": [
+    [
+     61.433,
+     40
+    ],
+    [
+     61.673,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47843,
+   "v": 0.24289,
+   "t0": 61.547,
+   "t1": 65.224,
+   "op": [
+    [
+     61.547,
+     0
+    ],
+    [
+     61.587,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 74,
+   "dy": [
+    [
+     61.547,
+     0.426
+    ],
+    [
+     61.787,
+     0.126
+    ],
+    [
+     61.857,
+     0.14
+    ],
+    [
+     61.927,
+     0.126
+    ]
+   ],
+   "tumba": [
+    [
+     61.547,
+     80
+    ],
+    [
+     61.787,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47866,
+   "v": 0.24321,
+   "t0": 61.66,
+   "t1": 65.224,
+   "op": [
+    [
+     61.66,
+     0
+    ],
+    [
+     61.7,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 111,
+   "dy": [
+    [
+     61.66,
+     0.43
+    ],
+    [
+     61.9,
+     0.13
+    ],
+    [
+     61.97,
+     0.14400000000000002
+    ],
+    [
+     62.04,
+     0.13
+    ]
+   ],
+   "tumba": [
+    [
+     61.66,
+     120
+    ],
+    [
+     61.9,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47794,
+   "v": 0.24302,
+   "t0": 61.773,
+   "t1": 65.224,
+   "op": [
+    [
+     61.773,
+     0
+    ],
+    [
+     61.813,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 148,
+   "dy": [
+    [
+     61.773,
+     0.418
+    ],
+    [
+     62.013,
+     0.118
+    ],
+    [
+     62.083,
+     0.132
+    ],
+    [
+     62.153,
+     0.118
+    ]
+   ],
+   "tumba": [
+    [
+     61.773,
+     160
+    ],
+    [
+     62.013,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa_nuka.glb",
+   "u": 0.47882,
+   "v": 0.24294,
+   "t0": 61.887,
+   "t1": 65.224,
+   "op": [
+    [
+     61.887,
+     0
+    ],
+    [
+     61.927,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 185,
+   "dy": [
+    [
+     61.887,
+     0.422
+    ],
+    [
+     62.127,
+     0.122
+    ],
+    [
+     62.197,
+     0.136
+    ],
+    [
+     62.267,
+     0.122
+    ]
+   ],
+   "tumba": [
+    [
+     61.887,
+     200
+    ],
+    [
+     62.127,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47826,
+   "v": 0.24328,
+   "t0": 62.0,
+   "t1": 65.224,
+   "op": [
+    [
+     62.0,
+     0
+    ],
+    [
+     62.04,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 222,
+   "dy": [
+    [
+     62.0,
+     0.426
+    ],
+    [
+     62.24,
+     0.126
+    ],
+    [
+     62.31,
+     0.14
+    ],
+    [
+     62.38,
+     0.126
+    ]
+   ],
+   "tumba": [
+    [
+     62.0,
+     240
+    ],
+    [
+     62.24,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47815,
+   "v": 0.24285,
+   "t0": 62.113,
+   "t1": 65.224,
+   "op": [
+    [
+     62.113,
+     0
+    ],
+    [
+     62.153,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 259,
+   "dy": [
+    [
+     62.113,
+     0.43
+    ],
+    [
+     62.353,
+     0.13
+    ],
+    [
+     62.423,
+     0.14400000000000002
+    ],
+    [
+     62.493,
+     0.13
+    ]
+   ],
+   "tumba": [
+    [
+     62.113,
+     0
+    ],
+    [
+     62.353,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47894,
+   "v": 0.24315,
+   "t0": 62.227,
+   "t1": 65.224,
+   "op": [
+    [
+     62.227,
+     0
+    ],
+    [
+     62.267,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 296,
+   "dy": [
+    [
+     62.227,
+     0.418
+    ],
+    [
+     62.467,
+     0.118
+    ],
+    [
+     62.537,
+     0.132
+    ],
+    [
+     62.607,
+     0.118
+    ]
+   ],
+   "tumba": [
+    [
+     62.227,
+     40
+    ],
+    [
+     62.467,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa_nuka.glb",
+   "u": 0.47785,
+   "v": 0.24316,
+   "t0": 62.34,
+   "t1": 65.224,
+   "op": [
+    [
+     62.34,
+     0
+    ],
+    [
+     62.38,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 333,
+   "dy": [
+    [
+     62.34,
+     0.422
+    ],
+    [
+     62.58,
+     0.122
+    ],
+    [
+     62.65,
+     0.136
+    ],
+    [
+     62.72,
+     0.122
+    ]
+   ],
+   "tumba": [
+    [
+     62.34,
+     80
+    ],
+    [
+     62.58,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47866,
+   "v": 0.24281,
+   "t0": 62.453,
+   "t1": 65.224,
+   "op": [
+    [
+     62.453,
+     0
+    ],
+    [
+     62.493,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 10,
+   "dy": [
+    [
+     62.453,
+     0.426
+    ],
+    [
+     62.693,
+     0.126
+    ],
+    [
+     62.763,
+     0.14
+    ],
+    [
+     62.833,
+     0.126
+    ]
+   ],
+   "tumba": [
+    [
+     62.453,
+     120
+    ],
+    [
+     62.693,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47859,
+   "v": 0.24333,
+   "t0": 62.567,
+   "t1": 65.224,
+   "op": [
+    [
+     62.567,
+     0
+    ],
+    [
+     62.607,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 47,
+   "dy": [
+    [
+     62.567,
+     0.43
+    ],
+    [
+     62.807,
+     0.13
+    ],
+    [
+     62.877,
+     0.14400000000000002
+    ],
+    [
+     62.947,
+     0.13
+    ]
+   ],
+   "tumba": [
+    [
+     62.567,
+     160
+    ],
+    [
+     62.807,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47783,
+   "v": 0.24291,
+   "t0": 62.68,
+   "t1": 65.224,
+   "op": [
+    [
+     62.68,
+     0
+    ],
+    [
+     62.72,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 84,
+   "dy": [
+    [
+     62.68,
+     0.418
+    ],
+    [
+     62.92,
+     0.118
+    ],
+    [
+     62.99,
+     0.132
+    ],
+    [
+     63.06,
+     0.118
+    ]
+   ],
+   "tumba": [
+    [
+     62.68,
+     200
+    ],
+    [
+     62.92,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa_nuka.glb",
+   "u": 0.47907,
+   "v": 0.243,
+   "t0": 62.793,
+   "t1": 65.224,
+   "op": [
+    [
+     62.793,
+     0
+    ],
+    [
+     62.833,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 121,
+   "dy": [
+    [
+     62.793,
+     0.422
+    ],
+    [
+     63.033,
+     0.122
+    ],
+    [
+     63.103,
+     0.136
+    ],
+    [
+     63.173,
+     0.122
+    ]
+   ],
+   "tumba": [
+    [
+     62.793,
+     240
+    ],
+    [
+     63.033,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.478,
+   "v": 0.24331,
+   "t0": 62.907,
+   "t1": 65.224,
+   "op": [
+    [
+     62.907,
+     0
+    ],
+    [
+     62.947,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 158,
+   "dy": [
+    [
+     62.907,
+     0.426
+    ],
+    [
+     63.147,
+     0.126
+    ],
+    [
+     63.217,
+     0.14
+    ],
+    [
+     63.287,
+     0.126
+    ]
+   ],
+   "tumba": [
+    [
+     62.907,
+     0
+    ],
+    [
+     63.147,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "modelo",
+   "gltf": "/videos/_kit_atlas3d/modelos_fo/chapa.glb",
+   "u": 0.47831,
+   "v": 0.24275,
+   "t0": 63.02,
+   "t1": 65.224,
+   "op": [
+    [
+     63.02,
+     0
+    ],
+    [
+     63.06,
+     1
+    ],
+    [
+     65.224,
+     1
+    ]
+   ],
+   "vuelve": "la paga, chapa por chapa",
+   "ancho": 0.038,
+   "giro": 195,
+   "dy": [
+    [
+     63.02,
+     0.43
+    ],
+    [
+     63.26,
+     0.13
+    ],
+    [
+     63.33,
+     0.14400000000000002
+    ],
+    [
+     63.4,
+     0.13
+    ]
+   ],
+   "tumba": [
+    [
+     63.02,
+     40
+    ],
+    [
+     63.26,
+     360
+    ]
+   ],
+   "mancha": false,
+   "realceTex": 0.35,
+   "posa": "chapa que ya cayó en la banca",
+   "decorado": true,
+   "sombraSol": false,
+   "manchaNegra": true
+  },
+  {
+   "tipo": "luz",
+   "u": 0.4794,
+   "v": 0.24506,
+   "dy": 0.4,
+   "color": "#ffd08a",
+   "dist": 1.0,
+   "decae": 1.8,
+   "intensidad": [
+    [
+     58.82,
+     0.5
+    ],
+    [
+     61.42,
+     1.6
+    ],
+    [
+     64.224,
+     1.7
+    ]
+   ]
+  },
+  {
+   "tipo": "ambiente",
+   "cielo": {
+    "arriba": "#0a0c1c",
+    "abajo": "#4a2c4c",
+    "op": [
+     [
+      1.0,
+      0
+     ],
+     [
+      1.9,
+      0.9
+     ],
+     [
+      12.166,
+      0.9
+     ],
+     [
+      12.766,
+      0
+     ],
+     [
+      25.491,
+      0
+     ],
+     [
+      26.391,
+      0.9
+     ],
+     [
+      38.877,
+      0.9
+     ],
+     [
+      39.477,
+      0
+     ],
+     [
+      45.883,
+      0
+     ],
+     [
+      46.783,
+      0.9
+     ],
+     [
+      47.943,
+      0.9
+     ],
+     [
+      48.543,
+      0
+     ],
+     [
+      51.823,
+      0
+     ],
+     [
+      52.723,
+      0.9
+     ],
+     [
+      65.124,
+      0.9
+     ],
+     [
+      65.724,
+      0
+     ]
+    ],
+    "horizonteSilueta": {
+     "estilo": "montana",
+     "altura": 0.085,
+     "color": "#15131f",
+     "color2": "#2a2136"
+    }
+   },
+   "niebla": {
+    "color": "#2c2236",
+    "densidad": [
+     [
+      0.9,
+      0
+     ],
+     [
+      1.9,
+      0.05
+     ],
+     [
+      12.166,
+      0.05
+     ],
+     [
+      12.766,
+      0
+     ],
+     [
+      25.391,
+      0
+     ],
+     [
+      26.391,
+      0.05
+     ],
+     [
+      38.877,
+      0.05
+     ],
+     [
+      39.477,
+      0
+     ],
+     [
+      45.783,
+      0
+     ],
+     [
+      46.783,
+      0.05
+     ],
+     [
+      47.943,
+      0.05
+     ],
+     [
+      48.543,
+      0
+     ],
+     [
+      51.723,
+      0
+     ],
+     [
+      52.723,
+      0.05
+     ],
+     [
+      65.124,
+      0.05
+     ],
+     [
+      65.724,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "tipo": "niebla_m15",
+   "disparos": [
+    {
+     "t0": 0.7,
+     "t1": 12.266,
+     "color": "#2c2236",
+     "dens": 0.05
+    },
+    {
+     "t0": 25.191,
+     "t1": 38.977,
+     "color": "#2c2236",
+     "dens": 0.05
+    },
+    {
+     "t0": 45.583,
+     "t1": 48.043,
+     "color": "#2c2236",
+     "dens": 0.05
+    },
+    {
+     "t0": 51.523,
+     "t1": 65.224,
+     "color": "#2c2236",
+     "dens": 0.05
+    }
+   ],
+   "decorado": true
+  },
+  {
+   "tipo": "contacto_cr",
+   "items": [
+    {
+     "t0": 0.8,
+     "t1": 12.766,
+     "op": [
+      [
+       0.8,
+       0
+      ],
+      [
+       0.92,
+       1
+      ],
+      [
+       12.666,
+       1
+      ],
+      [
+       12.766,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       0,
+       0.49688,
+       0.25074
+      ]
+     ],
+     "giro": [
+      [
+       0.8,
+       180
+      ],
+      [
+       9.136,
+       180
+      ],
+      [
+       9.636,
+       152
+      ]
+     ]
+    },
+    {
+     "t0": 0.8,
+     "t1": 12.766,
+     "op": [
+      [
+       0.8,
+       0
+      ],
+      [
+       0.92,
+       1
+      ],
+      [
+       12.666,
+       1
+      ],
+      [
+       12.766,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       0,
+       0.4992,
+       0.25074
+      ]
+     ],
+     "giro": [
+      [
+       0.8,
+       176
+      ],
+      [
+       9.136,
+       176
+      ],
+      [
+       9.636,
+       148
+      ]
+     ]
+    },
+    {
+     "t0": 8.266,
+     "t1": 12.766,
+     "op": [
+      [
+       8.266,
+       0
+      ],
+      [
+       8.386,
+       1
+      ],
+      [
+       12.666,
+       1
+      ],
+      [
+       12.766,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       0,
+       0.50224,
+       0.25498
+      ]
+     ],
+     "giro": [
+      [
+       8.266,
+       118
+      ],
+      [
+       10.536,
+       118
+      ],
+      [
+       11.136,
+       150
+      ]
+     ]
+    },
+    {
+     "t0": 12.566,
+     "t1": 15.544,
+     "op": [
+      [
+       12.566,
+       0
+      ],
+      [
+       12.686,
+       1
+      ],
+      [
+       15.444,
+       1
+      ],
+      [
+       15.544,
+       0
+      ]
+     ],
+     "rx": 0.4008,
+     "rz": 0.3375,
+     "pts": [
+      [
+       12.566,
+       0.5015,
+       0.3477
+      ],
+      [
+       15.544,
+       0.4915,
+       0.2977
+      ]
+     ]
+    },
+    {
+     "t0": 12.686,
+     "t1": 15.544,
+     "op": [
+      [
+       12.686,
+       0
+      ],
+      [
+       12.806,
+       1
+      ],
+      [
+       15.444,
+       1
+      ],
+      [
+       15.544,
+       0
+      ]
+     ],
+     "rx": 0.4008,
+     "rz": 0.3375,
+     "pts": [
+      [
+       12.686,
+       0.5105,
+       0.3477
+      ],
+      [
+       15.544,
+       0.5005,
+       0.2977
+      ]
+     ]
+    },
+    {
+     "t0": 25.191,
+     "t1": 39.477,
+     "op": [
+      [
+       25.191,
+       0
+      ],
+      [
+       25.311,
+       1
+      ],
+      [
+       39.377,
+       1
+      ],
+      [
+       39.477,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       25.191,
+       0.4974,
+       0.2633
+      ],
+      [
+       26.371,
+       0.49328,
+       0.25426
+      ],
+      [
+       39.477,
+       0.493263,
+       0.254224
+      ]
+     ]
+    },
+    {
+     "t0": 25.191,
+     "t1": 31.131,
+     "op": [
+      [
+       25.191,
+       0
+      ],
+      [
+       25.311,
+       1
+      ],
+      [
+       31.031,
+       1
+      ],
+      [
+       31.131,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       0,
+       0.49688,
+       0.25074
+      ]
+     ],
+     "giro": [
+      [
+       25.191,
+       180
+      ],
+      [
+       26.571,
+       180
+      ],
+      [
+       27.071,
+       152
+      ]
+     ]
+    },
+    {
+     "t0": 31.131,
+     "t1": 39.477,
+     "op": [
+      [
+       31.121,
+       0
+      ],
+      [
+       31.131,
+       1
+      ],
+      [
+       39.377,
+       1
+      ],
+      [
+       39.477,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       0,
+       0.4964,
+       0.25322
+      ]
+     ],
+     "giro": [
+      [
+       31.131,
+       180
+      ],
+      [
+       31.831,
+       166
+      ],
+      [
+       33.411,
+       166
+      ],
+      [
+       33.911,
+       196
+      ],
+      [
+       36.751,
+       196
+      ],
+      [
+       37.591,
+       178
+      ]
+     ]
+    },
+    {
+     "t0": 25.191,
+     "t1": 39.477,
+     "op": [
+      [
+       25.191,
+       0
+      ],
+      [
+       25.311,
+       1
+      ],
+      [
+       39.377,
+       1
+      ],
+      [
+       39.477,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       0,
+       0.4992,
+       0.25074
+      ]
+     ],
+     "giro": [
+      [
+       25.191,
+       176
+      ],
+      [
+       26.571,
+       176
+      ],
+      [
+       27.071,
+       160
+      ],
+      [
+       31.031,
+       160
+      ],
+      [
+       31.431,
+       136
+      ]
+     ]
+    },
+    {
+     "t0": 51.523,
+     "t1": 58.82,
+     "op": [
+      [
+       51.523,
+       0
+      ],
+      [
+       51.643,
+       1
+      ],
+      [
+       58.72,
+       1
+      ],
+      [
+       58.82,
+       0
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       0,
+       0.4802,
+       0.2413
+      ]
+     ],
+     "giro": [
+      [
+       51.523,
+       176
+      ],
+      [
+       52.923,
+       176
+      ],
+      [
+       53.323,
+       140
+      ],
+      [
+       54.323,
+       140
+      ],
+      [
+       54.723,
+       200
+      ]
+     ]
+    },
+    {
+     "t0": 58.72,
+     "t1": 65.224,
+     "op": [
+      [
+       58.72,
+       1
+      ],
+      [
+       65.224,
+       1
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       58.72,
+       0.48088,
+       0.2423
+      ],
+      [
+       65.224,
+       0.48184,
+       0.2285
+      ]
+     ]
+    },
+    {
+     "t0": 58.72,
+     "t1": 65.224,
+     "op": [
+      [
+       58.72,
+       1
+      ],
+      [
+       65.224,
+       1
+      ]
+     ],
+     "rx": 0.152,
+     "rz": 0.128,
+     "pts": [
+      [
+       58.72,
+       0.48264,
+       0.2423
+      ],
+      [
+       65.224,
+       0.4836,
+       0.2285
+      ]
+     ]
+    }
+   ],
+   "decorado": true
+  },
+  {
+   "tipo": "cabeza_cr",
+   "ids": [
+    "walter",
+    "ethel",
+    "heck",
+    "walter_m",
+    "ethel_m",
+    "mensajero",
+    "walter_b",
+    "walter_c",
+    "ethel_b",
+    "heck_b",
+    "walter_f",
+    "ethel_f"
+   ],
+   "decorado": true
+  },
+  {
+   "tipo": "pro",
+   "muestras": 24,
+   "sombraNubes": 0.15,
+   "sol": [
+    [
+     0.0,
+     [
+      -30,
+      30,
+      34
+     ]
+    ],
+    [
+     64.224,
+     [
+      -30,
+      30,
+      34
+     ]
+    ]
+   ],
+   "viento": {
+    "dir": [
+     -0.8,
+     0.3
+    ],
+    "fuerza": 0.04,
+    "vel": 1.0
+   },
+   "niebla": {
+    "densidad": 0.004,
+    "base": 0,
+    "alto": 1.3,
+    "dia": 1.0,
+    "color": "#b9b28e",
+    "rayo": "#ffe9c4",
+    "rayos": [
+     [
+      0.0,
+      0.1
+     ],
+     [
+      0.7,
+      0.45
+     ],
+     [
+      64.224,
+      0.45
+     ]
+    ],
+    "max": 90,
+    "grumos": 0.6,
+    "g": 0.55
+   },
+   "lente": {
+    "obturador": 0.5,
+    "apertura": 4.5,
+    "foco": 1.0,
+    "sol": 0.012
+   },
+   "bloom": {
+    "k": 0.22,
+    "umbral": 0.82,
+    "abre": 0.8
+   },
+   "ao": 0.5,
+   "aoRadio": 0.3,
+   "color": {
+    "exposicion": [
+     [
+      0.0,
+      0.9
+     ],
+     [
+      1.1,
+      0.55
+     ],
+     [
+      12.416,
+      0.55
+     ],
+     [
+      12.916,
+      0.85
+     ],
+     [
+      15.194,
+      0.85
+     ],
+     [
+      25.191,
+      0.55
+     ],
+     [
+      64.224,
+      0.55
+     ]
+    ],
+    "contraste": 1.05,
+    "sat": 1.0,
+    "vineta": 0.2,
+    "grano": 0.008,
+    "sombras": "#e2efe0",
+    "luces": "#fff3e0"
+   }
+  }
+ ],
+ "camara": [
+  {
+   "t": 0.0,
+   "u": 0.502,
+   "v": 0.2777,
+   "dist": 30.0,
+   "incl": 50,
+   "giro": -12.0
+  },
+  {
+   "t": 1.18,
+   "u": 0.492,
+   "v": 0.2627,
+   "dist": 14.0,
+   "incl": 34,
+   "giro": -10.0
+  },
+  {
+   "t": 3.676,
+   "u": 0.4964,
+   "v": 0.2537,
+   "dist": 4.6,
+   "incl": 26,
+   "giro": -5.0,
+   "fov": 35,
+   "sobre": 0.55
+  },
+  {
+   "t": 5.256,
+   "u": 0.498,
+   "v": 0.2509,
+   "dist": 2.3,
+   "incl": 26,
+   "giro": -3.0,
+   "fov": 35,
+   "sobre": 0.36
+  },
+  {
+   "t": 6.236,
+   "u": 0.49744,
+   "v": 0.2509,
+   "dist": 1.3,
+   "incl": 26,
+   "giro": 3.0,
+   "fov": 35,
+   "sobre": 0.36
+  },
+  {
+   "t": 7.396,
+   "u": 0.4984,
+   "v": 0.2509,
+   "dist": 1.3,
+   "incl": 26,
+   "giro": -4.0,
+   "fov": 35,
+   "sobre": 0.35
+  },
+  {
+   "t": 8.716,
+   "u": 0.499,
+   "v": 0.2527,
+   "dist": 2.1,
+   "incl": 26,
+   "giro": -5.0,
+   "fov": 35,
+   "sobre": 0.32
+  },
+  {
+   "t": 10.636,
+   "u": 0.4992,
+   "v": 0.2533,
+   "dist": 1.75,
+   "incl": 26,
+   "giro": -3.0,
+   "fov": 35,
+   "sobre": 0.26
+  },
+  {
+   "t": 11.576,
+   "u": 0.49992,
+   "v": 0.2539,
+   "dist": 1.6,
+   "incl": 26,
+   "giro": 2.0,
+   "fov": 35,
+   "sobre": 0.27
+  },
+  {
+   "t": 12.316,
+   "u": 0.4998,
+   "v": 0.2537,
+   "dist": 1.75,
+   "incl": 26,
+   "giro": 4.0,
+   "fov": 35,
+   "sobre": 0.3
+  },
+  {
+   "t": 12.966,
+   "u": 0.5027911349899261,
+   "v": 0.327521356615178,
+   "dist": 7.2,
+   "incl": 26,
+   "giro": -12.0,
+   "fov": 35,
+   "sobre": 0.7
+  },
+  {
+   "t": 13.556,
+   "u": 0.5010080591000672,
+   "v": 0.3134078576225657,
+   "dist": 8.6,
+   "incl": 26,
+   "giro": -4.0,
+   "fov": 35,
+   "sobre": 1.1
+  },
+  {
+   "t": 15.394,
+   "u": 0.4954533243787778,
+   "v": 0.28201699126930874,
+   "dist": 8.2,
+   "incl": 26,
+   "giro": 2.0,
+   "fov": 35,
+   "sobre": 1.2
+  },
+  {
+   "t": 25.491,
+   "u": 0.497,
+   "v": 0.2537,
+   "dist": 2.7,
+   "incl": 26,
+   "giro": -6.0,
+   "fov": 35,
+   "sobre": 0.36
+  },
+  {
+   "t": 26.571,
+   "u": 0.4968,
+   "v": 0.2525,
+   "dist": 1.9,
+   "incl": 26,
+   "giro": 4.0,
+   "fov": 35,
+   "sobre": 0.36
+  },
+  {
+   "t": 28.111,
+   "u": 0.4976,
+   "v": 0.2511,
+   "dist": 1.35,
+   "incl": 26,
+   "giro": 7.0,
+   "fov": 35,
+   "sobre": 0.35
+  },
+  {
+   "t": 30.111,
+   "u": 0.49776,
+   "v": 0.25098,
+   "dist": 1.15,
+   "incl": 26,
+   "giro": 3.0,
+   "fov": 35,
+   "sobre": 0.35
+  },
+  {
+   "t": 31.331,
+   "u": 0.49712,
+   "v": 0.2525,
+   "dist": 1.7,
+   "incl": 26,
+   "giro": -4.0,
+   "fov": 35,
+   "sobre": 0.37
+  },
+  {
+   "t": 32.131,
+   "u": 0.4956,
+   "v": 0.25322,
+   "dist": 1.6,
+   "incl": 26,
+   "giro": -6.0,
+   "fov": 35,
+   "sobre": 0.33
+  },
+  {
+   "t": 33.711,
+   "u": 0.49552,
+   "v": 0.25338,
+   "dist": 1.45,
+   "incl": 26,
+   "giro": -2.0,
+   "fov": 35,
+   "sobre": 0.33
+  },
+  {
+   "t": 35.551,
+   "u": 0.49568,
+   "v": 0.2533,
+   "dist": 1.5,
+   "incl": 26,
+   "giro": 4.0,
+   "fov": 35,
+   "sobre": 0.33
+  },
+  {
+   "t": 37.791,
+   "u": 0.49568,
+   "v": 0.25338,
+   "dist": 1.25,
+   "incl": 26,
+   "giro": 7.0,
+   "fov": 35,
+   "sobre": 0.33
+  },
+  {
+   "t": 39.177,
+   "u": 0.49568,
+   "v": 0.25338,
+   "dist": 1.2,
+   "incl": 26,
+   "giro": 8.0,
+   "fov": 35,
+   "sobre": 0.33
+  },
+  {
+   "t": 45.883,
+   "u": 0.4784,
+   "v": 0.2437,
+   "dist": 2.8,
+   "incl": 26,
+   "giro": -14.0,
+   "fov": 35,
+   "sobre": 0.4
+  },
+  {
+   "t": 46.463,
+   "u": 0.4796,
+   "v": 0.2425,
+   "dist": 2.4,
+   "incl": 26,
+   "giro": -6.0,
+   "fov": 35,
+   "sobre": 0.38
+  },
+  {
+   "t": 48.243,
+   "u": 0.4824,
+   "v": 0.2413,
+   "dist": 1.7,
+   "incl": 26,
+   "giro": 6.0,
+   "fov": 35,
+   "sobre": 0.38
+  },
+  {
+   "t": 51.823,
+   "u": 0.4802,
+   "v": 0.2413,
+   "dist": 3.0,
+   "incl": 26,
+   "giro": -16.0,
+   "fov": 35,
+   "sobre": 0.36
+  },
+  {
+   "t": 52.923,
+   "u": 0.4802,
+   "v": 0.2413,
+   "dist": 2.5,
+   "incl": 26,
+   "giro": -6.0,
+   "fov": 35,
+   "sobre": 0.37
+  },
+  {
+   "t": 54.323,
+   "u": 0.4802,
+   "v": 0.2413,
+   "dist": 1.8,
+   "incl": 26,
+   "giro": 2.0,
+   "fov": 35,
+   "sobre": 0.38
+  },
+  {
+   "t": 55.143,
+   "u": 0.48032,
+   "v": 0.2413,
+   "dist": 1.35,
+   "incl": 26,
+   "giro": 8.0,
+   "fov": 35,
+   "sobre": 0.4
+  },
+  {
+   "t": 56.503,
+   "u": 0.48088,
+   "v": 0.2413,
+   "dist": 1.25,
+   "incl": 26,
+   "giro": 12.0,
+   "fov": 35,
+   "sobre": 0.4
+  },
+  {
+   "t": 58.62,
+   "u": 0.48088,
+   "v": 0.2413,
+   "dist": 1.7,
+   "incl": 26,
+   "giro": 10.0,
+   "fov": 35,
+   "sobre": 0.38
+  },
+  {
+   "t": 59.07,
+   "u": 0.48,
+   "v": 0.2413,
+   "dist": 2.3,
+   "incl": 26,
+   "giro": -4.0,
+   "fov": 35,
+   "sobre": 0.34
+  },
+  {
+   "t": 59.8,
+   "u": 0.48,
+   "v": 0.2413,
+   "dist": 2.0,
+   "incl": 26,
+   "giro": 2.0,
+   "fov": 35,
+   "sobre": 0.32
+  },
+  {
+   "t": 61.62,
+   "u": 0.47952,
+   "v": 0.2417,
+   "dist": 1.85,
+   "incl": 26,
+   "giro": 6.0,
+   "fov": 35,
+   "sobre": 0.33
+  },
+  {
+   "t": 63.02,
+   "u": 0.4796,
+   "v": 0.2415,
+   "dist": 1.72,
+   "incl": 26,
+   "giro": 9.0,
+   "fov": 35,
+   "sobre": 0.33
+  },
+  {
+   "t": 64.224,
+   "u": 0.47968,
+   "v": 0.2413,
+   "dist": 1.7,
+   "incl": 26,
+   "giro": 11.0,
+   "fov": 35,
+   "sobre": 0.35
+  }
+ ]
+}

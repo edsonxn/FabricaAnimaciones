@@ -8,9 +8,9 @@
     "zona": "America/Mexico_City",
     "hora_local": "12:00",
     "utc": "18:00",
-    "ciclo_dias": 3,
+    "ciclo_dias": 4,
     "separacion_min_horas": 72,
-    "nota": "Desde el 2-dic-2026: cada 3 días a las 12:00 CDMX, como Tamriel (el usuario (2-dic-2026): «bajar a Radio Yermo a 3 días como todos, acaba de explotar en vistas». Datos (yt metricas 28 d, 2-dic): 263 suscriptores; 15 ENEMIGOS ocultos 6 298 vistas (62,8 % visto), Yermo Capital DESPUÉS 3 551, 15 cosas que NUNCA 3 168 (62,4 %); 1 282 vistas y +24 suscriptores en la ventana (antes: 23 vistas en 28 d). Se cumplió el umbral del 29-nov (> ~500 vistas a 7 días).) Desde el 29-nov-2026: cada 7 días (Claude (R05, aprobado por el usuario 29-nov-2026): 23 vistas en 28 d con 6 videos; se espacia para dar GPU a Expediente 141, Tamriel y Runa hasta que despegue). Volver a acercar el ciclo cuando un video pase de ~500 vistas a 7 días. 12:00 CDMX = 18:00 UTC desde el 25-nov-2026 (antes 09:15). Sigue a Crónicas de Tamriel (orden del usuario del 17-nov-2026): Tamriel pasó a 12:00 el 25-nov-2026 con su gráfica de horas de Studio (pico 15-18 CDMX). Radio Yermo aún sin gráfica propia. Nota anterior: Desde el 2.º video, los MISMOS tiempos que Crónicas de Tamriel (el usuario, 17-nov-2026): cada 3 días a las 09:15 CDMX. AJUSTABLE por Claude con datos.",
+    "nota": "31-dic-2026 (Edson: «también Yermo súbele 1 día a su ciclo»): un video cada 4 días, antes 3. Desde el 2-dic-2026: cada 3 días a las 12:00 CDMX, como Tamriel (el usuario (2-dic-2026): «bajar a Radio Yermo a 3 días como todos, acaba de explotar en vistas». Datos (yt metricas 28 d, 2-dic): 263 suscriptores; 15 ENEMIGOS ocultos 6 298 vistas (62,8 % visto), Yermo Capital DESPUÉS 3 551, 15 cosas que NUNCA 3 168 (62,4 %); 1 282 vistas y +24 suscriptores en la ventana (antes: 23 vistas en 28 d). Se cumplió el umbral del 29-nov (> ~500 vistas a 7 días).) Desde el 29-nov-2026: cada 7 días (Claude (R05, aprobado por el usuario 29-nov-2026): 23 vistas en 28 d con 6 videos; se espacia para dar GPU a Expediente 141, Tamriel y Runa hasta que despegue). Volver a acercar el ciclo cuando un video pase de ~500 vistas a 7 días. 12:00 CDMX = 18:00 UTC desde el 25-nov-2026 (antes 09:15). Sigue a Crónicas de Tamriel (orden del usuario del 17-nov-2026): Tamriel pasó a 12:00 el 25-nov-2026 con su gráfica de horas de Studio (pico 15-18 CDMX). Radio Yermo aún sin gráfica propia. Nota anterior: Desde el 2.º video, los MISMOS tiempos que Crónicas de Tamriel (el usuario, 17-nov-2026): cada 3 días a las 09:15 CDMX. AJUSTABLE por Claude con datos.",
     "historial": [
       {
         "fecha": "2026-11-17",
@@ -208,6 +208,15 @@
       "fecha": null,
       "visibilidad": "public",
       "formato": "top 15 (18:04): villanos de FO1/2/3/NV/FO4 con su fuente; Kit Atlas Pip-Boy 5 tomas (29 %, 21.8 % a la vista), clips reales, OST oficial; miniatura ES/EN/PT/AR/ID/RU + 2 de prueba A/B; monetizado + mid-roll"
+    },
+    {
+      "titulo": "Las 15 MISIONES más CRUELES de Fallout",
+      "id": "STUHvaBO0As",
+      "programado": "2027-01-02T18:05:00Z",
+      "video": "fo_misiones_crueles",
+      "fecha": null,
+      "visibilidad": "private",
+      "formato": "top 15 (18:55): decisiones crueles de FO1/3/NV/FO4; Kit Atlas Pip-Boy 6 tomas (30 %, 21,5 % a la vista), clips reales, OST oficial; miniatura ES/EN/en-US/PT/AR/ID/RU + 2 de prueba A/B; monetizado + mid-roll"
     }
   ],
   "ideas": {

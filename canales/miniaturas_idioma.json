@@ -1244,5 +1244,26 @@
       "ru": "salida/miniatura_ru.jpg"
     },
     "pendientes": []
+  },
+  "STUHvaBO0As": {
+    "video": "fo_misiones_crueles",
+    "canal": "radio_yermo",
+    "hechas": {
+      "en": "2026-12-31",
+      "pt-BR": "2026-12-31",
+      "ar": "2026-12-31",
+      "id": "2026-12-31",
+      "ru": "2026-12-31",
+      "en-US": "2026-12-31"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg",
+      "en-US": "salida/miniatura_en.jpg"
+    },
+    "pendientes": []
   }
 }

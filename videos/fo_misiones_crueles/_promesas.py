@@ -144,7 +144,7 @@ EXPL = [
     ('cierre_0', 'Alberto confiesa', 'tarjeta de Alberto', 'com_UgwbwI'),
     ('cierre_1', 'Crónicas de Tamriel', 'Crónicas de Tamriel', 'aviso'),
 ]
-_BIEN = ""   # hojas miradas (filas)
+_BIEN = "1-77"   # hojas miradas (filas)
 _VISTO_FILA = {}
 
 

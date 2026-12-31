@@ -1,0 +1,2 @@
+python -I -X utf8 pueblos.py terreno repconn_domo 2>&1 | cut -c1-120; (cd ../../..; python -X utf8 videos/fo_misiones_crueles/atlas/_alt16.py | tail -1; python -X utf8 videos/fo_misiones_crueles/atlas/nif_cpu.py ciudad repconn_domo; python -X utf8 videos/fo_misiones_crueles/atlas/_suelo_real.py repconn_domo 2048 | tail -1)
+python -X utf8 _aplana.py repconn_domo; python -X utf8 _aplana.py repconn_zona; python -X utf8 _vidrio.py sec_repconn_domo sec_repconn_domo_llano sec_repconn_zona_llano

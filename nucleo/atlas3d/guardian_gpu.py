@@ -29,6 +29,8 @@ el de más arriba. No cuenta el congelado, el que espera a otro trabajo (abrazo 
 rato en que la PC estuvo suspendida. Queda «PASMADO» en guardian.log y una línea en pasmados.jsonl; turno.py lo dice al
 terminar y sale con 138. Un trabajo que da vueltas gastando CPU NO se detecta.
 
+DESCARGAS (31-dic-2026): un yt-dlp suelto que no avanza también se suelta (vigia_bajadas); queda «DESCARGA COLGADA».
+
 Estado en nucleo/datos/maquina/guardian.json (lo que está congelado) y bitácora en guardian.log.
 """
 import json
@@ -328,6 +330,68 @@ def vigia_pasmados(trab, cong, dueno, seco=False):
                 v["quieto"] = 0.0
 
 
+_bajadas = {}                                              # pid:arranque -> dict(t, visto, g, quieto) de cada yt-dlp suelto
+_bajadas_t = 0.0
+ES_BAJADA = re.compile(r'(^|[\\/\s"])yt[-_]dlp(\.exe|\.py|\.cmd)?("|\s|$)', re.I)
+BAJADA_LENTA_S, BAJADA_LENTA_B = 1800, 30 * 1024 * 1024    # 30 min de vida y menos de 30 MB movidos = no avanza
+
+
+def vigia_bajadas(trab, seco=False):
+    """31-dic-2026 (Edson: «cuida esos procesos que solo estorban o ocupan cosas»; un yt-dlp de wow_premios_ocultos llevaba
+    1 h 20 min sin bajar nada). Las descargas no usan GPU y nadie las vigilaba: la que pasa PASMADO_S sin CPU, disco ni red,
+    o vive 30 min sin mover 30 MB, se mata SOLA ella con sus hijos; el script que la lanzó sigue con la que sigue."""
+    global _bajadas_t
+    ahora = time.time()
+    if ahora - _bajadas_t < TRAMO_S:
+        return
+    _bajadas_t = ahora
+    ajenos = {x for t in trab.values() for x in t["pids"]}  # lo de la fila ya lo mira vigia_pasmados
+    son = {}
+    for q in psutil.process_iter(["name"]):
+        try:
+            n = q.info["name"] or ""
+            if q.pid in ajenos or not (n.lower().startswith("yt-dlp") or turno.PYTHON_EXE.match(n)):
+                continue
+            c = q.cmdline()
+            if ES_BAJADA.search(" ".join(c[:4])) and "--wait-for-video" not in c:
+                son[q.pid] = (q, " ".join(c))
+        except (psutil.Error, OSError):
+            pass
+    vistas = set()
+    for p, (q, desc) in son.items():
+        try:
+            if q.ppid() in son:                            # yt-dlp.exe lanza su propio python: cuenta el de afuera
+                continue
+            arbol = [q] + q.children(recursive=True)
+            nac = q.create_time()
+        except (psutil.Error, OSError):
+            continue
+        k = f"{p}:{nac:.0f}"
+        vistas.add(k)
+        g, v = gasto_de([x.pid for x in arbol]), _bajadas.get(k)
+        if v is None or ahora - v["visto"] > 180:           # nueva, o la PC estuvo suspendida
+            _bajadas[k] = dict(visto=ahora, g=g, quieto=0.0, vida=0.0, movido=0)
+            continue
+        cpu, byt, nuevos = gastado(v["g"], g)
+        dt = ahora - v["visto"]
+        v.update(visto=ahora, g=g, vida=v["vida"] + dt, movido=v["movido"] + byt,
+                 quieto=v["quieto"] + dt if cpu < TRAMO_CPU and byt < TRAMO_IO and not nuevos else 0.0)
+        lenta = v["vida"] >= BAJADA_LENTA_S and v["movido"] < BAJADA_LENTA_B
+        if v["quieto"] < PASMADO_S and not lenta:
+            continue
+        por = f"{v['quieto'] / 60:.0f} min sin hacer nada" if not lenta else f"{v['movido'] / 1e6:.0f} MB en {v['vida'] / 60:.0f} min"
+        log(f"{'[seco] ' if seco else ''}DESCARGA COLGADA ({por}) → SUELTA (pid {p}): {desc[:200]}")
+        if seco:
+            continue
+        for x in reversed(arbol):
+            try:
+                x.kill()
+            except (psutil.Error, OSError):
+                pass
+    for k in [k for k in _bajadas if k not in vistas]:
+        del _bajadas[k]
+
+
 _abrazo = {}                                               # gasto del dueño en la vuelta anterior
 
 
@@ -416,6 +480,7 @@ def vuelta(st, seco=False):
             log(f"SUELTO {quien} (pid {r}, {n} procesos, congelado {espero:.0f} min): {t['desc'][:110]}")
     if trab:
         vigia_pasmados(trab, cong, dueno, seco)
+    vigia_bajadas(trab, seco)
     if not seco:
         guardar(st)
     return trab, activos

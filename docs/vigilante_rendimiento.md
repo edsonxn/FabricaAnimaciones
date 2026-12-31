@@ -157,3 +157,8 @@ La misma toma con y sin turbo, y con menos muestras (piden tarjeta) · cuánto s
 1. Con la fila vacía: `R/prueba_muestras.py` y la misma toma con `FAB_TURBO_N` 1, 2 y 4.
 2. Si se aprueba el carril: un MASTER viejo junto a un render de prueba, midiendo los dos.
 3. Repetir `R/huecos.py` con una semana completa.
+
+## Descargas colgadas (31-dic-2026)
+Edson: «cuida esos procesos que solo estorban o ocupan cosas». El guardián solo miraba trabajos de GPU; un `yt-dlp` suelto llevaba 1 h 20 min sin bajar nada.
+Ahora `guardian_gpu.vigia_bajadas` suelta la descarga que pasa 10 min quieta o vive 30 min con menos de 30 MB (mata solo esa descarga; el script que la lanzó sigue).
+Probado con una colgada, una que sí baja y un proceso ajeno: solo cayó la colgada. Los demás procesos sueltos sin GPU siguen sin vigilancia automática.

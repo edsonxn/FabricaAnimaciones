@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: gaia_eterna · Short/vertical 1080x1920, ~120 s · fecha meta: la decide el hilo al cerrar (canal sin `yt conectar`: subida por Studio o conectar antes)
 - estilo: COMPILACIÓN vertical de gameplay propio (base `videos/tes_embry_short/montar.py`) + voz clonada de Gaia comentando con humor + telestrador de ANÁLISIS TÁCTICO (anillos, flechas, pausa, cámara lenta: `nucleo/mg_tactica.py`, `docs/estilo_analisis_tactico.md`) + Kit Atlas 3D de la arena (gancho, ≤ 30 %, al inicio)
-- etapa: voz hecha (cuenta 4) · `seleccionar` en fila de GPU · montar.py en borrador (120,5 s) · Atlas T1/T2 en la sesión Gavilán
-- siguiente: al salir `seleccionar` → `python nucleo/idioma_voz.py gaia_arenas_jugadas` → `python montar.py --hoja-clave` → con T1/T2 listas, render dentro de `turno.py`: `python nucleo/atlas3d/turno.py --yo gaia_arenas_jugadas "python videos/gaia_arenas_jugadas/montar.py"`
+- etapa: ✔ TERMINADO (31-dic, lo pidió Edson: fuera de la lista). MASTER V2 y hoja de subida en `_entrega/`; lo sube Zyanya por Studio.
+- siguiente: nada en la fábrica; al tener el enlace, registrarlo en `canales/gaia_eterna.json` y `BITACORA.md`.
 
 ## Sesiones
 - alias: arenas de Gaia, mejores jugadas de arena, short de arenas

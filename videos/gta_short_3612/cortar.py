@@ -9,12 +9,12 @@ P = {
  '007': [(K('59-67'), 2.0, 2.90, .47, .08, .80), (K('168-192'), 4.0, None, .70, .12, .84)],
  '008': [(M('020'), 0.2, 1.35, .53, .10, .86), (K('1150-1162'), 0.0, None, .60, .12, .88)],
  '009': [(K('1070-1086'), 10.0, 1.30, .56, .06, .84), (K('1150-1162'), 3.9, None, .50, .13, .88)],
- '010': [(K('1188-1200'), 3.2, 2.30, .36, .16, .94), (M('014'), 0.0, None, .30, .06, .88)],
- '013': [(M('025'), 2.1, 2.30, .54, .04, .84), (M('025'), 4.6, None, .53, .04, .84)],
- '014': [(M('003'), 1.0, None, .36, .06, .84)],
- '015': [(K('168-192'), 21.75, 1.55, .42, .08, .84), (K('1188-1200'), 6.8, None, .32, .14, .94)],
+ '010': [(REF, 1192.1, 2.75, None, 0, 1), (M('014'), 0.0, None, .30, .06, .88)],      # despertar real en el refugio: solo hay 360p → panel 16:9 completo sobre su propio fondo
+ '013': [(M('025'), 2.1, 2.30, .54, .04, .84), (M('025'), 4.6, None, .505, 0, .86)],
+ '014': [(M('003'), 1.0, None, .45, .06, .84)],
+ '015': [(M('192'), 1.5, 2.2, .47, .08, .92), (K('168-192'), 21.75, None, .42, .08, .84, .45)],
 }
-GAMMA = {'002': 1.3, '010': 1.2, '013': 1.35, '014': 1.2}     # escenas oscuras: se tiene que ver en el celular
+GAMMA = {'002': 1.3, '010': 1.2, '013': 1.35, '014': 1.2, '015': 1.3}
 B = json.load(open(os.path.join(AQ, 'beats.json'), encoding='utf8')); B = B if isinstance(B, list) else B.get('beats') or B.get('escenas')
 os.makedirs(os.path.join(AQ, 'medios'), exist_ok=True)
 solo = sys.argv[1:]
@@ -23,10 +23,15 @@ for i, b in enumerate(B, 1):
     if n not in P or (solo and n not in solo): continue
     t0, t1 = [float(b[k]) for k in (('t0', 't1') if 't0' in b else ('ini', 'fin') if 'ini' in b else ('start', 'end'))]
     d = t1 - t0 + .12; tr = P[n]; usado = 0; ent = []; f = []
-    for j, (src, s, du, cx, y0, y1) in enumerate(tr):
+    for j, (src, s, du, cx, y0, y1, *vel) in enumerate(tr):
+        vel = vel[0] if vel else 1      # < 1 = cámara lenta
         du = du or d - usado; usado += du
         ent += ['-ss', str(s), '-i', src]
-        f.append(f"[{j}:v]trim=0:{du:.3f},setpts=PTS-STARTPTS,crop=w='ih*{y1-y0}*9/16':h='ih*{y1-y0}':x='max(0,min(iw-ow,iw*{cx}-ow/2))':y='ih*{y0}',"
+        if cx is None:
+            f.append(f"[{j}:v]trim=0:{du:.3f},setpts=PTS-STARTPTS,crop=iw*.80:ih:iw*.02:0,split[a{j}][b{j}];[a{j}]scale=-2:1920,crop=1080:1920,gblur=sigma=26,eq=brightness=-.16:saturation=1.3[c{j}];"
+                     f"[b{j}]scale=1040:-2:flags=lanczos,unsharp=7:7:0.8,pad=iw+12:ih+12:6:6:color=0xff3fa4[d{j}];[c{j}][d{j}]overlay=(W-w)/2:(H-h)/2-60,fps=30,tpad=stop_mode=clone:stop_duration=0.4,trim=0:{du:.3f},setsar=1[v{j}]")
+            continue
+        f.append(f"[{j}:v]trim=0:{du*vel:.3f},setpts=(PTS-STARTPTS)/{vel},crop=w='ih*{y1-y0}*9/16':h='ih*{y1-y0}':x='max(0,min(iw-ow,iw*{cx}-ow/2))':y='ih*{y0}',"
                  f"scale=1080:1920:flags=lanczos,unsharp=5:5:0.5,eq=gamma={GAMMA.get(n,1)},fps=30,tpad=stop_mode=clone:stop_duration=0.4,trim=0:{du:.3f},setsar=1[v{j}]")
     f.append(''.join(f'[v{j}]' for j in range(len(tr))) + f'concat=n={len(tr)}:v=1[o]')
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ent + ['-filter_complex', ';'.join(f), '-map', '[o]', '-an', '-c:v', 'libx264', '-crf', '16', '-preset', 'fast',

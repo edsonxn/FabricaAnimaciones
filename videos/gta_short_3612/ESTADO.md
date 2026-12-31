@@ -1,9 +1,9 @@
 # NEVER Enter Code 3612 in GTA 6 — ESTADO
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
-- canal: neon_swamp_files (EN) · SHORT vertical ~53 s · sin fecha: detrás de Yermo y Warcraft
+- canal: neon_swamp_files (EN) · SHORT vertical ≤ 60 s · PRIORIDAD (Edson, 31-dic): se publica en cuanto esté; voz original inglés + pistas propias es, de, ru
 - estilo: secuencia_yt vertical: ~mitad gameplay real (iK8_QUbQKGU, bunker_hd, K5QPdfXQjrc en gta_secretos_leonida/recursos/ref y medios/scene-001,002,003,013-016,022-025) + 3 tomas 3D propias
-- etapa: voz grabada (8 frases, 51,4 s, voz K3TeN3ZVK8WnOeJ0NYqZ la del canal); selección en la fila (_sel.log); Gavilán haciendo T1 isla (g_1), T2 pozo (b_0), T3 tres cuerpos (b_3) en atlas/
-- siguiente: revisar cuadros 3D (revisor aparte), cortar clips a 9:16, efectos, mezcla, MASTER, portada, youtube.json
+- etapa: ◐ 31-dic 13:05: b_2 aceptada (TAIL_MAX_POR_FRASE 1.2) y `seleccionar`+`tiempo`+idioma formados (_sel3.log); BPM 104 y post 1.7 para quitar 2,7 s mudos; efectos.py ✔ (kit nuevo nucleo/mg_neon_short.py), música polybius__lyria_tramo1 ✔, youtube.json ✔ (4 idiomas), doblaje es/de/ru grabado
+- siguiente: al salir los tiempos: atlas/tomas.py → ver hojas _f (Gavilán) → render 3 tomas → beats + cortar.py → lyria_tramos armar → fx → mezcla → video → final → verificar → doblaje.py ajustar+mezclar → subir y PUBLICAR → pistas en Studio
 
 
 ## Sesiones (plan de tramos · «continúa el video <alias>» retoma aquí · protocolo docs/sesiones.md)
@@ -17,12 +17,16 @@
 
 ## Decisiones del episodio (preguntadas al usuario al empezar)
 - Sin el usuario (31-dic): clones = PREGUNTA, no afirmación; no se usa la pizarra de Hamlet (rumor); yt-dlp pidió «not a bot» en 2 videos: NO se usaron cookies, se tomó el material ya bajado.
+- 31-dic: Atlas ~36 % (tope 30 %) por ser un short de 58 s; si el candado frena, se le pregunta a Edson. Panel 16:9 en el despertar (solo hay 360p).
 - duración total: · puestos de la lista: · vía de Overgear (M+/raids/PvP/leveling):
 - Runa/Tamriel: campaña de suscripción en el guion (cifra real, meta, ~75 %): docs/estilo_secuencia_yt.md § CAMPAÑA
 - REGLA DE ORO: leer docs/estilo_secuencia_yt.md § REGLA DE ORO antes de `efectos.py` (todas las capas suman); `fab.py <v> chequeo` antes de renderizar
 
 ## En curso (checkpoint por si la cuenta se agota: docs/sesiones.md §6; bórralo al cerrar el tramo)
-- (qué estás haciendo · archivos que tocas · qué falta · comando largo lanzado y hora)
+- ver «etapa» y «siguiente»
+
+## Animaciones nuevas (§R48)
+- codigo (cerradura cifra por cifra) · fotocopia (barra de luz que duplica) · estado (monitor FOUND DEAD → ALIVE) · elige (selección de personaje con tu ficha tachada): nucleo/mg_neon_short.py
 
 ## Hecho
 - (guion, voz, beats, busquedas, clips bajados, armado... con cifras)

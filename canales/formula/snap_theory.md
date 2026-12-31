@@ -35,3 +35,4 @@ Canal en INGLÉS de la NFL, reconvertido de Cuerpo en Neón el 20-dic-2026 (RGC 
   (formación → lectura de la defensa → la clave → por qué funcionó/falló) → repetir desde otro ángulo → remate.
 - Mezcla semanal: 1 noticia de la semana (lunes/martes, ≤ 3 días) + 1 atemporal/histórica (Super Bowl, trick plays).
 - Hora provisional: 15:00 UTC (10:00 ET), ciclo 3 días; revisar con Studio tras 2-3 videos.
+- **Dorsales y alineaciones SIEMPRE del gamebook oficial de la NFL (22-dic):** titulares, inactivos y snaps de ESE partido (`static.www.nfl.com/…/gamecenter/*.pdf`), nunca de memoria, también los de relleno; 11 por bando; ojo con números retirados. En `nfl_philly_special` el revisor cazó 10+ dorsales inventados antes del render.

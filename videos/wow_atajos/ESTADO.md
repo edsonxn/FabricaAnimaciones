@@ -1,0 +1,22 @@
+# 12 ATAJOS de WoW Forever que te ahorran HORAS — ESTADO
+- canal: cronicas_warcraft · meta: lun 4-ene-2027 09:00 (15:00Z), tope mar 5 CDMX
+- estilo: secuencia_yt → docs/estilo_secuencia_yt.md (regla de oro)
+- etapa: voz grabándose (31-dic ~16:20)
+- siguiente: revisar la voz; pedir tomas Atlas (12, 10, 9, 8 y adelanto del 1) y clips con §3 del expediente
+
+## Fuentes y tema
+- canales/formula/_expedientes/wow_4ene.md (fichas es-MX + notas de Blizzard del 18-dic). Molde: videos/wow_premios_ocultos/.
+
+## Decisiones sin el usuario (§R79)
+- Tema: viaje/atajos; son ATAJOS, no «secretos»; nunca minutos exactos ahorrados ni «la Horda está a salvo en Dalaran».
+- Sin Overgear (no hay campaña). Atlas 20-30 %, cargado al inicio, nada en el último 30 %.
+- Sin clip: n.º 2 (fantasma), n.º 3 (abalorios) y paso del n.º 10 → modelo 3D/ficha/toma Atlas.
+- Comentarios: 5 (3 gracias, 2 respuestas con ironía); los del estreno del 1-ene no entran por tiempo.
+- Coordenadas solo en PLACAS.
+
+## En curso
+- voz lanzada en segundo plano → `_voz.log`; luego en turno `seleccionar` + `idioma_voz` y `tiempo`
+
+## Falta
+- [ ] seleccionar, idioma_voz, tiempo  - [ ] beats y clips (YouTube bloquea a ratos: no insistir)  - [ ] ≥ 3 animaciones nuevas y efectos
+- [ ] promesas.md  - [ ] música OST  - [ ] mezcla, chequeo, MASTER  - [ ] miniaturas + idiomas + A/B  - [ ] subir, anuncios, pantalla final

@@ -960,3 +960,42 @@ Fuentes: `yt metricas cronicas_cod 90` (`canales/metricas/cronicas_cod_2026-12-0
 - **Lo nuestro:** 228 subs, 35 mil vistas en 90 d, 42,8 % visto medio; 53 % hombres 25-34, MX/AR/CL/CO/ES. Lo que más rápido sube es **Zombies**: «20 EFECTOS MANDELA de los Zombies» 7 773 vistas en ~5 d (el mejor arranque del canal). Mandela genérico se cansó (parte 3 = ×0,46). Personajes: villanos ×1,28 (5,7 mil), protagonistas lento (799 en 2 d).
 - **Fuera:** MZC «OBSCURE Zombies Trivia you don't know» ×4,55 / ×2,2 / ×1,6 en varias partes (formato que repite = no fue suerte); The Rabbit Hole «50 cosas ELIMINADAS de Zombies»; BEQA «nombres reales de las armas de MW4» ×4,5 (1 M); Shorts de Price (Vyre) millones.
 - **Fórmula:** lista con cuenta regresiva de 20, 15-16 min, SECUENCIA YT + `mg_cod`, voz Damián plana; **eje Zombies × secretos DE VERDAD** (R46: lo que el jugador normal no vio: contenido eliminado, código, betas, entrevistas). Siguiente apuesta = **«Las 20 cosas ELIMINADAS de los Zombies de Call of Duty»** (cambia UNA variable respecto a Mandela Zombies: de «lo que recuerdas mal» a «lo que nunca llegaste a ver»). Reservas: nombres reales de las armas de MW4/BO7; «qué pasó con Price» como Short.
+
+## FÓRMULA VIGENTE (31-dic-2026) — hueco lun 4-ene-2027 13:00 CDMX (§R45; `ideas` del 25-dic, 6 días: sin `--actualizar`)
+**Lo nuestro** (`canales/metricas/cronicas_cod_2026-12-31.json`): 1 390 subs · 141 814 vistas en 90 d · 46,8 % visto · 567 MXN en 90 d · TV 33 %.
+
+| Video (Zombies, en orden de salida) | vistas a edad parecida | hoy | ret. 10 % | ret. final |
+|---|---:|---:|---:|---:|
+| MITOS | 4 194 a 4,0 d | 8 822 | 0,668 | 0,250 |
+| SIN RESOLVER | 12 091 a 4,0 d · 23 466 a 7,3 d | 35 481 | 0,661 | 0,231 |
+| CAMBIOS | 4 982 a 4,3 d · 5 696 a 7,8 d | 6 015 | 0,647 | 0,300 |
+| EASTER EGGS | 6 448 a 4,8 d · 7 877 a 7,1 d | 7 877 | 0,662 | 0,319 |
+| PERTURBADORES | 6 297 a 4,1 d | 6 297 | 0,677 | **0,350** |
+
+- **Qué funciona:** Zombies de toda la saga, 20 puestos, 15-16 min, cierre corto (el final sube video a video) y una emoción u objeto claro en el título.
+- **¿Cansancio de Zombies? Los datos no lo apoyan.** Los dos últimos largos con curva van por encima de MITOS y CAMBIOS a la misma edad, y retienen más. **Ojo:** el canal
+  pasó de 577 a 1 390 subs desde el 18-dic, y eso empuja el arranque; con 10 Zombies seguidos la hipótesis sigue abierta. PROHIBIDOS salió hoy: sin lectura.
+- Fuera de Zombies: PROTAGONISTAS 1 622 · Mandela 3 2 743 · 30 MISTERIOS 4 139 (pero 57,6 % visto, el mejor del canal) · VILLANOS 6 467.
+- **H-29dic (PROHIBIDOS)** se lee el 7-ene y **H-25dic (PERTURBADORES)** el 3-ene: si PERTURBADORES cierra < 7 mil a 7 d, revisar esta elección antes de grabar.
+- **Noticias ≤ 3 días (§R49):** busqué y no encontré ninguna con fecha comprobable. Los tres temas son atemporales.
+
+**Los 3 temas**
+1. **«Los 20 secretos de las ARMAS de los Zombies de CoD» (50) ← ELEGIDO.** Ángulo: lo que el arma lleva escrito, lo que esconde su nombre y lo que se quedó en el código.
+   - Nuestra: misma plantilla que PERTURBADORES y EASTER EGGS; una variable, el objeto (lugar → arma).
+   - Fuera, reciente: zKarma (ES) «TODAS LAS ARMAS ESPECIALES… de PEOR a MEJOR», 14-dic, 65 834, ×1,13 (https://youtu.be/qbWhHpeZvcw) · corto «Todas las RAY GUN», 9-dic, 121 315, ×2,67 (https://youtu.be/gKzAVEg8d-Q).
+   - Fuera, de siempre (vistas totales): StaminAbs «An interesting fact about every wonder weapon» 1,41 M en 16:08 (https://youtu.be/AHR_FWVrrR8) · Tim Hansen «History of Wonder Weapons» 1,09 M (https://youtu.be/fu1yG_DAKJ0) ·
+     Lalogri (ES) «Las 10 Armas Especiales más Poderosas» 1,56 M (https://youtu.be/jB14NsSrE0w). En contra: «The Missing Weapons of Black Ops Zombies» ×0,38 (https://youtu.be/3ICGuB_IysA): lo CORTADO no jala, el secreto sí puede.
+   - En español vi rankings, historia y poder; no vi una lista de secretos escondidos en las armas (búsqueda corta, no exhaustiva).
+   - Duración 15:00-15:45. Riesgo: que suene a clase de nombres; por eso el n.º 1 es la madre en el Pack-a-Punch y hay 4 sonidos originales.
+2. **«Los 20 detalles de los Zombies que NUNCA notaste» (48).** Ángulo: cosas a la vista en los mapas. Nuestra: CAMBIOS (6 015) y Mandela Zombies (25 113).
+   - Fuera: KrazyRabb1t «Details You May Have Missed» 905 mil / 855 mil / 775 mil (https://youtu.be/RGGeXqj0Ep0) · MrDalekJD «15 Things You NEVER NOTICED» 567 mil (https://youtu.be/7fbXZVQFFQM) · JuggerWicho (ES) «50 Cosas que no sabías» 1,98 M (https://youtu.be/i3yO5mmTGiQ).
+   - 15 min. Riesgo: se parece a CAMBIOS y PROHIBIDOS, y ya gastamos unos 200 puestos de Zombies: mucho cruce que revisar.
+3. **«Los 20 secretos OCULTOS del primer Black Ops» (44).** Ángulo: campaña y multijugador, sin Zombies; es la prueba limpia del cansancio.
+   - Nuestra: 30 MISTERIOS (4 139; 57,6 % visto) y VILLANOS (6 467). Fuera: Captain Eggcellent «20 INSANE Hidden Details In Black Ops» 1,38 M (https://youtu.be/CJtOVVcdipU) y Cold War 1,38 M (https://youtu.be/ikQ_dWOqwU8).
+   - 15 min. Riesgo alto: un solo juego (BO3 cortado, 4 940) y fuera de Zombies. Toca si PROHIBIDOS cierra < 5 mil el 7-ene.
+
+**Por qué el 1:** tiene señal en español de este mes, referencia larga del mismo formato y duración, y 20 puestos ya armados con fuente (`canales/formula/_expedientes/cod_4ene.md`). El 2 repite
+demasiado lo nuestro y el 3 es una apuesta que conviene hacer con la lectura del 7-ene en la mano.
+- **Evitar en el 1:** contarlo como «armas eliminadas», repetir lo de la Wunderwaffe, la Ray Gun de campaña o la Thundergun recargada, y más de 6 puestos seguidos de nombres.
+- **Atlas:** ≤ 10 % y solo al inicio (§R64); candidata: el Himalaya de la Baby Gun. También puede ir sin Atlas, como PROHIBIDOS.
+- **H-31dic (lectura 11-ene, 7 d):** ✓ si ≥ 8 mil y ret. 10 % ≥ 0,64 → «armas» rota con «sin resolver» y «perturbadores»; ✗ si < 5 mil → el siguiente sale de Zombies (tema 3).

@@ -974,3 +974,42 @@ Valen para TODO video del canal desde hoy (detalle técnico: `docs/estilo_secuen
 - **Lectura:** el freno principal son las impresiones, no los clics. La retención TAMBIÉN sale floja (32 % contra 38-47 % de los otros tres de oro el día 1), pero con 5 h es provisional. No es la fecha por sí sola: PREMIOS salió el 25-dic y fue el mejor arranque desde el 1-dic.
 - **Hipótesis, sin comprobar:** (1) el público del canal ya pasó del nivel 30 y un título «del 1 al 30» lo descarta; (2) cansancio del formato: 4.º video de oro en 40 días (20-nov, 1-dic, 9-dic, 29-dic) y 3.º con el título «15 FARMEOS»; (3) PREMIOS sigue acaparando la exploración (31 mil en 4 días).
 - **Lo que hay que explicar para el siguiente:** por qué PREMIOS (14 min, objetos y viaje, tema que el análisis del 24-dic daba por flojo) ganó a las guías útiles de ≥ 20 min, y si eso cambia la ruta del canal o fue la miniatura.
+
+**Lectura de 48 h de `LI6kwQJiw-I` (oro 1-30), 31-dic 08:18, a las 47 h de público:** 4 492 vistas, 49 me gusta, 1 comentario (API, contador público). Umbral fijado: ≤ 4 500 = se retira «15 FARMEOS del X al Y». Queda justo en la raya; decisión: RETIRADO como formato, y las guías de oro vuelven solo con otro ángulo. Volver a leer a los 7 días (5-ene) por si el buscador lo levanta.
+
+---
+
+## FÓRMULA VIGENTE (31-dic-2026) · para el hueco del lun 4-ene-2027
+Expediente del elegido (puntos con fuente, clips, comentarios, lo que no se puede decir): `canales/formula/_expedientes/wow_4ene.md`. Lo del 29-dic sigue valiendo salvo lo que aquí cambia.
+
+**Qué funciona (métricas del 31-dic, 90 días; mediana propia de 60 días = 15 751 vistas)**
+- Viaje, mapa y lugar: RUTA 48 116 (×3,1) · 10 PREMIOS 33 646 en 6 días (×2,1), con la miniatura de mapa ganando la prueba A/B.
+- Lista práctica que evita perder tiempo: 20 ERRORES 30-60 ~32 420 · 15 TRUCOS 30-50 21 641, y sigue subiendo.
+- Lo que se apaga: el oro por tramos. FARMEOS 30-50 41 395 → ORO 60 21 680 → ORO 1-30 4 651 (31 % visto, contra 42 % de PREMIOS). «15 FARMEOS del X al Y» queda RETIRADO.
+- El público busca «wow forever» (6 045) mucho más que «farmear oro» (671).
+
+**Qué despega fuera (contadores públicos leídos el 31-dic)**
+- «Ahorra horas»: [Bellular](https://youtu.be/k-3hxgBBo8g) 2 191 447 (×3,45) · [NOHITJEROME](https://youtu.be/MUXbzTlhRKI) 423 477 (~×2,8) · en español, [Danichu25](https://youtu.be/684714VtHjc) 47 693 con mediana de ~13 mil (~×3,7). Los tres son de mediados de noviembre.
+- «Cómo llegar a…» en canales chicos: [FocustaGuides](https://youtu.be/FN9hnVGRATs) 24 136 (mediana ~38) · [Coolpedia](https://youtu.be/V_vp_xNu2tI) 22 111 (mediana ~1 200) · [Kaghoegaming, portales](https://youtu.be/ftT7wrM5dvk) 19 771 (mediana 8 400).
+- En español el hueco está casi vacío: lo más cercano es Khylen, «nuevas rutas», 7 289 (mediana 2 500).
+- Noticias: ninguna de ≤ 3 días sostiene un video. Se va con tema atemporal.
+
+**Tres temas**
+1. **12 ATAJOS de WoW Forever que te ahorran HORAS** (45 caracteres) · 15-18 min
+   - Ángulo: Blizzard hizo el viaje lento a propósito; doce maneras comprobadas de saltárselo, cada una dibujada en el mapa.
+   - Nuestra: RUTA y 10 PREMIOS. De fuera: Bellular, NOHITJEROME, Danichu25, FocustaGuides.
+   - Riesgo: no encontré una lista igual que haya despegado; algunos atajos son de un bando; dos barcos ya salieron en videos nuestros; tres puntos sin clip; «zonas/mapa» se busca poco (53 en la lectura anterior), así que depende de la portada y no del buscador.
+2. **12 OBJETOS que NUNCA debes vender en WoW Forever** (48) · 14-16 min
+   - Ángulo: lo que vendes por platas y luego vale oro o abre una misión (11 candidatos en la sección del 29-dic).
+   - Nuestra: 10 PREMIOS (×2,1). De fuera: señal débil y dispareja (×2,9 y ×1,9 contra ×0,9, ×0,8 y ×0,7).
+   - Riesgo: sería el tercer video de objetos en diez días, el mismo cansancio que hundió al oro.
+3. **9 CLASES de WoW Forever y lo que dicen de TI** (44) · 12-14 min
+   - Ángulo: humor de personaje, con comentarios del público por clase.
+   - Nuestra: «9 clases de PEOR a mejor», 9 295 (×0,6). De fuera, por el retrato del jugador y no por la clase: Respawn Goblin, «¿Horda o Alianza?» (×6,9), y Back From AFK (×12,6).
+   - Riesgo: techo menor, poco mapa (cuesta llegar al 20 % de Atlas) y depende del chiste.
+
+**ELEGIDO: el 1, los 12 ATAJOS.** Junta los dos ejes que mejor nos rinden (mapa y tiempo), tiene la promesa más fuerte de fuera, casi no hay competencia en español y descansa del oro y de los objetos. El 2 queda de reserva para cuando se enfríe PREMIOS.
+- Miniatura: mapa original con ruta larga tachada y atajo brillante; prueba A/B con una de Atlas a la vista (§R86).
+- Puntos: Volador frecuente · brujo en vez de piedra · Garganta sin llave · barco de un solo sentido · Claros del Río · Llave de taller · Forjatiniebla · Cetro de Celebras · Transpondedor goblin · abalorios de ingeniero sin ser ingeniero · fantasma de Hyjal · puente de Zephras (n.º 1).
+- **Revisión antes de estrenar:** `wow_premios_ocultos` cumple 48 h el dom 3-ene a las 09:00. Si se hunde, confirma el cansancio de objetos; si explota, este tema sigue y el 2 sube al siguiente hueco.
+- **Hipótesis a medir a las 48 h:** «tiempo + mapa» sin oro ni objetos supera la mediana (15 751) a los 7 días. Si a las 48 h no llega a 4 500, el eje de RUTA dependía del estreno del juego y no del mapa.

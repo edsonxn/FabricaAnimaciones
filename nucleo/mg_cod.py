@@ -105,6 +105,7 @@ La interfaz aquí es la del reboot de Modern Warfare (2019-2026):
                                       la cruza (marca 1) hasta lo que hay detrás; las dos imágenes REALES del mismo sitio
   corte(capas, titulo, foco, sello)   CORTE DEL SUELO: una sonda baja una capa por marca hasta la prohibida (en rojo) y cae el sello
   acceso(lugar, motivo, intentos, concedido) LECTOR DE TARJETA: ACCESO DENEGADO por marca; con `concedido`, la última en verde
+  --- 31-dic-2026, cod_armas_secretas (R48): en `mg_cod_armas.py` (forja, banco, leet, coordenadas, microondas)
 Probar SIEMPRE con una hoja de cuadros antes de `fx`.
 """
 import math

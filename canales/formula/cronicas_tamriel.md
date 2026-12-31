@@ -20,12 +20,25 @@
 - Tomas Atlas del principio de 8-10 s pegadas una tras otra pierden 2-3 pp/min más que su alrededor; a mitad de video el Atlas no hunde.
 - Brasil (pt-BR) es el país que más retiene (52,5 %); España 4 pp menos que México.
 
+## FÓRMULA VIGENTE — 31-dic-2026 (RGC §R45; métricas, ideas y comentarios del 31-dic)
+- 90 d: 479,9 mil vistas · 47,5 % visto · 8 910 subs. Nivel MAL 35,5 mil en 6 d; seguidores NUNCA 23,4 mil en 3 d (52,8 % visto); parejas NUNCA 38,2 mil.
+- Fuera: ElderNerd «EVERY Missing Person» 505,8 mil (×25,49); su mismo formato con otros temas, 13-33 mil → pesa el tema.
+- Elegido (sin el usuario, §R79): «15 DESAPARECIDOS de Skyrim que NUNCA fuiste a buscar» → dom 3-ene 12:07; límite sáb 2-ene en la noche, si no lun 4-ene.
+- Fila: finales de misiones NUNCA vistos · hechizos MAL.
+
 ## FÓRMULA VIGENTE — 29-dic-2026 (RGC §R45; métricas, ideas y comentarios del 29-dic)
 - 90 d: 446,5 mil vistas · 47,4 % visto · 8 750 subs. Seguidores NUNCA 12,7 mil en < 1 día; nivel MAL 28,9 mil en ~4 d (49,7 % visto); haces MAL 21,4 mil; parejas NUNCA 36,6 mil.
 - Fuera: SmackerUnknown «You're Fighting Draugr WRONG» ×4,7 (mecánica que contradice lo que hace el jugador). Búsquedas: «skyrim» 3 946 · builds ~500 · «serana» 79.
 - Pedido directo: @pablo1245 (28-dic, enemigos comunes más fuertes, dragón legendario).
 - **Elegido (29-dic, sin el usuario, §R79): «15 enemigos de Skyrim que llevas AÑOS matando MAL»** → `videos/tes_enemigos_mal/`, jue 31-dic. Polaridad MAL × lista de monstruos con nombre; evita la tercera lista de personajes NUNCA seguida.
 - Fila: edades de personajes, límites de Skyrim (@coffeenugget), mejores esposas/seguidores, hechizos, voces por raza.
+
+## FÓRMULA VIGENTE — 25-dic-2026 (RGC §R45; ideas y métricas del 24-dic, comentarios al 26-dic UTC)
+- 28 d: 202,1 mil vistas · 8 310 subs. La forma «15 X con los que NUNCA debes…» acaba de repetir: parejas NUNCA 31,8 mil en 4,8 d (segundo mejor del canal a esa edad, tras NUNCA misiones ×17,1 y NUNCA cosas ×11,5). Lista de PERSONAJES con nombre y cara = clic; remates irónicos = retención.
+- Fuera: curiosidades de personajes (Skyrimloji ×3,0, KriK Aela ×3,3, Vault Boy ×5,8). Radar del 25-dic: solo rumores de TES VI → tema atemporal.
+- Pedidos: @rodro5986 (¿ranking de seguidores?, ♥3), @haroldjimmy5817, y @julisimoKnoledge (cómo saber el límite de nivel) → cada ficha del video lleva su TOPE.
+- **Elegido (25-dic, sin el usuario, §R79): «15 SEGUIDORES de Skyrim que NUNCA debes llevar contigo»** → `videos/tes_seguidores_nunca/`, lun 28-dic. n.º 1 = Serana (la más querida: polémica y búsqueda propia, 71-72). Riesgo: cerca de parejas (9 días) → otros 15 nombres, ninguno repetido.
+- Fila: edades de personajes, límites de Skyrim (pedido @coffeenugget), las mejores esposas/seguidores (si este pega), hechizos, voces por raza.
 
 ## FÓRMULA VIGENTE — 24-dic-2026 (RGC §R45; ideas --actualizar y métricas del 24-dic, comentarios nuevos ≥ 14-dic)
 - 90 d: 399,5 mil vistas · 47,1 % visto · 8 240 subs. Contra la mediana de largos (2 647): NUNCA misiones ×17,1 · NUNCA cosas ×11,5 · PIERDES ×9,7 · builds ×8,6 · HACES MAL 18,9 mil. Búsquedas: «skyrim» 3 263 · «skyrim build(s)» 391.

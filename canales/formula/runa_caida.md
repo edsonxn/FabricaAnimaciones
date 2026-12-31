@@ -20,7 +20,122 @@
 - **Lo que retiene:** puestos 2-1 con cita literal del juego dicha despacio y el «aquí entras tú»; las bisagras entre puestos no echan a nadie. Desvíos a secundarios y abrir un puesto con «ya lo contamos en…» sí (+1,3 a +2,2).
 - **Medir:** quitar los picos de 1 punto antes de leer la curva (script en `canales/analisis/runa_caida/`); `ret_comentarios.py` no ve las tarjetas `com(("ancla", 0), …)`. Toda la diferencia de vistas es de NO suscritos desde Inicio (suscritos ≈ 1 310-1 490 por video).
 
-## FÓRMULA VIGENTE — 2026-12-28 (RGC §R45; «Dale, los dos») — ACTUALIZA la del 24-dic (abajo), que sigue valiendo en lo que aquí no cambia
+## FÓRMULA VIGENTE — investigación del 2026-12-31 (RGC §R45) — ACTUALIZA la del 28-dic (abajo), que sigue valiendo en lo que aquí no cambia
+**Datos:** `canales/metricas/runa_caida_2026-12-31.json` (≈ 08:15 CDMX; Analytics llega al 28-dic) · `ideas` del 28-dic + barrido propio `canales/metricas/ideas/runa_caida_barrido_2026-12-31.json` + mini-búsqueda `runa_caida_gideon_llama_2026-12-31.json` (621 de cuota) · 428 comentarios de 21 días · interesadas por día y video: `canales/metricas/runa_caida_interesadas_2026-12-31.json` (consulta repetida el 31-dic; llega al 28-dic; YouTube retoca unas decenas: Zampaheces 6 098 → 6 068, Rennala 4 165 → 4 160). **Corregida el mismo 31-dic tras la revisión** (votos por ronda, materia de Parches, advertencias de lo de fuera, fecha). **Sin dato:** Nexlev y vidIQ (no disponibles), CTR posterior al 24-dic salvo Fia a 3 h (7,3 %), A/B de Sellen y Fia (lectura el 2-ene), interesadas y retención de Fia. **§R49 no aplica** (lore atemporal).
+
+### 1. Lo nuestro (31-dic)
+3 510 subs · 90 d: 412 246 vistas, 48,25 % visto, 8,0 subs netos por 1 000, 5 492 MXN. Mediana de los 28 largos con ≥ 7 días: **10 273**. El canal despegó el 20-dic y eso infla el × de lo reciente: comparar con «interesadas» (`engagedViews`, día 0 + día 1).
+
+| × | vistas | min | % visto | interesadas 48 h | subs/1 000 | video |
+|---:|---:|---:|---:|---:|---:|---|
+| **7,72** | 79 294 | 20,9 | 43,6 | 6 068 | 7,5 | Zampaheces «que AYUDASTE a cometer» |
+| 3,61 *(4 d)* | 37 070 | 20,5 | 44,4 | **6 240** | 3,2 | Sellen «la maestra que ELEGISTE» |
+| 3,45 | 35 476 | 19,9 | 39,7 | 4 160 | 3,3 | Rennala «que ignoraste al renacer» |
+| 3,33 | 34 205 | 20,9 | 40,4 | 3 304 | 7,1 | Bayle «que TÚ vengaste» |
+| 2,56 | 26 279 | 28,0 | 46,1 | 4 198 | 13,1 | Sinluz «(tú)» |
+| 1,98 | 20 300 | 22,1 | 45,5 | 1 973 | 6,7 | Midra «que ENCENDISTE tú» |
+| 0,78-0,87 | 8-9 mil | 24-27 | 50-55 | 1 340-1 740 | 4-14 | jefes que solo se matan: Rykard, Mohg, Godrick, Messmer |
+| 0,03-0,24 | < 2 500 | 3,5-11,5 | 52-69 | — | — | 7 videos sin atrocidad |
+
+- **Fia:** 12 664 vistas a ≈ 20 h (Rennala, 7 800 a esa edad). Va bien, sin cerrar.
+- **Ángulo = INDICIO, no causa.** En ×: 2.ª persona ×2,95 (n = 6, sin Sellen) · «QUE IGNORASTE» ×1,11 (n = 13) · «te ESCONDIÓ» ×1,07 (n = 2) · sin atrocidad ×0,14 (n = 7). En **interesadas** (día 0 + día 1, medianas): 2.ª persona **3 732** contra **1 735** de «QUE IGNORASTE» (11 videos desde Miquella) = **×2,15**. Solo con los 4 de 2.ª persona que juntaron sus dos primeros días antes del 20-dic (Sinluz, Lugares, Midra, Bayle): 2 660 = **×1,53**; quitando los dos títulos mixtos (Rennala «que ignoraste al renacer» y Sinluz «(tú) QUE IGNORASTE») sale lo mismo. En contra: Lugares (2 016) y Midra (1 973) quedan por debajo de Melina (3 474), Malenia (2 935), Radahn (2 705) y Morgott (2 137). Ángulo, tema y despegue de diciembre están mezclados.
+- **Duración:** 19,5-22 min ×1,98 (n = 9) · 24-27 min ×0,88 (n = 8). Mezclado con el tema.
+- **Tráfico:** Inicio 82,4 % · Sugeridos 10,3 % · Búsqueda 0,95 % (no decide el tema). TV 28,5 %.
+- **Hipótesis de Sellen (24-dic) → CUMPLIDA:** 6 240 interesadas (meta ≥ 3 500; pasa el umbral fuerte de 5 000): apoya que la ayuda directa del jugador pesa más que el tamaño del personaje (n = 1). **Es récord solo a 48 h y por 2,8 %** (6 068 del Zampaheces); con el tercer día ya va detrás (8 729 contra 9 264) y convierte menos de la mitad (3,2 contra 7,5 subs/1 000).
+- **Hipótesis de Fia (28-dic) → PENDIENTE:** faltan el 30 y 31-dic en Analytics (≈ 3-ene).
+
+### 2. Lo de fuera (60 días; × = vistas ÷ mediana de los largos de SU canal)
+
+| × | vistas | canal (subs) | video | para nosotros |
+|---:|---:|---|---|---|
+| 14,22 | 143 219 | Erdring (1 260, EN) | [The God Elden Ring Never Shows You](https://youtu.be/Iyzr8eIbKAU) | lo que el juego no enseña |
+| 12,62 | 22 270 | Elden Ring Theorist (346, EN) | [Random Things You Never Noticed](https://youtu.be/YJ7xRuhp_7A) | igual, en lista |
+| 8,28 | 174 114 | RE: Niten (55 000, ES) | [Después de 5 años… reveló la verdad](https://youtu.be/TPh6bf17V00) | en declive: su 2.º video, ×1,11 |
+| **7,10** | 71 823 | **Crónicas del Sinluz (1 340, ES)** | [Por qué Melina te suplicó que no tocaras la llama frenética](https://youtu.be/PuFexVax9y4) | **57 min, título completo «… \| Lore de Elden Ring para dormir»**, retitulado tras salir y posible arrastre de nuestro Midra: prueba floja del ángulo, NO del formato. Confianza BAJA |
+| sin × (solo 2 videos maduros) | 112 724 | Arksouls (4 470, EN) | [The Frenzied Flame Was Never a Curse](https://youtu.be/2px-G7qfCJE) | la misma llama, **76 min** |
+| 1,14 *(1,4 d)* | 23 042 | Lorekeeper Of Grace (3 280, EN) | [Godwyn And The Curse…](https://youtu.be/uSksBMsxYAo) | Godwyn despierta en inglés |
+
+- **Despegues mayores del barrido que NO se usan, y por qué:** Márika / Reina de los Ojos Sombríos ×203 (BennyTheBanda, 20 715 vistas; su mediana es de 102 con 4 videos) · «Why Messmer Cursed His Mother…» ×62,86 (1 760 vistas; mediana 28) · «Elden Ring's Story, But It's Animated» ×15,34 (Erdring, 154 558; resumen animado, otro formato) · «Why Was Messmer Erased…» ×10,21 (Elden Ring Theorist, 18 021; 56 min) · Capítulo Zero (PT) «Os 5 mil anos de história que você NÃO VÊ» ×9,03 (92 881; 53 min). Messmer supera la mediana en 2 canales y Márika ya tiene dos videos nuestros; Messmer, uno (×0,8 aprox.) y en español ×0,17 (Stelazios).
+- **La llama frenética: señal PROMETEDORA, no probada.** 1 canal con despegue medido (Crónicas del Sinluz), 1 con muchas vistas sin × calculable (Arksouls) y **2 por debajo de su mediana**: Lore Turtle «What If Midra's Containment Failed?» ×0,25 y Elden Ring Theorist «The Frenzied Flame…» ×0,51 (898 vistas). Los dos que subieron salieron el 6-dic y duran 57 y 76 min, no 20.
+- **Ángulo con señal:** «lo que el juego no te enseña» (4 canales, 3 idiomas), pero en español no basta: Stelazios ×0,17, Erdring Español ×0,49.
+- **Parches: sin despegue reciente.** Lo histórico de lore es en inglés: [Hawkshaw, 240 166](https://youtu.be/OTMxujegsqI) (2023) queda en **×0,60** de la mediana actual de su canal. En español no apareció lore suyo de Elden Ring: hueco, no prueba de demanda.
+- **Gideon:** ninguna señal de lore en la mini-búsqueda; solo jugabilidad (UltraRex ×1,61).
+
+### 3. Fórmula del cruce (31-dic)
+1. **5 atrocidades en 2.ª persona**, personaje del juego BASE con el que el jugador hizo algo con sus manos. Un verbo del jugador en el título, distinto en cada video (ya usados: AYUDASTE, ELEGISTE, ABRAZASTE, ENCENDISTE, VENGASTE, PISASTE).
+2. **Los votos en AUTORES desempatan entre temas que ya tienen 5 hechos; solos no bastan.** Se cuentan por ronda, no solo en acumulado. Sellen (16 autores, sin prueba de fuera) arrancó muy bien, pero es n = 1; Fia lo confirma o lo tumba.
+3. **19-21 min.** Atlas 20-30 % cargado al inicio, Profeta plano, OST oficial.
+4. **El primer 10 % es la fuga grande** (se van ≈ 42 de cada 100 en los 6 recientes): puesto 5 antes de 1:30, ninguna tarjeta antes del puesto 5, tarjetas sueltas.
+5. Descripciones largas en ficha y clip, no sobre el mapa. Fila y suscripción (≤ 10 s) antes de la última revelación; terminar en la prueba más fuerte.
+6. **Miniatura:** escena del juego con el Sinluz DENTRO de la acción + 2-3 palabras que acusan.
+
+### 4. Evitar (31-dic)
+Listas de secretos o datos · «te ESCONDIÓ» · 24-27 min con un jefe de segunda fila · jefe que solo se mata · tercer video de Márika · Tarnished Edition · criaturas (Vendyr ×0,62 y ×0,34 en español) · formato «para dormir» · pergamino repetido y oscuro sobre oscuro · **Godwyn ahora** (5 autores; Fia lo nombra en 13 líneas) · **Rellana ahora** (13 autores, pero DLC y sin «tú» literal; contestarle a la gente por escrito).
+
+### 5. Comentarios (ids en `canales/comentarios/runa_caida.json`; correr `yt repetidos` antes de `voz`)
+- **Votos (recuento por texto, en autores):**
+
+| | Parches | Rellana | Gideon | llama frenética |
+|---|---:|---:|---:|---:|
+| 21 días | **28** | 13 | 9 | 9 (Vyke 5 + Shabriri/Tres Dedos 4) |
+| comentarios del video de Fia (desde el 30-dic) | 6 | 5 | **7** | 1 |
+
+  **Empate técnico en la última ronda.** Parches salió como opción en 4 votaciones seguidas (Zampaheces, Rennala, Sellen, Fia) y no ganó ninguna de las 3 resueltas. De sus 28, dos lo nombran sin pedirlo (@wolfDS0998, @Wason1313). Sobre el total de comentarios: 28 de 428 = 6,5 %, casi igual que Sellen cuando se eligió (16 de 282 = 5,7 %). Gideon: 9 con @bautivenier9997 («el de gideos», 29-dic); 8 de los 9 llegaron desde el 29-dic y sin salir en el comentario fijado, que solo pregunta «¿Parches o Rellana?». Godwyn 5 · Blaidd 3. **Recontar el 3-ene.**
+- **CORREGIR en el próximo (5 autores: @CarlosGonzalez-pz2yx, @pascualvidal, @franciscojavieravilamunoz5234, @OverDoseSKUF en ruso y @gabrielamartinezmendez6354 `UgxyibVHhAFaXI5xXXx4AaABAg`, que escribe «Rahni»):** la 2.ª fase de Rennala la conjura Ranni. `er_rennala` (puestos 5 y 4) la contó como si peleara Rennala; `er_sinluz` ya citaba a Ranni. En 1-2 frases, sin burla y no antes del puesto 5: **@CarlosGonzalez-pz2yx** `UgxB7ecNVEJ2MT4dT3h4AaABAg` (hasta el 8-ene).
+- **Agradecer (último día):** @haspi4082 `UgyylfETJgIVveSthTt4AaABAg` (7-ene) · @Jorge-de-mirrah `UgxfmMKhljlVUyVAebB4AaABAg` (9-ene) · @ofm_vzla `UgxSce-DL3vkrzFpxLF4AaABAg` (6-ene) · @jesusguzman7266 `UgzTtowV1w-HmlNjUIl4AaABAg` (7-ene) · reserva @cyrax1226 `Ugz3KPmYO_wKJhKdiI54AaABAg` (9-ene). Reservas nuevas, sin uso previo (8-ene): @Davidkebe07 `Ugw7n5xjbzbXzdHvrqd4AaABAg` (nunca ha jugado y lo atrapó el canal) · @natanaelencinas1560 `UgwEgTdyrzmiMpgrJcV4AaABAg` (7-ene; cita una frase nuestra). Si toca Gideon: @erwinarnold96 `UgydDuxh2jJbwmueMBd4AaABAg` (9-ene, «no creo que puedas contar solo 5»). @khaled_black6331 ya NO: caduca el 3-ene.
+- **Críticas con burla:** @victorvillanueva1266 `Ugx7TJS6JJFXK1vpbyt4AaABAg` (5-ene) · @marlomtube `UgyeyZHhexN0dHumsUV4AaABAg` (10-ene; la voz no lee la grosería) · @reiniercuni7332 `UgyjlJ2fQ1srGnq9AYp4AaABAg` (8-ene, ironía ligera).
+- **Si se corre al 6-ene cae @victorvillanueva1266; al 7-ene, también @ofm_vzla.**
+- **NO usar:** @mr.hunter2348 y @Elliot_Español (ya salieron y el comando no los marca), @ederreyes8562 (cierre de Fia), @pascualvidal.
+- **Verificar antes de decirlo:** Loretta viva en Elphael (@OverDoseSKUF, 1 autor, no citar).
+
+### 6. Los 3 temas (ninguno se cierra sin dossier)
+**Candado para los TRES:** el tema solo se cierra si el dossier trae **5 actos distintos con el texto oficial en español, y al menos 3 que el jugador normal no sepa** (§R46), sin repetir lo ya contado. Hoy ninguno los tiene demostrados. Si el primero no llega, pasa el siguiente.
+
+**1) PARCHES — primero en la fila, PROVISIONAL** (`er_parches_atrocidades`, 19-21 min)
+- **Nuestra:** Zampaheces ×7,72 y Sellen ×3,61. **De fuera: sin prueba** (no cumple §R45 paso 3): del personaje solo hay lo histórico, [Hawkshaw](https://youtu.be/OTMxujegsqI) ×0,60 de la mediana de su canal. Es una apuesta por demanda propia (§R79), no un tema con señal externa.
+- **Por qué va primero:** 28 autores en 21 días, juego base y lleva cuatro votaciones esperando. En la última ronda va empatado (Gideon 7, Parches 6, Rellana 5).
+- **Única variable:** el personaje no es un aliado querido, sino un tramposo al que el jugador PERDONA.
+- **Títulos:** «5 atrocidades de PARCHES, el calvo al que PERDONASTE» (52) · «5 atrocidades de PARCHES, el calvo en el que CONFIASTE» (54) · «5 atrocidades de PARCHES, y una la COMETISTE tú» (47, por Tragoth). Retirados: «que PAGASTE con tus runas» (ningún paso de su historia cuesta runas) y «que PERDONASTE sin saberlo» (perdonarlo es una decisión consciente).
+- **Materia (wiki.gg y Fextralife; falta el texto oficial en español):**
+
+| acto | ¿nuevo en el canal? | ¿lo sabía el jugador normal? |
+|---|---|---|
+| **Tragoth:** la Mansión del Volcán le ESCRIBE a Parches el encargo de cazarlo y él te lo pasa a ti; Tragoth es el caballero callado famoso por ayudar a los Sinluz, invocable contra Makar y Radahn | sí (el sistema de cartas de Tanith ya se contó en `er_sinluz`, p4: no volver a explicarlo) | probablemente no |
+| Cueva de Agualóbrega: embosca por el cofre, se rinde y lo perdonas | casi (`er_morgott` solo contó el grillete) | sí |
+| Cofre trampa que te manda al Bosque Neblinoso | sí | sí |
+| Virgen raptora de la Academia | NO: `er_rykard` p4 | sí |
+| Patada por el barranco del Monte Gelmir | NO: `er_rykard` p4b, con remate incluido | sí |
+
+  No cuentan como atrocidad: las castañuelas (encargo para Tanith) ni la segunda pelea de la cueva (repite la primera). **Saldo: 1 hecho fuerte, 2 conocidos y 2 ya contados → faltan 2 actos nuevos y 2 que no se sepan.**
+- **Riesgo:** en casi todas el jugador es víctima, no cómplice. Varios piden toda la saga: una frase, sin clips de otro juego.
+
+**2) GIDEON — plan B formal** (`er_gideon_atrocidades`, 19-21 min)
+- **Nuestra:** Lugares «que PISASTE» ×1,93 (su nº 1 fue la aldea de los albináuricos) y Sellen ×3,61. **De fuera:** solo el ángulo, Erdring ×14,22 (lo que el juego no enseña); del personaje no hay señal de lore.
+- **Única variable:** lo que el jugador le dio fue INFORMACIÓN, no objetos ni sangre (le cuentas lo de Mohg, Miquella y Malenia y te paga con hechizos).
+- **Títulos:** «5 atrocidades de GIDEON en las que fuiste su ESPÍA» (50) · «5 atrocidades de GIDEON mientras le dabas PISTAS» (48) · «5 atrocidades de GIDEON que IGNORASTE al ayudarlo» (49).
+- **A favor:** es el que más sube: 8 de sus 9 autores llegaron desde el 29-dic. **En contra:** 9 pedidos, a uno de los ≥ 10 de la enmienda del 16-dic; y ya están contados la aldea, Ensha y Nepheli (`er_lugares_pisaste`), la poción y Dolores (`er_sinluz`) y su espía comido (`er_rykard`). Ojo: sus hechizos en la pelea final dependen de los jefes que mataste, no de lo que le contaste.
+- **Si el 3-ene llega a 10 pedidos y su dossier pasa el candado, compite de igual a igual con Parches.**
+
+**3) LA LLAMA FRENÉTICA** (`er_tresdedos_atrocidades`, 19-21 min)
+- **Nuestra:** Sinluz ×2,56 y Midra ×1,98 (pero 1 973 interesadas, el arranque más bajo de los de 2.ª persona). **De fuera:** la única con algo reciente y del tema, con confianza BAJA: Crónicas del Sinluz ×7,10 (57 min, «para dormir», retitulado) y Arksouls 112 724 (76 min, sin ×), contra ×0,25 y ×0,51. De siempre: [VaatiVidya 6 975 670](https://youtu.be/UFJtoVS8Qx0) y [José Garres, «La Caída de Vyke», 68 498](https://youtu.be/bEPDs0JTz08) (ES, 2024).
+- **Única variable:** el sujeto es una fuerza (los Tres Dedos) y no un personaje.
+- **Títulos:** «5 atrocidades de los Tres Dedos que DESATASTE tú» (48) · «5 atrocidades de la llama frenética que ACEPTASTE» (49) · «5 atrocidades de la llama frenética que LIBERASTE» (49). Retirado el de VYKE: 6 pedidos de 5 autores.
+- **Riesgo:** 9 autores sumando sujetos distintos: tampoco llega a la enmienda del 16-dic. Hyetta, las uvas, el ojo de Vyke y el abrazo ya son una atrocidad entera de `er_sinluz`, y Midra salió el 11-dic. El motivo de Vyke (salvar a su doncella) es teoría: decirlo así.
+
+**Filtro §R46:** emboscada, cofre y patada los sabe cualquiera; sirven de prueba, no de revelación. Que casi nadie se fijó en quién era Tragoth es una SUPOSICIÓN: una búsqueda web corta (31-dic) solo dio fichas y guías, ningún lore suyo en español; no se buscó en YouTube.
+
+### 7. Hipótesis siguiente (si sale Parches; `engagedViews`, día 0 + día 1)
+- **≥ 4 500 interesadas** = el molde aguanta con un tramposo al que se perdona. **≥ 6 000** = segundo caso a favor de que los votos anticipan el arranque. **< 3 000** = el público quiere ser cómplice, no víctima → volver a aliados queridos que traicionan. Si gana Gideon, se reescribe antes de publicar.
+- Secundarias: retención al 10 % ≥ 0,60 (mediana de los 6 recientes, 0,584) y ≥ 5 subs por 1 000.
+- **Antes de grabar la voz, leer Fia (≈ 3-ene) y recontar votos.** Si queda < 3 000, revisar primero si fue la fecha (30/31-dic) antes de tocar el molde.
+
+### 8. Fecha, máquina y voz
+- **Orden vigente** (Edson, 31-dic 08:20, anotada en `videos/wow_premios_ocultos/ESTADO.md`): «Yermo en paralelo con warcraft y en cuanto acaben sigues con runa»; y 08:15, «los canales que monetizan son prioridad siempre». Runa va detrás de Yermo (sale sáb 2-ene 12:05) y Warcraft (dom 3-ene 09:00, tope lun 4) y **delante de `novela_vancleef`**, que en `prioridad.json` conserva paso hasta el 4-ene 12:00: falta ponerle paso a Runa cuando tenga carpeta.
+- **Mar 5-ene 12:00 CDMX** si Warcraft suelta la máquina el 3-ene y el tema se cierra ese día; **respaldo mié 6-ene 12:00**. El sáb 2-ene que tocaba por ciclo no da. Referencia: el primer MASTER de Fia tardó ≈ 11,5 h (28-dic, 11:08 a 22:35) y luego se repitieron 7 tomas.
+- **Voz: sin freno.** La cuenta 4 de ElevenLabs tenía ≈ 52 300 créditos el 31-dic a las 08:18 (`videos/wow_premios_ocultos/_voz.log`); Sellen costó unos 3 400.
+- **Sin máquina, desde hoy:** dossier de Parches y de Gideon a la vez (decide el candado del punto 6), corrección de Rennala, y después guion, promesas, textos de YouTube y pedido de exports del Atlas del que gane.
+
+## Fórmula del 2026-12-28 (historial; la actualiza la del 2026-12-31) (RGC §R45; «Dale, los dos») — ACTUALIZA la del 24-dic (abajo), que sigue valiendo en lo que aquí no cambia
 **Datos:** `yt metricas runa_caida 90` → `canales/metricas/runa_caida_2026-12-28.json` · Analytics por día (`views,engagedViews`; llega al 25-dic) · `ideas runa_caida --actualizar` del 28-dic 17:10 UTC · 377 comentarios de 21 días (140 nuevos).
 - **Lo nuestro:** 330 994 vistas en 90 d, 48,6 % visto, 3 060 ganados − 188 = 8,7 netos por 1 000 · 4 349 MXN (diciembre 3 330) · Zampaheces 71 157, Bayle 31 013, Rennala 30 650, Sellen 21 692 a las 47 h.
 - **Hipótesis de Rennala (≥ 10 000 vistas a 48 h) → CUMPLIDA:** 13 475 vistas y **4 165 interesadas** en día 0 + día 1 (15 240 en el contador público a las 48 h). Segundo mejor arranque medido así con interesadas junto al Sinluz (4 198); lejos del Zampaheces (6 098). Retención floja: 41,2 % visto; 0,466 al 30 % y 0,435 al 40 % (caída 3,1 puntos: ✔ ≤ 5), pero va por debajo del Zampaheces en todo el video.
@@ -777,3 +892,5 @@ https://youtu.be/QQGxX7t9Mtc) · Godfrey ×2,58 (EldenBR, corto) · «Todos los 
 26-nov: escena del juego con la cara, 2-3 palabras de UN puesto, color distinto a Messmer —que fue cálido— y título rotado).
 **Evitar:** sujetos de segunda fila sin ángulo «tú»; repetir «QUE IGNORASTE» dos veces seguidas (Messmer ya lo llevó).
 **Hipótesis siguiente:** con el empaque nuevo, un semidiós con señal fuera (Maliketh) recupera CTR ≥ 6 % y ≥ 50 K impresiones.
+
+- **Orillas marcadas en los escenarios 3D (Edson, 29-dic-2026):** «metele SSAO para que se vean mejor las orillas». Sombra de contacto corta y visible donde muebles, muros y personajes tocan el piso, sin halos ni parpadeo.

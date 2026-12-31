@@ -1,0 +1,28 @@
+# Los 20 secretos de las ARMAS de los Zombies de CoD — ESTADO
+- canal: cronicas_cod · meta: lun 4-ene-2027 13:00 (19:00Z) CDMX
+- estilo: secuencia_yt → docs/estilo_secuencia_yt.md (regla de oro)
+- etapa: voz grabándose (31-dic ~16:20)
+- siguiente: revisar la voz y planear clips con §3 del expediente
+
+## Fuentes y tema
+- canales/formula/_expedientes/cod_4ene.md + canales/formula/cronicas_cod.md (31-dic). Molde: videos/cod_prohibidos/. Imágenes de la wiki en pegatinas/_orig (111), citas del juego en sfx/_orig.
+
+## Decisiones sin el usuario (§R79)
+- Tema elegido con datos: Zombies es lo que más crece en el canal; «armas» no se había hecho.
+- Salen del expediente: letrero de la Sliquifier (sin prueba) y las dos Mark III del tráiler. Entran PM63 «Tokyo & Rose», Wave Gun y dispositivo Gersh; Five queda en un solo puesto.
+- KT-4 (Unidad 731): tono serio, sin burla ni cifra única. JGb215 = coordenadas: se dice como teoría.
+- Citas de audio: p18 mono (medios/_audio/2aGtzDEjqns.m4a), p02 Pack-a-Punch_Extended_Jingle, p01 Jebediah_Record4; segundos en sus .json (`_oye_citas.py`).
+- @Troikæ, @johngutierrez764 y @Gpaton130 se quejan de la voz IA: no se contestan; contárselo a Edson.
+- Atlas: 0-10 % y solo al inicio; puede no llevar.
+
+## En curso
+- voz lanzada en segundo plano → `_voz.log`; luego en turno `seleccionar` + `idioma_voz` y `tiempo`
+
+## Falta
+- [ ] seleccionar, idioma_voz, tiempo  - [ ] beats y clips (YouTube bloquea a ratos: no insistir)  - [ ] ≥ 3 animaciones nuevas y efectos
+- [ ] promesas.md  - [ ] música OST  - [ ] mezcla, chequeo, MASTER  - [ ] miniaturas + idiomas + A/B  - [ ] subir, anuncios, pantalla final
+
+## Animaciones nuevas (§R48, 31-dic) — `nucleo/mg_cod_armas.py`, hoja `nucleo/previews/mg_cod_armas.jpg` mirada
+- `forja` (el Pack-a-Punch renombra: p13, p11, p10, p09) · `banco` (lupa sobre el arma real: p20 (.385,.47, radio=225, aumento=1.6), p05, p04) ·
+  `leet` (p19, con la grosería tapada) · `coordenadas` (p05, sello TEORÍA DE LOS FANS) · `microondas` (p17, foto `Wave_Gun__Max_Wave_Gun_firing_third_person_BO3.jpg`).
+- Voz grabada 31-dic (111 frases, cuenta 4).

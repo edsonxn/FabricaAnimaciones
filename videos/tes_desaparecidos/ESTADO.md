@@ -49,4 +49,5 @@
 - Promo final: Radio Yermo (el comentario de Lobb0Alpha nombra Fallout 4).
 
 ## Falta
-- [ ] clips · [ ] tomas Atlas + `_QUITA` · [ ] promesas (lista ✔ `_promesas.py`, 60; correrlo con los clips puestos) · [ ] mezcla · [ ] miniaturas · [ ] MASTER (✔ `_youtube.py` → `youtube.json` en 5 idiomas: repetirlo tras los clips y tras el render)
+- [ ] clips · [ ] tomas Atlas + `_QUITA` · [ ] promesas (lista ✔ `_promesas.py`, 60; correrlo con los clips puestos) · [ ] mezcla · [x] miniaturas · [ ] MASTER (✔ `_youtube.py` → `youtube.json` en 5 idiomas: repetirlo tras los clips y tras el render)
+- MINIATURAS ✔ (31-dic, Flow Nano Banana 3, 0 puntos; nada subido a YouTube): principal `salida/miniatura.jpg` + `_en` `_pt` `_ar` `_id` · A/B `miniatura_ing/atlas_a.jpg` («15 DESAPARECIDOS») y `atlas_b.jpg` («NO ES UN OSO», Torkild) · ingredientes `miniatura_ing/subir/` · hoja `previews/miniaturas.jpg` · proyecto https://flow.google.com/project/d6fc6570-d9bd-4566-ad7d-282716e11b37

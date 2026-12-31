@@ -1,0 +1,114 @@
+[
+ {
+  "id": "scene-001",
+  "t0": 0.0,
+  "t1": 3.507,
+  "tipo": "video",
+  "texto": "Never type three six one two into this door in GTA 6.",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-002",
+  "t0": 3.507,
+  "t1": 8.219,
+  "tipo": "video",
+  "texto": "Not until you know whose body is down there. It's on the Frampton Islands,",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-003",
+  "t0": 8.219,
+  "t1": 11.899,
+  "tipo": "video",
+  "texto": "at the very top of the map. No bridge. You need a boat,",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-004",
+  "t0": 11.899,
+  "t1": 16.268,
+  "tipo": "video",
+  "texto": "or a helicopter. Behind the door, a ladder drops",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-005",
+  "t0": 16.268,
+  "t1": 20.659,
+  "tipo": "video",
+  "texto": "straight into the dark. And at the bottom, there's a body.",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-006",
+  "t0": 20.659,
+  "t1": 24.299,
+  "tipo": "video",
+  "texto": "Now find a bathroom poster that says: Stop, don't flush.",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-007",
+  "t0": 24.299,
+  "t1": 28.21,
+  "tipo": "video",
+  "texto": "It leads you to Doctor Merle. He swears there's a machine under",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-008",
+  "t0": 28.21,
+  "t1": 32.69,
+  "tipo": "video",
+  "texto": "the water plant that copies people. He gets in. Then, you get in.",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-009",
+  "t0": 32.69,
+  "t1": 35.517,
+  "tipo": "video",
+  "texto": "And you wake up back home, good as new.",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-010",
+  "t0": 35.517,
+  "t1": 40.657,
+  "tipo": "video",
+  "texto": "So go back to the bunker. Now there are three. A bald man nobody can identify.",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-011",
+  "t0": 40.657,
+  "t1": 44.3,
+  "tipo": "video",
+  "texto": "Doctor Merle. And you.",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-012",
+  "t0": 44.3,
+  "t1": 48.56,
+  "tipo": "video",
+  "texto": "But Merle is alive. He's in a nightclub bathroom, and he has no",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-013",
+  "t0": 48.56,
+  "t1": 52.255,
+  "tipo": "video",
+  "texto": "idea who you are. So if your body is still in that bunker,",
+  "clip_s": 4
+ },
+ {
+  "id": "scene-014",
+  "t0": 52.255,
+  "t1": 56.5385,
+  "tipo": "video",
+  "texto": "who have you been playing as?",
+  "clip_s": 4
+ }
+]

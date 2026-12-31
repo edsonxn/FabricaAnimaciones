@@ -1,0 +1,220 @@
+{
+ "canal_id": "UCqwn92RiGu4DbSlRSijj4ew",
+ "nombre": "Neon Swamp Files",
+ "prioridad": "baja",
+ "handle": "@NeonSwampFiles",
+ "idioma": "en",
+ "pais": "US",
+ "estilo": "Canal en INGLÉS (reconvertido de Cronopapel el 27-dic-2026) de listas de secretos, misterios y lugares ocultos de GTA 6 con la receta de Crónicas de Warcraft: mapa de Leonida en Kit Atlas 3D + clips de gameplay puro + pegatinas + tarjetas. Se piensa y se escribe para público en inglés; cada video lleva también pista propia en español. El 1.er video es una PRUEBA con la voz en español. Sin música de las radios del juego (reclamos). Nunca parecer canal oficial: sin logos de Rockstar ni de GTA.",
+ "descripcion": "The map is huge. The good stuff is hidden.\n\nNeon Swamp Files investigates the strangest corners of GTA 6: locked doors, buried stories, secret places and mysteries that players are still trying to solve. We lift the map of Leonida in 3D, fly to the exact spot and show you what is really there.\n\nWhat you get here:\n- Lists: the secrets, places and details most players walk past\n- Case files: one mystery, every clue, and what is still unproven\n- Maps: where it is, how to get there and what to bring\n\nEvery entry is checked against at least two sources. If something is only a theory, we say so.\n\nSubscribe, and watch the water.\n\nNeon Swamp Files is an independent channel. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto is a trademark of its owner.",
+ "palabras_clave": [
+  "gta 6",
+  "gta 6 secrets",
+  "gta 6 easter eggs",
+  "gta 6 mysteries",
+  "gta 6 hidden locations",
+  "gta 6 map",
+  "leonida",
+  "vice city",
+  "gta vi",
+  "gta 6 details",
+  "gta 6 facts",
+  "open world secrets",
+  "gaming mysteries",
+  "gta 6 explained"
+ ],
+ "banner": "canales/arte/neon_swamp_files/BANNER_2560x1440.jpg",
+ "horario": {
+  "zona": "America/Mexico_City",
+  "hora_local": "12:00",
+  "utc": "18:00",
+  "ciclo_dias": 7,
+  "separacion_min_horas": 48,
+  "nota": "27-dic-2026, PROVISIONAL y sin datos: 1 por semana, 13:00 ET. Revisar tras 2-3 videos.",
+  "historial": [
+   {
+    "fecha": "2026-12-27",
+    "hora_local": "12:00",
+    "motivo": "reconversión a Neon Swamp Files; horario provisional sin datos"
+   }
+  ]
+ },
+ "publicados": [
+  {
+   "video": "gta_short_3612",
+   "id": "Wj0mCMm_XLA",
+   "titulo": "NEVER Enter Code 3612 in GTA 6 #Shorts",
+   "subido": "2026-12-31T19:24:49Z",
+   "visibilidad": "public",
+   "formato": "short"
+  }
+ ],
+ "ideas": {
+  "idioma": "en",
+  "region": "US",
+  "busquedas": [
+   "gta 6 secrets",
+   "gta 6 easter eggs",
+   "gta 6 mysteries unsolved",
+   "gta 6 hidden locations",
+   "gta 6 scariest places",
+   "gta 6 things you missed",
+   "gta 6 details nobody noticed",
+   "gta 6 myths"
+  ],
+  "competidores": [
+   "@AnyAustin",
+   "@T5G",
+   "@MrRoflWaffles",
+   "@gameranx"
+  ],
+  "dias": 45,
+  "min_vistas": 20000,
+  "filtro": [
+   "gta",
+   "leonida",
+   "vice city",
+   "rockstar"
+  ]
+ },
+ "alta": {
+  "fecha": "2026-12-27",
+  "cuenta": "la misma de Cronopapel",
+  "pais": "US",
+  "para_ninos": false,
+  "arte": "canales/arte/neon_swamp_files/ (Flow, Nano Banana 3)",
+  "respaldo": "canales/respaldos/cronopapel_* (config, datos de la API, logo y banner)"
+ },
+ "historial": [
+  {
+   "fecha": "2026-12-27",
+   "nota": "Canal reconvertido de «Cronopapel» (historia en papel, español) a «Neon Swamp Files» (GTA 6, inglés) por pedido del usuario: 11 videos a PRIVADO por API (no borrados; los borra él)."
+  }
+ ],
+ "antes": {
+  "alias": "cronopapel",
+  "nombre": "Cronopapel",
+  "handle": "@cronopapel",
+  "publicados": [
+   {
+    "video": "historia_china",
+    "id": "4Hc-DNPgiRM",
+    "titulo": "Historia de China en 3 minutos",
+    "subido": "2026-09-30T19:00:00Z",
+    "visibilidad": "public"
+   },
+   {
+    "video": "historia_iran",
+    "id": "CqSg_v6pFjQ",
+    "titulo": "Historia de Irán en 5 minutos",
+    "subido": "2026-09-30T22:00:00Z",
+    "visibilidad": "public",
+    "nota": "miniatura IA; programado dom 18-oct 14:00 CDMX (reprogramado el 12-oct; verificado en YouTube el 17-oct); 23-oct-2026: reprogramado en Studio al 26-oct (intercambió fecha con México)",
+    "publicar": "2026-10-26T20:00:00Z",
+    "programado": "2026-10-26T20:00:00Z",
+    "publicado": "2026-10-26T20:00:14Z"
+   },
+   {
+    "video": "historia_japon",
+    "id": "EI0c27EY89E",
+    "titulo": "Historia de Japón en 5 minutos",
+    "subido": "2026-10-01T16:07:00Z",
+    "visibilidad": "public",
+    "nota": "miniatura IA y .srt; programado mié 14-oct 13:00 CDMX (recorrido una semana el 6-oct)",
+    "publicar": "2026-10-14T19:00:00Z",
+    "publicado": "2026-10-14T19:00:37Z"
+   },
+   {
+    "video": "historia_egipto",
+    "id": "R1LQTkRiwzI",
+    "titulo": "Historia de Egipto en 5 minutos",
+    "subido": "2026-10-12T00:00:00Z",
+    "visibilidad": "public",
+    "nota": "v2 (relieve real, ~150 dibujos); miniatura por código y .srt; programado jue 22-oct 14:00 CDMX (reprogramado el 12-oct; verificado en YouTube el 17-oct). La v1 (3V_C7ZEj5is) la borra el usuario en Studio.",
+    "publicar": "2026-10-22T20:00:00Z",
+    "publicado": "2026-10-22"
+   },
+   {
+    "video": "historia_espana",
+    "id": "eSMFJWNy5IA",
+    "titulo": "Historia de España en 5 minutos",
+    "subido": "2026-10-06T20:30:00Z",
+    "visibilidad": "public",
+    "nota": "miniatura por código y .srt; programado mié 7-oct 14:00 CDMX",
+    "publicar": "2026-10-07T20:00:00Z",
+    "publicado": "2026-10-07T20:00:15Z"
+   },
+   {
+    "video": "historia_mexico",
+    "id": "BZd71Z5BIrk",
+    "titulo": "Historia de México en 5 minutos",
+    "subido": "2026-10-17T19:28:33Z",
+    "visibilidad": "public",
+    "nota": "relieve real ETOPO1 + 78 dibujos + música Lyria 3 Pro en 3 partes; miniatura por código y .srt cargados; PROGRAMADO lun 26-oct 14:00 CDMX (20:00 UTC) el 17-oct-2026, hueco del ciclo de 4 días tras Egipto (jue 22-oct); salió antes de lo programado (18-oct en vez de 26-oct): intercambió fecha con Irán",
+    "formato": "historia_pais_5m",
+    "prueba": "pais_audiencia_mx",
+    "publicar": "2026-10-18T20:00:00Z",
+    "publicado": "2026-10-18"
+   },
+   {
+    "video": "historia_eeuu",
+    "id": "dGkN7MnhxoA",
+    "titulo": "Historia de Estados Unidos en 6 minutos",
+    "subido": "2026-10-22T15:44:42Z",
+    "visibilidad": "public",
+    "nota": "relieve real ETOPO1 + ~170 dibujos propios + música Lyria en 3 partes + 181 SFX; miniatura por código y .srt cargados; PROGRAMADO vie 30-oct 14:00 CDMX (20:00 UTC) el 22-oct-2026, hueco de canales --actualizar (ciclo de 4 días)",
+    "formato": "historia_pais_5m",
+    "prueba": "pais_no_hispano_eeuu_6min",
+    "publicar": "2026-10-30T20:00:00Z",
+    "publicado": "2026-10-30T20:00:27Z"
+   },
+   {
+    "video": "historia_jalisco",
+    "id": "SiA13ZlBK5A",
+    "titulo": "La historia de Jalisco en 5 minutos",
+    "subido": "2026-10-22T16:35:00Z",
+    "visibilidad": "public",
+    "nota": "PRIMER Cronopapel con PEGATINAS DE FLOW (ingrediente = dibujos del kit) sobre el mapa por código; relieve ETOPO1 + NE 10 m; Lyria 3 tramos; miniatura por código y .srt; PROGRAMADO mar 3-nov 14:00 CDMX (20:00 UTC) el 22-oct-2026, hueco del ciclo de 4 días tras EE. UU.",
+    "formato": "historia_pais_5m",
+    "prueba": "estado_mx_pegatinas_flow",
+    "publicar": "2026-11-03T20:00:00Z",
+    "publicado": "2026-11-03T20:00:33Z"
+   },
+   {
+    "video": "historia_aguascalientes",
+    "id": "VTdzWTuzrLg",
+    "titulo": "La historia de Aguascalientes",
+    "subido": "2026-10-22T21:00:00Z",
+    "visibilidad": "public",
+    "publicar": "2026-11-07T20:00:00Z",
+    "formato": "historia_estado_12min_pegatinas_flow_voz_eleven",
+    "nota": "primer Cronopapel con voz ElevenLabs (Alberto Rodríguez), SFX_ELEVEN, 13:05, curiosidades + lugares para visitar + fotos reales; también en Facebook «Historias Perdidas de México»",
+    "publicado": "2026-11-07T20:00:23Z"
+   },
+   {
+    "video": "tequisquiapan",
+    "id": "OfGVLuL490w",
+    "titulo": "La historia de Tequisquiapan en 3 minutos #Shorts",
+    "subido": "2026-10-22",
+    "visibilidad": "public",
+    "publicar": "2026-10-24T16:00:00Z",
+    "short": true,
+    "formato": "short_vertical_3min_pueblo_bajio_pegatinas_flow_voz_eleven",
+    "prueba": "primer Short vertical de 3 min de un pueblo del Bajío (sorteo), con Google Maps en la descripción y la frase en la narración",
+    "nota": "mapa vertical de Querétaro 700 px/°, 8 hojas Flow, 19 fotos de Commons, música de la biblioteca (no_vuelve + la_sena; Lyria API sin saldo); .srt pendiente por cuota",
+    "publicado": "2026-10-24T16:00:19Z"
+   },
+   {
+    "video": "historia_aztecas",
+    "id": "K_k3xRVcjao",
+    "titulo": "Los AZTECAS: 200 años de historia en 18 minutos",
+    "subido": "2026-11-25",
+    "visibilidad": "private",
+    "publicar": "2026-11-26T20:00:00Z",
+    "formato": "historia_completa_larga_boceto_mapa_personaje_fijo_xolo",
+    "prueba": "primera historia COMPLETA larga (18:20) con la fórmula «Menuda Historia» (revisión 23-nov): personaje fijo Xolo (xoloitzcuintle) con chiste recurrente, miniatura limpia «200 AÑOS / AZTECAS»",
+    "nota": "25 hojas Flow + 74 fotos de Commons, mapa Valle de México con lagos de 1519, voz ElevenLabs Alberto (cuenta 4), música de la biblioteca (Lyria API sin saldo), 551 SFX; render con --procs 4 (12 por defecto agotaba la RAM)"
+   }
+  ]
+ }
+}

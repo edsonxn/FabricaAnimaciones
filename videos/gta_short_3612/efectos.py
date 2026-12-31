@@ -24,10 +24,10 @@ FX = [
     mg(S.codigo(), 0.05, ("into this door|fin", .5), ["three six one", "six one two", "one two into", "two into this", "Not until you"], "código", y=.21),
     sello("whose body is down", "WHOSE BODY?", X, 1.7, y=.2),
     en(N.ficha("Dr. Merle", "Says the water plant *copies people*.", "STOP! DON'T FLUSH", col=T), "leads you to Doctor", 2.4, "ficha Merle", .5, .70),
-    mg(S.fotocopia(), "a machine under the", ("He gets in|fin", .1), ["water plant that", "copies people"], "fotocopia", y=.25),
+    mg(S.fotocopia(), "a machine under the", ("He gets in|fin", .1), ["water plant that", "copies people"], "fotocopia", y=.70),
     sello("good as new", "GOOD AS NEW?", V, 1.6, y=.2),
     mg(S.estado(), "But Merle is alive", ("he has no idea", 1.2), ["Merle is alive"], "estado", y=.70),
-    mg(S.elige(), "So if your body", ("been playing as|fin", 1.3), ["still in that bunker", "who have you been"], "elige", y=.24),
+    mg(S.elige(), "So if your body", ("been playing as|fin", 1.3), ["still in that bunker", "who have you been"], "elige", y=.67),
 ]
 FX = TOMAS + FX
 

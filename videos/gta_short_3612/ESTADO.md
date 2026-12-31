@@ -2,8 +2,8 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: neon_swamp_files (EN) · SHORT vertical ≤ 60 s · PRIORIDAD (Edson, 31-dic): se publica en cuanto esté; voz original inglés + pistas propias es, de, ru
 - estilo: secuencia_yt vertical: ~mitad gameplay real (iK8_QUbQKGU, bunker_hd, K5QPdfXQjrc en gta_secretos_leonida/recursos/ref y medios/scene-001,002,003,013-016,022-025) + 3 tomas 3D propias
-- etapa: ◐ 31-dic 13:05: b_2 aceptada (TAIL_MAX_POR_FRASE 1.2) y `seleccionar`+`tiempo`+idioma formados (_sel3.log); BPM 104 y post 1.7 para quitar 2,7 s mudos; efectos.py ✔ (kit nuevo nucleo/mg_neon_short.py), música polybius__lyria_tramo1 ✔, youtube.json ✔ (4 idiomas), doblaje es/de/ru grabado
-- siguiente: al salir los tiempos: atlas/tomas.py → ver hojas _f (Gavilán) → render 3 tomas → beats + cortar.py → lyria_tramos armar → fx → mezcla → video → final → verificar → doblaje.py ajustar+mezclar → subir y PUBLICAR → pistas en Studio
+- etapa: PUBLICADO jue 31-dic-2026 13:24 CDMX → https://youtu.be/Wj0mCMm_XLA (56,5 s, inglés; título y descripción en es/de/ru; portada = cuadro del teclado con 3612). Edson avisado por voz.
+- siguiente: comprobar en Studio > Idiomas que las pistas es/de/ru pasaron de «Procesando 95 %» a «Publicado»; medir a 48 h; «Vídeo relacionado» cuando haya un largo público.
 
 
 ## Sesiones (plan de tramos · «continúa el video <alias>» retoma aquí · protocolo docs/sesiones.md)
@@ -54,3 +54,5 @@ python fab.py <video> medios          hojas previews/medios_NN.jpg (MÍRALAS)
 ## Decisiones sin el usuario (31-dic)
 - Las 3 tomas 3D se quedan aunque sumen 36 % y la T3 caiga al final: es un short de 60 s y a Edson se le ofreció «mitad gameplay real, mitad 3D» (él dijo que sí). El tope de 30 % está pensado para videos largos; si `chequeo` lo frena, se le pregunta, no se rodea.
 - 31-dic 11:50: **b_2 corregida**: decía «wake up outside your house»; gta.wiki y el gameplay (K5QPdfXQjrc 19:46) dicen que despiertas EN tu refugio → «back home». Regrabada; la vieja en voz/_v1. El largo en pausa gta_secretos_leonida dice lo mismo («afuera de tu casa», guion.py:109): corregirlo al retomarlo.
+- 31-dic: Atlas = 39 % (> 30 %) y T3 después del 70 %: se le dijo a Edson antes de hacerlo (~36 %); los Shorts no llevan ese candado al subir. Sin promesas.md (tampoco se exige en Shorts).
+- 31-dic: Studio SÍ acepta pistas de audio y portada propia en un Short; miniatura por idioma NO (botón gris).

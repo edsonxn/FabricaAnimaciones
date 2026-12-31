@@ -43,7 +43,7 @@ def fotocopia(w=860, h=560):
             y = top + ph * (1 - abs(1 - 2 * q)); _luz(im, (cx, y), 260, (170, 255, 205), .9); d = ImageDraw.Draw(im); d.rectangle((cx - 190, y - 5, cx + 190, y + 5), fill=(236, 255, 244, 255))
         if s > .6:
             for sg, t, c in ((-1, "ORIGINAL", HUESO), (1, "COPY", VERDE)): d.text((cx + sg * 205, by + 66), t, c, fu("x", 44), "mm")
-        tubo(im, (cx, M + 52), "COPIES PEOPLE", ajusta("COPIES PEOPLE", "an", 74, w - 90), VERDE, chispazo(dt, .08, 4), "mm"); return bgra(im, sal(dt, dur))
+        tubo(im, (cx, M + 60), "COPIES PEOPLE", ajusta("COPIES PEOPLE", "an", 74, w - 90), VERDE, chispazo(dt, .08, 4), "mm"); return bgra(im, sal(dt, dur))
     return fn
 
 
@@ -65,7 +65,7 @@ def estado(nombre="DR. MERLE", w=880, h=300):
 def elige(w=900, h=560):
     def fn(dt, dur, marcas):
         a, b = _m(marcas, 0, .5), _m(marcas, 1, dur * .5); im = placa(w, h, ROSA, 240); d = ImageDraw.Draw(im); tw = (w - 120) / 2
-        tubo(im, (M + w / 2, M + 54), "WHO ARE YOU PLAYING AS?", ajusta("WHO ARE YOU PLAYING AS?", "an", 74, w - 80), ROSA, chispazo(dt, .05, 3), "mm"); d = ImageDraw.Draw(im)
+        tubo(im, (M + w / 2, M + 62), "WHO ARE YOU PLAYING AS?", ajusta("WHO ARE YOU PLAYING AS?", "an", 74, w - 80), ROSA, chispazo(dt, .05, 3), "mm"); d = ImageDraw.Draw(im)
         for i, (t, c) in enumerate((("YOU · IN THE BUNKER", ROJO), ("YOU · RIGHT NOW", TURQ))):
             x0 = M + 40 + i * (tw + 40); y0, y1 = M + 108, M + h - 30; sel = (dt >= b) == bool(i); pul = .5 + .5 * math.sin(dt * 9)
             d.rounded_rectangle((x0, y0, x0 + tw, y1), 20, fill=(16, 16, 34, 255), outline=(c if sel else (86, 88, 112)) + (255,), width=int(5 + 5 * pul * sel))

@@ -48,3 +48,4 @@ Los efectos envueltos en `st("Tn", …)` desaparecen solos cuando exista esa tom
 ## Archivos clave
 `guion.py` · `dossier.md` · `plan_clips.py` · `asignar_clips.py` · `atlas/PLAN_ATLAS.md` · `_tl_prov.json` (tiempos provisionales, NO es timeline)
 Clips locales de Lusat, Sellen y las marionetas: `videos/er_sellen_atrocidades/medios/` (scene-004, 044, 048, 050, 058, 063, 065, 067, 078, 130, 136)
+- MINIATURAS ✔ (31-dic, Flow Nano Banana 3, 0 puntos; sin subir): `salida/miniatura.jpg` «TÚ FUISTE SU ESPÍA» (Gideon recibe tu informe en el despacho) + `_en/_pt/_ar/_id/_ru` · A/B `salida/miniatura_B.jpg` (capullo de Miquella) y `miniatura_C.jpg` (Atlas a la vista: mapa con hilos dorados) · hoja `previews/miniaturas.jpg` · ingredientes `miniatura_ing/subir/` · proyecto https://flow.google.com/project/876f2683-1e54-467c-bee8-f0e1cc39d0fd

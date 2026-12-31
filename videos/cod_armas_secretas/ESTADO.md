@@ -34,3 +34,4 @@
 - Clips: `_tramos.txt` (13 videos) se baja solo tras los de Tamriel → `bodega/_crudo/`, luego `_hoja.py <id>`.
 - Sigue: tiempos (`_sel.log`) → `fx --seco` → clips → promesas → música → MASTER.
 - [x] TEXTOS: `_youtube.py` → `youtube.json` en 7 idiomas (correrlo tras clips y tras el render) · MÚSICA: `armar_musica_ost.py` listo, `audio/ost/` con 16 pistas · VOZ ◐: 18 excepciones de ortografía cotejadas y 2.ª y 3.ª toma de p19_3, p17_1, p05_1 (`_voz3.log`, `_sel3.log`)
+- MINIATURAS ✔ (31-dic, Flow Nano Banana 3, 0 puntos; sin subir): `salida/miniatura.jpg` «20 SECRETOS» (Ray Gun sobre su plano, zombi detrás) + `_en/_pt/_ar/_id/_ru` · A/B `miniatura_ing/atlas_a.jpg` «FIRMA OCULTA» (Wunderwaffe en expediente, etiqueta JZ) y `atlas_b.jpg` «¿QUÉ SE TRAGÓ?» (la Colt sale del Pack-a-Punch) · hoja `previews/miniaturas.jpg` · ingredientes `miniatura_ing/subir/` · proyecto https://flow.google.com/project/96a22c30-607d-4a2f-a661-6234ee9283d3

@@ -198,7 +198,11 @@ def _master(video, f):
 def _lead_calc():
     act, V = set(), collections.defaultdict(lambda: collections.defaultdict(list))
     try:
-        for ln in open(HIST, encoding="utf-8"):
+        with open(HIST, "rb") as fh:                     # de un jalón: leer por pedacitos dentro del panel tardaba minutos
+            todo = fh.read()
+        for ln in todo.splitlines():
+            if b'"claude"' in ln:                        # la mitad del archivo son turnos de Claude: aquí no cuentan
+                continue
             try:
                 r = json.loads(ln)
             except ValueError:
@@ -224,7 +228,10 @@ def _lead():
     """Se calcula en otro hilo (lee 10 MB de historial) y se guarda 3 h."""
     if time.time() - _LEAD["t"] > 10800 and not (_LEAD["h"] and _LEAD["h"].is_alive()):
         def va():
-            _LEAD["v"] = _lead_calc()
+            try:
+                _LEAD["v"] = _lead_calc()
+            except Exception as e:                       # noqa: BLE001
+                _LEAD["err"] = f"{type(e).__name__}: {e}"
             _LEAD["t"] = time.time()
         _LEAD["h"] = threading.Thread(target=va, daemon=True, name="maquina-proyecto")
         _LEAD["h"].start()
@@ -308,7 +315,7 @@ def _ficha(video, p):
             base = "Todavía no graba su voz: es muy pronto para calcular la hora." if not hito else "Leyendo cuánto tardaron los anteriores…" if not L else "Aún no hay suficientes videos parecidos para calcular la hora."
     peso = sum(e["peso"] for e in etapas) or 1
     pct = 1.0 if master else min(.99, sum(e["pr"] * e["peso"] for e in etapas) / peso)
-    r = dict(video=video, clase=f["clase"], titulo=p.get("titulo") or _titulo(video), pct=round(pct, 3), listo=master, lo=None, hi=None, fuente="calculo",
+    r = dict(video=video, clase=f["clase"], titulo=p.get("titulo") or _titulo(video), pct=round(pct, 3), listo=master, lo=None, hi=None, fuente="calculo", lead=[bool(_LEAD["v"]), _LEAD.get("err")],
              total=f["total"], etapas=etapas, partes=partes, notas=notas, base=base)
     a = _json(os.path.join(VIDEOS, video, "avance.json"))
     m1 = _iso(a.get("master")) if isinstance(a, dict) else None

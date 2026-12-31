@@ -328,7 +328,7 @@ FX = [
     pv("En el diecisiete", "moon_mapa", "Moon", dur=2.4, **_DA),
     pv("El arma de Moon infla", "wave_gun", "Wave Gun", dur=3.6, x=.80, y=.44, tam=460, marco="monitor", estancia="kenburns"),
     mg(AR.microondas(foto=P("cap_wave")), de=("Porque no es un láser", -.1), a=("El arma del futuro", -.1), marcas=["el arma tiene otro nombre", "suena un timbre"], nombre="microondas", y=.50),
-    mg_en(SE("PARA RECALENTAR", "TRES MINUTOS, POTENCIA MEDIA"), "Y es para recalentar", 2.2, "sello recalentar", x=.68, y=.36),
+    mg_en(SE("PARA RECALENTAR", "TRES MINUTOS, POTENCIA MEDIA"), "Y es para recalentar", 2.2, "sello recalentar", x=.62, y=.36),
 
     # ---------------- 16 · la Jet Gun
     puesto("Número dieciséis", 16, "La frase borrada", "BLACK OPS 2 · TRANZIT"),
@@ -343,7 +343,7 @@ FX = [
     # ---------------- 15 · Kimat
     puesto("En el quince", 15, "La mordida del perro", "BLACK OPS 2 · ORIGINS"),
     rel("El bastón del rayo de Origins", "baston", "Bastón del rayo", "La mordida de Kimat", dur=4.6, x=.77, y=.44, tam=560),
-    mg_en(OBJ("Kimat", "No es un dios: es el perro del dios", cabecera="DUEÑO DE LA MORDIDA"), "Y Kimat es su perro", 3.4, "objetivo kimat", x=.345, y=.30),
+    mg_en(OBJ("Kimat", "No es un dios: es el perro del dios", cabecera="DUEÑO DE LA MORDIDA"), "Y Kimat es su perro", 2.0, "objetivo kimat", x=.345, y=.30),
     ficha("Sale de una leyenda de Filipinas", "Leyenda tinguian", "Kadaklan es el *dios del cielo*. Kimat, su perro.", "NORTE DE FILIPINAS", dur=4.8, x=.70, y=.30),
     mg(D_linea("CÓMO CAE UN RAYO", [("1", "Kadaklan", "Se enoja"), ("2", "Suelta a Kimat", "Baja del cielo"), ("3", "La mordida", "Donde caiga")]),
        de=("Cuando el dios se enoja", -.05), a=("Así que el arma más elegante", -.1), marcas=["Cuando el dios se enoja", "lo suelta", "sea un árbol, una casa"], nombre="linea kimat", y=.28),
@@ -351,7 +351,7 @@ FX = [
 
     # ---------------- 14 · la V-R11
     puesto("Número catorce", 14, "El que siempre vuelve", "BLACK OPS · CALL OF THE DEAD"),
-    rel("La V-R11 de Call of the Dead", "vr11", "V-R11", "No mata: cura", dur=4.0, x=.78, y=.42, tam=520),
+    rel("La V-R11", "vr11", "V-R11", "No mata: cura", dur=4.0, x=.78, y=.42, tam=520),
     mg(D_placa("Sin nombre", ["Traje", "Corbata", "Lentes"], "vuelve"), de=("Traje. Corbata", -.1), a=("Cures a quien cures", -.1), marcas=["Traje#1", "Corbata", "Lentes", "El mismo hombre"],
        nombre="placa traje", x=.75, y=.40),
     pv("siempre regresa la misma persona", "cap_traje", "El mismo hombre", dur=2.8, x=.26, y=.44, tam=560, marco="polaroid", estancia="flota"),
@@ -400,13 +400,13 @@ FX = [
     mg_en(SE("J. Z.", "PROPIEDAD DE JIMMY"), "Con las iniciales puestas", 2.4, "sello jz", x=.68, y=.36),
 
     # ---------------- 9 · Tokyo & Rose
-    puesto("En el nueve", 9, "La voz de la radio", "BLACK OPS · PM63"),
+    puesto("En el nueve", 9, "La voz de la radio", "BLACK OPS · PM63", dur=2.9),
     mg(AR.forja("PM63", ["TOKYO", "ROSE"], foto=P("tokyo"), maquina=_PAP, nota="Tokyo Rose"), de=("La PM63, mejorada", -.05), a=("era como les decían los soldados", -.1),
        marcas=["La PM63, mejorada", "Tokyo, y Rose", "Tokyo Rose"], nombre="forja tokyo", y=.50),
     mg_en(_denso(X.legible("radio", "TOKYO ROSE", "Música de su tierra. Y malas noticias.", origen="PROPAGANDA JAPONESA", k=1.35)), "Les ponían música de su tierra", 5.0, "radio tokyo", x=.42, y=.32),
     mg(D_linea("LA FECHA GRABADA", [("AÑOS 60", "La campaña", "Donde la usas"), ("1972", "La PM63", "En el arma")]), de=("la fecha en que la fabricaron", -.05), a=("Teletransportes, elemento", -.1),
        marcas=["La campaña donde la usas", "Mil novecientos setenta y dos"], nombre="linea 1972", y=.28),
-    mg_en(SE("VIAJE EN EL TIEMPO", "ESTABA EN LA ETIQUETA"), "estaba en la etiqueta", 2.2, "sello etiqueta", x=.68, y=.36),
+    mg_en(SE("VIAJE EN EL TIEMPO", "ESTABA EN LA ETIQUETA"), "estaba en la etiqueta", 2.2, "sello etiqueta", x=.62, y=.36),
 
     # ---------------- 8 · Sliquifier
     puesto("Número ocho", 8, "La mejora guardada", "BLACK OPS 2 · DIE RISE"),
@@ -472,7 +472,7 @@ FX = [
     CINTA_B,
     mg(AR.forja("SU MADRE", "NADA", foto=P("fantasma"), maquina=_PAP), de=("y la metió en el Pack-a-Punch", -.3), a=("Pero cuando Jeb llegó", -.05), marcas=["y la metió en el Pack-a-Punch", "no salió nada"], nombre="forja madre", y=.50),
     pv("Tocando el piano", "cap_piano", "Buried", dur=2.8, x=.77, y=.44, tam=470, marco="clasico", estancia="kenburns"),
-    sil("Y conoces a esa mujer", "fantasma", "La fantasma de Buried", None, dur=4.4, lado="der"),
+    cam("Y conoces a esa mujer", "fantasma_c", "La fantasma de Buried", dur=4.4, x=.77, y=.42, tam=560, foco=(.5, .36, 1.05)),
 
     # ---------------- cierre
     dict(tipo="mg", fn=X.cierre(P("promo_prohibidos"), "Los 20 lugares PROHIBIDOS", faltan=2000 - SUBS, meta="PARA LLEGAR A 2000"),

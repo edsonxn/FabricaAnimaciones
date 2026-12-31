@@ -22,7 +22,8 @@ FONETICA = {}
 FONETICA.update({"Kino der Toten": "Kíno der Tóten", "Der Riese": "Der Ríse", "Wunderwaffe": "Vúnderváfe", "Die Rise": "Dai Ráis",
                  "Die Glocke": "Di Glóke", "Tag der Toten": "Tag der Tóten", "Richtofen": "Ríjtofen"})
 TAIL_MAX_POR_FRASE = {}
-CER_MAX_POR_FRASE = {}
+# cotejadas con voz/eval.json (31-dic): solo difieren en cómo escribe el revisor nombres propios, letras y números
+CER_MAX_POR_FRASE = {"p19_2": 0.026, "p16_1": 0.018, "p16_4": 0.036, "p15_2": 0.026, "p12_4": 0.069, "p11_0": 0.069, "p11_1": 0.042, "p11_2": 0.078, "p11_3": 0.08, "p10_1": 0.115, "p10_3": 0.058, "p08_1": 0.071, "p08_4": 0.02, "p05_2": 0.04, "p04_2": 0.126, "p04_3": 0.056, "p02b_2": 0.087, "p01b_1": 0.026}
 
 SECUENCIA = dict(
     fuente="yt", video_s=99999, clip_s=8.6, transicion="slideleft", fundido=0.35, ambiente=0.0, ambiente_por={}, recorte_por={},

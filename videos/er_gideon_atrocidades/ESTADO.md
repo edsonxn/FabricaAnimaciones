@@ -2,15 +2,15 @@
 <!-- Máx. 60 líneas. Las 4 primeras viñetas las lee `python fab.py estado`. Actualízalo al terminar cada sesión. -->
 - canal: runa_caida · meta: mar 5-ene-2027 12:00 CDMX (2027-01-05T18:00Z)
 - estilo: secuencia_yt + Kit Atlas 3D 20-30 % → docs/estilo_secuencia_yt.md § Runa · docs/estilo_atlas3d.md · molde: videos/er_fia_atrocidades/
-- etapa: voz grabada (80/80, sin transcribir) · pegatinas, tarjetas, plan de clips y plan Atlas listos · nada descargado ni renderizado
-- siguiente: con la GPU libre, `python nucleo/atlas3d/turno.py --yo er_gideon_atrocidades "python fab.py er_gideon_atrocidades seleccionar"` → `python nucleo/idioma_voz.py er_gideon_atrocidades` → `tiempo`
+- etapa: voz ✔ (80/80, idioma OK) · tiempos ✔ 1017 s · 5 animaciones nuevas ✔ · 118 efectos ✔ · música OST ✔ · faltan clips, tomas 3D, mezcla y MASTER
+- siguiente: bajar clips cuando YouTube deje (sin cookies) → `asignar_clips.py`; con Tamriel fuera de la fila, tomas del Atlas (probar primero T5); después promesas, mezcla, chequeo y MASTER
 
 ## Sesiones (protocolo docs/sesiones.md)
 - alias: «el de Gideon», «er_gideon_atrocidades»
 - leer al empezar: este archivo · dossier.md · atlas/PLAN_ATLAS.md · canales/formula/runa_caida.md
 
 ## En curso
-- [31-dic] Tramo sin GPU CERRADO; no hay procesos corriendo.
+- [31-dic 15:00] Voz, tiempos, efectos y música CERRADOS; no hay procesos corriendo. `beats.json` ya lleva los cortes de `_cortes.py`: NO volver a correr `beats` ni `_cortes.py`.
 
 ## Decisiones sin el usuario (§R79)
 - 31-dic · Voz: UNA pasada, 2 803 créditos (cuenta 4: 51 888 → ~49 088). No regrabar todo; solo la frase que falle.
@@ -22,12 +22,9 @@
 ## Comentarios (tarjeta = la que LEE la voz; cotejados con su texto real; `yt repetidos` OK)
 Erwin p5b_2 · Reinier p4b_3 · Carlos p3_6 · Jorge p3b_5 · Ofm p2_4 · Víctor p2c_2 · Haspi p1_5 (ids en `guion.py`, imágenes `pegatinas/com_<id>.png`)
 
-## Animaciones nuevas (§R48: propuestas, sin programar; acabado de `nucleo/mg_er.py`, Garamond y oro; ninguna existe en el kit)
-1. **`interruptor_inutil`** (p2b_4, ~12:11) · DATO: los hechizos de Rykard, Malenia y Mohg dependen de a quién mataste, no de lo que contaste. Tres filas con su cara y dos palancas: «Lo venciste» y «Se lo contaste». La segunda sube y baja y no pasa nada; al bajar la primera, el hechizo prende. Remate: la segunda palanca se cae: no tenía cable.
-2. **`dia_que_lo_supo`** (p2_7 → p2b_0, ~11:05) · DATO: no se sabe cuándo se enteró; sí cuándo te lo dijo (tras Morgott). Camino de tu partida (Mesa · primera Gran Runa · Dos Dedos · Morgott). La ficha «se enteró» va y viene en la niebla sin encajar; la ficha «te lo contó» cae a plomo y se clava en Morgott. El tramo recorrido se tiñe: lo que caminaste sin saber.
-3. **`frasco_marioneta`** (p3b_2, ~7:45) · DATO: ni el frasco ni Seluvis dicen qué hace; Gideon dice «marioneta». La etiqueta del frasco está en blanco; al decir él la palabra, el líquido se ordena en hilos y forma una silueta de Nepheli colgada, que se deshace al agitarlo.
-4. **`no_aparece`** (p5b_1, ~2:11; solo si T3 del Atlas no llega) · DATO: con la casa ardiendo habla del edificio y de sí mismo. Una lupa recorre tres renglones resumidos y enciende «la casa» y «él»; busca a Hewg y a Roderika y sus retratos quedan en gris: 0 resultados.
-5. **`tarifa_informes`** (p1b_0 o p2_3) · DATO: Ley de causalidad por Miquella; Fortaleza divina por Malenia y el Árbol Hierático; pista de la otra mitad por el medallón. Libro de pagos: entra tu informe por la izquierda, sale el premio por la derecha y el sello dice «Pagado». El renglón de Miquella deja la casilla «para qué lo quería» vacía hasta p1c_0.
+## Animaciones nuevas (§R48; HECHAS en `nucleo/mg_er_gideon.py`, hoja `previews/ef_3-5.jpg`)
+`frasco_marioneta` p3b_2 · `dia_que_lo_supo` p2_7→p2b_0 · `interruptor_inutil` p2b_4 · `ojos_omnisciente` p1_2→p1_3 · `tarifa_informes` p1b_0. (`no_aparece` se cambió por `ojos_omnisciente`.)
+Los efectos envueltos en `st("Tn", …)` desaparecen solos cuando exista esa toma del Atlas: al llegar cada una, revisar qué NO rotula su HUD.
 
 ## Hecho (31-dic)
 - `guion.py`: solo cambió el bloque de notas de los comentarios; ninguna frase.
@@ -37,13 +34,15 @@ Erwin p5b_2 · Reinier p4b_3 · Carlos p3_6 · Jorge p3b_5 · Ofm p2_4 · Vícto
 - `atlas/PLAN_ATLAS.md`: 6 tomas, 252 s ≈ 25 % (22 % a la vista), 71 % antes del 35 %, acaba al 60 %.
 
 ## Falta
-- [ ] seleccionar, idioma_voz, tiempo; oír «Miquéla» y las frases de intro y p1b_2
+- [x] seleccionar, idioma_voz, tiempo
+- [ ] oír «Miquéla» y las frases de intro y p1b_2
 - [ ] bajar clips cuando YouTube deje de pedir verificación (sin cookies): `python asignar_clips.py` tras `tiempo`; mirar hojas de los marcados [cap] y [mirar]
 - [ ] sin clip bueno: despacho VACÍO (p5b_3 → T3 del Atlas) y la Lectora de Dedos (p4_6)
 - [ ] caras: Mohg sale casi tapado por los cuernos (sacarla de 3h5IIdRbqGc); Dolores solo existe como icono de marioneta
 - [ ] voz del juego en intro y p1b_2: `ambiente_por` y medir en dB contra el narrador (Fia salió 12 dB abajo)
-- [ ] `efectos.py` es la plantilla: poner `TEMA_PEG="er"`; `promesas.md`, `escenas.md`, `control_calidad.md`
-- [ ] Atlas, OST, sfx, mezcla, video, final, verificar, miniatura con Flow + idiomas + A/B, `youtube.json`, subir
+- [x] `efectos.py` (revisión sin GPU: `_hoja_efectos.py`) y `armar_musica_ost.py` (lee audio/ost de er_fia y er_sellen: no borrarlos)
+- [ ] `promesas.md`, `escenas.md`, `control_calidad.md`
+- [ ] Atlas, sfx, mezcla, video, final, verificar, miniatura con Flow + idiomas + A/B, `youtube.json`, subir
 
 ## Archivos clave
 `guion.py` · `dossier.md` · `plan_clips.py` · `asignar_clips.py` · `atlas/PLAN_ATLAS.md` · `_tl_prov.json` (tiempos provisionales, NO es timeline)

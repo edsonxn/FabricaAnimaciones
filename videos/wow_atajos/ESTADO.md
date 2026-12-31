@@ -26,3 +26,4 @@
 9 en `nucleo/mg_atajos.py`: poste (título) · tachado (camino largo contra atajo) · giro (barco de un sentido) · cruce (cuatro zonas) · salas (mazmorra desde arriba) · cadena (pasos) · cargas · muelles (la isla pasillo) · tarifa.
 ◐ VOZ: p3_1 reescrita (sonaba a inglés) y p9_2 con segunda toma; `_sel2.log` = selección, idioma, tiempos y beats en la fila.
 - siguiente: tiempos → `python efectos.py` (que no falte ancla) → música OST → clips (`_bodega.log`) → tomas 3D → promesas → chequeo → MASTER.
+- [x] TEXTOS: `_youtube.py` → `youtube.json` en 6 idiomas (nombres oficiales comprobados en Wowhead; correrlo tras clips y tras el render) · MÚSICA: `audio/wow/` con 12 temas y `musica_wow.py` listos (falta correr `fab.py wow_atajos musica` + `mezcla` con tiempos)

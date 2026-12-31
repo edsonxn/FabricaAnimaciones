@@ -33,3 +33,4 @@
 - ✔ (16:40) Fotos reales puestas: Mary Mallon y la Unidad 731 (Wikimedia Commons, dominio público, vía Wikipedia) y Orión de la Uranometria de Bayer (Commons). Van en los créditos.
 - Clips: `_tramos.txt` (13 videos) se baja solo tras los de Tamriel → `bodega/_crudo/`, luego `_hoja.py <id>`.
 - Sigue: tiempos (`_sel.log`) → `fx --seco` → clips → promesas → música → MASTER.
+- [x] TEXTOS: `_youtube.py` → `youtube.json` en 7 idiomas (correrlo tras clips y tras el render) · MÚSICA: `armar_musica_ost.py` listo, `audio/ost/` con 16 pistas · VOZ ◐: 18 excepciones de ortografía cotejadas y 2.ª y 3.ª toma de p19_3, p17_1, p05_1 (`_voz3.log`, `_sel3.log`)

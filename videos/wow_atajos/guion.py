@@ -193,9 +193,9 @@ TRANSICIONES = [("continua", 0.1)] * (len(ESCENAS) - 1)
 
 LYRIA = dict(   # OST del juego con musica_wow.py (§R19): nunca Lyria
     estilo="Epic fantasy orchestral underscore, instrumental only, no vocals.", escenas={},
-    tramos=[(['gancho'], 'Legends of Azeroth'), (['p12'], 'Elwynn'), (['p11'], 'Vallefresno'), (['p10'], 'Garganta de Fuego'), (['p9'], 'Humedales'),
-            (['p8'], 'Trabalomas'), (['p7'], 'Dun Morogh'), (['p6'], 'Garganta de Fuego'), (['p5'], 'Feralas'), (['p4'], 'Baldíos'),
-            (['p3'], 'Trabalomas'), (['p2'], 'Dun Morogh'), (['p1'], 'Mulgore'), (['cierre'], 'Legends of Azeroth')],
+    tramos=[(['gancho'], 'Legends of Azeroth'), (['p12'], 'Elwynn'), (['p11'], 'Posada'), (['p10'], 'Garganta de Fuego'), (['p9'], 'Humedales'),
+            (['p8'], 'Trabalomas'), (['p7'], 'Dun Morogh'), (['p6'], 'Garganta de Fuego'), (['p5'], 'Feralas'), (['p4'], 'Orgrimmar'),
+            (['p3'], 'Tanaris'), (['p2'], 'Vallefresno'), (['p1'], 'Mulgore'), (['cierre'], 'Legends of Azeroth')],
 )
 
 PROFETA = "HNSF1CTQmub252yhXROX"   # una sola voz en todo el video

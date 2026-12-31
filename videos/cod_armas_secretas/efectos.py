@@ -346,7 +346,7 @@ FX = [
     mg_en(OBJ("Kimat", "No es un dios: es el perro del dios", cabecera="DUEÑO DE LA MORDIDA"), "Y Kimat es su perro", 3.4, "objetivo kimat", x=.345, y=.30),
     ficha("Sale de una leyenda de Filipinas", "Leyenda tinguian", "Kadaklan es el *dios del cielo*. Kimat, su perro.", "NORTE DE FILIPINAS", dur=4.8, x=.70, y=.30),
     mg(D_linea("CÓMO CAE UN RAYO", [("1", "Kadaklan", "Se enoja"), ("2", "Suelta a Kimat", "Baja del cielo"), ("3", "La mordida", "Donde caiga")]),
-       de=("Cuando el dios se enoja", -.05), a=("Así que el arma más elegante", -.1), marcas=["Cuando el dios se enoja", "lo suelta", "un árbol, una casa"], nombre="linea kimat", y=.28),
+       de=("Cuando el dios se enoja", -.05), a=("Así que el arma más elegante", -.1), marcas=["Cuando el dios se enoja", "lo suelta", "sea un árbol, una casa"], nombre="linea kimat", y=.28),
     mg_en(SE("PERRO BRAVO", "AMARRADO A UN PALO"), "un perro bravo amarrado", 2.4, "sello perro", x=.70, y=.36),
 
     # ---------------- 14 · la V-R11
@@ -401,7 +401,7 @@ FX = [
 
     # ---------------- 9 · Tokyo & Rose
     puesto("En el nueve", 9, "La voz de la radio", "BLACK OPS · PM63"),
-    mg(AR.forja("PM63", ["TOKYO", "ROSE"], foto=P("tokyo"), maquina=_PAP, nota="Tokyo Rose"), de=("La PM63, mejorada", -.05), a=("Así les decían los soldados", -.1),
+    mg(AR.forja("PM63", ["TOKYO", "ROSE"], foto=P("tokyo"), maquina=_PAP, nota="Tokyo Rose"), de=("La PM63, mejorada", -.05), a=("era como les decían los soldados", -.1),
        marcas=["La PM63, mejorada", "Tokyo, y Rose", "Tokyo Rose"], nombre="forja tokyo", y=.50),
     mg_en(_denso(X.legible("radio", "TOKYO ROSE", "Música de su tierra. Y malas noticias.", origen="PROPAGANDA JAPONESA", k=1.35)), "Les ponían música de su tierra", 5.0, "radio tokyo", x=.42, y=.32),
     mg(D_linea("LA FECHA GRABADA", [("AÑOS 60", "La campaña", "Donde la usas"), ("1972", "La PM63", "En el arma")]), de=("la fecha en que la fabricaron", -.05), a=("Teletransportes, elemento", -.1),

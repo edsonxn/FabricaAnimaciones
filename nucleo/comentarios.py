@@ -245,7 +245,10 @@ def tarjeta(c, salida, ancho=1000, max_lineas=5, en=False):
         _f(("Roboto-Regular.ttf", "segoeui.ttf"), 30)
     lineas = []
     for parrafo in c["texto"].splitlines() or [""]:
-        lineas += textwrap.wrap(parrafo, 44) or [""]
+        n = 44
+        while n > 20 and any(cuerpo.getlength(x) > ancho - 204 for x in textwrap.wrap(parrafo, n)):   # en ruso las letras son más anchas (31-dic)
+            n -= 1
+        lineas += textwrap.wrap(parrafo, n) or [""]
     if len(lineas) > max_lineas:
         lineas = lineas[:max_lineas]
         lineas[-1] = lineas[-1].rstrip(" .,") + "…"

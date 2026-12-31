@@ -20,3 +20,9 @@
 ## Falta
 - [ ] seleccionar, idioma_voz, tiempo  - [ ] beats y clips (YouTube bloquea a ratos: no insistir)  - [ ] ≥ 3 animaciones nuevas y efectos
 - [ ] promesas.md  - [ ] música OST  - [ ] mezcla, chequeo, MASTER  - [ ] miniaturas + idiomas + A/B  - [ ] subir, anuncios, pantalla final
+
+✔ (31-dic 16:50) EFECTOS: `efectos.py` (110) + `fx_comun.py`, mirados uno por uno con `_hoja_suelta.py i/n [filtro]`. Comentario de vanfors: la tarjeta salía cortada (letras rusas más anchas) → arreglado en `nucleo/comentarios.py`.
+## Animaciones nuevas
+9 en `nucleo/mg_atajos.py`: poste (título) · tachado (camino largo contra atajo) · giro (barco de un sentido) · cruce (cuatro zonas) · salas (mazmorra desde arriba) · cadena (pasos) · cargas · muelles (la isla pasillo) · tarifa.
+◐ VOZ: p3_1 reescrita (sonaba a inglés) y p9_2 con segunda toma; `_sel2.log` = selección, idioma, tiempos y beats en la fila.
+- siguiente: tiempos → `python efectos.py` (que no falte ancla) → música OST → clips (`_bodega.log`) → tomas 3D → promesas → chequeo → MASTER.

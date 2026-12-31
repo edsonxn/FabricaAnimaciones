@@ -19,8 +19,10 @@ VOZ = dict(motor="elevenlabs", voice_id="HNSF1CTQmub252yhXROX",   # 16-dic: el P
            referencia=r"C:\chatterbox_voices\RemyOriginal_applio.wav")
 
 FONETICA = {}   # ElevenLabs: escritura normal
-CER_MAX_POR_FRASE = {}
-TAIL_MAX_POR_FRASE = {}
+# cotejadas con voz/eval.json (31-dic): lo único distinto es cómo ESCRIBE el revisor los nombres (Saimon, vanfors, Gnomeregan, Zephras, Valanaar, Nogg…)
+CER_MAX_POR_FRASE = {"p11_4": .02, "p9_2": .15, "p9_3": .045, "p8_4": .03, "p7_0": .03, "p7_1": .015, "p5_1": .015, "p4_0": .02, "p4_2": .02, "p4_5": .025,
+                     "p1_0": .06, "p1_1": .035, "p1_2": .03, "cierre_1": .03}
+TAIL_MAX_POR_FRASE = {"p9_3": 1.15}
 
 SECUENCIA = dict(
     fuente="yt",
@@ -147,7 +149,7 @@ ESCENAS = [
     ]},
     {"id": "p3", "post": 1.0, "frases": [
         "Número tres, desde el nivel cincuenta y cinco y para cualquier clase. Este es nuevo de Forever.",
-        "Los ingenieros siempre han tenido sus propios teletransportes, y siempre los han presumido. Pues ahora hay dos que se los puede poner cualquiera.",
+        "Los ingenieros siempre han tenido sus propios teletransportes, y siempre los han presumido. Pues en Forever hay dos abalorios de esos que ya puede usar cualquiera, aunque no sepa ni apretar un tornillo.",
         "Uno se llama Transportador de campo para tontos, y te lleva a Gadgetzan. El otro es el Desgarrador de emergencia, y te lleva a Vista Eterna. Sí, el primero se llama así. Es la manera en que un ingeniero te dice: de nada.",
         "Se buscan en la subasta. Tienen tres cargas, y hay que esperar cuatro horas entre una y otra. Úsalos para cuando ya gastaste tu piedra de hogar.",
         "La última vez que miramos, andaban por los veintitantos oros. Y casi nadie en el nivel sesenta los llevaba puestos.",

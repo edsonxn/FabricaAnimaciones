@@ -4777,10 +4777,13 @@ def parche(juego, lineas, version=("1.00", "1.07"), titulo="NOTAS DEL PARCHE", s
         _txt(d, (M + 44, M + 96), juego.upper(), fS, AMBAR, "lm", 255 * a, track=2)
         # versión que rueda
         u = _eo(min(1.0, max(0.0, (dt - .2) / .9)))
-        va, vb = float(version[0]), float(version[1])
-        vv = va + (vb - va) * u
-        dec = len(version[1].split(".")[1]) if "." in version[1] else 0
-        _txt(d, (M + w - 44, M + 66), f"v{vv:.{dec}f}", fV, VERDE if u >= 1 else BLANCO, "rm", 255 * a)
+        try:
+            va, vb = float(version[0]), float(version[1])
+            dec = len(version[1].split(".")[1]) if "." in version[1] else 0
+            rot = f"v{va + (vb - va) * u:.{dec}f}"
+        except ValueError:                                             # («ANTES», «HOY»): sin número de versión comprobado (31-dic)
+            rot = version[1] if u >= 1 else version[0]
+        _txt(d, (M + w - 44, M + 66), rot, fV, VERDE if u >= 1 else BLANCO, "rm", 255 * a)
         y = M + 170
         d.line([(M + 40, y - 18), (M + w - 40, y - 18)], fill=(255, 255, 255, int(60 * a)), width=1)
         for k, (sg, tx) in enumerate(lineas):

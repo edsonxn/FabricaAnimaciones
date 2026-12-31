@@ -57,7 +57,7 @@ ESCENAS = [
         "Te queda una grosería en inglés, que aquí no voy a leer.",
         "[deadpan] Te pasaste diez rondas burlándote de esa pistola. Ella nada más te contestó.",
     ]},
-    {"id": "p18", "post": 9.0, "frases": [
+    {"id": "p18", "post": 13.0, "frases": [
         "Número dieciocho. El mono que grita.",
         "El mono bomba toca los platillos, baila, y explota. Pero en Der Riese hay un horno encendido. Si se lo tiras ahí adentro, la musiquita no suena. Escucha.",
     ]},
@@ -177,7 +177,7 @@ ESCENAS = [
         "Y terminó en el único rincón del juego donde nadie le iba a pedir que fuera realista: el modo de los zombis. Por eso, mejorada, se llama Porter's X2. Lleva su apellido.",
         "[deadpan] La próxima vez que tu jefe te vea perdiendo el tiempo, dile que estás haciendo la Ray Gun.",
     ]},
-    {"id": "p02", "post": 15.5, "frases": [
+    {"id": "p02", "post": 16.0, "frases": [
         "Número dos. La canción completa del Pack-a-Punch.",
         "La tonada de la máquina la has oído mil veces, y dura unos segundos. Pero hay una versión larga, de más de dos minutos, que nunca pusieron en la máquina. Y empieza contando una historia. Escucha.",
     ]},
@@ -186,7 +186,7 @@ ESCENAS = [
         "Durante años, la gente creyó que era nada más una canción.",
         "Pasaron diez años. Y en el último mapa de la historia original, Tag der Toten, de Black Ops 4, alguien contó el resto.",
     ]},
-    {"id": "p01", "post": 17.0, "frases": [
+    {"id": "p01", "post": 16.0, "frases": [
         "[serious] Y el número uno. Lo que Jeb metió en la máquina.",
         "En Tag der Toten hay unos discos viejos. El que habla en ellos es Jeb.",
         "Cuenta que en mil ochocientos ochenta y cinco, un minero infectado atacó a su madre en la puerta de la casa. Jeb la enterró. Después construyó la máquina: metes algo, y sale más fuerte.",

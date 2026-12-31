@@ -26,3 +26,10 @@
 - `forja` (el Pack-a-Punch renombra: p13, p11, p10, p09) · `banco` (lupa sobre el arma real: p20 (.385,.47, radio=225, aumento=1.6), p05, p04) ·
   `leet` (p19, con la grosería tapada) · `coordenadas` (p05, sello TEORÍA DE LOS FANS) · `microondas` (p17, foto `Wave_Gun__Max_Wave_Gun_firing_third_person_BO3.jpg`).
 - Voz grabada 31-dic (111 frases, cuenta 4).
+
+## Efectos (31-dic, 16:25)
+- `efectos.py` ✔ 125 efectos y anclas comprobadas contra el guion con `_hoja_suelta.py [A-B]` (sirve ANTES de tener tiempos; hojas `previews/_suelta*.jpg`, miradas).
+- Citas originales recortadas ✔ `sfx/cita_mono|cita_pap|cita_jeb.mp3`; los `post` de p18/p02/p01 (13, 16 y 16 s) les dejan sitio.
+- ✗ FALTA: 3 imágenes son RELLENO (copia de carta_yena): `mary_mallon`, `unidad731`, `orion_mapa` → cambiarlas por las de Commons (`_img_extra.py c`) antes de renderizar.
+- Clips: `_tramos.txt` (13 videos) se baja solo tras los de Tamriel → `bodega/_crudo/`, luego `_hoja.py <id>`.
+- Sigue: tiempos (`_sel.log`) → `fx --seco` → clips → promesas → música → MASTER.

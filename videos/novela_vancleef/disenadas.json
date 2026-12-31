@@ -1,0 +1,72 @@
+{
+ "verde": {
+  "voice_id": "RGUSvy4ZEilEI1eUpVjj",
+  "version": 3,
+  "cuenta": 3
+ },
+ "fen": {
+  "voice_id": "CsKbslN2uFlvkweAvHpR",
+  "version": 1,
+  "cuenta": 3
+ },
+ "ines": {
+  "voice_id": "739FbSBirr3BC9GGY1mY",
+  "version": 3,
+  "cuenta": 3
+ },
+ "tomas": {
+  "voice_id": "SwN6jSxzl98oXhFLjbOI",
+  "version": 2,
+  "cuenta": 3
+ },
+ "mam": {
+  "voice_id": "0XmwUUQY9C0Rd0SMA2t0",
+  "version": 1,
+  "cuenta": 3
+ },
+ "gryan": {
+  "voice_id": "YH7fW0ArPicvFchItPhV",
+  "version": 1,
+  "cuenta": 3
+ },
+ "sombra": {
+  "voice_id": "nvMzl6wuX2Nej3qFIc7r",
+  "version": 2,
+  "cuenta": 3
+ },
+ "olmo": {
+  "voice_id": "qJ0fmCw2ZmiaIme8Sy6j",
+  "version": 2,
+  "cuenta": 3
+ },
+ "edwin": {
+  "voice_id": "WvgnwIclLTcmIMNpI1jA",
+  "version": 2,
+  "cuenta": 3
+ },
+ "nuevo": {
+  "voice_id": "cFNXwHtJbRFMmPGAL7OC",
+  "version": 2,
+  "cuenta": 3
+ },
+ "marda": {
+  "voice_id": "v7Fp26gMb43BH4rxv18z",
+  "version": 3,
+  "cuenta": 3
+ },
+ "hope": {
+  "voice_id": "xHfbWJz51UDvOzs0W9SA",
+  "version": 3,
+  "cuenta": 3
+ },
+ "salma": {
+  "voice_id": "zK1mmTCzwprdJTgTwhxz",
+  "version": 2,
+  "cuenta": 3
+ },
+ "saldean": {
+  "voice_id": "FVkirKbe7BHkSMKN2HlS",
+  "version": 2,
+  "cuenta": 3
+ }
+}

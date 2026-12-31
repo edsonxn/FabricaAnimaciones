@@ -1,0 +1,216 @@
+# -*- coding: utf-8 -*-
+"""Libreto de «La niña del barco» (Nadie Lee la Misión, cap. 2). Mismo formato que videos/novela_ermitano/libreto.py:
+(id, quién, texto con actuación, silencio DESPUÉS en s[, acción que se ve]).   python libreto.py -> libreto_leer.md + duración calculada
+★ = grito oficial del juego (cliente mx). Las cinco escenas aprobadas por Edson (26-dic): sopa, asamblea, encargo, ropero, sopa2."""
+E, NOTA = {}, {}
+def esc(k, nota, entra, sale, *lineas): NOTA[k] = nota; E[k] = dict(entra=entra, sale=sale, lineas=list(lineas))
+QUIEN = dict(hope="HOPE", marda="MARDA (guerrera)", mam="DON MAMPORRO", nuevo="NUEVO (el traidor)", edwin="EDWIN", todos="TODOS", verde="CAPITÁN VERDETEZ",
+             tomas="TOMÁS", nina="VANESSA", gryan="GRYAN", sombra="SOMBRA (pícaro)", olmo="OLMO (cazador)", ines="INÉS (sacerdotisa)", fen="FENDREL (mago)",
+             salma="SALMA", saldean="SALDEAN")
+# ═══════════════════════════════ ACTO 1 · lo que hace reír
+esc("sopa", "COLINA DEL CENTINELA, DÍA. Fila de hambrientos. HOPE sirve sopa. MARDA, guerrera ya mayor, de calzas remendadas, llega al final de la fila.", 4.0, 3.0,
+    ("a1", "marda", "[casually] ¿De qué es?", .4),
+    ("a2", "hope", "[calm] De ayer.", .7),
+    ("a3", "marda", "[amused] He comido en mazmorras.", .4),
+    ("a4", "hope", "[warmly] Entonces hasta te va a gustar. [short pause] Bonitas calzas.", .5),
+    ("a5", "marda", "[proud] ¿Éstas? Por VanCleef. Me dieron a escoger: calzas, jubón o un palo.", .5),
+    ("a6", "hope", "[calm] ¿Todo eso por un hombre?", .4),
+    ("a7", "marda", "[casually] Por la cabeza. El resto no lo pidieron.", 1.4, "Hope no deja de servir."),
+    ("a8", "hope", "[calm] ¿Y tenía familia?", .8),
+    ("a9", "marda", "[casually] No decía.", 2.0, "Hope le llena el plato hasta el borde. No tira ni una gota."),
+    ("a10", "hope", "[warmly] Come. Que no se te enfríe.", 1.6, "TÍTULO."))
+esc("asamblea", "«CINCO AÑOS ANTES». Un barco enorme dentro de una cueva. Asamblea en cubierta: treinta ladrones de pañuelo rojo, cada uno con su plato. DON MAMPORRO, un tauren, lee una lista chiquita. VANESSA escucha debajo de la mesa.", 5.0, 2.0,
+    ("b1", "mam", "[formal] Punto uno. La paga.", .4),
+    ("b2", "nuevo", "[confused] ¿Cuál paga?", .4),
+    ("b3", "mam", "[deadpan] Ése es el punto.", 1.0, "Edwin se sube a una caja."),
+    ("b4", "edwin", "[confident] Hermanos. ¿Por qué estamos aquí?", .3),
+    ("b5", "todos", "[loud] ¡Porque los nobles nos hicieron trabajar y no nos pagaron!", .3),
+    ("b6", "edwin", "[proud] ¡Exacto!", 1.8, "Silencio. Alguien hace cuentas con los dedos."),
+    ("b7", "nuevo", "[hesitant] Jefe… ¿nosotros cuánto llevamos sin cobrar?", .6),
+    ("b8", "edwin", "[firm] No es lo mismo.", .4),
+    ("b9", "nuevo", "[deadpan] Tres meses.", .5),
+    ("b10", "edwin", "[firm] Lo de ellos fue un robo. Lo mío es un atraso.", .6),
+    ("b11", "verde", "[deadpan] Los nobles también le decían «atraso».", 1.3),
+    ("b12", "mam", "[formal] Punto dos. El guiso.", .8, "Cocinitas, el múrloc, gorgotea ofendido."),
+    ("b13", "mam", "[deadpan] Dice que la receta es secreta.", .7),
+    ("b14", "nuevo", "[curious] ¿Alguien ha visto a Tomás?", 1.8, "Treinta hombres dejan de masticar."),
+    ("b15", "tomas", "[cheerful] ¡Acá estoy!", 1.2, "Desde el fondo. Treinta hombres siguen comiendo."),
+    ("b16", "mam", "[formal, slower] Punto tres. La finca de los Cejade.", 1.8, "Nadie se ríe. Nuevo baja la cuchara; trae las mangas llenas de hollín."),
+    ("b17", "nina", "[curious] ¿Qué tiene la finca?", .5, "Sale de debajo de la mesa."),
+    ("b18", "edwin", "[firm] A dormir, Vanessa.", .5),
+    ("b19", "nina", "[serious] ¿Qué tiene?", .9),
+    ("b20", "nuevo", "[sad] Nada, chaparra. [short pause] Ya no tiene nada.", 1.6))
+esc("proa", "LA PROA, NOCHE. Edwin cepilla una tabla. Vanessa le pasa las herramientas antes de que las pida.", 3.0, 1.6,
+    ("c1", "nina", "[curious] ¿Va a flotar?", .5),
+    ("c2", "edwin", "[amused] Yo hice una catedral.", .5),
+    ("c3", "nina", "[serious] ¿Y flota?", 1.0),
+    ("c4", "edwin", "[laughs] Pásame el cepillo.", .6, "Ella ya lo tenía en la mano."),
+    ("c5", "nina", "[curious] ¿A dónde vamos a ir?", .4),
+    ("c6", "edwin", "[warmly] A Ventormenta. Por mar. Que nos vean llegar.", .5),
+    ("c7", "nina", "[curious] ¿A cobrar?", .5),
+    ("c8", "edwin", "[bitter] A cobrar.", 1.0),
+    ("c9", "nina", "[curious] ¿Y ese cañón?", .5, "Detrás de ellos, un cañón más grande que la casa de cualquiera."),
+    ("c10", "edwin", "[deadpan] Es el recibo.", 1.4))
+# ═══════════════════════════════ ACTO 2 · lo que hace papá
+esc("cien", "LA BODEGA. Nuevo, solo, se talla el hollín de las manos. No sale. Vanessa se le sienta enfrente.", 2.6, 1.4,
+    ("d1", "nina", "[curious] ¿Por qué te dicen Nuevo?", .3),
+    ("d2", "nuevo", "[amused] Porque fui el último en entrar.", .4),
+    ("d3", "nina", "[curious] ¿Cuándo?", .3),
+    ("d4", "nuevo", "[deadpan] Hace cuatro años.", .9),
+    ("d5", "nina", "[curious] ¿Y cómo te llamas?", .8),
+    ("d6", "nuevo", "[surprised, soft] Mira. [short pause] Eres la primera que pregunta.", 1.0),
+    ("d7", "nina", "[serious] Te tiemblan las manos.", .7),
+    ("d8", "nuevo", "[tired] Cuando me tiemblan, cuento. Despacito. Hasta cien. Antes de cien, siempre se pasa.", .5),
+    ("d9", "nina", "[curious] ¿Y si no se pasa?", .6),
+    ("d10", "nuevo", "[sad] Vuelves a empezar.", 1.0, "Ella le toma la mano negra. Cuentan juntos."),
+    ("d11", "nina", "[soft] Uno. Dos. Tres.", 1.0, "Del saco de Nuevo se asoma una cadena. Ella jala: un reloj de bolsillo."),
+    ("d12", "nina", "[curious] ¿De quién es?", 1.6),
+    ("d13", "nuevo", "[tense] Pregúntale a tu papá.", 1.4))
+esc("reloj", "EL CAMAROTE. Edwin dibuja planos. Vanessa pone el reloj encima del dibujo.", 2.4, 1.6,
+    ("e1", "nina", "[serious] Tiene nombre atrás. Cejade.", 1.2),
+    ("e2", "edwin", "[calm] ¿Tú sabes quién levantó Ventormenta?", .5),
+    ("e3", "nina", "[serious] Tú. Me lo cuentas siempre.", .5),
+    ("e4", "edwin", "[bitter] Quemada, nos la dieron. Piedra por piedra la subimos. Se murieron amigos míos en esos andamios.", .6),
+    ("e5", "edwin", "[bitter] Y cuando pusimos la última, los nobles nos dieron las gracias.", .8),
+    ("e6", "nina", "[curious] ¿Y qué más?", .5),
+    ("e7", "edwin", "[deadpan] Ya. Las gracias. Eso fue todo.", 1.2),
+    ("e8", "nina", "[serious] ¿Y los Cejade eran nobles?", 1.8, "Edwin deja el carboncillo."),
+    ("e9", "edwin", "[firm] Los Cejade le venden trigo al rey.", .6),
+    ("e10", "nina", "[curious] ¿Y el rey sí les paga?", 1.6),
+    ("e11", "edwin", "[tense] Vete a dormir.", 1.0, "Ella deja el reloj ahí. Él lo guarda en el cajón. En el cajón hay más relojes."))
+esc("carta", "EL CAMAROTE, más tarde. Edwin escribe. Don Mamporro lee por encima de su hombro; por la altura, no le cuesta nada.", 2.4, 1.8,
+    ("f1", "mam", "[deadpan] Pusiste «querido Baros» y «traidor» en el mismo renglón.", .5),
+    ("f2", "edwin", "[tired] Fue mi mejor amigo.", .3),
+    ("f3", "mam", "[deadpan] Se nota.", 1.0),
+    ("f4", "edwin", "[tired] Se quedó en la ciudad. Le dieron oficina. A mí me dieron la calle.", .7),
+    ("f5", "mam", "[curious] ¿Y qué le pides?", .8),
+    ("f6", "edwin", "[hesitant] Que si a mí me pasa algo…", 1.6, "Mira la litera. Vanessa duerme con las botas puestas."),
+    ("f7", "mam", "[calm] Mándala.", .5),
+    ("f8", "edwin", "[firm] Mañana.", .8, "Dobla la carta. La sella. La mete al cajón, con los relojes."),
+    ("f9", "mam", "[deadpan] Igual que la paga.", 1.2))
+esc("despedida", "LA ESCALERA DEL BARCO, MADRUGADA. Nuevo baja con un costal al hombro. Vanessa está sentada en el último escalón.", 2.6, 2.0,
+    ("g1", "nina", "[calm] ¿Ya te vas?", .7),
+    ("g2", "nuevo", "[nervous] Voy por pan.", .5),
+    ("g3", "nina", "[deadpan] Con tus cobijas.", 1.2),
+    ("g4", "nuevo", "[sad] Ayer me mandaron a otra finca. Tenían una niña. De tu tamaño.", 1.0),
+    ("g5", "nina", "[serious] ¿Y qué hiciste?", 1.0),
+    ("g6", "nuevo", "[sad] Conté hasta cien. [short pause] No se me pasó.", 1.4),
+    ("g7", "nina", "[soft] ¿Cómo te llamas?", 1.0, "Él se agacha y se lo dice al oído. No lo oímos."),
+    ("g8", "nina", "[warmly] Está bonito.", .8),
+    ("g9", "nuevo", "[sad] Si oyes la campana, escóndete. Y no salgas. Por nadie.", 1.4))
+# ═══════════════════════════════ ACTO 3 · el encargo
+esc("encargo", "COLINA DEL CENTINELA, LA TORRE. GRYAN MANTORRECIO y cinco aventureros. En la mesa: unas calzas, un jubón y un bastón. VENTANA DE MISIÓN real: «La hermandad de los Defias».", 3.6, 3.0,
+    ("h1", "marda", "[serious, reading] «Edwin VanCleef debe ser asesinado».", .6),
+    ("h2", "olmo", "[confused] ¿Asesinado… asesinado?", .4),
+    ("h3", "gryan", "[tired] ¿Conoces de otro?", .4),
+    ("h4", "olmo", "[casually] Luego ponen «detenido» y a uno se le pasa la mano.", .7),
+    ("h5", "sombra", "[casually] ¿Y la paga?", 1.0, "Gryan señala la mesa."),
+    ("h6", "sombra", "[deadpan] Somos cinco.", .6),
+    ("h7", "gryan", "[tired] Ventormenta no manda un cobre desde hace años. Son buenas calzas.", .6),
+    ("h8", "ines", "[suspicious] ¿De quién eran?", .7),
+    ("h9", "gryan", "[deadpan] Están lavadas.", 1.3),
+    ("h10", "sombra", "[casually] Propongo dados. El que saque más, escoge.", .5),
+    ("h11", "ines", "[annoyed] Primero hay que matarlo, Eustaquio.", .5),
+    ("h12", "sombra", "[annoyed] Sombra. Quedamos que en el trabajo soy Sombra.", 1.4, "Marda sigue leyendo. Es la única. Le da la vuelta a la hoja."),
+    ("h13", "marda", "[serious] Aquí no dice quién más vive en ese barco.", .5),
+    ("h14", "gryan", "[calm] Ladrones.", .5),
+    ("h15", "marda", "[serious] ¿Nada más?", .8),
+    ("h16", "gryan", "[sincere] Nada más.", 3.6, "No miente. Eso es lo peor. El guante del ratón baja despacio hasta ACEPTAR."))
+esc("escolta", "ARROYO DE LA LUNA, ATARDECER. Pueblo vacío. Los cinco llevan en medio a Nuevo, sin pañuelo. Hablan andando.", 4.0, 1.8,
+    ("i1", "nuevo", "[nervous] Más bajito. Aquí todos me quieren muerto.", .4),
+    ("i2", "olmo", "[casually] ¿Todos?", .3),
+    ("i3", "nuevo", "[nervous] Los que me conocen.", .8),
+    ("i4", "fen", "[casually] ¿Alguien quiere pan? Lo acabo de hacer.", .4),
+    ("i5", "ines", "[tired] Fendrel, tu pan sabe a nada.", .4),
+    ("i6", "fen", "[proud] Es pan mágico. No engorda.", .4),
+    ("i7", "ines", "[deadpan] Porque desaparece.", .4),
+    ("i8", "fen", "[defensive] A los quince minutos. Hay que comérselo con ganas.", 1.0, "Le da uno a Nuevo. Nuevo lo mira y no se lo come."),
+    ("i9", "marda", "[curious] ¿Por qué los entregas?", .7),
+    ("i10", "nuevo", "[tired] Quemé una casa y no se me pasó.", 1.2),
+    ("i11", "nuevo", "[tense] Es aquí. Detrás de esa pared. Oigan… en el barco hay una…", .2, "Una flecha se clava en el marco de la puerta. Pañuelos rojos en los tejados."),
+    ("i12", "olmo", "[loud, tense] ¡Arriba! ¡En el techo!", 1.6, "Pelea corta y seca, seis segundos. Cuando termina, Nuevo ya va corriendo lejos."),
+    ("i13", "marda", "[loud] ¡Oye! ¡En el barco hay una qué!", 1.6, "No contesta."),
+    ("i14", "sombra", "[casually] Una salida, seguro.", .5),
+    ("i15", "ines", "[casually] Una trampa.", .5),
+    ("i16", "fen", "[hopeful] Una cocina.", 1.2, "Marda se queda mirando el camino. Luego entra."))
+esc("cena", "EL CAMAROTE, esa misma hora. Dos platos de guiso. Edwin cuenta monedas en montoncitos.", 2.4, 1.0,
+    ("j1", "nina", "[curious] ¿Es la paga?", .4),
+    ("j2", "edwin", "[proud] Treinta montones. Mañana cobran todos.", .5),
+    ("j3", "nina", "[curious] ¿De dónde salió?", .8),
+    ("j4", "edwin", "[calm] Vendí unos relojes.", 1.4),
+    ("j5", "nina", "[serious] Cuando ellos ya cobren… ¿ya no hay que quemar?", 1.8),
+    ("j6", "edwin", "[hesitant] Cuando cobremos todos.", .8),
+    ("j7", "nina", "[serious] ¿Cuánto falta?", 1.6, "Edwin mira los montones. Mira los planos del cañón. Por primera vez no tiene la medida."),
+    ("j8", "edwin", "[warmly] ¿Y si nos vamos? Tú y yo. Antes de que esto flote.", .6),
+    ("j9", "nina", "[surprised] ¿Cuándo?", .6),
+    ("j10", "edwin", "[warmly] Mañana.", 1.6, "Las monedas tiemblan. Una se cae del montón."))
+# ═══════════════════════════════ ACTO 4 · cien
+esc("canon", "LA CALA. El cañón vuela la puerta de hierro. Humo. Cinco siluetas. Campana. PELEA ABIERTA EN CUBIERTA, unos 35 s: Marda abre paso con el escudo; Sombra sale de la espalda de alguien; el oso de Olmo; el hielo de Fendrel cierra la rampa; Don Mamporro baja con el martillo y la rampa se dobla. Nadie dice un chiste.", 30.0, 2.0,
+    ("k1", "mam", "[loud, commanding] ¡Nos atacan! ¡A sus puestos, holgazanes! ★", 9.0, "Dura más que ninguno. Cae de rodillas; el barco lo siente."),
+    ("k2", "marda", "[tense] El camarote. Arriba.", 1.0))
+esc("ropero", "EL CAMAROTE. Edwin abre el ropero y mete a Vanessa entre los abrigos.", 1.6, 2.4,
+    ("l1", "edwin", "[tense, clear voice] ¿Hasta cuánto?", .4),
+    ("l2", "nina", "[scared] Hasta cien.", .4),
+    ("l3", "edwin", "[warmly] Despacio.", .5),
+    ("l4", "nina", "[scared] ¿Y si llego y no has venido?", 1.8, "Edwin le acomoda el cuello del vestido, como si fueran a salir de paseo."),
+    ("l5", "edwin", "[warmly] Vuelves a empezar.", 2.4, "Cierra. Negro. Una rendija de luz. Desde aquí, todo se ve por esa rendija."),
+    ("l6", "nina", "[scared] Uno. Dos. Tres…", 1.2, "La puerta del camarote revienta."),
+    ("l7", "edwin", "[loud, defiant] ¡Nadie puede enfrentarse a la Hermandad! ★", 7.0, "Acero. Una sombra cruza la rendija. Otra. Los golpes se comen los números."),
+    ("l8", "nina", "[scared] Cuarenta… cuarenta y uno… cuarenta y uno…", 7.0, "Algo pesado cae contra el ropero y tapa la luz. Resbala. La luz vuelve. Ya no hay ruido."),
+    ("l9", "nina", "[scared] Noventa y cinco. [short pause] Noventa y seis.", 1.4),
+    ("l10", "sombra", "[breathless] ¿Ya?", .8),
+    ("l11", "ines", "[breathless] Ya.", 2.0, "Respiran. Uno suelta una risa floja, de puro miedo."),
+    ("l12", "olmo", "[tired] Bueno. ¿Quién quiere las calzas?", 1.4, "Dados sobre la madera."),
+    ("l13", "sombra", "[annoyed] Cuatro. Maldita sea.", 1.0),
+    ("l14", "olmo", "[casually] Sesenta.", 2.6, "Los dados ruedan hasta el pie del ropero. Marda se agacha por ellos. Su cara queda a un palmo de la rendija. No mira."),
+    ("l15", "marda", "[relieved, laughing] ¡Noventa y ocho!", 2.0, "Se ríen. De este lado de la puerta, una niña mueve los labios."),
+    ("l16", "nina", "[barely audible] Noventa y nueve.", 3.0))
+esc("papi", "EL CAMAROTE. Los pasos bajan la escalera. En la mesa queda un pan de Fendrel, entre treinta montones de monedas regadas. La puerta del ropero se abre sola, despacio.", 6.0, 5.0,
+    ("m1", "nina", "[scared, small voice] ¿Papi…?", 4.0, "No vemos lo que ella ve. Vemos cómo deja de buscar."),
+    ("m2", "nina", "[crying] Ya llegué a cien.", 3.0))
+# ═══════════════════════════════ ACTO 5 · Hope
+esc("camino", "CAMINO DE LOS PÁRAMOS, NOCHE. Vanessa camina sola, con el pan en las manos. Trigo quemado a los dos lados. Alguien la sigue con un farol, sin acercarse.", 6.0, 3.0,
+    ("n1", "nuevo", "[broken voice] Vanessa.", 1.8, "Ella se detiene. No voltea."),
+    ("n2", "nina", "[flat] ¿Tú les dijiste dónde?", 3.0),
+    ("n3", "nuevo", "[broken voice] Quise decirles que estabas tú.", 2.2),
+    ("n4", "nina", "[flat] Pero no les dijiste.", 3.0, "Muerde el pan. El pan se deshace en luz azul. Cierra las manos y no hay nada. Sigue caminando."),
+    ("n5", "nuevo", "[crying] Uno. Dos. Tres…", 2.6, "El farol se queda atrás."))
+esc("cocina", "FINCA DE SALDEAN, COCINA, NOCHE. Una niña cubierta de ceniza está dormida en el piso, junto al fogón. SALMA y el granjero SALDEAN la miran.", 3.0, 2.4,
+    ("o1", "saldean", "[confused] Entró, me vio… y se cayó.", .5),
+    ("o2", "salma", "[deadpan] A mí me pasó igual contigo.", 1.2),
+    ("o3", "salma", "[warmly] ¿Cómo te llamas, hija?", 2.6, "Vanessa abre los ojos. Mira el fogón, la mesa, las tres sillas. Mira la puerta."),
+    ("o4", "nina", "[flat] No sé.", 2.0),
+    ("o5", "saldean", "[calm] ¿No sabe o no quiere?", .5),
+    ("o6", "salma", "[firm] Tiene hambre. Lo demás es chisme.", 1.0, "Le sirve sopa hasta el borde. No tira ni una gota."),
+    ("o7", "saldean", "[calm] De algún modo hay que decirle.", .8),
+    ("o8", "salma", "[warmly] Hope. [short pause] Que por aquí ya no queda.", 1.6, "La niña come. Sus labios siguen contando."))
+esc("sopa2", "COLINA DEL CENTINELA. Otra vez la sopa. Marda deja el plato limpio.", 2.4, 1.6,
+    ("p1", "marda", "[casually] Oye, estaba buena.", .7),
+    ("p2", "hope", "[calm] Noventa y ocho.", .7),
+    ("p3", "marda", "[confused] ¿Perdón?", .5),
+    ("p4", "hope", "[calm] En los dados. Sacaste noventa y ocho.", 2.2, "Marda sonríe. Luego deja de sonreír."),
+    ("p5", "marda", "[tense] Yo no te conté eso.", .7),
+    ("p6", "hope", "[calm] No.", 2.0, "Hope cuelga el cucharón. Saca del delantal un pañuelo rojo."),
+    ("p7", "marda", "[broken voice] Había un ropero.", 1.8),
+    ("p8", "marda", "[broken voice] Yo pregunté. Te lo juro. Pregunté quién más había.", .8),
+    ("p9", "hope", "[curious] ¿Y qué te contestaron?", 2.2, "Marda voltea hacia la torre. Gryan está en la escalera; oyó todo."),
+    ("p10", "gryan", "[shocked] ¿VanCleef… tenía una hija?", 1.8),
+    ("p11", "hope", "[calm, cold] Ahora sí ya dice.", 2.6, "Se amarra el pañuelo. En la fila, uno por uno, los hambrientos sacan el suyo."),
+    ("p12", "marda", "[broken voice] ¿Me vas a matar?", 1.8),
+    ("p13", "hope", "[calm] No. Tú leíste. [short pause] Cuenta hasta cien… y vete.", 2.4, "Marda cierra los ojos."),
+    ("p14", "marda", "[scared] Uno. Dos…", 1.6, "La primera antorcha se enciende. CORTE A NEGRO."),
+    ("p15", "nina", "[calm] Noventa y ocho. Noventa y nueve.", 3.0, "Sobre negro. El cien no llega. CRÉDITOS."))
+
+if __name__ == "__main__":
+    import re, os
+    aqui = os.path.dirname(os.path.abspath(__file__)); sal = ["# LA NIÑA DEL BARCO · libreto (versión 1)", ""]; t = 26 + 8; n = letras = 0   # créditos + título
+    LET = 12.35   # letras por segundo, medido en las 305 líneas del capítulo 1
+    for k, e in E.items():
+        d = e["entra"] + e["sale"]; cuerpo = []
+        for l in e["lineas"]:
+            x = re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", "", l[2])).strip(); n += 1; letras += len(x); d += len(x) / LET + l[3]
+            cuerpo += ["**%s:** %s" % (QUIEN[l[1]], x), ""] + (["*(%s)*" % l[4], ""] if len(l) > 4 else [])
+        sal += ["### %s · %d:%02d" % (NOTA[k], t // 60, t % 60), ""] + cuerpo; t += d; print("%-10s %5.1f s" % (k, d))
+    ids = [l[0] for e in E.values() for l in e["lineas"]]; assert len(ids) == len(set(ids)), "id repetido"
+    open(os.path.join(aqui, "libreto_leer.md"), "w", encoding="utf-8").write("\n".join(sal))
+    print("%d escenas · %d líneas · %d letras · total calculado %d:%02d (con título y créditos)" % (len(E), n, letras, t // 60, t % 60))

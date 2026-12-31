@@ -1,0 +1,103 @@
+{
+  "canal_id": "UCkXoSaafirz7BvxD914kXkA",
+  "nombre": "Nadie Lee la Misión",
+  "handle": "@NadieLeeLaMision",
+  "idioma": "es",
+  "pais": "MX",
+  "estilo": "Serie de ficción de WoW en español (reconvertido de Sapiens con Wifi el 21-dic-2026): episodios AISLADOS de 22-25 min, tipo antología, basados en misiones REALES y actuados en 3D con el kit novelero (nucleo/atlas3d/capas_novela.js + novela.py); cada personaje con su voz; NO es documental ni lleva narrador que explique. Identidad: noche azul casi negra, luz de vela y oro, signo de exclamación-vela como sello; lema «Historias que aceptaste sin leer».",
+  "descripcion": "Le diste «aceptar», corriste al signo de admiración y cobraste la recompensa. ¿Y la historia? Aquí la vas a ver.\n\nNadie Lee la Misión es una serie de ficción animada en 3D basada en misiones reales de World of Warcraft: las famosas, las olvidadas y las que hiciste a los diez años sin leer una sola línea. Cada episodio cuenta una historia completa, con sus propios personajes, sus voces, sus mentiras y sus consecuencias. No necesitas haber visto el anterior, ni haber jugado.\n\n• Episodios independientes, con principio y final\n• Personajes actuados, cada uno con su propia voz\n• Misiones que existen en el juego; los diálogos están dramatizados\n\nSuscríbete y, por una vez, lee la misión.\n\nSerie hecha por fans, independiente y sin afiliación ni respaldo de Blizzard Entertainment. World of Warcraft y Warcraft son marcas de Blizzard Entertainment, Inc.",
+  "palabras_clave": [
+    "world of warcraft",
+    "wow",
+    "warcraft",
+    "serie de warcraft",
+    "historias de wow",
+    "lore de warcraft",
+    "misiones de wow",
+    "wow classic",
+    "serie animada",
+    "fantasía oscura",
+    "bosque del ocaso",
+    "villa oscura",
+    "historias de terror",
+    "lore en español"
+  ],
+  "banner": "canales/arte/nadie_lee_la_mision/BANNER_2560x1440.jpg",
+  "perfil": "canales/arte/nadie_lee_la_mision/LOGO_800.png",
+  "horario": {
+    "zona": "America/Mexico_City",
+    "hora_local": "12:00",
+    "utc": "18:00",
+    "ciclo_dias": 4,
+    "separacion_min_horas": 48,
+    "nota": "29-dic-2026: Edson lo confirma («mejor si dejalo cada 4»). 26-dic-2026: un video cada 4 días por decisión de Edson («quiero que haya video cada 4 dias en ese canal»); antes, 14 días provisional. Hora por revisar con Studio tras 2-3 episodios."
+  },
+  "alta": {
+    "fecha": "2026-12-21",
+    "cuenta": "jairedson5 como administrador (el canal es el que fue Sapiens con Wifi)",
+    "arte": "canales/arte/nadie_lee_la_mision/ (Flow, Nano Banana 3; originales en flow/)"
+  },
+  "lanzamiento": "1) primeros actos de prueba (~5 min) · 2) episodio 1 completo · 3) tráiler con escenas del episodio · 4) anuncio en un video de Crónicas de Warcraft con buenas vistas, con el episodio ya público (RGC §R06: al final + pantalla final + descripción).",
+  "publicados": [
+    {
+      "video": "novela_ermitano",
+      "id": "qV8GXUm60ac",
+      "titulo": "La misión de WoW que NADIE leyó: Siete costillas",
+      "subido": "2026-12-26",
+      "visibilidad": "private",
+      "programado": "2026-12-27T18:00:00Z",
+      "formato": "episodio 1 de la serie de ficción, 22:43, actuado en 3D con el Kit Atlas, una voz por personaje, 17 capítulos",
+      "prueba": "miniaturas A/B/C (salida/miniatura.jpg, miniatura_b.jpg, miniatura_c.jpg)"
+    },
+    {
+      "video": "novela_vancleef",
+      "id": "uDC679Exohc",
+      "titulo": "Mataste a VanCleef y NADIE te avisó de la niña",
+      "subido": "2026-12-31",
+      "visibilidad": "private",
+      "programado": "2027-01-04T18:00:00Z",
+      "formato": "episodio 2 de la serie de ficción, 11:56, actuado en 3D, una voz diseñada por personaje, 15 capítulos",
+      "prueba": "miniaturas A/B/C (salida/miniatura.jpg, ab_atlas.jpg, ab_mision.jpg)"
+    }
+  ],
+  "ideas": {
+    "idioma": "es",
+    "region": "MX",
+    "busquedas": [
+      "historias de wow",
+      "lore de world of warcraft español",
+      "misiones de wow classic historia",
+      "warcraft cinematic español",
+      "serie animada fantasía oscura"
+    ],
+    "competidores": [
+      "@Nobbel87"
+    ],
+    "dias": 365,
+    "min_vistas": 5000,
+    "filtro": [
+      "warcraft",
+      "wow",
+      "lore",
+      "azeroth",
+      "quest",
+      "mision",
+      "misión"
+    ]
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-21",
+      "nota": "Canal reconvertido de «Sapiens con Wifi» (@SapiensConWifi) por pedido del usuario. Los 6 videos a PRIVADO por API (no borrados). Config vieja, banner y logo en canales/respaldos/."
+    },
+    {
+      "fecha": "2026-12-26",
+      "nota": "Edson borró en YouTube los 6 videos de Sapiens con Wifi (confirmado por él); salen de «publicados». Su registro completo queda en canales/respaldos/sapiens_con_wifi_hasta_2026-12-21.json."
+    }
+  ],
+  "antes": {
+    "alias": "sapiens_con_wifi",
+    "nombre": "Sapiens con Wifi",
+    "handle": "@SapiensConWifi"
+  }
+}

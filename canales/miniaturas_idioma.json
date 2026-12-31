@@ -51,7 +51,8 @@
       "ar",
       "en-US",
       "id",
-      "pt-BR"
+      "pt-BR",
+      "ru"
     ],
     "cronicas_warcraft": [
       "ar",
@@ -87,7 +88,27 @@
       "ru"
     ],
     "mapped_in_blocks": [
-      "es"
+      "ar",
+      "bn",
+      "de-DE",
+      "es",
+      "es-US",
+      "fr-FR",
+      "hi",
+      "id",
+      "it",
+      "iw",
+      "ja",
+      "ko",
+      "ml",
+      "nl-NL",
+      "pa",
+      "pl",
+      "pt-BR",
+      "ru",
+      "ta",
+      "te",
+      "uk"
     ],
     "snap_theory": [
       "ar",
@@ -119,6 +140,23 @@
       "id",
       "pt-BR",
       "ru"
+    ],
+    "full_loot_stories": [
+      "de-DE",
+      "es",
+      "es-US",
+      "fr-FR",
+      "hi",
+      "id",
+      "it",
+      "pt",
+      "pt-BR"
+    ],
+    "gaia_eterna": [
+      "ar",
+      "en-US",
+      "id",
+      "pt-BR"
     ]
   },
   "3eZypEU_MiY": {
@@ -972,7 +1010,7 @@
       "it"
     ],
     "titulo": "The Spy Who EMPTIED a Guild in Albion Online",
-    "fecha": "2026-12-29T18:00:00Z"
+    "fecha": "2026-12-29T18:00:20Z"
   },
   "Po-yvqFWw6A": {
     "video": "wow_oro_1_30",
@@ -1012,7 +1050,7 @@
     },
     "pendientes": [],
     "titulo": "15 FARMEOS de ORO del 1 al 30 en WoW Forever",
-    "fecha": "2026-12-29T15:00:00Z"
+    "fecha": "2026-12-29T15:00:24Z"
   },
   "WQ96I1L6Hck": {
     "video": "mc_mobs_secretos",
@@ -1030,6 +1068,7 @@
       "es-US",
       "fr-FR",
       "hi",
+      "id",
       "it",
       "iw",
       "ja",
@@ -1045,7 +1084,7 @@
       "uk"
     ],
     "titulo": "13 Minecraft Mobs Hiding DISTURBING Secrets",
-    "fecha": "2026-12-29T14:00:00Z"
+    "fecha": "2026-12-29T14:00:05Z"
   },
   "gQnszQKHI5s": {
     "video": "fo_malvados_15",
@@ -1066,7 +1105,9 @@
       "ru": "salida/miniatura_ru.jpg",
       "en-US": "salida/miniatura_en.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "Los 15 personajes más MALVADOS de Fallout",
+    "fecha": "2026-12-29T21:45:14Z"
   },
   "IpSzh3UTXOY": {
     "video": "er_fia_atrocidades",
@@ -1084,6 +1125,108 @@
       "ar": "salida/miniatura_ar.jpg",
       "id": "salida/miniatura_id.jpg",
       "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [],
+    "titulo": "5 atrocidades de FIA que ABRAZASTE sin saberlo",
+    "fecha": "2026-12-31T18:01:00Z"
+  },
+  "Vt3DPRDCxMg": {
+    "video": "cod_prohibidos",
+    "canal": "cronicas_cod",
+    "hechas": {
+      "en": "2026-12-29",
+      "pt-BR": "2026-12-29",
+      "id": "2026-12-29",
+      "ru": "2026-12-29",
+      "ar": "2026-12-29",
+      "en-US": "2026-12-29"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "en-US": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Los 20 lugares PROHIBIDOS de los Zombies de CoD",
+    "fecha": "2026-12-31T19:04:00Z"
+  },
+  "QHBtibHHAWU": {
+    "video": "tes_enemigos_mal",
+    "canal": "cronicas_tamriel",
+    "hechas": {
+      "en-US": "2026-12-29",
+      "pt-BR": "2026-12-29",
+      "ar": "2026-12-29",
+      "id": "2026-12-29"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg"
+    },
+    "pendientes": [
+      "ru"
+    ],
+    "titulo": "15 enemigos de Skyrim que llevas AÑOS matando MAL",
+    "fecha": "2026-12-31T18:06:00Z"
+  },
+  "YRYQbAdgvUU": {
+    "video": "er_fia_atrocidades",
+    "canal": "runa_caida",
+    "hechas": {
+      "en-US": "2026-12-30",
+      "pt-BR": "2026-12-30",
+      "ar": "2026-12-30",
+      "id": "2026-12-30",
+      "ru": "2026-12-30"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [],
+    "titulo": "5 atrocidades de FIA que ABRAZASTE sin saberlo",
+    "fecha": "2026-12-30T18:01:15Z"
+  },
+  "ICjhvZsqNrs": {
+    "video": "",
+    "canal": "gaia_eterna",
+    "hechas": {},
+    "archivos": {},
+    "titulo": "Rey del Rifle y A cantar villancicos: guía de WoW",
+    "fecha": "2026-12-30T19:44:55Z",
+    "pendientes": [
+      "ar",
+      "en-US",
+      "id",
+      "pt-BR"
+    ]
+  },
+  "uDC679Exohc": {
+    "video": "novela_vancleef",
+    "canal": "nadie_lee_la_mision",
+    "hechas": {
+      "en": "2026-12-31",
+      "en-US": "2026-12-31",
+      "pt-BR": "2026-12-31",
+      "ru": "2026-12-31",
+      "id": "2026-12-31",
+      "ar": "2026-12-31"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_en.jpg",
+      "ru": "salida/miniatura_en.jpg",
+      "id": "salida/miniatura_en.jpg",
+      "ar": "salida/miniatura_en.jpg"
     },
     "pendientes": []
   }

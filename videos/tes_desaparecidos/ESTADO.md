@@ -79,3 +79,4 @@
 
 - 31-dic 21:27: p14 redibujada puesta (mp4+_sfx+anclas de v2; la vieja en atlas/salida/v1/). Faltan p13 p12 p11 p6. Pedida at_intro (0-7,6 s) porque scene-001 no baja.
 - [x] 31-dic 21:45 clips 111 de 111: bajó qJo9TbU63sY (carreta y Haming en el porche, Alduin en la torre, el niño corriendo); at_intro ya NO hace falta. p13 y p12 redibujadas puestas (viejas en atlas/salida/v1/). Faltan p11 y p6.
+- [x] 31-dic 21:55 p6_2: «líder bandido» (nombre oficial del juego en español, no «líder de los bandidos»): voz parchada con _parche_lider.py sin mover tiempos, letreros y textos cambiados. Nombres: nucleo/atlas3d/bethesda/nombres_es.py. Falta oírla (_oye_lider.log).

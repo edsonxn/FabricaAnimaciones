@@ -356,3 +356,5 @@ advertencia es el motor del canal y no el tema; si cae, el NUNCA estaba agotando
   espectadores, no canales a canales: a Tamriel no lo «confunde» y a Radio Yermo le enseña su público. Reglas:
   `docs/estilo_secuencia_yt.md` § «CANAL HERMANO». Medir a 7 días los subs que llegan a Radio Yermo y la retención de Tamriel en
   el cierre (`canales/formula/radio_yermo.md`).
+
+- **Nombres oficiales de Skyrim en español (31-dic-2026):** no adivinarlos ni traducirlos: `python nucleo/atlas3d/bethesda/nombres_es.py "Bandit Leader"` (o `--parte "texto"`) los lee del juego instalado, inglés ⇄ español (juego base; los de Solstheim no vienen). Pasar por ahí lugares, personajes, objetos y misiones ANTES de grabar la voz: `tes_desaparecidos` decía «líder de los bandidos» y en pantalla es «Líder bandido».

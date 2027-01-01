@@ -134,7 +134,7 @@ ESCENAS = [
     {"id": "p6", "frases": [
         "Número seis. Fjola.",
         "Christer está desesperado. Unos bandidos secuestraron a su mujer, y se la llevaron a la fortaleza de Guardia Brumosa.",
-        "Subes, limpias la torre, y llegas a la jefa. En pantalla dice: líder de los bandidos. Muchos la atacan, y luego buscan a la mujer por toda la fortaleza.",
+        "Subes, limpias la torre, y llegas a la jefa. En pantalla dice: líder bandido. Muchos la atacan, y luego buscan a la mujer por toda la fortaleza.",
         "Era ella. Nadie la secuestró. Se cansó de la granja y del marido, y ahora la que manda es ella. Te da su anillo de bodas, y te pide que inventes lo que sea, con tal de que Christer se vaya.",
         "Tecnowaifu dice que deje la inteligencia artificial, y que me compre un micrófono. Gran consejo. Soy una voz, Tecnowaifu. ¿Con qué mano lo agarro?",
         "[sarcastic] Christer pidió que rescataran a su esposa. Llegó tarde: ella ya se había rescatado de él.",

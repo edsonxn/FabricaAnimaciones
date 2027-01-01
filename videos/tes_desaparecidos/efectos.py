@@ -193,7 +193,7 @@ FX = [
     # ================= 6 · FJOLA
     aviso("Número seis. Fjola", 6, "Fjola"),
     pv(("Christer está desesperado", .1), "christer", "Christer, el marido", dur=4.4, x=.19, y=.54, tam=440, marco="pergamino", estancia="flota"),
-    mis(("líder de los bandidos", -.7), "Lo que ves en pantalla", "Líder de los bandidos", dur=3.6, y=.80),
+    mis(("líder bandido", -.7), "Lo que ves en pantalla", "Líder bandido", dur=3.6, y=.80),
     pv(("Era ella. Nadie", .0), "fjola", "Era ella", dur=3.6, x=.19, y=.54, tam=470, marco="aura", entrada="pop"),
     rel(("Te da su anillo de bodas", .0), "anillo_fjola", "Anillo de bodas", "Usado una vez", dur=4.6, x=.80, y=.50, tam=430),
     com("Tecnowaifu dice que deje", C_TECNO, dur=8.0, x=.30, y=.30),
@@ -305,7 +305,7 @@ _QUITA = {
     "at_p12": ["Los falmer asaltaron", "Se despide de su amor", "hay una Eydis"],
     "at_p11": ["Nadie le dice nada"],
     "at_p10": ["La llave está al lado", "Hasta te puedes casar", "Si consigue ganzúas"],
-    "at_p6": ["Christer está desesperado", "líder de los bandidos", "Era ella. Nadie", "Te da su anillo de bodas"],
+    "at_p6": ["Christer está desesperado", "líder bandido", "Era ella. Nadie", "Te da su anillo de bodas"],
     "at_intro": ["un niño ve pasar"],
 }
 _FUERA = {a for x in _TL if os.path.exists(os.path.join(_RAIZ, x["mp4"])) for a in _QUITA.get(x["id"], [])}   # solo si la toma ya está dibujada

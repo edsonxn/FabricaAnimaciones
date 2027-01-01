@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)); os.chdir(D)
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 C = "bodega/_crudo"; M = f"{C}/_meta.json"; os.makedirs(C, exist_ok=True)
 meta = json.load(open(M, encoding="utf-8")) if os.path.exists(M) else {}
-PAUSA = 155
+PAUSA = 75
 FMT = "bv*[height<=1080][height>=720][vcodec^=avc1]/bv*[height<=1080][vcodec^=avc1]/b[height<=1080]"
 
 

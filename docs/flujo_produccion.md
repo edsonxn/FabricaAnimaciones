@@ -152,7 +152,7 @@ Tras cambiar el núcleo: `python fab.py api` y re-verificar `videos/40mil_anos` 
   `--previews` también previews/). FAB_LIMPIAR=1 en `final` los borra de inmediato. Si luego cambias solo el audio,
   `final` remuxa desde el MASTER existente.
 - Cuando el video ya es PÚBLICO en YouTube (22-oct-2026): `python fab.py limpiar --publicados` simula y
-  `--borrar` borra en todos los públicos los videos (MASTER, segmentos, medios/clips bajados, previews .mp4) y las
+  `--borrar` borra en todos los públicos los videos (MASTER, segmentos, previews .mp4; los clips NO desde el 1-ene-2027: van al banco, RGC §R93) y las
   mezclas .wav de audio/. Conserva el proyecto (código, guion, ESTADO, imágenes, .srt, Lyria .mp3, voz .wav);
   registro en `E:\FabricaAnimaciones\_limpieza_publicados.txt`. Los programados a futuro no se tocan.
 - **Mover lo pesado a otro disco (4-oct-2026)**: `python nucleo/mover_pesados.py` (simula) / `--aplicar` mueve `videos/<v>/salida*/` a

@@ -531,6 +531,13 @@ class Clip:
         rec = c.get("recorte_por", {}).get(b["id"], c.get("recorte_clip", 0.0))   # fracción que se recorta por lado
         # o (izq, arriba, der, abajo) para quitar una marca de una esquina (2-nov-2026, cod_mw4_secretos: «#3» de ThatWasAwesome)
         self.rec = tuple(float(v) for v in rec) if isinstance(rec, (list, tuple)) else float(rec)
+        # luz_por={"scene-003": [negro, gamma]} (27-dic, gta_secretos_leonida): levanta los clips nocturnos que no se ven; sin entrada, el clip queda igual
+        lz = c.get("luz_por", {}).get(b["id"])
+        self.luz = None
+        if lz:
+            import numpy as np
+            x = np.clip((np.arange(256) / 255.0 - lz[0]) / (1 - lz[0]), 0, 1)
+            self.luz = np.uint8(np.round(255 * x ** (1.0 / lz[1])))
 
     def cuadro(self, t):
         import cv2
@@ -554,6 +561,8 @@ class Clip:
         f = _cubrir(f, W, H)
         if f.shape[1] != W:
             f = cv2.resize(f, (W, H), interpolation=cv2.INTER_AREA if f.shape[1] > W else cv2.INTER_LANCZOS4)
+        if self.luz is not None:
+            f = cv2.LUT(f, self.luz)
         if self.cam:                                 # misma cámara dirigida que Imagen: a=(zoom, cx, cy) → b=(zoom, cx, cy), suave
             import numpy as np
             e = max(0.0, min(1.0, (t - self.t0) / self.dur))
@@ -897,15 +906,43 @@ def _avance(mudo, hasta, desde=0.0):
     print(f"vista previa con audio: {dest}")
 
 
+def _video_de_orilla(datos, final):
+    """Id del video de YouTube (o clip local) que se ve al principio o al final de un beat, según fuentes.json."""
+    if not datos:
+        return None
+    corte = datos.get("_corte")
+    if corte:
+        try:
+            L = json.loads(corte) if isinstance(corte, str) else corte
+            return str(L[-1 if final else 0][0]).split("|")[0]
+        except (ValueError, IndexError, KeyError, TypeError):
+            pass
+    return datos.get("video")
+
+
+def misma_fuente(fuentes, a, b):
+    """True si el beat `a` termina y el `b` empieza con pedazos del MISMO video: ahí no va transición, va corte directo
+    (Edson, 1-ene-2027: «esas transiciones se ven mal cuando transiciones al mismo video»; RGC R94)."""
+    x = _video_de_orilla(fuentes.get(a), True)
+    return bool(x) and x == _video_de_orilla(fuentes.get(b), False)
+
+
 def _video_cuadros(c, bs, f0, f1, total, borrador, capa, fund0, cv2, ff, prog, t_ini):
     """Dibuja los cuadros f0..f1-1 y los manda a ffmpeg; cada ~2 s anota el avance en salida/progreso_render.json."""
     fund = fund0
+    try:
+        with open("fuentes.json", encoding="utf8") as fh:
+            fuentes = json.load(fh)
+    except (OSError, ValueError):
+        fuentes = {}
     k, act, prev, t_prog = None, None, None, t_ini
     for f in range(f0, f1):
         t = f / FPS
         kk = next((i for i, b in enumerate(bs) if b["t0"] <= t < b["t1"]), len(bs) - 1)
         if kk != k:
             prev = act if (k is not None and kk == k + 1) else None
+            if prev is not None and misma_fuente(fuentes, bs[k]["id"], bs[kk]["id"]):
+                prev = None                                 # mismo video a los dos lados: corte directo, sin empuje
             k, act = kk, _fuente(bs[kk], kk, borrador, capa)
             if capa:
                 act, fund = capa.envolver(act, bs[kk]), capa.fundido(bs[kk]["id"], fund0)

@@ -20,10 +20,14 @@ import sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VIDEOS = os.path.join(RAIZ, "videos")
+# 1-ene-2027 (Edson: «se está guardando un banco de clips, ¿verdad? …podían servir para futuros videos»): los clips NO se borran.
+# nucleo/banco_clips.py los copia al banco. --con-clips vuelve a la conducta vieja (borrarlos): solo si Edson lo pide.
+CLIPS = {"medios", "bodega", "medios_crudos", "pantallas"}
+CON_CLIPS = "--con-clips" in sys.argv
 VIDEO_EXT = {".mp4", ".webm", ".mkv", ".mov", ".m4a", ".avi"}
 CONSERVAR_MASTER = "--conservar-master" in sys.argv
 DIAS = int(sys.argv[sys.argv.index("--dias") + 1]) if "--dias" in sys.argv else 0
-REGISTRO = r"E:\FabricaAnimaciones\_limpieza_publicados.txt"
+REGISTRO = r"C:\FabricaPesados\_limpieza_publicados.txt"
 
 
 def publicos():
@@ -55,6 +59,8 @@ def pesados(video):
         top = os.path.relpath(r, base).split(os.sep)[0]
         for x in fs:
             ext = os.path.splitext(x)[1].lower()
+            if top in CLIPS and not CON_CLIPS:
+                continue
             if ext in VIDEO_EXT or (ext == ".wav" and top != "voz"):
                 if CONSERVAR_MASTER and x.endswith("_MASTER.mp4"):
                     continue

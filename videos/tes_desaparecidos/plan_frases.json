@@ -101,10 +101,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/intro_1_4.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   }
  ],
@@ -115,7 +115,7 @@
    "hasta": 4,
    "nota": "Skyrim: a caballo hacia el pueblo (fondo de la animación)",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
+   "en_disco": "",
    "clip": "bodega/intro_2_1.mp4",
    "recorte": [
     0,
@@ -130,7 +130,7 @@
    "hasta": 6.3,
    "nota": "Skyrim: la cámara gira hacia Carrera Blanca",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
+   "en_disco": "",
    "clip": "bodega/intro_2_2.mp4",
    "recorte": [
     0,
@@ -145,7 +145,7 @@
    "hasta": 8.7,
    "nota": "Skyrim: Carrera Blanca a lo lejos (fondo de la animación)",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
+   "en_disco": "",
    "clip": "bodega/intro_2_3.mp4",
    "recorte": [
     0,
@@ -239,7 +239,7 @@
    "hasta": 3.3,
    "nota": "saqueando un cofre (+ pegatina cuchara)",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-102_1798129220.mp4",
+   "en_disco": "",
    "clip": "bodega/intro_4_1.mp4",
    "recorte": [
     0,
@@ -254,7 +254,7 @@
    "hasta": 6.6,
    "nota": "llevándose lo del cofre (+ pegatina cuchara)",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-102_1798129220.mp4",
+   "en_disco": "",
    "clip": "bodega/intro_4_2.mp4",
    "recorte": [
     0,
@@ -298,63 +298,63 @@
  ],
  "p15_1": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 0.0,
-   "hasta": 3.5,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
+   "desde": 265.8,
+   "hasta": 267.4,
+   "nota": "la puerta: «Open Heartwood Mill» (va bajo la toma 3D)",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "en_disco": "bodega/_crudo/dsX0lN0yPZM@0-352.mp4",
    "clip": "bodega/p15_1_1.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 3.5,
-   "hasta": 7.0,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
+   "desde": 279.2,
+   "hasta": 282.9,
+   "nota": "Grosta de frente",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "en_disco": "bodega/_crudo/dsX0lN0yPZM@0-352.mp4",
    "clip": "bodega/p15_1_2.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 7.0,
-   "hasta": 10.5,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
+   "desde": 285,
+   "hasta": 288.6,
+   "nota": "Grosta cree que la engañó",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "en_disco": "bodega/_crudo/dsX0lN0yPZM@0-352.mp4",
    "clip": "bodega/p15_1_3.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 10.5,
-   "hasta": 14.0,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
+   "desde": 299.5,
+   "hasta": 302.5,
+   "nota": "Grosta de brazos cruzados",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "en_disco": "bodega/_crudo/dsX0lN0yPZM@0-352.mp4",
    "clip": "bodega/p15_1_4.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   }
  ],
@@ -437,58 +437,43 @@
  ],
  "p15_3": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 0.0,
-   "hasta": 3.5,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
+   "desde": 289,
+   "hasta": 292.5,
+   "nota": "Grosta recibe la noticia (va bajo la toma 3D)",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "en_disco": "bodega/_crudo/dsX0lN0yPZM@0-352.mp4",
    "clip": "bodega/p15_3_1.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 3.5,
-   "hasta": 7.0,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
+   "desde": 304.5,
+   "hasta": 308,
+   "nota": "Grosta te paga",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "en_disco": "bodega/_crudo/dsX0lN0yPZM@0-352.mp4",
    "clip": "bodega/p15_3_2.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 7.0,
-   "hasta": 10.5,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=dsX0lN0yPZM",
+   "desde": 317.3,
+   "hasta": 318.8,
+   "nota": "Grosta se queda en la puerta",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
+   "en_disco": "bodega/_crudo/dsX0lN0yPZM@0-352.mp4",
    "clip": "bodega/p15_3_3.mp4",
-   "recorte": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FOTO_aserradero",
-   "desde": 10.5,
-   "hasta": 14.0,
-   "nota": "foto del juego: el aserradero (va bajo la toma 3D)",
-   "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_aserradero@0-30.mp4",
-   "clip": "bodega/p15_3_4.mp4",
    "recorte": [
     0,
     0,
@@ -789,10 +774,10 @@
    "en_disco": "bodega/_crudo/5DEHF4o_fhQ@5-250.mp4",
    "clip": "bodega/p13_0_1.mp4",
    "recorte": [
-    0.22,
-    0.08,
-    0.82,
-    0.68
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -962,10 +947,10 @@
    "en_disco": "bodega/_crudo/5DEHF4o_fhQ@5-250.mp4",
    "clip": "bodega/p13_4_1.mp4",
    "recorte": [
-    0.2,
-    0.06,
-    0.8,
-    0.66
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -977,10 +962,10 @@
    "en_disco": "bodega/_crudo/5DEHF4o_fhQ@5-250.mp4",
    "clip": "bodega/p13_4_2.mp4",
    "recorte": [
-    0.2,
-    0.06,
-    0.8,
-    0.66
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -994,10 +979,10 @@
    "en_disco": "bodega/_crudo/5DEHF4o_fhQ@5-250.mp4",
    "clip": "bodega/p13_5_1.mp4",
    "recorte": [
-    0.22,
-    0.08,
-    0.82,
-    0.68
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1009,10 +994,10 @@
    "en_disco": "bodega/_crudo/5DEHF4o_fhQ@5-250.mp4",
    "clip": "bodega/p13_5_2.mp4",
    "recorte": [
-    0.2,
-    0.06,
-    0.8,
-    0.66
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -1114,63 +1099,63 @@
  ],
  "p12_3": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
-   "desde": 0.0,
-   "hasta": 3.0,
-   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=cfvaKiAXQyk",
+   "desde": 185.5,
+   "hasta": 188.6,
+   "nota": "la posada Viejo Hroldan por fuera (va bajo la toma 3D)",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
+   "en_disco": "bodega/_crudo/cfvaKiAXQyk@0-330.mp4",
    "clip": "bodega/p12_3_1.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
-   "desde": 3.0,
-   "hasta": 6.0,
-   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=cfvaKiAXQyk",
+   "desde": 217,
+   "hasta": 220.6,
+   "nota": "Eydis, la posadera",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
+   "en_disco": "bodega/_crudo/cfvaKiAXQyk@0-330.mp4",
    "clip": "bodega/p12_3_2.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
-   "desde": 6.0,
-   "hasta": 8.9,
-   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=cfvaKiAXQyk",
+   "desde": 203.6,
+   "hasta": 206.4,
+   "nota": "Skuli, el hijo de Eydis",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
+   "en_disco": "bodega/_crudo/cfvaKiAXQyk@0-330.mp4",
    "clip": "bodega/p12_3_3.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_hroldan",
-   "desde": 8.9,
-   "hasta": 11.9,
-   "nota": "foto del juego: la posada Vieja Hroldan (va bajo la toma 3D)",
+   "url": "https://www.youtube.com/watch?v=cfvaKiAXQyk",
+   "desde": 228.4,
+   "hasta": 232,
+   "nota": "Eydis, la posadera",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_hroldan@0-12.mp4",
+   "en_disco": "bodega/_crudo/cfvaKiAXQyk@0-330.mp4",
    "clip": "bodega/p12_3_4.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   }
  ],
@@ -1231,10 +1216,10 @@
    "en_disco": "bodega/_crudo/94I44JiU-cY@270-372.mp4",
    "clip": "bodega/p12_5_2.mp4",
    "recorte": [
-    0.28,
-    0.12,
-    0.8,
-    0.64
+    0.1,
+    0.05,
+    0.9,
+    0.85
    ]
   }
  ],
@@ -1245,7 +1230,7 @@
    "hasta": 3.7,
    "nota": "Carrera Blanca a lo lejos, adonde la mandó la Legión",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_0_1.mp4",
    "recorte": [
     0.075,
@@ -1272,12 +1257,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
-   "desde": 304.1,
-   "hasta": 307.9,
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/scene-004",
+   "desde": 0,
+   "hasta": 3.8,
    "nota": "calle de Soledad entrando por el arco",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_1_2.mp4",
    "recorte": [
     0,
@@ -1292,7 +1277,7 @@
    "hasta": 3.7,
    "nota": "Carrera Blanca entera, a lo lejos",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_1_3.mp4",
    "recorte": [
     0.075,
@@ -1307,7 +1292,7 @@
    "hasta": 7.4,
    "nota": "Carrera Blanca entera, a lo lejos",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_1_4.mp4",
    "recorte": [
     0.075,
@@ -1324,7 +1309,7 @@
    "hasta": 214,
    "nota": "POR MIRAR: capitán Aldis en Soledad",
    "estado": "por mirar",
-   "en_disco": "",
+   "en_disco": "bodega/_crudo/ye94uvQWfOg@0-214.mp4",
    "clip": "bodega/p11_2_1.mp4",
    "recorte": [
     0,
@@ -1334,12 +1319,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
-   "desde": 307.9,
-   "hasta": 311.5,
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/scene-004",
+   "desde": 3.8,
+   "hasta": 7.4,
    "nota": "calle de Soledad, casas altas (todo p11_2 va tapado por at_p11)",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_2_2.mp4",
    "recorte": [
     0,
@@ -1354,7 +1339,7 @@
    "hasta": 3.7,
    "nota": "Carrera Blanca a lo lejos",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_2_3.mp4",
    "recorte": [
     0.075,
@@ -1369,7 +1354,7 @@
    "hasta": 7.4,
    "nota": "Carrera Blanca a lo lejos",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_2_4.mp4",
    "recorte": [
     0.075,
@@ -1379,12 +1364,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
-   "desde": 304.1,
-   "hasta": 307.9,
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/scene-004",
+   "desde": 0,
+   "hasta": 3.8,
    "nota": "calle de Soledad entrando por el arco",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_2_5.mp4",
    "recorte": [
     0,
@@ -1396,12 +1381,12 @@
  ],
  "p11_3": [
   {
-   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
-   "desde": 304.1,
-   "hasta": 307.9,
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/scene-004",
+   "desde": 0,
+   "hasta": 3.8,
    "nota": "calle de Soledad entrando por el arco",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_3_1.mp4",
    "recorte": [
     0,
@@ -1411,12 +1396,12 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=Q6GqfcYyYRE",
-   "desde": 307.9,
-   "hasta": 311.5,
+   "url": "https://www.youtube.com/watch?v=L:tes_seguidores_nunca/scene-004",
+   "desde": 3.8,
+   "hasta": 7.4,
    "nota": "calle de Soledad, casas altas",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/scene-004.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_3_2.mp4",
    "recorte": [
     0,
@@ -1431,7 +1416,7 @@
    "hasta": 7.4,
    "nota": "Carrera Blanca a lo lejos, adonde la mandó la Legión",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-073_1798253437.mp4",
+   "en_disco": "",
    "clip": "bodega/p11_3_3.mp4",
    "recorte": [
     0.075,
@@ -1490,48 +1475,48 @@
  ],
  "p11_5": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_botica",
-   "desde": 0.0,
-   "hasta": 2.9,
-   "nota": "foto del juego: Soledad, la botica",
+   "url": "https://www.youtube.com/watch?v=ye94uvQWfOg",
+   "desde": 187,
+   "hasta": 190.8,
+   "nota": "el capitán Aldis de frente, en el patio del Castillo Sombrío",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_botica@0-10.mp4",
+   "en_disco": "bodega/_crudo/ye94uvQWfOg@0-214.mp4",
    "clip": "bodega/p11_5_1.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.13,
+    0.02,
+    0.87,
+    0.76
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_botica",
-   "desde": 2.9,
-   "hasta": 5.7,
-   "nota": "foto del juego: Soledad, la botica",
+   "url": "https://www.youtube.com/watch?v=ye94uvQWfOg",
+   "desde": 210.5,
+   "hasta": 212.9,
+   "nota": "los soldados practican con el arco",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_botica@0-10.mp4",
+   "en_disco": "bodega/_crudo/ye94uvQWfOg@0-214.mp4",
    "clip": "bodega/p11_5_2.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.13,
+    0.02,
+    0.87,
+    0.76
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_botica",
-   "desde": 5.7,
-   "hasta": 8.6,
-   "nota": "foto del juego: Soledad, la botica",
+   "url": "https://www.youtube.com/watch?v=ye94uvQWfOg",
+   "desde": 176.7,
+   "hasta": 178.9,
+   "nota": "los soldados entrenan en el patio",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_botica@0-10.mp4",
+   "en_disco": "bodega/_crudo/ye94uvQWfOg@0-214.mp4",
    "clip": "bodega/p11_5_3.mp4",
    "recorte": [
-    0,
-    0,
-    1,
-    1
+    0.13,
+    0.02,
+    0.87,
+    0.76
    ]
   }
  ],
@@ -1545,10 +1530,10 @@
    "en_disco": "bodega/_crudo/zJhcHybyGeg@670-705.mp4",
    "clip": "bodega/p10_0_1.mp4",
    "recorte": [
-    0.15,
-    0.25,
-    0.68,
-    0.78
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -1654,10 +1639,10 @@
    "en_disco": "bodega/_crudo/zJhcHybyGeg@670-705.mp4",
    "clip": "bodega/p10_2_3.mp4",
    "recorte": [
-    0.15,
-    0.25,
-    0.68,
-    0.78
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -1668,7 +1653,7 @@
    "hasta": 3.3,
    "nota": "forzando una cerradura con ganzúas",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-019_1798128253.mp4",
+   "en_disco": "",
    "clip": "bodega/p10_3_1.mp4",
    "recorte": [
     0.02,
@@ -1698,7 +1683,7 @@
    "hasta": 6.5,
    "nota": "forzando una cerradura con ganzúas",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-019_1798128253.mp4",
+   "en_disco": "",
    "clip": "bodega/p10_3_3.mp4",
    "recorte": [
     0.02,
@@ -1711,17 +1696,17 @@
  "p10_4": [
   {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
-   "desde": 696.5,
-   "hasta": 698,
+   "desde": 701.1,
+   "hasta": 705,
    "nota": "Derkeeto, su seguidor",
    "estado": "visto",
    "en_disco": "bodega/_crudo/zJhcHybyGeg@670-705.mp4",
    "clip": "bodega/p10_4_1.mp4",
    "recorte": [
-    0.15,
-    0.25,
-    0.68,
-    0.78
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -1730,7 +1715,7 @@
    "hasta": 3.6,
    "nota": "el perro Vigilancia sentado de frente",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-053_1798254691.mp4",
+   "en_disco": "",
    "clip": "bodega/p10_4_2.mp4",
    "recorte": [
     0,
@@ -1745,7 +1730,7 @@
    "hasta": 6,
    "nota": "el perro Vigilancia estirándose",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-050_1798253872.mp4",
+   "en_disco": "",
    "clip": "bodega/p10_4_3.mp4",
    "recorte": [
     0,
@@ -1760,7 +1745,7 @@
    "hasta": 7.2,
    "nota": "el perro Vigilancia sentado de frente",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-053_1798254691.mp4",
+   "en_disco": "",
    "clip": "bodega/p10_4_4.mp4",
    "recorte": [
     0,
@@ -1775,7 +1760,7 @@
    "hasta": 10.4,
    "nota": "el perro Vigilancia estirándose",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-050_1798253872.mp4",
+   "en_disco": "",
    "clip": "bodega/p10_4_5.mp4",
    "recorte": [
     0,
@@ -1951,10 +1936,10 @@
    "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
    "clip": "bodega/p9_2_3.mp4",
    "recorte": [
-    0.3,
-    0.14,
-    0.8,
-    0.64
+    0.1,
+    0.05,
+    0.9,
+    0.85
    ]
   }
  ],
@@ -1992,25 +1977,25 @@
  ],
  "p9_4": [
   {
-   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-087_1798129052",
-   "desde": 0,
-   "hasta": 2.6,
-   "nota": "espada vinculada en la mano",
-   "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-087_1798129052.mp4",
-   "clip": "bodega/p9_4_1.mp4",
-   "recorte": [
-    0.25,
-    0.12,
-    0.9,
-    0.77
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
    "desde": 384.2,
    "hasta": 388,
    "nota": "espada vinculada en la mano, bajando una escalera",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
+   "clip": "bodega/p9_4_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
+   "desde": 334.4,
+   "hasta": 338,
+   "nota": "espada vinculada en la mano",
    "estado": "visto",
    "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
    "clip": "bodega/p9_4_2.mp4",
@@ -2023,8 +2008,8 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=zJhcHybyGeg",
-   "desde": 334.4,
-   "hasta": 337.4,
+   "desde": 388.4,
+   "hasta": 392,
    "nota": "espada vinculada en la mano",
    "estado": "visto",
    "en_disco": "bodega/_crudo/zJhcHybyGeg@315-420.mp4",
@@ -2037,28 +2022,13 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-087_1798129052",
-   "desde": 6.2,
-   "hasta": 7.2,
-   "nota": "espada vinculada en la mano",
-   "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-087_1798129052.mp4",
-   "clip": "bodega/p9_4_4.mp4",
-   "recorte": [
-    0.25,
-    0.12,
-    0.9,
-    0.77
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=Fo9C9xiZghI",
    "desde": 400.2,
    "hasta": 403.6,
    "nota": "la carta: «My dearest Ranmir»",
    "estado": "visto",
    "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
-   "clip": "bodega/p9_4_5.mp4",
+   "clip": "bodega/p9_4_4.mp4",
    "recorte": [
     0.12,
     0.03,
@@ -2092,10 +2062,10 @@
    "en_disco": "bodega/_crudo/Fo9C9xiZghI@280-490.mp4",
    "clip": "bodega/p9_5_2.mp4",
    "recorte": [
-    0.25,
-    0.25,
-    0.8,
-    0.8
+    0.1,
+    0.15,
+    0.9,
+    0.95
    ]
   }
  ],
@@ -2151,15 +2121,15 @@
    "url": "https://www.youtube.com/watch?v=nHiT_AB9jJ4",
    "desde": 206,
    "hasta": 210,
-   "nota": "Wulf de frente",
+   "nota": "Wulf de frente, en la Aldea Skaal",
    "estado": "visto",
    "en_disco": "bodega/_crudo/nHiT_AB9jJ4@22-240.mp4",
    "clip": "bodega/p8_1_3.mp4",
    "recorte": [
-    0.4,
-    0.02,
-    0.88,
-    0.5
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -2265,10 +2235,10 @@
    "en_disco": "bodega/_crudo/nHiT_AB9jJ4@22-240.mp4",
    "clip": "bodega/p8_3_3.mp4",
    "recorte": [
-    0.4,
-    0.02,
-    0.88,
-    0.5
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -2376,10 +2346,10 @@
    "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
    "clip": "bodega/p7_0_1.mp4",
    "recorte": [
-    0.2,
     0,
-    0.8,
-    0.6
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -2440,10 +2410,10 @@
    "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
    "clip": "bodega/p7_2_1.mp4",
    "recorte": [
-    0.2,
+    0.11,
     0,
-    0.8,
-    0.6
+    0.89,
+    0.78
    ]
   },
   {
@@ -2470,10 +2440,25 @@
    "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
    "clip": "bodega/p7_2_3.mp4",
    "recorte": [
-    0.2,
+    0.11,
     0,
-    0.8,
-    0.6
+    0.89,
+    0.78
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SdwLN33OWvE",
+   "desde": 453,
+   "hasta": 456,
+   "nota": "Selveni responde a lo de la nigromancia",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
+   "clip": "bodega/p7_2_4.mp4",
+   "recorte": [
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -2483,12 +2468,12 @@
    "nota": "Selveni: «cuando encuentre a mi hija»",
    "estado": "visto",
    "en_disco": "bodega/_crudo/SdwLN33OWvE@0-616.mp4",
-   "clip": "bodega/p7_2_4.mp4",
+   "clip": "bodega/p7_2_5.mp4",
    "recorte": [
-    0.2,
+    0.11,
     0,
-    0.8,
-    0.6
+    0.89,
+    0.78
    ]
   }
  ],
@@ -2514,7 +2499,7 @@
    "hasta": 3.4,
    "nota": "el mapa del juego, zona de Riften",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-088_1798253606.mp4",
+   "en_disco": "",
    "clip": "bodega/p7_3_2.mp4",
    "recorte": [
     0,
@@ -2529,7 +2514,7 @@
    "hasta": 6.9,
    "nota": "el mapa del juego, zona de Riften",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-088_1798253606.mp4",
+   "en_disco": "",
    "clip": "bodega/p7_3_3.mp4",
    "recorte": [
     0,
@@ -2561,7 +2546,7 @@
    "hasta": 3.8,
    "nota": "fondo neutro bajo la tarjeta: entrando a Carrera Blanca",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-033_1798128488.mp4",
+   "en_disco": "",
    "clip": "bodega/p7_4_1.mp4",
    "recorte": [
     0,
@@ -2576,7 +2561,7 @@
    "hasta": 7.6,
    "nota": "fondo neutro bajo la tarjeta: Carrera Blanca",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-033_1798128488.mp4",
+   "en_disco": "",
    "clip": "bodega/p7_4_2.mp4",
    "recorte": [
     0,
@@ -2591,7 +2576,7 @@
    "hasta": 3.4,
    "nota": "fondo neutro bajo la tarjeta: camino de piedra",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-048_1798129858.mp4",
+   "en_disco": "",
    "clip": "bodega/p7_4_3.mp4",
    "recorte": [
     0,
@@ -2859,10 +2844,10 @@
    "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
    "clip": "bodega/p6_3_5.mp4",
    "recorte": [
-    0.25,
-    0.05,
-    0.95,
-    0.75
+    0,
+    0,
+    1,
+    1
    ]
   }
  ],
@@ -2873,7 +2858,7 @@
    "hasta": 3.1,
    "nota": "fondo neutro bajo la tarjeta: llanura al atardecer",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253850.mp4",
+   "en_disco": "",
    "clip": "bodega/p6_4_1.mp4",
    "recorte": [
     0,
@@ -2888,7 +2873,7 @@
    "hasta": 6.2,
    "nota": "fondo neutro bajo la tarjeta: llanura al atardecer",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253850.mp4",
+   "en_disco": "",
    "clip": "bodega/p6_4_2.mp4",
    "recorte": [
     0,
@@ -2903,7 +2888,7 @@
    "hasta": 9.3,
    "nota": "fondo neutro bajo la tarjeta: llanura al atardecer",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253850.mp4",
+   "en_disco": "",
    "clip": "bodega/p6_4_3.mp4",
    "recorte": [
     0,
@@ -2923,10 +2908,10 @@
    "en_disco": "bodega/_crudo/bdmUKclM9TE@0-558.mp4",
    "clip": "bodega/p6_5_1.mp4",
    "recorte": [
-    0.28,
-    0.02,
-    0.72,
-    0.46
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -3002,10 +2987,10 @@
    "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
    "clip": "bodega/p5_1_2.mp4",
    "recorte": [
-    0.38,
-    0.08,
-    0.86,
-    0.56
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -3228,17 +3213,17 @@
   },
   {
    "url": "https://www.youtube.com/watch?v=urzFU81__OE",
-   "desde": 171.4,
-   "hasta": 174.4,
+   "desde": 171.7,
+   "hasta": 174,
    "nota": "la caja fuerte de la Compañía, de cerca",
    "estado": "visto",
    "en_disco": "bodega/_crudo/urzFU81__OE@0-260.mp4",
    "clip": "bodega/p5_5_2.mp4",
    "recorte": [
-    0.25,
-    0.2,
-    0.85,
-    0.8
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -3276,48 +3261,48 @@
  ],
  "p4_1": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_riften",
-   "desde": 0.0,
-   "hasta": 3.1,
-   "nota": "foto del juego: Riften, donde está preso Sibbi",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 5.9,
+   "hasta": 9.4,
+   "nota": "Sibbi Espino Negro en su celda de Riften: «I'll help you find her»",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_riften@0-12.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_1_1.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_riften",
-   "desde": 3.1,
-   "hasta": 6.1,
-   "nota": "foto del juego: Riften, donde está preso Sibbi",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 10.2,
+   "hasta": 13.6,
+   "nota": "Sibbi en su celda",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_riften@0-12.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_1_2.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_riften",
-   "desde": 6.1,
-   "hasta": 9.2,
-   "nota": "foto del juego: Riften, donde está preso Sibbi",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 0.3,
+   "hasta": 3.9,
+   "nota": "Sibbi en su celda",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_riften@0-12.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_1_3.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   }
  ],
@@ -3338,18 +3323,18 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 23.2,
-   "hasta": 26.6,
-   "nota": "la posada Vilemyr",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 18,
+   "hasta": 21.6,
+   "nota": "Svidi (Lynly) cuenta por qué huyó de Sibbi",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_2_2.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
@@ -3368,18 +3353,18 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FlrDYxSkZwU",
-   "desde": 103.2,
-   "hasta": 104.7,
-   "nota": "Svidi (Lynly) sentada en la posada, de cerca",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 97.2,
+   "hasta": 100.6,
+   "nota": "Svidi (Lynly) tocando en la posada",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FlrDYxSkZwU@0-600.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_2_4.mp4",
    "recorte": [
-    0.2,
-    0.2,
-    0.72,
-    0.72
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -3447,12 +3432,12 @@
  ],
  "p4_4": [
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_vilemyr",
-   "desde": 0.0,
-   "hasta": 2.7,
-   "nota": "foto del juego: la posada Vilemyr",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 30.9,
+   "hasta": 34.3,
+   "nota": "Sibbi: las opciones del juego, la verdad («She's in Ivarstead») o la mentira («into Morrowind»)",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_vilemyr@0-10.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_4_1.mp4",
    "recorte": [
     0,
@@ -3462,33 +3447,33 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_vilemyr",
-   "desde": 2.7,
-   "hasta": 5.3,
-   "nota": "foto del juego: la posada Vilemyr",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 48.2,
+   "hasta": 51,
+   "nota": "Sibbi da la llave de su cofre",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_vilemyr@0-10.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_4_2.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FOTO_vilemyr",
-   "desde": 5.3,
-   "hasta": 8.0,
-   "nota": "foto del juego: la posada Vilemyr",
+   "url": "https://www.youtube.com/watch?v=NQ4eI9ra1do",
+   "desde": 92,
+   "hasta": 95,
+   "nota": "Svidi (Lynly) de frente en la posada",
    "estado": "visto",
-   "en_disco": "bodega/_crudo/FOTO_vilemyr@0-10.mp4",
+   "en_disco": "bodega/_crudo/NQ4eI9ra1do@0-106.mp4",
    "clip": "bodega/p4_4_3.mp4",
    "recorte": [
+    0.11,
     0,
-    0,
-    1,
-    1
+    0.89,
+    0.78
    ]
   }
  ],
@@ -3499,7 +3484,7 @@
    "hasta": 3.6,
    "nota": "paisaje de Skyrim con caballo",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253982.mp4",
+   "en_disco": "",
    "clip": "bodega/campana_0_1.mp4",
    "recorte": [
     0,
@@ -3514,7 +3499,7 @@
    "hasta": 8,
    "nota": "paisaje de Skyrim con caballo",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-005_1798253982.mp4",
+   "en_disco": "",
    "clip": "bodega/campana_0_2.mp4",
    "recorte": [
     0,
@@ -3531,7 +3516,7 @@
    "hasta": 4,
    "nota": "jinete solo en la nieve",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-001_1798127976.mp4",
+   "en_disco": "",
    "clip": "bodega/campana_1_1.mp4",
    "recorte": [
     0,
@@ -3546,7 +3531,7 @@
    "hasta": 8.4,
    "nota": "jinete que se aleja en la nieve",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-001_1798127976.mp4",
+   "en_disco": "",
    "clip": "bodega/campana_1_2.mp4",
    "recorte": [
     0,
@@ -3581,10 +3566,10 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_0_1.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   }
  ],
@@ -3598,25 +3583,25 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_1_1.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=VPfz_jQi_fw",
    "desde": 148.6,
    "hasta": 152.6,
-   "nota": "Zafiro, cara de cerca",
+   "nota": "Zafiro de frente",
    "estado": "visto",
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_1_2.mp4",
    "recorte": [
-    0.27,
-    0.04,
-    0.73,
-    0.5
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   }
  ],
@@ -3630,10 +3615,25 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_2_1.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VPfz_jQi_fw",
+   "desde": 30.5,
+   "hasta": 32.4,
+   "nota": "la fragua y la casa de Glover",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
+   "clip": "bodega/p3_2_2.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
    ]
   },
   {
@@ -3643,12 +3643,12 @@
    "nota": "la carta: «My dearest daughter Sapphire»",
    "estado": "visto",
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
-   "clip": "bodega/p3_2_2.mp4",
+   "clip": "bodega/p3_2_3.mp4",
    "recorte": [
-    0.16,
-    0.02,
-    0.86,
-    0.72
+    0.1,
+    0,
+    0.9,
+    0.8
    ]
   },
   {
@@ -3658,7 +3658,7 @@
    "nota": "bajando al sótano de Glover",
    "estado": "visto",
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
-   "clip": "bodega/p3_2_3.mp4",
+   "clip": "bodega/p3_2_4.mp4",
    "recorte": [
     0,
     0,
@@ -3673,7 +3673,7 @@
    "nota": "la carta junto al cofre, en el sótano",
    "estado": "visto",
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
-   "clip": "bodega/p3_2_4.mp4",
+   "clip": "bodega/p3_2_5.mp4",
    "recorte": [
     0,
     0,
@@ -3688,12 +3688,12 @@
    "nota": "Glover hablando",
    "estado": "visto",
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
-   "clip": "bodega/p3_2_5.mp4",
+   "clip": "bodega/p3_2_6.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -3703,12 +3703,12 @@
    "nota": "Glover hablando",
    "estado": "visto",
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
-   "clip": "bodega/p3_2_6.mp4",
+   "clip": "bodega/p3_2_7.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   }
  ],
@@ -3717,15 +3717,15 @@
    "url": "https://www.youtube.com/watch?v=VPfz_jQi_fw",
    "desde": 142.2,
    "hasta": 145.8,
-   "nota": "Zafiro, cara de cerca, en Riften",
+   "nota": "Zafiro de frente, en Riften",
    "estado": "visto",
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_3_1.mp4",
    "recorte": [
-    0.27,
-    0.04,
-    0.73,
-    0.5
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -3737,10 +3737,10 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_3_2.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -3767,10 +3767,10 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_3_4.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   }
  ],
@@ -3784,10 +3784,10 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_4_1.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -3799,10 +3799,10 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_4_2.mp4",
    "recorte": [
-    0.27,
-    0.04,
-    0.73,
-    0.5
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -3814,10 +3814,25 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_4_3.mp4",
    "recorte": [
+    0.11,
     0,
+    0.89,
+    0.78
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VPfz_jQi_fw",
+   "desde": 160.8,
+   "hasta": 162.5,
+   "nota": "Zafiro callada",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
+   "clip": "bodega/p3_4_4.mp4",
+   "recorte": [
+    0.11,
     0,
-    0.77,
-    0.77
+    0.89,
+    0.78
    ]
   }
  ],
@@ -3831,10 +3846,10 @@
    "en_disco": "bodega/_crudo/VPfz_jQi_fw@0-167.mp4",
    "clip": "bodega/p3_5_1.mp4",
    "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -3892,7 +3907,7 @@
    "hasta": 3.7,
    "nota": "Neloth en Tel Mithryn, de frente",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-035_1798252585.mp4",
+   "en_disco": "",
    "clip": "bodega/p2_1_2.mp4",
    "recorte": [
     0,
@@ -3907,7 +3922,7 @@
    "hasta": 4.1,
    "nota": "el diario del juego: «Reluctant Steward», encontrar a Varona",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-040_1798252732.mp4",
+   "en_disco": "",
    "clip": "bodega/p2_1_3.mp4",
    "recorte": [
     0,
@@ -3922,7 +3937,7 @@
    "hasta": 3.6,
    "nota": "la ceniza de Solstheim, hongos gigantes",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-038_1798252668.mp4",
+   "en_disco": "",
    "clip": "bodega/p2_1_4.mp4",
    "recorte": [
     0,
@@ -4046,7 +4061,7 @@
    "hasta": 7.1,
    "nota": "se sale de Tel Mithryn por la ceniza",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-038_1798252668.mp4",
+   "en_disco": "",
    "clip": "bodega/p2_3_4.mp4",
    "recorte": [
     0,
@@ -4066,10 +4081,10 @@
    "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_4_1.mp4",
    "recorte": [
-    0.28,
-    0.02,
-    0.74,
-    0.48
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -4081,10 +4096,10 @@
    "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_4_2.mp4",
    "recorte": [
-    0.28,
-    0.02,
-    0.74,
-    0.48
+    0.11,
+    0,
+    0.89,
+    0.78
    ]
   },
   {
@@ -4093,7 +4108,7 @@
    "hasta": 7.3,
    "nota": "Neloth, de frente",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-035_1798252585.mp4",
+   "en_disco": "",
    "clip": "bodega/p2_4_3.mp4",
    "recorte": [
     0,
@@ -4113,10 +4128,10 @@
    "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_5_1.mp4",
    "recorte": [
-    0.28,
-    0.2,
-    0.78,
-    0.7
+    0.1,
+    0.08,
+    0.9,
+    0.88
    ]
   },
   {
@@ -4128,10 +4143,25 @@
    "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
    "clip": "bodega/p2_5_2.mp4",
    "recorte": [
-    0.42,
+    0,
     0.06,
-    0.98,
-    0.62
+    0.94,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=V3eTrg0fU8k",
+   "desde": 95.1,
+   "hasta": 96.4,
+   "nota": "«Completed: Find Varona»",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/V3eTrg0fU8k@0-150.mp4",
+   "clip": "bodega/p2_5_3.mp4",
+   "recorte": [
+    0,
+    0.06,
+    0.94,
+    1
    ]
   },
   {
@@ -4140,8 +4170,8 @@
    "hasta": 9.2,
    "nota": "el camino entre la ceniza donde murió",
    "estado": "visto",
-   "en_disco": "../tes_seguidores_nunca/medios/_respaldo/scene-038_1798252668.mp4",
-   "clip": "bodega/p2_5_3.mp4",
+   "en_disco": "",
+   "clip": "bodega/p2_5_4.mp4",
    "recorte": [
     0,
     0,
@@ -4177,10 +4207,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_1_1.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4192,10 +4222,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_1_2.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4216,13 +4246,28 @@
  ],
  "p1_2": [
   {
+   "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
+   "desde": 399.2,
+   "hasta": 402.4,
+   "nota": "Alduin volando sobre Helgen en llamas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
+   "clip": "bodega/p1_2_1.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
    "url": "https://www.youtube.com/watch?v=Dm0oFT4rwxc",
    "desde": 0,
    "hasta": 4,
    "nota": "Helgen en pleno ataque del dragón: Hadvar y el niño",
    "estado": "visto",
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
-   "clip": "bodega/p1_2_1.mp4",
+   "clip": "bodega/p1_2_2.mp4",
    "recorte": [
     0.23,
     0.04,
@@ -4231,40 +4276,25 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-029_1798128390",
-   "desde": 1.2,
-   "hasta": 4.9,
-   "nota": "dentro del fuerte de Helgen: «Completed: Enter the Keep»",
-   "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-029_1798128390.mp4",
-   "clip": "bodega/p1_2_2.mp4",
-   "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=L:tes_nivel_mal/_respaldo/scene-029_1798128390",
-   "desde": 4.9,
-   "hasta": 8.6,
-   "nota": "«Escape Helgen»",
-   "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-029_1798128390.mp4",
-   "clip": "bodega/p1_2_3.mp4",
-   "recorte": [
-    0.13,
-    0.02,
-    0.87,
-    0.76
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
    "desde": 506.6,
    "hasta": 509.6,
    "nota": "la cabeza de Alduin entre las llamas",
+   "estado": "visto",
+   "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
+   "clip": "bodega/p1_2_3.mp4",
+   "recorte": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qJo9TbU63sY",
+   "desde": 515,
+   "hasta": 518.6,
+   "nota": "las casas de Helgen ardiendo",
    "estado": "visto",
    "en_disco": "bodega/_crudo/qJo9TbU63sY@90-560.mp4",
    "clip": "bodega/p1_2_4.mp4",
@@ -4286,10 +4316,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_3_1.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4301,10 +4331,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_3_2.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4316,10 +4346,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_3_3.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4348,10 +4378,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_4_1.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4378,10 +4408,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_4_3.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4393,10 +4423,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_4_4.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   }
  ],
@@ -4410,10 +4440,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_5_1.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4425,10 +4455,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/p1_5_2.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   }
  ],
@@ -4456,7 +4486,7 @@
    "hasta": 3.6,
    "nota": "sales a caminar por La Grieta",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-015_1798130451.mp4",
+   "en_disco": "",
    "clip": "bodega/cierre_0_1.mp4",
    "recorte": [
     0,
@@ -4471,7 +4501,7 @@
    "hasta": 7.2,
    "nota": "sales a caminar por La Grieta",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-015_1798130451.mp4",
+   "en_disco": "",
    "clip": "bodega/cierre_0_2.mp4",
    "recorte": [
     0,
@@ -4597,7 +4627,7 @@
    "hasta": 3.2,
    "nota": "a caballo por la montaña (en intro_2 lo tapa at_gancho)",
    "estado": "visto",
-   "en_disco": "../tes_nivel_mal/medios/_respaldo/scene-018_1798128226.mp4",
+   "en_disco": "",
    "clip": "bodega/cierre_3_1.mp4",
    "recorte": [
     0,
@@ -4615,10 +4645,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/cierre_3_2.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {
@@ -4630,10 +4660,10 @@
    "en_disco": "bodega/_crudo/Dm0oFT4rwxc@0-70.mp4",
    "clip": "bodega/cierre_3_3.mp4",
    "recorte": [
-    0.13,
+    0.11,
     0,
-    0.87,
-    0.74
+    0.89,
+    0.78
    ]
   },
   {

@@ -7,7 +7,7 @@
   python asignar_clips.py colocar       medios/scene-NNN.mp4 + fuentes.json (hace falta `fab.py tes_desaparecidos beats`; NO correr `bajar` después)
 «cortar» y «colocar» van dentro de:  python nucleo/atlas3d/carril_cpu.py --yo tes_desaparecidos "python videos/tes_desaparecidos/asignar_clips.py cortar"
 Reparto: los planos de una frase van en orden; entran en la palabra de ANCLAS si la hay y, si no, a partes iguales (ninguno pasa de TOPE s seguidos)."""
-import glob, json, os, re, subprocess, sys, unicodedata
+import glob, json, os, re, shutil, subprocess, sys, unicodedata
 D = os.path.dirname(os.path.abspath(__file__)); os.chdir(D); sys.path.insert(0, D)
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 from _plan_clips import ANCLAS, CAJA, COM, GAMA, PLAN, RESPALDO
@@ -43,7 +43,7 @@ def plan():
     out = {f: [] for f in FR}
     for f, n, p in planos():
         y, d = origen(p["v"]); src = fuente(p["v"], p["a"], p["b"])[0]
-        out[f].append(dict(url=f"https://www.youtube.com/watch?v={y}", desde=round(p["a"] + d, 1), hasta=round(p["b"] + d, 1), nota=p["ve"], estado="por mirar" if p["mirar"] or not src else "visto",
+        out[f].append(dict(url=f"https://www.youtube.com/watch?v={y}", desde=round(p["a"] + d, 1), hasta=round(p["b"] + d, 1), nota=p["ve"], estado="por mirar" if p["mirar"] or not (src or os.path.exists(f"bodega/{f}_{n}.mp4")) else "visto",
                            en_disco=(src or "").replace("\\", "/"), clip=f"bodega/{f}_{n}.mp4", recorte=p["caja"]))
     malas = [r for v in RESPALDO.values() for r in v.split() if not glob.glob(r + ".*")] + [c for c in COM.values() if not os.path.exists(f"pegatinas/com_{c}.png")]
     if malas: print("RESPALDO que no existe:", malas)
@@ -69,8 +69,12 @@ def cortar():
         dst = f"{f}_{n}.mp4"
         if p["mirar"]: falta.append(f"{dst} {p['v']} {p['ve']}"); continue
         src, i, nom = fuente(p["v"], p["a"], p["b"])
-        if not src: falta.append(f"{dst} {p['v']}@{p['a']}-{p['b']}"); continue
         vf = filtro(p); firma = f"{p['v']}|{p['a']}|{p['b']}|{vf}"
+        if not src:      # 1-ene: los descartes de tes_seguidores_nunca y tes_nivel_mal ya no están en disco; el corte ya hecho se conserva tal cual
+            if os.path.exists("bodega/" + dst) and old.get(dst, {}).get("_firma") == firma: out.append(old[dst]); continue
+            h = next((x for k, x in old.items() if x.get("_firma") == firma and os.path.exists("_antes_nitidez/bodega/" + k)), None)      # mismo corte con otro número
+            if h: shutil.copy2("_antes_nitidez/bodega/" + h["archivo"], "bodega/" + dst); out.append(dict(h, archivo=dst, frase=f, n=n, se_ve=p["ve"])); continue
+            falta.append(f"{dst} {p['v']}@{p['a']}-{p['b']}"); continue
         if not (os.path.exists("bodega/" + dst) and old.get(dst, {}).get("_firma") == firma):
             r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-threads", "4", "-ss", f"{p['a'] - i:.2f}", "-i", src, "-t", f"{p['b'] - p['a']:.2f}", "-vf", vf, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "bodega/" + dst], capture_output=True, text=True)
             if r.returncode: print("MAL", dst, r.stderr[-200:]); continue

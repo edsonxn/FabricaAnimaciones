@@ -10,6 +10,11 @@
 - leer al empezar: este archivo · dossier.md · atlas/PLAN_ATLAS.md · canales/formula/runa_caida.md
 
 ## En curso
+- ◐ (1-ene 14:36) PLAN B retirado (§R92): fotos del plan 16 % → 6,9 % (tope 5 %) con clips del banco (ZAH_, RNL_, BAN_, `_banco_ids.json`). Cortando y ensayando (`_cortar.log`). Faltan clips de Malenia (p2_3/p2_4), Radahn (p1_2), Godrick (p2_2/p4_1), Ensha (p3c_0) y Nepheli (p4_1): ya están primero en `_tramos.txt`; sin mirar `U-IMQVYeI8s@8-195` y `SaDOaZn0OQ0@166-294`. Si no alcanza, se recorre la fecha: nada de fotos de relleno.
+- (01-Jan 11:44) PLAN B escrito: `FOTOS` al final de `_plan_clips.py` cubre 30 frases con capturas oficiales en movimiento (`_fotos.py`, 85 tomas); gana el clip real en cuanto una frase del PLAN deje de estar «POR MIRAR». SIN plan B a propósito: las de Gideon y Nepheli hablando (intro_0, introb_0, p4_2-4, p4b_0, p4b_2-5, p3b_*, p3c_1-3, p2_1, p2_7, p2b_3, p2c_0, p2c_2, cierre_*, p1_3, p1_5, p1b_*, p1c_0-1, p1c_6): necesitan video. Cortes en `_cortar.log`.
+- Hojas `fia_01-06` MIRADAS: del video de Fia solo sirven `L:er_fia_atrocidades/scene-058` (la mesa, 0-4 s), `060` y `066` (pasillos de la Mesa Redonda), `106` (Árbol Áureo) y `120` (pelea con Parches, cierre_0); lo demás es de Fia.
+- (1-ene 11:34) YouTube sigue rechazando `QiBbpaIssO0` (la voz de Gideon): `_bodega.py` corre en segundo plano e insiste cada 16 min. RESPALDO listo: 44 capturas oficiales en `pantallas/` (`_wiki_fotos.py`; incluye el DESPACHO VACÍO de p5b_3) → `_fotos.py` = ~70 clips FOTO_* en `bodega/_crudo/`; hojas `previews/fia_*.jpg` = clips limpios de er_fia reutilizables (`L:er_fia_atrocidades/scene-NNN`).
+- (1-ene 11:34) Sonidos de las tomas topados por dB propios (`_sfx_niveles.py` → `_vol_toma` en `efectos.py`; respaldo `efectos.bak1ene.py`); tras la mezcla correr `_nivel_fx.py`.
 - (1-ene 08:56) `asignar_clips.py` ya es el de cod_armas (corta desde `bodega/_crudo`); plan en `_plan_clips.py` con TAPA de las tomas y todo «POR MIRAR»; el viejo quedo en `asignar_clips_viejo.py` y `plan_frases_31dic.json`. Siguiente: al bajar, mirar hojas y poner cortes.
 - [31-dic 15:00] Voz, tiempos, efectos y música CERRADOS; no hay procesos corriendo. `beats.json` ya lleva los cortes de `_cortes.py`: NO volver a correr `beats` ni `_cortes.py`.
 

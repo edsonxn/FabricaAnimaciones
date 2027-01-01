@@ -2,6 +2,7 @@
 """PLAN de clips de Runa (lo lee asignar_clips.py): frase → [(id de YouTube o «L:<video>/<medio>», ini, fin, qué se ve[, recorte x0,y0,x1,y1])].
 «POR MIRAR» = nadie lo ha visto: el rango es donde BUSCAR; al bajarlo, mirar la hoja y cambiarlo por cortes ≤ 4 s. El plan viejo (solo «desde») quedó en plan_frases_31dic.json.
 VENTANAS de clip real OBLIGATORIAS sobre tomas: 70.85-77.94 · 280.99-284.14 · 412.80-418.50 (ya descontadas de TAPA)."""
+import os
 M = "POR MIRAR: "; CRUDOS = []; CAJA = {}; GAMA = {}; ANCLAS = {}; COM = {}; RESPALDO = {}
 TAPA = [(12.6, 18.5), (22.25, 48.62), (56.0, 70.55), (78.24, 122.38), (132.26, 148.25), (173.34, 186.99), (247.06, 280.69), (284.44, 289.87), (383.74, 412.5), (418.8, 430.63)]
 RELLENO = []
@@ -167,3 +168,122 @@ PLAN = {
 # 1002.5-1014.0 Se hacía llamar el Omnisciente. Pero un hombre que lo sabe todo no necesita preguntar. Y Gideon, a ti, te preguntaba siempre.
  'p1c_6': [('kZ4pC3lkIKU', 10, 25, M + 'Gideon tras el escritorio [er_]'), ('QiBbpaIssO0', 780, 795, M + 'Gideon [er_]'), ('QiBbpaIssO0', 680, 695, M + 'Gideon [er_]')],
 }
+
+# PLAN B: capturas oficiales en movimiento (_fotos.py). Solo entra en la frase cuyo PLAN sigue TODO «POR MIRAR»; en cuanto un clip real se mira y se escribe en PLAN, gana el clip.
+FOTOS = {
+ 'p5_0': 'sala 0-4, norte 0-3.5', 'p5_2': 'forja_g 0-3.5, forja 0-3.5, cen_l 0-3.5', 'p5b_0': 'niev1 0-4, forja 3.5-7.5, forja_g 3.5-7',
+ 'p5b_2': 'ald 0-4, ald_g 0-3.5, ald_l 0-3.5, ald_b 0-4, ald 4-8, ald2 0-4, ald_g 3.5-7', 'p5b_3': 'desp 0-4', 'introb_2': 'desp_c 3-7',
+ 'p4_1': 'nep_velo_b 0-4, velo 0-4, godrick 0-4, godrick 4-7', 'p4b_1': 'velo 4-8, velo_b 0-4, nep_velo 3-7',
+ 'p3_0': 'selalt 0-4, selu 0-3.5', 'p3_1': 'selu 3.5-7, selalt 4-8, selalt_b 0-4, ran_c 0-4', 'p3_6': 'bola 0-4, ren1 0-4, ren2 0-4, ren2_b 0-4, ran_c 3-7',
+ 'p3c_0': 'este 0-3.5, ensha 0-4, ensha 4-7, este 3.5-7', 'p2_0': 'dedos 0-4, dedos_b 0-3', 'p2_2': 'godrick 0-3.5, dedos 4-8, enia 0-4',
+ 'p2_3': 'hier 0-4, male 0-3.5, hier 4-7, gid_pel 0-4', 'p2_4': 'male 0-4, aeo 0-4, male 4-7, aeo 4-7',
+ 'p2_5': 'desp_b 0-4, dedos_art 0-4, dedos_b 0-4, dedos_art 4-7, arb 0-4, enia_b 0-4', 'p2_6': 'dedos_b 2-6, dedos 0-3',
+ 'p2b_0': 'morg 0-4, morg 4-7, esp 0-4, esp_m 0-4', 'p2b_1': 'desp_c 0-4, arb 4-8, niev2 0-4, niev3 0-4, niev1 4-8', 'p2b_2': 'desp_d 0-3.5, cen_c 0-4, gid_cen 0-4, gid_cen_b 0-4',
+ 'p2b_4': 'ryk 0-3.5, male 0-3.5, mohg_a 0-3.5, gid_pel 0-4, gid_pel_b 0-4, ryk 3.5-7', 'p2c_1': 'cen_l 3-7, cen_s 0-4, cen_t 0-4',
+ 'p1_0': 'cap 0-4, cap_b 0-4', 'p1_1': 'cen_c 3-7, mohg_b 0-4, malk2 0-4, mesa 0-4, cen_t_b 0-4', 'p1_2': 'desp 4-8, rad 0-4, ryk 0-4, morg 0-4, hier 0-4',
+ 'p1_4': 'pal 0-4, pal_b 0-4, mohg_a 3-7, cap_b 3-7', 'p1c_2': 'miqdlc 0-3.5, miqdlc 3.5-7, cap_c 0-4, cap 4-8, mohg_c 0-4', 'p1c_3': 'cen_t_b 2-6, cap 0-4, cap_b 3-7', 'p1c_4': 'pal 4-8, pal_b 2-6, cap_c 2-6'}
+for _f, _s in FOTOS.items():
+    if all(x[3].startswith("POR MIRAR") for x in PLAN.get(_f, [])):
+        PLAN[_f] = [(f"FOTO_{n}", *map(float, r.split("-")), "captura: " + n) for n, r in (q.split() for q in _s.split(", "))]
+if os.path.exists("bodega/_crudo/FOTO_mesa@0-8.mp4"): RELLENO = [("FOTO_mesa", 0.0, 7.5, "relleno bajo las tomas")]
+
+# ==== 1-ene 13:50: CLIPS REALES MIRADOS (R92: nada de fotos de relleno). Gana a PLAN y a FOTOS; lo que falta sigue «POR MIRAR».
+_G = (0, 0, .8, .8)            # n8nE: quita la marca KIGA y el subtítulo (864 líneas)
+_N, _N2 = (.15, .05, .95, .85), (.2, .1, .95, .85)   # kEby: quita el subtítulo
+_Y = (.12, .06, .92, .86)      # yr70: quita el subtítulo
+_a = lambda a, t="Gideon tras el escritorio": ("n8nE4bihxeI", a, a + 3.9, t, _G)
+_s = lambda a, t="Seluvis en su torre": ("n8nE4bihxeI", a, a + 3.9, t, _G)
+_n = lambda a, t="Nepheli hundida en el suelo", c=_N, d=3.9: ("kEbyJcUMPGk", a, a + d, t, c)
+_m = lambda a, t, d=3.9, c=None: ("yr70M7htIyI", a, a + d, t) + ((c,) if c else ())
+_c = lambda a, t="el capullo de Miquella", d=3.9: ("3h5IIdRbqGc", a, a + d, t)
+_l = lambda a, t, d=3.9: ("L-7qooc9Lm0", a, a + d, t)
+_v = lambda a, t, d=3.9: ("10dpBUHsIyM", a, a + d, t)
+_u = lambda n, a, b, t: ("LUG_" + n if "_" not in n else n, a, b, t)
+_P = lambda f: [x for x in _O[f] if x[3].startswith("POR MIRAR") and x[0] not in {c.split("@")[0] for c in os.listdir("bodega/_crudo")}]
+_O = {k: [x for x in v if not x[0].startswith("FOTO_")] for k, v in PLAN.items()}
+PLAN.update({
+ 'p5_2': [_l(18, 'la Forja de los Gigantes'), _l(97, 'el Árbol Áureo arde'), _m(80, 'vuelta a la Mesa Redonda en llamas')],
+ 'p5b_0': [_l(101, 'el fuego del Árbol'), _m(84, 'la Mesa Redonda ardiendo')],
+ 'p5b_2': [_v(35.5, 'llega a la aldea'), _v(39.6, 'la pira de la aldea'), _v(99.5, 'la aldea, la pira')] + _P('p5b_2'),
+ 'p4_0': [_n(4, 'Nepheli')],
+ 'p4_1': [_u('nep', 0, 3.5, 'Nepheli Loux')] + _P('p4_1'),
+ 'p4_2': [_a(6), _n(9, 'Nepheli', _N2), _a(10), _n(13, 'Nepheli')],
+ 'p4_3': [_a(14)] + _P('p4_3') + [_n(18, 'Nepheli', _N2)],
+ 'p4_4': [_a(18), _n(40, 'Nepheli'), _n(44, 'Nepheli se lo creyó', _N2)],
+ 'p4_7': [_v(60, 'pelea con el Asesino de augurios'), _v(66, 'pelea con el Asesino de augurios')],
+ 'p4b_0': [_n(1, 'llegas hasta Nepheli', None, 3.2), _n(24, 'sin fuerzas', _N2), _n(62, 'le llevas las cenizas'), _n(70, 'se acuerda de quién es', _N2)] + _P('p4b_0'),
+ 'p4b_2': [_u('desp', 0, 2.9, 'vuelves con Gideon'), _u('desp2', 0, 2.9, 'Gideon')] + _P('p4b_2'),
+ 'p4b_5': [_n(75, 'Nepheli')],
+ 'p3_0': [_s(33, 'Seluvis')],
+ 'p3_1': [_s(37), ("REN_selu", .5, 4.4, 'la torre de Seluvis'), _s(41, 'Seluvis te da el frasco'), _s(45)],
+ 'p3_4': [_a(22, 'Gideon pide el frasco'), _a(25.7, 'Gideon con el frasco')],
+ 'p3b_2': _P('p3b_2') + [_s(49, 'Seluvis no dice qué hace')],
+ 'p3b_3': _P('p3b_3') + [_s(53, 'Seluvis')],
+ 'p3b_5': [_u('ZAM_mesa', 0, 2.9, 'la Mesa Redonda')] + _P('p3b_5'),
+ 'p3c_1': _P('p3c_1') + [_u('ensha', 1.2, 2.9, 'Ensha ataca')],
+ 'p2_5': _P('p2_5') + [_l(105, 'el Árbol Áureo')],
+ 'p2b_1': _P('p2b_1') + [_l(88, 'el dios caído arde'), _l(22.5, 'la Forja, antes del fuego')],
+ 'p2b_4': _P('p2b_4') + [_c(147, 'Mohg, sangre')],
+ 'p2c_1': [_l(92, 'las llamas')] + _P('p2c_1'),
+ 'p1_0': [_c(18.5)],
+ 'p1_1': [_c(112, 'pelea con Mohg')] + _P('p1_1'),
+ 'p1_3': [_u('desp3', 0, 1.9, 'Gideon')] + _P('p1_3'),
+ 'p1_4': _P('p1_4') + [_c(54, 'el lago de sangre', 3.6), _c(32, 'el capullo, el brazo seco'), _c(36)],
+ 'p1_5': [("SEL_lus", 0, 3.9, 'Lusat'), ("SEL_sel", 0, 3.9, 'Sellen')] + _P('p1_5') + [("SEL_sel2", 0, 3.9, 'Sellen')],
+ 'p1b_1': [_c(22.5), _c(26.5)] + _P('p1b_1'),
+ 'p1c_0': [_c(40), _c(44)],
+ 'p1c_2': [_c(61, 'Mohg sale de la sangre'), _c(65, 'Mohg'), _c(69, 'Mohg ante el capullo'), _c(97, 'Mohg')],
+ 'p1c_3': [_m(166, 'la Mesa Redonda arde'), _c(48)],
+ 'p1c_4': _P('p1c_4') + [_c(101, 'el palacio de Mohgwyn')],
+})
+GAMA.update({"kEbyJcUMPGk": 1.35, "LUG_nep": 1.35})
+ANCLAS.update({'p5_2': {2: 'empieza a arder', 3: 'Y cuando vuelves'}, 'p4_2': {2: 'Pero no es su padre', 3: 'y él la recogió'}})
+PLAN = {k: [x for x in v if x[2] - x[1] > .2] for k, v in PLAN.items()}
+# Del banco (er_fia_atrocidades, §R93): Parches, Rellana, Ranni, la Mesa Redonda y Leyndell en cenizas
+PLAN.update({
+ 'cierre_0': [("BAN_121", 4.5, 7.9, 'Rellana'), ("BAN_120", .3, 4.2, 'Parches'), ("BAN_121", .3, 4.2, 'Rellana')] + [x for x in _O['cierre_0'] if x[0] == 'pecrcqqbrNE'],
+ 'p3_6': [x for x in _O['p3_6'] if x[0] == 'vpBRYiQ5bio'] + [("BAN_079", 1.5, 5.4, 'Ranni'), ("BAN_079", 5.4, 9.3, 'Ranni')],
+ 'p3b_5': [("BAN_060", .2, 4.1, 'la Mesa Redonda'), ("BAN_060", 4.1, 8, 'la Mesa Redonda, la forja')] + PLAN['p3b_5'],
+ 'p2c_1': PLAN['p2c_1'] + [("BAN_045", .2, 4.1, 'Leyndell en cenizas')],
+})
+# 1-ene 14:20: más del banco (ZAH = Zampaheces, RNL = Rennala; origen en _banco_ids.json) y crudos nuevos: Gideon con la poción (GUjC), Mohg (3h5I), la nieve (-q7O)
+_g = lambda a, t="Gideon en su despacho", d=3.9: ("GUjCDZHlCaw", a, a + d, t)
+_z = lambda n, a, t, d=3.9: ("ZAH_" + n, a, a + d, t)
+_r = lambda n, a, t, d=3.9: ("RNL_" + n, a, a + d, t)
+_F = lambda f, *n: [x for x in _O_F.get(f, []) if x[0][5:] in n]
+_O_F = {f: [(f"FOTO_{n}", *map(float, r.split("-")), "captura: " + n) for n, r in (q.split() for q in s.split(", "))] for f, s in FOTOS.items()}
+PLAN.update({
+ 'introb_2': [_g(1.3, 'el despacho de Gideon')],
+ 'p5_0': [_z('012', 1.2, 'la Mesa Redonda'), _z('012', 5.2, 'la Mesa Redonda')],
+ 'p5b_2': [_v(35.5, 'llega a la aldea'), _v(39.6, 'la pira de la aldea'), _v(46, 'pelea en la aldea'), _v(50, 'pelea en la aldea'), _v(56, 'pelea en la aldea'), _v(99.5, 'la aldea, la pira')],
+ 'p4b_1': [_z('045', 3.4, 'Morgott, vencido'), _z('045', 7.4, 'Morgott', 2)] + _F('p4b_1', 'nep_velo'),
+ 'p3_6': [_r('040', .4, 'Rennala, segunda fase'), _r('056', .3, 'Rennala, segunda fase'), _r('056', 4.3, 'Rennala, segunda fase'), ("BAN_079", 1.5, 5.4, 'Ranni'), ("BAN_079", 5.4, 9.3, 'Ranni')],
+ 'p3b_0': [_g(59.2, 'le dices que no'), _n(28, 'Nepheli, hundida', _N2), _g(5.3, 'Gideon se queja'), _n(32, 'Nepheli', _N)],
+ 'p3b_1': [_g(63.3, 'Gideon')],
+ 'p3b_2': [_r('032', 3.9, 'Seluvis'), _s(49, 'Seluvis no dice qué hace'), _g(9.3, 'le enseñas la poción'), _g(13.3, 'Gideon la reconoce'), _g(17.3, 'Gideon')],
+ 'p3b_3': [_r('031', .8, 'hacia la torre de Seluvis'), _r('031', 4.4, 'la torre de Seluvis', 3.6), _r('035', 2.6, 'escaleras abajo', 3.3), _s(53, 'Seluvis')],
+ 'p3b_4': [_g(21.3, 'le das el frasco'), _n(50, 'Nepheli se salva', _N2), _g(25.3, 'Gideon')],
+ 'p3b_5': [("BAN_060", .2, 4.1, 'la Mesa Redonda'), ("BAN_060", 4.1, 8, 'la Mesa Redonda, la forja'), _u('ZAM_mesa', 0, 2.9, 'la Mesa Redonda'), _z('013', .3, 'la Mesa Redonda'), _g(29.3, 'el señor que te contrataría')],
+ 'p3c_0': [_g(33.3, 'Gideon')] + _F('p3c_0', 'ensha'),
+ 'p3c_1': [_u('ensha', 1.2, 2.9, 'Ensha ataca'), _g(37.3, 'Gideon pide disculpas'), _g(41.3, 'Gideon')] + _P('p3c_1'),
+ 'p2_0': [_z('035', .3, 'Leyndell, rota'), _z('035', 4.2, 'Leyndell, rota')],
+ 'p2_2': [_z('072', .3, 'matas a un semidiós')] + _F('p2_2', 'dedos', 'enia'),
+ 'p2_3': [_g(67.3, 'te lo da Gideon')] + _F('p2_3', 'male') + [_z('051', .3, 'el Árbol Hierático'), _z('052', .3, 'el Árbol Hierático')],
+ 'p2_4': _F('p2_4', 'male') + [_z('051', 4.3, 'el Árbol Hierático'), _z('052', 4.3, 'el Árbol Hierático'), _n(80, 'POR MIRAR relleno')][:2],
+ 'p2_5': [_l(83.5, 'las llamas'), _z('014', .3, 'POR MIRAR')][:1] + [_l(27.5, 'la Forja')] + _P('p2_5'),
+ 'p2b_0': [_z('073', .3, 'contra Morgott'), _z('073', 4.3, 'contra Morgott'), _z('045', .2, 'Morgott', 2.9)] + _F('p2b_0', 'esp'),
+ 'p2b_1': [_l(88, 'el dios caído arde'), ("-q7O-BrN5Jg", 86.3, 90.2, 'cruzando la nieve'), ("-q7O-BrN5Jg", 90.3, 94.2, 'cruzando la nieve'), _l(22.5, 'la Forja, antes del fuego')],
+ 'p2b_4': [_u('pelea', 0, 2.4, 'Gideon en la ceniza'), _z('053', .3, 'la Mansión del Volcán, Rykard'), _c(150, 'Mohg, sangre'), _c(154, 'Mohg'), _c(158, 'Mohg, sangre'), _z('074', .3, 'Mohg')],
+ 'p2c_1': PLAN['p2c_1'] + [("BAN_045", 4.2, 8.1, 'Leyndell en cenizas')],
+ 'p1_0': [_c(18.5), _c(74, 'el brazo del capullo')],
+ 'p1_1': [_c(110, 'contra Mohg'), _c(114, 'contra Mohg'), _c(118, 'contra Mohg'), _z('013', 6.5, 'la Mesa Redonda')],
+ 'p1_2': _F('p1_2', 'rad') + [_z('036', .3, 'los dominios de Rykard'), _z('073', 8, 'Morgott', 3.6), _c(78, 'el capullo'), _c(90, 'el brazo seco')],
+ 'p1_4': [_c(54, 'el lago de sangre', 3.6), _c(105, 'detrás de Mohg'), _c(32, 'el capullo, el brazo seco'), _c(36)],
+ 'p1c_4': [_c(82, 'el capullo'), _c(94, 'el brazo seco', 3), _c(101, 'el palacio de Mohgwyn')],
+})
+PLAN = {k: [x for x in v if "POR MIRAR" not in x[3] or x[0] not in ("ZAH_014",)] for k, v in PLAN.items()}
+_q = lambda s, a, b, t: (f"L:tes_desaparecidos/scene-{s}", a, b, t)
+PLAN.update({
+ 'p1c_5': [_q('022', 2, 5.9, 'Skyrim: el valle de los falmer'), _q('051', 2.5, 6.3, 'Skyrim: el hermano de Wulf'), _q('012', 6.3, 7.6, 'Skyrim: el fantasma'), _q('056', .3, 2.2, 'Skyrim')],
+ 'p2_6': [_g(71.2, 'Gideon', 2.6), _a(3, 'Gideon')],
+})

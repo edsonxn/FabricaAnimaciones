@@ -436,6 +436,14 @@ TOMAS = [dict(tipo="video", ruta=os.path.join(_AQUI, "atlas", "final", n + ".mp4
          for k, (p0, p1, ea, sa) in enumerate(_piezas(i))]
 FX = TOMAS + CORTES + FX   # las tomas van debajo de las pegatinas/MG que caigan encima
 
+_NIV = json.load(open(os.path.join(_AQUI, "atlas", "sfx_niveles.json"), encoding="utf-8"))      # dB propios de cada archivo (_sfx_niveles.py, 1-ene)
+
+
+def _vol_toma(ruta, v):     # ningún sonido de toma pasa de -23 dB (pasos, -26): la voz va a -12 y los efectos ≥ 7 dB debajo
+    n = os.path.splitext(os.path.basename(ruta))[0]
+    return round(min(v * .6, 10 ** (((-26 if "paso" in n else -23) - _NIV.get(n, -12)) / 20)), 3)
+
+
 # SFX de las tomas Atlas (atlas/render/<toma>_sfx.json = [[s LOCAL de la toma, ruta, vol]]; Gavilán; trato de wow_16dic)
 for _nm, (_t0, _t1) in _ORD:
     _js = os.path.join(_AQUI, "atlas", "render", _nm + "_sfx.json")
@@ -448,7 +456,7 @@ for _nm, (_t0, _t1) in _ORD:
             import subprocess as _sp
             _sp.run(["ffmpeg", "-v", "error", "-y", "-i", _ruta, "-ar", "44100", _mp3])
         if os.path.exists(_mp3):
-            PISTAS.append(dict(sfx=_nom, en=round(_t0 + _t, 3), vol=round(_v * .6, 2)))
+            PISTAS.append(dict(sfx=_nom, en=round(_t0 + _t, 3), vol=_vol_toma(_ruta, _v)))
 
 if FALTAN:
     print("efectos.py: pantallas que aún no existen (cubiertas con su alternativa):", " ".join(sorted(set(FALTAN))))

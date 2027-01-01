@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)); os.chdir(D)
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 C = "bodega/_crudo"; M = f"{C}/_meta.json"; os.makedirs(C, exist_ok=True)
 meta = json.load(open(M, encoding="utf-8")) if os.path.exists(M) else {}
-PAUSA = 155
+PAUSA = 75
 FMT = "bv*[height<=1080][height>=720][vcodec^=avc1]/bv*[height<=1080][vcodec^=avc1]/b[height<=1080]"
 
 
@@ -49,7 +49,7 @@ if __name__ == "__main__":
         v, T = P[salto % len(P)]; r = baja(v, T)
         if r == "bot":
             bots += 1; salto += 1; print(time.strftime("%H:%M"), "BOT", bots, v, flush=True)
-            if bots >= 3: print("ALTO: tres rechazos seguidos"); break
+            if bots >= 1: print("ALTO: not a bot, se para al primero"); break
             time.sleep(960); continue
         bots = 0; malos |= {f"{v}@{t}" for t in T}      # lo que no salió no se reintenta en esta corrida
         time.sleep(PAUSA)

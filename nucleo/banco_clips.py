@@ -2,6 +2,7 @@
 """Banco de clips por canal (Edson, 1-ene-2027). Los clips de cada video se guardan para videos futuros.
 
   python fab.py banco guardar [<v> …]        copia al banco lo que falte (sin nombres: todos los videos con clips en disco)
+                                              (--desde <raíz de videos>: recoge clips de otro disco, p. ej. E:)
   python fab.py banco buscar <texto> [--canal <alias>] [--todo]   busca en frase, nota, título y canal de origen
                                               (--todo: también los que ya no están en disco pero se pueden volver a bajar)
   python fab.py banco estado
@@ -105,14 +106,15 @@ def _copiar(de, a):
     return t
 
 
-def guardar(vs=None):
+def guardar(vs=None, desde=None):
+    """`desde`: otra raíz de videos con los clips (p. ej. E:\\FabricaAnimaciones\\videos); los textos y fuentes salen siempre de aquí."""
     if not os.path.isdir(os.path.splitdrive(BANCO)[0] + os.sep):
         print("banco: no está el disco de", BANCO); return 1
     mapa, hoy = canales(), datetime.date.today().isoformat()
     nuevos = bytes_ = fallas = 0
     for v in vs or sorted(os.listdir(VIDEOS)):
         base = os.path.join(VIDEOS, v)
-        crudo, bodega, medios = (os.path.join(base, *s) for s in (("bodega", "_crudo"), ("bodega",), ("medios",)))
+        crudo, bodega, medios = (os.path.join(desde or VIDEOS, v, *s) for s in (("bodega", "_crudo"), ("bodega",), ("medios",)))
         lotes = [("tramo", crudo, _mp4(crudo)) if _mp4(crudo) else ("bodega", bodega, _mp4(bodega)), ("montado", medios, _mp4(medios))]
         if not any(l[2] for l in lotes):
             continue
@@ -199,7 +201,8 @@ def estado():
 
 def main(a):
     if a and a[0] == "guardar":
-        return guardar(a[1:])
+        d = a[a.index("--desde") + 1] if "--desde" in a else None
+        return guardar([x for x in a[1:] if x not in ("--desde", d)], d)
     if a and a[0] == "buscar" and len(a) > 1:
         alias = a[a.index("--canal") + 1] if "--canal" in a else None
         buscar(" ".join(x for x in a[1:] if not x.startswith("--") and x != alias), alias, "--todo" in a); return 0

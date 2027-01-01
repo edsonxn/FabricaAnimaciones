@@ -34,8 +34,13 @@ def canales(v):
     for x in f.values():
         if isinstance(x, dict) and x.get("canal"):
             nom.setdefault(x.get("video"), x["canal"])
+    for k, x in _j(f"{V}/{v}/_banco_ids.json").items():   # clips del banco: nombre local → (id, segundo, canal)
+        if x[2]:
+            nom[k] = x[2]
+    de = {k: x[0] for k, x in _j(f"{V}/{v}/_banco_ids.json").items()}
     out = set()
     for i, _ in _ids(f):
+        i = i if nom.get(i) else de.get(i, i)
         if re.match(r"(FOTO|BANDA|ia)_", i) or not i:
             continue
         if i.startswith("L:"):        # clip prestado de otro video nuestro: «L:<video>/…/scene-NNN[_respaldo]»

@@ -500,3 +500,4 @@ Al terminar un video o sesión: actualiza `videos/<v>/ESTADO.md` (etapa + siguie
 - 1-ene-2027 10:46 · Expediente 141: `cod_armas_secretas` (hzxFDU2goyI) SUBIDO y programado lun 4-ene-2027 13:00 CDMX; 16:53, 6 idiomas con miniatura, pista propia en inglés, anuncios + mid-roll, pantalla final (Vt3DPRDCxMg + suscribirse) y A/B armada.
 - 1-ene-2027 12:24 · Nadie Lee la Misión: `novela_vancleef` (uDC679Exohc) PÚBLICO desde las 12:00 (comprobado por API) y prueba A/B «En curso…» en Studio.
 - 1-ene-2027 13:55 · Crónicas de Tamriel: `tes_desaparecidos` REPARADO (clips nítidos §R92, sin empujes §R94) = PqQ0CGxezRY, programado dom 3-ene-2027 12:07 CDMX con 5 miniaturas, pista EN, anuncios, pantalla final y A/B; cW67fin4xes queda privado sin fecha.
+- 1-ene-2027 14:33 · Expediente 141: `cod_armas_secretas` REPARADO (clips nítidos, corte directo) = M_fFx9_WRik, programado lun 4-ene-2027 13:00 CDMX; sustituye a hzxFDU2goyI (privado sin fecha, sin borrar).

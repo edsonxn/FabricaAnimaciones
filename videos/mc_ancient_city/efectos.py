@@ -269,7 +269,7 @@ FX = [
 ]
 
 _P = [sfx("demo_comer", ("one sound. This one|fin", .15), .95), sfx("demo_grito", ("Because of this|fin", .2), .95), sfx("demo_sale", ("it comes|fin", .2), .95),
-      sfx("demo_puerta", ("a piston door|fin", .3), .95), sfx("cofre", ("One golden apple|fin", .25), .8), sfx("demo_comer_abre", ("and the wall opens|fin", .1), .95),
+      sfx("demo_puerta", ("a piston door|fin", .3), .95), sfx("cofre", ("One golden apple|fin", .25), .5), sfx("demo_comer_abre", ("and the wall opens|fin", .1), .95),
       sfx("demo_timbre", ("by the entrance|fin", .1), .95), sfx("demo_warden", ("It's healthy warden. Healthy|fin", .2), .95), sfx("demo_comer_abre", ("And listen|fin", .1), .95),
       sfx("demo_final", ("don't run|fin", .15), .95)]
 PISTAS = _P + [

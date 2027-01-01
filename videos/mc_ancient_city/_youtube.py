@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Arma youtube.json con los capítulos reales de timeline.json. python -X utf8 _youtube.py"""
 import json
+from idiomas_extra import idiomas as _extra
 tl = json.load(open("timeline.json", encoding="utf-8")); T = {e["id"]: e["frases"][0]["t0"] for e in tl["escenas"]}
 C = [("gancho", "The door most players walk over", "La puerta que casi todos pisan"), ("ciudad", "Why the streets are made of wool", "Por qué las calles son de lana"),
      ("marco", "The frame nobody could light", "El marco que nadie pudo encender"), ("puerta", "The hidden door", "La puerta escondida"),
@@ -46,6 +47,8 @@ json.dump({"titulo": "What Mojang HID Under Minecraft's Ancient City", "descripc
            "categoria": 20, "idioma": "en", "idioma_audio": "en", "miniatura": "salida/miniatura.jpg", "miniaturas_ab": ["salida/miniatura.jpg", "miniatura_ing/ab_warden.jpg", "miniatura_ing/atlas_a.jpg"],
            "subtitulos": "salida/mc_ancient_city.srt",
            "_nota": "31-dic: 5.º video. Tarjeta + pantalla final -> Herobrine 1QC6hfh2y0s.",
-           "idiomas": {"es": {"titulo": "Lo que Mojang ESCONDIÓ bajo la Ciudad Antigua", "descripcion": ES, "miniatura": "salida/miniatura_es.jpg"}}},
+           "idiomas": {"es": {"titulo": "Lo que Mojang ESCONDIÓ bajo la Ciudad Antigua", "descripcion": ES, "miniatura": "salida/miniatura_es.jpg"},
+                       "es-US": {"titulo": "Lo que Mojang ESCONDIÓ bajo la Ciudad Antigua", "descripcion": ES, "miniatura": "salida/miniatura_es.jpg"},
+                       **_extra("salida/miniatura_sintexto.jpg")}},
           open("youtube.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(cap(1))

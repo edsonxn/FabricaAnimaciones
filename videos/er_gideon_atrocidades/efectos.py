@@ -238,7 +238,7 @@ FX = [
     st("T2", ban_p(("no puedes levantarle la mano", -.1), ("Es el único sitio", -.2), "La Mesa Redonda", "Prohibido pelear", "prohibido")),
     ban_p(("a la Forja de los Gigantes", -.1), ("Para eso habías subido", -.2), "Forja de los Gigantes", "El Árbol Áureo empieza a arder", "forja"),
     st("T2", ban_p(("se está quemando también", -.3), ("Hay fuego en los pasillos", -.2), "La Mesa Redonda", "También arde", "tambien")),
-    peg(("Hewg, el herrero, sigue", -.1), "hewg", "Hewg, el herrero", dur=3.8, x=.18, y=.50, tam=440, estancia="flota"),
+    # 31-dic fuera: la toma T2 ya enseña a Hewg en 3D ·  peg(("Hewg, el herrero, sigue", -.1), "hewg", "Hewg, el herrero", dur=3.8, x=.18, y=.50, tam=440, estancia="flota"),
     peg(("Roderika te pide", -.1), "roderika", "Roderika", dur=4.4, x=.82, y=.50, tam=440, estancia="flota"),
     st("T2", ban_p(("Si en esta casa hay alguien", -.1), ("Y te dice que no te preocupes", -.2), "El que lo sabe todo", "¿Tendrá un plan para sacarlos?", "plan")),
     ban_p(("ya cumplió con lo que tenía", -.2), ("Y que él se queda un rato", -.2), "Gideon, en resumen", "La Mesa Redonda ya cumplió", "cumplio"),

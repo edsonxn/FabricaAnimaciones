@@ -124,7 +124,9 @@ def reparto():
             z = G[k + 1][0] if k + 1 < len(G) else b; D = [x["dur"] - .05 for x in X]; falta = z - t; vuelta = 0
             while falta > .05:      # se reparte parejo sin pasar de lo que dura cada clip (sin retazos de décimas); si no alcanza, otra vuelta en orden
                 l = [0.0] * len(X)
-                while falta > .001 and any(D[i] - l[i] > .001 for i in range(len(X))):
+                if vuelta:      # la repetición va con planos enteros en orden, no en retazos
+                    for i in range(len(X)): l[i] = min(D[i], falta); falta -= l[i]
+                while not vuelta and falta > .001 and any(D[i] - l[i] > .001 for i in range(len(X))):
                     lib = [i for i in range(len(X)) if D[i] - l[i] > .001]; q = falta / len(lib)
                     for i in lib: e = min(q, D[i] - l[i]); l[i] += e; falta -= e
                 for x, e in zip(X, l):
@@ -142,8 +144,11 @@ def seco():
     print(f"repetido o vacío: {r:.1f} s")
 
 
-def colocar():
-    os.makedirs("medios", exist_ok=True); P = reparto(); B = json.load(open("beats.json", encoding="utf-8")); FU = json.load(open("fuentes.json", encoding="utf-8")) if os.path.exists("fuentes.json") else {}
+def colocar(k=""):
+    os.makedirs("medios", exist_ok=True); P = reparto(); LARGO = {f: sum(p[1] - p[0] for p in P if p[4] == f and p[5]) for f in FR}
+    if k != "todo":     # la frase que repetiría más de 2 s de clip (4 s si es fondo neutro o hay tarjeta de comentario) se deja como hueco; `colocar todo` la acepta
+        P = [(*p[:2], None if LARGO[p[4]] > (4 if p[4] in COM or p[2] and all(x[3].startswith("fondo") for x in PLAN[p[4]]) else 2) else p[2], *p[3:]) for p in P]
+    B = json.load(open("beats.json", encoding="utf-8")); FU = json.load(open("fuentes.json", encoding="utf-8")) if os.path.exists("fuentes.json") else {}
     ok, parc, nada = [], [], []
     for b in B:
         a, z = b["t0"], b["t1"] + .4; T = [(c, u + max(0, a - t0), min(z, t1) - max(a, t0)) for t0, t1, c, u, _, _ in P if c and min(z, t1) - max(a, t0) > .04]; dst = f"medios/{b['id']}.mp4"

@@ -192,7 +192,7 @@ FX = [
 
     # ================= 6 · FJOLA
     aviso("Número seis. Fjola", 6, "Fjola"),
-    pv(("Christer está desesperado", .1), "christer", "Christer, el marido", dur=4.4, x=.19, y=.54, tam=440),
+    pv(("Christer está desesperado", .1), "christer", "Christer, el marido", dur=4.4, x=.19, y=.54, tam=440, marco="pergamino", estancia="flota"),
     mis(("líder de los bandidos", -.7), "Lo que ves en pantalla", "Líder de los bandidos", dur=3.6, y=.80),
     pv(("Era ella. Nadie", .0), "fjola", "Era ella", dur=3.6, x=.19, y=.54, tam=470, marco="aura", entrada="pop"),
     rel(("Te da su anillo de bodas", .0), "anillo_fjola", "Anillo de bodas", "Usado una vez", dur=4.6, x=.80, y=.50, tam=430),
@@ -210,7 +210,7 @@ FX = [
 
     # ================= 4 · SVIDI
     aviso("Número cuatro. Svidi", 4, "Svidi"),
-    pv(("Sibbi Espino Negro", .0), "sibbi", "Sibbi Espino Negro", dur=5.0, x=.80, y=.54, tam=440),
+    pv(("A esta la busca un preso", .3), "sibbi", "Sibbi Espino Negro, preso", dur=8.0, x=.76, y=.52, tam=620, marco="aura", estancia="flota"),
     pv(("Por eso huyó, y canta", .0), "lynly", "Lynly Estrella Entonada", dur=4.8, x=.19, y=.54, tam=450),
     ficha("si la delatas, no le pasa", "Si la delatas", "Le pasa: *nada*", "Si mientes: tampoco", dur=5.0),
     caso(4, "Te paga lo mismo", ("cómo duermes tú", -.9), dur=6.0),

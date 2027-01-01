@@ -12,6 +12,6 @@ for l in o.splitlines():
     if not m: continue
     a, b = float(m[1]), float(m[2]); s = fx[int(a * SR):int(min(b, a + 3) * SR)]
     mx = max(db(s[i:i + 3200]) for i in range(0, max(1, len(s) - 3200), 800))
-    v = fin[int(max(0, a - 6) * SR):int((a - .1) * SR)]          # voz de los 6 s previos en la mezcla
+    v = fin[int(max(0, a - 6) * SR):int(max(6, a - .1) * SR)]          # voz de los 6 s previos en la mezcla
     wv = np.percentile([db(v[i:i + 3200]) for i in range(0, len(v) - 3200, 800)], 80)
     d = mx - wv; print(f'{a:7.1f} {m[3]:18s} vol {m[4]:5s} fx {mx:6.1f} voz {wv:6.1f} dif {d:+5.1f}', '<<<' if d > -7 else '')

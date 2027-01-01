@@ -34,3 +34,5 @@
 
 - ⏳ 31-dic 19:33: pista en inglés SIN comprobar con Whisper (la revisión de idioma de `doblaje_en/` salió de la fila para dejar pasar a Minecraft). Volver a formarla en turno cuando salgan los cuadros de mc_ancient_city; después, mezclar la pista.
 - 31-dic (Tlacuache): 10 de 17 tomas 3D montadas con sus letreros (`capa2d.py`, CAPA por toma, tiempos de `atlas/tomas/_eventos2d.json`); revisadas con `_hoja_tomas.py` (72 cuadros). Los letreros de G1, P12A, P11A, P10C, P8B, P6A y P5A ya están escritos y entran solos al dibujarse; mirarlos entonces.
+
+- 31-dic 21:25: 17/17 tomas Atlas dibujadas; P12A y P10C miradas con letreros ✔. G1 y P8C se redibujan (personaje que brota): mirarlas al salir con _hoja_una.py.

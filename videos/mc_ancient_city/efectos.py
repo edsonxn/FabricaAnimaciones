@@ -273,10 +273,10 @@ _P = [sfx("demo_comer", ("one sound. This one|fin", .15), .95), sfx("demo_grito"
       sfx("demo_timbre", ("by the entrance|fin", .1), .95), sfx("demo_warden", ("It's healthy warden. Healthy|fin", .2), .95), sfx("demo_comer_abre", ("And listen|fin", .1), .95),
       sfx("demo_final", ("don't run|fin", .15), .95)]
 PISTAS = _P + [
-    sfx("pasos_lana", "nobody would hear them walk", .5), sfx("sensor", "there's a sensor", .6),
-    sfx("sensor", "A footstep is a one", .55), sfx("sensor", "is an eight", .7), sfx("piedra", "a wooden shovel", .5), sfx("piedra", "twenty-four blocks", .5),
+    sfx("pasos_lana", "nobody would hear them walk", .5), sfx("sensor", "there's a sensor", .32),
+    sfx("sensor", "A footstep is a one", .33), sfx("sensor", "is an eight", .33), sfx("piedra", "a wooden shovel", .5), sfx("piedra", "twenty-four blocks", .5),
     sfx("orb", "leaves a one", .5), sfx("toast_in", "there's a chest", .45), sfx("toast_in", "Set it off once", .45), sfx("libro", "A group of illagers", .5),
-    sfx("libro", "And the warden, in the middle", .5), sfx("ocho_notas", "from red to purple", .75), sfx("portal_abre", "the portal wakes up", .55),
+    sfx("libro", "And the warden, in the middle", .5), sfx("ocho_notas", "from red to purple", .5), sfx("portal_abre", "the portal wakes up", .3),
     sfx("clic", "win that bet, subscribe", .7, .9), sfx("clic", "subscribe to Mapped", .7, 1.1), sfx("clic", "Barracks. Camp", .4), sfx("clic", "Ice box. Sauna", .4),
     sfx("rompe", "It had no picture", .5), sfx("pop", "That's a portal", .5), sfx("levelup", "It's healthy warden", .35),
 ]
@@ -335,3 +335,11 @@ for _x in _TL:
         if not os.path.exists(_mp3):
             _sp.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(_RAIZ, _r), "-ar", "44100", _mp3], check=True)
         PISTAS.append(dict(sfx=_nom, en=round(_s, 3), vol=round(_v * .55, 2)))
+
+# ---- SONIDOS QUE SE ENCIMABAN A LA VOZ (31-dic): _bajas.json = [[segundo, sonido, factor], …], medido con _nivel_fx.py
+_BJ = os.path.join(_AQUI, "_bajas.json")
+if os.path.exists(_BJ):
+    for _t, _n, _f in _json.load(open(_BJ, encoding="utf-8")):
+        for _p in PISTAS:
+            if _p["sfx"] == _n and isinstance(_p["en"], (int, float)) and abs(_p["en"] - _t) < .06:
+                _p["vol"] = round(_p["vol"] * _f, 3); break

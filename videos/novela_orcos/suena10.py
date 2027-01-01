@@ -1,0 +1,31 @@
+import sys; sys.argv = ["x"]
+from toma10 import S, V, D, C, q, GIRA, CURA, PEGA2, HACHA_, BOLA, PUM, PUMS, V14; from son import *
+abre(S, "mus_orgz2", 0); ambiente("amb2", -20, 0, C[26])
+# pelean bien, por fin: música de guerra que crece y se corta con el PUM
+tema(0, PUM, 8, 1.06, (-7, 0), .05, .03)
+pon(C[0] + .02, "hechizo_f", -4, vel=.8, dur=1.3, sale=.4); pon(C[0] + .1, "zum_g", -8, vel=.6); pon(C[0] + .32, "o_risa", -5, vel=.86, eco=.6, dur=.9, sale=.25)
+pon(HACHA_ - .1, "zum_c", -8); pon(HACHA_, "mazon_crit", 0); pon(HACHA_ + .03, "o_herida1", -8, vel=.88)
+pon(BOLA, "hechizo_s", -2, vel=1.4, dur=.6, sale=.2); pon(BOLA + .1, "zum_m", -7, vel=1.2)
+pon(GIRA, "zum_g", -5, vel=1.2); pon(GIRA + .34, "maza_crit", 0); pon(GIRA + .37, "o_herida3", -8, vel=.88)
+pon(CURA - .05, "cura", 0, dur=1.2, sale=.4)
+for i, h in enumerate(PEGA2): pon(h, ("maza1", "maza2")[i], 0); pon(h + .02, ("o_herida2", "o_herida1")[i], -8, vel=.86)
+pon(C[6] + .05, "o_suspiro", -7, vel=.8); pon(C[7] + .12, "o_carga1", -6, dur=.9, sale=.2); pon(C[7] + .2, "t_viva", -10, dur=.8, sale=.2); pon(C[7] + .16, "zum_m", -10)
+pon(C[8], "lobo1", 0, dur=.6, sale=.15); pasos(C[8], C[10], .09, -8, 1.5); pon(C[8] + .1, "zum_g", -4, vel=1.1)
+pon(PUM, "mazon_crit", 3); pon(PUM, "zum_c", -3, vel=.7); pon(PUM + .04, "o_muere", -4, vel=.85, eco=.4, dur=1.0, sale=.3); pon(C[10] + .12, "caida_c", -3); pon(C[10] + .55, "lobo2", -13, eco=.4, dur=.9, sale=.3)
+pon(C[11] + .20, "ui_falla", 1); [pon(q(C[11] + a), "ui_error", -5) for a in (.27, .87, 1.42)]; [pon(q(C[11] + a), "recoge", -9) for a in (.25, .85, 1.40)]
+voz(12, 1, eco=.3)
+pon(C[13] + .02, "renueva", -6, dur=1.5, sale=.6); voz(13, eco=.3)
+for i, c in enumerate(("x_1014.5", "x_1014", "curita_12", "mio_11")): voz(14, -3 if i else -1, c, V14 + .015 * i)
+pon(C[15] + .02, "renueva", -13, dur=1.2, sale=.6); voz(15, eco=.3)
+# baile: tambores de Orgrimmar, y el disco se frena en cada golpe
+pone("mus_orgm2", 0); tema(C[16], PUMS[2], 6, 1.12, (-2, -3), .04, .25)
+for i, h in enumerate(PUMS): pon(C[17 + 2 * i + (i == 2)] if i < 2 else C[21] + .02, "hechizo_f", -9, vel=1.3, dur=.5, sale=.2)
+pon(PUMS[0], "mazon_crit", 1); pon(PUMS[0] + .03, "o_herida3", -5, vel=.85, eco=.3); pon(PUMS[0] + .42, "caida_a", -6)
+voz(18, eco=.3)
+pon(C[19] + .16, "o_no1", -7, vel=.88, dur=.2, sale=.03); pon(PUMS[1], "maza2", 2); pon(PUMS[1], "zum_c", -4); pon(PUMS[1] + .03, "o_herida2", -5, vel=.85, eco=.3); pon(PUMS[1] + .42, "caida_b", -6)
+voz(20, eco=.3)
+pon(C[21] + 1.1, "o_llora", -9, vel=.88, dur=.8, sale=.25)
+pon(PUMS[2], "poc1", 1); pon(PUMS[2] + .30, "caida_c", -1); pon(PUMS[2] + .32, "o_suspiro", -12, vel=.8, dur=.5, sale=.2)
+voz(23, eco=.2); voz(24, eco=.3); pon(C[24] + .1, "lobo2", -22, dur=.8, sale=.3)
+pon(C[25] + .02, "mazon", 0, vel=.7); pon(C[25] + .04, "zum_c", -10, vel=.6)
+cierra(cola=.25)

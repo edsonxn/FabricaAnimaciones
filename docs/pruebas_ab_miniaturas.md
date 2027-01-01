@@ -48,7 +48,8 @@ vemos que miniaturas que tipo funcionan mas».
 | Runa Caída | er_sellen_atrocidades | ZtX5EJP8Ezw | N «LA LLEVAS PUESTA» · N «FALTAS TÚ» (ya corría; no se toca) | 26-dic | |
 | Runa Caída | er_fia_atrocidades | YRYQbAdgvUU | N Fia abraza al Sinluz junto a la chimenea · A Fia sobre el castillo en losa · A Fia con la brasa sobre el mapa (las tres «NO ERA CARIÑO») | 30-dic 12:01 (adelantado por Edson; era 31-dic), armada el 30 (resubido) | |
 | Nadie Lee la Misión | novela_vancleef | uDC679Exohc | N Vanessa y VanCleef «NADIE TE AVISÓ» · N ventana de misión «NO DECÍA» · A mapa y barco en losa «HABÍA UNA NIÑA» | 1-ene 12:00 (adelantado por Edson; era 4-ene), armada el 31-dic | |
-| Crónicas de Warcraft | wow_premios_ocultos | MNY1NqLXvKs | N (principal) · A1 · A2 (salida/miniatura.jpg, _A1, _A2) | armada y comprobada el 31-dic («La prueba aún no ha empezado»); arranca el 1-ene 09:00 | |
+| Crónicas de Warcraft | wow_premios_ocultos | MNY1NqLXvKs | N (principal) · A1 · A2 (salida/miniatura.jpg, _A1, _A2) | armada el 31-dic; «En curso…» comprobado el 1-ene 09:15 | |
 | Radio Yermo | fo_misiones_crueles | STUHvaBO0As | N la anciana y Rex «CONFÍA EN TI» · A Harold sobre el mapa «SIGUE VIVO» · A cohete en losa «SE VAN SIN ÉL» | 2-ene 12:05, armada y comprobada el 31-dic («aún no ha empezado») | |
 | Mapped in Blocks | mc_ancient_city | Dcy4LaQz3fY | N Steve come frente a la puerta «EAT TO OPEN» · A ciudad en losa y Warden «LOOK BELOW» · N Warden sano «IT WAS SICK?» | 2-ene 08:00, armada y guardada el 31-dic | |
 | Crónicas de Tamriel | tes_desaparecidos | cW67fin4xes | N niño de Helgen «NADIE LO BUSCÓ» · A mapa «15 DESAPARECIDOS» (miniatura_ing/atlas_a) · A «NO ES UN OSO» (atlas_b) | 3-ene 12:07, armada y guardada el 31-dic | |
+| Nadie Lee la Misión | novela_orcos | 0GWlRxlRt1w | N jabalí y fila «¡SIGUIENTE!» · N orco desvelado «UNA MÁS» · A fila sobre el mapa «LA FILA» | 6-ene 12:00, armada y guardada el 1-ene | |

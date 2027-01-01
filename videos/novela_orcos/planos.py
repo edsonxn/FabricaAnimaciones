@@ -53,9 +53,9 @@ P["3 LA FILA DEL JABALÍ"] = """
 .5;D sc;¡PUM!;golpe
 1.1;M;ORCO DE LA FILA, brazo en alto;ORCO: ¡Siguiente!
 .8;R;cuarenta botas dan un paso a la vez;paso
-2.2;M;VIEJOSABIO suspira;VIEJOSABIO: Antes hacíamos fila dos días.
+2.8;M;VIEJOSABIO suspira;VIEJOSABIO: Antes hacíamos fila dos días.
 1.3;M;THRALLDOS;THRALLDOS: ¿Y valía la pena?
-2.6;P Q;lo piensa de verdad;VIEJOSABIO: No. Eran buenos tiempos.
+2.82;P Q;lo piensa de verdad;VIEJOSABIO: No. Eran buenos tiempos.
 .6;R;sale otro jabalí;gruñido
 .5;G br;SINSUEÑO cruza, raya de polvo;golpe
 .8;D zg;«¡Felicitaciones, has alcanzado el nivel 2!»;subida de nivel
@@ -276,7 +276,17 @@ P["12 EL PREMIO [4P]"] = """
 1.0;R br;gorro rosa y pantalones rotos;
 2.4;M Q;;THRALLDOS: ¿Es la fila del jabalí?"""
 def _lee(b): return [[y.strip() for y in (l + ";;;").split(";")[:3]] + [";".join(l.split(";")[3:]).strip()] for l in b.strip().split("\n")]
-def lee(b):
+def _n(t):
+    import unicodedata; t = unicodedata.normalize("NFD", re.sub(r"\[[^\]]*\]", "", t).lower()); return " ".join(re.findall(r"[a-zñ0-9]+", "".join(c for c in t if unicodedata.category(c) != "Mn")))
+_U = {}
+def grabado(y):
+    """«PERSONAJE: texto» → (línea de audio/lineas, segundos) o None; las escenas 1 y 3 tienen las suyas en audio/guia"""
+    import json, os
+    if not _U:
+        for f in ("dur", "dur_resto"):
+            q = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audio/lineas", f + ".json"); _U.update({k: (_n(v["texto"]), v["dur"], {"R": "THRALLDOS", "V": "VIEJOSABIO", "Z": "ZOG", "tomas": "TOMASGARCIA", "curita": "CURITA", "mio": "MIOMIO", "sinsu": "SINSUEÑO"}.get(v.get("voz") or k.split("_")[0])) for k, v in json.load(open(q, encoding="utf-8")).items()} if os.path.exists(q) else {})
+    m = re.match(r"([A-ZÑ ]+): (.*)", y); c = [k for k, (t, d, w) in _U.items() if m and t == _n(m[2]) and w == m[1]]; return [(k, _U[k][1]) for k in c]
+def lee(b, medido=True):
     """Los segundos escritos son la base; aquí cada plano recibe lo que necesita: golpe = tal cual; voz = lo que tarda en decirse + aire; letrero = lo que tarda en leerse; quieto = aguanta la risa."""
     L = _lee(b)
     for x in L:
@@ -284,13 +294,15 @@ def lee(b):
         if "sc" in x[1].split() and not v: n = d
         else: n = d * (1.35 if "Q" in x[1].split() else 1.25)
         if v and d < 4: n = max(n, v / 14 + .45)
+        g = [grabado(y) for y in x[3].split(" / ")] if v else []
+        if g and all(g) and medido: n = max(d if "sc" in x[1].split() else d * 1.1, sum(q[0][1] for q in g) + .1 * len(g) + .2)   # voz ya grabada: manda lo que dura de verdad
         if t: n = max(n, min(2.6, .6 + t / 26))
         x[0] = f"{n:.1f}"
     return L
 if __name__ == "__main__":
     out = ["# PLANOS · «Una más y me duermo» (generado por planos.py; no editar aquí)", ""]; T = N = 0; D = []
     for k, b in P.items():
-        L = lee(b); d = [float(x[0]) for x in L]; ch = sum(len(re.sub(r"^[^:]+: ", "", v)) for *_, x in L if ":" in x for v in x.split(" / ")); q = sum("Q" in x[1].split() for x in L)
+        L = lee(b, k[:2] not in ("1 ", "3 ")); d = [float(x[0]) for x in L]; ch = sum(len(re.sub(r"^[^:]+: ", "", v)) for *_, x in L if ":" in x for v in x.split(" / ")); q = sum("Q" in x[1].split() for x in L)
         print(f"{sum(d):5.1f}s {len(d):3d} planos  media {sum(d)/len(d):.2f}  max {max(d):.1f}  quietos {q}  voz {ch/16:.0f}s ({ch/16/sum(d)*100:.0f}%)  {k}")
         for x in L:
             v = sum(len(re.sub(r"^[^:]+: ", "", y)) for y in x[3].split(" / ")) if re.match(r"[A-ZÑ ]+: ", x[3]) else 0

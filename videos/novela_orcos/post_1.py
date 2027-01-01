@@ -2,7 +2,7 @@
 """Efectos y letrero encima de la escena 1. python post_1.py _p → render/escena1_borrador.mp4 · python post_1.py ver t…"""
 import json, math, os, subprocess, sys, numpy as np, cv2
 from PIL import Image, ImageDraw
-P = sys.argv[1] if len(sys.argv) > 1 else ""; VE = P == "ver"; TV = sys.argv[2:]; P = "_p" if VE else P; sys.argv = sys.argv[:1] + ["-"]
+P = sys.argv[1] if len(sys.argv) > 1 else ""; VE = P == "ver"; TV = sys.argv[2:]; P = "_p" if VE else "" if P == "-" else P; sys.argv = sys.argv[:1] + ["-"]
 sys.path[:0] = ["../../nucleo", "../../nucleo/atlas3d"]; import toma1 as T; from mg_atlas import fuente, suave; from comica_post import Efectos
 W, H = 1920, 1080; C = T.COR; DUR = T.FIN; ORO = (255, 209, 0); BL = (255, 255, 255)
 E1, E2, E3 = (e[0] for e in T.ERR); a_, b_ = T.CAEB; G2 = T.VOZ["g2"] + T.LEY
@@ -111,14 +111,15 @@ def cuadro(f, t):
     if t < .4: f = (f * (0 if t < .13 else .55 if .2 <= t < .26 else 1.)).astype(np.uint8)         # se prende la pantalla
     if im is not None: a = np.asarray(im); k = a[..., 3:].astype(np.uint16); f = ((a[..., :3] * k + f * (255 - k)) // 255).astype(np.uint8)
     return f
+SAL = "render/escena1_borrador.mp4" if P == "_p" else "render/escena1.mp4"
 def parte(k, n):
     "un pedazo del video, sin sonido"
-    N = round(DUR * 30); a, b = N * k // n, N * (k + 1) // n; enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-maxrate", "6500k", "-bufsize", "10M", "-pix_fmt", "yuv420p", f"render/_e1_{k}.mp4"], stdin=subprocess.PIPE); dec = subprocess.Popen(["ffmpeg", "-v", "error", *(["-ss", f"{(a - .5) / 30:.4f}"] if a else []), "-i", f"render/e1{P}.mp4", "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE); f = None
+    N = round(DUR * 30); a, b = N * k // n, N * (k + 1) // n; enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "22" if P == "_p" else "15", "-pix_fmt", "yuv420p", f"render/_e1_{k}.mp4"], stdin=subprocess.PIPE); dec = subprocess.Popen(["ffmpeg", "-v", "error", *(["-ss", f"{(a - .5) / 30:.4f}"] if a else []), "-i", f"render/e1{P}.mp4", "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE); f = None
     for i in range(a, b): u = dec.stdout.read(W * H * 3); f = np.frombuffer(u, np.uint8).reshape(H, W, 3) if len(u) == W * H * 3 else f; enc.stdin.write(cuadro(f, i / 30).tobytes())
     dec.kill(); enc.stdin.close(); enc.wait()
 def main(n=4):
     q = [subprocess.Popen([sys.executable, "post_1.py", P or "-", "parte", str(k), str(n)]) for k in range(n)]; assert not any([p.wait() for p in q]); open("render/_e1.txt", "w").write("".join(f"file '_e1_{k}.mp4'\n" for k in range(n)))
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-i", "render/_e1.txt", "-i", "audio/mezcla1.wav", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", "render/escena1_borrador.mp4"], check=True); print("render/escena1_borrador.mp4", round(DUR * 30), "cuadros")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-i", "render/_e1.txt", "-i", "audio/mezcla1.wav", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", SAL], check=True); print(SAL, round(DUR * 30), "cuadros")
 if __name__ == "__main__":
     if VE: o = [cv2.resize(cuadro(np.full((H, W, 3), 90, np.uint8), float(t)), (640, 360)) for t in TV]; o += [o[0] * 0] * (-len(o) % 3); Image.fromarray(np.vstack([np.hstack(o[i:i + 3]) for i in range(0, len(o), 3)])).save("previews/ver.jpg")
     elif TV[:1] == ["parte"]: parte(int(TV[1]), int(TV[2]))

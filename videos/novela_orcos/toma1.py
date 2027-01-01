@@ -115,4 +115,5 @@ def arma():
     cam(15, (t0, (-.3, 1.3, 4.6), (-.4, 1.5, 0), 40), (t0 + .25, (-.25, 1.3, 4.9), (-.35, 1.5, 0), 40, "l"), (CLON[-1][2] + .1, (0, 1.6, 9.7), (0, 1.6, -.4), 40, "s"), (t1, (0, 1.6, 9.4), (0, 1.6, -.4), 40, "l"))
     json.dump(dict(cams=CAMS, nom=[["Thralldos", 0, y + 2.75, 0, 0]] + [[n, x, T.a(x, z) + 2.75, z, k] for x, z, k, n in CLON]), open(f"{O}/toma/e1_cams.json", "w"))
     cierra(T, "e1", COR[:-1], [2, 4, 2, 2, 4, 4, 3, 4, 2.5, 4, 1.5, 4, 6, 2, 3, 1.2])
-if __name__ == "__main__": arma()
+if __name__ == "__main__":
+    arma(); import sys as _s; f = f"{O}/toma/e1{_s.argv[2] if len(_s.argv) > 2 else ('_p' if len(_s.argv) > 1 and int(_s.argv[1]) < 1080 else '')}.json"; d = open(f, encoding="utf-8").read(); assert "npc/roko.glb" in d; open(f, "w", encoding="utf-8").write(d.replace("npc/roko.glb", "npc/roko_panza.glb"))   # el orco con hueso «Panza» es solo de esta escena

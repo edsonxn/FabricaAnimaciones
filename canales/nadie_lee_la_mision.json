@@ -58,6 +58,16 @@
       "programado": "2027-01-01T18:00:00Z",
       "formato": "episodio 2 de la serie de ficción, 11:56, actuado en 3D, una voz diseñada por personaje, 15 capítulos",
       "prueba": "miniaturas A/B/C (salida/miniatura.jpg, ab_atlas.jpg, ab_mision.jpg)"
+    },
+    {
+      "video": "novela_orcos",
+      "id": "0GWlRxlRt1w",
+      "titulo": "40 orcos hacen fila para matar UN jabalí",
+      "subido": "2027-01-01",
+      "visibilidad": "private",
+      "programado": "2027-01-06T18:00:00Z",
+      "formato": "episodio 3, comedia animada en 3D, 5:56, 12 escenas, voces en español y pista propia en inglés",
+      "prueba": "miniaturas A/B (miniatura.jpg, ab_una_mas.jpg, ab_atlas.jpg)"
     }
   ],
   "ideas": {

@@ -37,7 +37,7 @@ def pon(t, f, *a, **k):
     p = busca(f); DJ.setdefault("juego" if p and "/juego/" in p else "fuera", []).append(f); return _pon(t, f, *a, **k)
 def pasos(t0, t1, cada=.15, db=-9, vel=1.2): [pon(t, f"v_paso_{'abcd'[i % 4]}", db, vel=vel) for i, t in enumerate(np.arange(t0, t1, cada))]
 def voz(k, db=0):
-    p = f"audio/guia/{k}.wav"
+    p = f"audio/{os.environ.get('PISTA', '')}guia/{k}.wav"
     if not os.path.isfile(p): FALTA.add(k); return
     x = lee(p); x = filtra(x, 90, "high"); x = x * 10 ** (db / 20) * .11 / max(1e-4, np.sqrt((x ** 2).mean())); i = int(T_.VOZ[k] * R); VZ[i:i + len(x)] += x
 FIN = T_.FIN
@@ -93,7 +93,7 @@ e = nd.maximum_filter1d(np.abs(VZ).max(1), 9600); du = nd.uniform_filter1d(np.wh
 MU *= du[:, None].astype(np.float32); M += MU + VZ
 M = M[:int(DUR * R)]; k = int(.35 * R); M[-k:] *= np.linspace(1, 0, k)[:, None]
 lim = 10 ** (-1.5 / 20); e = nd.maximum_filter1d(np.abs(M).max(1), 480); red = np.minimum(1, lim / np.maximum(e, 1e-6)); red = nd.uniform_filter1d(nd.minimum_filter1d(red, 480), 480); M = np.clip(M * red[:, None], -lim, lim); MU = MU[:len(M)] * red[:, None]; VZ = VZ[:len(M)] * red[:, None]
-w = wave.open("audio/mezcla1.wav", "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((M * 32767).astype("<i2").tobytes()); w.close()
+w = wave.open(f"audio/{os.environ.get('PISTA', '')}mezcla1.wav", "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((M * 32767).astype("<i2").tobytes()); w.close()
 m = np.sqrt((M[:len(M) // 4800 * 4800].reshape(-1, 4800, 2) ** 2).mean((1, 2)) + 1e-9); print("reducción máx %.1f dB" % (20 * np.log10(red.min()))); print("FALTAN:", sorted(FALTA))
 for i in range(0, len(m), 20): print(f"{i/10:4.0f}s", " ".join(f"{20*np.log10(v):4.0f}" for v in m[i:i + 20]))
 

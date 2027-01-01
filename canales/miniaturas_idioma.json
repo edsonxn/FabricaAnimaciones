@@ -1148,7 +1148,7 @@
     },
     "pendientes": [],
     "titulo": "Los 20 lugares PROHIBIDOS de los Zombies de CoD",
-    "fecha": "2026-12-31T19:04:00Z"
+    "fecha": "2026-12-31T19:04:11Z"
   },
   "QHBtibHHAWU": {
     "video": "tes_enemigos_mal",
@@ -1168,7 +1168,7 @@
     },
     "pendientes": [],
     "titulo": "15 enemigos de Skyrim que llevas AÑOS matando MAL",
-    "fecha": "2026-12-31T18:06:00Z"
+    "fecha": "2026-12-31T18:06:12Z"
   },
   "YRYQbAdgvUU": {
     "video": "er_fia_atrocidades",
@@ -1224,7 +1224,9 @@
       "id": "salida/miniatura_en.jpg",
       "ar": "salida/miniatura_en.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "Mataste a VanCleef y NADIE te avisó de la niña",
+    "fecha": "2027-01-01T18:00:00Z"
   },
   "MNY1NqLXvKs": {
     "video": "wow_premios_ocultos",
@@ -1243,7 +1245,9 @@
       "id": "salida/miniatura_id.jpg",
       "ru": "salida/miniatura_ru.jpg"
     },
-    "pendientes": []
+    "pendientes": [],
+    "titulo": "10 PREMIOS OCULTOS de WoW Forever y dónde están",
+    "fecha": "2027-01-01T15:00:00Z"
   },
   "STUHvaBO0As": {
     "video": "fo_misiones_crueles",
@@ -1263,6 +1267,103 @@
       "id": "salida/miniatura_id.jpg",
       "ru": "salida/miniatura_ru.jpg",
       "en-US": "salida/miniatura_en.jpg"
+    },
+    "pendientes": [],
+    "titulo": "Las 15 MISIONES más CRUELES de Fallout",
+    "fecha": "2027-01-02T18:05:00Z"
+  },
+  "Dcy4LaQz3fY": {
+    "video": "mc_ancient_city",
+    "canal": "mapped_in_blocks",
+    "hechas": {},
+    "archivos": {
+      "es": "salida/miniatura_es.jpg",
+      "es-US": "salida/miniatura_es.jpg",
+      "ar": "salida/miniatura_sintexto.jpg",
+      "bn": "salida/miniatura_sintexto.jpg",
+      "de-DE": "salida/miniatura_sintexto.jpg",
+      "fr-FR": "salida/miniatura_sintexto.jpg",
+      "hi": "salida/miniatura_sintexto.jpg",
+      "id": "salida/miniatura_sintexto.jpg",
+      "it": "salida/miniatura_sintexto.jpg",
+      "iw": "salida/miniatura_sintexto.jpg",
+      "ja": "salida/miniatura_sintexto.jpg",
+      "ko": "salida/miniatura_sintexto.jpg",
+      "ml": "salida/miniatura_sintexto.jpg",
+      "nl-NL": "salida/miniatura_sintexto.jpg",
+      "pa": "salida/miniatura_sintexto.jpg",
+      "pl": "salida/miniatura_sintexto.jpg",
+      "pt-BR": "salida/miniatura_sintexto.jpg",
+      "ru": "salida/miniatura_sintexto.jpg",
+      "ta": "salida/miniatura_sintexto.jpg",
+      "te": "salida/miniatura_sintexto.jpg",
+      "uk": "salida/miniatura_sintexto.jpg"
+    },
+    "pendientes": [
+      "ar",
+      "bn",
+      "de-DE",
+      "es",
+      "es-US",
+      "fr-FR",
+      "hi",
+      "id",
+      "it",
+      "iw",
+      "ja",
+      "ko",
+      "ml",
+      "nl-NL",
+      "pa",
+      "pl",
+      "pt-BR",
+      "ru",
+      "ta",
+      "te",
+      "uk"
+    ],
+    "titulo": "What Mojang HID Under Minecraft's Ancient City",
+    "fecha": "2027-01-02T14:00:00Z"
+  },
+  "cW67fin4xes": {
+    "video": "tes_desaparecidos",
+    "canal": "cronicas_tamriel",
+    "hechas": {
+      "en-US": "2026-12-31",
+      "pt-BR": "2026-12-31",
+      "ar": "2026-12-31",
+      "id": "2026-12-31",
+      "ru": "2026-12-31"
+    },
+    "archivos": {
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_pt.jpg",
+      "ar": "salida/miniatura_ar.jpg",
+      "id": "salida/miniatura_id.jpg",
+      "ru": "salida/miniatura_ru.jpg"
+    },
+    "pendientes": [],
+    "titulo": "15 DESAPARECIDOS de Skyrim que NUNCA fuiste a buscar",
+    "fecha": "2027-01-03T18:07:00Z"
+  },
+  "0GWlRxlRt1w": {
+    "video": "novela_orcos",
+    "canal": "nadie_lee_la_mision",
+    "hechas": {
+      "en": "2027-01-01",
+      "en-US": "2027-01-01",
+      "pt-BR": "2027-01-01",
+      "ru": "2027-01-01",
+      "id": "2027-01-01",
+      "ar": "2027-01-01"
+    },
+    "archivos": {
+      "en": "salida/miniatura_en.jpg",
+      "en-US": "salida/miniatura_en.jpg",
+      "pt-BR": "salida/miniatura_en.jpg",
+      "ru": "salida/miniatura_en.jpg",
+      "id": "salida/miniatura_en.jpg",
+      "ar": "salida/miniatura_en.jpg"
     },
     "pendientes": []
   }

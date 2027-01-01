@@ -496,3 +496,4 @@ Al terminar un video o sesión: actualiza `videos/<v>/ESTADO.md` (etapa + siguie
 - 31-dic-2026 14:23 · Radio Yermo: `fo_misiones_crueles` (STUHvaBO0As) SUBIDO y programado sáb 2-ene-2027 12:05 CDMX; 18:55, 6 idiomas con su miniatura, subtítulos, anuncios + mid-roll («Adecuado») y A/B armada.
 - 31-dic-2026 22:13 · Mapped in Blocks: `mc_ancient_city` (Dcy4LaQz3fY) SUBIDO y programado sáb 2-ene-2027 08:00 CDMX; 10:36, 21 idiomas, subtítulos, pista propia en español.
 - 31-dic-2026 23:22 · Crónicas de Tamriel: `tes_desaparecidos` (cW67fin4xes) SUBIDO y programado dom 3-ene-2027 12:07 CDMX; 14:25, 6 idiomas con miniatura, pista propia en inglés, anuncios + mid-roll, pantalla final y A/B armada.
+- 1-ene-2027 09:55 · Nadie Lee la Misión · `novela_orcos` «40 orcos hacen fila para matar UN jabalí» (episodio 3, comedia, 5:56) SUBIDO y PROGRAMADO mié 6-ene-2027 12:00 CDMX (18:00Z): https://youtu.be/0GWlRxlRt1w · miniatura, subtítulos e idiomas puestos por la API.

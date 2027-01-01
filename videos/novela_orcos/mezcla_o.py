@@ -41,14 +41,15 @@ def pon(t, f, *a, **k):
     p = busca(f); DJ.setdefault("juego" if p and "/juego/" in p else "fuera", []).append(f); return _pon(t, f, *a, **k)
 def pasos(t0, t1, cada=.15, db=-9, vel=1.2): [pon(t, f"v_paso_{'abcd'[i % 4]}", db, vel=vel) for i, t in enumerate(np.arange(t0, t1, cada))]
 def voz(k, db=0):
-    p = f"audio/guia/{k}.wav"
+    p = f"audio/{os.environ.get('PISTA', '')}guia/{k}.wav"
     if not os.path.isfile(p): FALTA.add(k); return
     x = lee(p); x = filtra(x, 90, "high"); x = x * 10 ** (db / 20) * .11 / max(1e-4, np.sqrt((x ** 2).mean())); i = int(T_.VOZ[k] * R); VZ[i:i + len(x)] += x
-MDE = json.load(open("exp/mus3.json")) if os.path.exists("exp/mus3.json") else dict(f="mus_seca1", de=2.0)
+MDE = json.load(open("exp/mus3.json")) if os.path.exists("exp/mus3.json") else dict(f="mus_seca3", de=.2)     # la pieza pareja: las otras dos se caen a los 13 s
 DISCO = lee(busca(MDE["f"])); DISCO = DISCO / max(1e-4, np.abs(DISCO).max()); _k = int(MDE["de"] * R); DISCO *= 10 ** (-17 / 20) / max(1e-4, np.sqrt((DISCO[_k:_k + 12 * R] ** 2).mean()))   # todo el tramo a −17 dB: se oye
 DISCO = np.concatenate([DISCO, DISCO[_k:]]) if len(DISCO) < _k + 40 * R else DISCO; W = MDE["de"]
 tema(0, C[7] + .3, W, 1., (0, 1.5), .05, .55)                                    # Durotar mientras la fila crece… y se desinfla cuando el jabalí los ve
-tema(T_.PASA - .1, T_.VOZ["v2"] - .75, W + 11, 1., (0, 0), .12, .5)              # la fila avanza: vuelve; se calla para que Viejosabio lo piense
+tema(T_.PUM + .3, T_.VOZ["v2"] - .75, W + 11, 1., (0, 0), .25, .5)              # la fila avanza: vuelve; se calla para que Viejosabio lo piense
+tema(T_.VOZ["v3"] + .55, T_.BRINCA2 - .3, W + 44, .92, (-5, -3), .4, .05)         # «eran buenos tiempos»: vuelve bajita y un pelo lenta
 tema(T_.BRINCA2 - .25, T_.FIN - .7, W + 21, 1., (1, 2), .15, .7)                 # otro jabalí, nivel 2, y se desinfla con las cuarenta cabezas
 pon(0, "amb1", -17, dur=20); pon(19.9, "amb1", -17, de=1, dur=T_.FIN - 19.9)
 # 0-1 el vuelo sobre la fila
@@ -80,11 +81,11 @@ pon(T_.NIVEL, "nivel2", 0); pon(T_.NIVEL + .1, "t_viva", -6, dur=1.3, sale=.2)
 # 20 cuarenta cabezas
 pon(C[20] + .16, "zum_g", -5); pasos(C[20] + .16, C[20] + 1.2, .07, -9, 1.9); [pon(C[20] + .2 + .06 * i, "v_clanc_chico", -20, vel=.8 + .04 * i) for i in range(12)]; pon(C[20] + 1.5, "o_suspiro", -9, vel=.8)
 # ---------- final
-e = nd.maximum_filter1d(np.abs(VZ).max(1), 9600); du = nd.uniform_filter1d(np.where(e > .02, 10 ** (-5 / 20), 1.), 7200)       # un solo agache, y nada más bajo la voz: 5 dB
-MU *= du[:, None].astype(np.float32); M += MU + VZ
+e = nd.maximum_filter1d(np.abs(VZ).max(1), 9600); du = nd.uniform_filter1d(np.where(e > .02, 10 ** (-8 / 20), 1.), 7200)       # la música baja 8 dB bajo la voz y los efectos 4
+MU *= du[:, None].astype(np.float32); M *= np.sqrt(du)[:, None].astype(np.float32); M += MU + VZ
 M = M[:int(DUR * R)]; k = int(.35 * R); M[-k:] *= np.linspace(1, 0, k)[:, None]
 lim = 10 ** (-1.5 / 20); e = nd.maximum_filter1d(np.abs(M).max(1), 480); red = np.minimum(1, lim / np.maximum(e, 1e-6)); red = nd.uniform_filter1d(nd.minimum_filter1d(red, 480), 480); M = np.clip(M * red[:, None], -lim, lim); MU = MU[:len(M)] * red[:, None]; VZ = VZ[:len(M)] * red[:, None]
-w = wave.open("audio/mezcla3.wav", "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((M * 32767).astype("<i2").tobytes()); w.close()
+w = wave.open(f"audio/{os.environ.get('PISTA', '')}mezcla3.wav", "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((M * 32767).astype("<i2").tobytes()); w.close()
 m = np.sqrt((M[:len(M) // 4800 * 4800].reshape(-1, 4800, 2) ** 2).mean((1, 2)) + 1e-9); print("reducción máx %.1f dB" % (20 * np.log10(red.min()))); print("FALTAN:", sorted(FALTA))
 for i in range(0, len(m), 20): print(f"{i/10:4.0f}s", " ".join(f"{20*np.log10(v):4.0f}" for v in m[i:i + 20]))
 
